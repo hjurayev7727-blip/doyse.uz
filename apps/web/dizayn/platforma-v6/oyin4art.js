@@ -7,7 +7,7 @@ const I = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strok
 // [kalit, rang, dunyo, ikonka]
 const G = [
   ['quiz', '#625D55', 'std', '<path d="M9 9a3 3 0 1 1 4.5 2.6c-1 .6-1.5 1.2-1.5 2.4M12 18h.01"/>'],
-  ['juft', '#0E9F9A', 'desk', '<path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/>'],
+  ['juft', '#12A27A', 'desk', '<path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/>'],
   ['xot', '#F28B9C', 'desk', '<rect x="3" y="5" width="8" height="14" rx="2"/><rect x="13" y="5" width="8" height="14" rx="2"/>'],
   ['tas', '#F97316', 'desk', '<path d="M3 8h18v12H3zM3 8l2-4h14l2 4M9 12h6"/>'],
   ['ana', '#F5C451', 'desk', '<path d="M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4M18 4l3 3-3 3M18 14l3 3-3 3"/>'],
@@ -17,7 +17,7 @@ const G = [
   ['plane', '#7B766B', 'sky', '<path d="M2 14l20-8-6 16-4-7z"/>'],
   ['maze', '#6B665D', 'night', '<path d="M12 12a2 2 0 1 0 2 2 5 5 0 1 0-5 5 8 8 0 1 0-6-8"/>'],
   ['hang', '#E5484D', 'desk', '<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.5-7 10-7 10z"/>'],
-  ['ord', '#0B6E69', 'desk', '<path d="M4 6h10M4 12h14M4 18h7"/>'],
+  ['ord', '#0B6E4F', 'desk', '<path d="M4 6h10M4 12h14M4 18h7"/>'],
   ['norma', '#6F6A61', 'desk', '<path d="M6 3h9l4 4v14H6zM9 12h2M14 12h2M9 16h6"/>'],
   ['gold', '#E0A100', 'cave', '<circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10.5h4a1.5 1.5 0 0 1 0 3h-3"/>'],
   ['race', '#EF4444', 'field', '<path d="M5 21V4M5 4h13l-3 4 3 4H5"/>'],

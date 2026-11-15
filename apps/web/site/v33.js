@@ -10,7 +10,7 @@
 (function(){
 const $=id=>document.getElementById(id),E=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const H5=5*36e5,DAY=864e5,HTML=document.documentElement;
-const FAN=['#F5B83D','#0E9F9A','#F5C451','#F28B9C','#D9D4CB','#10B981','#84CC16','#F97316'];
+const FAN=['#F5B83D','#12A27A','#F5C451','#F28B9C','#D9D4CB','#10B981','#84CC16','#F97316'];
 const T={teal:['#4FE6CB','#0E8F7A'],gold:['#FFD978','#E3920F'],coral:['#FFA48E','#E5533A'],violet:['#B8B4AD','#68635A'],blue:['#BEBBB4','#716C62'],green:['#7AF0B2','#079669'],cyan:['#DCDBD7','#8A8478'],pink:['#FFA3C8','#D63A7C'],slate:['#C7C4BE','#6E695F'],lime:['#C8F27A','#5E9B0C']};
 const fmt=n=>String(Math.round(n||0)).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
 const lite=()=>HTML.classList.contains('lite')||matchMedia('(prefers-reduced-motion: reduce)').matches;

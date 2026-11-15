@@ -92,7 +92,7 @@ const v3$=id=>document.getElementById(id);   // talaba.html dagi $ bu fayldan ke
 /* ---------- fanlar reestri ---------- */
 // Arena guruhi → fan; JH guruhlari (101–105, MEHMON) — 'jh'. Ranglar src/fan.mjs FAN_DEF bilan bir xil (kesh yo'q paytda)
 const V3G={DHN:'dhn',XOH:'xoh',KH:'kh',FH:'fh',MOL:'mol',MUL:'mul',MH:'mh'};
-const V3D={jh:{n:'Jinoyat huquqi',ic:'⚖',c:['#F5B83D','#C98300'],t:'#2a1d00',s:'#FFF4DA'},dhn:{n:'Davlat va huquq nazariyasi',sh:'DHN',ic:'🏛',c:['#14B8A6','#0F766E'],o:['rgba(20,184,166,.55)','rgba(104,99,90,.55)','#5EEAD4','#14B8A6']},
+const V3D={jh:{n:'Jinoyat huquqi',ic:'⚖',c:['#F5B83D','#C98300'],t:'#2a1d00',s:'#FFF4DA'},dhn:{n:'Davlat va huquq nazariyasi',sh:'DHN',ic:'🏛',c:['#1DB884','#0F7654'],o:['rgba(20,184,166,.55)','rgba(104,99,90,.55)','#5EEAD4','#1DB884']},
  xoh:{n:'Xalqaro ommaviy huquq',sh:'XOH',ic:'🌐',c:['#F5C451','#726D63']},kh:{n:'Konstitutsiyaviy huquq',sh:'Konstitutsiyaviy',ic:'🇺🇿',c:['#F28B9C','#BE185D']},fh:{n:'Fuqarolik huquqi',sh:'Fuqarolik',ic:'📜',c:['#D9D4CB','#605C53']},
  mol:{n:'Moliya huquqi',sh:'Moliya',ic:'💰',c:['#10B981','#047857']},mul:{n:'Mulk huquqi',sh:'Mulk',ic:'🏠',c:['#84CC16','#3F6212']},mh:{n:'Mehnat huquqi',sh:'Mehnat',ic:'👷',c:['#F97316','#C2410C']}};
 const V3={L:null,ld:0};

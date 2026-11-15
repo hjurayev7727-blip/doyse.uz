@@ -11,7 +11,7 @@
   const GLASS = 'lg-s lg-b lg-c lg-in lg-solid lg-kb lg-clear lg-stage'.split(' ');
   const seen = new WeakSet(), lensSize = new WeakMap(), memo = new WeakMap(), filters = new Map();
   const mq = (q) => matchMedia(q).matches;
-  let page = [255, 251, 242], defs = null, io = null, ro = null;
+  let page = [10, 9, 8], defs = null, io = null, ro = null;
 
   const pref = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
   function autoLite() {
@@ -59,13 +59,13 @@
       defs = D.createElementNS(svg.namespaceURI, 'defs');
       svg.appendChild(defs); D.body.appendChild(svg);
     }
-    const s = Math.min(w, h), bez = Math.min(30, Math.max(8, s * 0.32)), scale = Math.round(Math.min(56, Math.max(14, s * 0.5)));
+    const s = Math.min(w, h), bez = Math.min(36, Math.max(9, s * 0.36)), scale = Math.round(Math.min(72, Math.max(18, s * 0.62)));   // 15.11: Apple darajasida aniq egilish
     const blur = s < 64 ? 1.2 : 3;
     defs.insertAdjacentHTML('beforeend', `<filter id="${id}" x="0" y="0" width="${w}" height="${h}" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feGaussianBlur in="SourceGraphic" stdDeviation="${blur}" result="b"/>
 <feImage href="${lensMap(w, h, r, bez)}" x="0" y="0" width="${w}" height="${h}" preserveAspectRatio="none" result="m"/>
 <feDisplacementMap in="b" in2="m" scale="${scale}" xChannelSelector="R" yChannelSelector="G" result="d"/>
-<feColorMatrix in="d" type="saturate" values="1.9"/></filter>`);
+<feColorMatrix in="d" type="saturate" values="1.5"/></filter>`);
     filters.set(id, 1);
     return id;
   }
@@ -126,6 +126,7 @@
   }
   function scan(root = D.body) {
     if (root?.nodeType !== 1) return;
+    for (const t of root.querySelectorAll('[data-lg-tg]')) t.replaceWith(toggle());   // profil: «Yengil ko'rinish» joyi
     if (root.matches(CAND)) check(root);
     for (const el of root.querySelectorAll(CAND)) check(el);
   }
@@ -210,7 +211,9 @@
       for (const n of roots) if (n.isConnected) scan(n);
     }, 120);
   }
+  const noLight = () => { if (H.dataset.theme === 'light') delete H.dataset.theme; };   // 15.11 (egasi): faqat qora tema — eski skriptlar qo'ysa ham
   function themeWatch(list) {
+    noLight();
     if (list.some((m) => m.attributeName === 'data-theme' || m.attributeName === 'data-tema')) setTimeout(mode, 60);
   }
 
@@ -239,7 +242,7 @@
     ro = 'ResizeObserver' in window ? new ResizeObserver((es) => { for (const e of es) if (lensSize.has(e.target)) lens(e.target); }) : null;
     const origObserve = io?.observe.bind(io);
     if (io && ro) io.observe = (el) => { origObserve(el); ro.observe(el); };
-    mode();
+    noLight(); mode();
     new MutationObserver(onMutate).observe(D.body, { childList: true, subtree: true, attributes: true, attributeOldValue: true, attributeFilter: ['class', 'style', 'hidden', 'open', 'aria-selected', 'aria-pressed', 'aria-checked'] });
     new MutationObserver(themeWatch).observe(H, { attributes: true, attributeFilter: ['data-theme', 'data-tema'] });
     matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => setTimeout(mode, 60));

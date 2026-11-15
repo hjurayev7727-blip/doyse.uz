@@ -90,7 +90,7 @@ const _pf19=V.profil;V.profil=a=>{if(guest||!MEOK)return _pf19(a);presLoad();if(
 function ptabs19(k){if(!guest&&!WHO&&typeof whoLoad==='function'&&!V._wl8){V._wl8=1;whoLoad()}
  const tb=(id,go,n)=>`<button role="tab" data-go="${go}" aria-selected="${k===id}">${n}</button>`;
  return `<div class="stabs" role="tablist">${tb('profil','#/profil','Men')}${tb('reyting','#/reyting','Reyting')}${WHO?.admin?tb('admin','#/admin','Boshqaruv'):''}</div>`}
-const TEMA19='<div class="set19"><span>Ko‘rinish</span><button class="ghost" data-theme>Yorug‘ / tungi tema</button></div>';
+const TEMA19='<div class="set19"><span>Ko‘rinish</span><i data-lg-tg></i></div>';   // 15.11: tema yo'q (faqat qora) — o'rniga «Yengil ko'rinish» (packages/ui/glass.js)
 for(const k of ['profil','reyting','admin']){const f=V[k];V[k]=a=>{if(k==='admin'&&!guest&&WHO&&!WHO.admin)return V.profil(a);
  return ptabs19(k)+f(a)+(k==='profil'?TEMA19:'')}}
 /* ---------- 382–384: Slides — ma'ruza taqdimoti sayt ichida (PDF→webp, Telegram webview PDF ochmaydi) ---------- */
@@ -134,19 +134,12 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-logout]'))HUB=u
 // huquqiy hujjatlar havolasi — Mini App'da footer yo'q, Profil oxiri yagona doimiy joy
 const _pfL=V.profil;V.profil=a=>`${_pfL(a)}<p class="sub2" style="margin:28px 0 8px;text-align:center;font-size:13px"><a href="/maxfiylik">Maxfiylik siyosati</a> · <a href="/shartlar">Foydalanish shartlari</a></p>`;
 /* ---------- 10.11: akkaunt menyusi (Linear/Vercel andozasi) — avatar: Profil · Admin · Tema · Chiqish; tepadagi menyuda «Profil» yo'q ---------- */
-const THM19=[['light','Kun'],['dark','Tun'],['auto','Qurilma']];
-const thmNow19=()=>{let s=null;try{s=localStorage.getItem('dy_theme')}catch(e){}return s===null?'auto':s==='light'?'light':'dark'};
-const thmSet19=m=>{const h=document.documentElement;try{m==='auto'?localStorage.removeItem('dy_theme'):localStorage.setItem('dy_theme',m==='light'?'light':'')}catch(e){}
- h.dataset.theme=(m==='light'||(m==='auto'&&!matchMedia('(prefers-color-scheme: dark)').matches))?'light':''};
 const accMenu19=()=>`<div class="acc19m" role="menu"><div class="acc19h"><b>${esc(ME.name||'Foydalanuvchi')}</b><small>${ME.staff?(WHO?.admin?'Admin':'O‘qituvchi'):'Talaba'}</small></div>`+
  `<a role="menuitem" href="#/profil">Profil</a>${WHO?.admin?'<a role="menuitem" href="#/admin">Admin panel</a>':''}`+
- `<div class="acc19t" role="group" aria-label="Tema"><span>Tema</span><div>${THM19.map(([k,n])=>`<button data-thm="${k}" aria-pressed="${thmNow19()===k}">${n}</button>`).join('')}</div></div>`+
  `<button role="menuitem" class="acc19x" data-logout>Chiqish</button></div>`;
 const _top19=top2;top2=()=>{_top19();const a=$('tbr')?.querySelector('a[href="#/profil"]');if(a)a.outerHTML=`<div class="acc19"><button class="acc19b" data-acc aria-haspopup="menu" aria-expanded="false" aria-label="Akkaunt menyusi">${av(ME.name||'D')}</button></div>`};
 const accClose19=()=>{const w=document.querySelector('.acc19');if(!w)return;w.querySelector('.acc19m')?.remove();w.querySelector('[data-acc]')?.setAttribute('aria-expanded','false')};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-acc]');
  if(b){e.stopPropagation();const w=b.parentNode;if(w.querySelector('.acc19m'))return accClose19();w.insertAdjacentHTML('beforeend',accMenu19());b.setAttribute('aria-expanded','true');return}
- const t=e.target.closest('[data-thm]');if(t){thmSet19(t.dataset.thm);for(const x of document.querySelectorAll('[data-thm]'))x.setAttribute('aria-pressed',String(x===t));return}
  if(!e.target.closest('.acc19m')||e.target.closest('a'))accClose19()});
 addEventListener('keydown',e=>{if(e.key==='Escape')accClose19()});
-matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',()=>{if(thmNow19()==='auto')thmSet19('auto')});

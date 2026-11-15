@@ -12,9 +12,9 @@ let DEV=ld('dev','');
 if(!/^[a-z0-9]{32}$/.test(DEV)){DEV=Array.from(crypto.getRandomValues(new Uint8Array(32)),b=>'abcdefghijklmnopqrstuvwxyz0123456789'[b%36]).join('');sv('dev',DEV)}
 
 const LOGO='<svg viewBox="30 40 140 140" aria-hidden="true"><g transform="rotate(-34 100 156)"><rect x="80" y="54" width="40" height="100" rx="8" fill="#F5B83D" stroke="#0B2A26" stroke-width="7"/></g><rect x="80" y="54" width="40" height="100" rx="8" fill="#F28B9C" stroke="#0B2A26" stroke-width="7"/><g transform="rotate(34 100 156)"><rect x="80" y="54" width="40" height="100" rx="8" fill="#F97316" stroke="#0B2A26" stroke-width="7"/></g><path d="M40 104a8 8 0 0 1 8-8h104a8 8 0 0 1 8 8v58a12 12 0 0 1-12 12H52a12 12 0 0 1-12-12z" fill="#1A9E89" stroke="#0B2A26" stroke-width="8" stroke-linejoin="round"/><path d="M50 108h100" stroke="#fff" stroke-width="5" opacity=".4" stroke-linecap="round"/></svg>';
-const BOC=[['#E5533A','▲'],['#716C62','◆'],['#E3920F','●'],['#68635A','■'],['#0E9F9A','★'],['#D63A7C','✚']];
+const BOC=[['#E5533A','▲'],['#716C62','◆'],['#E3920F','●'],['#68635A','■'],['#12A27A','★'],['#D63A7C','✚']];
 const TC=[['#4FE6CB','#0E8F7A'],['#6B6660','#1D1C19'],['#FFFFFF','#BDB8AF'],['#FFD978','#E3920F'],['#FFA48E','#E5533A'],['#7AF0B2','#079669'],['#FFA3C8','#D63A7C'],['#FF8A80','#B3261E']];
-const FAN=['#F5B83D','#0E9F9A','#F5C451','#F28B9C','#D9D4CB','#10B981','#84CC16','#F97316'];
+const FAN=['#F5B83D','#12A27A','#F5C451','#F28B9C','#D9D4CB','#10B981','#84CC16','#F97316'];
 const KN={a:['⚡','Blits'],b:['🧩','Brifing'],c:['🔬','Ekspertiza'],d:['🗃','Kartoteka'],z:['⚖️','Verdikt'],T:['🗂','Tasnif'],J:['🔗','Juftlash'],D:['⚔️','Duel'],Y:['☄️','Atamalar yomg‘iri'],Q:['🎯','Quiz'],M:['🧩','Moslashtirish'],N:['🕵️','NurPay bobi']};
 const SL=['a','b','c','d','z'];
 const kn=(d,k)=>k==='b'&&d&&d.fan&&d.fan!=='jh'?['📂','Vaziyat']:KN[k]||['•',String(k||'')];
@@ -127,7 +127,7 @@ function qBody(d,rev){const q=d.q,x=d.x||{},dist=Array.isArray(x.dist)?x.dist:nu
  else h+=(q.ttl?'<div class="bttl">'+esc(q.ttl)+'</div>':'')+'<div class="bq'+(rev?' s':qSize(q.t))+'">'+esc(q.t)+'</div>';
  if(q.typ==='pair'){const L=q.l||[],O=q.o||[],c=q.c||[];
   if(rev)return h+'<div class="pairg" style="grid-template-columns:1fr">'+L.map((l,i)=>'<div class="pj ok"><span class="k" style="--c:'+BOC[i%4][0]+'">'+(i+1)+'</span>'+esc(l)+'<span class="to">⟷ '+esc(O[c[i]]||'')+'</span></div>').join('')+'</div>';
-  return h+'<div class="pairg">'+L.map((l,i)=>'<div class="pj"><span class="k" style="--c:#0E9F9A">'+(i+1)+'</span>'+esc(l)+'</div><div class="pj"><span class="k" style="--c:'+BOC[i%4][0]+'">'+String.fromCharCode(65+i)+'</span>'+esc(O[i]||'')+'</div>').join('')+'</div>'}
+  return h+'<div class="pairg">'+L.map((l,i)=>'<div class="pj"><span class="k" style="--c:#12A27A">'+(i+1)+'</span>'+esc(l)+'</div><div class="pj"><span class="k" style="--c:'+BOC[i%4][0]+'">'+String.fromCharCode(65+i)+'</span>'+esc(O[i]||'')+'</div>').join('')+'</div>'}
  if(q.typ==='num')return h+(rev?'<div class="numbig">'+esc(q.c)+' '+esc(q.u||'')+'</div>':'<div class="bcard" style="font-size:34px;font-weight:700;align-self:flex-start">🔢 Javobni raqam bilan kiriting'+(q.u?' · birlik: '+esc(q.u):'')+'</div>');
  if(q.typ==='err')return h;
  const rows=optRows(q),mx=Math.max(0,...rows.map(o=>String(o).length)),sz=mx>110?' xs':mx>55||rows.length>4?' sm':'';

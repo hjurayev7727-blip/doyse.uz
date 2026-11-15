@@ -18,7 +18,7 @@ const appUrl = (env, q = '') => miniUrl(env, q);
 
 export const FAN_DEF = {
   jh: { n: 'Jinoyat huquqi', ic: '⚖', c: ['#F5B83D', '#C98300'], st: 'open', k: 2 },
-  dhn: { n: 'Davlat va huquq nazariyasi', ic: '🏛', c: ['#0E9F9A', '#68635A'], st: 'open', k: 1 },
+  dhn: { n: 'Davlat va huquq nazariyasi', ic: '🏛', c: ['#12A27A', '#68635A'], st: 'open', k: 1 },
   xoh: { n: 'Xalqaro ommaviy huquq', ic: '🌐', c: ['#F5C451', '#726D63'], st: 'soon', k: 2 },   // 09.10 kech (QARORLAR-FANLAR-v2): XOH → KH → FH
   kh: { n: 'Konstitutsiyaviy huquq', ic: '🇺🇿', c: ['#F28B9C', '#BE185D'], st: 'soon', k: 1 },
   fh: { n: 'Fuqarolik huquqi', ic: '📜', c: ['#D9D4CB', '#605C53'], st: 'soon', k: 1 },
@@ -34,7 +34,7 @@ Object.assign(FAN_DEF, {
   hat: CAT('Huquqiy axborot texnologiyalari (legal tech)', '💻', ['#A09B91', '#68635A'], 1),
   hkm: CAT('Huquqiy ko‘nikmalar va metodologiya', '🧭', ['#787268', '#43403a'], 1),
   mah: CAT('Ma’muriy huquq', '🏢', ['#7C776C', '#55514A'], 2),
-  koh: CAT('Korporativ huquq', '🏦', ['#14B8A6', '#0F766E'], 2),
+  koh: CAT('Korporativ huquq', '🏦', ['#1DB884', '#0F7654'], 2),
   ekh: CAT('Ekologiya huquqi', '🌿', ['#22C55E', '#15803D'], 2),
   ih: CAT('Inson huquqlari', '🕊', ['#B5B1A9', '#837D72'], 2),
   jph: CAT('Jinoyat-protsessual huquqi', '🔎', ['#EF4444', '#B91C1C'], 3),
@@ -44,7 +44,7 @@ Object.assign(FAN_DEF, {
   maj: CAT('Majburiyat huquqi', '🤝', ['#F5C451', '#6F6A61'], 3),
   msi: CAT('Ma’muriy sud ish yurituvi', '🏛', ['#807B6F', '#5C5850'], 3),
   kih: CAT('Kiber huquq', '🛡', ['#10B981', '#047857'], 3),
-  asm: CAT('Axborot va shaxsiy ma’lumotlarni himoya qilish huquqi', '🔐', ['#0D9488', '#115E59'], 3),
+  asm: CAT('Axborot va shaxsiy ma’lumotlarni himoya qilish huquqi', '🔐', ['#0F946A', '#115E44'], 3),
   kjh: CAT('Kiberjinoyat va huquq', '🕵', ['#F43F5E', '#BE123C'], 3),
   rde: CAT('Raqamli dalillar va elektron kashfiyotlar', '🧬', ['#6B665D', '#4C4942'], 3),
   yt: CAT('Yuridik texnika', '✍', ['#78716C', '#44403C'], 4),

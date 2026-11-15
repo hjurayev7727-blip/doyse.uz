@@ -48,7 +48,7 @@ const bx = (x, y, z, w, d, h, t, l, r) => pg([[x, y + d, z], [x + w, y + d, z], 
 const at = (x, y, z) => { const p = pt(x, y, z); return `left:${(p[0] / 5.2).toFixed(2)}%;top:${(p[1] / 5.2).toFixed(2)}%`; };
 const CUP = `<path d="M26 14h48v26a24 24 0 0 1-48 0z" fill="#F5B400" ${NV} stroke-width="8"/><path d="M26 22H10c0 16 8 24 18 24M74 22h16c0 16-8 24-18 24" fill="none" ${NV} stroke-width="8"/><path d="M50 64v16M32 100h36l-5-20H37z" fill="#C98F00" ${NV} stroke-width="8"/>`;
 function room(rk, live, ust) {
-  const BC = ['#F5B400', '#B4231B', '#625D55', '#0E9F9A', '#F97316', '#1E9E57', '#D9D4CB', '#E5484D'], nb = [4, 6, 8, 8][rk];
+  const BC = ['#F5B400', '#B4231B', '#625D55', '#12A27A', '#F97316', '#1E9E57', '#D9D4CB', '#E5484D'], nb = [4, 6, 8, 8][rk];
   const books = [4, 62, 120].map((z0, r) => Array.from({ length: nb }, (_, k) => { const y = 24 + k * 14, h = 36 + ((k + r) % 3) * 6; return pg([[33, y, z0], [33, y + 11, z0], [33, y + 11, z0 + h], [33, y, z0 + h]], BC[(k + r * 3) % 8], 'stroke-width="2"'); }).join('')).join('');
   const lamp = pt(232, 152, 138), sc = pt(150, 140, 82), cup = pt(268, 258, 62), kn = pt(260, 0, 72), ck = pt(170, 0, 158), dp = pt(100, 0, 132), pl = pt(274, 30, 30);
   const back = `<svg class="dsy-rs" viewBox="0 0 520 520" aria-hidden="true">${pg([[0, 0], [300, 0], [300, 300], [0, 300]], '#EBD3A0')}${[60, 120, 180, 240].map(v => ln([v, 0], [v, 300], 'stroke="#D9BC80" stroke-width="2"')).join('')}
@@ -107,14 +107,14 @@ function stol(anc) {
   if (!DY) dyLoad();
   const g = stage(), seals = Object.keys(MYRES).length, st = (c, k, v, l) => `<div class="dsy-stat"><i style="--c:${c}">${ic(k)}</i><div><b>${v}</b><span>${l}</span></div></div>`;
   const F = (STATS.fans || []).filter(f => f.st === 'open'), f = F.find(x => x.id === DY?.fan);
-  const PL = [['#F97316', 'blits', 'Blits', '#/mashq-blits'], ['#625D55', 'brain', 'Aqlli mashq', '#/mashq-aqlli'], ['#B4231B', 'duel', 'Duel', '#/duel'], ['#0E9F9A', 'nazorat', 'Fan imtihoni', '#/imtihon'], ['#1D1C19', 'all', 'Hamma oʻyinlar', '#/kashf']];
+  const PL = [['#F97316', 'blits', 'Blits', '#/mashq-blits'], ['#625D55', 'brain', 'Aqlli mashq', '#/mashq-aqlli'], ['#B4231B', 'duel', 'Duel', '#/duel'], ['#12A27A', 'nazorat', 'Fan imtihoni', '#/imtihon'], ['#1D1C19', 'all', 'Hamma oʻyinlar', '#/kashf']];
   if (anc) setTimeout(() => document.getElementById('dsy-' + anc)?.scrollIntoView(), 60);
   return `<div class="dsy">
   <div class="dsy-w"><section id="dsy-sahna" class="dsy-sec0"><div class="dsy-stage">
     <div class="dsy-scr" data-tab="${g.tab}"><h1>${g.h}</h1><div class="dsy-meta">${g.chips}</div><div class="dsy-cta">${g.cta}</div>
      <form class="dsy-code" data-dsy="kod"><input name="kod" maxlength="6" autocomplete="off" autocapitalize="characters" placeholder="KOD" aria-label="Dars, seminar yoki sinf kodi"><button class="dsy-b dsy-nv">Kirish</button></form></div>
     ${room(rkI(), !!g.live, g.ust || '')}</div>
-   <div class="dsy-strip">${st('#F97316', 'fire', `${ME.streak || 0} kun`, 'Seriya')}${st('#625D55', 'xp', fmt(ME.xp || 0), 'XP')}${st('#F5B400', 'coin', fmt(ME.coin || 0), 'Coin')}${st('#0E9F9A', 'medal', RK[rkI()], 'Unvon')}${st('#1E9E57', 'seal', seals, 'Muhr')}</div>
+   <div class="dsy-strip">${st('#F97316', 'fire', `${ME.streak || 0} kun`, 'Seriya')}${st('#625D55', 'xp', fmt(ME.xp || 0), 'XP')}${st('#F5B400', 'coin', fmt(ME.coin || 0), 'Coin')}${st('#12A27A', 'medal', RK[rkI()], 'Unvon')}${st('#1E9E57', 'seal', seals, 'Muhr')}</div>
    <div class="dsy-two"><a class="dsy-card dsy-tip" href="#/kunlik"><i style="--c:#F97316">${ic('blits', 26)}</i><h3>Kun testi va Kunning ishi</h3><span class="dsy-b dsy-sm">Boshlash</span></a>
     <a class="dsy-card dsy-tip" href="#/mashq-aqlli"><i style="--c:#625D55">${ic('brain', 26)}</i><h3>Zaif mavzular — qisqa takror</h3><span class="dsy-b dsy-sm dsy-wh">Takrorlash</span></a></div></section>
   <section id="dsy-dosyelar"><div class="dsy-sh"><h2>Dosyelarim</h2><div class="dsy-tabs">${[['', 'Ochiq'], ['cl', 'Yopilgan']].map(x => `<button class="dsy-tab${(DY?.cl ? 'cl' : '') === x[0] ? ' dsy-on' : ''}" data-dsy="cl" data-v="${x[0]}">${x[1]}</button>`).join('')}</div></div>${DY?.wait ? '<p class="dsy-mu">Yuklanmoqda…</p>' : folders(!!DY.cl)}</section>

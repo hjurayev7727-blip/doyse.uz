@@ -19,7 +19,7 @@ export const G31 = [
   { id: 'boron', jh: 1, n: 'Bo‘ron', ic: '⚡', d: 'Tezkor savollar · ketma-ket to‘g‘ri — combo', c: ['#F59E0B', '#DC2626'], st: 'open' },
   { id: 'juft', jh: 1, n: 'Juftlash', ic: '🔗', d: 'Qoida, atama ↔ ta’rif · 3 juftdan', c: ['#8B8579', '#6F6A61'], st: 'open' },
   { id: 'tasnif', jh: 1, n: 'Tasnif', ic: '🗂', d: 'Vaziyatni toifaga ajrating', c: ['#6B665D', '#3F3C37'], st: 'open' },
-  { id: 'modda', jh: 1, n: 'Kunning moddasi', ic: '🔤', d: 'Kuniga bitta yashirin JK moddasini 6 urinishda toping', c: ['#059669', '#0D9488'], st: 'soon', at: '2026-10-25' },
+  { id: 'modda', jh: 1, n: 'Kunning moddasi', ic: '🔤', d: 'Kuniga bitta yashirin JK moddasini 6 urinishda toping', c: ['#059669', '#0F946A'], st: 'soon', at: '2026-10-25' },
   { id: 'seyf', jh: 1, n: 'Seyf', ic: '🔐', d: '4 qulf — kodlari javoblardagi modda raqamlari', c: ['#43403a', '#181715'], st: 'soon', at: '2026-11-01' },
   { id: 'tarkib', jh: 1, n: 'Tarkibni yig‘', ic: '🧩', d: 'Jinoyat tarkibining 4 elementini joyiga qo‘ying', c: ['#6B665D', '#C026D3'], st: 'soon', at: '2026-11-08' },
   { id: 'stol', jh: 1, n: 'Tergovchi stoli', ic: '🗂', d: 'Ishlar oqimi: qabul qilish yoki rad etish', c: ['#68635A', '#43403A'], st: 'soon', at: '2026-11-15' },
@@ -105,7 +105,7 @@ export async function newsHourly(S, t = now()) {
   }
   let best = null;
   for (const g of GROUPS) { const L = await S.get('lg_' + g); for (const [tm, v] of Object.entries(L?.cum || {})) if (!best || v > best.v) best = { g, tm, v }; }
-  if (best && best.v > 0) n += await draftAdd(S, { key: 'grp_' + wk, kind: 'group', tag: '👥 Guruhlar', ic: '👥', t: best.g + '-guruh ligada yetakchi', d: best.tm + ' jamoasi — ' + best.v + ' ball', c: ['#0E9F9A', '#68635A'], fan: 'jh' });
+  if (best && best.v > 0) n += await draftAdd(S, { key: 'grp_' + wk, kind: 'group', tag: '👥 Guruhlar', ic: '👥', t: best.g + '-guruh ligada yetakchi', d: best.tm + ' jamoasi — ' + best.v + ' ball', c: ['#12A27A', '#68635A'], fan: 'jh' });
   return { drafts: n };
 }
 

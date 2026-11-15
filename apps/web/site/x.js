@@ -132,7 +132,7 @@ function sprite(){if(document.getElementById('xSprite'))return;const d=document.
 
 /* ---------- logo va Doysecha ---------- */
 const EM='#1A9E89',EMD='#00735F',EMDD='#004A3D',EML='#5FD6C1',CO='#F57A5D',INK='#1D3833',CR='#FFF7EA';
-const FAN=['#F5B83D','#0E9F9A','#F5C451','#F28B9C','#D9D4CB','#10B981','#84CC16','#F97316'];
+const FAN=['#F5B83D','#12A27A','#F5C451','#F28B9C','#D9D4CB','#10B981','#84CC16','#F97316'];
 const svg=(vb,s,inner,c)=>'<svg viewBox="'+vb+'" width="'+s+'" height="'+s+'"'+(c?' class="'+c+'"':'')+' aria-hidden="true">'+inner+'</svg>';
 const XL={FAN,
  full:s=>{let t='';FAN.forEach((c,i)=>{const a=-56+i*16;t+='<g transform="rotate('+a+' 100 156)"><path d="M86 66v-8a5 5 0 0 1 5-5h18a5 5 0 0 1 5 5v8h4a5 5 0 0 1 5 5v80h-50v-80a5 5 0 0 1 5-5z" fill="'+c+'" stroke="'+INK+'" stroke-width="3" stroke-linejoin="round"/></g>'});

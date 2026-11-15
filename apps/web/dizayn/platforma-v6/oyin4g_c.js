@@ -48,7 +48,7 @@
   };
 
   const juft = (X, D, fin, n) => {
-    const ps = X.take(D, 'p', Math.min(n, 6)), R = X.shuf(ps.map((_, i) => i)), cols = [...X.A.pal, '#0E9F9A'];
+    const ps = X.take(D, 'p', Math.min(n, 6)), R = X.shuf(ps.map((_, i) => i)), cols = [...X.A.pal, '#12A27A'];
     let sel = null, got = 0, miss = 0;
     X.stg.innerHTML = juftHtml(X, ps, R);
     const pick = b => {

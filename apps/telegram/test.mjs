@@ -18,7 +18,7 @@ const COL = /#[0-9a-fA-F]{3,8}\b|rgba?\(/g;
 const css = [...html.matchAll(/<style>([\s\S]*?)<\/style>/g)].map(m => m[1]).join('\n');
 assert.deepEqual(css.match(COL), null, 'inline CSS da qattiq rang');
 assert.deepEqual(fs.readFileSync(path.join(DIST, 'mini.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').match(COL), null, 'mini.css da qattiq rang');
-assert.match(html, /<html[^>]*data-theme="light"/);
+assert.doesNotMatch(html, /<html[^>]*data-theme="light"/, '15.11: faqat qora tema');
 assert.doesNotMatch(html, /setHeaderColor\('#/, 'Telegram sarlavhasi qattiq rang bilan');
 
 // 2b. dist dagi x.css/v33.css/arena.css: zumrad/marjon faqat «Tungi sud» va .dk qoidalarida qolishi mumkin

@@ -30,7 +30,7 @@ const myGroups=()=>(ME.role==='a'?GROUPS:ME.groups).filter(g=>g!=='MEHMON');
 let ROWS=[];const RI=x=>(ROWS.push(x),ROWS.length-1);   // onclick ga ism/pk qo'yilmaydi (apostrof) — indeks
 
 /* ---------- ko'rinish yordamchilari (namuna) ---------- */
-const FANC=['#F5B83D','#0E9F9A','#F5C451','#F28B9C','#D9D4CB','#10B981','#84CC16','#F97316'];
+const FANC=['#F5B83D','#12A27A','#F5C451','#F28B9C','#D9D4CB','#10B981','#84CC16','#F97316'];
 const TC={teal:['#4FE6CB','#0E8F7A'],gold:['#FFD978','#E3920F'],coral:['#FFA48E','#E5533A'],violet:['#B8B4AD','#68635A'],blue:['#BEBBB4','#716C62'],green:['#7AF0B2','#079669'],cyan:['#DCDBD7','#8A8478'],pink:['#FFA3C8','#D63A7C'],slate:['#C7C4BE','#6E695F']};
 const tile=(e,c='teal',cls='')=>'<span class="tile '+cls+'" style="--a:'+TC[c][0]+';--b:'+TC[c][1]+'"><span>'+e+'</span></span>';
 const cnt=(n,s='')=>'<span class="cnt" data-n="'+(Number(n)||0)+'" data-s="'+s+'">'+sum(n)+s+'</span>';
@@ -67,7 +67,7 @@ window.xPrompt=(m,v,o)=>new Promise(r=>{o=o||{};if(SHD)SHD(null);sheet('<div cla
 function xPok(){const i=$('xPin');closeSh(i?i.value:null)}
 
 /* ---------- tema (Telegram / tizim) va oddiy rejim ---------- */
-function themeSet(){const W=window.Telegram&&Telegram.WebApp,dark=W&&W.colorScheme?W.colorScheme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=dark?'dark':'light';
+function themeSet(){const W=window.Telegram&&Telegram.WebApp,dark=W&&W.colorScheme?W.colorScheme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme='dark';/* 15.11: faqat qora tema */
  try{if(W&&W.setHeaderColor){const c=dark?'#061210':'#EDF3F1';W.setHeaderColor(c);W.setBackgroundColor(c);W.setBottomBarColor&&W.setBottomBarColor(c)}}catch(e){}}
 function liteSet(on){if(on!=null)sv('lite',on?1:0);const v=ld('lite',null);document.documentElement.classList.toggle('lite',v==null?((navigator.hardwareConcurrency||8)<=2||(navigator.deviceMemory||8)<=2):!!v)}
 matchMedia('(prefers-color-scheme: dark)').addEventListener&&matchMedia('(prefers-color-scheme: dark)').addEventListener('change',themeSet);

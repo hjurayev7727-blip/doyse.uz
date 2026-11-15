@@ -1,5 +1,5 @@
 /* Ustoz studiyasi (14.11, 24-poll): sayt ranglarida studiya sahnasi + o3 uslubidagi 3D tugma va kartalar. Klasslar — «stu» prefiksi. */
-.stu,.stum{--stu-zanjir:#625D55;--stu-kazus:#B4231B;--stu-metod:#0E9F9A;--stu-sorov:#F97316;--stu-uy:#1E9E57;--stu-sem:#B4231B;--stu-ink:var(--c-text,#1D1C19);--stu-h0:var(--c-surface-3,#EFEAE0);--stu-bo:cubic-bezier(.34,1.56,.64,1)}
+.stu,.stum{--stu-zanjir:#625D55;--stu-kazus:#B4231B;--stu-metod:#12A27A;--stu-sorov:#F97316;--stu-uy:#1E9E57;--stu-sem:#B4231B;--stu-ink:var(--c-text,#1D1C19);--stu-h0:var(--c-surface-3,#EFEAE0);--stu-bo:cubic-bezier(.34,1.56,.64,1)}
 .stu{max-width:1240px;margin:0 auto;padding:0 20px 70px;color:var(--c-text)}
 .stu h1,.stu h2,.stum h3{margin:0;letter-spacing:-.02em;line-height:1.1;font-weight:900}
 .stu-mu{color:var(--c-muted);font-size:14px;margin:6px 0}

@@ -1,6 +1,6 @@
 /* 14.11 Talaba «Dosye stoli» — talaba.js. Hamma klass «dsy-» bilan (saytdagi eski klasslar bilan to'qnashmasin). */
 .dsy,#dsy-ef{--dsy-tx:#1D1C19;--dsy-mu:#57534C;--dsy-sf2:#FFF6DE;--dsy-sf3:#F7ECCD;--dsy-ln:rgba(29,28,25,.12);--dsy-ln2:rgba(29,28,25,.2);--dsy-y:#F5B400;--dsy-yd:#C98F00;--dsy-ok:#1E9E57;--dsy-no:#E5484D;--dsy-bo:cubic-bezier(.34,1.56,.64,1);
- --dsy-tanish:#D9D4CB;--dsy-notes:#D9D4CB;--dsy-video:#E5484D;--dsy-zanjir:#625D55;--dsy-nazorat:#1D1C19;--dsy-sem:#F5B400;--dsy-kazus:#B4231B;--dsy-metod:#0E9F9A;--dsy-sorov:#F97316;--dsy-uy:#1E9E57;color:var(--c-text,#1D1C19)}
+ --dsy-tanish:#D9D4CB;--dsy-notes:#D9D4CB;--dsy-video:#E5484D;--dsy-zanjir:#625D55;--dsy-nazorat:#1D1C19;--dsy-sem:#F5B400;--dsy-kazus:#B4231B;--dsy-metod:#12A27A;--dsy-sorov:#F97316;--dsy-uy:#1E9E57;color:var(--c-text,#1D1C19)}
 .dsy-card,.dsy-scr,.dsy-dh,.dsy-stat,.dsy-fc,.dsy-ph,.dsy-shs,.dsy-mine,.dsy-b,.dsy-chip,.dsy-tab{color:var(--dsy-tx)}
 .dsy-b.dsy-nv,.dsy-b.dsy-gr,.dsy-b.dsy-rd,.dsy-tab.dsy-on,.dsy-chip.dsy-live{color:#fff}
 .dsy h1,.dsy h2,.dsy h3,#dsy-ef h2{margin:0;letter-spacing:-.02em;line-height:1.1;font-weight:900}

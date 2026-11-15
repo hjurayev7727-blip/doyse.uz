@@ -3,7 +3,7 @@
    Ekran faqat bosqich (ph:st) o'zgarganda qayta quriladi; o'yin paytida ustunlar va reyting joyida yangilanadi (animatsiya uzilmaydi). */
 const ZJ = { key: '', mute: 0, end: 0, rk: {}, rk0: {}, st: {}, seen: new Set() };
 const ZTC = [['Ayblov', '#E5484D'], ['Himoya', '#D9D4CB'], ['Yashil', '#10B981'], ['Binafsha', '#F28B9C']];
-const ZPC = ['#F5B400', '#E5484D', '#D9D4CB', '#10B981', '#F28B9C', '#F97316', '#F5C451', '#EC4899', '#84CC16', '#7C776C', '#14B8A6', '#F43F5E'];
+const ZPC = ['#F5B400', '#E5484D', '#D9D4CB', '#10B981', '#F28B9C', '#F97316', '#F5C451', '#EC4899', '#84CC16', '#7C776C', '#1DB884', '#F43F5E'];
 const ZI = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
 let zjAC;
 // ovoz faqat doskada (12-poll), o'chirish tugmasi bilan

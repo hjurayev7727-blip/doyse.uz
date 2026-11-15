@@ -5,7 +5,7 @@
 const $=id=>document.getElementById(id),E=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const DAY=864e5,HR=36e5;
 // fanlar: ikonka va dasta rangi (src/fan.mjs FAN_DEF tartibi)
-const XF=[['jh','Jinoyat','scale','#E9A20F'],['dhn','DHN','landmark','#0E9F9A'],['xoh','XOH','globe','#8B8579'],['kh','Konstitutsiya','constitution','#6F6A60'],['fh','Fuqarolik','scroll','#726D63'],['mol','Moliya','coins','#059669'],['mul','Mulk','building','#65A30D'],['mh','Mehnat','briefcase','#EA580C']];
+const XF=[['jh','Jinoyat','scale','#E9A20F'],['dhn','DHN','landmark','#12A27A'],['xoh','XOH','globe','#8B8579'],['kh','Konstitutsiya','constitution','#6F6A60'],['fh','Fuqarolik','scroll','#726D63'],['mol','Moliya','coins','#059669'],['mul','Mulk','building','#65A30D'],['mh','Mehnat','briefcase','#EA580C']];
 const XFI=Object.fromEntries(XF.map(f=>[f[0],f]));
 window.XFI=XFI;
 // v30 fan reestri — emoji o'rniga SVG ikonka

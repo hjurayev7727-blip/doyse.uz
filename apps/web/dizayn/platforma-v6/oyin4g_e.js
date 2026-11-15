@@ -120,7 +120,7 @@ function dalil(X, D, fin, n) {
 }
 
 /* ---------- Kodekslar minorasi: to'g'ri javob — kitob ilgakda tebranadi, vaqtini topib tashlaysiz; qiyshiq tushsa minora qulaydi ---------- */
-const BOOK = [['JK', '#B4231B'], ['FK', '#D9D4CB'], ['MK', '#F97316'], ['KH', '#807B6F'], ['OK', '#1E9E57'], ['SK', '#0E9F9A']];
+const BOOK = [['JK', '#B4231B'], ['FK', '#D9D4CB'], ['MK', '#F97316'], ['KH', '#807B6F'], ['OK', '#1E9E57'], ['SK', '#12A27A']];
 const bookEl = (k, off) => `<i class="g4e-bk" style="--c:${BOOK[k % 6][1]};--o:${off}"><b>${BOOK[k % 6][0]}</b></i>`;
 const SCALE = () => window.O3Art.prop.scales('g4e-crown');
 function kodeks(X, D, fin, n) {

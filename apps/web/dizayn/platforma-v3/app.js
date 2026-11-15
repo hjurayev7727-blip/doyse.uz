@@ -5,7 +5,7 @@ function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null
 function svg(s){var d=el('div');d.innerHTML=s;return d.firstChild}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function fmt(x){return String(Math.round(x)).replace(/\B(?=(\d{3})+(?!\d))/g,' ')}
-var FANS={jh:['Jinoyat huquqi','#F5B83D'],dhn:['Davlat va huquq nazariyasi','#0E9F9A'],xoh:['Xalqaro ommaviy huquq','#F5C451'],kh:['Konstitutsiyaviy huquq','#F28B9C'],fh:['Fuqarolik huquqi','#D9D4CB'],mol:['Moliya huquqi','#10B981'],mul:['Mulk huquqi','#84CC16'],mh:['Mehnat huquqi','#F97316']};
+var FANS={jh:['Jinoyat huquqi','#F5B83D'],dhn:['Davlat va huquq nazariyasi','#12A27A'],xoh:['Xalqaro ommaviy huquq','#F5C451'],kh:['Konstitutsiyaviy huquq','#F28B9C'],fh:['Fuqarolik huquqi','#D9D4CB'],mol:['Moliya huquqi','#10B981'],mul:['Mulk huquqi','#84CC16'],mh:['Mehnat huquqi','#F97316']};
 var I={
  quiz:'<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4" rx="2" fill="currentColor"/><rect x="3" y="10" width="13" height="4" rx="2" fill="currentColor" opacity=".6"/><rect x="3" y="16" width="16" height="4" rx="2" fill="currentColor" opacity=".6"/></svg>',
  tasnif:'<svg viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="6" rx="1.5" fill="currentColor"/><path d="M3 12h5v9H3zM9.5 12h5v9h-5zM16 12h5v9h-5z" fill="currentColor" opacity=".6"/></svg>',
@@ -174,5 +174,5 @@ document.addEventListener('click',function(e){var t=e.target.closest('[data-go],
  if(d.ai!=null){var tq=($('aiq')||{}).value||'';wz.title=tq?tq.charAt(0).toUpperCase()+tq.slice(1):wz.title;var pool=D.filter(function(g){return g.fan==wz.fan&&g.type=='quiz'});var x=SNAP.games[(pool[0]||{}).id];if(x)wz.items=x.items.slice(0,4).map(function(q){return q.q});toast('Namuna: AI taklifi o‘rniga bankdan 4 savol tanlandi')}
  if(d.wtt)0;var tt2=$('wtt');if(tt2)wz.title=tt2.value;
  var y=scrollY;route();scrollTo(0,y)});
-try{if(localStorage.getItem('dy_theme')=='light')document.documentElement.dataset.theme='light'}catch(x){}
+/* 15.11: faqat qora tema */
 rerender();

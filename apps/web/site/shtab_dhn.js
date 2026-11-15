@@ -7,7 +7,7 @@ const dvC=p=>p==null?'var(--dim)':p>=80?'#3ddc97':p>=55?'#e8b84b':'#ff6b7a';
 const DV_COLS=[['name','Talaba',x=>x.name],['n','Yechgan',x=>x.n],['acc','Aniqlik',x=>x.acc??-1],['done','Mavzu ✓',x=>x.done],['level','Diagnostika',x=>x.dpct??-1],['mist','Xatolar',x=>x.mist],['bs','Blits (hafta)',x=>x.bs==null?-1:x.bs*1e6-(x.bms||0)]];
 
 async function renderDhn(el){el=el||$('dhn');DV.el=el;if(!DV.gr||!GROUPS.includes(DV.gr))DV.gr=GROUPS[0];
- el.innerHTML='<style>#dhn .dvHero{background:linear-gradient(135deg,#0E9F9A,#68635A)!important;border:0!important;color:#fff!important;box-shadow:0 5px 0 #59554D!important}#dhn .dvHero *{color:#fff}#dhn .dvHero .btn{background:#fff!important;color:#59554D!important;box-shadow:0 4px 0 rgba(0,0,0,.2)!important}</style>'+
+ el.innerHTML='<style>#dhn .dvHero{background:linear-gradient(135deg,#12A27A,#68635A)!important;border:0!important;color:#fff!important;box-shadow:0 5px 0 #59554D!important}#dhn .dvHero *{color:#fff}#dhn .dvHero .btn{background:#fff!important;color:#59554D!important;box-shadow:0 4px 0 rgba(0,0,0,.2)!important}</style>'+
   '<div class="glass card dvHero" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">'+
   '<div style="flex:1;min-width:240px"><div style="font-size:12px;letter-spacing:2px;font-weight:800;opacity:.85">DAVLAT VA HUQUQ NAZARIYASI</div><h2 style="margin:4px 0;color:#fff">🏛 DHN</h2>'+
   '<div style="font-size:13.5px;opacity:.9">450 savol · 15 mavzu · 150 kartochka. Talabalar DOYSE ilovasida «🏛 DHN» ni tanlaydi.</div></div>'+
