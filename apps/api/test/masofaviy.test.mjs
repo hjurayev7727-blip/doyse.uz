@@ -19,9 +19,17 @@ r = await A({ a: 'grp.masof', gr: '104' }); ok(r.ok && r.masof === 0, '104 belgi
 // ustoz yangi masofaviy guruh yaratadi — o'ziga biriktiriladi
 await A({ a: 'tch.set', name: 'Masofa Ustoz', groups: ['105'], pw: 'masofaparol5' });
 const L5 = await api({ a: 'login', pw: 'masofaparol5' }), T = o => api({ tok: L5.tok, ...o });
-r = await T({ a: 'grp.mnew', gr: 'm-1' }); ok(r.ok && r.gr === 'M-1' && r.masof === 1, 'yangi masofaviy guruh', r);
-r = await A({ a: 'grp.mnew', gr: 'M-1' }); ok(r.err === 'have', 'band nom', r);
-r = await A({ a: 'grp.mnew', gr: 'yomon nom!' }); ok(r.err === 'gr', 'noto‘g‘ri nom', r);
+// 15.11 (8-poll): ustoz guruhni SO'RAYDI (tugash sanasi bilan), admin tasdiqlaydi
+const UNTIL = new Date(Date.now() + 5 * 3600e3 + 30 * 864e5).toISOString().slice(0, 10);
+r = await T({ a: 'grp.mnew', gr: 'm-1' }); ok(r.err === 'until', 'tugash sanasisiz — rad', r);
+r = await T({ a: 'grp.mnew', gr: 'm-1', until: UNTIL }); ok(r.ok && r.gr === 'M-1' && r.pending === 1, 'ustoz — so‘rov yuborildi', r);
+r = await T({ a: 'grp.approve', gr: 'M-1' }); ok(r.err, 'ustoz o‘zi tasdiqlay olmaydi', r);
+r = await A({ a: 'grp.reqs' }); ok(r.ok && r.list.some(x => x.g === 'M-1' && x.until === UNTIL), 'admin so‘rovni ko‘radi', r);
+r = await A({ a: 'grp.approve', gr: 'M-1' }); ok(r.ok && r.gr === 'M-1' && r.masof === 1 && r.until === UNTIL, 'admin tasdiqladi — guruh ochildi', r);
+r = await A({ a: 'grp.reqs' }); ok(r.ok && !r.list.some(x => x.g === 'M-1'), 'so‘rov ro‘yxatdan chiqdi', r);
+r = await A({ a: 'grp.mnew', gr: 'M-1', until: UNTIL }); ok(r.err === 'have', 'band nom', r);
+r = await A({ a: 'grp.mnew', gr: 'yomon nom!', until: UNTIL }); ok(r.err === 'gr', 'noto‘g‘ri nom', r);
+r = await A({ a: 'grp.mnew', gr: 'XOH', until: UNTIL }); ok(r.err === 'gr', 'fan kodi — guruh emas', r);
 r = await T({ a: 'whoami' }); ok((r.groups || []).includes('M-1') && r.groups.includes('105'), 'ustozga biriktirildi', r);
 r = await A({ a: 'grp.masof', gr: 'M-1' }); ok(r.ok && r.masof === 1, 'M-1 — masofaviy', r);
 const TM = (await api({ a: 'teams', gr: 'M-1' })).teams || [];

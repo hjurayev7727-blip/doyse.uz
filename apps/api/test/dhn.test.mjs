@@ -151,7 +151,7 @@ r = await api({ a: 'dhn.cls.st', code: 'ZZZZZ', ...S1 }); ok(r.err === 'cls', 'n
 
 // «DHN» guruhi: sozlash + bugun QR orqali JH guruhiga yozilganlarni ko'chirish; yangi QR ro'yxati — faqat DHN
 r = await api({ a: 'dhn.setup', tok: TOK, dry: 1 });
-ok(r.ok && r.groups.includes('DHN') && r.moved.length === 2 && r.moved.every(x => x.gr === 'MEHMON'), 'sozlash: DHN guruhi, ko‘chiriladiganlar (sinov; v31: guruhsiz JH)', r);
+ok(r.ok && !r.groups.includes('DHN') && r.moved.length === 2 && r.moved.every(x => x.gr === 'MEHMON'), 'sozlash: DHN guruhi, ko‘chiriladiganlar (sinov; v31: guruhsiz JH)', r);
 r = await api({ a: 'dhn.home', ...S3 }); const s3prog = Object.values(r.prog).reduce((a, x) => a + x[0], 0);
 r = await api({ a: 'dhn.setup', tok: TOK }); ok(r.ok && r.moved.length === 2 && !r.skip.length, 'ko‘chirildi: 2 talaba', r);
 r = await api({ a: 'tg.auth', init: initData({ id: S3.tg, first_name: 'T' }) }); ok(r.ok && r.gr === 'DHN' && r.stok, 'ko‘chirilgan talaba — DHN guruhida', { gr: r.gr });

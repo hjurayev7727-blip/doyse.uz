@@ -244,7 +244,10 @@ Ustun «ustoz ham» — `scope.mjs` bo'yicha seminarchi ustoz ham chaqira oladi 
 |---|---|---|---|---|---|---|
 | Guruh taklif havolasi (yangilash) | `grp.link` | panel33.js, admin2.js | a31.mjs:106 | W | kv:jt_*,cfg_* | ustoz ham |
 | Guruh masofaviy rejimi | `grp.masof` | shtab.html, panel33.js | a31.mjs:114 | W | kv:cfg_* | ustoz ham |
-| Yangi masofaviy guruh yaratish | `grp.mnew` | panel33.js, admin2.js | a31.mjs:124 | W | kv:cfg_*,groups*,tch* | ustoz ham |
+| Yangi masofaviy guruh (admin — darhol; ustoz — so'rov) | `grp.mnew` | panel33.js, admin2.js | a31.mjs | W | kv:cfg_*,groups*,tch*,grq | ustoz ham; tugash sanasi (until) majburiy |
+| Guruh so'rovlari ro'yxati | `grp.reqs` | admin | a31.mjs | R | kv:grq | |
+| Guruh so'rovini tasdiqlash | `grp.approve` | admin | a31.mjs | W | kv:cfg_*,groups*,tch*,grq | |
+| Guruh so'rovini rad etish | `grp.reject` | admin | a31.mjs | W | kv:grq | |
 | Jamoa sig'imi (max a'zo) | `grp.tmax` | panel33.js | a31.mjs:136 | W | kv:cfg_* | ustoz ham |
 | Guruh a'zolari jamoa bo'yicha + so'rovlar | `mem.list` | panel33.js, admin2.js | a31.mjs:141 | R | kv | ustoz ham |
 | A'zoni jamoaga o'tkazish | `mem.team` | panel33.js | a31.mjs:151 | W | kv | ustoz ham |

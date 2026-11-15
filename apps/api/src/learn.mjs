@@ -21,7 +21,7 @@
 import { now, rnd, str, dayTK, miniUrl } from './util.mjs';
 import { QZ } from './quiz_data.mjs';
 import { fmtSrc } from './manba.mjs';
-import { Q, QA, STAGES, GROUPS, isMission, mnomOf, MNOM, localize, publicQuestion, normalizeAnswer, isCorrect, langOf } from './game.mjs';
+import { Q, QA, STAGES, GROUPS, isGroup, isMission, mnomOf, MNOM, localize, publicQuestion, normalizeAnswer, isCorrect, langOf } from './game.mjs';
 import { rng, shuf } from './gameq.mjs';
 import { pkOfName } from './mem.mjs';
 import { seenOrder, seenAdd } from './gameq.mjs';
@@ -358,7 +358,7 @@ async function weekDone(S, pk, t = now()) {
 // =====================================================================
 // ADMIN (shtab)
 // =====================================================================
-const grOk = g => GROUPS.includes(String(g || ''));
+const grOk = g => isGroup(String(g || ''));
 export const ADMIN_LEARN = {
   // Guruh bo'yicha vazifalar: kim bajardi / kim yo'q
   async 'hw.list'(S, b) {

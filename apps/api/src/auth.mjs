@@ -2,7 +2,7 @@
 // v9: xato urinishlar bloki IP bo'yicha (5 xato -> shu IP 15 daqiqa), umumiy zaxira blok
 //     (barcha IP lardan 1 soatda 30 xato -> 15 daqiqa). Tokenlar alohida qatorlarda (tk_<xesh>).
 import { now, sha, rnd } from './util.mjs';
-import { GROUPS } from './game.mjs';
+import { GROUPS, isGroup } from './game.mjs';
 
 const TOKEN_TTL = 12 * 3600e3, MAX_FAILS = 5, BLOCK_MS = 15 * 60e3;
 const G_WINDOW = 3600e3, G_MAX = 30;
@@ -163,7 +163,7 @@ export const ADMIN_AUTH = {
   async 'tch.list'(S) { return { ok: 1, list: (await S.get('tch', [])).map(({ s, h, ...x }) => ({ ...x, pw: h ? 1 : 0 })) }; },
   async 'tch.set'(S, b) {
     const L = await S.get('tch', []), name = String(b.name || '').trim().slice(0, 60);
-    const groups = [...new Set((Array.isArray(b.groups) ? b.groups : []).map(String).filter(g => GROUPS.includes(g)))];
+    const groups = [...new Set((Array.isArray(b.groups) ? b.groups : []).map(String).filter(g => isGroup(g)))];
     if (!name) return { err: 'name' }; if (!groups.length) return { err: 'groups' };
     let t = b.id ? L.find(x => x.id === b.id) : null;
     if (!t) { if (!pwValid(b.pw)) return { err: 'short' }; t = { id: rnd(8), at: now() }; L.push(t); }

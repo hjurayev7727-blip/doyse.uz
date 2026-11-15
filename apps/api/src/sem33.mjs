@@ -13,7 +13,7 @@ import { contestNudge } from './center.mjs';
 //      dars hisoboti (bot DM, panel), zaif mavzular xaritasi (mavzu × guruh), talabaga 1 bosishda maqtov/eslatma.
 import '../../web/site/score.js';
 import { now, rnd, sha, strML, dayTK, cleanSid } from './util.mjs';
-import { QA, DQA, STAGES, MNOM, GROUPS, publicQuestion, mnomOf, TIME_X } from './game.mjs';
+import { QA, DQA, STAGES, MNOM, GROUPS, SYS_GRS, publicQuestion, mnomOf, TIME_X } from './game.mjs';
 import { gameIds, tasnifSets, shuf, rng } from './gameq.mjs';
 import { OD_UNTIL } from './ochiq_dars.mjs';
 import { ARENAS, arenaOfFan, arenaOfGr } from './arena.mjs';
@@ -638,7 +638,7 @@ export const ADMIN_S33 = {
   },
   // 7) Zaif mavzular xaritasi: mavzu × guruh to'g'ri javob ulushi (oxirgi `days` kun seminarlari, log jadvalidan; 1 soat kesh)
   async 'sem.weak'(S, b) {
-    const au = b._au || {}, mine = au.admin ? GROUPS.filter(g => g !== 'MEHMON') : (au.groups || []);
+    const au = b._au || {}, mine = au.admin ? [...GROUPS, ...[...SYS_GRS].filter(g => g !== 'MEHMON')] : (au.groups || []);   // 15.11: fan seminarlari (DHN, XOH…) — tizim kodlari, ro'yxatda yo'q
     const G = mine.filter(g => !b.gr || g === String(b.gr)), days = Math.max(1, Math.min(60, Number(b.days) || 14));
     if (!G.length) return { err: 'role' };
     const ck = 'swk_' + (await sha(G.join(',') + '|' + days)).slice(0, 24), c = await S.get(ck);

@@ -16,7 +16,7 @@ let r = await api({ a: 'login', pw: 'testparol1' }); const TOK = r.tok; ok(TOK, 
 const A = o => api({ tok: TOK, ...o });
 
 // --- 1. guruhlar dinamik ---
-r = await api({ a: 'groups' }); ok(r.groups?.join() === '105,104,103,MEHMON', 'standart guruhlar (v31: MEHMON — JH umumiy kodi doim bor)', r);
+r = await api({ a: 'groups' }); ok(r.groups?.join() === '105,104,103', 'standart guruhlar (15.11: MEHMON, fanlar — tizim kodi, ro‘yxatda emas)', r);
 r = await A({ a: 'groups.set', list: ['105', '104', '103', '201-A', '<x>'] }); ok(r.ok && r.groups.join() === '105,104,103,201-A', 'groups.set (yaroqsiz nom tashlanadi)', r);
 r = await api({ a: 'init' }); ok(r.groups.includes('201-A'), 'init groups', r);
 r = await api({ a: 'teams', gr: '201-A' }); ok(r.ok && r.teams.length === 5, 'yangi guruh jamoalari', r);

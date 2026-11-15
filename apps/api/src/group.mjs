@@ -1,6 +1,6 @@
 // Guruh sozlamalari (jamoalar, ochiq missiyalar), liga, arxiv, talaba progressi.
 import { now, sha, str, cleanTeam, normName, uniq, rateOk, sanitizeBlob } from './util.mjs';
-import { stageCounts, langOf, GROUPS, GROUP_RE, DEFAULT_TEAMS, isGroup, isMission, isOpenItem, openEvidenceIds, evidenceDocs, bankFor, bankAll } from './game.mjs';
+import { stageCounts, langOf, GROUPS, GROUP_RE, DEFAULT_TEAMS, SYS_GRS, isGroup, isMission, isOpenItem, openEvidenceIds, evidenceDocs, bankFor, bankAll } from './game.mjs';
 import { openRoomOf, notify } from './room.mjs';
 import { canonName } from './names.mjs';
 import { stokGet } from './stok.mjs';
@@ -224,7 +224,7 @@ export const ADMIN_GROUP = {
 
   // v10: guruhlar ro'yxatini o'zgartirish (qo'shish/olib tashlash/tartib). Olib tashlangan guruh ma'lumotlari o'chmaydi.
   async 'groups.set'(S, b) {
-    const list = [...new Set((Array.isArray(b.list) ? b.list : []).map(x => String(x).trim()).filter(x => GROUP_RE.test(x)))].slice(0, 30);
+    const list = [...new Set((Array.isArray(b.list) ? b.list : []).map(x => String(x).trim()).filter(x => GROUP_RE.test(x) && !SYS_GRS.has(x)))].slice(0, 30);   // 15.11: fanlar/MEHMON/DHN — guruh emas
     if (!list.length) return { err: 'list' };
     await S.set('groups', list);
     GROUPS.splice(0, GROUPS.length, ...list);

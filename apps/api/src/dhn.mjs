@@ -144,12 +144,11 @@ export async function dhnAutoSetup(S) {
   try { const r = await ADMIN_DHN['dhn.setup'](S, {}); await S.set('dhn_setup_v1', { ts: now(), moved: r.moved, skip: r.skip }); } catch (e) { console.error('dhnAutoSetup', e?.stack || e); }
 }
 
-// Yangi arena fanlari (XOH, KH, FH): admin ochgan (kv fanlar) va banki bor fan uchun guruh avtomatik yaratiladi (1 jamoa, cfg.fan). Har isolate da bir marta tekshiriladi.
+// Yangi arena fanlari (XOH, KH, FH): admin ochgan (kv fanlar) va banki bor fan uchun cfg_<GR> (1 jamoa, cfg.fan) — 15.11: guruhlar ro'yxatiga QO'SHILMAYDI (tizim kodi, SYS_GRS). Har isolate da bir marta tekshiriladi.
 export async function arenaAutoSetup(S) {
   const on = (await S.get('fanlar')) || {};
   for (const A of Object.values(ARENA)) {
     if (A.id === 'dhn' || !A.Q.length || !['open', 'test'].includes(on[A.id]?.st || A.st) || globalThis['__ar_' + A.id]) continue;   // A.st — kodda ochiq fan (14.11)
-    const list = GROUPS.slice(); if (!list.includes(A.gr)) { list.push(A.gr); await S.set('groups', list); GROUPS.splice(0, GROUPS.length, ...list); }
     const cfg = await groupCfg(S, A.gr);
     if (JSON.stringify(cfg.teams) !== JSON.stringify([A.gr]) || cfg.fan !== A.id) { cfg.teams = [A.gr]; cfg.fan = A.id; await S.set('cfg_' + A.gr, cfg); }
     globalThis['__ar_' + A.id] = 1;
@@ -276,7 +275,6 @@ export const ADMIN_DHN = {
   // Bir martalik sozlash (faqat admin): «DHN» guruhi (1 jamoa) + bugun Sinf Blitsi orqali JH guruhlariga yozilganlarni DHN ga ko'chirish
   async 'dhn.setup'(S, b) {
     if (b._au && !b._au.admin) return { err: 'role' };
-    const list = GROUPS.slice(); if (!list.includes(DHN_GR)) { list.push(DHN_GR); await S.set('groups', list); GROUPS.splice(0, GROUPS.length, ...list); }
     const cfg = await groupCfg(S, DHN_GR); if (JSON.stringify(cfg.teams) !== JSON.stringify([DHN_GR])) { cfg.teams = [DHN_GR]; await S.set('cfg_' + DHN_GR, cfg); }
     const since = Number(b.since) || (now() - 24 * 3600e3), L = ((await S.get('dhcl')) || []).filter(x => x.ts >= since), moved = [], skip = [];
     for (const x of L) {

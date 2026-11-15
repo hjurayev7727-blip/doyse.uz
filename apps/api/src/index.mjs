@@ -69,7 +69,7 @@ import { PUBLIC_GAMES } from './games.mjs';   // v30: fan o'yinlari (docs/QARORL
 import { ADMIN_SHTAB21, PUBLIC_SHTAB21, logAdmin } from './shtab21.mjs';   // v21: ommaviy xabar, jurnal, shikoyatlar
 import { ADMIN_PANEL } from './panel.mjs';
 import { adminCall } from './admingw.mjs';   // 15.11: admin.doyse.uz yagona kirishi
-import { PUBLIC_A31, ADMIN_A31 } from './a31.mjs';   // v31: a'zolik
+import { PUBLIC_A31, ADMIN_A31, grpExpire } from './a31.mjs';   // v31: a'zolik
 import { PUBLIC_G31, ADMIN_G31, newsHourly } from './g31.mjs';   // v32: o'yinlar, yangilik qoralamalari   // v22: telefon paneli (Admin / Ustoz), «Talaba ko'zi»
 import { PUBLIC_DOSKA, ADMIN_DOSKA, dkGate } from './doska.mjs';   // 09.10: Doska (proyektor) — juftlash, pult; v33: QR — faqat ko'rish kaliti
 import { PUBLIC_S33, ADMIN_S33 } from './sem33.mjs';
@@ -293,7 +293,7 @@ const app = {
         try { if (env.APP_URL === 'https://doyse.uz' && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'roster_v2'").first())) await runV2(S, false); } catch (e) { console.error('roster_v2', e?.stack || e); await logErr(S, 'roster_v2', e); }
         // 05.10 — 105 ro'yxati bo'yicha bir martalik tartiblash (o'qituvchi tasdiqlagan; nusxada sinalgan)
         try { if (env.APP_URL === 'https://doyse.uz' && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'roster105_v1'").first()) && (await S.db.prepare("INSERT OR IGNORE INTO kv (k, v) VALUES ('roster105_v1', ?)").bind(String(Date.now())).run()).meta.changes) await S.set('roster105_rep', await rosterApply(S, PLAN105, false)); } catch (e) { console.error('roster105', e?.stack || e); await logErr(S, 'roster105', e); }   // dushanba 09:00 o'tib ketgan bo'lsa — qayta (haftada bir marta)
-        for (const [k, f] of [['grow', growHourly], ['engage', engageHourly], ['news', newsHourly], ['contest', contestHourly], ['learn', learnHourly], ['retain', retainHourly], ['teacher', teacherDaily], ['ham', hamDaily], ['dhngp', dhnGroupPosts], ['dhn', dhnAutoSetup], ['arena', arenaAutoSetup], ['v33', v33Hourly]]) { try { await f(S); } catch (e) { console.error(k, e?.stack || e); } }
+        for (const [k, f] of [['grow', growHourly], ['engage', engageHourly], ['news', newsHourly], ['contest', contestHourly], ['learn', learnHourly], ['retain', retainHourly], ['teacher', teacherDaily], ['ham', hamDaily], ['dhngp', dhnGroupPosts], ['dhn', dhnAutoSetup], ['arena', arenaAutoSetup], ['grpExp', grpExpire], ['v33', v33Hourly]]) { try { await f(S); } catch (e) { console.error(k, e?.stack || e); } }
       }
     };
     ctx.waitUntil(job().catch(e => Promise.all([logErr(S, 'cron', e), xatoTg(env, 'cron', event.cron, e)])));

@@ -1,6 +1,6 @@
 // v9: xizmat amallari — zaxira (eksport/import), kunlik snapshotlar, server holati va taxminiy statistika.
 import { now, dayTK, sanitizeBlob } from './util.mjs';
-import { GROUPS, GROUP_RE, loadGroups } from './game.mjs';
+import { GROUPS, GROUP_RE, isGroup, loadGroups } from './game.mjs';
 import { tgErr, dailyTg } from './tg.mjs';
 import { PUBLIC_FAN } from './fan.mjs';
 import { planOf } from './premium.mjs';
@@ -136,12 +136,12 @@ export const ADMIN_OPS = {
       }
       for (const r of rows) {
         const [k, v] = Array.isArray(r) ? r : [];
-        if (!/^(cfg|lg)_[0-9A-Za-z-]{1,12}$/.test(String(k)) || !GROUPS.includes(String(k).slice(String(k).indexOf('_') + 1)) || !v || typeof v !== 'object') continue;
+        if (!/^(cfg|lg)_[0-9A-Za-z-]{1,12}$/.test(String(k)) || !isGroup(String(k).slice(String(k).indexOf('_') + 1)) || !v || typeof v !== 'object') continue;
         st.push(S.db.prepare('INSERT INTO kv (k, v) VALUES (?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v').bind(k, J(v)));
       }
     } else if (part === 'arch') {
       for (const r of rows) {
-        if (!r || !r.json || typeof r.json !== 'object' || !GROUPS.includes(String(r.gr))) continue;
+        if (!r || !r.json || typeof r.json !== 'object' || !isGroup(String(r.gr))) continue;
         const id = String(r.id || '').replace(/[^A-Za-z0-9_]/g, '').slice(0, 40), json = J(r.json);
         if (!id || json.length > 90000) continue;
         st.push(S.db.prepare('INSERT OR REPLACE INTO arch (id, gr, ts, json) VALUES (?, ?, ?, ?)').bind(id, String(r.gr), Number(r.ts) || 0, json));

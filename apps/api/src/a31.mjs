@@ -2,7 +2,7 @@
 // ismni bir marta tuzatish (#22). Ustoz/admin: havola + «Yangi havola» (#26), jamoa maksimal soni (#29), jamoaga o'tkazish (#28),
 // guruhdan chiqarish va boshqa guruhga o'tish so'rovini tasdiqlash (#25), guruhsizni guruhga qo'shish (#38), akkaunt ko'chirish (#36).
 import { now, rnd, rateOk } from './util.mjs';
-import { isGroup, GROUPS, GROUP_RE, DEFAULT_TEAMS } from './game.mjs';
+import { isGroup, GROUPS, GROUP_RE, DEFAULT_TEAMS, SYS_GRS } from './game.mjs';
 import { groupCfg } from './group.mjs';
 import { canonName, similar } from './names.mjs';
 import { checkInitData, getUser, learner, saveUser } from './tg.mjs';
@@ -14,6 +14,25 @@ import { groupActivity } from './activity.mjs';
 import { isAdminTg } from './auth.mjs';
 import { fioClean, fioNeed, fioSet, fioUsed } from './fio.mjs';
 import { walletMove } from './hamyon.mjs';
+
+const dayTKs = (add = 0) => new Date(Date.now() + 5 * 3600e3 + add).toISOString().slice(0, 10);
+async function grpCreate(S, g, until, tid) {
+  if (GROUPS.includes(g) || await S.get('cfg_' + g)) return { err: 'have' };
+  const st = (await S.get('groups', null)) || GROUPS.slice();
+  if (st.length >= 30) return { err: 'max' };
+  await S.set('cfg_' + g, { teams: DEFAULT_TEAMS.slice(), open: [], masof: true, until });
+  await S.set('groups', [...st, g]); if (!GROUPS.includes(g)) GROUPS.push(g);
+  if (tid) { const T = await S.get('tch', []), t = T.find(x => x.id === tid); if (t) { t.groups = [...new Set([...(t.groups || []), g])]; await S.set('tch', T); } }
+  return { ok: 1, gr: g, masof: 1, until };
+}
+// Soatlik cron: tugash sanasi (cfg.until) o'tgan guruh ro'yxatdan chiqadi; cfg_/lg_ qoladi (arxiv). 103–105 da until yo'q — tegilmaydi.
+export async function grpExpire(S) {
+  const st = (await S.get('groups', null)); if (!Array.isArray(st)) return;
+  await S.load(st.map(g => 'cfg_' + g));
+  const d = dayTKs(), keep = [];
+  for (const g of st) { const c = await S.get('cfg_' + g); if (!(c?.until && c.until < d)) keep.push(g); }
+  if (keep.length !== st.length && keep.length) { await S.set('groups', keep); GROUPS.splice(0, GROUPS.length, ...keep.filter(x => !SYS_GRS.has(x))); }
+}
 
 const botName = env => env?.BOT_USERNAME || 'doyse_uz_bot';
 const msg = (chat, text, kb) => ({ m: 'sendMessage', p: { chat_id: chat, text, parse_mode: 'HTML', disable_web_page_preview: true, ...(kb ? { reply_markup: kb } : {}) } });
@@ -120,18 +139,33 @@ export const ADMIN_A31 = {
     }
     return { ok: 1, gr: g, masof: c.masof ? 1 : 0 };
   },
-  // Yangi masofaviy guruh: guruhlar ro'yxatiga qo'shiladi, ustozga biriktiriladi; talabalar yo'q, ro'yxat bo'sh
+  // 15.11 (8-poll): yangi masofaviy guruh — admin darhol ochadi; ustoz SO'RAYDI (kv grq), admin tasdiqlaydi. Har guruhda tugash sanasi (until):
+  // shu sanadan keyin guruh ro'yxatdan avtomatik chiqadi (grpExpire, soatlik cron), ma'lumoti (cfg_) qoladi.
   async 'grp.mnew'(S, b) {
-    const g = String(b.gr || '').trim().toUpperCase();
-    if (!GROUP_RE.test(g)) return { err: 'gr' };
+    const g = String(b.gr || '').trim().toUpperCase(), until = String(b.until || '').slice(0, 10), au = b._au;
+    if (!GROUP_RE.test(g) || SYS_GRS.has(g)) return { err: 'gr' };
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(until) || until <= dayTKs() || until > dayTKs(366 * 864e5)) return { err: 'until' };
     if (GROUPS.includes(g) || await S.get('cfg_' + g)) return { err: 'have' };
-    const st = (await S.get('groups', null)) || GROUPS.filter(x => x !== 'MEHMON');
-    if (st.length >= 30) return { err: 'max' };
-    await S.set('cfg_' + g, { teams: DEFAULT_TEAMS.slice(), open: [], masof: true });
-    await S.set('groups', [...st, g]); if (!GROUPS.includes(g)) GROUPS.push(g);
-    const au = b._au;
-    if (au && !au.admin && au.t) { const T = await S.get('tch', []), t = T.find(x => x.id === au.t); if (t) { t.groups = [...new Set([...(t.groups || []), g])]; await S.set('tch', T); } }
-    return { ok: 1, gr: g, masof: 1 };
+    if (au && !au.admin) {
+      const Q = (await S.get('grq', [])) || [];
+      if (Q.some(x => x.g === g)) return { err: 'have' };
+      if (Q.length >= 20) return { err: 'max' };
+      await S.set('grq', [...Q, { g, until, t: au.t || '', name: au.name || '', ts: now() }]);
+      return { ok: 1, gr: g, pending: 1 };
+    }
+    return grpCreate(S, g, until, null);
+  },
+  async 'grp.reqs'(S) { return { ok: 1, list: (await S.get('grq', [])) || [] }; },
+  async 'grp.approve'(S, b) {
+    const g = String(b.gr || '').toUpperCase(), Q = (await S.get('grq', [])) || [], r = Q.find(x => x.g === g); if (!r) return { err: 'req' };
+    const out = await grpCreate(S, g, r.until, r.t);
+    if (out.ok || out.err === 'have') await S.set('grq', Q.filter(x => x.g !== g));
+    return out;
+  },
+  async 'grp.reject'(S, b) {
+    const g = String(b.gr || '').toUpperCase(), Q = (await S.get('grq', [])) || [];
+    if (!Q.some(x => x.g === g)) return { err: 'req' };
+    await S.set('grq', Q.filter(x => x.g !== g)); return { ok: 1 };
   },
   async 'grp.tmax'(S, b) {
     const g = g0(b); if (!g) return { err: 'gr' };

@@ -3,7 +3,7 @@
 import { now, rateOk } from './util.mjs';
 import { rng, shuf } from './gameq.mjs';
 import { whoAuth } from './premium.mjs';
-import { GROUPS, quizSec } from './game.mjs';
+import { GROUPS, isGroup, quizSec } from './game.mjs';
 import { DQ } from './darslik_data.mjs';
 
 const kvRange = async (S, pre) => (await S.db.prepare('SELECT k, v FROM kv WHERE k >= ? AND k < ?').bind(pre, pre + '￿').all()).results;
@@ -14,7 +14,7 @@ const nameOf = pk => String(pk || '').split(':').slice(2).join(':');
 
 export const ADMIN_QVZ = {
   async 'qvz.new'(S, b) {
-    const gr = String(b.gr || ''); if (!GROUPS.includes(gr)) return { err: 'gr' };
+    const gr = String(b.gr || ''); if (!isGroup(gr)) return { err: 'gr' };
     const ts = [...new Set((Array.isArray(b.ts) ? b.ts : []).map(String).filter(t => TS.has(t)))].sort().slice(0, 10); if (!ts.length) return { err: 'ts' };
     const n = Math.max(10, Math.min(60, Math.round(Number(b.n) || 10))), until = Number(b.until) || 0;
     if (until < now() + 600e3 || until > now() + 31 * 864e5) return { err: 'until' };
@@ -23,12 +23,12 @@ export const ADMIN_QVZ = {
     return { ok: 1, item: it };
   },
   async 'qvz.list'(S, b) {   // ustoz: vazifalar va natijalar (eng yaxshi, urinishlar)
-    const gr = String(b.gr || ''); if (!GROUPS.includes(gr)) return { err: 'gr' };
+    const gr = String(b.gr || ''); if (!isGroup(gr)) return { err: 'gr' };
     const L = (await items(S, gr)).slice(0, 10);
     for (const it of L) it.rows = (await kvRange(S, 'qvr_' + it.id + '_')).map(r => ({ pk: r.k.slice(5 + it.id.length), ...parse(r.v) })).map(x => ({ name: nameOf(x.pk), best: x.best, n: x.n, tries: x.tries })).sort((a, c) => c.best - a.best);
     return { ok: 1, list: L };
   },
-  async 'qvz.del'(S, b) { const gr = String(b.gr || ''); if (!GROUPS.includes(gr)) return { err: 'gr' }; await S.del('qvz_' + gr + '_' + String(b.id || '')); return { ok: 1 }; }
+  async 'qvz.del'(S, b) { const gr = String(b.gr || ''); if (!isGroup(gr)) return { err: 'gr' }; await S.del('qvz_' + gr + '_' + String(b.id || '')); return { ok: 1 }; }
 };
 
 export const PUBLIC_QVZ = {

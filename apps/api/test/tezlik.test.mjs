@@ -13,9 +13,9 @@ let pass = 0; const fails = [];
 const ok = (c, m, x) => c ? pass++ : fails.push(m + (x !== undefined ? ' :: ' + JSON.stringify(x).slice(0, 400) : ''));
 
 // 1) GROUPS: 60 s ichida D1 qayta o'qilmaydi; force — o'qiydi
-let reads = 0; const G = { get: async () => { reads++; return ['105', 'X1']; } };
+let reads = 0; const G = { load: async () => { reads++; }, get: async k => k === 'groups' ? ['105', 'X1'] : null };
 await loadGroups(G, true); await loadGroups(G); await loadGroups(G);
-ok(reads === 1 && GROUPS.join() === '105,X1,MEHMON', 'loadGroups — kesh (1 o‘qish)', { reads, g: GROUPS });
+ok(reads === 1 && GROUPS.join() === '105,X1', 'loadGroups — kesh (1 o‘qish; 15.11: MEHMON ro‘yxatda emas)', { reads, g: GROUPS });
 await loadGroups(G, true); ok(reads === 2, 'loadGroups(S, true) — majburiy o‘qish', reads);
 
 // 2) me.stats: soxta D1 (node:sqlite) — borib-kelishlar sanaladi

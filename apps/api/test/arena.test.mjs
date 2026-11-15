@@ -21,12 +21,12 @@ r = await A({ a: 'fan.open', fan: 'yoq', on: 1 }); ok(r.err === 'fan', 'noma’l
 // «Faqat menga» (sinov): guruh bor, lekin talabaga ko'rinmaydi va qo'shilib bo'lmaydi; «Talaba ko'zi» uni ko'radi
 { const I0 = initData({ id: 899000001, first_name: 'T' });
   await api({ a: 'tg.reg', init: I0, gr: '105', name: 'Sinovchi Tester', fresh: 1 });
-  let t = await A({ a: 'fan.open', fan: 'mul', test: 1 }); ok(t.ok && t.st === 'test' && t.groups.includes('MUL'), 'sinov: MUL guruhi yaratildi', t);
+  let t = await A({ a: 'fan.open', fan: 'mul', test: 1 }); ok(t.ok && t.st === 'test' && !t.groups.includes('MUL'), 'sinov: MUL ochildi, guruhlar ro‘yxatiga qo‘shilmadi (15.11)', t);
   t = await api({ a: 'groups' }); ok(t.ok && !t.groups.includes('MUL'), 'sinov: ommaviy guruhlar ro‘yxatida yo‘q', t.groups);
   t = await api({ a: 'fan.list', init: I0 }); ok(t.fans.find(f => f.id === 'mul').st === 'soon' && !t.groups?.mul, 'sinov: talabaga «tez kunda»', t.fans.find(f => f.id === 'mul'));
   t = await api({ a: 'fan.join', init: I0, gr: 'MUL' }); ok(t.err, 'sinov: talaba qo‘shila olmaydi', t);
   t = await A({ a: 'ko.start', gr: 'MUL', tier: 'p' }); ok(t.ok, 'sinov: admin «Talaba ko‘zi» bilan ochadi', t);
-  const k = await api({ a: 'groups', stok: t.stok }); ok(k.groups.includes('MUL'), 'sinov: «Talaba ko‘zi»da guruh ko‘rinadi', k.groups);
+  const k = await api({ a: 'groups', stok: t.stok }); ok(!k.groups.includes('MUL'), 'sinov: fan — guruh emas, «Talaba ko‘zi»da ham ro‘yxatda yo‘q (15.11)', k.groups);
   t = await api({ a: 'dhn.home', stok: t.stok }); ok(t.ok && t.fan === 'mul' && t.topics.length === 10, 'sinov: admin Mulk huquqi arenasini ko‘radi', t.err);
   t = await A({ a: 'fan.open', fan: 'mul', on: 0 }); ok(t.ok && t.st === 'soon', 'sinov: yopildi', t); }
 let n = 0;

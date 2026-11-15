@@ -1,8 +1,8 @@
 # Admin v3: ekran → amal jadvali
-YASALGAN — `node apps/admin/scripts/ekranlar.mjs` (qo'lda tahrirlamang). Jami 291 amal: ekranda 209, ustoz dars vositasi (faqat zaxira) 30, faqat zaxira 52.
+YASALGAN — `node apps/admin/scripts/ekranlar.mjs` (qo'lda tahrirlamang). Jami 294 amal: ekranda 212, ustoz dars vositasi (faqat zaxira) 30, faqat zaxira 52.
 Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar» → umumiy forma (`/amal/<tomon>/<amal>`) orqali ishlaydi (tasdiq oynasi + jurnal bilan).
 
-## Ekranlarda (209)
+## Ekranlarda (212)
 | Tomon | Amal | Nima | Turi | Ekran |
 |---|---|---|---|---|
 | A+ | `r.bottexts` | Bot matnlari | ko'rish | Sozlamalar va matnlar |
@@ -106,9 +106,12 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `stud.nudge` | Talabaga maqtov/eslatma (bot DM) | o'zgartiradi | Odam kartasi, Odamlar |
 | DOYSE | `adm.groups` | Guruhlar ro'yxati | ko'rish | Odamlar: yon panel, Odamlar, Seminar va pult / Doska, Odam kartasi |
 | DOYSE | `cfg` | Barcha guruhlar sozlamasi (jamoa, missiya, liga, jonli xona) | ko'rish | Guruhlar va ustozlar, Statistika, Xabarlar |
+| DOYSE | `grp.approve` | Guruh so'rovini tasdiqlash | o'zgartiradi | Guruhlar va ustozlar |
 | DOYSE | `grp.link` | Guruh taklif havolasi (yangilash) | o'zgartiradi | Guruhlar va ustozlar |
 | DOYSE | `grp.masof` | Guruh masofaviy rejimi | o'zgartiradi | Guruhlar va ustozlar |
-| DOYSE | `grp.mnew` | Yangi masofaviy guruh yaratish | o'zgartiradi | Guruhlar va ustozlar |
+| DOYSE | `grp.mnew` | Yangi masofaviy guruh (admin — darhol; ustoz — so'rov) | o'zgartiradi | Guruhlar va ustozlar |
+| DOYSE | `grp.reject` | Guruh so'rovini rad etish | o'zgartiradi | Guruhlar va ustozlar |
+| DOYSE | `grp.reqs` | Guruh so'rovlari ro'yxati | ko'rish | Guruhlar va ustozlar |
 | DOYSE | `grp.tmax` | Jamoa sig'imi (max a'zo) | o'zgartiradi | Guruhlar va ustozlar |
 | DOYSE | `mem.add` | Talabani guruh/jamoaga qo'shish | o'zgartiradi | Odamlar: yon panel, Odam kartasi, Guruhlar va ustozlar |
 | DOYSE | `mem.jreq` | Havola orqali kirish so'rovini hal qilish | o'zgartiradi | Guruhlar va ustozlar, Bosh sahifa / To'lovlar |

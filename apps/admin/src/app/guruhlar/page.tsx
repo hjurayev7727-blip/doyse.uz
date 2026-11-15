@@ -25,14 +25,14 @@ export default async function Guruhlar({ searchParams }: { searchParams: Promise
 }
 
 async function Doyse({ g }: { g?: string }) {
-  const cfg = await read("doyse", "cfg");
+  const [cfg, rq] = await Promise.all([read("doyse", "cfg"), read("doyse", "grp.reqs")]);
   const groups = Object.entries((cfg.groups as Record<string, R> | undefined) ?? {}).filter(([k]) => k !== "MEHMON").map(([gr, c]) => ({ gr, ...c }) as R);
   const cur = g && groups.some((x) => x.gr === g) ? g : null;
   return (
     <>
       <ListCard title="Guruhlar" side="doyse" rows={cfg.err ? undefined : groups} a={cfg.err ? "cfg" : undefined} pick={() => []} empty="Guruh yo'q."
         top={[{ side: "doyse", a: "grp.mnew", label: "Yangi masofaviy guruh", kind: "p", title: "Yangi masofaviy guruh", danger: XAVF.yoz,
-          fields: [{ k: "gr", label: "Guruh kodi", hint: "lotin harf/raqam, masalan: M5" }], after: { guruh: "{gr}", rejim: "masofaviy" } }]}
+          fields: [{ k: "gr", label: "Guruh kodi", hint: "lotin harf/raqam, masalan: M5" }, { k: "until", label: "Kurs tugash sanasi", hint: "YYYY-OO-KK, masalan 2026-12-31 — shu kundan keyin guruh ro'yxatdan chiqadi" }], after: { guruh: "{gr}", rejim: "masofaviy", tugash: "{until}" } }]}
         cols={[
           { k: "gr", t: "Guruh", v: (r) => <Link href={`/guruhlar?g=${s(r.gr)}`}><b>{grName(s(r.gr))}</b></Link> },
           { k: "teams", t: "Jamoalar", v: (r) => ((r.teams as string[] | undefined) ?? []).join(", ") || "—" },
@@ -44,6 +44,19 @@ async function Doyse({ g }: { g?: string }) {
           return [
             { side: "doyse", a: "plan.free", label: r.free ? "Bepulni o'chir" : "Bepul qil", title: `${grName(gr)}: bepul rejim`, form: { gr, free: r.free ? "0" : "1" }, danger: XAVF.yoz, before: { bepul: yoq(r.free) }, after: { bepul: yoq(!r.free) } },
             { side: "doyse", a: "plan.ponly", label: r.ponly ? "Hammaga och" : "Faqat Premium", title: `${grName(gr)}: faqat Premium`, form: { gr, on: r.ponly ? "0" : "1" }, danger: XAVF.yoz, before: { faqat_premium: yoq(r.ponly) }, after: { faqat_premium: yoq(!r.ponly) } },
+          ];
+        }} />
+      {/* 15.11 (8-poll): ustozlar guruhni so'raydi — egasi tasdiqlaydi; tasdiqlangan guruh tugash sanasigacha yashaydi */}
+      <ListCard title="Guruh so'rovlari (ustozlardan)" side="doyse" rows={rq.err ? undefined : rowsOf(rq, "list")} a={rq.err ? "grp.reqs" : undefined} pick={() => []} empty="So'rov yo'q."
+        cols={[
+          { k: "g", t: "Guruh", v: (r) => <b>{s(r.g)}</b> }, { k: "name", t: "Ustoz", v: (r) => s(r.name) || "—" },
+          { k: "until", t: "Tugash sanasi", v: (r) => s(r.until) }, { k: "ts", t: "So'ralgan", v: (r) => kun(r.ts as number) },
+        ]}
+        acts={(r) => {
+          const gr = s(r.g);
+          return [
+            { side: "doyse", a: "grp.approve", label: "Tasdiqlash", title: `${gr} guruhini ochish`, form: { gr }, danger: XAVF.yoz, after: { guruh: gr, tugash: s(r.until) } },
+            { side: "doyse", a: "grp.reject", label: "Rad etish", title: `${gr} so'rovini rad etish`, form: { gr }, danger: XAVF.yoz, after: { sorov: "o'chiriladi" } },
           ];
         }} />
       {cur ? <DoyseGroup gr={cur} /> : <p className="note">Guruh nomini bosing — a&apos;zolar, jamoalar, so&apos;rovlar va taklif havolasi ochiladi.</p>}

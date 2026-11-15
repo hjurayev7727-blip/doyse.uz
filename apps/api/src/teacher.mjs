@@ -329,7 +329,7 @@ export async function myGroups(S, u) {
   if (u?.r === 't') return GROUPS.slice();
   let tid = ''; try { tid = JSON.parse(u?.opt || '{}').tid || ''; } catch {}
   const T = (await S.get('tch', [])).find(x => x.id === tid && x.on !== 0);
-  return T ? (T.groups || []).map(String).filter(g => GROUPS.includes(g)) : [];
+  return T ? (T.groups || []).map(String).filter(g => isGroup(g)) : [];
 }
 async function groupsKb(S, u) {
   const live = [], G = await myGroups(S, u);

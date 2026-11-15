@@ -5,7 +5,7 @@ import { TR } from './data_tr.mjs';
 import { MANBA } from './manba_data.mjs';
 import { fmtSrc } from './manba.mjs';
 import { GQ, rng, shuf } from './gameq.mjs';
-import { ARENAS, arenaOfMid } from './arena.mjs';
+import { ARENAS, ARENA_GRS, arenaOfMid } from './arena.mjs';
 import { DQ } from './darslik_data.mjs';
 import { OD } from './ochiq_dars.mjs';
 import { SZ, PAIRS } from './data_sz.mjs';
@@ -27,9 +27,8 @@ export async function loadGroups(S, force = false) {
   const g = await S.get('groups', null);
   setBotTexts(await S.get('txt_bot', null));
   groupsT = Date.now();
-  const list = Array.isArray(g) ? g.map(String).filter(x => GROUP_RE.test(x)) : [];
+  const list = Array.isArray(g) ? g.map(String).filter(x => GROUP_RE.test(x) && !SYS_GRS.has(x)) : [];
   GROUPS.splice(0, GROUPS.length, ...(list.length ? list : DEFAULT_GROUPS));
-  if (!GROUPS.includes('MEHMON')) GROUPS.push('MEHMON');   // v31: Jinoyat huquqi fanining umumiy (guruhsiz) kodi — har doim bor
   return GROUPS;
 }
 export const DEFAULT_TEAMS = ['BAYT', 'LOGOS', 'SIGMA', 'QALQON', 'AMID'];
@@ -84,7 +83,9 @@ const TOPN = { uz: n => n + '-mavzu. ', ru: n => 'Тема ' + n + '. ', en: n =
 export const MNOM = Object.fromEntries(Object.entries(TOPICS).map(([k, v]) => [k, TOPN.uz(Number(k.slice(1))) + v.uz]));
 for (const A of ARENAS) { for (const [k, v] of Object.entries(A.T)) MNOM[k] = A.short + ' ' + TOPN.uz(Number(k.slice(1))) + v; MNOM[A.p + 'mx'] = A.short + ' · o‘tilgan mavzular'; }
 
-export const isGroup = g => GROUPS.includes(g);
+// 15.11 (8-poll): fanlar, MEHMON, DHN — tizim kodlari: ro'yxatda (GROUPS) yo'q, cron/ro'yxatlar ularni aylanmaydi, lekin kod sifatida haqiqiy
+export const SYS_GRS = new Set([...ARENA_GRS, 'MEHMON', 'DHN']);
+export const isGroup = g => GROUPS.includes(g) || SYS_GRS.has(g);
 export const isMission = m => /^m(0[1-9]|1[0-5])$/.test(String(m));
 export const isEvidence = x => /^m(0[1-9]|1[0-5])e[1-4]$/.test(String(x));
 // Ochiq element: missiya ("m03") yoki alohida dalil ("ev:m03e2")

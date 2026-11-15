@@ -534,7 +534,7 @@ async function tchRequest(S, env, u, chat, from) {
 }
 export async function tchAdd(S, env, tg, groups, name) {
   const u = await getUser(S, tg); if (!u) return { err: 'none' };
-  groups = [...new Set((groups || []).map(String).filter(g => GROUPS.includes(g)))]; if (!groups.length) return { err: 'groups' };
+  groups = [...new Set((groups || []).map(String).filter(g => isGroup(g)))]; if (!groups.length) return { err: 'groups' };
   const L = await S.get('tch', []), T = { id: rnd(8), name: String(name || u.name || 'Ustoz').slice(0, 60), groups, at: now(), on: 1, tg };
   L.push(T); await S.set('tch', L);
   if (u.pk) await stokDropFor(S, tg);
