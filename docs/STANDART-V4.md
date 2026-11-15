@@ -71,8 +71,13 @@ Mashq tabi: tepada fan progress halqasi (N/15 mavzu, yulduzlar, «▶ Keyingi: X
 mavzular holati nuqtalari; Diagnostika — daraja o‘lchagichi (oxirgi natija, «Qayta tekshirish»); O‘yinlar — arena afishalari (Duel: VS,
 kutayotganlar soni; Blits: shaxsiy rekord); fan tugmasi — «Fanlar javoni» (rangli kitoblar, o‘qilgan qism lentasi, qidiruv).
 Savol ekrani: tepada nuqtali yo‘l (har savol — nuqta: yashil/qizil/joriy sariq, oxirida 🏁); savol — «ish varag‘i» (📁 Ish №, tur muhri,
-qog‘oz fon); variantlar — rangli plitkalar (A qizil, B ko‘k, C yashil, D to‘q sariq); jokerlar tangaga: «50/50» (10 🪙, 2 noto‘g‘ri
+qog‘oz fon); variantlar — BIR XIL rangdagi plitkalar (oq, qora hoshiya, sariq harf belgisi). Egasi 16.11: «rang bir xil bo‘lsin,
+yo‘qsa yashil to‘g‘rimikan deb chalg‘itadi» — yashil va qizil FAQAT javobdan keyin; jokerlar tangaga: «50/50» (10 🪙, 2 noto‘g‘ri
 variant yo‘qoladi) va «📚 Modda» (15 🪙, javobdan oldin manba ko‘rinadi), har savolda bir martadan.
+Mavzu oynasidagi «Savol turi» — nomli rangli kartochkalar (4 ustun, emoji + nom, tanlangani ko‘tarilib ✓ belgili; «Aralash — 7 tur» keng karta).
+Natija ekrani: «HUKM» varag‘i (DOYSE talabalar sudi, ball va aniqlik matnda, «QAROR QILINDI», yulduzlar, «QABUL QILINDI» yoki
+«QAYTA KO‘RIB CHIQILSIN» muhri bosiladi, Doysecha — sudya); savollar lentasi (bosilsa savol, javobingiz, to‘g‘ri javob, izoh);
+sandiq; «Do‘stga yuborish» kartasi.
 
 **Prototip qarorlari (16.11, 8 poll):** to‘liq bosiladigan HTML prototip (Figma emas) — hamma ekran va oqim; 3 uslub almashtirgich
 bilan (o‘yinsimon · sokin premium · avvalgiga yaqin), egasi tanlaydi; haqiqiy JH mavzulari va bankdagi haqiqiy savollar (namuna);
