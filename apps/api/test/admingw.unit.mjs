@@ -48,11 +48,12 @@ ok(jl.length === 2 && jl.some(x => x.side === 'aplus' && x.a === 'grantPremium')
 { const { DatabaseSync } = await import('node:sqlite'); const db = new DatabaseSync(':memory:');
   db.exec(`CREATE TABLE tg_user (tg INTEGER PRIMARY KEY, r TEXT, name TEXT, pk TEXT, st TEXT, ts INTEGER, seen INTEGER, blocked INTEGER DEFAULT 0);
     CREATE TABLE mem (pk TEXT PRIMARY KEY, tg INTEGER, gr TEXT); CREATE TABLE sub (pk TEXT PRIMARY KEY, until INTEGER);
-    CREATE TABLE pay (id TEXT PRIMARY KEY, pk TEXT, amount INTEGER, status TEXT, ts INTEGER, done INTEGER); CREATE TABLE kv (k TEXT PRIMARY KEY, v TEXT);`);
+    CREATE TABLE pay (id TEXT PRIMARY KEY, pk TEXT, gr TEXT, name TEXT, method TEXT DEFAULT 'payme', amount INTEGER, days INTEGER, status TEXT, ts INTEGER, done INTEGER); CREATE TABLE kv (k TEXT PRIMARY KEY, v TEXT);
+    CREATE TABLE act (pk TEXT, day TEXT, n INTEGER, PRIMARY KEY (pk, day));`);
   const N = Date.now();
   db.exec(`INSERT INTO tg_user VALUES (1912830573,'s','Sardor Karimov','a:101:Sardor','ok',${N},${N},0),(5,'s','Ali_%','a:102:Ali','ok',${Math.floor(N / 1000) - 86400 * 40},${N},0);
     INSERT INTO mem VALUES ('a:101:Sardor',1912830573,'101'),('b:dhn:Sardor',1912830573,'dhn');
-    INSERT INTO sub VALUES ('b:dhn:Sardor',${N + 864e5}); INSERT INTO pay VALUES ('p1','a:101:Sardor',99000,'paid',${N},${N}),('p2','a:102:Ali',5,'pending',${N},null);
+    INSERT INTO sub VALUES ('b:dhn:Sardor',${N + 864e5}); INSERT INTO pay (id, pk, amount, status, ts, done) VALUES ('p1','a:101:Sardor',99000,'paid',${N},${N}),('p2','a:102:Ali',5,'pending',${N},null);
     INSERT INTO kv VALUES ('groups','["101","102","dhn"]');`);
   const D1 = { prepare: q => { const st = db.prepare(q); let v = []; const o = { bind: (...a) => (v = a, o), first: async () => st.get(...v) ?? null, all: async () => ({ results: st.all(...v) }), run: async () => st.run(...v) }; return o; } };
   const S2 = { env, later: p => p, db: D1, get: async (k, d) => { const r = db.prepare('SELECT v FROM kv WHERE k = ?').get(k); return r ? JSON.parse(r.v) : d; } };
@@ -65,6 +66,25 @@ ok(jl.length === 2 && jl.some(x => x.side === 'aplus' && x.a === 'grantPremium')
   ok(u.tarif === 'premium' && u.groups.length === 2 && u.payments[0]?.amount_uzs === 99000 && u.rol === 'talaba', 'adm.user: ' + JSON.stringify(u));
   ok((await rd('adm.user', { tg: 77 })).user === null && (await rd('adm.user', { tg: 'x' })).err === 'tg', "adm.user: yo'q / noto'g'ri tg");
   ok(!(await rd('adm.users', { q: 'sard' })).list.some(x => x.phone), "qidiruvda telefon yo'q");
+  // v2: bosh sahifa, navbat, guruhlar, karta kengaytmasi
+  { const { dayTK } = await import('../src/util.mjs'), D = 864e5, d = dayTK(N), y = dayTK(N - D);
+    db.exec(`INSERT INTO pay (id, pk, gr, name, method, amount, days, status, ts, done) VALUES
+      ('p3','a:101:Sardor','101','Sardor','manual',50000,30,'paid',${N - D},${N - D}),('p4','x','101','X','admin',0,30,'paid',${N},${N}),
+      ('p5','x','ak','X','payme',70000,0,'paid',${N},${N}),('p6','a:101:Sardor','101','Sardor','manual',99000,30,'pending',${N},null),
+      ('p7','a:101:Sardor','101','Sardor','manual',99000,30,'cancel',${N - 2 * D},${N - 2 * D});
+      INSERT INTO act VALUES ('a:101:Sardor','${d}',5),('b:dhn:Sardor','${d}',2),('a:102:Ali','${y}',1);
+      INSERT INTO kv VALUES ('pf_p6','["f1","f2"]'),('gj_q1','{"id":"q1","pk":"a:101:Sardor","tg":1912830573,"name":"Sardor","gr":"101","ts":1}'),
+        ('tq_7','{"tg":7,"name":"Ustoz","tel":"+998901234567","ts":2}'),('akr_7_A','{"id":"A","tg":7,"st":"new","ts":3}'),('akr_7_B','{"id":"B","tg":7,"st":"done","ts":4}');`);
+    const h = await rd('adm.home');
+    ok(h.rev === 99000 && h.rev_y === 50000 && h.new === 1 && h.active === 2 && h.active_y === 1 && h.rev14.length === 14 && h.rev14[13].d === d && h.rev14[13].s === 99000 && h.rev14[12].s === 50000,
+      'adm.home: sovg\'a/Akademiya kirmaydi, kecha alohida: ' + JSON.stringify(h));
+    const q = await rd('adm.queue');
+    ok(q.pays.length === 1 && q.pays[0].id === 'p6' && q.pays[0].photos === 2 && q.hist.some(x => x.status === 'cancel' && x.n === 1), 'adm.queue: chek, rasm soni, tarix');
+    ok(q.jreq[0]?.id === 'q1' && q.tq[0]?.tel === '+··········67' && q.ak.length === 1, 'adm.queue: so\'rov, ariza (telefon yashirin), Akademiya: ' + JSON.stringify(q.tq[0]));
+    ok((await rd('adm.groups')).list.join() === '101,102,dhn', 'adm.groups');
+    const u2 = (await rd('adm.user', { tg: 1912830573 })).user;
+    ok(u2.pks.length === 2 && u2.groups.find(g => g.id === '101')?.pk === 'a:101:Sardor' && u2.act14.at(-1).n === 7 && u2.payments.some(p => p.method === 'manual'), 'adm.user: pk, faollik, usul');
+    ok(!kv.some(([k]) => /adm\.(home|queue)/.test(k)), "o'qishlar jurnalga yozilmaydi"); }
   // fan nomi: kv fanlar ustidan, jurnal oldin/keyin bilan
   const DEF = { jh: 'Jinoyat huquqi', dhn: 'Davlat va huquq nazariyasi' };
   ADMIN['fan.st'] = async S => { const o = (await S.get('fanlar')) || {}; return { ok: 1, list: Object.entries(DEF).map(([id, n]) => ({ id, n: o[id]?.n || n, st: o[id]?.st || 'open' })) }; };

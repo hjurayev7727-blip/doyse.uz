@@ -102,6 +102,7 @@ const apReads = [
   ["r.bottexts", "Bot matnlari", "kontent", "Bot matnlari", []], ["r.partners", "Manbalar va hamkorlar", "nazorat", "Manbalar va hamkorlar", []],
   ["r.shares", "Ustozlar ulushi (oyma-oy)", "odamlar", "To'lovlar", ["month"]], ["r.log", "A+ admin jurnali", "nazorat", "Statistika", ["before"]],
   ["r.export", "Foydalanuvchilar eksporti (telefonlar bilan)", "odamlar", "Foydalanuvchilar", ["filter", "q"]],
+  ["r.receipt", "Chek rasmi (10 daqiqalik havola)", "odamlar", "To'lovlar", ["id"]], ["r.daily", "14 kunlik tushum", "nazorat", "Statistika", []],
 ].map(([a, t, s, g, p]) => ({ a, t, s, g, w: 0, x: a === "r.export" || a === "r.user" ? "pii" : "", p, n: "", k: "read", d: "" }));
 apRows.push(...apReads);
 writeFileSync(new URL("packages/api/src/admin-registry.ts", R), readFileSync(new URL("packages/api/src/admin-registry.ts", R), "utf8") + `
