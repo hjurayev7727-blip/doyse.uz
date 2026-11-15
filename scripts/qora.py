@@ -45,6 +45,15 @@ def bright(tok):   # sariq/qizil/yashil tugma foni — ustidagi qora matn qoladi
     return a > .5 and chroma(c) >= 70 and lum(c) > .3
 
 
+NEUTRAL_VAR = re.compile(r'var\(--(?:c-(?:bg|surface|text|muted|subtle|line|glass|p\d)|bg|bg2|card|card2|glass|gl|line|s\d|k\d|t\d|tx|txt|tint|soft|x-bg|x-card|x-sf|x-soft|y-glass|q2\w*)\b')
+
+
+def bright_val(val):   # literal yorqin rang yoki neytral bo'lmagan o'zgaruvchi (var(--c-brand), var(--c), var(--grad)…)
+    if any(bright(t.group(0)) for t in COL.finditer(val)):
+        return True
+    return any(not NEUTRAL_VAR.match(v.group(0)) for v in re.finditer(r'var\(--[\w-]+', val))
+
+
 def as_bg(tok):
     c, a = parse(tok)
     L, ch = lum(c), chroma(c)
@@ -93,7 +102,7 @@ def convert_rule(sel, body, stats):
     if SKIP_SEL.search(sel):
         return body
     decls = body.split(';')
-    has_bright = any(kind(d.split(':', 1)[0]) == 'bg' and any(bright(t.group(0)) for t in COL.finditer(d.split(':', 1)[1]))
+    has_bright = any(kind(d.split(':', 1)[0]) == 'bg' and not d.split(':', 1)[0].strip().startswith('--') and bright_val(d.split(':', 1)[1])
                      for d in decls if ':' in d)
     out = []
     for d in decls:

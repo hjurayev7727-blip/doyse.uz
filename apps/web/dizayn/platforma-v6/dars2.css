@@ -11,7 +11,7 @@
 :root #vw .cd.gl .ch{background:var(--q2gs3)!important;border:1px solid var(--q2gb2)!important;border-radius:18px!important}
 :root #vw .cd.gl .ch b{color:var(--q2tx2)!important}
 /* asosiy tugma — bitta: sariq fon, qora matn; ikkilamchi — shisha */
-:root #vw .pill{background:var(--q2y2)!important;color:#0B0B0D!important;box-shadow:0 10px 26px -12px rgba(255,196,0,.65)!important;border:0!important}
+:root #vw .pill{background:var(--q2y2)!important;color:var(--c-text)!important;box-shadow:0 10px 26px -12px rgba(255,196,0,.65)!important;border:0!important}
 :root #vw .pill:hover{background:var(--q2y3)!important}
 :root #vw .ghost,:root #vw .ghost9{background:var(--q2gs2)!important;color:var(--q2tx2)!important;border:1px solid var(--q2gb2)!important}
 /* kod maydoni */
@@ -27,7 +27,7 @@
 :root #vw .pr18:hover{background:var(--q2gs3);transform:translateX(3px)}
 :root #vw .pr18 .pt18 b{color:var(--q2tx2)!important}:root #vw .pr18 .pt18 small{color:var(--q2mu2)!important}
 :root #vw .pr18.cur{background:var(--q2gs3);box-shadow:0 0 0 2px var(--c),0 18px 36px -20px var(--c)}
-:root #vw .pr18 .go18{margin-left:auto;background:var(--q2y2)!important;color:#0B0B0D!important;border-radius:999px;padding:9px 18px;font-weight:700}
+:root #vw .pr18 .go18{margin-left:auto;background:var(--q2y2)!important;color:var(--c-text)!important;border-radius:999px;padding:9px 18px;font-weight:700}
 :root #vw .pr18.done .pt18 small{color:#16A34A!important}
 /* konstruktor turlari — ikonka · matn ustma-ust, «Konstruktorda →» pastda (sarlavha bo'linmaydi) */
 :root #vw .tg18.k .ty18{display:grid;grid-template-columns:48px 1fr;grid-template-rows:auto auto;column-gap:14px;align-items:center;padding:16px;background:var(--q2gs2)!important;border:1px solid var(--q2gb2)!important;border-radius:20px;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}

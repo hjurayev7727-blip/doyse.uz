@@ -26,9 +26,9 @@ html:root body header.tb .nav8.nv4{display:flex!important;order:0!important;flex
 :root body .tp10 h1{font-size:48px!important;line-height:54px!important;margin:0;letter-spacing:-.02em}
 :root body .hr10{display:flex;align-items:center;gap:16px;padding:24px 28px;border-radius:24px;background:#F5B400;color:#121212}
 :root body .hr10>div{flex:1;min-width:0;display:grid;gap:6px}
-:root body .hr10 small{font-size:15px;line-height:20px;color:#121212}
-:root body .hr10 b{font-size:26px;line-height:32px;color:#121212}
-:root body .hr10 .bn3.bp3{flex:none;background:#121212!important;color:#fff!important;border-color:#121212!important;white-space:nowrap}
+:root body .hr10 small{font-size:15px;line-height:20px;color:var(--c-text)}
+:root body .hr10 b{font-size:26px;line-height:32px;color:var(--c-text)}
+:root body .hr10 .bn3.bp3{flex:none;background:#121212!important;color:#fff!important;border-color:var(--c-line-2)!important;white-space:nowrap}
 :root body .rw10{display:flex;align-items:center;gap:14px;padding:10px 12px 10px 20px;border-radius:18px;background:var(--c-surface);border:1px solid var(--c-line-2);min-width:0}
 :root body .rw10>b{flex:none;font-size:16px}
 :root body .rw10 .fl10{flex:1;min-width:0;color:var(--c-muted);font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}

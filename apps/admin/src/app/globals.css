@@ -1,13 +1,16 @@
-/* Admin v2 — «boshqaruv markazi» (15.11, 8-poll; egasi tanlagan «A · keng»: apps/admin/dizayn/namuna-v2). To'q chap menyu, yorug' ish maydoni. */
+/* Admin v2 — «boshqaruv markazi» (15.11, 8-poll; egasi tanlagan «A · keng»: apps/admin/dizayn/namuna-v2). 15.11 kech: qora tema + shisha menyu. */
 :root{
-  --side:#15171c; --side-fg:#c9ccd4; --side-dim:#7d828f; --side-on:#2c2a26;
-  --bg:#f3f4f1; --card:#ffffff; --line:#e2e3dd; --fg:#16181d; --dim:#666b76; --soft:#f7f7f4;
-  --accent:#f5c400; --accent-ink:#1a1500; --link:#605c53;
-  --ok:#157f4b; --ok-bg:#e2f4ea; --warn:#a85d00; --warn-bg:#fdf0d8; --bad:#b3261e; --bad-bg:#fbe6e4; --info:#625e55; --info-bg:#edecea;
-  --doyse:#1a1500; --doyse-bg:#fbe58a; --aplus:#423f3a; --aplus-bg:#e7e6e3; --pii:#8c1d40; --pii-bg:#ebeae8;
+  /* 15.11 (egasi, 8-poll): FAQAT QORA tema + Liquid Glass (packages/ui/glass.css). Asosiy — papka sarig'i, qo'shimcha — oq/qora/qizil, ko'k yo'q. Matn AA. */
+  --side:rgba(20,18,15,.72); --side-fg:#E7E2D8; --side-dim:#BDB8AF; --side-on:rgba(255,255,255,.09);
+  --bg:#0A0908; --card:#1A1815; --line:rgba(255,255,255,.12); --fg:#F5F2EB; --dim:#D6D0C5; --soft:#24211C;
+  --accent:#F5B400; --accent-ink:#14120E; --link:#F5C451;
+  --ok:#4CC27A; --ok-bg:#16301F; --warn:#F5B400; --warn-bg:#3A3015; --bad:#FF6B5E; --bad-bg:#3A1714; --bad-fill:#D92D20; --info:#D6D0C5; --info-bg:#24211C;
+  --doyse:#F5B400; --doyse-bg:#3A3015; --aplus:#FF6B5E; --aplus-bg:#3A1714; --pii:#F28B9C; --pii-bg:#3A1A22;
+  /* shisha (glass.css) va sayt tokenlari bilan bir xil nomlar */
+  --c-bg:#0A0908; --c-surface:#1A1815; --c-surface-2:#24211C; --c-text:#F5F2EB; --c-muted:#D6D0C5; --c-brand:#F5B400; --c-red:#FF453A;
   --r:14px; --pad:20px; --gap:16px; --row:14px;
   --f-body:"Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif; --f-head:"Unbounded","Golos Text",system-ui,sans-serif;
-  color-scheme:light;
+  color-scheme:dark;
 }
 *{box-sizing:border-box}
 html,body{min-height:100%}
@@ -24,7 +27,7 @@ code{font:12px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--soft
 .brand{display:flex;align-items:center;gap:8px;padding:0 8px;font-family:var(--f-head);font-weight:700;font-size:15px;color:#fff;letter-spacing:.02em;text-decoration:none}
 .brand:hover{text-decoration:none}
 .brand i{font-style:normal;background:var(--accent);color:var(--accent-ink);font-size:10px;padding:2px 6px;border-radius:99px;letter-spacing:.06em}
-.dev{background:var(--bad);color:#fff;border-radius:99px;padding:1px 7px;font-size:10px;font-weight:700;letter-spacing:.06em;font-family:var(--f-body)}
+.dev{background:var(--bad-fill);color:#fff;border-radius:99px;padding:1px 7px;font-size:10px;font-weight:700;letter-spacing:.06em;font-family:var(--f-body)}
 .nav{display:flex;flex-direction:column;gap:2px}
 .nav b{font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--side-dim);padding:10px 10px 4px}
 .nav a{display:flex;justify-content:space-between;align-items:center;gap:8px;color:inherit;padding:8px 10px;border-radius:8px;text-decoration:none}
@@ -94,12 +97,12 @@ h3{font-size:15px;margin:0}
 .btn.p,button.p{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .btn.d,button.d{color:var(--bad);border-color:var(--bad-bg)}
 .btn.d:hover,button.d:hover:not(:disabled){border-color:var(--bad)}
-button.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+button.danger{background:var(--bad-fill);border-color:var(--bad-fill);color:#fff}
 button.ghost,.ghost{background:var(--card)}
 button.sm{padding:5px 10px;font-size:12.5px}
 button.lnk{border:0;padding:0;background:none;color:var(--link);text-align:left}
 .pill{border:0;background:none;padding:6px 12px;border-radius:99px;color:var(--dim);font-weight:600}
-.pill.on,.tabs a[aria-current=page]{background:var(--fg);color:var(--bg)}
+.pill.on,.tabs a[aria-current=page]{background:var(--accent);color:var(--accent-ink)}   /* 15.11: tanlangan — asosiy sariq */
 .tabs{display:flex;gap:4px;flex-wrap:wrap}
 .tabs a{padding:6px 12px;border-radius:99px;color:var(--dim);font-weight:600;text-decoration:none}
 .tabs a:hover{background:var(--card);text-decoration:none}
@@ -132,7 +135,7 @@ dt{color:var(--dim)}dd{margin:0;font-weight:500;text-align:right;overflow-wrap:a
 
 /* odam */
 .person{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-.ava{width:56px;height:56px;border-radius:50%;background:var(--fg);color:var(--bg);display:grid;place-items:center;font-family:var(--f-head);font-weight:700;font-size:18px;flex:none}
+.ava{width:56px;height:56px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-family:var(--f-head);font-weight:700;font-size:18px;flex:none}
 .person .t{flex:1 1 240px;min-width:0}
 .meta{display:flex;gap:8px 14px;flex-wrap:wrap;color:var(--dim);font-size:12.5px;margin-top:4px}
 .meta code{font-size:12px;color:var(--fg);background:none;padding:0}
@@ -150,7 +153,7 @@ dt{color:var(--dim)}dd{margin:0;font-weight:500;text-align:right;overflow-wrap:a
 
 /* tasdiq oynasi */
 .dlg{border:0;border-radius:16px;padding:22px 24px;max-width:560px;max-height:calc(100vh - 32px);overflow:auto;width:calc(100vw - 32px);background:var(--card);color:var(--fg);box-shadow:0 20px 60px rgba(0,0,0,.25)}
-.dlg::backdrop{background:rgba(21,23,28,.5)}
+.dlg::backdrop{background:rgba(0,0,0,.6)}
 .dlg h3{margin:0 0 10px;font-family:var(--f-head);font-size:16px}
 .dlg p{margin:8px 0}
 .big{font-size:16px}

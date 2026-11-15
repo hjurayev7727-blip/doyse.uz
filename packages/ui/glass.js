@@ -84,6 +84,7 @@
   function kind(el, cs, r) {
     const bg = rgba(cs.backgroundColor), img = cs.backgroundImage, rad = cs.borderTopLeftRadius;
     if (img.includes('url(')) return null;
+    if (el.matches('[class*=qr i],[id*=qr i]')) return null;   // QR oq va aniq qolsin (skaner)
     const vw = innerWidth, vh = innerHeight, fixed = cs.position === 'fixed' || cs.position === 'sticky';
     const filled = bg[3] > 0.05 || img.includes('gradient');
     const round = rad.includes('%') || Number.parseFloat(rad) >= 10;
@@ -101,7 +102,7 @@
     if (k === 'clear' || k === 'stage') { el.classList.add(`lg-${k}`); return; }
     el.classList.add(`lg-${k}`);
     if (inner) el.classList.add('lg-in');
-    if (bg[3] > 0.05) el.style.setProperty('--lg-rgb', bg.slice(0, 3).map(Math.round).join(','));
+    if (bg[3] >= 0.3) el.style.setProperty('--lg-rgb', bg.slice(0, 3).map(Math.round).join(','));   // xira oq qatlam (rgba(255,255,255,.07)) — rangsiz shisha, oq emas
     if (bg[3] > 0.05 && (Math.abs(lum(bg) - lum(page)) > 0.35 || Math.max(...bg.slice(0, 3)) - Math.min(...bg.slice(0, 3)) > 100)) el.classList.add('lg-solid');   // to'q yoki yorqin rang (sariq CTA) xiralashmasin
     if (img.includes('gradient')) el.style.setProperty('--lg-oimg', img);
     if (Number.parseFloat(bw) > 0 && chroma(rgba(bc)) > 80) el.classList.add('lg-kb');   // rangli ramka — tanlov/holat belgisi, saqlanadi

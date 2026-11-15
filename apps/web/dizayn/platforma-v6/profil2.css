@@ -4,12 +4,12 @@
 :root #vw .stabs button{color:var(--q2mu2)}:root #vw .stabs button[aria-selected=true]{color:var(--q2tx2);box-shadow:inset 0 -2px 0 var(--q2y2)}
 /* sarlavha — qora vitrina (ikkala temada), sariq nur */
 :root #vw .pf19{background:radial-gradient(60% 120% at 92% 10%,rgba(255,196,0,.32),transparent 60%),radial-gradient(40% 80% at 0% 100%,rgba(255,140,0,.12),transparent 70%),#0B0B0D!important;
- border:1px solid rgba(255,255,255,.08);border-radius:28px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7);color:#F5F5F0}
+ border:1px solid var(--c-line-2);border-radius:28px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7);color:#F5F5F0}
 :root #vw .pf19 h1{color:#F5F5F0!important;letter-spacing:-.035em}
 :root #vw .pf19 .lg19 b,:root #vw .pf19 .lg19 span{color:rgba(245,245,240,.78)!important}
 :root #vw .pf19 .lg19 b{color:var(--q2y2)!important}
-:root #vw .pf19 .bd8{background:rgba(255,255,255,.08)!important;color:#F5F5F0!important;border:1px solid rgba(255,255,255,.14)}
-:root #vw .pf19 .bd8.a{background:var(--q2y2)!important;color:#0B0B0D!important;border-color:transparent}
+:root #vw .pf19 .bd8{background:rgba(255,255,255,.08)!important;color:#F5F5F0!important;border:1px solid var(--c-line-2)}
+:root #vw .pf19 .bd8.a{background:var(--q2y2)!important;color:var(--c-text)!important;border-color:transparent}
 :root #vw .pf19 .av{box-shadow:0 0 0 3px rgba(255,196,0,.55),0 16px 30px -12px rgba(0,0,0,.8)}
 :root #vw .pf19 progress,:root #vw .pf19 .bar19,:root #vw .pf19 [class*=bar]{accent-color:var(--q2y2)}
 /* to'rt ko'rsatkich — shisha, rangli urg'u chizig'i */
@@ -27,7 +27,7 @@
 :root #vw .ms19 .mr19 b{color:var(--q2tx2)!important}
 :root #vw .ms19 .mr19 i{background:var(--q2tr)!important}
 :root #vw .hm19 i.h0{background:var(--q2tr)!important}
-:root #vw .nxp19 .pill{background:var(--q2y2)!important;color:#0B0B0D!important;box-shadow:0 10px 24px -10px rgba(255,196,0,.6)!important}
+:root #vw .nxp19 .pill{background:var(--q2y2)!important;color:var(--c-text)!important;box-shadow:0 10px 24px -10px rgba(255,196,0,.6)!important}
 :root #vw .nxp19 .ghost{background:transparent!important;color:var(--q2tx2)!important;border:1px solid var(--q2gb2)!important}
 /* ochiluvchi bo'limlar va tugmalar */
 :root #vw .pfac19 details{background:var(--q2gs2)!important;border:1px solid var(--q2gb2)!important;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-radius:18px!important;color:var(--q2tx2)}

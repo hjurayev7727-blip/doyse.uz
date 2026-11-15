@@ -19,15 +19,15 @@ html.lg-lite{--lg-a-s:.8;--lg-a-b:.7;--lg-a-c:.8;--lg-a-in:.86;--lg-blur:10px}
 html.lg-lite .lg-amb,html.lg-lite .lg-amb:after{animation:none}
 @media (prefers-reduced-transparency:reduce){:root{--lg-a-s:.94;--lg-a-b:.94;--lg-a-c:.95;--lg-a-in:.9}}
 
-/* Kontrast (AA): dog' cho'qqisi sahifada xira matnni (--c-muted) ≥4,5:1 da saqlaydi — sariq ≤44%, qizil ≤55%.
+/* Kontrast (AA): dog' cho'qqisi sahifada xira matnni (--c-muted) ≥4,5:1 da saqlaydi — sariq ≤40%, qizil ≤55%.
    fon (15.11 egasi, 8-poll): QORA + sekin suzuvchi papka-sariq va qizil yorug'lik dog'lari (iOS 26 qorong'i rejimi kabi); ikki qatlam qarama-qarshi suzadi */
 html.lg-on{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.07) 1px,transparent 1.6px) 0 0/22px 22px,var(--c-bg,#0A0908)!important}   /* nuqta to'ri: linza cheti fonni egganda ko'rinsin (tekis gradient egilishni ko'rsatmaydi) */
 html.lg-on body{background:transparent!important}
 .lg-amb{position:fixed;inset:-14vmax;z-index:-1;pointer-events:none;
- background:radial-gradient(36vmax 30vmax at 12% 14%,color-mix(in srgb,var(--c-brand,#F5B400) 44%,transparent),transparent 68%),radial-gradient(30vmax 34vmax at 90% 30%,color-mix(in srgb,var(--c-red,#FF453A) 50%,transparent),transparent 68%),radial-gradient(42vmax 30vmax at 60% 96%,color-mix(in srgb,var(--c-brand,#F5B400) 32%,transparent),transparent 70%);
+ background:radial-gradient(36vmax 30vmax at 12% 14%,color-mix(in srgb,var(--c-brand,#F5B400) 40%,transparent),transparent 68%),radial-gradient(30vmax 34vmax at 90% 30%,color-mix(in srgb,var(--c-red,#FF453A) 50%,transparent),transparent 68%),radial-gradient(42vmax 30vmax at 60% 96%,color-mix(in srgb,var(--c-brand,#F5B400) 28%,transparent),transparent 70%);
  animation:lg-drift 34s ease-in-out infinite alternate}
 .lg-amb:after{content:"";position:absolute;inset:0;
- background:radial-gradient(26vmax 22vmax at 34% 64%,color-mix(in srgb,var(--c-red,#FF453A) 26%,transparent),transparent 70%),radial-gradient(22vmax 20vmax at 78% 78%,color-mix(in srgb,var(--c-brand,#F5B400) 24%,transparent),transparent 70%);
+ background:radial-gradient(26vmax 22vmax at 34% 64%,color-mix(in srgb,var(--c-red,#FF453A) 26%,transparent),transparent 70%),radial-gradient(22vmax 20vmax at 78% 78%,color-mix(in srgb,var(--c-brand,#F5B400) 20%,transparent),transparent 70%);
  animation:lg-drift2 46s ease-in-out infinite alternate}
 @keyframes lg-drift{50%{translate:5vmax -4vmax;scale:1.08}to{translate:-4vmax 4vmax;rotate:10deg}}
 @keyframes lg-drift2{50%{translate:-6vmax 3vmax;scale:.94}to{translate:4vmax -5vmax;rotate:-12deg}}

@@ -10,7 +10,7 @@ html:not([data-theme=light]) .rb4.cur4{background:rgba(255,255,255,.08);box-shad
 .nx4{margin-left:2px}
 .srch8,.kd2,[data-kod2]{display:none!important}
 /* akkaunt: qora shisha, sariq harf — hamma uchun bir xil */
-:root body .acc19b .av{width:40px;height:40px;background:rgba(18,18,18,.82)!important;color:#F5B400!important;border:1px solid rgba(255,255,255,.14);box-shadow:none!important;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font:800 15px var(--sans)}
+:root body .acc19b .av{width:40px;height:40px;background:rgba(18,18,18,.82)!important;color:#F5B400!important;border:1px solid var(--c-line-2);box-shadow:none!important;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font:800 15px var(--sans)}
 
 /* ROL SAHIFALARI */
 .rp4{padding-top:8px}
@@ -40,7 +40,7 @@ a.cd4:hover{border-color:var(--c-text);transform:translateY(-2px)}
 .yo4:hover{border-color:var(--s3y)}
 .fd4{position:relative;flex:none;width:64px;height:54px;border-radius:8px 12px 12px 12px;background:var(--c,#F5B400);display:grid;place-items:center}
 .fd4::before{content:"";position:absolute;left:0;top:-7px;width:26px;height:10px;border-radius:6px 6px 0 0;background:var(--c,#F5B400)}
-.fd4 b{font:800 22px var(--sans);color:#141414}
+.fd4 b{font:800 22px var(--sans);color:var(--c-text)}
 .yx4{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
 .yx4 small{font:700 12.5px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--c-subtle)}
 .yx4>b{font:800 clamp(19px,2.2vw,24px)/1.2 var(--sans);letter-spacing:-.01em}
@@ -53,7 +53,7 @@ a.cd4:hover{border-color:var(--c-text);transform:translateY(-2px)}
 /* PROFIL: Mini App tuzilmasi */
 .pp4{max-width:720px;margin:0 auto;padding:12px 24px 40px}
 .pf4{display:flex;align-items:center;gap:18px;margin:16px 0 18px}
-.pa4{flex:none;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:rgba(18,18,18,.86);color:#F5B400;font:800 28px var(--sans);border:1px solid rgba(255,255,255,.14)}
+.pa4{flex:none;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:rgba(18,18,18,.86);color:#F5B400;font:800 28px var(--sans);border:1px solid var(--c-line-2)}
 .pf4 h1{font:800 clamp(26px,4vw,34px)/1.1 var(--sans);margin:0 0 4px;color:var(--c-text)}
 .pf4 p{margin:0;font:500 15px var(--sans);color:var(--c-muted)}.pf4 p b{color:var(--c-brand-text)}
 .kp4{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
@@ -90,10 +90,10 @@ a.pr4r:hover,button.pr4r:hover{background:var(--c-surface-2)}
 
 /* COOKIE paneli: pastda shisha */
 .ck4{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:90;width:min(760px,calc(100% - 28px));display:flex;align-items:center;gap:18px;padding:16px 18px;border-radius:18px;
- background:rgba(18,18,18,.86);color:#F5F5F4;border:1px solid rgba(255,255,255,.12);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 24px 50px -24px rgba(0,0,0,.6);animation:ck4 .25s ease-out}
+ background:rgba(18,18,18,.86);color:#F5F5F4;border:1px solid var(--c-line-2);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 24px 50px -24px rgba(0,0,0,.6);animation:ck4 .25s ease-out}
 .ck4 p{margin:0;font:400 14px/1.5 var(--sans)}.ck4 p b{font-weight:700}.ck4 a{color:#F5C451!important}
 .ck4>div{display:flex;gap:8px;flex:none}
-.ck4 .bg3{color:#F5F5F4!important;border-color:rgba(255,255,255,.3)!important;background:none!important}
+.ck4 .bg3{color:#F5F5F4!important;border-color:var(--c-line-2)!important;background:none!important}
 @keyframes ck4{from{opacity:0;transform:translate(-50%,10px)}}
 
 @media(max-width:860px){html:root header.tb .nav8.nv4{display:none!important}.yo4{flex-wrap:wrap}.yo4 .bn3{width:100%;justify-content:center}.ck4{flex-direction:column;align-items:stretch}.ck4>div>*{flex:1}}

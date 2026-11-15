@@ -24,7 +24,7 @@ header.tb{position:sticky;top:12px;z-index:40;display:flex;align-items:center;ga
 html.nav-up header.tb{transform:translateY(-90px);opacity:0}
 header.tb .gs{display:none}
 .brand8{display:flex;align-items:center;gap:9px;font:700 18px var(--sans);letter-spacing:-.03em;color:var(--t1);text-decoration:none;padding:8px 4px}
-.brand8 i{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font:800 14px var(--sans);font-style:normal;color:#2A1F05;background:linear-gradient(180deg,#F5E7C6,#D6B97C 55%,#B9975B)}
+.brand8 i{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font:800 14px var(--sans);font-style:normal;color:#2A1F05;background:linear-gradient(180deg,var(--c-p3),#D6B97C 55%,#B9975B)}
 .nav8{display:flex;gap:2px;margin:0 auto;padding:5px;border-radius:999px;background:var(--gl);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:inset 0 0 0 1px var(--gb),var(--sh8)}
 .nav8 a{padding:8px 16px;border-radius:999px;color:var(--t2);font:500 14.5px var(--sans);text-decoration:none;transition:background .2s,color .2s}
 .nav8 a:hover{color:var(--t1)}.nav8 a.on{color:var(--t1);background:var(--k2);box-shadow:inset 0 0 0 1px var(--gb)}
@@ -55,11 +55,11 @@ html.srch-on .sres{z-index:71}
 .fb8{position:absolute;inset:0;border-radius:6px 16px 16px 16px;background:linear-gradient(180deg,#E3B95B,#C99A3E);box-shadow:0 40px 60px -30px rgba(80,50,0,.7)}
 .fb8::before{content:"";position:absolute;left:0;top:-26px;width:130px;height:30px;border-radius:10px 14px 0 0;background:#E3B95B}
 .fb8 b{position:absolute;left:16px;top:-19px;font:600 11px "Geist Mono",ui-monospace,monospace;letter-spacing:.14em;color:#5A3F0B}
-.sh8{position:absolute;left:50%;top:12px;width:226px;margin-left:-113px;height:168px;padding:14px;border-radius:10px;background:#FFFDF8;color:#1B160C;text-decoration:none;box-shadow:0 14px 28px -14px rgba(0,0,0,.45);transform-origin:50% 100%;transition:transform .45s cubic-bezier(.2,1.2,.3,1),box-shadow .3s}
+.sh8{position:absolute;left:50%;top:12px;width:226px;margin-left:-113px;height:168px;padding:14px;border-radius:10px;background:var(--c-surface);color:var(--c-text);text-decoration:none;box-shadow:0 14px 28px -14px rgba(0,0,0,.45);transform-origin:50% 100%;transition:transform .45s cubic-bezier(.2,1.2,.3,1),box-shadow .3s}
 .sh8 small{display:block;font:500 10.5px "Geist Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#9A8A66}
 .sh8 b{display:block;font:650 16px/1.2 var(--sans);letter-spacing:-.02em;margin:6px 0 10px;max-width:16ch}
-.sh8 .l8{display:block;height:6px;border-radius:3px;background:#EEE6D3;margin-top:8px}.sh8 .l8.s{width:58%}
-.ic8{position:absolute;right:12px;top:12px;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:#F4ECD8;color:#8A6416}.ic8.a{font:700 12px var(--sans)}
+.sh8 .l8{display:block;height:6px;border-radius:3px;background:var(--c-surface-2);margin-top:8px}.sh8 .l8.s{width:58%}
+.ic8{position:absolute;right:12px;top:12px;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--c-surface-2);color:#8A6416}.ic8.a{font:700 12px var(--sans)}
 .s1{animation:u1 1.2s cubic-bezier(.2,1.3,.3,1) 1.1s both}.s2{animation:u2 1.2s cubic-bezier(.2,1.3,.3,1) 1.25s both}.s3{animation:u3 1.2s cubic-bezier(.2,1.3,.3,1) 1.4s both}
 @keyframes u1{to{transform:translate(-178px,-168px) rotate(-10deg)}}@keyframes u2{to{transform:translate(0,-222px)}}@keyframes u3{to{transform:translate(178px,-168px) rotate(10deg)}}
 .sh8:hover{z-index:5;box-shadow:0 24px 40px -14px rgba(0,0,0,.5)}
@@ -95,8 +95,8 @@ html.srch-on .sres{z-index:71}
 .pd8{position:relative;display:grid;justify-items:center;gap:6px;padding:22px 12px 18px;border-radius:20px;text-align:center}
 .pd8.g{padding-top:34px}.pd8 .av.big{width:56px;height:56px;font-size:19px}.pd8.g .av.big{width:70px;height:70px}
 .pd8 b{font:600 15px var(--sans);letter-spacing:-.015em;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd8 small{color:var(--t3);font-size:12.5px}
-.st8{position:absolute;top:-12px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font:700 13px var(--sans);color:#241A06;background:#C9CDD2}
-.pd8.g .st8{background:linear-gradient(180deg,#F5E7C6,#D6B97C)}.pd8.b .st8{background:#D9A57A}
+.st8{position:absolute;top:-12px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font:700 13px var(--sans);color:var(--c-text);background:var(--c-surface-2)}
+.pd8.g .st8{background:linear-gradient(180deg,var(--c-p3),#D6B97C)}.pd8.b .st8{background:#D9A57A}
 /* telefon (201, 229) */
 @media (max-width:860px){
  .mn{padding:0 16px}
@@ -140,11 +140,11 @@ header.tb .mtb{display:none!important}.acts8 .pill,.acts8 .btn8{white-space:nowr
 .rdc{display:grid;place-items:center;margin-bottom:-10px}
 @media (max-width:860px){.lh8{grid-template-columns:72px 1fr;gap:14px;padding:12px}.lh8 img{width:72px;height:72px;border-radius:14px}.lh8 .pill{grid-column:1/-1;justify-content:center}.lhx h1{font-size:22px!important}.mq8{grid-template-columns:1fr 1fr}}
 /* eski qatlamlardagi style="color:#fff" ghost tugmalar — yorug' temada ko'rinsin */
-.ghost[style*="color:#fff"]{color:var(--t1,#15120C)!important}
+.ghost[style*="color:#fff"]{color:var(--t1,var(--c-text))!important}
 /* 09.11 (251–258) */
 .bds8{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}
 .bd8{display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:999px;font:600 12px/1 var(--sans);color:var(--t2);background:var(--gl);box-shadow:inset 0 0 0 1px var(--gb);text-decoration:none}
-.bd8.p{color:#241A06;background:linear-gradient(180deg,#F5E7C6,#D6B97C 55%,#B9975B);box-shadow:none}
+.bd8.p{color:#241A06;background:linear-gradient(180deg,var(--c-p3),#D6B97C 55%,#B9975B);box-shadow:none}
 .bd8.c{color:var(--au);box-shadow:inset 0 0 0 1px var(--au)}
 .bd8.a{color:var(--t1)}
 .fj8{margin-top:18px}.fj8>b{display:block;font:650 17px/1.3 var(--sans);letter-spacing:-.01em;margin-bottom:10px}

@@ -5,7 +5,7 @@ body::after{display:block!important;content:"";position:fixed;inset:0;z-index:-1
  background-image:radial-gradient(rgba(245,231,198,.13) 1px,transparent 1.2px)!important;background-size:24px 24px!important;
  -webkit-mask:radial-gradient(80% 60% at 50% 0%,#000 20%,transparent 75%);mask:radial-gradient(80% 60% at 50% 0%,#000 20%,transparent 75%)}
 /* sarlavha: oqdan kulrangga gradient, zich */
-.hx10 h1,.hx8 h1,.dh8 h1{background:linear-gradient(180deg,#FFFFFF 30%,#BDB5A8 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.055em!important}
+.hx10 h1,.hx8 h1,.dh8 h1{background:linear-gradient(180deg,var(--c-surface) 30%,var(--c-surface-3) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.055em!important}
 .hx10 h1 .acc8,.hx8 h1 .acc8{-webkit-text-fill-color:var(--gold)!important}
 .tag10{border-radius:999px!important;transform:none!important;padding:7px 12px!important;letter-spacing:.14em!important;background:rgba(227,190,107,.08);border-color:rgba(227,190,107,.3)!important}
 .tag10::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:8px;vertical-align:1px;box-shadow:0 0 10px var(--gold);animation:blink13 2s ease-in-out infinite}
@@ -14,7 +14,7 @@ body::after{display:block!important;content:"";position:fixed;inset:0;z-index:-1
 .case10{transform:none!important;border-radius:22px!important;animation:none!important}
 .case10.no{animation:shake11 .45s!important}
 .case10::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;pointer-events:none;mix-blend-mode:normal!important;
- background:conic-gradient(from var(--a13),transparent 0 70%,rgba(245,231,198,.9) 82%,var(--gold) 88%,transparent 95%)!important;
+ background:conic-gradient(from var(--a13),transparent 0 70%,color-mix(in srgb,var(--c-p3) 90%,transparent) 82%,var(--gold) 88%,transparent 95%)!important;
  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:beam13 5s linear infinite}
 @keyframes beam13{to{--a13:360deg}}
 .clip10{display:none!important}.no10{padding-left:0!important}

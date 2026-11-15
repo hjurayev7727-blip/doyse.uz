@@ -2,13 +2,13 @@
 /* gap pufagi */
 .say18{display:flex;align-items:flex-end;gap:6px;max-width:360px}
 .say18 .xd{flex:none;width:64px!important;height:64px!important;margin:0!important;filter:none!important}
-.say18 p{position:relative;margin:0 0 18px;padding:10px 14px;border-radius:16px 16px 16px 4px;background:#fff;color:#1D1C19;font:600 14px/1.35 var(--sans);
+.say18 p{position:relative;margin:0 0 18px;padding:10px 14px;border-radius:16px 16px 16px 4px;background:var(--c-surface);color:var(--c-text);font:600 14px/1.35 var(--sans);
  box-shadow:0 0 0 1.5px rgba(29,28,25,.1),0 10px 24px -14px rgba(29,28,25,.35);animation:pop18 .5s cubic-bezier(.2,1.5,.4,1) both .3s}
 @keyframes pop18{from{opacity:0;transform:scale(.6) translateY(8px);transform-origin:0 100%}}
 /* fan chiplari — tanlangani o'z rangida */
-.fc8.on{background:var(--c)!important;color:#fff!important;box-shadow:0 8px 18px -10px var(--c)!important}.fc8.on i{background:#fff!important}
+.fc8.on{background:var(--c)!important;color:#fff!important;box-shadow:0 8px 18px -10px var(--c)!important}.fc8.on i{background:var(--c-surface)!important}
 /* o'quv yo'li — vertikal ixcham ro'yxat */
-.ph18{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin:18px 0 6px;padding:14px 18px;border-radius:20px;background:var(--k1,#fff);box-shadow:0 0 0 1.5px var(--ln)}
+.ph18{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin:18px 0 6px;padding:14px 18px;border-radius:20px;background:var(--k1,var(--c-surface));box-shadow:0 0 0 1.5px var(--ln)}
 .ph18>div:first-child{flex:1;min-width:200px}.ph18 small{display:block;font:700 13px var(--sans);color:var(--t2);margin-bottom:8px}
 .ph18 .fb18{background:color-mix(in srgb,var(--c) 15%,transparent);height:10px}.ph18 .fb18 i{background:var(--c)}
 .path18{position:relative;max-width:760px;padding:6px 0 30px}
@@ -18,10 +18,10 @@
 .pr18:not(:last-child)::before{content:"";position:absolute;left:29px;top:52px;bottom:-12px;width:2px;background:color-mix(in srgb,var(--c) 22%,transparent)}
 .pr18:hover{background:color-mix(in srgb,var(--c) 6%,transparent)}.pr18:active{transform:scale(.98)}
 .pn18{flex:none;position:relative;z-index:1;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font:800 15px var(--sans);color:var(--c);
- background:radial-gradient(closest-side,var(--k1,#fff) 80%,transparent 82%),conic-gradient(var(--c) calc(var(--p)*1%),color-mix(in srgb,var(--c) 16%,#ECE7DC) 0)}
+ background:radial-gradient(closest-side,var(--k1,var(--c-surface)) 80%,transparent 82%),conic-gradient(var(--c) calc(var(--p)*1%),color-mix(in srgb,var(--c) 16%,var(--c-surface-2)) 0)}
 .pt18{flex:1;min-width:0}.pt18 b{display:block;font:650 15px/1.3 var(--sans)}.pt18 small{font:500 12.5px var(--sans);color:var(--t3)}
 .pr18.done .pn18{background:#2BA84A;color:#fff}.pr18.done .pt18 small{color:#1E8A43}
-.pr18.cur{background:var(--k1,#fff);box-shadow:0 0 0 2px var(--c),0 12px 26px -16px var(--c)}
+.pr18.cur{background:var(--k1,var(--c-surface));box-shadow:0 0 0 2px var(--c),0 12px 26px -16px var(--c)}
 .pr18.cur .pn18{background:var(--c);color:#fff;animation:glow18 1.8s ease-in-out infinite}
 @keyframes glow18{50%{box-shadow:0 0 0 7px color-mix(in srgb,var(--c) 20%,transparent)}}
 .go18{flex:none;padding:9px 16px;border-radius:12px;background:var(--c);color:#fff;font:800 13.5px var(--sans);box-shadow:0 4px 0 color-mix(in oklab,var(--c) 65%,#000)}
@@ -44,7 +44,7 @@
 .ak-more{margin-top:18px}
 .ak-more summary{cursor:pointer;font-weight:700;padding:10px 0}
 /* kod maydoni aniq ko‘rinsin; Kurs filtr chiplari telefonda sinmasin */
-.jn18 input{background:var(--c-surface,#fff);border:1.5px solid var(--c-line-2,rgba(29,28,25,.18));border-radius:14px;padding:0 14px;min-height:48px;color:inherit}
+.jn18 input{background:var(--c-surface,var(--c-surface));border:1.5px solid var(--c-line-2,var(--c-line-2));border-radius:14px;padding:0 14px;min-height:48px;color:inherit}
 .ak-fc>*{flex:none;white-space:nowrap}
 
 /* Mashqlar tabi: bitta asbob qatori (filtr + amallar), muqovali ixcham mavzu kartalari, 2 ustun */

@@ -1,5 +1,5 @@
 /* ui.js: sayt ichidagi tasdiq oynasi, yuklanish belgisi, lokal rol, tor ekran (260px) */
-.uiov{z-index:90}.uisheet{max-width:420px;width:100%;padding:22px;border-radius:22px;background:var(--bg2,#0d1b18);border:1px solid var(--line,rgba(255,255,255,.12));box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.uiov{z-index:90}.uisheet{max-width:420px;width:100%;padding:22px;border-radius:22px;background:var(--bg2,#0d1b18);border:1px solid var(--line,var(--c-line-2));box-shadow:0 30px 80px rgba(0,0,0,.5)}
 [data-theme=light] .uisheet{background:#fff}
 .uiq{font-size:16px;line-height:1.45;margin-bottom:16px}.uidanger{background:linear-gradient(180deg,#F59A8E,#E5574A)!important;color:#fff!important}
 html.uibusy::before{content:"";position:fixed;left:0;top:0;height:3px;width:40%;z-index:100;background:linear-gradient(90deg,transparent,var(--gold),transparent);animation:uibar 1s linear infinite}
@@ -8,7 +8,7 @@ html.uibusy button:focus,html.uibusy .uitap{cursor:progress}
 .uitap{transform:scale(.97);filter:brightness(1.12);transition:transform .08s,filter .08s}
 @media (prefers-reduced-motion:reduce){html.uibusy::before{animation:none;width:100%;opacity:.6}.uitap{transform:none}}
 .uirole{position:fixed;left:8px;bottom:84px;z-index:80;display:flex;gap:4px;align-items:center;flex-wrap:wrap;max-width:calc(100vw - 16px);padding:6px 8px;border-radius:14px;background:rgba(10,20,18,.92);border:1px dashed var(--gold);font-size:11px}
-.uirole b{color:var(--gold);margin-right:2px;cursor:pointer}.uirole:not(.open) button{display:none}.uirole{opacity:.85}.uirole button{background:none;border:1px solid var(--line,rgba(255,255,255,.15));color:inherit;border-radius:9px;padding:4px 7px;font:600 11px Bricolage,sans-serif;cursor:pointer}
+.uirole b{color:var(--gold);margin-right:2px;cursor:pointer}.uirole:not(.open) button{display:none}.uirole{opacity:.85}.uirole button{background:none;border:1px solid var(--line,var(--c-line-2));color:inherit;border-radius:9px;padding:4px 7px;font:600 11px Bricolage,sans-serif;cursor:pointer}
 .uirole button[aria-pressed=true]{background:var(--gold);color:#241A06;border-color:var(--gold)}
 @media(min-width:901px){.uirole{bottom:12px;left:auto;right:12px}}
 /* topshiriq kartasidagi tur belgisi — o'lchamsiz SVG katta chiqardi */

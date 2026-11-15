@@ -4,9 +4,9 @@
    Qizil — xato/ogohlantirish, jonli holat, Premium/aksiya va IKKINCHI BREND rangi (sarlavha urg'ulari, ikonka, grafik). Matn kontrasti — shisha ustida ham AA (≥4,5:1).
    [data-theme] ham shu qiymatlarni oladi: eski localStorage/HTML'dagi data-theme=light endi yorug' rang bermaydi. */
 :root,html[data-theme]{--c-bg:#0A0908;--c-surface:#1A1815;--c-surface-2:#24211C;--c-surface-3:#2E2A24;
- --c-text:#F5F2EB;--c-muted:#CFC9BE;--c-subtle:#B3AEA5;--c-line:rgba(255,255,255,.12);--c-line-2:rgba(255,255,255,.2);
+ --c-text:#F5F2EB;--c-muted:#D6D0C5;--c-subtle:#CCC6BB;--c-line:rgba(255,255,255,.12);--c-line-2:rgba(255,255,255,.2);
  --c-brand:#F5B400;--c-brand-ink:#14120E;--c-brand-text:#F5B400;--c-primary:#F5B400;--c-primary-ink:#14120E;
- --c-red:#FF453A;--c-red-text:#FF6B5E;--c-red-ink:#FFFFFF;
+ --c-red:#FF453A;--c-red-text:#FF6B5E;--c-red-fill:#D92D20;--c-red-ink:#FFFFFF;
  --c-ok:#4CC27A;--c-ok-bg:#16301F;--c-danger:#FF6B5E;--c-danger-bg:#3A1714;
  --c-p1:#2D2B27;--c-p2:#16301F;--c-p3:#3A3015;--c-p4:#2B2925;
  --c-glass:rgba(26,24,21,.6);--c-shadow:0 30px 60px -40px #000;
@@ -94,3 +94,5 @@ html:not([data-theme=light]) .un18,html:not([data-theme=light]) .pn18{color:colo
 .kick16,.tag10,.mk9,.eyebrow{color:var(--c-red-text)!important}
 .kick16::before{background:var(--c-red)!important}
 .bars i:nth-child(2n),.hbar i:nth-child(2n),.gmbar i:nth-child(2n){background:var(--c-red)}
+/* oq matnli qizil to'ldirish (ogohlantirish chizig'i, xato belgisi): #D92D20 da oq 4,8:1 */
+#netbar{background:var(--c-red-fill)!important;color:#fff!important}
