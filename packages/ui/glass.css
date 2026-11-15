@@ -11,7 +11,7 @@
  --lg-blur:16px;--lg-sat:1.9;
  --lg-sx:30%;--lg-sy:0%;--lg-lx:.3;--lg-ly:1;
  --lg-spec:rgba(255,255,255,.62);--lg-rim:rgba(255,255,255,.95);--lg-rim2:rgba(255,255,255,.4);--lg-edge:rgba(255,255,255,.34);
- --lg-shadow:0 10px 30px -14px rgba(11,27,58,.32),0 2px 8px -3px rgba(11,27,58,.14);
+ --lg-shadow:0 10px 30px -14px rgba(0,0,0,.32),0 2px 8px -3px rgba(0,0,0,.14);
  --lg-r-card:26px;--lg-bd:rgba(255,255,255,.78);
  --lg-spring:linear(0,.009,.035 2.1%,.141 4.4%,.723 12.9%,.938 16.7%,1.017 19.4%,1.067,1.088 24.4%,1.089 26.4%,1.071 29.1%,.998 37.4%,.982 41.4%,.979 44.9%,.995 57.4%,1.003 66.5%,1)}
 html.lg-dark{
@@ -22,16 +22,16 @@ html.lg-lite{--lg-a-s:.72;--lg-a-b:.74;--lg-a-c:.78;--lg-a-in:.86;--lg-blur:12px
 html.lg-lite .lg-amb{animation:none}
 @media (prefers-reduced-transparency:reduce){:root{--lg-a-s:.94;--lg-a-b:.94;--lg-a-c:.95;--lg-a-in:.9}}
 
-/* fon: iliq oq + suzuvchi sariq/ko'k dog'lar — shisha egilishi ko'rinishi uchun */
+/* fon: iliq oq + suzuvchi papka sarig'i va nozik qizil dog'lar (15.11 egasi: ko'k yo'q; ranglar — tokenlardan) — shisha egilishi ko'rinishi uchun */
 html.lg-on body{background:transparent!important}
 .lg-amb{position:fixed;inset:-12vmax;z-index:-1;pointer-events:none;
- background:radial-gradient(34vmax 30vmax at 14% 18%,rgba(245,180,0,.42),transparent 70%),radial-gradient(30vmax 34vmax at 88% 26%,rgba(46,92,220,.2),transparent 70%),radial-gradient(40vmax 30vmax at 62% 92%,rgba(255,196,120,.42),transparent 70%),radial-gradient(26vmax 22vmax at 30% 70%,rgba(245,180,0,.22),transparent 70%);
+ background:radial-gradient(34vmax 30vmax at 14% 18%,color-mix(in srgb,var(--c-brand,#F5B400) 42%,transparent),transparent 70%),radial-gradient(30vmax 34vmax at 88% 26%,color-mix(in srgb,var(--c-danger,#B3261E) 12%,transparent),transparent 70%),radial-gradient(40vmax 30vmax at 62% 92%,color-mix(in srgb,var(--c-brand,#F5B400) 30%,transparent),transparent 70%),radial-gradient(26vmax 22vmax at 30% 70%,color-mix(in srgb,var(--c-brand,#F5B400) 22%,transparent),transparent 70%);
  animation:lg-drift 38s ease-in-out infinite alternate}
-html.lg-dark .lg-amb{background:radial-gradient(34vmax 30vmax at 14% 18%,rgba(245,180,0,.2),transparent 70%),radial-gradient(30vmax 34vmax at 88% 26%,rgba(70,110,255,.22),transparent 70%),radial-gradient(40vmax 30vmax at 62% 92%,rgba(245,150,40,.16),transparent 70%),radial-gradient(26vmax 22vmax at 30% 70%,rgba(120,80,255,.12),transparent 70%)}
+html.lg-dark .lg-amb{background:radial-gradient(34vmax 30vmax at 14% 18%,color-mix(in srgb,var(--c-brand,#F5B400) 20%,transparent),transparent 70%),radial-gradient(30vmax 34vmax at 88% 26%,color-mix(in srgb,var(--c-danger,#B3261E) 16%,transparent),transparent 70%),radial-gradient(40vmax 30vmax at 62% 92%,color-mix(in srgb,var(--c-brand,#F5B400) 14%,transparent),transparent 70%),radial-gradient(26vmax 22vmax at 30% 70%,color-mix(in srgb,var(--c-danger,#B3261E) 8%,transparent),transparent 70%)}
 @keyframes lg-drift{50%{translate:4vmax -3vmax;scale:1.06}to{translate:-3vmax 3vmax;rotate:8deg}}
 .lg-clear{background-color:transparent!important}
-.lg-stage{background:radial-gradient(60vmax 40vmax at 15% 10%,rgba(245,180,0,.3),transparent 70%),radial-gradient(50vmax 50vmax at 90% 80%,rgba(46,92,220,.22),transparent 70%),var(--c-bg,#FFFBF2)!important}
-html.lg-dark .lg-stage{background:radial-gradient(60vmax 40vmax at 15% 10%,rgba(245,180,0,.16),transparent 70%),radial-gradient(50vmax 50vmax at 90% 80%,rgba(70,110,255,.2),transparent 70%),var(--c-bg,#0F0E0C)!important}
+.lg-stage{background:radial-gradient(60vmax 40vmax at 15% 10%,color-mix(in srgb,var(--c-brand,#F5B400) 30%,transparent),transparent 70%),radial-gradient(50vmax 50vmax at 90% 80%,color-mix(in srgb,var(--c-danger,#B3261E) 12%,transparent),transparent 70%),var(--c-bg,#FFFBF2)!important}
+html.lg-dark .lg-stage{background:radial-gradient(60vmax 40vmax at 15% 10%,color-mix(in srgb,var(--c-brand,#F5B400) 16%,transparent),transparent 70%),radial-gradient(50vmax 50vmax at 90% 80%,color-mix(in srgb,var(--c-danger,#B3261E) 14%,transparent),transparent 70%),var(--c-bg,#0F0E0C)!important}
 
 /* MATERIAL */
 .lg-s,.lg-b,.lg-c{
@@ -47,7 +47,7 @@ html.lg-dark .lg-stage{background:radial-gradient(60vmax 40vmax at 15% 10%,rgba(
 .lg-b{--lg-a:var(--lg-a-b);border-radius:999px!important}
 .lg-c{border-radius:var(--lg-r-card)!important}
 .lg-solid{--lg-a:var(--lg-a-solid)}
-.lg-in{--lg-a:var(--lg-a-in);-webkit-backdrop-filter:none!important;backdrop-filter:none!important;--lg-shadow:0 1px 2px rgba(11,27,58,.08)}
+.lg-in{--lg-a:var(--lg-a-in);-webkit-backdrop-filter:none!important;backdrop-filter:none!important;--lg-shadow:0 1px 2px rgba(0,0,0,.08)}
 .lg-in.lg-solid{--lg-a:var(--lg-a-solid)}
 .lg-press{transition-duration:.14s,.14s,.25s,.3s,.3s,.2s!important}
 html.lg-lite .lg-s,html.lg-lite .lg-b,html.lg-lite .lg-c{--lg-bf:blur(var(--lg-blur)) saturate(1.6)}
