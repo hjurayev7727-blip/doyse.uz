@@ -5,7 +5,7 @@
 .mn1 .in1m li svg{flex:none;margin-top:3px;color:var(--c-ok)}
 .mn1 .ld1m{margin:0;font:600 18px/1.45 var(--sans);color:var(--c-text)}
 .mn1 .ch1m{display:inline-flex;align-items:center;gap:6px;margin:0 0 14px;padding:5px 12px;border-radius:999px;background:var(--c-surface-2);color:var(--c-muted);font:600 13px var(--sans);border:0}
-.mn1 .ch1m.on{background:var(--s3tint);color:#7A5600}
+.mn1 .ch1m.on{background:var(--s3tint);color:var(--c-text)}
 .mn1 .ch1m.no{background:var(--c-danger-bg);color:var(--c-danger)}
 .mn1 button.ch1m{cursor:pointer;min-height:36px;margin:0}
 .mn1 .dg1m{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;padding:16px 20px;margin-bottom:18px}
@@ -16,7 +16,7 @@
 .mn1 .rn1m{max-width:760px;margin:0 auto;padding:22px}
 .mn1 .ld1m.rn1m,.mn1 .rn1m.ld1m{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;color:var(--c-muted)}
 .mn1 .hd1m{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.mn1 .tm1m{min-width:44px;padding:4px 10px;border-radius:999px;background:var(--s3tint);color:#7A5600;font:800 16px "Geist Mono",monospace;text-align:center}
+.mn1 .tm1m{min-width:44px;padding:4px 10px;border-radius:999px;background:var(--s3tint);color:var(--c-text);font:800 16px "Geist Mono",monospace;text-align:center}
 .mn1 .tm1m.lw{background:var(--c-danger-bg);color:var(--c-danger);animation:pl1m 1s infinite}
 @keyframes pl1m{50%{transform:scale(1.08)}}
 .mn1 .pb1m{height:6px;margin:12px 0 16px;border-radius:6px;background:var(--c-surface-2);overflow:hidden}
@@ -50,7 +50,7 @@
 .mn1 .lv1m b{text-align:right}
 .mn1 .rv1m{margin:14px 0;text-align:left}.mn1 .rv1m summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--c-muted)}
 .mn1 .lm1m{max-width:620px;margin:0 auto 22px;padding:24px;text-align:center}.mn1 .lm1m p{color:var(--c-muted);line-height:1.55}
-.mn1 .of1m{display:inline-block;padding:8px 14px;border-radius:12px;background:var(--s3tint);color:#7A5600!important;font-weight:700}
+.mn1 .of1m{display:inline-block;padding:8px 14px;border-radius:12px;background:var(--s3tint);color:var(--c-text)!important;font-weight:700}
 
 /* kartochka */
 .mn1 .tp1m{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
