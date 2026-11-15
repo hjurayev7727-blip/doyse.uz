@@ -148,3 +148,8 @@ main#vw:focus,main#vw:focus-visible{outline:0}
 .ak2-cvn{overflow-wrap:normal;word-break:normal;hyphens:none}
 .ak2-cv::before{content:"";position:absolute;right:-30px;top:-40px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(245,180,0,.22),transparent 70%)}
 .ak2-grid:not(.q) .ak2-c[data-fl]{display:none}
+
+/* 15.11 (8-poll): kurs muqovasi — fotoreal rasm (/sayt/muqova/k-<kod>.jpg); rasm yo'q bo'lsa <img> o'chadi va SVG chizma qoladi */
+.ak2-im{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:75% 30%}
+.ak2-cv:has(.ak2-im) .ak2-ill,.ak2-cv:has(.ak2-im)::before{display:none}
+.ak2-cv:has(.ak2-im)::after{background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.35) 45%,transparent 75%)}

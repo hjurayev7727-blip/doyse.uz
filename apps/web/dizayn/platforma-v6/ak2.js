@@ -18,7 +18,7 @@ const ak2Stars = v => '<span class="ak2-st" role="img" aria-label="' + v + ' / 5
 const ak2H = s => [...s].reduce((a, ch) => (a * 31 + ch.charCodeAt(0)) >>> 0, 7);
 function ak2Cover(c, big) {
   const [a, b] = ak2Col(c.yonalish), h = ak2H(c.kod || ''), [nt, ill] = ak2Ill(c.kod);
-  return '<div class="ak2-cv' + (big ? ' big' : '') + '" style="--a:' + a + ';--b:' + b + ';--r:' + (h % 4) * 90 + 'deg"><span class="ak2-cvt">' + esc(c.turi || '') + '</span>' + ill + '<b class="ak2-cvn">' + esc(nt || c.nom || '') + '</b></div>';
+  return '<div class="ak2-cv' + (big ? ' big' : '') + '" style="--a:' + a + ';--b:' + b + ';--r:' + (h % 4) * 90 + 'deg"><img class="ak2-im" src="/sayt/muqova/k-' + esc(c.kod || '') + '.jpg" alt="" loading="lazy"><span class="ak2-cvt">' + esc(c.turi || '') + '</span>' + ill + '<b class="ak2-cvn">' + esc(nt || c.nom || '') + '</b></div>';
 }
 function ak2Proof(c, S) {
   const r = S.r?.[c.kod], w = S.w?.[c.kod] || 0;

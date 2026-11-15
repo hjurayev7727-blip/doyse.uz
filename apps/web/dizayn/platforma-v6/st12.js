@@ -6,7 +6,7 @@
 const cov12=(id,c,ic)=>`<span class="cv12" style="--c:${c}">${ic?`<i class="ci12">${ic}</i>`:''}<img src="/sayt/muqova/${id}.jpg" alt="" loading="lazy"></span>`;
 /* Banner: sahna rasmi (/sayt/muqova/b-<id>.jpg, 21:9) butun ko'rinadi; rasm yo'q bo'lsa — katta sarlavhali poster */
 // rasm topilmasa o'chiriladi — ostidagi fan rangi/poster qoladi (CSP inline onerror'ni bloklaydi, shuning uchun bitta listener)
-document.addEventListener('error',e=>{const t=e.target;if(t?.tagName==='IMG'&&t.parentElement?.classList.contains('cv12'))t.remove()},true);
+document.addEventListener('error',e=>{const t=e.target;if(t?.tagName==='IMG'&&(t.parentElement?.classList.contains('cv12')||t.classList.contains('ak2-im')))t.remove()},true);
 const post12=(id,c,w)=>`<span class="cv12 pp12" style="--c:${c}"><b class="pw12" aria-hidden="true">${w}</b><img src="/sayt/muqova/b-${id}.jpg" alt="" loading="lazy"></span>`;
 
 /* ----- 1. Banner-karusel: 4 slayd, strelkalar, 7 s da o'zi suriladi (harakat kamaytirilganda — yo'q) ----- */
@@ -32,7 +32,7 @@ function fanCard12(f){const on=f.st==='open',L=fanTopics(f.id),mq=L.reduce((a,t)
   `<span class="fb12">${on?`${p[0]?'Davom etamiz':'Boshlaymiz'}${ic2(I3.go,16)}`:'Kutamiz'}</span></a>`}
 // 14.11 (8-poll): katalog kurslar bo'yicha; banki yo'q fan — «Tez kunda» + «Ochilganda xabar bering» (fan.bell). Bosh sahifada — faqat ochiq fanlar
 const bell12=()=>{try{return JSON.parse(localStorage.getItem('dy_bell')||'[]')}catch{return []}};
-const fanSoon12=f=>{const w=bell12().includes(f.id);return `<button class="fk12 rv2 soon" data-bell12="${f.id}"${w?' disabled':''}><span class="fv12"><span class="cv12" style="--c:${f.c?.[0]||'#888'}"><i class="ci12">${fanIcon(f.id,36)}</i></span><em>Tez kunda</em></span><b>${esc(f.n)}</b><small>Tayyorlanmoqda</small><span class="fb12">${w?'Ochilganda xabar beramiz':'Ochilganda xabar bering'}</span></button>`};
+const fanSoon12=f=>{const w=bell12().includes(f.id);return `<button class="fk12 rv2 soon" data-bell12="${f.id}"${w?' disabled':''}><span class="fv12">${cov12(f.id,f.c?.[0]||'#888',fanIcon(f.id,36))}<em>Tez kunda</em></span><b>${esc(f.n)}</b><small>Tayyorlanmoqda</small><span class="fb12">${w?'Ochilganda xabar beramiz':'Ochilganda xabar bering'}</span></button>`};
 const fanRow12=F=>`<div class="fg12">${F.map(f=>f.st==='open'?fanCard12(f):fanSoon12(f)).join('')}</div>`;
 const fanGrid12=all=>{const F=(STATS.fans||[]).slice().sort((a,b)=>(b.st==='open')-(a.st==='open'));if(!F.length)return '';
  if(!all)return fanRow12(F.filter(f=>f.st==='open'));
@@ -66,7 +66,7 @@ const home12=()=>{if(!TP.length)return `<div class="v2 v3">${promo3()}${hero3()}
  return `<div class="v2 v3 h12">${promo3()}${hero3()}${src3()}${banner12()}${fans12()}${free3()}${laptop12()}${games19()}${price3()}${app12()}${faq12()}${cta3()}${foot2()}</div>`};
 V.home=()=>{setTimeout(()=>{fx2();bnInit12();document.querySelector('.ls12 video[autoplay]')?.play().catch(()=>{})},0);return home12()};
 /* #/fanlar ro'yxati ham Bosh sahifadagi muqovali kartalar bilan (bitta uslub); #/fanlar/<fan> o'zgarmaydi */
-const fanlar12=V.fanlar;V.fanlar=a=>{const g=a[1]?'':fanGrid12(1);if(!g)return fanlar12(a);setTimeout(fx2,0);return `<div class="v2 v3 h12"><section class="sc3 fs12"><div class="hd12"><h1>Fanlar</h1></div>${g}</section></div>`};
+const fanlar12=V.fanlar;V.fanlar=a=>{const g=a[1]?'':fanGrid12(1);if(!g)return fanlar12(a);setTimeout(fx2,0);return `<div class="v2 v3 h12"><section class="sc3 fs12"><div class="hd12"><h1>Fanlar</h1></div><div class="fb12b">${post12('fanlar','#F5B400','Fanlar')}</div>${g}</section></div>`};
 
 /* ----- 6. Kunlik mukofot: 7 kun, k-kun = k coin; kirganga Boshda kuniga 1 marta o'zi ochiladi, coin chipi bosilganda ham ----- */
 const kbDay12=()=>new Date().toISOString().slice(0,10);
