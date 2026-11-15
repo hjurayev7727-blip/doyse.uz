@@ -126,6 +126,16 @@ A+ Mini App prototipi alohida sessiyada (`docs/maket/aplus-prototip.html`).
 
 Rad etilgan namunalar main’dan qaytarilgan (48f7be2, f69db78); A+ brendi (6963750) va avtomatik `?v=` (7347453) qolgan.
 
+**Liquid Glass panellar va kontrast (16.11, egasi, 4+1 poll; promo video bilan birga):**
+- Sarlavha va tab-bar — Apple Liquid Glass: suzuvchi shisha kapsula (chetdan 10px, radius 22/30), kontent ostidan o‘tadi;
+  `blur(14px) saturate(190%)` + ichki oq qirra + yuqori-chap yaltirash. Faol tab — sariq shisha tabletka. Kartalar shishaga O‘TMAYDI
+  (15.11 «kasha rang» qarori kuchda). Telegram WebView (WebKit) da ham ishlaydigan usul: SVG sinish filtri ishlatilmaydi.
+- Kontrast — WCAG AA hamma matnga (kichik 4.5:1, katta 3:1). Ildiz xato tuzatildi: `.ph button{background:none;color:inherit}`
+  `:where(.ph) button` ga o‘tdi — tugma-kartalar (`.ser` Kunlik serial, `.post` Duel, `.dk2` Premium) o‘z qora/rangli fonini qaytardi.
+  To‘qlashtirildi: natija raqam chiplari (to‘g‘ri #178048, xato #C9302A), `--ok` #17763F, do‘kon narxi #7A5600, Premium yorliq foni
+  och oltin, «Ish №» #5C4F2E, Duel kartasi #D23A2E→#9E1226, Bosh banneri boshi rangi 65%+qora.
+- Logo — sariq tabli papka + «DOYSE», ichida «D» harfi YO‘Q (favicon bilan bir xil).
+
 ## 0. TUZATISH — v5 (15.11 tun, egasi, yana 8 poll). Quyidagi bilan zid joyda SHU BO‘LIM ustun.
 
 Qora-sariq namunalar (40157e1, 07ae95c) rad etildi: «premium emas, qabriston». «Yagona palitra» degani — Mini App va A+ ham
