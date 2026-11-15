@@ -48,6 +48,7 @@ new_sqlite_classes = ["QuizTimer"]
 [vars]
 BOT_USERNAME = "doyse_uz_bot"
 APP_URL = "https://doyse.uz"
+MINI_URL = "https://mini.doyse.uz"   # 15.11: bot tugmalari yangi Mini App'ni ochadi (docs/MINI-APP.md, 4-bo'lim)
 # 14.11: Google bilan kirish — OAuth Client ID (ochiq qiymat, sir emas). Loyiha: Google Cloud «DOYSE» (doyse-514712), origin: doyse.uz, www.doyse.uz
 GOOGLE_CLIENT_ID = "970815191033-2jv7mghg6k0mnq6gmgv2dru1r870v3n2.apps.googleusercontent.com"
 # Payme (Merchant API): kassa «DOYSE» (YURISTIM TEAM MCHJ). Sandbox testlari 29.09.2026 da o‘tdi. Sinov kassasi uchun: PAYME_TEST = "1" (test.paycom.uz).
