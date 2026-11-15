@@ -62,5 +62,9 @@ rep(L, 'import { LiveMotion } from "@/components/v6/motion";\n', 'import { LiveM
 rep(L, '        <LiveMotion />\n', '        <LiveMotion />\n        <DoyseGlass />\n')
 # kirish tugmasi: Telegram ko'ki kulrangga aylangach, shisha qatlami ostida oq matn o'qilmay qoldi — asosiy rang (sariq fon, qora matn)
 rep('src/components/telegram-bot-login.tsx', 'bg-[#A5A198] text-white hover:bg-[#99948A]', 'bg-[#F5B400] text-[#111111] hover:bg-[#E0A500]')
+# kanal kartasi belgisi va tugmasi: xuddi shu sabab (kulrang fonda oq) — sariq fon, qora matn, oltin soya
+rep('src/app/v6.css', 'background:#99948A;color:#fff', 'background:#F5B400;color:#111111')
+rep('src/app/kristall.css', 'background:#99948A;color:#fff', 'background:#F5B400;color:#111111', 2)
+rep('src/app/kristall.css', '#767167', '#B88700', 4)
 rep('src/components/telegram-init.tsx', 'const scheme = app.colorScheme === "dark" ? "dark" : "light";', 'const scheme = "light" as const;   // 15.11 (egasi): faqat yorug\' tema (Telegram qorong\'i bo\'lsa ham)')
 print('✅ patch: package.json, next.config.ts, api/doyse (route, play, oyin, dars), aplus-ustiga, ranglar, iOS 27 shisha')

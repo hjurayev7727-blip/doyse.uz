@@ -556,7 +556,7 @@ html.lite .girih,html.lite .rays,html.lite .confetti,html.lite .sweep,html.lite 
 .A .refer small{display:block;font-size:12.5px;font-weight:700;color:var(--gold-text);margin:3px 0 8px}
 .A .refer .rb{display:inline-block;font-size:13px;font-weight:900;letter-spacing:.04em;text-transform:uppercase;background:var(--acc);color:var(--acc-ink);border-radius:12px;padding:8px 12px;box-shadow:0 3px 0 var(--acc-edge)}
 .A .chan{text-decoration:none;color:inherit;display:flex;align-items:center;gap:12px;padding:12px;border:2px solid var(--line);border-bottom-width:5px;border-radius:20px;box-shadow:var(--shadow)}
-.A .chan .ci{width:40px;height:40px;border-radius:50%;background:#99948A;color:#fff;display:grid;place-items:center;flex:none}
+.A .chan .ci{width:40px;height:40px;border-radius:50%;background:#F5B400;color:#111111;display:grid;place-items:center;flex:none}
 .A .chan .ci svg{width:20px;height:20px}
 .A .chan b{display:block;font-size:15px;font-weight:900}.A .chan small{font-size:12.5px;font-weight:700;color:var(--mute)}
 .A .chan>svg{width:18px;height:18px;margin-left:auto;color:var(--hint)}
