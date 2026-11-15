@@ -36,15 +36,21 @@ echo "Manba: $F"
 
 # --- sinov bazasini tozalash (faqat doyse-sinov) va import ---
 L="$(mktemp "${TMPDIR:-/tmp}/sinov-drop.XXXXXX")"
-wrangler d1 execute doyse-sinov --remote -c .wrangler.sinov.toml --json 2>/dev/null \
-  --command "select type, name from sqlite_master where type in ('table','view') and name not like 'sqlite_%' and name not like '_cf_%'" \
-  | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const r=JSON.parse(s)[0].results;process.stdout.write(["PRAGMA defer_foreign_keys=TRUE;",...r.filter(x=>x.type==="view").map(x=>`DROP VIEW IF EXISTS "${x.name}";`),...r.filter(x=>x.type==="table").map(x=>`DROP TABLE IF EXISTS "${x.name}";`)].join("\n")+"\n")})' > "$L"
-echo "Sinovdan o'chiriladigan: $(grep -c '^DROP' "$L") ta jadval/ko'rinish"
-wrangler d1 execute doyse-sinov --remote -y -c .wrangler.sinov.toml --file "$L" > /dev/null
 # D1 bitta buyruqni 100 KB bilan cheklaydi (SQLITE_TOOBIG) — katta kv qatorlari (ulashish rasmlari) API orqali parametr bilan yoziladi
 K="$(mktemp "${TMPDIR:-/tmp}/sinov-k.XXXXXX")"
 python3 "$ROOT/scripts/sinov-katta-qator.py" "$F2" "$K"
-wrangler d1 execute doyse-sinov --remote -y -c .wrangler.sinov.toml --file "$K.sql" | tail -3
+# 15.11: import tarmoq xatosida ikki marta yiqilgan, `| tail` esa xatoni yashirgan — tozalash+import 3 martagacha, xato aniq ko'rinadi
+tozala() {
+  wrangler d1 execute doyse-sinov --remote -c .wrangler.sinov.toml --json 2>/dev/null \
+    --command "select type, name from sqlite_master where type in ('table','view') and name not like 'sqlite_%' and name not like '_cf_%'" \
+    | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const r=JSON.parse(s)[0].results;process.stdout.write(["PRAGMA defer_foreign_keys=TRUE;",...r.filter(x=>x.type==="view").map(x=>`DROP VIEW IF EXISTS "${x.name}";`),...r.filter(x=>x.type==="table").map(x=>`DROP TABLE IF EXISTS "${x.name}";`)].join("\n")+"\n")})' > "$L"
+  echo "Sinovdan o'chiriladigan: $(grep -c '^DROP' "$L") ta jadval/ko'rinish"
+  wrangler d1 execute doyse-sinov --remote -y -c .wrangler.sinov.toml --file "$L" > /dev/null
+}
+i=1; until tozala && wrangler d1 execute doyse-sinov --remote -y -c .wrangler.sinov.toml --file "$K.sql" > "$K.log" 2>&1; do
+  tail -5 "$K.log" 2>/dev/null; [ "$i" -lt 3 ] || { echo "❌ Sinov bazasiga import 3 urinishda ham o'tmadi (tarmoq?). Prod o'zgarmagan."; exit 1; }
+  echo "Import yiqildi — qayta urinish ($i/2)…"; i=$((i+1)); sleep 5
+done; tail -3 "$K.log"
 ACC="${CLOUDFLARE_ACCOUNT_ID:-$(node -e 'fetch("https://api.cloudflare.com/client/v4/accounts",{headers:{Authorization:"Bearer "+process.env.CLOUDFLARE_API_TOKEN}}).then(r=>r.json()).then(j=>{if(!j.success||j.result.length!==1)process.exit(1);console.log(j.result[0].id)})')}"
 [ -n "$ACC" ] || { echo "❌ Cloudflare hisob ID aniqlanmadi (CLOUDFLARE_ACCOUNT_ID bering)."; exit 1; }
 ACC="$ACC" DB="$MAQSAD" node -e '
@@ -59,7 +65,7 @@ ACC="$ACC" DB="$MAQSAD" node -e '
     }
     console.log(`katta qatorlar yozildi: ${rows.length}`);
   })();' "$K.json"
-rm -f "$L" "$K" "$K.sql" "$K.json"; [ -n "$U" ] && rm -f "$U"
+rm -f "$L" "$K" "$K.sql" "$K.json" "$K.log"; [ -n "$U" ] && rm -f "$U"
 # fanlar ro'yxati keshi (index.mjs: stats, kalitda `fanv`) — yangi ma'lumot darhol ko'rinsin
 wrangler d1 execute doyse-sinov --remote -y -c .wrangler.sinov.toml --command "INSERT INTO kv (k, v) VALUES ('fanv', '$(date +%s)000') ON CONFLICT(k) DO UPDATE SET v = excluded.v" > /dev/null 2>&1
 N=$(wrangler d1 execute doyse-sinov --remote -c .wrangler.sinov.toml --json --command "select count(*) n from kv" 2>/dev/null | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s)[0].results[0].n))')
