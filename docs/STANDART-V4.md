@@ -47,6 +47,11 @@ talabi (rasmli sahna, mavzu kartasida muqova, o‘yinga sayt banneri) BEKOR; «t
 - **Profil:** ism/liga/medal/statistika · Premium · Sozlamalar · Ko‘rish rejimi (faqat admin).
 - **Takror qoidasi:** har narsa bitta joyda; Bosh sahifa — istisno (vazifa, seriya, serial u yerda takrorlanishi mumkin).
 
+**Kreativ qatlam (16.11, poll):** Bosh «Bugungi vazifa» — kunlik yo‘l (10 tosh, Doysecha har javobda oldinga, oxirida sandiq);
+Mashq mavzulari — xarita-yo‘l (ilonsimon tugunlar, 1–3 yulduz, «hozir» belgisi va Doysecha); «Butun fan bo‘yicha» — faqat Aqlli mashq
+va Diagnostika; savol ekrani — combo, 3 jon (faqat Blits va Duel), Doysecha har javobga gapiradi, to‘g‘rida konfetti va «+1 🪙»,
+xatoda silkinish; natija — 1–3 yulduz va ochiladigan sandiq; Profil — liga zinapoyasi va nishonlar javoni (olinmagani soya).
+
 **Prototip qarorlari (16.11, 8 poll):** to‘liq bosiladigan HTML prototip (Figma emas) — hamma ekran va oqim; 3 uslub almashtirgich
 bilan (o‘yinsimon · sokin premium · avvalgiga yaqin), egasi tanlaydi; haqiqiy JH mavzulari va bankdagi haqiqiy savollar (namuna);
 savol ekrani — darhol javob, to‘g‘ri yashil / xato qizil, izoh va «📚 Manba: JK …» qatori, «Keyingi»; natija — ball, aniqlik,
