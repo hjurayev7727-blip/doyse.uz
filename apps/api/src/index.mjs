@@ -104,7 +104,7 @@ function reply(req, body, status = 200) {
 }
 
 // v22: «Talaba ko'zi bilan» rejimida bajarilmaydigan amallar (reyting, liga, faollik, to'lov, shikoyat, duel, musobaqa)
-const KO_BLOCK = new Set(['prog.save', 'act.add', 'kun.done', 'contest.submit', 'duel.new', 'duel.join', 'duel.ans', 'pay.new', 'pay.receipt', 'sub.trial', 'q.report', 'hw.ans', 'goal.set', 'ref.contest', 'cheat', 'g31.finish', 'shop.buy', 'shop.equip', 'shop.cert', 'dt.ans', 'xk.ans', 'ser.done', 'sim.finish', 'pair.invite', 'pair.join', 'pair.leave', 'ses.help', 'm6.tq.done', 'm6.jk', 'm6.duel.rand.done', 'm6.vip.buy', 'm6.sud.join', 'm6.ml.save']);
+const KO_BLOCK = new Set(['prog.save', 'act.add', 'kun.done', 'contest.submit', 'duel.new', 'duel.join', 'duel.ans', 'pay.new', 'pay.receipt', 'sub.trial', 'q.report', 'hw.ans', 'goal.set', 'ref.contest', 'cheat', 'g31.finish', 'shop.buy', 'shop.equip', 'shop.cert', 'dt.ans', 'xk.ans', 'ser.done', 'sim.finish', 'pair.invite', 'pair.join', 'pair.leave', 'ses.help', 'm6.tq.done', 'm6.jk', 'm6.duel.rand.done', 'm6.vip.buy', 'm6.sud.join', 'm6.ml.save', 'm6.sinov.done']);
 // 16-poll (11): sayt amallariga IP bo'yicha limit — izolyat xotirasida (D1 ga yozuvsiz); kirish/token amallari qattiqroq
 function ipSlow(a, ip) {
   if (!ip || !/^(web\.|tg\.alogin|pay\.)/.test(a)) return false;

@@ -165,6 +165,7 @@ body.kob #m6{top:36px}
 .book .pg{height:4px;border-radius:4px;background:var(--k-wh35);overflow:hidden}
 .book .pg i{display:block;height:100%;background:var(--k-white)}
 .book.cur{outline:3px solid var(--k-ink);outline-offset:2px}
+.book.soon{filter:grayscale(1);opacity:.55;cursor:not-allowed}.book .tz{align-self:flex-start;font-size:10px;font-weight:800;padding:1px 6px;border-radius:999px;background:var(--k-ink);color:var(--k-white)}
 .book.dk{color:var(--k-ink)}.book.dk .pg{background:var(--k-sh)}.book.dk .pg i{background:var(--k-ink)}
 /* qoplamalar */
 .ov{position:absolute;inset:0;z-index:20;background:var(--k-bg);display:flex;flex-direction:column}
@@ -391,6 +392,14 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .idc .sd{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;text-align:left;background:linear-gradient(135deg,var(--k-brand-l),var(--k-card) 55%,var(--k-brand-l));border:2px solid var(--k-ink);box-shadow:0 5px 0 var(--k-ink)}
 #m6.pr .idc .sd{border:3px solid transparent;background:linear-gradient(135deg,var(--k-brand-l),var(--k-card) 55%,var(--k-brand-l)) padding-box,linear-gradient(120deg,var(--k-gold1),var(--k-gold2),var(--k-gold3),var(--k-gold2)) border-box;box-shadow:0 5px 0 var(--k-gold3)}
 .idc .sd.b{transform:rotateY(180deg)}
+/* do‘kon: «Guvohnoma foni» (bg) — old tomonga nozik naqsh, faqat tokenlar */
+.idc.bgp .sd:not(.b){background:radial-gradient(circle at 100% 0,var(--k-brand-l) 0 24%,transparent 24.5%),repeating-linear-gradient(135deg,var(--k-card) 0 10px,var(--k-brand-l) 10px 12px)}
+#m6.pr .idc.bgp .sd:not(.b){background:radial-gradient(circle at 100% 0,var(--k-brand-l) 0 24%,transparent 24.5%) padding-box,repeating-linear-gradient(135deg,var(--k-card) 0 10px,var(--k-brand-l) 10px 12px) padding-box,linear-gradient(120deg,var(--k-gold1),var(--k-gold2),var(--k-gold3),var(--k-gold2)) border-box}
+/* do‘kon: «Doysecha shlyapasi» (hat) — maskot boshida kichik silindr */
+.dyh{position:relative;display:inline-block;line-height:0}
+.dyh .hat{position:absolute;left:52%;top:calc(var(--s) * -.2);width:calc(var(--s) * .44);transform:translateX(-50%) rotate(-9deg);pointer-events:none}
+.dyh .hat svg{display:block;width:100%;height:auto}
+.dyh .h1{fill:var(--k-ink)}.dyh .h2{fill:var(--k-brand)}.dyh .h3{fill:var(--k-dark3)}
 .idc .hd2{display:flex;align-items:center;gap:7px;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--k-mute)}
 .idc .hd2 .k-logo{transform:scale(.75);margin:0}
 .idc .nm{font-family:var(--f-d);font-weight:800;font-size:21px;line-height:1.05}

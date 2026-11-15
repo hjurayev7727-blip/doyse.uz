@@ -7,6 +7,7 @@ import { sha } from '../src/util.mjs';
 import { PLAN_DEF, premiumOf } from '../src/premium.mjs';
 import { PUBLIC_M6, TQ, JK, tierOf, topicPool, shortName } from '../src/mini6.mjs';
 import { PUBLIC_V33 } from '../src/v33.mjs';
+import { SQ } from '../src/sinov_data.mjs';
 
 const D = new DatabaseSync(':memory:');
 D.exec(readFileSync(new URL('../schema.sql', import.meta.url), 'utf8'));
@@ -95,6 +96,60 @@ if (mc) {
   ok(due.ok && due.total >= 1, 'xk.due kitobni ko\'radi (muddati ertaga): total ' + due.total);
 }
 
+// --- m6.topics: har fan uchun mavzular xaritasi (bank kodda) ---
+const tj = await call('m6.topics', { fan: 'jh' });
+ok(tj.ok && tj.fan === 'jh' && tj.list.length === 15 && tj.list[0].id === 'm01' && tj.list[0].name.length > 5 && tj.list.every(t => t.cnt >= 30 && t.ty.includes('mc')), 'm6.topics jh: 15 mavzu — ' + JSON.stringify(tj.list[0]));
+const td = await call('m6.topics', { fan: 'dhn' });
+ok(td.ok && td.list.length === 15 && td.list.every(t => t.cnt > 0 && t.ty.every(y => y === 'mc' || y === 'tf')), 'm6.topics dhn: 15 mavzu, faqat mc/tf — ' + JSON.stringify(td.list[0]));
+const ts = await call('m6.topics', { fan: 'shh' });
+ok(ts.list.length === 5 && ts.list[0].id === 'S01' && ts.list[0].cnt === 6, 'm6.topics shh: 5 mavzu × 6 — ' + JSON.stringify(ts.list[0]));
+ok((await call('m6.topics', { fan: 'yoq' })).err === 'auth' && (await call('m6.topics', { stok: P.stok })).fan === 'jh', 'm6.topics: noma\'lum fan — joriy fan (auth bilan)');
+r = await call('m6.tq', { stok: P.stok, fan: 'dht', topic: 'b01', n: 6 });
+ok(r.ok && r.qs.length === 6 && r.qs.every(q => (q.typ === 'mc' || q.typ === 'tf') && q.o.length >= 2 && q.c !== undefined), 'm6.tq arena (dht b01): 6 savol mc/tf — ' + r.qs.map(q => q.typ));
+// --- bir nechta mavzuli to'plam («O'zingiz uchun dars») ---
+r = await call('m6.tq', { stok: P.stok, fan: 'jh', topics: ['m05', 'm06'], n: 12 });
+const cntBy = r.qs.reduce((a, q) => (a[q.m] = (a[q.m] || 0) + 1, a), {});
+ok(r.ok && r.qs.length === 12 && cntBy.m05 === 6 && cntBy.m06 === 6 && r.topics.join() === 'm05,m06', 'multi: 12 savol, 6 + 6 — ' + JSON.stringify(cntBy));
+ok((await call('m6.tq.done', { stok: P.stok, fan: 'jh', topic: 'm05', res: [{ id: r.qs[0].id, ok: 1 }] })).e === 'sess', 'multi: bitta mavzu bilan yakun — sess');
+const mres = r.qs.map(q => ({ id: q.id, ok: q.m === 'm05' ? 1 : 0 }));
+const md = await call('m6.tq.done', { stok: P.stok, fan: 'jh', topics: ['m06', 'm05'], res: mres });
+ok(md.ok && md.tp.m05 === 100 && md.tp.m06 === 0 && md.pct === 50, 'multi yakun: har savol o\'z mavzusiga — ' + JSON.stringify(md.tp));
+const lt2 = JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('lt_' + P.pk).v);
+ok(lt2.m05?.[0] === 6 && lt2.m05?.[1] === 6 && lt2.m06?.[0] === 6 && lt2.m06?.[1] === 0, 'multi: lt_ ikkala mavzuga — ' + JSON.stringify({ m05: lt2.m05, m06: lt2.m06 }));
+r = await call('m6.tq', { stok: P.stok, fan: 'dhn', topics: ['d01', 'd02'], n: 10, types: ['multi'] });
+ok(r.ok && r.qs.length === 10 && r.qs.every(q => q.typ === 'mc' || q.typ === 'tf'), 'multi: bankda yo\'q tur — bankdagi turlar (arena)');
+r = await call('m6.tq', { stok: V.stok, fan: 'dht', topics: ['b01', 'b02'], n: 999 });
+ok(r.ok && r.qs.length === 12 && r.cap === 12, 'multi VIP: to\'plamdagi hammasi (12)');
+r = await call('m6.tq', { stok: P.stok, fan: 'jh', topics: ['m07', 'm08'], n: 30 });
+ok(r.e === 'cap' && r.cap === TQ.pro, 'multi Premium: 30 > 20 → cap');
+
+// --- «O'zingizni sinab ko'ring» (JH 300) ---
+ok(SQ.length === 300 && new Set(SQ.map(q => q.id)).size === 300 && SQ[0].id === 's001' && SQ.every(q => q.o.length === 4 && q.c >= 0 && q.c < 4 && ['o', 'or', 'q'].includes(q.lv) && q.bo >= 1 && q.bo <= 10), 'sinov banki: 300, s001…, 4 variant, lv/bo');
+const LV3 = { o: 0, or: 1, q: 2 }, ordered = qs => qs.every((q, i) => !i || LV3[qs[i - 1].lv] <= LV3[q.lv]);
+const sf = await call('m6.sinov', { stok: F.stok, n: 50 }), sf2 = await call('m6.sinov', { stok: F.stok, n: 'all' });
+ok(sf.sample === true && sf.n === 5 && sf.qs.map(q => q.id).join() === sf2.qs.map(q => q.id).join() && sf.qs.every(q => q.lv === 'o') && new Set(sf.qs.map(q => q.bo)).size === 5, 'bepul: n ga qaramay bir xil 5 ta oson namuna — ' + sf.qs.map(q => q.id));
+const okAns = q => q.o[q.c] === SQ.find(x => x.id === q.id).o[SQ.find(x => x.id === q.id).c];
+ok(sf.qs.every(okAns) && sf.qs.some(q => q.c !== 0), 'variantlar aralashgan, c to\'g\'ri variantga ishora qiladi');
+const sfd = await call('m6.sinov.done', { stok: F.stok, res: sf2.qs.map((q, i) => ({ id: q.id, ok: i < 4 ? 1 : 0 })) });
+ok(sfd.ok && sfd.sample && sfd.xp === 0 && sfd.coin === 0 && sfd.pct === 80 && sfd.byLvl.oson === 80 && sfd.byLvl.qiyin === null, 'namuna yakuni: xp/tanga yo\'q, 80% — ' + JSON.stringify(sfd));
+ok((await call('m6.sinov', { stok: P.stok, n: 'all' })).e === 'tier' && (await call('m6.sinov', { stok: P.stok, n: 25 })).e === 'n', 'Premium: all — tier, 25 — n');
+for (const n of [20, 30, 50]) {
+  const x = await call('m6.sinov', { stok: P.stok, n });
+  const lv = x.qs.reduce((a, q) => (a[q.lv] = (a[q.lv] || 0) + 1, a), {}), cat = x.qs.reduce((a, q) => (a[q.lv + q.bo] = (a[q.lv + q.bo] || 0) + 1, a), {}), cv = Object.values(cat);
+  ok(x.ok && !x.sample && x.qs.length === n && new Set(x.qs.map(q => q.id)).size === n && ordered(x.qs) && Math.max(...Object.values(lv)) - Math.min(...Object.values(lv)) <= 1 && Math.max(...cv) - Math.min(...cv) <= 1 && x.qs.every(okAns), `Premium ${n}: teng ulush (daraja ${JSON.stringify(lv)}, toifa ${Math.min(...cv)}–${Math.max(...cv)}), Oson → Qiyin`);
+}
+const sv = await call('m6.sinov', { stok: V.stok, n: 'all' });
+ok(sv.ok && sv.qs.length === 300 && ordered(sv.qs) && sv.qs[0].lv === 'o' && sv.qs[299].lv === 'q', 'VIP: hammasi (300), tartib bilan');
+const svr = sv.qs.map(q => ({ id: q.id, ok: q.lv === 'o' ? 1 : 0 }));
+ok((await call('m6.sinov.done', { stok: V.stok, res: svr.concat(svr[0]) })).e === 'bad', 'sinov.done: takror id — bad');
+const svd = await call('m6.sinov.done', { stok: V.stok, res: svr });
+ok(svd.ok && svd.n === 300 && svd.right === 100 && svd.pct === 33 && svd.byLvl.oson === 100 && svd.byLvl.orta === 0 && svd.byLvl.qiyin === 0 && Object.keys(svd.byBo).length === 10 && svd.byBo['1'] === 33 && svd.xp === 200 && svd.coin === 100 + TQ.bonus && svd.best.pct === 33, 'sinov.done: hisob — ' + JSON.stringify({ ...svd, byBo: undefined }));
+ok((await call('m6.sinov.done', { stok: V.stok, res: svr })).e === 'nosess', 'sinov.done: bir marta');
+const sv2 = await call('m6.sinov', { stok: V.stok, n: 20 });
+ok(sv2.best?.pct === 33, 'eng yaxshi natija saqlangan');
+await call('m6.sinov.done', { stok: V.stok, res: sv2.qs.map(q => ({ id: q.id, ok: 0 })) });
+ok(JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('m6svb_' + V.pk).v).pct === 33, 'yomonroq natija eng yaxshisini almashtirmaydi');
+
 // --- jokerlar ---
 D.prepare("INSERT INTO act (pk, day, n, ok) VALUES (?, '2026-01-01', 100, 100)").run(F.pk);
 put('w3t_9001', { o0: 100, b: 20, s: 0, xs: 0, fz: 0, h5: 0, hn: 0, own: {}, pks: { [F.pk]: 1 } });   // 20 tanga
@@ -111,8 +166,9 @@ ok(JSON.stringify(shortName('Karimov Ali Valiyevich')) === JSON.stringify({ name
 const ml = await call('m6.ml.save', { stok: F.stok, name: 'Dars', topics: ['m01'], types: ['mc'], n: 10 });
 ok(ml.e === 'pro', '«O\'zingiz uchun dars» — bepulga pro');
 ok((await call('m6.ml.save', { stok: P.stok, name: 'Dars', topics: ['m01'], types: ['mc'], n: 10 })).list.length === 1, 'Premium — saqlandi');
+ok((await call('m6.ml.save', { stok: P.stok, name: 'Shartnoma', topics: ['S01', 'S02'], types: ['vik'], n: 10 })).list[1]?.topics.join() === 'S01,S02', 'arena mavzu kodi katta harf bilan (S01) — saqlandi');
 const cal = await call('m6.cal', { stok: P.stok });
-ok(cal.days.length === 84 && cal.days[83] === 10, 'm6.cal: 84 kun, bugun 10');
+ok(cal.days.length === 84 && cal.days[83] === 22, 'm6.cal: 84 kun, bugun 10 + 12 (multi)');
 
 // --- duel, do'stlar, reyting, Sud zali, guruh (tutun testi) ---
 const d1 = await call('m6.duel.rand', { stok: P.stok });

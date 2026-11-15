@@ -5,17 +5,19 @@
 // D1 o'qishini tejash: holat kv kalitlarida (faqat kalit bo'yicha, LIKE yo'q), og'ir ro'yxatlar (haftalik reyting) — isolate xotirasida 10 daqiqa.
 // kv kalitlari:
 //   m6tq_<kun>_<tg|pk>  bugungi mavzu testlari soni (bepul — 3; atomar UPSERT … RETURNING)
-//   m6s_<pk>            oxirgi berilgan mavzu testi {fan, topic, ids, ts} — m6.tq.done bir marta tekshiradi va o'chiradi
+//   m6s_<pk>            oxirgi berilgan mavzu testi {fan, topic, tps, ids, ts} — m6.tq.done bir marta tekshiradi va o'chiradi (tps — bir nechta mavzuli to'plam)
 //   m6d_<pk>            asinxron duel sessiyasi {id, fan, cs, opp, xp, ts}
 //   m6dp_<fan>          duel natijalari havzasi [{pk, name, ini, xp, ok, ts}] (≤ 60; pk mijozga chiqmaydi)
 //   m6dw_<kun>_<tg|pk>  bugun tanga berilgan duel g'alabalari soni
 //   m6fr_<pk>           do'stlar ro'yxati keshi {ts, list} (1 soat)
 //   m6ml_<pk>           «O'zingiz uchun dars» [≤ 5]
+//   m6sv_<pk>           «O'zingizni sinab ko'ring» oxirgi to'plami {ids, sample, ts} — m6.sinov.done bir marta
+//   m6svb_<pk>          shu testning eng yaxshi natijasi {pct, n, right, ts}
 //   m6sud_<cid>         Sud zaliga yozilganlar {pk: initsiallar}
 //   m6sudl_<cid>        tugagan musobaqa TOP-3 keshi
 import { now, dayTK, rnd, rateOk, sha, str } from './util.mjs';
 import { whoAuth, premiumOf, paymeSiteOrder, PLAN_DEF } from './premium.mjs';
-import { Q, bankFor, isMission, langOf } from './game.mjs';
+import { Q, bankFor, isMission, langOf, TOPICS } from './game.mjs';
 import { ARENA, arenaOfW } from './arena.mjs';
 import { rng, shuf } from './gameq.mjs';
 import { addAct, scoreOf, topWeek, weekStart, HOUR, DAY } from './engage.mjs';
@@ -25,6 +27,7 @@ import { contestId, contestWin, ctFanSuf, duelQs, DUEL_PER } from './center.mjs'
 import { tgOf, wkOf } from './hamyon.mjs';
 import { groupCfg } from './group.mjs';
 import { grMems } from './mem.mjs';
+import { SQ } from './sinov_data.mjs';
 
 // ---------- sozlamalar ----------
 export const TQ = { free: 10, pro: 20, min: 5, day: 3, bonus: 5 };   // mavzu testi: tarif chegarasi, eng kam savol, bepul kunlik soni, yakun bonusi (tanga, ≥ 5 savol)
@@ -65,14 +68,26 @@ export async function tierOf(S, w) {
 export const capOf = (tier, total) => tier === 'vip' ? total : tier === 'pro' ? TQ.pro : TQ.free;
 
 // ---------- mavzu testi ----------
-// Bank ko'rinishi `bank` amalidagidek (withSrc(localize(q)) — javob c va izoh iz bilan). JH — 7 turli bank (Q); arena fani — A.Q (mc ko'rinishida)
+// Bank ko'rinishi `bank` amalidagidek (withSrc(localize(q)) — javob c va izoh iz bilan). JH — 7 turli bank (Q); arena fani — A.Q:
+// «tn» (to'g'ri/noto'g'ri, 2 variant) → tf, qolgani (mc, kz — 4 variantli kazus) → mc
 export function topicPool(fan, topic, L = 'uz') {
   topic = String(topic || '');
   if (fan === 'jh') return isMission(topic) ? Object.values(bankFor([topic], L, null).bank.Q).filter(q => q.m === topic) : [];
   const A = ARENA[fan]; if (!A) return [];
-  return A.Q.filter(q => q.t === topic && q.k !== 'tn' && Array.isArray(q.o) && q.o.length >= 2)
-    .map(q => ({ id: q.id, typ: 'mc', t: q.q, o: q.o, c: q.c || 0, iz: q.e || '', m: topic, ...(q.s ? { s: '📚 Manba: ' + q.s } : {}) }));
+  return A.Q.filter(q => q.t === topic && Array.isArray(q.o) && q.o.length >= 2)
+    .map(q => ({ id: q.id, typ: q.k === 'tn' ? 'tf' : 'mc', t: q.q, o: q.o, c: q.c || 0, iz: q.e || '', m: topic, ...(q.s ? { s: '📚 Manba: ' + q.s } : {}) }));
 }
+// Fan mavzulari xaritasi: [{id, name, cnt, ty}] — cnt: ishlatsa bo'ladigan savollar, ty: bor turlar. Bank kodda — D1 o'qilmaydi, isolate keshi
+const TLC = new Map();
+export function topicList(fan, L = 'uz') {
+  const k = fan + '|' + L; if (TLC.has(k)) return TLC.get(k);
+  const A = ARENA[fan], ids = fan === 'jh' ? Object.keys(TOPICS) : A ? A.TOPICS : [];
+  const out = ids.map(id => { const p = topicPool(fan, id, L); return { id, name: fan === 'jh' ? TOPICS[id][L] || TOPICS[id].uz : A.T[id], cnt: p.length, ty: [...new Set(p.map(q => q.typ))] }; }).filter(t => t.cnt);
+  TLC.set(k, out); return out;
+}
+const tpsOf = b => Array.isArray(b.topics) ? [...new Set(b.topics.map(String))].slice(0, 15) : [String(b.topic || '')];
+const tpKey = a => a.slice().sort().join(',');
+const topicOfQ = (fan, id) => fan === 'jh' ? Q[id]?.m : ARENA[fan]?.BY.get(id)?.t;
 // Bepul kunlik hisob: 3 tagacha oshiradi va yangi sonni qaytaradi; chegara to'lgan bo'lsa — 0 (bitta atomar so'rov)
 export async function tqTake(S, day, id) {
   const r = await S.db.prepare("INSERT INTO kv (k, v) VALUES (?1, '1') ON CONFLICT(k) DO UPDATE SET v = CAST(v AS INTEGER) + 1 WHERE CAST(v AS INTEGER) < ?2 RETURNING v")
@@ -86,6 +101,24 @@ async function takeOnce(S, k) {
   const r = await S.db.prepare('DELETE FROM kv WHERE k = ?').bind(k).run(); S.cache.delete(k);
   return r.meta.changes > 0;
 }
+
+// ---------- «O'zingizni sinab ko'ring» (JH 300 test, 16.11 — 6 poll) ----------
+// Premium 20/30/50, VIP yana 'all' (300); bepul — doim bir xil 5 ta namuna (har xil bo'limdan bittadan oson), xp/tanga yo'q
+export const SV = { n: [20, 30, 50], sample: 5 };
+const LVO = { o: 0, or: 1, q: 2 }, SVBY = new Map(SQ.map(q => [q.id, q]));
+export const SV_SAMPLE = [1, 3, 5, 7, 9].map(b => SQ.find(q => q.lv === 'o' && q.bo === b));   // bo'limlar 1–10 — namuna bo'ylab yoyilgan
+// Toifalar (daraja × bo'lim, 30 ta) navbat bilan: darajalar almashib keladi (o, or, q, o, …), har daraja ichida bo'limlar tasodifiy — n kam bo'lsa ham ulush teng.
+// Natija tartibi: Oson → O'rta → Qiyin (daraja ichida tasodifiy)
+export function sinovPick(n, r) {
+  const C = new Map(); for (const q of SQ) { const k = q.lv + q.bo; (C.get(k) || C.set(k, []).get(k)).push(q); }
+  const by = ['o', 'or', 'q'].map(lv => shuf([...C.entries()].filter(([k]) => C.get(k)[0].lv === lv).map(([, a]) => shuf(a, r)), r));
+  const B = []; for (let i = 0; i < Math.max(...by.map(x => x.length)); i++) for (const x of by) if (x[i]) B.push(x[i]);
+  const out = []; for (let i = 0; out.length < n && B.some(b => i < b.length); i++) for (const b of B) if (i < b.length && out.length < n) out.push(b[i]);
+  return out.sort((a, b) => LVO[a.lv] - LVO[b.lv]);   // barqaror saralash — daraja ichidagi tasodifiy tartib qoladi
+}
+// Variantlar aralashtiriladi, to'g'ri javob indeksi telefonga boradi (m6.tq dagi qaror bilan bir xil)
+const svQ = (q, r) => { const ord = shuf([0, 1, 2, 3], r); return { id: q.id, typ: 'mc', t: q.q, o: ord.map(i => q.o[i]), c: ord.indexOf(q.c), lv: q.lv, bo: q.bo }; };
+const pctOf = g => g[0] ? Math.round(g[1] * 100 / g[0]) : null;
 
 // ---------- reyting (haftalik, `top` bilan bir xil) — isolate keshi ----------
 const TOPC = new Map();
@@ -155,7 +188,7 @@ async function friends(S, w) {
 // ---------- «O'zingiz uchun dars» ----------
 export function mlClean(b) {
   const name = str(b.name, 60).trim(); if (!name) return null;
-  const topics = [...new Set((Array.isArray(b.topics) ? b.topics : []).map(String))].filter(t => /^[a-z]{1,4}\d{1,3}$/.test(t)).slice(0, 15);
+  const topics = [...new Set((Array.isArray(b.topics) ? b.topics : []).map(String))].filter(t => /^[A-Za-z]{1,4}\d{1,3}$/.test(t)).slice(0, 15);
   const types = [...new Set((Array.isArray(b.types) ? b.types : []).map(String))].filter(t => /^[a-z0-9_]{1,12}$/.test(t)).slice(0, 8);
   const n = Math.round(Number(b.n));
   if (!topics.length || !types.length || !(n >= TQ.min && n <= 50)) return null;
@@ -180,46 +213,97 @@ export const PUBLIC_M6 = {
     return paymeSiteOrder(S, { id: 'V' + rnd(9), pk: 'tg:' + tg, gr: 'vip', name: String(w.name || 'Foydalanuvchi').slice(0, 80), amount: PLAN_DEF.vip_price, note: 'vip:' + PLAN_DEF.vip_days }, '/talaba?paid=');
   },
 
-  // Mavzu testi: {fan, topic, n, types[]} → {qs, cap, left}. Bepul: ≤ 10 savol, kuniga 3; Premium ≤ 20; VIP — mavzudagi hammasi
+  // Mavzular xaritasi: {fan} → {fan, list:[{id, name, cnt, ty}]}. Fan berilmasa — talabaning joriy fani (auth bilan)
+  async 'm6.topics'(S, b) {
+    let fan = String(b.fan || '');
+    if (fan !== 'jh' && !ARENA[fan]) { const w = await whoAuth(S, b); if (!w) return { err: 'auth' }; fan = curFan(w); }
+    return { ok: 1, fan, list: topicList(fan, langOf(b.lang)) };
+  },
+  // Mavzu testi: {fan, topic | topics[], n, types[]} → {qs, cap, left}. Bepul: ≤ 10 savol, kuniga 3; Premium ≤ 20; VIP — mavzudagi (to'plamdagi) hammasi.
+  // topics — «O'zingiz uchun dars»: n mavzularga teng bo'linadi (kam savolli mavzu qoldig'i boshqalardan), turlar topilmasa — bankdagi turlar
   async 'm6.tq'(S, b) {
     const w = await whoAuth(S, b); if (!w) return { err: 'auth' };
     if (!rateOk('m6tq:' + w.pk, 20)) return { err: 'slow' };
-    const fan = fanKey(b.fan, w), topic = String(b.topic || ''), types = (Array.isArray(b.types) ? b.types : []).map(String).filter(t => TYPES.has(t));
-    let pool = topicPool(fan, topic, langOf(b.lang));
-    if (types.length) pool = pool.filter(q => types.includes(q.typ));
-    if (!pool.length) return { ok: 1, fan, topic, qs: [], cap: 0, left: -1 };
-    const T = await tierOf(S, w), cap = capOf(T.tier, pool.length), t = tNow(S, b);
+    const fan = fanKey(b.fan, w), tps = tpsOf(b), multi = Array.isArray(b.topics), topic = tps[0] || '', types = (Array.isArray(b.types) ? b.types : []).map(String).filter(t => TYPES.has(t)), L = langOf(b.lang);
+    let pools = tps.map(x => topicPool(fan, x, L));
+    if (types.length) { const f = pools.map(p => p.filter(q => types.includes(q.typ))); if (!multi || f.some(p => p.length)) pools = f; }
+    const total = pools.reduce((a, p) => a + p.length, 0);
+    if (!total) return { ok: 1, fan, topic, ...(multi ? { topics: tps } : {}), qs: [], cap: 0, left: -1 };
+    const T = await tierOf(S, w), cap = capOf(T.tier, total), t = tNow(S, b);
     let n = b.n == null || b.n === '' ? Math.min(10, cap) : Math.round(Number(b.n));
     if (!Number.isFinite(n)) return fail('n');
-    if (T.tier === 'vip') n = Math.min(n, pool.length);
+    if (T.tier === 'vip') n = Math.min(n, total);
     if (n > cap) return { ...fail('cap'), cap };
-    n = Math.max(Math.min(TQ.min, pool.length), n);
+    n = Math.max(Math.min(TQ.min, total), n);
     let left = -1;
     if (T.tier === 'free' && !isKo(w.pk)) { const used = await tqTake(S, dayTK(t), T.tg || w.pk); if (!used) return { ...fail('limit'), left: 0, cap }; left = TQ.day - used; }
-    const qs = shuf(pool, rng('m6tq' + w.pk + t)).slice(0, n);
-    if (!isKo(w.pk)) await S.set('m6s_' + w.pk, { fan, topic, ids: qs.map(q => q.id), ts: t });
-    return { ok: 1, fan, topic, tier: T.tier, qs, cap, left };
+    const r = rng('m6tq' + w.pk + t), sh = pools.map(p => shuf(p, r)), qs = [];
+    for (let i = 0; qs.length < n && sh.some(p => i < p.length); i++) for (const p of sh) if (i < p.length && qs.length < n) qs.push(p[i]);   // navbat bilan — mavzularga teng
+    const out = sh.length > 1 ? shuf(qs, r) : qs;
+    if (!isKo(w.pk)) await S.set('m6s_' + w.pk, { fan, topic, tps, ids: out.map(q => q.id), ts: t });
+    return { ok: 1, fan, topic, ...(multi ? { topics: tps } : {}), tier: T.tier, qs: out, cap, left };
   },
-  // Yakun: {fan, topic, res:[{id, ok}]} → {xp, coin, pct}. Faqat oxirgi berilgan to'plam, bir marta
+  // Yakun: {fan, topic | topics[], res:[{id, ok}]} → {xp, coin, pct, tp:{mavzu: foiz}}. Faqat oxirgi berilgan to'plam, bir marta; har savol o'z mavzusiga yoziladi
   async 'm6.tq.done'(S, b) {
     const w = await whoAuth(S, b); if (!w) return { err: 'auth' };
     if (isKo(w.pk)) return { err: 'ko' };
     if (!rateOk('m6td:' + w.pk, 20)) return { err: 'slow' };
     const k = 'm6s_' + w.pk, s = await S.get(k); if (!s) return fail('nosess');
-    const fan = fanKey(b.fan, w), topic = String(b.topic || ''), res = Array.isArray(b.res) ? b.res : [];
-    if (s.fan !== fan || s.topic !== topic) return fail('sess');
+    const fan = fanKey(b.fan, w), res = Array.isArray(b.res) ? b.res : [];
+    if (s.fan !== fan || tpKey(tpsOf(b)) !== tpKey(s.tps || [s.topic])) return fail('sess');
     if (!res.length || res.length > s.ids.length) return fail('bad');
     const ids = new Set(s.ids), seen = new Set();
     for (const x of res) { const id = String(x?.id ?? ''); if (!ids.has(id) || seen.has(id)) return fail('bad'); seen.add(id); }
     if (!(await takeOnce(S, k))) return fail('nosess');
     const list = res.map(x => ({ id: String(x.id), ok: x.ok ? 1 : 0 })), n = list.length, ok = list.filter(x => x.ok).length, t = now();
+    const by = new Map(); for (const x of list) { const tp = topicOfQ(fan, x.id) || s.topic, g = by.get(tp) || by.set(tp, [0, 0]).get(tp); g[0]++; g[1] += x.ok; }
     await addAct(S, w.pk, n, ok);   // faollik, seriya, reyting; XP = 2 × to'g'ri, tanga = to'g'ri javoblar (engage.scoreOf, v33.coinsOf)
     if (fan === curFan(w)) {        // Xato kitobi va zaif mavzular — talabaning shu fan profili (xk.due / nz.my shu profilni o'qiydi)
-      if (fan === 'jh') { await ltBump(S, w.pk, topic, n, ok); await xkRecord(S, w.pk, list.filter(x => XK6.has(Q[x.id]?.typ)).map(x => ({ id: Q6 + x.id, ok: x.ok })), t, { id: 'jh', A: null }); }
+      if (fan === 'jh') { for (const [tp, g] of by) await ltBump(S, w.pk, tp, g[0], g[1]); await xkRecord(S, w.pk, list.filter(x => XK6.has(Q[x.id]?.typ)).map(x => ({ id: Q6 + x.id, ok: x.ok })), t, { id: 'jh', A: null }); }
       else await xkRecord(S, w.pk, list, t, { id: fan, A: ARENA[fan] });
     }
     let coin = ok; if (n >= TQ.min && await giveCoins(S, w.pk, TQ.bonus)) coin += TQ.bonus;
-    return { ok: 1, xp: 2 * ok, coin, pct: Math.round(ok * 100 / n), n, right: ok };
+    return { ok: 1, xp: 2 * ok, coin, pct: Math.round(ok * 100 / n), n, right: ok, tp: Object.fromEntries([...by].map(([tp, g]) => [tp, Math.round(g[1] * 100 / g[0])])) };
+  },
+
+  // «O'zingizni sinab ko'ring»: {n: 20|30|50|'all'} → {qs, n, sample?, best}. Bepul — n ga qaramay 5 ta namuna; 'all' — faqat VIP
+  async 'm6.sinov'(S, b) {
+    const w = await whoAuth(S, b); if (!w) return { err: 'auth' };
+    if (!rateOk('m6sv:' + w.pk, 20)) return { err: 'slow' };
+    const T = await tierOf(S, w), t = tNow(S, b), r = rng('m6sv' + w.pk + t), sample = T.tier === 'free';
+    let pick;
+    if (sample) pick = SV_SAMPLE;
+    else {
+      const all = b.n === 'all', n = Number(b.n);
+      if (all && T.tier !== 'vip') return fail('tier');
+      if (!all && !SV.n.includes(n)) return fail('n');
+      pick = all ? sinovPick(SQ.length, r) : sinovPick(n, r);
+    }
+    const qs = pick.map(q => svQ(q, r));
+    if (!isKo(w.pk)) await S.set('m6sv_' + w.pk, { ids: qs.map(q => q.id), sample: sample ? 1 : 0, ts: t });
+    return { ok: 1, tier: T.tier, n: qs.length, ...(sample ? { sample: true } : {}), qs, best: isKo(w.pk) ? null : (await S.get('m6svb_' + w.pk)) || null };
+  },
+  // Yakun: {res:[{id, ok}]} → {xp, coin, pct, n, right, byLvl:{oson, orta, qiyin}, byBo:{1..10}, best}. Namuna — xp/tanga yo'q; bir marta
+  async 'm6.sinov.done'(S, b) {
+    const w = await whoAuth(S, b); if (!w) return { err: 'auth' };
+    if (isKo(w.pk)) return { err: 'ko' };
+    if (!rateOk('m6svd:' + w.pk, 20)) return { err: 'slow' };
+    const k = 'm6sv_' + w.pk, s = await S.get(k); if (!s) return fail('nosess');
+    const res = Array.isArray(b.res) ? b.res : [];
+    if (!res.length || res.length > s.ids.length) return fail('bad');
+    const ids = new Set(s.ids), seen = new Set();
+    for (const x of res) { const id = String(x?.id ?? ''); if (!ids.has(id) || seen.has(id)) return fail('bad'); seen.add(id); }
+    if (!(await takeOnce(S, k))) return fail('nosess');
+    const L = { o: [0, 0], or: [0, 0], q: [0, 0] }, Bo = {};
+    let ok = 0; for (const x of res) { const q = SVBY.get(String(x.id)), v = x.ok ? 1 : 0; ok += v; L[q.lv][0]++; L[q.lv][1] += v; const g = Bo[q.bo] || (Bo[q.bo] = [0, 0]); g[0]++; g[1] += v; }
+    const n = res.length, pct = Math.round(ok * 100 / n);
+    const out = { ok: 1, n, right: ok, pct, byLvl: { oson: pctOf(L.o), orta: pctOf(L.or), qiyin: pctOf(L.q) }, byBo: Object.fromEntries(Object.entries(Bo).map(([k2, g]) => [k2, pctOf(g)])) };
+    if (s.sample) return { ...out, xp: 0, coin: 0, sample: true };
+    await addAct(S, w.pk, n, ok);   // m6.tq bilan bir xil: XP = 2 × to'g'ri, tanga = to'g'ri javoblar + yakun bonusi
+    let coin = ok; if (n >= TQ.min && await giveCoins(S, w.pk, TQ.bonus)) coin += TQ.bonus;
+    const bk = 'm6svb_' + w.pk, old = await S.get(bk);
+    let best = old; if (!old || pct > old.pct || (pct === old.pct && n > old.n)) { best = { pct, n, right: ok, ts: now() }; await S.set(bk, best); }
+    return { ...out, xp: 2 * ok, coin, best };
   },
 
   // Joker: {kind:'50'|'mod'} → 10 / 15 tanga atomar yechiladi
