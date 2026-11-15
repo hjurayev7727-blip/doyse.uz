@@ -12,7 +12,9 @@ const html = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
 const refs = localRefs(html);
 assert.ok(refs.length > 25, 'havolalar juda kam: ' + refs.length);
 for (const f of [...refs, 'tokens.css', 'mini.css', '_headers', 'fonts/manrope-latin.woff2']) assert.ok(fs.existsSync(path.join(DIST, f)), 'dist da yo\'q: ' + f);
-assert.ok(html.indexOf('href="mini.css"') > html.indexOf('href="v33.css'), 'mini.css v33.css dan keyin bo\'lishi kerak');
+assert.ok(html.indexOf('href="mini.css?') > html.indexOf('href="v33.css'), 'mini.css v33.css dan keyin bo\'lishi kerak');
+// 15.11: tokens.css/mini.css versiyasiz edi — *.css bir yilga keshlanadi, eski ranglar yangi v33.css bilan aralashdi (to'q kartada to'q matn)
+assert.deepEqual(html.match(/(?:href|src)="[^":?]+\.(?:css|js)"/g), null, 'versiyasiz (?v= siz) lokal css/js havolasi');
 
 // 2. inline <style> va mini.css da qattiq rang yo'q (faqat tokenlar)
 const COL = /#[0-9a-fA-F]{3,8}\b|rgba?\(/g;
