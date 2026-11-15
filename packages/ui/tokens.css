@@ -95,3 +95,9 @@ html:not([data-theme=light]) .un18,html:not([data-theme=light]) .pn18{color:colo
 .kick16::before{background:var(--c-red)!important}
 .bars i:nth-child(2n),.hbar i:nth-child(2n),.gmbar i:nth-child(2n){background:var(--c-red)}
 #netbar{background:var(--c-red-fill)!important;color:#fff!important}   /* #E0001B da oq 4,6:1 */
+
+/* 9. 15.11 kech (v3 to'liq skan): yorug' fonda o'qilmaydigan urg'u-matnlar — rang faqat fon/nuqtada, matn qora */
+.tag{color:var(--c-text)!important}
+.lpx19 small{color:var(--c-text)!important}
+html:root{--ac2:var(--c-red)}
+.av{color:var(--c-text)!important}

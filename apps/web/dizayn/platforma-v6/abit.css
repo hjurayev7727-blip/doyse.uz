@@ -42,7 +42,7 @@
 .ab-card{display:grid;grid-template-rows:auto 1fr;text-align:left;background:#fff;border:0;border-radius:20px;overflow:hidden;cursor:pointer;box-shadow:0 5px 0 rgba(29,28,25,.14),0 0 0 2px var(--ln);transition:transform .15s}
 .ab-card:hover{transform:translateY(-3px)}.ab-card:active{transform:translateY(3px)}
 .ab-cov{position:relative;height:96px;background:radial-gradient(120% 120% at 20% 0,var(--a),var(--b));display:grid;place-items:center}
-.ab-cov i{font-style:normal;font-size:44px;font-weight:900;color:rgba(255,255,255,.9);letter-spacing:-1px}
+.ab-cov i{font-style:normal;font-size:44px;font-weight:900;color:var(--t,#fff);letter-spacing:-1px}
 .ab-cov em{position:absolute;right:10px;top:10px;width:34px;height:34px;border-radius:50%;background:var(--br);color:var(--nv);display:grid;place-items:center;border:3px solid #fff}
 .ab-cbd{display:grid;gap:8px;padding:12px 14px 14px;align-content:start}.ab-cbd b{font-weight:900;line-height:1.2}
 .ab-pb{display:block;height:8px;border-radius:8px;background:var(--s2);overflow:hidden}.ab-pb u{display:block;height:100%;border-radius:8px;background:var(--ok)}

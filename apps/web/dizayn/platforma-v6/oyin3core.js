@@ -42,11 +42,10 @@ function sets3() {   // oyinlar ro'yxati → mavzu to'plamlari {id:'fan-t', fan,
   for (const g of O3.list || []) { const id = g.fan + '-' + g.t; (M[id] ||= { id, fan: g.fan, t: g.t, title: g.title, ty: new Set(), n: 0 }); M[id].ty.add(g.type); if (g.type === 'quiz') M[id].n = g.n; }
   return Object.values(M).concat(O3.xs);
 }
-const HUE3 = { jh: 4, dhn: 176, xoh: 40, kh: 340, fh: 30, mol: 158, mul: 86, mh: 24 };
-const nokok3 = x => { const h = x % 360; return h >= 185 && h <= 290 ? (h + 106) % 360 : h; };   // ko'k tus yo'q (15.11)
+const PAL3 = [['#F5B400', '#E8A200', '#111111'], ['#E0001B', '#9A0014', '#FFFFFF'], ['#2A2A28', '#111111', '#FFFFFF'], ['#FFC94D', '#FF3B30', '#111111']];   // 15.11 kech: faqat palitra — sariq, qizil, qora (kamalak tuslar o'rniga); [3] — matn
 function cov3(s, big) {   // muqova: fan tusidan boshlab har mavzu boshqa rangda, ustida katta raqam (AI rasm keyin)
-  const k = Number(String(s.t || '').replace(/\D/g, '')) || 1, hue = nokok3((HUE3[s.fan] ?? 4) + (k - 1) * 23);
-  return `<div class="o3cov${big ? ' big' : ''}" style="--a:hsl(${hue} 72% 56%);--b:hsl(${nokok3(hue + 30)} 70% 30%)"><span class="o3num">${String(k).padStart(2, '0')}</span><small>${h((FAN3[s.fan] || FAN3.jh)[0])}</small></div>`;
+  const k = Number(String(s.t || '').replace(/\D/g, '')) || 1, [a, b, t] = PAL3[(k - 1) % PAL3.length];
+  return `<div class="o3cov${big ? ' big' : ''}" style="--a:${a};--b:${b};--t:${t}"><span class="o3num">${String(k).padStart(2, '0')}</span><small>${h((FAN3[s.fan] || FAN3.jh)[0])}</small></div>`;
 }
 function card3(s) {
   const on = O3.sel.has(s.id);

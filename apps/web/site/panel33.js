@@ -31,7 +31,7 @@ let ROWS=[];const RI=x=>(ROWS.push(x),ROWS.length-1);   // onclick ga ism/pk qo'
 
 /* ---------- ko'rinish yordamchilari (namuna) ---------- */
 const FANC=['#F5B83D','#12A27A','#F5C451','#F28B9C','#D9D4CB','#10B981','#84CC16','#F97316'];
-const TC={teal:['#4FE6CB','#0E8F7A'],gold:['#FFD978','#E3920F'],coral:['#FFA48E','#E5533A'],violet:['#B8B4AD','#68635A'],blue:['#BEBBB4','#716C62'],green:['#7AF0B2','#079669'],cyan:['#DCDBD7','#8A8478'],pink:['#FFA3C8','#D63A7C'],slate:['#C7C4BE','#6E695F']};
+const TC={teal:['#E0001B','#9A0014'],gold:['#2A2A28','#111111'],coral:['#E0001B','#9A0014'],violet:['#2A2A28','#111111'],blue:['#2A2A28','#111111'],green:['#E0001B','#9A0014'],cyan:['#2A2A28','#111111'],pink:['#E0001B','#9A0014'],slate:['#2A2A28','#111111'],lime:['#E0001B','#9A0014']};
 const tile=(e,c='teal',cls='')=>'<span class="tile '+cls+'" style="--a:'+TC[c][0]+';--b:'+TC[c][1]+'"><span>'+e+'</span></span>';
 const cnt=(n,s='')=>'<span class="cnt" data-n="'+(Number(n)||0)+'" data-s="'+s+'">'+sum(n)+s+'</span>';
 const fanbar=()=>'<div class="fan">'+FANC.map(c=>'<s style="background:'+c+'"></s>').join('')+'</div>';

@@ -91,12 +91,12 @@ function hero(S, dn) {
    ${nx >= 0 ? `<button class="ab-go" ${act(S[nx])}>${IC.play}Boshlash</button>` : ''}</section>`;
 }
 // mavzular — o'yin kartalari (Talaba katalogi kabi): modul tugmalari, rangli muqova, foiz, yulduz, toj
-const nokokAb = x => { const h = x % 360; return h >= 185 && h <= 290 ? (h + 106) % 360 : h; };   // ko'k tus yo'q (15.11)
+const PALAB = [['#F5B400', '#E8A200', '#111111'], ['#E0001B', '#9A0014', '#FFFFFF'], ['#2A2A28', '#111111', '#FFFFFF'], ['#FFC94D', '#FF3B30', '#111111']];   // 15.11 kech: faqat palitra
 function yol() {
   const G = [...new Set(AB.t.map(t => t.grp))], cur = AB.vm && G.includes(AB.vm) ? AB.vm : (AB.t.find(t => pct(t) < 70) || AB.t[0])?.grp, k = G.indexOf(cur);
   return `<section class="ab-sec"><div class="ab-sh"><h2>Mavzular</h2>${G.length > 1 ? `<div class="ab-tabs">${G.map(g => `<button data-ab="vm" data-g="${esc(g)}" aria-pressed="${g === cur}">${esc(g)}</button>`).join('')}</div>` : ''}</div>
-   <div class="ab-cards">${AB.t.filter(t => t.grp === cur).map((t, j) => { const p = pct(t), hue = nokokAb(k * 67 + j * 29 + 205);
-    return `<button class="ab-card" data-ab="set" data-slug="${esc(t.slug)}" data-title="${esc(t.title)}" style="--a:hsl(${hue} 72% 56%);--b:hsl(${nokokAb(hue + 30)} 70% 32%)" aria-label="${esc(t.title)}, ${p}%"><span class="ab-cov"><i>${String(j + 1).padStart(2, '0')}</i>${p >= 70 ? `<em>${IC.crown}</em>` : ''}</span><span class="ab-cbd"><b>${esc(t.title)}</b><span class="ab-pb"><u style="width:${p}%"></u></span><span class="ab-cm">${stars(sOf(p))}<small>${p}%</small></span></span></button>`; }).join('')}</div></section>`;
+   <div class="ab-cards">${AB.t.filter(t => t.grp === cur).map((t, j) => { const p = pct(t), [ca, cb, ct] = PALAB[(k + j) % PALAB.length];
+    return `<button class="ab-card" data-ab="set" data-slug="${esc(t.slug)}" data-title="${esc(t.title)}" style="--a:${ca};--b:${cb};--t:${ct}" aria-label="${esc(t.title)}, ${p}%"><span class="ab-cov"><i>${String(j + 1).padStart(2, '0')}</i>${p >= 70 ? `<em>${IC.crown}</em>` : ''}</span><span class="ab-cbd"><b>${esc(t.title)}</b><span class="ab-pb"><u style="width:${p}%"></u></span><span class="ab-cm">${stars(sOf(p))}<small>${p}%</small></span></span></button>`; }).join('')}</div></section>`;
 }
 // variantlar — biletlar qatori; tasodifiy sinov va musobaqa shu qatorda
 // «Tayyorlov bazasi»: o'yindan tashqari haqiqiy A+ tayyorgarligining hammasi bitta panelda — raqamlar va har bir mashq turi
