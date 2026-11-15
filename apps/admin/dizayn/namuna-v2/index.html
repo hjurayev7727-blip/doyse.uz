@@ -1,0 +1,304 @@
+<title>DOYSE Shtab namunasi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Unbounded:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* Layout: to'q chap menyu + yorug' ish maydoni; bitta markup, ikki ko'rinish (A — keng kartalar, B — zich jadval). Namuna: ma'lumotlar o'ylab topilgan. */
+:root{
+  --side:#15171c; --side-fg:#c9ccd4; --side-dim:#7d828f; --side-on:#262a33;
+  --bg:#f3f4f1; --card:#ffffff; --line:#e2e3dd; --fg:#16181d; --dim:#666b76;
+  --accent:#f5c400; --accent-ink:#1a1500; --link:#1d4ed8;
+  --ok:#157f4b; --ok-bg:#e2f4ea; --warn:#a85d00; --warn-bg:#fdf0d8; --bad:#b3261e; --bad-bg:#fbe6e4; --info:#2456c9; --info-bg:#e5ecfb;
+  --doyse:#1a1500; --doyse-bg:#fbe58a; --aplus:#0b3a8f; --aplus-bg:#dbe6ff;
+  --r:14px; --pad:20px; --gap:16px; --row:14px;
+  --f-body:"Golos Text",system-ui,sans-serif; --f-head:"Unbounded","Golos Text",system-ui,sans-serif; --f-num:"Golos Text",system-ui,sans-serif;
+  color-scheme:light;
+}
+[data-v="b"]{
+  --side:#0f2a24; --side-fg:#cfe0da; --side-dim:#7fa398; --side-on:#1a4138;
+  --bg:#f6f7f8; --card:#ffffff; --line:#d9dde1; --fg:#111418; --dim:#5d6672;
+  --accent:#0f7a5c; --accent-ink:#ffffff; --link:#0f7a5c;
+  --r:6px; --pad:14px; --gap:10px; --row:9px;
+  --f-body:"IBM Plex Sans",system-ui,sans-serif; --f-head:"IBM Plex Sans",system-ui,sans-serif; --f-num:"IBM Plex Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:14px;line-height:1.45}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100%;background:var(--bg);color:var(--fg);font-family:var(--f-body)}
+.side{background:var(--side);color:var(--side-fg);padding:18px 12px;display:flex;flex-direction:column;gap:18px}
+.brand{display:flex;align-items:center;gap:8px;padding:0 8px;font-family:var(--f-head);font-weight:700;font-size:15px;color:#fff;letter-spacing:.02em}
+.brand i{font-style:normal;background:var(--accent);color:var(--accent-ink);font-size:10px;padding:2px 6px;border-radius:99px;letter-spacing:.06em}
+.nav{display:flex;flex-direction:column;gap:2px}
+.nav b{font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--side-dim);padding:10px 10px 4px}
+.nav button{display:flex;justify-content:space-between;align-items:center;gap:8px;background:none;border:0;color:inherit;text-align:left;padding:8px 10px;border-radius:8px}
+.nav button:hover{background:var(--side-on)}
+.nav button[aria-current="page"]{background:var(--side-on);color:#fff;box-shadow:inset 3px 0 0 var(--accent)}
+.nav .n{font-family:var(--f-num);font-size:11px;background:var(--accent);color:var(--accent-ink);border-radius:99px;padding:1px 7px;font-weight:600}
+.nav .off{opacity:.45}
+.who{margin-top:auto;padding:0 10px;font-size:12px;color:var(--side-dim)}
+.main{padding-block:18px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));min-width:0}
+.inner{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:var(--gap)}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.search{flex:1 1 260px;max-width:420px;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:8px 12px;color:var(--dim)}
+.search input{border:0;outline:0;background:none;font:inherit;color:var(--fg);width:100%;min-width:0}
+.sw{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--dim)}
+.seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:3px}
+.seg button{border:0;background:none;padding:5px 14px;border-radius:99px;color:var(--dim);font-weight:600}
+.seg button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+h1{font-family:var(--f-head);font-size:22px;margin:0;font-weight:700;text-wrap:balance}
+[data-v="b"] h1{font-size:19px;font-weight:600}
+h2{font-size:13px;margin:0;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.sub{color:var(--dim);margin:2px 0 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:var(--pad);min-width:0}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap)}
+.kpi{display:flex;flex-direction:column;gap:4px}
+.kpi .l{color:var(--dim);font-size:12px}
+.kpi .v{font-family:var(--f-num);font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+[data-v="b"] .kpi .v{font-size:21px;font-weight:600}
+.kpi .d{font-size:12px;font-variant-numeric:tabular-nums}
+.up{color:var(--ok)} .down{color:var(--bad)}
+.split{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.chip{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.c-d{background:var(--doyse-bg);color:var(--doyse)} .c-a{background:var(--aplus-bg);color:var(--aplus)}
+.c-ok{background:var(--ok-bg);color:var(--ok)} .c-warn{background:var(--warn-bg);color:var(--warn)} .c-bad{background:var(--bad-bg);color:var(--bad)} .c-info{background:var(--info-bg);color:var(--info)}
+.two{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:var(--gap)}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.list{display:flex;flex-direction:column}
+.item{display:flex;gap:12px;align-items:center;padding:var(--row) 0;border-top:1px solid var(--line);flex-wrap:wrap}
+.item:first-child{border-top:0}
+.item .t{flex:1 1 220px;min-width:0}
+.item .t b{display:block;font-weight:600}
+.item .t span{color:var(--dim);font-size:12.5px}
+.sum{font-family:var(--f-num);font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.acts{display:flex;gap:6px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--fg);padding:6px 12px;border-radius:calc(var(--r) - 4px);font-weight:600;font-size:13px}
+.btn:hover{border-color:var(--fg)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.d{color:var(--bad);border-color:var(--bad-bg)}
+.btn.d:hover{border-color:var(--bad)}
+svg text{font-family:var(--f-body);font-size:10px;fill:var(--dim)}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--dim);flex-wrap:wrap}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.person{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.ava{width:56px;height:56px;border-radius:50%;background:var(--fg);color:var(--bg);display:grid;place-items:center;font-family:var(--f-head);font-weight:700;font-size:18px;flex:none}
+[data-v="b"] .ava{border-radius:6px;width:44px;height:44px;font-size:15px}
+.person .t{flex:1 1 240px;min-width:0}
+.meta{display:flex;gap:8px 14px;flex-wrap:wrap;color:var(--dim);font-size:12.5px;margin-top:4px}
+.meta code{font-family:var(--f-num);font-size:12px;color:var(--fg)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px}
+dt{color:var(--dim)} dd{margin:0;font-weight:500;text-align:right}
+.bars{display:flex;align-items:flex-end;gap:4px;height:54px}
+.bars i{flex:1;background:var(--accent);border-radius:2px 2px 0 0;min-height:2px;opacity:.85}
+.bars i.z{background:var(--line)}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:640px}
+th{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);text-align:left;font-weight:600;padding:0 10px 8px 0;white-space:nowrap}
+td{padding:var(--row) 10px var(--row) 0;border-top:1px solid var(--line);vertical-align:middle}
+td.num,th.num{text-align:right;font-family:var(--f-num);font-variant-numeric:tabular-nums}
+.chek{width:38px;height:48px;border-radius:4px;border:1px solid var(--line);background:repeating-linear-gradient(180deg,var(--bg) 0 5px,var(--card) 5px 9px);flex:none}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tabs button{border:0;background:none;padding:6px 12px;border-radius:99px;color:var(--dim);font-weight:600}
+.tabs button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.note{font-size:12.5px;color:var(--dim);border:1px dashed var(--line);border-radius:var(--r);padding:10px 14px;background:transparent}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:99px;font-weight:600;font-size:13px;max-width:calc(100% - 32px);z-index:5}
+@media (max-width:860px){
+  .app{grid-template-columns:minmax(0,1fr)}
+  .side{flex-direction:row;align-items:center;gap:8px;padding:10px max(12px,env(safe-area-inset-right,0px)) 10px max(12px,env(safe-area-inset-left,0px));overflow-x:auto}
+  .nav{flex-direction:row} .nav b,.who,.nav .off{display:none} .nav button{white-space:nowrap}
+  .nav button[aria-current="page"]{box-shadow:inset 0 -3px 0 var(--accent)}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))} .two,.cols{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:no-preference){.btn,.nav button{transition:background .12s,border-color .12s}}
+</style>
+
+<div class="app" id="app" data-v="a">
+  <aside class="side">
+    <div class="brand">DOYSE <i>SHTAB</i></div>
+    <nav class="nav" aria-label="Bo'limlar">
+      <b>Har kuni</b>
+      <button data-go="bosh" aria-current="page">Bosh sahifa</button>
+      <button data-go="tolov">To'lovlar <span class="n">3</span></button>
+      <button data-go="odam">Odamlar</button>
+      <b>Boshqaruv</b>
+      <button class="off" disabled>Guruhlar va ustozlar</button>
+      <button class="off" disabled>Kontent</button>
+      <button class="off" disabled>Xabarlar</button>
+      <button class="off" disabled>Statistika</button>
+      <button class="off" disabled>Sozlamalar va matnlar</button>
+      <button class="off" disabled>Jurnal</button>
+    </nav>
+    <div class="who">Egasi · faqat siz kirasiz</div>
+  </aside>
+
+  <main class="main"><div class="inner">
+    <div class="top">
+      <label class="search" for="q"><span aria-hidden="true">⌕</span><input id="q" placeholder="Ism, @username yoki Telegram ID" autocomplete="off"></label>
+      <div class="sw"><span>Ko'rinish</span>
+        <div class="seg" role="group" aria-label="Ko'rinish varianti">
+          <button id="va" aria-pressed="true">A · keng</button><button id="vb" aria-pressed="false">B · zich</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1. BOSH SAHIFA -->
+    <section id="s-bosh">
+      <div class="inner">
+        <div><h1>Bugun, 15-noyabr</h1><p class="sub">7 ta ish javobingizni kutyapti · oxirgi yangilanish 12:40</p></div>
+        <div class="kpis">
+          <div class="card kpi"><span class="l">Bugungi tushum</span><span class="v">1 274 000</span><span class="d up">▲ 18% kechagiga nisbatan</span><div class="split"><span class="chip c-d">DOYSE 392 000</span><span class="chip c-a">A+ 882 000</span></div></div>
+          <div class="card kpi"><span class="l">Yangi foydalanuvchi</span><span class="v">46</span><span class="d up">▲ 9 ta ko'p</span><div class="split"><span class="chip c-d">DOYSE 31</span><span class="chip c-a">A+ 15</span></div></div>
+          <div class="card kpi"><span class="l">Faol Premium</span><span class="v">318</span><span class="d down">▼ 4 ta tugadi</span><div class="split"><span class="chip c-d">DOYSE 25</span><span class="chip c-a">A+ 293</span></div></div>
+          <div class="card kpi"><span class="l">Bugun faol</span><span class="v">1 102</span><span class="d up">▲ 6%</span><div class="split"><span class="chip c-d">DOYSE 480</span><span class="chip c-a">A+ 622</span></div></div>
+        </div>
+        <div class="two">
+          <div class="card">
+            <div class="hd"><h2>Javob kutmoqda</h2><span class="chip c-warn">7 ta</span></div>
+            <div class="list" id="queue"></div>
+          </div>
+          <div class="card">
+            <div class="hd"><h2>Tushum, 14 kun</h2><div class="legend"><span><i style="background:var(--accent)"></i>jami, ming so'm</span></div></div>
+            <svg viewBox="0 0 320 170" width="100%" role="img" aria-label="14 kunlik tushum grafigi" id="chart"></svg>
+            <p class="sub">Eng yuqori kun: 9-noyabr, 1 610 ming so'm (yakshanba chempionati).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ODAM KARTASI -->
+    <section id="s-odam" hidden>
+      <div class="inner">
+        <div class="card person">
+          <div class="ava">MR</div>
+          <div class="t">
+            <h1>Madina Rahimova</h1>
+            <div class="meta"><span>@madina_r</span><span>Telegram ID <code>5 204 771 903</code></span><span>+998 90 ··· ·· 17</span><span>Ro'yxatdan o'tgan: 2-oktabr</span></div>
+            <div class="split"><span class="chip c-d">DOYSE · talaba</span><span class="chip c-a">A+ · Premium</span><span class="chip c-ok">Bugun faol</span></div>
+          </div>
+          <div class="acts">
+            <button class="btn p" data-say="Premium berish oynasi ochiladi: necha kun, qaysi loyihada">Premium ber</button>
+            <button class="btn" data-say="Guruh tanlash oynasi ochiladi">Guruhga qo'sh</button>
+            <button class="btn" data-say="Bot orqali shaxsiy xabar yozish oynasi ochiladi">Xabar yoz</button>
+            <button class="btn d" data-say="Bloklash: sabab so'raladi va tasdiq oynasi chiqadi">Bloklash</button>
+          </div>
+        </div>
+        <div class="cols">
+          <div class="card">
+            <div class="hd"><h2>DOYSE</h2><span class="chip c-d">doyse.uz</span></div>
+            <dl>
+              <dt>Guruh</dt><dd>104-guruh · «Adolat» jamoasi</dd>
+              <dt>Tarif</dt><dd>Bepul (kuniga 3 o'yin)</dd>
+              <dt>Liga bali</dt><dd>1 240 · guruhda 3-o'rin</dd>
+              <dt>Oxirgi seminar</dt><dd>12-noyabr, Jinoyat huquqi</dd>
+              <dt>Davomat</dt><dd>9 / 11 dars</dd>
+            </dl>
+            <div class="acts" style="margin-top:14px"><button class="btn" data-say="Talaba ko'zi bilan ko'rish ochiladi">Uning ko'zi bilan</button><button class="btn" data-say="Boshqa guruhga ko'chirish oynasi">Guruhni almashtir</button></div>
+          </div>
+          <div class="card">
+            <div class="hd"><h2>A+ huquq</h2><span class="chip c-a">Mini App</span></div>
+            <dl>
+              <dt>Guruh</dt><dd>LEADER · ustoz Fayzbek</dd>
+              <dt>Premium</dt><dd>24-dekabrgacha (39 kun qoldi)</dd>
+              <dt>Tarif</dt><dd>Sertifikatgacha · 99 000</dd>
+              <dt>Ketma-ket kun</dt><dd>17 kun (rekord 23)</dd>
+              <dt>Oxirgi sinov</dt><dd>41 / 50 · 10-noyabr</dd>
+            </dl>
+            <div class="acts" style="margin-top:14px"><button class="btn" data-say="Premium muddatini uzaytirish: +3 / +7 / +14 kun">Muddatni uzaytir</button><button class="btn d" data-say="Premiumni olib qo'yish: sabab va tasdiq so'raladi">Premiumni ol</button></div>
+          </div>
+        </div>
+        <div class="two">
+          <div class="card">
+            <div class="hd"><h2>To'lovlar</h2><span class="sum">198 000 so'm jami</span></div>
+            <div class="tbl"><table>
+              <thead><tr><th>Sana</th><th>Loyiha</th><th>Tarif</th><th>Usul</th><th class="num">Summa</th><th>Holat</th></tr></thead>
+              <tbody>
+                <tr><td>3-noyabr</td><td><span class="chip c-a">A+</span></td><td>Sertifikatgacha</td><td>Payme</td><td class="num">99 000</td><td><span class="chip c-ok">To'landi</span></td></tr>
+                <tr><td>14-oktabr</td><td><span class="chip c-a">A+</span></td><td>1 oy</td><td>Karta (chek)</td><td class="num">49 000</td><td><span class="chip c-ok">Tasdiqlangan</span></td></tr>
+                <tr><td>6-oktabr</td><td><span class="chip c-d">DOYSE</span></td><td>Premium, 1 oy</td><td>Click</td><td class="num">50 000</td><td><span class="chip c-info">Qaytarilgan</span></td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <div class="card">
+            <div class="hd"><h2>Faollik, 14 kun</h2><span class="sub">javoblar soni</span></div>
+            <div class="bars" id="bars" aria-hidden="true"></div>
+            <p class="sub">2 kun kirmagan (5- va 6-noyabr). O'rtacha kuniga 38 ta javob.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="hd"><h2>Bu odam bilan qilingan amallar</h2><span class="sub">jurnaldan</span></div>
+          <div class="list">
+            <div class="item"><div class="t"><b>Premium berildi: +7 kun (A+)</b><span>Sabab: yakshanba chempionati g'olibi</span></div><span class="sub">10-noyabr 20:14</span></div>
+            <div class="item"><div class="t"><b>To'lov qaytarildi: 50 000 (DOYSE)</b><span>Sabab: ikki marta to'langan</span></div><span class="sub">7-oktabr 11:02</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TO'LOVLAR -->
+    <section id="s-tolov" hidden>
+      <div class="inner">
+        <div class="top"><div><h1>To'lovlar</h1><p class="sub">Karta orqali to'langan cheklar shu yerda tekshiriladi. Payme va Click o'zi tasdiqlanadi.</p></div>
+          <div class="tabs" role="group" aria-label="Holat"><button aria-pressed="true">Kutilmoqda · 3</button><button aria-pressed="false">Bugun tasdiqlangan · 21</button><button aria-pressed="false">Rad etilgan · 2</button><button aria-pressed="false">Hammasi</button></div></div>
+        <div class="card">
+          <div class="tbl"><table>
+            <thead><tr><th>Chek</th><th>Kim</th><th>Loyiha</th><th>Tarif</th><th class="num">Summa</th><th>Yuborilgan</th><th>Tekshiruv</th><th></th></tr></thead>
+            <tbody id="pays"></tbody>
+          </table></div>
+        </div>
+        <div class="kpis">
+          <div class="card kpi"><span class="l">Shu oy tushum</span><span class="v">14 860 000</span><span class="d up">▲ 22% o'tgan oyga nisbatan</span></div>
+          <div class="card kpi"><span class="l">Payme</span><span class="v">71%</span><span class="d">10 550 000</span></div>
+          <div class="card kpi"><span class="l">Karta (chek)</span><span class="v">24%</span><span class="d">3 570 000</span></div>
+          <div class="card kpi"><span class="l">Ustozlar ulushi</span><span class="v">2 140 000</span><span class="d down">to'lanmagan</span></div>
+        </div>
+      </div>
+    </section>
+
+    <p class="note">Bu namuna: ism va raqamlar o'ylab topilgan, tugmalar hech narsa o'zgartirmaydi. Chap menyudagi xira bo'limlar keyin shu uslubda quriladi. Yuqoridagi «A · keng» va «B · zich» tugmalari ikki ko'rinishni almashtiradi.</p>
+  </div></main>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const app=$('#app');
+function v(x){app.dataset.v=x;$('#va').setAttribute('aria-pressed',x==='a');$('#vb').setAttribute('aria-pressed',x==='b');try{localStorage.setItem('nv',x)}catch(e){}}
+$('#va').onclick=()=>v('a');$('#vb').onclick=()=>v('b');
+try{const s=localStorage.getItem('nv');if(s==='b')v('b')}catch(e){}
+function go(id){for(const s of ['bosh','odam','tolov'])$('#s-'+s).hidden=s!==id;$$('.nav button[data-go]').forEach(b=>b.dataset.go===id?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));}
+$$('.nav button[data-go]').forEach(b=>b.onclick=()=>{go(b.dataset.go);history.replaceState(null,'','#'+b.dataset.go)});
+const h=location.hash.slice(1);if(['odam','tolov'].includes(h))go(h);
+let tt;function say(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,2600)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)say(b.dataset.say);const o=e.target.closest('[data-open]');if(o){go('odam')}});
+$('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){go('odam');say('Topildi: Madina Rahimova (DOYSE va A+)')}});
+
+const Q=[
+ {k:'Chek',c:'c-warn',p:'a',t:'Jasur Tursunov · 99 000 so\'m',s:'A+ · Sertifikatgacha · 14 daqiqa oldin',a:[['Tasdiqlash','p','Chek tasdiqlanadi, Premium beriladi, talabaga xabar ketadi'],['Rad etish','d','Sabab so\'raladi, talabaga xabar ketadi']]},
+ {k:'Chek',c:'c-warn',p:'d',t:'Dilnoza Karimova · 50 000 so\'m',s:'DOYSE · Premium 1 oy · 40 daqiqa oldin',a:[['Tasdiqlash','p','Chek tasdiqlanadi va Premium beriladi'],['Rad etish','d','Sabab so\'raladi']]},
+ {k:'Chek',c:'c-bad',p:'a',t:'Sardor Aliyev · 49 000 so\'m',s:'A+ · 1 oy · shubhali: shu chek oldin ham yuborilgan',a:[['Ko\'rish','','Chek rasmi va oldingi chek yonma-yon ochiladi'],['Rad etish','d','Sabab: takroriy chek']]},
+ {k:'So\'rov',c:'c-info',p:'a',t:'Zarina Yusupova → MAGIC guruhi',s:'A+ · guruhga kirish so\'rovi · 1 soat oldin',a:[['Qabul qilish','p','Guruhga qo\'shiladi'],['Rad etish','d','Rad etiladi']]},
+ {k:'So\'rov',c:'c-info',p:'d',t:'Bekzod Nazarov → 105-guruh',s:'DOYSE · havola orqali kirish · 2 soat oldin',a:[['Qabul qilish','p','Guruhga qo\'shiladi'],['Rad etish','d','Rad etiladi']]},
+ {k:'Shikoyat',c:'c-bad',p:'d',t:'Savol №2 318: «javob kaliti noto\'g\'ri»',s:'DOYSE · Konstitutsiyaviy huquq · 3 kishi shikoyat qilgan',a:[['Savolni ochish','','Savol muharriri ochiladi'],['Yopish','','Shikoyat yopiladi']]},
+ {k:'Ariza',c:'c-info',p:'d',t:'Nodira Saidova · ustoz bo\'lish arizasi',s:'DOYSE · 2 ta guruh so\'ragan · kecha',a:[['Tasdiqlash','p','Ustoz huquqi beriladi'],['Rad etish','d','Rad etiladi']]},
+];
+$('#queue').innerHTML=Q.map(x=>`<div class="item"><span class="chip ${x.c}">${x.k}</span><div class="t"><b>${x.t}</b><span><span class="chip ${x.p==='a'?'c-a':'c-d'}">${x.p==='a'?'A+':'DOYSE'}</span> ${x.s.replace(/^(A\+|DOYSE) · /,'')}</span></div><div class="acts">${x.a.map(([l,c,m])=>`<button class="btn ${c}" data-say="${m}">${l}</button>`).join('')}</div></div>`).join('');
+
+const P=[
+ ['Jasur Tursunov','@jasur_t','a','Sertifikatgacha','99 000','14 daqiqa oldin',['c-ok','Summa mos']],
+ ['Dilnoza Karimova','@dilnoza_k','d','Premium, 1 oy','50 000','40 daqiqa oldin',['c-ok','Summa mos']],
+ ['Sardor Aliyev','@sardor_al','a','1 oy','49 000','1 soat oldin',['c-bad','Takroriy chek']],
+];
+$('#pays').innerHTML=P.map(r=>`<tr><td><div class="chek" title="Chek rasmi"></div></td><td><button class="btn" data-open="1" style="border:0;padding:0;background:none;color:var(--link);text-align:left"><b>${r[0]}</b></button><div class="sub">${r[1]}</div></td><td><span class="chip ${r[2]==='a'?'c-a':'c-d'}">${r[2]==='a'?'A+':'DOYSE'}</span></td><td>${r[3]}</td><td class="num"><b>${r[4]}</b></td><td>${r[5]}</td><td><span class="chip ${r[6][0]}">${r[6][1]}</span></td><td><div class="acts"><button class="btn p" data-say="Tasdiq oynasi: «${r[0]} ga ${r[3]} beriladi». Keyin jurnalga yoziladi">Tasdiqlash</button><button class="btn d" data-say="Rad etish: sabab so'raladi, talabaga xabar ketadi">Rad etish</button></div></td></tr>`).join('');
+
+// grafik: 14 kun, ming so'm; bitta masshtab (0..1800)
+const D=[640,720,580,910,1040,870,760,990,1610,880,940,1010,1080,1274], W=320,H=170,L=34,R=8,T=10,B=24,MAX=1800;
+const x=i=>L+i*(W-L-R)/(D.length-1), y=n=>T+(1-n/MAX)*(H-T-B);
+let g='';for(const t of [0,600,1200,1800])g+=`<line x1="${L}" x2="${W-R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)" stroke-width="1"/><text x="${L-6}" y="${y(t)+3}" text-anchor="end">${t}</text>`;
+const pts=D.map((n,i)=>`${x(i).toFixed(1)},${y(n).toFixed(1)}`).join(' ');
+g+=`<polygon points="${L},${y(0)} ${pts} ${W-R},${y(0)}" fill="var(--accent)" opacity=".18"/><polyline points="${pts}" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/>`;
+g+=`<circle cx="${x(13)}" cy="${y(D[13])}" r="4" fill="var(--accent)" stroke="var(--card)" stroke-width="2"/>`;
+[[0,'2-noy'],[7,'9-noy'],[13,'15-noy']].forEach(([i,l])=>g+=`<text x="${x(i)}" y="${H-6}" text-anchor="${i===0?'start':i===13?'end':'middle'}">${l}</text>`);
+$('#chart').innerHTML=g;
+$('#bars').innerHTML=[42,55,31,0,0,48,36,61,29,44,52,38,40,57].map(n=>`<i class="${n?'':'z'}" style="height:${Math.max(4,n/61*100)}%"></i>`).join('');
+</script>
