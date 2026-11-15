@@ -5,6 +5,31 @@ almashdi, yashil/pushti/sariq esa qoldi (kodda 280 xil rang). DOYSE Mini App’d
 eski zumradni yangi sariq bilan aralashtirdi. Bu hujjat — DOYSE sayt, Mini App, A+ va admin uchun bitta qoida.
 `docs/IOS27-TIZIM.md` bilan ziddiyat bo‘lsa — shu hujjat ustun.
 
+## 0. TUZATISH — v5 (15.11 tun, egasi, yana 8 poll). Quyidagi bilan zid joyda SHU BO‘LIM ustun.
+
+Qora-sariq namunalar (40157e1, 07ae95c) rad etildi: «premium emas, qabriston». «Yagona palitra» degani — Mini App va A+ ham
+**saytdek** (doyse.uz) ko‘rinishi; hamma narsani qora-sariqqa bo‘yash EMAS. Palitra (1-bo‘lim) faqat interfeys **yuzalari, matn
+va tugmalariga** tegishli. O‘z tabiiy rangi bor narsalarga tegilmaydi.
+
+1. **Tabiiy rang saqlanadi:** medal (bronza/kumush/oltin/olmos), yulduz, olov, tanga, kubok, toj, emoji, chizmalar, fotosuratlar,
+   maskot — o‘z rangida. Ularni kulrang, qora yoki sariqqa o‘tkazish (filter: grayscale, fill almashtirish) taqiqlanadi.
+2. **Asosiy karta (Bosh):** rasmli sahna — saytning Fanlar sahifasidagi kabi och sariq-krem karta, ichida rangli chizma
+   (xona + Doysecha; manba: `apps/web/dizayn/platforma-v6/talaba.js` `room()`), sarlavha va sariq tugma. Qora karta EMAS.
+3. **Ikonkalar:** rangli emoji / rangli chizma, bir xil o‘lchamda, och fonli yumaloq kvadratda. Yaltiroq 3D qizil/qora kvadratlar yo‘q;
+   kulrangga o‘tkazilgan emoji ham yo‘q.
+4. **Mavzu kartasi:** tepada shu fanning fotoreal muqovasi (`apps/web/site/sayt/muqova/<fan-kodi>.jpg`), ustida raqam;
+   pastda oq qismda nom va sariq progress.
+5. **O‘yin kartasi:** har o‘yin o‘z rasmi/rangli chizmasi bilan (sayt bannerlari: `b-duel.jpg`, `b-seminar.jpg`…; rasmi yo‘g‘iga o‘z rangli chizmasi).
+   Bir xil qora kartalar yo‘q.
+6. **Qora/to‘q yuza:** faqat sayt ishlatadigan turdagi joylarda (fotosurat ustidagi to‘q qatlam, kurs/banner kartasi, «Sud zali», Premium).
+   Oddiy kartalar och: oq, krem, rasmli.
+7. **Premium:** to‘q karta + HAQIQIY oltin (oltin gradiyentli toj va chiziq, yengil nur). Tekis sariq emas, effektsiz qora ham emas.
+8. **Namunalardan saqlanadi:** chiziqli tab-bar (faol — sariq kapsula), rol almashtirgich Profilda (faqat admin), takror ro‘yxat
+   kartalarga birlashgani, shisha faqat sarlavha va tab-barda, A+ ning DOYSE logosi va Doysechaga o‘tgani, avtomatik `?v=`.
+
+Shunga ko‘ra 1-bo‘limdagi «boshqa rang yo‘q» va 2-bo‘limdagi «Asosiy karta — qora», «Mavzu/o‘yin kartasi — qora», «Emoji yo‘q»,
+«Premium — effektsiz» qoidalari BEKOR. Kulrang-jigarrang (ko‘kdan mexanik hosil bo‘lgan) yuzalar taqiqi kuchda qoladi.
+
 ## 1. Palitra (boshqa rang yo‘q)
 
 | Vazifa | Rang | Qayerda |
