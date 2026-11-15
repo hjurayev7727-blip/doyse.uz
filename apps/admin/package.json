@@ -7,7 +7,7 @@
     "dev": "next dev -p 3030",
     "build": "next build",
     "start": "next start -p 3030",
-    "test": "node --test 'src/**/*.test.ts' ../../scripts/admin-config.test.mjs",
+    "test": "node --test 'src/**/*.test.ts' scripts/ekranlar.test.mjs ../../scripts/admin-config.test.mjs",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "cf:build": "opennextjs-cloudflare build"
   },

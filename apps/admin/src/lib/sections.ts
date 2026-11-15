@@ -41,6 +41,8 @@ const GW: DoyseAmal[] = [
   { a: "adm.home", t: "Bosh sahifa: bugun, kecha, 14 kunlik tushum", s: "nazorat", g: "Statistika", w: 0, x: "", p: [], n: "" },
   { a: "adm.queue", t: "Javob kutayotgan ishlar (cheklar, so'rovlar, arizalar)", s: "odamlar", g: "To'lovlar", w: 0, x: "", p: [], n: "" },
   { a: "adm.groups", t: "Guruhlar ro'yxati", s: "xabar", g: "Guruhlar", w: 0, x: "", p: [], n: "" },
+  { a: "adm.journal", t: "Panel jurnali (kim, qachon, nima)", s: "nazorat", g: "Statistika", w: 0, x: "", p: ["before"], n: "" },
+  { a: "adm.jlog", t: "A+ amalini umumiy jurnalga yozish (ichki)", s: "nazorat", g: "Statistika", w: 0, x: "", p: [], n: "panel o'zi chaqiradi" },
 ];
 const ALL: Amal[] = [...[...DOYSE_AMALLAR, ...GW].map((x) => ({ ...x, side: "doyse" as const })), ...APLUS_AMALLAR.map((x) => ({ ...x, side: "aplus" as const }))];
 export const amal = (side: string, a: string) => ALL.find((x) => x.side === side && x.a === a);

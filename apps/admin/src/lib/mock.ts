@@ -1,5 +1,6 @@
 // Lokal ko'rinish uchun soxta ma'lumot (ADMIN_MOCK=1, faqat production bo'lmagan rejim).
 import type { AplusOverview, AplusUserHit, AplusUserStatus, DoyseOverview, DoyseUserHit, DoyseUserStatus, UserQuery } from "@doyse/api";
+import { V2A, V2D } from "./mock-v2.ts";
 
 export const doyseOverview: DoyseOverview = { users_total: 18_432, users_new_today: 57, premium_active: 1_204, payments_month_uzs: 41_250_000, payments_month_n: 312, groups_active: 23 };
 export const aplusOverview: AplusOverview = { users_total: 9_871, new_today: 31, premium_active: 2_140, rev_month: 96_400_000, rev_month_n: 418, active_today: 1_366, groups_active: 17 };
@@ -47,6 +48,7 @@ export function doyseCall(a: string, p: Record<string, unknown>): Record<string,
   if (a === "adm.groups") return { ok: 1, list: ["103", "104", "105", "dhn"] };
   if (a === "ust.pul") return { ok: 1, list: [{ tg: 650400300, ism: "Fayzbek Tursunov", bal: 214000, n: 6 }] };
   if (a === "pay.photo") return { ok: 1, n: 1, img: CHEK };
+  const M = V2D[a]; if (M) return { ok: 1, ...(typeof M === "function" ? M(p) : M) };
   if (a === "fan.st") return { ok: 1, list: [{ id: "jh", n: "Jinoyat huquqi", st: "open" }, { id: "dhn", n: "Davlat va huquq nazariyasi", st: "open" }, { id: "kh", n: "Konstitutsiyaviy huquq", st: "soon" }] };
   if (a === "adm.bot.list") return { ok: 1, langs: ["uz", "ru", "en"], list: [
     { k: "menu", uz: { def: "📋 Asosiy menyu", cur: null }, ru: { def: "📋 Главное меню", cur: null }, en: { def: "📋 Main menu", cur: null } },
@@ -92,6 +94,7 @@ export function aplusCall(a: string, p: Record<string, unknown>): Record<string,
   if (a === "r.shares") return { ok: 1, month: "2026-11", list: [{ amount_uzs: 300000, group_requests: { groups: { name: "LEADER", teacher_id: "t1" } } }] };
   if (a === "r.groups") return { ok: 1, list: [{ id: 12, name: "LEADER" }, { id: 14, name: "MAGIC" }] };
   if (a === "r.receipt") return { ok: 1, url: CHEK, pdf: false };
+  const M = V2A[a]; if (M) return { ok: 1, ...(typeof M === "function" ? M(p) : M) };
   if (a === "r.user") return { ok: 1, profile: { phone: "+998901234517", last_active_on: "2026-11-15", blocked_reason: null }, payments: [
     { id: 9, provider: "payme", amount_uzs: 99000, status: "paid", plan_code: "oy1", created_at: "2026-11-03T10:00:00Z" }, { id: 7, provider: "manual", amount_uzs: 49000, status: "paid", plan_code: "oy1", created_at: "2026-10-14T10:00:00Z" }] };
   if (a === "r.bottexts") return { ok: 1, texts: { welcome: "Assalomu alaykum! A+ Huquq ga xush kelibsiz." } };

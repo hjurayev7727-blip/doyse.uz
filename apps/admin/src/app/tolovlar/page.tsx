@@ -44,10 +44,12 @@ export default async function Tolovlar({ searchParams }: { searchParams: Promise
           )
         ) : !d.rows.length ? <p className="empty">Bu holatda to&apos;lov yo&apos;q.</p> : (
           <div className="tbl"><table>
-            <thead><tr><th>Sana</th><th>Kim</th><th>Loyiha</th><th>Tarif</th><th>Usul</th><th className="num">Summa</th><th>Holat</th></tr></thead>
+            <thead><tr><th>Sana</th><th>Kim</th><th>Loyiha</th><th>Tarif</th><th>Usul</th><th className="num">Summa</th><th>Holat</th><th /></tr></thead>
             <tbody>{d.rows.slice(0, 200).map((r) => (
               <tr key={r.key}><td>{kun(r.ts)}</td><td>{r.tg ? <Link href={`/odam/${r.tg}`}>{r.who}</Link> : r.who}</td><td><SideChip side={r.side} /></td>
-                <td>{r.tarif}</td><td>{USUL[r.usul] ?? r.usul}</td><td className="num">{fmt(r.sum)}</td><td><span className={`chip ${ST[r.st]?.[1] ?? ""}`}>{ST[r.st]?.[0] ?? r.st}</span></td></tr>
+                <td>{r.tarif}</td><td>{USUL[r.usul] ?? r.usul}</td><td className="num">{fmt(r.sum)}</td><td><span className={`chip ${ST[r.st]?.[1] ?? ""}`}>{ST[r.st]?.[0] ?? r.st}</span></td>
+                <td>{r.side === "aplus" && r.st === "paid" && <Acts list={[{ side: "aplus", a: "refundPayment", label: "Qaytarish", kind: "d", title: `${r.who}: to'lovni qaytarish`, form: { id: r.key.slice(1) }, danger: XAVF.pul,
+                  fields: [{ k: "reason", label: "Sabab" }], before: { holat: "to'langan", summa: som(r.sum) }, after: { holat: "qaytarilgan", natija: "Premium/a'zolik bekor qilinadi", sabab: "{reason}" } }]} />}</td></tr>
             ))}</tbody>
           </table></div>
         )}
