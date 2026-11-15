@@ -1,4 +1,5 @@
 // @doyse/telegram test (build'dan keyin): dist to'liqmi, qattiq rang qolmaganmi, token juftlari WCAG AA (≥ 4.5:1).
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -15,6 +16,9 @@ for (const f of [...refs, 'tokens.css', 'mini.css', '_headers', 'fonts/manrope-l
 assert.ok(html.indexOf('href="mini.css?') > html.indexOf('href="v33.css'), 'mini.css v33.css dan keyin bo\'lishi kerak');
 // 15.11: tokens.css/mini.css versiyasiz edi — *.css bir yilga keshlanadi, eski ranglar yangi v33.css bilan aralashdi (to'q kartada to'q matn)
 assert.deepEqual(html.match(/(?:href|src)="[^":?]+\.(?:css|js)"/g), null, 'versiyasiz (?v= siz) lokal css/js havolasi');
+// har ?v= — dist dagi faylning sha1 (8 belgi): qo'lda yozilgan raqam qolmagan va mazmunga mos
+for (const [, f, v] of html.matchAll(/(?:href|src)="([^"'#:+?/][^"'#:+?]*\.(?:css|js))\?v=([^"]*)"/g))
+  assert.equal(v, crypto.createHash('sha1').update(fs.readFileSync(path.join(DIST, f))).digest('hex').slice(0, 8), f + ': ?v= fayl mazmuniga mos emas');
 
 // 2. inline <style> va mini.css da qattiq rang yo'q (faqat tokenlar)
 const COL = /#[0-9a-fA-F]{3,8}\b|rgba?\(/g;

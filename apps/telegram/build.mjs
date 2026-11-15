@@ -5,6 +5,7 @@
 // Ranglar: packages/ui/tokens.css ning 1-bo'limi (tokenlar) → dist/tokens.css. 2–7-bo'limlar sayt klasslariga (.pill, .ghost, .av…) yozilgan, Mini App klasslari bilan to'qnashadi.
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 
 const HERE = import.meta.dirname;
 const SRC = path.join(HERE, 'src'), DIST = path.join(HERE, 'dist');
@@ -64,6 +65,22 @@ export function recolor(css) {
   return { css: out, n };
 }
 
+// 15.11: ?v= qo'lda yozilardi — 8 ta o'zgargan fayl (x.css, arena.css, center.js…) eski raqamda qoldi, *.css/*.js bir yilga
+// keshlangani uchun Telegram eski nusxani berdi va eski zumrad yangi sariq bilan aralashdi. Endi ?v= — dist dagi faylning
+// mazmunidan (sha1, 8 belgi): fayl o'zgarsa manzil o'zgaradi, o'zgarmasa kesh ishlayveradi. Manbadagi ?v= raqamlari e'tiborga olinmaydi.
+export function stampHtml(html, hashOf) {
+  return html.replace(/((?:src|href)=")([^"'#:+?]+\.(?:css|js))(?:\?[^"]*)?(")/g, (all, a, f, z) => {
+    if (f.startsWith('/')) return all;
+    const h = hashOf(f);
+    return h ? a + f + '?v=' + h + z : all;
+  });
+}
+function stamp() {
+  const p = path.join(DIST, 'index.html');
+  const hashOf = f => { const q = path.join(DIST, f); return fs.existsSync(q) ? crypto.createHash('sha1').update(fs.readFileSync(q)).digest('hex').slice(0, 8) : ''; };
+  fs.writeFileSync(p, stampHtml(fs.readFileSync(p, 'utf8'), hashOf));
+}
+
 function build() {
   fs.rmSync(DIST, { recursive: true, force: true });
   fs.cpSync(SRC, DIST, { recursive: true });
@@ -84,6 +101,7 @@ function build() {
     fs.writeFileSync(p, r.css);
     console.log(f + ':', r.n, 'ta zumrad/marjon rang tokenga');
   }
+  if (!missing.length) stamp();
   if (missing.length) throw new Error('apps/web/site da yo\'q: ' + missing.join(', ') + ' (oyin3core.js/oyin3.css — avval @doyse/web build)');
   console.log('dist:', fs.readdirSync(DIST).length, 'ta fayl/papka');
 }
