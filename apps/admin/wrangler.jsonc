@@ -13,13 +13,13 @@
   "services": [{ "binding": "DOYSE", "service": "doyse-api" }, { "binding": "APLUS", "service": "aplus" }],
   "vars": { "ADMIN_MUHIT": "prod", "SAYT_ADMINS": "1912830573" },
   "env": {
-    // Sinov: admin-sinov.doyse.uz → doyse-api-sinov (sinov bazasi). A+ ning sinov muhiti yo'q — APLUS bog'lanmaydi, ADMIN_APLUS_OFF.
+    // Sinov: admin-sinov.doyse.uz → doyse-api-sinov (sinov bazasi) va aplus-sinov (Supabase aplus-sinov bazasi). Prod A+ ga bog'lanmaydi.
     "sinov": {
       "name": "doyse-admin-sinov",
       "workers_dev": false,
       "routes": [{ "pattern": "admin-sinov.doyse.uz", "custom_domain": true }],
-      "services": [{ "binding": "DOYSE", "service": "doyse-api-sinov" }],
-      "vars": { "ADMIN_MUHIT": "sinov", "ADMIN_APLUS_OFF": "1", "SAYT_ADMINS": "1912830573" }
+      "services": [{ "binding": "DOYSE", "service": "doyse-api-sinov" }, { "binding": "APLUS", "service": "aplus-sinov" }],
+      "vars": { "ADMIN_MUHIT": "sinov", "SAYT_ADMINS": "1912830573" }
     }
   }
 }

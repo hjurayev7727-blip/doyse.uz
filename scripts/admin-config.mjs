@@ -14,9 +14,11 @@ export function checkAdminConfig(text) {
     const s = c.env.sinov;
     if (s.name !== "doyse-admin-sinov") err.push(`sinov nomi doyse-admin-sinov emas: ${s.name}`);
     if (sin.DOYSE !== "doyse-api-sinov") err.push(`sinov DOYSE → ${sin.DOYSE} (faqat doyse-api-sinov bo'lishi mumkin)`);
-    const other = Object.entries(sin).filter(([b]) => b !== "DOYSE");
-    if (other.length) err.push(`sinovda ortiqcha bog'lanish (prod A+ ga yozuv xavfi): ${other.map(([b, v]) => `${b}→${v}`).join(", ")}`);
-    if (s.vars?.ADMIN_APLUS_OFF !== "1") err.push("sinovda ADMIN_APLUS_OFF=1 yo'q");
+    // A+: faqat aplus-sinov (alohida sinov bazasi) yoki umuman yo'q + ADMIN_APLUS_OFF=1
+    if (sin.APLUS === undefined) { if (s.vars?.ADMIN_APLUS_OFF !== "1") err.push("sinovda A+ bog'lanmagan, lekin ADMIN_APLUS_OFF=1 yo'q"); }
+    else if (sin.APLUS !== "aplus-sinov") err.push(`sinov APLUS → ${sin.APLUS} (faqat aplus-sinov bo'lishi mumkin — prod A+ ga yozuv xavfi)`);
+    const other = Object.entries(sin).filter(([b]) => b !== "DOYSE" && b !== "APLUS");
+    if (other.length) err.push(`sinovda ortiqcha bog'lanish: ${other.map(([b, v]) => `${b}→${v}`).join(", ")}`);
     if (s.vars?.ADMIN_MUHIT !== "sinov") err.push("sinovda ADMIN_MUHIT=sinov yo'q");
     const routes = (s.routes ?? []).map((r) => r.pattern);
     if (routes.length !== 1 || routes[0] !== "admin-sinov.doyse.uz") err.push(`sinov manzili faqat admin-sinov.doyse.uz bo'lishi kerak: ${routes.join(", ") || "yo'q"}`);
@@ -28,5 +30,5 @@ export function checkAdminConfig(text) {
 if (process.argv[2]) {
   const e = checkAdminConfig(readFileSync(process.argv[2], "utf8"));
   if (e.length) { console.error("❌ apps/admin/wrangler.jsonc:\n  - " + e.join("\n  - ")); process.exit(1); }
-  console.log("✓ admin sozlamasi: sinov → doyse-api-sinov, A+ yo'q; prod → doyse-api");
+  console.log("✓ admin sozlamasi: sinov → doyse-api-sinov + aplus-sinov; prod → doyse-api");
 }

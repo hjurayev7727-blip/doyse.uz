@@ -1,6 +1,6 @@
 #!/bin/sh
 # Admin paneli (apps/admin, Next.js + OpenNext) deploy: avval sinov, egasi bosib ko'radi, keyin prod. deploy-doyse.sh qolipi.
-#   sh scripts/deploy-admin.sh sinov   — admin-sinov.doyse.uz (doyse-admin-sinov → doyse-api-sinov; A+ ulanmagan)
+#   sh scripts/deploy-admin.sh sinov   — admin-sinov.doyse.uz (doyse-admin-sinov → doyse-api-sinov + aplus-sinov)
 #   sh scripts/deploy-admin.sh prod    — doyse-admin (→ doyse-api, aplus); faqat admin-sinov ga chiqqan commit
 #   QURUQ=1 — tekshiruvlar, build va `wrangler deploy --dry-run`; hech narsa chiqarilmaydi.
 # Access qiymatlari gitda yo'q: scripts/sinov.env (docs/ADMIN-SINOV.md). Qadamlar va tekshiruv ro'yxati — o'sha hujjatda.

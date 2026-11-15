@@ -2,7 +2,7 @@
 
 Yangi admin panel (`apps/admin`) avval **sinov** manzilida ochiladi: `admin-sinov.doyse.uz`. U sinov serveriga (`doyse-api-sinov`) va sinov bazasiga ulanadi. Prod sayt, prod baza va A+ ga **tegmaydi**.
 
-- A+ ning sinov muhiti yo'q. Shuning uchun sinov panelida A+ bo'limlari «A+ sinovda ulanmagan» deb chiqadi va A+ ga hech qanday so'rov ketmaydi — na o'qish, na yozuv.
+- A+ ning sinov muhiti 15.11 dan bor: Worker `aplus-sinov` + Supabase loyihasi `aplus-sinov` (ref `rbtpkpkaeoizawopmxey`, bo'sh baza: 104 migratsiya + seed, bitta «Sinov admin» profili). Sinov paneli faqat shunga bog'lanadi; prod A+ ga hech qanday so'rov ketmaydi. Chiqarish tartibi: `sh scripts/deploy-aplus.sh sinovbaza` → sir `SUPABASE_SECRET_KEY` (`--env sinov`) → `sh scripts/deploy-admin.sh sinov`. Bazani yangilash: `sh scripts/aplus-sinov-migrate.sh`. `ilmiy-agent` Supabase loyihasi shu uchun pauza qilingan (bepul tarifda 2 ta loyiha).
 - Kirish — Cloudflare Access: faqat egasining emaili. Access'dan o'tmagan so'rovni panel ham, server ham rad etadi.
 
 ## (a) Cloudflare Zero Trust: Access ilovasi (bir marta, egasi)
@@ -64,7 +64,7 @@ Wrangler'ga stdin bo'sh beriladi, shuning uchun u hech qachon savol bermaydi. Sa
 ## (d) Tekshiruv ro'yxati (sinovdan keyin)
 
 - [ ] **Access'siz ochilmaydi:** shaxsiy oynada `https://admin-sinov.doyse.uz` → Cloudflare Access email so'raydi. Boshqa email bilan kirib bo'lmaydi.
-- [ ] **Kim kirdi:** egasi bilan kirganda chap pastda email va qizil «SINOV» belgisi chiqadi. Bosh sahifada DOYSE ko'rsatkichlari sinov bazasidan keladi; A+ bloki «A+ sinovda ulanmagan».
+- [ ] **Kim kirdi:** egasi bilan kirganda chap pastda email va qizil «SINOV» belgisi chiqadi. Bosh sahifada DOYSE ko'rsatkichlari sinov bazasidan keladi; A+ bloki sinov bazasidan keladi (deyarli bo'sh).
 - [ ] **4 bo'lim:** «Foydalanuvchilar va to'lovlar», «Kontent», «Xabarlar va guruhlar», «Statistika va nazorat» ochiladi. Qidiruv va filtr ishlaydi. «Ko'rish» amali, masalan `pn.today` yoki `pay.list`, jadval qaytaradi.
 - [ ] **Foydalanuvchini topish:** sinov bazasidagi Telegram ID yoki ism bo'yicha karta chiqadi.
 - [ ] **Bitta xavfsiz yozuv amali:** «Matnlar va sozlamalar» → fan nomi (masalan `kh`) → biroz o'zgartirib «Saqlash». Tasdiq oynasida «Hozir / Keyin» chiqadi → «Bajarish».
@@ -74,7 +74,7 @@ Wrangler'ga stdin bo'sh beriladi, shuning uchun u hech qachon savol bermaydi. Sa
   - `{n}` kabi o'rinbosarni o'chirib saqlab ko'ring — saqlanmasligi va xato sababi chiqishi kerak.
   - Sinov boti jim (MUTE), shuning uchun matn botda ko'rinmaydi. Faqat saqlanishi va jurnal tekshiriladi.
   - Oxirida «Asl holiga qaytarish».
-- [ ] **A+ amali:** istalgan A+ amali sahifasida qizil «A+ sinovda ulanmagan» chiqadi; «Bajarish» ham shu xatoni qaytaradi.
+- [ ] **A+ amali:** A+ ko'rish amallari sinov bazasidan javob beradi; yozuv amali tasdiq oynasi bilan o'tadi va jurnalga tushadi. Prod A+ o'zgarmaydi.
 - [ ] **Telefon:** menyu ☰ bilan ochiladi, to'lovlar navbati kartochka ko'rinishida.
 
 ## (e) Orqaga qaytarish

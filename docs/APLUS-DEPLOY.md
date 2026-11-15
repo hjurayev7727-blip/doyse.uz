@@ -39,7 +39,7 @@ Alohida A+ sinov sayti yo'q. Eng yaqini — `aplus-preview` (wrangler.jsonc `env
 - **lekin baza — PROD** (`DATABASE_URL` bir xil). Sinovda ma'lumot yaratmang/o'zgartirmang, faqat sahifalarni ko'ring;
 - bot tokeni yo'qligi sabab Telegram orqali kirish ishlamasligi mumkin.
 
-Taklif (qilinmagan, egasi qarori kerak): xavfsiz sinov uchun alohida baza — Supabase branch yoki prod nusxasi — va `aplus-preview` ning `DATABASE_URL`/`SUPABASE_SECRET_KEY` sirlarini o'sha bazaga yo'naltirish. DOYSE'dagi `sinov.doyse.uz` kabi.
+15.11: alohida sinov bazasi ochildi — Supabase `aplus-sinov` + Worker `aplus-sinov` (`sh scripts/deploy-aplus.sh sinovbaza`), faqat admin-sinov paneli uchun (docs/ADMIN-SINOV.md). `aplus-preview` hali ham PROD bazasida.
 
 ## Qaytarish (15 daqiqa ichida)
 

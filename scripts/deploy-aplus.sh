@@ -1,6 +1,8 @@
 #!/bin/sh
 # A+ deploy (monorepo apps/aplus → Cloudflare Worker). Batafsil: docs/APLUS-DEPLOY.md
 #   sh scripts/deploy-aplus.sh sinov  — aplus-preview.hjurayev7727.workers.dev (cron yo'q, bot/Payme/AI sirlari yo'q; DIQQAT: baza PROD)
+#   sh scripts/deploy-aplus.sh sinovbaza — Worker aplus-sinov: ALOHIDA sinov bazasi (Supabase aplus-sinov), internetga ochiq emas,
+#                                         faqat admin-sinov.doyse.uz paneli Service Binding orqali chaqiradi (docs/ADMIN-SINOV.md)
 #   sh scripts/deploy-aplus.sh prod   — aplus.hjurayev7727.workers.dev; faqat sinovga chiqarilgan A+ kodi
 #   QURUQ=1 qo'shilsa — tekshiruvlar, build va `wrangler deploy --dry-run` yuradi, hech narsa chiqarilmaydi.
 # Qoidalar deploy-doyse.sh bilan bir xil: faqat main, toza papka, test darvozasi, oxirgi A+ prodni o'z ichiga olgan commit.
@@ -8,10 +10,12 @@
 set -e
 cd "$(dirname "$0")/.."
 ROOT="$(pwd -P)"; AP="$ROOT/apps/aplus"; M="${1:-}"
-case "$M" in sinov|prod) ;; *) echo "foydalanish: sh scripts/deploy-aplus.sh sinov|prod"; exit 2 ;; esac
+case "$M" in sinov|sinovbaza|prod) ;; *) echo "foydalanish: sh scripts/deploy-aplus.sh sinov|sinovbaza|prod"; exit 2 ;; esac
+SREF=rbtpkpkaeoizawopmxey   # Supabase aplus-sinov loyihasi
 export PATH="$HOME/.local/node/bin:$ROOT/node_modules/.bin:$PATH"
 SUB="hjurayev7727.workers.dev"
-if [ "$M" = sinov ]; then SITE="https://aplus-preview.$SUB"; ENV=preview; KERAK="DATABASE_URL SUPABASE_SECRET_KEY"
+if [ "$M" = sinovbaza ]; then SITE="https://admin-sinov.doyse.uz"; ENV=sinov; KERAK="SUPABASE_SECRET_KEY"
+elif [ "$M" = sinov ]; then SITE="https://aplus-preview.$SUB"; ENV=preview; KERAK="DATABASE_URL SUPABASE_SECRET_KEY"
 else SITE="https://aplus.$SUB"; ENV=""; KERAK="DATABASE_URL SUPABASE_SECRET_KEY TELEGRAM_BOT_TOKEN TELEGRAM_WEBHOOK_SECRET CRON_SECRET PAYME_MERCHANT_ID PAYME_FORWARD_SECRET DOYSE_SSO_SECRET ANTHROPIC_API_KEY YAGONA_ID"; fi
 ask() { printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; read -r a; [ "$(printf '%s' "$a" | tr -cd '[:alpha:]' | tr '[:upper:]' '[:lower:]')" = "ha" ] || { echo "To'xtatildi."; exit 1; }; }
 toza() { [ -z "$(git status --porcelain)" ] || { echo "❌ $1:"; git status --short; exit 1; }; }
@@ -44,7 +48,8 @@ fi
 # .env* / .dev.vars apps/aplus ichida bo'lsa OpenNext ularni worker kodiga yozib yuboradi (eski yo'lda shunday bo'lgan) — to'xtatiladi
 if find "$AP" -maxdepth 1 \( -name '.env*' -o -name .dev.vars \) ! -name .env.example | grep .; then echo "❌ apps/aplus da .env/.dev.vars fayli bor — sirlar bundle'ga kiradi. Faylni olib tashlang."; exit 1; fi
 # build uchun ochiq qiymatlar (sir emas, brauzer kodida ko'rinadi): scripts/.env.aplus — gitda yo'q (.gitignore: .env*)
-PUB="$ROOT/scripts/.env.aplus"
+PUB="$ROOT/scripts/.env.aplus"; [ "$M" = sinovbaza ] && PUB="$ROOT/scripts/.env.aplus-sinov"
+if [ "$M" = sinovbaza ] && [ ! -f "$PUB" ]; then echo "❌ $PUB yo'q (sinov bazasining 3 ta ochiq qiymati)."; exit 1; fi
 if [ ! -f "$PUB" ]; then
   [ -f "$ESKI/.env.local" ] || { echo "❌ $PUB yo'q. Uch qator yozing: NEXT_PUBLIC_SUPABASE_URL=, NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=, NEXT_PUBLIC_TELEGRAM_BOT_USERNAME="; exit 1; }
   grep -E '^NEXT_PUBLIC_(SUPABASE_URL|SUPABASE_PUBLISHABLE_KEY|TELEGRAM_BOT_USERNAME)=.' "$ESKI/.env.local" | sort -u -t= -k1,1 > "$PUB"
@@ -53,6 +58,9 @@ fi
 for k in NEXT_PUBLIC_SUPABASE_URL NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY NEXT_PUBLIC_TELEGRAM_BOT_USERNAME; do
   grep -q "^$k=." "$PUB" || { echo "❌ $PUB da $k yo'q."; exit 1; }
 done
+# sinov va prod bazasi hech qachon aralashmasin: sinovbaza — faqat sinov loyihasi, qolganlari — hech qachon sinov loyihasi emas
+if [ "$M" = sinovbaza ]; then grep -q "^NEXT_PUBLIC_SUPABASE_URL=https://$SREF\.supabase\.co$" "$PUB" || { echo "❌ $PUB sinov bazasiga ($SREF) qaramayapti."; exit 1; }
+else grep -q "$SREF" "$PUB" && { echo "❌ $PUB sinov bazasiga qarayapti — prod/preview uchun emas."; exit 1; }; fi
 grep -vE '^(NEXT_PUBLIC_[A-Z0-9_]+=|#|$)' "$PUB" > /dev/null && { echo "❌ $PUB da NEXT_PUBLIC_ dan boshqa qator bor — u yerda sir saqlanmaydi."; exit 1; }
 
 # test darvozasi: vitest + next typegen + tsc
@@ -84,6 +92,18 @@ cd "$AP"
 W=aplus; [ -n "$ENV" ] && W="aplus-$ENV"
 BOR=$(wrangler secret list --name "$W" 2>/dev/null | grep -oE '"name": *"[A-Za-z0-9_]+"' | cut -d'"' -f4)
 YOQ=""; for k in $KERAK; do printf '%s\n' "$BOR" | grep -qx "$k" || YOQ="$YOQ $k"; done
+if [ "$M" = sinovbaza ]; then
+  # Access qiymatlari — sinov paneli bilan bir xil (scripts/sinov.env, gitda yo'q); A+ ichki route'i shu JWT ni tekshiradi
+  [ -f "$ROOT/scripts/sinov.env" ] || { echo "❌ scripts/sinov.env yo'q — docs/ADMIN-SINOV.md (b)."; exit 1; }
+  . "$ROOT/scripts/sinov.env"
+  [ -n "$ACCESS_TEAM_DOMAIN" ] && [ -n "$SINOV_ACCESS_AUD" ] && [ -n "$SINOV_ADMIN_EMAILS" ] || { echo "❌ scripts/sinov.env to'liq emas."; exit 1; }
+  ask "A+ SINOV serverini (aplus-sinov → sinov bazasi $SREF) chiqaraymi? Prod A+ va uning bazasi o'zgarmaydi."
+  wrangler deploy --env sinov --var "CF_ACCESS_TEAM_DOMAIN:$ACCESS_TEAM_DOMAIN" --var "CF_ACCESS_AUD_ADMIN:$SINOV_ACCESS_AUD" --var "ADMIN_EMAILS:$SINOV_ADMIN_EMAILS" --var "SAYT_ADMINS:1912830573" < /dev/null
+  git tag -f aplus-sinovbaza HEAD
+  [ -z "$YOQ" ] || echo "⚠️  $W da sir yo'q:$YOQ — qo'ying: cd apps/aplus && pbpaste | npx wrangler secret put SUPABASE_SECRET_KEY --env sinov"
+  echo "✅ aplus-sinov tayyor. Keyin: sh scripts/deploy-admin.sh sinov"
+  exit 0
+fi
 [ -z "$YOQ" ] || { echo "❌ Cloudflare'da ($W) sir yo'q:$YOQ — deploy qilinsa bot/to'lov ishlamaydi."; exit 1; }
 
 if [ "$M" = sinov ]; then
