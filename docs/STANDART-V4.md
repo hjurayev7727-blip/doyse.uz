@@ -54,6 +54,8 @@ xatoda silkinish; natija — 1–3 yulduz va ochiladigan sandiq; Profil — liga
 DOYSE tabi: tepada yangiliklar — hikoyalar (stories, o‘qilmagani halqali, 5 soniyada o‘tadi); Sud zali — jonli oltin hisoblagich,
 ishtirokchilar avatarlari, o‘tgan hafta g‘oliblari, «Eslatma» va «Qatnashaman»; reyting — TOP-3 shohsupa va siz atrofidagi 4 kishi,
 TOP-50 gacha progress; «O‘tish» — ekotizim orbitasi (markazda DOYSE, atrofida sayt, A+, Ilmiy agent, Studiya).
+Dars tabi: seminar chiptasi (chapda keyingi seminar, o‘ngda skaner va 6 xonali kod); guruh kartasi (ustoz, kursdoshlar, haftalik
+jadval, guruhdagi o‘rin); seminar boshlanganda qizil «● JONLI» karta va kutish xonasi; guruhi yo‘qlarga Doysecha bilan 3 qadam.
 
 **Prototip qarorlari (16.11, 8 poll):** to‘liq bosiladigan HTML prototip (Figma emas) — hamma ekran va oqim; 3 uslub almashtirgich
 bilan (o‘yinsimon · sokin premium · avvalgiga yaqin), egasi tanlaydi; haqiqiy JH mavzulari va bankdagi haqiqiy savollar (namuna);

@@ -265,6 +265,35 @@ input.in:focus{outline:3px solid var(--brand);outline-offset:1px}
 .orb .pl{animation-name:spinr}
 @keyframes spinr{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(-360deg)}}
 @media (prefers-reduced-motion:reduce){.orb .ring2,.orb .pl,.sv .bars i.run b{animation:none}.sv .bars i.run b{width:100%}}
+.tkt{display:grid;grid-template-columns:minmax(0,1fr) 118px;background:var(--card);border:2px solid var(--ink);border-radius:20px;position:relative}
+.tkt::before,.tkt::after{content:"";position:absolute;right:109px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:2px solid var(--ink);z-index:1}
+.tkt::before{top:-11px;clip-path:inset(50% 0 0 0)}.tkt::after{bottom:-11px;clip-path:inset(0 0 50% 0)}
+.tkt .l{padding:12px 12px 12px 14px;display:flex;flex-direction:column;gap:3px;min-width:0}
+.tkt .l .k{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.tkt .l b{font-family:var(--f-d);font-weight:800;font-size:20px;line-height:1.1}
+.tkt .l .ln{font-size:13px;font-weight:700}
+.tkt .r{border-left:2px dashed var(--ink);background:var(--brand);border-radius:0 18px 18px 0;padding:10px 8px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.tkt .scanb{display:flex!important;flex-direction:column;align-items:center;gap:2px;font-weight:800;font-size:12.5px}
+.tkt .scanb span{width:52px;height:52px;border-radius:16px;background:var(--card);border:2px solid var(--ink);display:grid;place-items:center;font-size:26px;box-shadow:0 3px 0 var(--ink)}
+.tkt input{font:inherit;font-weight:800;font-size:14px;letter-spacing:.12em;text-align:center;width:100%;padding:6px 4px;border-radius:10px;border:2px solid var(--ink);background:var(--card);color:var(--ink)}
+.tkt .go2{font-size:12px;font-weight:800;padding:5px 0!important;width:100%;border-radius:9px;background:var(--ink)!important;color:#fff!important;text-align:center!important}
+.tkt .err{font-size:11px;line-height:1.2}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.wk div{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:800;color:var(--mute)}
+.wk i{width:30px;height:30px;border-radius:50%;background:var(--chip);display:grid;place-items:center;font-style:normal;font-size:14px}
+.wk .sem i{background:var(--brand)}
+.wk .td i{outline:2.5px solid var(--ink);outline-offset:1px}
+.wk .td{color:var(--ink)}
+.live{background:var(--red);color:#fff;border-radius:var(--rad);padding:12px 13px;display:flex;flex-direction:column;gap:8px;border-bottom:4px solid var(--red-d)}
+.live .lv{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:12px;letter-spacing:.08em;background:rgba(0,0,0,.2);padding:3px 9px;border-radius:999px;align-self:flex-start}
+.live .lv i{width:8px;height:8px;border-radius:50%;background:#fff;animation:blink 1.1s infinite}
+@keyframes blink{50%{opacity:.25}}
+.live b.t{font-family:var(--f-d);font-weight:800;font-size:21px;line-height:1.1}
+.stp3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stp3 div{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;font-size:12px;font-weight:800;line-height:1.2}
+.stp3 span{width:54px;height:54px;border-radius:18px;display:grid;place-items:center;font-size:26px;position:relative}
+.stp3 span::after{content:attr(data-n);position:absolute;top:-6px;right:-6px;width:20px;height:20px;border-radius:50%;background:var(--ink);color:#fff;font-size:11px;display:grid;place-items:center}
+@media (prefers-reduced-motion:reduce){.live .lv i{animation:none}}
 .mnb{font-size:13px;font-weight:800;color:var(--ink)}
 .cf{display:flex;gap:8px;align-items:center;background:var(--ink);color:#fff;padding:10px 12px;border-radius:14px;font-weight:700;font-size:13.5px}
 .cf>span{flex:1}
@@ -308,6 +337,10 @@ input.in:focus{outline:3px solid var(--brand);outline-offset:1px}
     <div class="ctl"><span>Tarif</span><div class="sw" id="swT">
       <button type="button" data-t="free" aria-pressed="true">Bepul</button>
       <button type="button" data-t="pro" aria-pressed="false">⭐ Premium</button></div></div>
+    <div class="ctl"><span>Dars holati</span><div class="sw" id="swD">
+      <button type="button" data-d="g" aria-pressed="true">Guruhda</button>
+      <button type="button" data-d="l" aria-pressed="false">Jonli seminar</button>
+      <button type="button" data-d="n" aria-pressed="false">Guruhsiz</button></div></div>
     <div class="note" id="note"></div>
     <p class="fine">Savollar — Jinoyat huquqi bankidan haqiqiy namuna (1–5-mavzular, 7 turdan 70 ta, javoblari bilan). Ism, reyting, narx, bepul cheklov soni va fanlar ro'yxatining oxirgi qismi — namuna. Prototip ichki: havolani boshqalarga ulashmang — unda javoblar bor.</p>
   </div>
@@ -377,7 +410,7 @@ const QB={"m01":[{"typ":"mc","t":"04.02.2026 da «Qarshi Xabar» kanali A.K. ni 
 const TOP=[["m01","Jinoyat qonunchiligining vazifalari va prinsiplari"],["m02","Jinoyat qonunining vaqt va hudud bo‘yicha amal qilishi"],["m03","Jinoyat tushunchasi va tasnifi"],["m04","Jinoyat tarkibi: obyekt va obyektiv tomon"],["m05","Jinoyatning subyektiv tomoni"],["m06","Jinoyat subyekti"],["m07","Tamom bo‘lmagan jinoyat"],["m08","Jinoyatda ishtirokchilik"],["m09","Qilmishning jinoiyligini istisno qiluvchi holatlar"],["m10","Jinoyatlar ko‘pligi"],["m11","Jazo tushunchasi, maqsadi va turlari"],["m12","Jazo tayinlash"],["m13","Jinoiy javobgarlikdan ozod qilish"],["m14","Jazodan ozod qilish"],["m15","Sudlanganlik. Voyaga yetmaganlar javobgarligi"]];
 const COL=[["--red","dk0"],["--org","dk0"],["--brand","dk"],["--grn","dk0"],["--lime","dk"],["--teal","dk0"],["--sky","dk0"],["--vio","dk0"],["--pink","dk0"]];
 const FANS=[["jh","Jinoyat huquqi","⚖️"],["dhn","Davlat va huquq nazariyasi","🏛️"],["xoh","Xalqaro ommaviy huquq","🌍"],["kh","Konstitutsiyaviy huquq","📜"],["fh","Fuqarolik huquqi","🤝"],["mol","Moliya huquqi","💰"],["mul","Mulk huquqi","🏠"],["mh","Mehnat huquqi","👷"],["dht","Davlat va huquq tarixi","🏺"],["hat","Huquqiy axborot texnologiyalari","💻"],["hkm","Huquqiy ko‘nikmalar va metodlar","🧠"],["mah","Ma’muriy huquq","🏢"],["kos","Korporativ huquq","🏦"],["ekh","Ekologiya huquqi","🌿"],["ih","Inson huquqlari","🕊️"],["jph","Jinoyat-protsessual huquq","🔍"],["fph","Fuqarolik protsessual huquqi","📂"],["kos2","Konstitutsiyaviy odil sudlov","🧑‍⚖️"],["iph","Iqtisodiy protsessual huquq","📈"],["maj","Majburiyat huquqi","📝"],["msi","Ma’muriy sud ish yurituvi","🗂️"],["kib","Kiber huquq","🛡️"],["shm","Axborot va shaxsiy ma’lumotlar huquqi","🔐"],["kjh","Kiberjinoyat va huquq","🕵️"],["oh","Oila huquqi","👨‍👩‍👧"],["soh","Soliq huquqi","🧾"],["xxh","Xalqaro xususiy huquq","✈️"],["yh","Yer huquqi","🌾"],["bh","Bojxona huquqi","🛃"]];
-const S={sudJoin:false,sudN:124,seen:[],coin:580,dailyN:0,s:"1",tarif:"free",tab:0,fan:"jh",recent:["jh","dhn","kh"],prog:{m01:60,m02:20},mist:[],streak:2,doneToday:0,dailyDone:false,freeLeft:3,notif:[["🔥","Seriyangiz 2 kun! Bugun ham 10 savol ishlang.","1 soat oldin",1],["⚖️","Sud zali yakshanba 20:00 da boshlanadi.","kecha",1],["📚","Saytda yangi kurs: AI yurist.","2 kun oldin",0]],set:{lot:true,eslat:true,serial:true,sud:true,lite:false},sudOn:false};
+const S={guruh:true,live:false,sudJoin:false,sudN:124,seen:[],coin:580,dailyN:0,s:"1",tarif:"free",tab:0,fan:"jh",recent:["jh","dhn","kh"],prog:{m01:60,m02:20},mist:[],streak:2,doneToday:0,dailyDone:false,freeLeft:3,notif:[["🔥","Seriyangiz 2 kun! Bugun ham 10 savol ishlang.","1 soat oldin",1],["⚖️","Sud zali yakshanba 20:00 da boshlanadi.","kecha",1],["📚","Saytda yangi kurs: AI yurist.","2 kun oldin",0]],set:{lot:true,eslat:true,serial:true,sud:true,lite:false},sudOn:false};
 const $=s=>document.querySelector(s),ph=$("#ph"),scr=$("#scr");
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const XDs=(m,s)=>window.XD?window.XD(m,s):"";
@@ -398,7 +431,7 @@ const NOTES={
  0:["Bosh",["«Bugungi vazifa» — kunlik yo‘l: har javobda Doysecha bir tosh oldinga yuradi, oxirida sandiq.","«haftalik o'rin» → reyting.","Serial va juft seriya kartalarini bosing.","Qo'ng'iroqcha → bildirishnomalar."]],
  1:["Mashq",["Tepada fan tugmasi — fanni faqat shu yerdan almashtirasiz (Profilda yo'q).","Mavzular — xarita-yo‘l: yulduzlar, «hozir» belgisi va Doysecha. Tugunni bosing → slayder bilan savol soni va turi.","Pastda «Butun fan bo'yicha»: Aqlli mashq va Diagnostika; keyin O'yinlar (Duel, Blits).","Bepulda 11–40 savol — ⭐ qulf."]],
  2:["DOYSE — markaz",["Tepada yangiliklar — hikoyalar: bosing, varaqlang (5 soniyada o‘zi o‘tadi).","Sud zali: jonli hisoblagich, ishtirokchilar, «Qatnashaman».","Reyting: shohsupa va siz atrofidagilar.","Ekotizim orbitasi: sayt, A+, Ilmiy agent, Studiya."]],
- 3:["Dars",["QR orqali seminarga kirish.","Kod bilan kirish: 6 xonali kod (masalan 482913)."]],
+ 3:["Dars",["Seminar chiptasi: chapda keyingi seminar, o‘ngda skaner va 6 xonali kod (masalan 482913).","Guruh kartasi: ustoz, kursdoshlar, haftalik jadval, guruhdagi o‘rningiz.","Chapdagi «Dars holati»: Jonli seminar — qizil «JONLI» karta; Guruhsiz — 3 qadamli ko‘rsatma."]],
  4:["Profil",["Liga zinapoyasi va nishonlar javoni (olinmagani — soya).","Medallar o'z rangida, Premium — oltin.","Sozlamalar: yozuv, bildirishnomalar, ko'rinish.","Fan ro'yxati bu yerda yo'q."]]};
 function note(k){const n=NOTES[k];$("#note").innerHTML="<b>Ekran: "+n[0]+"</b><ul>"+n[1].map(x=>"<li>"+x+"</li>").join("")+"</ul>"}
 
@@ -448,10 +481,17 @@ function vDoyse(){const L=sudLeft(),AV=[["DR","#FFD166"],["SR","#C9D3DD"],["MA",
  '<div class="h2">Ekotizim <small>bir profil — hamma tizim</small></div><div class="orb"><span class="core"><span><i class="logo" style="display:block;margin:0 auto 6px"></i>DOYSE</span></span><div class="ring2">'+
  [["🌐","doyse.uz sayti",50,8,"doyse.uz"],["🎓","A+ sertifikat",92,50,"A+ ilovasi"],["🔬","Ilmiy agent",50,92,"Ilmiy agent"],["🎥","Studiya",8,50,"Studiya (sayt)"]].map(p=>'<button type="button" class="pl" style="left:'+p[2]+"%;top:"+p[3]+'%" data-a="link" data-t="'+p[4]+'"><span>'+p[0]+"</span><small>"+p[1]+"</small></button>").join("")+"</div></div>"}
 const card2=(t,c,e,n,s)=>'<button type="button" class="cd mini" data-a="link" data-t="'+t+'"><span class="ic '+c+'">'+e+"</span><b>"+n+'</b><span class="sm">'+s+" ↗</span></button>";
-function vDars(){return '<div class="hero" style="background:var(--brand-l);align-items:center;text-align:center"><span class="ic" style="width:60px;height:60px;border-radius:18px;background:var(--card);border:2px solid var(--ink);font-size:30px">📷</span><div class="big" style="font-size:22px">Seminarga QR orqali kiring</div><div class="sm" style="color:var(--ink)">Ustoz seminarni boshlaganda ekranda QR chiqadi. Skanerlang — seminarga va guruhingizga qo\'shilasiz.</div><button type="button" class="btn" data-a="qr">QR ni skanerlash</button></div>'+
- '<div class="cd lst"><b style="padding-top:2px">Ustoz havolasi bo\'lsa</b>'+[["1","Ustoz guruh chatiga maxsus havola yuboradi"],["2","Havolani bosing — DOYSE o\'zi ochiladi"],["3","Ustoz tasdiqlagach, guruh shu yerda ko\'rinadi"]].map(s=>'<div class="row"><span class="ic y" style="width:28px;height:28px;font-size:14px;font-weight:800">'+s[0]+'</span><div class="tx" style="font-weight:700;font-size:13.5px">'+s[1]+"</div></div>").join("")+"</div>"+
- '<button type="button" class="cd row" data-a="kod"><span class="ic n">🔢</span><div class="tx"><b>Kod bilan kirish</b><span class="sm">6 xonali seminar kodi</span></div><span class="chev">›</span></button>'+
- '<div class="cd row"><span class="ic g">👥</span><div class="tx"><b>Guruhim: 103-guruh</b><span class="sm">Ustoz: S. Jurayev · keyingi seminar Seshanba 10:00</span></div></div>'}
+function vDars(){const g=S.guruh,AV=[["DR","#FFD166"],["SR","#C9D3DD"],["MA","#E7A977"],["AK","#9FE1CB"],["NS","#F4C0D1"]];
+ const av='<span class="avs">'+AV.map(a=>'<i style="background:'+a[1]+';border-color:var(--card)">'+a[0]+"</i>").join("")+"</span>";
+ let h="";
+ if(S.live)h+='<div class="live"><span class="lv"><i></i>JONLI</span><b class="t">Seminar boshlandi: Jinoyat tarkibi</b><span style="font-weight:700;font-size:13.5px">Ustoz S. Jurayev · 18 talaba ichkarida</span><div class="row">'+av.replace(/var\(--card\)/g,"var(--red)")+'<div class="tx"></div><button type="button" class="btn sm2" data-a="joinlive" style="width:auto;background:#fff!important;color:var(--red-d)!important;border-bottom-color:rgba(0,0,0,.2)!important">Qo‘shilish →</button></div></div>';
+ h+='<div class="tkt"><div class="l"><span class="k">'+(g?"Seminar · 103-guruh":"Seminarga kirish")+"</span>"+(g?'<b>Seshanba, 10:00</b><span class="ln">👤 Ustoz: S. Jurayev</span><span class="ln">📍 Xona 214 · 90 daqiqa</span><span class="ln">📘 Jinoyat tarkibi</span>':'<b>QR yoki kod</b><span class="ln">Ustoz seminarni boshlaganda ekranda QR va 6 xonali kod chiqadi.</span>')+
+ '</div><div class="r"><button type="button" class="scanb" data-a="qr"><span>📷</span>Skanerlash</button><form id="kodF" novalidate style="display:flex;flex-direction:column;gap:4px;width:100%"><label for="kodIn" style="font-size:11px;font-weight:800">yoki kod</label><input id="kodIn" inputmode="numeric" maxlength="6" placeholder="••••••" autocomplete="off"><span class="err" id="kodE" hidden></span><button type="submit" class="go2">Kirish</button></form></div></div>';
+ if(g)h+='<div class="cd" style="display:flex;flex-direction:column;gap:10px"><div class="row"><span class="av" style="width:44px;height:44px;font-size:16px">SJ</span><div class="tx"><b style="font-size:16px">103-guruh</b><span class="sm">Ustoz S. Jurayev · 24 talaba</span></div><span class="pill">🏅 5-o‘rin</span></div>'+
+ '<div class="row">'+av+'<span class="sm" style="flex:1">+19 kursdosh</span></div>'+
+ '<div class="wk">'+["Du","Se","Ch","Pa","Ju","Sh","Ya"].map((d,k)=>{const sem=k===1||k===3,td=k===6;return '<div class="'+(sem?"sem ":"")+(td?"td":"")+'"><i>'+(sem?"🎓":"")+"</i>"+d+"</div>"}).join("")+'</div><span class="sm">🎓 — seminar kunlari · keyingisi Seshanba 10:00</span></div>';
+ else h+='<div class="cd" style="display:flex;flex-direction:column;gap:12px"><div class="say">'+XDs("salom",56)+'<p>Guruhingiz hali yo‘q. Ustozingiz havola yuborsa — 3 qadamda qo‘shilasiz.</p></div><div class="stp3"><div><span class="y" data-n="1">🔗</span>Ustoz havola yuboradi</div><div><span class="o" data-n="2">👆</span>Havolani bosasiz</div><div><span class="g" data-n="3">✅</span>Ustoz tasdiqlaydi</div></div></div>';
+ return h}
 const BD=()=>[["🎯","Birinchi mashq",1],["💯","100 javob",1],["🧭","Diagnostika",1],["🔥","7 kunlik seriya",S.streak>=7],["⚔️","Birinchi duel",0],["🏆","TOP-50",0],["📚","15 mavzu",0],["👑","Premium",pro()]];
 function vProfil(){const md=[["🥉","Bronza",1],["🥈","Kumush",0],["🥇","Oltin",0],["💎","Olmos",0]];
  return '<div class="cd row" style="gap:14px"><span class="av">HJ</span><div class="tx"><b style="font-size:18px">Husan Jurayev</b><span class="sm">Bronza liga · 580 / 1 500 XP → Kumush</span><div class="bar" style="margin-top:6px"><i style="width:39%;background:var(--brand)"></i></div></div></div>'+
@@ -587,6 +627,7 @@ const A={
  mpick:e=>mosPick(e),
  join:()=>{S.sudJoin=!S.sudJoin;S.sudN+=S.sudJoin?1:-1;render();toast(S.sudJoin?"Ro‘yxatga yozildingiz — yakshanba 20:00":"Ro‘yxatdan chiqdingiz")},
  story:e=>storyOpen(+e.dataset.k),
+ joinlive:()=>over("Jonli seminar",'<div class="qz" style="align-items:center;justify-content:center;text-align:center">'+XDs("oylayapti",130)+'<b style="font-family:var(--f-d);font-size:22px">Kutish xonasi</b><p style="margin:0;font-weight:700;max-width:28ch">Ustoz birinchi savolni boshlashini kuting. Savollar shu ekranda chiqadi.</p><span class="pill">👥 19 talaba ichkarida</span></div>'),
  snext:()=>storyOpen(SV+1),sprev:()=>storyOpen(SV-1),
  sclose:()=>{clearTimeout(SVt);ph.querySelector(".sv")?.remove();render()},
  chest:e=>{if(e.classList.contains("open"))return;S.coin+=R2.bonus;e.classList.add("open");e.innerHTML="<span>🪙</span>+"+R2.bonus+" tanga";const c=$("#coin");if(c)c.textContent="🪙 "+S.coin},
@@ -617,5 +658,6 @@ ph.addEventListener("input",e=>{if(e.target.id==="pkR"){const v=+e.target.value;
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(ph.querySelector(".dim"))closeSheet()}});
 $("#swS").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.s=b.dataset.s;$("#swS").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));render();ph.querySelectorAll(".ov").forEach(o=>o.remove());if(Z)qDraw()});
 $("#swT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.tarif=b.dataset.t;$("#swT").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));closeSheet();render();toast(pro()?"Premium foydalanuvchi ko'zi bilan":"Bepul foydalanuvchi ko'zi bilan")});
+$("#swD").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset.d;S.live=d==="l";S.guruh=d!=="n";$("#swD").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));closeSheet();closeOver();S.tab=3;render();scr.scrollTop=0});
 render();
 </script>
