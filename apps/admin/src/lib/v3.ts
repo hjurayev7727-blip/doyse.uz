@@ -54,8 +54,8 @@ export async function todayData() {
   add(arr(dr).length, { t: `${arr(dr).length} ta yangilik qoralamasi kutmoqda`, sub: "e'lon qilish yoki o'chirish", href: "/kontent?t=yangiliklar", c: "", ic: "doc" });
   add(arr(tq).length, { t: `${arr(tq).length} ta ustoz arizasi`, href: "/guruhlar?t=ustozlar", c: "", ic: "user" });
   add(n(al.err), { t: `Server: bugun ${n(al.err)} ta xato`, href: "/statistika?t=server", c: "bad", ic: "wrench" });
-  // rr = bugun D1 dan o'qilgan qatorlar (bepul limit 5 mln/kun); bot ham 70% da ogohlantiradi (apps/api/src/index.mjs)
-  add(n(al.rr) > 3.5e6 ? 1 : 0, { t: `Baza limiti ${Math.round(n(al.rr) / 5e4)}%: bugun ${(n(al.rr) / 1e6).toFixed(1)} mln / 5 mln qator o'qildi`, sub: "limit tugasa ilova ertasigacha ishlamaydi", href: "/statistika?t=server", c: "bad", ic: "wrench" });
+  // rr = bugun D1 dan o'qilgan qatorlar (bepul limit 5 mln/kun); bot ham 90% da ogohlantiradi (apps/api/src/index.mjs)
+  add(n(al.rr) > 4.5e6 ? 1 : 0, { t: `Baza limiti ${Math.round(n(al.rr) / 5e4)}%: bugun ${(n(al.rr) / 1e6).toFixed(1)} mln / 5 mln qator o'qildi`, sub: "limit tugasa ilova ertasigacha ishlamaydi", href: "/statistika?t=server", c: "bad", ic: "wrench" });
   add(n(al.obLeft), { t: `Bot navbatida ${n(al.obLeft)} ta xabar qolgan`, sub: al.obErr ? String(al.obErr).slice(0, 60) : undefined, href: "/statistika?t=server", c: "warn", ic: "send" });
   return { alerts: A, live, sems: arr<R>(pn, "sems"), a7: arr<{ day: string; n: number }>(pn, "a7"), pays: paid.rows.slice(0, 8), err: pn.err };
 }
