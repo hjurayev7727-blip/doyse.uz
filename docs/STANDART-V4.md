@@ -59,6 +59,11 @@ jadval, guruhdagi o‘rin); seminar boshlanganda qizil «● JONLI» karta va ku
 «O‘zingiz uchun dars» (faqat ⭐ Premium; bepulga Premium oynasi): Mini App ichida 3 qadamli sodda yaratgich — mavzular, 1–4 o‘yin
 (Viktorina, Juftlash, Tasnif, Xotira, Millioner, To‘g‘ri/noto‘g‘ri), savol soni slayderi → «Darsni boshlash»; saqlangan darslar ro‘yxati;
 ostida «Ko‘proq sozlamalar — Studiyada ↗» (egasi 16.11: «ikkalasi»). Bu Studiyaning sinf/jonli rejimini qaytarmaydi.
+Seminarga qo‘shilish (egasi so‘radi, 16.11): QR yoki 6 xonali kod bilan ustoz Studiyadan ochgan ISTALGAN darsga hamma talaba kiradi;
+bunday dars guruh ochmaydi. Doimiy guruh kartasi faqat 103/104/105 a’zolariga.
+Profil tabi: talaba guvohnomasi (bosilsa aylanadi, orqasida ma’lumotlar; Premium’da oltin hoshiya; Profil ID va QR); faollik kalendari
+(12 hafta) va 4 raqam; Premium; liga zinapoyasi; nishonlar javoni; do‘stlar (⚔️ Duel); tanga do‘koni (seriya muzlatgichi, oltin ramka,
+Doysecha shlyapasi, guvohnoma foni); sozlamalar — rangli plitkalar.
 
 **Prototip qarorlari (16.11, 8 poll):** to‘liq bosiladigan HTML prototip (Figma emas) — hamma ekran va oqim; 3 uslub almashtirgich
 bilan (o‘yinsimon · sokin premium · avvalgiga yaqin), egasi tanlaydi; haqiqiy JH mavzulari va bankdagi haqiqiy savollar (namuna);

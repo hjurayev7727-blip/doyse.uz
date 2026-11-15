@@ -306,6 +306,44 @@ input.in:focus{outline:3px solid var(--brand);outline-offset:1px}
 .gch button{display:flex!important;flex-direction:column;align-items:center;gap:4px;padding:10px 4px!important;border-radius:16px;background:var(--card)!important;border:1.5px solid var(--line)!important;font-weight:800;font-size:12.5px;text-align:center!important}
 .gch button span{font-size:26px;line-height:1}
 .gch button[aria-pressed="true"]{border:2.5px solid var(--ink)!important;background:var(--brand-l)!important;box-shadow:0 3px 0 var(--ink)}
+.idc{flex:none;display:block!important;width:100%;perspective:1000px;height:212px}
+.idc .in3{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.idc.fl .in3{transform:rotateY(180deg)}
+.idc .sd{position:absolute;inset:0;backface-visibility:hidden;border-radius:22px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;text-align:left;background:linear-gradient(135deg,#FFF7DE,#FFFFFF 55%,#FFF1C2);border:2px solid var(--ink);box-shadow:0 5px 0 var(--ink)}
+.ph.pr .idc .sd{border:3px solid transparent;background:linear-gradient(135deg,#FFF7DE,#fff 55%,#FFF1C2) padding-box,linear-gradient(120deg,var(--gold1),var(--gold2),var(--gold3),var(--gold2)) border-box;box-shadow:0 5px 0 var(--gold3)}
+.idc .sd.b{transform:rotateY(180deg)}
+.idc .hd2{display:flex;align-items:center;gap:7px;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.idc .hd2 .logo{transform:scale(.75);margin:0}
+.idc .nm{font-family:var(--f-d);font-weight:800;font-size:21px;line-height:1.05}
+.idc .id{font-family:ui-monospace,Menlo,monospace;font-weight:700;font-size:12.5px;letter-spacing:.04em}
+.qrm{width:62px;height:62px;display:grid;grid-template-columns:repeat(9,1fr);gap:1px;padding:4px;background:#fff;border:1.5px solid var(--ink);border-radius:8px;flex:none}
+.qrm i{background:var(--ink);border-radius:1px}.qrm i.o{background:transparent}
+.av.fr{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--gold2)!important}
+.bk{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:13px;font-weight:700}
+.bk span{color:var(--mute);font-size:11.5px;font-weight:800;display:block}
+.heat{display:grid;grid-template-columns:22px repeat(12,1fr);gap:3px;align-items:center}
+.heat i{aspect-ratio:1;border-radius:4px;background:var(--chip)}
+.heat i.l1{background:#FFE7A3}.heat i.l2{background:#FFC93D}.heat i.l3{background:#F5A300}.heat i.l4{background:#C77A00}
+.heat i.td{outline:2px solid var(--ink);outline-offset:1px}
+.heat small{font-size:10px;font-weight:800;color:var(--mute)}
+.lg{display:flex;align-items:center;gap:3px;font-size:11px;font-weight:800;color:var(--mute);justify-content:flex-end}
+.lg i{width:11px;height:11px;border-radius:3px}
+.fr2{display:flex;align-items:center;gap:10px;padding:9px 2px;border-bottom:1px solid var(--line)}
+.fr2:last-of-type{border-bottom:0}
+.fr2 .tx{min-width:0;flex:1}.fr2 b{display:block}
+.fr2 .a2{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--ink);flex:none}
+.shop{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.shop button{display:flex!important;flex-direction:column;align-items:center;gap:3px;padding:12px 6px!important;border-radius:16px;background:var(--card)!important;border:1.5px solid var(--line)!important;text-align:center!important}
+.shop button span{font-size:30px;line-height:1}
+.shop button b{font-size:13px;font-weight:800}
+.shop button small{font-size:12px;font-weight:800;color:var(--brand-d)}
+.shop button.own small{color:var(--ok)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tiles button{display:flex!important;flex-direction:column;align-items:flex-start;gap:6px;padding:12px!important;border-radius:18px;text-align:left!important;min-height:92px}
+.tiles button span.e{font-size:26px;line-height:1}
+.tiles button b{font-size:14.5px;font-weight:800}
+.tiles button small{font-size:12px;font-weight:700;opacity:.8}
+@media (prefers-reduced-motion:reduce){.idc .in3{transition:none}}
 .mnb{font-size:13px;font-weight:800;color:var(--ink)}
 .cf{display:flex;gap:8px;align-items:center;background:var(--ink);color:#fff;padding:10px 12px;border-radius:14px;font-weight:700;font-size:13.5px}
 .cf>span{flex:1}
@@ -422,7 +460,7 @@ const QB={"m01":[{"typ":"mc","t":"04.02.2026 da «Qarshi Xabar» kanali A.K. ni 
 const TOP=[["m01","Jinoyat qonunchiligining vazifalari va prinsiplari"],["m02","Jinoyat qonunining vaqt va hudud bo‘yicha amal qilishi"],["m03","Jinoyat tushunchasi va tasnifi"],["m04","Jinoyat tarkibi: obyekt va obyektiv tomon"],["m05","Jinoyatning subyektiv tomoni"],["m06","Jinoyat subyekti"],["m07","Tamom bo‘lmagan jinoyat"],["m08","Jinoyatda ishtirokchilik"],["m09","Qilmishning jinoiyligini istisno qiluvchi holatlar"],["m10","Jinoyatlar ko‘pligi"],["m11","Jazo tushunchasi, maqsadi va turlari"],["m12","Jazo tayinlash"],["m13","Jinoiy javobgarlikdan ozod qilish"],["m14","Jazodan ozod qilish"],["m15","Sudlanganlik. Voyaga yetmaganlar javobgarligi"]];
 const COL=[["--red","dk0"],["--org","dk0"],["--brand","dk"],["--grn","dk0"],["--lime","dk"],["--teal","dk0"],["--sky","dk0"],["--vio","dk0"],["--pink","dk0"]];
 const FANS=[["jh","Jinoyat huquqi","⚖️"],["dhn","Davlat va huquq nazariyasi","🏛️"],["xoh","Xalqaro ommaviy huquq","🌍"],["kh","Konstitutsiyaviy huquq","📜"],["fh","Fuqarolik huquqi","🤝"],["mol","Moliya huquqi","💰"],["mul","Mulk huquqi","🏠"],["mh","Mehnat huquqi","👷"],["dht","Davlat va huquq tarixi","🏺"],["hat","Huquqiy axborot texnologiyalari","💻"],["hkm","Huquqiy ko‘nikmalar va metodlar","🧠"],["mah","Ma’muriy huquq","🏢"],["kos","Korporativ huquq","🏦"],["ekh","Ekologiya huquqi","🌿"],["ih","Inson huquqlari","🕊️"],["jph","Jinoyat-protsessual huquq","🔍"],["fph","Fuqarolik protsessual huquqi","📂"],["kos2","Konstitutsiyaviy odil sudlov","🧑‍⚖️"],["iph","Iqtisodiy protsessual huquq","📈"],["maj","Majburiyat huquqi","📝"],["msi","Ma’muriy sud ish yurituvi","🗂️"],["kib","Kiber huquq","🛡️"],["shm","Axborot va shaxsiy ma’lumotlar huquqi","🔐"],["kjh","Kiberjinoyat va huquq","🕵️"],["oh","Oila huquqi","👨‍👩‍👧"],["soh","Soliq huquqi","🧾"],["xxh","Xalqaro xususiy huquq","✈️"],["yh","Yer huquqi","🌾"],["bh","Bojxona huquqi","🛃"]];
-const S={myL:[],guruh:true,live:false,sudJoin:false,sudN:124,seen:[],coin:580,dailyN:0,s:"1",tarif:"free",tab:0,fan:"jh",recent:["jh","dhn","kh"],prog:{m01:60,m02:20},mist:[],streak:2,doneToday:0,dailyDone:false,freeLeft:3,notif:[["🔥","Seriyangiz 2 kun! Bugun ham 10 savol ishlang.","1 soat oldin",1],["⚖️","Sud zali yakshanba 20:00 da boshlanadi.","kecha",1],["📚","Saytda yangi kurs: AI yurist.","2 kun oldin",0]],set:{lot:true,eslat:true,serial:true,sud:true,lite:false},sudOn:false};
+const S={own:[],myL:[],guruh:true,live:false,sudJoin:false,sudN:124,seen:[],coin:580,dailyN:0,s:"1",tarif:"free",tab:0,fan:"jh",recent:["jh","dhn","kh"],prog:{m01:60,m02:20},mist:[],streak:2,doneToday:0,dailyDone:false,freeLeft:3,notif:[["🔥","Seriyangiz 2 kun! Bugun ham 10 savol ishlang.","1 soat oldin",1],["⚖️","Sud zali yakshanba 20:00 da boshlanadi.","kecha",1],["📚","Saytda yangi kurs: AI yurist.","2 kun oldin",0]],set:{lot:true,eslat:true,serial:true,sud:true,lite:false},sudOn:false};
 const $=s=>document.querySelector(s),ph=$("#ph"),scr=$("#scr");
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const XDs=(m,s)=>window.XD?window.XD(m,s):"";
@@ -444,7 +482,7 @@ const NOTES={
  1:["Mashq",["Tepada fan tugmasi — fanni faqat shu yerdan almashtirasiz (Profilda yo'q).","Mavzular — xarita-yo‘l: yulduzlar, «hozir» belgisi va Doysecha. Tugunni bosing → slayder bilan savol soni va turi.","Pastda «Butun fan bo'yicha»: Aqlli mashq va Diagnostika; keyin O'yinlar (Duel, Blits).","Bepulda 11–40 savol — ⭐ qulf."]],
  2:["DOYSE — markaz",["Tepada yangiliklar — hikoyalar: bosing, varaqlang (5 soniyada o‘zi o‘tadi).","Sud zali: jonli hisoblagich, ishtirokchilar, «Qatnashaman».","Reyting: shohsupa va siz atrofidagilar.","Ekotizim orbitasi: sayt, A+, Ilmiy agent, Studiya."]],
  3:["Dars",["Seminar chiptasi: chapda keyingi seminar, o‘ngda skaner va 6 xonali kod (masalan 482913).","Guruh kartasi: ustoz, kursdoshlar, haftalik jadval, guruhdagi o‘rningiz.","Chapdagi «Dars holati»: Jonli seminar — qizil «JONLI» karta; Guruhsiz — 3 qadamli ko‘rsatma.","«O‘zingiz uchun dars» (⭐ Premium): mavzu → o‘yinlar → savol soni; saqlanadi; «Ko‘proq sozlamalar — Studiyada»."]],
- 4:["Profil",["Liga zinapoyasi va nishonlar javoni (olinmagani — soya).","Medallar o'z rangida, Premium — oltin.","Sozlamalar: yozuv, bildirishnomalar, ko'rinish.","Fan ro'yxati bu yerda yo'q."]]};
+ 4:["Profil",["Talaba guvohnomasi — bosing, orqasida ma’lumotlar; Premium’da oltin hoshiya.","Faollik kalendari (12 hafta) va 4 raqam.","Liga zinapoyasi, nishonlar javoni, do‘stlar (⚔️ Duel).","Tanga do‘koni: «Oltin ramka»ni oling — guvohnomadagi avatarga tushadi.","Sozlamalar — rangli plitkalar."]]};
 function note(k){const n=NOTES[k];$("#note").innerHTML="<b>Ekran: "+n[0]+"</b><ul>"+n[1].map(x=>"<li>"+x+"</li>").join("")+"</ul>"}
 
 /* ---------- sarlavha va tablar ---------- */
@@ -516,18 +554,27 @@ function mkOpen(){over("O‘z darsingiz",'<div class="qz"><div class="stepn"><i>
  '<span class="err" id="mkE" hidden></span><div class="cd row" style="padding:9px 12px"><span class="sm" style="flex:1">Nomi: <b id="mkNm" style="color:var(--ink)"></b></span></div><button type="button" class="btn yl" data-a="mkgo">▶ Darsni boshlash</button><button type="button" class="btn wh sm2" data-a="link" data-t="Studiya (sayt)">Ko‘proq sozlamalar — Studiyada ↗</button></div>',"mk");mkSync()}
 function mkSync(){const e=$("#mkT");if(!e)return;e.textContent=DB.t.size?"Tanlangan: "+[...DB.t].map(i=>TOP[i][0].slice(1)).join(", "):"Kamida bitta mavzu tanlang";$("#mkNm").textContent=mkName();const R=$("#mkR");R.style.setProperty("--f",((DB.n-5)/35*100)+"%");$("#mkN").textContent=DB.n}
 const BD=()=>[["🎯","Birinchi mashq",1],["💯","100 javob",1],["🧭","Diagnostika",1],["🔥","7 kunlik seriya",S.streak>=7],["⚔️","Birinchi duel",0],["🏆","TOP-50",0],["📚","15 mavzu",0],["👑","Premium",pro()]];
-function vProfil(){const md=[["🥉","Bronza",1],["🥈","Kumush",0],["🥇","Oltin",0],["💎","Olmos",0]];
- return '<div class="cd row" style="gap:14px"><span class="av">HJ</span><div class="tx"><b style="font-size:18px">Husan Jurayev</b><span class="sm">Bronza liga · 580 / 1 500 XP → Kumush</span><div class="bar" style="margin-top:6px"><i style="width:39%;background:var(--brand)"></i></div></div></div>'+
- '<div class="cd"><div class="row"><b style="flex:1">Liga zinapoyasi</b><span class="sm">Kumushgacha 920 XP</span></div><div class="stairs">'+md.map((m,k)=>'<div class="stp'+(k===0?" me":"")+'">'+(k===0?'<span class="you">Siz</span>':"")+'<span class="medal'+(m[2]?"":" lk")+'">'+m[0]+"</span><b>"+m[1]+'</b><i style="height:'+(26+k*26)+'px"></i></div>').join("")+"</div></div>"+
- '<div class="h2">Nishonlar <small>'+BD().filter(b=>b[2]).length+" / "+BD().length+'</small></div><div class="shelf">'+BD().map(b=>'<div class="bx'+(b[2]?"":" off")+'"><span>'+b[0]+"</span><small>"+b[1]+"</small></div>").join("")+"</div>"+
+const QRB=(()=>{let x=7,o="";for(let k=0;k<81;k++){x=(x*73+19)%101;const rr=Math.floor(k/9),cc=k%9,fin=(rr<3&&cc<3)||(rr<3&&cc>5)||(rr>5&&cc<3);const on=fin?!(rr%2&&cc%2&&!(rr===1&&cc===1)&&!(rr===1&&cc===7)&&!(rr===7&&cc===1))||(rr===1&&cc===1)||(rr===1&&cc===7)||(rr===7&&cc===1):x%3!==0;o+="<i"+(on?"":' class="o"')+"></i>"}return o})();
+const HEAT=(()=>{let x=11;return Array.from({length:84},(_,k)=>{x=(x*37+23)%97;const v=k>78?(k===83?2:3):x%5===0?0:x%7===0?4:x%3===0?3:x%2?1:2;return v})})();
+const FRD=[["DR","Dilnoza R.","#FFD166",12,1240],["AK","Aziz K.","#9FE1CB",4,612],["NS","Nodira S.","#F4C0D1",0,598]];
+const SHOP=[["frz","🧊","Seriya muzlatgichi",200],["fr","🖼️","Oltin ramka",500],["hat","🎩","Doysecha shlyapasi",350],["bg","🎨","Guvohnoma foni",150]];
+function vProfil(){const md=[["🥉","Bronza",1],["🥈","Kumush",0],["🥇","Oltin",0],["💎","Olmos",0]],fr=S.own.includes("fr");
+ const days=["Du","","Ch","","Ju","","Ya"];let heat='<div class="heat" role="img" aria-label="So‘nggi 12 hafta faolligi">';for(let d=0;d<7;d++){heat+="<small>"+days[d]+"</small>";for(let w=0;w<12;w++){const k=w*7+d,v=HEAT[k];heat+='<i class="'+(v?"l"+v:"")+(k===83?" td":"")+'"></i>'}}heat+="</div>";
+ return '<button type="button" class="idc" data-a="idflip" aria-label="Talaba guvohnomasi — bosing, orqasini ko‘ring"><div class="in3"><div class="sd"><div class="hd2"><i class="logo"></i>DOYSE · Talaba guvohnomasi'+(pro()?'<span class="prm" style="margin-left:auto">⭐ PREMIUM</span>':"")+'</div><div class="row" style="gap:12px;align-items:flex-start"><span class="av'+(fr?" fr":"")+'">HJ</span><div class="tx"><div class="nm">Husan Jurayev</div><span class="sm" style="color:var(--ink)">🥉 Bronza liga · Jinoyat huquqi</span><div class="id" style="margin-top:4px">ID: HJ-000001</div></div><span class="qrm" aria-hidden="true">'+QRB+'</span></div><div class="row" style="gap:8px"><div class="bar" style="flex:1"><i style="width:39%;background:var(--brand)"></i></div><span class="sm" style="color:var(--ink)">580 / 1 500 XP</span></div><span class="sm" style="text-align:right">↻ bosing — orqasi</span></div>'+
+ '<div class="sd b"><div class="hd2"><i class="logo"></i>Ma’lumotlar</div><div class="bk"><div><span>Guruh</span>103-guruh</div><div><span>Ustoz</span>S. Jurayev</div><div><span>Eng kuchli mavzu</span>01 · Prinsiplar</div><div><span>Eng zaif mavzu</span>02 · Vaqt va hudud</div><div><span>A’zo bo‘lgan</span>04.11.2026</div><div><span>Duel</span>3 g‘alaba · 1 mag‘lub</div></div><span class="sm" style="text-align:right;margin-top:auto">↻ old tomoni</span></div></div></button>'+
+ '<div class="cd" style="display:flex;flex-direction:column;gap:8px"><div class="row"><b style="flex:1;font-size:15.5px">Faollik</b><span class="sm">so‘nggi 12 hafta</span></div>'+heat+'<div class="lg">kam <i style="background:var(--chip)"></i><i class="" style="background:#FFE7A3"></i><i style="background:#FFC93D"></i><i style="background:#F5A300"></i><i style="background:#C77A00"></i> ko‘p</div></div>'+
  '<div class="st4"><div><b>285</b><span>javob</span></div><div><b>37%</b><span>aniqlik</span></div><div><b>'+S.streak+'</b><span>seriya</span></div><div><b>580</b><span>XP</span></div></div>'+
  (pro()?'<div class="dk2"><div class="row"><span style="font-size:24px">👑</span><div class="tx"><span class="gold" style="font-size:20px;display:block">Premium · 17 kun qoldi</span><span class="sm">02.12.2026 gacha</span></div><button type="button" class="btn yl sm2" style="width:auto" data-a="pay">Uzaytirish</button></div><div class="gl"></div></div>'
- :'<button type="button" class="dk2" data-a="pay" style="text-align:left"><div class="row"><span style="font-size:24px">👑</span><div class="tx"><span class="gold" style="font-size:20px;display:block">DOYSE Premium</span><span class="sm">Cheklovsiz mashq, 40 savollik testlar, Kartochkalar</span></div><span class="chev" style="color:#FFD98A">›</span></div><div class="gl"></div></button>')+
- '<div class="h2">Sozlamalar</div><div class="cd lst">'+
- '<button type="button" class="row" data-a="lot"><span class="ic y">🔤</span><div class="tx"><b>Yozuv</b></div><span class="pill">'+(S.set.lot?"Lotin":"Кирилл")+"</span></button>"+
- '<button type="button" class="row" data-a="sozBild"><span class="ic r">🔔</span><div class="tx"><b>Bildirishnomalar</b></div><span class="chev">›</span></button>'+
- '<button type="button" class="row" data-a="sozKor"><span class="ic g">🪟</span><div class="tx"><b>Ko\'rinish</b><span class="sm">'+(S.set.lite?"Oddiy rejim yoqilgan":"Shaffoflik, oddiy rejim")+'</span></div><span class="chev">›</span></button>'+
- '<button type="button" class="row" data-a="link" data-t="Yordam chati"><span class="ic n">💬</span><div class="tx"><b>Yordam</b><span class="sm">Savol va takliflar</span></div><span class="chev">›</span></button></div>'}
+ :'<button type="button" class="dk2" data-a="pay" style="text-align:left"><div class="row"><span style="font-size:24px">👑</span><div class="tx"><span class="gold" style="font-size:20px;display:block">DOYSE Premium</span><span class="sm">Cheklovsiz mashq, 11–40 savol, o‘z darsingiz</span></div><span class="chev" style="color:#FFD98A">›</span></div><div class="gl"></div></button>')+
+ '<div class="cd"><div class="row"><b style="flex:1">Liga zinapoyasi</b><span class="sm">Kumushgacha 920 XP</span></div><div class="stairs">'+md.map((m,k)=>'<div class="stp'+(k===0?" me":"")+'">'+(k===0?'<span class="you">Siz</span>':"")+'<span class="medal'+(m[2]?"":" lk")+'">'+m[0]+"</span><b>"+m[1]+'</b><i style="height:'+(26+k*26)+'px"></i></div>').join("")+"</div></div>"+
+ '<div class="h2">Nishonlar <small>'+BD().filter(b=>b[2]).length+" / "+BD().length+'</small></div><div class="shelf">'+BD().map(b=>'<div class="bx'+(b[2]?"":" off")+'"><span>'+b[0]+"</span><small>"+b[1]+"</small></div>").join("")+"</div>"+
+ '<div class="h2">Do‘stlar <small>'+FRD.length+' ta</small></div><div class="cd" style="padding:4px 12px">'+FRD.map(f=>'<div class="fr2"><span class="a2" style="background:'+f[2]+'">'+f[0]+'</span><div class="tx"><b style="font-size:14px">'+f[1]+'</b><span class="sm">'+(f[3]?"🔥 "+f[3]+" kun · ":"seriya yo‘q · ")+f[4]+' XP</span></div><button type="button" class="btn wh sm2" style="width:auto;padding:7px 10px!important" data-a="duelgo">⚔️ Duel</button></div>').join("")+'<button type="button" class="btn yl sm2" data-a="invite" style="margin:6px 0 8px">+ Do‘st qo‘shish</button></div>'+
+ '<div class="h2">Tanga do‘koni <small>🪙 '+S.coin+'</small></div><div class="shop">'+SHOP.map(x=>{const o=S.own.includes(x[0]);return '<button type="button" class="'+(o?"own":"")+'" data-a="buy" data-k="'+x[0]+'"><span>'+x[1]+"</span><b>"+x[2]+"</b><small>"+(o?"✓ Sizda":"🪙 "+x[3])+"</small></button>"}).join("")+"</div>"+
+ '<div class="h2">Sozlamalar</div><div class="tiles">'+
+ '<button type="button" data-a="lot" style="background:var(--brand-l)!important"><span class="e">🔤</span><b>Yozuv</b><small>'+(S.set.lot?"Lotin · bosing → Кирилл":"Кирилл · bosing → Lotin")+"</small></button>"+
+ '<button type="button" data-a="sozBild" style="background:var(--red-l)!important"><span class="e">🔔</span><b>Bildirishnomalar</b><small>eslatma, serial, sud zali</small></button>'+
+ '<button type="button" data-a="sozKor" style="background:var(--grn-l)!important"><span class="e">🪟</span><b>Ko‘rinish</b><small>'+(S.set.lite?"oddiy rejim yoqilgan":"shaffoflik, oddiy rejim")+"</small></button>"+
+ '<button type="button" data-a="link" data-t="Yordam chati" style="background:#E3E9FF!important"><span class="e">💬</span><b>Yordam</b><small>savol va takliflar</small></button></div>'}
 
 /* ---------- chizish ---------- */
 let SV=0,SVt;function storyOpen(k){clearTimeout(SVt);ph.querySelector(".sv")?.remove();if(k<0)k=0;if(k>=STO.length){A.sclose();return}SV=k;if(!S.seen.includes(k))S.seen.push(k);const x=STO[k],d=document.createElement("div");d.className="sv";d.style.background="linear-gradient(160deg,"+x[4]+",#1B1A17)";d.setAttribute("role","dialog");d.setAttribute("aria-label","Yangilik: "+x[2]);
@@ -650,6 +697,8 @@ const A={
  mpick:e=>mosPick(e),
  join:()=>{S.sudJoin=!S.sudJoin;S.sudN+=S.sudJoin?1:-1;render();toast(S.sudJoin?"Ro‘yxatga yozildingiz — yakshanba 20:00":"Ro‘yxatdan chiqdingiz")},
  story:e=>storyOpen(+e.dataset.k),
+ idflip:e=>e.classList.toggle("fl"),
+ buy:e=>{const k=e.dataset.k,x=SHOP.find(y=>y[0]===k);if(S.own.includes(k)){toast("Bu sizda bor");return}if(S.coin<x[3]){toast("Yana "+(x[3]-S.coin)+" tanga kerak");return}S.coin-=x[3];S.own.push(k);render();toast(x[2]+" sotib olindi"+(k==="fr"?" — guvohnomada ko‘ring":""))},
  mkopen:()=>{if(!pro()){paySheet("O‘z darsingizni yaratish — Premium’da");return}mkOpen()},
  mkt:e=>{const k=+e.dataset.k;DB.t.has(k)?DB.t.delete(k):DB.t.add(k);e.setAttribute("aria-pressed",String(DB.t.has(k)));$("#mkE").hidden=true;mkSync()},
  mkg:e=>{const k=e.dataset.k;if(!DB.g.has(k)&&DB.g.size>=4){toast("Ko‘pi bilan 4 ta o‘yin");return}DB.g.has(k)?DB.g.delete(k):DB.g.add(k);e.setAttribute("aria-pressed",String(DB.g.has(k)));$("#mkE").hidden=true;mkSync()},
