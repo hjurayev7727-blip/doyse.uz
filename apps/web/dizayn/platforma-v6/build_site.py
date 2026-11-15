@@ -1,7 +1,7 @@
 # doyse.uz prod: v6 namuna (v3+v4+v5+v6) + real.js → site/index.html, site/platforma.css, site/platforma.js. Ishga tushirish: python3 dizayn/platforma-v6/build_site.py
 import json, pathlib, re
 R = pathlib.Path(__file__).resolve().parents[2]; S = R / 'site'; Z = R / 'dizayn'; H = Z / 'platforma-v6'
-V = '236'   # kesh: fayl o'zgarsa oshir
+V = '237'   # kesh: fayl o'zgarsa oshir
 css = '\n'.join((S / 'oyin.css').read_text() if False else p.read_text() for p in [S / 'oyin.css', Z / 'platforma-v3/app.css', Z / 'platforma-v4/v4.css', Z / 'platforma-v5/v5.css', H / 'v6.css', H / 'oyin12.css', H / 'ustoz.css', H / 'seminar.css', H / 'admin2.css', H / 'aplusdars.css', H / 'ui.css', H / 'bosh.css', H / 'v8.css', H / 'v9.css', H / 'v10.css', H / 'v12.css', H / 'v13.css', H / 'v17.css', H / 'v18.css', H / 'v19.css', H / 'akademiya.css', R.parents[1] / 'packages/ui/tokens.css', H / 'bosh2.css', H / 'profil2.css', H / 'dars2.css', H / 'st3.css', H / 'st4.css', H / 'st5.css', H / 'st8.css', H / 'st9.css'] + [p for p in (H / f'mn{i}.css' for i in range(1, 5)) if p.exists()] + [H / 'st10.css', H / 'st11.css', H / 'ak2.css', H / 'oyin3.css', H / 'oyin4.css'] + sorted(H.glob('oyin4g_*.css')) + [H / 'shoh.css', H / 'st12.css', H / 'studiya.css', H / 'tlf.css', H / 'taqdim.css', H / 'yengil.css', H / 'talaba.css', H / 'abit.css', H / 'mobil.css', H / 'ustozk.css'])   # 12.11: telefon maketi — oxirgi qatlam
 css = css.replace('url(IMG_HERO)', 'url(oyin/hero.webp)').replace('url(IMG_MILL)', 'url(oyin/millioner.webp)')
 css += '\n.nmb{display:none!important}\n'
