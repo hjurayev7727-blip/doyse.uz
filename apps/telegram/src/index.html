@@ -559,7 +559,7 @@ function show(v){VIEWS.forEach(x=>$(x).classList.toggle('hide',x!==v));
 function go(v){show(v);if(v==='home'&&typeof qvzLoad==='function')qvzLoad();   /* 13.10 Quiz vazifasi eslatmasi */
  document.querySelectorAll('.nbt').forEach(b=>b.classList.toggle('on',b.dataset.v===(TABOF[v]||v)));
  if(v==='home'||v==='mashq')renderPath();if(v==='mist')renderMist();if(v==='stat')renderStat();if(v==='jild')renderJild();if(v==='cls')renderCls();if(v==='doy'&&typeof v3Doy==='function')v3Doy();}
-function confetti(n){if(document.documentElement.classList.contains('lite'))return;const cl=['#F5B83D','#2FD07F','#3B82F6','#E5484D','#EEF1F7'];for(let i=0;i<(n||34);i++){const d=document.createElement('div');d.className='cf';d.style.cssText='width:7px;height:12px;border-radius:2px;background:'+cl[i%cl.length];d.style.left=Math.random()*100+'vw';d.style.animationDuration=(2.3+Math.random()*1.6)+'s';document.body.appendChild(d);setTimeout(()=>d.remove(),4200)}}
+function confetti(n){if(document.documentElement.classList.contains('lite'))return;const cl=['#F5B83D','#2FD07F','#D9D4CB','#E5484D','#EEF1F7'];for(let i=0;i<(n||34);i++){const d=document.createElement('div');d.className='cf';d.style.cssText='width:7px;height:12px;border-radius:2px;background:'+cl[i%cl.length];d.style.left=Math.random()*100+'vw';d.style.animationDuration=(2.3+Math.random()*1.6)+'s';document.body.appendChild(d);setTimeout(()=>d.remove(),4200)}}
 function xpFly(txt){const d=document.createElement('div');d.id='xpfly';d.textContent=txt;d.style.left='45vw';d.style.top='38vh';document.body.appendChild(d);setTimeout(()=>d.remove(),1000)}
 function shortName(n){n=String(n||'').trim().split(/\s+/);return n.length>1?(n[0]+' '+n[1][0]+'.'):(n[0]||'')}
 function hdr(){   // v32: yashirin #top paneli olib tashlandi — faqat Xatolar nishonchasi
@@ -628,7 +628,7 @@ function qView(box,qq,tag,onAns){
  return {lock:()=>{done=true;lockView(box)}};
 }
 // v15: juftlash ranglari — box._pa[i] = o'ngdagi band indeksi, box._pjs — tanlangan chap band; ok — natija (to'g'ri juftlar rangida)
-const PJC=['#f1c65a','#61e2f4','#b48cff','#ff8fa3','#46e6a2','#ffa45b'];
+const PJC=['#f1c65a','#d3d0cc','#a5a198','#ff8fa3','#46e6a2','#ffa45b'];
 function pjPaint(box,res){const pa=box._pa||[];
  box.querySelectorAll('.pjl').forEach(b=>{const i=Number(b.dataset.pl),k=pa[i],on=k!=null;b.style.setProperty('--pc',PJC[i%PJC.length]);b.classList.toggle('on',on);b.classList.toggle('cur',!res&&box._pjs===i);
   b.querySelector('.pjn').textContent=on?String(i+1):'';if(res){b.classList.toggle('ok',res[i]===1);b.classList.toggle('bad',res[i]===0)}});

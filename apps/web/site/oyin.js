@@ -4,7 +4,7 @@
 var $=function(i){return document.getElementById(i)},D=[],OPEN=null,TOK=null,ME=null,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function svg(s){var d=el('div');d.innerHTML=s;return d.firstChild}
-var FANS={jh:['Jinoyat huquqi','#F5B83D'],dhn:['Davlat va huquq nazariyasi','#0E9F9A'],xoh:['Xalqaro ommaviy huquq','#06B6D4'],kh:['Konstitutsiyaviy huquq','#A855F7'],fh:['Fuqarolik huquqi','#3B82F6'],mol:['Moliya huquqi','#10B981'],mul:['Mulk huquqi','#84CC16'],mh:['Mehnat huquqi','#F97316']};
+var FANS={jh:['Jinoyat huquqi','#F5B83D'],dhn:['Davlat va huquq nazariyasi','#0E9F9A'],xoh:['Xalqaro ommaviy huquq','#F5C451'],kh:['Konstitutsiyaviy huquq','#F28B9C'],fh:['Fuqarolik huquqi','#D9D4CB'],mol:['Moliya huquqi','#10B981'],mul:['Mulk huquqi','#84CC16'],mh:['Mehnat huquqi','#F97316']};
 /* o'yin turlari: rang, belgi va kartochka rasmi */
 var I={
  quiz:'<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4" rx="2" fill="currentColor"/><rect x="3" y="10" width="13" height="4" rx="2" fill="currentColor" opacity=".6"/><rect x="3" y="16" width="16" height="4" rx="2" fill="currentColor" opacity=".6"/></svg>',
@@ -17,8 +17,8 @@ var I={
  krossvord:'<svg viewBox="0 0 24 24"><path d="M3 9h6V3h6v6h6v6h-6v6H9v-6H3z" fill="none" stroke="currentColor" stroke-width="2"/></svg>',
  millioner:'<svg viewBox="0 0 24 24"><path d="M4 20h4v-4h4v-4h4V8h4V4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>',
  tergov:'<svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15 15 6 6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>'};
-var T={quiz:['Viktorina','#E9B44C','Savolga 4 javobdan birini tanlang. Tez javob qo‘shimcha ball beradi.'],tasnif:['Tasnif','#2BD4B4','Kartochkani to‘g‘ri guruhga suring yoki guruhni bosing.'],xotira:['Xotira','#A78BFA','Kartalarni oching va mos juftlarni toping.'],
- juft:['Juftlash','#F2786B'],xron:['Xronologiya','#5AB8F0'],gildirak:['G‘ildirak','#F472B6'],boron:['Bo‘ron','#FB923C'],krossvord:['Krossvord','#A3E635'],millioner:['Millioner','#FACC15'],tergov:['Tergov syujeti','#EF4444']};
+var T={quiz:['Viktorina','#E9B44C','Savolga 4 javobdan birini tanlang. Tez javob qo‘shimcha ball beradi.'],tasnif:['Tasnif','#2BD4B4','Kartochkani to‘g‘ri guruhga suring yoki guruhni bosing.'],xotira:['Xotira','#A19C93','Kartalarni oching va mos juftlarni toping.'],
+ juft:['Juftlash','#F2786B'],xron:['Xronologiya','#B2AEA7'],gildirak:['G‘ildirak','#F472B6'],boron:['Bo‘ron','#FB923C'],krossvord:['Krossvord','#A3E635'],millioner:['Millioner','#FACC15'],tergov:['Tergov syujeti','#EF4444']};
 var SOON=[['juft','jh','Qoida va modda'],['xron','xoh','Xalqaro huquq tarixi'],['gildirak','kh','Konstitutsiya g‘ildiragi'],['boron','jh','60 soniyalik bo‘ron'],['krossvord','fh','Fuqarolik atamalari'],['millioner','dhn','15 savol zinapoyasi'],['tergov','jh','Ish tergovi: birinchi dalil']];
 /* kartochka rasmi: tur bo'yicha generativ kompozitsiya */
 /* kartochka rasmi: har tur uchun kinematik 3D render (site/oyin/<tur>.webp), ustida fan monogrammasi */
@@ -96,7 +96,7 @@ $('snd').onclick=function(){mute=!mute;try{localStorage.setItem('dy_mute',mute?'
 var ac;function tone(fs,d,type,vol){if(mute)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();var t=ac.currentTime;fs.forEach(function(f,i){var o=ac.createOscillator(),g=ac.createGain();o.type=type||'sine';o.frequency.value=f;g.gain.setValueAtTime(0,t+i*d);g.gain.linearRampToValueAtTime(vol||.12,t+i*d+.015);g.gain.exponentialRampToValueAtTime(.0001,t+i*d+d*1.8);o.connect(g);g.connect(ac.destination);o.start(t+i*d);o.stop(t+i*d+d*2)})}catch(e){}}
 var S={ok:function(){tone([660,990],.09,'triangle')},no:function(){tone([180,140],.12,'sawtooth',.06)},flip:function(){tone([520],.04,'triangle',.07)},win:function(){tone([523,659,784,1047],.11,'triangle')}};
 var cv=$('cf'),cx=cv.getContext('2d'),parts=[],raf=0;
-function confetti(n,x,y){if(still)return;cv.width=innerWidth;cv.height=innerHeight;var C=['#E3BE6B','#F5E7C6','#2BD4A4','#A78BFA','#5AB8F0','#F472B6'];
+function confetti(n,x,y){if(still)return;cv.width=innerWidth;cv.height=innerHeight;var C=['#E3BE6B','#F5E7C6','#2BD4A4','#A19C93','#B2AEA7','#F472B6'];
  for(var i=0;i<n;i++)parts.push({x:x==null?Math.random()*innerWidth:x,y:y==null?-10:y,vx:(Math.random()-.5)*(y==null?3:12),vy:y==null?Math.random()*3+2:-Math.random()*10-3,r:Math.random()*Math.PI,c:C[i%C.length],s:Math.random()*6+4,l:0});
  if(!raf)raf=requestAnimationFrame(step)}
 function step(){cx.clearRect(0,0,cv.width,cv.height);parts=parts.filter(function(p){p.vy+=.25;p.x+=p.vx;p.y+=p.vy;p.r+=.15;p.l++;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);cx.restore();return p.y<cv.height+20&&p.l<260});raf=parts.length?requestAnimationFrame(step):0}
@@ -132,7 +132,7 @@ function result(ok,total,extra){clearInterval(timer);document.onkeydown=null;bar
  if(st>=2){S.win();confetti(160)}}
 
 /* 1. viktorina */
-function quiz(){var it=G.items,i=0,streak=0,KC=['#E9B44C','#2BD4B4','#A78BFA','#F2786B'],KL=['A','B','C','D'];
+function quiz(){var it=G.items,i=0,streak=0,KC=['#E9B44C','#2BD4B4','#A19C93','#F2786B'],KL=['A','B','C','D'];
  function q(){clearInterval(timer);var x=it[i],sec=20,done=false,t0=Date.now();bar(i/it.length);pin.textContent='';
   var h=el('div','qh'),tm=el('div','tmr'),C=2*Math.PI*25;tm.innerHTML='<svg viewBox="0 0 58 58"><circle class="t1" cx="29" cy="29" r="25"/><circle class="t2" cx="29" cy="29" r="25" stroke-dasharray="'+C+'" stroke-dashoffset="0"/></svg><b>20</b>';
   h.appendChild(tm);h.appendChild(el('span','qn',(i+1)+' / '+it.length));var cb=el('span','combo'+(streak>=3?' on':''),'Seriya ×2');h.appendChild(cb);pin.appendChild(h);
@@ -149,7 +149,7 @@ function quiz(){var it=G.items,i=0,streak=0,KC=['#E9B44C','#2BD4B4','#A78BFA','#
  }q()}
 
 /* 2. tasnif */
-function tasnif(){var cats=G.cats,deck=shuffle(G.items),i=0,ok=0,BC=['#E9B44C','#2BD4B4','#A78BFA','#5AB8F0'];
+function tasnif(){var cats=G.cats,deck=shuffle(G.items),i=0,ok=0,BC=['#E9B44C','#2BD4B4','#A19C93','#B2AEA7'];
  pin.textContent='';pin.appendChild(el('div','tq','Kartochkani to‘g‘ri guruhga joylang'));pin.appendChild(el('div','th',G.title));
  var dk=el('div','deck'),bins=el('div','bins');bins.style.setProperty('--n',cats.length);pin.appendChild(dk);pin.appendChild(bins);var fb=el('div');pin.appendChild(fb);pin.appendChild(el('p','hint','Kompyuterda 1–'+cats.length+' tugmalari ham ishlaydi'));
  var B=cats.map(function(c,k){var b=el('button','bin');b.type='button';b.style.setProperty('--bc',BC[k%4]);b.appendChild(el('b','',c));var n=el('span','','0');b.appendChild(n);b.onclick=function(){drop(k)};bins.appendChild(b);return {b:b,n:n,c:0}});

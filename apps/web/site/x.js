@@ -132,7 +132,7 @@ function sprite(){if(document.getElementById('xSprite'))return;const d=document.
 
 /* ---------- logo va Doysecha ---------- */
 const EM='#1A9E89',EMD='#00735F',EMDD='#004A3D',EML='#5FD6C1',CO='#F57A5D',INK='#1D3833',CR='#FFF7EA';
-const FAN=['#F5B83D','#0E9F9A','#06B6D4','#A855F7','#3B82F6','#10B981','#84CC16','#F97316'];
+const FAN=['#F5B83D','#0E9F9A','#F5C451','#F28B9C','#D9D4CB','#10B981','#84CC16','#F97316'];
 const svg=(vb,s,inner,c)=>'<svg viewBox="'+vb+'" width="'+s+'" height="'+s+'"'+(c?' class="'+c+'"':'')+' aria-hidden="true">'+inner+'</svg>';
 const XL={FAN,
  full:s=>{let t='';FAN.forEach((c,i)=>{const a=-56+i*16;t+='<g transform="rotate('+a+' 100 156)"><path d="M86 66v-8a5 5 0 0 1 5-5h18a5 5 0 0 1 5 5v8h4a5 5 0 0 1 5 5v80h-50v-80a5 5 0 0 1 5-5z" fill="'+c+'" stroke="'+INK+'" stroke-width="3" stroke-linejoin="round"/></g>'});
@@ -146,7 +146,7 @@ const sp=(x,y,s,c)=>'<path transform="translate('+x+' '+y+') scale('+s+')" d="M0
 const limb=(d,c)=>'<path d="'+d+'" fill="none" stroke="'+INK+'" stroke-width="9" stroke-linecap="round"/><path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="3.6" stroke-linecap="round"/>';
 const hand=(x,y,c)=>'<circle cx="'+x+'" cy="'+y+'" r="6.4" fill="'+c+'" '+S+'/>';
 const gavel=(x,y,r)=>'<g transform="translate('+x+' '+y+') rotate('+r+')"><rect x="-3" y="-2" width="6" height="30" rx="3" fill="#B7793E" '+S+'/><rect x="-14" y="-14" width="28" height="13" rx="4" fill="#8A5A2B" '+S+'/><path d="M-14 -10h28" stroke="#C99A62" stroke-width="2"/></g>';
-const loupe=(x,y)=>'<path d="M'+(x+9)+' '+(y+9)+'l14 14" stroke="#8A5A2B" stroke-width="7" stroke-linecap="round"/><circle cx="'+x+'" cy="'+y+'" r="13" fill="rgba(200,240,255,.35)" stroke="'+INK+'" stroke-width="3.2"/><circle cx="'+x+'" cy="'+y+'" r="10" fill="none" stroke="#C9D3D1" stroke-width="2.6"/>';
+const loupe=(x,y)=>'<path d="M'+(x+9)+' '+(y+9)+'l14 14" stroke="#8A5A2B" stroke-width="7" stroke-linecap="round"/><circle cx="'+x+'" cy="'+y+'" r="13" fill="rgba(234,233,231,.35)" stroke="'+INK+'" stroke-width="3.2"/><circle cx="'+x+'" cy="'+y+'" r="10" fill="none" stroke="#C9D3D1" stroke-width="2.6"/>';
 function face(m,cx,cy,o={}){const L=cx-16,R=cx+16,ey=cy;let e,b,mo,fx='';
  const eyeW=(x,px,py,big)=>'<ellipse cx="'+x+'" cy="'+ey+'" rx="'+(big?11:8.5)+'" ry="'+(big?12.5:10)+'" fill="#fff" '+S+'/><circle cx="'+(x+px)+'" cy="'+(ey+py)+'" r="'+(big?6:4.6)+'" fill="'+INK+'"/><circle cx="'+(x+px+1.6)+'" cy="'+(ey+py-1.8)+'" r="1.7" fill="#fff"/>';
  const brow=(d)=>'<path d="'+d+'" fill="none" stroke="'+INK+'" stroke-width="4.6" stroke-linecap="round"/>';

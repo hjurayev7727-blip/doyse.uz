@@ -2,7 +2,7 @@
    Qoida va hisob oyin3core.js dagi gRace/gTower/gFish/gGold bilan bir xil; bu yerda faqat sahna (inline SVG + oyin4g_a.css, hamma klass g4a-).
    Dvigatel window.O3Games[kalit](X, D, fin, n) ni chaqiradi; taymerlar faqat X.later / X.tick orqali. */
 window.O3Games = Object.assign(window.O3Games || {}, (() => {
-const INK = '#0B1B3A', GOLD = '#F5B400', BOTS = ['Malika', 'Javohir', 'Dilnoza'], PLACE = [1, 0.75, 0.5, 0.3];
+const INK = '#1D1C19', GOLD = '#F5B400', BOTS = ['Malika', 'Javohir', 'Dilnoza'], PLACE = [1, 0.75, 0.5, 0.3];
 const svg = (vb, inner, c) => `<svg class="${c}" viewBox="${vb}" aria-hidden="true">${inner}</svg>`;
 const ol = w => `stroke="${INK}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`;
 const COIN = svg('0 0 24 24', `<circle cx="12" cy="12" r="9.5" fill="${GOLD}" ${ol(3)}/><path d="M12 7.5v9" ${ol(3)}/>`, 'g4a-ic');
@@ -19,9 +19,9 @@ const mount = (X, k, scene) => {
 };
 
 /* ---------- Poyga ---------- */
-const CARS = ['#E5484D', '#3B82F6', '#1E9E57', '#A855F7'];
+const CARS = ['#E5484D', '#D9D4CB', '#1E9E57', '#F28B9C'];
 const wheel = x => `<g class="g4a-whl"><circle cx="${x}" cy="32" r="8.5" fill="${INK}"/><path d="M${x} 26v12M${x - 6} 32h12" stroke="${GOLD}" stroke-width="2.5"/></g>`;
-const car = c => svg('0 0 96 44', `<path d="M6 31v-9q0-6 8-7l12-2 8-9h26l12 9 14 3q6 2 6 8v7z" fill="${c}" ${ol(4)}/><path d="M39 9h9v8H32zM54 9h7l8 8H54z" fill="#BFE6FF" ${ol(2.5)}/><path d="M88 22h4" stroke="${GOLD}" stroke-width="5" stroke-linecap="round"/>${wheel(24)}${wheel(72)}`, 'g4a-car');
+const car = c => svg('0 0 96 44', `<path d="M6 31v-9q0-6 8-7l12-2 8-9h26l12 9 14 3q6 2 6 8v7z" fill="${c}" ${ol(4)}/><path d="M39 9h9v8H32zM54 9h7l8 8H54z" fill="#E2E0DD" ${ol(2.5)}/><path d="M88 22h4" stroke="${GOLD}" stroke-width="5" stroke-linecap="round"/>${wheel(24)}${wheel(72)}`, 'g4a-car');
 const FLAG = svg('0 0 24 24', `<path d="M5 22V3" ${ol(3)}/><path d="M5 4h15l-4 5 4 5H5z" fill="#fff" ${ol(3)}/><path d="M5 4h5v5H5zM10 9h6v5h-6z" fill="${INK}"/>`, 'g4a-ic');
 const lane = (name, i, driver) => `<div class="g4a-lane${i ? '' : ' g4a-me'}"><b class="g4a-tag">${name}</b><div class="g4a-run" style="--p:0">${i ? '' : `<span class="g4a-drv">${driver}</span>`}${car(CARS[i])}</div></div>`;
 const raceScene = (C, driver) => `<i class="g4a-sun"></i><i class="g4a-hills"></i><div class="g4a-road">${C.map((r, i) => lane(r[0], i, driver)).join('')}<i class="g4a-fin"></i></div>`;
@@ -59,9 +59,9 @@ function race(X, D, fin, n) {
 const SLOTS = [1, 4, 7], COST = 30;
 const SHIELD = svg('0 0 24 24', `<path d="M12 2l9 3v7c0 5-4 8.5-9 10-5-1.5-9-5-9-10V5z" fill="#E5484D" ${ol(3)}/><path d="M12 7v9M8 11h8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>`, 'g4a-ic');
 const PLUS = svg('0 0 24 24', `<path d="M12 5v14M5 12h14" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`, 'g4a-plus');
-const THIEF = svg('0 0 40 48', `<path d="M27 22q12-2 10 12-1 8-10 6z" fill="#B9773A" ${ol(3)}/><rect x="8" y="22" width="20" height="18" rx="6" fill="#fff" ${ol(3.5)}/><path d="M9 28h18M9 34h18" stroke="${INK}" stroke-width="3"/><path d="M13 40v5M23 40v5" ${ol(4)}/><circle cx="18" cy="13" r="10" fill="#FFD9B8" ${ol(3.5)}/><path d="M8 11h20v5H8z" fill="${INK}"/><circle cx="14" cy="13.5" r="1.6" fill="#fff"/><circle cx="22" cy="13.5" r="1.6" fill="#fff"/><path d="M9 7q9-9 18 0z" fill="#374151" ${ol(3)}/>`, 'g4a-thf');
-const GUARD = svg('0 0 40 48', `<rect x="10" y="22" width="20" height="18" rx="6" fill="#3B82F6" ${ol(3.5)}/><path d="M15 40v5M25 40v5" ${ol(4)}/><circle cx="20" cy="14" r="9" fill="#FFD9B8" ${ol(3.5)}/><path d="M10 13a10 10 0 0 1 20 0z" fill="#9AA5B8" ${ol(3.5)}/><path d="M20 3v-3" ${ol(3)}/><path d="M4 24l8-3 8 3v7q0 7-8 10-8-3-8-10z" fill="${GOLD}" ${ol(3)}/><path d="M34 12v30" ${ol(3)}/><path d="M34 4l4 9h-8z" fill="#9AA5B8" ${ol(2.5)}/>`, 'g4a-grd');
-const CASTLE = svg('0 0 90 120', `<path d="M24 120V52h-6V36h8v6h8v-6h8v6h8v-6h8v6h8v-6h8v16h-6v68z" fill="#C9CFDA" ${ol(4)}/><path d="M4 120V30H0V12h8v6h8v-6h8v18h-4v90zM70 120V30h-4V12h8v6h8v-6h8v18h-4v90z" fill="#E4E8EF" ${ol(4)}/><path d="M36 120V96a9 9 0 0 1 18 0v24z" fill="#8B5E34" ${ol(4)}/><path d="M12 12V2l10 4z" fill="#E5484D" ${ol(2.5)}/><path d="M78 12V2l10 4z" fill="${GOLD}" ${ol(2.5)}/><path d="M9 44h6v10H9zM75 44h6v10h-6z" fill="${INK}"/>`, 'g4a-castle');
+const THIEF = svg('0 0 40 48', `<path d="M27 22q12-2 10 12-1 8-10 6z" fill="#B9773A" ${ol(3)}/><rect x="8" y="22" width="20" height="18" rx="6" fill="#fff" ${ol(3.5)}/><path d="M9 28h18M9 34h18" stroke="${INK}" stroke-width="3"/><path d="M13 40v5M23 40v5" ${ol(4)}/><circle cx="18" cy="13" r="10" fill="#FFD9B8" ${ol(3.5)}/><path d="M8 11h20v5H8z" fill="${INK}"/><circle cx="14" cy="13.5" r="1.6" fill="#fff"/><circle cx="22" cy="13.5" r="1.6" fill="#fff"/><path d="M9 7q9-9 18 0z" fill="#43403a" ${ol(3)}/>`, 'g4a-thf');
+const GUARD = svg('0 0 40 48', `<rect x="10" y="22" width="20" height="18" rx="6" fill="#D9D4CB" ${ol(3.5)}/><path d="M15 40v5M25 40v5" ${ol(4)}/><circle cx="20" cy="14" r="9" fill="#FFD9B8" ${ol(3.5)}/><path d="M10 13a10 10 0 0 1 20 0z" fill="#A8A49B" ${ol(3.5)}/><path d="M20 3v-3" ${ol(3)}/><path d="M4 24l8-3 8 3v7q0 7-8 10-8-3-8-10z" fill="${GOLD}" ${ol(3)}/><path d="M34 12v30" ${ol(3)}/><path d="M34 4l4 9h-8z" fill="#A8A49B" ${ol(2.5)}/>`, 'g4a-grd');
+const CASTLE = svg('0 0 90 120', `<path d="M24 120V52h-6V36h8v6h8v-6h8v6h8v-6h8v6h8v-6h8v16h-6v68z" fill="#D1CECA" ${ol(4)}/><path d="M4 120V30H0V12h8v6h8v-6h8v18h-4v90zM70 120V30h-4V12h8v6h8v-6h8v18h-4v90z" fill="#E9E8E5" ${ol(4)}/><path d="M36 120V96a9 9 0 0 1 18 0v24z" fill="#8B5E34" ${ol(4)}/><path d="M12 12V2l10 4z" fill="#E5484D" ${ol(2.5)}/><path d="M78 12V2l10 4z" fill="${GOLD}" ${ol(2.5)}/><path d="M9 44h6v10H9zM75 44h6v10h-6z" fill="${INK}"/>`, 'g4a-castle');
 const slot = s => `<button type="button" class="g4a-slot" data-tw="${s}" style="--s:${s - 1}" aria-label="Qo‘riqchi qo‘yish">${PLUS}${GUARD}</button>`;
 const towerScene = () => `<div class="g4a-hud">${chip(`${COIN}<span data-coin></span>`)}${chip(SHIELD.repeat(5), 'g4a-hp')}</div><i class="g4a-sun"></i>` +
   `<div class="g4a-path">${SLOTS.map(slot).join('')}<div class="g4a-en"></div></div>${CASTLE}<p class="g4a-tip">${PLUS} bosib qo‘riqchi qo‘ying (30 ${COIN}). Coin — savolga to‘g‘ri javobdan.</p>`;
@@ -123,10 +123,10 @@ function tower(X, D, fin, n) {
 /* ---------- Baliq ovi ---------- */
 // [tur, eng kam kg, eng ko'p kg, ehtimol %]; 4 — eski etik
 const POOL = [[0, 1, 4, 50], [1, 3, 6, 30], [2, 5, 9, 12], [3, 10, 15, 6], [4, 0, 0, 2]];
-const FCOL = ['#F97316', '#FFD23F', '#A855F7', '#7C8AA5'];
+const FCOL = ['#F97316', '#FFD23F', '#F28B9C', '#8F897E'];
 const BOOT = svg('0 0 50 40', `<path d="M12 4h14v15l16 6q5 2 5 9H12z" fill="#8B5E34" ${ol(4)}/><path d="M12 34h35M14 11h10" ${ol(3)}/>`, 'g4a-f g4a-f4');
 const fishSvg = k => (k === 4 ? BOOT : svg('0 0 60 36', `<path d="M4 6l15 12L4 30z" fill="${FCOL[k]}" ${ol(4)}/>${k === 3 ? `<path d="M26 8l9-7 5 8z" fill="${FCOL[k]}" ${ol(3.5)}/>` : ''}<ellipse cx="35" cy="19" rx="21" ry="12.5" fill="${FCOL[k]}" ${ol(4)}/><path d="M26 13q6 6 0 12" fill="none" ${ol(2.5)}/><circle cx="45" cy="15" r="3" fill="${INK}"/>`, `g4a-f g4a-f${k}`));
-const WEIGHT = svg('0 0 24 24', `<path d="M5 22l2-12h10l2 12z" fill="#9AA5B8" ${ol(3)}/><circle cx="12" cy="6" r="3.5" fill="none" ${ol(3)}/>`, 'g4a-ic');
+const WEIGHT = svg('0 0 24 24', `<path d="M5 22l2-12h10l2 12z" fill="#A8A49B" ${ol(3)}/><circle cx="12" cy="6" r="3.5" fill="none" ${ol(3)}/>`, 'g4a-ic');
 const ROD = svg('0 0 60 36', `<path d="M3 33L57 4" ${ol(4)}/><circle cx="14" cy="27" r="4.5" fill="${GOLD}" ${ol(2.5)}/>`, 'g4a-rodsvg');
 const pickFish = X => { let r = X.rnd(1, 100); for (const f of POOL) { r -= f[3]; if (r <= 0) return f; } return POOL[0]; };
 const swimmer = (k, i) => `<i class="g4a-swim" style="--y:${10 + i * 14}%;--d:${10 + (i % 3) * 4}s;--dl:-${i * 2.7}s">${fishSvg(k)}</i>`;

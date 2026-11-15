@@ -1,15 +1,15 @@
 /* O'yinlar v4 — A to'plam sahnalari (oyin4g_a.js): Poyga, Qal'a himoyasi, Baliq ovi, Oltin qidiruv. Hamma klass g4a- bilan boshlanadi. */
 
 /* ---------- umumiy qolip: sahna tepada, savol pastda ---------- */
-.g4a-sc{position:relative;flex:1;min-height:220px;max-height:46vh;margin-bottom:12px;border:4px solid #0B1B3A;border-radius:22px;overflow:hidden;box-shadow:0 6px 0 rgba(0,0,0,.2);color:#0B1B3A;container-type:size;isolation:isolate}
+.g4a-sc{position:relative;flex:1;min-height:220px;max-height:46vh;margin-bottom:12px;border:4px solid #1D1C19;border-radius:22px;overflow:hidden;box-shadow:0 6px 0 rgba(0,0,0,.2);color:#1D1C19;container-type:size;isolation:isolate}
 .g4a-qa{flex:none}
 .g4a-ic{display:inline-block;width:1.25em;height:1.25em;flex:none;vertical-align:-.28em}
 .g4a-hud{position:absolute;z-index:3;top:8px;left:8px;right:8px;display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;pointer-events:none}
-.g4a-chip{display:inline-flex;align-items:center;gap:5px;background:#fff;color:#0B1B3A;border:3px solid #0B1B3A;border-radius:999px;padding:2px 10px;font-weight:900;font-size:clamp(12px,3.4cqw,16px);line-height:1.3;box-shadow:0 4px 0 rgba(0,0,0,.2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.g4a-chip{display:inline-flex;align-items:center;gap:5px;background:#fff;color:#1D1C19;border:3px solid #1D1C19;border-radius:999px;padding:2px 10px;font-weight:900;font-size:clamp(12px,3.4cqw,16px);line-height:1.3;box-shadow:0 4px 0 rgba(0,0,0,.2);font-variant-numeric:tabular-nums;white-space:nowrap}
 .g4a-chip span{display:inline-block}
-.g4a-say{position:absolute;z-index:4;left:50%;top:50%;translate:-50% -50%;display:flex;align-items:center;gap:8px;max-width:92%;background:#F5B400;color:#0B1B3A;border:4px solid #0B1B3A;border-radius:18px;padding:6px 18px;font-weight:900;font-size:clamp(17px,6cqw,30px);line-height:1.15;text-align:center;box-shadow:0 6px 0 rgba(0,0,0,.25);animation:g4a-pop .45s var(--bo,ease) both}
+.g4a-say{position:absolute;z-index:4;left:50%;top:50%;translate:-50% -50%;display:flex;align-items:center;gap:8px;max-width:92%;background:#F5B400;color:#1D1C19;border:4px solid #1D1C19;border-radius:18px;padding:6px 18px;font-weight:900;font-size:clamp(17px,6cqw,30px);line-height:1.15;text-align:center;box-shadow:0 6px 0 rgba(0,0,0,.25);animation:g4a-pop .45s var(--bo,ease) both}
 .g4a-say:empty{display:none}
-.g4a-sun{position:absolute;right:7%;top:8%;height:clamp(26px,13cqh,54px);aspect-ratio:1;border-radius:50%;background:#FFD23F;border:4px solid #0B1B3A;animation:g4a-bob 2.4s ease-in-out infinite alternate}
+.g4a-sun{position:absolute;right:7%;top:8%;height:clamp(26px,13cqh,54px);aspect-ratio:1;border-radius:50%;background:#FFD23F;border:4px solid #1D1C19;animation:g4a-bob 2.4s ease-in-out infinite alternate}
 .g4a-go{animation:g4a-sq .5s var(--bo,ease)}
 .g4a-shake{animation:g4a-shk .35s}
 @keyframes g4a-pop{from{scale:.4;opacity:0}60%{scale:1.12}}
@@ -19,30 +19,30 @@
 @keyframes g4a-spin{to{rotate:360deg}}
 
 /* ---------- Poyga: yon tomondan yo'l, chiziqlari orqaga oqadi ---------- */
-.g4a-race{background:linear-gradient(#8ED1FF,#DDF3FF 26%,#6FC46A 26%)}
+.g4a-race{background:linear-gradient(#CCC9C4,#F0EFEE 26%,#6FC46A 26%)}
 .g4a-hills{position:absolute;left:0;right:0;top:12%;height:15%;background:radial-gradient(60% 100% at 20% 100%,#57B45A 98%,transparent),radial-gradient(50% 80% at 70% 100%,#57B45A 98%,transparent)}
-.g4a-road{position:absolute;left:0;right:0;top:26%;bottom:0;display:flex;flex-direction:column;background:#4A5568;border-top:4px solid #0B1B3A}
+.g4a-road{position:absolute;left:0;right:0;top:26%;bottom:0;display:flex;flex-direction:column;background:#58544C;border-top:4px solid #1D1C19}
 .g4a-lane{position:relative;flex:1;background:repeating-linear-gradient(90deg,#fff 0 30px,transparent 30px 64px) 0 100%/64px 4px repeat-x;animation:g4a-road .55s linear infinite}
 .g4a-lane.g4a-me{background-color:rgba(245,180,0,.22)}
-.g4a-tag{position:absolute;z-index:2;left:6px;top:3px;background:rgba(11,27,58,.75);color:#fff;border-radius:999px;padding:0 7px;font-size:clamp(9px,2.6cqw,12px);font-weight:800;line-height:1.5}
-.g4a-me .g4a-tag{background:#F5B400;color:#0B1B3A}
+.g4a-tag{position:absolute;z-index:2;left:6px;top:3px;background:rgba(29,28,25,.75);color:#fff;border-radius:999px;padding:0 7px;font-size:clamp(9px,2.6cqw,12px);font-weight:800;line-height:1.5}
+.g4a-me .g4a-tag{background:#F5B400;color:#1D1C19}
 .g4a-run{position:absolute;z-index:1;bottom:12%;left:calc(var(--p)*1%);translate:calc(var(--p)*-1%) 0;height:70%;max-height:62px;aspect-ratio:96/44;isolation:isolate;transition:left .9s var(--bo,ease),translate .9s var(--bo,ease)}
 .g4a-car{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 4px 0 rgba(0,0,0,.28))}
 .g4a-drv{position:absolute;z-index:-1;left:34%;bottom:58%;line-height:0}
 .g4a-whl{transform-box:fill-box;transform-origin:center;animation:g4a-spin .5s linear infinite}
-.g4a-fin{position:absolute;right:0;top:0;bottom:0;width:clamp(14px,4cqw,28px);border-left:4px solid #0B1B3A;background:repeating-conic-gradient(#0B1B3A 0 25%,#fff 0 50%) 0 0/14px 14px}
+.g4a-fin{position:absolute;right:0;top:0;bottom:0;width:clamp(14px,4cqw,28px);border-left:4px solid #1D1C19;background:repeating-conic-gradient(#1D1C19 0 25%,#fff 0 50%) 0 0/14px 14px}
 .g4a-done .g4a-lane,.g4a-done .g4a-whl{animation-play-state:paused}
 @keyframes g4a-road{to{background-position:-64px 100%}}
 
 /* ---------- Qal'a himoyasi: so'qmoq, o'g'rilar, qo'riqchi joylari, o'ngda qal'a ---------- */
-.g4a-tower{background:linear-gradient(#8ED1FF 0 40%,#6FC46A 40%)}
+.g4a-tower{background:linear-gradient(#CCC9C4 0 40%,#6FC46A 40%)}
 .g4a-tower .g4a-sun{right:auto;left:42%;top:14%}
-.g4a-path{position:absolute;left:0;right:18%;bottom:16%;height:28%;background:repeating-linear-gradient(90deg,#E9C98A 0 20px,#DFBB76 20px 40px);border-block:4px solid #0B1B3A}
+.g4a-path{position:absolute;left:0;right:18%;bottom:16%;height:28%;background:repeating-linear-gradient(90deg,#E9C98A 0 20px,#DFBB76 20px 40px);border-block:4px solid #1D1C19}
 .g4a-en{position:absolute;inset:0}
 .g4a-thief{position:absolute;bottom:6%;width:10%;min-width:24px;height:120%;display:grid;place-items:end center;animation:g4a-walk .9s linear both}
 .g4a-thf{display:block;height:100%;max-width:100%;transform-origin:50% 100%;animation:g4a-step .3s ease-in-out infinite alternate}
 .g4a-hurt{filter:saturate(.3) brightness(1.25)}
-.g4a-slot{position:absolute;z-index:2;left:calc(var(--s)*10% + 5%);bottom:calc(100% + 8px);translate:-50% 0;width:clamp(40px,12cqw,64px);aspect-ratio:1;padding:4px;border:4px dashed #0B1B3A;border-radius:16px;background:rgba(255,255,255,.75);display:grid;place-items:center;cursor:pointer;box-shadow:0 5px 0 rgba(0,0,0,.2);transition:scale .2s var(--bo,ease)}
+.g4a-slot{position:absolute;z-index:2;left:calc(var(--s)*10% + 5%);bottom:calc(100% + 8px);translate:-50% 0;width:clamp(40px,12cqw,64px);aspect-ratio:1;padding:4px;border:4px dashed #1D1C19;border-radius:16px;background:rgba(255,255,255,.75);display:grid;place-items:center;cursor:pointer;box-shadow:0 5px 0 rgba(0,0,0,.2);transition:scale .2s var(--bo,ease)}
 .g4a-slot:active{scale:.9}
 .g4a-slot .g4a-plus{width:60%}
 .g4a-slot .g4a-grd,.g4a-on .g4a-plus{display:none}
@@ -60,11 +60,11 @@
 @keyframes g4a-zap{to{scale:1.14}}
 
 /* ---------- Baliq ovi: ko'l kesimi, iskala, qarmoq ipi suvga tushadi ---------- */
-.g4a-fish{background:linear-gradient(#8ED1FF 0 38%,#27A9DB 38%,#0B6E99)}
+.g4a-fish{background:linear-gradient(#CCC9C4 0 38%,#A29D94 38%,#6B665D)}
 .g4a-fish .g4a-hud{left:42%;justify-content:flex-end}
 .g4a-fish .g4a-sun{right:auto;left:6%;top:6%}
-.g4a-bot{background:#DDF3FF}
-.g4a-water{position:absolute;inset:38% 0 0;border-top:4px solid #0B1B3A;overflow:hidden;background:repeating-linear-gradient(90deg,rgba(255,255,255,.5) 0 18px,transparent 18px 44px) 0 4px/44px 3px repeat-x;animation:g4a-foam 1.6s linear infinite}
+.g4a-bot{background:#F0EFEE}
+.g4a-water{position:absolute;inset:38% 0 0;border-top:4px solid #1D1C19;overflow:hidden;background:repeating-linear-gradient(90deg,rgba(255,255,255,.5) 0 18px,transparent 18px 44px) 0 4px/44px 3px repeat-x;animation:g4a-foam 1.6s linear infinite}
 .g4a-swim{position:absolute;left:0;top:var(--y);animation:g4a-swim var(--d) linear infinite;animation-delay:var(--dl)}
 .g4a-f{display:block;width:clamp(24px,8cqw,40px)}
 .g4a-f1{width:clamp(30px,10cqw,52px)}
@@ -72,16 +72,16 @@
 .g4a-f3{width:clamp(50px,16cqw,92px)}
 .g4a-f4{width:clamp(26px,8cqw,44px)}
 .g4a-boot{position:absolute;right:9%;bottom:3%;rotate:-14deg;opacity:.8}
-.g4a-pier{position:absolute;z-index:2;left:0;top:38%;translate:0 -100%;width:30%;height:14px;background:#B9773A;border:4px solid #0B1B3A;border-left:0;border-radius:0 8px 8px 0;box-shadow:0 5px 0 rgba(0,0,0,.2)}
-.g4a-pier:after{content:"";position:absolute;right:14%;top:100%;width:10px;height:44cqh;background:#8B5E34;border:4px solid #0B1B3A;border-top:0}
+.g4a-pier{position:absolute;z-index:2;left:0;top:38%;translate:0 -100%;width:30%;height:14px;background:#B9773A;border:4px solid #1D1C19;border-left:0;border-radius:0 8px 8px 0;box-shadow:0 5px 0 rgba(0,0,0,.2)}
+.g4a-pier:after{content:"";position:absolute;right:14%;top:100%;width:10px;height:44cqh;background:#8B5E34;border:4px solid #1D1C19;border-top:0}
 .g4a-ang{position:absolute;right:12%;bottom:100%;line-height:0}
 .g4a-rod{position:absolute;left:58%;bottom:22%;width:clamp(48px,16cqw,110px)}
 .g4a-rodsvg{display:block;width:100%;overflow:visible}
-.g4a-line{position:absolute;left:95%;top:11%;width:3px;height:6cqh;background:#0B1B3A;border-radius:2px;transition:height .8s var(--bo,ease)}
+.g4a-line{position:absolute;left:95%;top:11%;width:3px;height:6cqh;background:#1D1C19;border-radius:2px;transition:height .8s var(--bo,ease)}
 .g4a-cast .g4a-line{height:52cqh}
 .g4a-reel .g4a-line{height:18cqh}
 .g4a-catch{position:absolute;left:50%;top:100%;translate:-50% -3px;display:block}
-.g4a-catch:empty{width:10px;height:10px;border:3px solid #0B1B3A;border-top-color:transparent;border-radius:50%}
+.g4a-catch:empty{width:10px;height:10px;border:3px solid #1D1C19;border-top-color:transparent;border-radius:50%}
 .g4a-catch .g4a-f{rotate:-90deg;animation:g4a-flap .25s ease-in-out infinite alternate}
 .g4a-flee .g4a-water{animation:g4a-shk .35s}
 .g4a-fish .g4a-say{top:66%}
@@ -90,10 +90,10 @@
 @keyframes g4a-flap{from{rotate:-80deg}to{rotate:-100deg}}
 
 /* ---------- Oltin qidiruv: g'or, uchta sandiq, raqiblar kartochkalari ---------- */
-.g4a-gold{background:radial-gradient(120% 80% at 50% 112%,#F5B400 0 22%,#8A5514 46%,#3B2410 70%,#1B1030)}
+.g4a-gold{background:radial-gradient(120% 80% at 50% 112%,#F5B400 0 22%,#8A5514 46%,#3B2410 70%,#171614)}
 .g4a-gem{position:absolute;width:10px;height:10px;rotate:45deg;border-radius:2px;background:#FFE9A8;box-shadow:0 0 10px #F5B400;animation:g4a-twk 1.8s ease-in-out infinite alternate}
 .g4a-riv{position:absolute;z-index:3;top:8px;left:8px;right:8px;display:flex;gap:6px;justify-content:center}
-.g4a-card{flex:1;min-width:0;max-width:160px;background:#fff;color:#0B1B3A;border:3px solid #0B1B3A;border-radius:12px;padding:2px 4px;text-align:center;font-weight:900;font-size:clamp(11px,3.1cqw,15px);line-height:1.2;box-shadow:0 4px 0 rgba(0,0,0,.3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.g4a-card{flex:1;min-width:0;max-width:160px;background:#fff;color:#1D1C19;border:3px solid #1D1C19;border-radius:12px;padding:2px 4px;text-align:center;font-weight:900;font-size:clamp(11px,3.1cqw,15px);line-height:1.2;box-shadow:0 4px 0 rgba(0,0,0,.3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .g4a-card span{display:block;font-variant-numeric:tabular-nums}
 .g4a-card.g4a-me{background:#F5B400}
 .g4a-round{position:absolute;left:0;right:0;top:clamp(56px,27cqh,84px);text-align:center;color:#fff;font-size:clamp(11px,3cqw,14px);font-weight:800;opacity:.85}
@@ -108,7 +108,7 @@
 .g4a-open .g4a-lid{transform:translateY(-10px) rotate(-26deg)}
 .g4a-burst{opacity:0;transform-box:fill-box;transform-origin:50% 100%}
 .g4a-open .g4a-burst{animation:g4a-burst .7s ease-out both}
-.g4a-prize{position:absolute;left:50%;bottom:96%;translate:-50% 0;background:#fff;color:#0B1B3A;border:3px solid #0B1B3A;border-radius:999px;padding:1px 9px;font-weight:900;font-size:clamp(12px,3.6cqw,18px);white-space:nowrap;box-shadow:0 4px 0 rgba(0,0,0,.3);animation:g4a-pop .45s var(--bo,ease) both}
+.g4a-prize{position:absolute;left:50%;bottom:96%;translate:-50% 0;background:#fff;color:#1D1C19;border:3px solid #1D1C19;border-radius:999px;padding:1px 9px;font-weight:900;font-size:clamp(12px,3.6cqw,18px);white-space:nowrap;box-shadow:0 4px 0 rgba(0,0,0,.3);animation:g4a-pop .45s var(--bo,ease) both}
 .g4a-prize:empty{display:none}
 .g4a-gold .g4a-say{top:auto;bottom:5px;translate:-50% 0;font-size:clamp(14px,4.4cqw,22px);padding:3px 14px}
 @keyframes g4a-wob{from{rotate:-5deg}to{rotate:5deg;scale:1.05 .96}}

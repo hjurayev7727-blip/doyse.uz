@@ -32,7 +32,7 @@ function avRows(){const d=AV.data;if(!d)return [];const q=AV.q.toLowerCase();
 function avTog(i){const n=AV.view[i];AV.open=AV.open===n?null:n;avPaint()}
 function avSort(k){if(AV.sort===k)AV.dir=-AV.dir;else{AV.sort=k;AV.dir=['name','team','status','last','why'].includes(k)?1:-1}avPaint()}
 function avSet(k,v){AV[k]=v;if(k==='gr'||k==='from'||k==='to')return avLoad();avPaint()}
-const avBadge=s=>{const c=AV_ST[s]||['#8b94ab',s];return '<span style="display:inline-block;padding:2px 9px;border-radius:999px;font-weight:800;font-size:12px;color:#0a0e1a;background:'+c[0]+'">'+c[1]+'</span>'};
+const avBadge=s=>{const c=AV_ST[s]||['#999489',s];return '<span style="display:inline-block;padding:2px 9px;border-radius:999px;font-weight:800;font-size:12px;color:#0f0e0d;background:'+c[0]+'">'+c[1]+'</span>'};
 const avN=v=>v==null?'—':v;
 
 function avPaint(){
@@ -67,7 +67,7 @@ function avPaint(){
  if(d.guests&&d.guests.length)h+='<div class="dim" style="font-size:12px">Boshqa guruhdan mehmonlar (hisobga olinmadi): '+d.guests.map(g=>esc(g.name)+' ('+esc(g.gr)+')').join(', ')+'</div>';
  // jadval
  const th=AV_COLS.map(c=>'<th onclick="avSort(\''+c[0]+'\')" style="cursor:pointer;white-space:nowrap;padding:6px 6px">'+c[1]+(AV.sort===c[0]?(AV.dir>0?' ▲':' ▼'):'')+'</th>').join('');
- h+='<div style="overflow:auto;margin-top:10px;max-height:68vh"><table style="width:100%;font-size:13px;border-collapse:collapse"><tr style="text-align:left;position:sticky;top:0;background:#0b1020;z-index:1"><th>#</th>'+th+'</tr>'+
+ h+='<div style="overflow:auto;margin-top:10px;max-height:68vh"><table style="width:100%;font-size:13px;border-collapse:collapse"><tr style="text-align:left;position:sticky;top:0;background:#11110f;z-index:1"><th>#</th>'+th+'</tr>'+
   rows.map((x,i)=>{const o=AV.open===x.name;AV.view[i]=x.name;
    const tr='<tr style="border-top:1px solid var(--line);cursor:pointer;'+(x.status==='nofaol'?'background:rgba(255,107,122,.08)':x.status==='sust'?'background:rgba(232,184,75,.06)':'')+'" onclick="avTog('+i+')">'+
     '<td class="dim">'+(i+1)+'</td><td style="white-space:nowrap">'+esc(x.name)+(x.tg?' <span title="Telegram bog‘langan">✈</span>':'')+(!x.inRoster&&d.roster?' <span class="dim" title="Ro‘yxatda yo‘q">∉</span>':'')+(x.one?' <span title="Bitta so‘zli ism — ro‘yxatdagi talabaga birlashtirib bo‘lmadi">⚠</span>':'')+(x.variants&&x.variants.length?' <span class="dim" title="'+esc(x.variants.join(' · '))+'">+'+x.variants.length+'</span>':'')+'</td>'+

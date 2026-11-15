@@ -18,7 +18,7 @@ export function MobileMenu({ extra, name }: { extra: { href: string; label: stri
         {open ? <X size={19} strokeWidth={1.8} aria-hidden /> : <Menu size={19} strokeWidth={1.8} aria-hidden />}
       </button>
       {open && (
-        <nav className="bg-hero absolute inset-x-0 top-full border-t border-white/10 px-4 pt-2 pb-4 shadow-[0_18px_30px_-12px_rgba(11,31,58,.6)]">
+        <nav className="bg-hero absolute inset-x-0 top-full border-t border-white/10 px-4 pt-2 pb-4 shadow-[0_18px_30px_-12px_rgba(32,31,28,.6)]">
           <ul>
             {extra.map((l) => {
               const active = pathname === l.href || pathname.startsWith(`${l.href}/`);

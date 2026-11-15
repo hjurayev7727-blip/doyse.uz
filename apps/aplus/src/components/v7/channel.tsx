@@ -23,7 +23,7 @@ function TgIcon() {
 export function ChannelLine({ href = URL }: { href?: string }) {
   return (
     <button type="button" className="oneline w-full text-left" onClick={() => openChannel(href)}>
-      <span className="dot" style={{ background: "#229ED9" }} />
+      <span className="dot" style={{ background: "#99948A" }} />
       <span><b>Kanalga a’zo bo‘ling</b> — +3 kun Premium sovg‘a</span>
       <svg viewBox="0 0 24 24" aria-hidden><path fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" d="m9 6 6 6-6 6" /></svg>
     </button>

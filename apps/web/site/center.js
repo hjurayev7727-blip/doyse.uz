@@ -199,7 +199,7 @@ function detOpen(){const u='https://t.me/'+BOT()+'?start=detektiv';try{if(TGW){T
 let CT=null,CTG=0;   // CTG — taymer avlodi: qayta ochilganda eski taymer zanjiri to'xtaydi (ikki marta yuborilmaydi)
 // v16: haftalik format almashadi (server: ISO hafta % 3). Elementlar: k='mc' — test/duel savoli, 'ts' — tasnif kartochkasi (toifa tugmalari), 'jf' — juftlash (chap → o'ng)
 const CT_F={klassik:['📝','Klassik','20 ta test savoli, har biri 1 ball.'],tasnif:['🗂','Tasnif marafoni','20 ta holat — har birini to‘g‘ri toifaga ajrating, har biri 1 ball.'],aralash:['⚔️','Aralash duel','10 ta test + 6 ta tasnif (1 balldan) + 2 ta juftlash (har to‘g‘ri juft 0,5 ball) = 20 ball.']};
-const CT_PC=['#f1c65a','#5ac8f1','#b49cff','#5af19b'];   // juft ranglari
+const CT_PC=['#f1c65a','#bebbb4','#afaba3','#5af19b'];   // juft ranglari
 const ctFmtCard=(f,lbl)=>{const x=CT_F[f]||CT_F.klassik;return '<div class="card glass" style="margin:0 0 10px"><div class="dim" style="font-size:12px"><span>'+lbl+'</span></div><div style="font-size:17px;font-weight:900;margin:2px 0 4px">'+x[0]+' <span>'+x[1]+'</span></div><div style="font-size:13px;line-height:1.5"><span>'+x[2]+'</span></div></div>'};
 async function contestOpen(){if(!needId())return;cLoad();let r;try{r=await api(Object.assign({a:'contest.get'},cId()))}catch(e){return}if(!r.ok)return;
  const top=(r.top||[]).map((x,i)=>'<div style="display:flex;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)"><b style="width:26px">'+(['🥇','🥈','🥉'][i]||i+1)+'</b><span style="flex:1">'+esc(x.name)+' <span class="dim">'+(x.gr&&x.gr!=='MEHMON'?esc(x.gr):'')+'</span>'+(x.ex?' <span style="color:var(--bad);font-size:12px">⚠ '+x.ex+'</span>':'')+'</span><b>'+x.score+'</b></div>').join('');

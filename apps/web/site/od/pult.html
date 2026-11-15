@@ -51,7 +51,7 @@ td input{width:52px;font:700 18px system-ui;text-align:center;padding:6px 2px;bo
 <script>
 const K = (location.hash.slice(1) || new URLSearchParams(location.search).get('k') || '').toLowerCase();
 const NOM = ['Tayyorlov', 'Ochilish', 'Jigsaw', 'Dalil devori', 'So‘roq', 'Himoya', 'Blits', 'Yakun', 'Refleksiya'];
-const RANG = {Bajaruvchi: '#b3261e', Tashkilotchi: '#5b3a8c', Dalolatchi: '#c26a0a', Yordamchi: '#1f6f5c'};
+const RANG = {Bajaruvchi: '#b3261e', Tashkilotchi: '#4f4b44', Dalolatchi: '#c26a0a', Yordamchi: '#1f6f5c'};
 const MEZON = [['jig', 0, 'Jigsaw', 10], ['sor', 0, 'So‘roq: rollar', 4], ['sor', 1, 'Aktyorlik', 3], ['him', 0, 'Himoya', 15], ['sav', 0, 'Qo‘sh. savol', 10], ['blits', 0, 'Blits', 10]];
 const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
 const api = o => fetch('/api', {method: 'POST', headers: {'Content-Type': 'text/plain'}, body: JSON.stringify({k: K, ...o})}).then(r => r.json());

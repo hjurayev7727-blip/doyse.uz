@@ -45,7 +45,7 @@ function s21Badge(n){const t=document.querySelector('.tab[data-t="shk"]');if(t)t
 
 /* ---------- telefonda pastki menyu: Sessiya · Guruhlar · Jurnal · Xabar · Yana ---------- */
 (function(){const st=document.createElement('style');st.textContent=
- '#mBar{display:none}@media (max-width:760px){#hdr .tab{display:none!important}#mBar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,255,255,.9);box-shadow:0 -4px 18px rgba(20,24,60,.08);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}'+
+ '#mBar{display:none}@media (max-width:760px){#hdr .tab{display:none!important}#mBar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,255,255,.9);box-shadow:0 -4px 18px rgba(29,27,25,.08);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}'+
  '#mBar div{flex:1;text-align:center;font-size:10.5px;font-weight:800;color:var(--dim);padding:4px 0;cursor:pointer;position:relative}#mBar div b{display:block;font-size:20px;line-height:1.2;filter:grayscale(1);opacity:.7}#mBar div.on{color:var(--gold)}#mBar div.on b{filter:none;opacity:1}'+
  '#mBar i{position:absolute;top:0;left:55%;font-style:normal;background:var(--bad);color:#fff;border-radius:99px;font-size:10px;padding:0 5px}#mBar i:empty{display:none}body{padding-bottom:78px}body.roleT #mBar [data-t="xab"]{display:none}}';document.head.appendChild(st)})();
 function mBarInit(){if($('mBar'))return;const b=document.createElement('div');b.id='mBar';
@@ -54,7 +54,7 @@ function mBarInit(){if($('mBar'))return;const b=document.createElement('div');b.
 function mBarOn(t){document.querySelectorAll('#mBar div').forEach(d=>d.classList.toggle('on',d.dataset.t===t||(d.dataset.t==='more'&&!['ses','gr','tch','xab'].includes(t))))}
 function mMore(){const all=[...document.querySelectorAll('#hdr .tab')],rt=document.body.classList.contains('roleT');
  const L=all.filter(x=>!['ses','gr','tch','xab'].includes(x.dataset.t)&&!(rt&&(['lead','srv','xab','amal','shk'].includes(x.dataset.t)||/Parol/.test(x.title||''))));
- let w=$('mMoreW');if(!w){w=document.createElement('div');w.id='mMoreW';w.style.cssText='position:fixed;inset:0;z-index:130;background:rgba(20,24,40,.45);display:flex;align-items:flex-end';w.onclick=e=>{if(e.target===w)w.remove()};document.body.appendChild(w)}
- w.innerHTML='<div style="background:#fff;color:#1a1d2e;width:100%;border-radius:22px 22px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom));max-height:80vh;overflow:auto"><div style="width:40px;height:4px;border-radius:4px;background:#d9dcea;margin:0 auto 12px"></div>'+
+ let w=$('mMoreW');if(!w){w=document.createElement('div');w.id='mMoreW';w.style.cssText='position:fixed;inset:0;z-index:130;background:rgba(26,25,22,.45);display:flex;align-items:flex-end';w.onclick=e=>{if(e.target===w)w.remove()};document.body.appendChild(w)}
+ w.innerHTML='<div style="background:#fff;color:#1f1e1b;width:100%;border-radius:22px 22px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom));max-height:80vh;overflow:auto"><div style="width:40px;height:4px;border-radius:4px;background:#dedcd9;margin:0 auto 12px"></div>'+
   L.map(x=>{const lbl=x.textContent.trim(),ttl=x.title||'';return '<div data-i="'+all.indexOf(x)+'" style="display:flex;align-items:center;gap:10px;padding:13px 6px;border-bottom:1px solid #eef0f6;cursor:pointer;font-weight:800;font-size:15px">'+s21e(lbl.length<3?lbl+' '+ttl:lbl)+'</div>'}).join('')+'</div>';
  w.querySelectorAll('[data-i]').forEach(d=>d.onclick=()=>{w.remove();all[Number(d.dataset.i)].click()})}

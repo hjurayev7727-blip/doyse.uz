@@ -105,7 +105,7 @@ body{background:var(--s0);color:var(--tx);font-size:15px}
 .tr b{font-weight:800;color:var(--tx);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tr small{display:block;font-size:12px;color:var(--tx3);font-weight:600}
 .tr em{font-style:normal;font-weight:800;color:var(--gold);white-space:nowrap}
 .tr.me{background:rgba(227,190,107,.1);border-radius:12px;border:0}
-.tr:nth-child(1) .n{color:#E3BE6B}.tr:nth-child(2) .n{color:#C9D1D6}.tr:nth-child(3) .n{color:#D49A6A}
+.tr:nth-child(1) .n{color:#E3BE6B}.tr:nth-child(2) .n{color:#D2D0CB}.tr:nth-child(3) .n{color:#D49A6A}
 /* reyting podiumi */
 .pod{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:14px;align-items:end;margin-bottom:18px}
 .pd{position:relative;border-radius:22px;padding:18px;text-align:center;overflow:hidden;color:#EEF3EF;background:#071A16;isolation:isolate;box-shadow:var(--sh)}
@@ -188,7 +188,7 @@ body{background:var(--s0);color:var(--tx);font-size:15px}
 .qi .n2{font:400 20px/1 Caslon,Georgia,serif;color:var(--tx3);padding-top:2px}
 .qi b{display:block;font-size:14px;color:var(--tx)}.qi span{font-size:12.5px;color:var(--ok);font-weight:700}
 .qi button{color:var(--tx3);font-size:18px}
-.ai{display:flex;gap:8px;padding:10px;border-radius:14px;background:linear-gradient(90deg,rgba(167,139,250,.14),rgba(43,212,164,.1));box-shadow:inset 0 0 0 1px rgba(167,139,250,.3)}
+.ai{display:flex;gap:8px;padding:10px;border-radius:14px;background:linear-gradient(90deg,rgba(161,156,147,.14),rgba(43,212,164,.1));box-shadow:inset 0 0 0 1px rgba(161,156,147,.3)}
 .ai input{flex:1;min-width:0;height:40px;padding:0 10px;outline:0;color:var(--tx);font-size:14px}
 .ai .pill{min-height:40px;font-size:14px}
 .pv{position:sticky;top:84px;border-radius:22px;overflow:hidden;background:#071A16;color:#EEF3EF;box-shadow:var(--sh)}

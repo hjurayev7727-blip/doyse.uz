@@ -140,16 +140,16 @@
 @media(prefers-reduced-motion:no-preference){.lvmy{animation:lvmyin .35s ease-out}@keyframes lvmyin{from{opacity:0;transform:translate(-50%,-16px)}}}
 .jtab th.jlv small{display:block;font-size:10px;font-weight:400;color:var(--mut)}
 /* 15.11 (12-poll, 9-savol): video ichidagi savol — sud zali sahnasi (O3Art court), Doysecha + bolg'acha; bankdan tanlash; egasiga natijalar */
-.vq.vq-sud{background:#0B1B3A;isolation:isolate}
+.vq.vq-sud{background:#1D1C19;isolation:isolate}
 .vq-sud .vq-bg{position:absolute;inset:0;z-index:-1;overflow:hidden}.vq-sud .vq-bg .o3bg{position:absolute;inset:0}
-.vq-sud .vqi{background:#FFFBF2;color:#0B1B3A;border:3px solid #0B1B3A;border-radius:22px;box-shadow:0 6px 0 #0B1B3A;padding:16px 18px;animation:vqIn .45s cubic-bezier(.34,1.56,.64,1)}
+.vq-sud .vqi{background:#FFFBF2;color:#1D1C19;border:3px solid #1D1C19;border-radius:22px;box-shadow:0 6px 0 #1D1C19;padding:16px 18px;animation:vqIn .45s cubic-bezier(.34,1.56,.64,1)}
 @keyframes vqIn{from{transform:translateY(30px) scale(.94);opacity:0}}
 .vq-hd{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center}.vq-hd small{color:#B4231B;font-weight:800;letter-spacing:.02em}
-.vq-sud .vqi h3{color:#0B1B3A;font:800 clamp(17px,2.2vw,22px)/1.25 -apple-system,BlinkMacSystemFont,InterT,system-ui;margin:4px 0 0}
+.vq-sud .vqi h3{color:#1D1C19;font:800 clamp(17px,2.2vw,22px)/1.25 -apple-system,BlinkMacSystemFont,InterT,system-ui;margin:4px 0 0}
 .vq-gv{width:64px;transform-origin:70% 80%}.vq-gv svg{width:100%;height:auto}.vq-gv.hit{animation:vqGv .5s ease-out}
 @keyframes vqGv{30%{transform:rotate(-28deg)}60%{transform:rotate(8deg)}}
-.vq-sud .lvo{margin-top:12px}.vq-sud .lvo button{color:#0B1B3A;background:#fff;border:3px solid #0B1B3A;box-shadow:0 4px 0 #0B1B3A;border-radius:14px;font-weight:700}
-.vq-sud .lvo button.ok{background:#D7F5E3;border-color:#1E9E57}.vq-sud .lvo button.no{background:#FDE0E1;border-color:#E5484D}.vq-sud .sub2{color:#4A5468}
+.vq-sud .lvo{margin-top:12px}.vq-sud .lvo button{color:#1D1C19;background:#fff;border:3px solid #1D1C19;box-shadow:0 4px 0 #1D1C19;border-radius:14px;font-weight:700}
+.vq-sud .lvo button.ok{background:#D7F5E3;border-color:#1E9E57}.vq-sud .lvo button.no{background:#FDE0E1;border-color:#E5484D}.vq-sud .sub2{color:#57534C}
 .vbank{margin:6px 0}.vbl{display:flex;flex-direction:column;gap:4px;max-height:180px;overflow:auto;border:1px solid var(--c-line,rgba(127,127,127,.3));border-radius:12px;padding:6px;margin-top:4px}
 .vbl button{text-align:left;background:none;border:0;border-radius:8px;padding:6px 8px;color:inherit;font:inherit;font-size:13.5px;cursor:pointer}.vbl button:hover,.vbl button[aria-pressed=true]{background:rgba(245,180,0,.18)}
 .vstat{overflow:auto;max-height:60vh}.vstat table{border-collapse:collapse;width:100%;font-size:13.5px}.vstat th,.vstat td{padding:6px 8px;border-bottom:1px solid var(--c-line,rgba(127,127,127,.25));text-align:center}.vstat td:first-child,.vstat th:first-child{text-align:left}

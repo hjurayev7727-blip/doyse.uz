@@ -2,7 +2,7 @@
    Oʻyin ekranlari — SUD ZALI (iliq devor, yogʻoch panel, derazadan nur, parket), asboblar — Doysecha shaharchasi (w-town, oyin4.css).
    Toʻq koʻk fon ishlatilmaydi: iliq oq + sariq, matn toʻq koʻk. */
 html.tlf-open{overflow:hidden}
-.tlf{--ink:#0B1B3A;--mu:#4A5468;--ok:#1E9E57;--no:#E5484D;--wood:#B9773A;--wood2:#8B5E34;--bo:cubic-bezier(.34,1.56,.64,1);--c-surface:#fff;--c-text:#0B1B3A;--c-line:rgba(11,27,58,.12);--c-line-2:rgba(11,27,58,.2);
+.tlf{--ink:#1D1C19;--mu:#57534C;--ok:#1E9E57;--no:#E5484D;--wood:#B9773A;--wood2:#8B5E34;--bo:cubic-bezier(.34,1.56,.64,1);--c-surface:#fff;--c-text:#1D1C19;--c-line:rgba(29,28,25,.12);--c-line-2:rgba(29,28,25,.2);
   --f1:clamp(26px,3vw,46px);--f2:clamp(16px,1.5vw,22px);--f3:clamp(12px,1vw,15px);
   position:fixed;inset:0;z-index:400;color:var(--ink);overflow:hidden auto;display:flex;flex-direction:column}
 .tlf[hidden]{display:none}
@@ -21,7 +21,7 @@ html.tlf-open{overflow:hidden}
 .tlf-court{background:#FFF4DA}
 .tlf-court .o3bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
 .tlf-wall{position:absolute;inset:0 0 34% 0;background:repeating-linear-gradient(90deg,#FFF6DF 0 120px,#FCEFCF 120px 124px),#FFF6DF}
-.tlf-win{position:absolute;top:9%;left:7%;width:min(13vw,170px);height:58%;border:8px solid var(--wood2);border-radius:999px 999px 10px 10px;background:linear-gradient(180deg,#DDF1FF,#BFE3FF 60%,#FFF3C9);box-shadow:inset 0 0 0 4px #fff}
+.tlf-win{position:absolute;top:9%;left:7%;width:min(13vw,170px);height:58%;border:8px solid var(--wood2);border-radius:999px 999px 10px 10px;background:linear-gradient(180deg,#EFEEEC,#E0DEDB 60%,#FFF3C9);box-shadow:inset 0 0 0 4px #fff}
 .tlf-win::before,.tlf-win::after{content:"";position:absolute;background:var(--wood2)}.tlf-win::before{left:50%;top:0;bottom:0;width:6px;margin-left:-3px}.tlf-win::after{top:48%;left:0;right:0;height:6px}
 .tlf-win.tlf-r{left:auto;right:7%}
 .tlf-beam{position:absolute;top:12%;left:10%;width:min(20vw,260px);height:120%;background:linear-gradient(180deg,rgba(255,230,140,.55),rgba(255,230,140,0) 75%);transform-origin:50% 0;transform:rotate(-18deg);clip-path:polygon(25% 0,75% 0,100% 100%,0 100%);animation:tlf-sway 9s ease-in-out infinite alternate}
@@ -34,8 +34,8 @@ html.tlf-open{overflow:hidden}
 .tlf-floor{position:absolute;left:0;right:0;bottom:0;height:22%;background:repeating-linear-gradient(45deg,#E7C08F 0 22px,#DDB27C 22px 44px),#E7C08F;border-top:6px solid #8B5E34}
 
 /* ---------- hujjat (ish varaqasi) ---------- */
-.tlf-doc{position:relative;background:linear-gradient(#FFFDF6,#FFFDF6) padding-box,linear-gradient(var(--ink),var(--ink)) border-box;border:3px solid transparent;border-radius:18px;box-shadow:0 6px 0 var(--ink),0 18px 36px rgba(11,27,58,.12)}
-.tlf-doc::before{content:"";position:absolute;inset:0;border-radius:15px;pointer-events:none;background:repeating-linear-gradient(180deg,transparent 0 33px,rgba(76,141,255,.08) 33px 34px)}
+.tlf-doc{position:relative;background:linear-gradient(#FFFDF6,#FFFDF6) padding-box,linear-gradient(var(--ink),var(--ink)) border-box;border:3px solid transparent;border-radius:18px;box-shadow:0 6px 0 var(--ink),0 18px 36px rgba(29,28,25,.12)}
+.tlf-doc::before{content:"";position:absolute;inset:0;border-radius:15px;pointer-events:none;background:repeating-linear-gradient(180deg,transparent 0 33px,rgba(31,31,31,.08) 33px 34px)}
 .tlf-clip{position:absolute;top:-14px;left:50%;transform:translateX(-50%);width:84px;height:26px;border-radius:8px;background:var(--ink);box-shadow:inset 0 -6px 0 #F5B400}
 .tlf-dh{font-size:22px;text-align:center;text-transform:uppercase;letter-spacing:.08em}
 .tlf-ctr{margin:auto;width:min(800px,100%);padding:30px 26px 26px;display:flex;flex-direction:column;gap:16px;transform:rotate(-.4deg);animation:tlf-in .5s var(--bo) both}
@@ -102,7 +102,7 @@ html.tlf-open{overflow:hidden}
 .tlf-desk b{font-size:clamp(13px,1.2vw,17px);font-weight:900;color:#fff;line-height:1.1}.tlf-desk small{font-size:11.5px;font-weight:700;color:#FFE9A8}
 .tlf-s{font-size:clamp(26px,2.6vw,40px);font-weight:900;color:#FFE9A8;line-height:1;font-variant-numeric:tabular-nums;text-shadow:0 3px 0 #5E3A17}
 .tlf-mb.tlf-on .tlf-desk{box-shadow:inset 0 6px 0 rgba(255,255,255,.18),0 6px 0 #5E3A17,0 0 0 4px #F5B400,0 0 26px rgba(245,180,0,.75)}
-.tlf-pil{position:absolute;left:-24px;bottom:6px;width:18px;height:clamp(110px,19vh,180px);border-radius:8px 8px 0 0;background:rgba(11,27,58,.08);z-index:0;display:flex;align-items:flex-end}
+.tlf-pil{position:absolute;left:-24px;bottom:6px;width:18px;height:clamp(110px,19vh,180px);border-radius:8px 8px 0 0;background:rgba(29,28,25,.08);z-index:0;display:flex;align-items:flex-end}
 .tlf-pil i{display:block;width:100%;height:var(--h);min-height:8px;border-radius:6px 6px 0 0;background:linear-gradient(90deg,#fff,#F3E2BD 60%,#E9D3A6);border:2px solid var(--ink);border-top:6px solid var(--c);animation:tlf-rise .9s .35s var(--bo) both}
 @keyframes tlf-rise{from{height:var(--h0)}}
 .tlf-plus{position:absolute;top:-10px;z-index:4;background:var(--ok);color:#fff;font-weight:900;font-size:22px;border-radius:12px;padding:2px 10px;animation:tlf-float 1.6s .3s ease-out both}
@@ -112,7 +112,7 @@ html.tlf-open{overflow:hidden}
 .tlf-say{flex-wrap:nowrap}.tlf-say .o3per{flex:none}
 .tlf-table{position:relative;min-height:170px;border-radius:20px;padding:22px 16px 16px;background:linear-gradient(180deg,#C98A4B,#A86F38);border:4px solid #5E3A17;box-shadow:inset 0 10px 0 rgba(255,255,255,.15),0 6px 0 #5E3A17;display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;justify-content:center}
 .tlf-table>.tlf-mu{color:#FFE9A8;align-self:center}
-.tlf-ev{position:relative;width:clamp(140px,15vw,210px);min-height:110px;padding:22px 12px 12px;text-align:left;background:#FFFDF6;border:3px solid var(--ink);border-top:10px solid var(--c);border-radius:8px 8px 14px 14px;box-shadow:0 6px 0 rgba(11,27,58,.35);font:inherit;font-weight:700;font-size:15px;line-height:1.3;color:var(--ink);cursor:pointer;transform:rotate(var(--r));animation:tlf-drop .55s var(--d) var(--bo) both;overflow:hidden}
+.tlf-ev{position:relative;width:clamp(140px,15vw,210px);min-height:110px;padding:22px 12px 12px;text-align:left;background:#FFFDF6;border:3px solid var(--ink);border-top:10px solid var(--c);border-radius:8px 8px 14px 14px;box-shadow:0 6px 0 rgba(29,28,25,.35);font:inherit;font-weight:700;font-size:15px;line-height:1.3;color:var(--ink);cursor:pointer;transform:rotate(var(--r));animation:tlf-drop .55s var(--d) var(--bo) both;overflow:hidden}
 .tlf-ev small{display:block;font-weight:900;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mu);margin-bottom:4px}
 .tlf-ev:hover:not(:disabled){transform:rotate(0) translateY(-6px) scale(1.04)}.tlf-ev:disabled{cursor:default}
 .tlf-pin2{position:absolute;top:-16px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--c);border:3px solid var(--ink);box-shadow:0 3px 0 rgba(0,0,0,.25)}
@@ -158,7 +158,7 @@ html.tlf-open{overflow:hidden}
 .tlf.w-town .o3bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;opacity:.55}
 /* gʻildirak */
 .tlf-whl{margin:auto;display:grid;grid-template-columns:auto minmax(260px,400px);gap:34px;align-items:center}
-.tlf-wb{position:relative;width:min(60vh,86vw,540px);aspect-ratio:1;border-radius:50%;padding:12px;background:radial-gradient(circle,#C98A4B 66%,#8B5E34 67%);box-shadow:0 10px 0 #5E3A17,0 24px 40px rgba(11,27,58,.2)}
+.tlf-wb{position:relative;width:min(60vh,86vw,540px);aspect-ratio:1;border-radius:50%;padding:12px;background:radial-gradient(circle,#C98A4B 66%,#8B5E34 67%);box-shadow:0 10px 0 #5E3A17,0 24px 40px rgba(29,28,25,.2)}
 .tlf-wl{display:block;width:100%;height:100%;transition:transform 4s cubic-bezier(.15,.8,.2,1)}
 .tlf-pin{position:absolute;left:50%;top:-14px;transform:translateX(-50%);width:0;height:0;border:18px solid transparent;border-top:34px solid var(--ink);z-index:2;filter:drop-shadow(0 3px 0 #F5B400)}
 .tlf-wr{display:flex;flex-direction:column;gap:16px}
@@ -174,7 +174,7 @@ html.tlf-open{overflow:hidden}
 .tlf-col ol{margin:0;padding:12px 12px 14px 34px;font-weight:700;display:flex;flex-direction:column;gap:4px}
 /* taymer: sud soati */
 .tlf-tmr{margin:auto;width:min(1000px,100%);display:flex;flex-direction:column;align-items:center;gap:18px}
-.tlf-clk{--p:1;padding:16px;border-radius:44px;background:conic-gradient(#F5B400 calc(var(--p) * 1turn),rgba(11,27,58,.12) 0);box-shadow:0 10px 0 rgba(11,27,58,.15)}
+.tlf-clk{--p:1;padding:16px;border-radius:44px;background:conic-gradient(#F5B400 calc(var(--p) * 1turn),rgba(29,28,25,.12) 0);box-shadow:0 10px 0 rgba(29,28,25,.15)}
 .tlf-big{display:block;background:#FFFDF6;border:5px solid var(--ink);border-radius:30px;padding:0 .25em;font-size:clamp(84px,20vw,240px);font-weight:900;letter-spacing:-.04em;line-height:1.05;font-variant-numeric:tabular-nums;box-shadow:inset 0 -10px 0 #FFF0C2}
 .tlf-clk.tlf-run .tlf-big{animation:tlf-tick 1s steps(1) infinite}@keyframes tlf-tick{50%{box-shadow:inset 0 -10px 0 #FFE08A}}
 .tlf-clk.tlf-end{background:var(--no)}.tlf-clk.tlf-end .tlf-big{color:var(--no);animation:tlf-bl .5s 6 alternate}@keyframes tlf-bl{to{opacity:.25}}
@@ -194,7 +194,7 @@ html.tlf-open{overflow:hidden}
 /* studiya bosh sahifasidagi kartalar */
 .tlf-tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
 .tlf-tl1{display:flex;flex-direction:column;gap:10px}
-.tlf-i{width:56px;height:56px;border-radius:16px;border:3px solid var(--stu-ink,#0B1B3A);display:grid;place-items:center;background:var(--c);color:#0B1B3A}
+.tlf-i{width:56px;height:56px;border-radius:16px;border:3px solid var(--stu-ink,#1D1C19);display:grid;place-items:center;background:var(--c);color:#1D1C19}
 
 @media (max-width:1000px){.tlf-tiles{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:900px){.tlf-gm,.tlf-gm1{grid-template-columns:minmax(0,1fr);grid-template-areas:"q" "m"}.tlf-bench{display:none}.tlf-whl{grid-template-columns:1fr;justify-items:center}.tlf-win,.tlf-beam{display:none}}

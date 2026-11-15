@@ -18,7 +18,7 @@ export function AdminBottomNav({ tabs, badges = {}, activePath }: { tabs: AdminT
   const active = tabOf(activePath ?? current);
   return (
     <nav aria-label="Admin bo'limlari"
-      className="fixed inset-x-0 bottom-0 z-20 border-t border-white/60 bg-card/80 pb-[env(safe-area-inset-bottom)] shadow-[0_-8px_24px_-16px_rgba(0,22,51,.35)] backdrop-blur-xl backdrop-saturate-150 lg:hidden dark:border-white/10">
+      className="fixed inset-x-0 bottom-0 z-20 border-t border-white/60 bg-card/80 pb-[env(safe-area-inset-bottom)] shadow-[0_-8px_24px_-16px_rgba(23,22,20,.35)] backdrop-blur-xl backdrop-saturate-150 lg:hidden dark:border-white/10">
       <ul className="grid" style={{ gridTemplateColumns: `repeat(${tabs.length}, minmax(0, 1fr))` }}>
         {tabs.map((t) => {
           const on = active === t.key;

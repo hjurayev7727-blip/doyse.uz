@@ -45,15 +45,15 @@ function tvAttHTML(){
   ' · <b>raqam</b> — qatnashdi, seminar balli (100 ballik) · ✓ — qatnashdi (ball yo‘q) · <span style="color:var(--bad)">—</span> — kelmadi'+(TV.busy?' · ⟳ …':'')+'</div>';
  if(!d.dates.length)return h+'<div class="dim">Bu oraliqda seminar yo‘q.</div>';
  const avg=i=>{const L=d.rows.map(r=>r.cells[i]).filter(c=>c.p);return L.length+'/'+d.rows.length};
- h+='<div style="overflow:auto;max-height:68vh"><table style="border-collapse:collapse;font-size:13px;min-width:100%"><tr style="position:sticky;top:0;background:#0b1020;z-index:2">'+
-  '<th style="padding:6px">#</th><th style="text-align:left;padding:6px;position:sticky;left:0;background:#0b1020">Ism</th><th style="text-align:left">Jamoa</th>'+
+ h+='<div style="overflow:auto;max-height:68vh"><table style="border-collapse:collapse;font-size:13px;min-width:100%"><tr style="position:sticky;top:0;background:#11110f;z-index:2">'+
+  '<th style="padding:6px">#</th><th style="text-align:left;padding:6px;position:sticky;left:0;background:#11110f">Ism</th><th style="text-align:left">Jamoa</th>'+
   d.dates.map(x=>'<th title="'+esc(x.mnom)+'" style="padding:6px;white-space:nowrap">'+tvD(x.d)+(x.live?' 🔴':'')+'</th>').join('')+
   '<th style="padding:6px">Qatnashdi</th><th>%</th><th>O‘rt. ball</th><th title="Ilovadan chiqishlar">⚠</th></tr>'+
   d.rows.map(r=>'<tr style="border-top:1px solid var(--line)"><td class="dim" style="text-align:center">'+r.i+'</td>'+
-   '<td style="white-space:nowrap;position:sticky;left:0;background:#0b1020;padding:4px 8px;cursor:pointer" title="Talaba kartasi" data-n="'+esc(r.name)+'" onclick="tvOpenCard(TV.gr,this.dataset.n)">'+esc(r.name)+(r.tg?' <span title="Telegram">✈</span>':'')+'</td>'+
+   '<td style="white-space:nowrap;position:sticky;left:0;background:#11110f;padding:4px 8px;cursor:pointer" title="Talaba kartasi" data-n="'+esc(r.name)+'" onclick="tvOpenCard(TV.gr,this.dataset.n)">'+esc(r.name)+(r.tg?' <span title="Telegram">✈</span>':'')+'</td>'+
    '<td class="dim">'+esc(r.team)+'</td>'+r.cells.map(c=>'<td style="text-align:center;padding:4px 6px'+(c.p?'':';background:rgba(255,107,122,.06)')+'">'+tvCell(c)+'</td>').join('')+
    '<td style="text-align:center">'+r.att+'/'+r.total+'</td><td style="text-align:center">'+tvN(r.rate)+(r.rate!=null?'%':'')+'</td><td style="text-align:center"><b>'+tvN(r.avg)+'</b></td><td style="text-align:center">'+(r.ex?'<span style="color:var(--bad)">'+r.ex+'</span>':'')+'</td></tr>').join('')+
-  '<tr style="border-top:2px solid var(--line)"><td></td><td class="dim" style="position:sticky;left:0;background:#0b1020;padding:4px 8px">Qatnashdi</td><td></td>'+d.dates.map((x,i)=>'<td class="dim" style="text-align:center">'+avg(i)+'</td>').join('')+'<td colspan="4"></td></tr>'+
+  '<tr style="border-top:2px solid var(--line)"><td></td><td class="dim" style="position:sticky;left:0;background:#11110f;padding:4px 8px">Qatnashdi</td><td></td>'+d.dates.map((x,i)=>'<td class="dim" style="text-align:center">'+avg(i)+'</td>').join('')+'<td colspan="4"></td></tr>'+
   '</table></div>';
  if(d.extra&&d.extra.length)h+='<div class="dim" style="font-size:12px;margin-top:8px">Ro‘yxatda yo‘q, lekin seminarga kirgan: '+d.extra.map(x=>esc(x.name)+' ('+x.dates.map(tvD).join(', ')+')').join('; ')+'</div>';
  if(d.guests&&d.guests.length)h+='<div class="dim" style="font-size:12px">Boshqa guruhdan mehmonlar: '+d.guests.map(g=>esc(g.name)+' ('+esc(g.gr)+')').join(', ')+'</div>';

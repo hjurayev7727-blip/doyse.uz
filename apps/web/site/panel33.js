@@ -30,8 +30,8 @@ const myGroups=()=>(ME.role==='a'?GROUPS:ME.groups).filter(g=>g!=='MEHMON');
 let ROWS=[];const RI=x=>(ROWS.push(x),ROWS.length-1);   // onclick ga ism/pk qo'yilmaydi (apostrof) — indeks
 
 /* ---------- ko'rinish yordamchilari (namuna) ---------- */
-const FANC=['#F5B83D','#0E9F9A','#06B6D4','#A855F7','#3B82F6','#10B981','#84CC16','#F97316'];
-const TC={teal:['#4FE6CB','#0E8F7A'],gold:['#FFD978','#E3920F'],coral:['#FFA48E','#E5533A'],violet:['#CDA2FF','#7E3BDB'],blue:['#8DBEFF','#2E63E6'],green:['#7AF0B2','#079669'],cyan:['#7DEBFA','#0890B0'],pink:['#FFA3C8','#D63A7C'],slate:['#B9C6D3','#5B6B7C']};
+const FANC=['#F5B83D','#0E9F9A','#F5C451','#F28B9C','#D9D4CB','#10B981','#84CC16','#F97316'];
+const TC={teal:['#4FE6CB','#0E8F7A'],gold:['#FFD978','#E3920F'],coral:['#FFA48E','#E5533A'],violet:['#B8B4AD','#68635A'],blue:['#BEBBB4','#716C62'],green:['#7AF0B2','#079669'],cyan:['#DCDBD7','#8A8478'],pink:['#FFA3C8','#D63A7C'],slate:['#C7C4BE','#6E695F']};
 const tile=(e,c='teal',cls='')=>'<span class="tile '+cls+'" style="--a:'+TC[c][0]+';--b:'+TC[c][1]+'"><span>'+e+'</span></span>';
 const cnt=(n,s='')=>'<span class="cnt" data-n="'+(Number(n)||0)+'" data-s="'+s+'">'+sum(n)+s+'</span>';
 const fanbar=()=>'<div class="fan">'+FANC.map(c=>'<s style="background:'+c+'"></s>').join('')+'</div>';
@@ -51,7 +51,7 @@ const I={sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.
  grid:'<circle cx="6" cy="6" r="1.6"/><circle cx="12" cy="6" r="1.6"/><circle cx="18" cy="6" r="1.6"/><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/><circle cx="6" cy="18" r="1.6"/><circle cx="12" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/>',
  bell:'<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/>',search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'};
 const ic=(n,s=24)=>'<svg viewBox="0 0 24 24" width="'+s+'" height="'+s+'">'+I[n]+'</svg>';
-const LOGO='<svg viewBox="30 40 140 140"><g transform="rotate(-34 100 156)"><rect x="80" y="54" width="40" height="100" rx="8" fill="#F5B83D" stroke="#0B2A26" stroke-width="7"/></g><g><rect x="80" y="54" width="40" height="100" rx="8" fill="#A855F7" stroke="#0B2A26" stroke-width="7"/></g><g transform="rotate(34 100 156)"><rect x="80" y="54" width="40" height="100" rx="8" fill="#F97316" stroke="#0B2A26" stroke-width="7"/></g><path d="M40 104a8 8 0 0 1 8-8h104a8 8 0 0 1 8 8v58a12 12 0 0 1-12 12H52a12 12 0 0 1-12-12z" fill="#1A9E89" stroke="#0B2A26" stroke-width="8" stroke-linejoin="round"/><path d="M50 108h100" stroke="#fff" stroke-width="5" opacity=".4" stroke-linecap="round"/></svg>';
+const LOGO='<svg viewBox="30 40 140 140"><g transform="rotate(-34 100 156)"><rect x="80" y="54" width="40" height="100" rx="8" fill="#F5B83D" stroke="#0B2A26" stroke-width="7"/></g><g><rect x="80" y="54" width="40" height="100" rx="8" fill="#F28B9C" stroke="#0B2A26" stroke-width="7"/></g><g transform="rotate(34 100 156)"><rect x="80" y="54" width="40" height="100" rx="8" fill="#F97316" stroke="#0B2A26" stroke-width="7"/></g><path d="M40 104a8 8 0 0 1 8-8h104a8 8 0 0 1 8 8v58a12 12 0 0 1-12 12H52a12 12 0 0 1-12-12z" fill="#1A9E89" stroke="#0B2A26" stroke-width="8" stroke-linejoin="round"/><path d="M50 108h100" stroke="#fff" stroke-width="5" opacity=".4" stroke-linecap="round"/></svg>';
 const lite=()=>document.documentElement.classList.contains('lite')||matchMedia('(prefers-reduced-motion: reduce)').matches;
 const li=(e,c,t,d,on,right)=>'<div class="li'+(on?' pr" onclick="'+on:'')+'">'+tile(e,c,'sm')+'<div class="col"><div class="t1" style="font-size:14px">'+t+'</div>'+(d?'<div class="t2" style="font-size:11.5px">'+d+'</div>':'')+'</div>'+(right==null?(on?chev:''):right)+'</div>';
 const SKEL='<div class="card"><i class="sk" style="width:62%"></i><i class="sk" style="width:90%"></i><i class="sk" style="width:48%"></i></div><div class="card"><i class="sk" style="width:80%"></i><i class="sk" style="width:55%"></i></div>';
@@ -107,7 +107,7 @@ function paint(){const A=VIEW==='a',R=A?'admin':'ustoz';document.body.dataset.ro
  $('hdr').innerHTML='<div class="logo">'+LOGO+'<div class="wm">Doyse<u>'+FANC.map(c=>'<s style="background:'+c+'"></s>').join('')+'</u></div></div><span class="rb">'+(A?'Admin':'Ustoz')+'</span><div class="sp"></div>'+
   '<button class="ib pr" aria-label="Diqqat" onclick="go(\'bugun\')">'+ic('bell')+(TD&&TD._todo?'<span class="nd"></span>':'')+'</button><button class="ava pr" aria-label="Profil" onclick="meSheet()">'+esc(ini(tc(nm)))+'</button>';
  const RL=ROLES(),ri=RL.indexOf(R);
- $('roles').innerHTML=RL.length>1?'<div class="thumb" style="width:calc((100% - 6px)/'+RL.length+');transform:translateX('+ri*100+'%)"></div>'+RL.map(r=>'<button class="'+(r===R?'on':'')+'" onclick="roleGo(\''+r+'\')"><i style="--c:'+({talaba:'#14A38B',ustoz:'#7357F6',admin:'#D99A1E'})[r]+'"></i>'+({talaba:'Talaba',ustoz:'Ustoz',admin:'Admin'})[r]+'</button>').join(''):'';
+ $('roles').innerHTML=RL.length>1?'<div class="thumb" style="width:calc((100% - 6px)/'+RL.length+');transform:translateX('+ri*100+'%)"></div>'+RL.map(r=>'<button class="'+(r===R?'on':'')+'" onclick="roleGo(\''+r+'\')"><i style="--c:'+({talaba:'#14A38B',ustoz:'#787268',admin:'#D99A1E'})[r]+'"></i>'+({talaba:'Talaba',ustoz:'Ustoz',admin:'Admin'})[r]+'</button>').join(''):'';
  $('roles').style.display=RL.length>1?'':'none';
  const cur=NAV[VIEW].some(n=>n[0]===TAB)?TAB:VIEW==='a'?'yana':'bugun';
  $('tabs').innerHTML='<div class="ind" id="ind"></div>'+NAV[VIEW].map(([id,l,i])=>{const b=id===(VIEW==='t'?'guruh':'bugun')&&TD&&TD._todo?TD._todo:'';return '<button class="tab'+(id===cur?' on':'')+'" onclick="go(\''+id+'\')">'+ic(i)+l+(b?'<span class="bd">'+b+'</span>':'')+'</button>'}).join('');

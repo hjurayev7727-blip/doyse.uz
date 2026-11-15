@@ -91,7 +91,7 @@ const mn3DuelEnd=r=>{const me=r.me,res=r.res||{},w=res.win,won=w===me;
 /* ================= 2. HAFTALIK MUSOBAQA (yakshanba 20:00) + Moslashtirish ================= */
 let mn3CT=null,mn3MS=null;
 const mn3CF={klassik:['📝','Klassik','20 ta test savoli, har biri 1 ball.'],tasnif:['🗂','Tasnif marafoni','20 ta holatni to‘g‘ri toifaga ajratamiz, har biri 1 ball.'],aralash:['⚔️','Aralash duel','10 ta test + 6 ta tasnif + 2 ta juftlash (har to‘g‘ri juft 0,5 ball) = 20 ball.']};
-const mn3PC=['#f1c65a','#5ac8f1','#b49cff','#5af19b'];   // juftlash ranglari
+const mn3PC=['#f1c65a','#bebbb4','#afaba3','#5af19b'];   // juftlash ranglari
 const mn3MT=['Jinoyat qonunchiligining vazifalari va prinsiplari','Jinoyat qonunining vaqt va hudud bo‘yicha amal qilishi','Jinoyat tushunchasi va tasnifi','Jinoyat tarkibi: obyekt va obyektiv tomon','Jinoyatning subyektiv tomoni',
  'Jinoyat subyekti','Tamom bo‘lmagan jinoyat','Jinoyatda ishtirokchilik','Qilmishning jinoiyligini istisno qiluvchi holatlar','Jinoyatlar ko‘pligi','Jazo tushunchasi, maqsadi va turlari','Jazo tayinlash',
  'Jinoiy javobgarlikdan ozod qilish','Jazodan ozod qilish','Sudlanganlik. Voyaga yetmaganlar javobgarligi'];   // site/data.js m01–m15

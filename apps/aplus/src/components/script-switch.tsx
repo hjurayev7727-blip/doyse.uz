@@ -12,7 +12,7 @@ const originalAttr = new WeakMap<Element, Record<string, string>>();
 
 function skip(el: Element | null): boolean {
   for (let e = el; e; e = e.parentElement) {
-    // [hidden] — React oqim (streaming) bo'lagi hali joyiga qo'yilmagan: unga tegilsa hydration xatosi (#418) chiqadi
+    // [hidden] — React oqim (streaming) bo'lagi hali joyiga qo'yilmagan: unga tegilsa hydration xatosi (#36342f) chiqadi
     if (SKIP.has(e.tagName.toUpperCase()) || e.hasAttribute("data-no-translit") || e.hasAttribute("hidden") || (e as HTMLElement).isContentEditable) return true;
   }
   return false;
@@ -74,7 +74,7 @@ export function ScriptSwitch({ script }: { script: "latin" | "cyrillic" }) {
       restoreTree(document.body);
       return;
     }
-    // React sahifani «tiriltirib» (hydration) bo'lguncha matnga tegmaymiz — aks holda #418 va $RS (parentNode) xatolari.
+    // React sahifani «tiriltirib» (hydration) bo'lguncha matnga tegmaymiz — aks holda #36342f va $RS (parentNode) xatolari.
     // Yangi paydo bo'lgan matn qisqa kechikish bilan (to'plab) o'giriladi.
     const pending = new Set<Node>();
     let timer: number | undefined;

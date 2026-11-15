@@ -48,7 +48,7 @@
 :root body main#vw:focus-visible{outline:0!important}
 
 /* kontrast: yordamchi matn WCAG AA (4.5:1) dan yuqori */
-html[data-theme=light]{--c-muted:#3F4859;--c-subtle:#4E5669}
+html[data-theme=light]{--c-muted:#4B4741;--c-subtle:#5A564E}
 html:not([data-theme=light]){--c-muted:#C9C3B8;--c-subtle:#B2ACA2}
 
 /* footer havolalari — 44px bosish maydoni */

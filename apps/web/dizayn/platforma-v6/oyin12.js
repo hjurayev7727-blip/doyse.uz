@@ -3,20 +3,20 @@
    Faqat ta'riflaydi: T/I/IMG yozuvlari, PLAYERS, PCOUNT. Ma'lumot formatlari — har funksiya ustida. */
 (function(){
  var D={juft:['Juftlash','#F2786B','Chapdagi tushunchani o‘ngdagi mos javob bilan juftlang.','juft'],
-  tf:['To‘g‘ri / Noto‘g‘ri','#38BDF8','Fikr to‘g‘rimi yoki noto‘g‘ri? Har biriga 15 soniya.','quiz'],
-  tartib:['Ketma-ketlik','#5AB8F0','Bosqichlarni to‘g‘ri tartibga keltiring va tekshiring.','xron'],
+  tf:['To‘g‘ri / Noto‘g‘ri','#B5B1A9','Fikr to‘g‘rimi yoki noto‘g‘ri? Har biriga 15 soniya.','quiz'],
+  tartib:['Ketma-ketlik','#B2AEA7','Bosqichlarni to‘g‘ri tartibga keltiring va tekshiring.','xron'],
   bosh:['Bo‘sh joy','#FB923C','Gapdagi bo‘sh joyga mos so‘zni qo‘ying.','quiz'],
   gildirak:['G‘ildirak','#F472B6','G‘ildirakni aylantiring va tushgan savolga javob bering.','gildirak'],
   anagram:['Anagramma','#34D399','Aralash harflardan yashirin atamani yig‘ing.','xotira'],
   kross:['Krossvord','#A3E635','Topshiriqlar bo‘yicha krossvord kataklarini to‘ldiring.','krossvord'],
-  soz:['So‘z izlash','#22D3EE','Harflar jadvalidan yashirilgan atamalarni toping.','xotira'],
-  guruh:['Guruhlash','#C084FC','Barcha kartalarni guruhlarga joylang, so‘ng tekshiring.','tasnif'],
+  soz:['So‘z izlash','#C3C0BA','Harflar jadvalidan yashirilgan atamalarni toping.','xotira'],
+  guruh:['Guruhlash','#A39F96','Barcha kartalarni guruhlarga joylang, so‘ng tekshiring.','tasnif'],
   millioner:['Huquq millioneri','#FACC15','15 bosqich, savollar qiyinlashib boradi. 3 yordam, 2 xavfsiz bosqich.','millioner'],
   norma:['Normani to‘ldir','#FB923C','Modda matnidagi bo‘sh joylarga aniq so‘zni qo‘ying.','quiz'],
   katak:['12 katak','#E9B44C','Jamoalar navbat bilan karta ochadi: 5–25 ball, xavfli va almashtir kartalari.','quiz'],
-  quti:['Sirli quti','#A78BFA','Qutini oching — ichida mini-kazus. Oltin quti — 2 baravar ball.','quiz'],
+  quti:['Sirli quti','#A19C93','Qutini oching — ichida mini-kazus. Oltin quti — 2 baravar ball.','quiz'],
   omad:['Omad g‘ildiragi','#F472B6','Talaba, mavzu yoki bobni tasodifiy tanlash.','gildirak'],
-  bahs:['So‘rovnoma → bahs','#38BDF8','Ovoz → natija → bahs → qayta ovoz. Fikr qanchaga o‘zgardi?','quiz']};
+  bahs:['So‘rovnoma → bahs','#B5B1A9','Ovoz → natija → bahs → qayta ovoz. Fikr qanchaga o‘zgardi?','quiz']};
  var sv=function(p){return '<svg viewBox="0 0 24 24">'+p+'</svg>'},F=' fill="currentColor"',K=' fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"';
  var Ic={tf:sv('<path d="M3 12.5 7 16.5 14 8"'+K+'/><path d="m15 9 6 6M21 9l-6 6"'+K+' opacity=".6"/>'),
   tartib:sv('<rect x="3" y="3" width="18" height="4.5" rx="2"'+F+'/><rect x="3" y="9.75" width="18" height="4.5" rx="2"'+F+' opacity=".6"/><rect x="3" y="16.5" width="18" height="4.5" rx="2"'+F+' opacity=".35"/>'),
@@ -33,8 +33,8 @@
  for(var k in D){T[k]=T[k]||[D[k][0],D[k][1]];T[k][2]=T[k][2]||D[k][2];IMG[k]=IMG[k]||IMG[D[k][3]]||IMG.quiz;if(!I[k])I[k]=Ic[k]}
 })();
 
-var P12C=['#E9B44C','#2BD4B4','#A78BFA','#5AB8F0','#F472B6','#FB923C','#A3E635','#22D3EE','#F2786B','#FACC15','#34D399','#C084FC'],
- P12K=['#F2786B','#2E7CF6','#E9B44C','#14A38B'],P12L=['▲','◆','●','■'];
+var P12C=['#E9B44C','#2BD4B4','#A19C93','#B2AEA7','#F472B6','#FB923C','#A3E635','#C3C0BA','#F2786B','#FACC15','#34D399','#A39F96'],
+ P12K=['#F2786B','#868074','#E9B44C','#14A38B'],P12L=['▲','◆','●','■'];
 /* o‘, g‘ (harf + tutuq) — bitta katak/plitka */
 function p12tok(w){return (String(w).replace(/\s+/g,'').match(/[‘'ʻ`’]|[^‘'ʻ`’][‘'ʻ`’]?/g)||[]).map(p12up)}
 function p12up(t){var a=t.charAt(0);if(/[‘'ʻ`’]/.test(a))return '’';a=a.toUpperCase();return t.length>1?a+(/[OG]/.test(a)?'‘':'’'):a}
@@ -218,7 +218,7 @@ function p12soz(){clearInterval(timer);var it=G.items,W=it.map(function(x){retur
  function fin(){if(fin.d)return;fin.d=1;clearInterval(timer);it.forEach(function(x,k){if(!fd[k])miss.push({q:x.h||'Jadvaldagi so‘z',a:x.w})});result(found,n)}}
 
 /* guruh — G.cats=['A','B',...] (2–4), G.items=[{t, c:kategoriya indeksi, e?}] */
-function p12guruh(){clearInterval(timer);document.onkeydown=p12enter;var cats=G.cats,BC=['#E9B44C','#2BD4B4','#A78BFA','#5AB8F0'],sel=null,checked=false,n=G.items.length;
+function p12guruh(){clearInterval(timer);document.onkeydown=p12enter;var cats=G.cats,BC=['#E9B44C','#2BD4B4','#A19C93','#B2AEA7'],sel=null,checked=false,n=G.items.length;
  p12head('Kartalarni guruhlarga joylang',G.title);var pool=el('div','p12-pool');pin.appendChild(pool);var gs=el('div','p12-gs');pin.appendChild(gs);
  var bx=cats.map(function(c,k){var g=el('div','p12-g');g.style.setProperty('--bc',BC[k%4]);var h=p12b('p12-gh',c,function(){to(k)});h.setAttribute('aria-label',c+' guruhiga joylash');var z=el('div','p12-gz');g.appendChild(h);g.appendChild(z);g.z=z;
   g.onclick=function(e){if(e.target===g||e.target===z)to(k)};gs.appendChild(g);return g});

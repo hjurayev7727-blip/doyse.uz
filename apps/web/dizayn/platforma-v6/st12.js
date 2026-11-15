@@ -11,8 +11,8 @@ const post12=(id,c,w)=>`<span class="cv12 pp12" style="--c:${c}"><b class="pw12"
 
 /* ----- 1. Banner-karusel: 4 slayd, strelkalar, 7 s da o'zi suriladi (harakat kamaytirilganda — yo'q) ----- */
 const BN12=[['aplus','#/abituriyent','A+ · Milliy sertifikat','10 ta rasmiy variant, kunlik reja va reyting','#F5B400','Milliy<br>sertifikat'],
- ['seminar','#/ustoz','Jonli seminar','Doska, QR va jurnal — 1 oynada','#3B82F6','Jonli<br>seminar'],
- ['akademiya','#/ekspert','Akademiya','Ekspert yuristlar uchun amaliy kurslar','#A855F7','Akademiya'],
+ ['seminar','#/ustoz','Jonli seminar','Doska, QR va jurnal — 1 oynada','#D9D4CB','Jonli<br>seminar'],
+ ['akademiya','#/ekspert','Akademiya','Ekspert yuristlar uchun amaliy kurslar','#F28B9C','Akademiya'],
  ['duel','#/duel','Duel','Kursdoshingiz bilan bir xil savollarda','#EF4444','Duel']];
 const banner12=()=>`<section class="sc3 bn12 rv2" aria-roledescription="karusel" aria-label="Asosiy yo‘nalishlar"><div class="bt12" tabindex="0">${BN12.map(([id,u,h,p,c,w],i)=>
  `<a class="bs12" href="${u}" aria-label="${h} (${i+1}/${BN12.length})">${post12(id,c,w)}<span class="bx12"><b>${h}</b><small>${p}</small></span></a>`).join('')}</div>`+

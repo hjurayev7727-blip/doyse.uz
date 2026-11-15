@@ -15,7 +15,7 @@ export default async function UstozLayout({ children }: { children: React.ReactN
   return (
     <div className="flex flex-1 bg-bg">
       <ModeMark mode="ustoz" />
-      <aside className="sticky top-0 hidden h-dvh w-64 shrink-0 flex-col px-4 py-5 lg:flex" style={{ background: "linear-gradient(160deg, #0b3d38, #0b1f3a)" }}>
+      <aside className="sticky top-0 hidden h-dvh w-64 shrink-0 flex-col px-4 py-5 lg:flex" style={{ background: "linear-gradient(160deg, #0b3d38, #201f1c)" }}>
         <div className="px-2 pb-5"><Logo href="/ustoz" /></div>
         <div className="mb-5"><ModeSwitch mode="ustoz" modes={shown} dark /></div>
         <Suspense><UstozSideNav /></Suspense>

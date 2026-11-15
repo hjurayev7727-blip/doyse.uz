@@ -8,7 +8,7 @@ window.O3Games = Object.assign(window.O3Games || {}, (() => {
   const me = (X, mood) => `<span class="g4d-me">${X.per(mood, 96, 1)}</span>`;
   const setMe = (X, mood) => { const m = one(X, '.g4d-me'); if (m) m.innerHTML = X.per(mood, 96, 1); };
   const svg = (cls, vb, inner) => `<svg class="${cls}" viewBox="${vb}" aria-hidden="true">${inner}</svg>`;
-  const INK = 'stroke="#0B1B3A" stroke-linecap="round" stroke-linejoin="round"';
+  const INK = 'stroke="#1D1C19" stroke-linecap="round" stroke-linejoin="round"';
 
   /* ---------- hang: So‘z top — tarozi har xatoda og'adi, 6 qalqon ---------- */
   const AB = 'A B D E F G H I J K L M N O P Q R S T U V X Y Z O‘ G‘'.split(' ');

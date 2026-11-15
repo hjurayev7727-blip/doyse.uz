@@ -16,7 +16,7 @@ export function PremiumBadge({ until }: { until: string | null }) {
 export function FirstStepCard({ action, answered = null, total = 12 }: { action: () => Promise<void>; answered?: number | null; total?: number }) {
   return (
     <form action={action}>
-      <button className="bg-royal relative w-full overflow-hidden rounded-[22px] border border-gold/50 p-5 text-left text-white shadow-[0_18px_40px_-24px_rgba(0,22,51,.9)]">
+      <button className="bg-royal relative w-full overflow-hidden rounded-[22px] border border-gold/50 p-5 text-left text-white shadow-[0_18px_40px_-24px_rgba(23,22,20,.9)]">
         <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[.14em] text-gold-2"><Stethoscope size={14} aria-hidden /> Birinchi qadam</p>
         <p className="mt-2 text-xl font-extrabold leading-snug">{answered != null ? `Diagnostika: ${answered} / ${total} — oxirigacha yeching` : "Darajangizni 7 daqiqada bilib oling"}</p>
         <p className="mt-1 text-sm text-slate-300">{answered != null ? "Javoblar saqlangan — qolgan joyidan davom etasiz. Tugagach zaif mavzularingiz va shaxsiy reja chiqadi." : "12 savol, 5 ta sohadan. Natijaga qarab imtihongacha shaxsiy reja tuziladi."}</p>

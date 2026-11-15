@@ -8,7 +8,7 @@ if(DKM){const st=document.createElement('style');st.textContent=
  'body.dkm #lobby button,body.dkm #liveWrap button,body.dkm #stageWrap button,body.dkm #voteWrap button,body.dkm #finalWrap button,body.dkm #lobby .pill,body.dkm #lobPlan .btn{display:none!important}'+
  'body.dkm .wrap{padding-top:14px}body.dkm #finStudents{display:none}'+
  'body.dkm [onclick^="kick"],body.dkm [onclick^="unkick"],body.dkm [onclick^="reqOk"],body.dkm [onclick^="reqNo"],body.dkm #lobPend{display:none!important}body.dkm .wrap [onclick]{pointer-events:none}'+
- '#dkWait{position:fixed;inset:0;z-index:200;background:#0B1530;color:#fff;display:flex;align-items:center;justify-content:center;font:800 22px Inter,system-ui;letter-spacing:1px}';
+ '#dkWait{position:fixed;inset:0;z-index:200;background:#171614;color:#fff;display:flex;align-items:center;justify-content:center;font:800 22px Inter,system-ui;letter-spacing:1px}';
  document.head.appendChild(st);
  document.addEventListener('DOMContentLoaded',()=>{document.body.classList.add('dkm');const w=document.createElement('div');w.id='dkWait';w.textContent='Seminar yuklanmoqda…';document.body.appendChild(w)});
 }

@@ -2,7 +2,7 @@
    Imzo boshqa modullar bilan bir xil: window.O3Games[kalit](X, D, fin, n). Savol paneli — X.mini (ball va seriya X.hit orqali),
    taymerlar — faqat X.later / X.tick. Grafika — inline SVG + oyin4g_e.css (hamma klass g4e-). */
 window.O3Games = Object.assign(window.O3Games || {}, (() => {
-const INK = '#0B1B3A';
+const INK = '#1D1C19';
 const svg = (vb, inner, c = '') => `<svg class="${c}" viewBox="${vb}" aria-hidden="true">${inner}</svg>`;
 const ol = w => `stroke="${INK}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`;
 // sahna tepada, savol pastda (A to'plam qolipi bilan bir xil)
@@ -25,7 +25,7 @@ function snake(n, W) {
 const ends = (shape, r) => (shape === 'I' ? [1 + r, 3 + r] : [1 + r, 2 + r]).map(x => x % 4).sort().join();
 const ROAD = d => `<path d="${d}" fill="none" stroke="${INK}" stroke-width="46"/><path d="${d}" fill="none" stroke="#E9D3A6" stroke-width="36"/><path d="${d}" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="10 9"/>`;
 const PIECE = { I: svg('0 0 100 100', ROAD('M0 50H100'), 'g4e-pc'), L: svg('0 0 100 100', ROAD('M100 50A50 50 0 0 0 50 100'), 'g4e-pc') };
-const BADGE = ['#E5484D', '#F97316', '#A855F7', '#3B82F6', '#1E9E57'];
+const BADGE = ['#E5484D', '#F97316', '#F28B9C', '#D9D4CB', '#1E9E57'];
 function yol(X, D, fin, n) {
   n = Math.max(3, n); const W = n <= 8 ? 4 : n <= 15 ? 5 : 6, R = Math.ceil(n / W), C = snake(n, W);
   const stn = new Map(STN.slice(0, Math.min(5, n)).map((s, k, a) => [Math.round(k * (n - 1) / Math.max(1, a.length - 1)), k]));
@@ -70,19 +70,19 @@ const CRIMES = ['Oʻgʻrilik', 'Firibgarlik', 'Pora olish', 'Qasddan badanga shi
 const BOARD = `<rect width="300" height="200" fill="#C99A62"/><g fill="#B5874F">${Array.from({ length: 24 }, (_, i) => `<circle cx="${(i * 53) % 300}" cy="${(i * 37) % 200}" r="2.4"/>`).join('')}</g>`;
 const PIN = (x, y) => `<circle cx="${x}" cy="${y}" r="7" fill="#E5484D" ${ol(3)}/>`;
 const CASES = [
-  { a: 'Oʻgʻrilik', art: `${BOARD}<rect x="70" y="40" width="120" height="130" rx="10" fill="#9AA5B8" ${ol(5)}/><rect x="84" y="54" width="92" height="102" rx="6" fill="#2A3346" ${ol(4)}/>` +
-    `<path d="M190 52l60 -14v140l-60 -8z" fill="#C9CFDA" ${ol(5)}/><circle cx="232" cy="108" r="13" fill="#F5B400" ${ol(4)}/><path d="M226 102l12 12M238 102l-12 12" ${ol(3)}/>` +
+  { a: 'Oʻgʻrilik', art: `${BOARD}<rect x="70" y="40" width="120" height="130" rx="10" fill="#A8A49B" ${ol(5)}/><rect x="84" y="54" width="92" height="102" rx="6" fill="#35332E" ${ol(4)}/>` +
+    `<path d="M190 52l60 -14v140l-60 -8z" fill="#D1CECA" ${ol(5)}/><circle cx="232" cy="108" r="13" fill="#F5B400" ${ol(4)}/><path d="M226 102l12 12M238 102l-12 12" ${ol(3)}/>` +
     `<path d="M40 150l40 -18 10 22-40 18z" fill="#57C26A" ${ol(4)}/><path d="M48 160l34-15" ${ol(2)}/><path d="M28 182l38-12 6 16-38 12z" fill="#57C26A" ${ol(4)}/>${PIN(130, 26)}` },
-  { a: 'Firibgarlik', art: `${BOARD}<path d="M60 20h150l20 20v150H60z" fill="#FFF6DE" ${ol(5)}/><path d="M80 52h110M80 72h120M80 92h100M80 112h115" stroke="#9AA5B8" stroke-width="6" stroke-linecap="round"/>` +
-    `<path d="M88 150q12-22 22 0t22 0 22-6" fill="none" stroke="#3B82F6" stroke-width="5" stroke-linecap="round"/><circle cx="200" cy="150" r="34" fill="rgba(255,255,255,.35)" ${ol(6)}/><path d="M224 174l40 26" ${ol(10)}/>` +
+  { a: 'Firibgarlik', art: `${BOARD}<path d="M60 20h150l20 20v150H60z" fill="#FFF6DE" ${ol(5)}/><path d="M80 52h110M80 72h120M80 92h100M80 112h115" stroke="#A8A49B" stroke-width="6" stroke-linecap="round"/>` +
+    `<path d="M88 150q12-22 22 0t22 0 22-6" fill="none" stroke="#D9D4CB" stroke-width="5" stroke-linecap="round"/><circle cx="200" cy="150" r="34" fill="rgba(255,255,255,.35)" ${ol(6)}/><path d="M224 174l40 26" ${ol(10)}/>` +
     `<path d="M192 140q8-10 16 0M196 160h8" stroke="#E5484D" stroke-width="5" stroke-linecap="round"/>${PIN(135, 20)}` },
   { a: 'Pora olish', art: `${BOARD}<path d="M50 70h200v110H50z" fill="#F3E2BD" ${ol(5)}/><path d="M50 70l100 62 100-62" fill="none" ${ol(5)}/>` +
     `<rect x="90" y="30" width="120" height="58" rx="6" fill="#57C26A" ${ol(4)}/><circle cx="150" cy="59" r="15" fill="#3FAE57" ${ol(3)}/><rect x="104" y="20" width="120" height="58" rx="6" fill="#6FD27A" ${ol(4)} transform="rotate(8 164 49)"/>` +
     `<circle cx="214" cy="150" r="22" fill="#E5484D" ${ol(4)}/><path d="M204 150h20" stroke="#fff" stroke-width="5" stroke-linecap="round"/>${PIN(60, 64)}` },
   { a: 'Qasddan badanga shikast yetkazish', art: `${BOARD}<rect x="40" y="30" width="220" height="140" rx="12" fill="#F2F0EC" ${ol(5)}/>` +
-    `<path d="M70 140l110-70" stroke="#C9CFDA" stroke-width="16" stroke-linecap="round"/><path d="M70 140l110-70" ${ol(4)}/><path d="M180 70l36-24" stroke="#8B5E34" stroke-width="18" stroke-linecap="round"/>` +
+    `<path d="M70 140l110-70" stroke="#D1CECA" stroke-width="16" stroke-linecap="round"/><path d="M70 140l110-70" ${ol(4)}/><path d="M180 70l36-24" stroke="#8B5E34" stroke-width="18" stroke-linecap="round"/>` +
     `<g fill="#B4231B">${[[110, 150, 9], [134, 158, 6], [96, 120, 5], [214, 126, 8], [230, 140, 5]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}</g>` +
-    `<g fill="none" stroke="#5B6B8C" stroke-width="3">${[8, 14, 20, 26].map(r => `<ellipse cx="226" cy="74" rx="${r}" ry="${r * 1.25}"/>`).join('')}</g>${PIN(150, 30)}` }
+    `<g fill="none" stroke="#6F6A61" stroke-width="3">${[8, 14, 20, 26].map(r => `<ellipse cx="226" cy="74" rx="${r}" ry="${r * 1.25}"/>`).join('')}</g>${PIN(150, 30)}` }
 ];
 function dalil(X, D, fin, n) {
   n = Math.max(2, n); const T = n >= 10 ? 16 : 9, side = Math.sqrt(T), K = CASES[X.rnd(0, CASES.length - 1)];
@@ -120,7 +120,7 @@ function dalil(X, D, fin, n) {
 }
 
 /* ---------- Kodekslar minorasi: to'g'ri javob — kitob ilgakda tebranadi, vaqtini topib tashlaysiz; qiyshiq tushsa minora qulaydi ---------- */
-const BOOK = [['JK', '#B4231B'], ['FK', '#3B82F6'], ['MK', '#F97316'], ['KH', '#8B5CF6'], ['OK', '#1E9E57'], ['SK', '#0E9F9A']];
+const BOOK = [['JK', '#B4231B'], ['FK', '#D9D4CB'], ['MK', '#F97316'], ['KH', '#807B6F'], ['OK', '#1E9E57'], ['SK', '#0E9F9A']];
 const bookEl = (k, off) => `<i class="g4e-bk" style="--c:${BOOK[k % 6][1]};--o:${off}"><b>${BOOK[k % 6][0]}</b></i>`;
 const SCALE = () => window.O3Art.prop.scales('g4e-crown');
 function kodeks(X, D, fin, n) {

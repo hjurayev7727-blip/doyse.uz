@@ -21,7 +21,7 @@ function nums2(){const N=STATS.n||{},dz=TP.filter(t=>OPENF.indexOf(t.fan)>=0),mq
  if(N.talaba)A.push([N.talaba,'talaba o‘qimoqda']);if(N.javob)A.push([N.javob,'javob berilgan']);if(dz.length)A.push([dz.length,'ochiq doyse']);if(mq)A.push([mq,'mashq']);
  return A.length>1?`<section class="sc2"><div class="nm2 gl2 rv2">${A.map(([v,l])=>`<div><b data-n2="${v}">0</b><span>${l}</span></div>`).join('')}</div></section>`:''}
 
-function secs2(){return `<section class="sc2"><div class="sg2">${[['#/dars','Dars','Seminar, fanlar va mashqlar',I2.sem,'#F5B400'],['#/kurs','Kurs','Akademiya — amaliy kurslar',I2.kurs,'#3B82F6'],['#/aplus','A+','Milliy sertifikat tayyorlovi',I2.ap,'#A855F7']]
+function secs2(){return `<section class="sc2"><div class="sg2">${[['#/dars','Dars','Seminar, fanlar va mashqlar',I2.sem,'#F5B400'],['#/kurs','Kurs','Akademiya — amaliy kurslar',I2.kurs,'#D9D4CB'],['#/aplus','A+','Milliy sertifikat tayyorlovi',I2.ap,'#F28B9C']]
  .map(([u,n,d,i,c])=>`<a class="sk2 gl2 tl2 rv2" href="${u}" style="--c:${c}"><span class="si2">${ic2(i,22)}</span><b>${n}</b><small>${d}</small><span class="ar2">${ic2(I2.go,16)}</span></a>`).join('')}</div></section>`}
 
 function fans2(){const F=STATS.fans||[];if(!F.length)return '';
