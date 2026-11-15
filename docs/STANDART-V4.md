@@ -35,8 +35,8 @@ talabi (rasmli sahna, mavzu kartasida muqova, o‘yinga sayt banneri) BEKOR; «t
   Tarkibni yig‘, Tergovchi stoli, E’tiroz!), arena fanlarining alohida o‘yinlari (`games.js fg.*`), eski o‘yin karuseli (v33.js:381);
   birlashadi — Xato kitobi → Aqlli mashq ichida, Imtihon variantlari → Fan imtihoni ichida; nom — Kartochka → Kartochkalar.
   Qoladi — Aqlli mashq, Diagnostika, Fan imtihoni, Kartochkalar, Kun testi; Duel, Blits, Juftlash, Tasnif va O‘yinlar v3 mexanikalari.
-  EGASI TASDIG‘I KERAK: mavzu ichidagi Darslik testi, Moslashtirish va 5 bosqich (Blits/Brifing/Ekspertiza/Kartoteka/Verdikt) saytning
-  talaba qismida yo‘q, lekin Mini App’ning asosiy sinov tizimi.
+  ISTISNO (egasi, 16.11: «qolsin»): mavzu ichidagi Darslik testi, Moslashtirish va 5 bosqich (Blits/Brifing/Ekspertiza/Kartoteka/Verdikt)
+  saytning talaba qismida yo‘q bo‘lsa ham QOLADI — Mini App’ning asosiy sinov tizimi.
 - **Profil:** ism/liga/medal/statistika · Premium · Sozlamalar · Ko‘rish rejimi (faqat admin).
 - **Takror qoidasi:** har narsa bitta joyda; Bosh sahifa — istisno (vazifa, seriya, serial u yerda takrorlanishi mumkin).
 
