@@ -26,7 +26,12 @@ export class Store {
   async load(keys) {       // bir nechta kalitni bitta so'rovda o'qish
     const need = keys.filter(k => !this.cache.has(k));
     if (!need.length) return;
-    const { results } = await this.db.prepare(`SELECT k, v FROM kv WHERE k IN (${need.map(() => '?').join(',')})`).bind(...need).all();
+    // 15.11: D1 bitta so'rovda 100 tadan ortiq parametr qabul qilmaydi («too many SQL variables») — 90 talik bo'laklar
+    const results = [];
+    for (let i = 0; i < need.length; i += 90) {
+      const part = need.slice(i, i + 90);
+      results.push(...(await this.db.prepare(`SELECT k, v FROM kv WHERE k IN (${part.map(() => '?').join(',')})`).bind(...part).all()).results);
+    }
     need.forEach(k => this.cache.set(k, undefined));
     for (const r of results) this.put(r.k, r.v);
   }
