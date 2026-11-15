@@ -74,25 +74,25 @@ export default async function MockResult({ params }: PageProps<"/app/imtihon/[id
           ⚠️ Test vaqtida ilovadan {a.leaves} marta chiqilgan{a.flagged ? " — natija shubhali deb belgilandi" : ""}.
         </p>
       )}
-      <section className="bg-hero rounded-[22px] px-6 py-8 text-center text-white">
-        <p className="eyebrow text-gold-2!">{title}</p>
-        <p className="mt-3 font-display text-[80px] font-bold leading-none text-gold-2">{a.grade ?? "—"}</p>
-        <p className="mt-3 text-lg tabular-nums">
-          <b>{scaled}</b> <span className="text-slate-300">/ {scaleMax} ball · {a.correct_count} / {a.plan.length} topshiriq · {minutes} daqiqa</span>
-        </p>
-        <ol className="mx-auto mt-5 grid max-w-md grid-cols-6 gap-1.5 text-xs">
-          {grades.map((g) => (
-            <li key={g.grade} className={`rounded-lg py-1.5 font-semibold ${a.grade === g.grade ? "bg-gold-grad text-navy" : "bg-white/10 text-slate-300"}`}>
-              {g.grade}
-              <span className="block font-normal opacity-80">{g.min}</span>
-            </li>
-          ))}
-        </ol>
-        <p className="mt-4 text-sm text-slate-300">
+      {/* v8 (16.11 prototip): sinov natijasi — milliy sertifikat varag'i */}
+      <div className="P" data-lg="off">
+        <div className="cert">
+          <span className="seal" aria-hidden>🏅</span>
+          <span className="k">Milliy sertifikat · sinov natijasi</span>
+          <h4>{profile.full_name || "Talaba"}</h4>
+          <span className="sm" style={{ color: "#6A5A30" }}>Huquq fani · {title.replace(" natijasi", "")}</span>
+          <span className="k" style={{ marginTop: 6 }}>Taxminiy daraja</span>
+          <div className="gr">{a.grade ?? "—"}</div>
+          <div className="ln2"><span>Ball: {scaled}/{scaleMax}</span><span>{a.correct_count}/{a.plan.length} topshiriq</span><span>{minutes} daqiqa</span><span>{new Date(a.finished_at).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent" })}</span></div>
+        </div>
+        <div className="row" style={{ justifyContent: "center", gap: 6, flexWrap: "wrap" }}>
+          {grades.map((g) => <span key={g.grade} className="pill" style={a.grade === g.grade ? { background: "#F5B400", borderColor: "#C98F00" } : undefined}>{g.grade} · {g.min}</span>)}
+        </div>
+        <p className="sm" style={{ textAlign: "center", margin: 0 }}>
           {a.grade ? `${a.grade} daraja.` : "Sertifikat darajasiga (C — 46 ball) hali yetmadi."}
           {next && ` ${next.grade} uchun yana ${Math.round((next.min - scaled) * 10) / 10} ball kerak.`}
         </p>
-      </section>
+      </div>
 
       {!a.flagged && <RefNudge kind="mock" refId={a.id} label="Ballimni do‘stlarga yuborish" />}
 

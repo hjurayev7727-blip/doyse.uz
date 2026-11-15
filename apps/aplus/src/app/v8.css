@@ -265,3 +265,4 @@ html[data-s="2"] .P .gate{border-bottom-width:0;box-shadow:var(--p-sh)}
 /* v8: pastki tab-panel — faol tab sariq kapsula (prototip) */
 html .A.tab a.on .icw{background:#F5B400;border-color:#C98F00;color:#1B1A17}
 html .A.tab a.on{color:#1B1A17}
+.v8-coin{display:inline-flex;align-items:center;gap:3px;font-weight:800;font-size:13px;padding:5px 9px;border-radius:999px;background:#FFF1C2;border:1.5px solid #E8C46A;color:#1B1A17;margin-right:6px;white-space:nowrap}

@@ -13,6 +13,10 @@ import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { profileCode, projectRows, type Projects } from "@/lib/loyihalar";
 import { loadLeague } from "@/lib/league";
 import { serverNow } from "@/lib/dates";
+import { friendCode, friendsOf } from "@/lib/social";
+import { isWallet, walletOf } from "@/lib/doyse-wallet";
+import { startAppLink } from "@/lib/telegram";
+import { FriendsCard, ShopCard } from "@/components/v8/social";
 import { Loyihalar, ProfileId } from "./loyihalar";
 
 export const metadata: Metadata = { title: "Profil" };
@@ -41,6 +45,10 @@ export default async function ProfilePage({ searchParams }: PageProps<"/app/prof
     supabase.from("daily_usage").select("day, questions").eq("user_id", profile.id).gte("day", since).returns<{ day: string; questions: number }[]>(),
     loadLeague(supabase),
   ]);
+  const [friends, code, wallet] = await Promise.all([
+    friendsOf(profile.id).catch(() => []), friendCode(profile.id).catch(() => null), walletOf(profile.telegram_id).catch(() => null),
+  ]);
+  const coins = isWallet(wallet) ? wallet.coin : null;
   const perDay = new Map((usage ?? []).map((u) => [u.day, Number(u.questions)]));
   const today0 = Date.parse(new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Tashkent" }));
   const heat = Array.from({ length: 84 }, (_, i) => perDay.get(new Date(today0 - (83 - i) * 86_400_000).toISOString().slice(0, 10)) ?? 0);
@@ -64,12 +72,15 @@ export default async function ProfilePage({ searchParams }: PageProps<"/app/prof
   const bot = env().NEXT_PUBLIC_TELEGRAM_BOT_USERNAME;
 
   return (
-    <ProfilView hub={hub && <>
+    <ProfilView social={<>
+      {code && <FriendsCard friends={friends} inviteUrl={startAppLink(env().NEXT_PUBLIC_TELEGRAM_BOT_USERNAME ?? "aplushuquq_bot", `f_${code}`)} />}
+      <ShopCard coins={coins} />
+    </>} hub={hub && <>
       {hub.profile_no != null && <ProfileId no={hub.profile_no} />}
       <Loyihalar rows={projectRows(hub, "aplus")} />
     </>} d={{
       name: profile.full_name, premium: Boolean(premium),
-      heat, tier: league.kind === "fallback" ? 0 : league.tier, idText: hub?.profile_no != null ? profileCode(hub.profile_no) : null,
+      frame: isWallet(wallet) && wallet.own.includes("fr_oltin"), heat, tier: league.kind === "fallback" ? 0 : league.tier, idText: hub?.profile_no != null ? profileCode(hub.profile_no) : null,
       premiumText: premium ? (until ? `${new Date(until as string).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" })}gacha` : "guruh orqali") : "Bepul tarif",
       answered, accuracy: answered ? Math.round((correctN / answered) * 100) : null,
       bestStreak: Math.max(profile.streak_best ?? 0, profile.streak_days ?? 0),

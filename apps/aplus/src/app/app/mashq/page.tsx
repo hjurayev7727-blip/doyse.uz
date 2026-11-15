@@ -26,7 +26,7 @@ export default async function PracticeCatalog({ searchParams }: PageProps<"/app/
 
   const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Tashkent" });
   const dayStart = new Date(`${today}T00:00:00+05:00`).toISOString();
-  const [{ data: topics }, { data: counts }, { data: progress }, { data: skills }, { data: premium }, { data: due }, { data: usage }, { data: daily }, { count: blitzToday }, { data: variants }, { data: mocks }] = await Promise.all([
+  const [{ data: topics }, { data: counts }, { data: progress }, { data: skills }, { data: premium }, { data: due }, { data: usage }, { data: daily }, { count: blitzToday }, { data: variants }, { data: mocks }, { data: unlocks }] = await Promise.all([
     supabase.from("topics").select("id, parent_id, slug, title, sort, document_id").order("sort").returns<Topic[]>(),
     topicQuestionCounts().then((data) => ({ data })),
     supabase.rpc("my_topic_progress"),
@@ -40,7 +40,9 @@ export default async function PracticeCatalog({ searchParams }: PageProps<"/app/
     supabase.from("mock_variants").select("number, is_free").order("number").returns<{ number: number; is_free: boolean }[]>(),
     supabase.from("attempts").select("mock_variants(number)").eq("user_id", userId).eq("mode", "mock").not("finished_at", "is", null).limit(100)
       .returns<{ mock_variants: { number: number } | null }[]>(),
+    supabase.from("variant_unlocks").select("number").eq("user_id", userId).returns<{ number: number }[]>(),
   ]);
+  const unlocked = new Set((unlocks ?? []).map((u) => u.number));
   const isPrem = Boolean(premium);
   const total = new Map(((counts ?? []) as { topic_id: number; total: number }[]).map((c) => [c.topic_id, Number(c.total)]));
   const prog = new Map(((progress ?? []) as { topic_id: number; answered: number; correct: number }[]).map((p) => [p.topic_id, { answered: Number(p.answered), correct: Number(p.correct) }]));
@@ -84,7 +86,7 @@ export default async function PracticeCatalog({ searchParams }: PageProps<"/app/
         diagnosticDone: Boolean(profile.diagnostic_at),
         dailyResult: daily?.finished_at ? `${daily.correct_count ?? 0}/${daily.question_ids.length}` : null,
         blitzLeft: isPrem ? null : (blitzToday ?? 0) > 0 ? 0 : 1,
-        variants: (variants ?? []).map((v) => ({ number: v.number, solved: solved.has(v.number), locked: !isPrem && !v.is_free })),
+        variants: (variants ?? []).map((v) => ({ number: v.number, solved: solved.has(v.number), locked: !isPrem && !v.is_free && !unlocked.has(v.number) })),
         dots: modules.flatMap((m) => m.topics.map((t) => (t.answered ? Math.round((t.correct / t.answered) * 100) : null))),
         notice: ERRORS[String(sp.xato ?? "")] ?? null,
       }} />

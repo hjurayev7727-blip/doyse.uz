@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { notFound, redirect } from "next/navigation";
 import { z } from "zod";
 import { ReviewList, type ReviewAnswer } from "@/components/question/review-list";
@@ -49,6 +50,10 @@ export default async function PracticeResult({ params, searchParams }: PageProps
     ? await supabase.from("topics").select("id, title").in("id", topicIds).returns<{ id: number; title: string }[]>()
     : { data: [] as { id: number; title: string }[] };
 
+  // v8: duel urinishi — duel sahifasiga havola
+  const duelId = attempt.label === "duel"
+    ? (await createSupabaseAdmin().from("duels").select("id").or(`c_attempt.eq.${id},o_attempt.eq.${id}`).maybeSingle<{ id: string }>()).data?.id ?? null
+    : null;
   const ch = premium ? null : await channelStatus(profile.id, profile.telegram_id).catch(() => null);
   const total = ids.length;
   const correct = attempt.correct_count ?? 0;
@@ -93,6 +98,7 @@ export default async function PracticeResult({ params, searchParams }: PageProps
         </Link>
       )}
 
+      {duelId && <Link href={`/app/duel/${duelId}`} className="btn-gold w-full">⚔️ Duel natijasi</Link>}
       <h2 className="text-lg font-bold tracking-tight">Savollar tahlili</h2>
       <ReviewList ids={ids} answers={answers ?? []} script={scriptOf(profile)} />
     </div>

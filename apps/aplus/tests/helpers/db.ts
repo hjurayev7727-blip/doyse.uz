@@ -18,7 +18,7 @@ export async function createTestDb(opts: { seed?: boolean; bundle?: boolean } = 
       $$ select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid $$;
     grant usage on schema public to anon, authenticated;
   `);
-  for (const f of readdirSync(join(root, "supabase/migrations")).sort()) {
+  for (const f of readdirSync(join(root, "supabase/migrations")).filter((x) => x.endsWith(".sql")).sort()) {
     await db.exec(readFileSync(join(root, "supabase/migrations", f), "utf8"));
   }
   if (opts.seed ?? true) await db.exec(readFileSync(join(root, "supabase/seed.sql"), "utf8"));

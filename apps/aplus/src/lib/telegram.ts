@@ -109,6 +109,11 @@ export function startAppPath(param: string | null | undefined): string | null {
   if (t) return `/api/topshiriq?id=${t[1]}`;
   const q = /^q_([a-f0-9]{6,32})$/.exec(param);
   if (q) return `/api/guruh/qoshil?kod=${q[1]}`;
+  // v8 (16.11): duel chaqiruvi va do'stlik taklifi
+  const duel = /^d_([a-f0-9]{32})$/.exec(param);
+  if (duel) return `/app/duel/${duel[1].replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/, "$1-$2-$3-$4-$5")}`;
+  const dost = /^f_([a-z0-9]{8})$/.exec(param);
+  if (dost) return `/app/dost/${dost[1]}`;
   const promo = /^p_([A-Z0-9][A-Z0-9_-]{2,31})$/.exec(param);
   if (promo) return `/app/premium?kod=${promo[1]}`;
   // Kanal postlari: format/variant — sinov imtihoniga, mavzu/savol postlari — mashqqa (bot CHANNEL_INTENTS bilan bir xil)

@@ -33,6 +33,14 @@ type Props = {
   demo?: { pick: number; result: SubmitResult; combo: number };
 };
 
+const JOKER_ERR: Record<string, string> = {
+  coins: "Tanga yetmaydi — to‘g‘ri javoblar tanga beradi.",
+  nopk: "Tanga DOYSE profilingizda: @doyse_uz_bot ni bir marta oching.",
+  off: "Bu joker endi tanga bilan — tanga hozircha ishlamayapti.",
+  net: "DOYSE bilan aloqa yo‘q — birozdan keyin urinib ko‘ring.",
+  arg: "Bu savolga joker ishlamaydi.",
+};
+
 const REASON_TEXT: Record<string, string> = {
   finished: "Bu mashq allaqachon yakunlangan.",
   duplicate: "Bu savolga javob berilgan.",
@@ -56,8 +64,10 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
   const [outcome, setOutcome] = useState<Record<number, boolean>>({});
   const [gone, setGone] = useState<Record<number, number[]>>({});
   const [hint, setHint] = useState<Record<number, string>>({});
-  const [used50, setUsed50] = useState(false);
-  const [usedM, setUsedM] = useState(false);
+  // jokerlar: birinchisi bepul, keyingisi tangaga (narx serverdan); jkMsg — tanga yetmasa va h.k.
+  const [price50, setPrice50] = useState(0);
+  const [priceM, setPriceM] = useState(0);
+  const [jkMsg, setJkMsg] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
   const shownAt = useRef(0);
   // Sekin internet: javob 10 soniyadan ko'p kutilsa — ogohlantirish
@@ -225,12 +235,25 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
           paper={`Ish varag‘i · № ${Math.min(pos + 1, questions.length)}`} gone={gone[q.id]} />
       </div>
       {hint[q.id] && !ok && <p className="v8-hint">📖 Modda: {hint[q.id]}</p>}
+      {jkMsg && !ok && <p className="v8-hint" role="status">{jkMsg}</p>}
       {!ok && !timedOut && !dars && !secondsPerQuestion && !demo && (
         <div className="v8-jk">
-          <button type="button" disabled={used50 || pending || !["single", "fill_blank", "case"].includes(q.type)}
-            onClick={() => startTransition(async () => { const g = await jokerFifty(attemptId, q.id); if (g.length) { setUsed50(true); setGone((x) => ({ ...x, [q.id]: g })); if (response && "index" in response && g.includes(response.index)) setResponse(null); } })}>✂️ 50/50</button>
-          <button type="button" disabled={usedM || pending}
-            onClick={() => startTransition(async () => { const h = await jokerSource(attemptId, q.id); if (h) { setUsedM(true); setHint((x) => ({ ...x, [q.id]: h })); } })}>📖 Modda</button>
+          <button type="button" disabled={pending || Boolean(gone[q.id]) || !["single", "fill_blank", "case"].includes(q.type)}
+            onClick={() => startTransition(async () => {
+              const r = await jokerFifty(attemptId, q.id);
+              if (r.err) return setJkMsg(JOKER_ERR[r.err] ?? "Joker ishlamadi.");
+              setJkMsg(null); setPrice50(r.next);
+              const g = r.gone ?? [];
+              setGone((x) => ({ ...x, [q.id]: g }));
+              if (response && "index" in response && g.includes(response.index)) setResponse(null);
+            })}>✂️ 50/50{price50 ? ` · 🪙${price50}` : " · bepul"}</button>
+          <button type="button" disabled={pending || Boolean(hint[q.id])}
+            onClick={() => startTransition(async () => {
+              const r = await jokerSource(attemptId, q.id);
+              if (r.err || !r.hint) return setJkMsg(JOKER_ERR[r.err ?? "arg"] ?? "Joker ishlamadi.");
+              setJkMsg(null); setPriceM(r.next);
+              setHint((x) => ({ ...x, [q.id]: r.hint! }));
+            })}>📖 Modda{priceM ? ` · 🪙${priceM}` : " · bepul"}</button>
         </div>
       )}
 

@@ -108,3 +108,70 @@ export function CoursePoster() {
     </div>
   );
 }
+
+/** Davomat pasporti: guruhning so'nggi jonli quizlari — savollarning kamida yarmiga javob berilsa shtamp (avtomatik) */
+export function Passport({ group, days }: { group: string; days: { day: string; ok: boolean }[] }) {
+  const slots = Array.from({ length: 10 }, (_, i) => days.slice(-10)[i] ?? null);
+  const got = days.slice(-10).filter((d) => d.ok).length;
+  const COLS = ["#F0483C", "#2FB866", "#E8C46A", "#3D9BE9", "#E9568C"];
+  return (
+    <>
+      <div className="h2">Davomat pasporti <small>{got}/10 · jonli quizdan</small></div>
+      <div className="pass">
+        <span className="k">{group} · davomat pasporti</span>
+        <div className="slots">
+          {slots.map((s, i) => s?.ok
+            ? <span key={i} className="slot on" style={{ color: COLS[i % 5], borderColor: COLS[i % 5], transform: `rotate(${((i * 37) % 24) - 12}deg)` }}>✓<br />{s.day}</span>
+            : <span key={i} className="slot">{s ? `✕ ${s.day}` : i === 9 ? "🏅" : i + 1}</span>)}
+        </div>
+        <span className="sm" style={{ color: "#C9D3E0" }}>{days.length ? "Jonli quizda savollarning yarmiga javob bersangiz — shtamp." : "Birinchi jonli quizdan keyin shtamplar shu yerda chiqadi."}</span>
+      </div>
+    </>
+  );
+}
+
+/** Dars materiallari (kinoteka): o'tgan dars kunlari — mavzu va materiallar soni */
+export function Kinoteka({ items }: { items: { day: string; title: string; n: number }[] }) {
+  if (!items.length) return null;
+  const G = ["#2477BD,#3D9BE9", "#C22E24,#F0483C", "#BE3A6C,#E9568C", "#14897F,#1FB5A8", "#6A45AE,#8A63D2"];
+  return (
+    <>
+      <div className="h2">Dars materiallari <small>o‘tgan kunlar</small></div>
+      <div className="films">
+        {items.slice(0, 8).map((m, i) => (
+          <Link key={m.day} className="film" href="/app/dars/kunlar">
+            <span className="th" style={{ background: `linear-gradient(135deg,${G[i % G.length]})` }}>📘<em>{m.day}</em></span>
+            <b>{m.title}</b><span className="sm">{m.n ? `${m.n} ta material` : "topshiriqlar"}</span>
+          </Link>
+        ))}
+      </div>
+    </>
+  );
+}
+
+export type AskedQ = { id: number; name: string; body: string; answered: boolean; votes: number; mine: boolean; voted: boolean };
+
+/** Ustozga savol qutisi: savollar guruhning haftalik ovozli javobiga tushadi (care_questions); «menda ham» 👍 */
+export function QuestionBox({ items, ask, vote, note }: { items: AskedQ[]; ask: (fd: FormData) => Promise<void>; vote: (fd: FormData) => Promise<void>; note?: string | null }) {
+  return (
+    <>
+      <div className="h2" id="savol">Ustozga savol <small>haftalik ovozli javobda</small></div>
+      <div className="cd" style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+        {note && <p className="notice ok" role="status" style={{ margin: 0 }}>{note}</p>}
+        <form action={ask} style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+          <textarea name="body" required minLength={5} maxLength={800} placeholder="Savolingizni yozing…" aria-label="Ustozga savol"
+            style={{ font: "inherit", fontWeight: 700, fontSize: 14, minHeight: 62, borderRadius: 14, border: "1.5px solid var(--p-line)", background: "var(--p-bg)", padding: "9px 10px", color: "var(--p-ink)" }} />
+          <div className="row"><label className="sm" style={{ flex: 1, display: "flex", gap: 6, alignItems: "center" }}><input type="checkbox" name="anon" value="1" /> Anonim yuborish</label>
+            <button className="pbtn yl sm2" style={{ width: "auto" }}>Yuborish</button></div>
+        </form>
+        {items.map((q) => (
+          <div key={q.id} className="row" style={{ alignItems: "flex-start", borderTop: "1px solid var(--p-line)", paddingTop: 8 }}>
+            <form action={vote}><input type="hidden" name="id" value={q.id} />
+              <button className="pill" aria-pressed={q.voted} aria-label="Menda ham shu savol" disabled={q.mine}>👍 {q.votes}</button></form>
+            <span className="tx"><b style={{ fontSize: 13.5 }}>{q.body}</b><span className="sm">{q.mine ? "Siz" : q.name}{q.answered ? " · ✅ ustoz javob berdi" : " · javob kutilmoqda"}</span></span>
+          </div>
+        ))}
+      </div>
+    </>
+  );
+}

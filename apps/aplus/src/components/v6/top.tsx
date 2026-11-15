@@ -4,7 +4,7 @@ import { setScript } from "@/app/app/profil/actions";
 import { DoyseFolder } from "@/components/logo";
 
 /** Telefon: yuqori panel (v6g) — A'lobek ikonkasi + «Huquq» · lotin/kirill · yordam · bildirishnomalar */
-export function MobileTop({ script, framed = false, action = setScript }: { script: "latin" | "cyrillic"; framed?: boolean; action?: (fd: FormData) => Promise<void> }) {
+export function MobileTop({ script, framed = false, action = setScript, coins }: { script: "latin" | "cyrillic"; framed?: boolean; action?: (fd: FormData) => Promise<void>; coins?: number | null }) {
   return (
     <header className="v6-top lg:hidden" style={framed ? { borderTop: "4px solid var(--navy)" } : undefined}>
       <Link href="/app" aria-label="DOYSE — bosh sahifa" className="flex items-center gap-2">
@@ -12,6 +12,7 @@ export function MobileTop({ script, framed = false, action = setScript }: { scri
         <b className="hd-n">Doyse</b>
       </Link>
       <span className="sp" />
+      {coins != null && <Link href="/app/dokon" className="v8-coin" aria-label={`${coins} tanga — do‘kon`}>🪙 {coins}</Link>}
       <form action={action} data-no-translit className="scr2">
         <button name="script" value="latin" aria-pressed={script !== "cyrillic"}>Lot</button>
         <button name="script" value="cyrillic" aria-pressed={script === "cyrillic"}>Кир</button>

@@ -21,6 +21,8 @@ export type ProfilData = {
   heat?: number[];
   tier?: number;
   idText?: string | null;
+  /** v8 2-bosqich: DOYSE do'konidan oltin ramka */
+  frame?: boolean;
 };
 
 const HEX = [["#FFE3E6", "#E5394B"], ["#FF8A3D", "#C2530A"], ["#00D7EA", "#8E887D"], ["#FFF4CC", "#D9921A"], ["#ECEBE9", "#706C62"], ["#DDF7EA", "#0E9460"]];
@@ -38,7 +40,7 @@ export function Hex({ code, i, earned, size = 44 }: { code: string; i: number; e
 
 /** v8 Profil (16.11 prototip): talaba guvohnomasi, faollik (12 hafta), daraja o'lchagichi, liga zinapoyasi, nishonlar javoni,
  *  do'stlar va tanga do'koni (tez kunda), sozlamalar plitkalari va uslub. hub — Profil ID + «Mening loyihalarim». */
-export function ProfilView({ d, hub, children }: { d: ProfilData; hub?: ReactNode; children?: ReactNode }) {
+export function ProfilView({ d, hub, social, children }: { d: ProfilData; hub?: ReactNode; social?: ReactNode; children?: ReactNode }) {
   const earned = d.badges.filter((b) => b.earned).length;
   const tier = d.tier ?? 0;
   const heat = d.heat ?? [];
@@ -50,7 +52,7 @@ export function ProfilView({ d, hub, children }: { d: ProfilData; hub?: ReactNod
           front={<>
             <span className="k">DOYSE · A+ talaba guvohnomasi</span>
             <span className="row">
-              <span className={`av${d.premium ? " gf" : ""}`}>{(d.name || "?").trim().charAt(0).toUpperCase()}</span>
+              <span className={`av${d.premium || d.frame ? " gf" : ""}`}>{(d.name || "?").trim().charAt(0).toUpperCase()}</span>
               <span className="tx"><b style={{ fontFamily: "var(--p-fd)", fontSize: 20 }}>{d.name || "Profil"}</b>
                 <span className="sm" style={{ color: "#5A4A20" }}>{LIGA[tier]?.[0]} {LIGA[tier]?.[1]} liga · {d.premium ? `⭐ Premium · ${d.premiumText}` : "Bepul tarif"}</span>
                 {d.idText && <span className="sm" style={{ color: "#1B1A17", fontFamily: "ui-monospace,Menlo,monospace" }}>ID: {d.idText}</span>}</span>
@@ -96,10 +98,12 @@ export function ProfilView({ d, hub, children }: { d: ProfilData; hub?: ReactNod
             </div>
           ))}
         </div>
-        <div className="two">
-          <div className="cd mini is-soon"><span className="ic n" aria-hidden>🤝</span><b>Do‘stlar va Duel</b><span className="soon">tez kunda</span></div>
-          <div className="cd mini is-soon"><span className="ic y" aria-hidden>🪙</span><b>Tanga do‘koni</b><span className="soon">tez kunda</span></div>
-        </div>
+        {social ?? (
+          <div className="two">
+            <div className="cd mini is-soon"><span className="ic n" aria-hidden>🤝</span><b>Do‘stlar va Duel</b><span className="soon">tez kunda</span></div>
+            <div className="cd mini is-soon"><span className="ic y" aria-hidden>🪙</span><b>Tanga do‘koni</b><span className="soon">tez kunda</span></div>
+          </div>
+        )}
         <div className="h2">Sozlamalar</div>
         <div className="tiles">
           {d.settings.map((s) => (

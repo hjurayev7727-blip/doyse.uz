@@ -19,6 +19,8 @@ import { loadLeague, TIER_NAMES } from "@/lib/league";
 import { loadNews } from "@/lib/news";
 import { greeting, weekStrip } from "@/lib/week";
 import { calendar, dailyFacts, dayPart } from "@/lib/v8";
+import { friendsOf } from "@/lib/social";
+import { isWallet, spendFreeze } from "@/lib/doyse-wallet";
 import type { NewsSlide } from "@/components/v8/client";
 import { BoshView } from "./bosh-view";
 import { startAssignment } from "./mashq/actions";
@@ -88,11 +90,13 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
     supabase.from("plans").select("price_uzs").eq("is_active", true).is("offer_until", null).order("price_uzs").limit(1).maybeSingle<{ price_uzs: number }>(),
     createSupabaseAdmin().from("group_members").select("group_id").eq("user_id", userId),
   ]);
-  const [disc, gate, exam] = await Promise.all([
+  const [disc, gate, exam, friends] = await Promise.all([
     activeDiscount(userId).catch(() => null),
     needsChannelGate(userId, profile.telegram_id, Boolean(premium)).catch(() => false),
     examDate(),
+    friendsOf(userId).catch(() => []),
   ]);
+  const pf = friends.find((f) => f.pair) ?? null;
 
   const groupIds = (members ?? []).map((r) => r.group_id as number);
   const assignments = (asg ?? []) as {
@@ -119,7 +123,17 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
     nextVariant,
   });
   const daysLeft = daysUntil(exam);
-  const streak = effectiveStreak(profile.streak_days, profile.last_active_on);
+  // v8: seriya muzlatgichi — kecha o'tkazilgan bo'lsa (oxirgi faol kun 2 kun oldin), DOYSE hamyonidagi muzlatgichdan bittasi ishlatiladi
+  let lastActive = profile.last_active_on;
+  if (profile.streak_days > 0 && lastActive && (Date.parse(today) - Date.parse(lastActive)) / 86_400_000 === 2) {
+    const yest = new Date(Date.parse(today) - 86_400_000).toISOString().slice(0, 10);
+    const r = await spendFreeze(profile.telegram_id, `fz_${userId.replace(/-/g, "").slice(0, 20)}_${yest}`).catch(() => null);
+    if (r && isWallet(r)) {
+      await createSupabaseAdmin().from("profiles").update({ last_active_on: yest }).eq("id", userId).eq("last_active_on", lastActive);
+      lastActive = yest;
+    }
+  }
+  const streak = effectiveStreak(profile.streak_days, lastActive);
   const firstName = profile.full_name.split(" ")[0] || "";
   const premiumUntil = (until as string | null) ?? null;
   const premiumDaysLeft = premiumUntil ? Math.floor((Date.parse(premiumUntil) - serverNow()) / 86_400_000) : null;
@@ -155,8 +169,9 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
       examText: exam.toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" }),
       rank: { place: rankPlace, sub: ligaText },
       slides,
+      pair: pf ? { name: pf.name, streak: pf.streak, todayMe: pf.todayMe, todayThem: pf.todayThem } : null,
       premiumUntil: premiumUntil ? new Date(premiumUntil).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" }) : null,
-      firstName, greeting: greeting(), daysLeft, streak, week: weekStrip(streak, profile.last_active_on),
+      firstName, greeting: greeting(), daysLeft, streak, week: weekStrip(streak, lastActive),
       step: profile.diagnostic_at ? step : null, allDone: Boolean(profile.diagnostic_at) && !step,
       used: usedToday, target: plan.target, leftToday: Math.max(0, plan.target - usedToday),
       diag: profile.diagnostic_at ? null : { answered: diagAnswered, total: diagTotal },

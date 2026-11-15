@@ -126,7 +126,13 @@ A+ Mini App prototipi alohida sessiyada (`docs/maket/aplus-prototip.html`).
   Bepul 10 / Premium 20, serverda ham), savol (ish varag‘i, nuqtali yo‘l, 50/50 va Modda jokerlari), natija (muhr, lenta), DOYSE tabi, Dars, Profil;
   bepul kunlik limit 20. Bazasi yo‘q bloklar «tez kunda». **2-bosqich (baza kerak):** tanga va do‘kon, seriya muzlatish, do‘stlar/juft seriya/Duel,
   davomat, dars yozuvlari, dars kodi, ustozga savol, sinov varianti natijasida sertifikat varag‘i; Premium kunlik 40 va VIP — narx DOYSE ichiga ulangach.
-- Keyingi qadam: sinov (aplus-sinov) → Telegram’da egasi tasdig‘i → prod.
+- **Kod, 2-bosqich (16.11, 4 poll):** tanga — DOYSE hamyoni bilan umumiy (A+ server → `doyse.uz/api` `ap.*`, `apps/api/src/apbridge.mjs`;
+  A+ env: `DOYSE_SSO_SECRET` (bor), ixtiyoriy `DOYSE_API_URL`); to‘g‘ri javob — 1 tanga, duel g‘alabasi — 10; do‘kon (muzlatgich, ramka, qalpoq, fon)
+  va bepulga sinov varianti (200); jokerlar — urinishda birinchisi bepul, keyingisi tangaga (10/15); do‘stlar (taklif havolasi), juft seriya
+  (ikkalasi ≥ 10 savol), asinxron duel (do‘st havolasi yoki ochiq duelga tasodifiy); Dars — avtomatik: davomat jonli quizdan, materiallar
+  o‘tgan kunlardan, ustozga savol `care_questions` ga (haftalik ovozli javob); sinov natijasida sertifikat varag‘i. Migratsiya `20261116000114_v8_ijtimoiy.sql`.
+  Qolgan: Doysecha qalpog‘ini rasmda ko‘rsatish, Premium kunlik 40 va VIP (narx DOYSE ichiga ulangach).
+- Keyingi qadam: sinov (aplus-sinov + DOYSE API sinov) → Telegram’da egasi tasdig‘i → prod.
 
 Rad etilgan namunalar main’dan qaytarilgan (48f7be2, f69db78); A+ brendi (6963750) va avtomatik `?v=` (7347453) qolgan.
 

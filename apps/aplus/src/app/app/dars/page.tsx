@@ -21,7 +21,9 @@ import { RequestForm } from "./request-form";
 import { renewalForm } from "./renewal";
 import { serverNow } from "@/lib/dates";
 import { ConfettiOnce } from "@/components/mini-app/confetti";
-import { Classroom, CoursePoster, DarsSoon, Envelopes, Race } from "@/components/v8/dars";
+import { Classroom, CoursePoster, Envelopes, Kinoteka, Passport, QuestionBox, Race, type AskedQ } from "@/components/v8/dars";
+import { attendance } from "@/lib/social";
+import { askTeacherQuestion, voteQuestion } from "../v8-actions";
 import { paymentCelebrationKey } from "@/lib/miniapp";
 
 export const metadata: Metadata = { title: "Dars" };
@@ -66,6 +68,22 @@ export default async function Dars({ searchParams }: PageProps<"/app/dars">) {
         : supabase.from("payments").select("id, status, paid_at").eq("user_id", userId).eq("status", "paid").order("paid_at", { ascending: false }).limit(3)
           .returns<{ id: number; status: string; paid_at: string | null }[]>(),
     ]);
+    // v8 2-bosqich: davomat (jonli quizdan), ustozga savollar (care_questions + ovozlar)
+    const adm = createSupabaseAdmin();
+    const [{ data: chats }, { data: cq }] = await Promise.all([
+      adm.from("groups").select("tg_chat_id").in("id", groupIds).returns<{ tg_chat_id: number | null }[]>(),
+      adm.from("care_questions").select("id, name, body, answered_at, user_id, tg_user_id").eq("group_id", group.group_id).order("created_at", { ascending: false }).limit(15)
+        .returns<{ id: number; name: string; body: string; answered_at: string | null; user_id: string | null; tg_user_id: number }[]>(),
+    ]);
+    const [att, { data: votes }] = await Promise.all([
+      attendance(profile.telegram_id ?? null, (chats ?? []).map((c) => c.tg_chat_id).filter((x): x is number => x != null)).catch(() => []),
+      cq?.length ? adm.from("care_question_votes").select("question_id, user_id").in("question_id", cq.map((q) => q.id)).returns<{ question_id: number; user_id: string }[]>() : Promise.resolve({ data: [] as { question_id: number; user_id: string }[] }),
+    ]);
+    const asked: AskedQ[] = (cq ?? []).map((q) => ({
+      id: q.id, name: q.name, body: q.body, answered: Boolean(q.answered_at), mine: q.user_id === userId || (profile.telegram_id != null && q.tg_user_id === profile.telegram_id),
+      votes: (votes ?? []).filter((v) => v.question_id === q.id).length, voted: (votes ?? []).some((v) => v.question_id === q.id && v.user_id === userId),
+    })).sort((a, b) => b.votes - a.votes);
+    const savolNote = sp.savol === "ok" ? "Savol ustozga yuborildi ✓" : sp.savol === "tg" ? "Savol yuborish uchun Telegram’ni bog‘lang (Profil)." : sp.savol === "qisqa" ? "Savol juda qisqa." : null;
     const myIdx = rating.findIndex((r) => r.userId === userId);
     const steps = buildSteps(d);
     const topic = d.currentMaterial?.topic ?? d.currentTasks.find((t) => t.kind === "quiz")?.title ?? d.currentTasks[0]?.title ?? null;
@@ -115,7 +133,9 @@ export default async function Dars({ searchParams }: PageProps<"/app/dars">) {
           <Race rows={rating} meId={userId} />
           {myIdx >= 0 && <p className="sm" style={{ margin: "0 2px" }}>Siz: {myIdx + 1}-o‘rin · {fmtPts(rating[myIdx].total)} ball{myIdx > 0 ? ` · 1-o‘ringa ${fmtPts(rating[0].total - rating[myIdx].total)} ball` : ""}</p>}
           <Envelopes items={custom.map((a) => ({ id: a.id, title: a.title, sub: `${a.group_name} · ${a.question_count} savol`, deadline: a.due_at ? fmtWhen(a.due_at) : null, done: a.finished }))} />
-          <DarsSoon />
+          <Passport group={group.groups?.name ?? "Guruh"} days={att} />
+          <Kinoteka items={d.pastDays.map((p) => ({ day: dayLabel(p.day).split(", ").pop() ?? p.day, title: p.material?.topic ?? p.tasks[0]?.title ?? "Dars", n: p.material?.materials.length ?? 0 }))} />
+          {!preview && <QuestionBox items={asked} ask={askTeacherQuestion} vote={voteQuestion} note={savolNote} />}
         </div>
         {d.pastDays.length > 0 && <LinkRow href="/app/dars/kunlar" icon={<BookOpen size={19} strokeWidth={1.7} aria-hidden />} title="O‘tgan kunlar" sub="Materiallar va natijalar" />}
         {!preview && <form action={joinCourseTelegram}>

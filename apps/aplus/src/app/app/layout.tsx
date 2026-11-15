@@ -8,6 +8,7 @@ import { MobileTop } from "@/components/v6/top";
 import { OpenInTelegram } from "@/components/open-in-telegram";
 import { env } from "@/lib/env";
 import { requireUser } from "@/lib/auth";
+import { isWallet, walletOf } from "@/lib/doyse-wallet";
 
 export default async function AppLayout({ children }: LayoutProps<"/app">) {
   const { profile } = await requireUser();
@@ -19,7 +20,7 @@ export default async function AppLayout({ children }: LayoutProps<"/app">) {
     { href: "/app/yordam", label: "Yordam" },
   ];
   // Rejimlar (docs/ROLLAR.md): ustoz va admin — alohida joylar, almashtirgich orqali
-  const modes = await availableModes(profile);
+  const [modes, wallet] = await Promise.all([availableModes(profile), walletOf(profile.telegram_id).catch(() => null)]);
   const initial = (profile.full_name || "?").trim().charAt(0).toUpperCase();
 
   return (
@@ -49,7 +50,7 @@ export default async function AppLayout({ children }: LayoutProps<"/app">) {
         <OpenInTelegram bot={env().NEXT_PUBLIC_TELEGRAM_BOT_USERNAME ?? "aplushuquq_bot"} />
         {/* Telefon: yuqori panel — logo · lotin/kirill · bildirishnomalar (Ilmiy agent uslubi) */}
         <ModeMark mode="talaba" />
-        <MobileTop script={profile.script === "cyrillic" ? "cyrillic" : "latin"} framed={modes.length > 1} />
+        <MobileTop script={profile.script === "cyrillic" ? "cyrillic" : "latin"} framed={modes.length > 1} coins={isWallet(wallet) ? wallet.coin : null} />
         {modes.length > 1 && <div className="px-4 pb-2.5 lg:hidden"><ModeSwitch mode="talaba" modes={modes} /></div>}
         <main className="mx-auto w-full max-w-5xl flex-1 px-4 pt-2 pb-28 sm:px-6 lg:px-10 lg:pt-10 lg:pb-12">{children}</main>
         <BottomNav />

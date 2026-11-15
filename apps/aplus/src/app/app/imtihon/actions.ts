@@ -20,8 +20,12 @@ export async function startVariant(form: FormData) {
   const { supabase, userId } = await requireUser();
   const n = z.coerce.number().int().min(1).max(99).safeParse(form.get("variant"));
   if (!n.success) redirect("/app/imtihon");
-  const { data: premium } = await supabase.rpc("is_premium");
-  const r = await startVariantMock(userId, n.data, Boolean(premium));
+  // v8: tanga bilan ochilgan variant — shu variant uchun Premium kabi (variant_unlocks, 16.11)
+  const [{ data: premium }, { data: unlocked }] = await Promise.all([
+    supabase.rpc("is_premium"),
+    supabase.from("variant_unlocks").select("number").eq("user_id", userId).eq("number", n.data).maybeSingle(),
+  ]);
+  const r = await startVariantMock(userId, n.data, Boolean(premium) || Boolean(unlocked));
   examStartTrack(userId, "numbered", r);
   if (!r.ok) redirect(`/app/imtihon?xato=${r.reason}`);
   redirect(`/app/imtihon/${r.id}`);

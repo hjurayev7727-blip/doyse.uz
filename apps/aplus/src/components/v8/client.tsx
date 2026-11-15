@@ -69,3 +69,18 @@ export function IdCard({ premium, front, back }: { premium: boolean; front: Reac
     </div>
   );
 }
+
+const tgApp = () => (window as unknown as { Telegram?: { WebApp?: { openTelegramLink?: (u: string) => void } } }).Telegram?.WebApp;
+
+/** Havolani Telegram orqali ulashish (Mini App ichida — openTelegramLink), bo'lmasa nusxalash */
+export function ShareLink({ url, text, label }: { url: string; text: string; label: string }) {
+  const [done, setDone] = useState(false);
+  return (
+    <button type="button" className="pbtn yl" onClick={async () => {
+      const share = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`;
+      const app = tgApp();
+      if (app?.openTelegramLink) return app.openTelegramLink(share);
+      try { await navigator.clipboard.writeText(url); setDone(true); } catch { window.open(share, "_blank"); }
+    }}>{done ? "✅ Havola nusxalandi" : label}</button>
+  );
+}

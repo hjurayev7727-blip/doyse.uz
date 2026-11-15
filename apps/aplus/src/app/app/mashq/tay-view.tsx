@@ -51,7 +51,7 @@ export function TayView({ d }: { d: TayData }) {
       <div className="cd">
         <div className="vg">
           {d.variants.map((v) => v.locked ? (
-            <Link key={v.number} className="lo" href="/app/premium?from=variant" aria-label={`${v.number}-variant — Premium`}>{v.number}</Link>
+            <Link key={v.number} className="lo" href={`/app/dokon?variant=${v.number}`} aria-label={`${v.number}-variant — tanga yoki Premium`}>{v.number}</Link>
           ) : (
             <form key={v.number} action={startVariant}>
               <input type="hidden" name="variant" value={v.number} />
@@ -67,7 +67,7 @@ export function TayView({ d }: { d: TayData }) {
 
       <div className="h2">O‘yinlar</div>
       <div className="two">
-        <div className="poster p-duel is-soon"><span className="e" aria-hidden>⚔️</span><span className="soon" style={{ alignSelf: "flex-start" }}>tez kunda</span><b>Duel</b><small>do‘st bilan 10 savol</small></div>
+        <Link className="poster p-duel" href="/app/duel"><span className="e" aria-hidden>⚔️</span><small>ARENA</small><b>Duel</b><small>do‘st bilan 10 savol · g‘olibga 🪙10</small></Link>
         <form action={startBlitz} style={{ display: "grid" }}><button className="poster p-blits"><span className="e" aria-hidden>⚡</span><small>ARENA</small><b>Blits</b><small>{d.blitzLeft === null ? "cheksiz" : d.blitzLeft > 0 ? "bugun 1 ta bepul" : "bugungi ishlatildi"}</small></button></form>
       </div>
     </div>

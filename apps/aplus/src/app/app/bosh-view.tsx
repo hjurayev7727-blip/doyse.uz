@@ -44,6 +44,8 @@ export type BoshData = {
   examText?: string;
   rank?: { place: number | null; sub: string };
   slides?: NewsSlide[];
+  /** v8 2-bosqich: juft seriya (birinchi juftlik) — null: do'st yo'q */
+  pair?: { name: string; streak: number; todayMe: boolean; todayThem: boolean } | null;
 };
 
 export function BoshView({ d }: { d: BoshData }) {
@@ -119,7 +121,12 @@ function Today({ d }: { d: BoshData }) {
         </div>
       )}
       <div className="plates">
-        <div className="plate is-soon"><span className="soon">tez kunda</span><b style={{ fontFamily: "var(--p-fd)", fontSize: 16 }}>🤝 Juft seriya</b><span className="sm">do‘st bilan seriyani birga o‘stiring</span></div>
+        {d.pair ? (
+          <Link className="plate" href="/app/profil#dostlar"><span className="sm">🤝 Juft seriya</span><span className="big2">🔥{d.pair.streak}</span>
+            <span className="sm">{d.pair.name} · siz {d.pair.todayMe ? "✅" : "⏳"} · u {d.pair.todayThem ? "✅" : "⏳"}</span></Link>
+        ) : (
+          <Link className="plate" href="/app/profil#dostlar"><b style={{ fontFamily: "var(--p-fd)", fontSize: 16 }}>🤝 Juft seriya</b><span className="sm">do‘st qo‘shing — seriyani birga o‘stiring ›</span></Link>
+        )}
         <Link className="plate" href="/app/aplus/liga"><span className="sm">Haftalik o‘rin</span><span className="big2">{d.rank?.place ? `#${d.rank.place}` : "—"}</span><span className="sm">{d.rank?.sub ?? d.gates.liga} ›</span></Link>
       </div>
       <div className="three">

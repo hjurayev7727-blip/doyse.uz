@@ -48,6 +48,9 @@ const hat = await call('ap.buy', { tg: 777, id: 'hat' });
 ok(hat.ok === 1 && hat.own.includes('hat'), 'qalpoq — egalikda');
 ok((await call('ap.buy', { tg: 777, id: 'hat' })).err === 'owned', 'kosmetika ikki marta sotilmaydi');
 ok((await call('ap.buy', { tg: 777, id: 'h5' })).err === 'item', 'A+ do‘konida yo‘q narsa — item');
+const f1 = await call('ap.fz', { tg: 777, key: 'fz_777_2026-11-15' });
+ok(f1.ok === 1 && f1.fz === 0, 'muzlatgich ishlatildi');
+ok((await call('ap.fz', { tg: 777, key: 'fz_777_2026-11-16' })).err === 'max', 'muzlatgich qolmagan');
 
 if (bad.length) { console.error('XATO:', bad); process.exit(1); }
 console.log(`apbridge.unit: ${pass} ✓`);

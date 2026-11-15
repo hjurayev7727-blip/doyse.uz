@@ -68,6 +68,14 @@ export const PUBLIC_AP = {
     const done = await atomic(S, u.pk, [['$.s', J('$.s') + ' + ' + n]], `? - ${J('$.o0')} + ${J('$.b')} - ${J('$.s')} >= ${n}`, [v.ok]);
     return done ? out(await view(S, u.pk)) : { err: 'retry' };
   },
+  // Seriya muzlatgichi: A+ seriyasi bir kun uzilganda bittasi ishlatiladi (kalit bir martalik — o'sha kun uchun)
+  async 'ap.fz'(S, b) {
+    const u = await who(S, b); if (u.e) return u.e;
+    const key = String(b.key || ''); if (!KEY.test(key)) return { err: 'arg' };
+    const v = await view(S, u.pk); if (!(v.w.fz > 0)) return { err: 'max', max: 0 };
+    if (!(await once(S, key))) return { err: 'dup' };
+    return (await atomic(S, u.pk, [['$.fz', J('$.fz') + ' - 1']], J('$.fz') + ' > 0')) ? out(await view(S, u.pk)) : { err: 'retry' };
+  },
   // Do'kon: muzlatgich (max), kosmetika (bir marta) — v33 shop.buy qoidasi bilan
   async 'ap.buy'(S, b) {
     const u = await who(S, b); if (u.e) return u.e;
