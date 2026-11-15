@@ -9,6 +9,8 @@ import { LANGS, botDefaults, botOverrides, botTextError, setBotTexts } from './i
 
 const ids = adminIds;
 const WRITE = new Set(DOYSE_AMALLAR.filter(x => x.w).map(x => x.a));
+// «yozuv» amalining ko'rish rejimi (v2 ekranlari sahifa ochilganda chaqiradi) — jurnalga yozilmaydi
+const VIEW = { 'liga.rebuild': p => !(p.dry === 0 || p.dry === '0' || p.dry === false), 'teacher.daily': p => !Number(p.send), 'grp.link': p => !p.renew };
 export { verifyAccess, adminOf };
 
 // ---------- admin paneli uchun yangi o'qish amallari (packages/api/src/admin.ts sxemalari) ----------
@@ -143,7 +145,7 @@ export async function adminCall(S, req, ADMIN, o = {}) {
   if (!ADMIN[a]) return { err: 'unknown' };
   const au = { admin: 1, name: adm.email, tg: adm.tg, gw: 1 };
   const res = await ADMIN[a](S, { ...p, a, _au: au });   // p ichida _au/tok bo'lsa ham ustidan yoziladi
-  if (WRITE.has(a)) {
+  if (WRITE.has(a) && !VIEW[a]?.(p)) {
     await journal(S, { t: now(), side: 'doyse', who, a, p: cut(p), j: cut(j), ok: res && !res.err ? 1 : 0, err: res?.err });
     if (log) S.later(log(S, au, a, p, res));   // eski jurnal (al_*) ham to'liq qoladi
   }

@@ -35,6 +35,9 @@ ok((await call({ a: 'yoq.amal' }, tok))?.err === 'unknown', "noma'lum amal");
 await call({ a: 'pay.list', p: { status: 'pending', _au: { admin: 0 } } }, tok);
 ok(seen[0]?._au?.email === undefined && seen[0]?._au?.admin === 1 && seen[0].status === 'pending', "_au mijozdan emas, gatewaydan");
 ok(!kv.some(([k]) => k.startsWith('aj_')), "o'qish amali jurnalga yozilmaydi");
+ADMIN['teacher.daily'] = async () => ({ ok: 1, msgs: [] });
+await call({ a: 'teacher.daily', p: {} }, tok);
+ok(!kv.some(([k]) => k.startsWith('aj_')), "ko'rish rejimi (teacher.daily send siz) jurnalga yozilmaydi");
 await call({ a: 'sub.grant', p: { pk: 'a:1:Ali', days: 30 }, j: { before: { until: null }, after: { days: 30 } } }, tok);
 const j = kv.find(([k]) => k.startsWith('aj_'))?.[1];
 ok(j?.a === 'sub.grant' && j.who.email === 'egasi@doyse.uz' && j.who.tg === 1912830573 && j.p.days === 30 && j.j.after.days === 30 && j.ok === 1 && j.side === 'doyse', 'yozuv amali jurnalda: kim, nima, oldin/keyin');
@@ -93,14 +96,14 @@ ok(jl.length === 2 && jl.some(x => x.side === 'aplus' && x.a === 'grantPremium')
   set('fanlar', { jh: { st: 'open' } });
   ok((await rd('adm.fan.name', { id: 'jh', n: '  Jinoyat   huquqi (umumiy) ' })).n === 'Jinoyat huquqi (umumiy)', 'fan nomi yangilandi');
   ok((await S2.get('fanlar')).jh.st === 'open', 'fan holati saqlanib qoldi');
-  const fj = JSON.parse(db.prepare("SELECT v FROM kv WHERE k LIKE 'aj_%' ORDER BY k DESC LIMIT 1").get().v);
+  const fj = db.prepare("SELECT v FROM kv WHERE k LIKE 'aj_%'").all().map(x => JSON.parse(x.v)).find(x => x.a === 'adm.fan.name');
   ok(fj.a === 'adm.fan.name' && fj.j.before === 'Jinoyat huquqi' && fj.j.after === 'Jinoyat huquqi (umumiy)', 'fan nomi jurnalda: ' + JSON.stringify(fj.j));
   ok((await rd('adm.fan.name', { id: 'jh', n: '' })).n === 'Jinoyat huquqi', "bo'sh — asl nom");
   // bot matni: saqlash, jurnal, asl holiga qaytarish, buzilgan matn rad
   const { t: tt, botDefaults } = await import('../src/i18n.mjs');
   ok((await rd('adm.bot.set', { lang: 'uz', k: 'menu', v: '📋 Yangi' })).cur === '📋 Yangi' && tt('uz', 'menu') === '📋 Yangi', 'bot matni saqlandi va darhol ishlaydi');
   ok(/o'rinbosar/.test((await rd('adm.bot.set', { lang: 'uz', k: 'done', v: 'faqat {n}' })).err), "buzilgan o'rinbosar saqlanmaydi");
-  const bj = JSON.parse(db.prepare("SELECT v FROM kv WHERE k LIKE 'aj_%' ORDER BY k DESC LIMIT 1").get().v);
+  const bj = db.prepare("SELECT v FROM kv WHERE k LIKE 'aj_%' ORDER BY k DESC").all().map(x => JSON.parse(x.v)).find(x => x.a === 'adm.bot.set');   // bir ms da ikki yozuv — kalit tartibi tasodifiy
   ok(bj.a === 'adm.bot.set' && bj.j.before === '(asl matn)' && bj.j.after === '📋 Yangi', 'bot matni jurnalda: ' + JSON.stringify(bj.j));
   ok((await rd('adm.bot.set', { lang: 'uz', k: 'menu', v: '' })).cur === null && tt('uz', 'menu') === botDefaults().uz.menu, 'asl holiga qaytarish');
   ok((await rd('adm.bot.list')).list.some(x => x.k === 'menu' && x.uz.def === botDefaults().uz.menu), "ro'yxat: asl va joriy");
