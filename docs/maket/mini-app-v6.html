@@ -1,0 +1,258 @@
+<title>DOYSE Mini App maketi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;700;800&display=swap">
+<style>
+/* Maket: 6 ta telefon ekrani yonma-yon, har birining ostida «nima qayerda» izohi. Bitta (yorug') ko'rinish — ilovaning o'zi shunday. */
+:root{
+  --page:#F3EFE6; --ink:#1B1A17; --mute:#6A655B; --line:#E4DED0;
+  --card:#FFFFFF; --app:#FFFBF2;
+  --brand:#F5B400; --brand-d:#C98F00; --brand-l:#FFF1C2;
+  --red:#F0483C; --red-d:#C22E24; --red-l:#FFE2DE;
+  --org:#FF8A1F; --org-d:#D46A08; --org-l:#FFE8CF;
+  --grn:#2FB866; --grn-d:#1F8F4C; --grn-l:#DDF5E6;
+  --lime:#9BCB2B; --lime-d:#76A012;
+  --dark:#1F1D19; --gold1:#FFE9A6; --gold2:#F2B63A; --gold3:#B9770E;
+  --f-d:"Baloo 2","Trebuchet MS",system-ui,sans-serif; --f-b:"Nunito","Segoe UI",system-ui,sans-serif;
+}
+body{background:var(--page);color:var(--ink);font-family:var(--f-b);font-size:15px;line-height:1.45;
+  padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:22px}
+h1{font-family:var(--f-d);font-weight:800;font-size:30px;line-height:1.1;margin:0;text-wrap:balance}
+.lead{margin:0;max-width:66ch;color:var(--mute);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px 22px;align-items:start}
+.col{display:flex;flex-direction:column;gap:10px;min-width:0}
+.cap{font-family:var(--f-d);font-weight:800;font-size:19px;margin:0}
+.note{margin:0;padding-left:18px;color:var(--mute);font-weight:700;font-size:13.5px;display:flex;flex-direction:column;gap:3px}
+/* telefon */
+.ph{background:var(--app);border:3px solid var(--ink);border-radius:34px;overflow:hidden;display:flex;flex-direction:column;max-width:340px;width:100%}
+.hd{display:flex;align-items:center;gap:8px;padding:12px 14px 10px;background:rgba(255,251,242,.9);border-bottom:1px solid var(--line)}
+.logo{width:26px;height:20px;border-radius:5px;background:var(--brand);position:relative;flex:none}
+.logo::before{content:"";position:absolute;left:0;top:-4px;width:12px;height:6px;border-radius:4px 4px 0 0;background:var(--brand-d)}
+.hd b{font-family:var(--f-d);font-weight:800;font-size:19px;flex:1}
+.chip{font-size:12px;font-weight:800;padding:4px 9px;border-radius:999px;background:var(--card);border:1.5px solid var(--line);white-space:nowrap}
+.bd{padding:12px 12px 14px;display:flex;flex-direction:column;gap:10px;flex:1}
+.h{font-family:var(--f-d);font-weight:800;font-size:17px;margin:2px 2px 0}
+.sm{font-size:12.5px;color:var(--mute);font-weight:700}
+.c{background:var(--card);border:1.5px solid var(--line);border-bottom-width:4px;border-radius:18px;padding:11px 12px}
+.row{display:flex;align-items:center;gap:10px;min-width:0}
+.row>div{min-width:0;flex:1}
+.row b{display:block;font-weight:800;font-size:14.5px;line-height:1.2}
+.ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:20px;flex:none}
+.y{background:var(--brand-l)}.r{background:var(--red-l)}.g{background:var(--grn-l)}.o{background:var(--org-l)}.n{background:#F1EEE6}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{font-family:var(--f-d);font-weight:800;font-size:16px;text-align:center;padding:10px;border-radius:14px;background:var(--ink);color:#fff;border-bottom:4px solid #000}
+.btn.y2{background:var(--brand);color:var(--ink);border-bottom-color:var(--brand-d)}
+.btn.w{background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-bottom-width:4px}
+.hero{background:var(--brand);border:2px solid var(--ink);border-bottom-width:5px;border-radius:22px;padding:13px;display:flex;flex-direction:column;gap:10px}
+.hero .t{display:flex;gap:10px;align-items:flex-end}
+.hero .t>div{flex:1;min-width:0}
+.hero .k{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.hero .big{font-family:var(--f-d);font-weight:800;font-size:30px;line-height:1}
+.bar{height:9px;border-radius:9px;background:rgba(27,26,23,.16);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:9px;background:var(--ink)}
+/* Doysecha — sariq papka-maskot, o'z rangida */
+.dc{width:74px;height:62px;position:relative;flex:none}
+.dc::before{content:"";position:absolute;left:4px;top:2px;width:30px;height:14px;border-radius:7px 7px 0 0;background:#E09A00;border:2px solid var(--ink);border-bottom:0}
+.dc span{position:absolute;inset:12px 0 0;border-radius:11px;background:#FFD23F;border:2px solid var(--ink);display:block}
+.dc span::before,.dc span::after{content:"";position:absolute;top:13px;width:11px;height:13px;border-radius:50%;background:#fff;border:2px solid var(--ink);box-shadow:inset 3px 2px 0 2px var(--ink)}
+.dc span::before{left:14px}.dc span::after{right:14px}
+.dc em{position:absolute;left:50%;bottom:8px;width:16px;height:8px;margin-left:-8px;border:2px solid var(--ink);border-top:0;border-radius:0 0 10px 10px;background:var(--red)}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:#EFEADD;border-radius:14px;padding:4px}
+.seg span{text-align:center;font-weight:800;font-size:13px;padding:7px 2px;border-radius:11px;color:var(--mute)}
+.seg .on{background:var(--ink);color:#fff}
+.tc{border-radius:18px;padding:10px 11px 11px;color:#fff;border-bottom:4px solid;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tc u{font-family:var(--f-d);font-weight:800;font-size:28px;line-height:1;text-decoration:none}
+.tc b{font-size:13px;font-weight:800;line-height:1.2}
+.tc .bar{background:rgba(255,255,255,.35)}.tc .bar i{background:#fff}
+.t1{background:var(--red);border-color:var(--red-d)}.t2{background:var(--org);border-color:var(--org-d)}
+.t3{background:var(--brand);border-color:var(--brand-d);color:var(--ink)}.t3 .bar{background:rgba(27,26,23,.18)}.t3 .bar i{background:var(--ink)}
+.t4{background:var(--grn);border-color:var(--grn-d)}.t5{background:var(--lime);border-color:var(--lime-d);color:var(--ink)}.t5 .bar{background:rgba(27,26,23,.18)}.t5 .bar i{background:var(--ink)}
+.mini{display:flex;flex-direction:column;gap:5px;align-items:flex-start}
+.mini b{font-size:13.5px;font-weight:800;line-height:1.2}
+.dk{background:var(--dark);color:#fff;border-radius:20px;padding:12px 13px;display:flex;flex-direction:column;gap:6px;border-bottom:4px solid #000}
+.gold{background:linear-gradient(100deg,var(--gold1),var(--gold2) 45%,var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent;font-family:var(--f-d);font-weight:800}
+.gl{height:3px;border-radius:3px;background:linear-gradient(90deg,var(--gold1),var(--gold2),var(--gold3))}
+.bdg{font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:999px;background:var(--red);color:#fff;flex:none}
+.st{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.st div{background:var(--card);border:1.5px solid var(--line);border-radius:13px;padding:7px 2px;text-align:center}
+.st b{display:block;font-family:var(--f-d);font-weight:800;font-size:17px;line-height:1.1}
+.st span{font-size:11px;color:var(--mute);font-weight:800}
+.av{width:58px;height:58px;border-radius:50%;background:var(--brand);border:2px solid var(--ink);display:grid;place-items:center;font-family:var(--f-d);font-weight:800;font-size:22px;flex:none}
+.tb{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:7px 8px 10px;background:rgba(255,255,255,.9);border-top:1px solid var(--line)}
+.tb div{display:flex;flex-direction:column;align-items:center;gap:1px;font-size:11px;font-weight:800;padding:5px 0;border-radius:13px}
+.tb .on{background:var(--brand)}
+.tb svg{width:21px;height:21px;fill:none;stroke:var(--ink);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.foot{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:14px 16px;font-weight:700;max-width:80ch}
+.foot b{font-family:var(--f-d);font-size:17px}
+</style>
+
+<div class="wrap">
+  <h1>DOYSE Mini App — yangi tartib maketi</h1>
+  <p class="lead">Bu rasm-maket, kod emas. 5 ta tab o'z o'rnida, ichki tartib soddalashgan. Medal, olov, tanga va emoji o'z rangida. Saytning bezaklari ko'chirilmagan — faqat brend: papka logo, Doysecha, sariq.</p>
+
+  <div class="grid">
+
+    <div class="col">
+      <p class="cap">1. Bosh</p>
+      <div class="ph">
+        <div class="hd"><i class="logo"></i><b>Doyse</b><span class="chip">🥉 Bronza</span><span class="chip">🔔</span></div>
+        <div class="bd">
+          <div class="sm">Yakshanba, 15-noyabr</div>
+          <div class="h">Xayrli kech, Husan 👋</div>
+          <div class="hero">
+            <div class="t">
+              <div><div class="k">Bugungi vazifa</div><div class="big">10 savol</div><div class="sm" style="color:var(--ink)">≈ 6 daqiqa · +10 🪙 · 7 yangi, 3 takror</div></div>
+              <div class="dc"><span></span><em></em></div>
+            </div>
+            <div class="bar"><i style="width:0%"></i></div>
+            <div class="btn">▶ Boshlash</div>
+          </div>
+          <div class="two">
+            <div class="c row"><span class="ic r">🔥</span><div><b>2 kun</b><span class="sm">seriya</span></div></div>
+            <div class="c row"><span class="ic y">🏆</span><div><b>#69</b><span class="sm">haftalik o'rin</span></div></div>
+          </div>
+          <div class="c row"><span class="ic o">🎬</span><div><b>NurPay ishi · 1-qism</b><span class="sm">Kunlik serial · 3 savol · 4 daq</span></div><span>›</span></div>
+          <div class="c row"><span class="ic g">🤝</span><div><b>Do'st bilan juft seriya</b><span class="sm">Ikkalangiz bajarsangiz — seriya o'sadi</span></div><span>›</span></div>
+          <div class="h">Yangi</div>
+          <div class="c row"><span class="ic y">📚</span><div><b>Saytda yangi kurs: AI yurist</b><span class="sm">doyse.uz · bugun</span></div><span class="bdg">yangi</span></div>
+        </div>
+        <div class="tb" data-on="0"></div>
+      </div>
+      <ul class="note"><li>Bitta asosiy harakat: sariq karta va «Boshlash».</li><li>Rol/tarif almashtirgich bu yerda yo'q — Profilda.</li><li>«Yangi» lentasi: saytga yoki tizimga nima qo'shilsa, shu yerda bir qatorda chiqadi.</li></ul>
+    </div>
+
+    <div class="col">
+      <p class="cap">2. Mashq · Mavzular</p>
+      <div class="ph">
+        <div class="hd"><i class="logo"></i><b>Mashq</b><span class="chip">⚖️ Jinoyat huquqi ▾</span></div>
+        <div class="bd">
+          <div class="seg"><span class="on">Mavzular</span><span>Mashqlar</span><span>O'yinlar</span></div>
+          <div class="sm">Kartani bosing — yoki bir nechtasini aralashtirish uchun ＋</div>
+          <div class="two">
+            <div class="tc t1"><u>01</u><b>Jinoyat qonunchiligining vazifalari va prinsiplari</b><div class="bar"><i style="width:60%"></i></div><span class="sm" style="color:inherit">10 savol · 60%</span></div>
+            <div class="tc t2"><u>02</u><b>Jinoyat qonunining vaqt va hudud bo'yicha amal qilishi</b><div class="bar"><i style="width:20%"></i></div><span class="sm" style="color:inherit">10 savol · 20%</span></div>
+            <div class="tc t3"><u>03</u><b>Jinoyat tushunchasi va tasnifi</b><div class="bar"><i style="width:0%"></i></div><span class="sm" style="color:inherit">10 savol · 0%</span></div>
+            <div class="tc t4"><u>04</u><b>Jinoyat tarkibi: obyekt va obyektiv tomon</b><div class="bar"><i style="width:0%"></i></div><span class="sm" style="color:inherit">10 savol · 0%</span></div>
+            <div class="tc t5"><u>05</u><b>Jinoyatning subyektiv tomoni</b><div class="bar"><i style="width:0%"></i></div><span class="sm" style="color:inherit">10 savol · 0%</span></div>
+            <div class="tc t1"><u>06</u><b>Jinoyat subyekti</b><div class="bar"><i style="width:0%"></i></div><span class="sm" style="color:inherit">10 savol · 0%</span></div>
+          </div>
+        </div>
+        <div class="tb" data-on="1"></div>
+      </div>
+      <ul class="note"><li>Tab nomi: «Tayyorlov» → «Mashq», o'rni o'sha.</li><li>Uch bo'lim tepada: sahifa qisqa, hammasi bir bosishda.</li><li>Mavzu kartalari rangli, relizdan oldingidek. Progress kartaning o'zida — alohida takror ro'yxat yo'q.</li><li>Fan tepadagi tugmadan almashadi.</li></ul>
+    </div>
+
+    <div class="col">
+      <p class="cap">3. Mashq · Mashqlar va O'yinlar</p>
+      <div class="ph">
+        <div class="hd"><i class="logo"></i><b>Mashq</b><span class="chip">⚖️ Jinoyat huquqi ▾</span></div>
+        <div class="bd">
+          <div class="seg"><span>Mavzular</span><span class="on">Mashqlar</span><span>O'yinlar</span></div>
+          <div class="two">
+            <div class="c mini"><span class="ic r">📕</span><b>Xato kitobi</b><span class="sm">12 ta xato</span></div>
+            <div class="c mini"><span class="ic y">🧭</span><b>Diagnostika</b><span class="sm">1/kun bepul</span></div>
+            <div class="c mini"><span class="ic o">🎯</span><b>Aqlli mashq</b><span class="sm">1/kun bepul</span></div>
+            <div class="c mini"><span class="ic g">📋</span><b>Imtihon variantlari</b><span class="sm">1/kun bepul</span></div>
+            <div class="c mini"><span class="ic n">🎓</span><b>Fan imtihoni</b><span class="sm">1/hafta bepul</span></div>
+            <div class="c mini"><span class="ic y">🃏</span><b>Kartochka</b><span class="sm">⭐ Premium</span></div>
+          </div>
+          <div class="h">O'yinlar <span class="sm">(uchinchi bo'lim)</span></div>
+          <div class="two">
+            <div class="c mini"><span class="ic r">☄️</span><b>Atamalar yomg'iri</b><span class="sm">60 soniya · 3 jon</span></div>
+            <div class="c mini"><span class="ic n">🔗</span><b>Malakalash zanjiri</b><span class="sm">3 qadamda kazus</span></div>
+            <div class="c mini"><span class="ic o">⚔️</span><b>Duel</b><span class="sm">Do'st bilan 10 savol</span></div>
+            <div class="c mini"><span class="ic y">⚡</span><b>Blits</b><span class="sm">10 savol · tezlik</span></div>
+          </div>
+        </div>
+        <div class="tb" data-on="1"></div>
+      </div>
+      <ul class="note"><li>Mashq turlari uzun ro'yxat emas — 2 ustunli ixcham kartalar.</li><li>Har tur o'z rangli kvadratida, emoji o'z rangida (kulrang emas).</li><li>Hamma funksiya saqlangan: 6 mashq turi, hamma o'yin.</li></ul>
+    </div>
+
+    <div class="col">
+      <p class="cap">4. DOYSE (markaz)</p>
+      <div class="ph">
+        <div class="hd"><i class="logo"></i><b>DOYSE</b><span class="chip">🪙 580</span></div>
+        <div class="bd">
+          <div class="dk">
+            <span class="sm" style="color:#CFC8B8">⚖️ Sud zali · haftalik musobaqa</span>
+            <span class="gold" style="font-size:25px;line-height:1">Yakshanba, 20:00</span>
+            <span class="sm" style="color:#fff">«Aralash duel» · 16 daqiqa · TOP-10 ga coin</span>
+            <div class="row" style="margin-top:4px"><span class="chip" style="background:#2E2B25;border-color:#3A362E;color:#FFD98A">⏳ 6 k 21:17</span><div></div><div class="btn y2" style="padding:6px 12px;font-size:14px">🔔 Eslatma</div></div>
+          </div>
+          <div class="c row"><span class="ic y">🏆</span><div><b>Haftalik reyting · Jinoyat huquqi</b><span class="sm">Sizning o'rningiz: #69</span></div><span>›</span></div>
+          <div class="h">O'tish</div>
+          <div class="two">
+            <div class="c mini"><span class="ic y">🌐</span><b>doyse.uz sayti</b><span class="sm">Kurslar, Akademiya, Studiya</span></div>
+            <div class="c mini"><span class="ic g">🎓</span><b>A+ sertifikat</b><span class="sm">Milliy sertifikatga tayyorlov</span></div>
+            <div class="c mini"><span class="ic o">🔬</span><b>Ilmiy agent</b><span class="sm">Maqola yordamchisi</span></div>
+            <div class="c mini"><span class="ic r">🎥</span><b>Studiya</b><span class="sm">Ustozlar uchun</span></div>
+          </div>
+          <div class="h">Yangiliklar</div>
+          <div class="c row"><span class="ic n">🔗</span><div><b>Malakalash zanjiri ochildi</b><span class="sm">Yangi o'yin · bugun</span></div><span class="bdg">yangi</span></div>
+          <div class="c row"><span class="ic y">📚</span><div><b>Saytda 29 ta kurs muqovasi</b><span class="sm">doyse.uz · kecha</span></div></div>
+        </div>
+        <div class="tb" data-on="2"></div>
+      </div>
+      <ul class="note"><li>Markaziy tab — boshqa tizimlarga o'tish joyi: sayt, A+, Ilmiy agent.</li><li>Musobaqa va reyting o'z joyida qoldi.</li><li>To'q karta faqat shu yerda (Sud zali) va Premiumda.</li></ul>
+    </div>
+
+    <div class="col">
+      <p class="cap">5. Dars</p>
+      <div class="ph">
+        <div class="hd"><i class="logo"></i><b>Dars</b></div>
+        <div class="bd">
+          <div class="hero" style="background:var(--brand-l);align-items:center;text-align:center">
+            <span class="ic" style="width:58px;height:58px;border-radius:18px;background:var(--card);border:2px solid var(--ink);font-size:30px">📷</span>
+            <div class="big" style="font-size:22px">Seminarga QR orqali kiring</div>
+            <div class="sm" style="color:var(--ink)">Ustoz seminarni boshlaganda ekranda QR chiqadi. Skanerlang — seminarga va guruhingizga qo'shilasiz.</div>
+            <div class="btn" style="align-self:stretch">QR ni skanerlash</div>
+          </div>
+          <div class="c" style="display:flex;flex-direction:column;gap:8px">
+            <b>Ustoz havolasi bo'lsa</b>
+            <div class="row"><span class="ic y" style="width:26px;height:26px;font-size:13px;font-weight:800">1</span><div class="sm" style="color:var(--ink)">Ustoz guruh chatiga maxsus havola yuboradi</div></div>
+            <div class="row"><span class="ic y" style="width:26px;height:26px;font-size:13px;font-weight:800">2</span><div class="sm" style="color:var(--ink)">Havolani bosing — DOYSE o'zi ochiladi</div></div>
+            <div class="row"><span class="ic y" style="width:26px;height:26px;font-size:13px;font-weight:800">3</span><div class="sm" style="color:var(--ink)">Ustoz tasdiqlagach, guruh shu yerda ko'rinadi</div></div>
+          </div>
+          <div class="c row"><span class="ic n">🔢</span><div><b>Kod bilan kirish</b><span class="sm">6 xonali seminar kodi</span></div><span>›</span></div>
+        </div>
+        <div class="tb" data-on="3"></div>
+      </div>
+      <ul class="note"><li>Tartib o'zgarmagan — faqat ko'rinish yangi uslubda.</li></ul>
+    </div>
+
+    <div class="col">
+      <p class="cap">6. Profil</p>
+      <div class="ph">
+        <div class="hd"><i class="logo"></i><b>Profil</b><span class="chip">⚙️</span></div>
+        <div class="bd">
+          <div class="c row"><span class="av">JH</span><div><b style="font-size:17px">Jurayev Husan</b><span class="sm">Bronza liga · 580 / 1 500 XP</span><div style="font-size:19px;letter-spacing:3px;margin-top:2px">🥉🥈🥇💎</div></div></div>
+          <div class="st"><div><b>285</b><span>javob</span></div><div><b>37%</b><span>aniqlik</span></div><div><b>2</b><span>seriya</span></div><div><b>580</b><span>XP</span></div></div>
+          <div class="dk">
+            <div class="row"><span style="font-size:22px">👑</span><div><span class="gold" style="font-size:19px">Premium · 17 kun qoldi</span><div class="sm" style="color:#CFC8B8">02.12.2026 gacha</div></div><div class="btn y2" style="padding:6px 12px;font-size:14px">Uzaytirish</div></div>
+            <div class="gl"></div>
+          </div>
+          <div class="h">Fan</div>
+          <div class="c" style="display:flex;flex-direction:column;gap:9px">
+            <div class="row"><span class="ic r">⚖️</span><div><b>Jinoyat huquqi</b></div><span class="chip" style="background:var(--grn-l);border-color:var(--grn-l);color:var(--grn-d)">✓ tanlangan</span></div>
+            <div class="row"><span class="ic y">🏛️</span><div><b>Davlat va huquq nazariyasi</b></div><span class="chip">Tanlash</span></div>
+            <div class="row"><span class="ic g">📜</span><div><b>Konstitutsiyaviy huquq</b></div><span class="chip">Tanlash</span></div>
+            <div class="btn w" style="font-size:14px;padding:8px">Hamma fanlar (29) ›</div>
+          </div>
+          <div class="c row"><span class="ic n">👁️</span><div><b>Ko'rish rejimi</b><span class="sm">Talaba · Ustoz · Admin — faqat adminga</span></div><span>›</span></div>
+        </div>
+        <div class="tb" data-on="4"></div>
+      </div>
+      <ul class="note"><li>Fan: oxirgi ishlatilgan 3 tasi, qolgani «Hamma fanlar (29)» ortida — qidiruv bilan ochiladi.</li><li>Medallar o'z rangida. Premium — to'q karta, oltin gradiyent.</li><li>Rol almashtirgich shu yerda, faqat adminga ko'rinadi.</li></ul>
+    </div>
+
+  </div>
+
+  <div class="foot"><b>A+ ilovasi</b><br>Tartibi o'zgarmaydi. Faqat brend almashadi: papka logo, Doysecha, shu rang va tugma uslubi. Alohida maketi keyin, shu maket tasdiqlangach.</div>
+</div>
+
+<script>
+const IC=['<path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/>','<path d="M6 4h11a1 1 0 0 1 1 1v15H7a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1z"/><path d="M9 9h6M9 13h6"/>','<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6"/>','<path d="M12 4v16M8 20h8M5 8h14"/><path d="M5 8l-2.5 5a2.7 2.7 0 0 0 5 0zM19 8l-2.5 5a2.7 2.7 0 0 0 5 0z"/>','<circle cx="12" cy="8" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/>'];
+const NM=['Bosh','Mashq','DOYSE','Dars','Profil'];
+document.querySelectorAll('.tb').forEach(t=>{t.innerHTML=NM.map((n,i)=>'<div'+(i==t.dataset.on?' class="on"':'')+'><svg viewBox="0 0 24 24" aria-hidden="true">'+IC[i]+'</svg>'+n+'</div>').join('')});
+</script>
