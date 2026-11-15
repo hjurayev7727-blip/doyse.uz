@@ -286,4 +286,6 @@ export const APLUS_AMALLAR: AplusAmal[] = [
   {"a":"r.shares","t":"Ustozlar ulushi (oyma-oy)","s":"odamlar","g":"To'lovlar","w":0,"x":"","p":["month"],"n":"","k":"read","d":""},
   {"a":"r.log","t":"A+ admin jurnali","s":"nazorat","g":"Statistika","w":0,"x":"","p":["before"],"n":"","k":"read","d":""},
   {"a":"r.export","t":"Foydalanuvchilar eksporti (telefonlar bilan)","s":"odamlar","g":"Foydalanuvchilar","w":0,"x":"pii","p":["filter","q"],"n":"","k":"read","d":""},
+  {"a":"r.receipt","t":"Chek rasmi (10 daqiqalik havola)","s":"odamlar","g":"To'lovlar","w":0,"x":"","p":["id"],"n":"","k":"read","d":""},
+  {"a":"r.daily","t":"14 kunlik tushum","s":"nazorat","g":"Statistika","w":0,"x":"","p":[],"n":"","k":"read","d":""},
 ];

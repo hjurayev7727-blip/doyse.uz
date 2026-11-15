@@ -30,6 +30,9 @@ export function Confirm({ title, danger, params, preview, busy, onOk, onCancel, 
           <div><div className="k">Keyin</div><pre>{show(preview.after)}</pre></div>
         </div>
       )}
+      {preview?.before === undefined && preview?.after !== undefined && filled.length === 0 && (
+        <><div className="k">Nima bo&apos;ladi</div><pre>{show(preview.after)}</pre></>
+      )}
       {preview?.before === undefined && filled.length > 0 && (
         <><div className="k">Yuboriladigan qiymatlar</div><dl>{filled.map(([k, v]) => [<dt key={k + "t"}>{k}</dt>, <dd key={k}>{v.slice(0, 300)}</dd>])}</dl></>
       )}

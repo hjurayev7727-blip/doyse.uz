@@ -4,6 +4,7 @@ import { adminCounts } from "@/app/admin/_ui/data";
 import { groupFormData } from "@/app/admin/guruhlar/form-data";
 import { loadGroups } from "@/app/admin/guruhlar/load";
 import { groupReport } from "@/app/admin/guruhlar/report";
+import { receiptSignedUrl } from "@/lib/payments";
 import type { createSupabaseAdmin } from "@/lib/supabase/server";
 import type { Profile } from "@/lib/auth";
 
@@ -62,7 +63,7 @@ export const READS: Record<string, (sb: Sb, p: P, c: Ctx) => Promise<P>> = {
     return { ...(must(stats) as P), groups_active: groups.count ?? 0 };
   },
   "r.staff": async (sb) => ({ list: must(await sb.from("profiles").select("id, full_name, telegram_username, role, perms, teacher_share").or("role.neq.student,perms.neq.{}").order("role")) }),
-  "r.payments": async (sb, p) => ({ list: must(await sb.from("payments").select("id, user_id, provider, amount_uzs, months, status, plan_code, promo_code, group_request_id, reject_reason, created_at, paid_at, profiles!payments_user_id_fkey(full_name, telegram_username)").eq("status", s(p.status) || "pending").order("created_at", { ascending: false }).limit(200)) }),
+  "r.payments": async (sb, p) => ({ list: must(await sb.from("payments").select("id, user_id, provider, amount_uzs, months, status, plan_code, promo_code, group_request_id, reject_reason, receipt_path, created_at, paid_at, profiles!payments_user_id_fkey(full_name, telegram_username, telegram_id, fake_receipts)").eq("status", s(p.status) || "pending").order("created_at", { ascending: false }).limit(200)) }),
   "r.requests": async (sb, p) => ({ list: must(await sb.from("group_requests").select("id, user_id, group_id, full_name, status, option_code, payment_id, created_at, decided_at, groups(name)").eq("status", s(p.status) || "pending").order("created_at", { ascending: false }).limit(200)) }),
   "r.groups": async (_sb, p) => ({ list: await loadGroups({ archived: s(p.archived) === "1" }, (await groupFormData()).common) }),
   "r.group": async (_sb, p) => ({ ...(await groupReport(int(p.id))) }),
@@ -81,6 +82,19 @@ export const READS: Record<string, (sb: Sb, p: P, c: Ctx) => Promise<P>> = {
     const m = /^\d{4}-\d{2}$/.test(s(p.month)) ? s(p.month) : new Date().toISOString().slice(0, 7);
     const from = `${m}-01`, to = new Date(Date.UTC(+m.slice(0, 4), +m.slice(5), 1)).toISOString().slice(0, 10);
     return { month: m, list: must(await sb.from("payments").select("amount_uzs, paid_at, group_requests!payments_group_request_id_fkey(groups(name, teacher_id))").eq("status", "paid").not("group_request_id", "is", null).gte("paid_at", from).lt("paid_at", to)) };
+  },
+  // admin.doyse.uz v2: chek rasmi (10 daqiqalik imzolangan havola) va 14 kunlik tushum (Toshkent kuni bo'yicha)
+  "r.receipt": async (sb, p) => {
+    const r = must(await sb.from("payments").select("receipt_path").eq("id", int(p.id)).maybeSingle()) as { receipt_path: string | null } | null;
+    return { url: r?.receipt_path ? await receiptSignedUrl(r.receipt_path) : null, pdf: !!r?.receipt_path?.endsWith(".pdf") };
+  },
+  "r.daily": async (sb) => {
+    const day = (t: number | string) => new Date(t).toLocaleDateString("en-CA", { timeZone: "Asia/Tashkent" });
+    const days = Array.from({ length: 14 }, (_, i) => day(Date.now() - (13 - i) * 864e5));
+    const rows = must(await sb.from("payments").select("amount_uzs, paid_at").eq("status", "paid").gte("paid_at", new Date(Date.parse(days[0] + "T00:00:00+05:00")).toISOString()).limit(5000)) as { amount_uzs: number; paid_at: string }[];
+    const by: Record<string, number> = {};
+    for (const r of rows) by[day(r.paid_at)] = (by[day(r.paid_at)] ?? 0) + (Number(r.amount_uzs) || 0);
+    return { rev14: days.map((d) => ({ d, s: by[d] ?? 0 })) };
   },
   "r.log": async (sb, p) => {
     let q = sb.from("admin_log").select("*").order("id", { ascending: false }).limit(100);

@@ -35,8 +35,8 @@ export function BotTexts({ list, langs }: { list: Row[]; langs: string[] }) {
     <>
       <div className="flt">
         <input type="search" placeholder="Kalit yoki matn bo'yicha qidirish…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Qidirish" />
-        {langs.map((x) => <button key={x} type="button" className={x === L ? "chip on" : "chip"} aria-pressed={x === L} onClick={() => { setL(x); setEd(null); }}>{x}</button>)}
-        <button type="button" className={only ? "chip on" : "chip"} aria-pressed={only} onClick={() => setOnly(!only)}>Faqat o&apos;zgartirilgan</button>
+        {langs.map((x) => <button key={x} type="button" className={x === L ? "pill on" : "pill"} aria-pressed={x === L} onClick={() => { setL(x); setEd(null); }}>{x}</button>)}
+        <button type="button" className={only ? "pill on" : "pill"} aria-pressed={only} onClick={() => setOnly(!only)}>Faqat o&apos;zgartirilgan</button>
       </div>
       <p className="sub">{shown.length} ta matn. {"{n}"} kabi o&apos;rinbosarlar va &lt;b&gt; teglari o&apos;z joyida qolishi shart — aks holda saqlanmaydi.</p>
       <div className="card list">

@@ -4,11 +4,13 @@
 // Env: CF_ACCESS_TEAM_DOMAIN (masalan doyse.cloudflareaccess.com), CF_ACCESS_AUD_ADMIN (admin ilovasi AUD tegi), ADMIN_EMAILS ("a@b.uz=1912830573").
 import { DOYSE_AMALLAR } from '@doyse/api/registry';
 import { accessKeys, adminIds, adminOf, verifyAccess } from '@doyse/api/access';
-import { now, rnd } from './util.mjs';
+import { dayTK, now, rnd } from './util.mjs';
 import { LANGS, botDefaults, botOverrides, botTextError, setBotTexts } from './i18n.mjs';
 
 const ids = adminIds;
 const WRITE = new Set(DOYSE_AMALLAR.filter(x => x.w).map(x => x.a));
+// «yozuv» amalining ko'rish rejimi (v2 ekranlari sahifa ochilganda chaqiradi) — jurnalga yozilmaydi
+const VIEW = { 'liga.rebuild': p => !(p.dry === 0 || p.dry === '0' || p.dry === false), 'teacher.daily': p => !Number(p.send), 'grp.link': p => !p.renew };
 export { verifyAccess, adminOf };
 
 // ---------- admin paneli uchun yangi o'qish amallari (packages/api/src/admin.ts sxemalari) ----------
@@ -40,14 +42,49 @@ const READ = {
     const all = [...new Set([u.pk, ...pks.map(x => x.pk)].filter(Boolean))], qs = all.map(() => '?').join(',') || "''";
     const [sub, pays] = await Promise.all([
       S.db.prepare(`SELECT max(until) until FROM sub WHERE pk IN (${qs})`).bind(...all).first(),
-      S.db.prepare(`SELECT id, amount, status, ts FROM pay WHERE pk IN (${qs}) ORDER BY ts DESC LIMIT 10`).bind(...all).all(),
+      S.db.prepare(`SELECT id, amount, status, ts, method, days, gr FROM pay WHERE pk IN (${qs}) ORDER BY ts DESC LIMIT 10`).bind(...all).all(),
     ]);
     const until = Number(sub?.until) > now() ? sub.until : null;
+    // v2 karta: profillar (pk — Premium/guruh amallari uchun), 14 kunlik faollik
+    const f0 = dayTK(now() - 13 * 864e5);
+    const act = all.length ? (await S.db.prepare(`SELECT day d, SUM(n) n FROM act WHERE pk IN (${qs}) AND day >= ? GROUP BY day`).bind(...all, f0).all()).results : [];
     return { ok: 1, user: { tg: u.tg, name: u.name || '', username: null, rol: ROL[u.r] || null, tarif: until ? 'premium' : 'bepul', premium_until: iso(until), created_at: iso(u.ts), last_seen: iso(u.seen), blocked: !!u.blocked,
-      groups: [...new Set(pks.map(x => x.gr).filter(Boolean))].map(g => ({ id: g, name: g, paid_until: null })),
-      payments: pays.results.map(x => ({ id: x.id, amount_uzs: Number(x.amount) || 0, status: x.status, created_at: iso(x.ts) })) } };
+      groups: [...new Set(pks.map(x => x.gr).filter(Boolean))].map(g => ({ id: g, name: g, paid_until: null, pk: pks.find(x => x.gr === g)?.pk })),
+      pks: all, act14: days14(now()).map(d => ({ d, n: Number(act.find(x => x.d === d)?.n) || 0 })),
+      payments: pays.results.map(x => ({ id: x.id, amount_uzs: Number(x.amount) || 0, status: x.status, created_at: iso(x.ts), method: x.method, days: x.days, gr: x.gr })) } };
   },
+  // v2 bosh sahifa: bugun / kecha va 14 kunlik tushum (pn.today bilan bir xil «tushum» ta'rifi: sovg'a, Stars, Akademiya kirmaydi)
+  async 'adm.home'(S) {
+    const t = now(), d = dayTK(t), t0 = Date.parse(d + 'T00:00:00+05:00'), y0 = t0 - 864e5, f0 = t0 - 13 * 864e5;
+    const q = (sql, ...v) => S.db.prepare(sql).bind(...v).first();
+    const newU = "SELECT count(*) n FROM tg_user WHERE st = 'ok' AND ((ts >= ?1 AND ts < ?2) OR (ts < 1e12 AND ts >= ?1 / 1000 AND ts < ?2 / 1000))";
+    const [rd, ry, nd, ny, pr, ad, ay, rs] = await Promise.all([
+      q(`SELECT coalesce(sum(amount), 0) s, count(*) n FROM pay WHERE ${PAID} AND done >= ?`, t0),
+      q(`SELECT coalesce(sum(amount), 0) s FROM pay WHERE ${PAID} AND done >= ? AND done < ?`, y0, t0),
+      q(newU, t0, t + 1), q(newU, y0, t0),
+      q('SELECT count(DISTINCT pk) n FROM sub WHERE until > ?', t),
+      q('SELECT count(*) n FROM act WHERE day = ?', d), q('SELECT count(*) n FROM act WHERE day = ?', dayTK(y0)),
+      S.db.prepare(`SELECT done, amount FROM pay WHERE ${PAID} AND done >= ?`).bind(f0).all(),
+    ]);
+    const by = {}; for (const r of rs.results) { const k = dayTK(Number(r.done)); by[k] = (by[k] || 0) + (Number(r.amount) || 0); }
+    return { ok: 1, day: d, rev: rd?.s || 0, rev_n: rd?.n || 0, rev_y: ry?.s || 0, new: nd?.n || 0, new_y: ny?.n || 0, prem: pr?.n || 0, active: ad?.n || 0, active_y: ay?.n || 0,
+      rev14: days14(t).map(k => ({ d: k, s: by[k] || 0 })) };
+  },
+  // v2 «Javob kutmoqda»: qo'lda to'lov cheklari, havola orqali kirish so'rovlari, ustoz arizalari, Akademiya so'rovlari (qarorlar — mavjud amallar)
+  async 'adm.queue'(S) {
+    const pays = (await S.db.prepare("SELECT id, pk, gr, name, amount, days, ts FROM pay WHERE status = 'pending' AND method = 'manual' ORDER BY ts LIMIT 50").all()).results;
+    for (const x of pays) x.photos = ((await S.get('pf_' + String(x.id).replace(/[^A-Za-z0-9]/g, ''))) || []).length;
+    const pk = [...new Set(pays.map(x => x.pk))];   // shubha belgisi uchun: shu odamning oldingi qo'lda to'lovlari
+    const hist = pk.length ? (await S.db.prepare(`SELECT pk, status, count(*) n FROM pay WHERE method = 'manual' AND pk IN (${pk.map(() => '?').join(',')}) GROUP BY pk, status`).bind(...pk).all()).results : [];
+    const kvs = async pre => (await S.db.prepare('SELECT v FROM kv WHERE k >= ? AND k < ?').bind(pre, pre + '￿').all()).results.map(r => { try { return JSON.parse(r.v); } catch { return null; } }).filter(Boolean);
+    const [jreq, tq, ak] = await Promise.all([kvs('gj_'), kvs('tq_'), kvs('akr_')]);
+    return { ok: 1, pays, hist, jreq: jreq.sort((a, b) => a.ts - b.ts), tq: tq.map(({ tel, ...r }) => ({ ...r, tel: tel ? String(tel).replace(/\d(?=\d{2})/g, '·') : '' })).sort((a, b) => a.ts - b.ts),
+      ak: ak.filter(r => r.st === 'new').sort((a, b) => a.ts - b.ts) };
+  },
+  async 'adm.groups'(S) { return { ok: 1, list: ((await S.get('groups', [])) || []).map(String) }; },
 };
+const PAID = "status = 'paid' AND amount > 0 AND method NOT IN ('admin', 'gift', 'stars') AND COALESCE(gr, '') <> 'ak'";
+const days14 = t => Array.from({ length: 14 }, (_, i) => dayTK(t - (13 - i) * 864e5));
 
 const cut = (v, n = 2000) => { const s = JSON.stringify(v ?? null); return s.length > n ? s.slice(0, n) + '…' : JSON.parse(s); };
 async function journal(S, rec) {
@@ -108,7 +145,7 @@ export async function adminCall(S, req, ADMIN, o = {}) {
   if (!ADMIN[a]) return { err: 'unknown' };
   const au = { admin: 1, name: adm.email, tg: adm.tg, gw: 1 };
   const res = await ADMIN[a](S, { ...p, a, _au: au });   // p ichida _au/tok bo'lsa ham ustidan yoziladi
-  if (WRITE.has(a)) {
+  if (WRITE.has(a) && !VIEW[a]?.(p)) {
     await journal(S, { t: now(), side: 'doyse', who, a, p: cut(p), j: cut(j), ok: res && !res.err ? 1 : 0, err: res?.err });
     if (log) S.later(log(S, au, a, p, res));   // eski jurnal (al_*) ham to'liq qoladi
   }
