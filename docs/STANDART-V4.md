@@ -107,7 +107,7 @@ A+ Mini App prototipi alohida sessiyada (`docs/maket/aplus-prototip.html`).
   prototipining elementlari bittalab qo‘shildi (DOYSE faylining nusxasi emas).
   - Uslub: DOYSE kabi 3 uslub (O‘yinsimon · Sokin premium · Avvalgiga yaqin); tungi tema olindi.
   - Tarif: Bepul · Premium · VIP. Mavzuda bir martada: Bepul 10, Premium 20, VIP — «cheklovsiz» (son yozilmaydi, qavsda ham).
-    Narx: Premium 49 000 / 129 000 (3 oy); VIP — 49 000 so‘m / 30 kun (doyse.uz narxi, `apps/api/src/ulush.mjs` VIP.narx).
+    **A+ alohida brend va narx sifatida YO‘Q (egasi, 16.11):** tarif va narx faqat DOYSE ichida — Premium 19 000 so‘m/oy yoki 99 000/yil (3 kun sinov; `apps/api/src/premium.mjs` PLAN_DEF), VIP 49 000 so‘m / 30 kun (`ulush.mjs`). A+ ning 49 000 / 129 000 narxlari olinadi. Ilovada «A+» yozuvi qolmaydi (sarlavha — «Doyse · Huquq», guruh — «LEADER»); «A+» faqat sertifikat darajasi harfi. Bepulda 1 sinov varianti.
   - Sarlavhada 🪙 tanga; do‘kon: seriya muzlatgichi, oltin ramka (guvohnomaga), Doysecha qalpog‘i, bepulga sinov varianti (200 🪙).
   - Bosh: kun vaqtiga qarab salom + «Kun fakti» (A+ bankidan), «Bugungi qadam» tosh yo‘l bilan (Doysecha yuradi, oxirida sandiq),
     imtihongacha jonli kalendar, juft seriya va haftalik o‘rin plitkalari, 3 eshik, almashadigan yangiliklar banneri. Kunlik serial YO‘Q.

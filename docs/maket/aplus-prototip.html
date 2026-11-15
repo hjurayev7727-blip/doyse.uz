@@ -1,8 +1,8 @@
-<title>A+ Huquq prototipi</title>
+<title>Huquq Mini App prototipi</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
-/* A+ prototip v4 (16.11): A+ tartibi saqlanadi, ustiga DOYSE Mini App prototipining kreativ elementlari bittalab qo'shilgan.
+/* Huquq (sobiq A+) prototipi (16.11): A+ brendi va alohida narxi yo'q — tarif DOYSE ichida; eski tartib saqlanadi, ustiga DOYSE Mini App prototipining kreativ elementlari bittalab qo'shilgan.
    Chapda boshqaruv va ekran izohi, o'ngda telefon. 3 uslub (DOYSE kabi), ilova yorug' temada. */
 :root{
   --pg:#EDE8DC;--pg-ink:#1B1A17;--pg-mute:#5F5A50;--pg-line:#D9D1BF;
@@ -385,8 +385,8 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--sky);outline-of
 
 <div class="wrap">
   <div class="side">
-    <h1>A+ Huquq Mini App — prototip</h1>
-    <p>Hamma narsa bosiladi. A+ tartibi saqlangan, ustiga DOYSE Mini App’ning kreativ elementlari qo‘shilgan. Uslub va tarifni shu yerdan almashtiring.</p>
+    <h1>Huquq Mini App — prototip</h1>
+    <p>Hamma narsa bosiladi. Huquq sertifikatiga tayyorlov — DOYSE ichida, alohida A+ brendi va narxi yo‘q. Eski tartib saqlangan, ustiga DOYSE Mini App’ning kreativ elementlari qo‘shilgan. Uslub va tarifni shu yerdan almashtiring.</p>
     <div class="ctl"><span>Uslub</span><div class="sw" id="c-s">
       <button type="button" data-v="1">1 · O‘yinsimon</button><button type="button" data-v="2">2 · Sokin premium</button><button type="button" data-v="3">3 · Avvalgiga yaqin</button></div></div>
     <div class="ctl"><span>Tarif</span><div class="sw" id="c-plan">
@@ -394,7 +394,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--sky);outline-of
     <div class="ctl"><span>Talaba holati</span><div class="sw" id="c-who">
       <button type="button" data-v="new">Yangi</button><button type="button" data-v="act">Faol</button><button type="button" data-v="grp">Guruhda</button><button type="button" data-v="live">Jonli dars</button></div></div>
     <div class="note" id="note"></div>
-    <p style="font-size:13px">Savollar — A+ bankidagi haqiqiy milliy sertifikat savollaridan 14 ta namuna, mavzuga bog‘lanmagan. Ism, reyting va guruh ma’lumotlari — namuna. VIP narxi — doyse.uz dagi joriy narx. To‘lov tugmalari hech narsa yubormaydi.</p>
+    <p style="font-size:13px">Savollar — huquq bankidagi haqiqiy milliy sertifikat savollaridan 14 ta namuna, mavzuga bog‘lanmagan. Ism, reyting va guruh ma’lumotlari — namuna. Narxlar — DOYSE tariflari (doyse.uz): Premium 19 000/oy yoki 99 000/yil, VIP 49 000/30 kun. To‘lov tugmalari hech narsa yubormaydi.</p>
   </div>
   <div class="ph" id="ph" data-s="1">
     <div class="hdr" id="hdr"></div>
@@ -464,8 +464,8 @@ const goal=()=>S.plan==="free"?20:S.plan==="prem"?40:"∞";
 const stars=p=>p>=90?3:p>=60?2:p>0?1:0;
 const pad=i=>String(i+1).padStart(2,"0");
 const NOTES={
-bosh:["Ekran: Bosh","Salom kun vaqtiga qarab o‘zgaradi; «Kun fakti» — A+ bankidan (↻ — boshqasi).","«Bugungi qadam» — tosh yo‘l: har javobda Doysecha bir tosh oldinga yuradi, oxirida sandiq.","Imtihongacha kalendar, juft seriya va haftalik o‘rin plitkalari.","3 eshik (Takrorlash · Liga · Dars) A+ tartibida qoldi. Pastda yangiliklar banneri 4 soniyada almashadi."],
-tay:["Ekran: Tayyorlov","Tepada progress halqasi: yulduzlar va «Keyingi».","Mavzular — modullar bo‘yicha xarita-yo‘l: 3 yulduz, «hozir» belgisi va Doysecha. Tugunni bosing → slayder.","Aqlli mashq — xatolar nuqtalari; Diagnostika — daraja o‘lchagichi.","Sinov variantlari (bepul 2/10, tangaga ochiladi) va O‘yinlar: Duel, Blits afishalari.","Mavzuda savol: Bepul 10 · Premium 20 · VIP cheklovsiz."],
+bosh:["Ekran: Bosh","Salom kun vaqtiga qarab o‘zgaradi; «Kun fakti» — savollar bankidan (↻ — boshqasi).","«Bugungi qadam» — tosh yo‘l: har javobda Doysecha bir tosh oldinga yuradi, oxirida sandiq.","Imtihongacha kalendar, juft seriya va haftalik o‘rin plitkalari.","3 eshik (Takrorlash · Liga · Dars) eski tartibda qoldi. Pastda yangiliklar banneri 4 soniyada almashadi."],
+tay:["Ekran: Tayyorlov","Tepada progress halqasi: yulduzlar va «Keyingi».","Mavzular — modullar bo‘yicha xarita-yo‘l: 3 yulduz, «hozir» belgisi va Doysecha. Tugunni bosing → slayder.","Aqlli mashq — xatolar nuqtalari; Diagnostika — daraja o‘lchagichi.","Sinov variantlari (bepul 1/10, tangaga ochiladi) va O‘yinlar: Duel, Blits afishalari.","Mavzuda savol: Bepul 10 · Premium 20 · VIP cheklovsiz."],
 doyse:["Ekran: DOYSE — markaz","Tepada hikoyalar: bosing, varaqlang (5 soniyada o‘zi o‘tadi).","Musobaqa zali: jonli hisoblagich, ishtirokchilar, «Qatnashaman».","Reyting: shohsupa va siz atrofidagilar.","Ekotizim orbitasi: sayt, DOYSE, Ilmiy agent, Studiya."],
 dars:["Ekran: Dars","Tepada virtual sinf xonasi: doskada bugungi mavzu va taymer, ustoz, partalarda kirgan kursdoshlar. «Jonli dars» holatida doska yonadi.","Uy vazifalari — konvertlar: bosing, ochiladi; topshirilgani «QABUL» muhri bilan.","Guruh poygasi — haftalik ochko bo‘yicha yo‘lakchalar.","Davomat pasporti — har darsga shtamp, 10 tasiga nishon.","Dars yozuvlari kinotekasi va Ustozga savol qutisi (anonim, 👍).","Guruhsiz: kurs afishasi (joylar soni), bepul sinov darsi, 3 qadam."],
 prof:["Ekran: Profil","Talaba guvohnomasi — bosing, orqasida ma’lumotlar; Premium/VIP’da oltin hoshiya.","Faollik kalendari (12 hafta), sertifikat darajasi o‘lchagichi.","Liga zinapoyasi, nishonlar javoni, do‘stlar (⚔️ Duel).","Tanga do‘koni: «Oltin ramka» guvohnomadagi avatarga, «Qalpoq» Doysechaga tushadi.","Sozlamalar — rangli plitkalar."],
@@ -488,7 +488,7 @@ function render(){
   $("#note").innerHTML=`<b>${nt[0]}</b><ul>${nt.slice(1).map(x=>`<li>${x}</li>`).join("")}</ul>`;
   const inQuiz=!!S.quiz;
   $("#hdr").hidden=inQuiz; $("#tab").hidden=inQuiz;
-  $("#hdr").innerHTML=`<i class="logo" aria-hidden="true"></i><span class="tt">Huquq<small>A+</small></span>
+  $("#hdr").innerHTML=`<i class="logo" aria-hidden="true"></i><span class="tt">Doyse<small>Huquq</small></span>
     <button class="pill" data-a="shop" aria-label="Tangalar">🪙 ${S.coins}</button>
     <button class="pill" data-a="lang">${S.lang==="lot"?"Lot":"Кир"}</button>
     <button class="pill bell" data-a="bell" aria-label="Xabarlar">🔔<i></i></button>`;
@@ -549,7 +549,7 @@ bosh(){
 },
 tay(){
   const n=S.who==="new", done=n?0:TOP.filter(t=>t[3]>0).length, st=n?0:TOP.reduce((a,t)=>a+stars(t[3]),0), pc=Math.round(done/TOP.length*100);
-  const varLock=i=>!paid()&&i>2+S.extraVar;
+  const varLock=i=>!paid()&&i>1+S.extraVar;
   const cur=n?0:4;
   let map="";
   MODS.forEach(([mn,mc,me],mi)=>{
@@ -579,7 +579,7 @@ tay(){
       <button class="cd mini" data-a="start" data-m="daily"><span class="ic o">📅</span><b>Kunlik test</b><span class="sm">${n?"bugun ochiq":"bugun 7/10"}</span></button>
       <button class="cd mini" data-a="start" data-m="err"><span class="ic r">❌</span><b>Xatolar ustida</b><span class="sm">12 ta xato savol</span></button>
     </div>
-    <div class="h2">Sinov · milliy sertifikat formatida <small>${paid()?"10/10 ochiq":`${2+S.extraVar}/10 ochiq`}</small></div>
+    <div class="h2">Sinov · milliy sertifikat formatida <small>${paid()?"10/10 ochiq":`${1+S.extraVar}/10 ochiq`}</small></div>
     <div class="cd"><div class="vg">${Array.from({length:10},(_,i)=>`<button class="${i===0&&!n?"dn":varLock(i+1)?"lo":""}" data-a="${varLock(i+1)?"lockvar":"variant"}" data-v="${i+1}" aria-label="${i+1}-variant">${i+1}</button>`).join("")}</div>
       <div class="two" style="margin-top:10px"><button class="btn wh sm2" data-a="${paid()?"variant":"premium"}" data-v="0">🎲 Tasodifiy</button><button class="btn wh sm2" data-view="tarix">🗂 Tarix</button></div></div>
     <div class="h2">O‘yinlar</div>
@@ -595,7 +595,7 @@ doyse(){const seen=S.seen||[];return `
       <div class="row"><span style="display:flex">${["DR","SR","MA","AK","NS"].map((x,i)=>`<span class="av sm3" style="background:${["#E9568C","#3D9BE9","#8A63D2","#1FB5A8","#FF8A1F"][i]};color:#fff;border-color:#14130F">${x}</span>`).join("")}</span><span class="sm" style="color:#fff">+124 ishtirokchi</span></div>
       <span class="sm" style="color:#C9C1B0">O‘tgan hafta: 🥇 Dilnoza · 🥈 Sardor · 🥉 Malika</span>
       <div class="two"><button class="btn wh sm2" data-a="toast" data-t="Eslatma 19:50 ga qo‘yildi">🔔 Eslatma</button><button class="btn yl sm2" data-view="mus">Qatnashaman</button></div></div>
-    <div class="h2">Haftalik reyting <small>A+ · 1 kun qoldi</small></div>
+    <div class="h2">Haftalik reyting <small>Huquq · 1 kun qoldi</small></div>
     ${podium()}
     <div class="cd" style="padding:6px">${[[5,"Aziz K.",470],[6,"Siz",452],[7,"Nilufar Q.",431]].map(([o,n,p])=>`<div class="lr ${n==="Siz"?"me":""}"><u>${o}</u><span class="nm">${n==="Siz"&&S.anon?"Anonim talaba":n}</span><span>${p} XP</span>${n==="Siz"?"◀":""}</div>`).join("")}
       <button class="row" data-view="liga" style="justify-content:space-between;padding:6px 10px"><span class="sm">Kumushgacha 48 XP</span><b style="display:inline;font-size:13px">To‘liq reyting ›</b></button></div>
@@ -605,7 +605,7 @@ doyse(){const seen=S.seen||[];return `
 dars(){
   const ingrp=S.who==="grp"||S.who==="live";
   if(!ingrp) return `
-    <div class="poster2"><span class="big3">🎓</span><span class="k">KURS · ONLAYN · USTOZ BILAN</span><h4>A+ LEADER</h4>
+    <div class="poster2"><span class="big3">🎓</span><span class="k">KURS · ONLAYN · USTOZ BILAN</span><h4>LEADER</h4>
       <span style="font-weight:800">👩‍🏫 Ustoz Fayzbek · 04.11 → 23.12 · Du–Sha</span>
       <span class="sm" style="color:#D8CFF5">Har kuni dars, kunlik vazifa, jonli quiz, har juma sertifikat testi</span>
       <span style="font-weight:800;color:#E8C46A">Joylar: 6 ta qoldi</span><div class="seats">${Array.from({length:30},(_,i)=>`<i class="${i<24?"tk":""}"></i>`).join("")}</div></div>
@@ -634,12 +634,12 @@ dars(){
     </div>
     <div class="h2">Uy vazifalari <small>konvertni oching</small></div>
     <div class="envs">${envs.map(([k,e,t,s,dl,done])=>{const op=done||(S.env||[]).includes(k);return `<button class="env ${op?"op":""}" data-env="${k}">
-      <span class="seal2">A+</span>${done?`<span class="stmp">QABUL</span>`:""}
+      <span class="seal2">D</span>${done?`<span class="stmp">QABUL</span>`:""}
       <span class="in2"><span class="ic y">${e}</span><span class="tx" style="flex:1;min-width:0"><b>${t}</b><span class="sm">${op?s:"bosing — ochiladi"}</span></span>${done?"":`<span class="dl">⏳ ${dl}</span>`}</span></button>`}).join("")}</div>
     <div class="h2">Guruh poygasi <small>shu hafta · ochko</small></div>
     <div class="race">${race.map(([n,a,c,p])=>`<div class="lane ${n==="Siz"?"me":""}"><span class="rn" style="left:${8+p/430*82}%"><i style="background:${c}">${a}</i><b>${n} · ${p}</b></span></div>`).join("")}</div>
     <div class="h2">Davomat pasporti <small>${stamps.length}/10</small></div>
-    <div class="pass"><span class="k">A+ LEADER · davomat pasporti</span>
+    <div class="pass"><span class="k">LEADER guruhi · davomat pasporti</span>
       <div class="slots">${Array.from({length:10},(_,i)=>{const c=["#F0483C","#2FB866","#E8C46A","#3D9BE9","#E9568C"][i%5];return i<stamps.length?`<span class="slot on" style="color:${c};border-color:${c};transform:rotate(${(i*37)%24-12}deg)">✓<br>${stamps[i]}</span>`:`<span class="slot">${i===9?"🏅":i+1}</span>`}).join("")}</div>
       <span class="sm" style="color:#C9D3E0">Yana 3 dars — 🏅 «Sodiq talaba» nishoni va +50 🪙</span></div>
     <div class="h2">Dars yozuvlari <small>kinoteka</small></div>
@@ -657,7 +657,7 @@ prof(){
   return `
     <button class="idc ${S.flip?"fl":""} ${paid()?"pr":""}" data-a="flip" aria-label="Guvohnomani aylantirish">
       <div class="in">
-        <div class="f"><span class="k">DOYSE · A+ talaba guvohnomasi</span>
+        <div class="f"><span class="k">DOYSE · talaba guvohnomasi</span>
           <div class="row">${avatar()}<div class="tx"><b style="font-family:var(--f-d);font-size:20px">Sulton Juraev</b><span class="sm" style="color:#5A4A20">🥉 Bronza liga · ${planName()}</span><span class="mono" style="font-size:12.5px">ID: HJ-000001</span></div></div>
           <div class="bar" style="background:rgba(27,26,23,.15)"><i style="width:30%;background:#1B1A17"></i></div>
           <div class="row" style="justify-content:space-between"><span class="sm" style="color:#5A4A20">452 / 1 500 XP</span><span class="sm" style="color:#5A4A20">↻ bosing — orqasi</span></div></div>
@@ -737,14 +737,15 @@ topic(){const t=TOP[S.sheet.i],p=S.who==="new"?0:t[3],n=S.sheet.n,L2=lim(t),mx=t
   <div class="scale" id="scl">${mk(10,"Bepul<br>10",S.plan==="free"?"on":"")}${mx>20?mk(20,"⭐ Premium<br>20",S.plan==="prem"?"on":S.plan==="free"?"lk2":""):""}${mk(mx,"👑 VIP<br>cheklovsiz",vip()?"on":"lk2")}</div>
   <p class="sm" style="margin:0">${S.plan==="free"?"Bepul: bir martada 10 tagacha, kuniga 20 savol.":S.plan==="prem"?"Premium: bir martada 20 tagacha, kuniga 40 savol.":"VIP: cheklovsiz — mavzudagi savollarni xohlagancha."}</p>
   <button class="btn yl" id="go" data-a="start" data-m="topic">▶ Boshlash · ${n} savol</button>`},
-premium(){const pl=S.sheet.p??"p1";return `<div class="grab"></div>
-  <div class="hall" style="align-items:center;text-align:center"><span style="font-size:34px">👑</span><b class="gold" style="font-size:26px">A+ Premium va VIP</b><div class="gl" style="width:60%"></div><span class="sm" style="color:#C9C1B0">Imtihongacha to‘xtovsiz tayyorlov</span></div>
+premium(){const pl=S.sheet.p??"py";return `<div class="grab"></div>
+  <div class="hall" style="align-items:center;text-align:center"><span style="font-size:34px">👑</span><b class="gold" style="font-size:26px">DOYSE Premium va VIP</b><div class="gl" style="width:60%"></div><span class="sm" style="color:#C9C1B0">Bitta obuna — huquq sertifikati va barcha fanlar</span></div>
   <table class="cmp"><tr><th></th><th>Bepul</th><th>⭐ Premium</th><th>👑 VIP</th></tr>
   <tr><td>Kuniga savol</td><td>20</td><td>40</td><td>∞</td></tr><tr><td>Mavzuda bir martada</td><td>10</td><td>20</td><td>cheklovsiz</td></tr>
-  <tr><td>Sinov variantlari</td><td>2</td><td>10</td><td>10 + tahlil</td></tr><tr><td>Blits</td><td>1/kun</td><td>∞</td><td>∞</td></tr></table>
-  ${[["p1","⭐ Premium · 1 oy","49 000 so‘m"],["p3","⭐ Premium · 3 oy","129 000 so‘m · oyiga 43 000"],["v1","👑 VIP · 30 kun","49 000 so‘m · doyse.uz dagi narx"]].map(([v,n,s])=>`<button class="plan" data-a="plan" data-v="${v}" aria-pressed="${pl===v}"><div class="tx"><b>${n}</b><span class="sm">${s}</span></div>${v==="p3"?'<span class="bdg">Foydali</span>':""}</button>`).join("")}
+  <tr><td>Sinov variantlari</td><td>1</td><td>10</td><td>10</td></tr><tr><td>Blits</td><td>1/kun</td><td>∞</td><td>∞</td></tr><tr><td>Boshqa fanlar</td><td>bepul qism</td><td>hammasi</td><td>hammasi</td></tr></table>
+  ${[["pm","⭐ Premium · oy","19 000 so‘m"],["py","⭐ Premium · yil","99 000 so‘m · 3 kun bepul sinov"],["v1","👑 VIP · 30 kun","49 000 so‘m · Premium ichida"]].map(([v,n,s])=>`<button class="plan" data-a="plan" data-v="${v}" aria-pressed="${pl===v}"><div class="tx"><b>${n}</b><span class="sm">${s}</span></div>${v==="py"?'<span class="bdg">Foydali</span>':""}</button>`).join("")}
   <div class="two"><button class="btn yl" data-a="pay" data-t="Payme">Payme</button><button class="btn wh" data-a="pay" data-t="Click">Click</button></div>
-  <p class="sm" style="margin:0;text-align:center">To‘lovdan keyin tarif darhol yoqiladi. Prototipda to‘lov yo‘q.</p>`},
+  <button class="btn wh sm2" data-a="toast" data-t="3 kunlik bepul Premium yoqildi (prototip)">🎁 3 kun bepul sinab ko‘rish</button>
+  <p class="sm" style="margin:0;text-align:center">Narxlar — doyse.uz dagi DOYSE tariflari. To‘lovdan keyin tarif darhol yoqiladi. Prototipda to‘lov yo‘q.</p>`},
 pay(){return `<div class="grab"></div>${doy("togri","dcs big")}<h3 style="text-align:center">${S.sheet.t} sahifasi ochiladi</h3>
   <p class="sm" style="text-align:center;margin:0">Haqiqiy ilovada to‘lov ${S.sheet.t} ilovasida tasdiqlanadi va chek avtomatik yuboriladi. Prototip hech narsa yubormaydi.</p>
   <button class="btn" data-a="close">Yopish</button>`},
@@ -754,7 +755,7 @@ shop(){const it=[["🧊","Seriya muzlatgichi","bir kun o‘tkazsangiz seriya saq
   return `<div class="grab"></div><div class="row"><h3 style="flex:1">Tanga do‘koni</h3><span class="pill">🪙 ${S.coins}</span></div>
   <p class="sm" style="margin:0">Tanga har to‘g‘ri javob, seriya, duel va musobaqadan yig‘iladi.</p>
   ${it.map(([e,n,s,c,k])=>{const own=(k==="frame"&&S.frame)||(k==="hat"&&S.hat);return `<button class="shop" data-a="${own?"toast":"buy"}" data-t="Allaqachon sizda" data-k="${k}" data-c="${c}"><span class="ic y">${e}</span><div class="tx" style="flex:1"><b>${n}</b><span class="sm">${s}</span></div><span class="pill">${own?"✅ sizda":"🪙 "+c}</span></button>`}).join("")}`},
-lockvar(){return `<div class="grab"></div><h3>Bu variant yopiq</h3><p class="sm" style="margin:0">Bepul tarifda 2 ta variant ochiq. Qolganini tanga bilan bittalab yoki Premium bilan hammasini oching.</p>
+lockvar(){return `<div class="grab"></div><h3>Bu variant yopiq</h3><p class="sm" style="margin:0">Bepul tarifda 1-variant ochiq. Qolganini tanga bilan bittalab yoki Premium bilan hammasini oching.</p>
   <button class="btn yl" data-a="buy" data-k="var" data-c="200">🪙 200 ga bittasini ochish</button><button class="btn wh" data-a="premium">⭐ Hammasi — Premium</button>`},
 duel(){return `<div class="grab"></div>${doy("hayrat","dcs big")}<h3 style="text-align:center">⚔️ Duel</h3><p class="sm" style="margin:0;text-align:center">Do‘stingiz bilan bir xil 10 savol. Kim tezroq va to‘g‘riroq — g‘olib, +30 🪙.</p>
   <button class="btn yl" data-a="toast" data-t="Havola nusxalandi — do‘stingizga yuboring">🔗 Do‘stni chaqirish</button><button class="btn wh" data-a="start" data-m="duel">🎲 Tasodifiy raqib bilan</button>`},
