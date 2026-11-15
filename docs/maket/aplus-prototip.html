@@ -394,7 +394,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--sky);outline-of
     <div class="ctl"><span>Talaba holati</span><div class="sw" id="c-who">
       <button type="button" data-v="new">Yangi</button><button type="button" data-v="act">Faol</button><button type="button" data-v="grp">Guruhda</button><button type="button" data-v="live">Jonli dars</button></div></div>
     <div class="note" id="note"></div>
-    <p style="font-size:13px">Savollar — A+ bankidagi haqiqiy milliy sertifikat savollaridan 14 ta namuna, mavzuga bog‘lanmagan. Ism, reyting, VIP narxi va guruh ma’lumotlari — namuna. To‘lov tugmalari hech narsa yubormaydi.</p>
+    <p style="font-size:13px">Savollar — A+ bankidagi haqiqiy milliy sertifikat savollaridan 14 ta namuna, mavzuga bog‘lanmagan. Ism, reyting va guruh ma’lumotlari — namuna. VIP narxi — doyse.uz dagi joriy narx. To‘lov tugmalari hech narsa yubormaydi.</p>
   </div>
   <div class="ph" id="ph" data-s="1">
     <div class="hdr" id="hdr"></div>
@@ -742,7 +742,7 @@ premium(){const pl=S.sheet.p??"p1";return `<div class="grab"></div>
   <table class="cmp"><tr><th></th><th>Bepul</th><th>⭐ Premium</th><th>👑 VIP</th></tr>
   <tr><td>Kuniga savol</td><td>20</td><td>40</td><td>∞</td></tr><tr><td>Mavzuda bir martada</td><td>10</td><td>20</td><td>cheklovsiz</td></tr>
   <tr><td>Sinov variantlari</td><td>2</td><td>10</td><td>10 + tahlil</td></tr><tr><td>Blits</td><td>1/kun</td><td>∞</td><td>∞</td></tr></table>
-  ${[["p1","⭐ Premium · 1 oy","49 000 so‘m"],["p3","⭐ Premium · 3 oy","129 000 so‘m · oyiga 43 000"],["v1","👑 VIP · 1 oy","99 000 so‘m (namuna narx)"]].map(([v,n,s])=>`<button class="plan" data-a="plan" data-v="${v}" aria-pressed="${pl===v}"><div class="tx"><b>${n}</b><span class="sm">${s}</span></div>${v==="p3"?'<span class="bdg">Foydali</span>':""}</button>`).join("")}
+  ${[["p1","⭐ Premium · 1 oy","49 000 so‘m"],["p3","⭐ Premium · 3 oy","129 000 so‘m · oyiga 43 000"],["v1","👑 VIP · 30 kun","49 000 so‘m · doyse.uz dagi narx"]].map(([v,n,s])=>`<button class="plan" data-a="plan" data-v="${v}" aria-pressed="${pl===v}"><div class="tx"><b>${n}</b><span class="sm">${s}</span></div>${v==="p3"?'<span class="bdg">Foydali</span>':""}</button>`).join("")}
   <div class="two"><button class="btn yl" data-a="pay" data-t="Payme">Payme</button><button class="btn wh" data-a="pay" data-t="Click">Click</button></div>
   <p class="sm" style="margin:0;text-align:center">To‘lovdan keyin tarif darhol yoqiladi. Prototipda to‘lov yo‘q.</p>`},
 pay(){return `<div class="grab"></div>${doy("togri","dcs big")}<h3 style="text-align:center">${S.sheet.t} sahifasi ochiladi</h3>
