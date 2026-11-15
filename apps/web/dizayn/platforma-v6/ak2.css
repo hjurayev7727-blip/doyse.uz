@@ -18,7 +18,7 @@
 .ak2-ct small{color:var(--c-muted)}
 .ak2-bar{display:block;height:6px;border-radius:99px;background:var(--c-surface-3);overflow:hidden}
 .ak2-bar i{display:block;height:100%;background:var(--c-brand);border-radius:inherit}
-.ak2-fl{display:grid;grid-template-columns:1fr minmax(0,420px);gap:20px;align-items:center;padding:22px;border-radius:24px;background:radial-gradient(120% 120% at 100% 0,#1F3A75 0,#0B1B3A 60%);color:#fff;margin-bottom:24px;overflow:hidden}
+.ak2-fl{display:grid;grid-template-columns:1fr minmax(0,420px);gap:20px;align-items:center;padding:22px;border-radius:24px;background:radial-gradient(120% 120% at 100% 0,#3F3C37 0,#1D1C19 60%);color:#fff;margin-bottom:24px;overflow:hidden}
 .ak2 .ak2-fl h2{color:#fff!important;font-size:clamp(24px,3.2vw,34px);margin:6px 0 8px;line-height:1.15}
 .ak2-fl p{margin:0 0 16px;color:rgba(255,255,255,.78)}
 .ak2-fl .ak2-k{color:var(--c-brand)}

@@ -28,7 +28,7 @@ export function TodayTasks({ tasks }: { tasks: Task[] }) {
         const m = TASK[t.key];
         return (
           <li key={t.key}>
-            <Link href={t.href} className="flex items-center gap-3 rounded-[18px] bg-navy px-4 py-3.5 text-white shadow-[0_10px_24px_-14px_rgba(0,22,51,.7)] active:scale-[.99]">
+            <Link href={t.href} className="flex items-center gap-3 rounded-[18px] bg-navy px-4 py-3.5 text-white shadow-[0_10px_24px_-14px_rgba(23,22,20,.7)] active:scale-[.99]">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-gold-text"><m.icon size={22} aria-hidden /></span>
               <span className="min-w-0 flex-1">
                 <b className="block text-[15px]">{m.label}</b>

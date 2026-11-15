@@ -2,8 +2,8 @@
 /* gap pufagi */
 .say18{display:flex;align-items:flex-end;gap:6px;max-width:360px}
 .say18 .xd{flex:none;width:64px!important;height:64px!important;margin:0!important;filter:none!important}
-.say18 p{position:relative;margin:0 0 18px;padding:10px 14px;border-radius:16px 16px 16px 4px;background:#fff;color:#0B1B3A;font:600 14px/1.35 var(--sans);
- box-shadow:0 0 0 1.5px rgba(11,27,58,.1),0 10px 24px -14px rgba(11,27,58,.35);animation:pop18 .5s cubic-bezier(.2,1.5,.4,1) both .3s}
+.say18 p{position:relative;margin:0 0 18px;padding:10px 14px;border-radius:16px 16px 16px 4px;background:#fff;color:#1D1C19;font:600 14px/1.35 var(--sans);
+ box-shadow:0 0 0 1.5px rgba(29,28,25,.1),0 10px 24px -14px rgba(29,28,25,.35);animation:pop18 .5s cubic-bezier(.2,1.5,.4,1) both .3s}
 @keyframes pop18{from{opacity:0;transform:scale(.6) translateY(8px);transform-origin:0 100%}}
 /* fan chiplari — tanlangani o'z rangida */
 .fc8.on{background:var(--c)!important;color:#fff!important;box-shadow:0 8px 18px -10px var(--c)!important}.fc8.on i{background:#fff!important}
@@ -44,7 +44,7 @@
 .ak-more{margin-top:18px}
 .ak-more summary{cursor:pointer;font-weight:700;padding:10px 0}
 /* kod maydoni aniq ko‘rinsin; Kurs filtr chiplari telefonda sinmasin */
-.jn18 input{background:var(--c-surface,#fff);border:1.5px solid var(--c-line-2,rgba(11,27,58,.18));border-radius:14px;padding:0 14px;min-height:48px;color:inherit}
+.jn18 input{background:var(--c-surface,#fff);border:1.5px solid var(--c-line-2,rgba(29,28,25,.18));border-radius:14px;padding:0 14px;min-height:48px;color:inherit}
 .ak-fc>*{flex:none;white-space:nowrap}
 
 /* Mashqlar tabi: bitta asbob qatori (filtr + amallar), muqovali ixcham mavzu kartalari, 2 ustun */

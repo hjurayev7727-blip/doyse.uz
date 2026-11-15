@@ -52,7 +52,7 @@ export function PayMethods({ stars, getStarsUrl, paymeEnabled = false, onPayme, 
     // Payme — asosiy usul: to'q ko'k (navy) ajratilgan karta, oltin «Tavsiya etiladi» belgisi (narx — sarlavhada)
     payme: paymeEnabled ? (
       <button key="payme" type="button" onClick={() => { haptic.tap(); onPayme?.(); }}
-        className="relative flex w-full items-center gap-3 rounded-[18px] border-2 border-gold bg-[#0b1f3a] px-4 pb-3.5 pt-5 text-left text-white shadow-[0_10px_24px_-12px_rgba(11,31,58,.7)] transition hover:brightness-110 active:scale-[0.99]">
+        className="relative flex w-full items-center gap-3 rounded-[18px] border-2 border-gold bg-[#201f1c] px-4 pb-3.5 pt-5 text-left text-white shadow-[0_10px_24px_-12px_rgba(32,31,28,.7)] transition hover:brightness-110 active:scale-[0.99]">
         <span className="absolute -top-2.5 left-4 rounded-full bg-gold-grad px-2.5 py-0.5 text-[10.5px] font-extrabold tracking-wide text-navy">★ {PAYME_RECOMMENDED}</span>
         <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#00CCCC] text-white"><Wallet size={22} aria-hidden /></span>
         <span className="min-w-0 flex-1">

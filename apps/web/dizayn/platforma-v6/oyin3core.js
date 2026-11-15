@@ -11,8 +11,8 @@ const shuf = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) 
 const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
 const getJ = u => fetch(u).then(r => r.json()).catch(() => null);
 
-const FAN3 = { jh: ['Jinoyat huquqi', '⚖️', '#E0473F', '#7A1210'], dhn: ['Davlat va huquq nazariyasi', '🏛️', '#14A39C', '#06403D'], xoh: ['Xalqaro ommaviy huquq', '🌐', '#1FA2D0', '#06384B'],
-  kh: ['Konstitutsiyaviy huquq', '🇺🇿', '#8B5CF6', '#2E1466'], fh: ['Fuqarolik huquqi', '📜', '#4C7DF0', '#0E2A6B'], mol: ['Moliya huquqi', '💰', '#10B981', '#064E3B'],
+const FAN3 = { jh: ['Jinoyat huquqi', '⚖️', '#E0473F', '#7A1210'], dhn: ['Davlat va huquq nazariyasi', '🏛️', '#14A39C', '#06403D'], xoh: ['Xalqaro ommaviy huquq', '🌐', '#9B968C', '#36332F'],
+  kh: ['Konstitutsiyaviy huquq', '🇺🇿', '#807B6F', '#292723'], fh: ['Fuqarolik huquqi', '📜', '#888276', '#312F2A'], mol: ['Moliya huquqi', '💰', '#10B981', '#064E3B'],
   mul: ['Mulk huquqi', '🏠', '#84CC16', '#365314'], mh: ['Mehnat huquqi', '👷', '#F97316', '#7C2D12'] };
 const A = window.O3Art, XDm = (m, s, l) => window.XD ? XD(m, s, null, l) : '';
 const LITE = (typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion:reduce)').matches) || (navigator.deviceMemory || 8) <= 2;   // 24-poll 11: kuchsiz qurilmada harakat yengillashadi
@@ -42,10 +42,11 @@ function sets3() {   // oyinlar ro'yxati → mavzu to'plamlari {id:'fan-t', fan,
   for (const g of O3.list || []) { const id = g.fan + '-' + g.t; (M[id] ||= { id, fan: g.fan, t: g.t, title: g.title, ty: new Set(), n: 0 }); M[id].ty.add(g.type); if (g.type === 'quiz') M[id].n = g.n; }
   return Object.values(M).concat(O3.xs);
 }
-const HUE3 = { jh: 4, dhn: 176, xoh: 196, kh: 266, fh: 222, mol: 158, mul: 86, mh: 24 };
+const HUE3 = { jh: 4, dhn: 176, xoh: 40, kh: 340, fh: 30, mol: 158, mul: 86, mh: 24 };
+const nokok3 = x => { const h = x % 360; return h >= 185 && h <= 290 ? (h + 106) % 360 : h; };   // ko'k tus yo'q (15.11)
 function cov3(s, big) {   // muqova: fan tusidan boshlab har mavzu boshqa rangda, ustida katta raqam (AI rasm keyin)
-  const k = Number(String(s.t || '').replace(/\D/g, '')) || 1, hue = ((HUE3[s.fan] ?? 4) + (k - 1) * 23) % 360;
-  return `<div class="o3cov${big ? ' big' : ''}" style="--a:hsl(${hue} 72% 56%);--b:hsl(${(hue + 30) % 360} 70% 30%)"><span class="o3num">${String(k).padStart(2, '0')}</span><small>${h((FAN3[s.fan] || FAN3.jh)[0])}</small></div>`;
+  const k = Number(String(s.t || '').replace(/\D/g, '')) || 1, hue = nokok3((HUE3[s.fan] ?? 4) + (k - 1) * 23);
+  return `<div class="o3cov${big ? ' big' : ''}" style="--a:hsl(${hue} 72% 56%);--b:hsl(${nokok3(hue + 30)} 70% 30%)"><span class="o3num">${String(k).padStart(2, '0')}</span><small>${h((FAN3[s.fan] || FAN3.jh)[0])}</small></div>`;
 }
 function card3(s) {
   const on = O3.sel.has(s.id);

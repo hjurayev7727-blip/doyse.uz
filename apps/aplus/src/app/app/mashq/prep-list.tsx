@@ -52,7 +52,7 @@ export function SmartHero({ weak, used, target }: { weak: { title: string; pct: 
   const pct = Math.min(100, Math.round((used / Math.max(1, target)) * 100));
   return (
     <form action={startSmart} data-choice={choiceAttr({ k: "mode", mode: "smart", title: "Aqlli mashq" })}>
-      <button className="bg-royal relative w-full overflow-hidden rounded-[22px] border border-gold/45 p-5 text-left text-white shadow-[0_18px_40px_-22px_rgba(0,22,51,.95)]">
+      <button className="bg-royal relative w-full overflow-hidden rounded-[22px] border border-gold/45 p-5 text-left text-white shadow-[0_18px_40px_-22px_rgba(23,22,20,.95)]">
         <span className="inline-flex items-center gap-1.5 rounded-full border border-gold/50 bg-white/5 px-2.5 py-1 text-[11px] font-bold tracking-wide text-gold-2">
           <Sparkles size={13} aria-hidden /> A+ algoritmi
         </span>

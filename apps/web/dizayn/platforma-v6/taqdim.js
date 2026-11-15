@@ -11,7 +11,7 @@ const IC = { taqdim: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="
   belgi: '<path d="M4 6h16M4 10h10M4 14h16M4 18h8"/><path d="M15 9l5 5-3 3-5-5z"/>', jadval: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M12 4v16"/>',
   pen: '<path d="M4 20l4-1 11-11-3-3L5 16z"/>', up: '<path d="M12 16V4M7 9l5-5 5 5M5 20h14"/>', ai: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/>' };
 const T = { taqdim: 'Taqdimot', ochiq: 'Ochiq javob', ovoz: 'Soʻrovnoma', bulut: 'Soʻz buluti', belgi: 'Matndan belgilash', jadval: 'Jadval' };
-const COL = ['#B4231B', '#4B3DF0', '#1E9E57', '#F97316', '#0E9F9A', '#A855F7'];
+const COL = ['#B4231B', '#625D55', '#1E9E57', '#F97316', '#0E9F9A', '#F28B9C'];
 const sents = t => String(t || '').split(/(?<=[.!?;])\s+/).map(x => x.trim()).filter(Boolean).slice(0, 30);   // server bilan bir xil (dars.mjs sents)
 const S = { d: {}, rv: {}, ink: {}, pen: 0, busy: {} };   // d — yig'ma, rv — javob ochilgan, ink — chizilganlar (bosqich/slayd bo'yicha, faqat shu brauzerda)
 const key = (EF, l) => `${l.id}_${EF.i}_${l.sg[EF.i]?.t === 'taqdim' ? EF.j || 0 : 0}`;
@@ -48,7 +48,7 @@ function slide(l, s, EF, k) {
   else body = `<div class="tq-tsl">${g.h ? `<h2>${esc(g.h)}</h2>` : ''}${g.img ? `<img src="${file(g.img)}" alt="">` : ''}${g.txt ? `<p>${esc(g.txt).replace(/\n/g, '<br>')}</p>` : ''}</div>`;
   const ink = g.k === 'q' ? '' : `<canvas class="tq-ink${S.pen ? ' tq-on' : ''}" data-k="${k}"></canvas>`;
   return `<div class="tq-sl tq-k${g.k}">${body}${ink}</div>
-   <div class="tq-nav">${B('wh', act('sl', -1), '‹')}<span>${j + 1} / ${s.sl.length}</span>${B('wh', act('sl', 1), '›')}<span class="tq-sp"></span>${g.k === 'q' ? '' : `${[['#0B1B3A', 1], ['#B4231B', 2], ['#F5B400', 3]].map(([c, n]) => `<button class="tq-dot${S.pen === n ? ' tq-on' : ''}" style="--c:${c}" ${act('pen', n)} aria-label="Qalam"></button>`).join('')}${B('wh sm', act('pen', 0), S.pen ? 'Qalamni yopish' : `${I(IC.pen, 16)}Chizish`)}${B('wh sm', act('wipe', k), 'Tozalash')}`}</div>`;
+   <div class="tq-nav">${B('wh', act('sl', -1), '‹')}<span>${j + 1} / ${s.sl.length}</span>${B('wh', act('sl', 1), '›')}<span class="tq-sp"></span>${g.k === 'q' ? '' : `${[['#1D1C19', 1], ['#B4231B', 2], ['#F5B400', 3]].map(([c, n]) => `<button class="tq-dot${S.pen === n ? ' tq-on' : ''}" style="--c:${c}" ${act('pen', n)} aria-label="Qalam"></button>`).join('')}${B('wh sm', act('pen', 0), S.pen ? 'Qalamni yopish' : `${I(IC.pen, 16)}Chizish`)}${B('wh sm', act('wipe', k), 'Tozalash')}`}</div>`;
 }
 function board(l, s) {
   const EF = U().EF(), k = key(EF, l), x = S.d[k];
@@ -69,7 +69,7 @@ function inkDraw(c) { const g = c.getContext('2d'); g.clearRect(0, 0, c.width, c
 let line = null;
 const at = (c, e) => { const r = c.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; };
 document.addEventListener('pointerdown', e => { const c = e.target.closest?.('canvas.tq-ink.tq-on'); if (!c) return; e.preventDefault(); c.setPointerCapture(e.pointerId);
-  line = [['', '#0B1B3A', '#B4231B', '#F5B400'][S.pen], [at(c, e)]]; (S.ink[c.dataset.k] ||= []).push(line); });
+  line = [['', '#1D1C19', '#B4231B', '#F5B400'][S.pen], [at(c, e)]]; (S.ink[c.dataset.k] ||= []).push(line); });
 document.addEventListener('pointermove', e => { const c = e.target.closest?.('canvas.tq-ink.tq-on'); if (!c || !line) return; line[1].push(at(c, e)); inkDraw(c); });
 document.addEventListener('pointerup', () => { line = null; });
 addEventListener('resize', () => { if (document.querySelector('canvas.tq-ink')) inkInit(); });

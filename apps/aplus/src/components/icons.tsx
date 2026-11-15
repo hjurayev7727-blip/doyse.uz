@@ -20,7 +20,7 @@ export function BadgeIcon({ code, size = 22, className = "" }: { code: string; s
 
 const RANK_STYLE = [
   "bg-gold-grad text-navy",
-  "bg-[#d7dbe2] text-[#3b4556]",
+  "bg-[#dcdbd7] text-[#47443e]",
   "bg-[#e6c2a0] text-[#5c3a1c]",
 ];
 

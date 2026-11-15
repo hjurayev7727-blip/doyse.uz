@@ -205,7 +205,7 @@ async function Elonlar() {
     { k: "title", label: "Sarlavha", value: s(r?.title) }, { k: "body", label: "Matn", type: "long", value: s(r?.body), opt: true },
     { k: "tag", label: "Teg", type: "select", options: TAG, value: s(r?.tag || "yangilik") }, { k: "audience", label: "Kimga", type: "select", options: AUD, value: s(r?.audience || "all") },
     { k: "button_text", label: "Tugma matni", value: s(r?.button_text), opt: true }, { k: "action", label: "Tugma yo'li (/app/...)", value: s(r?.action), opt: true },
-    { k: "color", label: "Rang", type: "select", options: [["gold", "oltin"], ["blue", "ko'k"], ["green", "yashil"], ["purple", "binafsha"], ["red", "qizil"], ["navy", "to'q ko'k"]], value: s(r?.color || "gold") },
+    { k: "color", label: "Rang", type: "select", options: [["gold", "oltin"], ["green", "yashil"], ["red", "qizil"]], value: s(r?.color || "gold") },
     { k: "carousel", label: "Karuselda", type: "check", value: r?.carousel ? "on" : "" },
     { k: "status", label: "Holat", type: "select", options: [["draft", "qoralama"], ["active", "faol"], ["archived", "arxiv"]], value: s(r?.status || "draft") },
   ];

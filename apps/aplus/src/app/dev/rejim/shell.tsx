@@ -5,7 +5,7 @@ import { Logo } from "@/components/logo";
 
 export type Mode = "talaba" | "ustoz" | "admin";
 export const MODE = {
-  talaba: { label: "Talaba", color: "#0b1f3a", soft: "#e8eef7", text: "#0b1f3a" },
+  talaba: { label: "Talaba", color: "#201f1c", soft: "#eeedec", text: "#201f1c" },
   ustoz: { label: "Ustoz", color: "#0f8f7e", soft: "#e2f5f1", text: "#0b6b5f" },
   admin: { label: "Admin", color: "#c9a227", soft: "#f8efd2", text: "#8a6a10" },
 } as const;

@@ -4,11 +4,11 @@
 (function(){const st=document.createElement('style');st.textContent=
  /* dunyolar (fon + emblema) */
  'body.fgw #home,body.fgw #mashq,body.fgw #stat{position:relative}'+
- 'body.w-xoh{--fgbg:radial-gradient(circle at 18% 12%,#D7F4FB 0,transparent 38%),radial-gradient(circle at 85% 70%,#DCE7FF 0,transparent 45%),#EEF6FC}'+
- 'body.w-kh{--fgbg:repeating-linear-gradient(0deg,#F7F0FB 0,#F7F0FB 28px,#EFE3F7 29px)}'+
+ 'body.w-xoh{--fgbg:radial-gradient(circle at 18% 12%,#EFEFED 0,transparent 38%),radial-gradient(circle at 85% 70%,#E8E7E4 0,transparent 45%),#F5F5F4}'+
+ 'body.w-kh{--fgbg:repeating-linear-gradient(0deg,#F3F2F1 0,#F3F2F1 28px,#E8E7E5 29px)}'+
  'body.w-fh{--fgbg:linear-gradient(180deg,#FBF8F1,#F3EEE2)}'+
  'body.w-mh{--fgbg:repeating-linear-gradient(90deg,transparent 0 31px,#FDE6D2 31px 32px),repeating-linear-gradient(0deg,#FFF7EF 0 31px,#FDE6D2 31px 32px)}'+
- 'body.w-mol{--fgbg:linear-gradient(160deg,#EFFBF5,#E7F6FF)}body.w-mul{--fgbg:linear-gradient(170deg,#F5FBEA,#EEF6E0)}body.w-dhn{--fgbg:linear-gradient(180deg,#EEF8F7,#E8F1FB)}'+
+ 'body.w-mol{--fgbg:linear-gradient(160deg,#EFFBF5,#F4F4F2)}body.w-mul{--fgbg:linear-gradient(170deg,#F5FBEA,#EEF6E0)}body.w-dhn{--fgbg:linear-gradient(180deg,#EEF8F7,#F1F0EE)}'+
  'body.fgw,body.fgw #app{background:var(--fgbg)!important;background-attachment:fixed!important}'+
  '#fgEmb{position:fixed;right:-34px;top:70px;font-size:210px;opacity:.06;transform:rotate(-12deg);pointer-events:none;z-index:0}'+
  /* kasb unvoni */
@@ -114,7 +114,7 @@ function fgTasnif(){const R=FGR,n=R.items.length;let i=0;
 function fgSwipe(){const R=FGR,n=R.items.length;let i=0;
  const draw=()=>{const x=R.items[i];fgOpen(fgHead((i+1)+' / '+n,i,n)+'<div class="fg_card" id="fgCd">'+esc(x.t)+'</div><div class="fg_swb"><button style="background:#E5484D" onclick="fgS(0)">'+esc(R.L[0])+'</button><button style="background:#22C55E" onclick="fgS(1)">'+esc(R.L[1])+'</button></div>')};
  window.fgS=v=>{R.ans[i]=v;vib(8);const c=document.getElementById('fgCd');if(c){c.style.transform='translateX('+(v?'':'-')+'120%) rotate('+(v?'':'-')+'14deg)';c.style.opacity=0}setTimeout(()=>{i++;i<n?draw():fgFinish()},200)};draw()}
-function fgPair(){const R=FGR,n=R.L.length;let sel=null;const link={};const COL=['#5FD6C1','#F5B83D','#B4A3FF','#FF8E7A','#6FA6FF'];   // avval hammasini juftlaydi (xato qilishi mumkin), keyin «Tekshirish»
+function fgPair(){const R=FGR,n=R.L.length;let sel=null;const link={};const COL=['#5FD6C1','#F5B83D','#B3AFA8','#FF8E7A','#A9A59D'];   // avval hammasini juftlaydi (xato qilishi mumkin), keyin «Tekshirish»
  const draw=()=>{const lk=Object.keys(link).length,who=j=>Object.keys(link).find(k=>link[k]===j);
   fgOpen(fgHead('Chapdagi atamani o‘ngdagi ma’no bilan moslang',lk,n)+'<div class="fg_pairs" style="margin-top:14px">'+R.L.map((t,i)=>'<button class="'+(sel===i?'sel':'')+'" style="'+(link[i]!=null?'box-shadow:inset 0 0 0 3px '+COL[i]:'')+'" onclick="fgPL('+i+')">'+esc(t)+'</button><button style="'+(who(i)!=null?'box-shadow:inset 0 0 0 3px '+COL[who(i)]:'')+'" onclick="fgPR('+i+')">'+esc(R.R[i])+'</button>').join('')+'</div>'+(lk===n?'<button class="fg_go" onclick="fgPK()">✔ Tekshirish</button>':''))};
  window.fgPL=i=>{if(link[i]!=null)delete link[i];sel=i;draw()};window.fgPR=j=>{if(sel==null)return;for(const k in link)if(link[k]===j)delete link[k];link[sel]=j;sel=null;vib(8);draw()};

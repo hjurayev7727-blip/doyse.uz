@@ -12,7 +12,7 @@
 .bt12::-webkit-scrollbar{display:none}
 .bs12{flex:0 0 100%;scroll-snap-align:start;display:grid;gap:14px;padding:12px 12px 20px;box-sizing:border-box;border-radius:28px;background:var(--c-surface);border:1px solid var(--c-line);color:var(--c-text);text-decoration:none}
 .bs12 .cv12{aspect-ratio:21/9;border-radius:20px}
-.cv12.pp12{background:radial-gradient(55% 85% at 50% 100%,color-mix(in srgb,var(--c) 75%,transparent),transparent 72%),#0B1B3A}
+.cv12.pp12{background:radial-gradient(55% 85% at 50% 100%,color-mix(in srgb,var(--c) 75%,transparent),transparent 72%),#1D1C19}
 .pw12{position:absolute;inset:0;display:grid;place-items:center;padding:0 4%;text-align:center;font-weight:900;font-size:clamp(34px,8.6vw,124px);line-height:.88;letter-spacing:-.04em;text-transform:uppercase;color:#fff}
 .bx12{display:grid;gap:6px;padding:0 10px}
 .bx12 b{font-size:clamp(24px,3.2vw,36px);line-height:1.1;letter-spacing:-.02em}

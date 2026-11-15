@@ -1,7 +1,7 @@
 /* Doysecha (199–200) — site/x.js dagi Tergovchi papka maskoti, asl zumrad+marjon. Bundle nomlari bilan to'qnashmasligi uchun alohida IIFE; window.XD(kayfiyat,o'lcham,yorliq,jonli). */
 (()=>{
-const EM='#F5B400',EMD='#D99A00',CO='#E8A600',INK='#0B1B3A',CR='#FFF7EA';   // 328: brend — sariq papka + to'q ko'k (oldin zumrad+marjon)
-const FAN=['#F5B83D','#0E9F9A','#06B6D4','#A855F7','#3B82F6','#10B981','#84CC16','#F97316'];
+const EM='#F5B400',EMD='#D99A00',CO='#E8A600',INK='#1D1C19',CR='#FFF7EA';   // 328: brend — sariq papka + to'q ko'k (oldin zumrad+marjon)
+const FAN=['#F5B83D','#0E9F9A','#F5C451','#F28B9C','#D9D4CB','#10B981','#84CC16','#F97316'];
 const svg=(vb,s,inner,c)=>'<svg viewBox="'+vb+'" width="'+s+'" height="'+s+'"'+(c?' class="'+c+'"':'')+' aria-hidden="true">'+inner+'</svg>';
 const XL={FAN,
  full:s=>{let t='';FAN.forEach((c,i)=>{const a=-56+i*16;t+='<g transform="rotate('+a+' 100 156)"><path d="M86 66v-8a5 5 0 0 1 5-5h18a5 5 0 0 1 5 5v8h4a5 5 0 0 1 5 5v80h-50v-80a5 5 0 0 1 5-5z" fill="'+c+'" stroke="'+INK+'" stroke-width="3" stroke-linejoin="round"/></g>'});

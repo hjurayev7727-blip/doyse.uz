@@ -25,7 +25,7 @@ export function DarsOffer({ status, groupName, form }: {
 }) {
   return (
     <div className="mx-auto max-w-lg space-y-4">
-      <section className="bg-royal overflow-hidden rounded-[22px] p-5 text-white shadow-[0_18px_40px_-22px_rgba(0,22,51,.95)]">
+      <section className="bg-royal overflow-hidden rounded-[22px] p-5 text-white shadow-[0_18px_40px_-22px_rgba(23,22,20,.95)]">
         <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[.14em] text-gold-2"><Lock size={13} aria-hidden /> Guruh darsi · faqat ustoz biriktiradi</p>
         <h1 className="mt-2 text-[24px] font-extrabold leading-tight">Imtihongacha ustoz bilan — har kuni reja asosida</h1>
         <p className="mt-2 text-sm text-slate-300">To‘lov qiling, chekni yuklang — tasdiqlangach guruhga avtomatik qo‘shilasiz.</p>

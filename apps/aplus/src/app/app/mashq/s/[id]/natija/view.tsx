@@ -19,7 +19,7 @@ export type NatijaData = {
   mode: string;
 };
 
-const CONF = ["#FFC94D", "#00EAFC", "#FF5A6A", "#19C37D", "#1F5BFF", "#FFC94D", "#FF8FB1", "#00EAFC", "#19C37D", "#FF5A6A", "#FFC94D", "#1F5BFF"];
+const CONF = ["#FFC94D", "#00EAFC", "#FF5A6A", "#19C37D", "#706C62", "#FFC94D", "#FF8FB1", "#00EAFC", "#19C37D", "#FF5A6A", "#FFC94D", "#706C62"];
 
 export function NatijaView({ d, children }: { d: NatijaData; children?: ReactNode }) {
   const wrong = d.total - d.correct;

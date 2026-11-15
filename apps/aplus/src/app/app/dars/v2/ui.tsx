@@ -48,7 +48,7 @@ function StepRow({ s }: { s: StepView }) {
 export function DayCard({ eyebrow, when, topic, steps }: { eyebrow: string; when: string; topic: string; steps: StepView[] }) {
   const done = steps.filter((s) => s.state === "done").length;
   return (
-    <section className="overflow-hidden rounded-[22px] border border-gold/50 bg-card shadow-[0_18px_40px_-28px_rgba(11,31,58,.6)]">
+    <section className="overflow-hidden rounded-[22px] border border-gold/50 bg-card shadow-[0_18px_40px_-28px_rgba(32,31,28,.6)]">
       <div className="bg-hero px-5 pt-4 pb-5 text-white">
         <div className="flex items-center justify-between gap-2">
           <span className="eyebrow">★ {eyebrow}</span>

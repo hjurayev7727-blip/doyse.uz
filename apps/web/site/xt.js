@@ -5,13 +5,13 @@
 const $=id=>document.getElementById(id),E=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const DAY=864e5,HR=36e5;
 // fanlar: ikonka va dasta rangi (src/fan.mjs FAN_DEF tartibi)
-const XF=[['jh','Jinoyat','scale','#E9A20F'],['dhn','DHN','landmark','#0E9F9A'],['xoh','XOH','globe','#0891B2'],['kh','Konstitutsiya','constitution','#9333EA'],['fh','Fuqarolik','scroll','#2563EB'],['mol','Moliya','coins','#059669'],['mul','Mulk','building','#65A30D'],['mh','Mehnat','briefcase','#EA580C']];
+const XF=[['jh','Jinoyat','scale','#E9A20F'],['dhn','DHN','landmark','#0E9F9A'],['xoh','XOH','globe','#8B8579'],['kh','Konstitutsiya','constitution','#6F6A60'],['fh','Fuqarolik','scroll','#726D63'],['mol','Moliya','coins','#059669'],['mul','Mulk','building','#65A30D'],['mh','Mehnat','briefcase','#EA580C']];
 const XFI=Object.fromEntries(XF.map(f=>[f[0],f]));
 window.XFI=XFI;
 // v30 fan reestri — emoji o'rniga SVG ikonka
 try{Object.keys(V3D).forEach(k=>{if(XFI[k])V3D[k].ic=IC(XFI[k][2])})}catch(e){}
 // jamoa ranglari (src/game.mjs DEFAULT_TEAMS) — boshqa nomlar uchun barqaror rang
-const TCOL={BAYT:'#DC4E5C',LOGOS:'#1D9BF0',SIGMA:'#7C3AED',QALQON:'#0E9F6E',AMID:'#F97316'},TPAL=['#DC4E5C','#1D9BF0','#7C3AED','#0E9F6E','#F97316','#DB2777','#0891B2','#65A30D'];
+const TCOL={BAYT:'#DC4E5C',LOGOS:'#9A948A',SIGMA:'#6B665D',QALQON:'#0E9F6E',AMID:'#F97316'},TPAL=['#DC4E5C','#9A948A','#6B665D','#0E9F6E','#F97316','#DB2777','#8B8579','#65A30D'];
 const tcol=n=>{n=String(n||'');if(TCOL[n.toUpperCase()])return TCOL[n.toUpperCase()];let h=0;for(const c of n)h=(h*31+c.charCodeAt(0))|0;return TPAL[Math.abs(h)%TPAL.length]};
 const shd=(n,w)=>'<span class="xshd" style="width:'+(w||34)+'px;height:'+Math.round((w||34)*1.12)+'px;background:'+tcol(n)+';font-size:'+Math.round((w||34)*.42)+'px">'+E(String(n||'?').charAt(0).toUpperCase())+'</span>';
 window.xTeamCol=tcol;window.xShield=shd;
@@ -68,8 +68,8 @@ window.centerPaint=function(){const c=$('center');if(!c)return;const s=(typeof C
   '<div class="xsec"><b>Bugun</b><span>'+td+'/10 savol</span></div>'+
   '<div class="xrow" onclick="'+E(nx[3])+'"><span class="rg" style="background:conic-gradient(var(--x-em) 0 '+td*10+'%,var(--x-sf) 0)"><i>'+td+'/10</i></span><span style="flex:1;min-width:0"><b>'+E(String(nx[1]))+'</b><small>'+E(String(nx[2]))+'</small></span><span class="gx">'+IC('chev-r')+'</span></div>'+
   // v32 (B1): «Kunning ishi» alohida qatori olib tashlandi — «Bugungi qadam» (nextStep) va Tayyorlovda; (B6) Duel faqat shu yerda, qulf bir xil
-  '<div class="xrow" onclick="g31Open()"><span class="ti" style="background:linear-gradient(135deg,#4F46E5,#0EA5E9)">'+IC('dice')+'</span><span style="flex:1;min-width:0"><b>O‘yinlar</b><small>Atamalar yomg‘iri · Malakalash zanjiri'+(s.prem?'':' · 🔒 Premium')+'</small></span><span class="gx">'+IC('chev-r')+'</span></div>'+
-  '<div class="xrow" onclick="duelMenu()"><span class="ti" style="background:#7C3AED">'+IC('swords')+'</span><span style="flex:1;min-width:0"><b>Duel'+(s.prem?'':' '+IC('lock','sm'))+'</b><small>Do‘stingizni 10 savolga chaqiring</small></span><span class="gx">'+IC('chev-r')+'</span></div>'+
+  '<div class="xrow" onclick="g31Open()"><span class="ti" style="background:linear-gradient(135deg,#646057,#A09B91)">'+IC('dice')+'</span><span style="flex:1;min-width:0"><b>O‘yinlar</b><small>Atamalar yomg‘iri · Malakalash zanjiri'+(s.prem?'':' · 🔒 Premium')+'</small></span><span class="gx">'+IC('chev-r')+'</span></div>'+
+  '<div class="xrow" onclick="duelMenu()"><span class="ti" style="background:#6B665D">'+IC('swords')+'</span><span style="flex:1;min-width:0"><b>Duel'+(s.prem?'':' '+IC('lock','sm'))+'</b><small>Do‘stingizni 10 savolga chaqiring</small></span><span class="gx">'+IC('chev-r')+'</span></div>'+
   (typeof lrnHtml==='function'?lrnHtml():'');
  if(!CT_T)CT_T=setInterval(ctTick,1000);
  try{homeExtras()}catch(e){}

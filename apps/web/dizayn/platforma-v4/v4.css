@@ -2,7 +2,7 @@
 @font-face{font-family:Bricolage;src:url(fonts/bricolage-latin.woff2) format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:Bricolage;src:url(fonts/bricolage-latin-ext.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+1E00-1EFF,U+2020,U+20A0-20AB}
 :root{--s0:#061210;--s1:#0E201C;--s2:#132A25;--s3:#1A3530;--bd:rgba(255,255,255,.07);--bd2:rgba(255,255,255,.13);--tx:#EAF5F2;--tx2:#C3D6D1;--tx3:#86A29A;--gold:#F5B83D;--gold2:#FFD98A;--ok:#2FD58A;--no:#FF6B70;
- --ac:#14A38B;--ac2:#5FD6C1;--grad:linear-gradient(140deg,#25C2A4 0%,#0B8C76 42%,#00594A 78%,#003A31 100%);--coral:#F57A5D;--vio:#9A80FF;--blue:#5AA2FF;
+ --ac:#14A38B;--ac2:#5FD6C1;--grad:linear-gradient(140deg,#25C2A4 0%,#0B8C76 42%,#00594A 78%,#003A31 100%);--coral:#F57A5D;--vio:#999389;--blue:#A4A097;
  --sh:inset 0 1px 0 rgba(255,255,255,.04),0 12px 30px -16px rgba(0,0,0,.8);--gl:rgba(10,24,21,.78);--r:20px}
 [data-theme=light]{--s0:#EDF3F1;--s1:#FFFFFF;--s2:#F4F8F6;--s3:#E7EFEC;--bd:rgba(12,52,44,.09);--bd2:rgba(12,52,44,.16);--tx:#0C221E;--tx2:#2C4740;--tx3:#62786F;--gold:#E9A31B;--gold2:#B97A0C;--sh:0 1px 2px rgba(12,52,44,.05),0 10px 26px -14px rgba(12,52,44,.22);--gl:rgba(255,255,255,.8)}
 body{font-family:Manrope,system-ui,sans-serif;background:var(--s0)}
@@ -24,7 +24,7 @@ h1,h2,h3,.hd h2,.wel h1,.gh h1,.ph2 h1,.fh2 h1,.cl b,.cs2 b,.pd em,.kp b,.gst b,
 .ni.on .ie svg{color:#fff}
 .lg2{background:var(--grad)}
 .brand{font-family:Bricolage,Manrope,sans-serif;font-weight:800;font-size:20px}
-.aplus{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 6px;border-radius:9px;background:linear-gradient(150deg,#1B2B5E,#0B1533);color:#F5C451;font:800 13px Bricolage,sans-serif;box-shadow:inset 0 0 0 1px rgba(245,196,81,.5)}
+.aplus{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 6px;border-radius:9px;background:linear-gradient(150deg,#302E2A,#181715);color:#F5C451;font:800 13px Bricolage,sans-serif;box-shadow:inset 0 0 0 1px rgba(245,196,81,.5)}
 /* bento */
 .bento{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-bottom:8px}
 .bx{position:relative;border-radius:22px;padding:18px;background:var(--s1);box-shadow:inset 0 0 0 1px var(--bd),var(--sh);overflow:hidden;min-width:0}
@@ -45,10 +45,10 @@ h1,h2,h3,.hd h2,.wel h1,.gh h1,.ph2 h1,.fh2 h1,.cl b,.cs2 b,.pd em,.kp b,.gst b,
 .bx b.big{display:block;font:800 30px/1 Bricolage,sans-serif;color:var(--tx)}
 .bx small.m{color:var(--tx3);font-weight:700;font-size:12.5px}
 .dots{display:flex;gap:4px;margin-top:12px}.dots i{flex:1;height:6px;border-radius:9px;background:var(--s3)}.dots i.on{background:linear-gradient(90deg,#FF9A7A,#F5B83D)}
-.bx.ser{background:linear-gradient(135deg,#3A2A7A,#1C1446);color:#fff}
-.bx.ser .lb{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#C9BBFF}
-.bx.ser h3{font:800 22px/1.15 Bricolage,sans-serif;margin:4px 0 2px}.bx.ser p{font-size:13px;color:#D7CEFF}
-.bx.apx{background:linear-gradient(150deg,#1B2B5E,#0B1533);color:#fff}
+.bx.ser{background:linear-gradient(135deg,#3A3833,#1E1C1A);color:#fff}
+.bx.ser .lb{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#C7C4BE}
+.bx.ser h3{font:800 22px/1.15 Bricolage,sans-serif;margin:4px 0 2px}.bx.ser p{font-size:13px;color:#D6D4D0}
+.bx.apx{background:linear-gradient(150deg,#302E2A,#181715);color:#fff}
 .bx.apx .lb{color:#F5C451;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .bx.apx h3{font:800 22px/1.15 Bricolage,sans-serif;margin:4px 0 6px}
 .bar3{height:8px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden;margin:8px 0 4px}.bar3 i{display:block;height:100%;background:linear-gradient(90deg,#F5C451,#FFE7A3)}
@@ -83,10 +83,10 @@ h1,h2,h3,.hd h2,.wel h1,.gh h1,.ph2 h1,.fh2 h1,.cl b,.cs2 b,.pd em,.kp b,.gst b,
 .ch .n4{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font:800 16px Bricolage,sans-serif;background:var(--s2);color:var(--ac2)}
 .ch b{display:block;font-weight:800;color:var(--tx)}
 /* A+ */
-.aph{position:relative;padding:26px;border-radius:26px;overflow:hidden;color:#fff;background:radial-gradient(80% 120% at 85% 0%,#2A3F86,transparent 60%),linear-gradient(150deg,#1B2B5E,#0B1533);box-shadow:0 30px 60px -36px #0B1533}
+.aph{position:relative;padding:26px;border-radius:26px;overflow:hidden;color:#fff;background:radial-gradient(80% 120% at 85% 0%,#47443E,transparent 60%),linear-gradient(150deg,#302E2A,#181715);box-shadow:0 30px 60px -36px #181715}
 .aph .aplus{width:56px;height:56px;font-size:24px;border-radius:16px}
 .aph h1{font:800 clamp(30px,3.4vw,44px)/1.05 Bricolage,sans-serif;margin:12px 0 6px}
-.aph p{color:#C8D2F0;max-width:36em}
+.aph p{color:#D4D2CE;max-width:36em}
 .vars{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .vr{padding:14px;border-radius:16px;background:var(--s1);box-shadow:inset 0 0 0 1px var(--bd);text-align:left;cursor:pointer}
 .vr b{display:block;font:800 22px/1 Bricolage,sans-serif;color:var(--tx)}.vr small{color:var(--tx3);font-weight:700;font-size:12px}
@@ -104,9 +104,9 @@ h1,h2,h3,.hd h2,.wel h1,.gh h1,.ph2 h1,.fh2 h1,.cl b,.cs2 b,.pd em,.kp b,.gst b,
 .md{background:var(--s1);color:var(--tx)}.md>p,.opt p,.note{color:var(--tx3)}.opt{background:var(--s2)}
 .opt .pill{width:100%}
 /* ikki eshik */
-.door{display:flex;align-items:center;gap:14px;padding:16px;border-radius:20px;background:linear-gradient(120deg,#0E2F6B,#123C8C);color:#fff}
+.door{display:flex;align-items:center;gap:14px;padding:16px;border-radius:20px;background:linear-gradient(120deg,#34322D,#44413B);color:#fff}
 .door .tq{width:84px;height:84px;border-radius:12px;background:#fff;padding:6px;flex:none}
-.door b{font:800 18px Bricolage,sans-serif}.door p{font-size:13px;color:#CFE0FF}
+.door b{font:800 18px Bricolage,sans-serif}.door p{font-size:13px;color:#E0DFDC}
 /* rejim: oddiy */
 html.lite *,html.lite *:before,html.lite *:after{animation:none!important;transition:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 /* o'yin pleyeri v33 tilida */

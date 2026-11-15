@@ -2,7 +2,7 @@
    Katalog (qidiruv + tablar, muqovali karta, kutish ro'yxati), kurs sahifasi (tarkib + progress, o'ngda baho/TOP 10), dars pleyeri (chapda mundarija).
    Matn va test — akademiya.js (akBody, akTest, akFinal), sotib olish — st3e.js (akBuyBlock, data-akb), statistika — GET /api?action=akst. ---------- */
 let AK2S = null, AK2L = 0, AK2Q = '', AK2FL = '';
-const ak2Col = () => ['#141B2B', '#2B3A5C'];   // 13.11: hamma muqova bitta brend rangida (to'q + sariq urg'u); mazmunni illyustratsiya ko'rsatadi
+const ak2Col = () => ['#1C1B19', '#3D3A35'];   // 13.11: hamma muqova bitta brend rangida (to'q + sariq urg'u); mazmunni illyustratsiya ko'rsatadi
 const AK2OK = ic2('<path d="M5 12.5l4.5 4.5L19 7.5"/>', 14);
 const AK2LK = '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>';
 function ak2Stats() {

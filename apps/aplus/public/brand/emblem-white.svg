@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 202 190" width="404" height="380"><defs>
-  <linearGradient id="dBlue" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#8BE6FF"/><stop offset=".3" stop-color="#3CC8F0"/><stop offset="1" stop-color="#1F7AE0"/></linearGradient>
-  <linearGradient id="dBlueIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F94EC"/><stop offset="1" stop-color="#1450B8"/></linearGradient>
+  <linearGradient id="dBlue" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#DBD9D5"/><stop offset=".3" stop-color="#BCB9B2"/><stop offset="1" stop-color="#7F7A6F"/></linearGradient>
+  <linearGradient id="dBlueIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#958F85"/><stop offset="1" stop-color="#5A564E"/></linearGradient>
   <linearGradient id="dGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7E7AE"/><stop offset=".45" stop-color="#E5C46E"/><stop offset="1" stop-color="#B8902F"/></linearGradient>
-  <linearGradient id="lBlue" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#3CC8F0"/><stop offset=".4" stop-color="#1F7AE0"/><stop offset="1" stop-color="#1450B8"/></linearGradient>
-  <linearGradient id="lBlueIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F7AE0"/><stop offset="1" stop-color="#0F3F96"/></linearGradient>
+  <linearGradient id="lBlue" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#BCB9B2"/><stop offset=".4" stop-color="#7F7A6F"/><stop offset="1" stop-color="#5A564E"/></linearGradient>
+  <linearGradient id="lBlueIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7F7A6F"/><stop offset="1" stop-color="#47443E"/></linearGradient>
   <linearGradient id="lGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2BC57"/><stop offset=".5" stop-color="#C9A043"/><stop offset="1" stop-color="#8C6A1E"/></linearGradient>
   <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <radialGradient id="floor" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3CC8F0" stop-opacity=".5"/><stop offset="1" stop-color="#3CC8F0" stop-opacity="0"/></radialGradient>
+  <radialGradient id="floor" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#BCB9B2" stop-opacity=".5"/><stop offset="1" stop-color="#BCB9B2" stop-opacity="0"/></radialGradient>
 
   <!-- Shakllar (bitta joyda — har versiya faqat bo'yoqni almashtiradi) -->
   <path id="legL" d="M98 22 L46 170 L68 170 L102 70 Z"/>

@@ -50,4 +50,9 @@ for s in sorted(U.rglob('*')):
     if s.is_file():
         d = T / s.relative_to(U); assert not d.exists(), f"{d.relative_to(T)} manbada paydo bo'ldi — ustiga yozilmaydi, ko'chirishni hal qiling"
         d.parent.mkdir(parents=True, exist_ok=True); shutil.copy2(s, d)
-print('✅ patch: package.json, next.config.ts, api/doyse (route, play, oyin, dars), aplus-ustiga')
+# ---------- 4) ranglar (15.11, egasi qarori): ko'k yo'q — ko'k tusli har rang shu yorqinlikdagi iliq kulrang/qoraga (scripts/ranglar.py) ----------
+sys.path.insert(0, str(ROOT / 'scripts')); import ranglar
+for p in ranglar.fayllar([T / 'src', T / 'public']):
+    t = p.read_text(errors='surrogateescape'); n = ranglar.qayta(t)
+    if n != t: p.write_text(n, errors='surrogateescape')
+print('✅ patch: package.json, next.config.ts, api/doyse (route, play, oyin, dars), aplus-ustiga, ranglar')
