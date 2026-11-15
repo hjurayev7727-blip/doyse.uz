@@ -111,11 +111,43 @@
     if (bg[3] >= 0.3) el.style.setProperty('--lg-rgb', bg.slice(0, 3).map(Math.round).join(','));   // xira oq qatlam (rgba(255,255,255,.07)) — rangsiz shisha, oq emas
     if (bg[3] > 0.05 && (Math.abs(lum(bg) - lum(page)) > 0.35 || Math.max(...bg.slice(0, 3)) - Math.min(...bg.slice(0, 3)) > 100)) el.classList.add('lg-solid');   // to'q yoki yorqin rang (sariq CTA) xiralashmasin
     if (img.includes('gradient')) el.style.setProperty('--lg-oimg', img);
-    if (Number.parseFloat(bw) > 0 && chroma(rgba(bc)) > 80) el.classList.add('lg-kb');   // rangli ramka — tanlov/holat belgisi, saqlanadi
-    const ring = sh.split(/,(?![^(]*\))/).filter((x) => chroma(rgba(x)) > 80).join(',');   // rangli halqa soyasi ham
-    if (ring) el.style.setProperty('--lg-osh', ring);
+    // tanlangan holat (rangli ramka yoki halqa) — egasi 15.11: ramka emas, shisha rangi bilan
+    const sel = Number.parseFloat(bw) > 0 && chroma(rgba(bc)) > 80 ? rgba(bc) : sh.split(/,(?![^(]*\))/).map(rgba).find((c) => chroma(c) > 80 && c[3] > 0.3);
+    if (sel) { el.classList.add('lg-kb'); el.style.setProperty('--lg-rgb', tint(sel)); }
     memo.set(el, Object.fromEntries(['--lg-rgb', '--lg-oimg', '--lg-osh'].map((k) => [k, el.style.getPropertyValue(k)])));
     if (!inner && io) io.observe(el);
+  }
+  // --- ramkasiz (egasi 15.11, iOS 27): ko'rinadigan chegara, halqa va qattiq «3D» pastki soya olib tashlanadi; ajratish — material, nozik soya, yorug'lik.
+  // O'yin sahnalari (chizilgan elementlar), jadval, forma maydonlari, rasm — tegilmaydi. Fokus halqasi — glass.css (:focus-visible).
+  const NOFRAME = '.zj,.o3play,.o3ov,.lg-stage,[class*=stage],canvas,svg,table,input,textarea,select,hr,img,video,[data-lg=off]';
+  const framed = new WeakMap();
+  const tint = (c) => c.slice(0, 3).map((v) => Math.round(v * 0.24 + 255 * 0.76)).join(',');
+  function deframe(el) {
+    if (framed.has(el) || el.closest(NOFRAME)) return;
+    const cs = getComputedStyle(el), p = {};
+    if (['Top', 'Right', 'Bottom', 'Left'].some((s) => Number.parseFloat(cs[`border${s}Width`]) > 0 && rgba(cs[`border${s}Color`])[3] > 0.05)) {
+      const bc = rgba(cs.borderTopColor), bg = rgba(cs.backgroundColor);
+      if (chroma(bc) > 80 && (bg[3] < 0.3 || chroma(bg) < 60) && !isGlass(el)) p['background-color'] = `rgb(${tint(bc)})`;   // tanlov — fon bilan
+      p['border-color'] = 'transparent';
+    }
+    if (cs.boxShadow !== 'none' && !isGlass(el)) {
+      const parts = cs.boxShadow.split(/,(?![^(]*\))/);
+      const keep = parts.filter((x) => {
+        const [ox = 0, oy = 0, b = 0, s = 0] = (x.replace(/(rgba?|color)\([^)]*\)/g, '').match(/-?[\d.]+px/g) || []).map(Number.parseFloat);
+        if (!ox && !oy && !b && s) return false;   // halqa (0 0 0 Npx) — ramka
+        if (!b && (ox || oy)) return false;   // qattiq pastki «3D» soya
+        return true;
+      });
+      if (keep.length !== parts.length) p['box-shadow'] = keep.join(',') || 'none';
+    }
+    framed.set(el, p);
+    for (const [k, v] of Object.entries(p)) el.style.setProperty(k, v, 'important');
+  }
+  function unframe(el) {
+    const p = framed.get(el);
+    if (!p) return;
+    framed.delete(el);
+    for (const k of Object.keys(p)) el.style.removeProperty(k);
   }
   function strip(el) {
     el.classList.remove(...GLASS, 'lg-press');
@@ -136,6 +168,8 @@
     for (const t of root.querySelectorAll('[data-lg-tg]')) t.replaceWith(toggle());   // profil: «Yengil ko'rinish» joyi
     if (root.matches(CAND)) check(root);
     for (const el of root.querySelectorAll(CAND)) check(el);
+    deframe(root);
+    for (const el of root.querySelectorAll('*')) deframe(el);
   }
 
   // --- yorug'lik: sichqoncha/giroskop global o'zgaruvchilarni suradi (bitta stil yozuvi)
@@ -177,6 +211,7 @@
   function reset() {
     for (const el of D.querySelectorAll('.lg-s,.lg-b,.lg-c,.lg-clear,.lg-stage')) strip(el);
     for (const el of D.querySelectorAll(CAND)) seen.delete(el);
+    for (const el of D.querySelectorAll('*')) unframe(el);
   }
   function mode() {
     if (H.classList.contains('lg-on')) reset();
@@ -203,6 +238,10 @@
     for (const m of list) {
       if (m.type === 'attributes') {
         const t = m.target;
+        if (framed.has(t)) {
+          if (m.attributeName === 'style') { const p = framed.get(t); for (const [k, v] of Object.entries(p)) if (!t.style.getPropertyValue(k)) t.style.setProperty(k, v, 'important'); if (!isGlass(t)) continue; }
+          else unframe(t);   // holat o'zgardi — asl ramka/rangni qayta o'qish uchun
+        }
         if (isGlass(t)) {
           if (m.attributeName === 'style') { restore(t); continue; }
           if (m.attributeName === 'class' && appClass(m.oldValue) === appClass(t.getAttribute('class'))) continue;   // faqat lg-* o'zgardi — o'zimiz
