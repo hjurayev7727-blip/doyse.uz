@@ -1,0 +1,50 @@
+# Yagona dizayn standarti v4 (15.11.2026 kech, egasi — 12 poll)
+
+Sabab: Liquid Glass + «ko‘k yo‘q» relizi (945f80a, ce0c1bb) prodda aralash rang berdi. A+ da ko‘k mexanik ravishda kulrangga
+almashdi, yashil/pushti/sariq esa qoldi (kodda 280 xil rang). DOYSE Mini App’da 8 ta fayl eski `?v=` da qolib, Telegram keshi
+eski zumradni yangi sariq bilan aralashtirdi. Bu hujjat — DOYSE sayt, Mini App, A+ va admin uchun bitta qoida.
+`docs/IOS27-TIZIM.md` bilan ziddiyat bo‘lsa — shu hujjat ustun.
+
+## 1. Palitra (boshqa rang yo‘q)
+
+| Vazifa | Rang | Qayerda |
+|---|---|---|
+| Sariq | `#F5B400` | Faqat urg‘u: asosiy tugma, faol tab, raqam, progress, Premium toji. Ustidagi matn — qora. |
+| Qora | `#111111` | Matn; asosiy karta, mavzu/o‘yin kartasi, Premium kartasi foni. |
+| Oq | `#FFFFFF`, fon `#F6F5F2` | Sahifa foni, oddiy kartalar. |
+| Qizil | to‘ldirish `#E0001B` (ustida oq matn), matn `#B00017` | Ikkinchi brend rang: seriya olovi, xato, zaif mavzu, xavfli amal, yangi belgisi. |
+| Neytral | `#F1F0EC`, `#E8E7E2`, matn `#3A3A38` | Ikkinchi darajali fon va matn, chiziqlar. |
+| Yashil | `#17663A`, fon `#E6F4EA` | FAQAT to‘g‘ri javob / bajarildi belgisi. Banner, karta, tugma yashil bo‘lmaydi. |
+
+Kulrang-jigarrang (`#706C62`, `#99948A`, `#A5A198`…), zumrad, pushti, binafsha, ko‘k, to‘q sariq gradiyent — yo‘q.
+Gradiyent faqat bitta rang ichida (qora → to‘q kulrang) yoki umuman yo‘q. Kamalak yo‘q.
+
+## 2. Komponentlar (A+ va DOYSE da aynan bir xil; farq — faqat logo va maskot)
+
+- **Asosiy karta** (Bosh: «Bugungi qadam» / «Bugungi vazifa»): qora fon, oq matn, ikkinchi matn oq 72%, bitta katta sariq tugma (qora matn). Naqsh, yaltiroq dog‘ yo‘q.
+- **Tugma**: birlamchi — sariq + qora matn; ikkilamchi — oq + ingichka chiziq + qora matn; xavfli — qizil + oq matn. To‘liq, shaffofmas rang.
+- **Shisha (Liquid Glass)**: FAQAT yuqori sarlavha va pastki tab-barda. Tugma va kartalarda shisha yo‘q.
+- **Tab-bar**: chiziqli qora ikonkalar; faol tab — sariq kapsula ichida qora ikonka va yozuv. Rangli kvadrat ikonkalar yo‘q.
+- **Mavzu / o‘yin kartasi**: qora fon, katta sariq raqam, oq nom. Holat faqat sariq progress chizig‘ida. Emoji va 3D ikonka yo‘q.
+- **Premium**: qora karta, sariq toj va chiziq, effektsiz. Belgisi — sariq fon, qora matn.
+- **Oddiy karta**: oq, yumshoq soya, 20–24px radius. Ichidagi ikonka — qora chiziqli, sariq yoki neytral kvadratda.
+- **Ma’no ranglari**: to‘g‘ri — yashil belgi; xato va zaif mavzu — qizil; qolgan hamma narsa sariq/qora/oq.
+
+## 3. DOYSE Mini App’dan olinadigan eski qismlar
+
+1. «Talaba / Ustoz / Admin» va «Bepul / Premium» almashtirgichlari — Bosh sahifadan olinadi, Profil ichiga (faqat admin ko‘radi).
+2. Tayyorlov tepasidagi rangli o‘yin kartalari qatori — bitta «O‘yinlar» bo‘limi, yagona qora kartalar.
+3. Mavzular ro‘yxatidagi yaltiroq emoji ikonkalar — raqam.
+4. Takror ro‘yxat (kartalar + «Mavzular 15/15») — bittasi qoladi.
+
+## 4. Deploy to‘siqlari
+
+1. `?v=` — fayl mazmunidan avtomatik (Mini App: `apps/telegram/build.mjs` → `stampHtml`, 7347453). Qo‘lda raqam yozilmaydi.
+2. Test: palitradan tashqari rang bo‘lsa — deploy to‘xtaydi.
+3. Test: matn/fon kontrasti 4.5:1 dan past bo‘lsa — deploy to‘xtaydi.
+4. Prod oldidan egasi Telegram ichida ochib tasdiqlaydi (Claude faqat Chrome’ni ko‘radi; Telegram keshi boshqa).
+
+## 5. Tartib
+
+Avval sinovda har ilovadan 3 ekran namuna: Bosh, Tayyorlov, Profil. Egasi tasdiqlagach — qolgan ekranlar va prod.
+Prod tuzatish tugaguncha qaytarilmaydi (abf8f86 / ce0c1bb), ustidan chiqadi.
