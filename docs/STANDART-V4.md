@@ -67,6 +67,9 @@ Doysecha shlyapasi, guvohnoma foni); sozlamalar — rangli plitkalar.
 Bosh tabi: kun vaqtiga qarab salom sahnasi (tong/kun/kech/tun foni) va «Kun fakti» (JK moddasi, ↻ — boshqasi); kunlik yo‘l kartasi;
 juft seriya va haftalik o‘rin — yonma-yon plitkalar; kunlik serial — seriya muqovasi (qismlar chizig‘i, «Davom etish»);
 yangiliklar — bitta aylanuvchi banner (DOYSE tabidagi hikoyalar bilan bir manba).
+Mashq tabi: tepada fan progress halqasi (N/15 mavzu, yulduzlar, «▶ Keyingi: XX-mavzu»); xarita-yo‘l; Aqlli mashq — xatolar soni va
+mavzular holati nuqtalari; Diagnostika — daraja o‘lchagichi (oxirgi natija, «Qayta tekshirish»); O‘yinlar — arena afishalari (Duel: VS,
+kutayotganlar soni; Blits: shaxsiy rekord); fan tugmasi — «Fanlar javoni» (rangli kitoblar, o‘qilgan qism lentasi, qidiruv).
 
 **Prototip qarorlari (16.11, 8 poll):** to‘liq bosiladigan HTML prototip (Figma emas) — hamma ekran va oqim; 3 uslub almashtirgich
 bilan (o‘yinsimon · sokin premium · avvalgiga yaqin), egasi tanlaydi; haqiqiy JH mavzulari va bankdagi haqiqiy savollar (namuna);
