@@ -53,6 +53,23 @@ Doysecha kayfiyati va keyingi qadam (mukofot va xatolar ro‘yxati natija ekrani
 avval havola, keyin xohlasa sinov Mini App manzilida Telegram ichida. Fayl: `docs/maket/mini-app-prototip.html`.
 A+ Mini App prototipi alohida sessiyada (`docs/maket/aplus-prototip.html`).
 
+**A+ Mini App qarorlari (16.11, 12 poll; prototip egasi tomonidan TASDIQLANGAN):** fayl `docs/maket/aplus-prototip.html`.
+- **Tartib qoladi:** Bosh · Tayyorlov · DOYSE · Dars · Profil (2-tab nomi «Tayyorlov» qoladi). Logo — DOYSE papkasi, maskot — Doysecha,
+  uslub — DOYSE Mini App v6 (o‘yinsimon, tabiiy ranglar). «A+» — mahsulot nomi va sertifikat darajasi.
+- **Bosh:** tarkib o‘zgarmaydi — «Bugungi qadam» sariq asosiy karta + Doysecha, Premium kartasi (bepulda — taklif qatori), seriya haftaligi,
+  3 eshik (Takrorlash · Liga · Dars), «Yangi:» qatori. Diagnostikasiz talabaga — Doysecha bilan bo‘sh holat va qulflar.
+- **Tayyorlov:** xaritali yo‘l OLINADI, o‘rniga modul filtrli rangli mavzu kartalari. Tepada «Bugun shu 3 mavzuni takrorlang», mashq turlari
+  (Aqlli mashq, Kunlik test, Xatolar ustida, Blits, Diagnostika), sinov variantlari (DOYSE tabidan shu yerga ko‘chadi; bepulda 2/10).
+- **Mavzu kartasi bosilsa:** DOYSE kabi sodda oyna — savol soni 10/20/30 (bepul — 10), «Boshlash».
+- **Savol ekrani:** mashqda darhol javob — rang, izoh, «📚 Manba: qonun, N-m.», «Keyingi». Sinov variantida taymer, savollar orasida o‘tish,
+  javoblar faqat yakunlangach ochiladi.
+- **Natija:** ball, foiz va Doysecha reaksiyasi (sinovda — «Javoblarni ko‘rish»).
+- **DOYSE tabi:** DOYSE Mini App markazidek — Saytga o‘tish · Musobaqa va reyting (yakshanba musobaqasi, haftalik liga) · Boshqa ilovalar ·
+  Yangiliklar va resurslar.
+- **Dars / Profil:** tarkib qoladi; tepadagi Talaba/Ustoz/Admin kaliti OLINADI — faqat admin Profilida «Ko‘rish rejimi».
+- **Ko‘rinish:** ikki tema — yorug‘ va tungi (Profil → Sozlamalar). Ligada anonim rejim bor.
+- Keyingi qadam: kod (`apps/aplus`) → sinov → Telegram’da egasi tasdig‘i → prod.
+
 Rad etilgan namunalar main’dan qaytarilgan (48f7be2, f69db78); A+ brendi (6963750) va avtomatik `?v=` (7347453) qolgan.
 
 ## 0. TUZATISH — v5 (15.11 tun, egasi, yana 8 poll). Quyidagi bilan zid joyda SHU BO‘LIM ustun.
