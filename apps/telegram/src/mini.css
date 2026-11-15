@@ -29,3 +29,6 @@ html.x.x:not(.th-tungi),html.x.x:not(.th-tungi) body{background:var(--c-bg)!impo
 
 /* 3. Aniq tuzatishlar (AA): x.css da «.xct small» (jigarrang) sariq hisoblagich ichidagi kun/soat/daq ga ham tushardi (3.2:1) */
 .xct .xtm small{color:inherit}
+
+/* 15.11 Liquid Glass: bosh sahifa fonini dog'lar (packages/ui/glass.css .lg-amb) beradi — eski to'lqin bezagi kulrang chiziq bo'lib qolardi */
+html.lg-on #home .wave{display:none}

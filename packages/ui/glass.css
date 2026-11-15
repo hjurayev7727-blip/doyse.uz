@@ -1,0 +1,64 @@
+/* DOYSE Liquid Glass (15.11, 10-poll). Material — glass.js elementlarga lg-* klass qo'yadi; bu fayl ularni chizadi.
+   Klasslar: lg-s — panel/menyu/oyna, lg-b — tugma/chip, lg-c — karta, lg-in — shisha ichidagi element (backdrop yo'q),
+   lg-solid — to'q/yorqin to'ldirilgan (matn o'qilishi uchun zichroq), lg-clear — sahifa fonidagi o'ram (shaffof), lg-stage — o'yin/pleyer sahnasi.
+   html holatlari: lg-on, lg-dark, lg-lens (Chromium: haqiqiy linza), lg-lite (yengil), data-lg=calm (admin: kartalar tekis).
+   @layer lg + !important: qatlamdagi !important har qanday qatlamsiz !important dan ustun (spetsifiklikdan qat'i nazar) —
+   eski 60+ qatlam (v9/v12/mobil.css/mini.css: html:root header.tb{…!important}) shishani bosib ketmasligi uchun. @layer bilmaydigan eski brauzer — shishasiz, eski ko'rinish. */
+@layer lg{
+:root{
+ --lg-rgb:255,255,255;--lg-a:.5;
+ --lg-a-s:.6;--lg-a-b:.5;--lg-a-c:.56;--lg-a-in:.8;--lg-a-solid:.84;
+ --lg-blur:16px;--lg-sat:1.9;
+ --lg-sx:30%;--lg-sy:0%;--lg-lx:.3;--lg-ly:1;
+ --lg-spec:rgba(255,255,255,.62);--lg-rim:rgba(255,255,255,.95);--lg-rim2:rgba(255,255,255,.4);--lg-edge:rgba(255,255,255,.34);
+ --lg-shadow:0 10px 30px -14px rgba(11,27,58,.32),0 2px 8px -3px rgba(11,27,58,.14);
+ --lg-r-card:26px;--lg-bd:rgba(255,255,255,.78);
+ --lg-spring:linear(0,.009,.035 2.1%,.141 4.4%,.723 12.9%,.938 16.7%,1.017 19.4%,1.067,1.088 24.4%,1.089 26.4%,1.071 29.1%,.998 37.4%,.982 41.4%,.979 44.9%,.995 57.4%,1.003 66.5%,1)}
+html.lg-dark{
+ --lg-a-s:.52;--lg-a-b:.56;--lg-a-c:.6;--lg-a-in:.78;--lg-a-solid:.86;
+ --lg-spec:rgba(255,255,255,.2);--lg-rim:rgba(255,255,255,.42);--lg-rim2:rgba(255,255,255,.12);--lg-edge:rgba(255,255,255,.1);--lg-bd:rgba(255,255,255,.16);
+ --lg-shadow:0 14px 34px -14px rgba(0,0,0,.7),0 2px 8px -3px rgba(0,0,0,.4)}
+html.lg-lite{--lg-a-s:.72;--lg-a-b:.74;--lg-a-c:.78;--lg-a-in:.86;--lg-blur:12px}
+html.lg-lite .lg-amb{animation:none}
+@media (prefers-reduced-transparency:reduce){:root{--lg-a-s:.94;--lg-a-b:.94;--lg-a-c:.95;--lg-a-in:.9}}
+
+/* fon: iliq oq + suzuvchi sariq/ko'k dog'lar — shisha egilishi ko'rinishi uchun */
+html.lg-on body{background:transparent!important}
+.lg-amb{position:fixed;inset:-12vmax;z-index:-1;pointer-events:none;
+ background:radial-gradient(34vmax 30vmax at 14% 18%,rgba(245,180,0,.42),transparent 70%),radial-gradient(30vmax 34vmax at 88% 26%,rgba(46,92,220,.2),transparent 70%),radial-gradient(40vmax 30vmax at 62% 92%,rgba(255,196,120,.42),transparent 70%),radial-gradient(26vmax 22vmax at 30% 70%,rgba(245,180,0,.22),transparent 70%);
+ animation:lg-drift 38s ease-in-out infinite alternate}
+html.lg-dark .lg-amb{background:radial-gradient(34vmax 30vmax at 14% 18%,rgba(245,180,0,.2),transparent 70%),radial-gradient(30vmax 34vmax at 88% 26%,rgba(70,110,255,.22),transparent 70%),radial-gradient(40vmax 30vmax at 62% 92%,rgba(245,150,40,.16),transparent 70%),radial-gradient(26vmax 22vmax at 30% 70%,rgba(120,80,255,.12),transparent 70%)}
+@keyframes lg-drift{50%{translate:4vmax -3vmax;scale:1.06}to{translate:-3vmax 3vmax;rotate:8deg}}
+.lg-clear{background-color:transparent!important}
+.lg-stage{background:radial-gradient(60vmax 40vmax at 15% 10%,rgba(245,180,0,.3),transparent 70%),radial-gradient(50vmax 50vmax at 90% 80%,rgba(46,92,220,.22),transparent 70%),var(--c-bg,#FFFBF2)!important}
+html.lg-dark .lg-stage{background:radial-gradient(60vmax 40vmax at 15% 10%,rgba(245,180,0,.16),transparent 70%),radial-gradient(50vmax 50vmax at 90% 80%,rgba(70,110,255,.2),transparent 70%),var(--c-bg,#0F0E0C)!important}
+
+/* MATERIAL */
+.lg-s,.lg-b,.lg-c{
+ --lg-rgb:255,255,255;--lg-oimg:linear-gradient(transparent,transparent);--lg-bf:initial;--lg-osh:0 0 transparent;   /* meros to'xtatiladi: ichki tugma ota kartaning rangi/linzasini olmasin; o'zinikini glass.js inline yozadi */
+ --lg-a:var(--lg-a-c);
+ background-color:rgba(var(--lg-rgb),var(--lg-a))!important;
+ background-image:radial-gradient(130% 95% at var(--lg-sx) var(--lg-sy),var(--lg-spec),transparent 58%),var(--lg-oimg)!important;
+ -webkit-backdrop-filter:var(--lg-bf,blur(var(--lg-blur)) saturate(var(--lg-sat)))!important;backdrop-filter:var(--lg-bf,blur(var(--lg-blur)) saturate(var(--lg-sat)))!important;
+ box-shadow:inset calc(var(--lg-lx)*1.2px) calc(var(--lg-ly)*1.4px) .5px -.5px var(--lg-rim),inset calc(var(--lg-lx)*-1px) calc(var(--lg-ly)*-1.2px) 1px -.5px var(--lg-rim2),inset 0 0 0 1px var(--lg-edge),var(--lg-osh),var(--lg-shadow)!important;
+ transition:scale .55s var(--lg-spring),translate .55s var(--lg-spring),background-color .25s,transform .3s,opacity .3s,color .2s!important}
+.lg-s:not(.lg-kb),.lg-b:not(.lg-kb),.lg-c:not(.lg-kb){border-color:var(--lg-bd)!important}   /* lg-kb — rangli (tanlov) ramka saqlanadi */
+.lg-s{--lg-a:var(--lg-a-s)}
+.lg-b{--lg-a:var(--lg-a-b);border-radius:999px!important}
+.lg-c{border-radius:var(--lg-r-card)!important}
+.lg-solid{--lg-a:var(--lg-a-solid)}
+.lg-in{--lg-a:var(--lg-a-in);-webkit-backdrop-filter:none!important;backdrop-filter:none!important;--lg-shadow:0 1px 2px rgba(11,27,58,.08)}
+.lg-in.lg-solid{--lg-a:var(--lg-a-solid)}
+.lg-press{transition-duration:.14s,.14s,.25s,.3s,.3s,.2s!important}
+html.lg-lite .lg-s,html.lg-lite .lg-b,html.lg-lite .lg-c{--lg-bf:blur(var(--lg-blur)) saturate(1.6)}
+html[data-lg=calm] .lg-c{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+@media (prefers-reduced-motion:reduce){.lg-amb{animation:none}.lg-s,.lg-b,.lg-c{transition:background-color .2s!important}}
+}
+
+/* «Yengil ko'rinish» almashtirgichi (profil sozlamalari) */
+.lg-tg{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-radius:18px;font:inherit;color:inherit;background:var(--c-surface-2,rgba(0,0,0,.04));border:0;width:100%;cursor:pointer;text-align:left}
+.lg-tg small{display:block;opacity:.7;font-size:12px;margin-top:2px}
+.lg-tg i{flex:none;width:46px;height:28px;border-radius:99px;background:rgba(120,120,128,.32);position:relative;transition:background .25s}
+.lg-tg i:after{content:"";position:absolute;top:2px;left:2px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:translate .4s var(--lg-spring)}
+.lg-tg[aria-checked=true] i{background:#34C759}
+.lg-tg[aria-checked=true] i:after{translate:18px 0}
