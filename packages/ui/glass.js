@@ -3,23 +3,27 @@
    panel/menyu/oyna → lg-s, tugma/chip → lg-b, karta → lg-c (glass.css chizadi).
    Chromium'da (lg-lens) orqa fon haqiqiy linzadek egiladi: har o'lcham uchun SVG feDisplacementMap filtri (backdrop-filter:url()).
    Yengil rejim (lg-lite): Telegram Android, kuchsiz qurilma, reduced-motion yoki foydalanuvchi tanlovi — linza va harakat o'chadi.
-   Chetlab o'tish: elementga yoki ota-onaga data-lg="off". Admin: <html data-lg="calm"> — kartalar shishasiz. */
+   Chetlab o'tish: elementga yoki ota-onaga data-lg="off".
+   iOS 27 (docs/IOS27-TIZIM.md): shisha faqat navigatsiya qatlamida (panel/menyu/oyna, tugma) — kontent kartalari shishasiz;
+   shaffoflik 3 daraja: html[data-lgt=aniq|std|tint] (profil: LG.toggle()). */
 (() => {
   if (window.LG) return;
   const D = document, H = D.documentElement, UA = navigator.userAgent;
-  const KEY = 'lg-lite', CAND = 'button,a,[role=button],[role=dialog],dialog,nav,header,aside,footer,section,article,li,div,label';
+  const KEY = 'lg-lvl', CAND = 'button,a,[role=button],[role=dialog],dialog,nav,header,aside,footer,section,article,li,div,label';
   const GLASS = 'lg-s lg-b lg-c lg-in lg-solid lg-kb lg-clear lg-stage'.split(' ');
   const seen = new WeakSet(), lensSize = new WeakMap(), memo = new WeakMap(), filters = new Map();
   const mq = (q) => matchMedia(q).matches;
   let page = [255, 255, 255], defs = null, io = null, ro = null;
 
-  const pref = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
+  const LVL = ['aniq', 'std', 'tint'], LBL = { aniq: 'Aniq', std: 'Standart', tint: 'Tint' };
+  const pref = () => { try { const v = localStorage.getItem(KEY); return LVL.includes(v) ? v : localStorage.getItem('lg-lite') === '1' ? 'tint' : null; } catch { return null; } };
   function autoLite() {
     const tgAndroid = /Android/.test(UA) && (!!window.TelegramWebviewProxy || /Telegram/i.test(UA) || window.Telegram?.WebApp?.platform === 'android');
     const weak = (navigator.deviceMemory && navigator.deviceMemory <= 4) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4);
     return tgAndroid || (weak && /Android|Mobile/.test(UA)) || mq('(prefers-reduced-motion: reduce)');
   }
-  const isLite = () => (pref() === '1' ? true : pref() === '0' ? false : autoLite());
+  const level = () => pref() || (autoLite() ? 'tint' : 'std');
+  const isLite = () => !pref() && autoLite();   // kuchsiz qurilma: linza/harakat o'chadi (foydalanuvchi daraja tanlasa — uning tanlovi)
   const chromium = () => !!window.chrome && !/iPhone|iPad|iPod/.test(UA) && !/Version\/[\d.]+ .*Safari/.test(UA);
 
   const rgba = (s) => {
@@ -96,8 +100,7 @@
     if (cs.backdropFilter !== 'none' || el.getAttribute('role') === 'dialog' || el.tagName === 'DIALOG' || (fixed && filled && (round || r.width < vw * 0.98 || r.height < 140))) return filled || cs.backdropFilter !== 'none' ? 's' : null;
     if (!filled || !round) return null;
     if (el.matches('button,a,[role=button],label') && r.height >= 24 && r.height <= 84 && r.width < 520) return 'b';
-    if (H.dataset.lg === 'calm' || r.width < 110 || r.height < 56 || (r.width >= vw * 0.98 && r.height >= vh * 0.9)) return null;
-    return 'c';
+    return null;   // iOS 27: kontent kartalari shishasiz (Apple HIG — shisha faqat navigatsiya qatlamida)
   }
   function apply(el, k, cs) {
     // cs — jonli obyekt: klass qo'yilgach o'z gradientimizni qaytaradi, shuning uchun hammasi oldin o'qiladi
@@ -179,6 +182,7 @@
     if (H.classList.contains('lg-on')) reset();
     const lite = isLite();
     H.classList.add('lg-on');
+    H.dataset.lgt = level();
     H.classList.toggle('lg-lite', lite);
     H.classList.toggle('lg-lens', !lite && chromium());
     const cs = getComputedStyle(H);
@@ -221,27 +225,23 @@
     if (list.some((m) => m.attributeName === 'data-theme' || m.attributeName === 'data-tema')) setTimeout(mode, 60);
   }
 
-  function setLite(v) {
-    try { v === null ? localStorage.removeItem(KEY) : localStorage.setItem(KEY, v ? '1' : '0'); } catch { /* xususiy rejim */ }
+  function setLevel(v) {
+    try { localStorage.removeItem('lg-lite'); LVL.includes(v) ? localStorage.setItem(KEY, v) : localStorage.removeItem(KEY); } catch { /* xususiy rejim */ }
     mode();
   }
-  // Profil sozlamalariga qo'yiladigan almashtirgich: LG.toggle() → <button class="lg-tg" role="switch">
+  const setLite = (v) => setLevel(v === null ? null : v ? 'tint' : 'std');   // eski API
+  // Profil: iOS 27 shaffoflik slayderi o'rniga 3 darajali tanlov — LG.toggle() → <div class="lg-tg" role="radiogroup">
   function toggle() {
-    const b = D.createElement('button');
-    b.type = 'button'; b.className = 'lg-tg'; b.setAttribute('role', 'switch'); b.dataset.lg = 'off';
-    const sync = () => b.setAttribute('aria-checked', String(H.classList.contains('lg-lite')));
-    b.innerHTML = '<span>Yengil ko\'rinish<small>Shisha effektlari kamayadi — kuchsiz telefonda tezroq</small></span><i aria-hidden="true"></i>';
-    b.onclick = () => { setLite(!H.classList.contains('lg-lite')); sync(); };
+    const w = D.createElement('div');
+    w.className = 'lg-tg'; w.setAttribute('role', 'radiogroup'); w.setAttribute('aria-label', 'Shaffoflik'); w.dataset.lg = 'off';
+    w.innerHTML = `<span>Shaffoflik<small>Aniq — ko'proq shisha, Tint — o'qish oson va kuchsiz telefonda tez</small></span><div>${LVL.map((k) => `<button type="button" role="radio" data-lvl="${k}">${LBL[k]}</button>`).join('')}</div>`;
+    const sync = () => { for (const b of w.querySelectorAll('[data-lvl]')) b.setAttribute('aria-checked', String(b.dataset.lvl === level())); };
+    w.onclick = (e) => { const b = e.target.closest('[data-lvl]'); if (b) { setLevel(b.dataset.lvl); sync(); } };
     sync();
-    return b;
+    return w;
   }
 
   function start() {
-    if (D.body.querySelector(':scope > .lg-amb') === null) {
-      const a = D.createElement('div');
-      a.className = 'lg-amb'; a.setAttribute('aria-hidden', 'true');
-      D.body.prepend(a);
-    }
     io = 'IntersectionObserver' in window ? new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) lens(e.target); }) : null;
     ro = 'ResizeObserver' in window ? new ResizeObserver((es) => { for (const e of es) if (lensSize.has(e.target)) lens(e.target); }) : null;
     const origObserve = io?.observe.bind(io);
@@ -257,6 +257,6 @@
     for (const t of ['pointerup', 'pointercancel', 'blur']) addEventListener(t, release, { passive: true });
   }
 
-  window.LG = { scan, setLite, toggle, refresh: mode, lite: () => H.classList.contains('lg-lite') };
+  window.LG = { scan, setLevel, setLite, toggle, level, refresh: mode, lite: () => H.classList.contains('lg-lite') };
   D.readyState === 'loading' ? D.addEventListener('DOMContentLoaded', start) : start();
 })();

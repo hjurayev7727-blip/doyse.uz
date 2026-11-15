@@ -9,3 +9,7 @@ html:root body .pm3{display:flex!important;width:fit-content!important;max-width
 html:root body .hr3{margin:20px 16px 0!important;border-radius:36px!important;overflow:hidden}
 html:root body .hm10 .g10>section.sc3{margin-top:clamp(56px,8vw,112px)!important}
 html:root body .fk12{border-radius:30px!important}
+/* iOS 27 (docs/IOS27-TIZIM.md): telefonda pastki tab-bar — chetdan ajralgan suzuvchi shisha kapsula */
+@media (max-width:760px){
+ html:root body nav.bb14{left:12px!important;right:12px!important;bottom:calc(10px + env(safe-area-inset-bottom,0px))!important;width:auto!important;border-radius:999px!important;padding:4px 6px!important;border:0!important}
+}

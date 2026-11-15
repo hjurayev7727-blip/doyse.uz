@@ -1,3 +1,4 @@
+/* 15.11 (iOS 27, docs/IOS27-TIZIM.md): qalin qora ramka va qattiq pastki soya → ingichka chegara + yumshoq soya */
 /* Abituriyent (abit.js): bitta sahifa — sahna (bugungi 3 qadam + sandiq), Mavzular kartalari, Imtihon biletlari, Guruh.
    Sahifa doim och temada (abit.js light()); ranglar: iliq oq + sariq + to'q ko'k; klass prefiksi ab- */
 .abx{--nv:#1D1C19;--br:#F5B400;--brd:#C98F00;--s2:#FFF6DE;--ln:rgba(29,28,25,.12);--mu:#57534C;--ok:#1E9E57;max-width:1080px;margin:0 auto;padding:14px 16px 40px;color:var(--nv)}
@@ -5,7 +6,7 @@
 .abx :is(b,h2,small,span,em){color:inherit}
 .ab-i{width:1.15em;height:1.15em;flex:none;vertical-align:-.18em}
 .ab-b{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:9px 18px;border-radius:14px;border:0;background:var(--br);color:var(--nv)!important;font-weight:900;box-shadow:0 5px 0 var(--brd);text-decoration:none;cursor:pointer;transition:transform .08s,box-shadow .08s}
-.ab-b:active{transform:translateY(4px);box-shadow:0 1px 0 var(--brd)}.ab-b.wh{background:#fff;box-shadow:0 5px 0 rgba(29,28,25,.2)}
+.ab-b:active{transform:translateY(4px);box-shadow:0 1px 0 var(--brd)}.ab-b.wh{background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 26px -16px rgba(0,0,0,.22)}
 
 /* sahna = bugungi reja */
 .ab-hero{position:relative;border-radius:28px;overflow:hidden;border:1px solid var(--ln);display:grid;justify-items:center;gap:6px;padding:16px 16px 20px;min-height:clamp(380px,52vh,460px);grid-template-rows:auto 1fr auto auto}
@@ -39,7 +40,7 @@
 .ab-tabs{display:flex;gap:6px;flex-wrap:wrap}.ab-tabs button{border:2px solid var(--ln);background:#fff;border-radius:999px;padding:7px 14px;font-weight:800;cursor:pointer;min-height:38px}.ab-tabs button[aria-pressed=true]{background:var(--nv);color:#fff;border-color:var(--nv)}
 /* mavzu kartalari */
 .ab-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
-.ab-card{display:grid;grid-template-rows:auto 1fr;text-align:left;background:#fff;border:0;border-radius:20px;overflow:hidden;cursor:pointer;box-shadow:0 5px 0 rgba(29,28,25,.14),0 0 0 2px var(--ln);transition:transform .15s}
+.ab-card{display:grid;grid-template-rows:auto 1fr;text-align:left;background:#fff;border:0;border-radius:20px;overflow:hidden;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 26px -16px rgba(0,0,0,.22),0 0 0 2px var(--ln);transition:transform .15s}
 .ab-card:hover{transform:translateY(-3px)}.ab-card:active{transform:translateY(3px)}
 .ab-cov{position:relative;height:96px;background:radial-gradient(120% 120% at 20% 0,var(--a),var(--b));display:grid;place-items:center}
 .ab-cov i{font-style:normal;font-size:44px;font-weight:900;color:var(--t,#fff);letter-spacing:-1px}
@@ -71,7 +72,7 @@
 .ab-in{justify-items:center;text-align:center}
 
 /* yakun ekrani (oyin3core.js, tashqi to'plam): xato savollar */
-.o3wr{list-style:none;padding:0;margin:14px auto;max-width:460px;display:grid;gap:8px;text-align:left}.o3wr li{background:#fff;color:#1D1C19;border-radius:14px;padding:10px 12px;display:grid;gap:3px;font-size:14px;box-shadow:0 4px 0 rgba(29,28,25,.12)}
+.o3wr{list-style:none;padding:0;margin:14px auto;max-width:460px;display:grid;gap:8px;text-align:left}.o3wr li{background:#fff;color:#1D1C19;border-radius:14px;padding:10px 12px;display:grid;gap:3px;font-size:14px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 26px -16px rgba(0,0,0,.22)}
 .o3wr span{color:#1E9E57;font-weight:800}.o3lk{justify-self:start;background:none;border:0;padding:4px 0;font:inherit;font-weight:800;text-decoration:underline;color:#1D1C19;cursor:pointer;min-height:30px}
 .o3play .o3row{flex-wrap:wrap;justify-content:center}
 
@@ -81,7 +82,7 @@
 @media(prefers-reduced-motion:reduce){.abx *,.ab-ov *{animation:none!important;transition:none!important}}
 @media(max-width:560px){.ab-cards{grid-template-columns:1fr 1fr;gap:10px}.ab-cov{height:70px}.ab-cov i{font-size:30px}.ab-cov em{width:28px;height:28px;right:6px;top:6px}.ab-cbd{padding:10px}.ab-cbd b{font-size:14px}.ab-sr i,.ab-sr .ab-i{width:13px;height:13px}}
 /* Tayyorlov bazasi: raqamlar + hamma mashq turi bitta panelda */
-.ab-bz{background:#fff;border:1px solid var(--ln);border-radius:26px;padding:18px;display:grid;gap:18px;box-shadow:0 6px 0 rgba(29,28,25,.08)}
+.ab-bz{background:#fff;border:1px solid var(--ln);border-radius:26px;padding:18px;display:grid;gap:18px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 26px -16px rgba(0,0,0,.22)}
 .ab-sts2{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 .ab-st2{display:grid;gap:0;background:var(--s2);border-radius:16px;padding:10px 12px}.ab-st2 b{font-size:26px;font-weight:900;line-height:1.1;color:var(--nv)}.ab-st2 small{font-size:13px;font-weight:800;color:var(--mu)}
 .ab-st2.ai{display:flex;align-items:center;gap:8px;background:var(--nv)}.ab-st2.ai small{color:#fff;font-size:14px}.ab-st2.ai .ab-i{color:var(--br)}

@@ -3,7 +3,7 @@
 /* 15.11 kech (egasi, 4-poll, v3): YORUG' tema — Apple iOS 26: oq fon + deyarli shaffof shisha (packages/ui/glass.css). Ranglar TOZA:
    papka sarig'i #F5B400 (fon/to'ldirish; matn sifatida xira-oltin emas — sariq ustida qora matn), oq, qora, qizil #FF3B30; ko'k yo'q. Matn AA.
    [data-theme] ham shu qiymatlarni oladi: hamma joyda data-theme=light (v17.js, glass.js). */
-:root,html[data-theme]{--c-bg:#FFFFFF;--c-surface:#FFFFFF;--c-surface-2:#F6F6F4;--c-surface-3:#EDEDEA;
+:root,html[data-theme]{--c-bg:#F6F5F2;--c-surface:#FFFFFF;--c-surface-2:#F1F0EC;--c-surface-3:#E8E7E2;
  --c-text:#111111;--c-muted:#3A3A38;--c-subtle:#4A4A48;--c-line:rgba(0,0,0,.08);--c-line-2:rgba(0,0,0,.14);
  --c-brand:#F5B400;--c-brand-ink:#111111;--c-brand-text:#111111;--c-primary:#F5B400;--c-primary-ink:#111111;
  --c-red:#FF3B30;--c-red-text:#B00017;--c-red-fill:#E0001B;--c-red-ink:#FFFFFF;
@@ -11,6 +11,7 @@
  --c-p1:#F4F4F2;--c-p2:#E6F4EA;--c-p3:#FFF4D1;--c-p4:#F1F1EF;
  --c-glass:rgba(255,255,255,.5);--c-shadow:0 1px 2px rgba(0,0,0,.05),0 16px 40px -20px rgba(0,0,0,.18);
  --fan-jh:#C8001A;--fan-dhn:#0B6E4F;--fan-xoh:#5A3A00;--fan-kh:#8C1D40;--fan-fh:#2B2B2B;--fan-mol:#08795A;--fan-mul:#4F7A12;--fan-mh:#B5520B;
+ --f-sys:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Inter","Segoe UI",Roboto,system-ui,sans-serif;
  color-scheme:light}
 
 /* 2. ESKI O'ZGARUVCHILAR → TOKEN. [data-theme] ham kerak: v12 shu selektor bilan tema tugmasining o'ziga qorong'i qiymat yozadi. */

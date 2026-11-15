@@ -2,14 +2,14 @@
 :root{
   /* 15.11 kech (egasi, v3 — Apple iOS 26): YORUG' tema + Liquid Glass (packages/ui/glass.css). Papka sarig'i, oq, qora, qizil — toza; ko'k yo'q. Matn AA. */
   --side:rgba(255,255,255,.45); --side-fg:#111111; --side-dim:#4A4A48; --side-on:rgba(0,0,0,.06);
-  --bg:#FFFFFF; --card:#FFFFFF; --line:rgba(0,0,0,.08); --fg:#111111; --dim:#3A3A38; --soft:#F6F6F4;
+  --bg:#F6F5F2; --card:#FFFFFF; --line:rgba(0,0,0,.08); --fg:#111111; --dim:#3A3A38; --soft:#F6F6F4;
   --accent:#F5B400; --accent-ink:#111111; --link:#111111;
   --ok:#17663A; --ok-bg:#E6F4EA; --warn:#7A4A00; --warn-bg:#FFF4D1; --bad:#B00017; --bad-bg:#FDECEC; --bad-fill:#E0001B; --info:#3A3A38; --info-bg:#F1F1EF;
   --doyse:#111111; --doyse-bg:#FFE7A0; --aplus:#B00017; --aplus-bg:#FDECEC; --pii:#8C1D40; --pii-bg:#FBE9EE;
   /* shisha (glass.css) va sayt tokenlari bilan bir xil nomlar */
-  --c-bg:#FFFFFF; --c-surface:#FFFFFF; --c-surface-2:#F6F6F4; --c-text:#111111; --c-muted:#3A3A38; --c-brand:#F5B400; --c-red:#FF3B30;
+  --c-bg:#F6F5F2; --c-surface:#FFFFFF; --c-surface-2:#F6F6F4; --c-text:#111111; --c-muted:#3A3A38; --c-brand:#F5B400; --c-red:#FF3B30;
   --r:14px; --pad:20px; --gap:16px; --row:14px;
-  --f-body:"Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif; --f-head:"Unbounded","Golos Text",system-ui,sans-serif;
+  --f-body:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",Roboto,system-ui,sans-serif; --f-head:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",Roboto,system-ui,sans-serif;   /* iOS 27: SF Pro */
   color-scheme:light;
 }
 *{box-sizing:border-box}

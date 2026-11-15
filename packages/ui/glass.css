@@ -1,38 +1,36 @@
 /* DOYSE Liquid Glass (15.11, 10-poll). Material — glass.js elementlarga lg-* klass qo'yadi; bu fayl ularni chizadi.
    Klasslar: lg-s — panel/menyu/oyna, lg-b — tugma/chip, lg-c — karta, lg-in — shisha ichidagi element (backdrop yo'q),
    lg-solid — to'q/yorqin to'ldirilgan (matn o'qilishi uchun zichroq), lg-clear — sahifa fonidagi o'ram (shaffof), lg-stage — o'yin/pleyer sahnasi.
-   html holatlari (15.11 kech: faqat yorug' tema, iOS 26): lg-on, lg-dark, lg-lens (Chromium: haqiqiy linza), lg-lite (yengil), data-lg=calm (admin: kartalar tekis).
+   html holatlari (iOS 27, docs/IOS27-TIZIM.md): lg-on, lg-lens (Chromium: haqiqiy linza), lg-lite (kuchsiz qurilma), data-lgt=aniq|std|tint (shaffoflik). Kontent kartalari shishasiz.
    @layer lg + !important: qatlamdagi !important har qanday qatlamsiz !important dan ustun (spetsifiklikdan qat'i nazar) —
    eski 60+ qatlam (v9/v12/mobil.css/mini.css: html:root header.tb{…!important}) shishani bosib ketmasligi uchun. @layer bilmaydigan eski brauzer — shishasiz, eski ko'rinish. */
 @layer lg{
 :root{
- --lg-rgb:255,255,255;--lg-a:.3;
- --lg-a-s:.38;--lg-a-b:.34;--lg-a-c:.3;--lg-a-in:.55;--lg-a-solid:.92;
- --lg-blur:7px;--lg-sat:1.8;
+ --lg-rgb:255,255,255;--lg-a:.58;
+ --lg-a-s:.58;--lg-a-b:.52;--lg-a-c:.58;--lg-a-in:.72;--lg-a-solid:.94;
+ --lg-blur:18px;--lg-sat:1.6;
  --lg-sx:30%;--lg-sy:0%;--lg-lx:.3;--lg-ly:1;
- --lg-spec:rgba(255,255,255,.55);--lg-rim:rgba(255,255,255,.95);--lg-rim2:rgba(255,255,255,.55);--lg-edge:rgba(0,0,0,.06);
- --lg-inner:inset 0 -10px 18px -14px rgba(0,0,0,.14),inset 0 12px 20px -14px rgba(255,255,255,.9);
- --lg-shadow:0 14px 34px -14px rgba(0,0,0,.2),0 2px 6px -2px rgba(0,0,0,.08);
- --lg-r-card:28px;--lg-bd:rgba(255,255,255,.7);
+ --lg-spec:rgba(255,255,255,.7);--lg-rim:#fff;--lg-rim2:rgba(255,255,255,.6);--lg-edge:rgba(0,0,0,.07);
+ --lg-ring:0 0 0 .5px rgba(0,0,0,.16);
+ --lg-inner:inset 0 -8px 14px -12px rgba(0,0,0,.12),inset 0 10px 16px -12px rgba(255,255,255,.95);
+ --lg-shadow:0 6px 20px -10px rgba(0,0,0,.16),0 1px 3px rgba(0,0,0,.06);
+ --lg-r-card:24px;--lg-bd:rgba(255,255,255,.75);
  --lg-spring:linear(0,.009,.035 2.1%,.141 4.4%,.723 12.9%,.938 16.7%,1.017 19.4%,1.067,1.088 24.4%,1.089 26.4%,1.071 29.1%,.998 37.4%,.982 41.4%,.979 44.9%,.995 57.4%,1.003 66.5%,1)}
-html.lg-lite{--lg-a-s:.78;--lg-a-b:.7;--lg-a-c:.78;--lg-a-in:.86;--lg-blur:12px}
-html.lg-lite .lg-amb,html.lg-lite .lg-amb:after{animation:none}
-@media (prefers-reduced-transparency:reduce){:root{--lg-a-s:.94;--lg-a-b:.94;--lg-a-c:.95;--lg-a-in:.95}}
+/* iOS 27 shaffoflik slayderi → 3 daraja (glass.js: html[data-lgt]); «Standart» — :root qiymatlari */
+html[data-lgt=aniq]{--lg-a-s:.34;--lg-a-b:.3;--lg-a-in:.5;--lg-blur:10px}
+html[data-lgt=tint],html.lg-lite{--lg-a-s:.9;--lg-a-b:.86;--lg-a-in:.92;--lg-blur:22px}
+@media (prefers-reduced-transparency:reduce){:root{--lg-a-s:.96;--lg-a-b:.96;--lg-a-in:.96}}
+@media (prefers-contrast:more){:root{--lg-ring:0 0 0 1px rgba(0,0,0,.45);--lg-a-s:.94;--lg-a-b:.94}}
 
-/* fon (15.11 kech, egasi): OQ/iliq oq + faqat nozik papka-sarig'i nur dog'lari. Qizil fonda YO'Q — qizil faqat matn/urg'u (xato, jonli, Premium, sarlavha urg'usi, ikonka).
-   Kontrast: sariq dog' cho'qqisi (≤35%) ustida xira matn ham AA. */
-html.lg-on{background:var(--c-bg,#FFFFFF)!important}
+/* fon (iOS 27, egasi 15.11): bir tekis iliq oq, rangli nur yo'q. Shisha kontent ustida suzganda egiladi. */
+html.lg-on{background:var(--c-bg,#F6F5F2)!important}
 html.lg-on body{background:transparent!important}
-.lg-amb{position:fixed;inset:-14vmax;z-index:-1;pointer-events:none;
- background:radial-gradient(34vmax 28vmax at 10% 12%,color-mix(in srgb,var(--c-brand,#F5B400) 35%,transparent),transparent 66%),radial-gradient(40vmax 28vmax at 66% 98%,color-mix(in srgb,var(--c-brand,#F5B400) 26%,transparent),transparent 68%);
- animation:lg-drift 34s ease-in-out infinite alternate}
-.lg-amb:after{content:"";position:absolute;inset:0;
- background:radial-gradient(24vmax 20vmax at 86% 34%,color-mix(in srgb,var(--c-brand,#F5B400) 20%,transparent),transparent 68%);
- animation:lg-drift2 46s ease-in-out infinite alternate}
-@keyframes lg-drift{50%{translate:5vmax -4vmax;scale:1.08}to{translate:-4vmax 4vmax;rotate:10deg}}
-@keyframes lg-drift2{50%{translate:-6vmax 3vmax;scale:.94}to{translate:4vmax -5vmax;rotate:-12deg}}
 .lg-clear{background-color:transparent!important}
-.lg-stage{background:radial-gradient(60vmax 40vmax at 15% 10%,color-mix(in srgb,var(--c-brand,#F5B400) 30%,transparent),transparent 70%),var(--c-bg,#FFFFFF)!important}
+.lg-stage{background:var(--c-bg,#F6F5F2)!important}
+
+/* iOS 27 shrift (egasi 15.11): SF Pro + zaxira — qatlamda, eski qatlamlarning !important serif/Unbounded qoidalaridan ustun; kod monoshrifti qoladi */
+body,body *:not(code):not(kbd):not(pre):not(samp){font-family:var(--f-sys,-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",Roboto,system-ui,sans-serif)!important}
+h1,h2{letter-spacing:-.02em}
 
 /* MATERIAL */
 .lg-s,.lg-b,.lg-c{
@@ -41,7 +39,7 @@ html.lg-on body{background:transparent!important}
  background-color:rgba(var(--lg-rgb),var(--lg-a))!important;
  background-image:radial-gradient(130% 95% at var(--lg-sx) var(--lg-sy),var(--lg-spec),transparent 58%),var(--lg-oimg)!important;
  -webkit-backdrop-filter:var(--lg-bf,blur(var(--lg-blur)) saturate(var(--lg-sat)))!important;backdrop-filter:var(--lg-bf,blur(var(--lg-blur)) saturate(var(--lg-sat)))!important;
- box-shadow:inset calc(var(--lg-lx)*1.2px) calc(var(--lg-ly)*1.4px) .5px -.5px var(--lg-rim),inset calc(var(--lg-lx)*-1px) calc(var(--lg-ly)*-1.2px) 1px -.5px var(--lg-rim2),inset 0 0 0 1px var(--lg-edge),var(--lg-inner),var(--lg-osh),var(--lg-shadow)!important;
+ box-shadow:inset calc(var(--lg-lx)*1.2px) calc(var(--lg-ly)*1.4px) .5px -.5px var(--lg-rim),inset calc(var(--lg-lx)*-1px) calc(var(--lg-ly)*-1.2px) 1px -.5px var(--lg-rim2),inset 0 0 0 1px var(--lg-edge),var(--lg-inner),var(--lg-ring),var(--lg-osh),var(--lg-shadow)!important;
  transition:scale .55s var(--lg-spring),translate .55s var(--lg-spring),background-color .25s,transform .3s,opacity .3s,color .2s!important}
 .lg-s:not(.lg-kb),.lg-b:not(.lg-kb),.lg-c:not(.lg-kb){border-color:var(--lg-bd)!important}   /* lg-kb — rangli (tanlov) ramka saqlanadi */
 .lg-s{--lg-a:var(--lg-a-s)}
@@ -52,14 +50,12 @@ html.lg-on body{background:transparent!important}
 .lg-in.lg-solid{--lg-a:var(--lg-a-solid);--lg-spec:rgba(255,255,255,.5);--lg-rim:rgba(255,255,255,.95);--lg-rim2:rgba(255,255,255,.45);--lg-edge:rgba(0,0,0,.06);--lg-inner:inset 0 -8px 14px -10px rgba(0,0,0,.18),inset 0 8px 12px -8px rgba(255,255,255,.7)}
 .lg-press{transition-duration:.14s,.14s,.25s,.3s,.3s,.2s!important}
 html.lg-lite .lg-s,html.lg-lite .lg-b,html.lg-lite .lg-c{--lg-bf:blur(var(--lg-blur)) saturate(1.6)}
-html[data-lg=calm] .lg-c{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
-@media (prefers-reduced-motion:reduce){.lg-amb,.lg-amb:after{animation:none}.lg-s,.lg-b,.lg-c{transition:background-color .2s!important}}
+@media (prefers-reduced-motion:reduce){.lg-s,.lg-b,.lg-c{transition:background-color .2s!important}}
 }
 
-/* «Yengil ko'rinish» almashtirgichi (profil sozlamalari) */
-.lg-tg{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-radius:18px;font:inherit;color:inherit;background:var(--c-surface-2,#F6F6F4);border:0;width:100%;cursor:pointer;text-align:left}
+/* Profil: shaffoflik 3 darajasi (iOS 27 slayderi o'rniga) — segmentli tanlov */
+.lg-tg{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:12px 16px;border-radius:18px;font:inherit;color:inherit;background:var(--c-surface,#fff);box-shadow:0 0 0 1px var(--c-line,rgba(0,0,0,.08));width:100%;text-align:left}
 .lg-tg small{display:block;color:var(--c-muted,#3A3A38);font-size:12px;margin-top:2px}
-.lg-tg i{flex:none;width:46px;height:28px;border-radius:99px;background:rgba(120,120,128,.24);position:relative;transition:background .25s}
-.lg-tg i:after{content:"";position:absolute;top:2px;left:2px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:translate .4s var(--lg-spring)}
-.lg-tg[aria-checked=true] i{background:var(--c-brand,#F5B400)}
-.lg-tg[aria-checked=true] i:after{translate:18px 0}
+.lg-tg>div{display:flex;gap:2px;padding:2px;border-radius:999px;background:rgba(118,118,128,.14)}
+.lg-tg button{border:0;font:600 13px/1 inherit;color:var(--c-text,#111);background:transparent;padding:8px 14px;border-radius:999px;cursor:pointer}
+.lg-tg button[aria-checked=true]{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.14),0 0 0 .5px rgba(0,0,0,.08)}
