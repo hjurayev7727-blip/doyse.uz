@@ -1,0 +1,451 @@
+<title>DOYSE Mini App prototipi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Prototip: chapda boshqaruv va izoh, o'ngda telefon. Ilova faqat yorug' temada (egasi qarori), shuning uchun sahifa ham bitta yorug' ko'rinishda. */
+:root{
+  --pg:#EDE8DC;--pg-ink:#1B1A17;--pg-mute:#5F5A50;--pg-line:#D9D1BF;
+  --brand:#F5B400;--brand-d:#C98F00;--brand-l:#FFF1C2;
+  --red:#F0483C;--red-d:#C22E24;--red-l:#FFE2DE;
+  --org:#FF8A1F;--org-d:#D46A08;--org-l:#FFE8CF;
+  --grn:#2FB866;--grn-d:#1F8F4C;--grn-l:#DDF5E6;
+  --lime:#9BCB2B;--lime-d:#76A012;--teal:#1FB5A8;--teal-d:#14897F;--vio:#8A63D2;--vio-d:#6A45AE;--sky:#3D9BE9;--sky-d:#2477BD;--pink:#E9568C;--pink-d:#BE3A6C;
+  --dark:#1F1D19;--gold1:#FFE9A6;--gold2:#F2B63A;--gold3:#B9770E;
+  --ok:#1F8F4C;--ok-l:#DDF5E6;--no:#C22E24;--no-l:#FFE2DE;
+  color-scheme:light;
+}
+body{background:var(--pg);color:var(--pg-ink);font-family:"Nunito","Segoe UI",system-ui,sans-serif;font-size:15px;line-height:1.45;
+  padding-block:20px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:28px;align-items:start}
+@media (max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}.side{order:2}}
+.side{display:flex;flex-direction:column;gap:16px;min-width:0}
+.side h1{font-family:"Baloo 2",system-ui,sans-serif;font-weight:800;font-size:30px;line-height:1.05;margin:0;text-wrap:balance}
+.side p{margin:0;color:var(--pg-mute);font-weight:600;max-width:60ch}
+.ctl{display:flex;flex-direction:column;gap:6px}
+.ctl>span{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--pg-mute)}
+.sw{display:flex;flex-wrap:wrap;gap:6px}
+.sw button{font:inherit;font-weight:800;font-size:14px;border:2px solid var(--pg-line);background:#fff;color:var(--pg-ink);border-radius:12px;padding:8px 12px;cursor:pointer}
+.sw button[aria-pressed="true"]{background:var(--pg-ink);border-color:var(--pg-ink);color:#fff}
+.sw button:focus-visible,.ph button:focus-visible,.ph [tabindex]:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.note{background:#fff;border:1.5px solid var(--pg-line);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.note b{font-family:"Baloo 2",system-ui,sans-serif;font-size:18px;line-height:1.1}
+.note ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px;font-weight:600;color:var(--pg-mute);font-size:14px}
+.fine{font-size:13px}
+
+/* ===== telefon va ilova ===== */
+.ph{--bg:#FFFBF2;--card:#fff;--ink:#1B1A17;--mute:#6A655B;--line:#E7E0CF;--chip:#F1ECDF;--rad:18px;--bw:1.5px;--sh:none;
+  --f-d:"Baloo 2","Trebuchet MS",system-ui,sans-serif;--f-b:"Nunito","Segoe UI",system-ui,sans-serif;
+  position:relative;width:100%;max-width:400px;height:min(800px,calc(100svh - 40px));min-height:560px;margin:0 auto;
+  background:var(--bg);color:var(--ink);font-family:var(--f-b);border:10px solid #141310;border-radius:46px;overflow:hidden;display:flex;flex-direction:column}
+.ph[data-s="2"]{--bg:#F6F5F2;--line:#ECEAE4;--chip:#EFEDE7;--rad:20px;--bw:0px;--sh:0 1px 2px rgba(0,0,0,.05),0 10px 26px -14px rgba(0,0,0,.18);--f-d:"Inter",system-ui,sans-serif;--f-b:"Inter",system-ui,sans-serif}
+.ph[data-s="3"]{--bg:#F3F1EC;--line:#E6E2D8;--rad:22px;--bw:0px;--sh:0 12px 26px -14px rgba(0,0,0,.35)}
+.ph button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+.hdr{display:flex;align-items:center;gap:8px;padding:12px 14px 10px;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);z-index:2}
+.logo{width:26px;height:20px;border-radius:5px;background:var(--brand);position:relative;flex:none;margin-top:4px}
+.logo::before{content:"";position:absolute;left:0;top:-4px;width:12px;height:6px;border-radius:4px 4px 0 0;background:var(--brand-d)}
+.hdr .tt{font-family:var(--f-d);font-weight:800;font-size:20px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:800;padding:5px 10px;border-radius:999px;background:var(--card);border:1.5px solid var(--line);white-space:nowrap;flex:none}
+.ph[data-s="2"] .pill{border-color:transparent;background:var(--chip)}
+.bell{position:relative}.bell i{position:absolute;top:2px;right:4px;width:8px;height:8px;border-radius:50%;background:var(--red)}
+.scr{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:12px 12px 18px;display:flex;flex-direction:column;gap:11px}
+.tab{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:7px 8px 12px;border-top:1px solid var(--line);background:color-mix(in srgb,var(--card) 90%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);z-index:2}
+.tab button{display:flex;flex-direction:column;align-items:center;gap:1px;font-size:11.5px;font-weight:800;padding:6px 0;border-radius:14px;color:var(--ink)}
+.tab button[aria-current="page"]{background:var(--brand)}
+.tab svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ph[data-s="3"] .tab button[aria-current] span.tq{color:var(--ink)}
+.hdr .pill[data-a="fans"]{max-width:62%;overflow:hidden;text-overflow:ellipsis;display:block}
+.fc{display:block;width:100%}
+.ph[data-s="3"] .tab button span.tq{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;color:#fff}
+.h2{font-family:var(--f-d);font-weight:800;font-size:18px;margin:6px 2px 0;display:flex;align-items:baseline;gap:8px}
+.h2 small{font-family:var(--f-b);font-size:12.5px;color:var(--mute);font-weight:700}
+.sm{font-size:12.5px;color:var(--mute);font-weight:700}
+.cd{background:var(--card);border:var(--bw) solid var(--line);border-radius:var(--rad);box-shadow:var(--sh);padding:11px 12px}
+.ph[data-s="1"] .cd{border-bottom-width:4px}
+.row{display:flex;align-items:center;gap:10px;min-width:0;width:100%}
+.row>.tx{min-width:0;flex:1}
+.row b{display:block;font-weight:800;font-size:14.5px;line-height:1.2}
+.ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:21px;flex:none}
+.y{background:var(--brand-l)}.r{background:var(--red-l)}.g{background:var(--grn-l)}.o{background:var(--org-l)}.n{background:var(--chip)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mini{display:flex;flex-direction:column;gap:6px;align-items:flex-start;text-align:left;width:100%}
+.mini b{font-size:14px;font-weight:800;line-height:1.2}
+.chev{color:var(--mute);font-weight:800;font-size:18px}
+.btn{display:block;width:100%;font-family:var(--f-d)!important;font-weight:800!important;font-size:17px!important;text-align:center!important;padding:12px!important;border-radius:15px!important;background:var(--ink)!important;color:#fff!important}
+.ph[data-s="1"] .btn{border-bottom:4px solid #000!important}
+.btn.yl{background:var(--brand)!important;color:var(--ink)!important}
+.ph[data-s="1"] .btn.yl{border-bottom-color:var(--brand-d)!important}
+.btn.wh{background:var(--card)!important;color:var(--ink)!important;border:1.5px solid var(--line)!important}
+.ph[data-s="1"] .btn.wh{border-bottom-width:4px!important}
+.btn.sm2{font-size:14.5px!important;padding:9px!important}
+.bdg{font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:999px;background:var(--red);color:#fff;flex:none}
+.prm{font-size:11px;font-weight:800;padding:2px 8px;border-radius:999px;background:linear-gradient(100deg,var(--gold1),var(--gold2) 55%,var(--gold3));color:#3A2600;flex:none}
+.bar{height:9px;border-radius:9px;background:rgba(27,26,23,.12);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:9px;background:var(--ink);transition:width .4s}
+/* asosiy karta */
+.hero{background:var(--brand);border:2px solid var(--ink);border-bottom-width:5px;border-radius:24px;padding:13px;display:flex;flex-direction:column;gap:10px;color:var(--ink)}
+.ph[data-s="2"] .hero{border:0;box-shadow:var(--sh)}
+.ph[data-s="3"] .hero{border:0;background:linear-gradient(135deg,#FFD866,#F5B400 55%,#E59A00);box-shadow:0 18px 30px -16px rgba(201,143,0,.8)}
+.hero .t{display:flex;gap:8px;align-items:flex-end}.hero .t>div{flex:1;min-width:0}
+.hero .k{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.hero .big{font-family:var(--f-d);font-weight:800;font-size:31px;line-height:1}
+/* mavzu kartalari */
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tc{border-radius:var(--rad);padding:10px 11px 11px;color:#fff;border-bottom:4px solid rgba(0,0,0,.22);display:flex;flex-direction:column;gap:6px;min-width:0;min-height:132px;text-align:left;width:100%}
+.tc u{font-family:var(--f-d);font-weight:800;font-size:29px;line-height:1;text-decoration:none}
+.tc b{font-size:13px;font-weight:800;line-height:1.2;flex:1}
+.tc .bar{background:rgba(255,255,255,.35)}.tc .bar i{background:#fff}
+.tc.dk{color:var(--ink)}.tc.dk .bar{background:rgba(27,26,23,.18)}.tc.dk .bar i{background:var(--ink)}
+.ph[data-s="2"] .tc{border-bottom:0;box-shadow:var(--sh);background:var(--card)!important;color:var(--ink)}
+.ph[data-s="2"] .tc u{color:var(--cc)}.ph[data-s="2"] .tc .bar{background:var(--chip)}.ph[data-s="2"] .tc .bar i{background:var(--cc)}
+.ph[data-s="3"] .tc{border-bottom:0;background:linear-gradient(150deg,color-mix(in srgb,var(--cc) 70%,#fff),var(--cc) 60%,color-mix(in srgb,var(--cc) 75%,#000))!important;box-shadow:0 14px 24px -14px var(--cc)}
+/* to'q karta (Sud zali, Premium) */
+.dk2{background:var(--dark);color:#fff;border-radius:var(--rad);padding:12px 13px;display:flex;flex-direction:column;gap:6px;border-bottom:4px solid #000}
+.ph:not([data-s="1"]) .dk2{border-bottom:0;box-shadow:0 16px 30px -18px rgba(0,0,0,.6)}
+.gold{background:linear-gradient(100deg,var(--gold1),var(--gold2) 45%,var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent;font-family:var(--f-d);font-weight:800}
+.gl{height:3px;border-radius:3px;background:linear-gradient(90deg,var(--gold1),var(--gold2),var(--gold3))}
+.dk2 .sm{color:#CFC8B8}
+/* qoplamalar */
+.ov{position:absolute;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column}
+.ov .top{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.ov .top b{font-family:var(--f-d);font-weight:800;font-size:19px;flex:1}
+.x{width:36px;height:36px;border-radius:12px;background:var(--chip)!important;display:grid!important;place-items:center;font-weight:800;font-size:16px;flex:none}
+.dim{position:absolute;inset:0;z-index:30;background:rgba(20,19,16,.42);display:flex;align-items:flex-end}
+.sh{width:100%;max-height:88%;overflow-y:auto;background:var(--bg);border-radius:26px 26px 0 0;padding:8px 14px 18px;display:flex;flex-direction:column;gap:11px;animation:up .22s ease-out}
+.sh::before{content:"";align-self:center;width:42px;height:5px;border-radius:5px;background:var(--line);margin-bottom:2px}
+@keyframes up{from{transform:translateY(30px);opacity:.4}}
+@media (prefers-reduced-motion:reduce){.sh{animation:none}.bar i{transition:none}}
+.shh{display:flex;align-items:flex-start;gap:10px}.shh .tx{flex:1;min-width:0}
+.shh h3{font-family:var(--f-d);font-weight:800;font-size:20px;line-height:1.15;margin:0}
+.cnt{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.cnt button{font-family:var(--f-d);font-weight:800;font-size:18px;text-align:center;padding:9px 0;border-radius:13px;background:var(--card);border:1.5px solid var(--line)}
+.cnt button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cnt button.lk{color:var(--mute)}
+.lst{display:flex;flex-direction:column}
+.lst>*{padding:10px 2px;border-bottom:1px solid var(--line)}
+.lst>*:last-child{border-bottom:0}
+.tg2{width:46px;height:28px;border-radius:999px;background:var(--line);position:relative;flex:none;transition:background .2s}
+.tg2::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:left .2s}
+.tg2[aria-checked="true"]{background:var(--grn)}.tg2[aria-checked="true"]::after{left:21px}
+input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius:13px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+input.in:focus{outline:3px solid var(--brand);outline-offset:1px}
+.err{color:var(--no);font-size:13px;font-weight:800}
+/* savol */
+.qz{padding:12px 14px 16px;flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:12px}
+.qt{font-size:16.5px;font-weight:700;line-height:1.45}
+.ph[data-s="1"] .qt{font-weight:800}
+.op{display:flex;gap:10px;align-items:flex-start;width:100%;padding:11px 12px;border-radius:15px;background:var(--card);border:2px solid var(--line);font-weight:700;font-size:14.5px;line-height:1.35;text-align:left}
+.ph[data-s="1"] .op{border-bottom-width:4px}
+.op i{font-style:normal;font-family:var(--f-d);font-weight:800;width:26px;height:26px;border-radius:8px;background:var(--chip);display:grid;place-items:center;flex:none;font-size:14px}
+.op.ok{border-color:var(--grn);background:var(--ok-l)}.op.ok i{background:var(--grn);color:#fff}
+.op.no{border-color:var(--red);background:var(--no-l)}.op.no i{background:var(--red);color:#fff}
+.op[disabled]{cursor:default}
+.ex{border-radius:16px;padding:11px 12px;display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;line-height:1.45}
+.ex.ok{background:var(--ok-l)}.ex.no{background:var(--no-l)}
+.ex b{font-family:var(--f-d);font-weight:800;font-size:16px}
+.ex.ok b{color:var(--ok)}.ex.no b{color:var(--no)}
+.mnb{font-size:13px;font-weight:800;color:var(--ink)}
+.cf{display:flex;gap:8px;align-items:center;background:var(--ink);color:#fff;padding:10px 12px;border-radius:14px;font-weight:700;font-size:13.5px}
+.cf>span{flex:1}
+.cf button{padding:7px 11px!important;border-radius:10px!important;font-weight:800;font-size:13px;background:#fff!important;color:var(--ink)!important}
+.cf button.r2{background:var(--red)!important;color:#fff!important}
+.toast{position:absolute;left:14px;right:14px;bottom:86px;z-index:40;background:var(--ink);color:#fff;font-weight:700;font-size:13.5px;padding:11px 14px;border-radius:14px;text-align:center;pointer-events:none;animation:up .2s ease-out}
+.emp{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:22px 10px}
+.emp b{font-family:var(--f-d);font-weight:800;font-size:19px}
+.medal{font-size:24px;line-height:1}
+.medal.lk{filter:none;opacity:.32}
+.av{width:62px;height:62px;border-radius:50%;background:var(--brand);border:2px solid var(--ink);display:grid;place-items:center;font-family:var(--f-d);font-weight:800;font-size:23px;flex:none}
+.ph.pr .av{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--gold2)}
+.st4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.st4 div{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:8px 2px;text-align:center}
+.ph[data-s="2"] .st4 div{border-color:transparent;box-shadow:var(--sh)}
+.st4 b{display:block;font-family:var(--f-d);font-weight:800;font-size:18px;line-height:1.1}
+.st4 span{font-size:11px;color:var(--mute);font-weight:800}
+.fc{perspective:900px;height:230px}
+.fc .in2{position:relative;width:100%;height:100%;transition:transform .45s;transform-style:preserve-3d}
+.fc.fl .in2{transform:rotateY(180deg)}
+.fc .fa{position:absolute;inset:0;backface-visibility:hidden;border-radius:22px;padding:18px;display:flex;flex-direction:column;justify-content:center;gap:8px;text-align:center;font-weight:800}
+.fc .fa.f1{background:var(--brand);font-family:var(--f-d);font-size:22px}
+.fc .fa.f2{background:var(--card);border:2px solid var(--line);transform:rotateY(180deg);font-size:14.5px;font-weight:700}
+.xd{display:block}
+.scan{flex:1;background:#141310;display:grid;place-items:center;position:relative}
+.scan i{width:200px;height:200px;border:4px solid var(--brand);border-radius:26px;box-shadow:0 0 0 999px rgba(0,0,0,.35)}
+.scan p{position:absolute;bottom:24px;left:20px;right:20px;color:#fff;text-align:center;font-weight:700;margin:0}
+.rk{display:flex;align-items:center;gap:10px;padding:9px 4px;border-bottom:1px solid var(--line)}
+.rk u{text-decoration:none;font-family:var(--f-d);font-weight:800;width:30px;text-align:center}
+.rk.me{background:var(--brand-l);border-radius:12px;border-bottom-color:transparent}
+</style>
+
+<div class="wrap">
+  <div class="side">
+    <h1>DOYSE Mini App prototipi</h1>
+    <p>Hamma narsa bosiladi: tablar, mavzular, test, natija, fan tanlash, Premium, sozlamalar. Uslub va tarifni shu yerdan almashtiring.</p>
+    <div class="ctl"><span>Uslub</span><div class="sw" id="swS">
+      <button type="button" data-s="1" aria-pressed="true">1 · O'yinsimon</button>
+      <button type="button" data-s="2" aria-pressed="false">2 · Sokin premium</button>
+      <button type="button" data-s="3" aria-pressed="false">3 · Avvalgiga yaqin</button></div></div>
+    <div class="ctl"><span>Tarif</span><div class="sw" id="swT">
+      <button type="button" data-t="free" aria-pressed="true">Bepul</button>
+      <button type="button" data-t="pro" aria-pressed="false">⭐ Premium</button></div></div>
+    <div class="note" id="note"></div>
+    <p class="fine">Savollar — Jinoyat huquqi bankidan haqiqiy namuna (1–5-mavzular, javoblari bilan). Ism, reyting, narx, bepul cheklov soni va fanlar ro'yxatining oxirgi qismi — namuna. Prototip ichki: havolani boshqalarga ulashmang — unda javoblar bor.</p>
+  </div>
+  <div class="ph" id="ph" data-s="1">
+    <div class="hdr" id="hdr"></div>
+    <div class="scr" id="scr" tabindex="-1"></div>
+    <nav class="tab" id="tab" aria-label="Asosiy bo'limlar"></nav>
+  </div>
+</div>
+
+<script>/* Doysecha (199–200) — site/x.js dagi Tergovchi papka maskoti, asl zumrad+marjon. Bundle nomlari bilan to'qnashmasligi uchun alohida IIFE; window.XD(kayfiyat,o'lcham,yorliq,jonli). */
+(()=>{
+const EM='#F5B400',EMD='#D99A00',CO='#E8A600',INK='#1D1C19',CR='#FFF7EA';   // 328: brend — sariq papka + to'q ko'k (oldin zumrad+marjon)
+const FAN=['#F5B83D','#12A27A','#F5C451','#F28B9C','#D9D4CB','#10B981','#84CC16','#F97316'];
+const svg=(vb,s,inner,c)=>'<svg viewBox="'+vb+'" width="'+s+'" height="'+s+'"'+(c?' class="'+c+'"':'')+' aria-hidden="true">'+inner+'</svg>';
+const XL={FAN,
+ full:s=>{let t='';FAN.forEach((c,i)=>{const a=-56+i*16;t+='<g transform="rotate('+a+' 100 156)"><path d="M86 66v-8a5 5 0 0 1 5-5h18a5 5 0 0 1 5 5v8h4a5 5 0 0 1 5 5v80h-50v-80a5 5 0 0 1 5-5z" fill="'+c+'" stroke="'+INK+'" stroke-width="3" stroke-linejoin="round"/></g>'});
+  return svg('0 0 200 200',s,t+'<path d="M40 108a8 8 0 0 1 8-8h104a8 8 0 0 1 8 8v54a12 12 0 0 1-12 12H52a12 12 0 0 1-12-12z" fill="'+EM+'" stroke="'+INK+'" stroke-width="4.5" stroke-linejoin="round"/><path d="M48 112h104" stroke="#fff" stroke-width="3" opacity=".45" stroke-linecap="round"/>'+
+  '<path d="M84 128h14c14 0 22 8 22 19s-8 19-22 19H84z" fill="#fff" stroke="'+INK+'" stroke-width="3.5" stroke-linejoin="round"/><path d="M95 138v18h3c6 0 10-3 10-9s-4-9-10-9z" fill="'+EM+'"/><path d="M162 92l10-8M168 104l12-2M156 82l4-12" stroke="'+CO+'" stroke-width="4" stroke-linecap="round"/>','xlg')},
+ small:(s,inv)=>{let t='';[0,3,7].forEach((k,i)=>{const a=-34+i*34;t+='<g transform="rotate('+a+' 100 156)"><rect x="80" y="54" width="40" height="100" rx="8" fill="'+FAN[k]+'" stroke="'+INK+'" stroke-width="7"/></g>'});return svg('30 40 140 140',s,t+'<path d="M40 104a8 8 0 0 1 8-8h104a8 8 0 0 1 8 8v58a12 12 0 0 1-12 12H52a12 12 0 0 1-12-12z" fill="'+(inv?CR:EM)+'" stroke="'+INK+'" stroke-width="8" stroke-linejoin="round"/>','xlg')},
+ wm:()=>'<span class="xwm"><b>Doyse</b><i>'+FAN.map(c=>'<u style="background:'+c+'"></u>').join('')+'</i></span>'};
+window.XL=XL;
+// 333: Doysecha A shaklida qayta chizildi — tabli sariq papka, ichidan oq varaq, oddiy yuz, oq qo'l-oyoq; kontur to'q ko'k.
+const LIMB='#F6F4EE',SH='#E09A00';
+const ln=(d,w,c)=>'<path d="'+d+'" fill="none" stroke="'+(c||INK)+'" stroke-width="'+(w||3.4)+'" stroke-linecap="round" stroke-linejoin="round"/>';
+const arm=(d,hx,hy)=>ln(d,10.5)+ln(d,7,LIMB)+'<circle cx="'+hx+'" cy="'+hy+'" r="5.6" fill="'+LIMB+'" stroke="'+INK+'" stroke-width="1.8"/>';   // ingichka kontur — oq fonda ham ko'rinadi
+const spark=(x,y,s)=>'<path transform="translate('+x+' '+y+') scale('+s+')" d="M0-9 2.4-2.4 9 0 2.4 2.4 0 9-2.4 2.4-9 0-2.4-2.4z" fill="'+EM+'"/>';
+const eye=(x,y,px,py,big)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+(big?11:9)+'" ry="'+(big?12.5:10.5)+'" fill="#fff" stroke="'+INK+'" stroke-width="3.2"/>'+
+ '<circle cx="'+(x+px)+'" cy="'+(y+py)+'" r="'+(big?5.6:4.8)+'" fill="'+INK+'"/><circle cx="'+(x+px+1.7)+'" cy="'+(y+py-1.9)+'" r="1.7" fill="#fff"/>';
+const happy=(x,y)=>ln('M'+(x-8)+' '+(y+2)+'q8-10 16 0',4);
+const L=52,R=88,EY=72,MY=91;
+const FACE={
+ salom:()=>[eye(L,EY,1,1)+eye(R,EY,1,1),ln('M44 56q8-6 16-2')+ln('M80 54q8-4 16 2'),ln('M61 '+MY+'q9 8 18 0',3.6)],
+ togri:()=>[happy(L,EY)+happy(R,EY),ln('M44 55q8-6 16-2')+ln('M80 53q8-4 16 2'),'<path d="M59 '+(MY-3)+'h22q-2 13-11 13t-11-13z" fill="'+INK+'"/><path d="M64 '+(MY+6)+'q6 4 12 0" fill="#F37E6B"/>'],
+ hechqisi:()=>[eye(L,EY,0,2)+eye(R,EY,0,2),ln('M44 58l15-5')+ln('M96 58l-15-5'),ln('M62 '+(MY+1)+'q8 5 16 0',3.4)],
+ oylayapti:()=>[eye(L,EY,2,-3)+eye(R,EY,2,-3),ln('M44 58l15 1')+ln('M80 51q8-6 16 0'),ln('M64 '+(MY+1)+'h11',3.4)],
+ hayrat:()=>[eye(L,EY-1,0,0,1)+eye(R,EY-1,0,0,1),ln('M42 52q9-7 18-1')+ln('M80 51q9-6 18 1'),'<ellipse cx="70" cy="'+(MY+2)+'" rx="5" ry="6.5" fill="'+INK+'"/>'],
+ golib:()=>[happy(L,EY)+happy(R,EY),ln('M44 55q8-6 16-2')+ln('M80 53q8-4 16 2'),'<path d="M56 '+(MY-4)+'h28q-3 16-14 16t-14-16z" fill="'+INK+'"/><path d="M62 '+(MY+6)+'q8 5 16 0" fill="#F37E6B"/>']};
+const ARMS={
+ salom:arm('M16 82q-12 8-10 22',6,104)+arm('M124 76q15-6 13-26',137,50),
+ togri:arm('M16 78q-14-6-12-26',4,52)+arm('M124 78q14-6 12-26',136,52),
+ hechqisi:arm('M16 82q-12 8-10 22',6,104)+arm('M124 72q16-14 2-30',126,42),
+ oylayapti:arm('M16 82q-12 8-10 22',6,104)+arm('M125 80q15-10 4-28',127,50),
+ hayrat:arm('M16 74q-16-2-14-24',2,50)+arm('M124 74q16-2 14-24',138,50),
+ golib:arm('M16 76q-14-8-10-30',6,46)+arm('M124 76q14-8 10-30',134,46)};
+const FX={
+ togri:spark(14,30,.9)+spark(128,26,.7),
+ hechqisi:'',
+ oylayapti:'<circle cx="108" cy="14" r="6" fill="#fff" stroke="'+INK+'" stroke-width="2.4"/><circle cx="98" cy="25" r="3.2" fill="#fff" stroke="'+INK+'" stroke-width="2"/>',
+ hayrat:ln('M18 30l-7-6M24 20l-3-8M122 30l7-6M116 20l3-8',3),
+ golib:spark(10,28,1)+spark(130,22,.8)+spark(70,4,.6)+'<circle cx="28" cy="12" r="2.4" fill="#5FD6C1"/><circle cx="114" cy="8" r="2.4" fill="#F37E6B"/>',
+ salom:''};
+function mA(m,tiny){const f=FACE[m]?m:'salom',fc=FACE[f](),tilt=f==='hechqisi'?' transform="rotate(-6 70 100)"':'';
+ return FX[f]+'<g class="xbr"><g'+tilt+'>'+
+  ln('M50 112v9',11.5)+ln('M90 112v9',11.5)+ln('M50 112v9',8,LIMB)+ln('M90 112v9',8,LIMB)+'<ellipse cx="47" cy="123" rx="8.5" ry="4.2" fill="'+LIMB+'" stroke="'+INK+'" stroke-width="1.8"/><ellipse cx="93" cy="123" rx="8.5" ry="4.2" fill="'+LIMB+'" stroke="'+INK+'" stroke-width="1.8"/>'+
+  '<path d="M18 34a8 8 0 0 1 8-8h20a8 8 0 0 1 6.5 3.4L57 36h57a8 8 0 0 1 8 8v52H18z" fill="'+EMD+'" stroke="'+INK+'" stroke-width="4" stroke-linejoin="round"/>'+
+  '<rect x="54" y="28" width="58" height="26" rx="3.5" fill="#fff" stroke="'+INK+'" stroke-width="3"/>'+(tiny?'':ln('M62 37h36',2.6,'#C9D3D1')+ln('M62 44h26',2.6,'#C9D3D1'))+
+  '<rect x="13" y="44" width="114" height="70" rx="13" fill="'+EM+'" stroke="'+INK+'" stroke-width="4.5"/>'+
+  '<path d="M15.5 92q54.5 13 109 0v9a11 11 0 0 1-11 11h-87a11 11 0 0 1-11-11z" fill="'+SH+'" opacity=".55"/>'+
+  (tiny?'':ln('M24 53h26',3,'rgba(255,255,255,.55)'))+
+  ARMS[f]+'<g class="xey">'+fc[0]+'</g>'+fc[1]+fc[2]+'</g></g>'}
+// XD(kayfiyat, o'lcham, yorliq rangi, jonli) — kayfiyatlar: salom, togri, hechqisi, oylayapti, hayrat, golib. Jonli faqat ekrandagi birinchi maskot (#39).
+window.XD=(m,s,_tab,live)=>'<svg viewBox="-6 -4 152 140" width="'+s+'" height="'+s+'" class="xd'+(live?' live':'')+'" role="img" aria-label="Doysecha">'+mA(m||'salom',s<84)+'</svg>';
+})();</script>
+<script>
+const QB={"m01":[{"t":"04.02.2026 da «Qarshi Xabar» kanali A.K. ni to‘liq ismi bilan «o‘g‘ri» deb atab, uni darhol qamashni talab qildi (48 300 ko‘rish). Bu post JK ning qaysi qoidasiga bevosita zid?","o":["JK 8-m. 2-q.: aynan bitta jinoyat uchun ikki marta javobgarlik yo‘q","JK 7-m. 1-q.: jazo azob berish yoki kamsitishni maqsad qilmaydi","JK 4-m. 2-q.: hech kim sud hukmisiz jinoyatda aybli deb topilmaydi","JK 10-m.: tarkib aniqlangan har bir shaxs javobgarlikka tortiladi"],"c":2,"iz":"JK 4-m. 2-q.: hech kim sudning hukmi bo‘lmay turib jinoyat sodir qilishda aybli deb topilishi va qonunga xilof ravishda jazoga tortilishi mumkin emas. Kanal A.K. ni hukmsiz «o‘g‘ri» deb e’lon qilib, qamashni talab qilmoqda; 8-m. 2-q., 7-m. 1-q. va 10-m. bu talabga aloqador emas."},{"t":"A.K. 02.02.2026 23:40 da Toshkent–Istanbul reysiga chiqqan (bortda internet yo‘q), o‘tkazmalar esa 03.02.2026 01:12 da boshlangan. Kanal esa faqat uning tokeni ishlatilganini asos qilmoqda. Qaysi xulosa to‘g‘ri?","o":["Token ishlatilgani hali ayb emas: aybi qonuniy tartibda isbotlanishi kerak","Token egasi bo‘lgani uchun A.K. o‘zining aybsizligini isbotlashi shart","Rahbar sifatida A.K. tizimdagi har qanday o‘tkazma uchun javob beradi","Reysda bo‘lgani uchun A.K. ishga aloqasi yo‘q deb darhol topiladi"],"c":0,"iz":"JK 9-m.: shaxs qonunda belgilangan tartibda aybi isbotlangan qilmishlari uchungina javobgar. Token — ayb isboti emas, A.K. aybsizligini isbotlashga majbur emas; lavozim uchun javobgarlik ham 9-m. ga zid. Reysdagi alibi — tekshiriladigan fakt, ishni tekshiruvsiz yopish asosi emas."},{"t":"Direktor arizasida J.E. va R.X. o‘rtasidagi to‘qnashuv tilga olingan. Tergovchi: «R.X. o‘zi og‘ir jarohat olgan; J.E. ga qasddan og‘ir shikast yetkazgani tasdiqlansa ham, unga nisbatan ishni yuritmaymiz» dedi. Bu qaysi prinsipga zid?","o":["JK 7-m. — insonparvarlik prinsipi","JK 5-m. — qonun oldida tenglik prinsipi","JK 9-m. — ayb uchun javobgarlik prinsipi","JK 10-m. — javobgarlikning muqarrarligi"],"c":3,"iz":"JK 10-m.: qilmishida jinoyat tarkibining mavjudligi aniqlangan har bir shaxs javobgarlikka tortilishi shart. R.X. ning jarohati bu majburiyatni bekor qilmaydi; insonparvarlik (JK 7-m.) jazoning maqsadi va miqdoriga taalluqli, javobgarlikdan voz kechishga asos bermaydi."},{"t":"Tergovchi K. Hamidov kanal postiga rasmiy javob tayyorlab, JK 3-m. da sanab o‘tilgan prinsiplarni keltirmoqchi. Quyidagilardan qaysi biri JK 3-m. ro‘yxatida nomi bilan sanalmagan?","o":["aybsizlik prezumpsiyasi prinsipi","javobgarlikning muqarrarligi prinsipi","fuqarolarning qonun oldida tengligi","ayb uchun javobgarlik prinsipi"],"c":0,"iz":"JK 3-m. yettita prinsipni sanaydi: qonuniylik, fuqarolarning qonun oldida tengligi, demokratizm, insonparvarlik, odillik, ayb uchun javobgarlik, javobgarlikning muqarrarligi. «Aybsizlik prezumpsiyasi» nomi bilan bu ro‘yxatda yo‘q (uning mazmuni JK 4-m. 2-q. da ifodalangan)."},{"t":"Agar R.X. aybdor deb topilsa, direktor «korxonaga yetgan zarar uchun eng og‘ir jazo» so‘ramoqchi. Qonunga ko‘ra R.X. ga qanday jazo tayinlanishi kerak?","o":["Sanksiyadagi eng og‘ir, boshqalarni qo‘rqitadigan qattiq jazo","Tuzalishi va yangi jinoyat oldini olishga zarur va yetarli jazo","Jabrlanuvchi korxona so‘ragan tur va miqdordagi har qanday jazo","Korxona zarari to‘liq qoplanguniga qadar davom etadigan jazo"],"c":1,"iz":"JK 7-m. 2-q.: shaxsga u axloqan tuzalishi va yangi jinoyat sodir etishining oldini olish uchun zarur hamda yetarli bo‘ladigan jazo tayinlanadi; og‘irroq jazo faqat yengilroq chora bilan maqsadga erishib bo‘lmaganda (7-m. 3-q.). Jabrlanuvchi talabi jazo mezoni emas."},{"t":"R.X. 2022 yilda sudlangan, endi 03.02.2026 dagi omborxona voqeasi bo‘yicha tekshirilmoqda. Uning himoyachisi mijozi ilgari sudlanganini aytib, ishni to‘xtatishni so‘radi. Qaysi xulosa to‘g‘ri?","o":["Talab asosli: ilgari sudlangan shaxs 8-m. ga ko‘ra qayta javobgar bo‘lmaydi","Talab asosli: 2022 yilgi hukm bo‘lgani uchun yangi ish faqat sud ruxsati bilan ochiladi","Talab asossiz: 8-m. 2-q. faqat aynan bitta jinoyat uchun qayta javobgarlikni taqiqlaydi","Talab asossiz: 10-m. ga ko‘ra 2022 yilgi ish ham yangi ish bilan birga qayta ko‘riladi"],"c":2,"iz":"JK 8-m. 2-q. aynan bitta jinoyat uchun ikki marta javobgarlikni taqiqlaydi. 03.02.2026 dagi voqea — yangi qilmish, shuning uchun tekshirish qonuniy. 2022 yilgi ishni qayta ko‘rish esa aksincha 8-m. 2-q. ga zid bo‘lardi; 10-m. buni talab qilmaydi."}],"m02":[{"t":"IP tahlili: P.O. 03.02.2026 01:12 da Almatidan kirgan, NurPay serverlari Qarshida, pul O‘zbekiston banklarida ochilgan 212 kartaga tushgan. P.O. ni JK bo‘yicha javobgarlikka tortishning to‘g‘ri asosi qaysi?","o":["JK 11-m. 2-q. «b»: tashqarida sodir etilib, oqibati O‘zbekistonda","JK 11-m. 2-q. «v»: O‘zbekistonda sodir etilib, oqibati tashqarida","JK 12-m. 3-q.: chet el fuqarosi tashqarida — faqat shartnoma bilan","JK 12-m. 1-q.: tashqarida, xorijiy sud hukmi bilan jazolanmagan"],"c":0,"iz":"JK 11-m. 2-q. «b»: qilmish O‘zbekiston hududidan tashqarida (Almati) sodir etilib, jinoiy oqibati O‘zbekiston hududida yuz bergan — bu O‘zbekistonda sodir etilgan jinoyat. JK 12-m. faqat hududdan tashqaridagi jinoyatlarga taalluqli."},{"t":"B.S. O‘zbekiston fuqarosi, 03.02.2026 da Almatiga ketgan va qidiruvda. Qozog‘iston uni Almatida sodir etgan deb gumon qilayotgan qilmish uchun «o‘z sudida sudlash» maqsadida ushlab berishni so‘ramoqda. Xalqaro shartnomada boshqacha qoida yo‘q deb hisoblang. To‘g‘ri javob qaysi?","o":["Ushlab beriladi: qidiruv paytida u Qozog‘iston hududida turibdi","Ushlab beriladi, agar Qozog‘iston sudi hukmni birinchi chiqarsa","Ushlab berilmaydi: fuqaro sifatida u JK 12-m. 2-q. bilan himoyalangan","Ushlab berilmaydi, lekin faqat qilmish og‘ir yoki o‘ta og‘ir bo‘lsa"],"c":2,"iz":"JK 12-m. 2-q.: O‘zbekiston fuqarosi chet el davlati hududida sodir etgan jinoyati uchun, agar xalqaro shartnomalar yoki bitimlarda boshqacha hol nazarda tutilmagan bo‘lsa, ushlab berilishi mumkin emas. Turgan joy, xorijiy hukm yoki jinoyat toifasi bu taqiqni o‘zgartirmaydi."},{"t":"Faraz qiling: B.S. Almatida bo‘lgan paytda Qozog‘iston hududida alohida jinoyat sodir etib, Qozog‘iston sudi hukmi bilan jazolangan. O‘zbekistonga qaytgach, aynan o‘sha qilmish uchun u JK bo‘yicha javobgarlikka tortiladimi?","o":["Ha: fuqaro har qanday holatda JK bo‘yicha javob beradi (12-m. 1-q.)","Yo‘q: o‘sha davlat sudi hukmi bilan jazolangan (JK 12-m. 1-q.)","Ha: qilmish O‘zbekiston manfaatlariga qarshi bo‘lsa (12-m. 3-q.)","Yo‘q: lekin faqat Qozog‘iston bilan shartnoma bo‘lsa (12-m. 2-q.)"],"c":1,"iz":"JK 12-m. 1-q.: O‘zbekiston fuqarolari boshqa davlat hududida sodir etgan jinoyat uchun, «basharti o‘sha davlat sudining hukmi bilan jazolangan bo‘lmasalar», JK bo‘yicha javobgarlikka tortiladi. B.S. jazolangan — tortilmaydi. 12-m. 3-q. chet el fuqarolariga, 12-m. 2-q. ushlab berishga oid."},{"t":"P.O. himoyachisi: «Mijozim Rossiya fuqarosi, 2019 yildan Almatida yashaydi, O‘zbekistonga kelmagan — O‘zbekiston sudi uni sudlay olmaydi». IP va bank ma’lumotlari hisobga olinsa, qaysi xulosa to‘g‘ri?","o":["Fuqarolik ahamiyatsiz: O‘zbekiston hududidagi jinoyat uchun JK qo‘llanadi","Himoyachi haq: chet el fuqarosi faqat shartnoma bo‘yicha javob beradi","Himoyachi haq, chunki P.O. O‘zbekistonda doimiy yashamaydi (12-m. 1-q.)","Masala JK bilan emas, xalqaro huquq normalari bilan hal etiladi (11-m. 4-q.)"],"c":0,"iz":"JK 11-m. 1-q.: O‘zbekiston hududida jinoyat sodir etgan shaxs ushbu Kodeks bo‘yicha javobgarlikka tortiladi; oqibat O‘zbekistonda yuz bergani uchun qilmish shu hududda sodir etilgan (11-m. 2-q. «b»). Xalqaro huquq faqat 11-m. 4-q. dagi (masalan, daxlsizlik) hollarda qo‘llanadi."},{"t":"Faraz qiling: P.O. Almatida faqat Qozog‘iston bankidan pul o‘g‘irlagan, qilmishning O‘zbekistonga hech qanday aloqasi yo‘q. Keyin u Toshkentga kelgan. U shu qilmish uchun JK bo‘yicha javobgar bo‘ladimi?","o":["Ha: u O‘zbekiston hududida ushlangani uchun (JK 11-m. 1-q.)","Ha: agar Qozog‘iston sudi uni jazolamagan bo‘lsa (JK 12-m. 1-q.)","Yo‘q: chet el fuqarosiga JK umuman qo‘llanmaydi (JK 12-m. 2-q.)","Faqat xalqaro shartnomada nazarda tutilgan bo‘lsa (JK 12-m. 3-q.)"],"c":3,"iz":"JK 12-m. 3-q.: chet el fuqarolari O‘zbekiston hududidan tashqarida sodir etgan jinoyatlari uchun faqat xalqaro shartnomalar yoki bitimlarda nazarda tutilgan hollardagina JK bo‘yicha javobgarlikka tortiladi. 12-m. 1-q. («jazolanmagan bo‘lsa») fuqarolar va doimiy yashovchi apatridlarga oid."},{"t":"Faraz qiling: P.O. fuqaroligi bo‘lmagan shaxs bo‘lib, O‘zbekistonda doimiy yashaydi va Almatida O‘zbekistonga aloqasi yo‘q jinoyat sodir etgan. Uning JK bo‘yicha javobgarligi qanday hal qilinadi?","o":["12-m. 3-q.: faqat xalqaro shartnomada nazarda tutilgan hollarda","11-m.: doimiy yashash joyi O‘zbekistonda bo‘lgani uchun har doim","12-m. 1-q.: o‘sha davlat sudi hukmi bilan jazolanmagan bo‘lsa","12-m. 2-q.: fuqaro bo‘lmagani uchun albatta ushlab beriladi"],"c":2,"iz":"JK 12-m. 1-q.: O‘zbekistonda doimiy yashovchi fuqaroligi bo‘lmagan shaxslar fuqarolar bilan teng: boshqa davlat hududida sodir etgan jinoyat uchun, o‘sha davlat sudi hukmi bilan jazolanmagan bo‘lsa, JK bo‘yicha javob beradi. 12-m. 3-q. — doimiy yashamaydigan apatridlar va chet el fuqarolari uchun."}],"m03":[{"t":"Tergovchi jadvali: F.T. — 243-m. (jinoiy faoliyatdan olingan daromadlarni legallashtirish), besh yildan o‘n yilgacha ozodlikdan mahrum qilish. F.T. qilmishi qaysi toifaga kiradi?","o":["O‘ta og‘ir — yuqori chegara o‘n yilga yetgani uchun","Og‘ir — lekin faqat legallashtirish takroriy bo‘lsa","Uncha og‘ir emas — quyi chegara besh yil bo‘lgani uchun","Og‘ir — besh yildan ortiq, o‘n yildan ko‘p emas"],"c":3,"iz":"JK 15-m. 4-q.: og‘ir — qasddan sodir etilib, besh yildan ortiq, lekin o‘n yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish nazarda tutilgan jinoyat. Toifa sanksiyaning yuqori chegarasi bo‘yicha aniqlanadi; o‘ta og‘ir uchun o‘n yildan ortiq kerak."},{"t":"Faraz: tergovchi R.X. qatorini 104-m. 1-q. dan 104-m. 3-q. ga (sakkiz yildan o‘n yilgacha ozodlikdan mahrum qilish) o‘zgartirishni ko‘rib chiqmoqda. Shunda R.X. qilmishi qaysi toifaga kiradi?","o":["O‘ta og‘ir — sanksiya sakkiz yildan boshlangani uchun","Og‘ir — yuqori chegarasi o‘n yildan oshmagani uchun","O‘ta og‘ir — bu moddaning eng og‘ir qismi bo‘lgani uchun","Uncha og‘ir emas — asosiy tarkib 104-m. 1-q. bo‘lgani uchun"],"c":1,"iz":"JK 15-m. 4-q.: besh yildan ortiq, lekin o‘n yildan ko‘p bo‘lmagan muddat — og‘ir jinoyat. 104-m. 3-q. ning yuqori chegarasi aynan 10 yil, «o‘n yildan ortiq» emas, shuning uchun o‘ta og‘ir (15-m. 5-q.) bo‘lmaydi."},{"t":"D.R. tushuntirishi: «Xat Soliq qo‘mitasidan keldi deb o‘yladim, tunda SMS-kodni aytdim. SMS’da ‘kodni hech kimga bermang’ deb yozilgan edi. Bu shunchaki xato-ku, jinoyat emas?» Qaysi baho to‘g‘ri?","o":["Xato — qasd emas; qasdsiz qilmish uchun JK javobgarlik belgilamaydi","D.R. o‘zi aldangan; aldangan shaxs qilmishi jinoyat deb topilmaydi","Oqibat og‘ir bo‘lgani uchun ayb aniqlanmasa ham qilmish jinoyat","Ehtiyotsizlik ham ayb shakli: JK nazarda tutgan bo‘lsa, xato ham jinoyat"],"c":3,"iz":"JK 20-m.: qilmishni qasddan «yoki ehtiyotsizlik orqasida» sodir etgan shaxs aybdor deb topilishi mumkin; JK 14-m. 1-q.: jinoyat — aybli qilmish. «Xato» (ehtiyotsizlik) JK da nazarda tutilgan bo‘lsa jinoyat bo‘ladi; aldanganlik aybni o‘z-o‘zidan istisno qilmaydi, aybsiz qilmish esa jinoyat emas (JK 24-m.)."},{"t":"D.R. 03.02.2026 00:40 da «bank xavfsizlik xizmati»ga SMS-kodni aytgan. Uning qilmishi jinoyat deb topilishi uchun qonunda qaysi alomatlar majmui talab qilinadi?","o":["JK bilan taqiqlangan, aybli, ijtimoiy xavfli, jazo tahdidi bilan","JK bilan taqiqlangan, ijtimoiy xavfli, qasddan, zarar yetkazgan","Aybli, ijtimoiy xavfli, jabrlanuvchi arizasi bor, jazo tahdidi bor","Axloqqa zid, aybli, ijtimoiy xavfli, zarar miqdori katta bo‘lgan"],"c":0,"iz":"JK 14-m. 1-q.: ushbu Kodeks bilan taqiqlangan, aybli ijtimoiy xavfli qilmish (harakat yoki harakatsizlik) jazo qo‘llash tahdidi bilan jinoyat deb topiladi. Ayb ehtiyotsizlik shaklida ham bo‘lishi mumkin; ariza va zarar miqdori ta’rif alomati emas."},{"t":"Faraz: B.S. qilmishi 278⁴-m. 2-q. «b» bandi (bir guruh shaxslar tomonidan oldindan til biriktirib; ikki yildan uch yilgacha ozodlikdan mahrum qilish) bo‘yicha baholandi. Bu qilmish qaysi toifaga kiradi?","o":["Uncha og‘ir emas — sanksiya uch yilga yetgani uchun","Uncha og‘ir emas — guruh bilan sodir etilgani uchun","Ijtimoiy xavfi katta emas — uch yildan ko‘p emas","Og‘ir — malakali tarkib bo‘lgani uchun avtomatik"],"c":2,"iz":"JK 15-m. 2-q.: qasddan sodir etilib, «uch yildan ko‘p bo‘lmagan» muddatga ozodlikdan mahrum qilish nazarda tutilgan jinoyat — ijtimoiy xavfi katta bo‘lmagan. Uch yil shu chegaraga kiradi; uncha og‘ir bo‘lmagan uchun uch yildan «ortiq» kerak (15-m. 3-q.)."},{"t":"P.O. himoyachisi qilmishni 169-m. 4-q. «a» dan 169-m. 3-q. «b» ga (ruxsatsiz axborot tizimiga kirib o‘g‘rilik; besh yildan sakkiz yilgacha ozodlikdan mahrum qilish) o‘tkazishni so‘ramoqda. Qabul qilinsa, toifa qanday o‘zgaradi?","o":["O‘ta og‘irdan og‘ir toifaga o‘tadi","O‘ta og‘irdan uncha og‘ir emasga o‘tadi","O‘zgarmaydi — ikkalasi ham o‘ta og‘ir","Og‘irdan uncha og‘ir emas toifaga o‘tadi"],"c":0,"iz":"169-m. 4-q. (8–15 yil) — o‘ta og‘ir (JK 15-m. 5-q.); 169-m. 3-q. (5–8 yil) — og‘ir (JK 15-m. 4-q.: besh yildan ortiq, o‘n yildan ko‘p emas). Demak toifa o‘ta og‘irdan og‘irga pasayadi."}],"m04":[{"t":"P.O. D.R. login-paroli va A.K. tokeni bilan NurPay tizimiga kirib, hech kim ko‘rmagan va rozilik bermagan holda skript orqali 3 840 000 000 so‘mni 212 kartaga o‘tkazdi (BHM — 412 000 so‘m). Qilmish eng og‘ir belgisiga ko‘ra qaysi norma bilan malakalanadi?","o":["169-m. 4-q. «a» — juda ko‘p miqdordagi o‘g‘rilik","168-m. 4-q. «a» — juda ko‘p miqdordagi firibgarlik","169-m. 3-q. «b» — axborot tizimiga ruxsatsiz kirib o‘g‘rilik","167-m. 3-q. «g» — kompyuter texnikasi vositalaridan foydalanib o‘zlashtirish"],"c":0,"iz":"Usul — yashirin olish (JK 169-m. 1-q.); 3 840 000 000 : 412 000 ≈ 9 320 BHM — juda ko‘p miqdor: eng og‘ir belgi JK 169-m. 4-q. «a». 169-m. 3-q. «b» belgisi ham bor, lekin u yengilroq qism; 168-m. — aldash bilan qo‘lga kiritish; 167-m. — aybdorga ishonib topshirilgan mulk, P.O. ga pul topshirilmagan."},{"t":"Tergovchi: «D.R. fishing xatiga aldangan, demak P.O. qilmishi firibgarlik». Quyidagilardan qaysi biri bu fikrni rad etadi?","o":["Firibgarlikda jabrlanuvchi faqat jismoniy shaxs bo‘ladi, NurPay esa tashkilot","Aldash mulkni topshirishga emas, tizimga kirish vositasini olishga qaratilgan","D.R. login-parolni ixtiyoriy bergani uchun mulk egasi rozi deb hisoblanadi","Aldov 28.01 da, pul esa 03.02 da olingan, shu sabab ular bog‘lanmagan"],"c":1,"iz":"Firibgarlikda aldangan shaxs mulkni o‘zi topshiradi (JK 168-m. 1-q.). m04e1: mulk egasi va xodimlar o‘tkazmani ko‘rmagan, rozilik bermagan — pul yashirin olingan (JK 169-m. 1-q.). Login-parolni berish mulkni topshirish emas; JKda jabrlanuvchini jismoniy shaxs bilan cheklovchi qoida yo‘q."},{"t":"m04e2 bo‘yicha R.X. sumkasidan 4 ta zaxira server diski (ombordan olib chiqilmagan), cho‘ntagidan omborga kirish uchun ishlatilgan kalit nusxasi topildi. Tarkib elementlari to‘g‘ri ajratilgan qatorni tanlang.","o":["Disklar — tajovuz obyekti, kalit nusxasi — tajovuz predmeti","Kalit nusxasi — tajovuz predmeti, disklar — jinoyat vositasi","Disklar — tajovuz predmeti, kalit nusxasi — jinoyat vositasi","Disklar — tajovuz predmeti, kalit nusxasi — tajovuz obyekti"],"c":2,"iz":"Predmet — tajovuz bevosita qaratilgan moddiy narsa (disklar); vosita — jinoyatni sodir etishni osonlashtiruvchi narsa (kalit nusxasi — kirish uchun). Obyekt — narsa emas, qonun qo‘riqlaydigan ijtimoiy munosabat (JK 14-m. 2-q.: qo‘riqlanadigan obyektlar)."},{"t":"R.X. qo‘lida 60 sm metall quvur bo‘lgan (m04e2). Faraz qiling: R.X. shu quvur bilan J.E. ga qasddan badanga o‘rtacha og‘ir shikast yetkazgan bo‘lsa, qurol ishlatish belgisi qaysi bandda nazarda tutilgan?","o":["104-m. 2-q. «l» — qurol sifatida ashyo ishlatib","109-m. 2-q. «v» — qurol sifatida ashyo ishlatib","105-m. 2-q. «l» — qurol sifatida ashyo ishlatib","105-m. 2-q. «m» — qurol sifatida ashyo ishlatib"],"c":3,"iz":"O‘rtacha og‘ir shikast — JK 105-m.; «qurolni yoki sovuq qurol sifatida foydalanilishi mumkin bo‘lgan ashyolarni ishlatib» — JK 105-m. 2-q. «m». 105-m. 2-q. «l» — o‘ta xavfli retsidivist tomonidan; 104-m. 2-q. «l» — og‘ir shikast uchun, 109-m. 2-q. «v» — yengil shikast uchun."},{"t":"B.S. 03.02.2026 03:40 da uyidan NurPay server loglarini o‘chirdi. Uni 278⁴-m. 1-q. bo‘yicha javobgarlikka tortish uchun obyektiv tomonning qaysi belgisi albatta aniqlanishi shart?","o":["Ko‘p miqdorda zarar yoki jiddiy ziyon va unga sababiy bog‘lanish","Logni o‘chirishning o‘zi yetarli, oqibat aniqlanishi talab etilmaydi","Faqat juda ko‘p miqdorda zarar — aks holda qilmish jinoyat emas","Loglarni o‘chirish uchun maxsus virus dasturi ishlatilgan bo‘lishi"],"c":0,"iz":"JK 278⁴-m. 1-q.: axborotni o‘chirish «ko‘p miqdorda zarar yoxud jiddiy ziyon yetkazilishiga sabab bo‘lsa» jinoyat — oqibat va sababiy bog‘lanish zaruriy belgi. Juda ko‘p zarar — 2-q. «a» (og‘irlashtiruvchi); virus dasturi — 278⁶-m. belgisi."},{"t":"Faraz qiling: R.X. kunduzi, omborda qonuniy turgan paytda, J.E. ko‘rib turganini anglagan holda zo‘rlik ishlatmay disklarni olib qochgan, ularning qiymati ancha miqdordan kam. Usulga ko‘ra qilmish qaysi normaga kiradi?","o":["169-m. 1-q. — o‘zganing mulkini yashirin talon-toroj qilish","164-m. 1-q. — hujum qilib xavfli zo‘rlik bilan bosqinchilik","166-m. 1-q. — o‘zganing mulkini ochiqdan-ochiq talon-toroj","166-m. 2-q. «a» — xavfli bo‘lmagan zo‘rlik bilan talonchilik"],"c":2,"iz":"Mulk egasi yoki qo‘riqchi ko‘z oldida, aybdor buni anglagan holda olish — ochiq usul: JK 166-m. 1-q. (talonchilik). Yashirinlik yo‘q — 169-m. emas; zo‘rlik yo‘q — 164-m. va 166-m. 2-q. «a» ham emas."}],"m05":[{"t":"R.X. omborga kirishdan oldin koridordagi elektr shitni o‘chirdi; kislorod apparatiga ulangan xonada uxlab yotgan T.R. hushini yo‘qotib, o‘rtacha og‘ir shikast oldi. R.X.: «U yerda odam borligini bilmaganman», lekin navbat jadvali ombor eshigida osilgan edi. R.X. aybining shakli qanday?","o":["Aybsiz zarar — ko‘zi yetmagan, shuning uchun 24-m. qo‘llanadi","O‘z-o‘ziga ishonish — oqibatga asossiz umid, 22-m. 2-q.","Beparvolik — ko‘zi yetishi lozim va mumkin edi, 22-m. 3-q.","Egri qasd — shitni ataylab o‘chirgan, 21-m. 4-q."],"c":2,"iz":"R.X. T.R. haqida bilmagan (oqibatga ko‘zi yetmagan), lekin eshikdagi navbat jadvali tufayli bilishi mumkin va lozim edi — beparvolik (JK 22-m. 3-q.). 24-m. uchun ko‘zi yetishi mumkin ham, lozim ham bo‘lmasligi kerak; o‘z-o‘ziga ishonish va egri qasd oqibatni oldindan ko‘rishni talab qiladi."},{"t":"R.X. elektr shitni o‘chirgani oqibatida T.R. (kislorod apparatiga ulangan) o‘rtacha og‘ir shikast oldi; R.X. T.R. borligini bilmagan, ammo navbat jadvali ombor eshigida osilgan edi. T.R. ga nisbatan qilmish qaysi normaga to‘g‘ri keladi?","o":["105-m. 1-q. — qasddan o‘rtacha og‘ir shikast yetkazish","111-m. 1-q. — ehtiyotsizlikda o‘rtacha og‘ir shikast yetkazish","111-m. 2-q. — ehtiyotsizlikda og‘ir shikast yetkazish","111-m. 3-q. — ehtiyotsizlikda ikki va undan ortiq shaxsga shikast"],"c":1,"iz":"Ayb — beparvolik (JK 22-m. 3-q.), oqibat — o‘rtacha og‘ir shikast: JK 111-m. 1-q. 105-m. qasdni talab qiladi; 111-m. 2-q. — og‘ir shikast uchun; 3-q. — ikki va undan ortiq shaxsga (R.X. ehtiyotsizlikda faqat T.R. ga shikast yetkazgan)."},{"t":"Faraz qiling: R.X. quvur bilan J.E. ning boshiga qasddan urib, badanga og‘ir shikast yetkazdi; J.E. keyin shifoxonada vafot etdi. R.X. o‘limni istamagan va unga ko‘zi yetmagan, lekin yetishi lozim va mumkin edi. Qilmish qanday baholanadi?","o":["104-m. 3-q. «d»; 23-m. bo‘yicha jinoyat umuman qasddan","97-m. 1-q.; o‘limga nisbatan egri qasd bilan odam o‘ldirish","104-m. 1-q. va 102-m. — ikki alohida jinoyat majmui","104-m. 3-q. «d»; jinoyat umuman ehtiyotsizlik orqasida"],"c":0,"iz":"Qasddan og‘ir shikast (JK 104-m.) natijasida ehtiyotsizlik orqasida o‘lim — JK 104-m. 3-q. «d» (jabrlanuvchining o‘limiga sabab bo‘lsa). JK 23-m.: bunday jinoyat umuman qasddan. 97-m. o‘limga qasdni talab qiladi; alohida 102-m. qo‘shilmaydi — oqibat 104-m. 3-q. da hisobga olingan."},{"t":"B.S. yozishmasida uch ibora bor: «Bilaman, bu pulni olish uchun kerak», «Menga baribir», «pulim kelsa bo‘ldi». Qaysi qatorda qasdning irodaviy belgisini ifodalovchi ibora va u xos bo‘lgan qasd turi to‘g‘ri ko‘rsatilgan?","o":["«Bilaman» — oqibatga ongli yo‘l qo‘yish, egri qasd","«Pulim kelsa bo‘ldi» — oqibatni istash, to‘g‘ri qasd","«Menga baribir» — oqibatga ongli yo‘l qo‘yish, egri qasd","«Menga baribir» — oqibatni istash, to‘g‘ri qasd"],"c":2,"iz":"«Bilaman» — intellektual belgi (ko‘zi yetgan); «Menga baribir» — irodaviy belgi: oqibatni istamaydi, lekin ongli ravishda yo‘l qo‘yadi — egri qasd (JK 21-m. 4-q.). «Pulim kelsa bo‘ldi» — o‘z haqini olish maqsadi, NurPay pulining olinishini istash emas; istash — to‘g‘ri qasd (21-m. 3-q.)."},{"t":"B.S. 03.02.2026 da NurPay loglarini o‘chirdi (278⁴-m. 1-q.). Bu jinoyatdagi qasd qaysi turda bo‘lishi mumkin?","o":["Faqat to‘g‘ri qasd — 21-m. 1-q. bo‘yicha","Qasd yoki ehtiyotsizlik — 20-m. ga muvofiq ravishda","Faqat egri qasd — 21-m. 4-q. bo‘yicha","To‘g‘ri yoki egri qasd — 21-m. 2-q. bo‘yicha"],"c":3,"iz":"JK 278⁴-m. 1-q. da tamom bo‘lish payti — oqibat (ko‘p miqdorda zarar yoki jiddiy ziyon). JK 21-m. 2-q.: bunday qilmishlar to‘g‘ri yoki egri qasd bilan sodir etilishi mumkin. 21-m. 1-q. — tamom bo‘lish payti qilmish bajarilgan vaqt bo‘lgan tarkiblar."},{"t":"Faraz qiling: T.R. o‘sha kecha navbatchi bo‘lmagan va hech kimga aytmay xonaga kirib uxlagan; navbat jadvali ombor eshigida osilmagan, R.X. ga bu haqda hech kim aytmagan. Shunda T.R. shikasti bo‘yicha R.X. qilmishi qanday baholanadi?","o":["Aybsiz zarar — ko‘zi yetishi mumkin ham, lozim ham emas","Beparvolik — oqibatga ko‘zi yetmagan, 22-m. 3-q.","O‘z-o‘ziga ishonish — oqibat bo‘lmasligiga umid, 22-m. 2-q.","Egri qasd — shitni o‘chirish oqibatiga befarq, 21-m. 4-q."],"c":0,"iz":"JK 24-m.: shaxs oqibatga ko‘zi yetmagan va ishning holatlariga ko‘ra ko‘zi yetishi mumkin ham, lozim ham bo‘lmagan bo‘lsa — aybsiz zarar. Bu farazda T.R. navbatchi emas, xonaga hech kimga aytmay kirgan, uning borligidan dalolat beruvchi biror ma’lumot yo‘q. Beparvolik (JK 22-m. 3-q.) uchun ko‘zi yetishi lozim VA mumkin bo‘lishi kerak."}]};
+const TOP=[["m01","Jinoyat qonunchiligining vazifalari va prinsiplari"],["m02","Jinoyat qonunining vaqt va hudud bo‘yicha amal qilishi"],["m03","Jinoyat tushunchasi va tasnifi"],["m04","Jinoyat tarkibi: obyekt va obyektiv tomon"],["m05","Jinoyatning subyektiv tomoni"],["m06","Jinoyat subyekti"],["m07","Tamom bo‘lmagan jinoyat"],["m08","Jinoyatda ishtirokchilik"],["m09","Qilmishning jinoiyligini istisno qiluvchi holatlar"],["m10","Jinoyatlar ko‘pligi"],["m11","Jazo tushunchasi, maqsadi va turlari"],["m12","Jazo tayinlash"],["m13","Jinoiy javobgarlikdan ozod qilish"],["m14","Jazodan ozod qilish"],["m15","Sudlanganlik. Voyaga yetmaganlar javobgarligi"]];
+const COL=[["--red","dk0"],["--org","dk0"],["--brand","dk"],["--grn","dk0"],["--lime","dk"],["--teal","dk0"],["--sky","dk0"],["--vio","dk0"],["--pink","dk0"]];
+const FANS=[["jh","Jinoyat huquqi","⚖️"],["dhn","Davlat va huquq nazariyasi","🏛️"],["xoh","Xalqaro ommaviy huquq","🌍"],["kh","Konstitutsiyaviy huquq","📜"],["fh","Fuqarolik huquqi","🤝"],["mol","Moliya huquqi","💰"],["mul","Mulk huquqi","🏠"],["mh","Mehnat huquqi","👷"],["dht","Davlat va huquq tarixi","🏺"],["hat","Huquqiy axborot texnologiyalari","💻"],["hkm","Huquqiy ko‘nikmalar va metodlar","🧠"],["mah","Ma’muriy huquq","🏢"],["kos","Korporativ huquq","🏦"],["ekh","Ekologiya huquqi","🌿"],["ih","Inson huquqlari","🕊️"],["jph","Jinoyat-protsessual huquq","🔍"],["fph","Fuqarolik protsessual huquqi","📂"],["kos2","Konstitutsiyaviy odil sudlov","🧑‍⚖️"],["iph","Iqtisodiy protsessual huquq","📈"],["maj","Majburiyat huquqi","📝"],["msi","Ma’muriy sud ish yurituvi","🗂️"],["kib","Kiber huquq","🛡️"],["shm","Axborot va shaxsiy ma’lumotlar huquqi","🔐"],["kjh","Kiberjinoyat va huquq","🕵️"],["oh","Oila huquqi","👨‍👩‍👧"],["soh","Soliq huquqi","🧾"],["xxh","Xalqaro xususiy huquq","✈️"],["yh","Yer huquqi","🌾"],["bh","Bojxona huquqi","🛃"]];
+const S={s:"1",tarif:"free",tab:0,fan:"jh",recent:["jh","dhn","kh"],prog:{m01:60,m02:20},mist:[],streak:2,doneToday:0,dailyDone:false,freeLeft:3,notif:[["🔥","Seriyangiz 2 kun! Bugun ham 10 savol ishlang.","1 soat oldin",1],["⚖️","Sud zali yakshanba 20:00 da boshlanadi.","kecha",1],["📚","Saytda yangi kurs: AI yurist.","2 kun oldin",0]],set:{lot:true,eslat:true,serial:true,sud:true,lite:false},sudOn:false};
+const $=s=>document.querySelector(s),ph=$("#ph"),scr=$("#scr");
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const XDs=(m,s)=>window.XD?window.XD(m,s):"";
+const pro=()=>S.tarif==="pro";
+const fanOf=k=>FANS.find(f=>f[0]===k);
+const ALLQ=()=>Object.values(QB).flat();
+const manba=iz=>{const m=String(iz).match(/JK\s*\d+(?:¹)?-m\.(?:\s*\d+-q\.)?(?:\s*«[^»]{1,60}»)?/);return m?m[0].replace(/\s*«[^»]*»$/,""):"Jinoyat kodeksi"};
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+/* ---------- izohlar paneli ---------- */
+const NOTES={
+ 0:["Bosh",["Sariq «Bugungi vazifa» → «Boshlash»: 10 ta haqiqiy savol.","«haftalik o'rin» → reyting.","Serial va juft seriya kartalarini bosing.","Qo'ng'iroqcha → bildirishnomalar."]],
+ 1:["Mashq",["Tepada fan tugmasi — fanni faqat shu yerdan almashtirasiz (Profilda yo'q).","Rangli mavzu kartasi → savol sonini tanlab, mustaqil ishlash.","Pastda «Butun fan bo'yicha» va O'yinlar (Duel, Blits).","Bepulda 20 va 40 savol, Kartochkalar — ⭐ qulf."]],
+ 2:["DOYSE — markaz",["Sud zali musobaqasi va reyting.","«O'tish»: sayt, A+, Ilmiy agent, Studiya — boshqa tizimlarga.","Yangiliklar: saytga nima qo'shilsa, shu yerda."]],
+ 3:["Dars",["QR orqali seminarga kirish.","Kod bilan kirish: 6 xonali kod (masalan 482913)."]],
+ 4:["Profil",["Medallar o'z rangida, Premium — oltin.","Sozlamalar: yozuv, bildirishnomalar, ko'rinish.","Fan ro'yxati bu yerda yo'q."]]};
+function note(k){const n=NOTES[k];$("#note").innerHTML="<b>Ekran: "+n[0]+"</b><ul>"+n[1].map(x=>"<li>"+x+"</li>").join("")+"</ul>"}
+
+/* ---------- sarlavha va tablar ---------- */
+const IC=['<path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/>','<path d="M6 4h11a1 1 0 0 1 1 1v15H7a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1z"/><path d="M9 9h6M9 13h6"/>','<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6"/>','<path d="M12 4v16M8 20h8M5 8h14"/><path d="M5 8l-2.5 5a2.7 2.7 0 0 0 5 0zM19 8l-2.5 5a2.7 2.7 0 0 0 5 0z"/>','<circle cx="12" cy="8" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/>'];
+const TN=["Bosh","Mashq","DOYSE","Dars","Profil"],TQ=["var(--grn)","var(--sky)","var(--brand-d)","var(--vio)","var(--pink)"];
+function tabs(){$("#tab").innerHTML=TN.map((n,i)=>'<button type="button" data-tab="'+i+'"'+(S.tab===i?' aria-current="page"':"")+'><span class="tq"'+(S.s==="3"&&S.tab!==i?' style="background:'+TQ[i]+'"':"")+'><svg viewBox="0 0 24 24" aria-hidden="true">'+IC[i]+"</svg></span>"+n+"</button>").join("")}
+function hdr(){const unread=S.notif.some(n=>n[3]);const f=fanOf(S.fan);
+ const right=S.tab===1?'<button type="button" class="pill" data-a="fans">'+f[2]+" "+esc(f[1])+" ▾</button>":'<span class="pill">🪙 580</span>';
+ $("#hdr").innerHTML='<i class="logo"></i><span class="tt">'+(S.tab===0?"Doyse":TN[S.tab])+"</span>"+right+'<button type="button" class="pill bell" data-a="notif" aria-label="Bildirishnomalar">🔔'+(unread?"<i></i>":"")+"</button>"}
+
+/* ---------- ekranlar ---------- */
+function vBosh(){const d=S.dailyDone;
+ return '<div class="sm">Yakshanba, 16-noyabr</div><div class="h2" style="font-size:22px;margin-top:0">Xayrli kun, Husan 👋</div>'+
+ '<div class="hero"><div class="t"><div><div class="k">Bugungi vazifa</div><div class="big">'+(d?"Bajarildi ✓":"10 savol")+'</div><div class="sm" style="color:#3A2E00">'+(d?"Ertaga yangi vazifa · seriya saqlandi":"≈ 6 daqiqa · +10 🪙 · aralash mavzulardan")+"</div></div>"+XDs(d?"golib":"salom",86)+'</div><div class="bar"><i style="width:'+(d?100:0)+'%"></i></div><button type="button" class="btn" data-a="daily">'+(d?"Yana 10 savol":"▶ Boshlash")+"</button></div>"+
+ '<div class="two"><div class="cd row"><span class="ic r">🔥</span><div class="tx"><b>'+S.streak+' kun</b><span class="sm">seriya</span></div></div><button type="button" class="cd row" data-a="reyting"><span class="ic y">🏆</span><div class="tx"><b>#69</b><span class="sm">haftalik o\'rin</span></div><span class="chev">›</span></button></div>'+
+ '<button type="button" class="cd row" data-a="serial"><span class="ic o">🎬</span><div class="tx"><b>NurPay ishi · 1-qism</b><span class="sm">Kunlik serial · 3 savol · 4 daq</span></div><span class="chev">›</span></button>'+
+ '<button type="button" class="cd row" data-a="juft"><span class="ic g">🤝</span><div class="tx"><b>Do\'st bilan juft seriya</b><span class="sm">Ikkalangiz bajarsangiz — seriya o\'sadi</span></div><span class="chev">›</span></button>'+
+ '<div class="h2">Yangi</div>'+
+ '<button type="button" class="cd row" data-a="link" data-t="doyse.uz/kurslar"><span class="ic y">📚</span><div class="tx"><b>Saytda yangi kurs: AI yurist</b><span class="sm">doyse.uz · bugun</span></div><span class="bdg">yangi</span></button>'}
+function vMashq(){if(S.fan!=="jh"){const f=fanOf(S.fan);return '<div class="emp">'+XDs("oylayapti",110)+"<b>"+esc(f[1])+'</b><span class="sm">Bu fanning mavzulari prototipda chizilmagan. Haqiqiy ilovada shu yerda uning mavzulari chiqadi.</span><button type="button" class="btn yl sm2" data-a="setfan" data-f="jh" style="max-width:240px">Jinoyat huquqiga qaytish</button></div>'}
+ let h='<div class="h2">Mavzular <small>15 ta · kartani bosing</small></div><div class="tg">';
+ TOP.forEach((t,i)=>{const c=COL[i%COL.length],p=S.prog[t[0]]||0;h+='<button type="button" class="tc '+(c[1]==="dk"?"dk":"")+'" style="background:var('+c[0]+');--cc:var('+c[0]+')" data-a="topic" data-i="'+i+'"><u>'+t[0].slice(1)+"</u><b>"+esc(t[1])+'</b><div class="bar"><i style="width:'+p+'%"></i></div><span class="sm" style="color:inherit;opacity:.9">'+(p?p+"% bajarildi":"boshlanmagan")+"</span></button>"});
+ h+='</div><div class="h2">Butun fan bo\'yicha</div><div class="two">'+
+ card("aqlli","o","🎯","Aqlli mashq",S.mist.length?S.mist.length+" ta xato va zaif mavzu":"xatolar va zaif mavzular")+
+ card("diag","y","🧭","Diagnostika","darajani aniqlash · 10 savol")+
+ card("imtihon","g","🎓","Fan imtihoni",pro()?"variantlar · cheklovsiz":"variantlar · 1/hafta bepul")+
+ card("kart","r","🃏","Kartochkalar",pro()?"atama ↔ ta'rif":'<span class="prm">⭐ Premium</span>')+
+ '</div><div class="h2">O\'yinlar</div><div class="two">'+card("duel","o","⚔️","Duel","do'st bilan 10 savol")+card("blits","y","⚡","Blits","60 soniya · tezlik")+"</div>";return h}
+const card=(a,c,e,t,s)=>'<button type="button" class="cd mini" data-a="'+a+'"><span class="ic '+c+'">'+e+"</span><b>"+t+'</b><span class="sm">'+s+"</span></button>";
+function vDoyse(){return '<div class="dk2"><span class="sm">⚖️ Sud zali · haftalik musobaqa</span><span class="gold" style="font-size:26px;line-height:1">Yakshanba, 20:00</span><span style="font-weight:700;font-size:13.5px">«Aralash duel» · test + tasnif + juftlash · 16 daqiqa · TOP-10 ga 🪙</span><div class="row" style="margin-top:4px"><span class="pill" style="background:#2E2B25;border-color:#3A362E;color:#FFD98A">⏳ 6 k 21:17</span><div class="tx"></div><button type="button" class="btn yl sm2" style="width:auto" data-a="sud">'+(S.sudOn?"✓ Eslatiladi":"🔔 Eslatma")+"</button></div></div>"+
+ '<button type="button" class="cd row" data-a="reyting"><span class="ic y">🏆</span><div class="tx"><b>Haftalik reyting · Jinoyat huquqi</b><span class="sm">Sizning o\'rningiz: #69 · tugashiga 1 kun</span></div><span class="chev">›</span></button>'+
+ '<div class="h2">O\'tish</div><div class="two">'+
+ card2("doyse.uz","y","🌐","doyse.uz sayti","Kurslar, Akademiya")+card2("A+ ilovasi","g","🎓","A+ sertifikat","Milliy sertifikat")+card2("Ilmiy agent","o","🔬","Ilmiy agent","Maqola yordamchisi")+card2("Studiya (sayt)","r","🎥","Studiya","Ustozlar uchun")+
+ '</div><div class="h2">Yangiliklar</div>'+
+ '<div class="cd lst"><div class="row"><span class="ic n">⚔️</span><div class="tx"><b>Duel yangilandi</b><span class="sm">Do\'stni havola bilan chaqirish · bugun</span></div><span class="bdg">yangi</span></div><div class="row"><span class="ic y">📚</span><div class="tx"><b>Saytda 29 ta kurs</b><span class="sm">doyse.uz · kecha</span></div></div><div class="row"><span class="ic g">🎓</span><div class="tx"><b>A+: 10-variant qo\'shildi</b><span class="sm">Milliy sertifikat · 3 kun oldin</span></div></div></div>'}
+const card2=(t,c,e,n,s)=>'<button type="button" class="cd mini" data-a="link" data-t="'+t+'"><span class="ic '+c+'">'+e+"</span><b>"+n+'</b><span class="sm">'+s+" ↗</span></button>";
+function vDars(){return '<div class="hero" style="background:var(--brand-l);align-items:center;text-align:center"><span class="ic" style="width:60px;height:60px;border-radius:18px;background:var(--card);border:2px solid var(--ink);font-size:30px">📷</span><div class="big" style="font-size:22px">Seminarga QR orqali kiring</div><div class="sm" style="color:var(--ink)">Ustoz seminarni boshlaganda ekranda QR chiqadi. Skanerlang — seminarga va guruhingizga qo\'shilasiz.</div><button type="button" class="btn" data-a="qr">QR ni skanerlash</button></div>'+
+ '<div class="cd lst"><b style="padding-top:2px">Ustoz havolasi bo\'lsa</b>'+[["1","Ustoz guruh chatiga maxsus havola yuboradi"],["2","Havolani bosing — DOYSE o\'zi ochiladi"],["3","Ustoz tasdiqlagach, guruh shu yerda ko\'rinadi"]].map(s=>'<div class="row"><span class="ic y" style="width:28px;height:28px;font-size:14px;font-weight:800">'+s[0]+'</span><div class="tx" style="font-weight:700;font-size:13.5px">'+s[1]+"</div></div>").join("")+"</div>"+
+ '<button type="button" class="cd row" data-a="kod"><span class="ic n">🔢</span><div class="tx"><b>Kod bilan kirish</b><span class="sm">6 xonali seminar kodi</span></div><span class="chev">›</span></button>'+
+ '<div class="cd row"><span class="ic g">👥</span><div class="tx"><b>Guruhim: 103-guruh</b><span class="sm">Ustoz: S. Jurayev · keyingi seminar Seshanba 10:00</span></div></div>'}
+function vProfil(){const md=[["🥉","Bronza",1],["🥈","Kumush",0],["🥇","Oltin",0],["💎","Olmos",0]];
+ return '<div class="cd row" style="gap:14px"><span class="av">HJ</span><div class="tx"><b style="font-size:18px">Husan Jurayev</b><span class="sm">Bronza liga · 580 / 1 500 XP → Kumush</span><div class="bar" style="margin-top:6px"><i style="width:39%;background:var(--brand)"></i></div></div></div>'+
+ '<div class="cd row" style="justify-content:space-around">'+md.map(m=>'<div style="display:flex;flex-direction:column;align-items:center;gap:2px"><span class="medal'+(m[2]?"":" lk")+'">'+m[0]+'</span><span class="sm" style="'+(m[2]?"color:var(--ink)":"")+'">'+m[1]+"</span></div>").join("")+"</div>"+
+ '<div class="st4"><div><b>285</b><span>javob</span></div><div><b>37%</b><span>aniqlik</span></div><div><b>'+S.streak+'</b><span>seriya</span></div><div><b>580</b><span>XP</span></div></div>'+
+ (pro()?'<div class="dk2"><div class="row"><span style="font-size:24px">👑</span><div class="tx"><span class="gold" style="font-size:20px;display:block">Premium · 17 kun qoldi</span><span class="sm">02.12.2026 gacha</span></div><button type="button" class="btn yl sm2" style="width:auto" data-a="pay">Uzaytirish</button></div><div class="gl"></div></div>'
+ :'<button type="button" class="dk2" data-a="pay" style="text-align:left"><div class="row"><span style="font-size:24px">👑</span><div class="tx"><span class="gold" style="font-size:20px;display:block">DOYSE Premium</span><span class="sm">Cheklovsiz mashq, 40 savollik testlar, Kartochkalar</span></div><span class="chev" style="color:#FFD98A">›</span></div><div class="gl"></div></button>')+
+ '<div class="h2">Sozlamalar</div><div class="cd lst">'+
+ '<button type="button" class="row" data-a="lot"><span class="ic y">🔤</span><div class="tx"><b>Yozuv</b></div><span class="pill">'+(S.set.lot?"Lotin":"Кирилл")+"</span></button>"+
+ '<button type="button" class="row" data-a="sozBild"><span class="ic r">🔔</span><div class="tx"><b>Bildirishnomalar</b></div><span class="chev">›</span></button>'+
+ '<button type="button" class="row" data-a="sozKor"><span class="ic g">🪟</span><div class="tx"><b>Ko\'rinish</b><span class="sm">'+(S.set.lite?"Oddiy rejim yoqilgan":"Shaffoflik, oddiy rejim")+'</span></div><span class="chev">›</span></button>'+
+ '<button type="button" class="row" data-a="link" data-t="Yordam chati"><span class="ic n">💬</span><div class="tx"><b>Yordam</b><span class="sm">Savol va takliflar</span></div><span class="chev">›</span></button></div>'}
+
+/* ---------- chizish ---------- */
+function render(){ph.dataset.s=S.s;ph.classList.toggle("pr",pro());hdr();tabs();scr.innerHTML=[vBosh,vMashq,vDoyse,vDars,vProfil][S.tab]();note(S.tab)}
+let toastT;function toast(t){ph.querySelector(".toast")?.remove();const d=document.createElement("div");d.className="toast";d.setAttribute("role","status");d.textContent=t;ph.append(d);clearTimeout(toastT);toastT=setTimeout(()=>d.remove(),2200)}
+function sheet(html){closeSheet();const d=document.createElement("div");d.className="dim";d.innerHTML='<div class="sh" role="dialog" aria-modal="true">'+html+"</div>";d.addEventListener("click",e=>{if(e.target===d)closeSheet()});ph.append(d);d.querySelector("button,input")?.focus({preventScroll:true})}
+function closeSheet(){ph.querySelectorAll(".dim").forEach(x=>x.remove())}
+function over(title,html,id){closeOver(id);const d=document.createElement("div");d.className="ov";if(id)d.id=id;d.innerHTML='<div class="top"><b>'+title+'</b><button type="button" class="x" data-a="closeov" aria-label="Yopish">✕</button></div>'+html;ph.append(d)}
+function closeOver(id){ph.querySelectorAll(id?"#"+id:".ov").forEach(x=>x.remove())}
+
+/* ---------- mavzu oynasi ---------- */
+let pick=10;
+function topicSheet(i){const t=TOP[i],p=S.prog[t[0]]||0,c=COL[i%COL.length];pick=10;
+ const ns=[5,10,20,40];const lim=pro()?"⭐ Premium — cheklovsiz":"Bepul: bugun yana "+S.freeLeft+" ta mashq · 5 va 10 savol";
+ sheet('<div class="shh"><span class="ic" style="background:var('+c[0]+');color:'+(c[1]==="dk"?"var(--ink)":"#fff")+';font-family:var(--f-d);font-weight:800;font-size:18px">'+t[0].slice(1)+'</span><div class="tx"><h3>'+esc(t[1])+'</h3><span class="sm">'+(p?p+"% bajarildi":"Hali boshlanmagan")+'</span></div><button type="button" class="x" data-a="close" aria-label="Yopish">✕</button></div><div class="bar"><i style="width:'+p+'%;background:var(--brand)"></i></div>'+
+ '<b style="font-size:15px">Nechta savol?</b><div class="cnt" role="group" aria-label="Savol soni">'+ns.map(n=>{const lk=!pro()&&n>10;return '<button type="button" data-a="pick" data-n="'+n+'" aria-pressed="'+(n===10)+'"'+(lk?' class="lk"':"")+">"+(lk?"⭐":"")+n+"</button>"}).join("")+'</div><span class="sm" id="limT">'+lim+"</span>"+
+ '<button type="button" class="btn yl" data-a="go" data-i="'+i+'">▶ Boshlash · <span id="pkT">10</span> savol</button>'+
+ '<div class="two"><button type="button" class="cd row" data-a="mos" data-i="'+i+'"><span class="ic g" style="width:32px;height:32px;font-size:17px">🧩</span><div class="tx"><b style="font-size:13.5px">Moslashtirish</b></div></button><button type="button" class="cd row" data-a="bosq" data-i="'+i+'"><span class="ic o" style="width:32px;height:32px;font-size:17px">🪜</span><div class="tx"><b style="font-size:13.5px">Bosqichlar</b></div></button></div>')}
+function bosqSheet(i){const st=["Blits","Brifing","Ekspertiza","Kartoteka","Verdikt"],em=["⚡","📋","🔬","🗃️","⚖️"];const done=(S.prog[TOP[i][0]]||0)>=60?1:0;
+ sheet('<div class="shh"><div class="tx"><h3>Bosqichlar</h3><span class="sm">'+esc(TOP[i][1])+' · ketma-ket ochiladi</span></div><button type="button" class="x" data-a="close" aria-label="Yopish">✕</button></div><div class="cd lst">'+
+ st.map((s,k)=>{const open=k<=done,prem=!pro()&&k>=2;return '<button type="button" class="row" data-a="'+(open&&!prem?"stage":prem?"pay":"lockd")+'" data-i="'+i+'"><span class="ic '+(k<done?"g":open?"y":"n")+'">'+em[k]+'</span><div class="tx"><b>'+(k+1)+". "+s+'</b><span class="sm">'+(k<done?"✓ bajarildi":open?(prem?"⭐ Premium":"ochiq · 5 savol"):"oldingisini tugating")+"</span></div>"+(open&&!prem?'<span class="chev">›</span>':"🔒")+"</button>"}).join("")+"</div>")}
+
+/* ---------- test ---------- */
+let Z=null;
+function quiz(o){closeSheet();let pool=o.pool||ALLQ();const n=Math.min(o.n||10,pool.length);Z={qs:shuf(pool).slice(0,n),i:0,ok:0,o,ans:null,t0:Date.now()};
+ if(!pro()&&o.free){S.freeLeft=Math.max(0,S.freeLeft-1)}qDraw()}
+function qDraw(){const q=Z.qs[Z.i],a=Z.ans;const L="ABCD";
+ let h='<div class="top"><button type="button" class="x" data-a="qexit" aria-label="Chiqish">✕</button><div class="tx" style="flex:1"><div class="bar"><i style="width:'+((Z.i+(a!==null?1:0))/Z.qs.length*100)+'%;background:var(--brand)"></i></div></div><span class="pill">'+(Z.i+1)+" / "+Z.qs.length+"</span>"+(Z.o.timer?'<span class="pill" id="tmr">⏱ 60</span>':"")+'</div><div class="qz" id="qz"><span class="sm">'+esc(Z.o.title)+'</span><div class="qt">'+esc(q.t)+"</div>";
+ if(a!==null)h+='<span class="mnb">📚 Manba: '+esc(manba(q.iz))+"</span>";
+ q.o.forEach((x,k)=>{let cls="";if(a!==null){if(k===q.c)cls=" ok";else if(k===a)cls=" no"}h+='<button type="button" class="op'+cls+'" data-a="ans" data-k="'+k+'"'+(a!==null?" disabled":"")+"><i>"+L[k]+"</i><span>"+esc(x)+"</span></button>"});
+ if(a!==null){const good=a===q.c;h+='<div class="ex '+(good?"ok":"no")+'"><div class="row"><div class="tx"><b>'+(good?"To'g'ri!":"Xato")+"</b></div>"+XDs(good?"togri":"hechqisi",44)+"</div><div>"+esc(q.iz)+'</div></div><button type="button" class="btn yl" data-a="next">'+(Z.i+1<Z.qs.length?"Keyingi →":"Natijani ko'rish")+"</button>"}
+ h+="</div>";over("",h,"quiz");const qv=$("#quiz");qv.querySelector(".top>b")?.remove();qv.firstElementChild.remove();
+ if(a!==null)$("#qz .ex").scrollIntoView({block:"nearest",behavior:"smooth"});
+ if(Z.o.timer)tick()}
+let tmrI;function tick(){clearInterval(tmrI);const end=Z.t0+60000;const f=()=>{const s=Math.max(0,Math.ceil((end-Date.now())/1000));const el=$("#tmr");if(el)el.textContent="⏱ "+s;if(s<=0){clearInterval(tmrI);if(Z)result()}};f();tmrI=setInterval(f,500)}
+function result(){clearInterval(tmrI);const o=Z.o,ok=Z.ok,tot=o.timer?Math.max(1,Z.i+(Z.ans!==null?1:0)):Z.qs.length,pc=Math.round(ok/tot*100);
+ const mood=pc>=80?"golib":pc>=50?"togri":"hechqisi",msg=pc>=80?"Zo'r! Mavzuni yaxshi bilasiz.":pc>=50?"Yaxshi. Yana bir marta ishlasangiz — mustahkamlanadi.":"Hechqisi yo'q — xatolar Aqlli mashqqa tushdi, ular bilan qayta ishlaymiz.";
+ if(o.topic!=null){const k=TOP[o.topic][0];S.prog[k]=Math.min(100,Math.max(S.prog[k]||0,pc))}
+ if(o.kind==="kun"){S.dailyDone=true}
+ if(o.kind==="kun"&&!S._st){S.streak++;S._st=1}
+ const nextT=o.topic!=null&&o.topic<TOP.length-1;
+ Z=null;closeOver("quiz");
+ over("Natija",'<div class="qz" style="align-items:center;text-align:center;justify-content:center">'+XDs(mood,150)+'<div style="font-family:var(--f-d);font-weight:800;font-size:46px;line-height:1">'+ok+" / "+tot+'</div><div class="pill" style="font-size:15px">Aniqlik '+pc+'%</div><p style="margin:0;font-weight:700;max-width:30ch">'+msg+'</p><div style="display:flex;flex-direction:column;gap:8px;width:100%;margin-top:6px">'+
+ (nextT?'<button type="button" class="btn yl" data-a="topic" data-i="'+(o.topic+1)+'">Keyingi mavzu →</button>':'<button type="button" class="btn yl" data-a="again">Yana '+(o.n||10)+" savol</button>")+
+ (nextT?'<button type="button" class="btn wh" data-a="again">Yana '+(o.n||10)+" savol</button>":"")+
+ '<button type="button" class="btn wh" data-a="home">Bosh sahifa</button></div></div>',"res");Rlast=o;render()}
+let Rlast=null;
+
+/* ---------- harakatlar ---------- */
+const A={
+ tab:e=>{S.tab=+e.dataset.tab;closeOver();closeSheet();render();scr.scrollTop=0},
+ daily:()=>quiz({kind:"kun",n:10,title:"Bugungi vazifa · aralash"}),
+ reyting:()=>{const r=[["Dilnoza R.",1240],["Sardor T.",1185],["Malika A.",1102]];let h='<div class="qz"><div class="sm">Jinoyat huquqi · bu hafta · tugashiga 1 kun</div>'+r.map((x,k)=>'<div class="rk"><u>'+["🥇","🥈","🥉"][k]+'</u><div class="tx" style="flex:1;font-weight:800">'+x[0]+'</div><span class="sm">'+x[1]+" XP</span></div>").join("")+'<div class="rk"><u>…</u></div><div class="rk me"><u>69</u><div class="tx" style="flex:1;font-weight:800">Siz</div><span class="sm">580 XP</span></div><div class="sm">TOP-50 ga chiqish uchun yana 120 XP kerak.</div></div>';over("Haftalik reyting",h)},
+ serial:()=>sheet('<div class="shh"><span class="ic o">🎬</span><div class="tx"><h3>NurPay ishi · 1-qism</h3><span class="sm">«Tungi ariza» · 3 savol · 4 daq</span></div><button type="button" class="x" data-a="close" aria-label="Yopish">✕</button></div><p style="margin:0;font-weight:600">Tungi soat 02:14 da NurPay ilovasidan 48 ta mijozning puli yechildi. Tergovchi sifatida birinchi qadamni qo\'yasiz: qilmish jinoyatmi?</p><button type="button" class="btn yl" data-a="serialgo">▶ Boshlash</button>'),
+ serialgo:()=>quiz({kind:"serial",n:3,title:"NurPay ishi · 1-qism"}),
+ juft:()=>sheet('<div class="shh"><span class="ic g">🤝</span><div class="tx"><h3>Juft seriya</h3><span class="sm">Do\'st bilan birga har kuni</span></div><button type="button" class="x" data-a="close" aria-label="Yopish">✕</button></div><div class="emp" style="padding:8px">'+XDs("oylayapti",90)+'<b>Hali juftingiz yo\'q</b><span class="sm">Do\'stingizga havola yuboring. U qo\'shilgach, ikkalangiz bugungi vazifani bajarsangiz — seriya o\'sadi.</span></div><button type="button" class="btn yl" data-a="invite">Do\'stni taklif qilish</button>'),
+ invite:()=>{closeSheet();toast("Prototip: Telegram'da do'st tanlash oynasi ochiladi")},
+ link:e=>toast("Prototip: «"+e.dataset.t+"» ochiladi"),
+ fans:()=>fanSheet(""),
+ setfan:e=>{S.fan=e.dataset.f;S.recent=[S.fan,...S.recent.filter(x=>x!==S.fan)].slice(0,3);closeSheet();render();toast(fanOf(S.fan)[1]+" tanlandi")},
+ topic:e=>{closeOver("res");if(S.tab!==1){S.tab=1;render()}topicSheet(+e.dataset.i)},
+ pick:e=>{const n=+e.dataset.n;if(!pro()&&n>10){paySheet("40 savollik va 20 savollik testlar — Premium'da");return}pick=n;ph.querySelectorAll(".cnt button").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.n===n)));$("#pkT").textContent=n},
+ go:e=>{if(!pro()&&S.freeLeft<=0){paySheet("Bugungi bepul mashqlar tugadi. Ertaga yana 3 ta — yoki Premium bilan cheklovsiz.");return}const i=+e.dataset.i,k=TOP[i][0];const pool=QB[k]||ALLQ();quiz({kind:"mavzu",topic:i,n:pick,free:1,pool:pool.length>=pick?pool:ALLQ(),title:TOP[i][1]+(QB[k]?"":" · prototip: savollar 1–5-mavzulardan")})},
+ mos:e=>mosOpen(+e.dataset.i),
+ bosq:e=>bosqSheet(+e.dataset.i),
+ stage:e=>quiz({kind:"stage",n:5,title:"Bosqich · "+TOP[+e.dataset.i][1]}),
+ lockd:()=>toast("Avval oldingi bosqichni tugating"),
+ aqlli:()=>{if(!S.mist.length){sheet('<div class="shh"><span class="ic o">🎯</span><div class="tx"><h3>Aqlli mashq</h3><span class="sm">Xatolar va zaif mavzular</span></div><button type="button" class="x" data-a="close" aria-label="Yopish">✕</button></div><div class="emp" style="padding:6px">'+XDs("salom",90)+'<b>Hali xatolar yo\'q</b><span class="sm">Biror mavzuni ishlang — xato qilgan savollaringiz shu yerga yig\'iladi va kerakli vaqtda qayta beriladi.</span></div><button type="button" class="btn yl" data-a="tab" data-tab="1">Mavzularga</button>');return}quiz({kind:"aqlli",n:Math.min(10,S.mist.length),pool:S.mist,title:"Aqlli mashq · xatolaringiz"})},
+ diag:()=>sheet('<div class="shh"><span class="ic y">🧭</span><div class="tx"><h3>Diagnostika</h3><span class="sm">'+(pro()?"cheklovsiz":"1/kun bepul")+'</span></div><button type="button" class="x" data-a="close" aria-label="Yopish">✕</button></div><p style="margin:0;font-weight:600">10 ta savol hamma mavzulardan. Natijaga qarab qaysi mavzudan boshlashni aytamiz.</p><button type="button" class="btn yl" data-a="diaggo">▶ Boshlash</button>'),
+ diaggo:()=>quiz({kind:"diag",n:10,title:"Diagnostika"}),
+ imtihon:()=>{let g='<div class="shh"><span class="ic g">🎓</span><div class="tx"><h3>Fan imtihoni</h3><span class="sm">20 savol · variantni tanlang</span></div><button type="button" class="x" data-a="close" aria-label="Yopish">✕</button></div><div class="cnt" style="grid-template-columns:repeat(5,1fr)">';for(let k=1;k<=10;k++){const lk=!pro()&&k>1;g+='<button type="button" data-a="'+(lk?"paylk":"imtgo")+'" data-n="'+k+'"'+(lk?' class="lk"':"")+">"+(lk?"⭐":"")+k+"</button>"}g+='</div><span class="sm">'+(pro()?"⭐ Premium: hamma variant, cheklovsiz":"Bepul: haftasiga 1 ta variant")+"</span>";sheet(g)},
+ imtgo:e=>quiz({kind:"imt",n:20,title:"Fan imtihoni · "+e.dataset.n+"-variant"}),
+ paylk:()=>paySheet("Hamma variantlar — Premium'da"),
+ kart:()=>{if(!pro()){paySheet("Kartochkalar — Premium'da");return}kartOpen(0)},
+ kflip:()=>$(".fc").classList.toggle("fl"),
+ knext:e=>kartOpen(+e.dataset.i),
+ duel:()=>sheet('<div class="shh"><span class="ic o">⚔️</span><div class="tx"><h3>Duel</h3><span class="sm">Do\'st bilan 10 savol · kim tezroq va to\'g\'riroq</span></div><button type="button" class="x" data-a="close" aria-label="Yopish">✕</button></div><div class="emp" style="padding:6px">'+XDs("hayrat",86)+'<b>Raqib tanlang</b><span class="sm">Do\'stingizga havola yuboring yoki tasodifiy raqib bilan o\'ynang.</span></div><button type="button" class="btn yl" data-a="invite">Do\'stni chaqirish</button><button type="button" class="btn wh" data-a="duelgo">Tasodifiy raqib</button>'),
+ duelgo:()=>quiz({kind:"duel",n:10,title:"Duel · raqib: Sardor T."}),
+ blits:()=>quiz({kind:"blits",n:20,timer:1,title:"Blits · 60 soniya"}),
+ sud:()=>{S.sudOn=!S.sudOn;render();toast(S.sudOn?"Yakshanba 19:50 da eslatamiz":"Eslatma o'chirildi")},
+ qr:()=>over("Skanerlash",'<div class="scan"><i></i><p>Prototip: bu yerda kamera ochiladi. Ustoz ekranidagi QR ni ramkaga to\'g\'rilang.</p></div>'),
+ kod:()=>sheet('<div class="shh"><span class="ic n">🔢</span><div class="tx"><h3>Kod bilan kirish</h3><span class="sm">Ustoz ekranidagi 6 xonali kod</span></div><button type="button" class="x" data-a="close" aria-label="Yopish">✕</button></div><form id="kodF" novalidate><label class="sm" for="kodIn">Seminar kodi</label><input class="in" id="kodIn" inputmode="numeric" maxlength="6" placeholder="482913" autocomplete="off"><span class="err" id="kodE" hidden></span><button type="submit" class="btn yl" style="margin-top:10px">Kirish</button></form>'),
+ notif:()=>notifOpen(),
+ readall:()=>{S.notif=[];notifOpen();hdr()},
+ pay:()=>paySheet(""),
+ paygo:()=>{closeSheet();toast("Prototip: Payme to'lov oynasi ochiladi")},
+ lot:()=>{S.set.lot=!S.set.lot;render();toast(S.set.lot?"Lotin yozuvi":"Кирилл ёзуви")},
+ sozBild:()=>sozOpen("Bildirishnomalar",[["eslat","Kunlik eslatma","20:00 da, vazifa bajarilmagan bo'lsa"],["serial","Kunlik serial","yangi qism chiqqanda"],["sud","Sud zali","boshlanishidan 10 daqiqa oldin"]]),
+ sozKor:()=>sozOpen("Ko'rinish",[["lite","Oddiy rejim","effektlarsiz, eski telefonlar uchun tezroq"]]),
+ sw:e=>{const k=e.dataset.k;S.set[k]=!S.set[k];e.setAttribute("aria-checked",String(S.set[k]))},
+ close:()=>closeSheet(),closeov:e=>{e.closest(".ov").remove();render()},
+ qexit:()=>{if($("#qz .cf"))return;const d=document.createElement("div");d.className="cf";d.innerHTML='<span>Chiqasizmi? Bu urinish natijasi saqlanmaydi.</span><button type="button" data-a="qstay">Davom etish</button><button type="button" class="r2" data-a="qquit">Chiqish</button>';$("#qz").prepend(d)},
+ qstay:e=>e.closest(".cf").remove(),
+ qquit:()=>{clearInterval(tmrI);Z=null;closeOver("quiz");render()},
+ ans:e=>{if(!Z||Z.ans!==null)return;const k=+e.dataset.k,q=Z.qs[Z.i];Z.ans=k;if(k===q.c)Z.ok++;else if(!S.mist.includes(q))S.mist.push(q);qDraw()},
+ next:()=>{if(!Z)return;if(Z.i+1<Z.qs.length){Z.i++;Z.ans=null;qDraw()}else result()},
+ again:()=>{closeOver("res");const o=Rlast||{kind:"kun",n:10,title:"Bugungi vazifa"};if(o.topic!=null){S.tab=1;render();topicSheet(o.topic)}else quiz(o)},
+ home:()=>{closeOver();S.tab=0;render()},
+ mpick:e=>mosPick(e),
+};
+function paySheet(why){sheet('<div class="dk2" style="gap:10px;padding:16px"><div class="row"><span style="font-size:28px">👑</span><div class="tx"><span class="gold" style="font-size:24px;display:block;line-height:1.1">DOYSE Premium</span>'+(why?'<span class="sm">'+esc(why)+"</span>":"")+'</div></div><div class="gl"></div>'+
+ ["Cheklovsiz mavzu mashqlari va 20/40 savollik testlar","Hamma imtihon variantlari va Kartochkalar","Bosqichlarning hammasi va Aqlli mashq cheklovsiz","Premium belgisi va oltin profil"].map(t=>'<div class="row" style="font-weight:700;font-size:14px"><span>✨</span><div class="tx">'+t+"</div></div>").join("")+
+ '<div style="font-family:var(--f-d);font-weight:800;font-size:22px">30 kun — 19 000 so\'m</div><button type="button" class="btn yl" data-a="paygo">Payme orqali to\'lash</button><button type="button" class="btn wh" data-a="close" style="background:transparent!important;color:#fff!important;border-color:#3A362E!important">Hozir emas</button></div>')}
+function fanSheet(q){const ql=q.toLowerCase();const list=FANS.filter(f=>!ql||f[1].toLowerCase().includes(ql));
+ const row=f=>'<button type="button" class="row" data-a="setfan" data-f="'+f[0]+'"><span class="ic '+(f[0]===S.fan?"y":"n")+'">'+f[2]+'</span><div class="tx"><b>'+esc(f[1])+"</b></div>"+(f[0]===S.fan?'<span class="pill" style="background:var(--ok-l);border-color:var(--ok-l);color:var(--ok)">✓</span>':"")+"</button>";
+ sheet('<div class="shh"><div class="tx"><h3>Fanni tanlang</h3><span class="sm">29 ta fan</span></div><button type="button" class="x" data-a="close" aria-label="Yopish">✕</button></div><input class="in" id="fanQ" type="search" placeholder="Fan nomini yozing" value="'+esc(q)+'" aria-label="Fan qidirish">'+
+ (q?"":'<div class="h2" style="margin:0">Oxirgi</div><div class="cd lst">'+S.recent.map(k=>row(fanOf(k))).join("")+"</div>")+
+ '<div class="h2" style="margin:0">'+(q?"Topildi: "+list.length:"Hamma fanlar")+'</div><div class="cd lst">'+(list.length?list.map(row).join(""):'<div class="sm" style="padding:12px 4px">Bunday fan topilmadi. Boshqa so\'z bilan qidiring.</div>')+"</div>");
+ const inp=$("#fanQ");if(q){inp.focus();inp.setSelectionRange(q.length,q.length)}inp.addEventListener("input",()=>fanSheet(inp.value))}
+function notifOpen(){over("Bildirishnomalar",'<div class="qz">'+(S.notif.length?'<div class="cd lst">'+S.notif.map(n=>'<div class="row"><span class="ic '+(n[3]?"y":"n")+'">'+n[0]+'</span><div class="tx"><b style="font-size:14px">'+n[1]+'</b><span class="sm">'+n[2]+"</span></div>"+(n[3]?'<span class="bdg">yangi</span>':"")+"</div>").join("")+'</div><button type="button" class="btn wh sm2" data-a="readall">Hammasini o\'qildi deb belgilash</button>':'<div class="emp">'+XDs("salom",100)+'<b>Yangi xabar yo\'q</b><span class="sm">Seriya, serial va musobaqa haqidagi eslatmalar shu yerda chiqadi.</span></div>')+"</div>","ntf")}
+function sozOpen(t,items){over(t,'<div class="qz"><div class="cd lst">'+items.map(i=>'<div class="row"><div class="tx"><b>'+i[1]+'</b><span class="sm">'+i[2]+'</span></div><button type="button" class="tg2" role="switch" aria-label="'+i[1]+'" aria-checked="'+!!S.set[i[0]]+'" data-a="sw" data-k="'+i[0]+'"></button></div>').join("")+"</div></div>")}
+function kartOpen(i){const qs=ALLQ().slice(0,8),q=qs[i%qs.length];over("Kartochkalar",'<div class="qz"><span class="sm">'+(i%qs.length+1)+" / "+qs.length+' · kartani bosing — ortini ko\'ring</span><button type="button" class="fc" data-a="kflip" aria-label="Kartani aylantirish"><div class="in2"><div class="fa f1">'+esc(manba(q.iz))+'<span class="sm" style="color:#3A2E00">nima deydi?</span></div><div class="fa f2">'+esc(q.iz.slice(0,240))+(q.iz.length>240?"…":"")+'</div></div></button><button type="button" class="btn yl" data-a="knext" data-i="'+(i+1)+'">Keyingi karta →</button></div>',"kart")}
+let MO=null;function mosOpen(i){closeSheet();const seen=new Set(),qs=shuf(QB[TOP[i][0]]||ALLQ()).filter(q=>{const m=manba(q.iz);if(seen.has(m)||m==="Jinoyat kodeksi")return false;seen.add(m);return true}).slice(0,4);MO={i,L:qs.map((q,k)=>({k,t:manba(q.iz)})),R:shuf(qs.map((q,k)=>({k,t:q.o[q.c]}))),sel:null,done:new Set()};mosDraw()}
+function mosDraw(){const b=(s,x)=>'<button type="button" class="op'+(MO.done.has(x.k)?" ok":"")+(MO.sel&&MO.sel.s===s&&MO.sel.k===x.k?'" style="border-color:var(--ink)':"")+'" data-a="mpick" data-s="'+s+'" data-k="'+x.k+'"'+(MO.done.has(x.k)?" disabled":"")+"><span>"+esc(x.t)+"</span></button>";
+ over("Moslashtirish",'<div class="qz"><span class="sm">'+esc(TOP[MO.i][1])+' · moddani to\'g\'ri qoidaga juftlang</span><div class="two" style="align-items:start"><div style="display:flex;flex-direction:column;gap:8px">'+MO.L.map(x=>b("L",x)).join("")+'</div><div style="display:flex;flex-direction:column;gap:8px">'+MO.R.map(x=>b("R",x)).join("")+"</div></div>"+(MO.done.size===MO.L.length?'<div class="ex ok"><b>Hammasi juftlandi!</b></div><button type="button" class="btn yl" data-a="closeov">Tayyor</button>':"")+"</div>","mos")}
+function mosPick(e){const s=e.dataset.s,k=+e.dataset.k;if(!MO.sel||MO.sel.s===s){MO.sel={s,k};mosDraw();return}if(MO.sel.k===k){MO.done.add(k);MO.sel=null;mosDraw()}else{MO.sel=null;mosDraw();toast("Mos emas — yana urinib ko'ring")}}
+
+/* ---------- hodisalar ---------- */
+ph.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b||!ph.contains(b))return;const f=A[b.dataset.a];if(f){e.preventDefault();f(b)}});
+$("#tab").addEventListener("click",e=>{const b=e.target.closest("[data-tab]");if(b)A.tab(b)});
+ph.addEventListener("submit",e=>{if(e.target.id!=="kodF")return;e.preventDefault();const v=$("#kodIn").value.trim(),er=$("#kodE");if(!/^\d{6}$/.test(v)){er.textContent="Kod 6 ta raqamdan iborat. Ustoz ekranidagi kodni kiriting.";er.hidden=false;return}closeSheet();toast("Prototip: "+v+" seminariga ulandingiz")});
+ph.addEventListener("input",e=>{if(e.target.id==="kodIn")$("#kodE").hidden=true});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(ph.querySelector(".dim"))closeSheet()}});
+$("#swS").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.s=b.dataset.s;$("#swS").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));render();ph.querySelectorAll(".ov").forEach(o=>o.remove());if(Z)qDraw()});
+$("#swT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.tarif=b.dataset.t;$("#swT").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));closeSheet();render();toast(pro()?"Premium foydalanuvchi ko'zi bilan":"Bepul foydalanuvchi ko'zi bilan")});
+render();
+</script>

@@ -45,6 +45,13 @@ talabi (rasmli sahna, mavzu kartasida muqova, o‘yinga sayt banneri) BEKOR; «t
 - **Profil:** ism/liga/medal/statistika · Premium · Sozlamalar · Ko‘rish rejimi (faqat admin).
 - **Takror qoidasi:** har narsa bitta joyda; Bosh sahifa — istisno (vazifa, seriya, serial u yerda takrorlanishi mumkin).
 
+**Prototip qarorlari (16.11, 8 poll):** to‘liq bosiladigan HTML prototip (Figma emas) — hamma ekran va oqim; 3 uslub almashtirgich
+bilan (o‘yinsimon · sokin premium · avvalgiga yaqin), egasi tanlaydi; haqiqiy JH mavzulari va bankdagi haqiqiy savollar (namuna);
+savol ekrani — darhol javob, to‘g‘ri yashil / xato qizil, izoh va «📚 Manba: JK …» qatori, «Keyingi»; natija — ball, aniqlik,
+Doysecha kayfiyati va keyingi qadam (mukofot va xatolar ro‘yxati natija ekranida yo‘q); tashqarida Bepul/Premium almashtirgich;
+avval havola, keyin xohlasa sinov Mini App manzilida Telegram ichida. Fayl: `docs/maket/mini-app-prototip.html`.
+A+ Mini App prototipi alohida sessiyada (`docs/maket/aplus-prototip.html`).
+
 Rad etilgan namunalar main’dan qaytarilgan (48f7be2, f69db78); A+ brendi (6963750) va avtomatik `?v=` (7347453) qolgan.
 
 ## 0. TUZATISH — v5 (15.11 tun, egasi, yana 8 poll). Quyidagi bilan zid joyda SHU BO‘LIM ustun.
