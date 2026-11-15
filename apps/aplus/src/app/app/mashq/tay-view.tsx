@@ -1,112 +1,75 @@
-// Tayyorlov (v6g, dizayn/v6g/05): «Bugun shu 3 mavzuni takrorlang» (Boshdan ko'chdi), bo'lim banneri va mavzular yo'li.
-// Pastda — mashq turlari va «Mavzuni o'zim tanlayman» (children).
+// Tayyorlov (v8, 16.11 tasdiqlangan prototip): progress halqasi, zaif mavzular, modullar xarita-yo'li (→ slayderli oyna),
+// butun fan bo'yicha mashqlar, sinov variantlari, O'yinlar (Duel — tez kunda, Blits).
 import Link from "next/link";
-import type { ReactNode } from "react";
-import { Alobek } from "@/components/v6/alobek";
-import { Count } from "@/components/v6/motion";
-import { I, Ill, topicIcon } from "@/components/v6/ui";
-import { choiceAttr } from "@/lib/miniapp";
-import { startPractice, startSmart } from "./actions";
+import { startMockExam, startVariant } from "../imtihon/actions";
+import { startBlitz, startDaily, startDiagnostic, startReview, startSmart } from "./actions";
+import { TayMap, type MapModule } from "@/components/v8/tay-map";
 
-export type PathNode = { title: string; slug: string; state: "done" | "cur" | "lock" };
 export type TayData = {
+  premium: boolean;
+  limit: number;
+  planText: string;
+  today: number;
+  target: string;
+  modules: MapModule[];
+  weak: { slug: string | null; title: string; pct: number }[];
   reviewDue: number;
-  weak: { title: string; pct: number }[];
-  unit: { title: string; index: number; done: number; total: number; nodes: PathNode[] } | null;
-  /** v7c: bepulda 1-bo'lim ochiq, keyingilari — Premium */
-  premiumLock?: boolean;
+  diagnosticDone: boolean;
+  dailyResult: string | null;
+  blitzLeft: number | null;
+  /** sinov variantlari: tugagan, ochiq yoki Premium */
+  variants: { number: number; solved: boolean; locked: boolean }[];
+  /** zaif/kuchli nuqtalar — mavzular bo'yicha (0..100, null — boshlanmagan) */
+  dots: (number | null)[];
+  notice?: string | null;
 };
 
-// Yo'l tugunlari: zigzag (konteyner kengligiga nisbatan %)
-const XS = [47, 64, 36, 58, 70, 50];
-const ROW = 74;
-
-export function TayView({ d, children }: { d: TayData; children?: ReactNode }) {
-  const u = d.unit;
+export function TayView({ d }: { d: TayData }) {
+  const open = d.variants.filter((v) => !v.locked).length;
   return (
-    <div className="A sec-tay" data-live>
-      <div className="body enter">
-        <div className="sh2">
-          <Ill id="il-tay" />
-          <h3>Tayyorlov<small>{u ? `${u.title} · ${u.index}-bo‘lim` : "Mavzular va takrorlash"}</small></h3>
-          <Link href="/app/takrorlash" className="chip acc">Xatolar <span className="num">{d.reviewDue}</span></Link>
-        </div>
-        {d.weak.length > 0 && (
-          <div className="card">
-            <div className="wkh"><h5>Bugun shu {d.weak.length} mavzuni takrorlang</h5></div>
-            <form action={startSmart} data-choice={choiceAttr({ k: "mode", mode: "smart", title: "Aqlli mashq" })}>
-              <div className="tiles tight">
-                {d.weak.map((w, i) => (
-                  <button key={w.title} className={`tile t${i + 1} text-left`} aria-label={`${w.title} — ${w.pct}% to'g'ri, takrorlash`}>
-                    <Ill id={topicIcon(w.title)} className="tic" />
-                    <b><Count to={w.pct} />%</b><p>{w.title}</p>
-                  </button>
-                ))}
-              </div>
-            </form>
-          </div>
-        )}
-        {u && (
-          <>
-            <div className="unit g">
-              <i className="girih" />
-              <Ill id={topicIcon(u.title)} className="ti" />
-              <h3><small>{u.index}-bo‘lim · {u.total} mavzudan {u.done} tasi</small>{u.title}</h3>
-              <Link href="/app/mashq?mavzular=1#mavzular" className="ub" aria-label="Barcha mavzular"><I id="book" /></Link>
-            </div>
-            {d.premiumLock ? (
-              <Link href="/app/premium?from=modul" className="plock">
-                <span>🔒</span>
-                <b>{u.index}-bo‘lim Premium bilan ochiladi<small>1-bo‘lim bepul · keyingi bo‘limlar va mavzular yo‘li — Premium</small></b>
-              </Link>
-            ) : <Path nodes={u.nodes} />}
-          </>
-        )}
-        {children}
+    <div className="P" data-live>
+      {d.notice && <p className="notice err" role="alert">{d.notice}</p>}
+      {!d.diagnosticDone && <div className="lk"><span aria-hidden>🔒</span><span><b>Takrorlash rejasi</b>Diagnostikadan keyin shu yerda bugungi 3 mavzu chiqadi</span></div>}
+      <TayMap modules={d.modules} weak={d.diagnosticDone ? d.weak : []} limit={d.limit} planText={d.planText} today={d.today} target={d.target} />
+
+      <div className="h2">Butun fan bo‘yicha</div>
+      <form action={startSmart}>
+        <button className="cd" style={{ width: "100%", textAlign: "left" }}>
+          <span className="row"><span className="ic y" aria-hidden>🎯</span><span className="tx"><b>Aqlli mashq</b><span className="sm">{d.reviewDue ? `${d.reviewDue} ta savol takrorlashni kutyapti` : "zaif mavzular va xatolardan"}</span></span><span className="pill">{d.reviewDue}</span></span>
+          <span className="dotsw" aria-hidden>{d.dots.map((p, i) => <i key={i} style={{ background: p == null ? "var(--p-chip)" : p < 40 ? "var(--p-red)" : p < 70 ? "var(--p-brand)" : "var(--p-grn)" }} />)}</span>
+          <span className="sm" style={{ display: "block", marginTop: 4 }}>🔴 zaif · 🟡 o‘rtacha · 🟢 kuchli · ⬜ boshlanmagan</span>
+        </button>
+      </form>
+      <div className="two">
+        <form action={startDiagnostic}><button className="cd mini"><span className="ic n" aria-hidden>🩺</span><b>Diagnostika</b><span className="sm">{d.diagnosticDone ? "qayta topshirish" : "boshlanmagan · 12 savol"}</span></button></form>
+        <form action={startDaily}><button className="cd mini"><span className="ic o" aria-hidden>📅</span><b>Kunlik test</b><span className="sm">{d.dailyResult ? `bugun ${d.dailyResult}` : "bugun ochiq"}</span></button></form>
+        <form action={startReview}><button className="cd mini"><span className="ic r" aria-hidden>❌</span><b>Xatolar ustida</b><span className="sm">{d.reviewDue} ta savol</span></button></form>
+        <Link className="cd mini" href="/app/natijalar"><span className="ic n" aria-hidden>🗂</span><b>Natijalar</b><span className="sm">tarix va tahlil</span></Link>
       </div>
-    </div>
-  );
-}
 
-function Path({ nodes }: { nodes: PathNode[] }) {
-  const h = nodes.length * ROW + 30;
-  const cur = nodes.findIndex((n) => n.state === "cur");
-  return (
-    <div className="path" style={{ height: h, position: "relative", marginTop: cur === 0 ? 52 : 8 }}>
-      <svg className="trail" viewBox={`0 0 100 ${h}`} preserveAspectRatio="none" aria-hidden>
-        <polyline points={nodes.map((_, i) => `${XS[i % XS.length]},${i * ROW + 30}`).join(" ")} fill="none" style={{ stroke: "var(--line-2)" }}
-          strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="1 16" vectorEffect="non-scaling-stroke" />
-      </svg>
-      {nodes.map((n, i) => {
-        const x = XS[i % XS.length];
-        const left = x < 50;
-        const top = i * ROW;
-        return (
-          <div key={n.slug}>
-            {n.state === "cur" ? (
-              <div className="ntip" style={{ left: `${x}%`, top: top - 50 }}><b>{n.title}</b><small>Boshlash</small></div>
-            ) : (
-              <span className="nlab" style={left ? { left: `calc(${x}% + 42px)`, top: top + 30 } : { right: `calc(${100 - x}% + 42px)`, top: top + 30 }}>{n.title}</span>
-            )}
-            {n.state === "lock" ? (
-              <div className="node lock" style={{ left: `${x}%`, top }} aria-label={`${n.title} — keyinroq`}><I id="lock" className="" /></div>
-            ) : (
-              <form action={startPractice} data-choice={choiceAttr({ k: "topic", slug: n.slug, title: n.title })}>
-                <input type="hidden" name="slug" value={n.slug} />
-                <button className={`node ${n.state}`} style={{ left: `${x}%`, top }} aria-label={`${n.title} — ${n.state === "done" ? "takrorlash" : "boshlash"}`}
-                  aria-current={n.state === "cur" ? "step" : undefined}>
-                  <I id={n.state === "done" ? "check" : "star"} className="" />
-                </button>
-              </form>
-            )}
-          </div>
-        );
-      })}
-      {cur >= 0 && (
-        <span style={{ position: "absolute", top: cur * ROW + 8, ...(XS[cur % XS.length] >= 50 ? { left: "2%" } : { right: "2%" }) }}>
-          <Alobek mood="wow" noBreathe className="pal" />
-        </span>
-      )}
+      <div className="h2">Sinov · milliy sertifikat formatida <small>{open}/{d.variants.length} ochiq</small></div>
+      <div className="cd">
+        <div className="vg">
+          {d.variants.map((v) => v.locked ? (
+            <Link key={v.number} className="lo" href="/app/premium?from=variant" aria-label={`${v.number}-variant — Premium`}>{v.number}</Link>
+          ) : (
+            <form key={v.number} action={startVariant}>
+              <input type="hidden" name="variant" value={v.number} />
+              <button className={v.solved ? "dn" : ""} aria-label={`${v.number}-variant`}>{v.number}</button>
+            </form>
+          ))}
+        </div>
+        <div className="two" style={{ marginTop: 10 }}>
+          {d.premium ? <form action={startMockExam}><button className="pbtn wh sm2">🎲 Tasodifiy</button></form> : <Link className="pbtn wh sm2" href="/app/premium?from=mock">🎲 Tasodifiy</Link>}
+          <Link className="pbtn wh sm2" href="/app/natijalar">🗂 Tarix</Link>
+        </div>
+      </div>
+
+      <div className="h2">O‘yinlar</div>
+      <div className="two">
+        <div className="poster p-duel is-soon"><span className="e" aria-hidden>⚔️</span><span className="soon" style={{ alignSelf: "flex-start" }}>tez kunda</span><b>Duel</b><small>do‘st bilan 10 savol</small></div>
+        <form action={startBlitz} style={{ display: "grid" }}><button className="poster p-blits"><span className="e" aria-hidden>⚡</span><small>ARENA</small><b>Blits</b><small>{d.blitzLeft === null ? "cheksiz" : d.blitzLeft > 0 ? "bugun 1 ta bepul" : "bugungi ishlatildi"}</small></button></form>
+      </div>
     </div>
   );
 }

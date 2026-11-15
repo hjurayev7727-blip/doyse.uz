@@ -38,13 +38,19 @@ const bosh: BoshData = {
 };
 
 const tay: TayData = {
-  reviewDue: 12,
-  weak: [{ title: "Jinoyat tarkibi", pct: 42 }, { title: "Mehnat shartnomasi", pct: 51 }, { title: "Huquq layoqati", pct: 58 }],
-  unit: {
-    title: "Jinoyat huquqi", index: 3, done: 3, total: 6,
-    nodes: ["Jinoyat tushunchasi", "Jinoyat obyekti", "Obyektiv tomon", "Jinoyat tarkibi", "Subyektiv tomon", "Jinoyat subyekti"]
-      .map((t, i) => ({ title: t, slug: `t-${i}`, state: (i < 3 ? "done" : i === 3 ? "cur" : "lock") as "done" | "cur" | "lock" })),
-  },
+  premium: false, limit: 10, planText: "Bepul: bir martada 10 tagacha, kuniga 20 savol.", today: 12, target: "20",
+  modules: [
+    { title: "Davlat ramzlari va asosiy qonunlar", color: "#2FB866", emoji: "🇺🇿", topics: [
+      { slug: "bayroq", title: "Davlat bayrog‘i", total: 24, answered: 22, correct: 20 }, { slug: "gerb", title: "Davlat gerbi", total: 18, answered: 14, correct: 11 },
+      { slug: "madhiya", title: "Davlat madhiyasi", total: 15, answered: 15, correct: 15 }, { slug: "nhh", title: "NHH to‘g‘risida", total: 40, answered: 12, correct: 7 }] },
+    { title: "Konstitutsiya, saylov va hokimiyat", color: "#F0483C", emoji: "📜", topics: [
+      { slug: "konst", title: "Konstitutsiya", total: 120, answered: 65, correct: 40 }, { slug: "saylov", title: "Saylov kodeksi", total: 64, answered: 0, correct: 0 },
+      { slug: "ref", title: "Referendum", total: 22, answered: 8, correct: 3 }] },
+  ],
+  weak: [{ slug: "ref", title: "Referendum", pct: 38 }, { slug: "nhh", title: "NHH to‘g‘risida", pct: 58 }, { slug: "konst", title: "Konstitutsiya", pct: 61 }],
+  reviewDue: 12, diagnosticDone: true, dailyResult: "7/10", blitzLeft: 1,
+  variants: Array.from({ length: 10 }, (_, i) => ({ number: i + 1, solved: i === 0, locked: i > 0 })),
+  dots: [92, 78, 100, 58, 61, null, 38],
 };
 
 const qs: ClientQuestion[] = Array.from({ length: 20 }, (_, i) => ({

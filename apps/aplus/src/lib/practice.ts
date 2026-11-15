@@ -18,11 +18,13 @@ export const PRACTICE_MODES = ["practice", "review", "daily", "assignment"] as c
 export const isPracticeMode = (mode: string) => (PRACTICE_MODES as readonly string[]).includes(mode);
 
 /** Bepul tarifda kuniga javob berish mumkin bo'lgan savollar */
-/** Bepul tarif: kuniga shuncha mashq savoli (kunlik test bunga kirmaydi) — 2026-10-07 sotuv rejasi: 20 → 10 */
-export const FREE_DAILY_LIMIT = 10;
+/** Bepul tarif: kuniga shuncha mashq savoli (kunlik test bunga kirmaydi) — 2026-10-07: 20 → 10; 16.11 v8 (egasi): yana 20 */
+export const FREE_DAILY_LIMIT = 20;
 /** Kanal a'zosiga kuniga qo'shimcha bepul savol («4 ta sovg'a», 28.10) */
 export const CHANNEL_DAILY_BONUS = 5;
 export const PRACTICE_SIZE = 10;
+/** v8 (16.11): mavzu mashqida bir martada — Bepul 10, Premium 20 (VIP — cheklovsiz, narx DOYSE ichiga ulangach) */
+export const practiceCap = (premium: boolean) => (premium ? 20 : 10);
 
 export const QUESTION_COLUMNS = "id, type, stem, context, payload, difficulty";
 

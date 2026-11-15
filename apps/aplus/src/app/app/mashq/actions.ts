@@ -8,7 +8,7 @@ import { awardBadges } from "@/lib/contest-server";
 import { requireUser } from "@/lib/auth";
 import { existingCourseMock } from "@/lib/mock-server";
 import { notifyAdminsReport } from "@/lib/bot/server";
-import { PRACTICE_SIZE, scriptOf, submitAnswer, type SubmitResult } from "@/lib/practice";
+import { PRACTICE_SIZE, practiceCap, scriptOf, submitAnswer, type SubmitResult } from "@/lib/practice";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 
 /** Ketma-ket bosilganda (sekin internet) yangi urinish yaratilmasin: 90 soniya ichidagi tugallanmagan urinishga qaytaramiz */
@@ -28,12 +28,16 @@ export async function startPractice(form: FormData) {
 
   const { data: topic } = await supabase.from("topics").select("id").eq("slug", slug.data).maybeSingle<{ id: number }>();
   if (!topic) redirect("/app/mashq?xato=mavzu");
+  // v8: savol soni slayderdan; chegara tarifga qarab (mijozga ishonilmaydi)
+  const want = z.coerce.number().int().min(1).max(200).safeParse(form.get("n"));
+  const { data: premium } = await supabase.rpc("is_premium");
+  const n = Math.min(want.success ? want.data : PRACTICE_SIZE, practiceCap(Boolean(premium)));
 
   // 09.10: _once — bir vaqtdagi ikki so'rov (ikki marta tegish) bitta urinishga tushadi (migratsiya 079)
   const { data: attemptId, error } = await createSupabaseAdmin().rpc("start_practice_once", {
     p_user: userId,
     p_topic: topic.id,
-    p_n: PRACTICE_SIZE,
+    p_n: n,
   });
   if (error) redirect(`/app/mashq?xato=${/no_questions/.test(error.message) ? "bosh" : "server"}`);
   track(userId, "practice.started", { mode: "topic" });
