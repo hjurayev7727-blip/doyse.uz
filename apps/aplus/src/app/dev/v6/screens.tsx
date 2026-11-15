@@ -159,7 +159,8 @@ export const SCREENS: Record<string, Screen> = {
       </div>
     ),
   },
-  aplus: { tab: "/app/aplus", render: () => <APlusView d={{ variants: 10, contest: { id: 7, title: "2-tur chempionat", when: "2-tur · 12-okt", soon: true }, liga: { tier: 1, text: "4-o‘rin" }, news, channelMember: false, track: false }} /> },
+  aplus: { tab: "/app/aplus", render: () => <APlusView d={{ variants: 10, contest: { id: 7, title: "2-tur chempionat", when: "2-tur · 12-okt", soon: true }, liga: { tier: 1, text: "4-o‘rin · Kumush" }, news, channelMember: false, track: false,
+    rows: [[1, "Madina A.", 612], [2, "Javohir T.", 580], [3, "Dilnoza R.", 544], [4, "Siz", 470], [5, "Aziz K.", 452]].map(([rank, name, score]) => ({ rank: rank as number, name: name as string, score: score as number, isMe: name === "Siz" })) }} /> },
   liga: {
     bare: true,
     render: () => <LigaView reset="2 kun 14 soat" l={{ kind: "league", tier: 1, myRank: 4, last: null, rows: ligaRows.map(([name, score], i) => ({ rank: i + 1, name, score, isMe: name === "Siz" })) }} />,

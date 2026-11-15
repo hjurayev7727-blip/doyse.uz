@@ -1,111 +1,113 @@
-// A+ (v6g, dizayn/v6g/09–10): sinov · musobaqa · liga kirish nuqtalari, karusel e'lonlar, «Yangiliklar» lentasi,
-// HAMKOR kartalari (DOYSE, Ilmiy agent — faqat Telegram Mini App), do'st taklifi va kanal.
+// DOYSE tabi (v8, 16.11 prototip — DOYSE Mini App markazidek): hikoyalar (e'lonlar), musobaqa zali, haftalik reyting shohsupasi,
+// ekotizim orbitasi, kanal va do'st taklifi. Sinov variantlari — Tayyorlovda (takror yo'q).
 import Link from "next/link";
-import { Fragment, type ReactNode } from "react";
 import { Alobek } from "@/components/v6/alobek";
-import { Ill, Shield, type IllId } from "@/components/v6/ui";
 import { ShareButton } from "@/components/mini-app/share-button";
 import { ChannelCard } from "@/components/v7/channel";
-import { TIER_KEYS } from "@/lib/league";
-import { newsWhen, PARTNERS, resolveAction, TAG_LABEL, type News, type NewsTag } from "@/lib/news";
-import { Carousel, ReadAll, SeenMarker, TgLink, TrackedLink } from "./news-client";
+import { Countdown, Stories, type Story } from "@/components/v8/doyse-client";
+import type { LeagueRow } from "@/lib/league";
+import { resolveAction, type News } from "@/lib/news";
+import { SeenMarker, TgLink } from "./news-client";
 
-export type ContestRow = { rank: number; name: string; correct: number; total: number };
 export type APlusData = {
   variants: number;
-  contest: { id: number; title: string; when: string; soon: boolean } | null;
+  contest: { id: number; title: string; when: string; soon: boolean; startsAt?: string } | null;
   liga: { tier: number; text: string };
   news: News[];
   /** @huquq_juraev a'zoligi (null — tekshirib bo'lmadi) */
   channelMember: boolean | null;
   /** dev namunada server amallari chaqirilmaydi */
   track?: boolean;
+  /** v8: haftalik liga qatorlari (shohsupa va siz atrofidagilar) */
+  rows?: LeagueRow[];
 };
 
-const TAG_ILL: Record<NewsTag, IllId> = { yangilik: "il-mega", musobaqa: "il-aplus", aksiya: "il-bosh", hamkor: "il-dars" };
-
-function Action({ n, className, children }: { n: News; className: string; children: ReactNode }) {
-  const a = resolveAction(n.action);
-  if (!a) return <span className={className}>{children}</span>;
-  return "href" in a ? <TrackedLink href={a.href} id={n.id} className={className}>{children}</TrackedLink> : <TgLink url={a.tg} id={n.id} className={className}>{children}</TgLink>;
-}
+const NEWS_EMOJI: Record<string, string> = { yangilik: "📰", musobaqa: "🏟️", aksiya: "🎁", hamkor: "🤝" };
+const NEWS_COLOR: Record<string, string> = { gold: "#C98F00", blue: "#2477BD", green: "#1F8F4C", purple: "#6A45AE", red: "#C22E24", navy: "#1F1D19" };
+const ORBIT = [
+  { e: "🌐", l: "doyse.uz sayti", x: 50, y: 13, href: "https://doyse.uz", tg: null },
+  { e: "📂", l: "DOYSE Mini App", x: 86, y: 50, href: null, tg: "https://t.me/doyse_uz_bot?startapp=src_aplus" },
+  { e: "🔬", l: "Ilmiy agent", x: 50, y: 87, href: null, tg: "https://t.me/ilmiyagentbot?startapp=src_aplus" },
+  { e: "🎥", l: "Studiya", x: 14, y: 50, href: "https://doyse.uz/#/studiya", tg: null },
+];
+const PODIUM_BG = ["linear-gradient(#F2B63A,#B9770E)", "linear-gradient(#C9CED6,#8C939E)", "linear-gradient(#E0A27A,#A8643A)"];
+const AV = ["#E9568C", "#3D9BE9", "#8A63D2", "#1FB5A8", "#FF8A1F", "#2FB866"];
 
 export function APlusView({ d }: { d: APlusData }) {
-  const slides = d.news.filter((n) => n.carousel);
-  const feed = d.news.filter((n) => !n.carousel || slides.length > 3);
+  const stories: Story[] = d.news.slice(0, 8).map((n) => {
+    const a = resolveAction(n.action);
+    return {
+      emoji: NEWS_EMOJI[n.tag] ?? "📰", label: n.title.split(" ")[0].slice(0, 10), title: n.title, body: n.body, color: NEWS_COLOR[n.color] ?? "#2477BD",
+      href: a && "href" in a ? a.href : null, tg: a && "tg" in a ? a.tg : null, button: n.buttonText,
+    };
+  });
   const unread = d.news.filter((n) => n.unread).map((n) => n.id);
+  const rows = d.rows ?? [];
+  const top3 = [rows[1], rows[0], rows[2]].filter(Boolean) as LeagueRow[];
+  const meI = rows.findIndex((r) => r.isMe);
+  const around = meI >= 0 ? rows.slice(Math.max(3, meI - 1), meI + 2) : [];
   return (
-    <div className="A sec-aplus" data-live>
-      <div className="body enter">
-        <div className="sh2"><Ill id="il-aplus" /><h3>A+<small>Sinov · musobaqa · liga · yangiliklar</small></h3></div>
-        <div className="hub">
-          <Link href="/app/imtihon"><Ill id="il-bosh" /><b>Sinov variantlari</b><small>{d.variants} ta variant</small></Link>
-          <Link href={d.contest ? `/app/musobaqa/${d.contest.id}` : "/app/musobaqa"}>
-            {d.contest?.soon && <span className="nb">YANGI</span>}
-            <Ill id="il-aplus" /><b>Musobaqa</b><small>{d.contest ? d.contest.when : "har yakshanba"}</small>
-          </Link>
-          <Link href="/app/aplus/liga"><Shield tier={TIER_KEYS[d.liga.tier] ?? "bronza"} className="ill" /><b>Haftalik liga</b><small>{d.liga.text}</small></Link>
-        </div>
+    <div className="P" data-live>
+      <Stories items={stories} />
+      {d.track !== false && <SeenMarker ids={unread} />}
 
-        {slides.length > 0 ? (
-          <Carousel count={slides.length}>
-            {slides.map((n) => (
-              <div key={n.id} className={`slide s-${n.color}`}>
-                <span className="tg2">{TAG_LABEL[n.tag]}</span>
-                <h4>{n.title}</h4>
-                {n.body && <p>{n.body}</p>}
-                {n.buttonText && <Action n={n} className="sbtn">{n.buttonText}</Action>}
-                <Ill id={TAG_ILL[n.tag]} className="big" />
-              </div>
-            ))}
-          </Carousel>
-        ) : d.contest ? (
-          <div className="car"><div className="car-track">
-            <div className="slide s-gold">
-              <span className="tg2">Musobaqa</span><h4>{d.contest.title}</h4><p>{d.contest.when}</p>
-              <Link href={`/app/musobaqa/${d.contest.id}`} className="sbtn">Qatnashaman</Link>
-              <Ill id="il-aplus" className="big" />
-            </div>
-          </div></div>
-        ) : null}
-
-        <ChannelCard member={d.channelMember} />
-        <div className="feedh mt-3"><h5>Yangiliklar</h5>{d.track !== false && <ReadAll ids={unread} />}</div>
-        {d.track !== false && <SeenMarker ids={unread} />}
-        {feed.map((n, i) => (
-          <Fragment key={n.id}>
-            <Action n={n} className={`news w-full text-left ${n.unread ? "unread" : ""}`}>
-              <Ill id={TAG_ILL[n.tag]} />
-              <span><b>{n.title}</b>{n.body && <p>{n.body}</p>}<time>{newsWhen(n.startsAt)}</time></span>
-            </Action>
-            {(i === 1 || i === 3) && <Partner p={PARTNERS[i === 1 ? 0 : 1]} />}
-          </Fragment>
-        ))}
-        {feed.length < 2 && <Partner p={PARTNERS[0]} />}
-        {feed.length < 4 && <Partner p={PARTNERS[1]} />}
-        {!feed.length && <p className="px-1 pb-2 text-[13px] font-bold text-mute">Hozircha yangi e’lon yo‘q.</p>}
-
-        <div className="refer">
-          <Alobek mood="wink" calm />
-          <div>
-            <b>Do‘stingizni taklif qiling</b>
-            <small>Ikkalangizga Premium −30%</small>
-            <ShareButton kind="dost" label="Havolani ulashish" className="rb" />
-          </div>
-        </div>
+      <div className="hall">
+        <span className="k">🏟️ Musobaqa zali</span>
+        {d.contest ? (
+          <>
+            <h4>{d.contest.title}</h4>
+            <span className="sm" style={{ color: "#C9C1B0" }}>{d.contest.when} · hamma bir vaqtda boshlaydi</span>
+            {d.contest.startsAt && Date.parse(d.contest.startsAt) > Date.now() && <Countdown to={d.contest.startsAt} />}
+            <Link className="pbtn yl sm2" href={`/app/musobaqa/${d.contest.id}`}>Qatnashaman</Link>
+          </>
+        ) : (
+          <>
+            <h4>Har yakshanba — musobaqa</h4>
+            <span className="sm" style={{ color: "#C9C1B0" }}>Keyingi musobaqa e’lon qilinganda shu yerda chiqadi.</span>
+            <Link className="pbtn wh sm2" href="/app/musobaqa">O‘tgan musobaqalar</Link>
+          </>
+        )}
       </div>
-    </div>
-  );
-}
 
-function Partner({ p }: { p: (typeof PARTNERS)[number] }) {
-  const a = resolveAction(p.action);
-  return (
-    <div className="partner">
-      <span className="hk">HAMKOR</span>
-      <span className="pl" style={{ background: p.bg }}>{p.logo}</span>
-      <span><b>{p.title}</b><small>{p.text}</small></span>
-      {a && "tg" in a && <TgLink url={a.tg} className="pb">Ochish</TgLink>}
+      <div className="h2">Haftalik reyting <small>{d.liga.text}</small></div>
+      {top3.length >= 3 ? (
+        <div className="cd podium">
+          {top3.map((r) => {
+            const place = r.rank;
+            return (
+              <div key={r.rank}>
+                <span className="av3" style={{ background: AV[place % AV.length], width: 38, height: 38, fontSize: 14 }}>{r.name.charAt(0)}</span>
+                <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", maxWidth: "100%" }}>{r.isMe ? "Siz" : r.name}</span>
+                <span className="sm">{r.score}</span>
+                <i style={{ height: place === 1 ? 84 : place === 2 ? 64 : 48, background: PODIUM_BG[place - 1] ?? PODIUM_BG[2] }}>{place}</i>
+              </div>
+            );
+          })}
+        </div>
+      ) : null}
+      <div className="cd" style={{ padding: 6 }}>
+        {around.map((r) => (
+          <div key={r.rank} className={`lr${r.isMe ? " me" : ""}`}><u>{r.rank}</u><span className="nm">{r.isMe ? "Siz" : r.name}</span><span>{r.score}</span>{r.isMe && <span aria-hidden>◀</span>}</div>
+        ))}
+        <Link className="row" href="/app/aplus/liga" style={{ justifyContent: "space-between", padding: "6px 10px" }}><span className="sm">{d.liga.text}</span><b style={{ fontSize: 13 }}>To‘liq reyting ›</b></Link>
+      </div>
+
+      <div className="h2">Ekotizim <small>bir profil — hamma tizim</small></div>
+      <div className="orbit">
+        <div className="cen"><span className="v8-folder" aria-hidden />DOYSE</div>
+        {ORBIT.map((o) => o.href ? (
+          <a key={o.l} className="sat" style={{ left: `${o.x}%`, top: `${o.y}%` }} href={o.href} target="_blank" rel="noopener"><span aria-hidden>{o.e}</span>{o.l}</a>
+        ) : (
+          <div key={o.l} className="sat" style={{ left: `${o.x}%`, top: `${o.y}%` }}><TgLink url={o.tg!} className="sat-in"><span aria-hidden>{o.e}</span>{o.l}</TgLink></div>
+        ))}
+      </div>
+
+      <div className="A"><ChannelCard member={d.channelMember} /></div>
+      <div className="cd row">
+        <Alobek mood="wink" calm className="dcs" />
+        <div className="tx"><b>Do‘stingizni taklif qiling</b><span className="sm">Ikkalangizga Premium −30%</span>
+          <ShareButton kind="dost" label="Havolani ulashish" className="pbtn yl sm2" /></div>
+      </div>
     </div>
   );
 }

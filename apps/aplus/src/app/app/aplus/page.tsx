@@ -27,7 +27,8 @@ export default async function APlus() {
   return (
     <APlusView d={{
       variants: variants ?? 10,
-      contest: next ? { id: next.id, title: next.title, when: fmtWhen(next.starts_at), soon: Date.parse(next.starts_at) - serverNow() < 7 * 86_400_000 } : null,
+      contest: next ? { id: next.id, title: next.title, when: fmtWhen(next.starts_at), soon: Date.parse(next.starts_at) - serverNow() < 7 * 86_400_000, startsAt: next.starts_at } : null,
+      rows: league.kind === "waiting" ? [] : league.rows,
       liga, news, channelMember: ch ? ch.member : null,
     }} />
   );
