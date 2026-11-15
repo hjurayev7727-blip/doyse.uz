@@ -30,6 +30,8 @@ talabi (rasmli sahna, mavzu kartasida muqova, o‘yinga sayt banneri) BEKOR; «t
 - **Mashq tabi — bitta ketma-ket sahifa, tepada bo‘lim almashtirgichisiz:** Mavzular → Butun fan bo‘yicha → O‘yinlar.
 - **Mashq turlari bir joyda:** bitta mavzuga tegishlisi faqat mavzu ichida; butun fan bo‘yichasi Mashq sahifasida bir marta.
 - **Mavzu kartasi bosilganda:** pastdan bitta SODDA oyna — talaba savol sonini tanlaydi va mustaqil ishlaydi (bilimni mustahkamlash).
+  Savol turi: sukut bo‘yicha bankdagi 7 tur ARALASH (test, to‘g‘ri/noto‘g‘ri, xato bo‘lak, bir nechta to‘g‘ri, son, saralash, dalil);
+  talaba xohlasa «Savol turi» qatoridan bir yoki bir nechta turni tanlaydi (egasi 16.11).
   Cheklov tarifga qarab: bepul — bepulga ruxsat berilgan songacha, Premium — Premiumga ruxsat berilgan songacha. Boshqa tugma yo‘q. **«Qaysi o‘yinlar?» zanjir yig‘gichi** (Avto/Klassik/Qiziqarli/Tezkor, har o‘yinga savol soni,
   «Yakka o‘ynash / Sinf bilan jonli») Mini App talaba qismidan OLINADI — egasi (16.11): «bepul foydalanuvchi ham Studiyamizdan
   foydalanib teryapti; sodda emas, bardak». U Studiya (sayt) ishi. Mashq sahifasidagi «O‘yinlar» bo‘limida faqat mavzuga bog‘lanmagan
