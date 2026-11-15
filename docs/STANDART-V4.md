@@ -32,7 +32,7 @@ talabi (rasmli sahna, mavzu kartasida muqova, o‘yinga sayt banneri) BEKOR; «t
 - **Mavzu kartasi bosilganda:** pastdan bitta SODDA oyna — talaba savol sonini tanlaydi va mustaqil ishlaydi (bilimni mustahkamlash).
   Savol turi: sukut bo‘yicha bankdagi 7 tur ARALASH (test, to‘g‘ri/noto‘g‘ri, xato bo‘lak, bir nechta to‘g‘ri, son, saralash, dalil);
   talaba xohlasa «Savol turi» qatoridan bir yoki bir nechta turni tanlaydi (egasi 16.11).
-  Savol soni chegarasi (egasi 16.11): 👑 VIP — mavzudagi HAMMA savol (hozir har mavzuda 38 ta), sessiyalar soni cheksiz;
+  Savol soni chegarasi (egasi 16.11): 👑 VIP — CHEKLOVSIZ (mavzudagi hamma savol; foydalanuvchiga son yozilmaydi — egasi 16.11), sessiyalar soni cheksiz;
   ⭐ Premium — 20 tagacha, cheksiz (egasi tasdiqladi 16.11); Bepul — 10 tagacha, kuniga 3 ta.
   Cheklov tarifga qarab: bepul — bepulga ruxsat berilgan songacha, Premium — Premiumga ruxsat berilgan songacha. Boshqa tugma yo‘q. **«Qaysi o‘yinlar?» zanjir yig‘gichi** (Avto/Klassik/Qiziqarli/Tezkor, har o‘yinga savol soni,
   «Yakka o‘ynash / Sinf bilan jonli») Mini App talaba qismidan OLINADI — egasi (16.11): «bepul foydalanuvchi ham Studiyamizdan

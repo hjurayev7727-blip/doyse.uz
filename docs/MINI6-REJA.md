@@ -21,7 +21,7 @@ Manba: tasdiqlangan prototip `docs/maket/mini-app-prototip.html` (uslub **1 · O
 |---|---|---|---|
 | Bepul | 5–10 | kuniga 3 ta | mavjud bepul chegaralar (Diagnostika 1/kun va h.k.) |
 | ⭐ Premium | 5–20 | cheksiz | «O‘zingiz uchun dars» |
-| 👑 VIP (49 000/oy) | 5–hammasi (hozir 38) | cheksiz | Premium’ning hammasi |
+| 👑 VIP (49 000/oy) | cheklovsiz — mavzudagi hamma savol (UI’da son yozilmaydi) | cheksiz | Premium’ning hammasi |
 
 ## Arxitektura
 
