@@ -183,7 +183,8 @@ dt{color:var(--dim)}dd{margin:0;font-weight:500;text-align:right;overflow-wrap:a
 .gold{position:relative;overflow:hidden;color:var(--accent-ink);border-color:transparent;background:var(--accent);box-shadow:0 10px 30px rgba(0,0,0,.08)}   /* iOS 27: toza sariq */
 
 .gold>*{position:relative;z-index:1}.gold h2,.gold .l,.gold .d,.gold .sub{color:rgba(26,21,0,.72)}
-.gold .chip{background:rgba(255,255,255,.5);color:#1a1500}.gold .chip.c-a{background:#14120a;color:#fff}
+.gold .chip{background:rgba(255,255,255,.5);color:var(--accent-ink)}.gold .chip.c-a,.chip.c-a,.item .t .chip.c-a{background:var(--aplus-bg);color:var(--aplus)}
+.gold .up,.gold .down{color:var(--accent-ink)!important}   /* sariq kartada yashil/qizil matn o'qilmaydi */
 .kpi .hd{margin-bottom:4px}.kpi .pr{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .kpi .pr div{background:var(--soft);border-radius:12px;padding:7px 10px}.kpi .pr b{display:block;font-size:17px;font-variant-numeric:tabular-nums}.kpi .pr span{font-size:11px;color:var(--dim);font-weight:600}
 .gold .pr div{background:rgba(255,255,255,.38)}.gold .pr span{color:rgba(26,21,0,.7)}
