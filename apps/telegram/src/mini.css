@@ -34,7 +34,6 @@ html.x.x:not(.th-tungi),html.x.x:not(.th-tungi) body{background:var(--c-bg)!impo
 #netbar{background:var(--c-red-fill)!important;color:var(--c-red-ink)!important}
 /* 15.11 kech (v3, yorug'): --ac endi sariq (asosiy rang) — oq/och fonda matn sifatida o'qilmaydi; urg'uli matn qora, sariq faqat fon */
 .ychip.ac{color:var(--c-text)}
-html.x.y33 #navIn .ytab.on{color:var(--c-text)!important}
 /* sariq kartadagi «+10» oq edi — kartaning qora matnini oladi */
 .yt2 b{color:inherit!important}
 /* 15.11 kech (v3 to'liq skan): sariq/oltin matn och fonda o'qilmaydi — matn qora; sariq avatar ustida qora */
@@ -42,6 +41,125 @@ html.x.y33 #navIn .ytab.on{color:var(--c-text)!important}
 .yava{color:var(--c-brand-ink)!important}
 /* iOS: oyna ostidagi xiralashtirish — neytral qora (sariq emas) */
 html.x.xt #sheet,html.x.xt #v3Dim{background:color-mix(in srgb,var(--c-text) 30%,transparent)!important}
-/* 15.11 (egasi, iOS 27): tab-bar — nofaol ikonka fonsiz, xira qora; faol — sariq kapsula, qora ikonka (kulrang/jigarrang plitkalar yo'q) */
-#navIn .ytab svg{background:transparent!important;stroke:var(--c-muted)!important;box-shadow:none!important;opacity:1!important;filter:none!important}
-#navIn .ytab.on svg{background:var(--c-brand)!important;stroke:var(--c-brand-ink)!important;fill:none!important}
+
+/* ===================== STANDART-V4 (15.11 kech, docs/STANDART-V4.md) =====================
+   Namuna doirasi: Bosh, Tayyorlov, Profil + umumiy qism (sarlavha, tab-bar, tugma, Premium). Palitra: sariq / qora / oq (+ qizil, yashil — faqat ma'no).
+   Mini App'ga xos tokenlar (packages/ui/tokens.css da hali yo'q): qora karta va uning ustidagi matn. */
+html:root{--v4-k:var(--c-text);--v4-w:var(--c-surface);--v4-w2:color-mix(in srgb,var(--c-surface) 72%,transparent);--v4-wl:color-mix(in srgb,var(--c-surface) 16%,transparent)}
+/* gradiyent yo'q: --grad (tugma, progress, avatar) — bir tekis sariq; fon nuri va to'lqin yo'q */
+html.x.x:not(.th-tungi){--grad:var(--c-brand);--soft:var(--c-surface-2)}
+#yBg{background:none!important}
+#yBg .wave{display:none!important}
+.yhero::before,.yhero::after,.ygc::before,.yserial::before,.ysud::after,.ytile::after,.ytile .sh,.ybtn.shine::after,html.yprm.y33 #navIn::before{display:none!important}
+
+/* 1. SHISHA — faqat sarlavha va tab-bar (glass.js: body[data-lg=off] — tugma/karta/oynaga klass qo'ymaydi). Shaffoflik darajasi (Profil) shu ikkisiga ta'sir qiladi. */
+#yHdr,html.x.y33 #navIn{background:color-mix(in srgb,var(--c-surface) calc(var(--lg-a-s,.58)*100%),transparent)!important;
+ -webkit-backdrop-filter:blur(18px) saturate(1.6)!important;backdrop-filter:blur(18px) saturate(1.6)!important}
+#yHdr{position:sticky;top:0;z-index:5;max-width:none;box-shadow:0 1px 0 var(--c-line)}
+html.x.y33 #navIn{border-color:var(--c-line)!important;box-shadow:var(--c-shadow)!important}
+html.lite #yHdr,html.lite.y33 #navIn{background:var(--c-surface)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+/* sarlavha ichidagi chip va tugma — shaffofmas, bir xil */
+#yHdr .ychip,#yHdr .yib{background:var(--c-surface)!important;color:var(--c-text)!important;border:1px solid var(--c-line-2)!important;box-shadow:none!important}
+#yHdr .lg svg{filter:none}
+#yHdr .yib svg{stroke:var(--c-text)}
+#yHdr .yib .nd,#navIn .ytab .bd{background:var(--c-red-fill)!important;color:var(--c-red-ink)!important}
+
+/* 2. TAB-BAR: qora chiziqli ikonka; faol tab — sariq kapsula ichida qora ikonka va yozuv. Hamma tabda bir xil. */
+html.x.y33 #navIn .ytab{color:var(--c-text)!important;border-radius:18px}
+html.x.y33 #navIn .ytab.on{background:var(--c-brand)!important;color:var(--c-brand-ink)!important}
+#navIn .ytab svg,#navIn .ytab.on svg{width:24px!important;height:24px!important;padding:0!important;border-radius:0!important;background:none!important;stroke:currentColor!important;stroke-width:1.9!important;fill:none!important;
+ box-shadow:none!important;opacity:1!important;filter:none!important;transform:none!important}
+
+/* 3. TUGMA: birlamchi — sariq + qora matn; ikkilamchi — oq + ingichka chiziq. To'liq rang, soya-yaltirashsiz. */
+.ybtn,.ybtn.gold{background:var(--c-brand)!important;color:var(--c-brand-ink)!important;box-shadow:none!important}
+.ybtn.gh,.ybtn.wh{background:var(--c-surface)!important;color:var(--c-text)!important;box-shadow:inset 0 0 0 1px var(--c-line-2)!important}
+.ychip.gold,.ychip.rank{background:var(--c-surface-2)!important;color:var(--c-text)!important;box-shadow:none!important}
+.ytg.on{background:var(--c-text)!important}
+.ybar i,.yweek i.on,.yeps i.on{background:var(--c-brand)!important}
+
+/* 4. ASOSIY KARTA (Bosh: «Bugungi vazifa»): qora fon, oq matn, ikkinchi matn oq 72%, bitta sariq tugma */
+.yhero,.ycard.yserial,.ycard.ysud,.ycard.yprem{background:var(--v4-k)!important;color:var(--v4-w)!important;border-color:transparent!important;box-shadow:var(--c-shadow)!important}
+.yhero .yt2,.yserial .yt2,.ysud .yt2,.yprem .yt2{color:var(--v4-w2)!important}
+.yhero .dsp,.ysud .dsp,.yprem .dsp{color:var(--v4-w)!important}
+.yhero .ybtn,.yhero .ybtn.wh{background:var(--c-brand)!important;color:var(--c-brand-ink)!important;box-shadow:none!important}
+.yhero .ymix span,.yhero .yqvz{background:var(--v4-wl);border-color:transparent;color:var(--v4-w)}
+.yhero .yring circle{stroke:var(--v4-wl)!important}
+.yhero .yring circle.rp{stroke:var(--c-brand)!important}
+.yeps i{background:var(--v4-wl)}
+.yeps i.cur{background:var(--v4-w)}
+
+/* 5. ODDIY KARTA: oq, yumshoq soya. Ichidagi ikonka — neytral kvadratda, rangsiz (3D plitka va yaltirash yo'q) */
+.ycard{box-shadow:var(--c-shadow)}
+.ytile,.ymx .ymi{background:var(--c-surface-2)!important;box-shadow:none!important;border:0!important}
+.ytile>span,.ymx .ymi{filter:grayscale(1)!important}
+.ycard[onclick*="go('stat')"] .ytile{background:var(--c-danger-bg)!important}   /* seriya olovi — qizil (ma'no rangi) */
+.ycard[onclick*="go('stat')"] .ytile>span{filter:none!important}
+.yserial .ytile,.ysud .ytile,.yprem .ytile{background:var(--v4-wl)!important}
+/* mashq turlari (Kun testi, Xato kitobi…) — oddiy oq karta */
+.yhero.ymx{background:var(--c-surface)!important;color:var(--c-text)!important;border-radius:22px;padding:12px 14px}
+.yhero.ymx .dsp{color:var(--c-text)!important}
+.yhero.ymx .ymix span{background:var(--c-surface-2);color:var(--c-text)}
+.ymx .ymlim{background:var(--c-surface-2)}
+.ymx .ymlim i{background:var(--c-brand)}
+/* avatar: sariq doira, qora harf; Premium/holat belgilari — sariq fon, qora matn */
+.yava{background:var(--c-brand)!important;color:var(--c-brand-ink)!important;box-shadow:none!important}
+.yduo .fx{background:var(--c-surface-2)}
+.ylock,.yplk{background:var(--c-brand)!important;color:var(--c-brand-ink)!important}
+.ygc.soon .ylock{background:var(--v4-wl)!important;color:var(--v4-w)!important}
+.yprice{background:var(--c-surface-2)}
+
+/* 6. TAYYORLOV. «O'yinlar» — bitta bo'lim: sarlavha, yagona qora o'yin kartalari, keyin mavzular */
+#yM .yvin{display:flex;flex-direction:column}
+#yM .yvin>.ycar+.yh2{order:-1}
+#yM .ycar{counter-reset:v4g;margin-bottom:4px}
+.ygc{counter-increment:v4g;width:158px;height:132px;background:var(--v4-k)!important;color:var(--v4-w)!important;box-shadow:none!important}
+.ygc::after{content:counter(v4g,decimal-leading-zero);position:absolute;top:12px;left:14px;font:800 30px/1 var(--fd);letter-spacing:-.02em;color:var(--c-brand)}
+.ygc .ge{display:none}
+.ygc .gn{text-shadow:none}
+.ygc .gd{color:var(--v4-w2);opacity:1}
+.ygc.soon{filter:none!important;opacity:.55}
+/* fan chiplari: faol — qora + oq matn; nofaol — oq + ingichka chiziq */
+#o3m .o3chip{background:var(--c-surface)!important;color:var(--c-text)!important;border:1px solid var(--c-line-2)!important}
+#o3m .o3chip[aria-selected=true],#o3m .o3chip[aria-pressed=true]{background:var(--v4-k)!important;color:var(--v4-w)!important;border-color:var(--v4-k)!important}
+#o3m .o3top .o3b{box-shadow:inset 0 0 0 1px var(--c-line-2)!important;border:0!important}
+/* mavzu kartasi: qora fon, katta sariq raqam, oq nom; holat — faqat sariq progress chizig'i */
+#o3m .o3{padding-bottom:16px!important}
+#o3m .o3card{display:flex;flex-direction:column;background:var(--v4-k)!important;color:var(--v4-w)!important;box-shadow:none!important;transform:none!important}
+#o3m .o3card.on{box-shadow:inset 0 0 0 2px var(--c-brand)!important}
+#o3m .o3cb{flex:1;display:flex;flex-direction:column;justify-content:flex-start}
+#o3m .o3cov{background:none!important;height:64px;place-items:end start;padding:0 12px}
+#o3m .o3cov::after{display:none}
+#o3m .o3num{color:var(--c-brand)!important;text-shadow:none!important}
+#o3m .o3bd small{color:var(--v4-w2)!important}
+#o3m .o3ck{background:var(--v4-wl)!important;color:var(--v4-w)!important;border:0!important}
+#o3m .o3ck[aria-pressed=true]{background:var(--c-brand)!important;color:var(--c-brand-ink)!important}
+.v4p{display:block;width:100%;border:0;background:none;text-align:left;padding:0 12px 12px;font:700 11.5px/1 var(--fb);color:var(--v4-w2);cursor:pointer}
+.v4p span{display:block;height:4px;border-radius:2px;background:var(--v4-wl);margin-bottom:8px;overflow:hidden}
+.v4p i{display:block;height:100%;background:var(--c-brand)}
+.v4p b{color:var(--v4-w)}
+/* «Mavzular» ro'yxati: kartalar bilan takror — yashiriladi (index.html v4 skripti); qolsa — emoji o'rnida raqam */
+#path.v4fold{display:none}
+#path .ycard{counter-reset:v4m}
+#path .yli{counter-increment:v4m}
+#path .ytile>span{display:none}
+#path .ytile::before{content:counter(v4m,decimal-leading-zero);font:800 13px/1 var(--fb);color:var(--c-text)}
+
+/* 7. ROL / TARIF ALMASHTIRGICHI — faqat Profil ichida (index.html v4 skripti ko'chiradi; sarlavha ostida turganida ko'rinmaydi) */
+#yHdr+#yRoleW{display:none!important}
+#stat #yRoleW{padding:0;margin-bottom:12px}
+.yroles{background:var(--c-surface-2)!important;border-color:transparent!important}
+.yroles .thumb,.yroles.ytier.p .thumb{background:var(--v4-k)!important;box-shadow:none!important}
+.yroles button{color:var(--c-text)!important}
+.yroles button.on,.yroles.ytier.p button.on{color:var(--v4-w)!important}
+.yroles button i{display:none}
+
+/* 8. PREMIUM: qora karta, sariq toj/chiziq, effektsiz */
+html.x.x:not(.th-tungi){--p-n0:var(--v4-k);--p-ink:var(--v4-w);--p-tx2:var(--v4-w2);--p-line:var(--v4-wl);--p-glass:var(--v4-wl);
+ --p-btn:var(--c-brand);--p-btnink:var(--c-brand-ink);--p-conic:var(--c-brand);--p-sh:var(--c-shadow)}   /* v33.css Premium tokenlari: zumrad/pushti nur o'rniga qora + sariq */
+.ypa .bl,.ypcv,.ypglare,.yphero::after,.yemb .eg,.yedge{display:none!important}
+.yphero,.ypc{background:var(--v4-k)!important;transform:none!important}
+.yppb,.ycb{box-shadow:none!important}
+.yli.yprr{background:var(--c-surface-2)!important}
+.ycard.yprof{background:var(--v4-k)!important;color:var(--v4-w)!important;box-shadow:var(--c-shadow)!important;--x-ink:var(--v4-w);--x-mute:var(--v4-w2);--y-tx2:var(--v4-w2);--x-sf:var(--v4-wl);--x-card:var(--v4-k)}
+.yprof .yt2{color:var(--v4-w2)!important}
+.yprof .ybar{background:var(--v4-wl);border-color:transparent}

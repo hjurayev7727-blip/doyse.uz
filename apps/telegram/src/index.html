@@ -409,7 +409,7 @@ html.rich .xrow,html.rich .mqB,html.rich .g3C{transition:transform .12s}html.ric
 <link rel="stylesheet" href="tokens.css?v=2">
 <link rel="stylesheet" href="mini.css?v=2">   <!-- ?v= shart: *.css bir yilga keshlanadi (_headers) — o'zgarganda oshiring -->
 </head>
-<body>
+<body data-lg="off">   <!-- STANDART-V4: glass.js hech bir elementga shisha qo'ymaydi; shisha faqat sarlavha va tab-barda (mini.css) -->
 <div id="introW" class="hide">
  <div id="introCard">
   <div id="introBody"></div>
@@ -1718,6 +1718,21 @@ try{if('serviceWorker' in navigator){
 <script>/* mini.doyse.uz (14.11, poll): Mini App sayt bilan bir xil yorug' rangda — Telegram qorong'i bo'lsa ham (x.js/xt.js qo'ygan html.dk olib tashlanadi). «Tungi sud» (do'kon mavzusi, html.th-tungi) o'zi qorong'i qoladi. */
 (function(){const H=document.documentElement;
  new MutationObserver(()=>{if(H.classList.contains('dk'))H.classList.remove('dk')}).observe(H,{attributes:true,attributeFilter:['class']});H.classList.remove('dk')})();</script>
+<script>/* STANDART-V4 (15.11 kech) §3 — faqat joylashuv, mantiq v33.js da o'zgarmaydi.
+ 1) «Talaba/Ustoz/Admin» va «Bepul/Premium» almashtirgichi (#yRoleW — faqat ustoz/admin kalitida chiziladi, v33.js yRoles) sarlavha ostidan Profil ichiga ko'chadi;
+    Profil hali chizilmagan bo'lsa sarlavha ostida yashirin turadi (mini.css: #yHdr+#yRoleW).
+ 2) Takror ro'yxat: «Mavzular» qatoridagi foiz va bosqichlarga kirish o'sha mavzuning kartasiga ko'chadi; hamma qator kartasini topsa ro'yxat yashiriladi (#path.v4fold). */
+(function(){let w=null;
+ function put(){w=document.getElementById('yRoleW')||w;const p=document.querySelector('#stat .yvin');if(w&&p&&w.parentNode!==p)p.prepend(w)}
+ function fold(){const P=document.getElementById('path'),rows=P?[...P.querySelectorAll('[data-m]')]:[];if(!rows.length)return;
+  const C={};let n=0;document.querySelectorAll('#o3m .o3card').forEach(c=>{const b=c.querySelector('.o3bd b');if(b)C[b.textContent.trim()]=c});
+  rows.forEach(r=>{const t=r.querySelector('.yt1'),c=t&&C[t.textContent.trim()];if(!c)return;n++;if(c.querySelector('.v4p'))return;
+   const i=r.querySelector('.ybar i'),b=r.querySelector('.yrow b'),e=document.createElement('button');e.className='v4p';
+   e.innerHTML='<span><i style="width:'+(+(i&&i.dataset.w)||0)+'%"></i></span>Bosqichlar · <b></b> ›';e.querySelector('b').textContent=b?b.textContent:'';
+   e.onclick=()=>r.click();c.appendChild(e)});
+  P.classList.toggle('v4fold',n===rows.length)}
+ const run=()=>{put();fold()};
+ new MutationObserver(run).observe(document.getElementById('app'),{childList:true,subtree:true});run()})();</script>
 <link rel="stylesheet" href="oyin3.css?v=203"><script src="oyin3core.js?v=203"></script><script src="o3mini.js?v=2"></script>   <!-- 13.11: O'yinlar v3 — sayt bilan bitta dvigatel -->
 <link rel="stylesheet" href="glass.css?v=15"><script src="glass.js?v=12"></script>   <!-- 15.11: Liquid Glass (packages/ui) — oxirgi qatlam -->
 </body>
