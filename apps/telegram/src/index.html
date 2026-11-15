@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>DOYSE</title>
+<script>/* 16.11 Mini App v6: yangi interfeys (m6.js). Profil → «Eski ko‘rinish» — localStorage.m6_old="1" (2 hafta). Jonli seminar xonasi, hub, sertifikat, duel havolasi — eski oqimda qoladi. */
+window.M6=(function(){try{if(localStorage.getItem("m6_old")==="1")return false}catch(e){}return !/[?&](room|hub|cert|duel|dk|print)=/.test(location.search)})();if(window.M6)document.documentElement.className="m6"</script>
 <link rel="manifest" href="manifest.json">
 <!-- v6 X: shriftlar o‘zimizda (site/fonts, woff2, lotin + kirill) — Google Fonts so‘rovi yo‘q -->
 <link rel="preload" href="fonts/manrope-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>
@@ -390,9 +392,7 @@ h1,h2,h3{font-family:var(--hf);letter-spacing:.2px}
 /* 09.10 tezlik:kuchsiz telefonlarda shisha (blur) effekti qotishga sabab — o‘chirildi */
 *,*::before,*::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 </style>
-<link rel="stylesheet" href="arena.css?v=5">
-<link rel="stylesheet" href="x.css?v=2">
-<link rel="stylesheet" href="v33.css?v=20">
+<script>if(!M6)document.write('<link rel="stylesheet" href="arena.css?v=5"><link rel="stylesheet" href="x.css?v=2"><link rel="stylesheet" href="v33.css?v=20">')</script>   <!-- m6 da eski qatlamlar yuklanmaydi -->
 <style>/* v32 (#5–7): «Oddiy» (html.lite — x.css animatsiyani o'chiradi) va «Animatsiyali» (html.rich) */
 html.lite *{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 html.lite body.fgw,html.lite body.fgw #app{background:var(--x-bg)!important}html.lite #fgEmb,html.lite #v3On .mesh,html.lite .cf{display:none!important}
@@ -408,6 +408,10 @@ html.rich .xrow,html.rich .mqB,html.rich .g3C{transition:transform .12s}html.ric
 </style>
 <link rel="stylesheet" href="tokens.css?v=2">
 <link rel="stylesheet" href="mini.css?v=2">   <!-- ?v= shart: *.css bir yilga keshlanadi (_headers) — o'zgarganda oshiring -->
+<script>if(M6)document.write('<link rel="stylesheet" href="m6.css">')</script>   <!-- m6 klasslari (.btn, .row…) eski interfeysga tegmasin — faqat m6 rejimida -->
+<style>/* eski ko‘rinishdagi «Yangi ko‘rinish» tugmasi (m6_old) — ranglar tokens.css dan */
+#m6back{position:fixed;z-index:9999;bottom:calc(92px + env(safe-area-inset-bottom,0px));right:12px;font:800 13px/1 system-ui,sans-serif;padding:10px 13px;border-radius:999px;border:2px solid var(--c-text);background:var(--c-brand);color:var(--c-brand-ink);box-shadow:0 3px 0 var(--c-text);cursor:pointer}
+body:has(#home.hide) #m6back{display:none}</style>
 </head>
 <body>
 <div id="introW" class="hide">
@@ -476,21 +480,18 @@ html.rich .xrow,html.rich .mqB,html.rich .g3C{transition:transform .12s}html.ric
 </div>
 <script>/* 15.11 admin v3: admin.doyse.uz ichidagi telefon oynasi — «ko'zi bilan / nomidan» sessiyasi manzil xeshida keladi (#dyko=…). Faqat freym ichida; xesh darhol o'chiriladi. */
 (function(){try{var m=/^#dyko=(.+)$/.exec(location.hash);if(m&&window.top!==window){sessionStorage.setItem('dyKo',decodeURIComponent(m[1]));history.replaceState(null,'',location.pathname+'?ko=1')}}catch(e){}})()</script>
-<script src="x.js?v=5"></script>
+<script>if(!M6)document.write('<script src="x.js?v=5"><\/script>')</script>   <!-- m6: emoji→ikonka almashtirgich kerak emas (tabiiy rang) -->
 <script src="score.js?v=21"></script>
 <script src="data.js?v=18"></script>
 <script src="doyse.js?v=10"></script>
 <script>if(typeof LANG!=='undefined'&&LANG!=='uz')document.write('<script src="i18n.js?v=29"><\/script>')</script>   <!-- 116 KB lug‘at — faqat rus/ingliz tilida -->
 <script src="lang.js?v=11"></script>
-<script src="center.js?v=35"></script>
-<script src="modes.js?v=12"></script>
+<script>if(!M6)document.write('<script src="center.js?v=35"><\/script><script src="modes.js?v=12"><\/script>')</script>
 <script>/* 09.10 kech (QARORLAR-FANLAR-v2 #13): arena kodi (DHN/XOH/KH/FH) faqat shu fan talabasiga; JH talabasiga yuklanmaydi.
    Noma'lum holat (yangi foydalanuvchi, seminar QR, hub, Talaba ko'zi) — yuklanadi. Fan keyin arenaga o'zgarsa — tgBoot sahifani qayta yuklaydi. */
 (function(){var g='',q=location.search;try{var ko=sessionStorage.getItem('dyKo');if(ko)g=(JSON.parse(ko)||{}).gr||'';else{var m=JSON.parse(localStorage.getItem('dy_me')||'null');g=m&&m.gr||''}}catch(e){}
- window.AR_LAZY=!!g&&!/^(DHN|XOH|KH|FH|MOL|MUL|MH)$/.test(g)&&!/[?&](room|hub)=/.test(q);if(!window.AR_LAZY)document.write('<script src="dhn.js?v=30"><\/script>')})()</script>
-<script src="v30.js?v=11"></script>
-<script src="games.js?v=9"></script>
-<script src="g31.js?v=5"></script>
+ window.AR_LAZY=!!g&&!/^(DHN|XOH|KH|FH|MOL|MUL|MH)$/.test(g)&&!/[?&](room|hub)=/.test(q);if(!window.AR_LAZY&&!M6)document.write('<script src="dhn.js?v=30"><\/script>')})()</script>
+<script>if(!M6)document.write('<script src="v30.js?v=11"><\/script><script src="games.js?v=9"><\/script><script src="g31.js?v=5"><\/script>')</script>
 <script>
 // 22.10 (cerr: «toast/yFu is not defined»): v33.js sahifa oxirida yuklanadi — undan oldingi chaqiruvlar uchun zaxira; v33.js o'zinikini ustidan yozadi
 function toast(t){try{console.log(t)}catch(e){}}function yFu(){return 0}
@@ -558,7 +559,8 @@ const VIEWS=['onb','home','mashq','play','res','mist','stat','jild','cls','doy']
 const TABOF={home:'home',mashq:'mashq',mist:'mashq',cls:'cls',jild:'cls',stat:'stat',doy:'doy'};   // v30: markazda DOYSE tabi   // v16: 4 ta tab — Xatolar Mashq ichida, Dalillar Seminar ichida
 function show(v){VIEWS.forEach(x=>$(x).classList.toggle('hide',x!==v));
  $('nav').classList.toggle('hide',v==='onb'||v==='play'||v==='res');}
-function go(v){show(v);if(v==='home'&&typeof qvzLoad==='function')qvzLoad();   /* 13.10 Quiz vazifasi eslatmasi */
+function go(v){if(window.M6&&ME&&window.m6Mount&&v!=='onb')return m6Mount(v);   // v6: yangi interfeys
+ show(v);if(v==='home'&&typeof qvzLoad==='function')qvzLoad();   /* 13.10 Quiz vazifasi eslatmasi */
  document.querySelectorAll('.nbt').forEach(b=>b.classList.toggle('on',b.dataset.v===(TABOF[v]||v)));
  if(v==='home'||v==='mashq')renderPath();if(v==='mist')renderMist();if(v==='stat')renderStat();if(v==='jild')renderJild();if(v==='cls')renderCls();if(v==='doy'&&typeof v3Doy==='function')v3Doy();}
 function confetti(n){if(document.documentElement.classList.contains('lite'))return;const cl=['#F5B83D','#2FD07F','#D9D4CB','#E5484D','#EEF1F7'];for(let i=0;i<(n||34);i++){const d=document.createElement('div');d.className='cf';d.style.cssText='width:7px;height:12px;border-radius:2px;background:'+cl[i%cl.length];d.style.left=Math.random()*100+'vw';d.style.animationDuration=(2.3+Math.random()*1.6)+'s';document.body.appendChild(d);setTimeout(()=>d.remove(),4200)}}
@@ -716,7 +718,7 @@ async function obDone2(){
  $('obPickBtn').disabled=false;cBootOnce();
 }
 // v11: ?duel= / ?hub= havolalari birinchi kirishda ham (jamoa tanlangandan keyin) bir marta ishlaydi
-let _cbd=0;function cBootOnce(){if(_cbd)return;_cbd=1;setTimeout(()=>{try{centerBoot()}catch(e){}},600)}
+let _cbd=0;function cBootOnce(){if(_cbd||window.M6)return;_cbd=1;setTimeout(()=>{try{centerBoot()}catch(e){}},600)}
 /* v11: bitta telefon — bir nechta talaba. Mahalliy natija (XP, yulduzlar, xatolar, Premium, bank, javoblar) qaysi profilniki ekani
    'owner' kalitida saqlanadi; profil almashsa — tozalanadi, boshqa profilning ma'lumoti hech qachon serverga yuborilmaydi. */
 const meFan=m=>m.fan||(typeof V3G!=='undefined'&&V3G[m.gr])||'jh';
@@ -817,7 +819,7 @@ function fixTeam(teams,ren){
  teams.forEach(x=>{const b=document.createElement('button');b.className='pill';b.textContent=x;b.onclick=()=>{ME.team=x;sv('me',ME);hdr();closeModal()};$('tmP').appendChild(b)});
 }
 async function syncCfg(force){
- if(!ME)return;
+ if(!ME||window.M6)return;   // v6: m6 o‘z ma’lumotini o‘zi oladi (bank kerak emas)
  try{
   const r=await api({a:'teams',gr:ME.gr});
   if(r.ok){TEAMS=r.teams||TEAMS;sv('teams',TEAMS);fixTeam(r.teams,r.ren);window.XLIVE=r.live||'';   // v6 X: Boshdagi jonli seminar kartasi
@@ -1669,6 +1671,7 @@ function koExit(){try{sessionStorage.removeItem('dyKo');Object.keys(localStorage
 
 /* ================= boot ================= */
 function bootMain(){
+ if(window.M6&&ME&&window.m6Mount)return m6Mount();   // v6
  obInit();
  if(ME){hdr();if(ROOMP)go('cls');else{go('home');introShow()}setTimeout(syncCfg,ROOMP?4000:0);
   if(!progId())setTimeout(()=>{if(!ld('pinAsk',0)&&!CR&&!LEC){sv('pinAsk',1);profileForm()}},1500)}
@@ -1695,7 +1698,7 @@ setTimeout(BMF,25000);
  if(tb==='stop')return;
  if(tb==='team'){teamStart(TGP);setTimeout(()=>{if(TEAM_MODE)cerr('onb','60 s jamoa tanlash ekranida')},60000);return}
  if(tb==='reg'){if(await lecGuest())return;regStart();return}
- if(FAST){if(ME&&ME.gr!==G0){location.reload();return}try{hdr()}catch(e){}if(!navigator.onLine)try{netMark(false)}catch(e){}}
+ if(FAST){if(ME&&ME.gr!==G0){location.reload();return}try{hdr()}catch(e){}if(window.M6&&window.m6Mount)m6Mount('re');   /* v6: Telegram tekshiruvidan keyin yangi profil bilan qayta yuklash */if(!navigator.onLine)try{netMark(false)}catch(e){}}
  else{
  if(!tb&&!(ME&&ME.stok)){if(await lecGuest())return;tgGate(IN_TG);return}      // v30: PIN bilan kirish olib tashlandi — faqat Telegram (bot) orqali
  bootMain();
@@ -1713,12 +1716,13 @@ try{if('serviceWorker' in navigator){
  navigator.serviceWorker.register('sw.js?v=10').then(function(reg){try{reg.update()}catch(e){}}).catch(function(){});
 }}catch(e){}
 </script>
-<script src="xt.js?v=7"></script>
-<script src="v33.js?v=47"></script>
+<script>if(!M6)document.write('<script src="xt.js?v=7"><\/script><script src="v33.js?v=47"><\/script>');else document.write('<script src="doysecha.js"><\/script><script src="lib/qrcode.min.js"><\/script><script src="m6.js"><\/script>')   // v6: Doysecha, guvohnoma QR, yangi interfeys</script>
 <script>/* mini.doyse.uz (14.11, poll): Mini App sayt bilan bir xil yorug' rangda — Telegram qorong'i bo'lsa ham (x.js/xt.js qo'ygan html.dk olib tashlanadi). «Tungi sud» (do'kon mavzusi, html.th-tungi) o'zi qorong'i qoladi. */
 (function(){const H=document.documentElement;
  new MutationObserver(()=>{if(H.classList.contains('dk'))H.classList.remove('dk')}).observe(H,{attributes:true,attributeFilter:['class']});H.classList.remove('dk')})();</script>
-<link rel="stylesheet" href="oyin3.css?v=203"><script src="oyin3core.js?v=203"></script><script src="o3mini.js?v=2"></script>   <!-- 13.11: O'yinlar v3 — sayt bilan bitta dvigatel -->
-<link rel="stylesheet" href="glass.css?v=15"><script src="glass.js?v=12"></script>   <!-- 15.11: Liquid Glass (packages/ui) — oxirgi qatlam -->
+<script>if(!M6)document.write('<link rel="stylesheet" href="oyin3.css?v=203"><script src="oyin3core.js?v=203"><\/script><script src="o3mini.js?v=2"><\/script>')</script>   <!-- 13.11: O'yinlar v3 — sayt bilan bitta dvigatel -->
+<script>if(!M6)document.write('<link rel="stylesheet" href="glass.css?v=15"><script src="glass.js?v=12"><\/script>')</script>   <!-- 15.11: Liquid Glass (packages/ui) — oxirgi qatlam -->
+<script>/* v6: eski ko‘rinishdan yangisiga qaytish tugmasi (faqat m6_old="1" bo‘lsa) */
+(function(){try{if(localStorage.getItem('m6_old')!=='1')return}catch(e){return}var b=document.createElement('button');b.id='m6back';b.className='noic';b.type='button';b.textContent='✨ Yangi ko‘rinish';b.onclick=function(){try{localStorage.removeItem('m6_old')}catch(e){}location.replace(location.pathname+location.hash)};document.body.appendChild(b)})()</script>
 </body>
 </html>

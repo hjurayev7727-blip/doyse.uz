@@ -64,4 +64,29 @@ for (const [a, b] of PAIRS) {
   assert.equal(await (await go('https://mini.doyse.uz/yoq', 'navigate')).text(), 'bosh', 'keshdagi bosh sahifa qaytmadi');
   await assert.rejects(go('https://mini.doyse.uz/x.js', 'no-cors'), /Failed to fetch/);
 }
-console.log('✅ telegram: %d fayl, inline CSS tokenlarda, %d juft AA', refs.length, PAIRS.length);
+// 5. Mini App v6 (16.11): m6.js/m6.css ulangan; m6.css da qattiq rang faqat birinchi :root token blokida; asosiy juftlar AA
+assert.ok(refs.includes('m6.js') && refs.includes('m6.css') && refs.includes('doysecha.js'), 'index.html m6.js/m6.css/doysecha.js ga havola bermaydi');
+const m6css = fs.readFileSync(path.join(DIST, 'm6.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+const m6i = m6css.indexOf(':root{'), m6e = m6css.indexOf('}', m6i);
+assert.ok(m6i >= 0 && m6css.slice(0, m6i).match(COL) === null, 'm6.css: token bloki birinchi bo‘lishi kerak');
+assert.deepEqual(m6css.slice(m6e).match(COL), null, 'm6.css: token blokidan tashqarida qattiq rang');
+const K = Object.fromEntries([...m6css.slice(m6i, m6e).matchAll(/--(k-[\w-]+):(#[0-9A-Fa-f]{6})/g)].map(m => [m[1], m[2]]));
+const M6P = [['k-ink', 'k-bg'], ['k-ink', 'k-card'], ['k-mute', 'k-bg'], ['k-mute', 'k-card'], ['k-mute', 'k-chip'], ['k-ink', 'k-brand'], ['k-brand-ink', 'k-brand'], ['k-brand-tx', 'k-brand-l'],
+  ['k-white', 'k-dark'], ['k-dark-tx', 'k-dark'], ['k-ok', 'k-ok-l'], ['k-no', 'k-no-l'], ['k-white', 'k-live'], ['k-white', 'k-grn-d'], ['k-white', 'k-red-d'], ['k-white', 'k-org-d'],
+  ['k-white', 'k-sky-d'], ['k-white', 'k-teal-d'], ['k-white', 'k-vio-d'], ['k-white', 'k-pink-d'], ['k-tun-tx', 'k-tun1'], ['k-paper-tx', 'k-paper'], ['k-white', 'k-ink'], ['k-ok', 'k-hukm']];
+for (const [a, b] of M6P) {
+  assert.ok(K[a] && K[b], 'm6 token yo\'q: ' + a + '/' + b);
+  const r = ratio(K[a], K[b]);
+  assert.ok(r >= 4.5, `m6 ${a} / ${b}: ${r.toFixed(2)}:1 < 4.5`);
+}
+// 6. lotin → kirill (m6.js boshidagi qoida): DOM siz ishlaydi
+{
+  const ctx = vm.createContext({});
+  vm.runInContext(fs.readFileSync(path.join(DIST, 'm6.js'), 'utf8'), ctx);
+  const c = ctx.m6cyr;
+  for (const [a, b] of [['O‘zbekiston', 'Ўзбекистон'], ['shahar choy', 'шаҳар чой'], ['yo‘l', 'йўл'], ['yoshlar yangi', 'ёшлар янги'], ['ma’lumot', 'маълумот'],
+    ['ega emas', 'эга эмас'], ['konstitutsiya', 'конституция'], ['ketsa', 'кетса'], ['g‘alaba', 'ғалаба'], ['SHAHAR', 'ШАҲАР'], ['JK 4-m. 2-q.', 'ЖК 4-м. 2-қ.'],
+    ['https://doyse.uz/#/live', 'https://doyse.uz/#/live'], ['DOYSE Premium', 'DOYSE Премиум'], ['poeziya', 'поэзия'], ['Yangi ko‘rinish', 'Янги кўриниш']])
+    assert.equal(c(a), b, 'kirill: ' + a);
+}
+console.log('✅ telegram: %d fayl, inline CSS tokenlarda, %d juft AA, m6: %d juft AA', refs.length, PAIRS.length, M6P.length);
