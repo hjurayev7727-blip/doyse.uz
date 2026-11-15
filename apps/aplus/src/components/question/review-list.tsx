@@ -52,7 +52,7 @@ export async function ReviewList({
         const a = ans.get(qid);
         const state = !a ? "skip" : a.is_correct ? "ok" : "no";
         return (
-          <li key={qid} className={`card border-l-4 ${state === "ok" ? "border-l-ok" : state === "no" ? "border-l-no" : "border-l-line"}`}>
+          <li key={qid} id={`q${i + 1}`} className={`scroll-mt-20 card border-l-4 ${state === "ok" ? "border-l-ok" : state === "no" ? "border-l-no" : "border-l-line"}`}>
             <p className="text-xs font-bold text-mute">
               {labels?.[i] ?? i + 1}-savol · {state === "ok" ? "to'g'ri" : state === "no" ? "xato" : "javob berilmagan"}
             </p>

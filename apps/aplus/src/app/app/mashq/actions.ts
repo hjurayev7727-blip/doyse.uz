@@ -8,7 +8,8 @@ import { awardBadges } from "@/lib/contest-server";
 import { requireUser } from "@/lib/auth";
 import { existingCourseMock } from "@/lib/mock-server";
 import { notifyAdminsReport } from "@/lib/bot/server";
-import { PRACTICE_SIZE, practiceCap, scriptOf, submitAnswer, type SubmitResult } from "@/lib/practice";
+import { isPracticeMode, PRACTICE_SIZE, practiceCap, scriptOf, submitAnswer, type SubmitResult } from "@/lib/practice";
+import { toScript } from "@/lib/translit";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 
 /** Ketma-ket bosilganda (sekin internet) yangi urinish yaratilmasin: 90 soniya ichidagi tugallanmagan urinishga qaytaramiz */
@@ -213,4 +214,36 @@ export async function askAiExplain(attemptId: string, questionId: number, questi
   if (!z.uuid().safeParse(attemptId).success || !Number.isSafeInteger(questionId)) return { ok: false as const, message: "Noto'g'ri so'rov" };
   const { data: premium } = await supabase.rpc("is_premium");
   return aiExplain(userId, Boolean(premium), attemptId, questionId, String(question ?? "").slice(0, 500), scriptOf(profile));
+}
+
+/**
+ * v8 jokerlari (faqat mashq rejimlarida, javob berilmagan savolga): 50/50 — ikkita noto'g'ri variant; «Modda» — manba qatori.
+ * Mashqda javob baribir darhol ochiladi, shuning uchun bu sinov/musobaqa sirini ochmaydi. Bir urinishda bir martalik chegara — mijozda.
+ */
+async function jokerTarget(attemptId: string, questionId: number) {
+  const { userId, profile } = await requireUser();
+  if (!z.uuid().safeParse(attemptId).success || !Number.isSafeInteger(questionId)) return null;
+  const admin = createSupabaseAdmin();
+  const { data: a } = await admin.from("attempts").select("mode, question_ids, finished_at").eq("id", attemptId).eq("user_id", userId)
+    .maybeSingle<{ mode: string; question_ids: number[]; finished_at: string | null }>();
+  if (!a || a.finished_at || !isPracticeMode(a.mode) || !a.question_ids.map(Number).includes(questionId)) return null;
+  const { count } = await admin.from("attempt_answers").select("*", { count: "exact", head: true }).eq("attempt_id", attemptId).eq("question_id", questionId);
+  if (count) return null;
+  const { data: q } = await admin.from("questions").select("type, payload, answer, source_note").eq("id", questionId).maybeSingle<{
+    type: string; payload: { options?: string[] }; answer: { index?: number }; source_note: string | null }>();
+  return q ? { q, script: scriptOf(profile) } : null;
+}
+
+export async function jokerFifty(attemptId: string, questionId: number): Promise<number[]> {
+  const t = await jokerTarget(attemptId, questionId);
+  const opts = t?.q.payload.options?.length ?? 0;
+  const right = t?.q.answer.index;
+  if (!t || !["single", "fill_blank", "case"].includes(t.q.type) || right == null || opts < 3) return [];
+  const wrong = Array.from({ length: opts }, (_, i) => i).filter((i) => i !== right);
+  return wrong.sort(() => Math.random() - 0.5).slice(0, Math.min(2, opts - 2));
+}
+
+export async function jokerSource(attemptId: string, questionId: number): Promise<string | null> {
+  const t = await jokerTarget(attemptId, questionId);
+  return t?.q.source_note ? toScript(t.q.source_note, t.script) : null;
 }

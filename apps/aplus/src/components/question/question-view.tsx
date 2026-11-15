@@ -35,6 +35,10 @@ type Props = {
   /** javobdan keyin — to'g'ri javob (ko'rsatish rejimi) */
   reveal: Answer | null;
   disabled: boolean;
+  /** v8: savol «ish varag'i»da — sarlavha matni (masalan «Ish varag‘i · № 3») */
+  paper?: string;
+  /** v8: 50/50 jokeri olib tashlagan variantlar */
+  gone?: number[];
 };
 
 /** Javob to'liq kiritilganmi (yuborish tugmasini yoqish uchun) */
@@ -61,7 +65,7 @@ export function initialResponse(q: ClientQuestion): Response | null {
   return null;
 }
 
-export function QuestionView({ question: q, response, onChange, reveal, disabled }: Props) {
+export function QuestionView({ question: q, response, onChange, reveal, disabled, paper, gone }: Props) {
   return (
     <div>
       <p className="flex items-center gap-2 text-xs text-mute">
@@ -71,15 +75,18 @@ export function QuestionView({ question: q, response, onChange, reveal, disabled
         </span>
       </p>
 
-      {q.context && (
-        <p className="mt-4 whitespace-pre-line border-l-[3px] border-gold bg-gold-soft/60 px-4 py-3 text-[15.5px] leading-relaxed">{q.context}</p>
-      )}
-      <h2 className="mt-3 whitespace-pre-line font-sans text-[19px] font-extrabold leading-[1.3] tracking-[-.01em]">{q.stem}</h2>
+      <div className={paper ? "v8-paper" : undefined}>
+        {paper && <div className="hd2"><span>{paper}</span><span>{TYPE_LABEL[q.type]}</span></div>}
+        {q.context && (
+          <p className="mt-4 whitespace-pre-line border-l-[3px] border-gold bg-gold-soft/60 px-4 py-3 text-[15.5px] leading-relaxed">{q.context}</p>
+        )}
+        <h2 className="mt-3 whitespace-pre-line font-sans text-[19px] font-extrabold leading-[1.3] tracking-[-.01em]">{q.stem}</h2>
+      </div>
 
       <div className="mt-5">
         {(q.type === "single" || q.type === "fill_blank" || q.type === "case") && (
           <Choice payload={q.payload as ChoicePayload} value={response && "index" in response ? response.index : null}
-            onPick={(index) => onChange({ index })} correct={reveal && "index" in reveal ? reveal.index : null} disabled={disabled} />
+            onPick={(index) => onChange({ index })} correct={reveal && "index" in reveal ? reveal.index : null} disabled={disabled} gone={gone} />
         )}
         {q.type === "multi" && (
           <Multi payload={q.payload as ChoicePayload} value={response && "indexes" in response ? response.indexes : []}
@@ -109,8 +116,8 @@ export function QuestionView({ question: q, response, onChange, reveal, disabled
   );
 }
 
-function Choice({ payload, value, onPick, correct, disabled }: {
-  payload: ChoicePayload; value: number | null; onPick: (i: number) => void; correct: number | null; disabled: boolean;
+function Choice({ payload, value, onPick, correct, disabled, gone }: {
+  payload: ChoicePayload; value: number | null; onPick: (i: number) => void; correct: number | null; disabled: boolean; gone?: number[];
 }) {
   return (
     <>
@@ -127,7 +134,7 @@ function Choice({ payload, value, onPick, correct, disabled }: {
           const state = correct == null ? (value === i ? "picked" : "idle")
             : i === correct ? (value === i ? "ok" : "right") : value === i ? "no" : "idle";
           return (
-            <button key={i} type="button" role="radio" aria-checked={value === i} disabled={disabled} onClick={() => onPick(i)} className="v6-opt opt" data-s={state}>
+            <button key={i} type="button" role="radio" aria-checked={value === i} disabled={disabled || (correct == null && gone?.includes(i))} onClick={() => onPick(i)} className={`v6-opt opt${correct == null && gone?.includes(i) ? " v8-gone" : ""}`} data-s={state}>
               <span className="l">{LETTERS[i]}</span>
               <span className="flex-1">{opt}</span>
               {(state === "ok" || state === "right") && <Mark ok />}

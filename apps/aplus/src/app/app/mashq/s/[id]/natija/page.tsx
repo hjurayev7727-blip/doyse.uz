@@ -4,7 +4,6 @@ import { notFound, redirect } from "next/navigation";
 import { z } from "zod";
 import { ReviewList, type ReviewAnswer } from "@/components/question/review-list";
 import { requireUser } from "@/lib/auth";
-import { formatUzs } from "@/lib/payments";
 import { isPracticeMode, scriptOf } from "@/lib/practice";
 import { RefNudge } from "@/components/mini-app/ref-nudge";
 import { fmtDuration, NatijaView } from "./view";
@@ -36,13 +35,12 @@ export default async function PracticeResult({ params, searchParams }: PageProps
   if (!attempt.finished_at) redirect(`/app/mashq/s/${id}`);
 
   const ids = attempt.question_ids.map(Number);
-  const [{ data: answers }, { data: topic }, { data: premium }, { data: cheapest }, { data: qtopics }] = await Promise.all([
+  const [{ data: answers }, { data: topic }, { data: premium }, { data: qtopics }] = await Promise.all([
     supabase.from("attempt_answers").select("question_id, response, is_correct").eq("attempt_id", id).returns<ReviewAnswer[]>(),
     attempt.topic_id
       ? supabase.from("topics").select("slug, title").eq("id", attempt.topic_id).maybeSingle<{ slug: string; title: string }>()
       : Promise.resolve({ data: null }),
     supabase.rpc("is_premium"),
-    supabase.from("plans").select("price_uzs").eq("is_active", true).is("offer_until", null).order("price_uzs").limit(1).maybeSingle<{ price_uzs: number }>(),
     // v6g «Mavzular bo'yicha»: savol → mavzu
     supabase.from("questions").select("id, topic_id").in("id", ids).returns<{ id: number; topic_id: number | null }[]>(),
   ]);
@@ -70,6 +68,7 @@ export default async function PracticeResult({ params, searchParams }: PageProps
     <NatijaView d={{
       firstName: profile.full_name.split(" ")[0] || "", title: topic?.title ?? MODE_TITLE[attempt.mode] ?? "Mashq",
       pct, correct, total, duration: fmtDuration(attempt.started_at, attempt.finished_at), topics, topicSlug: topic?.slug ?? null, mode: attempt.mode,
+      lenta: ids.map((q) => (okById.has(q) ? okById.get(q)! : null)),
     }}>
     <div className="mt-6 space-y-5">
       {trialStarted && attempt.label === "diagnostic" && (
@@ -90,7 +89,7 @@ export default async function PracticeResult({ params, searchParams }: PageProps
             ? `Diagnostika: ${total - correct} ta xato — imtihongacha shaxsiy reja Premium’da`
             : correct < total ? `${total - correct} ta xato — zaif mavzularni Premium bilan yoping` : "Zo‘r natija — Premium bilan cheksiz davom eting"}</p>
           <p className="mt-1 text-sm text-mute">Cheksiz aqlli mashq, barcha 10 variant va blits.</p>
-          <p className="mt-2 text-sm font-extrabold text-navy dark:text-gold-text">{cheapest ? `${formatUzs(cheapest.price_uzs)} dan · ` : ""}Premium →</p>
+          <p className="mt-2 text-sm font-extrabold text-navy dark:text-gold-text">DOYSE Premium →</p>
         </Link>
       )}
 

@@ -231,8 +231,20 @@ html[data-s="2"] .P .gate{border-bottom-width:0;box-shadow:var(--p-sh)}
 .P .plan2[aria-pressed="true"]{border-color:var(--p-gold3);background:var(--p-brand-l)}
 @media (prefers-reduced-motion:no-preference){
   html:not(.lite) .P .cal i.td,html:not(.lite) .P .node .here{animation:p8pl 1.4s ease-in-out infinite}@keyframes p8pl{50%{transform:scale(1.1)}}
-  html:not(.lite) .P .stamp{animation:p8st .45s cubic-bezier(.3,1.6,.5,1) both .2s}@keyframes p8st{from{transform:rotate(-14deg) scale(2.4);opacity:0}}
   html:not(.lite) .P .room.on .board{animation:p8gl 1.6s ease-in-out infinite}@keyframes p8gl{50%{box-shadow:0 0 0 3px #F0483C,0 0 34px 10px rgba(240,72,60,.35)}}
   html:not(.lite) .P .idc .in{transition:transform .6s}
 }
 .P .path .me svg{width:100%;height:100%}
+/* v8: savol ish varag'ida (QuestionView paper) va 50/50 olib tashlagan variant */
+.v8-paper{background:#FFFDF6;color:#1B1A17;border-radius:6px 6px 16px 16px;padding:12px 13px 14px;box-shadow:0 1px 0 #E6DCC4,0 8px 18px -12px rgba(0,0,0,.35);
+  background-image:repeating-linear-gradient(transparent 0 25px,#F0E6CF 25px 26px);border-top:4px solid #F5B400;margin-top:8px}
+.v8-paper .hd2{display:flex;justify-content:space-between;gap:8px;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#8A6410}
+.v8-paper h2{margin-top:6px!important}
+.v8-gone{opacity:.25;text-decoration:line-through}
+.v8-qpath{flex:1;display:flex;align-items:center;gap:3px;min-width:0}
+.v8-qpath i{flex:1;height:10px;border-radius:5px;background:#F1ECDF}
+.v8-qpath i.ok{background:#2FB866}.v8-qpath i.no{background:#F0483C}.v8-qpath i.cu{background:#1B1A17;height:14px}
+.v8-jk{display:flex;gap:8px;margin-top:12px}
+.v8-jk button{flex:1;display:flex;align-items:center;justify-content:center;gap:5px;font-weight:800;font-size:13px;padding:8px;border-radius:12px;background:#fff;border:1.5px dashed #B9770E;color:#1B1A17}
+.v8-jk button[disabled]{opacity:.4;border-style:solid}
+.v8-hint{margin-top:10px;font-size:13px;font-weight:800;background:#FFF1C2;color:#1B1A17;border-radius:12px;padding:7px 10px}

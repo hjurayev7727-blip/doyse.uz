@@ -5,9 +5,8 @@ import { initialResponse, isComplete, QuestionView } from "@/components/question
 import type { SubmitResult } from "@/lib/practice";
 import type { ClientQuestion, Response } from "@/lib/questions";
 import { ReportButton } from "@/components/question/report-button";
-import { answerQuestion, finishPractice } from "../../actions";
+import { answerQuestion, finishPractice, jokerFifty, jokerSource } from "../../actions";
 import { AiPanel } from "./ai-panel";
-import { BookOpen } from "lucide-react";
 import { Alobek } from "@/components/v6/alobek";
 import { I } from "@/components/v6/ui";
 import { haptic } from "@/lib/haptic";
@@ -53,6 +52,12 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
   const [result, setResult] = useState<SubmitResult | null>(demo?.result ?? null);
   // Ketma-ket to'g'ri javoblar (kombo): 5/10/15 da qo'shimcha kuchli tebranish (TOKENS.md, haptik)
   const [combo, setCombo] = useState(demo?.combo ?? 0);
+  // v8: nuqtali yo'l uchun har savol natijasi; jokerlar (urinishda bir martadan)
+  const [outcome, setOutcome] = useState<Record<number, boolean>>({});
+  const [gone, setGone] = useState<Record<number, number[]>>({});
+  const [hint, setHint] = useState<Record<number, string>>({});
+  const [used50, setUsed50] = useState(false);
+  const [usedM, setUsedM] = useState(false);
   const [pending, startTransition] = useTransition();
   const shownAt = useRef(0);
   // Sekin internet: javob 10 soniyadan ko'p kutilsa — ogohlantirish
@@ -106,6 +111,7 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
       setResult(r);
       if (r.ok) {
         setDone((d) => new Set(d).add(q.id));
+        setOutcome((o) => ({ ...o, [q.id]: r.correct }));
         if (r.correct) {
           const c = combo + 1;
           setCombo(c);
@@ -197,7 +203,11 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
     <div className="A sec-tay mx-auto max-w-2xl" data-live>
       <div className="qtop">
         <Link href="/app/mashq" className="x" aria-label={`${topicTitle} — chiqish`}><I id="close" /></Link>
-        <div className="bar" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}><i style={{ width: `${progress}%` }} /></div>
+        {questions.length <= 30 ? (
+          <div className="v8-qpath" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}>
+            {questions.map((x, i) => <i key={x.id} className={i === pos && !(x.id in outcome) ? "cu" : x.id in outcome ? (outcome[x.id] ? "ok" : "no") : ""} />)}
+          </div>
+        ) : <div className="bar" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}><i style={{ width: `${progress}%` }} /></div>}
         <span className={`streak ${combo ? "" : "off"}`} aria-label={`${combo} tasi ketma-ket to'g'ri`}><I id={combo ? "flame" : "flame-off"} />{combo}</span>
       </div>
       <div className="mb-1 flex flex-wrap items-center">
@@ -211,8 +221,18 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
 
       {/* Bosilgan zahoti: tanlangan javob «tekshirilmoqda» to'lqini bilan; to'g'ri/xato — faqat server javobidan */}
       <div className={pending ? "q-pending" : undefined}>
-        <QuestionView question={q} response={response} onChange={setResponse} reveal={ok ? ok.answer : null} disabled={locked} />
+        <QuestionView question={q} response={response} onChange={setResponse} reveal={ok ? ok.answer : null} disabled={locked}
+          paper={`Ish varag‘i · № ${Math.min(pos + 1, questions.length)}`} gone={gone[q.id]} />
       </div>
+      {hint[q.id] && !ok && <p className="v8-hint">📖 Modda: {hint[q.id]}</p>}
+      {!ok && !timedOut && !dars && !secondsPerQuestion && !demo && (
+        <div className="v8-jk">
+          <button type="button" disabled={used50 || pending || !["single", "fill_blank", "case"].includes(q.type)}
+            onClick={() => startTransition(async () => { const g = await jokerFifty(attemptId, q.id); if (g.length) { setUsed50(true); setGone((x) => ({ ...x, [q.id]: g })); if (response && "index" in response && g.includes(response.index)) setResponse(null); } })}>✂️ 50/50</button>
+          <button type="button" disabled={usedM || pending}
+            onClick={() => startTransition(async () => { const h = await jokerSource(attemptId, q.id); if (h) { setUsedM(true); setHint((x) => ({ ...x, [q.id]: h })); } })}>📖 Modda</button>
+        </div>
+      )}
 
       {result && !result.ok && result.reason === "limit" && <><PremiumNudge kind="limit" /><LimitCard onFinish={() => startTransition(() => finishPractice(attemptId))} /></>}
       {result && !result.ok && result.reason !== "limit" && (
@@ -246,7 +266,7 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
             <small>
               {!ok.correct && "Savol xatolar ro‘yxatiga qo‘shildi"}
               {!ok.correct && ok.sourceNote && " · "}
-              {ok.sourceNote && <><BookOpen size={12} className="mr-1 inline align-[-1px]" aria-hidden />{ok.sourceNote}</>}
+              {ok.sourceNote && <>📚 Manba: {ok.sourceNote}</>}
             </small>
             {ok.limit != null && ok.usedToday >= ok.limit - 3 && (
               <p className="warn">Bugungi bepul limitdan {ok.usedToday}/{ok.limit} ishlatildi.</p>
@@ -280,7 +300,7 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
 function LimitCard({ onFinish }: { onFinish: () => void }) {
   return (
     <div className="mt-5 overflow-hidden rounded-[18px] border-2 border-gold/70 bg-gold-soft p-4">
-      <p className="text-[17px] font-extrabold">Bugungi 10 ta bepul savol tugadi</p>
+      <p className="text-[17px] font-extrabold">Bugungi bepul savollar tugadi</p>
       <p className="mt-1 text-sm">Imtihonga tayyorlanayotganlar kuniga 40–60 savol yechadi. Premium bilan to‘xtamasdan davom eting:</p>
       <ul className="mt-2 space-y-0.5 text-sm font-semibold">
         <li>✓ Cheksiz aqlli mashq — zaif mavzularingizdan</li>
@@ -288,10 +308,10 @@ function LimitCard({ onFinish }: { onFinish: () => void }) {
         <li>✓ Har javobga izoh va qonun moddasi</li>
       </ul>
       <div className="mt-3 flex flex-wrap gap-2">
-        <Link href="/app/premium" className="btn gold flex-1" style={{ height: 50, fontSize: 15 }}>Premium — 49 000 so‘mdan</Link>
+        <Link href="/app/premium" className="btn gold flex-1" style={{ height: 50, fontSize: 15 }}>Premium — DOYSE obunasi</Link>
         <button type="button" onClick={onFinish} className="btn-ghost">Natijani ko&apos;rish</button>
       </div>
-      <p className="mt-2 text-xs text-mute">Yoki ertaga yana 10 ta bepul savol · kunlik test har kuni bepul</p>
+      <p className="mt-2 text-xs text-mute">Yoki ertaga yana bepul savollar · kunlik test har kuni bepul</p>
     </div>
   );
 }
