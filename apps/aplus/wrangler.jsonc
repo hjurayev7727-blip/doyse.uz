@@ -10,6 +10,7 @@
   // sinov: ALOHIDA sinov bazasi (Supabase aplus-sinov), cron/bot/Payme yo'q, internetga ochiq emas — faqat doyse-admin-sinov Service Binding orqali
   "env": {
     "preview": { "name": "aplus-preview", "triggers": { "crons": [] } },
-    "sinov": { "name": "aplus-sinov", "workers_dev": false, "triggers": { "crons": [] } }
+    // TELEGRAM_BOT_TOKEN — SOXTA (serverEnv() formatni talab qiladi): sinovdan hech kimga Telegram xabari ketmaydi
+    "sinov": { "name": "aplus-sinov", "workers_dev": false, "triggers": { "crons": [] }, "vars": { "TELEGRAM_BOT_TOKEN": "0:sinov-soxta-token" } }
   }
 }
