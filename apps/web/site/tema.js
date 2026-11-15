@@ -1,12 +1,5 @@
-// Tema sahifa chizilishidan oldin qo'yiladi (yorug' temada qora ekran chaqnamasin). <head> da sinxron, CSP: script-src 'self'.
-(() => {
-  let s = null;
-  try { s = localStorage.getItem('dy_theme'); } catch { /* xotira yopiq */ }
-  if (s !== 'light' && (s !== null || matchMedia('(prefers-color-scheme: dark)').matches)) return;
-  document.documentElement.dataset.theme = 'light';
-  const m = document.querySelector('meta[name=theme-color]');
-  if (m) m.content = '#FFFBF2';
-})();
+// 15.11 kech (egasi, v3): faqat YORUG' tema (iOS 26 shisha) — chizilishdan oldin qo'yiladi; eski dy_theme e'tiborsiz.
+document.documentElement.dataset.theme = 'light';
 
 // 12.11 (egasi): telefonda ham saytning o'zi — /talaba ga yo'naltirish yo'q.
 // Telegram ichida ochilsa: initData (SDK yoki URL hash tgWebAppData) → tg_init; ustoz.js uni web.login.init bilan sayt sessiyasiga aylantiradi.

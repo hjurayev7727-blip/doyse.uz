@@ -27,9 +27,9 @@ export function topicIcon(title: string): TopicIcon {
 // Liga darajalari (TOKENS.md): --s1 asos, --s2 hoshiya, --s3 ichki
 export const TIERS = [
   { key: "bronza", name: "Bronza", s: ["#E3A06A", "#9C5A26", "#F4CDA9"] },
-  { key: "kumush", name: "Kumush", s: ["#C9D3E6", "#8D9AB5", "#E9EEF7"] },
+  { key: "kumush", name: "Kumush", s: ["#D4D2CE", "#9E998F", "#EEEEEC"] },
   { key: "oltin", name: "Oltin", s: ["#FFC94D", "#D9921A", "#FFE7A3"] },
-  { key: "aplus", name: "A+ ligasi", s: ["#1F5BFF", "#002C86", "#00EAFC"] },
+  { key: "aplus", name: "A+ ligasi", s: ["#706C62", "#373530", "#00EAFC"] },
 ] as const;
 export type TierKey = (typeof TIERS)[number]["key"];
 
@@ -42,5 +42,5 @@ export function Shield({ tier, className = "shield" }: { tier: TierKey; classNam
   );
 }
 
-const AV = ["#E5394B", "#0E9460", "#E8590C", "#7048E8", "#0B7285", "#5C6B8A", "#C2255C", "#1C4ED8", "#8F3B0A", "#2B8A3E"];
+const AV = ["#E5394B", "#0E9460", "#E8590C", "#6D685E", "#6C675E", "#6F6A61", "#C2255C", "#605B53", "#8F3B0A", "#2B8A3E"];
 export const avatarColor = (s: string) => AV[[...s].reduce((a, c) => a + c.charCodeAt(0), 0) % AV.length];

@@ -23,13 +23,13 @@ export function Welcome({ q, examAt, action }: { q: WelcomeQuestion; examAt: str
 
   const ok = picked === q.correct;
   return (
-    <div className="onb fixed inset-0 z-40 overflow-x-hidden overflow-y-auto bg-[#081830] text-[#EEF2FA]">
+    <div className="onb fixed inset-0 z-40 overflow-x-hidden overflow-y-auto bg-[#191816] text-[#F2F2F0]">
       <div className="onb-mesh" style={page === 2 ? { animationDelay: "-6s" } : undefined} />
       <div className="relative mx-auto flex min-h-full max-w-md flex-col px-6 pt-[max(20px,env(safe-area-inset-top))] pb-[max(24px,env(safe-area-inset-bottom))]">
         <div className="flex items-center justify-between">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/logo/logo-toq.png" alt="A+ Huquq" width={374} height={120} className="h-8 w-auto" />
-          <span className="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-[15px] text-[#C9D4EA] backdrop-blur">
+          <span className="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-[15px] text-[#D5D3CF] backdrop-blur">
             {page === 1 ? <>Imtihongacha <b className="font-bold text-gold-2 tabular-nums">{left}</b></> : "Namuna savol"}
           </span>
         </div>
@@ -48,7 +48,7 @@ export function Welcome({ q, examAt, action }: { q: WelcomeQuestion; examAt: str
               <h1 className="text-[34px] leading-[1.05] font-black tracking-tight text-white">
                 Milliy sertifikatda<br /><em className="onb-foil not-italic">A+ olasiz</em>
               </h1>
-              <p className="mt-3 mb-6 text-[15px] leading-relaxed text-[#C9D4EA]">7 daqiqalik diagnostika — darajangiz va shaxsiy reja. Bepul.</p>
+              <p className="mt-3 mb-6 text-[15px] leading-relaxed text-[#D5D3CF]">7 daqiqalik diagnostika — darajangiz va shaxsiy reja. Bepul.</p>
               <button type="button" onClick={() => setPage(2)} className="onb-cta">Darajamni bilish</button>
             </div>
           </>
@@ -57,7 +57,7 @@ export function Welcome({ q, examAt, action }: { q: WelcomeQuestion; examAt: str
             <div className="mt-8">
               <p className="text-[15px] font-extrabold tracking-[.1em] text-gold-2 uppercase">Hoziroq sinab ko‘ring</p>
               <p className="mt-3 font-serif text-[20px] leading-snug text-white">{q.stem}</p>
-              <p className="mt-2 mb-5 text-[15px] text-[#9FB0CC]">📚 {q.source}</p>
+              <p className="mt-2 mb-5 text-[15px] text-[#B2AFA7]">📚 {q.source}</p>
               {q.options.map((o, i) => {
                 const state = picked === null ? "" : i === q.correct ? "ok" : i === picked ? "no" : "";
                 return (
@@ -71,10 +71,10 @@ export function Welcome({ q, examAt, action }: { q: WelcomeQuestion; examAt: str
             {picked !== null && (
               <form action={action} className="onb-rise">
                 <p className="text-base font-extrabold text-white">{ok ? "To‘g‘ri! Yaxshi boshlanish." : "Bu savolda ko‘pchilik adashadi."}</p>
-                <p className="mt-1 mb-4 text-[15px] leading-relaxed text-[#C9D4EA]">{q.explanation}</p>
+                <p className="mt-1 mb-4 text-[15px] leading-relaxed text-[#D5D3CF]">{q.explanation}</p>
                 <button type="button" onClick={() => { haptic.tap(); const a = (window as unknown as { Telegram?: { WebApp?: { openTelegramLink?: (u: string) => void } } }).Telegram?.WebApp; if (a?.openTelegramLink) a.openTelegramLink("https://t.me/huquq_juraev"); else window.open("https://t.me/huquq_juraev", "_blank"); }}
-                  className="mb-3 flex w-full items-center gap-3 rounded-2xl border border-[#5BB8E8]/40 bg-[#229ED9]/15 px-4 py-3 text-left">
-                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#229ED9] text-lg">✈️</span>
+                  className="mb-3 flex w-full items-center gap-3 rounded-2xl border border-[#B2AEA6]/40 bg-[#99948A]/15 px-4 py-3 text-left">
+                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#99948A] text-lg">✈️</span>
                   <span className="text-[15px] leading-snug"><b className="block text-white">Kanalimizga a’zo bo‘ling</b>Har kuni kazus va e’lonlar · +3 kun Premium</span>
                 </button>
                 <button className="onb-cta">Diagnostikani boshlash · 12 savol</button>

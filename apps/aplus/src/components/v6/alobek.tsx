@@ -2,7 +2,7 @@
 // (img ichida animatsiya ishlamaydi). Tana `#v6-al-body` — V6Sprite ichida.
 export type Mood = "normal" | "joy" | "sad" | "wink" | "wow" | "proud";
 
-const B = "#0D3FCB";
+const B = "#534F48";
 const legs = (
   <>
     <path d="M78 174v14M122 174v14" fill="none" stroke={B} strokeWidth="6" strokeLinecap="round" />
@@ -45,7 +45,7 @@ const whites = (
 );
 const pup = (x: number, y: number) => (
   <g className="pup">
-    <circle cx={x} cy={y} r="7" fill="#001633" />
+    <circle cx={x} cy={y} r="7" fill="#171614" />
     <circle cx={x + 2.4} cy={y - 2.6} r="2.4" fill="#fff" />
   </g>
 );
@@ -55,7 +55,7 @@ const eyes = (dx = 0, dy = 0, onlyLeft = false) => (
     {!onlyLeft && <g className="eye r">{pup(120 + dx, 80 + dy)}</g>}
   </g>
 );
-const winkR = <path d="M110 81q8 6 16 0" fill="none" stroke="#001633" strokeWidth="4.5" strokeLinecap="round" />;
+const winkR = <path d="M110 81q8 6 16 0" fill="none" stroke="#171614" strokeWidth="4.5" strokeLinecap="round" />;
 const glasses = (
   <>
     <circle cx="82" cy="78" r="15" fill="none" stroke="#E0A23A" strokeWidth="5" />
@@ -65,12 +65,12 @@ const glasses = (
     <circle cx="134" cy="96" r="6" fill="#FF8FB1" opacity=".55" />
   </>
 );
-const smile = (d: string) => <path d={d} fill="none" stroke="#001633" strokeWidth="4" strokeLinecap="round" />;
+const smile = (d: string) => <path d={d} fill="none" stroke="#171614" strokeWidth="4" strokeLinecap="round" />;
 const happyEyes = (
   <>
-    <path d="M73.5 82.5Q82 70 90.5 82.5" fill="none" stroke="#001633" strokeWidth="4.5" strokeLinecap="round" />
-    <path d="M109.5 82.5Q118 70 126.5 82.5" fill="none" stroke="#001633" strokeWidth="4.5" strokeLinecap="round" />
-    <path fill="#001633" d="M91.95 100Q100 116.7 108.05 100z" />
+    <path d="M73.5 82.5Q82 70 90.5 82.5" fill="none" stroke="#171614" strokeWidth="4.5" strokeLinecap="round" />
+    <path d="M109.5 82.5Q118 70 126.5 82.5" fill="none" stroke="#171614" strokeWidth="4.5" strokeLinecap="round" />
+    <path fill="#171614" d="M91.95 100Q100 116.7 108.05 100z" />
     <ellipse cx="100" cy="108.65" rx="3.5" ry="2.24" fill="#FF8FB1" />
   </>
 );
@@ -78,10 +78,10 @@ const happyEyes = (
 const PARTS: Record<Mood, React.ReactNode> = {
   normal: <>{armDown}{wave}<use href="#v6-al-body" />{whites}{eyes()}{smile("M93 102Q100 108.3 107 102")}</>,
   wow: <>{armDown}{point}<use href="#v6-al-body" />{whites}{eyes(1, 1)}{smile("M90 100Q100 112 110 100")}
-    <path d="M72 62q9-6 18-2M128 62q-9-6-18-2" fill="none" stroke="#001633" strokeWidth="3.4" strokeLinecap="round" /></>,
+    <path d="M72 62q9-6 18-2M128 62q-9-6-18-2" fill="none" stroke="#171614" strokeWidth="3.4" strokeLinecap="round" /></>,
   joy: <>{armsUp}<use href="#v6-al-body" />{whites}{happyEyes}</>,
   sad: <>{armDown}{wave}<use href="#v6-al-body" />{whites}{eyes(-3, 1.5)}
-    <path d="M71 61l17-4M129 61l-17-4" stroke="#001633" strokeWidth="3.6" strokeLinecap="round" />{smile("M93 104q7 5 14 0")}</>,
+    <path d="M71 61l17-4M129 61l-17-4" stroke="#171614" strokeWidth="3.6" strokeLinecap="round" />{smile("M93 104q7 5 14 0")}</>,
   wink: <>{armDown}{point}<use href="#v6-al-body" />{whites}{eyes(0, 0, true)}{winkR}{smile("M91 100Q100 111 109 100")}</>,
   proud: <>{armsUp}<use href="#v6-al-body" />{whites}{eyes(0, 0, true)}{winkR}{smile("M91 100Q100 111 109 100")}</>,
 };

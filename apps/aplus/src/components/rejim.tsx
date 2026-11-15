@@ -5,7 +5,7 @@ import { useEffect } from "react";
 
 export type ModeKey = "talaba" | "ustoz" | "admin";
 export const MODE_STYLE: Record<ModeKey, { label: string; color: string; soft: string; text: string; home: string }> = {
-  talaba: { label: "Talaba", color: "#0b1f3a", soft: "#e8eef7", text: "#0b1f3a", home: "/app?rejim=talaba" },
+  talaba: { label: "Talaba", color: "#201f1c", soft: "#eeedec", text: "#201f1c", home: "/app?rejim=talaba" },
   ustoz: { label: "Ustoz", color: "#0f8f7e", soft: "#e2f5f1", text: "#0b6b5f", home: "/ustoz" },
   admin: { label: "Admin", color: "#c9a227", soft: "#f8efd2", text: "#8a6a10", home: "/admin" },
 };

@@ -9,12 +9,12 @@ export type News = {
   color: NewsColor; carousel: boolean; startsAt: string; unread: boolean;
 };
 export const TAG_LABEL: Record<NewsTag, string> = { yangilik: "Yangilik", musobaqa: "Musobaqa", aksiya: "Aksiya", hamkor: "Hamkor" };
-export const COLORS: Record<NewsColor, string> = { gold: "#FFC94D", blue: "#1F5BFF", green: "#12B76A", purple: "#7048E8", red: "#E5394B", navy: "#0A1A3A" };
+export const COLORS: Record<NewsColor, string> = { gold: "#FFC94D", blue: "#706C62", green: "#12B76A", purple: "#6D685E", red: "#E5394B", navy: "#1C1B19" };
 
 /** Hamkor Mini App'lar — faqat Telegram ichida (startapp), sayt havolasi emas */
 export const PARTNERS = [
-  { key: "doyse", logo: "D", bg: "#0A1A3A", title: "DOYSE", text: "Seminar va quiz platformasi — guruh bilan o‘ynab o‘rganing", action: "tg:doyse_uz_bot?startapp=src_aplus" },
-  { key: "ilmiy", logo: "IA", bg: "#3B2A8C", title: "Ilmiy agent", text: "Ilmiy maqola yozish yordamchisi", action: "tg:ilmiyagentbot?startapp=src_aplus" },
+  { key: "doyse", logo: "D", bg: "#1C1B19", title: "DOYSE", text: "Seminar va quiz platformasi — guruh bilan o‘ynab o‘rganing", action: "tg:doyse_uz_bot?startapp=src_aplus" },
+  { key: "ilmiy", logo: "IA", bg: "#3E3C36", title: "Ilmiy agent", text: "Ilmiy maqola yozish yordamchisi", action: "tg:ilmiyagentbot?startapp=src_aplus" },
 ] as const;
 
 /** Amal → ilova ichidagi yo'l yoki Telegram Mini App havolasi */

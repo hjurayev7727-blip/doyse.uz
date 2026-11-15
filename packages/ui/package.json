@@ -1,1 +1,1 @@
-{ "name": "@doyse/ui", "version": "0.0.0", "private": true, "files": ["tokens.css"], "exports": { "./tokens.css": "./tokens.css" } }
+{"name": "@doyse/ui", "version": "0.0.0", "private": true, "files": ["tokens.css", "glass.css", "glass.js"], "exports": {"./tokens.css": "./tokens.css", "./glass.css": "./glass.css", "./glass.js": "./glass.js"}}

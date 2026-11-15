@@ -9,8 +9,8 @@ export type AnnValues = {
 };
 const TAGS = [["yangilik", "Yangilik"], ["musobaqa", "Musobaqa"], ["aksiya", "Aksiya"], ["hamkor", "Hamkor"]] as const;
 const SW: Record<string, [string, string, string]> = {
-  gold: ["#FFC94D", "#D9921A", "#4A2C00"], blue: ["#1F5BFF", "#002C86", "#fff"], green: ["#12B76A", "#0A7F49", "#fff"],
-  purple: ["#7048E8", "#4C2BB5", "#fff"], red: ["#E5394B", "#B02232", "#fff"], navy: ["#0A1A3A", "#000A1F", "#fff"],
+  gold: ["#FFC94D", "#D9921A", "#4A2C00"], blue: ["#706C62", "#373530", "#fff"], green: ["#12B76A", "#0A7F49", "#fff"],
+  purple: ["#6D685E", "#4C4842", "#fff"], red: ["#E5394B", "#B02232", "#fff"], navy: ["#1C1B19", "#0B0A09", "#fff"],
 };
 
 export function AnnForm({ v, error }: { v: AnnValues; error?: string | null }) {

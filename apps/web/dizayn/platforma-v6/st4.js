@@ -68,7 +68,7 @@ function pf4(){if(!WHO&&!V._wl8){V._wl8=1;whoLoad()}if(typeof apLoad==='function
  h+=`<h3 class="sl4">Natijalar</h3><div class="pr4">${row4('#/reyting','Haftalik reyting',ME.place?`${ME.place}-o‘rin`:'Bu hafta to‘plagan XP bo‘yicha')}${R.length?R.slice(0,5).map(([g,m])=>row4(`#/o/${g.id}`,esc(g.title),esc((FANS[g.fan]||[''])[0]),`<em class="sc4">${m.ok}/${m.n}</em>`)).join(''):''}</div>`;
  h+=`<h3 class="sl4">Premium</h3><div class="pr4">${ME.premium?row4(MINI_PREM,'Premium faol','A+ va barcha fanlar ochiq'):row4('#/narx','Bepul tarif','Premium: chuqur o‘qish, to‘liq video, simulyatsiya')}</div>`;
  if(ME.staff)h+=`<h3 class="sl4">Ustoz vositalari</h3><div class="pr4">${row4('#/ustoz','Seminar va sinflar','Doska, pult, jurnal')}${row4('#/creator','Mashqlarim','Yaratish va statistika')}</div>`;
- h+=`<h3 class="sl4">Sozlamalar</h3><div class="pr4"><div class="pr4r"><span><b>Tema</b></span><span class="th4">${THM19.map(([k,n])=>`<button data-thm="${k}" aria-pressed="${thmNow19()===k}">${n}</button>`).join('')}</span></div>`+
+ h+=`<h3 class="sl4">Sozlamalar</h3><div class="pr4"><i data-lg-tg></i>`+
   `${row4('https://t.me/doyse_uz_bot/app','Telegram ilovasi','Profil va natijalar bir xil')}<button class="pr4r px4" data-logout><span><b>Chiqish</b></span></button></div>`;
  return `<div class="v3 kz3 pp4">${h}<p class="nt3 lg4"><a href="/maxfiylik">Maxfiylik siyosati</a> · <a href="/shartlar">Foydalanish shartlari</a> · <button class="lk3b" data-ck4>Cookie sozlamalari</button></p></div>`}
 V.profil=()=>guest?loginNeed():ptabs19('profil')+pf4();

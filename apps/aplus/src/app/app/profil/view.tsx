@@ -20,7 +20,7 @@ export type ProfilData = {
   settings: { href: string; icon: IconId; bg: string; fg: string; label: string; value?: string }[];
 };
 
-const HEX = [["#FFE3E6", "#E5394B"], ["#FF8A3D", "#C2530A"], ["#00D7EA", "#0097A8"], ["#FFF4CC", "#D9921A"], ["#E3EBFF", "#1F5BFF"], ["#DDF7EA", "#0E9460"]];
+const HEX = [["#FFE3E6", "#E5394B"], ["#FF8A3D", "#C2530A"], ["#00D7EA", "#8E887D"], ["#FFF4CC", "#D9921A"], ["#ECEBE9", "#706C62"], ["#DDF7EA", "#0E9460"]];
 
 /** Olti burchakli nishon (v6g «hex»); olinmagani — kulrang qulf */
 export function Hex({ code, i, earned, size = 44 }: { code: string; i: number; earned: boolean; size?: number }) {

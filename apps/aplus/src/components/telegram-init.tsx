@@ -43,7 +43,7 @@ const cssVar = (name: string) => getComputedStyle(document.documentElement).getP
  * sarlavha, fon va pastki panel ranglari A+ tokenlariga (--card / --bg) moslanadi.
  */
 function syncTheme(app: TgApp) {
-  const scheme = app.colorScheme === "dark" ? "dark" : "light";
+  const scheme = "light" as const;   // 15.11 (egasi): faqat yorug' tema (Telegram qorong'i bo'lsa ham)
   document.documentElement.dataset.theme = scheme;
   requestAnimationFrame(() => {
     const c = chromeColors(scheme, cssVar);

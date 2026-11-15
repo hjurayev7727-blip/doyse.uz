@@ -8,7 +8,7 @@
 .tc5 small{font:600 13px var(--sans);color:var(--c-muted)}
 .rv5{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:32px;border-radius:24px;background:#FECACA;color:#141414}
 .rv5 em{font:900 96px/1 var(--sans);font-style:normal;letter-spacing:-.04em}.rv5 p{margin:0 0 10px;font:500 17px var(--sans)}
-.lg5{display:grid;grid-template-columns:1fr 1.4fr;gap:20px;padding:24px;border-radius:24px;background:#BFDBFE;color:#141414;margin-bottom:18px}
+.lg5{display:grid;grid-template-columns:1fr 1.4fr;gap:20px;padding:24px;border-radius:24px;background:#DAD8D4;color:#141414;margin-bottom:18px}
 .lg5 h2{font:900 40px/1 var(--sans);margin:6px 0}.lg5 ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
 .lg5 li,.rk5 li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 12px;border-radius:12px}
 .lg5 li.me{background:#141414;color:#fff}

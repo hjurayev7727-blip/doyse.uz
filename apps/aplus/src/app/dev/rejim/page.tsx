@@ -164,7 +164,7 @@ function TalabaDarsInner() {
 function Admin() {
   return (
     <Shell mode="admin" tab={0}>
-      <section className="rounded-[22px] p-5" style={{ background: `linear-gradient(135deg, #c9a227, #e2c15a)`, color: "#0b1f3a" }}>
+      <section className="rounded-[22px] p-5" style={{ background: `linear-gradient(135deg, #c9a227, #e2c15a)`, color: "#201f1c" }}>
         <p className="text-[11px] font-bold tracking-[.14em] uppercase">Admin · Bugun</p>
         <div className="mt-2 grid grid-cols-3 gap-2 text-center">
           {[["2", "chek kutmoqda"], ["1", "shikoyat"], ["3", "guruh"]].map(([n, l]) => <div key={l} className="rounded-xl bg-white/40 py-2"><b className="block text-xl">{n}</b><small>{l}</small></div>)}

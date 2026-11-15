@@ -2,8 +2,8 @@
    Holat: live.state (mode 'chain'); qoidalar: src/zanjir.mjs; o'yinchi tomoni: oyin3core.js live3 (window.O3S.live); chizmalar: oyin4art.js.
    Ekran faqat bosqich (ph:st) o'zgarganda qayta quriladi; o'yin paytida ustunlar va reyting joyida yangilanadi (animatsiya uzilmaydi). */
 const ZJ = { key: '', mute: 0, end: 0, rk: {}, rk0: {}, st: {}, seen: new Set() };
-const ZTC = [['Ayblov', '#E5484D'], ['Himoya', '#3B82F6'], ['Yashil', '#10B981'], ['Binafsha', '#A855F7']];
-const ZPC = ['#F5B400', '#E5484D', '#3B82F6', '#10B981', '#A855F7', '#F97316', '#06B6D4', '#EC4899', '#84CC16', '#6366F1', '#14B8A6', '#F43F5E'];
+const ZTC = [['Ayblov', '#E5484D'], ['Himoya', '#D9D4CB'], ['Yashil', '#10B981'], ['Binafsha', '#F28B9C']];
+const ZPC = ['#F5B400', '#E5484D', '#D9D4CB', '#10B981', '#F28B9C', '#F97316', '#F5C451', '#EC4899', '#84CC16', '#7C776C', '#1DB884', '#F43F5E'];
 const ZI = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
 let zjAC;
 // ovoz faqat doskada (12-poll), o'chirish tugmasi bilan

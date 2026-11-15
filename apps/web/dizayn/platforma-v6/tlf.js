@@ -8,7 +8,7 @@
 {
 const A = window.O3Art, I = (d, s = 22) => ic2(d, s);
 const LITE = matchMedia('(prefers-reduced-motion:reduce)').matches || (navigator.deviceMemory || 8) <= 2;   // kuchsiz qurilmada harakat yengil (oyin3core LITE bilan bir xil)
-const TC = ['#F5B400', '#4C8DFF', '#3CC47C', '#FF6B6B', '#A78BFA', '#FF9F45'], TN = ['Advokatlar', 'Prokurorlar', 'Sudyalar', 'Tergovchilar', 'Notariuslar', 'Ekspertlar'];
+const TC = ['#F5B400', '#1F1F1F', '#3CC47C', '#FF6B6B', '#A19C93', '#FF9F45'], TN = ['Advokatlar', 'Prokurorlar', 'Sudyalar', 'Tergovchilar', 'Notariuslar', 'Ekspertlar'];
 const JUDGE = 'Sud raisi';   // ismdan Doysecha buyumi tanlanadi — shu ismda hakam qalpogʻi
 const IC = { play: '<path d="M7 4l13 8-13 8z" fill="currentColor"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>', fs: '<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>',
   snd: '<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 010 7"/>', mute: '<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9l5 6M21 9l-5 6"/>',
@@ -140,7 +140,7 @@ function gEnd() { clearInterval(tk); const r = S.teams.map((_, i) => i).sort((a,
 /* ----- soʻrovnoma: ikki variant — tarozi, koʻp variant — ustunlar ----- */
 function pR() { const V = G.v, max = Math.max(1, ...V), two = V.length === 2, tilt = clamp((V[1] - V[0]) * 4, -16, 16);
   show('Soʻrovnoma', `<div class="tlf-gm tlf-gm1"><div class="tlf-doc tlf-qc"><span class="tlf-clip"></span><p class="tlf-qt">${esc(P.qt) || 'Qoʻl koʻtaring — ustoz sanaydi'}</p>
-    ${two ? `<div class="tlf-scl"><i class="tlf-post"></i><i class="tlf-beam2" style="--t:${tilt}deg"></i>${[0, 1].map(i => `<span class="tlf-pan2" style="--c:${TC[i]};--x:${i ? 1 : -1};--dy:${(i ? 1 : -1) * Math.round(Math.sin(tilt * Math.PI / 180) * 170)}px"><svg viewBox="0 0 110 56" aria-hidden="true"><path d="M55 3L10 54M55 3l45 51" stroke="#0B1B3A" stroke-width="3" fill="none"/></svg><b>${V[i]}</b><small>${esc(G.o[i])}</small></span>`).join('')}</div>` : ''}
+    ${two ? `<div class="tlf-scl"><i class="tlf-post"></i><i class="tlf-beam2" style="--t:${tilt}deg"></i>${[0, 1].map(i => `<span class="tlf-pan2" style="--c:${TC[i]};--x:${i ? 1 : -1};--dy:${(i ? 1 : -1) * Math.round(Math.sin(tilt * Math.PI / 180) * 170)}px"><svg viewBox="0 0 110 56" aria-hidden="true"><path d="M55 3L10 54M55 3l45 51" stroke="#1D1C19" stroke-width="3" fill="none"/></svg><b>${V[i]}</b><small>${esc(G.o[i])}</small></span>`).join('')}</div>` : ''}
     <div class="tlf-polls">${G.o.map((o, i) => `<div class="tlf-pl" style="--c:${TC[i]}"><span class="tlf-pil tlf-pbig"><i style="--h0:${V[i] / max * 100}%;--h:${V[i] / max * 100}%"></i></span><b class="tlf-pn">${V[i]}</b><p>${esc(o)}</p>
       <div>${B('wh sm', `${act('pv', `${i}|-1`)} aria-label="Ayirish"`, '−')}${B('sm', `${act('pv', `${i}|1`)} aria-label="Qoʻshish"`, '+')}</div></div>`).join('')}</div>
     <div class="tlf-nx"><span class="tlf-mu">Jami: ${V.reduce((a, b) => a + b, 0)} ovoz</span><span class="tlf-sp"></span>${B('wh', act('open', 'game'), 'Yangi savol')}</div></div>${bench('')}</div>`, pR, 'court'); }
@@ -155,10 +155,10 @@ function zR() { const W2 = G.w, max = Math.max(1, ...W2.map(x => x.n));
 /* ----- ism gʻildiragi ----- */
 function wOpen() { Object.assign(W, { pool: [...S.names], last: '', rot: 0, busy: false }); wR(); }
 function wSvg() { const n = W.pool.length, a = 2 * Math.PI / n, pt = (t, r) => [100 + r * Math.sin(t), 100 - r * Math.cos(t)];
-  if (n === 1) return `<circle cx="100" cy="100" r="96" fill="${TC[0]}" stroke="#0B1B3A" stroke-width="2"/><text x="100" y="60" text-anchor="middle" font-size="12" font-weight="800">${esc(W.pool[0])}</text>`;
+  if (n === 1) return `<circle cx="100" cy="100" r="96" fill="${TC[0]}" stroke="#1D1C19" stroke-width="2"/><text x="100" y="60" text-anchor="middle" font-size="12" font-weight="800">${esc(W.pool[0])}</text>`;
   return W.pool.map((nm, i) => { const [x1, y1] = pt(i * a, 96), [x2, y2] = pt((i + 1) * a, 96), d = (i + 0.5) * a * 180 / Math.PI;
-    return `<path d="M100 100L${x1} ${y1}A96 96 0 0 1 ${x2} ${y2}Z" fill="${TC[i % 6]}" stroke="#0B1B3A" stroke-width="1.5"/><text transform="rotate(${d - 90} 100 100)" x="188" y="103.5" text-anchor="end" font-size="${n > 24 ? 5 : n > 12 ? 8 : 11}" font-weight="800" fill="#0B1B3A">${esc(String(nm).slice(0, 16))}</text>`; }).join(''); }
-function wR() { show('Ism gʻildiragi', `<div class="tlf-whl"><div class="tlf-wb"><span class="tlf-pin"></span><svg class="tlf-wl" id="tlf-wl" viewBox="0 0 200 200" style="transform:rotate(${W.rot}deg)">${wSvg()}<circle cx="100" cy="100" r="15" fill="#F5B400" stroke="#0B1B3A" stroke-width="3"/></svg></div>
+    return `<path d="M100 100L${x1} ${y1}A96 96 0 0 1 ${x2} ${y2}Z" fill="${TC[i % 6]}" stroke="#1D1C19" stroke-width="1.5"/><text transform="rotate(${d - 90} 100 100)" x="188" y="103.5" text-anchor="end" font-size="${n > 24 ? 5 : n > 12 ? 8 : 11}" font-weight="800" fill="#1D1C19">${esc(String(nm).slice(0, 16))}</text>`; }).join(''); }
+function wR() { show('Ism gʻildiragi', `<div class="tlf-whl"><div class="tlf-wb"><span class="tlf-pin"></span><svg class="tlf-wl" id="tlf-wl" viewBox="0 0 200 200" style="transform:rotate(${W.rot}deg)">${wSvg()}<circle cx="100" cy="100" r="15" fill="#F5B400" stroke="#1D1C19" stroke-width="3"/></svg></div>
     <div class="tlf-wr"><div class="tlf-call"><span class="tlf-jud">${judge(W.last ? 'golib' : 'oylayapti', 86)}</span><div class="tlf-doc tlf-pick"><small>Hakam chaqiradi</small><b id="tlf-pick">${esc(W.last) || 'Kim javob beradi?'}</b></div></div>
       ${B('lg', act('spin'), `${I(IC.wheel)}Aylantirish`)}<div>${seg('norep', W.norep, [[1, 'Takrorlanmasin'], [0, 'Takrorlansin']])}</div><span class="tlf-chip">Gʻildirakda ${W.pool.length} ta ism</span></div></div>`, wR); }
 function wSpin() { if (W.busy) return; if (!W.pool.length) { W.pool = [...S.names]; W.rot = 0; wR(); }
@@ -230,7 +230,7 @@ document.addEventListener('keydown', e => { if (!G || box().hidden) return; cons
 window.addEventListener('hashchange', () => { if (!box().hidden) close(); });
 
 /* ----- kirish nuqtalari (studiya.js): bosh sahifa kartalari va guruh xonasi tugmalari ----- */
-const CARD = [['game', 'play', '#F5B400', 'Telefonsiz oʻyin', 'Sud zali: 2–6 jamoa, test, ochiq javob, soʻrovnoma'], ['wheel', 'wheel', '#A78BFA', 'Ism gʻildiragi', 'Hakam kimni chaqiradi?'], ['grp', 'grp', '#4C8DFF', 'Guruhlarga boʻlish', 'Bir bosishda teng jamoalar'],
+const CARD = [['game', 'play', '#F5B400', 'Telefonsiz oʻyin', 'Sud zali: 2–6 jamoa, test, ochiq javob, soʻrovnoma'], ['wheel', 'wheel', '#A19C93', 'Ism gʻildiragi', 'Hakam kimni chaqiradi?'], ['grp', 'grp', '#1F1F1F', 'Guruhlarga boʻlish', 'Bir bosishda teng jamoalar'],
   ['timer', 'clock', '#FF9F45', 'Taymer va ball', 'Sud soati, jamoa bali'], ['att', 'check', '#3CC47C', 'Davomat', 'Talaba ismini oʻzi bosadi']];
 window.TLF = {
   tiles: () => `<div class="tlf-tiles">${CARD.map(([t, ic, c, h, p]) => `<button class="stu-card stu-hv tlf-tl1" ${act('open', t)}><span class="tlf-i" style="--c:${c}">${I(IC[ic], 28)}</span><b>${h}</b><small>${p}</small></button>`).join('')}</div>`,

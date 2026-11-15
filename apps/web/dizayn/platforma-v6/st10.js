@@ -48,7 +48,7 @@ V.ekspert=a=>{const h=_ek10(a),L=AKD[akQ()]?.kurslar;if(!L)return ld10('Amaliy k
 function pf10(){if(!WHO&&!V._wl8){V._wl8=1;whoLoad()}if(typeof apLoad==='function'&&!AP)apLoad();
  const r=rankOf(ME.xp||0),nx=RANKS[RANKS.indexOf(r)+1],role=WHO?.admin?'Admin':ME.staff?'Ustoz':'Talaba',R=Object.keys(MYRES).map(id=>[BY[id],MYRES[id]]).filter(x=>x[0]).slice(0,4),F=fans7();   // 14.11: fan tanlash yo'q — hamma ochiq fan
  const top=top10(esc(ME.name||'Foydalanuvchi'),`${role}${AP?.profile_no?` · ID ${hjno(AP.profile_no)}`:''}${ME.premium?' · Premium faol':' · Bepul tarif'}`,`${esc(r[1])}${nx?`. Keyingi unvongacha ${fmt2(nx[3]-(ME.xp||0))} XP`:''}`,'<a class="bn3 bp3" href="#/reyting">Reytingni ko‘ramiz</a>',
-  `<b>Tema</b><span class="th4 fl10">${THM19.map(([k,n])=>`<button data-thm="${k}" aria-pressed="${thmNow19()===k}">${n}</button>`).join('')}</span>`);
+  '<i data-lg-tg></i>');
  return pg10('pf10',top,
   sec9('kor','Ko‘rsatkichlaringiz',cg10([c10('div','',`${ME.streak||0} kun`,'Seriya'),c10('div','',`${fmt2(ME.xp||0)} XP`,'Tajriba'),c10('div','',fmt2(ME.coin||0),'Coin'),c10('a','href="#/reyting"',ME.place?`${ME.place}-o‘rin`:'—','Haftalik reyting')]))+
   sec9('fan','Fanlar',F.length?`<div class="fg8">${F.map(fanCard8).join('')}</div>`:cg10([c10('a','href="#/fanlar"','Fanlar','Hamma fan ochiq')]))+

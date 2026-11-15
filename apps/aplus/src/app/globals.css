@@ -9,11 +9,11 @@
  */
 :root {
   /* A+ v6g «O'yin» — dizayn/v6g/TOKENS.md. Eski nomlar saqlangan, qiymatlar yangi. */
-  --navy: #1f5bff;  --navy-2: #0e3fc0;  --navy-3: #002c86;
+  --navy: #706c62;  --navy-2: #504d46;  --navy-3: #373530;
   --gold: #ffc94d;  --gold-2: #f6c163;  --gold-soft: #fff4cc;
-  --graf: var(--navy);  --graf-2: #002c86;  --graf-3: var(--navy-3);
-  --cyan: #1f5bff;  --cyan-2: #1747d6;  --cyan-soft: #e3ebff;  --cyan-line: #9db8ff;
-  --accent: #00eafc;  --on-navy: #eaf1ff;
+  --graf: var(--navy);  --graf-2: #373530;  --graf-3: var(--navy-3);
+  --cyan: #706c62;  --cyan-2: #5b574f;  --cyan-soft: #ecebe9;  --cyan-line: #bcb9b2;
+  --accent: #00eafc;  --on-navy: #f1f1ef;
   --ok: #0a7549;  --ok-soft: #e2f6ec;  --ok-fill: #19c37d;  --ok-edge: #0e9460;
   --ok-btn: #0e9460;  --ok-btn-edge: #0a6b45;  --ok-ink: #053d27;
   --ok-sheet: #d7f5e5;  --ok-sheet-ink: #145a3c;  --ok-sheet-mute: #2c7255;
@@ -26,20 +26,20 @@
   --t1: #ffe3e6;  --t1-edge: #ffb9c0;  --t1-ink: #9e1b2b;
   --t2: #ffebd6;  --t2-edge: #ffc994;  --t2-ink: #8a3d00;
   --t3: #fff4cc;  --t3-edge: #f6d772;  --t3-ink: #6e5100;
-  --bg: #ffffff;  --card: #ffffff;  --ink: #0a1a3a;  --mute: #55617e;  --hint: #6b7790;
-  --line: #e3e9f5;  --line-2: #cbd5e8;
-  --skel: #edf1f8;  --skel-hi: #f8fafd;  --tg-link: #1f5bff;
+  --bg: #ffffff;  --card: #ffffff;  --ink: #1c1b19;  --mute: #656158;  --hint: #7c766b;
+  --line: #eae9e6;  --line-2: #d6d4d0;
+  --skel: #f1f1ef;  --skel-hi: #f8fafd;  --tg-link: #706c62;
   --heading: var(--ink);
-  --shadow: 0 12px 24px -18px rgba(10, 26, 58, .38);  --hi: inset 0 1px 0 rgba(255, 255, 255, .9);
+  --shadow: 0 12px 24px -18px rgba(28,27,25, .38);  --hi: inset 0 1px 0 rgba(255, 255, 255, .9);
   color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --navy: #2a63f0;  --navy-2: #1b4bc4;  --navy-3: #173c9e;
-    --gold-soft: #352f15;  --graf-2: #0f171f;
-    --cyan: #9dbbff;  --cyan-2: #9dbbff;  --cyan-soft: #1e3358;  --cyan-line: #3d64b8;
-    --on-navy: #e3ecff;
+    --navy: #736e64;  --navy-2: #59554e;  --navy-3: #47443e;
+    --gold-soft: #352f15;  --graf-2: #171614;
+    --cyan: #bebbb5;  --cyan-2: #bebbb5;  --cyan-soft: #35332e;  --cyan-line: #6b675d;
+    --on-navy: #ececea;
     --ok: #4fe0a2;  --ok-soft: #123327;  --ok-fill: #22cc86;  --ok-edge: #0f8a57;
     --ok-btn: #13a36a;  --ok-btn-edge: #0b6a45;  --ok-ink: #03301e;
     --ok-sheet: #13301f;  --ok-sheet-ink: #bff0d8;  --ok-sheet-mute: #7fc4a3;
@@ -52,18 +52,18 @@
     --t1: #3a1d25;  --t1-edge: #5e2733;  --t1-ink: #ffb3bc;
     --t2: #3a2818;  --t2-edge: #5e3d1d;  --t2-ink: #ffc994;
     --t3: #352f15;  --t3-edge: #5a4c1c;  --t3-ink: #f6d772;
-    --bg: #17212b;  --card: #1e2a36;  --ink: #f2f6fb;  --mute: #94a6bc;  --hint: #8093a8;
-    --line: #2a3a4b;  --line-2: #0f171f;
-    --skel: #223040;  --skel-hi: #2b3b4d;  --tg-link: #6ab3f3;
+    --bg: #21201d;  --card: #2b2925;  --ink: #f2f6fb;  --mute: #a8a49b;  --hint: #969186;
+    --line: #3b3833;  --line-2: #171614;
+    --skel: #312f2a;  --skel-hi: #3c3934;  --tg-link: #b1ada5;
     --shadow: 0 12px 24px -16px rgba(0, 0, 0, .7);  --hi: inset 0 1px 0 rgba(255, 255, 255, .04);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --navy: #2a63f0;  --navy-2: #1b4bc4;  --navy-3: #173c9e;
-  --gold-soft: #352f15;  --graf-2: #0f171f;
-  --cyan: #9dbbff;  --cyan-2: #9dbbff;  --cyan-soft: #1e3358;  --cyan-line: #3d64b8;
-  --on-navy: #e3ecff;
+  --navy: #736e64;  --navy-2: #59554e;  --navy-3: #47443e;
+  --gold-soft: #352f15;  --graf-2: #171614;
+  --cyan: #bebbb5;  --cyan-2: #bebbb5;  --cyan-soft: #35332e;  --cyan-line: #6b675d;
+  --on-navy: #ececea;
   --ok: #4fe0a2;  --ok-soft: #123327;  --ok-fill: #22cc86;  --ok-edge: #0f8a57;
   --ok-btn: #13a36a;  --ok-btn-edge: #0b6a45;  --ok-ink: #03301e;
   --ok-sheet: #13301f;  --ok-sheet-ink: #bff0d8;  --ok-sheet-mute: #7fc4a3;
@@ -76,9 +76,9 @@
   --t1: #3a1d25;  --t1-edge: #5e2733;  --t1-ink: #ffb3bc;
   --t2: #3a2818;  --t2-edge: #5e3d1d;  --t2-ink: #ffc994;
   --t3: #352f15;  --t3-edge: #5a4c1c;  --t3-ink: #f6d772;
-  --bg: #17212b;  --card: #1e2a36;  --ink: #f2f6fb;  --mute: #94a6bc;  --hint: #8093a8;
-  --line: #2a3a4b;  --line-2: #0f171f;
-  --skel: #223040;  --skel-hi: #2b3b4d;  --tg-link: #6ab3f3;
+  --bg: #21201d;  --card: #2b2925;  --ink: #f2f6fb;  --mute: #a8a49b;  --hint: #969186;
+  --line: #3b3833;  --line-2: #171614;
+  --skel: #312f2a;  --skel-hi: #3c3934;  --tg-link: #b1ada5;
   --shadow: 0 12px 24px -16px rgba(0, 0, 0, .7);  --hi: inset 0 1px 0 rgba(255, 255, 255, .04);
   color-scheme: dark;
 }
@@ -148,16 +148,16 @@ body {
 }
 
 @utility bg-hero {
-  background: linear-gradient(160deg, #1f5bff 0%, #0e3fc0 100%);
+  background: linear-gradient(160deg, #706c62 0%, #504d46 100%);
 }
 @utility bg-accent {
-  background: linear-gradient(160deg, #1f5bff, #0e3fc0);
+  background: linear-gradient(160deg, #706c62, #504d46);
 }
 @utility bg-foil {
   background: linear-gradient(135deg, #8c6a1e 0%, #e8cc77 32%, #b8902f 52%, #f5e3a2 72%, #9e7b2b 100%);
 }
 @utility bg-royal {
-  background: radial-gradient(120% 120% at 100% 0%, #3d74ff 0%, transparent 55%), linear-gradient(160deg, #1f5bff, #002c86);
+  background: radial-gradient(120% 120% at 100% 0%, #837d72 0%, transparent 55%), linear-gradient(160deg, #706c62, #373530);
 }
 @utility chip-icon {
   @apply grid h-10 w-10 shrink-0 place-items-center rounded-[11px] bg-gold-soft text-gold-text;
@@ -167,14 +167,14 @@ body {
 }
 
 @utility card {
-  @apply rounded-[18px] border border-line bg-card p-5 shadow-[0_1px_2px_rgba(11,31,58,.04),0_8px_24px_-16px_rgba(11,31,58,.18)];
+  @apply rounded-[18px] border border-line bg-card p-5 shadow-[0_1px_2px_rgba(32,31,28,.04),0_8px_24px_-16px_rgba(32,31,28,.18)];
 }
 @utility btn {
   @apply inline-flex items-center justify-center gap-2 rounded-[14px] px-5 py-3.5 text-[15px] font-semibold
     tracking-tight transition duration-150 active:scale-[.985] disabled:opacity-50;
 }
 @utility btn-primary {
-  @apply btn bg-accent text-white shadow-[0_10px_24px_-14px_rgba(0,44,134,.9)] hover:brightness-110;
+  @apply btn bg-accent text-white shadow-[0_10px_24px_-14px_rgba(55,53,48,.9)] hover:brightness-110;
 }
 @utility btn-gold {
   @apply btn bg-gold-grad text-gold-ink shadow-[0_10px_24px_-14px_rgba(217,146,26,.9)] hover:brightness-105;
@@ -208,15 +208,15 @@ button[aria-busy="true"]::after {
 
 /* Mashq: javob yuborilgach, server javobigacha tanlangan variant(lar) yumshoq «nafas oladi» */
 .q-pending [aria-checked="true"] { animation: q-wait .9s ease-in-out infinite alternate; }
-@keyframes q-wait { to { transform: scale(.985); box-shadow: 0 0 0 6px rgb(31 91 255 / .25); } }
+@keyframes q-wait { to { transform: scale(.985); box-shadow: 0 0 0 6px rgba(112,108,98 / .25); } }
 @media (prefers-reduced-motion: reduce) { .q-pending [aria-checked="true"] { animation: none; } }
 
 /* Tanishtiruv (2 sahifa) — dizayn/miniapp-v4/kirish.html */
 .onb { --foil: linear-gradient(110deg, #8c6a1e 0%, #e8cc77 30%, #fff1bf 45%, #b8902f 60%, #f5e3a2 80%, #9e7b2b 100%); font-variant-numeric: tabular-nums; }
 .onb-mesh { position: fixed; inset: -40%; opacity: .85; filter: blur(30px); animation: onb-drift 14s ease-in-out infinite alternate;
-  background: radial-gradient(35% 30% at 30% 30%, #2e5bd0 0%, transparent 60%), radial-gradient(30% 30% at 75% 25%, #6a3fd1 0%, transparent 60%), radial-gradient(40% 35% at 60% 75%, #0f3c8c 0%, transparent 65%); }
+  background: radial-gradient(35% 30% at 30% 30%, #68635a 0%, transparent 60%), radial-gradient(30% 30% at 75% 25%, #625e55 0%, transparent 60%), radial-gradient(40% 35% at 60% 75%, #43403b 0%, transparent 65%); }
 @keyframes onb-drift { to { transform: translate(8%, -6%) rotate(20deg); } }
-.onb-qc { position: absolute; left: 50%; top: 50%; width: 200px; height: 132px; margin: -66px 0 0 -100px; border-radius: 16px; background: #fff; color: #0e2340; padding: 13px; box-shadow: 0 20px 40px rgba(0,0,0,.35); animation: onb-float 6s ease-in-out infinite; }
+.onb-qc { position: absolute; left: 50%; top: 50%; width: 200px; height: 132px; margin: -66px 0 0 -100px; border-radius: 16px; background: #fff; color: #242320; padding: 13px; box-shadow: 0 20px 40px rgba(0,0,0,.35); animation: onb-float 6s ease-in-out infinite; }
 .onb-qc p { font-family: var(--font-playfair), Georgia, serif; font-size: 13px; line-height: 1.35; margin-bottom: 8px; }
 .onb-qc i { display: block; height: 9px; border-radius: 5px; background: #edf0f5; margin-bottom: 6px; }
 .onb-qc i.g { background: #cde8da; width: 70%; }
@@ -233,12 +233,12 @@ button[aria-busy="true"]::after {
 @keyframes onb-shine { to { background-position: -200% 0; } }
 .onb-cta { display: block; width: 100%; text-align: center; border-radius: 15px; padding: 15px; font-weight: 800; font-size: 15.5px; color: #1a1405; background: var(--foil); background-size: 200% 100%; animation: onb-shine 3.5s linear infinite; box-shadow: 0 10px 24px rgba(197,150,52,.35); }
 .onb-cta small { display: block; font-size: 11.5px; font-weight: 600; opacity: .75; margin-top: 1px; }
-.onb-op { display: flex; width: 100%; gap: 11px; align-items: center; text-align: left; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); border-radius: 14px; padding: 12px; margin-bottom: 8px; font-size: 14px; color: #eef2fa; backdrop-filter: blur(6px); transition: .2s; }
+.onb-op { display: flex; width: 100%; gap: 11px; align-items: center; text-align: left; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); border-radius: 14px; padding: 12px; margin-bottom: 8px; font-size: 14px; color: #f2f2f0; backdrop-filter: blur(6px); transition: .2s; }
 .onb-op .onb-c { width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.5); display: grid; place-items: center; font-size: 11px; font-weight: 800; flex: none; }
 .onb-op.ok { background: rgba(47,170,110,.22); border-color: #47c08a; } .onb-op.ok .onb-c { background: #47c08a; border-color: #47c08a; }
 .onb-op.no { background: rgba(220,70,90,.2); border-color: #e06878; } .onb-op.no .onb-c { background: #e06878; border-color: #e06878; }
-.onb-pill { flex: 1; text-align: center; font-size: 12.5px; font-weight: 700; padding: 9px 0; border-radius: 11px; border: 1px solid rgba(255,255,255,.2); color: #eef2fa; }
-.onb-pill.on { background: #fff; color: #0e2340; border-color: #fff; }
+.onb-pill { flex: 1; text-align: center; font-size: 12.5px; font-weight: 700; padding: 9px 0; border-radius: 11px; border: 1px solid rgba(255,255,255,.2); color: #f2f2f0; }
+.onb-pill.on { background: #fff; color: #242320; border-color: #fff; }
 .onb-pill.gold { background: #e5c46e; color: #1a1405; border-color: #e5c46e; }
 .onb-emblem { position: relative; z-index: 2; width: min(62vw, 250px); height: auto; filter: drop-shadow(0 18px 30px rgba(0,0,0,.45)); animation: onb-stamp2 1.1s .3s cubic-bezier(.2, 1.5, .4, 1) both, onb-hover 6s 1.6s ease-in-out infinite; }
 @keyframes onb-stamp2 { from { transform: scale(2.2) rotate(-18deg); opacity: 0; } to { transform: scale(1) rotate(0); opacity: 1; } }

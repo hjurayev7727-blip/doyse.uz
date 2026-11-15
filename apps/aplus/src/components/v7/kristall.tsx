@@ -109,7 +109,7 @@ const FAC = (
     <polygon points="0,0 46,0 18,44" fill="rgba(255,255,255,.05)" />
     <polygon points="46,0 100,0 100,26 64,38" fill="rgba(255,255,255,.035)" />
     <polygon points="18,44 64,38 100,26 100,70 40,100 0,100 0,62" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.07)" strokeWidth=".3" />
-    <polygon points="64,38 100,70 40,100" fill="rgba(154,223,255,.035)" />
+    <polygon points="64,38 100,70 40,100" fill="rgba(215,213,209,.035)" />
   </svg>
 );
 
@@ -121,7 +121,7 @@ export function Crown({ className = "crw" }: { className?: string }) {
       </defs>
       <path d="M3 18.5 4.8 6l6.7 5.6L16 2l4.5 9.6L27.2 6 29 18.5z" fill="url(#ypcg)" stroke="#5A3A05" strokeWidth="1.5" strokeLinejoin="round" />
       <rect x="3" y="18.5" width="26" height="4" rx="1.6" fill="url(#ypcg)" stroke="#5A3A05" strokeWidth="1.4" />
-      <circle cx="16" cy="12.5" r="2" fill="#8B5CF6" /><circle cx="8" cy="14" r="1.2" fill="#22D3EE" /><circle cx="24" cy="14" r="1.2" fill="#2EE6A8" />
+      <circle cx="16" cy="12.5" r="2" fill="#807B6F" /><circle cx="8" cy="14" r="1.2" fill="#C3C0BA" /><circle cx="24" cy="14" r="1.2" fill="#2EE6A8" />
     </svg>
   );
 }
@@ -130,7 +130,7 @@ export function Crown({ className = "crw" }: { className?: string }) {
 export function CrownBadge() {
   return (
     <span className="ycb" role="img" aria-label="Premium a’zo" title="Premium a’zo">
-      <svg viewBox="0 0 32 24" aria-hidden><path d="M3 18.5 4.8 6l6.7 5.6L16 2l4.5 9.6L27.2 6 29 18.5zM3 19.5h26V23H3z" fill="#0A1033" /></svg>
+      <svg viewBox="0 0 32 24" aria-hidden><path d="M3 18.5 4.8 6l6.7 5.6L16 2l4.5 9.6L27.2 6 29 18.5zM3 19.5h26V23H3z" fill="#141312" /></svg>
     </span>
   );
 }
@@ -153,7 +153,7 @@ const ICONS: Record<string, ReactNode> = {
 };
 const Pic = ({ n }: { n: keyof typeof ICONS }) => (
   <svg className="ypi" viewBox="0 0 24 24" aria-hidden>
-    <defs><linearGradient id="ypag" gradientUnits="userSpaceOnUse" x1="2" y1="2" x2="22" y2="22"><stop offset="0" stopColor="#7CF5D0" /><stop offset=".5" stopColor="#9ADFFF" /><stop offset="1" stopColor="#C9B8FF" /></linearGradient></defs>
+    <defs><linearGradient id="ypag" gradientUnits="userSpaceOnUse" x1="2" y1="2" x2="22" y2="22"><stop offset="0" stopColor="#7CF5D0" /><stop offset=".5" stopColor="#D7D5D1" /><stop offset="1" stopColor="#C5C2BC" /></linearGradient></defs>
     {ICONS[n]}
   </svg>
 );

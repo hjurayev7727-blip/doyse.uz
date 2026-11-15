@@ -7,24 +7,24 @@ const dhDay=()=>tkDay();
 const dhMs=ms=>(ms/1000).toFixed(1).replace('.',',')+' s';
 const dhOpenTxt=()=>{const o=(DHH&&DHH.open)||[];const N=((DHH&&DHH.topics)||[]).length||15;return o.length&&o.length<N?o.map(t=>+t.slice(1)).join(', ')+'-mavzulardan':N+' mavzudan aralash'};
 /* 09.10 kech: arena fanlari reestri (src/arena.mjs bilan bir xil) — nom, belgi, ranglar; talaba guruhidan */
-const AR_C={DHN:{lab:'DHN-1',s:'DHN',n:'Davlat va huquq nazariyasi',ic:'🏛',c:['#0E9F9A','#0369A1','#075E6B']},XOH:{lab:'XOH-1',s:'XOH',n:'Xalqaro ommaviy huquq',ic:'🌐',c:['#06B6D4','#2563EB','#1E40AF']},KH:{lab:'KH-1',s:'KH',n:'Konstitutsiyaviy huquq',ic:'🇺🇿',c:['#A855F7','#BE185D','#86198F']},FH:{lab:'FH-1',s:'FH',n:'Fuqarolik huquqi',ic:'📜',c:['#3B82F6','#1D4ED8','#1E3A8A']},MOL:{lab:'MOL-1',s:'Moliya',n:'Moliya huquqi',ic:'💰',c:['#10B981','#047857','#065F46']},MUL:{lab:'MUL-1',s:'Mulk',n:'Mulk huquqi',ic:'🏠',c:['#84CC16','#3F6212','#365314']},MH:{lab:'MH-1',s:'Mehnat',n:'Mehnat huquqi',ic:'👷',c:['#F97316','#C2410C','#9A3412']}};
+const AR_C={DHN:{lab:'DHN-1',s:'DHN',n:'Davlat va huquq nazariyasi',ic:'🏛',c:['#12A27A','#68635A','#59554D']},XOH:{lab:'XOH-1',s:'XOH',n:'Xalqaro ommaviy huquq',ic:'🌐',c:['#F5C451','#726D63','#4E4B44']},KH:{lab:'KH-1',s:'KH',n:'Konstitutsiyaviy huquq',ic:'🇺🇿',c:['#F28B9C','#BE185D','#86198F']},FH:{lab:'FH-1',s:'FH',n:'Fuqarolik huquqi',ic:'📜',c:['#D9D4CB','#605C53','#43403A']},MOL:{lab:'MOL-1',s:'Moliya',n:'Moliya huquqi',ic:'💰',c:['#10B981','#047857','#065F46']},MUL:{lab:'MUL-1',s:'Mulk',n:'Mulk huquqi',ic:'🏠',c:['#84CC16','#3F6212','#365314']},MH:{lab:'MH-1',s:'Mehnat',n:'Mehnat huquqi',ic:'👷',c:['#F97316','#C2410C','#9A3412']}};
 const grN=()=>ME&&ME.sgr?ME.sgr+'-guruh':'';   /* v31: faqat seminar guruhi (arena fani guruhsiz) */
 const ARU=()=>AR_C[(typeof ME!=='undefined'&&ME&&ME.gr)||'']||AR_C.DHN,AI=()=>ARU().ic,AS=()=>ARU().s,AN=()=>ARU().n;
 function arColors(){const c=ARU().c,r=document.documentElement.style;r.setProperty('--dh',c[0]);r.setProperty('--dh2',c[1]);r.setProperty('--dhd',c[2])}
 const dhSrc=s=>s?'<div class="dhSrc">'+String(s).split(' | ').map(x=>'📚 Manba: '+esc(x)).join('<br>')+'</div>':'';
 
 (function(){const st=document.createElement('style');st.textContent=
- ':root{--dh:#0E9F9A;--dh2:#0369A1;--dhd:#075E6B}'+
+ ':root{--dh:#12A27A;--dh2:#68635A;--dhd:#59554D}'+
     '#dhnH .card.dhHero{background:linear-gradient(135deg,var(--dh),var(--dh2))!important;border:0!important;box-shadow:0 5px 0 var(--dhd)!important;color:#fff;cursor:pointer}'+
  '.dhHero .dim{color:rgba(255,255,255,.85)!important}.dhHero .tagA{background:rgba(255,255,255,.2);color:#D7FFFB}'+
  '.dhBtn{background:#fff!important;color:var(--dhd)!important;box-shadow:0 4px 0 rgba(0,0,0,.18)!important;font-weight:900}'+
  '.dhG{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.dhG button{border:0;border-radius:14px;padding:12px 4px;font-weight:800;font-size:12.5px;color:#fff;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px}'+
- '.dhG button span{font-size:22px}.dhG button:nth-child(1){background:#7C5CFF;box-shadow:0 4px 0 #4B32C3}.dhG button:nth-child(2){background:#E5484D;box-shadow:0 4px 0 #A92F33}.dhG button:nth-child(3){background:#F59E0B;box-shadow:0 4px 0 #B45309}'+
+ '.dhG button span{font-size:22px}.dhG button:nth-child(1){background:#7E796E;box-shadow:0 4px 0 #524E47}.dhG button:nth-child(2){background:#E5484D;box-shadow:0 4px 0 #A92F33}.dhG button:nth-child(3){background:#F59E0B;box-shadow:0 4px 0 #B45309}'+
  '.dhT{display:flex;gap:10px;align-items:center;padding:10px 12px;margin:6px 0;cursor:pointer}.dhT .nn{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;background:#E6F7F6;color:var(--dhd);flex:none}'+
- '.dhT .nn.ok{background:var(--dh);color:#fff}.dhT .bb{height:5px;border-radius:5px;background:#E6EAF2;margin-top:5px}.dhT .bb b{display:block;height:5px;border-radius:5px;background:var(--dh)}'+
+ '.dhT .nn.ok{background:var(--dh);color:#fff}.dhT .bb{height:5px;border-radius:5px;background:#EBEAE8;margin-top:5px}.dhT .bb b{display:block;height:5px;border-radius:5px;background:var(--dh)}'+
  '.dhSrc{font-size:12px;color:var(--dhd);margin-top:6px;font-weight:700}'+
  '.dhTN{display:flex;gap:10px;margin-top:12px}.dhTN button{flex:1;padding:16px 0;border-radius:14px;border:0;font-weight:900;font-size:16px;color:#fff;cursor:pointer}'+
- '.dhTN button:first-child{background:#16A34A;box-shadow:0 4px 0 #0F7A36}.dhTN button:last-child{background:#E5484D;box-shadow:0 4px 0 #A92F33}.dhTN button:disabled{opacity:.45}.dhTN button.pick{outline:4px solid #1B1F3B;opacity:1}'+
+ '.dhTN button:first-child{background:#16A34A;box-shadow:0 4px 0 #0F7A36}.dhTN button:last-child{background:#E5484D;box-shadow:0 4px 0 #A92F33}.dhTN button:disabled{opacity:.45}.dhTN button.pick{outline:4px solid #22211E;opacity:1}'+
  '.dhTop{display:flex;justify-content:space-between;padding:7px 4px;border-bottom:1px solid var(--line);font-size:13.5px}.dhTop.me{background:#E6F7F6;border-radius:8px}'+
  '.dhCard{min-height:210px;border-radius:20px;padding:22px 18px;display:flex;flex-direction:column;justify-content:center;text-align:center;cursor:pointer;user-select:none;background:linear-gradient(135deg,var(--dh),var(--dh2));color:#fff;box-shadow:0 6px 0 var(--dhd)}'+
  '.dhCard.back{background:#fff;color:var(--txt);border:2px solid var(--line);box-shadow:0 6px 0 var(--line);text-align:left}'+
@@ -34,7 +34,7 @@ const dhSrc=s=>s?'<div class="dhSrc">'+String(s).split(' | ').map(x=>'📚 Manba
  '.kO{display:flex;gap:10px;align-items:center;width:100%;text-align:left;border:0;border-radius:16px;margin:8px 0;padding:16px;color:#fff;font-weight:800;font-size:16px;line-height:1.35;box-shadow:0 4px 0 rgba(0,0,0,.25);cursor:pointer}.kO span{font-size:20px;flex:none}.kO:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.25)}'+
  'body.dhnU .evB,body.dhnSem .evB{display:none!important}'+
  '.dhSpin{width:38px;height:38px;border-radius:50%;border:4px solid #CDEFEC;border-top-color:var(--dh);margin:22px auto 0;animation:dhsp 1s linear infinite}@keyframes dhsp{to{transform:rotate(360deg)}}'+
- '.dhTimer{height:6px;border-radius:6px;background:#E6EAF2;margin:8px 0}.dhTimer b{display:block;height:6px;border-radius:6px;background:var(--dh);transition:width 1s linear}';
+ '.dhTimer{height:6px;border-radius:6px;background:#EBEAE8;margin:8px 0}.dhTimer b{display:block;height:6px;border-radius:6px;background:var(--dh);transition:width 1s linear}';
  document.head.appendChild(st)})();
 
 /* ---------- DHN bosh sahifasi joyi (v32: yashirin #fanSw va fanSet olib tashlandi — fan almashtirish xt sarlavhasida, v3Fans) ---------- */
@@ -77,7 +77,7 @@ function dhIntro(force){if(!force&&ld('dhB_'+((typeof ME!=='undefined'&&ME&&ME.g
 /* ---------- Sinf Blitsi v3 — KAHOOT uslubi (09.10 poll): savol proyektorda, hamma bir vaqtda; telefon server holatini har ~1.5 s o'qiydi.
    Ekran faqat serverdan keladigan holatdan chiziladi — ilova fonga o'tsa/aloqa uzilsa, qaytganda o'zi davom etadi (qotmaydi). ---------- */
 let KG=null,DHC_ON=0;   // KG: {code, st, off (server soati farqi), tm, ti, fails, ans:{qi,j}, seen:{}}
-const KCOL=[['#E5484D','▲'],['#2563EB','◆'],['#E8A317','●'],['#16A34A','■']];
+const KCOL=[['#E5484D','▲'],['#726D63','◆'],['#E8A317','●'],['#16A34A','■']];
 const kNow=()=>Date.now()+(KG?KG.off:0);
 function kStop(){if(!KG)return;clearTimeout(KG.tm);clearInterval(KG.ti);KG=null}
 function dhCls(code){if(!needId())return;DHC_ON=1;code=String(code||'').toUpperCase();if(DH&&!DH.end){clearInterval(DH.tm);DH.end=1}
@@ -155,7 +155,7 @@ function dhTick(){if(!DH||DH.end)return clearInterval(DH&&DH.tm);if(DH.a[DH.i]!=
 function dhQ(){const q=DH.qs[DH.i];if(!q)return dhEnd();const t=DH_T[DH.m];DH.qt0=Date.now();
  const head='<div style="display:flex;justify-content:space-between;align-items:center" class="dim"><span style="font-size:12px;letter-spacing:1px;font-weight:800">'+AI()+' '+t[0]+' '+(DH.cls?'SINF BLITSI · '+DH.round+'-RAUND':t[1].toUpperCase())+' · '+(DH.i+1)+'/'+DH.qs.length+'</span>'+(DH.qsec?'<b id="dhTm" style="color:var(--dhd);font-size:24px;min-width:34px;text-align:right">'+DH.qsec+'</b>':DH.tmin?'<b id="dhVt" style="color:var(--dhd);font-size:22px;text-align:right">'+dhVFmt(dhVLeft())+'</b>':'')+'</div>'+
   (DH.qsec?'<div class="dhTimer"><b id="dhTb" style="width:100%;transition:width .25s linear"></b></div>':'<div class="dhTimer"><b style="width:'+Math.round(DH.i*100/DH.qs.length)+'%"></b></div>');
- const kz=q.k==='kz'?'<div style="font-size:11.5px;font-weight:900;color:#7C5CFF;letter-spacing:1px">📂 VAZIYAT</div>':q.k==='tn'?'<div style="font-size:11.5px;font-weight:900;color:var(--dhd);letter-spacing:1px">TO‘G‘RIMI?</div>':'';
+ const kz=q.k==='kz'?'<div style="font-size:11.5px;font-weight:900;color:#7E796E;letter-spacing:1px">📂 VAZIYAT</div>':q.k==='tn'?'<div style="font-size:11.5px;font-weight:900;color:var(--dhd);letter-spacing:1px">TO‘G‘RIMI?</div>':'';
  const body=q.k==='tn'?'<div class="dhTN"><button id="do0" onclick="dhAns(0)">✓ To‘g‘ri</button><button id="do1" onclick="dhAns(1)">✗ Noto‘g‘ri</button></div>':
   q.o.map((o,j)=>'<button class="pill notr dhO" id="do'+j+'" onclick="dhAns('+j+')">'+esc(o)+'</button>').join('');
  cSheet(head+kz+'<div class="notr dhQ">'+esc(q.q)+'</div>'+body+'<div id="dhExp"></div>')}
@@ -235,12 +235,12 @@ function dhInstall(){if(dhInstall.d||typeof renderPath!=='function')return;dhIns
  if(isDhnU()){document.body.classList.add('dhnU');arColors()}}
 function dhMashq(){const H=DHH||{},mq=$('mqTools'),pa=$('path');if(!mq||!pa)return;if(!DHH&&!dhLoad.ld)dhLoad();
  const b=(ic,t,fn,c)=>'<button class="mqB" style="background:'+c+';color:#fff;border:0" onclick="'+fn+'"><span>'+ic+'</span>'+t+'</button>';
- mq.innerHTML='<h2 style="margin:8px 0">Tayyorlov · '+AI()+' '+AS()+'</h2><div class="mqG">'+b('⚡','Blits',"dhStart('b')",'#0E9F9A')+b('🧭','Diagnostika',"dhStart('d')",'#7C5CFF')+b('🔁','Xatolar'+(H.mist?' ('+H.mist+')':''),"dhStart('x')",'#E5484D')+b('🃏','Kartochka','dhCardsPick()','#F59E0B')+b('🎓','Imtihon','dhVarSheet()','#1D4ED8')+b('🧠','Aqlli mashq',"dhStart('s')",'#14A38B')+b('⚔️','Duel','duelMenu()','#2563EB')+b('🏆','Musobaqa','contestOpen()','#16A34A')+'</div><div style="text-align:center;margin:6px 0 2px"><span onclick="dhTopSheet()" style="cursor:pointer;font-weight:800;font-size:13px;color:var(--dhd)">⚡ Haftalik Blits TOP-10 ›</span></div>';   /* v30: Duel + Musobaqa (o'z fani banki); Sinf Blitsi — «Dars» tabida */
+ mq.innerHTML='<h2 style="margin:8px 0">Tayyorlov · '+AI()+' '+AS()+'</h2><div class="mqG">'+b('⚡','Blits',"dhStart('b')",'#12A27A')+b('🧭','Diagnostika',"dhStart('d')",'#7E796E')+b('🔁','Xatolar'+(H.mist?' ('+H.mist+')':''),"dhStart('x')",'#E5484D')+b('🃏','Kartochka','dhCardsPick()','#F59E0B')+b('🎓','Imtihon','dhVarSheet()','#605C53')+b('🧠','Aqlli mashq',"dhStart('s')",'#14A38B')+b('⚔️','Duel','duelMenu()','#726D63')+b('🏆','Musobaqa','contestOpen()','#16A34A')+'</div><div style="text-align:center;margin:6px 0 2px"><span onclick="dhTopSheet()" style="cursor:pointer;font-weight:800;font-size:13px;color:var(--dhd)">⚡ Haftalik Blits TOP-10 ›</span></div>';   /* v30: Duel + Musobaqa (o'z fani banki); Sinf Blitsi — «Dars» tabida */
  const op=H.open||[];pa.innerHTML='<h3 class="secH">'+((H.topics||[]).length||15)+' mavzu</h3>'+(H.topics||[]).map((x,i)=>{const p=(H.prog||{})[x.t]||[0,0],acc=p[0]?Math.round(p[1]*100/p[0]):0,isO=!op.length||op.includes(x.t);
   return '<div class="card glass dhT" style="'+(isO?'':'opacity:.55')+'" onclick="dhTopic(\''+x.t+'\')"><div class="nn'+(p[0]>=5&&acc>=80?' ok':'')+'">'+(i+1)+'</div><div style="flex:1;min-width:0"><div style="font-weight:800;font-size:13.5px;line-height:1.3">'+esc(x.n)+'</div><div class="bb"><b style="width:'+acc+'%"></b></div></div><div class="dim" style="font-size:11.5px;white-space:nowrap">'+(p[0]?acc+'%':isO?'<b style="color:var(--dhd)">o‘tilgan</b>':'keyinroq')+'</div></div>'}).join('')}
 function dhTopSheet(){const H=DHH||{};cSheet('<h2 style="margin:0 0 8px">🏆 Haftalik Blits TOP-10</h2><div class="card glass">'+((H.top||[]).length?H.top.map((x,i)=>'<div class="dhTop'+(x.me?' me':'')+'"><span>'+(['🥇','🥈','🥉'][i]||(i+1)+'.')+' '+esc(x.nm)+'</span><b>'+x.s+'/10 · '+dhMs(x.ms)+'</b></div>').join(''):'<div class="dim">Bu hafta hali hech kim o‘ynamadi.</div>')+'</div><button class="btn ghost mt" onclick="closeSheet()">Yopish</button>')}
 /* ---------- ulashish kartasi ---------- */
-function dhShareImg(s,ms){const c=document.createElement('canvas');c.width=c.height=1080;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,1080,1080);g.addColorStop(0,'#0E9F9A');g.addColorStop(1,'#0369A1');x.fillStyle=g;x.fillRect(0,0,1080,1080);
+function dhShareImg(s,ms){const c=document.createElement('canvas');c.width=c.height=1080;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,1080,1080);g.addColorStop(0,'#12A27A');g.addColorStop(1,'#68635A');x.fillStyle=g;x.fillRect(0,0,1080,1080);
  x.fillStyle='rgba(255,255,255,.12)';x.beginPath();x.arc(900,170,260,0,7);x.fill();x.textAlign='center';x.fillStyle='#D7FFFB';x.font='800 46px system-ui,sans-serif';x.fillText(AI()+' '+AS()+' · ⚡ BLITS',540,190);
  x.fillStyle='#fff';x.font='900 300px system-ui,sans-serif';x.fillText(s+'/10',540,560);x.font='800 72px system-ui,sans-serif';x.fillText('⏱ '+dhMs(ms),540,690);
  const nm=String((ME&&ME.name)||'').trim().split(/\s+/);x.font='700 50px system-ui,sans-serif';x.fillStyle='rgba(255,255,255,.9)';x.fillText((nm[1]||nm[0]||'')+' · '+AN(),540,800);

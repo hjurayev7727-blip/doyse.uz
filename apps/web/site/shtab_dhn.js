@@ -7,7 +7,7 @@ const dvC=p=>p==null?'var(--dim)':p>=80?'#3ddc97':p>=55?'#e8b84b':'#ff6b7a';
 const DV_COLS=[['name','Talaba',x=>x.name],['n','Yechgan',x=>x.n],['acc','Aniqlik',x=>x.acc??-1],['done','Mavzu ✓',x=>x.done],['level','Diagnostika',x=>x.dpct??-1],['mist','Xatolar',x=>x.mist],['bs','Blits (hafta)',x=>x.bs==null?-1:x.bs*1e6-(x.bms||0)]];
 
 async function renderDhn(el){el=el||$('dhn');DV.el=el;if(!DV.gr||!GROUPS.includes(DV.gr))DV.gr=GROUPS[0];
- el.innerHTML='<style>#dhn .dvHero{background:linear-gradient(135deg,#0E9F9A,#0369A1)!important;border:0!important;color:#fff!important;box-shadow:0 5px 0 #075E6B!important}#dhn .dvHero *{color:#fff}#dhn .dvHero .btn{background:#fff!important;color:#075E6B!important;box-shadow:0 4px 0 rgba(0,0,0,.2)!important}</style>'+
+ el.innerHTML='<style>#dhn .dvHero{background:linear-gradient(135deg,#12A27A,#68635A)!important;border:0!important;color:#fff!important;box-shadow:0 5px 0 #59554D!important}#dhn .dvHero *{color:#fff}#dhn .dvHero .btn{background:#fff!important;color:#59554D!important;box-shadow:0 4px 0 rgba(0,0,0,.2)!important}</style>'+
   '<div class="glass card dvHero" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">'+
   '<div style="flex:1;min-width:240px"><div style="font-size:12px;letter-spacing:2px;font-weight:800;opacity:.85">DAVLAT VA HUQUQ NAZARIYASI</div><h2 style="margin:4px 0;color:#fff">🏛 DHN</h2>'+
   '<div style="font-size:13.5px;opacity:.9">450 savol · 15 mavzu · 150 kartochka. Talabalar DOYSE ilovasida «🏛 DHN» ni tanlaydi.</div></div>'+
@@ -36,7 +36,7 @@ async function dvClsOpen(code){let r;try{r=await adm({a:'dhn.cls.res',code,all:1
   L.map((x,i)=>'<tr style="border-top:1px solid var(--line)"><td style="padding:7px 4px">'+(['🥇','🥈','🥉'][i]||i+1)+'</td><td><b>'+esc(x.nm)+'</b></td><td>'+esc(x.gr)+'</td>'+r.all.map(g=>'<td>'+(x.g[g.g]?'<b style="color:'+dvC(x.g[g.g].s*100/g.n)+'">'+x.g[g.g].s+'</b>/'+g.n:'<span class="dim">—</span>')+'</td>').join('')+'<td><b>'+tot(x)+'</b></td></tr>').join('')+'</table></div>'+
   '<div style="margin-top:12px;display:flex;gap:8px"><button class="btn ghost" onclick="dvCsv(\'cls\')">⬇ Excel (CSV)</button><button class="btn" onclick="dvClose()">Yopish</button></div>';
  dvModal(h)}
-function dvModal(h){let m=$('dvM');if(!m){m=document.createElement('div');m.id='dvM';m.style.cssText='position:fixed;inset:0;z-index:90;background:rgba(10,14,25,.6);display:flex;align-items:center;justify-content:center;padding:16px';m.onclick=e=>{if(e.target===m)dvClose()};document.body.appendChild(m)}
+function dvModal(h){let m=$('dvM');if(!m){m=document.createElement('div');m.id='dvM';m.style.cssText='position:fixed;inset:0;z-index:90;background:rgba(15,14,13,.6);display:flex;align-items:center;justify-content:center;padding:16px';m.onclick=e=>{if(e.target===m)dvClose()};document.body.appendChild(m)}
  m.innerHTML='<div class="glass card" style="max-width:720px;width:100%;max-height:86vh;overflow:auto;margin:0">'+h+'</div>';m.style.display='flex'}
 function dvClose(){const m=$('dvM');if(m)m.style.display='none'}
 

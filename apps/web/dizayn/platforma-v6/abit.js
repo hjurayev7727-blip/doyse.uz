@@ -25,7 +25,7 @@ const IC = {
   flag: I('<path d="M5 21V4M5 4h13l-3 4 3 4H5"/>'),
   star: I('<path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6L3.2 9.4l6.1-.8z"/>')
 };
-const COL = ['#3B82F6', '#1E9E57', '#A855F7', '#F97316', '#E5484D'];
+const COL = ['#D9D4CB', '#1E9E57', '#F28B9C', '#F97316', '#E5484D'];
 const aplusOnly = L => (L || []).filter(t => t.kind === 'modul');   // faqat A+ dasturi modullari; darslik mavzulari Abituriyentga ko'rinmaydi
 const pct = t => t.answered ? Math.round(t.correct * 100 / t.answered) : 0;
 const sOf = p => p >= 85 ? 3 : p >= 70 ? 2 : p >= 50 ? 1 : 0;   // yulduz — A+ mavzu foizidan, alohida hisob yo'q
@@ -91,11 +91,12 @@ function hero(S, dn) {
    ${nx >= 0 ? `<button class="ab-go" ${act(S[nx])}>${IC.play}Boshlash</button>` : ''}</section>`;
 }
 // mavzular — o'yin kartalari (Talaba katalogi kabi): modul tugmalari, rangli muqova, foiz, yulduz, toj
+const PALAB = [['#F5B400', '#E8A200', '#111111'], ['#E0001B', '#9A0014', '#FFFFFF'], ['#2A2A28', '#111111', '#FFFFFF'], ['#FFC94D', '#FF3B30', '#111111']];   // 15.11 kech: faqat palitra
 function yol() {
   const G = [...new Set(AB.t.map(t => t.grp))], cur = AB.vm && G.includes(AB.vm) ? AB.vm : (AB.t.find(t => pct(t) < 70) || AB.t[0])?.grp, k = G.indexOf(cur);
   return `<section class="ab-sec"><div class="ab-sh"><h2>Mavzular</h2>${G.length > 1 ? `<div class="ab-tabs">${G.map(g => `<button data-ab="vm" data-g="${esc(g)}" aria-pressed="${g === cur}">${esc(g)}</button>`).join('')}</div>` : ''}</div>
-   <div class="ab-cards">${AB.t.filter(t => t.grp === cur).map((t, j) => { const p = pct(t), hue = (k * 67 + j * 29 + 205) % 360;
-    return `<button class="ab-card" data-ab="set" data-slug="${esc(t.slug)}" data-title="${esc(t.title)}" style="--a:hsl(${hue} 72% 56%);--b:hsl(${(hue + 30) % 360} 70% 32%)" aria-label="${esc(t.title)}, ${p}%"><span class="ab-cov"><i>${String(j + 1).padStart(2, '0')}</i>${p >= 70 ? `<em>${IC.crown}</em>` : ''}</span><span class="ab-cbd"><b>${esc(t.title)}</b><span class="ab-pb"><u style="width:${p}%"></u></span><span class="ab-cm">${stars(sOf(p))}<small>${p}%</small></span></span></button>`; }).join('')}</div></section>`;
+   <div class="ab-cards">${AB.t.filter(t => t.grp === cur).map((t, j) => { const p = pct(t), [ca, cb, ct] = PALAB[(k + j) % PALAB.length];
+    return `<button class="ab-card" data-ab="set" data-slug="${esc(t.slug)}" data-title="${esc(t.title)}" style="--a:${ca};--b:${cb};--t:${ct}" aria-label="${esc(t.title)}, ${p}%"><span class="ab-cov"><i>${String(j + 1).padStart(2, '0')}</i>${p >= 70 ? `<em>${IC.crown}</em>` : ''}</span><span class="ab-cbd"><b>${esc(t.title)}</b><span class="ab-pb"><u style="width:${p}%"></u></span><span class="ab-cm">${stars(sOf(p))}<small>${p}%</small></span></span></button>`; }).join('')}</div></section>`;
 }
 // variantlar — biletlar qatori; tasodifiy sinov va musobaqa shu qatorda
 // «Tayyorlov bazasi»: o'yindan tashqari haqiqiy A+ tayyorgarligining hammasi bitta panelda — raqamlar va har bir mashq turi
@@ -204,7 +205,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-ab]'
 document.addEventListener('submit', e => { const f = e.target.closest('[data-abjoin]'); if (!f) return; e.preventDefault(); const v = f.code.value.replace(/\D/g, ''); if (v.length >= 4 && typeof darsJoin === 'function') darsJoin(v); else toast('Kodni kiriting'); });
 
 // 8-poll: Abituriyent doim och temada (sahna va kartalar bilan bir butun); boshqa sahifaga o'tilganda sayt temasi qaytadi
-function light(on) { const h = document.documentElement; if (on) { if (AB.th == null) AB.th = h.dataset.theme || ''; h.dataset.theme = 'light'; } else if (AB.th != null) { h.dataset.theme = AB.th; AB.th = null; } }
+function light() { /* 15.11: sayt doim yorug' — alohida almashtirish kerak emas */ }
 addEventListener('hashchange', () => { if (location.hash.indexOf('#/abituriyent') && !document.querySelector('#o3play.on')) light(0); });
 
 V.abituriyent = a => {

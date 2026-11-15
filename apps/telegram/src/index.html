@@ -8,7 +8,7 @@
 <!-- v6 X: shriftlar o‘zimizda (site/fonts, woff2, lotin + kirill) — Google Fonts so‘rovi yo‘q -->
 <link rel="preload" href="fonts/manrope-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/bricolage-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>
-<meta name="theme-color" content="#FFFBF2">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png?v=2">
 <style>
@@ -392,7 +392,7 @@ h1,h2,h3{font-family:var(--hf);letter-spacing:.2px}
 </style>
 <link rel="stylesheet" href="arena.css?v=5">
 <link rel="stylesheet" href="x.css?v=2">
-<link rel="stylesheet" href="v33.css?v=18">
+<link rel="stylesheet" href="v33.css?v=20">
 <style>/* v32 (#5–7): «Oddiy» (html.lite — x.css animatsiyani o'chiradi) va «Animatsiyali» (html.rich) */
 html.lite *{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 html.lite body.fgw,html.lite body.fgw #app{background:var(--x-bg)!important}html.lite #fgEmb,html.lite #v3On .mesh,html.lite .cf{display:none!important}
@@ -476,7 +476,7 @@ html.rich .xrow,html.rich .mqB,html.rich .g3C{transition:transform .12s}html.ric
 </div>
 <script>/* 15.11 admin v3: admin.doyse.uz ichidagi telefon oynasi — «ko'zi bilan / nomidan» sessiyasi manzil xeshida keladi (#dyko=…). Faqat freym ichida; xesh darhol o'chiriladi. */
 (function(){try{var m=/^#dyko=(.+)$/.exec(location.hash);if(m&&window.top!==window){sessionStorage.setItem('dyKo',decodeURIComponent(m[1]));history.replaceState(null,'',location.pathname+'?ko=1')}}catch(e){}})()</script>
-<script src="x.js?v=4"></script>
+<script src="x.js?v=5"></script>
 <script src="score.js?v=21"></script>
 <script src="data.js?v=18"></script>
 <script src="doyse.js?v=10"></script>
@@ -561,7 +561,7 @@ function show(v){VIEWS.forEach(x=>$(x).classList.toggle('hide',x!==v));
 function go(v){show(v);if(v==='home'&&typeof qvzLoad==='function')qvzLoad();   /* 13.10 Quiz vazifasi eslatmasi */
  document.querySelectorAll('.nbt').forEach(b=>b.classList.toggle('on',b.dataset.v===(TABOF[v]||v)));
  if(v==='home'||v==='mashq')renderPath();if(v==='mist')renderMist();if(v==='stat')renderStat();if(v==='jild')renderJild();if(v==='cls')renderCls();if(v==='doy'&&typeof v3Doy==='function')v3Doy();}
-function confetti(n){if(document.documentElement.classList.contains('lite'))return;const cl=['#F5B83D','#2FD07F','#3B82F6','#E5484D','#EEF1F7'];for(let i=0;i<(n||34);i++){const d=document.createElement('div');d.className='cf';d.style.cssText='width:7px;height:12px;border-radius:2px;background:'+cl[i%cl.length];d.style.left=Math.random()*100+'vw';d.style.animationDuration=(2.3+Math.random()*1.6)+'s';document.body.appendChild(d);setTimeout(()=>d.remove(),4200)}}
+function confetti(n){if(document.documentElement.classList.contains('lite'))return;const cl=['#F5B83D','#2FD07F','#D9D4CB','#E5484D','#EEF1F7'];for(let i=0;i<(n||34);i++){const d=document.createElement('div');d.className='cf';d.style.cssText='width:7px;height:12px;border-radius:2px;background:'+cl[i%cl.length];d.style.left=Math.random()*100+'vw';d.style.animationDuration=(2.3+Math.random()*1.6)+'s';document.body.appendChild(d);setTimeout(()=>d.remove(),4200)}}
 function xpFly(txt){const d=document.createElement('div');d.id='xpfly';d.textContent=txt;d.style.left='45vw';d.style.top='38vh';document.body.appendChild(d);setTimeout(()=>d.remove(),1000)}
 function shortName(n){n=String(n||'').trim().split(/\s+/);return n.length>1?(n[0]+' '+n[1][0]+'.'):(n[0]||'')}
 function hdr(){   // v32: yashirin #top paneli olib tashlandi — faqat Xatolar nishonchasi
@@ -630,7 +630,7 @@ function qView(box,qq,tag,onAns){
  return {lock:()=>{done=true;lockView(box)}};
 }
 // v15: juftlash ranglari — box._pa[i] = o'ngdagi band indeksi, box._pjs — tanlangan chap band; ok — natija (to'g'ri juftlar rangida)
-const PJC=['#f1c65a','#61e2f4','#b48cff','#ff8fa3','#46e6a2','#ffa45b'];
+const PJC=['#f1c65a','#d3d0cc','#a5a198','#ff8fa3','#46e6a2','#ffa45b'];
 function pjPaint(box,res){const pa=box._pa||[];
  box.querySelectorAll('.pjl').forEach(b=>{const i=Number(b.dataset.pl),k=pa[i],on=k!=null;b.style.setProperty('--pc',PJC[i%PJC.length]);b.classList.toggle('on',on);b.classList.toggle('cur',!res&&box._pjs===i);
   b.querySelector('.pjn').textContent=on?String(i+1):'';if(res){b.classList.toggle('ok',res[i]===1);b.classList.toggle('bad',res[i]===0)}});
@@ -1507,7 +1507,7 @@ async function tahlilSheet(){
 // xt.js/v33.js o'z ranglarini (#F1F4F2, #EDF3F1…) chaqiradi — shuning uchun Telegram funksiyalarining o'zi bir marta o'raladi; «Tungi sud» (th-tungi) rangi o'zgarmaydi.
 function miniTheme(){if(!TGW)return;
  if(!TGW._mini){TGW._mini=1;['setHeaderColor','setBackgroundColor','setBottomBarColor'].forEach(k=>{const f=TGW[k];if(typeof f!=='function')return;
-  TGW[k]=function(c){const H=document.documentElement;return f.call(this,H.classList.contains('th-tungi')?c:(getComputedStyle(H).getPropertyValue('--c-bg').trim()||'#FFFBF2'))}})}
+  TGW[k]=function(c){const H=document.documentElement;return f.call(this,H.classList.contains('th-tungi')?c:(getComputedStyle(H).getPropertyValue('--c-bg').trim()||'#FFFFFF'))}})}
  try{TGW.setHeaderColor('bg_color');TGW.setBackgroundColor&&TGW.setBackgroundColor('bg_color');TGW.setBottomBarColor&&TGW.setBottomBarColor('bg_color')}catch(e){}}
 let TGP=null,TGW=null;
 const IN_TG=/tgWebAppData=/.test(location.hash);
@@ -1714,10 +1714,11 @@ try{if('serviceWorker' in navigator){
 }}catch(e){}
 </script>
 <script src="xt.js?v=7"></script>
-<script src="v33.js?v=42"></script>
+<script src="v33.js?v=47"></script>
 <script>/* mini.doyse.uz (14.11, poll): Mini App sayt bilan bir xil yorug' rangda — Telegram qorong'i bo'lsa ham (x.js/xt.js qo'ygan html.dk olib tashlanadi). «Tungi sud» (do'kon mavzusi, html.th-tungi) o'zi qorong'i qoladi. */
 (function(){const H=document.documentElement;
  new MutationObserver(()=>{if(H.classList.contains('dk'))H.classList.remove('dk')}).observe(H,{attributes:true,attributeFilter:['class']});H.classList.remove('dk')})();</script>
 <link rel="stylesheet" href="oyin3.css?v=203"><script src="oyin3core.js?v=203"></script><script src="o3mini.js?v=2"></script>   <!-- 13.11: O'yinlar v3 — sayt bilan bitta dvigatel -->
+<link rel="stylesheet" href="glass.css?v=15"><script src="glass.js?v=12"></script>   <!-- 15.11: Liquid Glass (packages/ui) — oxirgi qatlam -->
 </body>
 </html>

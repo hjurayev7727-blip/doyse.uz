@@ -76,9 +76,9 @@ const profil: ProfilData = {
   badges: badges.map(([code, title, earned]) => ({ code, title, description: title, earned })),
   settings: [
     { href: "#", icon: "bell", bg: "#FFEBD6", fg: "#C2530A", label: "Eslatma vaqti", value: "20:00" },
-    { href: "#", icon: "user", bg: "#DDF8FD", fg: "#00788C", label: "Til", value: "O‘zbekcha" },
+    { href: "#", icon: "user", bg: "#F4F3F2", fg: "#726D63", label: "Til", value: "O‘zbekcha" },
     { href: "#", icon: "send", bg: "#E2F6EC", fg: "#0A7549", label: "Telegram", value: "bog‘langan" },
-    { href: "#", icon: "help", bg: "#EEF1F6", fg: "#55617E", label: "Yordam" },
+    { href: "#", icon: "help", bg: "#EEF1F6", fg: "#656158", label: "Yordam" },
   ],
 };
 

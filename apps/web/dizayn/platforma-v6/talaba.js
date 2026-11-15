@@ -39,7 +39,7 @@ function dyLoad() {
 }
 
 /* ----- izometrik kabinet (namuna v3): xona unvonga qarab boyiydi ----- */
-const NV = 'stroke="#0B1B3A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"';
+const NV = 'stroke="#1D1C19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"';
 const pt = (x, y, z = 0) => [260 + (x - y) * 0.866, 210 + (x + y) * 0.5 - z];
 const pts = a => a.map(p => pt(...p).map(v => v.toFixed(1)).join(',')).join(' ');
 const pg = (a, f, o = '') => `<polygon points="${pts(a)}" fill="${f}" ${NV} ${o}/>`;
@@ -48,31 +48,31 @@ const bx = (x, y, z, w, d, h, t, l, r) => pg([[x, y + d, z], [x + w, y + d, z], 
 const at = (x, y, z) => { const p = pt(x, y, z); return `left:${(p[0] / 5.2).toFixed(2)}%;top:${(p[1] / 5.2).toFixed(2)}%`; };
 const CUP = `<path d="M26 14h48v26a24 24 0 0 1-48 0z" fill="#F5B400" ${NV} stroke-width="8"/><path d="M26 22H10c0 16 8 24 18 24M74 22h16c0 16-8 24-18 24" fill="none" ${NV} stroke-width="8"/><path d="M50 64v16M32 100h36l-5-20H37z" fill="#C98F00" ${NV} stroke-width="8"/>`;
 function room(rk, live, ust) {
-  const BC = ['#F5B400', '#B4231B', '#4B3DF0', '#0E9F9A', '#F97316', '#1E9E57', '#3B82F6', '#E5484D'], nb = [4, 6, 8, 8][rk];
+  const BC = ['#F5B400', '#B4231B', '#625D55', '#12A27A', '#F97316', '#1E9E57', '#D9D4CB', '#E5484D'], nb = [4, 6, 8, 8][rk];
   const books = [4, 62, 120].map((z0, r) => Array.from({ length: nb }, (_, k) => { const y = 24 + k * 14, h = 36 + ((k + r) % 3) * 6; return pg([[33, y, z0], [33, y + 11, z0], [33, y + 11, z0 + h], [33, y, z0 + h]], BC[(k + r * 3) % 8], 'stroke-width="2"'); }).join('')).join('');
   const lamp = pt(232, 152, 138), sc = pt(150, 140, 82), cup = pt(268, 258, 62), kn = pt(260, 0, 72), ck = pt(170, 0, 158), dp = pt(100, 0, 132), pl = pt(274, 30, 30);
   const back = `<svg class="dsy-rs" viewBox="0 0 520 520" aria-hidden="true">${pg([[0, 0], [300, 0], [300, 300], [0, 300]], '#EBD3A0')}${[60, 120, 180, 240].map(v => ln([v, 0], [v, 300], 'stroke="#D9BC80" stroke-width="2"')).join('')}
    ${pg([[0, 0, 0], [0, 300, 0], [0, 300, 200], [0, 0, 200]], '#FFF7E1')}${pg([[0, 0, 0], [300, 0, 0], [300, 0, 200], [0, 0, 200]], '#FFEBBD')}
-   ${pg([[0, 160, 78], [0, 262, 78], [0, 262, 168], [0, 160, 168]], '#CFE9FF')}${ln([0, 211, 78], [0, 211, 168])}${ln([0, 160, 123], [0, 262, 123])}
-   ${pg([[205, 0, 0], [272, 0, 0], [272, 0, 152], [205, 0, 152]], live ? '#FFF1C9' : '#C98F00')}${live ? '' : pg([[214, 0, 12], [263, 0, 12], [263, 0, 140], [214, 0, 140]], '#D9A441', 'stroke-width="2"') + `<circle cx="${kn[0]}" cy="${kn[1]}" r="4" fill="#0B1B3A"/>`}
+   ${pg([[0, 160, 78], [0, 262, 78], [0, 262, 168], [0, 160, 168]], '#E7E5E3')}${ln([0, 211, 78], [0, 211, 168])}${ln([0, 160, 123], [0, 262, 123])}
+   ${pg([[205, 0, 0], [272, 0, 0], [272, 0, 152], [205, 0, 152]], live ? '#FFF1C9' : '#C98F00')}${live ? '' : pg([[214, 0, 12], [263, 0, 12], [263, 0, 140], [214, 0, 140]], '#D9A441', 'stroke-width="2"') + `<circle cx="${kn[0]}" cy="${kn[1]}" r="4" fill="#1D1C19"/>`}
    <circle cx="${ck[0]}" cy="${ck[1]}" r="15" fill="#fff" ${NV}/><path d="M${ck[0]} ${ck[1] - 8}v8l6 4" fill="none" ${NV} stroke-width="2.5"/>
    ${rk >= 1 ? pg([[68, 0, 104], [132, 0, 104], [132, 0, 162], [68, 0, 162]], '#C98F00') + pg([[75, 0, 111], [125, 0, 111], [125, 0, 155], [75, 0, 155]], '#fff', 'stroke-width="2"') + `<circle cx="${dp[0]}" cy="${dp[1] + 6}" r="6" fill="#B4231B"/>` + pg([[70, 96], [278, 96], [278, 282], [70, 282]], '#F5B400', 'opacity=".9"') + pg([[84, 110], [264, 110], [264, 268], [84, 268]], 'none', 'stroke="#fff" stroke-width="3" stroke-dasharray="8 8"') : ''}
    ${bx(3, 20, 0, 30, 124, 178, '#E7B95A', '#B9822B', '#FFF7E1')}${books}${ln([33, 20, 58], [33, 144, 58])}${ln([33, 20, 116], [33, 144, 116])}
    ${bx(262, 18, 0, 24, 24, 28, '#F09458', '#B95C28', '#E07A3F')}<g ${NV} fill="#3FA85A"><ellipse cx="${pl[0]}" cy="${pl[1] - 22}" rx="9" ry="22"/><ellipse cx="${pl[0] - 14}" cy="${pl[1] - 12}" rx="8" ry="18" transform="rotate(-32 ${pl[0] - 14} ${pl[1] - 12})"/><ellipse cx="${pl[0] + 14}" cy="${pl[1] - 12}" rx="8" ry="18" transform="rotate(32 ${pl[0] + 14} ${pl[1] - 12})"/></g>
-   ${bx(168, 78, 0, 54, 36, 42, '#6A5FF7', '#3D31C9', '#4B3DF0')}${bx(168, 72, 42, 54, 8, 66, '#6A5FF7', '#3D31C9', '#4B3DF0')}</svg>`;
+   ${bx(168, 78, 0, 54, 36, 42, '#7A756A', '#504D46', '#625D55')}${bx(168, 72, 42, 54, 8, 66, '#7A756A', '#504D46', '#625D55')}</svg>`;
   const front = `<svg class="dsy-rs dsy-fr" viewBox="0 0 520 520" aria-hidden="true">${bx(110, 124, 0, 8, 84, 74, '#C98F00', '#9A6A1E', '#B9822B')}${bx(262, 124, 0, 8, 84, 74, '#C98F00', '#9A6A1E', '#B9822B')}${pg([[118, 208, 22], [262, 208, 22], [262, 208, 74], [118, 208, 74]], '#C98F00')}
-   ${bx(104, 118, 74, 172, 96, 9, '#F0C56B', '#B9822B', '#C98F00')}${bx(122, 160, 83, 52, 38, 5, '#F5B400', '#C98F00', '#D9A300')}${bx(127, 163, 88, 52, 38, 5, '#0B1B3A', '#000', '#1c2f57')}${pg([[136, 168, 93.5], [170, 168, 93.5], [170, 193, 93.5], [136, 193, 93.5]], '#fff', 'stroke-width="2"')}
-   ${pg([[244, 134, 83], [262, 134, 83], [262, 152, 83], [244, 152, 83]], '#0B1B3A')}${ln([253, 143, 84], [253, 143, 128])}${ln([253, 143, 128], [236, 150, 140])}
+   ${bx(104, 118, 74, 172, 96, 9, '#F0C56B', '#B9822B', '#C98F00')}${bx(122, 160, 83, 52, 38, 5, '#F5B400', '#C98F00', '#D9A300')}${bx(127, 163, 88, 52, 38, 5, '#1D1C19', '#000', '#32302c')}${pg([[136, 168, 93.5], [170, 168, 93.5], [170, 193, 93.5], [136, 193, 93.5]], '#fff', 'stroke-width="2"')}
+   ${pg([[244, 134, 83], [262, 134, 83], [262, 152, 83], [244, 152, 83]], '#1D1C19')}${ln([253, 143, 84], [253, 143, 128])}${ln([253, 143, 128], [236, 150, 140])}
    <polygon class="dsy-glow" points="${lamp[0] - 14},${lamp[1] + 6} ${lamp[0] + 14},${lamp[1] + 6} ${lamp[0] + 44},${lamp[1] + 62} ${lamp[0] - 44},${lamp[1] + 62}" fill="#FFE08A" opacity=".7"/><path d="M${lamp[0] - 16} ${lamp[1] + 8}l8-18h16l8 18z" fill="#F5B400" ${NV}/>
    ${bx(222, 186, 83, 11, 11, 13, '#fff', '#D9D9D9', '#EEE')}${rk >= 1 ? bx(176, 182, 83, 28, 11, 9, '#A8703A', '#6E4416', '#8A5A1E') : ''}
    ${rk >= 2 ? `<g transform="translate(${sc[0]} ${sc[1]})" ${NV} fill="#F5B400"><path d="M0 0v-52M-26 -46h52" fill="none" stroke-width="4"/><circle cx="0" cy="-52" r="4"/><path d="M-26 -46l-9 20h18zM26 -46l-9 20h18z" fill="none" stroke-width="2"/><path d="M-37 -26h22a11 7 0 0 1-22 0zM15 -26h22a11 7 0 0 1-22 0z"/><path d="M-10 0h20l-3 -6h-14z"/></g>` : ''}
    ${rk >= 3 ? bx(250, 236, 0, 36, 48, 62, '#E7B95A', '#B9822B', '#D9A441') + `<g transform="translate(${cup[0] - 16} ${cup[1] - 38}) scale(.32)">${CUP}</g>` : ''}</svg>`;
-  return `<div class="dsy-rm">${back}${live && ust ? `<div class="dsy-pp dsy-tc" style="${at(238, 6, -22)}"><b>${esc(ust)}</b>${A.per(ust, 'togri', 80, 1)}</div><svg class="dsy-bell" style="${at(196, 0, 176)}" viewBox="0 0 40 46"><path d="M8 32V20a12 12 0 0 1 24 0v12l4 5H4z" fill="#F5B400" ${NV}/><circle cx="20" cy="41" r="4" fill="#0B1B3A"/></svg>` : ''}
+  return `<div class="dsy-rm">${back}${live && ust ? `<div class="dsy-pp dsy-tc" style="${at(238, 6, -22)}"><b>${esc(ust)}</b>${A.per(ust, 'togri', 80, 1)}</div><svg class="dsy-bell" style="${at(196, 0, 176)}" viewBox="0 0 40 46"><path d="M8 32V20a12 12 0 0 1 24 0v12l4 5H4z" fill="#F5B400" ${NV}/><circle cx="20" cy="41" r="4" fill="#1D1C19"/></svg>` : ''}
    <div class="dsy-pp dsy-me" style="${at(196, 96, 72)}">${A.per(ME.name || 'Doysecha', live ? 'togri' : 'salom', 120, 1)}</div>${front}</div>`;
 }
 let IMP = 0;
 const imp = (txt, cls = '') => { const id = 'dsyim' + (++IMP); return `<svg class="dsy-imp ${cls}" viewBox="0 0 120 120" aria-label="${txt}"><defs><path id="${id}" d="M60 60m-41 0a41 41 0 1 1 82 0a41 41 0 1 1-82 0"/></defs><circle cx="60" cy="60" r="55" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="60" cy="60" r="30" fill="none" stroke="currentColor" stroke-width="2.5"/><text font-size="12" font-weight="900" fill="currentColor"><textPath href="#${id}" textLength="250" lengthAdjust="spacing">${txt} · DOYSE · ${txt} · DOYSE ·</textPath></text><path d="M46 61l10 10 19-22" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>`; };
-const SEAL = `<svg class="dsy-tool" viewBox="0 0 100 110"><path d="M38 12h24v30l8 22H30l8-22z" fill="#B4231B" ${NV}/><rect x="20" y="64" width="60" height="16" rx="5" fill="#0B1B3A" ${NV}/><rect x="12" y="86" width="76" height="14" rx="5" fill="#fff" ${NV}/></svg>`;
+const SEAL = `<svg class="dsy-tool" viewBox="0 0 100 110"><path d="M38 12h24v30l8 22H30l8-22z" fill="#B4231B" ${NV}/><rect x="20" y="64" width="60" height="16" rx="5" fill="#1D1C19" ${NV}/><rect x="12" y="86" width="76" height="14" rx="5" fill="#fff" ${NV}/></svg>`;
 
 /* ----- stol ----- */
 const runDone = r => !(r.tasks || []).some(t => t.open && t.best == null);
@@ -89,11 +89,11 @@ function stage() {
 }
 const mini = L => `<div class="dsy-mini">${L.map(s => `<i class="${s.done ? 'dsy-d' : ''}" style="--c:var(--dsy-${s.t})"></i>`).join('')}</div>`;
 function folders(cl) {
-  const R = DY.runs.filter(r => runDone(r) === cl).map(r => ({ h: `#/talaba/dosye/r${r.id}`, tab: r.tags?.[0] || 'Ustoz', dark: 1, fan: r.fanN || '', nm: r.nm, c: '#0B1B3A', ic: 'sem', L: (r.sgL || []).map(s => ({ t: s.t, done: 1 })), foot: cl ? new Date(r.ts).toLocaleDateString('uz') : (r.tasks || []).find(t => t.open && t.best == null) ? `<span class="dsy-chip dsy-due">${ic('bell', 15)} vazifa</span>` : `<span class="dsy-chip">${r.b ?? '—'}</span>` }));
+  const R = DY.runs.filter(r => runDone(r) === cl).map(r => ({ h: `#/talaba/dosye/r${r.id}`, tab: r.tags?.[0] || 'Ustoz', dark: 1, fan: r.fanN || '', nm: r.nm, c: '#1D1C19', ic: 'sem', L: (r.sgL || []).map(s => ({ t: s.t, done: 1 })), foot: cl ? new Date(r.ts).toLocaleDateString('uz') : (r.tasks || []).find(t => t.open && t.best == null) ? `<span class="dsy-chip dsy-due">${ic('bell', 15)} vazifa</span>` : `<span class="dsy-chip">${r.b ?? '—'}</span>` }));
   const topics = TP.filter(t => { const d = tpProg(t); return d[1] && (cl ? d[0] === d[1] : d[0] > 0 && d[0] < d[1]); }).slice(0, 12).map(t => { const d = tpProg(t); return { h: `#/talaba/dosye/t${t.k}`, tab: 'Oʻzim', fan: fanN(t.fan), nm: esc(t.title), c: fanColor(t.fan), ic: 'tanish', L: tpSg(t), foot: `<span class="dsy-chip">${Math.round(d[0] / d[1] * 100)}%</span>` }; });
   const L = [...R, ...topics];
   if (!L.length) return `<p class="dsy-mu">${cl ? 'Hali yopilgan dosye yoʻq.' : 'Ochiq dosye yoʻq — fanlardan mavzu tanlang.'}</p>`;
-  return `<div class="dsy-row">${L.map(f => `<a class="dsy-card dsy-hv dsy-fol${cl ? ' dsy-cl' : ''}" href="${f.h}" data-tab="${esc(f.tab)}"${f.dark ? ' style="--c:#0B1B3A;--tc:#fff"' : ''}><div class="dsy-cv" style="--fc:${f.c}">${ic(f.ic, 92)}<span>${esc(f.fan)}</span></div>${cl ? imp('YOPILDI', 'dsy-ink') : ''}<h3>${f.nm}</h3>${mini(f.L)}<div class="dsy-ft">${f.foot}<span class="dsy-b dsy-sm${cl ? ' dsy-wh' : ''}">Ochish</span></div></a>`).join('')}</div>`;
+  return `<div class="dsy-row">${L.map(f => `<a class="dsy-card dsy-hv dsy-fol${cl ? ' dsy-cl' : ''}" href="${f.h}" data-tab="${esc(f.tab)}"${f.dark ? ' style="--c:#1D1C19;--tc:#fff"' : ''}><div class="dsy-cv" style="--fc:${f.c}">${ic(f.ic, 92)}<span>${esc(f.fan)}</span></div>${cl ? imp('YOPILDI', 'dsy-ink') : ''}<h3>${f.nm}</h3>${mini(f.L)}<div class="dsy-ft">${f.foot}<span class="dsy-b dsy-sm${cl ? ' dsy-wh' : ''}">Ochish</span></div></a>`).join('')}</div>`;
 }
 function natija() {
   const R = DY.runs.filter(r => r.b != null).slice(0, 10).reverse(), mine = R.length ? Math.round(R.reduce((a, r) => a + r.b, 0) / R.length) : null, cls = R.length ? Math.round(R.reduce((a, r) => a + r.acc, 0) / R.length) : null, last = DY.runs.find(r => r.place);
@@ -107,16 +107,16 @@ function stol(anc) {
   if (!DY) dyLoad();
   const g = stage(), seals = Object.keys(MYRES).length, st = (c, k, v, l) => `<div class="dsy-stat"><i style="--c:${c}">${ic(k)}</i><div><b>${v}</b><span>${l}</span></div></div>`;
   const F = (STATS.fans || []).filter(f => f.st === 'open'), f = F.find(x => x.id === DY?.fan);
-  const PL = [['#F97316', 'blits', 'Blits', '#/mashq-blits'], ['#4B3DF0', 'brain', 'Aqlli mashq', '#/mashq-aqlli'], ['#B4231B', 'duel', 'Duel', '#/duel'], ['#0E9F9A', 'nazorat', 'Fan imtihoni', '#/imtihon'], ['#0B1B3A', 'all', 'Hamma oʻyinlar', '#/kashf']];
+  const PL = [['#F97316', 'blits', 'Blits', '#/mashq-blits'], ['#625D55', 'brain', 'Aqlli mashq', '#/mashq-aqlli'], ['#B4231B', 'duel', 'Duel', '#/duel'], ['#12A27A', 'nazorat', 'Fan imtihoni', '#/imtihon'], ['#1D1C19', 'all', 'Hamma oʻyinlar', '#/kashf']];
   if (anc) setTimeout(() => document.getElementById('dsy-' + anc)?.scrollIntoView(), 60);
   return `<div class="dsy">
   <div class="dsy-w"><section id="dsy-sahna" class="dsy-sec0"><div class="dsy-stage">
     <div class="dsy-scr" data-tab="${g.tab}"><h1>${g.h}</h1><div class="dsy-meta">${g.chips}</div><div class="dsy-cta">${g.cta}</div>
      <form class="dsy-code" data-dsy="kod"><input name="kod" maxlength="6" autocomplete="off" autocapitalize="characters" placeholder="KOD" aria-label="Dars, seminar yoki sinf kodi"><button class="dsy-b dsy-nv">Kirish</button></form></div>
     ${room(rkI(), !!g.live, g.ust || '')}</div>
-   <div class="dsy-strip">${st('#F97316', 'fire', `${ME.streak || 0} kun`, 'Seriya')}${st('#4B3DF0', 'xp', fmt(ME.xp || 0), 'XP')}${st('#F5B400', 'coin', fmt(ME.coin || 0), 'Coin')}${st('#0E9F9A', 'medal', RK[rkI()], 'Unvon')}${st('#1E9E57', 'seal', seals, 'Muhr')}</div>
+   <div class="dsy-strip">${st('#F97316', 'fire', `${ME.streak || 0} kun`, 'Seriya')}${st('#625D55', 'xp', fmt(ME.xp || 0), 'XP')}${st('#F5B400', 'coin', fmt(ME.coin || 0), 'Coin')}${st('#12A27A', 'medal', RK[rkI()], 'Unvon')}${st('#1E9E57', 'seal', seals, 'Muhr')}</div>
    <div class="dsy-two"><a class="dsy-card dsy-tip" href="#/kunlik"><i style="--c:#F97316">${ic('blits', 26)}</i><h3>Kun testi va Kunning ishi</h3><span class="dsy-b dsy-sm">Boshlash</span></a>
-    <a class="dsy-card dsy-tip" href="#/mashq-aqlli"><i style="--c:#4B3DF0">${ic('brain', 26)}</i><h3>Zaif mavzular — qisqa takror</h3><span class="dsy-b dsy-sm dsy-wh">Takrorlash</span></a></div></section>
+    <a class="dsy-card dsy-tip" href="#/mashq-aqlli"><i style="--c:#625D55">${ic('brain', 26)}</i><h3>Zaif mavzular — qisqa takror</h3><span class="dsy-b dsy-sm dsy-wh">Takrorlash</span></a></div></section>
   <section id="dsy-dosyelar"><div class="dsy-sh"><h2>Dosyelarim</h2><div class="dsy-tabs">${[['', 'Ochiq'], ['cl', 'Yopilgan']].map(x => `<button class="dsy-tab${(DY?.cl ? 'cl' : '') === x[0] ? ' dsy-on' : ''}" data-dsy="cl" data-v="${x[0]}">${x[1]}</button>`).join('')}</div></div>${DY?.wait ? '<p class="dsy-mu">Yuklanmoqda…</p>' : folders(!!DY.cl)}</section>
   <section id="dsy-fanlar"><div class="dsy-sh"><h2>Fanlar</h2></div><div class="dsy-grid">${F.map(x => { const p = fanProg(x.id), pc = p[1] ? Math.round(p[0] / p[1] * 100) : 0; return `<button class="dsy-card dsy-hv dsy-fan${f === x ? ' dsy-on' : ''}" data-dsy="fan" data-k="${x.id}"><div class="dsy-fcv" style="--c:${fanColor(x.id)}">${fanIcon(x.id, 40)}</div><h3>${fanN(x.id)}</h3><div class="dsy-bar"><i style="width:${pc}%"></i></div><span class="dsy-mu">${fanTopics(x.id).length} mavzu · ${pc}%</span></button>`; }).join('')}</div>
    ${f ? `<div class="dsy-card dsy-fpan">${fanTopics(f.id).map((t, i) => { const d = tpProg(t); return `<a class="dsy-li" href="#/talaba/dosye/t${t.k}"><span class="dsy-num${d[1] && d[0] === d[1] ? ' dsy-d' : ''}">${i + 1}</span><b>${esc(t.title)}</b><span class="dsy-mu">${d[1] ? Math.round(d[0] / d[1] * 100) : 0}%</span><span class="dsy-b dsy-sm${d[0] ? ' dsy-wh' : ''}">${d[0] ? 'Ochish' : 'Dosye ochish'}</span></a>`; }).join('')}</div>` : ''}</section>
@@ -167,7 +167,7 @@ function xulosa(id) {
   const R = XUL[id];
   if (!R) { api({ a: 'web.dosye.run', token: SES, id }).then(r => { XUL[id] = r.ok ? r.run : { err: 1 }; if (onR(/#\/talaba\/xulosa/)) route(); }); return '<div class="dsy dsy-w dsy-ed"><p class="dsy-mu">Yuklanmoqda…</p></div>'; }
   if (R.err) return '<div class="dsy dsy-w dsy-ed"><p class="dsy-mu">Natija topilmadi.</p><a class="dsy-b" href="#/talaba">Stolga</a></div>';
-  const P = [[R.top[1], 2, 96, '#9AA5B8'], [R.top[0], 1, 140, '#F5B400'], [R.top[2], 3, 70, '#C98F00']].filter(x => x[0]);
+  const P = [[R.top[1], 2, 96, '#A8A49B'], [R.top[0], 1, 140, '#F5B400'], [R.top[2], 3, 70, '#C98F00']].filter(x => x[0]);
   return `<div class="dsy dsy-w dsy-ed"><a class="dsy-back" href="#/talaba">${ic('back')} Stol</a><h1 class="dsy-xh">${esc(R.nm)}</h1>
    <div class="dsy-shs">${P.map((x, k) => `<div class="dsy-pd" style="--i:${k}">${A.per(x[0].n, 'togri', x[1] === 1 ? 110 : 84, 1)}<span>${esc(x[0].n)} · ${x[0].b}</span><div class="dsy-bx" style="--c:${x[3]};--h:${x[2]}px">${x[1]}</div></div>`).join('')}</div>
    <div class="dsy-mine">${A.per(ME.name || 'Men', 'togri', 64, 1)}<b class="dsy-n">${R.place ? `${R.place}-oʻrin` : '—'}</b><span>${R.n} ishtirokchi</span><span class="dsy-sp"></span><b class="dsy-n">${R.b ?? '—'}</b></div>

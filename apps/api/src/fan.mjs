@@ -16,41 +16,41 @@ import { enqueue } from './outbox.mjs';
 import { fioDone } from './fio.mjs';
 const appUrl = (env, q = '') => miniUrl(env, q);
 
-export const FAN_DEF = {
-  jh: { n: 'Jinoyat huquqi', ic: '⚖', c: ['#F5B83D', '#C98300'], st: 'open', k: 2 },
-  dhn: { n: 'Davlat va huquq nazariyasi', ic: '🏛', c: ['#0E9F9A', '#0369A1'], st: 'open', k: 1 },
-  xoh: { n: 'Xalqaro ommaviy huquq', ic: '🌐', c: ['#06B6D4', '#2563EB'], st: 'soon', k: 2 },   // 09.10 kech (QARORLAR-FANLAR-v2): XOH → KH → FH
-  kh: { n: 'Konstitutsiyaviy huquq', ic: '🇺🇿', c: ['#A855F7', '#BE185D'], st: 'soon', k: 1 },
-  fh: { n: 'Fuqarolik huquqi', ic: '📜', c: ['#3B82F6', '#1D4ED8'], st: 'soon', k: 1 },
-  mol: { n: 'Moliya huquqi', ic: '💰', c: ['#10B981', '#047857'], st: 'soon', k: 2 },   // 09.10 kech: TSUL kurslari asosida
-  mul: { n: 'Mulk huquqi', ic: '🏠', c: ['#84CC16', '#3F6212'], st: 'soon', k: 2 },
-  mh: { n: 'Mehnat huquqi', ic: '👷', c: ['#F97316', '#C2410C'], st: 'soon', k: 3 }   // 10.10: yangi Mehnat kodeksi asosida (arena «MH», w01–w10)
+export const FAN_DEF = {   // 15.11 (egasi): fan ranglari faqat palitradan — papka sarig'i, qizil, qora, kulrang (to'q sariq/yashil/pushti yo'q)
+  jh: { n: 'Jinoyat huquqi', ic: '⚖', c: ['#F5B400', '#B88700'], st: 'open', k: 2 },
+  dhn: { n: 'Davlat va huquq nazariyasi', ic: '🏛', c: ['#2A2A28', '#111111'], st: 'open', k: 1 },
+  xoh: { n: 'Xalqaro ommaviy huquq', ic: '🌐', c: ['#F5C451', '#726D63'], st: 'soon', k: 2 },   // 09.10 kech (QARORLAR-FANLAR-v2): XOH → KH → FH
+  kh: { n: 'Konstitutsiyaviy huquq', ic: '🇺🇿', c: ['#E0001B', '#9A0014'], st: 'soon', k: 1 },
+  fh: { n: 'Fuqarolik huquqi', ic: '📜', c: ['#D9D4CB', '#605C53'], st: 'soon', k: 1 },
+  mol: { n: 'Moliya huquqi', ic: '💰', c: ['#2A2A28', '#111111'], st: 'soon', k: 2 },   // 09.10 kech: TSUL kurslari asosida
+  mul: { n: 'Mulk huquqi', ic: '🏠', c: ['#A8A39A', '#5E5E5B'], st: 'soon', k: 2 },
+  mh: { n: 'Mehnat huquqi', ic: '👷', c: ['#E0001B', '#9A0014'], st: 'soon', k: 3 }   // 10.10: yangi Mehnat kodeksi asosida (arena «MH», w01–w10)
 };
 // 14.11 (8-poll): katalog — «60420100 – Yurisprudensiya» malaka talabi (29.08.2026, fanlar katalogi 4.1) va CSU o'quv rejasidagi huquqiy fanlar.
 // k — kurs (semestr: 1–2 → 1, 3–4 → 2, 5–6 → 3, 7 → 4). cat: 1 — 14.11 da katalogga qo'shilgan fan (arena.mjs da minimal banki bor; banki bo'sh bo'lsa fanList «soon» qiladi).
 const CAT = (n, ic, c, k) => ({ n, ic, c, st: 'open', k, cat: 1 });   // 14.11 (8-poll): minimal bank bilan ochiq — bankisi bo'lmasa fanList «soon» qiladi (arenaReady)
 Object.assign(FAN_DEF, {
-  dht: CAT('Davlat va huquq tarixi', '📜', ['#B45309', '#78350F'], 1),
-  hat: CAT('Huquqiy axborot texnologiyalari (legal tech)', '💻', ['#0EA5E9', '#0369A1'], 1),
-  hkm: CAT('Huquqiy ko‘nikmalar va metodologiya', '🧭', ['#64748B', '#334155'], 1),
-  mah: CAT('Ma’muriy huquq', '🏢', ['#6366F1', '#4338CA'], 2),
-  koh: CAT('Korporativ huquq', '🏦', ['#14B8A6', '#0F766E'], 2),
-  ekh: CAT('Ekologiya huquqi', '🌿', ['#22C55E', '#15803D'], 2),
-  ih: CAT('Inson huquqlari', '🕊', ['#38BDF8', '#0284C7'], 2),
-  jph: CAT('Jinoyat-protsessual huquqi', '🔎', ['#EF4444', '#B91C1C'], 3),
-  fph: CAT('Fuqarolik protsessual huquqi', '📑', ['#3B82F6', '#1E40AF'], 3),
-  kos: CAT('Konstitutsiyaviy odil sudlov', '⚖', ['#A855F7', '#7E22CE'], 3),
-  iph: CAT('Iqtisodiy protsessual huquq', '📊', ['#F59E0B', '#B45309'], 3),
-  maj: CAT('Majburiyat huquqi', '🤝', ['#06B6D4', '#0E7490'], 3),
-  msi: CAT('Ma’muriy sud ish yurituvi', '🏛', ['#8B5CF6', '#6D28D9'], 3),
-  kih: CAT('Kiber huquq', '🛡', ['#10B981', '#047857'], 3),
-  asm: CAT('Axborot va shaxsiy ma’lumotlarni himoya qilish huquqi', '🔐', ['#0D9488', '#115E59'], 3),
-  kjh: CAT('Kiberjinoyat va huquq', '🕵', ['#F43F5E', '#BE123C'], 3),
-  rde: CAT('Raqamli dalillar va elektron kashfiyotlar', '🧬', ['#7C3AED', '#5B21B6'], 3),
+  dht: CAT('Davlat va huquq tarixi', '📜', ['#F5B400', '#B88700'], 1),
+  hat: CAT('Huquqiy axborot texnologiyalari (legal tech)', '💻', ['#A09B91', '#68635A'], 1),
+  hkm: CAT('Huquqiy ko‘nikmalar va metodologiya', '🧭', ['#787268', '#43403a'], 1),
+  mah: CAT('Ma’muriy huquq', '🏢', ['#7C776C', '#55514A'], 2),
+  koh: CAT('Korporativ huquq', '🏦', ['#2A2A28', '#111111'], 2),
+  ekh: CAT('Ekologiya huquqi', '🌿', ['#A8A39A', '#5E5E5B'], 2),
+  ih: CAT('Inson huquqlari', '🕊', ['#B5B1A9', '#837D72'], 2),
+  jph: CAT('Jinoyat-protsessual huquqi', '🔎', ['#E0001B', '#9A0014'], 3),
+  fph: CAT('Fuqarolik protsessual huquqi', '📑', ['#D9D4CB', '#4E4B44'], 3),
+  kos: CAT('Konstitutsiyaviy odil sudlov', '⚖', ['#E0001B', '#9A0014'], 3),
+  iph: CAT('Iqtisodiy protsessual huquq', '📊', ['#F5B400', '#B88700'], 3),
+  maj: CAT('Majburiyat huquqi', '🤝', ['#F5C451', '#6F6A61'], 3),
+  msi: CAT('Ma’muriy sud ish yurituvi', '🏛', ['#807B6F', '#5C5850'], 3),
+  kih: CAT('Kiber huquq', '🛡', ['#2A2A28', '#111111'], 3),
+  asm: CAT('Axborot va shaxsiy ma’lumotlarni himoya qilish huquqi', '🔐', ['#2A2A28', '#111111'], 3),
+  kjh: CAT('Kiberjinoyat va huquq', '🕵', ['#E0001B', '#9A0014'], 3),
+  rde: CAT('Raqamli dalillar va elektron kashfiyotlar', '🧬', ['#6B665D', '#4C4942'], 3),
   yt: CAT('Yuridik texnika', '✍', ['#78716C', '#44403C'], 4),
-  shh: CAT('Shartnoma huquqi', '📝', ['#2563EB', '#1E3A8A'], 4),
-  xxh: CAT('Xalqaro xususiy huquq', '🌍', ['#0891B2', '#155E75'], 4),
-  xkr: CAT('Xalqaro kiberhuquq va raqamli suverenitet', '🛰', ['#4F46E5', '#3730A3'], 4)
+  shh: CAT('Shartnoma huquqi', '📝', ['#726D63', '#43403A'], 4),
+  xxh: CAT('Xalqaro xususiy huquq', '🌍', ['#8B8579', '#5A564E'], 4),
+  xkr: CAT('Xalqaro kiberhuquq va raqamli suverenitet', '🛰', ['#646057', '#46423C'], 4)
 });
 // Yangi fan faqat admin ochganda (kv fanlar {xoh:{st:'open'}}, «fan.open») va banki tayyor bo'lsa ochiq — namuna tasdiqlanmaguncha talabaga ko'rinmaydi
 export async function fanList(S, all = false) { const o = (await S.get('fanlar')) || {}; return Object.entries(FAN_DEF).map(([id, f]) => { const x = { id, ...f, ...(o[id] || {}) }; if (x.st === 'open' && arenaOfFan(id) && !arenaReady(arenaOfFan(id))) x.st = 'soon'; return x; }).filter(x => all || !x.cat || x.st === 'open'); }   // all — katalog fanlari bilan (sayt, admin); aks holda Mini App reestri avvalgidek

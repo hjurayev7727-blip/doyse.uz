@@ -1,0 +1,12 @@
+/* 15.11 (egasi, iOS 27 — docs/IOS27-TIZIM.md): A+ tokenlari DOYSE palitrasiga — papka sarig'i, oq, qora, qizil (faqat urg'u); ko'k yo'q; faqat yorug' tema.
+   globals.css dan KEYIN ulanadi; [data-theme] ham — eski qorong'i bloklar ishlamasin. */
+:root,:root[data-theme]{
+  --gold:#F5B400;--gold-2:#F5B400;--gold-soft:#FFF4D1;--gold-edge:#B88700;--gold-ink:#111111;--gold-text:#111111;
+  --accent:#F5B400;
+  --amber:#111111;--amber-soft:#FFF4D1;
+  --fire:#E0001B;--fire-edge:#9A0014;
+  --t2:#FFF4D1;--t2-edge:#F5B400;--t2-ink:#111111;--t3-ink:#111111;
+  --no:#B00017;--no-fill:#FF3B30;--no-btn:#E0001B;--no-btn-edge:#9A0014;
+  --bg:#F6F5F2;--card:#FFFFFF;--ink:#111111;--mute:#3A3A38;--hint:#4A4A48;
+  --c-bg:#F6F5F2;--c-surface:#FFFFFF;--c-surface-2:#F1F0EC;--c-text:#111111;--c-muted:#3A3A38;--c-brand:#F5B400;--c-red:#FF3B30;
+  color-scheme:light}

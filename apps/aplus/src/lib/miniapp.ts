@@ -69,7 +69,7 @@ export function isRealMiniApp(app: Pick<WebApp, "initData" | "platform"> | undef
 
 const HEX = /^#[0-9a-f]{6}$/i;
 
-/** #abc → #aabbcc; boshqa formatlar — null */
+/** #bcb9b2 → #bcb9b2; boshqa formatlar — null */
 export function normalizeHex(v: string | null | undefined): string | null {
   const s = (v ?? "").trim();
   if (/^#[0-9a-f]{3}$/i.test(s)) return `#${s[1]}${s[1]}${s[2]}${s[2]}${s[3]}${s[3]}`.toLowerCase();
@@ -79,7 +79,7 @@ export function normalizeHex(v: string | null | undefined): string | null {
 /** Zaxira ranglar (globals.css bilan bir xil): yorug' — oq/kulrang, qorong'i — to'q ko'k */
 export const CHROME_FALLBACK = {
   light: { header: "#ffffff", bg: "#f5f7fa", bottom: "#ffffff" },
-  dark: { header: "#0f2138", bg: "#0a1628", bottom: "#0f2138" },
+  dark: { header: "#22201d", bg: "#171614", bottom: "#22201d" },
 } as const;
 
 /** Telegram sarlavha/fon/pastki panel ranglari: yuqori panel — --card, fon — --bg (o'qib bo'lmasa — zaxira) */

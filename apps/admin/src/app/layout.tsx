@@ -5,8 +5,10 @@ import { doyse } from "@/lib/doyse.ts";
 import { safe } from "@/lib/home.ts";
 import { BOLIMLAR } from "@/lib/sections.ts";
 import { getAdmin } from "@/lib/session.ts";
+import { Glass } from "./_c/Glass.tsx";
 import { Nav, type NavItem } from "./_c/Nav.tsx";
 import "./globals.css";
+import "../../../../packages/ui/glass.css";   // 15.11: nisbiy — @doyse/ui symlinki worktree da asosiy checkoutga qaraydi
 
 export const metadata: Metadata = { title: "DOYSE · Shtab", robots: { index: false, follow: false } };
 
@@ -35,13 +37,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
 
   return (
     <html lang="uz" data-theme="light">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        {/* eslint-disable-next-line @next/next/no-page-custom-font -- next/font build vaqtida tarmoq so'raydi; panel shriftsiz ham ishlaydi */}
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" />
-      </head>
       <body>
+        <Glass />
         {admin ? (
           <div className="app">
             <Nav items={items} who={admin.email} dev={admin.dev} sinov={process.env.ADMIN_MUHIT === "sinov"} />

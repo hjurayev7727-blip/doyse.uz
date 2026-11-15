@@ -6,8 +6,11 @@ import { ServiceWorkerRegister } from "@/components/sw-register";
 import { TelegramInit } from "@/components/telegram-init";
 import { V6Sprite } from "@/components/v6/sprite";
 import { LiveMotion } from "@/components/v6/motion";
+import { DoyseGlass } from "@/components/doyse-glass";
 import { LITE_SCRIPT, RS_GUARD } from "@/lib/head-scripts";
 import "./globals.css";
+import "./doyse-ios27.css";
+import "../../../../packages/ui/glass.css";
 
 // v6g: Onest — matn, Unbounded — raqamlar. O'zgaruvchan (variable) shriftlar: har tilga bitta fayl, barcha og'irliklar.
 const onest = Onest({ variable: "--font-onest", subsets: ["latin", "cyrillic"] });
@@ -32,7 +35,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#17212b" },
+    { media: "(prefers-color-scheme: dark)", color: "#21201d" },
   ],
 };
 
@@ -51,6 +54,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <TelegramInit />
         <PendingGuard />
         <LiveMotion />
+        <DoyseGlass />
       </body>
     </html>
   );

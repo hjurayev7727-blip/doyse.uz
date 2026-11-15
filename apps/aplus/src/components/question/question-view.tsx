@@ -166,7 +166,7 @@ function Multi({ payload, value, onChange, correct, disabled }: {
 }
 
 // juft ranglari: yashil/qizil yo'q — ular natija uchun band
-const PAIR = ["#1f5bff", "#d99a00", "#8b5cf6", "#0ea5a4", "#ec4899", "#f97316", "#64748b", "#14b8a6"];
+const PAIR = ["#706c62", "#d99a00", "#807b6f", "#12a47c", "#ec4899", "#f97316", "#787268", "#1db884"];
 
 /** Ikki ustun: chapdan bandni, o'ngdan javobni bosib juftlanadi (native <select> Telegram Android'da ochilmaydi) */
 function Matching({ payload, value, onChange, reveal, disabled }: {

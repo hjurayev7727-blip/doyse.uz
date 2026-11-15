@@ -19,7 +19,7 @@ const COL = /#[0-9a-fA-F]{3,8}\b|rgba?\(/g;
 const css = [...html.matchAll(/<style>([\s\S]*?)<\/style>/g)].map(m => m[1]).join('\n');
 assert.deepEqual(css.match(COL), null, 'inline CSS da qattiq rang');
 assert.deepEqual(fs.readFileSync(path.join(DIST, 'mini.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').match(COL), null, 'mini.css da qattiq rang');
-assert.match(html, /<html[^>]*data-theme="light"/);
+assert.match(html, /<html[^>]*data-theme="light"/);   // 15.11 kech: faqat yorug' tema
 assert.doesNotMatch(html, /setHeaderColor\('#/, 'Telegram sarlavhasi qattiq rang bilan');
 
 // 2b. dist dagi x.css/v33.css/arena.css: zumrad/marjon faqat «Tungi sud» va .dk qoidalarida qolishi mumkin
@@ -30,9 +30,9 @@ for (const f of RECOLOR) {
   assert.equal(left, 0, f + ': ' + left + ' ta eski rang qolgan');
 }
 
-// 3. yorug' tokenlar: matn/fon juftlari AA
+// 3. tokenlar (faqat yorug' tema): matn/fon juftlari AA
 const tok = fs.readFileSync(path.join(DIST, 'tokens.css'), 'utf8');
-const root = tok.slice(tok.indexOf(':root{'), tok.indexOf('}', tok.indexOf(':root{')));
+const root = tok.slice(tok.indexOf(':root,html[data-theme]{'), tok.indexOf('}', tok.indexOf(':root,html[data-theme]{')));   // 15.11: bitta (qora) tema bloki
 const T = Object.fromEntries([...root.matchAll(/--([\w-]+):(#[0-9A-Fa-f]{6})/g)].map(m => [m[1], m[2]]));
 const lum = h => { const c = [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255).map(v => v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
 const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };

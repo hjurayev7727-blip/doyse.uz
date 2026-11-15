@@ -18,7 +18,7 @@ function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(M
 function setScore(v){score=v;document.getElementById('psc').textContent=v}
 function bar(f){document.getElementById('pbar').style.width=(f*100)+'%'}
 var S={ok:function(){},no:function(){},flip:function(){},win:function(){}};function confetti(){}function flyCoin(){}
-var T={quiz:['Viktorina','#E9B44C','x'],tasnif:['Tasnif','#2BD4B4','x'],xotira:['Xotira','#A78BFA','x'],juft:['Juftlash','#F2786B'],gildirak:['G‘ildirak','#F472B6'],krossvord:['Krossvord','#A3E635']};
+var T={quiz:['Viktorina','#E9B44C','x'],tasnif:['Tasnif','#2BD4B4','x'],xotira:['Xotira','#A19C93','x'],juft:['Juftlash','#F2786B'],gildirak:['G‘ildirak','#F472B6'],krossvord:['Krossvord','#A3E635']};
 var I={krossvord:'<svg></svg>'},IMG={quiz:'/oyin/quiz.webp',tasnif:'/oyin/tasnif.webp',xotira:'/oyin/xotira.webp',juft:'/oyin/juft.webp',xron:'/oyin/xron.webp',gildirak:'/oyin/gildirak.webp',krossvord:'/oyin/krossvord.webp'};
 function art(t){return '<img src="'+IMG[t]+'">'}
 function result(ok,total,extra){clearInterval(timer);document.onkeydown=null;bar(1);LAST={type:G.type,ok:ok,total:total,miss:miss.slice()};pin.textContent='';

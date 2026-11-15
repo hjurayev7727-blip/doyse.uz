@@ -20,7 +20,7 @@ export function BoshSkeleton() {
   return (
     <Wrap sec="sec-bosh">
       <div className="hdrow"><S s={{ width: 84, height: 42, borderRadius: 14 }} /><S s={{ width: 72, height: 42, borderRadius: 14 }} /></div>
-      <div className="sk blue" style={{ height: 200, borderRadius: 28, marginBottom: 13, boxShadow: "0 6px 0 #B9CBFA", padding: "14px 16px" }}>
+      <div className="sk blue" style={{ height: 200, borderRadius: 28, marginBottom: 13, boxShadow: "0 6px 0 #CECBC6", padding: "14px 16px" }}>
         <S s={{ width: "56%", height: 40, borderRadius: 14, ...white }} />
         <S s={{ width: "52%", height: 24, marginTop: 10, ...white }} />
         <S s={{ height: 16, marginTop: 14, ...white }} />

@@ -48,13 +48,13 @@ describe("versiya va Mini App", () => {
 describe("ranglar", () => {
   it("hex normallashtiriladi", () => {
     expect(normalizeHex(" #FFF ")).toBe("#ffffff");
-    expect(normalizeHex("#0F2138")).toBe("#0f2138");
+    expect(normalizeHex("#22201D")).toBe("#22201d");
     expect(normalizeHex("rgb(1,2,3)")).toBeNull();
   });
   it("sarlavha/pastki panel — --card, fon — --bg; o'qib bo'lmasa — zaxira", () => {
     const vars: Record<string, string> = { "--card": " #ffffff", "--bg": "#f5f7fa" };
     expect(chromeColors("light", (n) => vars[n] ?? "")).toEqual({ header: "#ffffff", bg: "#f5f7fa", bottom: "#ffffff" });
-    expect(chromeColors("dark", () => "")).toEqual({ header: "#0f2138", bg: "#0a1628", bottom: "#0f2138" });
+    expect(chromeColors("dark", () => "")).toEqual({ header: "#22201d", bg: "#171614", bottom: "#22201d" });
   });
 });
 

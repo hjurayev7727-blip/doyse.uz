@@ -7,8 +7,8 @@ var WHO=null,TK=null,TKL=false,SGR='',STAB='topshiriq',SDATA={},JN=null,JNL=0,VI
 var UT=['quiz','tasnif','xotira','juft','tf','tartib','bosh','gildirak','anagram','kross','soz','guruh','millioner','norma','katak','quti','omad','bahs'];
 var KIND={quiz:'q',bosh:'q',gildirak:'q',millioner:'q',norma:'q',katak:'q',quti:'q',bahs:'q',omad:'ord',tasnif:'cat',guruh:'cat',tf:'tf',tartib:'ord',anagram:'word',kross:'word',soz:'word',xotira:'pair',juft:'pair'};
 var LIVE={quiz:1,bosh:1,gildirak:1,tf:1,millioner:1,kross:1};
-var UCOLS=['','#E3BE6B','#2BD4B4','#5AB8F0','#A78BFA','#F2786B'];
-var KC4=['#F2786B','#2E7CF6','#E9B44C','#14A38B'],KL4=['▲','◆','●','■'];
+var UCOLS=['','#E3BE6B','#2BD4B4','#B2AEA7','#A19C93','#F2786B'];
+var KC4=['#F2786B','#868074','#E9B44C','#14A38B'],KL4=['▲','◆','●','■'];
 function tl(t){return (T[t]||[t])[0]}
 function tapi(a,o){var b={a:a,tok:TK&&TK.tok};for(var k in o||{})b[k]=o[k];return api(b)}
 var MON=['yan','fev','mar','apr','may','iyun','iyul','avg','sen','okt','noy','dek'];function dd(t){var d=new Date(t);return d.getDate()+'-'+MON[d.getMonth()]}

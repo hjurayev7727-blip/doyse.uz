@@ -2,23 +2,23 @@
 <html lang="uz"><head><meta charset="utf-8"><title>DOYSE e'lon kartochkalari</title>
 <meta name="viewport" content="width=1080">
 <style>
-:root{--gold:#f1c65a;--gold2:#ffe6a0;--cyan:#61e2f4;--ok:#46e6a2;--bad:#ff6f80;--txt:#f2f5fd;--dim:#9aa5bd;--bg:#070b14;--glass:rgba(255,255,255,.055);--line:rgba(255,255,255,.1)}
+:root{--gold:#f1c65a;--gold2:#ffe6a0;--cyan:#d3d0cc;--ok:#46e6a2;--bad:#ff6f80;--txt:#f5f5f4;--dim:#a9a49c;--bg:#0b0b0a;--glass:rgba(255,255,255,.055);--line:rgba(255,255,255,.1)}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1350px;background:var(--bg);color:var(--txt);font-family:-apple-system,'SF Pro Display','Segoe UI',system-ui,sans-serif;overflow:hidden}
 .card{position:relative;width:1080px;height:1350px;overflow:hidden;display:none;padding:72px 72px 0}
 .card.on{display:block}
-.card::before{content:'';position:absolute;inset:-200px;background:radial-gradient(600px 500px at 85% 8%,rgba(241,198,90,.22),transparent 70%),radial-gradient(700px 600px at 0% 100%,rgba(97,226,244,.13),transparent 70%);pointer-events:none}
+.card::before{content:'';position:absolute;inset:-200px;background:radial-gradient(600px 500px at 85% 8%,rgba(241,198,90,.22),transparent 70%),radial-gradient(700px 600px at 0% 100%,rgba(211,208,204,.13),transparent 70%);pointer-events:none}
 .top{position:relative;display:flex;justify-content:space-between;align-items:center}
 .logo{font-weight:900;letter-spacing:14px;font-size:34px;color:var(--gold)}
 .num{font-size:24px;color:var(--dim);font-weight:700;letter-spacing:3px}
 .kick{position:relative;margin-top:54px;font-size:26px;font-weight:800;letter-spacing:4px;color:var(--cyan);text-transform:uppercase}
 h1{position:relative;margin-top:14px;font-size:68px;line-height:1.05;font-weight:900;letter-spacing:-1px}
 h1 em{font-style:normal;color:var(--gold)}
-.sub{position:relative;margin-top:22px;font-size:30px;line-height:1.35;color:#c9d2e6;max-width:900px}
-.phone{position:absolute;left:50%;bottom:-120px;transform:translateX(-50%);width:600px;height:880px;border-radius:70px;background:#0b1120;border:12px solid #1d2638;box-shadow:0 40px 120px rgba(0,0,0,.6),0 0 0 2px rgba(241,198,90,.25),0 0 90px rgba(241,198,90,.12);padding:54px 30px 30px;overflow:hidden}
+.sub{position:relative;margin-top:22px;font-size:30px;line-height:1.35;color:#d4d2cd;max-width:900px}
+.phone{position:absolute;left:50%;bottom:-120px;transform:translateX(-50%);width:600px;height:880px;border-radius:70px;background:#121110;border:12px solid #282622;box-shadow:0 40px 120px rgba(0,0,0,.6),0 0 0 2px rgba(241,198,90,.25),0 0 90px rgba(241,198,90,.12);padding:54px 30px 30px;overflow:hidden}
 .phone::before{content:'';position:absolute;top:16px;left:50%;transform:translateX(-50%);width:150px;height:30px;border-radius:20px;background:#000}
 .phone.wide{width:880px}
-.foot{position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,rgba(7,11,20,.96) 55%);display:flex;align-items:flex-end;justify-content:center;padding-bottom:30px;font-size:26px;font-weight:800;color:var(--gold2);letter-spacing:1px;z-index:5}
+.foot{position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,rgba(11,11,10,.96) 55%);display:flex;align-items:flex-end;justify-content:center;padding-bottom:30px;font-size:26px;font-weight:800;color:var(--gold2);letter-spacing:1px;z-index:5}
 /* ekran elementlari */
 .bar{display:flex;justify-content:space-between;align-items:center;font-size:17px;color:var(--dim);font-weight:700;letter-spacing:2px;margin-bottom:16px}
 .g{background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:18px;margin-bottom:14px}
@@ -29,11 +29,11 @@ h1 em{font-style:normal;color:var(--gold)}
 .timer{font-size:64px;font-weight:900;color:var(--cyan);text-align:center;line-height:1}
 .dim{color:var(--dim)}
 .pill{display:inline-block;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--glass);font-size:17px;font-weight:800;margin:0 8px 8px 0}
-.pill.on{background:var(--gold);color:#0a0e1a;border-color:var(--gold)}
+.pill.on{background:var(--gold);color:#0f0e0d;border-color:var(--gold)}
 .row{display:flex;align-items:center;gap:12px;margin:12px 0;font-size:19px;font-weight:700}
 .row .b{flex:1;height:14px;border-radius:9px;background:rgba(255,255,255,.07);overflow:hidden}
 .row .b i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--gold),#f5d98b)}
-.row .b i.c{background:linear-gradient(90deg,var(--cyan),#9cf1ff)}
+.row .b i.c{background:linear-gradient(90deg,var(--cyan),#e5e3e1)}
 .row .b i.r{background:linear-gradient(90deg,#ff6f80,#ffa0ab)}
 .row .v{width:62px;text-align:right;color:var(--gold2)}
 .mis{display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.035);margin-bottom:10px;font-size:18px;font-weight:800}
@@ -46,12 +46,12 @@ h1 em{font-style:normal;color:var(--gold)}
 .doc h3{font-size:25px;margin:6px 0 12px}
 .doc p{font-size:19px;line-height:1.5}
 .stamp{position:absolute;right:22px;top:20px;border:3px solid #b3261e;color:#b3261e;font:900 16px/1 -apple-system,sans-serif;letter-spacing:2px;padding:8px 10px;border-radius:8px;transform:rotate(8deg)}
-.tg{background:#17212b;border-radius:18px;padding:16px 18px;font-size:19px;line-height:1.45;margin-bottom:14px;max-width:94%}
+.tg{background:#21201d;border-radius:18px;padding:16px 18px;font-size:19px;line-height:1.45;margin-bottom:14px;max-width:94%}
 .tg b{color:#fff}
 .tg .t{font-size:14px;color:#6c7883;text-align:right;margin-top:4px}
-.tgbtn{background:#2b5278;border-radius:12px;padding:12px;text-align:center;font-weight:800;font-size:18px;margin-top:8px;color:#e8f1fb}
+.tgbtn{background:#534f48;border-radius:12px;padding:12px;text-align:center;font-weight:800;font-size:18px;margin-top:8px;color:#f1f0ee}
 .langs{display:flex;gap:10px;margin-bottom:14px}
-.badge{position:relative;display:inline-block;margin-top:30px;padding:14px 28px;border-radius:999px;background:linear-gradient(135deg,var(--gold),#f5d98b);color:#0a0e1a;font-weight:900;font-size:30px;box-shadow:0 10px 40px rgba(241,198,90,.35)}
+.badge{position:relative;display:inline-block;margin-top:30px;padding:14px 28px;border-radius:999px;background:linear-gradient(135deg,var(--gold),#f5d98b);color:#0f0e0d;font-weight:900;font-size:30px;box-shadow:0 10px 40px rgba(241,198,90,.35)}
 </style></head><body>
 
 <!-- 0. MUQOVA -->
@@ -206,8 +206,8 @@ h1 em{font-style:normal;color:var(--gold)}
  <div class="kick">Bot xabarnomalari</div>
  <h1>Hech narsani <em>o‘tkazib</em><br>yubormaysiz</h1>
  <div class="sub">Seminar boshlandi, natijangiz, yangi missiya, haftalik liga — bot o‘zi yozadi.</div>
- <div class="phone" style="background:#0e1621">
-  <div class="bar" style="color:#8a9aa9"><span>🤖 DOYSE</span><span>bot</span></div>
+ <div class="phone" style="background:#161513">
+  <div class="bar" style="color:#9d988e"><span>🤖 DOYSE</span><span>bot</span></div>
   <div class="tg">🚨 <b>Seminar boshlandi!</b><br>105 guruh · CHEGARALAR<br><br>Kirish uchun tugmani bosing.<div class="tgbtn">🎯 Seminarga kirish</div><div class="t">10:02</div></div>
   <div class="tg">🏁 <b>Seminar yakuni</b> · CHEGARALAR<br><br>Sizning ballingiz: <b>86</b><br>To‘g‘ri javoblar: 9 / 10<br>Jamoangiz (SIGMA): 1-o‘rin<div class="t">10:41</div></div>
   <div class="tg">🔓 Yangi missiya ochildi: <b>TARKIB</b><div class="t">10:42</div></div>

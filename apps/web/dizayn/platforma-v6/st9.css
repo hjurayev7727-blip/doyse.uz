@@ -48,8 +48,7 @@
 :root body main#vw:focus-visible{outline:0!important}
 
 /* kontrast: yordamchi matn WCAG AA (4.5:1) dan yuqori */
-html[data-theme=light]{--c-muted:#3F4859;--c-subtle:#4E5669}
-html:not([data-theme=light]){--c-muted:#C9C3B8;--c-subtle:#B2ACA2}
+/* 15.11: AA endi tokens.css da */
 
 /* footer havolalari — 44px bosish maydoni */
 :root body .ft4 nav a,:root body .ft4 .fl4 a,:root body .ft4 .fl4 button{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}

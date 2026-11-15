@@ -43,7 +43,7 @@ export async function GET(_req: Request, ctx: { params: Promise<{ id: string }> 
   const participants = count ?? 0;
   const date = new Date(c.starts_at).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" });
   const rank = e.rank;
-  const medal = rank <= 3 ? ["#e2c15a", "#d7dbe2", "#e6c2a0"][rank - 1] : "#e2c15a";
+  const medal = rank <= 3 ? ["#e2c15a", "#dcdbd7", "#e6c2a0"][rank - 1] : "#e2c15a";
   const title = c.title.toUpperCase();
 
   const sansText = `A+ Huquq ${title} ${date} ${name} ${participants} ishtirokchi orasida ${e.correct ?? 0} / ${total} to'g'ri javob HUQUQ MUSOBAQASI O'RIN Sen ham sinab ko'r @aplushuquq_bot 0123456789—·`;
@@ -57,14 +57,14 @@ export async function GET(_req: Request, ctx: { params: Promise<{ id: string }> 
 
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", background: "linear-gradient(160deg, #0b1f3a 0%, #132d52 55%, #1d3f6e 100%)", color: "#fff", fontFamily: "Inter", position: "relative" }}>
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", background: "linear-gradient(160deg, #201f1c 0%, #2f2d29 55%, #413f39 100%)", color: "#fff", fontFamily: "Inter", position: "relative" }}>
         <div style={{ position: "absolute", top: -220, right: -220, width: 640, height: 640, borderRadius: 640, background: "radial-gradient(circle, rgba(226,193,90,.28), rgba(226,193,90,0) 70%)", display: "flex" }} />
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "64px 72px 0" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-            <div style={{ width: 64, height: 64, borderRadius: 16, background: "#c9a227", color: "#0b1f3a", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Playfair", fontSize: 30, fontWeight: 800 }}>A+</div>
+            <div style={{ width: 64, height: 64, borderRadius: 16, background: "#c9a227", color: "#201f1c", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Playfair", fontSize: 30, fontWeight: 800 }}>A+</div>
             <div style={{ fontSize: 34, fontWeight: 800 }}>A+ Huquq</div>
           </div>
-          <div style={{ fontSize: 26, color: "#b9c6da", fontWeight: 500 }}>{date}</div>
+          <div style={{ fontSize: 26, color: "#c7c5bf", fontWeight: 500 }}>{date}</div>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", marginTop: 70 }}>
@@ -74,14 +74,14 @@ export async function GET(_req: Request, ctx: { params: Promise<{ id: string }> 
             <div style={{ fontFamily: "Playfair", fontSize: rank < 10 ? 150 : 120, fontWeight: 800, color: medal, lineHeight: 1 }}>{String(rank)}</div>
             <div style={{ fontSize: 30, letterSpacing: 8, fontWeight: 800, color: medal, marginTop: 6 }}>{"O'RIN"}</div>
           </div>
-          <div style={{ fontSize: 30, color: "#d6deea", marginTop: 26, fontWeight: 500 }}>{`${participants} ishtirokchi orasida`}</div>
+          <div style={{ fontSize: 30, color: "#dfddda", marginTop: 26, fontWeight: 500 }}>{`${participants} ishtirokchi orasida`}</div>
           <div style={{ fontSize: 50, fontWeight: 800, marginTop: 36, textAlign: "center", maxWidth: 940 }}>{name}</div>
           <div style={{ display: "flex", marginTop: 18, padding: "14px 34px", borderRadius: 999, background: "rgba(226,193,90,.16)", fontSize: 32, fontWeight: 800, color: "#f7eed2" }}>
             {`${e.correct ?? 0} / ${total} to'g'ri javob`}
           </div>
         </div>
 
-        <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 110, background: "#c9a227", color: "#0b1f3a", display: "flex", alignItems: "center", justifyContent: "space-between", padding: "0 72px", fontSize: 30, fontWeight: 800 }}>
+        <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 110, background: "#c9a227", color: "#201f1c", display: "flex", alignItems: "center", justifyContent: "space-between", padding: "0 72px", fontSize: 30, fontWeight: 800 }}>
           <div style={{ display: "flex" }}>{"Sen ham sinab ko'r"}</div>
           <div style={{ display: "flex" }}>@aplushuquq_bot</div>
         </div>

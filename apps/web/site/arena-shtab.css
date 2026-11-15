@@ -1,5 +1,5 @@
 /* v17 «Arena yorug'» — o'qituvchi paneli va proyektor (o'qituvchi 06.10: ikkalasi ham oq fon, urg'u amber) */
-:root{--bg:#FFFFFF;--glass:#FFFFFF;--glass2:#F1F2F8;--line:#E3E5EF;--txt:#1B1F3B;--dim:#6B7090;--gold:#C98300;--cyan:#2563EB;--ok:#16A34A;--bad:#E5484D;--amb:#F5B83D;--ambd:#C98A0B}
+:root{--bg:#FFFFFF;--glass:#FFFFFF;--glass2:#F1F2F8;--line:#E6E5E3;--txt:#22211E;--dim:#767167;--gold:#C98300;--cyan:#726D63;--ok:#16A34A;--bad:#E5484D;--amb:#F5B83D;--ambd:#C98A0B}
 html,body{background:#F7F8FC!important;color:var(--txt)}
 body::before{display:none!important}
 .glass{background:#FFFFFF!important;border:2px solid var(--line)!important;box-shadow:0 4px 0 var(--line);backdrop-filter:none!important}

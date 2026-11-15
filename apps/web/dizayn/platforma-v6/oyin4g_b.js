@@ -2,7 +2,7 @@
    Har o'yin o'z sahnasini chizadi (emoji yo'q — SVG + CSS); hisob, taymer va kuchaytirgichlar dvigatelda (oyin3core.js → GX).
    Uslublar: oyin4g_b.css — hamma klass g4b- bilan boshlanadi. X.hit har savolga bir marta chaqiriladi. */
 window.O3Games = Object.assign(window.O3Games || {}, (() => {
-const INK = '#0B1B3A';
+const INK = '#1D1C19';
 const svg = (cls, vb, inner) => `<svg class="${cls}" viewBox="${vb}" aria-hidden="true">${inner}</svg>`;
 const $ = (X, s) => X.stg.querySelector(s);
 const $$ = (X, s) => [...X.stg.querySelectorAll(s)];
@@ -65,7 +65,7 @@ function mole(X, D, fin, n) {
 
 /* ---------- Samolyot: 3 yo'lakli osmon, qog'oz samolyotdagi Doysecha, o'ngdan suzib keladigan javob bulutlari ---------- */
 const PLANE = svg('g4b-pp', '0 0 120 64', `<path d="M6 38L114 10 72 58 58 44z" fill="#fff" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>` +
-  `<path d="M58 44L114 10 72 58z" fill="#C9DBFF" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/><path d="M30 35l44-13" stroke="#F5B400" stroke-width="6" stroke-linecap="round"/>`);
+  `<path d="M58 44L114 10 72 58z" fill="#DCDAD7" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/><path d="M30 35l44-13" stroke="#F5B400" stroke-width="6" stroke-linecap="round"/>`);
 const planeHtml = (X, q, opts, tip) => `<div class="o3q sm">${X.h(q.q)}</div><div class="g4b-sky"><i class="g4b-sun"></i><i class="g4b-hill g4b-far"></i><i class="g4b-hill"></i>` +
   [0, 1, 2].map(l => `<button class="g4b-lane" data-ln="${l}" style="--l:${l}" aria-label="${l + 1}-yo‘lak"></button>`).join('') +
   opts.map((j, l) => `<div class="g4b-cloud" data-o3o="${j}" style="--l:${l}">${X.h(q.o[j])}</div>`).join('') +
@@ -96,7 +96,7 @@ function plane(X, D, fin, n) {
 
 /* ---------- Labirint: tungi bog', butalar — devor, burchaklarda 4 javob darvozasi, fonarli qorovul quvadi ---------- */
 const WL = [6, 8, 16, 18], CR = [0, 4, 20, 24], ABCD = 'ABCD';
-const GUARD = svg('g4b-gd', '0 0 40 40', `<path d="M8 39v-8a12 11 0 0 1 24 0v8z" fill="#3B82F6" stroke="${INK}" stroke-width="3"/><circle cx="20" cy="16" r="8" fill="#FFD9B0" stroke="${INK}" stroke-width="3"/>` +
+const GUARD = svg('g4b-gd', '0 0 40 40', `<path d="M8 39v-8a12 11 0 0 1 24 0v8z" fill="#D9D4CB" stroke="${INK}" stroke-width="3"/><circle cx="20" cy="16" r="8" fill="#FFD9B0" stroke="${INK}" stroke-width="3"/>` +
   `<path d="M10 13a10 9 0 0 1 20 0z" fill="${INK}"/><path d="M9 13h25" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="8" r="2" fill="#F5B400"/>` +
   `<circle cx="17" cy="17" r="1.6" fill="${INK}"/><circle cx="23" cy="17" r="1.6" fill="${INK}"/><path d="M33 23v4" stroke="${INK}" stroke-width="2.5"/><rect x="29" y="27" width="8" height="10" rx="3" fill="#F5B400" stroke="${INK}" stroke-width="2.5"/>`);
 const near = c => [c - 5, c + 5, c % 5 ? c - 1 : -1, c % 5 < 4 ? c + 1 : -1].filter(t => t >= 0 && t < 25 && !WL.includes(t));

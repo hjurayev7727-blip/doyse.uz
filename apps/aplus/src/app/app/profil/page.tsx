@@ -68,9 +68,9 @@ export default async function ProfilePage({ searchParams }: PageProps<"/app/prof
       settings: [
         { href: "/app/natijalar", icon: "redo", bg: "#FFEBD6", fg: "#C2530A", label: "Natijalar tarixi" },
         { href: "/app/reyting", icon: "trophy", bg: "#FFF4CC", fg: "#8F5A00", label: "Reyting" },
-        { href: "/app/premium", icon: "star", bg: "#E3EBFF", fg: "#1747D6", label: "Tarif", value: premium ? "Premium" : "Bepul" },
+        { href: "/app/premium", icon: "star", bg: "#ECEBE9", fg: "#5B574F", label: "Tarif", value: premium ? "Premium" : "Bepul" },
         { href: profile.telegram_id ? "#telegram" : "/app/profil?boglash=1#telegram", icon: "send", bg: "#E2F6EC", fg: "#0A7549", label: "Telegram", value: profile.telegram_id ? "bog‘langan" : "bog‘lash" },
-        { href: "/app/yordam", icon: "help", bg: "#EEF1F6", fg: "#55617E", label: "Yordam" },
+        { href: "/app/yordam", icon: "help", bg: "#EEF1F6", fg: "#656158", label: "Yordam" },
       ],
     }}>
     <div className="mt-6 space-y-6">

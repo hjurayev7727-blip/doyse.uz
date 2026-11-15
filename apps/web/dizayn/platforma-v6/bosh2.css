@@ -6,7 +6,7 @@ html:not([data-theme=light]){--q2bg2:#0B0B0D;--q2tx2:#F5F5F0;--q2mu2:rgba(245,24
 html{background:var(--q2bg2)!important}
 /* shisha ortidagi iliq aurora — sekin suzadi */
 body::before{background:radial-gradient(38vw 38vw at 8% 55%,rgba(255,196,0,.22),transparent 70%),radial-gradient(34vw 34vw at 92% 80%,rgba(255,140,40,.16),transparent 70%),radial-gradient(30vw 30vw at 60% 20%,rgba(255,216,77,.14),transparent 70%)!important;animation:au2 26s ease-in-out infinite alternate}
-html:not([data-theme=light]) body::before{background:radial-gradient(38vw 38vw at 8% 55%,rgba(255,196,0,.13),transparent 70%),radial-gradient(34vw 34vw at 92% 80%,rgba(255,120,30,.10),transparent 70%),radial-gradient(30vw 30vw at 60% 20%,rgba(80,110,220,.10),transparent 70%)!important}
+html:not([data-theme=light]) body::before{background:radial-gradient(38vw 38vw at 8% 55%,rgba(255,196,0,.13),transparent 70%),radial-gradient(34vw 34vw at 92% 80%,rgba(255,120,30,.10),transparent 70%),radial-gradient(30vw 30vw at 60% 20%,rgba(123,117,107,.10),transparent 70%)!important}
 @keyframes au2{to{transform:translate3d(2vw,3vh,0) scale(1.08)}}
 :root body .v2{color:var(--q2tx2)}
 :root body .v2 h1,:root body .v2 h2,:root body .v2 h3{color:var(--q2tx2)}

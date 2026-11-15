@@ -14,7 +14,7 @@ function nums19(){const N=STATS.n||{},op=(STATS.fans||[]).filter(f=>f.st==='open
 function fans19(){const F=STATS.fans||[],op=F.filter(f=>f.st==='open'),sn=F.filter(f=>f.st!=='open');
  return `<section class="s19"><h2 class="rv19">Fanlar</h2><p class="sb19 rv19">Fanni bosing — mavzular ochiladi.</p><div class="ac19">${op.map(f=>{const L=fanTopics(f.id),p=fanProg(f.id);
   return `<details><summary><span class="ic19" style="background:${fanColor(f.id)}">${fanIcon(f.id,22)}</span><span>${esc(f.n)}<small>${L.length} ta doyse${p[0]?` · ${p[0]} yakunlangan`:''}</small></span></summary><ol class="dc19">${L.map(t=>`<li><a href="#/darslar/m/${t.k}">${esc(t.title)}</a></li>`).join('')}</ol><a class="ghost" href="#/doyse" data-df="${f.id}">Fan sahifasi →</a></details>`}).join('')}`+
-  (sn.length?`<details class="sn19"><summary><span class="ic19" style="background:#9AA2B3">${fanIcon('xoh',22)}</span><span>Yana ${sn.length} fan<em>Tez kunda</em><small>${sn.map(f=>esc(f.n)).join(', ')}</small></span></summary></details>`:'')+'</div></section>'}
+  (sn.length?`<details class="sn19"><summary><span class="ic19" style="background:#A6A198">${fanIcon('xoh',22)}</span><span>Yana ${sn.length} fan<em>Tez kunda</em><small>${sn.map(f=>esc(f.n)).join(', ')}</small></span></summary></details>`:'')+'</div></section>'}
 function games19(){const ty=Object.keys(BK18).filter(mixOn);if(!ty.length)return '';
  return `<section class="s19"><h2 class="rv19">Mashqlar</h2><p class="sb19 rv19">Turini tanlang, keyin mavzularni belgilang.</p><div class="gt19">${ty.map(t=>`<a class="rv19" href="#/kashf/${t}" style="--c:${T[t][1]}">${IMG[t]?`<img src="${IMG[t]}" alt="" loading="lazy">`:''}<b>${T[t][0]}</b><small>Mavzu tanlab boshlash</small></a>`).join('')}</div></section>`}
 // hero ostida: kod maydoni (darsJoin — v18) va uch bo‘lim kartasi
@@ -37,7 +37,7 @@ function drStart(fan){DR={fan,q:[],i:0,ok:[],ld:1};const T=fanTopics(fan),n=Math
 function drFinish(){const bad=DR.q.filter((_,j)=>!DR.ok[j]).map(x=>x.t),rest=fanTopics(DR.fan).filter(t=>!topicDone(t)&&bad.indexOf(t)<0),k=[...bad,...rest].slice(0,3).map(t=>t.k);
  sset('dy_plan',JSON.stringify({fan:DR.fan,k,s:DR.ok.filter(Boolean).length,n:DR.q.length}));resSave('daraja',DR.fan,DR.q.length,DR.ok.filter(Boolean).length)}
 V.daraja=()=>{const F=(STATS.fans||[]).filter(f=>f.st==='open'),Z=(STATS.fans||[]).filter(f=>f.st!=='open');   // 14.11 (5-poll): banki yo'q fan — «Tez kunda» + xabar (st12 data-bell12)
- if(!DR)return `<div class="dr19"><span class="k19">Daraja testi</span><h1>Qaysi fandan tekshiramiz?</h1><p class="sb19">5 ta savol, har biri boshqa mavzudan. Natijaga qarab shaxsiy reja tuziladi.</p><div class="df19">${F.map(f=>`<button class="dfb19" data-dr="${f.id}"><span class="ic19" style="background:${fanColor(f.id)}">${fanIcon(f.id,22)}</span>${esc(f.n)}</button>`).join('')}${Z.map(f=>{const w=bell12().includes(f.id);return `<button class="dfb19 sz19" data-bell12="${f.id}"${w?' disabled':''}><span class="ic19" style="background:#9AA2B3">${fanIcon(f.id,22)}</span>${esc(f.n)}<small class="fb12">${w?'Ochilganda xabar beramiz':'Tez kunda · ochilganda xabar bering'}</small></button>`}).join('')}</div></div>`;
+ if(!DR)return `<div class="dr19"><span class="k19">Daraja testi</span><h1>Qaysi fandan tekshiramiz?</h1><p class="sb19">5 ta savol, har biri boshqa mavzudan. Natijaga qarab shaxsiy reja tuziladi.</p><div class="df19">${F.map(f=>`<button class="dfb19" data-dr="${f.id}"><span class="ic19" style="background:${fanColor(f.id)}">${fanIcon(f.id,22)}</span>${esc(f.n)}</button>`).join('')}${Z.map(f=>{const w=bell12().includes(f.id);return `<button class="dfb19 sz19" data-bell12="${f.id}"${w?' disabled':''}><span class="ic19" style="background:#A6A198">${fanIcon(f.id,22)}</span>${esc(f.n)}<small class="fb12">${w?'Ochilganda xabar beramiz':'Tez kunda · ochilganda xabar bering'}</small></button>`}).join('')}</div></div>`;
  if(DR.ld)return `<div class="ld9">${XD('oylayapti',110,null,1)}<p>Savollar tayyorlanmoqda…</p></div>`;
  if(!DR.q.length){DR=null;return `<div class="ld9">${XD('hechqisi',110)}<p>Savollarni yuklab bo‘lmadi. Qayta urinib ko‘ring.</p><a class="pill" href="#/daraja">Qayta</a></div>`}
  if(DR.i>=DR.q.length){const P=planGet(),L=(P?.k||[]).map(k=>TP.find(t=>t.k===k)).filter(Boolean),s=DR.ok.filter(Boolean).length;
@@ -90,7 +90,7 @@ const _pf19=V.profil;V.profil=a=>{if(guest||!MEOK)return _pf19(a);presLoad();if(
 function ptabs19(k){if(!guest&&!WHO&&typeof whoLoad==='function'&&!V._wl8){V._wl8=1;whoLoad()}
  const tb=(id,go,n)=>`<button role="tab" data-go="${go}" aria-selected="${k===id}">${n}</button>`;
  return `<div class="stabs" role="tablist">${tb('profil','#/profil','Men')}${tb('reyting','#/reyting','Reyting')}${WHO?.admin?tb('admin','#/admin','Boshqaruv'):''}</div>`}
-const TEMA19='<div class="set19"><span>Ko‘rinish</span><button class="ghost" data-theme>Yorug‘ / tungi tema</button></div>';
+const TEMA19='<div class="set19"><span>Ko‘rinish</span><i data-lg-tg></i></div>';   // 15.11: tema yo'q (faqat qora) — o'rniga «Yengil ko'rinish» (packages/ui/glass.js)
 for(const k of ['profil','reyting','admin']){const f=V[k];V[k]=a=>{if(k==='admin'&&!guest&&WHO&&!WHO.admin)return V.profil(a);
  return ptabs19(k)+f(a)+(k==='profil'?TEMA19:'')}}
 /* ---------- 382–384: Slides — ma'ruza taqdimoti sayt ichida (PDF→webp, Telegram webview PDF ochmaydi) ---------- */
@@ -123,7 +123,7 @@ const CO19=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){
 new MutationObserver(()=>{for(const b of document.querySelectorAll('[data-n19]:not([data-c19])')){b.dataset.c19=1;CO19.observe(b)}story19Tick()}).observe(document.body,{childList:true,subtree:true});
 /* ---------- 387: yagona tizim saytda — Profil ID (nusxalash) + «Mening loyihalarim» (DOYSE, A+ Huquq, Ilmiy agent) ---------- */
 let HUB;
-const PL19=[['aplus','A+ Huquq','Milliy sertifikatga tayyorlov','A+','#002C86','https://t.me/aplushuquq_bot?startapp=src_doyse'],['ilmiy','Ilmiy agent','Maqola, dissertatsiya, patent','IA','#4338CA','https://t.me/ilmiyagentbot?startapp=src_doyse']];
+const PL19=[['aplus','A+ Huquq','Milliy sertifikatga tayyorlov','A+','#373530','https://t.me/aplushuquq_bot?startapp=src_doyse'],['ilmiy','Ilmiy agent','Maqola, dissertatsiya, patent','IA','#55514A','https://t.me/ilmiyagentbot?startapp=src_doyse']];
 function hub19(){if(HUB===undefined){HUB=null;api({a:'web.hub',token:SES}).then(r=>{HUB=r?.hub||false;if(/^#\/profil/.test(location.hash))route()}).catch(()=>{HUB=false})}
  const no=HUB?.profile_no??AP?.profile_no,code=no!=null?hjno(no):'',by={};for(const a of HUB?.apps||[])by[a.app]=a;
  const row=(n,d,ic,c,st,u)=>`<a class="lp19r" href="${u}" target="_blank" rel="noopener"><span class="li19" style="background:${c}">${ic}</span><span><b>${n}</b><small>${d}</small></span><em>${st}</em></a>`;
@@ -134,19 +134,12 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-logout]'))HUB=u
 // huquqiy hujjatlar havolasi — Mini App'da footer yo'q, Profil oxiri yagona doimiy joy
 const _pfL=V.profil;V.profil=a=>`${_pfL(a)}<p class="sub2" style="margin:28px 0 8px;text-align:center;font-size:13px"><a href="/maxfiylik">Maxfiylik siyosati</a> · <a href="/shartlar">Foydalanish shartlari</a></p>`;
 /* ---------- 10.11: akkaunt menyusi (Linear/Vercel andozasi) — avatar: Profil · Admin · Tema · Chiqish; tepadagi menyuda «Profil» yo'q ---------- */
-const THM19=[['light','Kun'],['dark','Tun'],['auto','Qurilma']];
-const thmNow19=()=>{let s=null;try{s=localStorage.getItem('dy_theme')}catch(e){}return s===null?'auto':s==='light'?'light':'dark'};
-const thmSet19=m=>{const h=document.documentElement;try{m==='auto'?localStorage.removeItem('dy_theme'):localStorage.setItem('dy_theme',m==='light'?'light':'')}catch(e){}
- h.dataset.theme=(m==='light'||(m==='auto'&&!matchMedia('(prefers-color-scheme: dark)').matches))?'light':''};
 const accMenu19=()=>`<div class="acc19m" role="menu"><div class="acc19h"><b>${esc(ME.name||'Foydalanuvchi')}</b><small>${ME.staff?(WHO?.admin?'Admin':'O‘qituvchi'):'Talaba'}</small></div>`+
  `<a role="menuitem" href="#/profil">Profil</a>${WHO?.admin?'<a role="menuitem" href="#/admin">Admin panel</a>':''}`+
- `<div class="acc19t" role="group" aria-label="Tema"><span>Tema</span><div>${THM19.map(([k,n])=>`<button data-thm="${k}" aria-pressed="${thmNow19()===k}">${n}</button>`).join('')}</div></div>`+
  `<button role="menuitem" class="acc19x" data-logout>Chiqish</button></div>`;
 const _top19=top2;top2=()=>{_top19();const a=$('tbr')?.querySelector('a[href="#/profil"]');if(a)a.outerHTML=`<div class="acc19"><button class="acc19b" data-acc aria-haspopup="menu" aria-expanded="false" aria-label="Akkaunt menyusi">${av(ME.name||'D')}</button></div>`};
 const accClose19=()=>{const w=document.querySelector('.acc19');if(!w)return;w.querySelector('.acc19m')?.remove();w.querySelector('[data-acc]')?.setAttribute('aria-expanded','false')};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-acc]');
  if(b){e.stopPropagation();const w=b.parentNode;if(w.querySelector('.acc19m'))return accClose19();w.insertAdjacentHTML('beforeend',accMenu19());b.setAttribute('aria-expanded','true');return}
- const t=e.target.closest('[data-thm]');if(t){thmSet19(t.dataset.thm);for(const x of document.querySelectorAll('[data-thm]'))x.setAttribute('aria-pressed',String(x===t));return}
  if(!e.target.closest('.acc19m')||e.target.closest('a'))accClose19()});
 addEventListener('keydown',e=>{if(e.key==='Escape')accClose19()});
-matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',()=>{if(thmNow19()==='auto')thmSet19('auto')});

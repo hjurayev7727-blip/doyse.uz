@@ -8,7 +8,8 @@ import path from 'node:path';
 
 const HERE = import.meta.dirname;
 const SRC = path.join(HERE, 'src'), DIST = path.join(HERE, 'dist');
-const SITE = path.join(HERE, '../web/site'), TOKENS = path.join(HERE, '../../packages/ui/tokens.css');
+const SITE = path.join(HERE, '../web/site'), UI = path.join(HERE, '../../packages/ui'), TOKENS = path.join(UI, 'tokens.css');
+const GLASS = ['glass.css', 'glass.js'];   // 15.11: Liquid Glass — packages/ui dan to'g'ridan-to'g'ri
 
 // index.html dagi src="…"/href="…" (document.write ichidagilar ham) + JS ichida nomi bilan yuklanadigan fayllar
 export function localRefs(html) {
@@ -67,10 +68,11 @@ function build() {
   fs.rmSync(DIST, { recursive: true, force: true });
   fs.cpSync(SRC, DIST, { recursive: true });
   fs.writeFileSync(path.join(DIST, 'tokens.css'), tokensOnly(fs.readFileSync(TOKENS, 'utf8')));
+  for (const f of GLASS) fs.copyFileSync(path.join(UI, f), path.join(DIST, f));
   const own = new Set(fs.readdirSync(SRC));
   const missing = [];
   for (const f of localRefs(fs.readFileSync(path.join(SRC, 'index.html'), 'utf8'))) {
-    if (own.has(f) || f === 'tokens.css') continue;
+    if (own.has(f) || f === 'tokens.css' || GLASS.includes(f)) continue;
     const from = path.join(SITE, f);
     if (!fs.existsSync(from)) { missing.push(f); continue; }
     fs.mkdirSync(path.dirname(path.join(DIST, f)), { recursive: true });

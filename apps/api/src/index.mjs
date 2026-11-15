@@ -195,7 +195,7 @@ const app = {
     }
     if (req.method === 'GET' && u.searchParams.get('action') === 'stats') {   // sayt v2: edge keshi 1 soat — D1 ga har tashrifda bormaydi
       // 15.11: kesh har markazda alohida (Cache API) — tozalash o'rniga versiya: fan holati o'zgarsa `fanv` oshadi, kalit yangilanadi; k=3 — 21 yangi fan (javob o'zgardi)
-      const key = new Request(u.origin + '/api?action=stats&k=3&v=' + ((await S.get('fanv')) || 0)), hit = await caches.default.match(key);
+      const key = new Request(u.origin + '/api?action=stats&k=5&v=' + ((await S.get('fanv')) || 0)), hit = await caches.default.match(key);
       // keshdan olinganda Cloudflare zona sozlamasi (Browser Cache TTL, 4 soat) max-age ni 14400 ga almashtiradi — o'z sarlavhamizni qaytaramiz
       if (hit) { const h = new Response(hit.body, hit); h.headers.set('Cache-Control', 'public, max-age=60, s-maxage=3600'); return h; }
       let body; try { body = await pubStats(S); } catch (e) { console.error(e?.stack || e); ctx.waitUntil(logErr(S, 'stats', e)); return reply(req, { err: 'srv' }); }

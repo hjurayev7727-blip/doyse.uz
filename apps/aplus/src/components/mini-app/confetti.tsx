@@ -4,7 +4,7 @@
 import { useEffect } from "react";
 import { haptic } from "@/lib/haptic";
 
-const COLORS = ["#002C86", "#00EAFC", "#F6C163", "#FFD98A", "#FFFFFF", "#1d3f6e"];
+const COLORS = ["#373530", "#00EAFC", "#F6C163", "#FFD98A", "#FFFFFF", "#413f39"];
 const DURATION = 2200;
 
 type P = { x: number; y: number; vx: number; vy: number; r: number; vr: number; w: number; h: number; c: string };
