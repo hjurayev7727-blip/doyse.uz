@@ -270,8 +270,8 @@ const app = {
         try {
           await flush(S, true);
           const d = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10), rr = (await S.db.prepare("SELECT n FROM stat WHERE day = ? AND k = 'rr'").bind(d).first())?.n || 0;
-          if (rr > 3.5e6 && (await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('rr_warn_' + d, String(rr)).run()).meta.changes)   // v30: 70% (audit poll)
-            await notifyTeachers(S, 'tAlert', { w: 'Baza', m: '⚠️ Baza limiti 70%: bugun ' + Math.round(rr / 1e5) / 10 + ' mln / 5 mln qator o‘qildi. Limit tugasa ilova ertasigacha ishlamaydi.' });
+          if (rr > 4.5e6 && (await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('rr_warn_' + d, String(rr)).run()).meta.changes)   // 15.11: 90% (egasi: «90 foizdan oshsa yetadi»)
+            await notifyTeachers(S, 'tAlert', { w: 'Baza', m: '⚠️ Baza limiti 90%: bugun ' + Math.round(rr / 1e5) / 10 + ' mln / 5 mln qator o‘qildi. Limit tugasa ilova ertasigacha ishlamaydi.' });
           // 16-poll (15): so'rovlar soni (bepul 100 ming/kun) va xatolar sakrashi — kuniga bir martadan ogohlantirish
           const st = (await S.db.prepare("SELECT k, n FROM stat WHERE day = ? AND k IN ('req', 'err')").bind(d).all()).results, sn = k => st.find(x => x.k === k)?.n || 0;
           for (const [k, lim, m] of [['req', 7e4, `⚠️ So‘rovlar 70%: bugun ${sn('req')} / 100 000. Limit tugasa sayt va ilova ertasigacha to‘xtaydi.`], ['err', 50, `⚠️ Bugun ${sn('err')} ta server xatosi. Panel → Holat bo‘limida tafsilot.`]])
