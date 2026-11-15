@@ -31,6 +31,7 @@ node scripts/admin-config.mjs apps/admin/wrangler.jsonc
 [ -f scripts/sinov.env ] || { echo "❌ scripts/sinov.env yo'q — docs/ADMIN-SINOV.md (b)."; exit 1; }
 . scripts/sinov.env
 if [ "$M" = sinov ]; then AUD="$SINOV_ACCESS_AUD"; EM="$SINOV_ADMIN_EMAILS"; ENVF="--env=sinov"; else AUD="$PROD_ACCESS_AUD"; EM="$PROD_ADMIN_EMAILS"; ENVF="--env="; fi
+export CLOUDFLARE_ENV="${ENVF#--env=}"   # 15.11: build ichidagi wrangler chaqiruvlari ham shu muhitni ko'rsin («Multiple environments» ogohlantirishi)
 P=$(printf '%s' "$M" | tr '[:lower:]' '[:upper:]')
 printf '%s' "$ACCESS_TEAM_DOMAIN" | grep -Eqx '[a-z0-9-]+\.cloudflareaccess\.com' || { echo "❌ scripts/sinov.env: ACCESS_TEAM_DOMAIN yo'q yoki noto'g'ri."; exit 1; }
 printf '%s' "$AUD" | grep -Eqx '[0-9a-f]{32,128}' || { echo "❌ scripts/sinov.env: ${P}_ACCESS_AUD yo'q yoki noto'g'ri (Access ilovasining AUD tegi)."; exit 1; }

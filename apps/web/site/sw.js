@@ -17,6 +17,9 @@ function keyOf(req, u) {
   if (req.mode === 'navigate') return new Request(u.origin + u.pathname.replace(/\.html$/, ''));
   return req;
 }
+const OFFLINE = '<!doctype html><html lang="uz"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DOYSE</title>' +
+  '<body style="font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;padding:24px">' +
+  '<div><p>Internet aloqasi yo‘q yoki sahifa ochilmadi.</p><p><a href="">Qayta urinish</a></p></div></html>';
 function withTimeout(p, ms) { return Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), ms))]); }
 
 self.addEventListener('fetch', e => {
@@ -43,8 +46,9 @@ self.addEventListener('fetch', e => {
       const hit = await caches.match(key);
       if (hit) return hit;
       try { return await net; } catch (e2) {}   // keshda yo'q — tarmoqni oxirigacha kutamiz
-      if (nav) { const fb = await caches.match(new Request(u.origin + '/talaba')); if (fb) return fb; }
-      throw err;
+      if (!nav) throw err;
+      // 15.11: sahifa so'rovida xato tashlansa brauzerning o'z xato sahifasi chiqadi — keshdagi bosh sahifa (sayt: /talaba, Mini App: /), bo'lmasa qayta urinadigan sahifa
+      return await caches.match(new Request(u.origin + '/talaba')) || await caches.match(new Request(u.origin + '/')) || new Response(OFFLINE, { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
     }
   })());
 });

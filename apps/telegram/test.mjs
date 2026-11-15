@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import vm from 'node:vm';
 import { localRefs, recolor, family, RECOLOR } from './build.mjs';
 
 const HERE = import.meta.dirname, DIST = path.join(HERE, 'dist');
@@ -41,5 +42,20 @@ for (const [a, b] of PAIRS) {
   assert.ok(T[a] && T[b], 'token yo\'q: ' + a + '/' + b);
   const r = ratio(T[a], T[b]);
   assert.ok(r >= 4.5, `${a} / ${b}: ${r.toFixed(2)}:1 < 4.5`);
+}
+// 4. sw.js: tarmoq yiqilganda sahifa so'rovi xato tashlamaydi (15.11: brauzerning xato sahifasi chiqardi)
+{
+  const store = new Map(); let handler;
+  const ctx = vm.createContext({ URL, Request, Response, Promise, setTimeout, location: { origin: 'https://mini.doyse.uz' },
+    self: { addEventListener: (n, f) => { if (n === 'fetch') handler = f; } },
+    caches: { match: async k => store.get(k.url), keys: async () => [], open: async () => ({ put() {}, keys: async () => [] }) },
+    fetch: () => Promise.reject(new TypeError('Failed to fetch')) });
+  vm.runInContext(fs.readFileSync(path.join(DIST, 'sw.js'), 'utf8'), ctx);
+  const go = (url, mode) => new Promise(res => handler({ request: { url, method: 'GET', mode }, respondWith: res }));
+  const r = await go('https://mini.doyse.uz/?ko=1', 'navigate');
+  assert.equal(r.status, 503); assert.match(await r.text(), /Qayta urinish/);
+  store.set('https://mini.doyse.uz/', new Response('bosh'));
+  assert.equal(await (await go('https://mini.doyse.uz/yoq', 'navigate')).text(), 'bosh', 'keshdagi bosh sahifa qaytmadi');
+  await assert.rejects(go('https://mini.doyse.uz/x.js', 'no-cors'), /Failed to fetch/);
 }
 console.log('✅ telegram: %d fayl, inline CSS tokenlarda, %d juft AA', refs.length, PAIRS.length);

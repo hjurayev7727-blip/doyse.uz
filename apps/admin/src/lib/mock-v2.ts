@@ -7,6 +7,7 @@ export const V2D: Record<string, Mk> = {
   cfg: { groups: { "104": { teams: ["Adolat", "Qonun"], masof: false, free: false, ponly: true, tmax: 6, live: null }, "105": { teams: ["Huquq", "Burch"], masof: true, free: false, ponly: false, tmax: 0, live: { room: "R5" } }, MEHMON: {} } },
   "mem.list": (p) => ({ gr: p.gr, tmax: 6, teams: [{ t: "Adolat", n: 2, list: [{ pk: "a:104:Madina Rahimova", name: "Madina Rahimova" }, { pk: "a:104:Sardor Karimov", name: "Sardor Karimov" }] }, { t: "Qonun", n: 1, list: [{ pk: "a:104:Bekzod Nazarov", name: "Bekzod Nazarov" }] }],
     none: [{ pk: "a:104:Laylo Qodirova", name: "Laylo Qodirova" }], req: [{ pk: "a:104:Zarina Yusupova", name: "Zarina Yusupova", from: "104", to: "105" }], jreq: [{ id: "q1", pk: "x", tg: 700100200, name: "Dilnoza Karimova", gr: p.gr, ts: ago(2) }] }),
+  "grp.reqs": { list: [{ g: "M5", until: "2026-12-31", t: 650400300, name: "Fayzbek Tursunov", ts: ago(3) }] },
   "grp.link": (p) => ({ gr: p.gr, code: "abc123", url: "https://t.me/doyse_uz_bot?startapp=j_abc123", tmax: 6, masof: p.gr === "105" ? 1 : 0 }),
   "stud.list": { list: [{ name: "Madina Rahimova", sem: 9, pts: 1240, flags: [] }, { name: "sardor karimov", sem: 7, pts: 980, flags: ["fmt"] }] },
   "sub.list": { list: [{ gr: "104", name: "Madina Rahimova", until: T0 + 39 * 864e5, src: "payme", on: 1 }] },
