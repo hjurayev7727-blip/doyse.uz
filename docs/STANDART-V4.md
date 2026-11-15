@@ -64,6 +64,9 @@ bunday dars guruh ochmaydi. Doimiy guruh kartasi faqat 103/104/105 a’zolariga.
 Profil tabi: talaba guvohnomasi (bosilsa aylanadi, orqasida ma’lumotlar; Premium’da oltin hoshiya; Profil ID va QR); faollik kalendari
 (12 hafta) va 4 raqam; Premium; liga zinapoyasi; nishonlar javoni; do‘stlar (⚔️ Duel); tanga do‘koni (seriya muzlatgichi, oltin ramka,
 Doysecha shlyapasi, guvohnoma foni); sozlamalar — rangli plitkalar.
+Bosh tabi: kun vaqtiga qarab salom sahnasi (tong/kun/kech/tun foni) va «Kun fakti» (JK moddasi, ↻ — boshqasi); kunlik yo‘l kartasi;
+juft seriya va haftalik o‘rin — yonma-yon plitkalar; kunlik serial — seriya muqovasi (qismlar chizig‘i, «Davom etish»);
+yangiliklar — bitta aylanuvchi banner (DOYSE tabidagi hikoyalar bilan bir manba).
 
 **Prototip qarorlari (16.11, 8 poll):** to‘liq bosiladigan HTML prototip (Figma emas) — hamma ekran va oqim; 3 uslub almashtirgich
 bilan (o‘yinsimon · sokin premium · avvalgiga yaqin), egasi tanlaydi; haqiqiy JH mavzulari va bankdagi haqiqiy savollar (namuna);
