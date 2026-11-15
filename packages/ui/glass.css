@@ -19,20 +19,20 @@ html.lg-lite{--lg-a-s:.78;--lg-a-b:.7;--lg-a-c:.78;--lg-a-in:.86;--lg-blur:12px}
 html.lg-lite .lg-amb,html.lg-lite .lg-amb:after{animation:none}
 @media (prefers-reduced-transparency:reduce){:root{--lg-a-s:.94;--lg-a-b:.94;--lg-a-c:.95;--lg-a-in:.95}}
 
-/* fon (15.11 kech, egasi v3 — Apple iOS 26): OQ + sekin suzuvchi TOZA papka-sariq va qizil dog'lar; shisha ularni aniq egadi.
-   Kontrast (AA): dog' cho'qqisida ham xira matn (--c-muted #3A3A38) ≥4,5:1 — sariq ≤60%, qizil ≤45%. */
+/* fon (15.11 kech, egasi): OQ/iliq oq + faqat nozik papka-sarig'i nur dog'lari. Qizil fonda YO'Q — qizil faqat matn/urg'u (xato, jonli, Premium, sarlavha urg'usi, ikonka).
+   Kontrast: sariq dog' cho'qqisi (≤35%) ustida xira matn ham AA. */
 html.lg-on{background:var(--c-bg,#FFFFFF)!important}
 html.lg-on body{background:transparent!important}
 .lg-amb{position:fixed;inset:-14vmax;z-index:-1;pointer-events:none;
- background:radial-gradient(34vmax 28vmax at 10% 12%,color-mix(in srgb,var(--c-brand,#F5B400) 60%,transparent),transparent 66%),radial-gradient(26vmax 30vmax at 92% 30%,color-mix(in srgb,var(--c-red,#FF3B30) 45%,transparent),transparent 64%),radial-gradient(40vmax 28vmax at 62% 98%,color-mix(in srgb,var(--c-brand,#F5B400) 50%,transparent),transparent 68%);
+ background:radial-gradient(34vmax 28vmax at 10% 12%,color-mix(in srgb,var(--c-brand,#F5B400) 35%,transparent),transparent 66%),radial-gradient(40vmax 28vmax at 66% 98%,color-mix(in srgb,var(--c-brand,#F5B400) 26%,transparent),transparent 68%);
  animation:lg-drift 34s ease-in-out infinite alternate}
 .lg-amb:after{content:"";position:absolute;inset:0;
- background:radial-gradient(22vmax 18vmax at 30% 62%,color-mix(in srgb,var(--c-red,#FF3B30) 30%,transparent),transparent 68%),radial-gradient(22vmax 20vmax at 80% 76%,color-mix(in srgb,var(--c-brand,#F5B400) 40%,transparent),transparent 68%);
+ background:radial-gradient(24vmax 20vmax at 86% 34%,color-mix(in srgb,var(--c-brand,#F5B400) 20%,transparent),transparent 68%);
  animation:lg-drift2 46s ease-in-out infinite alternate}
 @keyframes lg-drift{50%{translate:5vmax -4vmax;scale:1.08}to{translate:-4vmax 4vmax;rotate:10deg}}
 @keyframes lg-drift2{50%{translate:-6vmax 3vmax;scale:.94}to{translate:4vmax -5vmax;rotate:-12deg}}
 .lg-clear{background-color:transparent!important}
-.lg-stage{background:radial-gradient(60vmax 40vmax at 15% 10%,color-mix(in srgb,var(--c-brand,#F5B400) 45%,transparent),transparent 70%),radial-gradient(50vmax 50vmax at 90% 80%,color-mix(in srgb,var(--c-red,#FF3B30) 30%,transparent),transparent 70%),var(--c-bg,#FFFFFF)!important}
+.lg-stage{background:radial-gradient(60vmax 40vmax at 15% 10%,color-mix(in srgb,var(--c-brand,#F5B400) 30%,transparent),transparent 70%),var(--c-bg,#FFFFFF)!important}
 
 /* MATERIAL */
 .lg-s,.lg-b,.lg-c{
