@@ -33,14 +33,14 @@ let r = await api({ a: 'login', pw: 'testparol1' }); const TOK = r.tok; ok(TOK, 
 const A = o => api({ tok: TOK, ...o });
 
 // --- 1. default open [] va jamoa nomini o'zgartirish (ren + liga ko'chishi) ---
-r = await api({ a: 'bank', gr: '104' }); ok(r.ok && r.open.length === 0 && Object.keys(r.bank.Q).length === 0, 'standart: hech narsa ochiq emas', r.open);
+r = await api({ a: 'bank', gr: '104' }); ok(r.ok && r.open.length === 15 && Object.keys(r.bank.Q).length === 0, 'standart: yakka mashqda 15 missiya ochiq, pullik guruhda savol yo‘q', r.open);
 r = await A({ a: 'liga.add', gr: '104', delta: { BAYT: 5, LOGOS: 2.5 }, hist: { d: '2026-09-23', mid: 'm01', room: 'AAAAA' } });
 ok(r.ok && r.cum.BAYT === 5 && r.cum.LOGOS === 2.5 && r.hist.length === 1, 'liga.add', r);
 r = await A({ a: 'liga.add', gr: '104', delta: { BAYT: 1 }, hist: { d: '2026-09-23', mid: 'm01', room: 'AAAAA' } });
 ok(r.cum.BAYT === 6 && r.hist.length === 1, 'liga.add qayta (hist dublikatsiz)', r);
 r = await A({ a: 'teams.set', gr: '104', teams: ['BAYT-2', 'LOGOS', 'SIGMA'], ren: { BAYT: 'BAYT-2' } });
 ok(r.ok && r.ren.BAYT === 'BAYT-2' && r.cum['BAYT-2'] === 6 && r.cum.BAYT === undefined, 'teams.set ren + liga ko\'chdi', r);
-r = await api({ a: 'teams', gr: '104' }); ok(r.ren.BAYT === 'BAYT-2' && r.ok2 === '', 'teams: ren va ok2', r);
+r = await api({ a: 'teams', gr: '104' }); ok(r.ren.BAYT === 'BAYT-2' && r.ok2.split(',').length === 15, 'teams: ren va ok2', r);
 r = await A({ a: 'teams.set', gr: '104', teams: ['BAYT-3', 'LOGOS', 'SIGMA'], ren: { 'BAYT-2': 'BAYT-3' } });
 ok(r.ren.BAYT === 'BAYT-3' || r.ren['BAYT-2'] === 'BAYT-3', 'ren zanjiri', r.ren);
 

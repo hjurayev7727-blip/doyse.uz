@@ -26,7 +26,7 @@ r = await A({ a: 'open.set', gr: '105', open: ['m01', 'm02', 'ev:m02e3', 'bad', 
 await A({ a: 'plan.free', gr: '105', free: 1 });   // v10: standart — pullik, bu test bank tarkibini tekshiradi
 r = await api({ a: 'bank', gr: '105' });
 const ids = Object.keys(r.bank?.Q || {});
-ok(r.ok && ids.length > 0 && ids.every(i => ['m01', 'm02'].includes(r.bank.Q[i].m)), 'bank faqat ochiq missiyalar', ids.length);
+ok(r.ok && ['m01', 'm02', 'm09', 'm15'].every(m => ids.some(i => r.bank.Q[i].m === m)), 'bank: yakka mashqda barcha missiyalar', ids.length);
 ok(r.ev.map(d => d.id).sort().join() === 'm01e1,m02e1,m02e3', 'bank ev', r.ev?.map(d => d.id));
 ok((await api({ a: 'bank', gr: 'G1' })).err === 'gr', 'bank noto\'g\'ri guruh');
 r = await A({ a: 'bank.all' }); ok(r.ok && Object.keys(r.bank.Q).filter(id => !id.startsWith('g_') && !/^(dh|xo|kh|fh|mo|mu|mh|dq|gm)_/.test(id) && !/^np\d/.test(id)).length === 570 && Object.keys(r.bank.Q).filter(id => id.startsWith('dh_')).length === 599 && Object.keys(r.bank.Q).some(id => /^g_m\d\d_[tjd]/.test(id)), 'bank.all');

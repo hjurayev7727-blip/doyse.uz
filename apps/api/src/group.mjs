@@ -30,6 +30,9 @@ export const roomCfg = async (S, r) => { const c = await groupCfg(S, r.gr); retu
 export const roomCfgSave = async (S, r, cfg) => S.set('cfg_' + r.gr, tmpTeams(r) ? { ...(await groupCfg(S, r.gr)), openT: cfg.openT } : cfg);
 const liga = (S, g) => S.get('lg_' + g, { cum: {}, hist: [], seq: 0 });
 const openKey = open => (open || []).filter(isMission).slice().sort().join(',');
+// 15.11 (egasi): Jinoyat huquqi yakka mashqida 15 missiyaning hammasi ochiq — ustoz ochishini kutmaydi; seminar xonalari va dalillar ustoz qo'lida qoladi
+const ALL_M = Array.from({ length: 15 }, (_, i) => 'm' + String(i + 1).padStart(2, '0'));
+const soloOpen = open => uniq([...(open || []), ...ALL_M]);
 
 // v9: jamoa nomi — joriy ro'yxatda bo'lsa o'zi, eski nomi bo'lsa yangisi (ren zanjiri), aks holda ''
 export function resolveTeam(cfg, team) {
@@ -125,7 +128,7 @@ export const PUBLIC_GROUP = {
     const g = String(b.gr || ''); if (!isGroup(g)) return { err: 'gr' };
     await S.load(['cfg_' + g, 'or_' + g]);
     const c = await groupCfg(S, g);
-    return { ok: 1, gr: g, teams: c.teams, ren: c.ren || {}, live: await openRoomOf(S, g), ok2: openKey(c.open), open: c.open, openT: c.openT || {} };   // v15: openT — jamoaviy dalillar
+    return { ok: 1, gr: g, teams: c.teams, ren: c.ren || {}, live: await openRoomOf(S, g), ok2: openKey(soloOpen(c.open)), open: c.open, openT: c.openT || {} };   // v15: openT — jamoaviy dalillar
   },
 
   async pub(S, b) {              // guruh ligasi (talaba «Natijam» sahifasi)
@@ -140,11 +143,11 @@ export const PUBLIC_GROUP = {
     // v10: premium bo'lmasa — yakka mashq savollari yo'q (faqat dalillar); guruh bepul bo'lsa hammaga to'liq
     const L = langOf(b.lang), c = await groupCfg(S, g);
     const w = (b.stok || b.pin) ? await whoAuth(S, b) : null, p = await premiumOf(S, g, w && w.gr === g ? w.pk : null);
-    const bk = bankFor(c.open, L, p.on ? null : []);
+    const so = soloOpen(c.open), bk = bankFor(so, L, p.on ? null : []);
     // v15: dalillar — guruhga umumiy + talabaning jamoasi ochganlari (jamoa: guruh ro'yxatidan, bo'lmasa talaba yuborgani)
     const team = rosterTeam(c, (w && w.gr === g && w.name) || b.name) || resolveTeam(c, String(b.team || ''));
-    return { ok: 1, open: c.open, ok2: openKey(c.open), bank: bk.bank, evx: bk.evx, ev: evidenceDocs(openEvidenceIds([...c.open, ...((c.openT || {})[team] || [])]), L), lang: L, team,
-      prem: p.on ? 1 : 0, free: p.free ? 1 : 0, until: p.until || 0, stc: stageCounts(c.open.filter(isMission)),
+    return { ok: 1, open: so, ok2: openKey(so), bank: bk.bank, evx: bk.evx, ev: evidenceDocs(openEvidenceIds([...c.open, ...((c.openT || {})[team] || [])]), L), lang: L, team,
+      prem: p.on ? 1 : 0, free: p.free ? 1 : 0, until: p.until || 0, stc: stageCounts(so.filter(isMission)),
       ...(b.izl ? { iz2: {}, iz2k: p.on ? Object.keys(bk.bank.Q || {}).filter(id => IZ2[id]) : [] }   // tezlik-v6: yangi mijoz — faqat idlar, matn «iz2» amali bilan (ochilganda)
         : { iz2: p.on ? Object.fromEntries(Object.keys(bk.bank.Q || {}).filter(id => IZ2[id]).map(id => [id, IZ2[id]])) : {} }) };   // v11: Premium — batafsil izoh
   },
