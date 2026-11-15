@@ -16,12 +16,12 @@ const fmt=n=>String(Math.round(n||0)).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
 const lite=()=>HTML.classList.contains('lite')||matchMedia('(prefers-reduced-motion: reduce)').matches;
 const tile=(e,c='teal',cls='')=>'<span class="ytile '+cls+'" style="--a:'+T[c][0]+';--b:'+T[c][1]+'"><span'+(e==='🔥'?' class="fl"':'')+'>'+e+'</span>'+(e==='🏆'||e==='⭐'?'<i class="sh"></i>':'')+'</span>';
 const cnt=(n,suf='')=>'<span class="ycnt" data-n="'+(+n||0)+'" data-s="'+suf+'">0'+suf+'</span>';
-const fanbar=()=>'<div class="yfan">'+FAN.map(c=>'<s style="background:'+c+'"></s>').join('')+'</div>';
+const fanbar=()=>'';   // 15.11 (egasi): ko'p rangli fan chizig'i yo'q
 const chev='<svg class="ychev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>';
 function ring(pct,size,stroke,inner,track='rgba(255,255,255,.22)',col='#fff'){const r=(size-stroke)/2,C=2*Math.PI*r,p=Math.max(0,Math.min(1,pct||0));
  return '<div class="yring" style="width:'+size+'px;height:'+size+'px"><svg width="'+size+'" height="'+size+'"><circle cx="'+size/2+'" cy="'+size/2+'" r="'+r+'" stroke="'+track+'" stroke-width="'+stroke+'"/><circle class="rp" cx="'+size/2+'" cy="'+size/2+'" r="'+r+'" stroke="'+col+'" stroke-width="'+stroke+'" stroke-dasharray="'+C+'" stroke-dashoffset="'+C+'" data-to="'+C*(1-p)+'"/></svg><div class="rv">'+inner+'</div></div>'}
 const ini=n=>String(n||'?').trim().split(/\s+/).map(w=>w[0]||'').slice(0,2).join('').toUpperCase();
-const LOGO='<svg viewBox="30 40 140 140" aria-hidden="true"><g transform="rotate(-34 100 156)"><rect x="80" y="54" width="40" height="100" rx="8" fill="#F5B83D" stroke="#0B2A26" stroke-width="7"/></g><g transform="rotate(0 100 156)"><rect x="80" y="54" width="40" height="100" rx="8" fill="#F28B9C" stroke="#0B2A26" stroke-width="7"/></g><g transform="rotate(34 100 156)"><rect x="80" y="54" width="40" height="100" rx="8" fill="#F97316" stroke="#0B2A26" stroke-width="7"/></g><path d="M40 104a8 8 0 0 1 8-8h104a8 8 0 0 1 8 8v58a12 12 0 0 1-12 12H52a12 12 0 0 1-12-12z" fill="#1A9E89" stroke="#0B2A26" stroke-width="8" stroke-linejoin="round"/><path d="M50 108h100" stroke="#fff" stroke-width="5" opacity=".4" stroke-linecap="round"/></svg>';
+const LOGO='<svg viewBox="0 0 58 50" aria-hidden="true"><path d="M2 8a6 6 0 0 1 6-6h14l6 6h22a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z" fill="#F5B400"/><path d="M2 18h54" stroke="#D99A00" stroke-width="3"/></svg>';   // 15.11 (egasi): saytdagi sariq papka
 const I={home:'<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',mashq:'<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 12h5"/>',
  doyse:'<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 6h3a3 3 0 0 1-3 4M7 6H4a3 3 0 0 0 3 4"/>',dars:'<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/>',
  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',bell:'<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',qr:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/>'};
@@ -81,7 +81,7 @@ function yRepaint(){try{yHdr();pmMark()}catch(e){}const v=TAB;try{if(v==='home')
 /* ---------- sarlavha + rol almashtirgich ---------- */
 function yHdr(){let h=$('yHdr');if(!h){h=document.createElement('header');h.id='yHdr';h.className='noic';const a=$('app');a.insertBefore(h,a.firstChild)}
  const rk=H&&H.rank;
- h.innerHTML='<span class="lg" onclick="go(\'home\')">'+LOGO+'<span class="wm">Doyse<u>'+FAN.map(c=>'<s style="background:'+c+'"></s>').join('')+'</u></span></span><span class="sp"></span>'+
+ h.innerHTML='<span class="lg" onclick="go(\'home\')">'+LOGO+'<span class="wm">Doyse</span></span><span class="sp"></span>'+
   (rk?'<span class="ychip rank" onclick="go(\'stat\')">'+(RANKS.find(r=>r[0]===rk.k)||RANKS[0])[2]+' '+E(rn(rk.name))+'</span>':'')+
   '<span class="ychip ac" role="button" style="cursor:pointer" onclick="v3Fans()">'+fanIc()+' '+E(fanSh())+'</span>'+
   '<button class="yib" onclick="go(\'doy\')" aria-label="Yangiliklar">'+ic('bell')+(newsNew()?'<span class="nd"></span>':'')+'</button>';

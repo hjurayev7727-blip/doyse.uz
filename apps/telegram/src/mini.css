@@ -44,3 +44,6 @@ html.x.y33 #navIn .ytab.on{color:var(--c-text)!important}
 .yava{color:var(--c-brand-ink)!important}
 /* iOS: oyna ostidagi xiralashtirish — neytral qora (sariq emas) */
 html.x.xt #sheet,html.x.xt #v3Dim{background:color-mix(in srgb,var(--c-text) 30%,transparent)!important}
+/* 15.11 (egasi, iOS 27): tab-bar — nofaol ikonka fonsiz, xira qora; faol — sariq kapsula, qora ikonka (kulrang/jigarrang plitkalar yo'q) */
+#navIn .ytab svg{background:transparent!important;stroke:var(--c-muted)!important;box-shadow:none!important;opacity:1!important;filter:none!important}
+#navIn .ytab.on svg{background:var(--c-brand)!important;stroke:var(--c-brand-ink)!important;fill:none!important}
