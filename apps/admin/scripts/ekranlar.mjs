@@ -8,8 +8,10 @@ const R = new URL("../../../", import.meta.url), SRC = new URL("apps/admin/src/"
 const EKRAN = { "app/page.tsx": "Bosh sahifa", "lib/home.ts": "Bosh sahifa / To'lovlar", "app/tolovlar/page.tsx": "To'lovlar", "app/odam/[tg]/page.tsx": "Odam kartasi",
   "lib/person.ts": "Odam kartasi", "app/odam/page.tsx": "Odamlar", "app/guruhlar/page.tsx": "Guruhlar va ustozlar", "app/kontent/page.tsx": "Kontent", "app/xabarlar/page.tsx": "Xabarlar",
   "app/statistika/page.tsx": "Statistika", "app/matnlar/page.tsx": "Sozlamalar va matnlar", "app/matnlar/bot/page.tsx": "Bot matnlari", "app/jurnal/page.tsx": "Jurnal",
-  "lib/data.ts": "Odamlar", "app/layout.tsx": "Menyu", "app/actions.ts": "Chek rasmi / tasdiq oynasi", "app/_c/BotTexts.tsx": "Bot matnlari" };
-// Ustozlarning dars vositasi (8-poll №7): panelga ekran qilinmaydi, faqat zaxira formada
+  "lib/data.ts": "Odamlar", "app/layout.tsx": "Menyu", "app/actions.ts": "Chek rasmi / tasdiq oynasi", "app/_c/BotTexts.tsx": "Bot matnlari",
+  // v3 (Mini App darajasi)
+  "lib/v3.ts": "Bugun / Pul", "app/_c/Pane.tsx": "Odamlar: yon panel", "app/_c/pacts.ts": "Odam kartasi", "app/seminar/page.tsx": "Seminar va pult / Doska" };
+// Ustozlarning dars vositasi: v3 da asosiy pult/doska amallari «Seminar va pult» ekraniga chiqdi; qolgani zaxira formada
 const USTOZ = new Set(["Seminar", "Doska", "Vazifalar"]);   // vazifalar (uy vazifasi, quiz, nazorat sanalari) ham dars vositasi
 
 const walk = (d) => readdirSync(d).flatMap((f) => { const p = new URL(f, d); return statSync(p).isDirectory() ? walk(new URL(f + "/", d)) : [p]; });
@@ -43,7 +45,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const onS = all.filter((x) => x.on.size), ust = all.filter((x) => !x.on.size && USTOZ.has(x.g)), rest = all.filter((x) => !x.on.size && !USTOZ.has(x.g));
   const row = (x) => `| ${x.side === "aplus" ? "A+" : "DOYSE"} | \`${x.a}\` | ${x.t} | ${x.w ? "o'zgartiradi" : "ko'rish"} | ${[...x.on].join(", ") || "—"} |`;
   const tbl = (L) => ["| Tomon | Amal | Nima | Turi | Ekran |", "|---|---|---|---|---|", ...L.sort((a, b) => a.side.localeCompare(b.side) || a.g.localeCompare(b.g) || a.a.localeCompare(b.a)).map(row)].join("\n");
-  writeFileSync(new URL("docs/ADMIN-EKRANLAR.md", R), `# Admin v2: ekran → amal jadvali
+  writeFileSync(new URL("docs/ADMIN-EKRANLAR.md", R), `# Admin v3: ekran → amal jadvali
 YASALGAN — \`node apps/admin/scripts/ekranlar.mjs\` (qo'lda tahrirlamang). Jami ${all.length} amal: ekranda ${onS.length}, ustoz dars vositasi (faqat zaxira) ${ust.length}, faqat zaxira ${rest.length}.
 Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar» → umumiy forma (\`/amal/<tomon>/<amal>\`) orqali ishlaydi (tasdiq oynasi + jurnal bilan).
 

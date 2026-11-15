@@ -1,5 +1,6 @@
 // v2 «Guruhlar va ustozlar»: DOYSE guruhlari (a'zolar, jamoalar, so'rovlar, taklif havolasi, masofaviy rejim),
 // A+ guruhlari (a'zo qo'shish/ko'chirish/chiqarish, muddat, arxiv), ustozlar (ariza, blok, VIP, ulush, xabar).
+import { OdamTabs } from "../_c/OdamTabs.tsx";
 import Link from "next/link";
 import { fmt, grName, kun, som } from "@/lib/fmt.ts";
 import { XAVF } from "@/lib/sections.ts";
@@ -14,6 +15,7 @@ export default async function Guruhlar({ searchParams }: { searchParams: Promise
   const q = await searchParams, t = tab(q.t, T);
   return (
     <>
+      <div><OdamTabs cur={t === "ustozlar" ? "ustozlar" : "guruhlar"} /></div>
       <Head t="Guruhlar va ustozlar" sub="Guruh tanlang — a'zolar, jamoalar va so'rovlar shu yerda. Har o'zgarish tasdiq oynasi va jurnal bilan."><Tabs base="/guruhlar" cur={t} items={T} /></Head>
       {t === "doyse" && <Doyse g={q.g} />}
       {t === "aplus" && <Aplus id={q.id} />}

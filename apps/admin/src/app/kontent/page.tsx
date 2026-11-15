@@ -139,8 +139,8 @@ async function Yangiliklar() {
       <ListCard title="Qoralamalar (avtomatik)" side="doyse" a="news.drafts" empty="Qoralama yo'q."
         cols={[{ k: "t", t: "Sarlavha" }, { k: "d", t: "Matn", v: (r) => s(r.d).slice(0, 100) }, { k: "kind", t: "Turi" }, { k: "ts", t: "Qachon", v: (r) => kun(Number(r.ts)) }]}
         acts={(r) => [
-          { side: "doyse", a: "news.pub", label: "Chop etish", kind: "p", title: `«${s(r.t)}»: lentaga`, form: { id: s(r.id) }, danger: XAVF.yoz, after: { natija: "14 kun lentada" } },
-          { side: "doyse", a: "news.drop", label: "Tashlash", kind: "d", title: `«${s(r.t)}»: qoralamani tashlash`, form: { id: s(r.id) }, danger: XAVF.yoz, after: { natija: "qoralama o'chadi" } },
+          { side: "doyse", a: "news.pub", label: "E'lon qilish", kind: "p", title: `«${s(r.t)}»: lentaga`, form: { id: s(r.id) }, danger: XAVF.yoz, after: { natija: "14 kun lentada" } },
+          { side: "doyse", a: "news.drop", label: "O'chirish", kind: "d", title: `«${s(r.t)}»: qoralamani tashlash`, form: { id: s(r.id) }, danger: XAVF.yoz, after: { natija: "qoralama o'chadi" } },
         ]} />
     </>
   );

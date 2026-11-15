@@ -1,8 +1,8 @@
-# Admin v2: ekran → amal jadvali
-YASALGAN — `node apps/admin/scripts/ekranlar.mjs` (qo'lda tahrirlamang). Jami 291 amal: ekranda 189, ustoz dars vositasi (faqat zaxira) 43, faqat zaxira 59.
+# Admin v3: ekran → amal jadvali
+YASALGAN — `node apps/admin/scripts/ekranlar.mjs` (qo'lda tahrirlamang). Jami 291 amal: ekranda 209, ustoz dars vositasi (faqat zaxira) 30, faqat zaxira 52.
 Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar» → umumiy forma (`/amal/<tomon>/<amal>`) orqali ishlaydi (tasdiq oynasi + jurnal bilan).
 
-## Ekranlarda (189)
+## Ekranlarda (209)
 | Tomon | Amal | Nima | Turi | Ekran |
 |---|---|---|---|---|
 | A+ | `r.bottexts` | Bot matnlari | ko'rish | Sozlamalar va matnlar |
@@ -13,12 +13,15 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | A+ | `setAnnouncementStatus` | Holatini o'zgartirish | o'zgartiradi | Kontent |
 | A+ | `addToGroup` | To'lovsiz guruhga qo'shish (+N oy) | o'zgartiradi | Odam kartasi |
 | A+ | `blockUser` | Bloklash (sabab bilan) | o'zgartiradi | Odam kartasi |
-| A+ | `grantPremium` | Premium berish (N kun yoki N oy) | o'zgartiradi | Odam kartasi |
+| A+ | `bulkMessage` | Ommaviy: belgilanganlarga xabar (≤500) | o'zgartiradi | Odamlar |
+| A+ | `bulkPremium` | Ommaviy: belgilanganlarga N kun Premium | o'zgartiradi | Odamlar |
+| A+ | `grantPremium` | Premium berish (N kun yoki N oy) | o'zgartiradi | Odam kartasi, To'lovlar |
 | A+ | `messageUser` | Shaxsiy bot xabari | o'zgartiradi | Odam kartasi |
-| A+ | `r.bytg` | Telegram ID bo'yicha holat | ko'rish | Odamlar, Odam kartasi |
+| A+ | `r.bytg` | Telegram ID bo'yicha holat | ko'rish | Odamlar: yon panel, Odamlar, Odam kartasi |
 | A+ | `r.find` | Odamni topish (Telegram ID yoki ism) | ko'rish | Odamlar |
 | A+ | `r.staff` | Xodimlar | ko'rish | Guruhlar va ustozlar |
-| A+ | `r.user` | Profil kartasi | ko'rish | Odam kartasi |
+| A+ | `r.user` | Profil kartasi | ko'rish | Odamlar: yon panel, Odam kartasi |
+| A+ | `r.users` | Foydalanuvchilar ro'yxati (filtr, qidiruv) | ko'rish | Odamlar, To'lovlar |
 | A+ | `revokePremium` | Premiumni olib qo'yish (sabab bilan) | o'zgartiradi | Odam kartasi |
 | A+ | `setRole` | Rolni o'zgartirish | o'zgartiradi | Guruhlar va ustozlar |
 | A+ | `unblockUser` | Blokdan chiqarish | o'zgartiradi | Odam kartasi |
@@ -28,9 +31,9 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | A+ | `duplicateGroup` | Guruh nusxasi | o'zgartiradi | Guruhlar va ustozlar |
 | A+ | `extendMember` | To'lov muddatini uzaytirish (+3/+7/+14 kun / bepul oy) | o'zgartiradi | Guruhlar va ustozlar |
 | A+ | `messageGroup` | Guruhga bot xabari | o'zgartiradi | Guruhlar va ustozlar |
-| A+ | `moveMember` | Boshqa guruhga ko'chirish | o'zgartiradi | Guruhlar va ustozlar, Odam kartasi |
+| A+ | `moveMember` | Boshqa guruhga ko'chirish | o'zgartiradi | Odam kartasi, Guruhlar va ustozlar |
 | A+ | `r.group` | Guruh a'zolari | ko'rish | Chek rasmi / tasdiq oynasi, Guruhlar va ustozlar |
-| A+ | `r.groups` | Guruhlar ro'yxati | ko'rish | Guruhlar va ustozlar, Odam kartasi |
+| A+ | `r.groups` | Guruhlar ro'yxati | ko'rish | Odamlar: yon panel, Guruhlar va ustozlar, Odamlar, Odam kartasi |
 | A+ | `r.requests` | Guruhga yozilish so'rovlari | ko'rish | Guruhlar va ustozlar |
 | A+ | `removeMember` | A'zoni chiqarish | o'zgartiradi | Guruhlar va ustozlar |
 | A+ | `decideLeadAction` | Lid javobini tasdiqlash/tahrirlash/rad etish | o'zgartiradi | Xabarlar |
@@ -60,7 +63,7 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | A+ | `r.promo` | Promo-kodlar | ko'rish | Sozlamalar va matnlar, Bosh sahifa / To'lovlar |
 | A+ | `togglePromo` | Promo yoqish/o'chirish | o'zgartiradi | Sozlamalar va matnlar, To'lovlar |
 | A+ | `updatePromo` | Promo tahrirlash | o'zgartiradi | Sozlamalar va matnlar |
-| A+ | `r.reports` | Shikoyatlar | ko'rish | Kontent, Bosh sahifa / To'lovlar |
+| A+ | `r.reports` | Shikoyatlar | ko'rish | Kontent, Bosh sahifa / To'lovlar, Bugun / Pul |
 | A+ | `reopenReport` | Shikoyatni qayta ochish | o'zgartiradi | Kontent |
 | A+ | `resolveReport` | Shikoyatni qabul qilish/rad etish | o'zgartiradi | Kontent, Bosh sahifa / To'lovlar |
 | A+ | `r.daily` | 14 kunlik tushum | ko'rish | Bosh sahifa / To'lovlar |
@@ -78,7 +81,7 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | A+ | `setBillingMode` | Dars to'lov nazorati: test/real | o'zgartiradi | Sozlamalar va matnlar |
 | A+ | `setExamDate` | Imtihon sanasi | o'zgartiradi | Sozlamalar va matnlar |
 | A+ | `approvePayment` | Chekni tasdiqlash | o'zgartiradi | Bosh sahifa / To'lovlar |
-| A+ | `r.payments` | To'lovlar (holat bo'yicha) | ko'rish | Menyu, Bosh sahifa / To'lovlar |
+| A+ | `r.payments` | To'lovlar (holat bo'yicha) | ko'rish | Menyu, Bosh sahifa / To'lovlar, Bugun / Pul |
 | A+ | `r.receipt` | Chek rasmi (10 daqiqalik havola) | ko'rish | Chek rasmi / tasdiq oynasi |
 | A+ | `r.shares` | Ustozlar ulushi (oyma-oy) | ko'rish | Guruhlar va ustozlar, Bosh sahifa / To'lovlar |
 | A+ | `refundPayment` | To'lovni qaytarish (refund) | o'zgartiradi | To'lovlar |
@@ -88,23 +91,31 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `tg.status` | Bot holati (webhook, chatlar, ulanganlar) | ko'rish | Sozlamalar va matnlar |
 | DOYSE | `adm.bot.list` | Bot matnlari (asl va o'zgartirilgan) | ko'rish | Bot matnlari |
 | DOYSE | `adm.bot.set` | Bot matnini o'zgartirish | o'zgartiradi | Bot matnlari |
+| DOYSE | `dk.del` | Doskani uzish | o'zgartiradi | Seminar va pult / Doska |
+| DOYSE | `dk.list` | Ulangan doskalar | ko'rish | Seminar va pult / Doska |
+| DOYSE | `dk.name` | Doska nomi | o'zgartiradi | Seminar va pult / Doska |
+| DOYSE | `dk.pair` | Doskani (proyektor) ulash | o'zgartiradi | Seminar va pult / Doska |
 | DOYSE | `adm.fan.name` | Fan nomini o'zgartirish | o'zgartiradi | Kontent, Sozlamalar va matnlar |
+| DOYSE | `acct.move` | Telegram akkaunt almashsa profillarni ko'chirish | o'zgartiradi | Odamlar: yon panel |
 | DOYSE | `adm.user` | Telegram ID bo'yicha holat | ko'rish | Odamlar, Odam kartasi |
 | DOYSE | `adm.users` | Odamni topish (Telegram ID yoki ism) | ko'rish | Odamlar |
-| DOYSE | `stud.list` | Guruh talabalari ro'yxati + ism belgilari | ko'rish | Guruhlar va ustozlar |
-| DOYSE | `stud.nudge` | Talabaga maqtov/eslatma (bot DM) | o'zgartiradi | Odam kartasi |
-| DOYSE | `adm.groups` | Guruhlar ro'yxati | ko'rish | Odam kartasi |
+| DOYSE | `ko.start` | «Talaba ko'zi bilan»/«uning nomidan» token | o'zgartiradi | Chek rasmi / tasdiq oynasi |
+| DOYSE | `stud.card` | Talaba kartasi (profil, to'lov, faollik) | ko'rish | Odamlar: yon panel |
+| DOYSE | `stud.find` | Talabani ism bo'yicha qidirish | ko'rish | Odamlar, To'lovlar |
+| DOYSE | `stud.list` | Guruh talabalari ro'yxati + ism belgilari | ko'rish | Guruhlar va ustozlar, Odamlar |
+| DOYSE | `stud.nudge` | Talabaga maqtov/eslatma (bot DM) | o'zgartiradi | Odam kartasi, Odamlar |
+| DOYSE | `adm.groups` | Guruhlar ro'yxati | ko'rish | Odamlar: yon panel, Odamlar, Seminar va pult / Doska, Odam kartasi |
 | DOYSE | `cfg` | Barcha guruhlar sozlamasi (jamoa, missiya, liga, jonli xona) | ko'rish | Guruhlar va ustozlar, Statistika, Xabarlar |
 | DOYSE | `grp.link` | Guruh taklif havolasi (yangilash) | o'zgartiradi | Guruhlar va ustozlar |
 | DOYSE | `grp.masof` | Guruh masofaviy rejimi | o'zgartiradi | Guruhlar va ustozlar |
 | DOYSE | `grp.mnew` | Yangi masofaviy guruh yaratish | o'zgartiradi | Guruhlar va ustozlar |
 | DOYSE | `grp.tmax` | Jamoa sig'imi (max a'zo) | o'zgartiradi | Guruhlar va ustozlar |
-| DOYSE | `mem.add` | Talabani guruh/jamoaga qo'shish | o'zgartiradi | Guruhlar va ustozlar, Odam kartasi |
+| DOYSE | `mem.add` | Talabani guruh/jamoaga qo'shish | o'zgartiradi | Odamlar: yon panel, Odam kartasi, Guruhlar va ustozlar |
 | DOYSE | `mem.jreq` | Havola orqali kirish so'rovini hal qilish | o'zgartiradi | Guruhlar va ustozlar, Bosh sahifa / To'lovlar |
 | DOYSE | `mem.kick` | A'zoni guruhdan chiqarish | o'zgartiradi | Guruhlar va ustozlar |
-| DOYSE | `mem.list` | Guruh a'zolari jamoa bo'yicha + so'rovlar | ko'rish | Guruhlar va ustozlar |
+| DOYSE | `mem.list` | Guruh a'zolari jamoa bo'yicha + so'rovlar | ko'rish | Odamlar: yon panel, Guruhlar va ustozlar |
 | DOYSE | `mem.move` | Guruhdan-guruhga o'tish so'rovini hal qilish | o'zgartiradi | Guruhlar va ustozlar |
-| DOYSE | `mem.team` | A'zoni jamoaga o'tkazish | o'zgartiradi | Guruhlar va ustozlar |
+| DOYSE | `mem.team` | A'zoni jamoaga o'tkazish | o'zgartiradi | Odamlar: yon panel, Guruhlar va ustozlar |
 | DOYSE | `teams.set` | Jamoa nomlari/tarkibi | o'zgartiradi | Guruhlar va ustozlar |
 | DOYSE | `dhn.topics.get` | Fan mavzulari (DHN/arena) | ko'rish | Kontent |
 | DOYSE | `dhn.topics.set` | Fan mavzularini ochish/yopish | o'zgartiradi | Kontent |
@@ -114,7 +125,7 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `g31.set` | O'yin sozlamasi | o'zgartiradi | Kontent |
 | DOYSE | `news.add` | Yangilik qo'shish | o'zgartiradi | Kontent |
 | DOYSE | `news.del` | Yangilik o'chirish | o'zgartiradi | Kontent |
-| DOYSE | `news.drafts` | Yangilik qoralamalari | ko'rish | Kontent |
+| DOYSE | `news.drafts` | Yangilik qoralamalari | ko'rish | Kontent, Bugun / Pul |
 | DOYSE | `news.drop` | Qoralamani tashlash | o'zgartiradi | Kontent |
 | DOYSE | `news.get` | Yangiliklar ro'yxati | ko'rish | Kontent |
 | DOYSE | `news.pub` | Qoralamani chop etish | o'zgartiradi | Kontent |
@@ -138,6 +149,15 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `arch.orphans` | Arxivga tushmagan xonalar | ko'rish | Statistika |
 | DOYSE | `arch.rescue` | Yo'qolgan seminarni logdan tiklash | o'zgartiradi | Statistika |
 | DOYSE | `liga.rebuild` | Ligani arxivdan qayta hisoblash | o'zgartiradi | Statistika |
+| DOYSE | `ses.approve` | Ro'yxatda yo'q talabani qabul qilish | o'zgartiradi | Bosh sahifa, Seminar va pult / Doska |
+| DOYSE | `ses.cmd` | Pult buyrug'i (RoomHub) | o'zgartiradi | Seminar va pult / Doska |
+| DOYSE | `ses.end` | Seminarni yakunlash | o'zgartiradi | Seminar va pult / Doska |
+| DOYSE | `ses.open` | Jonli seminar ochish | o'zgartiradi | Seminar va pult / Doska |
+| DOYSE | `ses.plan.del` | Rejani o'chirish | o'zgartiradi | Seminar va pult / Doska |
+| DOYSE | `ses.plans` | «Mening rejalarim» | ko'rish | Seminar va pult / Doska |
+| DOYSE | `ses.pult` | Pult ma'lumoti (javoblar, kim yo'q) | ko'rish | Seminar va pult / Doska |
+| DOYSE | `ses.reject` | Kirish so'rovini rad etish | o'zgartiradi | Bosh sahifa, Seminar va pult / Doska |
+| DOYSE | `ses.report` | Dars hisoboti | ko'rish | Seminar va pult / Doska |
 | DOYSE | `act.inactive` | Faol emaslar ro'yxati | ko'rish | Statistika |
 | DOYSE | `act.report` | Guruh faollik hisoboti | ko'rish | Statistika |
 | DOYSE | `adm.home` | Bosh sahifa: bugun, kecha, 14 kunlik tushum | ko'rish | Bosh sahifa / To'lovlar |
@@ -146,7 +166,7 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `adm.overview` | Bosh sahifa ko'rsatkichlari | ko'rish | Odamlar, Bosh sahifa / To'lovlar |
 | DOYSE | `al.list` | Admin amallari jurnali | ko'rish | Statistika |
 | DOYSE | `dhn.report` | DHN natijalari (guruh) | ko'rish | Statistika |
-| DOYSE | `pn.today` | «Bugun» paneli (faol, Premium, tushum, jonli xonalar) | ko'rish | Statistika |
+| DOYSE | `pn.today` | «Bugun» paneli (faol, Premium, tushum, jonli xonalar) | ko'rish | Seminar va pult / Doska, Statistika, Bugun / Pul |
 | DOYSE | `sayt.stats` | Sayt/Hamjamiyat statistikasi (o'yinlar, AI xarajati) | ko'rish | Statistika |
 | DOYSE | `srv.errclear` | Xatolar ro'yxatini tozalash | o'zgartiradi | Statistika |
 | DOYSE | `srv.stat` | Server holati (D1, limitlar, xonalar, xatolar) | ko'rish | Statistika |
@@ -154,14 +174,14 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `adm.queue` | Javob kutayotgan ishlar (cheklar, so'rovlar, arizalar) | ko'rish | Menyu, Bosh sahifa / To'lovlar |
 | DOYSE | `ak.req.done` | Akademiya so'rovini bajarildi deb belgilash | o'zgartiradi | Bosh sahifa / To'lovlar |
 | DOYSE | `pay.approve` | Qo'lda to'lov chekini tasdiqlash/rad etish | o'zgartiradi | Bosh sahifa / To'lovlar |
-| DOYSE | `pay.list` | To'lovlar ro'yxati (status filtri, 200 ta) | ko'rish | Bosh sahifa / To'lovlar |
+| DOYSE | `pay.list` | To'lovlar ro'yxati (status filtri, 200 ta) | ko'rish | Bosh sahifa / To'lovlar, Bugun / Pul |
 | DOYSE | `pay.photo` | Chek rasmini ko'rish (Telegram file) | ko'rish | Chek rasmi / tasdiq oynasi |
 | DOYSE | `pay.selftest` | Payme tayyorlik tekshiruvi | ko'rish | Sozlamalar va matnlar |
 | DOYSE | `plan.free` | Guruhni bepul qilish/olish | o'zgartiradi | Guruhlar va ustozlar |
 | DOYSE | `plan.get` | Tarif sozlamalari + daromad statistikasi | ko'rish | Chek rasmi / tasdiq oynasi, Sozlamalar va matnlar, Bosh sahifa / To'lovlar |
 | DOYSE | `plan.ponly` | Guruhni «faqat Premium» qilish | o'zgartiradi | Guruhlar va ustozlar |
 | DOYSE | `plan.set` | Tarif narxi/kunlar/usullar/chegirma | o'zgartiradi | Sozlamalar va matnlar |
-| DOYSE | `sub.grant` | Talabaga Premium kun qo'shish/ayirish | o'zgartiradi | Odam kartasi |
+| DOYSE | `sub.grant` | Talabaga Premium kun qo'shish/ayirish | o'zgartiradi | Odamlar: yon panel, Odam kartasi, Odamlar, To'lovlar |
 | DOYSE | `sub.list` | Obunalar ro'yxati (guruh bo'yicha, 300) | ko'rish | Guruhlar va ustozlar |
 | DOYSE | `ust.pul` | Ustozlarga to'lanadigan ulushlar (balans) | ko'rish | Guruhlar va ustozlar, Bosh sahifa / To'lovlar |
 | DOYSE | `ust.pul.pay` | Ustoz ulushini «to'landi» deb yopish | o'zgartiradi | Guruhlar va ustozlar, To'lovlar |
@@ -170,7 +190,7 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `tch.list` | Seminarchi ustozlar ro'yxati | ko'rish | Guruhlar va ustozlar |
 | DOYSE | `tch.msg` | Ustozga bot orqali xabar | o'zgartiradi | Guruhlar va ustozlar |
 | DOYSE | `tch.reject` | Arizani rad etish | o'zgartiradi | Guruhlar va ustozlar, Bosh sahifa / To'lovlar |
-| DOYSE | `tch.reqs` | Ustoz/Creator arizalari ro'yxati | ko'rish | Guruhlar va ustozlar |
+| DOYSE | `tch.reqs` | Ustoz/Creator arizalari ro'yxati | ko'rish | Guruhlar va ustozlar, Bugun / Pul |
 | DOYSE | `tch.set` | Ustoz qo'shish/tahrirlash (ism, guruh, parol, on/off) | o'zgartiradi | Guruhlar va ustozlar |
 | DOYSE | `tg.unteach` | O'qituvchi huquqini olib tashlash | o'zgartiradi | Guruhlar va ustozlar |
 | DOYSE | `ust.block` | Ustozni bloklash/ochish | o'zgartiradi | Guruhlar va ustozlar |
@@ -195,15 +215,11 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `bk.snap` | Qo'lda snapshot | o'zgartiradi | Statistika |
 | DOYSE | `bk.snaps` | Snapshotlar ro'yxati | ko'rish | Statistika |
 
-## Faqat zaxirada — ustozlarning dars vositasi (8-poll №7: seminar, doska, pult, vazifalar) (43)
+## Faqat zaxirada — ustozlarning dars vositasi (8-poll №7: seminar, doska, pult, vazifalar) (30)
 | Tomon | Amal | Nima | Turi | Ekran |
 |---|---|---|---|---|
 | DOYSE | `dk.cmd` | Telefon pulti buyrug'i | o'zgartiradi | — |
-| DOYSE | `dk.del` | Doskani uzish | o'zgartiradi | — |
-| DOYSE | `dk.list` | Ulangan doskalar | ko'rish | — |
 | DOYSE | `dk.live` | Doska: joriy xona | ko'rish | — |
-| DOYSE | `dk.name` | Doska nomi | o'zgartiradi | — |
-| DOYSE | `dk.pair` | Doskani (proyektor) ulash | o'zgartiradi | — |
 | DOYSE | `dk.state` | Doska holati | ko'rish | — |
 | DOYSE | `dk.view` | Doska holati (HTTP) | ko'rish | — |
 | DOYSE | `ct.nudge` | Musobaqada qatnashmaganlarga eslatma | o'zgartiradi | — |
@@ -213,22 +229,13 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `dhn.cls.new` | DHN Sinf Blitsi yaratish (QR) | o'zgartiradi | — |
 | DOYSE | `dhn.cls.res` | Sinf Blitsi proyektor holati | ko'rish | — |
 | DOYSE | `sem.weak` | Zaif mavzular xaritasi | ko'rish | — |
-| DOYSE | `ses.approve` | Ro'yxatda yo'q talabani qabul qilish | o'zgartiradi | — |
 | DOYSE | `ses.buy` | Dalil sotib olish | o'zgartiradi | — |
-| DOYSE | `ses.cmd` | Pult buyrug'i (RoomHub) | o'zgartiradi | — |
 | DOYSE | `ses.data` | Seminar log ma'lumoti (delta) | ko'rish | — |
-| DOYSE | `ses.end` | Seminarni yakunlash | o'zgartiradi | — |
 | DOYSE | `ses.kick` | Talabani xonadan chiqarish | o'zgartiradi | — |
 | DOYSE | `ses.liga` | Natijani ligaga qo'shish (+tuzatish) | o'zgartiradi | — |
-| DOYSE | `ses.open` | Jonli seminar ochish | o'zgartiradi | — |
 | DOYSE | `ses.plan` | Lobbida rejani almashtirish | o'zgartiradi | — |
-| DOYSE | `ses.plan.del` | Rejani o'chirish | o'zgartiradi | — |
 | DOYSE | `ses.plan.save` | Rejani saqlash | o'zgartiradi | — |
-| DOYSE | `ses.plans` | «Mening rejalarim» | ko'rish | — |
-| DOYSE | `ses.pult` | Pult ma'lumoti (javoblar, kim yo'q) | ko'rish | — |
 | DOYSE | `ses.push` | Seminar holatini boshqarish (savol, pauza, natija) | o'zgartiradi | — |
-| DOYSE | `ses.reject` | Kirish so'rovini rad etish | o'zgartiradi | — |
-| DOYSE | `ses.report` | Dars hisoboti | ko'rish | — |
 | DOYSE | `ses.tpl` | Konstruktor shablonlari | ko'rish | — |
 | DOYSE | `ses.unkick` | Chiqarilganni qaytarish | o'zgartiradi | — |
 | DOYSE | `ses.unlock` | Dalilni jamoaga ochish/sotish | o'zgartiradi | — |
@@ -242,15 +249,12 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `qvz.list` | Quiz vazifalari va natijalar | ko'rish | — |
 | DOYSE | `qvz.new` | Quiz vazifasi yaratish | o'zgartiradi | — |
 
-## Faqat zaxirada — qolganlari (59)
+## Faqat zaxirada — qolganlari (52)
 Bir martalik/eskirgan tuzatishlar, kirish (parol, token), cron qo'lda ishga tushirish, xom eksport va ekranga hali chiqmagan kam ishlatiladigan amallar.
 | Tomon | Amal | Nima | Turi | Ekran |
 |---|---|---|---|---|
 | A+ | `bulkAddGroup` | Ommaviy: belgilanganlarni guruhga | o'zgartiradi | — |
-| A+ | `bulkMessage` | Ommaviy: belgilanganlarga xabar (≤500) | o'zgartiradi | — |
-| A+ | `bulkPremium` | Ommaviy: belgilanganlarga N kun Premium | o'zgartiradi | — |
 | A+ | `r.export` | Foydalanuvchilar eksporti (telefonlar bilan) | ko'rish | — |
-| A+ | `r.users` | Foydalanuvchilar ro'yxati (filtr, qidiruv) | ko'rish | — |
 | A+ | `setGroupPremium` | Guruh a'zolariga Premium berish belgisi | o'zgartiradi | — |
 | A+ | `setStaff` | Qo'shimcha huquqlar va ustoz ulushi % | o'zgartiradi | — |
 | A+ | `createGroup` | Guruh yaratish | o'zgartiradi | — |
@@ -265,12 +269,8 @@ Bir martalik/eskirgan tuzatishlar, kirish (parol, token), cron qo'lda ishga tush
 | DOYSE | `learn.run` | Learn cronini ishga tushirish | o'zgartiradi | — |
 | DOYSE | `retain.run` | Retain ishlari (sovg'a, jang...) | o'zgartiradi | — |
 | DOYSE | `retain.status` | Retain holati | ko'rish | — |
-| DOYSE | `acct.move` | Telegram akkaunt almashsa profillarni ko'chirish | o'zgartiradi | — |
-| DOYSE | `ko.start` | «Talaba ko'zi bilan»/«uning nomidan» token | o'zgartiradi | — |
 | DOYSE | `lead.regroup` | Lidni boshqa guruhga ko'chirish | o'zgartiradi | — |
 | DOYSE | `leads.list` | Bot foydalanuvchilari (lidlar) ro'yxati, 1000 tadan sahifa | ko'rish | — |
-| DOYSE | `stud.card` | Talaba kartasi (profil, to'lov, faollik) | ko'rish | — |
-| DOYSE | `stud.find` | Talabani ism bo'yicha qidirish | ko'rish | — |
 | DOYSE | `stud.merge` | Talabalarni birlashtirish/qayta nomlash | o'zgartiradi | — |
 | DOYSE | `stud.nudge.log` | Maqtov/eslatma tarixi | ko'rish | — |
 | DOYSE | `tg.linked` | Guruhdagi Telegram bog'lanishlar | ko'rish | — |

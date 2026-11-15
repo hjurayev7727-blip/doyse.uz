@@ -1,21 +1,22 @@
-/* Admin v2 — «boshqaruv markazi» (15.11, 8-poll; egasi tanlagan «A · keng»: apps/admin/dizayn/namuna-v2). 15.11 kech (v3): yorug' iOS 26 — suzuvchi shisha menyu. */
+/* Admin v3 — Mini App uslubi (15.11 kech, 8-poll) + iOS 27 (docs/IOS27-TIZIM.md, egasi 15.11): yorug', ramkasiz, shisha faqat navigatsiyada, SF Pro.
+   Palitra: papka sarig'i, oq, qora, qizil (faqat urg'u) — ko'k yo'q. v2 sinf nomlari saqlangan. */
 :root{
-  /* 15.11 kech (egasi, v3 — Apple iOS 26): YORUG' tema + Liquid Glass (packages/ui/glass.css). Papka sarig'i, oq, qora, qizil — toza; ko'k yo'q. Matn AA. */
-  --side:rgba(255,255,255,.45); --side-fg:#111111; --side-dim:#4A4A48; --side-on:rgba(0,0,0,.06);
-  --bg:#F6F5F2; --card:#FFFFFF; --line:rgba(0,0,0,.08); --fg:#111111; --dim:#3A3A38; --soft:#F6F6F4;
+  --side:rgba(255,255,255,.55); --side-fg:#111111; --side-dim:#4A4A48; --side-on:rgba(0,0,0,.06);
+  --bg:#F6F5F2; --card:#FFFFFF; --solid:#FFFFFF; --line:rgba(0,0,0,.08); --fg:#111111; --dim:#3A3A38; --soft:#F1F0EC;
   --accent:#F5B400; --accent-ink:#111111; --link:#111111;
   --ok:#17663A; --ok-bg:#E6F4EA; --warn:#111111; --warn-bg:#FFE7A0; --bad:#B00017; --bad-bg:#FDECEC; --bad-fill:#E0001B; --info:#3A3A38; --info-bg:#F1F1EF;
-  --doyse:#111111; --doyse-bg:#FFE7A0; --aplus:#B00017; --aplus-bg:#FDECEC; --pii:#8C1D40; --pii-bg:#FBE9EE;
+  --doyse:#111111; --doyse-bg:#FFE7A0; --aplus:#FFFFFF; --aplus-bg:#111111; --pii:#B00017; --pii-bg:#FDECEC;
+  --r:20px; --pad:20px; --gap:16px; --row:13px;
+  --glass:0 1px 0 rgba(255,255,255,.85) inset,0 10px 30px rgba(0,0,0,.08);
   /* shisha (glass.css) va sayt tokenlari bilan bir xil nomlar */
-  --c-bg:#F6F5F2; --c-surface:#FFFFFF; --c-surface-2:#F6F6F4; --c-text:#111111; --c-muted:#3A3A38; --c-brand:#F5B400; --c-red:#FF3B30;
-  --r:14px; --pad:20px; --gap:16px; --row:14px;
+  --c-bg:#F6F5F2; --c-surface:#FFFFFF; --c-surface-2:#F1F0EC; --c-text:#111111; --c-muted:#3A3A38; --c-brand:#F5B400; --c-red:#FF3B30;
   --f-body:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",Roboto,system-ui,sans-serif; --f-head:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",Roboto,system-ui,sans-serif;   /* iOS 27: SF Pro */
   color-scheme:light;
 }
 *{box-sizing:border-box}
 html,body{min-height:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 var(--f-body);-webkit-font-smoothing:antialiased}
-a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+body{margin:0;background:var(--bg);   /* iOS 27: bir tekis iliq oq, nursiz */color:var(--fg);font:14px/1.45 var(--f-body);-webkit-font-smoothing:antialiased}
+a{color:var(--link);font-weight:600;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}a:hover{text-decoration-color:var(--fg)}
 button{font:inherit;cursor:pointer}
 button:disabled{opacity:.5;cursor:not-allowed}
 :focus-visible{outline:2px solid var(--link);outline-offset:2px}
@@ -30,7 +31,7 @@ code{font:12px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--soft
 .dev{background:var(--bad-fill);color:#fff;border-radius:99px;padding:1px 7px;font-size:10px;font-weight:700;letter-spacing:.06em;font-family:var(--f-body)}
 .nav{display:flex;flex-direction:column;gap:2px}
 .nav b{font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--side-dim);padding:10px 10px 4px}
-.nav a{display:flex;justify-content:space-between;align-items:center;gap:8px;color:inherit;padding:8px 10px;border-radius:8px;text-decoration:none}
+.nav a{display:flex;align-items:center;gap:10px;color:inherit;padding:7px 9px;border-radius:13px;text-decoration:none;font-weight:600}.nav a .n{margin-left:auto}
 .nav a:hover{background:var(--side-on)}
 .nav a[aria-current=page]{background:var(--accent);color:var(--accent-ink);box-shadow:none}
 .nav .n{font-size:11px;background:var(--accent);color:var(--accent-ink);border-radius:99px;padding:1px 7px;font-weight:600}
@@ -39,7 +40,7 @@ code{font:12px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--soft
 main{min-width:0;padding:18px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
 .inner{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:var(--gap)}
 .top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
-.search{flex:1 1 260px;max-width:440px;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:8px 12px;color:var(--dim)}
+.search{flex:1 1 260px;max-width:440px;display:flex;align-items:center;gap:8px;background:var(--card);box-shadow:var(--glass);border:1px solid rgba(255,255,255,.75);border-radius:var(--r);padding:8px 12px;color:var(--dim)}
 .search input{border:0;outline:0;background:none;font:inherit;color:var(--fg);width:100%;min-width:0}
 .denied{max-width:460px;margin:12vh auto;text-align:center}
 
@@ -58,7 +59,7 @@ h3{font-size:15px;margin:0}
 .num{font-variant-numeric:tabular-nums}
 
 /* kartalar */
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:var(--pad);min-width:0}
+.card{background:var(--card);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.75);box-shadow:var(--glass);border-radius:var(--r);padding:var(--pad);min-width:0}
 .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap)}
 .kpi{display:flex;flex-direction:column;gap:4px}
@@ -88,27 +89,27 @@ h3{font-size:15px;margin:0}
 .empty{color:var(--dim);padding:18px 0;text-align:center}
 .li{display:flex;align-items:center;gap:10px;padding:10px 4px;color:inherit;border-top:1px solid var(--line)}
 .li:first-child{border-top:0}.li:hover{background:var(--soft);text-decoration:none}
-.li-t{flex:1;font-weight:600}
+.li{text-decoration:none}.li-t{flex:1;font-weight:600}
 
 /* tugmalar */
 .acts{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.btn,button{border:1px solid var(--line);background:var(--card);color:var(--fg);padding:6px 12px;border-radius:10px;font-weight:600;font-size:13px;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
-.btn:hover,button:hover:not(:disabled){border-color:var(--fg);text-decoration:none}
-.btn.p,button.p{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn,button{border:1px solid var(--line);background:var(--solid);color:var(--fg);padding:6px 12px;border-radius:10px;font-weight:600;font-size:13px;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn{text-decoration:none}.btn:hover,button:hover:not(:disabled){border-color:var(--fg);text-decoration:none}
+.btn.p,button.p{background:var(--accent);border-color:transparent;color:var(--accent-ink);box-shadow:0 4px 12px rgba(0,0,0,.08)}   /* iOS 27: toza sariq, 3D yo'q */
 .btn.d,button.d{color:var(--bad);border-color:var(--bad-bg)}
 .btn.d:hover,button.d:hover:not(:disabled){border-color:var(--bad)}
 button.danger{background:var(--bad-fill);border-color:var(--bad-fill);color:#fff}
-button.ghost,.ghost{background:var(--card)}
+button.ghost,.ghost{background:var(--solid)}
 button.sm{padding:5px 10px;font-size:12.5px}
 button.lnk{border:0;padding:0;background:none;color:var(--link);text-align:left}
 .pill{border:0;background:none;padding:6px 12px;border-radius:99px;color:var(--dim);font-weight:600}
 .pill.on,.tabs a[aria-current=page]{background:var(--accent);color:var(--accent-ink)}   /* 15.11: tanlangan — asosiy sariq */
 .tabs{display:flex;gap:4px;flex-wrap:wrap}
 .tabs a{padding:6px 12px;border-radius:99px;color:var(--dim);font-weight:600;text-decoration:none}
-.tabs a:hover{background:var(--card);text-decoration:none}
+.tabs a:hover{background:var(--soft);text-decoration:none}
 
 /* formalar */
-input,textarea,select{font:inherit;padding:8px 11px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+input,textarea,select{font:inherit;padding:8px 11px;border-radius:12px;border:1px solid var(--line);background:var(--solid);color:var(--fg)}
 .flt{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .flt input,.tbl-h input{flex:1;min-width:180px}
 form.q{display:flex;gap:8px}form.q input{flex:1}
@@ -152,8 +153,8 @@ dt{color:var(--dim)}dd{margin:0;font-weight:500;text-align:right;overflow-wrap:a
 .chek-big{max-width:100%;max-height:60vh;border-radius:10px;border:1px solid var(--line);display:block;margin:6px 0}
 
 /* tasdiq oynasi */
-.dlg{border:0;border-radius:16px;padding:22px 24px;max-width:560px;max-height:calc(100vh - 32px);overflow:auto;width:calc(100vw - 32px);background:var(--card);color:var(--fg);box-shadow:0 20px 60px rgba(0,0,0,.25)}
-.dlg::backdrop{background:rgba(0,0,0,.25)}
+.dlg{border:0;border-radius:16px;padding:22px 24px;max-width:560px;max-height:calc(100vh - 32px);overflow:auto;width:calc(100vw - 32px);background:var(--solid);color:var(--fg);box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.dlg::backdrop{background:rgba(0,0,0,.25);backdrop-filter:blur(4px)}
 .dlg h3{margin:0 0 10px;font-family:var(--f-head);font-size:16px}
 .dlg p{margin:8px 0}
 .big{font-size:16px}
@@ -170,15 +171,68 @@ dt{color:var(--dim)}dd{margin:0;font-weight:500;text-align:right;overflow-wrap:a
 
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:99px;font-weight:600;font-size:13px;max-width:calc(100% - 32px);z-index:5}
 
+@media (prefers-reduced-motion:no-preference){.btn,button,.nav a{transition:background .12s,border-color .12s}}
+
+/* ── v3: Mini App uslubi ── */
+.ic{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;flex:none;color:var(--accent-ink);background:var(--accent);box-shadow:none}   /* iOS 27: tekis ikonka */
+.ic svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic.k{color:#fff;background:#111111}
+.ic.r{color:#fff;background:var(--bad-fill)}
+.ic.w{background:var(--soft)}
+.ic.lg{width:44px;height:44px;border-radius:14px}.ic.lg svg{width:24px;height:24px}
+.gold{position:relative;overflow:hidden;color:var(--accent-ink);border-color:transparent;background:var(--accent);box-shadow:0 10px 30px rgba(0,0,0,.08)}   /* iOS 27: toza sariq */
+
+.gold>*{position:relative;z-index:1}.gold h2,.gold .l,.gold .d,.gold .sub{color:rgba(26,21,0,.72)}
+.gold .chip{background:rgba(255,255,255,.5);color:#1a1500}.gold .chip.c-a{background:#14120a;color:#fff}
+.kpi .hd{margin-bottom:4px}.kpi .pr{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.kpi .pr div{background:var(--soft);border-radius:12px;padding:7px 10px}.kpi .pr b{display:block;font-size:17px;font-variant-numeric:tabular-nums}.kpi .pr span{font-size:11px;color:var(--dim);font-weight:600}
+.gold .pr div{background:rgba(255,255,255,.38)}.gold .pr span{color:rgba(26,21,0,.7)}
+.seg{display:inline-flex;background:var(--soft);border-radius:99px;padding:3px;gap:2px}
+.seg a{padding:5px 14px;border-radius:99px;font-weight:600;color:var(--dim);text-decoration:none;font-size:13px}.seg a[aria-current=page]{background:var(--fg);color:#fff}
+.gold .seg{background:rgba(255,255,255,.4)}.gold .seg a{color:#1a1500}.gold .seg a[aria-current=page]{color:#fff}
+.vbars{display:flex;align-items:flex-end;gap:6px;height:150px;padding-top:8px}
+.vbars div{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;height:100%}
+.vbars i{width:100%;max-width:38px;border-radius:8px 8px 3px 3px;min-height:3px;background:var(--accent);box-shadow:none}
+.vbars i.a{background:#111111;box-shadow:none;border-radius:3px 3px 0 0;margin-bottom:-4px}
+.vbars i.z{background:var(--line);box-shadow:none}.vbars span{font-size:10px;color:var(--dim);white-space:nowrap}
+.gold .vbars i:not(.a){background:#fff}.gold .vbars i.z{background:rgba(255,255,255,.35)}.gold .vbars span{color:rgba(26,21,0,.7)}
+.alerts{display:grid;gap:8px}.al{display:flex;gap:10px;align-items:center;padding:9px 12px;border-radius:14px;background:var(--soft);font-weight:600;text-decoration:none}
+.al.bad{background:var(--bad-bg);color:var(--bad)}.al.warn{background:var(--warn-bg);color:var(--warn)}.al>span:not(.ic){font-weight:400;color:inherit;opacity:.8;margin-left:auto;font-size:12.5px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:var(--gap)}
+.tile{display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit}.tile:hover{border-color:var(--fg)}
+.tile b{display:block}.tile div span{font-size:12.5px;color:var(--dim);font-weight:400}
+.split2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:var(--gap);align-items:start}
+/* odamlar: jadval + o'ng yon panel */
+.ppl{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:var(--gap);align-items:start}.ppl.one{grid-template-columns:minmax(0,1fr)}
+.ppl .pane{position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto;display:grid;gap:12px;align-content:start}
+.ppl tr.on td{background:rgba(245,196,0,.16)}.ppl tr[data-go]{cursor:pointer}.ppl tr[data-go]:hover td{background:var(--soft)}
+.ppl td:first-child,.ppl th:first-child{width:28px;padding-right:6px}
+.bulk{position:sticky;bottom:10px;z-index:3;display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:var(--fg);color:#fff;border-radius:16px;padding:9px 14px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.bulk b{margin-right:auto}
+.acts7,.acts7>.acts{display:grid;gap:6px}.acts7>button,.acts7>.btn,.acts7>.acts>button{width:100%;justify-content:flex-start;padding:9px 12px;border-radius:14px}
+.x{border:0;background:var(--soft);width:30px;height:30px;border-radius:50%;padding:0;justify-content:center}
+/* telefon oynasi: «uning ko'zi bilan / nomidan» */
+.phone{border:0;padding:0;background:none;max-width:none;max-height:none;overflow:visible}
+.phone::backdrop{background:rgba(0,0,0,.35);backdrop-filter:blur(6px)}
+.phone .fr{width:min(390px,calc(100vw - 24px));height:min(844px,calc(100vh - 24px));background:#14120a;border-radius:38px;padding:10px;display:flex;flex-direction:column;gap:8px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.phone .who{display:flex;align-items:center;gap:8px;color:#fff;font-weight:600;font-size:12.5px;padding:2px 8px 0 10px;margin:0;word-break:normal}
+.phone .who b{background:var(--accent);color:var(--accent-ink);border-radius:99px;padding:2px 9px;white-space:nowrap}.phone .who b.full{background:var(--bad);color:#fff}
+.phone .who span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.phone .fr .x{width:28px;height:28px;flex:none;background:rgba(255,255,255,.18);color:#fff;border:0}
+.phone iframe{flex:1;border:0;border-radius:28px;background:#fff;width:100%}
 @media (max-width:860px){
-  .app{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
-  .side{height:auto;z-index:5;margin:10px 10px 0;border-radius:999px;scrollbar-width:none;top:10px;flex-direction:row;align-items:center;gap:8px;padding:8px 12px;overflow-x:auto}   /* suzuvchi kapsula */
-  .nav{flex-direction:row}.nav b,.who,.nav .old{display:none}.nav a{white-space:nowrap}
-  .nav a[aria-current=page]{border-radius:999px}
-  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.cols,.ba{grid-template-columns:minmax(0,1fr)}
+  .app{grid-template-columns:minmax(0,1fr)}
+  .side{position:fixed;inset:auto 12px calc(10px + env(safe-area-inset-bottom,0px)) 12px;height:auto;margin:0;z-index:6;padding:6px 8px;border-radius:999px;border:0}   /* iOS 27: suzuvchi kapsula tab-bar */
+  .brand,.who,.nav b,.nav a:not(.pri){display:none}
+  .nav{flex-direction:row;justify-content:space-around}
+  .nav a.pri{flex:1;flex-direction:column;gap:3px;font-size:11px;padding:5px 2px;position:relative}.nav a.pri .n{position:absolute;top:0;left:50%;margin-left:8px}
+  .nav a[aria-current=page]{background:none;color:var(--fg)}.nav a[aria-current=page] .ic{background:var(--accent);color:var(--accent-ink)}   /* tanlangan — halqa emas, sariq */
+  main{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.cols,.ba,.split2{grid-template-columns:minmax(0,1fr)}
   .kpi .v{font-size:21px}
   .li{flex-wrap:wrap;row-gap:6px}.li code{word-break:break-all}   /* «Boshqa amallar» qatori telefonda sig'sin (gorizontal siljish yo'q) */
   .tbl table,.tbl tbody,.tbl tr,.tbl td{display:block}.tbl thead{display:none}.scroll{max-height:none}
   .tbl tr{padding:10px 0;border-top:1px solid var(--line)}.tbl tr:first-child{border-top:0}.tbl td{border:0;padding:3px 0}.tbl td.num{text-align:left}
+  .ppl{grid-template-columns:minmax(0,1fr)}.ppl .pane{position:fixed;inset:0;z-index:7;border-radius:0;max-height:none;overflow:auto;background:var(--solid);padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.bulk{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+  .toast{bottom:calc(92px + env(safe-area-inset-bottom,0px))}
 }
-@media (prefers-reduced-motion:no-preference){.btn,button,.nav a{transition:background .12s,border-color .12s}}

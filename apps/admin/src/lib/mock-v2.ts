@@ -28,7 +28,7 @@ export const V2D: Record<string, Mk> = {
   "dhn.gp.status": { on: 1 },
   "dhn.back.list": { kicked: 14, list: [{ id: 700100211, nm: "Kamola Rasulova" }], text: "Assalomu alaykum, {ism}! DHN guruhiga qaytishingiz mumkin.", sent: null },
   "pn.today": { day: "2026-11-15", active: 480, prem: 25, newU: 31, revDay: 392000, revMon: 41250000, qr: 1, alerts: { err: 2, rr: 0, req: 0, obLeft: 0 },
-    a7: [310, 352, 401, 380, 455, 470, 480].map((n, i) => ({ day: `2026-11-${9 + i}`, n })), live: [{ gr: "105", room: "R5", pend: [{}] }], sems: [{ id: 1, gr: "104", ts: ago(4), mid: "m03", n: 18 }] },
+    a7: [310, 352, 401, 380, 455, 470, 480].map((n, i) => ({ day: `2026-11-${9 + i}`, n })), live: [{ gr: "105", room: "R5ABCD", pend: [{ sid: "s77", name: "Kamola Rasulova", team: "Huquq" }] }], sems: [{ id: 1, gr: "104", ts: ago(4), mid: "m03", n: 18 }] },
   "teacher.daily": { day: "2026-11-15", msgs: ["<b>104-guruh</b>: 18/22 faol, 1 seminar (o'rtacha 71%)", "<b>105-guruh</b>: 12/15 faol"] },
   "act.report": { rows: [{ name: "Madina Rahimova", tg: 700100200, team: "Adolat", att: 9, total: 11, rate: 82, semAvg: 74, acc: 81, status: "faol" }, { name: "Bekzod Nazarov", team: "Qonun", att: 4, total: 11, rate: 36, semAvg: 41, acc: 55, status: "nofaol" }] },
   "act.inactive": { list: [{ name: "Bekzod Nazarov", team: "Qonun", idle: 9, why: ["2 seminar qoldirgan", "9 kun kirmagan"] }] },
@@ -44,7 +44,31 @@ export const V2D: Record<string, Mk> = {
   "pay.selftest": { ready: 1, cfg: { merchant: true, key: true, live: true, visible: true, endpoint: "https://doyse.uz/api/pay/payme" } },
 };
 
+// v3 (Mini App darajasi) namunalari
+Object.assign(V2D, {
+  "stud.find": (p: P) => ({ list: [{ gr: "104", name: "Madina Rahimova", pk: "a:104:Madina Rahimova", src: ["mem"] }, { gr: "105", name: "Madina Yusupova", pk: "a:105:Madina Yusupova", src: ["mem"] }].filter((x) => x.name.toLowerCase().includes(String(p.q ?? "").toLowerCase())) }),
+  "stud.card": (p: P) => ({ gr: p.gr, name: p.name, mpk: `a:${p.gr}:${p.name}`, pks: [`a:${p.gr}:${p.name}`],
+    profile: { team: "Adolat", status: "faol", tg: p.name === "sardor karimov" ? [] : [{ tg: 700100200, b: 0 }], premium: { on: 1, free: 0, until: T0 + 39 * 864e5 }, pays: [{ ts: ago(300), method: "payme", amount: 99000, status: "paid" }] },
+    sum: { att: 9, total: 11 }, practice: { n: 1240, days: 21, xp: 5400 } }),
+  "ko.start": (p: P) => ({ stok: "namunatoken", gr: p.gr, tier: p.full ? "a" : "r", name: "", full: p.full ? 1 : 0, exp: T0 + 2 * 3600e3 }),
+  "acct.move": (p: P) => (Number(p.to) === 1 ? { err: "noto" } : { n: 2 }),
+  "mem.add": { pk: "a:105:x" }, "mem.team": {}, "sub.grant": { until: T0 + 30 * 864e5 }, "stud.nudge": {}, "ses.approve": {}, "ses.reject": {}, "ses.cmd": { st: { ph: "q" } }, "ses.end": {}, "ses.open": { room: "R6WXYZ" },
+  "ses.pult": (p: P) => ({ gr: "105", mid: "m03", mnom: "Jinoyat tarkibi", fan: "jh", st: { ph: "q", si: 0, stg: "blits", kind: "blits", idx: 3, qn: 10, ns: 3, reveal: 0, pz: 0, lk: 0, left: 21000, ended: 0, at: "0:3" },
+    q: { q: "Jinoyat tarkibining zaruriy belgisi qaysi?", o: ["Obyekt", "Motiv", "Maqsad", "Joy"], c: 0 }, cnt: { ans: 9, act: 12, ok: 7, all: 14 }, room: p.room,
+    miss: [{ n: "Bekzod Nazarov", t: "Burch" }, { n: "Laylo Qodirova", t: "Huquq" }], out: [{ n: "Zarina Yusupova", t: "Huquq", ex: 1 }], al: [], dist: { 0: 7, 1: 2 } }),
+  "ses.report": { text: "105-guruh · Jinoyat tarkibi\n14 talaba, o'rtacha 71%\nEng yaxshi jamoa: Huquq" },
+  "ses.plans": { list: [{ id: "p1", name: "Blits + Duel", fan: "jh", ts: ago(48) }], last: {} },
+  "dk.list": { list: [{ id: "dk1", nm: "401-xona proyektori", ts: ago(30), exp: T0 + 20 * 864e5, v: 33 }] },
+  "dk.pair": (p: P) => (String(p.code ?? "").length < 4 ? { err: "code" } : { id: "dk2", name: p.name || "Yangi doska" }), "dk.name": {}, "dk.del": {}, "dk.cmd": { n: 1 },
+});
+
 export const V2A: Record<string, Mk> = {
+  "r.users": (p: P) => ({ list: [
+    { id: "0b9c1a2e-3d4f-4a5b-8c6d-7e8f9a0b1c20", full_name: "Sardor Karimov", telegram_username: "sardor_k", role: "student", region: "Toshkent", created_at: iso(900), blocked_at: null, fake_receipts: 0, total: 3 },
+    { id: "0b9c1a2e-3d4f-4a5b-8c6d-7e8f9a0b1c21", full_name: "Madina Yusupova", telegram_username: "madina_y", role: "student", region: "Samarqand", created_at: iso(400), blocked_at: null, fake_receipts: 0, total: 3 },
+    { id: "0b9c1a2e-3d4f-4a5b-8c6d-7e8f9a0b1c29", full_name: "Jasur Tursunov", telegram_username: null, role: "teacher", region: "", created_at: iso(2000), blocked_at: iso(20), fake_receipts: 1, total: 3 },
+  ].filter((x) => (p.filter === "blok" ? x.blocked_at : p.filter === "tugayapti" ? false : true) && x.full_name.toLowerCase().includes(String(p.q ?? "").toLowerCase())) }),
+  bulkPremium: { result: { ok: true, message: "Berildi" } }, bulkMessage: { result: { ok: true } }, bulkAddGroup: { result: { ok: true } },
   "r.group": { members: [{ user_id: "u4", name: "Madina Rahimova", paid_until: "2026-12-05", last_day: "2026-11-15", done: 7, avg: 78 }, { user_id: "u1", name: "Jasur Tursunov", paid_until: "2026-11-18", last_day: "2026-11-10", done: 3, avg: 52 }], active7: 1, done7: 10, expiring: 1 },
   "r.requests": { list: [{ id: 5, full_name: "Zarina Yusupova", groups: { name: "MAGIC" }, option_code: "oy1", created_at: iso(1) }] },
   "r.staff": { list: [{ id: "t1", full_name: "Fayzbek Tursunov", role: "teacher", perms: ["support"], teacher_share: 30 }] },

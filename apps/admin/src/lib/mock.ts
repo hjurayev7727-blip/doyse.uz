@@ -95,7 +95,7 @@ export function aplusCall(a: string, p: Record<string, unknown>): Record<string,
   if (a === "r.groups") return { ok: 1, list: [{ id: 12, name: "LEADER" }, { id: 14, name: "MAGIC" }] };
   if (a === "r.receipt") return { ok: 1, url: CHEK, pdf: false };
   const M = V2A[a]; if (M) return { ok: 1, ...(typeof M === "function" ? M(p) : M) };
-  if (a === "r.user") return { ok: 1, profile: { phone: "+998901234517", last_active_on: "2026-11-15", blocked_reason: null }, payments: [
+  if (a === "r.user") return { ok: 1, profile: { full_name: String(p.id).endsWith("29") ? "Jasur Tursunov" : "Madina Yusupova", telegram_id: String(p.id).endsWith("29") ? null : 700100200, telegram_username: "madina_y", role: "student", created_at: "2026-05-02", phone: "+998901234517", last_active_on: "2026-11-15", blocked_reason: null }, payments: [
     { id: 9, provider: "payme", amount_uzs: 99000, status: "paid", plan_code: "oy1", created_at: "2026-11-03T10:00:00Z" }, { id: 7, provider: "manual", amount_uzs: 49000, status: "paid", plan_code: "oy1", created_at: "2026-10-14T10:00:00Z" }] };
   if (a === "r.bottexts") return { ok: 1, texts: { welcome: "Assalomu alaykum! A+ Huquq ga xush kelibsiz." } };
   if (a === "r.broadcasts") return { ok: 1, list: [{ id: 7, title: "Imtihon oldidan", text: "Ertaga sinov imtihoni — 10:00 da boshlanadi.", status: "draft", target_count: 2140 }] };

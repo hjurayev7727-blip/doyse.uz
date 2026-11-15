@@ -22,17 +22,19 @@ async function PayBadge() {
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const admin = await getAdmin();
   const items: NavItem[] = [
-    { g: "Har kuni", href: "/", t: "Bosh sahifa" },
-    { g: "Har kuni", href: "/tolovlar", t: "To'lovlar", n: <Suspense fallback={null}><PayBadge /></Suspense> },
-    { g: "Har kuni", href: "/odam", t: "Odamlar" },
-    { g: "Boshqaruv", href: "/guruhlar", t: "Guruhlar va ustozlar" },
-    { g: "Boshqaruv", href: "/kontent", t: "Kontent" },
-    { g: "Boshqaruv", href: "/xabarlar", t: "Xabarlar" },
-    { g: "Boshqaruv", href: "/statistika", t: "Statistika" },
-    { g: "Boshqaruv", href: "/matnlar", t: "Sozlamalar va matnlar" },
-    { g: "Boshqaruv", href: "/jurnal", t: "Jurnal" },
+    { g: "Har kuni", href: "/", t: "Bugun", ic: "sun", pri: true },
+    { g: "Har kuni", href: "/tolovlar", t: "Pul", ic: "coin", pri: true, n: <Suspense fallback={null}><PayBadge /></Suspense> },
+    { g: "Har kuni", href: "/odam", t: "Odamlar", ic: "people", c: "k", pri: true, also: ["/guruhlar"] },
+    { g: "Har kuni", href: "/kontent", t: "Kontent", ic: "doc", c: "w", pri: true },
+    { g: "Har kuni", href: "/yana", t: "Yana", ic: "more", c: "k", pri: true },
+    { g: "Yana", href: "/seminar", t: "Seminar va pult", ic: "play", c: "r" },
+    { g: "Yana", href: "/xabarlar", t: "Xabarlar", ic: "send" },
+    { g: "Yana", href: "/statistika", t: "Statistika va texnik", ic: "chart", c: "w" },
+    { g: "Yana", href: "/matnlar", t: "Sozlamalar va matnlar", ic: "gear", c: "k" },
+    { g: "Yana", href: "/jurnal", t: "Jurnal", ic: "list", c: "w" },
     ...BOLIMLAR.map((b) => ({ g: "Boshqa amallar", href: `/b/${b.s}`, t: b.t, old: true })),
   ];
+
   return (
     <html lang="uz" data-theme="light">
       <body>

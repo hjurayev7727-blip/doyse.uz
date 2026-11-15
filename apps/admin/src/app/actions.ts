@@ -1,7 +1,7 @@
 "use server";
 // Mijoz komponentlari chaqiradigan server amallari. doyse()/aplus() ichida requireAdmin() va Access JWT uzatiladi.
 import { aplus, aplusOff } from "@/lib/aplus.ts";
-import { doyse, type J } from "@/lib/doyse.ts";
+import { doyse, useMock, type J } from "@/lib/doyse.ts";
 import { coerceForm } from "@/lib/coerce.ts";
 import { amal, type Side } from "@/lib/sections.ts";
 
@@ -61,4 +61,35 @@ export async function previewAmal(side: Side, a: string, form: Record<string, st
   }
   if (x.x === "xabar") return { warn: "Qabul qiluvchilar soni oldindan hisoblanmaydi — amal o'zi Telegram xabar yuboradi.", sample };
   return { after: p };
+}
+
+// v3: bir nechta odamga bitta amal — har biri alohida chaqiriladi va alohida jurnalga yoziladi (Odamlar jadvalidagi belgilanganlar)
+export async function runMany(side: Side, a: string, forms: Record<string, string>[], j?: J) {
+  if (!forms.length) return { err: "Hech kim belgilanmagan" };
+  if (forms.length > 100) return { err: "Bir martada 100 kishidan ko'p emas" };
+  let ok = 0; const errs: string[] = [];
+  for (const f of forms) { const r = (await runAmal(side, a, f, j)) as { err?: string }; if (r.err) errs.push(`${f.name ?? ""}: ${r.err}`); else ok++; }
+  return errs.length ? { err: `${ok} ta bajarildi, ${errs.length} ta xato — ${errs.slice(0, 3).join("; ")}` } : { ok: 1, n: ok };
+}
+
+// v3: «uning ko'zi bilan» (faqat ko'rish) / «uning nomidan kirish» (to'liq) — ko.start tokeni; Mini App panel ichidagi telefon oynasida ochiladi.
+// Har kirish jurnalga yoziladi (gateway: ko.start — yozuv amali); to'liq rejimda server har amalni ham «imp» deb yozadi.
+const KO_ERR: Record<string, string> = { gr: "Guruh topilmadi", pk: "Bu profil shu guruhda emas", role: "Ruxsat yo'q" };
+export async function koStart(gr: string, pk: string, name: string, full: boolean): Promise<{ url?: string; exp?: number; err?: string }> {
+  // Sinov paneli sinov bazasidan token oladi — u prod Mini App'da yaroqsiz. Sinov Mini App manzili (ADMIN_MINI_URL) berilmagan bo'lsa token chiqarilmaydi.
+  if (process.env.ADMIN_MUHIT === "sinov" && !process.env.ADMIN_MINI_URL) return { err: "sinov panelida telefon oynasi o'chiq: sinov tokeni prod Mini App'da ishlamaydi. Prod panelda ishlaydi." };
+  try {
+    const r = await doyse("ko.start", { gr, pk, full: full ? 1 : 0, tier: "f" }, { after: { kim: name, guruh: gr, rejim: full ? "uning nomidan (to'liq, har amal jurnalga)" : "uning ko'zi bilan (faqat ko'rish)" } });
+    if (r.err) return { err: KO_ERR[String(r.err)] ?? String(r.err) };
+    const ko = { stok: r.stok, gr: r.gr, tier: r.tier, exp: r.exp, name: r.name ?? name, full: r.full ? 1 : 0, back: "about:blank" };
+    const url = useMock() ? `/ko-namuna?full=${full ? 1 : 0}&name=${encodeURIComponent(name)}` : `${process.env.ADMIN_MINI_URL || "https://mini.doyse.uz"}/?ko=1#dyko=${encodeURIComponent(JSON.stringify(ko))}`;
+    return { url, exp: Number(r.exp) || 0 };
+  } catch (e) {
+    return { err: msg(e) };
+  }
+}
+
+// v3: jadval eksporti (CSV brauzerda yasaladi) — kim, nechta qator olgani jurnalga yoziladi
+export async function logExport(side: Side, n: number, nima: string) {
+  try { await doyse("adm.jlog", { side, a: "eksport", p: { n, nima }, ok: 1 }); } catch (e) { console.error("[jurnal]", e); }
 }

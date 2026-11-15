@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
-        source: "/(.*)",
+        source: "/((?!ko-namuna).*)",   // ko-namuna — faqat lokal namuna (ADMIN_MOCK), telefon oynasi freymida ochiladi; prodda 404
         headers: [
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "no-referrer" },
