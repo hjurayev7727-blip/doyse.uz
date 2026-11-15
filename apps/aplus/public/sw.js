@@ -9,7 +9,7 @@ const OFFLINE_URL = "/offline";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(STATIC).then((c) => c.addAll([OFFLINE_URL, "/icons/icon-192.png", "/icons/icon-512.png"])).then(() => self.skipWaiting()),
+    caches.open(STATIC).then((c) => c.addAll([OFFLINE_URL, "/doyse/icon-192.png", "/doyse/icon-512.png"])).then(() => self.skipWaiting()),
   );
 });
 

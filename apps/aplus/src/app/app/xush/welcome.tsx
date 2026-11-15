@@ -1,6 +1,8 @@
 "use client";
 import { useEffect, useState } from "react";
 import { haptic } from "@/lib/haptic";
+import { DoyseFolder } from "@/components/logo";
+import { Alobek } from "@/components/v6/alobek";
 
 export type WelcomeQuestion = { stem: string; options: string[]; correct: number; explanation: string; source: string };
 
@@ -27,8 +29,7 @@ export function Welcome({ q, examAt, action }: { q: WelcomeQuestion; examAt: str
       <div className="onb-mesh" style={page === 2 ? { animationDelay: "-6s" } : undefined} />
       <div className="relative mx-auto flex min-h-full max-w-md flex-col px-6 pt-[max(20px,env(safe-area-inset-top))] pb-[max(24px,env(safe-area-inset-bottom))]">
         <div className="flex items-center justify-between">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo/logo-toq.png" alt="A+ Huquq" width={374} height={120} className="h-8 w-auto" />
+          <span className="flex items-center gap-2 text-white"><DoyseFolder size={30} /><b className="text-[22px] leading-none font-extrabold tracking-tight">Doyse</b></span>
           <span className="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-[15px] text-[#D5D3CF] backdrop-blur">
             {page === 1 ? <>Imtihongacha <b className="font-bold text-gold-2 tabular-nums">{left}</b></> : "Namuna savol"}
           </span>
@@ -40,8 +41,7 @@ export function Welcome({ q, examAt, action }: { q: WelcomeQuestion; examAt: str
             <div className="relative grid flex-1 place-items-center">
               <div className="onb-glow" />
               <div className="onb-ring2" />
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/logo/emblem.png" alt="" className="onb-emblem" />
+              <Alobek mood="proud" calm className="onb-emblem" />
             </div>
             {/* Pastki qismi: sarlavha + bosh barmoq yetadigan tugma */}
             <div>

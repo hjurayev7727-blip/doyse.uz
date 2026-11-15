@@ -17,19 +17,19 @@ const onest = Onest({ variable: "--font-onest", subsets: ["latin", "cyrillic"] }
 const unbounded = Unbounded({ variable: "--font-unbounded", subsets: ["latin", "cyrillic"] });
 
 export const metadata: Metadata = {
-  applicationName: "A+ Huquq",
-  appleWebApp: { capable: true, title: "A+ Huquq", statusBarStyle: "default" },
-  title: { default: "A+ Huquq — milliy sertifikatga tayyorgarlik", template: "%s · A+ Huquq" },
+  applicationName: "DOYSE",
+  appleWebApp: { capable: true, title: "DOYSE", statusBarStyle: "default" },
+  title: { default: "DOYSE — huquqdan milliy sertifikatga tayyorgarlik", template: "%s · DOYSE" },
   description:
     "Huquq fanidan milliy sertifikat imtihoniga tayyorgarlik: mavzu bo'yicha mashq, to'liq sinov imtihoni, xatolar ustida ishlash va qonun moddalari bilan izohlar.",
   metadataBase: new URL("https://aplushuquq.vercel.app"),
   openGraph: {
-    siteName: "A+ Huquq",
+    siteName: "DOYSE",
     locale: "uz_UZ",
     type: "website",
-    images: [{ url: "/logo/og.jpg", width: 1200, height: 630, alt: "A+ Huquq — milliy sertifikatdan A+ sari ishonchli yo'l" }],
+    images: [{ url: "/doyse/og.jpg", width: 1600, height: 900, alt: "DOYSE — huquqdan milliy sertifikatga tayyorgarlik" }],
   },
-  twitter: { card: "summary_large_image", images: ["/logo/og.jpg"] },
+  twitter: { card: "summary_large_image", images: ["/doyse/og.jpg"] },
 };
 
 export const viewport: Viewport = {

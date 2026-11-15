@@ -46,7 +46,7 @@ export async function GET(_req: Request, ctx: { params: Promise<{ id: string }> 
   const medal = rank <= 3 ? ["#e2c15a", "#dcdbd7", "#e6c2a0"][rank - 1] : "#e2c15a";
   const title = c.title.toUpperCase();
 
-  const sansText = `A+ Huquq ${title} ${date} ${name} ${participants} ishtirokchi orasida ${e.correct ?? 0} / ${total} to'g'ri javob HUQUQ MUSOBAQASI O'RIN Sen ham sinab ko'r @aplushuquq_bot 0123456789—·`;
+  const sansText = `DOYSE ${title} ${date} ${name} ${participants} ishtirokchi orasida ${e.correct ?? 0} / ${total} to'g'ri javob HUQUQ MUSOBAQASI O'RIN Sen ham sinab ko'r @aplushuquq_bot 0123456789—·`;
   const serifText = `${rank} A+`;
   const [sans, sansBold, serif] = await Promise.all([googleFont("Inter", 500, sansText), googleFont("Inter", 800, sansText), googleFont("Playfair Display", 800, serifText)]);
   const fonts = [
@@ -62,7 +62,7 @@ export async function GET(_req: Request, ctx: { params: Promise<{ id: string }> 
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "64px 72px 0" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
             <div style={{ width: 64, height: 64, borderRadius: 16, background: "#c9a227", color: "#201f1c", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Playfair", fontSize: 30, fontWeight: 800 }}>A+</div>
-            <div style={{ fontSize: 34, fontWeight: 800 }}>A+ Huquq</div>
+            <div style={{ fontSize: 34, fontWeight: 800 }}>DOYSE</div>
           </div>
           <div style={{ fontSize: 26, color: "#c7c5bf", fontWeight: 500 }}>{date}</div>
         </div>

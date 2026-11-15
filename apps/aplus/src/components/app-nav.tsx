@@ -10,7 +10,7 @@ export type NavItem = { href: string; label: string; icon: LucideIcon; exact?: b
 export const MAIN_NAV: NavItem[] = [
   { href: "/app", label: "Bosh", icon: Home, exact: true },
   { href: "/app/mashq", label: "Tayyorlov", icon: FileText },
-  { href: "/app/aplus", label: "A+", icon: Sparkles },
+  { href: "/app/aplus", label: "DOYSE", icon: Sparkles },
   { href: "/app/dars", label: "Dars", icon: MessageSquare },
   { href: "/app/profil", label: "Profil", icon: UserRound },
 ];
@@ -71,7 +71,7 @@ export function BottomNav({ activePath }: { activePath?: string } = {}) {
           <Link key={n.href} href={n.href} aria-current={active ? "page" : undefined} className={`${TAB_CLASS[n.href]} ${active ? "on" : ""}`}
             onClick={() => { if (!active) haptic.select(); }}>
             <span className="icw">
-              {n.href === "/app/aplus" ? <span className="aplus">A+</span> : <svg className="ic" aria-hidden><use href={`#v6-${TAB_ICON[n.href]}`} /></svg>}
+              {n.href === "/app/aplus" ? <svg className="ic" viewBox="0 0 24 24" aria-hidden><path fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 11h18" /></svg> : <svg className="ic" aria-hidden><use href={`#v6-${TAB_ICON[n.href]}`} /></svg>}
             </span>
             {n.label}
           </Link>

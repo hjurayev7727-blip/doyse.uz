@@ -1,27 +1,26 @@
 import Link from "next/link";
 
-/** A+ belgisi: to'q ko'k maydonda yulduzli A va oltin tarozi (brend v5, ChatGPT chizgan emblema). */
-export function LogoMark({ size = 36, className = "" }: { size?: number; className?: string }) {
-  // eslint-disable-next-line @next/next/no-img-element
-  return <img src="/logo/belgi.png" width={size} height={size} alt="" aria-hidden className={className} />;
+/** DOYSE belgisi — sariq papka (apps/web/site/favicon.svg dagi shakl, fonsiz). 15.11 (egasi): A+ yagona DOYSE brendi ostida. */
+export function DoyseFolder({ size = 30, className = "" }: { size?: number; className?: string }) {
+  return (
+    <svg width={size} height={size} viewBox="6 8 52 48" aria-hidden className={className}>
+      <path d="M9 21a5 5 0 0 1 5-5h11l5 5h20a5 5 0 0 1 5 5v19a5 5 0 0 1-5 5H14a5 5 0 0 1-5-5z" fill="#F5B400" />
+      <path d="M9 29h46" stroke="#D99A00" strokeWidth="3" />
+    </svg>
+  );
 }
 
-/** Logotip: emblema + "A+ Huquq". `tone` — qaysi fonda turishi: light = to'q fon (oq yozuv), dark = oq fon (to'q yozuv). */
+/** Eski nom saqlangan (chaqiruvchilar o'zgarmasin): endi DOYSE papkasi. */
+export function LogoMark({ size = 36, className = "" }: { size?: number; className?: string }) {
+  return <DoyseFolder size={size} className={className} />;
+}
+
+/** Logotip: papka + «Doyse». `tone` — qaysi fonda turishi: light = to'q fon (oq yozuv), dark = oq fon (qora yozuv). */
 export function Logo({ href = "/", tone = "light" }: { href?: string; tone?: "light" | "dark" }) {
-  const cls = "h-10 w-auto lg:h-11";
   return (
-    <Link href={href} className="flex items-center" aria-label="A+ Huquq — bosh sahifa">
-      {tone === "light" ? (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src="/logo/logo-toq.png" alt="A+ Huquq" width={374} height={120} className={cls} />
-      ) : (
-        <>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo/logo-oq.png" alt="A+ Huquq" width={374} height={120} className={`${cls} dark:hidden`} />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo/logo-toq.png" alt="" aria-hidden width={374} height={120} className={`${cls} hidden dark:block`} />
-        </>
-      )}
+    <Link href={href} className={`flex items-center gap-2 ${tone === "light" ? "text-white" : "text-ink"}`} aria-label="DOYSE — bosh sahifa">
+      <DoyseFolder size={36} />
+      <b className="text-[25px] leading-none font-extrabold tracking-tight">Doyse</b>
     </Link>
   );
 }

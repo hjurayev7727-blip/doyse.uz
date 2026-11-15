@@ -68,7 +68,7 @@ function Today({ d }: { d: BoshData }) {
         <i className="girih" /><i className="sh s1" />
         <div className="greet">
           <span className="gb">{d.greeting}{d.firstName ? `, ${d.firstName}` : ""}!{d.premium && <CrownBadge />}<small>{d.leftToday > 0 ? `Bugun ${d.leftToday} ta savol qoldi` : "Bugungi maqsad bajarildi"}</small></span>
-          <Alobek label="A’lobek" />
+          <Alobek label="Doysecha" />
         </div>
         <h2 className="one">{d.allDone ? "Bugun reja bajarildi" : step?.title ?? "Aqlli mashq"}</h2>
         <div className="brow"><div className="bar"><i style={{ width: `${pct}%` }} /></div><span>{d.used}/{d.target}</span></div>
@@ -112,7 +112,7 @@ function Empty({ d }: { d: BoshData }) {
   return (
     <div className="empty">
       <div className="say">
-        <b>Salom! Men — A’lobek</b>
+        <b>Salom! Men — Doysecha</b>
         {started
           ? `Diagnostika: ${d.diag!.answered} / ${d.diag!.total}. Javoblar saqlangan — qolgan joyidan davom etamiz.`
           : "Keling, birinchi testdan boshlaymiz. Shundan keyin qaysi mavzularni takrorlash kerakligini aniq ko‘rsataman."}

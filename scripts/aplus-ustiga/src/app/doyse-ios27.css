@@ -57,6 +57,9 @@ nav[aria-label="Rejim"] a[aria-current="page"]{background:#111111!important;colo
 .A.tab .icw,.A .tab .icw,.A.tab a.on .icw,.A .tab a.on .icw{background:transparent!important;border-color:transparent!important}
 .A.tab .aplus,.A .tab .aplus{color:#111111!important}
 html.yprm nav.A.tab::before{display:none!important}
+/* yagona DOYSE brendi: sarlavhada papka + «Doyse»; Doysecha (maskot) nafas markazi yangi chizma o'lchamida */
+.v6-top .hd-n{font-size:23px!important;line-height:1!important;font-weight:800!important;letter-spacing:-.03em!important;color:#111111!important}
+.al .al-b{transform-origin:70px 126px!important}
 
 /* ===== 4. Tugmalar: birlamchi — sariq + qora matn; ikkilamchi — oq; xavfli — qizil + oq ===== */
 .A .btn.gold,.A .btn.green,.A .btn.acc,.btn-primary,.btn-gold{background:#F5B400!important;color:#111111!important}
