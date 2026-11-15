@@ -17,7 +17,7 @@ export default async function Amal({ params }: { params: Promise<{ side: string;
       <h1>{x.t}</h1>
       <p className="sub"><span className={x.side === "aplus" ? "tag ap" : "tag"}>{x.side === "aplus" ? "A+" : "DOYSE"}</span> <code>{x.a}</code>{x.n && ` — ${x.n.replace(/\*\*/g, "")}`}</p>
       {x.side === "aplus" && aplusOff() && <div className="err">{APLUS_OFF_MSG}</div>}
-      <AmalForm x={x} labels={PARAM} danger={XAVF[x.x]} confirm={needsConfirm(x)} />
+      <AmalForm x={x} labels={x.a === "adm.fan.name" ? { ...PARAM, n: "Yangi nomi" } : PARAM}danger={XAVF[x.x]} confirm={needsConfirm(x)} />
     </>
   );
 }
