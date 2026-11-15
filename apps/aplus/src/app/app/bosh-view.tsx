@@ -1,13 +1,11 @@
-// Bosh (v6g, dizayn/v6g/01–03): faqat bugun — salom, «Bugungi qadam», seriya haftaligi, 3 ta kirish nuqtasi va bitta yangilik qatori.
-// Liga jadvali, zaif mavzular va nishonlar o'z tablarida (A+, Tayyorlov, Profil).
+// Bosh (v8, 16.11 tasdiqlangan prototip — docs/maket/aplus-prototip.html): salom + kun fakti, «Bugungi qadam» tosh yo'li,
+// Premium, imtihongacha kalendar, juft seriya (tez kunda) va haftalik o'rin, 3 eshik, yangiliklar banneri.
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Alobek } from "@/components/v6/alobek";
-import { CrownBadge } from "@/components/v7/kristall";
-import { Count } from "@/components/v6/motion";
-import { I, Ill } from "@/components/v6/ui";
+import { FactBox, NewsBanner, type NewsSlide } from "@/components/v8/client";
 import type { PlanStep } from "@/lib/plan";
-import { WEEK_LABELS } from "@/lib/week";
+import type { CalDay } from "@/lib/v8";
 import { startMockExam, startVariant } from "./imtihon/actions";
 import { startDaily, startDiagnostic, startReview, startSmart } from "./mashq/actions";
 
@@ -30,30 +28,40 @@ export type BoshData = {
   diag: { answered: number | null; total: number } | null;
   gates: { tay: string; liga: string; dars: { title: string; sub: string } };
   news: { text: string; href: string } | null;
-  /** v7c: Premium a'zo — oltin hero, toj; karta: bepulda Kristall PremiumHero (seriya o'rnida), Premiumda PremiumMini */
   premium: boolean;
+  /** v8: Premium muddati matni («12-martgacha»), bepulda — null */
+  premiumUntil?: string | null;
   premiumCard?: ReactNode;
-  /** kanalga a'zo bo'lmaganlarga bitta qator (Yangi: qatori o'rnida) */
   channel?: ReactNode;
-  /** xato/ok xabarlari, chegirma, limit, vazifalar — kerak bo'lsa */
   top?: ReactNode;
   bottom?: ReactNode;
+  /** v8 */
+  sun?: string;
+  night?: boolean;
+  dateText?: string;
+  facts?: string[];
+  cal?: { past: { d: number; st: CalDay }[]; today: number };
+  examText?: string;
+  rank?: { place: number | null; sub: string };
+  slides?: NewsSlide[];
 };
 
 export function BoshView({ d }: { d: BoshData }) {
   return (
-    <div className={`A sec-bosh${d.premium ? " prm" : ""}`} data-live>
-      <div className="body enter">
-        <div className="hdrow">
-          <span className="chip day"><I id="cal" /><span><Count to={d.daysLeft} /></span> kun</span>
-          <span className={`chip fire ${d.streak ? "" : "off"}`} aria-label={`${d.streak} kunlik seriya`}>
-            <I id={d.streak ? "flame" : "flame-off"} /><span><Count to={d.streak} /></span>
-          </span>
+    <div className="P" data-live>
+      {d.top && <div className="A">{d.top}</div>}
+      <div className={`greet${d.night ? " tun" : ""}`}>
+        <div className="row">
+          <span className="sun" aria-hidden>{d.sun ?? "☀️"}</span>
+          <div className="tx">
+            <h3>{d.greeting}{d.firstName ? `, ${d.firstName}` : ""}!{d.premium && <span className="crown" aria-label="Premium">⭐</span>}</h3>
+            {d.dateText && <span className="sm" style={{ color: "inherit", opacity: 0.75 }}>{d.dateText}</span>}
+          </div>
         </div>
-        {d.top}
-        {d.diag ? <Empty d={d} /> : <Today d={d} />}
-        {d.bottom}
+        <FactBox facts={d.facts ?? []} />
       </div>
+      {d.diag ? <Empty d={d} /> : <Today d={d} />}
+      {d.bottom && <div className="A">{d.bottom}</div>}
     </div>
   );
 }
@@ -61,71 +69,84 @@ export function BoshView({ d }: { d: BoshData }) {
 function Today({ d }: { d: BoshData }) {
   const step = d.step;
   const action = step ? ACTIONS[step.key] ?? startSmart : startSmart;
-  const pct = Math.min(100, Math.round((d.used / Math.max(1, d.target)) * 100));
+  const stones = Math.min(10, Math.round((d.used / Math.max(1, d.target)) * 10));
   return (
     <>
       <div className="hero">
-        <i className="girih" /><i className="sh s1" />
-        <div className="greet">
-          <span className="gb">{d.greeting}{d.firstName ? `, ${d.firstName}` : ""}!{d.premium && <CrownBadge />}<small>{d.leftToday > 0 ? `Bugun ${d.leftToday} ta savol qoldi` : "Bugungi maqsad bajarildi"}</small></span>
-          <Alobek label="Doysecha" />
+        <div className="t">
+          <div>
+            <div className="k">Bugungi qadam</div>
+            <div className="big">{d.allDone ? "Bugun reja bajarildi" : step?.title ?? "Aqlli mashq"}</div>
+            <div className="sm" style={{ color: "#1B1A17" }}>{d.leftToday > 0 ? `Bugun ${d.leftToday} ta savol qoldi` : "Bugungi maqsad bajarildi"}</div>
+          </div>
+          <span className="pill" style={{ color: "#1B1A17" }}>🔥 {d.streak} kun</span>
         </div>
-        <h2 className="one">{d.allDone ? "Bugun reja bajarildi" : step?.title ?? "Aqlli mashq"}</h2>
-        <div className="brow"><div className="bar"><i style={{ width: `${pct}%` }} /></div><span>{d.used}/{d.target}</span></div>
+        <div className="path" aria-label={`${d.used} / ${d.target} savol`}>
+          {Array.from({ length: 10 }, (_, i) => (
+            <span key={i} className="stw">
+              <i className={`st${i < stones ? " on" : ""}`} />
+              {i === Math.min(9, stones) && <span className="me"><Alobek calm /></span>}
+            </span>
+          ))}
+          <span className="stw chest" aria-hidden>🎁</span>
+        </div>
+        <div className="row" style={{ justifyContent: "space-between" }}><b style={{ fontSize: 13 }}>{d.used} / {d.target}</b><span className="sm" style={{ color: "#1B1A17" }}>savol</span></div>
         <form action={action}>
           {step?.variant != null && <input type="hidden" name="variant" value={step.variant} />}
-          <button className="btn gold">{d.allDone ? "Yana mashq" : "Bugungi qadam"} <I id="arrow" /></button>
+          <button className="pbtn">▶ {d.allDone ? "Yana mashq" : "Bugungi qadam"}</button>
         </form>
       </div>
-      {d.premiumCard}
-      {d.premium && <div className="card strk">
-        <div>
-          <Ill id="il-flame" className="fl" />
-          <h5>{d.streak} kunlik seriya<small>{d.streak ? `Bugun mashq qilsangiz — ${d.week.includes("t") ? d.streak + 1 : d.streak} kun` : "Bugun boshlang — seriya 1 kundan"}</small></h5>
+      {d.premium ? (
+        <div className="prm">
+          <div className="row"><span style={{ fontSize: 24 }} aria-hidden>⭐</span>
+            <div className="tx"><b className="gold" style={{ fontSize: 19 }}>Premium a’zo</b><span className="sm" style={{ color: "#C9C1B0" }}>{d.premiumUntil ? `${d.premiumUntil} gacha` : "Guruh orqali"}</span></div>
+          </div>
+          <div className="gl" />
         </div>
-        <div className="wk">
-          {d.week.map((s, i) => (
-            <span key={WEEK_LABELS[i]} className={s}><i>{s === "y" && <I id="flame" className="" />}</i>{WEEK_LABELS[i]}</span>
-          ))}
+      ) : (
+        <Link className="cd row" href="/app/premium"><span className="ic y" aria-hidden>👑</span><span className="tx"><b>Premium bilan ko‘proq</b><span className="sm">Bugun {d.target} savol · bitta DOYSE obunasi</span></span><span className="chev">›</span></Link>
+      )}
+      {d.cal && (
+        <div className="cd" style={{ padding: "9px 10px 6px" }}>
+          <div className="row" style={{ justifyContent: "space-between" }}><b style={{ fontFamily: "var(--p-fd)", fontSize: 16 }}>📅 Imtihongacha {d.daysLeft} kun</b>{d.examText && <span className="sm">{d.examText}</span>}</div>
+          <div className="cal" aria-label="So‘nggi kunlar va imtihongacha">
+            {d.cal.past.map((c, i) => <i key={i} className={c.st}>{c.st === "dn" ? "✓" : c.st === "ms" ? "✕" : c.d}</i>)}
+            <i className="td">{d.cal.today}</i>
+            {Array.from({ length: Math.max(0, Math.min(60, d.daysLeft - 1)) }, (_, i) => <i key={`f${i}`} />)}
+            <i className="ex" title="Imtihon">🎓</i>
+          </div>
+          <div className="sm" style={{ display: "flex", gap: 10, flexWrap: "wrap" }}><span>🟩 bajarildi</span><span>🟥 o‘tkazildi</span></div>
         </div>
-      </div>}
-      <Gates d={d} />
-      {d.channel ?? (d.news && (
-        <Link className="oneline" href={d.news.href}><span className="dot" /><span><b>Yangi:</b> {d.news.text}</span><I id="chev" className="" /></Link>
-      ))}
+      )}
+      <div className="plates">
+        <div className="plate is-soon"><span className="soon">tez kunda</span><b style={{ fontFamily: "var(--p-fd)", fontSize: 16 }}>🤝 Juft seriya</b><span className="sm">do‘st bilan seriyani birga o‘stiring</span></div>
+        <Link className="plate" href="/app/aplus/liga"><span className="sm">Haftalik o‘rin</span><span className="big2">{d.rank?.place ? `#${d.rank.place}` : "—"}</span><span className="sm">{d.rank?.sub ?? d.gates.liga} ›</span></Link>
+      </div>
+      <div className="three">
+        <Link className="gate g1" href="/app/mashq"><span className="e" aria-hidden>🗺️</span><b>Takrorlash</b><small>{d.gates.tay}</small></Link>
+        <Link className="gate g2" href="/app/aplus/liga"><span className="e" aria-hidden>🏆</span><b>Liga</b><small>{d.gates.liga}</small></Link>
+        <Link className="gate g3" href="/app/dars"><span className="e" aria-hidden>👩‍🏫</span><b>{d.gates.dars.title}</b><small>{d.gates.dars.sub}</small></Link>
+      </div>
+      {d.channel ? <div className="A">{d.channel}</div> : <NewsBanner slides={d.slides ?? (d.news ? [{ emoji: "📰", title: d.news.text, sub: "Yangilik", bg: "linear-gradient(120deg,#2477BD,#3D9BE9)", href: d.news.href }] : [])} />}
     </>
-  );
-}
-
-function Gates({ d }: { d: BoshData }) {
-  return (
-    <div className="gates">
-      <Link className="gate g-tay" href="/app/mashq"><Ill id="il-tay" /><b>Takrorlash</b><small>{d.gates.tay}</small></Link>
-      <Link className="gate g-aplus" href="/app/aplus/liga"><Ill id="il-aplus" /><b>Liga</b><small>{d.gates.liga}</small></Link>
-      <Link className="gate g-dars" href="/app/dars"><Ill id="il-dars" /><b>{d.gates.dars.title}</b><small>{d.gates.dars.sub}</small></Link>
-    </div>
   );
 }
 
 function Empty({ d }: { d: BoshData }) {
   const started = d.diag?.answered != null;
   return (
-    <div className="empty">
+    <>
       <div className="say">
         <b>Salom! Men — Doysecha</b>
         {started
           ? `Diagnostika: ${d.diag!.answered} / ${d.diag!.total}. Javoblar saqlangan — qolgan joyidan davom etamiz.`
           : "Keling, birinchi testdan boshlaymiz. Shundan keyin qaysi mavzularni takrorlash kerakligini aniq ko‘rsataman."}
       </div>
-      <Alobek mood="wink" className="mas" />
-      <form action={startDiagnostic} className="w-full">
-        <button className="btn gold">{started ? "Diagnostikani davom ettirish" : "Birinchi testni boshlash"}</button>
-      </form>
-      <p className="meta2">{d.diag!.total} savol · taxminan 7 daqiqa</p>
-      <div className="locks">
-        <div className="lock"><span className="lk"><I id="lock" /></span><span><b>Seriya va liga</b>Birinchi testdan so‘ng boshlanadi</span></div>
-        <div className="lock"><span className="lk"><I id="lock" /></span><span><b>Takrorlash rejasi</b>20 ta javobdan keyin Tayyorlovda chiqadi</span></div>
-      </div>
-    </div>
+      <Alobek mood="wink" className="dcs big" />
+      <form action={startDiagnostic}><button className="pbtn yl">{started ? "Diagnostikani davom ettirish" : "Birinchi testni boshlash"}</button></form>
+      <p className="sm" style={{ textAlign: "center", margin: 0 }}>{d.diag!.total} savol · taxminan 7 daqiqa</p>
+      <div className="lk"><span aria-hidden>🔒</span><span><b>Seriya va liga</b>Birinchi testdan so‘ng boshlanadi</span></div>
+      <div className="lk"><span aria-hidden>🔒</span><span><b>Takrorlash rejasi</b>20 ta javobdan keyin Tayyorlovda chiqadi</span></div>
+    </>
   );
 }

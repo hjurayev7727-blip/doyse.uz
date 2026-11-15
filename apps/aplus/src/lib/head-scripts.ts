@@ -18,5 +18,9 @@ export const RS_GUARD =
   "(function t(){if(document.getElementById(a)&&document.getElementById(b)){try{g(a,b)}catch(e){}return}" +
   "if(++k<40)setTimeout(t,50);else window.__rsLost=(window.__rsLost||0)+1})()}}})}catch(e){}})()";
 
+/** v8: tanlangan uslub (1 o'yinsimon · 2 sokin premium · 3 avvalgiga yaqin) — birinchi chizilishdan oldin html[data-s] */
+export const STYLE_SCRIPT =
+  "(function(){try{var s=localStorage.getItem('uslub');if(s==='1'||s==='2'||s==='3')document.documentElement.dataset.s=s}catch(e){}})()";
+
 /** Telegram Android UA dagi qurilma sinfi LOW yoki AVERAGE bo'lsa (testlar uchun alohida) */
 export const isLowClassUA = (ua: string) => /Telegram-Android\/[^ ]+ \([^)]*;\s*(LOW|AVERAGE)\)/.test(ua);

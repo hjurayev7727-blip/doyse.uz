@@ -28,6 +28,13 @@ const bosh: BoshData = {
   step: { key: "smart", title: "Jinoyat tarkibi", detail: "", done: false }, allDone: false, used: 12, target: 20, leftToday: 8, diag: null,
   gates: { tay: "3 ta zaif mavzu", liga: "4-o‘rin · Kumush", dars: { title: "Jonli quiz", sub: "bugun 21:00" } },
   news: { text: "2-tur chempionat e’lon qilindi", href: "/app/aplus" },
+  // v8 maydonlari
+  sun: "🌇", night: false, dateText: "yakshanba, 16-noyabr", premiumUntil: "12-mart", examText: "24-dekabr",
+  facts: ["14-modda: referendum tashabbusini rad etish to‘g‘risidagi qaror ustidan sudga shikoyat qilinishi mumkin.", "7-modda: Davlat madhiyasi ijro etilganda hozir bo‘lganlar o‘rnidan turib tinglaydi."],
+  cal: { past: Array.from({ length: 21 }, (_, i) => ({ d: ((i + 26) % 31) + 1, st: (i % 7 === 3 ? "ms" : "dn") as "ms" | "dn" })), today: 16 },
+  rank: { place: 4, sub: "Kumush · ▲ 2" },
+  slides: [{ emoji: "🏟️", title: "Yakshanba musobaqasi", sub: "bugun 20:00 · 40 savol", bg: "linear-gradient(120deg,#C22E24,#F0483C)", href: "/app/musobaqa" },
+    { emoji: "📰", title: "Saylov kodeksi yangilandi", sub: "8 ta yangi savol", bg: "linear-gradient(120deg,#2477BD,#3D9BE9)", href: "/app/aplus" }],
 };
 
 const tay: TayData = {

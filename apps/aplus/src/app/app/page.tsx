@@ -18,6 +18,8 @@ import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { loadLeague, TIER_NAMES } from "@/lib/league";
 import { loadNews } from "@/lib/news";
 import { greeting, weekStrip } from "@/lib/week";
+import { calendar, dailyFacts, dayPart } from "@/lib/v8";
+import type { NewsSlide } from "@/components/v8/client";
 import { BoshView } from "./bosh-view";
 import { startAssignment } from "./mashq/actions";
 
@@ -48,7 +50,7 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
   } // yangi foydalanuvchi — avval tanishtiruv
   const [
     { data: premium }, { data: mocks }, { data: due }, { data: daily }, { data: usage }, { data: asg },
-    league, news, { data: nextContest }, { data: skills }, { data: variants }, { data: until }, { data: cheapest }, { data: members },
+    league, news, { data: nextContest }, { data: usage21 }, { data: skills }, { data: variants }, { data: until }, { data: cheapest }, { data: members },
   ] = await Promise.all([
     supabase.rpc("is_premium"),
     supabase
@@ -74,9 +76,12 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
     supabase.rpc("my_assignments"),
     // Haftalik liga (migratsiya 098; yo'q bo'lsa — haftalik reyting) va eng yangi e'lon (099; yo'q bo'lsa — bo'sh)
     loadLeague(supabase),
-    loadNews(supabase, userId, 1),
+    loadNews(supabase, userId, 4),
     supabase.from("contests").select("id, title, starts_at, ends_at").gt("ends_at", new Date().toISOString()).order("starts_at").limit(1)
       .maybeSingle<{ id: number; title: string; starts_at: string; ends_at: string }>(),
+    // v8: kalendar tasmasi — so'nggi 21 kun
+    supabase.from("daily_usage").select("questions, day").eq("user_id", userId).order("day", { ascending: false }).limit(21)
+      .returns<{ questions: number; day: string }[]>(),
     supabase.rpc("my_skills"),
     supabase.from("mock_variants").select("number, is_free").order("number").returns<{ number: number; is_free: boolean }[]>(),
     supabase.rpc("my_premium_until"),
@@ -131,8 +136,26 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
     : league.kind === "waiting" ? `${TIER_NAMES[league.tier]} · javob bering`
     : league.myRank ? `${league.myRank}-o‘rin · hafta` : "Haftalik reyting";
 
+  const NEWS_BG: Record<string, string> = { gold: "linear-gradient(120deg,#C98F00,#F5B400)", blue: "linear-gradient(120deg,#2477BD,#3D9BE9)", green: "linear-gradient(120deg,#1F8F4C,#2FB866)",
+    purple: "linear-gradient(120deg,#6A45AE,#8A63D2)", red: "linear-gradient(120deg,#C22E24,#F0483C)", navy: "linear-gradient(120deg,#1F1D19,#3A3631)" };
+  const NEWS_EMOJI: Record<string, string> = { yangilik: "📰", musobaqa: "🏟️", aksiya: "🎁", hamkor: "🤝" };
+  const slides: NewsSlide[] = [
+    ...(nextContest ? [{ emoji: "🏟️", title: nextContest.title, sub: new Date(nextContest.starts_at).toLocaleString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }), bg: NEWS_BG.red, href: `/app/musobaqa/${nextContest.id}` }] : []),
+    ...news.map((n) => ({ emoji: NEWS_EMOJI[n.tag] ?? "📰", title: n.title, sub: n.body.slice(0, 70), bg: NEWS_BG[n.color] ?? NEWS_BG.blue, href: "/app/aplus" })),
+  ].slice(0, 4);
+  const part = dayPart();
+  const rankPlace = league.kind === "league" ? league.myRank ?? null : league.kind === "waiting" ? null : league.myRank ?? null;
+
   return (
     <BoshView d={{
+      sun: part.sun, night: part.night,
+      dateText: new Date().toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", weekday: "long", day: "numeric", month: "long" }),
+      facts: dailyFacts(),
+      cal: calendar(usage21 ?? [], profile.diagnostic_at ? String(profile.diagnostic_at).slice(0, 10) : null),
+      examText: exam.toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" }),
+      rank: { place: rankPlace, sub: ligaText },
+      slides,
+      premiumUntil: premiumUntil ? new Date(premiumUntil).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" }) : null,
       firstName, greeting: greeting(), daysLeft, streak, week: weekStrip(streak, profile.last_active_on),
       step: profile.diagnostic_at ? step : null, allDone: Boolean(profile.diagnostic_at) && !step,
       used: usedToday, target: plan.target, leftToday: Math.max(0, plan.target - usedToday),
