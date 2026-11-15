@@ -19,7 +19,13 @@ eski zumradni yangi sariq bilan aralashtirdi. Bu hujjat — DOYSE sayt, Mini App
 Kulrang-jigarrang (`#706C62`, `#99948A`, `#A5A198`…), zumrad, pushti, binafsha, ko‘k, to‘q sariq gradiyent — yo‘q.
 Gradiyent faqat bitta rang ichida (qora → to‘q kulrang) yoki umuman yo‘q. Kamalak yo‘q.
 
-## 2. Komponentlar (A+ va DOYSE da aynan bir xil; farq — faqat logo va maskot)
+## 2. Komponentlar (A+ va DOYSE da aynan bir xil)
+
+**Yagona brend (egasi, 15.11 kech, polldan keyin):** A+ ham DOYSE brendi ostida. Logo — DOYSE sariq papkasi, maskot — Doysecha.
+A’lobek va eski «A+Huquq» qiyshiq logosi olinadi: sarlavha, kirish/landing, favicon va manifest, o‘tish (yuklanish) ekranlari,
+Telegram botlar (xabar rasmlari; bot nomi va avatari — BotFather’da). A+ ning markaziy tabi «A+» → «DOYSE».
+«A+» faqat mahsulot/kurs nomi va sertifikat darajasi sifatida qoladi (tarif, guruh, baho); yo‘llar va baza qiymatlari o‘zgarmaydi.
+A+ «premium» ko‘rinishda: sayt muqovalari, ikonkalari va g‘oyalaridan foydalanish mumkin.
 
 - **Asosiy karta** (Bosh: «Bugungi qadam» / «Bugungi vazifa»): qora fon, oq matn, ikkinchi matn oq 72%, bitta katta sariq tugma (qora matn). Naqsh, yaltiroq dog‘ yo‘q.
 - **Tugma**: birlamchi — sariq + qora matn; ikkilamchi — oq + ingichka chiziq + qora matn; xavfli — qizil + oq matn. To‘liq, shaffofmas rang.
