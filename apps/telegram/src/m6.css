@@ -2,6 +2,7 @@
    QOIDA (test.mjs tekshiradi): hamma rang qiymati FAQAT shu birinchi :root blokida; pastda faqat var(--k-…).
    Medal/emoji/chizmalar o‘z rangida (filter bilan bo‘yalmaydi). Variantlar javobdan oldin bir xil rangda. */
 :root{
+ --k-lg1:rgba(255,255,255,.84);--k-lg2:rgba(255,255,255,.62);--k-lg3:rgba(255,255,255,.72);--k-lgr1:rgba(255,255,255,.95);--k-lgr2:rgba(255,255,255,.45);--k-lgr3:rgba(255,255,255,.55);--k-lgr4:rgba(255,255,255,.35);--k-lgsp:rgba(255,255,255,.6);--k-lgln:rgba(27,26,23,.12);--k-lgsh:rgba(40,30,0,.38);--k-lgt1:rgba(255,222,110,.96);--k-lgt2:rgba(245,180,0,.92);--k-lgt3:rgba(150,95,0,.25);--k-lgt4:rgba(201,143,0,.6);
  --k-bg:#FFFBF2;--k-card:#FFFFFF;--k-ink:#1B1A17;--k-mute:#615C52;--k-line:#E7E0CF;--k-chip:#F1ECDF;--k-white:#FFFFFF;--k-black:#000000;
  --k-brand:#F5B400;--k-brand-d:#C98F00;--k-brand-l:#FFF1C2;--k-brand-ink:#3A2E00;--k-brand-tx:#6A4A00;
  --k-red:#F0483C;--k-red-d:#C22E24;--k-red-l:#FFE2DE;--k-org:#FF8A1F;--k-org-d:#B85A00;--k-org-l:#FFE8CF;
@@ -68,7 +69,7 @@ body.kob #m6{top:36px}
 .btn.au{width:auto;padding:7px 12px}
 .btn[disabled]{cursor:default;color:var(--k-mute)!important}
 .bdg{font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:999px;background:var(--k-live);color:var(--k-white);flex:none}
-.prm{font-size:11px;font-weight:800;padding:2px 8px;border-radius:999px;background:linear-gradient(100deg,var(--k-gold1),var(--k-gold2) 55%,var(--k-gold3));color:var(--k-gold-ink);flex:none}
+.prm{font-size:11px;font-weight:800;padding:2px 8px;border-radius:999px;background:linear-gradient(100deg,var(--k-gold1),var(--k-gold2));color:var(--k-gold-ink);flex:none}
 .bar{height:9px;border-radius:9px;background:color-mix(in srgb,var(--k-ink) 12%,transparent);overflow:hidden}
 .bar i{display:block;height:100%;border-radius:9px;background:var(--k-brand);transition:width .4s}
 .emp{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:22px 10px}
@@ -449,3 +450,17 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 #m6.lite .k-hdr,#m6.lite .k-tab{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--k-bg)}
 #m6.lite *,#m6.lite *::before,#m6.lite *::after{animation:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){#m6 *,#m6 *::before,#m6 *::after{animation:none!important;transition:none!important}.sv .bars i.run b{width:100%}}
+
+/* Liquid Glass panellar (16.11, egasi; STANDART-V4): sarlavha va tab-bar — suzuvchi shisha kapsula, kontent ostidan o'tadi.
+   Faqat blur+saturate+ichki qirra — Telegram WebView (WebKit) da ham bir xil; SVG sinish filtri yo'q. Kartalar shishaga o'tmaydi. */
+.k-hdr,.k-tab{position:absolute;left:10px;right:10px;z-index:3;border:0;
+ background:linear-gradient(160deg,var(--k-lg1),var(--k-lg2) 58%,var(--k-lg3));
+ -webkit-backdrop-filter:blur(14px) saturate(190%);backdrop-filter:blur(14px) saturate(190%);
+ box-shadow:inset 0 1px 0 var(--k-lgr1),inset 0 -1px 0 var(--k-lgr2),inset 1px 0 0 var(--k-lgr3),inset -1px 0 0 var(--k-lgr4),inset 0 0 18px var(--k-lgr4),0 0 0 .5px var(--k-lgln),0 12px 28px -12px var(--k-lgsh)}
+.k-hdr{top:calc(8px + env(safe-area-inset-top,0px));border-radius:22px;padding:9px 12px 8px}
+.k-tab{bottom:calc(10px + env(safe-area-inset-bottom,0px));border-radius:30px;padding:6px}
+.k-hdr::before,.k-tab::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(120% 90% at 15% 0%,var(--k-lgsp),transparent 46%)}
+.k-hdr>*,.k-tab>*{position:relative}
+.k-tab button{border-radius:24px}
+.k-tab button[aria-current="page"]{background:linear-gradient(180deg,var(--k-lgt1),var(--k-lgt2));box-shadow:inset 0 1px 0 var(--k-lgr1),inset 0 -2px 4px var(--k-lgt3),0 4px 12px -4px var(--k-lgt4)}
+#m6>.scr{padding-top:calc(72px + env(safe-area-inset-top,0px));padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}

@@ -73,7 +73,7 @@ assert.deepEqual(m6css.slice(m6e).match(COL), null, 'm6.css: token blokidan tash
 const K = Object.fromEntries([...m6css.slice(m6i, m6e).matchAll(/--(k-[\w-]+):(#[0-9A-Fa-f]{6})/g)].map(m => [m[1], m[2]]));
 const M6P = [['k-ink', 'k-bg'], ['k-ink', 'k-card'], ['k-mute', 'k-bg'], ['k-mute', 'k-card'], ['k-mute', 'k-chip'], ['k-ink', 'k-brand'], ['k-brand-ink', 'k-brand'], ['k-brand-tx', 'k-brand-l'],
   ['k-white', 'k-dark'], ['k-dark-tx', 'k-dark'], ['k-ok', 'k-ok-l'], ['k-no', 'k-no-l'], ['k-white', 'k-live'], ['k-white', 'k-grn-d'], ['k-white', 'k-red-d'], ['k-white', 'k-org-d'],
-  ['k-white', 'k-sky-d'], ['k-white', 'k-teal-d'], ['k-white', 'k-vio-d'], ['k-white', 'k-pink-d'], ['k-tun-tx', 'k-tun1'], ['k-paper-tx', 'k-paper'], ['k-white', 'k-ink'], ['k-ok', 'k-hukm']];
+  ['k-white', 'k-sky-d'], ['k-white', 'k-teal-d'], ['k-white', 'k-vio-d'], ['k-white', 'k-pink-d'], ['k-tun-tx', 'k-tun1'], ['k-paper-tx', 'k-paper'], ['k-white', 'k-ink'], ['k-ok', 'k-hukm'], ['k-gold-ink', 'k-gold2']];
 for (const [a, b] of M6P) {
   assert.ok(K[a] && K[b], 'm6 token yo\'q: ' + a + '/' + b);
   const r = ratio(K[a], K[b]);
