@@ -83,7 +83,7 @@ export default async function Dars({ searchParams }: PageProps<"/app/dars">) {
       id: q.id, name: q.name, body: q.body, answered: Boolean(q.answered_at), mine: q.user_id === userId || (profile.telegram_id != null && q.tg_user_id === profile.telegram_id),
       votes: (votes ?? []).filter((v) => v.question_id === q.id).length, voted: (votes ?? []).some((v) => v.question_id === q.id && v.user_id === userId),
     })).sort((a, b) => b.votes - a.votes);
-    const savolNote = sp.savol === "ok" ? "Savol ustozga yuborildi ✓" : sp.savol === "tg" ? "Savol yuborish uchun Telegram’ni bog‘lang (Profil)." : sp.savol === "qisqa" ? "Savol juda qisqa." : null;
+    const savolNote = sp.savol === "ok" ? "Savol ustozga yuborildi ✓" : sp.savol === "tg" ? "Savol yuborish uchun Telegram’ni bog‘lang (Profil)." : sp.savol === "qisqa" ? "Savol juda qisqa." : sp.savol === "limit" ? "Bugun 3 ta savol yuborildi — ertaga yana yozishingiz mumkin." : null;
     const myIdx = rating.findIndex((r) => r.userId === userId);
     const steps = buildSteps(d);
     const topic = d.currentMaterial?.topic ?? d.currentTasks.find((t) => t.kind === "quiz")?.title ?? d.currentTasks[0]?.title ?? null;

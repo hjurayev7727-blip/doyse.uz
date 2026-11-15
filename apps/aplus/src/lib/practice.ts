@@ -23,6 +23,8 @@ export const FREE_DAILY_LIMIT = 20;
 /** Kanal a'zosiga kuniga qo'shimcha bepul savol («4 ta sovg'a», 28.10) */
 export const CHANNEL_DAILY_BONUS = 5;
 export const PRACTICE_SIZE = 10;
+/** Bepul tarifda kuniga duel urinishlari (duel bepul limitga kirmaydi — limitni chetlab o'tish yo'li bo'lmasin) */
+export const DUEL_FREE_DAY = 3;
 /** v8 (16.11): mavzu mashqida bir martada — Bepul 10, Premium 20 (VIP — cheklovsiz, narx DOYSE ichiga ulangach) */
 export const practiceCap = (premium: boolean) => (premium ? 20 : 10);
 
@@ -102,8 +104,9 @@ export async function submitAnswer(opts: {
     ]);
     if (error || !qd) return { ok: false, reason: "not_found" };
     q = qd;
-    // Bepul: kunlik test, diagnostika, blits va ustoz vazifasi limitsiz; mashq/takrorlash — FREE_DAILY_LIMIT + bugun kunlik testda yechilganlar
-    if (!premium && att && att.mode !== "daily" && att.mode !== "assignment" && att.label !== "diagnostic" && att.label !== "blitz") {
+    // Bepul: kunlik test, diagnostika, blits, duel (16.11; kuniga DUEL_FREE_DAY ta — startDuel) va ustoz vazifasi limitsiz;
+    // mashq/takrorlash — FREE_DAILY_LIMIT + bugun kunlik testda yechilganlar
+    if (!premium && att && att.mode !== "daily" && att.mode !== "assignment" && att.label !== "diagnostic" && att.label !== "blitz" && att.label !== "duel") {
       const day0 = new Date(`${new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Tashkent" })}T00:00:00+05:00`).toISOString();
       const { data: daily } = await admin.from("attempts").select("id").eq("user_id", opts.userId).eq("mode", "daily").gte("started_at", day0).limit(1).maybeSingle<{ id: string }>();
       let dailyDone = 0;

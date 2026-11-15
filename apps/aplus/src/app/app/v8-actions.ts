@@ -5,6 +5,7 @@ import { redirect } from "next/navigation";
 import { z } from "zod";
 import { requireUser } from "@/lib/auth";
 import { buyItem, COIN_PRICE, isWallet, spendCoins } from "@/lib/doyse-wallet";
+import { DUEL_FREE_DAY } from "@/lib/practice";
 import { addFriend, codeOwner, setPair } from "@/lib/social";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 
@@ -31,9 +32,14 @@ export async function unlockVariant(form: FormData) {
     supabase.rpc("is_premium"),
   ]);
   if (!v || v.is_free || own || premium) redirect("/app/mashq");
-  const r = await spendCoins(profile.telegram_id, COIN_PRICE.variant);
-  if (!isWallet(r)) redirect(`/app/dokon?variant=${n.data}&xato=${r.err}`);
-  await admin.from("variant_unlocks").insert({ user_id: userId, number: n.data });
+  // Avval band qilamiz (ikki marta bosilsa — ikkinchisi shu yerda to'xtaydi), keyin tanga; yechilmasa — band bekor
+  const { error: taken } = await admin.from("variant_unlocks").insert({ user_id: userId, number: n.data });
+  if (taken) redirect("/app/mashq");
+  const r = await spendCoins(profile.telegram_id, COIN_PRICE.variant, `var_${userId.replace(/-/g, "").slice(0, 24)}_${n.data}`);
+  if (!isWallet(r)) {
+    await admin.from("variant_unlocks").delete().eq("user_id", userId).eq("number", n.data);
+    redirect(`/app/dokon?variant=${n.data}&xato=${r.err}`);
+  }
   revalidatePath("/app/mashq");
   redirect(`/app/dokon?ok=variant&variant=${n.data}`);
 }
@@ -57,36 +63,51 @@ export async function togglePair(form: FormData) {
 }
 
 /** Duel: do'st uchun yangi (havola orqali) yoki tasodifiy — ochiq duelga qo'shilish, bo'lmasa yangi ochiq duel */
+/** Bepul tarif: duel kunlik limitga kirmaydi, shuning uchun kuniga DUEL_FREE_DAY ta (yaratish ham, qabul qilish ham) */
+async function duelQuotaLeft(supabase: Awaited<ReturnType<typeof requireUser>>["supabase"], userId: string): Promise<boolean> {
+  const { data: premium } = await supabase.rpc("is_premium");
+  if (premium) return true;
+  const day0 = new Date(`${new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Tashkent" })}T00:00:00+05:00`).toISOString();
+  const { count } = await createSupabaseAdmin().from("attempts").select("id", { count: "exact", head: true }).eq("user_id", userId).eq("label", "duel").gte("started_at", day0);
+  return (count ?? 0) < DUEL_FREE_DAY;
+}
+
 export async function startDuel(form: FormData) {
-  const { userId } = await requireUser();
+  const { supabase, userId } = await requireUser();
   const admin = createSupabaseAdmin();
   const kind = form.get("kind") === "rand" ? "rand" : "friend";
-  let duelId: string | null = null;
+  if (!(await duelQuotaLeft(supabase, userId))) redirect("/app/duel?xato=limit");
+  const tryStart = async (id: string) => {
+    const { data } = await admin.rpc("start_duel_attempt", { p_user: userId, p_duel: id });
+    return data as { ok: boolean; id?: string; reason?: string } | null;
+  };
+  // Tasodifiy: faqat 'rand' turidagi ochiq duellar (do'stga yuborilgani olinmaydi); bir vaqtda band bo'lsa — keyingisi, bo'lmasa yangisi
   if (kind === "rand") {
-    const { data: open } = await admin.from("duels").select("id").is("opponent", null).neq("creator", userId).not("c_correct", "is", null)
-      .gt("created_at", new Date(Date.now() - 2 * 86_400_000).toISOString()).order("created_at").limit(1).maybeSingle<{ id: string }>();
-    duelId = open?.id ?? null;
+    const { data: open } = await admin.from("duels").select("id").eq("kind", "rand").is("opponent", null).neq("creator", userId).not("c_correct", "is", null)
+      .gt("created_at", new Date(Date.now() - 2 * 86_400_000).toISOString()).order("created_at").limit(3).returns<{ id: string }[]>();
+    for (const o of open ?? []) {
+      const r = await tryStart(o.id);
+      if (r?.ok && r.id) redirect(`/app/mashq/s/${r.id}`);
+    }
   }
-  if (!duelId) {
-    const { data: qs } = await admin.from("questions").select("id").eq("status", "published").eq("pool", "practice").eq("type", "single").limit(400)
-      .returns<{ id: number }[]>();
-    const ids = (qs ?? []).map((q) => q.id).sort(() => Math.random() - 0.5).slice(0, 10);
-    if (ids.length < 5) redirect("/app/duel?xato=savol");
-    const { data: d, error } = await admin.from("duels").insert({ creator: userId, question_ids: ids }).select("id").single<{ id: string }>();
-    if (error || !d) redirect("/app/duel?xato=server");
-    duelId = d.id;
-  }
-  const { data: r } = await admin.rpc("start_duel_attempt", { p_user: userId, p_duel: duelId });
-  const res = r as { ok: boolean; id?: string; reason?: string } | null;
+  const { data: ids } = await admin.rpc("duel_question_ids", { p_n: 10 });
+  const qs = (ids ?? []) as number[];
+  if (qs.length < 5) redirect("/app/duel?xato=savol");
+  const { data: d, error } = await admin.from("duels").insert({ creator: userId, question_ids: qs, kind }).select("id").single<{ id: string }>();
+  if (error || !d) redirect("/app/duel?xato=server");
+  const res = await tryStart(d.id);
   if (!res?.ok || !res.id) redirect(`/app/duel?xato=${res?.reason ?? "server"}`);
   redirect(`/app/mashq/s/${res.id}`);
 }
 
 /** Do'st yuborgan duelni qabul qilish (havola: /app/duel/<id>) */
 export async function acceptDuel(form: FormData) {
-  const { userId } = await requireUser();
+  const { supabase, userId } = await requireUser();
   const id = z.uuid().safeParse(form.get("id"));
   if (!id.success) redirect("/app/duel");
+  // allaqachon boshlangan o'z urinishiga qaytish — limitsiz; yangi urinish — kunlik chegara bilan
+  const { data: d } = await createSupabaseAdmin().from("duels").select("o_attempt, opponent").eq("id", id.data).maybeSingle<{ o_attempt: string | null; opponent: string | null }>();
+  if (!(d?.o_attempt && d.opponent === userId) && !(await duelQuotaLeft(supabase, userId))) redirect(`/app/duel/${id.data}?xato=limit`);
   const { data: r } = await createSupabaseAdmin().rpc("start_duel_attempt", { p_user: userId, p_duel: id.data });
   const res = r as { ok: boolean; id?: string; reason?: string } | null;
   if (!res?.ok || !res.id) redirect(`/app/duel/${id.data}?xato=${res?.reason ?? "server"}`);
@@ -100,6 +121,10 @@ export async function askTeacherQuestion(form: FormData) {
   if (!body.success) redirect("/app/dars?savol=qisqa#savol");
   if (!profile.telegram_id) redirect("/app/dars?savol=tg#savol");
   const admin = createSupabaseAdmin();
+  // Kuniga 3 ta savol — ustoz ro'yxati to'lib ketmasin
+  const day0 = new Date(`${new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Tashkent" })}T00:00:00+05:00`).toISOString();
+  const { count } = await admin.from("care_questions").select("id", { count: "exact", head: true }).eq("user_id", userId).gte("created_at", day0);
+  if ((count ?? 0) >= 3) redirect("/app/dars?savol=limit#savol");
   const { data: m } = await admin.from("group_members").select("group_id").eq("user_id", userId).limit(1).maybeSingle<{ group_id: number }>();
   if (!m) redirect("/app/dars");
   const anon = form.get("anon") === "1";

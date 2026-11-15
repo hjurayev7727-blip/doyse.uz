@@ -77,3 +77,24 @@ describe("havolalar va ism", () => {
     expect(shortName("  ")).toBe("Talaba");
   });
 });
+
+describe("duel turi va savollar", () => {
+  it("duel turi faqat friend | rand; standart — friend", async () => {
+    const { rows } = await db.query<{ kind: string }>(`insert into public.duels (creator, question_ids) values ('${C}', '{1}') returning kind`);
+    expect(rows[0].kind).toBe("friend");
+    await expect(db.exec(`insert into public.duels (creator, question_ids, kind) values ('${C}', '{1}', 'boshqa')`)).rejects.toThrow();
+  });
+  it("duel_question_ids: takrorsiz, 20 dan ko'p emas, faqat chop etilgan single", async () => {
+    const { rows } = await db.query<{ r: number[] }>("select public.duel_question_ids(50) r");
+    const ids = rows[0].r.map(Number);
+    expect(ids.length).toBeLessThanOrEqual(20);
+    expect(new Set(ids).size).toBe(ids.length);
+    if (ids.length) {
+      const bad = await db.query(`select id from public.questions where id = any('{${ids.join(",")}}'::bigint[]) and (status <> 'published' or type <> 'single')`);
+      expect(bad.rows.length).toBe(0);
+    }
+  });
+  it("duel_question_ids — talabaga yopiq", async () => {
+    await expect(asUser(db, A, () => db.query("select public.duel_question_ids(5)"))).rejects.toThrow();
+  });
+});

@@ -252,7 +252,7 @@ async function payJoker(attemptId: string, kind: "50" | "mod", tg: number | null
   const n = row?.n ?? 0;
   let coin: number | undefined;
   if (n >= 1) {
-    const r = await spendCoins(tg, price);
+    const r = await spendCoins(tg, price, `jk_${attemptId.replace(/-/g, "")}_${kind}_${n}`);
     if (!isWallet(r)) return { ok: false, err: r.err };
     coin = r.coin;
   }

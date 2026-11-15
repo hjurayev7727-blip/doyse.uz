@@ -28,7 +28,7 @@ async function view(S, pk) {
   const ok = (await scoreOf(S, pk)).ok, w = await walletEnsure(S, pk, ok, COIN.welcome);
   return { ok, w, coin: Math.max(0, ok - (w.o0 || 0) + (w.b || 0) - (w.s || 0)) };
 }
-// v33.mjs wAtomic bilan bir xil: json_set juftliklari + WHERE; ? tartibi: where → k
+// v33.mjs wAtomic bilan bir xil: json_set juftliklari + WHERE; ? tartibi: sets → where → k
 async function atomic(S, pk, sets, where = '1', binds = []) {
   const k = await wkOf(S, pk), expr = sets.map(([p, e]) => `'${p}', ${e}`).join(', ');
   const r = await S.db.prepare(`UPDATE kv SET v = json_set(v, ${expr}) WHERE (${where}) AND k = ?`).bind(...binds, k).run();
@@ -60,13 +60,20 @@ export const PUBLIC_AP = {
     await atomic(S, u.pk, [['$.b', J('$.b') + ' + ' + n]]);
     return out(await view(S, u.pk));
   },
-  // Tanga yechish (jokerlar, sinov varianti): balans yetsa — atomar
+  // Tanga yechish (jokerlar, sinov varianti): balans yetsa — atomar. `key` — qayta urinishda ikki marta yechilmasin:
+  // oxirgi yechish kaliti hamyonning o'zida ($.spk) shu UPDATE bilan yoziladi; o'sha kalit qayta kelsa — { ok, dup: 1 } (yechilmaydi)
   async 'ap.spend'(S, b) {
     const u = await who(S, b); if (u.e) return u.e;
-    const n = Number(b.n); if (!Number.isInteger(n) || n < 1 || n > AP.spendMax) return { err: 'arg' };
-    const v = await view(S, u.pk); if (v.coin < n) return { err: 'coins', need: n, have: v.coin };
-    const done = await atomic(S, u.pk, [['$.s', J('$.s') + ' + ' + n]], `? - ${J('$.o0')} + ${J('$.b')} - ${J('$.s')} >= ${n}`, [v.ok]);
-    return done ? out(await view(S, u.pk)) : { err: 'retry' };
+    const n = Number(b.n), key = String(b.key || '');
+    if (!Number.isInteger(n) || n < 1 || n > AP.spendMax || !KEY.test(key)) return { err: 'arg' };
+    const v = await view(S, u.pk);
+    if (v.w.spk === key) return { ...out(v), dup: 1 };
+    if (v.coin < n) return { err: 'coins', need: n, have: v.coin };
+    const done = await atomic(S, u.pk, [['$.s', J('$.s') + ' + ' + n], ['$.spk', '?']],
+      `? - ${J('$.o0')} + ${J('$.b')} - ${J('$.s')} >= ${n} AND COALESCE(json_extract(v, '$.spk'), '') <> ?`, [key, v.ok, key]);
+    if (done) return out(await view(S, u.pk));
+    const again = await view(S, u.pk);
+    return again.w.spk === key ? { ...out(again), dup: 1 } : { err: 'retry' };
   },
   // Seriya muzlatgichi: A+ seriyasi bir kun uzilganda bittasi ishlatiladi (kalit bir martalik — o'sha kun uchun)
   async 'ap.fz'(S, b) {

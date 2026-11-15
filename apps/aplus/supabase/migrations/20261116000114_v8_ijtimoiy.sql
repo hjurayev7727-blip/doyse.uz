@@ -26,6 +26,7 @@ create table if not exists public.duels (
   creator uuid not null references public.profiles (id) on delete cascade,
   opponent uuid references public.profiles (id) on delete set null,
   question_ids bigint[] not null,
+  kind text not null default 'friend' check (kind in ('friend', 'rand')),   -- 'rand' — tasodifiy raqib uchun ochiq; 'friend' — faqat havola orqali
   c_attempt uuid references public.attempts (id) on delete set null,
   o_attempt uuid references public.attempts (id) on delete set null,
   c_correct int, c_ms int,
@@ -35,6 +36,7 @@ create table if not exists public.duels (
 );
 create index if not exists duels_creator on public.duels (creator, created_at desc);
 create index if not exists duels_opponent on public.duels (opponent, created_at desc);
+create index if not exists duels_open_rand on public.duels (created_at) where kind = 'rand' and opponent is null;
 
 -- Jokerlar: urinishda har turdan birinchisi bepul, keyingisi tangaga (server sanaydi)
 create table if not exists public.attempt_jokers (
@@ -100,3 +102,13 @@ begin
 end $$;
 revoke all on function public.start_duel_attempt(uuid, uuid) from public, anon, authenticated;
 grant execute on function public.start_duel_attempt(uuid, uuid) to service_role;
+
+-- Duel savollari — butun mashq bankidan tasodifiy (single), faqat server
+create or replace function public.duel_question_ids(p_n int) returns bigint[]
+language sql volatile security definer set search_path = public as $$
+  select coalesce(array_agg(id), '{}') from (
+    select id from questions where status = 'published' and pool = 'practice' and type = 'single' order by random() limit greatest(1, least(p_n, 20))
+  ) s;
+$$;
+revoke all on function public.duel_question_ids(int) from public, anon, authenticated;
+grant execute on function public.duel_question_ids(int) to service_role;

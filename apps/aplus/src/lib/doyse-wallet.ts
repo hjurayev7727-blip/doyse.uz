@@ -12,7 +12,9 @@ export const isWallet = (r: WalletRes | null | undefined): r is Wallet => Boolea
 /** Narxlar (tanga) — DOYSE mini6.mjs JK bilan bir xil; sinov varianti — 200 */
 export const COIN_PRICE = { joker50: 10, jokerMod: 15, variant: 200, duelWin: 10 } as const;
 
-const cache = new Map<number, { t: number; v: Wallet }>();
+// Balans keshi (bitta server nusxasida): muvaffaqiyatli — 30 s; DOYSE profili yo'q («nopk») — 10 daqiqa, har sahifada DOYSE so'ralmasin.
+const cache = new Map<number, { t: number; v: WalletRes }>();
+const TTL = { ok: 30_000, nopk: 600_000 };
 
 async function call(a: string, tg: number | null | undefined, extra: Record<string, unknown> = {}): Promise<WalletRes> {
   const sec = process.env.DOYSE_SSO_SECRET;
@@ -26,22 +28,30 @@ async function call(a: string, tg: number | null | undefined, extra: Record<stri
       cache: "no-store",
     });
     const j = (await r.json()) as WalletRes;
-    if (isWallet(j)) cache.set(tg, { t: Date.now(), v: j });
+    if (a === "ap.w" && (isWallet(j) || j.err === "nopk")) cache.set(tg, { t: Date.now(), v: j });
+    else if (a !== "ap.w") cache.delete(tg);   // tanga o'zgardi — keyingi ko'rishda yangisi
     return j;
   } catch {
     return { err: "net" };
   }
 }
 
-/** Balans (30 soniya keshlanadi — sarlavhadagi belgi har sahifada so'ralmasin) */
+/** Balans va do'kon (faqat Profil va Do'kon sahifalarida so'raladi — DOYSE bazasi o'qishini tejash) */
 export async function walletOf(tg: number | null | undefined, fresh = false): Promise<WalletRes> {
   const c = tg ? cache.get(tg) : null;
-  if (!fresh && c && Date.now() - c.t < 30_000 && c.v.shop) return c.v;
+  if (c && Date.now() - c.t < (isWallet(c.v) ? (fresh ? 0 : TTL.ok) : TTL.nopk)) return c.v;
   return call("ap.w", tg);
 }
 /** Tanga berish — `key` bir martalik (masalan «att_<urinish>»), n ≤ 40 */
 export const giveCoins = (tg: number | null | undefined, n: number, key: string) => (n > 0 ? call("ap.give", tg, { n: Math.min(40, Math.round(n)), key }) : Promise.resolve<WalletRes>({ err: "arg" }));
-export const spendCoins = (tg: number | null | undefined, n: number) => call("ap.spend", tg, { n });
+/**
+ * Tanga yechish. `key` — shu xarid uchun bir xil (masalan «var_<foydalanuvchi>_<raqam>»): javob kelmasa bir marta qayta so'raladi,
+ * DOYSE o'sha kalitni ikkinchi marta yechmaydi ({ dup: 1 } — muvaffaqiyat).
+ */
+export async function spendCoins(tg: number | null | undefined, n: number, key: string): Promise<WalletRes> {
+  const r = await call("ap.spend", tg, { n, key });
+  return "err" in r && r.err === "net" ? call("ap.spend", tg, { n, key }) : r;
+}
 /** Seriya muzlatgichi: bitta ishlatadi (kalit — kunga bir marta) */
 export const spendFreeze = (tg: number | null | undefined, key: string) => call("ap.fz", tg, { key });
 export const buyItem = (tg: number | null | undefined, id: string) => call("ap.buy", tg, { id });

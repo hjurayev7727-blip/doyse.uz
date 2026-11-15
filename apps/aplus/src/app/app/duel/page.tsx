@@ -8,7 +8,7 @@ import { startDuel } from "../v8-actions";
 
 export const metadata: Metadata = { title: "Duel" };
 
-const ERR: Record<string, string> = { savol: "Savollar topilmadi.", server: "Duelni ochib bo‘lmadi. Qayta urinib ko‘ring.", taken: "Bu duelda raqib allaqachon bor." };
+const ERR: Record<string, string> = { savol: "Savollar topilmadi.", server: "Duelni ochib bo‘lmadi. Qayta urinib ko‘ring.", taken: "Bu duelda raqib allaqachon bor.", limit: "Bugungi 3 ta bepul duel tugadi. Premium bilan — cheksiz." };
 
 export default async function Duel({ searchParams }: PageProps<"/app/duel">) {
   const { userId } = await requireUser();

@@ -46,7 +46,7 @@ export default async function DuelOne({ params, searchParams }: PageProps<"/app/
           </div>
           {w === userId && <span style={{ fontWeight: 700 }}>🪙 +10 tanga DOYSE hamyoningizga tushdi.</span>}
         </div>
-        {typeof sp.xato === "string" && <p className="notice err" role="alert">{sp.xato === "taken" ? "Bu duelda raqib allaqachon bor." : "Duelni ochib bo‘lmadi."}</p>}
+        {typeof sp.xato === "string" && <p className="notice err" role="alert">{sp.xato === "taken" ? "Bu duelda raqib allaqachon bor." : sp.xato === "limit" ? "Bugungi 3 ta bepul duel tugadi. Premium bilan — cheksiz." : "Duelni ochib bo‘lmadi."}</p>}
         {me && d.c_correct == null && d.c_attempt && <Link className="pbtn yl" href={`/app/mashq/s/${d.c_attempt}`}>▶ Duelni davom ettirish</Link>}
         {me && d.c_correct != null && !d.opponent && <ShareLink url={link} text="Huquqdan duelga chaqiraman: 10 savol, kim ko‘p topadi? ⚔️" label="🔗 Do‘stga yuborish" />}
         {(free || (them && d.o_correct == null)) && <form action={acceptDuel}><input type="hidden" name="id" value={d.id} /><button className="pbtn yl">⚔️ {free ? "Qabul qilish" : "Davom ettirish"}</button></form>}
