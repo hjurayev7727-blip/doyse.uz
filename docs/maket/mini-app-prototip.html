@@ -115,7 +115,7 @@ body{background:var(--pg);color:var(--pg-ink);font-family:"Nunito","Segoe UI",sy
 @keyframes up{from{transform:translateY(30px);opacity:.4}}
 @media (prefers-reduced-motion:reduce){.sh{animation:none}.bar i{transition:none}}
 .shh{display:flex;align-items:flex-start;gap:10px}.shh .tx{flex:1;min-width:0}
-.shh h3{font-family:var(--f-d);font-weight:800;font-size:20px;line-height:1.15;margin:0}
+.shh h3{font-family:var(--f-d);font-weight:800;font-size:18px;overflow-wrap:break-word;hyphens:auto;line-height:1.15;margin:0}
 .cnt{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
 .cnt button{font-family:var(--f-d);font-weight:800;font-size:18px;text-align:center;padding:9px 0;border-radius:13px;background:var(--card);border:1.5px solid var(--line)}
 .cnt button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
@@ -149,6 +149,22 @@ input.in:focus{outline:3px solid var(--brand);outline-offset:1px}
 .tys{display:flex;flex-wrap:wrap;gap:6px}
 .tys button{font-weight:800;font-size:13px;padding:6px 11px!important;border-radius:999px;background:var(--card)!important;border:1.5px solid var(--line)!important}
 .tys button[aria-pressed="true"]{background:var(--ink)!important;color:#fff!important;border-color:var(--ink)!important}
+.sld{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 12px 12px;border-radius:22px;background:var(--brand-l);text-align:center}
+.sld .num{font-family:var(--f-d);font-weight:800;font-size:46px;line-height:.9}
+.sld .num small{font-size:18px}
+.sld .meta{font-weight:800;font-size:14px;white-space:nowrap}
+.sld .xd{transition:transform .25s}
+.rng{width:100%;-webkit-appearance:none;appearance:none;height:14px;border-radius:14px;background:linear-gradient(90deg,var(--brand) 0 var(--f,14%),transparent var(--f,14%)),linear-gradient(90deg,rgba(27,26,23,.13) 0 var(--lk,100%),rgba(27,26,23,.32) var(--lk,100%));border:1.5px solid rgba(27,26,23,.18);outline:none;margin:6px 0 0}
+.rng::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:#fff;border:3px solid var(--ink);box-shadow:0 3px 0 var(--ink);cursor:grab}
+.rng::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#fff;border:3px solid var(--ink);cursor:grab}
+.rng:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.ends{display:flex;justify-content:space-between;width:100%;font-size:12px;font-weight:800;color:var(--mute)}
+.lkh{font-size:12.5px;font-weight:800;color:#6A4A00!important;text-decoration:underline}
+.emo{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.emo button{width:42px;height:42px;border-radius:13px;font-size:20px;display:grid!important;place-items:center;background:var(--card)!important;border:1.5px solid var(--line)!important;filter:grayscale(.15);opacity:.55;transition:transform .12s}
+.emo button[aria-pressed="true"]{opacity:1;filter:none;border-color:var(--ink)!important;box-shadow:0 3px 0 var(--ink);transform:translateY(-2px)}
+.emo .mix{width:auto;padding:0 12px!important;font-size:14px;font-weight:800}
+.emo .sep{width:1.5px;height:28px;background:var(--line)}
 .mnb{font-size:13px;font-weight:800;color:var(--ink)}
 .cf{display:flex;gap:8px;align-items:center;background:var(--ink);color:#fff;padding:10px 12px;border-radius:14px;font-weight:700;font-size:13.5px}
 .cf>span{flex:1}
@@ -272,12 +288,15 @@ const manba=iz=>{const m=String(iz).match(/JK\s*\d+(?:¹)?-m\.(?:\s*\d+-q\.)?(?:
 const TY={mc:"Test",tf:"To‘g‘ri / noto‘g‘ri",err:"Xato bo‘lak",multi:"Bir nechta to‘g‘ri",num:"Son",sort:"Saralash",ev:"Dalil"};
 const isOk=(q,a)=>q.typ==="multi"?(Array.isArray(a)&&a.length===q.c.length&&q.c.every(x=>a.includes(x))):q.typ==="num"?Number(String(a).replace(",","."))===Number(q.c):a===q.c;
 const TS=new Set();
+const TYE={mc:"📝",tf:"✅",err:"✂️",multi:"☑️",num:"🔢",sort:"🗂️",ev:"📄"};
+const tyTxt=()=>TS.size?"Tanlangan: "+[...TS].map(t=>TY[t]).join(", "):"Aralash — 7 turdan: test, to‘g‘ri/noto‘g‘ri, xato bo‘lak, bir nechta to‘g‘ri, son, saralash, dalil";
+function pkSet(n){const max=pro()?40:10,v=Math.min(n,max),R=$("#pkR");pick=v;if(!R)return;R.value=v;R.style.setProperty("--f",((v-5)/35*100)+"%");R.style.setProperty("--lk",pro()?"100%":((10-5)/35*100)+"%");$("#pkN").textContent=v;$("#pkM").textContent="≈ "+Math.max(2,Math.round(v*0.6))+" daqiqa · +"+v+" 🪙";$("#pkT").textContent=v;const m=v<=10?"salom":v<=25?"golib":"hayrat";const X=$("#sldX");if(X.dataset.m!==m){X.dataset.m=m;X.innerHTML=XDs(m,70)}}
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 
 /* ---------- izohlar paneli ---------- */
 const NOTES={
  0:["Bosh",["Sariq «Bugungi vazifa» → «Boshlash»: 10 ta haqiqiy savol.","«haftalik o'rin» → reyting.","Serial va juft seriya kartalarini bosing.","Qo'ng'iroqcha → bildirishnomalar."]],
- 1:["Mashq",["Tepada fan tugmasi — fanni faqat shu yerdan almashtirasiz (Profilda yo'q).","Rangli mavzu kartasi → savol soni va turini tanlab (sukut bo‘yicha — 7 tur aralash), mustaqil ishlash.","Pastda «Butun fan bo'yicha» va O'yinlar (Duel, Blits).","Bepulda 20 va 40 savol, Kartochkalar — ⭐ qulf."]],
+ 1:["Mashq",["Tepada fan tugmasi — fanni faqat shu yerdan almashtirasiz (Profilda yo'q).","Rangli mavzu kartasi → slayder bilan savol soni (vaqt, tanga va Doysecha jonli o‘zgaradi), emoji tugmalar bilan savol turi.","Pastda «Butun fan bo'yicha» va O'yinlar (Duel, Blits).","Bepulda 20 va 40 savol, Kartochkalar — ⭐ qulf."]],
  2:["DOYSE — markaz",["Sud zali musobaqasi va reyting.","«O'tish»: sayt, A+, Ilmiy agent, Studiya — boshqa tizimlarga.","Yangiliklar: saytga nima qo'shilsa, shu yerda."]],
  3:["Dars",["QR orqali seminarga kirish.","Kod bilan kirish: 6 xonali kod (masalan 482913)."]],
  4:["Profil",["Medallar o'z rangida, Premium — oltin.","Sozlamalar: yozuv, bildirishnomalar, ko'rinish.","Fan ro'yxati bu yerda yo'q."]]};
@@ -344,11 +363,14 @@ function closeOver(id){ph.querySelectorAll(id?"#"+id:".ov").forEach(x=>x.remove(
 /* ---------- mavzu oynasi ---------- */
 let pick=10;
 function topicSheet(i){const t=TOP[i],p=S.prog[t[0]]||0,c=COL[i%COL.length];pick=10;
- const ns=[5,10,20,40];const lim=pro()?"⭐ Premium — cheklovsiz":"Bepul: bugun yana "+S.freeLeft+" ta mashq · 5 va 10 savol";
+ const lim=pro()?"⭐ Premium — cheklovsiz":"Bepul: bugun yana "+S.freeLeft+" ta mashq · 5 va 10 savol";
  sheet('<div class="shh"><span class="ic" style="background:var('+c[0]+');color:'+(c[1]==="dk"?"var(--ink)":"#fff")+';font-family:var(--f-d);font-weight:800;font-size:18px">'+t[0].slice(1)+'</span><div class="tx"><h3>'+esc(t[1])+'</h3><span class="sm">'+(p?p+"% bajarildi":"Hali boshlanmagan")+'</span></div><button type="button" class="x" data-a="close" aria-label="Yopish">✕</button></div><div class="bar"><i style="width:'+p+'%;background:var(--brand)"></i></div>'+
- '<b style="font-size:15px">Nechta savol?</b><div class="cnt" role="group" aria-label="Savol soni">'+ns.map(n=>{const lk=!pro()&&n>10;return '<button type="button" data-a="pick" data-n="'+n+'" aria-pressed="'+(n===10)+'"'+(lk?' class="lk"':"")+">"+(lk?"⭐":"")+n+"</button>"}).join("")+'</div><span class="sm" id="limT">'+lim+"</span>"+
- '<b style="font-size:15px">Savol turi</b><div class="tys" role="group" aria-label="Savol turi">'+[["all","Aralash"]].concat(Object.entries(TY)).map(x=>'<button type="button" data-a="ty" data-k="'+x[0]+'" aria-pressed="'+(x[0]==="all"?!TS.size:TS.has(x[0]))+'">'+x[1]+"</button>").join("")+"</div>"+
- '<button type="button" class="btn yl" data-a="go" data-i="'+i+'">▶ Boshlash · <span id="pkT">10</span> savol</button>')}
+ '<div class="sld"><div class="row" style="justify-content:center;gap:12px"><span id="sldX">'+XDs("salom",70)+'</span><div><div class="num"><span id="pkN">10</span> <small>savol</small></div><div class="meta" id="pkM">≈ 6 daqiqa · +10 🪙</div></div></div>'+
+ '<input class="rng" id="pkR" type="range" min="5" max="40" step="1" value="10" aria-label="Savol soni" aria-describedby="pkM">'+
+ '<div class="ends"><span>5</span><span>'+(pro()?"⭐ cheklovsiz":'<button type="button" class="lkh" data-a="pay">⭐ 11–40 — Premium</button>')+'</span><span>40</span></div></div>'+
+ '<span class="sm" id="limT">'+lim+"</span>"+
+ '<b style="font-size:15px">Savol turi</b><div class="emo" role="group" aria-label="Savol turi">'+'<button type="button" class="mix" data-a="ty" data-k="all" aria-pressed="'+!TS.size+'">🎲 Aralash</button><span class="sep" aria-hidden="true"></span>'+Object.entries(TY).map(x=>'<button type="button" data-a="ty" data-k="'+x[0]+'" aria-pressed="'+TS.has(x[0])+'" aria-label="'+x[1]+'" title="'+x[1]+'">'+TYE[x[0]]+"</button>").join("")+'</div><span class="sm" id="tyT">'+tyTxt()+"</span>"+
+ '<button type="button" class="btn yl" data-a="go" data-i="'+i+'">▶ Boshlash · <span id="pkT">10</span> savol</button>');pkSet(10)}
 function bosqSheet(i){const st=["Blits","Brifing","Ekspertiza","Kartoteka","Verdikt"],em=["⚡","📋","🔬","🗃️","⚖️"];const done=(S.prog[TOP[i][0]]||0)>=60?1:0;
  sheet('<div class="shh"><div class="tx"><h3>Bosqichlar</h3><span class="sm">'+esc(TOP[i][1])+' · ketma-ket ochiladi</span></div><button type="button" class="x" data-a="close" aria-label="Yopish">✕</button></div><div class="cd lst">'+
  st.map((s,k)=>{const open=k<=done,prem=!pro()&&k>=2;return '<button type="button" class="row" data-a="'+(open&&!prem?"stage":prem?"pay":"lockd")+'" data-i="'+i+'"><span class="ic '+(k<done?"g":open?"y":"n")+'">'+em[k]+'</span><div class="tx"><b>'+(k+1)+". "+s+'</b><span class="sm">'+(k<done?"✓ bajarildi":open?(prem?"⭐ Premium":"ochiq · 5 savol"):"oldingisini tugating")+"</span></div>"+(open&&!prem?'<span class="chev">›</span>':"🔒")+"</button>"}).join("")+"</div>")}
@@ -436,7 +458,7 @@ const A={
  seg:e=>answer(+e.dataset.k),
  mtog:e=>{const k=+e.dataset.k;Z.sel=Z.sel.includes(k)?Z.sel.filter(x=>x!==k):[...Z.sel,k];qDraw()},
  mchk:()=>{if(!Z.sel.length){$("#mE").hidden=false;return}answer(Z.sel.slice().sort())},
- ty:e=>{const k=e.dataset.k;if(k==="all")TS.clear();else TS.has(k)?TS.delete(k):TS.add(k);ph.querySelectorAll(".tys button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.k==="all"?!TS.size:TS.has(b.dataset.k))))},
+ ty:e=>{const k=e.dataset.k;if(k==="all")TS.clear();else TS.has(k)?TS.delete(k):TS.add(k);ph.querySelectorAll(".emo [data-a=ty]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.k==="all"?!TS.size:TS.has(b.dataset.k))));$("#tyT").textContent=tyTxt()},
  next:()=>{if(!Z)return;if(Z.i+1<Z.qs.length){Z.i++;Z.ans=null;Z.sel=[];qDraw()}else result()},
  again:()=>{closeOver("res");const o=Rlast||{kind:"kun",n:10,title:"Bugungi vazifa"};if(o.topic!=null){S.tab=1;render();topicSheet(o.topic)}else quiz(o)},
  home:()=>{closeOver();S.tab=0;render()},
@@ -464,7 +486,7 @@ ph.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b||!ph.
 $("#tab").addEventListener("click",e=>{const b=e.target.closest("[data-tab]");if(b)A.tab(b)});
 ph.addEventListener("submit",e=>{if(e.target.id!=="kodF")return;e.preventDefault();const v=$("#kodIn").value.trim(),er=$("#kodE");if(!/^\d{6}$/.test(v)){er.textContent="Kod 6 ta raqamdan iborat. Ustoz ekranidagi kodni kiriting.";er.hidden=false;return}closeSheet();toast("Prototip: "+v+" seminariga ulandingiz")});
 ph.addEventListener("submit",e=>{if(e.target.id!=="numF")return;e.preventDefault();const v=$("#numIn").value.trim(),er=$("#numE");if(!/^-?\d+([.,]\d+)?$/.test(v)){er.textContent="Faqat son yozing, masalan 3.";er.hidden=false;return}answer(v)});
-ph.addEventListener("input",e=>{if(e.target.id==="kodIn")$("#kodE").hidden=true;if(e.target.id==="numIn")$("#numE").hidden=true});
+ph.addEventListener("input",e=>{if(e.target.id==="pkR"){const v=+e.target.value;if(!pro()&&v>10){pkSet(10);if(!e.target.dataset.w){e.target.dataset.w=1;toast("11–40 savol — Premium’da")}return}pkSet(v);return}if(e.target.id==="kodIn")$("#kodE").hidden=true;if(e.target.id==="numIn")$("#numE").hidden=true});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(ph.querySelector(".dim"))closeSheet()}});
 $("#swS").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.s=b.dataset.s;$("#swS").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));render();ph.querySelectorAll(".ov").forEach(o=>o.remove());if(Z)qDraw()});
 $("#swT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.tarif=b.dataset.t;$("#swT").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));closeSheet();render();toast(pro()?"Premium foydalanuvchi ko'zi bilan":"Bepul foydalanuvchi ko'zi bilan")});
