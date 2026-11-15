@@ -52,7 +52,13 @@ for s in sorted(U.rglob('*')):
         d.parent.mkdir(parents=True, exist_ok=True); shutil.copy2(s, d)
 # ---------- 4) ranglar (15.11, egasi qarori): ko'k yo'q — ko'k tusli har rang shu yorqinlikdagi iliq kulrang/qoraga (scripts/ranglar.py) ----------
 sys.path.insert(0, str(ROOT / 'scripts')); import ranglar
-for p in ranglar.fayllar([T / 'src', T / 'public']):
+for p in ranglar.fayllar([T / 'src', T / 'public', T / 'tests']):   # tests ham — kutilgan ranglar manba bilan bir xil o'zgarsin
     t = p.read_text(errors='surrogateescape'); n = ranglar.qayta(t)
     if n != t: p.write_text(n, errors='surrogateescape')
-print('✅ patch: package.json, next.config.ts, api/doyse (route, play, oyin, dars), aplus-ustiga, ranglar')
+# ---------- 5) iOS 27 / Liquid Glass (15.11, egasi): DOYSE bilan bitta tizim — packages/ui/glass.css+js, faqat yorug' tema, DOYSE palitrasi ----------
+L = 'src/app/layout.tsx'
+rep(L, 'import "./globals.css";\n', 'import "./globals.css";\nimport "./doyse-ios27.css";\nimport "../../../../packages/ui/glass.css";\n')
+rep(L, 'import { LiveMotion } from "@/components/v6/motion";\n', 'import { LiveMotion } from "@/components/v6/motion";\nimport { DoyseGlass } from "@/components/doyse-glass";\n')
+rep(L, '        <LiveMotion />\n', '        <LiveMotion />\n        <DoyseGlass />\n')
+rep('src/components/telegram-init.tsx', 'const scheme = app.colorScheme === "dark" ? "dark" : "light";', 'const scheme = "light" as const;   // 15.11 (egasi): faqat yorug\' tema (Telegram qorong\'i bo\'lsa ham)')
+print('✅ patch: package.json, next.config.ts, api/doyse (route, play, oyin, dars), aplus-ustiga, ranglar, iOS 27 shisha')
