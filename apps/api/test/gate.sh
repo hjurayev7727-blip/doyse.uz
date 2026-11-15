@@ -14,6 +14,7 @@ run kb.unit.mjs node --import ./test/_cfstub.mjs test/kb.unit.mjs
 run dars.unit.mjs node --import ./test/_cfstub.mjs test/dars.unit.mjs   # 14.11: Ustoz studiyasi — ssenariy tozalash, sinf xonasi, signallar
 run taqdim.unit.mjs node --import ./test/_cfstub.mjs test/taqdim.unit.mjs   # 15.11: interaktiv taqdimot va yangi javob turlari
 run yengil.unit.mjs node --import ./test/_cfstub.mjs test/yengil.unit.mjs   # 15.11: yengilliklar va video savollar
+run apbridge.unit.mjs node --import ./test/_cfstub.mjs test/apbridge.unit.mjs   # 16.11: A+ → DOYSE hamyon ko'prigi
 run dosye.unit.mjs node --import ./test/_cfstub.mjs test/dosye.unit.mjs   # 14.11: Talaba dosye stoli — o'z qatori, shohsupa, bosqich ko'rinishi
 run javob.unit.mjs node --import ./test/_cfstub.mjs test/javob.unit.mjs   # 14.11: to'g'ri javob bitta o'ringa yopishmasin
 run google.unit.mjs node --import ./test/_cfstub.mjs test/google.unit.mjs   # 14.11: Google ID token imzosi, aud, iss, muddat
