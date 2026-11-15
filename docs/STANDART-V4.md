@@ -56,6 +56,9 @@ ishtirokchilar avatarlari, o‘tgan hafta g‘oliblari, «Eslatma» va «Qatnash
 TOP-50 gacha progress; «O‘tish» — ekotizim orbitasi (markazda DOYSE, atrofida sayt, A+, Ilmiy agent, Studiya).
 Dars tabi: seminar chiptasi (chapda keyingi seminar, o‘ngda skaner va 6 xonali kod); guruh kartasi (ustoz, kursdoshlar, haftalik
 jadval, guruhdagi o‘rin); seminar boshlanganda qizil «● JONLI» karta va kutish xonasi; guruhi yo‘qlarga Doysecha bilan 3 qadam.
+«O‘zingiz uchun dars» (faqat ⭐ Premium; bepulga Premium oynasi): Mini App ichida 3 qadamli sodda yaratgich — mavzular, 1–4 o‘yin
+(Viktorina, Juftlash, Tasnif, Xotira, Millioner, To‘g‘ri/noto‘g‘ri), savol soni slayderi → «Darsni boshlash»; saqlangan darslar ro‘yxati;
+ostida «Ko‘proq sozlamalar — Studiyada ↗» (egasi 16.11: «ikkalasi»). Bu Studiyaning sinf/jonli rejimini qaytarmaydi.
 
 **Prototip qarorlari (16.11, 8 poll):** to‘liq bosiladigan HTML prototip (Figma emas) — hamma ekran va oqim; 3 uslub almashtirgich
 bilan (o‘yinsimon · sokin premium · avvalgiga yaqin), egasi tanlaydi; haqiqiy JH mavzulari va bankdagi haqiqiy savollar (namuna);
