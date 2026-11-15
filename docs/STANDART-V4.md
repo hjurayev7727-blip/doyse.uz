@@ -25,6 +25,21 @@ talabi (rasmli sahna, mavzu kartasida muqova, o‘yinga sayt banneri) BEKOR; «t
 8. **A+ Mini App:** tartibi O‘ZGARMAYDI; faqat brend (DOYSE papka logo, Doysecha, rang uslubi).
 9. **Tartib:** avval 5 tab rasm-maketi chatda → egasi tasdiqlaydi → kod → sinov → Telegram’da tasdiq → prod.
 
+**Maketdan keyingi tuzatish (16.11, yana 8 poll) — takrorlar olinadi; 4- va 6-bandlardan ustun:**
+- **Fan almashtirgich bitta joyda:** faqat Mashq tabi tepasida. Profilda fan ro‘yxati yo‘q.
+- **Mashq tabi — bitta ketma-ket sahifa, tepada bo‘lim almashtirgichisiz:** Mavzular → Butun fan bo‘yicha → O‘yinlar.
+- **Mashq turlari bir joyda:** bitta mavzuga tegishlisi faqat mavzu ichida; butun fan bo‘yichasi Mashq sahifasida bir marta.
+- **Mavzu kartasi bosilganda:** pastdan kichik oyna — mashq tanlash.
+- **Saytda yo‘q yoki nomi o‘zgargan o‘yin/mashq:** yo‘g‘i Mini App’dan olinadi (kod o‘chirilmaydi, yashiriladi), nomi o‘zgargani saytdagi nomni oladi.
+  Inventar (kod bo‘yicha, 16.11): olinadi — Atamalar yomg‘iri, Malakalash/Tushuncha zanjiri, Bo‘ron, «Tez kunda» (Kunning moddasi, Seyf,
+  Tarkibni yig‘, Tergovchi stoli, E’tiroz!), arena fanlarining alohida o‘yinlari (`games.js fg.*`), eski o‘yin karuseli (v33.js:381);
+  birlashadi — Xato kitobi → Aqlli mashq ichida, Imtihon variantlari → Fan imtihoni ichida; nom — Kartochka → Kartochkalar.
+  Qoladi — Aqlli mashq, Diagnostika, Fan imtihoni, Kartochkalar, Kun testi; Duel, Blits, Juftlash, Tasnif va O‘yinlar v3 mexanikalari.
+  EGASI TASDIG‘I KERAK: mavzu ichidagi Darslik testi, Moslashtirish va 5 bosqich (Blits/Brifing/Ekspertiza/Kartoteka/Verdikt) saytning
+  talaba qismida yo‘q, lekin Mini App’ning asosiy sinov tizimi.
+- **Profil:** ism/liga/medal/statistika · Premium · Sozlamalar · Ko‘rish rejimi (faqat admin).
+- **Takror qoidasi:** har narsa bitta joyda; Bosh sahifa — istisno (vazifa, seriya, serial u yerda takrorlanishi mumkin).
+
 Rad etilgan namunalar main’dan qaytarilgan (48f7be2, f69db78); A+ brendi (6963750) va avtomatik `?v=` (7347453) qolgan.
 
 ## 0. TUZATISH — v5 (15.11 tun, egasi, yana 8 poll). Quyidagi bilan zid joyda SHU BO‘LIM ustun.
