@@ -40,7 +40,8 @@ talabi (rasmli sahna, mavzu kartasida muqova, o‘yinga sayt banneri) BEKOR; «t
   Inventar (kod bo‘yicha, 16.11): olinadi — Atamalar yomg‘iri, Malakalash/Tushuncha zanjiri, Bo‘ron, «Tez kunda» (Kunning moddasi, Seyf,
   Tarkibni yig‘, Tergovchi stoli, E’tiroz!), arena fanlarining alohida o‘yinlari (`games.js fg.*`), eski o‘yin karuseli (v33.js:381);
   birlashadi — Xato kitobi → Aqlli mashq ichida, Imtihon variantlari → Fan imtihoni ichida; nom — Kartochka → Kartochkalar.
-  Qoladi — Aqlli mashq, Diagnostika, Fan imtihoni, Kartochkalar, Kun testi; Duel, Blits, Juftlash, Tasnif va O‘yinlar v3 mexanikalari.
+  «Butun fan bo‘yicha» bo‘limida faqat 2 ta: Aqlli mashq va Diagnostika (egasi 16.11 — Fan imtihoni va Kartochkalar Mini App’dan olinadi).
+  Qoladi — Aqlli mashq, Diagnostika, Kun testi; Duel, Blits, Juftlash, Tasnif va O‘yinlar v3 mexanikalari.
   Mavzu ichidagi Moslashtirish va 5 bosqich (Blits/Brifing/Ekspertiza/Kartoteka/Verdikt) — OLINADI (egasi 16.11, prototipni ko‘rib:
   avval «qolsin» degan edi, keyin «olib tashla»). Mavzu oynasida faqat savol soni tanlash va «Boshlash».
 - **Profil:** ism/liga/medal/statistika · Premium · Sozlamalar · Ko‘rish rejimi (faqat admin).
