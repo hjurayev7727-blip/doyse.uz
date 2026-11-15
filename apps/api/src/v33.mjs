@@ -20,7 +20,7 @@ import { rng, shuf, seenOrder, seenAdd } from './gameq.mjs';
 import { whoAuth, premiumOf, grantDays, planOf, priceFor, offerOf, salePrice, PLAN_DEF } from './premium.mjs';
 import { addAct, award, streakOf, streakSql, scoreOf, scoreSql, topicsOf, weekStart, botName, msgOf, capSend, HOUR, DAY } from './engage.mjs';
 import { getQZ, qzById, ltBump } from './learn.mjs';
-import { isMission } from './game.mjs';
+import { isMission, Q } from './game.mjs';
 import { liveOpen } from './jonli.mjs';
 import { groupCfg } from './group.mjs';
 import { ARENAS, arenaOfW } from './arena.mjs';
@@ -35,8 +35,10 @@ export const RANKS33 = [['bronza', 'Bronza', 0], ['kumush', 'Kumush', 1500], ['o
 export const COIN = { welcome: 50, dt: 10, ep: 5, m7: 50, m30: 200, m100: 500 };   // + har to'g'ri javob (act.ok) — 1 tanga
 // 11.10 (egasi, 8-poll): DOYSE SHOP arzon bo'lmasin — mehnat bilan yetiladi (1 to'g'ri javob = 1 tanga). Narx bo'yicha o'sish tartibida
 export const SHOP = [
+  { id: 'bg', ic: '🪪', n: 'Guvohnoma foni', d: 'profil foni', p: 150, cur: 't', cos: 'm6' },   // 16.11 Mini App v6 kosmetikasi (cos 'm6' — egalik own{} da; taqish Mini App v6 mijozida)
   { id: 'hn', ic: '💡', n: 'Maslahat', d: 'seminarda 1 marta', p: 200, cur: 't', max: 9 },
   { id: 'h5', ic: '✂️', n: '50/50', d: 'seminarda 1 marta', p: 300, cur: 't', max: 9 },
+  { id: 'hat', ic: '🎩', n: 'Doysecha shlyapasi', d: 'Doysecha kiyimi', p: 350, cur: 't', cos: 'm6' },
   { id: 'fz', ic: '❄️', n: 'Seriyani muzlatish', d: '1 kun himoya', p: 400, cur: 't', max: 3 },
   { id: 'fr_oltin', ic: '🖼️', n: 'Oltin ramka', d: 'profil hoshiyasi', p: 1500, cur: 't', cos: 'fr' },
   { id: 'th_tungi', ic: '🎨', n: '«Tungi sud» mavzusi', d: 'ilova ko‘rinishi', p: 2500, cur: 't', cos: 'th' }
@@ -66,8 +68,16 @@ for (const [fan, sr] of Object.entries(SERIAL)) sr.eps.forEach((ep, i) => ep.q.f
 const fanOf = w => { const A = arenaOfW(w); return A ? { id: A.id, A } : { id: 'jh', A: null }; };
 // Savol shu fan bankidanmi (serial — o'z fani; arena — A.BY; JH — hech bir arena bankida yo'q)
 const inFan = (q, F) => !!q && (q.ser ? q.fan === F.id : F.A ? F.A.BY.has(q.id) : !ARENAS.some(A => A.BY.has(q.id)));
+// 16.11 Mini App v6 (mini6.mjs m6.tq.done): mavzu testidagi 7 turli bank xatolari kitobda «q6:<id>» bo'lib turadi —
+// faqat variantli turlar (mc, tf), mashq ko'rinishiga keltiriladi. Prefiks — eski mijozlar yuboradigan bank idlari (xk.ans) avvalgidek yozilmaydi
+export const Q6 = 'q6:', XK6 = new Set(['mc', 'tf']);
+function q6Of(id) {
+  const q = Q[id.slice(Q6.length)];
+  return q && !q.x && XK6.has(q.typ) && Array.isArray(q.o) ? { id, t: q.m, q: String(q.t || '').replace(/\[\[(.+?)\]\]/g, '$1'), o: q.o, c: q.c || 0, e: q.iz || '' } : null;
+}
 async function qGet(S, id) {
   id = String(id || ''); if (!id) return null;
+  if (id.startsWith(Q6)) return q6Of(id);
   const j = (await qzById(S)).get(id); if (j) return j;
   for (const A of ARENAS) { const q = A.BY.get(id); if (q) return q; }
   return SER_BY.get(id) || null;
@@ -179,7 +189,7 @@ function serInfo(fan, st, t) {
 const PR = pk => 'jr3_' + pk;
 // d{kun: bitlar}: 1 — a bajardi, 2 — b bajardi, 4 — a muzlatdi, 8 — b muzlatdi
 const pairOk = m => ((m & 1) || (m & 4)) && ((m & 2) || (m & 8));
-function pairStreak(p, t) {
+export function pairStreak(p, t) {
   const d = p?.d || {}; let n = 0, x = t;
   if (!pairOk(d[dayTK(x)] || 0)) x -= DAY;
   while (pairOk(d[dayTK(x)] || 0)) { n++; x -= DAY; }
@@ -570,5 +580,12 @@ export async function spendCoins(S, pk, n) {
   if (isKo(pk)) return false;
   const ok = (await scoreOf(S, pk)).ok; await walletEnsure(S, pk, ok);
   return wAtomic(S, pk, [['$.s', J('$.s') + ' + ' + n]], `? - ${J('$.o0')} + ${J('$.b')} - ${J('$.s')} >= ${n}`, [ok]);
+}
+// 16.11 Mini App v6 jokerlari (mini6.mjs m6.jk): atomar yechish (spendCoins sharti) + yangi balans
+export async function coinSpend(S, pk, n) {
+  if (isKo(pk)) return { ok: false, coin: 0 };
+  const ok = (await scoreOf(S, pk)).ok; await walletEnsure(S, pk, ok);
+  const done = await wAtomic(S, pk, [['$.s', J('$.s') + ' + ' + n]], `? - ${J('$.o0')} + ${J('$.b')} - ${J('$.s')} >= ${n}`, [ok]);
+  return { ok: done, coin: coinsOf((await walGet(S, pk)) || {}, ok) };
 }
 export async function giveCoins(S, pk, n) { await walletEnsure(S, pk, (await scoreOf(S, pk)).ok); return addCoins(S, pk, n); }

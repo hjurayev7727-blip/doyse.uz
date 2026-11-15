@@ -81,12 +81,13 @@ import { PUBLIC_TG, ADMIN_TG, tgWebhook, weeklyLiga, notifyTeachers, signInitDat
 import { ADMIN_HAM, hamDaily } from './hamjamiyat.mjs';
 import { ADMIN_DHNGP, dhnGroupPosts } from './dhngp.mjs';   // 13.10: DHN guruhi jadvali (standart o'chiq)
 import { PUBLIC_PREMIUM, ADMIN_PREMIUM, paymeHandler, clickHandler , freeEndRemind } from './premium.mjs';
-import { PUBLIC_V33, v33Hourly } from './v33.mjs';   // v33 (docs/API-v33-S1.md): unvon, tanga/do'kon, serial, Xato kitobi, Bugungi vazifa, juft seriya, simulyator
+import { PUBLIC_V33, v33Hourly } from './v33.mjs';
+import { PUBLIC_M6, m6Hourly } from './mini6.mjs';   // 16.11: Mini App v6 (docs/MINI6-REJA.md) — tarif, mavzu testi, jokerlar, do'stlar, asinxron duel, taqvim, guruh kartasi, Sud zali   // v33 (docs/API-v33-S1.md): unvon, tanga/do'kon, serial, Xato kitobi, Bugungi vazifa, juft seriya, simulyator
 export { RoomHub } from './hub.mjs';
 export { TgOutbox } from './outbox.mjs';
 export { QuizTimer } from './series.mjs';
 
-const PUBLIC = { ...PUBLIC_ARIZA, ...PUBLIC_SINF, ...PUBLIC_DARS, ...PUBLIC_TAQDIM, ...PUBLIC_YENGIL, ...PUBLIC_DOSYE, ...PUBLIC_G31, ...PUBLIC_A31, ...PUBLIC_AUTH, ...PUBLIC_GROUP, ...PUBLIC_ROOM, ...PUBLIC_NAMES, ...PUBLIC_TG, ...PUBLIC_PREMIUM, ...PUBLIC_HUB, ...PUBLIC_LEARN, ...PUBLIC_RETAIN, ...PUBLIC_MODES, ...PUBLIC_NP, ...PUBLIC_QVZ, ...PUBLIC_DHN, ...PUBLIC_FAN, ...PUBLIC_SHARE, ...PUBLIC_GAMES, ...PUBLIC_DOSKA, ...PUBLIC_SHTAB21, ...PUBLIC_V33, ...PUBLIC_S33, ...PUBLIC_OD, ...PUBLIC_SAYT, ...PUBLIC_SAYT3, ...PUBLIC_GOOGLE, ...PUBLIC_SAYT4, ...PUBLIC_OYIN3, ...PUBLIC_KAZUS, ...PUBLIC_ONBOARD, ...PUBLIC_AKKURS, ...PUBLIC_USTPUL, ...PUBLIC_VIDEO };
+const PUBLIC = { ...PUBLIC_ARIZA, ...PUBLIC_SINF, ...PUBLIC_DARS, ...PUBLIC_TAQDIM, ...PUBLIC_YENGIL, ...PUBLIC_DOSYE, ...PUBLIC_G31, ...PUBLIC_A31, ...PUBLIC_AUTH, ...PUBLIC_GROUP, ...PUBLIC_ROOM, ...PUBLIC_NAMES, ...PUBLIC_TG, ...PUBLIC_PREMIUM, ...PUBLIC_HUB, ...PUBLIC_LEARN, ...PUBLIC_RETAIN, ...PUBLIC_MODES, ...PUBLIC_NP, ...PUBLIC_QVZ, ...PUBLIC_DHN, ...PUBLIC_FAN, ...PUBLIC_SHARE, ...PUBLIC_GAMES, ...PUBLIC_DOSKA, ...PUBLIC_SHTAB21, ...PUBLIC_V33, ...PUBLIC_S33, ...PUBLIC_OD, ...PUBLIC_SAYT, ...PUBLIC_SAYT3, ...PUBLIC_GOOGLE, ...PUBLIC_SAYT4, ...PUBLIC_OYIN3, ...PUBLIC_KAZUS, ...PUBLIC_ONBOARD, ...PUBLIC_AKKURS, ...PUBLIC_USTPUL, ...PUBLIC_VIDEO, ...PUBLIC_M6 };
 const ADMIN = { ...ADMIN_SINF, ...ADMIN_QVZ, ...ADMIN_G31, ...ADMIN_A31, ...ADMIN_AUTH, ...ADMIN_GROUP, ...ADMIN_ROOM, ...ADMIN_OPS, ...ADMIN_RESULTS, ...ADMIN_NAMES, ...ADMIN_TG, ...ADMIN_PREMIUM, ...ADMIN_GROW, ...ADMIN_LEADS, ...ADMIN_ROSTER, ...ADMIN_ACTIVITY, ...ADMIN_LEARN, ...ADMIN_TEACHER, ...ADMIN_RETAIN, ...ADMIN_FIXV3, ...ADMIN_HAM, ...ADMIN_DHNGP, ...ADMIN_SHTAB21, ...ADMIN_PANEL, ...ADMIN_DHN, ...ADMIN_DOSKA, ...ADMIN_FAN, ...ADMIN_S33, ...ADMIN_SAYT3, ...ADMIN_SAYT4 };
 Object.assign(PUBLIC, PUBLIC_AKPROG, PUBLIC_AKEXTRA, PUBLIC_KBWEB); Object.assign(ADMIN, ADMIN_AKPROG);
 const ORIGINS = ['https://doyse.uz', 'https://www.doyse.uz', 'https://dosye.pages.dev', 'https://admin.doyse.uz', 'https://mini.doyse.uz'];   // 14.11: admin (Access qulfi ostida), Mini App
@@ -102,7 +103,7 @@ function reply(req, body, status = 200) {
 }
 
 // v22: «Talaba ko'zi bilan» rejimida bajarilmaydigan amallar (reyting, liga, faollik, to'lov, shikoyat, duel, musobaqa)
-const KO_BLOCK = new Set(['prog.save', 'act.add', 'kun.done', 'contest.submit', 'duel.new', 'duel.join', 'duel.ans', 'pay.new', 'pay.receipt', 'sub.trial', 'q.report', 'hw.ans', 'goal.set', 'ref.contest', 'cheat', 'g31.finish', 'shop.buy', 'shop.equip', 'shop.cert', 'dt.ans', 'xk.ans', 'ser.done', 'sim.finish', 'pair.invite', 'pair.join', 'pair.leave', 'ses.help']);
+const KO_BLOCK = new Set(['prog.save', 'act.add', 'kun.done', 'contest.submit', 'duel.new', 'duel.join', 'duel.ans', 'pay.new', 'pay.receipt', 'sub.trial', 'q.report', 'hw.ans', 'goal.set', 'ref.contest', 'cheat', 'g31.finish', 'shop.buy', 'shop.equip', 'shop.cert', 'dt.ans', 'xk.ans', 'ser.done', 'sim.finish', 'pair.invite', 'pair.join', 'pair.leave', 'ses.help', 'm6.tq.done', 'm6.jk', 'm6.duel.rand.done', 'm6.vip.buy', 'm6.sud.join', 'm6.ml.save']);
 // 16-poll (11): sayt amallariga IP bo'yicha limit — izolyat xotirasida (D1 ga yozuvsiz); kirish/token amallari qattiqroq
 function ipSlow(a, ip) {
   if (!ip || !/^(web\.|tg\.alogin|pay\.)/.test(a)) return false;
@@ -293,7 +294,7 @@ const app = {
         try { if (env.APP_URL === 'https://doyse.uz' && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'roster_v2'").first())) await runV2(S, false); } catch (e) { console.error('roster_v2', e?.stack || e); await logErr(S, 'roster_v2', e); }
         // 05.10 — 105 ro'yxati bo'yicha bir martalik tartiblash (o'qituvchi tasdiqlagan; nusxada sinalgan)
         try { if (env.APP_URL === 'https://doyse.uz' && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'roster105_v1'").first()) && (await S.db.prepare("INSERT OR IGNORE INTO kv (k, v) VALUES ('roster105_v1', ?)").bind(String(Date.now())).run()).meta.changes) await S.set('roster105_rep', await rosterApply(S, PLAN105, false)); } catch (e) { console.error('roster105', e?.stack || e); await logErr(S, 'roster105', e); }   // dushanba 09:00 o'tib ketgan bo'lsa — qayta (haftada bir marta)
-        for (const [k, f] of [['grow', growHourly], ['engage', engageHourly], ['news', newsHourly], ['contest', contestHourly], ['learn', learnHourly], ['retain', retainHourly], ['teacher', teacherDaily], ['ham', hamDaily], ['dhngp', dhnGroupPosts], ['dhn', dhnAutoSetup], ['arena', arenaAutoSetup], ['grpExp', grpExpire], ['v33', v33Hourly]]) { try { await f(S); } catch (e) { console.error(k, e?.stack || e); } }
+        for (const [k, f] of [['grow', growHourly], ['engage', engageHourly], ['news', newsHourly], ['contest', contestHourly], ['learn', learnHourly], ['retain', retainHourly], ['teacher', teacherDaily], ['ham', hamDaily], ['dhngp', dhnGroupPosts], ['dhn', dhnAutoSetup], ['arena', arenaAutoSetup], ['grpExp', grpExpire], ['v33', v33Hourly], ['m6', m6Hourly]]) { try { await f(S); } catch (e) { console.error(k, e?.stack || e); } }
       }
     };
     ctx.waitUntil(job().catch(e => Promise.all([logErr(S, 'cron', e), xatoTg(env, 'cron', event.cron, e)])));

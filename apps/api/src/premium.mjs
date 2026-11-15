@@ -11,6 +11,7 @@ import { ev } from './ph.mjs';   // 14.10: PostHog (serverdan)
 import { md5 } from './md5.mjs';
 import { akPaid, isAkOrder } from './akkurs.mjs';
 import { isVipOrder, vipPaid, ulush } from './ustpul.mjs';
+import { VIP } from './ulush.mjs';   // 16.11 Mini App v6: VIP tarifi PLAN_DEF da ham (ulush.mjs — sof, halqasiz)
 import { tgApi, enqueue } from './outbox.mjs';
 import { simKey } from './names.mjs';
 import { adminRows } from './auth.mjs';
@@ -22,7 +23,10 @@ const DAY = 864e5;
 export const PLAN_DEF = { price: 19000, days: 30, stars: 100, trial: 3, manual: '', click: 1, payme: 1, stars_on: 1, manual_on: 1,
   yr_price: 99000, yr_days: 365, yr_on: 1, team_pct: 25, team_min: 4,
   // 11.11.2026 aksiyasi: ikkala tarifga −49%, 23:59 (Toshkent) da o'zi o'chadi; keyingi aksiya — plan.set orqali
-  sale_pct: 49, sale_until: Date.parse('2026-11-11T23:59:59+05:00') };
+  sale_pct: 49, sale_until: Date.parse('2026-11-11T23:59:59+05:00'),
+  // 16.11 (Mini App v6, MINI6-REJA): VIP — 49 000 so'm / 30 kun, Payme; Premiumni o'z ichiga oladi (extPrem: ust_<tg>.vip_until / vip_<tg>.until).
+  // Narx manbasi — ulush.mjs VIP (web.vip.buy ham shuni oladi); m6.vip.buy shu yerdan o'qiydi
+  vip_price: VIP.narx, vip_days: VIP.kun };
 export const planOf = async S => ({ ...PLAN_DEF, ...(await S.get('plan', {})) });
 // Tariflar: 'm' — oylik, 'y' — yillik. Eski 's' (semestr: bot tugmalari, kv pl_*) — yillikka
 export const PLAN_KEYS = ['m', 'y'];

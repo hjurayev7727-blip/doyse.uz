@@ -46,6 +46,8 @@ function view(q, r, withC) { const idx = shuffled([0, 1, 2, 3], r); const o = { 
 const pickSet = (topics, n, seed, A, B = QZ) => { if (A) return shuffled(arPool(A), rng(seed)).slice(0, n);   // B: var.start — eski bank (V1–V10 qat'iy, natijalar shunga bog'liq)
   const pool = B.filter(q => !topics.length || topics.includes(q.t)); return shuffled(pool.length >= n ? pool : B, rng(seed)).slice(0, n); };
 const auth = async (S, b) => { const w = await whoAuth(S, b); return w; };
+// 16.11 Mini App v6 asinxron dueli (mini6.mjs m6.duel.rand): duel.* bilan bir xil manba — 10 ta 4 variantli savol, to'g'ri javob (c) va izoh bilan
+export const duelQs = (seed, A) => { const r = rng(seed); return pickSet([], 10, seed, A).map(q => view(q, r, true).o); };
 
 // ---------- v15 anti-cheat: test paytida ilovadan chiqish ----------
 // 1-chiqish — qizil ogohlantirish; 2-chiqish — joriy savol 0 ball; 3-chiqish — test yakunlanadi + o'qituvchilarga bot xabari.

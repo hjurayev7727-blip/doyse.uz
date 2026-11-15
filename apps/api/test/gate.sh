@@ -20,6 +20,7 @@ run google.unit.mjs node --import ./test/_cfstub.mjs test/google.unit.mjs   # 14
 run i18n_admin.unit.mjs node --import ./test/_cfstub.mjs test/i18n_admin.unit.mjs   # 15.11: bot matnlari tahriri — zaxira, validatsiya, kesh
 run admingw.unit.mjs node --import ./test/_cfstub.mjs test/admingw.unit.mjs   # 15.11: admin.doyse.uz — Access JWT, SAYT_ADMINS, jurnal
 run store.unit.mjs node --import ./test/_cfstub.mjs test/store.unit.mjs   # 15.11: kv load — 100 parametr cheklovi
+run mini6.unit.mjs node --import ./test/_cfstub.mjs test/mini6.unit.mjs   # 16.11: Mini App v6 — tarif chegarasi, bepul kunlik limit, tq.done tekshiruvi, jokerlar, VIP
 # 13.11: qator oxiridagi «+» izoh ichida qolsa, keyingi qator chaqiruvga aylanadi (Ustoz sahifasi shunday yiqilgan)
 run "izohdagi +" sh -c '! grep -nE "[[:space:]]//[^\"]*[+][[:space:]]*$" ../web/dizayn/platforma-v6/*.js'
 # 15.11: har bir sayt/Mini App JS fayli sintaksisdan o'tadi — v33.js da izoh `}catch(e){}` ni yutib, fayl 3 kun prodda butunlay ishlamagan
