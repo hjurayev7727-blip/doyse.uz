@@ -15,7 +15,7 @@ export function AmalList({ rows }: { rows: Row[] }) {
       <div className="flt">
         <input type="search" placeholder="Amal qidirish…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Amal qidirish" />
         {([["", "Hammasi"], ["r", "Ko'rish"], ["w", "O'zgartirish"], ["x", "Xavfli"]] as const).map(([k, t]) => (
-          <button key={k} type="button" className={f === k ? "chip on" : "chip"} aria-pressed={f === k} onClick={() => setF(k)}>{t}</button>
+          <button key={k} type="button" className={f === k ? "pill on" : "pill"} aria-pressed={f === k} onClick={() => setF(k)}>{t}</button>
         ))}
       </div>
       {groups.map((g) => (

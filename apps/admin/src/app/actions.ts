@@ -23,6 +23,20 @@ export async function runAmal(side: Side, a: string, form: Record<string, string
   }
 }
 
+// Chek rasmi (o'qish): DOYSE pay.photo — base64; A+ r.receipt — imzolangan havola
+export async function chekRasm(side: Side, id: string, i = 0): Promise<{ src?: string; pdf?: boolean; err?: string }> {
+  try {
+    if (side === "doyse") {
+      const r = await doyse("pay.photo", { id, i });
+      return r.err ? { err: String(r.err) } : r.img ? { src: String(r.img) } : { err: "Rasm topilmadi" };
+    }
+    const r = await aplus("r.receipt", { id });
+    return r.err ? { err: String(r.err) } : r.url ? { src: String(r.url), pdf: !!r.pdf } : { err: "Rasm topilmadi" };
+  } catch (e) {
+    return { err: msg(e) };
+  }
+}
+
 // Tasdiq oynasi uchun: nima o'zgaradi — oldingi qiymat, qabul qiluvchilar soni, matn namunasi
 export async function previewAmal(side: Side, a: string, form: Record<string, string>): Promise<J & { warn?: string }> {
   const x = amal(side, a);

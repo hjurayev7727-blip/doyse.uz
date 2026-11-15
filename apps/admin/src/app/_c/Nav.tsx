@@ -1,25 +1,28 @@
 "use client";
+// v2 chap menyu: to'q fon, «Har kuni» / «Boshqaruv» guruhlari; telefonda — tepada gorizontal lenta
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
 
-export function Nav({ items, who, dev, sinov }: { items: { href: string; t: string; n?: number }[]; who: string; dev: boolean; sinov?: boolean }) {
+export type NavItem = { href: string; t: string; g: string; n?: React.ReactNode; old?: boolean };
+
+export function Nav({ items, who, dev, sinov }: { items: NavItem[]; who: string; dev: boolean; sinov?: boolean }) {
   const path = usePathname();
-  const [open, setOpen] = useState(false);
+  const groups = [...new Set(items.map((x) => x.g))];
   return (
-    <aside className={open ? "side open" : "side"}>
-      <div className="side-h">
-        <Link href="/" className="brand">DOYSE<i>shtab</i>{sinov && <span className="dev">SINOV</span>}</Link>
-        <button type="button" className="menu" aria-expanded={open} aria-label="Menyu" onClick={() => setOpen(!open)}>☰</button>
-      </div>
-      <nav onClick={() => setOpen(false)}>
-        {items.map((x) => (
-          <Link key={x.href} href={x.href} aria-current={(x.href === "/" ? path === "/" : path.startsWith(x.href)) ? "page" : undefined}>
-            {x.t}{x.n !== undefined && <small>{x.n}</small>}
-          </Link>
-        ))}
+    <aside className="side">
+      <Link href="/" className="brand">DOYSE <i>SHTAB</i>{sinov && <span className="dev">SINOV</span>}</Link>
+      <nav className="nav" aria-label="Bo'limlar">
+        {groups.map((g) => [
+          <b key={g}>{g}</b>,
+          ...items.filter((x) => x.g === g).map((x) => (
+            <Link key={x.href} href={x.href} className={x.old ? "old" : undefined}
+              aria-current={(x.href === "/" ? path === "/" : path === x.href || path.startsWith(x.href + "/")) ? "page" : undefined}>
+              {x.t}{x.n}
+            </Link>
+          )),
+        ])}
       </nav>
-      <div className="who">{who}{dev && <span className="dev">DEV</span>}</div>
+      <div className="who">{who}{dev && <> <span className="dev">DEV</span></>}<br />Egasi · faqat siz kirasiz</div>
     </aside>
   );
 }

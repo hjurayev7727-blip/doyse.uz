@@ -3,17 +3,19 @@
 DOYSE shtabi va A+ admini bitta ish panelida (Next.js 16, Cloudflare Workers + OpenNext). 8-poll (15.11) qarorlari bo'yicha.
 Amallar ro'yxati, xavf darajalari, matnlar qayerda turishi: [docs/ADMIN-INVENTAR.md](../../../docs/ADMIN-INVENTAR.md). Skrinshotlar (soxta ma'lumot): [skrinshot/](skrinshot/).
 
-## Ekranlar
+## Ekranlar (v2, 15.11 kechki 8-poll — dizayn: [dizayn/namuna-v2](../dizayn/namuna-v2/index.html), «A · keng»)
 | Yo'l | Nima |
 |---|---|
-| `/` | Ko'rsatkichlar: DOYSE va A+ foydalanuvchilar, faol Premium, shu oy to'lovlari, faol guruhlar |
-| `/foydalanuvchi` | Telegram ID yoki ism bo'yicha qidiruv; `/foydalanuvchi/<tg>` — ikki tomondagi holati |
-| `/tolovlar` | Cheklar navbati (DOYSE + A+): har qatorda Tasdiqlash / Rad etish |
-| `/b/odamlar`, `/b/kontent`, `/b/xabar`, `/b/nazorat` | 4 bo'lim: DOYSE 192 + A+ 90 amal, qidiruv va filtr (ko'rish / o'zgartirish / xavfli) |
-| `/amal/<doyse|aplus>/<amal>` | Har bir amal: forma → tasdiq oynasi → natija (jadval) |
-| `/matnlar` | Fan nomlari, tarif, A+ bot matnlari — «hozir / keyin» bilan |
-| `/matnlar/bot` | DOYSE bot matnlari (uz/ru/en): tahrir, «asl holiga qaytarish»; o'rinbosar va HTML tekshiriladi |
-| `/jurnal` | Panel orqali qilingan har o'zgartirish: kim (email + Telegram ID), qachon, nima, oldin/keyin, qabul qiluvchilar soni |
+| `/` | Bosh sahifa: 4 ta asosiy raqam (DOYSE / A+ bo'lingan, kechagiga nisbatan), 14 kunlik tushum grafigi, «Javob kutmoqda» — cheklar, guruhga kirish so'rovlari, shikoyatlar, ustoz arizalari, Akademiya so'rovlari joyida tugmalar bilan |
+| `/odam?q=` | Qidiruv (ism, @username, Telegram ID; DOYSE + A+ birga). Bitta odam topilsa — darhol kartasi |
+| `/odam/<tg>` | Yagona karta: DOYSE va A+ holati, to'lovlar, 14 kunlik faollik, jurnal; tugmalar: Premium ber/qisqartir/ol, guruhga qo'sh, guruhni almashtir, xabar yoz, bloklash |
+| `/tolovlar?holat=` | Tablar (kutilmoqda / tasdiqlangan / rad / qaytarilgan), chek rasmi, tekshiruv belgilari (summa, rasm yo'q, takror, oldin rad, soxta chek tarixi), tasdiq/rad; oy tushumi, tariflar (A+ yoq/o'chir), promo-kodlar, ustozlar ulushi |
+| `/matnlar`, `/matnlar/bot` | Fan nomlari, tarif, bot matnlari — «hozir / keyin» bilan (v1, yangi uslubda) |
+| `/jurnal` | Panel orqali qilingan har o'zgartirish (v1, yangi uslubda) |
+| `/b/<bo'lim>`, `/amal/<side>/<amal>` | «Boshqa amallar» zaxirasi: hamma 280 amal umumiy formada (asosiy yo'l emas) |
+
+Har tugma mavjud amalni chaqiradi: kerakli maydonlar (kunlar, sabab, guruh, matn) tasdiq oynasida so'raladi, «hozir / keyin» ko'rsatiladi, xavfli amalda «tushundim» belgisi majburiy, natija jurnalga yoziladi. Yangi o'qishlar: DOYSE `adm.home`, `adm.queue`, `adm.groups` (+ `adm.user` kengaydi), A+ `r.daily`, `r.receipt`.
+Hali qurilmagan (2-bosqich): Guruhlar va ustozlar, Kontent, Xabarlar, Statistika ekranlari — hozircha «Boshqa amallar» orqali.
 
 ## Qanday ishlaydi
 - Kirish: Cloudflare Access → `Cf-Access-Jwt-Assertion`. Admin ilova, DOYSE Worker va A+ — uchalasi JWT ni o'zi tekshiradi; email `ADMIN_EMAILS` orqali Telegram ID ga, u `SAYT_ADMINS` da bo'lishi shart. A+ da qo'shimcha: `profiles.role = admin`.
