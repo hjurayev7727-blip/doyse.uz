@@ -1,6 +1,7 @@
 "use client";
 // v8 mijoz qismlari: kun fakti (↻), yangiliklar banneri (4 s), uslub tanlash.
 import Link from "next/link";
+import type React from "react";
 import { useEffect, useState } from "react";
 
 export function FactBox({ facts }: { facts: string[] }) {
@@ -53,5 +54,16 @@ export function StylePicker() {
         </button>
       ))}
     </>
+  );
+}
+
+/** Talaba guvohnomasi — bosilsa aylanadi (orqasida ma'lumotlar) */
+export function IdCard({ premium, front, back }: { premium: boolean; front: React.ReactNode; back: React.ReactNode }) {
+  const [fl, setFl] = useState(false);
+  return (
+    <div role="button" tabIndex={0} className={`idc${fl ? " fl" : ""}${premium ? " pr" : ""}`} aria-label="Guvohnomani aylantirish" aria-pressed={fl}
+      onClick={() => setFl(!fl)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setFl(!fl); } }}>
+      <div className="in"><div className="f">{front}</div><div className="bk">{back}</div></div>
+    </div>
   );
 }

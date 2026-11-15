@@ -10,7 +10,8 @@ import { ShareButton } from "@/components/mini-app/share-button";
 import { badgeCelebrationKey } from "@/lib/miniapp";
 import { LiteToggle } from "./lite-toggle";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
-import { projectRows, type Projects } from "@/lib/loyihalar";
+import { profileCode, projectRows, type Projects } from "@/lib/loyihalar";
+import { loadLeague } from "@/lib/league";
 import { Loyihalar, ProfileId } from "./loyihalar";
 
 export const metadata: Metadata = { title: "Profil" };
@@ -26,7 +27,8 @@ const TG_STATUS: Record<string, { ok: boolean; text: string }> = {
 export default async function ProfilePage({ searchParams }: PageProps<"/app/profil">) {
   const { profile, supabase } = await requireUser();
   // Talaba rejimi — hamma uchun talaba profili (docs/ROLLAR.md #14); xodim ishlari — Ustoz/Admin rejimida
-  const [{ data: premium }, { data: allBadges }, { data: mine }, { data: skills }, { data: until }, { data: mock }] = await Promise.all([
+  const since = new Date(Date.now() - 84 * 86_400_000).toLocaleDateString("en-CA", { timeZone: "Asia/Tashkent" });
+  const [{ data: premium }, { data: allBadges }, { data: mine }, { data: skills }, { data: until }, { data: mock }, { data: usage }, league] = await Promise.all([
     supabase.rpc("is_premium"),
     supabase.from("badges").select("code, title, description, icon").returns<{ code: string; title: string; description: string; icon: string }[]>(),
     supabase.from("user_badges").select("badge_code, earned_at").eq("user_id", profile.id).returns<{ badge_code: string; earned_at: string }[]>(),
@@ -34,7 +36,13 @@ export default async function ProfilePage({ searchParams }: PageProps<"/app/prof
     supabase.rpc("my_premium_until"),
     supabase.from("attempts").select("grade").eq("user_id", profile.id).eq("mode", "mock").not("finished_at", "is", null)
       .order("finished_at", { ascending: false }).limit(1).maybeSingle<{ grade: string | null }>(),
+    // v8: faollik kalendari — so'nggi 12 hafta
+    supabase.from("daily_usage").select("day, questions").eq("user_id", profile.id).gte("day", since).returns<{ day: string; questions: number }[]>(),
+    loadLeague(supabase),
   ]);
+  const perDay = new Map((usage ?? []).map((u) => [u.day, Number(u.questions)]));
+  const today0 = Date.parse(new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Tashkent" }));
+  const heat = Array.from({ length: 84 }, (_, i) => perDay.get(new Date(today0 - (83 - i) * 86_400_000).toISOString().slice(0, 10)) ?? 0);
   // 25.10 Huquq oilasi: faol do'stlar (10+ javob) — bosqich sovg'alari 5 / 10
   const { count: active } = await createSupabaseAdmin().from("referral_rewards").select("id", { count: "exact", head: true })
     .eq("referrer", profile.id).eq("kind", "mock");
@@ -60,6 +68,7 @@ export default async function ProfilePage({ searchParams }: PageProps<"/app/prof
       <Loyihalar rows={projectRows(hub, "aplus")} />
     </>} d={{
       name: profile.full_name, premium: Boolean(premium),
+      heat, tier: league.kind === "fallback" ? 0 : league.tier, idText: hub?.profile_no != null ? profileCode(hub.profile_no) : null,
       premiumText: premium ? (until ? `${new Date(until as string).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" })}gacha` : "guruh orqali") : "Bepul tarif",
       answered, accuracy: answered ? Math.round((correctN / answered) * 100) : null,
       bestStreak: Math.max(profile.streak_best ?? 0, profile.streak_days ?? 0),

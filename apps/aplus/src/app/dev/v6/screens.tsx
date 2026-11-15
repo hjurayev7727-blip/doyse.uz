@@ -86,7 +86,7 @@ const ligaRows = [["Madina R.", 168], ["Jasur T.", 161], ["Sevara A.", 155], ["S
 
 const badges = [["first_answer", "Birinchi qadam", true], ["streak_7", "Bir hafta", true], ["answers_500", "500 savol", true], ["streak_30", "Temir iroda", false], ["mock_a_plus", "Maqsad — A+", false], ["perfect_10", "Xatosiz", false]] as const;
 const profil: ProfilData = {
-  name: "Dilnoza", premium: true, premiumText: "24-dekabrgacha", answered: 1248, accuracy: 82, bestStreak: 21, grade: "B+", gradeNote: "kutilayotgan daraja · oxirgi sinov",
+  name: "Dilnoza", premium: true, premiumText: "24-dekabrgacha", tier: 1, idText: "HJ-000001", heat: Array.from({ length: 84 }, (_, i) => (i > 40 ? [0, 8, 15, 30, 45, 12, 0][i % 7] : i % 3 ? 0 : 9)), answered: 1248, accuracy: 82, bestStreak: 21, grade: "B+", gradeNote: "kutilayotgan daraja · oxirgi sinov",
   badges: badges.map(([code, title, earned]) => ({ code, title, description: title, earned })),
   settings: [
     { href: "#", icon: "bell", bg: "#FFEBD6", fg: "#C2530A", label: "Eslatma vaqti", value: "20:00" },
