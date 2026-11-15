@@ -1,12 +1,12 @@
 /* 15.11 kech (egasi, v3 — Apple iOS 26): TUZILMA. Ranglar — packages/ui/tokens.css, shisha — packages/ui/glass.css (undan keyin).
-   Suzuvchi kapsula sarlavha, e'lon — kapsula, hero — chetdan ajralgan dumaloq karta, bo'limlar orasida ko'proq havo, fanlar — kamroq va yirikroq kartalar.
+   Suzuvchi kapsula sarlavha, bo'limlar orasida ko'proq havo, fanlar — kamroq va yirikroq kartalar.
+   Egasi 15.11: to'liq kenglikdagi fon bo'laklari (hero video, e'lon chizig'i, sahna fonlari) kartaga o'ralmaydi — yangi uslub faqat kartalar va panellarga.
    html:root body … !important — eski qatlamlar (v12/mobil.css) sarlavhani shunday yozgan. */
 @media (min-width:761px){
  html:root body header.tb{top:14px!important;margin:14px auto 0!important;width:min(1180px,calc(100% - 32px))!important;max-width:none!important;border-radius:999px!important;padding:6px 8px 6px 20px!important;border:0!important;z-index:50}
  html:root body .hm10 .fg12{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:24px!important}
+ html:root body .hm10 .pm3{margin-top:-32px!important}   /* suzuvchi sarlavha ostidan — e'lon chizig'i yopilmasin (to'liq kenglik saqlanadi) */
 }
-html:root body .pm3{display:flex!important;width:fit-content!important;max-width:calc(100% - 32px)!important;margin:16px auto 0!important;border-radius:999px!important;padding:8px 18px!important;background:color-mix(in srgb,var(--c-brand) 22%,var(--c-surface))!important;color:var(--c-text)!important;border:0!important}
-html:root body .hr3{margin:20px 16px 0!important;border-radius:36px!important;overflow:hidden}
 html:root body .hm10 .g10>section.sc3{margin-top:clamp(56px,8vw,112px)!important}
 html:root body .fk12{border-radius:30px!important}
 /* iOS 27 (docs/IOS27-TIZIM.md): telefonda pastki tab-bar — chetdan ajralgan suzuvchi shisha kapsula */

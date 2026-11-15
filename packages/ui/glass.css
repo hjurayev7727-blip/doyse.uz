@@ -26,7 +26,6 @@ html[data-lgt=tint],html.lg-lite{--lg-a-s:.9;--lg-a-b:.86;--lg-a-in:.92;--lg-blu
 html.lg-on{background:var(--c-bg,#F6F5F2)!important}
 html.lg-on body{background:transparent!important}
 .lg-clear{background-color:transparent!important}
-.lg-stage{background:var(--c-bg,#F6F5F2)!important}
 
 /* iOS 27 shrift (egasi 15.11): SF Pro + zaxira — qatlamda, eski qatlamlarning !important serif/Unbounded qoidalaridan ustun; kod monoshrifti qoladi */
 body,body *:not(code):not(kbd):not(pre):not(samp){font-family:var(--f-sys,-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",Roboto,system-ui,sans-serif)!important}
