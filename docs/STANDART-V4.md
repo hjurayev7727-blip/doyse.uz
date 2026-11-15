@@ -5,6 +5,28 @@ almashdi, yashil/pushti/sariq esa qoldi (kodda 280 xil rang). DOYSE Mini App’d
 eski zumradni yangi sariq bilan aralashtirdi. Bu hujjat — DOYSE sayt, Mini App, A+ va admin uchun bitta qoida.
 `docs/IOS27-TIZIM.md` bilan ziddiyat bo‘lsa — shu hujjat ustun.
 
+## 00. YAKUNIY YO‘NALISH — v6 (15.11 tun, egasi, yana 12 poll). Hamma quyidagi bo‘limlardan USTUN.
+
+**Mantiq.** Mini App — Telegram’da ishlaydigan ASOSIY tizim: real bilimni sinaydi, asosiy kontingentni zeriktirmaydi. Uning
+O‘Z uslubi bo‘ladi. Saytning «mukammal» qismlari (fotoreal muqovalar, sahnalar, kurs kartalari) bu yerga KO‘CHIRILMAYDI — ular
+saytda qoladi. Sayt va Mini App’larni faqat BREND bog‘laydi (papka logo, Doysecha, brend sarig‘i, shrift). Saytga/tizimga yangi
+narsa qo‘shilsa — Mini App’da ham ko‘rinadi. O‘rgangan odam nima qayerdaligini qidirib qolmasligi kerak. v5 dagi «saytdek»
+talabi (rasmli sahna, mavzu kartasida muqova, o‘yinga sayt banneri) BEKOR; «tabiiy rang saqlanadi» qoidasi KUCHDA.
+
+1. **Uslub:** o‘yinsimon, jonli — rang-barang, yirik tugmalar, rangli emoji, seriya va mukofotlar ko‘zga tashlanadi; premium hissi,
+   lekin sodda va qulay; hamma funksiya saqlanadi.
+2. **Tablar:** 5 ta, o‘rni o‘zgarmaydi: Bosh · **Mashq** (avvalgi «Tayyorlov») · DOYSE (markazda) · Dars · Profil.
+3. **Bosh:** Bugungi vazifa (asosiy karta: brend sarig‘i + Doysecha o‘z rangida + katta tugma) · Seriya va haftalik o‘rin ·
+   Kunlik serial va juft seriya · Yangilik va resurslar lentasi.
+4. **Mashq tabi:** uch bo‘lim almashtirgichi — Mavzular · Mashqlar · O‘yinlar. Mavzu kartalari rangli (relizdan oldingi kabi yorqin).
+5. **DOYSE tabi (cross-app markaz):** Saytga o‘tish · Boshqa ilovalar (A+, Ilmiy agent…) · Yangiliklar va resurslar · Musobaqa va reyting.
+6. **Profil — fan tanlash:** oxirgi ishlatilgan 3 fan + «Hammasi» (29 ta fan ro‘yxati ochiq turmaydi).
+7. **Ikonkalar:** rangli emoji, har tur o‘z och rangli yumaloq kvadratida. Kulrang emoji va yaltiroq 3D kvadratlar yo‘q.
+8. **A+ Mini App:** tartibi O‘ZGARMAYDI; faqat brend (DOYSE papka logo, Doysecha, rang uslubi).
+9. **Tartib:** avval 5 tab rasm-maketi chatda → egasi tasdiqlaydi → kod → sinov → Telegram’da tasdiq → prod.
+
+Rad etilgan namunalar main’dan qaytarilgan (48f7be2, f69db78); A+ brendi (6963750) va avtomatik `?v=` (7347453) qolgan.
+
 ## 0. TUZATISH — v5 (15.11 tun, egasi, yana 8 poll). Quyidagi bilan zid joyda SHU BO‘LIM ustun.
 
 Qora-sariq namunalar (40157e1, 07ae95c) rad etildi: «premium emas, qabriston». «Yagona palitra» degani — Mini App va A+ ham
