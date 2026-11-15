@@ -29,7 +29,12 @@ talabi (rasmli sahna, mavzu kartasida muqova, o‘yinga sayt banneri) BEKOR; «t
 - **Fan almashtirgich bitta joyda:** faqat Mashq tabi tepasida. Profilda fan ro‘yxati yo‘q.
 - **Mashq tabi — bitta ketma-ket sahifa, tepada bo‘lim almashtirgichisiz:** Mavzular → Butun fan bo‘yicha → O‘yinlar.
 - **Mashq turlari bir joyda:** bitta mavzuga tegishlisi faqat mavzu ichida; butun fan bo‘yichasi Mashq sahifasida bir marta.
-- **Mavzu kartasi bosilganda:** pastdan kichik oyna — mashq tanlash.
+- **Mavzu kartasi bosilganda:** pastdan bitta SODDA oyna — talaba savol sonini tanlaydi va mustaqil ishlaydi (bilimni mustahkamlash).
+  Cheklov tarifga qarab: bepul — bepulga ruxsat berilgan songacha, Premium — Premiumga ruxsat berilgan songacha. Moslashtirish va
+  Bosqichlar shu oynada, ikkinchi darajali. **«Qaysi o‘yinlar?» zanjir yig‘gichi** (Avto/Klassik/Qiziqarli/Tezkor, har o‘yinga savol soni,
+  «Yakka o‘ynash / Sinf bilan jonli») Mini App talaba qismidan OLINADI — egasi (16.11): «bepul foydalanuvchi ham Studiyamizdan
+  foydalanib teryapti; sodda emas, bardak». U Studiya (sayt) ishi. Mashq sahifasidagi «O‘yinlar» bo‘limida faqat mavzuga bog‘lanmagan
+  Duel va Blits qoladi.
 - **Saytda yo‘q yoki nomi o‘zgargan o‘yin/mashq:** yo‘g‘i Mini App’dan olinadi (kod o‘chirilmaydi, yashiriladi), nomi o‘zgargani saytdagi nomni oladi.
   Inventar (kod bo‘yicha, 16.11): olinadi — Atamalar yomg‘iri, Malakalash/Tushuncha zanjiri, Bo‘ron, «Tez kunda» (Kunning moddasi, Seyf,
   Tarkibni yig‘, Tergovchi stoli, E’tiroz!), arena fanlarining alohida o‘yinlari (`games.js fg.*`), eski o‘yin karuseli (v33.js:381);
