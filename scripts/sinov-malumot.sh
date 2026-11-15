@@ -28,7 +28,7 @@ F=$(find "$Z" -maxdepth 1 -type f \( -name 'doyse-d1-*.sql' -o -name 'doyse-d1-*
 if [ -z "$F" ]; then
   F="$Z/doyse-d1-$(date +%F-%H%M).sql"
   echo "Yangi zaxira yo'q — prod eksporti (bir necha soniya prod bazasi javob bermaydi): $F"
-  wrangler d1 export doyse --remote --output "$F"
+  wrangler d1 export doyse --remote -y --output "$F"
 fi
 case "$F" in *.gz) U="$(mktemp "${TMPDIR:-/tmp}/sinov-d1.XXXXXX")"; gunzip -c "$F" > "$U"; F2="$U" ;; *) F2="$F"; U="" ;; esac
 grep -q '^CREATE TABLE kv ' "$F2" || { echo "❌ Zaxira fayli kutilgan shaklda emas ($F) — to'xtatildi."; [ -n "$U" ] && rm -f "$U"; exit 1; }

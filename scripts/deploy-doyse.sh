@@ -62,7 +62,8 @@ ask "Sinov saytini (sinov.doyse.uz) bosib ko'rdingizmi va hammasi joyidami?"
 # har prod deploy oldidan baza zaxirasi (o'tkazib yuborish: ZAXIRASIZ=1)
 if [ -z "$ZAXIRASIZ" ]; then
   Z="$ROOT/../ZAXIRA/doyse-d1-$(date +%F-%H%M).sql"
-  wrangler d1 export doyse --remote --output "$Z" || { echo "❌ Zaxira olinmadi — deploy to'xtatildi (baribir davom etish: ZAXIRASIZ=1)."; exit 1; }
+  # -y: wrangler savoli bitta tugmani oladi, ortidan bosilgan Enter keyingi «ha/yo'q» savoliga bo'sh javob bo'lib tushib, deploy uch marta to'xtagan (15.11)
+  wrangler d1 export doyse --remote -y --output "$Z" || { echo "❌ Zaxira olinmadi — deploy to'xtatildi (baribir davom etish: ZAXIRASIZ=1)."; exit 1; }
   echo "zaxira: $Z"
 fi
 ask "Worker (server) va saytni PRODga (doyse.uz) chiqaraymi?"
