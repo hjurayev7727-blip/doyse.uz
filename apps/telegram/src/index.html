@@ -474,6 +474,8 @@ html.rich .xrow,html.rich .mqB,html.rich .g3C{transition:transform .12s}html.ric
   <div class="nbt" data-v="stat" onclick="go('stat')"><span class="i"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>Profil</div>
  </div></div>
 </div>
+<script>/* 15.11 admin v3: admin.doyse.uz ichidagi telefon oynasi — «ko'zi bilan / nomidan» sessiyasi manzil xeshida keladi (#dyko=…). Faqat freym ichida; xesh darhol o'chiriladi. */
+(function(){try{var m=/^#dyko=(.+)$/.exec(location.hash);if(m&&window.top!==window){sessionStorage.setItem('dyKo',decodeURIComponent(m[1]));history.replaceState(null,'',location.pathname+'?ko=1')}}catch(e){}})()</script>
 <script src="x.js?v=4"></script>
 <script src="score.js?v=21"></script>
 <script src="data.js?v=18"></script>

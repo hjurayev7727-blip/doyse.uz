@@ -112,7 +112,7 @@ export async function adminCall(S, req, ADMIN, o = {}) {
     return { ok: 1, list: r.results.map(x => ({ k: x.k, ...JSON.parse(x.v) })) };
   }
   if (a === 'adm.jlog') {   // A+ amali (A+ o'z admin_log iga ham yozadi) — umumiy jurnal shu yerda
-    await journal(S, { t: now(), side: 'aplus', who, a: String(p.a || '').slice(0, 60), p: cut(p.p), j: cut(j), ok: p.ok ? 1 : 0, err: p.err ? String(p.err).slice(0, 200) : undefined });
+    await journal(S, { t: now(), side: p.side === 'doyse' ? 'doyse' : 'aplus', who, a: String(p.a || '').slice(0, 60), p: cut(p.p), j: cut(j), ok: p.ok ? 1 : 0, err: p.err ? String(p.err).slice(0, 200) : undefined });
     return { ok: 1 };
   }
   if (READ[a]) return READ[a](S, p);

@@ -1,8 +1,16 @@
-// v2 to'lovlar: holat tablari, chek rasmi, tekshiruv belgilari, joyida tasdiq/rad; pastda oy tushumi, tariflar, promo, ustozlar ulushi
+// v3 «Pul» (Mini App darajasi): tepada oltin tushum kartasi (Bugun / Hafta / Oy, ustunli grafik), shu davr to'lovlari va tez Premium berish.
+// v2 to'lovlar (saqlangan): holat tablari, chek rasmi, tekshiruv belgilari, joyida tasdiq/rad; pastda oy tushumi, tariflar, promo, ustozlar ulushi
 import Link from "next/link";
 import { fmt, kun, oldin, som } from "@/lib/fmt.ts";
 import { HOLAT, payExtras, paysData, type Holat } from "@/lib/home.ts";
 import { XAVF } from "@/lib/sections.ts";
+import { DAVR, paidRows, pulOf } from "@/lib/v3.ts";
+import { aplus } from "@/lib/aplus.ts";
+import { doyse } from "@/lib/doyse.ts";
+import { safe } from "@/lib/home.ts";
+import { grName } from "@/lib/fmt.ts";
+import { Ic } from "../_c/Ic.tsx";
+import { davrOf, PayFeed, PulCard } from "../_c/Pul.tsx";
 import { Acts } from "../_c/Act.tsx";
 import { Chek } from "../_c/Chek.tsx";
 import { SideChip } from "../_c/Queue.tsx";
@@ -11,17 +19,60 @@ const TAB: [Holat, string][] = [["kutilmoqda", "Kutilmoqda"], ["tasdiqlangan", "
 const ST: Record<string, [string, string]> = { paid: ["To'landi", "c-ok"], cancel: ["Rad etilgan", "c-bad"], rejected: ["Rad etilgan", "c-bad"], refund: ["Qaytarilgan", "c-info"], refunded: ["Qaytarilgan", "c-info"] };
 const USUL: Record<string, string> = { manual: "Karta (chek)", payme: "Payme", click: "Click", stars: "Stars", admin: "Admin sovg'asi", gift: "Sovg'a" };
 
-export default async function Tolovlar({ searchParams }: { searchParams: Promise<{ holat?: string }> }) {
-  const raw = (await searchParams).holat ?? "kutilmoqda", h: Holat = raw in HOLAT ? (raw as Holat) : "kutilmoqda";
-  const [d, x] = await Promise.all([paysData(h), payExtras()]);
+type R = Record<string, unknown>;
+// Tez Premium: ism bo'yicha ikki tomondan qidiradi (stud.find, r.users) — natijada «Premium berish» tugmasi
+async function tezPremium(q: string) {
+  if (q.length < 2) return null;
+  const [d, a] = await Promise.all([safe(() => doyse("stud.find", { q })), safe(() => aplus("r.users", { q, filter: "all" }))]);
+  return { d: ((d.list as R[] | undefined) ?? []).slice(0, 8), a: ((a.list as R[] | undefined) ?? []).slice(0, 8), err: [d.err && `DOYSE: ${d.err}`, a.err && `A+: ${a.err}`].filter(Boolean).join(" · ") };
+}
+const KUN: [string, string][] = [["7", "7 kun"], ["30", "30 kun"], ["120", "120 kun"], ["365", "1 yil"]];
+
+export default async function Tolovlar({ searchParams }: { searchParams: Promise<{ holat?: string; d?: string; pq?: string }> }) {
+  const sp = await searchParams, raw = sp.holat ?? "kutilmoqda", h: Holat = raw in HOLAT ? (raw as Holat) : "kutilmoqda";
+  const davr = davrOf(sp.d), pq = (sp.pq ?? "").trim();
+  const [d, x, paid, tp] = await Promise.all([paysData(h), payExtras(), paidRows(), tezPremium(pq)]);
+  const davrList = pulOf(paid.rows, davr).list;
   return (
     <>
       <div className="top">
-        <div><h1>To&apos;lovlar</h1><p className="sub">Karta orqali to&apos;langan cheklar shu yerda tekshiriladi. Payme va Click o&apos;zi tasdiqlanadi.</p></div>
+        <div><h1>Pul</h1><p className="sub">Tushum, cheklar va Premium. Karta orqali to&apos;langan cheklar shu yerda tekshiriladi; Payme va Click o&apos;zi tasdiqlanadi.</p></div>
         <nav className="tabs" aria-label="Holat">
           {TAB.map(([k, t]) => <Link key={k} href={k === "kutilmoqda" ? "/tolovlar" : `/tolovlar?holat=${k}`} aria-current={k === h ? "page" : undefined}>{t}{k === "kutilmoqda" && h === k ? ` · ${d.items.length}` : ""}</Link>)}
         </nav>
       </div>
+      <div className="split2">
+        <PulCard rows={paid.rows} davr={davr} base="/tolovlar" />
+        <div style={{ display: "grid", gap: "var(--gap)", alignContent: "start" }}>
+          <section className="card">
+            <div className="hd"><div style={{ display: "flex", gap: 10, alignItems: "center" }}><Ic n="star" c="k" /><h2>Tez Premium berish</h2></div></div>
+            <form className="q" action="/tolovlar"><input name="pq" defaultValue={pq} placeholder="Talaba ismi" aria-label="Talaba ismi" />{sp.d && <input type="hidden" name="d" value={sp.d} />}<button className="p" type="submit">Topish</button></form>
+            {pq && pq.length < 2 && <p className="err" style={{ marginTop: 10 }}>Kamida 2 belgi kiriting.</p>}
+            {tp && (tp.err ? <p className="warn" style={{ marginTop: 10 }}>{tp.err}</p> : null)}
+            {tp && !tp.d.length && !tp.a.length && <p className="empty">Hech kim topilmadi.</p>}
+            {tp && (tp.d.length > 0 || tp.a.length > 0) && (
+              <div className="list" style={{ marginTop: 6 }}>
+                {tp.d.map((u) => (
+                  <div className="item" key={`d${u.gr}${u.name}`}><div className="t"><b>{String(u.name)}</b><span><SideChip side="doyse" /> {grName(String(u.gr))}</span></div>
+                    <Acts list={[{ side: "doyse", a: "sub.grant", label: "Premium berish", kind: "p", title: `${u.name}: DOYSE Premium`, form: { gr: String(u.gr), name: String(u.name), pk: u.pk ? String(u.pk) : undefined }, danger: XAVF.pul,
+                      fields: [{ k: "days", label: "Muddat", type: "select", options: KUN }, { k: "note", label: "Izoh", hint: "masalan: musobaqa g'olibi", opt: true }], after: { premium: "+{days}", izoh: "{note}", talaba: "botda xabar oladi" } }]} /></div>
+                ))}
+                {tp.a.map((u) => (
+                  <div className="item" key={`a${u.id}`}><div className="t"><b>{String(u.full_name ?? "—")}</b><span><SideChip side="aplus" /> {u.telegram_username ? `@${u.telegram_username}` : "A+ talabasi"}</span></div>
+                    <Acts list={[{ side: "aplus", a: "grantPremium", label: "Premium berish", kind: "p", title: `${u.full_name}: A+ Premium`, form: { user: String(u.id), unit: "kun" }, danger: XAVF.pul,
+                      fields: [{ k: "amount", label: "Muddat", type: "select", options: KUN }], after: { premium: "+{amount}", talaba: "botda xabar oladi" } }]} /></div>
+                ))}
+              </div>
+            )}
+          </section>
+          <section className="card">
+            <div className="hd"><h2>To&apos;lovlar · {DAVR[davr][0].toLowerCase()}</h2><span className="chip">{davrList.length} ta</span></div>
+            <PayFeed rows={davrList.slice(0, 12)} empty="Bu davrda to'lov yo'q." />
+            {davrList.length > 12 && <p className="sub">Yana {davrList.length - 12} ta — «Tasdiqlangan» bo&apos;limida.</p>}
+          </section>
+        </div>
+      </div>
+      <h2>Cheklar va to&apos;lovlar ro&apos;yxati</h2>
       {(d.err.doyse || d.err.aplus) && <p className="warn">{[d.err.doyse && `DOYSE: ${d.err.doyse}`, d.err.aplus && `A+: ${d.err.aplus}`].filter(Boolean).join(" · ")}</p>}
 
       <section className="card">
