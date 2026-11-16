@@ -41,13 +41,13 @@
   if(/^(j|pair)_[A-Za-z0-9]{4,16}$/.test(sp))return {k:'sp',sp};
   return null};
  /* To‘lov oynasi tariflari (16.11 qarori 7): narx faqat serverdan (sub.status plans, m6.tier vip) — narxsiz tarif chiqmaydi.
-    Yillik tejami — oylik × 12 ga nisbatan; tejam bo‘lsa «tavsiya». VIP foydalanuvchiga faqat VIP (uzaytirish). */
+    «Tavsiya» — VIP (egasi 16.11). Yillik faqat aksiyada (reja yr_on=1) keladi, tejami oylik × 12 ga nisbatan. VIP foydalanuvchiga faqat VIP (uzaytirish). */
  G.m6plans=(P,T,t)=>{const pl=k=>((P&&P.plans)||[]).find(x=>x.k===k&&+x.price>0),m=pl('m'),y=pl('y'),v=T&&T.vip&&+T.vip.price>0?T.vip:null,L=[];
   if(t!=='vip'){
    const save=y&&m?Math.round((1-y.price/(m.price*12))*100):0;
-   if(y)L.push({k:'y',price:+y.price,days:+y.days||365,pm:+y.perMonth||0,t:'Yillik Premium',who:'Butun o‘quv yili — imtihon va sertifikatga tayyorlanuvchilar uchun',save,rec:save>0?1:0});
+   if(y)L.push({k:'y',price:+y.price,days:+y.days||365,pm:+y.perMonth||0,t:'Yillik Premium',who:'Butun o‘quv yili — imtihon va sertifikatga tayyorlanuvchilar uchun',save});
    if(m)L.push({k:'m',price:+m.price,days:+m.days||30,t:'Oylik Premium',who:'Bir oy sinab ko‘rish yoki bitta sessiyaga tayyorlanish uchun'});}
-  if(v)L.push({k:'vip',price:+v.price,days:+v.days||30,t:'VIP',who:'Eng ko‘p mashq qiluvchilar uchun — mavzudagi hamma savol bir urinishda'});
+  if(v)L.push({k:'vip',price:+v.price,days:+v.days||30,t:'VIP',who:'Eng ko‘p mashq qiluvchilar uchun — mavzudagi hamma savol bir urinishda',rec:1});
   return L};
 })(typeof globalThis!=='undefined'?globalThis:window);
 
@@ -506,7 +506,7 @@ function payDraw(keep){const L=m6plans(S.sub,S.T,tier());
  if(!L.some(p=>p.k===PSEL))PSEL=((pro()&&L.find(p=>p.k==='vip'))||L.find(p=>p.rec)||L[0]).k;   // Premium foydalanuvchiga — VIP tanlanganconst p=L.find(x=>x.k===PSEL),isV=p.k==='vip';
  const h='<div class="dk2 pay"><div class="row"><span class="gi" aria-hidden="true">'+ic(isV?'crown':'star')+'</span><div class="tx"><h2 class="gold" id="k-payT">'+(isV?'DOYSE VIP':'DOYSE Premium')+'</h2>'+(PWHY?'<span class="sm">'+E(PWHY)+'</span>':'')+'</div><button type="button" class="k-x" data-a="close" aria-label="Yopish">×</button></div>'+
  (isV?['Mavzudagi hamma savol bir urinishda — cheklovsiz','Premium’dagi hamma imkoniyat']:['Cheksiz mavzu mashqi, '+proN()+' tagacha savol','Aqlli mashq, Diagnostika va «O‘zingiz uchun dars»']).map(t=>'<div class="row bn">'+ic('check')+'<div class="tx">'+t+'</div></div>').join('')+
- '<div class="plans" role="radiogroup" aria-label="Tarif">'+L.map(x=>'<button type="button" class="plan" role="radio" aria-checked="'+(x.k===PSEL)+'" data-a="psel" data-k="'+x.k+'"><span class="pt"><b>'+x.t+'</b>'+(x.rec?'<span class="rec">Tavsiya · −'+x.save+'%</span>':'')+'</span><span class="pp"><b>'+fmt(x.price)+'</b> so‘m / '+(x.days>=365?'yil':x.days+' kun')+(x.pm?' · oyiga ≈ '+fmt(x.pm):'')+'</span><small>'+x.who+'</small></button>').join('')+'</div>'+
+ '<div class="plans" role="radiogroup" aria-label="Tarif">'+L.map(x=>'<button type="button" class="plan" role="radio" aria-checked="'+(x.k===PSEL)+'" data-a="psel" data-k="'+x.k+'"><span class="pt"><b>'+x.t+'</b>'+((x.rec?'<span class="rec">Tavsiya</span>':'')+(x.save>0?'<span class="rec">−'+x.save+'%</span>':''))+'</span><span class="pp"><b>'+fmt(x.price)+'</b> so‘m / '+(x.days>=365?'yil':x.days+' kun')+(x.pm?' · oyiga ≈ '+fmt(x.pm):'')+'</span><small>'+x.who+'</small></button>').join('')+'</div>'+
  '<button type="button" class="btn yl" data-a="paygo" data-k="'+p.k+'">'+(isV&&vip()?'VIP ni uzaytirish':p.t)+' — '+fmt(p.price)+' so‘m</button>'+
  '<span class="err" id="k-payE" hidden role="alert"></span><span class="sm">'+ic('check')+' Pul avtomatik yechilmaydi: muddat tugagach o‘zingiz uzaytirasiz. To‘lov Payme orqali.</span><button type="button" class="btn dkb sm2" data-a="close">Hozir emas</button></div>';
  const sh=keep&&R.querySelector('.dim .sh');if(sh){sh.innerHTML=h;const f=sh.querySelector('[aria-checked="true"]');f&&f.focus({preventScroll:true});return}

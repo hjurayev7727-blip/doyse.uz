@@ -122,7 +122,8 @@ for (const [a, b] of M6P) {
   const P = { ok: 1, plans: [{ k: 'm', price: 19000, days: 30 }, { k: 'y', price: 99000, days: 365, perMonth: 8137 }] }, T = { vip: { price: 49000, days: 30 } };
   const L = JSON.parse(JSON.stringify(ctx.m6plans(P, T, 'free')));
   assert.deepEqual(L.map(x => [x.k, x.price]), [['y', 99000], ['m', 19000], ['vip', 49000]]);
-  assert.equal(L[0].save, Math.round((1 - 99000 / (19000 * 12)) * 100)); assert.equal(L[0].rec, 1);
+  assert.equal(L[0].save, Math.round((1 - 99000 / (19000 * 12)) * 100)); assert.equal(L[0].rec, undefined); assert.equal(L.find(x => x.k === 'vip').rec, 1, 'tavsiya — VIP (egasi 16.11)');
+  assert.equal(ctx.m6plans({ ok: 1, plans: [{ k: 'm', price: 19000, days: 30 }] }, T, 'free').map(x => x.k).join(), 'm,vip', 'yillik faqat aksiyada (yr_on=0 da server yubormaydi)');
   assert.ok(L.every(x => x.who), 'har tarifda «kim uchun» satri');
   assert.equal(ctx.m6plans(P, T, 'vip').map(x => x.k).join(), 'vip', 'VIP ga faqat VIP');
   assert.equal(ctx.m6plans({ plans: [{ k: 'm', price: 0 }] }, {}, 'free').length, 0, 'narxsiz tarif chiqmasin');

@@ -21,7 +21,8 @@ const DAY = 864e5;
 // v16 (05.10 poll #3): jamoa chegirmasi (−25%, jamoadan 4 kishi Premium/buyurtma)
 // v34 (14.10 poll #5–8): semestr (49 000 / 120 kun) yopildi → yillik 99 000 / 365 kun; Stars — oylik nisbatida
 export const PLAN_DEF = { price: 19000, days: 30, stars: 100, trial: 3, manual: '', click: 1, payme: 1, stars_on: 1, manual_on: 1,
-  yr_price: 99000, yr_days: 365, yr_on: 1, team_pct: 25, team_min: 4,
+  // 16.11 (egasi): yillik tarif doimiy turmaydi — faqat aksiyada admin «Yillik tarif yoqilgan» = 1 qiladi
+  yr_price: 99000, yr_days: 365, yr_on: 0, team_pct: 25, team_min: 4,
   // 11.11.2026 aksiyasi: ikkala tarifga −49%, 23:59 (Toshkent) da o'zi o'chadi; keyingi aksiya — plan.set orqali
   sale_pct: 49, sale_until: Date.parse('2026-11-11T23:59:59+05:00'),
   // 16.11 (Mini App v6, MINI6-REJA): VIP — 49 000 so'm / 30 kun, Payme; Premiumni o'z ichiga oladi (extPrem: ust_<tg>.vip_until / vip_<tg>.until).
