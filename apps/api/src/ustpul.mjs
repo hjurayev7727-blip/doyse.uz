@@ -1,5 +1,5 @@
 // doyse.uz — ochiq platforma, 5-bosqich (14-poll 8, 10–12): VIP sotuvi va ustoz ulushi.
-// VIP — 49 000 so'm/oy, mavjud qo'lda to'lov oqimi (pay: id «V…», gr 'vip', pk 'tg:<tg>', days 0, note 'vip:30'); admin ✅ → vipPaid → ust_<tg>.vip_until.
+// VIP — narxi ulush.mjs VIP.narx (16.11: 49 990 so'm/oy), mavjud qo'lda to'lov oqimi (pay: id «V…», gr 'vip', pk 'tg:<tg>', days 0, note 'vip:30'); admin ✅ → vipPaid → ust_<tg>.vip_until.
 // Ulush — Premium to'lovi tasdiqlanganda talabani birinchi olib kelgan ustozga (ref_<tg>) 20%: D1 ustpul (har buyurtma — bitta qator); oyiga bir marta admin «to'landi» qiladi.
 import { who } from './sayt.mjs';
 import { rl } from './sayt4.mjs';

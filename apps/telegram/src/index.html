@@ -502,7 +502,8 @@ function toast(t){try{console.log(t)}catch(e){}}function yFu(){return 0}
  const x=sp.match(/^(r|hub|duel|cert|dip|paid)_([A-Za-z0-9_]+)$/);if(x&&x[1]==='dip'){location.replace('diploma?d='+x[2]+location.hash);return}
  // v33 (S2): doska QR oddiy kamera bilan skanerlangan — ustoz paneliga (panel dk.pair qiladi); panel talabani qaytarsa — sikl bo'lmasin
  if(/^dk_/.test(sp)&&!sessionStorage.getItem('dyDk')){sessionStorage.setItem('dyDk','1');location.replace('panel?dk='+sp.slice(3)+location.hash);return}
- if(x)q.set({r:'room',hub:'hub',duel:'duel',cert:'cert',paid:'paid'}[x[1]],x[2]);   // paid_<id> — Payme’dan qaytishif(sp==='pay'||sp==='prem')q.set('prem','1');
+ if(x)q.set({r:'room',hub:'hub',duel:'duel',cert:'cert',paid:'paid'}[x[1]],x[2]);   // paid_<id> — Payme’dan qaytish
+ if(sp==='pay'||sp==='prem')q.set('prem','1');
  q.set('sp',sp);history.replaceState(null,'',location.pathname+'?'+q.toString()+location.hash)}catch(e){}})();
 /* ================= holat ================= */
 // v22: «Talaba ko'zi bilan» (admin/ustoz paneldan): alohida xotira (dyko_), natija serverga yozilmaydi, jonli seminarga qo'shilmaydi

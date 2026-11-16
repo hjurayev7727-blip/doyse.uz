@@ -15,6 +15,7 @@ run kb.unit.mjs node --import ./test/_cfstub.mjs test/kb.unit.mjs
 run dars.unit.mjs node --import ./test/_cfstub.mjs test/dars.unit.mjs   # 14.11: Ustoz studiyasi — ssenariy tozalash, sinf xonasi, signallar
 run taqdim.unit.mjs node --import ./test/_cfstub.mjs test/taqdim.unit.mjs   # 15.11: interaktiv taqdimot va yangi javob turlari
 run yengil.unit.mjs node --import ./test/_cfstub.mjs test/yengil.unit.mjs   # 15.11: yengilliklar va video savollar
+run narx16.unit.mjs node test/narx16.unit.mjs   # 16.11: «Bugungi narx» taymeri va chizilgan narx (sayt)
 run pay.unit.mjs node --import ./test/_cfstub.mjs test/pay.unit.mjs   # 16.11 audit: to'lov — Payme/Click/Stars/qo'lda, atomarlik, grace, taklif, VIP
 run audit.unit.mjs node --import ./test/_cfstub.mjs test/audit.unit.mjs   # 16.11 audit: safeEq, kvUpdate poygasi, kv muddatlari, sessiya xeshi, snapshot
 run apbridge.unit.mjs node --import ./test/_cfstub.mjs test/apbridge.unit.mjs   # 16.11: A+ → DOYSE hamyon ko'prigi

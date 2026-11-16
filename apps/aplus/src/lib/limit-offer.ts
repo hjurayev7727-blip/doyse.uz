@@ -2,10 +2,12 @@ import "server-only";
 import { esc } from "@/lib/bot/api";
 import { notifyUser } from "@/lib/bot/server";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
+import { doyseNarx } from "@/lib/cached";
+import { narxQatorlar } from "@/lib/bugungi-narx";
 
 /**
  * Bepul limitga birinchi marta yetgan foydalanuvchiga bir martalik shaxsiy taklif:
- * 24 soatlik −20% (Premium) — boshqa faol chegirmasi bo'lmasa. 08.10 qarori.
+ * 24 soatlik −20% (Premium) — boshqa faol chegirmasi bo'lmasa. 08.10 qarori. 16.11 dan xabar matnida DOYSE narxlari.
  */
 export async function limitOffer(userId: string, usedToday: number): Promise<void> {
   const admin = createSupabaseAdmin();
@@ -17,15 +19,10 @@ export async function limitOffer(userId: string, usedToday: number): Promise<voi
   if (!hasDiscount) {
     await admin.from("profiles").update({ discount_code: "LIMIT20", discount_pct: 20, discount_scope: "premium", discount_until: until.toISOString() }).eq("id", userId);
   }
-  const { data: plans } = await admin.from("plans").select("title, price_uzs").eq("is_active", true).is("offer_until", null).order("sort")
-    .returns<{ title: string; price_uzs: number }[]>();
-  const sum = (n: number) => new Intl.NumberFormat("ru-RU").format(n).replace(/ /g, " ");
-  const lines = (plans ?? []).map((pl) => hasDiscount
-    ? `💎 ${esc(pl.title.split(" (")[0])} — <b>${sum(pl.price_uzs)} so‘m</b>`
-    : `💎 ${esc(pl.title.split(" (")[0])} — <b>${sum(Math.round((pl.price_uzs * 0.8) / 1000) * 1000)} so‘m</b> (<s>${sum(pl.price_uzs)}</s>)`).join("\n");
+  // 16.11 (9-poll): A+ tariflari ko'rinmaydi — xabarda DOYSE «bugungi narx» (LIMIT20 chegirmasi eski A+ to'lov oqimi uchun yoziladi)
   const name = esc(p.full_name.split(" ")[0] || "do‘st");
   await notifyUser(userId,
     `📚 ${name}, bugun <b>${usedToday} ta savol</b> yechdingiz — zo‘r sur’at!\nBugungi bepul savollar tugadi — ertaga yana ochiladi.\n\n` +
-    (hasDiscount ? `Premium bilan to‘xtamasdan davom eting:\n${lines}` : `🎁 Faqat siz uchun, 24 soat — <b>−20%</b>:\n${lines}\n\nMuddat o‘tgach narx odatiy holiga qaytadi.`),
+    `Premium bilan to‘xtamasdan davom eting:\n${narxQatorlar(await doyseNarx())}`,
     { text: "💎 Premium", path: "/app/premium" });
 }

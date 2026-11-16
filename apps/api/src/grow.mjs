@@ -11,7 +11,7 @@ import { enqueue } from './outbox.mjs';
 import { akRejectNote } from './akkurs.mjs';
 import { vipRejectNote } from './ustpul.mjs';
 import { tgApi } from './outbox.mjs';
-import { planOf, premiumOf, priceFor, manualText, manualOrder, fmtSum, OFFER_PRICE, OFFER_MS, offerOf, offerGive, salePrice, orderGet, orderPaid, orderCancel, planChoice, planPick, ttx, teamPrice, EARLY_BONUS, paymeOn, starsOn, onlineOrder } from './premium.mjs';
+import { planOf, premiumOf, priceFor, manualText, manualOrder, fmtSum, OFFER_PRICE, OFFER_MS, priceTag, offerOf, offerGive, salePrice, orderGet, orderPaid, orderCancel, planChoice, planPick, ttx, teamPrice, EARLY_BONUS, paymeOn, starsOn, onlineOrder } from './premium.mjs';
 
 const DAY = 864e5, HOUR = 3600e3;
 const appUrl = env => miniUrl(env, '?prem=1');
@@ -88,7 +88,7 @@ export async function growHourly(S, force = false, camp = false) {
   for (const x of a) {
     if (await freeGr(x.gr)) continue;
     if (await marked(S, 'gn_d1_' + x.pk) || !(await capTake(S, x.tg, 'norm')) || !(await mark(S, 'gn_d1_' + x.pk))) continue;   // v32: avval limit, keyin belgi
-    out.push(msg(x.tg, t(x.lang, 'trial1d', { n: first(x.name), p: fmtSum(plan.price), d: plan.days }), payKb(env, x.lang, plan.price, plan))); stat.d1++;
+    out.push(msg(x.tg, t(x.lang, 'trial1d', { n: first(x.name), pt: priceTag(x.lang, plan.price, plan.was), d: plan.days }), payKb(env, x.lang, plan.price, plan))); stat.d1++;
   }
   // 2) sinov tugadi → 24 soatlik taklif
   const { results: b } = await S.db.prepare(`SELECT s.pk, u.tg, u.lang, u.name, u.gr ${base} AND s.until <= ?1 AND s.until > ?2`).bind(n, n - 3 * DAY).all();
@@ -134,7 +134,7 @@ export async function growHourly(S, force = false, camp = false) {
     const wk = Math.floor(n / (7 * DAY));
     if (await marked(S, 'gn_st_' + wk + '_' + x.pk) || !(await capTake(S, x.tg, 'norm')) || !(await mark(S, 'gn_st_' + wk + '_' + x.pk))) continue;   // v32: avval limit, keyin belgi
     const pr = await priceFor(S, plan, x.pk);
-    out.push(msg(x.tg, t(x.lang, 'starsNudge', { p: fmtSum(pr.price) }), payKb(env, x.lang, pr.price, plan))); stat.stars++;
+    out.push(msg(x.tg, t(x.lang, 'starsNudge', { pt: priceTag(x.lang, pr.price, pr.k === 'm' && pr.price === plan.price ? plan.was : 0) }), payKb(env, x.lang, pr.price, plan))); stat.stars++;
   }
   // 3b) v30 (A+ dan): to'lovni boshlab 24 soatda tugatmaganlarga bir martalik −10% (24 soat); boshqa faol chegirma bo'lsa — yuborilmaydi
   const { results: c10 } = await S.db.prepare(`SELECT p.pk, MAX(p.ts) ts, u.tg, u.lang, u.gr, u.name FROM pay p JOIN tgu u ON u.pk = p.pk AND u.blocked = 0
@@ -243,7 +243,8 @@ export async function payCardMsg(S, u, k) {
   if (ps?.credit) extra += '\n' + GX(L, 'crLine', { d: ps.creditDays, c: fmtSum(ps.credit) });
   const head = pr.k === 'y' ? GX(L, 'semHead', { d: pr.days }) + '\n' : '';
   // t() parametrlarni HTML-escape qiladi — Payme qatori (o'z <b> bilan) sarlavhadan keyin alohida qo'yiladi
-  const pc = t(L, 'payCard', { p: fmtSum(pr.price), d: pr.days, m: pmOn && cardOn ? GX(L, 'cardAlt') + '\n' + m : m }), cut = pc.indexOf('\n\n');
+  // 16.11: chizilgan odatiy narx — faqat oylik standart narxda (taklif/jamoa/aksiya narxining o'z muddati bor)
+  const pc = t(L, 'payCard', { pt: priceTag(L, pr.price, pr.k === 'm' && pr.price === plan.price ? plan.was : 0), d: pr.days, m: pmOn && cardOn ? GX(L, 'cardAlt') + '\n' + m : m }), cut = pc.indexOf('\n\n');
   const body = !pmOn ? pc : (cut < 0 ? pc : pc.slice(0, cut)) + '\n\n' + GX(L, 'pmLine') + (cardOn && cut >= 0 ? pc.slice(cut) : '');
   const text = head + body + till + extra + (cardOn ? '\n\n' + t(L, 'paySendReceipt') : '') + (pr.until ? '\n' + t(L, 'payOfferTill') : '');
   const bot = env.BOT_USERNAME || 'doyse_uz_bot';

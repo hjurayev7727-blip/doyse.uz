@@ -41,14 +41,18 @@
   if(/^(j|pair)_[A-Za-z0-9]{4,16}$/.test(sp))return {k:'sp',sp};
   return null};
  /* To‘lov oynasi tariflari (16.11 qarori 7): narx faqat serverdan (sub.status plans, m6.tier vip) — narxsiz tarif chiqmaydi.
-    «Tavsiya» — VIP (egasi 16.11). Yillik faqat aksiyada (reja yr_on=1) keladi, tejami oylik × 12 ga nisbatan. VIP foydalanuvchiga faqat VIP (uzaytirish). */
- G.m6plans=(P,T,t)=>{const pl=k=>((P&&P.plans)||[]).find(x=>x.k===k&&+x.price>0),m=pl('m'),y=pl('y'),v=T&&T.vip&&+T.vip.price>0?T.vip:null,L=[];
+    «Tavsiya» — VIP (egasi 16.11). Yillik faqat aksiyada (reja yr_on=1) keladi, tejami oylik × 12 ga nisbatan. VIP foydalanuvchiga faqat VIP (uzaytirish).
+    «Bugungi narx» (16.11, NARX-SPEC): was — odatiy (chizilgan) narx serverdan; was yo‘q/0 yoki narxdan katta emas — chizilgan narx, foiz va muhr yo‘q. off — chegirma foizi. */
+ G.m6plans=(P,T,t)=>{const pl=k=>((P&&P.plans)||[]).find(x=>x.k===k&&+x.price>0),m=pl('m'),y=pl('y'),v=T&&T.vip&&+T.vip.price>0?T.vip:null,L=[],
+   was=(x,pr)=>+x.was>pr?+x.was:0,off=(pr,w)=>w?Math.round((1-pr/w)*100):0;
   if(t!=='vip'){
    const save=y&&m?Math.round((1-y.price/(m.price*12))*100):0;
-   if(y)L.push({k:'y',price:+y.price,days:+y.days||365,pm:+y.perMonth||0,t:'Yillik Premium',who:'Butun o‘quv yili — imtihon va sertifikatga tayyorlanuvchilar uchun',save});
-   if(m)L.push({k:'m',price:+m.price,days:+m.days||30,t:'Oylik Premium',who:'Bir oy sinab ko‘rish yoki bitta sessiyaga tayyorlanish uchun'});}
-  if(v)L.push({k:'vip',price:+v.price,days:+v.days||30,t:'VIP',who:'Eng ko‘p mashq qiluvchilar uchun — mavzudagi hamma savol bir urinishda',rec:1});
+   if(y){const w=was(y,+y.price);L.push({k:'y',price:+y.price,days:+y.days||365,pm:+y.perMonth||0,t:'Yillik Premium',who:'Butun o‘quv yili — imtihon va sertifikatga tayyorlanuvchilar uchun',save,was:w,off:w?off(+y.price,w):save})}
+   if(m){const w=was(m,+m.price);L.push({k:'m',price:+m.price,days:+m.days||30,t:'Oylik Premium',who:'Bir oy sinab ko‘rish yoki bitta sessiyaga tayyorlanish uchun',was:w,off:off(+m.price,w)})}}
+  if(v){const w=was(v,+v.price);L.push({k:'vip',price:+v.price,days:+v.days||30,t:'VIP',who:'Eng ko‘p mashq qiluvchilar uchun — mavzudagi hamma savol bir urinishda',rec:1,was:w,off:off(+v.price,w)})}
   return L};
+ /* Taymer: Toshkent (UTC+5, yozgi vaqt yo‘q) bo‘yicha bugungi 23:59:59 gacha qolgan vaqt «HH:MM:SS»; 23:59:59 dan keyin — yangi kun, yana 23:59:59 */
+ G.m6left=now=>{const s=86399-(Math.floor(now/1e3)+18e3)%86400;return [s/3600|0,s/60%60|0,s%60].map(n=>String(n).padStart(2,'0')).join(':')};
 })(typeof globalThis!=='undefined'?globalThis:window);
 
 if(typeof document!=='undefined')(function(){
@@ -500,15 +504,30 @@ async function paySheet(why){if(KOM())return toast(ERRT.ko);PWHY=why||'';
   if(!(r&&r.ok))return sheet(shh('crown','y','Tariflar','')+'<span class="err" role="alert">'+E(errT(r))+'</span><button type="button" class="btn yl" data-a="pay">Qayta urinish</button><button type="button" class="btn wh" data-a="close">Yopish</button>');
   S.sub=r}
  payDraw()}
-// narxlar faqat serverdan (sub.status tariflari, m6.tier vip); narxi kelmagan tarif ko‘rsatilmaydi
+// narxlar faqat serverdan (sub.status tariflari, m6.tier vip); narxi kelmagan tarif ko‘rsatilmaydi.
+// «Sud muhri va hujjat» (16.11, NARX-SPEC 5): har tarif — bir xil tuzilishdagi hujjat varag‘i; odatiy narx kelganda — chizilgan narx, foiz, «BUGUNGI NARX» muhri, ustida taymer, ostida izoh
+let PT=0;
+const plan=x=>'<button type="button" class="plan'+(x.rec?' rec':'')+'" role="radio" aria-checked="'+(x.k===PSEL)+'" data-a="psel" data-k="'+x.k+'">'+
+ (x.rec?'<span class="rib">Tavsiya etamiz</span>':'')+
+ '<span class="pn"><i class="rd" aria-hidden="true"></i>'+x.t+'</span>'+
+ (x.was?'<span class="pw"><s>'+fmt(x.was)+' so‘m</s> <span>odatiy narx</span></span>':'')+
+ '<span class="pp"><b>'+fmt(x.price)+'</b> so‘m / '+(x.days>=365?'yil':x.days+' kun')+(x.pm?' · oyiga ≈ '+fmt(x.pm):'')+(x.off>0?' <span class="off">−'+x.off+'%</span>':'')+'</span>'+
+ (x.was?'<span class="pseal" aria-hidden="true"><span>Bugungi</span><span>narx</span></span>':'')+
+ '<small>'+x.who+'</small></button>';
 function payDraw(keep){const L=m6plans(S.sub,S.T,tier());
  if(!L.length)return sheet(shh('crown','y','Tariflar','')+'<span class="err" role="alert">Tarif narxlari yuklanmadi — birozdan keyin qayta oching.</span><button type="button" class="btn wh" data-a="close">Yopish</button>');
- if(!L.some(p=>p.k===PSEL))PSEL=((pro()&&L.find(p=>p.k==='vip'))||L.find(p=>p.rec)||L[0]).k;   // Premium foydalanuvchiga — VIP tanlanganconst p=L.find(x=>x.k===PSEL),isV=p.k==='vip';
+ if(!L.some(p=>p.k===PSEL))PSEL=((pro()&&L.find(p=>p.k==='vip'))||L.find(p=>p.rec)||L[0]).k;   // sukut — VIP (Tavsiya etamiz)
+ const p=L.find(x=>x.k===PSEL),isV=p.k==='vip',aks=L.some(x=>x.was);
  const h='<div class="dk2 pay"><div class="row"><span class="gi" aria-hidden="true">'+ic(isV?'crown':'star')+'</span><div class="tx"><h2 class="gold" id="k-payT">'+(isV?'DOYSE VIP':'DOYSE Premium')+'</h2>'+(PWHY?'<span class="sm">'+E(PWHY)+'</span>':'')+'</div><button type="button" class="k-x" data-a="close" aria-label="Yopish">×</button></div>'+
  (isV?['Mavzudagi hamma savol bir urinishda — cheklovsiz','Premium’dagi hamma imkoniyat']:['Cheksiz mavzu mashqi, '+proN()+' tagacha savol','Aqlli mashq, Diagnostika va «O‘zingiz uchun dars»']).map(t=>'<div class="row bn">'+ic('check')+'<div class="tx">'+t+'</div></div>').join('')+
- '<div class="plans" role="radiogroup" aria-label="Tarif">'+L.map(x=>'<button type="button" class="plan" role="radio" aria-checked="'+(x.k===PSEL)+'" data-a="psel" data-k="'+x.k+'"><span class="pt"><b>'+x.t+'</b>'+((x.rec?'<span class="rec">Tavsiya</span>':'')+(x.save>0?'<span class="rec">−'+x.save+'%</span>':''))+'</span><span class="pp"><b>'+fmt(x.price)+'</b> so‘m / '+(x.days>=365?'yil':x.days+' kun')+(x.pm?' · oyiga ≈ '+fmt(x.pm):'')+'</span><small>'+x.who+'</small></button>').join('')+'</div>'+
+ (aks?'<div class="tmr" role="timer">Bugungi narx · tugashiga <b id="k-tmr">'+m6left(Date.now())+'</b></div>':'')+
+ '<div class="plans" role="radiogroup" aria-label="Tarif">'+L.map(plan).join('')+'</div>'+
+ (aks?'<span class="sm lgl">Odatiy narx — kurs va material qiymati asosida belgilangan. Bugungi narx Toshkent vaqti bilan 23:59 gacha amal qiladi.</span>':'')+
  '<button type="button" class="btn yl" data-a="paygo" data-k="'+p.k+'">'+(isV&&vip()?'VIP ni uzaytirish':p.t)+' — '+fmt(p.price)+' so‘m</button>'+
  '<span class="err" id="k-payE" hidden role="alert"></span><span class="sm">'+ic('check')+' Pul avtomatik yechilmaydi: muddat tugagach o‘zingiz uzaytirasiz. To‘lov Payme orqali.</span><button type="button" class="btn dkb sm2" data-a="close">Hozir emas</button></div>';
+ clearInterval(PT);
+ // oyna yopilsa yoki boshqa oyna ochilsa #k-tmr yo‘qoladi — interval o‘zi to‘xtaydi
+ if(aks)PT=setInterval(()=>{const e=R.querySelector('#k-tmr');if(!e)return clearInterval(PT);e.textContent=m6left(Date.now())},1000);
  const sh=keep&&R.querySelector('.dim .sh');if(sh){sh.innerHTML=h;const f=sh.querySelector('[aria-checked="true"]');f&&f.focus({preventScroll:true});return}
  sheet(h);const d=R.querySelector('.dim .sh');d&&d.setAttribute('aria-labelledby','k-payT')}
 let payWatch=null;

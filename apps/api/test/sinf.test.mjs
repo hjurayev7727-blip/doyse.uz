@@ -22,7 +22,7 @@ for (const c of r.cls || []) if (c.on) await api({ a: 'web.cls.set', token: T.us
 r = await api({ a: 'web.cls.new', token: T.ust, nom: 'Jinoyat 1-guruh', fan: 'jh', ochiq: 1 }); ok(r.ok && r.cls.kod.length === 6, 'sinf 1', r);
 const c1 = r.cls;
 // 4-bosqich: katalog va ustoz sahifasi (kirishsiz)
-r = await api({ a: 'web.ust.me', token: T.ust }); const ukod = r.ust?.kod; ok(ukod?.length === 6 && r.pul && r.vipn?.narx === 49000, 'ust.me: kod, ulush, VIP narxi', r);
+r = await api({ a: 'web.ust.me', token: T.ust }); const ukod = r.ust?.kod; ok(ukod?.length === 6 && r.pul && r.vipn?.narx === 49990, 'ust.me: kod, ulush, VIP narxi', r);
 r = await api({ a: 'web.ust.set', token: T.ust, ochiq: 1 }); ok(r.ok && r.ust.ochiq === 1, 'sahifa ochiq', r);
 r = await api({ a: 'web.ust.list' }); ok(r.list?.some(u => u.kod === ukod && u.cls.some(c => c.kod === c1.kod)), 'katalogda ustoz va ochiq sinf', r);
 r = await api({ a: 'web.ust.page', kod: ukod }); ok(r.ok && r.ism && r.cls.some(c => c.kod === c1.kod), 'ustoz sahifasi', r);
@@ -74,7 +74,7 @@ await A({ a: 'ust.vip', tg: 9101, days: 0 });
 const plan0 = (await A({ a: 'plan.get' })).plan;
 await A({ a: 'plan.set', plan: { manual: plan0?.manual || '8600 0000 0000 0000 — Sinov', manual_on: 1 } });
 r = await api({ a: 'web.vip.buy', token: T.tal }); ok(r.ok && r.id?.startsWith('V'), 'VIP hammaga — talaba ham oladi (12.11 28-poll)', r);
-r = await api({ a: 'web.vip.buy', token: T.ust, note: 'sinov' }); ok(r.ok && r.id?.startsWith('V') && r.amount === 49000, 'VIP buyurtma', r);
+r = await api({ a: 'web.vip.buy', token: T.ust, note: 'sinov' }); ok(r.ok && r.id?.startsWith('V') && r.amount === 49990, 'VIP buyurtma', r);
 const vid = r.id;
 r = await api({ a: 'web.vip.buy', token: T.ust }); ok(r.dup && r.id === vid, 'takror VIP so\'rovi — o\'sha buyurtma', r);
 r = await A({ a: 'pay.approve', id: vid, ok: 1 }); ok(r.ok && r.status === 'paid' && r.vip_until > Date.now() + 29 * 864e5, 'admin ✅ → VIP 30 kun', r);

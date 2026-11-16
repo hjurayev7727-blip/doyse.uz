@@ -10,7 +10,7 @@ import { ActCard, Card, Head, KvCard, ListCard, read, rowsOf, Tabs, tab, type R 
 const T: [string, string][] = [["tariflar", "Tariflar va to'lov"], ["promo", "Promo-kodlar"], ["bot", "Bot va webhook"], ["matnlar", "Matnlar"]];
 const s = (v: unknown) => String(v ?? "");
 const PLAN: [string, string, string?][] = [
-  ["price", "Oylik narx (so'm)"], ["days", "Oylik muddat (kun)"], ["yr_price", "Yillik narx (so'm)"], ["yr_days", "Yillik muddat (kun)"], ["yr_on", "Yillik tarif yoqilgan", "1 / 0"],
+  ["price", "Oylik narx (so'm)"], ["was", "Premium odatiy narxi (chizilgan), so'm", "0 — ko'rsatilmaydi"], ["vip_was", "VIP odatiy narxi (chizilgan), so'm", "0 — ko'rsatilmaydi"], ["days", "Oylik muddat (kun)"], ["yr_price", "Yillik narx (so'm)"], ["yr_days", "Yillik muddat (kun)"], ["yr_on", "Yillik tarif yoqilgan", "1 / 0"],
   ["trial", "Sinov muddati (kun)"], ["stars", "Telegram Stars narxi"], ["sale_pct", "Chegirma (%)"], ["sale_until", "Chegirma tugashi", "ms, 0 — yo'q"],
   ["payme", "Payme", "1 / 0"], ["click", "Click", "1 / 0"], ["manual_on", "Karta orqali (chek)", "1 / 0"], ["stars_on", "Stars", "1 / 0"], ["manual", "Karta to'lovi matni"],
 ];

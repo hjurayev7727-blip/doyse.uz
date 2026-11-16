@@ -41,7 +41,7 @@ let pass = 0; const bad = [];
 const ok = (c, m) => (c ? pass++ : bad.push(m));
 
 // --- VIP: PLAN_DEF va premiumOf ---
-ok(PLAN_DEF.vip_price === 49000 && PLAN_DEF.vip_days === 30, 'PLAN_DEF: vip 49 000 / 30 kun');
+ok(PLAN_DEF.vip_price === 49990 && PLAN_DEF.vip_days === 30, 'PLAN_DEF: vip 49 990 / 30 kun');
 const F = await user(9001, 'Karimov Ali'), P = await user(9002, 'Valiyev Bek'), V = await user(9003, 'Toshev Sardor');
 D.prepare("INSERT INTO sub (pk, until, trial, src, ts) VALUES (?, ?, 0, 'payme', ?)").run(P.pk, Date.now() + 10 * DAY, Date.now());
 put('vip_9003', { until: Date.now() + 20 * DAY, oid: 'Vx' });
@@ -50,7 +50,7 @@ ok((await premiumOf(mkS(), 'MEHMON', F.pk)).on === 0, 'bepul → premiumOf.on = 
 const tiers = await Promise.all([F, P, V].map(async u => (await tierOf(mkS(), { pk: u.pk, gr: 'MEHMON' })).tier));
 ok(tiers.join() === 'free,pro,vip', 'tierOf: free/pro/vip — ' + tiers);
 const t3 = await call('m6.tier', { stok: V.stok });
-ok(t3.tier === 'vip' && t3.until > Date.now() && t3.vip.price === 49000 && Array.isArray(t3.owned), 'm6.tier VIP: ' + JSON.stringify(t3));
+ok(t3.tier === 'vip' && t3.until > Date.now() && t3.vip.price === 49990 && t3.vip.was === 300000 && Array.isArray(t3.owned), 'm6.tier VIP: ' + JSON.stringify(t3));
 ok((await call('m6.tier', {})).err === 'auth', 'anonim — auth');
 
 // --- mavzu testi: tarif chegaralari ---

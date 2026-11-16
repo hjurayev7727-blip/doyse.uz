@@ -60,12 +60,17 @@ const FT3=[['Kazuslar',I3.case,'Fakt, masala, yechim, qoida — 3 chuqurlikda. H
  ['Jonli seminar',I3.sem,'Ustoz kodi bilan qo‘shiling, jamoa bo‘lib yeching.','#/dars'],['A+ sertifikat',I3.ap,'Guruh, darslar jadvali, haftalik sinovlar.','#/aplus']];
 function feat3(){return `<section class="sc3">${sh3('To‘liq o‘quv tizimi','Hammasi bir joyda')}<div class="fg3">${FT3.map(([h,i,p,u])=>`<${u?`a href="${u}"`:'div'} class="fe3 rv2${u?'':' soon'}"><span>${ic2(i,22)}</span><b>${h}${u?'':'<em>Tez kunda</em>'}</b><p>${p}</p></${u?'a':'div'}>`).join('')}</div></section>`}
 const MINI_PREM='https://t.me/doyse_uz_bot/app?startapp=prem';   // 4-poll: to'lov — Mini App'dagi mavjud oqim
-const PREM3=()=>STATS.p?.m?`${fmt2(STATS.p.m)} so‘m/oy`:'Narx tez orada';
 // yillikda tejam foizi — oylik ×12 ga nisbatan (server narxlaridan)
 const SAVE3=()=>STATS.p?.m&&STATS.p?.y?Math.round((1-STATS.p.y/(STATS.p.m*12))*100):0;
 const PREMY3=()=>STATS.p?.y?`yoki ${fmt2(STATS.p.y)} so‘m/yil${SAVE3()>0?` — ${SAVE3()}% tejaysiz`:''}`:'';
 // VIP narxi qo'lda yozilmaydi: ustoz sahifasi (web.ust.me vipn) yoki ochiq statistika (STATS.p.v); bo'lmasa 0 — narx va tugma ko'rsatilmaydi
 const VIPN3=()=>US7?.vipn?.narx||STATS.p?.v||0;
+// 16.11 «Bugungi narx»: chizilgan odatiy narx ham serverdan (pubStats p.mw / p.vw); yo'q yoki 0 bo'lsa chizilgan narx, foiz va muhr ko'rsatilmaydi
+const PREMW3=()=>STATS.p?.mw||0;
+const VIPW3=()=>US7?.vipn?.was||STATS.p?.vw||0;
+const OFF3=(n,w)=>n>0&&w>n?Math.round((1-n/w)*100):0;
+// oynalar uchun: «<s>100 000 so‘m</s> 19 990 so‘m»
+const NARX3=(n,w)=>`${OFF3(n,w)?`<s class="ow16" title="Odatiy narx">${fmt2(w)} so‘m</s> `:''}<b>${fmt2(n)} so‘m</b>`;
 let price3=()=>'';   // narxlar bo'limi — st10.js (3 daraja)
 function cta3(){return `<section class="sc3"><div class="cb3 rv2"><div><h2>Bugungi kazus tayyor</h2><p>5 daqiqa: bir holat, bitta qaror, bitta modda. Ro‘yxat Telegram bilan 1 bosishda.</p></div>${bt3('#/','Bepul boshlash','p',' data-login')}<span class="cd3" aria-hidden="true">${XD('golib',120,null,1)}</span></div></section>`}
 

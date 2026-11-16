@@ -6,7 +6,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 
-let T = Date.parse('2026-11-20T10:00:00+05:00');   // 11.11 aksiyasidan keyin — narx 19 000
+let T = Date.parse('2026-11-20T10:00:00+05:00');   // 11.11 aksiyasidan keyin — narx 19 990
 const realNow = Date.now; Date.now = () => T;
 const DAY = 864e5;
 
@@ -46,18 +46,19 @@ async function user(tg, name) {
   return { pk, tg, stok: tok, w: { pk, gr: 'MEHMON', name, tg } };
 }
 const pub = (a, b) => PUBLIC_PREMIUM[a](mkS(), b), adm = (a, b) => ADMIN_PREMIUM[a](mkS(), b);
-await mkS().set('plan', { manual: 'Karta: 8600 0000 0000 0001. Narx 19 000 so‘m.' });
+await mkS().set('plan', { manual: 'Karta: 8600 0000 0000 0001. Narx 19 990 so‘m.' });
 
 // --- 1. sinov (premium.test 3) ---
 const A = await user(8001, 'Karimov Aziz');
 let r = await pub('sub.status', { stok: A.stok });
-ok(r.ok && r.on === 0 && r.price === 19000 && r.methods.payme && r.methods.click, 'sub.status boshlang‘ich (aksiya tugagan — 19 000)', r);
+ok(r.ok && r.on === 0 && r.price === 19990 && r.methods.payme && r.methods.click, 'sub.status boshlang‘ich (aksiya tugagan — 19 990)', r);
+ok(r.plans[0].k === 'm' && r.plans[0].was === 100000 && r.manual.includes('19 990'), 'sub.status: oylik plans[].was = 100 000 (odatiy narx)', r.plans);
 r = await pub('sub.trial', { stok: A.stok }); ok(r.ok && r.until === T + 3 * DAY, 'sinov 3 kun', r);
 ok((await pub('sub.trial', { stok: A.stok })).err === 'used', 'sinov bir marta');
 
 // --- 2. qo'lda to'lov va tasdiq (premium.test 5) ---
 r = await pub('pay.new', { stok: A.stok, method: 'manual' }); const MID = r.id;
-ok(r.ok && r.pending === 1 && r.amount === 19000, 'qo‘lda so‘rov', r);
+ok(r.ok && r.pending === 1 && r.amount === 19990, 'qo‘lda so‘rov', r);
 ok((await pub('pay.new', { stok: A.stok, method: 'manual' })).id === MID, 'takror so‘rov — o‘sha');
 r = await adm('pay.approve', { id: MID, ok: 1 });
 ok(r.ok && r.status === 'paid' && r.until === T + 3 * DAY + 30 * DAY, 'tasdiq: sinov ustiga +30 kun (sinovga bonus yo‘q)', r);
@@ -69,18 +70,18 @@ const B = await user(8002, 'Sobirov Jasur');
 r = await pub('pay.new', { stok: B.stok, method: 'payme' }); const PO = r.id;
 ok(r.ok && r.url.startsWith('https://checkout.paycom.uz/'), 'payme havolasi', r);
 const pq = Buffer.from(r.url.slice('https://checkout.paycom.uz/'.length), 'base64').toString();
-ok(pq.includes('ac.order_id=' + PO + ';a=1900000') && pq.endsWith(';c=' + payReturnUrl(ENV, PO)), 'payme qaytish manzili — Mini App startapp', pq);
+ok(pq.includes('ac.order_id=' + PO + ';a=1999000') && pq.endsWith(';c=' + payReturnUrl(ENV, PO)), 'payme qaytish manzili — Mini App startapp', pq);
 ok(payReturnUrl(ENV, 'D1') === 'https://t.me/doyse_uz_bot?startapp=paid_D1' && payReturnUrl({}, 'D2') === 'https://t.me/doyse_uz_bot?startapp=paid_D2', 'payReturnUrl');
 const pm = async (method, params, key = 'test-payme-key') => (await paymeHandler(new Request('https://x/api/pay/payme', { method: 'POST', headers: { 'content-type': 'application/json', Authorization: 'Basic ' + btoa('Paycom:' + key) }, body: JSON.stringify({ jsonrpc: '2.0', id: 1, method, params }) }), ENV, mkS())).json();
-ok((await pm('CheckPerformTransaction', { amount: 1900000, account: { order_id: PO } }, 'wrong')).error?.code === -32504, 'payme: noto‘g‘ri kalit');
+ok((await pm('CheckPerformTransaction', { amount: 1999000, account: { order_id: PO } }, 'wrong')).error?.code === -32504, 'payme: noto‘g‘ri kalit');
 ok((await pm('CheckPerformTransaction', { amount: 100, account: { order_id: PO } })).error?.code === -31001, 'payme: noto‘g‘ri summa');
-ok((await pm('CheckPerformTransaction', { amount: 1900000, account: { order_id: 'NOPE' } })).error?.code === -31050, 'payme: buyurtma yo‘q');
-r = await pm('CheckPerformTransaction', { amount: 1900000, account: { order_id: PO } });
+ok((await pm('CheckPerformTransaction', { amount: 1999000, account: { order_id: 'NOPE' } })).error?.code === -31050, 'payme: buyurtma yo‘q');
+r = await pm('CheckPerformTransaction', { amount: 1999000, account: { order_id: PO } });
 ok(r.result?.allow === true && r.result.detail.items[0].code === '10899001001000000', 'payme: check + fiskal', r);
 const TX = 'pmtx1';
-ok((await pm('CreateTransaction', { id: TX, time: T, amount: 1900000, account: { order_id: PO } })).result?.state === 1, 'payme: create');
-ok((await pm('CreateTransaction', { id: TX, time: T, amount: 1900000, account: { order_id: PO } })).result?.state === 1, 'payme: create idempotent');
-ok((await pm('CreateTransaction', { id: TX + 'x', time: T, amount: 1900000, account: { order_id: PO } })).error?.code === -31050, 'payme: ikkinchi tranzaksiya rad');
+ok((await pm('CreateTransaction', { id: TX, time: T, amount: 1999000, account: { order_id: PO } })).result?.state === 1, 'payme: create');
+ok((await pm('CreateTransaction', { id: TX, time: T, amount: 1999000, account: { order_id: PO } })).result?.state === 1, 'payme: create idempotent');
+ok((await pm('CreateTransaction', { id: TX + 'x', time: T, amount: 1999000, account: { order_id: PO } })).error?.code === -31050, 'payme: ikkinchi tranzaksiya rad');
 failOn = /INSERT INTO sub/;
 let threw = 0; try { await pm('PerformTransaction', { id: TX }); } catch { threw = 1; }
 failOn = null;
@@ -113,7 +114,7 @@ ok((await pm('Foo', {})).error?.code === -32601, 'payme: metod yo‘q');
 r = await pub('pay.new', { stok: B.stok, method: 'click' }); const CO = r.id;
 ok(r.ok && r.url.includes('transaction_param=' + CO) && r.url.includes(encodeURIComponent(payReturnUrl(ENV, CO))), 'click havolasi', r.url);
 const ck = async (action, extra = {}, badSign) => {
-  const f = { click_trans_id: '777001', service_id: '11111', click_paydoc_id: '1', merchant_trans_id: CO, amount: '19000', action: String(action), error: '0', error_note: 'Success', sign_time: '2026-11-20 10:00:00', ...extra };
+  const f = { click_trans_id: '777001', service_id: '11111', click_paydoc_id: '1', merchant_trans_id: CO, amount: '19990', action: String(action), error: '0', error_note: 'Success', sign_time: '2026-11-20 10:00:00', ...extra };
   f.sign_string = badSign ? 'x'.repeat(32) : md5(f.click_trans_id + f.service_id + 'test-click-secret' + f.merchant_trans_id + (action === 1 ? f.merchant_prepare_id : '') + f.amount + f.action + f.sign_time);
   return (await clickHandler(new Request('https://x/api/pay/click', { method: 'POST', body: new URLSearchParams(f).toString() }), ENV, mkS())).json();
 };
@@ -169,7 +170,7 @@ const H = await user(8007, 'Taklifov Ali');
 await mkS().set('of_' + H.pk, { price: 9900, until: T + DAY, k: 'trial' });
 const plan = { ...(await planOf(mkS())), yr_on: 1 };   // 16.11: yillik standartda o'chiq (faqat aksiyada) — bu yerda aksiya holati sinaladi
 ok((await planOf(mkS())).yr_on === 0, 'yillik tarif standartda o‘chiq');
-r = await priceFor(mkS(), plan, H.pk, 'm'); ok(r.price === 9900 && r.full === 19000, 'taklif narxi 9 900', r);
+r = await priceFor(mkS(), plan, H.pk, 'm'); ok(r.price === 9900 && r.full === 19990, 'taklif narxi 9 900', r);
 ok((await priceFor(mkS(), plan, H.pk, 'y')).price === 99000, 'taklif faqat oylikka');
 T += DAY + 3600e3;   // taklif 1 soat oldin tugadi
 r = await manualOrder(mkS(), H.w, 'chek', null, 'm'); ok(r.amount === 9900, 'v14: kechikkan chek — ko‘rgan taklif narxi', r);
@@ -181,12 +182,23 @@ ok((await premiumOf(mkS(), 'MEHMON', 'ko_p_1')).on === 1 && (await premiumOf(mkS
 ok((await pub('pay.new', { stok: A.stok, method: 'nope' })).err === 'method', 'noma‘lum usul');
 
 // --- 10. VIP (vipPaid): bir buyurtma — bir marta, parallel ham ---
-D.prepare("INSERT INTO pay (id, pk, gr, name, method, amount, days, status, note, ts) VALUES ('VVIP000001', 'tg:8008', 'vip', 'V', 'payme', 49000, 0, 'new', 'vip:30', ?)").run(T);
+D.prepare("INSERT INTO pay (id, pk, gr, name, method, amount, days, status, note, ts) VALUES ('VVIP000001', 'tg:8008', 'vip', 'V', 'payme', 49990, 0, 'new', 'vip:30', ?)").run(T);
 const vo = await orderGet(mkS(), 'VVIP000001');
 const [v1, v2] = await Promise.all([orderPaid(mkS(), vo, 'x'), orderPaid(mkS(), vo, 'y')]);
 const vip = await mkS().get('vip_8008');
 ok(vip?.until === T + 30 * DAY && [v1, v2].filter(x => x.dup).length === 1, 'VIP: parallel tasdiq — 30 kun bir marta', { vip, d: [v1.dup, v2.dup] });
 ok((await orderGet(mkS(), 'VVIP000001')).status === 'paid', 'VIP buyurtma yopildi');
+
+// --- 11. 16.11 «Bugungi narx»: was / vip_was (plan.set), bot narx yorlig'i ---
+ok(P.PLAN_DEF.price === 19990 && P.PLAN_DEF.was === 100000 && P.PLAN_DEF.vip_was === 300000 && P.PLAN_DEF.vip_price === 49990, 'PLAN_DEF: 19 990 / 100 000, VIP 49 990 / 300 000');
+r = await adm('plan.set', { plan: { was: 120000.4, vip_was: 0 } });
+ok(r.plan.was === 120000 && r.plan.vip_was === 0 && r.plan.price === 19990, 'plan.set: was butun songa, vip_was 0 — ko‘rsatilmaydi', r.plan);
+r = await adm('plan.set', { plan: { was: -5, vip_was: 2e7 } });
+ok(r.plan.was === 120000 && r.plan.vip_was === 0, 'plan.set: chegaradan tashqari (0…10 mln) — eskisi qoladi', r.plan);
+r = await adm('plan.set', { plan: { was: 'abc' } }); ok(r.plan.was === 120000, 'plan.set: son emas — eskisi qoladi');
+await adm('plan.set', { plan: { was: 100000, vip_was: 300000 } });
+ok(P.priceTag('uz', 19990, 100000) === '<s>100 000</s> <i>odatiy narx</i> → <b>19 990 so‘m</b> — bugungi narx, 23:59 gacha', 'priceTag uz', P.priceTag('uz', 19990, 100000));
+ok(P.priceTag('ru', 19990, 0) === '<b>19 990 сум</b>' && P.priceTag('en', 19990, 19990) === '<b>19 990 UZS</b>', 'priceTag: was 0 yoki ≤ narx — faqat narx');
 
 Date.now = realNow;
 if (bad.length) { console.error('XATO:\n ✗ ' + bad.join('\n ✗ ')); process.exit(1); }

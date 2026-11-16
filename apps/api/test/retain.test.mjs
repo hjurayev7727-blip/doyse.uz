@@ -79,7 +79,7 @@ let r = await api({ a: 'login', pw: 'testparol1' }); const TOK = r.tok;
 ok(!!TOK, 'login (alohida D1)', r);
 const A = o => api({ tok: TOK, ...o });
 await A({ a: 'plan.free', gr: '105', free: 0 }); await A({ a: 'plan.free', gr: '104', free: 0 });
-await A({ a: 'plan.set', plan: { manual: 'To‘lov: 19 000 so‘m → karta 8600 0000 0000 0001 (Humo). Izohga ism yozing. So‘ng shu yerda «To‘lov qildim» ni bosing.', manual_on: 1 } });
+await A({ a: 'plan.set', plan: { manual: 'To‘lov: 19 990 so‘m → karta 8600 0000 0000 0001 (Humo). Izohga ism yozing. So‘ng shu yerda «To‘lov qildim» ni bosing.', manual_on: 1 } });
 r = await A({ a: 'plan.get' }); ok(r.plan.yr_price === 99000 && r.plan.yr_days === 365 && r.plan.team_pct === 25 && r.plan.team_min === 4, 'plan: semestr va jamoa standartlari', r.plan);
 
 // o'qituvchi + talabalar (botda ro'yxatdan o'tish)
@@ -101,16 +101,16 @@ ok(r.ok && r.n === 9, 'roster.set', r);
 
 // ================= 1-2. semestr tarifi + jamoa chegirmasi =================
 r = await api({ a: 'sub.status', ...W('a4') });
-ok(r.ok && r.price === 19000 && r.plans?.length === 2 && r.plans[1].k === 'y' && r.plans[1].price === 99000 && r.plans[1].days === 365 && r.team?.name === 'BAYT' && r.team.n === 0 && r.team.need === 4 && r.team.on === 0, 'sub.status: tariflar + jamoa 0/4', r);
+ok(r.ok && r.price === 19990 && r.plans?.length === 2 && r.plans[1].k === 'y' && r.plans[1].price === 99000 && r.plans[1].days === 365 && r.team?.name === 'BAYT' && r.team.n === 0 && r.team.need === 4 && r.team.on === 0, 'sub.status: tariflar + jamoa 0/4', r);
 // BAYT: 3 kishi to'lagan (oxirgi 7 kun ichida)
 const now = Date.now();
-for (const k of ['a1', 'a2', 'a3']) sql(`INSERT INTO pay (id, pk, gr, name, method, amount, days, status, ts, done) VALUES ('X${k}', '${PK(S[k][0])}', '105', '${S[k][1]}', 'manual', 19000, 30, 'paid', ${now - DAY}, ${now - DAY})`);
+for (const k of ['a1', 'a2', 'a3']) sql(`INSERT INTO pay (id, pk, gr, name, method, amount, days, status, ts, done) VALUES ('X${k}', '${PK(S[k][0])}', '105', '${S[k][1]}', 'manual', 19990, 30, 'paid', ${now - DAY}, ${now - DAY})`);
 // eski (60 kun oldin, 30 kunlik — muddati o'tgan) to'lov hisobga olinmaydi
-sql(`INSERT INTO pay (id, pk, gr, name, method, amount, days, status, ts, done) VALUES ('Xold', '${PK(S.a5[0])}', '105', 'x', 'manual', 19000, 30, 'paid', ${now - 60 * DAY}, ${now - 60 * DAY})`);
+sql(`INSERT INTO pay (id, pk, gr, name, method, amount, days, status, ts, done) VALUES ('Xold', '${PK(S.a5[0])}', '105', 'x', 'manual', 19990, 30, 'paid', ${now - 60 * DAY}, ${now - 60 * DAY})`);
 // sovg'a/admin hisobga olinmaydi
 sql(`INSERT INTO pay (id, pk, gr, name, method, amount, days, status, ts, done) VALUES ('Xadm', '${PK(S.a5[0])}', '105', 'x', 'admin', 0, 5, 'paid', ${now}, ${now})`);
 r = await api({ a: 'sub.status', ...W('a4') });
-ok(r.team?.n === 3 && r.team.left === 1 && r.team.on === 0 && r.price === 19000, 'jamoa 3/4 — chegirma hali yo‘q', r.team);
+ok(r.team?.n === 3 && r.team.left === 1 && r.team.on === 0 && r.price === 19990, 'jamoa 3/4 — chegirma hali yo‘q', r.team);
 // a4: Mini App orqali semestr (qo'lda to'lov) — 49 000 / 120 kun
 let n0 = CALLS.length;
 r = await api({ a: 'pay.new', ...W('a4'), method: 'manual', plan: 'y', note: 'yillik' });
@@ -121,15 +121,15 @@ let tm = to(T, 'sendMessage', n0).pop();
 ok(tm && /99 000 so‘m/.test(tm.text) && /Yillik \(365 kun\)/.test(tm.text), 'o‘qituvchiga: yillik buyurtmasi', tm?.text);
 // a4 kutilmoqda → jamoa 4/4 → a5 uchun −25%
 r = await api({ a: 'sub.status', ...W('a5') });
-ok(r.team?.n === 4 && r.team.on === 1 && r.price === 14250 && r.plans[0].price === 14250 && r.plans[0].team === 1 && r.plans[1].price === 74250 && /14 250/.test(r.plans[0].manual), 'jamoa 4/4: 19 000 → 14 250, 99 000 → 74 250', r);
+ok(r.team?.n === 4 && r.team.on === 1 && r.price === 14993 && r.plans[0].price === 14993 && r.plans[0].team === 1 && r.plans[1].price === 74250 && /14 993/.test(r.plans[0].manual), 'jamoa 4/4: 19 990 → 14 993, 99 000 → 74 250', r);
 r = await api({ a: 'sub.status', ...W('b1') });
-ok(r.team?.name === 'LOGOS' && r.team.n === 0 && r.price === 19000, 'boshqa jamoa — chegirmasiz', r.team);
+ok(r.team?.name === 'LOGOS' && r.team.n === 0 && r.price === 19990, 'boshqa jamoa — chegirmasiz', r.team);
 r = await api({ a: 'sub.status', ...W('c1') });
-ok(r.ok && r.team === null && r.price === 19000, 'ro‘yxatsiz guruh — jamoa yo‘q', r.team);
+ok(r.ok && r.team === null && r.price === 19990, 'ro‘yxatsiz guruh — jamoa yo‘q', r.team);
 // bot: «💳 Karta» (pc) — jamoa chegirmasi va semestr qatori
 n0 = CALLS.length; await tap(S.a5[0], 'pc'); await sleep(400);
 let m = to(S.a5[0], 'sendMessage', n0).pop();
-ok(m && /14 250 so‘m/.test(m.text) && /Jamoa chegirmasi −25%/.test(m.text) && /Yillik tarif/.test(m.text) && /74 250/.test(m.text), 'bot pc: jamoa chegirmasi + yillik taklifi', m?.text);
+ok(m && /14 993 so‘m/.test(m.text) && /Jamoa chegirmasi −25%/.test(m.text) && /Yillik tarif/.test(m.text) && /74 250/.test(m.text), 'bot pc: jamoa chegirmasi + yillik taklifi', m?.text);
 const pcsWired = !!(m?.reply_markup?.inline_keyboard);                   // tg.mjs r.kb ni uzatadimi
 n0 = CALLS.length; await tap(S.a5[0], 'pcy'); await sleep(400);
 m = to(S.a5[0], 'sendMessage', n0).pop();
@@ -154,8 +154,8 @@ r = await A({ a: 'pay.approve', id: OID4, ok: 1 }); ok(r.ok && r.status === 'pai
 await sleep(800);
 ok(!to(S.a6[0], 'sendMessage', n0).some(x => /Jamoa chegirmasi ochildi/.test(x.text)), 'v34: chegirma xabari yo‘q');
 // LOGOS: progress «2/4 — yana 2 kishi»
-sql(`INSERT INTO pay (id, pk, gr, name, method, amount, days, status, ts, done) VALUES ('Xb1', '${PK(S.b1[0])}', '105', 'Qodirov Anvar', 'manual', 19000, 30, 'paid', ${now - DAY}, ${now - DAY})`);
-r = await api({ a: 'pay.new', ...W('b2'), method: 'manual' }); ok(r.ok && r.amount === 19000 && r.days === 30, 'b2: oylik 19 000', r);
+sql(`INSERT INTO pay (id, pk, gr, name, method, amount, days, status, ts, done) VALUES ('Xb1', '${PK(S.b1[0])}', '105', 'Qodirov Anvar', 'manual', 19990, 30, 'paid', ${now - DAY}, ${now - DAY})`);
+r = await api({ a: 'pay.new', ...W('b2'), method: 'manual' }); ok(r.ok && r.amount === 19990 && r.days === 30, 'b2: oylik 19 990', r);
 n0 = CALLS.length; r = await A({ a: 'pay.approve', id: r.id, ok: 1 }); await sleep(1200);
 ok(!to(S.b3[0], 'sendMessage', n0).some(x => /Jamoa chegirmasi/.test(x.text)), 'v34: «yana N kishi» xabari yo‘q');
 // Click/Payme buyurtma ham tarif bilan (onlayn)

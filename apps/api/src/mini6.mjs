@@ -19,7 +19,7 @@
 //   m6sdr_<cid>         Sud zali eslatmasi {pk: tg} — boshlanishidan 1 soat oldin m6Hourly yuboradi (m6sdrs_<cid> — bir marta)
 //   m6sudl_<cid>        tugagan musobaqa TOP-3 keshi
 import { now, dayTK, rnd, rateOk, sha, str, miniUrl } from './util.mjs';
-import { whoAuth, premiumOf, paymeSiteOrder, PLAN_DEF } from './premium.mjs';
+import { whoAuth, premiumOf, paymeSiteOrder, PLAN_DEF, planOf } from './premium.mjs';
 import { Q, bankFor, isMission, langOf, TOPICS } from './game.mjs';
 import { ARENA, arenaOfW } from './arena.mjs';
 import { rng, shuf } from './gameq.mjs';
@@ -240,7 +240,7 @@ export const PUBLIC_M6 = {
   async 'm6.tier'(S, b) {
     const w = await whoAuth(S, b); if (!w) return { err: 'auth' };
     const T = await tierOf(S, w), wal = isKo(w.pk) ? null : await S.get(await wkOf(S, w.pk));
-    return { ok: 1, tier: T.tier, until: T.until, owned: Object.keys(wal?.own || {}), vip: { price: PLAN_DEF.vip_price, days: PLAN_DEF.vip_days },
+    return { ok: 1, tier: T.tier, until: T.until, owned: Object.keys(wal?.own || {}), vip: { price: PLAN_DEF.vip_price, days: PLAN_DEF.vip_days, was: (await planOf(S)).vip_was || 0 },
       tq: { cap: T.tier === 'vip' ? 0 : capOf(T.tier), left: T.tier === 'free' ? await tqLeft(S, dayTK(tNow(S, b)), T.tg || w.pk) : -1 },   // cap 0 — mavzudagi hammasi; left −1 — cheksiz
       day: TQ.day, pro: TQ.pro, free: TQ.free };   // 16.11: Mini App matni («kuniga 3», «20 tagacha») shu sonlardan
   },

@@ -20,12 +20,13 @@ import { memCache, pkOfName, memOf, memLoad, grOfPk, grOfS, sgrOfS, teamOfS, leg
 const DAY = 864e5;
 // v16 (05.10 poll #3): jamoa chegirmasi (−25%, jamoadan 4 kishi Premium/buyurtma)
 // v34 (14.10 poll #5–8): semestr (49 000 / 120 kun) yopildi → yillik 99 000 / 365 kun; Stars — oylik nisbatida
-export const PLAN_DEF = { price: 19000, days: 30, stars: 100, trial: 3, manual: '', click: 1, payme: 1, stars_on: 1, manual_on: 1,
+// 16.11 «Bugungi narx» (9-poll): Premium 19 990; was / vip_was — chizilgan «odatiy narx» (0 — ko'rsatilmaydi)
+export const PLAN_DEF = { price: 19990, was: 100000, vip_was: 300000, days: 30, stars: 100, trial: 3, manual: '', click: 1, payme: 1, stars_on: 1, manual_on: 1,
   // 16.11 (egasi): yillik tarif doimiy turmaydi — faqat aksiyada admin «Yillik tarif yoqilgan» = 1 qiladi
   yr_price: 99000, yr_days: 365, yr_on: 0, team_pct: 25, team_min: 4,
   // 11.11.2026 aksiyasi: ikkala tarifga −49%, 23:59 (Toshkent) da o'zi o'chadi; keyingi aksiya — plan.set orqali
   sale_pct: 49, sale_until: Date.parse('2026-11-11T23:59:59+05:00'),
-  // 16.11 (Mini App v6, MINI6-REJA): VIP — 49 000 so'm / 30 kun, Payme; Premiumni o'z ichiga oladi (extPrem: ust_<tg>.vip_until / vip_<tg>.until).
+  // 16.11 (Mini App v6, MINI6-REJA): VIP — 49 990 so'm / 30 kun, Payme; Premiumni o'z ichiga oladi (extPrem: ust_<tg>.vip_until / vip_<tg>.until).
   // Narx manbasi — ulush.mjs VIP (web.vip.buy ham shuni oladi); m6.vip.buy shu yerdan o'qiydi
   vip_price: VIP.narx, vip_days: VIP.kun };
 export const planOf = async S => ({ ...PLAN_DEF, ...(await S.get('plan', {})) });
@@ -97,7 +98,7 @@ async function tempGrant(S, pk, id) {
 // ---------- jamoa chegirmasi ----------
 // Jamoa — guruh ro'yxatidagi (cfg_<gr>.roster, shtab «RO'YXAT») jamoa. Hisobga olinadi: pullik Premium hozir faol
 // (to'langan buyurtma muddati tugamagan) YOKI oxirgi 7 kunda buyurtma (kutilmoqda/to'langan). Sovg'a/admin/sinov — hisobga olinmaydi.
-// Jamoada shunday a'zolar ≥ team_min (4) bo'lsa — shu jamoaning har yangi buyurtmasi −team_pct% (19 000 → 14 250; 49 000 → 36 750).
+// Jamoada shunday a'zolar ≥ team_min (4) bo'lsa — shu jamoaning har yangi buyurtmasi −team_pct% (19 990 → 14 993).
 // v31: guruh/ism/jamoa — a'zolikdan (mem); eski yozuvlar uchun pk dan (a:<gr>:<ism>)
 export const pkName = legacyName, pkGr = legacyGr;
 // Seminar guruhi: a'zolikdan; eski profil — pk dan
@@ -161,6 +162,9 @@ export async function semCredit(S, pk) {
   return days > 0 && sum > 0 ? { days, sum } : null;
 }
 export const fmtSum = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+// 16.11 «Bugungi narx»: bot xabaridagi narx (Telegram HTML). was > narx bo'lsa — chizilgan odatiy narx + «bugun 23:59 gacha»; aks holda faqat narx
+const WAS_TX = { uz: ['odatiy narx', 'bugungi narx, 23:59 gacha', 'so‘m'], ru: ['обычная цена', 'цена на сегодня, до 23:59', 'сум'], en: ['regular price', 'today’s price, until 23:59', 'UZS'] };
+export const priceTag = (L, p, was) => { const [o, b, c] = WAS_TX[L] || WAS_TX.uz; return Number(was) > p ? '<s>' + fmtSum(was) + '</s> <i>' + o + '</i> → <b>' + fmtSum(p) + ' ' + c + '</b> — ' + b : '<b>' + fmtSum(p) + ' ' + c + '</b>'; };
 // Qo'lda to'lov yo'riqnomasidagi narxni (masalan «19 000») joriy narxga almashtirish
 export function manualText(m, plan, price) {
   if (!m || price === plan.price) return m || '';
@@ -366,7 +370,7 @@ export const PUBLIC_PREMIUM = {
     const plans = [];
     for (const P of planList(plan)) {
       const x = P.k === 'm' ? pr : await priceFor(S, plan, w.pk, P.k);
-      plans.push({ k: P.k, price: x.price, full: x.full, days: x.days, credit: x.credit, creditDays: x.creditDays, stars: x.stars, offerUntil: x.until, team: x.teamOn, perMonth: Math.round((x.price + x.credit) * 30 / (x.days + x.creditDays)), manual: plan.manual_on ? manualText(plan.manual, plan, x.price) : '' });
+      plans.push({ k: P.k, price: x.price, full: x.full, was: P.k === 'm' ? plan.was || 0 : 0, days: x.days, credit: x.credit, creditDays: x.creditDays, stars: x.stars, offerUntil: x.until, team: x.teamOn, perMonth: Math.round((x.price + x.credit) * 30 / (x.days + x.creditDays)), manual: plan.manual_on ? manualText(plan.manual, plan, x.price) : '' });
     }
     const team = pr.team ? { name: pr.team.name, n: pr.team.n, need: pr.team.need, left: pr.team.left, on: pr.team.on, me: pr.team.me, pct: pr.team.pct } : null;
     return { ok: 1, ...p, price: pr.price, full: plan.price, offerUntil: pr.until, days: plan.days, stars: pr.stars, trialDays: plan.trial, manual: plan.manual_on ? manualText(plan.manual, plan, pr.price) : '', pending: pend ? 1 : 0, pendDays: pend?.days || 0, bot: env.BOT_USERNAME || '',
@@ -642,7 +646,8 @@ export const ADMIN_PREMIUM = {
       stars_on: x.stars_on == null ? p.stars_on : (x.stars_on ? 1 : 0), manual_on: x.manual_on == null ? p.manual_on : (x.manual_on ? 1 : 0),
       yr_price: int(x.yr_price, 1000, 10e6, p.yr_price), yr_days: int(x.yr_days, 1, 400, p.yr_days), yr_on: x.yr_on == null ? p.yr_on : (x.yr_on ? 1 : 0),
       team_pct: int(x.team_pct, 0, 90, p.team_pct), team_min: int(x.team_min, 2, 30, p.team_min),
-      sale_pct: int(x.sale_pct, 0, 90, p.sale_pct), sale_until: int(x.sale_until, 0, 5e12, p.sale_until) };
+      sale_pct: int(x.sale_pct, 0, 90, p.sale_pct), sale_until: int(x.sale_until, 0, 5e12, p.sale_until),
+      was: int(x.was, 0, 10e6, p.was), vip_was: int(x.vip_was, 0, 10e6, p.vip_was) };
     await S.set('plan', np); return { ok: 1, plan: np };
   },
   // Guruh bepulmi (standart — ha)
@@ -735,7 +740,7 @@ export const ADMIN_PREMIUM = {
 export async function freeEndRemind(S) {
   const env = S.env || {}; if (!env.BOT_TOKEN) return [];
   const { capTakeTg } = await import('./xabarcap.mjs');   // 16.11: DOYSE + A+ umumiy kunlik me'yori (3 ta, tunda jim)
-  const plan = await planOf(S), m = fmtSum(plan.price), y = plan.yr_on ? fmtSum(plan.yr_price) : '';   // narxlar — reja jadvalidan
+  const plan = await planOf(S), y = plan.yr_on ? fmtSum(plan.yr_price) : '';   // narxlar — reja jadvalidan
   const out = [], url = miniUrl(env, '?prem=1');
   for (const g of GROUPS) {
     const c = await groupCfg(S, g), fu = Number(c.freeUntil) || 0, left = fu - now();
@@ -749,9 +754,9 @@ export async function freeEndRemind(S) {
       if (Number((await S.db.prepare('SELECT until FROM sub WHERE pk = ?').bind(u.pk).first())?.until) > fu) continue;   // o'zi sotib olgan — kerak emas
       if (!(await capTakeTg(S, u.tg, 'norm'))) { capped.push(u.tg); continue; }
       sent.push(u.tg);
-      const T = { uz: ['⏳ <b>Bepul Premium ' + days + ' kundan keyin tugaydi</b>\n\n' + g + '-guruhga berilgan Premium bilan yakka mashq, xatolar jildi, imtihon, duel va batafsil izohlardan foydalandingiz. Shu imkoniyatlar qolsin desangiz, Premiumni davom ettiring: oyiga ' + m + ' so‘m' + (y ? ' yoki yiliga ' + y + ' so‘m' : '') + '.', '⭐ Premiumni davom ettirish'],
-        ru: ['⏳ <b>Бесплатный Premium закончится через ' + days + ' дн.</b>\n\nPremium для группы ' + g + ' открыл вам практику, папку ошибок, экзамен, дуэли и подробные объяснения. Чтобы всё это осталось, продлите Premium: ' + m + ' сум в месяц' + (y ? ' или ' + y + ' сум в год' : '') + '.', '⭐ Продлить Premium'],
-        en: ['⏳ <b>Your free Premium ends in ' + days + ' day(s)</b>\n\nGroup ' + g + '’s Premium gave you practice, the mistakes folder, exams, duels and detailed explanations. To keep them, renew Premium: ' + m + ' UZS a month' + (y ? ' or ' + y + ' UZS a year' : '') + '.', '⭐ Keep Premium'] }[u.lang] || null;
+      const T = { uz: ['⏳ <b>Bepul Premium ' + days + ' kundan keyin tugaydi</b>\n\n' + g + '-guruhga berilgan Premium bilan yakka mashq, xatolar jildi, imtihon, duel va batafsil izohlardan foydalandingiz. Shu imkoniyatlar qolsin desangiz, Premiumni davom ettiring.\n\nOylik: ' + priceTag('uz', plan.price, plan.was) + (y ? '\nYillik: ' + y + ' so‘m' : ''), '⭐ Premiumni davom ettirish'],
+        ru: ['⏳ <b>Бесплатный Premium закончится через ' + days + ' дн.</b>\n\nPremium для группы ' + g + ' открыл вам практику, папку ошибок, экзамен, дуэли и подробные объяснения. Чтобы всё это осталось, продлите Premium.\n\nМесяц: ' + priceTag('ru', plan.price, plan.was) + (y ? '\nГод: ' + y + ' сум' : ''), '⭐ Продлить Premium'],
+        en: ['⏳ <b>Your free Premium ends in ' + days + ' day(s)</b>\n\nGroup ' + g + '’s Premium gave you practice, the mistakes folder, exams, duels and detailed explanations. To keep them, renew Premium.\n\nMonthly: ' + priceTag('en', plan.price, plan.was) + (y ? '\nYearly: ' + y + ' UZS' : ''), '⭐ Keep Premium'] }[u.lang] || null;
       const x = T || ['⏳ <b>Bepul Premium ' + days + ' kundan keyin tugaydi</b>', '⭐ Premium'];
       items.push({ m: 'sendMessage', p: { chat_id: u.tg, text: x[0], parse_mode: 'HTML', reply_markup: { inline_keyboard: [[{ text: x[1], web_app: { url } }]] } } });
     }

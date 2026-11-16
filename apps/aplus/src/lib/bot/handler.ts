@@ -4,6 +4,7 @@ import { esc, type BotApi, type InlineButton } from "@/lib/bot/api";
 import type { CardInfo } from "@/lib/contest-card";
 import { contestResult, referralResult, SHARE_CARDS, shareCardResult } from "@/lib/share-cards";
 import { discountPct, saleUntilText } from "@/lib/price";
+import { DOYSE_PAY_TG, DOYSE_PAY_WEB, NARX_ZAXIRA, narxQatorlar, type DoyseNarx } from "@/lib/bugungi-narx";
 import { BOT_LOGIN_PREFIX, hashLoginToken, isLoginToken, tgFromCallback } from "@/lib/bot-login";
 import type { TelegramUser } from "@/lib/telegram";
 import { BOOK_MENU, BOOKS, isBookCode, isBookVariant, sum, VARIANT_LABEL, type BookCode, type BookVariant } from "@/lib/book-catalog";
@@ -160,7 +161,7 @@ export type ReferralInfo =
 
 export type PremiumInfo =
   | { linked: false }
-  | { linked: true; plans: { code: string; title: string; price_uzs: number; list_price_uzs?: number | null; sale_until?: string | null }[]; card: string | null; holder: string | null; until: string | null; pending: boolean; viaGroup?: string | null; /** Payme yoqilgan — asosiy usul (Mini App'da) */ payme?: boolean };
+  | { linked: true; plans: { code: string; title: string; price_uzs: number; list_price_uzs?: number | null; sale_until?: string | null }[]; card: string | null; holder: string | null; until: string | null; pending: boolean; viaGroup?: string | null; /** Payme yoqilgan — asosiy usul (Mini App'da) */ payme?: boolean; /** DOYSE tariflari (16.11) */ narx?: DoyseNarx };
 
 type TgUser = { id: number; first_name?: string; last_name?: string; username?: string; is_bot?: boolean };
 export type Update = {
@@ -874,11 +875,8 @@ export async function handleUpdate(u: Update, d: BotDeps): Promise<void> {
         });
         return;
       }
-      const offer = premiumOffer(info, d.siteUrl);
-      if (!offer) {
-        await d.api.sendMessage(chat, "To‘lov hozircha qabul qilinmayapti — tez orada ochiladi.");
-        return;
-      }
+      // 16.11 (9-poll): A+ tariflari ko'rinmaydi — DOYSE Premium/VIP. Eski karta+chek (pp:) tugmalari eski xabarlarda ishlayveradi
+      const offer = doyseOffer(info);
       await d.api.sendMessage(chat, offer.html, { reply_markup: { inline_keyboard: offer.kb } });
       return;
     }
@@ -1082,8 +1080,19 @@ export const receiptOkText = (title: string, amount: number) =>
 /** Payme — asosiy usul: Mini App'dagi Premium to'lov sahifasi (Payme birinchi) */
 export const paymeButton = (siteUrl: string, path = "/app/premium"): InlineButton[][] => openApp(siteUrl, "💳 Payme orqali to‘lash", path);
 
+/** /premium xabari (16.11): DOYSE tariflari «bugungi narx» bilan; to'lov — DOYSE Mini App yoki doyse.uz */
+export function doyseOffer(info: Extract<PremiumInfo, { linked: true }>): { html: string; kb: InlineButton[][] } {
+  const head = info.until
+    ? `💎 <b>Premium faol</b> — ${esc(info.until)} gacha.\n\nUzaytirish — DOYSE tariflari bilan:`
+    : "💎 <b>Premium va VIP</b>\n\n✅ Cheksiz mashq va sinov variantlari\n✅ Javob, izoh va qonun moddasi\n✅ Mavzular tahlili";
+  return {
+    html: `${head}\n\n${narxQatorlar(info.narx ?? NARX_ZAXIRA)}`,
+    kb: [[{ text: "💎 DOYSE’da olish", url: DOYSE_PAY_TG }], [{ text: "🌐 doyse.uz orqali", url: DOYSE_PAY_WEB }]],
+  };
+}
+
 /**
- * /premium xabari: Payme yoqilgan bo'lsa — birinchi tugma Payme (Mini App), karta + chek tariflari pastda (ikkinchi darajali).
+ * Eski /premium xabari (16.11 dan /premium da ishlatilmaydi): Payme yoqilgan bo'lsa — birinchi tugma Payme (Mini App), karta + chek tariflari pastda (ikkinchi darajali).
  * Payme o'chiq bo'lsa — avvalgidek faqat karta + chek tariflari. To'lov yopiq bo'lsa — null.
  */
 export function premiumOffer(info: Extract<PremiumInfo, { linked: true }>, siteUrl: string): { html: string; kb: InlineButton[][] } | null {

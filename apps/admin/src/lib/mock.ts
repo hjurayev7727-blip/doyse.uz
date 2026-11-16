@@ -57,7 +57,7 @@ export function doyseCall(a: string, p: Record<string, unknown>): Record<string,
   ] };
   if (a === "adm.bot.set") return p.v === "faqat {n}" ? { err: "o'rinbosarlar: kerak {g,n}, bor {n}" } : { ok: 1, cur: p.v || null };
   if (a === "bc.count") return { ok: 1, n: 1834, off: 112 };
-  if (a === "plan.get") return { ok: 1, plan: { price: 99000, days: 30, yr_price: 690000, yr_days: 365, yr_on: 1, trial: 3, stars: 500, sale_pct: 0, sale_until: 0, payme: 1, click: 0, manual_on: 1, stars_on: 1, manual: "Karta: 8600 **** **** 1234 (Sulton J.)" }, stat: { act: 1204, tri: 88, sum: 41250000, stars: 12 } };
+  if (a === "plan.get") return { ok: 1, plan: { price: 19990, was: 100000, vip_was: 300000, vip_price: 49990, days: 30, yr_price: 690000, yr_days: 365, yr_on: 1, trial: 3, stars: 500, sale_pct: 0, sale_until: 0, payme: 1, click: 0, manual_on: 1, stars_on: 1, manual: "Karta: 8600 **** **** 1234 (Sulton J.)" }, stat: { act: 1204, tri: 88, sum: 41250000, stars: 12 } };
   if (a === "pay.list" && p.status === "paid") return { ok: 1, list: [{ id: "m80", gr: "dhn", name: "Sardor Karimov", method: "payme", amount: 99000, days: 30, status: "paid", ts: Date.now() - 864e5, done: Date.now() - 864e5 }] };
   if (a === "pay.list" && p.status) return { ok: 1, list: [] };
   if (a === "pay.list") return { ok: 1, list: [

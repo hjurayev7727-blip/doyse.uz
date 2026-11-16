@@ -272,12 +272,14 @@ describe("botda Premium", () => {
   const info = { linked: true as const, plans: [{ code: "oy1", title: "1 oy", price_uzs: 29000 }, { code: "oy3", title: "3 oy", price_uzs: 59000 }], card: "9860 0000 0000 0001", holder: "Ism", until: null, pending: false };
   const cb = (data: string, from = 42) => ({ update_id: 2, callback_query: { id: "q", from: { id: from, first_name: "A" }, data, message: { message_id: 5, chat: { id: from, type: "private" } } } });
 
-  it("/premium — tariflar tugmalari; bog‘lanmagan bo‘lsa — kirish tugmasi", async () => {
+  it("/premium — DOYSE tariflari (16.11): bugungi narx va DOYSE havolalari; bog‘lanmagan bo‘lsa — kirish tugmasi", async () => {
     const { d, sent } = deps({ premiumInfo: async () => info });
     await handleUpdate(msg("/premium"), d);
-    const kb = (sent[0].opts as { reply_markup: { inline_keyboard: { callback_data: string; text: string }[][] } }).reply_markup.inline_keyboard;
-    expect(kb.flat().map((b) => b.callback_data)).toEqual(["pp:oy1", "pp:oy3"]);
-    expect(kb[0][0].text).toContain("29");
+    const kb = (sent[0].opts as { reply_markup: { inline_keyboard: { url?: string; text: string }[][] } }).reply_markup.inline_keyboard;
+    expect(kb.flat().map((b) => b.url)).toEqual(["https://t.me/doyse_uz_bot?startapp=prem", "https://doyse.uz/#/narx"]);
+    expect(sent[0].html).toContain("19 990 so‘m");
+    expect(sent[0].html).toContain("odatiy narx <s>300 000</s>");
+    expect(sent[0].html).not.toContain("29 000");
     const other = deps();
     await handleUpdate(msg("/premium"), other.d);
     expect(other.sent[0].html).toContain("avval platformaga kiring");
@@ -303,7 +305,7 @@ describe("botda Premium", () => {
   it("/start premium (kanal tugmasi) — /premium kabi tariflar", async () => {
     const { d, sent } = deps({ premiumInfo: async () => info });
     await handleUpdate(msg("/start premium"), d);
-    expect(JSON.stringify(sent[0].opts)).toContain("pp:oy1");
+    expect(JSON.stringify(sent[0].opts)).toContain("startapp=prem");
   });
 
   it("rasm kelganda — chek qabul qilinadi", async () => {

@@ -10,6 +10,7 @@ import { operatorProfile, staffChats } from "@/lib/admin-chat";
 import { groupCourseSettings } from "@/lib/group-request";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { daysUntil } from "@/lib/dates";
+import { doyseNarx } from "@/lib/cached";
 import { examDate } from "@/lib/exam-date";
 import { readiness } from "@/lib/readiness";
 import { topicStats } from "@/lib/weekly";
@@ -71,14 +72,15 @@ export async function supportHistory(u: Pick<SupportUser, "userId" | "telegramId
 
 /** Bilim bazasi: faol Premium tariflari va Dars umumiy tariflari — har doim bazadan */
 export async function supportKnowledge(userId?: string | null): Promise<SupportKnowledge> {
-  const [{ data: plans }, course, { data: seats }, me] = await Promise.all([
-    db().from("plans").select("title, months, price_uzs, list_price_uzs, sale_until").eq("is_active", true).is("offer_until", null).order("sort").returns<SupportPlan[]>(),
+  // 16.11 (9-poll): A+ tariflari ko'rinmaydi — Premium/VIP DOYSE narxida (odatiy narx — list_price_uzs sifatida)
+  const [n, course, { data: seats }, me] = await Promise.all([
+    doyseNarx(),
     groupCourseSettings().catch(() => null),
     db().rpc("dars_free_seats"),
     userId ? studentFacts(userId).catch(() => []) : Promise.resolve([] as string[]),
   ]);
   return {
-    plans: plans ?? [], dars: (course?.options ?? []).map((o) => ({ title: o.title, price_uzs: o.price_uzs, months: o.months })),
+    plans: [{ title: "Premium (DOYSE, oylik)", months: 1, price_uzs: n.m, list_price_uzs: n.mw }, { title: "VIP (DOYSE, 30 kun)", months: 1, price_uzs: n.v, list_price_uzs: n.vw }] satisfies SupportPlan[], dars: (course?.options ?? []).map((o) => ({ title: o.title, price_uzs: o.price_uzs, months: o.months })),
     seats: (seats ?? []) as SupportSeat[], me,
   };
 }

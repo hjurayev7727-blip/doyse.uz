@@ -294,6 +294,7 @@ export function botDeps(api: BotApi): BotDeps {
         viaGroup,
         // Payme — asosiy usul: yoqilgan bo'lsa botda birinchi tugma Mini App'dagi Payme to'loviga
         payme: await (await import("@/lib/payme")).paymeActive().catch(() => false),
+        narx: await (await import("@/lib/cached")).doyseNarx(),
       };
     },
     async setPayPlan(telegramId, code) {

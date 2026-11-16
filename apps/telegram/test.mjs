@@ -75,7 +75,9 @@ const M6P = [['k-ink', 'k-bg'], ['k-ink', 'k-card'], ['k-mute', 'k-bg'], ['k-mut
   ['k-white', 'k-dark'], ['k-dark-tx', 'k-dark'], ['k-ok', 'k-ok-l'], ['k-no', 'k-no-l'], ['k-white', 'k-live'], ['k-white', 'k-grn-d'], ['k-white', 'k-red-d'],
   ['k-white', 'k-sky-d'], ['k-paper-tx', 'k-paper'], ['k-white', 'k-ink'], ['k-ok', 'k-hukm'], ['k-gold-ink', 'k-gold2'],
   // 16.11: neytral palitra (tugun, hikoya, guvohnoma — oq matn to‘q fonda) va to‘lov oynasi kartalari
-  ['k-white', 'k-dark'], ['k-white', 'k-dark2'], ['k-dark-tx', 'k-dark2'], ['k-ink', 'k-brand-l'], ['k-ink', 'k-chip'], ['k-ink', 'k-h2']];
+  ['k-white', 'k-dark'], ['k-white', 'k-dark2'], ['k-dark-tx', 'k-dark2'], ['k-ink', 'k-brand-l'], ['k-ink', 'k-chip'], ['k-ink', 'k-h2'],
+  // 16.11 «Sud muhri va hujjat»: qog‘oz karta (nom, chizilgan narx, izoh, muhr), «−80%», «Tavsiya etamiz» lentasi, taymer lentasi
+  ['k-ink', 'k-paper'], ['k-mute', 'k-paper'], ['k-red-d', 'k-paper'], ['k-white', 'k-red-d'], ['k-brand', 'k-ink']];
 for (const [a, b] of M6P) {
   assert.ok(K[a] && K[b], 'm6 token yo\'q: ' + a + '/' + b);
   const r = ratio(K[a], K[b]);
@@ -118,16 +120,25 @@ for (const [a, b] of M6P) {
   assert.deepEqual(r('?sp=j_ABCD12'), { k: 'sp', sp: 'j_ABCD12' });
   assert.equal(ctx.m6route('?hub=daily&spd=1'), null, 'ishlangan havola qayta ishlanmasin');
   assert.equal(ctx.m6route(''), null);
-  // to‘lov tariflari: narx serverdan; yillik tejami oylik × 12 ga nisbatan; narxsiz tarif yo‘q
-  const P = { ok: 1, plans: [{ k: 'm', price: 19000, days: 30 }, { k: 'y', price: 99000, days: 365, perMonth: 8137 }] }, T = { vip: { price: 49000, days: 30 } };
+  // to‘lov tariflari: narx serverdan; yillik tejami oylik × 12 ga nisbatan; narxsiz tarif yo‘q; was — chizilgan odatiy narx (16.11 «Bugungi narx»)
+  const P = { ok: 1, plans: [{ k: 'm', price: 19990, days: 30, was: 100000 }, { k: 'y', price: 99000, days: 365, perMonth: 8137, was: 0 }] }, T = { vip: { price: 49990, days: 30, was: 300000 } };
   const L = JSON.parse(JSON.stringify(ctx.m6plans(P, T, 'free')));
-  assert.deepEqual(L.map(x => [x.k, x.price]), [['y', 99000], ['m', 19000], ['vip', 49000]]);
-  assert.equal(L[0].save, Math.round((1 - 99000 / (19000 * 12)) * 100)); assert.equal(L[0].rec, undefined); assert.equal(L.find(x => x.k === 'vip').rec, 1, 'tavsiya — VIP (egasi 16.11)');
+  assert.deepEqual(L.map(x => [x.k, x.price, x.was, x.off]), [['y', 99000, 0, Math.round((1 - 99000 / (19990 * 12)) * 100)], ['m', 19990, 100000, 80], ['vip', 49990, 300000, 83]]);
+  assert.equal(L[0].save, Math.round((1 - 99000 / (19990 * 12)) * 100)); assert.equal(L[0].rec, undefined); assert.equal(L.find(x => x.k === 'vip').rec, 1, 'tavsiya — VIP (egasi 16.11)');
+  const L0 = ctx.m6plans({ plans: [{ k: 'm', price: 19990 }] }, { vip: { price: 49990, was: 40000 } }, 'free');
+  assert.deepEqual(JSON.parse(JSON.stringify(L0.map(x => [x.was, x.off]))), [[0, 0], [0, 0]], 'was yo‘q yoki narxdan kichik — chizilgan narx/foiz/muhr yo‘q');
   assert.equal(ctx.m6plans({ ok: 1, plans: [{ k: 'm', price: 19000, days: 30 }] }, T, 'free').map(x => x.k).join(), 'm,vip', 'yillik faqat aksiyada (yr_on=0 da server yubormaydi)');
   assert.ok(L.every(x => x.who), 'har tarifda «kim uchun» satri');
   assert.equal(ctx.m6plans(P, T, 'vip').map(x => x.k).join(), 'vip', 'VIP ga faqat VIP');
   assert.equal(ctx.m6plans({ plans: [{ k: 'm', price: 0 }] }, {}, 'free').length, 0, 'narxsiz tarif chiqmasin');
   assert.equal(ctx.m6plans(null, null, 'free').length, 0);
+  // taymer: Toshkent (UTC+5) 23:59:59 gacha; keyingi soniyada yangi kun
+  const tl = ctx.m6left, ts = s => Date.parse(s);
+  assert.equal(tl(ts('2026-11-16T18:59:59Z')), '00:00:00', 'Toshkentda 23:59:59');
+  assert.equal(tl(ts('2026-11-16T19:00:00Z')), '23:59:59', 'yarim tun — yangi kun');
+  assert.equal(tl(ts('2026-11-16T19:00:00.999Z')), '23:59:59');
+  assert.equal(tl(ts('2026-11-16T00:00:00Z')), '18:59:59', 'UTC 00:00 = Toshkent 05:00');
+  assert.equal(tl(ts('2026-11-16T12:30:15Z')), '06:29:44');
 }
 // 8. Statik: v6 qoidalari (16.11 audit)
 {
@@ -153,6 +164,10 @@ for (const [a, b] of M6P) {
   assert.doesNotMatch(js, /Millioner|Viktorina|Xotira'/, 'yolg‘on o‘yin tanlovi');
   assert.doesNotMatch(js, /DOYSE Premium'\]|'DOYSE Premium<\/span>'\+\(why/, 'to‘lov sarlavhasi tarifga mos');
   assert.match(js, /Pul avtomatik yechilmaydi/, 'kafolat satri');
+  assert.match(js, /Odatiy narx — kurs va material qiymati asosida belgilangan\. Bugungi narx Toshkent vaqti bilan 23:59 gacha amal qiladi\./, 'huquqiy izoh (NARX-SPEC 7)');
+  assert.match(js, /if\(!e\)return clearInterval\(PT\)/, 'oyna yopilganda taymer to‘xtaydi');
+  assert.doesNotMatch(js, /\/\/[^\n]*const p=L\.find/, 'to‘lov oynasida p izohda qolib ketmasin (ReferenceError)');
+  assert.doesNotMatch(js, /19 ?000|49 ?000|19 ?990|49 ?990/, 'Mini App da qo‘lda yozilgan narx');
   assert.doesNotMatch(js, /trial/, '3 kunlik sinov tugmasi qo‘shilmaydi');
   assert.doesNotMatch(js, /\.toLowerCase\(\)===mn/, 'reytingda «Siz» ism bo‘yicha');
   assert.match(m6c, /#m6\{max-width:30rem;margin:0 auto\}/, 'keng oynada markazlash');

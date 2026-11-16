@@ -83,13 +83,38 @@ const _rtS10=route;route=(...a)=>{_rtS10(...a);shell10();back10()};
 
 /* Narxlar: rol bo'yicha 4 karta emas, monetizatsiya bo'yicha 3 daraja — Bepul (hammasi cheklangan), Premium (erkin), VIP (cheklovsiz) */
 // 16.11 audit: har tarifda «kim uchun» satri; VIP — ustozlar tarifi; narx serverdan kelmasa sotib olish tugmasi ko'rinmaydi
-const TR10=()=>{const v=VIPN3();return [['bepul','Bepul','0 so‘m','Sinab ko‘rmoqchi bo‘lgan har kim uchun','Asosiy bo‘limlar kunlik chegara bilan',['Aqlli mashq, Blits va Diagnostika — kuniga 1 martadan','Fan imtihoni — haftasiga 1 marta','Telegram botda kuniga 3 ta test savoli','A+: 1-variant, kunlik test, kuniga 10 ta mashq savoli va 1 ta Blits','Kazusning qisqasi, videoning boshi','Jonli seminar va reyting','Ustozga: 2 ta sinf, 60 talaba, AI oyiga 20'],'#/','Bepul boshlash',' data-login',1],
- ['premium','Premium',PREM3(),'Har kuni tayyorlanayotgan abituriyent va talaba uchun',PREMY3()||'Erkin foydalanish',['A+ va barcha fanlar 1 obunada','A+ ning hamma variantlari, cheksiz mashq va Fan imtihoni','To‘liq video va kartochkalar','AI tushuntirish va yozma kazus bahosi','Duel va Premium klub'],'#/narx','Premium olish',' data-pmpr',!!STATS.p?.m],
- ['vip','VIP',v?`${fmt2(v)} so‘m/oy`:'Narx tez orada','Hech qanday cheklovsiz ishlamoqchi bo‘lgan o‘quvchi va ustoz uchun','Cheklovsiz · Premium ham ichida',['Premiumdagi hamma imkoniyat — o‘zingiz uchun','Sinflar va talabalar soni cheksiz (bepulda 2 sinf, 60 talaba)','AI bilan mashq yaratish cheksiz (bepulda oyiga 20)','Jonli seminar, doska, pult va jurnal','Talabalar natijasi va uyga vazifalar'],'#/narx','VIP olish',' data-v7buy',!!v,1]]};
-price3=()=>`<section class="sc3" id="narx3">${sh3('Narxlar','Bepul, Premium, VIP','Bepulda asosiy bo‘limlar kunlik chegara bilan ochiq; cheksiz mashq, duel, kartochka va AI Premiumda. VIP — Premium va ustoz uchun cheklovsiz.')}`+
- `<div class="pr3 pr10">${TR10().map(([r,n,p,w,s,L,u,b,at,can,hot])=>`<div class="pc3 rv2${hot?' hot':''}" data-pr="${r}">${hot?'<em>Tavsiya etamiz</em>':''}<b>${n}</b><strong${/\d/.test(p)?'':' class="tx3"'}>${p}</strong><p class="kim10">${w}</p><small>${s}</small><ul>${L.map(x=>`<li>${ic2(I3.ok,15)}${x}</li>`).join('')}</ul>${can?bt3(u,b,hot?'p':'g',at):''}</div>`).join('')}</div>`+
+// 16.11 «Bugungi narx» (9-poll): tarif — obyekt {r,n,p,w,per,kim,s,L,u,b,at,can,hot}; p — narx (so‘m, 0 = bepul, null = hali yo‘q), w — chizilgan odatiy narx
+const TR10=()=>{const v=VIPN3(),m=STATS.p?.m||0;return [
+ {r:'bepul',n:'Bepul',p:0,w:0,per:'doimo',kim:'Sinab ko‘rmoqchi bo‘lgan har kim uchun',s:'Asosiy bo‘limlar kunlik chegara bilan',L:['Aqlli mashq, Blits va Diagnostika — kuniga 1 martadan','Fan imtihoni — haftasiga 1 marta','Telegram botda kuniga 3 ta test savoli','A+: 1-variant, kunlik test, kuniga 10 ta mashq savoli va 1 ta Blits','Kazusning qisqasi, videoning boshi','Jonli seminar va reyting','Ustozga: 2 ta sinf, 60 talaba, AI oyiga 20'],u:'#/',b:'Bepul boshlash',at:' data-login',can:1},
+ {r:'premium',n:'Premium',p:m||null,w:PREMW3(),per:'oyiga',kim:'Har kuni tayyorlanayotgan abituriyent va talaba uchun',s:PREMY3()||'Erkin foydalanish',L:['A+ va barcha fanlar 1 obunada','A+ ning hamma variantlari, cheksiz mashq va Fan imtihoni','To‘liq video va kartochkalar','AI tushuntirish va yozma kazus bahosi','Duel va Premium klub'],u:'#/narx',b:'Premium olish',at:' data-pmpr',can:!!m},
+ {r:'vip',n:'VIP',p:v||null,w:VIPW3(),per:'30 kunga',kim:'Hech qanday cheklovsiz ishlamoqchi bo‘lgan o‘quvchi va ustoz uchun',s:'Cheklovsiz · Premium ham ichida',L:['Premiumdagi hamma imkoniyat — o‘zingiz uchun','Sinflar va talabalar soni cheksiz (bepulda 2 sinf, 60 talaba)','AI bilan mashq yaratish cheksiz (bepulda oyiga 20)','Jonli seminar, doska, pult va jurnal','Talabalar natijasi va uyga vazifalar'],u:'#/narx',b:'VIP olish',at:' data-v7buy',can:!!v,hot:1}]};
+/* «Sud muhri va hujjat»: har tarif — bir xil hujjat varag'i; chegirmali kartada qiyshiq ikki halqali «BUGUNGI NARX» muhri (bezak, aria-hidden) */
+const muhr16=id=>`<svg class="mh16" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><defs><path id="mh16${id}" d="M22,60a38,38 0 1,1 76,0a38,38 0 1,1 -76,0"/></defs>`+
+ `<circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="60" cy="60" r="51" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="30" fill="none" stroke="currentColor" stroke-width="1.5"/>`+
+ `<text font-size="10.5" font-weight="800" fill="currentColor"><textPath href="#mh16${id}" textLength="232" lengthAdjust="spacing">BUGUNGI NARX · BUGUNGI NARX ·</textPath></text>`+
+ `<path d="M60 39l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="currentColor"/><text x="60" y="71" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="1.5" fill="currentColor">DOYSE</text></svg>`;
+const card16=(x,i)=>{const o=OFF3(x.p,x.w);return `<article class="nk16 rv2${x.hot?' hot':''}" data-pr="${x.r}">${x.hot?'<p class="rb16">Tavsiya etamiz</p>':''}`+
+ `<header><small>Tarif № ${i+1}</small><h3>${x.n}</h3></header>`+
+ `<div class="pz16${o?' on':''}"><p class="ow16p">${o?`<s>${fmt2(x.w)} so‘m</s> <small>odatiy narx</small>`:'&nbsp;'}</p>`+
+ `<p class="nw16">${x.p==null?'<b class="tx16">Narx tez orada</b>':`<b>${fmt2(x.p)}</b> so‘m <small>${x.per}</small>`}</p>`+
+ `<p class="of16p">${o?`<span class="of16">−${o}%</span>`:'&nbsp;'}</p>${o?muhr16(x.r):''}</div>`+
+ `<p class="kim10">${x.kim}</p><small class="sb16">${x.s}</small><ul>${x.L.map(z=>`<li>${ic2(I3.ok,15)}${z}</li>`).join('')}</ul>${x.can?bt3(x.u,x.b,x.hot?'p':'g',x.at):''}</article>`};
+// taymer — sof hisob (test: apps/api/test/narx16.unit.mjs): Toshkent (UTC+5, yozgi vaqt yo'q) bo'yicha shu kungi 23:59:59 gacha qolgan soniya; yarim tunda 86399 dan qayta
+function vaqt16(ms){const D=864e5,t=((ms+18e6)%D+D)%D;return 86399-Math.floor(t/1e3)}
+function hms16(s){return [s/3600|0,s/60%60|0,s%60].map(x=>String(x).padStart(2,'0')).join(':')}
+function lbl16(s){const h=s/3600|0,m=s/60%60|0;return `Bugungi narx tugashiga ${h?h+' soat ':''}${m} daqiqa qoldi`}
+price3=()=>{const T=TR10(),d=T.some(x=>OFF3(x.p,x.w)),s=vaqt16(Date.now());
+ return `<section class="sc3 nx16" id="narx3">${sh3('Narxlar','Bepul, Premium, VIP','Bepulda asosiy bo‘limlar kunlik chegara bilan ochiq; cheksiz mashq, duel, kartochka va AI Premiumda. VIP — Premium va ustoz uchun cheklovsiz.')}`+
+ (d?`<p class="tm16" role="timer" aria-label="${lbl16(s)}" data-tm16><b>Bugungi narx</b><span aria-hidden="true">·</span>tugashiga <time>${hms16(s)}</time></p>`:'')+
+ `<div class="pr16">${T.map(card16).join('')}</div>`+
+ (d?'<p class="lg16">Odatiy narx — kurs va material qiymati asosida belgilangan. Bugungi narx Toshkent vaqti bilan 23:59 gacha amal qiladi.</p>':'')+
  `<div class="acts2" style="justify-content:center;margin:14px 0 4px"><button class="bn3 bg3" data-trial10>3 kun bepul sinab ko‘rish</button></div>`+
- `<p class="nt3">Ekspert kurslari alohida sotiladi. To‘lov Payme orqali yoki Telegram ilovasida; pul avtomatik yechilmaydi.</p></section>`;
+ `<p class="nt3">Ekspert kurslari alohida sotiladi. To‘lov Payme orqali yoki Telegram ilovasida; pul avtomatik yechilmaydi.</p></section>`};
+// har soniya yangilanadi; sahifadan chiqilganda (route) to'xtaydi. aria-label — faqat daqiqa o'zgarganda (ekran o'quvchi har soniya o'qimasin)
+let tm16=0;
+function tick16(){const el=document.querySelector('[data-tm16]');if(!el){clearInterval(tm16);tm16=0;return}
+ const s=vaqt16(Date.now()),l=lbl16(s);el.querySelector('time').textContent=hms16(s);if(el.getAttribute('aria-label')!==l)el.setAttribute('aria-label',l)}
+const _rt16=route;route=(...a)=>{_rt16(...a);clearInterval(tm16);tm16=document.querySelector('[data-tm16]')?setInterval(tick16,1e3):0};
 // 12.11 28-poll: saytda Payme — Premium (pay.new), VIP (web.vip.buy) va kurs (web.ak.buy); Payme o'chiq bo'lsa — eski yo'l (Mini App / qo'lda)
 const PMERR={method:'Payme hozircha yoqilmagan — Telegram ilovasida to‘lash mumkin.',slow:'Juda ko‘p urinish. Bir daqiqadan keyin qayta urinib ko‘ring.',owned:'Bu daraja allaqachon ochiq.',kurs:'Bu kurs hozir sotuvda emas.',noust:'Akkaunt bloklangan. Admin bilan bog‘laning.',auth:'Kirish muddati tugagan — qayta kiring.',srv:'Serverda xato. Birozdan keyin qayta urinib ko‘ring.',undefined:'Tarmoq xatosi — internetni tekshiring.'};
 // 16.11 audit: Telegram'ga ogohlantirishsiz chiqarilmaydi — avval oyna; Telegram'siz (Google) hisobga «Telegramni ulash»

@@ -39,7 +39,7 @@ ok(r.kb?.inline_keyboard?.[0]?.[0]?.callback_data === 'pm' && !r.text.includes('
   const S2 = mk(Date.now() + 68.5 * D, { method: 'payme', amount: 49000, days: 120 }), plan = await planOf(S2);
   let c = await semCredit(S2, 'pk1'); ok(c?.days === 68 && c.sum === 27700, 'semCredit: 68 kun → 27 700', c);
   let p = await priceFor(S2, plan, 'pk1', 'y'); ok(p.price === 71300 && p.days === 297 && p.credit === 27700, 'yillik: 99 000 − 27 700 = 71 300, 297 kun', p);
-  p = await priceFor(S2, plan, 'pk1', 'm'); ok(p.price === 19000 && !p.credit, 'oylikka chegirma yo‘q', p);
+  p = await priceFor(S2, plan, 'pk1', 'm'); ok(p.price === 19990 && !p.credit, 'oylikka chegirma yo‘q', p);
   ok(!(await semCredit(mk(Date.now() + 200 * D, { method: 'payme', amount: 71300, days: 297 }), 'pk1')), 'oxirgisi yillik — qayta chegirilmaydi');
   ok(!(await semCredit(mk(Date.now() - D, { method: 'payme', amount: 49000, days: 120 }), 'pk1')), 'tugagan semestr — chegirma yo‘q');
   c = await semCredit(mk(Date.now() + 60.2 * D, { method: 'stars', amount: 258, days: 120 }), 'pk1'); ok(c?.sum === 24500, 'Stars semestr — 49 000 asosida', c); }

@@ -34,7 +34,7 @@ r = await api({ a: 'bank', gr: '104' }); ok(r.prem === 0 && r.free === 0, 'stand
 r = await api({ a: 'bank', gr: '105', ...ST }); ok(r.prem === 0 && !Object.keys(r.bank.Q).length, 'obunasiz talaba — savolsiz');
 r = await api({ a: 'bank', gr: '105', ...ST, pin: '9999' }); ok(r.prem === 0, 'noto\'g\'ri PIN — premium yo\'q');
 r = await api({ a: 'tahlil', ...ST }); ok(r.err === 'premium', 'tahlil — premium kerak', r);
-r = await api({ a: 'sub.status', ...ST }); ok(r.ok && r.on === 0 && r.trialUsed === 0 && r.price === 19000 && r.methods.click && r.methods.payme && !r.methods.manual, 'sub.status', r);
+r = await api({ a: 'sub.status', ...ST }); ok(r.ok && r.on === 0 && r.trialUsed === 0 && r.price === 19990 && r.methods.click && r.methods.payme && !r.methods.manual, 'sub.status', r);
 r = await api({ a: 'sub.status', gr: '105', name: 'Karimov Aziz', pin: '0000' }); ok(r.err === 'auth', 'sub.status: begona PIN');
 
 // --- 3. sinov davri ---

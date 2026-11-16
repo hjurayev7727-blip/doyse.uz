@@ -20,15 +20,15 @@ export async function sendAdsNurture(): Promise<number> {
   const admin = createSupabaseAdmin();
   const data = (await admin.rpc("ads_nurture_due", { p_limit: 60 })).data as Due[] | null;
   if (!data?.length) return 0;
-  const [mocks, high, seats, plans] = await Promise.all([
+  const [mocks, high, seats] = await Promise.all([
     admin.from("attempts").select("*", { count: "exact", head: true }).eq("mode", "mock").not("finished_at", "is", null),
     admin.from("attempts").select("*", { count: "exact", head: true }).eq("mode", "mock").not("finished_at", "is", null).gte("scaled_score", 45),
     admin.rpc("dars_free_seats"),
-    admin.from("plans").select("title, price_uzs").eq("is_active", true).is("offer_until", null).order("sort").returns<{ title: string; price_uzs: number }[]>(),
   ]);
   const base = {
     proof: { mocks: mocks.count ?? 0, high: high.count ?? 0 }, seats: (seats.data ?? []) as NurtureCtx["seats"],
-    premiumPrices: (plans.data ?? []).map((p) => ({ title: p.title, price: p.price_uzs })),
+    // 16.11 (9-poll): A+ tariflari ko'rinmaydi — ularga −20% promo (premium48) yuborilmaydi; Premium — DOYSE narxida
+    premiumPrices: [] as NurtureCtx["premiumPrices"],
   };
   const site = env().NEXT_PUBLIC_SITE_URL;
   let sent = 0;

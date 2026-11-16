@@ -3,13 +3,14 @@ import { FREE_DAILY_LIMIT } from "@/lib/practice";
 import { NextResponse, type NextRequest } from "next/server";
 import { BotApiError, esc } from "@/lib/bot/api";
 import { broadcast } from "@/lib/bot/broadcast";
-import { openApp, planButtonText } from "@/lib/bot/handler";
+import { openApp } from "@/lib/bot/handler";
+import { doyseNarx } from "@/lib/cached";
+import { DOYSE_PAY_TG, DOYSE_PAY_WEB, narxQatorlar } from "@/lib/bugungi-narx";
 import { botApi, flushReferralNotices, notifyUser } from "@/lib/bot/server";
 import { sendDueChannelPosts } from "@/lib/channel";
-import { PAYME_LINE, trialOfferText, trialProgressText, type TrialProgress } from "@/lib/marketing-text";
+import { trialProgressText, type TrialProgress } from "@/lib/marketing-text";
 import { broadcastTodaysContests, ensureWeeklyContest, queueContestResults, sendDailyReport, syncBotCommands } from "@/lib/marketing";
 import { finishMock } from "@/lib/mock-server";
-import { paymeActive } from "@/lib/payme";
 import { cronSecret, env } from "@/lib/env";
 import { secretEquals } from "@/lib/secure-compare";
 import { renderBotText } from "@/lib/bot-texts";
@@ -74,9 +75,8 @@ export async function GET(request: NextRequest) {
     .eq("is_active", true).is("offer_until", null).order("sort")
     .returns<{ title: string; price_uzs: number; list_price_uzs: number | null; sale_until: string | null; ends_on: string | null }[]>();
   const live = (offers ?? []).filter((p) => !p.ends_on || Date.parse(p.ends_on) > Date.now());
-  // Payme — asosiy usul (09.10): yoqilgan bo'lsa birinchi tugma Mini App'dagi Payme to'loviga, karta + chek — ikkinchi
-  const payme = (trials ?? []).length ? await paymeActive().catch(() => false) : false;
-  const offerLine = live.length ? `\n\n${live.map((p) => `💎 ${esc(planButtonText(p))}`).join("\n")}${payme ? `\n\n${PAYME_LINE}` : ""}` : "";
+  // 16.11 (9-poll): xabarda A+ tariflari emas — DOYSE «bugungi narx», to'lov DOYSE oqimida (Mini App yoki doyse.uz)
+  const offerLine = (trials ?? []).length ? `\n\n${narxQatorlar(await doyseNarx())}` : "";
   // Sinov tugaganlarga 24 soatlik shaxsiy taklif (tariflar admin yoqqanda faol)
   const { data: trialOffers } = await admin.from("plans").select("title, price_uzs, list_price_uzs")
     .eq("is_active", true).eq("offer_trial", true).order("sort")
@@ -88,24 +88,18 @@ export async function GET(request: NextRequest) {
       ? `${name}, bepul Premium sinovingiz <b>ertaga tugaydi</b> ⏳\n\nBugun ulgurib qoling: sinov variantlari, javob va izohlar. Davom ettirish uchun Premium’ni oling.`
       : `${name}, 3 kunlik bepul sinov tugadi. Hisobingiz bepul tarifga o‘tdi — kunlik test va kuniga ${FREE_DAILY_LIMIT} ta mashq savoli ochiq qoladi.\n\nTo‘liq tayyorgarlik uchun Premium’ni oling 👇`;
     const { data: progress } = await admin.rpc("trial_progress", { p_user: t.user_id });
-    let offer = offerLine;
     if (t.kind === "end" && trialOffers?.length) {
       const until = new Date(Date.now() + 24 * 3600_000);
       await admin.from("profiles").update({ trial_offer_until: until.toISOString() }).eq("id", t.user_id);
-      offer = trialOfferText(trialOffers, until, payme);
     } else if (t.kind === "end" && live.length) {
       // 08.10 qarori: sinov tugaganda 24 soatlik shaxsiy −30% (Premium) — to'lov summalariga avtomatik qo'llanadi
       const until = new Date(Date.now() + 24 * 3600_000);
       await admin.from("profiles").update({ discount_code: "SINOV30", discount_pct: 30, discount_scope: "premium", discount_until: until.toISOString() }).eq("id", t.user_id);
-      offer = trialOfferText(live.map((p) => ({ title: p.title, price_uzs: Math.round((p.price_uzs * 0.7) / 1000) * 1000, list_price_uzs: p.price_uzs })), until, payme)
-        .replace("Faqat siz uchun, 24 soat", "Faqat siz uchun, 24 soat — −30%");
     }
     try {
-      await api.sendMessage(t.telegram_id, html + trialProgressText(progress as TrialProgress | null) + offer, {
+      await api.sendMessage(t.telegram_id, html + trialProgressText(progress as TrialProgress | null) + offerLine, {
         reply_markup: {
-          inline_keyboard: payme
-            ? [...openApp(site, "💳 Payme orqali olish", "/app/premium"), [{ text: "🧾 Karta + chek (botda)", callback_data: "pm:" }]]
-            : [[{ text: "💎 Botda olish", callback_data: "pm:" }], ...openApp(site, "🌐 Saytda olish", "/app/premium")],
+          inline_keyboard: [[{ text: "💎 DOYSE’da olish", url: DOYSE_PAY_TG }], [{ text: "🌐 doyse.uz orqali", url: DOYSE_PAY_WEB }]],
         },
       });
       await admin.from("profiles").update({ trial_notice: t.kind }).eq("id", t.user_id);

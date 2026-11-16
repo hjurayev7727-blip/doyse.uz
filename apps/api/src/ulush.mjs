@@ -1,7 +1,7 @@
 // Ustoz ulushi — sof mantiq (D1/Cloudflare importsiz: test/ustpul.unit.mjs oddiy node da yuradi). Chaqiruv: premium.mjs orderPaid → ustpul.mjs.
 import { now } from './util.mjs';
 
-export const VIP = { narx: 49000, kun: 30, ulush: 0.2 };
+export const VIP = { narx: 49990, kun: 30, ulush: 0.2 };
 
 // Ulush daftari — D1: har buyurtma bitta qator (kv dagi «o'qi-o'zgartir-yoz» ikki to'lov bir vaqtda kelsa bittasini yo'qotardi)
 const SQL = 'CREATE TABLE IF NOT EXISTS ustpul (oid TEXT PRIMARY KEY, ust INTEGER NOT NULL, tg INTEGER, sum INTEGER NOT NULL, ts INTEGER NOT NULL, paid INTEGER NOT NULL DEFAULT 0)';

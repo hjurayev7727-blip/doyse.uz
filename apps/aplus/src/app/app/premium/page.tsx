@@ -2,20 +2,17 @@ import { track } from "@/lib/analytics";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { PromoForm } from "./promo-form";
-import { DiscountCountdown } from "@/components/discount-countdown";
-import { platformStats } from "@/lib/cached";
+import { doyseNarx, platformStats } from "@/lib/cached";
+import { NarxMuhr } from "@/components/narx-muhr";
 import { RequestForm } from "../dars/request-form";
 import { renewalForm } from "../dars/renewal";
-import { activeDiscount, applyDiscount } from "@/lib/discount";
+import { activeDiscount } from "@/lib/discount";
 import Link from "next/link";
 import { AI_DAILY_LIMIT } from "@/lib/ai-server";
 import { requireUser } from "@/lib/auth";
-import { formatUzs, type ManualPaymentSettings, type Plan } from "@/lib/payments";
-import { discountPct, saleUntilText } from "@/lib/price";
-import { paymeActive } from "@/lib/payme";
+import { formatUzs } from "@/lib/payments";
 import { FREE_DAILY_LIMIT } from "@/lib/practice";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
-import { PayForm } from "./pay-form";
 import { PremiumHead } from "./head";
 import { readiness, type SkillRow } from "@/lib/readiness";
 import { serverNow } from "@/lib/dates";
@@ -56,7 +53,7 @@ const fmtDate = (s: string) => new Date(s).toLocaleDateString("uz-UZ", { timeZon
 
 export default async function PremiumPage({ searchParams }: PageProps<"/app/premium">) {
   const { supabase, userId, profile } = await requireUser();
-  const [disc, stats] = await Promise.all([activeDiscount(userId), platformStats()]);
+  const [disc, stats, narx] = await Promise.all([activeDiscount(userId), platformStats(), doyseNarx()]);
   // Premium beradigan Dars guruhi a'zosi: Premium tariflari emas — faqat Dars narxi va to'lovi
   const { data: gm } = await supabase.from("group_members").select("group_id, paid_until, groups(name, grants_premium)").eq("user_id", userId)
     .returns<{ group_id: number; paid_until: string | null; groups: { name: string; grants_premium: boolean } | null }[]>();
@@ -72,11 +69,9 @@ export default async function PremiumPage({ searchParams }: PageProps<"/app/prem
   const paymeParam = sp.payme;
   const sinov = typeof sp.sinov === "string" ? sp.sinov : null;
   const paymeCode = typeof paymeParam === "string" ? paymeParam : null;
-  await createSupabaseAdmin().rpc("end_expired_sales"); // chegirma muddati o'tgan bo'lsa — asosiy narxga qaytadi
-  const [{ data: until }, { data: plans }, { data: settings }, { data: payments }, { data: premium }, { data: skills }, { data: me }] = await Promise.all([
+  await createSupabaseAdmin().rpc("end_expired_sales"); // chegirma muddati o'tgan bo'lsa — asosiy narxga qaytadi (bot va eski to'lov oqimi uchun)
+  const [{ data: until }, { data: payments }, { data: premium }, { data: skills }, { data: me }] = await Promise.all([
     supabase.rpc("my_premium_until"),
-    supabase.from("plans").select("code, title, months, price_uzs, sort, list_price_uzs, sale_until").order("sort").returns<Plan[]>(),
-    supabase.from("app_settings").select("value").eq("key", "manual_payment").maybeSingle<{ value: ManualPaymentSettings }>(),
     supabase
       .from("payments")
       .select("id, amount_uzs, months, status, created_at, paid_at, reject_reason, provider")
@@ -97,12 +92,6 @@ export default async function PremiumPage({ searchParams }: PageProps<"/app/prem
     paymeCode && /^A[A-Z0-9]{9}$/.test(paymeCode)
       ? (await createSupabaseAdmin().from("payme_orders").select("status").eq("code", paymeCode).eq("user_id", userId).maybeSingle<{ status: string }>()).data
       : null;
-  // Payme: sozlangan va admin yoqqan bo'lsa (kassa Payme'da faollashguncha yashirin)
-  const payme = await paymeActive();
-
-  const pay = settings?.value;
-  const pending = (payments ?? []).some((p) => p.status === "pending");
-  const canPayManually = Boolean(pay?.card?.trim()) && (plans ?? []).length > 0;
 
   return (
     <div className="A sec-aplus mx-auto max-w-2xl space-y-6" data-live>
@@ -137,9 +126,6 @@ export default async function PremiumPage({ searchParams }: PageProps<"/app/prem
         </p>
       )}
 
-      {!viaGroup && disc && applyDiscount(100000, disc, "premium") < 100000 && (
-        <DiscountCountdown code={disc.code} pct={disc.pct} scope={disc.scope} until={disc.until} href="#tolov" cta="Tarifni tanlash — narxlar kamaytirildi" />
-      )}
       {/* Ishonch: faqat bazadagi haqiqiy raqamlar */}
       <div className="grid grid-cols-4 gap-2 text-center">
         {[
@@ -170,19 +156,11 @@ export default async function PremiumPage({ searchParams }: PageProps<"/app/prem
           ) : null}
         </section>
       )}
-      {!viaGroup && (plans ?? []).length > 0 && (
+      {/* 16.11 (9-poll): A+ ning o'z tariflari ko'rinmaydi — DOYSE Premium/VIP «Bugungi narx»; to'lov DOYSE oqimida. Eski PayForm va plans jadvali turibdi */}
+      {!viaGroup && (
         <section id="tolov" className="scroll-mt-20 space-y-4">
           <h2 className="text-lg font-bold">{premium ? "Muddatni uzaytirish" : "Tarifni tanlang"}</h2>
-          <PayForm
-            payme={payme}
-            card={canPayManually ? { number: pay!.card, holder: pay!.holder, note: pay!.note } : null}
-            manualPending={pending}
-            plans={(plans ?? []).map((p) => ({
-              code: p.code, title: p.title, months: p.months, priceUzs: applyDiscount(p.price_uzs, disc, "premium"), price: formatUzs(applyDiscount(p.price_uzs, disc, "premium")),
-              oldPrice: applyDiscount(p.price_uzs, disc, "premium") < p.price_uzs ? formatUzs(p.price_uzs) : discountPct(p.price_uzs, p.list_price_uzs) ? formatUzs(p.list_price_uzs!) : null,
-              saleUntil: discountPct(p.price_uzs, p.list_price_uzs) && p.sale_until ? `${saleUntilText(p.sale_until)}gacha` : null,
-            }))}
-          />
+          <NarxMuhr narx={narx} />
         </section>
       )}
 

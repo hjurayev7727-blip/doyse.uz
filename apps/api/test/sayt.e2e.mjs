@@ -381,7 +381,7 @@ ok((await A({ a: 'web.ug.ai', token: ST, type: 'quiz', src: 'bank', topic: 'yoq-
   const pp = await A({ a: 'pay.new', stok: use.stok, method: 'payme', site: 1 }), q1 = dec(pp.url);
   ok(pp.ok && /paycom\.uz/.test(pp.url) && q1.includes('ac.order_id=' + pp.id) && q1.includes('/#/profil?paid=' + pp.id), 'Payme: Premium saytdan, qaytish saytga', { id: pp.id, q1, err: pp.err });
   const vp = await A({ a: 'web.vip.buy', token: S2, method: 'payme' }), q2 = dec(vp.url);
-  ok(vp.ok && vp.id?.startsWith('V') && vp.amount === 49000 && q2.includes('a=4900000'), 'Payme: VIP (talaba ham)', { vp, q2 });
+  ok(vp.ok && vp.id?.startsWith('V') && vp.amount === 49990 && q2.includes('a=4999000'), 'Payme: VIP (talaba ham)', { vp, q2 });
   const kp = await A({ a: 'web.ak.buy', token: S2, kod: 'ai-yurist', daraja: 'asosiy', method: 'payme' });
   ok(kp.ok ? kp.id.startsWith('K') && dec(kp.url).includes('/#/akademiya/ai-yurist?paid=') : ['kurs', 'owned'].includes(kp.err), 'Payme: kurs (sotuvdagi bo‘lsa — havola)', kp); }
 // 12.11 28-poll: bitta umumiy hisob — boshqa fanda ishlangan mashq ham XP va to'g'ri javoblarga qo'shiladi; unvon Bronza–Olmos

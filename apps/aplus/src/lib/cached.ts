@@ -1,6 +1,7 @@
 import "server-only";
 import { unstable_cache } from "next/cache";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
+import { NARX_ZAXIRA, parseNarx, type DoyseNarx } from "@/lib/bugungi-narx";
 
 /** Mavzular bo'yicha savollar soni — deyarli o'zgarmaydi; 10 daqiqa keshlanadi (har sahifada 3 600+ savolni sanamaslik uchun) */
 export const topicQuestionCounts = unstable_cache(
@@ -48,4 +49,18 @@ export const weekRanks = unstable_cache(
   },
   ["leaderboard_ranks_week"],
   { revalidate: 60 },
+);
+
+/** DOYSE tariflari (Premium/VIP + odatiy narxlar) — doyse.uz ommaviy statistikasidan, 10 daqiqa keshlanadi; kelmasa — zaxira */
+export const doyseNarx = unstable_cache(
+  async (): Promise<DoyseNarx> => {
+    try {
+      const r = await fetch(`${process.env.DOYSE_API_URL || "https://doyse.uz/api"}?action=stats`, { signal: AbortSignal.timeout(3500) });
+      return parseNarx(r.ok ? await r.json() : null);
+    } catch {
+      return NARX_ZAXIRA;
+    }
+  },
+  ["doyse_narx"],
+  { revalidate: 600 },
 );

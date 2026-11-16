@@ -489,15 +489,33 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
 #m6 svg.i.on{fill:var(--k-red);stroke:var(--k-red)}
 .wlg i{display:inline-block;width:.625rem;height:.625rem;border-radius:3px;background:var(--k-chip);margin:0 3px 0 6px;vertical-align:-1px}
 .wlg i.r{background:var(--k-red)}.wlg i.y{background:var(--k-brand)}.wlg i.g{background:var(--k-grn)}
-/* to‘lov oynasi (16.11 qarori 7): bitta asosiy tugma, tariflar — tanlov kartalari */
+/* to‘lov oynasi (16.11 qarori 7): bitta asosiy tugma, tariflar — tanlov kartalari.
+   «Sud muhri va hujjat» (16.11, NARX-SPEC 5): har karta — bir xil tuzilishdagi hujjat varag‘i (qog‘oz foni, ingichka ichki ramka),
+   chizilgan odatiy narx, katta yangi narx, «−80%», o‘ngda qiyshiq ikki halqali «BUGUNGI NARX» muhri; VIP — «Tavsiya etamiz» lentasi va qora ramka */
 .pay h2{margin:0;font-size:1.5rem;line-height:1.1}
 .pay .gi{font-size:1.75rem;color:var(--k-brand);flex:none}
 .pay .k-x{background:var(--k-dark2)!important;color:var(--k-white)}
 .pay .bn{font-weight:700;font-size:.875rem;gap:8px}.pay .bn svg.i{color:var(--k-brand)}
-.plans{display:flex;flex-direction:column;gap:8px}
-.plan{display:flex!important;flex-direction:column;gap:2px;width:100%;min-height:44px;padding:10px 12px!important;border-radius:14px;background:var(--k-dark2)!important;border:2px solid var(--k-dark3)!important;color:var(--k-white);text-align:left!important}
-.plan[aria-checked="true"]{border-color:var(--k-brand)!important;box-shadow:0 0 0 1px var(--k-brand)}
-.plan .pt{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.plan .pt b{font-family:var(--f-d);font-size:1.0625rem}
-.plan .rec{font-size:.75rem;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--k-brand);color:var(--k-ink)}
-.plan .pp{font-size:.875rem;font-weight:700}.plan .pp b{font-size:1.125rem}
-.plan small{font-size:.8125rem;color:var(--k-dark-tx);font-weight:600}
+.pay .tmr{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:4px 6px;padding:8px 12px;border-radius:10px;background:var(--k-brand);color:var(--k-ink);font-weight:800;font-size:.875rem;text-align:center}
+.pay .tmr b{font-family:var(--f-d);font-size:1.125rem;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.pay .lgl{font-size:.75rem;font-weight:600;line-height:1.4}
+.plans{display:flex;flex-direction:column;gap:16px;margin-top:6px}
+.plan{position:relative;display:grid!important;grid-template-columns:minmax(0,1fr) 4.5rem;column-gap:8px;row-gap:3px;align-items:center;width:100%;min-height:44px;padding:16px 12px 12px 14px!important;border-radius:6px;background:var(--k-paper)!important;border:1px solid var(--k-paper-bd)!important;box-shadow:inset 0 0 0 4px var(--k-paper),inset 0 0 0 5px var(--k-paper-ln);color:var(--k-ink);text-align:left!important}
+.plan>*{grid-column:1}
+.plan[aria-checked="true"]{border-color:var(--k-brand-d)!important;outline:3px solid var(--k-brand);outline-offset:0}
+.plan.rec{border:2px solid var(--k-ink)!important}
+.plan:focus-visible{outline:3px solid var(--k-sky);outline-offset:2px}
+.plan .rib{position:absolute;top:-.75rem;left:12px;font-size:.75rem;font-weight:800;letter-spacing:.06em;padding:3px 10px;border-radius:4px;background:var(--k-ink);color:var(--k-brand)}
+.plan .pn{display:flex;align-items:center;gap:8px;font-family:var(--f-d);font-weight:800;font-size:.875rem;letter-spacing:.14em;text-transform:uppercase}
+.plan .rd{flex:none;width:1.125rem;height:1.125rem;border-radius:50%;border:2px solid var(--k-mute);background:var(--k-white)}
+.plan[aria-checked="true"] .rd{border-color:var(--k-ink);background:var(--k-brand);box-shadow:inset 0 0 0 3px var(--k-white)}
+.plan .pw{font-size:.8125rem;font-weight:700;color:var(--k-mute)}
+.plan .pw s{text-decoration:line-through 2px var(--k-red-d)}
+.plan .pw span{font-size:.75rem;font-weight:600}
+.plan .pp{font-size:.875rem;font-weight:700;line-height:1.3}
+.plan .pp b{font-family:var(--f-d);font-size:1.625rem;font-weight:800;line-height:1}
+.plan .off{display:inline-block;font-size:.75rem;font-weight:800;padding:2px 6px;border-radius:4px;background:var(--k-red-d);color:var(--k-white);vertical-align:3px}
+.plan small{grid-column:1/-1;font-size:.8125rem;color:var(--k-paper-tx);font-weight:600}
+.plan .pseal{grid-column:2;grid-row:1/4;justify-self:center;display:grid;place-content:center;width:4.5rem;height:4.5rem;border-radius:50%;border:4px double var(--k-red-d);color:var(--k-red-d);font-family:var(--f-d);font-weight:800;font-size:.75rem;line-height:1.1;letter-spacing:.02em;text-transform:uppercase;text-align:center;transform:rotate(-10deg);opacity:.9;animation:k-pseal .35s .15s both}
+@keyframes k-pseal{from{opacity:0;transform:rotate(-10deg) scale(1.4)}}
+@media (prefers-reduced-motion:reduce){.plan .pseal{animation:none}}

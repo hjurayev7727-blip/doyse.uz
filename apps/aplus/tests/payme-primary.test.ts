@@ -8,7 +8,7 @@ import { PAYME_RECOMMENDED, payMethodLayout } from "@/lib/pay-methods";
 import { discountEndingText, paymentNudgeText } from "@/lib/payment-nudge-text";
 
 const SITE = "https://aplus.test";
-type Kb = { text: string; callback_data?: string; web_app?: { url: string } }[][];
+type Kb = { text: string; url?: string; callback_data?: string; web_app?: { url: string } }[][];
 
 describe("Mini App: to'lov usullari tartibi", () => {
   it("Payme yoqilgan — birinchi va asosiy; Stars va karta pastda", () => {
@@ -70,12 +70,12 @@ describe("bot: /premium — Payme birinchi", () => {
     return { d, sent, api };
   }
 
-  it("/premium xabari Payme tugmasi bilan yuboriladi", async () => {
+  it("/premium xabari (16.11) — DOYSE to'lov oynasiga, A+ Payme emas", async () => {
     const { d, sent } = deps({ ...base, payme: true });
     await handleUpdate({ update_id: 1, message: { message_id: 1, from: { id: 42, first_name: "A" }, chat: { id: 42, type: "private" }, text: "/premium" } }, d);
     const kb = (sent[0].opts as { reply_markup: { inline_keyboard: Kb } }).reply_markup.inline_keyboard;
-    expect(kb[0][0].text).toBe("💳 Payme orqali to‘lash");
-    expect(kb[0][0].web_app).toBeTruthy();
+    expect(kb[0][0].url).toBe("https://t.me/doyse_uz_bot?startapp=prem");
+    expect(kb[0][0].web_app).toBeUndefined();
   });
 
   it("tarif tanlanganda (karta yo'li) — Payme tez yo'l eslatmasi va tugmasi", async () => {

@@ -49,7 +49,7 @@ ok((await api({ a: 'tg.auth', init: I(1) })).sgr === '105', 'A — 105-guruhda')
 // 2) v33.home — boshlang'ich holat
 let h = await api({ a: 'v33.home', stok: sa });
 ok(h.ok && h.rank.k === 'bronza' && h.rank.next.k === 'kumush' && h.rank.up === null, 'home: Bronza, keyingisi Kumush, tantana yo‘q', h.rank);
-ok(h.prem === 0 && h.pp.price === 19000 && h.pp.full === 19000 && h.pp.offerUntil === 0 && h.pp.trialDays === 3 && h.pp.until === 0, 'home: Premium kartasi — oddiy narx, taymersiz, 3 kun sinov', h.pp);   // 11.10: chegirma faqat haqiqiy taklifda
+ok(h.prem === 0 && h.pp.price === 19990 && h.pp.full === 19990 && h.pp.offerUntil === 0 && h.pp.trialDays === 3 && h.pp.until === 0, 'home: Premium kartasi — oddiy narx, taymersiz, 3 kun sinov', h.pp);   // 11.10: chegirma faqat haqiqiy taklifda
 ok(h.coins === 50 && h.inv.fz === 0 && h.shop.length === 5 && h.shop.map(x => x.id + ':' + x.p).join() === 'hn:200,h5:300,fz:400,fr_oltin:1500,th_tungi:2500' && h.premAt === 0 && !h.nb && !h.cert, 'home: 50 tanga (xush kelibsiz), DOYSE SHOP narxlari', [h.coins, h.inv]);
 ok(h.dt.n === 10 && h.dt.mix.s === 2 && h.dt.mix.x === 0 && h.dt.mix.n === 8, 'home: vazifa aralashmasi (guruhda 2 seminarga)', h.dt);
 ok(h.ser && h.ser.fan === 'jh' && h.ser.n === 'NurPay ishi' && h.ser.ep === 1 && h.ser.ready === 1 && h.ser.total >= 14, 'home: serial 1-qism tayyor', h.ser);

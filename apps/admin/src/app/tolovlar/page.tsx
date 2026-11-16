@@ -118,7 +118,7 @@ export default async function Tolovlar({ searchParams }: { searchParams: Promise
         <section className="card">
           <div className="hd"><h2>Tariflar</h2><Link className="btn" href="/matnlar">DOYSE tarifini tahrirlash</Link></div>
           <dl>
-            {x.dplan && <><dt><span className="chip c-d">DOYSE</span> Oylik</dt><dd>{som(Number(x.dplan.price) || 0)} · {String(x.dplan.days)} kun</dd>
+            {x.dplan && <><dt><span className="chip c-d">DOYSE</span> Oylik</dt><dd>{som(Number(x.dplan.price) || 0)} · {String(x.dplan.days)} kun{Number(x.dplan.was) ? <> · odatiy <s>{som(Number(x.dplan.was))}</s></> : null}</dd>
               {Number(x.dplan.yr_on) ? <><dt><span className="chip c-d">DOYSE</span> Yillik</dt><dd>{som(Number(x.dplan.yr_price) || 0)} · {String(x.dplan.yr_days)} kun</dd></> : null}
               {Number(x.dplan.sale_pct) ? <><dt>Chegirma</dt><dd>{String(x.dplan.sale_pct)}%</dd></> : null}</>}
           </dl>

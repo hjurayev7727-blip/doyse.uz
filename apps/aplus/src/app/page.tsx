@@ -2,8 +2,8 @@ import { BarChart3, BookOpenText, Bot, CalendarCheck, RotateCcw, Scale, Sparkles
 import Link from "next/link";
 import { LegalFooter } from "@/components/legal-page";
 import { Logo } from "@/components/logo";
-import { platformStats, publicPlans } from "@/lib/cached";
-import { planAudience } from "@/lib/plan-audience";
+import { doyseNarx, platformStats } from "@/lib/cached";
+import { NarxMuhr } from "@/components/narx-muhr";
 import { daysUntil } from "@/lib/dates";
 import { FREE_DAILY_LIMIT } from "@/lib/practice";
 import { EXAM_DATE } from "@/lib/plan";
@@ -26,15 +26,15 @@ const GRADES = [
   { grade: "C", min: "46", note: "Proporsional ball" },
 ];
 
-// raqamlar va narxlar soatiga bir yangilanadi (sahifa statik + qayta yig'ish)
-export const revalidate = 3600;
+// raqamlar soatiga bir yangilanadi; narxlar (DOYSE) — 10 daqiqalik kesh, taymer mijozda (sahifa statik + qayta yig'ish)
+export const revalidate = 600;
 
 const num = (n: number) => new Intl.NumberFormat("ru-RU").format(n).replace(/\s/g, " ");
 
 export default async function Home() {
   const days = daysUntil(EXAM_DATE);
   // haqiqiy raqamlar va narxlar — bazadan (1 soat / 10 daqiqa kesh); baza javob bermasa — blok ko'rinmaydi
-  const [stats, plans] = await Promise.all([platformStats().catch(() => null), publicPlans().catch(() => [])]);
+  const [stats, narx] = await Promise.all([platformStats().catch(() => null), doyseNarx()]);
   return (
     <main className="flex-1">
       <section className="bg-hero relative overflow-hidden text-white">
@@ -147,26 +147,12 @@ export default async function Home() {
         </div>
       </section>
 
-      {plans.length > 0 && (
-        <section className="mx-auto max-w-6xl px-5 pt-20" aria-labelledby="narx">
-          <p className="eyebrow">Narxlar</p>
-          <h2 id="narx" className="mt-2 text-3xl font-bold text-navy sm:text-4xl">Bepul boshlang, kerak bo‘lsa Premium</h2>
-          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            <div className="card">
-              <b className="text-lg">Bepul</b>
-              <p className="mt-1 font-display text-2xl font-bold">0 so‘m</p>
-              <p className="mt-2 text-sm text-mute">Kunlik test va kuniga {FREE_DAILY_LIMIT} ta mashq savoli</p>
-            </div>
-            {plans.map((p) => (
-              <div key={p.code} className="card">
-                <b className="text-lg">{p.title}</b>
-                <p className="mt-1 font-display text-2xl font-bold">{num(p.price_uzs)} so‘m</p>
-                <p className="mt-2 text-sm text-mute">{planAudience(p)}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-      )}
+      {/* 16.11 (9-poll): DOYSE tariflari — A+ ning o'z plans tariflari ko'rinmaydi */}
+      <section className="mx-auto max-w-6xl px-5 pt-20" aria-labelledby="narx">
+        <p className="eyebrow">Narxlar</p>
+        <h2 id="narx" className="mt-2 text-3xl font-bold text-navy sm:text-4xl">Bepul boshlang, kerak bo‘lsa Premium</h2>
+        <div className="mt-8"><NarxMuhr narx={narx} bepul={{ kim: `Kunlik test va kuniga ${FREE_DAILY_LIMIT} ta mashq savoli`, href: "/kirish" }} /></div>
+      </section>
 
       <section className="mx-auto max-w-6xl px-5 py-20">
         <div className="bg-hero rounded-[26px] px-6 py-12 text-center text-white sm:px-12">

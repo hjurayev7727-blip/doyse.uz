@@ -67,7 +67,7 @@ ok(['snap_sub', 'snap_pay', 'snap_tgu'].every(t => D.prepare(`SELECT COUNT(*) n 
 
 // sayt statistikasi: VIP narxi (reja jadvalidan) va imtihon sanasi (kv exam_date, admin exam.set)
 let ps = await pubStats(S());
-ok(ps.p.v === 49000 && ps.exam === '', 'pubStats: VIP narxi 49 000, sana yo‘q — bo‘sh', ps.p);
+ok(ps.p.v === 49990 && ps.p.vw === 300000 && ps.p.m === 19990 && ps.p.mw === 100000 && ps.exam === '', 'pubStats: Premium 19 990 / odatiy 100 000, VIP 49 990 / odatiy 300 000, sana yo‘q — bo‘sh', ps.p);
 ok((await ADMIN_OPS['exam.set'](S(), { date: '2027-02-30x' })).err === 'date', 'exam.set: noto‘g‘ri sana rad');
 ok((await ADMIN_OPS['exam.set'](S(), { date: '2027-03-15' })).ok === 1 && (await pubStats(S())).exam === '2027-03-15', 'exam.set → pubStats.exam');
 ok((await ADMIN_OPS['exam.set'](S(), { date: '' })).ok === 1 && (await pubStats(S())).exam === '', 'exam.set bo‘sh — o‘chiriladi');

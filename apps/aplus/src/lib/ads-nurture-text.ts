@@ -39,7 +39,7 @@ export function nurtureText(step: NurtureStep, c: NurtureCtx): NurtureMsg {
     case "isbot":
       return { html: `📊 ${name}, bir raqam: A+ da topshirilgan <b>${c.proof.mocks} ta</b> sinov imtihonidan faqat <b>${c.proof.high} tasida</b> 45+ ball.\n\nImtihon savollari kitobdagidan boshqacha so‘raladi. Sinov imtihoni — 35 test + 10 yozma, natija 75 ballik shkalada. O‘zingizni hozir sinab ko‘rgan yaxshi, dekabrda emas.`, button: "📝 Sinov imtihoni", path: "/app/imtihon" };
     case "premium48": {
-      if (c.premiumActive || c.hasDiscount) return null; // sinovdagilar va boshqa chegirmasi borlar — o'z eslatmalari bor
+      if (c.premiumActive || c.hasDiscount || !c.premiumPrices.length) return null; // sinovdagilar va boshqa chegirmasi borlar — o'z eslatmalari bor; tarif yo'q (16.11) — promo yo'q
       const lines = c.premiumPrices.map((p) => `💎 ${esc(p.title.split(" (")[0])} — <b>${sum(off(p.price))}</b> (<s>${sum(p.price)}</s>)`).join("\n");
       return { html: `🎁 ${name}, faqat siz uchun — <b>Premium −${ADS_PROMO.pct}%, ${ADS_PROMO.hours} soat</b>:\n${lines}\n\nCheklovsiz savollar, 10 ta variant, har xatoga ustoz izohi va xatolar ustida ishlash.\n\n💳 Payme orqali — bir daqiqada.`, button: "💎 Premium −20%", path: "/app/premium", promo: true };
     }

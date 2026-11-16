@@ -4,7 +4,7 @@ let US7=null,US7L=0,MB7={},INF7={};
 function us7Load(force){if((US7L&&!force)||guest||!SES)return;US7L=1;api({a:'web.ust.me',token:SES}).then(r=>{US7=r.ok?r:{};US7L=0;if(/^#\/(ustoz|profil)/.test(location.hash))route()})}
 const link7=k=>`${location.origin}/#/s/${k}`;
 const fans7=()=>(STATS.fans||[]).filter(f=>f.st==='open');
-function vip7(k){const v=VIPN3();mdl(`<h3>${k==='cls'?'Bepul tarifda 2 ta sinf — chegaraga yetdingiz':'Bepul tarifda 60 ta talaba — chegaraga yetdingiz'}</h3><p class="sub2">Yangi ${k==='cls'?'sinf ochish':'talaba qo‘shish'} uchun Ustozlar tarifi (VIP) kerak: sinf, talaba va AI cheksiz${v?` — ${fmt2(v)} so‘m/oy`:''}.</p><div class="acts2" style="margin-top:16px"><button class="ghost" data-x>Yopish</button><button class="pill" data-v7buy>VIP olish${v?` · ${fmt2(v)} so‘m`:''}</button></div>`)}
+function vip7(k){const v=VIPN3();mdl(`<h3>${k==='cls'?'Bepul tarifda 2 ta sinf — chegaraga yetdingiz':'Bepul tarifda 60 ta talaba — chegaraga yetdingiz'}</h3><p class="sub2">Yangi ${k==='cls'?'sinf ochish':'talaba qo‘shish'} uchun Ustozlar tarifi (VIP) kerak: sinf, talaba va AI cheksiz${v?` — ${NARX3(v,VIPW3())} 30 kunga`:''}.</p><div class="acts2" style="margin-top:16px"><button class="ghost" data-x>Yopish</button><button class="pill" data-v7buy>VIP olish${v?` · ${fmt2(v)} so‘m`:''}</button></div>`)}
 
 /* ----- ustoz kabineti ----- */
 function prof7(u){return `<details class="pf7"><summary>Ustoz sahifam</summary><form data-u7set>`+
@@ -15,7 +15,7 @@ function prof7(u){return `<details class="pf7"><summary>Ustoz sahifam</summary><
 function pul7(R){const u=R.ust,P=R.pul||{bal:0,n:0};
  return `<div class="pl7"><div><b>Ulush balansi: ${fmt2(P.bal)} so‘m</b><small>${P.n?`${P.n} ta Premium to‘lovidan 20%. Oyiga bir marta kartaga o‘tkaziladi.`:'Sizning havolangiz yoki sinfingiz orqali Premium olgan talaba to‘lovidan 20%.'}</small>`+
   `${u.ochiq?`<small>Sahifangiz: <a href="#/ustozlar/${esc(u.kod)}">doyse.uz/#/ustozlar/${esc(u.kod)}</a></small>`:''}</div>`+
-  `${R.vip?`<span class="k3">VIP · ${new Date(u.vip_until).toLocaleDateString('uz')} gacha</span>`:`<button class="bn3 bg3 bs3" data-v7buy>VIP olish${VIPN3()?` · ${fmt2(VIPN3())} so‘m/oy`:''}</button>`}</div>`}
+  `${R.vip?`<span class="k3">VIP · ${new Date(u.vip_until).toLocaleDateString('uz')} gacha</span>`:`<button class="bn3 bg3 bs3" data-v7buy>VIP olish${VIPN3()?` · ${fmt2(VIPN3())} so‘m`:''}</button>`}</div>`}
 // 14.11: ustoz kabineti — studiya.js; bu yerga faqat tasdiqlangan ustoz ariza sahifasini ochganda kelinadi
 function kab7(){setTimeout(()=>{location.hash='#/ustoz'},0);return '<div class="v3 kz3"><p class="nt3">Yuklanmoqda…</p></div>'}
 let mem7=null;   // sinf sahifasi — pastda, 3-bosqich (A'zolar · Vazifa · Jurnal · Seminar)
@@ -124,7 +124,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-v7buy]');i
  if(US7?.manual==null){api({a:'web.ust.me',token:SES}).then(r=>{US7=r.ok?r:{manual:''};b.click()});return}   // narxlar sahifasidan: rekvizit hali yuklanmagan
  const man=US7.manual||'',v=VIPN3();
  // 16.11 audit: asosiy yo'l — Payme (darhol ochiladi); qo'lda o'tkazma — «boshqa usul» ichida
- mdl(`<h3>Ustozlar tarifi (VIP) · 30 kun</h3><p class="sub2">${v?`Summa: <b>${fmt2(v)} so‘m</b>. `:''}Premiumdagi hamma imkoniyat; sinf, talaba va AI cheksiz. Payme orqali to‘lasangiz VIP darhol ochiladi.</p>`+
+ mdl(`<h3>Ustozlar tarifi (VIP) · 30 kun</h3><p class="sub2">${v?`Bugungi narx: ${NARX3(v,VIPW3())}. `:''}Premiumdagi hamma imkoniyat; sinf, talaba va AI cheksiz. Payme orqali to‘lasangiz VIP darhol ochiladi.</p>`+
   `<div class="acts2" style="margin-top:14px"><button class="ghost" data-x>Yopish</button><button class="pill" data-pmvip>Payme orqali to‘lash</button></div>`+
   (man?`<details class="alt7" style="margin-top:14px"><summary>Boshqa usul: karta orqali o‘tkazma</summary><p class="sub2">Rekvizitga o‘tkazing, so‘ng «To‘lov qildim» ni bosing — admin tasdiqlagach VIP ochiladi va Telegram’ga xabar keladi.</p><pre class="mn3">${esc(man)}</pre>`+
   `<label class="yf3"><b>Izoh</b><small>Karta oxirgi 4 raqami yoki to‘lov vaqti</small><input data-v7n maxlength="150"></label><div class="acts2" style="margin-top:10px"><button class="ghost" data-v7ok>To‘lov qildim</button></div></details>`:''))});

@@ -28,7 +28,7 @@ const tap = (id, data) => hook({ callback_query: { id: 'q' + upd, from: from(id)
 let r = await api({ a: 'login', pw: 'testparol1' }); const TOK = r.tok;
 const A = o => api({ tok: TOK, ...o });
 await A({ a: 'plan.free', gr: '105', free: 0 });
-await A({ a: 'plan.set', plan: { manual: 'To‘lov: 19 000 so‘m → karta 8600 0000 0000 0001 (Humo). Izohga ism yozing. So‘ng shu yerda «To‘lov qildim» ni bosing — o‘qituvchi tasdiqlagach Premium ochiladi.', manual_on: 1 } });
+await A({ a: 'plan.set', plan: { manual: 'To‘lov: 19 990 so‘m → karta 8600 0000 0000 0001 (Humo). Izohga ism yozing. So‘ng shu yerda «To‘lov qildim» ni bosing — o‘qituvchi tasdiqlagach Premium ochiladi.', manual_on: 1 } });
 
 // o'qituvchi va talaba
 const T = 5100, U = 5200;
@@ -36,7 +36,7 @@ r = await A({ a: 'tg.code' }); await say(T, '/start t_' + r.code);
 await say(U, '/start'); await tap(U, 'l_uz'); await say(U, '', { contact: { phone_number: '998901234567', user_id: U } }); await tap(U, 'g_105');
 await say(U, 'Grovov Sardor'); await say(U, '/pin'); await say(U, '4321');
 const ST = { gr: '105', name: 'Grovov Sardor', pin: '4321' };
-r = await api({ a: 'sub.status', ...ST }); ok(r.ok && r.on === 0 && r.price === 19000 && r.offerUntil === 0 && r.bot, 'boshlang\'ich holat', r);
+r = await api({ a: 'sub.status', ...ST }); ok(r.ok && r.on === 0 && r.price === 19990 && r.offerUntil === 0 && r.bot, 'boshlang\'ich holat', r);
 r = await api({ a: 'sub.trial', ...ST }); ok(r.ok, 'sinov boshlandi', r);
 const PK = 'a:105:grovov sardor';
 
@@ -46,7 +46,7 @@ let n0 = CALLS.length;
 r = await A({ a: 'grow.run', force: 1 }); ok(r.ok && r.d1 === 1 && r.end === 0, 'grow: 1 kun qoldi', r);
 await sleep(1500);
 let m = to(U, 'sendMessage', n0).pop();
-ok(m && /ertaga tugaydi/.test(m.text) && /19 000/.test(m.text) && m.reply_markup.inline_keyboard.flat().some(b => b.callback_data === 'pc'), 'talabaga «ertaga tugaydi»'   /* 09.10: Payme qatori birinchi */, m?.reply_markup);
+ok(m && /ertaga tugaydi/.test(m.text) && /<s>100 000<\/s> <i>odatiy narx<\/i> → <b>19 990 so‘m<\/b>/.test(m.text) && m.reply_markup.inline_keyboard.flat().some(b => b.callback_data === 'pc'), 'talabaga «ertaga tugaydi»'   /* 09.10: Payme qatori birinchi */, m?.reply_markup);
 ok(m && m.reply_markup.inline_keyboard.flat().some(b => b.callback_data === 'pcy' && /99 000/.test(b.text)), 'v34: xabarda yillik tugmasi (pcy)', m?.reply_markup);
 r = await A({ a: 'grow.run', force: 1 }); ok(r.d1 === 0, 'qayta yuborilmaydi', r);
 
@@ -56,8 +56,8 @@ n0 = CALLS.length;
 r = await A({ a: 'grow.run', force: 1 }); ok(r.end === 1, 'grow: sinov tugadi', r);
 await sleep(1500);
 m = to(U, 'sendMessage', n0).pop();
-ok(m && /sinov tugadi/.test(m.text) && /9 900/.test(m.text) && /19 000/.test(m.text) && /Premium nima beradi/.test(m.text), 'talabaga taklif (Premium nima beradi)', m);
-r = await api({ a: 'sub.status', ...ST }); ok(r.price === 9900 && r.full === 19000 && r.offerUntil > Date.now() + 23 * 3600e3 && /9 900 so‘m/.test(r.manual) && r.stars === 52, 'sub.status: taklif narxi', r);
+ok(m && /sinov tugadi/.test(m.text) && /9 900/.test(m.text) && /19 990/.test(m.text) && /Premium nima beradi/.test(m.text), 'talabaga taklif (Premium nima beradi)', m);
+r = await api({ a: 'sub.status', ...ST }); ok(r.price === 9900 && r.full === 19990 && r.offerUntil > Date.now() + 23 * 3600e3 && /9 900 so‘m/.test(r.manual) && r.stars === 52, 'sub.status: taklif narxi', r);
 r = await A({ a: 'grow.run', force: 1 }); ok(r.end === 0, 'taklif qayta yuborilmaydi', r);
 
 // --- 3. botda: Premium tugmasi → karta yo'riqnomasi ---
@@ -81,7 +81,7 @@ r = await A({ a: 'pay.list', status: 'pending' }); ok(r.list.filter(x => x.name 
 // --- 5. talaba o'qituvchi tugmasini bosa olmaydi; o'qituvchi tasdiqlaydi ---
 await tap(U, 'pa_' + OID); r = await A({ a: 'pay.list', status: 'pending' }); ok(r.list.some(x => x.id === OID), 'talaba tasdiqlay olmaydi');
 n0 = CALLS.length; await tap(T, 'pa_' + OID); await sleep(1500);
-r = await api({ a: 'sub.status', ...ST }); ok(r.on === 1 && r.until > Date.now() + 29 * 864e5 && r.price === 19000 && r.offerUntil === 0, 'tasdiqlandi → Premium 30 kun, taklif yopildi', r);
+r = await api({ a: 'sub.status', ...ST }); ok(r.on === 1 && r.until > Date.now() + 29 * 864e5 && r.price === 19990 && r.offerUntil === 0, 'tasdiqlandi → Premium 30 kun, taklif yopildi', r);
 ok(/Premium faollashdi/.test(to(U, 'sendMessage', n0).pop()?.text || ''), 'talabaga «faollashdi»');
 ok(/Tasdiqlandi/.test(to(T, 'sendMessage', n0).pop()?.text || '') && CALLS.slice(n0).some(c => c.method === 'editMessageReplyMarkup' && c.p.chat_id === T), 'o\'qituvchiga natija, tugmalar olindi');
 n0 = CALLS.length; await tap(T, 'pa_' + OID); await sleep(300); ok(/Allaqachon/.test(to(T, 'sendMessage', n0).pop()?.text || ''), 'ikki marta tasdiqlanmaydi');
@@ -134,7 +134,7 @@ r = await A({ a: 'grow.run', force: 1, camp: 2 }); ok(!r.miss, '«sog‘indik» 
 
 // --- 8. menyu: Premium tugmasi ---
 n0 = CALLS.length; await say(U2, '⭐ Premium'); await sleep(300);
-m = to(U2, 'sendMessage', n0).pop(); ok(/19 000 so‘m/.test(m?.text || '') && (m.reply_markup.inline_keyboard || []).flat().some(b => b.callback_data === 'pcy'), 'menyuda ⭐ Premium → tarif tugmalari (oylik/yillik)', m);
+m = to(U2, 'sendMessage', n0).pop(); ok(/19 990 so‘m/.test(m?.text || '') && (m.reply_markup.inline_keyboard || []).flat().some(b => b.callback_data === 'pcy'), 'menyuda ⭐ Premium → tarif tugmalari (oylik/yillik)', m);
 
 // --- 8b. v14: taklif chek kelishidan 1 soat oldin tugagan — talaba ko'rgan 9 900 narx qabul qilinadi ---
 sql(`INSERT INTO kv (k, v) VALUES ('of_a:105:starsov ali', '{"price":9900,"until":${Date.now() - 3600e3},"k":"trial"}') ON CONFLICT(k) DO UPDATE SET v = excluded.v`);
@@ -158,7 +158,7 @@ ok(m && /Yillik tarif/.test(m.text) && /99 000 so‘m \/ 365 kun/.test(m.text) &
 if (m?.reply_markup) { const row = m.reply_markup.inline_keyboard.find(r => r.map(b => b.callback_data).join() === 'pc,pcy'); ok(row && /^✅/.test(row[0].text), 'v34: oylik/yillik tugmalari', m.reply_markup); }   // 09.10: Payme qatori tepada
 n0 = CALLS.length; await tap(U2, 'pcy'); await sleep(400);
 m = to(U2, 'sendMessage', n0).pop();
-if (m) ok(/Yillik \(365 kun\)/.test(m.text) && /DOYSE Premium — 99 000 so‘m \/ 365 kun/.test(m.text) && /Oylik tarif: 19 000/.test(m.text), 'v34: pcy → yillik yo‘riqnomasi', m?.text);
+if (m) ok(/Yillik \(365 kun\)/.test(m.text) && /DOYSE Premium · 365 kun<\/b>\n<b>99 000 so‘m<\/b>/.test(m.text) && /Oylik tarif: 19 990/.test(m.text), 'v34: pcy → yillik yo‘riqnomasi', m?.text);
 else { console.log('  (i) tg.mjs: «pcs» hali ulanmagan — tanlov kv orqali'); sql(`INSERT INTO kv (k, v) VALUES ('pl_a:105:starsov ali', '{"k":"y","t":${Date.now()}}') ON CONFLICT(k) DO UPDATE SET v = excluded.v`); }
 n0 = CALLS.length; await say(U2, undefined, { photo: [{ file_id: 'SEM' }] }); await sleep(1500);
 tp = to(T, 'sendPhoto', n0).pop(); ok(tp && /99 000 so‘m · Yillik \(365 kun\)/.test(tp.caption), 'v34: chek — yillik buyurtmasi', tp?.caption);

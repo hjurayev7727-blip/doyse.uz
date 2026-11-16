@@ -114,9 +114,9 @@ export async function pubStats(S, force = false) {
     await S.set('pub_stats', n);
   }
   const { fans } = await PUBLIC_FAN['fan.reg'](S, null, true), P = await planOf(S);   // 14.11: sayt katalogi — «Tez kunda» fanlari bilan
-  // 16.11: v — VIP narxi (PLAN_DEF.vip_price ← ulush.mjs VIP.narx); exam — milliy sertifikat imtihoni sanasi (kv exam_date, admin `exam.set`; bo'sh — sayt o'z konstantasini oladi)
+  // 16.11: mw / vw — Premium / VIP chizilgan «odatiy narxi» (0 — ko'rsatilmaydi); v — VIP narxi (PLAN_DEF.vip_price ← ulush.mjs VIP.narx); exam — milliy sertifikat imtihoni sanasi (kv exam_date, admin `exam.set`; bo'sh — sayt o'z konstantasini oladi)
   const ex = await S.get('exam_date');
-  return { ok: 1, n, p: { m: P.price, y: P.yr_on ? P.yr_price : 0, trial: P.trial || 0, v: P.vip_price || 0 }, exam: EXAM_RE.test(String(ex || '')) ? ex : '', fans: fans.map(f => ({ id: f.id, n: f.n, c: f.c, st: f.st, q: f.q || 0, m: f.m || 0, kurs: f.kurs || 1 })) };
+  return { ok: 1, n, p: { m: P.price, mw: P.was || 0, y: P.yr_on ? P.yr_price : 0, trial: P.trial || 0, v: P.vip_price || 0, vw: P.vip_was || 0 }, exam: EXAM_RE.test(String(ex || '')) ? ex : '', fans: fans.map(f => ({ id: f.id, n: f.n, c: f.c, st: f.st, q: f.q || 0, m: f.m || 0, kurs: f.kurs || 1 })) };
 }
 
 // 16.11 audit («bugun 9 ta xato»): oxirgi xatolar turi bo'yicha guruhlab — eng ko'p uchragani birinchi

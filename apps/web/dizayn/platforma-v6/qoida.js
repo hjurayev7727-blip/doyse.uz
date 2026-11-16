@@ -11,8 +11,8 @@ function qoida(u, t) {
 }
 const qoidaMen = () => ({ guest: guest || !SES, premium: !!(ME.premium || ME.prem), vip: !!ME.vip });
 function tarifM(t) {
-  const r = TR10().find(x => x[0] === t) || TR10()[1];
-  mdl(`<h3>${r[1]}</h3><p class="sub2"><b>${r[2]}</b> · ${r[3]}</p><ul style="list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px">${r[4].map(x => `<li style="display:flex;gap:8px">${ic2(I3.ok, 15)}${x}</li>`).join('')}</ul>` +
+  const r = TR10().find(x => x.r === t) || TR10()[1];
+  mdl(`<h3>${r.n}</h3><p class="sub2">${r.p ? `${NARX3(r.p, r.w)} ${r.per}` : '<b>Narx tez orada</b>'} · ${r.kim}</p><ul style="list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px">${r.L.map(x => `<li style="display:flex;gap:8px">${ic2(I3.ok, 15)}${x}</li>`).join('')}</ul>` +
     `<div class="acts2" style="margin-top:16px"><button class="ghost" data-x>Yopish</button><button class="pill" ${t === 'vip' ? 'data-v7buy' : 'data-pmpr'}>Sotib olish</button></div>`);
 }
 // har sahifada alohida tekshiruv o'rniga: harakat('premium', () => …)

@@ -14,7 +14,7 @@ assert.equal(salePrice(undefined, 19000), 0);
 assert.ok(salePrice(on, 19000) < teamPrice(on, 19000));
 
 const m = await priceFor(S, on, 'tg:1'), y = await priceFor(S, on, 'tg:1', 'y'), x = await priceFor(S, off, 'tg:1');
-assert.deepEqual([m.price, m.full, m.sale, m.until], [9700, 19000, 1, on.sale_until]);
+assert.deepEqual([m.price, m.full, m.sale, m.until], [10200, 19990, 1, on.sale_until]);
 assert.deepEqual([y.price, y.full, y.sale, y.days], [50500, 99000, 1, 365]);
-assert.deepEqual([x.price, x.sale, x.until], [19000, 0, 0]);
+assert.deepEqual([x.price, x.sale, x.until], [19990, 0, 0]);
 console.log('aksiya1111: ok');
