@@ -115,7 +115,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 (()=>{const D=document,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* 1. Orbita: ellips bo'ylab aylanadi, orqadagilar kichik va xira; surilganda inersiya bilan */
 // [asosiy rasm, nomi, tavsif, logo, rasm turi]: har tizim o'z maskoti/logosi bilan; Studiya'ning alohida brendi yo'q
-const P=[['o-kamera.webp','Studiya','Video darslar va kontent yaratish','l-doyse.webp',''],['l-doyse.webp','doyse.uz sayti','Kompyuterda to‘liq platforma','',''],['m-alobek.svg','A+ sertifikat','A’lobek bilan milliy sertifikatga tayyorlov','l-aplus.webp',''],['m-ilmbek.svg','Ilmiy agent','Ilmbek — dissertatsiya va maqola yordamchisi','l-ilmiy.webp','disc']];
+const P=[['o-kamera.webp','Studiya','Video darslar va kontent yaratish','l-doyse.webp',''],['l-doyse.webp','doyse.uz sayti','Kompyuterda to‘liq platforma','',''],['m-alobek.svg','A+ sertifikat','A’lobek bilan milliy sertifikatga tayyorlov','l-aplus.webp',''],['m-ilmbek.svg','Ilmiy agent','Ilmbek — dissertatsiya va maqola yordamchisi','','']];
 const orb=D.getElementById('orb'),cx=()=>orb.clientWidth/2,cy=180,RX=125,RY=55;
 const els=P.map(([f,n,,l,k])=>{const b=D.createElement('button');b.type='button';b.className='pl';b.innerHTML='<img class="'+k+'" src="'+f+'" alt=""><small>'+(l?'<i style="background-image:url('+l+')"></i>':'')+n+'</small>';orb.append(b);return b});
 let a=0,v=RM?0:.0035,drag=null;
