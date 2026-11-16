@@ -895,9 +895,10 @@ export const ADMIN_TG = {
     const r3 = await tgApi(env, 'setChatMenuButton', { menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: appUrl(env) } } });
     // Bot profili (3 tilda): tavsif (botni ochganda) va qisqa matn (profil)
     const DESC = {
-      uz: ['DOYSE — jinoyat huquqi seminar-tergov o‘yini.\n\n• Seminar boshlanganda xabar va «Kirish» tugmasi\n• Jonli savollar, dalillar, liga\n• Shaxsiy natija va tahlil\n\nPastdagi «DOYSE» tugmasini bosing — familiya va ismingizni yozing, tamom.', 'Jinoyat huquqi va DHN: mashq, o‘yinlar, jonli seminar, natijalar.'],
-      ru: ['DOYSE — игра-расследование для семинаров по уголовному праву.\n\n• Уведомление и кнопка «Войти» при начале семинара\n• Живые вопросы, улики, лига\n• Личные результаты и анализ\n\nНажмите кнопку «DOYSE» внизу — напишите фамилию и имя, и всё.', 'Игра-расследование по уголовному праву: живой семинар, улики, результаты.'],
-      en: ['DOYSE — an investigation game for criminal law seminars.\n\n• A message and a «Join» button when a seminar starts\n• Live questions, evidence, league\n• Personal results and analysis\n\nTap the «DOYSE» button below — type your name, that’s it.', 'Criminal law investigation game: live seminars, evidence, results.']
+      // 16.11 rebrend (8-poll): huquqiy ta'lim platformasi, eski «seminar-tergov o'yini» matni o'rniga
+      uz: ['DOYSE.UZ — huquqiy ta’lim platformasi.\n\n• Huquqdan milliy sertifikat imtihoniga tayyorlov (A+)\n• Fanlar bo‘yicha mashq, test va kazuslar\n• Huquqiy o‘yinlar, liga va duel\n• Akademiya: zamonaviy huquqiy kurslar\n\nPastdagi «DOYSE» tugmasini bosing va o‘qishni boshlang.', 'Huquqiy ta’lim platformasi: milliy sertifikatga tayyorlov, fanlar, o‘yinlar va kurslar.'],
+      ru: ['DOYSE.UZ — платформа юридического образования.\n\n• Подготовка к национальному сертификату по праву (A+)\n• Практика, тесты и казусы по предметам\n• Правовые игры, лига и дуэли\n• Академия: современные юридические курсы\n\nНажмите кнопку «DOYSE» внизу и начните учиться.', 'Платформа юридического образования: национальный сертификат, предметы, игры и курсы.'],
+      en: ['DOYSE.UZ — a legal education platform.\n\n• Preparation for the national certificate exam in law (A+)\n• Practice, tests and case studies by subject\n• Legal games, league and duels\n• Academy: modern legal courses\n\nTap the «DOYSE» button below and start learning.', 'Legal education platform: national certificate prep, subjects, games and courses.']
     };
     for (const [lc, [d, sd]] of Object.entries(DESC)) {
       const lang = lc === 'uz' ? {} : { language_code: lc };

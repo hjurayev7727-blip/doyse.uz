@@ -3,7 +3,7 @@ export const LANGS = ['uz', 'ru', 'en'];
 
 const T = {
   uz: {
-    hello: '🕵️ <b>DOYSE</b> — jinoyat huquqi seminar-tergov o‘yini.\n\nTilni tanlang:',
+    hello: '📁 <b>DOYSE.UZ</b> — huquqiy ta’lim platformasi.\n\nTilni tanlang:',
     askPhone: '📱 Telefon raqamingizni ulashing (pastdagi tugma). Raqam faqat aloqa va akkauntni tiklash uchun kerak.',
     btnPhone: '📱 Raqamni ulashish',
     notMine: '⚠ Faqat o‘zingizning raqamingizni tugma orqali ulashing.',
@@ -92,7 +92,7 @@ const T = {
     premEnd1d: '⏳ <b>{n}, Premium muddatingiz ertaga tugaydi.</b>\n\nUzaytirish — {p} so‘m / 30 kun. Premium’da: barcha 5 bosqich, xatolar jildi, shaxsiy tahlil, imtihon rejimi, 150 JK kartochkasi, cheksiz quiz, duel va detektiv arxivi.'
   },
   ru: {
-    hello: '🕵️ <b>DOYSE</b> — игра-расследование для семинаров по уголовному праву.\n\nВыберите язык:',
+    hello: '📁 <b>DOYSE.UZ</b> — платформа юридического образования.\n\nВыберите язык:',
     askPhone: '📱 Поделитесь номером телефона (кнопка внизу). Номер нужен только для связи и восстановления аккаунта.',
     btnPhone: '📱 Поделиться номером',
     notMine: '⚠ Поделитесь, пожалуйста, своим номером через кнопку.',
@@ -181,7 +181,7 @@ const T = {
     premEnd1d: '⏳ <b>{n}, ваш Premium заканчивается завтра.</b>\n\nПродление — {p} сум / 30 дней. В Premium: все 5 этапов, папка ошибок, личный анализ, режим экзамена, 150 карточек УК, безлимитный квиз, дуэли и архив детективов.'
   },
   en: {
-    hello: '🕵️ <b>DOYSE</b> — an investigation game for criminal law seminars.\n\nChoose your language:',
+    hello: '📁 <b>DOYSE.UZ</b> — a legal education platform.\n\nChoose your language:',
     askPhone: '📱 Share your phone number (button below). It is used only for contact and account recovery.',
     btnPhone: '📱 Share my number',
     notMine: '⚠ Please share your own number using the button.',
