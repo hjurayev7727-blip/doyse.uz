@@ -1566,13 +1566,6 @@ async function webLogin(r){
   else if(x&&x.err&&x.err!=='slow')end('Kirish bekor qilindi yoki eskirdi — qayta bosing.')};   // 15.11: «slow» — bekor emas, kutish davom etadi
  WL_T=setInterval(pk,2000);pk()}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!webTok()){const w=ld('wlm',null);if(w&&$('wlBtn'))webLogin(w)}});   // Telegramdan qaytganda darhol tekshiradi
-// 15.11: mini.doyse.uz da panel yo'q — ustoz/admin uchun demo talaba shu domenning o'zida ochiladi (panel33.js koGo bilan bir xil yo'l: tg.alogin → ko.start)
-async function miniKo(){
- try{const a=await api({a:'tg.alogin',init:TGW.initData},8000,0,true);BM('alogin');if(!a||!a.tok)return 0;
-  let gr=(a.groups||[])[0]||'';if(!gr){const w=await api({a:'whoami',tok:a.tok},8000,0,true);gr=w&&w.ok&&(w.groups||[])[0]||''}
-  if(!gr)return 0;const r=await api({a:'ko.start',tok:a.tok,gr,tier:'f'},8000,0,true);if(!r||!r.ok)return 0;
-  BM('kostart');BMF();sessionStorage.setItem('dyKo',JSON.stringify({stok:r.stok,gr:r.gr,tier:r.tier,exp:r.exp,name:'',full:0,back:'https://doyse.uz/panel'}));
-  const u=new URL(location.href);u.searchParams.set('ko','1');location.replace(u.toString());return 1}catch(e){return 0}}
 async function tgBoot(){
  if(!IN_TG){const w=webTok();if(!w)return false;TGW=webTGW(w)}
  else{if(!await loadTgJs())return 'net';   // Telegram ichida skript yuklanmadi — tarmoq, ro'yxat emas
@@ -1585,8 +1578,6 @@ async function tgBoot(){
  if(!r.ok)return false;
  // v10: til tanlanmagan bo'lsa — botdagi til
  try{if(!localStorage.getItem('dy_lang')&&r.lang&&r.lang!==LANG){localStorage.setItem('dy_lang',r.lang);location.reload();return 'stop'}}catch(e){}
- if(r.teacher&&location.hostname==='mini.doyse.uz'&&await miniKo())return 'stop';   // 15.11: ustoz/admin yangi Mini App'ni shu yerda «Demo talaba» sifatida ko'radi (natija yozilmaydi); chiqish — doyse.uz paneli
- if(r.teacher){try{sessionStorage.setItem('dyGate',String(Date.now()))}catch(e){}location.replace((location.hostname==='mini.doyse.uz'?'https://doyse.uz/':'')+(window.innerWidth>=900?'shtab':'panel')+location.hash);return 'stop'}   // 15.11: mini.doyse.uz da panel/shtab yo'q — ustoz doyse.uz dagi paneliga (Telegram ma'lumoti hash bilan o'tadi)   // v22: telefonda — panel, keng ekranda — shtab
  if(r.room&&!ROOMP){const u=new URL(location.href);u.searchParams.set('room',r.room);location.replace(u.toString());return 'stop'}
  TGP=r;
  // v31: profil = Telegram + fan — guruh, jamoa va ism har doim serverdan (a'zolik); jamoa tanlash kerak bo'lsa — «team» ekrani
@@ -1598,7 +1589,7 @@ async function tgBoot(){
  if(TGW.web)webNudge();
  return r.needTeam?'team':true;
 }
-const meFrom=(r,p)=>({sid:(p&&p.sid)||rnd(16),name:r.name,gr:r.gr,sgr:r.sgr||'',fan:r.fan||'',team:r.team||'',pin:'',stok:r.stok,tg:1});
+const meFrom=(r,p)=>({sid:(p&&p.sid)||rnd(16),name:r.name,gr:r.gr,sgr:r.sgr||'',fan:r.fan||'',team:r.team||'',pin:'',stok:r.stok,tg:1,staff:r.staff||'',adm:r.adm?1:0});   // staff/adm — 16.11: ustoz/admin talabadek, Profil'da panel havolalari
 /* ================= v31: seminar guruhiga qo'shilgach — jamoa tanlash (bir marta, to'lgan jamoaga yo'q) ================= */
 let TEAM_MODE=0;
 async function teamStart(r){

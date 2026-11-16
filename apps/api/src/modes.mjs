@@ -47,6 +47,9 @@ export async function limitOffer(S, pk) {
   if (cur && cur.price <= price) return null;
   const o = { price, until: now() + LIM_MS, k: 'lim' }; await S.set('of_' + pk, o); return o;
 }
+// 16.11 (egasi): Blits vaqti savollar hajmiga qarab — 25 / 30 / 45 s. Hajm: 10 savolning matni + variantlari (belgi).
+// Chegaralar JH banki (340 savol) tasodifiy 10 talik to'plamlari taqsimotidan: ≤ 2000 (~30-persentil) → 25, ≤ 2200 (~73-p.) → 30, ko'prog'i → 45
+export const blitzSec = qs => { const n = qs.reduce((a, q) => a + String(q.q || '').length + (q.o || []).reduce((s, o) => s + String(o).length, 0), 0); return n <= 2000 ? 25 : n <= 2200 ? 30 : 45; };
 const pub = (q, r) => { const p = shuf([0, 1, 2, 3], r); return { id: q.id, t: q.t, q: q.q, o: p.map(i => q.o[i]), c: p.indexOf(0), e: q.e, ...(q.s ? { s: fmtSrc(q.s, 'uz') } : {}) }; };
 
 export const PUBLIC_MODES = {
@@ -63,7 +66,7 @@ export const PUBLIC_MODES = {
     const ts = await topicsOf(S, w.gr), pool = (await getQZ(S)).filter(q => !ts.length || ts.includes(q.t)), r = rng('bz' + w.pk + now());
     const qs = (await seenOrder(S, w.pk, pool, r)).slice(0, BLITZ_N); await seenAdd(S, w.pk, qs.map(q => q.id));   // v32: ko'rilmaganlar avval
     ev(S, w, 'practice.started', { mode: 'blits', subject: 'jh' });
-    return { ok: 1, sec: BLITZ_SEC, qs: qs.map(q => pub(q, r)) };
+    return { ok: 1, sec: blitzSec(qs), qs: qs.map(q => pub(q, r)) };
   },
   async 'diag.start'(S, b) {
     const w = await whoAuth(S, b); if (!w) return { err: 'auth' };

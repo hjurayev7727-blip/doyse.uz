@@ -152,8 +152,8 @@ r = await api({ a: 'tg.reg', init: initData({ id: ID0 + 5, first_name: 'X' }, { 
 
 // ===== 8. v22: seminarchi ustoz (r='w') Mini App'da — panelga (guruhsiz talaba ilovasiga emas) =====
 const W1 = ID0 + 9; sql(`INSERT INTO tg_user (tg, r, lang, st, ts, seen, blocked) VALUES (${W1}, 'w', 'uz', 'ok', 1, 1, 0)`);
-r = await api({ a: 'tg.auth', init: initData({ id: W1, first_name: 'Ustoz' }) }); ok(r.ok && r.teacher === 1 && !r.stok, 'v22: seminarchi ustoz → panel', r);
-r = await api({ a: 'tg.reg', init: initData({ id: W1, first_name: 'Ustoz' }), gr: '105', name: 'Ustozov Ustoz' }); ok(r.teacher === 1 || r.err === 'role', 'v22: ustoz talaba sifatida ro‘yxatlanmaydi', r);
+r = await api({ a: 'tg.auth', init: initData({ id: W1, first_name: 'Ustoz' }) }); ok(r.ok && r.staff === 'w' && !!r.stok, '16.11: seminarchi ustoz — Mini App talabadek (o‘z profili)', r);
+r = await api({ a: 'tg.reg', init: initData({ id: W1, first_name: 'Ustoz' }), gr: '105', name: 'Ustozov Ustoz' }); ok((r.staff === 'w' && !!r.stok) || r.err === 'role', '16.11: ro‘yxatdan o‘tgan ustoz tg.reg da ham o‘z profili bilan', r);
 
 srv.close();
 console.log(`v21: ${pass} o'tdi, ${fails.length} xato`); for (const f of fails) console.log('  ✗ ' + f);

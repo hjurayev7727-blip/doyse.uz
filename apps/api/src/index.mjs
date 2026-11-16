@@ -276,12 +276,12 @@ async function onceReq(env, ctx) {
   r.filter(x => x.status === 'rejected').forEach(x => console.error('once_req', x.reason?.stack || x.reason));
   if (r.every(x => x.status === 'fulfilled')) await S.set('once_req_v38', { t: Date.now() });
 }
-// Cron'dagi bir martalik ishlar (05.10–16.11). Har birining o'z kv belgisi bor; hammasining belgisi turgach — bitta once_cron_v38 belgisi,
+// Cron'dagi bir martalik ishlar (05.10–16.11). Har birining o'z kv belgisi bor; hammasining belgisi turgach — bitta once_cron_v39 belgisi,
 // keyin har soat 9 ta o'qish o'rniga bitta. Prod bo'lmagan muhitda (APP_URL boshqa) belgilar yozilmaydi — o'zgarishsiz qoladi.
-const ONCE_KEYS = ['fix_v3', 'bot_v6', 'mb_v22', 'grp_v20', 'grp_v20b', 'grp_v20c', 'semxp_v1', 'roster_v2', 'roster105_v1'];
+const ONCE_KEYS = ['fix_v3', 'bot_v6', 'mb_v22', 'mb_v23', 'grp_v20', 'grp_v20b', 'grp_v20c', 'semxp_v1', 'roster_v2', 'roster105_v1'];
 async function onceCron(S) {
   const env = S.env;
-  if (await S.get('once_cron_v38')) return;
+  if (await S.get('once_cron_v39')) return;
   const has = async k => !!(await S.db.prepare('SELECT 1 FROM kv WHERE k = ?').bind(k).first());
   const prod = env.APP_URL === 'https://doyse.uz';
   // 05.10 kech — rasmiy jurnallar bo'yicha tuzatish (bir marta)
@@ -294,6 +294,12 @@ async function onceCron(S) {
     for (const u of results) await tgApi(env, 'setChatMenuButton', { chat_id: u.tg, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: miniUrl(env) } } }).catch(() => {});
     await S.set('mb_v22', { t: Date.now(), n: results.length });
   } } catch (e) { console.error('mb_v22', e?.stack || e); }
+  // 16.11 kech (egasi): ustoz/admin chatlaridagi «DOYSE» menyusi panel edi (16.11 kunduzi) → qayta Mini App, talabadek
+  try { if (env.BOT_TOKEN && !(await has('mb_v23'))) {
+    const { results } = await S.db.prepare("SELECT tg FROM tg_user WHERE r IN ('t', 'w') AND blocked = 0").all();
+    for (const u of results) await tgApi(env, 'setChatMenuButton', { chat_id: u.tg, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: miniUrl(env) } } }).catch(() => {});
+    await S.set('mb_v23', { t: Date.now(), n: results.length });
+  } } catch (e) { console.error('mb_v23', e?.stack || e); }
   // v20 (06.10): 101 va 102 guruhlari (seminarchi ustoz uchun); standart 5 jamoa, ro'yxatsiz
   try { if (prod && !(await has('grp_v20'))) {
     const cur = await loadGroups(S), list = [...new Set([...cur, '101', '102'])];
@@ -320,7 +326,7 @@ async function onceCron(S) {
   // 05.10 — 105 ro'yxati bo'yicha bir martalik tartiblash (o'qituvchi tasdiqlagan; nusxada sinalgan)
   try { if (prod && !(await has('roster105_v1')) && (await S.db.prepare("INSERT OR IGNORE INTO kv (k, v) VALUES ('roster105_v1', ?)").bind(String(Date.now())).run()).meta.changes) await S.set('roster105_rep', await rosterApply(S, PLAN105, false)); } catch (e) { console.error('roster105', e?.stack || e); await logErr(S, 'roster105', e); }
   const n = (await S.db.prepare(`SELECT COUNT(*) n FROM kv WHERE k IN (${ONCE_KEYS.map(() => '?').join(',')})`).bind(...ONCE_KEYS).first())?.n;
-  if (n === ONCE_KEYS.length) await S.set('once_cron_v38', { t: Date.now() });
+  if (n === ONCE_KEYS.length) await S.set('once_cron_v39', { t: Date.now() });
 }
 // 06.10: guruhga berilgan bepul Premium tugashidan ~2 kun oldin eslatma (10:00–20:00 Toshkent)
 async function freeEndHourly(S) { const h = (new Date(Date.now() + 5 * 3600e3)).getUTCHours(); if (S.env.APP_URL === 'https://doyse.uz' && h >= 10 && h < 20) await freeEndRemind(S); }

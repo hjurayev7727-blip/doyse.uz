@@ -104,7 +104,7 @@ g0 = CALLS.length; await say(T, 'salom'); await sleep(500);
 const tm = CALLS.slice(g0).filter(c => c.p.chat_id === T && c.p.reply_markup?.inline_keyboard).pop();
 ok(CALLS.some(c => c.method === 'setChatMenuButton' && c.p.chat_id === T && /\/panel$/.test(c.p.menu_button?.web_app?.url || '')) && CALLS.some(c => c.p.chat_id === T && c.p.reply_markup?.remove_keyboard), 'xodim: menyu tugmasi «DOYSE» → panel, eski klaviatura olib tashlandi', CALLS.filter(c => c.p.chat_id === T).map(c => c.method));
 ok(tm && /DOYSE/.test(tm.p.reply_markup.inline_keyboard[0][0].text) && /\/panel$/.test(tm.p.reply_markup.inline_keyboard[0][0].web_app.url), 'admin: klaviatura yo‘q, xabarda «📲 DOYSE» (09.10 sodda)', tm?.p.reply_markup);
-r = await api({ a: 'tg.auth', init: initData({ id: T }) }); ok(r.teacher === 1, 'admin Mini App → panel', r);
+r = await api({ a: 'tg.auth', init: initData({ id: T }) }); ok(r.ok && r.staff === 't' && !!r.stok, '16.11: admin Mini App — talabadek (o‘z profili)', r);
 
 // ===== 6. v23: kodsiz/parolsiz kirish =====
 r = await api({ a: 'tg.alogin', init: initData({ id: T, first_name: 'Admin' }) }); ok(r.tok, 'v23: admin Telegram orqali parolsiz', r);
@@ -134,7 +134,7 @@ const tl = (await A({ a: 'tch.list' })).list.find(x => x.tg === NT);
 ok(tl && tl.groups.sort().join() === '103,104' && tl.name === 'Nodira Abdullayeva', 'v23: ustoz qo‘shildi (103, 104)', tl);
 ok(to(NT, 'sendMessage', g0).some(m => /DOYSE ustozisiz/.test(m.text || '') && /\/panel/.test(JSON.stringify(m.reply_markup || {}))), 'v23: ustozga xush kelibsiz + DOYSE (panel)', to(NT, 'sendMessage', g0).map(m => m.text));
 r = await api({ a: 'tg.alogin', init: initData({ id: NT, first_name: 'Nodira' }) }); ok(r.tok && r.groups?.sort().join() === '103,104', 'v23: yangi ustoz parolsiz kiradi', r);
-r = await api({ a: 'tg.auth', init: initData({ id: NT, first_name: 'Nodira' }) }); ok(r.teacher === 1, 'v23: ustoz Mini App → panel', r);
+r = await api({ a: 'tg.auth', init: initData({ id: NT, first_name: 'Nodira' }) }); ok(r.ok && r.staff && !!r.stok, '16.11: ustoz Mini App — talabadek', r);
 r = await A({ a: 'tch.reqs' }); ok(!r.list.some(x => x.tg === NT), 'v23: so‘rov yopildi', r.list);
 g0 = CALLS.length; r = await A({ a: 'tch.msg', id: tl.id, text: 'Salom, **Nodira opa**! <test>\n\nIkkinchi qator' }); await until(() => to(NT, 'sendMessage', g0).length);
 const tmg = to(NT, 'sendMessage', g0).pop(); ok(r.ok && /<b>Nodira opa<\/b>/.test(tmg?.text || '') && /&lt;test&gt;\n\nIkkinchi qator/.test(tmg.text) && /\/panel$/.test(tmg.reply_markup.inline_keyboard[0][0].web_app.url), 'v23: ustozga xabar (qalin, xavfsiz HTML, Panel tugmasi)', tmg);

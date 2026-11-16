@@ -109,7 +109,7 @@ r = await api({ a: 'prog.load', gr: '105', name: 'Karimov Aziz', stok: STOK }); 
 r = await api({ a: 'prog.save', gr: '105', name: 'Karimov Aziz', stok: STOK, blob: { xp: 95 } }); ok(r.ok, 'stok bilan prog.save', r);
 r = await api({ a: 'prog.load', gr: '105', name: 'Karimov Aziz', pin: '1234' }); ok(r.ok && r.blob.xp === 95, 'PIN saqlangan (sayt ishlaydi)', r);
 r = await api({ a: 'prog.load', gr: '105', name: 'Sobirov Jasur', stok: STOK }); ok(r.ok && r.blob.xp === 95, 'v31: stok faqat o\'z profilini qaytaradi (gr/ism e\'tiborsiz)', r);
-r = await api({ a: 'tg.auth', init: initData({ id: T1 }) }); ok(r.teacher === 1 && !r.stok, 'o\'qituvchi Mini App', r);
+r = await api({ a: 'tg.auth', init: initData({ id: T1 }) }); ok(r.ok && !r.teacher && r.staff === 't' && !!r.stok && r.fan === 'jh', '16.11: o\'qituvchi Mini App — o\'z talaba profili (guruhsiz JH)', r);
 
 // --- 6. seminar: boshlandi xabari, natija, hisobot ---
 const bank = (await A({ a: 'bank.all' })).bank.Q;

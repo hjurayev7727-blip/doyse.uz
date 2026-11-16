@@ -51,12 +51,12 @@ const shtabUrl = env => (env.APP_URL || 'https://doyse.uz') + '/shtab';
 const panelUrl = env => (env.APP_URL || 'https://doyse.uz') + '/panel';   // v22: telefon paneli (keng ekranda o'zi shtabga o'tkazmaydi — paneldan «🖥 Keng shtab»)
 const T_SEM = '🎓 Seminar', T_REP = '📋 Bugungi hisobot';   // v16: o'qituvchi tugmalari (faqat r = 't')
 const T_INV = '🔗 Taklif havolasi', T_HLP = '❓ Yo‘riqnoma';   // 06.10
-// 09.10 (QARORLAR-SODDA #8): xodimga klaviatura yo'q — faqat menyudagi «DOYSE» tugmasi (setChatMenuButton → panel) va xabar ichidagi tugma
+// 09.10 (QARORLAR-SODDA #8): xodimga klaviatura yo'q — faqat menyudagi «DOYSE» tugmasi va xabar ichidagi tugma; 16.11: ikkalasi ham Mini App (miniUrl)
 // v30: ro'yxat ilova ichida — bitta web_app tugma (Mini App to'g'ridan)
 // 14.10: «🕵️ Detektiv» o'rniga — Kunlik serial «NurPay ishi» (Mini App, Bosh sahifadagi serial kartasi)
 const serGo = (env, chat, u) => say(env, chat, '📺 <b>Kunlik serial · NurPay ishi</b>\n\nHar kuni yangi qism: tergov hikoyasi va 3 savol. Ilovaning Bosh sahifasida.', { inline_keyboard: [[{ text: '📺 Serialni ochish', web_app: { url: appUrl(env) } }]] });
 const appKb = (env, L) => ({ inline_keyboard: [[{ text: t(L, 'btnStart'), web_app: { url: appUrl(env) } }]] });
-const teacherKb = env => ({ inline_keyboard: [[{ text: '📲 DOYSE', web_app: { url: panelUrl(env) } }]] });
+const teacherKb = env => ({ inline_keyboard: [[{ text: '📲 DOYSE', web_app: { url: appUrl(env) } }]] });   // 16.11: ustoz ham Mini App'da talabadek; panel — ilova Profil'ida va «📲 Panel» xabarlarida
 // Bir martalik: eski pastki klaviaturani olib tashlash va chat menyusi tugmasini panelga ulash (kv mb2_<tg>)
 const KB_OLD = Date.parse('2026-10-10T00:00:00+05:00');   // 10.10 dan keyin kelganlarda eski pastki klaviatura yo'q — «menyu yangilandi» xabari kerak emas
 const oldUser = u => Number(u.ts) > 0 && Number(u.ts) < KB_OLD;
@@ -66,7 +66,7 @@ async function staffMenu(S, env, u, chat) {
   if (!(await S.get('kbrm_' + u.tg))) { await S.set('kbrm_' + u.tg, 1); if (oldUser(u)) await say(env, chat, '🧹 Eski menyu olib tashlandi — hammasi pastdagi <b>«DOYSE»</b> tugmasida.', { remove_keyboard: true }); }
   if (await S.get('mb2_' + u.tg)) return;
   await S.set('mb2_' + u.tg, 1);
-  try { await tgApi(env, 'setChatMenuButton', { chat_id: chat, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: panelUrl(env) } } }); } catch {}
+  try { await tgApi(env, 'setChatMenuButton', { chat_id: chat, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: appUrl(env) } } }); } catch {}
   if (oldUser(u)) await say(env, chat, '✨ <b>Menyu soddalashdi</b>\nEndi hamma narsa bitta joyda: pastdagi <b>«DOYSE»</b> tugmasi → Bugun · Seminar · ' + (u.r === 't' ? 'Odamlar' : 'Guruhim') + ' · Profil.\nSeminar telefondan ochiladi va boshqariladi, ekran — kompyuterda doyse.uz/doska.', { remove_keyboard: true });
 }
 // 06.10: ustoz uchun 1 daqiqalik yo'riqnoma
@@ -157,7 +157,7 @@ async function onPrivate(S, env, m) {
     }
     if (pay.startsWith('t_')) return teacherLink(S, env, u, chat, pay.slice(2));
     if (pay === 'ustoz') return tchRequest(S, env, u, chat, m.from);   // v23: ustoz kodsiz — admin tasdiqlaydi
-    if (u.r === 'w') return say(env, chat, '🧑‍🏫 Hammasi «DOYSE» tugmasida: Bugun · Seminar · Guruhim · Profil (faqat sizning guruhlaringiz).', teacherKb(env, L));
+    if (u.r === 'w') return say(env, chat, '🧑‍🏫 «DOYSE» — ilova, talabalar ko‘radigandek. Ustoz paneli: ilova → Profil → «Ustoz paneli».', teacherKb(env, L));
     if (pay.startsWith('r_')) tmp.room = pay.slice(2).toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
     // 06.10: guruh havolasi (?start=g_101) va seminar QR — ro'yxatdan o'tishda guruh avtomatik tanlanadi
     if (pay.startsWith('g_') && isGroup(pay.slice(2))) tmp.gr = pay.slice(2);
@@ -195,7 +195,7 @@ async function onPrivate(S, env, m) {
     if (text === T_REP || /^\/hisobot(@\w+)?$/.test(text)) return tReportCmd(S, u, chat);
     if (text === T_INV || /^\/taklif(@\w+)?$/.test(text)) return inviteCmd(S, u, chat);
     if (text === T_HLP || /^\/yoriqnoma(@\w+)?$/.test(text)) return say(env, chat, T_GUIDE, teacherKb(env, L));
-    return say(env, chat, '🧑‍🏫 Hammasi «DOYSE» tugmasida: Bugun · Seminar · Guruhim · Profil. Buyruqlar: /seminar /hisobot /taklif /yoriqnoma', teacherKb(env, L));
+    return say(env, chat, '🧑‍🏫 «DOYSE» — ilova, talabalar ko‘radigandek. Ustoz paneli: ilova → Profil → «Ustoz paneli». Buyruqlar: /seminar /hisobot /taklif /yoriqnoma', teacherKb(env, L));
   }
   if (u.r === 't') {
     if (text === '/holat' || text === '/zaxira') {   // 10.11: faqat SAYT_ADMINS
@@ -513,12 +513,12 @@ async function teacherLink(S, env, u, chat, code) {
     const T = (await S.get('tch', [])).find(x => x.id === c.tid); if (!T) return say(env, chat, t(L, 'tBadCode'));
     Object.assign(u, { r: 'w', st: 'ok', gr: null, name: T.name, pk: null, ts: now(), opt: JSON.stringify({ ...optOf(u), tid: T.id, adm: 0 }) });
     await saveUser(S, u);
-    await tgApi(env, 'setChatMenuButton', { chat_id: chat, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: panelUrl(env) } } });
+    await tgApi(env, 'setChatMenuButton', { chat_id: chat, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: appUrl(env) } } });
     return say(env, chat, '✅ ' + escHtml(T.name) + ', bot ulandi. Guruhlaringiz: ' + escHtml((T.groups || []).join(', ')) + '.\nHammasi pastdagi «DOYSE» tugmasida. Seminar hisobotlari, kirish so‘rovlari va halollik ogohlantirishlari shu yerga keladi.', teacherKb(env, L));
   }
   Object.assign(u, { r: 't', st: 'ok', gr: null, name: 'Shtab', pk: null, ts: now(), opt: JSON.stringify({ ...optOf(u), adm: 0 }) });
   await saveUser(S, u);
-  await tgApi(env, 'setChatMenuButton', { chat_id: chat, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: panelUrl(env) } } });
+  await tgApi(env, 'setChatMenuButton', { chat_id: chat, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: appUrl(env) } } });
   await tgApi(env, 'setMyCommands', { commands: T_CMDS.map(([command, description]) => ({ command, description })), scope: { type: 'chat', chat_id: chat } }).catch(() => {});
   return say(env, chat, t(L, 'tLinked') + '\n\n🎓 /seminar — seminarni botdan ochish va boshqarish\n📋 /hisobot — bugungi hisobot (har kuni 21:00 da avtomatik)', teacherKb(env, L));
 }
@@ -551,7 +551,7 @@ export async function tchAdd(S, env, tg, groups, name) {
   if (u.pk) await stokDropFor(S, tg);
   Object.assign(u, { r: 'w', st: 'ok', gr: null, name: T.name, pk: null, ts: now(), tmp: '{}', opt: JSON.stringify({ ...optOf(u), tid: T.id, adm: 0 }) });
   await saveUser(S, u); await S.del('tq_' + tg);
-  if (env.BOT_TOKEN) await tgApi(env, 'setChatMenuButton', { chat_id: tg, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: panelUrl(env) } } }).catch(() => {});   // 16.11: birinchi bosishda panel (talaba ilovasi emas)
+  if (env.BOT_TOKEN) await tgApi(env, 'setChatMenuButton', { chat_id: tg, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: appUrl(env) } } }).catch(() => {});   // 16.11 kech (egasi): ustoz ham Mini App'da talabadek
   if (hasBot(S)) enqueue(S, [msg(tg, '✅ ' + escHtml(T.name) + ', siz DOYSE ustozisiz. Guruhlaringiz: ' + escHtml(groups.join(', ')) + '.\n\n«DOYSE» tugmasi — bugungi holat, seminar, guruhingiz, profil.', teacherKb(env, u.lang)), msg(tg, T_GUIDE)]);
   return { ok: 1, id: T.id };
 }
@@ -669,10 +669,12 @@ export const PUBLIC_TG = {
     // Mini App ochilishi (tgBoot — har ochilishda bir marta); tg.reg dan ichki chaqiruv (_reg) — sanalmaydi
     if (!b._reg) hubLater(S, u.tg, u.name, d.start);   // yagona ID: A+ / Ilmiy bilan bitta odam (fon, D1 ga tegmaydi)
     if (!b._reg) ev(S, { tg: u.tg }, 'app.opened', { entry: 'tg_miniapp', start_kind: (/^[a-z]+/.exec(d.start) || ['direct'])[0].slice(0, 12), $set: { role: ROLE[u.r] || u.r, lang: u.lang } });
-    if (u.r === 't' || u.r === 'w') return { ok: 1, teacher: 1, lang: u.lang };   // v22: seminarchi ustoz ham panelga (avval guruhsiz talaba ilovasiga tushardi)
+    // 16.11 (egasi): ustoz/admin Mini App'da o'z talaba profili bilan, talabadek (avval: teacher:1 → panel/demo). Profili bo'lmasa quyida guruhsiz JH ochiladi;
+    // rol (r='t'/'w') va panel huquqlari o'zgarmaydi — staff/adm faqat Profil'dagi «Ustoz paneli»/«Admin» tugmalari uchun
+    const sf = u.r === 't' || u.r === 'w' ? { staff: u.r, ...(siteAdmin(S, u.tg, u) ? { adm: 1 } : {}) } : {};
     await memEnsure(S, u.tg);
     const rc = room || String(b.room || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
-    if (rc) { const x = await enrollForRoom(S, u, rc); if (x) return { ...x, room }; }
+    if (rc) { const x = await enrollForRoom(S, u, rc); if (x) return { ...x, room, ...sf }; }
     let jfio = '';
     // ustoz havolasi — bir marta (jd_<tg>_<kod>): chiqarilgan talaba eski havolani qayta ochsa qo'shilmaydi
     if (d.start.startsWith('j_') && !b.nojoin && (await S.db.prepare("INSERT OR IGNORE INTO kv (k, v) VALUES (?, '1')").bind('jd_' + u.tg + '_' + d.start.slice(2, 18)).run()).meta.changes > 0) { const { PUBLIC_A31 } = await import('./a31.mjs'); const x = await PUBLIC_A31['tg.join'](S, { init: b.init, code: d.start.slice(2) }); if (x.ok) return x;
@@ -684,7 +686,7 @@ export const PUBLIC_TG = {
     const want = String(b.fan || '') || (b.gr ? await fanOf(S, String(b.gr)) : '') || (await S.get('enl_' + u.tg)) || '';
     const e = L.find(x => x.fan === want || x.gr === want) || L.find(x => x.pk === u.pk) || L[0];
     if (!e) return { err: 'noreg', bot: S.env?.BOT_USERNAME || '' };
-    return { ...(await useEnroll(S, u, e)), needTeam: 0, room, ...(jfio ? { jfio } : {}) };   // v31: oddiy ochilishda jamoa so'ralmaydi (faqat havola/QR bilan qo'shilganda yoki seminar lobbisida)
+    return { ...(await useEnroll(S, u, e)), needTeam: 0, room, ...(jfio ? { jfio } : {}), ...sf };   // v31: oddiy ochilishda jamoa so'ralmaydi (faqat havola/QR bilan qo'shilganda yoki seminar lobbisida)
   },
   // 10.10 (poll #7): talaba telefonidagi JS xatosi / kirishda qolib ketish — kunlik xulosa uchun (kv cerr_<kun>, 200 tagacha)
   async 'cerr'(S, b) {

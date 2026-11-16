@@ -171,6 +171,10 @@ for (let i = 0; i < 4; i++) { const q = await call('m6.tq', { stok: V.stok, fan:
 ok(bon.join() === '5,5,5,0' && Number(D.prepare('SELECT v FROM kv WHERE k = ?').get('m6bn_' + day + '_9003').v) === TQ.bday, 'yakun bonusi kuniga ' + TQ.bday + ' marta (2 tasi sinovda) — ' + bon);
 ok((await call('m6.duel.n', { stok: F.stok })).n >= 0 && (await call('m6.duel.n', {})).err === 'auth', 'm6.duel.n: son, anonim — auth');
 
+// --- Blits vaqti savollar hajmiga qarab (modes.mjs blitzSec): 25 / 30 / 45 ---
+{ const { blitzSec } = await import('../src/modes.mjs'), mk = len => Array.from({ length: 10 }, () => ({ q: 'x'.repeat(len - 40), o: ['aaaaaaaaaa', 'bbbbbbbbbb', 'cccccccccc', 'dddddddddd'] }));
+  ok(blitzSec(mk(150)) === 25 && blitzSec(mk(200)) === 25 && blitzSec(mk(210)) === 30 && blitzSec(mk(220)) === 30 && blitzSec(mk(221)) === 45 && blitzSec(mk(300)) === 45, 'blitzSec: ≤2000 → 25, ≤2200 → 30, ko‘p → 45'); }
+
 // --- jokerlar ---
 D.prepare("INSERT INTO act (pk, day, n, ok) VALUES (?, '2026-01-01', 100, 100)").run(F.pk);
 put('w3t_9001', { o0: 100 + Number(D.prepare('SELECT SUM(ok) s FROM act WHERE pk = ? AND day <> ?').get(F.pk, '2026-01-01').s || 0), b: 20, s: 0, xs: 0, fz: 0, h5: 0, hn: 0, own: {}, pks: { [F.pk]: 1 } });   // 20 tanga

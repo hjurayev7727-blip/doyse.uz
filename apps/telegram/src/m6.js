@@ -212,7 +212,7 @@ function vMashq(){const T=topics(),C2=2*Math.PI*40;let h='';
   (T.length?'<div class="wdots" role="img" aria-label="Mavzular holati">'+T.map(t=>'<i class="'+(!t.p?'':t.p<30?'r':t.p<60?'y':'g')+'"></i>').join('')+'</div><span class="sm wlg"><i class="r"></i>zaif <i class="y"></i>o‘rtacha <i class="g"></i>kuchli <i></i>boshlanmagan</span>':'')+'</button>'+(fanId()==='jh'?svCard():gauge(d))+'</div>';
  h+='<div class="h2">O‘yinlar <small>arena</small></div><div class="two">'+
   '<button type="button" class="post d" data-a="duel"><small>'+ic('swords')+' DUEL</small><span class="vs"><i>'+E(ini(me().name))+'</i><em>VS</em><i class="w">?</i></span><b class="t">1 ga 1</b><small>'+(S.dn>0?'<span class="on2" aria-hidden="true"></span>Hozir '+S.dn+' kishi kutyapti':'Raqib — sizga yaqin darajadagi talaba')+'</small><span class="gox">Raqib topish</span></button>'+
-  '<button type="button" class="post b" data-a="blits"><small>'+ic('bolt')+' BLITS</small><span class="bolt" aria-hidden="true">'+ic('bolt')+'</span><b class="t">30 soniya</b><small>'+ic('trophy')+' '+(S.blits?'Rekordingiz: '+S.blits+' ta to‘g‘ri':'Hali rekord yo‘q')+'</small><span class="gox">'+(S.blits?'Rekordni yangilash':'Boshlash')+'</span></button></div>';
+  '<button type="button" class="post b" data-a="blits"><small>'+ic('bolt')+' BLITS</small><span class="bolt" aria-hidden="true">'+ic('bolt')+'</span><b class="t">25–45 soniya</b><small>'+ic('trophy')+' '+(S.blits?'Rekordingiz: '+S.blits+' ta to‘g‘ri':'Hali rekord yo‘q')+'</small><span class="gox">'+(S.blits?'Rekordni yangilash':'Boshlash')+'</span></button></div>';
  return h}
 /* «O‘zingizni sinab ko‘ring» — JH 500 test (Diagnostika o‘rnida). Bepul: 5 ta namuna; Premium 20/30/50; VIP yana «Hammasi» */
 function svCard(){const b=S.svb;return '<button type="button" class="cd st2" data-a="sinov"><div class="row"><span class="ic y" style="width:48px;height:48px;font-size:1.5625rem" aria-hidden="true">'+ic('flask')+'</span><div class="tx"><b style="font-size:1rem">O‘zingizni sinab ko‘ring</b><span class="sm">500 ta JH testi · oson → o‘rta → qiyin'+(b&&b.pct!=null?' · eng yaxshi: '+b.pct+'%':'')+'</span></div>'+(pro()?'':'<span class="pill" aria-label="Premium">'+ic('lock')+'</span>')+'</div><span class="btn wh sm2">'+(pro()?'▶ Boshlash':'▶ 5 ta namuna')+'</span></button>'}
@@ -473,18 +473,9 @@ function vProfil(){const H=S.H;if(!H)return skel(4);const eb=NE.home?netE('home'
   '<button type="button" class="t4" data-a="link" data-u="'+botU()+'"><span class="e" aria-hidden="true">'+ic('chat')+'</span><b>Yordam</b><small>savol va takliflar — botda</small></button>'+
   '<button type="button" class="t6" data-a="old"><span class="e" aria-hidden="true">'+ic('clock')+'</span><b>Eski ko‘rinish</b><small>2 hafta saqlanadi</small></button>'+
   '<button type="button" class="t5" data-a="fans"><span class="e" aria-hidden="true">'+ic('book')+'</span><b>Fan</b><small>'+E(fanName())+'</small></button>'+
-  (isAdm()?'<button type="button" class="t1" data-a="kor"><span class="e" aria-hidden="true">'+ic('eye')+'</span><b>Ko‘rish rejimi</b><small>'+(KOM()?'demo talaba · '+(KO.tier==='p'?'Premium':'Bepul'):'talaba ko‘zi bilan')+'</small></button>':'')+'</div>';
+  (me().staff?'<button type="button" class="t1" data-a="link" data-u="https://doyse.uz/panel"><span class="e" aria-hidden="true">'+ic('cap')+'</span><b>Ustoz paneli</b><small>guruhlar, seminar · doyse.uz ↗</small></button>':'')+
+  (me().adm?'<button type="button" class="t3" data-a="link" data-u="https://admin.doyse.uz/"><span class="e" aria-hidden="true">'+ic('layers')+'</span><b>Admin</b><small>admin.doyse.uz ↗</small></button>':'')+'</div>';
  return h}
-/* admin/ustoz: «Ko‘rish rejimi» — demo talaba (ko.start), index.html miniKo va v33.js koDemo bilan bir xil yo‘l */
-function admTok(){try{const t=JSON.parse(localStorage.getItem('dyT_tok')||'null');return t&&t.t&&t.exp>Date.now()?t.t:''}catch(e){return ''}}
-const isAdm=()=>(KOM()&&!KO.name)||!!admTok();
-async function koGo(tier){let tok=admTok(),gr=KOM()&&KO.gr||'';const t=tgw();
- try{if(!tok&&t&&t.initData){const a=await W.api({a:'tg.alogin',init:t.initData},8000,0,true);tok=a&&a.tok||'';gr=gr||(a&&a.groups||[])[0]||''}
-  if(!tok)return toast('Admin kaliti topilmadi — panel orqali kiring');
-  if(!gr){const w=await W.api({a:'whoami',tok},8000,0,true);gr=w&&w.ok&&(w.groups||[])[0]||''}
-  const r=gr&&await W.api({a:'ko.start',tok,gr,tier},8000,0,true);if(!r||!r.ok)return toast('Demo talaba ochilmadi'+(r&&r.err?': '+r.err:''));
-  sessionStorage.setItem('dyKo',JSON.stringify({stok:r.stok,gr:r.gr,tier:r.tier,exp:r.exp,name:'',full:0,back:KOM()&&KO.back||'https://doyse.uz/panel'}));
-  const u=new URL(location.href);u.searchParams.set('ko','1');location.replace(u.toString())}catch(e){toast(ERRT.net)}}
 // prototipdagi 8 nishon — haqiqiy ma’lumotdan (me.stats nishonlari, seriya, reyting, mavzular, tarif)
 function badges(st){const H=S.H||{},got=new Set(((st&&st.badges)||[]).map(b=>b.b)),tot=+((H.stats||{}).total||(st&&st.total)||0),NR=S.near;
  return [['target','Birinchi mashq',got.has('first')||tot>0],['hundred','100 javob',got.has('q100')||tot>=100],fanId()==='jh'?['flask','500 test sinovi',!!S.svb]:['compass','Diagnostika',!!(S.diag||(S.H&&S.H.lv&&S.H.lv.code))],['fire','7 kunlik seriya',got.has('streak7')||((H.streak&&H.streak.best)||0)>=7],
@@ -634,8 +625,6 @@ const A={
  sozBild:()=>sheet(shh('bell','r','Bildirishnomalar','eslatma, serial, sud zali')+'<p style="font-weight:600">Kunlik eslatma (vazifa bajarilmagan bo‘lsa), serialning yangi qismi va Sud zali boshlanishi haqidagi xabarlar DOYSE boti orqali keladi. Ularni bot chatida boshqarasiz.</p><button type="button" class="btn yl" data-a="link" data-u="'+botU()+'">Botni ochish</button>'),
  sozKor:()=>sheet(shh('win','g','Ko‘rinish','')+'<div class="cd lst"><div class="row"><div class="tx"><b>Oddiy rejim</b><span class="sm">effektlarsiz, eski telefonlar uchun tezroq</span></div><button type="button" class="tg2" role="switch" aria-label="Oddiy rejim" aria-checked="'+S.lite+'" data-a="lite"></button></div></div>'),
  lite:e=>{S.lite=!S.lite;LSS('lite',S.lite?1:0);e.setAttribute('aria-checked',String(S.lite));R.classList.toggle('lite',S.lite)},
- kor:()=>sheet(shh('eye','o','Ko‘rish rejimi','talaba ko‘zi bilan · natija yozilmaydi')+'<div class="cd lst"><button type="button" class="row" data-a="kogo" data-k="f"'+(KOM()&&KO.tier==='f'?' aria-current="true"':'')+'><span class="ic g" aria-hidden="true">'+ic('cap')+'</span><div class="tx"><b>Bepul talaba</b><span class="sm">kuniga '+dayN()+' mashq, 10 tagacha savol</span></div></button><button type="button" class="row" data-a="kogo" data-k="p"'+(KOM()&&KO.tier==='p'?' aria-current="true"':'')+'><span class="ic y" aria-hidden="true">'+ic('star')+'</span><div class="tx"><b>Premium talaba</b><span class="sm">cheksiz mashq, 20 tagacha savol</span></div></button></div>'+(KOM()&&typeof koExit==='function'?'<button type="button" class="btn wh" data-a="koexit">Ko‘rish rejimidan chiqish</button>':'')),
- kogo:e=>busy(e,()=>koGo(e.dataset.k)),koexit:()=>koExit(),
  old:()=>sheet(shh('clock','o','Eski ko‘rinish','2 hafta saqlanadi, keyin o‘chiriladi')+'<p style="font-weight:600">Avvalgi interfeys ochiladi. Qaytish uchun ekran tepasidagi «✨ Yangi ko‘rinish» tugmasini bosing.</p><button type="button" class="btn yl" data-a="oldgo">Eski ko‘rinishni ochish</button><button type="button" class="btn wh" data-a="close">Bekor qilish</button>'),
  oldgo:()=>{try{localStorage.setItem('m6_old','1')}catch(e){}location.replace(location.pathname+location.hash)},
  notif:()=>notifOpen(),
