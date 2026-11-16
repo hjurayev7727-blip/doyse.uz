@@ -89,4 +89,22 @@ for (const [a, b] of M6P) {
     ['https://doyse.uz/#/live', 'https://doyse.uz/#/live'], ['DOYSE Premium', 'DOYSE Премиум'], ['poeziya', 'поэзия'], ['Yangi ko‘rinish', 'Янги кўриниш']])
     assert.equal(c(a), b, 'kirill: ' + a);
 }
+// 7. M6 tanlovi (index.html boshidagi skript): Telegram startapp deep-linklari (r_/hub_/duel_/cert_) eski oqimga tushadi
+{
+  const src = html.match(/<script>([^<]*window\.M6=[\s\S]*?)<\/script>/)[1];
+  const m6 = (search, hash, old) => {
+    const ctx = vm.createContext({ URLSearchParams, location: { search, hash }, localStorage: { getItem: () => old ? '1' : null }, document: { documentElement: {} } });
+    ctx.window = ctx; vm.runInContext(src, ctx); return ctx.M6;
+  };
+  const tgData = sp => '#tgWebAppData=' + encodeURIComponent('user=%7B%7D&start_param=' + sp) + '&tgWebAppVersion=8.0';
+  assert.equal(m6('', '#tgWebAppData=x&tgWebAppVersion=8.0'), true, 'oddiy kirish — m6');
+  assert.equal(m6('', '', true), false, 'Eski ko‘rinish tanlangan — eski oqim');
+  for (const p of ['r_ABC12', 'hub_dhnc_5', 'duel_x9', 'cert_77']) {
+    assert.equal(m6('', '#tgWebAppStartParam=' + p), false, 'hash tgWebAppStartParam ' + p + ' — eski oqim');
+    assert.equal(m6('', tgData(p)), false, 'tgWebAppData.start_param ' + p + ' — eski oqim');
+    assert.equal(m6('?tgWebAppStartParam=' + p, ''), false, 'search tgWebAppStartParam ' + p + ' — eski oqim');
+  }
+  assert.equal(m6('', '#tgWebAppStartParam=prem'), true, 'startapp=prem — m6');
+  assert.equal(m6('?room=ABC', ''), false, '?room= — eski oqim');
+}
 console.log('✅ telegram: %d fayl, inline CSS tokenlarda, %d juft AA, m6: %d juft AA', refs.length, PAIRS.length, M6P.length);

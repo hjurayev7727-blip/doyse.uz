@@ -5,10 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>DOYSE</title>
 <script>/* 16.11 Mini App v6: yangi interfeys (m6.js). Profil → «Eski ko‘rinish» — localStorage.m6_old="1" (2 hafta). Jonli seminar xonasi, hub, sertifikat, duel havolasi — eski oqimda qoladi. */
-window.M6=(function(){try{if(localStorage.getItem("m6_old")==="1")return false}catch(e){}return !/[?&](room|hub|cert|duel|dk|print)=/.test(location.search)})();if(window.M6)document.documentElement.className="m6"</script>
+window.M6=(function(){try{if(localStorage.getItem("m6_old")==="1")return false}catch(e){}if(/[?&](room|hub|cert|duel|dk|print)=/.test(location.search))return false;
+/* 16.11: t.me/…?startapp=r_KOD|hub_…|duel_…|cert_… — parametr URL da emas, tgWebAppStartParam / tgWebAppData.start_param da keladi; bunday kirish eski oqimga (xona/hub/duel/sertifikat u yerda ochiladi) */
+var sp="";try{var h=new URLSearchParams(location.hash.slice(1));sp=h.get("tgWebAppStartParam")||new URLSearchParams(location.search).get("tgWebAppStartParam")||new URLSearchParams(h.get("tgWebAppData")||"").get("start_param")||""}catch(e){}
+return !/^(r|hub|duel|cert|dk|dip)_/.test(sp)})();if(window.M6)document.documentElement.className="m6"</script>
 <link rel="manifest" href="manifest.json">
 <!-- v6 X: shriftlar o‘zimizda (site/fonts, woff2, lotin + kirill) — Google Fonts so‘rovi yo‘q -->
-<link rel="preload" href="fonts/manrope-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>
+<script>if(!M6)document.write('<link rel="preload" href="fonts/manrope-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>')</script>   <!-- m6.css Manrope lotinni ishlatmaydi -->
 <link rel="preload" href="fonts/bricolage-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml">
@@ -496,7 +499,7 @@ body:has(#home.hide) #m6back{display:none}</style>
 // 22.10 (cerr: «toast/yFu is not defined»): v33.js sahifa oxirida yuklanadi — undan oldingi chaqiruvlar uchun zaxira; v33.js o'zinikini ustidan yozadi
 function toast(t){try{console.log(t)}catch(e){}}function yFu(){return 0}
 // v21: startapp parametri (t.me/doyse_uz_bot?startapp=hub_contest) → odatdagi URL parametrlari (room, hub, duel, cert, prem, diplom)
-(function(){try{const h=new URLSearchParams(location.hash.slice(1));let sp=h.get('tgWebAppStartParam')||'';if(!sp)sp=new URLSearchParams(h.get('tgWebAppData')||'').get('start_param')||'';
+(function(){try{const h=new URLSearchParams(location.hash.slice(1));let sp=h.get('tgWebAppStartParam')||new URLSearchParams(location.search).get('tgWebAppStartParam')||'';if(!sp)sp=new URLSearchParams(h.get('tgWebAppData')||'').get('start_param')||'';
  sp=sp.replace(/[^A-Za-z0-9_-]/g,'').slice(0,64);if(!sp)return;const q=new URLSearchParams(location.search);if(q.get('sp')===sp)return;
  const x=sp.match(/^(r|hub|duel|cert|dip)_([A-Za-z0-9_]+)$/);if(x&&x[1]==='dip'){location.replace('diploma?d='+x[2]+location.hash);return}
  // v33 (S2): doska QR oddiy kamera bilan skanerlangan — ustoz paneliga (panel dk.pair qiladi); panel talabani qaytarsa — sikl bo'lmasin

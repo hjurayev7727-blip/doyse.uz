@@ -68,3 +68,7 @@ Manba: tasdiqlangan prototip `docs/maket/mini-app-prototip.html` (uslub **1 · O
 ## Tartib
 
 1. Backend (`mini6.mjs`) + birlik testlari. 2. Frontend (`m6.js`, `m6.css`, `index.html` bootstrap) + `test.mjs`. 3. Lokal: `doyse-uz-tekshiruv` (9025) + `doyse-mini-tekshiruv` (9027) — har tab, har tarif bosib tekshiriladi. 4. Sinov → egasi Telegram’da tasdiqlaydi → prod.
+
+## 30.11: eski ko‘rinish (egasi 16.11 da tanladi)
+
+**30.11: A variant — m6.js:404,527–528, index.html:8,412–414,1725–1726** (16.11 dagi audit qatorlari). Faqat «Eski ko‘rinish» tugmasi va unga bog‘liq kod olib tashlanadi; deep-link oqimi (xona/hub/duel/sertifikat) eski fayllar bilan qoladi. 16.11 tozalashidan keyin joriy qatorlar: `m6.js:408` (Profil tugmasi), `m6.js:531–532` (`old`, `oldgo`), `index.html:8` (`m6_old` sharti; `tgWebAppStartParam` tekshiruvi qoladi), `index.html:415–417` (`#m6back` uslubi), `index.html:1728–1729` («Yangi ko‘rinish» tugmasi skripti). 30.11 gacha qilinmaydi.

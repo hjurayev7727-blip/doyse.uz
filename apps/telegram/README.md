@@ -15,7 +15,7 @@ npm test -w @doyse/telegram
 | `src/mini.css` | Oxirgi rang qatlami: eski qatlamlarning o'zgaruvchilari (`--bg`, `--x-*`, `--y-*`, `--ac`…) → `packages/ui/tokens.css` tokenlari |
 | `src/manifest.json`, `src/_headers` | Mini App'ning o'z PWA manifesti va CSP |
 | `build.mjs` | `src/` + `apps/web/site` dagi umumiy fayllar + tokenlar → `dist/` |
-| `docs/*.png` | 375 px skrinshotlar (bosh, test, javob, natija) |
+| `docs/*.png` | 14.11 dagi eski (v33) skrinshotlar 16.11 da `EKOTIZIM/ARXIV/dizayn-2026-11-16/telegram-docs/` ga ko'chirildi; yangisini `docs/shot-prep.sh` bilan olish mumkin |
 
 **Umumiy fayllar nusxalanmaydi.** `x.js`, `data.js`, `v33.js`, `x.css`, shriftlar va h.k. build vaqtida `apps/web/site` dan olinadi (ro'yxat `index.html` dagi havolalardan avtomatik). Sabab: ularni hozir prod `talaba.html`, `shtab.html`, `panel.html` ham ishlatadi — manba bitta qolsin. Faqat Mini App'niki bo'lganlari ham (`arena.css`, `v33.css`, `center.js`, `modes.js`, `v30.js`, `games.js`, `g31.js`, `o3mini.js`) hozircha o'sha yerda: prod `talaba.html` ularsiz ishlamaydi. Prod `mini.doyse.uz` ga to'liq o'tgach ularni `src/` ga ko'chirish mumkin.
 

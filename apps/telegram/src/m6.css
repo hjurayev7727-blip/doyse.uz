@@ -13,7 +13,7 @@
  --k-paper:#FFFDF4;--k-paper-ln:#EDE6D3;--k-paper-bd:#E2D7BC;--k-paper-tx:#6B5C3A;--k-hukm:#FFFDF6;--k-hukm-bd:#9C7A3C;
  --k-h1:#FFE7A3;--k-h2:#FFC93D;--k-h3:#F5A300;--k-h4:#C77A00;--k-wood1:#C99A62;--k-wood2:#9C6F3B;
  --k-tong1:#FFE3C2;--k-tong2:#FFF6E5;--k-kun1:#FFF1C2;--k-kech1:#FFD3B5;--k-kech2:#F6C6E0;--k-tun1:#2B2F4A;--k-tun2:#4A3F73;--k-tun-tx:#E4E1F5;
- --k-ser1:#6B2B45;--k-ser-k:#FFB4C6;--k-ser-on:#FF5C8A;--k-on2:#7CFF9B;--k-scan:#141310;
+ --k-ser1:#6B2B45;--k-ser-k:#FFB4C6;--k-ser-on:#FF5C8A;--k-on2:#7CFF9B;
  --k-shade:rgba(20,19,16,.45);--k-glass:rgba(255,251,242,.88);--k-glass2:rgba(255,255,255,.9);--k-wash:rgba(255,255,255,.72);
  --k-sh:rgba(0,0,0,.22);--k-sh2:rgba(0,0,0,.12);--k-wh35:rgba(255,255,255,.35);--k-wh20:rgba(255,255,255,.2)}
 
@@ -131,14 +131,14 @@ body.kob #m6{top:36px}
 .ring3 .c small{font-size:11px;font-weight:800;color:var(--k-mute)}
 .map{position:relative;padding:24px 0 10px}
 .map svg.trail{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;color:var(--k-ink)}
-.mn{position:relative;height:150px;z-index:1}
+.mn{position:relative;min-height:120px;padding:100px 0 14px;z-index:1}   /* 16.11: balandlik nom uzunligiga qarab (1 qatorli nomda 35–50px bo‘shliq qolmasin) */
 .mn .node{position:absolute;left:var(--x);top:0;transform:translateX(-50%);width:74px;height:70px;border-radius:50%;background:var(--cc)!important;color:var(--tc,var(--k-white));font-family:var(--f-d);font-weight:800;font-size:27px;display:grid!important;place-items:center;text-align:center!important;box-shadow:0 6px 0 var(--k-sh)}
 .mn .node.new{background:var(--k-card)!important;color:var(--k-mute);border:2.5px solid var(--k-line);box-shadow:0 6px 0 var(--k-line)}
 .mn .node.cur{background:var(--k-brand)!important;color:var(--k-ink);box-shadow:0 6px 0 var(--k-brand-d),0 0 0 7px var(--k-brand-l);animation:k-pul 1.8s ease-in-out infinite}
 @keyframes k-pul{50%{box-shadow:0 6px 0 var(--k-brand-d),0 0 0 12px color-mix(in srgb,var(--k-brand) 18%,transparent)}}
 .mn .stars{position:absolute;left:var(--x);top:79px;transform:translateX(-50%);font-size:15px;letter-spacing:1px;color:var(--k-gold2);white-space:nowrap}
 .mn .stars i{font-style:normal;color:var(--k-line)}
-.mn .nt{position:absolute;top:100px;left:var(--x);transform:translateX(-50%);width:150px;text-align:center;font-size:12px;font-weight:800;line-height:1.2;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mn .nt{position:relative;left:var(--x);transform:translateX(-50%);width:150px;text-align:center;font-size:12px;font-weight:800;line-height:1.2;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .mn .mw{position:absolute;top:2px}
 .mn .hz{position:absolute;top:-20px;left:var(--x);transform:translateX(-50%);font-size:11px;font-weight:800;background:var(--k-ink);color:var(--k-white);padding:2px 8px;border-radius:999px;white-space:nowrap;z-index:2}
 .st2{display:flex!important;flex-direction:column;gap:8px;padding:12px!important;text-align:left!important;width:100%}
@@ -386,7 +386,6 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .gch button{display:flex!important;flex-direction:column;align-items:center;gap:4px;padding:10px 4px!important;border-radius:16px;background:var(--k-card)!important;border:1.5px solid var(--k-line)!important;font-weight:800;font-size:12.5px;text-align:center!important}
 .gch button span{font-size:26px;line-height:1}
 .gch button[aria-pressed="true"]{border:2.5px solid var(--k-ink)!important;background:var(--k-brand-l)!important;box-shadow:0 3px 0 var(--k-ink)}
-.scan{flex:1;background:var(--k-scan);display:grid;place-items:center;position:relative}
 /* Profil */
 .idc{flex:none;display:block!important;width:100%;perspective:1000px;height:212px}
 .idc .in3{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
@@ -474,4 +473,4 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .k-hdr>*,.k-tab>*{position:relative}
 .k-tab button{border-radius:24px}
 .k-tab button[aria-current="page"]{background:linear-gradient(180deg,var(--k-lgt1),var(--k-lgt2));box-shadow:inset 0 1px 0 var(--k-lgr1),inset 0 -2px 4px var(--k-lgt3),0 4px 12px -4px var(--k-lgt4)}
-#m6>.scr{padding-top:calc(72px + env(safe-area-inset-top,0px));padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+#m6>.scr{padding-top:calc(66px + env(safe-area-inset-top,0px));padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}   /* 16.11: sarlavha ~56px, tab-bar ~74px (375px da o‘lchandi) + ~10px oraliq */
