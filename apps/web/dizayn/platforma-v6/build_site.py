@@ -219,7 +219,7 @@ for ext, src_ in OUT.items():
     tmp.unlink()
     if ext == 'js':
         (MAPD / 'platforma.tmp.js.map').rename(MAPD / (NAMES[ext] + '.map'))
-TITLE = 'Huquqdan har kuni 10 savol — har birining tagida qonun moddasi — Doyse.uz'   # hero 1-namuna (st11.js HERO11); boshqa namunada JS almashtiradi
+TITLE = 'Doyse.uz — yuristlar uchun ta’lim platformasi'   # egasi qarori 16.11; st11.js heroT11 bilan bir xil
 html = html % {'title': TITLE, 'css': NAMES['css'], 'js': NAMES['js'], 'imh': IMH, 'sprite': sprite, 'nav': nav, 'pl': pl}
 for a3, b3 in ATAMA:
     html = re.sub(r'(?<![A-Za-z‘’])' + a3, b3, html)

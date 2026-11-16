@@ -39,19 +39,11 @@ const _rt11=route;route=(...a)=>{_rt11(...a);prem11()};
 /* Bosh hero: to'liq kenglikdagi fon video (abituriyent → talaba → ustoz → yurist, 15 s), ustida bitta jumla va bitta tugma. Hero doim qorong'i — matn videoda o'qilsin */
 /* Tejamkor rejim (Save-Data) yoki «harakatni kamaytirish»da video yuklanmaydi — faqat poster (1,7 MB tejaladi) */
 const lite11=()=>RM8.matches||!!navigator.connection?.saveData;
-/* 16.11 (egasi qarori 8): sarlavha — 3 namuna; standart 1-namuna, ?hero=2|3 (yoki localStorage dy_hero) bilan boshqasi — egasi sinovda solishtiradi.
-   Mehmonga — va'da + haqiqiy raqamlar qatori; kirganga — «Davom etamiz: <mavzu>» va bugungi vazifa. Video poster bilan, sahifa yuklangach ulanadi. */
-// Imtihon sanasi manbasi: A+ (apps/aplus/src/lib/exam-date.ts — app_settings.exam_date, bo'lmasa plan.ts EXAM_DATE). Saytga server bermaguncha shu nusxa.
-// shortcut: A+ plan.ts dagi sana nusxasi; server STATS.exam bersa o'shani o'qiydi — A+ admin sanani o'zgartirsa server-A pubStats ga qo'shsin
-const EXAM11='2026-12-23T09:00:00+05:00';
-const examDays11=()=>{if(AP?.days_left!=null)return AP.days_left;const d=Math.ceil((Date.parse(STATS.exam||EXAM11)-Date.now())/864e5);return d>0?d:null};
-const heroV11=()=>{let v=new URLSearchParams(location.search).get('hero');try{if(v)localStorage.setItem('dy_hero',v);else v=localStorage.getItem('dy_hero')}catch{/* yopiq */}return ['1','2','3'].includes(v)?+v:1};
+/* Sarlavha — egasi qarori (16.11): «Doyse.uz — yuristlar uchun ta’lim platformasi»; o'zgartirish faqat egasining aniq ko'rsatmasi bilan.
+   Mehmonga — sarlavha + haqiqiy raqamlar qatori; kirganga — «Davom etamiz: <mavzu>» va bugungi vazifa. Video poster bilan, sahifa yuklangach ulanadi. */
 const qSum11=()=>(STATS.fans||[]).filter(f=>f.st==='open').reduce((a,f)=>a+(f.q||0),0);
-const HERO11={1:()=>'Huquqdan har kuni 10 savol — har birining tagida qonun moddasi',
- 2:()=>{const n=examDays11();return `Milliy sertifikatga ${n?`${n} kunda `:''}tayyorlaning: kunlik reja, rasmiy darajadagi sinovlar, har javobga izoh`},
- 3:()=>{const f=(STATS.fans||[]).filter(x=>x.st==='open').length,q=qSum11();return f&&q?`Yuristlar uchun mashq maydoni: ${f} fan, ${fmt2(q)} savol, har javobda modda`:'Yuristlar uchun mashq maydoni: har javobda modda'}};
-const heroT11=()=>HERO11[heroV11()]();
-function heroMeta11(){const t=`${heroT11()} — Doyse.uz`;document.title=t;document.querySelector('meta[property="og:title"]')?.setAttribute('content',t)}
+const heroT11=()=>'Doyse.uz — yuristlar uchun ta’lim platformasi';
+function heroMeta11(){const t=heroT11();document.title=t;document.querySelector('meta[property="og:title"]')?.setAttribute('content',t)}
 // faqat serverdan kelgan haqiqiy son; nol yoki yo'q bo'lsa — qator yashirin
 const nums11h=()=>{const N=STATS.n||{},q=qSum11(),L=[[N.talaba,'o‘quvchi'],[q,'savol bazada'],[N.javob,'javob berilgan']].filter(x=>x[0]>0);
  return L.length?`<ul class="hs11 rv2" aria-label="Doyse raqamlarda">${L.map(([n,s])=>`<li><b>${fmt2(n)}</b><span>${s}</span></li>`).join('')}</ul>`:''};
