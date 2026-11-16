@@ -1,4 +1,5 @@
 "use client";
+import { useConfirm } from "@/components/confirm";
 import { useActionState, useEffect, useRef, useState } from "react";
 import { SheetSelect } from "@/components/sheet-select";
 import { deleteSentBatch, saveBroadcast, scheduleBroadcast, sendBatch } from "./actions";
@@ -10,6 +11,7 @@ export type BroadcastValues = { id: number; segment: string; body: string; butto
 export function Runner({ id, kind, total, autoStart = false }: { id: number; kind: "send" | "delete"; total: number; autoStart?: boolean }) {
   const [state, setState] = useState<{ n: number; done: boolean; error?: string } | null>(null);
   const [running, setRunning] = useState(false);
+  const cf = useConfirm();
   const stop = useRef(false);
   useEffect(() => () => { stop.current = true; }, []);
   async function run() {
@@ -37,11 +39,12 @@ export function Runner({ id, kind, total, autoStart = false }: { id: number; kin
   if (state?.done) return <p role="status" className="rounded-xl bg-ok-soft px-4 py-3 text-sm font-semibold text-ok">{kind === "send" ? `Yuborildi ✅ ${state.n} kishi` : `O‘chirildi ✅ ${state.n} ta xabar`}</p>;
   return (
     <div className="space-y-2">
+      {cf.node}
       {state && <p role="status" className="rounded-xl bg-cyan-soft px-4 py-3 text-sm font-semibold">{kind === "send" ? "Yuborilmoqda" : "O‘chirilmoqda"}… {state.n}{kind === "send" ? ` / ${total}` : ""}{kind === "send" && " · sahifani yopsangiz ham fonda davom etadi"}</p>}
       {state?.error && <p role="alert" className="rounded-xl bg-no-soft px-4 py-3 text-sm font-semibold text-no">{state.error}</p>}
       {!running && (
         <button type="button" className={kind === "send" ? "btn-gold w-full" : "w-full rounded-xl bg-no py-3 font-bold text-white"}
-          onClick={() => { if (state || window.confirm(kind === "send" ? `Xabar ${total} kishiga yuboriladi. Tasdiqlaysizmi?` : "Xabar hammaning chatidan o‘chiriladi. Tasdiqlaysizmi?")) void run(); }}>
+          onClick={() => { if (state) void run(); else cf.ask(kind === "send" ? { text: `Xabar ${total} kishiga yuborilsinmi?`, yes: "Yuborish" } : { text: "Xabar hammaning chatidan o‘chirilsinmi?", yes: "Hammadan o‘chirish", danger: true }, () => void run()); }}>
           {state ? "Davom ettirish" : kind === "send" ? `${total} kishiga yuborish` : "Hammadan o‘chirish"}
         </button>
       )}
@@ -56,6 +59,7 @@ export function Composer({ segments, values }: { segments: { value: string; labe
   const [at, setAt] = useState("");
   const [sched, setSched] = useState<{ ok: boolean; message: string } | null>(null);
   const [sendNow, setSendNow] = useState(false);
+  const cf2 = useConfirm();
   const id = state?.id ?? values?.id;
   const tested = !dirty && (state ? state.ok && state.tested : values?.status === "tested" || values?.status === "scheduled");
   const total = state?.total ?? values?.total ?? 0;
@@ -91,11 +95,11 @@ export function Composer({ segments, values }: { segments: { value: string; labe
       </div>
       {tested && id ? (
         <div className="space-y-2 rounded-2xl border border-gold/50 bg-gold-soft p-3">
-          <button type="button" className="btn-gold w-full" onClick={async () => {
-            if (!window.confirm(`Xabar ${total} kishiga yuboriladi. Tasdiqlaysizmi?`)) return;
+          {cf2.node}
+          <button type="button" className="btn-gold w-full" onClick={() => cf2.ask({ text: `Xabar hozir ${total} kishiga yuborilsinmi?`, yes: "Yuborish" }, async () => {
             const r = await scheduleBroadcast(id, null);
             if (r.ok) setSendNow(true); else setSched(r);
-          }}>Hozir {total} kishiga yuborish</button>
+          })}>Hozir {total} kishiga yuborish</button>
           <div className="flex gap-2">
             <input type="datetime-local" value={at} onChange={(e) => setAt(e.target.value)} aria-label="Yuborish vaqti (Toshkent)" className="min-w-0 flex-1 rounded-xl border-2 border-line bg-card px-2 py-2 text-sm" />
             <button type="button" disabled={!at} className="btn-ghost shrink-0 px-3! py-2! text-sm!" onClick={async () => setSched(await scheduleBroadcast(id, at))}>Rejalashtirish</button>

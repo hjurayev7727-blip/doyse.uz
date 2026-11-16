@@ -93,7 +93,7 @@ export default async function AdminContests({ searchParams }: PageProps<"/admin/
                       <span className="min-w-0 flex-1">{stem.get(Number(q))?.slice(0, 140) ?? `#${q}`}</span>
                       <form action={replaceContestQuestion}>
                         <input type="hidden" name="id" value={c.id} /><input type="hidden" name="q" value={q} />
-                        <button className="shrink-0 text-xs font-bold text-navy dark:text-gold-text">Almashtirish</button>
+                        <button className="shrink-0 text-xs font-bold text-navy ">Almashtirish</button>
                       </form>
                     </li>
                   ))}
@@ -102,7 +102,7 @@ export default async function AdminContests({ searchParams }: PageProps<"/admin/
             },
           ] : []),
           { label: "Nusxa (keyingi hafta)", action: duplicateContest, fields: { id: c.id } },
-          ...(now < en ? [{ label: n ? "Hozir yakunlash" : "Bekor qilish (o‘chirish)", action: cancelContest, fields: { id: c.id }, confirm: n ? "Musobaqa hozir yakunlanadi. Rostdan ham?" : "Musobaqa o‘chiriladi. Rostdan ham?", danger: true }] : []),
+          ...(now < en ? [{ label: n ? "Hozir yakunlash" : "Bekor qilish (o‘chirish)", action: cancelContest, fields: { id: c.id }, confirm: n ? "Musobaqa hozir yakunlansinmi?" : "Musobaqa o‘chirilsinmi?", danger: true }] : []),
           ...(c.finalized ? [{
             label: "G‘olibga sovrin", title: "1-o‘rin egasiga Premium", sheet: (
               <form action={giftWinners} className="flex gap-2">

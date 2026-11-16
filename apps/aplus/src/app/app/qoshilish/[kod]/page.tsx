@@ -23,7 +23,7 @@ export default async function JoinGroup({ params, searchParams }: PageProps<"/ap
       <div className="card mx-auto max-w-md text-center">
         <p className="font-bold">Havola noto&apos;g&apos;ri yoki eskirgan</p>
         <p className="mt-1 text-sm text-mute">O&apos;qituvchingizdan yangi havola so&apos;rang.</p>
-        <Link href="/app" className="btn-ghost mt-4">Bosh sahifa</Link>
+        <Link href="/app" className="btn-ghost lg-b mt-4">Bosh sahifa</Link>
       </div>
     );
   }
@@ -49,7 +49,7 @@ export default async function JoinGroup({ params, searchParams }: PageProps<"/ap
       {sp.xato === "chat" && <p className="text-sm font-semibold text-no">Bu guruh yopiq: avval o&apos;qituvchidan Telegram guruhiga kirish havolasini oling yoki quyida so&apos;rov yuboring.</p>}
       {sp.xato && sp.xato !== "own" && sp.xato !== "chat" &&<p className="text-sm font-semibold text-no">Qo&apos;shilib bo&apos;lmadi. Qayta urinib ko&apos;ring.</p>}
       {member ? (
-        <Link href="/app" className="btn-ghost">Siz allaqachon a&apos;zosiz — bosh sahifa</Link>
+        <Link href="/app" className="btn-ghost lg-b">Siz allaqachon a&apos;zosiz — bosh sahifa</Link>
       ) : (
         <form action={joinGroup}>
           <input type="hidden" name="code" value={kod} />

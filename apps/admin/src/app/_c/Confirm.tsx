@@ -9,18 +9,21 @@ const show = (v: unknown) => typeof v === "string" ? v
     ? Object.entries(v).map(([k, x]) => `${k}: ${x ?? "—"}`).join("\n") || "—"
     : JSON.stringify(v, null, 2);
 
-export function Confirm({ title, danger, params, preview, busy, onOk, onCancel, children, ready = true }: {
-  title: string; danger?: { t: string; c: string } | null; params: Record<string, string>; preview: Preview | null; busy: boolean;
+// Sarlavha — aniq savol («Premium berish?»), tugma — amalning o'z nomi (umumiy «Bajarish» emas)
+export const savol = (t: string) => `${t.trim().replace(/[.:?!]+$/, "")}?`;
+
+export function Confirm({ title, ok, danger, params, preview, busy, onOk, onCancel, children, ready = true }: {
+  title: string; ok: string; danger?: { t: string; c: string } | null; params: Record<string, string>; preview: Preview | null; busy: boolean;
   onOk: () => void; onCancel: () => void; children?: React.ReactNode; ready?: boolean;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
   const [ack, setAck] = useState(false);
   const strict = danger && danger.c !== "x-yoz";
-  useEffect(() => { ref.current?.showModal(); }, []);
+  useEffect(() => { ref.current?.showModal(); window.LG?.scan(ref.current!); }, []);   // oyna keyin chiziladi — linza qo'lda
   const filled = Object.entries(params).filter(([, v]) => v.trim());
   return (
-    <dialog ref={ref} className="dlg" onCancel={(e) => { e.preventDefault(); onCancel(); }} aria-labelledby="dlg-t">
-      <h3 id="dlg-t">Tasdiqlang: {title}</h3>
+    <dialog ref={ref} className="dlg lg-s lg-solid" onCancel={(e) => { e.preventDefault(); onCancel(); }} aria-labelledby="dlg-t">
+      <h3 id="dlg-t">{savol(title)}</h3>
       {danger && <p><span className={`xv ${danger.c}`}>{danger.t}</span></p>}
       {typeof preview?.n === "number" && <p className="big">Qabul qiluvchilar: <b>{preview.n}</b> kishi</p>}
       {preview?.sample && <><div className="k">Xabar namunasi</div><pre className="sample">{preview.sample}</pre></>}
@@ -42,8 +45,8 @@ export function Confirm({ title, danger, params, preview, busy, onOk, onCancel, 
       <p className="sub">Amal jurnalga yoziladi: kim, qachon, nima.</p>
       {strict && <label className="ack"><input type="checkbox" checked={ack} onChange={(e) => setAck(e.target.checked)} /> Nima bo&apos;lishini tushundim</label>}
       <div className="dlg-b">
-        <button type="button" className="ghost" onClick={onCancel} disabled={busy}>Bekor qilish</button>
-        <button type="button" className={strict ? "danger" : ""} onClick={onOk} disabled={busy || !ready || !preview || (!!strict && !ack)}>{busy ? "Bajarilmoqda…" : "Bajarish"}</button>
+        <button type="button" className="ghost lg-b" onClick={onCancel} disabled={busy}>Bekor qilish</button>
+        <button type="button" className={strict ? "danger" : ""} onClick={onOk} disabled={busy || !ready || !preview || (!!strict && !ack)}>{busy ? "Bajarilmoqda…" : ok}</button>
       </div>
     </dialog>
   );

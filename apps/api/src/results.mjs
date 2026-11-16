@@ -8,7 +8,7 @@
 import { arenaOfFan } from './arena.mjs';
 import { onSeminarEnd } from './learn.mjs';
 import '../../web/site/score.js';
-import { now, str } from './util.mjs';
+import { now, str, kvUpdate } from './util.mjs';
 import { QA as Q, STAGES, isGroup, isMission, MNOM, mnomOf, TIME_X } from './game.mjs';
 export { MNOM };
 import { groupCfg, resolveTeam, roomCfg, roomCfgSave, isInd } from './group.mjs';
@@ -227,9 +227,6 @@ export async function addRecordToLiga(S, rec, adj, how = 1) {
   const upd = !!rec.liga;
   if (upd && (!rec.ligaD || rec.liga === 'rb')) return { ok: 1, dup: 1, rec };
   const cfg = await groupCfg(S, rec.gr);
-  const L = await S.get('lg_' + rec.gr, { cum: {}, hist: [], seq: 0 });
-  // v15: liga arxivdan qayta tiklangan (activity.mjs, hist[].rb) — shu xona allaqachon hisobga olingan
-  if (!upd && L.hist.some(x => x.room === rec.room && x.rb)) { Object.assign(rec, { liga: 'rb' }); await saveRecord(S, rec); return { ok: 1, dup: 1, rec }; }
   const a = {};
   const src = adj && typeof adj === 'object' ? adj : (upd ? rec.adj || {} : {});
   for (const [k, v] of Object.entries(src).slice(0, 16)) { const x = Number(v); if (isFinite(x) && Math.abs(x) <= 1000) a[str(k, 20)] = r1(x); }
@@ -240,9 +237,17 @@ export async function addRecordToLiga(S, rec, adj, how = 1) {
   const old = upd ? rec.ligaD : {};
   const keys = new Set([...Object.keys(delta), ...Object.keys(old)]);
   if (upd && [...keys].every(k => r1(delta[k] || 0) === r1(old[k] || 0))) return { ok: 1, dup: 1, rec };
-  for (const k of keys) { const v = r1((delta[k] || 0) - (old[k] || 0)); const t = resolveTeam(cfg, k); if (t && v) L.cum[t] = r1((L.cum[t] || 0) + v); }
-  if (!L.hist.some(x => x.room === rec.room)) L.hist = L.hist.concat([{ d: rec.d, mid: rec.mid, room: rec.room }]).slice(-150);
-  L.seq = now(); await S.set('lg_' + rec.gr, L);
+  // 16.11 audit: liga o'qi-o'zgartir-yoz poygasisiz (kvUpdate) — ikki seminar bir vaqtda yakunlansa ham ikkala ball qoladi
+  let rb = false;
+  const L = await kvUpdate(S, 'lg_' + rec.gr, { cum: {}, hist: [], seq: 0 }, L => {
+    L.cum = L.cum || {}; L.hist = L.hist || [];
+    // v15: liga arxivdan qayta tiklangan (activity.mjs, hist[].rb) — shu xona allaqachon hisobga olingan
+    if (!upd && L.hist.some(x => x.room === rec.room && x.rb)) { rb = true; return undefined; }
+    for (const k of keys) { const v = r1((delta[k] || 0) - (old[k] || 0)); const t = resolveTeam(cfg, k); if (t && v) L.cum[t] = r1((L.cum[t] || 0) + v); }
+    if (!L.hist.some(x => x.room === rec.room)) L.hist = L.hist.concat([{ d: rec.d, mid: rec.mid, room: rec.room }]).slice(-150);
+    L.seq = now(); return L;
+  });
+  if (rb) { Object.assign(rec, { liga: 'rb' }); await saveRecord(S, rec); return { ok: 1, dup: 1, rec }; }
   Object.assign(rec, { liga: upd ? rec.liga : how, adj: a, ligaD: delta, ligaAt: now() });
   await saveRecord(S, rec);
   return { ok: 1, cum: L.cum, hist: L.hist, seq: L.seq, rec, ...(upd ? { upd: 1 } : {}) };

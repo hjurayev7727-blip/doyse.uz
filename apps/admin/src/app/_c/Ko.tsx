@@ -4,6 +4,7 @@
 import { useEffect, useRef, useState } from "react";
 import { koStart } from "../actions.ts";
 import { Confirm } from "./Confirm.tsx";
+import { Svg } from "./Ic.tsx";
 
 export function Ko({ gr, pk, name, full }: { gr: string; pk: string; name: string; full?: boolean }) {
   const [dlg, setDlg] = useState(false);
@@ -24,7 +25,7 @@ export function Ko({ gr, pk, name, full }: { gr: string; pk: string; name: strin
       <button type="button" className={full ? "d" : ""} onClick={() => setDlg(true)}>{label}</button>
       {err && <span className="chip c-bad" role="status">{err}</span>}
       {dlg && (
-        <Confirm title={`${name}: ${label.toLowerCase()}`} danger={full ? { t: "Haqiqiy amallar", c: "x-ochir" } : { t: "Shaxsiy ma'lumot", c: "x-pii" }} params={{}} busy={busy} onOk={run} onCancel={() => setDlg(false)}
+        <Confirm title={`${name}: ${full ? "uning nomidan kirilsinmi" : "uning ko'zi bilan ko'rilsinmi"}`} ok={label} danger={full ? { t: "Haqiqiy amallar", c: "x-ochir" } : { t: "Shaxsiy ma'lumot", c: "x-pii" }} params={{}} busy={busy} onOk={run} onCancel={() => setDlg(false)}
           preview={{ after: full
             ? { rejim: "uning nomidan — to'liq kirish", diqqat: "ilovada qilgan har amalingiz haqiqiy bo'ladi va jurnalga yoziladi", muddat: "2 soat" }
             : { rejim: "uning ko'zi bilan — faqat ko'rish", natija: "hech narsa yozilmaydi: natija, to'lov, shikoyat o'chiq", muddat: "12 soat" } }} />
@@ -33,7 +34,7 @@ export function Ko({ gr, pk, name, full }: { gr: string; pk: string; name: strin
         <dialog ref={ref} className="phone" onClose={() => setUrl(null)} aria-label={`${name}: ${label}`}>
           <div className="fr">
             <p className="who"><b className={full ? "full" : ""}>{full ? "Uning nomidan" : "Uning ko'zi bilan"}</b><span>{name} · {full ? "har amal jurnalga yoziladi" : "faqat ko'rish"}</span>
-              <button type="button" className="x" onClick={() => ref.current?.close()} aria-label="Yopish">✕</button></p>
+              <button type="button" className="x" onClick={() => ref.current?.close()} aria-label="Yopish"><Svg n="x" /></button></p>
             <iframe src={url} title={`${name} — Mini App`} referrerPolicy="no-referrer" />
           </div>
         </dialog>

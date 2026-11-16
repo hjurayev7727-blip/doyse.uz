@@ -11,7 +11,7 @@ import { enqueue } from './outbox.mjs';
 import { akRejectNote } from './akkurs.mjs';
 import { vipRejectNote } from './ustpul.mjs';
 import { tgApi } from './outbox.mjs';
-import { planOf, premiumOf, priceFor, manualText, manualOrder, fmtSum, OFFER_PRICE, OFFER_MS, offerOf, offerGive, salePrice, orderGet, orderPaid, orderCancel, planChoice, planPick, ttx, teamPrice, GRACE_DAYS, EARLY_BONUS, PAID_SRC, paymeOn, starsOn, onlineOrder } from './premium.mjs';
+import { planOf, premiumOf, priceFor, manualText, manualOrder, fmtSum, OFFER_PRICE, OFFER_MS, offerOf, offerGive, salePrice, orderGet, orderPaid, orderCancel, planChoice, planPick, ttx, teamPrice, EARLY_BONUS, paymeOn, starsOn, onlineOrder } from './premium.mjs';
 
 const DAY = 864e5, HOUR = 3600e3;
 const appUrl = env => miniUrl(env, '?prem=1');
@@ -54,12 +54,9 @@ const GTX = {
 };
 const renewKb = (env, L) => ({ inline_keyboard: [[{ text: GX(L, 'btnRenew'), web_app: { url: appUrl(env) } }]] });
 const RTX = {
-  uz: { btnRenew: '⭐ Uzaytirish', pe_d: '⏳ {n}, DOYSE Premium {d} da tugaydi.\n\nHozir uzaytirsangiz — <b>+{b} kun bonus</b>. Xatolar jildi, tahlil va barcha mashqlar uzilmay davom etadi.',
-    pe_g: '⚠️ {n}, Premium muddati {d} da tugadi. Siz uchun yana <b>{g} kun</b> ochiq qoldirdik ({k}/{g}-kun).\n\nUzaytirsangiz — natijalar va xatolar jildi joyida qoladi.' },
-  ru: { btnRenew: '⭐ Продлить', pe_d: '⏳ {n}, DOYSE Премиум заканчивается {d}.\n\nПродлите сейчас — <b>+{b} дня в подарок</b>. Папка ошибок, анализ и все тренировки — без перерыва.',
-    pe_g: '⚠️ {n}, Премиум закончился {d}. Мы оставили доступ ещё на <b>{g} дня</b> ({k}/{g}).\n\nПродлите — результаты и папка ошибок сохранятся.' },
-  en: { btnRenew: '⭐ Renew', pe_d: '⏳ {n}, your DOYSE Premium ends on {d}.\n\nRenew now — <b>+{b} bonus days</b>. Mistakes folder, analysis and all practice continue without a break.',
-    pe_g: '⚠️ {n}, Premium ended on {d}. We kept it open for <b>{g} more days</b> (day {k}/{g}).\n\nRenew to keep your results and mistakes folder.' }
+  uz: { btnRenew: '⭐ Uzaytirish', pe_d: '⏳ {n}, DOYSE Premium {d} da tugaydi.\n\nHozir uzaytirsangiz — <b>+{b} kun bonus</b>. Xatolar jildi, tahlil va barcha mashqlar uzilmay davom etadi.' },
+  ru: { btnRenew: '⭐ Продлить', pe_d: '⏳ {n}, DOYSE Премиум заканчивается {d}.\n\nПродлите сейчас — <b>+{b} дня в подарок</b>. Папка ошибок, анализ и все тренировки — без перерыва.' },
+  en: { btnRenew: '⭐ Renew', pe_d: '⏳ {n}, your DOYSE Premium ends on {d}.\n\nRenew now — <b>+{b} bonus days</b>. Mistakes folder, analysis and all practice continue without a break.' }
 };
 for (const L of Object.keys(RTX)) Object.assign(GTX[L], RTX[L]);
 const GX = (L, k, v = {}) => ((GTX[L] || GTX.uz)[k] ?? GTX.uz[k]).replace(/\{(\w+)\}/g, (_, x) => v[x] === undefined ? '' : String(v[x]));
@@ -91,7 +88,7 @@ export async function growHourly(S, force = false, camp = false) {
   for (const x of a) {
     if (await freeGr(x.gr)) continue;
     if (await marked(S, 'gn_d1_' + x.pk) || !(await capTake(S, x.tg, 'norm')) || !(await mark(S, 'gn_d1_' + x.pk))) continue;   // v32: avval limit, keyin belgi
-    out.push(msg(x.tg, t(x.lang, 'trial1d', { n: first(x.name), p: fmtSum(plan.price) }), payKb(env, x.lang, plan.price, plan))); stat.d1++;
+    out.push(msg(x.tg, t(x.lang, 'trial1d', { n: first(x.name), p: fmtSum(plan.price), d: plan.days }), payKb(env, x.lang, plan.price, plan))); stat.d1++;
   }
   // 2) sinov tugadi → 24 soatlik taklif
   const { results: b } = await S.db.prepare(`SELECT s.pk, u.tg, u.lang, u.name, u.gr ${base} AND s.until <= ?1 AND s.until > ?2`).bind(n, n - 3 * DAY).all();
@@ -114,20 +111,18 @@ export async function growHourly(S, force = false, camp = false) {
     const h = Math.max(1, Math.round((o.until - n) / HOUR));
     out.push(msg(x.tg, t(x.lang, 'offerEnd', { n: first(x.name), p: fmtSum(o.price), f: fmtSum(plan.price), h, proof: proof(x.lang) }), payKb(env, x.lang, o.price, plan))); stat.ox++;
   }
-  // 2b) v21 (poll #9–11): pullik Premium — 3 kun, 1 kun qolganda va tugash kuni eslatma (+3 kun bonus muddatidan oldin uzaytirsa);
-  //     tugagach 3 kun imtiyoz (grace, faqat to'langan obuna) — har kuni bitta eslatma. Bular kunlik xabar limitiga kirmaydi.
-  const imp = [];
-  const { results: pe } = await S.db.prepare(`SELECT s.pk, s.until, s.src, u.tg, u.lang, u.name, u.gr FROM sub s JOIN tgu u ON u.pk = s.pk AND u.r = 's' AND u.st = 'ok' AND u.blocked = 0
-    WHERE s.src <> 'trial' AND s.until > ?1 AND s.until <= ?2`).bind(n - GRACE_DAYS * DAY, n + 3 * DAY).all();
+  // 2b) pullik Premium tugashi: 16.11 (egasi qarori 6) — 6 kunlik zanjir (3/1/0 kun, imtiyozning 3 kuni) o'rniga BITTA eslatma, tugashiga ≤ 24 soat qolganda;
+  //     umumiy kunlik me'yorga kiradi (avval limit, keyin belgi)
+  const { results: pe } = await S.db.prepare(`SELECT s.pk, s.until, u.tg, u.lang, u.name, u.gr FROM sub s JOIN tgu u ON u.pk = s.pk AND u.r = 's' AND u.st = 'ok' AND u.blocked = 0
+    WHERE s.src <> 'trial' AND s.until > ?1 AND s.until <= ?2`).bind(n, n + DAY).all();
   stat.pe = 0;
   for (const x of pe) {
-    if ((await premiumOf(S, x.gr, x.pk)).free) continue;
-    const pend = await S.db.prepare("SELECT 1 FROM pay WHERE pk = ? AND status = 'pending'").bind(x.pk).first(); if (pend) continue;
-    const left = x.until - n, tag = left > 2 * DAY ? 'd3' : left > DAY ? '' : left > 0 ? (dayTK(x.until) === dayTK(n) ? 'd0' : 'd1') : PAID_SRC.includes(x.src) ? 'g' + Math.min(GRACE_DAYS, Math.ceil(-left / DAY)) : '';
-    if (!tag) continue;
-    if (!(await mark(S, 'gn_pe_' + Math.floor(x.until / DAY) + '_' + tag + '_' + x.pk))) continue;
+    const k = 'gn_pe_' + Math.floor(x.until / DAY) + '_d_' + x.pk;
+    if (await marked(S, k) || (await premiumOf(S, x.gr, x.pk)).free) continue;
+    if (await S.db.prepare("SELECT 1 FROM pay WHERE pk = ? AND status = 'pending'").bind(x.pk).first()) continue;
+    if (!(await capTake(S, x.tg, 'norm')) || !(await mark(S, k))) continue;
     const d = new Date(x.until + 5 * HOUR).toISOString().slice(0, 10).split('-').reverse().join('.');
-    imp.push(msg(x.tg, GX(x.lang, 'pe_' + tag[0], { n: first(x.name), d, k: tag.slice(1), g: GRACE_DAYS, b: EARLY_BONUS }), renewKb(env, x.lang))); stat.pe++;
+    out.push(msg(x.tg, GX(x.lang, 'pe_d', { n: first(x.name), d, b: EARLY_BONUS }), renewKb(env, x.lang))); stat.pe++;
   }
   // 3) Stars oynasini ochib, 1 soat ichida to'lamaganlar → karta taklifi (har 7 kunda ko'pi bilan bir marta)
   const { results: c } = await S.db.prepare(`SELECT p.pk, MAX(p.ts) ts, u.tg, u.lang, u.gr FROM pay p JOIN tgu u ON u.pk = p.pk AND u.blocked = 0
@@ -161,9 +156,7 @@ export async function growHourly(S, force = false, camp = false) {
   if (camp === 2 || (!force && dayTK(n) === CAMP_DAY && hTK === 18)) Object.assign(stat, await camp1018(S, env, n, plan, out, camp === 2));
   // 05.10 (o'qituvchi tasdiqlagan): «Premium» ni bosib, chek yubormaganlarga — yordam + 9 900 (24 soat)
   if (camp === 3 || (!force && dayTK(n) === '2026-10-05' && hTK >= 10 && hTK <= 21)) stat.cpay = await campPay(S, env, n, plan, out, camp === 3);
-  // v16: sotuv/eslatma xabarlari ham kunlik limitga kiradi (talaba chatlari; o'qituvchi va guruh chatlari emas)
-  const sendOk = out;   // v32: limit har xabar oldidan olingan (belgi limitdan keyin)
-  enqueue(S, sendOk.concat(imp));
+  enqueue(S, out);   // v32: limit har xabar oldidan olingan (belgi limitdan keyin)
   return stat;
 }
 const CAMP_DAY = '2026-10-04', CAMP_MS = 2 * DAY;
@@ -259,7 +252,7 @@ export async function payCardMsg(S, u, k) {
   if (stOn) rows.push([{ text: GX(L, 'btnStars', { s: pr.stars }), callback_data: pr.k === 'y' ? 'psy' : 'ps' }]);
   rows.push([{ text: (pr.k === 'm' ? '✅ ' : '') + GX(L, 'btnMon', { p: fmtSum(pm.price) }), callback_data: 'pc' }]);
   if (ps) rows[rows.length - 1].push({ text: (pr.k === 'y' ? '✅ ' : '') + GX(L, 'btnSem', { p: fmtSum(ps.price), d: ps.days }).replace(/ \/ .*$/, ''), callback_data: 'pcy' });
-  if (pr.team && !pr.teamOn) rows.push([{ text: GX(L, 'share'), url: 'https://t.me/share/url?url=' + encodeURIComponent('https://t.me/' + bot + '?startapp=pay') + '&text=' + encodeURIComponent(GX(L, 'shareTx')) }]);
+  if (pr.team && !pr.teamOn) rows.push([{ text: GX(L, 'share'), url: 'https://t.me/share/url?url=' + encodeURIComponent('https://t.me/' + bot + '?startapp=pay') + '&text=' + encodeURIComponent(GX(L, 'shareTx')) }]);   // Telegram share oynasi — URL bo'lishi shart
   return { text, kb: { inline_keyboard: rows }, k: pr.k };
 }
 // 09.10: bot «✅ Payme orqali to'lash» (pm — oylik, pmy — yillik) → Payme buyurtmasi ("D" + 9) va checkout havolasi tugmasi.
@@ -274,7 +267,7 @@ export async function payPaymeMsg(S, u, k) {
   const r = await onlineOrder(S, { pk: u.pk, gr: u.gr, name: u.name }, 'payme', k);
   if (!r.ok) return { text: GX(L, 'pmErr') };
   const pr = await priceFor(S, plan, u.pk, k);
-  return { text: GX(L, 'pmGo', { p: fmtSum(r.amount), d: pr.days }), kb: { inline_keyboard: [[{ text: GX(L, 'btnPaymeGo'), url: r.url }]] } };
+  return { text: GX(L, 'pmGo', { p: fmtSum(r.amount), d: pr.days }), kb: { inline_keyboard: [[{ text: GX(L, 'btnPaymeGo'), url: r.url }]] } };   // Payme to'lov sahifasi — tashqi sayt, URL shart
 }
 // 12.10: bot «⭐ Telegram Stars» (ps — oylik, psy — yillik) → Stars buyurtmasi va invoice havolasi tugmasi.
 export async function payStarsMsg(S, u, k) {
@@ -287,7 +280,7 @@ export async function payStarsMsg(S, u, k) {
   const r = await onlineOrder(S, { pk: u.pk, gr: u.gr, name: u.name }, 'stars', k);
   if (!r.ok) return { text: GX(L, 'stErr') };
   const pr = await priceFor(S, plan, u.pk, k);
-  return { text: GX(L, 'stGo', { s: pr.stars, d: pr.days }), kb: { inline_keyboard: [[{ text: GX(L, 'btnStarsGo', { s: pr.stars }), url: r.invoice }]] } };
+  return { text: GX(L, 'stGo', { s: pr.stars, d: pr.days }), kb: { inline_keyboard: [[{ text: GX(L, 'btnStarsGo', { s: pr.stars }), url: r.invoice }]] } };   // Telegram invoice havolasi — URL shart
 }
 // Talaba chek rasmini yubordi → buyurtma (pending) + o'qituvchilarga rasm va tugmalar
 export async function payReceipt(S, u, fileId) {

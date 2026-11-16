@@ -64,6 +64,7 @@ export default async function PracticeSession({ params }: PageProps<"/app/mashq/
       premium={Boolean(premium)}
       aiEnabled={aiEnabled()}
       channelGate={channelGate}
+      noJokers={attempt.label === "duel"}
     />
   );
 }

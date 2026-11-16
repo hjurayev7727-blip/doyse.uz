@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { runAmal } from "../actions.ts";
 import { Confirm } from "./Confirm.tsx";
+import { xato } from "@/lib/xato.ts";
 
 type Row = { k: string } & Record<string, { def: string | null; cur: string | null }>;
 
@@ -22,7 +23,7 @@ export function BotTexts({ list, langs }: { list: Row[]; langs: string[] }) {
     setBusy(true);
     const r = (await runAmal("doyse", "adm.bot.set", { lang: L, k: dlg.k, v: dlg.v })) as { err?: string; cur?: string | null };
     setBusy(false);
-    if (r.err) setMsg({ ...msg, [dlg.k]: "Xato: " + r.err });
+    if (r.err) setMsg({ ...msg, [dlg.k]: "Xato: " + xato(r.err) });
     else {
       setRows(rows.map((x) => (x.k === dlg.k ? { ...x, [L]: { def: x[L]!.def, cur: r.cur ?? null } } : x)));
       setMsg({ ...msg, [dlg.k]: dlg.v ? "Saqlandi ✓" : "Asl holiga qaytdi ✓" });
@@ -64,7 +65,7 @@ export function BotTexts({ list, langs }: { list: Row[]; langs: string[] }) {
         ))}
       </div>
       {dlg && (
-        <Confirm title={`Bot matni: ${dlg.k} (${L})`} danger={{ t: "Hammaga ketadigan matn", c: "x-yoz" }} params={{}} busy={busy} onOk={save} onCancel={() => setDlg(null)}
+        <Confirm title={`Bot matni «${dlg.k}» (${L}) saqlansinmi`} ok="Saqlash" danger={{ t: "Hammaga ketadigan matn", c: "x-yoz" }} params={{}} busy={busy} onOk={save} onCancel={() => setDlg(null)}
           preview={{ before: cur(rows.find((x) => x.k === dlg.k)!), after: dlg.v || `(asl matn)\n${rows.find((x) => x.k === dlg.k)![L]?.def ?? ""}` }} />
       )}
     </>

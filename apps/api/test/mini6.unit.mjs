@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import { Store } from '../src/store.mjs';
 import { sha } from '../src/util.mjs';
 import { PLAN_DEF, premiumOf } from '../src/premium.mjs';
-import { PUBLIC_M6, TQ, JK, tierOf, topicPool, shortName } from '../src/mini6.mjs';
+import { PUBLIC_M6, TQ, JK, tierOf, topicPool, shortName, ansOk, sudRemind } from '../src/mini6.mjs';
 import { PUBLIC_V33 } from '../src/v33.mjs';
 import { SQ } from '../src/sinov_data.mjs';
 
@@ -35,6 +35,8 @@ async function user(tg, name, extra = {}) {
   return { pk, stok: tok };
 }
 const call = (a, b) => PUBLIC_M6[a](mkS(), b);
+const wrong = q => Array.isArray(q.c) ? [] : Number(q.c) === 0 ? 1 : 0;   // ataylab xato javob (a)
+const ans = (qs, f = () => true) => qs.map((q, i) => ({ id: q.id, a: f(q, i) ? q.c : wrong(q) }));
 let pass = 0; const bad = [];
 const ok = (c, m) => (c ? pass++ : bad.push(m));
 
@@ -65,13 +67,21 @@ r = await call('m6.tq', { stok: V.stok, fan: 'jh', topic: 'm01', n: 99 });
 ok(r.ok && r.qs.length === pool.length && r.cap === pool.length, 'VIP: mavzudagi hammasi (' + pool.length + ')');
 r = await call('m6.tq', { stok: V.stok, fan: 'jh', topic: 'm01', n: 10, types: ['tf'] });
 ok(r.ok && r.qs.length > 0 && r.qs.every(q => q.typ === 'tf'), 'types filtri: faqat tf');
-// bepul kunlik limit: 3 ta, 4-si — limit (cap xatosi limitni yemaydi)
+// bepul kunlik limit (16.11): YAKUNDA sanaladi — chiqib ketish limitni yemaydi; 3 ta yakun, 4-chisi — limit
+const fq = () => call('m6.tq', { stok: F.stok, fan: 'jh', topic: 'm02', n: 5 });
+const fdone = q => call('m6.tq.done', { stok: F.stok, fan: 'jh', topic: 'm02', res: ans(q.qs) });
+r = await fq(); const r2 = await fq();
+ok(r.left === 2 && r2.left === 2, 'bepul: yakunsiz chiqib qayta boshlash limitni yemaydi — ' + [r.left, r2.left]);
 const lefts = [];
-for (let i = 0; i < 3; i++) lefts.push((await call('m6.tq', { stok: F.stok, fan: 'jh', topic: 'm02', n: 10 })).left);
-ok(lefts.join() === '2,1,0', 'bepul: qolgan 2,1,0 — ' + lefts);
-r = await call('m6.tq', { stok: F.stok, fan: 'jh', topic: 'm02', n: 5 });
-ok(r.e === 'limit' && r.left === 0, 'bepul: 4-test — limit');
-ok((await call('m6.tier', { stok: F.stok })).tq.left === 0, 'm6.tier: bugun qolgani 0');
+for (let i = 0; i < 3; i++) lefts.push((await fdone(await fq())).left);
+ok(lefts.join() === '2,1,0', 'bepul: yakundan keyin qolgan 2,1,0 — ' + lefts);
+r = await fq();
+ok(r.e === 'limit' && r.left === 0, 'bepul: 3 ta yakundan keyin — limit');
+const B = await user(9005, 'Boboyev Olim');   // ochiq sessiya chegarasi: yakunsiz 6 ta boshlash, 7-chisi — limit
+const starts = []; for (let i = 0; i < TQ.day + TQ.extra + 1; i++) starts.push((await call('m6.tq', { stok: B.stok, fan: 'jh', topic: 'm02', n: 5 })).e || 'ok');
+ok(starts.slice(0, -1).every(x => x === 'ok') && starts.at(-1) === 'limit', 'bepul: yakunsiz boshlash ' + (TQ.day + TQ.extra) + ' tagacha — ' + starts);
+const tF = await call('m6.tier', { stok: F.stok });
+ok(tF.tq.left === 0 && tF.day === TQ.day && tF.pro === TQ.pro && tF.free === TQ.free, 'm6.tier: bugun qolgani 0; day/pro/free — ' + JSON.stringify({ day: tF.day, pro: tF.pro }));
 ok(Number(D.prepare('SELECT v FROM kv WHERE k = ?').get('m6tq_' + day + '_9001').v) === 3, 'hisob — Telegram akkaunt bo\'yicha (m6tq_<kun>_<tg>)');
 
 // --- m6.tq.done tekshiruvi ---
@@ -81,12 +91,17 @@ ok((await call('m6.tq.done', { stok: P.stok, fan: 'jh', topic: 'm04', res: [{ id
 ok((await call('m6.tq.done', { stok: P.stok, fan: 'jh', topic: 'm03', res: [{ id: 'm05a_0', ok: 1 }] })).e === 'bad', 'berilmagan id — bad');
 ok((await call('m6.tq.done', { stok: P.stok, fan: 'jh', topic: 'm03', res: [{ id: ids[0], ok: 1 }, { id: ids[0], ok: 1 }] })).e === 'bad', 'takror id — bad');
 ok((await call('m6.tq.done', { stok: P.stok, fan: 'jh', topic: 'm03', res: ids.concat(ids[0]).map(id => ({ id, ok: 1 })) })).e === 'bad', 'res > n — bad');
-const res = ids.map(id => ({ id, ok: id === mc?.id ? 0 : 1 }));
+const res = ans(r.qs, q => q.id !== mc?.id);
+const q03 = r.qs;
 r = await call('m6.tq.done', { stok: P.stok, fan: 'jh', topic: 'm03', res });
-ok(r.ok && r.pct === (mc ? 90 : 100) && r.xp === 2 * r.right && r.coin >= r.right, 'yakun: ' + JSON.stringify(r));
+ok(r.ok && r.pct === (mc ? 90 : 100) && r.xp === 2 * r.right && r.coin >= r.right, 'yakun (server baholadi): ' + JSON.stringify({ ...r, res: undefined }));
+ok(ansOk([0, 2], [2, 0]) && !ansOk([0, 2], [0]) && ansOk(3, 3) && ansOk(12.5, '12,5') && !ansOk(1, -1) && !ansOk(0, undefined) && !ansOk(0, ''), 'ansOk: multi, num, timeout, javobsiz');
+const cheat = await call('m6.tq', { stok: P.stok, fan: 'jh', topic: 'm04', n: 5 });
+const ch = await call('m6.tq.done', { stok: P.stok, fan: 'jh', topic: 'm04', res: cheat.qs.map(q => ({ id: q.id, ok: 1 })) });
+ok(ch.ok && ch.right === 0 && ch.xp === 0, 'mijoz «ok: 1» yuborsa ham — javobsiz 0 to\'g\'ri: ' + JSON.stringify({ right: ch.right, xp: ch.xp }));
 ok((await call('m6.tq.done', { stok: P.stok, fan: 'jh', topic: 'm03', res })).e === 'nosess', 'qayta yuborish — nosess (bir marta)');
 const act = D.prepare('SELECT n, ok FROM act WHERE pk = ?').get(P.pk);
-ok(act.n === 10 && act.ok === r.right, 'faollik act: ' + JSON.stringify(act));
+ok(act.n === 15 && act.ok === r.right, 'faollik act (10 + 5 javobsiz): ' + JSON.stringify(act));
 const lt = JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('lt_' + P.pk).v);
 ok(lt.m03?.[0] === 10, 'zaif mavzular (lt_, nz.my): ' + JSON.stringify(lt));
 if (mc) {
@@ -111,7 +126,7 @@ r = await call('m6.tq', { stok: P.stok, fan: 'jh', topics: ['m05', 'm06'], n: 12
 const cntBy = r.qs.reduce((a, q) => (a[q.m] = (a[q.m] || 0) + 1, a), {});
 ok(r.ok && r.qs.length === 12 && cntBy.m05 === 6 && cntBy.m06 === 6 && r.topics.join() === 'm05,m06', 'multi: 12 savol, 6 + 6 — ' + JSON.stringify(cntBy));
 ok((await call('m6.tq.done', { stok: P.stok, fan: 'jh', topic: 'm05', res: [{ id: r.qs[0].id, ok: 1 }] })).e === 'sess', 'multi: bitta mavzu bilan yakun — sess');
-const mres = r.qs.map(q => ({ id: q.id, ok: q.m === 'm05' ? 1 : 0 }));
+const mres = ans(r.qs, q => q.m === 'm05');
 const md = await call('m6.tq.done', { stok: P.stok, fan: 'jh', topics: ['m06', 'm05'], res: mres });
 ok(md.ok && md.tp.m05 === 100 && md.tp.m06 === 0 && md.pct === 50, 'multi yakun: har savol o\'z mavzusiga — ' + JSON.stringify(md.tp));
 const lt2 = JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('lt_' + P.pk).v);
@@ -130,7 +145,7 @@ const sf = await call('m6.sinov', { stok: F.stok, n: 50 }), sf2 = await call('m6
 ok(sf.sample === true && sf.n === 5 && sf.qs.map(q => q.id).join() === sf2.qs.map(q => q.id).join() && sf.qs.every(q => q.lv === 'o') && new Set(sf.qs.map(q => q.bo)).size === 5, 'bepul: n ga qaramay bir xil 5 ta oson namuna — ' + sf.qs.map(q => q.id));
 const okAns = q => q.o[q.c] === SQ.find(x => x.id === q.id).o[SQ.find(x => x.id === q.id).c];
 ok(sf.qs.every(okAns) && sf.qs.some(q => q.c !== 0), 'variantlar aralashgan, c to\'g\'ri variantga ishora qiladi');
-const sfd = await call('m6.sinov.done', { stok: F.stok, res: sf2.qs.map((q, i) => ({ id: q.id, ok: i < 4 ? 1 : 0 })) });
+const sfd = await call('m6.sinov.done', { stok: F.stok, res: ans(sf2.qs, (q, i) => i < 4) });
 ok(sfd.ok && sfd.sample && sfd.xp === 0 && sfd.coin === 0 && sfd.pct === 80 && sfd.byLvl.oson === 80 && sfd.byLvl.qiyin === null, 'namuna yakuni: xp/tanga yo\'q, 80% — ' + JSON.stringify(sfd));
 ok((await call('m6.sinov', { stok: P.stok, n: 'all' })).e === 'tier' && (await call('m6.sinov', { stok: P.stok, n: 25 })).e === 'n', 'Premium: all — tier, 25 — n');
 for (const n of [20, 30, 50]) {
@@ -140,7 +155,7 @@ for (const n of [20, 30, 50]) {
 }
 const sv = await call('m6.sinov', { stok: V.stok, n: 'all' });
 ok(sv.ok && sv.qs.length === 500 && new Set(sv.qs.map(q => q.id)).size === 500 && ordered(sv.qs) && sv.qs[0].lv === 'o' && sv.qs[499].lv === 'q', 'VIP: hammasi (500), tartib bilan');
-const svr = sv.qs.map(q => ({ id: q.id, ok: q.lv === 'o' ? 1 : 0 }));
+const svr = ans(sv.qs, q => q.lv === 'o');
 ok((await call('m6.sinov.done', { stok: V.stok, res: svr.concat(svr[0]) })).e === 'bad', 'sinov.done: takror id — bad');
 const svd = await call('m6.sinov.done', { stok: V.stok, res: svr });
 const nO = SQ.filter(q => q.lv === 'o').length, b1 = SQ.filter(q => q.bo === 1), pO = Math.round(nO * 100 / SQ.length);
@@ -148,14 +163,17 @@ ok(svd.ok && svd.n === 500 && svd.right === nO && svd.pct === pO && svd.byLvl.os
 ok((await call('m6.sinov.done', { stok: V.stok, res: svr })).e === 'nosess', 'sinov.done: bir marta');
 const sv2 = await call('m6.sinov', { stok: V.stok, n: 20 });
 ok(sv2.best?.pct === pO, 'eng yaxshi natija saqlangan');
-await call('m6.sinov.done', { stok: V.stok, res: sv2.qs.map(q => ({ id: q.id, ok: 0 })) });
+await call('m6.sinov.done', { stok: V.stok, res: ans(sv2.qs, () => false) });
 ok(JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('m6svb_' + V.pk).v).pct === pO, 'yomonroq natija eng yaxshisini almashtirmaydi');
 
+const bon = [];
+for (let i = 0; i < 4; i++) { const q = await call('m6.tq', { stok: V.stok, fan: 'jh', topic: 'm06', n: 5 }); const d = await call('m6.tq.done', { stok: V.stok, fan: 'jh', topic: 'm06', res: ans(q.qs) }); bon.push(d.coin - d.right); }
+ok(bon.join() === '5,5,5,0' && Number(D.prepare('SELECT v FROM kv WHERE k = ?').get('m6bn_' + day + '_9003').v) === TQ.bday, 'yakun bonusi kuniga ' + TQ.bday + ' marta (2 tasi sinovda) — ' + bon);
 ok((await call('m6.duel.n', { stok: F.stok })).n >= 0 && (await call('m6.duel.n', {})).err === 'auth', 'm6.duel.n: son, anonim — auth');
 
 // --- jokerlar ---
 D.prepare("INSERT INTO act (pk, day, n, ok) VALUES (?, '2026-01-01', 100, 100)").run(F.pk);
-put('w3t_9001', { o0: 100, b: 20, s: 0, xs: 0, fz: 0, h5: 0, hn: 0, own: {}, pks: { [F.pk]: 1 } });   // 20 tanga
+put('w3t_9001', { o0: 100 + Number(D.prepare('SELECT SUM(ok) s FROM act WHERE pk = ? AND day <> ?').get(F.pk, '2026-01-01').s || 0), b: 20, s: 0, xs: 0, fz: 0, h5: 0, hn: 0, own: {}, pks: { [F.pk]: 1 } });   // 20 tanga
 r = await call('m6.jk', { stok: F.stok, kind: '50' });
 ok(r.ok && r.coin === 10, '50/50: 20 → 10 tanga — ' + JSON.stringify(r));
 r = await call('m6.jk', { stok: F.stok, kind: 'mod' });
@@ -171,26 +189,56 @@ ok(ml.e === 'pro', '«O\'zingiz uchun dars» — bepulga pro');
 ok((await call('m6.ml.save', { stok: P.stok, name: 'Dars', topics: ['m01'], types: ['mc'], n: 10 })).list.length === 1, 'Premium — saqlandi');
 ok((await call('m6.ml.save', { stok: P.stok, name: 'Shartnoma', topics: ['S01', 'S02'], types: ['vik'], n: 10 })).list[1]?.topics.join() === 'S01,S02', 'arena mavzu kodi katta harf bilan (S01) — saqlandi');
 const cal = await call('m6.cal', { stok: P.stok });
-ok(cal.days.length === 84 && cal.days[83] === 22, 'm6.cal: 84 kun, bugun 10 + 12 (multi)');
+ok(cal.days.length === 84 && cal.days[83] === 27, 'm6.cal: 84 kun, bugun 10 + 5 + 12 (multi)');
 
 // --- duel, do'stlar, reyting, Sud zali, guruh (tutun testi) ---
 const d1 = await call('m6.duel.rand', { stok: P.stok });
-ok(d1.ok && d1.qs.length === 10 && d1.opp && d1.opp.bot === 1 && !('pk' in d1.opp), 'duel: havza bo\'sh — bot raqib, 10 savol');
+ok(d1.ok && d1.qs.length === 10 && d1.opp?.bot === 1 && d1.opp.name === 'Doysecha' && !('pk' in d1.opp), 'duel: havza bo\'sh — faqat «Doysecha», 10 savol');
 const d1d = await call('m6.duel.rand.done', { stok: P.stok, id: d1.id, ans: d1.qs.map(q => q.c) });
 ok(d1d.ok && d1d.me === 10 && d1d.win === 1 && d1d.coin === 10, 'duel: server baholadi, g\'alaba +10 — ' + JSON.stringify(d1d));
 ok((await call('m6.duel.rand.done', { stok: P.stok, id: d1.id, ok: 10 })).e === 'nosess', 'duel: qayta yakun — nosess');
 const d2 = await call('m6.duel.rand', { stok: V.stok });
 ok(d2.opp.name === 'Bek V.' && d2.opp.ok === 10 && !d2.opp.bot, 'duel: havzadan real raqib («Ism F.»): ' + JSON.stringify(d2.opp));
+const dF = await call('m6.duel.rand', { stok: F.stok }), dFd = await call('m6.duel.rand.done', { stok: F.stok, id: dF.id, ok: 10 });
+ok(dFd.ok && dFd.me === 0 && dFd.win === 0, 'duel: mijozning «ok: 10» soni qabul qilinmaydi — ' + JSON.stringify(dFd));
+const dpool = JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('m6dp_jh').v);
+ok(dpool.length === 2 && dpool.map(x => x.pk).join() === [P.pk, F.pk].join() && dpool[1].ok === 0, 'duel havzasi (atomar json): tartib va qiymat — ' + dpool.map(x => x.name));
 ok((await call('m6.fr', { stok: P.stok })).list.length === 0, 'do\'stlar: yo\'q — []');
+D.prepare("INSERT INTO duel (id, a, b, qids, ts) VALUES ('dz1', ?, ?, '[]', ?)").run(V.pk, F.pk, Date.now());
+const fr = await call('m6.fr', { stok: V.stok });
+ok(fr.list.length === 1 && fr.list[0].name === 'Ali K.' && !('pk' in fr.list[0]), 'do\'stlar: faqat «Ism F.» — ' + JSON.stringify(fr.list));
 const nr = await call('m6.near', { stok: P.stok });
 ok(nr.ok && nr.place >= 1 && nr.near.some(x => x.me) && Array.isArray(nr.top3), 'm6.near: ' + JSON.stringify(nr));
 const sd = await call('m6.sud.join', { stok: P.stok });
-ok(sd.joined === 1 && sd.n === 1 && sd.faces[0] === 'BV', 'Sud zali: yozildi');
+ok(sd.joined === 1 && sd.rem === 1 && sd.n === 1 && sd.faces[0] === 'BV', 'Sud zali: yozildi (eslatma ham yoqildi)');
+let sr = await call('m6.sud.remind', { stok: P.stok, on: 0 });
+ok(sr.joined === 1 && sr.rem === 0, 'Sud zali: eslatmani o\'chirish ro\'yxatdan chiqarmaydi');
 ok((await call('m6.sud.join', { stok: P.stok })).joined === 0, 'Sud zali: bekor');
+sr = await call('m6.sud.remind', { stok: F.stok, on: 1 });
+ok(sr.joined === 0 && sr.rem === 1 && sr.n === 0, 'Sud zali: faqat eslatma — ro\'yxatga yozilmaydi');
+await Promise.all([V, F].map(u => call('m6.sud.join', { stok: u.stok, on: 1 })));
+ok((await call('m6.sud', { stok: V.stok })).n === 2, 'Sud zali: parallel yozilish — ikkalasi ham qoldi (atomar)');
+const sent = [], cid = sd.cid, open = Date.parse(cid.slice(1, 11) + 'T15:00:00Z');
+const env = { BOT_TOKEN: 'x', OUTBOX: { idFromName: () => 0, get: () => ({ fetch: async (u, o) => { sent.push(...JSON.parse(o.body).items); return new Response('{}'); } }) } };
+const Sr = new Store(db, env, { waitUntil: p => p });
+ok(await sudRemind(Sr, open - 2 * 3600e3) === 0, 'eslatma: 2 soat oldin — yo\'q');
+const nR = await sudRemind(Sr, open - 3600e3); await new Promise(r => setTimeout(r, 400));
+ok(nR === 2 && sent.length === 2 && sent.every(x => /Sud zali/.test(x.p.text) && x.p.reply_markup.inline_keyboard[0][0].web_app), 'eslatma: 1 soat oldin — eslatma so\'raganlarga (F, V) — ' + nR);
+ok(await sudRemind(Sr, open - 3000e3) === 0, 'eslatma: bir marta');
 ok((await call('m6.grp', { stok: P.stok })).grp === null, 'guruh kartasi: 103–105 a\'zosi emas — null');
 const G = await user(9004, 'Aliyev Vali', { gr: '103' });
 const gc = await call('m6.grp', { stok: G.stok });
 ok(gc.grp?.gid === '103' && gc.grp.n === 1 && Array.isArray(gc.grp.days) && gc.grp.next === null, '103 a\'zosi: ' + JSON.stringify(gc));
+
+// --- VIP xaridi: ochiq buyurtma qayta beriladi, qaytish — Mini App (startapp=paid_) ---
+put('plan', { payme: true });
+const Sp = () => new Store(db, { PAYME_MERCHANT_ID: 'mid', PAYME_LIVE: '1', BOT_USERNAME: 'doyse_uz_bot' });
+const v1 = await PUBLIC_M6['m6.vip.buy'](Sp(), { stok: F.stok }), v2 = await PUBLIC_M6['m6.vip.buy'](Sp(), { stok: F.stok });
+const back = v1.url ? atob(v1.url.split('/').pop()) : '';
+ok(v1.ok && v2.id === v1.id && v2.url === v1.url && Number(D.prepare("SELECT COUNT(*) n FROM pay WHERE gr = 'vip' AND pk = 'tg:9001'").get().n) === 1, 'vip.buy: ikkinchi bosish — o\'sha buyurtma, yangi pay qatori yo\'q');
+ok(back.endsWith('c=https://t.me/doyse_uz_bot?startapp=paid_' + v1.id), 'vip.buy: qaytish Mini App ga — ' + back);
+D.prepare("UPDATE pay SET status = 'paid' WHERE id = ?").run(v1.id);
+ok((await PUBLIC_M6['m6.vip.buy'](Sp(), { stok: F.stok })).id !== v1.id, 'vip.buy: to\'langan buyurtma qayta berilmaydi');
 
 console.log(bad.length ? 'YIQILDI:\n - ' + bad.join('\n - ') : `mini6.unit: ${pass}/${pass} OK`);
 process.exit(bad.length ? 1 : 0);

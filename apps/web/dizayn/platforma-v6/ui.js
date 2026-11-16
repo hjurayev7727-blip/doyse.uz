@@ -2,7 +2,7 @@
    Sabab: ilova ichidagi brauzer (Claude Browser paneli, ba'zi Telegram webview'lar) confirm()/prompt() oynasini ko'rsatmaydi — darhol false/null;
    t.me havolalari o'sha oynada ochilmaydi. Shuning uchun: sayt ichidagi tasdiq/matn oynasi (uiAsk/uiText), tashqi havola oynasi,
    bosilganda yuklanish belgisi, tushunarli xato matni, lokal rol almashtirgich, lokal tugmalar audit (?audit=1). */
-function uiBox(html){var o=$('uiask');if(!o){o=el('div','ov uiov');o.id='uiask';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');document.body.appendChild(o)}o.innerHTML='<div class="sheet uisheet">'+html+'</div>';o.classList.add('on');return o}
+function uiBox(html){var o=$('uiask');if(!o){o=el('div','ov uiov');o.id='uiask';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');document.body.appendChild(o)}o.innerHTML='<div class="sheet uisheet lg-s">'+html+'</div>';o.classList.add('on');return o}
 function uiClose(){var o=$('uiask');if(o)o.classList.remove('on')}
 // tasdiq: Promise<boolean>
 function uiAsk(text,opt){opt=opt||{};return new Promise(function(res){var o=uiBox('<p class="uiq">'+esc(text)+'</p><div class="acts2"><button class="pill'+(opt.danger?' uidanger':'')+'" data-uiok>'+esc(opt.ok||'Ha')+'</button><button class="ghost" data-uino>'+esc(opt.no||'Bekor')+'</button></div>');
@@ -22,8 +22,9 @@ document.addEventListener('pointerdown',function(e){var b=e.target.closest('butt
 /* tushunarli xato matni (158): «Xato: role» → o'zbekcha */
 var UIERR={auth:'Kirish muddati tugagan — qayta kiring.',role:'Bu amal uchun ruxsatingiz yo‘q.',noteacher:'Bu bo‘lim ustozlar uchun.',noadmin:'Bu bo‘lim faqat admin uchun.',own:'Bu sizniki emas.',gr:'Guruh tanlanmagan.',
  slow:'Juda tez — bir oz kutib qayta urining.',limit:'Limit tugadi.',bad:'Ma’lumot noto‘g‘ri.',id:'Topilmadi.',none:'Topilmadi.',nf:'Topilmadi.',pk:'Talaba bu guruhda topilmadi.',team:'Bunday jamoa yo‘q.',text:'Matn yozing.',
- off:'Hozircha yoqilmagan.',srv:'Serverda xato — birozdan keyin urinib ko‘ring.',items:'Elementlar yetarli emas.',title:'Nom yozing.',days:'Kunlar soni noto‘g‘ri.',often:'Yaqinda yuborilgan — keyinroq.',notest:'Avval o‘zingizga sinov yuboring.',until:'Muddat noto‘g‘ri.',undefined:'Tarmoq xatosi — internetni tekshiring.'};
-function uiErr(code){return UIERR[code]||('Bajarilmadi'+(code?' ('+code+')':'')+'.')}
+ off:'Hozircha yoqilmagan.',srv:'Serverda xato — birozdan keyin urinib ko‘ring.',items:'Elementlar yetarli emas.',title:'Nom yozing.',days:'Kunlar soni noto‘g‘ri.',often:'Yaqinda yuborilgan — keyinroq.',notest:'Avval o‘zingizga sinov yuboring.',until:'Muddat noto‘g‘ri.',undefined:'Tarmoq xatosi — internetni tekshiring.',noauth:'Kirish muddati tugagan — qayta kiring.',slow2:'Juda tez — bir oz kutib qayta urining.',method:'Bu to‘lov usuli hozircha yoqilmagan.',noust:'Ustoz akkauntingiz bloklangan — admin bilan bog‘laning.',full:'Joy qolmadi.',dup:'Bu allaqachon bajarilgan.',closed:'Bu yopilgan.',expired:'Muddati o‘tgan.',lim:'Bepul tarif chegarasiga yetdingiz.',tgonly:'Bu amal Telegram hisobi bilan ishlaydi.',quiet:'Tunda (22:00–08:00) eslatma yuborilmaydi — ertalab qayta urinib ko‘ring.'};
+// 16.11 audit: texnik kod foydalanuvchiga chiqmaydi — noma'lum kodga ham tushunarli matn va nima qilish kerakligi
+function uiErr(code){return UIERR[code]||'Bajarilmadi. Sahifani yangilab, qayta urinib ko‘ring.'}
 var _uiToast=toast;toast=function(m){m=String(m==null?'':m).replace(/^(?:Xato|Saqlanmadi|Yuborilmadi)[:\s(]+([a-z_.0-9]+|undefined)\)?\.?$/,function(_,c){return uiErr(c)});return _uiToast(m)};
 /* «tez kunda» o'yin turi chiplari (161): Hamjamiyat o'yinlari sahifasiga yoki yaratishga; mos turi yo'q chip olib tashlanadi */
 var UIT_MAP={kross:'kross',juft:'juft',gildirak:'gildirak',tf:'tf',tartib:'tartib',bosh:'bosh',anagram:'anagram',soz:'soz',guruh:'guruh',millioner:'millioner',norma:'norma',katak:'katak',quti:'quti',omad:'omad',bahs:'bahs'};

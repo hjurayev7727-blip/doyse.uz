@@ -8,6 +8,7 @@ import { quizRanking } from "@/lib/dars";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { darsGroupIds } from "@/lib/dars-roles";
 import { RankCard } from "../../v2/ui";
+import { Ico } from "@/components/ico";
 
 export const metadata: Metadata = { title: "Jonli quiz" };
 
@@ -41,7 +42,7 @@ export default async function LiveQuiz({ params }: { params: Promise<{ id: strin
 
   return (
     <div className="mx-auto max-w-lg space-y-3">
-      <Link href="/app/dars" className="text-sm text-mute">← Dars</Link>
+      <Link href="/app/dars" className="text-sm text-mute"><Ico e="←" /> Dars</Link>
       <h1 className="text-2xl">Jonli quiz</h1>
       <section className="rounded-[22px] bg-royal p-5 text-white">
         <p className="eyebrow">Telegram guruhda · {q.total} savol</p>
@@ -66,7 +67,7 @@ export default async function LiveQuiz({ params }: { params: Promise<{ id: strin
             const a = ans.get(p.poll_id);
             return (
               <details key={p.poll_id} className="rounded-xl border border-line p-3">
-                <summary className="cursor-pointer text-[14.5px] leading-snug"><b>{p.idx}.</b> {p.question}</summary>
+                <summary className="cursor-pointer text-[.9062rem] leading-snug"><b>{p.idx}.</b> {p.question}</summary>
                 <ul className="mt-2 space-y-1 text-sm">
                   {(p.options ?? []).map((o, i) => (
                     <li key={i} className={`flex gap-2 rounded-lg px-2 py-1 ${i === p.correct ? "bg-ok-soft font-semibold text-ok" : a?.option === i ? "bg-no-soft text-no" : ""}`}>

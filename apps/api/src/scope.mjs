@@ -13,8 +13,8 @@ const GR_A = new Set(['qvz.new', 'qvz.list', 'qvz.del', 'ses.open', 'teams.set',
   'grp.link', 'grp.tmax', 'grp.masof', 'mem.list', 'mem.team', 'mem.kick', 'mem.move', 'mem.jreq', 'stud.nudge', 'stud.nudge.log', 'mem.orph', 'mem.add']);   // 14.10: jurnalda bor/Guruhimda yo'q — ustoz o'z guruhiga guruhsiz talabani qo'shadi   // v33: talabaga maqtov/eslatma   // v31: seminar guruhi a'zoligi (mem.add, acct.move — faqat admin)   // v22: «Talaba ko'zi», o'z guruhi Premium ro'yxati (faqat ko'rish)
 // arxiv yozuvi bo'yicha (b.id)
 const ID_A = new Set(['arch.att', 'hw.make']);   // v33: Vazifa tabi — o'z guruhi seminari uchun uyga vazifani (qayta) berish
-// guruhsiz, xavfsiz
-const FREE_A = new Set(['grp.mnew', 'logout', 'whoami', 'bank.all', 'pn.today', 'dhn.cls.new', 'dhn.cls.go', 'dhn.cls.res', 'dhn.cls.end', 'dhn.cls.list', 'dhn.topics.get', 'dhn.topics.set', 'dk.pair', 'dk.list', 'dk.del', 'dk.live',
+// guruhsiz, xavfsiz (16.11: dhn.topics.set — faqat admin, ro'yxatda yo'q; dhn.cls.* — egasi dhn.mjs da tekshiriladi)
+const FREE_A = new Set(['grp.mnew', 'logout', 'whoami', 'bank.all', 'pn.today', 'dhn.cls.new', 'dhn.cls.go', 'dhn.cls.res', 'dhn.cls.end', 'dhn.cls.list', 'dhn.topics.get', 'dk.pair', 'dk.list', 'dk.del', 'dk.live',
   'dk.name', 'ses.tpl', 'ses.plans', 'ses.plan.save', 'ses.plan.del', 'sem.weak']);   // v33: konstruktor, «Mening rejalarim» (egasi bo'yicha), zaif mavzular (o'z guruhlari — b._au)   // DHN Sinf Blitsi (QR) — har ustoz o'z sessiyasi   // v22: pn.today — o'z guruhlari bilan cheklangan (b._au)
 
 export async function teacherCall(S, a, b, au, ADMIN) {

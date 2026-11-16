@@ -10,6 +10,9 @@
   "workers_dev": true,
   "routes": [{ "pattern": "huquq.doyse.uz", "custom_domain": true }],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  // Incremental cache (open-next.config.ts, APLUS_KV_CACHE=1): egasi yaratadi — `npx wrangler kv namespace create aplus-inc-cache`,
+  // chiqqan id ni quyidagi qatorga yozib izohdan chiqaradi. Binding'siz APLUS_KV_CACHE yoqilmaydi.
+  // "kv_namespaces": [{ "binding": "NEXT_INC_CACHE_KV", "id": "<KV_ID>" }],
   // preview: prod bazasi, lekin cron yo'q va bot/Payme sirlari berilmaydi (EKOTIZIM/migratsiya/preview-deploy.sh)
   // sinov: ALOHIDA sinov bazasi (Supabase aplus-sinov), cron/bot/Payme yo'q, internetga ochiq emas — faqat doyse-admin-sinov Service Binding orqali
   "env": {

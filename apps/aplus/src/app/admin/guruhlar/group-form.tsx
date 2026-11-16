@@ -45,7 +45,7 @@ export function GroupForm({ values, teachers, plans, chats }: {
 
       <fieldset className="space-y-2">
         <legend className="text-sm font-bold">Tariflar <small className="font-normal text-mute">(bo‘sh qoldirilsa — umumiy narxlar)</small></legend>
-        <div className="grid grid-cols-[1.4fr_1fr_56px] gap-2 text-[11px] font-bold text-mute"><span>Nomi</span><span>Narx, so‘m</span><span>Oy</span></div>
+        <div className="grid grid-cols-[1.4fr_1fr_56px] gap-2 text-[.75rem] font-bold text-mute"><span>Nomi</span><span>Narx, so‘m</span><span>Oy</span></div>
         {rows.map((o, i) => (
           <div key={i} className="space-y-1.5 rounded-xl border border-line p-2">
             <div className="grid grid-cols-[1.4fr_1fr_56px] gap-2">
@@ -54,10 +54,10 @@ export function GroupForm({ values, teachers, plans, chats }: {
               <input name={`o${i}_months`} type="number" min={1} max={12} defaultValue={o?.months ?? ""} className={`${field} mt-0! px-2!`} />
             </div>
             <div className="grid grid-cols-2 gap-2">
-              <label className="text-[11px] font-bold text-mute">Chizilgan narx
+              <label className="text-[.75rem] font-bold text-mute">Chizilgan narx
                 <input name={`o${i}_list`} inputMode="numeric" defaultValue={o?.list_price_uzs ?? ""} placeholder="—" className={`${field} mt-0.5!`} />
               </label>
-              <label className="text-[11px] font-bold text-mute">Qaysi sanagacha
+              <label className="text-[.75rem] font-bold text-mute">Qaysi sanagacha
                 <input name={`o${i}_until`} type="date" defaultValue={o?.until ?? ""} className={`${field} mt-0.5!`} />
               </label>
             </div>

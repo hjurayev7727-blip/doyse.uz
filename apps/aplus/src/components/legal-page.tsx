@@ -21,11 +21,11 @@ export function LegalPage({ title, updated, intro, sections }: { title: string; 
       </section>
 
       <article className="mx-auto max-w-3xl px-4 py-10">
-        <p className="text-[15px] leading-relaxed">{intro}</p>
+        <p className="text-[.9375rem] leading-relaxed">{intro}</p>
         {sections.map((s) => (
           <section key={s.title} className="mt-8">
             <h2 className="text-lg font-bold">{s.title}</h2>
-            <ul className="mt-3 list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-mute">
+            <ul className="mt-3 list-disc space-y-2 pl-5 text-[.9375rem] leading-relaxed text-mute">
               {s.items.map((item) => (
                 <li key={item}>{item}</li>
               ))}

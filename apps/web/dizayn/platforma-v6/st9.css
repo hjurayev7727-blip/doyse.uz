@@ -3,13 +3,13 @@
 /* tablar yo'q — bo'limlar ketma-ket */
 :root body .tb8,:root body .ab5,:root body .tl3.ab5{display:none!important}
 :root body .s9{scroll-margin-top:84px}
-:root body .s9 .kt3 h2{font-size:clamp(22px,3vw,28px)}
+:root body .s9 .kt3 h2{font-size:clamp(1.375rem,3vw,1.75rem)}
 :root body .g9{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
 :root body .t9{position:relative;display:flex;flex-direction:column;gap:6px;padding:18px;min-height:44px;text-decoration:none;color:var(--c-text)}
 :root body .t9>span:first-child{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:rgba(245,180,0,.14);color:#B07F00}
-:root body .t9 b{font-size:16px}
-:root body .t9 small{color:var(--c-muted);font-size:13px;line-height:1.4}
-:root body .lk9{position:absolute;top:14px;right:14px;display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:99px;background:#121212;color:#F5B400;font-size:11px;font-weight:700}
+:root body .t9 b{font-size:1rem}
+:root body .t9 small{color:var(--c-muted);font-size:.8125rem;line-height:1.4}
+:root body .lk9{position:absolute;top:14px;right:14px;display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:99px;background:#121212;color:#F5B400;font-size:.75rem;font-weight:700}
 :root body .gi9{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding:16px 18px}
 :root body .gi9 p{margin:0;color:var(--c-muted)}
 :root body .gi9 .gb9{display:flex;flex-wrap:wrap;gap:8px}
@@ -66,12 +66,12 @@
 :root body .g9{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 :root body .t9{flex-direction:row;align-items:center;gap:10px;padding:12px 14px;min-height:56px}
 :root body .t9>span:first-child{width:34px;height:34px;border-radius:10px;flex:none}
-:root body .t9 b{font-size:15px;font-weight:600;line-height:1.25}
+:root body .t9 b{font-size:.9375rem;font-weight:600;line-height:1.25}
 :root body .t9 .lk9{position:static;margin-left:auto;padding:3px 6px;font-size:0;gap:0}
 :root body .t9 .lk9 svg{width:13px;height:13px}
 :root body .ch9{display:flex;gap:8px;overflow-x:auto;padding:2px 0 14px;margin:0 0 6px;scrollbar-width:none}
 :root body .ch9::-webkit-scrollbar{display:none}
-:root body .ch9 a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--c-line-2);border-radius:99px;color:var(--c-text);text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap}
+:root body .ch9 a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--c-line-2);border-radius:99px;color:var(--c-text);text-decoration:none;font-size:.875rem;font-weight:600;white-space:nowrap}
 :root body .ch9 a[aria-current]{background:#F5B400;border-color:#F5B400;color:#121212}
 
 /* sariq «Bugun» kartasi ikkala temada bir xil o'qiladi: qora matn, qora tugma + oq yozuv */
@@ -84,19 +84,19 @@
 /* sarlavha so'z o'rtasidan bo'linmaydi; telefonda uch qavat yon bo'shliq (58px) o'rniga 34px */
 :root body .rp4 :is(h1,h2,h3){overflow-wrap:break-word;word-break:normal;hyphens:none}
 @media(max-width:560px){:root body .rp4 .rh4,:root body .rp4 .sb4x{padding-left:0!important;padding-right:0!important}
- :root body .rp4 .rh4 h1{font-size:clamp(26px,8vw,34px)}}
+ :root body .rp4 .rh4 h1{font-size:clamp(1.625rem,8vw,2.125rem)}}
 
 /* ----- Figma maketi (DOYSE — sayt v109 maketi) bo'yicha joylashuv ----- */
 :root body header.tb .rb4.cur4,:root body .mm3 a.rl{background:#F5B400!important;color:#121212!important;border-color:#F5B400!important;box-shadow:none!important}
 :root body .rp4 .sb4x{margin-top:24px}
 :root body .s9 .kt3{margin-bottom:12px}
-:root body .s9 .kt3 h2{font-size:22px;line-height:28px}
+:root body .s9 .kt3 h2{font-size:1.375rem;line-height:28px}
 :root body .t9{border-radius:16px;min-height:58px;background:var(--c-surface);border:1px solid var(--c-line-2);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
 :root body .bg5{border-radius:24px;padding:20px}
-:root body .bg5 h2{font-size:24px;line-height:28px}
+:root body .bg5 h2{font-size:1.5rem;line-height:28px}
 @media(max-width:560px){:root body #vw{padding-left:0!important;padding-right:0!important}
  :root body .g9{grid-template-columns:1fr 1fr}
- :root body .rp4 .rh4 h1{font-size:32px;line-height:36px}}
+ :root body .rp4 .rh4 h1{font-size:2rem;line-height:36px}}
 /* 14.11: ism-familiya lentasi va Google→Telegram ulash oynasi (kirish.js) */
-:root body .fio14{margin:0 0 14px}:root body #vw .fio14+.h12>.pm3{margin-top:0}.fio14 span{display:flex;gap:8px;flex:1;min-width:240px}.fio14 input{flex:1;min-width:0;height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--c-line-2);background:var(--c-surface);color:inherit;font:15px var(--sans)}
+:root body .fio14{margin:0 0 14px}:root body #vw .fio14+.h12>.pm3{margin-top:0}.fio14 span{display:flex;gap:8px;flex:1;min-width:240px}.fio14 input{flex:1;min-width:0;height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--c-line-2);background:var(--c-surface);color:inherit;font:.9375rem var(--sans)}
 .gl14{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}

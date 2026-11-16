@@ -6,8 +6,8 @@ export function PageHeader({ eyebrow, title, children, action }: { eyebrow?: str
     <header className="flex flex-wrap items-end justify-between gap-4">
       <div className="min-w-0">
         {eyebrow && <p className="eyebrow">{eyebrow}</p>}
-        <h1 className="mt-1 text-[30px] font-bold leading-tight text-navy sm:text-[34px] dark:text-ink">{title}</h1>
-        {children && <div className="mt-2 max-w-2xl text-[15px] leading-relaxed text-mute">{children}</div>}
+        <h1 className="mt-1 text-[1.875rem] font-bold leading-tight text-navy sm:text-[2.125rem] ">{title}</h1>
+        {children && <div className="mt-2 max-w-2xl text-[.9375rem] leading-relaxed text-mute">{children}</div>}
       </div>
       {action}
     </header>
@@ -17,7 +17,7 @@ export function PageHeader({ eyebrow, title, children, action }: { eyebrow?: str
 export function SectionTitle({ children, action }: { children: ReactNode; action?: ReactNode }) {
   return (
     <div className="mb-3 flex items-baseline justify-between gap-3">
-      <h2 className="text-xl font-bold text-navy dark:text-ink">{children}</h2>
+      <h2 className="text-xl font-bold text-navy ">{children}</h2>
       {action}
     </div>
   );
@@ -27,8 +27,8 @@ export function SectionTitle({ children, action }: { children: ReactNode; action
 export function Stat({ label, value, hint }: { label: string; value: ReactNode; hint?: ReactNode }) {
   return (
     <div className="card p-4!">
-      <p className="text-[11px] font-semibold uppercase tracking-[.12em] text-mute">{label}</p>
-      <p className="mt-1 font-display text-[28px] font-bold leading-none text-navy tabular-nums dark:text-ink">{value}</p>
+      <p className="text-[.75rem] font-semibold uppercase tracking-[.12em] text-mute">{label}</p>
+      <p className="mt-1 font-display text-[1.75rem] font-bold leading-none text-navy tabular-nums ">{value}</p>
       {hint && <p className="mt-1.5 text-xs text-mute">{hint}</p>}
     </div>
   );

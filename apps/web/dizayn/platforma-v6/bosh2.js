@@ -25,7 +25,7 @@ function secs2(){return `<section class="sc2"><div class="sg2">${[['#/dars','Dar
  .map(([u,n,d,i,c])=>`<a class="sk2 gl2 tl2 rv2" href="${u}" style="--c:${c}"><span class="si2">${ic2(i,22)}</span><b>${n}</b><small>${d}</small><span class="ar2">${ic2(I2.go,16)}</span></a>`).join('')}</div></section>`}
 
 function fans2(){const F=STATS.fans||[];if(!F.length)return '';
- return `<section class="sc2"><div class="sh2 rv2"><div><h2>Fanlar</h2><p>Har fanning o‘z savollar banki va mavzulari bor.</p></div><a href="#/doyse">Hammasi ${ic2(I2.go,15)}</a></div><div class="fg2">${F.map(f=>{const on=f.st==='open',L=fanTopics(f.id),p=fanProg(f.id),pc=p[1]?Math.round(p[0]/p[1]*100):0;
+ return `<section class="sc2"><div class="sh2 rv2"><div><h2>Fanlar</h2><p>Har fanning o‘z savollar banki va mavzulari bor.</p></div><a href="#/doyse">Hammasi ${ic2(I2.go,15)}</a></div><div class="fg2">${F.map(f=>{const on=f.st==='open',L=fanTopics(f.id),pc=fanPct(f.id),p=[pc];
   return `<a class="fc2 gl2 tl2 rv2${on?'':' soon'}" ${on?`href="#/doyse" data-df="${f.id}"`:'aria-disabled="true" tabindex="-1"'} style="--c:${fanColor(f.id)}"><span class="fi2">${fanIcon(f.id,24)}</span><b>${esc(f.n)}</b><small>${on?`${L.length} ta doyse${p[0]?` · ${pc}%`:''}`:'Tez kunda'}</small>${on&&p[0]?`<i class="pb2"><i style="width:${pc}%"></i></i>`:''}</a>`}).join('')}</div></section>`}
 
 function dash2(){const t=nextTopic(),nm=esc(ME.name||'');

@@ -4,6 +4,7 @@ import type { CSSProperties, ReactNode } from "react";
 import { BadgeIcon } from "@/components/icons";
 import { I, type IconId } from "@/components/v6/ui";
 import { IdCard, StylePicker } from "@/components/v8/client";
+import { Ico } from "@/components/ico";
 
 export type Badge = { code: string; title: string; description: string; earned: boolean };
 export type ProfilData = {
@@ -25,7 +26,7 @@ export type ProfilData = {
   frame?: boolean;
 };
 
-const HEX = [["#FFE3E6", "#E5394B"], ["#FF8A3D", "#C2530A"], ["#00D7EA", "#8E887D"], ["#FFF4CC", "#D9921A"], ["#ECEBE9", "#706C62"], ["#DDF7EA", "#0E9460"]];
+const HEX = [["#FFE3E6", "#E5394B"], ["#FF8A3D", "#C2530A"], ["#E7E2D6", "#8E887D"], ["#FFF4CC", "#D9921A"], ["#ECEBE9", "#706C62"], ["#DDF7EA", "#0E9460"]];
 
 /** Olti burchakli nishon (v6g «hex»); olinmagani — kulrang qulf */
 export function Hex({ code, i, earned, size = 44 }: { code: string; i: number; earned: boolean; size?: number }) {
@@ -39,7 +40,7 @@ export function Hex({ code, i, earned, size = 44 }: { code: string; i: number; e
 }
 
 /** v8 Profil (16.11 prototip): talaba guvohnomasi, faollik (12 hafta), daraja o'lchagichi, liga zinapoyasi, nishonlar javoni,
- *  do'stlar va tanga do'koni (tez kunda), sozlamalar plitkalari va uslub. hub — Profil ID + «Mening loyihalarim». */
+ *  do'stlar va tanga do'koni, sozlamalar plitkalari va uslub. hub — Profil ID + «Mening loyihalarim». */
 export function ProfilView({ d, hub, social, children }: { d: ProfilData; hub?: ReactNode; social?: ReactNode; children?: ReactNode }) {
   const earned = d.badges.filter((b) => b.earned).length;
   const tier = d.tier ?? 0;
@@ -53,11 +54,11 @@ export function ProfilView({ d, hub, social, children }: { d: ProfilData; hub?: 
             <span className="k">DOYSE · A+ talaba guvohnomasi</span>
             <span className="row">
               <span className={`av${d.premium || d.frame ? " gf" : ""}`}>{(d.name || "?").trim().charAt(0).toUpperCase()}</span>
-              <span className="tx"><b style={{ fontFamily: "var(--p-fd)", fontSize: 20 }}>{d.name || "Profil"}</b>
+              <span className="tx"><b className="fd" style={{ fontSize: 20 }}>{d.name || "Profil"}</b>
                 <span className="sm" style={{ color: "#5A4A20" }}>{LIGA[tier]?.[0]} {LIGA[tier]?.[1]} liga · {d.premium ? `⭐ Premium · ${d.premiumText}` : "Bepul tarif"}</span>
                 {d.idText && <span className="sm" style={{ color: "#1B1A17", fontFamily: "ui-monospace,Menlo,monospace" }}>ID: {d.idText}</span>}</span>
             </span>
-            <span className="sm" style={{ color: "#5A4A20", marginTop: "auto" }}>↻ bosing — orqasi</span>
+            <span className="sm" style={{ color: "#5A4A20", marginTop: "auto" }}><Ico e="↻" /> bosing — orqasi</span>
           </>}
           back={<>
             <span className="k" style={{ color: "var(--p-gold2)" }}>Ma’lumotlar</span>
@@ -68,11 +69,11 @@ export function ProfilView({ d, hub, social, children }: { d: ProfilData; hub?: 
               <dt>Nishonlar</dt><dd>{earned} / {d.badges.length}</dd>
               <dt>Daraja</dt><dd>{d.grade ?? "—"}</dd>
             </dl>
-            <span style={{ opacity: 0.6 }}>↻ old tomoni</span>
+            <span style={{ opacity: 0.6 }}><Ico e="↻" /> old tomoni</span>
           </>} />
-        {!d.premium && <Link className="pbtn yl" href="/app/premium">👑 Premium — DOYSE obunasi</Link>}
+        {!d.premium && <Link className="pbtn yl" href="/app/premium"><Ico e="👑" /> Premium — DOYSE obunasi</Link>}
         <div className="cd">
-          <div className="row" style={{ justifyContent: "space-between" }}><b style={{ fontFamily: "var(--p-fd)", fontSize: 16 }}>Faollik</b><span className="sm">so‘nggi 12 hafta</span></div>
+          <div className="row" style={{ justifyContent: "space-between" }}><b className="fd" style={{ fontSize: 16 }}>Faollik</b><span className="sm">so‘nggi 12 hafta</span></div>
           <div className="heat" style={{ marginTop: 8 }} aria-label="So‘nggi 12 haftadagi faollik">{Array.from({ length: 84 }, (_, i) => <i key={i} className={lvl(heat[i] ?? 0)} />)}</div>
           <div className="st4" style={{ marginTop: 10 }}>
             <div><b>{d.answered}</b><span>javob</span></div>
@@ -98,21 +99,16 @@ export function ProfilView({ d, hub, social, children }: { d: ProfilData; hub?: 
             </div>
           ))}
         </div>}
-        {social ?? (
-          <div className="two">
-            <div className="cd mini is-soon"><span className="ic n" aria-hidden>🤝</span><b>Do‘stlar va Duel</b><span className="soon">tez kunda</span></div>
-            <div className="cd mini is-soon"><span className="ic y" aria-hidden>🪙</span><b>Tanga do‘koni</b><span className="soon">tez kunda</span></div>
-          </div>
-        )}
+        {social}
         <div className="h2">Sozlamalar</div>
         <div className="tiles">
           {d.settings.map((s) => (
-            <Link key={s.href + s.label} href={s.href} style={{ background: s.bg }}><span aria-hidden>{TILE_EMOJI[s.icon] ?? "⚙️"}</span>{s.label}{s.value ? `: ${s.value}` : ""}</Link>
+            <Link key={s.href + s.label} href={s.href} style={{ background: s.bg }}><span aria-hidden><Ico e={TILE_EMOJI[s.icon] ?? "⚙️"} /></span>{s.label}{s.value ? `: ${s.value}` : ""}</Link>
           ))}
-          <Link href="/app/natijalar/haftalik" style={{ background: "#DCEEFD" }}><span aria-hidden>📊</span>Haftalik tahlil</Link>
+          <Link href="/app/natijalar/haftalik" style={{ background: "#EFEDE7" }}><span aria-hidden><Ico e="📊" /></span>Haftalik tahlil</Link>
         </div>
         <details className="cd v8-uslub">
-          <summary className="row"><span className="ic y" aria-hidden>🎨</span><span className="tx"><b>Uslub</b><span className="sm">o‘yinsimon · sokin premium · avvalgiga yaqin</span></span><span aria-hidden>›</span></summary>
+          <summary className="row"><span className="ic y" aria-hidden><Ico e="🎨" /></span><span className="tx"><b>Uslub</b><span className="sm">o‘yinsimon · sokin premium · avvalgiga yaqin</span></span><span aria-hidden>›</span></summary>
           <div className="v8-uslub-in"><StylePicker /></div>
         </details>
       </div>

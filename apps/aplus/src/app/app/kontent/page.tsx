@@ -43,8 +43,8 @@ export default async function ContentPanel() {
         <h1 className="text-2xl font-bold tracking-tight">Kontent paneli</h1>
         <p className="mt-1 text-mute">Qoralamalar: {queue?.length ?? 0} · ochiq shikoyatlar: {reports?.length ?? 0}</p>
         <div className="mt-3 flex flex-wrap gap-2">
-          <Link href="/app/kontent/savollar" className="btn-ghost px-4! py-2! text-sm!">Barcha savollar</Link>
-          <Link href="/app/kontent/savollar?filtr=uzun" className="btn-ghost px-4! py-2! text-sm!">Javobi ko&apos;zga tashlanadiganlar</Link>
+          <Link href="/app/kontent/savollar" className="btn-ghost lg-b px-4! py-2! text-sm!">Barcha savollar</Link>
+          <Link href="/app/kontent/savollar?filtr=uzun" className="btn-ghost lg-b px-4! py-2! text-sm!">Javobi ko&apos;zga tashlanadiganlar</Link>
         </div>
       </div>
 
@@ -71,7 +71,7 @@ export default async function ContentPanel() {
                 <form action={reviewQuestion}>
                   <input type="hidden" name="id" value={q.id} />
                   <input type="hidden" name="decision" value="reject" />
-                  <button className="btn-ghost px-4! py-2! text-sm! text-no!">Rad etish</button>
+                  <button className="btn-ghost lg-b px-4! py-2! text-sm! text-no!">Rad etish</button>
                 </form>
               </div>
             )}
@@ -99,7 +99,7 @@ export default async function ContentPanel() {
                 <form action={resolveReport}>
                   <input type="hidden" name="id" value={r.id} />
                   <input type="hidden" name="decision" value="rejected" />
-                  <button className="btn-ghost px-4! py-2! text-sm!">Savol to&apos;g&apos;ri</button>
+                  <button className="btn-ghost lg-b px-4! py-2! text-sm!">Savol to&apos;g&apos;ri</button>
                 </form>
               </div>
             </article>

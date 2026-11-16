@@ -26,7 +26,7 @@ export default async function LoginPage({ searchParams }: PageProps<"/kirish">) 
     <main className="bg-hero flex flex-1 flex-col items-center justify-center px-4 py-10">
       <Logo />
       <div className="card mt-6 w-full max-w-sm p-6!">
-        <h1 className="text-center text-2xl font-bold text-navy dark:text-ink">Kirish</h1>
+        <h1 className="text-center text-2xl font-bold text-navy ">Kirish</h1>
         <p className="mt-1 text-center text-sm text-mute">Parol kerak emas — bir bosishda kiring</p>
 
         {error && (

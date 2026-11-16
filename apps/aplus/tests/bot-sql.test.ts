@@ -4,15 +4,15 @@ import { asUser, createTestDb } from "./helpers/db";
 
 let db: PGlite;
 let n = 0;
-async function user(opts: { tg?: number; bot?: boolean; morning?: boolean; evening?: boolean; today?: number; activeDaysAgo?: number | null }) {
+async function user(opts: { tg?: number; bot?: boolean; morning?: boolean; evening?: boolean; today?: number; activeDaysAgo?: number | null; onboarded?: boolean }) {
   const id = `00000000-0000-0000-0000-0000000002${String(++n).padStart(2, "0")}`;
   await db.query(`insert into auth.users (id, email, raw_user_meta_data, raw_app_meta_data) values ($1, $2, $3, $4)`, [
     id, `b${n}@x.uz`, JSON.stringify({ full_name: `U${n}` }), opts.tg ? JSON.stringify({ telegram_id: String(opts.tg) }) : null,
   ]);
   await db.query(
-    `update public.profiles set bot_enabled = $2, notify_morning = $3, notify_evening = $4,
+    `update public.profiles set bot_enabled = $2, notify_morning = $3, notify_evening = $4, onboarded_at = case when $6 then now() end,
        last_active_on = case when $5::int is null then null else public.uz_today() - $5::int end where id = $1`,
-    [id, opts.bot ?? true, opts.morning ?? true, opts.evening ?? true, opts.activeDaysAgo ?? 0],
+    [id, opts.bot ?? true, opts.morning ?? true, opts.evening ?? true, opts.activeDaysAgo ?? 0, opts.onboarded ?? true],
   );
   if (opts.today) await db.query(`insert into public.daily_usage (user_id, questions) values ($1, $2)`, [id, opts.today]);
   return id;
@@ -29,6 +29,7 @@ beforeAll(async () => {
   await user({ tg: 1005, evening: false, today: 3 });    // kechkini o'chirgan
   await user({ tg: 1006, activeDaysAgo: 30 });           // uzoq vaqt kirmagan
   await user({});                                        // Telegram bog'lanmagan
+  await user({ tg: 1007, onboarded: false });            // DOYSE orqali yaratilgan profil (A+ tanishtiruvidan o'tmagan) — DOYSE boti eslatadi
 });
 
 describe("bot_recipients", () => {

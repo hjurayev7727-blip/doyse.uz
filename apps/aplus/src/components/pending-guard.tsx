@@ -93,7 +93,7 @@ export function PendingGuard() {
     <div data-pending-guard="">
       {busy && <div data-pending-guard="" aria-hidden className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-[3px] animate-pulse bg-gold" />}
       {slow && (
-        <div data-pending-guard="" role="status" className="fixed inset-x-3 bottom-[88px] z-[60] mx-auto max-w-md rounded-2xl bg-navy px-4 py-3 text-sm text-white shadow-lg lg:bottom-6">
+        <div data-pending-guard="" role="status" className="fixed inset-x-3 bottom-[88px] z-[60] mx-auto max-w-md rounded-2xl bg-[#111111] px-4 py-3 text-sm text-white shadow-lg lg:bottom-6">
           <p className="font-bold">Internet sekin ishlayapti</p>
           <p className="mt-0.5 text-slate-300">So‘rov yuborildi — biroz kuting. Uzoq cho‘zilsa, qayta urinib ko‘ring.</p>
           <div className="mt-2.5 flex gap-2">

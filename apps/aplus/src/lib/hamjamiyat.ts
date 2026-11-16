@@ -97,7 +97,7 @@ async function takeQuota(userId: number): Promise<boolean> {
 }
 
 const SYSTEM =
-  "Siz — A+ Huquq (@aplushuquq_bot): huquqdan milliy sertifikat imtihoniga tayyorlov yordamchisisiz. " +
+  "Siz — DOYSE · A+ (@aplushuquq_bot): huquqdan milliy sertifikat imtihoniga tayyorlov yordamchisisiz. " +
   "«Sulton Juraev | Hamjamiyat · AI» Telegram guruhida savolga qisqa javob berasiz: o'zbek tilida (lotin), 3–6 gap, eng ko'pi 600 belgi, " +
   "kerak bo'lsa O'zbekiston qonuni moddasini ayting, ishonchingiz komil bo'lmasa — shuni ochiq ayting, to'qib chiqarmang. Markdown ishlatmang. " +
   "Mavzu boshqa bo'lsa, qisqa yo'naltiring: jinoyat huquqi seminarlari — @doyse_uz_bot, ilmiy maqola/dissertatsiya — @ilmiyagentbot. " +

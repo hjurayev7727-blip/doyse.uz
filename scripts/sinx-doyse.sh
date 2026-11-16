@@ -18,7 +18,7 @@ mkdir -p apps/api apps/web packages/ui
 rsync -a --delete --exclude .turbo --exclude .wrangler --exclude .wrangler.sinov.toml --exclude .dev.vars --exclude node_modules --exclude .claude "$T/_api/" apps/api/
 # yig'ilgan fayllar saqlanadi (build qayta yasaydi)
 rsync -a --delete --exclude .turbo --exclude node_modules --exclude .claude \
-  --exclude site/platforma.js --exclude site/platforma.css --exclude site/platforma.js.map --exclude site/index.html \
+  --exclude 'site/platforma.*' --exclude site/index.html \
   --exclude site/doysecha.js --exclude site/oyin3core.js --exclude site/oyin3.css --exclude site/fan \
   "$T/_web/" apps/web/
 cp "$T/_tokens.css" packages/ui/tokens.css

@@ -25,7 +25,7 @@ const TABS = [
   { value: "azo", label: "A’zolar" }, { value: "sorov", label: "So‘rovlar" }, { value: "natija", label: "Natijalar" }, { value: "tolov", label: "To‘lov" },
 ] as const;
 const d = (s: string) => new Date(s).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "2-digit", month: "2-digit" });
-const Chip = ({ children, tone }: { children: React.ReactNode; tone: string }) => <span className={`shrink-0 rounded-full px-2.5 py-0.5 text-[11.5px] font-extrabold ${tone}`}>{children}</span>;
+const Chip = ({ children, tone }: { children: React.ReactNode; tone: string }) => <span className={`shrink-0 rounded-full px-2.5 py-0.5 text-[.75rem] font-extrabold ${tone}`}>{children}</span>;
 const ago = (day: string | null) => {
   if (!day) return "hali yo‘q";
   const n = Math.round((Date.parse(new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Tashkent" })) - Date.parse(day)) / 86400_000);
@@ -67,7 +67,7 @@ export default async function AdminGroup({ params, searchParams }: PageProps<"/a
       <div className="card space-y-2">
         <div className="flex items-start justify-between gap-2">
           <div className="min-w-0">
-            <b className="block text-[18px]">{g.name}</b>
+            <b className="block text-[1.125rem]">{g.name}</b>
             <small className="text-mute">Ustoz: {g.profiles?.full_name ?? "—"}{g.profiles?.teacher_share != null && ` · ulush ${g.profiles.teacher_share}%`}</small>
           </div>
           {f && gm && <RowMenu label="Guruh amallari" items={groupMenuItems(gm, f)} />}
@@ -96,7 +96,7 @@ export default async function AdminGroup({ params, searchParams }: PageProps<"/a
               return (
                 <li key={m.user_id} className="flex items-center gap-2 px-4 py-3">
                   <Link href={can(profile, "premium") ? `/admin/foydalanuvchilar/${m.user_id}` : "#"} className="min-w-0 flex-1">
-                    <b className="block truncate text-[14.5px]">{m.name}</b>
+                    <b className="block truncate text-[.9062rem]">{m.name}</b>
                     <small className="text-mute">faol: {ago(m.last_day)} · vazifa {m.done}{m.avg != null ? ` · ${m.avg}%` : ""}</small>
                   </Link>
                   {left != null && <Chip tone={left <= 3 ? "bg-no-soft text-no" : "bg-ok-soft text-ok"}>{left > 0 ? `${d(m.paid_until!)} gacha` : "o‘tgan"}</Chip>}

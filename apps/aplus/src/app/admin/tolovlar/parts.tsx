@@ -3,7 +3,7 @@ import { ConfirmButton } from "../_ui/confirm";
 
 /** Chek kichik rasmi — bosilsa to'liq ochiladi */
 export function ReceiptThumb({ url, pdf, id }: { url: string | null; pdf: boolean; id: number }) {
-  if (!url) return <span className="grid h-24 w-20 shrink-0 place-items-center rounded-lg border border-no/40 bg-no-soft text-center text-[10.5px] font-bold text-no">Chek yo‘q</span>;
+  if (!url) return <span className="grid h-24 w-20 shrink-0 place-items-center rounded-lg border border-no/40 bg-no-soft text-center text-[.75rem] font-bold text-no">Chek yo‘q</span>;
   return (
     <a href={url} target="_blank" rel="noreferrer" className="block h-24 w-20 shrink-0 overflow-hidden rounded-lg border border-line bg-bg" aria-label={`To‘lov #${id} chekini ochish`}>
       {pdf ? (
@@ -46,7 +46,7 @@ export function RefundAction({ id }: { id: number }) {
         <input type="hidden" name="id" value={id} />
         <input name="reason" required minLength={3} placeholder="Sabab (foydalanuvchiga boradi)"
           className="min-w-0 flex-1 rounded-xl border-2 border-line bg-card px-3 py-2 text-sm outline-none focus:border-no" />
-        <ConfirmButton message={`#${id} to‘lov qaytariladi — Premium/guruh a’zoligi bekor qilinadi. Rostdan ham?`} className="btn-ghost px-3! py-2! text-sm! text-no!">Qaytarish</ConfirmButton>
+        <ConfirmButton message={`#${id} to‘lov qaytarilsinmi? Premium yoki guruh a’zoligi bekor qilinadi.`} yes="To‘lovni qaytarish" className="btn-ghost px-3! py-2! text-sm! text-no!">Qaytarish</ConfirmButton>
       </form>
     </details>
   );

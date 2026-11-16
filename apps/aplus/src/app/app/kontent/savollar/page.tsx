@@ -5,6 +5,7 @@ import { SheetSelect } from "@/components/sheet-select";
 import { longestOptionBias } from "@/lib/bias";
 import type { Answer, Payload, QuestionType } from "@/lib/questions";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
+import { Ico } from "@/components/ico";
 
 export const metadata: Metadata = { title: "Savollar" };
 
@@ -44,7 +45,7 @@ export default async function QuestionList({ searchParams }: PageProps<"/app/kon
   return (
     <div className="mx-auto max-w-4xl space-y-5">
       <div>
-        <Link href="/app/kontent" className="text-sm font-bold text-mute hover:text-ink">← Kontent paneli</Link>
+        <Link href="/app/kontent" className="text-sm font-bold text-mute hover:text-ink"><Ico e="←" /> Kontent paneli</Link>
         <h1 className="mt-1 text-2xl font-bold tracking-tight">Savollar</h1>
       </div>
 
@@ -86,8 +87,8 @@ export default async function QuestionList({ searchParams }: PageProps<"/app/kon
       </ul>
 
       <div className="flex justify-between">
-        {page > 1 ? <Link href={link({ sahifa: page - 1 })} className="btn-ghost">← Oldingi</Link> : <span />}
-        {rows.length === PAGE && <Link href={link({ sahifa: page + 1 })} className="btn-ghost">Keyingi →</Link>}
+        {page > 1 ? <Link href={link({ sahifa: page - 1 })} className="btn-ghost lg-b"><Ico e="←" /> Oldingi</Link> : <span />}
+        {rows.length === PAGE && <Link href={link({ sahifa: page + 1 })} className="btn-ghost lg-b">Keyingi →</Link>}
       </div>
     </div>
   );

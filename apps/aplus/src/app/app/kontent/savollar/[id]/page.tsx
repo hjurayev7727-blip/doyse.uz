@@ -7,6 +7,7 @@ import type { Answer, Payload, QuestionType } from "@/lib/questions";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { QuestionEditor } from "./editor";
 import { toEditable } from "./editable";
+import { Ico } from "@/components/ico";
 
 export const metadata: Metadata = { title: "Savolni tahrirlash" };
 
@@ -40,7 +41,7 @@ export default async function EditQuestion({ params }: PageProps<"/app/kontent/s
   return (
     <div className="mx-auto max-w-3xl space-y-5">
       <div>
-        <Link href="/app/kontent/savollar" className="text-sm font-bold text-mute hover:text-ink">← Savollar</Link>
+        <Link href="/app/kontent/savollar" className="text-sm font-bold text-mute hover:text-ink"><Ico e="←" /> Savollar</Link>
         <h1 className="mt-1 text-2xl font-bold tracking-tight">Savol #{q.id}</h1>
         <p className="text-sm text-mute">
           {q.documents ? `№${q.documents.number} ${q.documents.short_title}` : "Darslik"} · {q.type} · manba: {q.source} · v{q.version}

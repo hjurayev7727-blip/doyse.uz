@@ -16,6 +16,7 @@ import { shuffleQuestion, toShown } from "@/lib/shuffle";
 import { ConfettiOnce } from "@/components/mini-app/confetti";
 import { RefNudge } from "@/components/mini-app/ref-nudge";
 import { contestCelebrationKey } from "@/lib/miniapp";
+import { Ico } from "@/components/ico";
 
 export const metadata: Metadata = { title: "Musobaqa" };
 
@@ -102,7 +103,7 @@ export default async function ContestPage({ params, searchParams }: PageProps<"/
   return (
     <div className="mx-auto max-w-2xl space-y-5">
       <div>
-        <Link href="/app/musobaqa" className="text-sm font-bold text-mute hover:text-ink">← Musobaqalar</Link>
+        <Link href="/app/musobaqa" className="text-sm font-bold text-mute hover:text-ink"><Ico e="←" /> Musobaqalar</Link>
         <h1 className="mt-1 text-2xl font-bold tracking-tight">{c.title}</h1>
         <p className="text-mute">
           {fmtWhen(c.starts_at)} — {fmtWhen(c.ends_at)} · {Number(count ?? 0)} ishtirokchi{c.is_premium && " · Premium"}
@@ -141,7 +142,7 @@ export default async function ContestPage({ params, searchParams }: PageProps<"/
                   <span className="flex w-8 justify-center"><RankMark rank={r.rank} /></span>
                   <span className="flex-1 font-semibold">
                     {r.name}{r.is_me && " (siz)"}
-                    {r.flagged && <span title="Test vaqtida ilovadan 3 marta chiqqan" className="ml-1.5 rounded bg-no-soft px-1.5 py-0.5 text-xs font-bold text-no">⚠️ shubhali</span>}
+                    {r.flagged && <span title="Test vaqtida ilovadan 3 marta chiqqan" className="ml-1.5 rounded bg-no-soft px-1.5 py-0.5 text-xs font-bold text-no"><Ico e="⚠️" /> shubhali</span>}
                   </span>
                   <span className="font-bold tabular-nums">{r.correct ?? 0}/{r.total}</span>
                   <span className="w-12 text-right text-sm text-mute tabular-nums">{mmss(r.duration_sec)}</span>

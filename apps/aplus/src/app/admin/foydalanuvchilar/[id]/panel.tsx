@@ -1,4 +1,5 @@
 "use client";
+import { useConfirm } from "@/components/confirm";
 import { Ban, Crown, GraduationCap, MessageCircle, ShieldCheck, Unlock, UserPlus, type LucideIcon } from "lucide-react";
 import { useState } from "react";
 import { SheetSelect } from "@/components/sheet-select";
@@ -15,10 +16,11 @@ export function ActionPanel({ user, role, blocked, premium, groups, can }: {
   can: { premium: boolean; groups: boolean; broadcast: boolean; admin: boolean };
 }) {
   const [open, setOpen] = useState<Key | null>(null);
-  const confirm = (msg: string) => (e: React.FormEvent) => { if (!window.confirm(msg)) e.preventDefault(); };
+  const cf = useConfirm();
+  const confirm = (text: string, yes: string, danger = false) => cf.guard({ text, yes, danger });
   const btn = (key: Key, Icon: LucideIcon, label: string, show: boolean, danger = false) => show && (
     <button type="button" onClick={() => setOpen(open === key ? null : key)} aria-expanded={open === key}
-      className={`flex flex-col items-center gap-1.5 rounded-[16px] border px-2 py-3 text-[12px] font-bold transition ${open === key ? "border-navy bg-card shadow" : danger ? "border-no/30 bg-card text-no" : "border-line bg-card"}`}>
+      className={`flex flex-col items-center gap-1.5 rounded-[16px] border px-2 py-3 text-[.75rem] font-bold transition ${open === key ? "border-navy bg-card shadow" : danger ? "border-no/30 bg-card text-no" : "border-line bg-card"}`}>
       <Icon size={20} className={danger ? "" : "text-gold-text"} aria-hidden />{label}
     </button>
   );
@@ -26,6 +28,7 @@ export function ActionPanel({ user, role, blocked, premium, groups, can }: {
 
   return (
     <div className="space-y-2">
+      {cf.node}
       <div className="grid grid-cols-3 gap-2">
         {btn("premium", Crown, "Premium", can.premium)}
         {btn("group", UserPlus, "Guruhga", can.groups)}
@@ -44,7 +47,7 @@ export function ActionPanel({ user, role, blocked, premium, groups, can }: {
             <button className="btn-primary flex-1 py-2! text-sm!">+ Qo‘shish</button>
           </form>
           {premium && (
-            <form action={revokePremium} onSubmit={confirm("Premium olib qo‘yiladi. Rostdan ham?")} className="flex gap-2 border-t border-line pt-3">
+            <form action={revokePremium} onSubmit={confirm("Bu foydalanuvchining Premium obunasi olib qo‘yilsinmi?", "Premiumni olish", true)} className="flex gap-2 border-t border-line pt-3">
               {hidden}
               <input name="reason" required minLength={2} placeholder="Olib qo‘yish sababi" className={field} />
               <button className="btn-ghost shrink-0 py-2! text-sm! text-no!">Olib qo‘yish</button>
@@ -74,14 +77,14 @@ export function ActionPanel({ user, role, blocked, premium, groups, can }: {
         </form>
       )}
       {open === "teacher" && (
-        <form action={setRole} onSubmit={confirm("Ustoz vakolati beriladi. Rostdan ham?")} className="card space-y-2 p-4!">
+        <form action={setRole} onSubmit={confirm("Bu foydalanuvchiga ustoz vakolati berilsinmi?", "Ustoz qilish")} className="card space-y-2 p-4!">
           {hidden}<input type="hidden" name="role" value="teacher" />
           <p className="text-sm">Ustoz guruh ocha oladi, o‘z guruhi so‘rovlarini tasdiqlaydi, o‘quvchilarga vazifa beradi. Ulushini «Xodimlar» bo‘limida belgilang.</p>
           <button className="btn-gold w-full py-2.5! text-sm!">Ustoz qilish</button>
         </form>
       )}
       {open === "role" && (
-        <form action={setRole} onSubmit={confirm("Rol o‘zgaradi. Rostdan ham?")} className="card flex gap-2 p-4!">
+        <form action={setRole} onSubmit={confirm("Foydalanuvchi roli o‘zgartirilsinmi?", "Rolni o‘zgartirish")} className="card flex gap-2 p-4!">
           {hidden}
           <SheetSelect name="role" label="Rol" defaultValue={role} className={field} options={ROLES.map(([value, label]) => ({ value, label }))} />
           <button className="btn-primary shrink-0 py-2! text-sm!">Saqlash</button>
@@ -93,7 +96,7 @@ export function ActionPanel({ user, role, blocked, premium, groups, can }: {
           <button className="btn-primary w-full py-2.5! text-sm!">Blokdan chiqarish</button>
         </form>
       ) : (
-        <form action={blockUser} onSubmit={confirm("Foydalanuvchi bloklanadi: ilova va bot yopiladi. Rostdan ham?")} className="card space-y-2 p-4!">
+        <form action={blockUser} onSubmit={confirm("Foydalanuvchi bloklansinmi? Ilova va bot unga yopiladi.", "Bloklash", true)} className="card space-y-2 p-4!">
           {hidden}
           <input name="reason" required minLength={2} placeholder="Sabab (foydalanuvchiga ko‘rinadi)" className={field} />
           <button className="w-full rounded-xl bg-no py-2.5 text-sm font-bold text-white">Bloklash</button>

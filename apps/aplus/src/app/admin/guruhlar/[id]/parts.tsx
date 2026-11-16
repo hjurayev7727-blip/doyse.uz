@@ -1,4 +1,5 @@
 "use client";
+import { useConfirm } from "@/components/confirm";
 import { MoreHorizontal, Send, UserPlus } from "lucide-react";
 import { useActionState, useState } from "react";
 import { SheetSelect } from "@/components/sheet-select";
@@ -10,8 +11,10 @@ const Status = ({ s }: { s: GroupFormState }) => s && <p role="status" className
 /** A'zo menyusi: chiqarish (tasdiq bilan), boshqa guruhga ko'chirish */
 export function MemberMenu({ group, user, name, groups, full }: { group: number; user: string; name: string; groups: { id: number; name: string }[]; full: boolean }) {
   const [open, setOpen] = useState(false);
+  const cf = useConfirm();
   return (
     <div className="relative">
+      {cf.node}
       <button type="button" onClick={() => setOpen(!open)} aria-label={`${name}: amallar`} aria-expanded={open} className="grid h-8 w-8 place-items-center rounded-lg text-mute hover:bg-bg">
         <MoreHorizontal size={18} aria-hidden />
       </button>
@@ -31,7 +34,7 @@ export function MemberMenu({ group, user, name, groups, full }: { group: number;
             ]} />
             <button className="btn-ghost shrink-0 px-2! py-1.5! text-xs!">Muddat</button>
           </form>
-          <form action={removeMember} onSubmit={(e) => { if (!window.confirm(`${name} guruhdan chiqariladi. Rostdan ham?`)) e.preventDefault(); }}>
+          <form action={removeMember} onSubmit={cf.guard({ text: `${name} guruhdan chiqarilsinmi?`, yes: "Guruhdan chiqarish", danger: true })}>
             <input type="hidden" name="group" value={group} /><input type="hidden" name="user" value={user} />
             <button className="w-full rounded-lg border border-no/30 py-1.5 text-xs font-bold text-no">Guruhdan chiqarish</button>
           </form>

@@ -1,6 +1,7 @@
 // AI yordamchi (bot va Mini App «Yordam»): faqat A+ platformasi haqida — tariflar, to'lov, sinov, chegirma, Dars, mashq/sinov/musobaqa,
 // ko'chirishga qarshi qoidalar, ustoz bilan bog'lanish. Huquq savollariga hukm bermaydi (mashqqa yo'naltiradi), pul qaytarishni va'da qilmaydi.
 // Ishonchsiz bo'lsa yoki odam so'ralsa — handoff: suhbat operatorga yuboriladi. Klient tashqaridan beriladi (testlarda soxta).
+import { FREE_DAILY_LIMIT } from "@/lib/practice";
 import type Anthropic from "@anthropic-ai/sdk";
 import { z } from "zod";
 import { parseStructured, type AiFail, type AiOk } from "@/lib/ai";
@@ -28,8 +29,8 @@ const sum = (n: number) => `${new Intl.NumberFormat("ru-RU").format(n).replace(/
 
 /** Doimiy ma'lumotlar (narxlar bu yerda YO'Q — ular bazadan) */
 export const STATIC_FACTS = [
-  "A+ Huquq — huquqdan milliy sertifikatga tayyorgarlik platformasi: Telegram bot @aplushuquq_bot va Mini App (bot ichidagi ilova).",
-  "Bepul: har kuni kunlik test (10 savol, hamma uchun bir xil) va kuniga 10 ta mashq savoli.",
+  "DOYSE · A+ — huquqdan milliy sertifikatga tayyorgarlik platformasi: Telegram bot @aplushuquq_bot va Mini App (bot ichidagi ilova).",
+  `Bepul: har kuni kunlik test (10 savol, hamma uchun bir xil) va kuniga ${FREE_DAILY_LIMIT} ta mashq savoli.`,
   "Premium: milliy sertifikat formatidagi 10 ta sinov varianti (javob va izohlar bilan), cheksiz mashq, xatolar ustida ishlash, har xatoga ustoz izohi, haftalik shaxsiy tahlil va 7 kunlik reja, Premium klub.",
   "Sinov: yangi foydalanuvchiga bir marta 3 kunlik bepul Premium — botdagi «🎁 3 kunlik Premium’ni yoqish» tugmasi yoki /start orqali.",
   "To‘lov usullari: (1) Payme — ASOSIY va eng tez usul, birinchi shuni tavsiya qiling: ilovadagi Premium (yoki Dars) sahifasida «Payme orqali to‘lash», Uzcard/Humo karta bilan bir daqiqada, chek shart emas, Premium darhol yoqiladi; (2) Telegram Stars — ilova ichida; (3) karta orqali o‘tkazma: botda /premium → tarifni tanlang → kartaga o‘tkazing → chek rasmini botga yuboring. Chekni admin tekshiradi (odatda bir necha soat ichida), tasdiqlangach Premium avtomatik yoqiladi.",
@@ -66,7 +67,7 @@ export function knowledgeText(k: SupportKnowledge, now = new Date()): string {
 }
 
 export const SUPPORT_SYSTEM = [
-  "Siz A+ Huquq platformasining yordam xizmati yordamchisisiz. Faqat o‘zbek tilida (lotin yozuvi) javob bering; foydalanuvchi ruscha yozsa — ruscha.",
+  "Siz DOYSE · A+ platformasining yordam xizmati yordamchisisiz. Faqat o‘zbek tilida (lotin yozuvi) javob bering; foydalanuvchi ruscha yozsa — ruscha.",
   "Qoidalar:",
   "- Faqat BILIM BAZASI asosida javob bering. Narx, chegirma, muddat yoki qoidani o‘ylab topmang; narxni faqat bazadagidek ayting.",
   "- Qisqa va samimiy: 1–4 gap (90 so‘zgacha), kerak bo‘lsa keyingi qadamni (qaysi tugma/bo‘lim) ayting. Markdown ishlatmang.",
@@ -75,7 +76,7 @@ export const SUPPORT_SYSTEM = [
   "- Talaba tarif, narx, Premium yoki Dars haqida so‘rasa yoki ikkilansa — TALABA HAQIDA faktlaridan bittasini shaxsiy dalil sifatida ishlating (masalan zaif mavzu, foiz, imtihongacha kunlar) va bitta aniq keyingi qadamni ayting (Premium sahifasi → Payme).",
   "- «Qimmat»: kunlik narxga bo‘lib ko‘rsating (oylik narx ÷ 30), bepul tarif chegarasini va 3 kunlik bepul sinovni eslating (agar talaba hali olmagan bo‘lsa).",
   "- «Keyinroq»: imtihongacha qolgan kunlarni va har kun tayyorgarlik muhimligini ayting; faol shaxsiy chegirma bo‘lsa — uning muddatini.",
-  "- «Bepul ham yetadi»: bepulda kuniga 10 savol ekanini, Premium’da cheksiz mashq, 10 variant va haftalik tahlil borligini, talabaning zaif mavzusini misol qiling.",
+  `- «Bepul ham yetadi»: bepulda kuniga ${FREE_DAILY_LIMIT} savol ekanini, Premium’da cheksiz mashq, 10 variant va haftalik tahlil borligini, talabaning zaif mavzusini misol qiling.`,
   "- «Ishonmayman / natija bo‘ladimi»: haqiqiy imkoniyatlarni (sinov variantlari, haftalik tahlil, ustoz izohi) va 3 kunlik bepul sinovni taklif qiling. Natija, ball yoki pul qaytarish kafolatini VA’DA QILMANG.",
   "- Chegirma, bo‘sh o‘rin yoki muvaffaqiyat hikoyasini o‘ylab topmang — faqat bilim bazasida bo‘lsa ayting. O‘zingizni «AI» yoki «sun’iy intellekt» deb atamang.",
   "- Pulni qaytarishni, Premium berishni yoki chekni tasdiqlashni va’da qilmang — bular operator/admin qarori.",

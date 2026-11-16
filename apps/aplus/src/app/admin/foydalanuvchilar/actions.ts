@@ -24,7 +24,7 @@ export async function setRole(form: FormData) {
   const { data } = await createSupabaseAdmin().rpc("admin_set_role", { p_admin: userId, p_user: user, p_role: role });
   if (!data) throw new Error("Rolni o‘zgartirib bo‘lmadi");
   await logAdmin(userId, "role", user, { role });
-  if (role !== "student") await notifyUser(user, `🎓 Sizga A+ Huquq’da <b>${ROLE_UZ[role]}</b> vakolati berildi. Boshqaruv paneli ilovaning yuqori qismida.`, { text: "🛡 Panel", path: "/admin" });
+  if (role !== "student") await notifyUser(user, `🎓 Sizga DOYSE · A+ platformasida <b>${ROLE_UZ[role]}</b> vakolati berildi. Boshqaruv paneli ilovaning yuqori qismida.`, { text: "🛡 Panel", path: "/admin" }, [], "admin");
   done(user);
 }
 
@@ -38,7 +38,7 @@ export async function grantPremium(form: FormData) {
   const { error } = await createSupabaseAdmin().rpc("add_premium_days", { p_user: user, p_days: days, p_source: "promo" });
   if (error) throw new Error(error.message);
   await logAdmin(userId, "premium_grant", user, { [unit]: amount });
-  await notifyUser(user, `🎁 Hisobingizga <b>+${amount} ${unit} Premium</b> qo‘shildi${await untilText(user)}. Omad!`, { text: "💎 Premium", path: "/app/premium" });
+  await notifyUser(user, `🎁 Hisobingizga <b>+${amount} ${unit} Premium</b> qo‘shildi${await untilText(user)}. Omad!`, { text: "💎 Premium", path: "/app/premium" }, [], "pay");
   done(user);
 }
 
@@ -52,7 +52,7 @@ export async function revokePremium(form: FormData) {
   await admin.from("subscriptions").delete().eq("user_id", user).gt("starts_at", now);
   await admin.from("subscriptions").update({ ends_at: now }).eq("user_id", user).gt("ends_at", now);
   await logAdmin(userId, "premium_revoke", user, { reason });
-  await notifyUser(user, `Premium obunangiz to‘xtatildi.\nSabab: ${esc(reason)}\n\nSavol bo‘lsa — @Sulton_Jurayev`);
+  await notifyUser(user, `Premium obunangiz to‘xtatildi.\nSabab: ${esc(reason)}\n\nSavol bo‘lsa — @Sulton_Jurayev`, undefined, [], "pay");
   done(user);
 }
 
@@ -70,7 +70,7 @@ export async function addToGroup(form: FormData) {
   if (error) throw new Error(error.message);
   if (months && !g.grants_premium) await admin.rpc("add_premium_days", { p_user: user, p_days: months * 30, p_source: "group" });
   await logAdmin(userId, "group_add", user, { group, months });
-  await notifyUser(user, `👥 Siz <b>${esc(g.name)}</b> guruhiga qo‘shildingiz. Vazifalar «Dars» bo‘limida chiqadi.`, { text: "📚 Dars", path: "/app/dars" });
+  await notifyUser(user, `👥 Siz <b>${esc(g.name)}</b> guruhiga qo‘shildingiz. Vazifalar «Dars» bo‘limida chiqadi.`, { text: "📚 Dars", path: "/app/dars" }, [], "group");
   done(user);
   revalidatePath(`/admin/guruhlar/${group}`);
 }
@@ -81,7 +81,7 @@ export async function messageUser(form: FormData): Promise<void> {
   if (!can(profile, "broadcast")) throw new Error("Ruxsat yo‘q");
   const user = uuid(form);
   const text = z.string().trim().min(1).max(3000).parse(form.get("text"));
-  await notifyUser(user, `✉️ <b>A+ Huquq ma’muriyati</b>\n\n${esc(text)}`);
+  await notifyUser(user, `✉️ <b>DOYSE · A+ ma’muriyati</b>\n\n${esc(text)}`, undefined, [], "admin");
   await logAdmin(userId, "message", user, { text: text.slice(0, 80) });
   done(user);
 }
@@ -94,7 +94,7 @@ export async function blockUser(form: FormData) {
   const admin = createSupabaseAdmin();
   const { data: p } = await admin.from("profiles").select("role").eq("id", user).maybeSingle<{ role: string }>();
   if (p?.role === "admin") throw new Error("Adminni bloklab bo‘lmaydi");
-  await notifyUser(user, `⛔️ Hisobingiz vaqtincha cheklandi.\nSabab: ${esc(reason)}\n\nMurojaat: @Sulton_Jurayev`);
+  await notifyUser(user, `⛔️ Hisobingiz vaqtincha cheklandi.\nSabab: ${esc(reason)}\n\nMurojaat: @Sulton_Jurayev`, undefined, [], "admin");
   await admin.from("profiles").update({ blocked_at: new Date().toISOString(), blocked_reason: reason }).eq("id", user);
   await logAdmin(userId, "block", user, { reason });
   done(user);
@@ -105,7 +105,7 @@ export async function unblockUser(form: FormData) {
   const user = uuid(form);
   await createSupabaseAdmin().from("profiles").update({ blocked_at: null, blocked_reason: null }).eq("id", user);
   await logAdmin(userId, "unblock", user);
-  await notifyUser(user, "✅ Hisobingizdagi cheklov olib tashlandi. Xush kelibsiz!", { text: "📚 Ochish", path: "/app" });
+  await notifyUser(user, "✅ Hisobingizdagi cheklov olib tashlandi. Xush kelibsiz!", { text: "📚 Ochish", path: "/app" }, [], "admin");
   done(user);
 }
 
@@ -142,7 +142,7 @@ export async function bulkMessage(_p: BulkState, form: FormData): Promise<BulkSt
   const text = z.string().trim().min(1).max(3000).safeParse(form.get("text"));
   if (!text.success) return { ok: false, message: "Matn yozing" };
   for (let i = 0; i < ids.length; i++) {
-    await notifyUser(ids[i], `✉️ <b>A+ Huquq ma’muriyati</b>\n\n${esc(text.data)}`);
+    await notifyUser(ids[i], `✉️ <b>DOYSE · A+ ma’muriyati</b>\n\n${esc(text.data)}`, undefined, [], "admin");
     if ((i + 1) % 25 === 0) await new Promise((r) => setTimeout(r, 1000));
   }
   await logAdmin(userId, "message", `${ids.length} kishi`, { text: text.data.slice(0, 80) });
@@ -159,7 +159,7 @@ export async function bulkPremium(_p: BulkState, form: FormData): Promise<BulkSt
   const admin = createSupabaseAdmin();
   for (const id of ids) {
     await admin.rpc("add_premium_days", { p_user: id, p_days: days.data, p_source: "promo" });
-    await notifyUser(id, `🎁 Hisobingizga <b>+${days.data} kun Premium</b> qo‘shildi. Omad!`, { text: "💎 Premium", path: "/app/premium" });
+    await notifyUser(id, `🎁 Hisobingizga <b>+${days.data} kun Premium</b> qo‘shildi. Omad!`, { text: "💎 Premium", path: "/app/premium" }, [], "pay");
   }
   await logAdmin(userId, "premium_grant", `${ids.length} kishi`, { kun: days.data });
   done();
@@ -176,7 +176,7 @@ export async function bulkAddGroup(_p: BulkState, form: FormData): Promise<BulkS
   const { data: g } = await admin.from("groups").select("name").eq("id", group).maybeSingle<{ name: string }>();
   if (!g) return { ok: false, message: "Guruh topilmadi" };
   await admin.from("group_members").upsert(ids.map((u) => ({ group_id: group, user_id: u })), { onConflict: "group_id,user_id", ignoreDuplicates: true });
-  for (const id of ids) await notifyUser(id, `👥 Siz <b>${esc(g.name)}</b> guruhiga qo‘shildingiz. Vazifalar «Dars» bo‘limida chiqadi.`, { text: "📚 Dars", path: "/app/dars" });
+  for (const id of ids) await notifyUser(id, `👥 Siz <b>${esc(g.name)}</b> guruhiga qo‘shildingiz. Vazifalar «Dars» bo‘limida chiqadi.`, { text: "📚 Dars", path: "/app/dars" }, [], "group");
   await logAdmin(userId, "group_add", `${ids.length} kishi`, { group });
   revalidatePath(`/admin/guruhlar/${group}`);
   return { ok: true, message: `${ids.length} kishi «${g.name}» guruhiga qo‘shildi` };

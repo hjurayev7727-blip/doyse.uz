@@ -171,7 +171,7 @@ document.addEventListener('click', e => {
   if (d.ak2buy) {
     const kod = d.ak2buy, c = AKD[akQ(kod)]?.kurs || (AKD[akQ()]?.kurslar || []).find(z => z.kod === kod);
     if (!AKM?.daraja) { akMe(); toast('Yuklanmoqda… qayta bosing.'); return; }
-    mdl('<h3>VIP bilan ochish</h3><p class="sub2">«' + esc(c?.nom || kod) + '» va boshqa barcha Ekspert kurslari VIP obunada to‘liq ochiq: hamma modul, yakuniy test va sertifikat.</p><a class="ak2-go ak2-pr" href="#/narx" data-v7buy>VIP olish · 49 000 so‘m/oy</a>' +
+    mdl('<h3>VIP bilan ochish</h3><p class="sub2">«' + esc(c?.nom || kod) + '» va boshqa barcha Ekspert kurslari VIP obunada to‘liq ochiq: hamma modul, yakuniy test va sertifikat.</p><a class="ak2-go ak2-pr" href="#/narx" data-v7buy>VIP olish' + (VIPN3() ? ' · ' + fmt2(VIPN3()) + ' so‘m/oy' : '') + '</a>' +
       '<div class="ak2-vipm"><h4>Ustoz bilan</h4><p class="sub2">Amaliy topshiriqlarni ustoz tekshiruvi va shaxsiy sessiya — shu kurs uchun alohida.</p>' + akBuyBlock(kod, { ...c, tayyor: 1 }) + '</div>');
     return;
   }

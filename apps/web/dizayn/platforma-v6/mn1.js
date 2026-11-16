@@ -141,7 +141,7 @@ V[T1m.c[0]]=()=>page9('mn1','Mashq','Kartochkalar',others1m('c')+`<div id="mn1b"
 
 /* ---------- Fan imtihoni: server simulyatori (sim.start/sim.finish — Mini App bilan bitta). 50 savol, 60 daqiqa; bepul haftasiga 1, Premium cheksiz ---------- */
 const save1m=()=>lsSet('dy_mn1e',E1m?.qs&&!E1m.r?E1m:null);
-async function exStart1m(){if(E1m&&!E1m.r&&!E1m.err&&!confirm('Boshlangan imtihon bekor bo‘ladi. Yangisini boshlaymizmi?'))return;
+async function exStart1m(){if(E1m&&!E1m.r&&!E1m.err&&!await uiAsk('Boshlangan imtihon bekor bo‘ladi. Yangi imtihon boshlansinmi?',{ok:'Yangisini boshlash',danger:1}))return;
  E1m={ld:1};rp1m();
  const r=await api({a:'sim.start',stok:STOK});
  E1m=r.err?{err:r.err}:{kind:'f',qs:r.qs,ans:r.qs.map(()=>null),i:0,end:Date.now()+r.min*60e3};
@@ -184,7 +184,7 @@ const H1m={m1a:d=>ans1m(+d.m1a),m1n:()=>next1m(),m1s:d=>start1m(d.m1s),m1home:()
  m1q:()=>exStart1m(),
  m1e:d=>{const E=E1m;if(!E?.qs||E.r)return;E.ans[E.i]=+d.m1e;if(E.i<E.qs.length-1)E.i++;save1m();rp1m()},
  m1g:d=>{if(!E1m?.qs)return;E1m.i=+d.m1g;save1m();rp1m()},
- m1end:()=>{const left=E1m.ans.filter(x=>x===null).length;if(confirm(left?`${left} ta savolga javob berilmagan. Yakunlaymizmi?`:'Imtihonni yakunlaymizmi?'))exFin1m()},
+ m1end:()=>{const left=E1m.ans.filter(x=>x===null).length;uiAsk(left?`${left} ta savolga javob berilmagan. Imtihon yakunlansinmi?`:'Imtihon yakunlansinmi?',{ok:'Yakunlash'}).then(y=>{if(y)exFin1m()})},
  m1x:()=>{E1m=null;save1m();rp1m()}};
 document.addEventListener('click',e=>{const t=e.target.closest('.mn1 [data-m1a],.mn1 [data-m1n],.mn1 [data-m1s],.mn1 [data-m1home],.mn1 [data-m1f],.mn1 [data-m1c],.mn1 [data-m1t],.mn1 [data-m1q],.mn1 [data-m1e],.mn1 [data-m1g],.mn1 [data-m1end],.mn1 [data-m1x]');
  if(!t||t.disabled)return;const k=Object.keys(H1m).find(x=>x in t.dataset);if(k)H1m[k](t.dataset)});

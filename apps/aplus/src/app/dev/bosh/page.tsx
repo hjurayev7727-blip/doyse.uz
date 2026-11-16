@@ -98,7 +98,7 @@ function Row({ step, n, daily }: { step: PlanStep; n: number; daily: string | nu
         <span className={`block font-semibold ${step.done ? "text-mute line-through decoration-1" : "text-ink"}`}>{step.title}</span>
         <span className="block text-sm text-mute">{daily ?? step.detail}</span>
       </span>
-      {!step.done && <span className="inline-flex items-center gap-1 text-sm font-semibold text-navy dark:text-gold-text">Boshlash <ArrowRight size={16} aria-hidden /></span>}
+      {!step.done && <span className="inline-flex items-center gap-1 text-sm font-semibold text-navy ">Boshlash <ArrowRight size={16} aria-hidden /></span>}
     </li>
   );
 }

@@ -6,6 +6,7 @@ import { requireUser } from "@/lib/auth";
 import { dayLabel, loadDars } from "@/lib/dars";
 import { darsGroupIds } from "@/lib/dars-roles";
 import { taskStep } from "../v2/steps";
+import { Ico } from "@/components/ico";
 
 export const metadata: Metadata = { title: "O‘tgan kunlar" };
 
@@ -17,7 +18,7 @@ export default async function PastDays() {
   const d = await loadDars(userId, profile.telegram_id ?? null, groups);
   return (
     <div className="mx-auto max-w-lg space-y-3">
-      <Link href="/app/dars" className="text-sm text-mute">← Dars</Link>
+      <Link href="/app/dars" className="text-sm text-mute"><Ico e="←" /> Dars</Link>
       <h1 className="text-2xl">O‘tgan kunlar</h1>
       {d.pastDays.length === 0 && <p className="card text-sm text-mute">Hali o‘tgan dars kunlari yo‘q.</p>}
       {d.pastDays.map((p) => (

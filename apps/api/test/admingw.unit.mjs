@@ -64,7 +64,8 @@ ok(jl.length === 2 && jl.some(x => x.side === 'aplus' && x.a === 'grantPremium')
   const o = await rd('adm.overview');
   ok(o.users_total === 2 && o.users_new_today === 1 && o.premium_active === 1 && o.payments_month_uzs === 99000 && o.payments_month_n === 1 && o.groups_active === 3, 'adm.overview: ' + JSON.stringify(o));
   ok((await rd('adm.users', { q: 'sard' })).list[0]?.tg === 1912830573 && (await rd('adm.users', { tg: 5 })).list.length === 1, 'adm.users: ism va tg');
-  ok((await rd('adm.users', { q: '_%' })).list.length === 1 && (await rd('adm.users', { q: 'a' })).list.length === 0, 'adm.users: % va _ oddiy belgi, 1 harf — bo\'sh');
+  // 16.11 audit: prefiks qidiruv (indeksli) — so'z o'rtasidan emas
+  ok((await rd('adm.users', { q: 'ali_%' })).list.length === 1 && (await rd('adm.users', { q: 'A_' })).list.length === 0 && (await rd('adm.users', { q: 'karimov' })).list.length === 0 && (await rd('adm.users', { q: 'a' })).list.length === 0, 'adm.users: % va _ oddiy belgi, prefiks, 1 harf — bo\'sh');
   const u = (await rd('adm.user', { tg: 1912830573 })).user;
   ok(u.tarif === 'premium' && u.groups.length === 2 && u.payments[0]?.amount_uzs === 99000 && u.rol === 'talaba', 'adm.user: ' + JSON.stringify(u));
   ok((await rd('adm.user', { tg: 77 })).user === null && (await rd('adm.user', { tg: 'x' })).err === 'tg', "adm.user: yo'q / noto'g'ri tg");

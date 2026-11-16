@@ -46,7 +46,7 @@ export default async function AdminReports({ searchParams }: PageProps<"/admin/s
         const items: MenuItem[] = [
           ...(r.questions && canDecide ? [{ label: "Savolni tuzatish", title: `Savol #${r.questions.id}`, sheet: <QuestionEditor q={toEditable(r.questions)} /> }] : []),
           ...(r.questions ? [{ label: "To‘liq sahifada ochish", href: `/app/kontent/savollar/${r.questions.id}` }] : []),
-          ...(canDecide && r.status !== "open" ? [{ label: "Qarorni bekor qilish", action: reopenReport, fields: { id: r.id }, confirm: "Shikoyat qayta ochiladi (savol yashirilgan bo‘lsa — qaytariladi). Davom etasizmi?" }] : []),
+          ...(canDecide && r.status !== "open" ? [{ label: "Qarorni bekor qilish", action: reopenReport, fields: { id: r.id }, confirm: "Shikoyat qayta ochilsinmi? Savol yashirilgan bo‘lsa — qaytariladi." }] : []),
         ];
         return (
           <RecordCard key={r.id}

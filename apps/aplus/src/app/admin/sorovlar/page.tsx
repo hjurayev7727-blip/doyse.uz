@@ -71,11 +71,11 @@ export default async function GroupRequests({ searchParams }: PageProps<"/admin/
           actions={r.status === "pending" && r.payments?.status === "pending" ? <PaymentActions id={r.payments.id} /> : undefined}>
           <div className="flex items-start gap-3">
             {holat === "pending" && <ReceiptThumb url={urls[i] ?? null} pdf={Boolean(r.payments?.receipt_path?.endsWith(".pdf"))} id={r.payments?.id ?? r.id} />}
-            <dl className="grid flex-1 grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-[13px]">
+            <dl className="grid flex-1 grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-[.8125rem]">
               <dt className="text-mute">Guruh</dt><dd className="font-semibold">{r.groups?.name ?? `#${r.group_id}`}</dd>
               <dt className="text-mute">Tarif</dt><dd>{optTitle.get(r.option_code) ?? r.option_code}</dd>
               {r.payments && <><dt className="text-mute">Summa</dt><dd className="font-extrabold tabular-nums">{formatUzs(r.payments.amount_uzs)}</dd></>}
-              <dt className="text-mute">Telefon</dt><dd><a href={`tel:${r.phone.replace(/[^\d+]/g, "")}`} className="font-semibold text-navy dark:text-gold-text">{r.phone}</a></dd>
+              <dt className="text-mute">Telefon</dt><dd><a href={`tel:${r.phone.replace(/[^\d+]/g, "")}`} className="font-semibold text-navy ">{r.phone}</a></dd>
               {r.payments?.reject_reason && <><dt className="text-mute">Sabab</dt><dd className="text-no">{r.payments.reject_reason}</dd></>}
             </dl>
           </div>

@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { startAssignment } from "@/app/app/mashq/actions";
 import type { DayState, KeyNumber } from "@/lib/dars";
+import { Ico } from "@/components/ico";
 
 export type StepState = "done" | "partial" | "todo" | "live" | "late";
 export type StepView = { key: string; n: number; title: string; sub: string; state: StepState; score?: string; chip?: string; href?: string; assignmentId?: number };
@@ -23,7 +24,7 @@ function StepRow({ s }: { s: StepView }) {
         {s.state === "done" ? <Check size={16} strokeWidth={3} aria-hidden /> : s.state === "live" ? <Radio size={15} aria-hidden /> : s.n}
       </span>
       <span className="min-w-0 flex-1 text-left">
-        <b className="block text-[14.5px] leading-snug">{s.title}</b>
+        <b className="block text-[.9062rem] leading-snug">{s.title}</b>
         <small className={s.state === "late" ? "font-semibold text-no" : "text-mute"}>{s.sub}</small>
       </span>
       {s.score && <b className="shrink-0 text-sm text-ok">{s.score}</b>}
@@ -51,10 +52,10 @@ export function DayCard({ eyebrow, when, topic, steps }: { eyebrow: string; when
     <section className="overflow-hidden rounded-[22px] border border-gold/50 bg-card shadow-[0_18px_40px_-28px_rgba(32,31,28,.6)]">
       <div className="bg-hero px-5 pt-4 pb-5 text-white">
         <div className="flex items-center justify-between gap-2">
-          <span className="eyebrow">★ {eyebrow}</span>
+          <span className="eyebrow"><Ico e="★" /> {eyebrow}</span>
           <span className="text-xs text-white/70">{when}</span>
         </div>
-        <h2 className="mt-2 text-[19px] leading-snug font-extrabold text-white">{topic}</h2>
+        <h2 className="mt-2 text-[1.1875rem] leading-snug font-extrabold text-white">{topic}</h2>
         {steps.length > 0 && (
           <div className="mt-3 flex items-center gap-3">
             <div className="h-2 flex-1 overflow-hidden rounded-full bg-white/15">
@@ -82,8 +83,8 @@ export function KeyNumbers({ title, items }: { title: string; items: KeyNumber[]
       <div className="grid grid-cols-3 gap-2">
         {items.map((k, i) => (
           <div key={i} className="rounded-xl bg-gold-soft/60 px-2 py-2.5 text-center">
-            <b className="block text-[17px] leading-tight text-navy dark:text-gold-text">{k.n}</b>
-            <small className="mt-1 block text-[11px] leading-tight text-mute">{k.doc ? `№${k.doc} · ` : ""}{k.l}</small>
+            <b className="block text-[1.0625rem] leading-tight text-navy ">{k.n}</b>
+            <small className="mt-1 block text-[.75rem] leading-tight text-mute">{k.doc ? `№${k.doc} · ` : ""}{k.l}</small>
           </div>
         ))}
       </div>
@@ -135,11 +136,11 @@ export function RankCard({ title, rows, me, note, href }: { title: string; rows:
   return (
     <section className="card space-y-2">
       <p className="flex items-center gap-2 font-bold"><Trophy size={17} className="text-gold-text" aria-hidden /> <span className="flex-1">{title}</span>{href && <Link href={href} className="text-xs font-bold text-gold-text">Hammasi ›</Link>}</p>
-      {me && <p className="rounded-xl bg-gold-soft px-3 py-2 text-sm font-semibold text-navy dark:text-gold-text">{me}</p>}
+      {me && <p className="rounded-xl bg-gold-soft px-3 py-2 text-sm font-semibold text-navy ">{me}</p>}
       {rows.length === 0 && <p className="text-sm text-mute">Hali natija yo‘q.</p>}
       <ol className="divide-y divide-line text-sm">
         {rows.map((r, i) => (
-          <li key={`${r.name}-${i}`} className={`flex items-center gap-2 py-2 ${r.me ? "font-bold text-navy dark:text-gold-text" : ""}`}>
+          <li key={`${r.name}-${i}`} className={`flex items-center gap-2 py-2 ${r.me ? "font-bold text-navy " : ""}`}>
             <span className="w-6 text-center">{["🥇", "🥈", "🥉"][i] ?? i + 1}</span>
             <span className="min-w-0 flex-1 truncate">{r.name}{r.me && r.name !== "Siz" && " (siz)"}</span>
             <b>{r.pts}</b>
@@ -155,7 +156,7 @@ export function LinkRow({ icon, title, sub, href }: { icon: ReactNode; title: st
   return (
     <Link href={href} className="card flex items-center gap-3 py-3.5!">
       <span className="chip-icon">{icon}</span>
-      <span className="min-w-0 flex-1"><b className="block text-[14.5px]">{title}</b><small className="text-mute">{sub}</small></span>
+      <span className="min-w-0 flex-1"><b className="block text-[.9062rem]">{title}</b><small className="text-mute">{sub}</small></span>
       <ChevronRight size={18} className="text-mute" aria-hidden />
     </Link>
   );
@@ -167,7 +168,7 @@ export function HomeTeaser({ topic, sub }: { topic: string; sub: string }) {
     <Link href="/app/dars" className="card flex items-center gap-3 border-gold/60! py-3.5!">
       <span className="chip-icon"><BookOpen size={19} strokeWidth={1.7} aria-hidden /></span>
       <span className="min-w-0 flex-1">
-        <b className="block truncate text-[14.5px]">{topic}</b>
+        <b className="block truncate text-[.9062rem]">{topic}</b>
         <small className="text-mute">{sub}</small>
       </span>
       <span className="shrink-0 rounded-full bg-gold-grad px-3 py-1.5 text-xs font-bold text-navy">Davom etish</span>

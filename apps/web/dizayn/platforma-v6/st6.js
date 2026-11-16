@@ -31,5 +31,5 @@ function tq6(){if(!TQ6){TQ6=[];aapi('tch.reqs').then(r=>{TQ6=r.list||[];if(locat
 const _adm6=V.admin;V.admin=a=>{const h=_adm6(a);return AK?.tok&&WHO?.admin?tq6()+h:h};
 document.addEventListener('click',e=>{const t=e.target.closest('[data-tqa],[data-tqn]');if(!t)return;const tg=+(t.dataset.tqa||t.dataset.tqn);
  if(t.dataset.tqa){const groups=[...document.querySelectorAll(`[data-tqg="${tg}"]:checked`)].map(x=>x.value);if(!t.dataset.tqs&&!groups.length){toast('Avval guruhni belgilang');return}
-  aapi('tch.approve',{tg,groups}).then(r=>{toast(r.ok?'Ustoz qo‘shildi':'Xato: '+(r.err||''));TQ6=null;route()});return}
+  aapi('tch.approve',{tg,groups}).then(r=>{toast(r.ok?'Ustoz qo‘shildi':uiErr(r.err));TQ6=null;route()});return}
  aapi('tch.reject',{tg}).then(()=>{TQ6=null;route()})});

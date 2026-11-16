@@ -31,7 +31,7 @@ export function TodayTasks({ tasks }: { tasks: Task[] }) {
             <Link href={t.href} className="flex items-center gap-3 rounded-[18px] bg-navy px-4 py-3.5 text-white shadow-[0_10px_24px_-14px_rgba(23,22,20,.7)] active:scale-[.99]">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-gold-text"><m.icon size={22} aria-hidden /></span>
               <span className="min-w-0 flex-1">
-                <b className="block text-[15px]">{m.label}</b>
+                <b className="block text-[.9375rem]">{m.label}</b>
                 <small className="text-slate-300">{t.oldest ? `Eng eskisi: ${t.oldest}` : `Bosing — ${m.verb}`}</small>
               </span>
               <span className="grid h-9 min-w-9 place-items-center rounded-full bg-gold-grad px-2 font-extrabold tabular-nums text-navy">{t.count}</span>
@@ -53,9 +53,9 @@ export function StatGroup({ title, stats }: { title: string; stats: Stat[] }) {
       <div className="grid grid-cols-2 gap-2.5 lg:grid-cols-4">
         {stats.map((s) => (
           <div key={s.label} className="rounded-[16px] border border-line bg-card px-3.5 py-3">
-            <p className="text-[11.5px] font-semibold text-mute">{s.label}</p>
-            <p className={`mt-0.5 text-[22px] font-extrabold tabular-nums leading-tight ${s.tone ? tone[s.tone] : ""}`}>{s.value}</p>
-            {s.sub && <p className="text-[11px] text-mute">{s.sub}</p>}
+            <p className="text-[.75rem] font-semibold text-mute">{s.label}</p>
+            <p className={`mt-0.5 text-[1.375rem] font-extrabold tabular-nums leading-tight ${s.tone ? tone[s.tone] : ""}`}>{s.value}</p>
+            {s.sub && <p className="text-[.75rem] text-mute">{s.sub}</p>}
           </div>
         ))}
       </div>
@@ -72,7 +72,7 @@ export function LinkList({ links, counts = {} }: { links: AdminLink[]; counts?: 
         return (
           <li key={l.href}>
             <Link href={l.href} className="flex items-center gap-3 px-4 py-3.5">
-              <span className="min-w-0 flex-1"><b className="block text-[15px]">{l.label}</b>{l.hint && <small className="text-mute">{l.hint}</small>}</span>
+              <span className="min-w-0 flex-1"><b className="block text-[.9375rem]">{l.label}</b>{l.hint && <small className="text-mute">{l.hint}</small>}</span>
               {n ? <span className="rounded-full bg-no px-2 py-0.5 text-xs font-extrabold text-white">{n}</span> : null}
               <ChevronRight size={18} className="text-mute" aria-hidden />
             </Link>
@@ -89,7 +89,7 @@ export function FilterChips({ items, active }: { items: { value: string; label: 
     <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none]">
       {items.map((i) => (
         <Link key={i.value} href={i.href} aria-current={active === i.value ? "true" : undefined}
-          className={`shrink-0 rounded-full border px-3.5 py-1.5 text-[13px] font-bold ${active === i.value ? "border-navy bg-navy text-white" : "border-line bg-card text-mute"}`}>
+          className={`shrink-0 rounded-full border px-3.5 py-1.5 text-[.8125rem] font-bold ${active === i.value ? "border-navy bg-navy text-white" : "border-line bg-card text-mute"}`}>
           {i.label}{i.count != null && <span className="ml-1 opacity-70">{i.count}</span>}
         </Link>
       ))}
@@ -102,7 +102,7 @@ export function PageHead({ title, sub, action }: { title: string; sub?: ReactNod
   return (
     <div className="flex items-end justify-between gap-3">
       <div className="min-w-0">
-        <h1 className="text-[22px] font-extrabold tracking-tight">{title}</h1>
+        <h1 className="text-[1.375rem] font-extrabold tracking-tight">{title}</h1>
         {sub && <p className="text-sm text-mute">{sub}</p>}
       </div>
       {action}
@@ -118,8 +118,8 @@ export function RecordCard({ title, sub, status, children, actions }: {
   return (
     <article className="card space-y-3 p-4!">
       <header className="flex items-start justify-between gap-3">
-        <div className="min-w-0"><b className="block truncate text-[15px]">{title}</b>{sub && <small className="text-mute">{sub}</small>}</div>
-        {status && <span className={`shrink-0 rounded-full px-2.5 py-0.5 text-[11.5px] font-extrabold ${tone[status.tone]}`}>{status.label}</span>}
+        <div className="min-w-0"><b className="block truncate text-[.9375rem]">{title}</b>{sub && <small className="text-mute">{sub}</small>}</div>
+        {status && <span className={`shrink-0 rounded-full px-2.5 py-0.5 text-[.75rem] font-extrabold ${tone[status.tone]}`}>{status.label}</span>}
       </header>
       {children}
       {actions && <div className="flex flex-wrap gap-2 border-t border-line pt-3">{actions}</div>}

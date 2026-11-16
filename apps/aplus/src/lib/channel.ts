@@ -13,7 +13,7 @@ const LOGO = { telegram: ["5388916885293146429", "✈️"], instagram: ["5386384
 const link = (k: keyof typeof LOGO, text: string, url: string) => `<tg-emoji emoji-id="${LOGO[k][0]}">${LOGO[k][1]}</tg-emoji><a href="${url}"><b>${text}</b></a>`;
 export const CHANNEL_FOOTER =
   `${link("telegram", "Sulton Juraev", "https://t.me/huquq_juraev")}   ${link("instagram", "Sulton Juraev", "https://instagram.com/huquq_juraev")}\n` +
-  `${link("aplus", "A+ Huquq", "https://t.me/aplushuquq_bot?startapp=kanal")}   ${link("doyse", "DOYSE", "https://t.me/doyse_uz_bot?startapp=src_kanal")}   ` +
+  `${link("aplus", "DOYSE · A+", "https://t.me/aplushuquq_bot?startapp=kanal")}   ${link("doyse", "DOYSE", "https://t.me/doyse_uz_bot?startapp=src_kanal")}   ` +
   link("ilmiy", "Ilmiy agent", "https://t.me/ilmiyagentbot?startapp=kanal");
 
 /** Eski imzoni («⚖️ Sulton Juraev», «⚖️ @huquq_…») olib, pastki qatorni qo'shadi. Belgi limitidan oshsa — qatorsiz qoldiradi */

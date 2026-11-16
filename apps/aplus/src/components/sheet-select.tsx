@@ -76,9 +76,9 @@ export function SheetSelect({ name, value, defaultValue = "", options, onChange,
               const on = !o.disabled && o.value === cur;
               return (
                 <button key={o.value} type="button" role="option" aria-selected={on} disabled={o.disabled} onClick={() => pick(o.value)}
-                  className={`mb-2 flex w-full items-center justify-between rounded-[14px] border-2 px-4 py-3 text-left text-[15px] font-semibold disabled:opacity-50 ${on ? "border-navy bg-cyan-soft dark:border-gold" : "border-line"}`}>
+                  className={`mb-2 flex w-full items-center justify-between rounded-[14px] border-2 px-4 py-3 text-left text-[.9375rem] font-semibold disabled:opacity-50 ${on ? "border-navy bg-cyan-soft " : "border-line"}`}>
                   {o.label}
-                  {on && <span aria-hidden className="text-navy dark:text-gold">✓</span>}
+                  {on && <span aria-hidden className="text-navy ">✓</span>}
                 </button>
               );
             })}

@@ -22,6 +22,8 @@ export async function POST(request: NextRequest) {
   const secret = cronSecret();
   if (!secret) return new NextResponse("sozlanmagan", { status: 503 });
   if (!secretEquals(request.headers.get("authorization")?.replace(/^Bearer /, ""), secret)) return new NextResponse("forbidden", { status: 403 });
+  // chegirma muddati tugagan narxlar — har daqiqada (to'lov amalida emas: u yerda har bosishda yozish bo'lardi)
+  await createSupabaseAdmin().rpc("end_expired_sales");
   const tick = await runTick().catch(async (e) => (await recordFailure("tick", e), { error: true }));
   // 11.10: rejalashtirilgan kanal postlari daqiqasida chiqsin (kanal cron’i faqat 12:00/13:00 da edi)
   const api = botApi(); if (api) await sendDueChannelPosts(api).catch((e) => recordFailure("kanal", e));

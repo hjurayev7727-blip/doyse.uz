@@ -61,13 +61,14 @@ export function ChannelGate({ onPass }: { onPass?: () => void }) {
         disabled={pending}
         onClick={() => start(async () => {
           const r = await checkChannel();
-          if (r?.member) {
+          // null — tekshirib bo'lmadi (bot xatosi): talaba mashq o'rtasida qolmasin, o'tkazamiz (channel-gate.ts: null — darvoza yo'q)
+          if (r === null || r?.member) {
             haptic.success();
-            if (r.bonus) setMsg("Rahmat! +3 kun Premium qo‘shildi.");
+            if (r?.bonus) setMsg("Rahmat! +3 kun Premium qo‘shildi.");
             onPass?.();
           } else {
             haptic.warning();
-            setMsg(r === null ? "Tekshirib bo‘lmadi — birozdan keyin qayta bosing." : opened ? "Hali a’zo emassiz. Kanalda «Join» tugmasini bosing." : "Avval «Kanalga o‘tish»ni bosing.");
+            setMsg(opened ? "Hali a’zo emassiz. Kanalda «Join» tugmasini bosing." : "Avval «Kanalga o‘tish»ni bosing.");
           }
         })}
       >

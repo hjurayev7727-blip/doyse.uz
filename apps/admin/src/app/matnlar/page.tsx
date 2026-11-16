@@ -2,7 +2,7 @@
 // Har saqlashdan oldin «hozir / keyin», keyin jurnal.
 import Link from "next/link";
 import { kun, som } from "@/lib/fmt.ts";
-import { XAVF } from "@/lib/sections.ts";
+import { EXAM_DATE, XAVF } from "@/lib/sections.ts";
 import type { Fld } from "../_c/Act.tsx";
 import { EditCard } from "../_c/EditCard.tsx";
 import { ActCard, Card, Head, KvCard, ListCard, read, rowsOf, Tabs, tab, type R } from "../_c/Kit.tsx";
@@ -55,8 +55,8 @@ async function Tariflar() {
           return [
             { side: "aplus", a: "savePlan", label: "Tahrirlash", title: `«${n}» tarifi`, form: { code }, danger: XAVF.pul, fields: planFields(r), before: { narx: som(Number(r.price_uzs) || 0), muddat: `${s(r.months)} oy` }, after: { narx: "{price_uzs}", muddat: "{months} oy" } },
             { side: "aplus", a: "togglePlan", label: r.is_active ? "O'chirish" : "Yoqish", title: `«${n}»: ${r.is_active ? "o'chirish" : "yoqish"}`, form: { code, on: r.is_active ? "0" : "1" }, danger: XAVF.ochir, after: { holat: r.is_active ? "o'chiq" : "yoqilgan" } },
-            { side: "aplus", a: "movePlan", label: "↑", title: `«${n}»: yuqoriga`, form: { code, dir: "up" }, danger: XAVF.yoz, after: { tartib: "bir pog'ona yuqori" } },
-            { side: "aplus", a: "movePlan", label: "↓", title: `«${n}»: pastga`, form: { code, dir: "down" }, danger: XAVF.yoz, after: { tartib: "bir pog'ona past" } },
+            { side: "aplus", a: "movePlan", label: "Yuqoriga", title: `«${n}»: yuqoriga surilsinmi`, form: { code, dir: "up" }, danger: XAVF.yoz, after: { tartib: "bir pog'ona yuqori" } },
+            { side: "aplus", a: "movePlan", label: "Pastga", title: `«${n}»: pastga surilsinmi`, form: { code, dir: "down" }, danger: XAVF.yoz, after: { tartib: "bir pog'ona past" } },
             { side: "aplus", a: "deletePlan", label: "O'chirib tashlash", kind: "d", title: `«${n}»: tarifni o'chirish`, form: { code }, danger: XAVF.ochir, after: { natija: "tarif o'chiriladi" } },
           ];
         }} />
@@ -73,6 +73,10 @@ async function Tariflar() {
           { side: "aplus", a: "setExamDate", label: "Imtihon sanasi", title: "Imtihon sanasi", danger: XAVF.yoz, fields: [{ k: "date", label: "Sana", type: "date", value: s(set.exam_date ?? "").slice(0, 10) }], before: { sana: s(set.exam_date ?? "—") }, after: { sana: "{date}" } },
         ]} />
       </div>
+      <ActCard title="Imtihon sanasi (DOYSE sayti)" side="doyse" text="Milliy sertifikat imtihoni kuni; saytdagi kunlar soni shundan. Bo'sh saqlansa — sana o'chiriladi va sayt o'z standart sanasini ko'rsatadi." acts={[
+        { side: "doyse", a: "exam.set", label: "Sanani o'zgartirish", title: "DOYSE saytidagi imtihon sanasini o'zgartirish", danger: XAVF.yoz,
+          fields: [{ k: "date", label: EXAM_DATE.label, type: "date", hint: "bo'sh — o'chiradi", opt: true }], after: { sana: "{date}" } },
+      ]} />
     </>
   );
 }

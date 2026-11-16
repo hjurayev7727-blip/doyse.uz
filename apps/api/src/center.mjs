@@ -32,6 +32,7 @@ const qOf = id => byId.get(id) || ARQ.get(id) || QZ[[...String(id)].reduce((h, c
 // Haftalik reyting (me.stats dagi o'rin uchun) — og'ir agregatsiya, 5 daqiqa xotirada keshlanadi
 // tezlik-v6: 10 daqiqa; agregatsiya xato bersa — shu haftaning eski ro'yxati qaytadi (me.stats yiqilmasin)
 let TWC = { k: '', ts: 0, list: [] };
+const TOPC = new Map(), ACT_DAY = 300;   // 'top' keshi; act.add orqali kunlik javoblar chegarasi
 async function topWeekCached(S) {
   const k = weekStart(); if (TWC.k === k && now() - TWC.ts < 10 * 60e3) return TWC.list;
   let list; try { list = (await topWeek(S, null, 2000, false, '', true)).map(x => ({ pk: x.pk, k: x.k, p: x.p })); } catch (e) { if (TWC.k === k) return TWC.list; throw e; }   // 12.11 28-poll: o'rin — odam bo'yicha umumiy ro'yxatda (#/reyting bilan bir xil)
@@ -136,7 +137,10 @@ export const PUBLIC_HUB = {
   async 'act.add'(S, b) {
     const w = await auth(S, b); if (!w) return { err: 'auth' };
     if (!rateOk('act:' + w.pk, 30)) return { err: 'slow' };
-    const n = Math.max(0, Math.min(50, Number(b.n) || 0)), ok = Math.max(0, Math.min(n, Number(b.ok) || 0));
+    let n = Math.max(0, Math.min(50, Number(b.n) || 0)), ok = Math.max(0, Math.min(n, Number(b.ok) || 0));
+    // 16.11 audit: son mijozdan keladi (savollar mijozda aralashtiriladi — serverda javobni tekshirib bo'lmaydi); shu amal orqali kuniga ≤ ACT_DAY
+    if (n) { const had = Number((await S.db.prepare('SELECT n FROM act WHERE pk = ? AND day = ?').bind(w.pk, dayTK()).first())?.n || 0), cut = Math.max(0, Math.min(n, ACT_DAY - had));
+      if (cut < n) { ok = Math.min(ok, cut); n = cut; } }
     if (n) await addAct(S, w.pk, n, ok);
     return { ok: 1, ...(await streakOf(S, w.pk)) };
   },
@@ -169,8 +173,18 @@ export const PUBLIC_HUB = {
   async 'det.app'(S, b) { const w = await auth(S, b); if (!w) return { err: 'auth' }; return detApp(S, w, b); },
   async 'top'(S, b) {
     // 12.11 28-poll: standart — bir odam bir qator (hamma fan); fan yoki guruh — filtr
-    const gr = String(b.gr || ''), fan = /^[a-z]{2,4}$/.test(String(b.fan || '')) ? String(b.fan) : ''; const list = await topWeek(S, gr || null, 20, false, gr ? '' : fan, !gr && !fan);
-    return { ok: 1, week: weekStart(), list: list.map(({ pk, k, ...x }) => x) };
+    // 16.11 audit: ochiq amal — 10 daqiqalik kesh (izolyatda) + index.mjs dagi D1 limiti; har chaqiruv haftalik faollikni o'qimaydi
+    const gr = String(b.gr || '').slice(0, 12), fan = /^[a-z]{2,4}$/.test(String(b.fan || '')) ? String(b.fan) : '', ck = weekStart() + '|' + gr + '|' + fan, hit = TOPC.get(ck);
+    let v = hit && now() - hit.t < 10 * 60e3 ? hit.v : null;
+    if (!v) {
+      const list = await topWeek(S, gr || null, 20, false, gr ? '' : fan, !gr && !fan);
+      v = { week: weekStart(), list: list.map(({ pk, k, ...x }) => ({ ...x, _k: String(k), _pk: pk })) };   // _k/_pk — faqat keshda, javobda yo'q
+      if (TOPC.size > 200) TOPC.clear();
+      TOPC.set(ck, { t: now(), v });
+    }
+    // «me» — keshdan keyin, so'rov egasiga qarab (kirmagan bo'lsa — yo'q)
+    const w = b.stok || b.pin ? await auth(S, b).catch(() => null) : null, me = w ? String(w.tg || w.pk) : '';
+    return { ok: 1, week: v.week, list: v.list.map(({ _k, _pk, ...x }) => (w && (_k === me || _pk === w.pk) ? { ...x, me: 1 } : x)) };
   },
   // Botdagi quizda xato qilingan (keyin to'g'ri yechilmagan) savollar — Xatolar jildi uchun (Premium)
   async 'qmist'(S, b) {
@@ -271,9 +285,18 @@ export const PUBLIC_HUB = {
     if (!rateOk('dn:' + w.pk, 10)) return { err: 'slow' };
     // v30: «qaysi fandan?» (standart — joriy fan). 11.10: faqat talaba yozilgan fan (aks holda — joriy fan)
     const bf = String(b.fan || ''), cur = arenaOfW(w), A = bf && bf !== (cur ? cur.id : 'jh') && w.tg && (bf === 'jh' || ARENA[bf]) && await memByTg(S, w.tg, bf) ? ARENA[bf] || null : cur;
-    const id = 'D' + rnd(7), qs = pickSet([], 10, id, A).map(q => q.id);
+    // Mini App v6: {to: m6.fr dagi do'st id} — faqat o'z do'stiga to'g'ridan-to'g'ri chaqiruv (boshqa odam qo'shila olmaydi: kv dto_<id>)
+    let to = null;
+    if (b.to != null) { const { friendPk } = await import('./mini6.mjs'); to = await friendPk(S, w, String(b.to).slice(0, 20)); if (!to) return { err: 'friend' }; }
+    const id = 'D' + rnd(7), qs = pickSet([], 10, id, A).map(q => q.id), link = 'https://t.me/' + botName(S.env || {}) + '?startapp=duel_' + id;
     await S.db.prepare("INSERT INTO duel (id, a, an, qids, st, ts) VALUES (?, ?, ?, ?, 'wait', ?)").bind(id, w.pk, w.name, JSON.stringify(qs), now()).run();
-    return { ok: 1, id, link: 'https://t.me/' + botName(S.env || {}) + '?startapp=duel_' + id };
+    if (!to) return { ok: 1, id, link };
+    await S.set('dto_' + id, to);
+    const u = await S.db.prepare('SELECT tg, lang FROM tgu WHERE pk = ? AND blocked = 0').bind(to).first();
+    const { capTakeTg } = await import('./xabarcap.mjs');
+    const sent = u && S.env?.OUTBOX && await capTakeTg(S, u.tg, 'norm') ? 1 : 0;
+    if (sent) enqueue(S, [{ m: 'sendMessage', p: { chat_id: u.tg, text: ({ ru: '⚔️ ' + w.name + ' вызывает вас на дуэль: 10 вопросов. Вызов действует 24 часа.', en: '⚔️ ' + w.name + ' challenges you to a duel: 10 questions. The challenge lasts 24 hours.' })[u.lang] || '⚔️ ' + w.name + ' sizni duelga chaqirdi: 10 ta savol. Chaqiruv 24 soat amal qiladi.', reply_markup: { inline_keyboard: [[{ text: ({ ru: 'Принять', en: 'Accept' })[u.lang] || 'Qabul qilish', url: link }]] } } }]);
+    return { ok: 1, id, link, to: 1, sent };
   },
   async 'duel.join'(S, b) {
     const w = await auth(S, b); if (!w) return { err: 'auth' };
@@ -282,6 +305,7 @@ export const PUBLIC_HUB = {
     if (d.st === 'cancel') return { err: 'cancel' };
     if (d.b || d.st !== 'wait') return { err: 'busy' };
     if (now() - d.ts > DAY) return { err: 'old' };
+    { const to = await S.get('dto_' + d.id); if (to && to !== w.pk) return { err: 'busy' }; }   // do'stga atalgan chaqiruv
     const ids0 = JSON.parse(d.qids || '[]'), DA = ids0.length ? qFan(ids0[0]) : null;
     if ((DA ? DA.id : 'jh') !== (arenaOfW(w)?.id || 'jh')) return { err: 'fan', fan: DA ? DA.id : 'jh' };   // 11.10: boshqa fan dueli — natija boshqa fan reytingiga tushmasin
     // Kecha yaratilgan duel: savollar bazasi yangilangan bo'lsa (id yo'q) — savollar qayta tanlanadi

@@ -67,7 +67,7 @@ export function LigaView({ l, reset }: { l: League; reset: string }) {
             {!rows.length && <p className="px-1 text-sm font-bold text-mute">Hozircha bu haftada hech kim yo‘q.</p>}
           </div>
         )}
-        <p className="mt-4 text-center text-[12px] font-bold text-hint">
+        <p className="mt-4 text-center text-[.75rem] font-bold text-hint">
           {zoned ? "Ball — shu haftadagi to‘g‘ri javoblar. Dushanba 00:00 da guruhlar yangilanadi." : "Liga tez orada ishga tushadi; hozircha haftalik reyting."}{" "}
           <Link href="/app/reyting" className="underline">Umumiy reyting</Link>
         </p>

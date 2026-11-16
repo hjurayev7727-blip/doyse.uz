@@ -1,5 +1,6 @@
 "use client";
 // Ustoz paneli: bir bosishli amallar (natija xabari shu joyda)
+import { useConfirm } from "@/components/confirm";
 import { useActionState, type ReactNode } from "react";
 import type { PanelState } from "./ustoz-actions";
 
@@ -9,8 +10,10 @@ export function PanelButton({ action, group, children, className = "btn-ghost w-
   action: Action; group: number; children: ReactNode; className?: string; extra?: Record<string, string>; confirm?: string;
 }) {
   const [state, run, pending] = useActionState(action, null);
+  const cf = useConfirm();
   return (
-    <form action={run} onSubmit={(e) => { if (confirm && !window.confirm(confirm)) e.preventDefault(); }} className="space-y-1">
+    <form action={run} onSubmit={confirm ? cf.guard({ text: confirm, yes: typeof children === "string" ? children : "Tasdiqlash" }) : undefined} className="space-y-1">
+      {cf.node}
       <input type="hidden" name="group" value={group} />
       {extra && Object.entries(extra).map(([k, v]) => <input key={k} type="hidden" name={k} value={v} />)}
       <button disabled={pending} className={`${className} disabled:opacity-60`}>{pending ? "…" : children}</button>
@@ -44,7 +47,7 @@ export function CareReviewForm({ action, group, id, draft }: { action: Action; g
         className="w-full rounded-xl border-2 border-line bg-card px-3 py-2 text-sm leading-snug outline-none focus:border-cyan" />
       <div className="flex gap-2">
         <button name="op" value="send" disabled={pending} className="btn-primary flex-1 py-2! text-sm disabled:opacity-60">{pending ? "…" : "✅ Yuborish"}</button>
-        <button name="op" value="skip" disabled={pending} className="btn-ghost py-2! text-sm disabled:opacity-60">O‘tkazish</button>
+        <button name="op" value="skip" disabled={pending} className="btn-ghost lg-b py-2! text-sm disabled:opacity-60">O‘tkazish</button>
       </div>
       {state && <p role="status" className="text-xs font-semibold text-no">{state.message}</p>}
     </form>

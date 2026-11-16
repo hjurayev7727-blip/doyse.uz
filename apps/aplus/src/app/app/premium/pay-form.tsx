@@ -3,6 +3,7 @@ import { useActionState, useRef, useState } from "react";
 import { Check, Copy, Receipt } from "lucide-react";
 import { PayMethods } from "@/components/pay-methods";
 import { fitReceipt, safeAction } from "@/lib/receipt-client";
+import { planAudience } from "@/lib/plan-audience";
 import { starsFor } from "@/lib/stars-price";
 import { markCardCheckout, payManually, payWithPayme, starsInvoicePlan } from "./actions";
 
@@ -45,9 +46,10 @@ export function PayForm({ plans, payme, card, manualPending }: {
                 <span className="min-w-0">
                   <b>{p.title}</b>
                   <small>{best ? "imtihon kunigacha" : /oy/i.test(p.title) ? `${p.months * 30} kun` : `${p.months} oy`}{p.saleUntil ? ` · chegirma ${p.saleUntil}` : ""}</small>
+                  <small className="block">{planAudience(p)}</small>
                 </span>
                 <span className="pr">
-                  {p.oldPrice && <s className="block text-[11px] font-semibold text-mute">{p.oldPrice}</s>}
+                  {p.oldPrice && <s className="block text-[.75rem] font-semibold text-mute">{p.oldPrice}</s>}
                   {p.price.replace(/\s*so[‘'’]m$/, "")}
                   <small>so‘m</small>
                 </span>
@@ -55,6 +57,8 @@ export function PayForm({ plans, payme, card, manualPending }: {
             );
           })}
         </div>
+        {/* bitta xavotirni oluvchi satr — shartlar (texnik nosozlikda qaytarish) bilan bir xil */}
+        <p className="mt-2 text-xs text-mute">To‘lovdan keyin Premium darhol yoqiladi. Texnik nosozlik tufayli xizmat ishlamasa — pul qaytariladi (foydalanish shartlari).</p>
       </fieldset>
 
       {chosen && (
@@ -78,7 +82,7 @@ export function PayForm({ plans, payme, card, manualPending }: {
                   <input type="hidden" name="plan" value={chosen.code} />
                   <div className="flex items-center justify-between gap-3 rounded-[16px] bg-bg px-4 py-3">
                     <span className="min-w-0">
-                      <b className="block font-mono text-[17px] tracking-wider">{card.number}</b>
+                      <b className="block font-mono text-[1.0625rem] tracking-wider">{card.number}</b>
                       {card.holder && <small className="text-mute">{card.holder}</small>}
                     </span>
                     <button type="button" onClick={() => { void navigator.clipboard?.writeText(card.number.replace(/\s/g, "")); setCopied(true); }}

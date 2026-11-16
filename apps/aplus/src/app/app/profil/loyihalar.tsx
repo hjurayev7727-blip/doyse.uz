@@ -38,8 +38,8 @@ export function Loyihalar({ rows }: { rows: ProjectRow[] }) {
           const [label, cls] = BADGE[r.status];
           const body = (
             <>
-              <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-navy text-[13px] font-extrabold text-gold">{r.icon}</span>
-              <span className="min-w-0 flex-1 text-left"><b className="block text-[15px]">{r.title}</b><small className="text-mute">{r.note}</small></span>
+              <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-navy text-[.8125rem] font-extrabold text-gold">{r.icon}</span>
+              <span className="min-w-0 flex-1 text-left"><b className="block text-[.9375rem]">{r.title}</b><small className="text-mute">{r.note}</small></span>
               <span className={`whitespace-nowrap rounded-full px-2.5 py-1 text-xs font-bold ${cls}`}>{label}</span>
             </>
           );

@@ -10,10 +10,10 @@
 :root {
   /* A+ v6g «O'yin» — dizayn/v6g/TOKENS.md. Eski nomlar saqlangan, qiymatlar yangi. */
   --navy: #706c62;  --navy-2: #504d46;  --navy-3: #373530;
-  --gold: #ffc94d;  --gold-2: #f6c163;  --gold-soft: #fff4cc;
+  --gold: #F5B400;  --gold-2: #f6c163;  --gold-soft: #fff4cc;
   --graf: var(--navy);  --graf-2: #373530;  --graf-3: var(--navy-3);
   --cyan: #706c62;  --cyan-2: #5b574f;  --cyan-soft: #ecebe9;  --cyan-line: #bcb9b2;
-  --accent: #00eafc;  --on-navy: #f1f1ef;
+  --accent: #F5B400;  --on-navy: #f1f1ef;
   --ok: #0a7549;  --ok-soft: #e2f6ec;  --ok-fill: #19c37d;  --ok-edge: #0e9460;
   --ok-btn: #0e9460;  --ok-btn-edge: #0a6b45;  --ok-ink: #053d27;
   --ok-sheet: #d7f5e5;  --ok-sheet-ink: #145a3c;  --ok-sheet-mute: #2c7255;
@@ -32,55 +32,6 @@
   --heading: var(--ink);
   --shadow: 0 12px 24px -18px rgba(28,27,25, .38);  --hi: inset 0 1px 0 rgba(255, 255, 255, .9);
   color-scheme: light;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --navy: #736e64;  --navy-2: #59554e;  --navy-3: #47443e;
-    --gold-soft: #352f15;  --graf-2: #171614;
-    --cyan: #bebbb5;  --cyan-2: #bebbb5;  --cyan-soft: #35332e;  --cyan-line: #6b675d;
-    --on-navy: #ececea;
-    --ok: #4fe0a2;  --ok-soft: #123327;  --ok-fill: #22cc86;  --ok-edge: #0f8a57;
-    --ok-btn: #13a36a;  --ok-btn-edge: #0b6a45;  --ok-ink: #03301e;
-    --ok-sheet: #13301f;  --ok-sheet-ink: #bff0d8;  --ok-sheet-mute: #7fc4a3;
-    --no: #ff8c98;  --no-soft: #3a1c24;  --no-fill: #ff6b7a;  --no-edge: #c2394a;
-    --no-btn: #f04a5b;  --no-btn-edge: #a82636;  --no-ink: #3d0610;
-    --no-sheet: #36191f;  --no-sheet-ink: #ffd3d8;  --no-sheet-mute: #e59aa4;
-    --amber: #ffc994;  --amber-soft: #3a2818;
-    --gold-edge: #c7841a;  --gold-text: #f6c163;
-    --fire: #ff7a3d;  --fire-edge: #b8480f;
-    --t1: #3a1d25;  --t1-edge: #5e2733;  --t1-ink: #ffb3bc;
-    --t2: #3a2818;  --t2-edge: #5e3d1d;  --t2-ink: #ffc994;
-    --t3: #352f15;  --t3-edge: #5a4c1c;  --t3-ink: #f6d772;
-    --bg: #21201d;  --card: #2b2925;  --ink: #f2f6fb;  --mute: #a8a49b;  --hint: #969186;
-    --line: #3b3833;  --line-2: #171614;
-    --skel: #312f2a;  --skel-hi: #3c3934;  --tg-link: #b1ada5;
-    --shadow: 0 12px 24px -16px rgba(0, 0, 0, .7);  --hi: inset 0 1px 0 rgba(255, 255, 255, .04);
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --navy: #736e64;  --navy-2: #59554e;  --navy-3: #47443e;
-  --gold-soft: #352f15;  --graf-2: #171614;
-  --cyan: #bebbb5;  --cyan-2: #bebbb5;  --cyan-soft: #35332e;  --cyan-line: #6b675d;
-  --on-navy: #ececea;
-  --ok: #4fe0a2;  --ok-soft: #123327;  --ok-fill: #22cc86;  --ok-edge: #0f8a57;
-  --ok-btn: #13a36a;  --ok-btn-edge: #0b6a45;  --ok-ink: #03301e;
-  --ok-sheet: #13301f;  --ok-sheet-ink: #bff0d8;  --ok-sheet-mute: #7fc4a3;
-  --no: #ff8c98;  --no-soft: #3a1c24;  --no-fill: #ff6b7a;  --no-edge: #c2394a;
-  --no-btn: #f04a5b;  --no-btn-edge: #a82636;  --no-ink: #3d0610;
-  --no-sheet: #36191f;  --no-sheet-ink: #ffd3d8;  --no-sheet-mute: #e59aa4;
-  --amber: #ffc994;  --amber-soft: #3a2818;
-  --gold-edge: #c7841a;  --gold-text: #f6c163;
-  --fire: #ff7a3d;  --fire-edge: #b8480f;
-  --t1: #3a1d25;  --t1-edge: #5e2733;  --t1-ink: #ffb3bc;
-  --t2: #3a2818;  --t2-edge: #5e3d1d;  --t2-ink: #ffc994;
-  --t3: #352f15;  --t3-edge: #5a4c1c;  --t3-ink: #f6d772;
-  --bg: #21201d;  --card: #2b2925;  --ink: #f2f6fb;  --mute: #a8a49b;  --hint: #969186;
-  --line: #3b3833;  --line-2: #171614;
-  --skel: #312f2a;  --skel-hi: #3c3934;  --tg-link: #b1ada5;
-  --shadow: 0 12px 24px -16px rgba(0, 0, 0, .7);  --hi: inset 0 1px 0 rgba(255, 255, 255, .04);
-  color-scheme: dark;
 }
 
 @theme inline {
@@ -121,8 +72,8 @@
   --color-no-edge: var(--no-edge);
   --color-fire: var(--fire);
   --color-skel: var(--skel);
-  --font-sans: var(--font-onest), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-  --font-display: var(--font-unbounded), var(--font-onest), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
 }
 
 body {
@@ -147,30 +98,31 @@ body {
   }
 }
 
+/* 16.11 audit: kulrang hero ustida ikkilamchi matn AA dan past edi — hero qora (oq/85% matn ≥ 4.5:1) */
 @utility bg-hero {
-  background: linear-gradient(160deg, #706c62 0%, #504d46 100%);
+  background: linear-gradient(160deg, #262522 0%, #111111 100%);
 }
 @utility bg-accent {
-  background: linear-gradient(160deg, #706c62, #504d46);
+  background: linear-gradient(160deg, #262522, #111111);
 }
 @utility bg-foil {
   background: linear-gradient(135deg, #8c6a1e 0%, #e8cc77 32%, #b8902f 52%, #f5e3a2 72%, #9e7b2b 100%);
 }
 @utility bg-royal {
-  background: radial-gradient(120% 120% at 100% 0%, #837d72 0%, transparent 55%), linear-gradient(160deg, #706c62, #373530);
+  background: radial-gradient(120% 120% at 100% 0%, #3a3834 0%, transparent 55%), linear-gradient(160deg, #262522, #111111);
 }
 @utility chip-icon {
   @apply grid h-10 w-10 shrink-0 place-items-center rounded-[11px] bg-gold-soft text-gold-text;
 }
 @utility bg-gold-grad {
-  background: linear-gradient(135deg, #ffc94d, #f6c163);
+  background: linear-gradient(135deg, #F5B400, #f6c163);
 }
 
 @utility card {
   @apply rounded-[18px] border border-line bg-card p-5 shadow-[0_1px_2px_rgba(32,31,28,.04),0_8px_24px_-16px_rgba(32,31,28,.18)];
 }
 @utility btn {
-  @apply inline-flex items-center justify-center gap-2 rounded-[14px] px-5 py-3.5 text-[15px] font-semibold
+  @apply inline-flex items-center justify-center gap-2 rounded-[14px] px-5 py-3.5 text-[.9375rem] font-semibold
     tracking-tight transition duration-150 active:scale-[.985] disabled:opacity-50;
 }
 @utility btn-primary {
@@ -184,10 +136,10 @@ body {
 }
 /* Kichik bo'lim yorlig'i — rangli "pill" emas, oltin rangli ustki yozuv */
 @utility tag {
-  @apply inline-block text-[11px] font-semibold uppercase tracking-[.14em] text-gold-text;
+  @apply inline-block text-[.75rem] font-semibold uppercase tracking-[.14em] text-gold-text;
 }
 @utility eyebrow {
-  @apply text-[11px] font-semibold uppercase tracking-[.14em] text-gold-text;
+  @apply text-[.75rem] font-semibold uppercase tracking-[.14em] text-gold-text;
 }
 
 /* Ko'chirishga qarshi himoya (sinov/musobaqa): ilovadan chiqqanda savol yashiriladi, matnni belgilab bo'lmaydi */

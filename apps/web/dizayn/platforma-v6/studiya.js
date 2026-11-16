@@ -53,7 +53,7 @@ const dt = ts => { const d = new Date(ts); return `${d.toLocaleDateString('ru-RU
 
 function drLoad() { if (DRL || guest || !SES) return; DRL = 1; api({ a: 'web.dars.list', token: SES }).then(r => { DR = r.ok ? r : { les: [], err: r.err }; DRL = 0; if (on(/^#\/ustoz/)) route(); }); }
 function ruLoad() { if (RUL || RUNS) return; RUL = 1; api({ a: 'web.dars.runs', token: SES }).then(r => { RUNS = r.ok ? r.runs : []; RUL = 0; if (on(/^#\/ustoz\/?$/)) redraw(); }); }
-function rmLoad(c, force) { if (RM[c]?.ld) return; RM[c] = { ld: 1 }; api({ a: 'web.dars.room', token: SES, c, ...(force ? { force: 1 } : {}) }).then(r => { RM[c] = r.ok ? r.room : { err: r.err || 'net' }; if (on(/^#\/ustoz\/xona/)) redraw(); }); }
+function rmLoad(c, force) { if (RM[c]?.ld) return; RM[c] = { ld: 1 }; api({ a: 'web.dars.room', token: SES, c, ...(force ? { force: 1 } : {}) }).then(r => { RM[c] = r.ok ? r.room : { err: r.err || 'net' }; RM[c].rows?.forEach((x, i) => { x.n ??= i + 1; }); /* 16.11: chiqarish — sinfdagi tartib raqami (server tg bermaydi) */ if (on(/^#\/ustoz\/xona/)) redraw(); }); }
 function vidLoad() { if (VIDS || VIDL) return; VIDL = 1; fetch('/api?action=video').then(r => r.json()).then(x => { VIDS = x.v || {}; if (on(/^#\/ustoz/)) redraw(); }).catch(() => { VIDS = {}; }); }
 // metodika.json va notes birinchi marta kechroq keladi (mkLoad/knLoad faqat o'z sahifasini qayta chizadi) — kelguncha 0,7 s da qayta chizamiz
 function wait(k, ready, re) { if (!ready() && !wait[k]) wait[k] = setTimeout(() => { wait[k] = 0; if (on(re)) redraw(); }, 700); }
@@ -160,7 +160,7 @@ function home() {
 <section><div class="stu-sh"><h2>Darslarim</h2>${B('', act('new'), `${I(IC.plus)}Yangi dars`)}</div><div class="stu-row">${L.map(les).join('')}<button class="stu-card stu-lc stu-new" ${act('new')}><span class="stu-plus">${I(IC.plus, 32)}</span><b>Yangi dars</b><small>Mavzu → tayyor tasma</small></button></div></section>
 <section><div class="stu-sh"><h2>Kutubxona</h2></div>${bank()}<div class="stu-tabs">${SH.map((x, i) => tab(x, i === SHELF, act('shelf', i))).join('')}</div>${shelf()}</section>
 <section><div class="stu-sh"><h2>Natijalar</h2></div><div class="stu-res"><div>${natList()}</div>${podium()}</div></section>
-<section><div class="stu-sh"><h2>Guruhlar</h2>${US7?.ust ? B('wh', act('newcls'), `${I(IC.plus)}Yangi sinf`) : ''}</div><div class="stu-grid">${C.map(c => `<a class="stu-card stu-cls stu-hv" href="#/ustoz/xona/${urlC(c.id)}"><span class="stu-heads">${[0, 1, 2, 3, 4, 5, 6].map(i => A.per(c.nom + i, 'salom', 54)).join('')}</span><b>${esc(c.nom)}</b><small>${c.uni ? 'Universitet guruhi' : fanOf8(c.fan)}</small><span class="stu-b stu-sm stu-nv">${I(IC.door, 16)}Guruh xonasi</span></a>`).join('') || '<p class="stu-mu">Hali guruh yoʻq.</p>'}</div></section></div>`;
+<section><div class="stu-sh"><h2>Guruhlar</h2>${US7?.ust ? B('wh', act('newcls'), `${I(IC.plus)}Yangi sinf`) : ''}</div><div class="stu-grid">${C.map(c => `<a class="stu-card stu-cls stu-hv" href="#/ustoz/xona/${urlC(c.id)}"><span class="stu-heads">${[0, 1, 2, 3, 4, 5, 6].map(i => A.per(c.nom + i, 'salom', 54)).join('')}</span><b>${esc(c.nom)}</b><small>${c.uni ? 'Universitet guruhi' : fanOf8(c.fan)}</small><span class="stu-b stu-sm stu-nv">${I(IC.door, 16)}Guruh xonasi</span></a>`).join('') || `<p class="stu-mu">Hali sinf yoʻq — sinf oching, talabalar havola yoki QR bilan qoʻshiladi.</p>${B('sm', act('newcls'), 'Sinf ochish')}`}</div></section></div>`;
 }
 
 /* ----- TASMA MUHARRIRI ----- */
@@ -294,7 +294,7 @@ const ACT = {
   tplnew: v => { QK = { newL: 1, tpl: v }; mTopic(); },
   tset: v => { if (QK.newL || !cur()) return mk(v, QK.tpl); closeAll(); ed(x => { x.set = v; x.fanN = fans7().find(f => f.id === TPK[v]?.fan)?.n || ''; x.nm = setN(v).slice(0, 80); x.sg = fit(v, x.sg); }); },
   tag: v => ed(l => { const T = l.tags || []; l.tags = T.includes(v) ? T.filter(x => x !== v) : [...T, v].slice(0, 6); }),
-  rm: () => { const l = cur(); if (!l || !confirm('Dars oʻchirilsinmi? Natijalari qoladi.')) return; clearTimeout(SVT); if (l.id) api({ a: 'web.dars.del', token: SES, id: l.id }); DR.les = DR.les.filter(x => x !== l); SELL = null; if (on(/^#\/ustoz\/dars/)) location.hash = '#/ustoz'; else redraw(); },
+  rm: () => { const l = cur(); if (!l) return; uiAsk('Dars oʻchirilsinmi? Natijalari saqlanadi.', { ok: 'Oʻchirish', danger: 1 }).then(y => { if (!y) return; clearTimeout(SVT); const drop = () => { DR.les = DR.les.filter(x => x !== l); SELL = null; if (on(/^#\/ustoz\/dars/)) location.hash = '#/ustoz'; else redraw(); }; if (!l.id) return drop(); api({ a: 'web.dars.del', token: SES, id: l.id }).then(r => r && r.ok ? drop() : toast('Dars oʻchirilmadi — qayta urinib koʻring.')); }); },
   air: () => efStart(), addm: () => mAdd(),
   aigo: () => { const l = cur(), goal = document.getElementById('stu-aiq')?.value.trim() || ''; if (!l) return; if (goal.length < 10) return toast(ERR.goal); toast('AI ssenariy tuzmoqda…');
     api({ a: 'web.dars.ai', token: SES, goal, title: setN(l.set) }).then(r => { if (!r.ok) return toast(ERR[r.err] || 'AI javob bermadi.'); if (DR.ai) DR.ai.used = r.used; ed(x => { x.sg = fit(x.set, r.sg.length ? r.sg : TPL.toliq()); }); }); },
@@ -315,13 +315,13 @@ const ACT = {
   rview: v => { RVIEW = v; redraw(); }, rtag: v => { RTAG = v; redraw(); }, run: v => mRun(v), runhw: v => mHw(`r:${v}`, QK.run?.set),
   stud: v => { const s = students(RTAG ? RUNS.filter(r => (r.tags || []).includes(RTAG)) : RUNS)[+v]; M(`<h3>${esc(s.n)}</h3><p class="stu-mu">Oʻrtacha ${s.avg} · ${s.L.length} dars</p><ul class="stu-ul">${s.L.map(x => `<li><span>${esc(x.nm)} · ${dt(x.ts)}</span><b>${x.b}</b></li>`).join('')}</ul>`); },
   runcsv: () => { const r = QK.run; csvSave(`${r.nm}-${new Date(r.ts).toISOString().slice(0, 10)}`, [['Talaba', 'Ball', 'Toʻgʻri', 'Jami'], ...r.rows.map(p => [p.n + (p.tg ? '' : ' (mehmon)'), p.b, p.ok, p.tot])]); },
-  rundel: v => { if (!confirm('Natija oʻchirilsinmi?')) return; api({ a: 'web.dars.run.del', token: SES, id: v }).then(() => { closeAll(); RUNS = null; redraw(); }); },
+  rundel: v => { uiAsk('Bu natija oʻchirilsinmi? Qaytarib boʻlmaydi.', { ok: 'Oʻchirish', danger: 1 }).then(y => { if (y) api({ a: 'web.dars.run.del', token: SES, id: v }).then(() => { closeAll(); RUNS = null; redraw(); }); }); },
   // kutubxona va guruhlar
   shelf: v => { SHELF = +v; redraw(); }, newcls: () => mNewCls(), reload: v => { delete RM[v]; rmLoad(v, 1); route(); },
   stu: v => { const [id, i] = v.split('|'), R = RM[id], r = R.rows[+i];
     M(`<div class="stu-st">${A.per(r.name, 'salom', 96)}<div><h3>${esc(r.name)}</h3><p class="stu-mu">${r.avg == null ? 'Natija yoʻq' : `Oʻrtacha ${r.avg}`}</p></div></div><div class="stu-bars">${r.c.map(x => `<i style="background:${x == null || x < 0 ? 'var(--stu-h0)' : ring(x)};height:${x == null ? 6 : x < 0 ? 30 : Math.max(8, x)}%"></i>`).join('')}</div>` +
-      `<ul class="stu-ul">${R.cols.map((c, j) => `<li><span>${esc(c.title)} · ${colD(c)}</span><b>${r.c[j] == null ? '—' : r.c[j] < 0 ? '✓' : r.c[j]}</b></li>`).reverse().slice(0, 12).join('')}</ul>${r.tg && id[0] === 'c' ? B('sm wh', act('kick', `${id}|${r.tg}`), 'Sinfdan chiqarish') : ''}`); },
-  kick: v => { const [id, tg] = v.split('|'); if (!confirm('Talaba sinfdan chiqarilsinmi?')) return; api({ a: 'web.cls.kick', token: SES, id: id.slice(2), tg: +tg }).then(r => { if (!r.ok) return toast('Chiqarilmadi.'); closeAll(); delete RM[id]; rmLoad(id, 1); }); },
+      `<ul class="stu-ul">${R.cols.map((c, j) => `<li><span>${esc(c.title)} · ${colD(c)}</span><b>${r.c[j] == null ? '—' : r.c[j] < 0 ? '✓' : r.c[j]}</b></li>`).reverse().slice(0, 12).join('')}</ul>${r.n && id[0] === 'c' ? B('sm wh', act('kick', `${id}|${r.n}`), 'Sinfdan chiqarish') : ''}`); },
+  kick: v => { const [id, n] = v.split('|'); uiAsk('Talaba sinfdan chiqarilsinmi? Natijalari saqlanadi.', { ok: 'Chiqarish', danger: 1 }).then(y => { if (y) api({ a: 'web.cls.kick', token: SES, id: id.slice(2), n: +n }).then(r => { if (!r.ok) return toast('Chiqarilmadi.'); closeAll(); delete RM[id]; rmLoad(id, 1); }); }); },
   cell: v => { const [id, i, j] = v.split('|'), R = RM[id], x = R.rows[+i].c[+j]; toast(`${R.rows[+i].name} · ${R.cols[+j].title}: ${x == null ? 'qatnashmagan' : x < 0 ? 'qatnashdi' : `${x} ball`}`); },
   csv: v => { const R = RM[v]; csvSave(`${R.nom}-jurnal`, [['Talaba', ...R.cols.map(c => `${c.title} (${colD(c)})`), 'Oʻrtacha'], ...R.rows.map(r => [r.name, ...r.c.map(x => (x == null ? '' : x < 0 ? '+' : x)), r.avg ?? ''])]); },
   hw: v => mHw(v), hwfan: v => mHw(QK.to, TP.find(t => t.fan === v)?.k), hwset: v => mHw(QK.to, v), hwgo: () => hwSend(),
@@ -331,7 +331,7 @@ const ACT = {
   qk: (v, el) => { const [k, x] = v.split('|'); QK[k] = k === 'd' ? +x : x; for (const b of el.parentNode.querySelectorAll('.stu-tab')) b.classList.toggle('stu-on', b === el); },
   // doska
   efgo: v => { if (+v >= 0) efGo(+v); }, back: () => { window.STU_BACK = `#/ustoz/efir/${EF.id}`; LV = { code: EF.code, host: 1 }; },
-  efend: () => { const l = lesOf(EF.id); if (EF.i < l.sg.length - 1 && !confirm('Dars hozir yakunlansinmi?')) return; efEnd(); },
+  efend: () => { const l = lesOf(EF.id); if (EF.i < l.sg.length - 1) return uiAsk('Dars hozir yakunlansinmi? Qolgan bosqichlar oʻtkazib yuboriladi.', { ok: 'Yakunlash' }).then(y => { if (y) efEnd(); }); efEnd(); },
   efroom: () => { const l = lesOf(EF.id), G = l.sg.slice(EF.i, grp(l, EF.i)); if (!l.set) return toast('Darsda mavzu tanlanmagan.'); openRoom({ sets: [l.set], chain: G.map(s => ({ k: s.t === 'sorov' ? 'quiz' : s.k, n: s.n })) }); },
   efnaz: () => { const l = lesOf(EF.id), gid = quizOf(l.set); if (!gid) return toast(ERR.type); openRoom({ gid }); },
   rv: () => { EF.rv = 1; route(); },
@@ -344,7 +344,7 @@ document.addEventListener('submit', e => { const f = e.target, F = f.dataset || 
   if (F.stuF != null) { closeAll(); ed(l => { const s = l.sg[+F.stuF]; s.name = String(d.get('name') || '').trim().slice(0, 60) || s.name;
     if (d.has('txt')) { s.txt = String(d.get('txt')).trim().slice(0, 1500); if (s.txt) delete s.ref; }
     if (d.has('yt')) { const u = String(d.get('yt')).trim(), m = u.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([A-Za-z0-9_-]{11})/) || u.match(/^([A-Za-z0-9_-]{11})$/); if (m) s.yt = m[1]; else delete s.yt; } }); return; }
-  if (F.stuNc != null) { api({ a: 'web.cls.new', token: SES, nom: d.get('nom'), fan: QK.f, ochiq: 1 }).then(r => { if (!r.ok) return toast(ERR[r.err] || 'Sinf ochilmadi.'); closeAll(); us7Load(1); }); return; }
+  if (F.stuNc != null) { api({ a: 'web.cls.new', token: SES, nom: d.get('nom'), fan: QK.f, ochiq: 1 }).then(r => { if (r.err === 'lim') { closeAll(); return vip7('cls'); } if (!r.ok) return toast(ERR[r.err] || 'Sinf ochilmadi.'); closeAll(); us7Load(1); }); return; }
   const k = d.get('k') || 'bc.test'; tapi(k, { aud: 'gr', gr: QK.c.slice(2), text: String(d.get('text')).trim() }).then(r => { if (!r.ok) return toast(ERR[r.err] || 'Yuborilmadi.'); if (k === 'bc.test') { f.querySelector('[value="bc.send"]').disabled = false; toast('Sinov xabari Telegramingizga bordi'); } else { closeAll(); toast('Guruhga yuborildi'); } }); });
 document.addEventListener('focusout', e => { const l = e.target.dataset?.stuNm != null && cur(); if (!l) return; const nm = e.target.textContent.trim().slice(0, 80) || 'Dars'; if (nm !== l.nm) { l.nm = nm; touch(l); redraw(); } });
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.dataset?.stuNm != null) { e.preventDefault(); e.target.blur(); } });

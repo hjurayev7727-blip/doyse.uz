@@ -137,7 +137,7 @@ export async function seeTgMember(chatId: number, u: TgUser, status: "member" | 
     if (!p || p.id === g.teacher_id) return;
     if (gone) {
       const { data: removed } = await admin.from("group_members").delete().eq("group_id", g.id).eq("user_id", p.id).select("user_id");
-      if (removed?.length) await notifyUser(g.teacher_id, `👋 <b>${esc(p.full_name)}</b> «${esc(g.name)}» Telegram guruhidan chiqdi — ilovadagi guruhdan ham chiqarildi.`);
+      if (removed?.length) await notifyUser(g.teacher_id, `👋 <b>${esc(p.full_name)}</b> «${esc(g.name)}» Telegram guruhidan chiqdi — ilovadagi guruhdan ham chiqarildi.`, undefined, [], "group");
       return;
     }
     // Ustoz/admin qo'lda chiqargan hisob (masalan, ustozning ikkinchi akkaunti) — qayta avtomatik qo'shilmaydi
@@ -191,7 +191,7 @@ export async function inviteMissing(g: CourseGroup): Promise<number> {
       chat_id: g.tg_chat_id, member_limit: 1, expire_date: Math.floor(Date.now() / 1000) + 3 * 86400, name: m.profiles.full_name.slice(0, 32),
     }).then((r) => r.invite_link).catch(() => null);
     if (!link) continue;
-    await notifyUser(m.user_id, `💬 <b>${esc(g.name)}</b> Telegram guruhiga qo‘shiling: kunlik post, 21:00 jonli quiz va reyting shu yerda.\n\nHavola faqat siz uchun, 3 kun amal qiladi.`, undefined, [[{ text: "➕ Guruhga qo‘shilish", url: link }]]);
+    await notifyUser(m.user_id, `💬 <b>${esc(g.name)}</b> Telegram guruhiga qo‘shiling: kunlik post, 21:00 jonli quiz va reyting shu yerda.\n\nHavola faqat siz uchun, 3 kun amal qiladi.`, undefined, [[{ text: "➕ Guruhga qo‘shilish", url: link }]], "group");
     sent++;
   }
   return sent;
@@ -443,12 +443,12 @@ export async function debtReminders(g: CourseGroup): Promise<void> {
   for (const r of rows) {
     const late = now - Date.parse(r.due_at);
     if (late >= 2 * 86400_000 && (await once(`debt2:${r.user_id}:${r.assignment_id}`))) {
-      await notifyUser(r.user_id, `⚠️ <b>Qarz 2 kundan beri yopilmagan</b>\n\n• ${esc(r.title)}\n\nHali ham topshirsa bo‘ladi — ball 50% yoziladi.`, { text: "📚 Qarzni yopish", path: "/app/dars" });
+      await notifyUser(r.user_id, `⚠️ <b>Qarz 2 kundan beri yopilmagan</b>\n\n• ${esc(r.title)}\n\nHali ham topshirsa bo‘ladi — ball 50% yoziladi.`, { text: "📚 Qarzni yopish", path: "/app/dars" }, [], "group");
     }
     if (late >= 3 * 86400_000 && (await once(`debt3:${r.user_id}:${r.assignment_id}`))) toTeacher.set(r.full_name, [...(toTeacher.get(r.full_name) ?? []), r.title]);
   }
   if (toTeacher.size) {
-    await notifyUser(g.teacher_id, [`📋 <b>${esc(g.name)}: 3 kundan ortiq qarzlar</b>`, "", ...[...toTeacher].map(([n, t]) => `• <b>${esc(n)}</b> — ${t.length} ta: ${t.map(esc).join("; ")}`)].join("\n"), { text: "👥 Guruh nazorati", path: `/ustoz/natija?g=${g.id}` });
+    await notifyUser(g.teacher_id, [`📋 <b>${esc(g.name)}: 3 kundan ortiq qarzlar</b>`, "", ...[...toTeacher].map(([n, t]) => `• <b>${esc(n)}</b> — ${t.length} ta: ${t.map(esc).join("; ")}`)].join("\n"), { text: "👥 Guruh nazorati", path: `/ustoz/natija?g=${g.id}` }, [], "group");
   }
 }
 
@@ -637,7 +637,7 @@ export async function finishQuiz(g: CourseGroup, quizId: number): Promise<void> 
     const { data: ans } = await admin.from("group_quiz_answers").select("tg_user_id, group_quiz_polls!inner(quiz_id)").in("group_quiz_polls.quiz_id", (last ?? []).map((x) => x.id)).returns<{ tg_user_id: number }[]>();
     const seen = new Set((ans ?? []).map((x) => Number(x.tg_user_id)));
     const gone = absent.filter((p) => !seen.has(Number(p.telegram_id)));
-    if (gone.length && (await once(`quizabs3:${g.id}:${q.id}`))) await notifyUser(g.teacher_id, `🚨 <b>${esc(g.name)}</b>: ketma-ket 3 ta jonli quizga kelmaganlar — ${gone.map((p) => esc(cleanName(p.full_name))).join(", ")}.`);
+    if (gone.length && (await once(`quizabs3:${g.id}:${q.id}`))) await notifyUser(g.teacher_id, `🚨 <b>${esc(g.name)}</b>: ketma-ket 3 ta jonli quizga kelmaganlar — ${gone.map((p) => esc(cleanName(p.full_name))).join(", ")}.`, undefined, [], "group");
   }
   // Har ishtirokchiga shaxsan: baho, o'rin, xato qilgan hujjatlari va ertangi quizgacha vazifa
   const { data: profs } = await admin.from("profiles").select("id, telegram_id").in("telegram_id", ranking.map((r) => r.tgId));
@@ -657,7 +657,7 @@ export async function finishQuiz(g: CourseGroup, quizId: number): Promise<void> 
       ...(pct < 1 ? ["", "Ertangi quizgacha vazifa: xato savollarni ilovada ochib, izohini o‘qing va qayta yeching."] : []),
     ].join("\n");
     const uid = byTg.get(r.tgId);
-    if (uid) await notifyUser(uid, text, { text: "❌ Xatolarni ko‘rish", path: `/app/dars/quiz/${q.id}` });
+    if (uid) await notifyUser(uid, text, { text: "❌ Xatolarni ko‘rish", path: `/app/dars/quiz/${q.id}` }, [], "group");
   }
 }
 
@@ -673,7 +673,7 @@ async function quizCall(g: CourseGroup, day: string): Promise<void> {
   if (!(await once(`quizcall:${g.id}:${day}`))) return;
   const staff = await staffTg(g);
   const chat = `https://t.me/c/${String(g.tg_chat_id).replace(/^-100/, "")}`;
-  for (const s of await students(g, staff)) await notifyUser(s.user_id, pick(`${day}${g.id}`, QUIZ_CALL), undefined, [[{ text: "👥 Guruhga o‘tish", url: chat }]]).catch(() => {});
+  for (const s of await students(g, staff)) await notifyUser(s.user_id, pick(`${day}${g.id}`, QUIZ_CALL), undefined, [[{ text: "👥 Guruhga o‘tish", url: chat }]], "group").catch(() => {});
 }
 
 // ─────────────────────────── Juma reytingi ───────────────────────────
@@ -858,7 +858,7 @@ async function careTick(groups: CourseGroup[], now: ReturnType<typeof uzNow>, ou
     for (const g of care) {
       if (!(await once(`carewk18:${g.id}:${now.day}`))) continue;
       const { count } = await db().from("care_reviews").select("id", { count: "exact", head: true }).eq("group_id", g.id).eq("kind", "hafta").eq("status", "draft");
-      if (count) await notifyUser(g.teacher_id, `⏰ <b>${esc(g.name)}: ${count} ta haftalik hisobot hali yuborilmagan</b>\n\nO‘quvchilar kutyapti, ko‘rib chiqib yuboring.`, { text: "📊 Hisobotlar", path: `/ustoz/vazifa?g=${g.id}` });
+      if (count) await notifyUser(g.teacher_id, `⏰ <b>${esc(g.name)}: ${count} ta haftalik hisobot hali yuborilmagan</b>\n\nO‘quvchilar kutyapti, ko‘rib chiqib yuboring.`, { text: "📊 Hisobotlar", path: `/ustoz/vazifa?g=${g.id}` }, [], "group");
     }
   }
   // Juma 19:00 — «Ustozga savol» posti; shanba 12:00 — savollar ustozga; yakshanba 12:00 — javob berilmagan bo'lsa eslatma
@@ -892,7 +892,7 @@ export async function greetNewMember(chatId: number, u: TgUser): Promise<void> {
       text: `👋 <b>Xush kelibsiz, ${mention(u.id, cleanName(nameOf(u), u.username))}!</b>\n\nTanishtiruv guruh tepasida qadalgan postda. Bugungi dars va topshiriqlar pastdagi tugmada 👇`,
     });
     const { data: p } = await db().from("profiles").select("id").eq("telegram_id", u.id).maybeSingle<{ id: string }>();
-    if (p) await notifyUser(p.id, `👋 <b>${esc(cleanName(nameOf(u), u.username))}, «${esc(g.name)}» guruhiga xush kelibsiz!</b>\n\nKunlik tartib: 06:00 dars · 09:00 test · 14:00 vazifa · 20:00 hisob · 21:00 quiz.\nBoshlash uchun bugungi darsni oching 👇`, { text: "📖 Bugungi dars", path: "/app/dars" });
+    if (p) await notifyUser(p.id, `👋 <b>${esc(cleanName(nameOf(u), u.username))}, «${esc(g.name)}» guruhiga xush kelibsiz!</b>\n\nKunlik tartib: 06:00 dars · 09:00 test · 14:00 vazifa · 20:00 hisob · 21:00 quiz.\nBoshlash uchun bugungi darsni oching 👇`, { text: "📖 Bugungi dars", path: "/app/dars" }, [], "group");
   } catch (e) {
     console.error("greet", (e as Error).message);
   }

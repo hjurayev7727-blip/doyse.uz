@@ -57,10 +57,8 @@ function cl(c,i){var L=D.filter(c[2]),im=L.slice(0,3).map(function(g){return '<i
 var V={};
 function door(){return '<div class="door" style="margin-top:18px"><div class="tq" id="dq"></div><div><b>Telefonda davom eting</b><p>Shu profil, natija va seriya Telegram ilovada ham. QR ni skanerlang yoki bosing.</p><a class="pill sm" style="margin-top:10px" href="https://t.me/doyse_uz_bot/app">Telegramda ochish</a></div></div>'}
 setInterval(function(){var q=$('dq');if(q&&!q.firstChild&&window.QRCode)new QRCode(q,{text:'https://t.me/doyse_uz_bot/app',width:144,height:144,correctLevel:QRCode.CorrectLevel.M})},300);
-function feedItem(){var n=NAMES[Math.floor(Math.random()*NAMES.length)],g=D[Math.floor(Math.random()*D.length)],k=Math.random(),s=st(g);
- var t=k<.5?'<b>'+esc(n)+'</b> «'+esc(g.title)+'» '+T[g.type][0].toLowerCase()+'sida <em>'+(7+Math.floor(Math.random()*4))+'/10</em> oldi':k<.75?'<b>'+esc(n)+'</b> '+(5+Math.floor(Math.random()*30))+' kunlik seriyaga yetdi 🔥':k<.9?'<b>'+esc(n)+'</b> <em>Oltin</em> ligasiga chiqdi':'<b>'+esc(n)+'</b> «'+esc(g.title)+'» o‘yinini baholadi ★';
- return '<div class="fi">'+av(n)+'<div>'+t+'<small>hozirgina · '+esc(FANS[g.fan][0])+'</small></div></div>'}
-var feedT=null;function feedOn(){clearInterval(feedT);var f=$('feed');if(!f)return;f.innerHTML=[0,1,2,3,4,5].map(feedItem).join('');feedT=setInterval(function(){var f=$('feed');if(!f){clearInterval(feedT);return}f.insertAdjacentHTML('afterbegin',feedItem());if(f.children.length>8)f.lastChild.remove()},3800)}
+// 16.11 audit: soxta «jonli lenta» (tasodifiy ism va natija) o'chirildi — ijtimoiy isbot faqat serverdagi haqiqiy raqam bilan
+var feedT=null;function feedOn(){}
 function top(n,seed){return NAMES.slice().sort(function(a,b){return hs(a+seed)-hs(b+seed)}).slice(0,n).map(function(nm,i){return {n:nm,xp:Math.round(4200*Math.pow(.86,i)+hs(nm+seed)%90),g:['101','102','103','104','105'][hs(nm)%5]+'-guruh'}})}
 function trow(r,i){return '<div class="tr'+(r.me?' me':'')+'"><span class="n">'+(r.pos||i+1)+'</span>'+av(r.n)+'<div><b>'+esc(r.n)+'</b><small>'+esc(r.g)+'</small></div><em>'+fmt(r.xp)+' XP</em></div>'}
 
@@ -125,7 +123,6 @@ function route(){var h=location.hash.replace(/^#\/?/,'').split('/'),k=h[0]||'hom
  [].forEach.call(document.querySelectorAll('[data-nav]'),function(a){a.classList.toggle('on',a.dataset.nav==k||(k=='o'&&a.dataset.nav=='kashf')||(k=='yarat'&&false))});
  [].forEach.call(document.querySelectorAll('.bt a'),function(a){a.classList.toggle('on',a.dataset.nav==k)});
  $('vw').innerHTML=V[k](h);if(k=='home')feedOn();else clearInterval(feedT);if(!/^#\/(kashf|reyting|my|sinf)/.test(location.hash)||k=='o')scrollTo(0,0)}
-setInterval(function(){var o=$('onl');if(o)o.textContent=Math.max(21,+o.textContent+Math.round(Math.random()*4-2))},2600);
 function rerender(){shell();top2();route()}
 addEventListener('hashchange',function(){route()});
 $('q').addEventListener('input',function(){Q=this.value.trim().toLowerCase();kf.lim=24;if(!/^#\/kashf/.test(location.hash))location.hash='#/kashf';else route()});

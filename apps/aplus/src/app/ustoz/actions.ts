@@ -62,7 +62,7 @@ export async function createAssignment(form: FormData) {
   const { data: members } = await supabase.from("group_members").select("user_id").eq("group_id", input.data.group).returns<{ user_id: string }[]>();
   const due = input.data.due ? new Date(`${input.data.due}T12:00:00+05:00`).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" }) : null;
   const html = assignmentText({ title: input.data.title, topic: topic.title, count: input.data.count, due });
-  for (const m of members ?? []) await notifyUser(m.user_id, html, { text: "📝 Vazifani boshlash", path: "/app" });
+  for (const m of members ?? []) await notifyUser(m.user_id, html, { text: "📝 Vazifani boshlash", path: "/app" }, [], "group");
   revalidatePath("/ustoz", "layout");
 }
 
@@ -73,7 +73,7 @@ export async function sendGroupGuide(form: FormData) {
   const { data: g } = await supabase.from("groups").select("name, grants_premium").eq("id", groupId).maybeSingle<{ name: string; grants_premium: boolean }>();
   if (!g) redirect("/ustoz");
   const { data: members } = await supabase.from("group_members").select("user_id").eq("group_id", groupId).returns<{ user_id: string }[]>();
-  for (const m of members ?? []) await notifyUser(m.user_id, groupGuideText(g.name, g.grants_premium), { text: "📚 Platformani ochish", path: "/app" });
+  for (const m of members ?? []) await notifyUser(m.user_id, groupGuideText(g.name, g.grants_premium), { text: "📚 Platformani ochish", path: "/app" }, [], "group");
   redirect(`/ustoz/guruh?g=${groupId}&yuborildi=${members?.length ?? 0}`);
 }
 

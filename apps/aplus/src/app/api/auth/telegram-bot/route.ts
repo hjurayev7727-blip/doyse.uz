@@ -5,6 +5,7 @@ import { signInTelegramUser } from "@/lib/auth-telegram";
 import { BOT_LOGIN_COOKIE, BOT_LOGIN_TTL_SEC, botLoginLink, hashLoginToken, isLoginToken, newLoginToken } from "@/lib/bot-login";
 import { env } from "@/lib/env";
 import { safeNext } from "@/lib/redirect";
+import { clientIp, rateTake } from "@/lib/rate";
 import { isSameOrigin } from "@/lib/supabase/cookies";
 import { createSupabase, createSupabaseAdmin } from "@/lib/supabase/server";
 import type { TelegramUser } from "@/lib/telegram";
@@ -28,6 +29,8 @@ export async function POST(request: NextRequest) {
   const admin = createSupabaseAdmin();
 
   if (body.data.action === "start") {
+    // har «start» — bazada qator: IP bo'yicha daqiqasiga 10 ta
+    if (!(await rateTake(`botlogin:${clientIp(request)}`, 10))) return NextResponse.json({ ok: false, error: "rate" }, { status: 429 });
     const token = newLoginToken();
     const { error } = await admin.from("bot_logins").insert({ token_hash: hashLoginToken(token) });
     if (error) {

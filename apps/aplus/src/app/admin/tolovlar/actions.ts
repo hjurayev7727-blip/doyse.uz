@@ -59,5 +59,5 @@ Sabab: ${esc(reason)}`);
 /** To‘lovchiga bot orqali natijani bildiradi (bot bog‘lanmagan bo‘lsa — jim) */
 async function notifyPayer(paymentId: number, text: (p: { user_id: string }) => string | Promise<string>) {
   const { data: p } = await createSupabaseAdmin().from("payments").select("user_id").eq("id", paymentId).maybeSingle<{ user_id: string }>();
-  if (p) await notifyUser(p.user_id, await text(p), { text: "💎 Premium", path: "/app/premium" });
+  if (p) await notifyUser(p.user_id, await text(p), { text: "💎 Premium", path: "/app/premium" }, [], "pay");
 }

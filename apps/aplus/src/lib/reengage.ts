@@ -2,6 +2,7 @@ import "server-only";
 // v7 AI sotuvchi (44-poll: 7, 19, 31): sovigan talabalarga qaytarish xabari. Har kuni 11:00–11:19 (Toshkent), har daqiqada kichik partiya.
 // 1-kun — shablon, avtomatik. 3/7-kun — Sonnet qoralamasi support_leads ga (kind=reengage3/7) → operator /admin/lidlar da tasdiqlaydi
 // (bittalab yoki «Hammasini yuborish»). AI hech qachon o'zi yubormaydi (Jarvis qoidasi).
+import { capTake } from "@/lib/bot/cap";
 import { z } from "zod";
 import { parseStructured } from "@/lib/ai";
 import { aiClient, logUsage } from "@/lib/ai-server";
@@ -44,6 +45,7 @@ async function ctxOf(c: Cand, days: number): Promise<ReCtx> {
 const Draft = z.object({ draft: z.string().min(10).max(1100), summary: z.string().min(3).max(280) });
 
 async function day1(c: Cand) {
+  if (!(await capTake(c.telegram_id))) return false;
   if (!(await claim(`re1:${c.user_id}:${today()}`))) return false;
   const api = botApi();
   if (!api) return false;

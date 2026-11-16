@@ -29,7 +29,7 @@ import { simKey } from './names.mjs';
 import { whoAuth } from './premium.mjs';
 import { arenaOfW } from './arena.mjs';
 import { enqueue } from './outbox.mjs';
-import { addAct, capTake, msgOf, topicsOf, weekStart, tkHour, tkDow, quiet, HOUR, DAY } from './engage.mjs';
+import { addAct, capTake, msgOf, optOn, topicsOf, weekStart, tkHour, tkDow, quiet, HOUR, DAY } from './engage.mjs';
 
 export const HW_N = 10, HW_WRONG_MAX = 6, HW_PTS = 5, HW_DAYS = 7;
 export const MOCK_N = 20, MOCK_MIN = 25, NZ_WIN = 7;
@@ -42,7 +42,6 @@ const kvRange = async (S, pre) => (await S.db.prepare('SELECT k, v FROM kv WHERE
 const parse = v => { try { return JSON.parse(v); } catch { return null; } };
 const kvPut = (S, k, v) => { S.cache.set(k, v); return S.db.prepare('INSERT INTO kv (k, v) VALUES (?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v').bind(k, JSON.stringify(v)); };
 async function markOnce(S, k) { const r = await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind(k, String(now())).run(); return r.meta.changes > 0; }
-const optOn = (u, k) => { try { return JSON.parse(u.opt || '{}')[k] !== 0; } catch { return true; } };
 // Faqat lokal test (soxta Telegram 127.0.0.1 da): b.tt — server vaqtini almashtirish
 const tNow = (S, b) => (b && b.tt && /^http:\/\/127\.0\.0\.1[:/]/.test(S.env?.TG_API || '')) ? Number(b.tt) : now();
 const dayNum = d => Math.round(Date.parse(String(d).slice(0, 10) + 'T00:00:00Z') / DAY);
@@ -492,7 +491,7 @@ export async function learnHourly(S, force = null) {
         items.push(msgOf(u.tg, ltx(u.lang, 'goalOk', { n: first(u.name), d, g: g.n }))); ok++;
       } else {
         if (!optOn(u, 'rem') || (await S.get('lr_gln_' + wk + '_' + pk)) != null || !(await capTake(S, u.tg, 'norm')) || !(await markOnce(S, 'lr_gln_' + wk + '_' + pk))) continue;
-        items.push(msgOf(u.tg, ltx(u.lang, 'goalLow', { n: first(u.name), d, g: g.n, r: g.n - d }), { inline_keyboard: [[{ text: ltx(u.lang, 'goalBtn'), callback_data: 'qn' }, { text: '📝', web_app: { url: appUrl(env, '?hub=goal') } }]] })); low++;
+        items.push(msgOf(u.tg, ltx(u.lang, 'goalLow', { n: first(u.name), d, g: g.n, r: g.n - d }), { inline_keyboard: [[{ text: ltx(u.lang, 'goalBtn'), web_app: { url: appUrl(env, '?hub=goal') } }]] })); low++;
       }
     }
     out.goalOk = ok; out.goalLow = low;

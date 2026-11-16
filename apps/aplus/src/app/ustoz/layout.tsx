@@ -21,7 +21,7 @@ export default async function UstozLayout({ children }: { children: React.ReactN
         <Suspense><UstozSideNav /></Suspense>
       </aside>
       <div className="flex min-w-0 flex-1 flex-col">
-        <header className="sticky top-0 z-20 border-b border-line bg-card lg:hidden" style={{ borderTop: "4px solid #0f8f7e" }}>
+        <header className="lg-s sticky top-0 z-20 border-b border-line bg-card lg:hidden" style={{ borderTop: "4px solid #0f8f7e" }}>
           <div className="flex items-center justify-between px-4 py-2.5">
             <Logo href="/ustoz" tone="dark" />
             <ModeBadge mode="ustoz" />

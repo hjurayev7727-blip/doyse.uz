@@ -91,7 +91,7 @@ export async function welcomeCare(groupId: number, userId: string): Promise<void
       ...(bilim ? [[{ text: "▶️ Bilim darajasi testi", url: `https://t.me/${BOT()}?startapp=t_${bilim}` }]] : []),
       ...(weak.length ? [] : [[{ text: "🎯 Diagnostika", url: `https://t.me/${BOT()}?startapp=diagnostika` }]]),
     ];
-    await notifyUser(userId, text, { text: "📚 Dars bo‘limi", path: "/app/dars" }, rows);
+    await notifyUser(userId, text, { text: "📚 Dars bo‘limi", path: "/app/dars" }, rows, "group");
   } catch (e) {
     console.error("welcomeCare", (e as Error).message);
   }
@@ -143,7 +143,7 @@ export async function draftWritten(g: Group, staffUsers: Set<string>, limit = 1)
   }
   if (made) {
     const { count } = await admin.from("care_reviews").select("id", { count: "exact", head: true }).eq("group_id", g.id).eq("status", "draft");
-    await notifyUser(g.teacher_id, `✍️ <b>${esc(g.name)}: yozma javoblarga izoh qoralamasi tayyor</b>\n\nTasdiqingizni kutayotganlar: ${count ?? made} ta. Ko‘rib chiqing, kerak bo‘lsa tuzating va yuboring.`, { text: "✍️ Tekshirish", path: `/ustoz/vazifa?g=${g.id}` });
+    await notifyUser(g.teacher_id, `✍️ <b>${esc(g.name)}: yozma javoblarga izoh qoralamasi tayyor</b>\n\nTasdiqingizni kutayotganlar: ${count ?? made} ta. Ko‘rib chiqing, kerak bo‘lsa tuzating va yuboring.`, { text: "✍️ Tekshirish", path: `/ustoz/vazifa?g=${g.id}` }, [], "group");
   }
   return made;
 }
@@ -183,7 +183,7 @@ export async function draftWeekly(g: Group, day: string, students: { user_id: st
     const { error } = await admin.from("care_reviews").insert({ group_id: g.id, user_id: s.user_id, kind: "hafta", ref: from, title: `${first}, haftalik hisobotingiz`, draft });
     if (!error) made++;
   }
-  if (made) await notifyUser(g.teacher_id, `📊 <b>${esc(g.name)}: ${made} ta haftalik hisobot qoralamasi tayyor</b>\n\nO‘quvchilarga 18:00 da borishi kerak. Ko‘rib chiqing va yuboring (bittalab yoki hammasini).`, { text: "📊 Hisobotlar", path: `/ustoz/vazifa?g=${g.id}` });
+  if (made) await notifyUser(g.teacher_id, `📊 <b>${esc(g.name)}: ${made} ta haftalik hisobot qoralamasi tayyor</b>\n\nO‘quvchilarga 18:00 da borishi kerak. Ko‘rib chiqing va yuboring (bittalab yoki hammasini).`, { text: "📊 Hisobotlar", path: `/ustoz/vazifa?g=${g.id}` }, [], "group");
   return made;
 }
 
@@ -200,7 +200,7 @@ export async function sendCareReview(id: number, groupId: number, text: string |
   const icon = r.kind === "hafta" ? "📊" : "✍️";
   const weak = r.kind === "hafta" ? (await userWeak(r.user_id, new Date(Date.now() - 14 * 86400_000).toISOString())).weak : [];
   const plan = weak.length ? `\n\n${planLines(weak).join("\n")}` : "";
-  await notifyUser(r.user_id, `${icon} <b>${esc(r.title)}</b>\n\n${esc(body)}${plan}`, r.kind === "hafta" ? { text: "🎯 Mashq", path: "/app/mashq" } : { text: "📖 Javoblarim", path: "/app/dars" });
+  await notifyUser(r.user_id, `${icon} <b>${esc(r.title)}</b>\n\n${esc(body)}${plan}`, r.kind === "hafta" ? { text: "🎯 Mashq", path: "/app/mashq" } : { text: "📖 Javoblarim", path: "/app/dars" }, [], "group");
   return true;
 }
 
@@ -231,7 +231,7 @@ export async function questionsDigest(g: Group, reminder: boolean): Promise<numb
   const text = qs.length
     ? [`🎙 <b>${esc(g.name)}: ovozli javob uchun ${qs.length} ta savol</b>`, "", ...qs.map((q, i) => `${i + 1}. <b>${esc(q.name)}</b>: ${esc(q.body.slice(0, 300))}`), "", reminder ? "Bugun guruhga ovozli xabar tashlashni unutmang. Javob berib bo‘lgach panelda «Javob berildi»ni bosing." : "Hafta davomida vaqti kelganda guruhga bitta ovozli xabar tashlang."]
     : [`🎙 <b>${esc(g.name)}: bu hafta savol kelmadi</b>`, "", "Baribir haftalik ovozli xabar tashlab qo‘ying: hafta xulosasi, eng ko‘p uchragan xato, bitta maslahat."];
-  await notifyUser(g.teacher_id, text.join("\n"), { text: "✅ Panel", path: `/ustoz/vazifa?g=${g.id}` });
+  await notifyUser(g.teacher_id, text.join("\n"), { text: "✅ Panel", path: `/ustoz/vazifa?g=${g.id}` }, [], "group");
   return qs.length;
 }
 

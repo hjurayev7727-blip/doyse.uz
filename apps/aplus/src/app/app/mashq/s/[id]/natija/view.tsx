@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import { Alobek } from "@/components/v6/alobek";
 import { ShareLink } from "@/components/v8/client";
 import { startPractice, startReview, startSmart } from "../../../actions";
+import { Ico } from "@/components/ico";
 
 export type NatijaData = {
   firstName: string;
@@ -42,13 +43,13 @@ export function NatijaView({ d, children }: { d: NatijaData; children?: ReactNod
         {d.coins ? (
           <>
             <div className="v8-cfly" aria-hidden><span>🪙</span><span>🪙</span><span>🪙</span></div>
-            <div className="v8-chips"><span>🪙 +{d.coins} tanga</span><span>🎯 {d.pct}%</span></div>
+            <div className="v8-chips"><span><Ico e="🪙" /> +{d.coins} tanga</span><span><Ico e="🎯" /> {d.pct}%</span></div>
           </>
         ) : null}
         {d.lenta && d.lenta.length > 0 && (
           <>
             <div className="h2" style={{ marginTop: 0 }}>Savollar lentasi <small>bosing — izoh</small></div>
-            <div className="lenta">{d.lenta.map((v, i) => <a key={i} href={`#q${i + 1}`} className={v == null ? "nn" : v ? "ok" : "no"}>{i + 1}</a>)}</div>
+            <div className="lenta">{d.lenta.map((v, i) => <a key={i} href={`#q${i + 1}`} className={v == null ? "nn" : v ? "ok" : "no"} aria-label={`${i + 1}-savol: ${v == null ? "javobsiz" : v ? "to‘g‘ri" : "xato"}`}>{i + 1}{v == null ? "" : v ? "✓" : "✗"}</a>)}</div>
           </>
         )}
         {wrong > 0 ? (
@@ -60,12 +61,12 @@ export function NatijaView({ d, children }: { d: NatijaData; children?: ReactNod
         )}
         {d.mode === "daily" && <p className="sm" style={{ textAlign: "center", margin: 0 }}>Keyingi kunlik test ertaga ochiladi.</p>}
         <div className="two">
-          <ShareLink className="pbtn wh sm2" url={`https://t.me/${process.env.NEXT_PUBLIC_TELEGRAM_BOT_USERNAME ?? "aplushuquq_bot"}`} text={`A+ Huquq: ${d.title} — ${d.correct}/${d.total} (${d.pct}%). Sen ham sinab ko‘r!`} label="📤 Ulashish" />
-          <Link href="/app" className="pbtn wh sm2">Bosh sahifa</Link>
+          <ShareLink className="pbtn wh lg-b sm2" url={`https://t.me/${process.env.NEXT_PUBLIC_TELEGRAM_BOT_USERNAME ?? "aplushuquq_bot"}?startapp`} text={`DOYSE · A+: ${d.title} — ${d.correct}/${d.total} (${d.pct}%). Sen ham sinab ko‘r!`} label="📤 Ulashish" />
+          <Link href="/app" className="pbtn wh lg-b sm2">Bosh sahifa</Link>
         </div>
         {d.topics.length > 0 && (
           <div className="cd">
-            <b style={{ fontFamily: "var(--p-fd)", fontSize: 16 }}>Mavzular bo‘yicha</b>
+            <b className="fd" style={{ fontSize: 16 }}>Mavzular bo‘yicha</b>
             {d.topics.map((t) => {
               const p = Math.round((t.ok / Math.max(1, t.n)) * 100);
               return (
@@ -77,7 +78,7 @@ export function NatijaView({ d, children }: { d: NatijaData; children?: ReactNod
             })}
           </div>
         )}
-        {wrong > 0 && <div className="lk"><span aria-hidden>🔁</span><span><b>Keyingi qadam</b>{wrong} ta xato savol «Xatolar ustida»ga qo‘shildi</span></div>}
+        {wrong > 0 && <div className="lk"><span aria-hidden><Ico e="🔁" /></span><span><b>Keyingi qadam</b>{wrong} ta xato savol «Xatolar ustida»ga qo‘shildi</span></div>}
       </div>
       {children}
     </div>

@@ -2,6 +2,7 @@
 // bloklaganlarni belgilab, 429 da kutib qayta urinadi.
 import { BotApiError, type BotApi, type SendOptions } from "@/lib/bot/api";
 import { withFooter } from "@/lib/channel";
+import { capTake, type MsgKind } from "@/lib/bot/cap";
 
 export type Recipient = { telegram_id: number };
 export type BroadcastResult = { sent: number; blocked: number[]; failed: number };
@@ -13,10 +14,12 @@ export async function broadcast<R extends Recipient>(
   recipients: R[],
   build: (r: R) => { html: string; opts?: SendOptions },
   sleep: (ms: number) => Promise<void> = (ms) => new Promise((res) => setTimeout(res, ms)),
+  kind: MsgKind = "info",
 ): Promise<BroadcastResult> {
   const out: BroadcastResult = { sent: 0, blocked: [], failed: 0 };
   for (let i = 0; i < recipients.length; i++) {
     const r = recipients[i];
+    if (!(await capTake(r.telegram_id, kind))) continue;   // kunlik me'yor / jim soat (cap.ts)
     const { html, opts } = build(r);
     for (let attempt = 0; attempt < 2; attempt++) {
       try {

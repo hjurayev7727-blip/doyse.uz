@@ -37,7 +37,7 @@ export function AiPanel({ attemptId, questionId, canRegrade, premium, enabled, o
           <button
             type="button"
             disabled={pending}
-            className="btn-ghost px-3! py-2! text-sm!"
+            className="btn-ghost lg-b px-3! py-2! text-sm!"
             onClick={() =>
               start(async () => {
                 const r = await askAiRegrade(attemptId, questionId);
@@ -52,7 +52,7 @@ export function AiPanel({ attemptId, questionId, canRegrade, premium, enabled, o
           </button>
         )}
         {!asking && !answer && (
-          <button type="button" className="btn-ghost px-3! py-2! text-sm!" onClick={() => setAsking(true)}>
+          <button type="button" className="btn-ghost lg-b px-3! py-2! text-sm!" onClick={() => setAsking(true)}>
             AI&apos;dan so&apos;rash
           </button>
         )}
@@ -89,7 +89,7 @@ export function AiPanel({ attemptId, questionId, canRegrade, premium, enabled, o
       )}
 
       {answer && (
-        <div role="status" className={`whitespace-pre-line rounded-xl border-l-4 px-4 py-3 text-[15px] leading-relaxed ${answer.ok ? "border-cyan bg-card" : "border-no bg-no-soft text-no"}`}>
+        <div role="status" className={`whitespace-pre-line rounded-xl border-l-4 px-4 py-3 text-[.9375rem] leading-relaxed ${answer.ok ? "border-cyan bg-card" : "border-no bg-no-soft text-no"}`}>
           {answer.ok && <p className="mb-1 text-xs font-bold uppercase tracking-wider text-cyan-2">Ustoz izohi</p>}
           {answer.text}
         </div>

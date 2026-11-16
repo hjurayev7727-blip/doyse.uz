@@ -1,4 +1,5 @@
 "use client";
+import { useConfirm } from "@/components/confirm";
 import { MoreHorizontal, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
@@ -19,7 +20,7 @@ export function Sheet({ open, onClose, title, children }: { open: boolean; onClo
         className="max-h-[88dvh] w-full overflow-y-auto rounded-t-[24px] bg-bg p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] shadow-2xl sm:max-w-lg sm:rounded-[24px]">
         <div className="mx-auto mb-3 h-1.5 w-10 rounded-full bg-line sm:hidden" aria-hidden />
         <div className="mb-3 flex items-center justify-between gap-2">
-          <b className="text-[17px]">{title}</b>
+          <b className="text-[1.0625rem]">{title}</b>
           <button type="button" onClick={onClose} aria-label="Yopish" className="grid h-8 w-8 place-items-center rounded-full bg-card"><X size={16} aria-hidden /></button>
         </div>
         {children}
@@ -52,6 +53,7 @@ export function RowMenu({ items, label = "Amallar" }: { items: MenuItem[]; label
   const [open, setOpen] = useState(false);
   const [sheet, setSheet] = useState<{ title: string; body: ReactNode } | null>(null);
   const [copied, setCopied] = useState(false);
+  const cf = useConfirm();
   const box = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!open) return;
@@ -63,6 +65,7 @@ export function RowMenu({ items, label = "Amallar" }: { items: MenuItem[]; label
 
   return (
     <div ref={box} className="relative shrink-0">
+      {cf.node}
       <button type="button" onClick={(e) => { e.preventDefault(); e.stopPropagation(); setOpen(!open); }} aria-label={label} aria-expanded={open}
         className="grid h-9 w-9 place-items-center rounded-xl text-mute hover:bg-bg"><MoreHorizontal size={19} aria-hidden /></button>
       {open && (
@@ -76,7 +79,7 @@ export function RowMenu({ items, label = "Amallar" }: { items: MenuItem[]; label
               </button>
             );
             return (
-              <form key={it.label} action={it.action} onSubmit={(e) => { if (it.confirm && !window.confirm(it.confirm)) e.preventDefault(); else setOpen(false); }}>
+              <form key={it.label} action={it.action} onSubmit={(e) => { if (it.confirm) cf.guard({ text: it.confirm, yes: it.label, danger: it.danger })(e); if (!e.defaultPrevented) setOpen(false); }}>
                 {Object.entries(it.fields).map(([k, v]) => <input key={k} type="hidden" name={k} value={v} />)}
                 <button className={`${row} ${it.danger ? "text-no" : ""}`}>{it.label}</button>
               </form>

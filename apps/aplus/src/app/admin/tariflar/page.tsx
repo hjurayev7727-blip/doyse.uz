@@ -33,18 +33,18 @@ export default async function Tariffs() {
           {list.map((p, i) => (
             <li key={p.code} className={`flex items-center gap-2 px-4 py-3 ${p.is_active ? "" : "opacity-60"}`}>
               <span className="min-w-0 flex-1">
-                <b className="block text-[15px]">{p.title} <small className="font-mono text-mute">{p.code}</small></b>
+                <b className="block text-[.9375rem]">{p.title} <small className="font-mono text-mute">{p.code}</small></b>
                 <small className="text-mute">
                   {formatUzs(p.price_uzs)}{p.list_price_uzs ? ` (asosiy ${formatUzs(p.list_price_uzs)})` : ""} · {p.ends_on ? `${new Date(p.ends_on).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent" })} gacha` : `${p.months} oy`}
                 </small>
               </span>
-              <span className={`shrink-0 rounded-full px-2 py-0.5 text-[11px] font-extrabold ${p.is_active ? "bg-ok-soft text-ok" : "bg-bg text-mute"}`}>{p.is_active ? "Sotuvda" : "Yashirin"}</span>
+              <span className={`shrink-0 rounded-full px-2 py-0.5 text-[.75rem] font-extrabold ${p.is_active ? "bg-ok-soft text-ok" : "bg-bg text-mute"}`}>{p.is_active ? "Sotuvda" : "Yashirin"}</span>
               <RowMenu label={`${p.title}: amallar`} items={[
                 { label: "Tahrirlash", title: `${p.title} — tahrirlash`, sheet: <PlanForm plan={p} /> },
                 ...(i > 0 ? [{ label: "Yuqoriga", action: movePlan, fields: { code: p.code, dir: "up" } }] : []),
                 ...(i < list.length - 1 ? [{ label: "Pastga", action: movePlan, fields: { code: p.code, dir: "down" } }] : []),
                 p.is_active ? { label: "Yashirish", action: togglePlan, fields: { code: p.code, on: "0" } } : { label: "Sotuvga qaytarish", action: togglePlan, fields: { code: p.code, on: "1" } },
-                { label: "O‘chirish", action: deletePlan, fields: { code: p.code }, confirm: "Tarif o‘chiriladi (to‘lovlarda ishlatilgan bo‘lsa — yashiriladi). Rostdan ham?", danger: true },
+                { label: "O‘chirish", action: deletePlan, fields: { code: p.code }, confirm: "Tarif o‘chirilsinmi? To‘lovlarda ishlatilgan bo‘lsa — yashiriladi.", danger: true },
               ]} />
             </li>
           ))}

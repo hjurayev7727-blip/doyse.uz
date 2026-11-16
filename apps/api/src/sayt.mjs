@@ -8,7 +8,7 @@ import { FAN_DEF, enrollments, useEnroll, webJoin, fanList } from './fan.mjs';
 import { getUser, learner } from './tg.mjs';
 import { memByTg } from './mem.mjs';
 import { addAct } from './engage.mjs';
-import { now } from './util.mjs';
+import { now, sha, kvUpdate } from './util.mjs';
 import { onPlay, ugPremium, premiumOwn } from './sayt3.mjs';
 import { extPrem } from './premium.mjs';   // 14.11 kirish qoidasi: web.fans da VIP holati (sayt «harakat» yordamchisi uchun)
 import { rl } from './sayt4.mjs';
@@ -76,13 +76,16 @@ export function oyinGet(id, n = 10) {   // n — viktorinadagi savollar soni (jo
 }
 
 /* ---------- kirish ---------- */
+// 16.11 audit: sessiya bazada tokenning xeshi bilan (ws_<sha256>) — baza nusxasi sizsa ham sessiyani o'g'irlab bo'lmaydi.
+// Eski ochiq kalitlar (ws_<token>, 30 kunda o'zi tugaydi) hamon o'qiladi.
+const wsKey = async tok => 'ws_' + (await sha('ws:' + tok));
 export async function session(S, tg, name) {
-  const tok = rnd(32); await S.set('ws_' + tok, { tg, name: String(name || '').slice(0, 60), exp: now() + 30 * DAY });
+  const tok = rnd(32); await S.set(await wsKey(tok), { tg, name: String(name || '').slice(0, 60), exp: now() + 30 * DAY });
   return { ok: 1, token: tok, name: String(name || '').slice(0, 60) };
 }
 export async function who(S, tok) {
   if (!/^[a-z0-9]{32}$/.test(String(tok || ''))) return null;
-  const s = await S.get('ws_' + tok); return s && s.exp > now() ? s : null;
+  const s = (await S.get(await wsKey(tok))) || (await S.get('ws_' + tok)); return s && s.exp > now() ? s : null;
 }
 // sayt (token) yoki Mini App (stok) — ikkalasi bitta Telegram akkauntiga (tg) olib boradi: kunlik limit va natija umumiy
 export async function webWho(S, b) {
@@ -177,14 +180,15 @@ export const PUBLIC_SAYT = {
     } catch (e) { return { err: 'aplus' }; }
   },
   async 'web.me'(S, b) { const s = await who(S, b.token); if (!s) return { err: 'auth' }; return { ok: 1, name: s.name, res: (await S.get('wr_' + s.tg)) || [], best: (await S.get('wb_' + s.tg)) || {} }; },
-  async 'web.logout'(S, b) { if (await who(S, b.token)) await S.del('ws_' + b.token); return { ok: 1 }; },
+  async 'web.logout'(S, b) { if (await who(S, b.token)) { await S.del(await wsKey(b.token)); await S.del('ws_' + b.token); } return { ok: 1 }; },
   // natija: profil tarixiga va (fanga yozilgan bo'lsa) shu fandagi kunlik faollikka — seriya shu orqali o'sadi
   async 'web.result'(S, b) {
     const s = await webWho(S, b); if (!s) return { err: 'auth' };
     const g = oyinList().find(x => x.id === b.id) || virtGame(String(b.id || ''), String(b.fan || '')); if (!g) return { err: 'id' };
     if (!(await rl(S, 'wres:' + s.tg, 200, 3600))) return { err: 'slow' };   // xavfsizlik: lenta/TOP ni to'ldirib yuborish cheklovi
     const n = Math.max(1, Math.min(Number(b.n) || 0, g.max || 12)), ok = Math.max(0, Math.min(Number(b.ok) || 0, n));
-    const L = (await S.get('wr_' + s.tg)) || []; L.unshift({ id: g.id, title: g.title, type: g.type, fan: g.fan, n, ok, t: now() }); await S.set('wr_' + s.tg, L.slice(0, 30));
+    const x = { id: g.id, title: g.title, type: g.type, fan: g.fan, n, ok, t: now() };
+    await kvUpdate(S, 'wr_' + s.tg, [], L => [x, ...(Array.isArray(L) ? L : [])].slice(0, 30));   // 16.11 audit: parallel natijalar yo'qolmaydi
     const m = await memByTg(S, s.tg, g.fan); if (m) await addAct(S, m.pk, n, ok);
     if (g.max) return { ok: 1, act: m ? 1 : 0 };   // katalogdan tashqari: lenta va mavzu progressiga kirmaydi
     await bestSet(S, s.tg, g.id, n, ok);

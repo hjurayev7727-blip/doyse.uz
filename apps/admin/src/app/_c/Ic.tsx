@@ -21,8 +21,12 @@ const P: Record<string, string> = {
   key: "M15 4a5 5 0 1 0 3.9 8.1L21 12v-2h-2V8h-2.6A5 5 0 0 0 15 4ZM3 21l7.5-7.5M6 18l2 2",
   group: "M4 6h7v5H4zM13 6h7v5h-7zM4 14h7v5H4zM13 14h7v5h-7z",
   swap: "M4 8h14l-3-3M20 16H6l3 3",
+  x: "M6 6l12 12M18 6 6 18",
+  search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14ZM20 20l-4-4",
 };
 export type IcName = keyof typeof P;
 export const Ic = ({ n, c = "", lg }: { n: string; c?: "" | "k" | "r" | "w"; lg?: boolean }) => (
   <span className={`ic ${c}${lg ? " lg" : ""}`} aria-hidden="true"><svg viewBox="0 0 24 24"><path d={P[n] ?? P.more} /></svg></span>
 );
+// Plitkasiz chiziqli belgi (tugma ichida, qidiruv maydonida) — emoji/belgi o'rniga
+export const Svg = ({ n }: { n: IcName }) => <svg className="i" viewBox="0 0 24 24" aria-hidden="true"><path d={P[n]} /></svg>;

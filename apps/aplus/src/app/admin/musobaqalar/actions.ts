@@ -111,7 +111,7 @@ export async function giftWinners(form: FormData) {
   const { data: w } = await admin.from("contest_entries").select("user_id").eq("contest_id", id).eq("rank", 1).returns<{ user_id: string }[]>();
   for (const x of w ?? []) {
     await admin.rpc("add_premium_days", { p_user: x.user_id, p_days: days, p_source: "prize" });
-    await notifyUser(x.user_id, `🏆 <b>«${esc(c?.title ?? "Musobaqa")}» g‘olibi — tabriklaymiz!</b>\n\n🎁 Sovrin: <b>+${days} kun Premium</b> hisobingizga qo‘shildi.`, { text: "💎 Premium", path: "/app/premium" });
+    await notifyUser(x.user_id, `🏆 <b>«${esc(c?.title ?? "Musobaqa")}» g‘olibi — tabriklaymiz!</b>\n\n🎁 Sovrin: <b>+${days} kun Premium</b> hisobingizga qo‘shildi.`, { text: "💎 Premium", path: "/app/premium" }, [], "pay");
   }
   await logAdmin(userId, "contest_prize", id, { days, sent: w?.length ?? 0 });
   revalidatePath("/admin/musobaqalar");

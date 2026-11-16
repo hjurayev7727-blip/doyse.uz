@@ -1,4 +1,4 @@
-// DOYSE SW v13 (30.10: /od/ chetlab o'tiladi) · v12 (10.10) — versiyali fayllar (?v=) keshdan birinchi (o'zgarmas), qolganlari network-first (3 s kutish), oflaynda keshdan.
+// DOYSE SW v14 (16.11: hashli platforma.<hash>.js|css — keshdan birinchi) · v13 (30.10: /od/ chetlab o'tiladi) · v12 (10.10) — versiyali fayllar (?v=) keshdan birinchi (o'zgarmas), qolganlari network-first (3 s kutish), oflaynda keshdan.
 // v9: sahifa uchun 4 s tarmoq kutish (sekin Wi-Fi da keshdan tez ochiladi), ?room=... manzillari
 //     bitta kalitga keltiriladi (kesh cheksiz o'smaydi), API va WebSocket'ga tegilmaydi.
 const C = 'doyse-v11';   // tezlik-v6: eski keshlar activate da o'chiriladi
@@ -32,7 +32,8 @@ self.addEventListener('fetch', e => {
 
   e.respondWith((async () => {
     const key = keyOf(req, u), nav = req.mode === 'navigate';
-    if (!nav && u.searchParams.has('v')) { const hit = await caches.match(key); if (hit) return hit; }   // ?v= — fayl o'zgarsa versiya oshadi
+    const fixed = u.searchParams.has('v') || /\/platforma\.[0-9a-f]{10}\.(js|css)$/.test(u.pathname);   // 16.11: nomida tarkib hashi — o'zgarmas
+    if (!nav && fixed) { const hit = await caches.match(key); if (hit) return hit; }   // ?v= — fayl o'zgarsa versiya oshadi
     const net = fetch(req).then(async r => {
       if (r.redirected) { const body = await r.blob(); r = new Response(body, { status: r.status, statusText: r.statusText, headers: r.headers }); }
       if (r.ok && (r.type === 'basic' || r.type === 'default')) { const cp = r.clone(); caches.open(C).then(async c => { await c.put(key, cp);

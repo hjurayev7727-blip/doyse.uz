@@ -1,4 +1,5 @@
 import { track } from "@/lib/analytics";
+import { FREE_DAILY_LIMIT } from "@/lib/practice";
 import { NextResponse, type NextRequest } from "next/server";
 import { BotApiError, esc } from "@/lib/bot/api";
 import { broadcast } from "@/lib/bot/broadcast";
@@ -85,7 +86,7 @@ export async function GET(request: NextRequest) {
     const name = esc(t.full_name.split(" ")[0] || "do‘st");
     const html = t.kind === "1d"
       ? `${name}, bepul Premium sinovingiz <b>ertaga tugaydi</b> ⏳\n\nBugun ulgurib qoling: sinov variantlari, javob va izohlar. Davom ettirish uchun Premium’ni oling.`
-      : `${name}, 3 kunlik bepul sinov tugadi. Hisobingiz bepul tarifga o‘tdi — kunlik test va kuniga 10 ta mashq savoli ochiq qoladi.\n\nTo‘liq tayyorgarlik uchun Premium’ni oling 👇`;
+      : `${name}, 3 kunlik bepul sinov tugadi. Hisobingiz bepul tarifga o‘tdi — kunlik test va kuniga ${FREE_DAILY_LIMIT} ta mashq savoli ochiq qoladi.\n\nTo‘liq tayyorgarlik uchun Premium’ni oling 👇`;
     const { data: progress } = await admin.rpc("trial_progress", { p_user: t.user_id });
     let offer = offerLine;
     if (t.kind === "end" && trialOffers?.length) {

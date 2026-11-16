@@ -1,4 +1,4 @@
-/* DOYSE Liquid Glass (15.11, 10-poll). Material — glass.js elementlarga lg-* klass qo'yadi; bu fayl ularni chizadi.
+/* DOYSE Liquid Glass (15.11, 10-poll). Material — lg-* klassi SHABLONDA aniq beriladi (16.11: glass.js skaneri yo'q); bu fayl ularni chizadi.
    Klasslar: lg-s — panel/menyu/oyna, lg-b — tugma/chip, lg-c — karta, lg-in — shisha ichidagi element (backdrop yo'q),
    lg-solid — to'q/yorqin to'ldirilgan (matn o'qilishi uchun zichroq), lg-clear — sahifa fonidagi o'ram (shaffof), lg-stage — o'yin/pleyer sahnasi.
    html holatlari (iOS 27, docs/IOS27-TIZIM.md): lg-on, lg-lens (Chromium: haqiqiy linza), lg-lite (kuchsiz qurilma), data-lgt=aniq|std|tint (shaffoflik). Kontent kartalari shishasiz.
@@ -57,7 +57,7 @@ html.lg-lite .lg-s,html.lg-lite .lg-b,html.lg-lite .lg-c{--lg-bf:blur(var(--lg-b
 
 /* Profil: shaffoflik 3 darajasi (iOS 27 slayderi o'rniga) — segmentli tanlov */
 .lg-tg{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:12px 16px;border-radius:18px;font:inherit;color:inherit;background:var(--c-surface,#fff);box-shadow:0 0 0 1px var(--c-line,rgba(0,0,0,.08));width:100%;text-align:left}
-.lg-tg small{display:block;color:var(--c-muted,#3A3A38);font-size:12px;margin-top:2px}
+.lg-tg small{display:block;color:var(--c-muted,#3A3A38);font-size:.75rem;margin-top:2px}
 .lg-tg>div{display:flex;gap:2px;padding:2px;border-radius:999px;background:rgba(118,118,128,.14)}
-.lg-tg button{border:0;font:600 13px/1 inherit;color:var(--c-text,#111);background:transparent;padding:8px 14px;border-radius:999px;cursor:pointer}
+.lg-tg button{border:0;font:600 .8125rem/1 inherit;color:var(--c-text,#111);background:transparent;padding:8px 14px;border-radius:999px;cursor:pointer}
 .lg-tg button[aria-checked=true]{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.14),0 0 0 .5px rgba(0,0,0,.08)}

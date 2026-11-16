@@ -1,4 +1,5 @@
 import { track } from "@/lib/analytics";
+import { capTake } from "@/lib/bot/cap";
 import "server-only";
 // Tugallanmagan to'lov (1 soat / 24 soat + QAYT10) va «chegirmaga 3 soat qoldi» eslatmalari. 09.10 qarori; SQL — migratsiya 090.
 // /api/cron/tick har daqiqada chaqiradi (har 5 daqiqada ishlaydi). Hech qachon xato tashlamaydi.
@@ -50,6 +51,7 @@ export async function sendPaymentNudges(now = new Date()): Promise<number> {
     const payme = await paymeActive().catch(() => false);
     let sent = 0;
     for (const r of (data ?? []) as (NudgeRow & { user_id: string; telegram_id: number; ref: string })[]) {
+      if (!(await capTake(Number(r.telegram_id)))) continue;   // kunlik me'yor — keyingi safar (claim'dan oldin: qadam yo'qolmasin)
       const { data: claim } = await admin.rpc("claim_pay_nudge", { p_user: r.user_id, p_step: r.step });
       const c = claim as NudgeClaim | null;
       if (!c?.ok) continue;
@@ -73,6 +75,7 @@ export async function sendDiscountEndingReminders(now = new Date()): Promise<num
     const payme = await paymeActive().catch(() => false);
     let sent = 0;
     for (const r of (data ?? []) as (EndingRow & { user_id: string; telegram_id: number })[]) {
+      if (!(await capTake(Number(r.telegram_id)))) continue;
       const { data: ok } = await admin.rpc("claim_discount_reminder", { p_user: r.user_id });
       if (!ok) continue;
       const m = discountEndingText(r, now, payme);

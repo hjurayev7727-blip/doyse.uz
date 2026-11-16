@@ -1,4 +1,5 @@
 import "server-only";
+import { capTake } from "@/lib/bot/cap";
 import { esc } from "@/lib/bot/api";
 import { openApp } from "@/lib/bot/handler";
 import { botApi } from "@/lib/bot/server";
@@ -28,6 +29,7 @@ export async function remindUnfinishedDiagnostics(): Promise<number> {
     const total = a.question_ids.length || 12;
     const left = Math.max(1, total - (count ?? 0));
     const name = esc(a.profiles.full_name.split(" ")[0] || "do‘st");
+    if (!(await capTake(Number(a.profiles.telegram_id)))) continue;
     await admin.from("profiles").update({ diag_reminded_at: new Date().toISOString() }).eq("id", a.user_id);
     await api.sendMessage(Number(a.profiles.telegram_id),
       `📊 ${name}, diagnostikangiz yarim yo‘lda qoldi — yana <b>${left} ta savol</b> (~${Math.max(1, Math.round(left * 0.5))} daqiqa).\n\nJavoblaringiz saqlangan. Tugatsangiz: zaif mavzularingiz va imtihongacha shaxsiy reja.`,
@@ -57,6 +59,7 @@ export async function remindNoDiagnostic(): Promise<number> {
   for (const p of data ?? []) {
     const { count } = await admin.from("attempts").select("*", { count: "exact", head: true }).eq("user_id", p.id).eq("label", "diagnostic");
     if (count) continue;   // boshlagan — remindUnfinishedDiagnostics o'zi eslatadi
+    if (!(await capTake(Number(p.telegram_id)))) continue;
     const { data: upd } = await admin.from("profiles").update({ diag_reminded_at: new Date().toISOString() }).eq("id", p.id).is("diag_reminded_at", null).select("id");
     if (!upd?.length) continue;
     const name = esc((p.full_name || "").split(" ")[0] || "do‘st");

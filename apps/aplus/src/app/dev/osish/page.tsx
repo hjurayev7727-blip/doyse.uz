@@ -41,7 +41,7 @@ export default async function DevOsish({ searchParams }: { searchParams: Promise
       <main className="mx-auto max-w-3xl space-y-6 p-4">
         <h2 className="text-lg font-bold">1) Diagnostika natijasi — avto-sinov + taklif</h2>
         <section className="rounded-[20px] border border-gold/60 bg-gold-soft p-4">
-          <p className="font-extrabold text-navy dark:text-ink">🎁 Sizga 3 kun Premium ochildi</p>
+          <p className="font-extrabold text-navy ">🎁 Sizga 3 kun Premium ochildi</p>
           <p className="mt-1 text-sm text-mute">Zaif mavzularingiz aniqlandi. 3 kun davomida cheksiz aqlli mashq, barcha 10 variant va blits — bepul.</p>
           <Link href="/app/mashq" className="btn-gold mt-3 w-full">Aqlli mashqni boshlash</Link>
         </section>

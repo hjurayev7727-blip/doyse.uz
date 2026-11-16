@@ -90,7 +90,7 @@ async function Server() {
         cols={[{ k: "t", t: "Vaqt", v: (r) => `${kun(Number(r.t))} ${soat(Number(r.t))}` }, { k: "w", t: "Qayerda" }, { k: "m", t: "Xabar", v: (r) => s(r.m).slice(0, 200) }]} />
       <SaytStats />
       <ListCard title="Eski jurnal (bot va ustozlar amallari)" side="doyse" a="al.list" limit={60} empty="Jurnal bo'sh."
-        cols={[{ k: "t", t: "Vaqt", v: (r) => `${kun(Number(r.t))} ${soat(Number(r.t))}` }, { k: "who", t: "Kim" }, { k: "a", t: "Amal" }, { k: "d", t: "Tafsilot" }, { k: "ok", t: "Natija", v: (r) => (r.ok ? "✓" : "xato") }]} />
+        cols={[{ k: "t", t: "Vaqt", v: (r) => `${kun(Number(r.t))} ${soat(Number(r.t))}` }, { k: "who", t: "Kim" }, { k: "a", t: "Amal" }, { k: "d", t: "Tafsilot" }, { k: "ok", t: "Natija", v: (r) => (r.ok ? "bajarildi" : "xato") }]} />
     </>
   );
 }

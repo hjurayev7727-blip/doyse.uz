@@ -3,12 +3,13 @@
    footer — bir qator, cookie rozilik paneli. Oldingi qatlamlar o'zgarmaydi; bu fayl oxirida turadi. ---------- */
 
 /* ---------- 1. HEADER: 4 rol = 4 bo'lim ---------- */
-const RL4=[['abt','Sertifikat','#/abituriyent'],['tal','Fanlar','#/talaba'],['eks','Kurslar','#/ekspert'],['ust','Studiya','#/ustoz']];   // 14.11: bo'lim nomlari — «kim» emas, «nima»; manzillar o'zgarmaydi
+// 16.11 audit: nav lug'ati — Mini App v6 nomlariga yaqin (Mashq, Dars); tayyorlov — «A+» (tekshiruv sahifasi — «Guvohnoma»). Manzillar o'zgarmaydi
+const RL4=[['tal','Mashq','#/talaba'],['abt','A+','#/abituriyent'],['ust','Dars','#/ustoz'],['eks','Kurslar','#/ekspert']];   // 14.11: bo'lim nomlari — «kim» emas, «nima»; manzillar o'zgarmaydi
 // qaysi sahifa qaysi rolga tegishli — tepada o'sha shisha yonib turadi
 const RLMAP4={abituriyent:'abt',aplus:'abt',talaba:'tal',doyse:'tal',kashf:'tal',kazus:'tal',video:'tal',konspekt:'tal',sim:'tal',yozma:'tal',darslar:'tal',o:'tal',
  ustoz:'ust',sinf:'ust',creator:'ust',yarat:'ust',metodika:'ust',pult:'ust',ekspert:'eks',kurs:'eks',akademiya:'eks'};
 const rlNow4=()=>RLMAP4[location.hash.replace(/^#\/?/,'').split('/')[0]]||'';
-const nav4=()=>{const c=rlNow4(),h=/^#?\/?$/.test(location.hash);return `<a class="rb4${h?' cur4':''}" href="#/"${h?' aria-current="page"':''}>Bosh</a>`+RL4.map(([k,n,u])=>`<a class="rb4${k===c?' cur4':''}" href="${u}" data-rol3="${k}"${k===c?' aria-current="page"':''}>${n}</a>`).join('')};
+const nav4=()=>{const c=rlNow4(),h=/^#?\/?$/.test(location.hash);return `<a class="rb4${h?' cur4':''}" href="#/"${h?' aria-current="page"':''}>Bosh</a>`+RL4.map(([k,n,u])=>`<a class="rb4${k===c?' cur4':''}" href="${u}" data-rol3="${k}"${k===c?' aria-current="page"':''}>${n}</a>`).join('')+`<a class="rb4${/^#\/narx/.test(location.hash)?' cur4':''}" href="#/narx">Narxlar</a>`};
 function navPaint4(){const n=document.querySelector('header.tb .nav8');if(n){n.classList.add('nv4');n.innerHTML=nav4()}}
 const _sh4=shell;shell=()=>{_sh4();navPaint4();for(const x of document.querySelectorAll('[data-kod2],.srch8'))x.remove()};
 addEventListener('hashchange',navPaint4);

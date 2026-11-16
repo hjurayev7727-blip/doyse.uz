@@ -3,6 +3,7 @@ import Link from "next/link";
 import { requireUser } from "@/lib/auth";
 import { topicIcon, Ill } from "@/components/v6/ui";
 import { PLAN_DAYS, type WeeklyData } from "@/lib/weekly-text";
+import { Ico } from "@/components/ico";
 
 export const metadata: Metadata = { title: "Haftalik tahlil" };
 
@@ -22,7 +23,7 @@ export default async function Haftalik() {
       <div className="A sec-prof" data-live>
         <div className="body enter">
           <div className="card wk-empty">
-            <h5>📊 Haftalik tahlil</h5>
+            <h5><Ico e="📊" /> Haftalik tahlil</h5>
             <p>Har yakshanba 20:00 da shu yerda paydo bo‘ladi: zaif mavzular, taxminiy ball va 7 kunlik reja. Buning uchun haftada kamida 20 ta savol yeching.</p>
             <Link href="/app/mashq" className="btn gold mt-3" style={{ height: 52, fontSize: 16 }}>Mashq qilish</Link>
           </div>

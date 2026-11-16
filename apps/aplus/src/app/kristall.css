@@ -35,35 +35,35 @@ svg.ypi{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;st
 @keyframes ypshim{0%{transform:translateX(-160%) skewX(-14deg)}30%,100%{transform:translateX(330%) skewX(-14deg)}}
 .yphc{position:relative;z-index:4;display:flex;flex-direction:column;gap:14px;padding:18px;width:100%}
 .ypht{display:flex;align-items:center;gap:14px}
-.ypht h2{font-size:27px;font-weight:800;line-height:1.05;margin:0;color:var(--p-ink)!important}
-.ypht p{font-size:14px;font-weight:600;color:var(--p-tx2);margin:4px 0 0;line-height:1.35}
+.ypht h2{font-size:1.6875rem;font-weight:800;line-height:1.05;margin:0;color:var(--p-ink)!important}
+.ypht p{font-size:.875rem;font-weight:600;color:var(--p-tx2);margin:4px 0 0;line-height:1.35}
 .ypbens{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px 6px}
-.ypben{display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;font-size:12.5px;font-weight:700;color:#E6E5E2;line-height:1.25}
+.ypben{display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;font-size:.7812rem;font-weight:700;color:#E6E5E2;line-height:1.25}
 .ypben .ti{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:var(--p-glass);border:1px solid var(--p-line);box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
 .ypben .ti svg{stroke:url(#ypag)}
 .yppbx{padding:12px 14px;display:flex;flex-direction:column;gap:10px}
 .ypdeal{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.yoff{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,#FF7A7F,#E5484D);color:#fff;border-radius:99px;padding:5px 11px;font:800 12.5px var(--font-onest),sans-serif;box-shadow:0 6px 14px -6px #E5484D}
-.ytmr{display:inline-flex;align-items:center;gap:3px;font:800 15px var(--font-onest),sans-serif;font-variant-numeric:tabular-nums;color:var(--p-ink)}
+.yoff{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,#FF7A7F,#E5484D);color:#fff;border-radius:99px;padding:5px 11px;font:800 .7812rem sans-serif;box-shadow:0 6px 14px -6px #E5484D}
+.ytmr{display:inline-flex;align-items:center;gap:3px;font:800 .9375rem sans-serif;font-variant-numeric:tabular-nums;color:var(--p-ink)}
 .ytmr b{min-width:30px;text-align:center;padding:4px 0;border-radius:9px;background:rgba(255,255,255,.1);border:1px solid var(--p-line)}
 .ytmr i{font-style:normal;opacity:.6}
 .ypx{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;color:var(--p-ink)}
-.ypx b{font:800 34px var(--font-unbounded),sans-serif;letter-spacing:-.02em;line-height:1;font-variant-numeric:tabular-nums}
-.ypx span{font-size:14px;font-weight:700;color:var(--p-tx2)}
-.ypx s{font-size:16px;font-weight:700;color:var(--p-tx2);opacity:.75}
+.ypx b{font:800 2.125rem sans-serif;letter-spacing:-.02em;line-height:1;font-variant-numeric:tabular-nums}
+.ypx span{font-size:.875rem;font-weight:700;color:var(--p-tx2)}
+.ypx s{font-size:1rem;font-weight:700;color:var(--p-tx2);opacity:.75}
 .ypacts{display:flex;gap:8px}
-.yppb{flex:1.7;height:52px;border-radius:16px;border:0;background:var(--p-btn);color:var(--p-btnink);font:800 16px var(--font-onest),sans-serif;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;
+.yppb{flex:1.7;height:52px;border-radius:16px;border:0;background:var(--p-btn);color:var(--p-btnink);font:800 1rem sans-serif;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;
  box-shadow:0 14px 30px -12px rgba(46,230,168,.55),inset 0 1px 0 rgba(255,255,255,.75);transition:transform .14s}
-.yppb.s{flex:none;height:40px;padding:0 11px;font-size:13px;border-radius:13px}
+.yppb.s{flex:none;height:40px;padding:0 11px;font-size:.8125rem;border-radius:13px}
 .yppb:active{transform:scale(.97)}
 .yppb:focus-visible,.yphero:focus-visible,#yPm button:focus-visible{outline:2px solid #D7D5D1;outline-offset:2px}
 /* faol Premium — ixcham chiziq */
 .yphc.mini{flex-direction:row;align-items:center;gap:10px;padding:14px 12px 14px 14px}
 .yphc.mini .tx{flex:1;min-width:0}
-.yphc.mini .tx b{display:flex;align-items:center;gap:5px;font-size:14px;font-weight:800;white-space:nowrap;min-width:0}
+.yphc.mini .tx b{display:flex;align-items:center;gap:5px;font-size:.875rem;font-weight:800;white-space:nowrap;min-width:0}
 .yphc.mini .tx b>span{min-width:0;overflow:hidden;text-overflow:ellipsis}
 .yphc.mini .tx b svg{width:17px;height:17px;fill:#FFE38A;stroke:none;flex:none}
-.yphc.mini small{display:block;font-size:12px;font-weight:600;color:var(--p-tx2);margin-top:5px}
+.yphc.mini small{display:block;font-size:.75rem;font-weight:600;color:var(--p-tx2);margin-top:5px}
 .ypdays{height:5px;border-radius:5px;background:rgba(255,255,255,.12);margin-top:8px;overflow:hidden}
 .ypdays i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,#2EE6A8,#C3C0BA,#807B6F)}
 /* ≤ 3 kun: katta eslatma */
@@ -101,34 +101,34 @@ html.yprm nav.A.tab::before{content:"";position:absolute;left:22px;right:22px;to
 @keyframes ypline{to{background-position:-200% 0}}
 html.lite.yprm nav.A.tab::before{animation:none}
 /* A+: emblema markazidagi «A+» va mini kartadagi tugma */
-.yemb .ec b{font:900 calc(var(--s)*.3) var(--font-unbounded),sans-serif;letter-spacing:-.04em;background:linear-gradient(180deg,#FFF4CC,#F8C95A 55%,#D9921A);-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:6%}
+.yemb .ec b{font:900 calc(var(--s)*.3) sans-serif;letter-spacing:-.04em;background:linear-gradient(180deg,#FFF4CC,#F8C95A 55%,#D9921A);-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:6%}
 .yphero{text-decoration:none}
-.yphero h2{font:800 27px/1.05 var(--font-unbounded),sans-serif;margin:0;color:var(--p-ink)}
+.yphero h2{font:800 1.6875rem/1.05 sans-serif;margin:0;color:var(--p-ink)}
 .ycb{width:22px;height:22px}
 /* v7b: eng kichik matn 15px */
-.ypht p,.ypben,.yphc.mini small,.ypx span{font-size:15px}
-.yoff{font-size:14px}
-.yphc.mini .tx b{font-size:16px}
+.ypht p,.ypben,.yphc.mini small,.ypx span{font-size:.9375rem}
+.yoff{font-size:.875rem}
+.yphc.mini .tx b{font-size:1rem}
 /* Premium a'zo: Bosh hero oltin-ko'k */
 .A.prm .hero{background:linear-gradient(135deg,#706C62 0%,#656058 48%,#B9862A 100%);box-shadow:0 6px 0 #7A5410}
 /* v7 kanal: A+/natija/onboarding kartasi va mashqdagi darvoza (v6g uslubida) */
 .A .chcard{display:flex;align-items:center;gap:12px;padding:14px;margin:4px 0 12px;border:2px solid #D1CFCA;border-bottom-width:5px;border-radius:22px;background:linear-gradient(135deg,#F5F4F3,#fff 70%)}
 .A .chcard .ci,.A .chgate .ci{width:46px;height:46px;border-radius:50%;background:#F5B400;color:#111111;display:grid;place-items:center;flex:none;box-shadow:0 4px 0 #B88700}
 .A .chcard .ci svg,.A .chgate .ci svg{width:24px;height:24px}
-.A .chcard b{display:block;font-size:16px;font-weight:900;line-height:1.2}
-.A .chcard small{display:block;font-size:15px;font-weight:600;color:var(--mute);line-height:1.35;margin-top:2px}
-.A .chcard .cb{flex:none;height:44px;padding:0 14px;border-radius:14px;background:#F5B400;color:#111111;font-weight:900;font-size:15px;box-shadow:0 4px 0 #B88700}
+.A .chcard b{display:block;font-size:1rem;font-weight:900;line-height:1.2}
+.A .chcard small{display:block;font-size:.9375rem;font-weight:600;color:var(--mute);line-height:1.35;margin-top:2px}
+.A .chcard .cb{flex:none;height:44px;padding:0 14px;border-radius:14px;background:#F5B400;color:#111111;font-weight:900;font-size:.9375rem;box-shadow:0 4px 0 #B88700}
 .A .chcard .cb:active{transform:translateY(3px);box-shadow:0 1px 0 #B88700}
 .A .chgate{text-align:center;padding:26px 6px 10px;display:flex;flex-direction:column;align-items:center;gap:12px}
 .A .chgate .ci.big{width:76px;height:76px;box-shadow:0 6px 0 #B88700}.A .chgate .ci.big svg{width:38px;height:38px}
-.A .chgate h3{font-size:23px;font-weight:900;line-height:1.2;max-width:320px}
-.A .chgate p{font-size:16px;line-height:1.45;color:var(--mute);max-width:330px}
+.A .chgate h3{font-size:1.4375rem;font-weight:900;line-height:1.2;max-width:320px}
+.A .chgate p{font-size:1rem;line-height:1.45;color:var(--mute);max-width:330px}
 .A .chgate .btn{max-width:360px}
-.A .chgate .note{font-size:15px;font-weight:700;color:var(--ink)}
+.A .chgate .note{font-size:.9375rem;font-weight:700;color:var(--ink)}
 /* v7b Premium: shaxsiy natija qatori */
 .A .me-line{display:flex;align-items:center;gap:12px;background:#FFF4CC;border:2px solid #FFD978;border-bottom-width:5px;border-radius:22px;padding:12px 14px;margin:10px 0 12px}
-.A .me-line b{font:900 28px var(--font-unbounded),sans-serif;color:#8F5A00;letter-spacing:-.02em}
-.A .me-line p{font-size:16px;font-weight:700;line-height:1.35}
+.A .me-line b{font:900 1.75rem sans-serif;color:#8F5A00;letter-spacing:-.02em}
+.A .me-line p{font-size:1rem;font-weight:700;line-height:1.35}
 /* v7c: barcha Premium a'zolar qatori oltin (reyting, liga) */
 .prm-row,.A .rows .row.prm{background:linear-gradient(100deg,#FFF4CC,#FFFBEA 60%)!important;box-shadow:inset 3px 0 0 #F6C163}
 .A .rows .row.prm .av{box-shadow:0 0 0 2px #fff,0 0 0 4px #F6C163}
@@ -137,36 +137,36 @@ html.lite.yprm nav.A.tab::before{animation:none}
 .A .pf h1 .ycb{vertical-align:2px}
 /* Premium klub */
 .A .klub-h{display:flex;align-items:center;gap:14px;margin:6px 0 14px}
-.A .klub-h h1{font-size:26px;font-weight:900;line-height:1.1}
-.A .klub-h small{display:block;font-size:15px;font-weight:700;color:#8F5A00;margin-top:4px}
+.A .klub-h h1{font-size:1.625rem;font-weight:900;line-height:1.1}
+.A .klub-h small{display:block;font-size:.9375rem;font-weight:700;color:#8F5A00;margin-top:4px}
 .A .klub-c{text-decoration:none;color:inherit;margin-bottom:10px}
-.A .klub-c h5{font-size:18px}
-.A .klub-c p{font-size:16px;line-height:1.5;margin-top:6px;white-space:pre-line}
+.A .klub-c h5{font-size:1.125rem}
+.A .klub-c p{font-size:1rem;line-height:1.5;margin-top:6px;white-space:pre-line}
 /* To'lovdan keyin tabrik ekrani */
 .pmw{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:24px 18px;color:#F6F5F4;
  background:radial-gradient(60% 50% at 10% 5%,rgba(128,123,111,.55),transparent 70%),radial-gradient(60% 55% at 100% 100%,rgba(46,230,168,.4),transparent 70%),linear-gradient(160deg,#131210,#151412 50%,#1e1d1a)}
 .pmw-in{width:100%;max-width:380px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px}
 .pmw .yemb{margin-bottom:10px}
-.pmw-k{display:inline-block;font-size:15px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;background:var(--p-btn);color:var(--p-btnink);padding:6px 12px;border-radius:12px}
-.pmw h2{font:900 28px/1.15 var(--font-unbounded),sans-serif;margin:0}
-.pmw p{font-size:16px;color:var(--p-tx2)}
+.pmw-k{display:inline-block;font-size:.9375rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;background:var(--p-btn);color:var(--p-btnink);padding:6px 12px;border-radius:12px}
+.pmw h2{font:900 1.75rem/1.15 sans-serif;margin:0}
+.pmw p{font-size:1rem;color:var(--p-tx2)}
 .pmw ul{list-style:none;width:100%;display:grid;gap:8px;margin:6px 0 8px;padding:0}
-.pmw li{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid var(--p-line);border-radius:14px;padding:11px 12px;font-size:16px;font-weight:700;text-align:left}
-.pmw li::before{content:"✓";width:24px;height:24px;border-radius:8px;background:#FFC94D;color:#5A3A00;display:grid;place-items:center;font-weight:900;flex:none}
-.pmw .btn{width:100%;height:56px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;text-transform:uppercase;background:linear-gradient(180deg,#FFD88A,#F6C163);color:#3a2700;box-shadow:0 5px 0 #D9921A}
-.pmw-sec{font-size:16px;font-weight:800;color:#D7D5D1;padding:10px}
+.pmw li{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid var(--p-line);border-radius:14px;padding:11px 12px;font-size:1rem;font-weight:700;text-align:left}
+.pmw li::before{content:"✓";width:24px;height:24px;border-radius:8px;background:#F5B400;color:#5A3A00;display:grid;place-items:center;font-weight:900;flex:none}
+.pmw .btn{width:100%;height:56px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.125rem;text-transform:uppercase;background:linear-gradient(180deg,#FFD88A,#F6C163);color:#3a2700;box-shadow:0 5px 0 #D9921A}
+.pmw-sec{font-size:1rem;font-weight:800;color:#D7D5D1;padding:10px}
 /* Tayyorlov: Premium bo'lim qulfi */
 /* Haftalik tahlil (v6g uslubida) */
-.A .wk-d{font-size:15px;font-weight:800;color:var(--acc-text,#726D63);margin:4px 0 2px}
-.A .wk-t{font-size:23px;font-weight:900;line-height:1.2;margin-bottom:12px}
+.A .wk-d{font-size:.9375rem;font-weight:800;color:var(--acc-text,#726D63);margin:4px 0 2px}
+.A .wk-t{font-size:1.4375rem;font-weight:900;line-height:1.2;margin-bottom:12px}
 .A .wk-hero{background:#B4B1A9;color:#36342F;border-radius:28px;padding:16px;box-shadow:0 6px 0 #898377;display:flex;align-items:center;gap:14px;margin-bottom:12px}
-.A .wk-hero .big{font:900 48px/1 var(--font-unbounded),sans-serif;letter-spacing:-.03em}
-.A .wk-hero p{font-size:17px;font-weight:900;line-height:1.3}.A .wk-hero p span{display:block;font-size:15px;font-weight:700;opacity:.85}
-.A .why{font-size:15px;font-weight:600;color:var(--mute);line-height:1.4;margin:8px 0 2px;grid-column:1/-1}
+.A .wk-hero .big{font:900 3rem/1 sans-serif;letter-spacing:-.03em}
+.A .wk-hero p{font-size:1.0625rem;font-weight:900;line-height:1.3}.A .wk-hero p span{display:block;font-size:.9375rem;font-weight:700;opacity:.85}
+.A .why{font-size:.9375rem;font-weight:600;color:var(--mute);line-height:1.4;margin:8px 0 2px;grid-column:1/-1}
 .A .lockd{position:relative}.A .lockd>.in{filter:blur(5px);opacity:.6;pointer-events:none;user-select:none}
 .A .lockd>.ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:0 18px}
-.A .lockd>.ov b{font-size:18px;font-weight:900;line-height:1.25}
+.A .lockd>.ov b{font-size:1.125rem;font-weight:900;line-height:1.25}
 .A .days7{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:8px}
-.A .days7 span{border:2px solid var(--line);border-bottom-width:4px;border-radius:12px;padding:6px 2px;text-align:center;font-size:12px;font-weight:700;line-height:1.2;word-break:break-word}
-.A .days7 span b{display:block;font-size:15px;font-weight:900;margin-bottom:2px}
-.A .wk-empty p{font-size:16px;line-height:1.5;margin-top:6px}
+.A .days7 span{border:2px solid var(--line);border-bottom-width:4px;border-radius:12px;padding:6px 2px;text-align:center;font-size:.75rem;font-weight:700;line-height:1.2;word-break:break-word}
+.A .days7 span b{display:block;font-size:.9375rem;font-weight:900;margin-bottom:2px}
+.A .wk-empty p{font-size:1rem;line-height:1.5;margin-top:6px}

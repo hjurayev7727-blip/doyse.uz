@@ -10,7 +10,7 @@ export function UstozHead({ title, g, groups, path, sub }: { title: string; g: T
   return (
     <div className="space-y-2">
       <div>
-        <p className="text-[11px] font-bold tracking-[.14em] uppercase" style={{ color: TEAL }}>{title}</p>
+        <p className="text-[.75rem] font-bold tracking-[.14em] uppercase" style={{ color: TEAL }}>{title}</p>
         <h1 className="text-2xl">{g.name}</h1>
         {sub && <p className="text-sm text-mute">{sub}</p>}
       </div>

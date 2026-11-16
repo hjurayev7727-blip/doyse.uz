@@ -70,7 +70,7 @@ export default async function MockHome({ searchParams }: PageProps<"/app/imtihon
         <Link href={`/app/imtihon/${open.id}`} className="card flex items-center justify-between gap-4 border-gold! hover:shadow-md">
           <span>
             <span className="eyebrow">Davom etmoqda</span>
-            <span className="mt-1 block font-display text-lg font-bold text-navy dark:text-ink">
+            <span className="mt-1 block font-display text-lg font-bold text-navy ">
               {open.mock_variants ? `${open.mock_variants.number}-variant` : "Tasodifiy sinov"} · {fmtDate(open.started_at)}
             </span>
           </span>
@@ -91,14 +91,14 @@ export default async function MockHome({ searchParams }: PageProps<"/app/imtihon
                 <li key={v.id} className="card flex flex-col gap-4 p-4!">
                   <div className="flex items-start justify-between gap-3">
                     <div>
-                      <p className="font-display text-xl font-bold text-navy dark:text-ink">{v.number}-variant</p>
+                      <p className="font-display text-xl font-bold text-navy ">{v.number}-variant</p>
                       <p className="mt-0.5 text-xs text-mute">{v.is_free ? "Bepul" : "Premium"} · 45 topshiriq</p>
                     </div>
                     {b ? <GradeBadge grade={b.grade} /> : locked ? <Lock size={18} className="mt-1 text-mute" aria-label="Premium" /> : null}
                   </div>
                   {b && <p className="text-sm text-mute">Eng yaxshi natija: <b className="text-ink">{Number(b.scaled_score)} / 75</b></p>}
                   {locked ? (
-                    <Link href="/app/premium" className="btn-ghost mt-auto py-2.5! text-sm!">Premium bilan ochish</Link>
+                    <Link href="/app/premium" className="btn-ghost lg-b mt-auto py-2.5! text-sm!">Premium bilan ochish</Link>
                   ) : (
                     <form action={startVariant} className="mt-auto">
                       <input type="hidden" name="variant" value={v.number} />
@@ -116,16 +116,16 @@ export default async function MockHome({ searchParams }: PageProps<"/app/imtihon
         <div className="flex items-start gap-3">
           <Shuffle size={22} className="mt-0.5 shrink-0 text-gold-text" aria-hidden />
           <div>
-            <p className="font-display text-lg font-bold text-navy dark:text-ink">Tasodifiy sinov</p>
+            <p className="font-display text-lg font-bold text-navy ">Tasodifiy sinov</p>
             <p className="text-sm text-mute">Har safar savollar bazasidan yangi to&apos;plam — rasmiy tuzilishda.</p>
           </div>
         </div>
         {premium ? (
           <form action={startMockExam}>
-            <button className="btn-ghost" disabled={Boolean(open)}>Boshlash</button>
+            <button className="btn-ghost lg-b" disabled={Boolean(open)}>Boshlash</button>
           </form>
         ) : (
-          <Link href="/app/premium" className="btn-ghost"><Lock size={16} aria-hidden /> Premium</Link>
+          <Link href="/app/premium" className="btn-ghost lg-b"><Lock size={16} aria-hidden /> Premium</Link>
         )}
       </section>
 

@@ -9,7 +9,7 @@ export type News = {
   color: NewsColor; carousel: boolean; startsAt: string; unread: boolean;
 };
 export const TAG_LABEL: Record<NewsTag, string> = { yangilik: "Yangilik", musobaqa: "Musobaqa", aksiya: "Aksiya", hamkor: "Hamkor" };
-export const COLORS: Record<NewsColor, string> = { gold: "#FFC94D", blue: "#706C62", green: "#12B76A", purple: "#6D685E", red: "#E5394B", navy: "#1C1B19" };
+export const COLORS: Record<NewsColor, string> = { gold: "#F5B400", blue: "#706C62", green: "#12B76A", purple: "#6D685E", red: "#E5394B", navy: "#1C1B19" };
 
 /** Hamkor Mini App'lar — faqat Telegram ichida (startapp), sayt havolasi emas */
 export const PARTNERS = [

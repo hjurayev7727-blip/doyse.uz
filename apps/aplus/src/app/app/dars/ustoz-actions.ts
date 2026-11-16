@@ -37,7 +37,7 @@ export async function remindPending(_prev: PanelState, form: FormData): Promise<
   const { data } = await admin.rpc("group_day_status", { p_group: g.id, p_day: uzDate() });
   const pending = ((data ?? []) as { user_id: string; total: number; done: number }[]).filter((r) => r.total > 0 && r.done < r.total);
   for (const r of pending) {
-    await notifyUser(r.user_id, `⏰ <b>Ustozdan eslatma</b>\n\nBugungi topshiriqlar: ${r.done}/${r.total} bajarildi. Qolganini bugun tugating — to‘liq ball 🙂`, { text: "📚 Darsni ochish", path: "/app/dars" });
+    await notifyUser(r.user_id, `⏰ <b>Ustozdan eslatma</b>\n\nBugungi topshiriqlar: ${r.done}/${r.total} bajarildi. Qolganini bugun tugating — to‘liq ball 🙂`, { text: "📚 Darsni ochish", path: "/app/dars" }, [], "group");
   }
   return done(pending.length ? `Eslatma ${pending.length} kishiga yuborildi.` : "Hamma bajargan — eslatma kerak emas.");
 }

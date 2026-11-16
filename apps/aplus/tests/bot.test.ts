@@ -61,7 +61,7 @@ describe("handleUpdate", () => {
     const [method, p] = vi.mocked(d.api.call).mock.calls.find((c) => c[0] === "sendDocument")!;
     expect(method).toBe("sendDocument");
     expect(String(p.document)).toMatch(/\/kanal\/kitob\/Qonunchilik-toplami-bepul-bob\.pdf$/);
-    expect(JSON.stringify(p.reply_markup)).toContain("start=kitob_buyurtma");
+    expect(JSON.stringify(p.reply_markup)).toContain("kb:menu");   // oddiy URL emas — shu botda callback (16.11 audit)
     expect(parseStartArg("kitob_dha")).toEqual({ source: "kitob" });
   });
 
@@ -203,7 +203,7 @@ describe("broadcast", () => {
     };
     const sleeps: number[] = [];
     const recipients = Array.from({ length: 30 }, (_, i) => ({ telegram_id: i + 1 }));
-    const r = await broadcast(api, recipients, () => ({ html: "x" }), async (ms) => void sleeps.push(ms));
+    const r = await broadcast(api, recipients, () => ({ html: "x" }), async (ms) => void sleeps.push(ms), "group");
     expect(r).toEqual({ sent: 28, blocked: [2], failed: 1 }); // 30 - bloklangan - xato
     expect(sleeps).toEqual([2000, 1000]); // 429 kutish + 25-xabardan keyin 1 s
   });
@@ -519,11 +519,13 @@ describe("bot tuzatishlari", () => {
     }));
   });
 
-  it("bog‘langan foydalanuvchi /start — qisqa, kunlik test tugmasi, buyruqlar ro‘yxati yo‘q", async () => {
+  it("bog‘langan foydalanuvchi /start — qisqa, bitta platforma tugmasi, buyruqlar ro‘yxati yo‘q", async () => {
     const { d, sent } = deps();
     await handleUpdate(msg("/start"), d);
     expect(sent[0].html).not.toContain("/natija");
-    expect(JSON.stringify(sent[0].opts)).toContain(encodeURIComponent("/api/kunlik"));
+    // 16.11 audit: bitta asosiy tugma — platforma (kunlik test ichida)
+    expect((sent[0].opts as { reply_markup: { inline_keyboard: unknown[] } }).reply_markup.inline_keyboard).toHaveLength(1);
+    expect(JSON.stringify(sent[0].opts)).toContain(encodeURIComponent("/app"));
     expect(d.api.call).not.toHaveBeenCalledWith("sendPoll", expect.anything());
   });
 

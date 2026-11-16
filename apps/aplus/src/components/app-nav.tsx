@@ -29,7 +29,7 @@ function isActive(path: string, item: { href: string; exact?: boolean }) {
 export function SideNav({ extra }: { extra: { href: string; label: string }[] }) {
   const path = usePathname();
   const link = (active: boolean) =>
-    `flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-[15px] font-medium transition ${
+    `flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-[.9375rem] font-medium transition ${
       active ? "bg-white/10 text-white" : "text-slate-300 hover:bg-white/5 hover:text-white"
     }`;
   return (
@@ -43,7 +43,7 @@ export function SideNav({ extra }: { extra: { href: string; label: string }[] })
           </Link>
         );
       })}
-      {extra.length > 0 && <p className="mt-6 mb-1 px-3.5 text-[11px] font-semibold uppercase tracking-[.14em] text-slate-400">Yana</p>}
+      {extra.length > 0 && <p className="mt-6 mb-1 px-3.5 text-[.75rem] font-semibold uppercase tracking-[.14em] text-slate-400">Yana</p>}
       {extra.map((n) => {
         const active = isActive(path, n);
         return (
@@ -64,7 +64,7 @@ export function BottomNav({ activePath }: { activePath?: string } = {}) {
   const current = usePathname();
   const path = activePath ?? current; // namuna sahifalari uchun
   return (
-    <nav aria-label="Asosiy (mobil)" className="A tab">
+    <nav aria-label="Asosiy (mobil)" className="A tab lg-s">
       {MAIN_NAV.map((n) => {
         const active = isActive(path, n);
         return (

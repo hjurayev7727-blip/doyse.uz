@@ -53,7 +53,7 @@ function pf10(){if(!WHO&&!V._wl8){V._wl8=1;whoLoad()}if(typeof apLoad==='functio
   sec9('kor','Ko‘rsatkichlaringiz',cg10([c10('div','',`${ME.streak||0} kun`,'Seriya'),c10('div','',`${fmt2(ME.xp||0)} XP`,'Tajriba'),c10('div','',fmt2(ME.coin||0),'Coin'),c10('a','href="#/reyting"',ME.place?`${ME.place}-o‘rin`:'—','Haftalik reyting')]))+
   sec9('fan','Fanlar',F.length?`<div class="fg8">${F.map(fanCard8).join('')}</div>`:cg10([c10('a','href="#/fanlar"','Fanlar','Hamma fan ochiq')]))+
   (R.length?sec9('nat','So‘nggi natijalar',cg10(R.map(([g,m])=>c10('a',`href="#/o/${g.id}"`,esc(g.title),`${m.ok} / ${m.n} · ${esc((FANS[g.fan]||[''])[0])}`)))):'')+
-  sec9('hisob','Hisobingiz',grid9([t9(ME.premium?MINI_PREM:'#/narx',I3.key,ME.premium?'Premium faol':'Premium'),t9('#/nishonlar',I3.ok,'Nishonlar'),t9('#/sertifikat',I3.doc,'Sertifikat'),t9('#/dokon',I3.key,'Do‘kon'),
+  sec9('hisob','Hisobingiz',grid9([t9(ME.premium?MINI_PREM:'#/narx',I3.key,ME.premium?'Premium faol':'Premium'),t9('#/nishonlar',I3.ok,'Nishonlar'),t9('#/sertifikat',I3.doc,'Guvohnoma'),t9('#/dokon',I3.key,'Do‘kon'),
    ME.staff||US7?.ust?t9('#/ustoz',I3.sem,'Ustoz'):'',US7?.ust?tb10('data-stu="acc" data-v="pul"',I3.key,'Ustoz ulushi'):'',US7?.ust?tb10('data-stu="acc" data-v="prof"',I3.doc,'Ustoz sahifam'):'',ME.fio?'':tb10('data-fio10',I3.doc,'Ism-familiyani o‘zgartirish'),t9('https://t.me/doyse_uz_bot/app',I3.go,'Telegram ilovasi'),tb10('data-logout',I3.go,'Chiqish')]))+
   `<p class="nt3 lg4"><a href="/maxfiylik">Maxfiylik siyosati</a> · <a href="/shartlar">Foydalanish shartlari</a> · <button class="lk3b" data-ck4>Cookie sozlamalari</button></p>`)}
 V.profil=()=>guest?loginNeed():pf10();
@@ -73,7 +73,7 @@ function shell10(){const v=$('vw'),e=v?.firstElementChild,h=location.hash,off=/^
  if(e.classList.contains('rp4')){e.classList.add('p10');e.querySelector(':scope>.rh4')?.classList.add('tp10')}
  else if(e.classList.contains('v3')||e.classList.contains('v2'))e.classList.add('g10')}
 /* Orqaga: tablar va kicker olib tashlangach ichki sahifada qaytish yo'li — o'z rol bo'limiga; rol noma'lum yoki chuqur sahifada brauzer tarixi bo'yicha */
-const BK10={abt:['#/abituriyent','Sertifikat'],tal:['#/talaba','Fanlar'],ust:['#/ustoz','Studiya'],eks:['#/ekspert','Kurslar']};
+const BK10={abt:['#/abituriyent','A+'],tal:['#/talaba','Mashq'],ust:['#/ustoz','Dars'],eks:['#/ekspert','Kurslar']};
 function back10(){const v=$('vw'),e=v?.firstElementChild,S=location.hash.replace(/^#\/?/,'').split('/').filter(Boolean),k=S[0];
  if(!e||!k||FS10.test(location.hash)||e.querySelector('.bk10,.bc3')||((S.length===1||k==='talaba')&&/^(abituriyent|talaba|ustoz|ekspert|profil|akademiya|kurs)$/.test(k)))return;   // talaba tablari — orqaga tugmasiz
  const r=BK10[RLMAP4[k]],up=S.length>1&&V[k]&&!/^(aplus|ustoz)$/.test(k)?[`#/${k}`,'Orqaga']:S.length>2?null:r;
@@ -82,22 +82,27 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-bk10]'))history
 const _rtS10=route;route=(...a)=>{_rtS10(...a);shell10();back10()};
 
 /* Narxlar: rol bo'yicha 4 karta emas, monetizatsiya bo'yicha 3 daraja — Bepul (hammasi cheklangan), Premium (erkin), VIP (cheklovsiz) */
-const TR10=()=>[['bepul','Bepul','0 so‘m','Asosiy bo‘limlar ochiq',['Aqlli mashq, Blits va Diagnostika — kuniga 1 martadan','Fan imtihoni — haftasiga 1 marta','Telegram botda kuniga 3 ta test savoli','A+: 1-variant, kunlik test, kuniga 10 ta mashq savoli va 1 ta Blits','Kazusning qisqasi, videoning boshi','Jonli seminar va reyting','Ustozga: 2 ta sinf, 60 talaba, AI oyiga 20'],'#/daraja','Bepul boshlaymiz'],
- ['premium','Premium',PREM3(),PREMY3()||'Erkin foydalanish',['A+ va barcha fanlar 1 obunada','A+ ning hamma variantlari, cheksiz mashq va Fan imtihoni','To‘liq video va kartochkalar','AI tushuntirish va yozma kazus bahosi','Duel va Premium klub'],'#/narx" data-pmpr="','Premium olish',1],
- ['vip','VIP','49 000 so‘m/oy','Cheklovsiz · Premium ichida',['Premiumdagi hamma imkoniyat','Ustozga: sinf, talaba va AI cheksiz'],'#/narx" data-v7buy="','VIP olish']];
-price3=()=>`<section class="sc3" id="narx3">${sh3('Narxlar','Bepul, Premium, VIP','Bepulda asosiy bo‘limlar kunlik chegara bilan ochiq; cheksiz mashq, duel, kartochka va AI Premiumda. VIP — Premium va ustoz uchun cheklovsiz.')}`+
- `<div class="pr3 pr10">${TR10().map(([r,n,p,s,L,u,b,hot])=>`<div class="pc3 rv2${hot?' hot':''}" data-pr="${r}">${hot?'<em>Tavsiya etamiz</em>':''}<b>${n}</b><strong${/\d/.test(p)?'':' class="tx3"'}>${p}</strong><small>${s}</small><ul>${L.map(x=>`<li>${ic2(I3.ok,15)}${x}</li>`).join('')}</ul>${bt3(u,b,hot?'p':'g')}</div>`).join('')}</div>`+
- `<div class="acts2" style="justify-content:center;margin:14px 0 4px"><button class="bn3 bg3" data-trial10>3 kun bepul sinab ko‘ramiz</button></div>`+
- `<p class="nt3">Ekspert kurslari alohida sotiladi. To‘lov Telegram ilovasida yoki Payme orqali; pul avtomatik yechilmaydi.</p></section>`;
+// 16.11 audit: har tarifda «kim uchun» satri; VIP — ustozlar tarifi; narx serverdan kelmasa sotib olish tugmasi ko'rinmaydi
+const TR10=()=>{const v=VIPN3();return [['bepul','Bepul','0 so‘m','Sinab ko‘rmoqchi bo‘lgan har kim uchun','Asosiy bo‘limlar kunlik chegara bilan',['Aqlli mashq, Blits va Diagnostika — kuniga 1 martadan','Fan imtihoni — haftasiga 1 marta','Telegram botda kuniga 3 ta test savoli','A+: 1-variant, kunlik test, kuniga 10 ta mashq savoli va 1 ta Blits','Kazusning qisqasi, videoning boshi','Jonli seminar va reyting','Ustozga: 2 ta sinf, 60 talaba, AI oyiga 20'],'#/daraja','Bepul boshlash','',1],
+ ['premium','Premium',PREM3(),'Har kuni tayyorlanayotgan abituriyent va talaba uchun',PREMY3()||'Erkin foydalanish',['A+ va barcha fanlar 1 obunada','A+ ning hamma variantlari, cheksiz mashq va Fan imtihoni','To‘liq video va kartochkalar','AI tushuntirish va yozma kazus bahosi','Duel va Premium klub'],'#/narx','Premium olish',' data-pmpr',!!STATS.p?.m,1],
+ ['vip','Ustozlar uchun',v?`${fmt2(v)} so‘m/oy`:'Narx tez orada','Sinf bilan ishlaydigan ustoz uchun','VIP · Premium ham ichida',['Premiumdagi hamma imkoniyat — o‘zingiz uchun','Sinflar va talabalar soni cheksiz (bepulda 2 sinf, 60 talaba)','AI bilan mashq yaratish cheksiz (bepulda oyiga 20)','Jonli seminar, doska, pult va jurnal','Talabalar natijasi va uyga vazifalar'],'#/narx','VIP olish',' data-v7buy',!!v]]};
+price3=()=>`<section class="sc3" id="narx3">${sh3('Narxlar','Bepul, Premium, Ustozlar uchun','Bepulda asosiy bo‘limlar kunlik chegara bilan ochiq; cheksiz mashq, duel, kartochka va AI Premiumda. Ustozlar tarifi (VIP) — Premium va sinf uchun cheklovsiz.')}`+
+ `<div class="pr3 pr10">${TR10().map(([r,n,p,w,s,L,u,b,at,can,hot])=>`<div class="pc3 rv2${hot?' hot':''}" data-pr="${r}">${hot?'<em>Tavsiya etamiz</em>':''}<b>${n}</b><strong${/\d/.test(p)?'':' class="tx3"'}>${p}</strong><p class="kim10">${w}</p><small>${s}</small><ul>${L.map(x=>`<li>${ic2(I3.ok,15)}${x}</li>`).join('')}</ul>${can?bt3(u,b,hot?'p':'g',at):''}</div>`).join('')}</div>`+
+ `<div class="acts2" style="justify-content:center;margin:14px 0 4px"><button class="bn3 bg3" data-trial10>3 kun bepul sinab ko‘rish</button></div>`+
+ `<p class="nt3">Ekspert kurslari alohida sotiladi. To‘lov Payme orqali yoki Telegram ilovasida; pul avtomatik yechilmaydi.</p></section>`;
 // 12.11 28-poll: saytda Payme — Premium (pay.new), VIP (web.vip.buy) va kurs (web.ak.buy); Payme o'chiq bo'lsa — eski yo'l (Mini App / qo'lda)
-const PMERR={method:'Payme hozircha yoqilmagan.',slow:'Juda ko‘p urinish. Birozdan keyin.',owned:'Bu daraja allaqachon ochiq.',kurs:'Bu kurs sotuvda emas.',noust:'Akkaunt bloklangan.',auth:'Qayta kiring.'};
-function payGo(req,t,alt){if(t)t.disabled=true;api(req).then(r=>{if(t)t.disabled=false;if(r.url){location.href=r.url;return}if(alt&&r.err==='method'){alt();return}toast(PMERR[r.err]||'To‘lov ochilmadi.')})}
+const PMERR={method:'Payme hozircha yoqilmagan — Telegram ilovasida to‘lash mumkin.',slow:'Juda ko‘p urinish. Bir daqiqadan keyin qayta urinib ko‘ring.',owned:'Bu daraja allaqachon ochiq.',kurs:'Bu kurs hozir sotuvda emas.',noust:'Akkaunt bloklangan. Admin bilan bog‘laning.',auth:'Kirish muddati tugagan — qayta kiring.',srv:'Serverda xato. Birozdan keyin qayta urinib ko‘ring.',undefined:'Tarmoq xatosi — internetni tekshiring.'};
+// 16.11 audit: Telegram'ga ogohlantirishsiz chiqarilmaydi — avval oyna; Telegram'siz (Google) hisobga «Telegramni ulash»
+function tgPay10(){mdl(`<h3>To‘lov Telegramda davom etadi</h3><p class="sub2">Premium DOYSE ilovasida (Telegram) rasmiylashtiriladi. To‘lovdan keyin Premium shu saytda ham ochiladi — hisob bitta.</p>${STOK?'':'<p class="sub2">Hisobingiz hali Telegram’ga ulanmagan. Avval ulang — natija va Premium bitta profilda bo‘ladi.</p>'}`+
+ `<div class="acts2" style="margin-top:14px"><button class="ghost" data-x>Bekor</button>${STOK?'':'<button class="ghost" data-gl3="1">Telegramni ulash</button>'}<a class="pill" href="${MINI_PREM}" target="_blank" rel="noopener" data-x>Telegramda davom etish</a></div>`)}
+function payGo(req,t,alt){if(t)t.disabled=true;api(req).then(r=>{if(t)t.disabled=false;if(r.url){location.href=r.url;return}if(alt&&r.err==='method'){alt();return}toast(PMERR[r.err]||'To‘lov ochilmadi. Qayta urinib ko‘ring.')})}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-pmpr],[data-pmvip],[data-pmak]');if(!t)return;e.preventDefault();e.stopImmediatePropagation();if(guest||!SES){login(true);return}const d=t.dataset;
- if(d.pmpr!=null){if(!STOK){location.href=MINI_PREM;return}payGo({a:'pay.new',stok:STOK,method:'payme',site:1},t,()=>{location.href=MINI_PREM});return}
+ if(d.pmpr!=null){if(!STOK){tgPay10();return}payGo({a:'pay.new',stok:STOK,method:'payme',site:1},t,tgPay10);return}
  if(d.pmvip!=null){payGo({a:'web.vip.buy',token:SES,method:'payme'},t);return}
  const [kod,daraja]=d.pmak.split(':');payGo({a:'web.ak.buy',token:SES,kod,daraja,method:'payme'},t)},true);
 // 12.11 28-poll: sinov avtomatik emas — tugma bilan, saytda ham (Mini App'dagi sub.trial; akkauntga bir marta)
 document.addEventListener('click',e=>{const t=e.target.closest('[data-trial10]');if(!t)return;if(guest||!SES){login(true);return}
  if(!STOK){toast('Profil hali yuklanmadi. Birozdan keyin urinib ko‘ring.');return}
  t.disabled=true;api({a:'sub.trial',stok:STOK}).then(r=>{t.disabled=false;
-  toast(r.ok?'Premium 3 kunga ochildi.':{used:'Sinov avval ishlatilgan.',active:'Sizda Premium faol.',tgonly:'Sinov Telegram akkaunt bilan ochiladi.',slow:'Biroz kuting.'}[r.err]||'Sinov yoqilmadi.');if(r.ok)boot(1)})});
+  if(r.err==='tgonly'){mdl('<h3>Sinov Telegram hisobi bilan ochiladi</h3><p class="sub2">Hisobingizni Telegram’ga ulang — sinov va natijalar bitta profilda bo‘ladi.</p><div class="acts2" style="margin-top:14px"><button class="ghost" data-x>Bekor</button><button class="pill" data-gl3="1">Telegramni ulash</button></div>');return}
+  toast(r.ok?'Premium 3 kunga ochildi.':{used:'Sinov avval ishlatilgan.',active:'Sizda Premium faol.',slow:'Biroz kuting va qayta urinib ko‘ring.'}[r.err]||'Sinov yoqilmadi. Qayta urinib ko‘ring.');if(r.ok)boot(1)})});

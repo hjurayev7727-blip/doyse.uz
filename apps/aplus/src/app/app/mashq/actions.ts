@@ -7,11 +7,11 @@ import { aiExplain, aiRegrade } from "@/lib/ai-server";
 import { awardBadges } from "@/lib/contest-server";
 import { requireUser } from "@/lib/auth";
 import { existingCourseMock } from "@/lib/mock-server";
-import { notifyAdminsReport } from "@/lib/bot/server";
+import { notifyAdminsReport, notifyUser } from "@/lib/bot/server";
 import { isPracticeMode, PRACTICE_SIZE, practiceCap, scriptOf, submitAnswer, type SubmitResult } from "@/lib/practice";
 import { toScript } from "@/lib/translit";
-import { COIN_PRICE, giveCoins, isWallet, spendCoins } from "@/lib/doyse-wallet";
-import { settleDuel } from "@/lib/social";
+import { COIN_PRICE, earnCoins, isWallet, spendCoins } from "@/lib/doyse-wallet";
+import { pairNudge, settleDuel } from "@/lib/social";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 
 /** Ketma-ket bosilganda (sekin internet) yangi urinish yaratilmasin: 90 soniya ichidagi tugallanmagan urinishga qaytaramiz */
@@ -132,12 +132,15 @@ export async function finishPractice(attemptId: string) {
   await awardBadges(userId);
   // v8: to'g'ri javob — 1 tanga (DOYSE hamyoni, urinishga bir marta); duel — natija va g'olibga tanga
   const tg = profile.telegram_id;
-  await Promise.all([
-    (fin?.correct_count ?? 0) > 0 ? giveCoins(tg, fin?.correct_count ?? 0, `att_${attemptId.replace(/-/g, "")}`).catch(() => null) : null,
-    fin?.label === "duel" ? settleDuel(attemptId, giveCoins).catch(() => null) : null,
+  const [coins] = await Promise.all([
+    (fin?.correct_count ?? 0) > 0 ? earnCoins(userId, tg, fin?.correct_count ?? 0, `att_${attemptId.replace(/-/g, "")}`).catch(() => 0) : 0,
+    pairNudge(userId, (u, html) => notifyUser(u, html, { text: "🎯 Mashq", path: "/app/mashq" })).catch(() => null),
+    fin?.label === "duel" ? settleDuel(attemptId, (t, n, key, u) => earnCoins(u, t, n, key), (u, html, path) => notifyUser(u, html, { text: "⚔️ Natija", path })).catch(() => null) : null,
   ]);
   revalidatePath("/app"); // Bosh reja yangilansin (mijoz keshi, staleTimes)
-  redirect(`/app/mashq/s/${attemptId}/natija${trial ? "?sinov=1" : ""}`);
+  // «+N tanga» natijada faqat haqiqatan berilgan bo'lsa (DOYSE profili yo'q / ko'prik yiqilgan — ko'rsatilmaydi)
+  const q = [trial ? "sinov=1" : "", coins ? `tanga=${coins}` : ""].filter(Boolean).join("&");
+  redirect(`/app/mashq/s/${attemptId}/natija${q ? `?${q}` : ""}`);
 }
 
 const ReportInput = z.object({
@@ -234,9 +237,10 @@ async function jokerTarget(attemptId: string, questionId: number) {
   const { userId, profile } = await requireUser();
   if (!z.uuid().safeParse(attemptId).success || !Number.isSafeInteger(questionId)) return null;
   const admin = createSupabaseAdmin();
-  const { data: a } = await admin.from("attempts").select("mode, question_ids, finished_at").eq("id", attemptId).eq("user_id", userId)
-    .maybeSingle<{ mode: string; question_ids: number[]; finished_at: string | null }>();
-  if (!a || a.finished_at || !isPracticeMode(a.mode) || !a.question_ids.map(Number).includes(questionId)) return null;
+  const { data: a } = await admin.from("attempts").select("mode, label, question_ids, finished_at").eq("id", attemptId).eq("user_id", userId)
+    .maybeSingle<{ mode: string; label: string | null; question_ids: number[]; finished_at: string | null }>();
+  // duelda jokerlar yo'q — tangaga aniq javob sotib olinmasin
+  if (!a || a.finished_at || a.label === "duel" || !isPracticeMode(a.mode) || !a.question_ids.map(Number).includes(questionId)) return null;
   const { count } = await admin.from("attempt_answers").select("*", { count: "exact", head: true }).eq("attempt_id", attemptId).eq("question_id", questionId);
   if (count) return null;
   const { data: q } = await admin.from("questions").select("type, payload, answer, source_note").eq("id", questionId).maybeSingle<{
@@ -244,20 +248,27 @@ async function jokerTarget(attemptId: string, questionId: number) {
   return q ? { q, script: scriptOf(profile), tg: profile.telegram_id } : null;
 }
 
-/** Joker narxi: urinishda birinchisi bepul; keyingisi — tanga. ok bo'lsa hisoblagich oshadi */
-async function payJoker(attemptId: string, kind: "50" | "mod", tg: number | null): Promise<{ ok: true; coin?: number; next: number } | { ok: false; err: string }> {
+/**
+ * Joker: savolga bog'lab atomar olinadi (joker_take, migratsiya 115) — urinishda har turdan birinchisi bepul, keyingisi tanga.
+ * Shu savolga qayta chaqirilsa — saqlangan natija, qayta to'lovsiz. Tanga yechilmasa — ishlatish bekor qilinadi.
+ */
+async function takeJoker(attemptId: string, questionId: number, kind: "50" | "mod", tg: number | null, gone: number[] | null):
+  Promise<{ ok: true; gone: number[] | null; coin?: number; next: number } | { ok: false; err: string }> {
   const admin = createSupabaseAdmin();
   const price = kind === "50" ? COIN_PRICE.joker50 : COIN_PRICE.jokerMod;
-  const { data: row } = await admin.from("attempt_jokers").select("n").eq("attempt_id", attemptId).eq("kind", kind).maybeSingle<{ n: number }>();
-  const n = row?.n ?? 0;
-  let coin: number | undefined;
-  if (n >= 1) {
-    const r = await spendCoins(tg, price, `jk_${attemptId.replace(/-/g, "")}_${kind}_${n}`);
-    if (!isWallet(r)) return { ok: false, err: r.err };
-    coin = r.coin;
+  const { data, error } = await admin.rpc("joker_take", { p_attempt: attemptId, p_question: questionId, p_kind: kind, p_gone: gone });
+  if (error || !data) return { ok: false, err: "retry" };
+  const r = data as { again: boolean; seq: number; gone: number[] | null; paid: boolean };
+  if (r.again) return r.paid ? { ok: true, gone: r.gone, next: price } : { ok: false, err: "retry" };
+  if (r.paid) return { ok: true, gone: r.gone, next: price };
+  const w = await spendCoins(tg, price, `jk_${attemptId.replace(/-/g, "")}_${kind}_${r.seq}`);
+  const use = admin.from("attempt_joker_uses");
+  if (!isWallet(w)) {
+    await use.delete().eq("attempt_id", attemptId).eq("question_id", questionId).eq("kind", kind);
+    return { ok: false, err: w.err };
   }
-  await admin.from("attempt_jokers").upsert({ attempt_id: attemptId, kind, n: n + 1 }, { onConflict: "attempt_id,kind" });
-  return { ok: true, coin, next: price };
+  await use.update({ paid: true }).eq("attempt_id", attemptId).eq("question_id", questionId).eq("kind", kind);
+  return { ok: true, gone: r.gone, coin: w.coin, next: price };
 }
 
 export async function jokerFifty(attemptId: string, questionId: number): Promise<JokerRes> {
@@ -265,16 +276,17 @@ export async function jokerFifty(attemptId: string, questionId: number): Promise
   const opts = t?.q.payload.options?.length ?? 0;
   const right = t?.q.answer.index;
   if (!t || !["single", "fill_blank", "case"].includes(t.q.type) || right == null || opts < 3) return { err: "arg", next: COIN_PRICE.joker50 };
-  const p = await payJoker(attemptId, "50", t.tg);
-  if (!p.ok) return { err: p.err, next: COIN_PRICE.joker50 };
   const wrong = Array.from({ length: opts }, (_, i) => i).filter((i) => i !== right);
-  return { gone: wrong.sort(() => Math.random() - 0.5).slice(0, Math.min(2, opts - 2)), coin: p.coin, next: p.next };
+  const pick = wrong.sort(() => Math.random() - 0.5).slice(0, Math.min(2, opts - 2));
+  const p = await takeJoker(attemptId, questionId, "50", t.tg, pick);
+  if (!p.ok) return { err: p.err, next: COIN_PRICE.joker50 };
+  return { gone: p.gone ?? pick, coin: p.coin, next: p.next };
 }
 
 export async function jokerSource(attemptId: string, questionId: number): Promise<JokerRes> {
   const t = await jokerTarget(attemptId, questionId);
   if (!t?.q.source_note) return { err: "arg", next: COIN_PRICE.jokerMod };
-  const p = await payJoker(attemptId, "mod", t.tg);
+  const p = await takeJoker(attemptId, questionId, "mod", t.tg, null);
   if (!p.ok) return { err: p.err, next: COIN_PRICE.jokerMod };
   return { hint: toScript(t.q.source_note, t.script), coin: p.coin, next: p.next };
 }

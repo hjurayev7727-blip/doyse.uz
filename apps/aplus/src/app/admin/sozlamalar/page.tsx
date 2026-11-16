@@ -55,7 +55,7 @@ export default async function AdminSettings() {
             <b className="block">Dars to‘lov nazorati</b>
             <small className="text-mute">{billingTestMode ? "🧪 Test rejimi: eslatma va so‘rovlar faqat adminlarga, hech kim chiqarilmaydi" : "✅ Real rejim: o‘quvchi va ustozlarga boradi, ustoz chiqara oladi"}</small>
           </span>
-          <ConfirmButton message={billingTestMode ? "Real rejim yoqiladi: eslatmalar o‘quvchilarga, so‘rovlar ustozlarga boradi. Rostdan ham?" : "Test rejimiga qaytariladi. Davom etasizmi?"}
+          <ConfirmButton message={billingTestMode ? "Real rejim yoqilsinmi? Eslatmalar o‘quvchilarga, so‘rovlar ustozlarga boradi." : "Test rejimiga qaytarilsinmi?"} yes={billingTestMode ? "Real rejimni yoqish" : "Testga qaytarish"}
             className={billingTestMode ? "btn-gold shrink-0 px-3! py-2! text-sm!" : "btn-ghost shrink-0 px-3! py-2! text-sm!"}>{billingTestMode ? "Real rejimni yoqish" : "Testga qaytarish"}</ConfirmButton>
         </div>
         <p className="text-xs text-mute">Tartib: to‘lovdan 3 kun, 1 kun oldin va to‘lov kuni eslatma → 3 kun kechikish (har kuni ogohlantirish) → 4-kuni qizil va «Ustozga so‘rov» tugmasi. Chiqarishni faqat ustoz qiladi.</p>

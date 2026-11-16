@@ -100,10 +100,10 @@ export default async function ProfilePage({ searchParams }: PageProps<"/app/prof
         <details id="tahrir" className="card group scroll-mt-20 p-0!">
           <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-5 py-4">
             <span className="min-w-0">
-              <b className="block truncate text-[15px]">{profile.full_name}</b>
+              <b className="block truncate text-[.9375rem]">{profile.full_name}</b>
               <small className="text-mute">{GOAL_LABEL[profile.goal] ?? profile.goal} · {profile.region}</small>
             </span>
-            <span className="shrink-0 text-sm font-bold text-navy group-open:hidden dark:text-gold-text">Tahrirlash</span>
+            <span className="shrink-0 text-sm font-bold text-navy group-open:hidden ">Tahrirlash</span>
           </summary>
           <div className="border-t border-line p-1"><ProfileForm profile={profile} /></div>
         </details>
@@ -140,7 +140,7 @@ export default async function ProfilePage({ searchParams }: PageProps<"/app/prof
           <input type="checkbox" name="visible" defaultChecked={profile.leaderboard_visible} className="accent-cyan-600" />
           Reytingda ko&apos;rinish (faqat ism va familiyaning bosh harfi)
         </label>
-        <button className="btn-ghost px-3! py-2! text-sm!">Saqlash</button>
+        <button className="btn-ghost lg-b px-3! py-2! text-sm!">Saqlash</button>
       </form>
 
       <LiteToggle />
@@ -156,7 +156,7 @@ export default async function ProfilePage({ searchParams }: PageProps<"/app/prof
           ) : (
             <form action="/api/auth/telegram/boglash" method="post">
               <p className="mb-3 text-sm text-mute">Kunlik test, eslatmalar va natijalar botga keladi.</p>
-              <button className="btn-ghost" disabled={!bot}>Telegram&apos;ni bog&apos;lash</button>
+              <button className="btn-ghost lg-b" disabled={!bot}>Telegram&apos;ni bog&apos;lash</button>
             </form>
           )}
         </section>

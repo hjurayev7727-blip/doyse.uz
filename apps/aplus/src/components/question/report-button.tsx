@@ -34,7 +34,7 @@ export function ReportButton({ questionId }: { questionId: number }) {
         placeholder="Nima noto'g'ri? (masalan: javob eskirgan, modda o'zgargan, ikkita to'g'ri javob bor)"
         className="w-full rounded-xl border-2 border-line bg-card px-3 py-2 text-sm outline-none focus:border-cyan"
       />
-      <p className="text-[11.5px] text-mute">Ekspert tasdiqlasa — bu savol bo&apos;yicha birinchi xabar bergan foydalanuvchiga +3 kun Premium.</p>
+      <p className="text-[.75rem] text-mute">Ekspert tasdiqlasa — bu savol bo&apos;yicha birinchi xabar bergan foydalanuvchiga +3 kun Premium.</p>
       <div className="flex items-center gap-2">
         <button disabled={pending || msg.trim().length < 3} className="btn-ghost px-3! py-2! text-sm!">Yuborish</button>
         {status && !status.ok && <span className="text-xs text-no">{status.message}</span>}

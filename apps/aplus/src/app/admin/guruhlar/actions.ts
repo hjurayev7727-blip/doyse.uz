@@ -40,7 +40,7 @@ async function resolveTeacher(form: FormData, actor: string): Promise<{ id: stri
   if (p.role === "student") {
     await admin.from("profiles").update({ role: "teacher" }).eq("id", id);
     await logAdmin(actor, "role", id, { role: "teacher" });
-    await notifyUser(id, "🎓 Sizga A+ Huquq’da <b>ustoz</b> vakolati berildi va guruh biriktirildi.", { text: "👥 Guruhlarim", path: "/ustoz" });
+    await notifyUser(id, "🎓 Sizga DOYSE · A+ platformasida <b>ustoz</b> vakolati berildi va guruh biriktirildi.", { text: "👥 Guruhlarim", path: "/ustoz" }, [], "group");
   }
   return { id };
 }
@@ -96,7 +96,7 @@ export async function createGroup(_prev: GroupFormState, form: FormData): Promis
   if (error) return { ok: false, message: error.message };
   await applyExtras(data.id, t.id, g);
   await logAdmin(userId, "group_create", data.id, { name: g.name.data });
-  await notifyUser(t.id, `👥 Sizga yangi guruh biriktirildi: <b>${esc(g.name.data)}</b>`, { text: "👥 Guruh", path: `/ustoz/guruh?g=${data.id}` });
+  await notifyUser(t.id, `👥 Sizga yangi guruh biriktirildi: <b>${esc(g.name.data)}</b>`, { text: "👥 Guruh", path: `/ustoz/guruh?g=${data.id}` }, [], "group");
   revalidatePath("/admin/guruhlar");
   redirect(`/admin/guruhlar/${data.id}`);
 }
@@ -118,8 +118,8 @@ export async function updateGroup(_prev: GroupFormState, form: FormData): Promis
   await applyExtras(id, t.id, g);
   await logAdmin(userId, "group_update", id, old?.teacher_id !== t.id ? { teacher: "almashtirildi" } : {});
   if (old && old.teacher_id !== t.id) {
-    await notifyUser(t.id, `👥 Sizga guruh biriktirildi: <b>${esc(g.name.data)}</b>`, { text: "👥 Guruh", path: `/ustoz/guruh?g=${id}` });
-    await notifyUser(old.teacher_id, `«${esc(g.name.data)}» guruhi boshqa ustozga o‘tkazildi.`);
+    await notifyUser(t.id, `👥 Sizga guruh biriktirildi: <b>${esc(g.name.data)}</b>`, { text: "👥 Guruh", path: `/ustoz/guruh?g=${id}` }, [], "group");
+    await notifyUser(old.teacher_id, `«${esc(g.name.data)}» guruhi boshqa ustozga o‘tkazildi.`, undefined, [], "group");
   }
   revalidatePath(`/admin/guruhlar/${id}`);
   revalidatePath("/admin/guruhlar");
@@ -143,7 +143,7 @@ export async function removeMember(form: FormData) {
   const { userId, group } = await groupAccess(id);
   await createSupabaseAdmin().from("group_members").delete().eq("group_id", id).eq("user_id", user);
   await logAdmin(userId, "group_remove", user, { group: id });
-  await notifyUser(user, `Siz «${esc(group.name)}» guruhidan chiqarildingiz. Savol bo‘lsa — ustozingizga yoki @Sulton_Jurayev ga yozing.`);
+  await notifyUser(user, `Siz «${esc(group.name)}» guruhidan chiqarildingiz. Savol bo‘lsa — ustozingizga yoki @Sulton_Jurayev ga yozing.`, undefined, [], "group");
   revalidatePath(`/admin/guruhlar/${id}`);
 }
 
@@ -161,7 +161,7 @@ export async function moveMember(form: FormData) {
   await admin.from("group_members").upsert({ group_id: to, user_id: user, paid_until: m.paid_until }, { onConflict: "group_id,user_id" });
   await admin.from("group_members").delete().eq("group_id", from).eq("user_id", user);
   await logAdmin(userId, "group_move", user, { from, to });
-  await notifyUser(user, `👥 Siz <b>${esc(g.name)}</b> guruhiga o‘tkazildingiz.`, { text: "📚 Dars", path: "/app/dars" });
+  await notifyUser(user, `👥 Siz <b>${esc(g.name)}</b> guruhiga o‘tkazildingiz.`, { text: "📚 Dars", path: "/app/dars" }, [], "group");
   revalidatePath(`/admin/guruhlar/${from}`);
 }
 
@@ -183,7 +183,7 @@ export async function addMember(_prev: GroupFormState, form: FormData): Promise<
   await admin.from("group_members").upsert({ group_id: id, user_id: data[0].id, paid_until }, { onConflict: "group_id,user_id" });
   if (months && !g?.grants_premium) await admin.rpc("add_premium_days", { p_user: data[0].id, p_days: months * 30, p_source: "group" });
   await logAdmin(userId, "group_add", data[0].id, { group: id, months });
-  await notifyUser(data[0].id, `👥 Siz <b>${esc(g?.name ?? "guruh")}</b> guruhiga qo‘shildingiz. Vazifalar «Dars» bo‘limida chiqadi.`, { text: "📚 Dars", path: "/app/dars" });
+  await notifyUser(data[0].id, `👥 Siz <b>${esc(g?.name ?? "guruh")}</b> guruhiga qo‘shildingiz. Vazifalar «Dars» bo‘limida chiqadi.`, { text: "📚 Dars", path: "/app/dars" }, [], "group");
   revalidatePath(`/admin/guruhlar/${id}`);
   return { ok: true, message: `${data[0].full_name} qo‘shildi` };
 }

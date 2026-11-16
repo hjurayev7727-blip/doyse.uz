@@ -58,14 +58,16 @@ const serGo = (env, chat, u) => say(env, chat, '📺 <b>Kunlik serial · NurPay 
 const appKb = (env, L) => ({ inline_keyboard: [[{ text: t(L, 'btnStart'), web_app: { url: appUrl(env) } }]] });
 const teacherKb = env => ({ inline_keyboard: [[{ text: '📲 DOYSE', web_app: { url: panelUrl(env) } }]] });
 // Bir martalik: eski pastki klaviaturani olib tashlash va chat menyusi tugmasini panelga ulash (kv mb2_<tg>)
+const KB_OLD = Date.parse('2026-10-10T00:00:00+05:00');   // 10.10 dan keyin kelganlarda eski pastki klaviatura yo'q — «menyu yangilandi» xabari kerak emas
+const oldUser = u => Number(u.ts) > 0 && Number(u.ts) < KB_OLD;
 async function staffMenu(S, env, u, chat) {
   // v30 (10.10): eski xodim klaviaturasi (🖥 SHTAB · 🎓 Seminar · 📋 Bugungi hisobot · 🔗 Taklif havolasi · ❓ Yo‘riqnoma) Telegram'da qolib ketgan —
   // reply-klaviatura faqat remove_keyboard bilan o'chadi; har xodimga bir marta (kv kbrm_<tg>). Buyruqlar (/seminar /hisobot /taklif /yoriqnoma) ishlayveradi.
-  if (!(await S.get('kbrm_' + u.tg))) { await S.set('kbrm_' + u.tg, 1); await say(env, chat, '🧹 Eski menyu olib tashlandi — hammasi pastdagi <b>«DOYSE»</b> tugmasida.', { remove_keyboard: true }); }
+  if (!(await S.get('kbrm_' + u.tg))) { await S.set('kbrm_' + u.tg, 1); if (oldUser(u)) await say(env, chat, '🧹 Eski menyu olib tashlandi — hammasi pastdagi <b>«DOYSE»</b> tugmasida.', { remove_keyboard: true }); }
   if (await S.get('mb2_' + u.tg)) return;
   await S.set('mb2_' + u.tg, 1);
   try { await tgApi(env, 'setChatMenuButton', { chat_id: chat, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: panelUrl(env) } } }); } catch {}
-  await say(env, chat, '✨ <b>Menyu soddalashdi</b>\nEndi hamma narsa bitta joyda: pastdagi <b>«DOYSE»</b> tugmasi → Bugun · Seminar · ' + (u.r === 't' ? 'Odamlar' : 'Guruhim') + ' · Profil.\nSeminar telefondan ochiladi va boshqariladi, ekran — kompyuterda doyse.uz/doska.', { remove_keyboard: true });
+  if (oldUser(u)) await say(env, chat, '✨ <b>Menyu soddalashdi</b>\nEndi hamma narsa bitta joyda: pastdagi <b>«DOYSE»</b> tugmasi → Bugun · Seminar · ' + (u.r === 't' ? 'Odamlar' : 'Guruhim') + ' · Profil.\nSeminar telefondan ochiladi va boshqariladi, ekran — kompyuterda doyse.uz/doska.', { remove_keyboard: true });
 }
 // 06.10: ustoz uchun 1 daqiqalik yo'riqnoma
 const T_GUIDE = '❓ <b>DOYSE — ustoz yo‘riqnomasi</b>\n\nHammasi pastdagi <b>«DOYSE»</b> tugmasida: Bugun · Seminar · Guruhim · Profil.\n\n' +
@@ -85,7 +87,7 @@ const arB = gr => arenaOfGr(gr) || arenaOfGr('DHN');   // 09.10 kech: arena fanl
 const dhnKb = (env, L, gr = 'DHN') => ({ inline_keyboard: [[{ text: arB(gr).ic + ' DOYSE · ' + arB(gr).short, web_app: { url: appUrl(env) } }]] });
 const menuKb = (env, L, gr) => isArenaGr(gr) ? dhnKb(env, L, gr) : ({ inline_keyboard: [[{ text: t(L, 'btnStart'), web_app: { url: appUrl(env) } }]] });
 async function kbClean(S, env, u, chat) { if (await S.get('kbrm_' + u.tg)) return; await S.set('kbrm_' + u.tg, 1);
-  await say(env, chat, '🧹 Menyu yangilandi — hammasi chap pastdagi <b>«DOYSE»</b> tugmasida.\nBuyruqlar: /quiz · /natija · /premium · /sozlama', { remove_keyboard: true }); }
+  if (oldUser(u)) await say(env, chat, '🧹 Menyu yangilandi — hammasi chap pastdagi <b>«DOYSE»</b> tugmasida.\nBuyruqlar: /quiz · /natija · /premium · /sozlama', { remove_keyboard: true }); }
 const langKb = () => ({ inline_keyboard: [[{ text: 'O‘zbekcha', callback_data: 'l_uz' }, { text: 'Русский', callback_data: 'l_ru' }]] });   // v30 (audit): ingliz tili olib tashlandi (7 kishi → rus)
 const groupKb = () => ({ inline_keyboard: chunk(GROUPS.filter(g => !isArenaGr(g)).map(g => ({ text: g, callback_data: 'g_' + g })), 3) });
 const setKb = (L, o) => ({ inline_keyboard: OPTS.map(k => [{ text: (o[k] ? t(L, 'on') : t(L, 'off')) + ' ' + t(L, 'opt' + k[0].toUpperCase() + k.slice(1)), callback_data: 'o_' + k }]) });
@@ -100,7 +102,10 @@ export async function tgWebhook(req, env, ctx, S) {
   let u; try { u = await req.json(); } catch { return new Response('bad', { status: 400 }); }
   const dm = u?.message; if (dm?.chat && Number(dm.chat.id) === DHN_CHAT_ID && dm.message_id && isTechMsg(dm)) ctx.waitUntil(logDhnMsg(env.DB, dm.chat.id, dm.message_id, Math.floor(Date.now() / 1000)).catch(e => console.error('dhn_log', e?.stack || e)));   // v34: DHN xabar ID si (tozalash uchun)
   if (!tgWanted(u, env)) return new Response('ok');          // 08.10: guruhlardagi oddiy xabarlar — bazaga tegmasdan (D1 so'rovi yo'q)
-  try { await REPLY.run(1, async () => { await loadGroups(S); await onUpdate(S, env, u); }); } catch (e) { console.error(e?.stack || e); }
+  try { await REPLY.run(1, async () => { await loadGroups(S); await onUpdate(S, env, u); }); } catch (e) {
+    console.error(e?.stack || e);
+    if (u?.pre_checkout_query || u?.message?.successful_payment) return new Response('retry', { status: 500 });   // 16.11: to'lov yangilanishi yo'qolmasin — Telegram qayta yuboradi
+  }
   return new Response('ok');
 }
 
@@ -177,6 +182,9 @@ async function onPrivate(S, env, m) {
       if (tmp.room) { await say(env, chat, t(L, 'live', { g: u.gr, m: '' }), joinKb(env, L, tmp.room)); delete tmp.room; }
       u.tmp = JSON.stringify(tmp); return saveUser(S, u);
     }
+    // 16.11: Telegram tilni bersa — til qadami yo'q (ru → rus, qolgani → o'zbek); almashtirish: /til
+    const lc = (m.from.language_code || '').slice(0, 2);
+    if (lc) { u.lang = lc === 'ru' ? 'ru' : 'uz'; u.st = 'app'; u.tmp = JSON.stringify(tmp); await saveUser(S, u); return say(env, chat, t(u.lang, 'welcomeApp'), appKb(env, u.lang)); }
     u.st = 'lang'; u.tmp = JSON.stringify(tmp); await saveUser(S, u);
     return say(env, chat, t(L, 'hello'), langKb());
   }
@@ -470,13 +478,14 @@ async function onGroupMsg(S, env, m) {
   if (m.migrate_from_chat_id) return S.db.prepare('UPDATE tg_chat SET chat = ? WHERE chat = ?').bind(m.chat.id, m.migrate_from_chat_id).run();
   const text = String(m.text || '').trim(); if (!/^\/bind(@\w+)?(\s|$)/.test(text)) return;
   const u = await getUser(S, m.from.id), L = u?.lang || 'uz';
-  if (!u || (u.r !== 't' && u.r !== 'w')) return say(env, m.chat.id, t(L, 'chatNo'));
+  // 16.11: guruh chatiga texnik javob tushmaydi — xato yozgan odamning shaxsiy chatiga (bot bilan yozishmagan bo'lsa — jim)
+  if (!u || (u.r !== 't' && u.r !== 'w')) return say(env, m.from.id, t(L, 'chatNo')).catch(() => {});
   const g = text.split(/\s+/)[1] || '', mine = await myGroups(S, u);
-  if (!isGroup(g) || !mine.includes(g)) return say(env, m.chat.id, t(L, 'askGroup') + ' ' + mine.map(x => '/bind ' + x).join(', '));
+  if (!isGroup(g) || !mine.includes(g)) return say(env, m.from.id, '«' + escHtml(str(m.chat.title, 80) || 'Guruh') + '» chatini bog‘lash uchun guruh raqamini yozing: ' + (mine.map(x => '/bind ' + x).join(', ') || 'sizga hali guruh biriktirilmagan — adminga yozing.')).catch(() => {});
   await S.db.prepare('INSERT INTO tg_chat (gr, chat, title, ts) VALUES (?, ?, ?, ?) ON CONFLICT(gr) DO UPDATE SET chat = excluded.chat, title = excluded.title, ts = excluded.ts')
     .bind(g, m.chat.id, str(m.chat.title, 80), now()).run();
   await say(env, m.chat.id, t(L, 'chatBound', { g }));
-  return say(env, m.chat.id, inviteText(g), inviteKb(env, g));   // 06.10: guruh chatiga taklif
+  return say(env, m.chat.id, inviteText(g), inviteKb(await inviteLink(S, g)));   // 06.10: guruh chatiga taklif (16.11: havola obyekt emas, matn)
 }
 // 06.10: guruhga taklif — havola bosilsa guruh avtomatik tanlanadi, faqat telefon va ism so'raladi
 // v31: ustozning maxfiy guruh havolasi (startapp=j_<kod>; «Yangi havola» bilan almashadi) — guruhga qo'shiladi va jamoa tanlanadi
@@ -488,8 +497,8 @@ async function inviteCmd(S, u, chat) {
   const env = S.env || {};
   for (const g of await myGroups(S, u)) {
     const link = await inviteLink(S, g);
-    await tgApi(env, 'sendPhoto', { chat_id: chat, photo: 'https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=20&data=' + encodeURIComponent(link),
-      caption: '🔗 <b>' + escHtml(g) + '-guruh taklif havolasi</b>\n' + link + '\n\nGuruh chatiga yuboring yoki QR ni sinfda ko‘rsating. Bosgan talaba shu guruhga qo‘shiladi va jamoasini tanlaydi.\n<i>Guruh chatiga botni qo‘shib, /bind ' + escHtml(g) + ' yozsangiz — taklif xabari o‘zi chiqadi.</i>', parse_mode: 'HTML' }).catch(() => {});
+    // 16.11: maxfiy havola uchinchi tomon QR xizmatiga yuborilmaydi; QR — panelda (Guruhim → Taklif)
+    await say(env, chat, '🔗 <b>' + escHtml(g) + '-guruh taklif havolasi</b>\n' + escHtml(link) + '\n\nGuruh chatiga yuboring. Bosgan talaba shu guruhga qo‘shiladi va jamoasini tanlaydi. QR kod — panelda: Guruhim → Taklif.\n<i>Guruh chatiga botni qo‘shib, /bind ' + escHtml(g) + ' yozsangiz — taklif xabari o‘zi chiqadi.</i>');
     await say(env, chat, inviteText(g), inviteKb(link));
   }
 }
@@ -504,12 +513,12 @@ async function teacherLink(S, env, u, chat, code) {
     const T = (await S.get('tch', [])).find(x => x.id === c.tid); if (!T) return say(env, chat, t(L, 'tBadCode'));
     Object.assign(u, { r: 'w', st: 'ok', gr: null, name: T.name, pk: null, ts: now(), opt: JSON.stringify({ ...optOf(u), tid: T.id, adm: 0 }) });
     await saveUser(S, u);
-    await tgApi(env, 'setChatMenuButton', { chat_id: chat, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: appUrl(env) } } });
+    await tgApi(env, 'setChatMenuButton', { chat_id: chat, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: panelUrl(env) } } });
     return say(env, chat, '✅ ' + escHtml(T.name) + ', bot ulandi. Guruhlaringiz: ' + escHtml((T.groups || []).join(', ')) + '.\nHammasi pastdagi «DOYSE» tugmasida. Seminar hisobotlari, kirish so‘rovlari va halollik ogohlantirishlari shu yerga keladi.', teacherKb(env, L));
   }
   Object.assign(u, { r: 't', st: 'ok', gr: null, name: 'Shtab', pk: null, ts: now(), opt: JSON.stringify({ ...optOf(u), adm: 0 }) });
   await saveUser(S, u);
-  await tgApi(env, 'setChatMenuButton', { chat_id: chat, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: appUrl(env) } } });
+  await tgApi(env, 'setChatMenuButton', { chat_id: chat, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: panelUrl(env) } } });
   await tgApi(env, 'setMyCommands', { commands: T_CMDS.map(([command, description]) => ({ command, description })), scope: { type: 'chat', chat_id: chat } }).catch(() => {});
   return say(env, chat, t(L, 'tLinked') + '\n\n🎓 /seminar — seminarni botdan ochish va boshqarish\n📋 /hisobot — bugungi hisobot (har kuni 21:00 da avtomatik)', teacherKb(env, L));
 }
@@ -522,6 +531,8 @@ const tqKb = r => ({ inline_keyboard: [...(r.src === 'sayt' ? [] : chunk(GROUPS.
 const tqText = r => '🧑‍🏫 <b>Ustoz so‘rovi</b>' + (r.src === 'sayt' ? ' · sayt' : '') + (r.prem ? ' · ⭐ Premium' : '') + '\n<a href="tg://user?id=' + r.tg + '">' + escHtml(r.name) + '</a>' + (r.un ? ' @' + escHtml(r.un) : '') +
   (r.tel ? '\n📞 ' + escHtml(r.tel) : '') + (r.ish ? '\n🏛 ' + escHtml(r.ish) : '') + ((r.ijt || []).length ? '\n🔗 ' + r.ijt.map(escHtml).join('\n🔗 ') : '') + (r.taklif ? '\n💬 ' + escHtml(r.taklif) : '') +
   '\nGuruhlarini belgilang va tasdiqlang.';
+// 16.11: rad javobida sabab (bo'lsa) va bitta keyingi qadam
+const tchNoText = why => 'Ustozlik so‘rovingiz tasdiqlanmadi.' + (why ? '\nSabab: ' + escHtml(why) : '') + '\n\nIsh joyingiz va guruhlaringizni ko‘rsatib, doyse.uz → «Ustoz bo‘lish» orqali qayta ariza yuboring.';
 // 8-poll: saytdagi «Ustoz bo'lish» arizasi ham adminlarga shu tugmalar bilan boradi
 export async function tchNotify(S, r) { const results = await adminRows(S); enqueue(S, results.map(a => msg(a.tg, tqText(r), tqKb(r)))); }
 async function tchRequest(S, env, u, chat, from) {
@@ -540,7 +551,7 @@ export async function tchAdd(S, env, tg, groups, name) {
   if (u.pk) await stokDropFor(S, tg);
   Object.assign(u, { r: 'w', st: 'ok', gr: null, name: T.name, pk: null, ts: now(), tmp: '{}', opt: JSON.stringify({ ...optOf(u), tid: T.id, adm: 0 }) });
   await saveUser(S, u); await S.del('tq_' + tg);
-  if (env.BOT_TOKEN) await tgApi(env, 'setChatMenuButton', { chat_id: tg, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: appUrl(env) } } }).catch(() => {});
+  if (env.BOT_TOKEN) await tgApi(env, 'setChatMenuButton', { chat_id: tg, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: panelUrl(env) } } }).catch(() => {});   // 16.11: birinchi bosishda panel (talaba ilovasi emas)
   if (hasBot(S)) enqueue(S, [msg(tg, '✅ ' + escHtml(T.name) + ', siz DOYSE ustozisiz. Guruhlaringiz: ' + escHtml(groups.join(', ')) + '.\n\n«DOYSE» tugmasi — bugungi holat, seminar, guruhingiz, profil.', teacherKb(env, u.lang)), msg(tg, T_GUIDE)]);
   return { ok: 1, id: T.id };
 }
@@ -550,7 +561,7 @@ async function tchReqCb(S, env, q, d) {
   const done = text => tgApi(env, 'editMessageText', { chat_id: chat, message_id: mid, text, parse_mode: 'HTML' }).catch(() => {});
   if (!r) return done('ℹ️ So‘rov allaqachon ko‘rib chiqilgan.');
   if (k === 'tg') { const s = new Set(r.groups || []); s.has(g) ? s.delete(g) : s.add(g); r.groups = [...s]; await S.set('tq_' + tg, r); return tgApi(env, 'editMessageReplyMarkup', { chat_id: chat, message_id: mid, reply_markup: tqKb(r) }).catch(() => {}); }
-  if (k === 'tn') { await S.del('tq_' + tg); if (hasBot(S)) enqueue(S, [msg(tg, 'So‘rovingiz tasdiqlanmadi. Savol bo‘lsa — admin bilan bog‘laning.')]); return done('❌ Rad etildi: ' + escHtml(r.name)); }
+  if (k === 'tn') { await S.del('tq_' + tg); if (hasBot(S)) enqueue(S, [msg(tg, tchNoText(''))]); return done('❌ Rad etildi: ' + escHtml(r.name)); }
   if (r.src === 'sayt') { await ustAdd(S, tg, r); if (hasBot(S)) enqueue(S, [msg(tg, '✅ Arizangiz tasdiqlandi. doyse.uz → Ustoz bo‘limida sinf ochishingiz mumkin.')]); return done('✅ Ustoz (sayt): ' + escHtml(r.name)); }
   if (!(r.groups || []).length) return tgApi(env, 'answerCallbackQuery', { callback_query_id: q.id, text: 'Avval guruh(lar)ni belgilang', show_alert: true }).catch(() => {});
   const x = await tchAdd(S, env, tg, r.groups, r.name);
@@ -605,13 +616,15 @@ async function hmac(key, data) {
   return new Uint8Array(await crypto.subtle.sign('HMAC', k, new TextEncoder().encode(data)));
 }
 const hex = a => [...a].map(b => b.toString(16).padStart(2, '0')).join('');
-export async function checkInitData(init, token, maxAge = 7 * 864e5) {
+const same = (a, b) => { if (a.length !== b.length) return false; let x = 0; for (let i = 0; i < a.length; i++) x |= a.charCodeAt(i) ^ b.charCodeAt(i); return x === 0; };   // vaqtga chidamli
+// 16.11: imzo 24 soat amal qiladi (avval 7 kun — o'g'irlangan initData bir hafta ishlardi)
+export async function checkInitData(init, token, maxAge = 864e5) {
   if (!token || typeof init !== 'string' || init.length > 4096) return null;
   const p = new URLSearchParams(init), hash = p.get('hash'); if (!hash) return null;
   p.delete('hash');
   const dcs = [...p.entries()].sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0).map(([k, v]) => k + '=' + v).join('\n');
   const calc = hex(await hmac(await hmac('WebAppData', token), dcs));
-  if (calc !== hash) return null;
+  if (!same(calc, hash)) return null;
   if (now() - Number(p.get('auth_date') || 0) * 1000 > maxAge) return null;
   let user = null; try { user = JSON.parse(p.get('user') || 'null'); } catch {}
   return user?.id ? { user, start: p.get('start_param') || '' } : null;
@@ -818,7 +831,8 @@ export async function weeklyLiga(S, main = false) {
   const top10 = await topWeek(S, null, 10, true);
   if (top10.length) {
     const { results } = await S.db.prepare('SELECT DISTINCT chat FROM tg_chat').all();
-    for (const c of results) items.push(msg(c.chat, '🏅 <b>O‘tgan haftaning eng faol talabalari</b>\n\n' + top10.map((x, i) => prow(x, i) + (x.gr ? ' <i>(' + escHtml(x.gr) + ')</i>' : '')).join('\n') + '\n\nBall — to‘g‘ri javoblar soni. Bu hafta ham 🎯 /quiz!'));
+    const kb = { inline_keyboard: [[{ text: 'Bugungi vazifa', url: 'https://t.me/' + (S.env?.BOT_USERNAME || 'doyse_uz_bot') + '?startapp=hub_daily' }]] };   // guruh chatida web_app tugma ishlamaydi — startapp havolasi
+    for (const c of results) items.push(msg(c.chat, '🏅 <b>O‘tgan haftaning eng faol talabalari</b>\n\n' + top10.map((x, i) => prow(x, i) + (x.gr ? ' <i>(' + escHtml(x.gr) + ')</i>' : '')).join('\n') + '\n\nBall — to‘g‘ri javoblar soni. Bu hafta o‘rningizni pastdagi tugma orqali oling.', kb));
   }
   return enqueue(S, items);
 }
@@ -831,13 +845,18 @@ export async function notifyTeachers(S, key, v, extra, kb) {
   return enqueue(S, items.map(it => ({ ...it, p: { ...it.p, _i: 1 } })));   // 18.10: ichki xabar — MUTE da ham ketadi
 }
 
-// Kunlik: hisobot + zaxira fayli o'qituvchilarga
+// 16.11: texnik xabarlar (server xatosi, kunlik holat) — faqat sayt adminlariga (SAYT_ADMINS), oddiy ustozga emas
+async function notifyAdmins(S, key, v) {
+  const all = await adminRows(S, 'tg, lang');
+  return enqueue(S, all.map(a => { const x = msg(a.tg, t(a.lang, key, v)); x.p._i = 1; return x; }));   // _i — ichki xabar (MUTE da ham ketadi)
+}
+// Kunlik: hisobot + zaxira fayli adminlarga
 export async function dailyTg(S) {
   if (!hasBot(S)) return;
   const y = dayTK(now() - 864e5);
   const st = await S.db.prepare("SELECT n FROM stat WHERE day = ? AND k = 'req'").bind(y).first();
   const c = await S.db.prepare("SELECT (SELECT COUNT(*) FROM arch) ar, (SELECT COUNT(*) FROM tg_user WHERE r = 's' AND st = 'ok') tu, (SELECT COUNT(*) FROM tg_user WHERE r = 's' AND st = 'ok' AND ts > ?) nu").bind(now() - 864e5).first();
-  await notifyTeachers(S, 'tDaily', { d: dayTK(), req: st?.n || 0, nu: c.nu, tu: c.tu, ar: c.ar });
+  await notifyAdmins(S, 'tDaily', { d: dayTK(), req: st?.n || 0, nu: c.nu, tu: c.tu, ar: c.ar });
   // v14: zaxira fayli navbatsiz (har o'qituvchiga bitta so'rov) — katta fayl DO SQLite qatoriga sig'maydi
   const list = await adminRows(S); if (!list.length) return;   // 10.11: to'liq zaxira faqat SAYT_ADMINS ga
   const f = await backupFile(S);
@@ -850,7 +869,7 @@ export async function tgErr(S, where, m) {
   const last = Number(await S.get('tgerr', 0));
   if (now() - last < 30 * 60e3) return;
   await S.set('tgerr', now());
-  return notifyTeachers(S, 'tErr', { w: where, m });
+  return notifyAdmins(S, 'tErr', { w: where, m });
 }
 
 export const ADMIN_TG = {
@@ -947,7 +966,7 @@ export const ADMIN_TG = {
   // v23: ustoz so'rovlari (panel)
   async 'tch.reqs'(S) { const { results } = await S.db.prepare("SELECT v FROM kv WHERE k >= 'tq_' AND k < 'tq_\uffff'").all(); return { ok: 1, list: results.map(x => { try { return JSON.parse(x.v); } catch { return null; } }).filter(Boolean).sort((a, b) => b.ts - a.ts), link: 'https://t.me/' + (S.env?.BOT_USERNAME || 'doyse_uz_bot') + '?start=ustoz' }; },
   async 'tch.approve'(S, b) { const r = await S.get('tq_' + Number(b.tg)); if (!r) return { err: 'none' }; if (r.src === 'sayt') { await ustAdd(S, r.tg, r); if (hasBot(S)) enqueue(S, [msg(r.tg, '✅ Arizangiz tasdiqlandi. doyse.uz → Ustoz bo‘limida sinf ochishingiz mumkin.')]); return { ok: 1 }; } return tchAdd(S, S.env || {}, Number(b.tg), b.groups, r.name); },
-  async 'tch.reject'(S, b) { const r = await S.get('tq_' + Number(b.tg)); if (!r) return { err: 'none' }; await S.del('tq_' + r.tg); if (hasBot(S)) enqueue(S, [msg(r.tg, 'So‘rovingiz tasdiqlanmadi.')]); return { ok: 1 }; },
+  async 'tch.reject'(S, b) { const r = await S.get('tq_' + Number(b.tg)); if (!r) return { err: 'none' }; await S.del('tq_' + r.tg); if (hasBot(S)) enqueue(S, [msg(r.tg, tchNoText(str(b.sabab, 200)))]); return { ok: 1 }; },   // sabab — panel (ixtiyoriy)
   async 'tg.unlink'(S, b) {
     const g = String(b.gr || ''), name = cleanName(b.name, 40); if (!isGroup(g) || !name) return { err: 'bad' };
     const u = await S.db.prepare("SELECT tg, pk FROM tgu WHERE r = 's' AND gr = ? AND lower(name) = lower(?)").bind(g, name).first();
@@ -976,7 +995,7 @@ export const ADMIN_TG = {
   },
 
   async 'tg.test'(S) {             // o'qituvchilarga sinov xabari
-    await notifyTeachers(S, 'tErr', { w: 'test', m: 'DOYSE → Telegram aloqasi ishlayapti ✅' });
-    return { ok: 1, n: (await teachers(S)).length };
+    await notifyAdmins(S, 'tErr', { w: 'test', m: 'DOYSE → Telegram aloqasi ishlayapti ✅' });
+    return { ok: 1, n: (await adminRows(S)).length };
   }
 };

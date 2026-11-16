@@ -6,6 +6,7 @@ import { fitReceipt, safeAction } from "@/lib/receipt-client";
 import { starsFor } from "@/lib/stars-price";
 import { markGroupCardCheckout, paymeGroupUrl, requestGroup, starsInvoiceGroup } from "./actions";
 import { SheetSelect } from "@/components/sheet-select";
+import { Ico } from "@/components/ico";
 
 type Group = { id: number; name: string; teacher_name: string };
 type Option = { code: string; title: string; price_uzs: number; list_price_uzs?: number };
@@ -63,7 +64,7 @@ export function RequestForm({ groups, options: common, optionsByGroup = {}, card
 
       {credit > 0 && (
         <p className="rounded-xl bg-ok-soft px-4 py-3 text-sm font-semibold text-ok">
-          💎 Pulga olgan Premium’ingizning qolgan qismi ({sum(credit)}) Dars narxidan ayirildi — kuyib ketmaydi.
+          <Ico e="💎" /> Pulga olgan Premium’ingizning qolgan qismi ({sum(credit)}) Dars narxidan ayirildi — kuyib ketmaydi.
         </p>
       )}
       <fieldset>
@@ -73,7 +74,7 @@ export function RequestForm({ groups, options: common, optionsByGroup = {}, card
             const off = offOf(o);
             return (
               <label key={o.code} className="relative flex cursor-pointer items-center justify-between gap-3 rounded-[16px] border-2 border-line px-4 py-3.5 transition has-[:checked]:border-gold has-[:checked]:bg-gold-soft">
-                {off > 0 && <span className="absolute -top-2.5 left-4 rounded-full bg-gold-grad px-2 py-0.5 text-[10.5px] font-extrabold text-navy">{o.code === best?.code ? "Eng foydali · " : ""}−{off}%</span>}
+                {off > 0 && <span className="absolute -top-2.5 left-4 rounded-full bg-gold-grad px-2 py-0.5 text-[.75rem] font-extrabold text-navy">{o.code === best?.code ? "Eng foydali · " : ""}−{off}%</span>}
                 <span className="flex min-w-0 items-center gap-2.5 font-bold">
                   <input type="radio" name="option" value={o.code} checked={option === o.code} onChange={() => setOption(o.code)} className="shrink-0 accent-amber-600" />
                   {/* «Nomi (izoh)» — izoh kichik qatorda */}
@@ -81,7 +82,7 @@ export function RequestForm({ groups, options: common, optionsByGroup = {}, card
                 </span>
                 <span className="shrink-0 whitespace-nowrap text-right tabular-nums leading-tight">
                   {o.list_price_uzs ? <s className="block text-xs text-mute">{sum(o.list_price_uzs)}</s> : null}
-                  <b className="text-[17px]">{sum(o.price_uzs)}</b>
+                  <b className="text-[1.0625rem]">{sum(o.price_uzs)}</b>
                 </span>
               </label>
             );
@@ -104,7 +105,7 @@ export function RequestForm({ groups, options: common, optionsByGroup = {}, card
               <div className="space-y-3">
                 <div className="flex items-center justify-between gap-3 rounded-[16px] bg-bg px-4 py-3">
                   <span className="min-w-0">
-                    <b className="block font-mono text-[17px] tracking-wider">{card.number}</b>
+                    <b className="block font-mono text-[1.0625rem] tracking-wider">{card.number}</b>
                     {card.holder && <small className="text-mute">{card.holder}</small>}
                   </span>
                   <button type="button" onClick={() => { void navigator.clipboard?.writeText(card.number.replace(/\s/g, "")); setCopied(true); }}
@@ -133,7 +134,7 @@ export function RequestForm({ groups, options: common, optionsByGroup = {}, card
                   {pending ? "Yuborilmoqda…" : "So‘rov yuborish"}
                 </button>
                 {!fileName && <p className="-mt-1 text-center text-xs text-mute">Avval to‘lov chekini yuklang</p>}
-                <p className="text-center text-[11.5px] text-mute">Admin chekni tekshiradi — tasdiqlansa guruhga, Telegram guruhga qo‘shilasiz va Premium yoqiladi. Soxta chek — blok.</p>
+                <p className="text-center text-[.75rem] text-mute">Admin chekni tekshiradi — tasdiqlansa guruhga, Telegram guruhga qo‘shilasiz va Premium yoqiladi. Soxta chek — blok.</p>
               </div>
             )}
           />

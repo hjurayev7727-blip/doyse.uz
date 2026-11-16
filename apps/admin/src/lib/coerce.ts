@@ -2,7 +2,7 @@
 type P = Record<string, unknown>;
 const LIST = new Set(["ids", "users"]);   // har qatorda bitta qiymat → massiv (A+ form.getAll)
 const COMMA = new Set(["teams", "groups"]);   // vergul bilan → massiv (nomda bo'sh joy bo'lishi mumkin)
-const TEXT = new Set(["v", "text", "body", "message", "title", "note", "reason", "name", "caption"]);   // matn — o'zgarishsiz (raqam yoki «{» bilan boshlansa ham)
+const TEXT = new Set(["v", "text", "body", "message", "title", "note", "reason", "name", "caption", "sabab"]);   // matn — o'zgarishsiz (raqam yoki «{» bilan boshlansa ham)
 
 // Forma qiymatlari: raqam → son, { yoki [ → JSON, ro'yxat maydoni → massiv, bo'sh → tashlanadi
 export function coerceForm(p: Record<string, string>): P {

@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { Suspense } from "react";
 import { DiscountCountdown } from "@/components/discount-countdown";
-import { activeDiscount } from "@/lib/discount";
+import { activeDiscount, type Discount } from "@/lib/discount";
 import { PremiumMark } from "@/components/v7/kristall";
 import { PremiumNudge } from "@/components/v7/premium-nudge";
 import { CHANNEL_URL, needsChannelGate } from "@/lib/channel-gate";
@@ -123,12 +122,14 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
   const daysLeft = daysUntil(exam);
   // v8: seriya muzlatgichi — kecha o'tkazilgan bo'lsa (oxirgi faol kun 2 kun oldin), DOYSE hamyonidagi muzlatgichdan bittasi ishlatiladi
   let lastActive = profile.last_active_on;
+  let froze = false;
   if (profile.streak_days > 0 && lastActive && (Date.parse(today) - Date.parse(lastActive)) / 86_400_000 === 2) {
     const yest = new Date(Date.parse(today) - 86_400_000).toISOString().slice(0, 10);
     const r = await spendFreeze(profile.telegram_id, `fz_${userId.replace(/-/g, "").slice(0, 20)}_${yest}`).catch(() => null);
     if (r && isWallet(r)) {
       await createSupabaseAdmin().from("profiles").update({ last_active_on: yest }).eq("id", userId).eq("last_active_on", lastActive);
       lastActive = yest;
+      froze = true;
     }
   }
   const streak = effectiveStreak(profile.streak_days, lastActive);
@@ -142,13 +143,14 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
     sp.xato === "vazifa_muddat" && { tone: "err", text: "Vazifa muddati o'tgan." },
     sp.xato === "vazifa" && { tone: "err", text: "Vazifani ochib bo'lmadi." },
     sp.guruh === "ok" && { tone: "ok", text: "Guruhga qo'shildingiz." },
+    froze && { tone: "ok", text: "Muzlatgich ishladi: kecha o‘tkazib yuborilgan kun seriyangizni uzmadi." },
   ].filter((n): n is { tone: string; text: string } => Boolean(n));
   const ligaText = league.kind === "league" ? `${league.myRank ?? "—"}-o‘rin · ${TIER_NAMES[league.tier]}`
     : league.kind === "waiting" ? `${TIER_NAMES[league.tier]} · javob bering`
     : league.myRank ? `${league.myRank}-o‘rin · hafta` : "Haftalik reyting";
 
-  const NEWS_BG: Record<string, string> = { gold: "linear-gradient(120deg,#C98F00,#F5B400)", blue: "linear-gradient(120deg,#2477BD,#3D9BE9)", green: "linear-gradient(120deg,#1F8F4C,#2FB866)",
-    purple: "linear-gradient(120deg,#6A45AE,#8A63D2)", red: "linear-gradient(120deg,#C22E24,#F0483C)", navy: "linear-gradient(120deg,#1F1D19,#3A3631)" };
+  const NEWS_BG: Record<string, string> = { gold: "linear-gradient(120deg,#E0A500,#F5B400)", blue: "linear-gradient(120deg,#2B2925,#4A4740)", green: "linear-gradient(120deg,#1B1A17,#3F3C36)",
+    purple: "linear-gradient(120deg,#3F3C36,#5A564E)", red: "linear-gradient(120deg,#2B2822,#14130F)", navy: "linear-gradient(120deg,#1F1D19,#3A3631)" };
   const NEWS_EMOJI: Record<string, string> = { yangilik: "📰", musobaqa: "🏟️", aksiya: "🎁", hamkor: "🤝" };
   const slides: NewsSlide[] = [
     ...(nextContest ? [{ emoji: "🏟️", title: nextContest.title, sub: new Date(nextContest.starts_at).toLocaleString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }), bg: NEWS_BG.red, href: `/app/musobaqa/${nextContest.id}` }] : []),
@@ -191,7 +193,7 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
         <>
           {notices.map((n) => <p key={n.text} className={`notice ${n.tone}`} role={n.tone === "err" ? "alert" : "status"}>{n.text}</p>)}
           {/* Premium chegirmasi Kristall kartada; bu yerda faqat Dars chegirmasi */}
-          {disc?.scope === "dars" && <Suspense fallback={null}><HomeDiscount userId={userId} /></Suspense>}
+          {disc?.scope === "dars" && <HomeDiscount d={disc} />}
         </>
       ) : undefined,
       bottom: assignments.length > 0 ? <div className="mt-2.5"><Assignments items={assignments} /></div> : undefined,
@@ -229,9 +231,8 @@ function Assignments({ items }: { items: Assignment[] }) {
 }
 
 /** Faol shaxsiy chegirma — jonli sanoq kartasi */
-async function HomeDiscount({ userId }: { userId: string }) {
-  const d = await activeDiscount(userId).catch(() => null);
-  return d && (
+function HomeDiscount({ d }: { d: Discount }) {
+  return (
     <div className="mb-2.5">
       <DiscountCountdown code={d.code} pct={d.pct} scope={d.scope} until={d.until} href={d.scope === "dars" ? "/app/dars" : "/app/premium"}
         cta={d.scope === "dars" ? "Dars’ga chegirma bilan yozilish" : "Premium’ni chegirma bilan olish"} />

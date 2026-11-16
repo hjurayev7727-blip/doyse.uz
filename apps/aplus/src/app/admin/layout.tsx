@@ -24,7 +24,7 @@ export default async function AdminLayout({ children }: LayoutProps<"/admin">) {
         <div className="flex items-center gap-2 px-2 pb-6">
           <Logo href="/admin" />
         </div>
-        <span className="mx-2 mb-5 flex w-fit items-center gap-1 rounded-[8px] border border-gold/50 px-2 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-gold-2">
+        <span className="mx-2 mb-5 flex w-fit items-center gap-1 rounded-[8px] border border-gold/50 px-2 py-0.5 text-[.75rem] font-extrabold uppercase tracking-wider text-gold-2">
           <ShieldCheck size={12} aria-hidden />{ROLE_BADGE[profile.role] ?? "Xodim"}
         </span>
         <div className="mb-5"><ModeSwitch mode="admin" modes={modes} dark /></div>

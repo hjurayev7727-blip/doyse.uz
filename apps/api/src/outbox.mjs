@@ -14,7 +14,7 @@ import { AsyncLocalStorage } from 'node:async_hooks';
 export const REPLY = new AsyncLocalStorage();
 const SEND_RE = /^(send|forward|copy)/;   // 18.10 (poll): MUTE da ham DHN guruhiga (@DHN_CSU) xabarlar o'tadi — jadval va quiz
 
-const BATCH = 25, GAP = 1100, MAX_TRIES = 5;
+const BATCH = 25, GAP = 1100, MAX_TRIES = 5, OB_MAX = 2000;   // OB_MAX — bitta /add so'rovida qabul qilinadigan xabarlar
 
 export async function tgApi(env, method, params, file) {
   if (!env.BOT_TOKEN) return { ok: false, description: 'no token' };
@@ -53,9 +53,15 @@ export class TgOutbox extends DurableObject {
   async fetch(req) {
     const u = new URL(req.url);
     if (u.pathname === '/add') {
-      const { items } = await req.json();
-      for (const it of (items || []).slice(0, 2000)) {
+      const { items } = await req.json(), all = items || [], drop = all.length - OB_MAX;
+      for (const it of all.slice(0, OB_MAX)) {
         this.ctx.storage.sql.exec('INSERT INTO q (m, p, f, at) VALUES (?, ?, ?, ?)', String(it.m), JSON.stringify(it.p), it.f ? JSON.stringify(it.f) : null, Date.now());
+      }
+      if (drop > 0) {   // 16.11: jim tashlanmaydi — log va egasiga (SAYT_ADMINS) ichki ogohlantirish
+        console.error('outbox: ' + drop + ' ta xabar sig\'madi (bitta so\'rovda ' + all.length + ')');
+        const text = '⚠️ Bot navbati: bitta so\'rovda ' + all.length + ' ta xabar keldi, ' + drop + ' tasi yuborilmadi (chegara ' + OB_MAX + '). Birinchisi: ' + String(all[OB_MAX]?.p?.text || '').slice(0, 120);
+        for (const id of String(this.env.SAYT_ADMINS || '').split(/[\s,]+/).map(Number).filter(x => x > 0))
+          this.ctx.storage.sql.exec('INSERT INTO q (m, p, f, at) VALUES (?, ?, NULL, ?)', 'sendMessage', JSON.stringify({ chat_id: id, text, _i: 1 }), Date.now());
       }
       if (!(await this.ctx.storage.getAlarm())) await this.ctx.storage.setAlarm(Date.now() + 50);
       return Response.json({ ok: 1 });

@@ -54,7 +54,7 @@ export default async function Promo() {
                   { label: "Mini App havolasini nusxalash", copy: link },
                   { label: "Kodni nusxalash", copy: c.code },
                   c.active ? { label: "O‘chirib qo‘yish", action: togglePromo, fields: { code: c.code, on: "0" } } : { label: "Yoqish", action: togglePromo, fields: { code: c.code, on: "1" } },
-                  { label: c.used ? "O‘chirish (arxiv)" : "O‘chirish", action: deletePromo, fields: { code: c.code }, confirm: c.used ? "Kod ishlatilgan — o‘chirib qo‘yiladi, tarix saqlanadi. Davom etasizmi?" : "Kod butunlay o‘chiriladi. Rostdan ham?", danger: true },
+                  { label: c.used ? "O‘chirish (arxiv)" : "O‘chirish", action: deletePromo, fields: { code: c.code }, confirm: c.used ? "Kod o‘chirib qo‘yilsinmi? U ishlatilgan — tarix saqlanadi." : "Kod butunlay o‘chirilsinmi?", danger: true },
                 ]} />
               </div>
             } />

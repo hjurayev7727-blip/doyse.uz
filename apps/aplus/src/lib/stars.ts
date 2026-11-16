@@ -47,7 +47,7 @@ export async function createStarsInvoice(t: StarsTarget): Promise<string | null>
   const { markCheckout } = await import("@/lib/payment-nudges");
   await markCheckout(t.userId, t.kind === "group" ? "dars" : "premium", t.kind === "group" ? `${t.group}:${t.option}` : t.plan, "stars");
   const r = await api.call<string>("createInvoiceLink", {
-    title: `A+ Huquq — ${price.title}`.slice(0, 32),
+    title: `DOYSE · A+ — ${price.title}`.slice(0, 32),
     description: `${price.title} · ${formatUzs(price.priceUzs)} o‘rniga ${stars}⭐`.slice(0, 255),
     payload: encodeStars(t),
     currency: "XTR",
@@ -86,7 +86,7 @@ export async function starsPaid(telegramId: number, payload: string, chargeId: s
     const { afterGroupPaymentApproved } = await import("@/lib/group-request");
     await afterGroupPaymentApproved(r.payment_id!);
   } else {
-    await notifyUser(t.userId, `⭐ To‘lov qabul qilindi — <b>Premium yoqildi</b>. Omad!`, { text: "💎 Premium", path: "/app/premium" });
+    await notifyUser(t.userId, `⭐ To‘lov qabul qilindi — <b>Premium yoqildi</b>. Omad!`, { text: "💎 Premium", path: "/app/premium" }, [], "pay");
   }
 
   // Adminlarga xabar (tasdiqlash shart emas)

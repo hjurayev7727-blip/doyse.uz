@@ -29,6 +29,16 @@ export const platformStats = unstable_cache(
   { revalidate: 3600 },
 );
 
+/** Landing: sotuvdagi ommaviy tariflar (admin plans jadvalida o'zgartiradi) — 10 daqiqa keshlanadi */
+export const publicPlans = unstable_cache(
+  async (): Promise<{ code: string; title: string; months: number; price_uzs: number }[]> => {
+    const { data } = await createSupabaseAdmin().from("plans").select("code, title, months, price_uzs").eq("is_active", true).is("offer_until", null).order("sort");
+    return (data ?? []) as { code: string; title: string; months: number; price_uzs: number }[];
+  },
+  ["public_plans"],
+  { revalidate: 600 },
+);
+
 /** Haftalik reytingning umumiy qismi: user_id → o'rin/ball, 60 s keshlanadi (migratsiya 097). null — RPC hali yo'q, chaqiruvchi eski yo'lga o'tadi. */
 export const weekRanks = unstable_cache(
   async (): Promise<Record<string, { rank: number; score: number }> | null> => {

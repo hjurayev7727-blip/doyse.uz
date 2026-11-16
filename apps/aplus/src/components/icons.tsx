@@ -28,7 +28,7 @@ const RANK_STYLE = [
 export function RankMark({ rank }: { rank: number }) {
   if (rank > 3) return <span className="inline-block w-8 text-center font-bold tabular-nums text-mute">{rank}</span>;
   return (
-    <span className={`inline-flex h-7 w-7 items-center justify-center rounded-full text-[13px] font-bold tabular-nums ${RANK_STYLE[rank - 1]}`}>
+    <span className={`inline-flex h-7 w-7 items-center justify-center rounded-full text-[.8125rem] font-bold tabular-nums ${RANK_STYLE[rank - 1]}`}>
       {rank}
     </span>
   );

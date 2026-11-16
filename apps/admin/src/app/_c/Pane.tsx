@@ -11,21 +11,23 @@ import { Acts, type ActSpec } from "./Act.tsx";
 import { Ko } from "./Ko.tsx";
 import { aplusActs, headActs } from "./pacts.ts";
 import { SideChip } from "./Queue.tsx";
+import { xato } from "@/lib/xato.ts";
+import { Svg } from "./Ic.tsx";
 
 type R = Record<string, unknown>;
 const n = (v: unknown) => Number(v) || 0;
 const KUN: [string, string][] = [["7", "7 kun"], ["30", "30 kun"], ["120", "120 kun"]];
 const Head = ({ name, sub, close, side }: { name: string; sub: string; close: string; side: "doyse" | "aplus" }) => (
   <div className="person" style={{ gap: 12 }}>
-    <div className="ava" style={{ width: 44, height: 44, fontSize: 15 }}>{initials(name)}</div>
+    <div className="ava" style={{ width: 44, height: 44, fontSize: "0.9375rem" }}>{initials(name)}</div>
     <div className="t" style={{ flex: "1 1 140px" }}><h3>{name}</h3><div className="meta"><SideChip side={side} /><span>{sub}</span></div></div>
-    <Link href={close} className="btn x" scroll={false} aria-label="Yon panelni yopish">✕</Link>
+    <Link href={close} className="btn x lg-b" scroll={false} aria-label="Yon panelni yopish"><Svg n="x" /></Link>
   </div>
 );
 
 export async function DoysePane({ gr, name, close }: { gr: string; name: string; close: string }) {
   const [c, gl, ml] = await Promise.all([safe(() => doyse("stud.card", { gr, name })), safe(() => doyse("adm.groups")), safe(() => doyse("mem.list", { gr }))]);
-  if (c.err) return <aside className="card pane"><Head name={name} sub={grName(gr)} close={close} side="doyse" /><p className="warn">Karta olinmadi: {c.err}</p></aside>;
+  if (c.err) return <aside className="card pane lg-s lg-solid"><Head name={name} sub={grName(gr)} close={close} side="doyse" /><p className="warn">Karta olinmadi: {xato(c.err)}</p></aside>;
   const p = (c.profile as R | undefined) ?? {}, pr = (p.premium as R | undefined) ?? {}, sum = (c.sum as R | undefined) ?? {}, prac = (c.practice as R | undefined) ?? {};
   const tgs = (p.tg as { tg: number; b?: number }[] | undefined) ?? [], tg = tgs[0]?.tg, pk = String(c.mpk ?? "");
   const pays = ((p.pays as R[] | undefined) ?? []).slice(0, 4), groups = ((gl.list as string[] | undefined) ?? []);
@@ -45,7 +47,7 @@ export async function DoysePane({ gr, name, close }: { gr: string; name: string;
     fields: [{ k: "to", label: "Yangi akkauntning Telegram ID si", type: "number", hint: "yangi akkaunt botga /start bosgan bo'lishi kerak" }],
     before: { akkaunt: String(tg) }, after: { akkaunt: "{to}", natija: "hamma fan profili, Premium va hamyon yangi akkauntga o'tadi; eskisi bo'shaydi" } });
   return (
-    <aside className="card pane" aria-label={`${name} kartasi`}>
+    <aside className="card pane lg-s lg-solid" aria-label={`${name} kartasi`}>
       <Head name={name} sub={`${grName(gr)}${p.team ? ` · ${p.team}` : ""}`} close={close} side="doyse" />
       <dl>
         <dt>Premium</dt><dd>{pr.on ? `${pr.free ? "bepul guruh" : "faol"}${pr.until ? ` · ${kun(n(pr.until))}gacha` : ""}` : "yo'q"}</dd>
@@ -69,13 +71,13 @@ export async function DoysePane({ gr, name, close }: { gr: string; name: string;
 export async function AplusPane({ id, close }: { id: string; close: string }) {
   const [r, gl] = await Promise.all([safe(() => aplus("r.user", { id })), safe(() => aplus("r.groups"))]);
   const pf = (r.profile as (AProfile & R) | undefined) ?? null;
-  if (r.err || !pf) return <aside className="card pane"><Head name="A+ talabasi" sub="" close={close} side="aplus" /><p className="warn">Karta olinmadi: {r.err ?? "topilmadi"}</p></aside>;
+  if (r.err || !pf) return <aside className="card pane lg-s lg-solid"><Head name="A+ talabasi" sub="" close={close} side="aplus" /><p className="warn">Karta olinmadi: {r.err ? xato(r.err) : "topilmadi"}</p></aside>;
   const tg = n(pf.telegram_id) || null, name = String(pf.full_name ?? "—");
   const b = tg ? await safe(() => aplus("r.bytg", { tg })) : {};
   const u: AUser = ((b as R).user as AUser | undefined) ?? { id, tg, name, username: (pf.telegram_username as string | null) ?? null, role: String(pf.role ?? "student"), blocked: !!pf.blocked_at, created_at: (pf.created_at as string | null) ?? null, premium_until: null, groups: [] };
   const groups = ((gl.list as { id: number; name: string }[] | undefined) ?? []).map((g) => ({ id: g.id, name: g.name }));
   return (
-    <aside className="card pane" aria-label={`${name} kartasi`}>
+    <aside className="card pane lg-s lg-solid" aria-label={`${name} kartasi`}>
       <Head name={name} sub={u.username ? `@${u.username}` : "A+ talabasi"} close={close} side="aplus" />
       <dl>
         <dt>Premium</dt><dd>{u.premium_until ? `${kun(u.premium_until)}gacha` : "yo'q"}</dd>

@@ -44,7 +44,7 @@ export const DOYSE_AMALLAR: DoyseAmal[] = [
   {"a":"grp.mnew","t":"Yangi masofaviy guruh (admin — darhol; ustoz — so'rov)","s":"xabar","g":"Guruhlar","w":1,"x":"yoz","p":["gr","until"],"n":"ustoz ham; tugash sanasi (until) majburiy"},
   {"a":"grp.reqs","t":"Guruh so'rovlari ro'yxati","s":"xabar","g":"Guruhlar","w":0,"x":"","p":[],"n":""},
   {"a":"grp.approve","t":"Guruh so'rovini tasdiqlash","s":"xabar","g":"Guruhlar","w":1,"x":"yoz","p":["gr"],"n":""},
-  {"a":"grp.reject","t":"Guruh so'rovini rad etish","s":"xabar","g":"Guruhlar","w":1,"x":"yoz","p":["gr"],"n":""},
+  {"a":"grp.reject","t":"Guruh so'rovini rad etish","s":"xabar","g":"Guruhlar","w":1,"x":"yoz","p":["gr","sabab"],"n":""},
   {"a":"grp.tmax","t":"Jamoa sig'imi (max a'zo)","s":"xabar","g":"Guruhlar","w":1,"x":"yoz","p":["n","gr","renew"],"n":"ustoz ham"},
   {"a":"mem.list","t":"Guruh a'zolari jamoa bo'yicha + so'rovlar","s":"xabar","g":"Guruhlar","w":0,"x":"","p":["gr","renew"],"n":"ustoz ham"},
   {"a":"mem.team","t":"A'zoni jamoaga o'tkazish","s":"xabar","g":"Guruhlar","w":1,"x":"yoz","p":["pk","team","gr","renew"],"n":"ustoz ham"},
@@ -71,7 +71,7 @@ export const DOYSE_AMALLAR: DoyseAmal[] = [
   {"a":"tch.msg","t":"Ustozga bot orqali xabar","s":"xabar","g":"Ustozlar","w":1,"x":"xabar","p":["id","text"],"n":"TG xabar"},
   {"a":"tch.reqs","t":"Ustoz/Creator arizalari ro'yxati","s":"xabar","g":"Ustozlar","w":0,"x":"","p":["ts"],"n":""},
   {"a":"tch.approve","t":"Arizani tasdiqlash (guruhlar biriktiriladi)","s":"xabar","g":"Ustozlar","w":1,"x":"xabar","p":["tg","groups"],"n":"TG: arizachiga bot xabari"},
-  {"a":"tch.reject","t":"Arizani rad etish","s":"xabar","g":"Ustozlar","w":1,"x":"xabar","p":["tg"],"n":"TG xabar"},
+  {"a":"tch.reject","t":"Arizani rad etish","s":"xabar","g":"Ustozlar","w":1,"x":"xabar","p":["tg","sabab"],"n":"TG xabar"},
   {"a":"tg.unteach","t":"O'qituvchi huquqini olib tashlash","s":"xabar","g":"Ustozlar","w":1,"x":"xabar","p":["tg"],"n":"TG"},
   {"a":"ust.list","t":"Sayt ustozlari ro'yxati (sinflar bilan)","s":"xabar","g":"Ustozlar (sayt)","w":0,"x":"","p":[],"n":""},
   {"a":"ust.block","t":"Ustozni bloklash/ochish","s":"xabar","g":"Ustozlar (sayt)","w":1,"x":"yoz","p":["tg","blok"],"n":""},
@@ -194,6 +194,7 @@ export const DOYSE_AMALLAR: DoyseAmal[] = [
   {"a":"whoami","t":"Kim kirganini aniqlash (rol, guruhlar)","s":"nazorat","g":"Kirish","w":0,"x":"","p":[],"n":"ustoz ham"},
   {"a":"logout","t":"Chiqish (tokenni o'chirish)","s":"nazorat","g":"Kirish","w":1,"x":"ochir","p":[],"n":"ustoz ham"},
   {"a":"chpw","t":"Admin parolini almashtirish (prodda parol yo'li o'chiq)","s":"nazorat","g":"Kirish","w":1,"x":"yoz","p":[],"n":"barcha tokenlar bekor"},
+  {"a":"exam.set","t":"Milliy sertifikat imtihoni sanasi","s":"odamlar","g":"Sozlamalar","w":1,"x":"yoz","p":["date"],"n":"bo'sh — o'chiradi; sayt kunlar sanog'i"},
 ];
 
 // A+ admin amallari (apps/aplus): w=1 — server-action (k: chaqirish shakli, d: papka), w=0 — ichki route o'qishi

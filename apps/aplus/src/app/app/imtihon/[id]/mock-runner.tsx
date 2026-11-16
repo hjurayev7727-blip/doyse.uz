@@ -8,6 +8,7 @@ import { finishMockExam, markSeen, recordLeave, saveAnswer } from "../actions";
 import { haptic } from "@/lib/haptic";
 import { useHideTabs } from "@/components/mini-app/main-button";
 import { useSuppressBack } from "@/components/mini-app/back-button";
+import { Ico } from "@/components/ico";
 
 export type MockItem = { label: string; question: ClientQuestion };
 
@@ -207,7 +208,7 @@ export function MockRunner({
       {/* Yuqori panel: nom, taymer, yakunlash */}
       <div className="sticky top-0 z-10 -mx-4 mb-4 flex items-center justify-between gap-3 border-b border-line bg-bg/95 px-4 py-3 backdrop-blur">
         <div className="min-w-0">
-          <p className="truncate font-display text-base font-bold text-navy dark:text-ink">{title}</p>
+          <p className="truncate font-display text-base font-bold text-navy ">{title}</p>
           <p className="text-xs text-mute">{answeredCount} / {items.length} javob berildi</p>
         </div>
         <div className="flex items-center gap-3">
@@ -233,7 +234,7 @@ export function MockRunner({
             <button type="button" className="btn-primary" disabled={finishing || unsaved} onClick={finish}>
               {finishing ? "Baholanmoqda…" : "Ha, yakunlash"}
             </button>
-            <button type="button" className="btn-ghost" onClick={() => setConfirming(false)}>Davom etish</button>
+            <button type="button" className="btn-ghost lg-b" onClick={() => setConfirming(false)}>Davom etish</button>
           </div>
         </div>
       )}
@@ -245,7 +246,7 @@ export function MockRunner({
             <span className="font-display text-base font-bold text-gold-text">{item.label}-topshiriq</span>
             {perQ > 0 && qLeft != null && (
               <span role="timer" className={`rounded-lg px-2 py-0.5 font-bold tabular-nums ${qLeft < 30_000 ? "bg-no-soft text-no" : "bg-bg text-ink"}`}>
-                ⏱ {fmt(qLeft)}
+                <Ico e="⏱" /> {fmt(qLeft)}
               </span>
             )}
             <span className="text-xs text-mute" aria-live="polite">
@@ -260,13 +261,13 @@ export function MockRunner({
             disabled={finishing}
           />
           {st === "error" && (
-            <button type="button" className="btn-ghost mt-3 text-sm!" onClick={() => persist(item.question.id, current!)}>
+            <button type="button" className="btn-ghost lg-b mt-3 text-sm!" onClick={() => persist(item.question.id, current!)}>
               Qayta saqlash
             </button>
           )}
           <div className="mt-6 flex justify-between gap-2">
-            <button type="button" className="btn-ghost" disabled={pos === 0 || perQ > 0} onClick={() => setPos(pos - 1)}>← Oldingi</button>
-            <button type="button" className="btn-ghost" disabled={pos === items.length - 1} onClick={() => setPos(pos + 1)}>Keyingi →</button>
+            <button type="button" className="btn-ghost lg-b" disabled={pos === 0 || perQ > 0} onClick={() => setPos(pos - 1)}><Ico e="←" /> Oldingi</button>
+            <button type="button" className="btn-ghost lg-b" disabled={pos === items.length - 1} onClick={() => setPos(pos + 1)}>Keyingi →</button>
           </div>
         </div>
 
@@ -285,7 +286,7 @@ export function MockRunner({
                   aria-label={`${it.label}-topshiriq${done ? ", javob berilgan" : ""}`}
                   className={`h-9 rounded-lg text-xs font-bold tabular-nums transition
                     ${i === pos ? "ring-2 ring-gold ring-offset-2 ring-offset-card" : ""}
-                    ${done ? "bg-navy text-white dark:bg-gold dark:text-navy" : "bg-bg text-mute hover:bg-gold-soft"}`}
+                    ${done ? "bg-navy text-white " : "bg-bg text-mute hover:bg-gold-soft"}`}
                 >
                   {it.label}
                 </button>

@@ -21,6 +21,7 @@ import { readiness, type SkillRow } from "@/lib/readiness";
 import { serverNow } from "@/lib/dates";
 import { PremiumWelcome } from "@/components/v7/premium-welcome";
 import { paymentCelebrationKey } from "@/lib/miniapp";
+import { Ico } from "@/components/ico";
 
 export const metadata: Metadata = { title: "Premium" };
 
@@ -121,7 +122,7 @@ export default async function PremiumPage({ searchParams }: PageProps<"/app/prem
       {sinov === "ok" && (
         <div className="grid gap-3 sm:grid-cols-2">
           <Link href="/app/imtihon" className="btn-gold">Sinov variantini boshlash →</Link>
-          <Link href="/app/mashq" className="btn-ghost">Diagnostika va aqlli mashq</Link>
+          <Link href="/app/mashq" className="btn-ghost lg-b">Diagnostika va aqlli mashq</Link>
         </div>
       )}
       {paymeCode === "xato" && (
@@ -148,8 +149,8 @@ export default async function PremiumPage({ searchParams }: PageProps<"/app/prem
           [stats.variants, "sinov varianti"],
         ].map(([n, l]) => (
           <div key={String(l)} className="rounded-[14px] border border-line bg-card px-1 py-2.5">
-            <b className="block text-[17px] tabular-nums">{Number(n) >= 1000 ? `${Math.floor(Number(n) / 1000)} ming+` : `${n}${Number(n) >= 100 ? "+" : ""}`}</b>
-            <small className="text-[15px] text-mute">{l}</small>
+            <b className="block text-[1.0625rem] tabular-nums">{Number(n) >= 1000 ? `${Math.floor(Number(n) / 1000)} ming+` : `${n}${Number(n) >= 100 ? "+" : ""}`}</b>
+            <small className="text-[.9375rem] text-mute">{l}</small>
           </div>
         ))}
       </div>
@@ -157,7 +158,7 @@ export default async function PremiumPage({ searchParams }: PageProps<"/app/prem
       {viaGroup && (
         <section className="card space-y-3 border-gold/60!">
           <p className="rounded-xl bg-ok-soft px-4 py-3 text-sm font-semibold text-ok">
-            💎 Premium «{viaGroup.groups?.name}» Dars guruhi orqali faol. Alohida Premium olish shart emas.
+            <Ico e="💎" /> Premium «{viaGroup.groups?.name}» Dars guruhi orqali faol. Alohida Premium olish shart emas.
           </p>
           {darsPay ? (
             <>

@@ -41,6 +41,11 @@ export async function setPair(me: string, other: string, on: boolean) {
   await admin().from("friendships").update({ pair: on }).match(pair(me, other));
 }
 
+/** Do'stlikni bekor qilish (juft seriya ham shu qator bilan o'chadi) */
+export async function dropFriend(me: string, other: string) {
+  await admin().from("friendships").delete().match(pair(me, other));
+}
+
 /** «Ism F.» — boshqa talabaning ismi faqat shu ko'rinishda */
 export function shortName(full: string): string {
   const [f, l] = full.trim().split(/\s+/);
@@ -110,21 +115,57 @@ export async function attendance(tgId: number | null, chatIds: number[], limit =
   }));
 }
 
-/** Duel urinishi tugaganda: natijani yozish; ikkalasi ham tugatgan bo'lsa — g'olibga tanga (bir marta, DOYSE hamyoni) */
-export async function settleDuel(attemptId: string, give: (tg: number | null, n: number, key: string) => Promise<unknown>) {
+/**
+ * Duel urinishi tugaganda: natijani yozish; ikkalasi ham tugatgan bo'lsa — g'olibga tanga (bir marta, DOYSE hamyoni) va birinchi tugatganga xabar.
+ * Vaqt — serverdan (urinish boshlangan va tugagan payt), mijoz yuborgan time_ms emas.
+ * Poyga: `update … returning` qatorni qulflab, avval yozilgan raqib natijasini ham qaytaradi — oxirgi yozgan g'olibni aniqlaydi.
+ */
+export async function settleDuel(
+  attemptId: string,
+  give: (tg: number | null, n: number, key: string, userId: string) => Promise<number>,
+  notify?: (userId: string, html: string, path: string) => Promise<unknown>,
+) {
   const db = admin();
-  const { data: d } = await db.from("duels").select("id, creator, opponent, c_attempt, o_attempt, c_correct, o_correct, c_ms, o_ms")
-    .or(`c_attempt.eq.${attemptId},o_attempt.eq.${attemptId}`).maybeSingle<DuelRow & { c_attempt: string | null; o_attempt: string | null }>();
+  const { data: att } = await db.from("attempts").select("correct_count, started_at, finished_at").eq("id", attemptId)
+    .maybeSingle<{ correct_count: number | null; started_at: string; finished_at: string | null }>();
+  if (!att?.finished_at) return;
+  const correct = att.correct_count ?? 0, ms = Math.max(0, Date.parse(att.finished_at) - Date.parse(att.started_at));
+  const cols = "id, creator, opponent, c_attempt, o_attempt, c_correct, o_correct, c_ms, o_ms";
+  type Row = DuelRow & { c_attempt: string | null; o_attempt: string | null };
+  let d = (await db.from("duels").update({ c_correct: correct, c_ms: ms }).eq("c_attempt", attemptId).select(cols).maybeSingle<Row>()).data;
+  d ??= (await db.from("duels").update({ o_correct: correct, o_ms: ms }).eq("o_attempt", attemptId).select(cols).maybeSingle<Row>()).data;
   if (!d) return;
-  const [{ data: att }, { data: ans }] = await Promise.all([
-    db.from("attempts").select("correct_count").eq("id", attemptId).maybeSingle<{ correct_count: number | null }>(),
-    db.from("attempt_answers").select("time_ms").eq("attempt_id", attemptId).returns<{ time_ms: number | null }[]>(),
-  ]);
-  const correct = att?.correct_count ?? 0, ms = (ans ?? []).reduce((s, a) => s + (a.time_ms ?? 0), 0);
-  const side = d.c_attempt === attemptId ? { c_correct: correct, c_ms: ms } : { o_correct: correct, o_ms: ms };
-  await db.from("duels").update(side).eq("id", d.id);
-  const w = duelWinner({ ...d, ...side });
-  if (!w || w === "draw") return;
+  const w = duelWinner(d);
+  if (!w) return;
+  // birinchi tugatgan (raqib) — natijani bilsin: bitta xabar
+  const other = d.c_attempt === attemptId ? d.opponent : d.creator;
+  if (other && notify) {
+    const res = w === "draw" ? "durang" : w === other ? "siz yutdingiz" : "raqib yutdi";
+    await notify(other, `⚔️ <b>Duel yakunlandi</b> — ${res}: ${d.c_correct} : ${d.o_correct}.`, `/app/duel/${d.id}`).catch(() => null);
+  }
+  if (w === "draw") return;
   const { data: p } = await db.from("profiles").select("telegram_id").eq("id", w).maybeSingle<{ telegram_id: number | null }>();
-  await give(p?.telegram_id ?? null, 10, `duel_${d.id.replace(/-/g, "")}`);
+  const got = await give(p?.telegram_id ?? null, 10, `duel_${d.id.replace(/-/g, "")}`, w);
+  if (got > 0) await db.from("duels").update({ coin_paid: true }).eq("id", d.id);
+}
+
+/**
+ * Juft seriya: talaba bugungi ulushini (PAIR_MIN) bajarganda — hali bajarmagan juftiga bitta xabar (kuniga bir marta, bot_notices).
+ */
+export async function pairNudge(me: string, notify: (userId: string, html: string) => Promise<unknown>) {
+  const db = admin();
+  const today = ymd(todayT());
+  const { data: rows } = await db.from("friendships").select("a, b").eq("pair", true).or(`a.eq.${me},b.eq.${me}`).limit(20)
+    .returns<{ a: string; b: string }[]>();
+  if (!rows?.length) return;
+  const ids = rows.map((r) => (r.a === me ? r.b : r.a));
+  const { data: usage } = await db.from("daily_usage").select("user_id, questions").in("user_id", [me, ...ids]).eq("day", today)
+    .returns<{ user_id: string; questions: number }[]>();
+  const n = (u: string) => Number(usage?.find((x) => x.user_id === u)?.questions ?? 0);
+  if (n(me) < PAIR_MIN) return;
+  const { data: p } = await db.from("profiles").select("full_name").eq("id", me).maybeSingle<{ full_name: string }>();
+  for (const id of ids.filter((x) => n(x) < PAIR_MIN)) {
+    const { error } = await db.from("bot_notices").insert({ key: `pair:${today}:${me}:${id}` });
+    if (!error) await notify(id, `🤝 <b>${shortName(p?.full_name ?? "")}</b> bugungi juft seriya ulushini bajardi. Sizning navbatingiz — ${PAIR_MIN} ta savol.`);
+  }
 }

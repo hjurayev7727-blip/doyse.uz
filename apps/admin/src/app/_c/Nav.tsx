@@ -10,7 +10,7 @@ export function Nav({ items, who, dev, sinov }: { items: NavItem[]; who: string;
   const path = usePathname();
   const groups = [...new Set(items.map((x) => x.g))];
   return (
-    <aside className="side">
+    <aside className="side lg-s">
       <Link href="/" className="brand">DOYSE <i>SHTAB</i>{sinov && <span className="dev">SINOV</span>}</Link>
       <nav className="nav" aria-label="Bo'limlar">
         {groups.map((g) => [

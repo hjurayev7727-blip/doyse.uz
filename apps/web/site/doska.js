@@ -35,7 +35,7 @@ addEventListener('resize',fit);fit();
 /* ---------- tarmoq ---------- */
 async function call(o,ms){try{const r=await api(o,ms||9000,0,true);NETF=0;return r}catch(e){NETF++;return null}finally{netChip()}}
 const offline=()=>NETF>=2||(ROOM&&!WSOK&&D&&!D.ended);
-function netChip(){const c=$('nmc');if(!c)return;const off=offline();c.className='bchip '+(off?'w':'g');c.textContent=off?'⟳ Qayta ulanmoqda…':'● '+(NM||'Doska')}
+function netChip(){const c=$('nmc');if(!c)return;const off=offline();c.className='bchip lg-b '+(off?'w':'g');c.textContent=off?'⟳ Qayta ulanmoqda…':'● '+(NM||'Doska')}
 
 /* ---------- QR (lib/qrcode.min.js modeli → SVG) ---------- */
 function qrSvg(text){try{const div=document.createElement('div'),q=new QRCode(div,{text,width:64,height:64,correctLevel:QRCode.CorrectLevel.M}),m=q._oQRCode,n=m.getModuleCount();let p='';
@@ -44,10 +44,10 @@ function qrSvg(text){try{const div=document.createElement('div'),q=new QRCode(di
 
 /* ---------- ustki qator ---------- */
 function topBar(mid){const x=(D&&D.x)||{},on=!!ROOM&&!!D;
- return '<div class="btop"><span class="lg">'+LOGO+'</span><span class="wmb">Doyse</span>'+(mid?'<span style="margin-left:18px">'+mid+'</span>':'')+'<span class="sp"></span>'+
+ return '<div class="btop lg-s"><span class="lg">'+LOGO+'</span><span class="wmb">Doyse</span>'+(mid?'<span style="margin-left:18px">'+mid+'</span>':'')+'<span class="sp"></span>'+
   (on?'<div class="bsnd"><span class="'+(x.snd&&!MUTE?'':'off')+'" title="Effektlar">🔊</span><span class="'+(x.mus&&!MUTE?'':'off')+'" title="Musiqa">🎵</span><small>Ovoz ustoz pultidan</small></div>':'')+
-  '<span class="bchip g" id="nmc">● '+esc(NM||'Doska')+'</span></div>'}
-function frame(mid,body){$('bd').innerHTML=topBar(mid)+'<div class="bbody">'+body+'</div>';netChip()}
+  '<span class="bchip g lg-b" id="nmc">● '+esc(NM||'Doska')+'</span></div>'}
+function frame(mid,body){$('bd').innerHTML=topBar(mid)+'<div class="bbody">'+body+'</div>';netChip();window.LG&&window.LG.scan($('bd'))}   // 16.11: glass.js skaneri yo'q — shisha klassi shablonda, linza shu chaqiruvda
 
 /* ================= EKRANLAR ================= */
 /* 1) Ulash — katta QR */

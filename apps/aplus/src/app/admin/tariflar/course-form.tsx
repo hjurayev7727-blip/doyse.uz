@@ -10,7 +10,7 @@ export function CourseForm({ options }: { options: Opt[] }) {
   const [state, action, pending] = useActionState(saveCourseOptions, null);
   return (
     <form action={action} className="space-y-2">
-      <div className="grid grid-cols-[1.3fr_1fr_1fr_52px] gap-1.5 text-[11px] font-bold text-mute"><span>Nomi</span><span>Narx</span><span>Asosiy narx</span><span>Oy</span></div>
+      <div className="grid grid-cols-[1.3fr_1fr_1fr_52px] gap-1.5 text-[.75rem] font-bold text-mute"><span>Nomi</span><span>Narx</span><span>Asosiy narx</span><span>Oy</span></div>
       {[0, 1, 2].map((i) => {
         const o = options[i];
         return (

@@ -20,7 +20,7 @@ export function Logo({ href = "/", tone = "light" }: { href?: string; tone?: "li
   return (
     <Link href={href} className={`flex items-center gap-2 ${tone === "light" ? "text-white" : "text-ink"}`} aria-label="DOYSE — bosh sahifa">
       <DoyseFolder size={36} />
-      <b className="text-[25px] leading-none font-extrabold tracking-tight">Doyse</b>
+      <b className="text-[1.5625rem] leading-none font-extrabold tracking-tight">Doyse</b>
     </Link>
   );
 }

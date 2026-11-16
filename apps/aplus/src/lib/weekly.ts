@@ -1,6 +1,7 @@
 import "server-only";
 // v7 (5, 9, 29, 30-poll): haftalik shaxsiy tahlil — yakshanba 20:00 (Toshkent), Sonnet 5.5. Bot DM: qisqa xulosa + Mini App tugmasi.
 // Bepulda sahifada 1-zaif mavzu ochiq, qolgani xira (Premium). Talabaga «AI» so'zi ko'rsatilmaydi.
+import { capTake } from "@/lib/bot/cap";
 import { z } from "zod";
 import { parseStructured } from "@/lib/ai";
 import { aiClient, logUsage } from "@/lib/ai-server";
@@ -81,7 +82,7 @@ export async function weeklyReportFor(u: { user_id: string; telegram_id: number;
   }
   await admin.from("weekly_reports").update({ data }).eq("user_id", u.user_id).eq("week_start", week);
   const api = botApi();
-  if (api) {
+  if (api && (await capTake(u.telegram_id))) {
     const bot = env().NEXT_PUBLIC_TELEGRAM_BOT_USERNAME ?? "aplushuquq_bot";
     const { data: prem } = await admin.rpc("user_is_premium", { p_user: u.user_id });
     try {

@@ -53,10 +53,10 @@ export function PayMethods({ stars, getStarsUrl, paymeEnabled = false, onPayme, 
     payme: paymeEnabled ? (
       <button key="payme" type="button" onClick={() => { haptic.tap(); onPayme?.(); }}
         className="relative flex w-full items-center gap-3 rounded-[18px] border-2 border-gold bg-[#201f1c] px-4 pb-3.5 pt-5 text-left text-white shadow-[0_10px_24px_-12px_rgba(32,31,28,.7)] transition hover:brightness-110 active:scale-[0.99]">
-        <span className="absolute -top-2.5 left-4 rounded-full bg-gold-grad px-2.5 py-0.5 text-[10.5px] font-extrabold tracking-wide text-navy">★ {PAYME_RECOMMENDED}</span>
+        <span className="absolute -top-2.5 left-4 rounded-full bg-gold-grad px-2.5 py-0.5 text-[.75rem] font-extrabold tracking-wide text-navy">★ {PAYME_RECOMMENDED}</span>
         <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#00CCCC] text-white"><Wallet size={22} aria-hidden /></span>
         <span className="min-w-0 flex-1">
-          <b className="block text-[16px]">Payme orqali to‘lash</b>
+          <b className="block text-[1rem]">Payme orqali to‘lash</b>
           <small className="block leading-snug text-white/75">{PAYME_HINT}</small>
         </span>
         <ChevronRight size={20} className="-mr-1 shrink-0 text-[#F6C163]" aria-hidden />
@@ -78,7 +78,7 @@ export function PayMethods({ stars, getStarsUrl, paymeEnabled = false, onPayme, 
     manual: (
       <button key="manual" type="button" onClick={() => { if (open !== "manual") onManual?.(); setOpen(open === "manual" ? null : "manual"); }} aria-expanded={open === "manual"}
         className={`${btn} ${open === "manual" ? "border-navy bg-card" : "border-line bg-card hover:border-navy"}`}>
-        <span className="grid h-10 w-10 place-items-center rounded-xl bg-navy/10 text-navy dark:text-ink"><CreditCard size={20} aria-hidden /></span>
+        <span className="grid h-10 w-10 place-items-center rounded-xl bg-navy/10 text-navy "><CreditCard size={20} aria-hidden /></span>
         <span className="flex-1"><b className="block">Qo‘lda to‘lov</b><small className="text-mute">Kartaga o‘tkazma + chek (tekshiruv bir necha soat)</small></span>
       </button>
     ),

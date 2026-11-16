@@ -1,10 +1,10 @@
 /* 11.11 (mn4): uyga vazifa, nazorat, «SOYA» jildi, A+ Premium klub, savollar banki, xabarlar, yordam; A'lobek. Hammasi .mn4 ichida */
 .mn4{--m4ok:#14A38B;--m4no:#E5533D;--m4st:#B3261E}
-.mn4 .k4{display:block;font:700 11px/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--c-muted)}
+.mn4 .k4{display:block;font:700 .75rem/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--c-muted)}
 .mn4 .xa4{display:block;flex:none;height:auto}
 .mn4 .em4{display:flex;flex-direction:column;align-items:center;gap:12px;padding:28px 20px;text-align:center}
 .mn4 .em4 p{margin:0;max-width:52ch;color:var(--c-muted);line-height:1.55}
-.mn4 .sc4{display:block;margin-bottom:6px;font:800 40px/1 var(--sans);color:var(--c-text)}
+.mn4 .sc4{display:block;margin-bottom:6px;font:800 2.5rem/1 var(--sans);color:var(--c-text)}
 .mn4 .gi4,.mn4 .kl4{display:flex;align-items:center;gap:16px;padding:18px 20px;margin-bottom:14px}
 .mn4 .gi4 p,.mn4 .kl4 p{margin:0;color:var(--c-muted);line-height:1.55}
 .mn4 .kl4{background:none;border:0;padding:0 0 6px}
@@ -16,21 +16,21 @@
 .mn4 .hh4{display:grid;gap:12px;padding:16px 18px;margin-bottom:14px}
 .mn4 .hh4>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
 .mn4 .hh4 .k4{flex-basis:100%}
-.mn4 .hh4 b{font:800 26px/1 var(--sans)}
+.mn4 .hh4 b{font:800 1.625rem/1 var(--sans)}
 .mn4 .hh4 small{color:var(--c-muted)}
 .mn4 .qc4{display:grid;gap:14px;padding:20px}
-.mn4 .qt4{margin:0;font:700 18px/1.5 var(--sans)}
-.mn4 .qc4 cite{font-style:normal;font-size:13px;color:var(--c-muted)}
+.mn4 .qt4{margin:0;font:700 1.125rem/1.5 var(--sans)}
+.mn4 .qc4 cite{font-style:normal;font-size:.8125rem;color:var(--c-muted)}
 .mn4 .os4{display:grid;gap:8px}
-.mn4 .op4{display:flex;align-items:flex-start;gap:10px;width:100%;min-height:48px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--c-line);background:var(--c-surface);color:var(--c-text);font:500 15px/1.45 var(--sans);text-align:left;cursor:pointer;transition:border-color .15s}
+.mn4 .op4{display:flex;align-items:flex-start;gap:10px;width:100%;min-height:48px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--c-line);background:var(--c-surface);color:var(--c-text);font:500 .9375rem/1.45 var(--sans);text-align:left;cursor:pointer;transition:border-color .15s}
 .mn4 .op4:hover:not([disabled]),.mn4 .op4.on{border-color:var(--s3y)}
 .mn4 .op4.ok{border-color:var(--m4ok);background:color-mix(in srgb,var(--m4ok) 10%,var(--c-surface))}
 .mn4 .op4.no{border-color:var(--m4no);background:color-mix(in srgb,var(--m4no) 10%,var(--c-surface))}
 .mn4 .op4.dm{opacity:.55}
 .mn4 .op4[disabled]{cursor:default}
-.mn4 .cb4{display:grid;place-items:center;flex:none;width:20px;height:20px;margin-top:1px;border-radius:6px;border:1.5px solid var(--c-line-2);font-size:13px;font-weight:800}
+.mn4 .cb4{display:grid;place-items:center;flex:none;width:20px;height:20px;margin-top:1px;border-radius:6px;border:1.5px solid var(--c-line-2);font-size:.8125rem;font-weight:800}
 .mn4 .nm4{display:flex;flex-wrap:wrap;gap:10px}
-.mn4 .nm4 input,.mn4 .sb4 input{flex:1;min-width:0;min-height:48px;padding:0 14px;border-radius:14px;border:1.5px solid var(--c-line);background:var(--c-surface);color:var(--c-text);font:16px var(--sans)}
+.mn4 .nm4 input,.mn4 .sb4 input{flex:1;min-width:0;min-height:48px;padding:0 14px;border-radius:14px;border:1.5px solid var(--c-line);background:var(--c-surface);color:var(--c-text);font:1rem var(--sans)}
 .mn4 .nm4 input:focus,.mn4 .sb4 input:focus{outline:none;border-color:var(--c-text)}
 .mn4 .fb4{padding:14px 16px;border-radius:14px;border-left:4px solid var(--m4ok);background:var(--c-surface-2);line-height:1.55}
 .mn4 .fb4.no{border-left-color:var(--m4no)}
@@ -40,43 +40,43 @@
 /* nazorat */
 .mn4 .cd4{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .mn4 .cd4>div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px}
-.mn4 .cd4 small{display:block;color:var(--c-muted);font-size:13px}
-.mn4 .cd4 em{font:800 30px/1 var(--sans);font-style:normal;color:#B07F00;white-space:nowrap}
-.mn4 .cd4 em small{display:inline;margin-left:4px;font-size:13px;font-weight:600}
+.mn4 .cd4 small{display:block;color:var(--c-muted);font-size:.8125rem}
+.mn4 .cd4 em{font:800 1.875rem/1 var(--sans);font-style:normal;color:#B07F00;white-space:nowrap}
+.mn4 .cd4 em small{display:inline;margin-left:4px;font-size:.8125rem;font-weight:600}
 .mn4 .mk4{display:grid;gap:12px;margin-top:12px;padding:18px 20px}
 .mn4 .mk4 small{display:block;margin-top:4px;color:var(--c-muted);line-height:1.5}
 .mn4 .mk4 .bn3{justify-self:start}
 .mn4 .mk4 .nt3{margin:0}
 .mn4 .wk4{display:grid;gap:10px;margin:0 0 16px;padding:0;list-style:none}
 .mn4 .wk4 li{display:grid;gap:8px;padding:12px 0;border-bottom:1px solid var(--c-line)}
-.mn4 .wk4 small{display:block;color:var(--c-muted);font-size:13px}
+.mn4 .wk4 small{display:block;color:var(--c-muted);font-size:.8125rem}
 
 /* «SOYA» jildi */
 .mn4 .ds4,.mn4 .dc4{position:relative;padding:22px 20px;border-left:4px solid var(--s3y)}
-.mn4 .ds4 h2{margin:6px 0 10px;font-size:clamp(20px,3vw,26px)}
+.mn4 .ds4 h2{margin:6px 0 10px;font-size:clamp(1.25rem,3vw,1.625rem)}
 .mn4 .ds4 p{margin:0;max-width:70ch;line-height:1.6}
-.mn4 .st4{position:absolute;top:16px;right:16px;padding:3px 10px;border:2px solid var(--m4st);border-radius:6px;color:var(--m4st);font:800 12px/1.3 var(--mono,monospace);letter-spacing:.14em;text-transform:uppercase;transform:rotate(-6deg);opacity:.85}
+.mn4 .st4{position:absolute;top:16px;right:16px;padding:3px 10px;border:2px solid var(--m4st);border-radius:6px;color:var(--m4st);font:800 .75rem/1.3 var(--mono,monospace);letter-spacing:.14em;text-transform:uppercase;transform:rotate(-6deg);opacity:.85}
 .mn4 .px4{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 .mn4 .px4>div{display:flex;gap:12px;padding:16px}
-.mn4 .px4 small{display:block;color:var(--c-muted);font-size:13px}
-.mn4 .px4 p{margin:6px 0 0;font-size:14px;line-height:1.5}
-.mn4 .px4 em{display:inline-block;margin-top:8px;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--m4st) 12%,transparent);color:var(--m4st);font:700 11px var(--sans);font-style:normal;letter-spacing:.04em;text-transform:uppercase}
-.mn4 .av4{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:var(--c-surface-2);font:800 13px var(--mono,monospace)}
+.mn4 .px4 small{display:block;color:var(--c-muted);font-size:.8125rem}
+.mn4 .px4 p{margin:6px 0 0;font-size:.875rem;line-height:1.5}
+.mn4 .px4 em{display:inline-block;margin-top:8px;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--m4st) 12%,transparent);color:var(--m4st);font:700 .75rem var(--sans);font-style:normal;letter-spacing:.04em;text-transform:uppercase}
+.mn4 .av4{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:var(--c-surface-2);font:800 .8125rem var(--mono,monospace)}
 .mn4 .gm4 .av4{background:#121212;color:#F5B400}
 .mn4 .ms4{margin-bottom:12px;padding:0;overflow:hidden}
 .mn4 .ms4 summary{display:grid;gap:4px;padding:16px 18px;cursor:pointer;list-style:none}
 .mn4 .ms4 summary::-webkit-details-marker{display:none}
 .mn4 .ms4 summary b{line-height:1.45}
-.mn4 .ol4{margin:0 18px 12px;padding:12px 16px 12px 32px;border-radius:12px;background:var(--c-surface-2);color:var(--c-muted);font-size:14px;line-height:1.55}
+.mn4 .ol4{margin:0 18px 12px;padding:12px 16px 12px 32px;border-radius:12px;background:var(--c-surface-2);color:var(--c-muted);font-size:.875rem;line-height:1.55}
 .mn4 .el4{display:grid;gap:8px;padding:0 18px 18px}
 .mn4 .el4 button{display:grid;gap:4px;padding:12px 14px;text-align:left;cursor:pointer;font:inherit}
 .mn4 .el4 button:hover{border-color:var(--s3y)}
 .mn4 .el4 button .k4{color:#B07F00}
-.mn4 .lc4{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:14px;border:1px dashed var(--c-line-2);color:var(--c-muted);font-size:14px}
+.mn4 .lc4{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:14px;border:1px dashed var(--c-line-2);color:var(--c-muted);font-size:.875rem}
 .mn4 .dc4{background:var(--c-surface);border-radius:16px;max-height:70vh;overflow:auto}
-.mn4 .dc4 header{display:flex;justify-content:space-between;gap:12px;padding-right:110px;font:700 12px var(--mono,monospace);color:var(--c-muted);text-transform:uppercase}
+.mn4 .dc4 header{display:flex;justify-content:space-between;gap:12px;padding-right:110px;font:700 .75rem var(--mono,monospace);color:var(--c-muted);text-transform:uppercase}
 .mn4 .dc4 h3{margin:14px 0 10px}
-.mn4 .dm4{white-space:pre-wrap;font:15px/1.65 var(--sans)}
+.mn4 .dm4{white-space:pre-wrap;font:.9375rem/1.65 var(--sans)}
 .mn4 .acts2{margin-top:14px}
 
 /* A+: Premium klub */
@@ -92,13 +92,13 @@
 
 /* A+: savollar banki */
 .mn4 .sb4{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:16px 18px;margin-bottom:10px}
-.mn4 .sb4>div b{display:block;font:800 26px/1 var(--sans)}
+.mn4 .sb4>div b{display:block;font:800 1.625rem/1 var(--sans)}
 .mn4 .sb4>div small{color:var(--c-muted)}
 .mn4 .sb4 input{flex-basis:220px}
 .mn4 .qb4{display:grid;gap:8px;margin:0;padding:0;list-style:none}
 .mn4 .qb4 button{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:14px 16px;text-align:left;cursor:pointer;font:inherit}
 .mn4 .qb4 button:hover{border-color:var(--s3y)}
-.mn4 .qb4 small{display:block;color:var(--c-muted);font-size:13px}
+.mn4 .qb4 small{display:block;color:var(--c-muted);font-size:.8125rem}
 .mn4 .qb4 .bn3{flex:none;pointer-events:none}
 
 /* A+: xabarlar, yordam */
@@ -107,7 +107,7 @@
 .mn4 .ib4 a>span{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:10px;background:var(--c-surface-2)}
 .mn4 .ib4 a>div{flex:1;min-width:0}
 .mn4 .ib4 b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.mn4 .ib4 small{display:block;color:var(--c-muted);font-size:13px}
+.mn4 .ib4 small{display:block;color:var(--c-muted);font-size:.8125rem}
 .mn4 .fq4{display:grid;gap:8px}
 .mn4 .fq4 details{padding:0 18px}
 .mn4 .fq4 summary{display:flex;align-items:center;min-height:52px;font-weight:700;cursor:pointer}

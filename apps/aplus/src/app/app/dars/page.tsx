@@ -25,6 +25,7 @@ import { Classroom, CoursePoster, Envelopes, Kinoteka, Passport, QuestionBox, Ra
 import { attendance } from "@/lib/social";
 import { askTeacherQuestion, voteQuestion } from "../v8-actions";
 import { paymentCelebrationKey } from "@/lib/miniapp";
+import { Ico } from "@/components/ico";
 
 export const metadata: Metadata = { title: "Dars" };
 
@@ -92,7 +93,7 @@ export default async function Dars({ searchParams }: PageProps<"/app/dars">) {
       <div className="A sec-dars mx-auto max-w-lg space-y-3" data-live>
         <ConfettiOnce id={paymentCelebrationKey(paidRows ?? [])} />
         {preview && tg && (
-          <Link href={`/ustoz?g=${tg.id}`} className="block rounded-[12px] px-3 py-2.5 text-center text-sm font-bold text-white" style={{ background: "#0f8f7e" }}>👁 Talaba ko‘zi · faqat ko‘rish · ← Ustozga qaytish</Link>
+          <Link href={`/ustoz?g=${tg.id}`} className="block rounded-[12px] px-3 py-2.5 text-center text-sm font-bold text-white" style={{ background: "#0f8f7e" }}><Ico e="👁" /> Talaba ko‘zi · faqat ko‘rish · ← Ustozga qaytish</Link>
         )}
         {preview && <p className="rounded-xl bg-cyan-soft px-4 py-2.5 text-sm font-semibold">Topshiriqlarni yechib ko‘rishingiz mumkin, lekin natijangiz reyting, davomat va hisobotlarga kirmaydi.</p>}
         {/* v6g Dars (binafsha): guruh belgisi + nomi; global liga yo'q — faqat guruh reytingi */}
@@ -118,7 +119,7 @@ export default async function Dars({ searchParams }: PageProps<"/app/dars">) {
             </p>
             {-left > GRACE_DAYS && (group.ext_requested_at
               ? <p className="rounded-xl bg-amber-soft px-3 py-2 text-sm font-semibold text-amber">So‘rov ustozga yuborilgan — javobini kuting.</p>
-              : <form action={askTeacher}><input type="hidden" name="group" value={group.group_id} /><button className="btn-ghost w-full">🙏 Ustozga so‘rov yuborish</button></form>)}
+              : <form action={askTeacher}><input type="hidden" name="group" value={group.group_id} /><button className="btn-ghost lg-b w-full">🙏 Ustozga so‘rov yuborish</button></form>)}
             <RequestForm {...renew} />
           </section>
         )}
@@ -141,7 +142,7 @@ export default async function Dars({ searchParams }: PageProps<"/app/dars">) {
         {!preview && <form action={joinCourseTelegram}>
           <button className="card flex w-full items-center gap-3 py-3.5! text-left">
             <span className="chip-icon"><Send size={18} strokeWidth={1.8} aria-hidden /></span>
-            <span className="flex-1"><b className="block text-[14.5px]">Telegram guruhga qo‘shilish</b><small className="text-mute">Yopiq guruh · havola faqat siz uchun</small></span>
+            <span className="flex-1"><b className="block text-[.9062rem]">Telegram guruhga qo‘shilish</b><small className="text-mute">Yopiq guruh · havola faqat siz uchun</small></span>
           </button>
         </form>}
       </div>

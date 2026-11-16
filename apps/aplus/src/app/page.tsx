@@ -2,7 +2,10 @@ import { BarChart3, BookOpenText, Bot, CalendarCheck, RotateCcw, Scale, Sparkles
 import Link from "next/link";
 import { LegalFooter } from "@/components/legal-page";
 import { Logo } from "@/components/logo";
+import { platformStats, publicPlans } from "@/lib/cached";
+import { planAudience } from "@/lib/plan-audience";
 import { daysUntil } from "@/lib/dates";
+import { FREE_DAILY_LIMIT } from "@/lib/practice";
 import { EXAM_DATE } from "@/lib/plan";
 
 const FEATURES = [
@@ -23,8 +26,15 @@ const GRADES = [
   { grade: "C", min: "46", note: "Proporsional ball" },
 ];
 
-export default function Home() {
+// raqamlar va narxlar soatiga bir yangilanadi (sahifa statik + qayta yig'ish)
+export const revalidate = 3600;
+
+const num = (n: number) => new Intl.NumberFormat("ru-RU").format(n).replace(/\s/g, " ");
+
+export default async function Home() {
   const days = daysUntil(EXAM_DATE);
+  // haqiqiy raqamlar va narxlar — bazadan (1 soat / 10 daqiqa kesh); baza javob bermasa — blok ko'rinmaydi
+  const [stats, plans] = await Promise.all([platformStats().catch(() => null), publicPlans().catch(() => [])]);
   return (
     <main className="flex-1">
       <section className="bg-hero relative overflow-hidden text-white">
@@ -39,7 +49,7 @@ export default function Home() {
         <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 pb-20 pt-8 lg:grid-cols-[1.1fr_1fr] lg:pt-14">
           <div>
             <p className="eyebrow text-gold-2!">Huquq · milliy sertifikat</p>
-            <h1 className="mt-4 text-[42px] font-bold leading-[1.08] sm:text-[56px]">
+            <h1 className="mt-4 text-[2.625rem] font-bold leading-[1.08] sm:text-[3.5rem]">
               Imtihongacha <span className="text-gold-2">{days} kun</span>.
               <br />Tayyorgarlik — tizim bilan.
             </h1>
@@ -51,15 +61,15 @@ export default function Home() {
               <Link href="/kirish" className="btn-gold px-7!">Bepul boshlash</Link>
               <a href="#namuna" className="btn border border-white/25 text-white hover:bg-white/10">Namunaviy savol</a>
             </div>
-            <p className="mt-4 text-sm text-slate-400">Telegram yoki Google orqali bir bosishda · parolsiz</p>
+            <p className="mt-4 text-sm text-white/85">Telegram orqali bir bosishda · parolsiz</p>
           </div>
 
-          <div id="namuna" className="rounded-[22px] border border-white/10 bg-white p-6 text-ink shadow-[0_30px_80px_-30px_rgba(0,0,0,.6)] dark:bg-card">
+          <div id="namuna" className="rounded-[22px] border border-white/10 bg-white p-6 text-ink shadow-[0_30px_80px_-30px_rgba(0,0,0,.6)] ">
             <div className="flex items-center justify-between text-xs text-mute">
               <span className="font-semibold uppercase tracking-[.12em]">6-topshiriq · 2,2 ball</span>
-              <span className="font-mono font-semibold text-navy dark:text-ink">71:08</span>
+              <span className="font-mono font-semibold text-navy ">71:08</span>
             </div>
-            <p className="mt-3 text-[15.5px] leading-relaxed">
+            <p className="mt-3 text-[.9688rem] leading-relaxed">
               Qonunchilik palatasiga yagona saylov okrugi bo&apos;yicha saylovda 10 000 000 saylovchi ishtirok etdi. Partiyalar olgan
               ovozlar: A — 4 000 000; B — 2 500 000; C — 2 000 000; D — 900 000; E — 600 000.{" "}
               <b className="font-semibold">C partiyasi nechta deputatlik o&apos;rni oladi?</b>
@@ -67,8 +77,8 @@ export default function Home() {
             <p className="mt-3 border-t border-dashed border-line pt-2 text-xs text-mute">Saylov kodeksi, 96¹-modda · 01.09.2026 holatiga ko&apos;ra</p>
             <div className="mt-4 grid grid-cols-2 gap-2">
               {["16", "15", "17", "14"].map((o, i) => (
-                <span key={o} className={`flex items-center gap-3 rounded-xl border px-3.5 py-2.5 text-[15px] ${i === 1 ? "border-navy ring-4 ring-navy/10" : "border-line"}`}>
-                  <span className={`grid h-7 w-7 place-items-center rounded-lg text-[13px] font-semibold ${i === 1 ? "bg-navy text-white" : "bg-bg text-navy"}`}>{"ABCD"[i]}</span>
+                <span key={o} className={`flex items-center gap-3 rounded-xl border px-3.5 py-2.5 text-[.9375rem] ${i === 1 ? "border-navy ring-4 ring-navy/10" : "border-line"}`}>
+                  <span className={`grid h-7 w-7 place-items-center rounded-lg text-[.8125rem] font-semibold ${i === 1 ? "bg-navy text-white" : "bg-bg text-navy"}`}>{"ABCD"[i]}</span>
                   {o}
                 </span>
               ))}
@@ -78,16 +88,26 @@ export default function Home() {
         </div>
       </section>
 
+      {stats && stats.users > 0 && (
+        <section className="border-b border-line bg-card" aria-label="Platforma raqamlarda">
+          <dl className="mx-auto grid max-w-6xl grid-cols-3 gap-4 px-5 py-8 text-center">
+            {[[num(stats.users), "talaba"], [num(stats.questions), "savol"], [num(stats.answers), "javob berilgan"]].map(([v, l]) => (
+              <div key={l}><dt className="sr-only">{l}</dt><dd><b className="block font-display text-2xl text-navy sm:text-3xl">{v}</b><span className="text-sm text-mute">{l}</span></dd></div>
+            ))}
+          </dl>
+        </section>
+      )}
+
       <section className="mx-auto max-w-6xl px-5 py-20">
         <p className="eyebrow">Platformada</p>
-        <h2 className="mt-2 text-3xl font-bold text-navy sm:text-4xl dark:text-ink">Mustaqil tayyorgarlik uchun kerakli hamma narsa</h2>
+        <h2 className="mt-2 text-3xl font-bold text-navy sm:text-4xl ">Mustaqil tayyorgarlik uchun kerakli hamma narsa</h2>
         <div className="mt-10 grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
           {FEATURES.map((f) => (
             <div key={f.title} className="flex gap-4">
               <f.icon size={26} strokeWidth={1.6} className="mt-0.5 shrink-0 text-gold-text" aria-hidden />
               <div>
                 <h3 className="font-semibold">{f.title}</h3>
-                <p className="mt-1.5 text-[15px] leading-relaxed text-mute">{f.text}</p>
+                <p className="mt-1.5 text-[.9375rem] leading-relaxed text-mute">{f.text}</p>
               </div>
             </div>
           ))}
@@ -98,8 +118,8 @@ export default function Home() {
         <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 lg:grid-cols-[1fr_1.2fr]">
           <div>
             <p className="eyebrow">Baholash</p>
-            <h2 className="mt-2 text-3xl font-bold text-navy dark:text-ink">Sertifikat darajalari</h2>
-            <p className="mt-3 text-[15px] leading-relaxed text-mute">
+            <h2 className="mt-2 text-3xl font-bold text-navy ">Sertifikat darajalari</h2>
+            <p className="mt-3 text-[.9375rem] leading-relaxed text-mute">
               Natija 75 ballik shkalada hisoblanadi. Sinovlarimizda ham xuddi shu shkala va darajalar ishlatiladi — qayerda
               turganingizni har hafta bilasiz.
             </p>
@@ -110,14 +130,14 @@ export default function Home() {
               <BookOpenText size={20} className="text-gold-text" aria-hidden /> 52 ta qonunchilik hujjati va 8–11-sinf darsliklari
             </div>
           </div>
-          <table className="w-full text-left text-[15px]">
+          <table className="w-full text-left text-[.9375rem]">
             <thead className="text-xs uppercase tracking-wider text-mute">
               <tr className="border-b border-line"><th className="py-3 font-semibold">Daraja</th><th className="py-3 font-semibold">Ball</th><th className="py-3 font-semibold">OTMga kirishda</th></tr>
             </thead>
             <tbody>
               {GRADES.map((g) => (
                 <tr key={g.grade} className="border-b border-line last:border-0">
-                  <td className="py-3 font-display text-lg font-bold text-navy dark:text-gold-text">{g.grade}</td>
+                  <td className="py-3 font-display text-lg font-bold text-navy ">{g.grade}</td>
                   <td className="py-3 tabular-nums">{g.min}</td>
                   <td className="py-3 text-mute">{g.note}</td>
                 </tr>
@@ -126,6 +146,27 @@ export default function Home() {
           </table>
         </div>
       </section>
+
+      {plans.length > 0 && (
+        <section className="mx-auto max-w-6xl px-5 pt-20" aria-labelledby="narx">
+          <p className="eyebrow">Narxlar</p>
+          <h2 id="narx" className="mt-2 text-3xl font-bold text-navy sm:text-4xl">Bepul boshlang, kerak bo‘lsa Premium</h2>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="card">
+              <b className="text-lg">Bepul</b>
+              <p className="mt-1 font-display text-2xl font-bold">0 so‘m</p>
+              <p className="mt-2 text-sm text-mute">Kunlik test va kuniga {FREE_DAILY_LIMIT} ta mashq savoli</p>
+            </div>
+            {plans.map((p) => (
+              <div key={p.code} className="card">
+                <b className="text-lg">{p.title}</b>
+                <p className="mt-1 font-display text-2xl font-bold">{num(p.price_uzs)} so‘m</p>
+                <p className="mt-2 text-sm text-mute">{planAudience(p)}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="mx-auto max-w-6xl px-5 py-20">
         <div className="bg-hero rounded-[26px] px-6 py-12 text-center text-white sm:px-12">

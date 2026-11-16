@@ -4,7 +4,7 @@ let US7=null,US7L=0,MB7={},INF7={};
 function us7Load(force){if((US7L&&!force)||guest||!SES)return;US7L=1;api({a:'web.ust.me',token:SES}).then(r=>{US7=r.ok?r:{};US7L=0;if(/^#\/(ustoz|profil)/.test(location.hash))route()})}
 const link7=k=>`${location.origin}/#/s/${k}`;
 const fans7=()=>(STATS.fans||[]).filter(f=>f.st==='open');
-function vip7(k){mdl(`<h3>${k==='cls'?'2 ta sinf — bepul chegara':'60 talaba — bepul chegara'}</h3><p class="sub2">VIP bilan sinf, talaba va AI cheksiz. VIP — 49 000 so‘m/oy.</p><div class="acts2" style="margin-top:16px"><button class="ghost" data-x>Yopish</button><button class="pill" data-v7buy>VIP olish · 49 000 so‘m</button></div>`)}
+function vip7(k){const v=VIPN3();mdl(`<h3>${k==='cls'?'Bepul tarifda 2 ta sinf — chegaraga yetdingiz':'Bepul tarifda 60 ta talaba — chegaraga yetdingiz'}</h3><p class="sub2">Yangi ${k==='cls'?'sinf ochish':'talaba qo‘shish'} uchun Ustozlar tarifi (VIP) kerak: sinf, talaba va AI cheksiz${v?` — ${fmt2(v)} so‘m/oy`:''}.</p><div class="acts2" style="margin-top:16px"><button class="ghost" data-x>Yopish</button><button class="pill" data-v7buy>VIP olish${v?` · ${fmt2(v)} so‘m`:''}</button></div>`)}
 
 /* ----- ustoz kabineti ----- */
 function prof7(u){return `<details class="pf7"><summary>Ustoz sahifam</summary><form data-u7set>`+
@@ -15,7 +15,7 @@ function prof7(u){return `<details class="pf7"><summary>Ustoz sahifam</summary><
 function pul7(R){const u=R.ust,P=R.pul||{bal:0,n:0};
  return `<div class="pl7"><div><b>Ulush balansi: ${fmt2(P.bal)} so‘m</b><small>${P.n?`${P.n} ta Premium to‘lovidan 20%. Oyiga bir marta kartaga o‘tkaziladi.`:'Sizning havolangiz yoki sinfingiz orqali Premium olgan talaba to‘lovidan 20%.'}</small>`+
   `${u.ochiq?`<small>Sahifangiz: <a href="#/ustozlar/${esc(u.kod)}">doyse.uz/#/ustozlar/${esc(u.kod)}</a></small>`:''}</div>`+
-  `${R.vip?`<span class="k3">VIP · ${new Date(u.vip_until).toLocaleDateString('uz')} gacha</span>`:'<button class="bn3 bg3 bs3" data-v7buy>VIP olish · 49 000 so‘m/oy</button>'}</div>`}
+  `${R.vip?`<span class="k3">VIP · ${new Date(u.vip_until).toLocaleDateString('uz')} gacha</span>`:`<button class="bn3 bg3 bs3" data-v7buy>VIP olish${VIPN3()?` · ${fmt2(VIPN3())} so‘m/oy`:''}</button>`}</div>`}
 // 14.11: ustoz kabineti — studiya.js; bu yerga faqat tasdiqlangan ustoz ariza sahifasini ochganda kelinadi
 function kab7(){setTimeout(()=>{location.hash='#/ustoz'},0);return '<div class="v3 kz3"><p class="nt3">Yuklanmoqda…</p></div>'}
 let mem7=null;   // sinf sahifasi — pastda, 3-bosqich (A'zolar · Vazifa · Jurnal · Seminar)
@@ -61,9 +61,9 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-c7cp],[dat
  if(d.c7qr){mdl(`<h3>Sinf QR kodi</h3><p class="sub2">Talabalar telefon kamerasi bilan skanerlaydi.</p><div class="qr7" id="qr7"></div><p class="sub2" style="word-break:break-all">${esc(link7(d.c7qr))}</p><div class="acts2"><button class="pill" data-x>Yopish</button></div>`);
   setTimeout(()=>{const o=$('qr7');if(o&&window.QRCode)new QRCode(o,{text:link7(d.c7qr),width:220,height:220,correctLevel:QRCode.CorrectLevel.M})},0);return}
  if(d.c7on){api({a:'web.cls.set',token:SES,id:d.c7on,on:+d.v}).then(r=>res7(r,()=>us7Load(1)));return}
- if(d.c7k){if(!confirm('Talabani sinfdan chiqarasizmi?'))return;api({a:'web.cls.kick',token:SES,id:d.id,tg:+d.c7k}).then(r=>res7(r,()=>{MB7[d.id]=null;us7Load(1)}));return}
+ if(d.c7k){uiAsk('Talaba sinfdan chiqarilsinmi? Natijalari saqlanadi.',{ok:'Chiqarish',danger:1}).then(y=>{if(y)api({a:'web.cls.kick',token:SES,id:d.id,n:+d.c7k,ts:+d.ts}).then(r=>res7(r,()=>{MB7[d.id]=null;us7Load(1)}))});return}
  if(d.c7j){t.disabled=true;j7(d.c7j).then(()=>{t.disabled=false});return}
- if(d.c7l){if(!confirm('Sinfdan chiqasizmi?'))return;api({a:'web.cls.leave',token:SES,id:d.c7l}).then(()=>{MY7=null;route()})}});
+ if(d.c7l){uiAsk('Sinfdan chiqasizmi? Vazifalar sizga ko‘rinmay qoladi.',{ok:'Chiqish',danger:1}).then(y=>{if(y)api({a:'web.cls.leave',token:SES,id:d.c7l}).then(()=>{MY7=null;route()})})}});
 document.addEventListener('change',e=>{const c=e.target.closest('[data-c7op]');if(c)api({a:'web.cls.set',token:SES,id:c.dataset.c7op,ochiq:c.checked}).then(r=>res7(r))});
 document.addEventListener('click',e=>{if(e.target.closest('[data-logout]')){US7=null;MY7=null;MB7={}}},true);
 
@@ -86,7 +86,7 @@ mem7=(id,tab='a')=>{const c=(US7?.cls||[]).find(x=>x.id===id);if(!c)return page4
  let body='';
  if(tab==='v')body=vaz7(c);else if(tab==='j')body=jur7(c);else if(tab==='s')body=sem7(c);
  else{if(!MB7[id]){MB7[id]={ld:1};api({a:'web.cls.members',token:SES,id}).then(r=>{MB7[id]=r.ok?r:{list:[]};route()})}const L=MB7[id].list;
-  body=!L?'<p class="nt3">Yuklanmoqda…</p>':L.length?`<ol class="mb7">${L.map(m=>`<li><span>${esc(m.name||'Talaba')}</span><small>${new Date(m.ts).toLocaleDateString('uz')}</small><button class="lk3b" data-c7k="${m.tg}" data-id="${id}">Chiqarish</button></li>`).join('')}</ol>`:'<p class="nt3">Hali talaba yo‘q. Havolani yuboring.</p>'}
+  body=!L?'<p class="nt3">Yuklanmoqda…</p>':L.length?`<ol class="mb7">${L.map(m=>`<li><span>${esc(m.name||'Talaba')}</span><small>${new Date(m.ts).toLocaleDateString('uz')}</small><button class="lk3b" data-c7k="${m.n}" data-ts="${m.ts}" data-id="${id}">Chiqarish</button></li>`).join('')}</ol>`:'<p class="nt3">Hali talaba yo‘q. Havolani yuboring.</p>'}
  return page4(esc(c.nom),[],`<section class="sb4x"><nav class="bc3"><a href="#/ustoz">Ustoz</a><span>/</span><b>${esc(c.nom)}</b></nav>${tabs7(id,tab)}${body}</section>`)};
 const _ust7b=V.ustoz;V.ustoz=a=>a?.[1]==='sinf'&&a[2]&&US7?.ust?mem7(a[2],a[3]||'a'):_ust7b(a);
 
@@ -101,7 +101,7 @@ V.sc=a=>{const id=String(a?.[1]||'');if(guest)return `<div class="v3 kz3"><h1>Si
 document.addEventListener('submit',e=>{const v=e.target.closest('[data-v7new]'),s=e.target.closest('[data-s7new]');if(!v&&!s)return;e.preventDefault();const f=v||s,gid=f.querySelector('[data-g7]')?.value;if(!gid){toast('Bu fanda mashq yo‘q');return}
  if(v){api({a:'web.cls.task.new',token:SES,id:v.dataset.v7new,gid,until:Date.now()+(+f.querySelector('[data-v7d]').value)*864e5}).then(r=>res7(r,()=>{toast('Vazifa berildi');JR7[v.dataset.v7new]=null;route()}));return}
  api({a:'web.live.new',token:SES,gid,cls:s.dataset.s7new}).then(r=>{if(r.ok){LV={code:r.code,host:1};JR7[s.dataset.s7new]=null;location.hash=`#/live/${r.code}`}else toast(r.err==='type'?'Jonli seminar uchun viktorina turidagi mashqni tanlang.':'Xona ochilmadi.')})});
-document.addEventListener('click',e=>{const t=e.target.closest('[data-v7del]');if(!t)return;if(!confirm('Vazifani o‘chirasizmi?'))return;api({a:'web.cls.task.del',token:SES,id:t.dataset.id,tid:t.dataset.v7del}).then(()=>{JR7[t.dataset.id]=null;route()})});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-v7del]');if(!t)return;uiAsk('Vazifa o‘chirilsinmi? Talabalar uni ko‘rmay qoladi.',{ok:'O‘chirish',danger:1}).then(y=>{if(y)api({a:'web.cls.task.del',token:SES,id:t.dataset.id,tid:t.dataset.v7del}).then(()=>{JR7[t.dataset.id]=null;route()})})});
 
 
 /* ---------- 4-bosqich: ustozlar katalogi #/ustozlar va ustoz sahifasi #/ustozlar/<kod> (kirishsiz) ---------- */
@@ -122,13 +122,15 @@ V.ustozlar=a=>{const kod=String(a?.[1]||'').toLowerCase();setTimeout(fx2,0);
 /* ---------- 5-bosqich: VIP sotib olish (qo'lda to'lov, admin ✅), Admin panel — ustozlar va to'lanadigan ulushlar ---------- */
 document.addEventListener('click',e=>{const b=e.target.closest('[data-v7buy]');if(!b)return;e.preventDefault();if(guest||!SES){login(true);return}
  if(US7?.manual==null){api({a:'web.ust.me',token:SES}).then(r=>{US7=r.ok?r:{manual:''};b.click()});return}   // narxlar sahifasidan: rekvizit hali yuklanmagan
- const man=US7.manual||'';
- mdl(`<h3>VIP · 30 kun</h3><p class="sub2">Summa: <b>49 000 so‘m</b>. Premiumdagi hamma imkoniyat; ustozga sinf, talaba va AI cheksiz. Rekvizitga o‘tkazing, so‘ng «To‘lov qildim» — admin tasdiqlagach VIP ochiladi va Telegram’ga xabar keladi.</p>`+
-  `<pre class="mn3">${esc(man||'To‘lov rekvizitlari hozircha ko‘rsatilmagan.')}</pre><label class="yf3"><b>Izoh</b><small>Karta oxirgi 4 raqami yoki to‘lov vaqti</small><input data-v7n maxlength="150"></label>`+
-  `<div class="acts2" style="margin-top:14px"><button class="ghost" data-x>Yopish</button><button class="pill" data-v7ok${man?'':' disabled'}>To‘lov qildim</button></div><p class="sub2" style="margin-top:12px">Yoki kartadan darhol: <button class="bn3 bp3 bs3" data-pmvip>Payme orqali to‘lash</button></p>`)});
+ const man=US7.manual||'',v=VIPN3();
+ // 16.11 audit: asosiy yo'l — Payme (darhol ochiladi); qo'lda o'tkazma — «boshqa usul» ichida
+ mdl(`<h3>Ustozlar tarifi (VIP) · 30 kun</h3><p class="sub2">${v?`Summa: <b>${fmt2(v)} so‘m</b>. `:''}Premiumdagi hamma imkoniyat; sinf, talaba va AI cheksiz. Payme orqali to‘lasangiz VIP darhol ochiladi.</p>`+
+  `<div class="acts2" style="margin-top:14px"><button class="ghost" data-x>Yopish</button><button class="pill" data-pmvip>Payme orqali to‘lash</button></div>`+
+  (man?`<details class="alt7" style="margin-top:14px"><summary>Boshqa usul: karta orqali o‘tkazma</summary><p class="sub2">Rekvizitga o‘tkazing, so‘ng «To‘lov qildim» ni bosing — admin tasdiqlagach VIP ochiladi va Telegram’ga xabar keladi.</p><pre class="mn3">${esc(man)}</pre>`+
+  `<label class="yf3"><b>Izoh</b><small>Karta oxirgi 4 raqami yoki to‘lov vaqti</small><input data-v7n maxlength="150"></label><div class="acts2" style="margin-top:10px"><button class="ghost" data-v7ok>To‘lov qildim</button></div></details>`:''))});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-v7ok]');if(!b)return;b.disabled=true;
  api({a:'web.vip.buy',token:SES,note:document.querySelector('[data-v7n]')?.value||''}).then(r=>{const M={method:'To‘lov hozircha qabul qilinmayapti.',slow:'Juda ko‘p urinish. Birozdan keyin.',noust:'Ustoz akkauntingiz bloklangan. Admin bilan bog‘laning.'};
-  mdl(r.ok?`<h3>Tasdiq kutilmoqda</h3><p class="sub2">${r.dup?'So‘rovingiz avvalroq yuborilgan. ':''}Admin to‘lovni tekshirib tasdiqlaydi — VIP ochilgach Telegram’ga xabar keladi.</p><div class="acts2"><button class="pill" data-x>Yaxshi</button></div>`:`<h3>Yuborilmadi</h3><p class="sub2">${M[r.err]||'Xato. Qayta urinib ko‘ring.'}</p><div class="acts2"><button class="pill" data-x>Yopish</button></div>`)})});
+  mdl(r.ok?`<h3>To‘lov tekshirilmoqda</h3><p class="sub2">${r.dup?'So‘rovingiz avvalroq yuborilgan. ':''}Admin to‘lovni tekshirib tasdiqlaydi — VIP ochilgach Telegram’ga xabar keladi.</p><div class="acts2"><button class="pill" data-x>Yaxshi</button></div>`:`<h3>Yuborilmadi</h3><p class="sub2">${M[r.err]||PMERR[r.err]||'So‘rov yuborilmadi. Qayta urinib ko‘ring.'}</p><div class="acts2"><button class="pill" data-x>Yopish</button></div>`)})});
 
 let AU7=null;
 function au7(){if(!AU7){AU7={};Promise.all([aapi('ust.list'),aapi('ust.pul')]).then(([a,b])=>{AU7={list:a.list||[],pul:b.list||[]};if(location.hash.startsWith('#/admin'))route()})}
@@ -137,7 +139,7 @@ function au7(){if(!AU7){AU7={};Promise.all([aapi('ust.list'),aapi('ust.pul')]).t
   `${L.map(u=>`<div class="tq6r"><div><b>${esc(u.ism)}${u.vip_until>Date.now()?' <em>VIP</em>':''}${u.holat==='blok'?' <em style="color:#F2786B">blok</em>':u.holat==='kut'?' <em>tasdiq kutmoqda</em>':''}</b><small>${esc(u.ish||'')} · ${u.cls} sinf${u.vip_until>Date.now()?` · VIP ${new Date(u.vip_until).toLocaleDateString('uz')} gacha`:''}</small>${u.ochiq?`<a href="#/ustozlar/${esc(u.kod||'')}">Sahifasi</a>`:''}</div>`+
    `<div class="tq6a"><button class="bn3 bg3 bs3" data-u7vip="${u.tg}">VIP +30 kun</button><button class="bn3 bg3 bs3" data-u7blk="${u.tg}" data-v="${u.holat==='ok'?1:0}">${u.holat==='ok'?'Bloklash':'Ochish'}</button></div></div>`).join('')}</section>`}
 const _adm7=V.admin;V.admin=a=>{const h=_adm7(a);return AK?.tok&&WHO?.admin?au7()+h:h};
-document.addEventListener('click',e=>{const t=e.target.closest('[data-u7vip],[data-u7blk],[data-u7pay]');if(!t)return;const d=t.dataset,done=r=>{toast(r.ok?'Bajarildi':'Xato: '+(r.err||''));AU7=null;route()};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-u7vip],[data-u7blk],[data-u7pay]');if(!t)return;const d=t.dataset,done=r=>{toast(r.ok?'Bajarildi':uiErr(r.err));AU7=null;route()};
  if(d.u7vip){aapi('ust.vip',{tg:+d.u7vip,days:30}).then(done);return}
- if(d.u7blk){if(+d.v&&!confirm('Ustozni bloklaysizmi? Sinflari yopiladi.'))return;aapi('ust.block',{tg:+d.u7blk,blok:+d.v}).then(done);return}
- if(confirm('Ulush kartaga o‘tkazildimi? Balans nolga tushadi.'))aapi('ust.pul.pay',{tg:+d.u7pay}).then(done)});
+ if(d.u7blk){(+d.v?uiAsk('Ustoz bloklansinmi? Uning sinflari yopiladi.',{ok:'Bloklash',danger:1}):Promise.resolve(true)).then(y=>{if(y)aapi('ust.block',{tg:+d.u7blk,blok:+d.v}).then(done)});return}
+ uiAsk('Ulush ustoz kartasiga o‘tkazildimi? Tasdiqlansa balans nolga tushadi.',{ok:'O‘tkazildi'}).then(y=>{if(y)aapi('ust.pul.pay',{tg:+d.u7pay}).then(done)})});

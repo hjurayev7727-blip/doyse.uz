@@ -26,8 +26,8 @@ export function DarsOffer({ status, groupName, form }: {
   return (
     <div className="mx-auto max-w-lg space-y-4">
       <section className="bg-royal overflow-hidden rounded-[22px] p-5 text-white shadow-[0_18px_40px_-22px_rgba(23,22,20,.95)]">
-        <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[.14em] text-gold-2"><Lock size={13} aria-hidden /> Guruh darsi · faqat ustoz biriktiradi</p>
-        <h1 className="mt-2 text-[24px] font-extrabold leading-tight">Imtihongacha ustoz bilan — har kuni reja asosida</h1>
+        <p className="flex items-center gap-1.5 text-[.75rem] font-bold uppercase tracking-[.14em] text-gold-2"><Lock size={13} aria-hidden /> Guruh darsi · faqat ustoz biriktiradi</p>
+        <h1 className="mt-2 text-[1.5rem] font-extrabold leading-tight">Imtihongacha ustoz bilan — har kuni reja asosida</h1>
         <p className="mt-2 text-sm text-slate-300">To‘lov qiling, chekni yuklang — tasdiqlangach guruhga avtomatik qo‘shilasiz.</p>
       </section>
 
@@ -37,8 +37,8 @@ export function DarsOffer({ status, groupName, form }: {
           {BENEFITS.map(({ icon: Icon, title, text }) => (
             <li key={title} className="card p-3.5!">
               <span className="chip-icon h-9! w-9!"><Icon size={17} strokeWidth={1.8} aria-hidden /></span>
-              <b className="mt-2 block text-[14px] leading-tight">{title}</b>
-              <small className="text-[12px] text-mute">{text}</small>
+              <b className="mt-2 block text-[.875rem] leading-tight">{title}</b>
+              <small className="text-[.75rem] text-mute">{text}</small>
             </li>
           ))}
         </ul>
@@ -49,7 +49,7 @@ export function DarsOffer({ status, groupName, form }: {
         <ol className="space-y-2">
           {SCHEDULE.map(([time, text]) => (
             <li key={time} className="flex gap-3 text-sm">
-              <b className="w-[86px] shrink-0 tabular-nums text-navy dark:text-gold-text">{time}</b>
+              <b className="w-[86px] shrink-0 tabular-nums text-navy ">{time}</b>
               <span className="text-ink">{text}</span>
             </li>
           ))}

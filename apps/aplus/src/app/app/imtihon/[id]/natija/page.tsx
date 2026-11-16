@@ -12,6 +12,7 @@ import { scriptOf } from "@/lib/practice";
 import { startReview } from "../../../mashq/actions";
 import { ConfettiOnce } from "@/components/mini-app/confetti";
 import { mockCelebrationKey } from "@/lib/miniapp";
+import { Ico } from "@/components/ico";
 
 export const metadata: Metadata = { title: "Sinov natijasi" };
 
@@ -71,13 +72,13 @@ export default async function MockResult({ params }: PageProps<"/app/imtihon/[id
       <ConfettiOnce id={a.flagged ? null : mockCelebrationKey(a)} />
       {a.leaves > 0 && (
         <p role="alert" className="rounded-xl bg-no-soft px-4 py-3 text-sm font-semibold text-no">
-          ⚠️ Test vaqtida ilovadan {a.leaves} marta chiqilgan{a.flagged ? " — natija shubhali deb belgilandi" : ""}.
+          <Ico e="⚠️" /> Test vaqtida ilovadan {a.leaves} marta chiqilgan{a.flagged ? " — natija shubhali deb belgilandi" : ""}.
         </p>
       )}
       {/* v8 (16.11 prototip): sinov natijasi — milliy sertifikat varag'i */}
       <div className="P" data-lg="off">
         <div className="cert">
-          <span className="seal" aria-hidden>🏅</span>
+          <span className="seal" aria-hidden><Ico e="🏅" /></span>
           <span className="k">Milliy sertifikat · sinov natijasi</span>
           <h4>{profile.full_name || "Talaba"}</h4>
           <span className="sm" style={{ color: "#6A5A30" }}>Huquq fani · {title.replace(" natijasi", "")}</span>
@@ -108,7 +109,7 @@ export default async function MockResult({ params }: PageProps<"/app/imtihon/[id
         <>
           {b && b.byDoc.length > 0 && (
             <section className="card">
-              <SectionTitle action={<form action={startReview}><button className="btn-ghost px-3! py-2! text-sm!">Xatolarni takrorlash</button></form>}>
+              <SectionTitle action={<form action={startReview}><button className="btn-ghost lg-b px-3! py-2! text-sm!">Xatolarni takrorlash</button></form>}>
                 Mavzular bo&apos;yicha
               </SectionTitle>
               <p className="-mt-1 mb-2 text-sm text-mute">Eng zaif mavzular birinchi — tayyorgarlikni shulardan boshlang.</p>
@@ -127,7 +128,7 @@ export default async function MockResult({ params }: PageProps<"/app/imtihon/[id
       ) : (
         <section className="card flex flex-col items-center gap-3 border-gold/60! bg-gold-soft! px-6 py-8 text-center">
           <Lock size={26} className="text-gold-text" aria-hidden />
-          <p className="font-display text-xl font-bold text-navy dark:text-ink">To&apos;g&apos;ri javoblar va izohlar — Premium&apos;da</p>
+          <p className="font-display text-xl font-bold text-navy ">To&apos;g&apos;ri javoblar va izohlar — Premium&apos;da</p>
           <p className="max-w-md text-sm text-mute">
             Har bir topshiriq bo&apos;yicha to&apos;g&apos;ri javob, nega shunday ekanligi, tegishli modda va mavzular bo&apos;yicha tahlil.
           </p>
@@ -137,7 +138,7 @@ export default async function MockResult({ params }: PageProps<"/app/imtihon/[id
 
       <div className="flex flex-wrap gap-2">
         <Link href="/app/imtihon" className="btn-primary">Sinovlar sahifasi</Link>
-        <Link href="/app/mashq" className="btn-ghost">Aqlli mashq</Link>
+        <Link href="/app/mashq" className="btn-ghost lg-b">Aqlli mashq</Link>
       </div>
     </div>
   );
@@ -152,7 +153,7 @@ function Bar({ label, earned, max }: { label: string; earned: number; max: numbe
         <span className="shrink-0 tabular-nums text-mute">{earned} / {max} · {p}%</span>
       </div>
       <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-line">
-        <div className={`h-full rounded-full ${p >= 70 ? "bg-navy dark:bg-gold" : p >= 50 ? "bg-gold" : "bg-no"}`} style={{ width: `${p}%` }} />
+        <div className={`h-full rounded-full ${p >= 70 ? "bg-navy " : p >= 50 ? "bg-gold" : "bg-no"}`} style={{ width: `${p}%` }} />
       </div>
     </div>
   );

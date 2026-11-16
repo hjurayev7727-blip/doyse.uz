@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { requireUser } from "@/lib/auth";
 import { startReview } from "../mashq/actions";
+import { Ico } from "@/components/ico";
 
 export const metadata: Metadata = { title: "Takrorlash" };
 
@@ -50,7 +51,7 @@ export default async function ReviewHome({ searchParams }: PageProps<"/app/takro
             <button className="btn-primary">Takrorlashni boshlash ({Math.min(dueCount, 10)} ta)</button>
           </form>
         ) : (
-          <Link href="/app/mashq" className="btn-ghost mt-5">Yangi mavzu mashq qilish</Link>
+          <Link href="/app/mashq" className="btn-ghost lg-b mt-5">Yangi mavzu mashq qilish</Link>
         )}
       </div>
 
@@ -61,7 +62,7 @@ export default async function ReviewHome({ searchParams }: PageProps<"/app/takro
             {byBox.map((n, i) => (
               <li key={i} className="rounded-xl bg-bg py-2.5">
                 <p className="text-xl font-bold tabular-nums">{n}</p>
-                <p className="text-[13px] font-bold text-mute">{BOX_LABEL[i + 1]}</p>
+                <p className="text-[.8125rem] font-bold text-mute">{BOX_LABEL[i + 1]}</p>
               </li>
             ))}
           </ul>
@@ -73,15 +74,15 @@ export default async function ReviewHome({ searchParams }: PageProps<"/app/takro
           <p className="font-bold">Xatolar jildi</p>
           <ol className="mt-3 space-y-2">
             {shown.map((b) => (
-              <li key={b.question_id} className="rounded-xl bg-bg px-3.5 py-2.5 text-[15px] leading-snug">
+              <li key={b.question_id} className="rounded-xl bg-bg px-3.5 py-2.5 text-[.9375rem] leading-snug">
                 {(stemOf.get(Number(b.question_id)) ?? "").slice(0, 140)}{(stemOf.get(Number(b.question_id)) ?? "").length > 140 ? "…" : ""}
-                <span className="mt-1 block text-[13px] font-bold text-mute">{BOX_LABEL[b.box]}{b.lapses > 1 ? ` · ${b.lapses} marta xato` : ""}</span>
+                <span className="mt-1 block text-[.8125rem] font-bold text-mute">{BOX_LABEL[b.box]}{b.lapses > 1 ? ` · ${b.lapses} marta xato` : ""}</span>
               </li>
             ))}
           </ol>
           {!premium && total > FREE_LIST && (
             <Link href="/app/premium?from=xatolar" className="mt-3 flex items-center justify-between rounded-xl border-2 border-gold/60 bg-gold-soft px-4 py-3 font-extrabold">
-              🔒 Yana {total - FREE_LIST} ta xato — Premium bilan to‘liq ro‘yxat <span aria-hidden>›</span>
+              <Ico e="🔒" /> Yana {total - FREE_LIST} ta xato — Premium bilan to‘liq ro‘yxat <span aria-hidden>›</span>
             </Link>
           )}
         </div>

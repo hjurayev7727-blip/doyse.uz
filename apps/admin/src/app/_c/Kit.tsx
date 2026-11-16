@@ -7,6 +7,7 @@ import { doyse } from "@/lib/doyse.ts";
 import { safe } from "@/lib/home.ts";
 import { Acts, type ActSpec } from "./Act.tsx";
 import { SideChip } from "./Queue.tsx";
+import { xato } from "@/lib/xato.ts";
 
 export type R = Record<string, unknown>;
 export type Col = { k: string; t: string; v?: (r: R) => ReactNode; num?: boolean };
@@ -36,7 +37,7 @@ export async function ListCard({ title, side, a, p, pick, rows, cols, acts, top,
   return (
     <Card title={title} side={side} extra={<>{list.length > 0 && <span className="chip">{list.length} ta</span>}{top && <Acts list={top} />}</>}>
       {note && <p className="sub" style={{ marginBottom: 10 }}>{note}</p>}
-      {err ? <p className="warn">Ma&apos;lumot olinmadi: {err}</p> : !list.length ? <p className="empty">{empty}</p> : (
+      {err ? <p className="warn">Ma&apos;lumot olinmadi: {xato(err)}</p> : !list.length ? <p className="empty">{empty}</p> : (
         <div className="tbl"><table>
           <thead><tr>{cols.map((c) => <th key={c.k} className={c.num ? "num" : undefined}>{c.t}</th>)}{acts && <th />}</tr></thead>
           <tbody>{list.slice(0, limit).map((r, i) => (
@@ -56,7 +57,7 @@ export async function ListCard({ title, side, a, p, pick, rows, cols, acts, top,
 export function KvCard({ title, side, data, labels, err, extra }: { title: string; side: Side; data: R | null; labels: [string, string, ((v: unknown) => ReactNode)?][]; err?: string; extra?: ReactNode }) {
   return (
     <Card title={title} side={side} extra={extra}>
-      {err ? <p className="warn">Ma&apos;lumot olinmadi: {err}</p> : !data ? <p className="empty">Ma&apos;lumot yo&apos;q.</p> : (
+      {err ? <p className="warn">Ma&apos;lumot olinmadi: {xato(err)}</p> : !data ? <p className="empty">Ma&apos;lumot yo&apos;q.</p> : (
         <dl>{labels.map(([k, t, f]) => [<dt key={k + "t"}>{t}</dt>, <dd key={k}>{f ? f(data[k]) : cell(data[k])}</dd>])}</dl>
       )}
     </Card>

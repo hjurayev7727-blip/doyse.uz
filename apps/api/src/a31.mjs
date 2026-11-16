@@ -11,9 +11,10 @@ import { memOf, memByTg, memsOfTg, memSet, grMems, contentGr } from './mem.mjs';
 import { stokDropFor } from './stok.mjs';
 import { enqueue } from './outbox.mjs';
 import { groupActivity } from './activity.mjs';
-import { isAdminTg } from './auth.mjs';
+import { isAdminTg, adminRows } from './auth.mjs';
 import { fioClean, fioNeed, fioSet, fioUsed } from './fio.mjs';
 import { walletMove } from './hamyon.mjs';
+import { silentAt } from './xabarcap.mjs';
 
 const dayTKs = (add = 0) => new Date(Date.now() + 5 * 3600e3 + add).toISOString().slice(0, 10);
 async function grpCreate(S, g, until, tid) {
@@ -35,7 +36,8 @@ export async function grpExpire(S) {
 }
 
 const botName = env => env?.BOT_USERNAME || 'doyse_uz_bot';
-const msg = (chat, text, kb) => ({ m: 'sendMessage', p: { chat_id: chat, text, parse_mode: 'HTML', disable_web_page_preview: true, ...(kb ? { reply_markup: kb } : {}) } });
+// guruh ishi — kunlik me'yordan tashqari (xabarcap 'group'), lekin 22:00–08:00 da ovozsiz
+const msg = (chat, text, kb) => ({ m: 'sendMessage', p: { chat_id: chat, text, parse_mode: 'HTML', disable_web_page_preview: true, ...silentAt(), ...(kb ? { reply_markup: kb } : {}) } });
 const esc = s => String(s ?? '').replace(/[<>&]/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c]));
 // Jamoalar va band joylar (tmax — ustoz belgilagan maksimal; 0 — cheklovsiz)
 export async function teamSeats(S, gr) {
@@ -58,6 +60,23 @@ async function student(S, b) {
 async function teachersOf(S, gr) {
   const { groupTeachers } = await import('./tg.mjs');
   try { return await groupTeachers(S, gr); } catch { return []; }
+}
+// 16.11: guruh ochish so'rovi — adminlarga so'rov, ustozga tasdiq/rad javobi (ustoz — tch dagi tg yoki tg_user opt.tid)
+async function tchTg(S, tid) {
+  if (!tid) return 0;
+  const T = ((await S.get('tch', [])) || []).find(x => x.id === tid); if (T?.tg) return Number(T.tg);
+  const { results } = await S.db.prepare("SELECT tg, opt FROM tg_user WHERE r = 'w' AND blocked = 0").all();
+  return Number(results.find(u => { try { return JSON.parse(u.opt || '{}').tid === tid; } catch { return false; } })?.tg) || 0;
+}
+const ddmmyy = d => String(d).split('-').reverse().join('.');
+async function grqNotify(S, r, kind, why = '') {
+  if (!S.env?.OUTBOX) return;
+  const panel = { inline_keyboard: [[{ text: 'Panelni ochish', web_app: { url: (S.env.APP_URL || 'https://doyse.uz') + '/panel' } }]] };
+  if (kind === 'new') return enqueue(S, (await adminRows(S)).map(a => msg(a.tg, '🆕 <b>Yangi guruh so‘rovi</b>\n' + esc(r.name || 'Ustoz') + ' <b>' + esc(r.g) + '</b>-guruhni ' + ddmmyy(r.until) + ' gacha ochmoqchi.\nTasdiqlash yoki rad etish — panelda, «Guruh so‘rovlari» bo‘limida.', panel)));
+  const tg = await tchTg(S, r.t); if (!tg) return;
+  enqueue(S, [kind === 'ok'
+    ? msg(tg, '✅ <b>' + esc(r.g) + '</b>-guruh ochildi (' + ddmmyy(r.until) + ' gacha).\nKeyingi qadam — talabalarni taklif qiling: /taklif buyrug‘i guruh havolasini yuboradi.', panel)
+    : msg(tg, '❌ <b>' + esc(r.g) + '</b>-guruh so‘rovi tasdiqlanmadi.' + (why ? '\nSabab: ' + esc(why) : '') + '\nNomi yoki muddatini tuzatib, panelda qayta so‘rov yuboring.', panel)]);
 }
 export async function notifyMoveReq(S, q) {
   if (!S.env?.OUTBOX) return;
@@ -150,7 +169,8 @@ export const ADMIN_A31 = {
       const Q = (await S.get('grq', [])) || [];
       if (Q.some(x => x.g === g)) return { err: 'have' };
       if (Q.length >= 20) return { err: 'max' };
-      await S.set('grq', [...Q, { g, until, t: au.t || '', name: au.name || '', ts: now() }]);
+      const r = { g, until, t: au.t || '', name: au.name || '', ts: now() };
+      await S.set('grq', [...Q, r]); await grqNotify(S, r, 'new');
       return { ok: 1, gr: g, pending: 1 };
     }
     return grpCreate(S, g, until, null);
@@ -160,12 +180,14 @@ export const ADMIN_A31 = {
     const g = String(b.gr || '').toUpperCase(), Q = (await S.get('grq', [])) || [], r = Q.find(x => x.g === g); if (!r) return { err: 'req' };
     const out = await grpCreate(S, g, r.until, r.t);
     if (out.ok || out.err === 'have') await S.set('grq', Q.filter(x => x.g !== g));
+    if (out.ok) await grqNotify(S, r, 'ok');
     return out;
   },
   async 'grp.reject'(S, b) {
-    const g = String(b.gr || '').toUpperCase(), Q = (await S.get('grq', [])) || [];
-    if (!Q.some(x => x.g === g)) return { err: 'req' };
-    await S.set('grq', Q.filter(x => x.g !== g)); return { ok: 1 };
+    const g = String(b.gr || '').toUpperCase(), Q = (await S.get('grq', [])) || [], r = Q.find(x => x.g === g);
+    if (!r) return { err: 'req' };
+    await S.set('grq', Q.filter(x => x.g !== g)); await grqNotify(S, r, 'no', String(b.sabab || '').trim().slice(0, 200));   // sabab — admin panelidan (ixtiyoriy)
+    return { ok: 1 };
   },
   async 'grp.tmax'(S, b) {
     const g = g0(b); if (!g) return { err: 'gr' };

@@ -2,6 +2,7 @@
 // DOYSE tabi (v8): hikoyalar (5 s da o'zi o'tadi, chap/o'ng — varaqlash) va musobaqa hisoblagichi.
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { Ico } from "@/components/ico";
 
 export type Story = { emoji: string; label: string; title: string; body: string; color: string; href: string | null; tg: string | null; button: string | null };
 
@@ -30,19 +31,19 @@ export function Stories({ items }: { items: Story[] }) {
       <div className="stories">
         {items.map((x, i) => (
           <button key={i} type="button" onClick={() => setOpen(i)} className={seen.includes(i) ? "seen" : ""} aria-label={x.title}>
-            <span aria-hidden>{x.emoji}</span>{x.label}
+            <span aria-hidden><Ico e={x.emoji} /></span>{x.label}
           </button>
         ))}
       </div>
       {s && open != null && (
         <div className="P-story" data-lg="off" role="dialog" aria-modal="true" aria-label={s.title} style={{ background: `radial-gradient(circle at 70% 20%, color-mix(in srgb, ${s.color} 60%, #fff), ${s.color} 60%)` }}>
           <div className="bars" aria-hidden>{items.map((_, i) => <i key={i} className={i < open ? "dn" : i === open ? "cu" : ""}><b key={`${open}-${i}`} /></i>)}</div>
-          <div className="top"><span aria-hidden>{s.emoji}</span><b>{s.label}</b><button type="button" onClick={() => setOpen(null)} aria-label="Yopish">✕</button></div>
+          <div className="top"><span aria-hidden><Ico e={s.emoji} /></span><b>{s.label}</b><button type="button" onClick={() => setOpen(null)} aria-label="Yopish">✕</button></div>
           <div className="nav">
             <button type="button" aria-label="Oldingi" onClick={() => setOpen(Math.max(0, open - 1))} />
             <button type="button" aria-label="Keyingi" onClick={() => setOpen(open + 1 < items.length ? open + 1 : null)} />
           </div>
-          <span className="big" aria-hidden>{s.emoji}</span>
+          <span className="big" aria-hidden><Ico e={s.emoji} /></span>
           <h3>{s.title}</h3>
           {s.body && <p>{s.body}</p>}
           {s.href ? <Link className="go" href={s.href}>{s.button ?? "Ko‘rish"}</Link>

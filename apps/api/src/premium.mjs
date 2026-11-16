@@ -3,7 +3,7 @@
 // Guruh «bepul» deb belgilansa (cfg.free === true; standart — pullik) guruhning hamma talabasi premium.
 // To'lov: sayt — Click / Payme / qo'lda (o'qituvchi tasdiqlaydi); Telegram Mini App — faqat Telegram Stars (Telegram qoidasi).
 // Muhit: PAYME_MERCHANT_ID, CLICK_SERVICE_ID, CLICK_MERCHANT_ID (vars); PAYME_KEY, CLICK_SECRET (secrets); PAYME_TEST=1 — sinov kassasi.
-import { now, rnd, str, rateOk, miniUrl } from './util.mjs';
+import { now, rnd, str, rateOk, miniUrl, safeEq, sha } from './util.mjs';
 import { Q, STAGES, isGroup, isMission, localize, langOf , GROUPS } from './game.mjs';
 import { groupCfg, pinCheck, progKeyOf } from './group.mjs';
 import { stokGet } from './stok.mjs';
@@ -197,19 +197,24 @@ export async function teachersReceipt(S, id, w, amount, photo, more, note) {
   enqueue(S, results.map(t => photo ? { m: 'sendPhoto', p: { chat_id: t.tg, photo, caption: cap, reply_markup: approveKb(id) } } : { m: 'sendMessage', p: { chat_id: t.tg, text: cap, reply_markup: approveKb(id) } }));
 }
 
-export async function grantDays(S, pk, days, src) {
-  const r = await S.db.prepare('SELECT until FROM sub WHERE pk = ?').bind(pk).first();
-  if (days < 0) {                                         // v14: qaytarish (Payme refund) — manba (src, masalan 'trial') o'zgarmaydi
-    const until = Math.max(0, Number(r?.until || 0) + days * DAY);
-    if (r) await S.db.prepare("UPDATE sub SET until = ?, ts = ?, src = CASE WHEN ? <= ? AND src <> 'trial' THEN 'refund' ELSE src END WHERE pk = ?").bind(until, now(), until, now(), pk).run();   // v21: to'liq qaytarilgan obunaga imtiyoz (grace) berilmaydi
-    return until;
-  }
-  const from = Math.max(now(), Number(r?.until || 0)), until = from + days * DAY;
+// Obuna muddati SQL ichida hisoblanadi (o'qi-hisobla-yoz poygasi yo'q). g = { oid, t } — orderPaid batch'i uchun shart:
+// faqat shu buyurtma aynan shu chaqiruvda «paid» bo'lgan (done = t) va hali berilmagan (kv pg_<oid> yo'q) bo'lsa yoziladi.
+export function grantStmt(S, pk, days, src, g = null) {
+  const t = g?.t ?? now();
   // v33: bonus kunlar (do'kon, referal, musobaqa) faol pullik obunaning manbasini almashtirmaydi — 3 kunlik imtiyoz saqlanadi
-  const keep = BONUS_SRC.includes(src) ? " AND NOT (sub.until > ? AND sub.src IN ('" + PAID_SRC.join("','") + "'))" : '';
-  await S.db.prepare('INSERT INTO sub (pk, until, trial, src, ts) VALUES (?, ?, 0, ?, ?) ON CONFLICT(pk) DO UPDATE SET until = excluded.until, ts = excluded.ts, src = CASE WHEN 1' + keep + ' THEN excluded.src ELSE sub.src END')
-    .bind(...[pk, until, src, now()], ...(keep ? [now()] : [])).run();
-  return until;
+  const keep = BONUS_SRC.includes(src) ? " AND NOT (sub.until > ?2 AND sub.src IN ('" + PAID_SRC.join("','") + "'))" : '';
+  const guard = g ? "EXISTS (SELECT 1 FROM pay WHERE id = ?5 AND status = 'paid' AND done = ?2) AND NOT EXISTS (SELECT 1 FROM kv WHERE k = 'pg_' || ?5)" : '1';
+  return S.db.prepare(`INSERT INTO sub (pk, until, trial, src, ts) SELECT ?1, ?2 + ?3, 0, ?4, ?2 WHERE ${guard}
+    ON CONFLICT(pk) DO UPDATE SET until = MAX(sub.until, excluded.ts) + ?3, ts = excluded.ts, src = CASE WHEN 1${keep} THEN excluded.src ELSE sub.src END`)
+    .bind(pk, t, days * DAY, src, ...(g ? [g.oid] : []));
+}
+const subUntil = async (S, pk) => Number((await S.db.prepare('SELECT until FROM sub WHERE pk = ?').bind(pk).first())?.until || 0);
+// v14: qaytarish (Payme refund) — manba (src, masalan 'trial') o'zgarmaydi; v21: to'liq qaytarilgan obunaga imtiyoz (grace) berilmaydi
+const refundStmt = (S, pk, days, extra = '', ...bind) => S.db.prepare(`UPDATE sub SET until = MAX(0, until + ?2), ts = ?3,
+  src = CASE WHEN MAX(0, until + ?2) <= ?3 AND src <> 'trial' THEN 'refund' ELSE src END WHERE pk = ?1${extra}`).bind(pk, days * DAY, now(), ...bind);
+export async function grantDays(S, pk, days, src) {
+  await (days < 0 ? refundStmt(S, pk, days) : grantStmt(S, pk, days, src)).run();
+  return subUntil(S, pk);
 }
 
 // Buyurtma bajarildi (har qanday usul): obuna uzaytiriladi, talabaga (Telegram bo'lsa) xabar
@@ -217,13 +222,19 @@ export async function orderPaid(S, o, ext) {
   if (o.status === 'paid') return o;
   if (isAkOrder(o)) return akPaid(S, o, ext);   // 10.11: Akademiya kursi — Premium kunlari emas; kurs avval ochiladi, keyin buyurtma yopiladi
   if (isVipOrder(o)) return vipPaid(S, o, ext);   // 5-bosqich: VIP ustoz
-  // atomar: avval holatni «paid» ga o'tkazamiz — faqat bitta chaqiruv o'tadi (ikki marta ✅, ✅ + ❌ bir vaqtda, Click qayta so'rovi)
-  const r = await S.db.prepare("UPDATE pay SET status = 'paid', ext = COALESCE(?, ext), done = ? WHERE id = ? AND status IN ('new', 'pending')").bind(ext || null, now(), o.id).run();
-  if (!r.meta?.changes) { const cur = await orderGet(S, o.id); return { ...(cur || o), dup: 1 }; }
-  await S.del('tp_' + o.pk).catch(() => {});   // v21: vaqtinchalik Premium — to'lov tasdiqlandi
   const cur = o.days > 0 ? await S.db.prepare('SELECT until, src FROM sub WHERE pk = ?').bind(o.pk).first() : null;
   const early = cur && cur.until > now() && cur.src !== 'trial' && o.amount > 0 && o.method !== 'admin' ? EARLY_BONUS : 0;   // v21: muddatidan oldin uzaytirdi
-  const until = await grantDays(S, o.pk, o.days + early, o.method);
+  // atomar (16.11 audit): holat «paid» + obuna + pg_<id> belgisi — bitta db.batch (bitta tranzaksiya). Oradagi xatoda hech biri yozilmaydi,
+  // Payme/Click qayta so'raydi. Faqat bitta chaqiruv o'tadi (ikki marta ✅, ✅ + ❌ bir vaqtda, Click qayta so'rovi).
+  const t = now();
+  const [r] = await S.db.batch([
+    S.db.prepare("UPDATE pay SET status = 'paid', ext = COALESCE(?, ext), done = ? WHERE id = ? AND status IN ('new', 'pending')").bind(ext || null, t, o.id),
+    grantStmt(S, o.pk, o.days + early, o.method, { oid: o.id, t }),
+    S.db.prepare("INSERT OR IGNORE INTO kv (k, v) SELECT 'pg_' || ?1, ?2 WHERE EXISTS (SELECT 1 FROM pay WHERE id = ?1 AND status = 'paid' AND done = ?3)").bind(o.id, String(t), t)
+  ]);
+  if (!r.meta?.changes) { const c = await orderGet(S, o.id); return { ...(c || o), dup: 1 }; }
+  await S.del('tp_' + o.pk).catch(() => {});   // v21: vaqtinchalik Premium — to'lov tasdiqlandi
+  const until = await subUntil(S, o.pk);
   await S.del('of_' + o.pk).catch(() => {});
   const u = await S.db.prepare("SELECT tg, lang FROM tgu WHERE pk = ? AND blocked = 0").bind(o.pk).first().catch(() => null);
   await ulush(S, o, u?.tg).catch(e => console.error('ulush', e?.stack || e));   // 5-bosqich: ustoz ulushi 20%
@@ -283,13 +294,16 @@ export async function onlineOrder(S, w, method, k, site = false) {
     if (!r.ok) { await orderCancel(S, o, 'invoice: ' + (r.description || '')); return { err: 'tg' }; }
     return { ok: 1, id: o.id, invoice: r.result };
   }
-  const urls = payUrls(env, o, plan, site ? '/#/profil?paid=' : '/talaba?paid=');
+  const urls = payUrls(env, o, plan, site ? '/#/profil?paid=' : null);
   if (!urls[method]) { await orderCancel(S, o, 'method off'); return { err: 'method' }; }
   return { ok: 1, id: o.id, url: urls[method], amount: o.amount };
 }
 
-function payUrls(env, o, plan, path = '/talaba?paid=') {
-  const back = (env.APP_URL || 'https://doyse.uz') + path + o.id;
+// 16.11 (shartnoma): to'lovdan keyin Mini App'ga qaytish — bot havolasi startapp=paid_<id> (Mini App to'lov holatini tekshiradi)
+export const payReturnUrl = (env, orderId) => 'https://t.me/' + (env?.BOT_USERNAME || 'doyse_uz_bot') + '?startapp=paid_' + orderId;
+// path — saytga qaytish (masalan '/#/profil?paid='); berilmasa — Mini App (payReturnUrl)
+function payUrls(env, o, plan, path = null) {
+  const back = path ? (env.APP_URL || 'https://doyse.uz') + path + o.id : payReturnUrl(env, o.id);
   const out = {};
   if (plan.payme && env.PAYME_MERCHANT_ID) {
     const q = 'm=' + env.PAYME_MERCHANT_ID + ';ac.order_id=' + o.id + ';a=' + o.amount * 100 + ';c=' + back;
@@ -453,6 +467,15 @@ export const payTargets = env => PAY_TARGETS.filter(t => env[t.url] && env[t.sec
 const pmErr = (id, code, msg, data) => ({ jsonrpc: '2.0', id, error: { code, message: { uz: msg, ru: msg, en: msg }, ...(data ? { data } : {}) } });
 // Fiskal chek: Payme chekni shu ma'lumot bilan o'zi yaratadi va fiskallashtiradi (2026-10-08).
 // IKPU 10899001001000000 «Прочие образовательные услуги», qadoq 1236092 «человек», QQS 0% (aylanma soliq). Chekdagi nom umumiy.
+// pm_key: { base, h } — h = sha256(base + kalit); base — joriy PAYME_KEY secret izi (secret yangilansa, kv dagi kalit e'tiborsiz)
+const pmHash = (base, key) => sha('pm:' + base + ':' + key);
+async function pmKey(S, env) {
+  const base = md5('doyse:' + env.PAYME_KEY), kr = await S.db.prepare("SELECT v FROM kv WHERE k = 'pm_key'").first();
+  let kk = null; try { kk = kr && JSON.parse(kr.v); } catch {}
+  return { base, kk: kk?.base === base && (kk.h || kk.key) ? kk : null };
+}
+const pmKeySave = async (S, base, key) => S.db.prepare("INSERT INTO kv (k, v) VALUES ('pm_key', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v")
+  .bind(JSON.stringify({ h: await pmHash(base, key), base, t: now() })).run();
 export const pmDetail = o => ({ receipt_type: 0, items: [{ title: "Ta'lim xizmati", price: o.amount * 100, count: 1, code: '10899001001000000', package_code: '1236092', vat_percent: 0 }] });
 export async function paymeHandler(req, env, S) {
   let body; try { body = await req.json(); } catch { return Response.json(pmErr(null, -32700, 'Parse error')); }
@@ -460,11 +483,12 @@ export async function paymeHandler(req, env, S) {
   const auth = req.headers.get('Authorization') || '';
   // Kalit: ChangePassword bilan almashtirilgan bo'lsa — kv 'pm_key' (faqat shu PAYME_KEY secret uchun; secret yangilansa, u ustun)
   if (!env.PAYME_KEY) return Response.json(pmErr(id, -32504, 'Insufficient privilege'));
-  const base = md5('doyse:' + env.PAYME_KEY);
-  const kr = await S.db.prepare("SELECT v FROM kv WHERE k = 'pm_key'").first();
-  let kk = null; try { kk = kr && JSON.parse(kr.v); } catch {}
-  const key = kk?.base === base && kk.key ? kk.key : env.PAYME_KEY;
-  if (auth !== 'Basic ' + btoa('Paycom:' + key)) return Response.json(pmErr(id, -32504, 'Insufficient privilege'));
+  const { base, kk } = await pmKey(S, env);
+  let given = null; try { const s = auth.startsWith('Basic ') ? atob(auth.slice(6)) : ''; if (s.startsWith('Paycom:')) given = s.slice(7); } catch {}
+  // 16.11 audit: almashtirilgan kalit bazada faqat xesh (pmHash); eski ochiq yozuv birinchi to'g'ri so'rovda xeshga o'tkaziladi
+  const authOk = given !== null && (kk?.h ? safeEq(await pmHash(base, given), kk.h) : safeEq(given, kk?.key || env.PAYME_KEY));
+  if (!authOk) return Response.json(pmErr(id, -32504, 'Insufficient privilege'));
+  if (kk?.key) await pmKeySave(S, base, given);
   const ok = result => Response.json({ jsonrpc: '2.0', id, result });
   const txOut = t => ({ create_time: t.ctime || 0, perform_time: t.ptime || 0, cancel_time: t.xtime || 0, transaction: t.id, state: t.state, reason: t.reason ?? null });
   const checkOrder = async () => {
@@ -537,19 +561,25 @@ export async function paymeHandler(req, env, S) {
       if (t.state === 2) return ok({ transaction: t.id, perform_time: t.ptime, state: 2 });
       if (t.state !== 1) return Response.json(pmErr(id, -31008, 'Transaction is cancelled'));
       if (now() - t.time > PM_TIMEOUT) { await S.db.prepare('UPDATE ptx SET state = -1, reason = 4, xtime = ? WHERE id = ?').bind(now(), t.id).run(); return Response.json(pmErr(id, -31008, 'Timeout')); }
-      const o = await orderGet(S, t.oid); const pt = now();
-      await S.db.prepare('UPDATE ptx SET state = 2, ptime = ? WHERE id = ?').bind(pt, t.id).run();
+      // 16.11 audit: avval buyurtma (orderPaid atomar va takrorda xavfsiz), keyin ptx = 2. Oradagi xatoda ptx 1 da qoladi,
+      // Payme Perform'ni qayta yuboradi va Premium berilmay qolmaydi (avval ptx = 2 bo'lsa, qayta so'rov «bajarilgan» deb qaytardi)
+      const o = await orderGet(S, t.oid);
       if (o) await orderPaid(S, o, t.id);
-      return ok({ transaction: t.id, perform_time: pt, state: 2 });
+      await S.db.prepare('UPDATE ptx SET state = 2, ptime = ? WHERE id = ? AND state = 1').bind(now(), t.id).run();
+      const t2 = await getTx();
+      return ok({ transaction: t.id, perform_time: t2.ptime, state: 2 });
     }
     case 'CancelTransaction': {
       const t = await getTx(); if (!t) return Response.json(pmErr(id, -31003, 'Transaction not found'));
       if (t.state < 0) return ok({ transaction: t.id, cancel_time: t.xtime, state: t.state });
-      const xt = now(), st = t.state === 2 ? -2 : -1;
-      await S.db.prepare('UPDATE ptx SET state = ?, xtime = ?, reason = ? WHERE id = ?').bind(st, xt, Number(p.reason) || null, t.id).run();
+      const xt = now(), st = t.state === 2 ? -2 : -1, ptxSt = S.db.prepare('UPDATE ptx SET state = ?, xtime = ?, reason = ? WHERE id = ?').bind(st, xt, Number(p.reason) || null, t.id);
       const o = await orderGet(S, t.oid);
-      if (o && st === -2 && o.status === 'paid') { await grantDays(S, o.pk, -o.days, 'payme-cancel'); await S.db.prepare("UPDATE pay SET status = 'refund' WHERE id = ?").bind(o.id).run(); }
-      else if (o) await orderCancel(S, o, 'payme cancel ' + p.reason);
+      // 16.11 audit: bajarilgandan keyin bekor — ptx, buyurtma «refund» va obunadan kunlarni ayirish bitta batch'da (prf_<id> — bir marta)
+      if (o && st === -2 && o.status === 'paid') await S.db.batch([ptxSt,
+        S.db.prepare("UPDATE pay SET status = 'refund' WHERE id = ? AND status = 'paid'").bind(o.id),
+        refundStmt(S, o.pk, -o.days, " AND EXISTS (SELECT 1 FROM pay WHERE id = ?4 AND status = 'refund') AND NOT EXISTS (SELECT 1 FROM kv WHERE k = 'prf_' || ?4)", o.id),
+        S.db.prepare("INSERT OR IGNORE INTO kv (k, v) SELECT 'prf_' || ?1, ?2 WHERE EXISTS (SELECT 1 FROM pay WHERE id = ?1 AND status = 'refund')").bind(o.id, String(xt))]);
+      else { await ptxSt.run(); if (o) await orderCancel(S, o, 'payme cancel ' + p.reason); }
       return ok({ transaction: t.id, cancel_time: xt, state: st });
     }
     case 'CheckTransaction': { const t = await getTx(); return t ? ok(txOut(t)) : Response.json(pmErr(id, -31003, 'Transaction not found')); }
@@ -562,7 +592,7 @@ export async function paymeHandler(req, env, S) {
     case 'ChangePassword': {
       const pw = typeof p.password === 'string' ? p.password : '';
       if (pw.length < 8 || pw.length > 200) return Response.json(pmErr(id, -32400, 'Invalid password'));
-      await S.db.prepare("INSERT INTO kv (k, v) VALUES ('pm_key', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v").bind(JSON.stringify({ key: pw, base, t: now() })).run();
+      await pmKeySave(S, base, pw);
       return ok({ success: true });
     }
   }
@@ -576,7 +606,7 @@ export async function clickHandler(req, env, S) {
   if (!env.CLICK_SECRET) return out(-8, 'Not configured');
   const action = String(f.action);
   const sign = md5(f.click_trans_id + f.service_id + env.CLICK_SECRET + f.merchant_trans_id + (action === '1' ? f.merchant_prepare_id : '') + f.amount + f.action + f.sign_time);
-  if (sign !== String(f.sign_string || '').toLowerCase()) return out(-1, 'SIGN CHECK FAILED!');
+  if (!safeEq(sign, String(f.sign_string || '').toLowerCase())) return out(-1, 'SIGN CHECK FAILED!');
   if (String(f.service_id) !== String(env.CLICK_SERVICE_ID)) return out(-1, 'Wrong service');
   if (action !== '0' && action !== '1') return out(-3, 'Action not found');
   const o = await orderGet(S, f.merchant_trans_id);
@@ -650,9 +680,7 @@ export const ADMIN_PREMIUM = {
   // v16: Payme tayyorligi — konfiguratsiya, ichki o'z-o'zini tekshirish (Payme serveriga so'rov yuborilmaydi) va oxirgi ptx faolligi
   async 'pay.selftest'(S) {
     const env = S.env || {}, t = now(), app = env.APP_URL || 'https://doyse.uz';
-    const kr = await S.db.prepare("SELECT v FROM kv WHERE k = 'pm_key'").first();
-    let kk = null; try { kk = kr && JSON.parse(kr.v); } catch {}
-    const keyChanged = !!(env.PAYME_KEY && kk?.base === md5('doyse:' + env.PAYME_KEY) && kk.key);
+    const { kk } = env.PAYME_KEY ? await pmKey(S, env) : {}, keyChanged = !!kk;
     const cfg = { merchant: !!env.PAYME_MERCHANT_ID, merchantId: env.PAYME_MERCHANT_ID ? String(env.PAYME_MERCHANT_ID).slice(0, 6) + '…' : '', key: !!env.PAYME_KEY, keyChanged,
       test: !!env.PAYME_TEST, live: !!env.PAYME_LIVE, planOn: !!(await planOf(S)).payme, aplusForward: !!(env.APLUS_PAYME_URL && env.APLUS_PAYME_SECRET),
       // har bir uzatish maqsadi: prefiks, nom, url/secret bormi, faolmi (ikkalasi ham bo'lsa)
@@ -662,8 +690,9 @@ export const ADMIN_PREMIUM = {
     // ichki tekshiruv: handler o'zi (tarmoqsiz) — noto'g'ri kalit → -32504; yo'q buyurtma → -31050; noma'lum metod → -32601
     const checks = [];
     const call = async (auth, body) => { const r = await paymeHandler(new Request('https://x/api/pay/payme', { method: 'POST', headers: { 'Content-Type': 'application/json', ...(auth ? { Authorization: auth } : {}) }, body: JSON.stringify(body) }), env, S); return r.json(); };
-    if (env.PAYME_KEY) {
-      const key = keyChanged ? kk.key : env.PAYME_KEY, good = 'Basic ' + btoa('Paycom:' + key);
+    if (env.PAYME_KEY && kk?.h) checks.push({ name: 'kalit Payme’da almashtirilgan (bazada faqat xeshi) — to‘g‘ri kalit bilan ichki tekshiruv o‘tkazilmadi', ok: 1, got: null });
+    else if (env.PAYME_KEY) {
+      const key = kk?.key || env.PAYME_KEY, good = 'Basic ' + btoa('Paycom:' + key);
       let j = await call('Basic ' + btoa('Paycom:wrong-key-selftest'), { id: 1, method: 'CheckPerformTransaction', params: { amount: 100, account: { order_id: 'DSELFTEST0' } } });
       checks.push({ name: 'auth: noto‘g‘ri kalit → -32504', ok: j?.error?.code === -32504 ? 1 : 0, got: j?.error?.code ?? null });
       j = await call(good, { id: 2, method: 'CheckPerformTransaction', params: { amount: 100, account: { order_id: 'DSELFTEST0' } } });
@@ -704,7 +733,8 @@ export const ADMIN_PREMIUM = {
 // Kimga yuborilgani saqlanadi (fe_<gr>_<freeUntil>_rep: sent/capped) — keyin faqat olmaganlarga qayta yuborish mumkin bo'lsin.
 export async function freeEndRemind(S) {
   const env = S.env || {}; if (!env.BOT_TOKEN) return [];
-  const { capTake } = await import('./engage.mjs'), { enqueue } = await import('./outbox.mjs');
+  const { capTakeTg } = await import('./xabarcap.mjs');   // 16.11: DOYSE + A+ umumiy kunlik me'yori (3 ta, tunda jim)
+  const plan = await planOf(S), m = fmtSum(plan.price), y = plan.yr_on ? fmtSum(plan.yr_price) : '';   // narxlar — reja jadvalidan
   const out = [], url = miniUrl(env, '?prem=1');
   for (const g of GROUPS) {
     const c = await groupCfg(S, g), fu = Number(c.freeUntil) || 0, left = fu - now();
@@ -716,11 +746,11 @@ export async function freeEndRemind(S) {
     const sent = [], capped = [], items = [];
     for (const u of results) {
       if (Number((await S.db.prepare('SELECT until FROM sub WHERE pk = ?').bind(u.pk).first())?.until) > fu) continue;   // o'zi sotib olgan — kerak emas
-      if (!(await capTake(S, u.tg, 'imp'))) { capped.push(u.tg); continue; }
+      if (!(await capTakeTg(S, u.tg, 'norm'))) { capped.push(u.tg); continue; }
       sent.push(u.tg);
-      const T = { uz: ['⏳ <b>Bepul Premium ' + days + ' kundan keyin tugaydi</b>\n\n' + g + '-guruhga berilgan 7 kunlik Premium: yakka mashq, xatolar jildi, imtihon, duel va batafsil izohlar. Bepul davr xarajatlari shu muddatga belgilangan; keyingi qo‘shimcha mashq xarajatini o‘zingiz ta’minlashingiz mumkin — oyiga 19 000 yoki yiliga 99 000 so‘m.', '⭐ Premiumni davom ettirish'],
-        ru: ['⏳ <b>Бесплатный Premium закончится через ' + days + ' дн.</b>\n\n7 дней Premium для группы ' + g + ': практика, папка ошибок, экзамен, дуэли и подробные объяснения. Расходы бесплатного периода рассчитаны на этот срок; дальнейшую практику вы можете оплатить сами — 19 000 сум в месяц или 99 000 сум в год.', '⭐ Продлить Premium'],
-        en: ['⏳ <b>Your free Premium ends in ' + days + ' day(s)</b>\n\nGroup ' + g + ' got 7 days of Premium: practice, mistakes folder, exam, duels and detailed explanations. The free period’s costs cover this term only; you can cover further practice yourself — 19,000 UZS a month or 99,000 UZS a year.', '⭐ Keep Premium'] }[u.lang] || null;
+      const T = { uz: ['⏳ <b>Bepul Premium ' + days + ' kundan keyin tugaydi</b>\n\n' + g + '-guruhga berilgan Premium bilan yakka mashq, xatolar jildi, imtihon, duel va batafsil izohlardan foydalandingiz. Shu imkoniyatlar qolsin desangiz, Premiumni davom ettiring: oyiga ' + m + ' so‘m' + (y ? ' yoki yiliga ' + y + ' so‘m' : '') + '.', '⭐ Premiumni davom ettirish'],
+        ru: ['⏳ <b>Бесплатный Premium закончится через ' + days + ' дн.</b>\n\nPremium для группы ' + g + ' открыл вам практику, папку ошибок, экзамен, дуэли и подробные объяснения. Чтобы всё это осталось, продлите Premium: ' + m + ' сум в месяц' + (y ? ' или ' + y + ' сум в год' : '') + '.', '⭐ Продлить Premium'],
+        en: ['⏳ <b>Your free Premium ends in ' + days + ' day(s)</b>\n\nGroup ' + g + '’s Premium gave you practice, the mistakes folder, exams, duels and detailed explanations. To keep them, renew Premium: ' + m + ' UZS a month' + (y ? ' or ' + y + ' UZS a year' : '') + '.', '⭐ Keep Premium'] }[u.lang] || null;
       const x = T || ['⏳ <b>Bepul Premium ' + days + ' kundan keyin tugaydi</b>', '⭐ Premium'];
       items.push({ m: 'sendMessage', p: { chat_id: u.tg, text: x[0], parse_mode: 'HTML', reply_markup: { inline_keyboard: [[{ text: x[1], web_app: { url } }]] } } });
     }

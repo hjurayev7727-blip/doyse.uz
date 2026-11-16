@@ -7,6 +7,33 @@ export const miniUrl = (env, q = '') => (env?.MINI_URL || (env?.APP_URL || 'http
 export const webTg = tg => { tg = Number(tg); return tg < -1e15 || (tg < -1.01e12 && tg > -2.01e12); };
 
 const enc = new TextEncoder();
+// Sirlarni vaqtga chidamli solishtirish: uzunlik teng bo'lsa, natija birinchi farq qilgan belgiga bog'liq emas
+export function safeEq(a, b) {
+  a = String(a ?? ''); b = String(b ?? '');
+  if (!a || a.length !== b.length) return false;
+  let d = 0;
+  for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return d === 0;
+}
+export async function hmacHex(key, msg) {
+  const k = await crypto.subtle.importKey('raw', enc.encode(String(key)), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  return [...new Uint8Array(await crypto.subtle.sign('HMAC', k, enc.encode(String(msg))))].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+// kv JSON qiymatini poygasiz o'zgartirish (o'qi → fn → «v o'zgarmagan bo'lsa» yoz; aks holda qayta). fn undefined qaytarsa — yozilmaydi.
+// Parallel so'rovlar bir-birining yozuvini yo'qotmaydi (liga, xatolar ro'yxati, sayt natijalari).
+export async function kvUpdate(S, k, def, fn, tries = 8) {
+  for (let i = 0; i < tries; i++) {
+    if (i) await new Promise(r => setTimeout(r, Math.random() * 15 * i));   // to'qnashuvdan keyin tasodifiy kutish
+    const row = await S.db.prepare('SELECT v FROM kv WHERE k = ?').bind(k).first();
+    let cur; try { cur = row ? JSON.parse(row.v) : structuredClone(def); } catch { cur = structuredClone(def); }
+    const nv = await fn(cur); if (nv === undefined) return cur;
+    const s = JSON.stringify(nv);
+    const r = row ? await S.db.prepare('UPDATE kv SET v = ? WHERE k = ? AND v = ?').bind(s, k, row.v).run()
+      : await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind(k, s).run();
+    if (r.meta?.changes) { S.cache?.set?.(k, nv); return nv; }
+  }
+  throw new Error('kv band: ' + k);
+}
 export async function sha(s) {
   const h = await crypto.subtle.digest('SHA-256', enc.encode(String(s)));
   return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, '0')).join('');

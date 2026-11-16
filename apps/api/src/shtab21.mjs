@@ -8,11 +8,11 @@ import { isGroup } from './game.mjs';
 import { escHtml } from './i18n.mjs';
 import { withFooter } from './footer.mjs';   // 21.10: havolalar qatori
 import { whoAuth } from './premium.mjs';
+import { optOn } from './engage.mjs';
 
 const ts36 = (t = now()) => t.toString(36).padStart(9, '0');
 const appUrl = env => miniUrl(env);
 const msg = (chat, text, kb) => ({ m: 'sendMessage', p: { chat_id: chat, text, parse_mode: 'HTML', disable_web_page_preview: true, ...(kb ? { reply_markup: kb } : {}) } });
-const optOn = (u, k) => { try { return JSON.parse(u.opt || '{}')[k] !== 0; } catch { return true; } };
 async function kvList(S, pre, limit = 100, before = '') {
   const hi = before && before.startsWith(pre) ? before : pre + '￿';
   const { results } = await S.db.prepare('SELECT k, v FROM kv WHERE k >= ? AND k < ? ORDER BY k DESC LIMIT ?').bind(pre, hi, limit).all();

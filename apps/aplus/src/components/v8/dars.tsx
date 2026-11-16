@@ -1,9 +1,10 @@
 // Dars tabi (v8, 16.11 prototip): virtual sinf xonasi, uy vazifasi konvertlari, guruh poygasi, kurs afishasi va
-// hali bazasi yo'q bloklar (davomat pasporti, dars yozuvlari, ustozga savol) — «tez kunda».
+// (16.11 audit: «tez kunda» bloklari — DarsSoon, «Bepul sinov darsi» — olib tashlandi)
 import Link from "next/link";
 import { startAssignment } from "@/app/app/mashq/actions";
+import { Ico } from "@/components/ico";
 
-const AV = ["#E9568C", "#3D9BE9", "#8A63D2", "#1FB5A8", "#FF8A1F", "#2FB866", "#C22E24", "#6A45AE", "#14897F"];
+const AV = ["#1B1A17", "#4A4740", "#6A655B", "#8E887D", "#3F3C36", "#5A564E", "#2B2925", "#7A756B", "#1B1A17"];   // neytral (egasi 2d)
 const ini = (n: string) => n.trim().split(/\s+/).map((w) => w.charAt(0)).join("").slice(0, 2).toUpperCase() || "?";
 
 /** Sinf xonasi: doskada bugungi mavzu, partalarda guruhdoshlar (haftalik reytingdagilar), siz — sariq */
@@ -15,7 +16,7 @@ export function Classroom({ group, board, sub, mates, meId, live }: {
     <div className={`room${live ? " on" : ""}`}>
       {live && <span className="onair">● JONLI</span>}
       <div className="board"><small>{group}</small><b>{board}</b><small>{sub}</small></div>
-      <div className="teacher"><span aria-hidden>👩‍🏫</span><span>Ustoz bilan dars</span><span className="sm" style={{ marginLeft: "auto" }}>{mates.length} talaba</span></div>
+      <div className="teacher"><span aria-hidden><Ico e="👩‍🏫" /></span><span>Ustoz bilan dars</span><span className="sm" style={{ marginLeft: "auto" }}>{mates.length} talaba</span></div>
       <div className="desks" aria-label="Guruhdoshlar">
         {seats.map((m, i) => (
           <span key={i} className="desk">
@@ -46,9 +47,9 @@ export function Envelopes({ items }: { items: Envelope[] }) {
               <span className="seal2" aria-hidden>A+</span>
               {e.done && <span className="stmp">QABUL</span>}
               <span className="in2">
-                <span className="ic y" aria-hidden>📝</span>
+                <span className="ic y" aria-hidden><Ico e="📝" /></span>
                 <span className="tx" style={{ flex: 1, minWidth: 0 }}><b>{e.title}</b><span className="sm">{e.sub}</span></span>
-                {!e.done && e.deadline && <span className="dl">⏳ {e.deadline}</span>}
+                {!e.done && e.deadline && <span className="dl"><Ico e="⏳" /> {e.deadline}</span>}
               </span>
             </button>
           </form>
@@ -82,29 +83,17 @@ export function Race({ rows, meId }: { rows: { userId: string; name: string; tot
   );
 }
 
-/** Hali bazasi yo'q bloklar (2-bosqich) */
-export function DarsSoon() {
-  return (
-    <div className="two">
-      <div className="cd mini is-soon"><span className="ic n" aria-hidden>🛂</span><b>Davomat pasporti</b><span className="soon">tez kunda</span></div>
-      <div className="cd mini is-soon"><span className="ic n" aria-hidden>🎬</span><b>Dars yozuvlari</b><span className="soon">tez kunda</span></div>
-      <div className="cd mini is-soon" style={{ gridColumn: "1 / -1" }}><span className="ic n" aria-hidden>📮</span><b>Ustozga savol qutisi</b><span className="sm">Hozircha savolni Telegram guruhda yozing</span><span className="soon">tez kunda</span></div>
-    </div>
-  );
-}
-
 /** Guruhsiz: kurs afishasi */
 export function CoursePoster() {
   return (
     <div className="P" data-lg="off">
       <div className="poster2">
-        <span className="big3" aria-hidden>🎓</span>
+        <span className="big3" aria-hidden><Ico e="🎓" /></span>
         <span className="k">KURS · ONLAYN · USTOZ BILAN</span>
         <h4>A+ LEADER</h4>
         <span style={{ fontWeight: 800 }}>Imtihongacha ustoz bilan — har kuni reja asosida</span>
-        <span className="sm" style={{ color: "#D8CFF5" }}>Har kuni dars, kunlik vazifa, jonli quiz, har juma sertifikat testi</span>
+        <span className="sm" style={{ color: "rgba(255,255,255,.85)" }}>Har kuni dars, kunlik vazifa, jonli quiz, har juma sertifikat testi</span>
       </div>
-      <div className="cd row is-soon"><span className="ic r" aria-hidden>▶️</span><span className="tx"><b>Bepul sinov darsi</b><span className="sm">yozuvdan namuna</span></span><span className="soon">tez kunda</span></div>
     </div>
   );
 }
@@ -113,7 +102,7 @@ export function CoursePoster() {
 export function Passport({ group, days }: { group: string; days: { day: string; ok: boolean }[] }) {
   const slots = Array.from({ length: 10 }, (_, i) => days.slice(-10)[i] ?? null);
   const got = days.slice(-10).filter((d) => d.ok).length;
-  const COLS = ["#F0483C", "#2FB866", "#E8C46A", "#3D9BE9", "#E9568C"];
+  const COLS = ["#1B1A17", "#4A4740", "#F5B400", "#6A655B", "#8E887D"];
   return (
     <>
       <div className="h2">Davomat pasporti <small>{got}/10 · jonli quizdan</small></div>
@@ -133,7 +122,7 @@ export function Passport({ group, days }: { group: string; days: { day: string; 
 /** Dars materiallari (kinoteka): o'tgan dars kunlari — mavzu va materiallar soni */
 export function Kinoteka({ items }: { items: { day: string; title: string; n: number }[] }) {
   if (!items.length) return null;
-  const G = ["#2477BD,#3D9BE9", "#C22E24,#F0483C", "#BE3A6C,#E9568C", "#14897F,#1FB5A8", "#6A45AE,#8A63D2"];
+  const G = ["#2B2925,#4A4740", "#1B1A17,#3F3C36", "#3F3C36,#5A564E", "#2B2822,#14130F", "#4A4740,#6A655B"];
   return (
     <>
       <div className="h2">Dars materiallari <small>o‘tgan kunlar</small></div>
@@ -167,7 +156,7 @@ export function QuestionBox({ items, ask, vote, note }: { items: AskedQ[]; ask: 
         {items.map((q) => (
           <div key={q.id} className="row" style={{ alignItems: "flex-start", borderTop: "1px solid var(--p-line)", paddingTop: 8, flexShrink: 0 }}>
             <form action={vote}><input type="hidden" name="id" value={q.id} />
-              <button className="pill" aria-pressed={q.voted} aria-label="Menda ham shu savol" disabled={q.mine}>👍 {q.votes}</button></form>
+              <button className="pill" aria-pressed={q.voted} aria-label="Menda ham shu savol" disabled={q.mine}><Ico e="👍" /> {q.votes}</button></form>
             <span className="tx"><b style={{ fontSize: 13.5 }}>{q.body}</b><span className="sm">{q.mine ? "Siz" : q.name}{q.answered ? " · ✅ ustoz javob berdi" : " · javob kutilmoqda"}</span></span>
           </div>
         ))}

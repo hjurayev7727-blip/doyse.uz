@@ -4,7 +4,7 @@
 //  • Har oy 1-sanasi 10:00 — diplomlar: o'tgan oyning eng yaxshi jamoasi va talabasi (site/diploma.html?d=<id>, ma'lumot — PUBLIC 'dip.get')
 //  • Taklif musobaqasi: oy davomida eng ko'p do'st taklif qilgan (do'st ro'yxatdan o'tib 10 ta javob bergan — ref.done) — 30 kun Premium (1-sana 10:00);
 //    shanba 17:00 — guruh chatlarida haftalik holat
-// Guruh chatlari xabar limitidan (cap) tashqari; sovg'a/diplom/g'olib xabarlari — mukofot xabari, limitsiz.
+// Guruh chatlari xabar limitidan (cap) tashqari; 16.11: shaxsiy sovg'a/g'olib xabarlari — umumiy kunlik me'yorda (xabarcap), mukofot baribir beriladi.
 import { now, dayTK, rnd, str, miniUrl } from './util.mjs';
 import { tgApi, enqueue } from './outbox.mjs';
 import { GAMES } from './games_data.mjs';
@@ -13,7 +13,7 @@ import { groupCfg } from './group.mjs';
 import { simKey } from './names.mjs';
 import { premiumOf, grantDays, whoAuth, pkName, pkGr } from './premium.mjs';
 import { grOfPk, grMems, grSql, memLoad, nameOfS } from './mem.mjs';
-import { sendQuiz, topicsOf, weekStart, botName, refCode } from './engage.mjs';
+import { sendQuiz, topicsOf, weekStart, botName, refCode, capTake } from './engage.mjs';
 
 const HOUR = 3600e3, DAY = 864e5;
 const GIFT_N = 5, GIFT_DAYS = 3, GIFT_MIN = 10, BATTLE_OPEN = 60, REF_DAYS = 30;
@@ -98,7 +98,7 @@ export async function weeklyGift(S, t = now(), dry = false) {
   const out = [];
   for (const [i, w] of win.entries()) {
     const until = await grantDays(S, w.pk, GIFT_DAYS, 'gift');
-    out.push(msg(w.tg, rtx(w.lang, 'gift', { n: first(w.name), N: GIFT_N, k: i + 1, a: w.n, d: GIFT_DAYS }), { inline_keyboard: [[{ text: rtx(w.lang, 'btnApp'), web_app: { url: miniUrl(env, '?prem=1') } }]] }));
+    if (await capTake(S, w.tg, 'imp')) out.push(msg(w.tg, rtx(w.lang, 'gift', { n: first(w.name), N: GIFT_N, k: i + 1, a: w.n, d: GIFT_DAYS }), { inline_keyboard: [[{ text: rtx(w.lang, 'btnApp'), web_app: { url: miniUrl(env, '?prem=1') } }]] }));
     w.until = until;
   }
   enqueue(S, out);
@@ -260,7 +260,7 @@ export async function refWinner(S, t = now(), opt = {}) {
   if (!w) { await S.set('rt_refw_' + R.mon + '_res', { mon: R.mon, none: 1 }); return { mon: R.mon, none: 1 }; }
   const until = await grantDays(S, w.pk, REF_DAYS, 'refwin');
   const items = [];
-  if (!w.blocked) items.push(msg(w.tg, rtx(w.lang, 'refWin', { n: first(w.name), m: monName(R.mon, w.lang), k: w.k, d: REF_DAYS })));
+  if (!w.blocked && await capTake(S, w.tg, 'imp')) items.push(msg(w.tg, rtx(w.lang, 'refWin', { n: first(w.name), m: monName(R.mon, w.lang), k: w.k, d: REF_DAYS })));
   const txt = '🤝 <b>Taklif musobaqasi — ' + esc(monName(R.mon)) + ' g‘olibi</b>: ' + esc(w.name) + (w.gr ? ' (' + esc(w.gr) + ')' : '') + ' — ' + w.k + ' ta faol do‘st. Sovg‘a: ' + REF_DAYS + ' kun Premium! 🎉\n\nYangi oy boshlandi — do‘stlaringizni taklif qiling, keyingi g‘olib siz bo‘lishingiz mumkin.';
   for (const c of await chats(S)) items.push(msg(c.chat, txt, refKb(env)));
   enqueue(S, items);

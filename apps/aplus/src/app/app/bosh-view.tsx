@@ -8,6 +8,7 @@ import type { PlanStep } from "@/lib/plan";
 import type { CalDay } from "@/lib/v8";
 import { startMockExam, startVariant } from "./imtihon/actions";
 import { startDaily, startDiagnostic, startReview, startSmart } from "./mashq/actions";
+import { Ico } from "@/components/ico";
 
 const ACTIONS: Partial<Record<PlanStep["key"], (fd: FormData) => Promise<void>>> = {
   diagnostic: startDiagnostic, review: startReview, smart: startSmart, daily: startDaily, variant: startVariant, random_mock: startMockExam,
@@ -83,7 +84,7 @@ function Today({ d }: { d: BoshData }) {
             <div className="big">{d.allDone ? "Bugun reja bajarildi" : step?.title ?? "Aqlli mashq"}</div>
             <div className="sm" style={{ color: "#1B1A17" }}>{d.leftToday > 0 ? `Bugun ${d.leftToday} ta savol qoldi` : "Bugungi maqsad bajarildi"}</div>
           </div>
-          <span className="pill" style={{ color: "#1B1A17" }}>🔥 {d.streak} kun</span>
+          <span className="pill" style={{ color: "#1B1A17" }}><Ico e="🔥" /> {d.streak} kun</span>
         </div>
         <div className="path" aria-label={`${d.used} / ${d.target} savol`}>
           {Array.from({ length: 10 }, (_, i) => (
@@ -92,27 +93,27 @@ function Today({ d }: { d: BoshData }) {
               {i === Math.min(9, stones) && <span className="me"><Alobek calm /></span>}
             </span>
           ))}
-          <span className="stw chest" aria-hidden>🎁</span>
+          <span className="stw chest" aria-hidden><Ico e="🎁" /></span>
         </div>
         <div className="row" style={{ justifyContent: "space-between" }}><b style={{ fontSize: 13 }}>{d.used} / {d.target}</b><span className="sm" style={{ color: "#1B1A17" }}>savol</span></div>
         <form action={action}>
           {step?.variant != null && <input type="hidden" name="variant" value={step.variant} />}
-          <button className="pbtn">▶ {d.allDone ? "Yana mashq" : "Bugungi qadam"}</button>
+          <button className="pbtn"><Ico e="▶" /> {d.allDone ? "Yana mashq" : "Bugungi qadam"}</button>
         </form>
       </div>
       {d.premium ? (
         <div className="prm">
-          <div className="row"><span style={{ fontSize: 24 }} aria-hidden>⭐</span>
+          <div className="row"><span style={{ fontSize: 24 }} aria-hidden><Ico e="⭐" /></span>
             <div className="tx"><b className="gold" style={{ fontSize: 19 }}>Premium a’zo</b><span className="sm" style={{ color: "#C9C1B0" }}>{d.premiumUntil ? `${d.premiumUntil} gacha` : "Guruh orqali"}</span></div>
           </div>
           <div className="gl" />
         </div>
       ) : (
-        <Link className="cd row" href="/app/premium"><span className="ic y" aria-hidden>👑</span><span className="tx"><b>Premium bilan ko‘proq</b><span className="sm">Bugun {d.target} savol · bitta DOYSE obunasi</span></span><span className="chev">›</span></Link>
+        <Link className="cd row" href="/app/premium"><span className="ic y" aria-hidden><Ico e="👑" /></span><span className="tx"><b>Premium bilan ko‘proq</b><span className="sm">Bugun {d.target} savol · bitta DOYSE obunasi</span></span><span className="chev">›</span></Link>
       )}
       {d.cal && (
         <div className="cd" style={{ padding: "9px 10px 6px" }}>
-          <div className="row" style={{ justifyContent: "space-between" }}><b style={{ fontFamily: "var(--p-fd)", fontSize: 16 }}>📅 Imtihongacha {d.daysLeft} kun</b>{d.examText && <span className="sm">{d.examText}</span>}</div>
+          <div className="row" style={{ justifyContent: "space-between" }}><b className="fd" style={{ fontSize: 16 }}><Ico e="📅" /> Imtihongacha {d.daysLeft} kun</b>{d.examText && <span className="sm">{d.examText}</span>}</div>
           <div className="cal" aria-label="So‘nggi kunlar va imtihongacha">
             {d.cal.past.map((c, i) => <i key={i} className={c.st}>{c.st === "dn" ? "✓" : c.st === "ms" ? "✕" : c.d}</i>)}
             <i className="td">{d.cal.today}</i>
@@ -125,19 +126,19 @@ function Today({ d }: { d: BoshData }) {
       )}
       <div className="plates">
         {d.pair ? (
-          <Link className="plate" href="/app/profil#dostlar"><span className="sm">🤝 Juft seriya</span><span className="big2">🔥{d.pair.streak}</span>
+          <Link className="plate" href="/app/profil#dostlar"><span className="sm"><Ico e="🤝" /> Juft seriya</span><span className="big2">🔥{d.pair.streak}</span>
             <span className="sm">{d.pair.name} · siz {d.pair.todayMe ? "✅" : "⏳"} · u {d.pair.todayThem ? "✅" : "⏳"}</span></Link>
         ) : (
-          <Link className="plate" href="/app/profil#dostlar"><b style={{ fontFamily: "var(--p-fd)", fontSize: 16 }}>🤝 Juft seriya</b><span className="sm">do‘st qo‘shing — seriyani birga o‘stiring ›</span></Link>
+          <Link className="plate" href="/app/profil#dostlar"><b className="fd" style={{ fontSize: 16 }}><Ico e="🤝" /> Juft seriya</b><span className="sm">do‘st qo‘shing — seriyani birga o‘stiring ›</span></Link>
         )}
         <Link className="plate" href="/app/aplus/liga"><span className="sm">Haftalik o‘rin</span><span className="big2">{d.rank?.place ? `#${d.rank.place}` : "—"}</span><span className="sm">{d.rank?.sub ?? d.gates.liga} ›</span></Link>
       </div>
       <div className="three">
-        <Link className="gate g1" href="/app/mashq"><span className="e" aria-hidden>🗺️</span><b>Takrorlash</b><small>{d.gates.tay}</small></Link>
-        <Link className="gate g2" href="/app/aplus/liga"><span className="e" aria-hidden>🏆</span><b>Liga</b><small>{d.gates.liga}</small></Link>
-        <Link className="gate g3" href="/app/dars"><span className="e" aria-hidden>👩‍🏫</span><b>{d.gates.dars.title}</b><small>{d.gates.dars.sub}</small></Link>
+        <Link className="gate g1" href="/app/mashq"><span className="e" aria-hidden><Ico e="🗺️" /></span><b>Takrorlash</b><small>{d.gates.tay}</small></Link>
+        <Link className="gate g2" href="/app/aplus/liga"><span className="e" aria-hidden><Ico e="🏆" /></span><b>Liga</b><small>{d.gates.liga}</small></Link>
+        <Link className="gate g3" href="/app/dars"><span className="e" aria-hidden><Ico e="👩‍🏫" /></span><b>{d.gates.dars.title}</b><small>{d.gates.dars.sub}</small></Link>
       </div>
-      {d.channel ? <div className="A">{d.channel}</div> : <NewsBanner slides={d.slides ?? (d.news ? [{ emoji: "📰", title: d.news.text, sub: "Yangilik", bg: "linear-gradient(120deg,#2477BD,#3D9BE9)", href: d.news.href }] : [])} />}
+      {d.channel ? <div className="A">{d.channel}</div> : <NewsBanner slides={d.slides ?? (d.news ? [{ emoji: "📰", title: d.news.text, sub: "Yangilik", bg: "linear-gradient(120deg,#2B2925,#4A4740)", href: d.news.href }] : [])} />}
     </>
   );
 }
@@ -155,8 +156,8 @@ function Empty({ d }: { d: BoshData }) {
       <Alobek mood="wink" className="dcs big" />
       <form action={startDiagnostic}><button className="pbtn yl">{started ? "Diagnostikani davom ettirish" : "Birinchi testni boshlash"}</button></form>
       <p className="sm" style={{ textAlign: "center", margin: 0 }}>{d.diag!.total} savol · taxminan 7 daqiqa</p>
-      <div className="lk"><span aria-hidden>🔒</span><span><b>Seriya va liga</b>Birinchi testdan so‘ng boshlanadi</span></div>
-      <div className="lk"><span aria-hidden>🔒</span><span><b>Takrorlash rejasi</b>20 ta javobdan keyin Tayyorlovda chiqadi</span></div>
+      <div className="lk"><span aria-hidden><Ico e="🔒" /></span><span><b>Seriya va liga</b>Birinchi testdan so‘ng boshlanadi</span></div>
+      <div className="lk"><span aria-hidden><Ico e="🔒" /></span><span><b>Takrorlash rejasi</b>20 ta javobdan keyin Tayyorlovda chiqadi</span></div>
     </>
   );
 }

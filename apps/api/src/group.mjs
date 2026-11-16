@@ -1,5 +1,5 @@
 // Guruh sozlamalari (jamoalar, ochiq missiyalar), liga, arxiv, talaba progressi.
-import { now, sha, str, cleanTeam, normName, uniq, rateOk, sanitizeBlob } from './util.mjs';
+import { now, sha, str, cleanTeam, normName, uniq, rateOk, sanitizeBlob, kvUpdate } from './util.mjs';
 import { stageCounts, langOf, GROUPS, GROUP_RE, DEFAULT_TEAMS, SYS_GRS, isGroup, isMission, isOpenItem, openEvidenceIds, evidenceDocs, bankFor, bankAll } from './game.mjs';
 import { openRoomOf, notify } from './room.mjs';
 import { canonName } from './names.mjs';
@@ -249,9 +249,11 @@ export const ADMIN_GROUP = {
     }
     await S.set('cfg_' + g, c);
     // liga: nomi o'zgargan jamoa ballari ko'chadi, o'chirilgan jamoalar ballari olib tashlanadi
-    const L = await liga(S, g), cum = {};
-    for (const [k, v] of Object.entries(L.cum || {})) { const t = resolveTeam(c, k); if (t) cum[t] = Math.round(((cum[t] || 0) + Number(v || 0)) * 10) / 10; }
-    L.cum = cum; L.seq = now(); await S.set('lg_' + g, L);
+    await kvUpdate(S, 'lg_' + g, { cum: {}, hist: [], seq: 0 }, L => {   // 16.11 audit: shu payt tushgan seminar bali yo'qolmasin
+      const cum = {};
+      for (const [k, v] of Object.entries(L.cum || {})) { const t = resolveTeam(c, k); if (t) cum[t] = Math.round(((cum[t] || 0) + Number(v || 0)) * 10) / 10; }
+      L.cum = cum; L.seq = now(); return L;
+    });
     // v31: a'zolikdagi jamoa ham yangi nomga; o'chirilgan jamoa a'zolari — jamoasiz (ilovada qayta tanlaydi)
     const { results: mt } = await S.db.prepare('SELECT DISTINCT team FROM mem WHERE gr = ? AND team IS NOT NULL').bind(g).all();
     for (const { team } of mt) { if (teams.includes(team)) continue; await S.db.prepare('UPDATE mem SET team = ? WHERE gr = ? AND team = ?').bind(resolveTeam(c, team) || null, g, team).run(); }
@@ -288,17 +290,19 @@ export const ADMIN_GROUP = {
   // v9: ballarni qo'shish (delta) — bir vaqtdagi o'zgarishlar bir-birini yo'qotmaydi
   async 'liga.add'(S, b) {
     const g = String(b.gr); if (!isGroup(g)) return { err: 'gr' };
-    await S.load(['cfg_' + g, 'lg_' + g]);
-    const c = await groupCfg(S, g), L = await liga(S, g);
-    for (const [k, v] of Object.entries(b.delta || {}).slice(0, 16)) {
-      const t = resolveTeam(c, cleanTeam(k)), x = Number(v);
-      if (t && isFinite(x) && Math.abs(x) <= 1000) L.cum[t] = Math.round(((L.cum[t] || 0) + x) * 10) / 10;
-    }
-    if (b.hist && typeof b.hist === 'object') {
-      const h = { d: str(b.hist.d, 10), mid: isMission(b.hist.mid) ? b.hist.mid : '', room: str(b.hist.room, 6).replace(/[^A-Z0-9]/g, '') };
-      if (!h.room || !L.hist.some(x => x.room === h.room)) L.hist = L.hist.concat([h]).slice(-150);
-    }
-    L.seq = now(); await S.set('lg_' + g, L);
+    const c = await groupCfg(S, g);
+    const L = await kvUpdate(S, 'lg_' + g, { cum: {}, hist: [], seq: 0 }, L => {   // 16.11 audit: haqiqatan atomar (oldin o'qi-yoz edi)
+      L.cum = L.cum || {}; L.hist = L.hist || [];
+      for (const [k, v] of Object.entries(b.delta || {}).slice(0, 16)) {
+        const t = resolveTeam(c, cleanTeam(k)), x = Number(v);
+        if (t && isFinite(x) && Math.abs(x) <= 1000) L.cum[t] = Math.round(((L.cum[t] || 0) + x) * 10) / 10;
+      }
+      if (b.hist && typeof b.hist === 'object') {
+        const h = { d: str(b.hist.d, 10), mid: isMission(b.hist.mid) ? b.hist.mid : '', room: str(b.hist.room, 6).replace(/[^A-Z0-9]/g, '') };
+        if (!h.room || !L.hist.some(x => x.room === h.room)) L.hist = L.hist.concat([h]).slice(-150);
+      }
+      L.seq = now(); return L;
+    });
     return { ok: 1, cum: L.cum, hist: L.hist, seq: L.seq };
   },
 

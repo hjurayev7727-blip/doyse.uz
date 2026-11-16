@@ -4,18 +4,20 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { requireUser } from "@/lib/auth";
-import { buyItem, COIN_PRICE, isWallet, spendCoins } from "@/lib/doyse-wallet";
+import { buyItem, COIN_PRICE, isWallet, SHOP_IDS, spendCoins } from "@/lib/doyse-wallet";
 import { DUEL_FREE_DAY } from "@/lib/practice";
-import { addFriend, codeOwner, setPair } from "@/lib/social";
+import { addFriend, codeOwner, dropFriend, setPair } from "@/lib/social";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 
-const SHOP_IDS = ["fz", "hat", "fr_oltin", "bg"] as const;
 
 export async function buyShop(form: FormData) {
-  const { profile } = await requireUser();
+  const { userId, profile } = await requireUser();
   const id = z.enum(SHOP_IDS).safeParse(form.get("id"));
   if (!id.success) redirect("/app/dokon");
-  const r = await buyItem(profile.telegram_id, id.data);
+  // kalit: forma bilan keladigan bir martalik qiymat (bir bosish — bitta xarid); bo'lmasa — daqiqa ichida takror bosish bitta xarid
+  const nonce = z.string().regex(/^[a-z0-9]{8,32}$/).safeParse(form.get("k"));
+  const key = `buy_${userId.replace(/-/g, "").slice(0, 16)}_${id.data}_${nonce.success ? nonce.data : Math.floor(Date.now() / 60_000)}`;
+  const r = await buyItem(profile.telegram_id, id.data, key);
   revalidatePath("/app", "layout");
   redirect(`/app/dokon?${isWallet(r) ? `ok=${id.data}` : `xato=${r.err}`}`);
 }
@@ -32,14 +34,11 @@ export async function unlockVariant(form: FormData) {
     supabase.rpc("is_premium"),
   ]);
   if (!v || v.is_free || own || premium) redirect("/app/mashq");
-  // Avval band qilamiz (ikki marta bosilsa — ikkinchisi shu yerda to'xtaydi), keyin tanga; yechilmasa — band bekor
-  const { error: taken } = await admin.from("variant_unlocks").insert({ user_id: userId, number: n.data });
-  if (taken) redirect("/app/mashq");
+  // Avval tanga, keyin ochish qatori: qator faqat yechilgandan keyin paydo bo'ladi (parallel startVariant bepul ochmasin).
+  // Ikki marta bosilsa — kalit bir xil, DOYSE ikkinchisini yechmaydi ({ dup: 1 }); qator ikkinchi marta yozilmaydi (birlamchi kalit).
   const r = await spendCoins(profile.telegram_id, COIN_PRICE.variant, `var_${userId.replace(/-/g, "").slice(0, 24)}_${n.data}`);
-  if (!isWallet(r)) {
-    await admin.from("variant_unlocks").delete().eq("user_id", userId).eq("number", n.data);
-    redirect(`/app/dokon?variant=${n.data}&xato=${r.err}`);
-  }
+  if (!isWallet(r)) redirect(`/app/dokon?variant=${n.data}&xato=${r.err}`);
+  await admin.from("variant_unlocks").upsert({ user_id: userId, number: n.data }, { onConflict: "user_id,number", ignoreDuplicates: true });
   revalidatePath("/app/mashq");
   redirect(`/app/dokon?ok=variant&variant=${n.data}`);
 }
@@ -58,6 +57,15 @@ export async function togglePair(form: FormData) {
   const other = z.uuid().safeParse(form.get("id"));
   if (!other.success) redirect("/app/profil");
   await setPair(userId, other.data, form.get("on") === "1");
+  revalidatePath("/app");
+  redirect("/app/profil#dostlar");
+}
+
+export async function removeFriend(form: FormData) {
+  const { userId } = await requireUser();
+  const other = z.uuid().safeParse(form.get("id"));
+  if (!other.success) redirect("/app/profil");
+  await dropFriend(userId, other.data);
   revalidatePath("/app");
   redirect("/app/profil#dostlar");
 }

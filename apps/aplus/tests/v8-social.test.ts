@@ -25,9 +25,10 @@ const start = async (u: string, d: string) =>
 
 describe("duel", () => {
   it("yaratuvchi va raqib bir xil savollar bilan bittadan urinish oladi; uchinchi kishi — taken", async () => {
-    const q = await db.query<{ id: number }>("select id from public.questions where status = 'published' limit 3");
+    // seed savolsiz bo'lishi mumkin — o'z savollarimiz (avval «o'tkazamiz» edi va 'duel' yorlig'i cheklovi sezilmay qolgan)
+    const q = await db.query<{ id: number }>(`insert into public.questions (type, stem, payload, answer, status)
+      select 'single', 'D' || g, '{"options":["a","b"]}', '{"index":0}', 'published' from generate_series(1, 3) g returning id`);
     const ids = q.rows.map((r) => r.id);
-    if (ids.length < 3) return; // seed savolsiz bo'lsa — o'tkazamiz
     const { rows } = await db.query<{ id: string }>(`insert into public.duels (creator, question_ids) values ('${A}', '{${ids.join(",")}}') returning id`);
     const d = rows[0].id;
     const c1 = await start(A, d), c2 = await start(A, d);

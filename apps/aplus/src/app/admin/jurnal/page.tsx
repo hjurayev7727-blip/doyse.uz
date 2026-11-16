@@ -82,7 +82,7 @@ export default async function AdminLog() {
               <span aria-hidden className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${tone[a.tone]}`} />
               <span className="min-w-0 flex-1 text-sm">
                 <b>{r.profiles?.full_name ?? "Tizim"}</b> {a.label.toLowerCase()}{" "}
-                {r.target && (a.href ? <Link href={a.href(r.target)} className="font-bold text-navy dark:text-gold-text">#{r.target}</Link> : <span className="text-mute">#{r.target.slice(0, 8)}</span>)}
+                {r.target && (a.href ? <Link href={a.href(r.target)} className="font-bold text-navy ">#{r.target}</Link> : <span className="text-mute">#{r.target.slice(0, 8)}</span>)}
                 {extra && <small className="block text-mute">{extra}</small>}
               </span>
               <time className="shrink-0 text-xs text-mute">{fmt(r.created_at)}</time>

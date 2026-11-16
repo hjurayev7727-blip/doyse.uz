@@ -1,5 +1,5 @@
 // v9: xizmat amallari — zaxira (eksport/import), kunlik snapshotlar, server holati va taxminiy statistika.
-import { now, dayTK, sanitizeBlob } from './util.mjs';
+import { now, dayTK, sanitizeBlob, kvUpdate } from './util.mjs';
 import { GROUPS, GROUP_RE, isGroup, loadGroups } from './game.mjs';
 import { tgErr, dailyTg } from './tg.mjs';
 import { PUBLIC_FAN } from './fan.mjs';
@@ -10,7 +10,7 @@ const CNT = new Map(); let lastFlush = now(), pending = 0;
 export function count(k, n = 1) { CNT.set(k, (CNT.get(k) || 0) + n); pending += n; }
 // 06.10: D1 o'qilgan qatorlar hisobi (bepul limit 5 mln/kun) — stat.k = 'rr'; flush chastotasini oshirmaydi
 export function countRows(n) { n = Number(n) || 0; if (n > 0) CNT.set('rr', (CNT.get('rr') || 0) + n); }
-// D1 ni o'rab, har all()/run()/batch() natijasidagi meta.rows_read ni hisoblaydi (first() — kichik indeksli so'rovlar, hisoblanmaydi)
+// D1 ni o'rab, har all()/run()/first()/batch() natijasidagi meta.rows_read ni hisoblaydi
 export function meterDb(db) {
   if (!db || db.__m) return db;
   const wrap = st => new Proxy(st, { get(t, p) {
@@ -18,6 +18,8 @@ export function meterDb(db) {
     if (p === 'bind') return (...a) => wrap(t.bind(...a));
     const v = t[p];
     if (p === 'all' || p === 'run') return async (...a) => { const r = await v.apply(t, a); countRows(r?.meta?.rows_read); return r; };
+    // 16.11 audit: first() meta bermaydi — all() orqali (COUNT(*) skanlari ham hisobga kiradi); first('ustun') — shu ustun qiymati
+    if (p === 'first') return async col => { const r = await t.all(); countRows(r?.meta?.rows_read); const row = r?.results?.[0] ?? null; return col == null ? row : row?.[col] ?? null; };
     return typeof v === 'function' ? v.bind(t) : v;
   } });
   return new Proxy(db, { get(t, p) {
@@ -36,21 +38,25 @@ export async function flush(S, force) {
 }
 export async function logErr(S, where, e) {
   try {
-    const list = await S.get('errs', []);
-    list.unshift({ t: now(), w: String(where).slice(0, 40), m: String(e?.message || e).slice(0, 200) });
-    await S.set('errs', list.slice(0, 30));
+    const x = { t: now(), w: String(where).slice(0, 40), m: String(e?.message || e).slice(0, 200) };
+    await kvUpdate(S, 'errs', [], list => [x, ...(Array.isArray(list) ? list : [])].slice(0, 30));   // 16.11 audit: parallel xatolar bir-birini o'chirmaydi
     await tgErr(S, where, String(e?.message || e).slice(0, 200));
   } catch {}
 }
 
 /* ---------------- snapshotlar ---------------- */
 const CFG_KEYS = "((k >= 'cfg_' AND k < 'cfg_\uffff') OR (k >= 'lg_' AND k < 'lg_\uffff') OR k = 'groups')";
+// 16.11 audit: to'lov, obuna va Telegram foydalanuvchilari ham kunlik snapshotga (migrate_v35_audit.sql); tiklash — qo'lda (bk.restore tegmaydi)
+const SNAP_X = [['snap_sub', 'sub', 'pk, until, trial, src, ts'], ['snap_pay', 'pay', 'id, pk, gr, name, method, amount, days, status, ext, note, ts, done'],
+  ['snap_tgu', 'tg_user', 'tg, r, lang, phone, gr, name, pk, st, tmp, opt, ts, seen, blocked']];
 export async function takeSnapshot(S, label) {
   const db = S.db;
   await db.batch([
     db.prepare('DELETE FROM snap_kv WHERE day = ?').bind(label),
     db.prepare('DELETE FROM snap_arch WHERE day = ?').bind(label),
     db.prepare('DELETE FROM snap_prog WHERE day = ?').bind(label),
+    ...SNAP_X.map(([t]) => db.prepare(`DELETE FROM ${t} WHERE day = ?`).bind(label)),
+    ...SNAP_X.map(([t, src, c]) => db.prepare(`INSERT INTO ${t} (day, ${c}) SELECT ?, ${c} FROM ${src}`).bind(label)),
     db.prepare(`INSERT INTO snap_kv (day, k, v) SELECT ?, k, v FROM kv WHERE ${CFG_KEYS}`).bind(label),
     db.prepare('INSERT INTO snap_arch (day, id, gr, ts, json) SELECT ?, id, gr, ts, json FROM arch').bind(label),
     db.prepare('INSERT INTO snap_prog (day, k, ts, json, ph) SELECT ?, k, ts, json, ph FROM prog').bind(label)
@@ -59,9 +65,21 @@ export async function takeSnapshot(S, label) {
 }
 export async function pruneSnapshots(S, keepDays = 14) {
   const cut = dayTK(now() - keepDays * 864e5);
-  await S.db.batch(['snap_kv', 'snap_arch', 'snap_prog'].map(t => S.db.prepare(`DELETE FROM ${t} WHERE day < ?`).bind(cut)));
+  await S.db.batch(['snap_kv', 'snap_arch', 'snap_prog', ...SNAP_X.map(x => x[0])].map(t => S.db.prepare(`DELETE FROM ${t} WHERE day < ?`).bind(cut)));
 }
 
+// 16.11 audit: kv cheksiz o'smasin — bir martalik belgilar va eskirgan yozuvlar muddati. [boshi, oxiri, shart, qiymat]
+// Belgilar qiymati — yozilgan vaqt (ms, matn); en_<tg> (raqamli — eski profil ro'yxati) tegilmaydi: faqat en_<harf>… kunlik belgilar
+const D_ = 864e5, NUM = 'CAST(v AS INTEGER) < ?';
+export const kvTtl = t => [
+  ['en_a', 'en_{', NUM, t - 14 * D_],                    // engage kunlik belgilari (en_am_<kun>, en_ev_<kun>, …)
+  ['wb3_', 'wb3_\uffff', NUM, t - 30 * D_], ['wb7_', 'wb7_\uffff', NUM, t - 90 * D_],   // win-back haftalik/oylik belgilar
+  ['rg_', 'rg_\uffff', NUM, t - 90 * D_],                 // ro'yxatdan o'tish eslatmasi
+  ['sk_', 'sk_\uffff', "json_extract(v, '$.exp') < ?", t],   // talaba tokenlari (muddati o'tgan)
+  ['apk_', 'apk_\uffff', "(v = '1' OR json_extract(v, '$.t') < ?)", t - 30 * D_],   // A+ ko'prigi bir martalik kalitlari
+  ['pg_', 'pg_\uffff', NUM, t - 30 * D_], ['prf_', 'prf_\uffff', NUM, t - 30 * D_],   // to'lov batch belgilari
+  ['aj_', 'aj_' + (t - 365 * D_).toString(36).padStart(9, '0'), 'length(k) > ?', 0]   // admin jurnali — 1 yil (kalitda vaqt)
+];
 // Kunlik cron: snapshot + eski snapshot/statistika/xonalarni tozalash
 export async function daily(S) {
   await loadGroups(S);
@@ -77,7 +95,9 @@ export async function daily(S) {
     S.db.prepare("DELETE FROM kv WHERE (k >= 'rl_' AND k < 'rl_\uffff') OR (k >= 'adc_' AND k < 'adc_\uffff')"),
     S.db.prepare("DELETE FROM kv WHERE k >= 'lr_' AND k < 'lr_\uffff' AND CAST(json_extract(v, '$.ts') AS INTEGER) < ?").bind(now() - 864e5),   // jonli xonalar: 1 kundan eski
     S.db.prepare("DELETE FROM kv WHERE k >= 'la_' AND k < 'la_\uffff' AND ('lr_' || substr(k, 4, 6)) NOT IN (SELECT k FROM kv WHERE k >= 'lr_' AND k < 'lr_\uffff')"),   // xavfsizlik: cheklov hisoblagichlari va admin kodlari kunlik tozalanadi
-    S.db.prepare("DELETE FROM kv WHERE ((k >= 'wl_' AND k < 'wl_\uffff') AND json_extract(v, '$.t') < ?) OR ((k >= 'ws_' AND k < 'ws_\uffff') AND json_extract(v, '$.exp') < ?)").bind(now() - 864e5, now())   // sayt: eskirgan kirish so'rovlari va sessiyalar
+    S.db.prepare("DELETE FROM kv WHERE ((k >= 'wl_' AND k < 'wl_\uffff') AND json_extract(v, '$.t') < ?) OR ((k >= 'ws_' AND k < 'ws_\uffff') AND json_extract(v, '$.exp') < ?)").bind(now() - 864e5, now()),   // sayt: eskirgan kirish so'rovlari va sessiyalar
+    S.db.prepare('DELETE FROM cap WHERE substr(day, -10) < ?').bind(dayTK(now() - 30 * 864e5)),   // 16.11 audit: xabar me'yori hisoblari ('<kun>', 'x:<kun>', 'hm:<kun>') — 30 kun
+    ...kvTtl(now()).map(([a, b, cond, x]) => S.db.prepare(`DELETE FROM kv WHERE k >= ? AND k < ? AND ${cond}`).bind(a, b, x))
   ]);
   await flush(S, true);
   try { await pubStats(S, true); } catch (e) { console.error('pub_stats', e?.stack || e); }
@@ -94,9 +114,14 @@ export async function pubStats(S, force = false) {
     await S.set('pub_stats', n);
   }
   const { fans } = await PUBLIC_FAN['fan.reg'](S, null, true), P = await planOf(S);   // 14.11: sayt katalogi — «Tez kunda» fanlari bilan
-  return { ok: 1, n, p: { m: P.price, y: P.yr_on ? P.yr_price : 0, trial: P.trial || 0 }, fans: fans.map(f => ({ id: f.id, n: f.n, c: f.c, st: f.st, q: f.q || 0, m: f.m || 0, kurs: f.kurs || 1 })) };
+  // 16.11: v — VIP narxi (PLAN_DEF.vip_price ← ulush.mjs VIP.narx); exam — milliy sertifikat imtihoni sanasi (kv exam_date, admin `exam.set`; bo'sh — sayt o'z konstantasini oladi)
+  const ex = await S.get('exam_date');
+  return { ok: 1, n, p: { m: P.price, y: P.yr_on ? P.yr_price : 0, trial: P.trial || 0, v: P.vip_price || 0 }, exam: EXAM_RE.test(String(ex || '')) ? ex : '', fans: fans.map(f => ({ id: f.id, n: f.n, c: f.c, st: f.st, q: f.q || 0, m: f.m || 0, kurs: f.kurs || 1 })) };
 }
 
+// 16.11 audit («bugun 9 ta xato»): oxirgi xatolar turi bo'yicha guruhlab — eng ko'p uchragani birinchi
+export const errTop = list => Object.values((Array.isArray(list) ? list : []).reduce((a, e) => { const k = e.w + '|' + String(e.m).replace(/\d+/g, '#').slice(0, 80); (a[k] ||= { w: e.w, m: e.m, n: 0, last: 0 }).n++; a[k].last = Math.max(a[k].last, e.t); return a; }, {})).sort((x, y) => y.n - x.n);
+const EXAM_RE = /^\d{4}-\d{2}-\d{2}$/;
 /* ---------------- admin amallari ---------------- */
 const J = s => JSON.stringify(s);
 export const ADMIN_OPS = {
@@ -222,8 +247,16 @@ export const ADMIN_OPS = {
     }
     return { ok: 1, v: 10, d1ms, today: agg(today), yday: agg(yday), day: today,
       limits: { req: 100000, doreq: 100000, d1w: 100000, d1r: 5000000 },
-      counts: cnt, rooms, errs: await S.get('errs', []), sv: now() };
+      counts: cnt, rooms, errs: await S.get('errs', []), errTop: errTop(await S.get('errs', [])), sv: now() };
   },
 
+  // Milliy sertifikat imtihoni sanasi (sayt «STATS.exam»): {date:'YYYY-MM-DD'} yoki {date:''} — o'chirish. fanv oshadi — sayt statistikasi keshi yangilanadi
+  async 'exam.set'(S, b) {
+    const d = String(b.date ?? '').trim();
+    if (d && !(EXAM_RE.test(d) && !Number.isNaN(Date.parse(d + 'T00:00:00Z')))) return { err: 'date' };
+    if (d) await S.set('exam_date', d); else await S.del('exam_date');
+    await S.set('fanv', now());   // stats keshi versiyasi (index.mjs)
+    return { ok: 1, date: d };
+  },
   async 'srv.errclear'(S) { await S.set('errs', []); return { ok: 1 }; }
 };

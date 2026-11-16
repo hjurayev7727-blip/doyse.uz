@@ -36,7 +36,7 @@ export function NewBadge({ id, code, title, description, earned, total, preview 
           <BadgeIcon code={code} size={84} className="relative text-white" />
         </span>
         <I id="spark" className="spark" style={{ left: "16%", top: 120, width: 26, height: 26 }} />
-        <I id="spark" className="spark" style={{ right: "18%", top: 60, width: 20, height: 20, color: "#00EAFC" }} />
+        <I id="spark" className="spark" style={{ right: "18%", top: 60, width: 20, height: 20, color: "#F5B400" }} />
       </div>
       <div className="cele-t">
         <span className="kick">Yangi nishon</span>

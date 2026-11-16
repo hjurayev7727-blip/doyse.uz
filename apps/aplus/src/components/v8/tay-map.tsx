@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Alobek } from "@/components/v6/alobek";
 import { TopicSheet, type SheetTopic } from "./topic-sheet";
+import { Ico } from "@/components/ico";
 
 export type MapTopic = { slug: string; title: string; total: number; answered: number; correct: number };
 export type MapModule = { title: string; color: string; emoji: string; topics: MapTopic[] };
@@ -36,14 +37,14 @@ export function TayMap({ modules, weak, limit, planText, today, target }: {
           <text x="42" y="55" textAnchor="middle" fontSize="10" fontWeight="800" fill="var(--p-mute)">hujjat</text>
         </svg>
         <div className="tx" style={{ display: "flex", flexDirection: "column", gap: 4 }}>
-          <b style={{ fontFamily: "var(--p-fd)", fontSize: 19 }}>Tayyorlov</b>
-          <span className="sm">⭐ {starSum} / {flat.length * 3} yulduz · bugun {today}/{target} savol</span>
-          {flat[curIdx] && <button type="button" className="pbtn yl sm2" onClick={() => setOpen(sheetOf(curIdx))}>▶ Keyingi: {num(curIdx)} {flat[curIdx].t.title}</button>}
+          <b className="fd" style={{ fontSize: 19 }}>Tayyorlov</b>
+          <span className="sm"><Ico e="⭐" /> {starSum} / {flat.length * 3} yulduz · bugun {today}/{target} savol</span>
+          {flat[curIdx] && <button type="button" className="pbtn yl sm2" onClick={() => setOpen(sheetOf(curIdx))}><Ico e="▶" /> Keyingi: {num(curIdx)} {flat[curIdx].t.title}</button>}
         </div>
       </div>
       {weak.length > 0 && (
         <div className="cd">
-          <b style={{ fontFamily: "var(--p-fd)", fontSize: 16 }}>Bugun shu {weak.length} mavzuni takrorlang</b>
+          <b className="fd" style={{ fontSize: 16 }}>Bugun shu {weak.length} mavzuni takrorlang</b>
           <div className="weak" style={{ marginTop: 8 }}>
             {weak.map((w) => {
               const k = flat.findIndex((x) => x.t.title === w.title || x.t.slug === w.slug);
@@ -60,7 +61,7 @@ export function TayMap({ modules, weak, limit, planText, today, target }: {
       {!modules.length && <div className="cd sm">Mavzular hali yuklanmadi — sahifani birozdan keyin yangilang.</div>}
       {modules.map((m, mi) => (
         <div key={m.title}>
-          <div className="mod" style={{ background: m.color }}><span aria-hidden>{m.emoji}</span>{mi + 1}-modul · {m.title}</div>
+          <div className="mod" style={{ background: m.color }}><span aria-hidden><Ico e={m.emoji} /></span>{mi + 1}-modul · {m.title}</div>
           <div className="map">
             {m.topics.map((t) => {
               i += 1;

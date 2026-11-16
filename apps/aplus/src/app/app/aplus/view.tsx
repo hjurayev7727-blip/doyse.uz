@@ -8,6 +8,7 @@ import { Countdown, Stories, type Story } from "@/components/v8/doyse-client";
 import type { LeagueRow } from "@/lib/league";
 import { resolveAction, type News } from "@/lib/news";
 import { SeenMarker, TgLink } from "./news-client";
+import { Ico } from "@/components/ico";
 
 export type APlusData = {
   variants: number;
@@ -23,7 +24,7 @@ export type APlusData = {
 };
 
 const NEWS_EMOJI: Record<string, string> = { yangilik: "📰", musobaqa: "🏟️", aksiya: "🎁", hamkor: "🤝" };
-const NEWS_COLOR: Record<string, string> = { gold: "#C98F00", blue: "#2477BD", green: "#1F8F4C", purple: "#6A45AE", red: "#C22E24", navy: "#1F1D19" };
+const NEWS_COLOR: Record<string, string> = { gold: "#C98F00", blue: "#3F3C36", green: "#4A4740", purple: "#5A564E", red: "#2B2925", navy: "#1F1D19" };
 const ORBIT = [
   { e: "🌐", l: "doyse.uz sayti", x: 50, y: 13, href: "https://doyse.uz", tg: null },
   { e: "📂", l: "DOYSE Mini App", x: 86, y: 50, href: null, tg: "https://t.me/doyse_uz_bot?startapp=src_aplus" },
@@ -31,7 +32,7 @@ const ORBIT = [
   { e: "🎥", l: "Studiya", x: 14, y: 50, href: "https://doyse.uz/#/studiya", tg: null },
 ];
 const PODIUM_BG = ["linear-gradient(#F2B63A,#B9770E)", "linear-gradient(#C9CED6,#8C939E)", "linear-gradient(#E0A27A,#A8643A)"];
-const AV = ["#E9568C", "#3D9BE9", "#8A63D2", "#1FB5A8", "#FF8A1F", "#2FB866"];
+const AV = ["#1B1A17", "#4A4740", "#6A655B", "#8E887D", "#3F3C36", "#5A564E"];   // neytral (egasi 2d)
 
 export function APlusView({ d }: { d: APlusData }) {
   const stories: Story[] = d.news.slice(0, 8).map((n) => {
@@ -52,7 +53,7 @@ export function APlusView({ d }: { d: APlusData }) {
       {d.track !== false && <SeenMarker ids={unread} />}
 
       <div className="hall">
-        <span className="k">🏟️ Musobaqa zali</span>
+        <span className="k"><Ico e="🏟️" /> Musobaqa zali</span>
         {d.contest ? (
           <>
             <h4>{d.contest.title}</h4>
@@ -64,7 +65,7 @@ export function APlusView({ d }: { d: APlusData }) {
           <>
             <h4>Har yakshanba — musobaqa</h4>
             <span className="sm" style={{ color: "#C9C1B0" }}>Keyingi musobaqa e’lon qilinganda shu yerda chiqadi.</span>
-            <Link className="pbtn wh sm2" href="/app/musobaqa">O‘tgan musobaqalar</Link>
+            <Link className="pbtn wh lg-b sm2" href="/app/musobaqa">O‘tgan musobaqalar</Link>
           </>
         )}
       </div>
@@ -97,9 +98,9 @@ export function APlusView({ d }: { d: APlusData }) {
       <div className="orbit">
         <div className="cen"><span className="v8-folder" aria-hidden />DOYSE</div>
         {ORBIT.map((o) => o.href ? (
-          <a key={o.l} className="sat" style={{ left: `${o.x}%`, top: `${o.y}%` }} href={o.href} target="_blank" rel="noopener"><span aria-hidden>{o.e}</span>{o.l}</a>
+          <a key={o.l} className="sat" style={{ left: `${o.x}%`, top: `${o.y}%` }} href={o.href} target="_blank" rel="noopener"><span aria-hidden><Ico e={o.e} /></span>{o.l}</a>
         ) : (
-          <div key={o.l} className="sat" style={{ left: `${o.x}%`, top: `${o.y}%` }}><TgLink url={o.tg!} className="sat-in"><span aria-hidden>{o.e}</span>{o.l}</TgLink></div>
+          <div key={o.l} className="sat" style={{ left: `${o.x}%`, top: `${o.y}%` }}><TgLink url={o.tg!} className="sat-in"><span aria-hidden><Ico e={o.e} /></span>{o.l}</TgLink></div>
         ))}
       </div>
 

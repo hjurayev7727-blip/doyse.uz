@@ -53,11 +53,11 @@ export function SmartHero({ weak, used, target }: { weak: { title: string; pct: 
   return (
     <form action={startSmart} data-choice={choiceAttr({ k: "mode", mode: "smart", title: "Aqlli mashq" })}>
       <button className="bg-royal relative w-full overflow-hidden rounded-[22px] border border-gold/45 p-5 text-left text-white shadow-[0_18px_40px_-22px_rgba(23,22,20,.95)]">
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-gold/50 bg-white/5 px-2.5 py-1 text-[11px] font-bold tracking-wide text-gold-2">
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-gold/50 bg-white/5 px-2.5 py-1 text-[.75rem] font-bold tracking-wide text-gold-2">
           <Sparkles size={13} aria-hidden /> A+ algoritmi
         </span>
-        <span className="mt-3 block text-[22px] font-extrabold leading-tight">Aqlli mashq</span>
-        <span className="mt-2 block rounded-xl bg-white/[.06] px-3.5 py-2.5 text-[13.5px]">
+        <span className="mt-3 block text-[1.375rem] font-extrabold leading-tight">Aqlli mashq</span>
+        <span className="mt-2 block rounded-xl bg-white/[.06] px-3.5 py-2.5 text-[.8438rem]">
           {weak ? (
             <>
               <span className="text-slate-300">Tahlil: eng zaif mavzu</span>
@@ -70,8 +70,8 @@ export function SmartHero({ weak, used, target }: { weak: { title: string; pct: 
             <span className="text-slate-300">Birinchi mashqdan keyin algoritm zaif mavzularingizni topadi.</span>
           )}
         </span>
-        <span className="mt-2.5 block text-[12.5px] text-slate-300">3 ta to‘g‘ri — qiyinroq, xato — osonroq: qiyinlik sizga moslashadi.</span>
-        <span className="mt-3 flex items-center gap-3 text-[12px] text-slate-300">
+        <span className="mt-2.5 block text-[.7812rem] text-slate-300">3 ta to‘g‘ri — qiyinroq, xato — osonroq: qiyinlik sizga moslashadi.</span>
+        <span className="mt-3 flex items-center gap-3 text-[.75rem] text-slate-300">
           <span className="h-1.5 flex-1 overflow-hidden rounded-full bg-white/15"><span className="block h-full rounded-full bg-gold-grad" style={{ width: `${pct}%` }} /></span>
           <span className="tabular-nums">Bugun {used}/{target}</span>
         </span>
@@ -98,7 +98,7 @@ export function SinovBlock({ s }: { s: SinovState }) {
           <ul className="mt-3 grid grid-cols-5 gap-2">
             {s.variants.map((v) => {
               const open = s.premium || v.free;
-              const tile = `relative grid h-12 w-full place-items-center rounded-xl border text-[15px] font-bold transition ${
+              const tile = `relative grid h-12 w-full place-items-center rounded-xl border text-[.9375rem] font-bold transition ${
                 v.solved ? "border-ok/40 bg-ok-soft text-ok" : open ? "border-line bg-card text-ink hover:border-gold" : "border-line bg-bg text-mute"
               }`;
               const inner = (
@@ -134,10 +134,10 @@ function Card({ i }: { i: Item }) {
       <span className={`chip-icon ${i.locked ? "opacity-60" : ""}`}><i.icon size={19} strokeWidth={1.7} aria-hidden /></span>
       <span className="min-w-0 flex-1 text-left">
         <span className="flex items-center gap-2">
-          <b className={`text-[15px] ${i.done ? "text-mute" : ""}`}>{i.title}</b>
-          {i.badge && !i.locked && <span className="rounded-full bg-gold-soft px-2 py-0.5 text-[10.5px] font-bold text-gold-text">{i.badge}</span>}
+          <b className={`text-[.9375rem] ${i.done ? "text-mute" : ""}`}>{i.title}</b>
+          {i.badge && !i.locked && <span className="rounded-full bg-gold-soft px-2 py-0.5 text-[.75rem] font-bold text-gold-text">{i.badge}</span>}
         </span>
-        <small className="block text-[13px] text-mute">{i.detail}</small>
+        <small className="block text-[.8125rem] text-mute">{i.detail}</small>
       </span>
       {i.locked ? <Lock size={17} className="text-gold-text" aria-label="Premium" /> : i.done ? <Check size={18} className="text-ok" aria-hidden /> : <ChevronRight size={18} className="text-mute" aria-hidden />}
     </>

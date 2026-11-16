@@ -3,6 +3,14 @@
 const I3={...I2,vid:'<rect x="3" y="5" width="14" height="14" rx="2"/><path d="m17 10 4-2v8l-4-2"/>',doc:'<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>',
  case:'<path d="M4 7h16v12H4z"/><path d="M9 7V5h6v2M4 12h16"/>',tm:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/>',lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
  dn:'<path d="m6 9 6 6 6-6"/>',eye:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',srch:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'};
+// 16.11 (egasi qarori 2a): ikonka o'rnidagi emoji → chiziqli SVG (I3). Serverdan kelgan emoji (ld.kd[k].ic, sr.e, n.ic) ham shu xarita orqali; matn ichidagi emoji qoladi.
+Object.assign(I3,{fire:'<path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/>',cup:'<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8l-1-4H9z"/>',
+ goal:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/>',folder:'<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+ star:'<path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/>',bell:'<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/>',coin:'<circle cx="12" cy="12" r="9"/><path d="M12 7v10M9 9.5h4.5a2 2 0 0 1 0 4H9"/>'});
+const EMI3=[[/🔥/u,'fire'],[/[🏆🥇🏅]/u,'cup'],[/🎯/u,'goal'],[/[🕵🔍🔎🔬🩺]/u,'case'],[/[🧠⚡🚀☄🌪]/u,'bolt'],[/[🤝👥👫]/u,'fan'],[/[🧩🎮🃏⚔🔗🗂🗃]/u,'mq'],[/[⏱⏳⏰🕐]/u,'tm'],[/[🎬📺🎥]/u,'vid'],
+ [/[✅]/u,'ok'],[/[🔒🔓]/u,'lock'],[/[🔑🎁🛒💎]/u,'key'],[/🎓/u,'kurs'],[/[📂📁]/u,'folder'],[/[⭐🌟]/u,'star'],[/🔔/u,'bell'],[/🪙/u,'coin'],[/👁/u,'eye']];
+const emi=(e,s=20)=>ic2(I3[EMI3.find(([r])=>r.test(e||''))?.[1]||'doc'],s);   // qolgan (⚖️📜📋📝📰…) — hujjat
+
 const prem3=()=>!guest&&!!(ME.premium||ME.prem);
 
 /* ---------- 1. MEGA-MENYU = ROL TANLAGICH (24-poll): Abituriyent · Talaba · Ustoz · Ekspert + Narxlar. Guruh bosilsa rol faollashadi va eslab qolinadi ---------- */
@@ -30,7 +38,7 @@ mmFill=()=>{const m=$('mm9');if(!m)return;
 
 /* ---------- 2. MEHMON BOSH SAHIFASI — Studicata tartibi (13 blok) ---------- */
 const sh3=(k,h)=>`<div class="hd3 rv2"><span class="k3">${k}</span><h2>${h}</h2></div>`;   // 11.11: sarlavha tagidagi tushuntiruvchi qator olib tashlandi (3-argument e'tiborsiz)
-const bt3=(u,t,c='p')=>`<a class="bn3 ${c==='p'?'bp3':'bg3'}" href="${u}">${t}${c==='p'?ic2(I3.go,16):''}</a>`;
+const bt3=(u,t,c='p',at='')=>`<a class="bn3 ${c==='p'?'bp3':'bg3 lg-b'}" href="${u}"${at}>${t}${c==='p'?ic2(I3.go,16):''}</a>`;   // at — qo'shimcha atribut (masalan ' data-pmpr')
 function promo3(){return `<a class="pm3" href="#/aplus"><b>A+</b><span>Milliy sertifikat mavsumi: guruhlarga qabul ochiq</span>${ic2(I3.go,15)}</a>`}
 function hero3(){const N=STATS.n||{};
  return `<section class="hr3"><div class="hx3"><span class="k3 rv2">Huquqiy ta’lim platformasi</span><h1 class="rv2">Huquqni o‘rganishning <em>bitta joyi</em></h1>`+
@@ -53,13 +61,12 @@ const FT3=[['Kazuslar',I3.case,'Fakt, masala, yechim, qoida — 3 chuqurlikda. H
 function feat3(){return `<section class="sc3">${sh3('To‘liq o‘quv tizimi','Hammasi bir joyda')}<div class="fg3">${FT3.map(([h,i,p,u])=>`<${u?`a href="${u}"`:'div'} class="fe3 rv2${u?'':' soon'}"><span>${ic2(i,22)}</span><b>${h}${u?'':'<em>Tez kunda</em>'}</b><p>${p}</p></${u?'a':'div'}>`).join('')}</div></section>`}
 const MINI_PREM='https://t.me/doyse_uz_bot/app?startapp=prem';   // 4-poll: to'lov — Mini App'dagi mavjud oqim
 const PREM3=()=>STATS.p?.m?`${fmt2(STATS.p.m)} so‘m/oy`:'Narx tez orada';
-const PREMY3=()=>STATS.p?.y?`yoki ${fmt2(STATS.p.y)} so‘m/yil · ${STATS.p.trial||3} kun sinov`:'';
-// 24-poll: rollar bo'yicha 4 karta. Bitta Premium — Abituriyent (A+) va Talaba; VIP — Premium'ga qo'shimcha; Ustoz bepul; Ekspert — kurs yoki obuna
-const PL3=()=>[['abt','Abituriyent',PREM3(),PREMY3()||'Premium',['A+ dasturi to‘liq: variantlar, Blits, kunlik test','Natija tahlili va xatolar','A+ darslar jadvali va guruh','Fanlar bo‘limi ham shu Premium’da'],MINI_PREM,'Premium olish'],
- ['tal','Talaba',PREM3(),PREMY3()||'Premium',['Chuqur o‘qish va «Soddalashtir»','To‘liq video kutubxona','Simulyatsiya, avtopilot, yozma kazus AI bahosi','VIP +49 000 so‘m: haftasiga 3 ta ustoz bahosi (tez orada)'],MINI_PREM,'Premium olish',1],
- ['ust','Ustoz','Bepul','Darsda foydalanish uchun',['Seminar, doska va pult','Sinflar, jurnal, vazifa','O‘yin yaratish — AI bilan (oylik limit)','VIP 49 000 so‘m/oy: sinf, talaba va AI cheksiz'],'#/dars','Darsni boshlash'],
- ['eks','Ekspert','Kurs bo‘yicha','Har kurs alohida yoki Ekspert obunasi',['Yangi sohalar: AI, IT, shartnoma, komplayens','Video, konspekt, test','Yakuniy test va sertifikat','«Kelajak yuristi» — bepul'],'#/kurs','Kurslarni ko‘rish']];
-function price3(){return `<section class="sc3" id="narx3">${sh3('Narxlar','Har rolga — o‘z yo‘li','Bitta Premium: A+ va fanlar birga. Ustozlar bepul. To‘lov Telegram ilovasida, istalgan vaqtda bekor qilinadi.')}<div class="pr3 pr4">${PL3().map(([r,n,p,s,L,u,b,hot])=>`<div class="pc3 rv2${hot?' hot':''}" data-pr="${r}">${hot?'<em>Eng ko‘p tanlanadi</em>':''}<b>${n}</b><strong${/\d/.test(p)?'':' class="tx3"'}>${p}</strong><small>${s}</small><ul>${L.map(x=>`<li>${ic2(I3.ok,15)}${x}</li>`).join('')}</ul>${bt3(u,b,hot?'p':'g')}</div>`).join('')}</div><p class="nt3">Bepul: kazuslarning qisqa versiyasi, har videoning boshi, haftasiga 1 Fan imtihoni, har mashq rejimi kuniga 1 marta va jonli seminar.</p></section>`}
+// yillikda tejam foizi — oylik ×12 ga nisbatan (server narxlaridan)
+const SAVE3=()=>STATS.p?.m&&STATS.p?.y?Math.round((1-STATS.p.y/(STATS.p.m*12))*100):0;
+const PREMY3=()=>STATS.p?.y?`yoki ${fmt2(STATS.p.y)} so‘m/yil${SAVE3()>0?` — ${SAVE3()}% tejaysiz`:''}`:'';
+// VIP narxi qo'lda yozilmaydi: ustoz sahifasi (web.ust.me vipn) yoki ochiq statistika (STATS.p.v); bo'lmasa 0 — narx va tugma ko'rsatilmaydi
+const VIPN3=()=>US7?.vipn?.narx||STATS.p?.v||0;
+let price3=()=>'';   // narxlar bo'limi — st10.js (3 daraja)
 function cta3(){return `<section class="sc3"><div class="cb3 rv2"><div><h2>Bugungi kazus tayyor</h2><p>5 daqiqa: bir holat, bitta qaror, bitta modda. Ro‘yxat Telegram bilan 1 bosishda.</p></div>${bt3('#/daraja','Bepul boshlash')}<span class="cd3" aria-hidden="true">${XD('golib',120,null,1)}</span></div></section>`}
 
 const _home3=V.home;

@@ -5,6 +5,7 @@ import { GradeBadge, PageHeader, SectionTitle, Stat } from "@/components/ui";
 import { requireUser } from "@/lib/auth";
 import { effectiveStreak } from "@/lib/dates";
 import { BadgeIcon } from "@/components/icons";
+import { Ico } from "@/components/ico";
 
 export const metadata: Metadata = { title: "Natijalar" };
 
@@ -49,7 +50,7 @@ export default async function Results() {
       </PageHeader>
 
       <Link href="/app/natijalar/haftalik" className="card flex items-center justify-between gap-3 font-bold">
-        <span><span className="block text-lg">📊 Haftalik tahlil</span><span className="text-[15px] font-semibold text-mute">Zaif mavzular, taxminiy ball va 7 kunlik reja</span></span>
+        <span><span className="block text-lg"><Ico e="📊" /> Haftalik tahlil</span><span className="text-[.9375rem] font-semibold text-mute">Zaif mavzular, taxminiy ball va 7 kunlik reja</span></span>
         <ArrowRight size={20} aria-hidden />
       </Link>
 
@@ -61,21 +62,21 @@ export default async function Results() {
       </section>
 
       <section className="card">
-        <SectionTitle action={<Link href="/app/imtihon" className="text-sm font-semibold text-navy dark:text-gold-text">Sinovlar →</Link>}>Sinov natijalari</SectionTitle>
+        <SectionTitle action={<Link href="/app/imtihon" className="text-sm font-semibold text-navy ">Sinovlar →</Link>}>Sinov natijalari</SectionTitle>
         {history.length === 0 ? (
           <p className="text-sm text-mute">Birinchi sinovni yeching — natijalar shu yerda chiziladi.</p>
         ) : (
           <div className="relative mt-2 h-48">
             {GRADE_LINES.map((g) => (
               <div key={g.label} className="absolute inset-x-0 border-t border-dashed border-line" style={{ bottom: `${(g.min / 75) * 100}%` }}>
-                <span className="absolute -top-2.5 right-0 bg-card pl-1 text-[11px] font-semibold text-mute">{g.label} · {g.min}</span>
+                <span className="absolute -top-2.5 right-0 bg-card pl-1 text-[.75rem] font-semibold text-mute">{g.label} · {g.min}</span>
               </div>
             ))}
             <ol className="absolute inset-0 flex items-end gap-1.5 pr-14">
               {history.map((m) => (
                 <li key={m.id} className="flex h-full flex-1 flex-col justify-end">
                   <Link href={`/app/imtihon/${m.id}/natija`} title={`${m.mock_variants ? `${m.mock_variants.number}-variant` : "Tasodifiy"} · ${Number(m.scaled_score)} · ${fmt(m.finished_at)}`}
-                    className={`block rounded-t-md transition hover:brightness-110 ${Number(m.scaled_score) >= 60 ? "bg-navy dark:bg-gold" : Number(m.scaled_score) >= 46 ? "bg-gold" : "bg-no/70"}`}
+                    className={`block rounded-t-md transition hover:brightness-110 ${Number(m.scaled_score) >= 60 ? "bg-navy " : Number(m.scaled_score) >= 46 ? "bg-gold" : "bg-no/70"}`}
                     style={{ height: `${Math.max(3, (Number(m.scaled_score) / 75) * 100)}%` }} />
                 </li>
               ))}
@@ -85,7 +86,7 @@ export default async function Results() {
       </section>
 
       <section>
-        <SectionTitle action={<Link href="/app/mashq" className="text-sm font-semibold text-navy dark:text-gold-text">Aqlli mashq →</Link>}>Mavzular bo&apos;yicha</SectionTitle>
+        <SectionTitle action={<Link href="/app/mashq" className="text-sm font-semibold text-navy ">Aqlli mashq →</Link>}>Mavzular bo&apos;yicha</SectionTitle>
         {skillRows.length === 0 ? (
           <p className="card text-sm text-mute">Diagnostika yoki aqlli mashqdan keyin darajalaringiz ko&apos;rinadi.</p>
         ) : (
@@ -97,7 +98,7 @@ export default async function Results() {
                   <span className="min-w-0 flex-1">
                     <span className="block truncate font-medium">{s.title}</span>
                     <span className="mt-1 block h-1.5 max-w-xs overflow-hidden rounded-full bg-line">
-                      <span className={`block h-full rounded-full ${acc >= 70 ? "bg-navy dark:bg-gold" : acc >= 50 ? "bg-gold" : "bg-no"}`} style={{ width: `${acc}%` }} />
+                      <span className={`block h-full rounded-full ${acc >= 70 ? "bg-navy " : acc >= 50 ? "bg-gold" : "bg-no"}`} style={{ width: `${acc}%` }} />
                     </span>
                   </span>
                   <span className="w-24 text-right text-sm tabular-nums text-mute">{acc}% · {s.answered}</span>
@@ -132,11 +133,11 @@ export default async function Results() {
 
       <div className="grid gap-3 sm:grid-cols-2">
         <Link href="/app/reyting" className="card flex items-center justify-between hover:border-gold">
-          <span><span className="eyebrow">Reyting</span><span className="block font-display text-lg font-bold text-navy dark:text-ink">Haftalik va oylik reyting</span></span>
+          <span><span className="eyebrow">Reyting</span><span className="block font-display text-lg font-bold text-navy ">Haftalik va oylik reyting</span></span>
           <ArrowRight size={18} className="text-mute" aria-hidden />
         </Link>
         <Link href="/app/takrorlash" className="card flex items-center justify-between hover:border-gold">
-          <span><span className="eyebrow">Xatolar</span><span className="block font-display text-lg font-bold text-navy dark:text-ink">Takrorlash navbati</span></span>
+          <span><span className="eyebrow">Xatolar</span><span className="block font-display text-lg font-bold text-navy ">Takrorlash navbati</span></span>
           <ArrowRight size={18} className="text-mute" aria-hidden />
         </Link>
       </div>

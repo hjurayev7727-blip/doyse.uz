@@ -43,7 +43,7 @@ html.mm-on .mnu9 i:first-child{transform:translateY(3.3px) rotate(45deg)}html.mm
 [data-theme=light] .mm9{background:rgba(244,240,232,.8)}
 html.mm-on .mm9{opacity:1;pointer-events:auto}
 .mm9 nav{display:grid;gap:4px}
-.mm9 nav a{font:700 34px/1.15 var(--sans);letter-spacing:-.04em;color:var(--t2);text-decoration:none;padding:6px 0;opacity:0;transform:translateY(14px);transition:opacity .45s var(--d),transform .45s var(--d),color .2s}
+.mm9 nav a{font:700 2.125rem/1.15 var(--sans);letter-spacing:-.04em;color:var(--t2);text-decoration:none;padding:6px 0;opacity:0;transform:translateY(14px);transition:opacity .45s var(--d),transform .45s var(--d),color .2s}
 .mm9 nav a.on{color:var(--t1)}.mm9 nav a .ap8{font:inherit;color:var(--yel)}
 html.mm-on .mm9 nav a{opacity:1;transform:none}
 .mm9f{display:flex;gap:10px;margin-top:34px}.mm9f>*{flex:1;min-height:50px;justify-content:center}
@@ -52,13 +52,13 @@ html.mm-on .mm9 nav a{opacity:1;transform:none}
  html.nav-up header.tb{transform:none!important;opacity:1!important}
  header.tb{position:sticky;top:0;margin:0 -16px 14px;padding:10px 16px!important;background:rgba(6,5,7,.55)!important;-webkit-backdrop-filter:var(--blur)!important;backdrop-filter:var(--blur)!important;z-index:41}
  [data-theme=light] header.tb{background:rgba(244,240,232,.6)!important}
- #tbr .chp,#tbr .ib,#tbr a:has(.av){display:none!important}.srch8{margin-left:auto}#tbr .pill{min-height:38px!important;padding:0 14px!important;font-size:14px!important}
+ #tbr .chp,#tbr .ib,#tbr a:has(.av){display:none!important}.srch8{margin-left:auto}#tbr .pill{min-height:38px!important;padding:0 14px!important;font-size:.875rem!important}
  /* doyselar 2 ustun, kichik kartalar (266) */
  .dlist{grid-template-columns:1fr 1fr!important;gap:10px!important}
  .drow{grid-template-columns:1fr!important;padding:8px!important;gap:8px!important;align-content:start}
  .drow img{width:100%!important;height:auto!important;aspect-ratio:16/10;border-radius:12px!important}
- .drow .dgo{display:none}.dtx b{font-size:13.5px!important;line-height:1.25;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
- .dtx small{font-size:11.5px}
+ .drow .dgo{display:none}.dtx b{font-size:.8438rem!important;line-height:1.25;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ .dtx small{font-size:.75rem}
 }
 @media (prefers-reduced-motion:reduce){body::before{animation:none}.rv9{opacity:1;transform:none;transition:none}}
 @media (max-width:860px){.acts8{flex-wrap:wrap!important}.acts8>*{flex:1 1 100%!important}}

@@ -4,6 +4,7 @@ import { useState } from "react";
 import type { Side } from "@/lib/sections.ts";
 import { runAmal } from "../actions.ts";
 import { Confirm } from "./Confirm.tsx";
+import { xato } from "@/lib/xato.ts";
 
 export type Field = { k: string; label: string; value: string; long?: boolean; hint?: string };
 
@@ -25,7 +26,7 @@ export function EditCard({ side, a, title, fields, wrap, extra, danger }: {
     setBusy(true);
     const r = (await runAmal(side, a, form, { before, after })) as { err?: string };
     setBusy(false); setDlg(false);
-    if (r.err) setMsg("Xato: " + r.err);
+    if (r.err) setMsg("Xato: " + xato(r.err));
     else { setSaved(v); setMsg("Saqlandi ✓"); }
   }
   return (
@@ -46,7 +47,7 @@ export function EditCard({ side, a, title, fields, wrap, extra, danger }: {
           {msg && <span className={msg.startsWith("Xato") ? "no" : "ok"}>{msg}</span>}
         </div>
       </form>
-      {dlg && <Confirm title={title} danger={danger ?? null} params={{}} preview={{ before, after }} busy={busy} onOk={run} onCancel={() => setDlg(false)} />}
+      {dlg && <Confirm title={`${title}: o'zgarishlar saqlansinmi`} ok="Saqlash" danger={danger ?? null} params={{}} preview={{ before, after }} busy={busy} onOk={run} onCancel={() => setDlg(false)} />}
     </div>
   );
 }

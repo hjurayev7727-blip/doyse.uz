@@ -104,12 +104,15 @@ export const PUBLIC_SINF = {
   async 'web.cls.members'(S, b) {
     const r = await mine(S, b); if (r.err) return r;
     const M = (await S.get('clsm_' + r.c.id)) || [];
-    const list = await Promise.all(M.map(async m => ({ tg: m.tg, ts: m.ts, name: await nameOfTg(S, m.tg, (await getUser(S, m.tg))?.name) })));
+    // 16.11: ustozga Telegram ID chiqmaydi — tartib raqami (n) va qo'shilgan vaqt (ts); chiqarish shu juftlik bilan
+    const list = await Promise.all(M.map(async (m, i) => ({ n: i + 1, ts: m.ts, name: await nameOfTg(S, m.tg, (await getUser(S, m.tg))?.name) })));
     return { ok: 1, list };
   },
   async 'web.cls.kick'(S, b) {
     const r = await mine(S, b); if (r.err) return r;
-    const tg = Number(b.tg); if (!Number.isSafeInteger(tg)) return { err: 'tg' };
+    const m = b.n != null ? ((await S.get('clsm_' + r.c.id)) || [])[Number(b.n) - 1] : null;
+    if (b.n != null && (!m || (b.ts != null && Number(b.ts) !== m.ts))) return { err: 'tg' };   // ro'yxat o'zgargan bo'lsa — boshqa talaba chiqib ketmasin
+    const tg = m ? m.tg : Number(b.tg); if (!Number.isSafeInteger(tg)) return { err: 'tg' };   // b.tg — eski mijoz (shu reliz bilan o'chadi)
     await kvPull(S, 'clsm_' + r.c.id, '$.tg', tg); await kvPull(S, 'clsj_' + tg, '', r.c.id);
     return { ok: 1 };
   },
@@ -231,7 +234,7 @@ Object.assign(PUBLIC_SINF, {
     const r = await mine(S, b); if (r.err) return r;
     const id = String(b.tid || '').replace(/[^a-z0-9]/g, ''); await S.del('gt_c' + r.c.id + '_' + id); await S.del('clss_' + r.c.id); return { ok: 1 };
   },
-  async 'web.cls.journal'(S, b) { const r = await mine(S, b); if (r.err) return r; return { ok: 1, ...(await journal(S, r.c)) }; },
+  async 'web.cls.journal'(S, b) { const r = await mine(S, b); if (r.err) return r; const J = await journal(S, r.c); return { ok: 1, ...J, rows: J.rows.map(({ tg, ...x }, i) => ({ n: i + 1, ...x })) }; },   // 16.11: tg ustozga chiqmaydi
   async 'web.cls.view'(S, b) {   // talaba: sinf vazifalari va sinf reytingi
     const s = await who(S, b.token); if (!s) return { err: 'auth' };
     const id = String(b.id || ''); if (!ID_RE.test(id)) return { err: 'id' };

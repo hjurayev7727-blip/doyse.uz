@@ -52,7 +52,7 @@ document.addEventListener('click',function(e){var t=e.target.closest('[data-atab
  if(d.rwhy){$('rwhy').value=d.rwhy;return}
  if(d.rgo){var why=$('rwhy').value.trim();if(!why){toast('Sababni yozing');return}t.disabled=true;aapi(d.rgo=='g'?'ug.no':d.rgo=='h'?'ug.hide':'vid.no',{id:d.id,why:why}).then(function(r){closeAll();toast(r.ok?'Bajarildi — muallifga xabar ketdi':'Xato');adLoad(d.rgo=='h'?'katalog':'navbat',1)});return}
  if(d.argp){t.setAttribute('aria-pressed',String(t.getAttribute('aria-pressed')!='true'));return}
- if(d.arok){var gs=[].map.call(document.querySelectorAll('#arg_'+d.arok+' [aria-pressed=true]'),function(x){return x.dataset.argp});if(!gs.length){toast('Kamida 1 ta guruh tanlang');return}t.disabled=true;aapi('tch.approve',{tg:+d.arok,groups:gs}).then(function(r){toast(r.ok?'Creator qilindi — botda xabar ketdi':'Xato: '+(r.err||''));adLoad('ariza',1)});return}
+ if(d.arok){var gs=[].map.call(document.querySelectorAll('#arg_'+d.arok+' [aria-pressed=true]'),function(x){return x.dataset.argp});if(!gs.length){toast('Kamida 1 ta guruh tanlang');return}t.disabled=true;aapi('tch.approve',{tg:+d.arok,groups:gs}).then(function(r){toast(r.ok?'Creator qilindi — botda xabar ketdi':uiErr(r.err));adLoad('ariza',1)});return}
  if(d.arno){uiAsk('Ariza rad etilsinmi?',{ok:'Rad etish',danger:1}).then(function(y){if(y)aapi('tch.reject',{tg:+d.arno}).then(function(){adLoad('ariza',1)})});return}
  if(d.afeat){aapi('ug.feat',{id:d.afeat,on:+d.on}).then(function(){adLoad('katalog',1);HAML=0});return}
  if(d.ahide){rejectModal('h',d.ahide);return}

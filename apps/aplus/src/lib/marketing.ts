@@ -24,7 +24,7 @@ export async function queueContestResults(): Promise<number> {
       // Haftalik chempionat: g‘olib(lar)ga 1 oylik Premium (bir marta)
       const { data: winners } = await admin.rpc("award_weekly_prize", { p_contest: c.id });
       for (const w of (winners ?? []) as string[]) {
-        await notifyUser(w, `🏆 <b>Tabriklaymiz — siz g‘olibsiz!</b>\n\n🎁 Sovrin: <b>1 oylik Premium</b> hisobingizga qo‘shildi.`, { text: "💎 Premium", path: "/app/premium" });
+        await notifyUser(w, `🏆 <b>Tabriklaymiz — siz g‘olibsiz!</b>\n\n🎁 Sovrin: <b>1 oylik Premium</b> hisobingizga qo‘shildi.`, { text: "💎 Premium", path: "/app/premium" }, [], "pay");
       }
       await notifyFlaggedWinners(Number(c.id), c.title);
       const { data: kind } = await admin.from("contests").select("kind").eq("id", c.id).maybeSingle<{ kind: string | null }>();

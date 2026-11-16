@@ -15,7 +15,7 @@
       "scripts/**/*.mjs",
       "quiz/**/*.mjs",
       "test/**/*.mjs",
-      "!site/platforma.js",
+      "!site/platforma.*",
       "!**/*.min.js",
       "!**/vendor/**"
     ]

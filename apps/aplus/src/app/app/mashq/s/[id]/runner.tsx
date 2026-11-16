@@ -14,6 +14,7 @@ import { useHideTabs, useTelegramWebApp } from "@/components/mini-app/main-butto
 import { cloudGet, cloudRemove, cloudSet } from "@/components/mini-app/cloud";
 import { ChannelGate } from "@/components/v7/channel";
 import { PremiumNudge } from "@/components/v7/premium-nudge";
+import { Ico } from "@/components/ico";
 
 type Props = {
   attemptId: string;
@@ -26,8 +27,10 @@ type Props = {
   secondsPerQuestion?: number;
   /** urinish rejimi: "assignment" — Dars topshirig'i (pastga yopishgan tugma, yozma javob qoralamasi) */
   mode?: string;
-  /** v7: kanalga a'zo emas (Premium emas) — 3-savoldan keyin darvoza */
+  /** kanalga a'zo emas (Premium emas) — darvoza mashq TUGAGACH, natijadan oldin (egasi qarori 16.11, 2c) */
   channelGate?: boolean;
+  /** duel — jokerlar yo'q (tangaga aniq javob sotib olinmasin) */
+  noJokers?: boolean;
   /** faqat /dev/v6 namunasi: tayyor javob holati (tanlangan variant, server natijasi, kombo) */
   demo?: { pick: number; result: SubmitResult; combo: number };
 };
@@ -48,7 +51,7 @@ const REASON_TEXT: Record<string, string> = {
   not_in_attempt: "Savol bu mashqqa tegishli emas.",
 };
 
-export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, premium, aiEnabled, secondsPerQuestion, mode, channelGate, demo }: Props) {
+export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, premium, aiEnabled, secondsPerQuestion, mode, channelGate, noJokers, demo }: Props) {
   const [gate, setGate] = useState(false);
   const [gatePassed, setGatePassed] = useState(!channelGate);
   const [done, setDone] = useState(() => new Set(answeredIds));
@@ -137,8 +140,8 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
 
   function next(force = false) {
     const n = questions.findIndex((x, i) => i > pos && !done.has(x.id));
-    // v7: 3 ta javobdan keyin kanal darvozasi (keyingi savolga o'tishda)
-    if (!force && !gatePassed && n !== -1 && done.size >= 3) return setGate(true);
+    // kanal darvozasi — birinchi vazifa tugagach (natijaga o'tishdan oldin), savollar o'rtasida emas
+    if (!force && !gatePassed && n === -1) return setGate(true);
     if (n === -1) {
       haptic.success(); // test yakunlandi
       return startTransition(() => finishPractice(attemptId));
@@ -224,9 +227,9 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
         {combo >= 3 && <span key={combo} className="combo"><I id="flame" />{combo} tasi ketma-ket!</span>}
         <span className={`tag ${combo >= 3 ? "" : "solo"} num`}>{Math.min(pos + 1, questions.length)} / {questions.length}</span>
         {secondsPerQuestion ? (
-          <span className={`tag ${combo >= 3 ? "" : "solo"} num ${secLeft <= 5 && !result && !timedOut ? "bg-no-soft! text-no!" : ""}`} style={{ marginLeft: 8 }}>⏱ {result || timedOut ? "—" : secLeft}</span>
+          <span className={`tag ${combo >= 3 ? "" : "solo"} num ${secLeft <= 5 && !result && !timedOut ? "bg-no-soft! text-no!" : ""}`} style={{ marginLeft: 8 }}><Ico e="⏱" /> {result || timedOut ? "—" : secLeft}</span>
         ) : null}
-        <span className="mb-3 ml-auto truncate pl-2 text-[12.5px] font-bold text-mute">{topicTitle}</span>
+        <span className="mb-3 ml-auto truncate pl-2 text-[.7812rem] font-bold text-mute">{topicTitle}</span>
       </div>
 
       {/* Bosilgan zahoti: tanlangan javob «tekshirilmoqda» to'lqini bilan; to'g'ri/xato — faqat server javobidan */}
@@ -234,9 +237,9 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
         <QuestionView question={q} response={response} onChange={setResponse} reveal={ok ? ok.answer : null} disabled={locked}
           paper={`Ish varag‘i · № ${Math.min(pos + 1, questions.length)}`} gone={gone[q.id]} />
       </div>
-      {hint[q.id] && !ok && <p className="v8-hint">📖 Modda: {hint[q.id]}</p>}
+      {hint[q.id] && !ok && <p className="v8-hint"><Ico e="📖" /> Modda: {hint[q.id]}</p>}
       {jkMsg && !ok && <p className="v8-hint" role="status">{jkMsg}</p>}
-      {!ok && !timedOut && !dars && !secondsPerQuestion && !demo && (
+      {!ok && !timedOut && !dars && !secondsPerQuestion && !demo && !noJokers && (
         <div className="v8-jk">
           <button type="button" disabled={pending || Boolean(gone[q.id]) || !["single", "fill_blank", "case"].includes(q.type)}
             onClick={() => startTransition(async () => {
@@ -246,14 +249,14 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
               const g = r.gone ?? [];
               setGone((x) => ({ ...x, [q.id]: g }));
               if (response && "index" in response && g.includes(response.index)) setResponse(null);
-            })}>✂️ 50/50{price50 ? ` · 🪙${price50}` : " · bepul"}</button>
+            })}><Ico e="✂️" /> 50/50{price50 ? ` · 🪙${price50}` : " · bepul"}</button>
           <button type="button" disabled={pending || Boolean(hint[q.id])}
             onClick={() => startTransition(async () => {
               const r = await jokerSource(attemptId, q.id);
               if (r.err || !r.hint) return setJkMsg(JOKER_ERR[r.err ?? "arg"] ?? "Joker ishlamadi.");
               setJkMsg(null); setPriceM(r.next);
               setHint((x) => ({ ...x, [q.id]: r.hint! }));
-            })}>📖 Modda{priceM ? ` · 🪙${priceM}` : " · bepul"}</button>
+            })}><Ico e="📖" /> Modda{priceM ? ` · 🪙${priceM}` : " · bepul"}</button>
         </div>
       )}
 
@@ -261,7 +264,7 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
       {result && !result.ok && result.reason !== "limit" && (
         <p role="alert" className="notice err mt-4">{REASON_TEXT[result.reason]}</p>
       )}
-      {timedOut && <p role="status" className="mt-4 rounded-xl bg-amber-soft px-4 py-3 text-sm font-semibold text-amber">⏱ Vaqt tugadi — bu savol hisobga olinmadi.</p>}
+      {timedOut && <p role="status" className="mt-4 rounded-xl bg-amber-soft px-4 py-3 text-sm font-semibold text-amber"><Ico e="⏱" /> Vaqt tugadi — bu savol hisobga olinmadi.</p>}
 
       {!(result && !result.ok && result.reason === "limit") && !ok && (
         <div className={dars ? "test-cta" : "mt-5"}>
@@ -285,7 +288,7 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
             {!ok.correct && correctText && !correctLetter && <span>To‘g‘ri javob — <b>{correctText}</b>.</span>}
             {ok.explanation && <span>{ok.explanation}</span>}
             {!ok.correct && <span className="sm">Savol xatolar ro‘yxatiga qo‘shildi</span>}
-            {ok.sourceNote && <span className="src">📚 Manba: {ok.sourceNote.replace(/^\s*manba\s*:\s*/i, "")}</span>}
+            {ok.sourceNote && <span className="src"><Ico e="📚" /> Manba: {ok.sourceNote.replace(/^\s*manba\s*:\s*/i, "")}</span>}
             {ok.limit != null && ok.usedToday >= ok.limit - 3 && (
               <span className="warn">Bugungi bepul limitdan {ok.usedToday}/{ok.limit} ishlatildi.</span>
             )}
@@ -316,16 +319,16 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
 function LimitCard({ onFinish }: { onFinish: () => void }) {
   return (
     <div className="mt-5 overflow-hidden rounded-[18px] border-2 border-gold/70 bg-gold-soft p-4">
-      <p className="text-[17px] font-extrabold">Bugungi bepul savollar tugadi</p>
-      <p className="mt-1 text-sm">Imtihonga tayyorlanayotganlar kuniga 40–60 savol yechadi. Premium bilan to‘xtamasdan davom eting:</p>
+      <p className="text-[1.0625rem] font-extrabold">Bugungi bepul savollar tugadi</p>
+      <p className="mt-1 text-sm">Premium bilan to‘xtamasdan davom eting:</p>
       <ul className="mt-2 space-y-0.5 text-sm font-semibold">
-        <li>✓ Cheksiz aqlli mashq — zaif mavzularingizdan</li>
-        <li>✓ 10 ta sertifikat formatidagi sinov varianti</li>
-        <li>✓ Har javobga izoh va qonun moddasi</li>
+        <li><Ico e="✓" /> Cheksiz aqlli mashq — zaif mavzularingizdan</li>
+        <li><Ico e="✓" /> 10 ta sertifikat formatidagi sinov varianti</li>
+        <li><Ico e="✓" /> Har javobga izoh va qonun moddasi</li>
       </ul>
       <div className="mt-3 flex flex-wrap gap-2">
         <Link href="/app/premium" className="btn gold flex-1" style={{ height: 50, fontSize: 15 }}>Premium — DOYSE obunasi</Link>
-        <button type="button" onClick={onFinish} className="btn-ghost">Natijani ko&apos;rish</button>
+        <button type="button" onClick={onFinish} className="btn-ghost lg-b">Natijani ko&apos;rish</button>
       </div>
       <p className="mt-2 text-xs text-mute">Yoki ertaga yana bepul savollar · kunlik test har kuni bepul</p>
     </div>

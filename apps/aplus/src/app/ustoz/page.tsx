@@ -68,7 +68,7 @@ export default async function UstozBugun({ searchParams }: { searchParams: Ustoz
               <tbody>
                 {d.students.map((s: StudentRow) => (
                   <tr key={s.userId} className="border-t border-line">
-                    <td className="max-w-36 truncate py-1.5 pr-2">{s.done && "✓ "}{s.name}{!s.inTg && <span className="ml-1 text-[10px] font-bold text-gold-text">TG yo‘q</span>}</td>
+                    <td className="max-w-36 truncate py-1.5 pr-2">{s.done && "✓ "}{s.name}{!s.inTg && <span className="ml-1 text-[.75rem] font-bold text-gold-text">TG yo‘q</span>}</td>
                     {kinds.map((k) => <td key={k} className="text-center"><Cell t={s.tasks.find((t) => t.kind === k)} /></td>)}
                     <td className="text-center text-xs font-bold">{s.quiz ? `${s.quiz.ok}/${d.quiz?.total ?? ""}` : <span className="text-mute">–</span>}</td>
                   </tr>

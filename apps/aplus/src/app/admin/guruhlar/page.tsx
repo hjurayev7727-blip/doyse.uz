@@ -36,12 +36,12 @@ export default async function AdminGroups({ searchParams }: PageProps<"/admin/gu
         {groups.map((g) => (
           <li key={g.id} className="flex items-center gap-2 px-4 py-3">
             <Link href={`/admin/guruhlar/${g.id}`} className="min-w-0 flex-1">
-              <b className="block truncate text-[15px]">{g.name}</b>
+              <b className="block truncate text-[.9375rem]">{g.name}</b>
               <small className="text-mute">{g.teacher_name} · {g.members}{g.seats ? ` / ${g.seats}` : ""} o‘quvchi{g.tg_chat_id ? " · Telegram ✓" : ""}</small>
             </Link>
-            {g.archived ? <span className="shrink-0 rounded-full bg-bg px-2 py-0.5 text-[11px] font-extrabold text-mute">Arxiv</span>
-              : g.accepts_requests ? <span className="shrink-0 rounded-full bg-ok-soft px-2 py-0.5 text-[11px] font-extrabold text-ok">Qabul ochiq</span>
-              : <span className="shrink-0 rounded-full bg-bg px-2 py-0.5 text-[11px] font-extrabold text-mute">Qabul yopiq</span>}
+            {g.archived ? <span className="shrink-0 rounded-full bg-bg px-2 py-0.5 text-[.75rem] font-extrabold text-mute">Arxiv</span>
+              : g.accepts_requests ? <span className="shrink-0 rounded-full bg-ok-soft px-2 py-0.5 text-[.75rem] font-extrabold text-ok">Qabul ochiq</span>
+              : <span className="shrink-0 rounded-full bg-bg px-2 py-0.5 text-[.75rem] font-extrabold text-mute">Qabul yopiq</span>}
             {full && <RowMenu label={`${g.name}: amallar`} items={groupMenuItems(g, f)} />}
           </li>
         ))}

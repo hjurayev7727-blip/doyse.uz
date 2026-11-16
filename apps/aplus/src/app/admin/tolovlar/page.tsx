@@ -67,7 +67,7 @@ export default async function AdminPayments({ searchParams }: PageProps<"/admin/
   return (
     <div className="space-y-4">
       <PageHead title="To‘lovlar" sub="Chekni bank ilovasi bilan solishtirib tasdiqlang"
-        action={<Link href="/admin/sozlamalar" className="shrink-0 whitespace-nowrap text-sm font-bold text-navy dark:text-gold-text">Tariflar ›</Link>} />
+        action={<Link href="/admin/sozlamalar" className="shrink-0 whitespace-nowrap text-sm font-bold text-navy ">Tariflar ›</Link>} />
       <FilterChips active={holat} items={FILTERS.map((f, i) => ({ value: f.value, label: f.label, count: counts[i].count ?? 0, href: href(f.value) }))} />
       <form className="flex gap-2">
         <input type="hidden" name="holat" value={holat} />
@@ -85,7 +85,7 @@ export default async function AdminPayments({ searchParams }: PageProps<"/admin/
           actions={p.status === "pending" ? <PaymentActions id={p.id} /> : p.status === "paid" ? <RefundAction id={p.id} /> : undefined}>
           <div className="flex items-start gap-3">
             {holat === "pending" && <ReceiptThumb url={urls[i] ?? null} pdf={Boolean(p.receipt_path?.endsWith(".pdf"))} id={p.id} />}
-            <dl className="grid flex-1 grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-[13px]">
+            <dl className="grid flex-1 grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-[.8125rem]">
               <dt className="text-mute">Nima</dt>
               <dd className="font-semibold">{p.group_request_id ? `Dars · ${p.plan_code ?? ""}` : `Premium · ${p.plan_code ?? `${p.months} oy`}`}</dd>
               <dt className="text-mute">Summa</dt><dd className="font-extrabold tabular-nums">{formatUzs(p.amount_uzs)}</dd>

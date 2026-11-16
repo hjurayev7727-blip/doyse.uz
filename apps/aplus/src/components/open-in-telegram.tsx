@@ -32,7 +32,7 @@ export function OpenInTelegram({ bot }: { bot: string }) {
   return (
     <div data-no-translit className="sticky top-0 z-30 flex items-center gap-3 bg-navy px-4 py-2.5 text-white">
       <Send size={18} className="shrink-0 text-gold-text" aria-hidden />
-      <span className="min-w-0 flex-1 text-[13px] leading-tight"><b>Telegram’da qulayroq</b> — eslatmalar, kunlik test va to‘lov bir joyda</span>
+      <span className="min-w-0 flex-1 text-[.8125rem] leading-tight"><b>Telegram’da qulayroq</b> — eslatmalar, kunlik test va to‘lov bir joyda</span>
       <a href={href} className="shrink-0 rounded-lg bg-gold-grad px-3 py-1.5 text-xs font-extrabold text-navy">Ochish</a>
       <button type="button" aria-label="Yopish" className="shrink-0 text-slate-300"
         onClick={() => { try { localStorage.setItem("open-tg-hidden", String(Date.now() + 3 * 86400_000)); } catch {} setShow(false); }}>

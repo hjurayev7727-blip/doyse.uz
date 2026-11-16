@@ -43,6 +43,11 @@ for (const ln of doyse.split("\n")) {
   const [file] = handler.split(":");
   rows.push({ a: act.slice(1, -1), t: label, s: SEC[area], g: area, w: rw === "W" ? 1 : 0, x: danger(rw, `${note} ${label}`), p: file ? params(((c) => c + "\n" + helpers(file, c))(body(file, act.slice(1, -1)))) : [], n: note });
 }
+// Inventarda (docs/ADMIN-INVENTAR.md) hali yo'q yangi server amallari: [amal, nomi, bo'lim, guruh, xavf, fayl, izoh]
+const EXTRA = [
+  ["exam.set", "Milliy sertifikat imtihoni sanasi", "odamlar", "Sozlamalar", "yoz", "ops.mjs", "bo'sh — o'chiradi; sayt kunlar sanog'i"],
+];
+for (const [a, t, s, g, x, file, n] of EXTRA) if (!rows.some((r) => r.a === a)) rows.push({ a, t, s, g, w: 1, x, p: params(body(file, a)), n });
 const out = `// YASALGAN FAYL — apps/admin/scripts/registry.mjs. Qo'lda tahrirlamang.
 // DOYSE admin amallari: a — amal, t — nomi, s — bo'lim, g — guruh, w — yozadimi, x — xavf (pul|xabar|ochir|yoz|pii|""), p — parametrlar, n — izoh.
 // Zod yo'q: Worker to'plamiga ham kiradi (admin gateway jurnali w ga qaraydi).

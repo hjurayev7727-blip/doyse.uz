@@ -77,20 +77,20 @@ function mn2Dt(){const h=mn2S.h||{},dt=h.dt||{n:10,answered:0,done:0,mix:{}},mx=
   `<p>${dt.done?`${dt.right} / ${dt.n} to‘g‘ri · ertaga yangisi`:'≈ 6 daqiqa · <b>+10 coin</b>'}</p></div>${mn2Ring(dt.answered||0,dt.n||10)}</div>`+
   `${mix?`<div class="mn2mx">${mix}</div>`:''}${mn2Qvz()}${dt.done?'':mn2Btn('dt',dt.answered?'▶ Davom etamiz':'▶ Boshlaymiz')}</section>`}
 function mn2Streak(){const s=mn2S.h?.streak||{},wk=Math.min(7,s.streak||0);
- return `<a class="mn2sm gs8" href="#/kunlik"><span class="mn2e">🔥</span><b>${s.streak||0}</b><small>kunlik seriya</small><span class="mn2wk">${[0,1,2,3,4,5,6].map(i=>`<i class="${i<wk?'on':''}"></i>`).join('')}</span>${s.fz?`<small>❄️ ${s.fz} muzlatish zaxirada</small>`:''}</a>`}
-const mn2Place=()=>`<a class="mn2sm gs8" href="#/lenta"><span class="mn2e">🏆</span><b>${ME.place?`#${ME.place}`:'—'}</b><small>haftalik o‘rin</small><span class="mn2lnk">To‘liq reyting ›</span></a>`;
+ return `<a class="mn2sm gs8" href="#/kunlik"><span class="mn2e">${emi('🔥')}</span><b>${s.streak||0}</b><small>kunlik seriya</small><span class="mn2wk">${[0,1,2,3,4,5,6].map(i=>`<i class="${i<wk?'on':''}"></i>`).join('')}</span>${s.fz?`<small>❄️ ${s.fz} muzlatish zaxirada</small>`:''}</a>`}
+const mn2Place=()=>`<a class="mn2sm gs8" href="#/lenta"><span class="mn2e">${emi('🏆')}</span><b>${ME.place?`#${ME.place}`:'—'}</b><small>haftalik o‘rin</small><span class="mn2lnk">To‘liq reyting ›</span></a>`;
 function mn2GoalMini(){mn2Need('goal',{a:'goal.get'},r=>r.goal||null);const g=mn2S.goal;
- return `<a class="mn2sm gs8" href="#/kunlik"><span class="mn2e">🎯</span><b>${g?`${g.done}/${g.n}`:'—'}</b><small>haftalik maqsad</small>${g?`<span class="br8"><i style="width:${Math.min(100,Math.round(g.done*100/g.n))}%"></i></span>`:'<span class="mn2lnk">Maqsad qo‘yamiz ›</span>'}</a>`}
+ return `<a class="mn2sm gs8" href="#/kunlik"><span class="mn2e">${emi('🎯')}</span><b>${g?`${g.done}/${g.n}`:'—'}</b><small>haftalik maqsad</small>${g?`<span class="br8"><i style="width:${Math.min(100,Math.round(g.done*100/g.n))}%"></i></span>`:'<span class="mn2lnk">Maqsad qo‘yamiz ›</span>'}</a>`}
 function mn2SerTile(){const sr=mn2S.h?.ser;if(!sr)return '';
- return `<a class="mn2tl gs8 mn2sr" href="#/serial"><span class="mn2e">${esc(sr.e||'🕵️')}</span><span><small>📺 Kunlik serial</small><b>${esc(sr.n)} · ${sr.ep}-qism</b><small>«${esc(sr.t)}» · ${mn2SerSt(sr)}</small></span></a>`}
+ return `<a class="mn2tl gs8 mn2sr" href="#/serial"><span class="mn2e">${emi(sr.e||'🕵️')}</span><span><small>📺 Kunlik serial</small><b>${esc(sr.n)} · ${sr.ep}-qism</b><small>«${esc(sr.t)}» · ${mn2SerSt(sr)}</small></span></a>`}
 const mn2SerSt=sr=>sr.end?'serial tugadi, qayta ko‘rish mumkin':sr.ready?`3 savol · 4 daq${sr.miss?` · yana ${sr.miss} qism kutmoqda`:''}`:'yangi qism ertaga 09:00 da';
 function mn2PairTile(){const p=mn2S.h?.pair;
- return p?`<a class="mn2tl gs8" href="#/serial"><span class="mn2e">🤝</span><span><b>Juft seriya · ${p.n||0} kun</b><small>Siz ${p.me?'✓':'⏳'} · ${esc(mn2First(p.name))} ${p.them?'✓':'⏳ kutilmoqda'}</small></span></a>`
-  :`<a class="mn2tl gs8" href="#/serial"><span class="mn2e">🤝</span><span><b>Do‘st bilan juft seriya</b><small>Har kuni ikkalangiz vazifani bajarsangiz, seriya birga o‘sadi</small></span></a>`}
+ return p?`<a class="mn2tl gs8" href="#/serial"><span class="mn2e">${emi('🤝')}</span><span><b>Juft seriya · ${p.n||0} kun</b><small>Siz ${p.me?'✓':'⏳'} · ${esc(mn2First(p.name))} ${p.them?'✓':'⏳ kutilmoqda'}</small></span></a>`
+  :`<a class="mn2tl gs8" href="#/serial"><span class="mn2e">${emi('🤝')}</span><span><b>Do‘st bilan juft seriya</b><small>Har kuni ikkalangiz vazifani bajarsangiz, seriya birga o‘sadi</small></span></a>`}
 const mn2First=n=>String(n||'').trim().split(/\s+/)[1]||n||'';
 function mn2Hub(){const h=mn2S.h;if(!h)return mn2Sk;if(h.err)return mn2Err();
- const T=[`<a class="mn2tl gs8" href="#/kunlik"><span class="mn2e">📝</span><span><b>Kun testi</b><small>Hammaga bir xil 5 savol · bepul</small></span></a>`,
-  `<a class="mn2tl gs8" href="#/detektiv"><span class="mn2e">🕵️</span><span><b>Kunning ishi</b><small>Dalillarni ochamiz, aybdorni topamiz</small></span></a>`,
+ const T=[`<a class="mn2tl gs8" href="#/kunlik"><span class="mn2e">${emi('📝')}</span><span><b>Kun testi</b><small>Hammaga bir xil 5 savol · bepul</small></span></a>`,
+  `<a class="mn2tl gs8" href="#/detektiv"><span class="mn2e">${emi('🕵️')}</span><span><b>Kunning ishi</b><small>Dalillarni ochamiz, aybdorni topamiz</small></span></a>`,
   mn2SerTile(),mn2PairTile(),mn2SudTile()];
  return `${mn2Dt()}<div class="mn2g3">${mn2Streak()}${mn2Place()}${mn2GoalMini()}</div><h2 class="mn2h">Odatlaringiz</h2><div class="mn2g2">${T.join('')}</div>`}
 
@@ -104,10 +104,10 @@ function mn2Goal(){mn2Need('goal',{a:'goal.get'},r=>r.goal||null);const g=mn2S.g
   `<label class="mn2in"><span>Savollar soni</span><input id="mn2gn" inputmode="numeric" value="${cur}" aria-describedby="mn2ge"></label><p id="mn2ge" class="mn2er" role="alert"></p>`+
   `<div class="mn2ac">${mn2Btn('gs','Maqsadni saqlaymiz')}${g?mn2Btn('g0','Maqsadni o‘chiramiz','','bg3'):''}</div>`)}
 function mn2QvzList(){const L=mn2S.qvz;if(!Array.isArray(L)||!L.length)return '';
- return `<h2 class="mn2h">📝 Ustoz vazifalari</h2>${L.map(v=>`<button type="button" class="mn2tl gs8 mn2qi" data-mn2="qvz" data-v="${esc(v.id)}"><span class="mn2e">🎯</span><span><b>Quiz vazifasi · ${v.ts.map(t=>Number(t.slice(1))).join(', ')}-mavzu</b>`+
+ return `<h2 class="mn2h">📝 Ustoz vazifalari</h2>${L.map(v=>`<button type="button" class="mn2tl gs8 mn2qi" data-mn2="qvz" data-v="${esc(v.id)}"><span class="mn2e">${emi('🎯')}</span><span><b>Quiz vazifasi · ${v.ts.map(t=>Number(t.slice(1))).join(', ')}-mavzu</b>`+
   `<small>${v.total} savol · ${v.open?`${mn2Due(v.until)} gacha`:'muddat o‘tdi'} · ${v.best!=null?`eng yaxshi ${v.best}/${v.total} · ${v.tries} urinish`:'hali yechilmagan'}${v.open?'':' · endi faqat mashq'}</small></span></button>`).join('')}`}
 function mn2Kunlik(){if(!mn2S.h)return mn2Sk;mn2Need('qvz',{a:'qvz.my'},r=>r.list||[]);
- const kt=mn2Card('mn2kt',`<span class="mn2e">📝</span><div><h3>Kun testi</h3><p class="nt3">Hammaga bir xil 5 savol · javoblar izohi bilan · bepul</p></div>${mn2Btn('kun','Testni boshlaymiz')}`);
+ const kt=mn2Card('mn2kt',`<span class="mn2e">${emi('📝')}</span><div><h3>Kun testi</h3><p class="nt3">Hammaga bir xil 5 savol · javoblar izohi bilan · bepul</p></div>${mn2Btn('kun','Testni boshlaymiz')}`);
  return `${mn2Dt()}${kt}${mn2QvzList()}${mn2Goal()}`}
 
 async function mn2DtStart(){const r=await mn2Api({a:'dt.get'});
@@ -153,7 +153,7 @@ async function mn2Acc(i){const k=mn2S.det;if(!k||k.done)return;const r=await mn2
 
 function mn2Np(){if(mn2S.h&&mn2S.h.fan!=='jh')return '';mn2Need('np',{a:'np.home'});const r=mn2S.np;if(!r)return mn2Sk;if(r.err)return '';
  let open=1;const L=r.ch.map((c,i)=>{const lock=!open;open=!!c.res;
-  return `<button type="button" class="mn2tl gs8 mn2nb${lock?' off':''}" data-mn2="np" data-v="${esc(c.t)}"${lock?' disabled':''}><span class="mn2e">${lock?'🔒':c.res?'✅':'📂'}</span><span><b>${i+1}-bob. ${esc(c.nom)}</b><small>${c.n} savol${c.res?` · natija ${c.res.ok}/${c.res.n}`:''}</small></span></button>`}).join('');
+  return `<button type="button" class="mn2tl gs8 mn2nb${lock?' off':''}" data-mn2="np" data-v="${esc(c.t)}"${lock?' disabled':''}><span class="mn2e">${emi(lock?'🔒':c.res?'✅':'📂')}</span><span><b>${i+1}-bob. ${esc(c.nom)}</b><small>${c.n} savol${c.res?` · natija ${c.res.ok}/${c.res.n}`:''}</small></span></button>`}).join('');
  const ch=(r.chars||[]).map(c=>`<li><b>${esc(c.kod)}</b> — ${esc(c.ism)}<small>${esc(c.rol)}</small></li>`).join('');
  return `<h2 class="mn2h">🕵️ ${esc(r.title||'NurPay ishi')}</h2><p class="nt3">Siz tergovchi yordamchisisiz. Har bobda 1 mavzu: avval voqeani o‘qiymiz, keyin 8–10 savol.${mn2Prem()?'':' Bepul rejada kuniga 1 bob.'}</p>`+
   `${ch?`<details class="mn2dd gs8"><summary>👥 Qahramonlar</summary><ul>${ch}</ul></details>`:''}${mn2S.npLim?mn2Lock('Bugungi bepul bob ishlatildi','Premiumda boblar cheksiz, tergovni bugunoq tugatamiz'):''}<div class="mn2g2">${L}</div>`}
@@ -213,7 +213,7 @@ const mn2Cd=ms=>{const s=Math.max(0,ms/1000|0),p=n=>String(n).padStart(2,'0');re
 const mn2Sud=()=>mn2S.h?.sud||null;
 const mn2SudLeft=()=>{const s=mn2Sud();return s?.live||(s&&Date.now()>=s.open)?'Hozir jonli':s?mn2Cd(s.open-Date.now()):''};
 function mn2SudTile(){const s=mn2Sud();if(!s)return '';
- return `<a class="mn2tl gs8 mn2sz" href="#/lenta"><span class="mn2e">⚖️</span><span><small>Sud zali · haftalik musobaqa</small><b>${s.live?'Hozir jonli':'Yakshanba, 20:00'}</b><small>⏳ <span data-mn2sz>${mn2SudLeft()}</span></small></span></a>`}
+ return `<a class="mn2tl gs8 mn2sz" href="#/lenta"><span class="mn2e">${emi('⚖️')}</span><span><small>Sud zali · haftalik musobaqa</small><b>${s.live?'Hozir jonli':'Yakshanba, 20:00'}</b><small>⏳ <span data-mn2sz>${mn2SudLeft()}</span></small></span></a>`}
 function mn2SudCard(){const s=mn2Sud();if(!s)return '';const f=MN2CT[s.fmt]||MN2CT.klassik;
  return `<section class="mn2dk gs8 mn2sz"><span class="k3">⚖️ Sud zali · haftalik musobaqa</span><h2>${s.live?'Hozir jonli':'Yakshanba, 20:00'}</h2><p>Bu hafta: ${f[0]} «${f[1]}» — ${f[2]}. 16 daqiqa. Sovrin: TOP-10 ga coin.</p>`+
   `<div class="mn2ac"><span class="mn2pill">⏳ <b data-mn2sz>${mn2SudLeft()}</b></span><a class="bn3 ${s.live?'bp3':'bg3'}" href="https://t.me/doyse_uz_bot/app" target="_blank" rel="noopener">${s.live?'Qatnashamiz ▶':'Telegramda ochamiz'}</a></div></section>`}
@@ -227,7 +227,7 @@ function mn2Top(){const h=mn2S.h;mn2Need('top',{a:'top'},r=>r.list||[]);const L=
 function mn2News(){const h=mn2S.h;if(!h)return '';mn2Need('news',{a:'news.list',fan:h.fan||'',prem:h.prem?1:0},r=>r.list||[]);const L=mn2S.news;
  if(!Array.isArray(L))return mn2Sk;
  if(!L.length)return mn2Card('',`<b>Hozircha yangilik yo‘q</b><p class="nt3">Natijalar, yangi mashqlar va guruh ligasi xabarlari shu yerda chiqadi.</p>`);
- return L.filter(n=>!n.car).map(n=>mn2Card('mn2nw',`<span class="mn2e">${esc(n.ic||'📰')}</span><div>${n.tag?`<span class="bdg8">${esc(n.tag)}</span>`:''}<b>${esc(n.t)}</b>${n.d?`<p class="nt3">${esc(n.d)}</p>`:''}${n.ts?`<small>${new Date(n.ts).toLocaleDateString('ru-RU')}</small>`:''}</div>`)).join('')}
+ return L.filter(n=>!n.car).map(n=>mn2Card('mn2nw',`<span class="mn2e">${emi(n.ic)}</span><div>${n.tag?`<span class="bdg8">${esc(n.tag)}</span>`:''}<b>${esc(n.t)}</b>${n.d?`<p class="nt3">${esc(n.d)}</p>`:''}${n.ts?`<small>${new Date(n.ts).toLocaleDateString('ru-RU')}</small>`:''}</div>`)).join('')}
 function mn2Lenta(){const h=mn2S.h;if(!h)return mn2Sk;if(h.err)return mn2Err();
  return `<section class="mn2hero gs8"><div class="mn2hr"><div><span class="k3">Haftalik reyting</span><h2>${ME.place?`#${ME.place}`:'—'}</h2><p>sizning o‘rningiz · tugashiga <b data-mn2cd>${mn2Cd(mn2MonLeft())}</b></p></div>${XD(ME.place&&ME.place<=10?'golib':'salom',96,null,1)}</div></section>`+
   `${mn2Top()}${mn2SudCard()}<h2 class="mn2h">Yangiliklar</h2>${mn2News()}`}

@@ -31,7 +31,7 @@ const READ = {
   async 'adm.users'(S, p) {
     const tg = Number(p.tg), q = String(p.q || '').trim().slice(0, 64);
     const r = Number.isSafeInteger(tg) && tg > 0 ? await S.db.prepare('SELECT tg, name FROM tg_user WHERE tg = ?').bind(tg).all()
-      : q.length >= 2 ? await S.db.prepare("SELECT tg, name FROM tg_user WHERE name LIKE ? ESCAPE '\\' ORDER BY seen DESC LIMIT 20").bind('%' + q.replace(/[\\%_]/g, m => '\\' + m) + '%').all() : { results: [] };
+      : q.length >= 2 ? await S.db.prepare("SELECT tg, name FROM tg_user WHERE name LIKE ? ESCAPE '\\' ORDER BY seen DESC LIMIT 20").bind(q.replace(/[\\%_]/g, m => '\\' + m) + '%').all() : { results: [] };   // 16.11 audit: prefiks qidiruv (tg_user_name NOCASE indeksi) — butun jadval skanlanmaydi
     return { ok: 1, list: r.results.map(x => ({ tg: x.tg, name: x.name || '', username: null })) };
   },
   async 'adm.user'(S, p) {
@@ -73,7 +73,10 @@ const READ = {
   // v2 «Javob kutmoqda»: qo'lda to'lov cheklari, havola orqali kirish so'rovlari, ustoz arizalari, Akademiya so'rovlari (qarorlar — mavjud amallar)
   async 'adm.queue'(S) {
     const pays = (await S.db.prepare("SELECT id, pk, gr, name, amount, days, ts FROM pay WHERE status = 'pending' AND method = 'manual' ORDER BY ts LIMIT 50").all()).results;
-    for (const x of pays) x.photos = ((await S.get('pf_' + String(x.id).replace(/[^A-Za-z0-9]/g, ''))) || []).length;
+    // 16.11 audit: chek rasmlari soni — bitta so'rov, ro'yxatning o'zi yuklanmaydi
+    const pfk = pays.map(x => 'pf_' + String(x.id).replace(/[^A-Za-z0-9]/g, ''));
+    const pfn = pfk.length ? new Map((await S.db.prepare(`SELECT k, json_array_length(v) n FROM kv WHERE k IN (${pfk.map(() => '?').join(',')})`).bind(...pfk).all()).results.map(r => [r.k, Number(r.n) || 0])) : new Map();
+    pays.forEach((x, i) => { x.photos = pfn.get(pfk[i]) || 0; });
     const pk = [...new Set(pays.map(x => x.pk))];   // shubha belgisi uchun: shu odamning oldingi qo'lda to'lovlari
     const hist = pk.length ? (await S.db.prepare(`SELECT pk, status, count(*) n FROM pay WHERE method = 'manual' AND pk IN (${pk.map(() => '?').join(',')}) GROUP BY pk, status`).bind(...pk).all()).results : [];
     const kvs = async pre => (await S.db.prepare('SELECT v FROM kv WHERE k >= ? AND k < ?').bind(pre, pre + '￿').all()).results.map(r => { try { return JSON.parse(r.v); } catch { return null; } }).filter(Boolean);
@@ -96,11 +99,12 @@ async function journal(S, rec) {
 export async function adminCall(S, req, ADMIN, o = {}) {
   const { log, keys } = o;
   const env = S.env || {};
-  const pl = req.headers.get('x-admin-dev') ? null : await verifyAccess(req.headers.get('cf-access-jwt-assertion'), env.CF_ACCESS_TEAM_DOMAIN, env.CF_ACCESS_AUD_ADMIN, keys || await accessKeys(env.CF_ACCESS_TEAM_DOMAIN).catch(() => []));
+  const pl = req.headers.get('x-admin-dev') ? null : await verifyAccess(req.headers.get('cf-access-jwt-assertion'), env.CF_ACCESS_TEAM_DOMAIN, env.CF_ACCESS_AUD_ADMIN, keys || await accessKeys(env.CF_ACCESS_TEAM_DOMAIN, req.headers.get('cf-access-jwt-assertion')).catch(() => []));
   // lokal sinov: faqat DEV_ROLES=1 va APP_URL localhost bo'lgan Worker (sayt4.mjs dev.role bilan bir xil shart) — prodda yo'q
   const dev = env.DEV_ROLES === '1' && /^http:\/\/(localhost|127\.0\.0\.1)(:|$)/.test(env.APP_URL || '') && req.headers.get('x-admin-dev') === '1';
   const adm = dev ? { email: 'dev@localhost', tg: [...ids(env.SAYT_ADMINS)][0] || 1 } : pl && adminOf(env, pl.email);
   if (!adm) return { err: 'auth' };
+  if (Number(req.headers.get('Content-Length') || 0) > 2e6) return { err: 'big' };   // 16.11 audit: tana o'qilmasdan oldin
   const raw = await req.text(); if (raw.length > 2e6) return { err: 'big' };   // index.mjs MAX_ADMIN_BODY bilan bir xil (bk.import)
   let b; try { b = JSON.parse(raw); } catch { return { err: 'json' }; }
   const a = String(b?.a || ''), p = b?.p && typeof b.p === 'object' && !Array.isArray(b.p) ? b.p : {}, j = b?.j && typeof b.j === 'object' ? b.j : undefined;

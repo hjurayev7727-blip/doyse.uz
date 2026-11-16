@@ -4,7 +4,7 @@
 const [base = 'http://localhost:8861', users = '200', secs = '20'] = process.argv.slice(2);
 if (/doyse\.uz/.test(base)) { console.error('Prodga qarshi yuklama testi taqiqlangan. Lokal yoki staging manzil bering.'); process.exit(1); }
 const N = Number(users), END = Date.now() + Number(secs) * 1000;
-const PATHS = ['/', '/platforma.js?v=79', '/platforma.css?v=79', '/api?action=stats', '/api?action=oyinlar', '/api?action=jonli'];
+const PATHS = ['/', '/api?action=stats', '/api?action=oyinlar', '/api?action=jonli'];
 const lat = [], codes = {};
 let fail = 0;
 async function vu() {

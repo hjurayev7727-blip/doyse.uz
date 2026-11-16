@@ -21,7 +21,7 @@ export function ModeMark({ mode }: { mode: ModeKey }) {
 export function ModeSwitch({ mode, modes, dark = false }: { mode: ModeKey; modes: ModeKey[]; dark?: boolean }) {
   if (modes.length < 2) return null;
   return (
-    <nav aria-label="Rejim" className={`grid rounded-[12px] p-1 text-[13px] font-bold ${dark ? "bg-white/10" : "bg-line/50"}`} style={{ gridTemplateColumns: `repeat(${modes.length}, 1fr)` }}>
+    <nav aria-label="Rejim" className={`grid rounded-[12px] p-1 text-[.8125rem] font-bold ${dark ? "bg-white/10" : "bg-line/50"}`} style={{ gridTemplateColumns: `repeat(${modes.length}, 1fr)` }}>
       {modes.map((m) => {
         const s = MODE_STYLE[m];
         const active = m === mode;
@@ -37,5 +37,5 @@ export function ModeSwitch({ mode, modes, dark = false }: { mode: ModeKey; modes
 /** Rejim belgisi: «USTOZ REJIMI» */
 export function ModeBadge({ mode }: { mode: ModeKey }) {
   const s = MODE_STYLE[mode];
-  return <span className="rounded-full px-2.5 py-1 text-[10.5px] font-extrabold tracking-wider uppercase" style={{ background: s.soft, color: s.text }}>{s.label} rejimi</span>;
+  return <span className="rounded-full px-2.5 py-1 text-[.75rem] font-extrabold tracking-wider uppercase" style={{ background: s.soft, color: s.text }}>{s.label} rejimi</span>;
 }

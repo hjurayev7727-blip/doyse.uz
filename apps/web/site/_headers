@@ -12,13 +12,22 @@
 /index.html
   ! Content-Security-Policy
   Content-Security-Policy: default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client https://static.cloudflareinsights.com https://www.youtube.com https://s.ytimg.com; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style https://fonts.googleapis.com; img-src 'self' data: blob:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://accounts.google.com/gsi/ https://cloudflareinsights.com https://doyse.uz wss://doyse.uz wss://www.doyse.uz; worker-src 'self'; manifest-src 'self'; frame-src 'self' https://accounts.google.com/gsi/ https://oauth.telegram.org https://www.youtube-nocookie.com https://www.youtube.com; frame-ancestors 'self' https://web.telegram.org https://*.telegram.org https://t.me; object-src 'none'; base-uri 'none'; form-action 'none'
+# 16.11 (egasi qarori 4): immutable — faqat nomida tarkib hashi bor fayllarga. Qolgan JS/CSS ?v= bilan chaqiriladi, lekin versiya qo'lda — 1 kun.
 /*.js
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 /*.css
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/platforma.*
+  ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
+# sourcemap deployga chiqmaydi (build_site.py → apps/web/.map); eski nusxa qolgan bo'lsa ham kesh va indeks yo'q
+/*.map
+  ! Cache-Control
+  Cache-Control: no-store
+  X-Robots-Tag: noindex
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
-# 16-poll (12): rasm va video — 30 kun kesh (nomi o'zgarmaydigan statik fayllar)
+# 16-poll (12): rasm va video — 30 kun kesh; sayt sahifasi ularni ?v=<tarkib hashi> bilan chaqiradi (build_site.py IMH)
 /sayt/*
   Cache-Control: public, max-age=2592000
 /oyin/*

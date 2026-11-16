@@ -66,7 +66,7 @@ export default async function Leaderboard({ searchParams }: PageProps<"/app/reyt
             <span className="flex w-8 justify-center"><RankMark rank={r.rank} /></span>
             <span className="min-w-0 flex-1">
               <span className="flex items-center truncate font-bold">{r.name}{r.is_me && " (siz)"}{r.is_premium && <CrownBadge />}</span>
-              <span className="text-[15px] text-mute">{r.region ?? "—"} · {r.answered} javob · {Number(r.accuracy)}%</span>
+              <span className="text-[.9375rem] text-mute">{r.region ?? "—"} · {r.answered} javob · {Number(r.accuracy)}%</span>
             </span>
             <span className="font-bold tabular-nums">{Number(r.score)}</span>
           </li>

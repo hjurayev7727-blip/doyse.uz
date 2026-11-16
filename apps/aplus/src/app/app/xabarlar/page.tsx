@@ -35,7 +35,7 @@ export default async function Xabarlar() {
       {items.map((i) => (
         <Link key={i.title + i.at} href={i.href} className="card flex items-center gap-3 py-3.5!">
           <span className="chip-icon"><i.icon size={18} strokeWidth={1.7} aria-hidden /></span>
-          <span className="min-w-0"><b className="block truncate text-[14.5px]">{i.title}</b><small className="text-mute">{i.sub}</small></span>
+          <span className="min-w-0"><b className="block truncate text-[.9062rem]">{i.title}</b><small className="text-mute">{i.sub}</small></span>
         </Link>
       ))}
     </div>

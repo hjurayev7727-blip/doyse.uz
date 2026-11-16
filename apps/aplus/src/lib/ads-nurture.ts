@@ -1,4 +1,5 @@
 import "server-only";
+import { capTake } from "@/lib/bot/cap";
 import { openApp } from "@/lib/bot/handler";
 import { botApi } from "@/lib/bot/server";
 import { env } from "@/lib/env";
@@ -37,6 +38,7 @@ export async function sendAdsNurture(): Promise<number> {
     if (!next) continue;
     const ctx: NurtureCtx = { ...base, name: u.full_name, diagDone: u.diag_done, premiumActive: u.premium_active, hasDiscount: u.has_discount };
     const msg = next.skip ? null : nurtureText(next.step, ctx);
+    if (msg && !(await capTake(Number(u.telegram_id)))) continue;   // kunlik me'yor — keyingi tickda
     const { data: won } = await admin.rpc("claim_nurture", { p_user: u.user_id, p_step: next.step, p_status: msg ? "sent" : "skipped" });
     if (!won || !msg) continue;
     if (msg.promo) {

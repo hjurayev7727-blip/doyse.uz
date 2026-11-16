@@ -50,7 +50,7 @@ export function SupportChat({ initial }: { initial: ChatMsg[] }) {
             <p className="text-sm text-mute">Tez savollar:</p>
             <div className="flex flex-wrap gap-2">
               {QUICK.map((q) => (
-                <button key={q} type="button" onClick={() => send(q)} className="rounded-full border border-line bg-bg px-3 py-1.5 text-[13px] font-semibold">{q}</button>
+                <button key={q} type="button" onClick={() => send(q)} className="rounded-full border border-line bg-bg px-3 py-1.5 text-[.8125rem] font-semibold">{q}</button>
               ))}
             </div>
           </div>
@@ -60,7 +60,7 @@ export function SupportChat({ initial }: { initial: ChatMsg[] }) {
             <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-full ${m.role === "user" ? "bg-navy text-white" : m.role === "operator" ? "bg-ok-soft text-ok" : "bg-gold-grad text-navy"}`} aria-hidden>
               {m.role === "user" ? <UserRound size={15} /> : m.role === "operator" ? <Headset size={15} /> : <Bot size={15} />}
             </span>
-            <p className={`max-w-[82%] whitespace-pre-wrap break-words rounded-2xl px-3.5 py-2 text-[14.5px] ${m.role === "user" ? "bg-navy text-white" : "bg-bg"}`}>
+            <p className={`max-w-[82%] whitespace-pre-wrap break-words rounded-2xl px-3.5 py-2 text-[.9062rem] ${m.role === "user" ? "bg-navy text-white" : "bg-bg"}`}>
               {m.role === "operator" && <b className="block text-xs text-ok">Operator</b>}
               {m.body}
             </p>
@@ -74,7 +74,7 @@ export function SupportChat({ initial }: { initial: ChatMsg[] }) {
         <textarea value={text} onChange={(e) => setText(e.target.value)} rows={2} maxLength={1000} required
           placeholder={toOperator ? "Operatorga xabaringiz…" : "Savolingizni yozing…"} aria-label="Xabar"
           onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); void send(text); } }}
-          className="min-h-11 flex-1 resize-none rounded-xl bg-bg px-3 py-2 text-[15px] outline-none" />
+          className="min-h-11 flex-1 resize-none rounded-xl bg-bg px-3 py-2 text-[.9375rem] outline-none" />
         <button disabled={busy || !text.trim()} aria-label="Yuborish" className="btn-primary grid h-11 w-11 place-items-center p-0! disabled:opacity-50">
           <Send size={18} aria-hidden />
         </button>

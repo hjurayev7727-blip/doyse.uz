@@ -16,9 +16,11 @@ const MODE_TITLE: Record<string, string> = { review: "Takrorlash", daily: "Kunli
 import { ChannelCard } from "@/components/v7/channel";
 import { PremiumNudge } from "@/components/v7/premium-nudge";
 import { channelStatus } from "@/lib/channel-gate";
+import { Ico } from "@/components/ico";
 
 export default async function PracticeResult({ params, searchParams }: PageProps<"/app/mashq/s/[id]/natija">) {
-  const trialStarted = (await searchParams).sinov === "1";   // 09.10: diagnostikadan keyin avto-sinov boshlandi
+  const sp = await searchParams;
+  const trialStarted = sp.sinov === "1";   // 09.10: diagnostikadan keyin avto-sinov boshlandi
   const { id } = await params;
   if (!z.uuid().safeParse(id).success) notFound();
   const { supabase, profile } = await requireUser();
@@ -74,12 +76,12 @@ export default async function PracticeResult({ params, searchParams }: PageProps
       firstName: profile.full_name.split(" ")[0] || "", title: topic?.title ?? MODE_TITLE[attempt.mode] ?? "Mashq",
       pct, correct, total, duration: fmtDuration(attempt.started_at, attempt.finished_at), topics, topicSlug: topic?.slug ?? null, mode: attempt.mode,
       lenta: ids.map((q) => (okById.has(q) ? okById.get(q)! : null)),
-      coins: profile.telegram_id ? correct : 0,
+      coins: Math.min(correct, Math.max(0, Number(sp.tanga) || 0)),
     }}>
     <div className="mt-6 space-y-5">
       {trialStarted && attempt.label === "diagnostic" && (
         <section className="rounded-[20px] border border-gold/60 bg-gold-soft p-4">
-          <p className="font-extrabold text-navy dark:text-ink">🎁 Sizga 3 kun Premium ochildi</p>
+          <p className="font-extrabold text-navy "><Ico e="🎁" /> Sizga 3 kun Premium ochildi</p>
           <p className="mt-1 text-sm text-mute">Zaif mavzularingiz aniqlandi. 3 kun davomida cheksiz aqlli mashq, barcha 10 variant va blits — bepul.</p>
           <Link href="/app/mashq" className="btn-gold mt-3 w-full">Aqlli mashqni boshlash</Link>
         </section>
@@ -91,15 +93,15 @@ export default async function PracticeResult({ params, searchParams }: PageProps
 
       {!premium && (attempt.mode === "daily" || attempt.label === "diagnostic") && (
         <Link href="/app/premium" className="block rounded-[20px] border border-gold/60 bg-gold-soft p-4 transition hover:shadow-md">
-          <p className="font-extrabold text-navy dark:text-ink">{attempt.label === "diagnostic"
+          <p className="font-extrabold text-navy ">{attempt.label === "diagnostic"
             ? `Diagnostika: ${total - correct} ta xato — imtihongacha shaxsiy reja Premium’da`
             : correct < total ? `${total - correct} ta xato — zaif mavzularni Premium bilan yoping` : "Zo‘r natija — Premium bilan cheksiz davom eting"}</p>
           <p className="mt-1 text-sm text-mute">Cheksiz aqlli mashq, barcha 10 variant va blits.</p>
-          <p className="mt-2 text-sm font-extrabold text-navy dark:text-gold-text">DOYSE Premium →</p>
+          <p className="mt-2 text-sm font-extrabold text-navy ">DOYSE Premium →</p>
         </Link>
       )}
 
-      {duelId && <Link href={`/app/duel/${duelId}`} className="btn-gold w-full">⚔️ Duel natijasi</Link>}
+      {duelId && <Link href={`/app/duel/${duelId}`} className="btn-gold w-full"><Ico e="⚔️" /> Duel natijasi</Link>}
       <h2 className="text-lg font-bold tracking-tight">Savollar tahlili</h2>
       <ReviewList ids={ids} answers={answers ?? []} script={scriptOf(profile)} />
     </div>

@@ -1,12 +1,13 @@
 "use client";
 import { useMemo, useState } from "react";
+import { xato } from "@/lib/xato.ts";
 
 const scalar = (v: unknown) => v === null || typeof v !== "object";
 const show = (v: unknown) => (v === null || v === undefined ? "—" : typeof v === "object" ? JSON.stringify(v) : String(v));
 
 // Har qanday javob: ro'yxatlar — jadval (qidiruv bilan), oddiy maydonlar — ro'yxat, qolgani — JSON
 export function Result({ r }: { r: Record<string, unknown> }) {
-  if (r.err) return <div className="err">Xato: {String(r.err)}</div>;
+  if (r.err) return <div className="err" role="alert">Xato: {xato(r.err)}</div>;
   const entries = Object.entries(r).filter(([k]) => k !== "ok");
   const flat = entries.filter(([, v]) => scalar(v));
   const tables = entries.filter(([, v]) => Array.isArray(v) && v.length && v.every((x) => x && typeof x === "object"));

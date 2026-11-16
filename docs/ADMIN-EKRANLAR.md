@@ -1,8 +1,8 @@
 # Admin v3: ekran → amal jadvali
-YASALGAN — `node apps/admin/scripts/ekranlar.mjs` (qo'lda tahrirlamang). Jami 294 amal: ekranda 212, ustoz dars vositasi (faqat zaxira) 30, faqat zaxira 52.
+YASALGAN — `node apps/admin/scripts/ekranlar.mjs` (qo'lda tahrirlamang). Jami 295 amal: ekranda 213, ustoz dars vositasi (faqat zaxira) 30, faqat zaxira 52.
 Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar» → umumiy forma (`/amal/<tomon>/<amal>`) orqali ishlaydi (tasdiq oynasi + jurnal bilan).
 
-## Ekranlarda (212)
+## Ekranlarda (213)
 | Tomon | Amal | Nima | Turi | Ekran |
 |---|---|---|---|---|
 | A+ | `r.bottexts` | Bot matnlari | ko'rish | Sozlamalar va matnlar |
@@ -161,6 +161,7 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `ses.pult` | Pult ma'lumoti (javoblar, kim yo'q) | ko'rish | Seminar va pult / Doska |
 | DOYSE | `ses.reject` | Kirish so'rovini rad etish | o'zgartiradi | Bosh sahifa, Seminar va pult / Doska |
 | DOYSE | `ses.report` | Dars hisoboti | ko'rish | Seminar va pult / Doska |
+| DOYSE | `exam.set` | Milliy sertifikat imtihoni sanasi | o'zgartiradi | Sozlamalar va matnlar |
 | DOYSE | `act.inactive` | Faol emaslar ro'yxati | ko'rish | Statistika |
 | DOYSE | `act.report` | Guruh faollik hisoboti | ko'rish | Statistika |
 | DOYSE | `adm.home` | Bosh sahifa: bugun, kecha, 14 kunlik tushum | ko'rish | Bosh sahifa / To'lovlar |

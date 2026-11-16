@@ -60,7 +60,7 @@ export default async function BroadcastPage({ searchParams }: PageProps<"/admin/
           ...(b.status === "scheduled" ? [{ label: "Rejani bekor qilish", action: unscheduleBroadcast, fields: { id: b.id } }] : []),
           { label: "Nusxa olish", action: duplicateBroadcast, fields: { id: b.id } },
           ...(canDelete ? [{ label: "Hammadan o‘chirish", title: "Yuborilgan xabarni o‘chirish", sheet: <Runner id={b.id} kind="delete" total={b.sent} /> }] : []),
-          ...(editable ? [{ label: "O‘chirish", action: deleteDraft, fields: { id: b.id }, confirm: "Qoralama o‘chiriladi. Rostdan ham?", danger: true }] : []),
+          ...(editable ? [{ label: "O‘chirish", action: deleteDraft, fields: { id: b.id }, confirm: "Qoralama o‘chirilsinmi?", danger: true }] : []),
         ];
         return (
           <RecordCard key={b.id}

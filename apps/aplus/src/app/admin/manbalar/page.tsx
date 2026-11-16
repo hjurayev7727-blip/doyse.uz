@@ -6,6 +6,7 @@ import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { CHANNEL } from "@/lib/channel";
 import { addSpend, decideMilestone, payoutPartner, setPartner } from "./actions";
 import { grantPremium } from "../foydalanuvchilar/actions";
+import { Ico } from "@/components/ico";
 
 export const metadata: Metadata = { title: "Manbalar va hamkorlar" };
 
@@ -119,7 +120,7 @@ export default async function AdminSources({ searchParams }: PageProps<"/admin/m
 
       {/* 28.10 (4-poll): hamkor reklamalari — kanal havolasi bo'yicha voronka (havolalar: npx tsx scripts/kanal-havola.ts <nom>) */}
       <section className="space-y-2">
-        <h2 className="text-lg font-bold">📢 Kanal havolalari</h2>
+        <h2 className="text-lg font-bold"><Ico e="📢" /> Kanal havolalari</h2>
         <p className="text-sm text-mute">
           Har hamkorga alohida «so‘rovli» havola: bot so‘rovni darhol tasdiqlaydi va shaxsiy xabarda sovg‘ani yuboradi. «ochiq» — @huquq_juraev orqali to‘g‘ridan kirganlar.
         </p>
@@ -160,7 +161,7 @@ export default async function AdminSources({ searchParams }: PageProps<"/admin/m
 
       {/* 25.10 Huquq oilasi: bosqich sovg'alari — firibgarlik belgilari bilan, sovg'a faqat tasdiqdan keyin */}
       <section className="space-y-2">
-        <h2 className="text-lg font-bold">🎁 Huquq oilasi sovg‘alari</h2>
+        <h2 className="text-lg font-bold"><Ico e="🎁" /> Huquq oilasi sovg‘alari</h2>
         <p className="text-sm text-mute">
           5 faol do‘st — tasdiqlasangiz elektron kitoblar darhol yuboriladi. 10 — foydalanuvchidan manzil so‘raladi, sertifikat va bosma kitobni yuborgach «Yuborildi» ni bosing.
           Qizil belgilar: bir kunda ko‘p faollashuv, takror ismlar, faollashgach qaytmaganlar.
@@ -192,7 +193,7 @@ export default async function AdminSources({ searchParams }: PageProps<"/admin/m
                   <form action={decideMilestone}>
                     <input type="hidden" name="id" value={m.id} />
                     <input type="hidden" name="status" value="sent" />
-                    <button className="btn-ghost px-3! py-1.5! text-sm">📦 Yuborildi</button>
+                    <button className="btn-ghost px-3! py-1.5! text-sm"><Ico e="📦" /> Yuborildi</button>
                   </form>
                 ) : (
                   <span className="text-sm text-mute">{m.status === "sent" ? "✅ yuborilgan" : "✕ rad etilgan"}</span>
@@ -207,7 +208,7 @@ export default async function AdminSources({ searchParams }: PageProps<"/admin/m
       {/* 25.10: faol do'stlar bo'yicha TOP (hafta/oy) — oy oxirida TOP-3 ga sovg'a, kanal e'loni matni */}
       <section className="space-y-2">
         <div className="flex flex-wrap items-center gap-2">
-          <h2 className="text-lg font-bold">🏅 Huquq oilasi TOP — faol do‘stlar</h2>
+          <h2 className="text-lg font-bold"><Ico e="🏅" /> Huquq oilasi TOP — faol do‘stlar</h2>
           {[["7", "7 kun"], ["30", "30 kun"]].map(([v, l]) => (
             <a key={v} href={`?top=${v}${d ? `&d=${d}` : ""}`} className={`rounded-full border px-3 py-1 text-sm font-semibold ${String(topDays) === v ? "border-gold bg-gold-soft text-navy" : "border-line text-mute"}`}>{l}</a>
           ))}
@@ -229,7 +230,7 @@ export default async function AdminSources({ searchParams }: PageProps<"/admin/m
 
       {/* 09.10 (o'sish v2, poll #3): haftalik «eng ko'p taklif qilgan» — 1-o'ringa 1 oy Premium */}
       <section className="space-y-2">
-        <h2 className="text-lg font-bold">🏆 Haftaning eng ko‘p taklif qilgani (7 kun)</h2>
+        <h2 className="text-lg font-bold"><Ico e="🏆" /> Haftaning eng ko‘p taklif qilgani (7 kun)</h2>
         <p className="text-sm text-mute">Hisob — ro‘yxatdan o‘tgan do‘stlar. 1-o‘ringa 1 oy Premium (har dushanba). Kanal e’loni matni — pastda, yuborish sizdan.</p>
         <ol className="card divide-y divide-line p-0!">
           {week.map((w, i) => (
@@ -245,7 +246,7 @@ export default async function AdminSources({ searchParams }: PageProps<"/admin/m
                   <input type="hidden" name="user" value={w.user_id} />
                   <input type="hidden" name="amount" value="1" />
                   <input type="hidden" name="unit" value="oy" />
-                  <button className="btn-gold px-3! py-1.5! text-sm">🎁 1 oy Premium berish</button>
+                  <button className="btn-gold px-3! py-1.5! text-sm"><Ico e="🎁" /> 1 oy Premium berish</button>
                 </form>
               )}
             </li>

@@ -81,7 +81,20 @@ function stamp() {
   fs.writeFileSync(p, stampHtml(fs.readFileSync(p, 'utf8'), hashOf));
 }
 
-function build() {
+// 16.11 (I4): Mini App o'z JS fayllari dist da minifikatsiya qilinadi (esbuild — umumiy node_modules da, apps/web devDependency).
+// esbuild topilmasa — ogohlantirish, fayl o'zgarmaydi. CSS siqilmaydi: test.mjs m6.css token blokidagi #RRGGBB qiymatlarini o'qiydi.
+export const MINJS = ['m6.js'];
+async function minify() {
+  let esb;
+  try { esb = await import('esbuild'); } catch { console.warn('esbuild topilmadi — minifikatsiyasiz'); return; }
+  for (const f of MINJS) {
+    const p = path.join(DIST, f), src = fs.readFileSync(p, 'utf8'), out = esb.transformSync(src, { loader: 'js', minify: true, legalComments: 'none', charset: 'utf8' }).code;
+    fs.writeFileSync(p, out);
+    console.log(f + ':', Math.round(src.length / 1024), '→', Math.round(out.length / 1024), 'KB');
+  }
+}
+
+async function build() {
   fs.rmSync(DIST, { recursive: true, force: true });
   fs.cpSync(SRC, DIST, { recursive: true });
   fs.writeFileSync(path.join(DIST, 'tokens.css'), tokensOnly(fs.readFileSync(TOKENS, 'utf8')));
@@ -101,9 +114,10 @@ function build() {
     fs.writeFileSync(p, r.css);
     console.log(f + ':', r.n, 'ta zumrad/marjon rang tokenga');
   }
+  await minify();
   if (!missing.length) stamp();
   if (missing.length) throw new Error('apps/web/site da yo\'q: ' + missing.join(', ') + ' (oyin3core.js/oyin3.css — avval @doyse/web build)');
   console.log('dist:', fs.readdirSync(DIST).length, 'ta fayl/papka');
 }
 
-if (process.argv[1] === import.meta.filename) build();
+if (process.argv[1] === import.meta.filename) await build();

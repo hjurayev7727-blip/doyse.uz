@@ -1,7 +1,7 @@
 # doyse.uz prod: v6 namuna (v3+v4+v5+v6) + real.js → site/index.html, site/platforma.css, site/platforma.js. Ishga tushirish: python3 dizayn/platforma-v6/build_site.py
-import json, pathlib, re
+import hashlib, json, pathlib, re
 R = pathlib.Path(__file__).resolve().parents[2]; S = R / 'site'; Z = R / 'dizayn'; H = Z / 'platforma-v6'
-V = '285'   # kesh: fayl o'zgarsa oshir
+# 16.11 (egasi qarori 4): kesh versiyasi qo'lda emas — fayl nomida tarkib hashi (platforma.<hash>.js|css), rasmlarga ?v=<IMH>
 css = '\n'.join((S / 'oyin.css').read_text() if False else p.read_text() for p in [S / 'oyin.css', Z / 'platforma-v3/app.css', Z / 'platforma-v4/v4.css', Z / 'platforma-v5/v5.css', H / 'v6.css', H / 'oyin12.css', H / 'ustoz.css', H / 'seminar.css', H / 'admin2.css', H / 'aplusdars.css', H / 'ui.css', H / 'bosh.css', H / 'v8.css', H / 'v9.css', H / 'v10.css', H / 'v12.css', H / 'v13.css', H / 'v17.css', H / 'v18.css', H / 'v19.css', H / 'akademiya.css', R.parents[1] / 'packages/ui/tokens.css', H / 'bosh2.css', H / 'profil2.css', H / 'dars2.css', H / 'st3.css', H / 'st4.css', H / 'st5.css', H / 'st8.css', H / 'st9.css'] + [p for p in (H / f'mn{i}.css' for i in range(1, 5)) if p.exists()] + [H / 'st10.css', H / 'st11.css', H / 'ak2.css', H / 'oyin3.css', H / 'oyin4.css'] + sorted(H.glob('oyin4g_*.css')) + [H / 'shoh.css', H / 'st12.css', H / 'studiya.css', H / 'tlf.css', H / 'taqdim.css', H / 'yengil.css', H / 'talaba.css', H / 'abit.css', H / 'mobil.css', H / 'ustozk.css', H / 'ios26.css', R.parents[1] / 'packages/ui/glass.css'])   # 15.11: Liquid Glass — eng oxirgi qatlam   # 12.11: telefon maketi — oxirgi qatlam
 css = css.replace('url(IMG_HERO)', 'url(oyin/hero.webp)').replace('url(IMG_MILL)', 'url(oyin/millioner.webp)')
 css += '\n.nmb{display:none!important}\n'
@@ -32,6 +32,75 @@ FF = """@font-face{font-family:Geist;src:url(fonts/geist-latin.woff2) format("wo
 @font-face{font-family:"Instrument Serif";src:url(fonts/instrument-it-latin-ext.woff2) format("woff2");font-style:italic;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+1E00-1EFF}
 """
 css = FF + shrift(css)
+
+# 16.11 (egasi qarori 4, 2b): yig'ilgan (siqilgan) CSS ustida xavfsiz tozalash — manbalar o'zgarmaydi.
+def _top(s, i, stop):   # qo'shtirnoq va qavs ichini chetlab, stop belgilaridan birini topadi
+    q = None; par = 0
+    while i < len(s):
+        c = s[i]
+        if q:
+            if c == '\\': i += 2; continue
+            if c == q: q = None
+        elif c in '"\'': q = c
+        elif c == '(': par += 1
+        elif c == ')': par -= 1
+        elif par == 0 and c in stop: return i
+        i += 1
+    return len(s)
+def _split(s, sep):
+    out, i = [], 0
+    while True:
+        j = _top(s, i, sep); out.append(s[i:j])
+        if j >= len(s): return out
+        i = j + 1
+def css_walk(s, fn):
+    out, i = [], 0
+    while i < len(s):
+        j = _top(s, i, '{;}')
+        if j >= len(s): out.append(s[i:]); break
+        if s[j] != '{': out.append(s[i:j + 1]); i = j + 1; continue
+        k, d = j + 1, 1
+        while d and k < len(s):
+            k = _top(s, k, '{}')
+            d += 1 if s[k] == '{' else -1; k += 1
+        head, body = s[i:j], s[j + 1:k - 1]
+        if head.startswith('@'):
+            name = re.match(r'@([\w-]+)', head).group(1).lower()
+            if name == 'media' and re.search(r'prefers-color-scheme:\s*dark', head): pass   # tema majburan yorug'
+            elif name in ('media', 'supports', 'layer', 'container'):
+                inner = css_walk(body, fn)
+                if inner: out.append(head + '{' + inner + '}')
+            elif name == 'font-face' and re.search(r'font-family:\s*"?(%s)"?\s*;' % '|'.join(FONT_OFF), body): pass
+            else: out.append(head + '{' + body + '}')
+        else:
+            r = fn(head, body)
+            if r: out.append(r[0] + '{' + r[1] + '}')
+        i = k
+    return ''.join(out)
+FONT_OFF = ['Geist', 'Instrument Serif', 'Caslon', 'Manrope', 'Bricolage']   # shrift() ularni STACK ga almashtirgan — @font-face o'lik ("Geist Mono" qoladi)
+DARK = re.compile(r':not\(\[data-theme=["\']?light["\']?\]\)|\[data-theme=["\']?dark["\']?\]')
+# shisha faqat navigatsiya qatlamida: sarlavha, menyu/tab-bar, oyna, tugma; matnli karta/bo'limlardan backdrop-filter olib tashlanadi
+NAVG = re.compile(r'header|nav\b|\.tb\b|\.bt\b|\.bb14|\.sb\b|\.ov\b|\.md\b|sheet|dialog|toast|\.lg-|\.pill|\.ghost|\.bn3|\.chp|\.mm|\.kw12|\.kb12|menu|\.tbr|\.rb4|\.nv4|\.nav|button|::backdrop|\.ba12|\.x\b')
+BDF = re.compile(r'^\s*(-webkit-)?backdrop-filter\s*:')
+def css_rule(sel, body):
+    S2 = [x for x in _split(sel, ',') if not DARK.search(x)]
+    if not S2: return None
+    if 'backdrop-filter' in body and not any(NAVG.search(x) for x in S2):
+        body = ';'.join(d for d in _split(body, ';') if not BDF.match(d))
+    return ','.join(S2), body
+# matn o'lchami rem da (manbalar 16.11 da o'tkazilgan; bu — manbasi boshqa joyda bo'lgan qoldiq, masalan site/oyin.css). 12px dan kichigi 12px.
+def _rem(px):
+    s = ('%.4f' % (max(float(px), 12) / 16)).rstrip('0').rstrip('.')
+    return (s[1:] if s.startswith('0.') else s) + 'rem'
+PXV = re.compile(r'(?<![\w.-])(\d+(?:\.\d+)?)px')
+def _fs(d):
+    m = re.match(r'(\s*font-size\s*:)(.*)$', d, re.S)
+    if m: return m.group(1) + PXV.sub(lambda x: _rem(x.group(1)), m.group(2))
+    m = re.match(r'(\s*font\s*:)(.*)$', d, re.S)
+    if m: return m.group(1) + re.sub(r'(?:clamp|min|max)\([^)]*\)', lambda f: PXV.sub(lambda x: _rem(x.group(1)), f.group(0)), re.sub(r'(?<![\w./(,-])(\d+(?:\.\d+)?)px(?=\s*/|\s+\S|\s*$|!)', lambda x: _rem(x.group(1)), m.group(2), count=1), count=1)
+    return d
+def css_post(s):
+    return css_walk(s, lambda sel, body: (lambda r: r and (r[0], ';'.join(_fs(d) for d in _split(r[1], ';'))))(css_rule(sel, body)))
 (S / 'doysecha.js').write_text((H / 'doysecha.js').read_text())
 for f in ('glass.css', 'glass.js'): (S / f).write_text((R.parents[1] / 'packages/ui' / f).read_text())   # 15.11: Liquid Glass doska.html uchun ham (alohida sahifa)   # 13.11: doska (site/doska.html) ham Doysechani shu fayldan oladi
 
@@ -61,8 +130,8 @@ for a, b in [("({quiz:quiz,tasnif:tasnif,xotira:xotira})[g.type]()", "(PLAYERS[g
 TY = ['quiz', 'tasnif', 'xotira', 'juft', 'xron', 'gildirak', 'boron', 'krossvord', 'millioner', 'tergov', 'hero', 'zal']
 IMG = {n: '/oyin/' + n + '.webp' for n in TY}
 COV = {p.stem: '/oyin/m/' + p.name for p in sorted((S / 'oyin/m').glob('*.webp'))}
-pre = 'var SNAP={list:[],games:{}},OPENF=[],STATS={n:{}},IMG=%s,COV=%s;\n' % (json.dumps(IMG), json.dumps(COV))
-(S / 'platforma.css').write_text("/* doyse.uz platforma (yig'ilgan: dizayn/platforma-v6/build_site.py) */\n" + css)
+IMH = hashlib.md5(b''.join(hashlib.md5(p.read_bytes()).digest() for p in sorted((S / 'sayt').rglob('*')) if p.is_file() and p.suffix in ('.jpg', '.webp', '.mp4', '.png', '.svg'))).hexdigest()[:8]   # sayt rasmlari/videolari tarkibi
+pre = 'var SNAP={list:[],games:{}},OPENF=[],STATS={n:{}},IMG=%s,COV=%s,IMH=%s;\n' % (json.dumps(IMG), json.dumps(COV), json.dumps(IMH))
 jsall = '\n'.join(js) + '\n' + player
 for k, v in QORA.items():
     jsall = re.sub(re.escape(k), v, jsall, flags=re.I)
@@ -78,7 +147,7 @@ for a3, b3 in ATAMA:
 # 10.11 (382-qaror, 24-poll 13): «Konspekt» → «Notes». Faqat ko'rinadigan matn: oldida # / . _ yoki harf bo'lsa (yo'l, xossa, nom) tegilmaydi.
 for a3, b3 in [('Konspektlar','Notes'),('Konspekti','Notes'),('Konspekt','Notes'),('konspektlar','Notes'),('konspekti','Notes'),('konspekt','Notes')]:
     jsall = re.sub(r'(?<![#/._A-Za-z\-])' + a3 + r'(?![A-Za-z_/\-]|:\S)', b3, jsall)   # «:\S» — obyekt kaliti (konspekt:'tal') buzilmasin
-(S / 'platforma.js').write_text("/* doyse.uz platforma (yig'ilgan: dizayn/platforma-v6/build_site.py) */\n(function(){'use strict';\n" + pre + jsall + '\n})();\n')
+OUT = {'js': "/* doyse.uz platforma (yig'ilgan: dizayn/platforma-v6/build_site.py) */\n(function(){'use strict';\n" + pre + jsall + '\n})();\n', 'css': "/* doyse.uz platforma (yig'ilgan: dizayn/platforma-v6/build_site.py) */\n" + css}
 src = (H / 'shell-src.html').read_text()
 sprite = src[src.index('<svg width="0" height="0"'):src.index('</svg>\n', src.index('<svg width="0" height="0"')) + 7]
 pl = src[src.index("<!-- o'yin -->"):src.index('<canvas id="cf">')] + '<canvas id="cf"></canvas>\n<div class="toast" id="toast" role="status"></div>\n'
@@ -93,39 +162,37 @@ html = '''<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Doyse.uz — yuristlar uchun ta’lim platformasi</title>
+<title>%(title)s</title>
 <link rel="manifest" href="/doyse.webmanifest?v=1">
 <meta name="description" content="Doyse.uz — abituriyent, talaba, ustoz va ekspert yuristlar uchun yagona huquqiy ta’lim platformasi: mashqlar, kazuslar, A+ milliy sertifikat tayyorlovi, jonli seminar va amaliy kurslar.">
-<meta name="theme-color" content="#0A0A0A">
+<meta name="theme-color" content="#F6F5F2">
 <link rel="canonical" href="https://doyse.uz">
 <link rel="icon" href="/favicon.svg?v=1" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/icon-192.png?v=2">
 <link rel="preload" href="/fonts/intert-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/tema.js?v=5"></script>
-<link rel="stylesheet" href="/platforma.css?v=%s">
-<meta property="og:type" content="website"><meta property="og:url" content="https://doyse.uz"><meta property="og:title" content="Doyse.uz — abituriyent, talaba, ustoz va ekspert yuristlar uchun yagona huquqiy ta’lim platformasi">
+<link rel="stylesheet" href="/%(css)s">
+<link rel="preload" as="image" href="/sayt/hero11.webp?v=%(imh)s" type="image/webp" fetchpriority="high">
+<meta property="og:type" content="website"><meta property="og:url" content="https://doyse.uz"><meta property="og:title" content="%(title)s">
 <meta property="og:description" content="Huquq fanlari bo‘yicha o‘yinlar, darslar, A+ sertifikat tayyorlovi va jonli seminar."><meta property="og:image" content="https://doyse.uz/sayt/hero11.jpg"><meta property="og:locale" content="uz_UZ"><meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-%s
+<a class="skip11" href="#vw">Asosiy qismga o‘tish</a>
+%(sprite)s
 <div class="ap"><aside class="sb" id="sb"></aside><div class="mn">
-<header class="tb"><a class="brand mtb" href="#/" style="display:none"><svg style="width:28px;height:28px"><use href="#logo"/></svg></a><label class="gs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Mavzu, fan yoki o‘yin qidirish" autocomplete="off"><kbd>⌘K</kbd></label><div class="tbr" id="tbr"></div></header>
-<main class="vw" id="vw"><p class="sub2">Yuklanmoqda…</p></main>
+<header class="tb lg-s"><a class="brand mtb" href="#/" style="display:none"><svg style="width:28px;height:28px"><use href="#logo"/></svg></a><label class="gs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Mavzu, fan yoki o‘yin qidirish" autocomplete="off"><kbd>⌘K</kbd></label><div class="tbr" id="tbr"></div></header>
+<main class="vw" id="vw" tabindex="-1"><div class="sk11" aria-busy="true"><span class="vh11">Yuklanmoqda…</span><i class="sk11h"></i><span class="sk11g"><i></i><i></i><i></i></span></div></main>
 </div></div>
-%s
+%(nav)s
 <div class="ov" id="login"></div>
-%s
+%(pl)s
 <script src="/lib/qrcode.min.js?v=10" defer></script>
-<script src="/platforma.js?v=%s" defer></script>
+<script src="/%(js)s" defer></script>
 <script src="/himoya.js?v=2" defer></script>
 <style>@media(max-width:900px){.mtb{display:grid!important}}</style>
 </body>
 </html>
-''' % (V, sprite, nav, pl, V)
-for a3, b3 in ATAMA:
-    html = re.sub(r'(?<![A-Za-z‘’])' + a3, b3, html)
-    html = re.sub(r'(?<![A-Za-z‘’])' + 'O' + a3[1:], b3[0].upper() + b3[1:], html)
-(S / 'index.html').write_text(html)
+'''
 # 13.11 (12-poll 12-qaror): O'yinlar v3 dvigateli Mini App (talaba.html) uchun ham — bitta manba. Mini App'da --c-* tokenlar yo'q:
 # ular dvigatel ildizlariga (.o3, .o3ov, .o3play) beriladi; qorong'i — Mini App html.dk sinfi bilan (x.js, Telegram colorScheme).
 TK = (R.parents[1] / 'packages/ui/tokens.css').read_text()
@@ -135,10 +202,31 @@ tk_l = tk_d = re.search(r':root,html\[data-theme\]\{(.*?)\}', TK, re.S).group(1)
 # 16-poll (12): yengillik — yig'ilgan JS/CSS esbuild bilan siqiladi (manba fayllar o'zgarmaydi; xato bo'lsa build to'xtaydi)
 import subprocess
 ESB = next(p for p in (R / 'node_modules/.bin/esbuild', R.parents[1] / 'node_modules/.bin/esbuild') if p.exists())   # monorepo: paketlar ildizda
-for f in ['platforma.js', 'platforma.css']:
-    subprocess.run([str(ESB), str(S / f), '--minify', '--log-level=warning', '--allow-overwrite', '--outfile=' + str(S / f)] + (['--sourcemap'] if f.endswith('.js') else []), check=True)   # sourcemap: proddagi xato qatorini o'qish uchun
+MAPD = R / '.map'; MAPD.mkdir(exist_ok=True)   # 16.11: sourcemap deploydan tashqarida (admin/ustoz kodi ochiq turmasin) — proddagi xato qatorini lokal o'qish uchun
+for old in [*S.glob('platforma.*'), *MAPD.glob('platforma.*')]:
+    old.unlink()   # eski hashli nusxalar va eski nomsiz platforma.js/css/.map
+NAMES = {}
+for ext, src_ in OUT.items():
+    tmp = MAPD / ('platforma.tmp.' + ext)
+    tmp.write_text(src_)
+    subprocess.run([str(ESB), str(tmp), '--minify', '--log-level=warning', '--allow-overwrite', '--outfile=' + str(tmp)] + (['--sourcemap=external'] if ext == 'js' else []), check=True)
+    body = tmp.read_text()
+    if ext == 'css':
+        body = css_post(body)
+    h = hashlib.md5(body.encode()).hexdigest()[:10]
+    NAMES[ext] = 'platforma.%s.%s' % (h, ext)
+    (S / NAMES[ext]).write_text(body)
+    tmp.unlink()
+    if ext == 'js':
+        (MAPD / 'platforma.tmp.js.map').rename(MAPD / (NAMES[ext] + '.map'))
+TITLE = 'Huquqdan har kuni 10 savol — har birining tagida qonun moddasi — Doyse.uz'   # hero 1-namuna (st11.js HERO11); boshqa namunada JS almashtiradi
+html = html % {'title': TITLE, 'css': NAMES['css'], 'js': NAMES['js'], 'imh': IMH, 'sprite': sprite, 'nav': nav, 'pl': pl}
+for a3, b3 in ATAMA:
+    html = re.sub(r'(?<![A-Za-z‘’])' + a3, b3, html)
+    html = re.sub(r'(?<![A-Za-z‘’])' + 'O' + a3[1:], b3[0].upper() + b3[1:], html)
+(S / 'index.html').write_text(html)
 
-print('ok', len(css), sum(len(x) for x in js) + len(player), len(html))
+print('ok', NAMES, len(css), sum(len(x) for x in js) + len(player), len(html))
 
 # 14.11 (24-poll 20): statik SEO sahifalar — site/fan/** + sitemap
 subprocess.run(['node', '--import', './test/_cfstub.mjs', 'scripts/seo_sahifalar.mjs'], cwd=str(R.parent / 'api'), check=True)

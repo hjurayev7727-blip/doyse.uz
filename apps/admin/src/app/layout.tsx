@@ -9,6 +9,9 @@ import { Glass } from "./_c/Glass.tsx";
 import { Nav, type NavItem } from "./_c/Nav.tsx";
 import "./globals.css";
 import "../../../../packages/ui/glass.css";   // 15.11: nisbiy — @doyse/ui symlinki worktree da asosiy checkoutga qaraydi
+import { Svg } from "./_c/Ic.tsx";
+
+const ESKI = "Eski panel (2 hafta)";
 
 export const metadata: Metadata = { title: "DOYSE · Shtab", robots: { index: false, follow: false } };
 
@@ -32,19 +35,20 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     { g: "Yana", href: "/statistika", t: "Statistika va texnik", ic: "chart", c: "w" },
     { g: "Yana", href: "/matnlar", t: "Sozlamalar va matnlar", ic: "gear", c: "k" },
     { g: "Yana", href: "/jurnal", t: "Jurnal", ic: "list", c: "w" },
-    ...BOLIMLAR.map((b) => ({ g: "Boshqa amallar", href: `/b/${b.s}`, t: b.t, old: true })),
+    // eski umumiy formalar — yangi bo'limlar bilan 2 hafta parallel, keyin o'chiriladi (15.11 8-poll, 6-qaror; o'chirish — egasining alohida buyrug'i bilan)
+    ...BOLIMLAR.map((b) => ({ g: ESKI, href: `/b/${b.s}`, t: b.t, old: true })),
   ];
 
   return (
     <html lang="uz" data-theme="light">
       <body>
-        <Glass />
+        <Suspense fallback={null}><Glass /></Suspense>
         {admin ? (
           <div className="app">
             <Nav items={items} who={admin.email} dev={admin.dev} sinov={process.env.ADMIN_MUHIT === "sinov"} />
             <main><div className="inner">
               <form className="top" action="/odam" role="search">
-                <label className="search"><span aria-hidden="true">⌕</span><input name="q" placeholder="Ism, @username yoki Telegram ID" autoComplete="off" aria-label="Odamni qidirish" /></label>
+                <label className="search lg-s"><Svg n="search" /><input name="q" placeholder="Ism, @username yoki Telegram ID" autoComplete="off" aria-label="Odamni qidirish" /></label>
               </form>
               {children}
             </div></main>

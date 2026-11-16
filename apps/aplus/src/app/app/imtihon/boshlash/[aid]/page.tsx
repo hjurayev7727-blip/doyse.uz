@@ -9,6 +9,7 @@ import { serverNow } from "@/lib/dates";
 import { existingCourseMock } from "@/lib/mock-server";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { confirmStart } from "./actions";
+import { Ico } from "@/components/ico";
 
 export const metadata: Metadata = { title: "Testni boshlash" };
 
@@ -38,9 +39,9 @@ export default async function ConfirmStart({ params }: { params: Promise<{ aid: 
 
   return (
     <div className="mx-auto max-w-lg space-y-3">
-      <Link href="/app/dars" className="text-sm text-mute">← Dars</Link>
+      <Link href="/app/dars" className="text-sm text-mute"><Ico e="←" /> Dars</Link>
       <section className="bg-hero rounded-[22px] p-5 text-white">
-        <p className="eyebrow">★ {KIND[a.kind!] ?? "Test"} · sertifikat formati</p>
+        <p className="eyebrow"><Ico e="★" /> {KIND[a.kind!] ?? "Test"} · sertifikat formati</p>
         <h1 className="mt-2 text-xl leading-snug font-extrabold text-white">{a.title}</h1>
         <p className="mt-2 text-sm text-slate-300">45 topshiriq · 90 daqiqa · 75 ballik shkala</p>
       </section>
@@ -60,7 +61,7 @@ export default async function ConfirmStart({ params }: { params: Promise<{ aid: 
         <input type="hidden" name="id" value={a.id} />
         <button className="btn-gold w-full">Ha, tayyorman — boshlash (90 daqiqa)</button>
       </form>
-      <Link href="/app/dars" className="btn-ghost w-full">Keyinroq</Link>
+      <Link href="/app/dars" className="btn-ghost lg-b w-full">Keyinroq</Link>
     </div>
   );
 }

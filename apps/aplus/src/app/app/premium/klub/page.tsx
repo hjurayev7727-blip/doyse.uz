@@ -5,6 +5,7 @@ import { requireUser } from "@/lib/auth";
 import { fmtWhen } from "@/lib/dates";
 import { loadKlub } from "@/lib/premium-klub";
 import { Emblem } from "@/components/v7/kristall";
+import { Ico } from "@/components/ico";
 
 export const metadata: Metadata = { title: "Premium klub" };
 
@@ -22,11 +23,11 @@ export default async function PremiumKlub() {
       <div className="body enter">
         <div className="klub-h"><Emblem size="s" /><h1>Premium klub<small>Faqat Premium a’zolar uchun</small></h1></div>
         <div className="card klub-c">
-          <h5>👨‍🏫 Bu haftaning ustoz maslahati</h5>
+          <h5><Ico e="👨‍🏫" /> Bu haftaning ustoz maslahati</h5>
           <p>{klub.tip || "Yangi maslahat yakshanba kuni chiqadi."}</p>
         </div>
         <div className="card klub-c">
-          <h5>🏆 Yopiq musobaqa</h5>
+          <h5><Ico e="🏆" /> Yopiq musobaqa</h5>
           {contest ? (
             <>
               <p><b>{contest.title}</b> · {fmtWhen(contest.starts_at)}</p>
@@ -35,7 +36,7 @@ export default async function PremiumKlub() {
           ) : <p>Keyingi yopiq musobaqa e’lon qilinganda shu yerda chiqadi.</p>}
         </div>
         <Link href="/app/natijalar/haftalik" className="card klub-c block">
-          <h5>📊 Haftalik shaxsiy tahlil</h5>
+          <h5><Ico e="📊" /> Haftalik shaxsiy tahlil</h5>
           <p>Barcha zaif mavzular va 7 kunlik reja — har yakshanba 20:00.</p>
         </Link>
       </div>

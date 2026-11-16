@@ -1,4 +1,5 @@
 import "server-only";
+import { capTake, type MsgKind } from "@/lib/bot/cap";
 import { createBotApi, esc, type BotApi, type InlineButton } from "@/lib/bot/api";
 import { fakeReceiptText, openApp, referralNoticeTexts, type BotDeps, type BotStats, type PremiumInfo, type ReferralInfo, type ReferralNotice, type SampleQuestion } from "@/lib/bot/handler";
 import { formatUzs, submitManualPayment, type ManualPaymentSettings, type Plan } from "@/lib/payments";
@@ -344,7 +345,7 @@ export function botDeps(api: BotApi): BotDeps {
       const { data } = await admin.rpc("award_flagged_prize", { p_admin: a.id, p_contest: contestId, p_user: userId });
       const r = data as { ok: boolean; reason?: string } | null;
       if (!r?.ok) return r?.reason === "done" ? "Sovrin allaqachon berilgan." : "Sovrin berilmadi (g‘olib topilmadi).";
-      await notifyUser(userId, `🏆 <b>Tabriklaymiz — siz g‘olibsiz!</b>\n\n🎁 Sovrin: <b>1 oylik Premium</b> hisobingizga qo‘shildi.`, { text: "💎 Premium", path: "/app/premium" });
+      await notifyUser(userId, `🏆 <b>Tabriklaymiz — siz g‘olibsiz!</b>\n\n🎁 Sovrin: <b>1 oylik Premium</b> hisobingizga qo‘shildi.`, { text: "💎 Premium", path: "/app/premium" }, [], "pay");
       return "✅ Sovrin berildi — 1 oylik Premium, g‘olibga xabar ketdi.";
     },
     async markFakePayment(adminTelegramId, paymentId) {
@@ -354,7 +355,7 @@ export function botDeps(api: BotApi): BotDeps {
       const r = data as { ok: boolean; reason?: string; user_id?: string; fakes?: number } | null;
       if (!r?.ok) return r?.reason === "done" ? "Bu chek allaqachon soxta deb belgilangan." : "Belgilab bo‘lmadi (to‘lov topilmadi yoki tasdiqlangan).";
       await logAdmin(a.id, "payment_fake", paymentId, { via: "bot" });
-      await notifyUser(r.user_id!, fakeReceiptText(r.fakes ?? 1));
+      await notifyUser(r.user_id!, fakeReceiptText(r.fakes ?? 1), undefined, [], "pay");
       return `🚫 #${paymentId} soxta deb belgilandi (foydalanuvchida ${r.fakes} ta)${(r.fakes ?? 0) >= 2 ? " — chek orqali to‘lov bloklandi" : ""}.`;
     },
     async decidePayment(adminTelegramId, paymentId, approve) {
@@ -381,7 +382,7 @@ export function botDeps(api: BotApi): BotDeps {
         approve
           ? `✅ To‘lovingiz tasdiqlandi — <b>Premium yoqildi</b>${await untilText(pay.user_id)}. Omad!\n\n🤝 Do‘stlaringizni taklif qiling — har biri uchun bonus Premium: /dost`
           : "To‘lov cheki tasdiqlanmadi. Savol bo‘lsa — @Sulton_Jurayev",
-        { text: "💎 Premium", path: "/app/premium" },
+        { text: "💎 Premium", path: "/app/premium" }, [], "pay",
       );
       if (approve) await flushReferralNotices();
       return approve ? `✅ #${paymentId} tasdiqlandi — Premium yoqildi, foydalanuvchiga xabar ketdi.` : `❌ #${paymentId} rad etildi.`;
@@ -438,7 +439,7 @@ export async function notifyAdminsNewPayment(userId: string, via: string) {
 }
 
 /** Foydalanuvchiga bot orqali xabar (bot yoqilmagan bo‘lsa jim o‘tadi). Hech qachon xato tashlamaydi. */
-export async function notifyUser(userId: string, html: string, button?: { text: string; path: string }, extra: InlineButton[][] = []): Promise<void> {
+export async function notifyUser(userId: string, html: string, button?: { text: string; path: string }, extra: InlineButton[][] = [], kind: MsgKind = "info"): Promise<void> {
   try {
     const api = botApi();
     if (!api) return;
@@ -448,6 +449,7 @@ export async function notifyUser(userId: string, html: string, button?: { text: 
       .eq("id", userId)
       .maybeSingle<{ telegram_id: number | null; bot_enabled: boolean }>();
     if (!p?.telegram_id || !p.bot_enabled) return;
+    if (!(await capTake(Number(p.telegram_id), kind))) return;
     await api.sendMessage(
       Number(p.telegram_id),
       html,
@@ -578,7 +580,7 @@ export async function decideReport(adminId: string, reportId: number, accept: bo
         ? "🔎 Savol bo‘yicha xabaringiz tekshirildi — ekspert savolni to‘g‘ri deb topdi. E’tiboringiz uchun rahmat!"
         : r.rewarded
           ? "✅ <b>Xabaringiz tasdiqlandi!</b> Savol tuzatishga yuborildi.\n\n🎁 Rahmat sifatida hisobingizga <b>+3 kun Premium</b> qo‘shildi."
-          : "✅ Xabaringiz tasdiqlandi — savol tuzatishga yuborildi. Bu xatoni sizdan oldin boshqa foydalanuvchi ham xabar qilgan edi. Rahmat!",
+          : "✅ Xabaringiz tasdiqlandi — savol tuzatishga yuborildi. Bu xatoni sizdan oldin boshqa foydalanuvchi ham xabar qilgan edi. Rahmat!", undefined, [], "admin",
     );
   }
   return accept ? `✅ Tasdiqlandi${r.rewarded ? " (+3 kun berildi)" : ""}, savol yashirildi.` : "❌ Rad etildi.";

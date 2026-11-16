@@ -72,8 +72,10 @@ assert.ok(m6i >= 0 && m6css.slice(0, m6i).match(COL) === null, 'm6.css: token bl
 assert.deepEqual(m6css.slice(m6e).match(COL), null, 'm6.css: token blokidan tashqarida qattiq rang');
 const K = Object.fromEntries([...m6css.slice(m6i, m6e).matchAll(/--(k-[\w-]+):(#[0-9A-Fa-f]{6})/g)].map(m => [m[1], m[2]]));
 const M6P = [['k-ink', 'k-bg'], ['k-ink', 'k-card'], ['k-mute', 'k-bg'], ['k-mute', 'k-card'], ['k-mute', 'k-chip'], ['k-ink', 'k-brand'], ['k-brand-ink', 'k-brand'], ['k-brand-tx', 'k-brand-l'],
-  ['k-white', 'k-dark'], ['k-dark-tx', 'k-dark'], ['k-ok', 'k-ok-l'], ['k-no', 'k-no-l'], ['k-white', 'k-live'], ['k-white', 'k-grn-d'], ['k-white', 'k-red-d'], ['k-white', 'k-org-d'],
-  ['k-white', 'k-sky-d'], ['k-white', 'k-teal-d'], ['k-white', 'k-vio-d'], ['k-white', 'k-pink-d'], ['k-tun-tx', 'k-tun1'], ['k-paper-tx', 'k-paper'], ['k-white', 'k-ink'], ['k-ok', 'k-hukm'], ['k-gold-ink', 'k-gold2']];
+  ['k-white', 'k-dark'], ['k-dark-tx', 'k-dark'], ['k-ok', 'k-ok-l'], ['k-no', 'k-no-l'], ['k-white', 'k-live'], ['k-white', 'k-grn-d'], ['k-white', 'k-red-d'],
+  ['k-white', 'k-sky-d'], ['k-paper-tx', 'k-paper'], ['k-white', 'k-ink'], ['k-ok', 'k-hukm'], ['k-gold-ink', 'k-gold2'],
+  // 16.11: neytral palitra (tugun, hikoya, guvohnoma — oq matn to‘q fonda) va to‘lov oynasi kartalari
+  ['k-white', 'k-dark'], ['k-white', 'k-dark2'], ['k-dark-tx', 'k-dark2'], ['k-ink', 'k-brand-l'], ['k-ink', 'k-chip'], ['k-ink', 'k-h2']];
 for (const [a, b] of M6P) {
   assert.ok(K[a] && K[b], 'm6 token yo\'q: ' + a + '/' + b);
   const r = ratio(K[a], K[b]);
@@ -86,25 +88,95 @@ for (const [a, b] of M6P) {
   const c = ctx.m6cyr;
   for (const [a, b] of [['O‘zbekiston', 'Ўзбекистон'], ['shahar choy', 'шаҳар чой'], ['yo‘l', 'йўл'], ['yoshlar yangi', 'ёшлар янги'], ['ma’lumot', 'маълумот'],
     ['ega emas', 'эга эмас'], ['konstitutsiya', 'конституция'], ['ketsa', 'кетса'], ['g‘alaba', 'ғалаба'], ['SHAHAR', 'ШАҲАР'], ['JK 4-m. 2-q.', 'ЖК 4-м. 2-қ.'],
-    ['https://doyse.uz/#/live', 'https://doyse.uz/#/live'], ['DOYSE Premium', 'DOYSE Премиум'], ['poeziya', 'поэзия'], ['Yangi ko‘rinish', 'Янги кўриниш']])
+    ['https://doyse.uz/#/live', 'https://doyse.uz/#/live'], ['DOYSE Premium', 'DOYSE Премиум'], ['poeziya', 'поэзия'], ['Yangi ko‘rinish', 'Янги кўриниш'],
+    // 16.11: ts → ц istisnolari (bankdagi huquqiy atamalar) va -siz/-sin/-sa qo‘shimchalari
+    ['retsidiv', 'рецидив'], ['retsidivist', 'рецидивист'], ['protsessual', 'процессуал'], ['protsess', 'процесс'], ['sotsial', 'социал'], ['sotsiologik', 'социологик'],
+    ['litsenziya', 'лицензия'], ['genotsid', 'геноцид'], ['pretsedent', 'прецедент'], ['munitsipal', 'муниципал'], ['benefitsiar', 'бенефициар'], ['politsiya', 'полиция'],
+    ['dispozitsiya', 'диспозиция'], ['ratifikatsiya', 'ратификация'], ['kvalifikatsiya', 'квалификация'], ['ekstraditsiya', 'экстрадиция'], ['restitutsiya', 'реституция'],
+    ['institutsional', 'институционал'], ['natsionalizatsiya', 'национализация'], ['konstitutsiyaviy', 'конституциявий'], ['meditsina', 'медицина'], ['vaktsina', 'вакцина'], ['Petrajitskiy', 'Петражицкий'],
+    ['ehtiyotsizlik', 'эҳтиётсизлик'], ['harakatsizlik', 'ҳаракатсизлик'], ['ruxsatsiz', 'рухсатсиз'], ['ahamiyatsiz', 'аҳамиятсиз'], ['muddatsiz', 'муддатсиз'],
+    ['etsa', 'этса'], ['o‘tsa', 'ўтса'], ['tortsa', 'тортса'], ['ketsin', 'кетсин'], ['aytsin', 'айтсин'],
+    // rim raqamlari o‘girilmaydi; rimga o‘xshagan oddiy so‘z o‘giriladi
+    ['VI bo‘lim', 'VI бўлим'], ['XX asr', 'XX аср'], ['IV bob', 'IV боб'], ['III', 'III'], ['XII', 'XII'], ['MILLI', 'МИЛЛИ']])
     assert.equal(c(a), b, 'kirill: ' + a);
 }
-// 7. M6 tanlovi (index.html boshidagi skript): Telegram startapp deep-linklari (r_/hub_/duel_/cert_) eski oqimga tushadi
+// 7. Kirish havolalari (m6route): v6 qaysi bo‘limni ochadi; jonli seminar/duel/sertifikat — eski oqim
+{
+  const ctx = vm.createContext({ URLSearchParams });
+  vm.runInContext(fs.readFileSync(path.join(DIST, 'm6.js'), 'utf8'), ctx);
+  const r = s => JSON.parse(JSON.stringify(ctx.m6route(s)));
+  assert.deepEqual(r('?hub=daily'), { k: 'tab', tab: 0, a: 'daily' });
+  assert.deepEqual(r('?hub=dt'), { k: 'tab', tab: 0, a: 'daily' });
+  assert.deepEqual(r('?hub=contest'), { k: 'tab', tab: 2, a: '' });
+  assert.deepEqual(r('?hub=nz'), { k: 'tab', tab: 1, a: '' });
+  assert.deepEqual(r('?hub=badges'), { k: 'tab', tab: 4, a: '' });
+  for (const s of ['?room=AB12&sp=r_AB12', '?duel=D1234567&sp=duel_D1234567', '?cert=X1', '?hub=hw', '?hub=goal', '?hub=dhnc_ABC'])
+    assert.deepEqual(r(s), { k: 'old' }, s);
+  assert.deepEqual(r('?paid=V12345678&sp=paid_V12345678'), { k: 'paid', id: 'V12345678' });
+  assert.deepEqual(r('?prem=1&sp=pay'), { k: 'pay' });
+  assert.deepEqual(r('?sp=pair_abcd2345'), { k: 'sp', sp: 'pair_abcd2345' });
+  assert.deepEqual(r('?sp=j_ABCD12'), { k: 'sp', sp: 'j_ABCD12' });
+  assert.equal(ctx.m6route('?hub=daily&spd=1'), null, 'ishlangan havola qayta ishlanmasin');
+  assert.equal(ctx.m6route(''), null);
+  // to‘lov tariflari: narx serverdan; yillik tejami oylik × 12 ga nisbatan; narxsiz tarif yo‘q
+  const P = { ok: 1, plans: [{ k: 'm', price: 19000, days: 30 }, { k: 'y', price: 99000, days: 365, perMonth: 8137 }] }, T = { vip: { price: 49000, days: 30 } };
+  const L = JSON.parse(JSON.stringify(ctx.m6plans(P, T, 'free')));
+  assert.deepEqual(L.map(x => [x.k, x.price]), [['y', 99000], ['m', 19000], ['vip', 49000]]);
+  assert.equal(L[0].save, Math.round((1 - 99000 / (19000 * 12)) * 100)); assert.equal(L[0].rec, 1);
+  assert.ok(L.every(x => x.who), 'har tarifda «kim uchun» satri');
+  assert.equal(ctx.m6plans(P, T, 'vip').map(x => x.k).join(), 'vip', 'VIP ga faqat VIP');
+  assert.equal(ctx.m6plans({ plans: [{ k: 'm', price: 0 }] }, {}, 'free').length, 0, 'narxsiz tarif chiqmasin');
+  assert.equal(ctx.m6plans(null, null, 'free').length, 0);
+}
+// 8. Statik: v6 qoidalari (16.11 audit)
+{
+  const js = fs.readFileSync(path.join(HERE, 'src/m6.js'), 'utf8'), src = fs.readFileSync(path.join(HERE, 'src/index.html'), 'utf8'), m6c = fs.readFileSync(path.join(HERE, 'src/m6.css'), 'utf8');
+  assert.match(src, /return !\/\[\?&\]\(cert\|dk\|print\|eski\)=\//, 'index.html M6 regexi room/hub/duel ni eski ko‘rinishga yubormasin');
+  assert.match(src, /document\.write\(M6\?'[^']*golos-latin[^']*':'[^']*manrope-latin/, 'Manrope preload faqat eski ko‘rinishda, m6 da — o‘z shriftlari');
+  assert.match(src, /return 'net'/, 'tgBoot tarmoq xatosini ro‘yxatdan ajratadi');
+  assert.match(src, /function netGate\(\)[\s\S]{0,800}Qayta urinish/, '«Internet sekin · Qayta urinish» ekrani');
+  assert.doesNotMatch(src.slice(src.indexOf('function regStart'), src.indexOf('function regSimilar')), /requestWriteAccess/, 'yozish ruxsati ism ekranida so‘ralmasin');
+  assert.doesNotMatch(js, /'Xato: '\+/, 'xom xato kodi');
+  assert.doesNotMatch(js, /font-size:[\d.]+px/, 'm6.js: inline px shrift');
+  assert.doesNotMatch(m6c, /font-size:[\d.]+px/, 'm6.css: px shrift');
+  for (const [, v] of m6c.matchAll(/font-size:([\d.]+)rem/g)) assert.ok(+v >= 0.75, 'shrift < 12px: ' + v + 'rem');
+  assert.match(js, /'m6\.sud\.remind'/, 'Eslatma alohida amal');
+  assert.match(js, /call\('m6\.sud\.remind',\{on:/, 'Eslatma {on} bilan'); assert.match(js, /call\('m6\.sud\.join',\{on:/, 'Qatnashaman {on} bilan');
+  assert.match(js, /'m6\.tq\.done',Object\.assign\(\{fan:o\.fan,res:ans\}/, 'mavzu testi javoblari {id, a} bilan (server baholaydi)');
+  assert.match(js, /'m6\.sinov\.done',\{res:ans\}/, 'sinov javoblari {id, a} bilan');
+  assert.match(js, /\{id:q\.id,a:Z\.al\[i\]\}/);
+  assert.match(js, /'fan\.bell'/, 'Tez kunda fan qo‘ng‘iroqchasi');
+  assert.match(js, /if\(r\.sent\)\{toast\('Chaqiruv yuborildi/, 'duel.new sent:1 — xabar, sent:0 — ulashish'); assert.match(js, /friend:'/, 'friend xatosi matni');
+  assert.match(js, /hm\?!!x\.me:/, 'reytingda «Siz» — top.me');
+  assert.doesNotMatch(js, /sudrem:e=>A\.join/, 'Eslatma Qatnashaman bilan bir xil');
+  assert.doesNotMatch(js, /Millioner|Viktorina|Xotira'/, 'yolg‘on o‘yin tanlovi');
+  assert.doesNotMatch(js, /DOYSE Premium'\]|'DOYSE Premium<\/span>'\+\(why/, 'to‘lov sarlavhasi tarifga mos');
+  assert.match(js, /Pul avtomatik yechilmaydi/, 'kafolat satri');
+  assert.doesNotMatch(js, /trial/, '3 kunlik sinov tugmasi qo‘shilmaydi');
+  assert.doesNotMatch(js, /\.toLowerCase\(\)===mn/, 'reytingda «Siz» ism bo‘yicha');
+  assert.match(m6c, /#m6\{max-width:30rem;margin:0 auto\}/, 'keng oynada markazlash');
+  assert.match(js, /setAttribute\('aria-modal','true'\)/, 'over() dialog aria-modal');
+  const emo = (js.match(/\p{Extended_Pictographic}/gu) || []).length;
+  assert.ok(emo <= 60, 'm6.js da emoji juda ko‘p: ' + emo);
+  // bo‘sh/xato holatlar (main d077a06 bilan birlashtirildi): bitta xato bloki — netE + retry
+  assert.doesNotMatch(js, /errBox|data-a="rld"/, 'ikkinchi xato bloki qolmasin');
+  assert.match(js, /if\(NE\.home\)return netE\('home',NE\.home\)/, 'v33.home yiqilsa Bosh da xato + Qayta urinish');
+  assert.match(js, /const eb=NE\.home\?netE\('home',NE\.home\)/, 'Profilda ham');
+  assert.match(js, /Keyingi musobaqa hali e’lon qilinmagan/, 'Sud zali: e’lon qilinmagan holat');
+  assert.match(js, /if\(SH\.length\)h\+='<div class="h2">Tanga do‘koni/, 'bo‘sh do‘kon yashirilsin');
+  assert.match(js, /if\(!lv&&!bo\)return ''/, 'sinov natijasida bo‘sh karta yo‘q');
+}
+// 9. M6 tanlovi (index.html boshidagi skript): room/hub/duel va startapp havolalari ham m6 da (m6route o‘qiydi); faqat cert/dk/print/eski — eski oqim
 {
   const src = html.match(/<script>([^<]*window\.M6=[\s\S]*?)<\/script>/)[1];
   const m6 = (search, hash, old) => {
     const ctx = vm.createContext({ URLSearchParams, location: { search, hash }, localStorage: { getItem: () => old ? '1' : null }, document: { documentElement: {} } });
     ctx.window = ctx; vm.runInContext(src, ctx); return ctx.M6;
   };
-  const tgData = sp => '#tgWebAppData=' + encodeURIComponent('user=%7B%7D&start_param=' + sp) + '&tgWebAppVersion=8.0';
   assert.equal(m6('', '#tgWebAppData=x&tgWebAppVersion=8.0'), true, 'oddiy kirish — m6');
   assert.equal(m6('', '', true), false, 'Eski ko‘rinish tanlangan — eski oqim');
-  for (const p of ['r_ABC12', 'hub_dhnc_5', 'duel_x9', 'cert_77']) {
-    assert.equal(m6('', '#tgWebAppStartParam=' + p), false, 'hash tgWebAppStartParam ' + p + ' — eski oqim');
-    assert.equal(m6('', tgData(p)), false, 'tgWebAppData.start_param ' + p + ' — eski oqim');
-    assert.equal(m6('?tgWebAppStartParam=' + p, ''), false, 'search tgWebAppStartParam ' + p + ' — eski oqim');
-  }
-  assert.equal(m6('', '#tgWebAppStartParam=prem'), true, 'startapp=prem — m6');
-  assert.equal(m6('?room=ABC', ''), false, '?room= — eski oqim');
+  for (const p of ['r_ABC12', 'hub_dhnc_5', 'duel_x9', 'prem']) assert.equal(m6('', '#tgWebAppStartParam=' + p), true, 'startapp ' + p + ' — m6 (konvertor → m6route)');
+  for (const q of ['?room=ABC&sp=r_ABC', '?duel=D1&sp=duel_D1', '?hub=daily', '?ko=1']) assert.equal(m6(q, ''), true, q + ' — m6');
+  for (const q of ['?cert=1', '?dk=AB', '?print=1', '?room=ABC&eski=1']) assert.equal(m6(q, ''), false, q + ' — eski oqim');
 }
-console.log('✅ telegram: %d fayl, inline CSS tokenlarda, %d juft AA, m6: %d juft AA', refs.length, PAIRS.length, M6P.length);
+console.log('✅ telegram: %d fayl, inline CSS tokenlarda, %d juft AA, m6: %d juft AA, kirill/havola/tarif/statik testlari', refs.length, PAIRS.length, M6P.length);

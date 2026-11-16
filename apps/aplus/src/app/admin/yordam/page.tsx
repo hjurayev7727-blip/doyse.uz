@@ -54,11 +54,11 @@ export default async function SupportLog({ searchParams }: PageProps<"/admin/yor
             <details className="card group p-0!">
               <summary className="flex cursor-pointer list-none items-center gap-3 px-4 py-3">
                 <span className="min-w-0 flex-1">
-                  <b className="block truncate text-[15px]">{t.name}{t.username && <span className="font-normal text-mute"> @{t.username}</span>}</b>
+                  <b className="block truncate text-[.9375rem]">{t.name}{t.username && <span className="font-normal text-mute"> @{t.username}</span>}</b>
                   <small className="block truncate text-mute">{t.rows[0]?.body}</small>
                 </span>
                 <span className="shrink-0 text-right">
-                  {t.handoff && <span className="block rounded-full bg-amber-soft px-2 py-0.5 text-[11px] font-extrabold text-amber">operator</span>}
+                  {t.handoff && <span className="block rounded-full bg-amber-soft px-2 py-0.5 text-[.75rem] font-extrabold text-amber">operator</span>}
                   <time className="text-xs text-mute">{fmt(t.last)}</time>
                 </span>
               </summary>
@@ -69,7 +69,7 @@ export default async function SupportLog({ searchParams }: PageProps<"/admin/yor
                     <small className="mt-0.5 block text-mute">{fmt(r.created_at)} · {r.channel === "bot" ? "bot" : "ilova"}{r.handoff ? " · operatorga yuborildi" : ""}</small>
                   </li>
                 ))}
-                {t.userId && <li><Link href={`/admin/foydalanuvchilar/${t.userId}`} className="text-sm font-bold text-navy dark:text-gold-text">Profilni ochish →</Link></li>}
+                {t.userId && <li><Link href={`/admin/foydalanuvchilar/${t.userId}`} className="text-sm font-bold text-navy ">Profilni ochish →</Link></li>}
               </ol>
             </details>
           </li>

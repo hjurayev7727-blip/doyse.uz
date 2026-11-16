@@ -16,7 +16,7 @@ export async function openCourseDay(): Promise<{ opened: number; notified: numbe
     for (const [groupId, items] of byGroup) {
       const { data: members } = await admin.from("group_members").select("user_id").eq("group_id", groupId).returns<{ user_id: string }[]>();
       for (const m of members ?? []) {
-        await notifyUser(m.user_id, courseMorningText(items), { text: "📚 Boshlash", path: "/app" });
+        await notifyUser(m.user_id, courseMorningText(items), { text: "📚 Boshlash", path: "/app" }, [], "group");
         notified++;
       }
     }
@@ -33,7 +33,7 @@ export async function remindCoursePending(): Promise<number> {
   try {
     const { data } = await createSupabaseAdmin().rpc("course_pending");
     for (const r of (data ?? []) as { user_id: string; titles: string[] }[]) {
-      await notifyUser(r.user_id, coursePendingText(r.titles), { text: "📚 Davom etish", path: "/app" });
+      await notifyUser(r.user_id, coursePendingText(r.titles), { text: "📚 Davom etish", path: "/app" }, [], "group");
       n++;
     }
   } catch (e) {

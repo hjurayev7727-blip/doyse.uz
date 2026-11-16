@@ -119,7 +119,7 @@ function v3OfferPaint(after){let c=v3$('v3Off');const o=typeof MH!=='undefined'&
  c.innerHTML='<div class="v3Ad" style="background:linear-gradient(135deg,#E5484D,#B91C1C);margin:0 0 12px" onclick="premSheet()"><span class="ai">⏳</span><span style="flex:1;min-width:0"><b>'+(T[o.k]||'−'+pct+'% chegirma')+'</b><small>Premium <s>'+full.toLocaleString('ru').replace(/,/g,' ')+'</s> → '+String(o.price).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' so‘m</small></span><span id="v3OffT" style="font:800 15px monospace;background:rgba(0,0,0,.22);padding:6px 9px;border-radius:10px"></span></div>';
  const tick=()=>{const e=v3$('v3OffT');if(!e)return clearInterval(v3OfferPaint.t);const l=Math.max(0,o.until-Date.now());if(!l){clearInterval(v3OfferPaint.t);return v3OfferPaint(after)}const z=x=>String(x).padStart(2,'0');e.textContent=z(Math.floor(l/36e5))+':'+z(Math.floor(l%36e5/6e4))+':'+z(Math.floor(l%6e4/1e3))};
  clearInterval(v3OfferPaint.t);tick();v3OfferPaint.t=setInterval(tick,1000)}
-function v3Sheet(h){let d=v3$('v3Dim'),s=v3$('v3Sh');if(!d){d=document.createElement('div');d.id='v3Dim';d.onclick=v3Close;document.body.appendChild(d);s=document.createElement('div');s.id='v3Sh';document.body.appendChild(s)}
+function v3Sheet(h){let d=v3$('v3Dim'),s=v3$('v3Sh');if(!d){d=document.createElement('div');d.id='v3Dim';d.onclick=v3Close;document.body.appendChild(d);s=document.createElement('div');s.id='v3Sh';s.className='lg-s';document.body.appendChild(s);try{window.LG&&LG.scan(document.body)}catch(e){}}
  s.innerHTML='<div class="gr"></div>'+h;clearTimeout(s._t);s._t=setTimeout(()=>{d.classList.add('on');s.classList.add('on')},16)}
 function v3Close(){const d=v3$('v3Dim'),s=v3$('v3Sh');if(s)clearTimeout(s._t);if(d)d.classList.remove('on');if(s)s.classList.remove('on')}
 async function v3Fans(){vib(10);v3Sheet('<div class="dim" style="text-align:center;padding:20px">Yuklanmoqda…</div>');await v3Load(1);const L=V3.L;
@@ -151,7 +151,7 @@ async function v3Switch(fid){v3Close();if(fid===v3Cur())return v3Toast('Siz alla
   const f=v3Def(fid),gr=fid==='jh'?(jg||'103'):(f.gr||Object.keys(V3G).find(k=>V3G[k]===fid));
   if(!tok)return v3Toast('Panel sessiyasi tugagan — paneldan qayta kiring.');v3CurtainOn(fid);
   let r;try{r=await api({a:'ko.start',tok,gr,tier:KO.tier},10000,0,true)}catch(e){}
-  if(!r||!r.ok){v3CurtainOff();return v3Toast('Xato: '+((r&&r.err)||'aloqa'))}
+  if(!r||!r.ok){v3CurtainOff();return v3Toast(r?'Nimadir ishlamadi — qayta urinib ko‘ring.':'Internet sekin — qayta urinib ko‘ring.')}
   try{sessionStorage.setItem('dyKo',JSON.stringify({stok:r.stok,gr:r.gr,tier:r.tier,exp:r.exp,back:KO.back||'panel'}));Object.keys(localStorage).filter(k=>k.startsWith('dyko_')).forEach(k=>localStorage.removeItem(k));sessionStorage.setItem('v3cur',fid)}catch(e){}
   return setTimeout(()=>location.reload(),380)}
  const e=((V3.L&&V3.L.my)||[]).find(x=>x.fan===fid);if(!e)return v3Intro(fid);

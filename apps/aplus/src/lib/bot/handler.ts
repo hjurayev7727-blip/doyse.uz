@@ -1,4 +1,5 @@
 // Bot yangilanishlarini (webhook) qayta ishlash. Baza va Bot API tashqaridan beriladi — test qilish oson.
+import { FREE_DAILY_LIMIT } from "@/lib/practice";
 import { esc, type BotApi, type InlineButton } from "@/lib/bot/api";
 import type { CardInfo } from "@/lib/contest-card";
 import { contestResult, referralResult, SHARE_CARDS, shareCardResult } from "@/lib/share-cards";
@@ -206,7 +207,6 @@ export const KITOB: Record<string, { title: string; pdf: string }> = {
   kitob_qt: { title: "Qonunchilik to‘plami", pdf: `${BOOK_PDF}/Qonunchilik-toplami-bepul-bob.pdf` },
   kitob_dha: { title: "Davlat va huquq asoslari", pdf: `${BOOK_PDF}/DHA-qollanma-bepul-bob.pdf` },
 };
-const BOOK_ORDER = "https://t.me/aplushuquq_bot?start=kitob_buyurtma";
 
 /** Kitobga buyurtma (23.10): narxlar + kitob tanlash; keyin variant (kv:) → Payme yoki Premium'ga bepul PDF */
 const BOOK_PICK: InlineButton[][] = [
@@ -254,7 +254,7 @@ async function bookCallback(q: NonNullable<Update["callback_query"]>, d: BotDeps
 }
 
 export const HELP = [
-  "<b>A+ Huquq</b> — huquqdan milliy sertifikatga tayyorgarlik.",
+  "<b>DOYSE · A+</b> — huquqdan milliy sertifikatga tayyorgarlik.",
   "",
   "/kunlik — bugungi 10 ta savol",
   "/premium — Premium olish (Payme orqali bir daqiqada yoki karta + chek)",
@@ -296,7 +296,7 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 export const LOGIN_ASK = [
   "🔐 <b>Saytga kirish</b>",
   "",
-  "A+ Huquq saytiga shu Telegram hisobi bilan kirishni tasdiqlaysizmi?",
+  "DOYSE · A+ saytiga shu Telegram hisobi bilan kirishni tasdiqlaysizmi?",
   "",
   "⚠️ Agar hozir saytda o‘zingiz «Telegram orqali kirish» tugmasini bosmagan bo‘lsangiz — tasdiqlamang.",
 ].join("\n");
@@ -348,6 +348,11 @@ async function handleCallback(q: NonNullable<Update["callback_query"]>, d: BotDe
   const answer = (text: string) => d.api.call("answerCallbackQuery", { callback_query_id: q.id, text });
   const edit = async (html: string, kb?: InlineButton[][]) => {
     if (!q.message) return;
+    // matnsiz xabar (kitob bobi PDF'i ostidagi «Kitobga buyurtma») tahrirlanmaydi — yangi xabar
+    if ("document" in q.message) {
+      await d.api.sendMessage(q.message.chat.id, html, kb ? { reply_markup: { inline_keyboard: kb } } : undefined).catch(() => {});
+      return;
+    }
     try {
       await d.api.call("editMessageText", { chat_id: q.message.chat.id, message_id: q.message.message_id, text: html, parse_mode: "HTML", ...(kb ? { reply_markup: { inline_keyboard: kb } } : {}) });
     } catch {
@@ -733,7 +738,7 @@ export async function handleUpdate(u: Update, d: BotDeps): Promise<void> {
     await d.api.call("sendDocument", {
       chat_id: chat, document: book.pdf, parse_mode: "HTML",
       caption: `🎁 <b>${book.title}</b>: bepul bob.\n\nTo‘liq kitobga buyurtma bering yoki A+ Premium oling: Premium obunachilariga elektron variant bepul.`,
-      reply_markup: { inline_keyboard: [[{ text: "🛒 Kitobga buyurtma", url: BOOK_ORDER }], ...openApp(d.siteUrl, "💎 A+ Premium", "/app/premium")] },
+      reply_markup: { inline_keyboard: [[{ text: "🛒 Kitobga buyurtma", callback_data: "kb:menu" }], ...openApp(d.siteUrl, "💎 A+ Premium", "/app/premium")] },
     });
     return;
   }
@@ -800,7 +805,7 @@ export async function handleUpdate(u: Update, d: BotDeps): Promise<void> {
     if (await d.trialUsed(tgId)) {
       await d.api.sendMessage(
         chat,
-        `Assalomu alaykum, ${esc(m.from.first_name ?? "do‘st")}! 👋\n\nSiz 3 kunlik bepul sinovdan allaqachon foydalangansiz. Kunlik test va kuniga 10 ta mashq savoli bepul ochiq — to‘liq tayyorgarlik uchun Premium oling.`,
+        `Assalomu alaykum, ${esc(m.from.first_name ?? "do‘st")}! 👋\n\nSiz 3 kunlik bepul sinovdan allaqachon foydalangansiz. Kunlik test va kuniga ${FREE_DAILY_LIMIT} ta mashq savoli bepul ochiq — to‘liq tayyorgarlik uchun Premium oling.`,
         { reply_markup: { inline_keyboard: [[{ text: "💎 Premium olish", callback_data: "pm:" }], ...openApp(d.siteUrl, "📚 Platformani ochish")] } },
       );
       return;
@@ -835,19 +840,15 @@ export async function handleUpdate(u: Update, d: BotDeps): Promise<void> {
           `${hello}\n\nHisobingiz bog‘landi ✓ Kunlik test (08:00) va streak eslatmalari (20:00) shu yerga keladi.\n\nBugun nimadan boshlaymiz? Barcha buyruqlar — /yordam`,
           {
             reply_markup: {
-              inline_keyboard: [
-                ...openApp(d.siteUrl, "📝 Kunlik test (10 savol)", "/api/kunlik"),
-                ...openApp(d.siteUrl, "📚 Platformani ochish"),
-                [{ text: "💎 Premium olish", callback_data: "pm:" }],
-                [{ text: "🤝 Do‘stlarni taklif qilish", callback_data: "dost:" }],
-              ],
+              // bitta asosiy tugma (16.11 audit): Premium va do'st taklifi — /premium, /dost buyruqlari va ilova ichida
+              inline_keyboard: openApp(d.siteUrl, "📚 Platformani ochish"),
             },
           },
         );
       } else {
         await d.api.sendMessage(
           chat,
-          `${hello}\n\n<b>A+ Huquq</b> — huquqdan milliy sertifikatga tayyorgarlik: 3 500+ savol, sinov imtihoni, izoh va qonun moddalari.\n\nBoshlash uchun pastdagi tugmani bosing — Telegram orqali bir bosishda kirasiz.`,
+          `${hello}\n\n<b>DOYSE · A+</b> — huquqdan milliy sertifikatga tayyorgarlik: 3 500+ savol, sinov imtihoni, izoh va qonun moddalari.\n\nBoshlash uchun pastdagi tugmani bosing — Telegram orqali bir bosishda kirasiz.`,
           { reply_markup: { inline_keyboard: openApp(d.siteUrl, "🚀 Boshlash") } },
         );
         await sendSampleQuiz(chat, d);
@@ -903,7 +904,7 @@ export async function handleUpdate(u: Update, d: BotDeps): Promise<void> {
       }
       const info = await d.referralInfo(tgId);
       if (!info.linked) return;
-      await d.api.sendMessage(chat, `✅ <b>Siz endi A+ Huquq elchisisiz!</b>\n\n${referralText(info, d.botUsername)}`, {
+      await d.api.sendMessage(chat, `✅ <b>Siz endi DOYSE · A+ elchisisiz!</b>\n\n${referralText(info, d.botUsername)}`, {
         reply_markup: { inline_keyboard: referralButtons(info, d.botUsername) },
       });
       return;

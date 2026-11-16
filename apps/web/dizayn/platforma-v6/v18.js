@@ -20,6 +20,8 @@ function say18(text,mood){return `<div class="say18">${XD(mood||'salom',72)}<p>$
 function fanTopics(id){return TP.filter(t=>t.fan===id)}
 function topicDone(t){const p=tpProg(t);return p[1]&&p[0]>=p[1]}
 function fanProg(id){const L=fanTopics(id);return [L.filter(topicDone).length,L.length]}
+// 16.11 audit: fan progressining yagona formulasi — fan mavzularidagi bajarilgan mashqlar ulushi (MYRES). Bosh, Fanlar, Talaba, Profil shuni o'qiydi.
+function fanPct(id){let d=0,n=0;for(const t of fanTopics(id)){const p=tpProg(t);d+=p[0];n+=p[1]}return n?Math.round(d/n*100):0}
 /* ---------- Doyselar: ixcham o'quv yo'li (vertikal) ---------- */
 function pathRow(t,i,cur){const p=tpProg(t),done=topicDone(t),pc=p[1]?Math.round(p[0]/p[1]*100):0;
  return `<a class="pr18${done?' done':''}${cur?' cur':''}" href="#/darslar/m/${t.k}" style="--p:${pc}"><span class="pn18">${done?'✓':i+1}</span><span class="pt18"><b>${esc(t.title)}</b><small>${done?'Yakunlangan':cur?'Navbatdagi doyse':pc?pc+'% bajarilgan':(t.games.length+' ta mashq')}</small></span>${cur?'<span class="go18">Boshlash</span>':''}</a>`}

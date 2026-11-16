@@ -25,7 +25,7 @@ export async function limitOffer(userId: string, usedToday: number): Promise<voi
     : `💎 ${esc(pl.title.split(" (")[0])} — <b>${sum(Math.round((pl.price_uzs * 0.8) / 1000) * 1000)} so‘m</b> (<s>${sum(pl.price_uzs)}</s>)`).join("\n");
   const name = esc(p.full_name.split(" ")[0] || "do‘st");
   await notifyUser(userId,
-    `📚 ${name}, bugun <b>${usedToday} ta savol</b> yechdingiz — zo‘r sur’at!\nBepul limit tugadi. Imtihonga tayyorlanayotganlar kuniga 40–60 savol yechadi.\n\n` +
+    `📚 ${name}, bugun <b>${usedToday} ta savol</b> yechdingiz — zo‘r sur’at!\nBugungi bepul savollar tugadi — ertaga yana ochiladi.\n\n` +
     (hasDiscount ? `Premium bilan to‘xtamasdan davom eting:\n${lines}` : `🎁 Faqat siz uchun, 24 soat — <b>−20%</b>:\n${lines}\n\nMuddat o‘tgach narx odatiy holiga qaytadi.`),
     { text: "💎 Premium", path: "/app/premium" });
 }

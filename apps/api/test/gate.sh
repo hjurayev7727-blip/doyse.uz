@@ -3,7 +3,8 @@
 # 1) serversiz testlar (Payme routeri, ustoz ulushi, Swiss hisobi)
 # 2) sayt e2e (kirish, rollar, admin faqat SAYT_ADMINS, to'lov yo'llari) — o'z workeri (8847 yoki keyingi bo'sh port) va ALOHIDA bazasi
 #    (.wrangler/gate): ishlab turgan lokal worker bazasiga tegmaydi, SQLITE_BUSY bo'lmaydi.
-# Sanaga bog'liq yiqilayotgan to'plamlar (premium, v21, grow, v22) hozircha kirmaydi — tuzatilgach GATE_EXTRA ga qo'shiladi.
+# 16.11: sanaga bog'liq e2e to'plamlarning (premium, v21, grow, v22) to'lov qismi — test/pay.unit.mjs (soxta vaqt, serversiz) darvozada.
+#        E2e fayllarning o'zi (bot, panel, grow xabarlari) hamon darvozadan tashqarida.
 cd "$(dirname "$0")/.."
 export PATH="$HOME/.local/node/bin:$PWD/node_modules/.bin:$PATH"
 bad=0
@@ -14,6 +15,8 @@ run kb.unit.mjs node --import ./test/_cfstub.mjs test/kb.unit.mjs
 run dars.unit.mjs node --import ./test/_cfstub.mjs test/dars.unit.mjs   # 14.11: Ustoz studiyasi — ssenariy tozalash, sinf xonasi, signallar
 run taqdim.unit.mjs node --import ./test/_cfstub.mjs test/taqdim.unit.mjs   # 15.11: interaktiv taqdimot va yangi javob turlari
 run yengil.unit.mjs node --import ./test/_cfstub.mjs test/yengil.unit.mjs   # 15.11: yengilliklar va video savollar
+run pay.unit.mjs node --import ./test/_cfstub.mjs test/pay.unit.mjs   # 16.11 audit: to'lov — Payme/Click/Stars/qo'lda, atomarlik, grace, taklif, VIP
+run audit.unit.mjs node --import ./test/_cfstub.mjs test/audit.unit.mjs   # 16.11 audit: safeEq, kvUpdate poygasi, kv muddatlari, sessiya xeshi, snapshot
 run apbridge.unit.mjs node --import ./test/_cfstub.mjs test/apbridge.unit.mjs   # 16.11: A+ → DOYSE hamyon ko'prigi
 run dosye.unit.mjs node --import ./test/_cfstub.mjs test/dosye.unit.mjs   # 14.11: Talaba dosye stoli — o'z qatori, shohsupa, bosqich ko'rinishi
 run javob.unit.mjs node --import ./test/_cfstub.mjs test/javob.unit.mjs   # 14.11: to'g'ri javob bitta o'ringa yopishmasin
@@ -21,6 +24,9 @@ run google.unit.mjs node --import ./test/_cfstub.mjs test/google.unit.mjs   # 14
 run i18n_admin.unit.mjs node --import ./test/_cfstub.mjs test/i18n_admin.unit.mjs   # 15.11: bot matnlari tahriri — zaxira, validatsiya, kesh
 run admingw.unit.mjs node --import ./test/_cfstub.mjs test/admingw.unit.mjs   # 15.11: admin.doyse.uz — Access JWT, SAYT_ADMINS, jurnal
 run store.unit.mjs node --import ./test/_cfstub.mjs test/store.unit.mjs   # 15.11: kv load — 100 parametr cheklovi
+run xabarcap.unit.mjs node --import ./test/_cfstub.mjs test/xabarcap.unit.mjs   # 16.11: bot xabarlari me'yori (kuniga 3, 22:00–08:00 jim)
+run bot16.unit.mjs node --import ./test/_cfstub.mjs test/bot16.unit.mjs   # 16.11: server-B bot o'zgarishlari
+run duel.unit.mjs node --import ./test/_cfstub.mjs test/duel.unit.mjs   # 16.11: duel.new {to} — do'stga chaqiruv, top «me»
 run mini6.unit.mjs node --import ./test/_cfstub.mjs test/mini6.unit.mjs   # 16.11: Mini App v6 — tarif chegarasi, bepul kunlik limit, tq.done tekshiruvi, jokerlar, VIP
 # 13.11: qator oxiridagi «+» izoh ichida qolsa, keyingi qator chaqiruvga aylanadi (Ustoz sahifasi shunday yiqilgan)
 run "izohdagi +" sh -c '! grep -nE "[[:space:]]//[^\"]*[+][[:space:]]*$" ../web/dizayn/platforma-v6/*.js'
@@ -46,7 +52,7 @@ if up http://127.0.0.1:$GP/; then
   if [ -z "$DB" ]; then bad=1; echo "== sayt e2e: YIQILDI (lokal baza topilmadi)"; else
     if ! sqlite3 "$DB" "select 1 from kv limit 1" > /dev/null 2>&1; then
       sqlite3 "$DB" < schema.sql
-      for m in migrate_v9.sql migrate_v10.sql migrate_v10b.sql migrate_v11.sql migrate_v12.sql migrate_v13.sql migrate_v20.sql migrate_v31.sql migrate_v34_tgmsg.sql; do sqlite3 "$DB" < "$m" 2>/dev/null; done
+      for m in migrate_v9.sql migrate_v10.sql migrate_v10b.sql migrate_v11.sql migrate_v12.sql migrate_v13.sql migrate_v20.sql migrate_v31.sql migrate_v34_tgmsg.sql migrate_v35_audit.sql; do sqlite3 "$DB" < "$m" 2>/dev/null; done
     fi
     DB="$DB" W=http://127.0.0.1:$GP run "sayt e2e" sh test/sayt_e2e.sh
   fi

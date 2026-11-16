@@ -115,6 +115,8 @@ function standings(code, c, gn, rows) {
   return L.sort((a, b) => b.s - a.s || a.ms - b.ms);
 }
 async function clsLoad(S, code) { const c = await S.get('dhc_' + code); return c && c.games ? c : null; }
+// 16.11: Sinf Blitsini faqat uni ochgan ustoz (yoki admin) boshqaradi va ko'radi
+const notMine = (b, c) => !!(b._au && !b._au.admin && c.t !== (b._au.t || ''));
 
 function clsIds(code, used, ts) {   // yangi raund: tanlangan mavzulardan; oldingi raund savollari iloji boricha takrorlanmaydi
   const r = rng('dc' + code + now() + used.size), all = D.Q.filter(q => ts.includes(q.t)), fresh = all.filter(q => !used.has(q.id));
@@ -192,6 +194,7 @@ export const ADMIN_DHN = {
   // Ustoz boshqaruvi: start (kutish zalidan) · pause · resume · skip (keyingi bosqich) · newgame (shu QR bilan yangi 10 savol) · end
   async 'dhn.cls.go'(S, b) {
     const code = clsCode(b.code), c = await clsLoad(S, code); if (!c) return { err: 'cls' };
+    if (notMine(b, c)) return { err: 'role' };
     const t = now(), act = String(b.act || ''); let g = clsGame(c);
     if (act === 'start' && g.qi < 0) { g.qi = 0; g.qts = t + PRE_MS; g.rts = 0; }
     else if (act === 'pause' && !g.pz && g.qi >= 0 && !g.end) g.pz = t;
@@ -209,6 +212,7 @@ export const ADMIN_DHN = {
   async 'dhn.cls.res'(S, b) {
     await dhnAutoSetup(S);
     const code = clsCode(b.code), c = await clsLoad(S, code); if (!c) return { err: 'cls' };
+    if (notMine(b, c)) return { err: 'role' };
     const t = now(), gn = c.g, g = clsGame(c), rows = await clsRows(S, code), act = rows.filter(x => x.g && x.g[gn]);
     const allIn = act.length > 0 && g.qi >= 0 && act.every(x => x.g[gn].a[g.qi] != null);
     let ch = adv(g, t, allIn ? g.qi : -1), ph = phase(g, t);
@@ -267,9 +271,11 @@ export const ADMIN_DHN = {
   },
   // b.fan (yoki b.gr) — qaysi fan (standart DHN)
   async 'dhn.topics.get'(S, b = {}) { const A = arenaOfFan(b.fan) || arenaOfGr(b.gr) || D; return { ok: 1, fan: A.id, open: await openTopics(S, A), all: A.TOPICS.map(t => ({ t, n: A.T[t] })) }; },
-  async 'dhn.topics.set'(S, b) { const A = arenaOfFan(b.fan) || arenaOfGr(b.gr) || D, v = cleanTs(b.ts, A); if (!v.length) return { err: 'ts' }; await S.set(A.openKey, v); return { ok: 1, fan: A.id, open: v }; },
+  async 'dhn.topics.set'(S, b) { if (b._au && !b._au.admin) return { err: 'role' };   // 16.11: fanning umumiy kaliti — hamma guruhga ta'sir qiladi, faqat admin
+    const A = arenaOfFan(b.fan) || arenaOfGr(b.gr) || D, v = cleanTs(b.ts, A); if (!v.length) return { err: 'ts' }; await S.set(A.openKey, v); return { ok: 1, fan: A.id, open: v }; },
   async 'dhn.cls.end'(S, b) {
     const code = clsCode(b.code), c = await clsLoad(S, code); if (!c) return { err: 'cls' };
+    if (notMine(b, c)) return { err: 'role' };
     c.open = 0; await S.set('dhc_' + code, c); return { ok: 1 };
   },
   // Bir martalik sozlash (faqat admin): «DHN» guruhi (1 jamoa) + bugun Sinf Blitsi orqali JH guruhlariga yozilganlarni DHN ga ko'chirish

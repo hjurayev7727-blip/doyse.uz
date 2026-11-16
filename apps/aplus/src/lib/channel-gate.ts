@@ -1,5 +1,5 @@
 import "server-only";
-// v7 (14.10, 5-poll): @huquq_juraev kanaliga a'zolik — DOYSE kabi mashqda 3-savoldan keyin darvoza, Bosh/A+/natija/onboarding kartalari.
+// v7 (14.10, 5-poll): @huquq_juraev kanaliga a'zolik — mashq tugagach darvoza (16.11, 2c: 3-savolda emas), Bosh/A+/natija/onboarding kartalari.
 // Bot kanalda admin → getChatMember. Natija profilda 6 soat keshlanadi; chiqib ketsa darvoza qayta yoqiladi.
 // Birinchi tasdiqlangan a'zolikda +3 kun Premium (bir marta). Premium a'zoga darvoza yo'q.
 import { botApi } from "@/lib/bot/server";

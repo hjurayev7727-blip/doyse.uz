@@ -35,9 +35,9 @@ export function DiscountCountdown({ code, pct, scope, until, href, cta = "Chegir
   const cells: [number, string][] = [[left.h, "soat"], [left.m, "daqiqa"], [left.s, "soniya"]];
   return (
     <section className="bg-royal relative overflow-hidden rounded-[22px] border border-gold/50 p-5 text-white shadow-[0_18px_40px_-24px_rgba(23,22,20,.9)]">
-      <p className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[.14em] text-gold-2">
+      <p className="flex flex-wrap items-center gap-2 text-[.75rem] font-bold uppercase tracking-[.14em] text-gold-2">
         <TicketPercent size={14} aria-hidden /> {discountLabel(code)}
-        <span data-no-translit className="rounded-md bg-white/10 px-1.5 py-0.5 font-mono text-[10.5px] tracking-wider text-white/80">{code}</span>
+        <span data-no-translit className="rounded-md bg-white/10 px-1.5 py-0.5 font-mono text-[.75rem] tracking-wider text-white/80">{code}</span>
       </p>
       <p className="mt-2 text-xl font-extrabold leading-snug">−{pct}% — faqat siz uchun</p>
       <p className="mt-0.5 text-sm text-slate-300">{where} avtomatik qo‘llanadi. Muddat tugagach narx odatiy holiga qaytadi.</p>
@@ -49,7 +49,7 @@ export function DiscountCountdown({ code, pct, scope, until, href, cta = "Chegir
               <span suppressHydrationWarning className="min-w-[2.8rem] rounded-xl bg-white/10 px-1.5 py-1.5 text-center font-display text-2xl font-bold leading-none tabular-nums ring-1 ring-gold/30">
                 {pad(v)}
               </span>
-              <span className="mt-1 text-[10px] font-semibold uppercase tracking-wide text-white/60">{label}</span>
+              <span className="mt-1 text-[.75rem] font-semibold uppercase tracking-wide text-white/60">{label}</span>
             </span>
           </div>
         ))}

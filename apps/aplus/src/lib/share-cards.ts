@@ -20,7 +20,7 @@ export const SHARE_CARDS = [
 export const REFERRAL_CARD = {
   id: "dost",
   title: "🎟 Do‘stga −30% sovg‘a",
-  caption: "Senga A+ Huquq’da <b>Premium’ga −30% chegirma</b> sovg‘a qilaman 🎟\n\nHuquqdan milliy sertifikatga tayyorgarlik: bepul sinov imtihoni, har kuni savollar, har javobga qonun moddasi ⚖️\n\nSovg‘ani shu yerdan ol 👇",
+  caption: "Senga DOYSE · A+ platformasida <b>Premium’ga −30% chegirma</b> sovg‘a qilaman 🎟\n\nHuquqdan milliy sertifikatga tayyorgarlik: bepul sinov imtihoni, har kuni savollar, har javobga qonun moddasi ⚖️\n\nSovg‘ani shu yerdan ol 👇",
   button: "🎁 Sovg‘ani olish",
 } as const;
 

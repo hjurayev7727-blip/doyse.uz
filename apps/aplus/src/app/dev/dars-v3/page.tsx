@@ -123,7 +123,7 @@ function Reyting() {
         <p className="flex items-center gap-2 font-bold"><Users size={17} className="text-cyan" aria-hidden /> Jamoalar musobaqasi</p>
         {[{ n: "Lochin", p: 86 }, { n: "Burgut (siz)", p: 79, me: true }, { n: "Qoplon", p: 64 }, { n: "Sher", p: 58 }].map((t) => (
           <div key={t.n} className="space-y-1">
-            <p className={`flex justify-between text-sm ${t.me ? "font-bold text-navy dark:text-gold-text" : ""}`}><span>{t.n}</span><b>{t.p}%</b></p>
+            <p className={`flex justify-between text-sm ${t.me ? "font-bold text-navy " : ""}`}><span>{t.n}</span><b>{t.p}%</b></p>
             <div className="h-2 overflow-hidden rounded-full bg-line"><div className="h-full rounded-full bg-gold-grad" style={{ width: `${t.p}%` }} /></div>
           </div>
         ))}

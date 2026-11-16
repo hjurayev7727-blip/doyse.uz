@@ -9,7 +9,7 @@ export type Badges = Partial<Record<AdminTab["key"], number>>;
 
 function Count({ n, className = "" }: { n?: number; className?: string }) {
   if (!n) return null;
-  return <span className={`grid min-w-[18px] place-items-center rounded-full bg-no px-1 text-[10.5px] font-extrabold leading-[18px] text-white ${className}`}>{n > 99 ? "99+" : n}</span>;
+  return <span className={`grid min-w-[18px] place-items-center rounded-full bg-no px-1 text-[.75rem] font-extrabold leading-[18px] text-white ${className}`}>{n > 99 ? "99+" : n}</span>;
 }
 
 /** Telefon: pastki shisha tab-bar (ilova uslubida), kutilayotganlar — qizil nishon */
@@ -18,7 +18,7 @@ export function AdminBottomNav({ tabs, badges = {}, activePath }: { tabs: AdminT
   const active = tabOf(activePath ?? current);
   return (
     <nav aria-label="Admin bo'limlari"
-      className="fixed inset-x-0 bottom-0 z-20 border-t border-white/60 bg-card/80 pb-[env(safe-area-inset-bottom)] shadow-[0_-8px_24px_-16px_rgba(23,22,20,.35)] backdrop-blur-xl backdrop-saturate-150 lg:hidden dark:border-white/10">
+      className="fixed inset-x-0 bottom-0 z-20 border-t border-white/60 bg-card/80 pb-[env(safe-area-inset-bottom)] shadow-[0_-8px_24px_-16px_rgba(23,22,20,.35)] backdrop-blur-xl backdrop-saturate-150 lg:hidden ">
       <ul className="grid" style={{ gridTemplateColumns: `repeat(${tabs.length}, minmax(0, 1fr))` }}>
         {tabs.map((t) => {
           const on = active === t.key;
@@ -26,7 +26,7 @@ export function AdminBottomNav({ tabs, badges = {}, activePath }: { tabs: AdminT
           return (
             <li key={t.key}>
               <Link href={t.href} aria-current={on ? "page" : undefined}
-                className={`relative flex flex-col items-center gap-1 py-2.5 text-[11px] transition ${on ? "font-bold text-navy dark:text-ink" : "font-medium text-mute"}`}>
+                className={`relative flex flex-col items-center gap-1 py-2.5 text-[.75rem] transition ${on ? "font-bold text-navy " : "font-medium text-mute"}`}>
                 <span className="relative">
                   <Icon size={22} strokeWidth={on ? 2.1 : 1.7} className={on ? "text-gold-text" : ""} aria-hidden />
                   <Count n={badges[t.key]} className="absolute -top-1.5 -right-3" />
@@ -60,7 +60,7 @@ export function AdminSideNav({ tabs, badges = {}, linkBadges = {}, activePath }:
         }
         return (
           <div key={t.key}>
-            <p className="mb-1 flex items-center gap-2 px-3 text-[11px] font-semibold uppercase tracking-[.14em] text-slate-400"><Icon size={13} aria-hidden />{t.label}</p>
+            <p className="mb-1 flex items-center gap-2 px-3 text-[.75rem] font-semibold uppercase tracking-[.14em] text-slate-400"><Icon size={13} aria-hidden />{t.label}</p>
             {t.links.map((l) => (
               <Link key={l.href + t.key} href={l.href} className={item(path === l.href || (l.href !== "/admin" && path.startsWith(`${l.href}/`)))}>
                 {l.label}<Count n={l.badge ? linkBadges[l.badge] : undefined} />

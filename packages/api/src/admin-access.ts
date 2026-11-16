@@ -7,12 +7,17 @@ const b64u = (s: string) => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_
 const json64 = (s: string) => JSON.parse(new TextDecoder().decode(b64u(s)));
 export const adminIds = (s?: string) => new Set(String(s || "").split(/[\s,]+/).filter(Boolean).map(Number).filter((n) => Number.isSafeInteger(n) && n > 0));
 
-let JW: { team: string; keys: Jwk[]; exp: number } | null = null;   // izolyat xotirasida 1 soat
-export async function accessKeys(team: string): Promise<Jwk[]> {
-  if (JW?.team === team && JW.exp > Date.now()) return JW.keys;
+let JW: { team: string; keys: Jwk[]; at: number } | null = null;   // izolyat xotirasida 1 soat
+const kidOf = (tok?: string | null) => { try { return json64(String(tok || "").split(".")[0]!).kid as string | undefined; } catch { return undefined; } };
+// tok berilsa va uning kid'i keshda bo'lmasa (Access kalitni almashtirgan) — kesh qayta yuklanadi; begona kid bilan sertifikat so'rovini to'ldirib yubormaslik uchun ko'pi bilan daqiqada bir marta
+export async function accessKeys(team: string, tok?: string | null): Promise<Jwk[]> {
+  const now = Date.now(), kid = tok ? kidOf(tok) : undefined;
+  const fresh = JW?.team === team && now - JW.at < 3600e3;
+  const unknown = fresh && kid !== undefined && !JW!.keys.some((k) => k.kid === kid) && now - JW!.at > 60e3;
+  if (fresh && !unknown) return JW!.keys;
   const r = await fetch(`https://${team}/cdn-cgi/access/certs`);
   if (!r.ok) throw new Error("access_certs");
-  JW = { team, keys: ((await r.json()) as { keys?: Jwk[] }).keys || [], exp: Date.now() + 3600e3 };
+  JW = { team, keys: ((await r.json()) as { keys?: Jwk[] }).keys || [], at: now };
   return JW.keys;
 }
 
@@ -43,6 +48,6 @@ export function adminOf(env: AccessEnv, email?: string | null): { email: string;
 
 // So'rovdagi Access JWT dan admin (kalitlar Access'dan, testda tashqaridan)
 export async function accessAdmin(jwt: string | null | undefined, env: AccessEnv, keys?: Jwk[]) {
-  const pl = await verifyAccess(jwt, env.CF_ACCESS_TEAM_DOMAIN, env.CF_ACCESS_AUD_ADMIN, keys ?? (await accessKeys(env.CF_ACCESS_TEAM_DOMAIN || "").catch(() => [])));
+  const pl = await verifyAccess(jwt, env.CF_ACCESS_TEAM_DOMAIN, env.CF_ACCESS_AUD_ADMIN, keys ?? (await accessKeys(env.CF_ACCESS_TEAM_DOMAIN || "", jwt).catch(() => [])));
   return pl && adminOf(env, pl.email);
 }

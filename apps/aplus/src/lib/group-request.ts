@@ -95,7 +95,7 @@ async function notifyGroupRequest(paymentId: number, groupId: number, teacherId:
       });
     }
     if (teacherId && !(admins ?? []).some((a) => a.id === teacherId)) {
-      await notifyUser(teacherId, `📥 <b>Guruhingizga yangi so‘rov</b>\n\n${info}\n\nTo‘lov cheki admin tekshiruvida. Tasdiqlansa — o‘quvchi guruhga avtomatik qo‘shiladi.`, { text: "👥 Guruh", path: `/ustoz/guruh?g=${groupId}` });
+      await notifyUser(teacherId, `📥 <b>Guruhingizga yangi so‘rov</b>\n\n${info}\n\nTo‘lov cheki admin tekshiruvida. Tasdiqlansa — o‘quvchi guruhga avtomatik qo‘shiladi.`, { text: "👥 Guruh", path: `/ustoz/guruh?g=${groupId}` }, [], "pay");
     }
   } catch (e) {
     console.error("notifyGroupRequest", (e as Error).message);
@@ -118,11 +118,11 @@ export async function afterGroupPaymentApproved(paymentId: number): Promise<bool
     `✅ To‘lovingiz tasdiqlandi — siz <b>${esc(name)}</b> guruhiga qo‘shildingiz.\n\nDars topshiriqlari «Dars» bo‘limida va shu botda chiqadi. To‘langan davr uchun <b>Premium</b> ham yoqildi.` +
       (invite ? "\n\n👥 Yopiq Telegram guruhga qo‘shiling — havola faqat siz uchun, 3 kun amal qiladi:" : ""),
     { text: "📚 Dars", path: "/app/dars" },
-    invite ? [[{ text: "👥 Telegram guruhga qo‘shilish", url: invite }]] : [],
+    invite ? [[{ text: "👥 Telegram guruhga qo‘shilish", url: invite }]] : [], "pay",
   );
   await sendGuideToMember(req.group_id, p.user_id).catch(() => {});
   if (req.groups?.teacher_id) {
-    await notifyUser(req.groups.teacher_id, `✅ <b>${esc(req.full_name)}</b> to‘lovni tasdiqlatdi va «${esc(name)}» guruhiga qo‘shildi.`, { text: "👥 Guruh", path: `/ustoz/guruh?g=${req.group_id}` });
+    await notifyUser(req.groups.teacher_id, `✅ <b>${esc(req.full_name)}</b> to‘lovni tasdiqlatdi va «${esc(name)}» guruhiga qo‘shildi.`, { text: "👥 Guruh", path: `/ustoz/guruh?g=${req.group_id}` }, [], "pay");
   }
   return true;
 }

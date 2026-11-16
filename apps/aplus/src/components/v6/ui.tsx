@@ -28,8 +28,8 @@ export function topicIcon(title: string): TopicIcon {
 export const TIERS = [
   { key: "bronza", name: "Bronza", s: ["#E3A06A", "#9C5A26", "#F4CDA9"] },
   { key: "kumush", name: "Kumush", s: ["#D4D2CE", "#9E998F", "#EEEEEC"] },
-  { key: "oltin", name: "Oltin", s: ["#FFC94D", "#D9921A", "#FFE7A3"] },
-  { key: "aplus", name: "A+ ligasi", s: ["#706C62", "#373530", "#00EAFC"] },
+  { key: "oltin", name: "Oltin", s: ["#F5B400", "#D9921A", "#FFE7A3"] },
+  { key: "aplus", name: "A+ ligasi", s: ["#706C62", "#373530", "#F5B400"] },
 ] as const;
 export type TierKey = (typeof TIERS)[number]["key"];
 

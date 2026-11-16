@@ -15,9 +15,9 @@
  *   game.mjs   — savollar banki va javobni tekshirish
  *   store.mjs  — D1 kalit-qiymat ombori
  */
-import { PURGE_CRON, purgeDhn, dhnPostOnce, KICK_CRON, kickJob, warnOnce, deleteOnce, annOnce } from './tgmsg.mjs';
+import { PURGE_CRON, purgeDhn, dhnPostOnce, warnOnce, deleteOnce, annOnce } from './tgmsg.mjs';
 import { Store } from './store.mjs';
-import { rateOk, miniUrl } from './util.mjs';
+import { rateOk, miniUrl, sha } from './util.mjs';
 import { authOf, PUBLIC_AUTH, ADMIN_AUTH } from './auth.mjs';
 import { teacherCall } from './scope.mjs';
 import { announceV20 } from './announce.mjs';
@@ -28,7 +28,7 @@ import { PUBLIC_SAYT, oyinList, oyinGet, who } from './sayt.mjs';
 import { PUBLIC_SAYT3, ADMIN_SAYT3, jonli, videos, hamjamiyat, ugImg } from './sayt3.mjs';
 import { PUBLIC_GOOGLE } from './google.mjs';
 import { xatoTg } from './xato.mjs';   // 14.11: ushlanmagan xato → egasiga Telegram
-import { PUBLIC_SAYT4, ADMIN_SAYT4 } from './sayt4.mjs';
+import { PUBLIC_SAYT4, ADMIN_SAYT4, rl } from './sayt4.mjs';
 import { PUBLIC_OYIN3 } from './oyin3.mjs';
 import { PUBLIC_KAZUS } from './kazus.mjs';
 import { PUBLIC_ONBOARD } from './onboard.mjs';
@@ -92,7 +92,7 @@ const PUBLIC = { ...PUBLIC_ARIZA, ...PUBLIC_SINF, ...PUBLIC_DARS, ...PUBLIC_TAQD
 const ADMIN = { ...ADMIN_SINF, ...ADMIN_QVZ, ...ADMIN_G31, ...ADMIN_A31, ...ADMIN_AUTH, ...ADMIN_GROUP, ...ADMIN_ROOM, ...ADMIN_OPS, ...ADMIN_RESULTS, ...ADMIN_NAMES, ...ADMIN_TG, ...ADMIN_PREMIUM, ...ADMIN_GROW, ...ADMIN_LEADS, ...ADMIN_ROSTER, ...ADMIN_ACTIVITY, ...ADMIN_LEARN, ...ADMIN_TEACHER, ...ADMIN_RETAIN, ...ADMIN_FIXV3, ...ADMIN_HAM, ...ADMIN_DHNGP, ...ADMIN_SHTAB21, ...ADMIN_PANEL, ...ADMIN_DHN, ...ADMIN_DOSKA, ...ADMIN_FAN, ...ADMIN_S33, ...ADMIN_SAYT3, ...ADMIN_SAYT4 };
 Object.assign(PUBLIC, PUBLIC_AKPROG, PUBLIC_AKEXTRA, PUBLIC_KBWEB); Object.assign(ADMIN, ADMIN_AKPROG);
 const ORIGINS = ['https://doyse.uz', 'https://www.doyse.uz', 'https://dosye.pages.dev', 'https://admin.doyse.uz', 'https://mini.doyse.uz'];   // 14.11: admin (Access qulfi ostida), Mini App
-const CRON_DAILY = '0 19 * * *', CRON_WEEKLY = '0 4 * * MON';   // Cloudflare: '1' = yakshanba! shuning uchun MON     // wrangler.toml dagi bilan bir xil
+const CRON_DAILY = '0 19 * * *', CRON_WEEKLY = '0 4 * * MON', CRON_HALF = '30 * * * *';   // Cloudflare: '1' = yakshanba! shuning uchun MON     // wrangler.toml dagi bilan bir xil
 const MAX_BODY = 30000, MAX_ADMIN_BODY = 2e6;           // katta tana faqat zaxirani tiklash (bk.import) uchun
 
 function reply(req, body, status = 200) {
@@ -111,9 +111,18 @@ function ipSlow(a, ip) {
   const strict = /^(web\.login\.|tg\.alogin|web\.tok|web\.admtok)/.test(a);
   return !rateOk((strict ? 'ipL:' : 'ip:') + ip, strict ? 10 : 60);
 }
+// 16.11 audit: izolyat xotirasidagi hisob har Worker nusxasida alohida — yozuv/og'ir ochiq amallarga D1 dagi umumiy hisoblagich (sayt4 rl).
+// Kalit — odam (stok/token/PIN profili), bo'lmasa IP (sinfdagi bitta NAT ortidagi talabalar bir-birini to'smasin). [limit, oyna soniyada]
+const RL_D1 = { 'act.add': [60, 600], 'pay.receipt': [6, 3600], 'pay.new': [20, 3600], 'shr.put': [20, 3600], 'top': [120, 600], 'sub.trial': [10, 3600] };
+async function d1Slow(S, a, b) {
+  const L = RL_D1[a]; if (!L) return false;
+  const who = b.stok || b.token || (b.gr && b.name ? b.gr + '|' + b.name : '') || b._ip; if (!who) return false;
+  return !(await rl(S, 'a' + a + ':' + (await sha(String(who))).slice(0, 20), L[0], L[1]));
+}
 async function handle(S, b) {
   const a = String(b.a || '');
   if (ipSlow(a, b._ip)) return { err: 'slow' };
+  if (await d1Slow(S, a, b)) return { err: 'slow' };
   await loadGroups(S);
   if (ADMIN[a]) {
     const au = await authOf(S, b.tok); if (!au) return { err: 'auth' };
@@ -155,13 +164,9 @@ const app = {
     const S = new Store(env.DB, env, ctx);
     S.dev = devHost(new URL(req.url).hostname);
     ctx.waitUntil(flush(S));
-    // 06.10: yangi interfeys e'loni — deploydan keyingi birinchi so'rovda bir marta (kv ann_v20 atomik belgi)
-    if (!globalThis.__ann37) { globalThis.__ann37 = 1; ctx.waitUntil(annOnce({ db: env.DB, now: Math.floor(Date.now() / 1000), tgApi: (m, p) => tgApi(env, m, p) }).catch(e => console.error('dhn_ann', e?.stack || e))); }   // v37: natija e'loni, bir marta
-    if (!globalThis.__del36) { globalThis.__del36 = 1; ctx.waitUntil(deleteOnce({ db: env.DB, now: Math.floor(Date.now() / 1000), tgApi: (m, p) => tgApi(env, m, p) }).catch(e => console.error('dhn_del', e?.stack || e))); }   // v36: bir martalik tozalash
-    if (!globalThis.__kick35 && Date.now() >= Date.UTC(2026, 9, 12, 7, 0)) { globalThis.__kick35 = 1; ctx.waitUntil(kickJob({ db: env.DB, now: Math.floor(Date.now() / 1000), day: new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10), tgApi: (m, p) => tgApi(env, m, p) }).catch(e => console.error('dhn_kick', e?.stack || e))); }   // v35: cron kelmasa ham — 12:00 dan keyingi birinchi so'rovda, bir marta
-    if (!globalThis.__dhn35) { globalThis.__dhn35 = 1; ctx.waitUntil(warnOnce({ db: env.DB, now: Math.floor(Date.now() / 1000), tgApi: (m, p) => tgApi(env, m, p) }).catch(e => console.error('dhn_warn', e?.stack || e))); }   // v35: ism ogohlantirishi, bir marta
-    if (!globalThis.__dhn34) { globalThis.__dhn34 = 1; ctx.waitUntil(dhnPostOnce({ db: env.DB, now: Math.floor(Date.now() / 1000), tgApi: (m, p) => tgApi(env, m, p) }).catch(e => console.error('dhn_post', e?.stack || e))); }   // v34: tasdiqlangan DHN posti, bir marta
-    if (!globalThis.__ann20) { globalThis.__ann20 = 1; ctx.waitUntil(announceV20(new Store(env.DB, env, ctx), env).catch(e => console.error('ann_v20', e?.stack || e))); }
+    // Bir martalik e'lon/tozalashlar (v20, v34–v37; har biri o'z kv belgisi bilan): 16.11 audit — har izolyat ochilishida 5 ta D1 yozuvi o'rniga
+    // bitta belgi (once_req_v38) o'qiladi; hammasi xatosiz o'tgach belgi qo'yiladi. v35 kick (faqat 12.10) olib tashlandi.
+    if (!globalThis.__once38) { globalThis.__once38 = 1; ctx.waitUntil(onceReq(env, ctx).catch(e => console.error('once_req', e?.stack || e))); }
     if (req.method === 'OPTIONS') return reply(req, null, 204);
     const u = new URL(req.url);
     if (u.pathname.startsWith('/api/ws')) return ws(req, env, ctx);
@@ -173,7 +178,12 @@ const app = {
     } catch (e) { console.error(e?.stack || e); ctx.waitUntil(logErr(S, 'pay', e)); ctx.waitUntil(xatoTg(env, 'fetch', u.pathname, e)); return new Response(JSON.stringify({ error: -8, error_note: 'server' }), { status: 200, headers: { 'Content-Type': 'application/json' } }); }
     if (req.method === 'GET' && u.pathname.startsWith('/api/img/')) return (await shareImg(S, u.pathname)) || new Response('nf', { status: 404 });
     if (req.method === 'GET' && u.searchParams.get('action') === 'oyinlar') return new Response(JSON.stringify({ ok: 1, list: oyinList() }), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=3600', 'X-Content-Type-Options': 'nosniff' } });   // sayt platformasi: katalog (bank xotirada, D1 yo'q)
-    if (req.method === 'GET' && u.searchParams.get('action') === 'oyin') { const g = oyinGet(u.searchParams.get('id')); return reply(req, g || { err: 'id' }, g ? 200 : 404); }   // har chaqiruvda tasodifiy to'plam
+    if (req.method === 'GET' && u.searchParams.get('action') === 'oyin') {   // har chaqiruvda tasodifiy to'plam (javoblari bilan) — sayt katalogi ochiq,
+      // 16.11 audit: bankni skript bilan yig'ib olishga qarshi IP bo'yicha umumiy (D1) limit
+      const ip = req.headers.get('CF-Connecting-IP') || '';
+      if (ip && !(await rl(S, 'oy:' + ip, 120, 3600))) return reply(req, { err: 'slow' }, 429);
+      const g = oyinGet(u.searchParams.get('id')); return reply(req, g || { err: 'id' }, g ? 200 : 404);
+    }
     if (req.method === 'POST' && u.pathname === '/api/tq/up') return tqUp(req, env, S);   // 15.11: taqdimot PDF/rasm yuklash (R2)
     if (req.method === 'GET' && u.pathname.startsWith('/api/tq/')) return tqGet(req, env, u.pathname.slice(8));
     if (req.method === 'GET' && u.pathname.startsWith('/api/ugm/')) return (await ugImg(S, u.pathname.slice(9))) || new Response('nf', { status: 404 });   // o'yin rasmi
@@ -216,12 +226,15 @@ const app = {
       catch (e) { console.error(e?.stack || e); count('err'); ctx.waitUntil(logErr(S, 'admin', e)); return reply(req, { err: 'srv' }); }
     }
 
+    if (Number(req.headers.get('Content-Length') || 0) > MAX_ADMIN_BODY) return reply(req, { err: 'big' });   // 16.11 audit: tana o'qilmasdan oldin
     const raw = await req.text();
     if (raw.length > MAX_ADMIN_BODY) return reply(req, { err: 'big' });
     let b; try { b = JSON.parse(raw); } catch { return reply(req, { err: 'bad json' }); }
     if (!b || typeof b !== 'object' || Array.isArray(b)) return reply(req, { err: 'bad' });
     if (raw.length > MAX_BODY && b.a !== 'bk.import' && b.a !== 'pay.receipt' && !(b.a === 'shr.put' && raw.length < 800000) && !(b.a === 'web.ug.img' && raw.length < 300000) && !(b.a === 'web.aplus' && b.x === 'dars.join' && raw.length < 1990000)) return reply(req, { err: 'big' });   // v30: ulashish rasmi (≤ ~600 KB, share.mjs tekshiradi)   // v21: chek rasmi (≤ 2 MB)
     b._ip = req.headers.get('CF-Connecting-IP') || '';          // mijoz yuborgan _ip e'tiborga olinmaydi
+    // 16.11: A+ ko'prigi imzosi (apbridge.mjs) — sarlavhadan; mijoz tanada yuborgan _apsig ustidan yoziladi
+    b._apsig = String(b.a || '').startsWith('ap.') ? { ts: req.headers.get('x-ap-ts') || '', sig: req.headers.get('x-ap-sig') || '', raw } : null;
     { const o = req.headers.get('Origin') || ''; b._origin = ORIGINS.includes(o) ? o : ''; }   // 15.11: kirish qaysi domendan boshlangani (admin.doyse.uz) — faqat ruxsat etilgan ro'yxatdan
     // Mini App brauzerda: init = 'ws:<sayt sessiyasi>' → shu odam nomidan imzolangan initData (sessiya eskirgan bo'lsa — bo'sh → err:'init')
     if (typeof b.init === 'string' && b.init.startsWith('ws:')) { const s = await who(S, b.init.slice(3)); b.init = s && env.BOT_TOKEN ? await signInitData(env.BOT_TOKEN, { id: s.tg, first_name: s.name }) : ''; }
@@ -232,76 +245,99 @@ const app = {
   async scheduled(event, env, ctx) {
     // v10: cron turi bo'yicha: har soat — yopilmay qolgan xonalar; 19:00 UTC (00:00 Toshkent) — kunlik snapshot va hisobot;
     //      dushanba 04:00 UTC (09:00 Toshkent) — haftalik liga xabari
+    // 16.11 audit: soatlik ishlar ikkiga bo'lindi — :00 da foydalanuvchiga xabar yuboradigan ishlar (vaqti o'zgarmaydi),
+    //      :30 da texnik ishlar (kutish ro'yxati, liga zaxirasi, DHN/arena sozlash, guruh muddati, baza nazorati, bir martalik ishlar)
     const S = new Store(env.DB, env, ctx);
+    const run = async (k, f) => { try { await f(S); } catch (e) { console.error(k, e?.stack || e); } };
     const job = async () => {
-      if (event.cron === KICK_CRON) return kickJob({ db: env.DB, now: Math.floor(Date.now() / 1000), day: new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10), tgApi: (m, p) => tgApi(env, m, p) });   // v35: 12:00 Toshkent, faqat 12.10
       if (event.cron === PURGE_CRON) return purgeDhn({ db: env.DB, now: Math.floor(Date.now() / 1000), tgApi: (m, p) => tgApi(env, m, p) });   // v34: DHN kunlik tozalash (23:00 Toshkent)
       await loadGroups(S);
       if (event.cron === CRON_DAILY) await daily(S);
-      else if (event.cron === CRON_WEEKLY) { await weeklyLiga(S, true); try { await inactiveWeekly(S); } catch (e) { console.error('inactive', e?.stack || e); } try { await ustozWeekly(S); } catch (e) { console.error('ustozWeekly', e?.stack || e); } }
-      else {
+      else if (event.cron === CRON_WEEKLY) { await weeklyLiga(S, true); await run('inactive', inactiveWeekly); await run('ustozWeekly', ustozWeekly); }
+      else if (event.cron === CRON_HALF) {
+        for (const [k, f] of [['akwait', akWaitJob], ['liga', s => weeklyLiga(s, false)], ['once', onceCron], ['freeEnd', freeEndHourly], ['rr', dbWatch],
+          ['dhn', dhnAutoSetup], ['arena', arenaAutoSetup], ['grpExp', grpExpire]]) await run(k, f);
+      } else {
         await closeStale(S);
-        try { await akWaitJob(S); } catch (e) { console.error('akwait', e?.stack || e); }
-        try { await weeklyLiga(S, false); } catch (e) { console.error('liga', e?.stack || e); }
-        // 05.10 kech — rasmiy jurnallar bo'yicha tuzatish (bir marta)
-        try { if (env.APP_URL === 'https://doyse.uz' && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'fix_v3'").first())) await fixV3(S, false); } catch (e) { console.error('fix_v3', e?.stack || e); await logErr(S, 'fix_v3', e); }
-        // v32: bot menyusi — faqat «DOYSE» (buyruqlar o'chiriladi, tavsif yangilanadi) — bir marta
-        // 16.11 (bot_v6): umumiy menyu tugmasi v32 da doyse.uz/talaba ga o'rnatilgan edi — qayta: miniUrl (mini.doyse.uz)
-        try { if (env.BOT_TOKEN && env.TG_SECRET && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'bot_v6'").first())) { const r = await ADMIN_TG['tg.setup'](S, {}); await S.set('bot_v6', { t: Date.now(), ok: r.ok || 0 }); } } catch (e) { console.error('bot_v6', e?.stack || e); }
-        // v22 (09.10): admin/ustoz chatlaridagi «SHTAB» chap tugmasi → hammaga «DOYSE» (rolga qarab panel yoki talaba ilovasi) — bir marta
-        try { if (env.BOT_TOKEN && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'mb_v22'").first())) {
-          const { results } = await S.db.prepare("SELECT tg FROM tg_user WHERE r IN ('t', 'w') AND blocked = 0").all();
-          for (const u of results) await tgApi(env, 'setChatMenuButton', { chat_id: u.tg, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: miniUrl(env) } } }).catch(() => {});
-          await S.set('mb_v22', { t: Date.now(), n: results.length });
-        } } catch (e) { console.error('mb_v22', e?.stack || e); }
-        // v20 (06.10): 101 va 102 guruhlari (seminarchi ustoz uchun) — bir martalik; standart 5 jamoa, ro'yxatsiz
-        try { if (env.APP_URL === 'https://doyse.uz' && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'grp_v20'").first())) {
-          const cur = await loadGroups(S), list = [...new Set([...cur, '101', '102'])];
-          await S.set('groups', list); await loadGroups(S, true); await S.set('grp_v20', { t: Date.now(), list });
-        } } catch (e) { console.error('grp_v20', e?.stack || e); await logErr(S, 'grp_v20', e); }
-        // 06.10: 101/102 — 103–105 ning hammasida ochiq mavzular (yakka mashq va bot quizi uchun) bir martalik ochiladi
-        try { if (env.APP_URL === 'https://doyse.uz' && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'grp_v20b'").first())) {
-          const base = ['103', '104', '105'].filter(g => GROUPS.includes(g)), sets = [];
-          for (const g of base) sets.push(new Set(((await groupCfg(S, g)).open || []).filter(isMission)));
-          const common = sets.length ? [...sets[0]].filter(m => sets.every(x => x.has(m))) : [], done = {};
-          for (const g of ['101', '102'].filter(x => GROUPS.includes(x))) { const c = await groupCfg(S, g); c.open = [...new Set([...(c.open || []), ...common])]; await S.set('cfg_' + g, c); done[g] = common; }
-          await S.set('grp_v20b', { t: Date.now(), done });
-        } } catch (e) { console.error('grp_v20b', e?.stack || e); await logErr(S, 'grp_v20b', e); }
-        // 06.10: guruhga berilgan bepul Premium tugashidan ~2 kun oldin eslatma (10:00–20:00 Toshkent)
-        try { const h = (new Date(Date.now() + 5 * 3600e3)).getUTCHours(); if (env.APP_URL === 'https://doyse.uz' && h >= 10 && h < 20) await freeEndRemind(S); } catch (e) { console.error('freeEnd', e?.stack || e); }
-        // 06.10: D1 o'qish nazorati — bugun 3 mln qatordan oshsa adminga bir marta ogohlantirish (bepul limit 5 mln)
-        try {
-          await flush(S, true);
-          const d = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10), rr = (await S.db.prepare("SELECT n FROM stat WHERE day = ? AND k = 'rr'").bind(d).first())?.n || 0;
-          if (rr > 4.5e6 && (await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('rr_warn_' + d, String(rr)).run()).meta.changes)   // 15.11: 90% (egasi: «90 foizdan oshsa yetadi»)
-            await notifyTeachers(S, 'tAlert', { w: 'Baza', m: '⚠️ Baza limiti 90%: bugun ' + Math.round(rr / 1e5) / 10 + ' mln / 5 mln qator o‘qildi. Limit tugasa ilova ertasigacha ishlamaydi.' });
-          // 16-poll (15): so'rovlar soni (bepul 100 ming/kun) va xatolar sakrashi — kuniga bir martadan ogohlantirish
-          const st = (await S.db.prepare("SELECT k, n FROM stat WHERE day = ? AND k IN ('req', 'err')").bind(d).all()).results, sn = k => st.find(x => x.k === k)?.n || 0;
-          for (const [k, lim, m] of [['req', 7e4, `⚠️ So‘rovlar 70%: bugun ${sn('req')} / 100 000. Limit tugasa sayt va ilova ertasigacha to‘xtaydi.`], ['err', 50, `⚠️ Bugun ${sn('err')} ta server xatosi. Panel → Holat bo‘limida tafsilot.`]])
-            if (sn(k) > lim && (await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind(`${k}_warn_${d}`, String(sn(k))).run()).meta.changes) await notifyTeachers(S, 'tAlert', { w: 'Limit', m });
-          // v30: qo'lda to'lov cheki 2 soatdan beri tasdiqlanmagan — adminga (har chek uchun bir marta)
-          const { results: pend } = await S.db.prepare("SELECT p.id, p.amount, p.ts, u.name FROM pay p LEFT JOIN tgu u ON u.pk = p.pk WHERE p.status = 'pending' AND p.ts < ? AND p.ts > ?").bind(Date.now() - 2 * 3600e3, Date.now() - 3 * 864e5).all();
-          for (const p of pend) if ((await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('pw2_' + p.id, String(Date.now())).run()).meta.changes)
-            await notifyTeachers(S, 'tAlert', { w: 'Chek', m: '🧾 Chek ' + Math.floor((Date.now() - p.ts) / 3600e3) + ' soatdan beri kutmoqda — ' + (p.name || '?') + ', ' + p.amount + ' so‘m. Botdagi chek xabarida ✅/❌ bosing.' });
-        } catch (e) { console.error('rr', e?.stack || e); }
-        // 06.10: 101/102 — butun guruhga 7 kun bepul Premium (bir martalik)
-        try { if (env.APP_URL === 'https://doyse.uz' && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'grp_v20c'").first())) {
-          const until = Date.now() + 7 * 864e5;
-          for (const g of ['101', '102'].filter(x => GROUPS.includes(x))) { const c = await groupCfg(S, g); c.freeUntil = until; await S.set('cfg_' + g, c); }
-          await S.set('grp_v20c', { t: Date.now(), until });
-        } } catch (e) { console.error('grp_v20c', e?.stack || e); await logErr(S, 'grp_v20c', e); }
-        // v19 (06.10): seminar prestiji arxivdan + bugun ligaga tushmay qolgan seminar — bir martalik
-        try { if (env.APP_URL === 'https://doyse.uz' && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'semxp_v1'").first())) await semXpRebuild(S, false); } catch (e) { console.error('semxp_v1', e?.stack || e); await logErr(S, 'semxp_v1', e); }
-        // 05.10 — 103/104 ro'yxatlari + liga qayta hisoblash (bir marta; nusxada sinalgan)
-        try { if (env.APP_URL === 'https://doyse.uz' && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'roster_v2'").first())) await runV2(S, false); } catch (e) { console.error('roster_v2', e?.stack || e); await logErr(S, 'roster_v2', e); }
-        // 05.10 — 105 ro'yxati bo'yicha bir martalik tartiblash (o'qituvchi tasdiqlagan; nusxada sinalgan)
-        try { if (env.APP_URL === 'https://doyse.uz' && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'roster105_v1'").first()) && (await S.db.prepare("INSERT OR IGNORE INTO kv (k, v) VALUES ('roster105_v1', ?)").bind(String(Date.now())).run()).meta.changes) await S.set('roster105_rep', await rosterApply(S, PLAN105, false)); } catch (e) { console.error('roster105', e?.stack || e); await logErr(S, 'roster105', e); }   // dushanba 09:00 o'tib ketgan bo'lsa — qayta (haftada bir marta)
-        for (const [k, f] of [['grow', growHourly], ['engage', engageHourly], ['news', newsHourly], ['contest', contestHourly], ['learn', learnHourly], ['retain', retainHourly], ['teacher', teacherDaily], ['ham', hamDaily], ['dhngp', dhnGroupPosts], ['dhn', dhnAutoSetup], ['arena', arenaAutoSetup], ['grpExp', grpExpire], ['v33', v33Hourly], ['m6', m6Hourly]]) { try { await f(S); } catch (e) { console.error(k, e?.stack || e); } }
+        for (const [k, f] of [['grow', growHourly], ['engage', engageHourly], ['news', newsHourly], ['contest', contestHourly], ['learn', learnHourly], ['retain', retainHourly], ['teacher', teacherDaily], ['ham', hamDaily], ['dhngp', dhnGroupPosts], ['v33', v33Hourly], ['m6', m6Hourly]]) await run(k, f);
       }
     };
     ctx.waitUntil(job().catch(e => Promise.all([logErr(S, 'cron', e), xatoTg(env, 'cron', event.cron, e)])));
   }
 };
+
+// So'rov yo'lidagi bir martalik ishlar — bitta belgi (once_req_v38): hammasi xatosiz o'tgach qo'yiladi, keyin har izolyat 1 o'qish bilan o'tadi
+async function onceReq(env, ctx) {
+  const S = new Store(env.DB, env, ctx);
+  if (await S.get('once_req_v38')) return;
+  const deps = () => ({ db: env.DB, now: Math.floor(Date.now() / 1000), tgApi: (m, p) => tgApi(env, m, p) });
+  const r = await Promise.allSettled([annOnce(deps()), deleteOnce(deps()), warnOnce(deps()), dhnPostOnce(deps()), announceV20(S, env)]);
+  r.filter(x => x.status === 'rejected').forEach(x => console.error('once_req', x.reason?.stack || x.reason));
+  if (r.every(x => x.status === 'fulfilled')) await S.set('once_req_v38', { t: Date.now() });
+}
+// Cron'dagi bir martalik ishlar (05.10–16.11). Har birining o'z kv belgisi bor; hammasining belgisi turgach — bitta once_cron_v38 belgisi,
+// keyin har soat 9 ta o'qish o'rniga bitta. Prod bo'lmagan muhitda (APP_URL boshqa) belgilar yozilmaydi — o'zgarishsiz qoladi.
+const ONCE_KEYS = ['fix_v3', 'bot_v6', 'mb_v22', 'grp_v20', 'grp_v20b', 'grp_v20c', 'semxp_v1', 'roster_v2', 'roster105_v1'];
+async function onceCron(S) {
+  const env = S.env;
+  if (await S.get('once_cron_v38')) return;
+  const has = async k => !!(await S.db.prepare('SELECT 1 FROM kv WHERE k = ?').bind(k).first());
+  const prod = env.APP_URL === 'https://doyse.uz';
+  // 05.10 kech — rasmiy jurnallar bo'yicha tuzatish (bir marta)
+  try { if (prod && !(await has('fix_v3'))) await fixV3(S, false); } catch (e) { console.error('fix_v3', e?.stack || e); await logErr(S, 'fix_v3', e); }
+  // v32: bot menyusi — faqat «DOYSE»; 16.11 (bot_v6): umumiy menyu tugmasi — qayta: miniUrl (mini.doyse.uz)
+  try { if (env.BOT_TOKEN && env.TG_SECRET && !(await has('bot_v6'))) { const r = await ADMIN_TG['tg.setup'](S, {}); await S.set('bot_v6', { t: Date.now(), ok: r.ok || 0 }); } } catch (e) { console.error('bot_v6', e?.stack || e); }
+  // v22 (09.10): admin/ustoz chatlaridagi «SHTAB» chap tugmasi → hammaga «DOYSE» (rolga qarab panel yoki talaba ilovasi)
+  try { if (env.BOT_TOKEN && !(await has('mb_v22'))) {
+    const { results } = await S.db.prepare("SELECT tg FROM tg_user WHERE r IN ('t', 'w') AND blocked = 0").all();
+    for (const u of results) await tgApi(env, 'setChatMenuButton', { chat_id: u.tg, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: miniUrl(env) } } }).catch(() => {});
+    await S.set('mb_v22', { t: Date.now(), n: results.length });
+  } } catch (e) { console.error('mb_v22', e?.stack || e); }
+  // v20 (06.10): 101 va 102 guruhlari (seminarchi ustoz uchun); standart 5 jamoa, ro'yxatsiz
+  try { if (prod && !(await has('grp_v20'))) {
+    const cur = await loadGroups(S), list = [...new Set([...cur, '101', '102'])];
+    await S.set('groups', list); await loadGroups(S, true); await S.set('grp_v20', { t: Date.now(), list });
+  } } catch (e) { console.error('grp_v20', e?.stack || e); await logErr(S, 'grp_v20', e); }
+  // 06.10: 101/102 — 103–105 ning hammasida ochiq mavzular (yakka mashq va bot quizi uchun)
+  try { if (prod && !(await has('grp_v20b'))) {
+    const base = ['103', '104', '105'].filter(g => GROUPS.includes(g)), sets = [];
+    for (const g of base) sets.push(new Set(((await groupCfg(S, g)).open || []).filter(isMission)));
+    const common = sets.length ? [...sets[0]].filter(m => sets.every(x => x.has(m))) : [], done = {};
+    for (const g of ['101', '102'].filter(x => GROUPS.includes(x))) { const c = await groupCfg(S, g); c.open = [...new Set([...(c.open || []), ...common])]; await S.set('cfg_' + g, c); done[g] = common; }
+    await S.set('grp_v20b', { t: Date.now(), done });
+  } } catch (e) { console.error('grp_v20b', e?.stack || e); await logErr(S, 'grp_v20b', e); }
+  // 06.10: 101/102 — butun guruhga 7 kun bepul Premium
+  try { if (prod && !(await has('grp_v20c'))) {
+    const until = Date.now() + 7 * 864e5;
+    for (const g of ['101', '102'].filter(x => GROUPS.includes(x))) { const c = await groupCfg(S, g); c.freeUntil = until; await S.set('cfg_' + g, c); }
+    await S.set('grp_v20c', { t: Date.now(), until });
+  } } catch (e) { console.error('grp_v20c', e?.stack || e); await logErr(S, 'grp_v20c', e); }
+  // v19 (06.10): seminar prestiji arxivdan + bugun ligaga tushmay qolgan seminar
+  try { if (prod && !(await has('semxp_v1'))) await semXpRebuild(S, false); } catch (e) { console.error('semxp_v1', e?.stack || e); await logErr(S, 'semxp_v1', e); }
+  // 05.10 — 103/104 ro'yxatlari + liga qayta hisoblash (nusxada sinalgan)
+  try { if (prod && !(await has('roster_v2'))) await runV2(S, false); } catch (e) { console.error('roster_v2', e?.stack || e); await logErr(S, 'roster_v2', e); }
+  // 05.10 — 105 ro'yxati bo'yicha bir martalik tartiblash (o'qituvchi tasdiqlagan; nusxada sinalgan)
+  try { if (prod && !(await has('roster105_v1')) && (await S.db.prepare("INSERT OR IGNORE INTO kv (k, v) VALUES ('roster105_v1', ?)").bind(String(Date.now())).run()).meta.changes) await S.set('roster105_rep', await rosterApply(S, PLAN105, false)); } catch (e) { console.error('roster105', e?.stack || e); await logErr(S, 'roster105', e); }
+  const n = (await S.db.prepare(`SELECT COUNT(*) n FROM kv WHERE k IN (${ONCE_KEYS.map(() => '?').join(',')})`).bind(...ONCE_KEYS).first())?.n;
+  if (n === ONCE_KEYS.length) await S.set('once_cron_v38', { t: Date.now() });
+}
+// 06.10: guruhga berilgan bepul Premium tugashidan ~2 kun oldin eslatma (10:00–20:00 Toshkent)
+async function freeEndHourly(S) { const h = (new Date(Date.now() + 5 * 3600e3)).getUTCHours(); if (S.env.APP_URL === 'https://doyse.uz' && h >= 10 && h < 20) await freeEndRemind(S); }
+// Baza va limit nazorati (06.10, 15.11, 16-poll)
+async function dbWatch(S) {
+  await flush(S, true);
+  const d = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10), rr = (await S.db.prepare("SELECT n FROM stat WHERE day = ? AND k = 'rr'").bind(d).first())?.n || 0;
+  if (rr > 4.5e6 && (await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('rr_warn_' + d, String(rr)).run()).meta.changes)   // 15.11: 90% (egasi: «90 foizdan oshsa yetadi»)
+    await notifyTeachers(S, 'tAlert', { w: 'Baza', m: '⚠️ Baza limiti 90%: bugun ' + Math.round(rr / 1e5) / 10 + ' mln / 5 mln qator o‘qildi. Limit tugasa ilova ertasigacha ishlamaydi.' });
+  // 16-poll (15): so'rovlar soni (bepul 100 ming/kun) va xatolar sakrashi — kuniga bir martadan ogohlantirish
+  const st = (await S.db.prepare("SELECT k, n FROM stat WHERE day = ? AND k IN ('req', 'err')").bind(d).all()).results, sn = k => st.find(x => x.k === k)?.n || 0;
+  for (const [k, lim, m] of [['req', 7e4, `⚠️ So‘rovlar 70%: bugun ${sn('req')} / 100 000. Limit tugasa sayt va ilova ertasigacha to‘xtaydi.`], ['err', 50, `⚠️ Bugun ${sn('err')} ta server xatosi. Panel → Holat bo‘limida tafsilot.`]])
+    if (sn(k) > lim && (await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind(`${k}_warn_${d}`, String(sn(k))).run()).meta.changes) await notifyTeachers(S, 'tAlert', { w: 'Limit', m });
+  // v30: qo'lda to'lov cheki 2 soatdan beri tasdiqlanmagan — adminga (har chek uchun bir marta)
+  const { results: pend } = await S.db.prepare("SELECT p.id, p.amount, p.ts, u.name FROM pay p LEFT JOIN tgu u ON u.pk = p.pk WHERE p.status = 'pending' AND p.ts < ? AND p.ts > ?").bind(Date.now() - 2 * 3600e3, Date.now() - 3 * 864e5).all();
+  for (const p of pend) if ((await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('pw2_' + p.id, String(Date.now())).run()).meta.changes)
+    await notifyTeachers(S, 'tAlert', { w: 'Chek', m: '🧾 Chek ' + Math.floor((Date.now() - p.ts) / 3600e3) + ' soatdan beri kutmoqda — ' + (p.name || '?') + ', ' + p.amount + ' so‘m. Botdagi chek xabarida ✅/❌ bosing.' });
+}
 
 // 14.11: hech qayerda ushlanmagan xato — javob 500, egasiga Telegram (src/xato.mjs; 1 soatda 1 marta, MUTE/BOT_TOKENsiz jim)
 export default {

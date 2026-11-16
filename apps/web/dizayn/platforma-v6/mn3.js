@@ -19,7 +19,7 @@ const mn3Card=(m,h,p,btn='')=>`<div class="mn3c gs8">${XD(m,96,null,1)}<div><h3>
 const mn3Ini=n=>esc(String(n||'?').trim().split(/\s+/).map(x=>x[0]).join('').slice(0,2).toUpperCase());
 const mn3Bar=p=>`<span class="br8"><i style="width:${Math.max(0,Math.min(100,Math.round(p)))}%"></i></span>`;
 const mn3Opts=(o,act,extra='',sel=null)=>`<div class="mn3o">${o.map((x,k)=>`<button data-m3="${act}" data-v="${k}"${extra}${sel===k?' class="sel"':''}><i>${'ABCD'[k]||k+1}</i><span>${esc(x)}</span></button>`).join('')}</div>`;
-const mn3Top=(L,val)=>L?.length?`<ol class="mn3top">${L.map((x,i)=>`<li${x.me?' class="me"':''}><span>${['🥇','🥈','🥉'][i]||i+1}</span><b>${esc(x.name??x.nm??'')}</b><small>${esc(x.gr&&x.gr!=='MEHMON'?x.gr:'')}</small><em>${val(x)}</em></li>`).join('')}</ol>`:'<p class="nt3">Hozircha natija yo‘q.</p>';
+const mn3Top=(L,val)=>L?.length?`<ol class="mn3top">${L.map((x,i)=>`<li${x.me?' class="me"':''}><span>${['🥇','🥈','🥉'][i]||i+1}</span><b>${esc(x.name??x.nm??'')}</b><small>${esc(x.gr&&x.gr!=='MEHMON'?x.gr:'')}</small><em>${val(x)}</em></li>`).join('')}</ol>`:'<p class="nt3">Hozircha natija yo‘q — birinchi bo‘lib qatnashing.</p><a class="bn3 bp3 bs3" href="#/mashq-aqlli">Mashqni boshlash</a>';
 // soniya sanagich: ok() — sikl hali kerakmi; 0 ga yetganda done()
 const mn3Tick=(ok,id,end,done,fmt=mn3Cd)=>{const f=()=>{if(!ok()||!document.getElementById(id))return;const s=(end-Date.now())/1000;mn3Put(fmt(s),id);if(s<=0)return done?.();setTimeout(f,1000)};f()};
 // sahifa qobig'i: mehmon — tavsif + kirish; kirgan — #mn3b ga run(a, g) chizadi
@@ -44,7 +44,7 @@ const mn3Duel=async(a,g)=>{const id=String(a[1]||'').replace(/[^A-Za-z0-9]/g,'')
  mn3Put(mn3DuelMenu(r.list||[]))};
 const mn3DuelMenu=L=>`<div class="mn3hero gs8"><div class="mn3vs"><span>${mn3Ini(ME.name)}</span><b>VS</b><span>?</span></div><div><h2>Do‘stingizni duelga chaqiramiz</h2>
  <p>Ko‘proq to‘g‘ri javob bergan yutadi. Hisob teng bo‘lsa, tezroq yechgan g‘olib.</p>
- ${prem3()?'<button class="bn3 bp3" data-m3="dnew">⚔️ Duel yaratamiz</button>':mn3Lock('Duel yaratish')}</div></div>
+ ${prem3()?'<button class="bn3 bp3" data-m3="dnew">Duel yaratish</button>':mn3Lock('Duel yaratish')}</div></div>
  <form class="mn3f gs8" data-m3f="djoin"><label for="mn3dj"><b>Taklif kodi bormi?</b><small>Chaqirilgan do‘st uchun duel bepul.</small></label><div><input id="mn3dj" maxlength="10" placeholder="D1234567" autocomplete="off"><button class="bn3 bg3">Duelga qo‘shilamiz</button></div></form>
  ${L.length?`<h3 class="mn3h">So‘nggi duellar</h3><div class="mn3l">${L.map(x=>`<div class="mn3r gs8"><span class="mn3av">${mn3Ini(x.vs)}</span><div><b>${esc(x.vs||'Raqib kutilmoqda')}</b><small>${mn3Dt(x.ts)} · ${mn3DST[x.st]||esc(x.st)}</small></div>${x.st==='wait'||x.st==='run'?`<a class="bn3 bs3 bg3" href="#/duel/${esc(x.id)}">Duelni ochamiz</a>`:''}</div>`).join('')}</div>`:''}
  <p class="nt3">G‘alabalar haftalik hisobga qo‘shiladi. <a href="#/reyting">Reytingga o‘tamiz</a>.</p>`;
@@ -174,12 +174,12 @@ const mn3Badges=async(a,g)=>{const r=await mn3Q('me.stats');if(!mn3On(g))return;
 /* ================= 4. SERTIFIKAT (12.11, qaror 26): Akademiya kurs sertifikatlarim (web.ak.prog) + raqam bo'yicha ochiq tekshirish
    (ak.cert — kurs; cert.get — imtihon/musobaqa). Kurs sertifikati — chop etiladigan varaq, «PDF saqlash» = window.print ================= */
 const mn3CK={exam:'Imtihon',contest:'Haftalik musobaqa'};
-const mn3NoCert=()=>`<div class="mn3hero gs8">${XD('oylayapti',104,null,1)}<div><h2>Hali sertifikat yo‘q</h2><p>Kursning barcha darslarini o‘ting va yakuniy testdan kamida 70% oling — sertifikat shu yerda paydo bo‘ladi.</p><a class="bn3 bp3" href="#/kurs">Kurslarga o‘tamiz</a></div></div>`;   // mehmon ham shu holatni ko'radi (14.11 3-poll)
+const mn3NoCert=()=>`<div class="mn3hero gs8">${XD('oylayapti',104,null,1)}<div><h2>Hali guvohnoma yo‘q</h2><p>Kursning barcha darslarini o‘ting va yakuniy testdan kamida 70% oling — sertifikat shu yerda paydo bo‘ladi.</p><a class="bn3 bp3" href="#/kurs">Kurslarga o‘tamiz</a></div></div>`;   // mehmon ham shu holatni ko'radi (14.11 3-poll)
 V.sertifikat=a=>{const g=++mn3G,id=String(a?.[1]||'').replace(/[^A-Za-z0-9]/g,'');
  setTimeout(()=>{if(id)mn3CertCheck(id);if(!guest&&SES)mn3CertMine(g)},0);
- return page9('mn3','Mukofot','Sertifikat',`<p class="mn3i">Akademiya kursini tugatib, yakuniy testdan 70% va undan yuqori ball olsangiz, sertifikat beriladi. Unda ism-familiya, kurs, daraja, sana va ball yoziladi; haqiqiyligi raqam orqali tasdiqlanadi.</p>
+ return page9('mn3','Mukofot','Guvohnoma',`<p class="mn3i">Akademiya kursini tugatib, yakuniy testdan 70% va undan yuqori ball olsangiz, sertifikat beriladi. Unda ism-familiya, kurs, daraja, sana va ball yoziladi; haqiqiyligi raqam orqali tasdiqlanadi.</p>
  <div id="mn3cv"></div><div id="mn3b">${guest?mn3NoCert():mn3W}</div><section class="mn3s"><h3 class="mn3h">Raqam bo‘yicha tekshiramiz</h3>
- <form class="mn3f gs8" data-m3f="cchk"><label for="mn3ci"><b>Sertifikat raqami</b><small>Kurs, imtihon yoki musobaqa sertifikatidagi kod</small></label><div><input id="mn3ci" value="${esc(id)}" maxlength="16" autocomplete="off"><button class="bn3 bg3">Tekshiramiz</button></div></form></section>`)};
+ <form class="mn3f gs8" data-m3f="cchk"><label for="mn3ci"><b>Guvohnoma raqami</b><small>Kurs, imtihon yoki musobaqa sertifikatidagi kod</small></label><div><input id="mn3ci" value="${esc(id)}" maxlength="16" autocomplete="off"><button class="bn3 bg3">Tekshiramiz</button></div></form></section>`)};
 const mn3Url=id=>`${location.origin}/#/sertifikat/${id}`;
 // kurs sertifikati varag'i (chop etishda faqat shu ko'rinadi — mn3.css @media print)
 const mn3AkCert=(id,r)=>`<article class="mn3pc gs8"><span class="k3">✓ Haqiqiy sertifikat</span><small>DOYSE Akademiya</small><h2>Sertifikat</h2><p>Ushbu sertifikat</p><h3>${esc(r.name||'')}</h3>
@@ -218,7 +218,7 @@ const mn3Shop=async(a,g)=>{const r=await mn3Q('v33.home');if(!mn3On(g))return;
 const mn3Item=(it,h,own)=>{const has=own.has(it.id),cos=it.id.slice(0,2),cnt=h.inv?.[it.id],can=h.coins>=it.p;let act;
  if(has&&(cos==='fr'||cos==='th')){const on=h[cos]===it.id;act=`<button class="bn3 bs3 ${on?'bg3':'bp3'}" data-m3="equip" data-f="${cos}" data-v="${on?'':it.id}">${on?'Yechamiz':'Taqamiz'}</button>`}
  else if(it.id==='prem7'&&h.premAt>Date.now())act=`<small class="mn3nx">Yana ${mn3Dt(h.premAt)} dan</small>`;
- else act=`<button class="bn3 bs3 ${can?'bp3':'bg3'}" data-m3="buy" data-v="${it.id}"${can?'':' disabled'}>🪙 ${mn3N(it.p)}</button>`;
+ else act=`<button class="bn3 bs3 ${can?'bp3':'bg3'}" data-m3="buy" data-v="${it.id}"${can?'':' disabled'}>${emi('🪙',16)} ${mn3N(it.p)}</button>`;
  return `<div class="mn3it gs8${has?' own':''}"><span class="mn3ic">${it.ic}</span><b>${esc(it.n)}</b><small>${esc(it.d)}${cnt!=null?` · zaxirada ${cnt}`:''}</small>${act}</div>`};
 const mn3ShopPaint=()=>{const h=mn3H,own=new Set(h.own||[]);
  mn3Put(`<div class="mn3wal gs8"><span>🪙</span><div><small>Hisobingiz</small><b>${mn3N(h.coins)} coin</b></div><p>Coinlar to‘g‘ri javoblar va musobaqa sovrinlaridan yig‘iladi.</p></div>
@@ -251,7 +251,7 @@ const mn3ArHome=()=>{const h=mn3AH;
 // 12.11: rejimlar bitta joyda — har fan uchun umumiy sahifalar
 const mn3ArModes=h=>[['#/mashq-diag','🩺','Diagnostika','Har mavzudan savol berib, zaif joylarni topamiz',h.diag?`oxirgi: ${h.diag.level} · ${h.diag.pct}%`:''],['#/mashq-aqlli','🧠','Aqlli mashq','Zaif mavzular va xatolarni aralash yechamiz',`jildda ${h.mist} ta savol`],
  ['#/imtihon','📋','Fan imtihoni','50 savol · 60 daqiqa · baho va nishon','']]
- .map(([u,ic,n,d,x])=>`<div class="mn3it gs8"><span class="mn3ic">${ic}</span><b>${n}</b><small>${d}${x?` · ${esc(x)}`:''}</small><a class="bn3 bs3 bp3" href="${u}">Ochamiz</a></div>`).join('');
+ .map(([u,ic,n,d,x])=>`<div class="mn3it gs8"><span class="mn3ic">${emi(ic)}</span><b>${n}</b><small>${d}${x?` · ${esc(x)}`:''}</small><a class="bn3 bs3 bg3" href="${u}">Ochish</a></div>`).join('');
 const mn3ArTopic=t=>{const p=mn3AH.prog?.[t.t],pc=p?.[0]?Math.round(p[1]*100/p[0]):0;
  return `<div class="mn3r gs8 mn3tp"><div><b>${esc(t.n)}</b><small>${t.q} savol · ${t.k} kartochka${p?` · ${pc}% to‘g‘ri`:''}</small>${mn3Bar(pc)}</div>
  <div class="mn3row">${mn3Fr('t')&&t.q?`<button class="bn3 bs3 bp3" data-m3="ast" data-m="t" data-t="${esc(t.t)}">Mashq qilamiz</button>`:''}${t.k?`<button class="bn3 bs3 bg3" data-m3="acard" data-t="${esc(t.t)}">Kartochkalarni ochamiz</button>`:''}</div></div>`};

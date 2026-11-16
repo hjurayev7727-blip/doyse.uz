@@ -5,7 +5,7 @@ import { esc } from "@/lib/bot/api";
 export const HAMJAMIYAT_CHAT_ID = Number(process.env.HAMJAMIYAT_CHAT_ID || -1003651189754);
 
 export const HAMJAMIYAT_BOTS = [
-  { icon: "⚖️", title: "A+ Huquq — sertifikat testlari", username: "aplushuquq_bot" },
+  { icon: "⚖️", title: "DOYSE · A+ — sertifikat testlari", username: "aplushuquq_bot" },
   { icon: "🔎", title: "DOYSE — jinoyat huquqi", username: "doyse_uz_bot" },
   { icon: "🎓", title: "Ilmiy agent — ilmiy ish", username: "ilmiyagentbot" },
 ] as const;

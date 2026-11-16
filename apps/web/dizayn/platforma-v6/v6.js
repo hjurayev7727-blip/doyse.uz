@@ -5,7 +5,7 @@ NAVU=[['sinf','#/sinf','Sinflar','sinf','','']];
 /* ---------- bosh sahifa: hero + bugungi yo'l + 2 qator ---------- */
 /* ---------- bosh sahifadan ko'chganlar: to'plamlar → Mashq, TOP va lenta → Reyting, davom ettirish/eshik → Profil ---------- */
 var _k6=V.kashf;V.kashf=function(a){var h=_k6(a);if(kf.col>=0||Q)return h;return h+'<div class="hd"><h2>To‘plamlar</h2></div><div class="row">'+COLS.map(cl).join('')+'</div><div class="hd"><h2>Fanlar</h2></div>'+fanTiles()};
-var _r6=V.reyting;V.reyting=function(a){return _r6(a)+'<div class="hd"><h2>Jonli lenta'+NM+'</h2><span class="chp" style="height:28px"><span class="dot"></span>jonli</span></div><div class="cd gl"><div class="fd" id="feed"></div></div>'};
+/* 16.11 audit: Reytingdagi soxta «Jonli lenta» olib tashlandi */
 var MINE=[];
 var _p6=V.profil;V.profil=function(a){var h=_p6(a);if(guest)return h;return h+'<div class="hd"><h2>Mening o‘yinlarim</h2><a href="#/yarat">+ Yaratish</a></div>'+(MINE.length?'<div class="gg">'+MINE.map(function(id){return gk(BY[id])}).join('')+'</div>':'<div class="cd gl" style="text-align:center;padding:32px"><p class="sub2" style="margin-bottom:14px">Hali o‘yin yaratmagansiz.</p><button class="pill" data-go="#/yarat">O‘yin yaratish</button></div>')+
  '<div class="hd"><h2>Oxirgi o‘ynalganlar</h2></div><div class="gg">'+pick(4,'m').map(function(g){return gk(g,{prog:30+hs(g.id)%70})}).join('')+'</div>'+door()};
@@ -15,7 +15,7 @@ function mdl(html){var o=$('mdl');if(!o){o=el('div','ov');o.id='mdl';o.setAttrib
   o.addEventListener('keydown',function(e){if(e.key!=='Tab')return;var f=o.querySelectorAll('button,a[href],input,select,textarea');if(!f.length)return;var a=f[0],z=f[f.length-1];   // fokus oyna ichida aylanadi
    if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}})}
  MDLF=document.activeElement;
- o.innerHTML='<div class="md"><button class="x" type="button" data-x aria-label="Yopish">×</button>'+html+'</div>';void o.offsetWidth;o.dataset.h=location.hash;o.classList.add('on');setTimeout(function(){var f=o.querySelector('input,select')||o.querySelector('.md button:not(.x)')||o.querySelector('.x');if(f)f.focus()},30)}   // rAF fon/webview'da to'xtaydi — oyna ochilmay qolardi (163)
+ o.innerHTML='<div class="md lg-s"><button class="x" type="button" data-x aria-label="Yopish">×</button>'+html+'</div>';void o.offsetWidth;o.dataset.h=location.hash;o.classList.add('on');setTimeout(function(){var f=o.querySelector('input,select')||o.querySelector('.md button:not(.x)')||o.querySelector('.x');if(f)f.focus()},30)}   // rAF fon/webview'da to'xtaydi — oyna ochilmay qolardi (163)
 addEventListener('hashchange',function(){var o=$('mdl');if(o&&o.classList.contains('on')&&o.dataset.h!==location.hash)o.classList.remove('on')});   // 14.11: boshqa sahifaga o'tilsa oyna yopiladi
 function mdlOk(t,p,btn){mdl('<div style="text-align:center"><div class="okb">✓</div><h3>'+t+'</h3><p class="sub2">'+p+'</p><div class="acts2" style="justify-content:center;margin-top:18px">'+(btn||'<button class="pill" data-x>Yaxshi</button>')+'</div></div>')}
 function closeAll(){var o=$('mdl');if(o&&o.classList.contains('on')){o.classList.remove('on');MDLF&&MDLF.focus&&MDLF.focus()}login(false)}
@@ -58,7 +58,6 @@ document.addEventListener('submit',function(e){var f=e.target.closest('form[data
  if(k=='task')mdlOk('Topshiriq berildi',esc(inp[0].value)+' talabalariga bot orqali xabar yuborildi. Muddat: '+esc(inp[2].value)+'. Natija jurnalga tushadi.')
  if(k=='sms')loginDone()},true);
 document.addEventListener('keydown',function(e){if(e.key=='Escape')closeAll()});
-/* lenta Reyting sahifasida ham ishlasin; bildirishnoma paneli boshqa joy bosilsa yopilsin */
-new MutationObserver(function(){if($('feed')&&!$('feed').children.length)feedOn()}).observe($('vw'),{childList:true});
+/* bildirishnoma paneli boshqa joy bosilsa yopilsin */
 document.addEventListener('click',function(e){var n=$('ntf');if(n&&n.classList.contains('on')&&!e.target.closest('.ntf,[data-soon^="Bildirishnoma"]'))n.classList.remove('on')});
 rerender();

@@ -19,7 +19,7 @@ const ROLE: Record<string, string> = { student: "O‘quvchi", teacher: "Ustoz", 
 const PROVIDER: Record<string, string> = { manual: "qo‘lda", stars: "Stars", payme: "Payme" };
 const STATUS: Record<string, string> = { paid: "text-ok", pending: "text-amber", rejected: "text-no", refunded: "text-no" };
 const d = (s: string) => new Date(s).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "2-digit", month: "2-digit", year: "2-digit" });
-const Chip = ({ children, tone }: { children: React.ReactNode; tone: string }) => <span className={`rounded-full px-2.5 py-0.5 text-[11.5px] font-extrabold ${tone}`}>{children}</span>;
+const Chip = ({ children, tone }: { children: React.ReactNode; tone: string }) => <span className={`rounded-full px-2.5 py-0.5 text-[.75rem] font-extrabold ${tone}`}>{children}</span>;
 
 function Section({ title, count, open = false, children }: { title: string; count?: number; open?: boolean; children: React.ReactNode }) {
   return (
@@ -74,9 +74,9 @@ export default async function AdminUser({ params }: PageProps<"/admin/foydalanuv
         <div className="flex items-center gap-3">
           <span className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-gold-grad font-display text-xl font-bold text-navy">{(u.full_name || "?").charAt(0).toUpperCase()}</span>
           <div className="min-w-0 flex-1">
-            <b className="block truncate text-[17px]">{u.full_name || "Ismsiz"}</b>
+            <b className="block truncate text-[1.0625rem]">{u.full_name || "Ismsiz"}</b>
             <small className="block text-mute">
-              {u.telegram_username ? <a href={`https://t.me/${u.telegram_username}`} className="font-semibold text-navy dark:text-gold-text">@{u.telegram_username}</a> : "Telegram username yo‘q"}
+              {u.telegram_username ? <a href={`https://t.me/${u.telegram_username}`} className="font-semibold text-navy ">@{u.telegram_username}</a> : "Telegram username yo‘q"}
               {u.phone && <> · <a href={`tel:${u.phone}`}>{u.phone}</a></>}{u.region && ` · ${u.region}`}
             </small>
             <div className="mt-1 flex flex-wrap gap-1.5">
@@ -88,7 +88,7 @@ export default async function AdminUser({ params }: PageProps<"/admin/foydalanuv
           </div>
         </div>
         {u.blocked_reason && <p className="rounded-xl bg-no-soft px-3 py-2 text-sm text-no">Blok sababi: {u.blocked_reason}</p>}
-        <p className="rounded-xl bg-bg px-3 py-2 text-[13px]">
+        <p className="rounded-xl bg-bg px-3 py-2 text-[.8125rem]">
           📊 {tests?.length ?? 0} test · o‘rtacha {avg ?? "—"} ball · streak {u.streak_days} kun{weak.length > 0 && ` · zaif: ${weak.map((w) => `${w.name} ${w.pct}%`).join(", ")}`}
         </p>
         <p className="text-xs text-mute">
@@ -131,7 +131,7 @@ export default async function AdminUser({ params }: PageProps<"/admin/foydalanuv
       {(u.role !== "student" || u.perms.length > 0) && (
         <Section title="Vakolat">
           <p className="text-sm">Qo‘shimcha huquqlar: {u.perms.length ? u.perms.join(", ") : "yo‘q"}{u.teacher_share != null && ` · ustoz ulushi ${u.teacher_share}%`}</p>
-          {me.role === "admin" && <Link href="/admin/xodimlar" className="mt-2 inline-block text-sm font-bold text-navy dark:text-gold-text">Huquqlarni o‘zgartirish →</Link>}
+          {me.role === "admin" && <Link href="/admin/xodimlar" className="mt-2 inline-block text-sm font-bold text-navy ">Huquqlarni o‘zgartirish →</Link>}
         </Section>
       )}
     </div>

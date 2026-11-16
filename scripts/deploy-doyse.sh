@@ -36,6 +36,13 @@ fi
 npx turbo run build test
 (cd "$API" && sh test/gate.sh) || { echo "❌ Test darvozasi yiqildi — deploy qilinmaydi."; exit 1; }
 toza "Build yoki testlar papkani o'zgartirdi — deploy qilinmaydi"
+# 16.11 audit: Worker hajmi darvozasi — bepul chegara 3 MiB (gzip, wrangler hisobi); 2,8 MiB (2867 KiB) dan oshsa to'xtaydi
+WOUT=$(mktemp -d)
+(cd "$API" && wrangler deploy --dry-run --outdir "$WOUT" > "$WOUT/log.txt" 2>&1) || { cat "$WOUT/log.txt"; echo "❌ wrangler deploy --dry-run yiqildi — deploy qilinmaydi."; exit 1; }
+WGZ=$(sed -n 's/.*gzip: \([0-9.]*\) KiB.*/\1/p' "$WOUT/log.txt" | tail -1)
+[ -n "$WGZ" ] || { cat "$WOUT/log.txt"; echo "❌ Worker hajmini o'lchab bo'lmadi — deploy qilinmaydi."; exit 1; }
+awk -v g="$WGZ" 'BEGIN { exit !(g <= 2867) }' || { echo "❌ Worker hajmi (gzip) $WGZ KiB > 2867 KiB — deploy qilinmaydi. Katta banklarni (fanoyin_data.mjs) R2/D1 ga ko'chiring."; exit 1; }
+echo "Worker hajmi (gzip): $WGZ KiB / 2867 KiB"; rm -rf "$WOUT"
 # .env.example — bo'sh namuna fayllar ruxsat; haqiqiy .env, .dev.vars, token fayllari — to'xtatiladi
 if git ls-files | grep -vE "(^|/)\.env\.example$" | grep -E "(^|/)\.dev\.vars|(^|/)\.env|\.wshim|_demo\.json|cf_token|sinov\.env$"; then echo "❌ Maxfiy fayl gitda — deploy qilinmaydi."; exit 1; fi
 [ -z "$QURUQ" ] || { echo "✅ QURUQ: tekshiruvlar o'tdi, hech narsa chiqarilmadi."; exit 0; }

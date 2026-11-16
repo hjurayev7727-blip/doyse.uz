@@ -79,7 +79,7 @@ export function ReadAll({ ids }: { ids: number[] }) {
   const router = useRouter();
   if (!ids.length) return null;
   return (
-    <button type="button" className="text-[13px] font-extrabold" style={{ color: "var(--acc-text)" }}
+    <button type="button" className="text-[.8125rem] font-extrabold" style={{ color: "var(--acc-text)" }}
       onClick={async () => { await markNewsSeen(ids).catch(() => {}); router.refresh(); }}>
       Hammasi o‘qildi
     </button>

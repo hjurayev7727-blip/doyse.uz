@@ -29,7 +29,7 @@ function fx19(){const v=document.querySelector('.v19');if(!v)return;IO19?.discon
 /* ---------- 364–366: daraja testi → shaxsiy reja; kirgan talabaga mahorat ---------- */
 const planGet=()=>{try{return JSON.parse(sget('dy_plan')||'null')}catch{return null}};
 function mastery19(){if(guest||!MEOK)return '';const F=(STATS.fans||[]).filter(f=>f.st==='open');
- return `<div class="ms19"><h3>Mahoratingiz</h3>${F.map(f=>{const p=fanProg(f.id),pc=p[1]?Math.round(p[0]/p[1]*100):0;return `<div class="mr19"><span>${esc(f.n)}</span><b>${pc}%</b><i><s style="width:${pc}%;background:${fanColor(f.id)}"></s></i></div>`}).join('')}<div class="mr19"><span>Aniqlik</span><b>${ME.acc||0}%</b><i><s style="width:${ME.acc||0}%"></s></i></div></div>`}
+ return `<div class="ms19"><h3>Mahoratingiz</h3>${F.map(f=>{const pc=fanPct(f.id);return `<div class="mr19"><span>${esc(f.n)}</span><b>${pc}%</b><i><s style="width:${pc}%;background:${fanColor(f.id)}"></s></i></div>`}).join('')}<div class="mr19"><span>Aniqlik</span><b>${ME.acc||0}%</b><i><s style="width:${ME.acc||0}%"></s></i></div></div>`}
 let DR=null;
 function drStart(fan){DR={fan,q:[],i:0,ok:[],ld:1};const T=fanTopics(fan),n=Math.min(5,T.length),pick=Array.from({length:n},(_,j)=>T[Math.floor(j*T.length/n)]);
  Promise.all(pick.map(t=>{const g=(t.games||[]).find(x=>x.type==='quiz')||t.games?.[0];return g?fetch(`/api?action=oyin&id=${encodeURIComponent(g.id)}`).then(r=>r.json()).then(x=>{const L=(x.items||[]).filter(i=>i.o&&i.o.length>=2&&i.o.length<=4);return L.length?{t,it:L[Math.floor(Math.random()*L.length)]}:null}).catch(()=>null):null}))

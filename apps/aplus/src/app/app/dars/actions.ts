@@ -55,7 +55,6 @@ export async function paymeGroupUrl(option: string, group: number): Promise<{ ur
   const cfg = paymeEnv();
   if (!cfg) return { url: null };
   const admin = createSupabaseAdmin();
-  await admin.rpc("end_expired_sales");
   const { data, error } = await admin.rpc("create_payme_group_order", { p_user: userId, p_group: group, p_option: option });
   const r = data as { ok: boolean; code?: string; amount_uzs?: number } | null;
   if (error || !r?.ok || !r.code || !r.amount_uzs) {

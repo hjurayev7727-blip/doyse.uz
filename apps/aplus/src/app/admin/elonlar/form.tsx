@@ -9,7 +9,7 @@ export type AnnValues = {
 };
 const TAGS = [["yangilik", "Yangilik"], ["musobaqa", "Musobaqa"], ["aksiya", "Aksiya"], ["hamkor", "Hamkor"]] as const;
 const SW: Record<string, [string, string, string]> = {
-  gold: ["#FFC94D", "#D9921A", "#4A2C00"], blue: ["#706C62", "#373530", "#fff"], green: ["#12B76A", "#0A7F49", "#fff"],
+  gold: ["#F5B400", "#D9921A", "#4A2C00"], blue: ["#706C62", "#373530", "#fff"], green: ["#12B76A", "#0A7F49", "#fff"],
   purple: ["#6D685E", "#4C4842", "#fff"], red: ["#E5394B", "#B02232", "#fff"], navy: ["#1C1B19", "#0B0A09", "#fff"],
 };
 
@@ -41,7 +41,7 @@ export function AnnForm({ v, error }: { v: AnnValues; error?: string | null }) {
         <div className="fld"><label htmlFor="a-bt">Tugma matni</label><input id="a-bt" name="button_text" maxLength={40} className="inp" defaultValue={v.button_text} placeholder="Qatnashaman" /></div>
         <div className="fld"><label htmlFor="a-ac">Amal</label><input id="a-ac" name="action" className="inp" defaultValue={v.action} placeholder="startapp=musobaqa" /></div>
       </div>
-      <p className="-mt-1 mb-2.5 text-[11.5px] font-bold text-mute">Amal: ilova yo‘li (/app/…), shu bot Mini App’i (startapp=…) yoki hamkor (tg:doyse_uz_bot?startapp=…). Sayt havolasi emas.</p>
+      <p className="-mt-1 mb-2.5 text-[.75rem] font-bold text-mute">Amal: ilova yo‘li (/app/…), shu bot Mini App’i (startapp=…) yoki hamkor (tg:doyse_uz_bot?startapp=…). Sayt havolasi emas.</p>
       <div className="fld"><label>Rang</label>
         <div className="sws">
           {Object.entries(SW).map(([k, [c]]) => (

@@ -4,15 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>DOYSE</title>
-<script>/* 16.11 Mini App v6: yangi interfeys (m6.js). Profil → «Eski ko‘rinish» — localStorage.m6_old="1" (2 hafta). Jonli seminar xonasi, hub, sertifikat, duel havolasi — eski oqimda qoladi. */
-window.M6=(function(){try{if(localStorage.getItem("m6_old")==="1")return false}catch(e){}if(/[?&](room|hub|cert|duel|dk|print)=/.test(location.search))return false;
-/* 16.11: t.me/…?startapp=r_KOD|hub_…|duel_…|cert_… — parametr URL da emas, tgWebAppStartParam / tgWebAppData.start_param da keladi; bunday kirish eski oqimga (xona/hub/duel/sertifikat u yerda ochiladi) */
-var sp="";try{var h=new URLSearchParams(location.hash.slice(1));sp=h.get("tgWebAppStartParam")||new URLSearchParams(location.search).get("tgWebAppStartParam")||new URLSearchParams(h.get("tgWebAppData")||"").get("start_param")||""}catch(e){}
-return !/^(r|hub|duel|cert|dk|dip)_/.test(sp)})();if(window.M6)document.documentElement.className="m6"</script>
+<script>/* 16.11 Mini App v6: yangi interfeys (m6.js). Profil → «Eski ko‘rinish» — localStorage.m6_old="1" (2 hafta). room/duel/hub/prem/paid havolalarini m6 o‘zi o‘qiydi (m6route);
+   v6 da dvigateli yo‘q oqimlar (jonli seminar xonasi, jonli duel, sertifikat, uyga vazifa) — m6 sahifani «eski=1» bilan qayta ochadi. */
+window.M6=(function(){try{if(localStorage.getItem("m6_old")==="1")return false}catch(e){}return !/[?&](cert|dk|print|eski)=/.test(location.search)})();if(window.M6)document.documentElement.className="m6"</script>
 <link rel="manifest" href="manifest.json">
 <!-- v6 X: shriftlar o‘zimizda (site/fonts, woff2, lotin + kirill) — Google Fonts so‘rovi yo‘q -->
-<script>if(!M6)document.write('<link rel="preload" href="fonts/manrope-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>')</script>   <!-- m6.css Manrope lotinni ishlatmaydi -->
-<link rel="preload" href="fonts/bricolage-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>
+<script>document.write(M6?'<link rel="preload" href="fonts/bricolage-latin.woff2?v=1" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/golos-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>':'<link rel="preload" href="fonts/manrope-latin.woff2?v=1" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/bricolage-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>')</script>   <!-- 16.11: m6 — o‘z shriftlari (Manrope m6 da ishlatilmaydi); eski ko‘rinish — Manrope + Bricolage -->
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png?v=2">
@@ -427,7 +424,7 @@ body:has(#home.hide) #m6back{display:none}</style>
   </div>
  </div>
 </div>
-<div id="modal" class="hide" onclick="if(event.target===this)closeModal()"><div id="modalIn"></div></div>
+<div id="modal" class="hide" onclick="if(event.target===this)closeModal()"><div id="modalIn" class="lg-s"></div></div>
 <div id="netbar" role="status">⚠ Internet aloqasi yo‘q — qayta ulanmoqda…</div>
 <div id="app">
 
@@ -453,7 +450,7 @@ body:has(#home.hide) #m6back{display:none}</style>
 
  <div id="home" class="hide"><div id="qvzHome" style="padding:0 16px"></div><div id="homeA"></div></div>
  <div id="mashq" class="hide sec"><div id="mqTools"></div><div id="path"></div></div>
- <div id="sheet" onclick="if(event.target===this&&!(typeof cBusy==='function'&&cBusy()))closeSheet()"><div id="sheetIn"></div></div>
+ <div id="sheet" onclick="if(event.target===this&&!(typeof cBusy==='function'&&cBusy()))closeSheet()"><div id="sheetIn" class="lg-s"></div></div>
 
  <!-- YAKKA O'YIN -->
  <div id="play" class="hide">
@@ -474,7 +471,7 @@ body:has(#home.hide) #m6back{display:none}</style>
  <div id="jild" class="hide sec"></div>
  <div id="cls" class="hide sec"></div>
 
- <div id="nav" class="hide"><div id="navIn">
+ <div id="nav" class="hide"><div id="navIn" class="lg-s">
   <div class="nbt on" data-v="home" onclick="go('home')"><span class="i"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span>Bosh</div>
   <div class="nbt" data-v="mashq" onclick="go('mashq')"><span class="i"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg></span>Mashq<span id="mBadge" class="badge hide">0</span></div>
   <div class="nbt" data-v="cls" onclick="go('cls')"><span class="i"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg></span>Seminar</div>
@@ -502,10 +499,10 @@ function toast(t){try{console.log(t)}catch(e){}}function yFu(){return 0}
 // v21: startapp parametri (t.me/doyse_uz_bot?startapp=hub_contest) → odatdagi URL parametrlari (room, hub, duel, cert, prem, diplom)
 (function(){try{const h=new URLSearchParams(location.hash.slice(1));let sp=h.get('tgWebAppStartParam')||new URLSearchParams(location.search).get('tgWebAppStartParam')||'';if(!sp)sp=new URLSearchParams(h.get('tgWebAppData')||'').get('start_param')||'';
  sp=sp.replace(/[^A-Za-z0-9_-]/g,'').slice(0,64);if(!sp)return;const q=new URLSearchParams(location.search);if(q.get('sp')===sp)return;
- const x=sp.match(/^(r|hub|duel|cert|dip)_([A-Za-z0-9_]+)$/);if(x&&x[1]==='dip'){location.replace('diploma?d='+x[2]+location.hash);return}
+ const x=sp.match(/^(r|hub|duel|cert|dip|paid)_([A-Za-z0-9_]+)$/);if(x&&x[1]==='dip'){location.replace('diploma?d='+x[2]+location.hash);return}
  // v33 (S2): doska QR oddiy kamera bilan skanerlangan — ustoz paneliga (panel dk.pair qiladi); panel talabani qaytarsa — sikl bo'lmasin
  if(/^dk_/.test(sp)&&!sessionStorage.getItem('dyDk')){sessionStorage.setItem('dyDk','1');location.replace('panel?dk='+sp.slice(3)+location.hash);return}
- if(x)q.set({r:'room',hub:'hub',duel:'duel',cert:'cert'}[x[1]],x[2]);if(sp==='pay'||sp==='prem')q.set('prem','1');
+ if(x)q.set({r:'room',hub:'hub',duel:'duel',cert:'cert',paid:'paid'}[x[1]],x[2]);   // paid_<id> — Payme’dan qaytishif(sp==='pay'||sp==='prem')q.set('prem','1');
  q.set('sp',sp);history.replaceState(null,'',location.pathname+'?'+q.toString()+location.hash)}catch(e){}})();
 /* ================= holat ================= */
 // v22: «Talaba ko'zi bilan» (admin/ustoz paneldan): alohida xotira (dyko_), natija serverga yozilmaydi, jonli seminarga qo'shilmaydi
@@ -587,7 +584,7 @@ function docHTML(d,locked){
   (/konvert/i.test(d.tur)?'<div class="stamp">MUHRLANGAN</div>':'<div class="stamp">MAXFIY</div>')+
   '<div class="ds">'+esc(d.sarlavha)+'</div><div class="dm">'+esc(d.matn)+'</div></div>';
 }
-function openDoc(id){const d=evGet(id);if(!d)return;openModal(docHTML(d,false)+'<button class="btn ghost mt" onclick="closeModal()">Yopish</button>')}
+function openDoc(id){const d=evGet(id);if(!d)return;openModal(docHTML(d,false)+'<button class="btn ghost lg-b mt" onclick="closeModal()">Yopish</button>')}
 function openModal(h){$('modalIn').innerHTML=h;$('modal').classList.remove('hide')}
 function closeModal(){$('modal').classList.add('hide')}
 
@@ -792,7 +789,7 @@ function profileForm(){
   '<label for="pfPin" class="dim" style="display:block;font-size:12px;margin-top:12px">4 xonali PIN</label><input id="pfPin" type="password" inputmode="numeric" maxlength="4" value="'+esc(ME.pin||'')+'" style="width:100%;box-sizing:border-box;background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:12px;color:var(--txt);font-size:20px;letter-spacing:8px;text-align:center;margin-top:6px">'+
   '<div class="dim" style="font-size:12px;margin-top:6px;line-height:1.45">Boshqa telefonda natijani tiklash uchun aynan shu ism va PIN kerak bo‘ladi.</div>'+
   '<div id="pfErr" role="alert" style="color:var(--bad);font-size:13px;min-height:18px;margin-top:8px"></div>'+
-  '<button class="btn" id="pfOk">Saqlash</button><button class="btn ghost mt" onclick="closeModal()">Bekor qilish</button>');
+  '<button class="btn" id="pfOk">Saqlash</button><button class="btn ghost lg-b mt" onclick="closeModal()">Bekor qilish</button>');
  $('pfOk').onclick=async()=>{const n=$('pfName').value.replace(/[<>"`\\{}]/g,'').replace(/\s+/g,' ').trim().slice(0,40),p=$('pfPin').value.trim();
   if(!nameOk(n)){$('pfErr').textContent=errTxt('name');return}
   if(!/^\d{4}$/.test(p)){$('pfErr').textContent='PIN 4 ta raqamdan iborat bo‘lishi kerak';return}
@@ -880,7 +877,7 @@ function openSheet(mid){
   h+='<div class="stgrow prem" onclick="premSheet()"><div class="ic">⭐</div><div class="t">'+STAGE_META[s][0]+'<div class="dim" style="font-size:12px;font-weight:600">'+n+' ta savol · Premium</div></div><div class="st">🔒</div></div>'})}
  h+='<div class="stgrow" onclick="closeSheet();mosStart(\''+mid+'\')"><div class="ic">🧩</div><div class="t">Moslashtirish<div class="dim" style="font-size:12px;font-weight:600">Atama ↔ ta’rif</div></div><div class="st"></div></div>';   /* 13.10 QARORLAR-QUIZ-NURPAY 22 */
  if(/^m(0[1-9]|10)$/.test(mid))h+='<div class="stgrow" onclick="closeSheet();modeStart(\'t\',\''+mid+'\')"><div class="ic">📘</div><div class="t">Darslik testi<div class="dim" style="font-size:12px;font-weight:600">Rustambayev, Nurmuhammedova (2026) · manbasi bilan</div></div><div class="st"></div></div>';   /* 13.10 QARORLAR-DARSLIK 22 */
- h+='<button class="btn ghost mt" onclick="closeSheet();go(\'jild\')">📁 Shu ishning dalillari</button>';
+ h+='<button class="btn ghost lg-b mt" onclick="closeSheet();go(\'jild\')">📁 Shu ishning dalillari</button>';
  $('sheetIn').innerHTML=h;$('sheet').classList.add('on');
 }
 function closeSheet(){$('sheet').classList.remove('on','full')}
@@ -929,7 +926,7 @@ function nextQ(){if(G.over)return;G.idx++;if(G.idx>=G.ids.length)endStage();else
 async function quitStage(){if(!await xConfirm('Bosqichdan chiqasizmi? Natija saqlanmaydi.',{ok:'Chiqish',no:'Davom etish',danger:1}))return;stopTimer();go('home');if(G&&G.mid)openSheet(G.mid)}
 function failStage(){show('res');
  $('res').innerHTML='<div style="font-size:52px">💥</div><h2 style="margin:12px 0">Ish to‘xtadi</h2><div class="dim">Jonlar tugadi. Xatolar jildga yozildi — moddani qayta o‘qib, yana urinib ko‘ring.</div>'+
-  '<button class="btn mt" onclick="startStage(G.mid,G.s)">Qayta urinish</button><button class="btn ghost mt" onclick="go(\'home\')">Yo‘lga qaytish</button>';}
+  '<button class="btn mt" onclick="startStage(G.mid,G.s)">Qayta urinish</button><button class="btn ghost lg-b mt" onclick="go(\'home\')">Yo‘lga qaytish</button>';}
 function endStage(){
  stopTimer();try{setTimeout(pushMe,400)}catch(e){}
  if(G.review){show('res');sWIN();$('res').innerHTML='<div style="font-size:52px">🧹</div><h2 style="margin:12px 0">Jild tozalandi</h2><div class="xpbig">+'+G.xp+'</div><div class="lbl">PRESTIJ</div><button class="btn mt" onclick="go(\'mist\')">Davom etish</button>';addXP(G.xp);return}
@@ -1013,9 +1010,9 @@ function renderStat(){
  h+='<div class="v3H">Natijalar</div><div class="card glass"><div class="rowline"><div style="flex:1">Bu hafta</div><b style="color:var(--gold)">'+wk+' prestij</b></div></div>'+semHist()+'<div class="card glass" onclick="topOpen('+(ME&&ME.sgr?'\'liga\'':'')+')" style="cursor:pointer;display:flex;justify-content:space-between;align-items:center"><span>📊 '+(ME&&ME.sgr?'Jamoalar ligasi va reyting':'Haftalik reyting')+'</span><b>›</b></div>';   // v32 (B2): liga — topOpen oynasida
  h+='<div class="v3H">Premium</div><div class="card glass" onclick="premSheet()" style="cursor:pointer">'+(PREM.on?(PREM.free?'⭐ Premium — guruhingiz uchun bepul':'⭐ Premium · '+fmtDate(PREM.until)+' gacha'):'Bepul tarif · <b style="color:var(--gold)">Premium imkoniyatlari ›</b>')+'</div>';
  h+=(typeof xViewCard==='function'?xViewCard():'')+'<div class="v3H">Sozlamalar</div><div class="card glass"><div id="langBox" style="margin:2px 0 10px"></div>'+
-  '<button class="btn ghost" onclick="SND=!SND;sv(\'snd\',SND);renderStat()">'+(SND?'🔊 Ovoz: yoqilgan':'🔇 Ovoz: o‘chirilgan')+'</button>'+
-  (TGW&&TGW.initData&&!KO&&!ld('nch',0)?'<button class="btn ghost mt" onclick="renameMe()">✏️ Ismni tuzatish (1 marta)</button>':'')+
-  (TGW&&TGW.initData?'':'<button class="btn ghost mt" onclick="logoutMe()">⎋ Profildan chiqish</button>')+'</div>';
+  '<button class="btn ghost lg-b" onclick="SND=!SND;sv(\'snd\',SND);renderStat()">'+(SND?'🔊 Ovoz: yoqilgan':'🔇 Ovoz: o‘chirilgan')+'</button>'+
+  (TGW&&TGW.initData&&!KO&&!ld('nch',0)?'<button class="btn ghost lg-b mt" onclick="renameMe()">✏️ Ismni tuzatish (1 marta)</button>':'')+
+  (TGW&&TGW.initData?'':'<button class="btn ghost lg-b mt" onclick="logoutMe()">⎋ Profildan chiqish</button>')+'</div>';
  setTimeout(()=>langPick($('langBox')),0);
  $('stat').innerHTML=h;
 }
@@ -1077,7 +1074,7 @@ async function pollRun(){if(!RT.room)return;
 try{document.addEventListener('visibilitychange',()=>{if(!document.hidden&&RT.room){if(!RT.ws)rtConnect();pollKick(0)}})}catch(e){}
 
 /* ---- xona ---- */
-const EVB='<button class="btn ghost small evB" onclick="go(\'jild\')">🗂 Dalillar</button>';
+const EVB='<button class="btn ghost lg-b small evB" onclick="go(\'jild\')">🗂 Dalillar</button>';
 function renderCls(){
  if(!CR){
   $('cls').innerHTML='<div class="xhdr" style="padding-top:8px"><span class="lg">'+XL.full(36)+XL.wm()+'</span>'+EVB.replace('btn ghost small evB','xpill')+'</div>'+   // v6 X
@@ -1247,8 +1244,8 @@ function endScreen(box,st){
   '<div class="xwt"><div class="hd">'+xShield(ME.team,30)+'<div style="flex:1;min-width:0"><small>Sizning hissangiz</small><b style="font-size:24px">'+(ps?'+'+ps[2]+' ball':ok+' to‘g‘ri')+'</b></div><div style="text-align:right"><b>'+ok+' / '+tot+'</b><small>to‘g‘ri</small></div></div>'+
   (ids.length?'<div class="xqrow">'+ids.slice(0,20).map((k,i)=>'<i class="'+(R[k]?'':'x')+'">'+(i+1)+'</i>').join('')+'</div>':'')+sp+'</div>'+
   (nm?'<button class="btn mt" onclick="go(\'mist\')">🗂 '+nm+' ta xatoni ko‘rish</button><div class="xwait">Xatolar jildiga qo‘shildi</div>':'<button class="btn mt" onclick="go(\'mist\')">🔁 Xatolarim ustida ishlash</button>')+
-  '<button class="btn ghost mt" onclick="go(\'jild\')">📁 Ochilgan dalillarni o‘qish</button>'+
-  (typeof v3ShareSheet==='function'?'<button class="btn ghost mt" onclick="v3SemShare('+ok+','+tot+','+(ps?ps[2]:'null')+')">📸 Natijani ulashish / Story</button>':'');   // v30
+  '<button class="btn ghost lg-b mt" onclick="go(\'jild\')">📁 Ochilgan dalillarni o‘qish</button>'+
+  (typeof v3ShareSheet==='function'?'<button class="btn ghost lg-b mt" onclick="v3SemShare('+ok+','+tot+','+(ps?ps[2]:'null')+')">📸 Natijani ulashish / Story</button>':'');   // v30
 }
 // v6 X: javobdan keyin kutish — jamoalar jonli jadvali, qolgan vaqt va keyingi savol (#20); faqat raqamlar yangilanadi
 function xWaitHtml(done){const TT=((META&&META.tot)||[]).slice().sort((a,b)=>b.p-a.p),mx=Math.max(1,...TT.map(x=>x.p||0)),qi=Number(META&&META.qi)||0,qn=Number(META&&META.qn)||0;
@@ -1469,11 +1466,11 @@ async function premPlans(){
   else{   // 09.10: Payme — birinchi va asosiy; Click va qo'lda to'lov — pastda, ikkinchi darajali
    h+=payPaymeHtml(r);
    if(r.methods.click)h+='<button class="btn'+(r.methods.payme?' ghost':'')+' mt" onclick="premPay(\'click\')">Click orqali to‘lash</button>';
-   if(r.methods.manual)h+='<div class="card glass mt" style="font-size:13.5px;line-height:1.5"><b>Qo‘lda to‘lov</b><div class="notr" style="margin:6px 0">'+esc(r.manual)+'</div>'+(r.pending?'<div style="color:var(--gold)">⏳ So‘rovingiz o‘qituvchida — tasdiqlanishini kuting.</div>':'<input id="payNote" maxlength="200" placeholder="Izoh: qachon, qaysi kartadan" style="width:100%;box-sizing:border-box"><button class="btn ghost mt" onclick="premPay(\'manual\')">To‘lov qildim</button>')+'</div>';
+   if(r.methods.manual)h+='<div class="card glass mt" style="font-size:13.5px;line-height:1.5"><b>Qo‘lda to‘lov</b><div class="notr" style="margin:6px 0">'+esc(r.manual)+'</div>'+(r.pending?'<div style="color:var(--gold)">⏳ So‘rovingiz o‘qituvchida — tasdiqlanishini kuting.</div>':'<input id="payNote" maxlength="200" placeholder="Izoh: qachon, qaysi kartadan" style="width:100%;box-sizing:border-box"><button class="btn ghost lg-b mt" onclick="premPay(\'manual\')">To‘lov qildim</button>')+'</div>';
   }
   if(r.on&&!r.temp)h+='<div class="dim" style="font-size:12.5px;margin-top:8px">To‘lov qilsangiz, muddat joriy muddat oxiridan uzaytiriladi'+(r.until>Date.now()&&!r.trial&&!r.grace?' — <b style="color:var(--gold)">+3 kun bonus</b>':'')+'.</div>';
  }
- h+='<div id="payErr" style="color:var(--bad);font-size:13px;min-height:18px;margin-top:8px"></div><button class="btn ghost mt" onclick="closeSheet()">Yopish</button>';
+ h+='<div id="payErr" style="color:var(--bad);font-size:13px;min-height:18px;margin-top:8px"></div><button class="btn ghost lg-b mt" onclick="closeSheet()">Yopish</button>';
  $('sheetIn').innerHTML=h;
 }
 async function premTrial(){if(KO)return koNo();try{const r=await api(Object.assign({a:'sub.trial'},progId()));if(r.ok){closeSheet();await syncCfg(true);sWIN();alert('🎁 Sinov boshlandi, muddati: '+fmtDate(r.until));if(!$('stat').classList.contains('hide'))renderStat()}else $('payErr').textContent=r.err==='used'?'Sinov muddati avval ishlatilgan.':r.err==='tgonly'?'Sinov faqat Telegram orqali kirgan profilga beriladi. @doyse_uz_bot orqali kiring.':'Xato: '+r.err}catch(e){$('payErr').textContent='Internet aloqasi yo‘q — tarmoqni tekshirib, javobni qayta bosing.'}}
@@ -1504,7 +1501,7 @@ async function tahlilSheet(){
   return '<div style="margin:8px 0"><div style="display:flex;font-size:13.5px"><div style="flex:1">'+esc((m.n||'')+' · '+(m.mavzu||x.mid))+'</div><b style="color:'+c+'">'+x.score+'%</b></div><div style="height:6px;border-radius:9px;background:var(--line);margin-top:4px"><div style="height:6px;border-radius:9px;width:'+x.score+'%;background:'+c+'"></div></div>'+
   '<div class="dim" style="font-size:11.5px;margin-top:3px">'+(x.semN?'seminar: '+x.semOk+'/'+x.semN:'')+(x.maxStars?(x.semN?' · ':'')+'yakka mashq: '+x.stars+'/'+x.maxStars+' ★':'')+'</div></div>'}).join('')+'</div>';
  if(r.hard.length)h+='<div class="card glass"><div style="font-size:12px;letter-spacing:2px;color:var(--gold);font-weight:900;margin-bottom:6px">ENG KO‘P XATO QILINGAN SAVOLLAR</div>'+r.hard.map(x=>'<div class="rowline"><div style="flex:1;font-size:13px">'+esc(x.t)+'</div><div style="color:var(--bad);font-weight:800;font-size:12px;white-space:nowrap">× '+x.wrong+'</div></div>').join('')+'</div>';
- h+='<button class="btn ghost mt" onclick="closeSheet()">Yopish</button>';
+ h+='<button class="btn ghost lg-b mt" onclick="closeSheet()">Yopish</button>';
  $('sheetIn').innerHTML=h;
 }
 
@@ -1518,7 +1515,8 @@ function miniTheme(){if(!TGW)return;
 let TGP=null,TGW=null;
 const IN_TG=/tgWebAppData=/.test(location.hash);
 // tezlik-v6: telegram-web-app.js 3 s ichida yuklanmasa — ilova usiz davom etadi
-function loadTgJs(){return new Promise(r=>{if(window.Telegram&&Telegram.WebApp)return r(true);setTimeout(()=>r(!!(window.Telegram&&Telegram.WebApp)),3000);const s=document.createElement('script');s.src='https://telegram.org/js/telegram-web-app.js';s.onload=()=>r(!!(window.Telegram&&Telegram.WebApp));s.onerror=()=>r(false);document.head.appendChild(s)})}
+let NETK=1;   // «Qayta urinish» bosilganda kutish vaqtlari oshadi (sekin tarmoq)
+function loadTgJs(){return new Promise(r=>{if(window.Telegram&&Telegram.WebApp)return r(true);setTimeout(()=>r(!!(window.Telegram&&Telegram.WebApp)),3000*NETK);const s=document.createElement('script');s.src='https://telegram.org/js/telegram-web-app.js';s.onload=()=>r(!!(window.Telegram&&Telegram.WebApp));s.onerror=()=>r(false);document.head.appendChild(s)})}
 // Bot orqali kirish talab qilinganda (ro'yxatdan o'tmagan / tgreq)
 let TG_GATED=0,LEC=0;
 // ma'ruza (20.10): QR dagi xona bir nechta guruhniki bo'lsa — ro'yxatsiz talaba ham ism yozib, guruhini tanlab kiradi (bot shart emas)
@@ -1537,6 +1535,11 @@ function tgGate(inTg){
   (inTg?'':'<a class="btn mt" id="wlBtn" style="display:block;text-decoration:none" href="#" onclick="event.preventDefault();webLogin()">Telegram orqali kirish ▸</a><div class="dim" id="wlSt" aria-live="polite" style="font-size:13.5px;line-height:1.5;margin-top:10px"></div>')+
   (link?'<a class="btn '+(inTg?'':'ghost ')+'mt" style="display:block;text-decoration:none" href="'+link+'"'+(inTg?' onclick="event.preventDefault();try{TGW.openTelegramLink(this.href);TGW.close()}catch(e){location.href=this.href}"':'')+'>'+(inTg?'Botni ochish ▸':'Telegram ilovasida ochish')+'</a>':'')+'</div>';
  if(!inTg){const w=ld('wlm',null);if(w&&Date.now()-w.t<5*60e3)webLogin(w)}}
+// 16.11 (P0): sekin tarmoqda yangi odam «botda ro'yxatdan o'ting» ekraniga tushardi — tarmoq xatosi alohida, «Qayta urinish» bilan
+function netGate(){show('onb');$('obPick').style.display='none';$('obSub').textContent='';
+ let g=$('tgGateBox');if(!g){g=document.createElement('div');g.id='tgGateBox';$('obPick').parentNode.insertBefore(g,$('obPick'))}
+ g.innerHTML='<div class="glass" role="alert" style="padding:20px;margin-top:10px;text-align:center"><div style="font-weight:900;font-size:1.125rem;margin:8px 0">Internet sekin</div><div class="dim" style="font-size:.875rem;line-height:1.5">DOYSE serveriga ulanib bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.</div><button class="btn mt" id="netRetry" style="min-height:44px" onclick="netRetry()">Qayta urinish</button></div>'}
+async function netRetry(){const b=$('netRetry');if(b){b.disabled=true;b.textContent='Ulanmoqda…'}NETK=Math.min(4,NETK+1);if(window._tgFlow)await window._tgFlow()}
 // Brauzer (Telegramsiz): sayt sessiyasi (dy_web — doyse.uz bilan bitta) initData o'rnida; Telegram'ga xos amallar oddiy havola yoki jim o'tadi
 function webTok(v){try{if(v===undefined){const t=localStorage.getItem('dy_web')||'';return /^[a-z0-9]{32}$/.test(t)?t:''}v?localStorage.setItem('dy_web',v):localStorage.removeItem('dy_web')}catch(e){}return ''}
 function webTGW(tok){const no=()=>{},open=u=>{location.href=u};
@@ -1571,13 +1574,14 @@ async function miniKo(){
   const u=new URL(location.href);u.searchParams.set('ko','1');location.replace(u.toString());return 1}catch(e){return 0}}
 async function tgBoot(){
  if(!IN_TG){const w=webTok();if(!w)return false;TGW=webTGW(w)}
- else{if(!await loadTgJs())return false;
+ else{if(!await loadTgJs())return 'net';   // Telegram ichida skript yuklanmadi — tarmoq, ro'yxat emas
  TGW=Telegram.WebApp;try{TGW.ready();TGW.expand();miniTheme()}catch(e){}}
  if(!TGW.initData)return false;
- BM('tgjs');let r;try{r=await api({a:'tg.auth',init:TGW.initData,gr:(ME&&ME.gr)||undefined,fan:(ME&&ME.fan)||undefined,room:ROOMP||undefined},10000)}catch(e){return false}
+ BM('tgjs');let r;try{r=await api({a:'tg.auth',init:TGW.initData,gr:(ME&&ME.gr)||undefined,fan:(ME&&ME.fan)||undefined,room:ROOMP||undefined},10000*NETK)}catch(e){return 'net'}
  BM('auth');if(r&&r.err==='init'&&TGW.web){webTok(null);sv('me',null);location.reload();return 'stop'}   // sayt sessiyasi eskirgan — keshdagi bosh sahifa emas, kirish ekrani
  if(r&&r.err==='noreg'){TG.bot=r.bot||TG.bot;return 'reg'}   // v21: ro'yxat ilova ichida (botga chiqmasdan)
- if(!r||!r.ok)return false;
+ if(!r)return 'net';
+ if(!r.ok)return false;
  // v10: til tanlanmagan bo'lsa — botdagi til
  try{if(!localStorage.getItem('dy_lang')&&r.lang&&r.lang!==LANG){localStorage.setItem('dy_lang',r.lang);location.reload();return 'stop'}}catch(e){}
  if(r.teacher&&location.hostname==='mini.doyse.uz'&&await miniKo())return 'stop';   // 15.11: ustoz/admin yangi Mini App'ni shu yerda «Demo talaba» sifatida ko'radi (natija yozilmaydi); chiqish — doyse.uz paneli
@@ -1633,14 +1637,13 @@ function regStart(){
  $('obSub').textContent='Xush kelibsiz! Familiya va ismingizni tekshiring';
  $('obPickBtn').textContent='Boshlash ▸';
  if(REG_CLS){$('obSub').textContent='⚡ Sinf Blitsi — familiya va ismingizni yozing';$('obPickBtn').textContent='O‘yinga kirish ▸';return}   // DHN: ortiqcha so'rovlarsiz
- try{TGW.requestWriteAccess&&TGW.isVersionAtLeast('6.9')&&TGW.requestWriteAccess()}catch(e){}   // bot xabar yubora olsin (seminar, natija)
 }
 // Telegramga ulanmagan eski profil (saytda PIN bilan) — «Bu sizmisiz?» (natijasi qo'shiladi)
 function regSimilar(list,name){
  REG_SIM=list;
  $('obErr2').innerHTML='<div style="color:var(--txt);font-weight:800;margin-bottom:6px">Shu ism bilan avval yaratilgan profil bor. Bu sizmisiz?</div>'+
-  list.map((x,i)=>'<button class="btn ghost mt" style="width:100%" onclick="REG_PICK=REG_SIM['+i+'].pk;REG_FRESH=0;obDone2()">✅ '+esc(x.name)+(x.gr&&x.gr!=='MEHMON'?' · '+esc(x.gr)+'-guruh':'')+'</button>').join('')+
-  '<button class="btn ghost mt" style="width:100%" onclick="REG_PICK=\'\';REG_FRESH=1;obDone2()">Yo‘q, men yangi — '+esc(name)+'</button>';
+  list.map((x,i)=>'<button class="btn ghost lg-b mt" style="width:100%" onclick="REG_PICK=REG_SIM['+i+'].pk;REG_FRESH=0;obDone2()">✅ '+esc(x.name)+(x.gr&&x.gr!=='MEHMON'?' · '+esc(x.gr)+'-guruh':'')+'</button>').join('')+
+  '<button class="btn ghost lg-b mt" style="width:100%" onclick="REG_PICK=\'\';REG_FRESH=1;obDone2()">Yo‘q, men yangi — '+esc(name)+'</button>';
 }
 async function regDo(){
  const name=($('obName').value||'').replace(/[<>"`\\{}]/g,'').replace(/\s+/g,' ').trim().slice(0,40);
@@ -1650,15 +1653,17 @@ async function regDo(){
  $('obPickBtn').disabled=false;
  if(r&&r.similar){regSimilar(r.similar,r.name||name);return}
  if(r&&['needpin','pin','pinlock'].includes(r.err)){vib(80);$('obPin').closest('div').style.display='';$('obPin').focus();$('obErr2').textContent={needpin:'Bu profil PIN bilan himoyalangan — saytdagi 4 xonali PIN ni kiriting va qayta bosing.',pin:'PIN noto‘g‘ri'+(r.left!=null?' (yana '+r.left+' urinish)':'')+'.',pinlock:'Juda ko‘p urinish — keyinroq qayta urinib ko‘ring.'}[r.err];return}
- if(!r||!r.ok){vib(80);$('obErr2').textContent={net:'Internet aloqasi yo‘q — qayta bosing.',taken:'Bu profil boshqa Telegram akkauntga ulangan. Ustozingizga yozing.',pick:'Tanlov eskirdi — qayta bosing.',name:'Familiya va ismingizni to‘liq yozing.',rate:'Biroz kuting va qayta bosing.'}[r&&r.err]||('Xato: '+((r&&r.err)||'?'));return}
+ if(!r||!r.ok){vib(80);$('obErr2').textContent={net:'Internet aloqasi yo‘q — qayta bosing.',taken:'Bu profil boshqa Telegram akkauntga ulangan. Ustozingizga yozing.',pick:'Tanlov eskirdi — qayta bosing.',name:'Familiya va ismingizni to‘liq yozing.',rate:'Biroz kuting va qayta bosing.'}[r&&r.err]||'Nimadir ishlamadi — birozdan keyin qayta bosing.';return}
  TG_REG=0;TGP=r;confetti(30);sv('news20',1);sv('news21',1);   // yangi talabaga «yangilandi» oynalari kerak emas
  $('obTm').parentNode.style.display='';
  ME=meFrom(r,null);sv('me',ME);
  if(r.needTeam)return teamStart(r);
  ownSwitch();TEAMS=ld('teams',DEFAULT_TEAMS);hdr();sWIN();
- if(ROOMP)go('cls');else{go('home');introShow()}
+ if(ROOMP)go('cls');else{firstTask();go('home');introDone()}   // 16.11 (K2): ismdan keyin matnli slaydlar yo'q — darhol birinchi vazifa
  restoreMe().then(()=>{syncCfg(true);hdr()});cBootOnce();
 }
+// m6: ro'yxatdan keyin Bosh sahifa emas — bugungi vazifaning birinchi savoli (m6route ?hub=daily)
+function firstTask(){if(!window.M6)return;const u=new URL(location.href);if(u.searchParams.get('hub')||u.searchParams.get('sp'))return;u.searchParams.set('hub','daily');history.replaceState(null,'',u.toString())}
 
 /* ================= v22: Talaba ko'zi bilan ================= */
 async function koBoot(){
@@ -1698,16 +1703,19 @@ setTimeout(BMF,25000);
  const G0=ME&&ME.gr,FAST=!!(ME&&ME.stok&&!ROOMP&&!/[?&](hub|duel|cert|prem|sp|paid|pay)=/.test(location.search));
  try{if(typeof dhInstall==='function')dhInstall()}catch(e){}   // arena o'ramlari bosh sahifa chizilishidan OLDIN (aks holda JH oynalari chiqadi)
  if(FAST){try{bootMain();ownSwitch();cBootOnce()}catch(e){console.error(e)}}
+ const flow=async()=>{
  const tb=await tgBoot();BM('tb:'+tb);if(tb==='stop'||tb==='team'||tb==='reg')BMF();else setTimeout(()=>{BM('end');BMF()},0);
  if(tb==='stop')return;
  if(tb==='team'){teamStart(TGP);setTimeout(()=>{if(TEAM_MODE)cerr('onb','60 s jamoa tanlash ekranida')},60000);return}
  if(tb==='reg'){if(await lecGuest())return;regStart();return}
+ if(tb==='net'&&!(ME&&ME.stok)){netGate();return}
  if(FAST){if(ME&&ME.gr!==G0){location.reload();return}try{hdr()}catch(e){}if(window.M6&&window.m6Mount)m6Mount('re');   /* v6: Telegram tekshiruvidan keyin yangi profil bilan qayta yuklash */if(!navigator.onLine)try{netMark(false)}catch(e){}}
  else{
  if(!tb&&!(ME&&ME.stok)){if(await lecGuest())return;tgGate(IN_TG);return}      // v30: PIN bilan kirish olib tashlandi — faqat Telegram (bot) orqali
  bootMain();
  if(ME){ownSwitch();cBootOnce()}}
- if(ME&&(PAIDP||ld('payOrder',null))){const id=PAIDP||ld('payOrder',null);setTimeout(()=>premWait(id),800)}
+ if(!window.M6&&ME&&(PAIDP||ld('payOrder',null))){const id=PAIDP||ld('payOrder',null);setTimeout(()=>premWait(id),800)}   // m6: ?paid= ni o'zi tekshiradi (m6route)
+ };window._tgFlow=flow;await flow();
 })();
 setInterval(()=>{if(ME)syncCfg()},120000);
 try{if('serviceWorker' in navigator){

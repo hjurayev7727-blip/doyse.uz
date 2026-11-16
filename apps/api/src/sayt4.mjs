@@ -122,7 +122,7 @@ export const PUBLIC_SAYT4 = {
   // lokal sinov rol almashtirgichi: tokenlar bundle'da emas, faqat DEV_ROLES=1 bo'lgan lokal Worker beradi (prodda yo'q)
   async 'dev.roles'(S) {
     if (S.env?.DEV_ROLES !== '1' || !/^http:\/\/(localhost|127\.0\.0\.1)(:|$)/.test(S.env?.APP_URL || '')) return { err: 'off' };   // faqat lokal manzilda: staging'da DEV_ROLES qolib ketsa ham token bermaydi
-    const pick = async tg => (await S.db.prepare("SELECT k FROM kv WHERE k >= 'ws_' AND k < 'ws_\uffff' AND json_extract(v,'$.tg') = ? AND json_extract(v,'$.exp') > ? LIMIT 1").bind(tg, now()).first())?.k?.slice(3) || '';
+    const pick = async tg => (await S.db.prepare("SELECT k FROM kv WHERE k >= 'ws_' AND k < 'ws_\uffff' AND length(k) = 35 AND json_extract(v,'$.tg') = ? AND json_extract(v,'$.exp') > ? LIMIT 1").bind(tg, now()).first())?.k?.slice(3) || '';
     return { ok: 1, roles: [['Mehmon', ''], ['Talaba', await pick(1)], ['Creator', await pick(5)], ['Admin', await pick(3)]].filter(r => r[0] === 'Mehmon' || r[1]) };
   },
   async 'ug.report'(S, b) {

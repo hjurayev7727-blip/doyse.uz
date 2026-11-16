@@ -17,7 +17,8 @@ const ERRORS: Record<string, string> = {
   blits: "Bugungi bepul blits ishlatildi. Premium bilan — cheksiz.",
 };
 
-const COLORS = ["#2FB866", "#F0483C", "#E9568C", "#FF8A1F", "#8A63D2", "#3D9BE9", "#1FB5A8", "#C98F00"];
+// 16.11 (egasi 2d): bezak ranglari neytral — rang faqat holat uchun (to'g'ri yashil, xato qizil)
+const COLORS = ["#1B1A17", "#4A4740", "#6A655B", "#8E887D", "#3F3C36", "#5A564E", "#2B2925", "#7A756B"];
 const EMOJI = ["🇺🇿", "📜", "👪", "⚖️", "🏛️", "📘", "📗", "📙"];
 
 export default async function PracticeCatalog({ searchParams }: PageProps<"/app/mashq">) {

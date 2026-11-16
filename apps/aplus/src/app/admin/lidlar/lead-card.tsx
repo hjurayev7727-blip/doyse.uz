@@ -8,7 +8,7 @@ export type LeadRow = {
 };
 
 const STATUS = { pending: { label: "Kutmoqda", tone: "wait" }, sent: { label: "Yuborildi", tone: "ok" }, edited: { label: "Tahrirlab yuborildi", tone: "ok" }, rejected: { label: "Rad etildi", tone: "no" } } as const;
-const TEMP_TONE: Record<LeadTemp, string> = { hot: "bg-no-soft text-no", warm: "bg-amber-soft text-amber", cold: "bg-cyan-soft text-navy dark:text-cyan" };
+const TEMP_TONE: Record<LeadTemp, string> = { hot: "bg-no-soft text-no", warm: "bg-amber-soft text-amber", cold: "bg-cyan-soft text-navy " };
 const fmt = (s: string) => new Date(s).toLocaleString("uz-UZ", { timeZone: "Asia/Tashkent", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
 
 export function LeadCard({ lead, action }: { lead: LeadRow; action: (form: FormData) => Promise<void> }) {
@@ -16,7 +16,7 @@ export function LeadCard({ lead, action }: { lead: LeadRow; action: (form: FormD
   const pending = lead.status === "pending";
   return (
     <RecordCard
-      title={<><span className={`mr-2 rounded-full px-2 py-0.5 text-[11.5px] font-extrabold ${TEMP_TONE[lead.temp]}`}>{TEMP_LABEL[lead.temp]}</span>{lead.name || "—"}</>}
+      title={<><span className={`mr-2 rounded-full px-2 py-0.5 text-[.75rem] font-extrabold ${TEMP_TONE[lead.temp]}`}>{TEMP_LABEL[lead.temp]}</span>{lead.name || "—"}</>}
       sub={`#${lead.id} · ${fmt(lead.created_at)} · ${lead.channel === "bot" ? "bot" : "Mini App"}`}
       status={STATUS[lead.status]}
     >

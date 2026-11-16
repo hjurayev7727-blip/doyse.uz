@@ -1,4 +1,5 @@
 "use client";
+import { useConfirm } from "@/components/confirm";
 import { ChevronRight } from "lucide-react";
 import Link from "next/link";
 import { useActionState, useState } from "react";
@@ -18,6 +19,7 @@ export function UserList({ rows, groups, can, excel }: {
 }) {
   const [sel, setSel] = useState<Set<string>>(new Set());
   const [open, setOpen] = useState<"msg" | "prem" | "grp" | null>(null);
+  const cf = useConfirm();
   const [msg, msgAction, msgP] = useActionState(bulkMessage, null);
   const [prem, premAction, premP] = useActionState(bulkPremium, null);
   const [grp, grpAction, grpP] = useActionState(bulkAddGroup, null);
@@ -27,12 +29,13 @@ export function UserList({ rows, groups, can, excel }: {
 
   return (
     <>
+      {cf.node}
       <div className="flex items-center justify-between px-1 text-sm">
         <label className="flex items-center gap-2 font-bold">
           <input type="checkbox" checked={all} onChange={() => setSel(all ? new Set() : new Set(rows.map((r) => r.id)))} className="h-4 w-4 accent-amber-600" />
           Hammasini belgilash
         </label>
-        <a href={sel.size ? `${excel.split("?")[0]}?ids=${ids}` : excel} className="font-bold text-navy dark:text-gold-text">Excel{sel.size ? ` (${sel.size})` : ""}</a>
+        <a href={sel.size ? `${excel.split("?")[0]}?ids=${ids}` : excel} className="font-bold text-navy ">Excel{sel.size ? ` (${sel.size})` : ""}</a>
       </div>
       <ul className="card divide-y divide-line p-0!">
         {rows.map((u) => (
@@ -41,12 +44,12 @@ export function UserList({ rows, groups, can, excel }: {
             <Link href={`/admin/foydalanuvchilar/${u.id}`} className="flex min-w-0 flex-1 items-center gap-3">
               <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-gold-soft font-bold text-gold-text">{(u.full_name || "?").charAt(0).toUpperCase()}</span>
               <span className="min-w-0 flex-1">
-                <b className="block truncate text-[14.5px]">{u.full_name || "Ismsiz"}</b>
+                <b className="block truncate text-[.9062rem]">{u.full_name || "Ismsiz"}</b>
                 <small className="block truncate text-mute">{u.telegram_username ? `@${u.telegram_username} · ` : ""}{u.region ?? "hudud yo‘q"} · {new Date(u.created_at).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent" })}</small>
               </span>
-              {u.blocked_at ? <span className="rounded-full bg-no-soft px-2 py-0.5 text-[11px] font-extrabold text-no">Blok</span>
-                : u.role !== "student" ? <span className="rounded-full bg-navy px-2 py-0.5 text-[11px] font-extrabold text-white">{ROLE[u.role]}</span>
-                : u.fake_receipts > 0 ? <span className="rounded-full bg-amber-soft px-2 py-0.5 text-[11px] font-extrabold text-amber">Soxta chek</span> : null}
+              {u.blocked_at ? <span className="rounded-full bg-no-soft px-2 py-0.5 text-[.75rem] font-extrabold text-no">Blok</span>
+                : u.role !== "student" ? <span className="rounded-full bg-navy px-2 py-0.5 text-[.75rem] font-extrabold text-white">{ROLE[u.role]}</span>
+                : u.fake_receipts > 0 ? <span className="rounded-full bg-amber-soft px-2 py-0.5 text-[.75rem] font-extrabold text-amber">Soxta chek</span> : null}
               <ChevronRight size={18} className="shrink-0 text-mute" aria-hidden />
             </Link>
           </li>
@@ -75,10 +78,10 @@ export function UserList({ rows, groups, can, excel }: {
         </form>
       </Sheet>
       <Sheet open={open === "prem"} onClose={() => setOpen(null)} title={`${sel.size} kishiga Premium`}>
-        <form action={premAction} className="space-y-2">
+        <form action={premAction} onSubmit={cf.guard({ text: `${sel.size} kishiga Premium berilsinmi?`, yes: "Premium berish" })} className="space-y-2">
           <input type="hidden" name="ids" value={ids} />
           <SheetSelect name="days" label="Muddat" defaultValue="7" className={field} options={[3, 7, 14, 30, 90].map((d) => ({ value: String(d), label: `+${d} kun` }))} />
-          <button className="btn-gold w-full" disabled={premP} onClick={(e) => { if (!window.confirm(`${sel.size} kishiga Premium beriladi. Rostdan ham?`)) e.preventDefault(); }}>{premP ? "…" : "Berish"}</button>
+          <button className="btn-gold w-full" disabled={premP} >{premP ? "…" : "Berish"}</button>
           <Status s={prem} />
         </form>
       </Sheet>

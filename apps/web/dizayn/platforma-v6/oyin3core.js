@@ -11,9 +11,10 @@ const shuf = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) 
 const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
 const getJ = u => fetch(u).then(r => r.json()).catch(() => null);
 
-const FAN3 = { jh: ['Jinoyat huquqi', '⚖️', '#E0473F', '#7A1210'], dhn: ['Davlat va huquq nazariyasi', '🏛️', '#14A39C', '#06403D'], xoh: ['Xalqaro ommaviy huquq', '🌐', '#9B968C', '#36332F'],
-  kh: ['Konstitutsiyaviy huquq', '🇺🇿', '#807B6F', '#292723'], fh: ['Fuqarolik huquqi', '📜', '#888276', '#312F2A'], mol: ['Moliya huquqi', '💰', '#10B981', '#064E3B'],
-  mul: ['Mulk huquqi', '🏠', '#84CC16', '#365314'], mh: ['Mehnat huquqi', '👷', '#F97316', '#7C2D12'] };
+// 16.11 (egasi qarori 2a, 2d): fan emoji va kamalak ranglari olib tashlandi — faqat nom ishlatiladi; rang neytral
+const FAN3 = { jh: ['Jinoyat huquqi', '', '#3A3A38', '#1D1C19'], dhn: ['Davlat va huquq nazariyasi', '', '#3A3A38', '#1D1C19'], xoh: ['Xalqaro ommaviy huquq', '', '#3A3A38', '#1D1C19'],
+  kh: ['Konstitutsiyaviy huquq', '', '#3A3A38', '#1D1C19'], fh: ['Fuqarolik huquqi', '', '#3A3A38', '#1D1C19'], mol: ['Moliya huquqi', '', '#3A3A38', '#1D1C19'],
+  mul: ['Mulk huquqi', '', '#3A3A38', '#1D1C19'], mh: ['Mehnat huquqi', '', '#3A3A38', '#1D1C19'] };
 const A = window.O3Art, XDm = (m, s, l) => window.XD ? XD(m, s, null, l) : '';
 const LITE = (typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion:reduce)').matches) || (navigator.deviceMemory || 8) <= 2;   // 24-poll 11: kuchsiz qurilmada harakat yengillashadi
 // [kalit, ikonka, nom, qoida, kerakli ma'lumot, savol soni]  q — viktorina savollari, p — juftlar, t — tasnif, w — atamalar, o — ketma-ketlik
@@ -60,7 +61,7 @@ function page3() {
   if (!fans.includes(O3.fan)) O3.fan = fans[0] || 'jh';
   const mine = all.filter(s => s.fan === O3.fan), sel = all.filter(s => O3.sel.has(s.id)), selN = sel.reduce((a, s) => a + (s.n || 10), 0);
   const last = lastGet(), cont = last && all.find(s => s.id === last.ids[0]) ? `<button class="o3cont" data-o3cont><span class="o3ci">▶</span><span><b>Davom ettir: ${h(last.title)}</b><small>${last.ch.map(k => T3i(k)?.[2]).filter(Boolean).join(' → ')}</small></span><span class="o3b">Oʻynash</span></button>` : '';
-  return `<div class="o3">${cont}<div class="o3top"><span class="o3lim" id="o3lim"></span><button class="o3b wh o3pin" data-o3pin>🔢 PIN bilan kirish</button></div>` +
+  return `<div class="o3">${cont}<div class="o3top"><span class="o3lim" id="o3lim"></span><button class="o3b wh o3pin" data-o3pin>PIN bilan kirish</button></div>` +
     `<div class="o3fans" role="tablist">${fans.map(f => `<button class="o3chip" role="tab" data-o3fan="${f}" aria-selected="${f === O3.fan}">${h(FAN3[f][0])}</button>`).join('')}</div>` +
     `<p class="o3hint">${O3.jn ? `<b>Jonli dars${O3.gr ? ` · ${h(O3.gr)}-guruh` : ''}:</b> mavzuni tanlang — ` : 'Mavzu kartasini bosing — '}yoki bir nechtasini aralashtirish uchun <b>+</b> ni bosing.</p><div class="o3cat">${mine.map(card3).join('')}</div>` +
     env.extra() +
@@ -214,7 +215,7 @@ async function start3() {
   next3();
 }
 function limitSheet() {
-  sheet3(`<div class="o3in o3c">${XDm('oylayapti', 96)}<h2>Bugungi 3 ta bepul oʻyin tugadi</h2><p class="o3mu">Ertaga yana 3 ta. Premium bilan — cheksiz. Do‘stingiz xonasiga PIN bilan qo‘shilish bepul.</p><button class="o3b o3lg" data-o3prem>⭐ Premium</button></div>`);
+  sheet3(`<div class="o3in o3c">${XDm('oylayapti', 96)}<h2>Bugungi 3 ta bepul oʻyin tugadi</h2><p class="o3mu">Ertaga yana 3 ta. Premium bilan — cheksiz. Do‘stingiz xonasiga PIN bilan qo‘shilish bepul.</p><button class="o3b o3lg" data-o3prem>Premium olish</button></div>`);
 }
 function next3() {
   const R = O3.run; if (!R) return; dots();

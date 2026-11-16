@@ -10,6 +10,7 @@ import { checkInitData, getUser, learner, saveUser } from './tg.mjs';
 import { memOf, memByTg, memsOfTg, memSet, memPatch, contentGr, isHome, homeGr, newPk } from './mem.mjs';
 import { stokIssue, stokDropFor } from './stok.mjs';
 import { streakOf } from './engage.mjs';
+import { silentAt } from './xabarcap.mjs';
 import { arenaOfGr, arenaOfFan, arenaReady } from './arena.mjs';
 import { arenaAutoSetup } from './dhn.mjs';
 import { enqueue } from './outbox.mjs';
@@ -211,7 +212,8 @@ export const ADMIN_FAN = {
 export async function fanBellSend(S, fan) {
   const L = (await S.get('fbell_' + fan)) || []; if (!L.length) return 0; const f = FAN_DEF[fan] || { n: fan, ic: '📘' };
   await S.set('fbell_' + fan, []);
-  enqueue(S, L.map(tg => ({ m: 'sendMessage', p: { chat_id: tg, parse_mode: 'HTML', text: f.ic + ' <b>' + f.n + '</b> ochildi!\n\nSiz xabar berishni so‘ragan edingiz — fan DOYSE da tayyor: Blits, mavzu mashqi, kartochkalar.', reply_markup: { inline_keyboard: [[{ text: '🚀 Boshlash', web_app: { url: appUrl(S.env || {}, '?hub=fan_' + fan) } }]] } } })));
+  enqueue(S, L.map(tg => ({ m: 'sendMessage', p: { chat_id: tg, parse_mode: 'HTML', ...silentAt(),   // o'zi so'ragan bir martalik xabar — me'yordan tashqari, tunda ovozsiz
+ text: f.ic + ' <b>' + f.n + '</b> ochildi!\n\nSiz xabar berishni so‘ragan edingiz — fan DOYSE da tayyor: Blits, mavzu mashqi, kartochkalar.', reply_markup: { inline_keyboard: [[{ text: '🚀 Boshlash', web_app: { url: appUrl(S.env || {}, '?hub=fan_' + fan) } }]] } } })));
   return L.length;
 }
 // 09.11 (QARORLAR-SAYT-v2 251–253): saytda qayta ro'yxat yo'q — Telegram bilan kirgan odam bir bosishda fanga yoziladi.

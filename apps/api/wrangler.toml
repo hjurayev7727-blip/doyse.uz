@@ -77,8 +77,9 @@ SAYT_ADMINS = "1912830573"
 
 # v10: har soat — yopilmay qolgan xonalar; 19:00 UTC (00:00 Toshkent) — kunlik snapshot + hisobot;
 #      dushanba 04:00 UTC (09:00 Toshkent) — haftalik liga (src/index.mjs dagi CRON_* bilan bir xil bo'lsin)
+# 16.11 audit: o'lik "0 7 * * *" (faqat 12.10 DHN kick) olib tashlandi; "30 * * * *" — soatlik texnik ishlar (index.mjs CRON_HALF)
 [triggers]
-crons = ["0 * * * *", "0 19 * * *", "0 4 * * MON", "0 18 * * *", "0 7 * * *"]
+crons = ["0 * * * *", "30 * * * *", "0 19 * * *", "0 4 * * MON", "0 18 * * *"]
 
 # 10.11: to'liq video ma'ruzalar (Premium) — src/video.mjs
 [[r2_buckets]]

@@ -23,6 +23,7 @@ import { ADMIN_ROOM, PUBLIC_ROOM, roomCode, revealed, currentId, notify, GRACE, 
 import { buildRecord, loadRecord, archId, logRows, roomScore, teamFn } from './results.mjs';
 import { groupTeachers } from './tg.mjs';
 import { capTake } from './engage.mjs';
+import { quietTK } from './xabarcap.mjs';
 import { enqueue } from './outbox.mjs';
 import { whoAuth } from './premium.mjs';
 import { useHelp } from './v33.mjs';
@@ -679,6 +680,7 @@ export const ADMIN_S33 = {
     if (now() - last < NUDGE_GAP) return { err: 'often', next: last + NUDGE_GAP };
     const dk = 'ndc_' + own + '_' + dayTK(), dn = Number(await S.get(dk, 0)) || 0; if (dn >= NUDGE_DAY) return { err: 'limit' };
     if (!hasBot(S)) return { err: 'bot' };
+    if (quietTK()) return { err: 'quiet' };   // 16.11: 22:00–08:00 talabaga xabar yo'q (umumiy me'yor)
     if (!(await capTake(S, u.tg, 'norm'))) return { err: 'cap' };
     await S.set(rk, now()); await S.set(dk, dn + 1);
     await enqueue(S, [{ m: 'sendMessage', p: { chat_id: u.tg, text: (k === 'p' ? '👏' : '🔔') + ' ' + rtx(u.lang).from + '\n\n' + text } }]);

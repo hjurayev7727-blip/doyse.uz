@@ -21,5 +21,5 @@ export async function welcomePremiumAfterPayme(transactionId: unknown): Promise<
   const until = sub?.ends_at ? new Date(sub.ends_at).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" }) : null;
   await notifyUser(userId,
     `👑 <b>${name ? `${esc(name)}, t` : "T"}abriklaymiz — endi siz Premium a’zosiz!</b>${until ? `\n\n${until} gacha hammasi ochiq:` : "\n\nHammasi ochiq:"}\n✅ Cheksiz mashq\n✅ 10 ta sinov varianti\n✅ Haftalik shaxsiy tahlil\n✅ Premium klub`,
-    { text: "👑 Boshlash", path: "/app/premium" });
+    { text: "👑 Boshlash", path: "/app/premium" }, [], "pay");
 }

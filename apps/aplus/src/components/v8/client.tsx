@@ -3,6 +3,7 @@
 import Link from "next/link";
 import type React from "react";
 import { useEffect, useState, useSyncExternalStore } from "react";
+import { Ico } from "@/components/ico";
 
 export function FactBox({ facts }: { facts: string[] }) {
   const [i, setI] = useState(0);
@@ -19,7 +20,8 @@ export type NewsSlide = { emoji: string; title: string; sub: string; bg: string;
 export function NewsBanner({ slides }: { slides: NewsSlide[] }) {
   const [i, setI] = useState(0);
   useEffect(() => {
-    if (slides.length < 2) return;
+    // harakatni kamaytirish yoqilgan bo'lsa — avtomatik almashmaydi (WCAG 2.2.2)
+    if (slides.length < 2 || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const t = setInterval(() => setI((x) => x + 1), 4000);
     return () => clearInterval(t);
   }, [slides.length]);
@@ -27,7 +29,7 @@ export function NewsBanner({ slides }: { slides: NewsSlide[] }) {
   const s = slides[i % slides.length];
   return (
     <Link className="news" href={s.href} style={{ background: s.bg }}>
-      <span className="e" aria-hidden>{s.emoji}</span>
+      <span className="e" aria-hidden><Ico e={s.emoji} /></span>
       <span><b>{s.title}</b><span style={{ fontWeight: 700, fontSize: 13, opacity: 0.9 }}>{s.sub}</span></span>
       {slides.length > 1 && <span className="dots2" aria-hidden>{slides.map((x, k) => <i key={x.title + k} className={k === i % slides.length ? "on" : ""} />)}</span>}
     </Link>
@@ -51,7 +53,7 @@ export function StylePicker() {
     <>
       {STYLES.map(([v, n, d]) => (
         <button key={v} type="button" className="plan2" aria-pressed={s === v} onClick={() => pick(v)}>
-          <span className="ic y" aria-hidden>🎨</span>
+          <span className="ic y" aria-hidden><Ico e="🎨" /></span>
           <span className="tx"><b>{v} · {n}</b><span className="sm">{d}</span></span>
         </button>
       ))}

@@ -62,10 +62,10 @@ function semKons(g){semLoad(g);var ld=SEMK.ld[g];if(!ld||!ld.ok)return '<div cla
   ld.tpl.map(function(t,i){return '<button data-sem="tpl" data-v="'+i+'" aria-pressed="'+ac('t'+i)+'">'+esc(t.n)+' <small class="sem-mu">'+(t.min||'')+' daq</small></button>'}).join('')+'</div>'+
   (ld.plans.length?'<div class="sem-lb">Mening rejalarim</div><div class="mdt sem-mdt">'+ld.plans.filter(function(p){return p.fan==fan}).map(function(p){return '<span class="sem-pl"><button data-sem="my" data-v="'+esc(p.id)+'" aria-pressed="'+ac('p'+p.id)+'">'+esc(p.n)+' <small class="sem-mu">'+(p.min||'')+' daq</small></button><button class="sem-x" data-sem="mydel" data-v="'+esc(p.id)+'" aria-label="Rejani o‘chirish">×</button></span>'}).join('')+'</div>':'')+
   '<div class="sem-tl" aria-hidden="true">'+rows.map(function(s,i){return '<i style="flex-grow:'+semSec(s)+';background:'+['#E3BE6B','#2BD4B4','#B2AEA7','#A19C93','#F2786B'][i%5]+'"></i>'}).join('')+'</div>'+
-  '<div class="sem-sts">'+rows.map(function(s,i){var d=semKd(s.k);return '<div class="sem-st"><span class="sem-ic">'+esc(d.ic)+'</span><div class="sem-stb"><b>'+esc(d.n)+'</b><small>'+esc(d.u||'')+' · ≈ '+Math.max(1,Math.round(semSec(s)/60))+' daq</small></div>'+
+  '<div class="sem-sts">'+rows.map(function(s,i){var d=semKd(s.k);return '<div class="sem-st"><span class="sem-ic">'+emi(d.ic)+'</span><div class="sem-stb"><b>'+esc(d.n)+'</b><small>'+esc(d.u||'')+' · ≈ '+Math.max(1,Math.round(semSec(s)/60))+' daq</small></div>'+
    '<div class="sem-step"><button data-sem="dn" data-v="'+i+'" aria-label="Kamaytirish">−</button><b>'+s.n+'</b><button data-sem="upn" data-v="'+i+'" aria-label="Ko‘paytirish">+</button></div>'+
    '<div class="sem-mvb"><button data-sem="mvu" data-v="'+i+'" aria-label="Yuqoriga"'+(i?'':' disabled')+'>↑</button><button data-sem="mvd" data-v="'+i+'" aria-label="Pastga"'+(i<rows.length-1?'':' disabled')+'>↓</button><button data-sem="rm" data-v="'+i+'" aria-label="Olib tashlash">✕</button></div></div>'}).join('')+'</div>'+
-  (rows.length<ld.max?'<div class="sem-lb">Band qo‘shish</div><div class="mdt sem-mdt">'+Object.keys(ld.kd).filter(function(k){return !rows.some(function(s){return s.k==k})}).map(function(k){var d=ld.kd[k];return '<button data-sem="add" data-v="'+k+'">'+esc(d.ic)+' '+esc(d.n)+'</button>'}).join('')+'</div>':'<p class="sub2">Ko‘pi bilan '+ld.max+' bosqich.</p>')+
+  (rows.length<ld.max?'<div class="sem-lb">Band qo‘shish</div><div class="mdt sem-mdt">'+Object.keys(ld.kd).filter(function(k){return !rows.some(function(s){return s.k==k})}).map(function(k){var d=ld.kd[k];return '<button data-sem="add" data-v="'+k+'">'+emi(d.ic,16)+' '+esc(d.n)+'</button>'}).join('')+'</div>':'<p class="sub2">Ko‘pi bilan '+ld.max+' bosqich.</p>')+
   '<div class="acts2" style="margin-top:14px"><button class="ghost" data-sem="save">Rejani saqlash</button><button class="pill" data-sem="open"'+(SEMK.busy?' disabled':'')+'>'+(SEMK.busy?'Ochilmoqda…':'Lobbini ochish ▶')+'</button></div></div>';
  // doska
  var D=ld.dk[0];h+='<div class="cd gl sem-cd sem-dk"><div><b>📺 '+(D?esc(D.nm||D.name||'Doska')+' ulangan':'Doska ulanmagan')+'</b><p class="sub2">'+(D?'Seminar ochilsa doskada o‘zi chiqadi.':'Sinfdagi kompyuterda doyse.uz/doska ni oching va ekrandagi kodni kiriting.')+'</p></div><div class="acts2"><a class="ghost" href="/doska" target="_blank" rel="noopener">Doskani ochish</a><button class="ghost" data-sem="dkpair">Doskani ulash</button></div></div>';
@@ -147,24 +147,24 @@ function semPultHtml(){var P=SEMP.P,s=P.st,q=P.q,c=P.cnt||{},kn=semKn(s.kind),en
  h+=semPendHtml()+'</div><div class="sem-pc">';
  if(!end){h+='<div class="cd gl sem-cd sem-ctl"><button class="pill sem-main" data-sem="next">'+main+'</button><div class="sem-big">'+
   '<button class="ghost'+(s.pz?' on':'')+'" data-sem="c" data-v="'+(s.pz?'resume':'pause')+'"'+(s.ph!='q'?' disabled':'')+'><b>'+(s.pz?'▶':'⏸')+'</b>'+(s.pz?'Davom':'Pauza')+'</button>'+
-  '<button class="ghost" data-sem="reveal"'+(s.ph!='q'||s.reveal?' disabled':'')+'><b>👁</b>Javobni ochish</button>'+
-  '<button class="ghost'+(s.rk?' on':'')+'" data-sem="c" data-v="rank"><b>🏆</b>Reyting</button>'+
+  '<button class="ghost" data-sem="reveal"'+(s.ph!='q'||s.reveal?' disabled':'')+'><b>'+ic2(I3.eye,18)+'</b>Javobni ochish</button>'+
+  '<button class="ghost'+(s.rk?' on':'')+'" data-sem="c" data-v="rank"><b>'+ic2(I3.cup,18)+'</b>Reyting</button>'+
   '<button class="ghost" data-sem="c" data-v="prev"'+(s.ph=='q'&&s.idx>0?'':' disabled')+'><b>◀</b>Oldingi</button></div>'+
-  '<div class="mdt sem-mdt"><button data-sem="c" data-v="t15">+15 s</button><button data-sem="c" data-v="lock" aria-pressed="'+!!s.lk+'">'+(s.lk?'🔓 Ekranlarni ochish':'🔒 Ekranlarni qulflash')+'</button><button data-sem="c" data-v="qr" aria-pressed="'+!!s.qr+'">🔳 Katta QR</button></div></div>'+
-  '<div class="cd gl sem-cd"><div class="sem-lb">📺 Doska '+(P.bd?'<b style="color:var(--ok)">ulangan</b>':'ulanmagan')+' · ovoz</div>'+[['snd','🔊 Effektlar','To‘g‘ri javob, taymer, g‘alaba',s.snd],['mus','🎵 Fon musiqasi','Savol paytida past ovozda',s.mus],['aa','⏭ Avtomatik o‘tish','Javob ochilgach 6 s dan keyin keyingi savol',s.aa]].map(function(x){return '<div class="sem-tg"><div><b>'+x[1]+'</b><small>'+x[2]+'</small></div><button role="switch" aria-checked="'+!!x[3]+'" aria-label="'+esc(x[1])+'" data-sem="tg" data-v="'+x[0]+'" data-on="'+(x[3]?1:0)+'"><i></i></button></div>'}).join('')+'<a class="ghost sem-dka" href="/doska" target="_blank" rel="noopener">Doskani ochish</a></div>'+
-  '<button class="ghost sem-end" data-sem="end">🏁 Seminarni yakunlash</button>'}
+  '<div class="mdt sem-mdt"><button data-sem="c" data-v="t15">+15 s</button><button data-sem="c" data-v="lock" aria-pressed="'+!!s.lk+'">'+ic2(I3.lock,16)+(s.lk?' Ekranlarni ochish':' Ekranlarni qulflash')+'</button><button data-sem="c" data-v="qr" aria-pressed="'+!!s.qr+'">Katta QR</button></div></div>'+
+  '<div class="cd gl sem-cd"><div class="sem-lb">'+ic2(I3.vid,16)+' Doska '+(P.bd?'<b style="color:var(--ok)">ulangan</b>':'ulanmagan')+' · ovoz</div>'+[['snd','Effektlar','To‘g‘ri javob, taymer, g‘alaba',s.snd],['mus','Fon musiqasi','Savol paytida past ovozda',s.mus],['aa','Avtomatik o‘tish','Javob ochilgach 6 s dan keyin keyingi savol',s.aa]].map(function(x){return '<div class="sem-tg"><div><b>'+x[1]+'</b><small>'+x[2]+'</small></div><button role="switch" aria-checked="'+!!x[3]+'" aria-label="'+esc(x[1])+'" data-sem="tg" data-v="'+x[0]+'" data-on="'+(x[3]?1:0)+'"><i></i></button></div>'}).join('')+'<a class="ghost sem-dka" href="/doska" target="_blank" rel="noopener">Doskani ochish</a></div>'+
+  '<button class="ghost sem-end" data-sem="end">Seminarni yakunlash</button>'}
  return h+'</div></div>'}
 function semCmd(c,v){if(SEMP.busy)return;SEMP.busy=1;var s=SEMP.P&&SEMP.P.st||{},o={room:SEMP.room,c:c};if(c=='next'||c=='reveal')o.at=s.at;if(v!=null)o.v=v;
  return tapi('ses.cmd',o).then(function(r){SEMP.busy=0;if(!r||r.err=='net'){toast('Yuborilmadi — internetni tekshiring');return}
   if(r.err=='stale'&&r.st){SEMP.P.st=r.st;toast('Holat yangilandi — yana bir bor bosing');return semRefresh(1)}
-  if(r.err)return toast(r.err=='none'?'Shu mavzu va qiyinlikda boshqa savol qolmadi':'Xato: '+r.err);
+  if(r.err)return toast(r.err=='none'?'Shu mavzu va qiyinlikda boshqa savol qolmadi':uiErr(r.err));
   var T={skip:'⏭ O‘tkazildi — ballga ta’sir qilmaydi',bad:'⚠ Belgilandi: seminardan chiqdi, admin navbatida',swap:'🔄 Boshqa savol',lv:v>0?'⬆ Keyingi savollar qiyinroq':v<0?'⬇ Keyingi savollar osonroq':'Aralash tartib'}[c];if(T)toast(T);
   if(r.end||r.st&&r.st.ended){semStop();if(c=='end'&&SEMP.mode=='lobby'&&!r.id){toast('Seminar bekor qilindi');location.hash='#/sinf';return}SEMP.mode='rep';return semRep()}
   if(r.st){SEMP.P.st=r.st;SEMP.skew=r.st.sv?r.st.sv-Date.now():SEMP.skew}
   if(c=='next'&&r.st&&r.st.ph=='q')SEMP.w={};semRefresh(1)})}
-function semPend(sid,ok,add){tapi(ok?'ses.approve':'ses.reject',{room:SEMP.room,sid:sid,add:add?1:0}).then(function(r){toast(r&&r.ok?(ok?(add?'Guruhga qo‘shildi ✓':'Bugungi seminarga qo‘shildi ✓'):'Rad etildi'):'Xato: '+(r&&r.err));semRefresh(1)})}
+function semPend(sid,ok,add){tapi(ok?'ses.approve':'ses.reject',{room:SEMP.room,sid:sid,add:add?1:0}).then(function(r){toast(r&&r.ok?(ok?(add?'Guruhga qo‘shildi ✓':'Bugungi seminarga qo‘shildi ✓'):'Rad etildi'):uiErr(r&&r.err));semRefresh(1)})}
 function semWatch(v,b){var P=SEMP.P,x=v[0]=='m'?(P.miss||[])[+v.slice(1)]:(P.out||[])[+v.slice(1)];if(!x)return;
- tapi('ses.watch',{room:SEMP.room,sids:x.sids}).then(function(r){if(r&&r.ok){SEMP.w[x.n]=1;if(b&&v[0]=='m'){b.classList.add('on');if(!/👀/.test(b.textContent))b.appendChild(document.createTextNode(' 👀'))}toast(r.n?'👀 yuborildi':'Talaba hozir ilovada emas')}else toast('Xato: '+(r&&r.err))})}
+ tapi('ses.watch',{room:SEMP.room,sids:x.sids}).then(function(r){if(r&&r.ok){SEMP.w[x.n]=1;if(b&&v[0]=='m'){b.classList.add('on');if(!/👀/.test(b.textContent))b.appendChild(document.createTextNode(' 👀'))}toast(r.n?'👀 yuborildi':'Talaba hozir ilovada emas')}else toast(uiErr(r&&r.err))})}
 
 /* ---------- WebSocket (role=t): {t:'chg'} — o'zgarish, {t:'ba'} — javob berganlar soni; uzilsa 1/3/8/15 s, yo'q bo'lsa — so'rov ---------- */
 function semWsStop(){SEMWS.room='';clearTimeout(SEMWS.t);clearInterval(SEMWS.ping);var w=SEMWS.ws;SEMWS.ws=null;SEMWS.auth=0;if(w){try{w.onclose=null;w.close()}catch(e){}}}
@@ -187,7 +187,7 @@ function semFresh(){var P=SEMP.P;if(!P)return;[P.gr].concat(P.lec||[]).forEach(f
 function semRep(){var room=SEMP.room;semFresh();semPut('<div class="cd gl"><p class="sub2">Hisobot tayyorlanmoqda…</p></div>');
  tapi('ses.report',{room:room}).then(function(r){if(room!=SEMP.room)return;SEMP.R=r||{err:'net'};semRepDraw()})}
 function semRepDraw(){var r=SEMP.R;if(!r)return;
- if(!r.ok)return semPut('<div class="cd gl" style="padding:28px"><h2 style="font-size:22px">Hisobot ochilmadi</h2><p class="sub2" style="margin:8px 0 14px">'+(r.err=='room'?'Batafsil hisobot 36 soat saqlanadi. Natijalar «Jurnal» bo‘limida.':'Xato: '+esc(r.err||'aloqa'))+'</p><a class="pill" href="#/sinf">Sinflarga qaytish</a></div>');
+ if(!r.ok)return semPut('<div class="cd gl" style="padding:28px"><h2 style="font-size:22px">Hisobot ochilmadi</h2><p class="sub2" style="margin:8px 0 14px">'+(r.err=='room'?'Batafsil hisobot 36 soat saqlanadi. Natijalar «Jurnal» bo‘limida.':esc(uiErr(r.err)))+'</p><a class="pill" href="#/sinf">Sinflarga qaytish</a></div>');
  var T=r.teams||[],tmax=Math.max.apply(null,[1].concat(T.map(function(x){return x.p||0}))),M=['🥇','🥈','🥉'],hard=r.hard,i=0;SEMP.rows=[];
  var row=function(x,k){var j=SEMP.rows.push({gr:r.gr,name:x.n,k:k,pct:x.pct,topic:r.mnom||semMnom(r.mid)})-1;return '<div class="tr sem-pr">'+av(x.n)+'<div><b>'+esc(x.n)+'</b><small>'+[x.pct!=null?x.pct+'%':'',x.mvp?'MVP':'',x.t||'',x.ex?x.ex+' marta chiqdi':'',x.miss?x.miss+' savolga javob bermadi':''].filter(Boolean).map(esc).join(' · ')+'</small></div><div class="acts3"><button class="ghost" data-sem="nudge" data-v="'+j+'">'+(k=='p'?'👏 Maqtash':'🔔 Eslatish')+'</button></div></div>'};
  var h='<div class="cd gl sem-top"><div><b>Dars hisoboti · '+esc(r.lec?r.lec.join(' · '):semGrN(r.gr))+'</b><small>'+esc(r.mnom||semMnom(r.mid))+' · '+esc(String(r.d||'').split('-').reverse().slice(0,2).join('.'))+(r.t0?' · '+semTm(r.t0)+'–'+semTm(r.t1||Date.now()):'')+' · xona '+esc(r.room||SEMP.room)+'</small></div><span class="sem-chip">🏁 Yakunlangan</span></div>'+
@@ -200,13 +200,13 @@ function semRepDraw(){var r=SEMP.R;if(!r)return;
  if(r.att&&(r.att.absent||[]).length)h+='<div class="cd gl sem-cd"><div class="sem-lb">Kelmaganlar · '+r.att.absent.length+'</div><p class="sub2">'+r.att.absent.map(esc).join(', ')+'</p></div>';
  h+='<div class="acts2"><a class="pill" href="#/sinf">Yangi seminar</a></div></div></div>';
  semPut(h)}
-var SEM_NE={often:'Bu talabaga 6 soat ichida xabar yuborilgan',limit:'Bugungi 40 ta xabar limiti tugadi',cap:'Talabaning bugungi bot xabarlari limiti to‘lgan',nf:'Talaba botda topilmadi',bot:'Bot ulanmagan'};
+var SEM_NE={quiet:'Tunda (22:00–08:00) eslatma yuborilmaydi — ertalab qayta urinib ko‘ring',often:'Bu talabaga 6 soat ichida xabar yuborilgan',limit:'Bugungi 40 ta xabar limiti tugadi',cap:'Talabaning bugungi bot xabarlari limiti to‘lgan',nf:'Talaba botda topilmadi',bot:'Bot ulanmagan'};
 function semNudge(j){var x=SEMP.rows[j],p=x.k=='p';if(!x)return;
  mdl('<h3>'+(p?'👏 Maqtash':'🔔 Eslatish')+' · '+esc(x.name)+'</h3><p class="sub2">Shaxsiy xabar bot orqali boradi. Matnni tahrirlashingiz mumkin.</p><textarea id="semndT" rows="6" maxlength="700" style="width:100%;margin:12px 0" placeholder="Matn tayyorlanmoqda…"></textarea><div class="acts2"><button class="ghost" data-x>Bekor</button><button class="pill" id="semndB" data-sem="ndgo">Yuborish</button></div>');
  var o={gr:x.gr,name:x.name,k:x.k,dry:1};if(x.pct!=null)o.pct=x.pct;if(x.topic)o.topic=x.topic;
  tapi('stud.nudge',o).then(function(r){var t=$('semndT');if(!t)return;if(r&&r.ok)t.value=r.text;else{t.placeholder=SEM_NE[r&&r.err]||'Matnni o‘zingiz yozing';if(r&&r.err=='often')$('semndB').disabled=true}});
  SEMP.cb=function(){var t=(($('semndT')||{}).value||'').trim();if(!t)return toast('Matn yozing'),false;$('semndB').disabled=true;
-  tapi('stud.nudge',{gr:x.gr,name:x.name,k:x.k,text:t}).then(function(r){if(r&&r.ok){closeAll();toast('Yuborildi ✓')}else{var b=$('semndB');if(b)b.disabled=false;toast(SEM_NE[r&&r.err]||'Xato: '+(r&&r.err))}});return false}}
+  tapi('stud.nudge',{gr:x.gr,name:x.name,k:x.k,text:t}).then(function(r){if(r&&r.ok){closeAll();toast('Yuborildi ✓')}else{var b=$('semndB');if(b)b.disabled=false;toast(SEM_NE[r&&r.err]||uiErr(r&&r.err))}});return false}}
 
 /* ---------- bosishlar (bitta tinglovchi) ---------- */
 document.addEventListener('pointerdown',function(e){if(e.target.closest&&e.target.closest('#semv button'))SEMP.down=1},true);

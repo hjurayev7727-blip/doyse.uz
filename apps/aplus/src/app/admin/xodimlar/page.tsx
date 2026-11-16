@@ -32,7 +32,7 @@ export default async function Staff() {
                 <input type="hidden" name="user" value={s.id} />
                 <div className="grid grid-cols-2 gap-2">
                   {Object.entries(PERMS).map(([k, label]) => (
-                    <label key={k} className="flex items-center gap-2 rounded-xl border border-line px-3 py-2 text-[12.5px] font-bold has-[:checked]:border-ok/40 has-[:checked]:bg-ok-soft">
+                    <label key={k} className="flex items-center gap-2 rounded-xl border border-line px-3 py-2 text-[.7812rem] font-bold has-[:checked]:border-ok/40 has-[:checked]:bg-ok-soft">
                       <input type="checkbox" name="perms" value={k} defaultChecked={s.perms.includes(k)} className="h-4 w-4 accent-green-700" />{label}
                     </label>
                   ))}
