@@ -3,74 +3,117 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E6">
 <title>DOYSE — havolalar</title>
-<meta name="description" content="DOYSE — O‘zbekiston qonunchiligi asosida huquqiy ta’lim platformasi. Sayt, Mini App, A+ Huquq va Telegram kanal.">
+<meta name="description" content="DOYSE — O‘zbekiston qonunchiligi asosida huquqiy ta’lim platformasi. Sertifikat, fanlar, ustozlar, kurslar.">
 <meta property="og:title" content="DOYSE — huquqiy ta’lim platformasi">
 <meta property="og:image" content="https://doyse.uz/link/doyse-logo.png">
 <link rel="icon" href="/favicon.svg">
+<link rel="preload" href="/link/doyse-logo.webp" as="image">
 <style>
+/* iOS 27 Liquid Glass: faqat CSS, JS yo'q; backdrop-filter 9 ta elementda, fon animatsiyasi faqat transform (GPU) */
 @font-face{font-family:B;src:url(/fonts/bricolage-latin.woff2) format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:B;src:url(/fonts/bricolage-latin-ext.woff2) format("woff2");font-weight:200 800;unicode-range:U+0100-024F,U+2018-201F;font-display:swap}
-@font-face{font-family:M;src:url(/fonts/manrope-latin.woff2) format("woff2");font-weight:200 800;font-display:swap}
-@font-face{font-family:M;src:url(/fonts/manrope-latin-ext.woff2) format("woff2");font-weight:200 800;unicode-range:U+0100-024F,U+2018-201F;font-display:swap}
-:root{--y:#F5B400;--k:#111112;--w:#fff;--g:#6B6455;--line:#ECE6D6}
-*{margin:0;padding:0;box-sizing:border-box}
-body{min-height:100vh;background:var(--w);color:var(--k);font-family:M,system-ui,sans-serif;display:flex;justify-content:center;padding:28px 16px 40px}
-main{width:100%;max-width:440px;display:flex;flex-direction:column;align-items:center;text-align:center}
-.logo{width:132px;height:132px;border-radius:50%;border:3px solid var(--k);box-shadow:0 8px 0 var(--y);object-fit:cover;background:#fff}
-h1{font-family:B;font-weight:800;font-size:30px;letter-spacing:-.02em;margin-top:18px}
-.sub{color:var(--g);font-weight:600;font-size:15px;line-height:1.45;margin-top:6px;max-width:340px}
-nav{width:100%;display:flex;flex-direction:column;gap:12px;margin-top:26px}
-a.b{display:flex;align-items:center;gap:14px;padding:15px 18px;border-radius:18px;border:2.5px solid var(--k);background:var(--w);color:var(--k);text-decoration:none;text-align:left;box-shadow:0 4px 0 var(--k);transition:transform .08s,box-shadow .08s}
-a.b:active{transform:translateY(3px);box-shadow:0 1px 0 var(--k)}
-a.b.main{background:var(--y)}
-.i{flex:none;width:44px;height:44px;border-radius:12px;background:var(--k);color:var(--y);display:grid;place-items:center;font-size:22px}
-a.b.main .i{background:var(--w)}
-.t{display:flex;flex-direction:column;gap:2px;min-width:0}
-.t b{font-family:B;font-weight:800;font-size:17px}
-.t span{font-size:13px;font-weight:600;color:var(--g)}
-a.b.main .t span{color:#3d3420}
-.ar{margin-left:auto;font-family:B;font-weight:800;font-size:20px}
-footer{margin-top:28px;font-size:12px;color:var(--g);font-weight:600}
+:root{--y:#F5B400;--y2:#FFD34D;--k:#111112;--r:#E5484D;--mut:#5E5747;
+ --sys:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Segoe UI",Roboto,system-ui,sans-serif;
+ --spring:linear(0,.009,.035 2.1%,.141 4.4%,.723 12.9%,.938 16.7%,1.017 19.4%,1.067,1.088 24.4%,1.089 26.4%,1.071 29.1%,.998 37.4%,.982 41.4%,.979 44.9%,.995 57.4%,1.003 66.5%,1)}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:#FFF8E6}
+body{min-height:100svh;color:var(--k);font-family:var(--sys);display:flex;justify-content:center;padding:max(26px,env(safe-area-inset-top)) 16px max(28px,env(safe-area-inset-bottom));overflow-x:hidden}
+
+/* jonli fon: 3 ta iliq nur, sekin suzadi */
+.bg{position:fixed;inset:-20%;z-index:-1;pointer-events:none;overflow:hidden}
+.bg i{position:absolute;border-radius:50%;filter:blur(40px);will-change:transform;animation:f 18s ease-in-out infinite alternate}
+.bg i:nth-child(1){width:70vmax;height:70vmax;left:-10%;top:-12%;background:radial-gradient(closest-side,rgba(245,180,0,.55),transparent)}
+.bg i:nth-child(2){width:55vmax;height:55vmax;right:-14%;top:28%;background:radial-gradient(closest-side,rgba(255,138,61,.32),transparent);animation-duration:22s;animation-delay:-6s}
+.bg i:nth-child(3){width:60vmax;height:60vmax;left:6%;bottom:-22%;background:radial-gradient(closest-side,rgba(229,72,77,.18),transparent);animation-duration:26s;animation-delay:-11s}
+@keyframes f{to{transform:translate3d(8vmax,6vmax,0) scale(1.12)}}
+
+main{width:100%;max-width:440px;display:flex;flex-direction:column;align-items:center}
+
+/* shisha materiali */
+.g{position:relative;background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(16px) saturate(1.7);backdrop-filter:blur(16px) saturate(1.7);
+ box-shadow:inset 1.2px 1.4px .5px -.5px #fff,inset -1px -1.2px 1px -.5px rgba(255,255,255,.6),inset 0 -10px 16px -14px rgba(0,0,0,.14),inset 0 12px 18px -14px rgba(255,255,255,.95),0 10px 28px -14px rgba(60,40,0,.28),0 1px 3px rgba(0,0,0,.05)}
+.g::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(120% 90% at 22% 0%,rgba(255,255,255,.75),transparent 55%)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.g{background:rgba(255,255,255,.9)}}
+
+/* hero */
+.orb{width:128px;height:128px;border-radius:50%;padding:9px;animation:in .7s var(--spring) both}
+.orb img{display:block;width:100%;height:100%;border-radius:50%;background:#fff}
+.live{position:absolute;right:4px;bottom:10px;width:22px;height:22px;border-radius:50%;background:#34C759;border:3px solid #fff;box-shadow:0 0 0 0 rgba(52,199,89,.5);animation:p 2.4s ease-out infinite}
+@keyframes p{70%{box-shadow:0 0 0 10px rgba(52,199,89,0)}100%{box-shadow:0 0 0 0 rgba(52,199,89,0)}}
+h1{font-family:B,var(--sys);font-weight:800;font-size:34px;letter-spacing:-.035em;margin-top:14px;animation:in .7s .05s var(--spring) both}
+h1 b{color:var(--y);-webkit-text-stroke:1.5px var(--k);paint-order:stroke fill}
+.sub{color:var(--mut);font-weight:600;font-size:14.5px;line-height:1.45;text-align:center;margin-top:6px;max-width:330px;animation:in .7s .1s var(--spring) both}
+.ask{margin-top:24px;align-self:flex-start;font-family:B,var(--sys);font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);padding-left:6px;animation:in .7s .14s var(--spring) both}
+
+/* tanlov kartalari */
+nav{width:100%;display:flex;flex-direction:column;gap:12px;margin-top:10px}
+a.c{display:flex;align-items:center;gap:14px;padding:14px 14px 14px 12px;border-radius:26px;color:var(--k);text-decoration:none;
+ transition:scale .5s var(--spring),translate .5s var(--spring);animation:in .7s var(--spring) both}
+a.c:nth-child(1){animation-delay:.18s}a.c:nth-child(2){animation-delay:.23s}a.c:nth-child(3){animation-delay:.28s}a.c:nth-child(4){animation-delay:.33s}
+a.c:active{scale:.97;transition-duration:.12s}
+@media (hover:hover){a.c:hover{translate:0 -2px}}
+.e{flex:none;width:52px;height:52px;border-radius:17px;display:grid;place-items:center;font-size:27px;background:linear-gradient(160deg,#fff,#FFF3D1);box-shadow:inset 0 1px 0 #fff,0 2px 6px -2px rgba(0,0,0,.18)}
+.t{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
+.t b{font-family:B,var(--sys);font-weight:800;font-size:16.5px;line-height:1.18;letter-spacing:-.01em}
+.t span{font-size:13px;font-weight:600;color:var(--mut);line-height:1.3}
+.go{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--k);color:#fff;font-weight:800;font-size:16px}
+
+/* asosiy: sariq suyuq shisha */
+a.c.hot{background:linear-gradient(160deg,rgba(255,211,77,.92),rgba(245,180,0,.88))}
+a.c.hot .t span{color:#4A3A10}
+a.c.hot .e{background:linear-gradient(160deg,#fff,#FFF8E6)}
+.tag{display:inline-block;align-self:flex-start;margin-bottom:3px;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:var(--k);color:var(--y2)}
+
+/* pastki dock: kanal va admin */
+.dock{width:100%;position:sticky;bottom:max(14px,env(safe-area-inset-bottom));margin-top:22px;display:flex;gap:8px;padding:7px;border-radius:999px;animation:in .7s .4s var(--spring) both}
+.dock a{flex:1;justify-content:center;white-space:nowrap;display:flex;align-items:center;gap:8px;padding:11px 16px;border-radius:999px;text-decoration:none;color:var(--k);font-weight:700;font-size:14px;transition:scale .4s var(--spring)}
+.dock a:active{scale:.94}
+.dock a.k{background:var(--k);color:#fff}
+.dock a span{font-size:18px}
+footer{margin-top:16px;font-size:12px;color:var(--mut);font-weight:600}
+
+@keyframes in{from{translate:0 14px;scale:.98}}
+@media (prefers-reduced-motion:reduce){*,.bg i{animation:none!important;transition:none!important}}
+@media (prefers-reduced-transparency:reduce){.g{background:rgba(255,255,255,.95)}a.c.hot{background:var(--y)}}
 </style>
 </head>
 <body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
 <main>
-  <img class="logo" src="/link/doyse-logo.png" alt="DOYSE logotipi — Doysecha" width="132" height="132">
-  <h1>DOYSE</h1>
+  <div class="orb g"><img src="/link/doyse-logo.webp" alt="DOYSE logotipi — Doysecha" width="110" height="110"><span class="live" aria-hidden="true"></span></div>
+  <h1>DOY<b>SE</b></h1>
   <p class="sub">O‘zbekiston qonunchiligi asosida huquqiy ta’lim platformasi. Talabalar, abituriyentlar va ustozlar uchun.</p>
+
+  <p class="ask">Siz kimsiz?</p>
   <nav>
-    <a class="b main" href="https://t.me/aplushuquq_bot?startapp=src_insta">
-      <span class="i" aria-hidden="true">🎯</span>
-      <span class="t"><b>Huquq fanidan milliy sertifikatga tayyorlanmoqchiman</b><span>Testlar, darslar va sinov imtihonlari</span></span>
-      <span class="ar" aria-hidden="true">→</span>
+    <a class="c g hot" href="https://t.me/aplushuquq_bot?startapp=src_insta">
+      <span class="e" aria-hidden="true">🎯</span>
+      <span class="t"><b>Huquq fanidan milliy sertifikatga tayyorlanmoqchiman</b></span>
+      <span class="go" aria-hidden="true">›</span>
     </a>
-    <a class="b" href="https://t.me/doyse_uz_bot?startapp=src_insta">
-      <span class="i" aria-hidden="true">📚</span>
-      <span class="t"><b>Huquq fanlarini o‘rganmoqchiman</b><span>Test, kazus, duel — Telegram’da bepul boshlang</span></span>
-      <span class="ar" aria-hidden="true">→</span>
+    <a class="c g" href="https://t.me/doyse_uz_bot?startapp=src_insta">
+      <span class="e" aria-hidden="true">📚</span>
+      <span class="t"><b>Huquq fanlarini o‘rganmoqchiman</b></span>
+      <span class="go" aria-hidden="true">›</span>
     </a>
-    <a class="b" href="https://doyse.uz/ustozlar?src=insta">
-      <span class="i" aria-hidden="true">👩‍🏫</span>
-      <span class="t"><b>Ustozman, darsda foydalanmoqchiman</b><span>Jonli seminar, guruhlar va dars vositalari</span></span>
-      <span class="ar" aria-hidden="true">→</span>
+    <a class="c g" href="https://doyse.uz/ustozlar?src=insta">
+      <span class="e" aria-hidden="true">👩‍🏫</span>
+      <span class="t"><b>Ustozman, darsda foydalanmoqchiman</b></span>
+      <span class="go" aria-hidden="true">›</span>
     </a>
-    <a class="b" href="https://doyse.uz/?src=insta#/akademiya">
-      <span class="i" aria-hidden="true">🎓</span>
-      <span class="t"><b>Qo‘shimcha kurslarni o‘rganmoqchiman</b><span>DOYSE Akademiya kurslari</span></span>
-      <span class="ar" aria-hidden="true">→</span>
-    </a>
-    <a class="b" href="https://t.me/huquq_juraev">
-      <span class="i" aria-hidden="true">✈️</span>
-      <span class="t"><b>Telegram kanal</b><span>Har kungi huquqiy postlar va yangiliklar</span></span>
-      <span class="ar" aria-hidden="true">→</span>
-    </a>
-    <a class="b" href="https://t.me/sulton_jurayev">
-      <span class="i" aria-hidden="true">💬</span>
-      <span class="t"><b>Adminga murojaat</b><span>Savol, taklif va hamkorlik</span></span>
-      <span class="ar" aria-hidden="true">→</span>
+    <a class="c g" href="https://doyse.uz/?src=insta#/akademiya">
+      <span class="e" aria-hidden="true">🎓</span>
+      <span class="t"><b>Qo‘shimcha kurslarni o‘rganmoqchiman</b></span>
+      <span class="go" aria-hidden="true">›</span>
     </a>
   </nav>
+
+  <div class="dock g">
+    <a class="k" href="https://t.me/huquq_juraev"><span aria-hidden="true">✈️</span>Telegram kanal</a>
+    <a href="https://t.me/sulton_jurayev"><span aria-hidden="true">💬</span>Adminga yozish</a>
+  </div>
   <footer>© DOYSE · doyse.uz</footer>
 </main>
 </body>
