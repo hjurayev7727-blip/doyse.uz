@@ -27,8 +27,8 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // Next.js statik fayllari (nomida xesh bor — o'zgarmaydi) va ikonkalar: avval kesh
-  if (url.pathname.startsWith("/_next/static/") || url.pathname.startsWith("/icons/")) {
+  // Next.js statik fayllari (nomida xesh bor — o'zgarmaydi): avval kesh (16.11: eski /icons/ papkasi olib tashlandi)
+  if (url.pathname.startsWith("/_next/static/")) {
     event.respondWith(
       caches.open(STATIC).then(async (c) => {
         const hit = await c.match(req);

@@ -36,17 +36,14 @@ svg.ypi{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;st
 .yphc{position:relative;z-index:4;display:flex;flex-direction:column;gap:14px;padding:18px;width:100%}
 .ypht{display:flex;align-items:center;gap:14px}
 .ypht h2{font-size:27px;font-weight:800;line-height:1.05;margin:0;color:var(--p-ink)!important}
-.ypht h2.s24{font-size:24px}
 .ypht p{font-size:14px;font-weight:600;color:var(--p-tx2);margin:4px 0 0;line-height:1.35}
 .ypbens{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px 6px}
 .ypben{display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;font-size:12.5px;font-weight:700;color:#E6E5E2;line-height:1.25}
 .ypben .ti{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:var(--p-glass);border:1px solid var(--p-line);box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
-.ypben .ti svg,.yplose svg{stroke:url(#ypag)}
-.ypgrow{flex:1}
+.ypben .ti svg{stroke:url(#ypag)}
 .yppbx{padding:12px 14px;display:flex;flex-direction:column;gap:10px}
 .ypdeal{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .yoff{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,#FF7A7F,#E5484D);color:#fff;border-radius:99px;padding:5px 11px;font:800 12.5px var(--font-onest),sans-serif;box-shadow:0 6px 14px -6px #E5484D}
-.yoff.tm{background:linear-gradient(135deg,#A9A49C,#716C62);box-shadow:0 6px 14px -6px #716C62}
 .ytmr{display:inline-flex;align-items:center;gap:3px;font:800 15px var(--font-onest),sans-serif;font-variant-numeric:tabular-nums;color:var(--p-ink)}
 .ytmr b{min-width:30px;text-align:center;padding:4px 0;border-radius:9px;background:rgba(255,255,255,.1);border:1px solid var(--p-line)}
 .ytmr i{font-style:normal;opacity:.6}
@@ -58,9 +55,8 @@ svg.ypi{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;st
 .yppb{flex:1.7;height:52px;border-radius:16px;border:0;background:var(--p-btn);color:var(--p-btnink);font:800 16px var(--font-onest),sans-serif;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;
  box-shadow:0 14px 30px -12px rgba(46,230,168,.55),inset 0 1px 0 rgba(255,255,255,.75);transition:transform .14s}
 .yppb.s{flex:none;height:40px;padding:0 11px;font-size:13px;border-radius:13px}
-.ypgbtn{flex:1;height:52px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#F1F0EE;font:800 14.5px var(--font-onest),sans-serif;cursor:pointer;transition:transform .14s;padding:0 8px}
-.yppb:active,.ypgbtn:active{transform:scale(.97)}
-.yppb:focus-visible,.ypgbtn:focus-visible,.yphero:focus-visible,#yPm button:focus-visible{outline:2px solid #D7D5D1;outline-offset:2px}
+.yppb:active{transform:scale(.97)}
+.yppb:focus-visible,.yphero:focus-visible,#yPm button:focus-visible{outline:2px solid #D7D5D1;outline-offset:2px}
 /* faol Premium — ixcham chiziq */
 .yphc.mini{flex-direction:row;align-items:center;gap:10px;padding:14px 12px 14px 14px}
 .yphc.mini .tx{flex:1;min-width:0}
@@ -71,16 +67,6 @@ svg.ypi{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;st
 .ypdays{height:5px;border-radius:5px;background:rgba(255,255,255,.12);margin-top:8px;overflow:hidden}
 .ypdays i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,#2EE6A8,#C3C0BA,#807B6F)}
 /* ≤ 3 kun: katta eslatma */
-.ypwarn{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;background:rgba(245,122,93,.18);border:1px solid rgba(255,150,120,.5);color:#FFD3C6;font-weight:800;font-size:12.5px;padding:5px 11px;border-radius:99px}
-.ypwarn::before{content:"";width:7px;height:7px;border-radius:50%;background:#FF8A6B;box-shadow:0 0 0 3px rgba(255,138,107,.25);animation:ypuls 1.6s ease-in-out infinite}
-@keyframes ypuls{50%{opacity:.35}}
-.yplose{display:flex;flex-direction:column;gap:7px;font-size:13.5px;font-weight:700;color:#E6E5E2}
-.yplose div{display:flex;align-items:center;gap:9px}.yplose svg{width:18px;height:18px}
-.ypbonus{font-size:13px;font-weight:600;color:var(--p-tx2);margin:0}.ypbonus b{color:#FFE38A}
-.ypcdn{display:flex;gap:6px}
-.ypcdn div{flex:1;text-align:center;padding:8px 0;border-radius:13px;background:rgba(255,255,255,.08);border:1px solid var(--p-line)}
-.ypcdn b{display:block;font:800 22px var(--font-unbounded),sans-serif;font-variant-numeric:tabular-nums;line-height:1.05}
-.ypcdn small{font-size:11px;font-weight:700;color:var(--p-tx2)}
 
 /* emblema: toj + DOYSE logosi + porlovchi aylanuvchi halqa */
 .yemb{--s:68px;width:var(--s);height:var(--s);position:relative;flex:none;margin-top:calc(var(--s)*.18);transform:translate(var(--px,0px),var(--py,0px))}
@@ -92,7 +78,6 @@ svg.ypi{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;st
 .yemb .ec svg{width:60%;height:60%;margin-top:6%}
 .yemb .crw{position:absolute;width:50%;left:25%;top:-31%;filter:drop-shadow(0 3px 4px rgba(0,0,0,.55));animation:ypbob 3.2s ease-in-out infinite;transform-origin:50% 100%}
 .yemb.s{--s:42px}.yemb.s .eg{inset:-3px;filter:blur(6px)}
-.yemb.xs{--s:28px;margin-top:6px}.yemb.xs .eg{display:none}
 .yemb.big{--s:96px}
 @keyframes ypglow{50%{opacity:.35}}
 @keyframes ypbob{50%{transform:translateY(-2px) rotate(-4deg)}}
@@ -102,21 +87,13 @@ svg.ypi{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;st
  box-shadow:0 0 0 1.5px rgba(128,123,111,.22),0 4px 10px -3px rgba(128,123,111,.7)}
 .ycb svg{width:14px;height:11px}
 /* Profil sarlavhasi — Premium talabada Kristall aurora */
-.ycard.yprof{background:var(--p-n0);border-color:transparent;color:var(--p-ink);isolation:isolate;-webkit-mask-image:-webkit-radial-gradient(white,black);box-shadow:var(--p-sh);
- --x-ink:#F6F5F4;--x-mute:#D6D4CF;--y-tx2:#D6D4CF;--x-sf:rgba(255,255,255,.14);--x-card:#141311}
-.ycard.yprof{position:relative;overflow:hidden}
-.yprof>.yppc{position:relative;z-index:4}
-.yprof .ybar{background:rgba(255,255,255,.14)}
 /* reyting: Premium qator ramkasi */
-.yli.yprr{background:linear-gradient(100deg,rgba(128,123,111,.13),rgba(195,192,186,.09) 50%,rgba(46,230,168,.12))!important;position:relative;isolation:isolate}
-.yli.yprr>b.dsp{background:var(--p-btn);color:var(--p-btnink);padding:3px 9px;border-radius:99px;font-size:13px}
-.yli.yprr .yava{box-shadow:0 0 0 2px var(--x-card),0 0 0 4px #D7D5D1}
 /* tab-bar ustida ingichka aurora chizig'i (Premium talaba) */
 @keyframes yspin{to{transform:rotate(1turn)}}
 html.lite .ypa .bl,html.lite .ypcv,html.lite .yphero::after,html.lite .ypglare,html.lite .yemb .eg{display:none}
-html.lite .ypfx *,html.lite .ypfx::after,html.lite.yprm .bnav::before{animation:none!important;transition:none!important}
+html.lite .ypfx *,html.lite .ypfx::after{animation:none!important;transition:none!important}
 html.lite .yphero{transform:none!important}
-html.lite .ypgb,html.lite .ypchart{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(255,255,255,.09)}
+html.lite .ypgb{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(255,255,255,.09)}
 @media (prefers-reduced-motion:reduce){.ypfx *,.ypfx::after{animation:none!important}.ypa .bl,.ypcv{display:none}}
 /* tab-bar ustida ingichka aurora chizig'i (Premium talaba; html.yprm — PremiumMark) */
 html.yprm nav.A.tab::before{content:"";position:absolute;left:22px;right:22px;top:-1px;height:2px;border-radius:2px;z-index:2;pointer-events:none;
@@ -134,8 +111,6 @@ html.lite.yprm nav.A.tab::before{animation:none}
 .yphc.mini .tx b{font-size:16px}
 /* Premium a'zo: Bosh hero oltin-ko'k */
 .A.prm .hero{background:linear-gradient(135deg,#706C62 0%,#656058 48%,#B9862A 100%);box-shadow:0 6px 0 #7A5410}
-.A.prm .hero .girih{opacity:.35}
-.A .gb .ycb{margin-left:6px}
 /* v7 kanal: A+/natija/onboarding kartasi va mashqdagi darvoza (v6g uslubida) */
 .A .chcard{display:flex;align-items:center;gap:12px;padding:14px;margin:4px 0 12px;border:2px solid #D1CFCA;border-bottom-width:5px;border-radius:22px;background:linear-gradient(135deg,#F5F4F3,#fff 70%)}
 .A .chcard .ci,.A .chgate .ci{width:46px;height:46px;border-radius:50%;background:#F5B400;color:#111111;display:grid;place-items:center;flex:none;box-shadow:0 4px 0 #B88700}
@@ -158,16 +133,7 @@ html.lite.yprm nav.A.tab::before{animation:none}
 .prm-row,.A .rows .row.prm{background:linear-gradient(100deg,#FFF4CC,#FFFBEA 60%)!important;box-shadow:inset 3px 0 0 #F6C163}
 .A .rows .row.prm .av{box-shadow:0 0 0 2px #fff,0 0 0 4px #F6C163}
 /* avatar oltin ramka (Profil) */
-.gold-ring{box-shadow:0 0 0 3px #fff,0 0 0 6px #F6C163,0 6px 16px -4px rgba(217,146,26,.6)!important}
 /* Profil: haftalik tahlil va Premium klub havolalari */
-.A .pfl{display:grid;gap:8px;margin:0 0 10px}
-.A .pfl-i{display:flex;align-items:center;gap:12px;padding:12px 14px;border:2px solid var(--line);border-bottom-width:5px;border-radius:20px;text-decoration:none;color:inherit;background:var(--card)}
-.A .pfl-i>span{font-size:24px;width:42px;height:42px;border-radius:14px;background:var(--acc-soft,#F4F3F2);display:grid;place-items:center;flex:none}
-.A .pfl-i b{flex:1;font-size:17px;font-weight:900;line-height:1.2}
-.A .pfl-i small{display:block;font-size:15px;font-weight:600;color:var(--mute);margin-top:2px}
-.A .pfl-i svg{width:20px;height:20px;color:var(--hint);flex:none}
-.A .pfl-i.gold{border-color:#FFD978;background:linear-gradient(135deg,#FFF8E1,var(--card) 70%)}
-.A .pfl-i.gold>span{background:#FFE9A8}
 .A .pf h1 .ycb{vertical-align:2px}
 /* Premium klub */
 .A .klub-h{display:flex;align-items:center;gap:14px;margin:6px 0 14px}
@@ -190,10 +156,6 @@ html.lite.yprm nav.A.tab::before{animation:none}
 .pmw .btn{width:100%;height:56px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;text-transform:uppercase;background:linear-gradient(180deg,#FFD88A,#F6C163);color:#3a2700;box-shadow:0 5px 0 #D9921A}
 .pmw-sec{font-size:16px;font-weight:800;color:#D7D5D1;padding:10px}
 /* Tayyorlov: Premium bo'lim qulfi */
-.A .plock{display:flex;align-items:center;gap:12px;margin:12px 0;padding:16px;border:2px solid #FFD978;border-bottom-width:5px;border-radius:22px;background:linear-gradient(135deg,#FFF4CC,#FFFBEA 70%);text-decoration:none;color:inherit}
-.A .plock>span{font-size:28px;width:52px;height:52px;border-radius:16px;background:#FFE9A8;display:grid;place-items:center;flex:none}
-.A .plock b{font-size:17px;font-weight:900;line-height:1.25}
-.A .plock small{display:block;font-size:15px;font-weight:600;color:#8F5A00;margin-top:3px}
 /* Haftalik tahlil (v6g uslubida) */
 .A .wk-d{font-size:15px;font-weight:800;color:var(--acc-text,#726D63);margin:4px 0 2px}
 .A .wk-t{font-size:23px;font-weight:900;line-height:1.2;margin-bottom:12px}

@@ -31,7 +31,8 @@ export type BoshData = {
   premium: boolean;
   /** v8: Premium muddati matni («12-martgacha»), bepulda — null */
   premiumUntil?: string | null;
-  premiumCard?: ReactNode;
+  /** faqat effekt (PremiumMark, PremiumNudge — null chizadi): o'ramsiz */
+  fx?: ReactNode;
   channel?: ReactNode;
   top?: ReactNode;
   bottom?: ReactNode;
@@ -51,6 +52,7 @@ export type BoshData = {
 export function BoshView({ d }: { d: BoshData }) {
   return (
     <div className="P" data-lg="off" data-live>
+      {d.fx}
       {d.top && <div className="A">{d.top}</div>}
       <div className={`greet${d.night ? " tun" : ""}`}>
         <div className="row">
@@ -114,7 +116,8 @@ function Today({ d }: { d: BoshData }) {
           <div className="cal" aria-label="So‘nggi kunlar va imtihongacha">
             {d.cal.past.map((c, i) => <i key={i} className={c.st}>{c.st === "dn" ? "✓" : c.st === "ms" ? "✕" : c.d}</i>)}
             <i className="td">{d.cal.today}</i>
-            {Array.from({ length: Math.max(0, Math.min(60, d.daysLeft - 1)) }, (_, i) => <i key={`f${i}`} />)}
+            {Array.from({ length: Math.max(0, Math.min(14, d.daysLeft - 1)) }, (_, i) => <i key={`f${i}`} />)}
+            {d.daysLeft - 1 > 14 && <i className="gap" aria-hidden>…</i>}
             <i className="ex" title="Imtihon">🎓</i>
           </div>
           <div className="sm" style={{ display: "flex", gap: 10, flexWrap: "wrap" }}><span>🟩 bajarildi</span><span>🟥 o‘tkazildi</span></div>

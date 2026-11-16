@@ -86,7 +86,8 @@ export function APlusView({ d }: { d: APlusData }) {
         </div>
       ) : null}
       <div className="cd" style={{ padding: 6 }}>
-        {around.map((r) => (
+        {!rows.length && <div className="sm" style={{ padding: "8px 10px" }}>Bu hafta hali hech kim javob bermadi — birinchi bo‘ling!</div>}
+        {(top3.length < 3 ? rows : around).map((r) => (
           <div key={r.rank} className={`lr${r.isMe ? " me" : ""}`}><u>{r.rank}</u><span className="nm">{r.isMe ? "Siz" : r.name}</span><span>{r.score}</span>{r.isMe && <span aria-hidden>◀</span>}</div>
         ))}
         <Link className="row" href="/app/aplus/liga" style={{ justifyContent: "space-between", padding: "6px 10px" }}><span className="sm">{d.liga.text}</span><b style={{ fontSize: 13 }}>To‘liq reyting ›</b></Link>

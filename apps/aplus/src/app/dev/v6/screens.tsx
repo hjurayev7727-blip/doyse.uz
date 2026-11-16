@@ -20,7 +20,7 @@ import { FriendsCard, ShopCard } from "@/components/v8/social";
 import { AnnList, type AnnRow } from "@/app/admin/elonlar/view";
 import { AnnForm } from "@/app/admin/elonlar/form";
 import { BoshSkeleton } from "@/components/v6/skeleton";
-import { PremiumHero, PremiumMini, PremiumMark } from "@/components/v7/kristall";
+import { PremiumMark } from "@/components/v7/kristall";
 import { ChannelGate, ChannelLine } from "@/components/v7/channel";
 
 type Screen = { tab?: string; bare?: boolean; render: () => ReactNode };
@@ -198,10 +198,10 @@ export const SCREENS: Record<string, Screen> = {
   "mashq-togri": { bare: true, render: () => runner(true, 13) },
   "mashq-xato": { bare: true, render: () => runner(false, 14) },
   tayyorlov: { tab: "/app/mashq", render: () => <TayView d={tay} /> },
-  bosh: { tab: "/app", render: () => <BoshView d={{ ...bosh, premiumCard: <PremiumMini title="Premium a’zo" sub="24-dekabr gacha" pct={null} renew={false} />, top: <PremiumMark on /> }} /> },
-  "bosh-premium-7": { tab: "/app", render: () => <BoshView d={{ ...bosh, premiumCard: <PremiumMini title="5 kun qoldi" sub="19-oktabr gacha" pct={17} renew />, top: <PremiumMark on /> }} /> },
+  bosh: { tab: "/app", render: () => <BoshView d={{ ...bosh, fx: <PremiumMark on /> }} /> },
+  "bosh-premium-7": { tab: "/app", render: () => <BoshView d={{ ...bosh, fx: <PremiumMark on /> }} /> },
   "kanal-darvoza": { tab: "/app/mashq", render: () => <div className="A sec-tay"><ChannelGate /></div> },
-  "bosh-bepul": { tab: "/app", render: () => <BoshView d={{ ...bosh, premium: false, channel: <ChannelLine />, premiumCard: <PremiumHero price="49 000 so‘m" offer={null} /> }} /> },
-  "bosh-taklif": { tab: "/app", render: () => <BoshView d={{ ...bosh, premium: false, premiumCard: <PremiumHero price="49 000 so‘m" offer={{ code: "DOST30", pct: 30, until: new Date(Date.now() + 5 * 3600_000).toISOString(), price: "34 000 so‘m", full: "49 000 so‘m" }} /> }} /> },
+  "bosh-bepul": { tab: "/app", render: () => <BoshView d={{ ...bosh, premium: false, channel: <ChannelLine /> }} /> },
+  "bosh-taklif": { tab: "/app", render: () => <BoshView d={{ ...bosh, premium: false }} /> },
   "bosh-bosh": { tab: "/app", render: () => <BoshView d={{ ...bosh, streak: 0, week: ["", "", "", "", "t", "", ""], step: null, diag: { answered: null, total: 10 } }} /> },
 };

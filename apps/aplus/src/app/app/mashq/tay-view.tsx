@@ -39,8 +39,10 @@ export function TayView({ d }: { d: TayData }) {
       <form action={startSmart}>
         <button className="cd" style={{ width: "100%", textAlign: "left" }}>
           <span className="row"><span className="ic y" aria-hidden>🎯</span><span className="tx"><b>Aqlli mashq</b><span className="sm">{d.reviewDue ? `${d.reviewDue} ta savol takrorlashni kutyapti` : "zaif mavzular va xatolardan"}</span></span><span className="pill">{d.reviewDue}</span></span>
-          <span className="dotsw" aria-hidden>{d.dots.map((p, i) => <i key={i} style={{ background: p == null ? "var(--p-chip)" : p < 40 ? "var(--p-red)" : p < 70 ? "var(--p-brand)" : "var(--p-grn)" }} />)}</span>
-          <span className="sm" style={{ display: "block", marginTop: 4 }}>🔴 zaif · 🟡 o‘rtacha · 🟢 kuchli · ⬜ boshlanmagan</span>
+          {d.dots.length > 0 && <>
+            <span className="dotsw" aria-hidden>{d.dots.map((p, i) => <i key={i} style={{ background: p == null ? "var(--p-chip)" : p < 40 ? "var(--p-red)" : p < 70 ? "var(--p-brand)" : "var(--p-grn)" }} />)}</span>
+            <span className="sm" style={{ display: "block", marginTop: 4 }}>🔴 zaif · 🟡 o‘rtacha · 🟢 kuchli · ⬜ boshlanmagan</span>
+          </>}
         </button>
       </form>
       <form action={startDiagnostic}>
@@ -55,9 +57,10 @@ export function TayView({ d }: { d: TayData }) {
         <form action={startReview}><button className="cd mini"><span className="ic r" aria-hidden>❌</span><b>Xatolar ustida</b><span className="sm">{d.reviewDue} ta savol</span></button></form>
       </div>
 
-      <div className="h2">Sinov · milliy sertifikat formatida <small>{open}/{d.variants.length} ochiq</small></div>
+      <div className="h2">Sinov · milliy sertifikat formatida {d.variants.length > 0 && <small>{open}/{d.variants.length} ochiq</small>}</div>
       <div className="cd">
-        <div className="vg">
+        {!d.variants.length && <div className="sm">Sinov variantlari tez orada qo‘shiladi.</div>}
+        {d.variants.length > 0 && <div className="vg">
           {d.variants.map((v) => v.locked ? (
             <Link key={v.number} className="lo" href={`/app/dokon?variant=${v.number}`} aria-label={`${v.number}-variant — tanga yoki Premium`}>{v.number}</Link>
           ) : (
@@ -66,7 +69,7 @@ export function TayView({ d }: { d: TayData }) {
               <button className={v.solved ? "dn" : ""} aria-label={`${v.number}-variant`}>{v.number}</button>
             </form>
           ))}
-        </div>
+        </div>}
         <div className="two" style={{ marginTop: 10 }}>
           {d.premium ? <form action={startMockExam}><button className="pbtn wh sm2">🎲 Tasodifiy</button></form> : <Link className="pbtn wh sm2" href="/app/premium?from=mock">🎲 Tasodifiy</Link>}
           <Link className="pbtn wh sm2" href="/app/natijalar">🗂 Tarix</Link>

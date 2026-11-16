@@ -3,13 +3,12 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Suspense } from "react";
 import { DiscountCountdown } from "@/components/discount-countdown";
-import { activeDiscount, applyDiscount } from "@/lib/discount";
-import { PremiumHero, PremiumMini, PremiumMark } from "@/components/v7/kristall";
+import { activeDiscount } from "@/lib/discount";
+import { PremiumMark } from "@/components/v7/kristall";
 import { PremiumNudge } from "@/components/v7/premium-nudge";
 import { CHANNEL_URL, needsChannelGate } from "@/lib/channel-gate";
 import { ChannelLine } from "@/components/v7/channel";
 import { examDate } from "@/lib/exam-date";
-import { formatUzs } from "@/lib/payments";
 import { requireUser } from "@/lib/auth";
 import { daysUntil, effectiveStreak, serverNow } from "@/lib/dates";
 import { buildTodayPlan } from "@/lib/plan";
@@ -52,7 +51,7 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
   } // yangi foydalanuvchi — avval tanishtiruv
   const [
     { data: premium }, { data: mocks }, { data: due }, { data: daily }, { data: usage }, { data: asg },
-    league, news, { data: nextContest }, { data: usage21 }, { data: skills }, { data: variants }, { data: until }, { data: cheapest }, { data: members },
+    league, news, { data: nextContest }, { data: usage21 }, { data: skills }, { data: variants }, { data: until }, { data: members },
   ] = await Promise.all([
     supabase.rpc("is_premium"),
     supabase
@@ -87,7 +86,6 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
     supabase.rpc("my_skills"),
     supabase.from("mock_variants").select("number, is_free").order("number").returns<{ number: number; is_free: boolean }[]>(),
     supabase.rpc("my_premium_until"),
-    supabase.from("plans").select("price_uzs").eq("is_active", true).is("offer_until", null).order("price_uzs").limit(1).maybeSingle<{ price_uzs: number }>(),
     createSupabaseAdmin().from("group_members").select("group_id").eq("user_id", userId),
   ]);
   const [disc, gate, exam, friends] = await Promise.all([
@@ -136,7 +134,6 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
   const streak = effectiveStreak(profile.streak_days, lastActive);
   const firstName = profile.full_name.split(" ")[0] || "";
   const premiumUntil = (until as string | null) ?? null;
-  const premiumDaysLeft = premiumUntil ? Math.floor((Date.parse(premiumUntil) - serverNow()) / 86_400_000) : null;
   const weakCount = skillRows.filter((s) => s.answered >= 3 && s.correct / s.answered < 0.6).length;
   const step = plan.steps.find((s) => !s.done) ?? null;
   const notices = [
@@ -182,31 +179,21 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
       },
       news: news[0] ? { text: news[0].title, href: "/app/aplus" } : nextContest ? { text: nextContest.title, href: `/app/musobaqa/${nextContest.id}` } : null,
       premium: Boolean(premium),
-      premiumCard: premium ? (
-        <PremiumMini
-          title={premiumDaysLeft !== null && premiumDaysLeft <= 7 ? `${Math.max(0, premiumDaysLeft)} kun qoldi` : "Premium a’zo"}
-          sub={premiumUntil ? `${new Date(premiumUntil).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" })} gacha` : "Guruh orqali"}
-          pct={premiumDaysLeft !== null ? Math.min(100, Math.round((Math.max(0, premiumDaysLeft) * 100) / 30)) : null}
-          renew={premiumDaysLeft !== null && premiumDaysLeft <= 7}
-        />
-      ) : (
-        <PremiumHero
-          price={cheapest ? formatUzs(cheapest.price_uzs) : null}
-          offer={disc && cheapest && applyDiscount(cheapest.price_uzs, disc, "premium") < cheapest.price_uzs
-            ? { code: disc.code, pct: disc.pct, until: disc.until, price: formatUzs(applyDiscount(cheapest.price_uzs, disc, "premium")), full: formatUzs(cheapest.price_uzs) }
-            : null}
-        />
-      ),
       channel: gate ? <ChannelLine href={CHANNEL_URL} /> : undefined,
-      top: (
+      fx: (
         <>
           <PremiumMark on={Boolean(premium)} />
           {!premium && profile.diagnostic_at && <><PremiumNudge kind="open3" /><PremiumNudge kind="sunday" /></>}
+        </>
+      ),
+      // ko'rinadigan narsa bo'lmasa .A o'rami chizilmaydi (bo'sh chiziq qolmasin)
+      top: notices.length || disc?.scope === "dars" ? (
+        <>
           {notices.map((n) => <p key={n.text} className={`notice ${n.tone}`} role={n.tone === "err" ? "alert" : "status"}>{n.text}</p>)}
           {/* Premium chegirmasi Kristall kartada; bu yerda faqat Dars chegirmasi */}
           {disc?.scope === "dars" && <Suspense fallback={null}><HomeDiscount userId={userId} /></Suspense>}
         </>
-      ),
+      ) : undefined,
       bottom: assignments.length > 0 ? <div className="mt-2.5"><Assignments items={assignments} /></div> : undefined,
     }} />
   );

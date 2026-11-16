@@ -57,6 +57,7 @@ export function TayMap({ modules, weak, limit, planText, today, target }: {
         </div>
       )}
       <div className="h2" id="mavzular">Mavzular <small>{flat.length} ta hujjat · yo‘l bo‘ylab</small></div>
+      {!modules.length && <div className="cd sm">Mavzular hali yuklanmadi — sahifani birozdan keyin yangilang.</div>}
       {modules.map((m, mi) => (
         <div key={m.title}>
           <div className="mod" style={{ background: m.color }}><span aria-hidden>{m.emoji}</span>{mi + 1}-modul · {m.title}</div>

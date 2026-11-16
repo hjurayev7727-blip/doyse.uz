@@ -89,7 +89,7 @@ export function ProfilView({ d, hub, social, children }: { d: ProfilData; hub?: 
         </Link>
         {hub && <div className="A">{hub}</div>}
         <div className="h2" id="nishonlar">Nishonlar <small>{earned} / {d.badges.length}</small></div>
-        <div className="cd shelf">
+        {!d.badges.length ? <div className="cd sm">Nishonlar hali yuklanmadi — sahifani birozdan keyin yangilang.</div> : <div className="cd shelf">
           {d.badges.map((b, i) => (
             <div key={b.code} className={b.earned ? "" : "off"} title={b.description}>
               <Hex code={b.code} i={i} earned={b.earned} />
@@ -97,7 +97,7 @@ export function ProfilView({ d, hub, social, children }: { d: ProfilData; hub?: 
               <span className="sr-only">{b.earned ? "olingan" : "hali olinmagan"}: {b.description}</span>
             </div>
           ))}
-        </div>
+        </div>}
         {social ?? (
           <div className="two">
             <div className="cd mini is-soon"><span className="ic n" aria-hidden>🤝</span><b>Do‘stlar va Duel</b><span className="soon">tez kunda</span></div>
