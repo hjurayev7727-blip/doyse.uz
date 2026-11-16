@@ -208,7 +208,46 @@ document.addEventListener('submit', e => { const f = e.target.closest('[data-abj
 function light() { /* 15.11: sayt doim yorug' — alohida almashtirish kerak emas */ }
 addEventListener('hashchange', () => { if (location.hash.indexOf('#/abituriyent') && !document.querySelector('#o3play.on')) light(0); });
 
+/* ---------- mehmon (16.11, egasi: «oddiy bo'lib qolgan — jonlantir»): kirgan foydalanuvchining sahnasi namunaviy kun bilan.
+   Doysecha bekatma-bekat yuradi, sandiq ochiladi, yana boshidan. Har bosish — kirish oynasi (data-login). Matnlar avvalgi mehmon sahifasidan. */
+const GS = [['chart', 'Diagnos\u00adtika', '12 savol'], ['exam', 'Kunlik test', '10 savol'], ['bolt', 'Blits', 'tezkor']];
+let GT = 0;
+function gWalk() {
+  clearInterval(GT); if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let at = 0;
+  GT = setInterval(() => {
+    const d = document.querySelector('.ab-g .ab-walk'); if (!d) return clearInterval(GT);
+    const W = d.parentNode.querySelectorAll('.ab-wn'), ch = W[GS.length];
+    if (at >= GS.length) {   // sandiqdan keyin — jim qaytish, kun qaytadan
+      at = 0; d.style.transition = 'none'; W.forEach(w => w.classList.remove('dn', 'cur', 'rdy', 'op'));
+      d.style.setProperty('--at', 0); W[0].classList.add('cur'); d.offsetWidth; d.style.transition = ''; return;
+    }
+    W[at].classList.remove('cur'); W[at].classList.add('dn'); at++;
+    d.style.setProperty('--at', at); d.classList.remove('arr'); setTimeout(() => d.classList.add('arr'), 1250);
+    if (at < GS.length) W[at].classList.add('cur'); else { ch.classList.add('rdy'); setTimeout(() => ch.classList.add('op'), 1300); }
+  }, 2400);
+}
+function guestPage() {
+  setTimeout(gWalk, 600);
+  const L = 'data-login', lk = typeof lock9 === 'function' ? lock9() : '';
+  const tl = (ic, l, m, paid) => `<button class="ab-tl${paid ? ' ab-pd' : ''}" ${L}><span class="ab-ti">${IC[ic]}</span><b>${l}</b><small>${m}</small>${paid ? lk : ''}</button>`;
+  const hero = `<section class="ab-hero ab-g w-town${eve() ? ' ab-eve' : ''}"><div class="o3bg">${A.town()}</div>
+   <div class="ab-hk"><span class="ab-hd">A+ dasturi</span><span class="ab-fl">${IC.flag}<b>75</b> ball</span></div>
+   <div class="ab-gt"><h1>Milliy sertifikatga tayyorlanamiz</h1><p>Rasmiy format, 75 ball. Har kuni 3 qadam — Doysecha yoʻlni koʻrsatadi.</p></div>
+   <div class="ab-way" style="--n:${GS.length + 1}"><i class="ab-rd"></i><span class="ab-walk" style="--at:0">${XD('salom', 78)}</span>
+    ${GS.map(([ic, t, m], k) => `<button class="ab-wn${k ? '' : ' cur'}" style="--c:${COL[k % 5]}" ${L}><span class="ab-wd">${IC[ic]}</span><b>${t}</b><small>${m}</small></button>`).join('')}
+    <button class="ab-wn ab-ch" ${L} aria-label="Sandiq"><span class="ab-cb"><i></i></span><b>Sandiq</b></button></div>
+   <div class="ab-gcta"><button class="ab-go" ${L}>${IC.play}Diagnostikadan boshlaymiz</button><a class="ab-g5" href="#/daraja">5 savolli testni sinab koʻramiz</a></div></section>`;
+  const baza = `<section class="ab-sec"><div class="ab-sh"><h2>Ichkarida</h2></div><div class="ab-bz">
+   <div class="ab-grp"><h3>Mashq</h3><div class="ab-tls">${tl('exam', 'Kunlik test', 'har kuni bepul')}${tl('bolt', 'Blits', 'tezkor')}${tl('book', 'Mavzu mashqlari', 'qonun va darsliklar')}${tl('loop', 'Takrorlash', 'xato savollar')}</div></div>
+   <div class="ab-grp"><h3>Imtihon va natija</h3><div class="ab-tls">${tl('flag', '10 ta variant', 'rasmiy format', 1)}${tl('cup', 'Reyting va musobaqa', 'haftalik liga')}${tl('chart', 'Natija va tahlil', 'zaif mavzular')}</div></div>
+   <div class="ab-grp"><h3>Ustoz va AI</h3><div class="ab-tls">${tl('users', 'Guruh darslari', 'jadval boʻyicha', 1)}${tl('ai', 'AI tushuntirish', 'har savol tagida', 1)}</div></div></div></section>`;
+  const zal = `<section class="ab-sec"><div class="ab-sh"><h2>Imtihon</h2></div><div class="ab-tkr">${Array.from({ length: 10 }, (_, i) => `<button class="ab-tk" ${L}><b>${i + 1}-variant</b>${IC.play}</button>`).join('')}</div></section>`;
+  return pg10('abx abg', '', hero + baza + zal);
+}
+
 V.abituriyent = a => {
+  if (guest && window.O3Art) return guestPage();
   if (guest || !window.O3S) return _ab(a);
   if (!AP) { apWait5(); return ld10('Abituriyent'); }
   if (AP.err) return _ab(a);
