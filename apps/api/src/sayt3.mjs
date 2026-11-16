@@ -381,8 +381,6 @@ export const PUBLIC_SAYT3 = {
     await ugResult(S, g, s?.tg || 0, name || s?.name, ok, n);
     return { ok: 1 };
   },
-  // GET hamjamiyat (60 s kesh) o'rniga POST ham mumkin
-  async 'ug.pub'(S) { return hamjamiyat(S); },
 
   // ---- Creator: topshiriq (istalgan o'yin) ----
   async 'web.gt.new'(S, b) {

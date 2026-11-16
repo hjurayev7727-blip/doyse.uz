@@ -1,6 +1,6 @@
 // 13.11 (egasi: «hammaga»): kunlik mukofot saytga Telegram orqali kirgan har kimga — fanga yozilmagan ustoz/admin ham.
 // Hamyon — akkauntniki (w3t_<tg>): fan profili bo'lsa walletEnsure (profillar qo'shiladi), bo'lmasa bo'sh akkaunt hamyoni ochiladi.
-// Maydonlar Mini App dagi kb.get / kb.olish bilan bir xil (kbd, kbn) — bir kunda ikki eshikdan ikki marta olinmaydi.
+// Maydonlar hamyondagi kbd, kbn (16.11: Mini App dagi eski kb.get / kb.olish olib tashlandi — hech kim chaqirmasdi).
 import { who } from './sayt.mjs';
 import { walletEnsure } from './hamyon.mjs';
 import { scoreOf, DAY } from './engage.mjs';

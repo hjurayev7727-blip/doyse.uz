@@ -15,7 +15,6 @@
 //   ji3_<pk> / jc3_<kod> — juft taklif kodi; jr3_<pk> {id, w}; jp3_<id> {a, b, ts, d{kun: bitlar}}  (sr_/pa_ prefikslari band — series.mjs, tg callback)
 import { now, dayTK, rnd, rateOk, miniUrl } from './util.mjs';
 import { fmtSrc } from './manba.mjs';
-import { KB, kbStep } from './kb.mjs';
 import { rng, shuf, seenOrder, seenAdd } from './gameq.mjs';
 import { whoAuth, premiumOf, grantDays, planOf, priceFor, offerOf, salePrice, PLAN_DEF } from './premium.mjs';
 import { addAct, award, streakOf, streakSql, scoreOf, scoreSql, topicsOf, weekStart, botName, msgOf, capSend, HOUR, DAY } from './engage.mjs';
@@ -345,11 +344,6 @@ async function home(S, w, b) {
 
 const auth = (S, b) => whoAuth(S, b);
 // 25.10 (Huquq oilasi, 12-poll): kanal a'zoligi uchun +3 kun Premium — Telegram akkauntiga bir marta (ko'p fanli profil takror olmaydi)
-// 13.11 (16-poll): kunlik mukofot — 7 kunlik zanjir, k-kun = k tanga; 1 kun o'tkazilsa zanjir 1-kundan boshlanadi
-async function kbState(S, w, b) {
-  const t = tNow(S, b), day = dayTK(t), wal = await walletEnsure(S, w.pk, (await scoreOf(S, w.pk)).ok);
-  return { day, ...kbStep(wal, day, dayTK(t - DAY)) };
-}
 export const CHN_BONUS_DAYS = 3;
 async function chnBonus(S, pk, tg) {
   const bk = 'chnb_' + tg; if (await S.get(bk)) return 0;
@@ -359,14 +353,6 @@ export const CHN = '-1003824613070'; // @huquq_juraev — raqamli id: username o
 const SERK = (F, pk) => (F.id === 'jh' ? 'ser4_' : 'ser3_') + pk;   // 13.10 (QARORLAR-QUIZ-NURPAY 103): JH serial = NurPay — yangi kalit, eski progress ser3_ da   // markaziy kanal (13.10: huquq_klubi o'rniga)
 export const PUBLIC_V33 = {
   async 'v33.home'(S, b) { const w = await auth(S, b); if (!w) return { err: 'auth' }; return home(S, w, b); },
-  async 'kb.get'(S, b) { const w = await auth(S, b); if (!w) return { err: 'auth' }; if (isKo(w.pk)) return { err: 'ko' }; const k = await kbState(S, w, b); return { ok: 1, n: k.n, got: k.got, coins: KB }; },
-  async 'kb.olish'(S, b) {
-    const w = await auth(S, b); if (!w) return { err: 'auth' }; if (isKo(w.pk)) return { err: 'ko' };
-    if (!rateOk('kb:' + w.pk, 6)) return { err: 'slow' };
-    const k = await kbState(S, w, b); if (k.got) return { err: 'got', n: k.n };
-    const ok = await wAtomic(S, w.pk, [['$.b', J('$.b') + ' + ' + KB[k.n - 1]], ['$.kbd', `'${k.day}'`], ['$.kbn', String(k.n)]], `COALESCE(json_extract(v, '$.kbd'), '') <> '${k.day}'`);
-    return ok ? { ok: 1, n: k.n, add: KB[k.n - 1] } : { err: 'got', n: k.n };
-  },
 
   // ---------- do'kon ----------
   async 'shop.buy'(S, b) {
