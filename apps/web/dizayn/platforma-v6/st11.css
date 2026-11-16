@@ -195,8 +195,6 @@ html,body{overflow-x:clip}
 .hs11 li{display:flex;flex-direction:column;align-items:center}
 .hs11 b{font-size:var(--fs-6);font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
 .hs11 span{font-size:var(--fs-2);color:var(--c-muted)}
-/* kirgan foydalanuvchi: davom etish */
-.hi11{padding:40px 0 24px}.hi11 h1{font-size:clamp(1.75rem,3.4vw,2.75rem);line-height:1.15}
 /* narxlar: «kim uchun» satri */
 .kim10{margin:6px 0 2px;font-size:var(--fs-2);font-weight:600;color:var(--c-text)}
 /* VIP: qo'lda o'tkazma — «boshqa usul» */

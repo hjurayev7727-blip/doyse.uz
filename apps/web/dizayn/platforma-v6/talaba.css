@@ -124,3 +124,7 @@ a.dsy-fc,.dsy-fc[data-play]{cursor:pointer}
 .dsy-card .dsy-mu,.dsy-scr .dsy-mu,.dsy-dh .dsy-mu,.dsy-ph .dsy-mu{color:#57534C}
 .dsy :is(.dsy-card,.dsy-scr,.dsy-dh,.dsy-stat,.dsy-fc,.dsy-mine,.dsy-fpan) :is(h1,h2,h3,b,strong){color:var(--dsy-tx)}.dsy .dsy-fc .dsy-hd,.dsy .dsy-cv,.dsy .dsy-cv span{color:#fff}.dsy .dsy-hc,.dsy .dsy-hc span{color:#fff}.dsy .dsy-bx{color:#fff}
 #dsy-ef :is(h2,b){color:var(--dsy-tx)}#dsy-ef .dsy-phb,#dsy-ef .dsy-phb b{color:#fff}#dsy-ef .dsy-phb b{color:var(--dsy-tx)}
+
+/* 16.11 kech (egasi: «fanlar va mavzular bo'yicha fon uchun rasmlar qilingan edi»): fan kartasida muqova (st12 cov12; rasm yo'q bo'lsa rang + ikonka qoladi), mavzu qatorida mavzu rasmi */
+.dsy-fcv:has(.cv12){height:auto;aspect-ratio:16/9;overflow:hidden;background:none}.dsy-fcv .cv12{width:100%;height:100%;border-radius:inherit}
+.dsy-tim{flex:none;width:64px;height:40px;border-radius:10px;object-fit:cover}

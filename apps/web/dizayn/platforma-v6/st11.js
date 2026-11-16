@@ -40,18 +40,18 @@ const _rt11=route;route=(...a)=>{_rt11(...a);prem11()};
 /* Tejamkor rejim (Save-Data) yoki «harakatni kamaytirish»da video yuklanmaydi — faqat poster (1,7 MB tejaladi) */
 const lite11=()=>RM8.matches||!!navigator.connection?.saveData;
 /* Sarlavha — egasi qarori (16.11): «Doyse.uz — yuristlar uchun ta’lim platformasi»; o'zgartirish faqat egasining aniq ko'rsatmasi bilan.
-   Mehmonga — sarlavha + haqiqiy raqamlar qatori; kirganga — «Davom etamiz: <mavzu>» va bugungi vazifa. Video poster bilan, sahifa yuklangach ulanadi. */
+   Hammaga — sarlavha + haqiqiy raqamlar qatori; kirganga tugma «Davom etish». Video poster bilan, sahifa yuklangach ulanadi. */
 const qSum11=()=>(STATS.fans||[]).filter(f=>f.st==='open').reduce((a,f)=>a+(f.q||0),0);
 const heroT11=()=>'Doyse.uz — yuristlar uchun ta’lim platformasi';
 function heroMeta11(){const t=heroT11();document.title=t;document.querySelector('meta[property="og:title"]')?.setAttribute('content',t)}
 // faqat serverdan kelgan haqiqiy son; nol yoki yo'q bo'lsa — qator yashirin
 const nums11h=()=>{const N=STATS.n||{},q=qSum11(),L=[[N.talaba,'o‘quvchi'],[q,'savol bazada'],[N.javob,'javob berilgan']].filter(x=>x[0]>0);
  return L.length?`<ul class="hs11 rv2" aria-label="Doyse raqamlarda">${L.map(([n,s])=>`<li><b>${fmt2(n)}</b><span>${s}</span></li>`).join('')}</ul>`:''};
-const heroIn11=()=>{const t=TP.filter(x=>OPENF.indexOf(x.fan)>=0).find(x=>{const p=tpProg(x);return p[0]&&p[0]<p[1]})||nextTopic(),ap=autoPick();
- return `<section class="hr3 hi11"><div class="hx3"><span class="k3 rv2">Xush kelibsiz${ME.name?`, ${esc(ME.name.split(' ')[0])}`:''}</span><h1 class="rv2">${t?`Davom etamiz: ${esc(t.title)}`:'Bugundan boshlaymiz'}</h1>`+
-  `${ap?.[0]?`<p class="ld3 rv2">Bugungi vazifa: ${esc(ap[0].title)} — ${esc(ap[1])}</p>`:''}<div class="ct3 rv2">${bt3(t?`#/talaba/dosye/t${t.k}`:'#/fanlar',t?'Davom etish':'Fanni tanlash')}${bt3('#/daraja','Bugungi vazifa','g')}</div></div></section>`};
-hero3=()=>guest||!SES?`<section class="hr3 hb11"><video class="bv11" muted loop playsinline preload="none" poster="/sayt/hero11.webp?v=${IMH}" aria-hidden="true"${lite11()?'':` data-src="/sayt/hero11${innerWidth<700?'-m':''}.mp4?v=${IMH}"`}></video>`+
- `<div class="hx3"><h1 class="rv2 hd4"><em>${heroT11()}</em></h1><div class="ct3 rv2">${bt3('#/','Bepul boshlash','p',' data-login')}</div></div></section>${nums11h()}`:heroIn11();
+// 16.11 kech (egasi: «mukammal saytni buzib qo'yibsan»): kirganga ham video hero (d94959b dagi rasmsiz «Davom etamiz» matnli hero bo'm-bo'sh ko'rinardi); kirgan — «Davom etish» tugmasi
+const heroGo11=()=>{if(guest||!SES)return bt3('#/','Bepul boshlash','p',' data-login');const t=TP.filter(x=>OPENF.indexOf(x.fan)>=0).find(x=>{const p=tpProg(x);return p[0]&&p[0]<p[1]})||nextTopic();
+ return bt3(t?`#/talaba/dosye/t${t.k}`:'#/fanlar',t?'Davom etish':'Fanni tanlash')};
+hero3=()=>`<section class="hr3 hb11"><video class="bv11" muted loop playsinline preload="none" poster="/sayt/hero11.webp?v=${IMH}" aria-hidden="true"${lite11()?'':` data-src="/sayt/hero11${innerWidth<700?'-m':''}.mp4?v=${IMH}"`}></video>`+
+ `<div class="hx3"><h1 class="rv2 hd4"><em>${heroT11()}</em></h1><div class="ct3 rv2">${heroGo11()}</div></div></section>${nums11h()}`;
 // video sahifa to'liq yuklangach va brauzer bo'shaganda ulanadi — birinchi bo'yoq va poster kutmaydi
 function heroVid11(){const v=document.querySelector('.bv11[data-src]');if(!v)return;const go=()=>{if(!v.isConnected||!v.dataset.src)return;v.src=v.dataset.src;delete v.dataset.src;v.play().catch(()=>{})};
  const idle=()=>(window.requestIdleCallback||setTimeout)(go,{timeout:2500});document.readyState==='complete'?idle():addEventListener('load',idle,{once:true})}
