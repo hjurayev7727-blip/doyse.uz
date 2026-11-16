@@ -109,6 +109,8 @@ async function build() {
     fs.copyFileSync(from, path.join(DIST, f));
   }
   fs.cpSync(path.join(SITE, 'fonts'), path.join(DIST, 'fonts'), { recursive: true });   // x.css/v33.css @font-face
+  // 16.11: Mashq'dagi fan muqovasi (m6.js fcov) — saytning fan muqovalari; kurs (k-*) va banner (b-*) rasmlari kerak emas
+  fs.cpSync(path.join(SITE, 'sayt/muqova'), path.join(DIST, 'muqova'), { recursive: true, filter: f => !/[\\/](?:[kb]-[^\\/]*|[^\\/]+\.jpg)$/.test(f) });
   for (const f of RECOLOR) {
     const p = path.join(DIST, f), r = recolor(fs.readFileSync(p, 'utf8'));
     fs.writeFileSync(p, r.css);
