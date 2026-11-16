@@ -7,7 +7,6 @@ import type { ClientQuestion, Response } from "@/lib/questions";
 import { ReportButton } from "@/components/question/report-button";
 import { answerQuestion, finishPractice, jokerFifty, jokerSource } from "../../actions";
 import { AiPanel } from "./ai-panel";
-import { Alobek } from "@/components/v6/alobek";
 import { I } from "@/components/v6/ui";
 import { haptic } from "@/lib/haptic";
 import { decodeTextDraft, draftKey, encodeTextDraft } from "@/lib/miniapp";
@@ -208,6 +207,7 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
   const progress = Math.round((done.size / questions.length) * 100);
   const ok = result?.ok ? result : null;
   const correctText = ok && !ok.correct && "options" in q.payload && ok.answer && "index" in ok.answer ? q.payload.options[ok.answer.index] : null;
+  const correctLetter = correctText && ok?.answer && "index" in ok.answer ? "ABCDEFGH"[ok.answer.index] : null;
 
   return (
     <div className="A sec-tay mx-auto max-w-2xl" data-live>
@@ -276,23 +276,18 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
 
       {ok && (
         <>
-          <div className="sheet-pad" aria-hidden />
-          <div className={`sheet ${ok.correct ? "" : "bad"}`} role="status">
-            <Alobek mood={ok.correct ? "joy" : "sad"} className="mas" />
-            <div className="sheet-in">
-            <h3>
-              <i><I id={ok.correct ? "check" : "x3"} style={{ color: "#fff" }} /></i>
-              {ok.correct ? "Barakalla! To‘g‘ri" : ok.score > 0 ? `Qisman to‘g‘ri (${Math.round(ok.score * 100)}%)` : "Hechqisi yo‘q!"}
-            </h3>
-            {correctText && <p>To‘g‘ri javob — <b>{correctText}</b>.</p>}
-            {ok.explanation && <p>{ok.explanation}</p>}
-            <small>
-              {!ok.correct && "Savol xatolar ro‘yxatiga qo‘shildi"}
-              {!ok.correct && ok.sourceNote && " · "}
-              {ok.sourceNote && <>📚 Manba: {ok.sourceNote}</>}
-            </small>
+          {/* v8 (prototip): izoh savol ostida — ish varag'i davomi, pastki oyna emas */}
+          <div className="v8-exp" role="status">
+            <span className={`vd ${ok.correct ? "ok" : "no"}`}>
+              {ok.correct ? "✅ To‘g‘ri!" : ok.score > 0 ? `🟡 Qisman to‘g‘ri (${Math.round(ok.score * 100)}%)` : "❌ Xato."}
+              {!ok.correct && correctLetter ? ` To‘g‘ri javob: ${correctLetter}` : ""}
+            </span>
+            {!ok.correct && correctText && !correctLetter && <span>To‘g‘ri javob — <b>{correctText}</b>.</span>}
+            {ok.explanation && <span>{ok.explanation}</span>}
+            {!ok.correct && <span className="sm">Savol xatolar ro‘yxatiga qo‘shildi</span>}
+            {ok.sourceNote && <span className="src">📚 Manba: {ok.sourceNote.replace(/^\s*manba\s*:\s*/i, "")}</span>}
             {ok.limit != null && ok.usedToday >= ok.limit - 3 && (
-              <p className="warn">Bugungi bepul limitdan {ok.usedToday}/{ok.limit} ishlatildi.</p>
+              <span className="warn">Bugungi bepul limitdan {ok.usedToday}/{ok.limit} ishlatildi.</span>
             )}
             <div className="extra">
               <AiPanel
@@ -308,12 +303,10 @@ export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, 
               />
               <ReportButton questionId={q.id} />
             </div>
-            </div>
-            {/* Oyna ichidagi aylanishdan tashqarida: kichik ekranda ham doim ko'rinadi */}
-            <button type="button" onClick={() => next()} disabled={pending} className={`btn ${ok.correct ? "green" : "red"}`}>
-              {allDone ? (pending ? "Natija hisoblanmoqda…" : "Natijani ko‘rish") : ok.correct ? "Davom etish" : "Tushundim"}
-            </button>
           </div>
+          <button type="button" onClick={() => next()} disabled={pending} className="v8-next">
+            {allDone ? (pending ? "Natija hisoblanmoqda…" : "Natijani ko‘rish") : "Keyingi →"}
+          </button>
         </>
       )}
     </div>

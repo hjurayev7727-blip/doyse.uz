@@ -15,7 +15,8 @@ import { ProfilView, type ProfilData } from "@/app/app/profil/view";
 import { projectRows } from "@/lib/loyihalar";
 import { NewBadge } from "@/components/v6/new-badge";
 import { DayCard, WeekStrip, type StepView } from "@/app/app/dars/v2/ui";
-import { Classroom, DarsSoon, Envelopes, Race } from "@/components/v8/dars";
+import { Classroom, Envelopes, Kinoteka, Passport, QuestionBox, Race } from "@/components/v8/dars";
+import { FriendsCard, ShopCard } from "@/components/v8/social";
 import { AnnList, type AnnRow } from "@/app/admin/elonlar/view";
 import { AnnForm } from "@/app/admin/elonlar/form";
 import { BoshSkeleton } from "@/components/v6/skeleton";
@@ -39,7 +40,7 @@ const bosh: BoshData = {
 };
 
 const tay: TayData = {
-  premium: false, limit: 10, planText: "Bepul: bir martada 10 tagacha, kuniga 20 savol.", today: 12, target: "20",
+  grade: "B+", premium: false, limit: 10, planText: "Bepul: bir martada 10 tagacha, kuniga 20 savol.", today: 12, target: "20",
   modules: [
     { title: "Davlat ramzlari va asosiy qonunlar", color: "#2FB866", emoji: "🇺🇿", topics: [
       { slug: "bayroq", title: "Davlat bayrog‘i", total: 24, answered: 22, correct: 20 }, { slug: "gerb", title: "Davlat gerbi", total: 18, answered: 14, correct: 11 },
@@ -126,18 +127,30 @@ export const SCREENS: Record<string, Screen> = {
       <div className="A sec-dars mx-auto max-w-lg space-y-3" data-live>
         <div className="grp"><span className="ge">M</span><h3>MAGIC guruhi<small>Imtihongacha 74 kun · 8-noyabr gacha to‘langan</small></h3></div>
         <div className="P" data-lg="off"><Classroom group="MAGIC guruhi" board="Jinoyat tarkibi elementlari" sub="Bugungi dars · Juma, 10-oktabr" meId="me"
-          mates={["Madina R.", "Jasur T.", "Sevara A.", "Siz", "Bekzod N.", "Aziz K.", "Nodira S."].map((n, i) => ({ userId: n === "Siz" ? "me" : String(i), name: n }))} /></div>
+          mates={["Madina R.", "Jasur T.", "Sevara A.", "Siz", "Bekzod N.", "Aziz K.", "Nodira S."].map((n, i) => ({ userId: n === "Siz" ? "me" : String(i), name: n }))} />
+          <Envelopes items={[{ id: 1, title: "Kazus tahlili", sub: "MAGIC · 10 savol", deadline: "bugun 23:59", done: false }, { id: 2, title: "Juma sertifikat testi", sub: "MAGIC · 45 savol", deadline: null, done: true }]} /></div>
         <DayCard eyebrow="Bugungi dars" when="Juma, 10-oktabr" topic="Jinoyat tarkibi elementlari" steps={darsSteps} />
-        <WeekStrip title="Shu hafta" sub="6 – 10-oktabr" days={[{ label: "Du", state: "done" }, { label: "Se", state: "done" }, { label: "Ch", state: "late" }, { label: "Pa", state: "done" }, { label: "Ju", state: "today" }]} href="#" />
         <div className="P" data-lg="off">
           <Race meId="me" rows={[["Madina R.", 286], ["Jasur T.", 271], ["Sevara A.", 265], ["Siz", 248], ["Bekzod N.", 240]].map(([name, total], i) => ({ userId: name === "Siz" ? "me" : String(i), name: name as string, total: total as number }))} />
-          <Envelopes items={[{ id: 1, title: "Kazus tahlili", sub: "MAGIC · 10 savol", deadline: "bugun 23:59", done: false }, { id: 2, title: "Juma sertifikat testi", sub: "MAGIC · 45 savol", deadline: null, done: true }]} />
-          <DarsSoon />
+          <Passport group="MAGIC" days={["04.11", "05.11", "06.11", "08.11", "10.11", "11.11", "13.11"].map((day, i) => ({ day, ok: i !== 4 }))} />
+          <Kinoteka items={[{ day: "13.11", title: "Konstitutsiya: Prezident vakolatlari", n: 2 }, { day: "11.11", title: "Saylov kodeksi: muddatlar", n: 1 }, { day: "10.11", title: "Oila kodeksi: nikoh shartlari", n: 3 }]} />
+          <QuestionBox ask={async () => { "use server"; }} vote={async () => { "use server"; }} items={[
+            { id: 1, name: "Bekzod", body: "Prokuror protesti bilan taqdimnomaning farqi nima?", answered: true, votes: 7, mine: false, voted: true },
+            { id: 2, name: "Anonim", body: "Sudya 70 yoshda ketadimi yoki muddat oxirigacha ishlaydimi?", answered: false, votes: 4, mine: false, voted: false },
+          ]} />
         </div>
+        <WeekStrip title="Shu hafta" sub="6 – 10-oktabr" days={[{ label: "Du", state: "done" }, { label: "Se", state: "done" }, { label: "Ch", state: "late" }, { label: "Pa", state: "done" }, { label: "Ju", state: "today" }]} href="#" />
       </div>
     ),
   },
-  profil: { tab: "/app/profil", render: () => <ProfilView d={profil} hub={<>
+  profil: { tab: "/app/profil", render: () => <ProfilView d={profil} social={<>
+    <FriendsCard inviteUrl="https://t.me/aplushuquq_bot?startapp=f_ab23cd45" friends={[
+      { id: "1", name: "Madina A.", pair: true, streak: 12, todayMe: true, todayThem: true, answered7: 612 },
+      { id: "2", name: "Bekzod E.", pair: false, streak: 4, todayMe: true, todayThem: false, answered7: 501 },
+      { id: "3", name: "Nilufar Q.", pair: false, streak: 0, todayMe: false, todayThem: false, answered7: 431 },
+    ]} />
+    <ShopCard coins={580} />
+  </>} hub={<>
     <ProfileId no={1283} />
     <Loyihalar rows={projectRows({ profile_no: 1283, apps: [{ app: "aplus", premium: true, until: "2026-12-12T10:00:00Z" }, { app: "ilmiy", premium: false, until: null }] }, "aplus")} />
   </>} /> },
@@ -176,7 +189,8 @@ export const SCREENS: Record<string, Screen> = {
     bare: true,
     render: () => (
       <NatijaView d={{
-        firstName: "Dilnoza", title: "Jinoyat huquqi", pct: 85, correct: 17, total: 20, duration: "6 daq 12 son", topicSlug: null, mode: "practice",
+        firstName: "Dilnoza", title: "Jinoyat huquqi", pct: 85, correct: 17, total: 20, duration: "6 daq 12 son", topicSlug: null, mode: "practice", coins: 17,
+        lenta: Array.from({ length: 20 }, (_, i) => ![3, 9, 15].includes(i)),
         topics: [{ title: "Jinoyat tarkibi", ok: 9, n: 10 }, { title: "Huquq layoqati", ok: 5, n: 6 }, { title: "Mehnat shartnomasi", ok: 3, n: 4 }],
       }} />
     ),

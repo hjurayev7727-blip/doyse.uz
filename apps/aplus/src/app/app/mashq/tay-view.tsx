@@ -1,6 +1,7 @@
 // Tayyorlov (v8, 16.11 tasdiqlangan prototip): progress halqasi, zaif mavzular, modullar xarita-yo'li (→ slayderli oyna),
 // butun fan bo'yicha mashqlar, sinov variantlari, O'yinlar (Duel — tez kunda, Blits).
 import Link from "next/link";
+import { Gauge } from "@/app/app/profil/view";
 import { startMockExam, startVariant } from "../imtihon/actions";
 import { startBlitz, startDaily, startDiagnostic, startReview, startSmart } from "./actions";
 import { TayMap, type MapModule } from "@/components/v8/tay-map";
@@ -15,6 +16,8 @@ export type TayData = {
   weak: { slug: string | null; title: string; pct: number }[];
   reviewDue: number;
   diagnosticDone: boolean;
+  /** oxirgi sinov varianti bo'yicha taxminiy daraja (C … A+) */
+  grade?: string | null;
   dailyResult: string | null;
   blitzLeft: number | null;
   /** sinov variantlari: tugagan, ochiq yoki Premium */
@@ -40,11 +43,16 @@ export function TayView({ d }: { d: TayData }) {
           <span className="sm" style={{ display: "block", marginTop: 4 }}>🔴 zaif · 🟡 o‘rtacha · 🟢 kuchli · ⬜ boshlanmagan</span>
         </button>
       </form>
+      <form action={startDiagnostic}>
+        <button className="cd row v8-diag">
+          <span className="gm" aria-hidden><Gauge g={d.grade ?? null} /></span>
+          <span className="tx"><b>Diagnostika</b><span className="sm">{d.grade ? `Oxirgi: ${d.grade} · ` : ""}{d.diagnosticDone ? "qayta topshirish" : "boshlanmagan · 12 savol"}</span>
+            <span className="pill" style={{ marginTop: 6, display: "inline-flex" }}>▶ Boshlash</span></span>
+        </button>
+      </form>
       <div className="two">
-        <form action={startDiagnostic}><button className="cd mini"><span className="ic n" aria-hidden>🩺</span><b>Diagnostika</b><span className="sm">{d.diagnosticDone ? "qayta topshirish" : "boshlanmagan · 12 savol"}</span></button></form>
         <form action={startDaily}><button className="cd mini"><span className="ic o" aria-hidden>📅</span><b>Kunlik test</b><span className="sm">{d.dailyResult ? `bugun ${d.dailyResult}` : "bugun ochiq"}</span></button></form>
         <form action={startReview}><button className="cd mini"><span className="ic r" aria-hidden>❌</span><b>Xatolar ustida</b><span className="sm">{d.reviewDue} ta savol</span></button></form>
-        <Link className="cd mini" href="/app/natijalar"><span className="ic n" aria-hidden>🗂</span><b>Natijalar</b><span className="sm">tarix va tahlil</span></Link>
       </div>
 
       <div className="h2">Sinov · milliy sertifikat formatida <small>{open}/{d.variants.length} ochiq</small></div>

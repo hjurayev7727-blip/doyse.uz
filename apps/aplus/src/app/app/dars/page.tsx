@@ -104,6 +104,7 @@ export default async function Dars({ searchParams }: PageProps<"/app/dars">) {
           <Classroom group={group.groups?.name ?? "Guruh"} board={topic ?? "Dars"}
             sub={d.current ? `${d.current === d.today ? "Bugungi dars" : "Oxirgi dars"} · ${dayLabel(d.current)}` : d.next ? `Keyingi dars: ${dayLabel(d.next)}` : "Dars kunlari 06:00 da ochiladi"}
             mates={rating.map((r) => ({ userId: r.userId, name: r.name }))} meId={userId} />
+          <Envelopes items={custom.map((a) => ({ id: a.id, title: a.title, sub: `${a.group_name} · ${a.question_count} savol`, deadline: a.due_at ? fmtWhen(a.due_at) : null, done: a.finished }))} />
         </div>
         {sp.guruh === "ok" && <p role="status" className="rounded-xl bg-ok-soft px-4 py-3 text-sm font-semibold text-ok">Guruhga qo‘shildingiz ✓ Bugungi dars va topshiriqlar shu yerda.</p>}
         {renew && left != null && (
@@ -128,15 +129,14 @@ export default async function Dars({ searchParams }: PageProps<"/app/dars">) {
         )}
         {d.next && d.current !== d.today && <p className="px-1 text-sm text-mute">Keyingi dars: <b className="text-ink">{dayLabel(d.next)}</b>, 06:00 da ochiladi.</p>}
         <DebtCard items={d.debts.filter((t) => t.day !== d.current).map((t) => ({ assignmentId: t.assignmentId, title: `${dayLabel(t.day)} · ${taskTitle(t)}`, sub: lateNote(t.dueAt) }))} />
-        <WeekStrip title="Shu hafta" sub={`${dayLabel(d.week[0].day).split(", ")[1]} – ${dayLabel(d.week[4].day).split(", ")[1]}`} days={d.week} href="/app/dars/hafta" />
         <div className="P" data-lg="off">
           <Race rows={rating} meId={userId} />
           {myIdx >= 0 && <p className="sm" style={{ margin: "0 2px" }}>Siz: {myIdx + 1}-o‘rin · {fmtPts(rating[myIdx].total)} ball{myIdx > 0 ? ` · 1-o‘ringa ${fmtPts(rating[0].total - rating[myIdx].total)} ball` : ""}</p>}
-          <Envelopes items={custom.map((a) => ({ id: a.id, title: a.title, sub: `${a.group_name} · ${a.question_count} savol`, deadline: a.due_at ? fmtWhen(a.due_at) : null, done: a.finished }))} />
           <Passport group={group.groups?.name ?? "Guruh"} days={att} />
           <Kinoteka items={d.pastDays.map((p) => ({ day: dayLabel(p.day).split(", ").pop() ?? p.day, title: p.material?.topic ?? p.tasks[0]?.title ?? "Dars", n: p.material?.materials.length ?? 0 }))} />
           {!preview && <QuestionBox items={asked} ask={askTeacherQuestion} vote={voteQuestion} note={savolNote} />}
         </div>
+        <WeekStrip title="Shu hafta" sub={`${dayLabel(d.week[0].day).split(", ")[1]} – ${dayLabel(d.week[4].day).split(", ")[1]}`} days={d.week} href="/app/dars/hafta" />
         {d.pastDays.length > 0 && <LinkRow href="/app/dars/kunlar" icon={<BookOpen size={19} strokeWidth={1.7} aria-hidden />} title="O‘tgan kunlar" sub="Materiallar va natijalar" />}
         {!preview && <form action={joinCourseTelegram}>
           <button className="card flex w-full items-center gap-3 py-3.5! text-left">

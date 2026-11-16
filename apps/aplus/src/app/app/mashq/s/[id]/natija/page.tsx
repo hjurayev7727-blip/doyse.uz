@@ -74,6 +74,7 @@ export default async function PracticeResult({ params, searchParams }: PageProps
       firstName: profile.full_name.split(" ")[0] || "", title: topic?.title ?? MODE_TITLE[attempt.mode] ?? "Mashq",
       pct, correct, total, duration: fmtDuration(attempt.started_at, attempt.finished_at), topics, topicSlug: topic?.slug ?? null, mode: attempt.mode,
       lenta: ids.map((q) => (okById.has(q) ? okById.get(q)! : null)),
+      coins: profile.telegram_id ? correct : 0,
     }}>
     <div className="mt-6 space-y-5">
       {trialStarted && attempt.label === "diagnostic" && (

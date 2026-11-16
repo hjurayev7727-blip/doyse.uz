@@ -111,8 +111,10 @@ export function ProfilView({ d, hub, social, children }: { d: ProfilData; hub?: 
           ))}
           <Link href="/app/natijalar/haftalik" style={{ background: "#DCEEFD" }}><span aria-hidden>📊</span>Haftalik tahlil</Link>
         </div>
-        <div className="h2">Uslub</div>
-        <StylePicker />
+        <details className="cd v8-uslub">
+          <summary className="row"><span className="ic y" aria-hidden>🎨</span><span className="tx"><b>Uslub</b><span className="sm">o‘yinsimon · sokin premium · avvalgiga yaqin</span></span><span aria-hidden>›</span></summary>
+          <div className="v8-uslub-in"><StylePicker /></div>
+        </details>
       </div>
       <div className="A sec-prof"><div className="body">{children}</div></div>
     </div>

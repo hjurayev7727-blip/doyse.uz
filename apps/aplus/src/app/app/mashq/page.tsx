@@ -38,8 +38,8 @@ export default async function PracticeCatalog({ searchParams }: PageProps<"/app/
       .order("started_at", { ascending: false }).limit(1).maybeSingle<{ finished_at: string | null; correct_count: number | null; question_ids: number[] }>(),
     supabase.from("attempts").select("id", { count: "exact", head: true }).eq("user_id", userId).eq("label", "blitz").gte("started_at", dayStart),
     supabase.from("mock_variants").select("number, is_free").order("number").returns<{ number: number; is_free: boolean }[]>(),
-    supabase.from("attempts").select("mock_variants(number)").eq("user_id", userId).eq("mode", "mock").not("finished_at", "is", null).limit(100)
-      .returns<{ mock_variants: { number: number } | null }[]>(),
+    supabase.from("attempts").select("grade, mock_variants(number)").eq("user_id", userId).eq("mode", "mock").not("finished_at", "is", null)
+      .order("finished_at", { ascending: false }).limit(100).returns<{ grade: string | null; mock_variants: { number: number } | null }[]>(),
     supabase.from("variant_unlocks").select("number").eq("user_id", userId).returns<{ number: number }[]>(),
   ]);
   const unlocked = new Set((unlocks ?? []).map((u) => u.number));
@@ -84,6 +84,7 @@ export default async function PracticeCatalog({ searchParams }: PageProps<"/app/
         weak,
         reviewDue: Number(due ?? 0),
         diagnosticDone: Boolean(profile.diagnostic_at),
+        grade: mocks?.[0]?.grade ?? null,
         dailyResult: daily?.finished_at ? `${daily.correct_count ?? 0}/${daily.question_ids.length}` : null,
         blitzLeft: isPrem ? null : (blitzToday ?? 0) > 0 ? 0 : 1,
         variants: (variants ?? []).map((v) => ({ number: v.number, solved: solved.has(v.number), locked: !isPrem && !v.is_free && !unlocked.has(v.number) })),

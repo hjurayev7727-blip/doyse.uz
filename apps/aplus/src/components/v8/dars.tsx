@@ -165,7 +165,7 @@ export function QuestionBox({ items, ask, vote, note }: { items: AskedQ[]; ask: 
             <button className="pbtn yl sm2" style={{ width: "auto" }}>Yuborish</button></div>
         </form>
         {items.map((q) => (
-          <div key={q.id} className="row" style={{ alignItems: "flex-start", borderTop: "1px solid var(--p-line)", paddingTop: 8 }}>
+          <div key={q.id} className="row" style={{ alignItems: "flex-start", borderTop: "1px solid var(--p-line)", paddingTop: 8, flexShrink: 0 }}>
             <form action={vote}><input type="hidden" name="id" value={q.id} />
               <button className="pill" aria-pressed={q.voted} aria-label="Menda ham shu savol" disabled={q.mine}>👍 {q.votes}</button></form>
             <span className="tx"><b style={{ fontSize: 13.5 }}>{q.body}</b><span className="sm">{q.mine ? "Siz" : q.name}{q.answered ? " · ✅ ustoz javob berdi" : " · javob kutilmoqda"}</span></span>

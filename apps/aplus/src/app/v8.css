@@ -266,3 +266,38 @@ html[data-s="2"] .P .gate{border-bottom-width:0;box-shadow:var(--p-sh)}
 html .A.tab a.on .icw{background:#F5B400;border-color:#C98F00;color:#1B1A17}
 html .A.tab a.on{color:#1B1A17}
 .v8-coin{display:inline-flex;align-items:center;gap:3px;font-weight:800;font-size:13px;padding:5px 9px;border-radius:999px;background:#FFF1C2;border:1.5px solid #E8C46A;color:#1B1A17;margin-right:6px;white-space:nowrap}
+/* v8: savol izohi — ish varag'i ostida karta (prototip .exp), sariq «Keyingi →» */
+.v8-exp{margin-top:12px;border-radius:16px;padding:11px 12px;background:#fff;border:1.5px solid #E7E0CF;color:#1B1A17;font-weight:600;font-size:14px;line-height:1.45;display:flex;flex-direction:column;gap:6px}
+.v8-exp .vd{font-family:var(--p-fd,"Baloo 2",system-ui,sans-serif);font-weight:800;font-size:17px}
+.v8-exp .vd.ok{color:#1E8A4C}.v8-exp .vd.no{color:#C22E24}
+.v8-exp .sm{font-size:12.5px;font-weight:700;color:#6A655B}
+.v8-exp .src{font-size:13px;font-weight:800;color:#6A655B;border-top:1px dashed #E7E0CF;padding-top:6px}
+.v8-exp .warn{font-size:12.5px;font-weight:800;color:#B9770E}
+.v8-exp .extra{display:flex;flex-direction:column;gap:6px}
+.v8-next{display:block;width:100%;margin-top:12px;font-family:var(--p-fd,"Baloo 2",system-ui,sans-serif);font-weight:800;font-size:17px;text-align:center;padding:11px 12px;border-radius:15px;background:#F5B400;color:#1B1A17;border:0;border-bottom:4px solid #C98F00}
+.v8-next:disabled{opacity:.6}
+/* v8: natija — tanga yomg'iri va mukofot chiplari (prototip .cfly / chiplar) */
+.v8-cfly{display:flex;justify-content:center;gap:4px;height:30px;font-size:22px}
+@media (prefers-reduced-motion:no-preference){.v8-cfly span{animation:v8cf .9s cubic-bezier(.3,1.4,.6,1) both}.v8-cfly span:nth-child(2){animation-delay:.1s}.v8-cfly span:nth-child(3){animation-delay:.2s}@keyframes v8cf{from{transform:translateY(-40px) scale(.4);opacity:0}}}
+.v8-chips{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}
+.v8-chips span{font-weight:800;font-size:13px;padding:6px 11px;border-radius:999px;background:#fff;border:1.5px solid #E7E0CF;color:#1B1A17}
+/* v8: davomat pasporti va dars materiallari (kinoteka) — prototip .pass/.slot/.film; avval uslubsiz chiqardi */
+.P .pass{background:#1E3A5F;color:#F4F1E6;border-radius:12px 18px 18px 12px;padding:12px;border-left:8px solid #142A45;display:flex;flex-direction:column;gap:8px}
+.P .pass .k{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#E8C46A}
+.P .slots{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.P .slot{aspect-ratio:1;border-radius:50%;border:2px dashed rgba(244,241,230,.35);display:grid;place-items:center;font-size:10px;font-weight:800;text-align:center;line-height:1.05;color:#F4F1E6}
+.P .slot.on{border:2.5px solid;font-family:var(--p-fd);font-size:10.5px}
+.P .films{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.P .film{flex:none;width:150px;text-align:left;display:flex;flex-direction:column;gap:4px;color:var(--p-ink)}
+.P .film .th{height:86px;border-radius:12px;display:grid;place-items:center;font-size:28px;color:#fff;position:relative;overflow:hidden}
+.P .film .th::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(0,0,0,.25) 0 6px,transparent 6px 12px) top/100% 7px no-repeat,repeating-linear-gradient(90deg,rgba(0,0,0,.25) 0 6px,transparent 6px 12px) bottom/100% 7px no-repeat}
+.P .film .th em{position:absolute;right:6px;bottom:9px;font-style:normal;font-size:11px;font-weight:800;background:rgba(0,0,0,.6);padding:0 5px;border-radius:5px}
+.P .film b{font-size:12.5px;line-height:1.2}
+/* v8: Tayyorlov — diagnostika qatori kichik daraja o'lchagichi bilan (prototip) */
+.P .v8-diag{text-align:left;align-items:center}
+.P .v8-diag .gm{width:96px;flex:none;display:flex;flex-direction:column;align-items:center}
+.P .v8-diag .gm svg{width:96px;height:auto}.P .v8-diag .gm b{display:none}
+/* v8: Profil → Sozlamalar ichida «Uslub» (prototipdagi plitka kabi yig'iq) */
+.P .v8-uslub summary{list-style:none;cursor:pointer}.P .v8-uslub summary::-webkit-details-marker{display:none}
+.P .v8-uslub[open] summary>span:last-child{transform:rotate(90deg)}
+.P .v8-uslub-in{display:flex;flex-direction:column;gap:8px;margin-top:10px}

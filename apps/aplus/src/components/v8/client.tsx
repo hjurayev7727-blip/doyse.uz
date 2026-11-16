@@ -73,10 +73,10 @@ export function IdCard({ premium, front, back }: { premium: boolean; front: Reac
 const tgApp = () => (window as unknown as { Telegram?: { WebApp?: { openTelegramLink?: (u: string) => void } } }).Telegram?.WebApp;
 
 /** Havolani Telegram orqali ulashish (Mini App ichida — openTelegramLink), bo'lmasa nusxalash */
-export function ShareLink({ url, text, label }: { url: string; text: string; label: string }) {
+export function ShareLink({ url, text, label, className = "pbtn yl" }: { url: string; text: string; label: string; className?: string }) {
   const [done, setDone] = useState(false);
   return (
-    <button type="button" className="pbtn yl" onClick={async () => {
+    <button type="button" className={className} onClick={async () => {
       const share = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`;
       const app = tgApp();
       if (app?.openTelegramLink) return app.openTelegramLink(share);

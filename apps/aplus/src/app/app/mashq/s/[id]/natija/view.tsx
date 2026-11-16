@@ -3,6 +3,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Alobek } from "@/components/v6/alobek";
+import { ShareLink } from "@/components/v8/client";
 import { startPractice, startReview, startSmart } from "../../../actions";
 
 export type NatijaData = {
@@ -18,6 +19,8 @@ export type NatijaData = {
   mode: string;
   /** v8: savollar lentasi — har savol natijasi (null — javobsiz) */
   lenta?: (boolean | null)[];
+  /** v8: shu urinish uchun DOYSE hamyoniga berilgan tanga (Telegram bog'langan bo'lsa) */
+  coins?: number;
 };
 
 export function NatijaView({ d, children }: { d: NatijaData; children?: ReactNode }) {
@@ -36,12 +39,30 @@ export function NatijaView({ d, children }: { d: NatijaData; children?: ReactNod
           </div>
           <span style={{ fontWeight: 700, fontSize: 14 }}>{d.firstName ? `${d.firstName}, ` : ""}{msg}</span>
         </div>
+        {d.coins ? (
+          <>
+            <div className="v8-cfly" aria-hidden><span>🪙</span><span>🪙</span><span>🪙</span></div>
+            <div className="v8-chips"><span>🪙 +{d.coins} tanga</span><span>🎯 {d.pct}%</span></div>
+          </>
+        ) : null}
         {d.lenta && d.lenta.length > 0 && (
           <>
-            <div className="h2" style={{ marginTop: 0 }}>Savollar lentasi <small>pastda — tahlil</small></div>
+            <div className="h2" style={{ marginTop: 0 }}>Savollar lentasi <small>bosing — izoh</small></div>
             <div className="lenta">{d.lenta.map((v, i) => <a key={i} href={`#q${i + 1}`} className={v == null ? "nn" : v ? "ok" : "no"}>{i + 1}</a>)}</div>
           </>
         )}
+        {wrong > 0 ? (
+          <form action={startReview}><button className="pbtn yl">Yana mashq · xatolar →</button></form>
+        ) : d.topicSlug ? (
+          <form action={startPractice}><input type="hidden" name="slug" value={d.topicSlug} /><input type="hidden" name="n" value={d.total} /><button className="pbtn yl">Yana {d.total} ta savol →</button></form>
+        ) : (
+          <form action={startSmart}><button className="pbtn yl">Aqlli mashq →</button></form>
+        )}
+        {d.mode === "daily" && <p className="sm" style={{ textAlign: "center", margin: 0 }}>Keyingi kunlik test ertaga ochiladi.</p>}
+        <div className="two">
+          <ShareLink className="pbtn wh sm2" url={`https://t.me/${process.env.NEXT_PUBLIC_TELEGRAM_BOT_USERNAME ?? "aplushuquq_bot"}`} text={`A+ Huquq: ${d.title} — ${d.correct}/${d.total} (${d.pct}%). Sen ham sinab ko‘r!`} label="📤 Ulashish" />
+          <Link href="/app" className="pbtn wh sm2">Bosh sahifa</Link>
+        </div>
         {d.topics.length > 0 && (
           <div className="cd">
             <b style={{ fontFamily: "var(--p-fd)", fontSize: 16 }}>Mavzular bo‘yicha</b>
@@ -57,15 +78,6 @@ export function NatijaView({ d, children }: { d: NatijaData; children?: ReactNod
           </div>
         )}
         {wrong > 0 && <div className="lk"><span aria-hidden>🔁</span><span><b>Keyingi qadam</b>{wrong} ta xato savol «Xatolar ustida»ga qo‘shildi</span></div>}
-        {wrong > 0 ? (
-          <form action={startReview}><button className="pbtn yl">Xatolarni takrorlash →</button></form>
-        ) : d.topicSlug ? (
-          <form action={startPractice}><input type="hidden" name="slug" value={d.topicSlug} /><input type="hidden" name="n" value={d.total} /><button className="pbtn yl">Yana {d.total} ta savol →</button></form>
-        ) : (
-          <form action={startSmart}><button className="pbtn yl">Aqlli mashq →</button></form>
-        )}
-        {d.mode === "daily" && <p className="sm" style={{ textAlign: "center", margin: 0 }}>Keyingi kunlik test ertaga ochiladi.</p>}
-        <Link href="/app" className="pbtn wh">Bosh sahifaga</Link>
       </div>
       {children}
     </div>
