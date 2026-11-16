@@ -559,7 +559,7 @@ function vib(p){if(document.documentElement.classList.contains('lite'))return;tr
 const $=id=>document.getElementById(id);
 const VIEWS=['onb','home','mashq','play','res','mist','stat','jild','cls','doy'];
 const TABOF={home:'home',mashq:'mashq',mist:'mashq',cls:'cls',jild:'cls',stat:'stat',doy:'doy'};   // v30: markazda DOYSE tabi   // v16: 4 ta tab — Xatolar Mashq ichida, Dalillar Seminar ichida
-function show(v){VIEWS.forEach(x=>$(x).classList.toggle('hide',x!==v));
+function show(v){VIEWS.forEach(x=>{const e=$(x);if(e)e.classList.toggle('hide',x!==v)});   // 16.11: m6 da ba'zi eski ko'rinishlar (doy) yo'q — null bo'lsa o'tkazib yuboriladi
  $('nav').classList.toggle('hide',v==='onb'||v==='play'||v==='res');}
 function go(v){if(window.M6&&ME&&window.m6Mount&&v!=='onb')return m6Mount(v);   // v6: yangi interfeys
  show(v);if(v==='home'&&typeof qvzLoad==='function')qvzLoad();   /* 13.10 Quiz vazifasi eslatmasi */
