@@ -102,8 +102,8 @@ async function takeOnce(S, k) {
   return r.meta.changes > 0;
 }
 
-// ---------- «O'zingizni sinab ko'ring» (JH 300 test, 16.11 — 6 poll) ----------
-// Premium 20/30/50, VIP yana 'all' (300); bepul — doim bir xil 5 ta namuna (har xil bo'limdan bittadan oson), xp/tanga yo'q
+// ---------- «O'zingizni sinab ko'ring» (JH 500 test: 16.11 — 300, 17.11 — +200) ----------
+// Premium 20/30/50, VIP yana 'all' (hammasi, 500); bepul — doim bir xil 5 ta namuna (har xil bo'limdan bittadan oson), xp/tanga yo'q
 export const SV = { n: [20, 30, 50], sample: 5 };
 const LVO = { o: 0, or: 1, q: 2 }, SVBY = new Map(SQ.map(q => [q.id, q]));
 export const SV_SAMPLE = [1, 3, 5, 7, 9].map(b => SQ.find(q => q.lv === 'o' && q.bo === b));   // bo'limlar 1–10 — namuna bo'ylab yoyilgan

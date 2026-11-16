@@ -43,7 +43,7 @@ Manba: tasdiqlangan prototip `docs/maket/mini-app-prototip.html` (uslub **1 · O
 | `m6.topics` | `{fan}` | `{fan, list:[{id, name, cnt, ty}]}` | mavzular xaritasi (bank kodda — D1 o‘qilmaydi); xarita, halqa va mavzu oynasi shundan |
 | `m6.tq` | `{fan, topic \| topics[], n, types[]}` | `{qs:[…], cap, left, topics?}` | Mavzu testi: tarif chegarasi (10/20/hammasi), bepul kuniga 3; savollar 7 turdan. `topics` — «O‘zingiz uchun dars»: n mavzularga teng bo‘linadi |
 | `m6.tq.done` | `{fan, topic \| topics[], res:[{id, ok}]}` | `{xp, coin, pct, tp:{mavzu: foiz}}` | progress (har savol o‘z mavzusiga), xatolar (Aqlli mashq), faollik |
-| `m6.sinov` | `{n: 20\|30\|50\|'all'}` | `{qs, n, sample?, best}` | «O‘zingizni sinab ko‘ring» (JH 300, `sinov_data.mjs`): Premium 20/30/50, VIP yana `'all'`; bepul — doim bir xil 5 ta namuna (`sample:true`); Premium `'all'` → `e:'tier'` |
+| `m6.sinov` | `{n: 20\|30\|50\|'all'}` | `{qs, n, sample?, best}` | «O‘zingizni sinab ko‘ring» (JH 500, `sinov_data.mjs`): Premium 20/30/50, VIP yana `'all'`; bepul — doim bir xil 5 ta namuna (`sample:true`); Premium `'all'` → `e:'tier'` |
 | `m6.sinov.done` | `{res:[{id, ok}]}` | `{xp, coin, pct, n, right, byLvl:{oson, orta, qiyin}, byBo:{1..10}, best}` | xp/tanga `m6.tq` qoidasi bilan, eng yaxshi natija `m6svb_<pk>`; namuna — xp/tanga yo‘q |
 | `m6.jk` | `{kind:'50'|'mod'}` | `{coin}` | joker: 10 / 15 tanga yechiladi |
 | `m6.fr` | — | `[{id, name, ini, streak, xp}]` | do‘stlar: juft seriya va duel sheriklari |
@@ -59,8 +59,8 @@ Manba: tasdiqlangan prototip `docs/maket/mini-app-prototip.html` (uslub **1 · O
 ## JH relizi va «O‘zingizni sinab ko‘ring» (6 poll, 16.11)
 
 - ~~JH-only~~ (17.11 bekor, egasi: «boshqa fanlarni ham och»): talaba o‘z joriy fanida ishlaydi; fan javonida server ochiq deb bergan (`fan.list` st='open') fanlar tanlanadi (`fan.use`, yozilmagan bo‘lsa `fan.join`), qolganlari kulrang «Tez kunda». «O‘zingizni sinab ko‘ring» — faqat JH tanlanganda.
-- Mashq → «Butun fan bo‘yicha»: Diagnostika kartasi o‘rnida «O‘zingizni sinab ko‘ring» (300 ta JH testi); bepulda 🔒.
-- Bank: `CSU O‘QUV 2026/JINOYAT HUQUQI 1/Jinoyat huquqi 300.xlsx` → `apps/api/src/sinov_data.mjs` (id s001–s300, lv o/or/q, bo‘lim 1–10, matn o‘zgarmagan). Manbada bo‘limlar 10 ta (3 daraja × 10 toifa × 10 savol), 5 emas.
+- Mashq → «Butun fan bo‘yicha»: Diagnostika kartasi o‘rnida «O‘zingizni sinab ko‘ring» (500 ta JH testi); bepulda 🔒.
+- Bank: `CSU O‘QUV 2026/JINOYAT HUQUQI 1/Jinoyat huquqi 300.xlsx` va `Jinoyat huquqi 200 qo'shimcha.xlsx` (17.11, egasi tasdiqladi) → `apps/api/src/sinov_data.mjs` (id s001–s300 + s301–s500, jami 500, lv o/or/q, bo‘lim 1–10, matn o‘zgarmagan). Manbada bo‘limlar 10 ta (3 daraja × 10 toifa × 10 savol), 5 emas.
 - Tanlov: tasodifiy, 30 toifadan teng ulush (darajalar almashib), tartib Oson → O‘rta → Qiyin; variantlar aralashtiriladi (manbada to‘g‘ri javob hamisha 1-variant).
 - Boshlash: 20 / 30 / 50; VIP — «Hammasi · cheklovsiz» (son yozilmaydi); bepul — «5 ta namuna» (1, 3, 5, 7, 9-bo‘limlardan bittadan oson savol).
 - Natija: umumiy foiz + Oson/O‘rta/Qiyin va bo‘limlar bo‘yicha foiz; namunadan keyin Premium taklifi (mavjud paywall).

@@ -123,8 +123,8 @@ ok(r.ok && r.qs.length === 12 && r.cap === 12, 'multi VIP: to\'plamdagi hammasi 
 r = await call('m6.tq', { stok: P.stok, fan: 'jh', topics: ['m07', 'm08'], n: 30 });
 ok(r.e === 'cap' && r.cap === TQ.pro, 'multi Premium: 30 > 20 → cap');
 
-// --- «O'zingizni sinab ko'ring» (JH 300) ---
-ok(SQ.length === 300 && new Set(SQ.map(q => q.id)).size === 300 && SQ[0].id === 's001' && SQ.every(q => q.o.length === 4 && q.c >= 0 && q.c < 4 && ['o', 'or', 'q'].includes(q.lv) && q.bo >= 1 && q.bo <= 10), 'sinov banki: 300, s001…, 4 variant, lv/bo');
+// --- «O'zingizni sinab ko'ring» (JH 500: s001–s300 + s301–s500) ---
+ok(SQ.length === 500 && new Set(SQ.map(q => q.id)).size === 500 && SQ[0].id === 's001' && SQ[299].id === 's300' && SQ[499].id === 's500' && new Set(SQ.map(q => q.q)).size === 500 && SQ.every(q => q.o.length === 4 && q.c >= 0 && q.c < 4 && ['o', 'or', 'q'].includes(q.lv) && q.bo >= 1 && q.bo <= 10), 'sinov banki: 300, s001…, 4 variant, lv/bo');
 const LV3 = { o: 0, or: 1, q: 2 }, ordered = qs => qs.every((q, i) => !i || LV3[qs[i - 1].lv] <= LV3[q.lv]);
 const sf = await call('m6.sinov', { stok: F.stok, n: 50 }), sf2 = await call('m6.sinov', { stok: F.stok, n: 'all' });
 ok(sf.sample === true && sf.n === 5 && sf.qs.map(q => q.id).join() === sf2.qs.map(q => q.id).join() && sf.qs.every(q => q.lv === 'o') && new Set(sf.qs.map(q => q.bo)).size === 5, 'bepul: n ga qaramay bir xil 5 ta oson namuna — ' + sf.qs.map(q => q.id));
@@ -139,16 +139,17 @@ for (const n of [20, 30, 50]) {
   ok(x.ok && !x.sample && x.qs.length === n && new Set(x.qs.map(q => q.id)).size === n && ordered(x.qs) && Math.max(...Object.values(lv)) - Math.min(...Object.values(lv)) <= 1 && Math.max(...cv) - Math.min(...cv) <= 1 && x.qs.every(okAns), `Premium ${n}: teng ulush (daraja ${JSON.stringify(lv)}, toifa ${Math.min(...cv)}–${Math.max(...cv)}), Oson → Qiyin`);
 }
 const sv = await call('m6.sinov', { stok: V.stok, n: 'all' });
-ok(sv.ok && sv.qs.length === 300 && ordered(sv.qs) && sv.qs[0].lv === 'o' && sv.qs[299].lv === 'q', 'VIP: hammasi (300), tartib bilan');
+ok(sv.ok && sv.qs.length === 500 && new Set(sv.qs.map(q => q.id)).size === 500 && ordered(sv.qs) && sv.qs[0].lv === 'o' && sv.qs[499].lv === 'q', 'VIP: hammasi (500), tartib bilan');
 const svr = sv.qs.map(q => ({ id: q.id, ok: q.lv === 'o' ? 1 : 0 }));
 ok((await call('m6.sinov.done', { stok: V.stok, res: svr.concat(svr[0]) })).e === 'bad', 'sinov.done: takror id — bad');
 const svd = await call('m6.sinov.done', { stok: V.stok, res: svr });
-ok(svd.ok && svd.n === 300 && svd.right === 100 && svd.pct === 33 && svd.byLvl.oson === 100 && svd.byLvl.orta === 0 && svd.byLvl.qiyin === 0 && Object.keys(svd.byBo).length === 10 && svd.byBo['1'] === 33 && svd.xp === 200 && svd.coin === 100 + TQ.bonus && svd.best.pct === 33, 'sinov.done: hisob — ' + JSON.stringify({ ...svd, byBo: undefined }));
+const nO = SQ.filter(q => q.lv === 'o').length, b1 = SQ.filter(q => q.bo === 1), pO = Math.round(nO * 100 / SQ.length);
+ok(svd.ok && svd.n === 500 && svd.right === nO && svd.pct === pO && svd.byLvl.oson === 100 && svd.byLvl.orta === 0 && svd.byLvl.qiyin === 0 && Object.keys(svd.byBo).length === 10 && svd.byBo['1'] === Math.round(b1.filter(q => q.lv === 'o').length * 100 / b1.length) && svd.xp === 2 * nO && svd.coin === nO + TQ.bonus && svd.best.pct === pO, 'sinov.done: hisob — ' + JSON.stringify({ ...svd, byBo: undefined }));
 ok((await call('m6.sinov.done', { stok: V.stok, res: svr })).e === 'nosess', 'sinov.done: bir marta');
 const sv2 = await call('m6.sinov', { stok: V.stok, n: 20 });
-ok(sv2.best?.pct === 33, 'eng yaxshi natija saqlangan');
+ok(sv2.best?.pct === pO, 'eng yaxshi natija saqlangan');
 await call('m6.sinov.done', { stok: V.stok, res: sv2.qs.map(q => ({ id: q.id, ok: 0 })) });
-ok(JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('m6svb_' + V.pk).v).pct === 33, 'yomonroq natija eng yaxshisini almashtirmaydi');
+ok(JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('m6svb_' + V.pk).v).pct === pO, 'yomonroq natija eng yaxshisini almashtirmaydi');
 
 ok((await call('m6.duel.n', { stok: F.stok })).n >= 0 && (await call('m6.duel.n', {})).err === 'auth', 'm6.duel.n: son, anonim — auth');
 
