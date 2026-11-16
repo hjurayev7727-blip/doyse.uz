@@ -58,7 +58,7 @@ Manba: tasdiqlangan prototip `docs/maket/mini-app-prototip.html` (uslub **1 · O
 
 ## JH relizi va «O‘zingizni sinab ko‘ring» (6 poll, 16.11)
 
-- Bu relizda Mini App v6 faqat Jinoyat huquqi: fan javonida boshqa fanlar kulrang «Tez kunda», bosilmaydi. Joriy fani boshqa talabaga v6 JH ni ko‘rsatadi — bazadagi fani o‘zgarmaydi (faqat UI). Eski UI (`m6_old`) o‘zgarmaydi.
+- ~~JH-only~~ (17.11 bekor, egasi: «boshqa fanlarni ham och»): talaba o‘z joriy fanida ishlaydi; fan javonida server ochiq deb bergan (`fan.list` st='open') fanlar tanlanadi (`fan.use`, yozilmagan bo‘lsa `fan.join`), qolganlari kulrang «Tez kunda». «O‘zingizni sinab ko‘ring» — faqat JH tanlanganda.
 - Mashq → «Butun fan bo‘yicha»: Diagnostika kartasi o‘rnida «O‘zingizni sinab ko‘ring» (300 ta JH testi); bepulda 🔒.
 - Bank: `CSU O‘QUV 2026/JINOYAT HUQUQI 1/Jinoyat huquqi 300.xlsx` → `apps/api/src/sinov_data.mjs` (id s001–s300, lv o/or/q, bo‘lim 1–10, matn o‘zgarmagan). Manbada bo‘limlar 10 ta (3 daraja × 10 toifa × 10 savol), 5 emas.
 - Tanlov: tasodifiy, 30 toifadan teng ulush (darajalar almashib), tartib Oson → O‘rta → Qiyin; variantlar aralashtiriladi (manbada to‘g‘ri javob hamisha 1-variant).

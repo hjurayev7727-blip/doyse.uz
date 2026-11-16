@@ -150,27 +150,6 @@ ok(sv2.best?.pct === 33, 'eng yaxshi natija saqlangan');
 await call('m6.sinov.done', { stok: V.stok, res: sv2.qs.map(q => ({ id: q.id, ok: 0 })) });
 ok(JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('m6svb_' + V.pk).v).pct === 33, 'yomonroq natija eng yaxshisini almashtirmaydi');
 
-// --- m6.jh: JH-only UI — boshqa fandagi talabaga JH profili sessiyasi, joriy fan o'zgarmaydi ---
-{
-  const { createHmac } = await import('node:crypto'), TOK = '123456:unit';
-  const sign = (id, name) => { const p = new URLSearchParams({ auth_date: String(Math.floor(Date.now() / 1000)), user: JSON.stringify({ id, first_name: name }) });
-    const dcs = [...p.entries()].sort(([a], [b]) => a < b ? -1 : 1).map(([k, v]) => k + '=' + v).join('\n');
-    p.set('hash', createHmac('sha256', createHmac('sha256', 'WebAppData').update(TOK).digest()).update(dcs).digest('hex')); return p.toString(); };
-  D.prepare("INSERT INTO mem (pk, tg, fan, gr, name, ts) VALUES ('u:9010:dht', 9010, 'dht', NULL, 'Dalaboyev Hasan', ?)").run(Date.now());
-  D.prepare("INSERT INTO tg_user (tg, r, lang, st, pk, gr, name, blocked) VALUES (9010, 's', 'uz', 'ok', 'u:9010:dht', 'DHT', 'Dalaboyev Hasan', 0)").run();
-  const S2 = () => new Store(db, { BOT_TOKEN: TOK });
-  const j = await PUBLIC_M6['m6.jh'](S2(), { init: sign(9010, 'Hasan') });
-  const tu = D.prepare('SELECT pk, gr FROM tg_user WHERE tg = 9010').get(), jm = D.prepare("SELECT pk FROM mem WHERE tg = 9010 AND fan = 'jh'").get();
-  ok(j.ok && j.fan === 'jh' && j.gr === 'MEHMON' && !!j.stok && jm?.pk === 'u:9010:jh' && tu.pk === 'u:9010:dht' && tu.gr === 'DHT', 'm6.jh: JH profili + sessiya, joriy fan (tg_user) o\'zgarmadi — ' + JSON.stringify({ tu, jm }));
-  const j2 = await PUBLIC_M6['m6.jh'](S2(), { init: sign(9010, 'Hasan') });
-  ok(j2.ok && D.prepare("SELECT COUNT(*) n FROM mem WHERE tg = 9010").get().n === 2, 'm6.jh: qayta — yangi a\'zolik yaratmaydi');
-  ok((await PUBLIC_M6['m6.jh'](S2(), { init: 'x=1&hash=00' })).err === 'init', 'm6.jh: imzosiz — init');
-  const x = await call('m6.tq', { stok: j.stok, fan: 'jh', topic: 'm04', n: 10 });
-  const wrong = x.qs.find(q => q.typ === 'mc' || q.typ === 'tf');
-  const xd = await call('m6.tq.done', { stok: j.stok, fan: 'jh', topic: 'm04', res: x.qs.map(q => ({ id: q.id, ok: q === wrong ? 0 : 1 })) });
-  const xk = JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('xk_u:9010:jh')?.v || '{}');
-  ok(xd.ok && wrong && xk['q6:' + wrong.id]?.[0] === 0 && !D.prepare('SELECT 1 FROM kv WHERE k = ?').get('xk_u:9010:dht'), 'JH sessiyasida xato JH Xato kitobiga yoziladi (Aqlli mashq shuni o\'qiydi)');
-}
 ok((await call('m6.duel.n', { stok: F.stok })).n >= 0 && (await call('m6.duel.n', {})).err === 'auth', 'm6.duel.n: son, anonim — auth');
 
 // --- jokerlar ---

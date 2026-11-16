@@ -28,10 +28,6 @@ import { tgOf, wkOf } from './hamyon.mjs';
 import { groupCfg } from './group.mjs';
 import { grMems } from './mem.mjs';
 import { SQ } from './sinov_data.mjs';
-import { checkInitData, getUser, learner } from './tg.mjs';
-import { memEnsure, fanEnsure } from './fan.mjs';
-import { contentGr } from './mem.mjs';
-import { stokIssue } from './stok.mjs';
 
 // ---------- sozlamalar ----------
 export const TQ = { free: 10, pro: 20, min: 5, day: 3, bonus: 5 };   // mavzu testi: tarif chegarasi, eng kam savol, bepul kunlik soni, yakun bonusi (tanga, ≥ 5 savol)
@@ -206,15 +202,6 @@ export const PUBLIC_M6 = {
     const T = await tierOf(S, w), wal = isKo(w.pk) ? null : await S.get(await wkOf(S, w.pk));
     return { ok: 1, tier: T.tier, until: T.until, owned: Object.keys(wal?.own || {}), vip: { price: PLAN_DEF.vip_price, days: PLAN_DEF.vip_days },
       tq: { cap: T.tier === 'vip' ? 0 : capOf(T.tier), left: T.tier === 'free' ? await tqLeft(S, dayTK(tNow(S, b)), T.tg || w.pk) : -1 } };   // cap 0 — mavzudagi hammasi; left −1 — cheksiz
-  },
-  // 16.11 JH-only reliz: joriy fani boshqa talabaga Mini App v6 JH profili sessiyasini oladi — mashq, xatolar (Aqlli mashq), serial, vazifa, XP shu profilga.
-  // JH a'zoligi yo'q bo'lsa — qo'shiladi (fan.join kabi, guruhsiz); joriy fan (tg_user.pk/gr, enl_) O'ZGARMAYDI — bot va eski UI avvalgi fanda qoladi
-  async 'm6.jh'(S, b) {
-    const d = await checkInitData(b.init, S.env?.BOT_TOKEN); if (!d) return { err: 'init' };
-    const u = await getUser(S, d.user.id); if (!learner(u)) return { err: 'noreg' };
-    await memEnsure(S, u.tg);
-    const m = await fanEnsure(S, u, 'jh'), gr = contentGr(m);
-    return { ok: 1, fan: 'jh', gr, sgr: m.gr || '', name: m.name, stok: await stokIssue(S, { tg: u.tg, pk: m.pk, gr, name: m.name }) };
   },
   // Duel kartasi: so'nggi 1 soatda natijasi havzada turgan raqiblar soni (o'zidan tashqari) — 0 bo'lsa mijoz matn ko'rsatmaydi
   async 'm6.duel.n'(S, b) {

@@ -39,8 +39,7 @@ const fmt=n=>Number(n||0).toLocaleString('ru-RU').replace(/,/g,' ');
 const pad=n=>String(n).padStart(2,'0');
 // index.html dagi ME/TGW/TGP/KO — global let/const (window xossasi emas), shuning uchun typeof bilan
 const me=()=>(typeof ME!=='undefined'&&ME)||{};
-const ID=()=>{const m=S.jh||me();return {gr:m.gr,name:m.name,stok:m.stok}};   // JH-only: boshqa fandagi talaba — JH profili sessiyasi (m6.jh)
-const MEJ=()=>S.jh||me();
+const ID=()=>{const m=me();return {gr:m.gr,name:m.name,stok:m.stok}};
 const tgw=()=>typeof TGW!=='undefined'?TGW:null;
 const KOM=()=>typeof KO!=='undefined'&&!!KO;
 const LNG=()=>typeof LANG!=='undefined'?LANG:'uz';
@@ -57,9 +56,7 @@ function share(url,text){openL('https://t.me/share/url?url='+encodeURIComponent(
 /* ---------- holat ---------- */
 const S={tab:0,H:null,T:null,nz:null,tl:null,news:[],near:null,sud:null,grp:undefined,ml:null,cal:null,fr:null,st:null,hub:undefined,live:'',fans:LSG('fans')||null,
  tp:LSG('tp')||{},diag:LSG('diag'),blits:LSG('blits')||0,seen:LSG('seen')||[],fact:0,cyr:LSG('cyr')===1,lite:LSG('lite')===1,sub:null,mounted:false};
-// 16.11 (6 poll): bu relizda Mini App v6 faqat Jinoyat huquqi — talabaning bazadagi fani o‘zgarmaydi, faqat UI JH ni ko‘rsatadi; eski UI (m6_old) tegilmaydi
-// shortcut: boshqa fanlar ochilganda — (S.H&&S.H.fan)||me().fan||'jh' ga qaytariladi
-const fanId=()=>'jh';
+const fanId=()=>(S.H&&S.H.fan)||me().fan||'jh';   // talaba o‘z (joriy) fanida ishlaydi; boshqa fan — javon orqali (fan.use / fan.join)
 const tier=()=>(S.T&&S.T.tier)||(S.H&&S.H.prem?'pro':'free');
 const pro=()=>tier()!=='free',vip=()=>tier()==='vip';
 const coins=()=>S.H?Number(S.H.coins)||0:0;
@@ -350,7 +347,7 @@ function goLink(u){u=String(u||'');if(!u)return;if(/^https?:/.test(u))return ope
 /* ---------- Dars tabi ---------- */
 const GM=[['vik','❓','Viktorina','mc'],['juft','🔗','Juftlash','multi'],['tas','🗂️','Tasnif','sort'],['xot','🧠','Xotira','mc'],['mil','💰','Millioner','mc'],['tf','✅','To‘g‘ri / noto‘g‘ri','tf']];
 function vDars(){const g=S.grp,H=S.H||{};let h='';
- if(S.live)h+='<div class="live"><span class="lv"><i></i>JONLI</span><b class="t">Seminar boshlandi</b><span style="font-weight:700;font-size:13.5px">'+E((MEJ().sgr||MEJ().gr||'')+'-guruh')+' · xona kodi <span data-nl>'+E(S.live)+'</span></span><div class="row">'+(g&&g.faces&&g.faces.length?'<span class="avs rd">'+g.faces.slice(0,5).map(f=>'<i>'+E(f)+'</i>').join('')+'</span>':'')+'<div class="tx"></div><button type="button" class="btn sm2" data-a="joinlive">Qo‘shilish →</button></div></div>';
+ if(S.live)h+='<div class="live"><span class="lv"><i></i>JONLI</span><b class="t">Seminar boshlandi</b><span style="font-weight:700;font-size:13.5px">'+E((me().sgr||me().gr||'')+'-guruh')+' · xona kodi <span data-nl>'+E(S.live)+'</span></span><div class="row">'+(g&&g.faces&&g.faces.length?'<span class="avs rd">'+g.faces.slice(0,5).map(f=>'<i>'+E(f)+'</i>').join('')+'</span>':'')+'<div class="tx"></div><button type="button" class="btn sm2" data-a="joinlive">Qo‘shilish →</button></div></div>';
  if(H.lv&&H.lv.code)h+='<div class="live"><span class="lv"><i></i>JONLI O‘YIN</span><b class="t">'+E(H.lv.title||'Ustozingiz jonli o‘yin ochdi')+'</b><div class="row"><div class="tx"></div><button type="button" class="btn sm2" data-a="link" data-u="https://doyse.uz/#/live/'+E(H.lv.code)+'">Qo‘shilish →</button></div></div>';
  h+='<div class="tkt"><div class="l"><span class="k">'+(g?'Seminar · '+E(g.gid)+'-guruh':'Seminarga kirish')+'</span>'+(g?'<b>'+(g.next?E(g.next):'Keyingi seminar')+'</b>'+(g.teacher?'<span class="ln">👤 Ustoz: '+E(g.teacher)+'</span>':'')+(g.next?'':'<span class="ln">Ustoz seminarni boshlaganda shu yerda «JONLI» karta chiqadi.</span>'):'<b>QR yoki kod</b><span class="ln">Ustoz darsni boshlaganda ekranda QR va kod chiqadi. Istalgan darsga shu yerdan kirasiz.</span>')+
   '</div><div class="r"><button type="button" class="scanb" data-a="qr"><span aria-hidden="true">📷</span>Skanerlash</button><form id="k-kodF" novalidate style="display:flex;flex-direction:column;gap:4px;width:100%"><label for="k-kodIn">yoki kod</label><input id="k-kodIn" maxlength="6" placeholder="••••••" autocomplete="off" autocapitalize="characters" spellcheck="false"><span class="err" id="k-kodE" hidden></span><button type="submit" class="go2">Kirish</button></form></div></div>';
@@ -387,7 +384,7 @@ function vProfil(){const H=S.H;if(!H)return skel(4);
  let h='<button type="button" class="idc'+(owns('bg')?' bgp':'')+'" data-a="idflip" aria-label="Talaba guvohnomasi — bosing, orqasini ko‘ring"><div class="in3"><div class="sd"><div class="hd2"><i class="k-logo"></i>DOYSE · Talaba guvohnomasi'+(vip()?'<span class="prm" style="margin-left:auto">👑 VIP</span>':pro()?'<span class="prm" style="margin-left:auto">⭐ PREMIUM</span>':'')+'</div>'+
   '<div class="row" style="gap:12px;align-items:flex-start"><span class="av'+(fr?' fr':'')+'" aria-hidden="true">'+E(ini(me().name))+'</span><div class="tx"><div class="nm">'+E(me().name||'')+'</div><span class="sm ik">'+LG[lgI][1]+' '+E(rk.name||LG[lgI][2])+' liga · '+E(fanName())+'</span>'+(hb?'<div class="id" data-nl>ID: '+E(hb)+'</div>':'')+'</div>'+(hb?'<span class="qrm">'+qrSvg('DOYSE:'+hb)+'</span>':'')+'</div>'+
   '<div class="row" style="gap:8px"><div class="bar" style="flex:1"><i style="width:'+pc+'%"></i></div><span class="sm ik">'+fmt(xp)+(nx?' / '+fmt(nx):'')+' XP</span></div><span class="sm" style="text-align:right">↻ bosing — orqasi</span></div>'+
-  '<div class="sd b"><div class="hd2"><i class="k-logo"></i>Ma’lumotlar</div><div class="bk"><div><span>Guruh</span>'+E(MEJ().sgr||'—')+'</div><div><span>Ustoz</span>'+E(S.grp&&S.grp.teacher||'—')+'</div><div><span>Eng kuchli mavzu</span>'+(best?best.no+' · '+best.p+'%':'—')+'</div><div><span>Eng zaif mavzu</span>'+(worst&&worst!==best?worst.no+' · '+worst.p+'%':'—')+'</div><div><span>Eng uzun seriya</span>'+((H.streak&&H.streak.best)||0)+' kun</div><div><span>Tarif</span>'+(vip()?'👑 VIP':pro()?'⭐ Premium':'Bepul')+'</div></div><span class="sm" style="text-align:right;margin-top:auto">↻ old tomoni</span></div></div></button>';
+  '<div class="sd b"><div class="hd2"><i class="k-logo"></i>Ma’lumotlar</div><div class="bk"><div><span>Guruh</span>'+E(me().sgr||'—')+'</div><div><span>Ustoz</span>'+E(S.grp&&S.grp.teacher||'—')+'</div><div><span>Eng kuchli mavzu</span>'+(best?best.no+' · '+best.p+'%':'—')+'</div><div><span>Eng zaif mavzu</span>'+(worst&&worst!==best?worst.no+' · '+worst.p+'%':'—')+'</div><div><span>Eng uzun seriya</span>'+((H.streak&&H.streak.best)||0)+' kun</div><div><span>Tarif</span>'+(vip()?'👑 VIP':pro()?'⭐ Premium':'Bepul')+'</div></div><span class="sm" style="text-align:right;margin-top:auto">↻ old tomoni</span></div></div></button>';
  h+='<div class="cd" style="display:flex;flex-direction:column;gap:8px"><div class="row"><b style="flex:1;font-size:15.5px">Faollik</b><span class="sm">so‘nggi 12 hafta</span></div>'+heat()+'<div class="lg" aria-hidden="true">kam <i></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> ko‘p</div></div>';
  h+='<div class="st4"><div><b>'+fmt(stt.total||0)+'</b><span>javob</span></div><div><b>'+(stt.acc!=null?Math.round(stt.acc<=1?stt.acc*100:stt.acc):0)+'%</b><span>aniqlik</span></div><div><b>'+((H.streak&&H.streak.streak)||0)+'</b><span>seriya</span></div><div><b>'+fmt(xp)+'</b><span>XP</span></div></div>';
  const until=S.T&&S.T.until||(H.pp&&H.pp.until),days=until?Math.max(0,Math.ceil((until-Date.now())/864e5)):0;
@@ -420,7 +417,7 @@ async function koGo(tier){let tok=admTok(),gr=KOM()&&KO.gr||'';const t=tgw();
   const u=new URL(location.href);u.searchParams.set('ko','1');location.replace(u.toString())}catch(e){toast(ERRT.net)}}
 // prototipdagi 8 nishon — haqiqiy ma’lumotdan (me.stats nishonlari, seriya, reyting, mavzular, tarif)
 function badges(st){const H=S.H||{},got=new Set(((st&&st.badges)||[]).map(b=>b.b)),tot=+((H.stats||{}).total||(st&&st.total)||0),NR=S.near;
- return [['🎯','Birinchi mashq',got.has('first')||tot>0],['💯','100 javob',got.has('q100')||tot>=100],['🧪','300 test sinovi',!!S.svb],['🔥','7 kunlik seriya',got.has('streak7')||((H.streak&&H.streak.best)||0)>=7],
+ return [['🎯','Birinchi mashq',got.has('first')||tot>0],['💯','100 javob',got.has('q100')||tot>=100],fanId()==='jh'?['🧪','300 test sinovi',!!S.svb]:['🧭','Diagnostika',!!(S.diag||(S.H&&S.H.lv&&S.H.lv.code))],['🔥','7 kunlik seriya',got.has('streak7')||((H.streak&&H.streak.best)||0)>=7],
   ['⚔️','Duel g‘olibi',got.has('duel')],['🏆','TOP-50',!!(NR&&NR.place&&NR.place<=50&&tot>0)],['📚','15 mavzu',topics().filter(t=>t.p>=60).length>=15],['👑','Premium',pro()]]}
 function heat(){const C=S.cal;if(!C)return '<div class="skel" aria-hidden="true" style="height:120px"></div>';const L=C.days||[];if(!L.some(Boolean))return '<div class="emp" style="padding:8px"><span class="sm">Hali faollik yo‘q — bugungi vazifadan boshlang.</span></div>';
  const f0=C.from?new Date(C.from):new Date(Date.now()-83*864e5),off=(f0.getDay()+6)%7,cols=Math.ceil((off+L.length)/7),lv=v=>!v?'':v<5?'l1':v<10?'l2':v<20?'l3':'l4',dn=['Du','','Ch','','Ju','','Ya'];
@@ -450,12 +447,12 @@ async function payCheck(){if(!payWatch||Date.now()-payWatch.t>30*60e3)return;
 function fanSheet(q){q=q||'';const ql=q.toLowerCase(),F=S.fans||[];
  if(!F.length){if(S.fansTry)return sheet(shh('','','Fanlar javoni','')+'<div class="emp"><span class="sm">Fanlar ro‘yxati yuklanmadi — internetni tekshirib, qayta oching.</span></div>');S.fansTry=1;sheet(shh('','','Fanlar javoni','yuklanmoqda…')+'<div class="skel" aria-hidden="true"></div>');return loadFans().then(()=>{S.fansTry=(S.fans||[]).length?0:1;fanSheet(q)})}
  const list=F.filter(f=>!ql||String(f.n).toLowerCase().includes(ql)),rec=(LSG('rec')||[]).map(fanOf).filter(Boolean);
- const bk=f=>{const k=F.indexOf(f),cur=f.id===fanId(),c=k%9;if(f.id!=='jh')return '<button type="button" class="book soon '+dk(c)+'" disabled aria-label="'+E(f.n)+', tez kunda"><span class="e" aria-hidden="true">'+E(f.ic||'📘')+'</span><b>'+E(f.n)+'</b><span class="tz">Tez kunda</span></button>';const pg=cur?Math.round(topics().filter(t=>t.p>=60).length/Math.max(1,topics().length)*100):0;return '<button type="button" class="book '+dk(c)+(cur?' cur':'')+'" data-a="setfan" data-f="'+E(f.id)+'" aria-label="'+E(f.n)+(cur?', tanlangan':'')+'"><span class="e" aria-hidden="true">'+E(f.ic||'📘')+'</span><b>'+E(f.n)+'</b><span class="pg" aria-hidden="true"><i style="width:'+pg+'%"></i></span></button>'};
+ const bk=f=>{const k=F.indexOf(f),cur=f.id===fanId(),c=k%9;if(f.st&&f.st!=='open')return '<button type="button" class="book soon '+dk(c)+'" disabled aria-label="'+E(f.n)+', tez kunda"><span class="e" aria-hidden="true">'+E(f.ic||'📘')+'</span><b>'+E(f.n)+'</b><span class="tz">Tez kunda</span></button>';const pg=cur?Math.round(topics().filter(t=>t.p>=60).length/Math.max(1,topics().length)*100):0;return '<button type="button" class="book '+dk(c)+(cur?' cur':'')+'" data-a="setfan" data-f="'+E(f.id)+'" aria-label="'+E(f.n)+(cur?', tanlangan':'')+'"><span class="e" aria-hidden="true">'+E(f.ic||'📘')+'</span><b>'+E(f.n)+'</b><span class="pg" aria-hidden="true"><i style="width:'+pg+'%"></i></span></button>'};
  const shelves=a=>{let o='';for(let k=0;k<a.length;k+=3)o+='<div class="shelfb">'+a.slice(k,k+3).map(bk).join('')+'</div>';return o};
  sheet(shh('','','Fanlar javoni',F.length+' ta fan · lenta — o‘zlashtirilgan qism')+'<input class="in" id="k-fanQ" type="search" placeholder="Fan nomini yozing" value="'+E(q)+'" aria-label="Fan qidirish">'+
   (q||!rec.length?'':'<div class="h2" style="margin:0">Oxirgi</div>'+shelves(rec.slice(0,3)))+'<div class="h2" style="margin:0">'+(q?'Topildi: '+list.length:'Hamma fanlar')+'</div>'+(list.length?shelves(list):'<div class="sm" style="padding:12px 4px">Bunday fan topilmadi. Boshqa so‘z bilan qidiring.</div>'));
  const inp=R.querySelector('#k-fanQ');if(q){inp.focus();inp.setSelectionRange(q.length,q.length)}inp.addEventListener('input',()=>fanSheet(inp.value))}
-async function loadFans(){const t=tgw();if(!t||!t.initData)return;const r=await call('fan.list',{init:t.initData},10000);if(r&&r.ok&&Array.isArray(r.fans)){S.fans=r.fans.map(f=>({id:f.id,n:f.n,ic:f.ic}));if(S.fans.length)LSS('fans',S.fans)}}
+async function loadFans(){const t=tgw();if(!t||!t.initData)return;const r=await call('fan.list',{init:t.initData},10000);if(r&&r.ok&&Array.isArray(r.fans)){S.fans=r.fans.map(f=>({id:f.id,n:f.n,ic:f.ic,st:f.st}));if(S.fans.length)LSS('fans',S.fans)}}
 async function setFan(f){if(f===fanId())return closeSheet();if(KOM())return toast(ERRT.ko);const t=tgw();if(!t||!t.initData)return toast(ERRT.auth);
  toast('Fan almashtirilmoqda…');
  // call() emas: u gr ni ham qo‘shadi, fan.use esa «fan YOKI gr» bo‘yicha qidiradi — joriy fan qaytib, almashmay qolardi (v30.js kabi faqat init+fan)
@@ -574,7 +571,7 @@ function lazy(){const once=(k,f)=>{if(LZ[k])return;LZ[k]=1;f().then(()=>{if(S.mo
  if(S.tab===0||S.tab===2)once('near',async()=>{const r=await call('m6.near',{fan:fanId()});S.near=r&&r.ok?r:{top3:[],near:[]}});
  if(S.tab===2)once('sud',async()=>{const r=await call('m6.sud',{});S.sud=r&&r.ok?r:{}});
  if(S.tab===3||S.tab===4)once('grp',async()=>{const r=await call('m6.grp',{});S.grp=r&&r.ok?r.grp||null:null});
- if(S.tab===3)once('dars',async()=>{const [t,ml]=await Promise.all([call('teams',{gr:MEJ().sgr||MEJ().gr}),pro()?call('m6.ml.list',{}):null]);S.live=t&&t.ok&&t.live&&String(typeof ld==='function'?ld('leftRoom',''):'')!==t.live?t.live:'';S.ml=ml&&ml.ok?ml.list:[]});
+ if(S.tab===3)once('dars',async()=>{const [t,ml]=await Promise.all([call('teams',{gr:me().sgr||me().gr}),pro()?call('m6.ml.list',{}):null]);S.live=t&&t.ok&&t.live&&String(typeof ld==='function'?ld('leftRoom',''):'')!==t.live?t.live:'';S.ml=ml&&ml.ok?ml.list:[]});
  if(S.tab===1)once('dn',async()=>{const r=await call('m6.duel.n',{});S.dn=r&&r.ok?r.n:0});
  if(S.tab===4)once('prof',async()=>{const t=tgw(),[c,f,s,hb]=await Promise.all([call('m6.cal',{}),call('m6.fr',{}),call('me.stats',{}),t&&t.initData&&!t.web?call('hub.me',{init:t.initData}):null]);S.cal=c&&c.ok?c:{days:[]};S.fr=f&&f.ok?f.list||[]:[];S.st=s&&!s.err?s:{badges:[]};S.hub=hb&&hb.ok?hb.hub:null});
  if(S.tab===0&&fanId()!=='jh')once('dtq',async()=>{const r=await call('dt.get',{});if(r&&r.ok)S.dtq=r.qs});
@@ -591,14 +588,9 @@ function events(){
  D.addEventListener('visibilitychange',()=>{if(!D.hidden&&S.mounted){payCheck();if(Date.now()-(S.lastR||0)>60e3){S.lastR=Date.now();refresh()}}});
  const t=tgw();try{t&&t.BackButton&&t.BackButton.onClick(back)}catch(e){}
 }
-// 16.11 JH-only: joriy fani boshqa talaba uchun JH profili sessiyasi — mashq, Aqlli mashq, serial, vazifa shu profilda; bazadagi joriy fan o‘zgarmaydi.
-// Sessiya 7 kun shu qurilmada saqlanadi (har ochilishda yangi token yozilmasin)
-async function jhBoot(){const m=me(),t=tgw();if(KOM()||!m.fan||m.fan==='jh'||!t||!t.initData)return;
- const who=String((t.initDataUnsafe&&t.initDataUnsafe.user&&t.initDataUnsafe.user.id)||t.initData).slice(0,80),c=LSG('jh');
- if(c&&c.who===who&&c.exp>Date.now()){S.jh=c;return}
- try{const r=await W.api({a:'m6.jh',init:t.initData},10000,0,true);if(r&&r.ok&&r.stok){S.jh={stok:r.stok,gr:r.gr,sgr:r.sgr||'',name:r.name,who,exp:Date.now()+7*864e5};LSS('jh',S.jh)}}catch(e){}}
+try{localStorage.removeItem('m6_jh')}catch(e){}   // 16.11 dagi JH-only sessiya keshi (endi kerak emas)
 W.m6Mount=function(v){
- if(S.mounted){if(v==='cls'){S.tab=3;LZ.dars=0;render()}else if(v==='re'){if(!(S.fans||[]).length)loadFans().then(()=>render(1));delete LZ.prof;const was=!!S.jh;jhBoot().then(()=>{if(S.stok!==me().stok||S.jh&&!was){S.stok=me().stok;Object.keys(LZ).forEach(k=>delete LZ[k]);refresh()}})}return}   // Telegram tekshiruvidan keyin (TGW endi bor) — JH sessiyasi shu yerda olinadi
+ if(S.mounted){if(v==='cls'){S.tab=3;LZ.dars=0;render()}else if(v==='re'){if(!(S.fans||[]).length)loadFans().then(()=>render(1));delete LZ.prof;if(S.stok!==me().stok){S.stok=me().stok;Object.keys(LZ).forEach(k=>delete LZ[k]);refresh()}}return}
  S.stok=me().stok;
  S.mounted=true;S.lastR=Date.now();
  const H=D.documentElement;H.classList.add('m6','m6on');for(const s of D.querySelectorAll('style'))s.media='not all';   // eski inline uslublar o‘chadi
@@ -606,8 +598,8 @@ W.m6Mount=function(v){
  if(v==='cls')S.tab=3;
  events();emOn();cyrOn();render();
  try{const t=tgw();t&&t.setHeaderColor&&t.setHeaderColor('bg_color')}catch(e){}
- jhBoot().then(()=>{refresh();
- call('news.list',{fan:fanId(),prem:pro()?1:0}).then(r=>{if(r&&r.ok&&Array.isArray(r.list)){S.news=r.list.slice(0,8);render(1)}})});
+ refresh();
+ call('news.list',{fan:fanId(),prem:pro()?1:0}).then(r=>{if(r&&r.ok&&Array.isArray(r.list)){S.news=r.list.slice(0,8);render(1)}});
  if(!S.fans)loadFans().then(()=>render(1));
 };
 })();
