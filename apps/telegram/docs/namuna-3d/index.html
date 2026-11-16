@@ -30,6 +30,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pl img{width:84px;height:84px;display:block;filter:drop-shadow(0 10px 10px rgba(40,30,0,.22));transition:transform .25s cubic-bezier(.34,1.56,.64,1)}
 .pl:active img{transform:scale(.9)}
 .pl small{font-family:var(--f-d);font-weight:800;font-size:.8rem;line-height:1.1;background:var(--k-card);border:1.5px solid var(--k-line);padding:3px 8px;border-radius:999px;margin-top:-4px;white-space:nowrap}
+.pl img.disc{width:76px;height:76px;margin:4px;border-radius:50%;border:3px solid var(--k-card);box-shadow:0 10px 16px rgba(11,34,64,.3),inset 0 0 0 1px rgba(0,0,0,.05)}
+.pl small{display:inline-flex;align-items:center;gap:4px}
+.pl small i{width:16px;height:16px;background:center/contain no-repeat;flex:none}
 .hint{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:.75rem;color:var(--k-mute)}
 
 /* sayyora → sahifa (morf) */
@@ -38,6 +41,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .sheet .box{width:100%;max-width:430px;margin:0 auto;background:var(--k-card);border-radius:28px 28px 0 0;padding:20px 18px 28px;transform:translateY(100%);transition:transform .45s cubic-bezier(.2,1.2,.3,1)}
 .sheet.on .box{transform:none}
 .sheet .fly{position:fixed;z-index:101;transition:all .5s cubic-bezier(.2,1.1,.3,1);filter:drop-shadow(0 16px 18px rgba(40,30,0,.3))}
+.sheet .fly.disc{border-radius:50%;border:4px solid var(--k-card)}
 .sheet h3{font-family:var(--f-d);font-size:1.6rem;margin:96px 0 4px}
 .sheet p{margin:0 0 16px;color:var(--k-mute)}
 .btn{display:block;width:100%;font-family:var(--f-d);font-weight:800;font-size:1.06rem;text-align:center;padding:13px;border-radius:15px;background:var(--k-brand);border-bottom:4px solid var(--k-brand-d)}
@@ -110,9 +114,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 <script>
 (()=>{const D=document,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* 1. Orbita: ellips bo'ylab aylanadi, orqadagilar kichik va xira; surilganda inersiya bilan */
-const P=[['kamera','Studiya','Video darslar va kontent yaratish'],['globus','doyse.uz sayti','Kompyuterda to‘liq platforma'],['diplom','A+ sertifikat','Milliy sertifikatga tayyorlov'],['lupa','Ilmiy agent','Dissertatsiya va maqola yordamchisi']];
+// [asosiy rasm, nomi, tavsif, logo, rasm turi]: har tizim o'z maskoti/logosi bilan; Studiya'ning alohida brendi yo'q
+const P=[['o-kamera.webp','Studiya','Video darslar va kontent yaratish','l-doyse.webp',''],['l-doyse.webp','doyse.uz sayti','Kompyuterda to‘liq platforma','',''],['m-alobek.svg','A+ sertifikat','A’lobek bilan milliy sertifikatga tayyorlov','l-aplus.webp',''],['m-ilmbek.svg','Ilmiy agent','Ilmbek — dissertatsiya va maqola yordamchisi','l-ilmiy.webp','disc']];
 const orb=D.getElementById('orb'),cx=()=>orb.clientWidth/2,cy=180,RX=125,RY=55;
-const els=P.map(([f,n])=>{const b=D.createElement('button');b.type='button';b.className='pl';b.innerHTML='<img src="o-'+f+'.webp" alt=""><small>'+n+'</small>';orb.append(b);return b});
+const els=P.map(([f,n,,l,k])=>{const b=D.createElement('button');b.type='button';b.className='pl';b.innerHTML='<img class="'+k+'" src="'+f+'" alt=""><small>'+(l?'<i style="background-image:url('+l+')"></i>':'')+n+'</small>';orb.append(b);return b});
 let a=0,v=RM?0:.0035,drag=null;
 function draw(){els.forEach((e,i)=>{const t=a+i*Math.PI/2,s=Math.sin(t),z=(s+1)/2;
  e.style.transform='translate('+(cx()+Math.cos(t)*RX)+'px,'+(cy+s*RY)+'px) scale('+(.62+.38*z)+')';e.style.opacity=.55+.45*z;e.style.zIndex=s>0?60:10;e.style.filter=z<.35?'blur(1px)':'none'})}
@@ -124,7 +129,7 @@ addEventListener('pointerup',()=>{drag=null});
 els.forEach((b,i)=>b.addEventListener('click',()=>{if(moved<6)open(i)}));
 /* bosilganda: sayyora kattalashib sahifa tepasiga uchadi */
 function open(i){const src=els[i].querySelector('img'),r=src.getBoundingClientRect(),s=D.createElement('div');s.className='sheet';
- s.innerHTML='<div class="box"><h3>'+P[i][1]+'</h3><p>'+P[i][2]+'</p><button class="btn" type="button">Ochish</button></div><img class="fly" src="'+src.src+'" alt="">';D.body.append(s);
+ s.innerHTML='<div class="box"><h3>'+P[i][1]+'</h3><p>'+P[i][2]+'</p><button class="btn" type="button">Ochish</button></div><img class="fly '+src.className+'" src="'+src.src+'" alt="">';D.body.append(s);
  const f=s.querySelector('.fly');Object.assign(f.style,{left:r.left+'px',top:r.top+'px',width:r.width+'px'});
  requestAnimationFrame(()=>requestAnimationFrame(()=>{s.classList.add('on');const w=150;Object.assign(f.style,{left:(innerWidth-w)/2+'px',top:(innerHeight-s.querySelector('.box').offsetHeight-w/2.2)+'px',width:w+'px'})}));
  s.addEventListener('click',e=>{if(e.target===s){s.classList.remove('on');setTimeout(()=>s.remove(),350)}})}
