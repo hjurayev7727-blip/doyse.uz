@@ -206,6 +206,10 @@ document.addEventListener('submit', e => { const f = e.target.closest('[data-abj
 
 // 8-poll: Abituriyent doim och temada (sahna va kartalar bilan bir butun); boshqa sahifaga o'tilganda sayt temasi qaytadi
 function light() { /* 15.11: sayt doim yorug' — alohida almashtirish kerak emas */ }
+// 16.11 (egasi: «telefonda bir necha sekunddan keyin orqaga tashlaydi»): A+ ma'lumoti kelgach (apWait5, abLoad, refresh) sahifa qayta chiziladi,
+// route() esa har safar tepaga sakratadi — sekin internetda pastga o'tgan foydalanuvchi tepaga qaytib ketardi. Shu sahifaning o'zini qayta chizishda joy saqlanadi.
+const _rtAb = route; route = (...a) => { const y = scrollY, same = !location.hash.indexOf('#/abituriyent') && document.documentElement.dataset.r9 === location.hash.split('?')[0];
+  _rtAb(...a); if (same && y) scrollTo(0, y); };
 addEventListener('hashchange', () => { if (location.hash.indexOf('#/abituriyent') && !document.querySelector('#o3play.on')) light(0); });
 
 /* ---------- mehmon (16.11, egasi: «oddiy bo'lib qolgan — jonlantir»): kirgan foydalanuvchining sahnasi namunaviy kun bilan.
