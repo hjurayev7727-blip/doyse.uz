@@ -5,6 +5,7 @@ import { loadNews } from "@/lib/news";
 import { finishMock, saveMockAnswer, startVariantMock } from "@/lib/mock-server";
 import { QUESTION_COLUMNS, submitAnswer } from "@/lib/practice";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
+import { applyPremiumSync, doyseSigOk, parsePremiumSync } from "@/lib/doyse-premium";
 import { daysUntil, effectiveStreak } from "@/lib/dates";
 import { examDate } from "@/lib/exam-date";
 import { buildTodayPlan } from "@/lib/plan";
@@ -45,17 +46,32 @@ async function userOf(tg: number, name: string) {
   return data;
 }
 
+// A+ ning O'Z Premium'i (DOYSE dan kelgan source='doyse' hisobsiz, migratsiya 116); 116 qo'llanmagan bo'lsa — user_is_premium
+async function ownPremium(db: ReturnType<typeof createSupabaseAdmin>, uid: string) {
+  const r = await db.rpc("aplus_own_premium", { p_user: uid });
+  return r.error ? Boolean((await db.rpc("user_is_premium", { p_user: uid })).data) : Boolean(r.data);
+}
+
 export async function POST(request: NextRequest) {
+  const raw = await request.text();
+  const b = (() => { try { return JSON.parse(raw) as Record<string, unknown> | null; } catch { return null; } })();
+  // DOYSE Premium/VIP/sinov → A+ (16.11 ko'prik): faqat imzoli so'rov (sir tanada ham, sarlavhada ham yuborilmaydi)
+  if (request.headers.get("x-ap-sig")) {
+    if (!(await doyseSigOk(raw, request.headers.get("x-ap-ts"), request.headers.get("x-ap-sig")))) return bad("auth", 401);
+    const s = b?.a === "premium.sync" ? parsePremiumSync(b) : null;
+    if (!s) return bad("arg");
+    const r = await applyPremiumSync(s);
+    return NextResponse.json(r, { status: "err" in r ? 500 : 200 });
+  }
   if (!secretOk(request.headers.get("x-doyse-secret"))) return bad("auth", 401);
-  const b = (await request.json().catch(() => null)) as Record<string, unknown> | null;
   const tg = Number(b?.tg);
   if (!b || !Number.isSafeInteger(tg) || tg <= 0) return bad("tg");
   if (b.a === "exists") {   // DOYSE sayti: A+ da bormi — profil YARATMASDAN (userOf yaratadi)
     const db = createSupabaseAdmin();
     const { data: p } = await db.from("profiles").select("id, full_name").eq("telegram_id", tg).maybeSingle<{ id: string; full_name: string }>();
     if (!p) return NextResponse.json({ ok: 1, has: false });
-    const own = Boolean((await db.rpc("user_is_premium", { p_user: p.id })).data);
-    const { data: sub } = await db.from("subscriptions").select("ends_at").eq("user_id", p.id).order("ends_at", { ascending: false }).limit(1).maybeSingle<{ ends_at: string }>();
+    const own = await ownPremium(db, p.id);
+    const { data: sub } = await db.from("subscriptions").select("ends_at").eq("user_id", p.id).neq("source", "doyse").order("ends_at", { ascending: false }).limit(1).maybeSingle<{ ends_at: string }>();
     return NextResponse.json({ ok: 1, has: true, name: p.full_name, own_premium: own, premium_until: sub?.ends_at ?? null });
   }
   // so'rov shakli DOYSE bilan umumiy (packages/api): ro'yxatda yo'q amal — profil yaratilmasdan "action"
@@ -66,20 +82,19 @@ export async function POST(request: NextRequest) {
   if (!me) return bad("user", 500);
   const uid = me.id, admin = createSupabaseAdmin();
   // bitta Premium (DOYSE 24-poll): DOYSE Worker sirli kalit bilan ishonchli; doyse_premium — faqat DOYSE ning o'z obunasi
-  const ownPremium = Boolean((await admin.rpc("user_is_premium", { p_user: uid })).data);
-  const premium = ownPremium || req.data.doyse_premium;
+  const premium = Boolean((await admin.rpc("user_is_premium", { p_user: uid })).data) || req.data.doyse_premium;
 
   switch (a) {
     case "home": {
       const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Tashkent" });
-      const [vars, mocks, skills, docs, topics, groups, until, hub, prof, due, daily, usage, exam, news] = await Promise.all([
+      const [vars, mocks, skills, docs, topics, groups, until, hub, prof, due, daily, usage, exam, news, own] = await Promise.all([
         admin.from("mock_variants").select("id, number, title, is_free").eq("is_active", true).order("number"),
         admin.from("attempts").select("id, variant_id, finished_at, scaled_score, grade, correct_count, started_at, deadline_at").eq("user_id", uid).eq("mode", "mock").order("started_at", { ascending: false }).limit(20),
         admin.from("topic_skill").select("unit, level, answered, correct").eq("user_id", uid),
         admin.from("documents").select("number, title, short_title"),
         admin.from("topics").select("id, title"),
         admin.from("group_members").select("group_id, paid_until, groups(name)").eq("user_id", uid),
-        admin.from("subscriptions").select("ends_at").eq("user_id", uid).order("ends_at", { ascending: false }).limit(1).maybeSingle<{ ends_at: string }>(),
+        admin.from("subscriptions").select("ends_at").eq("user_id", uid).neq("source", "doyse").order("ends_at", { ascending: false }).limit(1).maybeSingle<{ ends_at: string }>(),
         process.env.YAGONA_ID === "1" ? admin.rpc("person_projects", { p_person: uid }).then((r) => r.data as { profile_no?: number } | null, () => null) : Promise.resolve(null),
         // DOYSE Abituriyent (14.11 8-poll): Mini App «Bugun» sahifasi (app/page.tsx) bilan bir xil reja, kunlar, seriya va prognoz
         admin.from("profiles").select("diagnostic_at, streak_days, last_active_on").eq("id", uid).maybeSingle<{ diagnostic_at: string | null; streak_days: number; last_active_on: string | null }>(),
@@ -88,6 +103,7 @@ export async function POST(request: NextRequest) {
         admin.from("daily_usage").select("questions, day").eq("user_id", uid).order("day", { ascending: false }).limit(1).maybeSingle<{ questions: number; day: string }>(),
         examDate(),
         loadNews(admin, uid, 1).catch(() => []),
+        ownPremium(admin, uid),
       ]);
       const dn = new Map((docs.data ?? []).map((d: { number: number; title: string; short_title: string | null }) => [`d${d.number}`, d.short_title || d.title]));
       const tn = new Map((topics.data ?? []).map((t: { id: number; title: string }) => [`t${t.id}`, t.title]));
@@ -107,7 +123,7 @@ export async function POST(request: NextRequest) {
         plan, days_left: daysUntil(exam), streak: effectiveStreak(prof.data?.streak_days ?? 0, prof.data?.last_active_on ?? null),
         diagnostic_done: Boolean(prof.data?.diagnostic_at), review_due: reviewDue,
         forecast: forecast(done.map((m) => Number(m.scaled_score)), sk), news: news[0] ? { title: news[0].title, body: news[0].body } : null,
-        ok: 1, name: me.full_name, premium, own_premium: ownPremium, premium_until: until.data?.ends_at ?? null, profile_no: hub?.profile_no ?? null,
+        ok: 1, name: me.full_name, premium, own_premium: own, premium_until: until.data?.ends_at ?? null, profile_no: hub?.profile_no ?? null,
         variants: vars.data ?? [], mocks: mocks.data ?? [], skills: sk.slice(0, 12),
         groups: (groups.data ?? []).map((g: { group_id: number; paid_until: string | null; groups: { name: string } | { name: string }[] | null }) => ({ id: g.group_id, paid_until: g.paid_until, name: Array.isArray(g.groups) ? g.groups[0]?.name : g.groups?.name })),
       });

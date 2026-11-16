@@ -7,6 +7,7 @@
 import { who } from './sayt.mjs';
 import { getUser } from './tg.mjs';
 import { now, rnd } from './util.mjs';
+import { apSync } from './apsync.mjs';   // 16.11: admin VIP → A+
 import { rl } from './sayt4.mjs';
 import { gameMeta, kvRange, parse, ugPremium } from './sayt3.mjs';
 import { tchNotify, notifyTeachers } from './tg.mjs';
@@ -259,7 +260,7 @@ export const ADMIN_SINF = {
   },
   async 'ust.vip'(S, b) {
     const tg = Number(b.tg), d = Math.max(0, Math.min(400, Number(b.days) | 0)), u = await S.get('ust_' + tg); if (!u) return { err: 'none' };
-    u.vip_until = d ? Math.max(now(), Number(u.vip_until) || 0) + d * 864e5 : 0; await S.set('ust_' + tg, u); return { ok: 1, vip_until: u.vip_until };
+    u.vip_until = d ? Math.max(now(), Number(u.vip_until) || 0) + d * 864e5 : 0; await S.set('ust_' + tg, u); apSync(S, tg, !d); return { ok: 1, vip_until: u.vip_until };
   },
   async 'ust.pul'(S) {   // to'lanadigan ulushlar (5-bosqich): balansi bor ustozlar
     const L = await pulList(S);

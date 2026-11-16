@@ -11,7 +11,8 @@ import { ev } from './ph.mjs';   // 14.10: PostHog (serverdan)
 import { md5 } from './md5.mjs';
 import { akPaid, isAkOrder } from './akkurs.mjs';
 import { isVipOrder, vipPaid, ulush } from './ustpul.mjs';
-import { VIP } from './ulush.mjs';   // 16.11 Mini App v6: VIP tarifi PLAN_DEF da ham (ulush.mjs — sof, halqasiz)
+import { VIP } from './ulush.mjs';
+import { apSyncPk } from './apsync.mjs';   // 16.11 ko'prik: DOYSE Premium/VIP/sinov → A+   // 16.11 Mini App v6: VIP tarifi PLAN_DEF da ham (ulush.mjs — sof, halqasiz)
 import { tgApi, enqueue } from './outbox.mjs';
 import { simKey } from './names.mjs';
 import { adminRows } from './auth.mjs';
@@ -219,6 +220,7 @@ const refundStmt = (S, pk, days, extra = '', ...bind) => S.db.prepare(`UPDATE su
   src = CASE WHEN MAX(0, until + ?2) <= ?3 AND src <> 'trial' THEN 'refund' ELSE src END WHERE pk = ?1${extra}`).bind(pk, days * DAY, now(), ...bind);
 export async function grantDays(S, pk, days, src) {
   await (days < 0 ? refundStmt(S, pk, days) : grantStmt(S, pk, days, src)).run();
+  apSyncPk(S, pk, days < 0);
   return subUntil(S, pk);
 }
 
@@ -226,7 +228,7 @@ export async function grantDays(S, pk, days, src) {
 export async function orderPaid(S, o, ext) {
   if (o.status === 'paid') return o;
   if (isAkOrder(o)) return akPaid(S, o, ext);   // 10.11: Akademiya kursi — Premium kunlari emas; kurs avval ochiladi, keyin buyurtma yopiladi
-  if (isVipOrder(o)) return vipPaid(S, o, ext);   // 5-bosqich: VIP ustoz
+  if (isVipOrder(o)) { const v = await vipPaid(S, o, ext); if (!v.dup) apSyncPk(S, o.pk, false, o.id); return v; }   // 5-bosqich: VIP ustoz
   const cur = o.days > 0 ? await S.db.prepare('SELECT until, src FROM sub WHERE pk = ?').bind(o.pk).first() : null;
   const early = cur && cur.until > now() && cur.src !== 'trial' && o.amount > 0 && o.method !== 'admin' ? EARLY_BONUS : 0;   // v21: muddatidan oldin uzaytirdi
   // atomar (16.11 audit): holat «paid» + obuna + pg_<id> belgisi — bitta db.batch (bitta tranzaksiya). Oradagi xatoda hech biri yozilmaydi,
@@ -238,6 +240,7 @@ export async function orderPaid(S, o, ext) {
     S.db.prepare("INSERT OR IGNORE INTO kv (k, v) SELECT 'pg_' || ?1, ?2 WHERE EXISTS (SELECT 1 FROM pay WHERE id = ?1 AND status = 'paid' AND done = ?3)").bind(o.id, String(t), t)
   ]);
   if (!r.meta?.changes) { const c = await orderGet(S, o.id); return { ...(c || o), dup: 1 }; }
+  apSyncPk(S, o.pk, false, o.id);
   await S.del('tp_' + o.pk).catch(() => {});   // v21: vaqtinchalik Premium — to'lov tasdiqlandi
   const until = await subUntil(S, o.pk);
   await S.del('of_' + o.pk).catch(() => {});
@@ -392,6 +395,7 @@ export const PUBLIC_PREMIUM = {
     // atomar: bir vaqtdagi ikki so'rov 6 kun bermasin — faqat trial = 0 bo'lsa yoziladi
     const w2 = await S.db.prepare("INSERT INTO sub (pk, until, trial, src, ts) VALUES (?, ?, 1, 'trial', ?) ON CONFLICT(pk) DO UPDATE SET until = excluded.until, trial = 1, src = 'trial', ts = excluded.ts WHERE sub.trial = 0").bind(w.pk, until, now()).run();
     if (!w2.meta?.changes) return { err: 'used' };
+    apSyncPk(S, w.pk);
     ev(S, w, 'trial.started', { trigger: 'button', days: plan.trial, $set: { plan_status: 'trial' } });
     return { ok: 1, until };
   },
@@ -585,6 +589,7 @@ export async function paymeHandler(req, env, S) {
         refundStmt(S, o.pk, -o.days, " AND EXISTS (SELECT 1 FROM pay WHERE id = ?4 AND status = 'refund') AND NOT EXISTS (SELECT 1 FROM kv WHERE k = 'prf_' || ?4)", o.id),
         S.db.prepare("INSERT OR IGNORE INTO kv (k, v) SELECT 'prf_' || ?1, ?2 WHERE EXISTS (SELECT 1 FROM pay WHERE id = ?1 AND status = 'refund')").bind(o.id, String(xt))]);
       else { await ptxSt.run(); if (o) await orderCancel(S, o, 'payme cancel ' + p.reason); }
+      if (o && st === -2) apSyncPk(S, o.pk, true, o.id);
       return ok({ transaction: t.id, cancel_time: xt, state: st });
     }
     case 'CheckTransaction': { const t = await getTx(); return t ? ok(txOut(t)) : Response.json(pmErr(id, -31003, 'Transaction not found')); }
