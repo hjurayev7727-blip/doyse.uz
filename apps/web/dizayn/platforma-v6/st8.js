@@ -53,7 +53,7 @@ const _ust8=V.ustoz;
 // mehmon: beshta nomsiz karta o'rniga va'da, uch foyda va tugma
 const ustM8=()=>page4('Ustoz',[],`<section class="sb4x um8"><span class="k3">Ustozlar uchun · bepul</span><h2>Seminarni 2 daqiqada boshlang</h2><p class="um8p">Savol doskaga chiqadi, talabalar telefonidan javob beradi, natija jurnalga o‘zi tushadi.</p>`+
  `<ul><li><b>Jonli seminar.</b> Doska, QR va pult. Proyektor yoki katta ekran yetarli.</li><li><b>Sinf va jurnal.</b> Vazifa berasiz, kim bajarganini ko‘rasiz.</li><li><b>O‘z mashqingiz.</b> Konstruktorda qo‘lda yoki AI yordamida tuzasiz.</li></ul>`+
- `<div class="um8a"><button class="bn3 bp3" data-login>Sinf ochish</button><a class="bn3 bg3" href="/ustozlar">Batafsil</a></div><small>2 ta sinf va 60 talabagacha bepul. Kirish Telegram orqali; ustozlik arizasi tasdiqlangach sinf ochasiz.</small></section>`);
+ `<div class="um8a"><button class="bn3 bp3" data-login>Sinf ochish</button><a class="bn3 bg3" href="/#/ustoz">Batafsil</a></div><small>2 ta sinf va 60 talabagacha bepul. Kirish Telegram orqali; ustozlik arizasi tasdiqlangach sinf ochasiz.</small></section>`);
 V.ustoz=a=>{if(guest&&!a?.[1])return ustM8();if(guest||a?.[1]==='ariza'||(a?.[1]==='sinf'&&a[2]))return _ust8(a);
  if(!US7){us7Load();return '<div class="v3 kz3"><p class="nt3">Yuklanmoqda…</p></div>'}
  if(!isUst8())return _ust8(a);

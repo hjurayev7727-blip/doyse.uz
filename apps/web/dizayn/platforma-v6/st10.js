@@ -32,7 +32,7 @@ V.abituriyent=()=>{if(guest)return pg10('ab9',top10('Milliy sertifikatga tayyorl
 /* ----- USTOZ: bosh sahifa, sinf xonasi va dars — studiya.js (14.11, 24-poll). Bu qatlamda faqat mehmon sahifasi qoldi ----- */
 const _us10=V.ustoz;
 const ustG10=()=>pg10('u8',top10('Seminarni 2 daqiqada boshlaymiz','Ustozlar uchun · bepul · 2 ta sinf va 60 talabagacha','Savol doskada, javob telefonda, natija jurnalda','<button class="bn3 bp3" data-login>Sinf ochamiz</button>'),
- sec9('imk','Ichkarida',cg10([c10('div','','Jonli seminar','Doska, QR va pult. Proyektor yetarli.'),c10('div','','Sinf va jurnal','Vazifa berasiz, kim bajarganini ko‘rasiz.'),c10('div','','O‘z mashqingiz','Konstruktorda qo‘lda yoki AI yordamida.'),c10('a','href="/ustozlar"','Batafsil','Ustozlar uchun sahifa')]))+
+ sec9('imk','Ichkarida',cg10([c10('div','','Jonli seminar','Doska, QR va pult. Proyektor yetarli.'),c10('div','','Sinf va jurnal','Vazifa berasiz, kim bajarganini ko‘rasiz.'),c10('div','','O‘z mashqingiz','Konstruktorda qo‘lda yoki AI yordamida.'),c10('a','href="/#/ustoz"','Batafsil','Ustozlar uchun sahifa')]))+
  '<section class="sb4x"><p class="nt3">Kirish Telegram orqali. Ustozlik arizasi tasdiqlangach sinf ochasiz.</p></section>');
 V.ustoz=a=>guest&&!a?.[1]?ustG10():_us10(a);
 document.addEventListener('click',e=>{if(!e.target.closest('[data-ab10]'))return;const nx=(AP?.plan?.steps||[]).find(s=>!s.done)||null;mdl(`<div class="ap5 md10">${bosh5(nx)||'<p class="nt3">Bugungi reja bajarildi.</p>'}</div>`)});

@@ -4,3 +4,12 @@
 /r/* /r 200
 # 14.11: admin bo'limiga qisqa havola (admin.doyse.uz/ da admin.js o'zi #/admin ga o'tkazadi — _redirects domenni ajrata olmaydi)
 /admin /#/admin 302
+# 16.11 (egasi): sayt v2 (08.11) ning eski yashil sahifalari olib tashlandi — saytdagi joriy bo'limlarga 301
+/ustozlar /#/ustoz 301
+/ustozlar.html /#/ustoz 301
+/talabalar /#/talaba 301
+/talabalar.html /#/talaba 301
+/fanlar /#/fanlar 301
+/fanlar.html /#/fanlar 301
+/savollar /#/yordam 301
+/savollar.html /#/yordam 301
