@@ -155,7 +155,10 @@ let KO_T='f',KO_G='';
 async function koGo(pk,gr,full){const gl=myGroups();if(!KO_G)KO_G=gl.includes(GR)?GR:gl[0];vib('light');
  if(full&&!await xConfirm('Talaba nomidan kirasiz: barcha amallar haqiqiy bo‘ladi va jurnalga yoziladi.',{ok:'Kirish'}))return;
  const r=await adm(Object.assign({a:'ko.start',gr:gr||KO_G,tier:KO_T},pk?{pk,full:full?1:0}:{}),true);if(!r||!r.ok)return toast('Xato: '+(r&&r.err));
- try{sessionStorage.setItem('dyKo',JSON.stringify({stok:r.stok,gr:r.gr,tier:r.tier,exp:r.exp,name:r.name||'',full:r.full||0,back:'panel'}))}catch(e){}location.href='talaba?ko=1'+location.hash}
+ const ko={stok:r.stok,gr:r.gr,tier:r.tier,exp:r.exp,name:r.name||'',full:r.full||0,back:'panel'};
+ // 16.11: Telegram ichida — yangi Mini App (mini.doyse.uz) da ochiladi; sessiya xeshda o'tadi (sessionStorage domenlararo o'tmaydi)
+ if(/tgWebAppData=/.test(location.hash)&&/^(www\.)?doyse\.uz$/.test(location.hostname)){ko.back='https://doyse.uz/panel';location.href='https://mini.doyse.uz/?ko=1#dyko='+encodeURIComponent(JSON.stringify(ko))+'&'+location.hash.slice(1);return}
+ try{sessionStorage.setItem('dyKo',JSON.stringify(ko))}catch(e){}location.href='talaba?ko=1'+location.hash}
 
 /* =================================================================== */
 /* ============================== USTOZ ============================== */
