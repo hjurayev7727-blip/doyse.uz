@@ -5,12 +5,16 @@
   "compatibility_date": "2026-10-20",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "triggers": { "crons": ["0 1 * * *", "0 15 * * *", "0 3 * * *", "0 7 * * *", "0 8 * * *", "30 15 * * *", "45 16 * * *"] },
+  // 16.11: huquq.doyse.uz — Custom Domain (DNS va sertifikatni Cloudflare o'zi yaratadi). workers_dev ANIQ true: routes bo'lsa
+  // wrangler uni sukut bo'yicha o'chiradi, eski hostdagi webhook/Payme/DOYSE ko'prigi esa shu hostda ishlashda davom etadi.
+  "workers_dev": true,
+  "routes": [{ "pattern": "huquq.doyse.uz", "custom_domain": true }],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
   // preview: prod bazasi, lekin cron yo'q va bot/Payme sirlari berilmaydi (EKOTIZIM/migratsiya/preview-deploy.sh)
   // sinov: ALOHIDA sinov bazasi (Supabase aplus-sinov), cron/bot/Payme yo'q, internetga ochiq emas — faqat doyse-admin-sinov Service Binding orqali
   "env": {
-    "preview": { "name": "aplus-preview", "triggers": { "crons": [] } },
+    "preview": { "name": "aplus-preview", "routes": [], "triggers": { "crons": [] } },
     // TELEGRAM_BOT_TOKEN — SOXTA (serverEnv() formatni talab qiladi): sinovdan hech kimga Telegram xabari ketmaydi
-    "sinov": { "name": "aplus-sinov", "workers_dev": false, "triggers": { "crons": [] }, "vars": { "TELEGRAM_BOT_TOKEN": "0:sinov-soxta-token" } }
+    "sinov": { "name": "aplus-sinov", "workers_dev": false, "routes": [], "triggers": { "crons": [] }, "vars": { "TELEGRAM_BOT_TOKEN": "0:sinov-soxta-token" } }
   }
 }

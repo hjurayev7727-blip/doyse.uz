@@ -60,6 +60,8 @@ STARS_ON = "1"
 # 25.10: shu kungacha (shu kun kirmaydi) 7 kunlik qaytarish taklifi (9 900) va A+ reklamasi to'xtatilgan (src/engage.mjs promoPaused)
 PROMO_PAUSE_UNTIL = "2026-11-02"
 # A+ Huquq shu kassadan foydalanadi: "A…" buyurtmalar shu manzilga uzatiladi. Kalit: `wrangler secret put APLUS_PAYME_SECRET` (A+ dagi PAYME_FORWARD_SECRET bilan bir xil).
+# 16.11: A+ yangi domeni huquq.doyse.uz, lekin server-server manzillar (bu va APLUS_URL) workers.dev da qoladi — /api/* u yerda ishlaydi.
+# huquq.doyse.uz/api/doyse ishlashi tasdiqlangandan keyingina almashtiring (docs/APLUS-DEPLOY.md «Domen», 6-qadam), aks holda A+ to'lovlari uziladi.
 APLUS_PAYME_URL = "https://aplus.hjurayev7727.workers.dev/api/pay/payme"
 # Ilmiy agent shu kassadan foydalanadi: "P…" buyurtmalar shu manzilga uzatiladi. Kalit: `wrangler secret put ILMIY_PAYME_SECRET` (Ilmiy agentdagi PAYME_FORWARD_SECRET bilan bir xil).
 ILMIY_PAYME_URL = "https://ilmiy-agent.hjurayev7727.workers.dev/api/pay/payme"

@@ -8,6 +8,7 @@ import { V6Sprite } from "@/components/v6/sprite";
 import { LiveMotion } from "@/components/v6/motion";
 import { DoyseGlass } from "@/components/doyse-glass";
 import { LITE_SCRIPT, RS_GUARD, STYLE_SCRIPT } from "@/lib/head-scripts";
+import { env } from "@/lib/env";
 import "./globals.css";
 import "./v8.css";
 import "./doyse-ios27.css";
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
   title: { default: "DOYSE — huquqdan milliy sertifikatga tayyorgarlik", template: "%s · DOYSE" },
   description:
     "Huquq fanidan milliy sertifikat imtihoniga tayyorgarlik: mavzu bo'yicha mashq, to'liq sinov imtihoni, xatolar ustida ishlash va qonun moddalari bilan izohlar.",
-  metadataBase: new URL("https://aplushuquq.vercel.app"),
+  metadataBase: new URL(env().NEXT_PUBLIC_SITE_URL),
   openGraph: {
     siteName: "DOYSE",
     locale: "uz_UZ",

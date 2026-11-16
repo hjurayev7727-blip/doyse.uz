@@ -3,7 +3,7 @@
 #   sh scripts/deploy-aplus.sh sinov  — aplus-preview.hjurayev7727.workers.dev (cron yo'q, bot/Payme/AI sirlari yo'q; DIQQAT: baza PROD)
 #   sh scripts/deploy-aplus.sh sinovbaza — Worker aplus-sinov: ALOHIDA sinov bazasi (Supabase aplus-sinov), internetga ochiq emas,
 #                                         faqat admin-sinov.doyse.uz paneli Service Binding orqali chaqiradi (docs/ADMIN-SINOV.md)
-#   sh scripts/deploy-aplus.sh prod   — aplus.hjurayev7727.workers.dev; faqat sinovga chiqarilgan A+ kodi
+#   sh scripts/deploy-aplus.sh prod   — huquq.doyse.uz (16.11; eski aplus.hjurayev7727.workers.dev GET → 301, /api/* ishlaydi); faqat sinovga chiqarilgan A+ kodi
 #   QURUQ=1 qo'shilsa — tekshiruvlar, build va `wrangler deploy --dry-run` yuradi, hech narsa chiqarilmaydi.
 # Qoidalar deploy-doyse.sh bilan bir xil: faqat main, toza papka, test darvozasi, oxirgi A+ prodni o'z ichiga olgan commit.
 # Sirlar faqat Cloudflare'da: build'ga faqat NEXT_PUBLIC_* (ochiq) qiymatlar beriladi; bundle'ga sir kirsa — to'xtaydi.
@@ -16,7 +16,7 @@ export PATH="$HOME/.local/node/bin:$ROOT/node_modules/.bin:$PATH"
 SUB="hjurayev7727.workers.dev"
 if [ "$M" = sinovbaza ]; then SITE="https://admin-sinov.doyse.uz"; ENV=sinov; KERAK="SUPABASE_SECRET_KEY"
 elif [ "$M" = sinov ]; then SITE="https://aplus-preview.$SUB"; ENV=preview; KERAK="DATABASE_URL SUPABASE_SECRET_KEY"
-else SITE="https://aplus.$SUB"; ENV=""; KERAK="DATABASE_URL SUPABASE_SECRET_KEY TELEGRAM_BOT_TOKEN TELEGRAM_WEBHOOK_SECRET CRON_SECRET PAYME_MERCHANT_ID PAYME_FORWARD_SECRET DOYSE_SSO_SECRET ANTHROPIC_API_KEY YAGONA_ID"; fi
+else SITE="https://huquq.doyse.uz"; ENV=""; KERAK="DATABASE_URL SUPABASE_SECRET_KEY TELEGRAM_BOT_TOKEN TELEGRAM_WEBHOOK_SECRET CRON_SECRET PAYME_MERCHANT_ID PAYME_FORWARD_SECRET DOYSE_SSO_SECRET ANTHROPIC_API_KEY YAGONA_ID"; fi
 ask() { printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; read -r a; [ "$(printf '%s' "$a" | tr -cd '[:alpha:]' | tr '[:upper:]' '[:lower:]')" = "ha" ] || { echo "To'xtatildi."; exit 1; }; }
 toza() { [ -z "$(git status --porcelain)" ] || { echo "❌ $1:"; git status --short; exit 1; }; }
 # A+ kodiga ta'sir qiladigan yo'llar: sinovdagi va hozirgi commit shu yo'llarda bir xil bo'lsa — DOYSE commitlari sinovni bekor qilmaydi
@@ -29,6 +29,8 @@ if git rev-parse -q --verify refs/tags/aplus-prod > /dev/null; then
   git merge-base --is-ancestor aplus-prod HEAD || { echo "❌ HEAD oxirgi A+ prod ($(git rev-parse --short aplus-prod)) ni o'z ichiga olmaydi — eski nusxa."; exit 1; }
 fi
 if [ "$M" = prod ]; then
+  # bot tugmalari va eski hostdan 301 shu domenga qaraydi — domen hali ochilmasa A+ sayti butunlay yopilib qoladi (docs/APLUS-DEPLOY.md «Domen»)
+  curl -sS -o /dev/null --max-time 15 "$SITE/" || { echo "❌ $SITE ochilmayapti — avval Cloudflare'da huquq.doyse.uz ni aplus workeriga ulang."; exit 1; }
   git rev-parse -q --verify refs/tags/aplus-sinov > /dev/null || { echo "❌ A+ hali sinovga chiqarilmagan. Avval: sh scripts/deploy-aplus.sh sinov"; exit 1; }
   # shellcheck disable=SC2086
   git diff --quiet aplus-sinov HEAD -- $KOD || { echo "❌ Sinovdan keyin A+ kodi o'zgargan ($(git rev-parse --short aplus-sinov) → HEAD). Avval: sh scripts/deploy-aplus.sh sinov"; exit 1; }

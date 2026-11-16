@@ -2,11 +2,12 @@
 // .open-next/worker.js build vaqtida yaratiladi — fayl tsconfig'dan chiqarilgan, wrangler bundle qiladi
 import handler from "./.open-next/worker.js";
 import { CRONS } from "./cf-crons";
+import { oldHostRedirect } from "./cf-redirect";
 
 type Env = { CRON_SECRET?: string; NEXT_PUBLIC_SITE_URL?: string };
 
 const worker = {
-  fetch: handler.fetch,
+  fetch: ((req, env, ctx) => oldHostRedirect(req) ?? handler.fetch(req, env, ctx)) as typeof handler.fetch,
   async scheduled(event: { cron: string }, env: Env, ctx: { waitUntil(p: Promise<unknown>): void }) {
     const path = CRONS[event.cron];
     if (!path) throw new Error(`cron uchun yo'l yo'q: ${event.cron}`);
