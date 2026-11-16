@@ -6,6 +6,7 @@ import { Store } from '../src/store.mjs';
 import { sha } from '../src/util.mjs';
 import { PUBLIC_HUB } from '../src/center.mjs';
 import { friendId } from '../src/mini6.mjs';
+import { quietTK } from '../src/xabarcap.mjs';   // 22:00–08:00 (Toshkent) chaqiruv yuborilmaydi — test soatga bog'liq bo'lmasin
 
 const D = new DatabaseSync(':memory:');
 D.exec(readFileSync(new URL('../schema.sql', import.meta.url), 'utf8'));
@@ -43,9 +44,9 @@ D.prepare("INSERT INTO duel (id, a, an, b, bn, qids, st, ts) VALUES ('Dold0001',
 let r = await call('duel.new', { stok: A.stok, to: await friendId(C.pk) });
 ok(r.err === 'friend', 'do‘st bo‘lmaganga — friend', r);
 r = await call('duel.new', { stok: A.stok, to: await friendId(B.pk) });
-ok(r.ok && r.to === 1 && r.sent === 1 && /startapp=duel_D/.test(r.link), 'do‘stga chaqiruv', r);
+ok(r.ok && r.to === 1 && r.sent === (quietTK() ? 0 : 1) && /startapp=duel_D/.test(r.link), 'do‘stga chaqiruv', r);
 const m = SENT.find(x => x.p.chat_id === B.tg);
-ok(m && m.p.reply_markup.inline_keyboard[0][0].url === r.link && /duelga chaqirdi/.test(m.p.text), 'do‘stga bot xabari (startapp tugma)', m);
+if (quietTK()) ok(!m, 'jim soatda do‘stga xabar yuborilmaydi', m); else ok(m && m.p.reply_markup.inline_keyboard[0][0].url === r.link && /duelga chaqirdi/.test(m.p.text), 'do‘stga bot xabari (startapp tugma)', m);
 ok(D.prepare("SELECT n FROM cap WHERE tg = ? AND day LIKE 'x:%'").get(B.tg)?.n === 1 || (() => { const h = new Date(T + 5 * 3600e3).getUTCHours(); return h < 8 || h >= 22; })(), 'xabar umumiy me‘yordan o‘tdi (capTakeTg)');
 ok((await call('duel.join', { stok: C.stok, id: r.id })).err === 'busy', 'begona chaqiruvga qo‘shila olmaydi');
 ok((await call('duel.join', { stok: B.stok, id: r.id })).ok === 1, 'atalgan do‘st qo‘shiladi');
