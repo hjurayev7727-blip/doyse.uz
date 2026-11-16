@@ -43,14 +43,15 @@ up() { for i in $(seq 1 60); do curl -s -o /dev/null "$1" && return 0; sleep 1; 
 port() { { lsof -ti tcp:$GP -sTCP:LISTEN; lsof -ti tcp:$GI -sTCP:LISTEN; } 2>/dev/null | sort -u; }   # GI — inspektor porti: u band bo'lsa ham worker ko'tarilmaydi
 for GP in ${GATE_PORT:-8847 8857 8867 8877}; do GI=$((GP + 442)); MP=$((GP - 18)); [ -z "$(port)" ] && break; done
 [ -z "$(port)" ] || { echo "❌ $GP yoki $GI-port band (pid $(port | tr '\n' ' ')) — boshqa darvozalar tugashini kuting"; exit 1; }
+GD=.wrangler/gate-$GP; rm -rf "$GD"   # 16.11: har yurish toza bazadan — aks holda bir soat ichidagi 2-yurishda wres: cheklovi (200/soat) to'lib, 21-qaror testi yiqiladi
 M=""; curl -s -o /dev/null http://127.0.0.1:$MP/ || { PORT=$MP node test/aplus_mock.mjs > test/_gate_mock.log 2>&1 & M=$!; }
-wrangler dev --local --test-scheduled --persist-to .wrangler/gate --var MUTE:1 --var TG_SECRET:loctest --var APLUS_URL:http://127.0.0.1:$MP --var APLUS_SSO_SECRET:lokal-sinov-kaliti-0123456789abcdef0123 --var AI_ON:1 --var AI_MOCK:1 --var BOT_TOKEN:123456:lokal-sinov --var BOT_USERNAME:doyse_uz_bot --var TG_API:http://127.0.0.1:9 --var ADM_DEV:1 --var DEV_ROLES:1 --var SAYT_ADMINS:9103,3 --var APP_URL:http://localhost:8828 --port $GP --inspector-port $GI > test/_gate_worker.log 2>&1 &
+wrangler dev --local --test-scheduled --persist-to "$GD" --var MUTE:1 --var TG_SECRET:loctest --var APLUS_URL:http://127.0.0.1:$MP --var APLUS_SSO_SECRET:lokal-sinov-kaliti-0123456789abcdef0123 --var AI_ON:1 --var AI_MOCK:1 --var BOT_TOKEN:123456:lokal-sinov --var BOT_USERNAME:doyse_uz_bot --var TG_API:http://127.0.0.1:9 --var ADM_DEV:1 --var DEV_ROLES:1 --var SAYT_ADMINS:9103,3 --var APP_URL:http://localhost:8828 --port $GP --inspector-port $GI > test/_gate_worker.log 2>&1 &
 W=$!
 # kill $W faqat o'ramni o'ldiradi: wrangler'ning asl node jarayoni yetim qolib, workerd'ni qayta-qayta ko'taradi — nomi bo'yicha ham to'xtatamiz
-stop() { kill $W $M 2>/dev/null; pkill -f "persist-to .wrangler/gate.*--port $GP " 2>/dev/null; sleep 1; kill -9 $(port) 2>/dev/null; }   # $(port): wrangler o'lganda workerd bolasi yetim qolib, portni ushlab turardi
+stop() { kill $W $M 2>/dev/null; pkill -f "persist-to $GD.*--port $GP " 2>/dev/null; sleep 1; kill -9 $(port) 2>/dev/null; }   # $(port): wrangler o'lganda workerd bolasi yetim qolib, portni ushlab turardi
 if up http://127.0.0.1:$GP/; then
   curl -s -o /dev/null -X POST -d '{"a":"init"}' http://127.0.0.1:$GP/api   # D1 fayli yaratilsin
-  DB=$(ls .wrangler/gate/v3/d1/miniflare-D1DatabaseObject/*.sqlite 2>/dev/null | grep -v metadata | head -1)
+  DB=$(ls "$GD"/v3/d1/miniflare-D1DatabaseObject/*.sqlite 2>/dev/null | grep -v metadata | head -1)
   if [ -z "$DB" ]; then bad=1; echo "== sayt e2e: YIQILDI (lokal baza topilmadi)"; else
     if ! sqlite3 "$DB" "select 1 from kv limit 1" > /dev/null 2>&1; then
       sqlite3 "$DB" < schema.sql
