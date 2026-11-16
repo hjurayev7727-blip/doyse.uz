@@ -520,7 +520,7 @@ async function handleCallback(q: NonNullable<Update["callback_query"]>, d: BotDe
 const GROUP_REPLIES: Record<string, { text: string; button: string; param: string }> = {
   "/dars": { text: "📚 Bugungi dars, o‘qish materiallari va vazifalar — bitta tugmada:", button: "📚 Darsni ochish", param: "dars" },
   "/natija": { text: "📊 Natijalaringiz, seriya va xatolar tahlili:", button: "📊 Natijalarim", param: "natijalar" },
-  "/yordam": { text: "🙋 Savolingiz bo‘lsa, A’lobekka yozing — tez javob beramiz:", button: "🙋 Yordam", param: "yordam" },
+  "/yordam": { text: "🙋 Savolingiz bo‘lsa, Doysechaga yozing — tez javob beramiz:", button: "🙋 Yordam", param: "yordam" },
 };
 
 async function groupCommand(gm: NonNullable<Update["message"]>, d: BotDeps): Promise<boolean> {
