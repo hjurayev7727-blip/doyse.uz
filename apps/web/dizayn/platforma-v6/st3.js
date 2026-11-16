@@ -43,7 +43,7 @@ function promo3(){return `<a class="pm3" href="#/aplus"><b>A+</b><span>Milliy se
 function hero3(){const N=STATS.n||{};
  return `<section class="hr3"><div class="hx3"><span class="k3 rv2">Huquqiy ta’lim platformasi</span><h1 class="rv2">Huquqni o‘rganishning <em>bitta joyi</em></h1>`+
   `<p class="ld3 rv2">Abituriyentga — milliy sertifikat, talabaga — fanlar va mashqlar, ustozga — dars vositalari, ekspertga — yangi huquq sohalari. Har javob kodeks moddasi bilan.</p>`+
-  `<div class="ct3 rv2">${bt3('#/daraja','Bepul boshlash')}${bt3('#/kazus','Kazusni ko‘rish','g')}</div>`+
+  `<div class="ct3 rv2">${bt3('#/','Bepul boshlash','p',' data-login')}${bt3('#/kazus','Kazusni ko‘rish','g')}</div>`+
   `<p class="sp3 rv2">${N.talaba?`<b>${fmt2(N.talaba)}+</b> talaba`:'<b>Telegram va saytda</b> bitta profil'} · <b>${OPENF.length}</b> ochiq fan · seminar va duel</p></div>`+
   `<div class="hm3 rv2"><div class="vf3"><video autoplay muted loop playsinline preload="metadata" poster="/sayt/seminar.webp" aria-hidden="true"><source src="${VID2}" type="video/mp4"></video><span class="lv3">● Jonli seminar</span></div>`+
   `<span class="dy3" aria-hidden="true">${XD('salom',150,null,1)}</span></div></section>`}
@@ -67,7 +67,7 @@ const PREMY3=()=>STATS.p?.y?`yoki ${fmt2(STATS.p.y)} so‘m/yil${SAVE3()>0?` —
 // VIP narxi qo'lda yozilmaydi: ustoz sahifasi (web.ust.me vipn) yoki ochiq statistika (STATS.p.v); bo'lmasa 0 — narx va tugma ko'rsatilmaydi
 const VIPN3=()=>US7?.vipn?.narx||STATS.p?.v||0;
 let price3=()=>'';   // narxlar bo'limi — st10.js (3 daraja)
-function cta3(){return `<section class="sc3"><div class="cb3 rv2"><div><h2>Bugungi kazus tayyor</h2><p>5 daqiqa: bir holat, bitta qaror, bitta modda. Ro‘yxat Telegram bilan 1 bosishda.</p></div>${bt3('#/daraja','Bepul boshlash')}<span class="cd3" aria-hidden="true">${XD('golib',120,null,1)}</span></div></section>`}
+function cta3(){return `<section class="sc3"><div class="cb3 rv2"><div><h2>Bugungi kazus tayyor</h2><p>5 daqiqa: bir holat, bitta qaror, bitta modda. Ro‘yxat Telegram bilan 1 bosishda.</p></div>${bt3('#/','Bepul boshlash','p',' data-login')}<span class="cd3" aria-hidden="true">${XD('golib',120,null,1)}</span></div></section>`}
 
 const _home3=V.home;
 V.home=a=>{if(!guest)return _home3(a);if(!TP.length)return _home3(a);

@@ -51,7 +51,7 @@ const heroIn11=()=>{const t=TP.filter(x=>OPENF.indexOf(x.fan)>=0).find(x=>{const
  return `<section class="hr3 hi11"><div class="hx3"><span class="k3 rv2">Xush kelibsiz${ME.name?`, ${esc(ME.name.split(' ')[0])}`:''}</span><h1 class="rv2">${t?`Davom etamiz: ${esc(t.title)}`:'Bugundan boshlaymiz'}</h1>`+
   `${ap?.[0]?`<p class="ld3 rv2">Bugungi vazifa: ${esc(ap[0].title)} — ${esc(ap[1])}</p>`:''}<div class="ct3 rv2">${bt3(t?`#/talaba/dosye/t${t.k}`:'#/fanlar',t?'Davom etish':'Fanni tanlash')}${bt3('#/daraja','Bugungi vazifa','g')}</div></div></section>`};
 hero3=()=>guest||!SES?`<section class="hr3 hb11"><video class="bv11" muted loop playsinline preload="none" poster="/sayt/hero11.webp?v=${IMH}" aria-hidden="true"${lite11()?'':` data-src="/sayt/hero11${innerWidth<700?'-m':''}.mp4?v=${IMH}"`}></video>`+
- `<div class="hx3"><h1 class="rv2 hd4"><em>${heroT11()}</em></h1><div class="ct3 rv2">${bt3('#/daraja','Bepul boshlash')}</div></div></section>${nums11h()}`:heroIn11();
+ `<div class="hx3"><h1 class="rv2 hd4"><em>${heroT11()}</em></h1><div class="ct3 rv2">${bt3('#/','Bepul boshlash','p',' data-login')}</div></div></section>${nums11h()}`:heroIn11();
 // video sahifa to'liq yuklangach va brauzer bo'shaganda ulanadi — birinchi bo'yoq va poster kutmaydi
 function heroVid11(){const v=document.querySelector('.bv11[data-src]');if(!v)return;const go=()=>{if(!v.isConnected||!v.dataset.src)return;v.src=v.dataset.src;delete v.dataset.src;v.play().catch(()=>{})};
  const idle=()=>(window.requestIdleCallback||setTimeout)(go,{timeout:2500});document.readyState==='complete'?idle():addEventListener('load',idle,{once:true})}

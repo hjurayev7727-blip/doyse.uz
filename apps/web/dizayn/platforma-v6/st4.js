@@ -79,7 +79,7 @@ promo3=()=>`<a class="pm3" href="#/abituriyent"><b>A+</b><span>Milliy sertifikat
 hero3=()=>{const N=STATS.n||{};
  return `<section class="hr3"><div class="hx3"><span class="k3 rv2">Huquqiy ta’lim platformasi</span><h1 class="rv2 hd4"><b>DOYSE</b><em>huquqni haqiqiy ishlarda o‘rgatadi</em></h1>`+
   `<p class="ld3 rv2">Abituriyent sertifikatga, talaba seminarga, ustoz darsga, yurist yangi sohaga shu yerda tayyorlanadi. Har savol tagida kodeks moddasi.</p>`+
-  `<div class="ct3 rv2">${bt3('#/daraja','Bepul boshlash')}${bt3('#/kazus/zm','Namuna kazus','g')}</div>`+
+  `<div class="ct3 rv2">${bt3('#/','Bepul boshlash','p',' data-login')}${bt3('#/kazus/zm','Namuna kazus','g')}</div>`+
   `<p class="sp3 rv2">${N.talaba?`<b>${fmt2(N.talaba)}</b> talaba · `:''}${OPENF.length?`<b>${OPENF.length}</b> ochiq fan · `:''}Telegram va saytda 1 profil</p></div>`+
   `<div class="hm3 rv2"><div class="vf3"><video autoplay muted loop playsinline preload="metadata" poster="/sayt/seminar.webp" aria-hidden="true"><source src="${VID2}" type="video/mp4"></video><span class="lv3">● Jonli seminar</span></div>`+
   `<span class="dy3" aria-hidden="true">${XD('salom',150,null,1)}</span></div></section>`};
