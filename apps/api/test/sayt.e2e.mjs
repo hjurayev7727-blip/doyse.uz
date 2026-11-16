@@ -462,7 +462,8 @@ ok((await A({ a: 'web.ug.ai', token: ST, type: 'quiz', src: 'bank', topic: 'yoq-
   ok((await A({ a: 'web.cls.join', token: SL, kod: 'e2ek40', name: 'Laqab' })).err === 'name', 'bitta so‘z — rad');
   const j1 = await A({ a: 'web.cls.join', token: SL, kod: 'e2ek40', name: 'laqabov aziz' }); ok(j1.ok && j1.id === 'e2ecls40', 'to‘liq ism bilan qo‘shildi', j1);
   const SO = await login(9108, 'Ochiq'), mb = await A({ a: 'web.cls.members', token: SO, id: 'e2ecls40' });
-  ok(mb.list?.some(x => x.tg === 9140 && x.name === 'Laqabov Aziz'), 'ustoz jurnalida tasdiqlangan ism', mb.list);
+  // 16.11 audit: ustozga talabaning Telegram ID si emas, sinf ichidagi tartib raqami (n) qaytadi
+  ok(mb.list?.some(x => x.n > 0 && !('tg' in x) && x.name === 'Laqabov Aziz'), 'ustoz jurnalida tasdiqlangan ism (tg siz, n bilan)', mb.list);
   const f = await A({ a: 'web.fans', token: SL }); ok(f.fio === 1 && f.name === 'Laqabov Aziz', 'Profil: ism yangilandi, bir martalik tuzatish ishlatilgan', f);
   ok((await A({ a: 'me.rename', init: 'ws:' + SL, name: 'Boshqa Ism' })).err === 'once', 'sayt Profili: ikkinchi o‘zgartirish — yo‘q');
   // 19-qaror: bitta hamyon — ikki fan profilining eski coinlari (50 + 70) bir marta qo'shiladi, ikkala fandan bir xil
