@@ -86,7 +86,7 @@ function resSave(id,fan,n,ok){if(!SES||!n)return Promise.resolve(0);return api({
 /* ---------- ishga tushirish ---------- */
 function boot(fresh){SES=SES||sget('dy_web');
  var base=Promise.all([fetch('/api?action=oyinlar&k=3').then(function(r){return r.json()}),fetch('/api?action=stats&k=3').then(function(r){return r.json()})]).then(function(x){var open=(x[1].fans||[]).filter(function(f){return f.st=='open'}).map(function(f){return f.id});STATS.n=x[1].n||{};STATS.fans=x[1].fans||[];STATS.fans.forEach(function(f){if(!FANS[f.id])FANS[f.id]=[f.n,(f.c&&f.c[0])||'#888']});STATS.p=x[1].p||null;rebuild(x[0].list||[],open)});
- var me=!SES?Promise.resolve():api({a:'web.fans',token:SES}).then(function(f){if(f.err){if(f.err==='auth'){SES=null;sset('dy_web',null)}else guest=true;return}guest=false;ME.name=f.name||ME.name;ME.staff=f.staff?1:0;ME.noreg=f.noreg?1:0;ME.my=f.my||[];ME.premium=f.prem?1:0;ME.vip=f.vip?1:0;ME.ob=f.ob||null;ME.fio=f.fio?1:0;if(f.noreg||!f.my.length){MEOK=false;return}
+ var me=!SES?Promise.resolve():api({a:'web.fans',token:SES}).then(function(f){if(f.err){if(f.err==='auth'){SES=null;sset('dy_web',null)}else{guest=true;if((BOOTR=(BOOTR||0)+1)<4)setTimeout(function(){boot(false)},3000*BOOTR)}return}BOOTR=0;guest=false;ME.name=f.name||ME.name;ME.staff=f.staff?1:0;ME.noreg=f.noreg?1:0;ME.my=f.my||[];ME.premium=f.prem?1:0;ME.vip=f.vip?1:0;ME.ob=f.ob||null;ME.fio=f.fio?1:0;if(f.noreg||!f.my.length){MEOK=false;return}
   var fan=(f.my.filter(function(m){return m.fan==f.last})[0]||f.my[0]).fan;return api({a:'web.use',token:SES,fan:fan}).then(function(u){if(!u.stok)return;STOK=u.stok;return Promise.all([api({a:'v33.home',stok:STOK}),api({a:'me.stats',stok:STOK}),api({a:'web.me',token:SES})]).then(function(r){var h=r[0],m=r[1],w=r[2];
    if(h.ok){ME.xp=h.xp||0;ME.coin=h.coins||0;ME.streak=(h.streak&&(h.streak.cur??h.streak.streak))||0;ME.games=(h.stats&&h.stats.total)||0;ME.acc=(h.stats&&h.stats.acc)||0;MEOK=true}if(m.ok)ME.place=m.place||0;if(w.ok){(w.res||[]).forEach(function(x){if(!MYRES[x.id])MYRES[x.id]={n:x.n,ok:x.ok}});Object.keys(w.best||{}).forEach(function(id){if(!MYRES[id])MYRES[id]={n:w.best[id][0],ok:w.best[id][1]}})}})})});
  if(!SES)guest=true;
@@ -95,5 +95,10 @@ function boot(fresh){SES=SES||sget('dy_web');
  Promise.all([base,me]).then(function(){if(!(home0()&&document.getElementById('w17')))rerender();if(fresh)toast('Xush kelibsiz, '+(ME.name||'').split(' ')[0]+'!')}).catch(function(){rerender()})}
 guest=true;ME.name='';ME.xp=0;ME.coin=0;ME.streak=0;ME.games=0;ME.acc=0;ME.place=0;
 boot(false);
+// 18.11 (egasi: «har yangilanishda qayta kirishni so'rayapti»): kalit faqat sahifa ochilganda o'qilardi — boshqa oynada kirilsa yoki
+// lahzalik xatoda sahifa «Kirish» holatida qolardi. Endi: boshqa oynadagi kirish/chiqish va sahifaga qaytishda kalit qayta tekshiriladi.
+var BOOTR=0;
+addEventListener('storage',function(e){if(e.key!=='dy_web')return;SES=e.newValue||null;if(!SES){guest=true;MEOK=false;rerender()}else boot(false)});
+document.addEventListener('visibilitychange',function(){if(document.visibilityState!=='visible')return;var t=sget('dy_web')||null;if(t&&(t!==SES||guest)){SES=t;boot(false)}});
 
 function top2(){$('tbr').innerHTML=(guest?'<button class="pill" style="min-height:38px;padding:0 16px;font-size:14px" data-login>Kirish</button>':(MEOK?'<span class="chp">🔥 '+ME.streak+'</span><span class="chp hide" id="coinTo">'+ic('coin').replace('<svg','<svg width="16" height="16"')+fmt(ME.coin)+'</span>':'')+'<a href="#/profil">'+av(ME.name||'D')+'</a>')}
