@@ -151,9 +151,9 @@ async function onPrivate(S, env, m) {
     const pay = (text.split(/\s+/)[1] || '').slice(0, 64);
     hubLater(S, tg, u.name || [m.from.first_name, m.from.last_name].filter(Boolean).join(' '), pay);   // yagona ID (fon)
     if (pay.startsWith('wl_')) {   // sayt platformasi (08.11); 09.11: brauzerdagi raqamni tanlash (fishingga qarshi)
-      const code = pay.slice(3, 15).replace(/[^a-z0-9]/g, ''), nums = await webLoginNums(S, code);
+      const code = pay.slice(3, 15).replace(/[^a-z0-9]/g, ''), wn = await webLoginNums(S, code), nums = wn?.nums;
       if (!nums) return say(env, chat, '⌛ Bu kirish havolasi eskirgan. Saytda «Kirish» ni qaytadan bosing.');
-      return say(env, chat, '🌐 <b>doyse.uz saytiga kirish</b>\n\nSaytda o‘zingiz «Telegram bilan kirish» ni bosgan bo‘lsangiz — <b>brauzerda ko‘rinib turgan raqamni</b> tanlang.\n\n⚠️ Havolani boshqa birov yuborgan bo‘lsa, hech narsani bosmang: u hisobingizga kirmoqchi.', { inline_keyboard: [nums.map(n => ({ text: String(n), callback_data: 'wl:' + code + ':' + n }))] });
+      return say(env, chat, '🌐 <b>' + (wn.o || 'https://doyse.uz').replace(/^https?:\/\//, '').replace(/\/.*$/, '').replace(/[^a-z0-9.-]/gi, '') + ' saytiga kirish</b>\n🕒 So‘rov: ' + new Date(wn.t + 5 * 3600e3).toISOString().slice(11, 16) + ' (Toshkent)\n\nSaytda o‘zingiz hozir «Telegram bilan kirish» ni bosgan bo‘lsangiz — <b>brauzerda ko‘rinib turgan raqamni</b> tanlang.\n\n⚠️ Siz boshlamagan bo‘lsangiz yoki havolani boshqa birov yuborgan bo‘lsa, hech narsani bosmang: u hisobingizga kirmoqchi.', { inline_keyboard: [nums.slice(0, 3), nums.slice(3)].map(row => row.map(n => ({ text: String(n), callback_data: 'wl:' + code + ':' + n }))) });
     }
     if (pay.startsWith('t_')) return teacherLink(S, env, u, chat, pay.slice(2));
     if (pay === 'ustoz') return tchRequest(S, env, u, chat, m.from);   // v23: ustoz kodsiz — admin tasdiqlaydi

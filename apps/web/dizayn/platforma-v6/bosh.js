@@ -129,9 +129,10 @@ var _pf9=V.profil;V.profil=function(a){if(guest||MEOK)return _pf9(a);
 var _rt9=route;route=function(){document.documentElement.dataset.r=(location.hash.replace(/^#\/?/,'').split('/')[0]||'home');return _rt9.apply(this,arguments)};
 /* 09.11 (218): kirishni boshqa tabda/qayta yuklangan sahifada ham yakunlash. iPhone «Telegramda ochish» ni yangi tabda ochadi —
    qaytganda sahifa yangidan yuklanadi va kod yo'qolardi. Kod localStorage da (10 daqiqa) yoki botdagi «Saytga qaytish» havolasida (?wl=). */
-(function(){var m=location.search.match(/[?&]wl=([a-z0-9]{6,12})/),v=sget('dy_wl')||'',code=m?m[1]:v.split('|')[0],t0=m?Date.now():+(v.split('|')[1]||0);
+(function(){var m=location.search.match(/[?&]wl=([a-z0-9]{6,12})/),v=sget('dy_wl')||'',code=v.split('|')[0],t0=+(v.split('|')[1]||0),k=v.split('|')[2]||'';
  if(m)history.replaceState(null,'',location.pathname+location.hash);
- if(!code||sget('dy_web')||Date.now()-t0>10*60e3){if(!m)sset('dy_wl',null);return}
+ if(m&&m[1]!==code)return;   // 17.11 xavfsizlik: begona havola (boshqa brauzer boshlagan kod) bilan kirilmaydi — sir k faqat boshlagan brauzerda
+ if(!code||sget('dy_web')||Date.now()-t0>10*60e3){sset('dy_wl',null);return}
  var busy=0,iv=setInterval(go,2000);function go(){if(busy||SES)return;if(Date.now()-t0>10*60e3){clearInterval(iv);sset('dy_wl',null);return}busy=1;
-  api({a:'web.login.poll',code:code}).then(function(x){busy=0;if(x.token){clearInterval(iv);sset('dy_wl',null);SES=x.token;sset('dy_web',x.token);closeAll();boot(true)}else if(x.err&&x.err!=='slow'){clearInterval(iv);sset('dy_wl',null)}})}
+  api({a:'web.login.poll',code:code,k:k}).then(function(x){busy=0;if(x.token){clearInterval(iv);sset('dy_wl',null);SES=x.token;sset('dy_web',x.token);closeAll();boot(true)}else if(x.err&&x.err!=='slow'){clearInterval(iv);sset('dy_wl',null)}})}
  go();['visibilitychange','focus','pageshow'].forEach(function(ev){(ev=='visibilitychange'?document:window).addEventListener(ev,function(){if(document.visibilityState!='hidden')go()})})})();

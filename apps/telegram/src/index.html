@@ -1555,13 +1555,13 @@ async function webLogin(r){
  const st=$('wlSt'),bt=$('wlBtn');clearInterval(WL_T);
  if(!r){st.textContent='Ulanmoqda…';let x;try{x=await api({a:'web.login.start'},10000,0,true)}catch(e){}
   if(!x||!x.ok){st.textContent=x&&x.err==='slow'?'Juda ko‘p urinish — birozdan keyin qayta bosing.':'Ulanib bo‘lmadi — qayta bosing.';return}
-  r={code:x.code,num:x.num,bot:x.bot,t:Date.now()};sv('wlm',r)}
+  r={code:x.code,k:x.k,num:x.num,bot:x.bot,t:Date.now()};sv('wlm',r)}
  bt.textContent='Telegramni ochish ▸';bt.onclick=null;bt.target='_blank';bt.rel='noopener';bt.href='https://t.me/'+r.bot+'?start=wl_'+r.code;
  st.innerHTML='Botda shu raqamni tanlang: <b style="font-size:22px">'+Number(r.num)+'</b><br>Tasdiqlagach shu sahifaga qayting — ilova o‘zi ochiladi.';
  const end=m=>{clearInterval(WL_T);sv('wlm',null);bt.textContent='Telegram orqali kirish ▸';bt.removeAttribute('target');bt.href='#';bt.onclick=e=>{e.preventDefault();webLogin()};st.textContent=m};
  let busy=0;
  const pk=async()=>{if(busy)return;if(Date.now()-r.t>5*60e3)return end('Vaqt tugadi — qayta bosing.');
-  busy=1;let x;try{x=await api({a:'web.login.poll',code:r.code},8000,0,true)}catch(e){}busy=0;
+  busy=1;let x;try{x=await api({a:'web.login.poll',code:r.code,k:r.k},8000,0,true)}catch(e){}busy=0;
   if(x&&x.token){clearInterval(WL_T);sv('wlm',null);webTok(x.token);location.reload()}
   else if(x&&x.err&&x.err!=='slow')end('Kirish bekor qilindi yoki eskirdi — qayta bosing.')};   // 15.11: «slow» — bekor emas, kutish davom etadi
  WL_T=setInterval(pk,2000);pk()}

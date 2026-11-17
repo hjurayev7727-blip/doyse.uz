@@ -24,7 +24,7 @@ async function login(tg, first) {   // haqiqiy oqim: sayt kodi + raqam → bot w
   const w = await fetch(W + '/api/tg', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Telegram-Bot-Api-Secret-Token': 'loctest' },
     body: JSON.stringify({ update_id: Date.now(), callback_query: { id: 'q' + tg, from: { id: tg, first_name: first, is_bot: false }, data: 'wl:' + s.code + ':' + s.num, message: { message_id: 1, chat: { id: tg, type: 'private' } } } }) });
   ok(w.status === 200, 'webhook ' + tg, w.status);
-  for (let i = 0; i < 10; i++) { const p = await A({ a: 'web.login.poll', code: s.code }); if (p.token) return p.token; await sleep(300); }
+  for (let i = 0; i < 10; i++) { const p = await A({ a: 'web.login.poll', code: s.code, k: s.k }); if (p.token) return p.token; await sleep(300); }
   ok(false, 'login.poll ' + tg); return null;
 }
 const enc = new TextEncoder();
@@ -46,8 +46,13 @@ ok((await G('action=oyin&id=yoq-xx-quiz')).err, 'GET oyin noto‘g‘ri id');
 const S1 = await login(9101, 'Talaba'), S2 = await login(9104, 'Ikkinchi'), ST = await login(9102, 'Creator'), SA = await login(9103, 'Admin');
 ok(S1 && S2 && ST && SA, 'to‘rt sessiya');
 { const s = await A({ a: 'web.login.start' }); await cb(9104, 'Fishing', 'wl:' + s.code + ':' + (s.num === 99 ? 98 : s.num + 1)); await sleep(300);
-  ok((await A({ a: 'web.login.poll', code: s.code })).wait === 1, 'noto‘g‘ri raqam — sessiya berilmaydi');
-  await cb(9104, 'Fishing', 'wl:' + s.code + ':' + s.num); await sleep(300); ok(!(await A({ a: 'web.login.poll', code: s.code })).token, 'bekor qilingan so‘rov qayta tasdiqlanmaydi'); }
+  ok((await A({ a: 'web.login.poll', code: s.code, k: s.k })).wait === 1, 'noto‘g‘ri raqam — sessiya berilmaydi');
+  await cb(9104, 'Fishing', 'wl:' + s.code + ':' + s.num); await sleep(300); ok(!(await A({ a: 'web.login.poll', code: s.code, k: s.k })).token, 'bekor qilingan so‘rov qayta tasdiqlanmaydi'); }
+// 17.11 xavfsizlik (login CSRF): tasdiqlangan kodni sir k siz (begona brauzer, ?wl= havolasi) so'rab sessiya olinmaydi
+{ const s = await A({ a: 'web.login.start' }); ok(s.k && s.k.length >= 16, 'login.start sir k beradi', s); await cb(9105, 'Csrf', 'wl:' + s.code + ':' + s.num); await sleep(300);
+  const x = await A({ a: 'web.login.poll', code: s.code }); ok(!x.token && x.err === 'key', 'k siz poll — sessiya yo‘q', x);
+  const y = await A({ a: 'web.login.poll', code: s.code, k: 'x' + s.k.slice(1) }); ok(!y.token, 'noto‘g‘ri k — sessiya yo‘q', y);
+  const z = await A({ a: 'web.login.poll', code: s.code, k: s.k }); ok(z.token, 'to‘g‘ri k — sessiya beriladi', z); }
 ok((await A({ a: 'web.me', token: S1 })).ok, 'web.me');
 ok((await A({ a: 'web.me', token: 'x'.repeat(32) })).err === 'auth', 'soxta sessiya rad');
 const fans = await A({ a: 'web.fans', token: S1 }); ok(fans.ok && fans.my?.some(m => m.fan === 'jh'), 'web.fans', fans);
