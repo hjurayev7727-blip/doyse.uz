@@ -90,7 +90,9 @@ function boot(fresh){SES=SES||sget('dy_web');
   var fan=(f.my.filter(function(m){return m.fan==f.last})[0]||f.my[0]).fan;return api({a:'web.use',token:SES,fan:fan}).then(function(u){if(!u.stok)return;STOK=u.stok;return Promise.all([api({a:'v33.home',stok:STOK}),api({a:'me.stats',stok:STOK}),api({a:'web.me',token:SES})]).then(function(r){var h=r[0],m=r[1],w=r[2];
    if(h.ok){ME.xp=h.xp||0;ME.coin=h.coins||0;ME.streak=(h.streak&&(h.streak.cur??h.streak.streak))||0;ME.games=(h.stats&&h.stats.total)||0;ME.acc=(h.stats&&h.stats.acc)||0;MEOK=true}if(m.ok)ME.place=m.place||0;if(w.ok){(w.res||[]).forEach(function(x){if(!MYRES[x.id])MYRES[x.id]={n:x.n,ok:x.ok}});Object.keys(w.best||{}).forEach(function(id){if(!MYRES[id])MYRES[id]={n:w.best[id][0],ok:w.best[id][1]}})}})})});
  if(!SES)guest=true;
- Promise.all([base,me]).then(function(){rerender();if(fresh)toast('Xush kelibsiz, '+(ME.name||'').split(' ')[0]+'!')}).catch(function(){rerender()})}
+ var home0=function(){return guest&&!SES&&/^(#\/?)?$/.test(location.hash)};   // 17.11: mehmon Boshi (wow17) ma'lumot kutmaydi — kulrang skelet ~1–5 s turardi
+ if(home0())setTimeout(function(){if(home0())rerender()},0);   // keyingi qatlamlar (wow17 V.home) yuklangach
+ Promise.all([base,me]).then(function(){if(!(home0()&&document.getElementById('w17')))rerender();if(fresh)toast('Xush kelibsiz, '+(ME.name||'').split(' ')[0]+'!')}).catch(function(){rerender()})}
 guest=true;ME.name='';ME.xp=0;ME.coin=0;ME.streak=0;ME.games=0;ME.acc=0;ME.place=0;
 boot(false);
 
