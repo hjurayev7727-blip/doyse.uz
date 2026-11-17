@@ -3,7 +3,8 @@
 (function () {
   var B = { abituriyent: 1, narx: 1, duel: 1, reyting: 1, profil: 1, kazus: 1, musobaqa: 1, nishonlar: 1, dokon: 1, imtihon: 1, 'mashq-aqlli': 1, 'mashq-blits': 1, 'mashq-diag': 1,
     // 17.11 2-to'lqin: egasi «qayta ishlanadigan yoki rasm qo'yadigan sahifa qolmadimi»
-    kashf: 1, sertifikat: 1, vazifa: 1, konspekt: 1, creator: 1, seminar: 1, dars: 1, sinf: 1, xabarlar: 1 };   // taklif, arena, yordam, ustozlar, yarat — qayta chiziladi (egasi: faqat Doysecha, odamlar o'zbek yuzli)
+    kashf: 1, sertifikat: 1, vazifa: 1, konspekt: 1, creator: 1, seminar: 1, dars: 1, sinf: 1, xabarlar: 1,
+    taklif: 1, arena: 1, yordam: 1, ustozlar: 1, yarat: 1 };   // 17.11 kech: ChatGPT'da qayta chizildi — maskot faqat Doysecha, odamlar o'zbek yuzli, rasmiy kiyimda
   var q = function () { return typeof IMH < 'u' ? IMH : '' };
   function put() {
     var vw = document.getElementById('vw'); if (!vw) return;
@@ -24,5 +25,5 @@
   addEventListener('hashchange', soon); boot();
 })();
 window.R17 = { n: { first: 1, q100: 1, q500: 1, day10: 1, streak7: 1, streak30: 1, exam: 1, top3: 1, detective: 1, duel: 1, ref: 1 }, d: { bg: 1, hn: 1, h5: 1, hat: 1, fz: 1, fr_oltin: 1, th_tungi: 1 },
-  k: { zm: 1, ns: 1, kl: 1, dm: 1, ks: 1, sp: 1 },   // it, ik, vd — odamlar o'zbek yuzli qilib qayta chiziladi
+  k: { zm: 1, ns: 1, kl: 1, dm: 1, ks: 1, sp: 1, it: 1, ik: 1, vd: 1 },
   im: function (p) { return 'url(sayt/r17/' + p + '.webp?v=' + (typeof IMH < 'u' ? IMH : '') + ')' } };   // nishon (n-), do'kon (d-), kazus (k-) rasmlari
