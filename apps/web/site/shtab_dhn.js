@@ -11,30 +11,30 @@ async function renderDhn(el){el=el||$('dhn');DV.el=el;if(!DV.gr||!GROUPS.include
   '<div class="glass card dvHero" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">'+
   '<div style="flex:1;min-width:240px"><div style="font-size:12px;letter-spacing:2px;font-weight:800;opacity:.85">DAVLAT VA HUQUQ NAZARIYASI</div><h2 style="margin:4px 0;color:#fff">🏛 DHN</h2>'+
   '<div style="font-size:13.5px;opacity:.9">450 savol · 15 mavzu · 150 kartochka. Talabalar DOYSE ilovasida «🏛 DHN» ni tanlaydi.</div></div>'+
-  '<button class="btn" style="font-weight:900" onclick="dvGoSes()">▶ DHN jonli seminarini ochish</button></div>'+
+  '<button class="btn" style="font-weight:900" data-act="dvGoSes()">▶ DHN jonli seminarini ochish</button></div>'+
   '<div class="glass card"><h3 style="margin-top:0">📚 O‘tilgan mavzular</h3><div class="dim" style="font-size:13px;margin-bottom:8px">Blits, Sinf Blitsi va Diagnostika faqat belgilangan mavzulardan savol beradi. Yangi mavzu o‘tganda belgilang.</div><div id="dvTp" class="dim">Yuklanmoqda…</div></div>'+
   '<div class="glass card"><h3 style="margin-top:0">⚡ Eski Sinf Blitslari (QR o‘yinlari)</h3><div class="dim" style="font-size:12.5px;margin-bottom:6px">Endi sinfda «▶ DHN jonli seminarini ochish» ishlatiladi — natijalar Arxiv, Jurnal va Faollikka o‘zi tushadi.</div><div id="dvCls" class="dim">Yuklanmoqda…</div></div>'+
   '<div class="glass card"><div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center"><h3 style="margin:0;flex:1">📊 Guruh natijalari</h3><div id="dvGr"></div></div><div id="dvRep" class="dim" style="margin-top:10px">Yuklanmoqda…</div></div>';
  dvGrPaint();dvClsLoad();dvRepLoad();dvTpLoad()}
 async function dvTpLoad(){let r;try{r=await adm({a:'dhn.topics.get'})}catch(e){}if(!r||!r.ok)return;DV.tp=r.open;DV.tpAll=r.all;dvTpPaint()}
-function dvTpPaint(){const el=$('dvTp');if(!el)return;el.innerHTML=DV.tpAll.map(x=>'<span class="pill'+(DV.tp.includes(x.t)?' on':'')+'" style="cursor:pointer;margin:0 6px 6px 0;display:inline-block" title="'+esc(x.n)+'" onclick="dvTpTog(\''+x.t+'\')">'+(+x.t.slice(1))+'. '+esc(x.n)+'</span>').join('')}
+function dvTpPaint(){const el=$('dvTp');if(!el)return;el.innerHTML=DV.tpAll.map(x=>'<span class="pill'+(DV.tp.includes(x.t)?' on':'')+'" style="cursor:pointer;margin:0 6px 6px 0;display:inline-block" title="'+esc(x.n)+'" data-act="dvTpTog(\''+x.t+'\')">'+(+x.t.slice(1))+'. '+esc(x.n)+'</span>').join('')}
 async function dvTpTog(t){const i=DV.tp.indexOf(t);if(i>=0){if(DV.tp.length<2)return;DV.tp.splice(i,1)}else DV.tp.push(t);DV.tp.sort();dvTpPaint();try{await adm({a:'dhn.topics.set',ts:DV.tp})}catch(e){}}
-function dvGrPaint(){$('dvGr').innerHTML=GROUPS.map(g=>'<span class="pill'+(g===DV.gr?' on':'')+'" style="padding:6px 12px;font-size:13px;cursor:pointer" onclick="DV.gr=\''+esc(g)+'\';dvGrPaint();dvRepLoad()">'+esc(g)+'</span>').join(' ')}
+function dvGrPaint(){$('dvGr').innerHTML=GROUPS.map(g=>'<span class="pill'+(g===DV.gr?' on':'')+'" style="padding:6px 12px;font-size:13px;cursor:pointer" data-act="dvGrSet(\''+esc(g)+'\')">'+esc(g)+'</span>').join(' ')}
 
 /* --- o'tgan Sinf Blitslari --- */
 async function dvClsLoad(){let r;try{r=await adm({a:'dhn.cls.list'})}catch(e){}const el=$('dvCls');if(!el)return;
- if(!r||!r.ok)return el.innerHTML='Xatolik'+(r&&r.err?' ('+esc(r.err)+')':'')+' <span class="pill" onclick="dvClsLoad()">Qayta</span>';
+ if(!r||!r.ok)return el.innerHTML='Xatolik'+(r&&r.err?' ('+esc(r.err)+')':'')+' <span class="pill" data-act="dvClsLoad()">Qayta</span>';
  if(!r.list.length)return el.innerHTML='Hali Sinf Blitsi o‘tkazilmagan. Yuqoridagi «⚡ Sinf Blitsi — QR ochish» tugmasini bosing.';
  el.innerHTML='<table style="width:100%;border-collapse:collapse;font-size:14px"><tr class="dim" style="text-align:left"><th>Sana</th><th>Kod</th><th>Ustoz</th><th>Qo‘shildi</th><th>O‘yinlar</th><th>O‘rtacha</th><th></th></tr>'+
   r.list.map(x=>{const d=new Date(x.ts);return '<tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px">'+d.toLocaleDateString('ru-RU')+' '+d.toTimeString().slice(0,5)+'</td><td><b>'+esc(x.code)+'</b></td><td>'+esc(x.by)+'</td><td>'+x.j+'</td><td>'+(x.rounds||1)+'</td><td><b>'+(x.avg==null?'—':String(x.avg).replace('.',','))+'</b></td>'+
-   '<td style="text-align:right"><span class="pill" style="cursor:pointer" onclick="dvClsOpen(\''+esc(x.code)+'\')">Natijalar</span></td></tr>'}).join('')+'</table>'}
+   '<td style="text-align:right"><span class="pill" style="cursor:pointer" data-act="dvClsOpen(\''+esc(x.code)+'\')">Natijalar</span></td></tr>'}).join('')+'</table>'}
 async function dvClsOpen(code){let r;try{r=await adm({a:'dhn.cls.res',code,all:1})}catch(e){}if(!r||!r.ok)return alert('Xatolik: '+(r&&r.err));
  const names={};(r.all||[]).forEach(g=>g.st.forEach(x=>{const k=x.nm+'|'+x.gr;names[k]=names[k]||{nm:x.nm,gr:x.gr,g:{}};names[k].g[g.g]=x}));
  const tot=x=>Object.values(x.g).reduce((s,y)=>s+y.s,0),L=Object.values(names).sort((a,b)=>tot(b)-tot(a));DV.cls={code,all:r.all,L};
  const h='<h3 style="margin-top:0">⚡ Sinf Blitsi · '+esc(code)+'</h3><div class="dim" style="margin-bottom:8px">Qo‘shildi: '+r.joined+' · o‘yinlar: '+r.games+(r.open?' · <b style="color:#3ddc97">ochiq</b> — <a href="blits?k='+esc(code)+'" target="_blank">jonli ekran</a>':'')+'</div>'+
   '<div style="overflow:auto"><table style="width:100%;border-collapse:collapse;font-size:14.5px"><tr class="dim" style="text-align:left"><th>#</th><th>Talaba</th><th>Guruh</th>'+r.all.map(g=>'<th>'+g.g+'-o‘yin</th>').join('')+'<th>Jami</th></tr>'+
   L.map((x,i)=>'<tr style="border-top:1px solid var(--line)"><td style="padding:7px 4px">'+(['🥇','🥈','🥉'][i]||i+1)+'</td><td><b>'+esc(x.nm)+'</b></td><td>'+esc(x.gr)+'</td>'+r.all.map(g=>'<td>'+(x.g[g.g]?'<b style="color:'+dvC(x.g[g.g].s*100/g.n)+'">'+x.g[g.g].s+'</b>/'+g.n:'<span class="dim">—</span>')+'</td>').join('')+'<td><b>'+tot(x)+'</b></td></tr>').join('')+'</table></div>'+
-  '<div style="margin-top:12px;display:flex;gap:8px"><button class="btn ghost" onclick="dvCsv(\'cls\')">⬇ Excel (CSV)</button><button class="btn" onclick="dvClose()">Yopish</button></div>';
+  '<div style="margin-top:12px;display:flex;gap:8px"><button class="btn ghost" data-act="dvCsv(\'cls\')">⬇ Excel (CSV)</button><button class="btn" data-act="dvClose()">Yopish</button></div>';
  dvModal(h)}
 function dvModal(h){let m=$('dvM');if(!m){m=document.createElement('div');m.id='dvM';m.style.cssText='position:fixed;inset:0;z-index:90;background:rgba(15,14,13,.6);display:flex;align-items:center;justify-content:center;padding:16px';m.onclick=e=>{if(e.target===m)dvClose()};document.body.appendChild(m)}
  m.innerHTML='<div class="glass card" style="max-width:720px;width:100%;max-height:86vh;overflow:auto;margin:0">'+h+'</div>';m.style.display='flex'}
@@ -42,7 +42,7 @@ function dvClose(){const m=$('dvM');if(m)m.style.display='none'}
 
 /* --- guruh natijalari --- */
 async function dvRepLoad(){const el=$('dvRep');if(el)el.innerHTML='<span class="dim">Yuklanmoqda…</span>';let r;try{r=await adm({a:'dhn.report',gr:DV.gr},false,30000)}catch(e){}
- if(!r||!r.ok){if(el)el.innerHTML='Xatolik'+(r&&r.err?' ('+esc(r.err)+')':'')+' <span class="pill" onclick="dvRepLoad()">Qayta</span>';return}DV.data=r;dvRepPaint()}
+ if(!r||!r.ok){if(el)el.innerHTML='Xatolik'+(r&&r.err?' ('+esc(r.err)+')':'')+' <span class="pill" data-act="dvRepLoad()">Qayta</span>';return}DV.data=r;dvRepPaint()}
 function dvRepPaint(){const r=DV.data,el=$('dvRep');if(!el||!r)return;const q=DV.q.toLowerCase(),c=DV_COLS.find(x=>x[0]===DV.sort)||DV_COLS[2];
  const rows=r.rows.filter(x=>!q||x.name.toLowerCase().includes(q)).sort((a,b)=>{const x=c[2](a),y=c[2](b);return (typeof x==='string'?x.localeCompare(y,'uz'):x-y)*DV.dir});
  const tp=r.topics.filter(t=>t.q),weak=tp.filter(t=>t.q>=5).sort((a,b)=>a.acc-b.acc).slice(0,3);
@@ -51,8 +51,8 @@ function dvRepPaint(){const r=DV.data,el=$('dvRep');if(!el||!r)return;const q=DV
    .map(([k,v])=>'<div style="flex:1;min-width:130px;background:var(--glass2,rgba(255,255,255,.05));border-radius:12px;padding:10px 12px"><div style="font-size:22px;font-weight:900">'+v+'</div><div class="dim" style="font-size:12px">'+k+'</div></div>').join('')+'</div>'+
   (weak.length?'<div style="margin-bottom:10px;font-size:13.5px">🎯 <b>Guruhning zaif mavzulari:</b> '+weak.map(t=>esc(t.n)+' <b style="color:'+dvC(t.acc)+'">'+t.acc+'%</b>').join(' · ')+'</div>':'')+
   '<details style="margin-bottom:12px"><summary style="cursor:pointer;font-weight:700">15 mavzu kesimi (guruh bo‘yicha)</summary><div style="margin-top:8px">'+r.topics.map((t,i)=>'<div style="display:flex;align-items:center;gap:8px;font-size:13px;margin:4px 0"><span style="width:24px" class="dim">'+(i+1)+'</span><span style="flex:1">'+esc(t.n)+'</span><span style="width:140px;height:8px;border-radius:8px;background:rgba(128,128,128,.2);overflow:hidden"><b style="display:block;height:8px;width:'+(t.acc||0)+'%;background:'+dvC(t.acc)+'"></b></span><span style="width:90px;text-align:right" class="dim">'+(t.q?t.acc+'% · '+t.q:'—')+'</span></div>').join('')+'</div></details>'+
-  '<div style="display:flex;gap:8px;margin-bottom:8px"><input placeholder="🔎 Ism bo‘yicha qidirish" value="'+esc(DV.q)+'" oninput="DV.q=this.value;dvRepPaint();const i=document.querySelector(\'#dvRep input\');i.focus();i.setSelectionRange(i.value.length,i.value.length)" style="flex:1"><button class="btn ghost" onclick="dvCsv(\'rep\')">⬇ Excel (CSV)</button><button class="btn ghost" onclick="dvRepLoad()">↻</button></div>'+
-  (rows.length?'<div style="overflow:auto"><table style="width:100%;border-collapse:collapse;font-size:14px"><tr class="dim" style="text-align:left">'+DV_COLS.map(x=>'<th style="cursor:pointer;padding:6px 4px;white-space:nowrap" onclick="dvSort(\''+x[0]+'\')">'+x[1]+(DV.sort===x[0]?(DV.dir<0?' ▼':' ▲'):'')+'</th>').join('')+'</tr>'+
+  '<div style="display:flex;gap:8px;margin-bottom:8px"><input placeholder="🔎 Ism bo‘yicha qidirish" value="'+esc(DV.q)+'" data-act-in="dvQ(this.value)" style="flex:1"><button class="btn ghost" data-act="dvCsv(\'rep\')">⬇ Excel (CSV)</button><button class="btn ghost" data-act="dvRepLoad()">↻</button></div>'+
+  (rows.length?'<div style="overflow:auto"><table style="width:100%;border-collapse:collapse;font-size:14px"><tr class="dim" style="text-align:left">'+DV_COLS.map(x=>'<th style="cursor:pointer;padding:6px 4px;white-space:nowrap" data-act="dvSort(\''+x[0]+'\')">'+x[1]+(DV.sort===x[0]?(DV.dir<0?' ▼':' ▲'):'')+'</th>').join('')+'</tr>'+
    rows.map(x=>'<tr style="border-top:1px solid var(--line)"><td style="padding:7px 4px"><b>'+esc(x.name)+'</b></td><td>'+(x.n||'<span class="dim">—</span>')+'</td><td><b style="color:'+dvC(x.acc)+'">'+(x.acc==null?'—':x.acc+'%')+'</b></td><td>'+x.done+'/15</td><td>'+(x.level?'<b>'+esc(x.level)+'</b> <span class="dim">'+x.dpct+'%</span>':'<span class="dim">—</span>')+'</td><td>'+(x.mist||'<span class="dim">0</span>')+'</td><td>'+(x.bs==null?'<span class="dim">—</span>':'<b>'+x.bs+'/10</b> <span class="dim">'+dvMs(x.bms)+'</span>')+'</td></tr>').join('')+'</table></div>'
    :'<div class="dim">Bu guruhda DOYSE botidan ro‘yxatdan o‘tgan talaba yo‘q.</div>')}
 function dvSort(k){if(DV.sort===k)DV.dir*=-1;else{DV.sort=k;DV.dir=k==='name'?1:-1}dvRepPaint()}
@@ -74,7 +74,7 @@ function dvGoSes(){if(typeof SES!=='undefined'&&SES){tab('ses');return}selGr='DH
 async function dvTopicsLoad(){if(DV_ALL.length)return;try{const r=await adm({a:'dhn.topics.get'});if(r&&r.ok){DV_ALL=r.all;if(!DV_SEL)DV_SEL=r.open.slice()}}catch(e){}}
 function dvSelPaint(){const m=$('selM');if(!m)return;
  m.innerHTML='<div class="dim" style="width:100%;font-size:13px;margin-bottom:6px">🏛 DHN mavzulari — bir nechtasini tanlang (savollar shulardan aralash): ⚡ Blits 10 savol + 📂 Vaziyat 3 kazus</div>'+
-  (DV_ALL.length?DV_ALL.map(x=>'<div class="pill'+((DV_SEL||[]).includes(x.t)?' on':'')+'" onclick="dvSelTog(\''+x.t+'\')">'+(+x.t.slice(1))+' · '+esc(x.n)+'</div>').join(''):'<span class="dim">Yuklanmoqda…</span>');
+  (DV_ALL.length?DV_ALL.map(x=>'<div class="pill'+((DV_SEL||[]).includes(x.t)?' on':'')+'" data-act="dvSelTog(\''+x.t+'\')">'+(+x.t.slice(1))+' · '+esc(x.n)+'</div>').join(''):'<span class="dim">Yuklanmoqda…</span>');
  const w=$('openWarn');if(w)w.style.display='none'}
 function dvSelTog(t){DV_SEL=DV_SEL||[];const i=DV_SEL.indexOf(t);if(i>=0){if(DV_SEL.length<2)return;DV_SEL.splice(i,1)}else DV_SEL.push(t);DV_SEL.sort();dvSelPaint()}
 async function dvBuildSession(btn){if(btn&&btn.disabled)return;await dvTopicsLoad();const ts=(DV_SEL||[]).slice();if(!ts.length)return alert('Kamida bitta mavzu tanlang');
@@ -124,3 +124,6 @@ function dvSemInstall(){if(dvSemInstall.d)return;dvSemInstall.d=1;
  W('endSession',(o,a)=>{if(!isDhnSes())return o.apply(this,a);const G=GR[SES.gr],op=G?G.open.slice():[];o.apply(this,a);if(G)G.open=op});   // DHN: guruhga «ochiq missiya» yozilmaydi
 }
 window.addEventListener('load',()=>{try{dvSemInstall()}catch(e){console.error(e)}});
+/* 17.11 CSP: data-act uchun nomli funksiyalar (act.js) */
+function dvGrSet(g){DV.gr=g;dvGrPaint();dvRepLoad()}
+function dvQ(v){DV.q=v;dvRepPaint();const i=document.querySelector('#dvRep input');i.focus();i.setSelectionRange(i.value.length,i.value.length)}

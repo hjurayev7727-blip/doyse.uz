@@ -21,7 +21,7 @@ async function avLoad(){
  AV.busy=1;avPaint();
  let r;try{r=await adm({a:'act.report',gr:AV.gr,from:AV.from||undefined,to:AV.to||undefined},false,60000)}catch(e){r=null}
  AV.busy=0;
- if(!r||!r.ok){AV.data=null;AV.el.innerHTML='<div class="glass card">Server bilan aloqa yo‘q yoki xatolik'+(r&&r.err?' ('+esc(r.err)+')':'')+'. <button class="pill" onclick="avLoad()">Qayta urinish</button></div>';return}
+ if(!r||!r.ok){AV.data=null;AV.el.innerHTML='<div class="glass card">Server bilan aloqa yo‘q yoki xatolik'+(r&&r.err?' ('+esc(r.err)+')':'')+'. <button class="pill" data-act="avLoad()">Qayta urinish</button></div>';return}
  AV.data=r;AV.reb=null;avPaint()}
 
 function avRows(){const d=AV.data;if(!d)return [];const q=AV.q.toLowerCase();
@@ -39,37 +39,37 @@ function avPaint(){
  const el=AV.el;if(!el)return;const d=AV.data,rows=avRows();AV.view=[];
  const inp='padding:8px;border-radius:10px;background:var(--glass);color:inherit;border:1px solid var(--line)';
  let h='<div class="glass card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h2 style="margin:0">📊 Faollik</h2>'+
-  '<div style="display:flex;gap:6px;flex-wrap:wrap">'+GROUPS.map(g=>'<div class="pill'+(g===AV.gr?' on':'')+'" onclick="avSet(\'gr\',\''+esc(g)+'\')">'+esc(g)+'</div>').join('')+'</div></div>';
+  '<div style="display:flex;gap:6px;flex-wrap:wrap">'+GROUPS.map(g=>'<div class="pill'+(g===AV.gr?' on':'')+'" data-act="avSet(\'gr\',\''+esc(g)+'\')">'+esc(g)+'</div>').join('')+'</div></div>';
  h+='<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0">'+
-  '<label class="dim" style="font-size:13px">dan <input type="date" value="'+esc(AV.from)+'" onchange="avSet(\'from\',this.value)" style="'+inp+'"></label>'+
-  '<label class="dim" style="font-size:13px">gacha <input type="date" value="'+esc(AV.to)+'" onchange="avSet(\'to\',this.value)" style="'+inp+'"></label>'+
-  '<input placeholder="Ism / jamoa qidirish" value="'+esc(AV.q)+'" oninput="AV.q=this.value;clearTimeout(window._avq);window._avq=setTimeout(avPaint,250)" style="flex:1;min-width:160px;'+inp+'">'+
-  '<select onchange="avSet(\'st\',this.value)" style="'+inp+'">'+[['','Barcha holatlar'],['faol','🟢 faol'],['sust','🟡 sust'],['nofaol','🔴 nofaol']].map(([k,t])=>'<option value="'+k+'"'+(AV.st===k?' selected':'')+'>'+t+'</option>').join('')+'</select>'+
-  (d&&d.roster?'<label style="font-size:13px;display:inline-flex;gap:6px;align-items:center"><input type="checkbox"'+(AV.ros?' checked':'')+' onchange="avSet(\'ros\',this.checked?1:0)"> faqat ro‘yxat ('+d.roster+')</label>':'')+
-  '<button class="pill" onclick="avLoad()"'+(AV.busy?' disabled':'')+'>⟳ Yangilash</button>'+
-  '<button class="pill" onclick="avExport()"'+(d?'':' disabled')+'>⬇ Excel</button>'+
-  '<button class="pill" onclick="avInactive()"'+(d?'':' disabled')+' title="Oxirgi 2 seminarda yo‘q yoki 7 kun faolliksiz — nusxa olish">📋 Faol emaslar</button></div>';
+  '<label class="dim" style="font-size:13px">dan <input type="date" value="'+esc(AV.from)+'" data-act-ch="avSet(\'from\',this.value)" style="'+inp+'"></label>'+
+  '<label class="dim" style="font-size:13px">gacha <input type="date" value="'+esc(AV.to)+'" data-act-ch="avSet(\'to\',this.value)" style="'+inp+'"></label>'+
+  '<input placeholder="Ism / jamoa qidirish" value="'+esc(AV.q)+'" data-act-in="avQ(this.value)" style="flex:1;min-width:160px;'+inp+'">'+
+  '<select data-act-ch="avSet(\'st\',this.value)" style="'+inp+'">'+[['','Barcha holatlar'],['faol','🟢 faol'],['sust','🟡 sust'],['nofaol','🔴 nofaol']].map(([k,t])=>'<option value="'+k+'"'+(AV.st===k?' selected':'')+'>'+t+'</option>').join('')+'</select>'+
+  (d&&d.roster?'<label style="font-size:13px;display:inline-flex;gap:6px;align-items:center"><input type="checkbox"'+(AV.ros?' checked':'')+' data-act-ch="avRos(this.checked)"> faqat ro‘yxat ('+d.roster+')</label>':'')+
+  '<button class="pill" data-act="avLoad()"'+(AV.busy?' disabled':'')+'>⟳ Yangilash</button>'+
+  '<button class="pill" data-act="avExport()"'+(d?'':' disabled')+'>⬇ Excel</button>'+
+  '<button class="pill" data-act="avInactive()"'+(d?'':' disabled')+' title="Oxirgi 2 seminarda yo‘q yoki 7 kun faolliksiz — nusxa olish">📋 Faol emaslar</button></div>';
  if(!d){el.innerHTML=h+'<div class="dim">'+(AV.busy?'Hisoblanmoqda… (arxiv, jurnal va mustaqil ish birlashtirilmoqda)':'')+'</div></div>';return}
  const c=d.counts||{};
  h+='<div style="display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin-bottom:8px">'+
   '<span>Talabalar: <b>'+((c.faol||0)+(c.sust||0)+(c.nofaol||0))+'</b></span><span>'+avBadge('faol')+' <b>'+(c.faol||0)+'</b></span><span>'+avBadge('sust')+' <b>'+(c.sust||0)+'</b></span><span>'+avBadge('nofaol')+' <b>'+(c.nofaol||0)+'</b></span>'+
   '<span class="dim">Seminarlar: '+d.sessions.filter(s=>s.counted).length+(d.last2&&d.last2.length?' · oxirgi 2: '+d.last2.map(esc).join(', '):'')+'</span>'+(AV.busy?'<span class="dim">⟳ …</span>':'')+'</div>';
  // seminarlar
- h+='<details style="margin:6px 0"'+(AV.det?' open':'')+' ontoggle="AV.det=this.open"><summary style="cursor:pointer;font-weight:800">🗂 Seminarlar ('+d.sessions.length+') va jamoa ligasi</summary><div style="overflow:auto"><table style="width:100%;font-size:13px;border-collapse:collapse;margin-top:6px"><tr style="text-align:left"><th>Sana</th><th>Xonalar</th><th>Mavzu</th><th>Qatnashdi</th><th>Jamoalar (100 ballik)</th><th></th></tr>'+
+ h+='<details style="margin:6px 0"'+(AV.det?' open':'')+' data-act-tg="avDet(this)"><summary style="cursor:pointer;font-weight:800">🗂 Seminarlar ('+d.sessions.length+') va jamoa ligasi</summary><div style="overflow:auto"><table style="width:100%;font-size:13px;border-collapse:collapse;margin-top:6px"><tr style="text-align:left"><th>Sana</th><th>Xonalar</th><th>Mavzu</th><th>Qatnashdi</th><th>Jamoalar (100 ballik)</th><th></th></tr>'+
   d.sessions.map(s=>'<tr style="border-top:1px solid var(--line)'+(s.counted?'':';opacity:.5')+'"><td>'+esc(s.d)+'</td><td>'+s.rooms.map(r=>esc(r.room)+'<span class="dim" style="font-size:11px"> '+({log:'jurnal',arch:'arxiv*',few:'kam javob',join:'faqat kirish'}[r.src]||r.src)+(r.live?' · jonli':'')+(r.how==='names'?' · ism bo‘yicha':'')+'</span>').join('<br>')+'</td><td>'+esc(s.mnom||'')+'</td><td>'+s.n+'</td><td>'+
    Object.entries(s.teams||{}).sort((a,b)=>b[1]-a[1]).map(([k,v])=>esc(k)+' <b>'+v+'</b>').join(' · ')+'</td><td class="dim" style="font-size:11px">'+(s.counted?'':'hisobga olinmagan')+'</td></tr>').join('')+'</table></div>';
  const cur=d.liga&&d.liga.cur||{},nw=d.liga&&d.liga.rebuilt||{},tk=[...new Set([...Object.keys(cur),...Object.keys(nw)])].sort((a,b)=>(nw[b]||0)-(nw[a]||0));
  h+='<div style="margin-top:8px"><b>Jamoa ligasi:</b> hozir → qayta hisoblangan<div style="display:flex;gap:12px;flex-wrap:wrap;margin:6px 0">'+
   tk.map(k=>'<span class="tchip" style="margin:0">'+esc(k)+': '+avN(cur[k])+' → <b>'+avN(nw[k])+'</b></span>').join('')+'</div>'+
-  '<button class="pill" onclick="avRebuild(0,this)">🔁 Ligani tiklash…</button> <span class="dim" style="font-size:12px">avval farq ko‘rsatiladi, tasdiqdan keyin yoziladi (eski qiymat zaxiraga)</span>'+
+  '<button class="pill" data-act="avRebuild(0,this)">🔁 Ligani tiklash…</button> <span class="dim" style="font-size:12px">avval farq ko‘rsatiladi, tasdiqdan keyin yoziladi (eski qiymat zaxiraga)</span>'+
   (AV.reb?'<div style="margin-top:6px;font-size:13px">'+AV.reb+'</div>':'')+'</div>'+
   '<div class="dim" style="font-size:12px;margin-top:8px">ℹ '+Object.values(d.method||{}).map(esc).join('<br>ℹ ')+'</div></details>';
  if(d.guests&&d.guests.length)h+='<div class="dim" style="font-size:12px">Boshqa guruhdan mehmonlar (hisobga olinmadi): '+d.guests.map(g=>esc(g.name)+' ('+esc(g.gr)+')').join(', ')+'</div>';
  // jadval
- const th=AV_COLS.map(c=>'<th onclick="avSort(\''+c[0]+'\')" style="cursor:pointer;white-space:nowrap;padding:6px 6px">'+c[1]+(AV.sort===c[0]?(AV.dir>0?' ▲':' ▼'):'')+'</th>').join('');
+ const th=AV_COLS.map(c=>'<th data-act="avSort(\''+c[0]+'\')" style="cursor:pointer;white-space:nowrap;padding:6px 6px">'+c[1]+(AV.sort===c[0]?(AV.dir>0?' ▲':' ▼'):'')+'</th>').join('');
  h+='<div style="overflow:auto;margin-top:10px;max-height:68vh"><table style="width:100%;font-size:13px;border-collapse:collapse"><tr style="text-align:left;position:sticky;top:0;background:#11110f;z-index:1"><th>#</th>'+th+'</tr>'+
   rows.map((x,i)=>{const o=AV.open===x.name;AV.view[i]=x.name;
-   const tr='<tr style="border-top:1px solid var(--line);cursor:pointer;'+(x.status==='nofaol'?'background:rgba(255,107,122,.08)':x.status==='sust'?'background:rgba(232,184,75,.06)':'')+'" onclick="avTog('+i+')">'+
+   const tr='<tr style="border-top:1px solid var(--line);cursor:pointer;'+(x.status==='nofaol'?'background:rgba(255,107,122,.08)':x.status==='sust'?'background:rgba(232,184,75,.06)':'')+'" data-act="avTog('+i+')">'+
     '<td class="dim">'+(i+1)+'</td><td style="white-space:nowrap">'+esc(x.name)+(x.tg?' <span title="Telegram bog‘langan">✈</span>':'')+(!x.inRoster&&d.roster?' <span class="dim" title="Ro‘yxatda yo‘q">∉</span>':'')+(x.one?' <span title="Bitta so‘zli ism — ro‘yxatdagi talabaga birlashtirib bo‘lmadi">⚠</span>':'')+(x.variants&&x.variants.length?' <span class="dim" title="'+esc(x.variants.join(' · '))+'">+'+x.variants.length+'</span>':'')+'</td>'+
     '<td>'+esc(x.team||'')+'</td><td>'+avBadge(x.status)+'</td><td>'+x.att+'/'+x.total+(x.rate!=null?' <span class="dim">('+x.rate+'%)</span>':'')+'</td><td>'+x.missed+'</td>'+
     '<td>'+avN(x.semAvg)+(x.est?'<span class="dim" title="Arxivdan taxminiy">*</span>':'')+'</td><td>'+x.semSum+'</td><td>'+(x.mvp||'')+'</td><td><b>'+x.lp+'</b></td>'+
@@ -110,3 +110,7 @@ function avExport(){
  if(typeof window.xlsx==='function'){blob=window.xlsx(rows);ext='.xlsx'}
  else{blob=new Blob(['﻿'+rows.map(r=>r.map(v=>{const s=String(v??'');return /[",;\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s}).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'});ext='.csv'}
  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name+ext;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},2000)}
+/* 17.11 CSP: data-act uchun nomli funksiyalar (act.js) */
+function avQ(v){AV.q=v;clearTimeout(window._avq);window._avq=setTimeout(avPaint,250)}
+function avRos(on){avSet('ros',on?1:0)}
+function avDet(el){AV.det=el.open}

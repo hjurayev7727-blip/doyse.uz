@@ -63,7 +63,7 @@ function renderPair(r){
   '<div style="font-size:30px;opacity:.75;margin-bottom:40px;font-weight:600">Bir marta ulanadi — keyingi seminarlarda o‘zi chiqadi</div>'+
   steps.map((s,i)=>'<div class="bstep"><b>'+(i+1)+'</b>'+s+'</div>').join('')+
   '<div class="bcard" style="margin-top:36px;font-size:24px;font-weight:600;display:flex;gap:18px;align-items:center"><span style="font-size:40px">🔒</span><span>Doska <b>faqat ko‘rsatadi</b>, hech narsani boshqarmaydi. Boshqaruv faqat ustoz telefonida.</span></div>'+
-  '<div style="margin-top:26px"><a href="#" class="lnk" onclick="pairMode('+(code?0:1)+');return false">'+(code?'QR kod bilan ulash':'Kod bilan ulash')+'</a></div>'+
+  '<div style="margin-top:26px"><a href="#" class="lnk" data-act="pairModeL(event,'+(code?0:1)+')">'+(code?'QR kod bilan ulash':'Kod bilan ulash')+'</a></div>'+
   '</div>'+right+'</div>');
  wkBadge();pairT()}
 function pairT(){const e=$('pt');if(e&&PR)e.textContent=(MODE==='code'?'Kod ':'QR ')+Math.max(1,Math.ceil((PR.exp-Date.now())/60000))+' daqiqa amal qiladi'}
@@ -355,3 +355,5 @@ try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=10
 
 wake();
 TOK()?idleMode():pairMode();
+/* 17.11 CSP: data-act uchun (act.js) — havola # ga o'tmasin */
+function pairModeL(e,n){e.preventDefault();pairMode(n)}

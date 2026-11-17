@@ -201,7 +201,7 @@ window.xPrompt=(m,v,o)=>new Promise(r=>{o=o||{};if(xSheet.done)xSheet.done(null)
  const go=y=>{const val=i.value;xSheet.done=null;xSheetClose();r(y?val:null)};i.onkeydown=e=>{if(e.key==='Enter')go(1)};
  $x('xSh').querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>go(b.dataset.v==='1'))});
 // alert() → toast (uzun matn — sheet). Sinxron alert bloklamas edi, chaqiruvchi kod natija kutmaydi — xavfsiz almashtirish.
-window.alert=m=>{m=String(m==null?'':m);if(m.length>140)xSheet('<div class="xcf"><p>'+xe(window.T?T(m):m).replace(/\n/g,'<br>')+'</p><div class="xbtns"><button class="xb" onclick="xSheetClose()">Tushunarli</button></div></div>');else xToast(m)};
+window.alert=m=>{m=String(m==null?'':m);if(m.length>140)xSheet('<div class="xcf"><p>'+xe(window.T?T(m):m).replace(/\n/g,'<br>')+'</p><div class="xbtns"><button class="xb" data-x="1">Tushunarli</button></div></div>'),$x('xSh').querySelector('[data-x]').onclick=xSheetClose;else xToast(m)};   // 17.11 CSP: inline onclick yo'q
 
 /* ---------- emoji → SVG ikonka (bitta to'plam, IKONKALAR.md) ---------- */
 const EMJ={'🔥':'flame f-fire','⭐':'star f-gold fill','★':'star f-gold fill','☆':'star','🔒':'lock','🔐':'lock','🔓':'unlock','🔁':'repeat','🔄':'refresh','↻':'refresh','↺':'refresh','✓':'check','✔':'check','✅':'check-c f-ok','☑':'sq-check','✗':'x','✕':'x','❌':'x-c f-no','🙅':'x-c','⚠':'alert f-warn','⚡':'zap','💥':'zap','❤':'heart f-no fill','🖤':'heart f-mute',

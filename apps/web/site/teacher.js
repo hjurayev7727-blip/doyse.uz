@@ -19,7 +19,7 @@ function tvTab(t){TV.tab=t;renderTeacher(TV.el)}
 function tvPaint(){
  const el=TV.el;if(!el)return;
  const tabs=[['att','📅 Davomat jurnali'],['card','🪪 Talaba kartasi'],['rep','📋 Kunlik hisobot']];
- let h='<div class="glass card"><div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">'+tabs.map(([k,t])=>'<div class="pill'+(TV.tab===k?' on':'')+'" onclick="tvTab(\''+k+'\')">'+t+'</div>').join('')+'</div>';
+ let h='<div class="glass card"><div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">'+tabs.map(([k,t])=>'<div class="pill'+(TV.tab===k?' on':'')+'" data-act="tvTab(\''+k+'\')">'+t+'</div>').join('')+'</div>';
  h+=TV.tab==='att'?tvAttHTML():TV.tab==='card'?tvCardHTML():tvRepHTML();
  el.innerHTML=h+'</div>'}
 
@@ -32,15 +32,15 @@ function tvCell(c){if(!c.p)return '<span style="color:var(--bad)">—</span>';re
 function tvAttHTML(){
  const d=TV.jr;
  let h='<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h2 style="margin:0">📅 Davomat jurnali</h2><div style="display:flex;gap:6px;flex-wrap:wrap">'+
-  GROUPS.map(g=>'<div class="pill'+(g===TV.gr?' on':'')+'" onclick="tvSet(\'gr\',\''+esc(g)+'\')">'+esc(g)+'</div>').join('')+'</div></div>'+
+  GROUPS.map(g=>'<div class="pill'+(g===TV.gr?' on':'')+'" data-act="tvSet(\'gr\',\''+esc(g)+'\')">'+esc(g)+'</div>').join('')+'</div></div>'+
   '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0">'+
-  '<label class="dim" style="font-size:13px">dan <input type="date" value="'+esc(TV.from)+'" onchange="tvSet(\'from\',this.value)" style="'+tvInp+'"></label>'+
-  '<label class="dim" style="font-size:13px">gacha <input type="date" value="'+esc(TV.to)+'" onchange="tvSet(\'to\',this.value)" style="'+tvInp+'"></label>'+
-  '<button class="pill" onclick="tvJournal()"'+(TV.busy?' disabled':'')+'>⟳ Yangilash</button>'+
-  '<button class="pill" onclick="tvAttXlsx()"'+(d&&d.ok?'':' disabled')+'>⬇ Excel</button></div>';
+  '<label class="dim" style="font-size:13px">dan <input type="date" value="'+esc(TV.from)+'" data-act-ch="tvSet(\'from\',this.value)" style="'+tvInp+'"></label>'+
+  '<label class="dim" style="font-size:13px">gacha <input type="date" value="'+esc(TV.to)+'" data-act-ch="tvSet(\'to\',this.value)" style="'+tvInp+'"></label>'+
+  '<button class="pill" data-act="tvJournal()"'+(TV.busy?' disabled':'')+'>⟳ Yangilash</button>'+
+  '<button class="pill" data-act="tvAttXlsx()"'+(d&&d.ok?'':' disabled')+'>⬇ Excel</button></div>';
  if(TV.busy&&!(d&&d.ok))return h+'<div class="dim">Hisoblanmoqda… (arxiv + jurnal)</div>';
  if(!d)return h;
- if(!d.ok)return h+'<div>Xatolik: '+esc(d.err)+' <button class="pill" onclick="tvJournal()">Qayta urinish</button></div>';
+ if(!d.ok)return h+'<div>Xatolik: '+esc(d.err)+' <button class="pill" data-act="tvJournal()">Qayta urinish</button></div>';
  h+='<div class="dim" style="font-size:13px;margin-bottom:6px">Seminarlar: <b>'+d.dates.length+'</b> · talabalar: <b>'+d.rows.length+'</b>'+(d.roster?' (ro‘yxat tartibida)':' (ro‘yxat kiritilmagan — alifbo tartibida)')+
   ' · <b>raqam</b> — qatnashdi, seminar balli (100 ballik) · ✓ — qatnashdi (ball yo‘q) · <span style="color:var(--bad)">—</span> — kelmadi'+(TV.busy?' · ⟳ …':'')+'</div>';
  if(!d.dates.length)return h+'<div class="dim">Bu oraliqda seminar yo‘q.</div>';
@@ -50,7 +50,7 @@ function tvAttHTML(){
   d.dates.map(x=>'<th title="'+esc(x.mnom)+'" style="padding:6px;white-space:nowrap">'+tvD(x.d)+(x.live?' 🔴':'')+'</th>').join('')+
   '<th style="padding:6px">Qatnashdi</th><th>%</th><th>O‘rt. ball</th><th title="Ilovadan chiqishlar">⚠</th></tr>'+
   d.rows.map(r=>'<tr style="border-top:1px solid var(--line)"><td class="dim" style="text-align:center">'+r.i+'</td>'+
-   '<td style="white-space:nowrap;position:sticky;left:0;background:#11110f;padding:4px 8px;cursor:pointer" title="Talaba kartasi" data-n="'+esc(r.name)+'" onclick="tvOpenCard(TV.gr,this.dataset.n)">'+esc(r.name)+(r.tg?' <span title="Telegram">✈</span>':'')+'</td>'+
+   '<td style="white-space:nowrap;position:sticky;left:0;background:#11110f;padding:4px 8px;cursor:pointer" title="Talaba kartasi" data-n="'+esc(r.name)+'" data-act="tvCardN(this.dataset.n)">'+esc(r.name)+(r.tg?' <span title="Telegram">✈</span>':'')+'</td>'+
    '<td class="dim">'+esc(r.team)+'</td>'+r.cells.map(c=>'<td style="text-align:center;padding:4px 6px'+(c.p?'':';background:rgba(255,107,122,.06)')+'">'+tvCell(c)+'</td>').join('')+
    '<td style="text-align:center">'+r.att+'/'+r.total+'</td><td style="text-align:center">'+tvN(r.rate)+(r.rate!=null?'%':'')+'</td><td style="text-align:center"><b>'+tvN(r.avg)+'</b></td><td style="text-align:center">'+(r.ex?'<span style="color:var(--bad)">'+r.ex+'</span>':'')+'</td></tr>').join('')+
   '<tr style="border-top:2px solid var(--line)"><td></td><td class="dim" style="position:sticky;left:0;background:#11110f;padding:4px 8px">Qatnashdi</td><td></td>'+d.dates.map((x,i)=>'<td class="dim" style="text-align:center">'+avg(i)+'</td>').join('')+'<td colspan="4"></td></tr>'+
@@ -78,8 +78,8 @@ function tvOpenCard(gr,name,pk){TV.tab='card';TV.card=null;TV.cardBusy=1;tvPaint
  adm({a:'stud.card',gr,name,pk:pk||undefined},false,60000).catch(()=>null).then(r=>{TV.cardBusy=0;TV.card=r&&r.ok?r:{err:(r&&r.err)||'aloqa'};tvPaint()})}
 function tvCardHTML(){
  let h='<h2 style="margin:0 0 8px">🪪 Talaba kartasi</h2><div style="display:flex;gap:8px;flex-wrap:wrap">'+
-  '<input id="tvq" placeholder="Familiya yoki ism (kamida 2 harf)" value="'+esc(TV.q)+'" oninput="TV.q=this.value;clearTimeout(window._tvq);window._tvq=setTimeout(tvFind,300)" onkeydown="if(event.key===\'Enter\')tvFind()" style="flex:1;min-width:200px;'+tvInp+'"></div>';
- if(TV.found){h+=TV.found.length?'<div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">'+TV.found.map((x,i)=>'<span class="pill" data-i="'+i+'" onclick="const x=TV.found[this.dataset.i];tvOpenCard(x.gr,x.name,x.pk)">'+esc(x.name)+' <span class="dim">· '+esc(x.gr)+'</span></span>').join('')+'</div>':'<div class="dim" style="margin:8px 0">Topilmadi.</div>'}
+  '<input id="tvq" placeholder="Familiya yoki ism (kamida 2 harf)" value="'+esc(TV.q)+'" data-act-in="tvQ(this.value)" data-act-enter="tvFind()" style="flex:1;min-width:200px;'+tvInp+'"></div>';
+ if(TV.found){h+=TV.found.length?'<div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">'+TV.found.map((x,i)=>'<span class="pill" data-i="'+i+'" data-act="tvPick(this.dataset.i)">'+esc(x.name)+' <span class="dim">· '+esc(x.gr)+'</span></span>').join('')+'</div>':'<div class="dim" style="margin:8px 0">Topilmadi.</div>'}
  if(TV.cardBusy)return h+'<div class="dim">Yuklanmoqda…</div>';
  const c=TV.card;if(!c)return h;
  if(!c.ok)return h+'<div style="margin-top:8px">'+(c.err==='none'?'Bu guruhda bunday talaba topilmadi.':'Xatolik: '+esc(c.err))+'</div>';
@@ -117,9 +117,14 @@ async function tvReport(send){
  TV.rep=r&&r.ok?r:{err:(r&&r.err)||'aloqa'};tvPaint()}
 function tvRepHTML(){const R=TV.rep;
  let h='<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h2 style="margin:0">📋 Kunlik hisobot</h2><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">'+
-  '<input type="date" value="'+esc(TV.repDay)+'" onchange="TV.repDay=this.value;tvReport()" style="'+tvInp+'">'+
-  '<button class="pill" onclick="tvReport()">⟳</button><button class="pill" onclick="tvReport(1)">📨 Botga yuborish</button></div></div>'+
+  '<input type="date" value="'+esc(TV.repDay)+'" data-act-ch="tvDay(this.value)" style="'+tvInp+'">'+
+  '<button class="pill" data-act="tvReport()">⟳</button><button class="pill" data-act="tvReport(1)">📨 Botga yuborish</button></div></div>'+
   '<div class="dim" style="font-size:12px;margin:6px 0">Bot har kuni 21:00 da o‘qituvchilarga avtomatik yuboradi (kuniga bir marta).</div>';
  if(!R||R.busy)return h+'<div class="dim">Hisoblanmoqda…</div>';
  if(R.err)return h+'<div>Xatolik: '+esc(R.err)+'</div>';
  return h+R.msgs.map(m=>'<div style="white-space:pre-wrap;padding:12px;border:1px solid var(--line);border-radius:14px;margin-top:8px;font-size:14px;line-height:1.5">'+m.replace(/<(?!\/?(b|i|code)>)/g,'&lt;')+'</div>').join('')}
+/* 17.11 CSP: data-act uchun nomli funksiyalar (act.js) */
+function tvCardN(n){tvOpenCard(TV.gr,n)}
+function tvQ(v){TV.q=v;clearTimeout(window._tvq);window._tvq=setTimeout(tvFind,300)}
+function tvPick(i){const x=TV.found[i];tvOpenCard(x.gr,x.name,x.pk)}
+function tvDay(v){TV.repDay=v;tvReport()}

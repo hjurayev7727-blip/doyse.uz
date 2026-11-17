@@ -23,13 +23,15 @@ const tgSrv = http.createServer((q, s) => { q.resume(); q.on('end', () => { s.wr
 await new Promise(r => tgSrv.listen(Number(new URL(VARS.TG_API || 'http://127.0.0.1:9913').port), '127.0.0.1', r)).catch(() => {});
 
 // site/ fayllari + /api (HTTP va WebSocket) → wrangler dev
-const net = await import('node:net'), path = await import('node:path'), SITE = decodeURIComponent(new URL('../site', import.meta.url).pathname);
+const net = await import('node:net'), path = await import('node:path'), SITE = process.env.SITE || decodeURIComponent(new URL('../../web/site', import.meta.url).pathname);
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.json': 'application/json' };
+const CSP = (await import('./csp.mjs')).cspFor(SITE);
 const web = http.createServer((req, res) => { const u = new URL(req.url, 'http://x');
   if (u.pathname.startsWith('/api')) { const b = []; req.on('data', c => b.push(c)); req.on('end', () => { const p = http.request({ host: '127.0.0.1', port: PORT, path: req.url, method: req.method, headers: { ...req.headers, host: '127.0.0.1:' + PORT, origin: 'https://doyse.uz' } }, r => { res.writeHead(r.statusCode, r.headers); r.pipe(res); }); p.on('error', () => { res.writeHead(502); res.end(); }); p.end(Buffer.concat(b)); }); return; }
   let f = u.pathname === '/' ? '/index.html' : u.pathname; if (!path.extname(f)) f += '.html'; f = path.join(SITE, f);
   if (!f.startsWith(SITE) || !fs.existsSync(f)) { res.writeHead(404); return res.end('nf'); }
-  res.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream', 'cache-control': 'no-store' }); fs.createReadStream(f).pipe(res); });
+  const csp = path.extname(f) === '.html' && CSP(u.pathname);   // 17.11: prod CSP — inline handler bloklansa test yiqiladi
+  res.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream', 'cache-control': 'no-store', ...(csp ? { 'content-security-policy': csp } : {}) }); fs.createReadStream(f).pipe(res); });
 web.on('upgrade', (req, sock, head) => { const up = net.connect(Number(PORT), '127.0.0.1', () => { const h = Object.entries({ ...req.headers, host: '127.0.0.1:' + PORT, origin: 'https://doyse.uz' }).map(([k, v]) => k + ': ' + v).join('\r\n'); up.write(`GET ${req.url} HTTP/1.1\r\n${h}\r\n\r\n`); if (head?.length) up.write(head); up.pipe(sock); sock.pipe(up); }); up.on('error', () => sock.destroy()); sock.on('error', () => up.destroy()); });
 await new Promise(r => web.listen(Number(PORT) + 1, '127.0.0.1', r));
 
@@ -47,6 +49,7 @@ async function page() {
   const { sessionId: S } = await cdp('Target.attachToTarget', { targetId, flatten: true });
   const P = { S, w: 390, h: 844, dark: 0 };
   await cdp('Page.enable', {}, S); await cdp('Runtime.enable', {}, S);
+  await cdp('Page.addScriptToEvaluateOnNewDocument', { source: `document.addEventListener('securitypolicyviolation',e=>console.error('CSP buzildi: '+e.violatedDirective+' '+(e.sourceFile||'')+':'+e.lineNumber+' '+(e.sample||'')))` }, S);   // 17.11
   P.size = async (w, h, mob) => { P.w = w; P.h = h; await cdp('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: mob ? 2 : 1, mobile: !!mob }, S); await cdp('Emulation.setTouchEmulationEnabled', { enabled: !!mob }, S); };
   P.theme = async d => { P.dark = d; await cdp('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: d ? 'dark' : 'light' }] }, S); };
   P.go = async url => { await cdp('Page.navigate', { url }, S); await P.wait('document.readyState==="complete"'); };

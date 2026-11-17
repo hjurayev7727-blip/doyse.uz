@@ -1,8 +1,9 @@
 // E2E uchun mahalliy server: site/ fayllari + /api (HTTP va WebSocket) -> wrangler dev (8787)
-import http from 'node:http'; import net from 'node:net'; import fs from 'node:fs'; import path from 'node:path';
+import http from 'node:http'; import net from 'node:net'; import fs from 'node:fs'; import path from 'node:path'; import { cspFor } from './csp.mjs';
 const SITE = process.env.SITE || decodeURIComponent(new URL('../../web/site', import.meta.url).pathname), PORT = Number(process.env.PORT || 8788), UP = Number(process.env.UP || 8787);
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.txt': 'text/plain', '.xml': 'application/xml', '.css': 'text/css', '.svg': 'image/svg+xml' };
 export const stats = { st: 0, api: 0, ws: 0 };
+const CSP = cspFor(SITE);   // 17.11: _headers dagi CSP (prod kabi), test/csp.mjs
 const srv = http.createServer((req, res) => {
   const u = new URL(req.url, 'http://x');
   if (u.pathname.startsWith('/api')) {
@@ -21,7 +22,8 @@ const srv = http.createServer((req, res) => {
     res.writeHead(206, { 'content-type': type, 'content-range': `bytes ${a}-${b}/${size}`, 'accept-ranges': 'bytes', 'content-length': b - a + 1, 'cache-control': 'no-store' });
     return fs.createReadStream(f, { start: a, end: b }).pipe(res);
   }
-  res.writeHead(200, { 'content-type': type, 'accept-ranges': 'bytes', 'content-length': size, 'cache-control': 'no-store' }); fs.createReadStream(f).pipe(res);
+  const csp = type.startsWith('text/html') && CSP(u.pathname);
+  res.writeHead(200, { 'content-type': type, 'accept-ranges': 'bytes', 'content-length': size, 'cache-control': 'no-store', ...(csp ? { 'content-security-policy': csp } : {}) }); fs.createReadStream(f).pipe(res);
 });
 srv.on('upgrade', (req, sock, head) => {
   if (process.env.NOWS) { sock.destroy(); return; }   // WebSocket ishlamaydigan tarmoq imitatsiyasi
