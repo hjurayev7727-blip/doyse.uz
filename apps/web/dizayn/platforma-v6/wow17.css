@@ -11,3 +11,23 @@
 html.w17on #vw{max-width:none;padding:0;margin:0 0 0 calc(50% - 50vw);width:100vw;flex:none}
 html.w17on,html.w17on body{overflow-x:clip}
 html.w17on body,html.w17on .mn{background:#FBF8F0}
+/* 17.11 (egasi 6-poll): kirish oynasi — oq karta, 2px qora hoshiya, shisha yo'q; bitta katta Telegram tugmasi, QR yorliq ostida */
+.ov:has(.lgn){background:rgba(17,17,17,.55)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.ov .md.lgn{max-width:420px!important;background:#fff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:2px solid #111!important;box-shadow:0 6px 0 #111!important;border-radius:24px!important;color:#111!important;text-align:center;padding:26px 22px 20px!important;display:flex;flex-direction:column;align-items:stretch;gap:10px}
+.md.lgn::before,.md.lgn::after{display:none!important}
+.md.lgn .x{z-index:2}
+.md.lgn .lgn-hd{display:flex;flex-direction:column;align-items:center;gap:6px}
+.md.lgn .lgn-hd img{width:96px;height:96px;object-fit:contain}
+.md.lgn h3{margin:0;font-size:1.75rem;line-height:1.1}
+.md.lgn .sub2{color:#555!important;margin:0}
+.md.lgn .lgbig{display:flex!important;justify-content:center;align-items:center;min-height:56px;font-size:1.125rem!important;font-weight:800;background:#F5B400!important;color:#111!important;border:2px solid #111!important;box-shadow:0 3px 0 #111!important;border-radius:999px!important;margin-top:6px}
+.md.lgn .lgbig:active{transform:translateY(2px);box-shadow:0 1px 0 #111!important}
+.md.lgn .lnum{margin:0;font-size:.9375rem}.md.lgn .lnum b{font-size:1.5rem;margin-left:6px}
+.md.lgn .alt3{margin:2px 0 0}
+.md.lgn .lqrw{border-top:1px solid #e6e1d6;padding-top:10px;text-align:center}
+.md.lgn .lqrw summary{cursor:pointer;font-weight:700;color:#555;list-style:none}
+.md.lgn .lqrw summary::-webkit-details-marker{display:none}
+.md.lgn .lqrb{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:10px}
+.md.lgn #lqr{width:168px;height:168px;background:#fff;border:2px solid #111;border-radius:14px;padding:6px;display:grid;place-items:center}
+.md.lgn .note{color:#777!important;font-size:.8125rem;margin:0}
+@media (pointer:coarse){.md.lgn .lqrw{display:none}}

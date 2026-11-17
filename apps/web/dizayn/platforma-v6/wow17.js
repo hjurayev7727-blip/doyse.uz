@@ -178,7 +178,8 @@ h1 em{font:italic 400 1.05em/.9 var(--it);letter-spacing:-.022em;padding:0 .1em 
 .run .bars li i{transition:width 1.1s cubic-bezier(.2,.8,.2,1) .35s}
 .games{grid-template-columns:repeat(3,1fr);gap:12px;align-content:start}
 .games figure{position:relative;margin:0}
-.games img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.games img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px}   /* 17.11: height atributi aspect-ratio'ni bosib, rasm cho'zilardi */
+.games figure{cursor:pointer}
 .games figcaption{margin-top:6px;font:700 1.125rem/1.1 var(--f);font-stretch:86%}
 .run .games figure::after{content:"";position:absolute;inset:-4px -4px auto;aspect-ratio:16/9;border:3px solid var(--y);border-radius:11px;opacity:0;animation:pick 4.8s linear infinite;animation-delay:calc(var(--k)*.8s)}
 @keyframes pick{0%,14%{opacity:1}17%,100%{opacity:0}}
@@ -305,7 +306,6 @@ const W17HTML = () => `<style>${W17CSS()}</style>
  <div class="hero-top">
   <p class="lead">Abituriyent Milliy sertifikatga, talaba fanlarga tayyorlanadi. Ekspert kurslarda o‘qiydi. Ustoz darsini sehrli qiladi.</p>
   <div class="note hand" aria-hidden="true">Qaysi biri sizsiz?<svg viewBox="0 0 92 70" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M70 2C74 30 52 54 12 60"/><path d="M12 60l14-11M12 60l15 6"/></svg></div>
-  <div class="act"><a class="btn" href="#/" data-w17login>Bepul boshlash</a></div>
  </div>
  <nav class="lineup" aria-label="Kim uchun">${W17R.map((r, i) => `<a class="who" href="${r[2]}" data-sc="${r[0]}" style="--k:${i}"><i class="d d${i + 1}" role="img" aria-label="${W17DA[i]}"></i><span class="tab"><b>${r[1]}</b></span></a>`).join('')}</nav>
 </div></section>
@@ -321,7 +321,6 @@ const W17HTML = () => `<style>${W17CSS()}</style>
   <article class="scene" id="abituriyent" data-i="1" data-ghost="Sertifikat">
    <div class="mob-head"><i class="d d1" aria-hidden="true"></i><p><b>Abituriyent</b></p></div>
    <h2><span class="vh">Abituriyent uchun: </span>Milliy sertifikatga <em>kunlik reja</em> bilan</h2>
-   <p class="lead">10 ta rasmiy variant, kunlik test va reyting.</p>
    <div class="sheet omr" id="omr"><span class="reg" aria-hidden="true"></span><header><b>Namuna savol</b></header>
     <p class="q">O‘zbekiston Respublikasi Konstitutsiyasi qachon qabul qilingan?</p>
     <div class="bubbles" role="group" aria-label="Javob variantlari"><button type="button" data-o="0"><i>A</i>1991-yil 31-avgust</button><button type="button" data-o="1"><i>B</i>1992-yil 8-dekabr</button><button type="button" data-o="0"><i>C</i>1995-yil 1-sentabr</button><button type="button" data-o="0"><i>D</i>2000-yil 9-may</button></div>
@@ -331,27 +330,24 @@ const W17HTML = () => `<style>${W17CSS()}</style>
   <article class="scene" id="talaba" data-i="2" data-ghost="Fanlar">
    <div class="mob-head"><i class="d d2" aria-hidden="true"></i><p><b>Talaba</b></p></div>
    <h2><span class="vh">Talaba uchun: </span>29 fan — har biri <em>kazus</em> orqali</h2>
-   <p class="lead">4&nbsp;892 savol. Adashsangiz, Doysecha javobni aytmaydi — moddani ko‘rsatadi.</p>
    <div class="case"><span class="ft a">Jinoyat huquqi</span><span class="ft b" aria-hidden="true">Fuqarolik huquqi</span><div class="case-body"><div class="sheet" id="ish" aria-live="polite"></div></div></div>
    <div class="act"><a class="btn" href="#/talaba">Fanlarni ochish</a></div>
   </article>
   <article class="scene" id="ekspert" data-i="3" data-ghost="Kurslar">
    <div class="mob-head"><i class="d d3" aria-hidden="true"></i><p><b>Ekspert</b></p></div>
    <h2><span class="vh">Ekspert uchun: </span>Amaliyot uchun <em>29 kurs</em></h2>
-   <p class="lead">Har kurs oxirida bitta aniq ko‘nikma qoladi — qiziquvchiga ham, amaliyotchi yuristga ham.</p>
    <div class="deck" id="deck">${W17K.map(([n, c, a], i) => `<figure class="card" style="--p:${i}"><img src="${w17img(n)}" alt="${a}" width="640" height="360" loading="lazy" decoding="async"><figcaption>${c}</figcaption></figure>`).join('')}</div>
    <div class="act"><a class="btn" href="#/ekspert">Kurslarni ko‘rish</a></div>
   </article>
   <article class="scene" id="ustoz" data-i="4" data-ghost="Studiya">
    <div class="mob-head"><i class="d d4" aria-hidden="true"></i><p><b>Ustoz</b></p></div>
    <h2><span class="vh">Ustoz uchun: </span>Darsingiz <em>sehrli</em> bo‘lsin</h2>
-   <p class="lead">Savol doskada, javoblar telefonda.</p>
    <div class="board" id="doska" data-p="0">
     <div class="btabs" role="tablist" aria-label="Studiya imkoniyatlari">${['Seminar', 'O‘yinlar', 'AI mashq', 'Jurnal'].map((t, i) => `<button type="button" role="tab" id="bt${i}" aria-controls="bp${i}" aria-selected="${!i}" data-t="${i}">${t}</button>`).join('')}</div>
     <div class="bpans">
      <div class="bpan sem" data-i="0" id="bp0" role="tabpanel" aria-labelledby="bt0"><div><p class="bq">Mastlik holatida jinoyat sodir etish JK 56-moddasi 1-qismining qaysi bandida jazoni og‘irlashtiruvchi holat deb nazarda tutilgan?</p>
       <ul class="bars"><li style="--v:0%"><i></i><span>«a» bandida</span><b>0%</b></li><li class="ok" style="--v:80%"><i></i><span>«o» bandida</span><b>80%</b></li><li style="--v:20%"><i></i><span>«m» bandida</span><b>20%</b></li><li style="--v:0%"><i></i><span>«d» bandida</span><b>0%</b></li></ul></div></div>
-     <div class="bpan games" data-i="1" id="bp1" role="tabpanel" aria-labelledby="bt1">${W17G.map(([n, t], i) => `<figure style="--k:${i}"><img src="${w17img(n)}" alt="" width="480" height="270" loading="lazy" decoding="async"><figcaption>${t}</figcaption></figure>`).join('')}</div>
+     <div class="bpan games" data-i="1" id="bp1" role="tabpanel" aria-labelledby="bt1">${W17G.map(([n, t], i) => `<figure style="--k:${i}" data-w17login role="button" tabindex="0" aria-label="${t} — boshlash uchun kiring"><img src="${w17img(n)}" alt="" width="480" height="270" loading="lazy" decoding="async"><figcaption>${t}</figcaption></figure>`).join('')}</div>
      <div class="bpan ai" data-i="2" id="bp2" role="tabpanel" aria-labelledby="bt2"><p class="prompt"><span>Mavzu:</span> <b id="typ"></b><i class="caret" aria-hidden="true"></i></p>
       <ul class="gen"><li>Jinoyatda ishtirokchilik deganda nima tushuniladi?</li><li>Ishtirokchilarning qanday turlari bor?</li><li>Tashkilotchi bilan dalolatchining farqi nimada?</li></ul>
       <p class="done">Mashq tayyor. Guruhga yuborish mumkin.</p></div>
@@ -365,7 +361,7 @@ const W17HTML = () => `<style>${W17CSS()}</style>
  </div>
 </div></section>
 <section class="end" data-i="4"><div class="wrap">
- <div><h2>Bugungi doyse <em>ochiq</em></h2><p>1 vaziyat, 1 qaror, 5 daqiqa. <span>Kirish Telegram orqali, 1 bosishda.</span></p><div class="act"><a class="btn btn-y" href="#/" data-w17login>Bepul boshlash</a></div></div>
+ <div><h2>Bugungi doyse <em>ochiq</em></h2><div class="act"><a class="btn btn-y" href="#/" data-w17login>Telegram bilan kirish</a></div></div>
  <div class="crew" aria-hidden="true"><i class="d d1"></i><i class="d d2"></i><i class="d d3"></i><i class="d d4"></i></div>
 </div></section>
 <footer class="foot"><div class="wrap">
@@ -409,6 +405,7 @@ function w17Mount() {
  $$('.scene,.hero,.end').forEach(s => so.observe(s)); O.push(so);
  const watch = (el, fn) => { const o = new IntersectionObserver(es => fn(es[0].isIntersecting), { threshold: .35 }); o.observe(el); O.push(o); };
 
+ R.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.closest?.('figure[data-w17login]')) { e.preventDefault(); login(true); } });
  R.addEventListener('click', e => {
   if (e.target.closest('[data-w17login]')) { e.preventDefault(); login(true); return; }
   const s = e.target.closest('[data-sc]');   // rol yorlig'i — sahifa ichida sahnaga; JS'siz href rol sahifasiga olib boradi
@@ -449,12 +446,16 @@ function w17Mount() {
  /* 3. Kurslar dastasi — ko'rinib turgandagina o'zi varaqlanadi */
  const deck = R.getElementById('deck'), cards = [...deck.children]; let dOn = false, dHold = false;
  const deal = () => {
-  if (!alive() || !dOn || dHold || RM) return;
+  if (!alive() || !dOn || dHold) return;
   const top = cards.find(c => c.style.getPropertyValue('--p') === '0'); top.classList.add('leave');
   T.push(setTimeout(() => { cards.forEach(c => { const p = +c.style.getPropertyValue('--p'); c.style.setProperty('--p', p === 0 ? cards.length - 1 : p - 1); }); top.classList.remove('leave'); }, 430));
  };
  watch(deck, v => { dOn = v; }); T.push(setInterval(deal, 2900));
- deck.addEventListener('pointerenter', () => { dHold = true; }); deck.addEventListener('pointerleave', () => { dHold = false; });
+ // 17.11 (egasi 6-poll): o'zi almashadi + surish; bosilganda to'xtaydi (qayta bosish — davom)
+ let dx0 = null; const dealNow = () => { const h = dHold, o = dOn; dHold = false; dOn = true; deal(); dHold = h; dOn = o; };
+ deck.addEventListener('pointerdown', e => { dx0 = e.clientX; });
+ deck.addEventListener('pointerup', e => { if (dx0 == null) return; const dx = e.clientX - dx0; dx0 = null; if (Math.abs(dx) > 40) dealNow(); else dHold = !dHold; });
+ deck.style.touchAction = 'pan-y';
 
  /* 4. Doska: 4 yorliq o'zi almashadi; ustiga kelganda yoki fokusda to'xtaydi */
  const board = R.getElementById('doska'), tabs = $$('[role=tab]'), typ = R.getElementById('typ'), TOPIC = 'Jinoyatda ishtirokchilik', DUR = 5200;

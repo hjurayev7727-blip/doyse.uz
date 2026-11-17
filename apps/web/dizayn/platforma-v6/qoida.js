@@ -24,7 +24,7 @@ function harakat(t, fn) {
 }
 // belgilangan elementlar: [data-h] ('' | premium | vip), Premium belgili kartalar (.pl9), A+ Premium variantlari [data-aplock], mashq tugmalari [data-m1s] (mehmon ham ko'radi)
 document.addEventListener('click', e => {
-  const b = e.target.closest('[data-h],.pl9,[data-aplock],[data-m1s]'); if (!b) return;
+  const b = e.target.closest('[data-h]:not(#mdl),.pl9,[data-aplock],[data-m1s]'); if (!b) return;   // 17.11: #mdl ham data-h (ochilgan hash) oladi — oynadagi har bosish (X ham) kirishni qayta ochardi
   const t = b.dataset.h ?? (b.classList.contains('pl9') || b.dataset.aplock != null ? 'premium' : '');
   if (qoida(qoidaMen(), t) === 'ok') return;
   e.preventDefault(); e.stopImmediatePropagation(); harakat(t);
