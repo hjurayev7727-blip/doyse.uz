@@ -97,7 +97,8 @@ function pick3() {
   O3.ch = chN(O3.ch).filter(c => avail3(T3i(c.k)));
   const one = O3.cur.length === 1, have = O3.cur.reduce((a, s) => a + (s.n || 10), 0), sum = O3.ch.reduce((a, c) => a + c.n, 0), fill = O3.cur[0].x ? 0 : Math.max(0, needOf('q') - have);
   const tiles = T3.filter(t => !O3.cur[0].x || avail3(t)).map((t, i) => { const n = O3.ch.findIndex(c => c.k === t[0]), ok = avail3(t);
-    return `<button class="o3tl${ok ? '' : ' off'}" style="--gc:${A.col[t[0]]};--i:${i}" data-o3tl="${t[0]}" aria-pressed="${n >= 0}"${ok ? '' : ' disabled'}>${n >= 0 ? `<em>${n + 1}</em>` : ''}<span class="o3cv">${t[1]}</span><b>${t[2]}</b><small>${ok ? t[3] : 'Bu to‘plamda yo‘q'}</small></button>`; }).join('');
+    // 17.11 (egasi: «qolganlarini qil»): har o'yinga 3D Doysecha fon rasmi — sayt/oyin/<kalit>.webp
+    return `<button class="o3tl${ok ? '' : ' off'}" style="--gc:${A.col[t[0]]};--i:${i};--im:url(/sayt/oyin/${t[0]}.webp?v=${typeof IMH < 'u' ? IMH : ''})" data-o3tl="${t[0]}" aria-pressed="${n >= 0}"${ok ? '' : ' disabled'}>${n >= 0 ? `<em>${n + 1}</em>` : ''}<span class="o3cv">${t[1]}</span><b>${t[2]}</b><small>${ok ? t[3] : 'Bu to‘plamda yo‘q'}</small></button>`; }).join('');
   const chips = O3.ch.map((c, i) => `<div class="o3cp" style="--gc:${A.col[c.k]}"><span>${T3i(c.k)[1]}</span><b>${T3i(c.k)[2]}</b><button data-o3n="${i},-1" aria-label="Kamaytirish">−</button><i>${c.n}</i><button data-o3n="${i},1" aria-label="Ko‘paytirish">+</button></div>`).join('');
   const can = O3.ch.length;   // Abituriyent: dars birinchi kirishda o'zi ko'rsatiladi, mini-imtihon — yakun ekranidagi tugma (8-poll keyin: kalitlar olib tashlandi)
   const G = env.groups?.() || [], chip = (a, v, l, on) => `<button class="o3chip" ${a}="${h(v)}" aria-pressed="${on}">${l}</button>`;

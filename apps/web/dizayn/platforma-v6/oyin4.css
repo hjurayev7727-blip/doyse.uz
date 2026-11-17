@@ -8,7 +8,11 @@
 @keyframes o3tin{from{transform:translateY(18px) scale(.92);opacity:0}}
 .o3tl:hover:not(:disabled){transform:translateY(-4px) rotate(-1deg)}.o3tl:active:not(:disabled){transform:scale(.96)}
 .o3tl .o3cv{display:grid;place-items:center;height:64px;margin:0;font-size:0;color:#fff;background:radial-gradient(circle at 80% 10%,rgba(255,255,255,.45),transparent 45%),linear-gradient(135deg,var(--gc),color-mix(in srgb,var(--gc) 60%,#000))}
-.o3tl .o3cv svg{width:36px;height:36px;filter:drop-shadow(0 3px 0 rgba(0,0,0,.25));transition:transform .3s}.o3tl:hover .o3cv svg{transform:scale(1.2) rotate(-8deg)}
+/* 17.11: o'yin fon rasmi (3D Doysecha) — ikonka pastki chapdagi kichik nishonga o'tadi; rasm yuklanmasa avvalgi rangli fon qoladi */
+.o3tl .o3cv{height:auto;aspect-ratio:16/9;place-items:end start;padding:7px;background:var(--im) center/cover,radial-gradient(circle at 80% 10%,rgba(255,255,255,.45),transparent 45%),linear-gradient(135deg,var(--gc),color-mix(in srgb,var(--gc) 60%,#000))}
+.o3tl .o3cv svg{width:30px;height:30px;padding:6px;box-sizing:border-box;border-radius:50%;background:var(--gc);box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.o3tl.off .o3cv{filter:grayscale(.8)}
+.o3tl .o3cv svg{filter:drop-shadow(0 3px 0 rgba(0,0,0,.25));transition:transform .3s}.o3tl:hover .o3cv svg{transform:scale(1.2) rotate(-8deg)}
 .o3tl b{display:block;padding:8px 10px 0;font-size:.875rem}.o3tl small{padding:0 10px 10px;margin-top:2px}
 .o3tl[aria-pressed=true]{background:var(--c-surface);color:var(--c-text);box-shadow:0 4px 0 #C98F00,0 0 0 4px #F5B400}.o3tl[aria-pressed=true] small{color:var(--c-muted)}
 .o3tl em{top:6px;right:6px;width:28px;height:28px;background:#F5B400;color:#1D1C19;border:3px solid #fff;font-weight:900;font-size:.8125rem}
