@@ -1,7 +1,7 @@
-// DOYSE SW v14 (16.11: hashli platforma.<hash>.js|css — keshdan birinchi) · v13 (30.10: /od/ chetlab o'tiladi) · v12 (10.10) — versiyali fayllar (?v=) keshdan birinchi (o'zgarmas), qolganlari network-first (3 s kutish), oflaynda keshdan.
+// DOYSE SW v15 (17.11: sahifa bo'lmagan so'rovga kelgan HTML keshlanmaydi) · v14 (16.11: hashli platforma.<hash>.js|css — keshdan birinchi) · v13 (30.10: /od/ chetlab o'tiladi) · v12 (10.10) — versiyali fayllar (?v=) keshdan birinchi (o'zgarmas), qolganlari network-first (3 s kutish), oflaynda keshdan.
 // v9: sahifa uchun 4 s tarmoq kutish (sekin Wi-Fi da keshdan tez ochiladi), ?room=... manzillari
 //     bitta kalitga keltiriladi (kesh cheksiz o'smaydi), API va WebSocket'ga tegilmaydi.
-const C = 'doyse-v11';   // tezlik-v6: eski keshlar activate da o'chiriladi
+const C = 'doyse-v12';   // 17.11: v11 da hashli JS o'rniga HTML (SPA fallback) keshlanib qolgan bo'lishi mumkin — tozalanadi   // tezlik-v6: eski keshlar activate da o'chiriladi
 
 self.addEventListener('install', () => { self.skipWaiting(); });
 self.addEventListener('activate', e => {
@@ -33,10 +33,11 @@ self.addEventListener('fetch', e => {
   e.respondWith((async () => {
     const key = keyOf(req, u), nav = req.mode === 'navigate';
     const fixed = u.searchParams.has('v') || /\/platforma\.[0-9a-f]{10}\.(js|css)$/.test(u.pathname);   // 16.11: nomida tarkib hashi — o'zgarmas
-    if (!nav && fixed) { const hit = await caches.match(key); if (hit) return hit; }   // ?v= — fayl o'zgarsa versiya oshadi
+    const html = r => /text\/html/.test(r.headers.get('content-type') || '');   // 17.11: fayl yo'q bo'lsa Pages index.html qaytaradi — JS/CSS o'rniga keshlanmasin
+    if (!nav && fixed) { const hit = await caches.match(key); if (hit && !html(hit)) return hit; }   // ?v= — fayl o'zgarsa versiya oshadi
     const net = fetch(req).then(async r => {
       if (r.redirected) { const body = await r.blob(); r = new Response(body, { status: r.status, statusText: r.statusText, headers: r.headers }); }
-      if (r.ok && (r.type === 'basic' || r.type === 'default')) { const cp = r.clone(); caches.open(C).then(async c => { await c.put(key, cp);
+      if (r.ok && (r.type === 'basic' || r.type === 'default') && (nav || !html(r))) { const cp = r.clone(); caches.open(C).then(async c => { await c.put(key, cp);
         if (u.searchParams.has('v')) for (const k of await c.keys()) { const x = new URL(k.url); if (x.pathname === u.pathname && x.search !== u.search) c.delete(k); }   // eski versiyalar to'planmasin
       }).catch(() => {}); }
       return r;
