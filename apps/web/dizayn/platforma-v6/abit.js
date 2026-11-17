@@ -181,6 +181,7 @@ function exam(slug) { ap('mashq.start', { slug }).then(r => { if (r?.id) locatio
 /* ---------- birinchi kirish: 3 ekranli tanishtiruv ---------- */
 function intro() {
   if (ls('ab_intro') || document.querySelector('.ab-ov')) return;
+  ls('ab_intro', '1');   // 17.11 (egasi): tanishtiruv faqat bir marta — yopilmasa ham qayta chiqmaydi
   const SL = [['salom', 'Bugun', 'Har kuni 3 qadam. Qaysi biridan boshlash — oʻzingiz tanlaysiz.'], ['oylayapti', 'Yoʻl', 'Bekatni bosing, oʻyinlarni tanlang. Foiz oʻssa — yulduz va toj.'], ['golib', 'Imtihon', 'Variantlar haqiqiy imtihon formatida. Tayyor boʻlganda yeching.']];
   let n = 0; const ov = document.createElement('div'); ov.className = 'ab-ov'; document.body.appendChild(ov);
   const draw = () => { const [m, t, b] = SL[n]; ov.innerHTML = `<div class="ab-ls ab-in" role="dialog" aria-label="Tanishtiruv">${XD(m, 120)}<div class="ab-lp">${SL.map((_, k) => `<i class="${k === n ? 'on' : ''}"></i>`).join('')}</div><h3>${t}</h3><p>${b}</p><div class="ab-lr"><button class="ab-b" data-l="1">${n === 2 ? 'Boshladik' : 'Keyingi'}</button></div></div>`; };

@@ -1,0 +1,66 @@
+/* 17.11 (egasi 6-poll): kirgan foydalanuvchi sahifalari WOW tilida (wow17 bilan bir xil): krem qog'oz, zich qora sarlavha + sariq marker,
+   3D Doysecha, qog'oz varaqlar. Faqat html.w18on (kirgan) holatida. Shriftlar — wow17.css (Dg17, Ds17, Dh17). */
+html.w18on{--w18p:#FBF8F0;--w18s:#FFFEFA;--w18m:#EFD9A0;--w18i:#111;--w18r:#E2D9C3;--w18y:#F5B400;--w18lift:0 1px 0 rgba(17,17,17,.07),0 14px 22px -14px rgba(70,45,0,.42)}
+html.w18on body{background:var(--w18p)}
+.w18{display:flex;flex-direction:column;gap:22px;padding:8px 0 40px;color:var(--w18i)}
+
+/* sarlavha: chapda katta zich sarlavha + sariq marker, o'ngda 3D Doysecha */
+.w18h{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:16px;margin:4px 0 18px}
+.w18h h1{font:800 clamp(2.1rem,5.4vw,4.4rem)/.92 Dg17,system-ui,sans-serif;font-stretch:75%;letter-spacing:-.02em;margin:0;color:var(--w18i)}
+.w18h h1 em{font:italic 400 1.04em/.95 Ds17,"Times New Roman",serif;letter-spacing:-.02em;padding:0 .1em 0 .04em;-webkit-box-decoration-break:clone;box-decoration-break:clone;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M2 8C40 3 120 7 198 4L199 33C150 38 60 34 1 37Z' fill='%23F5B400'/%3E%3C/svg%3E") no-repeat 0 72%/100% 60%}
+.w18dc{width:clamp(110px,16vw,220px);height:auto;filter:drop-shadow(0 14px 14px rgba(70,45,0,.22))}
+.w18home .w18dc{width:clamp(130px,19vw,260px)}
+.w18tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.w18tags span{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;background:#FFE680;font:600 1.15rem/1 Dh17,cursive;transform:rotate(-1deg);box-shadow:1px 8px 10px -8px rgba(70,45,0,.5)}
+.w18tags span:nth-child(2){transform:rotate(1.2deg);background:var(--w18s)}.w18tags span:nth-child(3){transform:rotate(-.6deg);background:var(--w18m)}
+.w18tags svg{width:16px;height:16px}
+
+/* qog'oz varaq */
+.w18sh{position:relative;display:block;background:var(--w18s);border-radius:4px;box-shadow:var(--w18lift);padding:22px 22px 20px;color:var(--w18i);text-decoration:none}
+.w18sh header{font:700 .78rem/1 "Times New Roman",Times,serif;letter-spacing:.14em;padding-bottom:10px;margin-bottom:12px;border-bottom:1.5px solid var(--w18i)}
+.w18sh h2{font:800 clamp(1.4rem,2.6vw,2rem)/1.05 Dg17,system-ui,sans-serif;font-stretch:80%;margin:0 0 8px}
+.w18sh p{margin:0 0 14px;color:#4A463E;font-size:1rem;line-height:1.45}
+.w18tab{position:absolute;top:-14px;left:18px;padding:5px 12px 6px;background:var(--w18m);border-radius:6px 6px 0 0;font:700 .8rem/1 Dg17,system-ui,sans-serif}
+.w18clip{position:absolute;top:-12px;right:26px;width:18px;height:44px;border:3px solid #9A9A9A;border-radius:10px;border-bottom-color:transparent}
+.w18task{border-left:6px solid var(--w18y)}
+.w18task h2{font-size:clamp(1.7rem,3.4vw,2.6rem)}
+.w18b{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;background:var(--w18i);color:#fff !important;border-radius:999px;font:700 1rem/1 Dg17,system-ui,sans-serif;text-decoration:none;border:0}
+.w18b svg{width:16px;height:16px}
+.w18bw{background:transparent;color:var(--w18i) !important;padding:0;min-height:0;text-decoration:underline;text-underline-offset:4px}
+.w18two{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:10px}
+.w18meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.w18cta{display:flex;flex-wrap:wrap;gap:10px}
+.w18cta a{min-height:46px}
+.w18kz{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:start}
+.w18kzi{display:block;width:120px;aspect-ratio:3/4;border-radius:3px;background:var(--im,linear-gradient(135deg,#FFE7A3,#F5B400)) center/cover;box-shadow:0 6px 10px -6px rgba(0,0,0,.35);transform:rotate(-2deg)}
+@media (max-width:760px){.w18two{grid-template-columns:1fr}.w18h{grid-template-columns:1fr auto}.w18kz{grid-template-columns:84px 1fr}.w18kzi{width:84px}.w18sh{padding:18px 16px}}
+
+/* boshqa sahifalar: eski 2D sahnalar, takroriy sarlavhalar va Shaffoflik yashiriladi */
+html[data-w18=talaba] .dsy-rm{display:none}
+html[data-w18=talaba] .dsy-stage{grid-template-columns:1fr !important;min-height:0 !important;background:var(--w18s) !important;box-shadow:var(--w18lift) !important;border:0 !important}
+html[data-w18=abituriyent] .o3bg{display:none}
+html[data-w18=abituriyent] .ab-hero{background:var(--w18s) !important;box-shadow:var(--w18lift) !important;min-height:0 !important}
+html[data-w18=ekspert] .ak2-hd h1,html[data-w18=profil] header.rh4>h1{display:none}
+html[data-w18=profil] .rw10,html[data-w18=profil] #s9-fan{display:none}
+html[data-w18] .pgb17{display:none}
+html[data-w18=ekspert] .w18soon{order:9;opacity:.72}
+html[data-w18=ekspert] .ak2-grid{display:grid}
+/* reyting: fan filtri bitta gorizontal qatorda — jadval darhol ko'rinadi */
+html[data-w18=reyting] #vw .fc2{display:flex !important;flex-direction:row !important;flex-wrap:nowrap !important;max-height:none !important;overflow-x:auto;gap:6px;padding-bottom:6px;scrollbar-width:thin}
+html[data-w18=reyting] #vw .fc2 .fch{flex:none !important;width:auto !important;white-space:nowrap}
+/* sayt qatlamlari (ios26/glass) h1/h2/em shriftini !important bilan bosadi — WOW shriftlari ustun tursin */
+html.w18on #vw .w18h h1{font-family:Dg17,system-ui,sans-serif !important;font-weight:800 !important;font-stretch:75% !important;font-size:clamp(2.1rem,5.4vw,4.4rem) !important;line-height:.92 !important;letter-spacing:-.02em !important}
+html.w18on #vw .w18h h1 em{font-family:Ds17,"Times New Roman",serif !important;font-style:italic !important;font-weight:400 !important;font-stretch:100% !important;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M2 8C40 3 120 7 198 4L199 33C150 38 60 34 1 37Z' fill='%23F5B400'/%3E%3C/svg%3E") no-repeat 0 72%/100% 60% !important;color:var(--w18i) !important}
+html.w18on #vw .w18sh h2{font-family:Dg17,system-ui,sans-serif !important;font-weight:800 !important;font-stretch:80% !important}
+html.w18on #vw .w18sh header{font-family:"Times New Roman",Times,serif !important}
+html.w18on #vw .w18tags span{font-family:Dh17,cursive !important;font-weight:600 !important;font-size:1.2rem !important}
+html.w18on #vw .w18b,html.w18on #vw .w18tab{font-family:Dg17,system-ui,sans-serif !important;font-weight:700 !important}
+/* glass.css @layer lg shriftni `font-family: var(--f-sys) !important` bilan bosadi (qatlamdagi !important ustun) — o'zgaruvchining o'zini almashtiramiz */
+html.w18on #vw .w18h h1,html.w18on #vw .w18sh h2,html.w18on #vw .w18b,html.w18on #vw .w18tab{--f-sys:Dg17,system-ui,sans-serif}
+html.w18on #vw .w18h h1 em{--f-sys:Ds17,"Times New Roman",serif}
+html.w18on #vw .w18sh header{--f-sys:"Times New Roman",Times,serif}
+html.w18on #vw .w18tags span{--f-sys:Dh17,cursive}
+html[data-w18=reyting] #vw .fc2{align-items:center !important;height:auto !important}
+html[data-w18=reyting] #vw .fc2 .fch{height:auto !important;min-height:38px !important;padding:6px 14px !important;border-radius:999px !important;aspect-ratio:auto !important}
