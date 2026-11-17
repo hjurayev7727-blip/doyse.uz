@@ -562,14 +562,14 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
 .pt .pi{position:absolute;right:6px;top:6px;width:50px;height:50px;border-radius:14px;background:var(--im) center/cover no-repeat;opacity:.95;pointer-events:none}
 .pt .pi.md{border-radius:50%}
 .pt.pim>b,.pt.pim>span{position:relative;max-width:calc(100% - 8px)}
-/* 17.11: Sozlamalar — chizilgan ikonka o'rniga 3D ikonka (img/sz-*), har plitka o'z ohangida, qora hoshiya (DOYSE kartasi) */
-.tiles.sz button{position:relative;overflow:hidden;min-height:118px;padding:12px 12px 12px!important;border:2px solid var(--k-ink);background:var(--tc,var(--k-card));box-shadow:0 3px 0 var(--k-ink)}
-.tiles.sz button:active{transform:translateY(2px);box-shadow:0 1px 0 var(--k-ink)}
-.tiles.sz .e3{width:54px;height:54px;object-fit:contain;margin:-2px 0 2px -4px;filter:drop-shadow(0 4px 6px color-mix(in srgb,var(--k-ink) 18%,transparent))}
-.tiles.sz small{color:color-mix(in srgb,var(--k-ink) 62%,transparent)}
-.tiles.sz .t1{--tc:color-mix(in srgb,var(--k-brand) 26%,var(--k-card))}
-.tiles.sz .t2{--tc:color-mix(in srgb,var(--k-sky) 22%,var(--k-card))}
-.tiles.sz .t3{--tc:color-mix(in srgb,var(--k-grn) 18%,var(--k-card))}
-.tiles.sz .t4{--tc:color-mix(in srgb,var(--k-red) 12%,var(--k-card))}
-.tiles.sz .t5{--tc:color-mix(in srgb,var(--k-gold1) 22%,var(--k-card))}
-.tiles.sz .t6{--tc:color-mix(in srgb,var(--k-mute) 14%,var(--k-card))}
+/* 17.11 (6-poll): Sozlamalar — ixcham ro'yxat (szList), sarlavhada ⚡ oddiy rejim */
+.szl{padding:2px 12px!important;display:flex;flex-direction:column}
+.szr{display:flex!important;align-items:center;gap:10px;min-height:50px;width:100%;text-align:left!important;border-bottom:1px solid var(--k-line)}
+.szr:last-child{border-bottom:0}
+.szr img{width:28px;height:28px;object-fit:contain;flex:none}
+.szr b{flex:1;font-size:.9062rem;font-weight:800}
+.szr .sm{max-width:45%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.szr .tg2{display:block}
+.szr[aria-checked="true"] .tg2{background:var(--k-grn-d)}.szr[aria-checked="true"] .tg2::after{left:21px}
+.pill.ltb{padding:5px 9px;font-size:1rem}
+.pill.ltb[aria-checked="true"]{background:var(--k-brand);border-color:var(--k-ink)}
