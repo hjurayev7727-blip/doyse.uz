@@ -64,3 +64,51 @@ html.w18on #vw .w18sh header{--f-sys:"Times New Roman",Times,serif}
 html.w18on #vw .w18tags span{--f-sys:Dh17,cursive}
 html[data-w18=reyting] #vw .fc2{align-items:center !important;height:auto !important}
 html[data-w18=reyting] #vw .fc2 .fch{height:auto !important;min-height:38px !important;padding:6px 14px !important;border-radius:999px !important;aspect-ratio:auto !important}
+
+/* ---------- 17.11 kech: Mini App tili saytda (apps/telegram/src/m6.css dan) — oq karta, 2px qora hoshiya, «qadam» soya, sariq vazifa kartasi ---------- */
+html.w18on{--m18i:#111;--m18y:#F5B400;--m18l:#FFE7A3;--m18w:#fff;--m18mu:#5B574F;--m18line:#E6E1D6}
+.m18home{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:12px 0 40px;max-width:1100px;margin:0 auto}
+.m18home>.m18greet,.m18home>.m18hero{grid-column:1/-1}
+.m18home>.m18two{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.m18,.m18hero,.m18greet{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:6px;padding:18px 20px;border:2px solid var(--m18i);border-radius:22px;background:var(--m18w);box-shadow:0 4px 0 var(--m18i);color:var(--m18i);text-decoration:none;transition:transform .12s,box-shadow .12s}
+a.m18:hover,.m18btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--m18i)}
+a.m18:active,.m18btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--m18i)}
+.m18greet{min-height:clamp(170px,22vw,250px);justify-content:center;background:linear-gradient(90deg,#FFF8E7 30%,rgba(255,248,231,0) 62%),var(--im) right center/cover no-repeat,var(--m18l)}
+.m18greet.tun{background:linear-gradient(90deg,#141B33 30%,rgba(20,27,51,0) 62%),var(--im) right center/cover no-repeat,#141B33;color:#fff}
+.m18greet>div{max-width:52%;display:flex;flex-direction:column;gap:6px}
+.m18greet b{font:800 clamp(1.8rem,3.6vw,2.8rem)/1.05 Dg17,system-ui,sans-serif;font-stretch:80%}
+.m18greet span{font-weight:600;opacity:.75}
+.m18tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.m18tags span{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:2px solid var(--m18i);border-radius:999px;background:var(--m18w);color:var(--m18i);font-weight:800;opacity:1}
+.m18tags svg,.m18pill svg{width:16px;height:16px}
+.m18hero{background:var(--m18y);gap:14px;padding:22px 24px}
+.m18row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.m18k{font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.m18big{display:block;font:800 clamp(2.2rem,4.4vw,3.4rem)/1 Dg17,system-ui,sans-serif;font-stretch:80%;margin:4px 0}
+.m18sm{font-size:.95rem;font-weight:700;opacity:.8}
+.m18pill{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:var(--m18w);border:2px solid var(--m18i);font-weight:800;white-space:nowrap}
+.m18path{position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:4px;padding-top:58px}
+.m18path::before{content:"";position:absolute;left:10px;right:24px;bottom:11px;border-top:3px dashed rgba(17,17,17,.45)}
+.m18stw{position:relative;display:flex;justify-content:center}
+.m18st{position:relative;display:block;width:24px;height:24px;border-radius:50%;background:var(--m18w);border:3px solid var(--m18i)}
+.m18st.on{background:var(--m18i)}
+.m18walk{position:absolute;bottom:calc(100% + 2px);left:50%;transform:translateX(-50%);width:62px;height:auto;animation:m18w 1.6s ease-in-out infinite;pointer-events:none}
+@keyframes m18w{50%{transform:translate(-50%,-5px)}}
+.m18chest svg{width:30px;height:30px}
+.m18btn{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:999px;background:var(--m18i);color:#fff !important;font:800 1.1rem/1 Dg17,system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 0 rgba(0,0,0,.35)}
+.m18pt{min-height:150px;padding-right:110px}
+.m18pt b{font:800 1.4rem/1.1 Dg17,system-ui,sans-serif}
+.m18pt b.m18n{font-size:2.6rem}
+.m18pi{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:84px;height:84px;border-radius:18px;background:var(--im) center/cover no-repeat}
+.m18pi.m18md{border-radius:50%}
+.m18kz{grid-column:1/-1;flex-direction:row;align-items:center;gap:18px;background:#FFF8E7}
+.m18kz b{display:block;font:800 1.5rem/1.15 Dg17,system-ui,sans-serif;margin:4px 0}
+@media (max-width:760px){.m18home{grid-template-columns:1fr}.m18home>.m18two{grid-template-columns:1fr}.m18greet>div{max-width:64%}.m18pt{padding-right:96px}.m18walk{width:46px}.m18st{width:18px;height:18px}}
+@media (prefers-reduced-motion:reduce){.m18walk{animation:none}}
+/* glass @layer lg shriftni var(--f-sys) bilan bosadi */
+html.w18on #vw .m18greet b,html.w18on #vw .m18big,html.w18on #vw .m18pt b,html.w18on #vw .m18kz b,html.w18on #vw .m18btn{--f-sys:Dg17,system-ui,sans-serif;font-family:Dg17,system-ui,sans-serif !important}
+
+/* boshqa sahifalardagi kartalar ham Mini App kartasi kabi */
+html.w18on #vw .dsy-card,html.w18on #vw .ab-hero,html.w18on #vw .ab-sec .ab-cd,html.w18on #vw .sb4x,html.w18on #vw .stu-card,html.w18on #vw .stu-flow>div,html.w18on #vw .ak2-grid>*,html.w18on #vw .cd.gl,html.w18on #vw .yng-card,html.w18on #vw #gglk3{
+ border:2px solid var(--m18i) !important;border-radius:20px !important;box-shadow:0 4px 0 var(--m18i) !important;background:var(--m18w) !important;backdrop-filter:none !important;-webkit-backdrop-filter:none !important}
+html[data-w18=talaba] #vw .dsy-stage{border:0 !important;box-shadow:none !important;background:transparent !important;padding:0 !important}

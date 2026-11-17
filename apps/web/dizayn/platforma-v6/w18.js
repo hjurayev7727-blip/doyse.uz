@@ -11,36 +11,43 @@ const W18H = {   // sahifa sarlavhasi: [sarlavha (em — sariq marker), Doysecha
   ekspert: () => ['Amaliyot uchun <em>kurslar</em>', 'd-ekspert'],
   ustoz: () => ['Darsingiz <em>sehrli</em> bo‘lsin', 'd-ustoz'],
   profil: () => [`${esc(ME.name || 'Profil')} <em>profili</em>`, 'd-' + w18rol()],
-  reyting: () => ['Haftalik <em>reyting</em>', 'd-talaba'],
+  reyting: () => ['Haftalik <em>reyting</em>', 'r17:n-top3'],
 };
-const w18hd = (h, img) => `<section class="w18h" data-w18><div class="w18t"><h1>${h}</h1></div><img class="w18dc" src="${w18i(img)}" alt="" width="220" height="220" decoding="async"></section>`;
+const w18hd = (h, img) => `<section class="w18h" data-w18><div class="w18t"><h1>${h}</h1></div><img class="w18dc" src="${img.startsWith('r17:') ? '/sayt/r17/' + img.slice(4) + '.webp?v=' + IMH : w18i(img)}" alt="" width="220" height="220" decoding="async"></section>`;
 
-function w18scene(rol) {
-  if (rol === 'talaba') {   // talaba.js o'z blokida (DY/stage tashqariga chiqmaydi) — dosye stoliga yo'l
-    const n = Object.keys(typeof MYRES !== 'undefined' ? MYRES : {}).length;
-    return `<section class="w18sh w18sc"><span class="w18tab">Talaba</span><header>ISH PAPKASI</header><h2>Dosye stoli</h2><p>${n ? n + ' ta mashq natijangiz saqlangan. Oxirgi mavzudan davom eting.' : 'Fan va mavzu tanlang — birinchi dosyeni oching.'}</p><div class="w18cta"><a class="w18b" href="#/talaba">Davom etish</a><a class="w18b w18bw" href="#/fanlar">Fanlar ›</a></div></section>`;
-  }
-  const S = {
-    abituriyent: ['JAVOBLAR VARAQASI', 'Milliy sertifikat — kunlik reja', 'Har kuni 3 qadam: savollar, xatolar ustida ishlash va kunlik test.', '#/abituriyent', 'Rejani ochish'],
-    ustoz: ['DOSKA', 'Studiya', 'Mavzu tanlang — tayyor dars, doskada QR va jurnal.', '#/ustoz', 'Studiyani ochish'],
-    ekspert: ['KURSLAR DASTASI', 'Ekspert kurslari', 'Amaliyotchi yurist uchun qisqa kurslar.', '#/ekspert', 'Kurslarni ko‘rish'],
-  }[rol];
-  return `<section class="w18sh w18sc"><span class="w18tab">${S[0] === 'DOSKA' ? 'Ustoz' : rol === 'ekspert' ? 'Ekspert' : 'Abituriyent'}</span><header>${S[0]}</header><h2>${S[1]}</h2><p>${S[2]}</p><div class="w18cta"><a class="w18b" href="${S[3]}">${S[4]}</a></div></section>`;
+/* 17.11 kech (egasi: «Mini App'ni chiroyli qildik — stildan o'rgansak»): Bosh Mini App tilida — vaqtga mos salom sahnasi,
+   sariq «Bugungi vazifa» kartasi (bekatlar yo'li, yuruvchi Doysecha, sandiq), Juft seriya + Haftalik o'rin, Kunning ishi.
+   Ma'lumot — Mini App bilan bir xil v33.home (dt, seriya, juft). Takrorlar olib tashlandi (Dosye stoli kartasi, «Kunning ishi» ikki marta). */
+let H18 = null, H18L = 0;
+function w18load() {
+  if (H18L || typeof STOK === 'undefined' || !STOK) return; H18L = 1;
+  api({ a: 'v33.home', stok: STOK }).then(r => { if (r && r.ok) { H18 = r; if (/^#?\/?$/.test(location.hash) && !guest) route(); } }).catch(() => {});
 }
+const w18s = n => `/sayt/w18/${n}.webp?v=${IMH}`;
 function w18kz() {
   const L = typeof KZ3 !== 'undefined' ? Object.entries(KZ3) : []; if (!L.length) return '';
   const d = new Date(), [k, K] = L[(d.getFullYear() * 400 + d.getMonth() * 31 + d.getDate()) % L.length];   // kunga bitta, hamma uchun bir xil
   const im = window.R17?.k[k] ? ` style="--im:${R17.im('k-' + k)}"` : '';
-  return `<a class="w18sh w18kz" href="#/kazus/${k}"><i class="w18kzi"${im}></i><div><header>KUNNING ISHI · ${esc(K.fanN || '')}</header><h2>${esc(K.title)}</h2><p>${esc(K.mavzu || '')}${K.min ? ' · ≈ ' + K.min + ' daqiqa' : ''}</p><span class="w18b w18bw">Ishni ochish ›</span></div></a>`;
+  return `<a class="m18 m18kz" href="#/kazus/${k}"><i class="w18kzi"${im}></i><div><span class="m18k">Kunning ishi · ${esc(K.fanN || '')}</span><b>${esc(K.title)}</b><span class="m18sm">${esc(K.mavzu || '')}${K.min ? ' · ≈ ' + K.min + ' daqiqa' : ''} ›</span></div></a>`;
 }
 function w18home() {
-  const rol = w18rol(), nm = w18nm();
-  return `<div class="w18 w18home">
- <section class="w18h"><div class="w18t"><h1>Salom${nm ? ', ' + nm : ''}! <em>Bugun ham bir qadam</em></h1>
-  <div class="w18tags"><span>${ic('fire')} ${ME.streak || 0} kun seriya</span><span>${ic('coin')} ${fmt(ME.coin || 0)} coin</span><span>${ic('star')} ${rankOf(ME.xp || 0)[1]} liga</span></div></div>
-  <img class="w18dc" src="${w18i('d-' + rol)}" alt="" width="260" height="260" decoding="async"></section>
- <section class="w18sh w18task"><span class="w18clip" aria-hidden="true"></span><header>BUGUNGI VAZIFA</header><h2>Kun testi va Kunning ishi</h2><p>Har kuni yangi savollar — aralash mavzulardan.</p><a class="w18b" href="#/kunlik">${ic('play')} Boshlash</a></section>
- <div class="w18two">${w18scene(rol)}${w18kz()}</div>
+  w18load();
+  const H = H18 || {}, dt = H.dt || {}, N = dt.n || 10, done = !!dt.done, n = done ? N : Math.min(N, dt.answered || 0), st = H.streak || {}, P = H.pair;
+  const hr = new Date().getHours(), tz = hr >= 5 && hr < 11 ? ['tong', 'Xayrli tong'] : hr < 17 ? ['kun', 'Xayrli kun'] : hr < 21 ? ['kech', 'Xayrli kech'] : ['tun', 'Xayrli tun'], nm = w18nm();
+  const D = new Date(), WD = ['Yakshanba', 'Dushanba', 'Seshanba', 'Chorshanba', 'Payshanba', 'Juma', 'Shanba'], MO = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
+  const ser = (st.streak ?? st.cur ?? ME.streak) || 0, place = ME.place || 0;
+  return `<div class="m18home">
+ <section class="m18greet ${tz[0]}" style="--im:url(${w18s('g-' + tz[0])})"><div><b>${tz[1]}${nm ? ', ' + nm : ''}</b><span>${WD[D.getDay()]}, ${D.getDate()}-${MO[D.getMonth()]}</span>
+  <div class="m18tags"><span>${ic('fire')} ${ser} kun</span><span>${ic('coin')} ${fmt(H.coins ?? ME.coin ?? 0)}</span><span>${ic('star')} ${rankOf(ME.xp || 0)[1]}</span></div></div></section>
+ <section class="m18hero"><div class="m18row"><div><span class="m18k">Bugungi vazifa</span><b class="m18big">${done ? 'Bajarildi ✓' : N + ' savol'}</b><span class="m18sm">${done ? 'Ertaga yangi yo‘l' + (dt.right != null ? ' · ' + dt.right + ' / ' + N + ' to‘g‘ri' : '') : '≈ ' + Math.max(2, Math.round(N * 0.6)) + ' daqiqa · aralash mavzulardan'}</span></div>${ser ? `<span class="m18pill">${ic('fire')} ${ser} kun</span>` : ''}</div>
+  <div class="m18path" role="img" aria-label="Bugungi yo‘l: ${n} / ${N}">${Array.from({ length: N }, (_, k) => `<span class="m18stw"><i class="m18st${k < n ? ' on' : ''}"></i>${k === n && !done ? `<img class="m18walk" src="${w18i('d-talaba')}" alt="">` : ''}</span>`).join('')}<span class="m18stw m18chest">${ic('coin')}</span></div>
+  <div class="m18row m18sm"><span>${n} / ${N}</span><span>${done ? '✓' : '+10 coin'}</span></div>
+  <a class="m18btn" href="#/kunlik">${done ? 'Natijani ko‘rish' : n ? '▶ Davom etish' : '▶ Boshlash'}</a></section>
+ <div class="m18two">
+  <a class="m18 m18pt" href="#/duel"><i class="m18pi" style="--im:url(${w18s('g-juft')})"></i><span class="m18k">Juft seriya</span><b>${P ? (P.n || 0) + ' kun' : 'Do‘st bilan'}</b><span class="m18sm">${P ? esc(P.name) + ' bilan ›' : 'Do‘st toping — seriya birga o‘sadi ›'}</span></a>
+  <a class="m18 m18pt" href="#/reyting"><i class="m18pi m18md" style="--im:url(/sayt/r17/n-top3.webp?v=${IMH})"></i><span class="m18k">Haftalik o‘rin</span><b class="m18n">${place ? '#' + place : '—'}</b><span class="m18sm">${place ? 'To‘liq reyting ›' : 'Bu hafta mashq qiling — reytingga kirasiz ›'}</span></a>
+ </div>
+ ${w18kz()}
 </div>`;
 }
 
