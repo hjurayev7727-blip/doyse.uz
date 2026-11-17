@@ -112,6 +112,7 @@ async function build() {
   // 16.11: Mashq'dagi fan muqovasi (m6.js fcov) — saytning fan muqovalari; kurs (k-*) va banner (b-*) rasmlari kerak emas
   fs.cpSync(path.join(SITE, 'sayt/muqova'), path.join(DIST, 'muqova'), { recursive: true, filter: f => !/[\\/](?:[kb]-[^\\/]*|[^\\/]+\.jpg)$/.test(f) });
   // 17.11: saytdagi 3D rasmlar (sayt/r17) — nishon medallari (n-*), do'kon predmetlari (d-*) va 3 banner; CSP img-src 'self' bo'lgani uchun o'z domenidan
+  fs.cpSync(path.join(SITE, 'oyin/m'), path.join(DIST, 'tm'), { recursive: true });   // 17.11: mavzu oynasi tepasidagi mavzu rasmi (<fan>-<mavzu>.webp)
   fs.cpSync(path.join(SITE, 'sayt/r17'), path.join(DIST, 'r17'), { recursive: true, filter: f => !/\.webp$/.test(f) || /[\\/](?:[nd]-[^\\/]+|b-(?:musobaqa|reyting|dars))\.webp$/.test(f) });
   for (const f of RECOLOR) {
     const p = path.join(DIST, f), r = recolor(fs.readFileSync(p, 'utf8'));
