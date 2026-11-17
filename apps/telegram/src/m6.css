@@ -546,3 +546,5 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
 .shop button span img{width:56px;height:56px;object-fit:cover;border-radius:14px;display:block}
 .r17b{height:118px;border-radius:var(--rad);background:center/cover no-repeat var(--k-chip);border:1.5px solid var(--k-line);flex-shrink:0}
 .dk2.sud{background-image:linear-gradient(color-mix(in srgb,var(--k-dark) 86%,transparent),color-mix(in srgb,var(--k-dark) 62%,transparent)),url(r17/b-musobaqa.webp);background-size:cover;background-position:center}
+.book{background:linear-gradient(180deg,color-mix(in srgb,var(--cc) 10%,transparent) 20%,color-mix(in srgb,var(--k-dark) 88%,transparent) 78%),var(--im) center/cover no-repeat,var(--cc)}   /* 17.11: fan muqovasi kitob kartasida (muqova/<fan>.webp); rasm bo'lmasa — avvalgi rang */
+.book.dk{color:var(--k-white)}.book.dk .pg{background:var(--k-wh35)}.book.dk .pg i{background:var(--k-white)}
