@@ -119,9 +119,11 @@ const csvSave = (name, L) => { const q = v => `"${String(v ?? '').replace(/"/g, 
 
 /* ----- kutubxona: bank sonlari, AI, o'yin dunyolari ----- */
 const SH = ['Oʻyinlar', 'Kazuslar', 'Metodikalar', 'Tayyor darslar'];
+// 18.11 (egasi: «bu yerda rasm bo'lishi kerak edi»): sayt/oyin/<id>.webp — 17.11 da chizilgan o'yin fonlari (oyin3core.js plitkalari bilan bir xil)
+const OYIM = new Set(['ana', 'bal', 'byuro', 'court', 'dalil', 'fish', 'gold', 'hang', 'juft', 'kodeks', 'maze', 'mill', 'mole', 'norma', 'ord', 'plane', 'quiz', 'race', 'surv', 'tas', 'tower', 'xot', 'yol']);
 function shelf() {
   const card = (c, ic, h, p, ft) => `<div class="stu-card stu-lib"><div class="stu-cv" style="--c:var(--stu-${c})">${I(IC[ic], 34)}</div><b>${h}</b><small>${p}</small><div class="stu-ft">${ft}</div></div>`, add = v => B('sm', act('addlib', v), `${I(IC.plus, 16)}Darsga qoʻshish`);
-  if (SHELF === 0) return `<div class="stu-gg">${kinds().map(t => `<button class="stu-gt" ${act('addlib', `zanjir|${t[0]}|${t[2]}|${t[5] || 8}`)}>${wt(t[0], 1).replace('<div class="stu-wi">', `<span class="stu-gi" style="--c:${A.col[t[0]]}">${t[1]}</span><div class="stu-wi">`)}<span class="stu-gp"><b>${esc(t[2])}</b><small>${esc(t[3])}</small></span></button>`).join('')}</div>` +
+  if (SHELF === 0) return `<div class="stu-gg">${kinds().map(t => `<button class="stu-gt${OYIM.has(t[0]) ? ' stu-im' : ''}"${OYIM.has(t[0]) ? ` style="--im:url(/sayt/oyin/${t[0]}.webp?v=${IMH})"` : ''} ${act('addlib', `zanjir|${t[0]}|${t[2]}|${t[5] || 8}`)}>${wt(t[0], 1).replace('<div class="stu-wi">', `<span class="stu-gi" style="--c:${A.col[t[0]]}">${t[1]}</span><div class="stu-wi">`)}<span class="stu-gp"><b>${esc(t[2])}</b><small>${esc(t[3])}</small></span></button>`).join('')}</div>` +
     `<p class="stu-mu">Oʻz mashqingiz: <a href="#/yarat">yaratish</a> · <a href="#/creator">mashqlarim</a></p>`;
   if (SHELF === 1) { const set = cur()?.set || '', K = Object.entries(KZ3).sort((a, c) => (`${c[1].fan}-${c[1].t}` === set) - (`${a[1].fan}-${a[1].t}` === set));
     return `<div class="stu-grid">${card('kazus', 'kazus', 'Oʻz kazusingiz', 'Matni doskada chiqadi', add('kazus||Kazus muhokamasi|12'))}${K.map(([id, k]) => card('kazus', 'kazus', esc(k.title), esc(k.mavzu || ''), add(`kazus|${id}|${k.title}|${k.min || 10}`))).join('')}</div>`; }

@@ -202,3 +202,6 @@
  .stu-room{padding:16px 10px 22px}.stu-room .stu-desks{grid-template-columns:repeat(4,1fr);gap:14px 6px}.stu-room .stu-desk .o3per{width:48px!important;height:48px!important}.stu-b.stu-lg{width:100%}.stu-ai{grid-template-columns:1fr}
  .stu-ef{padding:12px}.stu-ef .stu-vote{grid-template-columns:1fr 1fr}.stu-ef .stu-sc{display:none}.stu-kp{grid-template-columns:1fr 1fr 1fr}}
 @media (prefers-reduced-motion:reduce){.stu *,.stum *{animation:none!important;transition:none!important}}
+/* 18.11: o'yin javonida chizilgan dunyo o'rniga 3D o'yin foni (sayt/oyin/<id>.webp) */
+.stu-gt.stu-im .stu-wt{background:var(--im) center/cover no-repeat !important}
+.stu-gt.stu-im .stu-wi{display:none !important}
