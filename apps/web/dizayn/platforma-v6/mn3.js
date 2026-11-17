@@ -163,7 +163,7 @@ const mn3BH={first:['Birinchi savolga javob bering','#/kashf'],q100:['100 ta sav
  streak7:['7 kun ketma-ket mashq qiling','#/talaba'],streak30:['30 kun ketma-ket mashq qiling','#/talaba'],exam:['Fan imtihonidan «a’lo» oling','#/imtihon'],top3:['Haftalik musobaqada TOP-3 ga kiring','#/musobaqa'],
  detective:['«Kunning ishi»ni oching','#/kazus'],duel:['Duelda g‘olib bo‘ling','#/duel'],ref:['Do‘stingizni taklif qiling','#/taklif']};
 const mn3Badge=(k,v,ts)=>{const m=/^(\S+)\s(.+)$/.exec(v)||['','🏅',v],h=mn3BH[k]||['','#/talaba'],tag=ts?'div':'a';
- return `<${tag} class="mn3bd gs8${ts?' on':''}"${ts?'':` href="${h[1]}"`}><span>${m[1]}</span><b>${esc(m[2])}</b><small>${ts?`Olingan: ${mn3Dt(ts)}`:esc(h[0])}</small></${tag}>`};
+ return `<${tag} class="mn3bd gs8${ts?' on':''}"${ts?'':` href="${h[1]}"`}><span${window.R17?.n[k]?` class="im17" style="--im:${R17.im('n-'+k)}"`:''}>${m[1]}</span><b>${esc(m[2])}</b><small>${ts?`Olingan: ${mn3Dt(ts)}`:esc(h[0])}</small></${tag}>`};
 const mn3Badges=async(a,g)=>{const r=await mn3Q('me.stats');if(!mn3On(g))return;
  if(!r.ok)return mn3Put(mn3Card('hechqisi','Nishonlar yuklanmadi',mn3Msg(r)));
  const got=Object.fromEntries((r.badges||[]).map(x=>[x.b,x.ts])),all=Object.entries(r.allBadges||{}),n=all.filter(([k])=>got[k]).length;
@@ -219,12 +219,12 @@ const mn3Item=(it,h,own)=>{const has=own.has(it.id),cos=it.id.slice(0,2),cnt=h.i
  if(has&&(cos==='fr'||cos==='th')){const on=h[cos]===it.id;act=`<button class="bn3 bs3 ${on?'bg3':'bp3'}" data-m3="equip" data-f="${cos}" data-v="${on?'':it.id}">${on?'Yechamiz':'Taqamiz'}</button>`}
  else if(it.id==='prem7'&&h.premAt>Date.now())act=`<small class="mn3nx">Yana ${mn3Dt(h.premAt)} dan</small>`;
  else act=`<button class="bn3 bs3 ${can?'bp3':'bg3'}" data-m3="buy" data-v="${it.id}"${can?'':' disabled'}>${emi('🪙',16)} ${mn3N(it.p)}</button>`;
- return `<div class="mn3it gs8${has?' own':''}"><span class="mn3ic">${it.ic}</span><b>${esc(it.n)}</b><small>${esc(it.d)}${cnt!=null?` · zaxirada ${cnt}`:''}</small>${act}</div>`};
+ return `<div class="mn3it gs8${has?' own':''}"><span class="mn3ic${window.R17?.d[it.id]?` im17" style="--im:${R17.im('d-'+it.id)}`:''}">${it.ic}</span><b>${esc(it.n)}</b><small>${esc(it.d)}${cnt!=null?` · zaxirada ${cnt}`:''}</small>${act}</div>`};
 const mn3ShopPaint=()=>{const h=mn3H,own=new Set(h.own||[]);
  mn3Put(`<div class="mn3wal gs8"><span>🪙</span><div><small>Hisobingiz</small><b>${mn3N(h.coins)} coin</b></div><p>Coinlar to‘g‘ri javoblar va musobaqa sovrinlaridan yig‘iladi.</p></div>
  <div class="mn3shop">${(h.shop||[]).map(it=>mn3Item(it,h,own)).join('')}</div><p class="nt3">Ramka va mavzu Telegram ilovasidagi profilingizda ko‘rinadi.</p>`)};
 mn3A.buy=d=>{const it=mn3H?.shop?.find(x=>x.id===d.v);if(!it)return;
- mdl(`<div class="mn3 mn3m"><span class="mn3ic">${it.ic}</span><h3>${esc(it.n)}</h3><p>${mn3N(it.p)} coin yechiladi. Qoladi: ${mn3N(mn3H.coins-it.p)}.</p><div class="mn3row"><button class="bn3 bp3" data-m3="buyok" data-v="${it.id}" data-x>Sotib olamiz</button><button class="bn3 bg3" data-x>Bekor qilamiz</button></div></div>`)};
+ mdl(`<div class="mn3 mn3m"><span class="mn3ic${window.R17?.d[it.id]?` im17" style="--im:${R17.im('d-'+it.id)}`:''}">${it.ic}</span><h3>${esc(it.n)}</h3><p>${mn3N(it.p)} coin yechiladi. Qoladi: ${mn3N(mn3H.coins-it.p)}.</p><div class="mn3row"><button class="bn3 bp3" data-m3="buyok" data-v="${it.id}" data-x>Sotib olamiz</button><button class="bn3 bg3" data-x>Bekor qilamiz</button></div></div>`)};
 mn3A.buyok=async d=>{const r=await mn3Q('shop.buy',{id:d.v});
  if(!r.ok)return toast(r.err==='coins'?`Yana ${mn3N(r.need-r.have)} coin kerak.`:r.err==='month'?`Keyingi xarid: ${mn3Dt(r.next)}`:mn3Msg(r));
  Object.assign(mn3H,{coins:r.coins},r.inv?{inv:r.inv}:{},r.own?{own:r.own}:{},r.premAt?{premAt:r.premAt}:{});
