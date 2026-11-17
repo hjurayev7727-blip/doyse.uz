@@ -188,7 +188,7 @@ html = '''<!doctype html>
 %(pl)s
 <script src="/lib/qrcode.min.js?v=10" defer></script>
 <script src="/%(js)s" defer></script>
-<script src="/himoya.js?v=2" defer></script>
+<script src="/himoya.js?v=3" defer></script>
 <style>@media(max-width:900px){.mtb{display:grid!important}}</style>
 </body>
 </html>
