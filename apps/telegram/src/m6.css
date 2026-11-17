@@ -540,3 +540,9 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
 @keyframes k-pseal{from{opacity:0;transform:rotate(-10deg) scale(1.4)}}
 @media (prefers-reduced-motion:reduce){.plan .pseal{animation:none}}
 .dz3{display:block;object-fit:contain;filter:drop-shadow(0 8px 10px var(--k-sh3d))}
+
+/* 17.11: saytdagi 3D rasmlar — nishon medali, do'kon predmeti, Sud zali foni, Reyting va Dars bannerlari (r17/, build.mjs) */
+.bx span img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+.shop button span img{width:56px;height:56px;object-fit:cover;border-radius:14px;display:block}
+.r17b{height:118px;border-radius:var(--rad);background:center/cover no-repeat var(--k-chip);border:1.5px solid var(--k-line);flex-shrink:0}
+.dk2.sud{background-image:linear-gradient(color-mix(in srgb,var(--k-dark) 86%,transparent),color-mix(in srgb,var(--k-dark) 62%,transparent)),url(r17/b-musobaqa.webp);background-size:cover;background-position:center}
