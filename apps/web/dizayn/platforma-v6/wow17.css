@@ -1,0 +1,13 @@
+/* 17.11 (WOW tahlili, 16-poll): mehmon Boshi shriftlari. Nomlar atayin boshqa — build_site.py shrift() «Bricolage»/«Instrument Serif» nomlarini tizim shriftiga almashtiradi.
+   Bricolage bu yerda wdth o'qi bilan (zich sarlavha), Caveat — Doysecha qo'lyozmasi. Uslublarning o'zi wow17.js ichida (Shadow DOM). */
+@font-face{font-family:Dg17;src:url(fonts/bricolage-wd-latin.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:Dg17;src:url(fonts/bricolage-wd-latin-ext.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+2020,U+20A0-20AB}
+@font-face{font-family:Ds17;src:url(fonts/instrument-it-latin.woff2) format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:Ds17;src:url(fonts/instrument-it-latin-ext.woff2) format("woff2");font-style:italic;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+1E00-1EFF}
+@font-face{font-family:Dh17;src:url(fonts/caveat-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Dh17;src:url(fonts/caveat-latin-ext.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+2020,U+20A0-20AB}
+.w17{display:block;margin:0;padding:0;max-width:none}
+/* mehmon Boshi to'liq kenglikda: #vw ning chegarasi va chetidagi bo'shliq olinadi, fon qog'oz rangida */
+html.w17on #vw{max-width:none;padding:0;margin:0 0 0 calc(50% - 50vw);width:100vw;flex:none}
+html.w17on,html.w17on body{overflow-x:clip}
+html.w17on body,html.w17on .mn{background:#FBF8F0}
