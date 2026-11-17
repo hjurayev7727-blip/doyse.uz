@@ -65,7 +65,7 @@ Tartib (qadamlar ketma-ket, har biri oldingisidan keyin):
 3. `sh scripts/deploy-aplus.sh sinov`, bosib ko'ring, keyin `sh scripts/deploy-aplus.sh prod`.
 4. **BotFather (@aplushuquq_bot):** `/mybots` → bot → Bot Settings → *Configure Mini App* → URL `https://huquq.doyse.uz/tg`; *Menu Button* → URL `https://huquq.doyse.uz/tg`; `/setdomain` → `huquq.doyse.uz` (saytdagi Telegram Login vidjeti uchun). Eski URL lar 301 bilan ishlayveradi, lekin manzil qatorida taxallus ko'rinmasligi uchun almashtiring.
 5. Webhook eski hostda qoladi (POST /api/bot yo'naltirilmaydi, foydalanuvchiga ko'rinmaydi). Ko'chirish ixtiyoriy va faqat 6-qadamdan keyin.
-6. Bir-ikki kun ishlagach (to'lov va DOYSE saytidagi A+ bo'limi `huquq.doyse.uz/api/doyse` orqali tekshirilgach): `apps/api/wrangler.toml` dagi `APLUS_PAYME_URL` va `APLUS_URL` ni `https://huquq.doyse.uz…` ga almashtirib API ni chiqaring. Shungacha almashtirmang — domen ishlamasa A+ to'lovlari uziladi.
+6. Bir-ikki kun ishlagach (to'lov va DOYSE saytidagi A+ bo'limi `huquq.doyse.uz/api/doyse` orqali tekshirilgach): `apps/api/wrangler.toml` dagi `APLUS_PAYME_URL` va `APLUS_URL` ni `https://huquq.doyse.uz…` ga almashtirib API ni chiqaring. Shungacha almashtirmang — domen ishlamasa A+ to'lovlari uziladi. **Bajarildi 17.11** (ikkala host `/api/doyse` va `/api/pay/payme` da bir xil javob berdi).
 
 Eslatma: sessiya cookie'lari hostga bog'langan — eski manzilda kirgan veb foydalanuvchilar yangi manzilda bir marta qayta kiradi (Mini App initData bilan o'zi kiradi).
 
