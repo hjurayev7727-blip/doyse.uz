@@ -475,15 +475,15 @@ function vProfil(){const H=S.H;if(!H)return skel(4);const eb=NE.home?netE('home'
  const own=new Set([].concat(H.own||[],(S.T&&S.T.owned)||[])),inv=H.inv||{};
  const SH=(H.shop||[]).filter(x=>!SHOP_OLD.has(x.id));
  if(SH.length)h+='<div class="h2">Tanga do‘koni <small>'+ic('coin')+' <span data-coin>'+fmt(coins())+'</span></small></div><div class="shop">'+SH.map(x=>{const o=own.has(x.id),cnt=inv[x.id];return '<button type="button" class="'+(o?'own':'')+'" data-a="buy" data-k="'+E(x.id)+'"><span aria-hidden="true">'+(SHI6.has(x.id)?'<img src="r17/d-'+E(x.id)+'.webp" alt="" loading="lazy">':x.ic?E(x.ic):ic('gift'))+'</span><b>'+E(x.n)+'</b><small>'+(o?'✓ Sizda':(cnt?'×'+cnt+' · ':'')+'🪙 '+fmt(x.p))+'</small></button>'}).join('')+'</div>';
- h+='<div class="h2">Sozlamalar</div><div class="tiles">'+
-  '<button type="button" class="t1" data-a="lot"><span class="e" aria-hidden="true">'+ic('abc')+'</span><b>Yozuv</b><small>'+(S.cyr?'Кирилл · bosing → Lotin':'Lotin · bosing → Кирилл')+'</small></button>'+
-  '<button type="button" class="t2" data-a="sozBild"><span class="e" aria-hidden="true">'+ic('bell')+'</span><b>Bildirishnomalar</b><small>eslatma, serial, sud zali</small></button>'+
-  '<button type="button" class="t3" data-a="sozKor"><span class="e" aria-hidden="true">'+ic('win')+'</span><b>Ko‘rinish</b><small>'+(S.lite?'oddiy rejim yoqilgan':'effektlar, oddiy rejim')+'</small></button>'+
-  '<button type="button" class="t4" data-a="link" data-u="'+botU()+'"><span class="e" aria-hidden="true">'+ic('chat')+'</span><b>Yordam</b><small>savol va takliflar — botda</small></button>'+
-  '<button type="button" class="t6" data-a="old"><span class="e" aria-hidden="true">'+ic('clock')+'</span><b>Eski ko‘rinish</b><small>2 hafta saqlanadi</small></button>'+
-  '<button type="button" class="t5" data-a="fans"><span class="e" aria-hidden="true">'+ic('book')+'</span><b>Fan</b><small>'+E(fanName())+'</small></button>'+
-  (me().staff?'<button type="button" class="t1" data-a="link" data-u="https://doyse.uz/panel"><span class="e" aria-hidden="true">'+ic('cap')+'</span><b>Ustoz paneli</b><small>guruhlar, seminar · doyse.uz ↗</small></button>':'')+
-  (me().adm?'<button type="button" class="t3" data-a="link" data-u="https://admin.doyse.uz/"><span class="e" aria-hidden="true">'+ic('layers')+'</span><b>Admin</b><small>admin.doyse.uz ↗</small></button>':'')+'</div>';
+ h+='<div class="h2">Sozlamalar</div><div class="tiles sz">'+
+  '<button type="button" class="t1" data-a="lot"><img class="e3" src="img/sz-lot.webp" alt="" loading="lazy"><b>Yozuv</b><small>'+(S.cyr?'Кирилл · bosing → Lotin':'Lotin · bosing → Кирилл')+'</small></button>'+
+  '<button type="button" class="t2" data-a="sozBild"><img class="e3" src="img/sz-bild.webp" alt="" loading="lazy"><b>Bildirishnomalar</b><small>eslatma, serial, sud zali</small></button>'+
+  '<button type="button" class="t3" data-a="sozKor"><img class="e3" src="img/sz-kor.webp" alt="" loading="lazy"><b>Ko‘rinish</b><small>'+(S.lite?'oddiy rejim yoqilgan':'effektlar, oddiy rejim')+'</small></button>'+
+  '<button type="button" class="t4" data-a="link" data-u="'+botU()+'"><img class="e3" src="img/sz-yor.webp" alt="" loading="lazy"><b>Yordam</b><small>savol va takliflar — botda</small></button>'+
+  '<button type="button" class="t6" data-a="old"><img class="e3" src="img/sz-old.webp" alt="" loading="lazy"><b>Eski ko‘rinish</b><small>2 hafta saqlanadi</small></button>'+
+  '<button type="button" class="t5" data-a="fans"><img class="e3" src="img/sz-fan.webp" alt="" loading="lazy"><b>Fan</b><small>'+E(fanName())+'</small></button>'+
+  (me().staff?'<button type="button" class="t1" data-a="link" data-u="https://doyse.uz/panel"><img class="e3" src="img/sz-ust.webp" alt="" loading="lazy"><b>Ustoz paneli</b><small>guruhlar, seminar · doyse.uz ↗</small></button>':'')+
+  (me().adm?'<button type="button" class="t3" data-a="link" data-u="https://admin.doyse.uz/"><img class="e3" src="img/sz-adm.webp" alt="" loading="lazy"><b>Admin</b><small>admin.doyse.uz ↗</small></button>':'')+'</div>';
  return h}
 // prototipdagi 8 nishon — haqiqiy ma’lumotdan (me.stats nishonlari, seriya, reyting, mavzular, tarif)
 // 17.11: nishon va do'kon uchun saytdagi 3D rasmlar (build.mjs → r17/); rasmi yo'q nishon — ikonka
