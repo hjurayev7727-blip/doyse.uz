@@ -51,7 +51,7 @@ ok(S1 && S2 && ST && SA, 'to‘rt sessiya');
 // 17.11 xavfsizlik (login CSRF): tasdiqlangan kodni sir k siz (begona brauzer, ?wl= havolasi) so'rab sessiya olinmaydi
 { const s = await A({ a: 'web.login.start' }); ok(s.k && s.k.length >= 16, 'login.start sir k beradi', s); await cb(9105, 'Csrf', 'wl:' + s.code + ':' + s.num); await sleep(300);
   const x = await A({ a: 'web.login.poll', code: s.code }); ok(!x.token && x.err === 'key', 'k siz poll — sessiya yo‘q', x);
-  const y = await A({ a: 'web.login.poll', code: s.code, k: 'x' + s.k.slice(1) }); ok(!y.token, 'noto‘g‘ri k — sessiya yo‘q', y);
+  const y = await A({ a: 'web.login.poll', code: s.code, k: s.k.slice(0, -1) + (s.k.endsWith('a') ? 'b' : 'a') }); ok(!y.token, 'noto‘g‘ri k — sessiya yo‘q', y);
   const z = await A({ a: 'web.login.poll', code: s.code, k: s.k }); ok(z.token, 'to‘g‘ri k — sessiya beriladi', z); }
 ok((await A({ a: 'web.me', token: S1 })).ok, 'web.me');
 ok((await A({ a: 'web.me', token: 'x'.repeat(32) })).err === 'auth', 'soxta sessiya rad');
