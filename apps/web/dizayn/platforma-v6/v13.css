@@ -1,6 +1,5 @@
 /* v13 (307–312): zamonaviylik — nuqtali to'r + yuqoridan nur, gradient sarlavha, aylanuvchi nur chegara, tekis bento. Ranglar va mazmun o'zgarmaydi. */
 @property --a13{syntax:'<angle>';inherits:false;initial-value:0deg}
-body::before{background:radial-gradient(60% 45% at 50% -8%,rgba(245,231,198,.16),transparent 70%)!important}
 body::after{display:block!important;content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:1!important;mix-blend-mode:normal!important;
  background-image:radial-gradient(rgba(245,231,198,.13) 1px,transparent 1.2px)!important;background-size:24px 24px!important;
  -webkit-mask:radial-gradient(80% 60% at 50% 0%,#000 20%,transparent 75%);mask:radial-gradient(80% 60% at 50% 0%,#000 20%,transparent 75%)}

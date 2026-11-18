@@ -85,7 +85,7 @@ a.pr4r:hover,button.pr4r:hover{background:var(--c-surface-2)}
 .fw4 nav a,.fl4 a,.fl4 button{font:500 .875rem var(--sans);color:var(--c-muted)!important;text-decoration:none;background:none;border:0;padding:0;cursor:pointer}
 .fw4 nav a:hover,.fl4 a:hover,.fl4 button:hover{color:var(--c-text)!important}
 .fl4{display:flex;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;margin-top:14px;font:400 .8125rem var(--sans);color:var(--c-subtle)}
-.fl4>span:last-child{display:flex;gap:18px}
+.fl4>span:last-child{display:flex}
 .ft2{display:none!important}
 
 /* COOKIE paneli: pastda shisha */

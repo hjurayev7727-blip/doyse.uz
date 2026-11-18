@@ -10,7 +10,7 @@
 .rst{display:flex;gap:4px;margin:8px 0 2px}
 .rst button{background:none;border:0;font-size:1.875rem;line-height:1;color:rgba(255,255,255,.18);cursor:pointer;padding:2px;min-width:40px;min-height:40px;transition:transform .15s,color .15s}
 [data-theme=light] .rst button{color:rgba(0,0,0,.15)}
-.rst button.on,.rst button.hov{color:#F5C451;text-shadow:0 0 14px rgba(245,196,81,.45)}
+.rst button.on,.rst button.hov{color:#F5C451}
 .rst button:hover{transform:scale(1.12)}.rst button:focus-visible{outline:2px solid var(--gold);border-radius:8px}
 .rateq{display:grid;justify-items:center;gap:2px;margin:14px 0 4px}.rateq b{font-size:.9375rem}
 /* nishon, KPI */
@@ -57,7 +57,7 @@
 .wl2{grid-template-columns:auto minmax(0,1fr) minmax(0,160px) auto!important}
 @media(max-width:600px){.wline:has(input.sm),.wl2{grid-template-columns:1fr auto!important}.wl2 input.sm{grid-column:1}}
 .cyc{min-height:40px!important;padding:0 10px!important;font-size:.8125rem;white-space:nowrap;max-width:150px;overflow:hidden;text-overflow:ellipsis}
-.tf1{color:#2BD4B4!important;border-color:rgba(43,212,180,.5)!important}.tf0{color:#F2786B!important;border-color:rgba(242,120,107,.5)!important}
+.tf1{border-color:rgba(43,212,180,.5)!important}.tf0{color:#F2786B!important;border-color:rgba(242,120,107,.5)!important}
 .xb2{min-height:40px!important;min-width:40px;padding:0!important;font-size:1.125rem}
 .cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:6px}
 .imb{min-height:36px!important;padding:0 10px!important;font-size:.8125rem;cursor:pointer;display:inline-flex;gap:4px;align-items:center}
@@ -78,8 +78,7 @@
 .pvimg{width:100%;max-height:140px;object-fit:cover;border-radius:12px}
 /* Sinflar */
 .stabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line,rgba(255,255,255,.1));margin-bottom:14px;scrollbar-width:none}
-.stabs button{background:none;border:0;color:var(--mut);padding:10px 14px;font:600 .875rem Bricolage,sans-serif;cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap;min-height:44px}
-.stabs button[aria-selected=true]{color:var(--gold);border-bottom-color:var(--gold)}
+.stabs button{background:none;border:0;padding:10px 14px;font:600 .875rem Bricolage,sans-serif;cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap;min-height:44px}
 .tsk{margin-bottom:12px}.tskh{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start}
 .tskh b{display:block}.tskh small{color:var(--mut);font-size:.7812rem}.tskh .ghost{min-height:36px}
 .hardq{margin-top:12px;display:grid;gap:4px}.hardq b{font-size:.8125rem;margin-bottom:2px}

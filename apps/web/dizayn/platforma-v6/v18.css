@@ -24,7 +24,7 @@
 .pr18.cur{background:var(--k1,#fff);box-shadow:0 0 0 2px var(--c),0 12px 26px -16px var(--c)}
 .pr18.cur .pn18{background:var(--c);color:#fff;animation:glow18 1.8s ease-in-out infinite}
 @keyframes glow18{50%{box-shadow:0 0 0 7px color-mix(in srgb,var(--c) 20%,transparent)}}
-.go18{flex:none;padding:9px 16px;border-radius:12px;background:var(--c);color:#fff;font:800 .8438rem var(--sans);box-shadow:0 4px 0 color-mix(in oklab,var(--c) 65%,#000)}
+.go18{flex:none;padding:9px 16px;font:800 .8438rem var(--sans)}
 /* umumiy: bosilganda sakrash */
 .pill,.ghost,.btn8,.fc8,.why10 a,.op10 button{transition:transform .18s cubic-bezier(.2,1.6,.4,1)!important}
 .pill:active,.ghost:active,.btn8:active,.fc8:active,.why10 a:active,.op10 button:active:not(:disabled){transform:scale(.94)!important}
@@ -68,10 +68,10 @@
 .mp18 i svg{width:14px;height:14px}
 .mp18 b{font-size:.8125rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mp18 small{font-size:.75rem;font-weight:700;color:var(--c-ok)}
-@media(max-width:600px){.ml18{grid-template-columns:1fr}.ma18{width:100%}.ma18 a{flex:1;justify-content:center;padding:0 10px;font-size:.8125rem}.mc18{width:64px;height:64px}.mp18 b{font-size:.75rem}.mp18 button{padding:0 7px 0 3px;gap:4px}}
+@media(max-width:600px){.ma18{width:100%}.ma18 a{flex:1;justify-content:center;padding:0 10px;font-size:.8125rem}}
 .mq18{min-width:0}.mp18 button{flex:0 1 auto}.mp18 small{white-space:nowrap}
-@media(max-width:600px){.ml18{grid-template-columns:minmax(0,1fr)}.mp18 button.ok b{display:none}}
-@media(max-width:600px){.mp18{gap:4px}.mp18 button{flex:1 1 0;justify-content:center;padding:0 4px;gap:3px;min-height:30px}.mp18 i{width:18px;height:18px;border-radius:5px;background:none}.mp18 i svg{width:13px;height:13px}.mp18 b{font-size:.75rem;letter-spacing:-.01em}.mp18 button.ok b{display:inline}.mp18 button.ok i{display:none}.mc18{width:60px;height:60px}}
+@media(max-width:600px){.ml18{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.mp18{gap:4px}.mp18 button{justify-content:center;padding:0 4px;gap:3px;min-height:30px}.mp18 i{width:18px;height:18px;border-radius:5px;background:none}.mp18 i svg{width:13px;height:13px}.mp18 b{font-size:.75rem;letter-spacing:-.01em}.mp18 button.ok b{display:inline}.mp18 button.ok i{display:none}.mc18{width:60px;height:60px}}
 @media(max-width:600px){.mp18 button{flex:1 1 auto}.mp18 b{overflow:visible}}
 
 /* Mashq turlari katalogi va mavzu tanlash */

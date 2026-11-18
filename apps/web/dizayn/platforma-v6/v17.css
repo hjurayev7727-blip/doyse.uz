@@ -8,10 +8,8 @@ html[data-theme=light] body::after{background-image:radial-gradient(rgba(29,28,2
 /* matnlar */
 html[data-theme=light] .hx10 p,html[data-theme=light] .hx8 p,html[data-theme=light] .sub2,html[data-theme=light] .dtx small,html[data-theme=light] .h16 p{color:#494640!important}
 html[data-theme=light] .h16 h1,html[data-theme=light] .hx10 h1,html[data-theme=light] .dh8 h1{background:linear-gradient(180deg,#1D1C19 40%,#3E3B36)!important;-webkit-background-clip:text!important;background-clip:text!important}
-html[data-theme=light] #vw .h16 h1 em{background:linear-gradient(100deg,#C98A00,#F5B400 50%,#D99A00)!important;-webkit-background-clip:text!important;background-clip:text!important}
-html[data-theme=light] .acc8,html[data-theme=light] #vw h2 em,html[data-theme=light] .cs16>h2 em,html[data-theme=light] .b16 h2 em{color:#C98A00!important;-webkit-text-fill-color:#C98A00!important;background:none!important}
+html[data-theme=light] .acc8,html[data-theme=light] #vw h2 em,html[data-theme=light] .cs16>h2 em,html[data-theme=light] .b16 h2 em{background:none!important}
 html[data-theme=light] .kick16,html[data-theme=light] .tag10,html[data-theme=light] .no10,html[data-theme=light] .mk9{color:#A86F00!important}
-html[data-theme=light] .kick16::before{background:#A86F00}
 /* hero */
 html[data-theme=light] .h16::before{background:none!important}
 html[data-theme=light] .ray16{mix-blend-mode:normal;opacity:.35;background:conic-gradient(from 168deg at 50% 0%,transparent 0deg,rgba(245,180,0,.35) 8deg,transparent 14deg,rgba(245,180,0,.2) 20deg,transparent 28deg)}
@@ -24,8 +22,8 @@ html[data-theme=light] .case10,html[data-theme=light] .dc10{background:#fff!impo
 html[data-theme=light] .op10 button{background:#FFFBF2!important;color:#1D1C19!important;border-color:rgba(29,28,25,.14)!important}
 html[data-theme=light] .op10 button b{background:#1D1C19!important;color:#FFE6A8!important}
 html[data-theme=light] .op10 button:hover:not(:disabled){border-color:#F5B400!important}
-html[data-theme=light] .op10 button.c{background:#E6F7EC!important;color:#0D3B1E!important;border-color:#2BA84A!important}
-html[data-theme=light] .op10 button.w{background:#FDECEA!important;color:#5A1410!important;border-color:#D93A2E!important}
+html[data-theme=light] .op10 button.c{background:#E6F7EC!important}
+html[data-theme=light] .op10 button.w{background:#FDECEA!important;color:#5A1410!important}
 html[data-theme=light] .case10.ok .st10,html[data-theme=light] .case10.no .st10{background:#fff}
 html[data-theme=light] .ex10{background:#FFF6DE!important}html[data-theme=light] .ex10 p{color:#494640!important}
 html[data-theme=light] .case10 .ghost{color:#1D1C19!important;box-shadow:inset 0 0 0 1.5px rgba(29,28,25,.2)!important}
@@ -35,7 +33,7 @@ html[data-theme=light] .why10{background:#fff!important;box-shadow:0 0 0 1px rgb
 html[data-theme=light] .why10 a{color:#1D1C19;box-shadow:inset 0 0 0 1px rgba(29,28,25,.12)}
 html[data-theme=light] .why10 a:hover,html[data-theme=light] .why10 a.on{background:#FFF6DE!important;box-shadow:inset 0 0 0 1.5px #F5B400!important}
 html[data-theme=light] .bc16:not(.big){background:#fff;box-shadow:0 0 0 1px rgba(29,28,25,.08),0 14px 34px -22px rgba(29,28,25,.3)}
-html[data-theme=light] .bc16:not(.big) p{color:#494640}html[data-theme=light] .bc16 small{color:#A86F00}
+html[data-theme=light] .bc16:not(.big) p{color:#494640}
 html[data-theme=light] .bc16.big h3,html[data-theme=light] .bc16.big p{color:#fff}
 html[data-theme=light] .ghost{color:#1D1C19!important;background:#fff!important;box-shadow:inset 0 0 0 1px rgba(29,28,25,.14)!important}
 html[data-theme=light] .glass8::before,html[data-theme=light] .cd::before,html[data-theme=light] .drow::before,html[data-theme=light] .lh8::before{background:linear-gradient(140deg,rgba(255,255,255,1),rgba(29,28,25,.04) 50%,rgba(245,180,0,.3))!important}

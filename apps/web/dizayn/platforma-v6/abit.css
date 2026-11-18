@@ -106,7 +106,7 @@
 @keyframes abcf{to{transform:translateY(420px) rotate(540deg);opacity:0}}
 .ab-crw{width:96px;height:96px;border-radius:50%;background:#F5B400;display:grid;place-items:center;box-shadow:0 8px 0 #C98F00;animation:abpop .7s cubic-bezier(.34,1.56,.64,1)}.ab-crw .ab-i{width:52px;height:52px;color:#1D1C19}
 .ab-up{font-size:1.375rem!important;font-weight:900!important;color:#1D1C19!important}.ab-up b{color:#1E9E57}
-.ab-bx{display:grid;place-items:center;height:90px}.ab-bx .ab-cb{transform:scale(1.6);animation:abpop .6s cubic-bezier(.34,1.56,.64,1)}.ab-bx .ab-cb::before{animation:ablid .6s .4s forwards}
+.ab-bx{display:grid;place-items:center;height:90px}.ab-bx .ab-cb{transform:scale(1.6)}.ab-bx .ab-cb::before{animation:ablid .6s .4s forwards}
 @keyframes abpop{0%{transform:scale(.3)}100%{transform:scale(1)}}.ab-bx .ab-cb{animation:abpop2 .6s cubic-bezier(.34,1.56,.64,1)}@keyframes abpop2{0%{transform:scale(.4)}100%{transform:scale(1.6)}}
 @keyframes ablid{to{transform:rotate(-40deg)}}
 .ab-mt{display:grid;gap:8px;background:var(--s2);border-radius:18px;padding:14px 16px}

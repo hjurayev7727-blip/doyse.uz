@@ -1,13 +1,9 @@
 /* v12 (299–302): faqat rang va fon — v7.1 dagidek (qora #0A0A0A + oltin #E3BE6B, kabinet fotosi, qog'oz tekstura). Mazmun o'zgarmaydi. */
 :root,[data-theme]{--k0:#0A0A0A;--gold:#E3BE6B;--gold2:#F5E7C6;--au:#E3BE6B;--au2:#F5E7C6;--yel:#E3BE6B;--red:#A83A2E;--red2:#A83A2E;
- --t1:#F5F1EA;--t2:#CFC8BC;--t3:#A39C90;--gl:rgba(18,17,16,.62);--gb:rgba(245,231,198,.1);--sh8:0 30px 60px -40px #000}
-html{background:#0A0A0A!important}body{background:transparent!important;box-shadow:none!important}
-body::before{background:radial-gradient(120% 90% at 18% 0%,rgba(255,214,150,.10),transparent 55%)!important;animation:none!important}
-body::after{display:none}
+ --t1:#F5F1EA;--t2:#CFC8BC;--t3:#A39C90;--gl:rgba(18,17,16,.62);--gb:rgba(245,231,198,.1);--sh8:0 30px 60px -40px #000}body{background:transparent!important;box-shadow:none!important}
+body::before{animation:none!important}
 /* tugmalar — v7.1 oltini, bitta rang */
-.pill{background:linear-gradient(180deg,#F5E7C6,#E3BE6B)!important;color:#1C1408!important;box-shadow:0 10px 26px -12px rgba(227,190,107,.6)!important}
 .pill::after{animation:none!important}
-.brand8 i{background:linear-gradient(180deg,#F5E7C6,#E3BE6B)!important;color:#1C1408!important}
 .acc8,#vw h1 em,#vw h2 em{background:none!important;color:var(--gold)!important;-webkit-text-fill-color:currentColor;animation:none!important}
 .mk9,.lhx small,.sh8 small,.tag10,.no10,.ff8 em,.ff8 span{color:var(--gold)!important;border-color:rgba(227,190,107,.4)!important}
 .pi8,.ic8{color:var(--gold)!important;box-shadow:inset 0 0 0 1px rgba(227,190,107,.3)!important}
@@ -30,7 +26,6 @@ body::after{display:none}
 .case10.ok .st10{color:#3FB56B!important;background:#151413}.case10.no .st10{color:#E0574A!important;background:#151413}.st10{mix-blend-mode:normal!important}
 .ex10{background:#1E1C1A!important}.ex10 p{color:var(--t2)!important}
 .case10 .ghost{color:var(--t1)!important;box-shadow:inset 0 0 0 1.5px rgba(245,231,198,.22)!important}
-.desk10{background:#0E0D0C!important;box-shadow:inset 0 0 0 1px rgba(245,231,198,.1)!important}
 .dc10 small{color:var(--t3)!important}.dc10 b{color:var(--t1)!important}.dc10 small em{color:#3FB56B!important}
 .dc10::before{background:radial-gradient(circle at 35% 35%,#F5E7C6,#C99A45)!important}
-.clip10{left:22px!important}.no10{padding-left:44px!important}
+.clip10{left:22px!important}

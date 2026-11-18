@@ -36,7 +36,7 @@
 /* 8-poll: ustoz arizasi blankasi va Admin paneldagi arizalar (st6.js) */
 .ua6{max-width:620px;display:grid;gap:4px}.ua6 .bn3{justify-self:start;margin-top:6px}
 .er6{color:#D14343;font:600 .875rem var(--sans);min-height:20px;margin:4px 0 0}
-.tq6r{display:grid;grid-template-columns:1fr auto;gap:16px;padding:16px 0;border-top:1px solid var(--c-line)}
+.tq6r{display:grid;gap:16px;padding:16px 0;border-top:1px solid var(--c-line)}
 .tq6r>div:first-child{display:flex;flex-direction:column;gap:4px;min-width:0}.tq6r b{font:700 1rem var(--sans)}.tq6r em{font-style:normal;font:700 .75rem var(--sans);color:var(--c-brand-text);margin-left:6px}
 .tq6r small{color:var(--c-muted)}.tq6r a{color:var(--c-text);font-size:.875rem;overflow-wrap:anywhere}.tq6r p{margin:4px 0 0;font-size:.875rem;color:var(--c-muted)}
 .tq6a{display:flex;flex-direction:column;align-items:flex-end;gap:8px}.tq6a span{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}.tq6a label{display:flex;gap:4px;align-items:center;font:600 .8125rem var(--sans)}
