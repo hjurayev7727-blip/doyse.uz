@@ -214,7 +214,7 @@ tk_l = tk_d = re.search(r':root,html\[data-theme\]\{(.*?)\}', TK, re.S).group(1)
 import subprocess
 ESB = next(p for p in (R / 'node_modules/.bin/esbuild', R.parents[1] / 'node_modules/.bin/esbuild') if p.exists())   # monorepo: paketlar ildizda
 MAPD = R / '.map'; MAPD.mkdir(exist_ok=True)   # 16.11: sourcemap deploydan tashqarida (admin/ustoz kodi ochiq turmasin) — proddagi xato qatorini lokal o'qish uchun
-for old in [*S.glob('platforma.*'), *S.glob('mehmon.*'), *S.glob('yukla.*'), *MAPD.glob('platforma.*'), *MAPD.glob('mehmon.*')]:
+for old in [*S.glob('platforma.*'), *S.glob('mehmon.*'), *S.glob('yukla.*'), *S.glob('ldr.*'), *MAPD.glob('platforma.*'), *MAPD.glob('mehmon.*')]:
     old.unlink()   # eski hashli nusxalar va eski nomsiz platforma.js/css/.map
 NAMES = {}
 for key, src_ in OUT.items():
@@ -233,7 +233,7 @@ for key, src_ in OUT.items():
         (MAPD / (nom + '.tmp.js.map')).rename(MAPD / (NAMES[key] + '.map'))
 # yuklovchi: sessiya (yoki Telegram tg_init) bo'lsa — to'liq bundle, aks holda mehmon bundle'i. CSP inline skriptni taqiqlaydi — alohida fayl
 yk = "(function(){var t=null;try{t=localStorage.getItem('dy_web')||sessionStorage.getItem('tg_init')}catch(e){}var s=document.createElement('script');s.src='/'+(t?'%s':'%s');document.head.appendChild(s)})();\n" % (NAMES['js'], NAMES['mjs'])
-NAMES['yk'] = 'yukla.%s.js' % hashlib.md5(yk.encode()).hexdigest()[:10]
+NAMES['yk'] = 'ldr.%s.js' % hashlib.md5(yk.encode()).hexdigest()[:10]   # 18.11 hotfix: doyse.uz/y* ni boshqa Cloudflare worker ushlaydi (404 «Not found») — yuklovchi nomi «y» bilan boshlanmasin
 (S / NAMES['yk']).write_text(yk)
 TITLE = 'Doyse.uz — yuristlar uchun ta’lim platformasi'   # egasi qarori 16.11; st11.js heroT11 bilan bir xil
 html = html % {'title': TITLE, 'css': NAMES['css'], 'yk': NAMES['yk'], 'imh': IMH, 'sprite': sprite, 'nav': nav, 'pl': pl}
