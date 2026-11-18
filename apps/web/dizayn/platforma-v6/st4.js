@@ -43,11 +43,6 @@ function cur4(){const p=autoPick(),t=p?.[0]||nextTopic();if(!t)return '';const [
  return `<a class="yo4 rv2" href="#/fanlar/${t.fan}/${t.k}" style="--c:${fanColor(t.fan)}"><span class="fd4"><b>${i||'•'}</b></span>`+
   `<span class="yx4"><small>${esc(fn)} · ${esc(why)}</small><b>${esc(t.title)}</b><span class="st4" aria-label="${d} / ${n} mashq bajarildi">${Array.from({length:n},(_,j)=>`<i class="${j<d?'on':''}"></i>`).join('')}<em>${d} / ${n}</em></span></span>`+
   `<span class="bn3 bp3">${d?'Davom etish':'Boshlash'}${ic2(I3.go,16)}</span></a>`}
-dash2=()=>{const fn=esc((ME.name||'').split(' ')[0]),s=ME.ob?.sana,dl=s?Math.ceil((new Date(`${s}T00:00:00`)-Date.now())/864e5):-1;
- return `<section class="db2 db4"><div class="dg4 rv2"><span class="k3">${hello4()}${fn?`, ${fn}`:''}</span><h1>Bugun qaysi ishni yopamiz?</h1>`+
-  `${MEOK?`<div class="ch4"><span>🔥 ${ME.streak||0} kun</span><span>${fmt2(ME.xp)} XP</span>${dl>=0?`<span>Imtihongacha ${dl} kun</span>`:''}</div>`:''}</div>${cur4()}`+
-  `<div class="cg4 rv2"><div class="cd4 jn4"><span>${ic2(I3.sem,22)}</span><b>Seminarga qo‘shilish</b><small>Ustoz doskadagi kodni kiriting</small>${joinBox()}</div>`+
-  `${card4('#/talaba',I3.fan,`${OPENF.length} ta fan ochiq`,'Mavzular, mashqlar, kazuslar')}${card4('#/imtihon',I3.tm,'Fan imtihoni','50 savol, 60 daqiqa, baho oxirida')}</div></section>`};
 
 /* ---------- 5. PROFIL: Mini App tuzilmasi. Admin — faqat avatar menyusida (22–23) ---------- */
 ptabs19=k=>k==='admin'?'':`<div class="stabs" role="tablist"><button role="tab" data-go="#/profil" aria-selected="${k==='profil'}">Men</button><button role="tab" data-go="#/reyting" aria-selected="${k==='reyting'}">Reyting</button></div>`;
@@ -69,13 +64,6 @@ function pf4(){if(!WHO&&!V._wl8){V._wl8=1;whoLoad()}if(typeof apLoad==='function
 
 /* ---------- 6. MEHMON BOSH: matnlar (ustoz ohangi, DOYSE — huquqiy ta'lim platformasi) ---------- */
 promo3=()=>`<a class="pm3" href="#/abituriyent"><b>A+</b><span>Milliy sertifikat: guruhlarga qabul ochiq</span>${ic2(I3.go,15)}</a>`;
-hero3=()=>{const N=STATS.n||{};
- return `<section class="hr3"><div class="hx3"><span class="k3 rv2">Huquqiy ta’lim platformasi</span><h1 class="rv2 hd4"><b>DOYSE</b><em>huquqni haqiqiy ishlarda o‘rgatadi</em></h1>`+
-  `<p class="ld3 rv2">Abituriyent sertifikatga, talaba seminarga, ustoz darsga, yurist yangi sohaga shu yerda tayyorlanadi. Har savol tagida kodeks moddasi.</p>`+
-  `<div class="ct3 rv2">${bt3('#/','Bepul boshlash','p',' data-login')}${bt3('#/kazus/zm','Namuna kazus','g')}</div>`+
-  `<p class="sp3 rv2">${N.talaba?`<b>${fmt2(N.talaba)}</b> talaba · `:''}${OPENF.length?`<b>${OPENF.length}</b> ochiq fan · `:''}Telegram va saytda 1 profil</p></div>`+
-  `<div class="hm3 rv2"><div class="vf3"><video autoplay muted loop playsinline preload="metadata" poster="/sayt/seminar.webp" aria-hidden="true"><source src="${VID2}" type="video/mp4"></video><span class="lv3">● Jonli seminar</span></div>`+
-  `<span class="dy3" aria-hidden="true">${XD('salom',150,null,1)}</span></div></section>`};
 steps3=()=>{const dz=TP.filter(t=>OPENF.indexOf(t.fan)>=0),mq=dz.reduce((a,t)=>a+t.games.length,0);
  const S=[['01','Vaziyatni o‘qing',`${dz.length} ta doyse`],['02','Javob bering',`${mq} ta mashq`],['03','O‘zingizni sinang','Natija oxirida']];
  return `<section class="sc3">${sh3('Qanday ishlaydi','Har doyse — 3 qadam')}<div class="st3g">${S.map(([n,h,s])=>`<div class="sx3 rv2"><i>${n}</i><h3>${h}</h3><small>${s}</small></div>`).join('')}</div></section>`};
@@ -105,7 +93,6 @@ if(!ckGet())setTimeout(()=>ck4(1),1200);
 
 /* fanlar bloki matni (ustoz ohangi) */
 const _fans4=fans2;fans2=()=>_fans4().replace('<p>Har fanning o‘z savollar banki va mavzulari bor.</p>','');
-const _pr4=price3;price3=()=>_pr4().replace('Har rolga — o‘z yo‘li','Bitta Premium, hamma bo‘lim').replace('Bitta Premium: A+ va fanlar birga. Ustozlar bepul. To‘lov Telegram ilovasida, istalgan vaqtda bekor qilinadi.','A+ va barcha fanlar bitta obunada. Ustozlar bepul foydalanadi. To‘lov Telegram ilovasida, bekor qilish 1 bosishda.');
 
 /* 16-poll (5): Narxlar — avatar menyusida (shishadan olindi) */
 document.addEventListener('click',e=>{if(!e.target.closest('[data-acc]'))return;setTimeout(()=>{const m=document.querySelector('.acc19m');if(m&&!m.querySelector('[href="#/narx"]'))m.querySelector('a[href="#/profil"]')?.insertAdjacentHTML('afterend','<a role="menuitem" href="#/narx">Narxlar</a>')},0)});

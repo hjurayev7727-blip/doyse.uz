@@ -184,7 +184,6 @@ html = '''<!doctype html>
 <link rel="preload" href="/fonts/intert-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/tema.js?v=5"></script>
 <link rel="stylesheet" href="/%(css)s">
-<link rel="preload" as="image" href="/sayt/hero11.webp?v=%(imh)s" type="image/webp" fetchpriority="high">
 <meta property="og:type" content="website"><meta property="og:url" content="https://doyse.uz"><meta property="og:title" content="%(title)s">
 <meta property="og:description" content="Huquq fanlari bo‘yicha o‘yinlar, darslar, A+ sertifikat tayyorlovi va jonli seminar."><meta property="og:image" content="https://doyse.uz/sayt/hero11.jpg"><meta property="og:locale" content="uz_UZ"><meta name="twitter:card" content="summary_large_image">
 </head>

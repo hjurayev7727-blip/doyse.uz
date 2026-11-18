@@ -23,8 +23,6 @@ document.addEventListener('input',e=>{if(e.target.hasAttribute?.('data-obo'))OB.
 // 12.11 28-poll: kirishdagi «Siz kimsiz?» savoli kerak emas — bosh sahifa darhol ochiladi (rol — tepadagi tanlagichda)
 
 /* Avtopilot: imtihon sanasi bo'lsa — qolgan kunlar */
-const _auto4=auto3;auto3=()=>{const h=_auto4(),s=ME.ob?.sana;if(!h||!s)return h;const n=Math.ceil((new Date(`${s}T00:00:00`)-Date.now())/864e5);
- return n>=0?h.replace('</small>',` · imtihongacha ${n} kun</small>`):h};
 
 /* kirish oynasi: Telegram asosiy; Google va email kod — kalitlar ulangach (4-poll) */
 // 14.11 (24-poll 4/23): Google bilan kirish — Client ID serverda bo'lsa tugma chiqadi; aks holda Google qatori umuman ko'rinmaydi

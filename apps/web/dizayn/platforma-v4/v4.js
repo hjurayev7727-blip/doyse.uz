@@ -95,7 +95,7 @@ var tt;function toast(m){var t=$('toast');t.textContent=m;t.classList.add('on');
 function login(on){$('login').classList.toggle('on',on)}
 $('login').onclick=function(e){if(e.target==this||e.target.hasAttribute('data-close'))login(false)};
 var TOK=null;function saveRes(){return Promise.resolve(0)}
-document.addEventListener('click',function(e){var t=e.target.closest('[data-go],[data-play],[data-login],[data-soon],[data-theme],[data-sort],[data-kfan],[data-ktyp],[data-more],[data-col],[data-rt],[data-rf],[data-my],[data-st],[data-tpl],[data-wz],[data-wfan],[data-wq],[data-ai],[data-copy],[data-guest],[data-lite],[data-dt]');if(!t||t===document.documentElement)return;var d=t.dataset;
+document.addEventListener('click',function(e){var t=e.target.closest('[data-go],[data-play],[data-login],[data-soon],[data-theme],[data-sort],[data-kfan],[data-ktyp],[data-more],[data-col],[data-rt],[data-rf],[data-my],[data-st],[data-tpl],[data-wz],[data-wfan],[data-wq],[data-ai],[data-copy],[data-lite],[data-dt]');if(!t||t===document.documentElement)return;var d=t.dataset;
  if(d.soon!=null){toast(d.soon);return}
  if(d.go!=null){location.hash=d.go;return}
  if(d.play!=null){var g=BY[d.play];CUR={fan:g.fan,t:g.t};open({id:g.id,n:g.n,type:g.type,fan:g.fan,title:g.title});return}
@@ -103,7 +103,6 @@ document.addEventListener('click',function(e){var t=e.target.closest('[data-go],
  if(d.lite!=null){document.documentElement.classList.toggle('lite');toast(document.documentElement.classList.contains('lite')?'Oddiy rejim: animatsiyasiz':'Animatsiyali rejim');return}
  if(d.dt){dt=d.dt;route();return}
  if(d.theme!=null){var L=document.documentElement.dataset.theme=='light';document.documentElement.dataset.theme=L?'':'light';try{localStorage.setItem('dy_theme',L?'':'light')}catch(x){}top2();return}
- if(d.guest!=null){guest=!guest;$('gtxt').textContent=guest?'Mehmon ko‘rinishi':'Kirgan foydalanuvchi ko‘rinishi';$('gbtn').textContent=guest?'Kirgan holatni ko‘rish':'Mehmon holatini ko‘rish';rerender();return}
  if(d.copy!=null){try{navigator.clipboard.writeText(d.copy)}catch(x){}toast('Havola nusxalandi');return}
  if(d.sort)kf.sort=d.sort;if(d.kfan)kf.fan=d.kfan;if(d.ktyp)kf.typ=d.ktyp;if(d.more!=null)kf.lim+=24;if(d.col!=null)kf.col=+d.col;
  if(d.rt)rk.tab=d.rt;if(d.rf)rk.fan=d.rf;if(d.my)myt=d.my;if(d.st)stab=d.st;

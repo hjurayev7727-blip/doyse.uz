@@ -55,7 +55,7 @@ function ak2Flag(L, S, P) {
 }
 function ak2List() {
   const x = akGet(); if (!x || x.err === 'net') return akWait(x);
-  if (!x.ok || !x.kurslar?.length) return '<div class="ld9">' + akXd('oylayapti', 96) + '<p><b>Kurslar tayyorlanmoqda.</b> Ro‘yxat shu yerda ochiladi. Hozircha fanlar bo‘yicha mashq qilamiz.</p><a class="pill" href="#/fanlar">Fanlarga o‘tamiz</a></div>';   // 14.11 (5-poll): bo‘sh sahifa qolmaydi
+  if (!x.ok || !x.kurslar?.length) return '<div class="ld9">' + akXd('oylayapti', 96) + '<p><b>Kurslar ro‘yxati shu yerda ochiladi.</b> Hozircha fanlar bo‘yicha mashq qilamiz.</p><a class="pill" href="#/fanlar">Fanlarga o‘tamiz</a></div>';   // 14.11 (5-poll): bo‘sh sahifa qolmaydi
   const S = ak2Stats(), P = akP();
   const L = x.kurslar.filter(c => c.kod !== 'maruzalar-obunasi').map(c => (c.yonalish === 'Bepul va obuna' ? { ...c, yonalish: 'Bepul' } : c));
   // 13.11: tablar, Doysecha maslahati va «← Ekspert» olib tashlandi — takror; flagman kursi gridda qayta chiqmaydi

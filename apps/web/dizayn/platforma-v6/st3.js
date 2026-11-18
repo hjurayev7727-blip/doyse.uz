@@ -40,13 +40,6 @@ mmFill=()=>{const m=$('mm9');if(!m)return;
 const sh3=(k,h)=>`<div class="hd3 rv2"><span class="k3">${k}</span><h2>${h}</h2></div>`;   // 11.11: sarlavha tagidagi tushuntiruvchi qator olib tashlandi (3-argument e'tiborsiz)
 const bt3=(u,t,c='p',at='')=>`<a class="bn3 ${c==='p'?'bp3':'bg3 lg-b'}" href="${u}"${at}>${t}${c==='p'?ic2(I3.go,16):''}</a>`;   // at — qo'shimcha atribut (masalan ' data-pmpr')
 function promo3(){return `<a class="pm3" href="#/aplus"><b>A+</b><span>Milliy sertifikat mavsumi: guruhlarga qabul ochiq</span>${ic2(I3.go,15)}</a>`}
-function hero3(){const N=STATS.n||{};
- return `<section class="hr3"><div class="hx3"><span class="k3 rv2">Huquqiy ta’lim platformasi</span><h1 class="rv2">Huquqni o‘rganishning <em>bitta joyi</em></h1>`+
-  `<p class="ld3 rv2">Abituriyentga — milliy sertifikat, talabaga — fanlar va mashqlar, ustozga — dars vositalari, ekspertga — yangi huquq sohalari. Har javob kodeks moddasi bilan.</p>`+
-  `<div class="ct3 rv2">${bt3('#/','Bepul boshlash','p',' data-login')}${bt3('#/kazus','Kazusni ko‘rish','g')}</div>`+
-  `<p class="sp3 rv2">${N.talaba?`<b>${fmt2(N.talaba)}+</b> talaba`:'<b>Telegram va saytda</b> bitta profil'} · <b>${OPENF.length}</b> ochiq fan · seminar va duel</p></div>`+
-  `<div class="hm3 rv2"><div class="vf3"><video autoplay muted loop playsinline preload="metadata" poster="/sayt/seminar.webp" aria-hidden="true"><source src="${VID2}" type="video/mp4"></video><span class="lv3">● Jonli seminar</span></div>`+
-  `<span class="dy3" aria-hidden="true">${XD('salom',150,null,1)}</span></div></section>`}
 function steps3(){const dz=TP.filter(t=>OPENF.indexOf(t.fan)>=0),mq=dz.reduce((a,t)=>a+t.games.length,0);
  const S=[['01','Kazusni o‘qing','1 daqiqalik qisqacha, to‘liq tahlil yoki chuqur o‘qish — o‘zingiz tanlaysiz.',`${dz.length} mavzu`],['02','Mashq qiling','11 xil mashq, duel va seminar. Har xatoda modda ko‘rsatiladi.',`${mq} mashq`],['03','Imtihonga kiring','Sertifikat formatidagi simulyatsiya va A+ guruhlari.','A+ tayyorlov']];
  return `<section class="sc3">${sh3('Butun yo‘l uchun','Uch qadam — bitta tizim')}<div class="st3g">${S.map(([n,h,p,s])=>`<div class="sx3 rv2"><i>${n}</i><h3>${h}</h3><p>${p}</p><small>${s}</small></div>`).join('')}</div></section>`}

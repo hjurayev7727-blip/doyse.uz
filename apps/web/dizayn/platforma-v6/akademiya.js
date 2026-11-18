@@ -52,36 +52,9 @@ function akSave(kod, id, ok, n, ans) {
 const akBc = L => '<div class="bc" style="margin-bottom:12px"><a href="#/kurs">Kurs</a>' + L.map(x => ' / ' + (x[1] ? '<a href="' + x[1] + '">' + esc(x[0]) + '</a>' : esc(x[0]))).join('') + '</div>';
 const akWait = x => '<div class="cd gl"><p class="sub2">' + (x?.err ? (x.err === 'nf' ? 'Topilmadi.' : 'Yuklab bo‘lmadi. Sahifani yangilang.') : 'Yuklanmoqda…') + '</p></div>';
 const akPar = s => String(s || '').split(/\n\n+/).map(p => '<p>' + esc(p).replace(/\n/g, '<br>') + '</p>').join('');
-const akTarif = t => t ? '<span class="ak-tf' + (/Ekspert/.test(t) && !/Hammasi/.test(t) ? ' ek' : '') + '">' + esc(t) + '</span>' : '';
 const akAll = c => c.modullar.flatMap(m => m.darslar || []);
 const akXd = (m, s, live) => window.XD?.(m, s, 0, live) || '';
 
-function akCard(c, P) {
-  const d = Object.keys(P[c.kod] || {}).length;
-  const st = c.tayyor ? '<span class="ak-st on">' + (d ? d + '/' + c.dars + ' dars' : 'Ochiq · ' + c.dars + ' dars') + '</span>' : '<span class="ak-st">Tez kunda</span>';
-  return '<a class="ak-card gl' + (c.tayyor ? ' on' : '') + '" href="#/akademiya/' + c.kod + '"><span class="ak-tag">' + esc(c.yonalish) + '</span><b>' + esc(c.nom) + '</b><small>' + esc(c.turi) + ' · ' + esc(c.davomiylik) + ' · ' + c.modul + ' modul</small>' + st + '</a>';
-}
-function akMod(kod, m, P) {
-  const ds = m.darslar
-    ? m.darslar.map((d, i) => { const r = P[d.id]; return '<a class="ak-dr" href="#/akademiya/' + kod + '/' + d.id + '"><span class="ak-n">' + (r ? '✓' : i + 1) + '</span><span>' + esc(d.nom) + '</span><small>' + (r ? r.ok + '/' + r.n : (d.daqiqa || '') + ' daq') + '</small></a>'; }).join('')
-    : (m.reja || []).map((d, i) => '<div class="ak-dr off"><span class="ak-n">' + (i + 1) + '</span><span>' + esc(d) + '</span></div>').join('');
-  const t = m.topshiriq;
-  const ts = t ? '<div class="ak-box"><b>Modul topshirig‘i</b>' + akPar(t.matn) + (t.natija ? '<p class="sub2">Topshiriladi: ' + esc(t.natija) + '</p>' : '') + (t.rubrika ? '<div class="ak-rb">' + t.rubrika.map(r => '<span>' + esc(r.mezon) + '<em>' + r.ball + '</em></span>').join('') + '</div>' : '') + '</div>' : '';
-  const mt = m.materiallar?.length ? '<div class="ak-mat"><b>Materiallar</b><ul>' + m.materiallar.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></div>' : '';
-  return '<details class="ak-mod gl"' + (m.tartib === 1 ? ' open' : '') + '><summary><span class="ak-mn">' + String(m.tartib).padStart(2, '0') + '</span><div><b>' + esc(m.nom) + '</b>' + (m.maqsad ? '<small>' + esc(m.maqsad) + '</small>' : '') + '</div>' + akTarif(m.tarif) + '</summary><div class="ak-drs">' + ds + '</div>' + ts + mt + '</details>';
-}
-function akCourse(kod) {
-  const x = akGet(kod); if (!x?.ok) return akBc([['…']]) + akWait(x);
-  const c = x.kurs, P = akP()[kod] || {}, all = akAll(c), done = all.filter(d => P[d.id]).length, pc = all.length ? Math.round(done / all.length * 100) : 0, nx = all.find(d => !P[d.id]) || all[0];
-  const kp = '<div class="ak-kp"><span><b>' + esc(c.davomiylik) + '</b>davomiyligi</span><span><b>' + c.modullar.length + '</b>modul</span>' + (all.length ? '<span><b>' + all.length + '</b>dars</span><span><b>' + pc + '%</b>o‘tildi</span>' : '') + '</div>';
-  const go = c.tayyor && all.length ? '<div class="acts2" style="margin-top:16px"><a class="pill" href="#/akademiya/' + kod + '/' + nx.id + '">' + (done ? '▶ Davom ettirish' : '▶ Boshlash') + '</a>' + (c.yakuniy_test ? '<a class="ghost" href="#/akademiya/' + kod + '/test">Yakuniy test</a>' : '') + '</div>' : '<p class="sub2" style="margin-top:14px">Kurs tayyorlanmoqda — quyida dastur.</p>';
-  let h = akBc([[c.nom]]) + '<section class="ak-hero gl"><div><span class="ak-kick">' + esc(c.yonalish) + ' · ' + esc(c.turi) + '</span><h1 class="cap">' + esc(c.nom) + '</h1><p class="ak-alt">' + esc(c.nom_ru || '') + '<br>' + esc(c.nom_en || '') + '</p>' + kp + go + '</div></section>';
-  h += '<div class="ak-tfs">' + [['Asosiy', 'Video darslar, test, topshiriqni AI tekshiradi'], ['Optimal', '+ ekspert tekshiruvi va jonli vebinarlar'], ['Ekspert', '+ mentor, kapston, sud o‘yini, karyera maslahati']].map(t => '<div class="gl"><b>' + t[0] + '</b><small>' + t[1] + '</small></div>').join('') + '</div>';
-  h += '<div class="hd"><h2>Dastur</h2></div><div class="ak-mods">' + c.modullar.map(m => akMod(kod, m, P)).join('') + '</div>';
-  if (c.yakuniy_test && akIn()) h += akFinalRes(kod);
-  if (c.kapston) h += '<div class="hd"><h2>Kapston</h2></div><div class="cd gl ak-box">' + akPar(c.kapston) + '</div>';
-  return h;
-}
 /* test: o[0] — to'g'ri javob; ekranda barqaror tartibda aralashtiriladi */
 const akMix = q => q.o.map((t, i) => [t, i]).sort((a, b) => hs(q.q + a[0]) - hs(q.q + b[0]));
 function akQ1(q, i, a) {

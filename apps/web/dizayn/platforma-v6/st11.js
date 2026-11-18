@@ -38,7 +38,7 @@ const _rt11=route;route=(...a)=>{_rt11(...a);prem11()};
 /* Bosh: sarlavha bitta serif jumla (katta «DOYSE» yozuvi logoda bor) */
 /* Bosh hero: to'liq kenglikdagi fon video (abituriyent → talaba → ustoz → yurist, 15 s), ustida bitta jumla va bitta tugma. Hero doim qorong'i — matn videoda o'qilsin */
 /* Tejamkor rejim (Save-Data) yoki «harakatni kamaytirish»da video yuklanmaydi — faqat poster (1,7 MB tejaladi) */
-const lite11=()=>RM8.matches||!!navigator.connection?.saveData;
+
 /* Sarlavha — egasi qarori (16.11): «Doyse.uz — yuristlar uchun ta’lim platformasi»; o'zgartirish faqat egasining aniq ko'rsatmasi bilan.
    Hammaga — sarlavha + haqiqiy raqamlar qatori; kirganga tugma «Davom etish». Video poster bilan, sahifa yuklangach ulanadi. */
 const qSum11=()=>(STATS.fans||[]).filter(f=>f.st==='open').reduce((a,f)=>a+(f.q||0),0);
@@ -50,8 +50,6 @@ const nums11h=()=>{const N=STATS.n||{},q=qSum11(),L=[[N.talaba,'o‘quvchi'],[q,
 // 16.11 kech (egasi: «mukammal saytni buzib qo'yibsan»): kirganga ham video hero (d94959b dagi rasmsiz «Davom etamiz» matnli hero bo'm-bo'sh ko'rinardi); kirgan — «Davom etish» tugmasi
 const heroGo11=()=>{if(guest||!SES)return bt3('#/','Bepul boshlash','p',' data-login');const t=TP.filter(x=>OPENF.indexOf(x.fan)>=0).find(x=>{const p=tpProg(x);return p[0]&&p[0]<p[1]})||nextTopic();
  return bt3(t?`#/talaba/dosye/t${t.k}`:'#/fanlar',t?'Davom etish':'Fanni tanlash')};
-hero3=()=>`<section class="hr3 hb11"><video class="bv11" muted loop playsinline preload="none" poster="/sayt/hero11.webp?v=${IMH}" aria-hidden="true"${lite11()?'':` data-src="/sayt/hero11${innerWidth<700?'-m':''}.mp4?v=${IMH}"`}></video>`+
- `<div class="hx3"><h1 class="rv2 hd4"><em>${heroT11()}</em></h1><div class="ct3 rv2">${heroGo11()}</div></div></section>${nums11h()}`;
 // video sahifa to'liq yuklangach va brauzer bo'shaganda ulanadi — birinchi bo'yoq va poster kutmaydi
 /* 16.11 audit (a11y): data-go/data-play bilan bosiladigan div/span — klaviatura va ekran o'quvchi uchun havola/tugma roli, Enter va Space.
    shortcut: div → a/button almashtirish 20+ shablonda yopilish tegini ham o'zgartirishni talab qiladi; shu qatlam rol va fokus beradi — 117 qatlam yig'ilganda shablonda a/button bo'lsin */
