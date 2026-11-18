@@ -54,6 +54,11 @@ ok(!D.prepare('SELECT 1 FROM kv WHERE k = ?').get('ws_' + s.token) && D.prepare(
 ok((await who(S(), s.token))?.tg === 77 && !(await who(S(), 'a'.repeat(32))), 'who: yangi sessiya');
 put('ws_' + 'b'.repeat(32), JSON.stringify({ tg: 78, name: 'Eski', exp: T + DAY }));
 ok((await who(S(), 'b'.repeat(32)))?.tg === 78, 'who: eski ochiq sessiya hamon ishlaydi');
+// 18.11 (egasi): «chiqmaguncha» — muddati yaqinlashgan sessiya 1 yilga uzayadi
+const tmp = await session(S(), 79, 'Vali'), hk = 'ws_' + await sha('ws:' + tmp.token);
+D.prepare('UPDATE kv SET v = ? WHERE k = ?').run(JSON.stringify({ tg: 79, name: 'Vali', exp: Date.now() + 2 * DAY }), hk);
+const ss = S(); await who(ss, tmp.token); await new Promise(r => setTimeout(r, 50));
+ok(JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get(hk).v).exp > Date.now() + 360 * DAY, 'who: faol sessiya 1 yilga uzayadi');
 
 // D1 hisoblagich: first() ham sanaladi
 let cnt = 0; const m = meterDb({ prepare: q => ({ bind() { return this; }, async all() { return { results: [{ n: 5 }], meta: { rows_read: 1000 } }; }, async first() { return { n: 5 }; } }) });

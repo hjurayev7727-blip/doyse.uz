@@ -80,12 +80,17 @@ export function oyinGet(id, n = 10) {   // n — viktorinadagi savollar soni (jo
 // Eski ochiq kalitlar (ws_<token>, 30 kunda o'zi tugaydi) hamon o'qiladi.
 const wsKey = async tok => 'ws_' + (await sha('ws:' + tok));
 export async function session(S, tg, name) {
-  const tok = rnd(32); await S.set(await wsKey(tok), { tg, name: String(name || '').slice(0, 60), exp: now() + 30 * DAY });
+  const tok = rnd(32); await S.set(await wsKey(tok), { tg, name: String(name || '').slice(0, 60), exp: now() + 365 * DAY });   // 18.11 (egasi): chiqmaguncha — 1 yil, har kirishda uzayadi (who)
   return { ok: 1, token: tok, name: String(name || '').slice(0, 60) };
 }
 export async function who(S, tok) {
   if (!/^[a-z0-9]{32}$/.test(String(tok || ''))) return null;
-  const s = (await S.get(await wsKey(tok))) || (await S.get('ws_' + tok)); return s && s.exp > now() ? s : null;
+  const k = await wsKey(tok); let s = await S.get(k), old = 0;
+  if (!s) { s = await S.get('ws_' + tok); old = !!s; }
+  if (!s || s.exp <= now()) return null;
+  // 18.11 (egasi, 4-poll): «chiqmaguncha» — faol sessiya muddati sutkada bir marta 1 yilga uzayadi; eski ochiq kalit xeshli kalitga ko'chadi
+  if (old || s.exp - now() < 364 * DAY) { const n = { ...s, exp: now() + 365 * DAY }; S.later(S.set(k, n)); if (old) S.later(S.del('ws_' + tok)); return n; }
+  return s;
 }
 // sayt (token) yoki Mini App (stok) — ikkalasi bitta Telegram akkauntiga (tg) olib boradi: kunlik limit va natija umumiy
 export async function webWho(S, b) {
