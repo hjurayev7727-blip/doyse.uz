@@ -5,7 +5,8 @@
     kazus: 1, musobaqa: 1, nishonlar: 1, dokon: 1, imtihon: 1, 'mashq-aqlli': 1, 'mashq-blits': 1, 'mashq-diag': 1,
     // 17.11 2-to'lqin: egasi «qayta ishlanadigan yoki rasm qo'yadigan sahifa qolmadimi»
     kashf: 1, sertifikat: 1, vazifa: 1, konspekt: 1, creator: 1, seminar: 1, dars: 1, sinf: 1, xabarlar: 1,
-    taklif: 1, arena: 1, yordam: 1, ustozlar: 1, yarat: 1 };   // 17.11 kech: ChatGPT'da qayta chizildi — maskot faqat Doysecha, odamlar o'zbek yuzli, rasmiy kiyimda
+    taklif: 1, arena: 1, yordam: 1, ustozlar: 1, yarat: 1,
+    kartochka: 1, nazorat: 1, soya: 1, 'aplus-klub': 1, 'savollar-bank': 1, daraja: 1 };   // 19.11 (12-poll 10): Gemini'da chizildi   // 17.11 kech: ChatGPT'da qayta chizildi — maskot faqat Doysecha, odamlar o'zbek yuzli, rasmiy kiyimda
   var q = function () { return typeof IMH < 'u' ? IMH : '' };
   function put() {
     var vw = document.getElementById('vw'); if (!vw) return;
