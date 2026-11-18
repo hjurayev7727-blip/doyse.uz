@@ -32,7 +32,7 @@ function ak2Btn(c, P) {
   return '<button class="ak2-go' + (on ? ' on' : '') + '" data-ak2w="' + c.kod + '" aria-pressed="' + on + '">' + (on ? AK2OK + ' Kutyapsiz' : 'Ochilganda xabar ber') + '</button>';
 }
 function ak2Card(c, P, S, i) {
-  const bd = c.tayyor ? (ak2Free(c) ? '<em class="ak2-bd fr">Bepul</em>' : '<em class="ak2-bd">VIP</em>') : '<em class="ak2-bd off">Tez kunda</em>';
+  const bd = c.tayyor ? (ak2Free(c) ? '<em class="ak2-bd fr">Bepul</em>' : '<em class="ak2-bd">VIP</em>') : '<em class="ak2-bd off">Tayyorlanmoqda</em>';
   const n = (c.nom + ' ' + (c.nom_ru || '') + ' ' + c.yonalish).toLowerCase();
   return '<article class="ak2-c" style="--i:' + (i % 12) + '" data-ak2n="' + esc(n) + '"' + (c.kod === AK2FL ? ' data-fl' : '') + (AK2Q && !n.includes(AK2Q) ? ' hidden' : '') + '>' +
     '<a href="#/akademiya/' + c.kod + '" class="ak2-cl" aria-label="' + esc(c.nom) + '">' + ak2Cover(c) + '</a>' +
@@ -55,7 +55,7 @@ function ak2Flag(L, S, P) {
 }
 function ak2List() {
   const x = akGet(); if (!x || x.err === 'net') return akWait(x);
-  if (!x.ok || !x.kurslar?.length) return '<div class="ld9">' + akXd('oylayapti', 96) + '<p><b>Tez kunda.</b> Kurslar ro‘yxati shu yerda ochiladi. Hozircha fanlar bo‘yicha mashq qilamiz.</p><a class="pill" href="#/fanlar">Fanlarga o‘tamiz</a></div>';   // 14.11 (5-poll): bo‘sh sahifa qolmaydi
+  if (!x.ok || !x.kurslar?.length) return '<div class="ld9">' + akXd('oylayapti', 96) + '<p><b>Kurslar tayyorlanmoqda.</b> Ro‘yxat shu yerda ochiladi. Hozircha fanlar bo‘yicha mashq qilamiz.</p><a class="pill" href="#/fanlar">Fanlarga o‘tamiz</a></div>';   // 14.11 (5-poll): bo‘sh sahifa qolmaydi
   const S = ak2Stats(), P = akP();
   const L = x.kurslar.filter(c => c.kod !== 'maruzalar-obunasi').map(c => (c.yonalish === 'Bepul va obuna' ? { ...c, yonalish: 'Bepul' } : c));
   // 13.11: tablar, Doysecha maslahati va «← Ekspert» olib tashlandi — takror; flagman kursi gridda qayta chiqmaydi
@@ -93,7 +93,7 @@ function ak2Side(kod, c, all, P, S) {
   const r = S.r?.[kod], top = S.top?.[kod] || [], own = akOwn(kod), free = ak2Free(c), cta = ak2Cta(kod, c, all, P, S);
   const rv = r ? '<div class="ak2-box"><div class="ak2-avg"><b>' + r.avg + '</b>' + ak2Stars(r.avg) + '<small>' + r.n + ' baho</small></div>' + r.last.map(v => '<div class="ak2-rv"><b>' + esc(v.name) + '</b> ' + ak2Stars(v.b) + '<p>' + esc(v.t) + '</p></div>').join('') + '</div>' : '';
   const tp = top.length ? '<div class="ak2-box"><b>TOP 10</b><ol class="ak2-top">' + top.map(t => '<li><span>' + esc(t.name) + '</span><em>' + t.pct + '%</em></li>').join('') + '</ol></div>' : '';
-  return '<aside class="ak2-side"><div class="ak2-box ak2-cta">' + (c.tayyor ? (free ? '<em class="ak2-bd fr">Bepul</em>' : own ? '<em class="ak2-bd fr">Ochiq</em>' : '<em class="ak2-bd">VIP</em>') : '<em class="ak2-bd off">Tez kunda</em>') + cta + '</div>' + ak2Rate(kod) + rv + tp + '</aside>';
+  return '<aside class="ak2-side"><div class="ak2-box ak2-cta">' + (c.tayyor ? (free ? '<em class="ak2-bd fr">Bepul</em>' : own ? '<em class="ak2-bd fr">Ochiq</em>' : '<em class="ak2-bd">VIP</em>') : '<em class="ak2-bd off">Tayyorlanmoqda</em>') + cta + '</div>' + ak2Rate(kod) + rv + tp + '</aside>';
 }
 function ak2Course(kod) {
   const x = akGet(kod); if (!x?.ok) return akBc([['…']]) + akWait(x);

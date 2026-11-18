@@ -17,7 +17,7 @@ Object.assign(RLMAP4,{dars:'tal',ustozlar:'tal',s:'tal',sc:'tal',seminar:'ust',l
 // 16-poll 7: gamifikatsiya yorqin, hozirgidek
 function fanCard8(f){const on=f.st==='open',p=fanProg(f.id);
  return on?`<a class="fk8 gs8" href="#/doyse" data-df="${f.id}"><span class="fi8" style="--c:${fanColor(f.id)}">${fanIcon(f.id,22)}</span><b>${esc(f.n)}</b><small>${fanPct(f.id)}% · ${p[0]} / ${p[1]} mavzu yakunlangan</small><span class="br8"><i style="width:${fanPct(f.id)}%"></i></span></a>`
-  :`<div class="fk8 gs8 off"><span class="fi8" style="--c:${fanColor(f.id)}">${fanIcon(f.id,22)}</span><b>${esc(f.n)}</b><small>Tez kunda</small></div>`}
+  :`<div class="fk8 gs8 off"><span class="fi8" style="--c:${fanColor(f.id)}">${fanIcon(f.id,22)}</span><b>${esc(f.n)}</b><small>Tayyorlanmoqda</small></div>`}
 
 
 /* ----- 2. FAN SAHIFASI: chap mundarija + o'ngda mavzu (16-poll 2–3) ----- */

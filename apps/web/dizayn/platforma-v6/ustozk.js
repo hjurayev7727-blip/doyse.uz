@@ -12,31 +12,12 @@ const bbPaint14=()=>{let n=document.querySelector('.bb14');if(!n){n=document.cre
  document.body.classList.toggle('nobb14',/^#\/(live|pult|ustoz\/efir)/.test(location.hash))};   // o'yin va efirda ekran to'liq o'yinga qoladi (o'yin oynasi .o3play o'zi panel ustida)
 window.addEventListener('hashchange',bbPaint14);bbPaint14();
 
-/* ----- namuna rejimi ----- */
-const DM14=()=>{const tp=TP.find(t=>t.fan==='jh')||TP[0],set=tp?`${tp.fan}-${tp.t}`:'',nm=tp?.title||'Zaruriy mudofaa',t=Date.now(),
-  N=['Aliyeva Madina','Karimov Jasur','Tosheva Nilufar','Rahimov Bekzod','Yusupova Zarina','Saidov Otabek','Nazarova Dilnoza','Ergashev Sardor'],B=[92,85,78,71,64,58,88,46],b2=i=>Math.max(35,B[i]-8);
- const [s1,s2,s3]=STU14.tpl(set),rows=f=>N.map((n,i)=>({n,tg:i+1,b:f(i)})).sort((a,c)=>c.b-a.b);
- return {dr:{ok:1,live:null,ai:{used:3,lim:20},les:[{id:'namuna1',nm,set,tags:['Namuna sinf'],sg:s1},{id:'namuna2',nm:'Tushuntirish darsi',set,tags:[],sg:s2},{id:'namuna3',nm:'Nazorat darsi',set,tags:[],sg:s3}]},
-  runs:[{id:'nr1',les:'namuna1',nm,ts:t-2*864e5,n:8,acc:73,sg:7,tags:['Namuna sinf'],hard:[],rows:rows(i=>B[i])},{id:'nr2',les:'namuna3',nm:'Nazorat darsi',ts:t-9*864e5,n:8,acc:66,sg:3,tags:['Namuna sinf'],hard:[],rows:rows(b2)}],
-  us:{ust:{holat:'ok',ism:'Namuna'},cls:[{id:'namuna01',nom:'Namuna sinf',fan:tp?.fan||'',kod:'namuna',on:1}]},
-  rm:{'c:namuna01':{rows:N.map((name,i)=>({name,avg:B[i],c:[B[i],b2(i),i%3===2?null:Math.min(100,B[i]+5)]})),cols:[{t:'d',title:nm,d:t-2*864e5},{t:'d',title:'Nazorat darsi',d:t-9*864e5},{t:'v',title:'Uyga vazifa',d:t+2*864e5,open:1}]}}}};
-let DMO14=null;   // namuna ma'lumoti (studiya holatiga STU14 ko'prigi orqali qo'yiladi)
-const dmOff14=()=>{if(DMO14)STU14.off(DMO14);DMO14=null};
-const dmBtn14=()=>guest?'<button class="bn3 bp3" data-login>Kirish</button>':ME.premium?'<button class="bn3 bp3" data-up14>Studiyani ochish</button>':'<a class="bn3 bp3" href="#/ustoz/ariza" data-x>Ariza topshirish</a><a class="bn3 bg3" href="#/narx" data-x>Premium</a>';
-const dmBar14=()=>`<div class="dmb14"><p><b>Namuna rejimi.</b> Studiyaning hamma bo‘limi ochiq; ichidagi dars, sinf va natijalar — namuna. O‘z darsingizni boshlash uchun ${guest?'saytga kiring':ME.premium?'studiyani oching — sizda Premium bor':'ariza topshiring (bepul) yoki Premium oling'}.</p><span>${dmBtn14()}</span></div>`;
-const lock14=()=>mdl(`<h3>Bu funksiya ustozlar uchun</h3><p class="sub2">Studiya namuna rejimida: hammasini ko‘rasiz, lekin dars boshlash, sinf ochish va saqlash ustozlarga ochiq. ${guest?'Avval saytga kiring.':ME.premium?'Sizda Premium bor — studiya bir bosishda ochiladi.':'Ariza bepul ko‘rib chiqiladi; Premium bilan studiya darhol ochiladi.'}</p><div class="gl14">${dmBtn14()}</div>`);
+/* ----- ustoz bo'lmaganga Studiya: bo'sh holat + taklif (19.11, egasi 12-poll 8: soxta namuna o'rniga) ----- */
+const dmBtn14=()=>guest?'<button class="bn3 bp3" data-login>Kirish</button>':ME.premium?'<button class="bn3 bp3" data-up14>Sinf ochish</button>':'<a class="bn3 bp3" href="#/ustoz/ariza">Sinf ochish</a><a class="bn3 bg3" href="#/narx">Premium</a>';
 const _usK=V.ustoz;V.ustoz=a=>{const k=a?.[1],ld='<div class="stu"><p class="stu-mu">Yuklanmoqda…</p></div>';
  if(k==='ariza'||(k==='sinf'&&a[2]))return _usK(a);   // ariza blankasi va sinfga qo'shilish havolasi — eski qatlamlar
  if(!guest&&!US7){us7Load();return ld}
- if(!guest&&isUst8()){dmOff14();return _usK(a)}
- if(!DMO14||DMO14.n!==TP.length){DMO14=DM14();DMO14.n=TP.length}   // mavzular kechroq kelsa (yoki ochiq fan bo'lmasa) — namuna shunga moslanadi
- STU14.on(DMO14);
- const keep=US7;US7=DMO14.us;let h;try{h=STU14.draw(k,a?.[2])}finally{US7=keep}   // US7 — faqat chizish paytida: Profil menyusi namuna ustozni ko'rmasin
- if(k==='efir')setTimeout(lock14,0);
- return `<div class="demo14">${dmBar14()}${h.replace(/ contenteditable="true"| draggable="true"/g,'')}</div>`};
-// namuna ichida: ko'rinishni almashtiruvchi tugmalar ishlaydi, qolgan har amal — qulf oynasi (studiya.js tinglovchisidan oldin, capture)
-const DMOK14=['pickl','rview','rtag','shelf','stud','cell'];
-document.addEventListener('click',e=>{if(!e.target.closest('.demo14')||e.target.closest('.dmb14'))return;const b=e.target.closest('button,[data-stu]');
- if(!b||DMOK14.includes(b.dataset.stu))return;e.preventDefault();e.stopPropagation();lock14()},true);
+ if(!guest&&isUst8())return _usK(a);
+ return `<div class="stu bo14"><div class="bo14i" style="--im:url(/sayt/r17/b-creator.webp?v=${typeof IMH<'u'?IMH:''})" aria-hidden="true"></div><h1>Studiya — ustozlar uchun</h1><p class="sub2">Seminar o‘tkazing, sinf oching, o‘yin va nazorat yarating, jurnal yuriting. ${guest?'Avval saytga kiring.':ME.premium?'Sizda Premium bor — sinf bir bosishda ochiladi.':'Ustoz arizasi bepul ko‘rib chiqiladi; Premium bilan sinf darhol ochiladi.'}</p><div class="gl14">${dmBtn14()}</div></div>`};
 document.addEventListener('click',e=>{if(!e.target.closest('[data-up14]'))return;api({a:'web.ust.prem',token:SES}).then(r=>{if(!r.ok){toast(r.err==='prem'?'Premium topilmadi. Narxlar bo‘limidan oling.':'Ochib bo‘lmadi. Qayta urinib ko‘ring.');return}
- closeAll();dmOff14();US7=null;us7Load(1);toast('Studiya ochildi')})});
+ closeAll();US7=null;us7Load(1);toast('Studiya ochildi')})});

@@ -16,7 +16,7 @@ const tLinks3=(k,cur)=>{const t=TPK[k],L=[[`#/darslar/m/${k}`,'Mashq'],...(hasV(
 
 /* VIDEO */
 function vOutline(k){const t=TPK[k];const L=fanTopics(t.fan);
- return `<aside class="vo3"><b>${esc(fanN3(t.fan))}</b><ol>${L.map((x,i)=>[x,i]).filter(([x])=>hasV(x.k)||x.k===k).map(([x,i])=>{const on=x.k===k,has=hasV(x.k),d=VD3[x.k]?.dur||'Video';return `<li><${has?`a href="#/video/${x.k}"`:'span'} class="${on?'on':''}${has?'':' soon'}"><i>${i+1}</i><span>${esc(x.title)}</span>${has?`<small>${d}</small>`:'<small>Tez kunda</small>'}</${has?'a':'span'}></li>`}).join('')}</ol></aside>`}
+ return `<aside class="vo3"><b>${esc(fanN3(t.fan))}</b><ol>${L.map((x,i)=>[x,i]).filter(([x])=>hasV(x.k)||x.k===k).map(([x,i])=>{const on=x.k===k,has=hasV(x.k),d=VD3[x.k]?.dur||'Video';return `<li><${has?`a href="#/video/${x.k}"`:'span'} class="${on?'on':''}${has?'':' soon'}"><i>${i+1}</i><span>${esc(x.title)}</span>${has?`<small>${d}</small>`:'<small>Video tayyorlanmoqda</small>'}</${has?'a':'span'}></li>`}).join('')}</ol></aside>`}
 /* DOYSE video qatlami (ustoz.js): Creator qo'shgan YouTube videolari va video ichidagi savollar — shu sahifada ham */
 // 15.11: Creator videosi (guruhiga) — umumiydan ustun
 const ytV=k=>VIDM?.[k]||VID?.[k];const hasV=k=>!!(VD3[k]||ytV(k));

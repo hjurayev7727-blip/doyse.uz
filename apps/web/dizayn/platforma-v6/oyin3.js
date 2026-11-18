@@ -21,5 +21,5 @@ const O3S = window.Oyin3({
 });
 window.O3S = O3S;   // zanjir.js (doska) o'yin nomlari va o'yinchi ekranini shu orqali oladi
 const _k3 = V.kashf;
-V.kashf = a => a?.[1] ? _k3(a) : wrap8('t8', talH8('m', 'Oʻyinlar'), `<section class="sb4x">${O3S.page()}</section>`);
+V.kashf = a => a?.[1] ? _k3(a) : wrap8('t8', talH8('m', 'Mashq'), `<section class="sb4x">${O3S.page()}</section>`);
 }

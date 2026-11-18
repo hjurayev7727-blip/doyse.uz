@@ -201,7 +201,7 @@ const D = { zanjir: () => sg('zanjir', 'Viktorina', 10, { k: 'quiz' }), sorov: (
   video: () => sg('video', 'Video', 15), notes: () => sg('notes', 'Qoidalar', 10), uy: () => sg('uy', 'Uyga vazifa', 10), sem: () => sg('sem', 'Klassik seminar', 1),
   taqdim: () => sg('taqdim', 'Taqdimot', 10, { sl: [] }), ochiq: () => sg('ochiq', 'Ochiq javob', 5, { q: '' }), ovoz: () => sg('ovoz', 'Soʻrovnoma', 3, { q: '', o: ['Ayblov', 'Himoya'] }),
   bulut: () => sg('bulut', 'Soʻz buluti', 3, { q: '' }), belgi: () => sg('belgi', 'Matndan belgilash', 5, { q: '', txt: '', ok: [] }), jadval: () => sg('jadval', 'Jadval', 5, { q: '', cats: ['Ha', 'Yoʻq'], it: [] }) };
-function mAdd() { M(`<h3>Bosqich</h3><div class="stu-kg">${[['zanjir', 'Oʻyin', '20 mexanika'], ['sorov', 'Soʻrov', 'Isitish yoki chiqish chiptasi'], ['nazorat', 'Nazorat', '10 savol, baholanadi'], ['kazus', 'Kazus', 'Oʻzingizniki yoki DOYSE'], ['metod', 'Metodika', 'Qadamlar va taymer'],
+function mAdd() { M(`<h3>Bosqich</h3><div class="stu-kg">${[['zanjir', 'Oʻyin', NTUR+' tur'], ['sorov', 'Soʻrov', 'Isitish yoki chiqish chiptasi'], ['nazorat', 'Nazorat', '10 savol, baholanadi'], ['kazus', 'Kazus', 'Oʻzingizniki yoki DOYSE'], ['metod', 'Metodika', 'Qadamlar va taymer'],
   ['video', 'Video', 'Mavzu videosi yoki YouTube'], ['notes', 'Notes', 'Mavzu qoidalari'], ['uy', 'Vazifa', 'Qatnashganlarga'], ['sem', 'Klassik seminar', '100 ballik baho'],
   ['taqdim', 'Taqdimot', 'Slaydlar, PDF, tekshiruv savoli'], ['ochiq', 'Ochiq javob', 'Dalil kartochkalari, muhr'], ['ovoz', 'Soʻrovnoma', 'Tarozi pallalari'], ['bulut', 'Soʻz buluti', 'Devordagi yozuvlar'],
   ['belgi', 'Matndan belgilash', 'Kazus yoki moddada gap tanlash'], ['jadval', 'Jadval', 'Bandlarni ustunlarga ajratish']].map(([t, h, p]) => `<button class="stu-card stu-hv" ${act('addt', t)}><span class="stu-ki" style="color:var(--stu-${t})">${I(IC[t], 30)}</span><b>${h}</b><small>${p}</small></button>`).join('')}</div>`); }
@@ -375,9 +375,7 @@ document.addEventListener('click', e => { if (e.target.closest('[data-logout]'))
 // 15.11: taqdimot va javob turlari (taqdim.js) — studiya holatiga ko'prik; pult — javob bosqichi uchun telefonlar ulanadigan bo'sh xona (o'yin boshlanmaydi)
 window.STU15 = { IC, EF: () => EF, lesOf, cur, ed, M, liveSet, route: () => route(),
   pult: l => api({ a: 'web.live.new', token: SES, teams: 0, sets: [l.set], chain: [{ k: 'quiz', n: 1 }] }).then(r => { if (!r.ok) return toast(ERR[r.err] || 'Kod ochilmadi.'); EF.code = r.code; EF.codes = [...EF.codes, r.code]; liveSet(); route(); }) };
-// 14.11 (8-poll): namuna rejimi (ustozk.js) — ustoz bo'lmaganga studiya namuna ma'lumot bilan chiziladi; holat shu blok ichida, shuning uchun ko'prik
 // cls / room / reroom — telefonsiz dars (tlf.js): guruhlar, guruh ro'yxati, davomatdan keyin jurnalni yangilash
 window.STU14 = { cls: clsAll, room: id => (RM[id]?.rows ? Promise.resolve(RM[id]) : api({ a: 'web.dars.room', token: SES, c: id }).then(r => (r.ok ? (RM[id] = r.room) : null))), reroom: id => { delete RM[id]; if (on(/^#\/ustoz\/xona/)) rmLoad(id, 1); },
-  tpl: set => [fit(set, TPL.toliq()), TPL.maruza(), TPL.nazorat()], on: d => { DR = d.dr; RUNS = d.runs; RM = d.rm; },
-  off: d => { if (DR === d.dr) { DR = null; RUNS = null; RM = {}; SELL = null; } }, draw: (k, id) => (k === 'dars' && id ? editor(id) : k === 'xona' && id ? room(id) : home()) };
+ };
 }

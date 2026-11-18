@@ -21,12 +21,12 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-bn12]');if
 /* 16.11 audit: to'liq fan — kamida 10 mavzu; yupqa fan «Tez kunda to‘ldiriladi» belgisi bilan alohida. Karta butunlay bosiladi, sariq tugma yo'q — strelka */
 const full12=f=>fanTopics(f.id).length>=10;
 function fanCard12(f){const on=f.st==='open',L=fanTopics(f.id),mq=L.reduce((a,t)=>a+(t.games?.length||0),0),pc=fanPct(f.id),p=[pc],c=fanColor(f.id);
- return `<a class="fk12 rv2${on?'':' soon'}" ${on?`href="#/doyse" data-df="${f.id}"`:'aria-disabled="true" tabindex="-1"'}><span class="fv12">${cov12(f.id,c,fanIcon(f.id,36))}${on?full12(f)?'':'<em class="th12">Tez kunda to‘ldiriladi</em>':'<em>Tez kunda</em>'}</span>`+
+ return `<a class="fk12 rv2${on?'':' soon'}" ${on?`href="#/doyse" data-df="${f.id}"`:'aria-disabled="true" tabindex="-1"'}><span class="fv12">${cov12(f.id,c,fanIcon(f.id,36))}${on?full12(f)?'':'<em class="th12">To‘ldirilmoqda</em>':'<em>Tayyorlanmoqda</em>'}</span>`+
   `<b>${esc(f.n)}</b><small>${on?`${L.length} mavzu${mq?` · ${mq} mashq`:''}`:'Tayyorlanmoqda'}</small>${on&&p[0]?`<i class="pb2"><i style="width:${pc}%"></i></i>`:''}`+
   `<span class="fb12">${on?`${p[0]?'Davom etish':'Ochish'}${ic2(I3.go,16)}`:'Kutish'}</span></a>`}
 // 14.11 (8-poll): katalog kurslar bo'yicha; banki yo'q fan — «Tez kunda» + «Ochilganda xabar bering» (fan.bell). Bosh sahifada — faqat ochiq fanlar
 const bell12=()=>{try{return JSON.parse(localStorage.getItem('dy_bell')||'[]')}catch{return []}};
-const fanSoon12=f=>{const w=bell12().includes(f.id);return `<button class="fk12 rv2 soon" data-bell12="${f.id}"${w?' disabled':''}><span class="fv12">${cov12(f.id,f.c?.[0]||'#888',fanIcon(f.id,36))}<em>Tez kunda</em></span><b>${esc(f.n)}</b><small>Tayyorlanmoqda</small><span class="fb12">${w?'Ochilganda xabar beramiz':'Ochilganda xabar bering'}</span></button>`};
+const fanSoon12=f=>{const w=bell12().includes(f.id);return `<button class="fk12 rv2 soon" data-bell12="${f.id}"${w?' disabled':''}><span class="fv12">${cov12(f.id,f.c?.[0]||'#888',fanIcon(f.id,36))}<em>Tayyorlanmoqda</em></span><b>${esc(f.n)}</b><small>Tayyorlanmoqda</small><span class="fb12">${w?'Ochilganda xabar beramiz':'Ochilganda xabar bering'}</span></button>`};
 const fanRow12=F=>`<div class="fg12">${F.map(f=>f.st==='open'?fanCard12(f):fanSoon12(f)).join('')}</div>`;
 const fanGrid12=all=>{const F=(STATS.fans||[]).slice().sort((a,b)=>(b.st==='open')-(a.st==='open')||(b.st==='open'&&full12(b))-(a.st==='open'&&full12(a)));if(!F.length)return '';
  if(!all)return fanRow12(F.filter(f=>f.st==='open'));

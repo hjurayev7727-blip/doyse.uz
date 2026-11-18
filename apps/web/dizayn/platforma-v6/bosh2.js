@@ -14,7 +14,7 @@ const fmt2=n=>Number(n||0).toLocaleString('ru-RU').replace(/,/g,' ');
 
 function fans2(){const F=STATS.fans||[];if(!F.length)return '';
  return `<section class="sc2"><div class="sh2 rv2"><div><h2>Fanlar</h2><p>Har fanning o‘z savollar banki va mavzulari bor.</p></div><a href="#/doyse">Hammasi ${ic2(I2.go,15)}</a></div><div class="fg2">${F.map(f=>{const on=f.st==='open',L=fanTopics(f.id),pc=fanPct(f.id),p=[pc];
-  return `<a class="fc2 gl2 tl2 rv2${on?'':' soon'}" ${on?`href="#/doyse" data-df="${f.id}"`:'aria-disabled="true" tabindex="-1"'} style="--c:${fanColor(f.id)}"><span class="fi2">${fanIcon(f.id,24)}</span><b>${esc(f.n)}</b><small>${on?`${L.length} ta doyse${p[0]?` · ${pc}%`:''}`:'Tez kunda'}</small>${on&&p[0]?`<i class="pb2"><i style="width:${pc}%"></i></i>`:''}</a>`}).join('')}</div></section>`}
+  return `<a class="fc2 gl2 tl2 rv2${on?'':' soon'}" ${on?`href="#/doyse" data-df="${f.id}"`:'aria-disabled="true" tabindex="-1"'} style="--c:${fanColor(f.id)}"><span class="fi2">${fanIcon(f.id,24)}</span><b>${esc(f.n)}</b><small>${on?`${L.length} ta doyse${p[0]?` · ${pc}%`:''}`:'Tayyorlanmoqda'}</small>${on&&p[0]?`<i class="pb2"><i style="width:${pc}%"></i></i>`:''}</a>`}).join('')}</div></section>`}
 
 function dash2(){const t=nextTopic(),nm=esc(ME.name||'');
  return `<section class="db2"><div class="dg2 rv2"><div><span class="k2">Bosh sahifa</span><h1>Salom${nm?`, ${nm}`:''}</h1></div>${MEOK?`<div class="dc2"><span class="gl2">Seriya: ${ME.streak||0} kun</span><span class="gl2">${fmt2(ME.xp)} XP</span></div>`:''}</div>`+

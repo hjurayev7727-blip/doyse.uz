@@ -20,7 +20,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-df]'
 var _dl8=V.darslar;V.darslar=function(a){return a&&a[1]=='m'&&a[2]?_dl8(a):V.doyse(a)};
 
 /* Profil: Creator studiyasi havolasi (250) */
-var _pf8=V.profil;V.profil=function(a){var h=_pf8(a);if(guest||!MEOK)return h;return h+'<div class="dh8 sub"><h2>Mashqlarim</h2></div><div class="pl8"><a class="glass8" href="#/yarat"><span class="pi8">'+lu('plus',20)+'</span><b>Mashq yaratish</b><small>12 shablon, o‘z savollaringiz</small></a><a class="glass8" href="#/creator"><span class="pi8">'+lu('play',20)+'</span><b>Mashqlarim</b><small>Mashqlaringiz va natijalar</small></a></div>'};
+var _pf8=V.profil;V.profil=function(a){var h=_pf8(a);if(guest||!MEOK)return h;return h+'<div class="dh8 sub"><h2>Mashqlarim</h2></div><div class="pl8"><a class="glass8" href="#/yarat"><span class="pi8">'+lu('plus',20)+'</span><b>Mashq yaratish</b><small>'+NTUR+' shablon, o‘z savollaringiz</small></a><a class="glass8" href="#/creator"><span class="pi8">'+lu('play',20)+'</span><b>Mashqlarim</b><small>Mashqlaringiz va natijalar</small></a></div>'};
 /* ---------- 09.11 (251–258): rollar = nishonlar; ro'yxatsiz fan tanlash ---------- */
 function badges8(){var b=['<span class="bd8">User</span>'],w=WHO||{},ap=AP&&AP.ok?AP:null;
  if(w.prem)b.push('<span class="bd8 p">DOYSE Premium</span>');

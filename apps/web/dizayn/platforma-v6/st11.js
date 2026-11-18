@@ -24,7 +24,7 @@ function bento11(g,pc){const T=[...g.children].filter(e=>e.classList.contains('t
  else if(n&&n<c){const k=Math.ceil(n/2);span11(sm.slice(0,k),c);if(n>k)span11(sm.slice(k),c);else sm[0].classList.add('tl11')}
  tel11(sm)}
 /* yopiq fanlar alohida xira karta emas — bitta qator (Ekspert kurslari kartada qoladi: yo'nalish filtri ular ustida ishlaydi) */
-const more11=off=>`<p class="cm11">${ic2(I3.key,16)}<b>Yana ${off.length} ta fan tez kunda</b><span>${off.map(e=>esc(e.querySelector('b')?.textContent||'')).join(' · ')}</span></p>`;
+const more11=off=>`<p class="cm11">${ic2(I3.key,16)}<b>Yana ${off.length} ta fan tayyorlanmoqda</b><span>${off.map(e=>esc(e.querySelector('b')?.textContent||'')).join(' · ')}</span></p>`;
 function soon11(r){
  for(const g of r.querySelectorAll('.fg8')){const off=[...g.querySelectorAll(':scope>.fk8.off')];if(!off.length||!g.querySelector(':scope>.fk8:not(.off)'))continue;
   g.insertAdjacentHTML('afterend',more11(off));for(const e of off)e.remove()}}

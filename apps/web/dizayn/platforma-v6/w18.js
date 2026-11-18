@@ -37,7 +37,7 @@ const w18hd = (h, img) => `<section class="w18h" data-w18><div class="w18t"><h1>
       const ft = root.querySelector('footer'); if (ft) ['#gglk3', '.yng-card'].forEach(s => { const e = vw.querySelector(':scope > ' + s); if (e) root.insertBefore(e, ft); });
     }
     if (r === 'ekspert') {   // «Tez kunda» kurslar oxirida
-      const g = vw.querySelector('.ak2-grid'); if (g && !g.dataset.w18) { g.dataset.w18 = 1; [...g.children].filter(c => /Ochilganda xabar ber|Tez kunda/.test(c.textContent)).forEach(c => { c.classList.add('w18soon'); g.appendChild(c); }); }
+      const g = vw.querySelector('.ak2-grid'); if (g && !g.dataset.w18) { g.dataset.w18 = 1; [...g.children].filter(c => /Ochilganda xabar ber|Tayyorlanmoqda/.test(c.textContent)).forEach(c => { c.classList.add('w18soon'); g.appendChild(c); }); }
     }
   }
   const soon = () => { if (!pend) { pend = 1; requestAnimationFrame(put); } };

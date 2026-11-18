@@ -31,7 +31,7 @@ function yozma3(k){const K=KZ3[k];if(!K)return `<div class="v3 kz3"><p>Kazus top
   `<section class="cc3 fb3"><div class="kt3"><h2>Kazus</h2><b class="yt3${l<300?' lw':''}" id="yzt">${d.t0?mmss(l):'30:00'}</b></div><p class="rd3">${esc(K.sec[0].t)} J.E. ning harakatlarini huquqiy baholang.</p></section>`+
   `${YP.map(([f,n,h])=>`<label class="yf3"><b>${n}</b><small>${h}</small><textarea data-yzf="${f}" rows="${f==='qollash'?7:4}" ${l||!d.t0?'':'readonly'}>${esc(d.a[f]||'')}</textarea></label>`).join('')}`+
   `<div class="ct3"><button class="bn3 bp3" data-yzs${YZ[k]?.ld?' disabled':''}>Baholash${ic2(I3.go,16)}</button><button class="bn3 bg3" data-yzn>Namuna yechimni ko‘rish</button></div>`+
-  `<p class="nt3">VIP${VIPN3()?` (${fmt2(VIPN3())} so‘m / 30 kun)`:''}: haftasiga 3 ta yozma kazusni ustoz shaxsan baholaydi va ball qayerda yo‘qolganini izohlaydi — tez orada.</p>${yRes(k)}`+
+  `${yRes(k)}`+
   `${sent||YZ[`${k}:n`]?`<section class="ks3"><div class="kt3"><h2>Namuna yechim</h2></div>${K.sec.slice(1).map(s=>`<h3 class="sl3">${s.h}</h3><p class="rd3">${esc(s.t)}</p>`).join('')}</section>`:''}</div>`}
 V.yozma=a=>yozma3(a?.[1]||'');
 let YZT=0;
