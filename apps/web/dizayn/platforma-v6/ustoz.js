@@ -18,7 +18,7 @@ function miniUrl(id){return 'https://t.me/doyse_uz_bot?startapp=u_'+id}
 function qrIn(id,url){setTimeout(function(){var q=$(id);if(q&&url&&window.QRCode&&!q.firstChild)new QRCode(q,{text:url,width:150,height:150,correctLevel:QRCode.CorrectLevel.M})},0)}
 function whoLoad(){if(!SES)return Promise.resolve();return api({a:'web.who',token:SES}).then(function(r){WHO=r.ok?r:null;rerender()})}
 /* ---------- Mini App'dan kirish (126): talaba sahifasi start_param u_… → sessionStorage tg_init → sayt sessiyasi ---------- */
-(function(){var ini=null;try{ini=sessionStorage.getItem('tg_init')}catch(e){}if(ini&&!sget('dy_web')){try{sessionStorage.removeItem('tg_init')}catch(e){}api({a:'web.login.init',init:ini}).then(function(r){if(r.token){SES=r.token;sset('dy_web',r.token);boot(true)}})}})();
+(function(){var ini=null;try{ini=sessionStorage.getItem('tg_init')}catch(e){}if(ini){try{sessionStorage.removeItem('tg_init')}catch(e){}api({a:'web.login.init',init:ini}).then(function(r){if(r.token){SES=r.token;sset('dy_web',r.token);boot(true)}})}})();
 function meLoad(){whoLoad();if(SES)api({a:'web.gt.my',token:SES}).then(function(r){GTMY=r.list||[];if(location.hash==''||location.hash=='#/'||location.hash=='#/dars')route()})}
 var _boot=boot;boot=function(f){_boot(f);setTimeout(meLoad,0)};
 if(SES)setTimeout(meLoad,0);   // real.js boot(false) bu fayldan oldin ishlagan
