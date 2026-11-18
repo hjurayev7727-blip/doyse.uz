@@ -35,11 +35,7 @@ V.s=a=>{const k=String(a?.[1]||'').toLowerCase();setTimeout(fx2,0);
 
 /* ----- talaba profilida «Sinflarim» ----- */
 let MY7=null;
-const _pf7=V.profil;V.profil=a=>{const h=_pf7(a);if(guest)return h;
- if(!MY7){MY7={list:[]};api({a:'web.cls.my',token:SES}).then(r=>{MY7=r.ok?r:{list:[]};if(MY7.list.length&&location.hash.startsWith('#/profil'))route()})}
- if(!MY7.list.length)return h;
- const sec=`<h3 class="sl4">Sinflarim</h3><div class="pr4">${MY7.list.map(c=>`<div class="pr4r"><a href="#/sc/${c.id}"><span><b>${esc(c.nom)}</b><small>Ustoz: ${esc(c.ustoz)} · vazifalar va reyting</small></span></a><button class="lk3b" data-c7l="${c.id}">Chiqish</button></div>`).join('')}</div>`;
- return h.replace('<h3 class="sl4">Natijalar</h3>',`${sec}<h3 class="sl4">Natijalar</h3>`)};
+
 
 /* ----- bosishlar ----- */
 const E7={nom:'Nom kamida 3 harf.',fan:'Fanni tanlang.',slow:'Juda tez. Birozdan keyin.',full:'Bu sinf to‘lgan. Ustozingizga ayting.',kod:'Havola eskirgan.',own:'Bu o‘z sinfingiz.',blok:'Ustozlik to‘xtatilgan.',kut:'Premium tugagan: ustozlik tasdiq kutmoqda. Premiumni yangilasangiz, darhol ochiladi.'};
@@ -131,15 +127,3 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-v7buy]');i
 document.addEventListener('click',e=>{const b=e.target.closest('[data-v7ok]');if(!b)return;b.disabled=true;
  api({a:'web.vip.buy',token:SES,note:document.querySelector('[data-v7n]')?.value||''}).then(r=>{const M={method:'To‘lov hozircha qabul qilinmayapti.',slow:'Juda ko‘p urinish. Birozdan keyin.',noust:'Ustoz akkauntingiz bloklangan. Admin bilan bog‘laning.'};
   mdl(r.ok?`<h3>To‘lov tekshirilmoqda</h3><p class="sub2">${r.dup?'So‘rovingiz avvalroq yuborilgan. ':''}Admin to‘lovni tekshirib tasdiqlaydi — VIP ochilgach Telegram’ga xabar keladi.</p><div class="acts2"><button class="pill" data-x>Yaxshi</button></div>`:`<h3>Yuborilmadi</h3><p class="sub2">${M[r.err]||PMERR[r.err]||'So‘rov yuborilmadi. Qayta urinib ko‘ring.'}</p><div class="acts2"><button class="pill" data-x>Yopish</button></div>`)})});
-
-let AU7=null;
-function au7(){if(!AU7){AU7={};Promise.all([aapi('ust.list'),aapi('ust.pul')]).then(([a,b])=>{AU7={list:a.list||[],pul:b.list||[]};if(location.hash.startsWith('#/admin'))route()})}
- const L=AU7.list||[],P=AU7.pul||[];if(!L.length&&!P.length)return '';
- return `<section class="ks3 tq6"><div class="kt3"><h2>Ochiq platforma ustozlari</h2><small>${L.length} ta</small></div>${P.length?`<div class="pl7 ad7"><div><b>To‘lanadigan ulushlar</b></div></div>${P.map(p=>`<div class="tq6r"><div><b>${esc(p.ism||p.tg)}</b><small>${fmt2(p.bal)} so‘m · ${p.n} to‘lovdan</small></div><div class="tq6a"><button class="bn3 bp3 bs3" data-u7pay="${p.tg}">To‘landi</button></div></div>`).join('')}`:''}`+
-  `${L.map(u=>`<div class="tq6r"><div><b>${esc(u.ism)}${u.vip_until>Date.now()?' <em>VIP</em>':''}${u.holat==='blok'?' <em style="color:#F2786B">blok</em>':u.holat==='kut'?' <em>tasdiq kutmoqda</em>':''}</b><small>${esc(u.ish||'')} · ${u.cls} sinf${u.vip_until>Date.now()?` · VIP ${new Date(u.vip_until).toLocaleDateString('uz')} gacha`:''}</small>${u.ochiq?`<a href="#/ustozlar/${esc(u.kod||'')}">Sahifasi</a>`:''}</div>`+
-   `<div class="tq6a"><button class="bn3 bg3 bs3" data-u7vip="${u.tg}">VIP +30 kun</button><button class="bn3 bg3 bs3" data-u7blk="${u.tg}" data-v="${u.holat==='ok'?1:0}">${u.holat==='ok'?'Bloklash':'Ochish'}</button></div></div>`).join('')}</section>`}
-const _adm7=V.admin;V.admin=a=>{const h=_adm7(a);return AK?.tok&&WHO?.admin?au7()+h:h};
-document.addEventListener('click',e=>{const t=e.target.closest('[data-u7vip],[data-u7blk],[data-u7pay]');if(!t)return;const d=t.dataset,done=r=>{toast(r.ok?'Bajarildi':uiErr(r.err));AU7=null;route()};
- if(d.u7vip){aapi('ust.vip',{tg:+d.u7vip,days:30}).then(done);return}
- if(d.u7blk){(+d.v?uiAsk('Ustoz bloklansinmi? Uning sinflari yopiladi.',{ok:'Bloklash',danger:1}):Promise.resolve(true)).then(y=>{if(y)aapi('ust.block',{tg:+d.u7blk,blok:+d.v}).then(done)});return}
- uiAsk('Ulush ustoz kartasiga o‘tkazildimi? Tasdiqlansa balans nolga tushadi.',{ok:'O‘tkazildi'}).then(y=>{if(y)aapi('ust.pul.pay',{tg:+d.u7pay}).then(done)})});

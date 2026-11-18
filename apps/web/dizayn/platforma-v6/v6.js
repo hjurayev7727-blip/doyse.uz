@@ -4,11 +4,10 @@ NAV=[['home','#/','Bosh','home','',''],['darslar','#/darslar','O‘rganish','fan
 NAVU=[['sinf','#/sinf','Sinflar','sinf','','']];
 /* ---------- bosh sahifa: hero + bugungi yo'l + 2 qator ---------- */
 /* ---------- bosh sahifadan ko'chganlar: to'plamlar → Mashq, TOP va lenta → Reyting, davom ettirish/eshik → Profil ---------- */
-var _k6=V.kashf;V.kashf=function(a){var h=_k6(a);if(kf.col>=0||Q)return h;return h+'<div class="hd"><h2>To‘plamlar</h2></div><div class="row">'+COLS.map(cl).join('')+'</div><div class="hd"><h2>Fanlar</h2></div>'+fanTiles()};
+
 /* 16.11 audit: Reytingdagi soxta «Jonli lenta» olib tashlandi */
 var MINE=[];
-var _p6=V.profil;V.profil=function(a){var h=_p6(a);if(guest)return h;return h+'<div class="hd"><h2>Mening o‘yinlarim</h2><a href="#/yarat">+ Yaratish</a></div>'+(MINE.length?'<div class="gg">'+MINE.map(function(id){return gk(BY[id])}).join('')+'</div>':'<div class="cd gl" style="text-align:center;padding:32px"><p class="sub2" style="margin-bottom:14px">Hali o‘yin yaratmagansiz.</p><button class="pill" data-go="#/yarat">O‘yin yaratish</button></div>')+
- '<div class="hd"><h2>Oxirgi o‘ynalganlar</h2></div><div class="gg">'+pick(4,'m').map(function(g){return gk(g,{prog:30+hs(g.id)%70})}).join('')+'</div>'+door()};
+
 /* ---------- oyna (modal) ---------- */
 var MDLF=null;
 function mdl(html){var o=$('mdl');if(!o){o=el('div','ov');o.id='mdl';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');document.body.appendChild(o);o.onclick=function(e){if(e.target===o||e.target.closest('[data-x]')){o.classList.remove('on');MDLF&&MDLF.focus&&MDLF.focus()}};

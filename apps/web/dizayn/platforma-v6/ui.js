@@ -27,8 +27,7 @@ var UIERR={auth:'Kirish muddati tugagan — qayta kiring.',role:'Bu amal uchun r
 function uiErr(code){return UIERR[code]||'Bajarilmadi. Sahifani yangilab, qayta urinib ko‘ring.'}
 var _uiToast=toast;toast=function(m){m=String(m==null?'':m).replace(/^(?:Xato|Saqlanmadi|Yuborilmadi)[:\s(]+([a-z_.0-9]+|undefined)\)?\.?$/,function(_,c){return uiErr(c)});return _uiToast(m)};
 /* «tez kunda» o'yin turi chiplari (161): Hamjamiyat o'yinlari sahifasiga yoki yaratishga; mos turi yo'q chip olib tashlanadi */
-var UIT_MAP={kross:'kross',juft:'juft',gildirak:'gildirak',tf:'tf',tartib:'tartib',bosh:'bosh',anagram:'anagram',soz:'soz',guruh:'guruh',millioner:'millioner',norma:'norma',katak:'katak',quti:'quti',omad:'omad',bahs:'bahs'};
-var _uiK=V.kashf;V.kashf=function(a){var h=_uiK(a);return h.replace(/<button class="fch" data-ktyp="([a-z0-9]+)"[^>]*data-soon="[^"]*"[^>]*>[\s\S]*?<\/button>/g,function(m,t){if(!UIT_MAP[t])return '';return '<button class="fch" data-go="#/hj/'+t+'" style="--c:'+(T[t]||T.quiz)[1]+'"><i></i>'+esc(tl(t))+'</button>'})};
+
 V.hj=function(a){var t=a[1]||'',L=(HAM&&HAM.list||[]).filter(function(x){return x.type==t});hamLoad();
  return '<div class="hd"><div><h2>'+esc(tl(t))+'</h2><span class="sub2">Hamjamiyat o‘yinlari · '+L.length+' ta</span></div><button class="pill" data-hjnew="'+esc(t)+'">+ Shu turda yaratish</button></div>'+(L.length?'<div class="row">'+L.map(ugk).join('')+'</div>':'<div class="cd gl"><p class="sub2">Bu turda hali o‘yin yo‘q. Birinchisini siz yarating — tayyor bo‘lgach shu yerda chiqadi.</p></div>')};
 document.addEventListener('click',function(e){var t=e.target.closest('[data-hjnew]');if(!t)return;e.stopPropagation();var ty=t.dataset.hjnew;location.hash='#/yarat';setTimeout(function(){var b=document.querySelector('[data-wnew="'+ty+'"]');if(b)b.click()},400)},true);

@@ -15,17 +15,7 @@ gk=function(g,opt){opt=opt||{};var b=guest?null:myBest(g);
 function topList(fan){return (TOPL[fan||'all']||[]).map(function(x){return {n:x.name,g:x.gr||FANS[x.fan]&&FANS[x.fan][0]||'',xp:x.p}})}
 function trow2(r,i){return '<div class="tr'+(r.me?' me':'')+'"><span class="n">'+(i+1)+'</span>'+av(r.n)+'<div><b>'+esc(r.n)+'</b><small>'+esc(r.g)+'</small></div><em>'+fmt(r.xp)+' to‘g‘ri</em></div>'}
 /* ---------- bosh sahifa (haqiqiy) ---------- */
-V.home=function(){var N=STATS.n||{},g0=pick(1,'h'+new Date().getDate())[0];if(!g0)return '<p class="sub2">Yuklanmoqda…</p>';var t0=TPK[g0.fan+'-'+g0.t],r=rankOf(ME.xp),nx=RANKS[RANKS.indexOf(r)+1];
- var hero=guest||!MEOK?'<section class="h5"><div><span class="tg5"><b>DOYSE</b>Huquq bo‘yicha yagona platforma</span><h1 class="cap">O‘ynab <em>o‘rganing.</em></h1><p>O‘rganing, mashq qiling, imtihonga tayyorlaning va seminarda bellashing — 1 profilda, saytda ham, Telegramda ham.</p><div class="acts2" style="margin-top:22px">'+(guest?'<button class="pill" data-login>Telegram bilan kirish</button>':'<a class="pill" href="https://t.me/doyse_uz_bot">Telegramda ro‘yxatdan o‘tish</a>')+'<button class="ghost" style="color:#fff" data-go="#/kashf">Mashqni ko‘rish</button></div><div class="stt"><div>'+ccount(N.talaba||0)+'talaba</div><div>'+ccount(N.javob||0)+'javob</div><div>'+ccount(D.length)+'o‘yin</div></div></div><div></div></section>'
- :'<section class="h5"><div><span class="tg5"><b>'+r[2]+' '+r[1]+'</b>Bugungi mashq</span><h1 class="cap">Salom, <em>'+esc(ME.name.split(' ')[0])+'.</em></h1><p>'+esc(g0.title)+' · '+T[g0.type][0]+' · '+g0.n+NL[g0.type]+'</p><div class="acts2" style="margin-top:22px"><button class="pill" data-play="'+g0.id+'">▶ Boshlash</button></div><div class="stt"><div><b>🔥 '+ME.streak+'</b>kunlik seriya</div>'+(ME.place?'<div><b>#'+ME.place+'</b>haftalik o‘rin</div>':'')+'<div><b>'+fmt(ME.xp)+'</b>XP'+(nx?' · '+nx[1]+'gacha '+fmt(nx[3]-ME.xp):'')+'</div></div></div><div></div></section>';
- var h=hero+'<div class="hd"><h2>'+(guest?'Qayerdan boshlaymiz?':'Bugungi yo‘l')+'</h2><span class="sub2">O‘rganing → mashq qiling → imtihon</span></div><div class="yol">'+
-  '<div class="ys" data-go="#/darslar/m/'+t0.k+'"><span class="n6">1</span><div><small>O‘rganish</small><b>'+esc(t0.title)+'</b><span>Konspekt va manbalar</span></div></div>'+
-  '<div class="ys" data-play="'+g0.id+'"><span class="n6">2</span><div><small>Mashq</small><b>'+T[g0.type][0]+' · '+g0.n+NL[g0.type]+'</b><span>Natija profilga yoziladi</span></div></div>'+
-  '<div class="ys" data-go="#/aplus"><span class="n6">3</span><div><small>Imtihon</small><b>A+ Sertifikat</b><span>Milliy sertifikat tayyorlovi</span></div></div></div>';
- var mine=Object.keys(MYRES).map(function(id){return BY[id]}).filter(Boolean).slice(0,4);
- if(mine.length)h+='<div class="hd"><h2>Davom ettirish</h2><a href="#/profil">Hammasi</a></div><div class="gg">'+mine.map(function(g){return gk(g)}).join('')+'</div>';
- h+='<div class="hd"><h2>Fanlar</h2><a href="#/kashf">Mashq</a></div>'+fanTiles();
- return h};
+
 /* ---------- o'yin sahifasi: faqat haqiqiy ma'lumot ---------- */
 V.o=function(a){var g=BY[a[1]];if(!g)return '<p class="sub2">O‘yin topilmadi.</p>';CUR={fan:g.fan,t:g.t};var tp=TPK[g.fan+'-'+g.t],b=myBest(g),url='https://doyse.uz/#/o/'+g.id,top=topList(g.fan).slice(0,10);
  var h='<section class="gh" style="--a:'+T[g.type][1]+';--kb:url('+IMG[g.type]+')"><div class="cvb"><img src="'+cov(g.fan,g.t,g.type)+'" alt=""></div><div><div class="bc"><a href="#/kashf">Mashq</a> / <a href="#/fanlar/'+g.fan+'">'+FANS[g.fan][0]+'</a></div><h1>'+esc(g.title)+'</h1><p>'+T[g.type][2]+' Har o‘yinda bankdan yangi '+g.n+NL[g.type]+'.</p>'+

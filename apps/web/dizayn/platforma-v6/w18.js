@@ -4,7 +4,6 @@
    Profil — bitta sahifa (Shaffoflik va takroriy fanlar yo'q); Reyting — fan filtri gorizontal, jadval tepada; Kurslarda «Tez kunda» pastda. ---------- */
 const w18i = n => `/sayt/wow/${n}.webp?v=${IMH}`;
 const w18rol = () => ME.staff ? 'ustoz' : (ME.ob && ME.ob.b === 'abt') ? 'abituriyent' : (ME.ob && ME.ob.b === 'eks') ? 'ekspert' : 'talaba';
-const w18nm = () => esc(String(ME.name || '').trim().split(/\s+/)[0] || '');
 const W18H = {   // sahifa sarlavhasi: [sarlavha (em — sariq marker), Doysecha rasmi]
   talaba: () => ['Fanlar va <em>dosyelar</em>', 'd-talaba'],
   abituriyent: () => ['Milliy sertifikatga <em>kunlik reja</em>', 'd-abituriyent'],
@@ -18,46 +17,8 @@ const w18hd = (h, img) => `<section class="w18h" data-w18><div class="w18t"><h1>
 /* 17.11 kech (egasi: «Mini App'ni chiroyli qildik — stildan o'rgansak»): Bosh Mini App tilida — vaqtga mos salom sahnasi,
    sariq «Bugungi vazifa» kartasi (bekatlar yo'li, yuruvchi Doysecha, sandiq), Juft seriya + Haftalik o'rin, Kunning ishi.
    Ma'lumot — Mini App bilan bir xil v33.home (dt, seriya, juft). Takrorlar olib tashlandi (Dosye stoli kartasi, «Kunning ishi» ikki marta). */
-let H18 = null, H18L = 0;
-function w18load() {
-  if (H18L || typeof STOK === 'undefined' || !STOK) return; H18L = 1;
-  api({ a: 'v33.home', stok: STOK }).then(r => { if (r && r.ok) { H18 = r; if (/^#?\/?$/.test(location.hash) && !guest) route(); } }).catch(() => {});
-}
-const w18s = n => `/sayt/w18/${n}.webp?v=${IMH}`;
-function w18kz() {
-  const L = typeof KZ3 !== 'undefined' ? Object.entries(KZ3) : []; if (!L.length) return '';
-  const d = new Date(), [k, K] = L[(d.getFullYear() * 400 + d.getMonth() * 31 + d.getDate()) % L.length];   // kunga bitta, hamma uchun bir xil
-  const im = window.R17?.k[k] ? ` style="--im:${R17.im('k-' + k)}"` : '';
-  return `<a class="m18 m18kz" href="#/kazus/${k}"><i class="w18kzi"${im}></i><div><span class="m18k">Kunning ishi · ${esc(K.fanN || '')}</span><b>${esc(K.title)}</b><span class="m18sm">${esc(K.mavzu || '')}${K.min ? ' · ≈ ' + K.min + ' daqiqa' : ''} ›</span></div></a>`;
-}
-function w18home() {
-  w18load();
-  const H = H18 || {}, dt = H.dt || {}, N = dt.n || 10, done = !!dt.done, n = done ? N : Math.min(N, dt.answered || 0), st = H.streak || {}, P = H.pair;
-  const hr = new Date().getHours(), tz = hr >= 5 && hr < 11 ? ['tong', 'Xayrli tong'] : hr < 17 ? ['kun', 'Xayrli kun'] : hr < 21 ? ['kech', 'Xayrli kech'] : ['tun', 'Xayrli tun'], nm = w18nm();
-  const D = new Date(), WD = ['Yakshanba', 'Dushanba', 'Seshanba', 'Chorshanba', 'Payshanba', 'Juma', 'Shanba'], MO = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
-  const ser = (st.streak ?? st.cur ?? ME.streak) || 0, place = ME.place || 0;
-  return `<div class="m18home">
- <section class="m18greet ${tz[0]}" style="--im:url(${w18s('g-' + tz[0])})"><div><b>${tz[1]}${nm ? ', ' + nm : ''}</b><span>${WD[D.getDay()]}, ${D.getDate()}-${MO[D.getMonth()]}</span>
-  <div class="m18tags"><span>${ic('fire')} ${ser} kun</span><span>${ic('coin')} ${fmt(H.coins ?? ME.coin ?? 0)}</span><span>${ic('star')} ${rankOf(ME.xp || 0)[1]}</span></div></div></section>
- <section class="m18hero"><div class="m18row"><div><span class="m18k">Bugungi vazifa</span><b class="m18big">${done ? 'Bajarildi ✓' : N + ' savol'}</b><span class="m18sm">${done ? 'Ertaga yangi yo‘l' + (dt.right != null ? ' · ' + dt.right + ' / ' + N + ' to‘g‘ri' : '') : '≈ ' + Math.max(2, Math.round(N * 0.6)) + ' daqiqa · aralash mavzulardan'}</span></div>${ser ? `<span class="m18pill">${ic('fire')} ${ser} kun</span>` : ''}</div>
-  <div class="m18path" role="img" aria-label="Bugungi yo‘l: ${n} / ${N}">${Array.from({ length: N }, (_, k) => `<span class="m18stw"><i class="m18st${k < n ? ' on' : ''}"></i>${k === n && !done ? `<img class="m18walk" src="${w18i('d-talaba')}" alt="">` : ''}</span>`).join('')}<span class="m18stw m18chest">${ic('coin')}</span></div>
-  <div class="m18row m18sm"><span>${n} / ${N}</span><span>${done ? '✓' : '+10 coin'}</span></div>
-  <a class="m18btn" href="#/kunlik">${done ? 'Natijani ko‘rish' : n ? '▶ Davom etish' : '▶ Boshlash'}</a></section>
- <div class="m18two">
-  <a class="m18 m18pt" href="#/duel"><i class="m18pi" style="--im:url(${w18s('g-juft')})"></i><span class="m18k">Juft seriya</span><b>${P ? (P.n || 0) + ' kun' : 'Do‘st bilan'}</b><span class="m18sm">${P ? esc(P.name) + ' bilan ›' : 'Do‘st toping — seriya birga o‘sadi ›'}</span></a>
-  <a class="m18 m18pt" href="#/reyting"><i class="m18pi m18md" style="--im:url(/sayt/r17/n-top3.webp?v=${IMH})"></i><span class="m18k">Haftalik o‘rin</span><b class="m18n">${place ? '#' + place : '—'}</b><span class="m18sm">${place ? 'To‘liq reyting ›' : 'Bu hafta mashq qiling — reytingga kirasiz ›'}</span></a>
- </div>
- ${w18kz()}
-</div>`;
-}
 
-const _home18 = V.home;
-V.home = a => {
-  document.documentElement.classList.toggle('w18on', !guest);
-  if (guest) return _home18(a);
-  document.documentElement.classList.remove('w17on');
-  return w18home();
-};
+// 18.11 (10-poll, 2): kirgan foydalanuvchining alohida Boshi olib tashlandi — Bosh hamma uchun bitta (wow17.js)
 
 /* boshqa sahifalar: sarlavha + tartib (sahifalar ma'lumot kelgach #vw ni qayta chizadi — MutationObserver) */
 (function () {

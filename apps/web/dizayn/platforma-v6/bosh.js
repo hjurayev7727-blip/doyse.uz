@@ -16,16 +16,6 @@ var CZ=null,CZQ=null,TWD=0;   // ochilgan kazus: o'yin + savol
 function ev(id,p,m,rot,dep,cls,attr,inner){return '<div class="ev '+cls+'" id="ev-'+id+'" style="--x:'+p[0]+'%;--y:'+p[1]+'%;--mx:'+m[0]+'%;--my:'+m[1]+'%;--r:'+rot+'deg" data-dep="'+dep+'" '+attr+' tabindex="0" role="button"><i class="pin"></i>'+inner+'</div>'}
 /* v9 (197–208): o'ng yarimda doyse taxtasi; oldida Doysecha qo'lida «Bugungi doyse» (bosilsa ochiladi). Telefonda faqat Doysecha kartasi (201). */
 function dno(){var d=new Date();return (d.getDate()+'').padStart(2,'0')+(d.getMonth()+1+'').padStart(2,'0')}
-function boardHtml(g0){var lg=!guest&&MEOK,N=STATS.n||{},tp=g0&&TPK[g0.fan+'-'+g0.t],top=topList('all').slice(0,3),E=[],L=[];
- OPENF.slice(0,2).forEach(function(f,i){var n=TP.filter(function(t){return t.fan==f}).length;E.push(ev('f'+f,[i?82:58,i?9:5],[0,0],i?5:-6,1.1,'card desk','data-go="#/fanlar/'+f+'" style="--fc:'+FANS[f][1]+'"','<small class="mk9">'+n+' doyse</small><b>'+esc(FANS[f][0])+'</b><span class="ln"></span><span class="ln s"></span>'))});
- if(lg){var r=rankOf(ME.xp);E.push(ev('id',[83,0],[0,0],3,1.8,'badge9 desk','data-go="#/profil"','<span class="clip"></span><span class="bh"><small class="mk9">Sizning doysengiz</small></span><div class="bb">'+av(ME.name||'D','big')+'<div><b>'+esc(ME.name)+'</b><small>'+esc(r[1])+' ligasi</small></div></div><div class="bs"><span>'+lu('flame',14)+ME.streak+'<small>seriya</small></span><span>'+lu('coin',14)+fmt(ME.coin)+'<small>coin</small></span><span>'+lu('badge',14)+ME.games+'<small>mashq</small></span></div>'))}
- if(N.javob)E.push(ev('live',[57,62],[0,0],-5,.8,'sticky desk','data-go="#/reyting"','<b>'+fmt(N.javob)+'</b><span>javob</span><span class="dot"><i class="live-dot"></i>jonli</span>'));
- if(top.length)E.push(ev('top',[84,54],[0,0],6,1.5,'polaroid desk','data-go="#/reyting"','<div class="ph">'+top.map(function(r,i){return '<span class="pf">'+av(r.n)+'<em>'+(i+1)+'</em></span>'}).join('')+'</div><b class="hand">Haftaning TOP-'+top.length+'</b>'));
- if(g0)E.push('<div class="dc9" id="ev-dc" data-dep="0.5" style="--x:66%;--y:30%"><div class="dcd paper" data-case="'+g0.id+'" tabindex="0" role="button"><i class="pin"></i><span class="stamp">Bugungi</span><small class="mk9">Doyse № '+dno()+' · '+esc(FANS[g0.fan][0])+'</small><b>'+esc(tp?tp.title:g0.title)+'</b><span class="cta">'+lu('folder',15)+'Doyseni ochish</span></div>'+XD('salom',190,FANS[g0.fan][1],1)+'</div>');
- OPENF.slice(0,2).forEach(function(f){L.push(['f'+f,'dc'])});L.push(['live','dc'],[lg?'id':'top','dc']);if(lg&&top.length)L.push(['id','top']);
- var all=E.join('');return {E:all,L:L.filter(function(x){return all.indexOf('ev-'+x[0])>=0&&all.indexOf('ev-'+x[1])>=0})}}
-function tickerHtml(){var F=(JN&&JN.feed)||[];if(!F.length)return '';var row=F.slice(0,12).map(function(x){var p=Math.round(x.ok/Math.max(1,x.nn)*100);return '<span>'+av(x.n||'D')+'<b>'+esc(x.n||'Bir o‘yinchi')+'</b>'+esc(x.title)+' · '+esc(tl(x.type))+' <em>'+p+'%</em></span>'}).join('');
- return '<div class="tk9" data-go="#/reyting" aria-label="Jonli lenta"><i class="live-dot"></i><div class="tkm"><div class="tkr">'+row+row+'</div></div></div>'}
 /* 12 o'yin turi — haqiqiy mini-o'yin ekrani (bankdagi savollar va darslik tushunchalari). Karta ko'ringanda yoki hover'da o'zi o'ynaladi:
    .rv — javob ochiladi, .ok — to'g'ri javob yonadi (bitta 4 s sikl, CSS). */
 function sp(x){return '<span>'+esc(x)+'</span>'}
@@ -49,35 +39,14 @@ var MG={
  bahs:function(){return '<p class="x-q">Uyiga kirgan o‘g‘rini otdi. Zaruriy mudofaami?</p><div class="x-o2"><span>Ha · 32% → 58%</span><span>Yo‘q · 68% → 42%</span></div>'},
  soz:function(){return '<div class="x-sz">'+['KDALIL','QOSAYB','HUKMRT','ESUDNA'].map(function(r,y){return r.split('').map(function(c,x){var on=(y==0&&x>0)||(y==3&&x>0&&x<4);return '<span class="'+(on?'x-w':'')+'">'+c+'</span>'}).join('')}).join('')+'</div>'}};
 function demo(t){return '<div class="dm mg mg-'+t+'">'+(MG[t]?MG[t]():'')+'</div>'}
-function typesHtml(){var K=['quiz','tasnif','xotira','juft','tf','tartib','bosh','gildirak','anagram','kross','soz','guruh','millioner','norma','katak','quti','omad','bahs'].filter(function(t){return T[t]});
- return hd9('togri','18 xil interaktiv <em>mashq</em>','Har doyse ichida. Ustiga keling — o‘zi ko‘rsatadi.')+'<div class="ty9">'+K.map(function(t){var base=['quiz','tasnif','xotira'].indexOf(t)>=0;
-  return '<div class="tc9" style="--a:'+T[t][1]+'" data-go="'+(base?'#/kashf':'#/hj/'+t)+'" tabindex="0" role="button">'+demo(t)+'<div class="tcb"><span class="ti">'+(I[t]||'')+'</span><b>'+esc(T[t][0])+'</b><small>'+esc(T[t][2]||'')+'</small></div></div>'}).join('')+'</div>'}
-function shelfHtml(){var fans=(STATS.fans&&STATS.fans.length?STATS.fans:Object.keys(FANS).map(function(f){return {id:f,n:FANS[f][0],st:OPENF.indexOf(f)>=0?'open':'soon',c:[FANS[f][1],FANS[f][1]]}})),op=fans.filter(function(f){return f.st=='open'}),sn=fans.filter(function(f){return f.st!='open'});
- return hd9('salom','Fan <em>doyselari</em>','Doyseni torting — ichida mavzular va mashqlar.')+'<div class="sh9">'+op.map(function(f,i){var n=TP.filter(function(t){return t.fan==f.id}).length;
-  return '<div class="bk9" style="--c1:'+f.c[0]+';--c2:'+(f.c[1]||f.c[0])+';--h:'+(88+(i%3)*6)+'%" data-go="#/fanlar/'+f.id+'" tabindex="0" role="button"><div class="b3"><span class="sp">'+esc(f.n)+'</span><span class="cv3"><small class="mk9">DOYSE · darslik</small><b>'+esc(f.n)+'</b><em>'+(n?n+' mavzu':'')+(f.q?' · '+fmt(f.q)+' savol':'')+'</em><span class="go">Ochish '+lu('arrow',14)+'</span></span><span class="pg"></span></div></div>'}).join('')+sn.map(function(f){return '<div class="bk9 soon" style="--c1:'+f.c[0]+';--c2:'+(f.c[1]||f.c[0])+'" title="'+esc(f.n)+' — tez kunda"><span class="sp">'+esc(f.n)+'</span></div>'}).join('')+'<div class="plank"></div></div>'+
-  (sn.length?'<div class="soon9">'+lu('lock',15)+'<b>+'+sn.length+' fan tez kunda:</b> '+sn.map(function(f){return esc(f.n)}).join(' · ')+'</div>':'')}
 function gtBlock(){var gt=GTMY&&GTMY.filter(function(x){return x.open});if(!gt||!gt.length)return '';
  return '<div class="hd9"><h2>Ustozingizdan</h2></div><div class="cd gl">'+gt.map(function(x){var go=x.gid.indexOf('u-')==0?'#/u/'+x.gid.slice(2):'#/o/'+x.gid;return '<div class="ch fdr" data-go="'+go+'"><span class="n4">'+(I[x.type]||lu('file'))+'</span><div><b>'+esc(x.title)+'</b><small>'+esc(x.by)+' · muddat '+dd(x.until)+'</small></div><span><b>'+(x.best==null?'Yangi':x.best+'/'+x.n)+'</b></span></div>'}).join('')+'</div>'}
 function hd9(m,h,p){return '<div class="hd9"><span class="hdm">'+XD(m,56)+'</span><div><h2>'+h+'</h2>'+(p?'<p>'+p+'</p>':'')+'</div></div>'}
-function pillarsHtml(){var nf=(STATS.fans||[]).length||Object.keys(FANS).length,no=(STATS.fans||[]).filter(function(f){return f.st=='open'}).length;
- return '<nav class="pl9" aria-label="Platforma">'+
-  '<a href="#/darslar">'+lu('book',20)+'<b>'+nf+' huquqiy fan</b><span>'+(no?no+' tasi ochiq, qolgani tez kunda':'barcha fanlar 1 joyda')+'</span></a>'+
-  '<a href="#/kashf">'+lu('play',20)+'<b>18 xil interaktiv mashq</b><span>har doyse ichida</span></a>'+
-  '<a href="#/aplus"><span class="a9">A+</span><b>Milliy sertifikat</b><span>huquqshunoslik bo‘yicha tayyorlov</span></a></nav>'}
-function aplusHtml(){return '<section class="ap9" data-go="#/aplus"><div><h2>Huquqshunoslik milliy <em>sertifikatiga</em> tayyorlaning</h2><p>90 savollik variant, taymer va har savol bo‘yicha tahlil. Natija shu doyseda saqlanadi.</p><span class="pill">A+ ga o‘tish '+lu('arrow',16)+'</span></div><div class="ap9v"><span class="ap9s">A+</span>'+XD('golib',150)+'</div></section>'}
 /* iplar: pinlar orasida osilgan egri chiziq; sichqoncha bilan qayta chiziladi */
 function strDraw(){var B=$('tb9'),S=$('str9');if(!B||!S)return;var bb=B.getBoundingClientRect(),L=[];try{L=JSON.parse(B.dataset.links)}catch(e){}
  var P=function(id){var p=document.querySelector('#ev-'+id+' .pin');if(!p||!p.offsetParent)return null;var r=p.getBoundingClientRect();return [r.left+r.width/2-bb.left,r.top+r.height/2-bb.top]};
  S.setAttribute('viewBox','0 0 '+bb.width+' '+bb.height);S.innerHTML=L.map(function(l){var a=P(l[0]),c=P(l[1]);if(!a||!c)return '';var mx=(a[0]+c[0])/2,my=Math.max(a[1],c[1])+Math.min(60,Math.abs(a[0]-c[0])*.18+18);
   return '<path data-a="'+l[0]+'" data-b="'+l[1]+'" d="M'+a[0]+' '+a[1]+' Q'+mx+' '+my+' '+c[0]+' '+c[1]+'"/>'}).join('')}
-function boardInit(){var B=$('tb9');if(!B||B.dataset.on)return;B.dataset.on=1;strDraw();if(CZ)czOpen(CZ.id);
- var mv=function(x,y){[].forEach.call(B.querySelectorAll('.ev,.dc9'),function(e){var d=+e.dataset.dep||1;e.style.setProperty('--px',(x*d*10).toFixed(1)+'px');e.style.setProperty('--py',(y*d*8).toFixed(1)+'px');e.style.setProperty('--pr',(x*d*1.6).toFixed(2)+'deg')});strDraw()};
- if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches)B.onmousemove=function(e){var r=B.getBoundingClientRect();mv((e.clientX-r.left)/r.width-.5,(e.clientY-r.top)/r.height-.5)};
- B.onmouseleave=function(){mv(0,0)};
- B.addEventListener('mouseover',function(e){var v=e.target.closest('.ev');[].forEach.call($('str9').querySelectorAll('path'),function(p){p.classList.toggle('hot',!!v&&(p.dataset.a==v.id.slice(3)||p.dataset.b==v.id.slice(3)))})});
- B.addEventListener('transitionend',strDraw);
- var io=window.IntersectionObserver&&new IntersectionObserver(function(es){es.forEach(function(x){x.target.classList.toggle('on',x.isIntersecting)})},{threshold:.6});
- if(io)[].forEach.call(document.querySelectorAll('.tc9'),function(c){io.observe(c)})}
 addEventListener('resize',strDraw);
 /* galereya: kursor ortidan oltin chegara nuri */
 document.addEventListener('pointermove',function(e){var c=e.target.closest&&e.target.closest('.tc9');if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty('--gx',(e.clientX-r.left)+'px');c.style.setProperty('--gy',(e.clientY-r.top)+'px')},{passive:true});

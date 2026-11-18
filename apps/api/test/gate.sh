@@ -6,10 +6,12 @@
 # 16.11: sanaga bog'liq e2e to'plamlarning (premium, v21, grow, v22) to'lov qismi — test/pay.unit.mjs (soxta vaqt, serversiz) darvozada.
 #        E2e fayllarning o'zi (bot, panel, grow xabarlari) hamon darvozadan tashqarida.
 cd "$(dirname "$0")/.."
-export PATH="$HOME/.local/node/bin:$PWD/node_modules/.bin:$PATH"
+export PATH="$HOME/.local/node/bin:$PWD/node_modules/.bin:$PWD/../../node_modules/.bin:$PATH"   # monorepo: wrangler, playwright ildizda
 bad=0
 run() { printf '== %s: ' "$1"; shift; if "$@" > test/_gate_last.log 2>&1; then tail -1 test/_gate_last.log; else bad=1; echo "YIQILDI"; cat test/_gate_last.log; fi; }
 
+# 18.11: GATE_SAYT=1 — serversiz testlar o'tkazib yuboriladi (vizual darvozani tez takrorlash uchun; deploy to'liq darvozani yurgizadi)
+if [ -z "$GATE_SAYT" ]; then
 for t in payme_router.test.mjs ustpul.unit.mjs swiss.unit.mjs akextra.unit.mjs o3mini.unit.mjs shoh.unit.mjs jonli.unit.mjs zanjir.unit.mjs xato.unit.mjs qoida.unit.mjs mini.unit.mjs; do run "$t" node "test/$t"; done
 run kb.unit.mjs node --import ./test/_cfstub.mjs test/kb.unit.mjs
 run dars.unit.mjs node --import ./test/_cfstub.mjs test/dars.unit.mjs   # 14.11: Ustoz studiyasi — ssenariy tozalash, sinf xonasi, signallar
@@ -33,7 +35,10 @@ run mini6.unit.mjs node --import ./test/_cfstub.mjs test/mini6.unit.mjs   # 16.1
 # 13.11: qator oxiridagi «+» izoh ichida qolsa, keyingi qator chaqiruvga aylanadi (Ustoz sahifasi shunday yiqilgan)
 run "izohdagi +" sh -c '! grep -nE "[[:space:]]//[^\"]*[+][[:space:]]*$" ../web/dizayn/platforma-v6/*.js'
 # 15.11: har bir sayt/Mini App JS fayli sintaksisdan o'tadi — v33.js da izoh `}catch(e){}` ni yutib, fayl 3 kun prodda butunlay ishlamagan
+# 18.11 (optimizatsiya): o'lik V.* ta'rif yoki yangi yamoq (V.* qayta yozish soni chegaradan oshsa) — build to'xtaydi
+run "o'lik kod va yamoqlar" node ../web/test/olik-kod.mjs --tekshir
 run "JS sintaksis" sh -c 'for f in ../web/site/*.js ../web/dizayn/platforma-v6/*.js; do node --check "$f" || exit 1; done; echo "hamma JS fayl sintaksisdan o'\''tdi"'
+fi
 
 # monorepo CI: GATE_UNIT=1 — faqat serversiz testlar (port ochilmaydi)
 [ -z "$GATE_UNIT" ] || { [ "$bad" = 0 ] && echo "✅ Serversiz testlar o'tdi."; exit $bad; }
@@ -56,6 +61,14 @@ if up http://127.0.0.1:$GP/; then
     if ! sqlite3 "$DB" "select 1 from kv limit 1" > /dev/null 2>&1; then
       sqlite3 "$DB" < schema.sql
       for m in migrate_v9.sql migrate_v10.sql migrate_v10b.sql migrate_v11.sql migrate_v12.sql migrate_v13.sql migrate_v20.sql migrate_v31.sql migrate_v34_tgmsg.sql migrate_v35_audit.sql; do sqlite3 "$DB" < "$m" 2>/dev/null; done
+    fi
+    # 18.11 (optimizatsiya 0-bosqich): vizual darvoza — har sahifa × rol surati bazaviy surat bilan (apps/web/test/vizual).
+    # Bazaviy suratlar gitda emas (hajm), shu Mac'da: apps/web/test/vizual/suratlar. Yo'q bo'lsa yoki ko'rinish ataylab o'zgargan bo'lsa: VIZ_YANGILA=1
+    if [ -z "$VIZ_YOQ" ]; then
+      DB="$DB" W=http://127.0.0.1:$GP FAQAT_URUG=1 sh test/sayt_e2e.sh > /dev/null 2>&1   # 18.11: vizual — e2e dan OLDIN, faqat urug'langan bazada (e2e izlari har yurishda boshqacha)
+      VD=../web/test/vizual
+      if [ -z "$VIZ_YANGILA" ] && [ -z "$(ls "$VD/suratlar" 2>/dev/null)" ]; then bad=1; echo "== vizual: YIQILDI (bazaviy suratlar yo'q — VIZ_YANGILA=1 bilan bir marta yurgizing)"
+      else VP=$((GP - 9)) W=http://127.0.0.1:$GP run "vizual" node "$VD/yurgiz.mjs" $VIZ_ARGS; fi   # VIZ_ARGS: masalan "--grep mehmon" (faqat bir rol bazasini yangilash)   # yurgiz.mjs: Playwright tugashda osilib qolsa ham natija qaytadi
     fi
     DB="$DB" W=http://127.0.0.1:$GP run "sayt e2e" sh test/sayt_e2e.sh
   fi

@@ -29,14 +29,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-akr]');if(
  if(matn.trim().length<10){toast('Kamida 10 ta belgi yozing.');return}b.disabled=true;
  api({a:'web.ak.req',token:SES,kod,tur,matn}).then(r=>{b.disabled=false;const M={daraja:'Bu so‘rov sizning darajangizda yo‘q.',navbat:'Navbatda 3 ta so‘rovingiz bor. Ular ko‘rib chiqilgach yozing.',slow:'Biroz kutib, qayta urinib ko‘ring.'};
   if(!r.ok){toast(M[r.err]||'Yuborilmadi. Qayta urinib ko‘ring.');return}toast('So‘rov yuborildi. Ustoz Telegram orqali bog‘lanadi.');if(AKG){AKG.r=[r.r,...(AKG.r||[])]}route()})});
-const _akV3=V.akademiya;V.akademiya=a=>{const h=_akV3(a),kod=a?.[1],ds=a?.[2];akMe();
- const top=`<div class="v3 ah3"><nav class="bc3"><span>Ekspert</span><span>/</span><b>Akademiya — yangi huquq sohalari</b></nav></div>`;
- if(!kod)return top+h;
- if(ds&&!akOwn(kod)&&(ds==='test'?AKD[akQ(kod,'')]?.kurs?.test_yopiq:AKD[akQ(kod,ds)]?.err==='lock'))return `${top}<div class="v3 kz3"><div class="lk3">${ic2(I3.lock,22)}<b>Bu dars — to‘liq kursda</b><p>1-modul bepul. Qolgan modullar, yakuniy test va sertifikat kursni sotib olgach ochiladi.</p>${bt3(`#/kurs/${kod}`,'Darajalarni ko‘rish')}</div></div>`;
- if(ds)return top+h;
- const c=AKD[akQ(kod,'')]?.kurs;if(!c)return top+h;
- const i=h.indexOf('<div class="ak-tfs">'),j=h.indexOf('<div class="hd"><h2>Dastur',i);   // eski darajalar matni o'rniga sotib olish bloki
- return top+(i<0||j<0?h+akBuyBlock(kod,c)+akReqBlock(kod):`${h.slice(0,i)}<section class="ks3 ak3s"><div class="kt3"><h2>Darajalar</h2></div>${akBuyBlock(kod,c)}${akReqBlock(kod)}</section>${h.slice(j)}`)};
+
 document.addEventListener('click',e=>{const b=e.target.closest('[data-akb]');if(!b)return;e.preventDefault();if(guest||!SES){login(true);return}
  const [kod,d]=b.dataset.akb.split(':'),man=AKM?.manual||'';
  mdl(`<h3>To‘lov · ${esc(DR3.find(x=>x[0]===d)?.[1]||d)}</h3><p class="sub2">Summa: <b>${fmt2(+b.dataset.aks)} so‘m</b>. Quyidagi rekvizitga o‘tkazing, so‘ng «To‘lov qildim» ni bosing — ustoz tasdiqlagach kurs ochiladi va Telegram’ga xabar keladi.</p>`+

@@ -50,7 +50,6 @@ function hero3(){const N=STATS.n||{};
 function steps3(){const dz=TP.filter(t=>OPENF.indexOf(t.fan)>=0),mq=dz.reduce((a,t)=>a+t.games.length,0);
  const S=[['01','Kazusni o‘qing','1 daqiqalik qisqacha, to‘liq tahlil yoki chuqur o‘qish — o‘zingiz tanlaysiz.',`${dz.length} mavzu`],['02','Mashq qiling','11 xil mashq, duel va seminar. Har xatoda modda ko‘rsatiladi.',`${mq} mashq`],['03','Imtihonga kiring','Sertifikat formatidagi simulyatsiya va A+ guruhlari.','A+ tayyorlov']];
  return `<section class="sc3">${sh3('Butun yo‘l uchun','Uch qadam — bitta tizim')}<div class="st3g">${S.map(([n,h,p,s])=>`<div class="sx3 rv2"><i>${n}</i><h3>${h}</h3><p>${p}</p><small>${s}</small></div>`).join('')}</div></section>`}
-function src3(){return `<section class="sr3 rv2"><span>Manbalar</span><b>lex.uz</b><b>Jinoyat kodeksi</b><b>Fuqarolik kodeksi</b><b>Konstitutsiya</b><b>Milliy sertifikat spetsifikatsiyasi</b></section>`}
 function path3(){const P=[['abt','Abituriyent','Huquqshunoslik milliy sertifikati: A+ dasturi to‘liq','#/aplus'],['tal','Talaba','Bazaviy fanlar, mashqlar, seminar va imtihonga tayyorgarlik','#/doyse'],['ust','Ustoz','Seminar, o‘yin yaratish, metodikalar — bepul','#/dars'],['eks','Ekspert','Akademiya: AI, IT, shartnoma va boshqa yangi sohalar','#/kurs']];
  return `<section class="sc3">${sh3('Siz kimsiz?','To‘rt yo‘l — bitta profil','Rolni tepadagi menyuda istalgan vaqtda almashtirasiz; hamma bo‘lim ochiq.')}<ol class="pt3 pt4">${P.map(([r,h,p,u],i)=>`<li class="rv2"><a href="${u}" data-rol3="${r}"><i>${i+1}</i><b>${h}</b><small>${p}</small></a></li>`).join('')}</ol></section>`}
 function free3(){return `<section class="sc3 fr3"><div class="fx3 rv2">${sh3('Bepul boshlang','Bir kazus — hoziroq','Ro‘yxatsiz javob bering. Xato qilsangiz, Doysecha ishora beradi.')}<ul class="ck3"><li>${ic2(I3.ok,15)}Kazuslarning 1 daqiqalik versiyasi</li><li>${ic2(I3.ok,15)}Har videoning boshi</li><li>${ic2(I3.ok,15)}Mashqlarning bir qismi va duel</li></ul>${bt3('#/kazus','Namuna kazus','g')}</div><div class="rv2">${caseHtml()}</div></section>`}
@@ -74,10 +73,8 @@ const NARX3=(n,w)=>`${OFF3(n,w)?`<s class="ow16" title="Odatiy narx">${fmt2(w)} 
 let price3=()=>'';   // narxlar bo'limi — st10.js (3 daraja)
 function cta3(){return `<section class="sc3"><div class="cb3 rv2"><div><h2>Bugungi kazus tayyor</h2><p>5 daqiqa: bir holat, bitta qaror, bitta modda. Ro‘yxat Telegram bilan 1 bosishda.</p></div>${bt3('#/','Bepul boshlash','p',' data-login')}<span class="cd3" aria-hidden="true">${XD('golib',120,null,1)}</span></div></section>`}
 
-const _home3=V.home;
-V.home=a=>{if(!guest)return _home3(a);if(!TP.length)return _home3(a);
- setTimeout(fx2,0);document.documentElement.classList.remove('hb2on');
- return `<div class="v2 v3">${promo3()}${hero3()}${steps3()}${src3()}${path3()}${free3()}${feat3()}${fans2()}${games19()}${price3()}${cta3()}${foot2()}</div>`};
+
+
 V.narx=()=>{setTimeout(fx2,0);return `<div class="v2 v3 pg3">${price3()}${foot2()}</div>`};
 
 /* ---------- 3. KAZUS O'QUVCHI: 1 daqiqa · Oddiy · Chuqur + Cold Call. Matnlar oldindan tayyorlangan (28-poll, 11-savol). ---------- */

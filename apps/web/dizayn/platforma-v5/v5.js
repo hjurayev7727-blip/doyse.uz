@@ -1,7 +1,6 @@
 /* DOYSE platforma v5 (qarorlar 87–105): v4 ustiga qatlam. v4 dagi hamma narsa saqlanadi; bu yerda faqat birlashtirilgan/yangilangan qismlar.
    STATS — prod /api?action=stats (build vaqtida olingan haqiqiy umumiy raqamlar). Shaxsiy raqamlar — namuna. */
 var NM='<span class="nm">namuna</span>';
-function ccount(n){return '<b class="cnt" data-to="'+n+'">0</b>'}
 /* karta: kam ma'lumot (nom, fan, natija); statistika ustiga borganda (95-qaror) */
 gk=function(g,opt){opt=opt||{};var s=st(g),b=guest?null:myBest(g);
  return '<div class="gk" data-go="#/o/'+g.id+'" style="--a:'+T[g.type][1]+';--c:'+FANS[g.fan][1]+'"><div class="cv"><img src="'+cov(g.fan,g.t,g.type)+'" alt="" loading="lazy"><span class="cvt"><i>'+I[g.type]+'</i>'+T[g.type][0]+'</span>'+(b?stars(b.s):'')+
@@ -12,21 +11,12 @@ gk=function(g,opt){opt=opt||{};var s=st(g),b=guest?null:myBest(g);
   '<div class="au"><i>D</i>DOYSE · '+g.n+NL[g.type]+'</div></div></div>'};
 /* bosh sahifa: kinematik hero + bento (93-qaror) */
 /* o'yin sahifasi: kinematik tur renderi fonda (94-qaror) */
-var _vo=V.o;V.o=function(a){var g=BY[a[1]],h=_vo(a);return g?h.replace('<section class="gh" style="','<section class="gh" style="--kb:url('+IMG[g.type]+');'):h};
+
 /* ---------- dars sahifasi (101-qaror): video + bo'limlar + video ichida savol + konspekt (bankdagi izoh va manbalar) + o'yinlar ---------- */
-var vpT=null;
 /* ---------- A+ Sertifikat (100-qaror): hamma funksiya saytda; og'ir qismlar uchun Telegram tugmasi ---------- */
-var AV=null;function avPool(){var L=[];Object.keys(SNAP.games).forEach(function(id){var g=SNAP.games[id];if(g&&g.type=='quiz'&&OPENF.indexOf(g.fan)>=0)g.items.forEach(function(x){L.push({q:x.q,o:x.o,c:x.c,fan:g.fan,t:g.t})})});L.sort(function(a,b){return hs(a.q)-hs(b.q)});return L.slice(0,90)}
-var _va=V.aplus;
-function avPage(n){var P=avPool();if(!AV||AV.n!=n)AV={n:n,i:0,a:{},t:150*60};var x=P[AV.i];
- var h='<div class="bc" style="margin-bottom:10px"><a href="#/aplus">A+ Sertifikat</a> / '+n+'-variant</div><div class="av5"><div class="avq"><span class="tag" style="--c:#F5C451">'+(AV.i+1)+' / '+P.length+' · '+FANS[x.fan][0]+NM+'</span><p class="qt">'+esc(x.q)+'</p><div class="ao">'+x.o.map(function(o,j){return '<button data-aa="'+j+'" class="'+(AV.a[AV.i]===j?'sel':'')+'"><i>'+'ABCD'[j]+'</i>'+esc(o)+'</button>'}).join('')+'</div><div style="display:flex;justify-content:space-between;margin-top:16px"><button class="ghost" data-anav="'+(AV.i-1)+'"'+(AV.i?'':' disabled')+'>← Oldingi</button><button class="pill" data-anav="'+(AV.i+1)+'">Keyingi →</button></div></div>';
- h+='<div><div class="timer5"><span>Qolgan vaqt</span><b id="avt">'+tfmt(AV.t)+'</b></div><div class="cd"><div style="display:flex;justify-content:space-between;margin-bottom:10px"><b style="font-weight:800">Savollar</b><small class="sub2">'+Object.keys(AV.a).length+' / '+P.length+' javob</small></div><div class="nav90">'+P.map(function(_,i){return '<button data-anav="'+i+'" class="'+(i==AV.i?'c':'')+(AV.a[i]!=null?' a':'')+'">'+(i+1)+'</button>'}).join('')+'</div><button class="pill" style="width:100%;margin-top:14px" data-afin>Yakunlash</button></div></div></div>';
- return h}
+var AV=null;
 function tfmt(s){return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
 setInterval(function(){var e=$('avt');if(e&&AV){AV.t=Math.max(0,AV.t-1);e.textContent=tfmt(AV.t)}},1000);
-function avResult(){var P=avPool(),ok=0,by={};P.forEach(function(x,i){var r=AV&&AV.a[i]!=null?AV.a[i]==x.c:(hs(x.q)%10<7);if(r)ok++;by[x.fan]=by[x.fan]||[0,0];by[x.fan][1]++;if(r)by[x.fan][0]++});var ball=Math.round(ok/P.length*100);
- return '<div class="bc" style="margin-bottom:10px"><a href="#/aplus">A+ Sertifikat</a> / Natija tahlili</div><section class="aph"><span class="aplus">A+</span><h1>'+ball+' ball'+(AV?'':NM)+'</h1><p>'+ok+' / '+P.length+' to‘g‘ri. Maqsad — 86+. Zaif mavzularni Darslar va o‘yinlar bilan mustahkamlang.</p></section>'+
- '<div class="g2" style="margin-top:6px"><div class="cd gl"><h2 style="font-size:22px;margin-bottom:12px">Fanlar bo‘yicha</h2><div class="tbars">'+Object.keys(by).map(function(f){var p=Math.round(by[f][0]/by[f][1]*100);return '<div>'+FANS[f][0]+' <small class="sub2">('+by[f][0]+'/'+by[f][1]+')</small><b style="text-align:right">'+p+'%</b><i><b style="width:'+p+'%;background:'+FANS[f][1]+'"></b></i></div>'}).join('')+'</div></div><div class="cd gl"><h2 style="font-size:20px;margin-bottom:8px">Tavsiya</h2>'+Object.keys(by).sort(function(a,b){return by[a][0]/by[a][1]-by[b][0]/by[b][1]}).slice(0,2).map(function(f){var t=TP.filter(function(x){return x.fan==f})[0];return '<div class="ch" style="margin-bottom:8px;grid-template-columns:1fr auto;cursor:pointer" data-go="#/darslar/m/'+t.k+'"><div><b>'+esc(t.title)+'</b><small class="sub2">'+FANS[f][0]+' · dars + 3 o‘yin</small></div><span class="bdg wt">Takrorlash</span></div>'}).join('')+'</div></div>'}
 function playRandom(lbl){var L=D.filter(function(g){return g.type=='quiz'}),g=L[Math.floor(Math.random()*L.length)];CUR={fan:g.fan,t:g.t};toast(lbl);open({id:g.id,n:g.n,type:g.type,fan:g.fan,title:g.title})}
 /* ---------- Seminar (102-qaror): kod, jonli doska sinovi (premium saytdan), ustoz xona ochishi, jadval ---------- */
 var JF=[

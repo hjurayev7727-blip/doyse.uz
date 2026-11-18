@@ -3,9 +3,7 @@
    Yuklanish skeleti, yagona tanlov ro'yxati (native <select> o'rniga), fokus, kontrast, footer bosish maydoni. Oldingi qatlamlar o'zgarmaydi. ---------- */
 
 /* ----- 1. BOSH: kirgan-kirmagan farqsiz, platforma yutug'i + foydalanish + fanlar ----- */
-const home9=()=>{if(!TP.length)return `<div class="v2 v3">${promo3()}${hero3()}</div>`;
- return `<div class="v2 v3">${promo3()}${hero3()}${src3()}${free3()}${fans2()}${games19()}${price3()}${cta3()}${foot2()}</div>`};
-V.home=()=>{setTimeout(fx2,0);return home9()};   // 12.11 28-poll: «Siz kimsiz?» onboarding'i olib tashlandi
+
 
 /* ----- 2. ROL SAHIFASI = bitta sahifa, bo'limlar ketma-ket (tab yo'q) ----- */
 const lock9=()=>`<span class="lk9">${ic2(I3.key,13)}Premium</span>`;
@@ -17,16 +15,8 @@ const page9=(cls,_k,h,body)=>{setTimeout(fx2,0);return `<div class="v2 v3 rp4 ${
 const needIn9='<div class="gb9"><button class="bn3 bp3" data-login>Boshlaymiz</button><a class="bn3 bg3" href="#/daraja">5 savolli testni sinab ko‘ramiz</a></div>';   // 14.11 (24-poll 5): mehmon avval 5 savolli testni yechadi; 14.11 (3-poll): to'siq yozuvi yo'q — «Boshlaymiz» kirish oynasini ochadi
 
 // Abituriyent — A+ Mini App'ning hamma bo'limi bir sahifada
-V.abituriyent=()=>{if(!guest&&!AP)apWait5();
- const S=guest?[['bugun','Bugun',bugun5()]]:[['bugun','Bugun',bugun5()],['mashq','Mashq qilamiz',mashqAll5()],['takror','Xatolarga qaytamiz',takror5()],
-  ['natija','Natijangiz',natijaAll5()],['dars','Guruhda o‘qiymiz',_ap5(['aplus','dars'])],['premium',prem3()?'Premium':'Premium · barcha variantlar',premium5()]];
- const G=guest?sec9('imk','Ichkarida',grid9([t9('#/abituriyent',I3.tm,'10 ta variant','Rasmiy format, 75 ball',1),t9('#/abituriyent',I3.bolt,'Blits va kunlik test','Har kuni bepul'),
-  t9('#/abituriyent',I3.mq,'Mavzu mashqlari','Qonunlar va darsliklar bo‘yicha'),t9('#/abituriyent',I3.ok,'Takrorlash','Xato qilingan savollar'),t9('#/abituriyent',I3.fan,'Reyting va musobaqa','Haftalik liga'),
-  t9('#/abituriyent',I3.sem,'Guruh darslari','Ustoz bilan, jadval bo‘yicha',1),t9('#/abituriyent',I3.doc,'AI tushuntirish','Har savol tagida',1)])+needIn9):'';
- const Y=sec9('yana','Yana',grid9([t9('#/aplus-klub',I3.key,'Premium klub','Ustoz maslahati, yopiq musobaqa',1),t9('#/savollar-bank',I3.mq,'Savollar banki','Mavzu bo‘yicha'),t9('#/xabarlar',I3.doc,'Xabarlar','Muddat va natijalar'),t9('#/yordam',I3.ok,'Yordam','Savol-javob')]));
- return page9('ab9','',!guest&&AP?.days_left!=null?`Sertifikatgacha ${AP.days_left} kun`:'Milliy sertifikatga tayyorlanamiz',S.map(([i,h,b])=>sec9(i,h,b.replace(/<h1\b/g,'<h2').replace(/<\/h1>/g,'</h2>'))).join('').replace(/<span>Imtihongacha \d+ kun<\/span>/,'')+G+Y)};   // ichki sahifa sarlavhasi — bitta h1 qoladi
+
 // eski manzillar (#/aplus/mashq, …) — o'sha bo'limga aylantiriladi
-const AL9={mashq:'mashq',sim:'mashq',musobaqa:'mashq',takrorlash:'takror',reyting:'natija',natijalar:'natija',premium:'premium',dars:'dars'};
 let GO9='';
 // 11.11 tun (Maket v2): Abituriyent — markaz, ichki sahifalar (#/aplus/mashq, …) yana alohida ochiladi
 
@@ -34,8 +24,8 @@ let GO9='';
 // tablar olib tashlandi: ichki sahifalar sarlavhasidagi «Talaba»/«Abituriyent» — orqaga havola (CSS: .tb8,.ab5 yashirin)
 
 // Ekspert — «Tez kunda» yig'ilmaydi, hammasi ko'rinadi
-const _ek9=V.ekspert;V.ekspert=a=>_ek9(a).replace(/<header class="rh4"><h1>Ekspert<\/h1><\/header>/,'').replace(/<details class="ak-more">/g,'<details class="ak-more" open>');
-const _akd9=V.akademiya;V.akademiya=a=>_akd9(a).replace(/<details class="ak-more">/g,'<details class="ak-more" open>');
+
+
 
 // Ustoz — hisob aniq: bepul chegara faqat o'z sinflariga, universitet guruhlari alohida sanaladi
 const _us9=V.ustoz;V.ustoz=a=>{let h=_us9(a);const R=US7||{},G=typeof grps8==='function'?grps8():[];

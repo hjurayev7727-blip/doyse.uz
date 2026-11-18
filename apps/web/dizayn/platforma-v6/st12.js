@@ -14,19 +14,7 @@ const post12=(id,c,w)=>`<span class="cv12 pp12" style="--c:${c}"><b class="pw12"
 
 /* ----- 1. Banner-karusel: 4 slayd, strelkalar, 7 s da o'zi suriladi (harakat kamaytirilganda — yo'q) ----- */
 // 16.11 (egasi qarori 2d): banner bezak ranglari neytral — sariq faqat asosiy tugma va progressda
-const BN12=[['aplus','#/abituriyent','A+ · Milliy sertifikat','10 ta rasmiy variant, kunlik reja va reyting','#8E8A82','Milliy<br>sertifikat'],
- ['seminar','#/ustoz','Jonli seminar','Doska, QR va jurnal — 1 oynada','#8E8A82','Jonli<br>seminar'],
- ['akademiya','#/ekspert','Akademiya','Ekspert yuristlar uchun amaliy kurslar','#8E8A82','Akademiya'],
- ['duel','#/duel','Duel','Kursdoshingiz bilan bir xil savollarda','#8E8A82','Duel']];
-const banner12=()=>`<section class="sc3 bn12 rv2" aria-roledescription="karusel" aria-label="Asosiy yo‘nalishlar"><div class="bt12" tabindex="0">${BN12.map(([id,u,h,p,c,w],i)=>
- `<a class="bs12" href="${u}" aria-label="${h} (${i+1}/${BN12.length})">${post12(id,c,w)}<span class="bx12"><b>${h}</b><small>${p}</small></span></a>`).join('')}</div>`+
- `<div class="bc12"><span class="bd12">${BN12.map((_,i)=>`<i${i?'':' class="on"'}></i>`).join('')}</span><button class="ba12" data-bn12="-1" aria-label="Oldingi">${ic2('<path d="m15 18-6-6 6-6"/>',20)}</button><button class="ba12 p" data-bn12="1" aria-label="Keyingi">${ic2(I3.go,20)}</button></div></section>`;
 function bnGo12(t,d){const w=t.clientWidth,n=t.children.length,i=Math.round(t.scrollLeft/w),j=(i+d+n)%n;t.scrollTo({left:j*w,behavior:RM8.matches?'auto':'smooth'})}
-function bnDots12(t){const i=Math.round(t.scrollLeft/(t.clientWidth||1));t.closest('.bn12')?.querySelectorAll('.bd12 i').forEach((e,k)=>{e.classList.toggle('on',k===i)})}
-let bnT12=0;
-function bnInit12(){const t=document.querySelector('.bt12');clearInterval(bnT12);if(!t||t.dataset.on)return;t.dataset.on=1;
- t.addEventListener('scroll',()=>bnDots12(t),{passive:true});
- if(!RM8.matches)bnT12=setInterval(()=>{if(!document.body.contains(t)){clearInterval(bnT12);return}if(!t.matches(':hover,:focus-within'))bnGo12(t,1)},7000)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-bn12]');if(!b)return;const t=b.closest('.bn12')?.querySelector('.bt12');if(t)bnGo12(t,+b.dataset.bn12)});
 
 /* ----- 2. Fanlar: muqovali kartalar (Ustoz.ai «Eng sara kurslar»): muqova, nom, mavzu va mashq soni, tugma ----- */
@@ -47,34 +35,16 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-bell12]');
  api({a:'fan.bell',init:'ws:'+SES,fan:b.dataset.bell12}).then(r=>{if(!r.ok){b.disabled=false;toast('Saqlab bo‘lmadi. Qayta urinib ko‘ring.');return}
   try{localStorage.setItem('dy_bell',JSON.stringify([...new Set([...bell12(),b.dataset.bell12])]))}catch{/* yopiq */}b.querySelector('.fb12').textContent='Ochilganda xabar beramiz';toast('Fan ochilganda xabar beramiz')})});
 // Bosh: 6 ta to'liq fan + «Hammasi»; yupqalari — nomlari bilan alohida qator
-const fans12=()=>{const F=(STATS.fans||[]).filter(f=>f.st==='open');if(!F.length)return '';const full=F.filter(full12).sort((a,b)=>fanTopics(b.id).length-fanTopics(a.id).length),thin=F.filter(f=>!full12(f));
- return `<section class="sc3 fs12"><div class="hd12 rv2"><h2>Fanlar</h2><a href="#/fanlar">Hammasi ${ic2(I3.go,15)}</a></div>${fanRow12((full.length?full:F).slice(0,6))}`+
-  `${full.length&&thin.length?`<div class="tw12 rv2"><h3>Tez kunda to‘ldiriladi <small>${thin.length} fan · hozircha 5 mavzudan</small></h3><p>${thin.map(f=>`<a href="#/doyse" data-df="${f.id}">${esc(f.n)}</a>`).join('')}</p></div>`:''}</section>`};
 
 /* ----- 3. Noutbuk ichida seminar videosi (lentasiz) ----- */
-const laptop12=()=>`<section class="sc3 lp12"><div class="hd12 c rv2"><h2>Seminar — doskada, javoblar — telefonda</h2></div>`+
- `<div class="lt12 rv2" aria-hidden="true"><div class="ls12"><video muted loop playsinline preload="none" poster="/sayt/seminar.webp?v=${IMH}"${lite11()?'':' autoplay><source src="/sayt/seminar.mp4" type="video/mp4"'}></video></div><div class="lb12"></div></div>`+
- `<div class="ct3 c rv2">${bt3('#/ustoz','Seminarni boshlaymiz')}</div></section>`;
 
 /* ----- 4. Telegram Mini App: telefon + QR + tugma ----- */
-const MINI12='https://t.me/doyse_uz_bot/app';
-const app12=()=>`<section class="sc3 ap12"><div class="aw12 rv2"><div class="ax12"><h2>Telefonda — Telegram ichida</h2>`+
- `<ul class="ck3"><li>${ic2(I3.ok,15)}1 akkaunt: sayt va Telegram</li><li>${ic2(I3.ok,15)}Kunlik test va eslatmalar</li><li>${ic2(I3.ok,15)}Ilova o‘rnatish shart emas</li></ul>`+
- `<div class="aq12"><a class="bn3 bp3" href="${MINI12}" target="_blank" rel="noopener">Telegramda ochamiz${ic2(I3.go,16)}</a><img src="/sayt/qr-miniapp.svg" width="96" height="96" alt="Telegram Mini App QR kodi" loading="lazy"></div></div>`+
- `<div class="ph12" aria-hidden="true">${pic12('/sayt/t-bosh',620,1342)}</div></div></section>`;
 
 /* ----- 5. Ko'p beriladigan savollar (4 ta) ----- */
-const FQ12=[['Doyse bepulmi?','Ha. Asosiy bo‘limlar bepul, kunlik chegara bilan. Cheklovsiz mashq, duel, video va AI — Premiumda.'],
- ['Milliy sertifikatga tayyorlaydimi?','Ha, A+ dasturi: rasmiy formatdagi 10 ta variant, kunlik reja, takrorlash va reyting.'],
- ['Ustozlar uchun pullikmi?','Yo‘q. Ustozga 2 ta sinf va 60 ta talaba bepul. Cheklovsiz foydalanish — VIP da.'],
- ['Telefonda ishlaydimi?','Ha. Saytni telefonda oching yoki Telegram ichidagi Mini App’dan foydalaning — natijalar bitta akkauntda.']];
-const faq12=()=>`<section class="sc3 fq12"><div class="hd12 rv2"><h2>Ko‘p beriladigan savollar</h2></div>${FQ12.map(([q,a],i)=>`<details class="rv2"${i?'':' open'}><summary>${q}<i>${ic2('<path d="m6 9 6 6 6-6"/>',18)}</i></summary><p>${a}</p></details>`).join('')}</section>`;
 
 /* ----- Bosh tarkibi: 9 blok ----- */
 // 16.11 audit: A+ lentasi hero ostida (CTA bilan raqobat qilmaydi); narxlar Fanlardan oldin
-const home12=()=>{if(!TP.length)return `<div class="v2 v3">${hero3()}${promo3()}</div>`;
- return `<div class="v2 v3 h12">${hero3()}${promo3()}${src3()}${banner12()}${price3()}${fans12()}${free3()}${laptop12()}${games19()}${app12()}${faq12()}${cta3()}${foot2()}</div>`};
-V.home=()=>{setTimeout(()=>{fx2();bnInit12();heroVid11();heroMeta11();document.querySelector('.ls12 video[autoplay]')?.play().catch(()=>{})},0);return home12()};
+
 /* #/fanlar ro'yxati ham Bosh sahifadagi muqovali kartalar bilan (bitta uslub); #/fanlar/<fan> o'zgarmaydi */
 const fanlar12=V.fanlar;V.fanlar=a=>{const g=a[1]?'':fanGrid12(1);if(!g)return fanlar12(a);setTimeout(fx2,0);return `<div class="v2 v3 h12"><section class="sc3 fs12"><div class="hd12"><h1>Fanlar</h1></div><div class="fb12b">${post12('fanlar','#8E8A82','Fanlar')}</div>${g}</section></div>`};
 

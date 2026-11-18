@@ -38,11 +38,8 @@ V.ustoz=a=>guest&&!a?.[1]?ustG10():_us10(a);
 document.addEventListener('click',e=>{if(!e.target.closest('[data-ab10]'))return;const nx=(AP?.plan?.steps||[]).find(s=>!s.done)||null;mdl(`<div class="ap5 md10">${bosh5(nx)||'<p class="nt3">Bugungi reja bajarildi.</p>'}</div>`)});
 
 /* ----- EKSPERT ----- */
-const _ek10=V.ekspert;
-V.ekspert=a=>{const h=_ek10(a),L=AKD[akQ()]?.kurslar;if(!L)return ld10('Amaliy kurslar');
- const P=typeof akP==='function'?akP():{},c=L.find(x=>x.tayyor&&Object.keys(P[x.kod]||{}).length)||L.find(x=>x.tayyor),n=c?Object.keys(P[c.kod]||{}).length:0,fc=h.match(/<div class="fc2 ak-fc">[\s\S]*?<\/div>/)?.[0]||'';
- const body=h.replace(/^<div class="[^"]*">/,'').replace(/<section class="sb4x"><div class="tg4"><\/div><\/section>/,'').replace(/<section class="ak-hero gl">[\s\S]*?<\/section>/,'').replace(fc,'').replace(/<footer[\s\S]*$/,'');
- return pg10('ek10',top10('Amaliy kurslar',c?`${esc(c.yonalish)} · ${n?`${c.dars} darsdan ${n} tasi o‘tildi`:`${c.dars} dars`}`:'DOYSE Akademiya',c?esc(c.nom):'Kurslar tez orada',c?`<a class="bn3 bp3" href="#/akademiya/${c.kod}">${n?'Davom etamiz':'Boshlaymiz'}</a>`:'',fc?`<b>Yo‘nalish</b>${fc}`:''),body)};
+
+
 
 /* ----- PROFIL: seriya, XP va coin shu yerda ----- */
 function pf10(){if(!WHO&&!V._wl8){V._wl8=1;whoLoad()}if(typeof apLoad==='function'&&!AP)apLoad();

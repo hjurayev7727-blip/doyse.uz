@@ -9,20 +9,8 @@ const I2={ok:'<path d="m5 12 5 5 9-10"/>',go:'<path d="M5 12h14M13 6l6 6-6 6"/>'
  key:'<circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3"/>',x:'<path d="M6 6l12 12M18 6 6 18"/>'};
 const fmt2=n=>Number(n||0).toLocaleString('ru-RU').replace(/,/g,' ');
 
-function hero2(){
- return `<section class="hb2"><video class="hv2" autoplay muted loop playsinline preload="metadata" poster="/sayt/seminar.webp" aria-hidden="true"><source src="${VID2}" type="video/mp4"></video><div class="hs2" aria-hidden="true"></div>`+
-  `<div class="hw2"><div class="ht2"><span class="k2 rv2">Huquqiy ta’lim platformasi</span><h1 class="rv2">Huquqni <em>real ishlarda</em> o‘rganing</h1>`+
-  `<p class="ld2 rv2">Har bir doyse — haqiqiy vaziyat, aniq savol va kodeks moddasi. Seminarda jamoa bo‘lib, uyda o‘zingiz.</p>`+
-  `<div class="ct2 rv2"><a class="b2 p" href="#/" data-login>Bepul boshlash ${ic2(I2.go,16)}</a><a class="b2 g gl2" href="#/creator">Ustozlar uchun</a></div>`+
-  `<ul class="pr2 rv2"><li>${ic2(I2.ok,15)}Har javob — kodeks moddasi bilan</li><li>${ic2(I2.ok,15)}Matnlar lex.uz asosida</li><li>${ic2(I2.ok,15)}Sayt va Telegramda bitta profil</li></ul></div>`+
-  `<div class="hq2 rv2"><div class="dx2"><span class="bb19" id="bb19">Qani, qaysi javob? 🤔</span><span class="ms2" id="ms19">${XD('salom',420,null,1)}</span></div>${caseHtml()}</div></div></section>`}
 
-function nums2(){const N=STATS.n||{},dz=TP.filter(t=>OPENF.indexOf(t.fan)>=0),mq=dz.reduce((a,t)=>a+t.games.length,0),A=[];
- if(N.talaba)A.push([N.talaba,'talaba o‘qimoqda']);if(N.javob)A.push([N.javob,'javob berilgan']);if(dz.length)A.push([dz.length,'ochiq doyse']);if(mq)A.push([mq,'mashq']);
- return A.length>1?`<section class="sc2"><div class="nm2 gl2 rv2">${A.map(([v,l])=>`<div><b data-n2="${v}">0</b><span>${l}</span></div>`).join('')}</div></section>`:''}
 
-function secs2(){return `<section class="sc2"><div class="sg2">${[['#/dars','Dars','Seminar, fanlar va mashqlar',I2.sem,'#F5B400'],['#/kurs','Kurs','Akademiya — amaliy kurslar',I2.kurs,'#D9D4CB'],['#/aplus','A+','Milliy sertifikat tayyorlovi',I2.ap,'#F28B9C']]
- .map(([u,n,d,i,c])=>`<a class="sk2 gl2 tl2 rv2" href="${u}" style="--c:${c}"><span class="si2">${ic2(i,22)}</span><b>${n}</b><small>${d}</small><span class="ar2">${ic2(I2.go,16)}</span></a>`).join('')}</div></section>`}
 
 function fans2(){const F=STATS.fans||[];if(!F.length)return '';
  return `<section class="sc2"><div class="sh2 rv2"><div><h2>Fanlar</h2><p>Har fanning o‘z savollar banki va mavzulari bor.</p></div><a href="#/doyse">Hammasi ${ic2(I2.go,15)}</a></div><div class="fg2">${F.map(f=>{const on=f.st==='open',L=fanTopics(f.id),pc=fanPct(f.id),p=[pc];
@@ -35,7 +23,6 @@ function dash2(){const t=nextTopic(),nm=esc(ME.name||'');
   `<a class="dk2 gl2 tl2 rv2" href="#/doyse"><small>${ic2(I2.fan,15)}Fanlar</small><b>${OPENF.length} ta ochiq fan</b></a>`+
   `<a class="dk2 gl2 tl2 rv2" href="#/kashf"><small>${ic2(I2.mq,15)}Mashqlar</small><b>Turini tanlang</b></a></div></section>`}
 
-function cta2(){return `<section class="sc2"><div class="cb2 rv2"><div><h2>Bugungi doyse tayyor</h2><p>Bir holat, bitta qaror — 5 daqiqa. Ro‘yxat Telegram bilan 1 bosishda.</p></div><a class="b2 p" href="#/" data-login>Bepul boshlash ${ic2(I2.go,16)}</a></div></section>`}
 
 function foot2(){const F=(STATS.fans||[]).filter(f=>f.st==='open');const col=(h,L)=>`<div><b>${h}</b>${L.map(([u,n])=>`<a href="${u}"${/^https/.test(u)?' target="_blank" rel="noopener"':''}>${n}</a>`).join('')}</div>`;
  return `<footer class="ft2"><div class="fw2"><div class="fb2"><a class="brand8" href="#/"><svg width="30" height="26" viewBox="0 0 58 50" aria-hidden="true"><path d="M2 8a6 6 0 0 1 6-6h14l6 6h22a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z" fill="#F5B400"/><path d="M2 18h54" stroke="#D99A00" stroke-width="3"/></svg><span class="wm18">Doyse</span></a><p>Huquq fanlari bo‘yicha real holatlar, seminar va imtihon tayyorlovi.</p></div>`+
@@ -44,9 +31,7 @@ function foot2(){const F=(STATS.fans||[]).filter(f=>f.st==='open');const col=(h,
   col('Aloqa',[['https://t.me/doyse_uz_bot','Telegram bot'],['https://t.me/huquq_juraev','Kanal'],['/maxfiylik','Maxfiylik'],['/shartlar','Shartlar']])+
   `</div><div class="fl2"><span>© 2026 Sulton Juraev</span><span>Materiallar yuridik maslahat emas.</span></div></footer>`}
 
-V.home=()=>{if(!TP.length)return `<div class="ld9">${XD('oylayapti',110,null,1)}<p>Doyselar ochilmoqda…</p></div>`;
- setTimeout(fx2,0);document.documentElement.classList.toggle('hb2on',!!guest);
- return `<div class="v2">${guest?hero2()+nums2()+secs2():dash2()}${fans2()}${games19()}${guest?cta2():''}${foot2()}</div>`};
+
 addEventListener('hashchange',()=>{if(!/^#\/?$/.test(location.hash))document.documentElement.classList.remove('hb2on')});
 
 /* menyu: «Kod bilan kirish» — doimiy tugma + oyna (joinBox — v18 tinglovchisi) */

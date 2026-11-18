@@ -20,16 +20,3 @@ document.addEventListener('submit',e=>{const f=e.target.closest('[data-ua6]');if
 /* Ustoz bo'limi: ustoz bo'lmaganga — blanka, ustozga — vositalar (st4 kartalari) */
 const _ust6=V.ustoz;
 V.ustoz=a=>{if(a?.[1]==='ariza'||(!guest&&WHO&&!WHO.creator&&!WHO.staff))return page4('Ustoz bo‘lish',[],`<section class="sb4x">${ariza6()}</section>`);return _ust6(a)};
-
-/* Admin panel: ustoz arizalari (bot bilan bir xil ro'yxat) */
-let TQ6=null;
-function tq6(){if(!TQ6){TQ6=[];aapi('tch.reqs').then(r=>{TQ6=r.list||[];if(location.hash.startsWith('#/admin'))route()})}
- if(!TQ6.length)return '';const G=(WHO?.groups||[]);
- return `<section class="ks3 tq6"><div class="kt3"><h2>Ustoz arizalari</h2><small>${TQ6.length} ta</small></div>${TQ6.map(r=>`<div class="tq6r"><div><b>${esc(r.name)}${r.prem?' <em>Premium</em>':''}</b><small>${esc([r.tel,r.ish].filter(Boolean).join(' · '))}</small>`+
-  `${(r.ijt||[]).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https:\/\//,''))}</a>`).join('')}${r.taklif?`<p>${esc(r.taklif)}</p>`:''}</div>`+
-  `<div class="tq6a"><span>${r.src==='sayt'?'<small>O‘z sinflari</small>':G.map(g=>`<label><input type="checkbox" data-tqg="${r.tg}" value="${esc(g)}">${esc(g)}</label>`).join('')}</span><button class="bn3 bp3 bs3" data-tqa="${r.tg}" data-tqs="${r.src==='sayt'?1:''}">Tasdiqlash</button><button class="bn3 bg3 bs3" data-tqn="${r.tg}">Rad etish</button></div></div>`).join('')}</section>`}
-const _adm6=V.admin;V.admin=a=>{const h=_adm6(a);return AK?.tok&&WHO?.admin?tq6()+h:h};
-document.addEventListener('click',e=>{const t=e.target.closest('[data-tqa],[data-tqn]');if(!t)return;const tg=+(t.dataset.tqa||t.dataset.tqn);
- if(t.dataset.tqa){const groups=[...document.querySelectorAll(`[data-tqg="${tg}"]:checked`)].map(x=>x.value);if(!t.dataset.tqs&&!groups.length){toast('Avval guruhni belgilang');return}
-  aapi('tch.approve',{tg,groups}).then(r=>{toast(r.ok?'Ustoz qo‘shildi':uiErr(r.err));TQ6=null;route()});return}
- aapi('tch.reject',{tg}).then(()=>{TQ6=null;route()})});

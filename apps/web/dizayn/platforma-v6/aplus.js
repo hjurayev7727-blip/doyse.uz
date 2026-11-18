@@ -4,7 +4,6 @@ var AP=null,APL=false,AT=null,ATI=0,ATS={},APT=null,APX={};   // APX — 16-poll
 function ap(x,o){var b={a:'web.aplus',token:SES,x:x};for(var k in o||{})b[k]=o[k];return api(b)}
 function apLoad(force){if(!SES||(APL&&!force))return;APL=true;ap('home').then(function(r){AP=r.ok?r:{err:r.err||'x'};if(/#\/(aplus|profil)/.test(location.hash)||location.hash==''||location.hash=='#/')route()})}
 function hjno(n){return n?'HJ-'+String(n).padStart(6,'0'):''}
-var _apR=null;
 V.aplus=function(a){if(guest)return '<section class="aph gl"><span class="aplus">A+</span><h1>Milliy sertifikat tayyorlovi</h1><p>Variantlar, Blits, kunlik test va natija tahlili — saytda ham. Kirsangiz A+ dagi natija va Premium shu yerda.</p><div class="acts2" style="margin-top:16px"><button class="pill" data-login>Telegram bilan kirish</button><a class="ghost" style="color:#fff" href="https://t.me/aplushuquq_bot?startapp=doyse_sayt">A+ ilovasi</a></div></section>';
  if(a[1]=='a'&&a[2])return attPage(a[2]);
  if(!AP){apLoad();return '<div class="cd gl"><p class="sub2">A+ ma’lumotlari yuklanmoqda…</p></div>'}

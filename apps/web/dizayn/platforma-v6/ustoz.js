@@ -51,19 +51,12 @@ var _sr=saveRes;saveRes=function(x){var wq=(miss||[]).map(function(m){return m.q
  if(!SES)return Promise.resolve(0);return api({a:'web.result',token:SES,id:x.id,fan:G&&G.fan,n:x.n,ok:x.ok,wq:wq}).then(function(r){if(r.ok)MYRES[x.id]={n:x.n,ok:x.ok};var s=document.querySelector('.save');   // fan — aralash mashq (mix-*) uchun
   if(s){s.textContent='';s.appendChild(el('span','',r.ok?'✓ Natija profilingizga saqlandi'+(r.act?', seriya hisoblandi':'')+'.':'Natija saqlanmadi. Internetni tekshirib, qayta urinib ko‘ring.'))}return r.ok})};
 /* ---------- Bosh: lenta + topshiriqlar; bo'sh qiymatlar yashiriladi (123) ---------- */
-var _vh=V.home;V.home=function(a){var h=_vh(a);
- h=h.replace(/<div><b>🔥 0<\/b>([^<]*)<\/div>/,'<div><b style="font-size:17px">🔥 Bugun</b>seriyani boshlang</div>');
- if(!ME.games)h=h.replace(/<div><b>#\d+<\/b>[^<]*<\/div>/,'');
- var gt=GTMY&&GTMY.filter(function(x){return x.open}),blk='';
- if(gt&&gt.length)blk='<div class="hd"><h2>Topshiriqlar</h2><span class="sub2">Ustozingizdan</span></div><div class="cd gl">'+gt.map(function(x){var go=x.gid.indexOf('u-')==0?'#/u/'+x.gid.slice(2):'#/o/'+x.gid;return '<div class="ch fdr" data-go="'+go+'"><span class="n4">'+(I[x.type]||'🎯')+'</span><div><b>'+esc(x.title)+'</b><small>'+esc(x.by)+' · muddat '+dd(x.until)+'</small></div><span><b>'+(x.best==null?'Yangi':x.best+'/'+x.n)+'</b></span></div>'}).join('')+'</div>';
- return h+blk+feedBlock(5,'Hozir o‘ynashyapti')};
+
 var _sm=V.seminar;V.seminar=function(a){return _sm(a)+feedBlock(12)};
 /* ---------- Hamjamiyat o'yinlari (107) — Mashq sahifasida ---------- */
 function hamLoad(){if(Date.now()-HAML<60e3)return;HAML=Date.now();fetch('/api?action=hamjamiyat').then(function(r){return r.json()}).then(function(x){HAM=x;if(onR(/#\/(kashf|creator)/))route()}).catch(function(){})}
 function ugk(x){return '<div class="gk" data-go="#/u/'+x.id+'" style="--a:'+(T[x.type]||T.quiz)[1]+'"><div class="cv"><img src="'+(IMG[x.type]||IMG.quiz)+'" alt="" loading="lazy"><span class="cvt"><i>'+(I[x.type]||'')+'</i>'+esc(tl(x.type))+'</span></div><div class="bd"><b>'+(x.feat?'<span class="crb">Tavsiya</span> ':'')+esc(x.title)+'</b><small>'+(x.cr?'<span class="crb">Ustoz</span> ':'')+esc(x.by||'')+' · ▶ '+(x.p||0)+(x.k?' · ★ '+x.r:'')+'</small></div></div>'}
-var _vk=V.kashf;V.kashf=function(a){var h=_vk(a);hamLoad();if(!HAM||!HAM.list.length)return h;
- var L=HAM.list.slice().sort(function(x,y){return y.p-x.p}).slice(0,12),R=HAM.list.filter(function(x){return x.k}).sort(function(x,y){return y.r-x.r}).slice(0,12);
- return '<div class="hd"><div><h2>Hamjamiyat o‘yinlari</h2><span class="sub2">Ustozlar yaratgan, admin tasdiqlagan</span></div><a href="#/yarat">+ O‘zingiz yarating</a></div><div class="row">'+L.map(ugk).join('')+'</div>'+(R.length>2?'<div class="hd"><h2 style="font-size:20px">Eng yuqori baholangan</h2></div><div class="row">'+R.map(ugk).join('')+'</div>':'')+h};
+
 /* ---------- O'yin sahifasi: #/u/<id> ---------- */
 function ugGet(id,cb){if(UG[id])return cb(UG[id]);api({a:'ug.get',id:id}).then(function(r){if(r.ok)UG[id]=r;cb(r)})}
 var LASTUG=null;

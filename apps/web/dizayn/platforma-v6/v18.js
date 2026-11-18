@@ -23,8 +23,6 @@ function fanProg(id){const L=fanTopics(id);return [L.filter(topicDone).length,L.
 // 16.11 audit: fan progressining yagona formulasi — fan mavzularidagi bajarilgan mashqlar ulushi (MYRES). Bosh, Fanlar, Talaba, Profil shuni o'qiydi.
 function fanPct(id){let d=0,n=0;for(const t of fanTopics(id)){const p=tpProg(t);d+=p[0];n+=p[1]}return n?Math.round(d/n*100):0}
 /* ---------- Doyselar: ixcham o'quv yo'li (vertikal) ---------- */
-function pathRow(t,i,cur){const p=tpProg(t),done=topicDone(t),pc=p[1]?Math.round(p[0]/p[1]*100):0;
- return `<a class="pr18${done?' done':''}${cur?' cur':''}" href="#/darslar/m/${t.k}" style="--p:${pc}"><span class="pn18">${done?'✓':i+1}</span><span class="pt18"><b>${esc(t.title)}</b><small>${done?'Yakunlangan':cur?'Navbatdagi doyse':pc?pc+'% bajarilgan':(t.games.length+' ta mashq')}</small></span>${cur?'<span class="go18">Boshlash</span>':''}</a>`}
 /* ---------- Dars (10.11, qaror 388–403): bitta bo‘lim, uch tab — Seminar · Fanlar · Mashqlar.
    #/dars — seminar (talaba: kod, guruhim, topshiriqlar; ustoz: vositalar), #/doyse — fanlar, #/kashf — mashqlar; #/seminar va #/sinf ham shu ramkada. ---------- */
 let DCODE='',DSTU=false;   // kiritilgan seminar kodi; ustozning «Talaba ko‘zi bilan» rejimi (faqat brauzerda)
@@ -51,8 +49,6 @@ function darsStudent(){const my=guest?[]:(ME.my||[]).filter(m=>m.gr);let h=joinS
  if(my.length)h+=`<div class="hd9"><h2>Guruhim</h2></div><div class="cd gl">${my.map(m=>`<div class="ch fdr"><span class="n4" style="color:${fanColor(m.fan)}">${fanIcon(m.fan,20)}</span><div><b>${esc(m.gr)}${m.sgr?` · ${esc(m.sgr)}`:''}</b><small>${esc((FANS[m.fan]||[m.fan])[0])}</small></div></div>`).join('')}</div>`;
  return h+planSec()+gtBlock()+MORE18}
 // ustoz vositalari — mavjud Sinflar sahifasining (ustoz.js, seminar.js) tegishli tabiga olib boradi
-const DTOOL=[['seminar','Seminar ochish','Konstruktor, reja, QR va pult'],['guruh','Sinflar','Guruhlar, jamoalar va so‘rovlar'],['jurnal','Jurnal','Davomat va ballar, Excel'],['topshiriq','Vazifa','Topshiriq, quiz va seminar vazifasi']];
-function darsTeacher(){return `<div class="mr18">${DTOOL.map(([k,n,d])=>`<a class="glass8" href="#/sinf" data-dtool="${k}"><b>${n}</b><small>${d}</small></a>`).join('')}</div>${joinSec()+MORE18}`}
 for(const k of ['seminar','sinf']){const f=V[k];V[k]=a=>darsHead('s')+f(a)}
 document.addEventListener('submit',e=>{const f=e.target.closest('[data-djoin]');if(!f)return;e.preventDefault();darsJoin(f.elements.kod.value)});
 document.addEventListener('click',e=>{const t=e.target.closest('[data-dtool]');if(t){STAB=t.dataset.dtool;return}

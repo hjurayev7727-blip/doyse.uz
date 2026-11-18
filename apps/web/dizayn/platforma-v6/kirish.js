@@ -15,8 +15,7 @@ const _bootK=boot;boot=function(f){let w=GLW;try{w=w||sessionStorage.getItem('dy
 
 const fioBad14=n=>!/^\p{L}[\p{L}'’‘ʻʼ`-]+(\s+\p{L}[\p{L}'’‘ʻʼ`-]+)+$/u.test(String(n||'').trim());
 const fioBar14=()=>guest||!SES||ME.staff||ME.fio||!fioBad14(ME.name)?'':'<section class="gi9 gs8 fio14" data-fio14><p><b>Ism-familiyangizni to‘liq yozing.</b> Reyting, jurnal va sertifikatda shu ism ko‘rinadi.</p><span><input maxlength="60" autocomplete="name" placeholder="Masalan: Aliyev Vali" aria-label="Ism-familiya"><button class="pill" data-fio14s>Saqlash</button></span></section>';
-const _homeK=V.home;V.home=a=>{if(ME.ob?.nw){ME.ob.nw=0;setTimeout(()=>{location.hash='#/abituriyent'},0)}   // A+ foydalanuvchisi birinchi kirishda — to'g'ri Abituriyent bo'limiga
- return fioBar14()+_homeK(a)};
+
 const _pfK=V.profil;V.profil=a=>fioBar14()+_pfK(a);
 const fioSend14=()=>{const i=document.querySelector('[data-fio14] input'),n=i?.value.trim();if(!i)return;if(fioBad14(n)){toast('Ism va familiyani to‘liq yozing — masalan: Aliyev Vali');i.focus();return}fio10(n)};
 document.addEventListener('click',e=>{if(e.target.closest('[data-fio14s]'))fioSend14()});

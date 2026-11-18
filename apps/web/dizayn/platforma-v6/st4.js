@@ -28,18 +28,11 @@ const page4=(h,tiles,extra='')=>{setTimeout(fx2,0);return `<div class="v2 v3 rp4
 V.ustoz=()=>{if(!guest&&!WHO&&!V._wl8){V._wl8=1;whoLoad()}
  return page4('Ustoz',[tile4('#/dars',I3.sem,'Seminar'),tile4('#/sinf',I3.doc,'Sinflar'),tile4('#/yarat',I3.bolt,'Konstruktor'),tile4('#/creator',I3.mq,'Mashqlarim'),tile4('#/metodika',I3.kurs,'Metodikalar')])};
 function apSim4(){if(!guest&&!AP){apLoad();const t=setInterval(()=>{if(AP){clearInterval(t);if(/^#\/(abituriyent|aplus\/sim)/.test(location.hash))route()}},400);setTimeout(()=>clearInterval(t),15000)}return apSim()}
-V.abituriyent=()=>{setTimeout(fx2,0);   // 2-bosqichda A+ bento bilan almashtiriladi
- return `<div class="v2 v3 rp4"><header class="rh4"><h1>Abituriyent</h1></header>`+
-  `<section class="sb4x">${_ap3(['aplus'])}</section><section class="sb4x">${apSim4()}</section><section class="sb4x">${_ap3(['aplus','dars'])}</section>${foot2()}</div>`};
-const akNom4=k=>AKD[akQ(k,'')]?.kurs?.nom||(AKD[akQ('','')]?.kurslar||[]).find(c=>c.kod===k)?.nom||k;
+
 // katalog fon yuklansa, akademiya.js faqat #/kurs da qayta chizadi — #/ekspert uchun o'zimiz kutamiz
 function akWait4(){if(AKD[akQ()])return;akGet();const t=setInterval(()=>{if(AKD[akQ()]){clearInterval(t);if(location.hash.startsWith('#/ekspert'))route()}},300);setTimeout(()=>clearInterval(t),15000)}
-V.ekspert=()=>{if(!guest)akMe();AKF='';akWait4();
- const own=guest?[]:Object.keys(AKM?.kurslar||{}),cat=V.akademiya([]).replace(/^<div class="v3 ah3">[\s\S]*?<\/nav><\/div>/,'');
- return page4('Ekspert',own.map(k=>tile4(`#/kurs/${k}`,I3.kurs,esc(akNom4(k)))),`<section class="sb4x ek4">${cat}</section>`)};
 
-/* ---------- 3. SIMULYATSIYA: A+ va DOYSE ajratildi (24-poll, 24) ---------- */
-simSetup=_ss3;if(SMF==='aplus')SMF=OPENF[0]||'jh';
+
 apTabs=()=>'';
 const _ap4=V.aplus;V.aplus=a=>a?.[1]==='sim'?`<div class="v3 kz3">${sh3('A+ · simulyatsiya','Milliy sertifikat formatida','Variant, Blits yoki kunlik test. Natija A+ profilingizga yoziladi.')}${apSim4()}</div>`:_ap4(a);
 
@@ -72,7 +65,7 @@ function pf4(){if(!WHO&&!V._wl8){V._wl8=1;whoLoad()}if(typeof apLoad==='function
  h+=`<h3 class="sl4">Sozlamalar</h3><div class="pr4"><i data-lg-tg></i>`+
   `${row4('https://t.me/doyse_uz_bot/app','Telegram ilovasi','Profil va natijalar bir xil')}<button class="pr4r px4" data-logout><span><b>Chiqish</b></span></button></div>`;
  return `<div class="v3 kz3 pp4">${h}<p class="nt3 lg4"><a href="/maxfiylik">Maxfiylik siyosati</a> · <a href="/shartlar">Foydalanish shartlari</a> · <button class="lk3b" data-ck4>Cookie sozlamalari</button></p></div>`}
-V.profil=()=>guest?loginNeed():ptabs19('profil')+pf4();
+
 
 /* ---------- 6. MEHMON BOSH: matnlar (ustoz ohangi, DOYSE — huquqiy ta'lim platformasi) ---------- */
 promo3=()=>`<a class="pm3" href="#/abituriyent"><b>A+</b><span>Milliy sertifikat: guruhlarga qabul ochiq</span>${ic2(I3.go,15)}</a>`;

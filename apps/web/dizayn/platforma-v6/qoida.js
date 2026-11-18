@@ -1,5 +1,6 @@
 /* ---------- 14.11 (3–5-poll): kirish qoidasi — butun sayt uchun bitta joy (docs/KIRISH-QOIDASI.md).
-   Mehmon hamma narsani ko'radi; HARAKAT (boshlash, o'ynash, saqlash) bosilganda — kirish oynasi.
+   18.11 (10-poll, 1): mehmonga faqat Bosh ochiq; boshqa bo'lim ochilsa — Bosh + kirish oynasi, kirgach o'sha bo'limga o'tadi (pastda).
+   Kirgan foydalanuvchi: HARAKAT (boshlash, o'ynash, saqlash) bosilganda — Premium/VIP tekshiruvi.
    Premium/VIP qismi ko'rinadi, belgi bilan; Premiumi yo'q foydalanuvchi bossa — tarif oynasi: nima beradi, narx, bitta «Sotib olish»
    (mavjud to'lov oqimi: Premium — data-pmpr, VIP — data-v7buy, st10/st7). ---------- */
 // sof qaror (test: apps/api/test/qoida.unit.mjs). u = {guest, premium, vip}; t = '' | 'premium' | 'vip'. VIP Premiumni ham ochadi
@@ -29,3 +30,23 @@ document.addEventListener('click', e => {
   if (qoida(qoidaMen(), t) === 'ok') return;
   e.preventDefault(); e.stopImmediatePropagation(); harakat(t);
 }, true);
+
+// 18.11 (10-poll, 1): mehmon (sessiyasi yo'q) faqat Boshni ko'radi. Boshqa manzil — Bosh + kirish oynasi; manzil eslab qolinadi va kirgach ochiladi.
+const mehmonmi = () => !SES && !sget('dy_web');
+const _rtQ = route; route = (...a) => {
+  if (mehmonmi() && !/^(#\/?)?$/.test(location.hash)) {
+    sset('dy_keyin', location.hash);
+    history.replaceState(null, '', location.pathname + location.search + '#/');
+    _rtQ(...a); setTimeout(() => login(true), 0); return;
+  }
+  _rtQ(...a);
+};
+const _bootQ = boot; boot = f => {   // kirish tugagach (boot(true)) — eslab qolingan bo'limga
+  _bootQ(f);
+  if (f && SES && MEHMON) {   // mehmon bundle'ida bo'limlar yo'q — eslab qolingan manzil bilan to'liq bundle'ni yuklaymiz
+    const k = sget('dy_keyin'); sset('dy_keyin', null); if (k) location.hash = k; location.reload(); return;
+  }
+  if (f && SES) login(false);   // Telegram ichidagi avto-kirish (ustoz.js tg_init) oynani yopmaydi — cheklov ochgan oyna qolib ketmasin
+  const k = sget('dy_keyin'); if (f && SES && k) { sset('dy_keyin', null); location.hash = k; }
+};
+

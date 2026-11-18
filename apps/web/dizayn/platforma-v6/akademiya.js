@@ -61,16 +61,6 @@ function akCard(c, P) {
   const st = c.tayyor ? '<span class="ak-st on">' + (d ? d + '/' + c.dars + ' dars' : 'Ochiq · ' + c.dars + ' dars') + '</span>' : '<span class="ak-st">Tez kunda</span>';
   return '<a class="ak-card gl' + (c.tayyor ? ' on' : '') + '" href="#/akademiya/' + c.kod + '"><span class="ak-tag">' + esc(c.yonalish) + '</span><b>' + esc(c.nom) + '</b><small>' + esc(c.turi) + ' · ' + esc(c.davomiylik) + ' · ' + c.modul + ' modul</small>' + st + '</a>';
 }
-function akList() {
-  const x = akGet(); if (!x || x.err === 'net') return akWait(x);
-  if (!x.ok || !x.kurslar?.length) return '<div class="ld9">' + akXd('oylayapti', 96) + '<p><b>Tez kunda.</b> Kurslar ro‘yxati shu yerda ochiladi.</p><a class="pill" href="#/dars">Darsga o‘tish</a></div>';   // ro‘yxat yo‘q — «Topilmadi» emas
-  // 12.11 28-poll: kurslarga obuna yo'q — «Ma’ruzalar obunasi» ro'yxatda ko'rsatilmaydi, yo'nalish nomi «Bepul»
-  const L = x.kurslar.filter(c => c.kod !== 'maruzalar-obunasi').map(c => (c.yonalish === 'Bepul va obuna' ? { ...c, yonalish: 'Bepul' } : c)), Y = [...new Set(L.map(c => c.yonalish))], P = akP();
-  const hero = '<section class="ak-hero gl"><div><span class="ak-kick">DOYSE Akademiya</span><h1 class="cap">Universitetda o‘qitilmaydigan <em>amaliy kurslar.</em></h1><p>Amaliyotchi yuristlar tuzgan dastur, O‘zbekiston qonunchiligi, har darsda namuna va test. Kurs oxirida — sud o‘yini va sertifikat.</p></div><div class="ak-xd">' + akXd('salom', 132, 1) + '</div></section>';
-  const fc = '<div class="fc2 ak-fc"><button aria-pressed="' + (AKF === '') + '" data-akf="">Hammasi · ' + L.length + '</button>' + Y.map(y => '<button aria-pressed="' + (AKF === y) + '" data-akf="' + esc(y) + '">' + esc(y) + '</button>').join('') + '</div>';
-  const F = L.filter(c => !AKF || c.yonalish === AKF), on = F.filter(c => c.tayyor), off = F.filter(c => !c.tayyor), grid = A => '<div class="ak-grid">' + A.map(c => akCard(c, P)).join('') + '</div>';
-  return hero + fc + (on.length ? grid(on) : '') + (off.length ? '<details class="ak-more"><summary>Tez kunda (' + off.length + ')</summary>' + grid(off) + '</details>' : '');
-}
 function akMod(kod, m, P) {
   const ds = m.darslar
     ? m.darslar.map((d, i) => { const r = P[d.id]; return '<a class="ak-dr" href="#/akademiya/' + kod + '/' + d.id + '"><span class="ak-n">' + (r ? '✓' : i + 1) + '</span><span>' + esc(d.nom) + '</span><small>' + (r ? r.ok + '/' + r.n : (d.daqiqa || '') + ' daq') + '</small></a>'; }).join('')
@@ -122,14 +112,6 @@ function akBody(kod, d) {
   if (d.test) h += '<div class="hd"><h2>Test</h2><span class="sub2">' + d.test.length + ' savol · natija ' + (akIn() ? 'hisobingizda' : 'shu qurilmada') + ' saqlanadi</span></div>' + akTest(kod + '|' + d.id, d.test);
   return h;
 }
-function akLesson(kod, id) {
-  const cx = akGet(kod), x = akGet(kod, id);
-  if (!x?.ok || !cx?.ok) return akBc([['…']]) + akWait(x?.err ? x : cx);
-  const c = cx.kurs, d = x.dars, all = akAll(c), i = all.findIndex(z => z.id === id), pv = all[i - 1], nx = all[i + 1];
-  const head = akBc([[c.nom, '#/akademiya/' + kod], ['Modul ' + d.modul]]) + '<section class="ak-lh"><div><span class="ak-kick">Modul ' + d.modul + ' · dars ' + (i + 1) + '/' + all.length + (d.daqiqa ? ' · ' + d.daqiqa + ' daqiqa' : '') + '</span><h1 class="cap">' + esc(d.nom) + '</h1>' + akTarif(d.tarif) + '</div></section>';
-  const next = nx ? '<a class="pill" href="#/akademiya/' + kod + '/' + nx.id + '">' + esc(nx.nom) + ' →</a>' : c.yakuniy_test ? '<a class="pill" href="#/akademiya/' + kod + '/test">Yakuniy test →</a>' : '';
-  return head + akBody(kod, d) + '<div class="ak-nav">' + (pv ? '<a class="ghost" href="#/akademiya/' + kod + '/' + pv.id + '">← ' + esc(pv.nom) + '</a>' : '<span></span>') + next + '</div>';
-}
 // yakuniy natija va sertifikat (server javobi) — 70% dan sertifikat
 function akFinalRes(kod) {
   const f = AKG?.f?.[kod], ct = AKG?.c?.[kod], L = AKG?.last?.kod === kod ? AKG.last : null;
@@ -147,8 +129,8 @@ function akFinal(kod) {
   if (left.length) return bc + '<div class="cd gl"><p><b>Yakuniy test barcha darslar o‘tilgach ochiladi.</b></p><p class="sub2">O‘tildi: ' + (all.length - left.length) + ' / ' + all.length + ' dars. Har darsning testini yeching.</p><div class="acts2" style="margin-top:12px"><a class="pill" href="#/akademiya/' + kod + '/' + left[0].id + '">' + esc(left[0].nom) + ' →</a></div></div>';
   return bc + '<p class="sub2" style="margin-bottom:12px">70% va undan yuqori natijada tekshirish havolasi bilan sertifikat beriladi.</p>' + akFinalRes(kod) + akTest(kod + '|final', c.yakuniy_test);
 }
-V.kurs = a => V.akademiya(a);
-V.akademiya = a => a[1] && a[2] === 'test' ? akFinal(a[1]) : a[1] && a[2] ? akLesson(a[1], a[2]) : a[1] ? akCourse(a[1]) : akList();
+
+
 function akPick(t) {
   const key = t.closest('[data-akt]')?.dataset.akt; if (!key) return;
   if (t.hasAttribute('data-akre')) { AKT[key] = {}; route(); return; }

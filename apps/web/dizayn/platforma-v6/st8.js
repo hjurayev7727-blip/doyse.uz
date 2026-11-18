@@ -45,7 +45,6 @@ function tkWait8(){if(TK||TKW8||!SES)return;TKW8=1;tkLoad();const t=setInterval(
 const isUst8=()=>!guest&&(!!US7?.ust||!!WHO?.creator||!!WHO?.staff);
 // 12.11 28-poll: har universitet ustozi o'ziga biriktirilgan guruhlarni ko'radi (egasi — hammasini, fan arenalarisiz); ro'yxat serverdan (web.tok)
 const grps8=()=>(WHO?.creator&&TK&&!TK.err&&TK.groups)||[];
-const ism8=u=>[u?.ism,ME.name].find(x=>x&&x!=='Shtab')||'Ustoz';
 const fanOf8=id=>esc(fans7().find(f=>f.id===id)?.n||id);
 // 14.11: ustoz bosh sahifasi — studiya.js. Bu yerga faqat to'xtatilgan ustoz yoki studiya ochilmagan holat keladi
 const ust8=()=>page4('Ustoz',[],`<section class="sb4x"><p>${US7?.ust&&US7.ust.holat!=='ok'?'Ustozlik vaqtincha to‘xtatilgan. Savol bo‘lsa, admin bilan bog‘laning.':'Studiya ochilmadi. Sahifani yangilab ko‘ring.'}</p></section>`);

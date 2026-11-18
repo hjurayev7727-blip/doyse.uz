@@ -53,4 +53,4 @@ INSERT OR REPLACE INTO mem (pk,tg,fan,gr,name,team,nch,ts) VALUES ('pk9140a',914
 INSERT OR REPLACE INTO kv (k,v) VALUES ('w3_pk9140a','{"o0":0,"b":50,"s":0,"fz":1}'),('w3_pk9140b','{"o0":0,"b":70,"s":0,"h5":2}'),
  ('cls_e2ecls40','{"id":"e2ecls40","tg":9108,"nom":"E2E sinf","fan":"jh","ochiq":0,"kod":"e2ek40","on":1,"ts":0}'),('clsk_e2ek40','"e2ecls40"');
 SQL
-node test/sayt.e2e.mjs
+[ -n "$FAQAT_URUG" ] || node test/sayt.e2e.mjs   # 18.11: FAQAT_URUG=1 — faqat sinov foydalanuvchilari (vizual darvoza e2e izlarisiz toza bazada yuradi)

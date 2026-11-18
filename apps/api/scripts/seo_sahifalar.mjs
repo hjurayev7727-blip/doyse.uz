@@ -25,7 +25,7 @@ const page = ({ path, title, desc, body, ld }) => `<!doctype html>
 <style>.tl{display:grid;gap:10px;padding:0;list-style:none}.tl a{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.12);color:inherit;text-decoration:none}.tl small{margin-left:auto;opacity:.7}
 .kc{display:grid;gap:10px;padding:0;list-style:none}.kc li{padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.12)}.kc b{display:block;margin-bottom:4px}
 .qz{display:grid;gap:14px}.qz article{padding:16px;border-radius:14px;border:1px solid rgba(255,255,255,.12)}.qz ol{margin:8px 0 0;padding-left:22px}.qz details{margin-top:10px}.qz summary{cursor:pointer;font-weight:700}
-.bc{font-size:14px;opacity:.8}.bc a{color:inherit}.nx{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:28px}</style>
+.yopiq{position:relative;max-height:420px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent);pointer-events:none;user-select:none}.devor{margin:-40px 0 0;padding:22px;border-radius:16px;border:1px solid rgba(255,255,255,.18);text-align:center;position:relative}.devor p{opacity:.8;margin:6px 0 14px}\n.bc{font-size:14px;opacity:.8}.bc a{color:inherit}.nx{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:28px}</style>
 <meta property="og:type" content="article">
 <meta property="og:url" content="${U}${path}">
 <meta property="og:title" content="${h(title)}">
@@ -68,15 +68,17 @@ export function build() {
 <div class="ctas" style="margin-top:28px"><a class="pill" href="/#/daraja">Bepul daraja testi</a></div></div></section>` }));
     urls.push(fp);
     T.forEach((t, i) => {
-      const p = `${fp}/${t.t}`, K = t.k.filter(c => c.f && c.b).slice(0, 8), Q = t.mc.filter(q => q.o?.length >= 2).slice(0, 3);
+      const p = `${fp}/${t.t}`, K = t.k.filter(c => c.f && c.b), Q = t.mc.filter(q => q.o?.length >= 2);   // 18.11 (10-poll, 3/5): hammasi HTML da; mehmonga ochiq qism + registration wall
       const d = cut(`${t.name} — ${F.n}. ${K.slice(0, 2).map(c => `${c.f}: ${c.b}`).join('. ')}`, 160);
       const pv = T[i - 1], nx = T[i + 1];
       writeFileSync(`${SITE}fan/${fan}/${t.t}.html`, page({ path: p, title: `${cut(t.name, 60)} — ${F.n} | DOYSE`, desc: d,
-        ld: { '@context': 'https://schema.org', '@graph': [crumbs([['Fanlar', '/fanlar'], [F.n, fp], [t.name, p]]), { '@type': 'LearningResource', name: t.name, about: F.n, inLanguage: 'uz', learningResourceType: 'Mavzu konspekti va test', isAccessibleForFree: true, provider: { '@type': 'Organization', name: 'DOYSE', url: U } }] },
+        ld: { '@context': 'https://schema.org', '@graph': [crumbs([['Fanlar', '/fanlar'], [F.n, fp], [t.name, p]]), { '@type': 'LearningResource', isAccessibleForFree: false, hasPart: { '@type': 'WebPageElement', isAccessibleForFree: false, cssSelector: '.yopiq' }, name: t.name, about: F.n, inLanguage: 'uz', learningResourceType: 'Mavzu konspekti va test', provider: { '@type': 'Organization', name: 'DOYSE', url: U } }] },
         body: `<section class="ph"><div class="w"><p class="bc"><a href="/fanlar">Fanlar</a> / <a href="${fp}">${h(F.n)}</a></p><span class="k">${i + 1}-mavzu</span><h1>${h(t.name)}</h1>
 <div class="ctas"><a class="pill" href="/#/darslar/m/${fan}-${t.t}">Mashqni boshlash</a><a class="pill" style="background:transparent;border:1px solid currentColor;color:inherit" href="${APP}">Telegram ilovasi</a></div></div></section>
-<section class="sec" style="padding-top:0"><div class="w">${K.length ? `<h2 class="h2">Asosiy tushunchalar</h2><ul class="kc">${K.map(c => `<li><b>${h(c.f)}</b>${h(c.b)}</li>`).join('')}</ul>` : ''}
-${Q.length ? `<h2 class="h2" style="margin-top:32px">Namuna savollar</h2><div class="qz">${Q.map(q => sample(fan, q)).join('')}</div><p class="sub" style="margin-top:14px">Bu mavzuda ${t.mc.length} ta savol bor — qolgani ilovada, har javobdan keyin izoh bilan.</p>` : ''}
+<section class="sec" style="padding-top:0"><div class="w">${K.length ? `<h2 class="h2">Asosiy tushunchalar</h2><ul class="kc">${K.slice(0, 3).map(c => `<li><b>${h(c.f)}</b>${h(c.b)}</li>`).join('')}</ul>` : ''}
+${Q.length ? `<h2 class="h2" style="margin-top:32px">Namuna savollar</h2><div class="qz">${Q.slice(0, 2).map(q => sample(fan, q)).join('')}</div>` : ''}
+${K.length > 3 || Q.length > 2 ? `<div class="yopiq">${K.length > 3 ? `<ul class="kc">${K.slice(3).map(c => `<li><b>${h(c.f)}</b>${h(c.b)}</li>`).join('')}</ul>` : ''}${Q.length > 2 ? `<h2 class="h2" style="margin-top:32px">Barcha savollar (${Q.length})</h2><div class="qz">${Q.slice(2).map(q => sample(fan, q)).join('')}</div>` : ''}</div>
+<div class="devor"><b>Davomi ro‘yxatdan o‘tganlar uchun</b><p>Yana ${Math.max(0, K.length - 3)} ta tushuncha va ${Math.max(0, Q.length - 2)} ta savol javoblari bilan. Kirish — Telegram orqali, bepul.</p><a class="pill" href="/#/darslar/m/${fan}-${t.t}">Ro‘yxatdan o‘tib davom etish</a></div>` : ''}
 <nav class="nx">${pv ? `<a href="${fp}/${pv.t}">← ${h(cut(pv.name, 50))}</a>` : '<span></span>'}${nx ? `<a href="${fp}/${nx.t}">${h(cut(nx.name, 50))} →</a>` : ''}</nav></div></section>` }));
       urls.push(p);
     });

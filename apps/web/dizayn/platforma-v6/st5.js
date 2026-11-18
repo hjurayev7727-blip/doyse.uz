@@ -64,11 +64,6 @@ function premium5(){const P=apx5('premium');if(!P)return '<p class="nt3">Yuklanm
   `<div class="pm5"><input id="appc" class="in5" placeholder="Promokod" maxlength="64" autocomplete="off"><button class="bn3 bg3" data-appromo>Qo‘llash</button></div><p class="nt3">To‘lov Payme orqali shu yerda; <a href="${MINI_PREM}">Telegram ilovasida</a> ham to‘lash mumkin. 1 ta Premium obuna A+ va barcha fanlarni ochadi.</p>`}
 
 /* Bugun: bitta katta keyingi qadam; qolgan reja ostida */
-function bugun5(){if(guest||AP?.err)return _ap5(['aplus']);if(!AP)return '<p class="nt3">Yuklanmoqda…</p>';
- const nx=(AP.plan?.steps||[]).find(s=>!s.done)||null,open=(AP.mocks||[]).find(m=>!m.finished_at&&new Date(m.deadline_at)>new Date());
- const cta=open?`<a class="bn3 bp3" href="#/aplus/a/${open.id}">Davom etish</a>`:nx?`<button class="bn3 bp3" ${nx.key==='variant'?`data-apvar="${nx.variant}"`:`data-apgo="${PA5[nx.key]}"`}>Boshlash</button>`:'<button class="bn3 bp3" data-apgo="smart.start">Yana mashq</button>';
- return `<div class="bg5"><span class="tg5">${open?'Tugallanmagan sinov':nx?'Keyingi qadam':'Bugun'}</span><h2>${open?'Sinovni yakunlang':nx?esc(nx.title):'Bugungi reja bajarildi'}</h2><p>${open?'Vaqt hisoblanmoqda.':nx?esc(nx.detail):'Ertaga yangi reja. Xohlasangiz davom eting.'}</p>${cta}</div>`+
-  bosh5(open?null:nx)+(AP.premium?'':`<p class="nt3">Bepul tarif: 1-variant, kuniga 1 Blits va kunlik test. <a href="#/aplus/premium">Premium</a></p>`)}
 /* Mashq: imtihon, mavzular, musobaqa — bitta sahifada */
 function imt5(){if(!AP)return '<p class="nt3">Yuklanmoqda…</p>';if(AP.err)return '';
  return `<h3 class="sl3">Imtihon</h3><div class="ct3"><button class="bn3 bg3" data-apgo="daily.start">Kunlik test</button><button class="bn3 bg3" data-apgo="blitz.start">Blits · 10 savol</button><button class="bn3 bg3" data-apgo="mock.random">Tasodifiy sinov</button></div>`+
@@ -83,7 +78,7 @@ V.aplus=a=>{const k=a?.[1];if(!k)return V.abituriyent();   // 14.11 (24-poll 6):
  if(SUB5[k]){if(!guest&&!AP)apWait5();return wrap5(`#/aplus/${PAR5[k]||k}`,guest?needIn9:SUB5[k]())}
  if(k==='dars')return wrap5('#/aplus/dars',_ap5(a));
  return _ap5(a)};
-V.abituriyent=()=>{if(!guest&&!AP)apWait5();return wrap5('#/abituriyent',bugun5())};
+
 
 document.addEventListener('click',e=>{const t=e.target.closest('[data-apmq],[data-apct],[data-aprp]');if(!t||t.disabled)return;const d=t.dataset;
  if(d.aprp){RP5=d.aprp;route();return}
@@ -94,4 +89,4 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-apmq],[dat
 document.addEventListener('click',e=>{if(e.target.closest('[data-apgo]'))APX={}},true);
 
 /* 16-poll (12): LCP — mehmon hero'si fanlar ro'yxatini kutmasdan darhol chiziladi; ma'lumot kelgach boot() to'liq sahifani chizadi */
-const _home5=V.home;V.home=a=>{if(!guest||TP.length)return _home5(a);setTimeout(fx2,0);return `<div class="v2 v3">${promo3()}${hero3()}</div>`};
+

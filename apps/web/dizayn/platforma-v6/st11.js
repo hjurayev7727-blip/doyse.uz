@@ -53,8 +53,6 @@ const heroGo11=()=>{if(guest||!SES)return bt3('#/','Bepul boshlash','p',' data-l
 hero3=()=>`<section class="hr3 hb11"><video class="bv11" muted loop playsinline preload="none" poster="/sayt/hero11.webp?v=${IMH}" aria-hidden="true"${lite11()?'':` data-src="/sayt/hero11${innerWidth<700?'-m':''}.mp4?v=${IMH}"`}></video>`+
  `<div class="hx3"><h1 class="rv2 hd4"><em>${heroT11()}</em></h1><div class="ct3 rv2">${heroGo11()}</div></div></section>${nums11h()}`;
 // video sahifa to'liq yuklangach va brauzer bo'shaganda ulanadi — birinchi bo'yoq va poster kutmaydi
-function heroVid11(){const v=document.querySelector('.bv11[data-src]');if(!v)return;const go=()=>{if(!v.isConnected||!v.dataset.src)return;v.src=v.dataset.src;delete v.dataset.src;v.play().catch(()=>{})};
- const idle=()=>(window.requestIdleCallback||setTimeout)(go,{timeout:2500});document.readyState==='complete'?idle():addEventListener('load',idle,{once:true})}
 /* 16.11 audit (a11y): data-go/data-play bilan bosiladigan div/span — klaviatura va ekran o'quvchi uchun havola/tugma roli, Enter va Space.
    shortcut: div → a/button almashtirish 20+ shablonda yopilish tegini ham o'zgartirishni talab qiladi; shu qatlam rol va fokus beradi — 117 qatlam yig'ilganda shablonda a/button bo'lsin */
 function a11yGo11(root){for(const el of root.querySelectorAll('[data-go]:not(a,button),[data-play]:not(a,button)')){if(!el.hasAttribute('role'))el.setAttribute('role',el.dataset.go?'link':'button');if(!el.hasAttribute('tabindex'))el.tabIndex=0}}

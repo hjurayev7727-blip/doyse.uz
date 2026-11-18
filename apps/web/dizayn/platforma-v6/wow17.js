@@ -361,7 +361,7 @@ const W17HTML = () => `<style>${W17CSS()}</style>
  </div>
 </div></section>
 <section class="end" data-i="4"><div class="wrap">
- <div><h2>Bugungi doyse <em>ochiq</em></h2><div class="act"><a class="btn btn-y" href="#/" data-w17login>Telegram bilan kirish</a></div></div>
+ <div><h2>Bugungi doyse <em>ochiq</em></h2><div class="act">${guest ? '<a class="btn btn-y" href="#/" data-w17login>Telegram bilan kirish</a>' : '<a class="btn btn-y" href="#/talaba">Davom etish</a>'}</div></div>
  <div class="crew" aria-hidden="true"><i class="d d1"></i><i class="d d2"></i><i class="d d3"></i><i class="d d4"></i></div>
 </div></section>
 <footer class="foot"><div class="wrap">
@@ -405,9 +405,9 @@ function w17Mount() {
  $$('.scene,.hero,.end').forEach(s => so.observe(s)); O.push(so);
  const watch = (el, fn) => { const o = new IntersectionObserver(es => fn(es[0].isIntersecting), { threshold: .35 }); o.observe(el); O.push(o); };
 
- R.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.closest?.('figure[data-w17login]')) { e.preventDefault(); login(true); } });
+ R.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.closest?.('figure[data-w17login]')) { e.preventDefault(); if (guest) login(true); else location.hash = '#/kashf'; } });
  R.addEventListener('click', e => {
-  if (e.target.closest('[data-w17login]')) { e.preventDefault(); login(true); return; }
+  if (e.target.closest('[data-w17login]')) { e.preventDefault(); if (guest) login(true); else location.hash = e.target.closest('figure') ? '#/kashf' : '#/talaba'; return; }   // kirgan: o'yin → O'yinlar, «Davom etish» → Fanlar
   const s = e.target.closest('[data-sc]');   // rol yorlig'i — sahifa ichida sahnaga; JS'siz href rol sahifasiga olib boradi
   if (s) { e.preventDefault(); R.getElementById(s.dataset.sc)?.scrollIntoView({ behavior: RM ? 'auto' : 'smooth' }); }
  });
@@ -488,12 +488,12 @@ function w17Mount() {
  show(0);
 }
 
-/* Mehmon — yangi Bosh; kirgan foydalanuvchi — avvalgi Bosh (st12 + kirish.js) */
-const _home17 = V.home;
+/* 18.11 (10-poll, 2): Bosh hamma uchun bitta — mehmon Boshi. Kirgan foydalanuvchida faqat tugmalar o'zgaradi («Davom etish»).
+   Eski kirgan Boshlar (real.js, bosh2, st3, st5, st12, w18) bu yerdan chaqirilmaydi. */
 V.home = a => {
- document.documentElement.classList.toggle('w17on', !!guest);
- if (!guest) return _home17(a);
+ if (ME.ob?.nw) { ME.ob.nw = 0; setTimeout(() => { location.hash = '#/abituriyent'; }, 0); }   // kirish.js dan: A+ foydalanuvchisi birinchi kirishda — Abituriyent bo'limiga
+ document.documentElement.classList.add('w17on');
  setTimeout(w17Mount, 0);
- return '<div class="w17" id="w17"></div>';
+ return fioBar14() + '<div class="w17" id="w17"></div>';   // fioBar14: kirgan, ismi tasdiqlanmagan foydalanuvchiga ism qatori (kirish.js)
 };
 addEventListener('hashchange', () => { if (!/^#\/?$/.test(location.hash)) document.documentElement.classList.remove('w17on'); });

@@ -1,31 +1,12 @@
 /* ---------- v19 (351–362): bosh sahifa — jonli ish hero‘da, fanlar, o‘yinlar, jonli raqamlar va skroll hikoya.
    Ma'lumot: caseHtml/CQ (v10), TP, STATS (mavjud). ---------- */
-const FOLD='<path d="M2 8a6 6 0 0 1 6-6h14l6 6h22a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z"/>';
 function nextTopic(){return TP.filter(t=>OPENF.indexOf(t.fan)>=0).find(t=>!topicDone(t))||TP[0]}
-function hero19(){const fly=[[6,12,46,-10,0],[44,80,30,14,3],[90,18,38,-6,6],[72,66,24,20,2],[26,86,28,8,8]].map(([x,y,s,r,d])=>
-  `<svg width="${s}" height="${s}" viewBox="0 0 58 50" style="left:${x}%;top:${y}%;--r:${r}deg;animation-delay:-${d}s" fill="#fff">${FOLD}</svg>`).join('');
- const t=nextTopic(),go=!guest&&MEOK&&t?`<a class="pill hc19" href="#/darslar/m/${t.k}">Davom etish: ${esc(t.title)} →</a>`:'';
- return `<section class="h19"><div class="fly19" aria-hidden="true">${fly}</div><div class="hw19"><div class="ht19"><span class="k19">Huquqiy ta'lim platformasi</span>`+
-  `<h1>Huquqiy bilimni amaliy holatlar orqali mustahkamlang</h1><p class="ld19">${guest?'Har bir doyse — real huquqiy vaziyat, aniq savol va me’yoriy asos. Sinab ko‘ring:':'Bugungi holat tahlili tayyor.'}</p>${go||'<div class="rl19"><a class="pill" href="#/daraja">Men talabaman</a><a class="ghost" href="#/creator">Men ustozman</a></div>'}${caseHtml()}</div>`+
-  `<div class="st19" id="st19"><span class="bb19" id="bb19">Qani, qaysi javob? 🤔</span><span id="ms19">${XD('salom',420,null,1)}</span></div></div></section>`}
-function nums19(){const N=STATS.n||{},op=(STATS.fans||[]).filter(f=>f.st==='open').length,dz=TP.filter(t=>OPENF.indexOf(t.fan)>=0).length,A=[];
- if(N.talaba)A.push([N.talaba,'talaba o‘qimoqda']);if(N.javob)A.push([N.javob,'javob berilgan']);if(dz)A.push([dz,`ochiq doyse, ${op} fan`]);const mq=TP.filter(t=>OPENF.indexOf(t.fan)>=0).reduce((a,t)=>a+t.games.length,0);if(mq)A.push([mq,'mashq']);
- return A.length>1?`<section class="s19"><div class="nm19">${A.map(([v,l])=>`<div class="rv19"><b data-n19="${v}">0</b><span>${l}</span></div>`).join('')}</div></section>`:''}
-function fans19(){const F=STATS.fans||[],op=F.filter(f=>f.st==='open'),sn=F.filter(f=>f.st!=='open');
- return `<section class="s19"><h2 class="rv19">Fanlar</h2><p class="sb19 rv19">Fanni bosing — mavzular ochiladi.</p><div class="ac19">${op.map(f=>{const L=fanTopics(f.id),p=fanProg(f.id);
-  return `<details><summary><span class="ic19" style="background:${fanColor(f.id)}">${fanIcon(f.id,22)}</span><span>${esc(f.n)}<small>${L.length} ta doyse${p[0]?` · ${p[0]} yakunlangan`:''}</small></span></summary><ol class="dc19">${L.map(t=>`<li><a href="#/darslar/m/${t.k}">${esc(t.title)}</a></li>`).join('')}</ol><a class="ghost" href="#/doyse" data-df="${f.id}">Fan sahifasi →</a></details>`}).join('')}`+
-  (sn.length?`<details class="sn19"><summary><span class="ic19" style="background:#A6A198">${fanIcon('xoh',22)}</span><span>Yana ${sn.length} fan<em>Tez kunda</em><small>${sn.map(f=>esc(f.n)).join(', ')}</small></span></summary></details>`:'')+'</div></section>'}
 function games19(){const ty=Object.keys(BK18).filter(mixOn);if(!ty.length)return '';
  return `<section class="s19"><h2 class="rv19">Mashqlar</h2><p class="sb19 rv19">Turini tanlang, keyin mavzularni belgilang.</p><div class="gt19">${ty.map(t=>`<a class="rv19" href="#/kashf/${t}" style="--c:${T[t][1]}">${IMG[t]?`<img src="${IMG[t]}" alt="" loading="lazy">`:''}<b>${T[t][0]}</b><small>Mavzu tanlab boshlash</small></a>`).join('')}</div></section>`}
 // hero ostida: kod maydoni (darsJoin — v18) va uch bo‘lim kartasi
-function join19(){return `<section class="jn19"><b>Darsga qo‘shilish</b><span>Ustoz doskada ko‘rsatgan kod</span>${joinBox()}</section>`}
-function secs19(){return `<section class="s19"><div class="mr18">${[['#/dars','Dars','Seminar, fanlar va mashqlar'],['#/kurs','Kurs','Akademiya — amaliy kurslar'],['#/aplus','A+','Milliy sertifikat tayyorlovi']].map(([u,n,d])=>`<a class="glass8" href="${u}"><b>${n}</b><small>${d}</small></a>`).join('')}</div></section>`}
 /* jonli ish → Doysecha munosabati (v10 tinglovchisidan keyin ishlaydi, CQ.a allaqachon yozilgan) */
 document.addEventListener('click',e=>{if(!e.target.closest('[data-cq]')||!CQ||(CQ.a==null&&CQ.h==null))return;const hn=CQ.a==null,ok=CQ.a===CQ.it.c,m=document.getElementById('ms19'),b=document.getElementById('bb19');
  if(m)m.innerHTML=XD(hn?'oylayapti':ok?'togri':'hechqisi',420,null,1);if(b){b.textContent=hn?'Shoshilmang — ishoraga qarang 👀':ok?'Barakalla! To‘ppa-to‘g‘ri 🎉':'Hechqisi — asosini o‘qing 👇';b.style.animation='none';void b.offsetWidth;b.style.animation=''}},true);
-let IO19=null;
-function fx19(){const v=document.querySelector('.v19');if(!v)return;IO19?.disconnect();
- IO19=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){x.target.classList.add('in');IO19.unobserve(x.target)}},{threshold:.12});for(const e of v.querySelectorAll('.rv19'))IO19.observe(e)}
 /* ---------- 364–366: daraja testi → shaxsiy reja; kirgan talabaga mahorat ---------- */
 const planGet=()=>{try{return JSON.parse(sget('dy_plan')||'null')}catch{return null}};
 function mastery19(){if(guest||!MEOK)return '';const F=(STATS.fans||[]).filter(f=>f.st==='open');
@@ -110,10 +91,6 @@ addEventListener('keydown',e=>{if(!document.querySelector('.sl19')||/input|texta
 let SX=0;addEventListener('touchstart',e=>{if(e.target.closest('.sv19'))SX=e.touches[0].clientX},{passive:true});
 addEventListener('touchend',e=>{if(!e.target.closest('.sv19')||!SX)return;const dx=e.changedTouches[0].clientX-SX;if(Math.abs(dx)>40)slGo(dx<0?1:-1);SX=0},{passive:true});
 /* ---------- 385–386: skroll hikoya (papka ochilib, uch varaq chiqadi) va sanaluvchi raqamlar ---------- */
-function story19(){const S=[['Fabula','Ishning holatlari: kim, qachon, qanday harakat qildi.'],['Huquqiy masala','Aniq savol: qilmish qanday baholanadi?'],['Me’yoriy asos','Modda, sharh va to‘g‘ri javobning asoslanishi.']];
- return `<section class="sy19" id="sy19"><div class="sk19"><div><h2>Har bir doyse — uch qatlamli tahlil</h2><div class="sq19">${S.map(([b,p],i)=>`<div data-i="${i}"><em>${i+1}</em><b>${b}</b><span>${p}</span></div>`).join('')}</div></div>`+
-  `<div class="fd19" id="fd19"><span class="fb19"></span><div class="pp19 q3"><small>3 · Me’yoriy asos</small><b>JK 169-moddasi — o‘g‘irlik</b>Boshqa shaxsning mulkini yashirin talon-taroj qilish.</div>`+
-  `<div class="pp19 q2"><small>2 · Huquqiy masala</small><b>Qilmish qanday baholanadi?</b>O‘g‘irlikmi yoki talonchilikmi?</div><div class="pp19 q1"><small>1 · Fabula</small><b>Do‘kondagi voqea</b>Fuqaro A. sotuvchi ko‘rmagan paytda telefonni cho‘ntagiga solib chiqib ketdi.</div><span class="ff19"></span></div></div></section>`}
 function story19Tick(){const st=document.getElementById('sy19');if(!st)return;const r=st.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/Math.max(1,r.height-innerHeight))),f=document.getElementById('fd19');
  f.style.setProperty('--o',Math.min(1,p*4));f.querySelectorAll('.pp19').forEach((x,i)=>{const j=x.classList.contains("q1")?0:x.classList.contains("q2")?1:2;x.style.setProperty('--k',Math.min(1,Math.max(0,(p-.12-j*.26)/.22)))});
  const a=Math.min(2,Math.floor(Math.max(0,p-.08)/.3));for(const d of st.querySelectorAll('.sq19 div'))d.classList.toggle('on',+d.dataset.i===a)}
@@ -132,7 +109,7 @@ function hub19(){if(HUB===undefined){HUB=null;api({a:'web.hub',token:SES}).then(
 document.addEventListener('click',e=>{const b=e.target.closest('[data-cid]');if(!b)return;try{navigator.clipboard.writeText(b.dataset.cid).then(()=>{const s=b.querySelector('small');s.textContent='nusxalandi ✓';setTimeout(()=>{s.textContent='nusxalash'},1500)})}catch{}});
 document.addEventListener('click',e=>{if(e.target.closest('[data-logout]'))HUB=undefined},true);
 // huquqiy hujjatlar havolasi — Mini App'da footer yo'q, Profil oxiri yagona doimiy joy
-const _pfL=V.profil;V.profil=a=>`${_pfL(a)}<p class="sub2" style="margin:28px 0 8px;text-align:center;font-size:13px"><a href="/maxfiylik">Maxfiylik siyosati</a> · <a href="/shartlar">Foydalanish shartlari</a></p>`;
+
 /* ---------- 10.11: akkaunt menyusi (Linear/Vercel andozasi) — avatar: Profil · Admin · Tema · Chiqish; tepadagi menyuda «Profil» yo'q ---------- */
 const accMenu19=()=>`<div class="acc19m" role="menu"><div class="acc19h"><b>${esc(ME.name||'Foydalanuvchi')}</b><small>${ME.staff?(WHO?.admin?'Admin':'O‘qituvchi'):'Talaba'}</small></div>`+
  `<a role="menuitem" href="#/profil">Profil</a>${WHO?.admin?'<a role="menuitem" href="#/admin">Admin panel</a>':''}`+

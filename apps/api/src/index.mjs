@@ -189,11 +189,13 @@ const app = {
     if (req.method === 'GET' && u.pathname.startsWith('/api/tq/')) return tqGet(req, env, u.pathname.slice(8));
     if (req.method === 'GET' && u.pathname.startsWith('/api/ugm/')) return (await ugImg(S, u.pathname.slice(9))) || new Response('nf', { status: 404 });   // o'yin rasmi
     for (const [act, fn, age] of [['jonli', jonli, 60], ['video', videos, 60], ['hamjamiyat', hamjamiyat, 60], ['akst', akStats, 300]]) if (req.method === 'GET' && u.searchParams.get('action') === act) {   // 3-bosqich: lenta/hisoblagichlar, mavzu videolari — edge keshi
-      const key = new Request(u.origin + '/api?action=' + act), hit = await caches.default.match(key);
+      // 18.11: lokal sinov (darvoza: DEV_ROLES=1, localhost) — kesh yo'q: vizual test keshlagan bo'sh TOP keyingi e2e ni yiqitardi. Prod'da o'zgarish yo'q
+      const lokal = env.DEV_ROLES === '1' && /^http:\/\/(localhost|127\.0\.0\.1)(:|$)/.test(env.APP_URL || '');
+      const key = new Request(u.origin + '/api?action=' + act), hit = lokal ? null : await caches.default.match(key);
       if (hit) return hit;
       let body; try { body = await fn(S); } catch (e) { console.error(e?.stack || e); return reply(req, { err: 'srv' }); }
       const r = new Response(JSON.stringify(body), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=' + age, 'X-Content-Type-Options': 'nosniff' } });
-      ctx.waitUntil(caches.default.put(key, r.clone()));
+      if (!lokal) ctx.waitUntil(caches.default.put(key, r.clone()));
       return r;
     }
     if ((req.method === 'GET' || req.method === 'HEAD') && u.searchParams.get('action') === 'vid') return vidServe(req, env, u);   // to'liq video (R2), imzoli havola

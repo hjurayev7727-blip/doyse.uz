@@ -111,7 +111,7 @@ def strip_rr(t):   # namunadagi boshlang'ich rerender() — prodda real.js boot(
 v4 = (Z / 'platforma-v4/v4.js').read_text()   # v4.js = v3 app.js + v4 qo'shimchalari (v3 ni alohida qo'shmaslik)
 assert v4.count('\nrerender();\n') == 1
 v4 = v4.replace('\nrerender();\n', '\n', 1)
-js = [v4, strip_rr((Z / 'platforma-v5/v5.js').read_text()), strip_rr((H / 'v6.js').read_text()), (H / 'real.js').read_text(), (H / 'aplus.js').read_text(), (H / 'ustoz.js').read_text(), (H / 'jonli.js').read_text(), (H / 'shoh.js').read_text(), (H / 'admin.js').read_text(), (H / 'seminar.js').read_text(), (H / 'admin2.js').read_text(), (H / 'aplusdars.js').read_text(), (H / 'ui.js').read_text(), (H / 'doysecha.js').read_text(), (H / 'bosh.js').read_text(), (H / 'v8.js').read_text(), (H / 'v9.js').read_text(), (H / 'v17.js').read_text(), (H / 'v10.js').read_text(), (H / 'v18.js').read_text(), (H / 'v19.js').read_text(), (H / 'oyin12.js').read_text(), (H / 'akademiya.js').read_text(), (H / 'bosh2.js').read_text(), (H / 'st3.js').read_text(), (H / 'kz3data.js').read_text(), (H / 'st3v.js').read_text(), (H / 'st3p.js').read_text(), (H / 'st3o.js').read_text(), (H / 'st3m.js').read_text(), (H / 'st3a.js').read_text(), (H / 'st3e.js').read_text(), (H / 'st4.js').read_text(), (H / 'st5.js').read_text(), (H / 'st6.js').read_text(), (H / 'st7.js').read_text(), (H / 'st8.js').read_text(), (H / 'st9.js').read_text()] + [p.read_text() for p in (H / f'mn{i}.js' for i in range(1, 5)) if p.exists()] + [(H / 'st10.js').read_text(), (H / 'st11.js').read_text(), (H / 'ak2cov.js').read_text(), (H / 'ak2.js').read_text(), (H / 'oyin4art.js').read_text(), (H / 'oyin3core.js').read_text()] + [p.read_text() for p in sorted(H.glob('oyin4g_*.js'))] + [(H / 'zanjir.js').read_text(), (H / 'oyin3.js').read_text(), (H / 'st12.js').read_text(), (H / 'studiya.js').read_text(), (H / 'tlf.js').read_text(), (H / 'taqdim.js').read_text(), (H / 'abit.js').read_text(), (H / 'talaba.js').read_text(), (H / 'google.js').read_text(), (H / 'kirish.js').read_text(), (H / 'ustozk.js').read_text(), (H / 'qoida.js').read_text(), (H / 'yengil.js').read_text(), (H / 'r17.js').read_text(), (H / 'wow17.js').read_text(), (H / 'w18.js').read_text(), (R.parents[1] / 'packages/ui/glass.js').read_text()]   # 14.11: kirish qoidasi (mehmon/bepul/Premium/VIP) — oxirgi qatlam   # 14.11: Talaba «Dosye stoli»   # 14.11: Ustoz studiyasi — oxirgi qatlam   # 11.11: Mini App funksiyalari (mn1–mn4); st10 — Maket v2
+js = [v4, strip_rr((Z / 'platforma-v5/v5.js').read_text()), strip_rr((H / 'v6.js').read_text()), (H / 'real.js').read_text(), (H / 'aplus.js').read_text(), (H / 'ustoz.js').read_text(), (H / 'jonli.js').read_text(), (H / 'shoh.js').read_text(), (H / 'ai.js').read_text(), (H / 'seminar.js').read_text(), (H / 'aplusdars.js').read_text(), (H / 'ui.js').read_text(), (H / 'doysecha.js').read_text(), (H / 'bosh.js').read_text(), (H / 'v8.js').read_text(), (H / 'v9.js').read_text(), (H / 'v17.js').read_text(), (H / 'v10.js').read_text(), (H / 'v18.js').read_text(), (H / 'v19.js').read_text(), (H / 'oyin12.js').read_text(), (H / 'akademiya.js').read_text(), (H / 'bosh2.js').read_text(), (H / 'st3.js').read_text(), (H / 'kz3data.js').read_text(), (H / 'st3v.js').read_text(), (H / 'st3p.js').read_text(), (H / 'st3o.js').read_text(), (H / 'st3m.js').read_text(), (H / 'st3a.js').read_text(), (H / 'st3e.js').read_text(), (H / 'st4.js').read_text(), (H / 'st5.js').read_text(), (H / 'st6.js').read_text(), (H / 'st7.js').read_text(), (H / 'st8.js').read_text(), (H / 'st9.js').read_text()] + [p.read_text() for p in (H / f'mn{i}.js' for i in range(1, 5)) if p.exists()] + [(H / 'st10.js').read_text(), (H / 'st11.js').read_text(), (H / 'ak2cov.js').read_text(), (H / 'ak2.js').read_text(), (H / 'oyin4art.js').read_text(), (H / 'oyin3core.js').read_text()] + [p.read_text() for p in sorted(H.glob('oyin4g_*.js'))] + [(H / 'zanjir.js').read_text(), (H / 'oyin3.js').read_text(), (H / 'st12.js').read_text(), (H / 'studiya.js').read_text(), (H / 'tlf.js').read_text(), (H / 'taqdim.js').read_text(), (H / 'abit.js').read_text(), (H / 'talaba.js').read_text(), (H / 'google.js').read_text(), (H / 'kirish.js').read_text(), (H / 'ustozk.js').read_text(), (H / 'qoida.js').read_text(), (H / 'yengil.js').read_text(), (H / 'r17.js').read_text(), (H / 'wow17.js').read_text(), (H / 'w18.js').read_text(), (R.parents[1] / 'packages/ui/glass.js').read_text()]   # 14.11: kirish qoidasi (mehmon/bepul/Premium/VIP) — oxirgi qatlam   # 14.11: Talaba «Dosye stoli»   # 14.11: Ustoz studiyasi — oxirgi qatlam   # 11.11: Mini App funksiyalari (mn1–mn4); st10 — Maket v2
 oy = (S / 'oyin.js').read_text() if (S / 'oyin.js').exists() else (H / 'oyin-src.js').read_text()
 player = oy[oy.index('var mute=false;'):oy.rindex('})();')]
 player = player.replace("KC=['#E9B44C','#2BD4B4','#A78BFA','#F2786B']", "KC=['#F2786B','#2E7CF6','#E9B44C','#14A38B']").replace("KL=['A','B','C','D']", "KL=['▲','◆','●','■']")
@@ -132,22 +132,33 @@ IMG = {n: '/oyin/' + n + '.webp' for n in TY}
 COV = {p.stem: '/oyin/m/' + p.name for p in sorted((S / 'oyin/m').glob('*.webp'))}
 IMH = hashlib.md5(b''.join(hashlib.md5(p.read_bytes()).digest() for p in sorted((S / 'sayt').rglob('*')) if p.is_file() and p.suffix in ('.jpg', '.webp', '.mp4', '.png', '.svg'))).hexdigest()[:8]   # sayt rasmlari/videolari tarkibi
 pre = 'var SNAP={list:[],games:{}},OPENF=[],STATS={n:{}},IMG=%s,COV=%s,IMH=%s;\n' % (json.dumps(IMG), json.dumps(COV), json.dumps(IMH))
-jsall = '\n'.join(js) + '\n' + player
-for k, v in QORA.items():
-    jsall = re.sub(re.escape(k), v, jsall, flags=re.I)
-jsall = shrift(jsall)
-# 09.11 (qaror 204, 209): foydalanuvchiga ko'rinadigan «o'yin» → «mashq», «o'yinchi» → «ishtirokchi». Faqat ‘ (U+2018) bilan yozilgan matnlar — kod nomlariga tegmaydi.
-# shortcut: build bosqichidagi almashtirish; manba fayllar o'zgarmaydi — server/bot matnlari alohida yangilanadi.
-ATAMA = [('o‘yinchilar','ishtirokchilar'),('o‘yinchi','ishtirokchi'),('o‘yiningizni','mashqingizni'),('o‘yiningiz','mashqingiz'),('o‘yinlarim','mashqlarim'),
- ('o‘yinlari','mashqlari'),('o‘yinlarni','mashqlarni'),('o‘yinlar','mashqlar'),('o‘yinini','mashqini'),('o‘yinning','mashqning'),('o‘yinni','mashqni'),('o‘yinda','mashqda'),
- ('o‘yinga','mashqqa'),('o‘yindan','mashqdan'),('o‘yini','mashqi'),('o‘yin','mashq')]
-for a3, b3 in ATAMA:
-    jsall = re.sub(r'(?<![A-Za-z‘’])' + a3, b3, jsall)
-    jsall = re.sub(r'(?<![A-Za-z‘’])' + 'O' + a3[1:], b3[0].upper() + b3[1:], jsall)
-# 10.11 (382-qaror, 24-poll 13): «Konspekt» → «Notes». Faqat ko'rinadigan matn: oldida # / . _ yoki harf bo'lsa (yo'l, xossa, nom) tegilmaydi.
-for a3, b3 in [('Konspektlar','Notes'),('Konspekti','Notes'),('Konspekt','Notes'),('konspektlar','Notes'),('konspekti','Notes'),('konspekt','Notes')]:
-    jsall = re.sub(r'(?<![#/._A-Za-z\-])' + a3 + r'(?![A-Za-z_/\-]|:\S)', b3, jsall)   # «:\S» — obyekt kaliti (konspekt:'tal') buzilmasin
-OUT = {'js': "/* doyse.uz platforma (yig'ilgan: dizayn/platforma-v6/build_site.py) */\n(function(){'use strict';\n" + pre + jsall + '\n})();\n', 'css': "/* doyse.uz platforma (yig'ilgan: dizayn/platforma-v6/build_site.py) */\n" + css}
+# 18.11 (8-poll, 2): mehmonga faqat Bosh — mehmon bundle'i shu tartibda, lekin bo'lim fayllarisiz (kirgach sahifa to'liq bundle bilan qayta yuklanadi)
+MEHMON_YOQ = ['jonli.js', 'shoh.js', 'seminar.js', 'aplusdars.js', 'oyin12.js', 'akademiya.js', 'kz3data.js', 'st3v.js', 'st3m.js', 'st3e.js',
+  'ak2cov.js', 'ak2.js', 'oyin4art.js', 'oyin3core.js', 'zanjir.js', 'oyin3.js', 'studiya.js', 'tlf.js', 'taqdim.js', 'abit.js', 'talaba.js'] + [p.name for p in H.glob('oyin4g_*.js')]
+_yoq = {(H / n).read_text() for n in MEHMON_YOQ}   # ustoz.js qoladi: WHO, whoLoad, HAM — qobiq/menyu chizishda chaqiriladi (18.11 mehmon Boshi skeletda qotgan); ustozk.js qoladi: telefondagi pastki menyu (Bosh·Sertifikat·Fanlar·Kurslar·Studiya)
+js_mehmon = [x for x in js if x not in _yoq]
+assert len(js) - len(js_mehmon) == len(MEHMON_YOQ), 'MEHMON_YOQ: fayl topilmadi yoki takror'
+def tayyorla(jsall):
+ global ATAMA   # index.html ham shu ro'yxat bilan
+ for k, v in QORA.items():
+     jsall = re.sub(re.escape(k), v, jsall, flags=re.I)
+ jsall = shrift(jsall)
+ # 09.11 (qaror 204, 209): foydalanuvchiga ko'rinadigan «o'yin» → «mashq», «o'yinchi» → «ishtirokchi». Faqat ‘ (U+2018) bilan yozilgan matnlar — kod nomlariga tegmaydi.
+ # shortcut: build bosqichidagi almashtirish; manba fayllar o'zgarmaydi — server/bot matnlari alohida yangilanadi.
+ ATAMA = [('o‘yinchilar','ishtirokchilar'),('o‘yinchi','ishtirokchi'),('o‘yiningizni','mashqingizni'),('o‘yiningiz','mashqingiz'),('o‘yinlarim','mashqlarim'),
+  ('o‘yinlari','mashqlari'),('o‘yinlarni','mashqlarni'),('o‘yinlar','mashqlar'),('o‘yinini','mashqini'),('o‘yinning','mashqning'),('o‘yinni','mashqni'),('o‘yinda','mashqda'),
+  ('o‘yinga','mashqqa'),('o‘yindan','mashqdan'),('o‘yini','mashqi'),('o‘yin','mashq')]
+ for a3, b3 in ATAMA:
+     jsall = re.sub(r'(?<![A-Za-z‘’])' + a3, b3, jsall)
+     jsall = re.sub(r'(?<![A-Za-z‘’])' + 'O' + a3[1:], b3[0].upper() + b3[1:], jsall)
+ # 10.11 (382-qaror, 24-poll 13): «Konspekt» → «Notes». Faqat ko'rinadigan matn: oldida # / . _ yoki harf bo'lsa (yo'l, xossa, nom) tegilmaydi.
+ for a3, b3 in [('Konspektlar','Notes'),('Konspekti','Notes'),('Konspekt','Notes'),('konspektlar','Notes'),('konspekti','Notes'),('konspekt','Notes')]:
+     jsall = re.sub(r'(?<![#/._A-Za-z\-])' + a3 + r'(?![A-Za-z_/\-]|:\S)', b3, jsall)   # «:\S» — obyekt kaliti (konspekt:'tal') buzilmasin
+ return jsall
+# mehmon bundle'ida ham player bor: ustoz.js uning result/G/again ni yuklanishda o'raydi
+_bosh = "/* doyse.uz platforma (yig'ilgan: dizayn/platforma-v6/build_site.py) */\n(function(){'use strict';\n"
+OUT = {'js': _bosh + pre + 'var MEHMON=0;\n' + tayyorla('\n'.join(js) + '\n' + player) + '\n})();\n',
+       'mjs': _bosh + pre + 'var MEHMON=1;\n' + tayyorla('\n'.join(js_mehmon) + '\n' + player) + '\n})();\n', 'css': "/* doyse.uz platforma (yig'ilgan: dizayn/platforma-v6/build_site.py) */\n" + css}
 src = (H / 'shell-src.html').read_text()
 sprite = src[src.index('<svg width="0" height="0"'):src.index('</svg>\n', src.index('<svg width="0" height="0"')) + 7]
 pl = src[src.index("<!-- o'yin -->"):src.index('<canvas id="cf">')] + '<canvas id="cf"></canvas>\n<div class="toast" id="toast" role="status"></div>\n'
@@ -187,7 +198,7 @@ html = '''<!doctype html>
 <div class="ov" id="login"></div>
 %(pl)s
 <script src="/lib/qrcode.min.js?v=10" defer></script>
-<script src="/%(js)s" defer></script>
+<script src="/%(yk)s" defer></script>
 <script src="/himoya.js?v=3" defer></script>
 <style>@media(max-width:900px){.mtb{display:grid!important}}</style>
 </body>
@@ -203,24 +214,29 @@ tk_l = tk_d = re.search(r':root,html\[data-theme\]\{(.*?)\}', TK, re.S).group(1)
 import subprocess
 ESB = next(p for p in (R / 'node_modules/.bin/esbuild', R.parents[1] / 'node_modules/.bin/esbuild') if p.exists())   # monorepo: paketlar ildizda
 MAPD = R / '.map'; MAPD.mkdir(exist_ok=True)   # 16.11: sourcemap deploydan tashqarida (admin/ustoz kodi ochiq turmasin) — proddagi xato qatorini lokal o'qish uchun
-for old in [*S.glob('platforma.*'), *MAPD.glob('platforma.*')]:
+for old in [*S.glob('platforma.*'), *S.glob('mehmon.*'), *S.glob('yukla.*'), *MAPD.glob('platforma.*'), *MAPD.glob('mehmon.*')]:
     old.unlink()   # eski hashli nusxalar va eski nomsiz platforma.js/css/.map
 NAMES = {}
-for ext, src_ in OUT.items():
-    tmp = MAPD / ('platforma.tmp.' + ext)
+for key, src_ in OUT.items():
+    ext = 'css' if key == 'css' else 'js'; nom = 'mehmon' if key == 'mjs' else 'platforma'
+    tmp = MAPD / (nom + '.tmp.' + ext)
     tmp.write_text(src_)
     subprocess.run([str(ESB), str(tmp), '--minify', '--log-level=warning', '--allow-overwrite', '--outfile=' + str(tmp)] + (['--sourcemap=external'] if ext == 'js' else []), check=True)
     body = tmp.read_text()
     if ext == 'css':
         body = css_post(body)
     h = hashlib.md5(body.encode()).hexdigest()[:10]
-    NAMES[ext] = 'platforma.%s.%s' % (h, ext)
-    (S / NAMES[ext]).write_text(body)
+    NAMES[key] = '%s.%s.%s' % (nom, h, ext)
+    (S / NAMES[key]).write_text(body)
     tmp.unlink()
     if ext == 'js':
-        (MAPD / 'platforma.tmp.js.map').rename(MAPD / (NAMES[ext] + '.map'))
+        (MAPD / (nom + '.tmp.js.map')).rename(MAPD / (NAMES[key] + '.map'))
+# yuklovchi: sessiya (yoki Telegram tg_init) bo'lsa — to'liq bundle, aks holda mehmon bundle'i. CSP inline skriptni taqiqlaydi — alohida fayl
+yk = "(function(){var t=null;try{t=localStorage.getItem('dy_web')||sessionStorage.getItem('tg_init')}catch(e){}var s=document.createElement('script');s.src='/'+(t?'%s':'%s');document.head.appendChild(s)})();\n" % (NAMES['js'], NAMES['mjs'])
+NAMES['yk'] = 'yukla.%s.js' % hashlib.md5(yk.encode()).hexdigest()[:10]
+(S / NAMES['yk']).write_text(yk)
 TITLE = 'Doyse.uz — yuristlar uchun ta’lim platformasi'   # egasi qarori 16.11; st11.js heroT11 bilan bir xil
-html = html % {'title': TITLE, 'css': NAMES['css'], 'js': NAMES['js'], 'imh': IMH, 'sprite': sprite, 'nav': nav, 'pl': pl}
+html = html % {'title': TITLE, 'css': NAMES['css'], 'yk': NAMES['yk'], 'imh': IMH, 'sprite': sprite, 'nav': nav, 'pl': pl}
 for a3, b3 in ATAMA:
     html = re.sub(r'(?<![A-Za-z‘’])' + a3, b3, html)
     html = re.sub(r'(?<![A-Za-z‘’])' + 'O' + a3[1:], b3[0].upper() + b3[1:], html)
