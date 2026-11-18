@@ -14,11 +14,11 @@ const fmt2=n=>Number(n||0).toLocaleString('ru-RU').replace(/,/g,' ');
 
 function fans2(){const F=STATS.fans||[];if(!F.length)return '';
  return `<section class="sc2"><div class="sh2 rv2"><div><h2>Fanlar</h2><p>Har fanning o‘z savollar banki va mavzulari bor.</p></div><a href="#/doyse">Hammasi ${ic2(I2.go,15)}</a></div><div class="fg2">${F.map(f=>{const on=f.st==='open',L=fanTopics(f.id),pc=fanPct(f.id),p=[pc];
-  return `<a class="fc2 gl2 tl2 rv2${on?'':' soon'}" ${on?`href="#/doyse" data-df="${f.id}"`:'aria-disabled="true" tabindex="-1"'} style="--c:${fanColor(f.id)}"><span class="fi2">${fanIcon(f.id,24)}</span><b>${esc(f.n)}</b><small>${on?`${L.length} ta doyse${p[0]?` · ${pc}%`:''}`:'Tayyorlanmoqda'}</small>${on&&p[0]?`<i class="pb2"><i style="width:${pc}%"></i></i>`:''}</a>`}).join('')}</div></section>`}
+  return `<a class="fc2 gl2 tl2 rv2${on?'':' soon'}" ${on?`href="#/fanlar/${f.id}" data-df="${f.id}"`:'aria-disabled="true" tabindex="-1"'} style="--c:${fanColor(f.id)}"><span class="fi2">${fanIcon(f.id,24)}</span><b>${esc(f.n)}</b><small>${on?`${L.length} ta doyse${p[0]?` · ${pc}%`:''}`:'Tayyorlanmoqda'}</small>${on&&p[0]?`<i class="pb2"><i style="width:${pc}%"></i></i>`:''}</a>`}).join('')}</div></section>`}
 
 function dash2(){const t=nextTopic(),nm=esc(ME.name||'');
  return `<section class="db2"><div class="dg2 rv2"><div><span class="k2">Bosh sahifa</span><h1>Salom${nm?`, ${nm}`:''}</h1></div>${MEOK?`<div class="dc2"><span class="gl2">Seriya: ${ME.streak||0} kun</span><span class="gl2">${fmt2(ME.xp)} XP</span></div>`:''}</div>`+
-  `<div class="dq2"><a class="dk2 big gl2 tl2 rv2" href="${t?`#/darslar/m/${t.k}`:'#/doyse'}"><small>${ic2(I2.go,15)}Davom etish</small><b>${t?esc(t.title):'Fanlar'}</b><span class="b2 p">Davom etish ${ic2(I2.go,16)}</span></a>`+
+  `<div class="dq2"><a class="dk2 big gl2 tl2 rv2" href="${t?`#/fanlar/${t.fan}/${t.k}`:'#/doyse'}"><small>${ic2(I2.go,15)}Davom etish</small><b>${t?esc(t.title):'Fanlar'}</b><span class="b2 p">Davom etish ${ic2(I2.go,16)}</span></a>`+
   `<div class="dk2 gl2 rv2"><small>${ic2(I2.sem,15)}Seminar</small><b>Darsga qo‘shilish</b>${joinBox()}</div>`+
   `<a class="dk2 gl2 tl2 rv2" href="#/doyse"><small>${ic2(I2.fan,15)}Fanlar</small><b>${OPENF.length} ta ochiq fan</b></a>`+
   `<a class="dk2 gl2 tl2 rv2" href="#/kashf"><small>${ic2(I2.mq,15)}Mashqlar</small><b>Turini tanlang</b></a></div></section>`}

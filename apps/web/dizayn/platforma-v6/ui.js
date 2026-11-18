@@ -37,7 +37,7 @@ if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){api({a:'dev.roles'}).th
  rb.onclick=function(e){if(e.target.closest('[data-uitog]')){rb.classList.toggle('open');return}var b=e.target.closest('[data-uirole]');if(!b)return;sset('dy_web',b.dataset.uirole||null);try{localStorage.removeItem('dy_adm')}catch(z){}location.reload()}});
  /* lokal tugmalar audit (162): ?audit=1 — har ko'rinadigan tugmani bosib, hech narsa o'zgartirmaganlarini ro'yxatlaydi */
  if(/[?&]audit=1/.test(location.search))setTimeout(function(){uiAudit()},3500)}
-function uiAudit(){var R=['#/','#/kashf','#/darslar','#/aplus','#/seminar','#/reyting','#/profil','#/yarat','#/creator','#/sinf','#/admin'],w=function(ms){return new Promise(function(r){setTimeout(r,ms)})},sel='#vw button:not([disabled]):not([data-logout]), #vw [data-go], #vw [role=tab], #vw a[href^="#"]';
+function uiAudit(){var R=['#/','#/kashf','#/fanlar','#/aplus','#/seminar','#/reyting','#/profil','#/yarat','#/creator','#/sinf','#/admin'],w=function(ms){return new Promise(function(r){setTimeout(r,ms)})},sel='#vw button:not([disabled]):not([data-logout]), #vw [data-go], #vw [role=tab], #vw a[href^="#"]';
  var ss=function(k,v){try{if(v===undefined)return JSON.parse(sessionStorage.getItem(k));sessionStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
  var st=ss('aud')||{ri:0,i:0,out:[]};if(st.pend){st.out.push(st.pend+' (sahifani qayta yukladi)');st.pend=null;st.i++}
  var cnt=0,of=window.fetch;window.fetch=function(){cnt++;return of.apply(this,arguments)};

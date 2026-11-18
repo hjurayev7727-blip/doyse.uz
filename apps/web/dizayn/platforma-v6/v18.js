@@ -44,7 +44,7 @@ const MORE18=`<div class="mr18"><a class="glass8" href="#/seminar"><b>Jonli semi
 function joinSec(){return `<section class="cd gl"><h2>Darsga qo‘shilish</h2><p class="sub2">Ustoz doskada ko‘rsatgan kodni kiriting — seminar yoki jonli o‘yin, o‘zi aniqlanadi. Doskadagi QR kodni telefon kamerasi bilan skanerlash ham mumkin.</p>${joinBox()}`+
   (DCODE?`<div class="acts2 dj18"><a class="pill" href="/r/${DCODE}">Saytda davom etish</a><a class="ghost" href="${semJoinUrl(DCODE)}">Telegramda ochish</a></div><p class="sub2">Saytda — Telegramsiz, faqat ism bilan. Telegramda — profilingiz va jamoangiz bilan.</p>`:'')+'</section>'}
 function planSec(){const P=planGet(),L=(P?.k||[]).map(k=>TPK[k]).filter(Boolean);
- return L.length?`<div class="hd9"><h2>Sizning rejangiz</h2></div><ol class="pl19">${L.map(t=>`<li><a href="#/darslar/m/${t.k}"><b>${esc(t.title)}</b><span>${topicDone(t)?'✓ yakunlangan':'Boshlash →'}</span></a></li>`).join('')}</ol>`:''}
+ return L.length?`<div class="hd9"><h2>Sizning rejangiz</h2></div><ol class="pl19">${L.map(t=>`<li><a href="#/fanlar/${t.fan}/${t.k}"><b>${esc(t.title)}</b><span>${topicDone(t)?'✓ yakunlangan':'Boshlash →'}</span></a></li>`).join('')}</ol>`:''}
 function darsStudent(){const my=guest?[]:(ME.my||[]).filter(m=>m.gr);let h=joinSec();
  if(my.length)h+=`<div class="hd9"><h2>Guruhim</h2></div><div class="cd gl">${my.map(m=>`<div class="ch fdr"><span class="n4" style="color:${fanColor(m.fan)}">${fanIcon(m.fan,20)}</span><div><b>${esc(m.gr)}${m.sgr?` · ${esc(m.sgr)}`:''}</b><small>${esc((FANS[m.fan]||[m.fan])[0])}</small></div></div>`).join('')}</div>`;
  return h+planSec()+gtBlock()+MORE18}

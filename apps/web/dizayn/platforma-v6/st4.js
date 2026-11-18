@@ -40,7 +40,7 @@ const _ap4=V.aplus;V.aplus=a=>a?.[1]==='sim'?`<div class="v3 kz3">${sh3('A+ · s
 const hello4=()=>{const h=new Date().getHours();return h<5?'Xayrli tun':h<11?'Xayrli tong':h<17?'Xayrli kun':'Xayrli kech'};
 function cur4(){const p=autoPick(),t=p?.[0]||nextTopic();if(!t)return '';const [d,n]=tpProg(t),fn=(STATS.fans||[]).find(f=>f.id===t.fan)?.n||'',i=TP.filter(x=>x.fan===t.fan).indexOf(t)+1;
  const why=p?.[1]==='Navbatdagi mavzu'?'Navbatdagi doyse':p?.[1]||'Navbatdagi doyse';
- return `<a class="yo4 rv2" href="#/darslar/m/${t.k}" style="--c:${fanColor(t.fan)}"><span class="fd4"><b>${i||'•'}</b></span>`+
+ return `<a class="yo4 rv2" href="#/fanlar/${t.fan}/${t.k}" style="--c:${fanColor(t.fan)}"><span class="fd4"><b>${i||'•'}</b></span>`+
   `<span class="yx4"><small>${esc(fn)} · ${esc(why)}</small><b>${esc(t.title)}</b><span class="st4" aria-label="${d} / ${n} mashq bajarildi">${Array.from({length:n},(_,j)=>`<i class="${j<d?'on':''}"></i>`).join('')}<em>${d} / ${n}</em></span></span>`+
   `<span class="bn3 bp3">${d?'Davom etish':'Boshlash'}${ic2(I3.go,16)}</span></a>`}
 dash2=()=>{const fn=esc((ME.name||'').split(' ')[0]),s=ME.ob?.sana,dl=s?Math.ceil((new Date(`${s}T00:00:00`)-Date.now())/864e5):-1;

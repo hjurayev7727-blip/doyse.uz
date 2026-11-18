@@ -130,8 +130,9 @@ for a, b in [("({quiz:quiz,tasnif:tasnif,xotira:xotira})[g.type]()", "(PLAYERS[g
 TY = ['quiz', 'tasnif', 'xotira', 'juft', 'xron', 'gildirak', 'boron', 'krossvord', 'millioner', 'tergov', 'hero', 'zal']
 IMG = {n: '/oyin/' + n + '.webp' for n in TY}
 COV = {p.stem: '/oyin/m/' + p.name for p in sorted((S / 'oyin/m').glob('*.webp'))}
+MQF = {p.stem: '/sayt/muqova/' + p.name for p in sorted((S / 'sayt/muqova').glob('*.webp')) if '-' not in p.stem}   # 19.11 (12-poll 4): o'z rasmi yo'q mavzuga — fan muqovasi
 IMH = hashlib.md5(b''.join(hashlib.md5(p.read_bytes()).digest() for p in sorted((S / 'sayt').rglob('*')) if p.is_file() and p.suffix in ('.jpg', '.webp', '.mp4', '.png', '.svg'))).hexdigest()[:8]   # sayt rasmlari/videolari tarkibi
-pre = 'var SNAP={list:[],games:{}},OPENF=[],STATS={n:{}},IMG=%s,COV=%s,IMH=%s,NTUR=%d;\n' % (json.dumps(IMG), json.dumps(COV), json.dumps(IMH), len(TY))   # NTUR: o'yin turlari soni — matnlar shundan oladi (19.11, 6-poll)
+pre = 'var SNAP={list:[],games:{}},OPENF=[],STATS={n:{}},IMG=%s,COV=%s,MQF=%s,IMH=%s,NTUR=%d;\n' % (json.dumps(IMG), json.dumps(COV), json.dumps(MQF), json.dumps(IMH), len(TY))   # NTUR: o'yin turlari soni — matnlar shundan oladi (19.11, 6-poll)
 # 18.11 (8-poll, 2): mehmonga faqat Bosh — mehmon bundle'i shu tartibda, lekin bo'lim fayllarisiz (kirgach sahifa to'liq bundle bilan qayta yuklanadi)
 MEHMON_YOQ = ['jonli.js', 'shoh.js', 'seminar.js', 'aplusdars.js', 'oyin12.js', 'akademiya.js', 'kz3data.js', 'st3v.js', 'st3m.js', 'st3e.js',
   'ak2cov.js', 'ak2.js', 'oyin4art.js', 'oyin3core.js', 'zanjir.js', 'oyin3.js', 'studiya.js', 'tlf.js', 'taqdim.js', 'abit.js', 'talaba.js'] + [p.name for p in H.glob('oyin4g_*.js')]

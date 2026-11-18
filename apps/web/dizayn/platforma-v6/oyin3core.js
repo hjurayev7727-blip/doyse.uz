@@ -44,9 +44,9 @@ function sets3() {   // oyinlar ro'yxati → mavzu to'plamlari {id:'fan-t', fan,
   return Object.values(M).concat(O3.xs);
 }
 const PAL3 = [['#F5B400', '#E8A200', '#111111'], ['#E0001B', '#9A0014', '#FFFFFF'], ['#2A2A28', '#111111', '#FFFFFF'], ['#FFC94D', '#FF3B30', '#111111']];   // 15.11 kech: faqat palitra — sariq, qizil, qora (kamalak tuslar o'rniga); [3] — matn
-function cov3(s, big) {   // muqova: fan tusidan boshlab har mavzu boshqa rangda, ustida katta raqam (AI rasm keyin)
+function cov3(s, big) {   // muqova: mavzu yoki fan rasmi, ustida katta raqam; rasm yo'q bo'lsa — palitra rangi
   const k = Number(String(s.t || '').replace(/\D/g, '')) || 1, [a, b, t] = PAL3[(k - 1) % PAL3.length];
-  const im = typeof COV < 'u' && COV[s.fan + '-' + s.t];   // 17.11: tayyor mavzu rasmi bo'lsa (sayt/oyin/m) — muqova rasmli, raqam ustida
+  const im = (typeof COV < 'u' && COV[s.fan + '-' + s.t]) || (typeof MQF < 'u' && MQF[s.fan] && MQF[s.fan] + '?v=' + IMH);   // 17.11: tayyor mavzu rasmi (sayt/oyin/m); 19.11: bo'lmasa — fan muqovasi
   return `<div class="o3cov${big ? ' big' : ''}${im ? ' img' : ''}" style="--a:${a};--b:${b};--t:${t}${im ? `;--im:url(${im})` : ''}"><span class="o3num">${String(k).padStart(2, '0')}</span><small>${h((FAN3[s.fan] || FAN3.jh)[0])}</small></div>`;
 }
 function card3(s) {

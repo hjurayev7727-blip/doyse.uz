@@ -1,6 +1,6 @@
 /* DOYSE platforma v6 (08.11.2026): v5 ustiga qatlam. Egasi: «bosh sahifa to'lib qolgan, menyu chalkash, tugmalar ishlasin, ko'proq havo, kam rang, bir xil kartalar, katta matn».
    Menyu o'qish yo'li bo'yicha: O'rganish (darslar) → Mashq (o'yinlar) → Imtihon (A+) → Jonli (seminar). Namunadagi barcha tugmalar endi oyna/oqim ochadi. */
-NAV=[['home','#/','Bosh','home','',''],['darslar','#/darslar','O‘rganish','fan','',''],['kashf','#/kashf','Mashq','kashf','',''],['aplus','#/aplus','Imtihon · A+','top','',''],['seminar','#/seminar','Jonli','live','',''],['reyting','#/reyting','Reyting','top','',''],['profil','#/profil','Profil','user','','']];
+NAV=[['home','#/','Bosh','home','',''],['darslar','#/fanlar','O‘rganish','fan','',''],['kashf','#/kashf','Mashq','kashf','',''],['aplus','#/aplus','Imtihon · A+','top','',''],['seminar','#/seminar','Jonli','live','',''],['reyting','#/reyting','Reyting','top','',''],['profil','#/profil','Profil','user','','']];
 NAVU=[['sinf','#/sinf','Sinflar','sinf','','']];
 /* ---------- bosh sahifa: hero + bugungi yo'l + 2 qator ---------- */
 /* ---------- bosh sahifadan ko'chganlar: to'plamlar → Mashq, TOP va lenta → Reyting, davom ettirish/eshik → Profil ---------- */

@@ -104,9 +104,9 @@ const KZ3={zm:{fan:'jh',t:'m09',fanN:'Jinoyat huquqi',mavzu:'Zaruriy mudofaa',ti
 const KS3={d:'n',alt:{},read:{},cold:{},focus:0};
 const words3=s=>s.split(/\s+/).length,mins3=s=>Math.max(1,Math.round(words3(s)/180));
 function kzHead(k,K){const t=TPK[`${K.fan}-${K.t}`];
- return `<nav class="bc3"><a href="#/kazus">Kazuslar</a><span>/</span><a href="#/doyse" data-df="${K.fan}">${esc(K.fanN)}</a><span>/</span><b>${esc(K.mavzu)}</b></nav>`+
+ return `<nav class="bc3"><a href="#/kazus">Kazuslar</a><span>/</span><a href="#/fanlar/${K.fan}" data-df="${K.fan}">${esc(K.fanN)}</a><span>/</span><b>${esc(K.mavzu)}</b></nav>`+
   `<header class="kh3"><h1>${esc(K.title)}</h1><p>${esc(K.cite)} · ${K.min} daqiqa</p><div class="dp3" role="tablist" aria-label="O‘qish chuqurligi">${[['q','1 daqiqa'],['n','Oddiy'],['d','Chuqur o‘qish']].map(([v,n])=>`<button role="tab" aria-selected="${KS3.d===v}" data-kd3="${v}">${n}${v==='d'&&!prem3()?ic2(I3.lock,13):''}</button>`).join('')}</div>`+
-  `<span class="kb3x">${t?`<a class="bn3 bg3 bs3" href="#/darslar/m/${t.k}">Mavzu mashqlari ${ic2(I3.go,15)}</a>`:''}<a class="bn3 bg3 bs3" href="#/yozma/${k}">Yozma javob ${ic2(I3.doc,15)}</a></span></header>`}
+  `<span class="kb3x">${t?`<a class="bn3 bg3 bs3" href="#/fanlar/${t.fan}/${t.k}">Mavzu mashqlari ${ic2(I3.go,15)}</a>`:''}<a class="bn3 bg3 bs3" href="#/yozma/${k}">Yozma javob ${ic2(I3.doc,15)}</a></span></header>`}
 const kzOpen3=new Set();   // 14.11: yechim talaba o'ylagandan keyin ochiladi (24-poll 9)
 const snap3=K=>{const k=location.hash.split('/')[2]||'',op=kzOpen3.has(k),L=K.snap.filter(([h])=>op||!/^(Yechim|Qoida)/.test(h));
  return `<div class="sn3">${L.map(([h,p])=>`<div><b>${h}</b><p>${esc(p)}</p></div>`).join('')}</div>${op?'':`<button class="pill" data-kyo3="${esc(k)}">Javobim tayyor — yechimni ko‘rish</button>`}`};

@@ -16,17 +16,17 @@ Object.assign(RLMAP4,{dars:'tal',ustozlar:'tal',s:'tal',sc:'tal',seminar:'ust',l
 // 16-poll 6: ustoz kodi — dashboard tepasida ingichka qator (v18 joinBox/darsJoin)
 // 16-poll 7: gamifikatsiya yorqin, hozirgidek
 function fanCard8(f){const on=f.st==='open',p=fanProg(f.id);
- return on?`<a class="fk8 gs8" href="#/doyse" data-df="${f.id}"><span class="fi8" style="--c:${fanColor(f.id)}">${fanIcon(f.id,22)}</span><b>${esc(f.n)}</b><small>${fanPct(f.id)}% · ${p[0]} / ${p[1]} mavzu yakunlangan</small><span class="br8"><i style="width:${fanPct(f.id)}%"></i></span></a>`
+ return on?`<a class="fk8 gs8" href="#/fanlar/${f.id}" data-df="${f.id}"><span class="fi8" style="--c:${fanColor(f.id)}">${fanIcon(f.id,22)}</span><b>${esc(f.n)}</b><small>${fanPct(f.id)}% · ${p[0]} / ${p[1]} mavzu yakunlangan</small><span class="br8"><i style="width:${fanPct(f.id)}%"></i></span></a>`
   :`<div class="fk8 gs8 off"><span class="fi8" style="--c:${fanColor(f.id)}">${fanIcon(f.id,22)}</span><b>${esc(f.n)}</b><small>Tayyorlanmoqda</small></div>`}
 
 
 /* ----- 2. FAN SAHIFASI: chap mundarija + o'ngda mavzu (16-poll 2–3) ----- */
 function fanPage8(k){if(!DF||OPENF.indexOf(DF)<0)DF=OPENF[0]||'';const L=fanTopics(DF),fp=fanProg(DF),fn=(STATS.fans||[]).find(f=>f.id===DF)?.n||'Fanlar';
- const chips=`<div class="fcx8">${(STATS.fans||[]).filter(f=>f.st==='open').map(f=>`<a class="fc8x${f.id===DF?' on':''}" href="#/doyse" data-df="${f.id}"><i style="background:${fanColor(f.id)}"></i>${esc(f.n)}</a>`).join('')}<a class="fc8x" href="#/fanlar">Hamma fanlar</a><a class="fc8x" href="#/video">Video ma’ruzalar</a></div>`;   // 14.11: «tez kunda» fanlari — katalogda (#/fanlar), bu yerda faqat ochiqlari
+ const chips=`<div class="fcx8">${(STATS.fans||[]).filter(f=>f.st==='open').map(f=>`<a class="fc8x${f.id===DF?' on':''}" href="#/fanlar/${f.id}" data-df="${f.id}"><i style="background:${fanColor(f.id)}"></i>${esc(f.n)}</a>`).join('')}<a class="fc8x" href="#/fanlar">Hamma fanlar</a><a class="fc8x" href="#/video">Video ma’ruzalar</a></div>`;   // 14.11: «tez kunda» fanlari — katalogda (#/fanlar), bu yerda faqat ochiqlari
  if(!L.length)return wrap8('t8',talH8('f',esc(fn)),`<section class="sb4x">${chips}<div class="ld9">${XD('oylayapti',96)}<p>Bu fan mavzulari tez orada.</p></div></section>`);
  const curI=L.findIndex(t=>!topicDone(t)),sel=TPK[k]?.fan===DF?TPK[k]:L[Math.max(0,curI)];
  const toc=`<details class="toc8 gs8"${innerWidth>860?' open':''}><summary><b>Mundarija</b><small>${fp[0]} / ${fp[1]} yakunlangan</small></summary><ol>${L.map((t,i)=>{const p=tpProg(t),d=topicDone(t);
-  return `<li><a href="#/doyse/${t.k}"${t===sel?' aria-current="true"':''}${d?' class="dn"':''}><i>${d?'✓':i+1}</i><span><b>${esc(t.title)}</b><small>${d?'Yakunlangan':p[0]?`${pc8(p[0],p[1])}% bajarilgan`:`${t.games.length} ta mashq`}</small></span></a></li>`}).join('')}</ol></details>`;
+  return `<li><a href="#/fanlar/${DF}/${t.k}"${t===sel?' aria-current="true"':''}${d?' class="dn"':''}><i>${d?'✓':i+1}</i><span><b>${esc(t.title)}</b><small>${d?'Yakunlangan':p[0]?`${pc8(p[0],p[1])}% bajarilgan`:`${t.games.length} ta mashq`}</small></span></a></li>`}).join('')}</ol></details>`;
  return wrap8('t8',talH8('f',esc(fn)),`<section class="sb4x">${chips}<div class="fp8">${toc}<article class="ls8 gs8">${lessonPage(sel.k)}</article></div></section>`)};
 V.doyse=a=>fanPage8(a?.[1]);
 const _dl8x=V.darslar;V.darslar=a=>{if(a?.[1]==='m'&&a[2]&&TPK[a[2]]){DF=TPK[a[2]].fan;return fanPage8(a[2])}return _dl8x(a)};

@@ -21,7 +21,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-bn12]');if
 /* 16.11 audit: to'liq fan — kamida 10 mavzu; yupqa fan «Tez kunda to‘ldiriladi» belgisi bilan alohida. Karta butunlay bosiladi, sariq tugma yo'q — strelka */
 const full12=f=>fanTopics(f.id).length>=10;
 function fanCard12(f){const on=f.st==='open',L=fanTopics(f.id),mq=L.reduce((a,t)=>a+(t.games?.length||0),0),pc=fanPct(f.id),p=[pc],c=fanColor(f.id);
- return `<a class="fk12 rv2${on?'':' soon'}" ${on?`href="#/doyse" data-df="${f.id}"`:'aria-disabled="true" tabindex="-1"'}><span class="fv12">${cov12(f.id,c,fanIcon(f.id,36))}${on?full12(f)?'':'<em class="th12">To‘ldirilmoqda</em>':'<em>Tayyorlanmoqda</em>'}</span>`+
+ return `<a class="fk12 rv2${on?'':' soon'}" ${on?`href="#/fanlar/${f.id}" data-df="${f.id}"`:'aria-disabled="true" tabindex="-1"'}><span class="fv12">${cov12(f.id,c,fanIcon(f.id,36))}${on?full12(f)?'':'<em class="th12">To‘ldirilmoqda</em>':'<em>Tayyorlanmoqda</em>'}</span>`+
   `<b>${esc(f.n)}</b><small>${on?`${L.length} mavzu${mq?` · ${mq} mashq`:''}`:'Tayyorlanmoqda'}</small>${on&&p[0]?`<i class="pb2"><i style="width:${pc}%"></i></i>`:''}`+
   `<span class="fb12">${on?`${p[0]?'Davom etish':'Ochish'}${ic2(I3.go,16)}`:'Kutish'}</span></a>`}
 // 14.11 (8-poll): katalog kurslar bo'yicha; banki yo'q fan — «Tez kunda» + «Ochilganda xabar bering» (fan.bell). Bosh sahifada — faqat ochiq fanlar
@@ -46,7 +46,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-bell12]');
 // 16.11 audit: A+ lentasi hero ostida (CTA bilan raqobat qilmaydi); narxlar Fanlardan oldin
 
 /* #/fanlar ro'yxati ham Bosh sahifadagi muqovali kartalar bilan (bitta uslub); #/fanlar/<fan> o'zgarmaydi */
-const fanlar12=V.fanlar;V.fanlar=a=>{const g=a[1]?'':fanGrid12(1);if(!g)return fanlar12(a);setTimeout(fx2,0);return `<div class="v2 v3 h12"><section class="sc3 fs12"><div class="hd12"><h1>Fanlar</h1></div><div class="fb12b">${post12('fanlar','#8E8A82','Fanlar')}</div>${g}</section></div>`};
+const fanlar12=V.fanlar;V.fanlar=a=>{if(a[1]&&(STATS.fans||[]).some(f=>f.id===a[1])){DF=a[1];return fanPage8(a[2])}   // 19.11 (12-poll 5): fan sahifasi ham shu manzilda — #/fanlar/<fan>/<mavzu>
+ const g=a[1]?'':fanGrid12(1);if(!g)return fanlar12(a);setTimeout(fx2,0);return `<div class="v2 v3 h12"><section class="sc3 fs12"><div class="hd12"><h1>Fanlar</h1></div><div class="fb12b">${post12('fanlar','#8E8A82','Fanlar')}</div>${g}</section></div>`};
 
 /* ----- 6. Kunlik mukofot: 7 kun, k-kun = k coin; kirganga Boshda kuniga 1 marta o'zi ochiladi, coin chipi bosilganda ham ----- */
 const kbDay12=()=>new Date().toISOString().slice(0,10);

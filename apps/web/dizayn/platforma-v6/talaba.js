@@ -130,9 +130,9 @@ function stol(anc) {
 /* ----- dosye ichi: ustoz tasmasi (o'qish rejimi) ----- */
 function tpDos(id) {
   const t = tpOf(id.slice(1)); if (!t) return null;
-  const L = tpSg(t), d = tpProg(t), p = d[1] ? Math.round(d[0] / d[1] * 100) : 0, act = (s, i) => (i === 0 ? `href="#/darslar/m/${t.k}"` : `data-play="${s.gid}"`), n = L.find(s => !s.done);
+  const L = tpSg(t), d = tpProg(t), p = d[1] ? Math.round(d[0] / d[1] * 100) : 0, act = (s, i) => (i === 0 ? `href="#/fanlar/${t.fan}/${t.k}"` : `data-play="${s.gid}"`), n = L.find(s => !s.done);
   return { L, p, act, H: { tab: `Oʻzim · ${fanN(t.fan)}`, nm: esc(t.title), chips: `<span class="dsy-chip">${fanN(t.fan)}</span>` },
-    sub: n ? `<a class="dsy-b dsy-lg" ${act(n, L.indexOf(n))}>${ic('play')} ${p ? 'Davom etish' : 'Boshlash'}</a>` : `<a class="dsy-b dsy-lg dsy-gr" href="#/darslar/m/${t.k}">${ic('rep')} Takrorlash</a>` };
+    sub: n ? `<a class="dsy-b dsy-lg" ${act(n, L.indexOf(n))}>${ic('play')} ${p ? 'Davom etish' : 'Boshlash'}</a>` : `<a class="dsy-b dsy-lg dsy-gr" href="#/fanlar/${t.fan}/${t.k}">${ic('rep')} Takrorlash</a>` };
 }
 function runDos(id) {
   const r = DY.runs.find(x => 'r' + x.id === id); if (!r) return null;

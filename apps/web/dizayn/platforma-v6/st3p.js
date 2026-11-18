@@ -12,7 +12,7 @@ function autoPick(){const h=(lsGet('dy_simh')||[])[0],open=TP.filter(t=>OPENF.in
  if(st)return [st[0],`Boshlangan, ${Math.round(st[1][0]/st[1][1]*100)}% bajarilgan`];
  const t=nextTopic();return t?[t,'Navbatdagi mavzu']:null}
 function auto3(){const p=autoPick();if(!p)return '';const [t,why]=p;
- return `<section class="ap3 rv2"><span class="ai3">${ic2(I3.bolt,20)}</span><div><small>Avtopilot · bugungi mashqing</small><b>${esc(t.title)}</b><p>${esc(why)}</p></div><div class="ab3"><a class="bn3 bp3" href="#/darslar/m/${t.k}">Boshlash${ic2(I3.go,16)}</a><a class="bn3 bg3" href="#/konspekt/${t.k}">Konspekt</a></div></section>`}
+ return `<section class="ap3 rv2"><span class="ai3">${ic2(I3.bolt,20)}</span><div><small>Avtopilot · bugungi mashqing</small><b>${esc(t.title)}</b><p>${esc(why)}</p></div><div class="ab3"><a class="bn3 bp3" href="#/fanlar/${t.fan}/${t.k}">Boshlash${ic2(I3.go,16)}</a><a class="bn3 bg3" href="#/konspekt/${t.k}">Konspekt</a></div></section>`}
 const _dash3=dash2;dash2=()=>_dash3().replace('<div class="dq2">',`${auto3()}<div class="dq2">`);
 
 /* ---------- YOZMA KAZUS: masala → qoida → qo'llash → xulosa, 30 daqiqa, AI baho + namuna; VIP — ustoz ---------- */

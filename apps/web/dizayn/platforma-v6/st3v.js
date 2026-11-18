@@ -11,7 +11,7 @@ const mmss=s=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
 const vKey=k=>`dy_vpos_${k}`;
 function vPos(k){try{return +localStorage.getItem(vKey(k))||0}catch{return 0}}
 function vSave(k,t){try{localStorage.setItem(vKey(k),String(Math.floor(t)))}catch{/* saqlash shart emas */}}
-const tLinks3=(k,cur)=>{const t=TPK[k],L=[[`#/darslar/m/${k}`,'Mashq'],...(hasV(k)?[[`#/video/${k}`,'Video']]:[]),[`#/konspekt/${k}`,'Konspekt'],...Object.entries(KZ3).filter(([,K])=>`${K.fan}-${K.t}`===k).map(([id])=>[`#/kazus/${id}`,'Kazus'])];
+const tLinks3=(k,cur)=>{const t=TPK[k],L=[[`#/fanlar/${t.fan}/${k}`,'Mashq'],...(hasV(k)?[[`#/video/${k}`,'Video']]:[]),[`#/konspekt/${k}`,'Konspekt'],...Object.entries(KZ3).filter(([,K])=>`${K.fan}-${K.t}`===k).map(([id])=>[`#/kazus/${id}`,'Kazus'])];
  return t?`<nav class="tl3" aria-label="Mavzu materiallari">${L.map(([u,n])=>`<a href="${u}"${n===cur?' aria-current="page"':''}>${n}</a>`).join('')}</nav>`:''};
 
 /* VIDEO */
@@ -22,11 +22,11 @@ function vOutline(k){const t=TPK[k];const L=fanTopics(t.fan);
 const ytV=k=>VIDM?.[k]||VID?.[k];const hasV=k=>!!(VD3[k]||ytV(k));
 function vLoad(){if(SES&&!VIDM){VIDM={};api({a:'web.vid.my',token:SES}).then(r=>{VIDM=r.v||{};return api({a:'web.vid.mine',token:SES})}).then(m=>{for(const v of m?.list||[])VIDM[v.key]=VIDM[v.key]||v;if(/^#\/video/.test(location.hash))route()})}if(VID)return;VID={};fetch('/api?action=video').then(r=>r.json()).then(x=>{VID=x.v||{};if(/^#\/video/.test(location.hash))route()}).catch(()=>{})}
 function ytPage(k,t){const y=ytV(k);setTimeout(()=>vidInit(y,k),0);
- return `<div class="v3 vp3">${vOutline(k)}<div class="vm3"><nav class="bc3"><a href="#/video">Video ma’ruzalar</a><span>/</span><a href="#/doyse" data-df="${t.fan}">${esc(fanN3(t.fan))}</a></nav>`+
+ return `<div class="v3 vp3">${vOutline(k)}<div class="vm3"><nav class="bc3"><a href="#/video">Video ma’ruzalar</a><span>/</span><a href="#/fanlar/${t.fan}" data-df="${t.fan}">${esc(fanN3(t.fan))}</a></nav>`+
   `<div class="vw3"><div id="ytp"></div></div><div id="vq" class="vq" hidden></div><div class="vb3"><div><h1>${esc(t.title)}</h1><small>${y.qs?.length?`${y.qs.length} ta savol video ichida`:''}${y.by?` · ${esc(y.by)}`:''}</small></div>${y.id&&WHO?.creator?`<button class="ghost" style="min-height:36px" data-vstat="${esc(y.id)}">Natijalar</button>`:''}</div>${tLinks3(k,'Video')}</div></div>`}
 function vPage(k){vLoad();const v=VD3[k],t=TPK[k];if(!v&&t&&ytV(k))return ytPage(k,t);if(!v||!t)return `<div class="v3 kz3"><p>Video topilmadi. <a href="#/video">Ro‘yxatga qaytish</a></p></div>`;
  const lock=!vFullOk(),p=vPos(k);vFull(k);const src=VFULL[k]&&VFULL[k]!=='…'?VFULL[k]:v.src;
- return `<div class="v3 vp3" data-vk="${k}">${vOutline(k)}<div class="vm3"><nav class="bc3"><a href="#/video">Video ma’ruzalar</a><span>/</span><a href="#/doyse" data-df="${t.fan}">${esc(fanN3(t.fan))}</a></nav>`+
+ return `<div class="v3 vp3" data-vk="${k}">${vOutline(k)}<div class="vm3"><nav class="bc3"><a href="#/video">Video ma’ruzalar</a><span>/</span><a href="#/fanlar/${t.fan}" data-df="${t.fan}">${esc(fanN3(t.fan))}</a></nav>`+
   `<div class="vw3"><video id="vd3" controls playsinline preload="metadata" poster="${v.poster}" src="${src}"></video><div class="vl3" hidden>${ic2(I3.lock,22)}<b>Bepul qism tugadi</b><p>To‘liq ma’ruza va butun video kutubxona — Premium’da.</p>${bt3('#/narx','Narxlarni ko‘rish')}</div></div>`+
   `<div class="vb3"><div><h1>${esc(t.title)}</h1><p>${esc(v.sum)}</p><small>${v.dur} · ${v.ch.length} bob${lock?` · bepul: dastlabki ${FREE3/60} daqiqa`:''}</small></div>`+
   `<div class="sp3x" role="group" aria-label="Tezlik">${[0.75,1,1.25,1.5,2].map(s=>`<button data-vs3="${s}" aria-pressed="${s===1}">${s}×</button>`).join('')}</div></div>`+
@@ -58,7 +58,7 @@ function knPage(k){const t=TPK[k];if(!t)return `<div class="v3 kz3"><p>Mavzu top
  knLoad(k);slReady();const d=KN3[k];
  const rules=d.l?'<p class="nt3">Yuklanmoqda…</p>':`<ol class="kr3">${knRules(d.it).map(y=>`<li><p>${esc(y.e)}</p>${y.s?`<cite>${esc(y.s)}</cite>`:''}</li>`).join('')}</ol>`;
  const ask=d.l?'':knAsk(d.it).map((y,i)=>{const id=`${k}:${i}`,op=KO3[id];return `<div class="cq3${op?' op':''}"><b>${i+1}</b><p>${esc(y.q)}</p>${op?`<div class="ca3">${XD('togri',48)}<p><strong>${esc(y.o[y.c])}</strong>${y.e?` — ${esc(y.e)}`:''}</p></div>`:`<button class="bn3 bg3 bs3" data-ko3="${id}">Javobni ko‘rsat</button>`}</div>`}).join('');
- return `<div class="v3 kz3 kn3" data-kn3="${k}"><nav class="bc3"><a href="#/konspekt">Konspektlar</a><span>/</span><a href="#/doyse" data-df="${t.fan}">${esc(fanN3(t.fan))}</a></nav>`+
+ return `<div class="v3 kz3 kn3" data-kn3="${k}"><nav class="bc3"><a href="#/konspekt">Konspektlar</a><span>/</span><a href="#/fanlar/${t.fan}" data-df="${t.fan}">${esc(fanN3(t.fan))}</a></nav>`+
   `<header class="kh3"><h1>${esc(t.title)}</h1><p>Qoidalar, manbalar va imtihon savollari · ${t.games.length} mashq</p></header>${tLinks3(k,'Konspekt')}`+
   `<section class="ks3"><div class="kt3"><h2>Asosiy qoidalar</h2><small>${!d.l&&knRules(d.it).some(y=>y.s)?'Manba bilan':'Bank izohlaridan'}</small></div>${rules}</section>`+
   `${slides19(t)}${ask?`<section class="cc3"><div class="kt3"><h2>Imtihonda qanday so‘raladi</h2><small>Bankdagi haqiqiy savollar</small></div>${ask}</section>`:''}</div>`}
