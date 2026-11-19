@@ -180,7 +180,7 @@ html = '''<!doctype html>
 <meta name="theme-color" content="#F6F5F2">
 <link rel="canonical" href="https://doyse.uz">
 <link rel="icon" href="/favicon.svg?v=1" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/icon-192.png?v=2">
+<link rel="apple-touch-icon" href="/icon-192.png?v=3">
 <link rel="preload" href="/fonts/intert-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/tema.js?v=5"></script>
 <link rel="stylesheet" href="/%(css)s">
