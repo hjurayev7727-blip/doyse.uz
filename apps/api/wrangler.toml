@@ -56,6 +56,9 @@ PAYME_MERCHANT_ID = "6abc02ca4bc1ce551a2c21a6"
 # 09.10: kassa faol (birinchi real to'lov o'tdi) — Payme asosiy to'lov usuli sifatida ko'rinadi
 PAYME_LIVE = "1"
 STARS_ON = "1"
+# 20.11: AI yoqildi (o'yin yaratish, dars ssenariysi, kazus tekshiruvi). Kalit: `wrangler secret put ANTHROPIC_API_KEY` (sinov worker'ga ham alohida). Oylik byudjet $50 — egasi tanladi.
+AI_ON = "1"
+AI_BUDGET_USD = "50"
 # 18.10: MUTE = "1" — bot o'zi xabar/test yubormasdi. 25.10: olib tashlandi (avtomatik xabarlar qayta yoqildi).
 # 25.10: shu kungacha (shu kun kirmaydi) 7 kunlik qaytarish taklifi (9 900) va A+ reklamasi to'xtatilgan (src/engage.mjs promoPaused)
 PROMO_PAUSE_UNTIL = "2026-11-02"
