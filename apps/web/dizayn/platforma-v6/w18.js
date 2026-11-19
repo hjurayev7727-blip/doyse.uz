@@ -46,7 +46,7 @@ const w18hd = (h, img) => `<section class="w18h" data-w18><div class="w18t"><h1>
 })();
 // 19.11 (12-poll 5): fanlar bitta manzilda — eski #/doyse, #/darslar, #/talaba/fanlar → #/fanlar/<fan>/<mavzu> (eng tashqi o'ram: ichkilar yangi manzilni ko'radi)
 const _rtF19 = route; route = (...a) => { const h = location.hash.replace(/^#\/?/, '').split('/'); let n = '';
-  if (h[0] === 'doyse' && TP.length) { const t = TPK[h[1]]; n = t ? `#/fanlar/${t.fan}/${h[1]}` : DF ? `#/fanlar/${DF}` : '#/fanlar'; }
+  if (h[0] === 'doyse' && TP.length) { const t = TPK[h[1]]; n = t ? `#/fanlar/${t.fan}/${h[1]}` : (DF || OPENF[0]) ? `#/fanlar/${DF || OPENF[0]}` : '#/fanlar'; }
   else if (h[0] === 'darslar' && TP.length && !(h[1] === 'm' && h[2] && !TPK[h[2]])) { const t = h[1] === 'm' && TPK[h[2]]; n = t ? `#/fanlar/${t.fan}/${h[2]}` : '#/fanlar'; }
   else if (h[0] === 'talaba' && h[1] === 'fanlar') n = '#/fanlar';
   if (n && n !== location.hash) history.replaceState(null, '', n); return _rtF19(...a); };

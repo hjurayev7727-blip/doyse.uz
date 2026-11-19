@@ -9,8 +9,7 @@
  body:not(.nobb14){padding-bottom:calc(62px + env(safe-area-inset-bottom))}
  body:not(.nobb14) .ck4{bottom:calc(72px + env(safe-area-inset-bottom))}
 }
-.bo14{max-width:760px;margin:0 auto;text-align:center}.bo14 h1{margin:6px 0 8px}.bo14 .gl14{justify-content:center}
-.bo14i{width:100%;aspect-ratio:16/9;max-height:300px;border-radius:24px;background:var(--im) center/cover,linear-gradient(135deg,#FFE7A3,#F5B400);margin:6px 0 18px}
+.bo14{max-width:760px;margin:0 auto;text-align:center}.bo14 .gl14{justify-content:center}
 /* 14.11: Fanlar katalogi — kurs sarlavhasi, «Tez kunda» kartasi (tugma) */
 .kh12{margin:26px 0 12px;font:800 1.25rem/1.2 var(--sans);color:var(--c-text)}.kh12:first-child{margin-top:0}
 button.fk12{font:inherit;color:inherit;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none}button.fk12:disabled{cursor:default}

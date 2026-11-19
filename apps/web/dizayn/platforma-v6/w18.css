@@ -43,7 +43,7 @@ html[data-w18=abituriyent] .o3bg{display:none}
 html[data-w18=abituriyent] .ab-hero{background:var(--w18s) !important;box-shadow:var(--w18lift) !important;min-height:0 !important}
 html[data-w18=ekspert] .ak2-hd h1,html[data-w18=profil] header.rh4>h1{display:none}
 html[data-w18=profil] .rw10,html[data-w18=profil] #s9-fan{display:none}
-html[data-w18] .pgb17{display:none}
+html[data-w18]:not([data-w18=""]) .pgb17{display:none}   /* 19.11: bo'sh data-w18="" ham mos kelib, 17.11 bannerlari kirganlarga umuman ko'rinmasdi */
 html[data-w18=ekspert] .w18soon{order:9;opacity:.72}
 html[data-w18=ekspert] .ak2-grid{display:grid}
 /* reyting: fan filtri bitta gorizontal qatorda — jadval darhol ko'rinadi */
