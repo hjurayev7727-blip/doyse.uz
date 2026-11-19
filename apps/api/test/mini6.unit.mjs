@@ -117,7 +117,7 @@ ok(tj.ok && tj.fan === 'jh' && tj.list.length === 15 && tj.list[0].id === 'm01' 
 const td = await call('m6.topics', { fan: 'dhn' });
 ok(td.ok && td.list.length === 15 && td.list.every(t => t.cnt > 0 && t.ty.every(y => y === 'mc' || y === 'tf')), 'm6.topics dhn: 15 mavzu, faqat mc/tf — ' + JSON.stringify(td.list[0]));
 const ts = await call('m6.topics', { fan: 'shh' });
-ok(ts.list.length === 5 && ts.list[0].id === 'S01' && ts.list[0].cnt === 6, 'm6.topics shh: 5 mavzu × 6 — ' + JSON.stringify(ts.list[0]));
+ok(ts.list.length === 10 && ts.list[0].id === 'S01' && ts.list[0].cnt === 10, 'm6.topics shh: 10 mavzu, S01 da 10 savol (19.11 to\'ldirildi) — ' + JSON.stringify(ts.list[0]));
 ok((await call('m6.topics', { fan: 'yoq' })).err === 'auth' && (await call('m6.topics', { stok: P.stok })).fan === 'jh', 'm6.topics: noma\'lum fan — joriy fan (auth bilan)');
 r = await call('m6.tq', { stok: P.stok, fan: 'dht', topic: 'b01', n: 6 });
 ok(r.ok && r.qs.length === 6 && r.qs.every(q => (q.typ === 'mc' || q.typ === 'tf') && q.o.length >= 2 && q.c !== undefined), 'm6.tq arena (dht b01): 6 savol mc/tf — ' + r.qs.map(q => q.typ));
@@ -134,7 +134,7 @@ ok(lt2.m05?.[0] === 6 && lt2.m05?.[1] === 6 && lt2.m06?.[0] === 6 && lt2.m06?.[1
 r = await call('m6.tq', { stok: P.stok, fan: 'dhn', topics: ['d01', 'd02'], n: 10, types: ['multi'] });
 ok(r.ok && r.qs.length === 10 && r.qs.every(q => q.typ === 'mc' || q.typ === 'tf'), 'multi: bankda yo\'q tur — bankdagi turlar (arena)');
 r = await call('m6.tq', { stok: V.stok, fan: 'dht', topics: ['b01', 'b02'], n: 999 });
-ok(r.ok && r.qs.length === 12 && r.cap === 12, 'multi VIP: to\'plamdagi hammasi (12)');
+ok(r.ok && r.qs.length === 20 && r.cap === 20, 'multi VIP: to\'plamdagi hammasi (20)');
 r = await call('m6.tq', { stok: P.stok, fan: 'jh', topics: ['m07', 'm08'], n: 30 });
 ok(r.e === 'cap' && r.cap === TQ.pro, 'multi Premium: 30 > 20 → cap');
 
