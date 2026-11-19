@@ -9,8 +9,6 @@ document.addEventListener('click',e=>{if(!e.target.closest('[data-cq]')||!CQ||(C
  if(m)m.innerHTML=XD(hn?'oylayapti':ok?'togri':'hechqisi',420,null,1);if(b){b.textContent=hn?'Shoshilmang — ishoraga qarang 👀':ok?'Barakalla! To‘ppa-to‘g‘ri 🎉':'Hechqisi — asosini o‘qing 👇';b.style.animation='none';void b.offsetWidth;b.style.animation=''}},true);
 /* ---------- 364–366: daraja testi → shaxsiy reja; kirgan talabaga mahorat ---------- */
 const planGet=()=>{try{return JSON.parse(sget('dy_plan')||'null')}catch{return null}};
-function mastery19(){if(guest||!MEOK)return '';const F=(STATS.fans||[]).filter(f=>f.st==='open');
- return `<div class="ms19"><h3>Mahoratingiz</h3>${F.map(f=>{const pc=fanPct(f.id);return `<div class="mr19"><span>${esc(f.n)}</span><b>${pc}%</b><i><s style="width:${pc}%;background:${fanColor(f.id)}"></s></i></div>`}).join('')}<div class="mr19"><span>Aniqlik</span><b>${ME.acc||0}%</b><i><s style="width:${ME.acc||0}%"></s></i></div></div>`}
 let DR=null;
 function drStart(fan){DR={fan,q:[],i:0,ok:[],ld:1};const T=fanTopics(fan),n=Math.min(5,T.length),pick=Array.from({length:n},(_,j)=>T[Math.floor(j*T.length/n)]);
  Promise.all(pick.map(t=>{const g=(t.games||[]).find(x=>x.type==='quiz')||t.games?.[0];return g?fetch(`/api?action=oyin&id=${encodeURIComponent(g.id)}`).then(r=>r.json()).then(x=>{const L=(x.items||[]).filter(i=>i.o&&i.o.length>=2&&i.o.length<=4);return L.length?{t,it:L[Math.floor(Math.random()*L.length)]}:null}).catch(()=>null):null}))
@@ -22,7 +20,7 @@ V.daraja=()=>{const F=(STATS.fans||[]).filter(f=>f.st==='open'),Z=(STATS.fans||[
  if(DR.ld)return `<div class="ld9">${XD('oylayapti',110,null,1)}<p>Savollar tayyorlanmoqda…</p></div>`;
  if(!DR.q.length){DR=null;return `<div class="ld9">${XD('hechqisi',110)}<p>Savollarni yuklab bo‘lmadi. Qayta urinib ko‘ring.</p><a class="pill" href="#/daraja">Qayta</a></div>`}
  if(DR.i>=DR.q.length){const P=planGet(),L=(P?.k||[]).map(k=>TP.find(t=>t.k===k)).filter(Boolean),s=DR.ok.filter(Boolean).length;
-  return `<div class="dr19">${XD(s>=4?'golib':s>=2?'salom':'hechqisi',150,null,1)}<span class="k19">Natija: ${s} / ${DR.q.length}</span><h1>${s>=4?'Zo‘r daraja!':s>=2?'Yaxshi boshlanish.':'Hammasi oldinda.'} Rejangiz tayyor.</h1><ol class="pl19">${L.map(t=>`<li><a href="#/fanlar/${t.fan}/${t.k}"><b>${esc(t.title)}</b><span>Boshlash →</span></a></li>`).join('')}</ol><div class="rl19"><a class="pill" href="${L[0]?`#/fanlar/${L[0].fan}/${L[0].k}`:'#/doyse'}">Birinchi mavzuni boshlash</a><button class="ghost" data-drx>Boshqa fan</button></div>${guest?'<div class="gi9 gs8"><p>Natija va reja saqlanishi uchun kiring — keyingi safar shu joydan davom etasiz.</p><button class="bn3 bp3" data-login>Telegram bilan kirish</button></div>':''}</div>`}
+  return `<div class="dr19">${XD(s>=4?'golib':s>=2?'salom':'hechqisi',150,null,1)}<span class="k19">Natija: ${s} / ${DR.q.length}</span><h1>${s>=4?'Zo‘r daraja!':s>=2?'Yaxshi boshlanish.':'Hammasi oldinda.'} Rejangiz tayyor.</h1><ol class="pl19">${L.map(t=>`<li><a href="#/fanlar/${t.fan}/${t.k}"><b>${esc(t.title)}</b><span>Boshlash →</span></a></li>`).join('')}</ol><div class="rl19"><a class="pill" href="${L[0]?`#/fanlar/${L[0].fan}/${L[0].k}`:'#/fanlar'}">Birinchi mavzuni boshlash</a><button class="ghost" data-drx>Boshqa fan</button></div>${guest?'<div class="gi9 gs8"><p>Natija va reja saqlanishi uchun kiring — keyingi safar shu joydan davom etasiz.</p><button class="bn3 bp3" data-login>Telegram bilan kirish</button></div>':''}</div>`}
  const {t,it}=DR.q[DR.i],a=DR.a;
  return `<div class="dr19"><div class="dp19"><i style="width:${DR.i/DR.q.length*100}%"></i></div><span class="k19">${DR.i+1} / ${DR.q.length} · ${esc(t.title)}</span><h2>${esc(it.q)}</h2><div class="do19">${it.o.map((o,j)=>`<button data-dra="${j}"${a!=null?' disabled':''} class="${a==null?'':j===it.c?'c':j===a?'w':''}"><b>${'ABCD'[j]}</b>${esc(o)}</button>`).join('')}</div>${a!=null?`<p class="de19">${esc(it.e||'')}</p><button class="pill" data-drn>${DR.i+1<DR.q.length?'Keyingi savol':'Natijani ko‘rish'}</button>`:''}</div>`};
 document.addEventListener('click',e=>{const f=e.target.closest('[data-dr]'),a=e.target.closest('[data-dra]');
@@ -37,7 +35,7 @@ function lessonPage(k){const t=TPK[k];if(!t)return '<p class="sub2">Doyse topilm
  if(q)fetch(`/api?action=oyin&id=${q.id}`).then(r=>r.json()).then(x=>{const u=document.getElementById('kons');if(u&&x.items)u.innerHTML=x.items.filter(y=>y.e&&y.e.length>40&&!/^(Bu|U|Ular|Ushbu|Shu)\s/.test(y.e)).sort((a,b)=>(b.s?1:0)-(a.s?1:0)).slice(0,7).map(y=>`<li>${esc(y.e)}${y.s?`<cite>Manba: ${esc(y.s)}</cite>`:''}</li>`).join('')}).catch(()=>{});
  const done=t.games.filter(g=>MYRES[g.id]),pc=Math.round(done.length/Math.max(1,t.games.length)*100),L=TP.filter(x=>x.fan===t.fan),ix=L.indexOf(t),nx=L[ix+1],c=fanColor(t.fan),all=done.length===t.games.length&&t.games.length;
  const st=(n,l,s,on)=>`<li class="${s}${on?' on':''}"><em>${s==='ok'?'✓':n}</em><span>${l}</span></li>`;
- let h=`<div class="bc" style="margin-bottom:12px"><a href="#/doyse">Doyselar</a> / ${esc(FANS[t.fan][0])}</div>`+
+ let h=`<div class="bc" style="margin-bottom:12px"><a href="#/fanlar">Doyselar</a> / ${esc(FANS[t.fan][0])}</div>`+
   `<section class="lp19" style="--c:${c}"><img src="${cov(t.fan,t.t)}" alt=""><div class="lpx19"><small>DOYSE № ${String(ix+1).padStart(2,'0')} · ${esc(FANS[t.fan][0])}</small><h1>${esc(t.title)}</h1>`+
   `<ol class="stp19">${st(1,'Notes','ok')}${st(2,`Mashq · ${done.length}/${t.games.length}`,all?'ok':'',!all)}${st(3,'Natija',all?'ok':'')}</ol><span class="lb19"><i style="width:${pc}%"></i></span></div>`+
   (t.games[0]?`<button class="pill" data-play="${(t.games.find(g=>!MYRES[g.id])||t.games[0]).id}">${lu('play',14)}${all?'Qayta mashq':done.length?'Davom etish':'Mashqni boshlash'}</button>`:'')+'</section>';
@@ -50,30 +48,12 @@ function lessonPage(k){const t=TPK[k];if(!t)return '<p class="sub2">Doyse topilm
  return h}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-kx]');if(!b)return;b.previousElementSibling.classList.toggle('all');b.textContent=b.previousElementSibling.classList.contains('all')?'Yig‘ish':'Hammasini ko‘rish'});
 /* ---------- 372–375: profil — iliq sarlavha, rangli plitkalar, 12 haftalik faollik, mahorat; qolgani bosilganda ochiladi ---------- */
-let PRES=null;
-function presLoad(){if(PRES||!SES)return;PRES=[];api({a:'web.me',token:SES}).then(w=>{PRES=w.res||[];if(/^#\/profil/.test(location.hash))route()})}
-function heat19(){if(!PRES)return '';const day=864e5,now=new Date(),end=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()),start=end-(7*12-1)*day,C={};
- for(const r of PRES){const d=Math.floor(r.t/day)*day;if(d>=start)C[d]=(C[d]||0)+1}
- let cells='';for(let d=start;d<=end;d+=day){const n=C[d]||0;cells+=`<i class="h${n>=4?3:n>=2?2:n?1:0}" title="${new Date(d).toLocaleDateString('uz')}: ${n} mashq"></i>`}
- const act=Object.keys(C).length;return `<section class="ht19x"><h2>Faollik <small>so‘nggi 12 hafta · ${act} faol kun</small></h2><div class="hm19">${cells}</div><p class="hl19">Kam <i class="h0"></i><i class="h1"></i><i class="h2"></i><i class="h3"></i> Ko‘p</p></section>`}
-const _pf19=V.profil;V.profil=a=>{if(guest||!MEOK)return _pf19(a);presLoad();if(typeof apLoad==='function')apLoad();if(!WHO&&typeof whoLoad==='function'&&!V._wl8){V._wl8=1;whoLoad()}
- const r=rankOf(ME.xp),i=RANKS.indexOf(r),nx=RANKS[i+1],pc=nx?Math.round((ME.xp-r[3])/(nx[3]-r[3])*100):100,t=nextTopic(),R=Object.keys(MYRES).map(id=>[BY[id],MYRES[id]]).filter(x=>x[0]);
- let h=`<section class="pf19"><div class="pfa19">${av(ME.name)}</div><div class="pfx19"><h1>${esc(ME.name)}</h1>${badges8()}<div class="lg19"><b>${r[2]} ${r[1]} liga</b><span>${fmt(ME.xp)} XP${nx?` · ${nx[1]}gacha ${fmt(nx[3]-ME.xp)} XP`:''}</span><i><s style="width:${pc}%"></s></i></div></div><span class="pfm19">${XD(ME.streak?'golib':'salom',150,null,1)}</span></section>`;
- h+=hub19();
- h+=`<div class="tg19">${[['t3',`🔥 ${ME.streak}`,'kunlik seriya'],['t1',fmt(ME.xp),'XP tajriba'],['t2',fmt(ME.coin),'coin'],['t4',`${ME.acc}%`,'aniqlik']].map(([c,v,l])=>`<div class="${c}"><b>${v}</b><span>${l}</span></div>`).join('')}</div>`;
- h+=`<div class="pg19">${heat19()}<section class="s19x"><div class="pn19">${mastery19()}<div class="nxp19"><small>Keyingi mashq</small>${t?`<b>${esc(t.title)}</b><a class="pill" href="#/fanlar/${t.fan}/${t.k}">Boshlash</a>`:'<b>Hammasi yakunlangan!</b>'}<a class="ghost" href="#/daraja">Daraja testi</a></div></div></section></div>`;
- h+=`<div class="ac19 pfac19"><details><summary>Natijalarim<small>${R.length} ta mashq</small></summary><div class="rl19x">${R.map(([g,m])=>`<div><span><b>${esc(g.title)}</b><small>${esc(T[g.type]?T[g.type][0]:'')} · ${esc((FANS[g.fan]||[''])[0])}</small></span><em>${m.ok}/${m.n}</em></div>`).join('')||'<p class="sub2">Hali natija yo‘q.</p>'}</div></details>`+
-  `<details><summary>Ligalar<small>${r[1]} → ${nx?nx[1]:'eng yuqori'}</small></summary><div class="lgs19">${RANKS.map((x,j)=>`<div class="${j===i?'on':''}"><b>${x[2]}</b><span>${x[1]}</span><small>${fmt(x[3])} XP dan</small></div>`).join('')}</div></details>`+
-  `<details><summary>Mashqlarim<small>O‘z mashqlaringizni yarating</small></summary><div class="rl19"><a class="pill" href="#/yarat">Mashq yaratish</a><a class="ghost" href="#/creator">Mashqlarim</a></div></details></div>`;
- h+=`<div class="rl19 pfb19"><a class="pill" href="https://t.me/doyse_uz_bot/app">Telegram ilovasi</a><button class="ghost" data-logout>Chiqish</button></div>`;
- return h};
 /* ---------- Profil = bitta bo‘lim, uch tab: Men · Reyting · Boshqaruv (faqat server tasdiqlagan admin). Tema — faqat shu yerda. ---------- */
 function ptabs19(k){if(!guest&&!WHO&&typeof whoLoad==='function'&&!V._wl8){V._wl8=1;whoLoad()}
  const tb=(id,go,n)=>`<button role="tab" data-go="${go}" aria-selected="${k===id}">${n}</button>`;
  return `<div class="stabs" role="tablist">${tb('profil','#/profil','Men')}${tb('reyting','#/reyting','Reyting')}${WHO?.admin?tb('admin','#/admin','Boshqaruv'):''}</div>`}
-const TEMA19='<div class="set19"><span>Ko‘rinish</span><i data-lg-tg></i></div>';   // 15.11: tema yo'q (faqat qora) — o'rniga «Yengil ko'rinish» (packages/ui/glass.js)
-for(const k of ['profil','reyting','admin']){const f=V[k];V[k]=a=>{if(k==='admin'&&!guest&&WHO&&!WHO.admin)return V.profil(a);
- return ptabs19(k)+f(a)+(k==='profil'?TEMA19:'')}}
+for(const k of ['reyting','admin']){const f=V[k];V[k]=a=>{if(k==='admin'&&!guest&&WHO&&!WHO.admin)return V.profil(a);
+ return ptabs19(k)+f(a)}}
 /* ---------- 382–384: Slides — ma'ruza taqdimoti sayt ichida (PDF→webp, Telegram webview PDF ochmaydi) ---------- */
 let SLX=null,SLI=0;
 function slLoad(){if(SLX)return;SLX={};fetch('/slides/index.json').then(r=>r.json()).then(x=>{SLX=x;if(/^#\/(darslar\/m|fanlar\/[a-z]+)\//.test(location.hash))route()}).catch(()=>{})}
@@ -99,24 +79,7 @@ function count19(el){const n=+el.dataset.n19,t0=performance.now(),f=t=>{const k=
 const CO19=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){count19(x.target);CO19.unobserve(x.target)}},{threshold:.5});
 new MutationObserver(()=>{for(const b of document.querySelectorAll('[data-n19]:not([data-c19])')){b.dataset.c19=1;CO19.observe(b)}story19Tick()}).observe(document.body,{childList:true,subtree:true});
 /* ---------- 387: yagona tizim saytda — Profil ID (nusxalash) + «Mening loyihalarim» (DOYSE, A+ Huquq, Ilmiy agent) ---------- */
-let HUB;
-const PL19=[['aplus','A+ Huquq','Milliy sertifikatga tayyorlov','A+','#373530','https://t.me/aplushuquq_bot?startapp=src_doyse'],['ilmiy','Ilmiy agent','Maqola, dissertatsiya, patent','IA','#55514A','https://t.me/ilmiyagentbot?startapp=src_doyse']];
-function hub19(){if(HUB===undefined){HUB=null;api({a:'web.hub',token:SES}).then(r=>{HUB=r?.hub||false;if(/^#\/profil/.test(location.hash))route()}).catch(()=>{HUB=false})}
- const no=HUB?.profile_no??AP?.profile_no,code=no!=null?hjno(no):'',by={};for(const a of HUB?.apps||[])by[a.app]=a;
- const row=(n,d,ic,c,st,u)=>`<a class="lp19r" href="${u}" target="_blank" rel="noopener"><span class="li19" style="background:${c}">${ic}</span><span><b>${n}</b><small>${d}</small></span><em>${st}</em></a>`;
- return (code?`<button class="id19" data-cid="${code}"><span>Profil ID</span><b>${code}</b><small>nusxalash</small></button>`:'')+
-  (HUB?`<div class="ac19 pj19"><h3>Mening loyihalarim</h3>${row('DOYSE','Siz shu yerdasiz','D','#E2A300','Shu ilova','#/')}${PL19.map(([k,n,d,ic,c,u])=>{const m=by[k];return row(n,m?.premium?'Premium':m?'Ulangan':'Hali kirmagansiz',ic,c,m?.premium?'Premium':'Ochish',u)}).join('')}</div>`:'')}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-cid]');if(!b)return;try{navigator.clipboard.writeText(b.dataset.cid).then(()=>{const s=b.querySelector('small');s.textContent='nusxalandi ✓';setTimeout(()=>{s.textContent='nusxalash'},1500)})}catch{}});
-document.addEventListener('click',e=>{if(e.target.closest('[data-logout]'))HUB=undefined},true);
 // huquqiy hujjatlar havolasi — Mini App'da footer yo'q, Profil oxiri yagona doimiy joy
 
-/* ---------- 10.11: akkaunt menyusi (Linear/Vercel andozasi) — avatar: Profil · Admin · Tema · Chiqish; tepadagi menyuda «Profil» yo'q ---------- */
-const accMenu19=()=>`<div class="acc19m" role="menu"><div class="acc19h"><b>${esc(ME.name||'Foydalanuvchi')}</b><small>${ME.staff?(WHO?.admin?'Admin':'O‘qituvchi'):'Talaba'}</small></div>`+
- `<a role="menuitem" href="#/profil">Profil</a>${WHO?.admin?'<a role="menuitem" href="#/admin">Admin panel</a>':''}`+
- `<button role="menuitem" class="acc19x" data-logout>Chiqish</button></div>`;
-const _top19=top2;top2=()=>{_top19();const a=$('tbr')?.querySelector('a[href="#/profil"]');if(a)a.outerHTML=`<div class="acc19"><button class="acc19b" data-acc aria-haspopup="menu" aria-expanded="false" aria-label="Akkaunt menyusi">${av(ME.name||'D')}</button></div>`};
-const accClose19=()=>{const w=document.querySelector('.acc19');if(!w)return;w.querySelector('.acc19m')?.remove();w.querySelector('[data-acc]')?.setAttribute('aria-expanded','false')};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-acc]');
- if(b){e.stopPropagation();const w=b.parentNode;if(w.querySelector('.acc19m'))return accClose19();w.insertAdjacentHTML('beforeend',accMenu19());b.setAttribute('aria-expanded','true');return}
- if(!e.target.closest('.acc19m')||e.target.closest('a'))accClose19()});
-addEventListener('keydown',e=>{if(e.key==='Escape')accClose19()});
+/* ---------- 20.11 (24-poll 13): avatar — bir bosishda Profil (menyu yo'q); Narxlar, Admin panel va Chiqish profil ro'yxatida ---------- */
+const _top19=top2;top2=()=>{_top19();const a=$('tbr')?.querySelector('a[href="#/profil"]');if(a)a.outerHTML=`<a class="acc19b" href="#/profil" aria-label="Profil">${av(ME.name||'D')}</a>`};

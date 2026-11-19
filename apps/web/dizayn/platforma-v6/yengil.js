@@ -100,12 +100,11 @@ const c0 = read(); if (c0) { Y.o = c0; apply(); } else watch();
 addEventListener('hashchange', sync); setTimeout(sync, 1200);
 document.addEventListener('click', e => { if (e.target.closest('[data-logout]')) { LD = 0; Y.k = 1; Y.o = { tts: 0, kir: 0, big: 0 }; sset('yng', null); apply(); } }, true);
 
-/* ----- Profil: «Qulay oʻqish» kartasi ----- */
+/* ----- Profil «Sozlamalar»: Qulay oʻqish qatorlari ----- */
 const ROW = [['tts', 'Ovozli oʻqish', 'Savol va variantlar oʻzbek tilida ovoz bilan oʻqiladi (ovozi tayyor savollarda karnay belgisi chiqadi)'], ['kir', 'Kirill yozuvi', 'Butun sayt kirill alifbosida koʻrinadi'], ['big', 'Yirik shrift', 'Matn va tugmalar kattaroq']];
-const card = () => `<section class="yng-card"><div class="yng-hd">${window.XD ? XD('salom', 64) : ''}<div><h2>Qulay oʻqish</h2><p>Sozlama faqat sizda ishlaydi va hamma qurilmangizda saqlanadi.</p></div></div>
-  ${ROW.map(([k, h, p]) => `<button class="yng-row" type="button" data-yng="${k}" aria-pressed="${!!Y.o[k]}"><span><b>${h}</b><small>${p}</small></span><i class="yng-sw"></i></button>`).join('')}
-  ${Y.k > 1 ? `<p class="yng-k">Ustozingiz sizga qoʻshimcha vaqt berdi: oʻyinlarda vaqt ${String(Y.k).replace('.', ',')} baravar koʻp.</p>` : ''}</section>`;
-const _pfY = V.profil; V.profil = a => { const h = _pfY(a); if (guest || !SES) return h; sync(); return h + card(); };
+const card = () => `${ROW.map(([k, h, p]) => `<button class="yng-row" type="button" data-yng="${k}" aria-pressed="${!!Y.o[k]}"><span><b>${h}</b><small>${p}</small></span><i class="yng-sw"></i></button>`).join('')}
+  ${Y.k > 1 ? `<p class="yng-k">Ustozingiz sizga qoʻshimcha vaqt berdi: oʻyinlarda vaqt ${String(Y.k).replace('.', ',')} baravar koʻp.</p>` : ''}`;
+const _pfY = V.profil; V.profil = a => { const h = _pfY(a); if (guest || !SES) return h; sync(); return h.replace('<!--soz-->', card()); };   // 20.11: Profil «Sozlamalar» guruhida
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-yng]'); if (!b) return; e.preventDefault();
   const k = b.dataset.yng, o = { ...Y.o, [k]: Y.o[k] ? 0 : 1 }; Y.o = o; sset('yng', JSON.stringify(o)); apply(); b.setAttribute('aria-pressed', String(!!o[k]));

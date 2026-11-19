@@ -85,14 +85,6 @@ document.addEventListener('keydown',function(e){var v=e.target.closest&&e.target
 var _ln9=loginNeed;loginNeed=function(){return _ln9().replace('<h2','<div style="display:grid;justify-items:center;margin:-8px 0 10px">'+XD('salom',110,null,1)+'</div><h2')};
 /* 09.11 (214): kirgan har bir foydalanuvchi profilini ko'radi — «Telegramda ro'yxatdan o'ting» devori yo'q.
    O'qituvchi/admin (talaba statistikasisiz), fanga hali yozilmagan talaba — saytdagi natijalari va Mini App tugmasi bilan. */
-var _pf9=V.profil;V.profil=function(a){if(guest||MEOK)return _pf9(a);
- var res=Object.keys(MYRES).map(function(id){return BY[id]&&{g:BY[id],r:MYRES[id]}}).filter(Boolean),role=ME.staff?(WHO&&WHO.admin?'Admin':'O‘qituvchi'):'Talaba';
- var h='<div class="cd gl pf9"><div class="pf9h">'+XD(ME.staff?'golib':'salom',96,null,1)+'<div><span class="mk9">Sizning doysengiz · '+role+'</span><h1>'+esc(ME.name||'Foydalanuvchi')+'</h1>'+
-  '<p class="sub2">'+(ME.staff?'O‘qituvchi profili: sinflar, seminar va mashqlaringiz shu yerdan.':'Hamma fan ochiq — istalganidan boshlang. Seriya, coin va liga shu profilda yuritiladi.')+'</p>'+
-  '<div class="acts9" style="justify-content:flex-start">'+(ME.staff?'<a class="pill" href="#/sinf">Sinflar</a><a class="ghost9" href="#/creator">Mashqlarim</a>':'<a class="pill" href="#/fanlar">Fanlar</a>')+'<button class="ghost9" data-logout>Chiqish</button></div></div></div></div>';
- h+=hd9('salom','Yechilgan <em>doyselar</em>',res.length?res.length+' ta mashq natijasi':'Hali natija yo‘q — birinchi doyseni oching.');
- if(res.length)h+='<div class="gg">'+res.slice(0,12).map(function(x){return gk(x.g)}).join('')+'</div>';else h+='<a class="pill" href="#/">Doyseni ochish</a>';
- return h};
 /* 09.11 (217): O'rganish = mavzu doyselari (muqovali), Mashq = ixcham mashq ro'yxati (muqovasiz, tur rangida) — bir-birini takrorlamaydi.
    Sahifa nomi <html data-r> ga yoziladi, ko'rinish CSS da. */
 var _rt9=route;route=function(){document.documentElement.dataset.r=(location.hash.replace(/^#\/?/,'').split('/')[0]||'home');return _rt9.apply(this,arguments)};

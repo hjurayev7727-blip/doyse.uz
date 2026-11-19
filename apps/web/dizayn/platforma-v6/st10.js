@@ -41,24 +41,29 @@ document.addEventListener('click',e=>{if(!e.target.closest('[data-ab10]'))return
 
 
 
-/* ----- PROFIL: seriya, XP va coin shu yerda ----- */
+/* ----- PROFIL (20.11, 24-poll 13–20): bitta oq karta (ism, ID, tarif, chiplar, unvon chizig'i) → So'nggi natijalar (5) → Sozlamalar → bitta ro'yxat ----- */
+let PFR=null;   // ustoz darsi ballari (web.dosye.my) — talaba sahifasidagi «Natijalarim» shu yerga ko'chdi
+const pfRuns=()=>{if(PFR===null&&SES){PFR=[];api({a:'web.dosye.my',token:SES}).then(r=>{PFR=(r.runs||[]).filter(x=>x.b!=null);if(/^#\/profil/.test(location.hash))route()}).catch(()=>{})}return PFR||[]};
+const row10=(tag,attr,n,m)=>`<${tag} class="pr20r" ${attr}><b>${n}</b>${m?`<small>${m}</small>`:''}<span aria-hidden="true">›</span></${tag}>`;
 function pf10(){if(!WHO&&!V._wl8){V._wl8=1;whoLoad()}if(typeof apLoad==='function'&&!AP)apLoad();
- const r=rankOf(ME.xp||0),nx=RANKS[RANKS.indexOf(r)+1],role=WHO?.admin?'Admin':ME.staff?'Ustoz':'Talaba',R=Object.keys(MYRES).map(id=>[BY[id],MYRES[id]]).filter(x=>x[0]).slice(0,4),F=fans7();   // 14.11: fan tanlash yo'q — hamma ochiq fan
- const top=top10(esc(ME.name||'Foydalanuvchi'),`${role}${AP?.profile_no?` · ID ${hjno(AP.profile_no)}`:''}${ME.premium?' · Premium faol':' · Bepul tarif'}`,`${esc(r[1])}${nx?`. Keyingi unvongacha ${fmt2(nx[3]-(ME.xp||0))} XP`:''}`,'<a class="bn3 bp3" href="#/reyting">Reytingni ko‘ramiz</a>',
-  '<i data-lg-tg></i>');
+ const r=rankOf(ME.xp||0),i=RANKS.indexOf(r),nx=RANKS[i+1],pc=nx?Math.max(3,Math.round(((ME.xp||0)-r[3])/(nx[3]-r[3])*100)):100,role=WHO?.admin?'Admin':ME.staff?'Ustoz':'Talaba';
+ const N=[...pfRuns().map(x=>[`#/talaba/xulosa/${x.id}`,esc(x.nm),`${x.b} ball · ustoz darsi`]),...Object.keys(MYRES).map(id=>[BY[id],MYRES[id]]).filter(x=>x[0]).map(([g,m])=>[`#/o/${g.id}`,esc(g.title),`${m.ok} / ${m.n} · ${esc((FANS[g.fan]||[''])[0])}`])].slice(0,5);
+ const top=`<section class="sb4x pr20"><span class="pr20a">${av(ME.name||'D')}</span><div><h2>${esc(ME.name||'Foydalanuvchi')}</h2><p class="pr20m">${role}${AP?.profile_no?` · ID ${hjno(AP.profile_no)}`:''} · ${ME.premium?'Premium':'Bepul'}</p>
+  <div class="pr20c"><span>🔥 ${ME.streak||0} kun</span><span>${fmt2(ME.xp||0)} XP</span><span>${fmt2(ME.coin||0)} coin</span>${ME.place?`<span>${ME.place}-o‘rin</span>`:''}</div>
+  <div class="pr20u"><b>${esc(r[1])}${nx?` → ${esc(nx[1])}`:''}</b><i><s style="width:${pc}%"></s></i><small>${nx?`${fmt2(nx[3]-(ME.xp||0))} XP qoldi`:'eng yuqori unvon'}</small></div></div></section>`;
  return pg10('pf10',top,
-  sec9('kor','Ko‘rsatkichlaringiz',cg10([c10('div','',`${ME.streak||0} kun`,'Seriya'),c10('div','',`${fmt2(ME.xp||0)} XP`,'Tajriba'),c10('div','',fmt2(ME.coin||0),'Coin'),c10('a','href="#/reyting"',ME.place?`${ME.place}-o‘rin`:'—','Haftalik reyting')]))+
-  sec9('fan','Fanlar',F.length?`<div class="fg8">${F.map(fanCard8).join('')}</div>`:cg10([c10('a','href="#/fanlar"','Fanlar','Hamma fan ochiq')]))+
-  (R.length?sec9('nat','So‘nggi natijalar',cg10(R.map(([g,m])=>c10('a',`href="#/o/${g.id}"`,esc(g.title),`${m.ok} / ${m.n} · ${esc((FANS[g.fan]||[''])[0])}`)))):'')+
-  sec9('hisob','Hisobingiz',grid9([t9(ME.premium?MINI_PREM:'#/narx',I3.key,ME.premium?'Premium faol':'Premium'),t9('#/nishonlar',I3.ok,'Nishonlar'),t9('#/sertifikat',I3.doc,'Guvohnoma'),t9('#/dokon',I3.key,'Do‘kon'),
-   ME.staff||US7?.ust?t9('#/ustoz',I3.sem,'Ustoz'):'',US7?.ust?tb10('data-stu="acc" data-v="pul"',I3.key,'Ustoz ulushi'):'',US7?.ust?tb10('data-stu="acc" data-v="prof"',I3.doc,'Ustoz sahifam'):'',ME.fio?'':tb10('data-fio10',I3.doc,'Ism-familiyani o‘zgartirish'),t9('https://t.me/doyse_uz_bot/app',I3.go,'Telegram ilovasi'),tb10('data-logout',I3.go,'Chiqish')]))+
+  (N.length?sec9('nat','So‘nggi natijalar',`<div class="pr20l">${N.map(([u,n,m])=>row10('a',`href="${u}"`,n,m)).join('')}</div>`):'')+
+  sec9('soz','Sozlamalar','<div class="pr20l"><!--soz--></div>')+
+  sec9('hisob','Hisob',`<div class="pr20l">${[row10('a','href="#/reyting"','Reyting',ME.place?`${ME.place}-o‘rin`:''),row10('a','href="#/nishonlar"','Nishonlar'),row10('a','href="#/dokon"','Do‘kon'),row10('a','href="#/sertifikat"','Guvohnoma'),
+   row10('a',`href="${ME.premium?MINI_PREM:'#/narx'}"`,ME.premium?'Premium faol':'Premium va narxlar'),
+   ME.staff||US7?.ust?row10('a','href="#/ustoz"','Ustoz studiyasi'):'',US7?.ust?row10('button','data-stu="acc" data-v="pul"','Ustoz ulushi'):'',US7?.ust?row10('button','data-stu="acc" data-v="prof"','Ustoz sahifam'):'',
+   WHO?.admin?row10('a','href="#/admin"','Admin panel ↗'):'',row10('a','href="https://t.me/doyse_uz_bot/app"','Telegram ilovasi'),row10('button','data-logout','Chiqish')].join('')}</div>`)+
   `<p class="nt3 lg4"><a href="/maxfiylik">Maxfiylik siyosati</a> · <a href="/shartlar">Foydalanish shartlari</a> · <button class="lk3b" data-ck4>Cookie sozlamalari</button></p>`)}
 V.profil=()=>guest?loginNeed():pf10();
 // 12.11 (11-qaror): Mini App'dagi «Ismni tuzatish» bilan bir xil amal (me.rename, bir marta) — sayt sessiyasi 'ws:' orqali
 const fio10=name=>api({a:'me.rename',init:'ws:'+SES,name}).then(r=>{if(r.err==='name'){fio7(name,1,fio10,'Ism-familiyani o‘zgartirish','Faqat bir marta o‘zgartiriladi. Keyin — admin orqali.');return}
  if(r.err==='once'){ME.fio=1;rerender();toast('Ism avval tasdiqlangan. Yana o‘zgartirish — admin orqali.');return}
  if(!r.ok){toast('Xato. Qayta urinib ko‘ring.');return}ME.fio=1;ME.name=r.name||name;if(r.stok){STOK=r.stok;sset('dy_stok',r.stok)}rerender();toast('Ism-familiya saqlandi')});
-document.addEventListener('click',e=>{if(e.target.closest('[data-fio10]'))fio7(ME.name,0,fio10,'Ism-familiyani o‘zgartirish','Faqat bir marta o‘zgartiriladi. Keyin — admin orqali.')});
 
 /* A+ ichki sahifalari: sarlavha o'z nomi bilan (st5 ularni ota-tab nomi bilan chiqarardi) */
 const AT10={takrorlash:'Takrorlash',reyting:'Reyting',musobaqa:'Musobaqa',natijalar:'Natijalar',dars:'Guruh darslari'};

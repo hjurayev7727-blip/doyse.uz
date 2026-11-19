@@ -10,20 +10,8 @@
 .ak2-tip{display:flex;gap:12px;align-items:center;padding:10px 16px;border-radius:16px;background:var(--c-surface-2);margin-bottom:18px}
 .ak2-tip p{margin:0;line-height:1.5}
 .ak2-tip a{color:var(--c-brand-text);font-weight:700}
-.ak2-sec h2{font-size:1.25rem;margin:0 0 10px}
-.ak2-cont{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin-bottom:22px}
-.ak2-ct{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:center;padding:10px;border-radius:18px;background:var(--c-surface);box-shadow:var(--c-shadow);color:inherit;text-decoration:none}
-.ak2-ct .ak2-cv{height:76px;border-radius:12px}
-.ak2-ct>div{display:grid;gap:6px}
-.ak2-ct small{color:var(--c-muted)}
 .ak2-bar{display:block;height:6px;border-radius:99px;background:var(--c-surface-3);overflow:hidden}
 .ak2-bar i{display:block;height:100%;background:var(--c-brand);border-radius:inherit}
-.ak2-fl{display:grid;grid-template-columns:1fr minmax(0,420px);gap:20px;align-items:center;padding:22px;border-radius:24px;background:radial-gradient(120% 120% at 100% 0,#3F3C37 0,#1D1C19 60%);color:#fff;margin-bottom:24px;overflow:hidden}
-.ak2 .ak2-fl h2{color:#fff!important;font-size:clamp(1.5rem,3.2vw,2.125rem);margin:6px 0 8px;line-height:1.15}
-.ak2-fl p{margin:0 0 16px;color:rgba(255,255,255,.78)}
-.ak2-fl .ak2-k{color:var(--c-brand)}
-.ak2-fl .ak2-go{background:var(--c-brand);color:var(--c-brand-ink)}
-.ak2-fl .ak2-cv{height:auto;aspect-ratio:16/9}
 .ak2-k{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--c-brand-text)}
 .ak2-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
 .ak2-c{display:grid;grid-template-rows:auto 1fr;border-radius:20px;background:var(--c-surface);box-shadow:var(--c-shadow);overflow:hidden;animation:ak2in .5s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 45ms)}
@@ -39,10 +27,8 @@
 .ak2-cv::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.06) 0 2px,transparent 2px 14px)}
 .ak2-ill{position:absolute;right:-6px;top:54%;transform:translateY(-50%);height:84%;width:auto;z-index:1;filter:drop-shadow(0 6px 14px rgba(0,0,0,.25))}
 .ak2-ill .f{fill:rgba(255,255,255,.16)}.ak2-ill .y{fill:#F5B400;stroke:none}
-.ak2-ct .ak2-ill{height:90%}
 .ak2-cvn{position:relative;z-index:1;max-width:50%;font:800 .9375rem/1.2 var(--sans);text-wrap:balance;text-shadow:0 2px 10px rgba(0,0,0,.3);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .ak2-cv.big .ak2-cvn{font-size:1.25rem}
-.ak2-ct .ak2-cvn,.ak2-ct .ak2-cvt,.ak2-ct .ak2-cvx{display:none}
 .ak2-cv.big{height:220px}
 .ak2-cvt{position:absolute;left:10px;top:10px;z-index:2;font-size:.75rem;font-weight:700;padding:4px 9px;border-radius:99px;background:rgba(0,0,0,.28);backdrop-filter:blur(4px)}
 .ak2-cvx{position:absolute;right:6px;bottom:-6px;z-index:2}
@@ -120,10 +106,10 @@ a.ak2-dr:hover{background:var(--c-surface-2)}
 }
 @media (min-width:901px){.ak2-tg{display:none}}
 @media (max-width:700px){
- .ak2-fl,.ak2-ch{grid-template-columns:1fr}
- .ak2-fl .ak2-cv,.ak2-ch .ak2-cv.big{height:150px}
+ .ak2-ch{grid-template-columns:1fr}
+ .ak2-ch .ak2-cv.big{height:150px}
  .ak2-q{flex-basis:100%}
- .ak2-ct{grid-template-columns:90px 1fr}
+
  .ak2-dr{grid-template-columns:40px 1fr}
  .ak2-dr small{display:none}
  .ak2-pb>span{display:none}
@@ -147,7 +133,6 @@ main#vw:focus,main#vw:focus-visible{outline:0}
 @media (max-width:700px){.ak2-cv.big .ak2-cvn{font-size:1.125rem;max-width:54%}}
 .ak2-cvn{overflow-wrap:normal;word-break:normal;hyphens:none}
 .ak2-cv::before{content:"";position:absolute;right:-30px;top:-40px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(245,180,0,.22),transparent 70%)}
-.ak2-grid:not(.q) .ak2-c[data-fl]{display:none}
 
 /* 15.11 (8-poll): kurs muqovasi — fotoreal rasm (/sayt/muqova/k-<kod>.jpg); rasm yo'q bo'lsa <img> o'chadi va SVG chizma qoladi */
 .ak2-im{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:75% 30%}

@@ -20,19 +20,4 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-df]'
 var _dl8=V.darslar;V.darslar=function(a){return a&&a[1]=='m'&&a[2]?_dl8(a):V.doyse(a)};
 
 /* Profil: Creator studiyasi havolasi (250) */
-var _pf8=V.profil;V.profil=function(a){var h=_pf8(a);if(guest||!MEOK)return h;return h+'<div class="dh8 sub"><h2>Mashqlarim</h2></div><div class="pl8"><a class="glass8" href="#/yarat"><span class="pi8">'+lu('plus',20)+'</span><b>Mashq yaratish</b><small>'+NTUR+' shablon, o‘z savollaringiz</small></a><a class="glass8" href="#/creator"><span class="pi8">'+lu('play',20)+'</span><b>Mashqlarim</b><small>Mashqlaringiz va natijalar</small></a></div>'};
 /* ---------- 09.11 (251–258): rollar = nishonlar; ro'yxatsiz fan tanlash ---------- */
-function badges8(){var b=['<span class="bd8">User</span>'],w=WHO||{},ap=AP&&AP.ok?AP:null;
- if(w.prem)b.push('<span class="bd8 p">DOYSE Premium</span>');
- if(ap&&ap.premium)b.push('<span class="bd8 p">A+ Premium'+(ap.premium_until?' · '+String(ap.premium_until).slice(0,10).split('-').reverse().join('.'):'')+'</span>');
- if(w.creator||w.prem)b.push('<a class="bd8 c" href="#/creator">Ustoz</a>');
- if(w.admin)b.push('<span class="bd8 a">Admin</span>');
- return '<div class="bds8">'+b.join('')+'</div>'}
-var _pf10=V.profil;V.profil=function(a){if(guest)return _pf10(a);if(typeof apLoad=='function')apLoad();if(!WHO&&typeof whoLoad=='function'&&!V._wl8){V._wl8=1;whoLoad()}
- var F=(STATS.fans||[]).filter(function(f){return f.st==='open'}),fj='<div class="fj8"><b>Qaysi fandan boshlaymiz?</b><div class="fchip8">'+F.map(function(f){return '<button class="fc8" data-join="'+f.id+'"><i style="background:'+((FANS[f.id]||[])[1]||'#999')+'"></i>'+esc(f.n)+'</button>'}).join('')+'</div></div>';
- if(!MEOK&&!ME.staff)return '<div class="cd gl pf9"><div class="pf9h">'+XD('salom',96,null,1)+'<div><h1>'+esc(ME.name||'Foydalanuvchi')+'</h1>'+badges8()+'</div></div>'+fj+
-   '<div class="acts9" style="justify-content:flex-start;margin-top:14px"><button class="ghost9" data-logout>Chiqish</button></div></div>';
- var h=_pf10(a),i=h.indexOf('</h1>');h=i<0?h:h.slice(0,i+5)+badges8()+h.slice(i+5);
- return !MEOK&&ME.staff?h+'<div class="cd gl" style="margin-top:14px">'+fj+'</div>':h};   // 10.11: ustoz ham o'quvchi — fanga 1 bosishda
-document.addEventListener('click',function(e){var b=e.target.closest('[data-join]');if(!b||!SES)return;e.stopPropagation();b.disabled=true;
- api({a:'web.join',token:SES,fan:b.dataset.join}).then(function(r){if(r.err){b.disabled=false;toast(r.err=='staff'?'O‘qituvchi profili fanga yozilmaydi':'Fan ochilmadi, qayta urinib ko‘ring');return}toast('Tayyor! Seriya va liga shu fanda yuritiladi.');boot(false)})},true);

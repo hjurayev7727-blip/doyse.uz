@@ -5,7 +5,7 @@
 
 /* ----- 1. TALABA: sarlavha va pill tablar (16-poll 8) ----- */
 // 11.11 UX: 6 tab → 3 (Bugun · Fanlar · Mashq). Kazus — Mashq ichida, Video — Fanlar ichida, Seminar — Bugun ichida; eski havolalar ishlaydi.
-const TT8=[['u','#/talaba','Bugun'],['f','#/talaba/fanlar','Fanlar'],['m','#/talaba/mashq','Mashq']];   // 12.11: talaba sahifasining tablari (st10)
+const TT8=[['u','#/talaba','Bugun'],['f','#/fanlar','Fanlar'],['m','#/talaba/mashq','Mashq']];   // 12.11: talaba sahifasining tablari (st10)
 const talH8=(cur,h)=>`<header class="rh4 th8"><span class="k3">Talaba</span><h1>${h}</h1><nav class="tl3 tb8" aria-label="Talaba bo‘limlari">${TT8.map(([k,u,n])=>`<a href="${u}"${k===cur?' aria-current="page"':''}>${n}</a>`).join('')}</nav></header>`;
 const wrap8=(cls,head,body)=>{setTimeout(fx2,0);return `<div class="v2 v3 rp4 ${cls}">${head}${body}${foot2()}</div>`};
 const noHead8=h=>h.replace(/^<div class="dh8 top8">[\s\S]*?<div class="stabs" role="tablist">[\s\S]*?<\/div>/,'');

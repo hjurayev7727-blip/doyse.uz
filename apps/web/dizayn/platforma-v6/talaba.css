@@ -2,7 +2,7 @@
 /* 14.11 Talaba «Dosye stoli» — talaba.js. Hamma klass «dsy-» bilan (saytdagi eski klasslar bilan to'qnashmasin). */
 .dsy,#dsy-ef{--dsy-tx:#1D1C19;--dsy-mu:#57534C;--dsy-sf2:#FFF6DE;--dsy-sf3:#F7ECCD;--dsy-ln:rgba(29,28,25,.12);--dsy-ln2:rgba(29,28,25,.2);--dsy-y:#F5B400;--dsy-yd:#C98F00;--dsy-ok:#1E9E57;--dsy-no:#E5484D;--dsy-bo:cubic-bezier(.34,1.56,.64,1);
  --dsy-tanish:#D9D4CB;--dsy-notes:#D9D4CB;--dsy-video:#E5484D;--dsy-zanjir:#625D55;--dsy-nazorat:#1D1C19;--dsy-sem:#F5B400;--dsy-kazus:#B4231B;--dsy-metod:#12A27A;--dsy-sorov:#F97316;--dsy-uy:#1E9E57;color:var(--c-text,#1D1C19)}
-.dsy-card,.dsy-scr,.dsy-dh,.dsy-stat,.dsy-fc,.dsy-ph,.dsy-shs,.dsy-mine,.dsy-b,.dsy-chip,.dsy-tab{color:var(--dsy-tx)}
+.dsy-card,.dsy-scr,.dsy-dh,.dsy-fc,.dsy-ph,.dsy-shs,.dsy-mine,.dsy-b,.dsy-chip,.dsy-tab{color:var(--dsy-tx)}
 .dsy-b.dsy-nv,.dsy-b.dsy-gr,.dsy-b.dsy-rd,.dsy-tab.dsy-on,.dsy-chip.dsy-live{color:#fff}
 .dsy h1,.dsy h2,.dsy h3,#dsy-ef h2{margin:0;letter-spacing:-.02em;line-height:1.1;font-weight:900}
 .dsy-w{max-width:1240px;margin:0 auto;padding:0 20px}
@@ -29,14 +29,9 @@
 .dsy-tc b{position:absolute;left:50%;bottom:100%;transform:translateX(-50%);background:#fff;border:3px solid var(--dsy-tx);border-radius:12px;padding:1px 8px;font-size:.75rem;white-space:nowrap}
 .dsy-rm>.dsy-bell{position:absolute;width:7.5%;height:auto;transform-origin:50% 8%;animation:dsyring .8s ease-in-out infinite}
 .dsy-glow{animation:dsytw 2.4s ease-in-out infinite}
-.dsy-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:18px}
-.dsy-stat{display:flex;align-items:center;gap:10px;background:#fff;border:3px solid var(--dsy-tx);border-radius:18px;padding:10px 12px;box-shadow:0 4px 0 var(--dsy-tx)}
-.dsy-stat i,.dsy-tip i,.dsy-pl i{flex:none;display:grid;place-items:center;background:var(--c);color:#fff}
-.dsy-stat i{width:36px;height:36px;border-radius:12px}.dsy-stat b{display:block;font-size:1.1875rem;line-height:1}.dsy-stat span{font-size:.75rem;color:var(--dsy-mu)}
-.dsy-two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.dsy-pl i{flex:none;display:grid;place-items:center;background:var(--c);color:#fff}
 .dsy-card{display:block;background:#fff;border:3px solid var(--dsy-tx);border-radius:24px;box-shadow:0 6px 0 var(--dsy-tx);padding:18px;color:inherit;text-decoration:none;font:inherit;text-align:left;transition:transform .15s var(--dsy-bo)}
 .dsy-hv{cursor:pointer}.dsy-hv:hover{transform:translateY(-4px) rotate(-.4deg)}
-.dsy-tip{display:flex;gap:14px;align-items:center}.dsy-tip i{width:54px;height:54px;border-radius:18px;box-shadow:0 4px 0 rgba(0,0,0,.25)}.dsy-tip h3{font-size:1.0312rem;flex:1}
 .dsy-sh{display:flex;align-items:center;gap:14px;margin-bottom:10px;flex-wrap:wrap}.dsy-sh h2{font-size:clamp(1.5rem,2.6vw,2.125rem);margin-right:auto}
 .dsy-tabs{display:flex;gap:8px}.dsy-tab{border:2px solid var(--dsy-ln2);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-weight:800;font-size:.8438rem;cursor:pointer;color:var(--dsy-tx)}.dsy-tab.dsy-on{background:var(--dsy-tx);color:#fff;border-color:var(--dsy-tx)}
 .dsy-row{display:flex;gap:16px;overflow-x:auto;padding:34px 4px 16px;scroll-snap-type:x proximity;scrollbar-width:thin}
@@ -54,12 +49,8 @@
 .dsy-fpan{margin-top:16px;animation:dsypop .35s var(--dsy-bo) both}
 .dsy-li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:2px solid var(--dsy-ln);color:inherit;text-decoration:none}.dsy-li:last-child{border:0}.dsy-li b{flex:1}
 .dsy-num{flex:none;width:30px;height:30px;border-radius:10px;background:var(--dsy-sf3);display:grid;place-items:center;font-weight:900;font-size:.8125rem}.dsy-num.dsy-d{background:var(--dsy-ok);color:#fff}
-.dsy-play{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:14px}
+.dsy-play{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:14px}
 .dsy-pl{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding:20px 12px}.dsy-pl i{width:66px;height:66px;border-radius:22px;box-shadow:0 5px 0 rgba(0,0,0,.28)}
-.dsy-heat{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}.dsy-hc{width:62px;border-radius:12px;padding:6px 4px;text-align:center;font-weight:900;color:#fff;background:var(--c)}.dsy-hc span{display:block;font-size:.75rem;font-weight:700;overflow:hidden;white-space:nowrap}
-.dsy-cmp{display:flex;gap:18px;flex-wrap:wrap}.dsy-cmp b{font-size:1.625rem;display:block;line-height:1}.dsy-cmp span{font-size:.7812rem;color:var(--dsy-mu)}
-.dsy-rk{display:flex;gap:6px;margin:10px 0 14px}.dsy-rk span{flex:1;text-align:center;padding:8px 4px;border-radius:12px;background:var(--dsy-sf3);font-weight:800;font-size:.7812rem;color:var(--dsy-mu)}.dsy-rk .dsy-on{background:var(--dsy-y);color:var(--dsy-tx)}
-.dsy-more{display:flex;gap:8px;flex-wrap:wrap;padding:30px 0 70px}
 /* dosye ichi */
 .dsy-ed{padding-top:20px;padding-bottom:70px}.dsy-back{display:inline-flex;align-items:center;gap:6px;font-weight:800;padding:8px 0;color:var(--c-muted,#57534C);text-decoration:none}
 .dsy-dh{display:grid;grid-template-columns:1fr auto auto;gap:20px;align-items:center;margin:34px 0 26px;background:#FFF6DE;border:4px solid var(--dsy-tx);border-radius:8px 28px 28px 28px;padding:24px 26px;box-shadow:0 8px 0 var(--dsy-tx);position:relative}
@@ -113,7 +104,7 @@ a.dsy-fc,.dsy-fc[data-play]{cursor:pointer}
 @keyframes dsyhop{50%{transform:translateY(-22px)}}
 @media (max-width:860px){
  .dsy-stage{grid-template-columns:minmax(0,1fr);padding:14px 14px 18px}.dsy-stage .dsy-rm{order:-1;max-width:300px}.dsy-scr{margin-top:20px;padding:20px 18px}.dsy-b.dsy-lg{width:100%}.dsy-code input{max-width:none}
- .dsy-strip{grid-template-columns:1fr 1fr}.dsy-strip .dsy-stat:last-child,.dsy-play .dsy-pl:last-child{grid-column:span 2}.dsy-two{grid-template-columns:1fr}.dsy-play{grid-template-columns:1fr 1fr}
+ .dsy-play{grid-template-columns:1fr 1fr}.dsy-g5 .dsy-all{grid-column:span 2}
  .dsy-grid{grid-template-columns:1fr 1fr;gap:12px}.dsy-fan{padding:12px}.dsy-fcv{height:64px}.dsy-fan h3{font-size:.9375rem}
  .dsy-dh{grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:20px 16px;align-items:start}.dsy-ust{display:none}.dsy-ring{width:62px;height:62px;border-width:3px}.dsy-ring b{width:42px;height:42px;font-size:.8125rem;border-width:2px}.dsy-dh .dsy-cta{grid-column:1/-1}
  .dsy-film{padding:14px 12px}.dsy-film:before,.dsy-film:after{display:none}.dsy-track{flex-direction:column;min-width:0}.dsy-fc,.dsy-fc.dsy-now{width:100%}
@@ -122,7 +113,7 @@ a.dsy-fc,.dsy-fc[data-play]{cursor:pointer}
 @media (prefers-reduced-motion:reduce){.dsy *,#dsy-ef *,.dsy-stp *{animation:none!important;transition:none!important}}
 
 .dsy-card .dsy-mu,.dsy-scr .dsy-mu,.dsy-dh .dsy-mu,.dsy-ph .dsy-mu{color:#57534C}
-.dsy :is(.dsy-card,.dsy-scr,.dsy-dh,.dsy-stat,.dsy-fc,.dsy-mine,.dsy-fpan) :is(h1,h2,h3,b,strong){color:var(--dsy-tx)}.dsy .dsy-fc .dsy-hd,.dsy .dsy-cv,.dsy .dsy-cv span{color:#fff}.dsy .dsy-hc,.dsy .dsy-hc span{color:#fff}.dsy .dsy-bx{color:#fff}
+.dsy :is(.dsy-card,.dsy-scr,.dsy-dh,.dsy-fc,.dsy-mine,.dsy-fpan) :is(h1,h2,h3,b,strong){color:var(--dsy-tx)}.dsy .dsy-fc .dsy-hd,.dsy .dsy-cv,.dsy .dsy-cv span{color:#fff}.dsy .dsy-bx{color:#fff}
 #dsy-ef :is(h2,b){color:var(--dsy-tx)}#dsy-ef .dsy-phb,#dsy-ef .dsy-phb b{color:#fff}#dsy-ef .dsy-phb b{color:var(--dsy-tx)}
 
 /* 16.11 kech (egasi: «fanlar va mavzular bo'yicha fon uchun rasmlar qilingan edi»): fan kartasida muqova (st12 cov12; rasm yo'q bo'lsa rang + ikonka qoladi), mavzu qatorida mavzu rasmi */

@@ -14,9 +14,9 @@ const _bootK=boot;boot=function(f){let w=GLW;try{w=w||sessionStorage.getItem('dy
  return _bootK(f)};
 
 const fioBad14=n=>!/^\p{L}[\p{L}'’‘ʻʼ`-]+(\s+\p{L}[\p{L}'’‘ʻʼ`-]+)+$/u.test(String(n||'').trim());
-const fioBar14=()=>guest||!SES||ME.staff||ME.fio||!fioBad14(ME.name)?'':'<section class="gi9 gs8 fio14" data-fio14><p><b>Ism-familiyangizni to‘liq yozing.</b> Reyting, jurnal va sertifikatda shu ism ko‘rinadi.</p><span><input maxlength="60" autocomplete="name" placeholder="Masalan: Aliyev Vali" aria-label="Ism-familiya"><button class="pill" data-fio14s>Saqlash</button></span></section>';
+const fioBar14=pf=>guest||!SES||ME.staff||ME.fio||!pf&&!fioBad14(ME.name)?'':`<section class="gi9 gs8 fio14" data-fio14><p><b>Ism-familiyangizni to‘liq yozing.</b> Reyting, jurnal va sertifikatda shu ism ko‘rinadi.</p><span><input maxlength="60" autocomplete="name" placeholder="Masalan: Aliyev Vali" aria-label="Ism-familiya" value="${pf&&!fioBad14(ME.name)?esc(ME.name):''}"><button class="pill" data-fio14s>Saqlash</button></span></section>`;
 
-const _pfK=V.profil;V.profil=a=>fioBar14()+_pfK(a);
+const _pfK=V.profil;V.profil=a=>fioBar14(1)+_pfK(a);   // 20.11 (24-poll 18): profilda ism tasdiqlanmaguncha chiqadi
 const fioSend14=()=>{const i=document.querySelector('[data-fio14] input'),n=i?.value.trim();if(!i)return;if(fioBad14(n)){toast('Ism va familiyani to‘liq yozing — masalan: Aliyev Vali');i.focus();return}fio10(n)};
 document.addEventListener('click',e=>{if(e.target.closest('[data-fio14s]'))fioSend14()});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.closest('[data-fio14]'))fioSend14()});

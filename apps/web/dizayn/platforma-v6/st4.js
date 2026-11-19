@@ -53,7 +53,7 @@ function pf4(){if(!WHO&&!V._wl8){V._wl8=1;whoLoad()}if(typeof apLoad==='function
  let h=`<section class="pf4"><span class="pa4">${esc(((ME.name||'D').trim()[0]||'D').toUpperCase())}</span><div><h1>${esc(ME.name||'Foydalanuvchi')}</h1><p>${role}${AP?.profile_no?` · ID ${hjno(AP.profile_no)}`:''}${ME.premium?' · <b>Premium</b>':''}</p></div></section>`;
  h+=`<div class="kp4"><div><b>${r[2]} ${esc(r[1])}</b><small>unvon</small></div><div><b>🔥 ${ME.streak||0}</b><small>seriya</small></div><div><b>${fmt2(ME.xp||0)}</b><small>XP</small></div></div>`+
   `${nx?`<div class="nx4"><i style="width:${pc}%"></i></div><p class="nt3">Keyingi unvon «${esc(nx[1])}»: yana ${fmt2(nx[3]-(ME.xp||0))} XP</p>`:''}`;
- h+=`<h3 class="sl4">Fanlar</h3><div class="pr4">${F.length?F.map(f=>row4('#/doyse',esc(f.n),`${fanTopics(f.id).length} ta doyse`)).join(''):row4('#/fanlar','Fanlar','Hamma fan ochiq')}</div>`;
+ h+=`<h3 class="sl4">Fanlar</h3><div class="pr4">${F.length?F.map(f=>row4('#/fanlar',esc(f.n),`${fanTopics(f.id).length} ta doyse`)).join(''):row4('#/fanlar','Fanlar','Hamma fan ochiq')}</div>`;
  h+=`<h3 class="sl4">Natijalar</h3><div class="pr4">${row4('#/reyting','Haftalik reyting',ME.place?`${ME.place}-o‘rin`:'Bu hafta to‘plagan XP bo‘yicha')}${R.length?R.slice(0,5).map(([g,m])=>row4(`#/o/${g.id}`,esc(g.title),esc((FANS[g.fan]||[''])[0]),`<em class="sc4">${m.ok}/${m.n}</em>`)).join(''):''}</div>`;
  h+=`<h3 class="sl4">Premium</h3><div class="pr4">${ME.premium?row4(MINI_PREM,'Premium faol','A+ va barcha fanlar ochiq'):row4('#/narx','Bepul tarif','Premium: chuqur o‘qish, to‘liq video, simulyatsiya')}</div>`;
  if(ME.staff)h+=`<h3 class="sl4">Ustoz vositalari</h3><div class="pr4">${row4('#/ustoz','Seminar va sinflar','Doska, pult, jurnal')}${row4('#/creator','Mashqlarim','Yaratish va statistika')}</div>`;
@@ -94,5 +94,3 @@ if(!ckGet())setTimeout(()=>ck4(1),1200);
 /* fanlar bloki matni (ustoz ohangi) */
 const _fans4=fans2;fans2=()=>_fans4().replace('<p>Har fanning o‘z savollar banki va mavzulari bor.</p>','');
 
-/* 16-poll (5): Narxlar — avatar menyusida (shishadan olindi) */
-document.addEventListener('click',e=>{if(!e.target.closest('[data-acc]'))return;setTimeout(()=>{const m=document.querySelector('.acc19m');if(m&&!m.querySelector('[href="#/narx"]'))m.querySelector('a[href="#/profil"]')?.insertAdjacentHTML('afterend','<a role="menuitem" href="#/narx">Narxlar</a>')},0)});

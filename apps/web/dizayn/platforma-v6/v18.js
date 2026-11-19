@@ -29,7 +29,7 @@ let DCODE='',DSTU=false;   // kiritilgan seminar kodi; ustozning «Talaba ko‘z
 const isTeach=()=>!guest&&!!WHO?.creator;
 function darsHead(tab){const tb=(k,go,n)=>`<button role="tab" data-go="${go}" aria-selected="${tab===k}">${n}</button>`;
  return `<div class="dh8 top8"><div><h1>Dars</h1></div>${isTeach()&&tab==='s'?`<button class="ghost" data-dview>${DSTU?'Ustoz ko‘rinishiga qaytish':'Talaba ko‘zi bilan'}</button>`:''}</div>`+
-  `<div class="stabs" role="tablist">${tb('s','#/dars','Seminar')}${tb('m','#/doyse','Fanlar')}${tb('o','#/kashf','Mashqlar')}</div>`}
+  `<div class="stabs" role="tablist">${tb('s','#/dars','Seminar')}${tb('m','#/fanlar','Fanlar')}${tb('o','#/kashf','Mashqlar')}</div>`}
 function oqishHead(tab){const fans=(STATS.fans||[]).filter(f=>f.st==='open');   // 14.11: «Tez kunda» fanlari faqat katalogda (#/fanlar) — bu yerda 29 ta yorliq bo'lib ketmasin
  if(!DF||OPENF.indexOf(DF)<0)DF=OPENF[0]||'';
  return darsHead(tab)+`<div class="fchip8">${fans.map(f=>{const on=f.st==='open';return `<button class="fc8${f.id===DF?' on':''}${on?'':' soon'}" style="--c:${fanColor(f.id)}"${on?` data-df="${f.id}"`:' disabled title="Tayyorlanmoqda"'}><i style="background:${fanColor(f.id)}"></i>${esc(f.n)}${on?'':' · tez kunda'}</button>`}).join('')}</div>`}

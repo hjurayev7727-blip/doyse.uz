@@ -1,6 +1,6 @@
 /* ---------- 14.11.2026: TALABA «DOSYE STOLI» (24 + 20 + 20-poll; namuna DOYSE/TALABA-DOSYE-NAMUNA-v3-1411.html tasdiqlangan).
    Stol: chapda karta (tizim tanlaydi: jonli dars → vazifa muddati → mavzu davomi → takror) + kod maydoni, o'ngda izometrik kabinet
-   (unvonga qarab boyiydi). Ostida: statistika, Dosyelarim (Ochiq/Yopilgan), Fanlar, Mashq maydoni, Natijalarim, Yana.
+   (unvonga qarab boyiydi). Ostida (20.11): Fanlar (4 + «Hamma fanlar»), Mashq maydoni, Dosyelarim.
    Dosye = ustoz darsi (o'tkazish, src/dosye.mjs) yoki fan mavzusi; ichi — ustoz tasmasi (o'qish rejimi), o'tilgan bosqichga muhr.
    Efir: talaba kod bilan jonli xonaga kiradi (#/live, eski pleyer); kazus/metodika bosqichida pleyer ustida o'z ekrani chiqadi.
    Klasslar «dsy-» prefiksi bilan; «oʻyin» U+02BB bilan — build «mashq»ga almashtirmaydi. Eski st8/st9/st10 talaba qatlami olib tashlandi. ---------- */
@@ -20,7 +20,6 @@ const IC = { play: '<path d="M7 4l13 8-13 8z" fill="currentColor"/>', back: '<pa
 const ic = (k, s) => svg(IC[k] || window.TQ?.IC[k] || IC.zanjir, s);
 const GN = { quiz: 'Viktorina', tasnif: 'Tasnif', xotira: 'Xotira' };   // 14.11: kartada xom «quiz» chiqardi — O'yinlar oynasidagi nomlar
 const T = { tanish: 'Tanishish', zanjir: 'Oʻyin', nazorat: 'Nazorat', sorov: 'Soʻrov', kazus: 'Kazus', metod: 'Metodika', video: 'Video', notes: 'Notes', uy: 'Uyga vazifa', sem: 'Seminar', taqdim: 'Taqdimot', ochiq: 'Ochiq javob', ovoz: 'Soʻrovnoma', bulut: 'Soʻz buluti', belgi: 'Belgilash', jadval: 'Jadval' };
-const RK = ['Bronza', 'Kumush', 'Oltin', 'Olmos'];
 let DY = null, SEEN = null, XUL = {}, EFT = 0, EFS = null;
 const rkI = () => Math.max(0, Math.min(3, RANKS.indexOf(rankOf(ME.xp || 0))));
 const fanN = id => esc((FANS[id] || [id])[0]);
@@ -88,7 +87,7 @@ function stage() {
   return { tab: d[0] ? 'Davom etish' : 'Boshlaymiz', h: esc(t.title), chips: `<span class="dsy-chip">${fanN(t.fan)}</span>${d[1] ? `<span class="dsy-chip dsy-ok">${Math.round(d[0] / d[1] * 100)}%</span>` : ''}`, cta: `<a class="dsy-b dsy-lg" href="#/talaba/dosye/t${t.k}">${ic('play')} ${d[0] ? 'Davom etamiz' : 'Boshlaymiz'}</a>` };
 }
 // 18.11: «Mashq maydoni» kartalariga mavjud 3D bannerlar (sayt/r17/b-*.webp)
-const PLIM = { '#/mashq-blits': 'b-mashq-blits', '#/mashq-aqlli': 'b-mashq-aqlli', '#/duel': 'b-duel', '#/imtihon': 'b-imtihon', '#/kashf': 'b-kashf' };
+const PLIM = { '#/mashq-blits': 'b-mashq-blits', '#/mashq-aqlli': 'b-mashq-aqlli', '#/duel': 'b-duel', '#/imtihon': 'b-imtihon', '#/kunlik': 'b-vazifa', '#/kashf': 'b-kashf' };
 const mini = L => `<div class="dsy-mini">${L.map(s => `<i class="${s.done ? 'dsy-d' : ''}" style="--c:var(--dsy-${s.t})"></i>`).join('')}</div>`;
 function folders(cl) {
   const R = DY.runs.filter(r => runDone(r) === cl).map(r => ({ h: `#/talaba/dosye/r${r.id}`, tab: r.tags?.[0] || 'Ustoz', dark: 1, fan: r.fanN || '', nm: r.nm, c: '#1D1C19', ic: 'sem', L: (r.sgL || []).map(s => ({ t: s.t, done: 1 })), foot: cl ? new Date(r.ts).toLocaleDateString('uz') : (r.tasks || []).find(t => t.open && t.best == null) ? `<span class="dsy-chip dsy-due">${ic('bell', 15)} vazifa</span>` : `<span class="dsy-chip">${r.b ?? '—'}</span>` }));
@@ -97,34 +96,24 @@ function folders(cl) {
   if (!L.length) return `<p class="dsy-mu">${cl ? 'Hali yopilgan dosye yoʻq.' : 'Ochiq dosye yoʻq — fanlardan mavzu tanlang.'}</p>`;
   return `<div class="dsy-row">${L.map(f => `<a class="dsy-card dsy-hv dsy-fol${cl ? ' dsy-cl' : ''}" href="${f.h}" data-tab="${esc(f.tab)}"${f.dark ? ' style="--c:#1D1C19;--tc:#fff"' : ''}><div class="dsy-cv${f.fid ? ' dsy-im' : ''}" style="--fc:${f.c}${f.fid ? `;--im:url(/sayt/muqova/${f.fid}.webp?v=${IMH})` : ''}">${ic(f.ic, 92)}<span>${esc(f.fan)}</span></div>${cl ? imp('YOPILDI', 'dsy-ink') : ''}<h3>${f.nm}</h3>${mini(f.L)}<div class="dsy-ft">${f.foot}<span class="dsy-b dsy-sm${cl ? ' dsy-wh' : ''}">Ochish</span></div></a>`).join('')}</div>`;
 }
-function natija() {
-  const R = DY.runs.filter(r => r.b != null).slice(0, 10).reverse(), mine = R.length ? Math.round(R.reduce((a, r) => a + r.b, 0) / R.length) : null, cls = R.length ? Math.round(R.reduce((a, r) => a + r.acc, 0) / R.length) : null, last = DY.runs.find(r => r.place);
-  const hue = v => (v >= 75 ? '#1E9E57' : v >= 55 ? '#F5B400' : '#E5484D'), i = rkI(), nx = RANKS[i + 1];
-  return `<div class="dsy-two"><div class="dsy-card">${guest ? '<p class="dsy-mu">Natijalar ustoz jurnaliga tushishi uchun kiring.</p><button class="dsy-b" data-login>Kirish</button>' : R.length ? `<div class="dsy-heat">${R.map(r => `<div class="dsy-hc" style="--c:${hue(r.b)}" title="${esc(r.nm)}">${r.b}<span>${esc(r.nm.slice(0, 10))}</span></div>`).join('')}</div>
-    <div class="dsy-cmp"><div><b>${mine}</b><span>Men</span></div><div><b>${cls}</b><span>Sinf</span></div>${last ? `<div><b>${last.place} / ${last.n}</b><span>Oxirgi darsda</span></div>` : ''}</div>` : '<p class="dsy-mu">Ustoz darsida qatnashsangiz, ballaringiz shu yerda chiqadi.</p>'}</div>
-   <div class="dsy-card"><h3>Unvon: ${RK[i]}</h3>${nx ? `<p class="dsy-mu">${RK[i + 1]}gacha ${fmt(nx[3] - (ME.xp || 0))} XP</p>` : ''}<div class="dsy-rk">${RK.map((x, j) => `<span class="${j === i ? 'dsy-on' : ''}">${x}</span>`).join('')}</div>
-    <div class="dsy-cta">${[['#/reyting', 'Reyting'], ['#/nishonlar', 'Nishonlar'], ['#/dokon', 'Doʻkon']].map(x => `<a class="dsy-b dsy-sm dsy-wh" href="${x[0]}">${x[1]}</a>`).join('')}</div></div></div>`;
-}
+// 20.11 (24-poll 1–12): Sahna → 4 fan + «Hamma fanlar» → Mashq maydoni → Dosyelarim (bo'sh bo'lsa yashirin). Raqamlar, Natijalarim va «Yana» qatori — profilda/olib tashlandi
 function stol(anc) {
   if (!DY) dyLoad();
-  const g = stage(), seals = Object.keys(MYRES).length, st = (c, k, v, l) => `<div class="dsy-stat"><i style="--c:${c}">${ic(k)}</i><div><b>${v}</b><span>${l}</span></div></div>`;
-  const F = (STATS.fans || []).filter(f => f.st === 'open'), f = F.find(x => x.id === DY?.fan);
-  const PL = [['#F97316', 'blits', 'Blits', '#/mashq-blits'], ['#625D55', 'brain', 'Aqlli mashq', '#/mashq-aqlli'], ['#B4231B', 'duel', 'Duel', '#/duel'], ['#12A27A', 'nazorat', 'Fan imtihoni', '#/imtihon'], ['#1D1C19', 'all', 'Hamma oʻyinlar', '#/kashf']];
+  const g = stage(), O = (STATS.fans || []).filter(f => f.st === 'open');
+  const F = [...O].sort((x, y) => fanPct(y.id) - fanPct(x.id) || (x.kurs || 1) - (y.kurs || 1)).slice(0, 4), f = F.find(x => x.id === DY?.fan);   // faollik bo'yicha, keyin 1-kurs
+  const PL = [['#F97316', 'blits', 'Blits', '#/mashq-blits'], ['#625D55', 'brain', 'Aqlli mashq', '#/mashq-aqlli'], ['#B4231B', 'duel', 'Duel', '#/duel'], ['#12A27A', 'nazorat', 'Fan imtihoni', '#/imtihon'], ['#F5B400', 'fire', 'Kun testi', '#/kunlik'], ['#1D1C19', 'all', 'Hamma oʻyinlar', '#/kashf']];
+  const dos = DY?.wait ? '' : DY.runs.length || TP.some(t => tpProg(t)[0] > 0) ? `<section id="dsy-dosyelar"><div class="dsy-sh"><h2>Dosyelarim</h2><div class="dsy-tabs">${[['', 'Ochiq'], ['cl', 'Yopilgan']].map(x => `<button class="dsy-tab${(DY.cl ? 'cl' : '') === x[0] ? ' dsy-on' : ''}" data-dsy="cl" data-v="${x[0]}">${x[1]}</button>`).join('')}</div></div>${folders(!!DY.cl)}</section>` : '';
   if (anc) setTimeout(() => document.getElementById('dsy-' + anc)?.scrollIntoView(), 60);
   return `<div class="dsy">
   <div class="dsy-w"><section id="dsy-sahna" class="dsy-sec0"><div class="dsy-stage">
     <div class="dsy-scr" data-tab="${g.tab}"><h1>${g.h}</h1><div class="dsy-meta">${g.chips}</div><div class="dsy-cta">${g.cta}</div>
      <form class="dsy-code" data-dsy="kod"><input name="kod" maxlength="6" autocomplete="off" autocapitalize="characters" placeholder="KOD" aria-label="Dars, seminar yoki sinf kodi"><button class="dsy-b dsy-nv">Kirish</button></form></div>
-    ${room(rkI(), !!g.live, g.ust || '')}</div>
-   <div class="dsy-strip">${st('#F97316', 'fire', `${ME.streak || 0} kun`, 'Seriya')}${st('#625D55', 'xp', fmt(ME.xp || 0), 'XP')}${st('#F5B400', 'coin', fmt(ME.coin || 0), 'Coin')}${st('#12A27A', 'medal', RK[rkI()], 'Unvon')}${st('#1E9E57', 'seal', seals, 'Muhr')}</div>
-   <div class="dsy-two"><a class="dsy-card dsy-tip" href="#/kunlik"><i style="--c:#F97316">${ic('blits', 26)}</i><h3>Kun testi va Kunning ishi</h3><span class="dsy-b dsy-sm">Boshlash</span></a>
-    <a class="dsy-card dsy-tip" href="#/mashq-aqlli"><i style="--c:#625D55">${ic('brain', 26)}</i><h3>Zaif mavzular — qisqa takror</h3><span class="dsy-b dsy-sm dsy-wh">Takrorlash</span></a></div></section>
-  <section id="dsy-dosyelar"><div class="dsy-sh"><h2>Dosyelarim</h2><div class="dsy-tabs">${[['', 'Ochiq'], ['cl', 'Yopilgan']].map(x => `<button class="dsy-tab${(DY?.cl ? 'cl' : '') === x[0] ? ' dsy-on' : ''}" data-dsy="cl" data-v="${x[0]}">${x[1]}</button>`).join('')}</div></div>${DY?.wait ? '<p class="dsy-mu">Yuklanmoqda…</p>' : folders(!!DY.cl)}</section>
-  <section id="dsy-fanlar"><div class="dsy-sh"><h2>Fanlar</h2></div><div class="dsy-grid">${F.map(x => { const pc = fanPct(x.id); return `<button class="dsy-card dsy-hv dsy-fan${f === x ? ' dsy-on' : ''}" data-dsy="fan" data-k="${x.id}"><div class="dsy-fcv" style="--c:${fanColor(x.id)}">${cov12(x.id, fanColor(x.id), fanIcon(x.id, 40))}</div><h3>${fanN(x.id)}</h3><div class="dsy-bar"><i style="width:${pc}%"></i></div><span class="dsy-mu">${fanTopics(x.id).length} mavzu · ${pc}%</span></button>`; }).join('')}</div>
+    ${room(rkI(), !!g.live, g.ust || '')}</div></section>
+  <section id="dsy-fanlar"><div class="dsy-sh"><h2>Fanlar</h2></div><div class="dsy-grid dsy-g5">${F.map(x => { const pc = fanPct(x.id); return `<button class="dsy-card dsy-hv dsy-fan${f === x ? ' dsy-on' : ''}" data-dsy="fan" data-k="${x.id}"><div class="dsy-fcv" style="--c:${fanColor(x.id)}">${cov12(x.id, fanColor(x.id), fanIcon(x.id, 40))}</div><h3>${fanN(x.id)}</h3><div class="dsy-bar"><i style="width:${pc}%"></i></div><span class="dsy-mu">${fanTopics(x.id).length} mavzu · ${pc}%</span></button>`; }).join('')}
+    <a class="dsy-card dsy-hv dsy-pl dsy-all" href="#/fanlar"><i style="--c:#1D1C19">${ic('all', 34)}</i><b>Hamma fanlar</b><span class="dsy-mu">${O.length} fan</span></a></div>
    ${f ? `<div class="dsy-card dsy-fpan">${fanTopics(f.id).map((t, i) => { const d = tpProg(t); return `<a class="dsy-li" href="#/talaba/dosye/t${t.k}">${COV[t.fan + '-' + t.t] ? `<img class="dsy-tim" src="${COV[t.fan + '-' + t.t]}" alt="" width="64" height="40" loading="lazy" decoding="async">` : ''}<span class="dsy-num${d[1] && d[0] === d[1] ? ' dsy-d' : ''}">${i + 1}</span><b>${esc(t.title)}</b><span class="dsy-mu">${d[1] ? Math.round(d[0] / d[1] * 100) : 0}%</span><span class="dsy-b dsy-sm${d[0] ? ' dsy-wh' : ''}">${d[0] ? 'Ochish' : 'Dosye ochish'}</span></a>`; }).join('')}</div>` : ''}</section>
   <section id="dsy-mashq"><div class="dsy-sh"><h2>Mashq maydoni</h2></div><div class="dsy-play">${PL.map(p => `<a class="dsy-card dsy-hv dsy-pl${PLIM[p[3]] ? ' dsy-im' : ''}" href="${p[3]}"${PLIM[p[3]] ? ` style="--im:url(/sayt/r17/${PLIM[p[3]]}.webp?v=${IMH})"` : ''}><i style="--c:${p[0]}">${ic(p[1], 34)}</i><b>${p[2]}</b></a>`).join('')}</div></section>
-  <section id="dsy-natija"><div class="dsy-sh"><h2>Natijalarim</h2></div>${natija()}</section>
-  <div class="dsy-more">${[['#/vazifa', 'Vazifalar'], ['#/dars', 'Seminar'], ['#/nazorat', 'Nazorat'], ['#/video', 'Video'], ['#/konspekt', 'Notes'], ['#/serial', 'Serial'], ['#/lenta', 'Lenta'], ['#/soya', '«SOYA» ishi'], ['#/ustozlar', 'Ustozlar'], ['#/akademiya', 'Akademiya']].map(x => `<a class="dsy-b dsy-sm dsy-wh" href="${x[0]}">${x[1]}</a>`).join('')}</div></div></div>`;
+  ${dos}</div></div>`;
 }
 
 /* ----- dosye ichi: ustoz tasmasi (o'qish rejimi) ----- */

@@ -13,14 +13,14 @@ const fmt2=n=>Number(n||0).toLocaleString('ru-RU').replace(/,/g,' ');
 
 
 function fans2(){const F=STATS.fans||[];if(!F.length)return '';
- return `<section class="sc2"><div class="sh2 rv2"><div><h2>Fanlar</h2><p>Har fanning o‘z savollar banki va mavzulari bor.</p></div><a href="#/doyse">Hammasi ${ic2(I2.go,15)}</a></div><div class="fg2">${F.map(f=>{const on=f.st==='open',L=fanTopics(f.id),pc=fanPct(f.id),p=[pc];
+ return `<section class="sc2"><div class="sh2 rv2"><div><h2>Fanlar</h2><p>Har fanning o‘z savollar banki va mavzulari bor.</p></div><a href="#/fanlar">Hammasi ${ic2(I2.go,15)}</a></div><div class="fg2">${F.map(f=>{const on=f.st==='open',L=fanTopics(f.id),pc=fanPct(f.id),p=[pc];
   return `<a class="fc2 gl2 tl2 rv2${on?'':' soon'}" ${on?`href="#/fanlar/${f.id}" data-df="${f.id}"`:'aria-disabled="true" tabindex="-1"'} style="--c:${fanColor(f.id)}"><span class="fi2">${fanIcon(f.id,24)}</span><b>${esc(f.n)}</b><small>${on?`${L.length} ta doyse${p[0]?` · ${pc}%`:''}`:'Tayyorlanmoqda'}</small>${on&&p[0]?`<i class="pb2"><i style="width:${pc}%"></i></i>`:''}</a>`}).join('')}</div></section>`}
 
 
 
 function foot2(){const F=(STATS.fans||[]).filter(f=>f.st==='open');const col=(h,L)=>`<div><b>${h}</b>${L.map(([u,n])=>`<a href="${u}"${/^https/.test(u)?' target="_blank" rel="noopener"':''}>${n}</a>`).join('')}</div>`;
  return `<footer class="ft2"><div class="fw2"><div class="fb2"><a class="brand8" href="#/"><svg width="30" height="26" viewBox="0 0 58 50" aria-hidden="true"><path d="M2 8a6 6 0 0 1 6-6h14l6 6h22a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z" fill="#F5B400"/><path d="M2 18h54" stroke="#D99A00" stroke-width="3"/></svg><span class="wm18">Doyse</span></a><p>Huquq fanlari bo‘yicha real holatlar, seminar va imtihon tayyorlovi.</p></div>`+
-  col('Bo‘limlar',[['#/','Bosh'],['#/dars','Dars'],['#/kurs','Kurs'],['#/aplus','A+']])+col('Fanlar',F.map(f=>['#/doyse',esc(f.n)]))+
+  col('Bo‘limlar',[['#/','Bosh'],['#/dars','Dars'],['#/kurs','Kurs'],['#/aplus','A+']])+col('Fanlar',F.map(f=>['#/fanlar',esc(f.n)]))+
   col('Yordam',[['/ustozlar','Ustozlar uchun'],['/talabalar','Talabalar uchun'],['/savollar','Savollar']])+
   col('Aloqa',[['https://t.me/doyse_uz_bot','Telegram bot'],['https://t.me/huquq_juraev','Kanal'],['/maxfiylik','Maxfiylik'],['/shartlar','Shartlar']])+
   `</div><div class="fl2"><span>© 2026 Sulton Juraev</span><span>Materiallar yuridik maslahat emas.</span></div></footer>`}

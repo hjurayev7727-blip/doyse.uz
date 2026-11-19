@@ -5,11 +5,11 @@
 const w18i = n => `/sayt/wow/${n}.webp?v=${IMH}`;
 const w18rol = () => ME.staff ? 'ustoz' : (ME.ob && ME.ob.b === 'abt') ? 'abituriyent' : (ME.ob && ME.ob.b === 'eks') ? 'ekspert' : 'talaba';
 const W18H = {   // sahifa sarlavhasi: [sarlavha (em — sariq marker), Doysecha rasmi]
-  talaba: () => ['Fanlar va <em>dosyelar</em>', 'd-talaba'],
+  talaba: () => ['<em>Fanlar</em>', 'd-talaba'],   // 20.11 (24-poll 12)
   abituriyent: () => ['Milliy sertifikatga <em>kunlik reja</em>', 'd-abituriyent'],
   ekspert: () => ['Amaliyot uchun <em>kurslar</em>', 'd-ekspert'],
   ustoz: () => ['Darsingiz <em>sehrli</em> bo‘lsin', 'd-ustoz'],
-  profil: () => [`${esc(ME.name || 'Profil')} <em>profili</em>`, 'd-' + w18rol()],
+  profil: () => ['<em>Profil</em>', 'd-' + w18rol()],   // 20.11: ism oq kartada — sarlavhada takrorlanmaydi
   reyting: () => ['Haftalik <em>reyting</em>', 'r17:n-top3'],
 };
 const w18hd = (h, img) => `<section class="w18h" data-w18><div class="w18t"><h1>${h}</h1></div><img class="w18dc" src="${img.startsWith('r17:') ? '/sayt/r17/' + img.slice(4) + '.webp?v=' + IMH : w18i(img)}" alt="" width="220" height="220" decoding="async"></section>`;
@@ -33,9 +33,6 @@ const w18hd = (h, img) => `<section class="w18h" data-w18><div class="w18t"><h1>
     if (guest || !W18H[r] || k[1]) return;
     const root = vw.firstElementChild; if (!root) return;
     if (!vw.querySelector('[data-w18]')) { const [h, img] = W18H[r](), w = root.children.length > 2 && !root.matches('.stabs') ? root : vw; w.insertAdjacentHTML('afterbegin', w18hd(h, img)); }   // reytingda #vw ning o'zi — o'ramsiz
-    if (r === 'profil') {   // bitta sahifa: Google ulash va Qulay o'qish asosiy qism ichiga, futerdan oldin
-      const ft = root.querySelector('footer'); if (ft) ['#gglk3', '.yng-card'].forEach(s => { const e = vw.querySelector(':scope > ' + s); if (e) root.insertBefore(e, ft); });
-    }
     if (r === 'ekspert') {   // «Tez kunda» kurslar oxirida
       const g = vw.querySelector('.ak2-grid'); if (g && !g.dataset.w18) { g.dataset.w18 = 1; [...g.children].filter(c => /Ochilganda xabar ber|Tayyorlanmoqda/.test(c.textContent)).forEach(c => { c.classList.add('w18soon'); g.appendChild(c); }); }
     }

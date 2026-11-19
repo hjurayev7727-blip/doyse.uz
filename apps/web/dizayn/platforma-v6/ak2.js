@@ -1,7 +1,7 @@
 /* ---------- 13.11 12-poll: Ekspert kurslar — Ustoz.ai uslubi. Oxirgi qatlam: #/akademiya, #/kurs, #/ekspert shu yerda chiziladi.
    Katalog (qidiruv + tablar, muqovali karta, kutish ro'yxati), kurs sahifasi (tarkib + progress, o'ngda baho/TOP 10), dars pleyeri (chapda mundarija).
    Matn va test — akademiya.js (akBody, akTest, akFinal), sotib olish — st3e.js (akBuyBlock, data-akb), statistika — GET /api?action=akst. ---------- */
-let AK2S = null, AK2L = 0, AK2Q = '', AK2FL = '';
+let AK2S = null, AK2L = 0, AK2Q = '';
 const ak2Col = () => ['#1C1B19', '#3D3A35'];   // 13.11: hamma muqova bitta brend rangida (to'q + sariq urg'u); mazmunni illyustratsiya ko'rsatadi
 const AK2OK = ic2('<path d="M5 12.5l4.5 4.5L19 7.5"/>', 14);
 const AK2LK = '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>';
@@ -34,36 +34,20 @@ function ak2Btn(c, P) {
 function ak2Card(c, P, S, i) {
   const bd = c.tayyor ? (ak2Free(c) ? '<em class="ak2-bd fr">Bepul</em>' : '<em class="ak2-bd">VIP</em>') : '<em class="ak2-bd off">Tayyorlanmoqda</em>';
   const n = (c.nom + ' ' + (c.nom_ru || '') + ' ' + c.yonalish).toLowerCase();
-  return '<article class="ak2-c" style="--i:' + (i % 12) + '" data-ak2n="' + esc(n) + '"' + (c.kod === AK2FL ? ' data-fl' : '') + (AK2Q && !n.includes(AK2Q) ? ' hidden' : '') + '>' +
+  return '<article class="ak2-c" style="--i:' + (i % 12) + '" data-ak2n="' + esc(n) + '"' + (AK2Q && !n.includes(AK2Q) ? ' hidden' : '') + '>' +
     '<a href="#/akademiya/' + c.kod + '" class="ak2-cl" aria-label="' + esc(c.nom) + '">' + ak2Cover(c) + '</a>' +
     '<div class="ak2-cb"><div class="ak2-row">' + bd + ak2Proof(c, S) + '</div><a href="#/akademiya/' + c.kod + '" class="ak2-cn">' + esc(c.nom) + '</a>' +
     '<small>' + (c.modul ? c.modul + ' modul · ' : '') + esc(c.davomiylik || '') + '</small>' + ak2Btn(c, P) + '</div></article>';
-}
-function ak2Cont(L, P) {
-  const A = L.filter(c => c.tayyor && Object.keys(P[c.kod] || {}).length);
-  if (!A.length) return '';
-  return '<section class="ak2-sec"><h2>Davom ettiramiz</h2><div class="ak2-cont">' + A.map(c => {
-    const d = Object.keys(P[c.kod] || {}).length, pc = c.dars ? Math.min(100, Math.round(d / c.dars * 100)) : 0;
-    return '<a class="ak2-ct" href="#/akademiya/' + c.kod + '">' + ak2Cover(c) + '<div><b>' + esc(c.nom) + '</b><small>' + d + ' / ' + c.dars + ' dars · ' + pc + '%</small><span class="ak2-bar"><i style="width:' + pc + '%"></i></span></div></a>';
-  }).join('') + '</div></section>';
-}
-function ak2Flag(L, S, P) {
-  const W = S.w || {}, c = L.find(x => x.tayyor && !Object.keys(P[x.kod] || {}).length) || [...L].filter(x => !x.tayyor).sort((a, z) => (W[z.kod] || 0) - (W[a.kod] || 0))[0];
-  if (!c) return '';
-  const t = c.tayyor ? 'Hozir ochiq' : (W[c.kod] ? W[c.kod] + ' kishi kutmoqda' : 'Eng kutilgan kurs');
-  return '<section class="ak2-fl"><div class="ak2-flt"><span class="ak2-k">' + t + ' · ' + esc(c.yonalish) + '</span><h2>' + esc(c.nom) + '</h2><p>' + esc(c.turi || '') + ' · ' + esc(c.davomiylik || '') + (c.dars ? ' · ' + c.dars + ' dars' : '') + (c.tayyor ? ' · 1-modul bepul' : '') + '</p>' + ak2Btn(c, P) + '</div>' + ak2Cover(c, 1) + '</section>';
 }
 function ak2List() {
   const x = akGet(); if (!x || x.err === 'net') return akWait(x);
   if (!x.ok || !x.kurslar?.length) return '<div class="ld9">' + akXd('oylayapti', 96) + '<p><b>Kurslar ro‘yxati shu yerda ochiladi.</b> Hozircha fanlar bo‘yicha mashq qilamiz.</p><a class="pill" href="#/fanlar">Fanlarga o‘tamiz</a></div>';   // 14.11 (5-poll): bo‘sh sahifa qolmaydi
   const S = ak2Stats(), P = akP();
   const L = x.kurslar.filter(c => c.kod !== 'maruzalar-obunasi').map(c => (c.yonalish === 'Bepul va obuna' ? { ...c, yonalish: 'Bepul' } : c));
-  // 13.11: tablar, Doysecha maslahati va «← Ekspert» olib tashlandi — takror; flagman kursi gridda qayta chiqmaydi
-  const fl = AK2Q ? '' : ak2Flag(L, S, P), fk = fl && /data-ak2w="([^"]+)"|href="#\/akademiya\/([^"]+)"/.exec(fl), fkod = fk && (fk[1] || fk[2]);
-  AK2FL = fkod || '';
-  const F = [...L].sort((a, z) => z.tayyor - a.tayyor);
+  // 20.11 (24-poll 23): «Hozir ochiq» banner va «Davom ettiramiz» olib tashlandi — boshlangan kurs gridda birinchi («Davom ettirish» tugmasi bilan)
+  const st = c => (c.tayyor && Object.keys(P[c.kod] || {}).length ? 2 : c.tayyor ? 1 : 0), F = [...L].sort((a, z) => st(z) - st(a));
   const head = '<header class="ak2-hd"><h1>Barcha kurslar</h1><label class="ak2-q">' + ic2('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>', 18) + '<input type="search" data-ak2q placeholder="Qidirish" value="' + esc(AK2Q) + '" aria-label="Kurslarni qidirish"></label></header>';
-  return head + (AK2Q ? '' : ak2Cont(L, P) + fl) + '<div class="ak2-grid' + (AK2Q ? ' q' : '') + '">' + F.map((c, i) => ak2Card(c, P, S, i)).join('') + '</div><p class="ak2-none" hidden>Bunday kurs topilmadi.</p>';
+  return head + '<div class="ak2-grid' + (AK2Q ? ' q' : '') + '">' + F.map((c, i) => ak2Card(c, P, S, i)).join('') + '</div><p class="ak2-none" hidden>Bunday kurs topilmadi.</p>';
 }
 const ak2Min = all => all.reduce((a, d) => a + (+d.daqiqa || 0), 0);
 const ak2Hm = m => (m >= 60 ? Math.floor(m / 60) + ' soat ' : '') + (m % 60 ? (m % 60) + ' daqiqa' : '');
@@ -148,7 +132,6 @@ document.addEventListener('input', e => {
   AK2Q = t.value.trim().toLowerCase();
   let n = 0;
   for (const c of document.querySelectorAll('.ak2-c')) { const on = !AK2Q || c.dataset.ak2n.includes(AK2Q); c.hidden = !on; n += on; }
-  for (const s of document.querySelectorAll('.ak2-sec,.ak2-fl')) s.hidden = !!AK2Q;
   document.querySelector('.ak2-grid')?.classList.toggle('q', !!AK2Q);
   const z = document.querySelector('.ak2-none'); if (z) z.hidden = n > 0;
 });

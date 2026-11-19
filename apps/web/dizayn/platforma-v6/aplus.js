@@ -67,5 +67,4 @@ document.addEventListener('click',function(e){var t=e.target.closest('[data-apgo
   ATS[q.id]={question_id:q.id,response:rs,fb:x,is_correct:x.correct};if(x.correct){S.ok();var rr=t.getBoundingClientRect();flyCoin(rr.left+rr.width/2,rr.top)}else S.no();route()});return}
  if(d.apnext!=null){ATI++;if(ATI>=AT.list.length){apFinish();return}route();scrollTo(0,0)}},true);
 /* Profilda Profil ID */
-var _pr7=V.profil;V.profil=function(a){var h=_pr7(a);if(!guest&&SES){if(!AP)apLoad();if(AP&&AP.profile_no)h=h.replace('<span class="rk">','<span class="rk" style="margin-right:6px">🆔 '+hjno(AP.profile_no)+'</span><span class="rk">')}return h};
 document.addEventListener('click',function(e){if(e.target.closest('[data-logout]')){AP=null;APL=false;AT=null}},true);

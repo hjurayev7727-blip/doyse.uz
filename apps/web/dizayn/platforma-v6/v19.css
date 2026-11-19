@@ -208,19 +208,6 @@ html:not([data-theme=light]) .sy19{background:#16140E}html:not([data-theme=light
 /* telefonda: sarlavha so‘z o‘rtasidan sinmasin, «Davom etish» tugmasi boshidan o‘qilsin */
 @media(max-width:600px){.v19 .h19 .ht19 h1{font-size:clamp(1.5625rem,7.2vw,1.9375rem)!important}}
 .h19 .hc19{display:block;max-width:100%;text-overflow:ellipsis;line-height:48px}
-/* 10.11: akkaunt menyusi (avatar) */
-.acc19{position:relative}
+/* 20.11: avatar — Profil havolasi */
 .acc19b{display:grid;place-items:center;padding:0;border:0;background:none;border-radius:50%;cursor:pointer}
 .acc19b:focus-visible{outline:2px solid #F5B400;outline-offset:3px}
-.acc19m{position:absolute;right:0;top:calc(100% + 10px);z-index:70;width:240px;padding:8px;border-radius:18px;background:rgba(255,255,255,.86);border:1px solid rgba(11,11,13,.08);
- -webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);box-shadow:0 24px 50px -20px rgba(11,11,13,.35);color:#0B0B0D;animation:up19 .18s ease-out}
-html:not([data-theme=light]) .acc19m{background:rgba(22,22,24,.86);border-color:rgba(255,255,255,.1);color:#F5F5F0;box-shadow:0 24px 50px -20px rgba(0,0,0,.9)}
-.acc19h{padding:8px 10px 10px;border-bottom:1px solid currentColor;border-color:rgba(127,127,127,.18);margin-bottom:6px}
-.acc19h b{display:block;font-size:.9062rem}.acc19h small{opacity:.6;font-size:.7812rem}
-.acc19m>a,.acc19x{display:block;width:100%;text-align:left;padding:10px;border:0;background:none;border-radius:10px;font:600 .875rem var(--sans);color:inherit;cursor:pointer}
-.acc19m>a:hover,.acc19x:hover{background:rgba(127,127,127,.12)}
-.acc19t{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px}
-.acc19t span{font:600 .875rem var(--sans)}.acc19t div{display:flex;padding:3px;border-radius:10px;background:rgba(127,127,127,.12)}
-.acc19t button{border:0;background:none;padding:5px 8px;border-radius:8px;font:600 .75rem var(--sans);color:inherit;opacity:.7;cursor:pointer}
-.acc19t button[aria-pressed=true]{background:#F5B400;color:#0B0B0D;opacity:1}
-.acc19x{color:#C0362C;border-top:1px solid rgba(127,127,127,.18);border-radius:0 0 10px 10px;margin-top:4px}

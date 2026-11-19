@@ -98,7 +98,7 @@ function yol() {
    <div class="ab-cards">${AB.t.filter(t => t.grp === cur).map((t, j) => { const p = pct(t), [ca, cb, ct] = PALAB[(k + j) % PALAB.length];
     return `<button class="ab-card" data-ab="set" data-slug="${esc(t.slug)}" data-title="${esc(t.title)}" style="--a:${ca};--b:${cb};--t:${ct}" aria-label="${esc(t.title)}, ${p}%"><span class="ab-cov"><i>${String(j + 1).padStart(2, '0')}</i>${p >= 70 ? `<em>${IC.crown}</em>` : ''}</span><span class="ab-cbd"><b>${esc(t.title)}</b><span class="ab-pb"><u style="width:${p}%"></u></span><span class="ab-cm">${stars(sOf(p))}<small>${p}%</small></span></span></button>`; }).join('')}</div></section>`;
 }
-// variantlar — biletlar qatori; tasodifiy sinov va musobaqa shu qatorda
+// variantlar — biletlar qatori
 // «Tayyorlov bazasi»: o'yindan tashqari haqiqiy A+ tayyorgarligining hammasi bitta panelda — raqamlar va har bir mashq turi
 // sahna = BUGUN (bazadan tanlangan 3 qadam); baza = BUTUN ARSENAL va tayyorlik. Qadam bo'lgan tugma bazada «N-qadam» belgisi bilan yonadi va sahnaga olib chiqadi — ikkalasi bir-birini to'ldiradi, takrorlamaydi
 const SKEY = { daily: 'daily.start', blitz: 'blitz.start', smart: 'smart.start', review: 'review.start', diagnostic: 'diag.start', variant: 'var', random_mock: 'mock.random' };
@@ -110,17 +110,13 @@ function baza(S) {
   const today = k => { const i = S.findIndex(x => SKEY[x.k] === k); return i < 0 ? null : { i, done: S[i].done }; };
   const tl = (attr, ic, l, m, hot, key) => { const t = key && today(key), a = t ? `data-ab="up" data-i="${t.i}"` : attr, tag = !t && /href/.test(attr) ? 'a' : 'button';
     return `<${tag} class="ab-tl${t ? ' td' + (t.done ? ' ok' : '') : hot ? ' hot' : ''}" ${a}><span class="ab-ti">${t?.done ? IC.ok : IC[ic]}</span><b>${l}</b>${t ? `<small>${t.done ? 'bugun bajarildi' : 'bugun · ' + (t.i + 1) + '-qadam'}</small>` : m ? `<small>${m}</small>` : ''}</${tag}>`; };
-  const G = [
-    ['Mashq', [tl('data-apgo="daily.start"', 'exam', 'Kunlik test', '10 savol', 0, 'daily.start'), tl('data-apgo="blitz.start"', 'bolt', 'Blits', 'tezkor', 0, 'blitz.start'), tl('data-apgo="smart.start"', 'star', 'Aqlli mashq', 'zaif mavzular', 0, 'smart.start'),
-      tl('data-apgo="review.start"', 'loop', 'Takrorlash', rv ? rv + ' navbatda' : 'navbat boʻsh', rv, 'review.start'), tl('data-apgo="diag.start"', 'chart', 'Diagnostika', AP.diagnostic_done ? 'topshirilgan' : '12 savol', !AP.diagnostic_done, 'diag.start')]],
-    ['Imtihon', [tl('data-ab="to" data-to="ab-imt"', 'flag', 'Variantlar', `${done}/${V2.length} yechilgan`, 0, 'var'), tl('data-apgo="mock.random"', 'exam', 'Tasodifiy sinov', 'imtihon formati', 0, 'mock.random'), tl('href="#/aplus/musobaqa"', 'cup', 'Musobaqa', 'haftalik')]],
-    ['Natija', [tl('href="#/aplus/natijalar"', 'chart', 'Natija va tahlil', 'zaif mavzular, tarix'), tl('href="#/aplus/reyting"', 'cup', 'Reyting va liga', '')]],
-    ['Baza', [tl('href="#/savollar-bank"', 'bank', 'Savollar banki', q ? q + ' savol' : ''), tl('href="#/aplus/dars"', 'users', 'Guruh darslari', ''), tl('href="#/aplus-klub"', 'key', 'Premium klub', AP.premium ? 'faol' : '')]]
-  ];
+  // 20.11 (24-poll 21): bitta qator, takrorsiz — qolganlari sahifa oxiridagi «Yana» qatorida (yana())
+  const L = [tl('data-apgo="daily.start"', 'exam', 'Kunlik test', '10 savol', 0, 'daily.start'), tl('data-apgo="blitz.start"', 'bolt', 'Blits', 'tezkor', 0, 'blitz.start'), tl('data-apgo="smart.start"', 'star', 'Aqlli mashq', 'zaif mavzular', 0, 'smart.start'),
+    tl('data-apgo="review.start"', 'loop', 'Takrorlash', rv ? rv + ' navbatda' : 'navbat boʻsh', rv, 'review.start'), tl('data-ab="to" data-to="ab-imt"', 'flag', 'Variantlar', `${done}/${V2.length} yechilgan`, 0, 'var'), tl('href="#/aplus/natijalar"', 'chart', 'Natija', 'zaif mavzular, tarix')];
   return `<section class="ab-sec"><div class="ab-sh"><h2>Tayyorlov bazasi</h2></div><div class="ab-bz">
    <div class="ab-sts2">${st(AP.days_left ?? '—', 'kun qoldi')}<button class="ab-st2 gl" data-ab="goal" aria-label="Maqsad ballni oʻzgartirish"><b>${score() ?? '—'} → ${goal()}</b><small>ball → maqsad</small></button>${st(an ? Math.round(ok * 100 / an) + '%' : '—', 'toʻgʻri')}${st(an, 'yechdingiz')}${st(q, 'savol bazada')}${st(V2.length, 'variant')}${st(mods, 'modul')}<span class="ab-st2 ai">${IC.ai}<small>AI tushuntirish har javobda</small></span></div>
    ${meter()}${weak()}
-   ${G.map(([h, L]) => `<div class="ab-grp"><h3>${h}</h3><div class="ab-tls">${L.join('')}</div></div>`).join('')}</div></section>`;
+   <div class="ab-tls">${L.join('')}</div></div></section>`;
 }
 // prognoz → maqsad chizig'i (sahifa ochilganda to'lib boradi)
 function meter() {
@@ -136,8 +132,10 @@ function weak() {
 }
 function zal() {
   return `<section class="ab-sec" id="ab-imt"><div class="ab-sh"><h2>Imtihon</h2></div><div class="ab-tkr">${(AP.variants || []).map(v => { const lock = !v.is_free && !AP.premium; return `<button class="ab-tk${lock ? ' lk' : ''}" ${lock ? 'data-aplock' : `data-apvar="${v.number}"`} aria-label="${v.number}-variant${lock ? ', Premium' : ''}"><b>${v.number}-variant</b>${lock ? lock9() : IC.play}</button>`; }).join('')}
-   <button class="ab-tk" data-apgo="mock.random"><b>Tasodifiy</b>${IC.play}</button><a class="ab-tk ms" href="#/aplus/musobaqa"><b>Musobaqa</b>${IC.flag}</a></div></section>`;
+</div></section>`;
 }
+// 20.11 (24-poll 22): kam ishlatiladiganlar — sahifa oxirida bitta ixcham qator
+const yana = () => `<div class="ab-yana">${[['data-apgo="diag.start"', 'Diagnostika'], ['data-apgo="mock.random"', 'Tasodifiy sinov'], ['href="#/aplus/musobaqa"', 'Musobaqa'], ['href="#/aplus/reyting"', 'Reyting va liga'], ['href="#/savollar-bank"', 'Savollar banki'], ['href="#/aplus-klub"', 'Premium klub']].map(([a, n]) => `<${a[0] === 'h' ? 'a' : 'button'} class="ab-b wh" ${a}>${n}</${a[0] === 'h' ? 'a' : 'button'}>`).join('')}</div>`;
 function guruh() {
   const g = AB.g || {}, st = g.student, J = g.join?.groups || [];
   const body = st ? `<div class="ab-gc"><b>${esc(st.group?.name || 'Guruh')}</b><small>${esc(st.current_label || '')}</small><div><a class="ab-b" href="#/aplus/dars">Dars va vazifalar</a>${(g.teacher || []).length ? '<a class="ab-b wh" href="#/aplus/dars/ustoz">Ustoz</a>' : ''}</div></div>
@@ -260,6 +258,6 @@ V.abituriyent = a => {
   const S = steps(), dn = S.filter(s => s.done).length;
   setTimeout(intro, 400);
   light(1);
-  return pg10('abx', '', hero(S, dn) + baza(S) + yol() + zal() + guruh());
+  return pg10('abx', '', hero(S, dn) + baza(S) + yol() + zal() + guruh() + yana());
 };
 }

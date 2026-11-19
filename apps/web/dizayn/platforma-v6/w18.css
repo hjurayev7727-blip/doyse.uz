@@ -109,6 +109,30 @@ a.m18:active,.m18btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--m
 html.w18on #vw .m18greet b,html.w18on #vw .m18big,html.w18on #vw .m18pt b,html.w18on #vw .m18kz b,html.w18on #vw .m18btn{--f-sys:Dg17,system-ui,sans-serif;font-family:Dg17,system-ui,sans-serif !important}
 
 /* boshqa sahifalardagi kartalar ham Mini App kartasi kabi */
-html.w18on #vw .dsy-card,html.w18on #vw .ab-hero,html.w18on #vw .ab-sec .ab-cd,html.w18on #vw .sb4x,html.w18on #vw .stu-card,html.w18on #vw .stu-flow>div,html.w18on #vw .ak2-grid>*,html.w18on #vw .cd.gl,html.w18on #vw .yng-card,html.w18on #vw #gglk3{
+html.w18on #vw .dsy-card,html.w18on #vw .ab-hero,html.w18on #vw .ab-sec .ab-cd,html.w18on #vw .sb4x,html.w18on #vw .stu-card,html.w18on #vw .stu-flow>div,html.w18on #vw .ak2-grid>*,html.w18on #vw .cd.gl{
  border:2px solid var(--m18i) !important;border-radius:20px !important;box-shadow:0 4px 0 var(--m18i) !important;background:var(--m18w) !important;backdrop-filter:none !important;-webkit-backdrop-filter:none !important}
 html[data-w18=talaba] #vw .dsy-stage{border:0 !important;box-shadow:none !important;background:transparent !important;padding:0 !important}
+
+/* 20.11 (24-poll 14–19): sodda Profil — oq karta, ro'yxat qatorlari */
+#vw .pr20{display:flex;gap:18px;align-items:center;padding:22px !important}
+#vw .pr20>div{flex:1;min-width:0}
+#vw .pf10 .sb4x.s9{padding:18px 22px !important}#vw .pf10 .s9 .kt3 h2{margin:0 0 4px;font-size:1.25rem}
+#vw .pr20a .av{width:72px;height:72px;font-size:1.75rem}
+#vw .pr20 h2{margin:0;font-size:1.5rem;font-weight:800}
+#vw .pr20m{margin:2px 0 10px;color:var(--c-muted,#57534C);font-size:.9375rem}
+#vw .pr20c{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+#vw .pr20c span{padding:5px 10px;border-radius:999px;background:rgba(245,180,0,.16);font-weight:700;font-size:.8125rem}
+#vw .pr20u{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;font-size:.875rem}
+#vw .pr20u i{height:10px;border-radius:5px;background:rgba(29,28,25,.1);overflow:hidden}#vw .pr20u s{display:block;height:100%;background:#F5B400;border-radius:5px}
+#vw .pr20u small{color:var(--c-muted,#57534C)}
+#vw .pr20l{display:flex;flex-direction:column}
+#vw .pr20r{display:flex;align-items:center;gap:10px;width:100%;padding:13px 4px;border:0;border-bottom:1px solid rgba(29,28,25,.1);background:none;color:inherit;font:inherit;text-align:left;text-decoration:none;cursor:pointer}
+#vw .pr20r:last-child{border-bottom:0}#vw .pr20r b{flex:1;font-weight:700}#vw .pr20r small{color:var(--c-muted,#57534C);font-size:.8125rem}#vw .pr20r span{opacity:.4;font-size:1.25rem}
+#vw .pr20r[data-logout]{color:#B4231B}
+#vw .pr20g{display:flex;align-items:center;gap:12px;padding:12px 4px;border-bottom:1px solid rgba(29,28,25,.1)}#vw .pr20g span{flex:1}#vw .pr20g b,#vw .pr20g small{display:block}#vw .pr20g small{color:var(--c-muted,#57534C);font-size:.8125rem}
+#vw .pr20l .yng-row{border:0;border-bottom:1px solid rgba(29,28,25,.1);border-radius:0;padding:12px 4px}#vw .pr20l .yng-row:last-of-type{border-bottom:0}
+@media (max-width:560px){#vw .pr20{padding:16px !important;gap:12px;align-items:flex-start}#vw .pr20a .av{width:52px;height:52px;font-size:1.25rem}#vw .pr20u{grid-template-columns:1fr auto}#vw .pr20u i{grid-column:1/-1;grid-row:2}}
+/* 20.11 (24-poll 1–4): Fanlar — 4 fan + «Hamma fanlar» bir qatorda */
+#vw .dsy-grid.dsy-g5{grid-template-columns:repeat(5,minmax(0,1fr))}
+#vw .dsy-all{justify-content:center}
+@media (max-width:860px){#vw .dsy-grid.dsy-g5{grid-template-columns:1fr 1fr}#vw .dsy-g5 .dsy-all{flex-direction:row;gap:12px;padding:12px 16px}#vw .dsy-g5 .dsy-all i{width:44px;height:44px;border-radius:14px}}

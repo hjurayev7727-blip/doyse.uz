@@ -54,8 +54,6 @@ function cl(c,i){var L=D.filter(c[2]),im=L.slice(0,3).map(function(g){return '<i
 
 /* ---------- ko'rinishlar ---------- */
 var V={};
-function door(){return '<div class="door" style="margin-top:18px"><div class="tq" id="dq"></div><div><b>Telefonda davom eting</b><p>Shu profil, natija va seriya Telegram ilovada ham. QR ni skanerlang yoki bosing.</p><a class="pill sm" style="margin-top:10px" href="https://t.me/doyse_uz_bot/app">Telegramda ochish</a></div></div>'}
-setInterval(function(){var q=$('dq');if(q&&!q.firstChild&&window.QRCode)new QRCode(q,{text:'https://t.me/doyse_uz_bot/app',width:144,height:144,correctLevel:QRCode.CorrectLevel.M})},300);
 // 16.11 audit: soxta «jonli lenta» (tasodifiy ism va natija) o'chirildi — ijtimoiy isbot faqat serverdagi haqiqiy raqam bilan
 var feedT=null;function feedOn(){}
 function top(n,seed){return NAMES.slice().sort(function(a,b){return hs(a+seed)-hs(b+seed)}).slice(0,n).map(function(nm,i){return {n:nm,xp:Math.round(4200*Math.pow(.86,i)+hs(nm+seed)%90),g:['101','102','103','104','105'][hs(nm)%5]+'-guruh'}})}

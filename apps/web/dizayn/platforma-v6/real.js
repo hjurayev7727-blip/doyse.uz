@@ -43,15 +43,6 @@ V.reyting=function(){var L=topList(rfan),h='<div class="hd"><div><h2>Reyting</h2
  if(L.length>=3)h+='<div class="pod">'+[1,0,2].map(function(i){var r=L[i];return '<div class="pd"><span class="md3">'+(i+1)+'</span>'+av(r.n)+'<b>'+esc(r.n)+'</b><span>'+esc(r.g)+'</span><em>'+fmt(r.xp)+' to‘g‘ri</em></div>'}).join('')+'</div>';
  return h+'<div class="cd gl"><div class="tl">'+L.slice(L.length>=3?3:0).map(function(r,i){return trow2(r,i+(L.length>=3?3:0))}).join('')+'</div></div>'};
 function loadTop(f){if(TOPL['_l'+f])return;TOPL['_l'+f]=1;api({a:'top',fan:f=='all'?'':f}).then(function(r){TOPL[f]=r.list||[];if(/reyting|#\/o\//.test(location.hash))route()})}
-/* ---------- Profil (haqiqiy) ---------- */
-V.profil=function(){if(guest)return loginNeed();if(!MEOK)return '<div class="cd gl" style="text-align:center;padding:40px"><h2>Telegramda ro‘yxatdan o‘ting</h2><p class="sub2" style="margin:8px 0 18px">Profil, seriya va natijalar DOYSE botida ro‘yxatdan o‘tgach ochiladi.</p><a class="pill" href="https://t.me/doyse_uz_bot">Botni ochish</a></div>';
- var r=rankOf(ME.xp),i=RANKS.indexOf(r),nx=RANKS[i+1],pc=nx?Math.round((ME.xp-r[3])/(nx[3]-r[3])*100):100;
- var h='<div class="cd ph2 gl">'+av(ME.name)+'<div><h1>'+esc(ME.name)+'</h1><span class="rk">'+r[2]+' '+r[1]+'</span><div class="xb2"><i style="width:'+pc+'%"></i></div><span class="sub2">'+fmt(ME.xp)+' XP'+(nx?' · '+nx[1]+'gacha '+fmt(nx[3]-ME.xp)+' XP':'')+'</span></div><div class="acts2"><a class="pill" href="https://t.me/doyse_uz_bot/app">Telegram ilovasi</a><button class="ghost" data-logout>Chiqish</button></div></div>';
- h+='<div class="kp" style="margin:16px 0 0">'+[['🔥 '+ME.streak,'kunlik seriya'],[fmt(ME.coin),'coin'],[fmt(ME.games),'javob'],[ME.acc+'%','aniqlik']].map(function(x){return '<div class="cd gl" style="padding:14px 16px;min-width:140px"><b style="font:800 26px/1.1 Bricolage,sans-serif;color:var(--gold)">'+x[0]+'</b><br><span class="sub2">'+x[1]+'</span></div>'}).join('')+'</div>';
- h+='<div class="hd"><h2>Ligalar</h2></div><div class="lgs">'+RANKS.map(function(x,j){return '<div class="'+(j==i?'on':'')+'"><b>'+x[2]+'</b><span>'+x[1]+'</span><small>'+fmt(x[3])+' XP dan</small></div>'}).join('')+'</div>';
- var R=Object.keys(MYRES).map(function(id){return [BY[id],MYRES[id]]}).filter(function(x){return x[0]});
- if(R.length)h+='<div class="hd"><h2>Saytdagi natijalarim</h2></div><div class="cd gl"><div class="tl">'+R.map(function(x){var g=x[0],r2=x[1];return '<div class="tr" data-go="#/o/'+g.id+'" style="cursor:pointer;grid-template-columns:1fr auto"><div><b>'+esc(g.title)+'</b><small>'+T[g.type][0]+' · '+FANS[g.fan][0]+'</small></div><em>'+r2.ok+'/'+r2.n+'</em></div>'}).join('')+'</div></div>';
- return h+door()};
 /* ustoz bo'limlari saytda 3-bosqichda — hozircha panel */
 /* ---------- kirish: bot orqali (QR + kutish) ---------- */
 var poll=null;
