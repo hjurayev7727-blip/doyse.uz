@@ -7,9 +7,10 @@ import { whoAuth, premiumOf } from './premium.mjs';
 import { addAct, weekStart } from './engage.mjs';
 import { arenaOfGr, ARENA } from './arena.mjs';
 import { FG as FG0 } from './fgames_data.mjs';
-import { FO } from './fanoyin_data.mjs';
+import { FO, onFO } from './fo.mjs';
 // 19.10 (QARORLAR-FAN-OYIN): XOH/KH/FH ga JH uslubidagi tasnif, juftlash (to'plam) va syujet (kadr) qo'shiladi
-const FG = Object.fromEntries([...new Set([...Object.keys(FG0), ...Object.keys(FO)])].map(f => [f, { ...FG0[f], ...(FO[f] ? { tasnif: FO[f].tasnif, juft: FO[f].juft, syujet: FO[f].syujet, boron: FO[f].boron, duel: FO[f].duel } : {}) }]));
+const FG = Object.fromEntries(Object.keys(FG0).map(f => [f, { ...FG0[f] }]));
+onFO(() => { for (const f of Object.keys(FO)) FG[f] = { ...FG0[f], tasnif: FO[f].tasnif, juft: FO[f].juft, syujet: FO[f].syujet, boron: FO[f].boron, duel: FO[f].duel }; });   // 19.11: FO R2 dan (fo.mjs)
 import { ev } from './ph.mjs';   // 14.10: PostHog (serverdan)
 
 const TTL = 3600e3;

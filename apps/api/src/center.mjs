@@ -1,5 +1,6 @@
 // v11: Mini App «Mashg'ulot markazi» API'lari (center.mjs; hub.mjs — RoomHub, boshqa fayl!) — kunlik ish, statistika/unvon/nishonlar, reyting, imtihon rejimi,
 // JK kartochkalari, sertifikat, haftalik musobaqa, jonli duel, referal havolasi.
+import { onFO } from './fo.mjs';
 import { fmtSrc } from './manba.mjs';
 import { now, rnd, str, dayTK, rateOk, miniUrl } from './util.mjs';
 import { QZ as QZ0, CARDS } from './quiz_data.mjs';
@@ -24,7 +25,8 @@ import { contestCoins, ctNew, CT_MINSC } from './v33.mjs';   // musobaqa sovrini
 const byId = new Map(QZ.map(q => [q.id, q]));
 // Eski (o'chirilgan/qayta raqamlangan) id — QZ[0] emas, id bo'yicha barqaror boshqa savol (duel ikkala tomonga bir xil)
 // v30: arena savollari (mc/kz — 4 variant, to'g'ri javob o[0], QZ bilan bir xil shakl); id lar ('h…') QZ bilan to'qnashmaydi
-const ARQ = new Map(ARENAS.flatMap(a => a.Q.filter(q => q.k !== 'tn' && (q.o || []).length === 4).map(q => [q.id, q])));
+const ARQ = new Map(), arqFill = () => { for (const a of ARENAS) for (const q of a.Q) if (q.k !== 'tn' && (q.o || []).length === 4) ARQ.set(q.id, q); };
+arqFill(); onFO(arqFill);   // 19.11: arena savollari — FO (R2) yuklangach ham to'ldiriladi
 const arPool = A => A ? A.Q.filter(q => ARQ.has(q.id)) : null;
 const qById = id => byId.get(id) || ARQ.get(id);
 const qFan = id => ARENAS.find(A => A.BY.has(id)) || null;   // savol qaysi arena fanidan (JH — null)

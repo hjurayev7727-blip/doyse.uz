@@ -8,7 +8,7 @@ import * as FH from './fh_data.mjs';
 import * as MOL from './mol_data.mjs';
 import * as MUL from './mul_data.mjs';
 import * as MH from './mh_data.mjs';
-import { FO } from './fanoyin_data.mjs';   // 19.10 (QARORLAR-FAN-OYIN): JH uslubidagi quiz/duel/bo'ron → bank, moslashtirish → kartochkalar   // 10.10: Mehnat huquqi (yangi Mehnat kodeksi), mavzular w01–w10
+import { FO, onFO } from './fo.mjs';   // 19.10 (QARORLAR-FAN-OYIN): JH uslubidagi quiz/duel/bo'ron → bank, moslashtirish → kartochkalar   // 10.10: Mehnat huquqi (yangi Mehnat kodeksi), mavzular w01–w10
 
 // 14.11 (8-poll): malaka talabi katalogidagi 21 fan — minimal bank (5 mavzu × 6 savol, lex.uz bilan tekshirilgan); quiz/<fan>/ → node quiz/build.mjs <fan>
 import * as N_DHT from './dht_data.mjs';
@@ -33,7 +33,7 @@ import * as N_SHH from './shh_data.mjs';
 import * as N_XXH from './xxh_data.mjs';
 import * as N_XKR from './xkr_data.mjs';
 const mk = (id, gr, p, idp, short, n, ic, T, Q, K, wk, openKey, st = '') => {   // st: 'open' — admin ochmasa ham ochiq (14.11 dagi 21 fan)
-  if (FO[id]) { Q = Q.concat(FO[id].Q); K = K.concat(FO[id].K); }
+  Q = Q.slice(); K = K.slice();   // FO (R2) yuklangach shu massivlarga joyida qo'shiladi — modul eksportlari o'zgarmaydi
   const a = { id, gr, lab: gr + '-1', p, idp, short, n, ic, T, Q, K, wk, openKey, st };
   a.TOPICS = Object.keys(T); a.BY = new Map(Q.map(q => [q.id, q]));
   a.DEF_OPEN = id === 'dhn' ? a.TOPICS.slice(0, 3) : a.TOPICS.slice();   // v30: ustozsiz fanlarda (mustaqil o'rganish) hamma mavzu ochiq; DHN — ustoz ochadi
@@ -70,6 +70,8 @@ export const ARENA = {
   xkr: mk('xkr', 'XKR', 'R', 'xkr_', 'Kiberhuquq', 'Xalqaro kiberhuquq va raqamli suverenitet', '🛰', N_XKR.T, N_XKR.Q, N_XKR.K, 'xkrw_', 'xkr_open', 'open')
 };
 export const ARENAS = Object.values(ARENA);
+// 19.11: FO R2 dan kelgach — Q/K/BY joyida to'ldiriladi (boshqa modullar ushlab turgan havolalar ham yangilanadi)
+onFO(() => { for (const a of ARENAS) { const F = FO[a.id]; if (!F || a.fo) continue; a.fo = 1; a.Q.push(...F.Q); a.K.push(...F.K); for (const q of F.Q) a.BY.set(q.id, q); } });
 export const arenaOfGr = g => ARENAS.find(a => a.gr === String(g || '')) || null;
 export const arenaOfFan = f => ARENA[String(f || '')] || null;
 export const arenaOfTopic = t => ARENAS.find(a => a.T[t]) || null;                      // d01 → dhn, x05 → xoh

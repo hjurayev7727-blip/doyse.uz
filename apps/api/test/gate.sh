@@ -49,6 +49,7 @@ port() { { lsof -ti tcp:$GP -sTCP:LISTEN; lsof -ti tcp:$GI -sTCP:LISTEN; } 2>/de
 for GP in ${GATE_PORT:-8847 8857 8867 8877}; do GI=$((GP + 442)); MP=$((GP - 18)); [ -z "$(port)" ] && break; done
 [ -z "$(port)" ] || { echo "❌ $GP yoki $GI-port band (pid $(port | tr '\n' ' ')) — boshqa darvozalar tugashini kuting"; exit 1; }
 GD=.wrangler/gate-$GP; rm -rf "$GD"   # 16.11: har yurish toza bazadan — aks holda bir soat ichidagi 2-yurishda wres: cheklovi (200/soat) to'lib, 21-qaror testi yiqiladi
+FOK=$(sed -n "s/.*FO_KEY = '\(.*\)'.*/\1/p" src/fo_key.mjs); wrangler r2 object put "doyse-video/data/$FOK" --file data/fanoyin.json --local --persist-to "$GD" > /dev/null 2>&1 || { echo "❌ FO (data/fanoyin.json) lokal R2 ga qo'yilmadi"; exit 1; }   # 19.11: XOH/KH/FH o'yin kontenti R2 dan (src/fo.mjs)
 M=""; curl -s -o /dev/null http://127.0.0.1:$MP/ || { PORT=$MP node test/aplus_mock.mjs > test/_gate_mock.log 2>&1 & M=$!; }
 wrangler dev --local --test-scheduled --persist-to "$GD" --var MUTE:1 --var TG_SECRET:loctest --var APLUS_URL:http://127.0.0.1:$MP --var APLUS_SSO_SECRET:lokal-sinov-kaliti-0123456789abcdef0123 --var AI_ON:1 --var AI_MOCK:1 --var BOT_TOKEN:123456:lokal-sinov --var BOT_USERNAME:doyse_uz_bot --var TG_API:http://127.0.0.1:9 --var ADM_DEV:1 --var DEV_ROLES:1 --var SAYT_ADMINS:9103,3 --var APP_URL:http://localhost:8828 --port $GP --inspector-port $GI > test/_gate_worker.log 2>&1 &
 W=$!

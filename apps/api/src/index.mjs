@@ -15,6 +15,7 @@
  *   game.mjs   — savollar banki va javobni tekshirish
  *   store.mjs  — D1 kalit-qiymat ombori
  */
+import { foReady } from './fo.mjs';
 import { PURGE_CRON, purgeDhn, dhnPostOnce, warnOnce, deleteOnce, annOnce } from './tgmsg.mjs';
 import { Store } from './store.mjs';
 import { rateOk, miniUrl, sha } from './util.mjs';
@@ -351,10 +352,12 @@ async function dbWatch(S) {
 // 14.11: hech qayerda ushlanmagan xato — javob 500, egasiga Telegram (src/xato.mjs; 1 soatda 1 marta, MUTE/BOT_TOKENsiz jim)
 export default {
   async fetch(req, env, ctx) {
+    await foReady(env);   // 19.11: XOH/KH/FH o'yin kontenti R2 dan (fo.mjs), izolyatsiyada bir marta
     try { return await app.fetch(req, env, ctx); }
     catch (e) { console.error(e?.stack || e); ctx.waitUntil(xatoTg(env, 'fetch', new URL(req.url).pathname, e)); return new Response(JSON.stringify({ err: 'srv' }), { status: 500, headers: { 'Content-Type': 'application/json; charset=utf-8' } }); }
   },
   async scheduled(event, env, ctx) {
+    await foReady(env);
     try { return await app.scheduled(event, env, ctx); }
     catch (e) { console.error(e?.stack || e); ctx.waitUntil(xatoTg(env, 'cron', event.cron, e)); }
   }

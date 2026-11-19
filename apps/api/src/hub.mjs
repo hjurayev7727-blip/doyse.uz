@@ -8,6 +8,7 @@
 //   muddat / «hamma javob berdi» / keyingi savol — alarm (telefon uxlasa ham); doska (faqat ko'rish kaliti) — 'v' roli, holat {t:'bd'};
 //   javoblar soni {t:'ba'} (doska va pult), «👀 Ustoz kuzatyapti» {t:'watch'} — bitta talabaga.
 import { DurableObject } from 'cloudflare:workers';
+import { foReady } from './fo.mjs';
 import { Store } from './store.mjs';
 import { loadGroups } from './game.mjs';
 import { cleanSid } from './util.mjs';
@@ -29,6 +30,7 @@ const code6 = v => String(v || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice
 export class RoomHub extends DurableObject {
   constructor(ctx, env) {
     super(ctx, env);
+    ctx.blockConcurrencyWhile(() => foReady(env) || Promise.resolve());   // 19.11: XOH/KH/FH o'yin kontenti R2 dan (fo.mjs) — har hodisadan oldin
     this.code = ''; this.tState = null; this.tChg = null;
     try { ctx.setWebSocketAutoResponse(new WebSocketRequestResponsePair('ping', 'pong')); } catch {}
   }

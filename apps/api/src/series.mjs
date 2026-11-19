@@ -6,6 +6,7 @@
 //  • Guruh chati: 12:00 — 10 savollik turnir (30 s dan), oxirida «eng to'g'ri va tez» top-5.
 // Holat: kv 'sr_<chat>'; taymer: QuizTimer Durable Object (alarm) → seriesTick().
 // v13: holat versiyali (st.v) — taymer, javob va «Davom etish» bir vaqtda kelsa, faqat bittasi keyingi savolga o'tkazadi (CAS)
+import { foReady } from './fo.mjs';
 import { DurableObject } from 'cloudflare:workers';
 import { now, dayTK, rnd } from './util.mjs';
 import { tgApi, enqueue } from './outbox.mjs';
@@ -34,7 +35,7 @@ const say = (env, chat, text, kb) => tgApi(env, 'sendMessage', { chat_id: chat, 
 export class QuizTimer extends DurableObject {
   constructor(ctx, env) {
     super(ctx, env);
-    ctx.blockConcurrencyWhile(async () => { ctx.storage.sql.exec('CREATE TABLE IF NOT EXISTS t (k TEXT PRIMARY KEY, at INTEGER NOT NULL, p TEXT NOT NULL)'); });
+    ctx.blockConcurrencyWhile(async () => { await foReady(env); ctx.storage.sql.exec('CREATE TABLE IF NOT EXISTS t (k TEXT PRIMARY KEY, at INTEGER NOT NULL, p TEXT NOT NULL)'); });
   }
   async fetch(req) {
     const { k, at, p } = await req.json();

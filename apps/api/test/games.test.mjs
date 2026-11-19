@@ -3,7 +3,7 @@
 // noto'g'ri javob → 0; Premiumsiz → err premium; raund ikki marta topshirilmaydi; haftalik TOP-10; XP (act) yoziladi.
 import { createHmac } from 'node:crypto';
 import { FG as FG0 } from '../src/fgames_data.mjs';
-import { FO } from '../src/fanoyin_data.mjs';
+import { FO } from '../src/fo.mjs';
 const FG = Object.fromEntries(Object.keys({ ...FG0, ...FO }).map(f => [f, { ...FG0[f], ...(FO[f] ? { tasnif: FO[f].tasnif, juft: FO[f].juft, syujet: FO[f].syujet, boron: FO[f].boron, duel: FO[f].duel } : {}) }]));
 import { ARENA } from '../src/arena.mjs';
 const BASE = 'http://127.0.0.1:8787/api', TOKEN = '123456:TEST-token-only-for-local';

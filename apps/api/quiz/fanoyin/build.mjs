@@ -1,4 +1,4 @@
-// node quiz/fanoyin/build.mjs → src/fanoyin_data.mjs (docs/QARORLAR-FAN-OYIN.md; tekshirilgan ver/ fayllaridan)
+// node quiz/fanoyin/build.mjs → data/fanoyin.json + src/fo_key.mjs (docs/QARORLAR-FAN-OYIN.md; tekshirilgan ver/ fayllaridan)
 // FO[fan] = { Q (quiz + duel + bo'ron → arena banki), K (moslashtirish → kartochkalar), tasnif {sets}, juft [{pairs, e, s}] (DHN kabi: raund — bitta to'plam), syujet [kadr: 3 qadamli boblar] }
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -31,5 +31,8 @@ for (const [dir, n] of files) {
 // bir xil savol matni bir marta (Q, boron, duel) — 1- va 2-yarim orasida takror bo'lishi mumkin
 const uq = L => { const S = new Set(); return L.filter(q => { const k = q.q.toLowerCase().replace(/[^a-z0-9]/g, ''); return !S.has(k) && S.add(k); }); };
 for (const F of Object.values(FO)) { F.Q = uq(F.Q); F.boron = uq(F.boron); F.duel = uq(F.duel); }
-fs.writeFileSync(D + '../../src/fanoyin_data.mjs', '// Avtomatik: node quiz/fanoyin/build.mjs (qo‘lda tahrirlamang) — XOH/KH/FH o‘yin kontenti, docs/QARORLAR-FAN-OYIN.md\n' + `export const FO = ${JSON.stringify(FO)};\n`);
+// 19.11: Worker kodida emas — R2 dagi private faylda (src/fo.mjs). data/fanoyin.json → deploy-doyse.sh R2 ga qo'yadi; nomi mazmun xeshi bilan (src/fo_key.mjs)
+{ const s = JSON.stringify(FO), k = 'fanoyin.' + (await import('node:crypto')).createHash('md5').update(s).digest('hex').slice(0, 10) + '.json';
+  fs.mkdirSync(D + '../../data', { recursive: true }); fs.writeFileSync(D + '../../data/fanoyin.json', s);
+  fs.writeFileSync(D + '../../src/fo_key.mjs', `// Avtomatik: node quiz/fanoyin/build.mjs — R2 dagi FO fayli nomi (data/fanoyin.json mazmuni xeshi)\nexport const FO_KEY = '${k}';\n`); }
 for (const [f, F] of Object.entries(FO)) console.log(f, 'Q', F.Q.length, 'K', F.K.length, 'tasnif', F.tasnif.sets.length, 'juft', F.juft.length, 'syujet', F.syujet.length, 'boron', F.boron.length, 'duel', F.duel.length);
