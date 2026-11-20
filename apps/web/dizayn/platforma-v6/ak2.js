@@ -51,7 +51,7 @@ function ak2List() {
   const open = F.filter(c => c.tayyor), soon = F.filter(c => !c.tayyor), wl = ak2Wl(), all = soon.length && soon.every(c => wl.includes(c.kod));
   const row = c => { const n = (c.nom + ' ' + (c.nom_ru || '') + ' ' + c.yonalish).toLowerCase(); return '<li class="ak2-s" data-ak2n="' + esc(n) + '"' + (AK2Q && !n.includes(AK2Q) ? ' hidden' : '') + '><a href="#/akademiya/' + c.kod + '">' + esc(c.nom) + '</a><small>' + (wl.includes(c.kod) ? AK2OK + ' ' : '') + (c.modul ? c.modul + ' modul · ' : '') + esc(c.davomiylik || '') + '</small></li>'; };
   return head + '<div class="ak2-grid' + (AK2Q ? ' q' : '') + '">' + open.map((c, i) => ak2Card(c, P, S, i)).join('') + '</div>' +
-    (soon.length ? '<details class="ak2-soon"' + (AK2Q ? ' open' : '') + '><summary>Tez orada <b>' + soon.length + '</b></summary><ul class="ak2-sl">' + soon.map(row).join('') + '</ul><button class="ak2-go' + (all ? ' on' : '') + '" data-ak2all="1" aria-pressed="' + !!all + '">' + (all ? AK2OK + ' Kutyapsiz' : 'Yangi kurslar ochilganda xabar bering') + '</button></details>' : '') + '<p class="ak2-none" hidden>Bunday kurs topilmadi.</p>';
+    (soon.length ? '<details class="ak2-soon" open' + '><summary>Tez orada <b>' + soon.length + '</b></summary><ul class="ak2-sl">' + soon.map(row).join('') + '</ul><button class="ak2-go' + (all ? ' on' : '') + '" data-ak2all="1" aria-pressed="' + !!all + '">' + (all ? AK2OK + ' Kutyapsiz' : 'Yangi kurslar ochilganda xabar bering') + '</button></details>' : '') + '<p class="ak2-none" hidden>Bunday kurs topilmadi.</p>';
 }
 const ak2Min = all => all.reduce((a, d) => a + (+d.daqiqa || 0), 0);
 const ak2Hm = m => (m >= 60 ? Math.floor(m / 60) + ' soat ' : '') + (m % 60 ? (m % 60) + ' daqiqa' : '');
@@ -136,7 +136,7 @@ document.addEventListener('input', e => {
   AK2Q = t.value.trim().toLowerCase();
   let n = 0;
   for (const c of document.querySelectorAll('.ak2-c, .ak2-s')) { const on = !AK2Q || c.dataset.ak2n.includes(AK2Q); c.hidden = !on; n += on; }
-  document.querySelector('.ak2-grid')?.classList.toggle('q', !!AK2Q); document.querySelector('.ak2-soon')?.toggleAttribute('open', !!AK2Q);
+  document.querySelector('.ak2-grid')?.classList.toggle('q', !!AK2Q); document.querySelector('.ak2-soon')?.toggleAttribute('open', true || !!AK2Q);
   const z = document.querySelector('.ak2-none'); if (z) z.hidden = n > 0;
 });
 document.addEventListener('click', e => {
