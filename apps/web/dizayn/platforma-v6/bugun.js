@@ -34,6 +34,7 @@
   </nav>
  </div>`;
   }
+  V.narx = V.narxlar = () => { setTimeout(() => { location.hash = '#/'; }, 0); return ''; };   // 21.11 (egasi 8-poll): hakaton demosida narx va tariflar ko'rsatilmaydi
   const orig = V.home;
   V.home = a => {
     if (guest) return orig(a);

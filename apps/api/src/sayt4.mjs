@@ -114,6 +114,16 @@ function ground(q) {
   for (const [, x] of gindex().map(x => [W.filter(w => x.w.has(w)).length, x]).filter(a => a[0] >= 2).sort((a, b) => b[0] - a[0]).slice(0, 4)) out.push('DOYSE BANKI: ' + x.t.slice(0, 500));
   return out.join('\n\n');
 }
+function baza(q) {   // lokal demo: javob faqat bazadan — savoldagi modda yoki sarlavhasi savolga eng mos JK moddasi (lex.uz matni) + Doyse bankidan bitta mos izoh
+  if (q.length < 3) return { err: 'q' };
+  const W = words(q), cut = (t, n) => (t.length <= n ? t : t.slice(0, n).replace(/[^.;]*$/, '') || t.slice(0, n) + '…');
+  JIDX ||= Object.entries(JK).map(([n, a]) => ({ n, w: new Set(words(a[0])) }));
+  let no = (String(q).match(/(\d{1,3})\s*-?\s*modda/i) || [])[1];
+  if (!no || !jkText(no)) no = JIDX.map(x => { const m = W.filter(w => x.w.has(w)).length; return [m >= 2 || (m === 1 && x.w.size === 1) ? m / x.w.size : 0, m, x.n]; }).sort((x, y) => y[0] - x[0] || y[1] - x[1]).filter(x => x[0] > 0)[0]?.[2];
+  const jk = no && jkText(no), bk = gindex().map(x => [W.filter(w => x.w.has(w)).length, x]).filter(x => x[0] >= 3).sort((x, y) => y[0] - x[0])[0]?.[1];
+  if (!jk && !bk) return { ok: 1, answer: 'Bazamda bu savol bo‘yicha aniq modda topilmadi. Savolni modda raqami yoki atama bilan yozing, masalan: «37-modda» yoki «zaruriy mudofaa».', m: '', next: '', off: 0 };
+  return { ok: 1, answer: [jk && 'JK ' + no + '-modda. ' + cut(jk, 520), bk && 'Doyse bankidan: ' + cut(bk.t, 280)].filter(Boolean).join(' '), m: jk ? 'JK ' + no + '-modda, lex.uz' : 'Doyse savollar banki', next: 'Shu mavzudan mashq qilib ko‘ramizmi?', off: 0 };
+}
 function toEditor(type, d) {   // AI javobi → muharrir (ugValid) formati
   const k = KIND[type], it = (d.items || []).slice(0, 20);
   if (k === 'q') return { items: it.map(x => ({ q: x.q, o: (x.o || []).slice(0, 4), c: Math.max(0, Math.min(3, x.c | 0)), e: x.e || '', m: x.m || '' })) };
@@ -156,6 +166,7 @@ export const PUBLIC_SAYT4 = {
   // 20.11 (egasi polli): mehmon va kirganlar uchun huquq bo'yicha qisqa AI suhbat. Mehmon — 5 savol (qurilma + IP), kirgan — kuniga 30; hisob umumiy oylik byudjetga (aib_) yoziladi
   async 'web.ai.ask'(S, b) {
     const env = S.env || {};
+    if (env.AI_MOCK === '1' && env.APP_URL !== 'https://doyse.uz' && !env.ANTHROPIC_API_KEY) return baza(str(b.q, 500));   // lokal demo (21.11): internetsiz — faqat bazadagi lex.uz matni va Doyse banki, to'qima javob yo'q
     if (env.AI_ON !== '1' || !env.ANTHROPIC_API_KEY) return { err: 'off' };
     const q = str(b.q, 500); if (q.length < 3) return { err: 'q' };
     const s = b.token ? await who(S, b.token) : null, day = new Date().toISOString().slice(0, 10);

@@ -18,6 +18,6 @@ const _usK=V.ustoz;V.ustoz=a=>{const k=a?.[1],ld='<div class="stu"><p class="stu
  if(k==='ariza'||(k==='sinf'&&a[2])||(guest&&!k))return _usK(a);   // ariza blankasi va sinfga qo'shilish havolasi — eski qatlamlar
  if(!guest&&!US7){us7Load();return ld}
  if(!guest&&isUst8())return _usK(a);
- return `<div class="stu bo14"><p class="sub2">Seminar o‘tkazing, sinf oching, o‘yin va nazorat yarating, jurnal yuriting. ${guest?'Avval saytga kiring.':ME.premium?'Sizda Premium bor — sinf bir bosishda ochiladi.':'Ustoz arizasi bepul ko‘rib chiqiladi; Premium bilan sinf darhol ochiladi.'}</p><div class="gl14">${dmBtn14()}</div></div>`};
+ return `<div class="stu bo14"><p class="sub2">Seminar o‘tkazing, sinf oching, o‘yin va nazorat yarating, jurnal yuriting. ${guest?'Avval saytga kiring.':ME.premium?'Sinf bir bosishda ochiladi.':'Ustoz arizasi bepul ko‘rib chiqiladi.'}</p><div class="gl14">${dmBtn14()}</div></div>`};
 document.addEventListener('click',e=>{if(!e.target.closest('[data-up14]'))return;api({a:'web.ust.prem',token:SES}).then(r=>{if(!r.ok){toast(r.err==='prem'?'Premium topilmadi. Narxlar bo‘limidan oling.':'Ochib bo‘lmadi. Qayta urinib ko‘ring.');return}
  closeAll();US7=null;us7Load(1);toast('Studiya ochildi')})});
