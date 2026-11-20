@@ -104,17 +104,16 @@ function yol() {
 const SKEY = { daily: 'daily.start', blitz: 'blitz.start', smart: 'smart.start', review: 'review.start', diagnostic: 'diag.start', variant: 'var', random_mock: 'mock.random' };
 function baza(S) {
   const A0 = AB.t,   // faqat A+ modullari (darslik mavzulari hisobga kirmaydi)
-    q = A0.reduce((a, t) => a + (t.n || 0), 0), an = A0.reduce((a, t) => a + (t.answered || 0), 0), ok = A0.reduce((a, t) => a + (t.correct || 0), 0);
-  const V2 = AP.variants || [], done = (AP.mocks || []).filter(m => m.finished_at).length, rv = AP.review_due || 0, mods = new Set(AB.t.map(t => t.grp)).size;
+    an = A0.reduce((a, t) => a + (t.answered || 0), 0), ok = A0.reduce((a, t) => a + (t.correct || 0), 0);
+  const V2 = AP.variants || [], done = (AP.mocks || []).filter(m => m.finished_at).length;
   const st = (n, l) => `<span class="ab-st2"><b>${n}</b><small>${l}</small></span>`;
   const today = k => { const i = S.findIndex(x => SKEY[x.k] === k); return i < 0 ? null : { i, done: S[i].done }; };
   const tl = (attr, ic, l, m, hot, key) => { const t = key && today(key), a = t ? `data-ab="up" data-i="${t.i}"` : attr, tag = !t && /href/.test(attr) ? 'a' : 'button';
     return `<${tag} class="ab-tl${t ? ' td' + (t.done ? ' ok' : '') : hot ? ' hot' : ''}" ${a}><span class="ab-ti">${t?.done ? IC.ok : IC[ic]}</span><b>${l}</b>${t ? `<small>${t.done ? 'bugun bajarildi' : 'bugun · ' + (t.i + 1) + '-qadam'}</small>` : m ? `<small>${m}</small>` : ''}</${tag}>`; };
-  // 20.11 (24-poll 21): bitta qator, takrorsiz — qolganlari sahifa oxiridagi «Yana» qatorida (yana())
-  const L = [tl('data-apgo="daily.start"', 'exam', 'Kunlik test', '10 savol', 0, 'daily.start'), tl('data-apgo="blitz.start"', 'bolt', 'Blits', 'tezkor', 0, 'blitz.start'), tl('data-apgo="smart.start"', 'star', 'Aqlli mashq', 'zaif mavzular', 0, 'smart.start'),
-    tl('data-apgo="review.start"', 'loop', 'Takrorlash', rv ? rv + ' navbatda' : 'navbat boʻsh', rv, 'review.start'), tl('data-ab="to" data-to="ab-imt"', 'flag', 'Variantlar', `${done}/${V2.length} yechilgan`, 0, 'var'), tl('href="#/aplus/natijalar"', 'chart', 'Natija', 'zaif mavzular, tarix')];
-  return `<section class="ab-sec"><div class="ab-sh"><h2>Tayyorlov bazasi</h2></div><div class="ab-bz">
-   <div class="ab-sts2">${st(AP.days_left ?? '—', 'kun qoldi')}<button class="ab-st2 gl" data-ab="goal" aria-label="Maqsad ballni oʻzgartirish"><b>${score() ?? '—'} → ${goal()}</b><small>ball → maqsad</small></button>${st(an ? Math.round(ok * 100 / an) + '%' : '—', 'toʻgʻri')}${st(an, 'yechdingiz')}${st(q, 'savol bazada')}${st(V2.length, 'variant')}${st(mods, 'modul')}<span class="ab-st2 ai">${IC.ai}<small>AI tushuntirish har javobda</small></span></div>
+  // 20.11 (egasi polli): faqat Blits, Variantlar, Natija — Kunlik test, Aqlli mashq, Takrorlash «Bugun» rejasida bor
+  const L = [tl('data-apgo="blitz.start"', 'bolt', 'Blits', 'tezkor', 0, 'blitz.start'), tl('data-ab="tab" data-i="2"', 'flag', 'Variantlar', `${done}/${V2.length} yechilgan`, 0, 'var'), tl('href="#/aplus/natijalar"', 'chart', 'Natija', 'zaif mavzular, tarix')];
+  return `<section class="ab-sec"><div class="ab-sh"><h2>Tayyorlik</h2></div><div class="ab-bz">
+   <div class="ab-sts2">${st(AP.days_left ?? '—', 'kun qoldi')}<button class="ab-st2 gl" data-ab="goal" aria-label="Maqsad ballni oʻzgartirish"><b>${score() ?? '—'} → ${goal()}</b><small>ball → maqsad</small></button>${st(an ? Math.round(ok * 100 / an) + '%' : '—', 'toʻgʻri')}</div>
    ${meter()}${weak()}
    <div class="ab-tls">${L.join('')}</div></div></section>`;
 }
@@ -135,7 +134,7 @@ function zal() {
 </div></section>`;
 }
 // 20.11 (24-poll 22): kam ishlatiladiganlar — sahifa oxirida bitta ixcham qator
-const yana = () => `<div class="ab-yana">${[['data-apgo="diag.start"', 'Diagnostika'], ['data-apgo="mock.random"', 'Tasodifiy sinov'], ['href="#/aplus/musobaqa"', 'Musobaqa'], ['href="#/aplus/reyting"', 'Reyting va liga'], ['href="#/savollar-bank"', 'Savollar banki'], ['href="#/aplus-klub"', 'Premium klub']].map(([a, n]) => `<${a[0] === 'h' ? 'a' : 'button'} class="ab-b wh" ${a}>${n}</${a[0] === 'h' ? 'a' : 'button'}>`).join('')}</div>`;
+const yana = () => `<details class="ab-yana"><summary class="ab-b wh">Koʻproq</summary><div>${[['data-apgo="diag.start"', 'Diagnostika'], ['data-apgo="mock.random"', 'Tasodifiy sinov'], ['href="#/aplus/musobaqa"', 'Musobaqa'], ['href="#/aplus/reyting"', 'Reyting va liga'], ['href="#/savollar-bank"', 'Savollar banki'], ['href="#/aplus-klub"', 'Premium klub']].map(([a, n]) => `<${a[0] === 'h' ? 'a' : 'button'} class="ab-b wh" ${a}>${n}</${a[0] === 'h' ? 'a' : 'button'}>`).join('')}</div></details>`;
 function guruh() {
   const g = AB.g || {}, st = g.student, J = g.join?.groups || [];
   const body = st ? `<div class="ab-gc"><b>${esc(st.group?.name || 'Guruh')}</b><small>${esc(st.current_label || '')}</small><div><a class="ab-b" href="#/aplus/dars">Dars va vazifalar</a>${(g.teacher || []).length ? '<a class="ab-b wh" href="#/aplus/dars/ustoz">Ustoz</a>' : ''}</div></div>
@@ -193,7 +192,7 @@ const ACT = {
   set: b => { AB.step = b.dataset.step || null; openSet(b.dataset.slug, b.dataset.title); },
   vm: b => { AB.vm = b.dataset.g; route(); },
   up: b => { scrollTo({ top: 0, behavior: 'smooth' }); const n = document.querySelector(`.ab-wn[data-i="${b.dataset.i}"]`); if (n) { n.classList.add('ab-flash'); setTimeout(() => n.classList.remove('ab-flash'), 1600); } },
-  to: b => document.getElementById(b.dataset.to)?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
+  tab: b => { AB.tab = +b.dataset.i; route(); },
   goal: () => mdl(`<h3>Maqsad ball</h3><div class="ab-gl">${[50, 55, 60, 65, 70].map(v => `<button class="ab-b${v === goal() ? '' : ' wh'}" data-ab="goalv" data-v="${v}" data-x>${v}</button>`).join('')}</div>`),
   goalv: b => { ls('ab_goal', b.dataset.v); route(); },
   chest: b => { ls('ab_ch', new Date().toDateString()); ls('ab_pu', String((Number(ls('ab_pu')) || 0) + 1)); b.classList.add('op'); b.classList.remove('rdy'); b.disabled = true;
@@ -258,6 +257,7 @@ V.abituriyent = a => {
   const S = steps(), dn = S.filter(s => s.done).length;
   setTimeout(intro, 400);
   light(1);
-  return pg10('abx', '', hero(S, dn) + baza(S) + yol() + zal() + guruh() + yana());
+  const gr = guruh(), TB = [['Reja', baza(S) + yana()], ['Mavzular', yol()], ['Imtihon', zal()], ...(gr ? [['Guruh', gr]] : [])], ti = Math.min(AB.tab | 0, TB.length - 1);
+  return pg10('abx', '', hero(S, dn) + `<div class="ab-tabs ab-top">${TB.map(([n], i) => `<button data-ab="tab" data-i="${i}" aria-pressed="${i === ti}">${n}</button>`).join('')}</div>` + TB[ti][1]);
 };
 }

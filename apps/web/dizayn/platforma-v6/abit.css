@@ -83,7 +83,7 @@
 @media(max-width:560px){.ab-cards{grid-template-columns:1fr 1fr;gap:10px}.ab-cov{height:70px}.ab-cov i{font-size:1.875rem}.ab-cov em{width:28px;height:28px;right:6px;top:6px}.ab-cbd{padding:10px}.ab-cbd b{font-size:.875rem}.ab-sr i,.ab-sr .ab-i{width:13px;height:13px}}
 /* Tayyorlov bazasi: raqamlar + hamma mashq turi bitta panelda */
 .ab-bz{background:#fff;border:1px solid var(--ln);border-radius:26px;padding:18px;display:grid;gap:18px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 26px -16px rgba(0,0,0,.22)}
-.ab-sts2{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.ab-sts2{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .ab-st2{display:grid;gap:0;background:var(--s2);border-radius:16px;padding:10px 12px}.ab-st2 b{font-size:1.625rem;font-weight:900;line-height:1.1;color:var(--nv)}.ab-st2 small{font-size:.8125rem;font-weight:800;color:var(--mu)}
 .ab-st2.ai{display:flex;align-items:center;gap:8px;background:var(--nv)}.ab-st2.ai small{color:#fff;font-size:.875rem}.ab-st2.ai .ab-i{color:var(--br)}
 .ab-grp h3{margin:0 0 8px;font-size:.8125rem;font-weight:900;text-transform:uppercase;letter-spacing:.6px;color:var(--mu)}
@@ -93,7 +93,7 @@
 .ab-ti{grid-row:span 2;width:40px;height:40px;border-radius:12px;background:var(--s2);display:grid;place-items:center;color:var(--nv)}.ab-ti .ab-i{width:22px;height:22px}
 .ab-tl b{font-weight:900;line-height:1.15}.ab-tl small{font-size:.7812rem;font-weight:800;color:var(--mu)!important}
 .ab-tl.hot{border-color:var(--br);box-shadow:0 4px 0 var(--brd)}.ab-tl.hot .ab-ti{background:var(--br)}
-@media(max-width:560px){.ab-bz{padding:14px}.ab-sts2{grid-template-columns:repeat(2,1fr)}.ab-st2 b{font-size:1.375rem}.ab-tls{grid-template-columns:1fr 1fr}.ab-tl{grid-template-columns:1fr;grid-template-rows:auto;gap:4px;min-height:96px;align-content:start}.ab-ti{grid-row:auto}}
+@media(max-width:560px){.ab-bz{padding:14px}.ab-sts2{grid-template-columns:repeat(3,1fr)}.ab-st2 b{font-size:1.375rem}.ab-tls{grid-template-columns:1fr 1fr}.ab-tl{grid-template-columns:1fr;grid-template-rows:auto;gap:4px;min-height:96px;align-content:start}.ab-ti{grid-row:auto}}
 /* sahna ↔ baza bog'lanishi: bugungi qadam bo'lgan tugma bazada belgilanadi, bosilsa sahnadagi bekat yonadi */
 .ab-hd{background:var(--br)!important;color:var(--nv)!important;font-size:1rem!important;font-weight:900}
 .ab-tl.td{border-color:var(--nv);background:var(--s2);box-shadow:0 4px 0 var(--nv)}.ab-tl.td .ab-ti{background:var(--nv);color:#fff}.ab-tl.td small{color:var(--nv)!important}
@@ -129,5 +129,8 @@
 @media(max-width:560px){.ab-g .ab-gt{padding:10px 12px}.ab-g5{margin-top:4px}}
 @media(prefers-reduced-motion:reduce){.ab-g .ab-walk,.ab-g .ab-go{transition:none;animation:none}}
 /* 20.11 (24-poll 22): sahifa oxiridagi «Yana» qatori */
-.ab-yana{display:flex;flex-wrap:wrap;gap:8px;padding:8px 0 40px}.ab-yana .ab-b{min-height:38px;padding:6px 14px;font-size:.875rem;font-weight:800}
+.ab-yana{padding:8px 0 40px}.ab-yana summary{display:inline-flex;cursor:pointer;list-style:none}.ab-yana summary::-webkit-details-marker{display:none}.ab-yana>div{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.ab-yana .ab-b{min-height:38px;padding:6px 14px;font-size:.875rem;font-weight:800}
 .ab-bz>.ab-tls{grid-template-columns:repeat(6,minmax(0,1fr))}@media(max-width:860px){.ab-bz>.ab-tls{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:560px){.ab-bz>.ab-tls{grid-template-columns:1fr 1fr}}
+
+/* 20.11 (egasi polli): Sertifikat — Reja / Mavzular / Imtihon / Guruh tablari */
+.ab-top{margin:6px 0 18px}.ab-top button{padding:10px 22px;font-size:1rem}
