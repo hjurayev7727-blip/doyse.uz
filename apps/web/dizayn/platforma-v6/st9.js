@@ -82,6 +82,6 @@ function dd9(){const v=$('vw'),h=v?.querySelector('h1');if(!h)return;const H=nm9
 new MutationObserver(()=>{sk9();sel9();dd9()}).observe(document.body,{childList:true,subtree:true});
 
 /* yangi sahifalarda ham tepadagi rol tabi yonib tursin */
-for(const k of ['bugun','kunlik','detektiv','serial','lenta','mashq-aqlli','mashq-blits','mashq-diag','mashq-xato','mashq-zaif','kartochka','mashq-imtihon','duel','musobaqa','nishonlar','sertifikat','taklif','dokon','arena','vazifa','nazorat','soya','reyting'])RLMAP4[k]='tal';
+for(const k of ['bugun','kunlik','detektiv','serial','lenta','mashq-aqlli','mashq-blits','mashq-diag','mashq-xato','mashq-zaif','kartochka','mashq-imtihon','duel','musobaqa','nishonlar','sertifikat','taklif','dokon','arena','vazifa','nazorat','soya'])RLMAP4[k]='tal';
 for(const k of ['aplus-klub','savollar-bank','xabarlar','yordam'])RLMAP4[k]='abt';
 delete RLMAP4.sertifikat;   // 16.11 audit: guvohnoma tekshiruvi — hech bir bo'lim emas, «Fanlar» tabi yonmaydi

@@ -15,7 +15,7 @@ import { progState, pinCheck, progCreate, groupCfg } from './group.mjs';
 import { t, LANGS, escHtml } from './i18n.mjs';
 import { tgApi, enqueue, REPLY } from './outbox.mjs';
 import { stokIssue, stokDropFor } from './stok.mjs';
-import { webLoginConfirm, webLoginNums } from './sayt.mjs';
+import { webLoginConfirm, webLoginInfo } from './sayt.mjs';
 import { enrollments, enrollForRoom, fanOf, grLabel, memEnsure, fanEnsure, useEnroll, FAN_DEF, fanList } from './fan.mjs';
 import { memSet, contentGr, isHome, homeGr, homeFan, newPk, legacyGr } from './mem.mjs';
 import { fioReg } from './fio.mjs';
@@ -151,9 +151,9 @@ async function onPrivate(S, env, m) {
     const pay = (text.split(/\s+/)[1] || '').slice(0, 64);
     hubLater(S, tg, u.name || [m.from.first_name, m.from.last_name].filter(Boolean).join(' '), pay);   // yagona ID (fon)
     if (pay.startsWith('wl_')) {   // sayt platformasi (08.11); 09.11: brauzerdagi raqamni tanlash (fishingga qarshi)
-      const code = pay.slice(3, 15).replace(/[^a-z0-9]/g, ''), wn = await webLoginNums(S, code), nums = wn?.nums;
-      if (!nums) return say(env, chat, '⌛ Bu kirish havolasi eskirgan. Saytda «Kirish» ni qaytadan bosing.');
-      return say(env, chat, '🌐 <b>' + (wn.o || 'https://doyse.uz').replace(/^https?:\/\//, '').replace(/\/.*$/, '').replace(/[^a-z0-9.-]/gi, '') + ' saytiga kirish</b>\n🕒 So‘rov: ' + new Date(wn.t + 5 * 3600e3).toISOString().slice(11, 16) + ' (Toshkent)\n\nSaytda o‘zingiz hozir «Telegram bilan kirish» ni bosgan bo‘lsangiz — <b>brauzerda ko‘rinib turgan raqamni</b> tanlang.\n\n⚠️ Siz boshlamagan bo‘lsangiz yoki havolani boshqa birov yuborgan bo‘lsa, hech narsani bosmang: u hisobingizga kirmoqchi.', { inline_keyboard: [nums.slice(0, 3), nums.slice(3)].map(row => row.map(n => ({ text: String(n), callback_data: 'wl:' + code + ':' + n }))) });
+      const code = pay.slice(3, 15).replace(/[^a-z0-9]/g, ''), wn = await webLoginInfo(S, code);
+      if (!wn) return say(env, chat, '⌛ Bu kirish havolasi eskirgan. Saytda «Kirish» ni qaytadan bosing.');
+      return say(env, chat, '🔐 <b>' + (wn.o || 'https://doyse.uz').replace(/^https?:\/\//, '').replace(/\/.*$/, '').replace(/[^a-z0-9.-]/gi, '') + ' saytiga kirishni tasdiqlang</b>\n\n🕒 So‘rov: ' + new Date(wn.t + 5 * 3600e3).toISOString().slice(11, 16) + ' (Toshkent)' + (wn.dev ? '\n💻 Qurilma: ' + String(wn.dev).replace(/[^A-Za-z0-9 ·.+-]/g, '') : '') + (wn.ip ? '\n🌍 IP: ' + String(wn.ip).replace(/[^0-9a-f.:]/gi, '') : '') + (wn.num ? '\n🔢 Tasdiqlash kodi: <b>' + wn.num + '</b> — brauzerdagi kod bilan bir xil bo‘lishi kerak' : '') + '\n\n⚠️ Bu so‘rovni siz boshlamagan bo‘lsangiz yoki havolani sizga boshqa birov yuborgan bo‘lsa — «Bekor qilish» ni bosing: u hisobingizga kirmoqchi.', { inline_keyboard: [[{ text: '✅ Tasdiqlash', callback_data: 'wl:' + code + ':ok' }, { text: '❌ Bekor qilish', callback_data: 'wl:' + code + ':no' }]] });
     }
     if (pay.startsWith('t_')) return teacherLink(S, env, u, chat, pay.slice(2));
     if (pay === 'ustoz') return tchRequest(S, env, u, chat, m.from);   // v23: ustoz kodsiz — admin tasdiqlaydi
@@ -401,7 +401,7 @@ async function onCallback(S, env, q) {
   await tgApi(env, 'answerCallbackQuery', { callback_query_id: q.id });
   if (d.startsWith('wl:')) { const [code, n] = d.slice(3).split(':'); const okk = await webLoginConfirm(S, code, tg, [q.from.first_name, q.from.last_name].filter(Boolean).join(' '), n);   // sayt platformasi (08.11)
     if (okk === true) return say(env, chat, '✅ Tayyor. Brauzerga qayting — sayt o‘zi kiradi. Agar kirmasa, pastdagi tugmani bosing.', { inline_keyboard: [[{ text: '↩️ Saytga qaytish', url: ((await S.get('wl_' + String(code).replace(/[^a-z0-9]/g, '').slice(0, 12)))?.o || env.APP_URL || 'https://doyse.uz').replace(/\/$/, '') + '/?wl=' + String(code).replace(/[^a-z0-9]/g, '').slice(0, 12) }]] });   // 09.11: iPhone yangi tab ochadi — kod bilan qaytish
-    return say(env, chat, okk === true ? '' : okk === 'num' ? '⛔ Raqam mos kelmadi — kirish bekor qilindi. Saytda «Kirish» ni qaytadan bosing.' : '⌛ Bu havola eskirgan. Saytda «Kirish» ni qaytadan bosing.'); }
+    return say(env, chat, okk === true ? '' : okk === 'no' ? '❌ Kirish bekor qilindi.' : okk === 'num' ? '⛔ Raqam mos kelmadi — kirish bekor qilindi. Saytda «Kirish» ni qaytadan bosing.' : '⌛ Bu havola eskirgan. Saytda «Kirish» ni qaytadan bosing.'); }
   if (!rateOk('cb:' + tg, 20)) return;                      // eski tugmalarni ketma-ket bosib faollik yig'ish
   let u = await getUser(S, tg); if (!u || !chat) return;
   const tmp = tmpOf(u);

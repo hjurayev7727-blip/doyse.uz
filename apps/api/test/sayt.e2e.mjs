@@ -19,10 +19,10 @@ const A = async b => { await sekin(String(b.a || '')); return fetch(W + '/api', 
 const G = q => fetch(W + '/api?' + q).then(r => r.json());
 const cb = (tg, first, data) => fetch(W + '/api/tg', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Telegram-Bot-Api-Secret-Token': 'loctest' },
   body: JSON.stringify({ update_id: Date.now() + Math.random(), callback_query: { id: 'q' + tg, from: { id: tg, first_name: first, is_bot: false }, data, message: { message_id: 1, chat: { id: tg, type: 'private' } } } }) });
-async function login(tg, first) {   // haqiqiy oqim: sayt kodi + raqam → bot webhook (raqamli tugma) → poll
-  const s = await A({ a: 'web.login.start' }); ok(s.ok && s.code && s.num >= 10, 'login.start + raqam', s);
+async function login(tg, first) {   // haqiqiy oqim: sayt kodi → bot webhook ([Tasdiqlash] tugmasi) → poll
+  const s = await A({ a: 'web.login.start' }); ok(s.ok && s.code && s.num >= 100000, 'login.start + tasdiqlash kodi', s);
   const w = await fetch(W + '/api/tg', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Telegram-Bot-Api-Secret-Token': 'loctest' },
-    body: JSON.stringify({ update_id: Date.now(), callback_query: { id: 'q' + tg, from: { id: tg, first_name: first, is_bot: false }, data: 'wl:' + s.code + ':' + s.num, message: { message_id: 1, chat: { id: tg, type: 'private' } } } }) });
+    body: JSON.stringify({ update_id: Date.now(), callback_query: { id: 'q' + tg, from: { id: tg, first_name: first, is_bot: false }, data: 'wl:' + s.code + ':ok', message: { message_id: 1, chat: { id: tg, type: 'private' } } } }) });
   ok(w.status === 200, 'webhook ' + tg, w.status);
   for (let i = 0; i < 10; i++) { const p = await A({ a: 'web.login.poll', code: s.code, k: s.k }); if (p.token) return p.token; await sleep(300); }
   ok(false, 'login.poll ' + tg); return null;
@@ -45,11 +45,11 @@ ok((await G('action=oyin&id=yoq-xx-quiz')).err, 'GET oyin noto‘g‘ri id');
 // ---------- kirish ----------
 const S1 = await login(9101, 'Talaba'), S2 = await login(9104, 'Ikkinchi'), ST = await login(9102, 'Creator'), SA = await login(9103, 'Admin');
 ok(S1 && S2 && ST && SA, 'to‘rt sessiya');
-{ const s = await A({ a: 'web.login.start' }); await cb(9104, 'Fishing', 'wl:' + s.code + ':' + (s.num === 99 ? 98 : s.num + 1)); await sleep(300);
-  ok((await A({ a: 'web.login.poll', code: s.code, k: s.k })).wait === 1, 'noto‘g‘ri raqam — sessiya berilmaydi');
-  await cb(9104, 'Fishing', 'wl:' + s.code + ':' + s.num); await sleep(300); ok(!(await A({ a: 'web.login.poll', code: s.code, k: s.k })).token, 'bekor qilingan so‘rov qayta tasdiqlanmaydi'); }
+{ const s = await A({ a: 'web.login.start' }); await cb(9104, 'Fishing', 'wl:' + s.code + ':no'); await sleep(300);
+  ok((await A({ a: 'web.login.poll', code: s.code, k: s.k })).err === 'cancel', '[Bekor qilish] — sessiya berilmaydi');
+  await cb(9104, 'Fishing', 'wl:' + s.code + ':ok'); await sleep(300); ok(!(await A({ a: 'web.login.poll', code: s.code, k: s.k })).token, 'bekor qilingan so‘rov qayta tasdiqlanmaydi'); }
 // 17.11 xavfsizlik (login CSRF): tasdiqlangan kodni sir k siz (begona brauzer, ?wl= havolasi) so'rab sessiya olinmaydi
-{ const s = await A({ a: 'web.login.start' }); ok(s.k && s.k.length >= 16, 'login.start sir k beradi', s); await cb(9105, 'Csrf', 'wl:' + s.code + ':' + s.num); await sleep(300);
+{ const s = await A({ a: 'web.login.start' }); ok(s.k && s.k.length >= 16, 'login.start sir k beradi', s); await cb(9105, 'Csrf', 'wl:' + s.code + ':ok'); await sleep(300);
   const x = await A({ a: 'web.login.poll', code: s.code }); ok(!x.token && x.err === 'key', 'k siz poll — sessiya yo‘q', x);
   const y = await A({ a: 'web.login.poll', code: s.code, k: s.k.slice(0, -1) + (s.k.endsWith('a') ? 'b' : 'a') }); ok(!y.token, 'noto‘g‘ri k — sessiya yo‘q', y);
   const z = await A({ a: 'web.login.poll', code: s.code, k: s.k }); ok(z.token, 'to‘g‘ri k — sessiya beriladi', z); }

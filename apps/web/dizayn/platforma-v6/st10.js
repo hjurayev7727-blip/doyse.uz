@@ -77,7 +77,7 @@ function shell10(){const v=$('vw'),e=v?.firstElementChild,h=location.hash,off=/^
 /* Orqaga: tablar va kicker olib tashlangach ichki sahifada qaytish yo'li — o'z rol bo'limiga; rol noma'lum yoki chuqur sahifada brauzer tarixi bo'yicha */
 const BK10={abt:['#/abituriyent','Sertifikat'],tal:['#/talaba','Fanlar'],ust:['#/ustoz','Studiya'],eks:['#/ekspert','Kurslar']};
 function back10(){const v=$('vw'),e=v?.firstElementChild,S=location.hash.replace(/^#\/?/,'').split('/').filter(Boolean),k=S[0];
- if(!e||!k||FS10.test(location.hash)||e.querySelector('.bk10,.bc3')||((S.length===1||k==='talaba')&&/^(abituriyent|talaba|ustoz|ekspert|profil|akademiya|kurs)$/.test(k)))return;   // talaba tablari — orqaga tugmasiz
+ if(!e||!k||FS10.test(location.hash)||e.querySelector('.bk10,.bc3')||((S.length===1||k==='talaba')&&/^(abituriyent|talaba|ustoz|ekspert|profil|reyting|akademiya|kurs)$/.test(k)))return;   // talaba tablari — orqaga tugmasiz
  const r=BK10[RLMAP4[k]],up=S.length>1&&V[k]&&!/^(aplus|ustoz)$/.test(k)?[`#/${k}`,'Orqaga']:S.length>2?null:r;
  e.insertAdjacentHTML('afterbegin',up?`<a class="bk10" href="${up[0]}">${ic2(I3.go,16)}${up[1]}</a>`:'<button class="bk10" data-bk10>'+ic2(I3.go,16)+'Orqaga</button>')}
 document.addEventListener('click',e=>{if(e.target.closest('[data-bk10]'))history.length>1?history.back():(location.hash='#/')});

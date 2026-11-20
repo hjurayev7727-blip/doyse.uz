@@ -136,3 +136,6 @@ html[data-w18=talaba] #vw .dsy-stage{border:0 !important;box-shadow:none !import
 #vw .dsy-grid.dsy-g5{grid-template-columns:repeat(5,minmax(0,1fr))}
 #vw .dsy-all{justify-content:center}
 @media (max-width:860px){#vw .dsy-grid.dsy-g5{grid-template-columns:1fr 1fr}#vw .dsy-g5 .dsy-all{flex-direction:row;gap:12px;padding:12px 16px}#vw .dsy-g5 .dsy-all i{width:44px;height:44px;border-radius:14px}}
+
+/* 20.11 (egasi polli): sahifa sarlavhasi bitta va ixcham — mascot kichik, mazmun birinchi ekranga ko'tariladi */
+.w18h{margin:0 0 12px}.w18h h1{font-size:clamp(1.9rem,3.6vw,2.9rem)}.w18dc{width:clamp(64px,7vw,96px)}.w18home .w18dc{width:clamp(130px,19vw,260px)}

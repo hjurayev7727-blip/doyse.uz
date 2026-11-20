@@ -1,7 +1,7 @@
 /* 17.11 (egasi 8-poll, docs: memory doyse-sahifa-rasmlar-8poll-1711): rasmsiz sahifalar tepasiga 3D banner — sayt/r17/b-<sahifa>.webp.
    Sahifalar ma'lumot kelgach #vw ni qayta chizadi, shuning uchun banner har chizishdan keyin qayta qo'yiladi (MutationObserver). */
 (function () {
-  var B = { narx: 1, duel: 1,   // 17.11: abituriyent, reyting, profil — w18.js sarlavhasi (3D Doysecha)
+  var B = { duel: 1,   // 17.11: abituriyent, reyting, profil — w18.js sarlavhasi (3D Doysecha)
     kazus: 1, musobaqa: 1, nishonlar: 1, dokon: 1, imtihon: 1, 'mashq-aqlli': 1, 'mashq-blits': 1, 'mashq-diag': 1,
     // 17.11 2-to'lqin: egasi «qayta ishlanadigan yoki rasm qo'yadigan sahifa qolmadimi»
     kashf: 1, sertifikat: 1, vazifa: 1, konspekt: 1, creator: 1, seminar: 1, dars: 1, sinf: 1, xabarlar: 1,

@@ -52,7 +52,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-kx]');if(!
 function ptabs19(k){if(!guest&&!WHO&&typeof whoLoad==='function'&&!V._wl8){V._wl8=1;whoLoad()}
  const tb=(id,go,n)=>`<button role="tab" data-go="${go}" aria-selected="${k===id}">${n}</button>`;
  return `<div class="stabs" role="tablist">${tb('profil','#/profil','Men')}${tb('reyting','#/reyting','Reyting')}${WHO?.admin?tb('admin','#/admin','Boshqaruv'):''}</div>`}
-for(const k of ['reyting','admin']){const f=V[k];V[k]=a=>{if(k==='admin'&&!guest&&WHO&&!WHO.admin)return V.profil(a);
+for(const k of ['profil','reyting','admin']){const f=V[k];V[k]=a=>{if(k==='admin'&&!guest&&WHO&&!WHO.admin)return V.profil(a);
  return ptabs19(k)+f(a)}}
 /* ---------- 382–384: Slides — ma'ruza taqdimoti sayt ichida (PDF→webp, Telegram webview PDF ochmaydi) ---------- */
 let SLX=null,SLI=0;

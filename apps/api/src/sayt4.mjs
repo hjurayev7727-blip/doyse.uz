@@ -131,6 +131,27 @@ export const PUBLIC_SAYT4 = {
     const k = 'ugrep_' + id, R = (await S.get(k)) || { n: 0, L: [] }; R.n++; R.L.unshift({ why: str(b.why, 300), t: now() }); R.L = R.L.slice(0, 20); await S.set(k, R);
     return { ok: 1 };
   },
+  // 20.11 (egasi polli): mehmon va kirganlar uchun huquq bo'yicha qisqa AI suhbat. Mehmon — 5 savol (qurilma + IP), kirgan — kuniga 30; hisob umumiy oylik byudjetga (aib_) yoziladi
+  async 'web.ai.ask'(S, b) {
+    const env = S.env || {};
+    if (env.AI_ON !== '1' || !env.ANTHROPIC_API_KEY) return { err: 'off' };
+    const q = str(b.q, 500); if (q.length < 3) return { err: 'q' };
+    const s = b.token ? await who(S, b.token) : null, day = new Date().toISOString().slice(0, 10);
+    let key, max;
+    if (s) { key = 'gaiu_' + day + '_' + s.tg; max = 30; }
+    else { const gid = String(b.gid || '').replace(/[^a-zA-Z0-9]/g, '').slice(0, 24); if (gid.length < 8) return { err: 'q' }; key = 'gai_' + gid; max = 5;
+      if (!(await rl(S, 'gaip:' + (b._ip || 'x'), 20, 86400))) return { err: 'limit', max }; }   // bir IP dan kuniga 20 ta — yangi qurilma id bilan aylanib o'tib bo'lmasin
+    const used = Number(await S.get(key)) || 0; if (used >= max) return { err: 'limit', max };
+    const mk = 'aib_' + month(), B = (await S.get(mk)) || { usd: 0, n: 0 }; if (B.usd >= (Number(env.AI_BUDGET_USD) || 10)) return { err: 'budget' };
+    if (!(await rl(S, 'gaif:' + (s ? s.tg : (b._ip || 'x')), 1, 4))) return { err: 'slow' };   // 4 s da 1 ta
+    const H = (Array.isArray(b.h) ? b.h : []).slice(-4).map(x => (x?.r === 'a' ? 'Javob: ' : 'Savol: ') + str(x?.t, 300)).join('\n');
+    const sys = 'Siz DOYSE huquq ta’lim platformasining yordamchisisiz. Faqat O‘zbekiston Respublikasi huquqi bo‘yicha savollarga o‘zbek tilida (lotin yozuvida, o‘ g‘ ‘ belgilari bilan) qisqa — 3–5 gapda javob bering. Ishonchingiz komil bo‘lsa, m maydoniga asos moddani yozing (masalan "JK 37-modda"), bo‘lmasa m = "". Modda raqamini o‘ylab topmang. Savol huquqqa tegishli bo‘lmasa, off = 1 qo‘ying va answer ga bir gap yozing: faqat huquq bo‘yicha javob berasiz. Bu yuridik maslahat emas — murakkab holatda advokatga murojaat qilish kerakligini kerak bo‘lsa eslating.';
+    let r; try { r = await ask(env, sys, (H ? 'Oldingi suhbat:\n' + H + '\n\n' : '') + 'Savol: ' + q, S_({ off: INT, answer: STR, m: STR })); } catch (e) { return { err: String(e.message) === 'refusal' ? 'refusal' : 'ai' }; }
+    if (!r.data?.answer) return { err: 'ai' };
+    await S.set(key, used + 1);
+    B.usd = Math.round((B.usd + cost(r.usage)) * 1e4) / 1e4; B.n++; await S.set(mk, B);
+    return { ok: 1, answer: str(r.data.answer, 900), m: str(r.data.m, 40), off: r.data.off ? 1 : 0, left: max - used - 1 };
+  },
   // 111/133–136: AI bilan o'yin. Creator yoki Premium; oylik byudjet; JK moddalari lex.uz matni bilan tekshiriladi
   async 'web.ug.ai'(S, b) {
     const s = await who(S, b.token); if (!s) return { err: 'auth' };

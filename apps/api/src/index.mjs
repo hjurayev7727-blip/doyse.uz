@@ -237,6 +237,7 @@ const app = {
     if (!b || typeof b !== 'object' || Array.isArray(b)) return reply(req, { err: 'bad' });
     if (raw.length > MAX_BODY && b.a !== 'bk.import' && b.a !== 'pay.receipt' && !(b.a === 'shr.put' && raw.length < 800000) && !(b.a === 'web.ug.img' && raw.length < 300000) && !(b.a === 'web.aplus' && b.x === 'dars.join' && raw.length < 1990000)) return reply(req, { err: 'big' });   // v30: ulashish rasmi (≤ ~600 KB, share.mjs tekshiradi)   // v21: chek rasmi (≤ 2 MB)
     b._ip = req.headers.get('CF-Connecting-IP') || '';          // mijoz yuborgan _ip e'tiborga olinmaydi
+    b._ua = (req.headers.get('User-Agent') || '').slice(0, 300);   // 20.11: bot tasdiqlash xabarida qurilma ko'rsatiladi
     // 16.11: A+ ko'prigi imzosi (apbridge.mjs) — sarlavhadan; mijoz tanada yuborgan _apsig ustidan yoziladi
     b._apsig = String(b.a || '').startsWith('ap.') ? { ts: req.headers.get('x-ap-ts') || '', sig: req.headers.get('x-ap-sig') || '', raw } : null;
     { const o = req.headers.get('Origin') || ''; b._origin = ORIGINS.includes(o) ? o : ''; }   // 15.11: kirish qaysi domendan boshlangani (admin.doyse.uz) — faqat ruxsat etilgan ro'yxatdan

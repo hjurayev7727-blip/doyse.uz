@@ -10,7 +10,7 @@ const W18H = {   // sahifa sarlavhasi: [sarlavha (em — sariq marker), Doysecha
   ekspert: () => ['Amaliyot uchun <em>kurslar</em>', 'd-ekspert'],
   ustoz: () => ['Darsingiz <em>sehrli</em> bo‘lsin', 'd-ustoz'],
   profil: () => ['<em>Profil</em>', 'd-' + w18rol()],   // 20.11: ism oq kartada — sarlavhada takrorlanmaydi
-  reyting: () => ['Haftalik <em>reyting</em>', 'r17:n-top3'],
+  reyting: () => ['<em>Profil</em>', 'd-' + w18rol()],   // 20.11 (egasi polli): Reyting — Profil ichida tab
 };
 const w18hd = (h, img) => `<section class="w18h" data-w18><div class="w18t"><h1>${h}</h1></div><img class="w18dc" src="${img.startsWith('r17:') ? '/sayt/r17/' + img.slice(4) + '.webp?v=' + IMH : w18i(img)}" alt="" width="220" height="220" decoding="async"></section>`;
 

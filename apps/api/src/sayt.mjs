@@ -101,13 +101,15 @@ export async function webWho(S, b) {
 // Xavfsizlik (09.11): begona odam o'z kodini yuborib, qurbon tasdiqlasa sessiya unga o'tardi — endi brauzerdagi raqam botda tanlanadi;
 // noto'g'ri raqam so'rovni bekor qiladi. num — 2 xonali raqam, n — foydalanuvchi tanlagani.
 // 17.11 xavfsizlik: 3 → 6 raqam (ko'r-ko'rona bosish 1/3 o'rniga 1/6), botda qaysi domen va qachon boshlangani ham ko'rinadi
-export async function webLoginNums(S, code) { const r = await S.get('wl_' + String(code || '').replace(/[^a-z0-9]/g, '').slice(0, 12)); if (!r || r.st !== 'wait' || !r.num || now() - r.t > 5 * MIN) return null;
-  const s = new Set([r.num]); while (s.size < 6) s.add(10 + (crypto.getRandomValues(new Uint8Array(1))[0] % 90)); return { nums: [...s].sort(() => Math.random() - .5), o: r.o || '', t: r.t }; }
-export async function webLoginConfirm(S, code, tg, name, n) {
+// 20.11 (egasi polli, donme.uz uslubi): botda raqam TANLANMAYDI — qurilma, IP va kod ko'rsatiladi, bitta [Tasdiqlash]/[Bekor] tugmasi. Kod saytdagi bilan solishtiriladi (fishingga qarshi).
+const devOf = ua => { ua = String(ua || ''); const br = /Edg\//.test(ua) ? 'Edge' : /OPR\/|Opera/.test(ua) ? 'Opera' : /Firefox\//.test(ua) ? 'Firefox' : /Chrome\/|CriOS/.test(ua) ? 'Chrome' : /Safari\//.test(ua) ? 'Safari' : 'Brauzer', os = /Windows/.test(ua) ? 'Windows' : /iPhone|iPad|iOS/.test(ua) ? 'iOS' : /Android/.test(ua) ? 'Android' : /Mac OS X|Macintosh/.test(ua) ? 'macOS' : /Linux/.test(ua) ? 'Linux' : ''; return br + (os ? ' · ' + os : ''); };
+export async function webLoginInfo(S, code) { const r = await S.get('wl_' + String(code || '').replace(/[^a-z0-9]/g, '').slice(0, 12)); if (!r || r.st !== 'wait' || now() - r.t > 5 * MIN) return null; return { o: r.o || '', t: r.t, ip: r.ip || '', dev: r.dev || '', num: r.num || 0 }; }
+export async function webLoginConfirm(S, code, tg, name, n) {   // n: 'ok' | 'no' (eski xabarlardagi raqam ham — r.num bo'lsa tekshiriladi)
   code = String(code || '').replace(/[^a-z0-9]/g, '').slice(0, 12);
   const r = await S.get('wl_' + code);
   if (!r || r.st !== 'wait' || now() - r.t > 5 * MIN) return false;
-  if (r.num && Number(n) !== r.num) { await S.set('wl_' + code, { ...r, st: 'bad' }); return 'num'; }
+  if (n === 'no') { await S.set('wl_' + code, { ...r, st: 'no' }); return 'no'; }
+  if (r.num && n !== 'ok' && Number(n) !== r.num) { await S.set('wl_' + code, { ...r, st: 'bad' }); return 'num'; }
   await S.set('wl_' + code, { ...r, st: 'ok', tg, name: String(name || '').slice(0, 60) });
   return true;
 }
@@ -124,12 +126,13 @@ async function tgWidgetOk(env, d) {
 // monorepo: ro'yxatlar bitta joyda — packages/api/src/aplus-actions.ts (A+ ham shuni ishlatadi)
 export const PUBLIC_SAYT = {
   // 15.11: `o` — kirish boshlangan domen; botdagi «Saytga qaytish» o'sha yerga (admin.doyse.uz dan kirganda doyse.uz ga otib yuborardi)
-  async 'web.login.start'(S, b) { if (b?._ip && !(await rl(S, 'wl:' + b._ip, 30, 600))) return { err: 'slow' }; const code = rnd(10), k = rnd(24), num = 10 + (crypto.getRandomValues(new Uint8Array(1))[0] % 90); await S.set('wl_' + code, { st: 'wait', t: now(), num, k, o: b?._origin || '' }); return { ok: 1, code, k, num, bot: S.env?.BOT_USERNAME || 'doyse_uz_bot' }; },
+  async 'web.login.start'(S, b) { if (b?._ip && !(await rl(S, 'wl:' + b._ip, 30, 600))) return { err: 'slow' }; const code = rnd(10), k = rnd(24), num = 100000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 900000); await S.set('wl_' + code, { st: 'wait', t: now(), k, num, o: b?._origin || '', ip: String(b?._ip || '').slice(0, 45), dev: devOf(b?._ua) }); return { ok: 1, code, k, num, bot: S.env?.BOT_USERNAME || 'doyse_uz_bot' }; },
   async 'web.login.poll'(S, b) {
     const code = String(b.code || '').replace(/[^a-z0-9]/g, '').slice(0, 12), r = code && await S.get('wl_' + code);
     if (!r || now() - r.t > 10 * MIN) return { err: 'expired' };
     // 17.11 xavfsizlik (login CSRF): kodni bilgan begona brauzer (?wl= havolasi) sessiya ololmaydi — faqat start'ni boshlagan brauzerdagi sir k bilan
     if (r.k && String(b.k || '') !== r.k) return { err: 'key' };
+    if (r.st === 'no') { await S.del('wl_' + code); return { err: 'cancel' }; }
     if (r.st !== 'ok') return { ok: 1, wait: 1 };
     await S.del('wl_' + code);
     return session(S, r.tg, r.name);
