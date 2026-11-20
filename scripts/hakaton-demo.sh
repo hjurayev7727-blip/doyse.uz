@@ -36,5 +36,7 @@ PORT=9119 node test/aplus_mock.mjs > .wrangler/hakaton-mock.log 2>&1 &
 wrangler dev --local --test-scheduled --persist-to "$P" --var MUTE:1 --var TG_SECRET:loctest --var APLUS_URL:http://127.0.0.1:9119 --var APLUS_SSO_SECRET:lokal-sinov-kaliti-0123456789abcdef0123 --var AI_ON:1 $AI --var BOT_TOKEN:123456:TEST-token-only-for-local --var BOT_USERNAME:doyse_uz_bot --var TG_API:http://127.0.0.1:9 --var SAYT_ADMINS:3 --var APP_URL:http://localhost:9116 --port 9115 --inspector-port 9515 > .wrangler/hakaton-worker.log 2>&1 &
 # birinchi ishga tushishda: 103-guruh, 12 talaba, reyting, seminar (test/_demo.mjs) — worker tayyor bo'lgach
 [ "$YANGI" = 1 ] && (i=0; until curl -s -m 2 -o /dev/null http://127.0.0.1:9115/api || [ $i -gt 60 ]; do i=$((i+1)); sleep 1; done; node test/_demo.mjs http://127.0.0.1:9115/api > .wrangler/hakaton-seed.log 2>&1 &)
+# namunaviy sinf (ustoz 9103 + 12 talaba) — bir marta, _demo.mjs dan keyin
+[ -f "$P/.sinf" ] || (i=0; until curl -s -m 2 -o /dev/null http://127.0.0.1:9115/api || [ $i -gt 60 ]; do i=$((i+1)); sleep 1; done; [ "$YANGI" = 1 ] && sleep 25; node "$ROOT/scripts/hakaton-demo/sinf.mjs" http://127.0.0.1:9115 > .wrangler/hakaton-sinf.log 2>&1 && : > "$P/.sinf") &
 UP=9115 PORT=9116 node test/devserver.mjs &
 wait
