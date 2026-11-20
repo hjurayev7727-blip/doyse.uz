@@ -10,6 +10,8 @@ ROOT="$PWD"; API="$ROOT/apps/api"; WEB="$ROOT/apps/web"; M="${1:-}"
 case "$M" in sinov|prod) ;; *) echo "foydalanish: sh scripts/deploy-doyse.sh sinov|prod"; exit 2 ;; esac
 export PATH="$HOME/.local/node/bin:$ROOT/node_modules/.bin:$PATH"
 ask() { [ -z "$HAMMASI" ] || return 0; printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; read -r a; [ "$(printf '%s' "$a" | tr -cd '[:alpha:]' | tr '[:upper:]' '[:lower:]')" = "ha" ] || { echo "To'xtatildi."; exit 1; }; }
+# 20.11: tarmoq Cloudflare'ga uzilib turadi — har wrangler chaqiruvi 3 martagacha qayta uriniladi (15 daqiqalik darvozani qayta yurgizmaslik uchun)
+wrangler() { n=0; until command wrangler "$@"; do n=$((n+1)); [ "$n" -ge 3 ] && return 1; echo "↻ wrangler qayta urinish ($n/3)…"; sleep 15; done; }
 toza() { [ -z "$(git status --porcelain)" ] || { echo "❌ $1:"; git status --short; exit 1; }; }
 
 B=$(git symbolic-ref --short -q HEAD || true)
