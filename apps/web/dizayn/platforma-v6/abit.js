@@ -239,7 +239,7 @@ function guestPage() {
    <div class="ab-way" style="--n:${GS.length + 1}"><i class="ab-rd"></i><span class="ab-walk" style="--at:0">${XD('salom', 78)}</span>
     ${GS.map(([ic, t, m], k) => `<button class="ab-wn${k ? '' : ' cur'}" style="--c:${COL[k % 5]}" ${L}><span class="ab-wd">${IC[ic]}</span><b>${t}</b><small>${m}</small></button>`).join('')}
     <button class="ab-wn ab-ch" ${L} aria-label="Sandiq"><span class="ab-cb"><i></i></span><b>Sandiq</b></button></div>
-   <div class="ab-gcta"><button class="ab-go" ${L}>${IC.play}Diagnostikadan boshlaymiz</button><a class="ab-g5" href="#/daraja">5 savolli testni sinab koʻramiz</a></div></section>`;
+   <div class="ab-gcta"><button class="ab-go" ${L}>${IC.play}Diagnostikadan boshlaymiz</button><a class="ab-g5" href="#/daraja">4 savolli testni sinab koʻramiz</a></div></section>`;
   const baza = `<section class="ab-sec"><div class="ab-sh"><h2>Ichkarida</h2></div><div class="ab-bz">
    <div class="ab-grp"><h3>Mashq</h3><div class="ab-tls">${tl('exam', 'Kunlik test', 'har kuni bepul')}${tl('bolt', 'Blits', 'tezkor')}${tl('book', 'Mavzu mashqlari', 'qonun va darsliklar')}${tl('loop', 'Takrorlash', 'xato savollar')}</div></div>
    <div class="ab-grp"><h3>Imtihon va natija</h3><div class="ab-tls">${tl('flag', '10 ta variant', 'rasmiy format', 1)}${tl('cup', 'Reyting va musobaqa', 'haftalik liga')}${tl('chart', 'Natija va tahlil', 'zaif mavzular')}</div></div>

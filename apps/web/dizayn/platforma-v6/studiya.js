@@ -341,7 +341,7 @@ const ACT = {
   timer: () => { EF.run = !EF.run; if (EF.run) EF.t0 = Date.now(); route(); }, fs: () => { if (document.fullscreenElement) document.exitFullscreen(); else document.querySelector('.stu-ef')?.requestFullscreen?.(); },
   acc: v => M(v === 'pul' ? pul7(US7) : prof7(US7.ust))   // Profil sahifasidagi «Ustoz ulushi» va «Ustoz sahifam» (st10.js pf10)
 };
-document.addEventListener('click', e => { const el = e.target.closest('[data-stu]'); if (!el) return; const f = ACT[el.dataset.stu]; if (!f) return; if (el.tagName !== 'A') e.preventDefault(); f(el.dataset.v, el); });
+document.addEventListener('click', e => { const el = e.target.closest('[data-stu]'); if (!el) return; const f = ACT[el.dataset.stu]; if (!f) return; if (el.tagName !== 'A') e.preventDefault(); if (guest && !['stab', 'shelf'].includes(el.dataset.stu)) { login(true); return; } f(el.dataset.v, el); });
 document.addEventListener('submit', e => { const f = e.target, F = f.dataset || {}; if (F.stuF == null && F.stuNc == null && F.stuMsg == null) return; e.preventDefault(); const d = new FormData(f, e.submitter);
   if (F.stuF != null) { closeAll(); ed(l => { const s = l.sg[+F.stuF]; s.name = String(d.get('name') || '').trim().slice(0, 60) || s.name;
     if (d.has('txt')) { s.txt = String(d.get('txt')).trim().slice(0, 1500); if (s.txt) delete s.ref; }
@@ -360,6 +360,9 @@ document.addEventListener('dragend', () => { from = null; for (const x of docume
 /* ----- yo'naltirish: mehmon, ariza va to'xtatilgan ustoz — eski qatlamlar; eski manzillar — bosh sahifaga (guruh manzili — Guruhlar paneliga) ----- */
 const _usS = V.ustoz;
 V.ustoz = a => { const k = a?.[1];
+  // 20.11 (poll): mehmon Studiyani ko'radi (dars tuzish/AI/Boshlash bosilganda kirish — pastdagi [data-stu] qoidasi); serverga hech narsa yozilmaydi
+  if (guest && !k) { DR ??= { les: [], g: 1 }; RUNS ??= []; return home(); }
+  if (DR?.g) DR = RUNS = null;   // kirgach mehmon namunasi o'rniga o'zining darslari yuklanadi
   if (guest || k === 'ariza' || !US7 || !isUst8() || (US7.ust && US7.ust.holat !== 'ok' && !WHO?.creator)) return _usS(a);
   if (WHO?.creator || WHO?.staff) tkWait8();
   if (!DR) { drLoad(); return '<div class="stu"><p class="stu-mu">Yuklanmoqda…</p></div>'; }
