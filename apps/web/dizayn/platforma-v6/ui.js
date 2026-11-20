@@ -12,12 +12,15 @@ function uiText(title,ph,opt){opt=opt||{};return new Promise(function(res){var o
  o.onclick=function(e){var y=e.target.closest('[data-uiok]'),n=e.target.closest('[data-uino]')||e.target===o;if(!y&&!n)return;e.stopPropagation();var v=$('uitx').value.trim();if(y&&!v){$('uitx').focus();return}uiClose();res(y?v:null)};setTimeout(function(){$('uitx').focus()},30)})}
 document.addEventListener('keydown',function(e){if(e.key=='Escape'&&$('uiask')&&$('uiask').classList.contains('on')){var n=$('uiask').querySelector('[data-uino]');n&&n.click()}});
 /* tashqi havolalar (159): yangi oyna; brauzer to'ssa — nusxa + QR */
-document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(!/^(https?:\/\/(t\.me|telegram\.me)\/|tg:)/.test(h))return;e.preventDefault();e.stopPropagation();
+document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(!/^(https?:\/\/(t\.me|telegram\.me)\/|tg:)/.test(h))return;e.preventDefault();e.stopPropagation();tgOpen(h)},true);
+/* 20.11 (egasi polli): Telegram ochish — telefonda ilova to'g'ridan-to'g'ri (tg://), ochilmasa t.me; kompyuterda yangi oyna, bo'lmasa Telegram Desktop, bo'lmasa QR */
+function tgOpen(h){document.dispatchEvent(new CustomEvent('tgopen',{detail:h}));
+ var m=h.match(/^https?:\/\/(?:t|telegram)\.me\/([A-Za-z0-9_]+)(?:\?(.*))?$/),mob=/Mobi|Android|iPhone|iPad/.test(navigator.userAgent),tg=m?'tg://resolve?domain='+m[1]+(m[2]?'&'+m[2]:''):h;
+ if(mob){location.href=tg;if(m)setTimeout(function(){if(!document.hidden)location.href=h},1600);return}
  var w=null;try{w=window.open(h,'_blank','noopener')}catch(x){}if(w)return;
- var m=h.match(/^https?:\/\/(?:t|telegram)\.me\/([A-Za-z0-9_]+)(?:\?(.*))?$/);   // 20.11 (egasi polli): avval Telegram Desktop (tg://) — QR faqat ochilmasa
- if(m&&!/Mobi|Android|iPhone|iPad/.test(navigator.userAgent)){var op=0,mk=function(){op=1};addEventListener('blur',mk,{once:true});document.addEventListener('visibilitychange',mk,{once:true});
-  location.href='tg://resolve?domain='+m[1]+(m[2]?'&'+m[2]:'');setTimeout(function(){removeEventListener('blur',mk);document.removeEventListener('visibilitychange',mk);if(!op)uiTg(h)},1800);return}
- uiTg(h)},true);
+ if(m){var op=0,mk=function(){op=1};addEventListener('blur',mk,{once:true});document.addEventListener('visibilitychange',mk,{once:true});
+  location.href=tg;setTimeout(function(){removeEventListener('blur',mk);document.removeEventListener('visibilitychange',mk);if(!op)uiTg(h)},1800);return}
+ uiTg(h)}
 function uiTg(h){
  uiBox('<h3 style="margin-bottom:6px">Telegram’da oching</h3><ol class="lgn-st lgn-qs"><li class="on"><b>1</b><span>Telefon kamerasini QR ga tuting</span></li><li><b>2</b><span>Telegram ochiladi — «Start»</span></li><li><b>3</b><span>«Tasdiqlash» ni bosing</span></li></ol><div class="qrb" id="uiqr" style="margin:12px auto"></div><div class="acts2" style="margin-top:10px"><button class="pill" data-uicopy="'+esc(h)+'">Havolani nusxalash</button><button class="ghost" data-uino>Yopish</button></div><input readonly value="'+esc(h)+'" aria-label="Havola" style="position:absolute;left:-9999px">').onclick=function(ev){if(ev.target.closest('[data-uino]')||ev.target===$('uiask'))uiClose();var c=ev.target.closest('[data-uicopy]');if(c){try{navigator.clipboard.writeText(c.dataset.uicopy).then(function(){toast('Nusxa olindi ✓')},function(){$('uiask').querySelector('input').select()})}catch(x){$('uiask').querySelector('input').select()}}};
  qrIn('uiqr',h)}

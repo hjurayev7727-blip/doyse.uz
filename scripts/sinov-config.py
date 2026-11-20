@@ -14,6 +14,7 @@ def sub(pat, new, n=1):
 sub(r'^name = "doyse-api"$', 'name = "doyse-api-sinov"')
 # prod route'lari (doyse.uz, www, admin, mini) o'rniga faqat sinov; workers.dev o'chiq — Access qulfini aylanib o'tmasin
 sub(r'^workers_dev = true\nroutes = \[\n(?:  .*\n)+\]$', 'workers_dev = false\nroutes = [{ pattern = "sinov.doyse.uz/api*", zone_name = "doyse.uz" }]')
+PROD_D1 = re.search(r'^database_id = "([0-9a-f-]{36})"$', t, flags=re.M)[1]   # 20.11: kirish yozuvlari uchun prod bazasi (LOGIN_DB)
 sub(r'^database_name = "doyse"$', 'database_name = "doyse-sinov"')
 sub(r'^database_id = "[0-9a-f-]{36}"$', f'database_id = "{d1}"')
 sub(r'^bucket_name = "doyse-video"$', 'bucket_name = "doyse-video-sinov"')
@@ -22,6 +23,7 @@ sub(r'^APP_URL = .*$', 'APP_URL = "https://sinov.doyse.uz"\nEXTRA_ORIGIN = "http
 t = re.sub(r'^MINI_URL = .*\n', '', t, flags=re.M)   # 15.11: sinov boti eskicha sinov.doyse.uz/talaba ni ochadi (mini.doyse.uz — prod)
 for k in ['PAYME_LIVE', 'HAMJAMIYAT_CHAT_ID', 'HUB_URL', 'HUB_ANON_KEY', 'APLUS_URL', 'APLUS_PAYME_URL', 'ILMIY_PAYME_URL']:
     sub(rf'^{k} = .*\n', '')
+t = t.rstrip('\n') + f'\n\n# 20.11 (egasi polli): sinovda Telegram orqali kirish — kirish so\'rovlari (wl_) prod bazasida, bot ularni tasdiqlaydi. Boshqa hech narsa bu bog\'lama orqali o\'qilmaydi/yozilmaydi (sayt.mjs lk()).\n[[d1_databases]]\nbinding = "LOGIN_DB"\ndatabase_name = "doyse"\ndatabase_id = "{PROD_D1}"\n'
 assert 'doyse.uz' not in re.sub(r'#.*', '', t).replace('sinov.doyse.uz', '').replace('zone_name = "doyse.uz"', ''), 'sinov sozlamasida prod manzili qoldi'
 
 # 15.11 (admin-sinov): admin paneli kirishi — Cloudflare Access. Qiymatlar gitga kirmaydi: scripts/sinov.env (gitignore) dan.
