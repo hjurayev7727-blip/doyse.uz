@@ -147,3 +147,17 @@ main#vw:focus,main#vw:focus-visible{outline:0}
 .ak2-sl{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:4px 22px}
 .ak2-s{display:grid;gap:1px;padding:8px 0;border-bottom:1px solid var(--c-line-2)}.ak2-s[hidden]{display:none}.ak2-s a{font-weight:700;color:var(--c-text);text-decoration:none}.ak2-s a:hover{text-decoration:underline}.ak2-s small{color:var(--c-muted)}
 .ak2-soon>.ak2-go{margin:0 0 16px}
+
+/* 20.11 (egasi polli): Fanlar uslubi — ochiq kurs katta kartada, «Tez orada» ochiq va kartalar to'rida */
+.ak2-grid>.ak2-c:only-child{grid-column:1/-1;grid-template-rows:none;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:stretch;border:1px solid var(--c-line);padding:10px}
+.ak2-grid>.ak2-c:only-child .ak2-cv{height:100%;min-height:260px}
+.ak2-grid>.ak2-c:only-child .ak2-cb{align-content:center;gap:12px;padding:18px 22px}
+.ak2-grid>.ak2-c:only-child .ak2-cn{font-size:1.75rem;font-weight:900;line-height:1.15}
+.ak2-soon{background:none;border:0;border-radius:0;padding:0;margin:30px 0 40px}
+.ak2-soon summary{pointer-events:none;padding:0 0 12px;font-size:1.5rem}.ak2-soon summary::after{content:none}
+.ak2-sl{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 16px}
+.ak2-s{align-content:start;gap:4px;padding:16px;border:1px solid var(--c-line);border-radius:18px;background:var(--c-surface);opacity:.82;transition:transform .2s,opacity .2s}
+.ak2-s:hover{transform:translateY(-2px);opacity:1}.ak2-s a{font-size:1rem}
+@media(max-width:900px){.ak2-sl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.ak2-grid>.ak2-c:only-child{grid-template-columns:1fr}.ak2-grid>.ak2-c:only-child .ak2-cv{min-height:190px}.ak2-grid>.ak2-c:only-child .ak2-cn{font-size:1.375rem}.ak2-sl{grid-template-columns:1fr}}
+.ak2-soon summary::after,.ak2-soon[open] summary::after{content:none!important}

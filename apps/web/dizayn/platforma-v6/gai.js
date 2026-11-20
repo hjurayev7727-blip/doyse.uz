@@ -1,4 +1,4 @@
-/* 20.11 (egasi polli): huquq bo'yicha AI suhbat — o'ng pastda suzuvchi tugma. Mehmon 5 savol, keyin kirish (suhbat saqlanadi, kirgach davom etadi); kirgan — kuniga 30. Server: web.ai.ask (sayt4.mjs) */
+/* 20.11 (egasi polli): huquq bo'yicha AI suhbat — o'ng pastda suzuvchi tugma. Mehmon 3 savol, keyin kirish (suhbat saqlanadi, kirgach davom etadi); kirgan — kuniga 10. Server: web.ai.ask (sayt4.mjs) */
 (function () {
   const KEY = 'dy_gc', GID = 'dy_gid', FS = /^#\/(seminar|live|pult|sc|o\/|aplus\/a\/)/;
   const lsG = k => { try { return localStorage.getItem(k); } catch { return null; } }, lsS = (k, v) => { try { localStorage.setItem(k, v); } catch { /* xotira yopiq */ } };
@@ -9,17 +9,17 @@
   const ERRS = { slow: 'Birozdan keyin yozing — AI oldingi savolni tugatayapti.', q: 'Savolni toʻliqroq yozing.', refusal: 'Bu savolga javob bera olmayman.', limit: 'Bugungi savollar tugadi. Ertaga davom ettiramiz.' };
   const AIERR = 'AI hozir band. Birozdan keyin urinib koʻring.';
   const save = () => lsS(KEY, JSON.stringify(C.slice(-20)));
-  const bub = m => `<div class="gai-m ${m.r === 'a' ? 'gai-a' : 'gai-u'}${m.err ? ' gai-e' : ''}">${esc(m.t)}${m.m ? `<small>${esc(m.m)}</small>` : ''}</div>`;
+  const bub = m => `<div class="gai-m ${m.r === 'a' ? 'gai-a' : 'gai-u'}${m.err ? ' gai-e' : ''}">${esc(m.t)}${m.m ? `<small>Manba: ${esc(m.m)}</small>` : ''}${m.x ? `<em class="gai-nx">${esc(m.x)}</em>` : ''}</div>`;
   const hidden = () => FS.test(location.hash);
   function body() {
-    const intro = C.length ? '' : `<div class="gai-m gai-a">Salom! Men huquq boʻyicha qisqa javob beraman. Savolingizni yozing${guest ? ' — 5 ta savol bepul' : ''}.</div><div class="gai-ex">${EX.map(x => `<button type="button" data-gaiq="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
+    const intro = C.length ? '' : `<div class="gai-m gai-a">Salom! Men huquq fanlaridan bilim olishga va bilimingizni tekshirishga yordam beraman. Savolingizni yozing${guest ? ' — 3 ta savol bepul' : ''}.</div><div class="gai-ex">${EX.map(x => `<button type="button" data-gaiq="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
     return intro + C.map(bub).join('') + (busy ? '<div class="gai-m gai-a gai-t"><i></i><i></i><i></i></div>' : '') +
       (gate ? '<div class="gai-gate"><b>Bepul savollar tugadi</b><p>Davom etish uchun kiring — suhbatingiz saqlanadi.</p><button type="button" class="pill" data-gailogin>Telegram bilan kirish</button></div>' : '');
   }
   function draw() {
     if (!root) return;
     const msgs = root.querySelector('.gai-ms'); if (msgs) { msgs.innerHTML = body(); msgs.scrollTop = msgs.scrollHeight; }
-    const ft = root.querySelector('.gai-ft'); if (ft) ft.textContent = left == null ? (guest ? 'Mehmon: 5 ta bepul savol' : 'Kuniga 30 ta savol') : (guest ? 'Qolgan bepul savol: ' : 'Bugun qolgan: ') + left;
+    const ft = root.querySelector('.gai-ft'); if (ft) ft.textContent = left == null ? (guest ? 'Mehmon: 5 ta bepul savol' : 'Kuniga 10 ta savol') : (guest ? 'Qolgan bepul savol: ' : 'Bugun qolgan: ') + left;
     const inp = root.querySelector('input'), bt = root.querySelector('.gai-go'); if (inp) inp.disabled = !!(busy || gate); if (bt) bt.disabled = !!(busy || gate);
     root.classList.toggle('on', !!isOpen); root.querySelector('.gai-fab').setAttribute('aria-expanded', String(!!isOpen));
     root.hidden = hidden();
@@ -30,7 +30,7 @@
     const h = C.slice(0, -1).filter(x => !x.err).slice(-8).map(x => ({ r: x.r, t: x.t }));
     api({ a: 'web.ai.ask', q, h, gid, token: !guest && SES ? SES : undefined }).then(r => {
       busy = 0;
-      if (r.ok) { C.push({ r: 'a', t: r.answer, m: r.m || '' }); if (r.left != null) left = r.left; if (guest && r.left === 0) gate = 1; }
+      if (r.ok) { C.push({ r: 'a', t: r.answer, m: r.m || '', x: r.next || '' }); if (r.left != null) left = r.left; if (guest && r.left === 0) gate = 1; }
       else if (r.err === 'limit' && guest) { C.pop(); gate = 1; left = 0; }
       else { C.push({ r: 'a', t: ERRS[r.err] || AIERR, err: 1 }); }
       save(); draw();

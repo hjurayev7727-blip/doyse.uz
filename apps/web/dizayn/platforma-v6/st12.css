@@ -74,23 +74,18 @@ html:root body header.tb #tbr #coinTo{display:inline-flex!important;align-items:
 
 /* 6. Kunlik mukofot oynasi */
 .kb12{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:16px;background:rgba(0,0,0,.6);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.kw12{position:relative;width:min(560px,100%);max-height:calc(100vh - 32px);overflow:auto;padding:28px 22px 22px;border-radius:24px;background:var(--c-surface);color:var(--c-text);border:1px solid var(--c-line-2)}
-.kw12 h2{margin:0 0 6px;padding:16px;border-radius:16px;text-align:center;font-size:1.375rem;background:var(--c-brand);color:#121212}
-.kw12>p{margin:12px 0 16px;text-align:center;color:var(--c-muted);font-size:.875rem}
+.kw12{position:relative;width:min(420px,100%);padding:22px 18px 18px;border-radius:24px;background:var(--c-surface);color:var(--c-text);border:1px solid var(--c-line-2)}
+.kw12 h2{margin:0;text-align:center;font-size:1.25rem}
+.kw12>p{margin:4px 0 14px;text-align:center;color:var(--c-muted);font-size:.875rem}
+.kg12{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.kc12{display:grid;justify-items:center;gap:4px;font-size:.6875rem;color:var(--c-muted)}
+.kc12 b{display:grid;place-items:center;width:100%;aspect-ratio:1;max-width:44px;border-radius:99px;background:var(--c-surface-2);border:2px solid var(--c-line);font-size:.9375rem;color:var(--c-text)}
+.kc12.ok b{background:var(--c-ok);border-color:var(--c-ok);color:#fff}.kc12.now b{background:var(--c-brand);border-color:#111;color:#111}
+.kb-go{width:100%;margin-top:16px;min-height:48px}
 .kx12{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:99px;border:0;background:transparent;color:var(--c-text);display:grid;place-items:center;cursor:pointer}
-.kg12{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.kc12{display:grid;justify-items:center;gap:4px;padding:12px 6px;border-radius:16px;background:var(--c-surface-2);border:1px solid var(--c-line);text-align:center}
-.kc12 small{font-size:.8125rem;font-weight:600}
-.kn12{color:var(--c-subtle)}
-.kc12 b{font-size:.8125rem}
-.kc12 em{font-style:normal;font-size:.75rem;color:var(--c-ok);display:inline-flex;gap:3px;align-items:center}
-.kc12 em.w{color:var(--c-subtle)}
-.kc12.ok{border-color:var(--c-ok)}.kc12.ok .kn12,.kc12.now .kn12{color:var(--c-brand)}
-.kc12.now{border-color:var(--c-brand)}
-.kc12 .bn3{min-height:36px;padding:0 14px;font-size:.8125rem}
 
 @media(max-width:900px){.fg12{grid-template-columns:repeat(2,minmax(0,1fr))}.aw12{grid-template-columns:1fr}.ph12{margin-bottom:-120px;width:200px}}
-@media(max-width:560px){.lb12{margin:0 -2%}.fg12{gap:10px}.fk12>b{font-size:.9375rem}.h12 .hd12 h2{font-size:1.625rem}.bs12{border-radius:20px;padding:8px 8px 16px}.bs12 .cv12{border-radius:14px}.kg12{grid-template-columns:repeat(3,minmax(0,1fr))}.fq12 summary{font-size:1rem;padding:0 16px}}
+@media(max-width:560px){.lb12{margin:0 -2%}.fg12{gap:10px}.fk12>b{font-size:.9375rem}.h12 .hd12 h2{font-size:1.625rem}.bs12{border-radius:20px;padding:8px 8px 16px}.bs12 .cv12{border-radius:14px}.fq12 summary{font-size:1rem;padding:0 16px}}
 @media(prefers-reduced-motion:reduce){.fk12,.bd12 i,.fq12 summary i{transition:none}.fk12:hover{transform:none}}
 
 /* 15.11: Fanlar sahifasi banneri (21:9) */

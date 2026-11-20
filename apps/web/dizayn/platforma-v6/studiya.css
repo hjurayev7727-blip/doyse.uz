@@ -206,3 +206,13 @@
 .stu-solo{grid-template-columns:1fr}.stu-solo .stu-les0 h1{font-size:1.75rem}
 .stu-more{display:flex;justify-content:center;margin:16px 0 4px}
 .stu .stu-first{padding-top:6px}
+
+/* 20.11 (egasi polli): Studiya — 3 qadam: mavzu → AI tuzadi → boshlang */
+.stu-s3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.stu-s3c{display:grid;align-content:start;gap:10px;padding:20px}
+.stu-n{display:grid;place-items:center;width:40px;height:40px;border-radius:99px;background:#F5B400;color:#111;font-weight:900;font-size:1.125rem;border:2px solid #111}
+.stu-s3c>b{font-size:1.25rem;line-height:1.2}.stu-s3c>small{color:var(--c-muted,#6b655c);font-size:.9375rem}
+.stu-s3c input{min-height:48px;padding:0 14px;border-radius:14px;border:2px solid #111;font:inherit;background:#fff;width:100%;box-sizing:border-box}
+.stu-s3c .stu-b{justify-self:start}
+.stu-more{margin:26px 0 40px;border-top:1px solid var(--c-line,#e6e1d6);padding-top:14px}.stu-more>summary{cursor:pointer;font-weight:800;padding:8px 0}.stu-more section{margin-top:14px}
+@media(max-width:800px){.stu-s3{grid-template-columns:1fr}}

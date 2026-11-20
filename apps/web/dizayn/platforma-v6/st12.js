@@ -54,10 +54,10 @@ const kbDay12=()=>new Date().toISOString().slice(0,10);
 const kbSeen12=()=>{try{return localStorage.getItem('kb12')===kbDay12()}catch{return false}};
 const kbMark12=()=>{try{localStorage.setItem('kb12',kbDay12())}catch{}};
 const kbCell12=(c,k,n,got)=>{const st=k<n||(k===n&&got)?'ok':k===n?'now':'';
- return `<div class="kc12 ${st}"><small>${k}-kun</small><span class="kn12">${ic2('<circle cx="12" cy="12" r="9"/><path d="M12 7v10M9 9.5h4.5a2 2 0 0 1 0 4H9"/>',26)}</span><b>${c} coin</b>${st==='ok'?`<em>${ic2(I3.ok,13)}Olindi</em>`:st==='now'?'<button class="bn3 bp3" data-kb12>Olamiz</button>':`<em class="w">${k-n} kundan keyin</em>`}</div>`};
-function kbOpen12(r){document.querySelector('.kb12')?.remove();const last=document.activeElement;
+ return `<div class="kc12 ${st}"><b>${st==='ok'?ic2(I3.ok,14):c}</b><small>${k}-kun</small></div>`};
+function kbOpen12(r){document.querySelector('.kb12')?.remove();const last=document.activeElement,can=r.n&&!r.got,add=r.coins[r.n-1]||0;
  document.body.insertAdjacentHTML('beforeend',`<div class="kb12" role="dialog" aria-modal="true" aria-labelledby="kbh12"><div class="kw12 lg-s"><button class="kx12" data-kbx12 aria-label="Yopish">${ic2('<path d="M18 6 6 18M6 6l12 12"/>',18)}</button>`+
-  `<h2 id="kbh12">Kunlik mukofot</h2><p>Har kuni kiring — coin ko‘payib boradi. 1 kun o‘tkazilsa, zanjir 1-kundan boshlanadi.</p><div class="kg12">${r.coins.map((c,i)=>kbCell12(c,i+1,r.n,r.got)).join('')}</div></div></div>`);
+  `<h2 id="kbh12">Kunlik mukofot</h2><p>Har kuni kiring: coin ko‘payib boradi.</p><div class="kg12">${r.coins.map((c,i)=>kbCell12(c,i+1,r.n,r.got)).join('')}</div>${can?`<button class="bn3 bp3 kb-go" data-kb12>Olamiz: +${add} coin</button>`:`<button class="bn3 kb-go" data-kbx12>Bugungisi olingan ✓</button>`}</div></div>`);
  const m=document.querySelector('.kb12');m._last=last;(m.querySelector('[data-kb12]')||m.querySelector('.kx12')).focus()}
 function kbClose12(){const m=document.querySelector('.kb12');if(!m)return;m.remove();m._last?.focus?.()}
 let kbBal12=null,kbAsked12=0;

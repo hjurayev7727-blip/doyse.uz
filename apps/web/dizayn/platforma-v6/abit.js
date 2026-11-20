@@ -239,13 +239,10 @@ function guestPage() {
    <div class="ab-way" style="--n:${GS.length + 1}"><i class="ab-rd"></i><span class="ab-walk" style="--at:0">${XD('salom', 78)}</span>
     ${GS.map(([ic, t, m], k) => `<button class="ab-wn${k ? '' : ' cur'}" style="--c:${COL[k % 5]}" ${L}><span class="ab-wd">${IC[ic]}</span><b>${t}</b><small>${m}</small></button>`).join('')}
     <button class="ab-wn ab-ch" ${L} aria-label="Sandiq"><span class="ab-cb"><i></i></span><b>Sandiq</b></button></div>
-   <div class="ab-gcta"><button class="ab-go" ${L}>${IC.play}Diagnostikadan boshlaymiz</button><a class="ab-g5" href="#/daraja">4 savolli testni sinab koʻramiz</a></div></section>`;
-  const baza = `<section class="ab-sec"><div class="ab-sh"><h2>Ichkarida</h2></div><div class="ab-bz">
-   <div class="ab-grp"><h3>Mashq</h3><div class="ab-tls">${tl('exam', 'Kunlik test', 'har kuni bepul')}${tl('bolt', 'Blits', 'tezkor')}${tl('book', 'Mavzu mashqlari', 'qonun va darsliklar')}${tl('loop', 'Takrorlash', 'xato savollar')}</div></div>
-   <div class="ab-grp"><h3>Imtihon va natija</h3><div class="ab-tls">${tl('flag', '10 ta variant', 'rasmiy format', 1)}${tl('cup', 'Reyting va musobaqa', 'haftalik liga')}${tl('chart', 'Natija va tahlil', 'zaif mavzular')}</div></div>
-   <div class="ab-grp"><h3>Ustoz va AI</h3><div class="ab-tls">${tl('users', 'Guruh darslari', 'jadval boʻyicha', 1)}${tl('ai', 'AI tushuntirish', 'har savol tagida', 1)}</div></div></div></section>`;
-  const zal = `<section class="ab-sec"><div class="ab-sh"><h2>Imtihon</h2></div><div class="ab-tkr">${Array.from({ length: 10 }, (_, i) => `<button class="ab-tk" ${L}><b>${i + 1}-variant</b>${IC.play}</button>`).join('')}</div></section>`;
-  return pg10('abx abg', '', hero + baza + zal);
+   <div class="ab-gcta"><button class="ab-go" ${L}>${IC.play}Diagnostikadan boshlaymiz</button></div></section>`;
+  const pc = (img, t, m, paid) => `<button class="ab-pc" ${L}><span class="ab-pi"><img src="sayt/wow/${img}.webp" alt="" loading="lazy" width="320" height="180">${paid ? `<span class="ab-pl">${lk}</span>` : ''}</span><b>${t}</b><small>${m}</small></button>`;
+  const baza = `<section class="ab-sec"><div class="ab-pcs">${pc('g-quiz', 'Kunlik test', 'har kuni bepul')}${pc('g-plane', 'Blits', 'tezkor savollar')}${pc('g-maze', 'Mavzular', 'qonun va darsliklar')}${pc('g-xot', 'Takrorlash', 'xato savollar')}${pc('g-mill', '10 ta variant', 'rasmiy format', 1)}${pc('g-bal', 'Natija', 'zaif mavzular')}</div></section>`;
+  return pg10('abx abg', '', hero + baza);
 }
 
 V.abituriyent = a => {
