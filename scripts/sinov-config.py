@@ -19,7 +19,7 @@ sub(r'^database_name = "doyse"$', 'database_name = "doyse-sinov"')
 sub(r'^database_id = "[0-9a-f-]{36}"$', f'database_id = "{d1}"')
 sub(r'^bucket_name = "doyse-video"$', 'bucket_name = "doyse-video-sinov"')
 sub(r'^crons = \[.*\]$', 'crons = []')
-sub(r'^APP_URL = .*$', 'APP_URL = "https://sinov.doyse.uz"\nEXTRA_ORIGIN = "https://sinov.doyse.uz"\nMUTE = "1"\nPAYME_TEST = "1"')
+sub(r'^APP_URL = .*$', 'APP_URL = "https://sinov.doyse.uz"\nEXTRA_ORIGIN = "https://sinov.doyse.uz"\nMUTE = "1"\nPAYME_TEST = "1"\nAI_MOCK = "1"')   # 20.11: sinovda AI kaliti yo'q — AI tuzsin/kazus namuna javob qaytaradi (kod faqat APP_URL != prod bo'lganda ruxsat beradi)
 t = re.sub(r'^MINI_URL = .*\n', '', t, flags=re.M)   # 15.11: sinov boti eskicha sinov.doyse.uz/talaba ni ochadi (mini.doyse.uz — prod)
 for k in ['PAYME_LIVE', 'HAMJAMIYAT_CHAT_ID', 'HUB_URL', 'HUB_ANON_KEY', 'APLUS_URL', 'APLUS_PAYME_URL', 'ILMIY_PAYME_URL']:
     sub(rf'^{k} = .*\n', '')

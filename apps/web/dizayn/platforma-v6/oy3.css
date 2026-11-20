@@ -1,0 +1,29 @@
+/* 20.11 (12-poll): yagona to'r va tartib. Hamma sahifa markazda 1200 px, bo'limlar sarlavhali, Studiya qadamlari bog'langan, Fanlar lentasi yo'l xaritasi */
+.stu,.dsy-w{max-width:1200px;margin-left:auto;margin-right:auto}
+
+/* bo'lim sarlavhasi: sariq belgi + ingichka chiziq — bo'lim qayerdan boshlanishi ko'rinadi */
+.stu section+section,.stu section+details{border-top:2px solid #1B1A17;margin-top:36px;padding-top:30px}
+.stu section>.stu-sh h2,.dsy-sh h2{display:inline-flex;align-items:center;gap:12px}
+.stu section>.stu-sh h2:before,.dsy-sh h2:before{content:"";width:12px;height:28px;border-radius:6px;background:#F5B400;border:2px solid #1B1A17;flex:none}
+
+/* Studiya: 3 qadam bir qatorda, orasida chevron, boshidan oxirigacha o'qiladi */
+.stu-s3{position:relative;gap:28px}
+.stu-s3c{position:relative;height:100%;box-sizing:border-box}
+.stu-s3c+.stu-s3c:before{content:"";position:absolute;left:-22px;top:50%;width:16px;height:16px;margin-top:-8px;border-top:4px solid #1B1A17;border-right:4px solid #1B1A17;transform:rotate(45deg)}
+@media(max-width:800px){.stu-s3{gap:18px}.stu-s3c+.stu-s3c:before{left:50%;top:-20px;margin-left:-8px;transform:rotate(135deg)}}
+
+/* Darslarim: gorizontal siljish emas, teng to'r; karta to'rga tushadi */
+.stu-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));overflow:visible;gap:16px;padding:4px 0 16px}
+.stu-row .stu-lc{width:auto;min-width:0;max-width:none}
+
+/* Fanlar: film lentasi → yo'l xaritasi 1→N (bo'sh joy yo'q, boshlanish va tugash aniq) */
+.dsy-film{background:#FFF6DE;border:4px solid #1B1A17;border-radius:28px;padding:26px 22px;overflow:visible;box-shadow:0 8px 0 #1B1A17}
+.dsy-film:before,.dsy-film:after{display:none}
+.dsy-track{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:34px 26px;min-width:0;counter-reset:dsystep}
+.dsy-fc,.dsy-fc.dsy-now{width:auto;min-width:0;border:3px solid #1B1A17;box-shadow:0 5px 0 #1B1A17;counter-increment:dsystep}
+.dsy-fc.dsy-now{outline:none;background:#FFFBF2;box-shadow:0 5px 0 #1B1A17,0 0 0 6px #F5B400}
+.dsy-hd:before{content:counter(dsystep);display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#fff;color:#1B1A17;font-size:.75rem;font-weight:900;flex:none}
+/* yo'l chizig'i: kartalar orasida nuqtali bog'lovchi */
+.dsy-fc+.dsy-fc:before{content:"";position:absolute;left:-28px;top:26px;width:24px;border-top:4px dotted #1B1A17}
+.dsy-fc.dsy-dn+.dsy-fc:before{border-top-style:solid}
+@media(max-width:700px){.dsy-track{grid-template-columns:1fr}.dsy-fc+.dsy-fc:before{left:50%;top:-30px;width:0;height:24px;border-top:0;border-left:4px dotted #1B1A17}}
