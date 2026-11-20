@@ -17,13 +17,15 @@ export const MAX = 120, SG_MAX = 20, DAY = 864e5, RUNS = 80;
 // bosqich turlari: n — o'yin, so'rov va nazoratda savol soni; kazus, metodika, video va notesda daqiqa
 export const TUR = { zanjir: [1, 30], sorov: [1, 10], nazorat: [10, 10], kazus: [3, 40], metod: [3, 60], video: [1, 60], notes: [3, 40], uy: [1, 30], sem: [1, 1],
   taqdim: [3, 60], ochiq: [1, 20], ovoz: [1, 10], bulut: [1, 10], belgi: [1, 15], jadval: [1, 15] };   // 15.11: taqdimot va yangi javob turlari — n daqiqa
+const short = (v, n) => { const t = strFull(v, 400); if (t.length <= n) return t; const c = t.slice(0, n - 1), i = c.lastIndexOf(' '); return (i > n * 0.5 ? c.slice(0, i) : c).replace(/[\s,;:.\-–—]+$/, '') + '…'; };   // 20.11: nom so'z o'rtasida kesilmasin
+const strFull = (v, n) => Array.from(String(v ?? ''), c => (c < ' ' && c !== '\n' ? ' ' : c)).join('').trim().slice(0, n);
 const str = (v, n) => Array.from(String(v ?? ''), c => (c < ' ' && c !== '\n' ? ' ' : c)).join('').trim().slice(0, n);
 const SET_RE = /^[a-z0-9]{1,12}-[a-z0-9]{1,12}$/, CLS_RE = /^(g:[A-Za-z0-9_-]{1,16}|c:[a-z0-9]{8})$/, ID_RE = /^[a-z0-9]{8}$/, ABC = 'abcdefghijkmnpqrstuvwxyz23456789';
 
 export function cleanSg(L) {
   return (Array.isArray(L) ? L : []).slice(0, SG_MAX).map(x => {
     const t = String(x?.t || ''), lim = TUR[t]; if (!lim) return null;
-    const o = { t, name: str(x.name, 60) || 'Bosqich', n: Math.max(lim[0], Math.min(lim[1], Math.round(Number(x.n)) || lim[0])) };
+    const o = { t, name: short(x.name, 60) || 'Bosqich', n: Math.max(lim[0], Math.min(lim[1], Math.round(Number(x.n)) || lim[0])) };
     if (t === 'zanjir') o.k = ZK.includes(x.k) ? x.k : 'quiz';
     if (t === 'kazus' && x.txt) o.txt = str(x.txt, 1500);
     if ((t === 'metod' || t === 'kazus') && x.ref) o.ref = str(x.ref, 24).replace(/[^\w-]/g, '');   // metodika yoki DOYSE kazusi
@@ -195,7 +197,7 @@ export const PUBLIC_DARS = {
     const mk = 'aib_' + month(), B = (await S.get(mk)) || { usd: 0, n: 0 }; if (B.usd >= (Number(env.AI_BUDGET_USD) || 10)) return { err: 'budget' };
     if (!(await rl(S, 'aib:' + r.s.tg, 1, 20)) || !(await rl(S, 'aid:' + r.s.tg, 10, 86400))) return { err: 'limit' };
     const STR = { type: 'string' }, schema = { type: 'object', additionalProperties: false, required: ['title', 'sg'], properties: { title: STR, sg: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['t', 'k', 'name', 'n'], properties: { t: { type: 'string', enum: ['zanjir', 'sorov', 'nazorat', 'kazus', 'metod', 'notes', 'uy'] }, k: STR, name: STR, n: { type: 'integer' } } } } } };
-    const sys = 'Siz O‘zbekistonda huquq fanidan dars beradigan tajribali metodistsiz. 80 daqiqalik amaliy dars ssenariysini bosqichlar ketma-ketligi sifatida tuzasiz. O‘zbek tilida, lotin yozuvida yozing.';
+    const sys = 'Siz O‘zbekistonda huquq fanidan dars beradigan tajribali metodistsiz. 80 daqiqalik amaliy dars ssenariysini bosqichlar ketma-ketligi sifatida tuzasiz. O‘zbek tilida, lotin yozuvida yozing. Har bosqich nomi (name) 50 belgidan oshmasin: qisqa, to‘liq so‘zlarda.';
     const user = `Mavzu: ${str(b.title, 120) || 'ko‘rsatilmagan'}\nDars maqsadi: ${goal}\n\nBosqich turlari: zanjir — o‘quv o‘yini (k: quiz Viktorina, juft Juftlash, xot Xotira, tas Tasnif, mill Millioner, bal Sharlar, race Poyga, gold Oltin qidiruv, court Sud zali, surv Omon qolish; n — savol soni 5–15); sorov — tezkor so‘rov yoki chiqish chiptasi (n — 3 savol); nazorat — baholanadigan test (n — 10); notes — mavzu qoidalari doskada (n — daqiqa); kazus — kazus va muhokama (n — daqiqa); metod — metodika: jigsaw, debat, sud o‘yini, dalil devori (n — daqiqa); uy — uyga vazifa (n — 10). k faqat zanjirda to‘ldiriladi, qolganlarida "". 5–8 bosqich, jami 80 daqiqadan oshmasin, oxirida chiqish chiptasi va uyga vazifa bo‘lsin.`;
     let gen; try { gen = await ask(env, sys, user, schema); } catch { return { err: 'ai' }; }
     const sg = cleanSg(gen.data?.sg); if (lim1) await S.set(uk, ((await S.get(uk)) || 0) + 1);

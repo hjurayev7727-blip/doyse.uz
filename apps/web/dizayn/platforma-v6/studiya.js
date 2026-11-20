@@ -289,6 +289,7 @@ function tick() { if (!on(/^#\/ustoz\/efir/)) { clearInterval(TKT); TKT = 0; ret
 tick.n = 0;
 
 /* ----- amallar ----- */
+let AIBUSY = 0;
 const ed = f => { const l = cur(); if (!l) return; f(l); touch(l); redraw(); };
 const ACT = {
   pickl: v => { pick(DR.les[+v]); redraw(); scrollTo({ top: 0, behavior: 'smooth' }); },
@@ -298,8 +299,8 @@ const ACT = {
   tag: v => ed(l => { const T = l.tags || []; l.tags = T.includes(v) ? T.filter(x => x !== v) : [...T, v].slice(0, 6); }),
   rm: () => { const l = cur(); if (!l) return; uiAsk('Dars oʻchirilsinmi? Natijalari saqlanadi.', { ok: 'Oʻchirish', danger: 1 }).then(y => { if (!y) return; clearTimeout(SVT); const drop = () => { DR.les = DR.les.filter(x => x !== l); SELL = null; if (on(/^#\/ustoz\/dars/)) location.hash = '#/ustoz'; else redraw(); }; if (!l.id) return drop(); api({ a: 'web.dars.del', token: SES, id: l.id }).then(r => r && r.ok ? drop() : toast('Dars oʻchirilmadi — qayta urinib koʻring.')); }); },
   air: () => efStart(), addm: () => mAdd(),
-  aigo: () => { const l = cur(), goal = document.getElementById('stu-aiq')?.value.trim() || ''; if (!l) return; if (goal.length < 10) return toast(ERR.goal); toast('AI ssenariy tuzmoqda…');
-    api({ a: 'web.dars.ai', token: SES, goal, title: setN(l.set) }).then(r => { if (!r.ok) return toast(ERR[r.err] || 'AI javob bermadi.'); if (DR.ai) DR.ai.used = r.used; ed(x => { x.sg = fit(x.set, r.sg.length ? r.sg : TPL.toliq()); }); }); },
+  aigo: () => { const l = cur(), goal = document.getElementById('stu-aiq')?.value.trim() || ''; if (!l) return; if (goal.length < 10) return toast(ERR.goal); if (AIBUSY) return toast('AI ishlayapti, 10–30 soniya kuting…'); AIBUSY = 1; toast('AI ssenariy tuzmoqda… 10–30 soniya');
+    api({ a: 'web.dars.ai', token: SES, goal, title: setN(l.set) }).then(r => { AIBUSY = 0; if (!r.ok) return toast(ERR[r.err] || 'AI javob bermadi.'); if (DR.ai) DR.ai.used = r.used; ed(x => { x.sg = fit(x.set, r.sg.length ? r.sg : TPL.toliq()); }); scrollTo({ top: 0, behavior: 'smooth' }); toast('Ssenariy tayyor: ' + (r.sg.length || 'tayyor') + ' bosqich. Tepada ko‘ring.'); }).catch(() => { AIBUSY = 0; toast('AI javob bermadi. Qayta urinib ko‘ring.'); }); },
   addt: v => { const l = cur(), i = l.sg.length; closeAll(); ed(x => x.sg.push(D[v]())); if (['zanjir', 'kazus', 'metod', 'video', ...ANS].includes(v)) mStage(l, i); },
   addlib: v => { const [t, k, name, n] = v.split('|'), l = cur(); if (!l) return toast('Avval dars tuzing.'); ed(x => { const i = x.sg.findIndex(y => y.t === 'uy'); x.sg.splice(i < 0 ? x.sg.length : i, 0, sg(t, name.slice(0, 60), +n, t === 'zanjir' ? { k } : k ? { ref: k } : {})); }); toast(`«${l.nm}» tasmasiga qoʻshildi`); },
   tplset: v => { if (!cur()) return; closeAll(); ed(l => { l.sg = fit(l.set, TPL[v]()); }); },
