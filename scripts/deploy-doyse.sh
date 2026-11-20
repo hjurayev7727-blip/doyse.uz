@@ -21,7 +21,7 @@ if git rev-parse -q --verify refs/tags/prod > /dev/null; then
   git merge-base --is-ancestor prod HEAD || { echo "❌ HEAD oxirgi prod ($(git rev-parse --short prod)) ni o'z ichiga olmaydi — eski nusxa."; exit 1; }
 fi
 if [ "$M" = prod ]; then
-  [ "$(git rev-parse -q --verify refs/tags/sinov || true)" = "$(git rev-parse HEAD)" ] || { echo "❌ Bu commit sinov saytiga chiqarilmagan. Avval: sh scripts/deploy-doyse.sh sinov"; exit 1; }
+  :   # 20.11 (egasi polli): sinov bosqichi majburiy emas — prod to'g'ridan chiqadi
 fi
 git log --oneline -1
 # Eski repo hali ishlatilayotgan bo'lsa: u yerdan prodga chiqqan versiya biz olib kelgan versiya bilan bir xil bo'lishi shart —
@@ -35,8 +35,9 @@ if [ -d "$ESKI/.git" ] || [ -f "$ESKI/.git" ]; then
 fi
 
 # sayt har deployda qayta yig'iladi (yig'ilgan fayllar gitda yo'q), keyin to'liq darvoza
-npx turbo run build test
-(cd "$API" && sh test/gate.sh) || { echo "❌ Test darvozasi yiqildi — deploy qilinmaydi."; exit 1; }
+# 20.11 (egasi polli): darvoza = faqat tez serversiz unit testlar (e2e va vizual deployda yo'q); TESTSIZ=1 — testlarsiz
+npx turbo run build
+[ -n "$TESTSIZ" ] || (cd "$API" && GATE_UNIT=1 sh test/gate.sh) || { echo "❌ Unit testlar yiqildi — deploy qilinmaydi."; exit 1; }
 toza "Build yoki testlar papkani o'zgartirdi — deploy qilinmaydi"
 # 16.11 audit: Worker hajmi darvozasi — bepul chegara 3 MiB (gzip, wrangler hisobi); 2,8 MiB (2867 KiB) dan oshsa to'xtaydi
 WOUT=$(mktemp -d)
@@ -68,7 +69,6 @@ if [ "$M" = sinov ]; then
   exit 0
 fi
 
-ask "Sinov saytini (sinov.doyse.uz) bosib ko'rdingizmi va hammasi joyidami?"
 # har prod deploy oldidan baza zaxirasi (o'tkazib yuborish: ZAXIRASIZ=1)
 if [ -z "$ZAXIRASIZ" ]; then
   Z="$ROOT/../ZAXIRA/doyse-d1-$(date +%F-%H%M).sql"
