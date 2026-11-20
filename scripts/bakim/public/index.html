@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sayt tayyorlanmoqda — Doyse</title>
+<meta name="description" content="Yangi Doyse tez orada ochiladi.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#FAF8F3;--ink:#1D1C19;--mu:#6b655c;--y:#F5B400;--line:#E3E0D9}
+@media (prefers-color-scheme:dark){:root{--bg:#161512;--ink:#F4F1EA;--mu:#a19b90;--line:#2b2924}}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:grid;place-items:center;padding:24px}
+main{width:min(560px,100%);text-align:center}
+.lg{width:84px;height:84px;margin:0 auto 22px;display:block;filter:drop-shadow(0 10px 12px rgba(70,45,0,.22))}
+h1{margin:0 0 12px;font-size:clamp(2rem,6vw,3rem);line-height:1.05;letter-spacing:-.02em;font-weight:900}
+h1 em{font-style:normal;background:linear-gradient(transparent 58%,var(--y) 58%);padding:0 .08em}
+p{margin:0 auto 26px;max-width:40ch;color:var(--mu);font-size:1.0625rem;line-height:1.5}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 auto 12px;max-width:420px}
+.cd div{border:2px solid var(--ink);border-radius:18px;padding:12px 6px;background:color-mix(in srgb,var(--bg) 70%,#fff 30%);box-shadow:0 4px 0 var(--ink)}
+.cd b{display:block;font-size:clamp(1.5rem,6vw,2.2rem);line-height:1;font-variant-numeric:tabular-nums}
+.cd small{display:block;margin-top:4px;color:var(--mu);font-weight:700;font-size:.8125rem}
+.dt{margin:0 auto 28px;font-weight:800}
+.go{display:inline-block;background:var(--y);color:#1D1C19;text-decoration:none;font-weight:800;border:2px solid #1D1C19;border-radius:999px;padding:14px 26px;box-shadow:0 4px 0 #1D1C19}
+.go:active{transform:translateY(2px);box-shadow:0 2px 0 #1D1C19}
+footer{margin-top:34px;color:var(--mu);font-size:.8125rem}
+</style>
+</head>
+<body>
+<main>
+  <svg class="lg" viewBox="0 0 58 50" aria-hidden="true"><path d="M2 8a6 6 0 0 1 6-6h14l6 6h22a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z" fill="#F5B400"/><path d="M2 18h54" stroke="#D99A00" stroke-width="3"/></svg>
+  <h1>Sayt <em>tayyorlanmoqda</em></h1>
+  <p>Yangi Doyse tez orada ochiladi. Yangiliklarni Telegram kanalimizda birinchi bo‘lib bilib oling.</p>
+  <div class="cd" id="cd" aria-live="off"><div><b id="d">–</b><small>kun</small></div><div><b id="h">–</b><small>soat</small></div><div><b id="m">–</b><small>daqiqa</small></div><div><b id="s">–</b><small>soniya</small></div></div>
+  <p class="dt" id="dt">22-noyabr 2026</p>
+  <a class="go" href="https://t.me/huquq_jurayev" rel="noopener">Telegram kanalga o‘tish</a>
+  <footer>© Doyse</footer>
+</main>
+<noscript><style>.cd{display:none}</style></noscript>
+<script>
+(function(){
+  var T=Date.parse('2026-11-22T00:00:00+05:00'),q=function(i){return document.getElementById(i)},p=function(n){return n<10?'0'+n:''+n};
+  function tick(){var l=Math.max(0,T-Date.now());
+    if(l===0){q('cd').style.display='none';q('dt').textContent='Bugun ochilamiz';return}
+    q('d').textContent=Math.floor(l/864e5);q('h').textContent=p(Math.floor(l/36e5)%24);q('m').textContent=p(Math.floor(l/6e4)%60);q('s').textContent=p(Math.floor(l/1e3)%60);setTimeout(tick,1000)}
+  tick();
+})();
+</script>
+</body>
+</html>

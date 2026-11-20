@@ -9,6 +9,9 @@ cd "$(dirname "$0")/.."
 ROOT="$PWD"; API="$ROOT/apps/api"; WEB="$ROOT/apps/web"; M="${1:-}"
 case "$M" in sinov|prod) ;; *) echo "foydalanish: sh scripts/deploy-doyse.sh sinov|prod"; exit 2 ;; esac
 export PATH="$HOME/.local/node/bin:$ROOT/node_modules/.bin:$PATH"
+# 20.11 (egasi): «Sayt tayyorlanmoqda» davrida prod QULFLANGAN — faqat egasi «chiqar» degach: RELIZ=1 (haqiqiy sayt, qulf o'zi ochiladi); API_FAQAT=1 — faqat Worker (sayt oynachada qoladi)
+BQ="$HOME/.config/doyse/bakim-yoqiq"
+if [ "$M" = prod ] && [ -f "$BQ" ] && [ -z "$RELIZ" ] && [ -z "$API_FAQAT" ]; then echo "🔒 doyse.uz — «Sayt tayyorlanmoqda» (qulf: $BQ). Prodga faqat egasi aytganda: RELIZ=1 sh scripts/deploy-doyse.sh prod. Faqat server tuzatishi: API_FAQAT=1."; exit 1; fi
 ask() { [ -z "$HAMMASI" ] || return 0; printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; read -r a; [ "$(printf '%s' "$a" | tr -cd '[:alpha:]' | tr '[:upper:]' '[:lower:]')" = "ha" ] || { echo "To'xtatildi."; exit 1; }; }
 # 20.11: tarmoq Cloudflare'ga uzilib turadi — har wrangler chaqiruvi 3 martagacha qayta uriniladi (15 daqiqalik darvozani qayta yurgizmaslik uchun)
 wrangler() { n=0; until command wrangler "$@"; do n=$((n+1)); [ "$n" -ge 3 ] && return 1; echo "↻ wrangler qayta urinish ($n/3)…"; sleep 15; done; }
@@ -82,8 +85,11 @@ FOK=$(sed -n "s/.*FO_KEY = '\(.*\)'.*/\1/p" src/fo_key.mjs); wrangler r2 object 
 . "$ROOT/scripts/access-prod.sh"
 if [ -n "$ACC" ]; then wrangler deploy --var "CF_ACCESS_TEAM_DOMAIN:$ACCESS_TEAM_DOMAIN" --var "CF_ACCESS_AUD_ADMIN:$PROD_ACCESS_AUD" --var "ADMIN_EMAILS:$PROD_ADMIN_EMAILS"
 else echo "⚠️  scripts/sinov.env da PROD_ACCESS_AUD / PROD_ADMIN_EMAILS yo'q — admin gateway yopiq chiqadi (sayt va bot ishlaydi)."; wrangler deploy; fi
-wrangler pages deploy "$WEB/site" --project-name dosye --branch main --commit-dirty=true
-git tag -f prod HEAD
+if [ -z "$API_FAQAT" ]; then
+  wrangler pages deploy "$WEB/site" --project-name dosye --branch main --commit-dirty=true
+  git tag -f prod HEAD
+  [ -z "$RELIZ" ] || rm -f "$BQ"
+else echo "ℹ️  API_FAQAT: faqat Worker chiqdi — sayt (oynacha) va prod tegi o'zgarmadi."; fi
 echo "✅ Prod tayyor: https://doyse.uz ($(git rev-parse --short HEAD))"
 if [ -z "$HAMMASI" ] && git remote get-url origin > /dev/null 2>&1; then
   ask "GitHub (yopiq repo) ga push qilaymi?"

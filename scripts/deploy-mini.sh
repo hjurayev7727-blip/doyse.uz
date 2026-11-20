@@ -33,6 +33,8 @@ D="$ROOT/apps/telegram/dist"
 if find "$D" -name '.dev.vars' -o -name '.env*' -o -name '*cf_token*' -o -name '*.sql' | grep -q .; then echo "❌ dist da maxfiy fayl — deploy qilinmaydi."; exit 1; fi
 [ -z "$QURUQ" ] || { echo "✅ QURUQ: tekshiruvlar o'tdi, hech narsa chiqarilmadi."; exit 0; }
 
+BQ="$HOME/.config/doyse/bakim-yoqiq"   # 20.11: «Sayt tayyorlanmoqda» davrida Mini App prodi ham qulflangan — faqat RELIZ=1
+if [ "$M" = prod ] && [ -f "$BQ" ] && [ -z "$RELIZ" ]; then echo "🔒 Reliz qulflangan ($BQ). Faqat egasi aytganda: RELIZ=1 sh scripts/deploy-mini.sh prod"; exit 1; fi
 T="$HOME/.config/doyse/cf_token"
 if [ -f "$T" ]; then export CLOUDFLARE_API_TOKEN="$(tr -d ' \r\n' < "$T")"; else echo "⚠️  Token yo'q ($T) — wrangler login ishlatiladi (1 soat)."; fi
 
