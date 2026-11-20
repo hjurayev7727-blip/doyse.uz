@@ -33,7 +33,7 @@ html.w17on body,html.w17on .mn{background:#FBF8F0}
 @media (pointer:coarse){.md.lgn .lqrw{display:none}}
 
 /* 20.11 (egasi polli): kirish oynasi — katta Doysecha va 3 qadam */
-.md.lgn .lgn-hd img{width:150px;height:150px}
+.md.lgn .lgn-hd img{width:112px;height:112px}
 .lgn-st{list-style:none;margin:14px 0 6px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
 .lgn-st li{display:grid;justify-items:center;gap:6px;font-size:.8125rem;font-weight:700;color:var(--c-muted,#6b655c)}
 .lgn-st b{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--c-surface-2,#EFEEEC);border:2px solid var(--c-line-2,#d9d6cf);color:var(--c-text,#1D1C19)}
