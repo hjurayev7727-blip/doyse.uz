@@ -44,7 +44,6 @@ html[data-w18=abituriyent] .ab-hero{background:var(--w18s) !important;box-shadow
 html[data-w18=ekspert] .ak2-hd h1,html[data-w18=profil] header.rh4>h1{display:none}
 html[data-w18=profil] .rw10,html[data-w18=profil] #s9-fan{display:none}
 html[data-w18]:not([data-w18=""]) .pgb17{display:none}   /* 19.11: bo'sh data-w18="" ham mos kelib, 17.11 bannerlari kirganlarga umuman ko'rinmasdi */
-html[data-w18=ekspert] .w18soon{order:9;opacity:.72}
 html[data-w18=ekspert] .ak2-grid{display:grid}
 /* reyting: fan filtri bitta gorizontal qatorda — jadval darhol ko'rinadi */
 html[data-w18=reyting] #vw .fc2{display:flex !important;flex-direction:row !important;flex-wrap:nowrap !important;max-height:none !important;overflow-x:auto;gap:6px;padding-bottom:6px;scrollbar-width:thin}
@@ -109,7 +108,7 @@ a.m18:active,.m18btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--m
 html.w18on #vw .m18greet b,html.w18on #vw .m18big,html.w18on #vw .m18pt b,html.w18on #vw .m18kz b,html.w18on #vw .m18btn{--f-sys:Dg17,system-ui,sans-serif;font-family:Dg17,system-ui,sans-serif !important}
 
 /* boshqa sahifalardagi kartalar ham Mini App kartasi kabi */
-html.w18on #vw .dsy-card,html.w18on #vw .ab-hero,html.w18on #vw .ab-sec .ab-cd,html.w18on #vw .sb4x,html.w18on #vw .stu-card,html.w18on #vw .stu-flow>div,html.w18on #vw .ak2-grid>*,html.w18on #vw .cd.gl{
+html.w18on #vw .dsy-card,html.w18on #vw .ab-hero,html.w18on #vw .ab-sec .ab-cd,html.w18on #vw .sb4x,html.w18on #vw .stu-card,html.w18on #vw .ak2-grid>*,html.w18on #vw .cd.gl{
  border:2px solid var(--m18i) !important;border-radius:20px !important;box-shadow:0 4px 0 var(--m18i) !important;background:var(--m18w) !important;backdrop-filter:none !important;-webkit-backdrop-filter:none !important}
 html[data-w18=talaba] #vw .dsy-stage{border:0 !important;box-shadow:none !important;background:transparent !important;padding:0 !important}
 
