@@ -60,4 +60,36 @@ html.w17on body,html.w17on .mn{background:#FBF8F0}
 @media (max-width:640px){.gai{right:12px;bottom:84px}}
 @media (prefers-reduced-motion:reduce){.gai-t i{animation:none}}
 
-/* 20.11 (egasi polli): kirgan foydalanuvchi Boshi — «Bugun» paneli */
+/* 21.11 (egasi 12-poll): kirgan Bosh — «Yo'l xaritasi». Sariq, qora, oq, qizil; yo'l chiziladi, bekatlar ketma-ket tushadi */
+.yx{max-width:1200px;margin:0 auto;padding:12px 0 48px;display:grid;gap:20px;--q:#1D1C19;--r:#E5322D}
+.yx-hi{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px}.yx-hi h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.02;letter-spacing:-.02em}
+.yx-tags{display:flex;gap:8px}.yx-tags span{display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--q);border:2px solid var(--q);border-radius:999px;padding:8px 14px;font-weight:800;font-size:1.0625rem}
+.yx-task{position:relative;display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:8px 22px;padding:20px 26px 20px 22px;background:#F5B400;color:var(--q);text-decoration:none;border:3px solid var(--q);border-radius:26px;box-shadow:0 6px 0 var(--q);transition:transform .15s,box-shadow .15s;animation:yxIn .5s cubic-bezier(.2,1.4,.4,1) both}
+.yx-task:hover{transform:translateY(-3px);box-shadow:0 9px 0 var(--q)}.yx-task:active{transform:translateY(4px);box-shadow:0 2px 0 var(--q)}
+.yx-flag{width:34px;height:46px;border-left:4px solid var(--q);background:linear-gradient(var(--r),var(--r)) 0 0/100% 24px no-repeat;clip-path:polygon(0 0,100% 0,78% 12px,100% 24px,12% 24px,12% 100%,0 100%);transform-origin:0 100%;animation:yxWave 1.6s ease-in-out infinite}
+.yx-tx{display:grid;gap:2px}.yx-tx b{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.1}.yx-tx small{font-size:1.0625rem;font-weight:600;opacity:.8}
+.yx-steps{display:flex;gap:7px}.yx-steps i{width:14px;height:22px;border-radius:50% 50% 46% 46%;border:2px solid var(--q);background:#fff}.yx-steps i:nth-child(odd){translate:0 -5px;rotate:-12deg}.yx-steps i:nth-child(even){translate:0 5px;rotate:12deg}.yx-steps i.on{background:var(--q)}
+.yx-go{background:var(--q);color:#fff;font-weight:800;font-size:1.125rem;border-radius:999px;padding:14px 26px;white-space:nowrap}
+.yx-task.ok{background:#fff}.yx-task.ok .yx-flag{background-image:linear-gradient(#1E9E57,#1E9E57)}
+.yx-map{position:relative;height:460px;margin-top:6px}
+.yx-road{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.yx-road path{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.yx-r1{stroke:var(--q);stroke-width:54;stroke-dasharray:1;stroke-dashoffset:1;animation:yxDraw 1.3s .15s cubic-bezier(.6,0,.2,1) forwards}
+.yx-r2{stroke:#F5B400;stroke-width:5;stroke-dasharray:18 18;opacity:0;animation:yxFade .4s 1.3s forwards,yxDash 1.2s 1.3s linear infinite}
+.yx-st{position:absolute;left:calc(12.5% + var(--i)*25%);top:calc(71.7% - mod(var(--i),2)*34.8%);width:230px;margin-left:-115px;display:grid;justify-items:center;color:inherit;text-decoration:none;translate:0 -150px;animation:yxDrop .6s calc(.5s + var(--i)*.22s) cubic-bezier(.3,1.5,.5,1) both}
+.yx-st img{width:150px;height:150px;object-fit:contain;filter:drop-shadow(0 8px 0 rgba(29,28,25,.18));animation:yxBob 2.6s calc(var(--i)*-.6s) ease-in-out infinite;transition:scale .2s}
+.yx-st:hover img{animation:yxJump .5s ease;scale:1.08}
+.yx-st span{margin-top:36px;display:grid;gap:2px;text-align:center;background:#fff;color:var(--q);border:3px solid var(--q);border-radius:18px;padding:10px 16px;box-shadow:0 5px 0 var(--q);transition:transform .15s,background .15s}
+.yx-st:hover span{background:#F5B400;transform:translateY(-3px)}
+.yx-st b{font-size:1.375rem;line-height:1.1}.yx-st small{font-size:1rem;font-weight:600;color:#55524B}.yx-st:hover small{color:var(--q)}
+.yx-st em{position:absolute;top:-34px;font-style:normal;font-weight:800;font-size:1rem;white-space:nowrap;background:var(--r);color:#fff;border:3px solid var(--q);border-radius:999px;padding:5px 14px;animation:yxPin 1.4s ease-in-out infinite}
+.yx-st em::after{content:"";position:absolute;left:50%;bottom:-11px;width:14px;height:14px;margin-left:-7px;background:var(--r);border:solid var(--q);border-width:0 3px 3px 0;rotate:45deg}
+.yx-st:focus-visible span,.yx-task:focus-visible{outline:4px solid var(--r);outline-offset:3px}
+@keyframes yxDraw{to{stroke-dashoffset:0}}@keyframes yxFade{to{opacity:1}}@keyframes yxDash{to{stroke-dashoffset:-36}}
+@keyframes yxDrop{from{opacity:0;translate:0 -260px}}@keyframes yxBob{50%{translate:0 -9px}}@keyframes yxJump{40%{translate:0 -26px}}
+@keyframes yxPin{50%{translate:0 -7px}}@keyframes yxWave{50%{transform:skewY(-8deg)}}@keyframes yxIn{from{opacity:0;transform:translateY(-18px) scale(.97)}}
+@media (max-width:860px){.yx-task{grid-template-columns:auto 1fr;padding:18px}.yx-steps{grid-column:1/-1}.yx-go{grid-column:1/-1;text-align:center}
+ .yx-map{height:auto;display:grid;gap:18px;padding:6px 0;background:repeating-linear-gradient(#F5B400 0 16px,transparent 16px 32px) 50% 0/5px 100% no-repeat,linear-gradient(var(--q),var(--q)) 50% 0/46px 100% no-repeat;border-radius:23px}
+ .yx-road{display:none}.yx-st{position:static;width:auto;margin:0;translate:none;grid-template-columns:110px 1fr;align-items:center;justify-items:stretch;gap:10px}.yx-st:nth-child(odd){direction:rtl}.yx-st:nth-child(odd)>*{direction:ltr}
+ .yx-st img{width:110px;height:110px}.yx-st span{margin:0;text-align:left}.yx-st em{position:static;grid-column:1/-1;justify-self:center}.yx-st em::after{display:none}}
+@media (prefers-reduced-motion:reduce){.yx *,.yx-task{animation:none!important}.yx-r1{stroke-dashoffset:0}.yx-r2{opacity:1}.yx-st{translate:0 -150px}}
