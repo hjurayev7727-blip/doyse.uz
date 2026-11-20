@@ -136,7 +136,7 @@ document.addEventListener('input', e => {
   AK2Q = t.value.trim().toLowerCase();
   let n = 0;
   for (const c of document.querySelectorAll('.ak2-c, .ak2-s')) { const on = !AK2Q || c.dataset.ak2n.includes(AK2Q); c.hidden = !on; n += on; }
-  document.querySelector('.ak2-grid')?.classList.toggle('q', !!AK2Q); document.querySelector('.ak2-soon')?.toggleAttribute('open', !!AK2Q);
+  document.querySelector('.ak2-grid')?.classList.toggle('q', !!AK2Q); document.querySelector('.ak2-soon')?.toggleAttribute('open', true || !!AK2Q);
   const z = document.querySelector('.ak2-none'); if (z) z.hidden = n > 0;
 });
 document.addEventListener('click', e => {
