@@ -38,7 +38,7 @@ html.w18on body{background:var(--w18p)}
 
 /* boshqa sahifalar: eski 2D sahnalar, takroriy sarlavhalar va Shaffoflik yashiriladi */
 html[data-w18=talaba] .dsy-rm{display:none}
-html[data-w18=talaba] .dsy-stage{grid-template-columns:1fr !important;min-height:0 !important;background:var(--w18s) !important;box-shadow:var(--w18lift) !important;border:0 !important}
+html[data-w18=talaba] .dsy-stage{grid-template-columns:minmax(0,1fr) !important;min-height:0 !important;background:var(--w18s) !important;box-shadow:var(--w18lift) !important;border:0 !important}
 html[data-w18=abituriyent] .o3bg{display:none}
 html[data-w18=abituriyent] .ab-hero{background:var(--w18s) !important;box-shadow:var(--w18lift) !important;min-height:0 !important}
 html[data-w18=ekspert] .ak2-hd h1,html[data-w18=profil] header.rh4>h1{display:none}
