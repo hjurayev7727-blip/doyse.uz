@@ -47,7 +47,11 @@ function ak2List() {
   // 20.11 (24-poll 23): «Hozir ochiq» banner va «Davom ettiramiz» olib tashlandi — boshlangan kurs gridda birinchi («Davom ettirish» tugmasi bilan)
   const st = c => (c.tayyor && Object.keys(P[c.kod] || {}).length ? 2 : c.tayyor ? 1 : 0), F = [...L].sort((a, z) => st(z) - st(a));
   const head = '<header class="ak2-hd"><h1>Barcha kurslar</h1><label class="ak2-q">' + ic2('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>', 18) + '<input type="search" data-ak2q placeholder="Qidirish" value="' + esc(AK2Q) + '" aria-label="Kurslarni qidirish"></label></header>';
-  return head + '<div class="ak2-grid' + (AK2Q ? ' q' : '') + '">' + F.map((c, i) => ak2Card(c, P, S, i)).join('') + '</div><p class="ak2-none" hidden>Bunday kurs topilmadi.</p>';
+  // 20.11 (egasi polli): ochiq kurslar — katta kartada; «tayyorlanmoqda» lar bitta «Tez orada» ostida ixcham ro'yxat, xabar tugmasi bitta
+  const open = F.filter(c => c.tayyor), soon = F.filter(c => !c.tayyor), wl = ak2Wl(), all = soon.length && soon.every(c => wl.includes(c.kod));
+  const row = c => { const n = (c.nom + ' ' + (c.nom_ru || '') + ' ' + c.yonalish).toLowerCase(); return '<li class="ak2-s" data-ak2n="' + esc(n) + '"' + (AK2Q && !n.includes(AK2Q) ? ' hidden' : '') + '><a href="#/akademiya/' + c.kod + '">' + esc(c.nom) + '</a><small>' + (wl.includes(c.kod) ? AK2OK + ' ' : '') + (c.modul ? c.modul + ' modul · ' : '') + esc(c.davomiylik || '') + '</small></li>'; };
+  return head + '<div class="ak2-grid' + (AK2Q ? ' q' : '') + '">' + open.map((c, i) => ak2Card(c, P, S, i)).join('') + '</div>' +
+    (soon.length ? '<details class="ak2-soon"' + (AK2Q ? ' open' : '') + '><summary>Tez orada <b>' + soon.length + '</b></summary><ul class="ak2-sl">' + soon.map(row).join('') + '</ul><button class="ak2-go' + (all ? ' on' : '') + '" data-ak2all="1" aria-pressed="' + !!all + '">' + (all ? AK2OK + ' Kutyapsiz' : 'Yangi kurslar ochilganda xabar bering') + '</button></details>' : '') + '<p class="ak2-none" hidden>Bunday kurs topilmadi.</p>';
 }
 const ak2Min = all => all.reduce((a, d) => a + (+d.daqiqa || 0), 0);
 const ak2Hm = m => (m >= 60 ? Math.floor(m / 60) + ' soat ' : '') + (m % 60 ? (m % 60) + ' daqiqa' : '');
@@ -131,12 +135,12 @@ document.addEventListener('input', e => {
   const t = e.target.closest('[data-ak2q]'); if (!t) return;
   AK2Q = t.value.trim().toLowerCase();
   let n = 0;
-  for (const c of document.querySelectorAll('.ak2-c')) { const on = !AK2Q || c.dataset.ak2n.includes(AK2Q); c.hidden = !on; n += on; }
-  document.querySelector('.ak2-grid')?.classList.toggle('q', !!AK2Q);
+  for (const c of document.querySelectorAll('.ak2-c, .ak2-s')) { const on = !AK2Q || c.dataset.ak2n.includes(AK2Q); c.hidden = !on; n += on; }
+  document.querySelector('.ak2-grid')?.classList.toggle('q', !!AK2Q); document.querySelector('.ak2-soon')?.toggleAttribute('open', !!AK2Q);
   const z = document.querySelector('.ak2-none'); if (z) z.hidden = n > 0;
 });
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-ak2w],[data-ak2buy],[data-ak2toc],[data-ak2b],[data-ak2rs]'); if (!t) return;
+  const t = e.target.closest('[data-ak2w],[data-ak2all],[data-ak2buy],[data-ak2toc],[data-ak2b],[data-ak2rs]'); if (!t) return;
   e.preventDefault(); e.stopPropagation();
   const d = t.dataset;
   if (d.ak2toc != null) { const o = document.querySelector('.ak2-pl')?.classList.toggle('toc'); t.setAttribute('aria-expanded', !!o); return; }
@@ -156,6 +160,11 @@ document.addEventListener('click', e => {
     if (!AKM?.daraja) { akMe(); toast('Yuklanmoqda… qayta bosing.'); return; }
     mdl('<h3>VIP bilan ochish</h3><p class="sub2">«' + esc(c?.nom || kod) + '» va boshqa barcha Ekspert kurslari VIP obunada to‘liq ochiq: hamma modul, yakuniy test va sertifikat.</p><a class="ak2-go ak2-pr" href="#/narx" data-v7buy>VIP olish' + (VIPN3() ? ' · ' + fmt2(VIPN3()) + ' so‘m / 30 kun' : '') + '</a>' +
       '<div class="ak2-vipm"><h4>Ustoz bilan</h4><p class="sub2">Amaliy topshiriqlarni ustoz tekshiruvi va shaxsiy sessiya — shu kurs uchun alohida.</p>' + akBuyBlock(kod, { ...c, tayyor: 1 }) + '</div>');
+    return;
+  }
+  if (d.ak2all != null) {
+    const on = t.getAttribute('aria-pressed') !== 'true'; t.disabled = true;
+    api({ a: 'web.ak.wait', token: SES, all: 1, on: on ? 1 : 0 }).then(r => { t.disabled = false; if (!r.ok) return toast('Saqlanmadi. Qayta urinib ko‘ring.'); if (AKM) AKM.wl = r.wl; toast(on ? 'Yangi kurs ochilganda Telegram’ga xabar yuboramiz.' : 'Kutish ro‘yxatidan olib tashlandi.'); const y = scrollY; route(); scrollTo(0, y); });
     return;
   }
   const kod = d.ak2w, on = t.getAttribute('aria-pressed') !== 'true'; t.disabled = true;

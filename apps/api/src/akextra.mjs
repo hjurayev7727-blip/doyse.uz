@@ -51,9 +51,15 @@ export const PUBLIC_AKEXTRA = {
   // «Ochilganda xabar ber» — yoqish/o'chirish; javobda foydalanuvchining ro'yxati
   async 'web.ak.wait'(S, b) {
     const s = await who(S, b.token); if (!s) return { err: 'auth' };
-    const kod = String(b.kod || ''); if (!ID.test(kod)) return { err: 'id' };
     if (!rateOk('akw:' + s.tg, 20)) return { err: 'slow' };
-    const L = (await S.get('ak_list')) || [], c = L.find(x => x.kod === kod);
+    const L = (await S.get('ak_list')) || [];
+    if (b.all) {   // 20.11: hamma «tayyorlanmoqda» kurslarga bitta tugma bilan (egasi polli)
+      const ops = L.filter(x => !x.tayyor && ID.test(String(x.kod))).flatMap(x => { const ku = 'akwu_' + s.tg + '_' + x.kod, kk = 'akwk_' + x.kod + '_' + s.tg; return b.on ? [put(S, ku, now()), put(S, kk, now())] : [del(S, ku), del(S, kk)]; });
+      if (ops.length) await S.db.batch(ops);
+      return { ok: 1, wl: await akWaitList(S, s.tg) };
+    }
+    const kod = String(b.kod || ''); if (!ID.test(kod)) return { err: 'id' };
+    const c = L.find(x => x.kod === kod);
     if (!c) return { err: 'nf' };
     if (c.tayyor) return { err: 'ochiq' };
     const ku = 'akwu_' + s.tg + '_' + kod, kk = 'akwk_' + kod + '_' + s.tg;

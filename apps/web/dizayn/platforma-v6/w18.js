@@ -33,9 +33,6 @@ const w18hd = (h, img) => `<section class="w18h" data-w18><div class="w18t"><h1>
     if (guest || !W18H[r] || k[1]) return;
     const root = vw.firstElementChild; if (!root) return;
     if (!vw.querySelector('[data-w18]')) { const [h, img] = W18H[r](), w = root.children.length > 2 && !root.matches('.stabs') ? root : vw; w.insertAdjacentHTML('afterbegin', w18hd(h, img)); }   // reytingda #vw ning o'zi — o'ramsiz
-    if (r === 'ekspert') {   // «Tez kunda» kurslar oxirida
-      const g = vw.querySelector('.ak2-grid'); if (g && !g.dataset.w18) { g.dataset.w18 = 1; [...g.children].filter(c => /Ochilganda xabar ber|Tayyorlanmoqda/.test(c.textContent)).forEach(c => { c.classList.add('w18soon'); g.appendChild(c); }); }
-    }
   }
   const soon = () => { if (!pend) { pend = 1; requestAnimationFrame(put); } };
   function boot() { const vw = document.getElementById('vw'); if (!vw) return setTimeout(boot, 300); new MutationObserver(soon).observe(vw, { childList: true, subtree: true }); soon(); }
