@@ -31,16 +31,27 @@ document.addEventListener('click', e => {
   e.preventDefault(); e.stopImmediatePropagation(); harakat(t);
 }, true);
 
-// 18.11 (10-poll, 1): mehmon (sessiyasi yo'q) faqat Boshni ko'radi. Boshqa manzil — Bosh + kirish oynasi; manzil eslab qolinadi va kirgach ochiladi.
+// 20.11 (poll): mehmon (sessiyasi yo'q) Bosh + 4 bo'limni ko'radi: Fanlar, Sertifikat (#/abituriyent + 4 savolli #/daraja), Kurslar, Studiya (#/ustoz). Qolgan manzil — Bosh + kirish oynasi, manzil eslab qolinadi va kirgach ochiladi.
+// Mehmon bundle'ida bo'limlar yo'q: bo'lim ochilsa sahifa qayta yuklanadi — ldr.js manzilga qarab to'liq bundle'ni tanlaydi (build_site.py, MEHMON_OCHIQ bilan bir xil)
+const MEHMON_OCHIQ = /^#\/(fanlar|doyse|darslar|abituriyent|daraja|kurs|akademiya|ekspert|ustoz)(\/|\?|$)/;
 const mehmonmi = () => !SES && !sget('dy_web');
 const _rtQ = route; route = (...a) => {
   if (mehmonmi() && !/^(#\/?)?$/.test(location.hash)) {
+    if (MEHMON_OCHIQ.test(location.hash)) { if (MEHMON) { location.reload(); return; } _rtQ(...a); return; }
     sset('dy_keyin', location.hash);
     history.replaceState(null, '', location.pathname + location.search + '#/');
     _rtQ(...a); setTimeout(() => login(true), 0); return;
   }
   _rtQ(...a);
 };
+// mehmon Fanlarda jami 4 mavzuda mashq qiladi (brauzer xotirasida; serverga yozilmaydi — saveRes/resSave sessiyasiz hech narsa yubormaydi). 5-mavzu — kirish oynasi
+const MM = () => { try { return JSON.parse(localStorage.getItem('dy_mm') || '[]'); } catch { return []; } };
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-play]'); if (!b || !mehmonmi()) return;
+  const g = BY[b.dataset.play], k = g && g.fan + '/' + g.t, L = MM(); if (!k || L.includes(k)) return;
+  if (L.length >= 4) { e.preventDefault(); e.stopImmediatePropagation(); login(true); return; }
+  try { localStorage.setItem('dy_mm', JSON.stringify([...L, k])); } catch { /* xotira yopiq: cheklov ishlamaydi, natija baribir saqlanmaydi */ }
+}, true);
 const _bootQ = boot; boot = f => {   // kirish tugagach (boot(true)) — eslab qolingan bo'limga
   _bootQ(f);
   if (f && SES && MEHMON) {   // mehmon bundle'ida bo'limlar yo'q — eslab qolingan manzil bilan to'liq bundle'ni yuklaymiz

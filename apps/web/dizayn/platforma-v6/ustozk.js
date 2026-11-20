@@ -15,7 +15,7 @@ window.addEventListener('hashchange',bbPaint14);bbPaint14();
 /* ----- ustoz bo'lmaganga Studiya: bo'sh holat + taklif (19.11, egasi 12-poll 8: soxta namuna o'rniga) ----- */
 const dmBtn14=()=>guest?'<button class="bn3 bp3" data-login>Kirish</button>':ME.premium?'<button class="bn3 bp3" data-up14>Sinf ochish</button>':'<a class="bn3 bp3" href="#/ustoz/ariza">Sinf ochish</a><a class="bn3 bg3" href="#/narx">Premium</a>';
 const _usK=V.ustoz;V.ustoz=a=>{const k=a?.[1],ld='<div class="stu"><p class="stu-mu">Yuklanmoqda…</p></div>';
- if(k==='ariza'||(k==='sinf'&&a[2]))return _usK(a);   // ariza blankasi va sinfga qo'shilish havolasi — eski qatlamlar
+ if(k==='ariza'||(k==='sinf'&&a[2])||(guest&&!k))return _usK(a);   // ariza blankasi va sinfga qo'shilish havolasi — eski qatlamlar
  if(!guest&&!US7){us7Load();return ld}
  if(!guest&&isUst8())return _usK(a);
  return `<div class="stu bo14"><p class="sub2">Seminar o‘tkazing, sinf oching, o‘yin va nazorat yarating, jurnal yuriting. ${guest?'Avval saytga kiring.':ME.premium?'Sizda Premium bor — sinf bir bosishda ochiladi.':'Ustoz arizasi bepul ko‘rib chiqiladi; Premium bilan sinf darhol ochiladi.'}</p><div class="gl14">${dmBtn14()}</div></div>`};

@@ -12,7 +12,7 @@ const sec9=(id,h,body,more)=>`<section class="sb4x s9" id="s9-${id}"><div class=
 const t9=(u,i,n,p,paid)=>`<a class="t9 gs8${paid&&!prem3()?' pl9':''}" href="${u}"><span>${ic2(i,20)}</span><b>${n}</b>${paid&&!prem3()?lock9():''}</a>`.replace('<a ',p?`<a title="${p}" `:'<a ');   // 8-poll: izoh ko'rinmaydi, title'da qoladi
 const grid9=L=>`<div class="g9">${L.join('')}</div>`;
 const page9=(cls,_k,h,body)=>{setTimeout(fx2,0);return `<div class="v2 v3 rp4 ${cls}"><header class="rh4"><h1>${h}</h1></header>${body}${foot2()}</div>`};
-const needIn9='<div class="gb9"><button class="bn3 bp3" data-login>Boshlaymiz</button><a class="bn3 bg3" href="#/daraja">5 savolli testni sinab ko‘ramiz</a></div>';   // 14.11 (24-poll 5): mehmon avval 5 savolli testni yechadi; 14.11 (3-poll): to'siq yozuvi yo'q — «Boshlaymiz» kirish oynasini ochadi
+const needIn9='<div class="gb9"><button class="bn3 bp3" data-login>Boshlaymiz</button><a class="bn3 bg3" href="#/daraja">4 savolli testni sinab ko‘ramiz</a></div>';   // 14.11 (24-poll 5): mehmon avval 5 savolli testni yechadi; 14.11 (3-poll): to'siq yozuvi yo'q — «Boshlaymiz» kirish oynasini ochadi
 
 // Abituriyent — A+ Mini App'ning hamma bo'limi bir sahifada
 

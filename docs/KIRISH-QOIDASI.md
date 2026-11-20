@@ -103,3 +103,18 @@ Belgilar: ✅ qoidaga mos edi · 🔧 tuzatildi · 📭 kod to'g'ri, sinov bazas
 - `apps/api/test/qoida.unit.mjs` (darvozada: `sh test/gate.sh`, CI: `GATE_UNIT=1`): qoida matritsasi; manbada «kirgandan keyin ishlaydi», «Kurslar tayyorlanmoqda.», «Avval kiring.» qaytmasligi; Sertifikat va Daraja holatlari.
 - `apps/api/test/sayt.e2e.mjs`: `web.fans` — bepul (`prem=0, vip=0`), VIP (`prem=1, vip=1`), A+ Premium (`prem=1, vip=0`).
 - Yangi pullik element qo'shilsa: `data-h="premium"` yoki `harakat('premium', fn)` — sahifada alohida `if(guest)` yozilmaydi.
+
+## 20.11.2026 (egasi polli «Har bo'limdan 4 tasi ochiq») — 18.11 «mehmonga faqat Bosh» qoidasi yangilandi
+
+Mehmon (sessiyasiz) endi **Bosh + 4 bo'limni** ko'radi; qolgan hamma manzil avvalgidek Bosh + kirish oynasi (kirgach eslab qolingan manzil ochiladi). Manba: `qoida.js` (`MEHMON_OCHIQ`), `build_site.py` (yuklovchi `ldr.*.js`).
+
+| Bo'lim | Manzil | Mehmon nima qiladi | Kirish oynasi qayerda |
+|---|---|---|---|
+| Fanlar | `#/fanlar`, `#/fanlar/<fan>/<mavzu>` | jami 4 mavzuda mashq (brauzer xotirasi `dy_mm`) | 5-mavzuda mashq tugmasi |
+| Sertifikat | `#/abituriyent`, `#/daraja` | 4 savolli daraja testi | natija oxirida «Telegram bilan kirish»; Premium/AI kartalarida (`data-h`) |
+| Kurslar | `#/kurs`, `#/akademiya/…` | 1-modul (server qolganiga `lock` qaytaradi) | «VIP bilan ochish», baho, xabar tugmasi |
+| Studiya | `#/ustoz` | ko'rish rejimi: tablar va javonlar ishlaydi | Yangi dars, AI tuzsin, Tezkor o'yin, Boshlash, kutubxona, telefonsiz vositalar |
+
+- **Yuklash:** mehmon Boshi yengil `mehmon.*.js` (SEO/tezlik o'zgarmaydi). Mehmon bo'limga o'tganda sahifa bir marta qayta yuklanadi va yuklovchi manzilga qarab to'liq bundle'ni tanlaydi (to'g'ridan-to'g'ri havolada ham shunday).
+- **Xavfsizlik:** mehmonga natija serverga yozilmaydi (`saveRes`/`resSave` sessiyasiz hech narsa yubormaydi); Premium/VIP kontent ochilmaydi; admin/ustoz amallari yo'q. Kuzatuv: doyse.uz da PostHog yo'q, shuning uchun mehmon harakatlari hech qayerda hisoblanmaydi.
+- **18.11 bilan to'qnashuv:** `a647bfc` «mehmonga faqat Bosh» (qoida.js route + MEHMON_YOQ) bu yerda kengaytirildi, MEHMON_YOQ ro'yxati o'zgarmadi. 14.11 «mehmon hamma narsani ko'radi» qaytmadi — faqat shu 4 bo'lim. 19.11 «Studiya soxta namunasi olib tashlandi» (eb25d15) — endi soxta namuna emas, haqiqiy Studiya bo'sh holatda ko'rsatiladi.
