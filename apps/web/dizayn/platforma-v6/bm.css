@@ -1,5 +1,5 @@
 /* 20.11 (egasi polli): Mini App Boshi — saytga ko'chirilgan (m6.css dan .bm doirasida) */
-.bm{--k-bg:#FFFBF2;--k-card:#FFFFFF;--k-ink:#1B1A17;--k-mute:#615C52;--k-line:#E7E0CF;--k-chip:#F1ECDF;--k-white:#FFFFFF;--k-black:#000;--k-brand:#F5B400;--k-brand-d:#C98F00;--k-brand-l:#FFF1C2;--k-brand-ink:#3A2E00;--k-dark:#1F1D19;--k-dark3:#3A362E;--k-dark-tx:#CFC8B8;--k-wash:rgba(255,255,255,.72);--k-sh:rgba(0,0,0,.22);--k-night:#0E1430;--k-ndim1:rgba(10,14,36,.92);--k-ndim2:rgba(10,14,36,.55);--k-ndim3:rgba(10,14,36,0);--k-lamp:rgba(255,196,80,.5);--k-shcard:rgba(27,26,23,.45);--k-wh20:rgba(255,255,255,.2);--f-d:inherit;--rad:22px;display:grid;gap:14px;max-width:560px;margin:0 auto;color:var(--k-ink)}
+.bm{--k-bg:#FFFBF2;--k-card:#FFFFFF;--k-ink:#1B1A17;--k-mute:#615C52;--k-line:#E7E0CF;--k-chip:#F1ECDF;--k-white:#FFFFFF;--k-black:#000;--k-brand:#F5B400;--k-brand-d:#C98F00;--k-brand-l:#FFF1C2;--k-brand-ink:#3A2E00;--k-dark:#1F1D19;--k-dark3:#3A362E;--k-dark-tx:#CFC8B8;--k-wash:rgba(255,255,255,.72);--k-sh:rgba(0,0,0,.22);--k-night:#0E1430;--k-ndim1:rgba(10,14,36,.92);--k-ndim2:rgba(10,14,36,.55);--k-ndim3:rgba(10,14,36,0);--k-lamp:rgba(255,196,80,.5);--k-shcard:rgba(27,26,23,.45);--k-wh20:rgba(255,255,255,.2);--f-d:inherit;--rad:22px;display:grid;gap:14px;max-width:720px;margin:0 auto;padding:12px 0 40px;color:var(--k-ink)}
 .bm .m_sm{font-size:.7812rem;color:var(--k-mute);font-weight:700}
 .bm .m_cd{background:var(--k-card);border:1.5px solid var(--k-line);border-bottom-width:4px;border-radius:var(--rad);padding:11px 12px}
 .bm .m_row{display:flex;align-items:center;gap:10px;min-width:0;width:100%}
@@ -58,3 +58,9 @@
 .bm .m_pt .m_pi.md{border-radius:50%}
 .bm .m_pt.pim>b,.bm .m_pt.pim>span{position:relative;max-width:calc(100% - 8px)}
 @keyframes k-lamp{0%,100%{opacity:.75}47%{opacity:1}50%{opacity:.6}53%{opacity:1}}
+.bm .m_greet.m_im{position:relative;overflow:hidden;min-height:158px;justify-content:space-between;background:linear-gradient(90deg,color-mix(in srgb,var(--k-bg) 94%,transparent) 40%,transparent 72%),var(--im) right center/cover no-repeat,var(--k-brand-l)}
+.bm .m_greet.m_im.m_tun{background:linear-gradient(90deg,color-mix(in srgb,var(--k-dark) 94%,transparent) 40%,transparent 72%),var(--im) right center/cover no-repeat,var(--k-dark);color:#fff}
+.bm .m_greet.m_im .m_hi{max-width:58%}
+.bm .m_greet.m_im .m_fact{background:color-mix(in srgb,var(--k-white) 92%,transparent)}
+.bm .m_pt{position:relative;overflow:hidden}
+.bm .m_pt.m_pim>b,.bm .m_pt.m_pim>span{max-width:calc(100% - 56px)}
