@@ -1,5 +1,5 @@
 /* 20.11 (egasi polli): Mini App Boshi — saytga ko'chirilgan (m6.css dan .bm doirasida) */
-.bm{--k-bg:#FFFBF2;--k-card:#FFFFFF;--k-ink:#1B1A17;--k-mute:#615C52;--k-line:#E7E0CF;--k-chip:#F1ECDF;--k-white:#FFFFFF;--k-black:#000;--k-brand:#F5B400;--k-brand-d:#C98F00;--k-brand-l:#FFF1C2;--k-brand-ink:#3A2E00;--k-dark:#1F1D19;--k-dark3:#3A362E;--k-dark-tx:#CFC8B8;--k-wash:rgba(255,255,255,.72);--k-sh:rgba(0,0,0,.22);--k-night:#0E1430;--k-ndim1:rgba(10,14,36,.92);--k-ndim2:rgba(10,14,36,.55);--k-ndim3:rgba(10,14,36,0);--k-lamp:rgba(255,196,80,.5);--k-shcard:rgba(27,26,23,.45);--k-wh20:rgba(255,255,255,.2);--f-d:inherit;--rad:22px;display:grid;gap:14px;max-width:720px;margin:0 auto;padding:12px 0 40px;color:var(--k-ink)}
+.bm{--k-bg:#FFFBF2;--k-card:#FFFFFF;--k-ink:#1B1A17;--k-mute:#615C52;--k-line:#E7E0CF;--k-chip:#F1ECDF;--k-white:#FFFFFF;--k-black:#000;--k-brand:#F5B400;--k-brand-d:#C98F00;--k-brand-l:#FFF1C2;--k-brand-ink:#3A2E00;--k-dark:#1F1D19;--k-dark3:#3A362E;--k-dark-tx:#CFC8B8;--k-wash:rgba(255,255,255,.72);--k-sh:rgba(0,0,0,.22);--k-night:#0E1430;--k-ndim1:rgba(10,14,36,.92);--k-ndim2:rgba(10,14,36,.55);--k-ndim3:rgba(10,14,36,0);--k-lamp:rgba(255,196,80,.5);--k-shcard:rgba(27,26,23,.45);--k-wh20:rgba(255,255,255,.2);--f-d:inherit;--rad:22px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;max-width:1180px;margin:0 auto;padding:12px 0 40px;color:var(--k-ink)}
 .bm .m_sm{font-size:.7812rem;color:var(--k-mute);font-weight:700}
 .bm .m_cd{background:var(--k-card);border:1.5px solid var(--k-line);border-bottom-width:4px;border-radius:var(--rad);padding:11px 12px}
 .bm .m_row{display:flex;align-items:center;gap:10px;min-width:0;width:100%}
@@ -64,3 +64,17 @@
 .bm .m_greet.m_im .m_fact{background:color-mix(in srgb,var(--k-white) 92%,transparent)}
 .bm .m_pt{position:relative;overflow:hidden}
 .bm .m_pt.m_pim>b,.bm .m_pt.m_pim>span{max-width:calc(100% - 56px)}
+
+/* veb maket (egasi: Mini App telefon ustuni emas, vebga moslab): keng 12 ustunli to'r, telefonda bitta ustun */
+.bm .m_greet{grid-column:1/6;grid-row:1}
+.bm .m_hero{grid-column:6/13;grid-row:1/3;padding:24px;gap:16px;justify-content:space-between}
+.bm .m_two{grid-column:1/6;grid-row:2}
+.bm .m_ser{grid-column:1/13}
+.bm .m_ways{grid-column:1/13;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.bm .m_way{display:grid;justify-items:start;gap:4px;padding:18px;border-radius:22px;background:#fff;border:2px solid var(--k-ink);box-shadow:0 4px 0 var(--k-ink);color:var(--k-ink);text-decoration:none;transition:transform .2s}
+.bm .m_way:hover{transform:translateY(-3px)}
+.bm .m_way img{width:84px;height:84px;object-fit:contain;margin-bottom:6px}
+.bm .m_way b{font-size:1.25rem}.bm .m_way small{color:var(--k-mute);font-size:.9375rem}
+.bm .m_hero .m_big{font-size:clamp(2rem,3.4vw,3rem);line-height:1.05}
+.bm .m_hero .m_path{margin:8px 0}
+@media(max-width:900px){.bm>*{grid-column:1/-1!important;grid-row:auto!important}.bm .m_ways{grid-template-columns:repeat(2,minmax(0,1fr))}.bm .m_hero{padding:16px}}
