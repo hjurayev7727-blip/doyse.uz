@@ -24,7 +24,7 @@ const QA = ['zanjir', 'sorov'];   // ketma-ket savol-javob bosqichlari — bitta
 const ERR = { busy: 'Bu guruhda seminar ochiq. Avval uni yakunlang.', role: 'Bu guruh sizga biriktirilmagan.', type: 'Bu mavzuda savollar yetarli emas.', slow: 'Juda koʻp urinish. Birozdan keyin.', max: 'Chegaraga yetdi.',
   month: 'Bu oygi AI limiti tugadi.', budget: 'AI byudjeti bu oy uchun tugadi.', limit: 'AI: biroz kuting.', off: 'AI hozircha oʻchiq.', goal: 'Maqsadni toʻliqroq yozing.', id: 'Topilmadi.',
   until: 'Muddat notoʻgʻri.', gid: 'Bu mavzuda vazifa uchun mashq topilmadi.', lim: 'Sinflar soni chegaraga yetdi.', nom: 'Sinf nomi kamida 3 harf.', noust: 'Ustoz maqomi kerak.', auth: 'Qayta kiring.', noadmin: 'Telegram akkauntingiz ulanmagan.' };
-let DR = null, DRL = 0, RUNS = null, RUL = 0, RM = {}, SHELF = 0, EF = null, SVT = 0, TKT = 0, QK = {}, SELL = null, RVIEW = 'd', RTAG = '', VIDS = null, VIDL = 0, DRAWN = 0;
+let DR = null, DRL = 0, RUNS = null, RUL = 0, RM = {}, SHELF = 0, STAB = 0, SHALL = 0, EF = null, SVT = 0, TKT = 0, QK = {}, SELL = null, RVIEW = 'd', RTAG = '', VIDS = null, VIDL = 0, DRAWN = 0;
 
 const sg = (t, name, n, x) => ({ t, name, n, ...x });
 const TPL = {
@@ -123,7 +123,7 @@ const SH = ['Oʻyinlar', 'Kazuslar', 'Metodikalar', 'Tayyor darslar'];
 const OYIM = new Set(['ana', 'bal', 'byuro', 'court', 'dalil', 'fish', 'gold', 'hang', 'juft', 'kodeks', 'maze', 'mill', 'mole', 'norma', 'ord', 'plane', 'quiz', 'race', 'surv', 'tas', 'tower', 'xot', 'yol']);
 function shelf() {
   const card = (c, ic, h, p, ft, im) => `<div class="stu-card stu-lib"><div class="stu-cv${im ? ' stu-cvi' : ''}" style="--c:var(--stu-${c})${im ? `;--im:url(/sayt/r17/${im}.webp?v=${IMH})` : ''}">${im ? '' : I(IC[ic], 34)}</div><b>${h}</b><small>${p}</small><div class="stu-ft">${ft}</div></div>`, add = v => B('sm', act('addlib', v), `${I(IC.plus, 16)}Darsga qoʻshish`);
-  if (SHELF === 0) return `<div class="stu-gg">${kinds().map(t => `<button class="stu-gt${OYIM.has(t[0]) ? ' stu-im' : ''}"${OYIM.has(t[0]) ? ` style="--im:url(/sayt/oyin/${t[0]}.webp?v=${IMH})"` : ''} ${act('addlib', `zanjir|${t[0]}|${t[2]}|${t[5] || 8}`)}>${wt(t[0], 1).replace('<div class="stu-wi">', `<span class="stu-gi" style="--c:${A.col[t[0]]}">${t[1]}</span><div class="stu-wi">`)}<span class="stu-gp"><b>${esc(t[2])}</b><small>${esc(t[3])}</small></span></button>`).join('')}</div>` +
+  if (SHELF === 0) return `<div class="stu-gg">${(SHALL ? kinds() : kinds().slice(0, 6)).map(t => `<button class="stu-gt${OYIM.has(t[0]) ? ' stu-im' : ''}"${OYIM.has(t[0]) ? ` style="--im:url(/sayt/oyin/${t[0]}.webp?v=${IMH})"` : ''} ${act('addlib', `zanjir|${t[0]}|${t[2]}|${t[5] || 8}`)}>${wt(t[0], 1).replace('<div class="stu-wi">', `<span class="stu-gi" style="--c:${A.col[t[0]]}">${t[1]}</span><div class="stu-wi">`)}<span class="stu-gp"><b>${esc(t[2])}</b><small>${esc(t[3])}</small></span></button>`).join('')}</div><div class="stu-more">${B('wh', act('shall'), SHALL ? 'Kamroq koʻrsat' : `Hamma oʻyinlar (${kinds().length})`)}</div>` +
     `<p class="stu-mu">Oʻz mashqingiz: <a href="#/yarat">yaratish</a> · <a href="#/creator">mashqlarim</a></p>`;
   if (SHELF === 1) { const set = cur()?.set || '', K = Object.entries(KZ3).sort((a, c) => (`${c[1].fan}-${c[1].t}` === set) - (`${a[1].fan}-${a[1].t}` === set));
     return `<div class="stu-grid">${card('kazus', 'kazus', 'Oʻz kazusingiz', 'Matni doskada chiqadi', add('kazus||Kazus muhokamasi|12'))}${K.map(([id, k]) => card('kazus', 'kazus', esc(k.title), esc(k.mavzu || ''), add(`kazus|${id}|${k.title}|${k.min || 10}`), window.R17?.k[id] ? 'k-' + id : '')).join('')}</div>`; }
@@ -131,9 +131,8 @@ function shelf() {
   return `<div class="stu-grid">${[['toliq', 'zanjir', 'Oʻyinli dars', '7 bosqich · 50 daqiqa'], ['maruza', 'notes', 'Tushuntirish darsi', 'Notes, video, kazus'], ['nazorat', 'nazorat', 'Nazorat darsi', 'Isitish, nazorat, kazus'], ['klassik', 'kazus', 'Klassik seminar', 'Quiz · Duel · Verdikt']]
     .map(([k, c, h, p]) => card(c, 'tpl', h, p, B('sm', act('tplnew', k), `${I(IC.play, 16)}Shu ssenariy bilan`))).join('')}</div>`;
 }
-function bank() { mkWait(/^#\/ustoz\/?$/); const F = fans7().map(f => f.id), T = TP.filter(t => F.includes(t.fan)), q = T.reduce((a, t) => a + t.games.filter(g => g.type === 'quiz').reduce((b, g) => b + (g.n || 0), 0), 0);
-  return `<div class="stu-bank">${[[F.length, 'fan'], [T.length, 'mavzu'], [q, 'savol'], [kinds().length, 'oʻyin'], [MK?.metod?.length || '…', 'metodika']].map(([n, t]) => `<div><b>${n}</b><small>${t}</small></div>`).join('')}</div>` +
-    `<div class="stu-card stu-aic">${XD('oylayapti', 64)}<input id="stu-aiq" maxlength="400" placeholder="Dars maqsadi: masalan, zaruriy mudofaa chegarasini oʻyin va kazus bilan mustahkamlash">${B('nv', act('aigo'), `${I(IC.ai)}AI tuzsin`)}<small>AI bankdagi savol va kazuslardan ${cur() ? `«${esc(cur().nm)}» tasmasini` : 'tasma'} yigʻadi${DR.ai ? ` · oylik limit ${DR.ai.used} / ${DR.ai.lim}` : ''}</small></div>`; }
+function bank() { mkWait(/^#\/ustoz\/?$/);
+  return `<div class="stu-card stu-aic">${XD('oylayapti', 64)}<span class="stu-aiw"><b>Qaysi mavzuda dars tuzamiz?</b><input id="stu-aiq" maxlength="400" placeholder="Masalan: zaruriy mudofaa chegarasini oʻyin va kazus bilan mustahkamlash">${DR.ai ? `<small>Oylik limit: ${DR.ai.used} / ${DR.ai.lim}</small>` : ''}</span>${B('nv', act('aigo'), `${I(IC.ai)}AI tuzsin`)}</div>`; }
 
 /* ----- BOSH SAHIFA (namuna v2, 14.11): oqim → dars va doska → Darslarim → Kutubxona → Natijalar → Guruhlar ----- */
 const tile = (l, s) => s.t === 'zanjir' ? `<a class="stu-st" href="#/ustoz/dars/${l.id || ''}">${wt(s.k, 1).replace('<div class="stu-wi">', `<span class="stu-gi" style="--c:${A.col[s.k]}">${A.ic[s.k]}</span><div class="stu-wi">`)}<span class="stu-gp"><b>${esc(s.name)}</b><small>${s.n} savol</small></span></a>`
@@ -149,20 +148,20 @@ function podium() { const r = RUNS?.find(x => x.rows.length); if (!r) return '';
   const T = r.rows.slice(0, 3), ord = [[1, 'q2'], [0, 'q1'], [2, 'q3']].filter(([i]) => T[i]);
   return `<div class="stu-card stu-pod">${wtTown()}<b class="stu-lbl">${esc(r.nm)} · shohsupa</b><div class="stu-p3">${ord.map(([i, c]) => `<div class="stu-${c}">${A.per(T[i].n, i ? 'togri' : 'golib', 68, !i)}<small>${esc(String(T[i].n).split(' ')[0])} · ${T[i].b}%</small><span>${i + 1}</span></div>`).join('')}</div></div>`; }
 function home() {
-  ruLoad(); const L = DR.les, C = clsAll(), t = cur(), live = !!t?.id && DR.live?.id === t.id, lv = DR.live && lesOf(DR.live.id), r0 = RUNS?.[0], step = !t ? 0 : !lv && r0?.les === t.id && Date.now() - r0.ts < 36e5 ? 2 : 1;   // keyingi qadam: tuzish → boshlash → (yaqinda tugagan bo'lsa) natija
-  const flow = `<div class="stu-flow">${[['Dars tuzing', 'Mavzu → tayyor tasma'], ['Boshlang', 'Doskada kod, telefonlarda oʻyin'], ['Natijani koʻring', 'Ball, shohsupa, vazifa']].map(([h, p], i) => `<div${i === step ? ' class="stu-on"' : ''}><b>${i + 1}</b><span>${h}<small>${p}</small></span></div>`).join('')}</div>`;
-  const card = t ? `<div class="stu-meta">${setN(t.set) ? tab(esc(setN(t.set)), 0, act('topic')) : tab('Mavzuni tanlash', 0, act('topic'))}${chip(`${total(t)} daqiqa`)}${tagsOf(t)}</div><h1>${esc(t.nm)}</h1><div class="stu-strip">${t.sg.map(s => tile(t, s)).join('')}</div>` +
+  ruLoad(); const L = DR.les, C = clsAll(), t = cur(), live = !!t?.id && DR.live?.id === t.id, lv = DR.live && lesOf(DR.live.id);
+  const card = t ? `<div class="stu-meta">${setN(t.set) ? tab(esc(setN(t.set)), 0, act('topic')) : tab('Mavzuni tanlash', 0, act('topic'))}${chip(`${total(t)} daqiqa`)}${tagsOf(t)}</div><h1>${esc(t.nm)}</h1>${mini(t)}` +
     `<div class="stu-cta">${B('lg', act('air'), `${I(IC.play)}${live ? 'Davom etish' : 'Boshlash'}`)}${t.id ? `<a class="stu-b stu-wh" href="#/ustoz/dars/${t.id}">Tasmani ochish</a>` : ''}${B('nv', act('quick'), `${I(IC.bolt)}Tezkor oʻyin`)}</div>`
     : `<h1>Birinchi darsni tuzamiz</h1><p class="stu-mu">Mavzuni tanlang — oʻyinlar, kazus va vazifadan iborat tasma oʻzi tuziladi.</p><div class="stu-cta">${B('lg', act('new'), `${I(IC.plus)}Yangi dars`)}${B('nv', act('quick'), `${I(IC.bolt)}Tezkor oʻyin`)}</div>`;
   const les = l => { const r = lastRun(l), k = k0(l); return `<button class="stu-card stu-lc${l === t ? ' stu-cur' : ''}" ${act('pickl', DR.les.indexOf(l))}>${k ? wt(k, 1) : wtTown()}<span class="stu-lcb"><small>${r ? `Oxirgi: ${dt(r.ts)}` : 'Hali oʻtilmagan'}</small><b>${esc(l.nm)}</b><span class="stu-tags">${tagsOf(l)}</span>${mini(l)}` +
     (r ? `<small>${r.n} kishi · aniqlik ${r.acc}%</small>${bar(r.acc)}` : `<small>${l.sg.length} bosqich · ${total(l)} daqiqa</small>`) + '</span></button>'; };
   return `<div class="stu${DRAWN++ ? ' stu-still' : ''}">${lv && lv !== t ? `<div class="stu-onair">${chip('Davom etmoqda', 'live')}<b>${esc(lv.nm)}</b><a class="stu-b stu-sm" href="#/ustoz/efir/${lv.id}">Doskaga qaytish</a></div>` : ''}
-<section class="stu-first">${flow}<div class="stu-hero"><div class="stu-card stu-les0">${card}</div>${board(t)}</div></section>
-<section><div class="stu-sh"><h2>Telefonsiz dars</h2></div>${window.TLF.tiles()}</section>
-<section><div class="stu-sh"><h2>Darslarim</h2>${B('', act('new'), `${I(IC.plus)}Yangi dars`)}</div><div class="stu-row">${L.map(les).join('')}<button class="stu-card stu-lc stu-new" ${act('new')}><span class="stu-plus">${I(IC.plus, 32)}</span><b>Yangi dars</b><small>Mavzu → tayyor tasma</small></button></div></section>
-<section><div class="stu-sh"><h2>Kutubxona</h2></div>${bank()}<div class="stu-tabs">${SH.map((x, i) => tab(x, i === SHELF, act('shelf', i))).join('')}</div>${shelf()}</section>
-<section><div class="stu-sh"><h2>Natijalar</h2></div><div class="stu-res"><div>${natList()}</div>${podium()}</div></section>
-<section><div class="stu-sh"><h2>Guruhlar</h2>${US7?.ust ? B('wh', act('newcls'), `${I(IC.plus)}Yangi sinf`) : ''}</div><div class="stu-grid">${C.map(c => `<a class="stu-card stu-cls stu-hv" href="#/ustoz/xona/${urlC(c.id)}"><span class="stu-heads">${[0, 1, 2, 3, 4, 5, 6].map(i => A.per(c.nom + i, 'salom', 54)).join('')}</span><b>${esc(c.nom)}</b><small>${c.uni ? 'Universitet guruhi' : fanOf8(c.fan)}</small><span class="stu-b stu-sm stu-nv">${I(IC.door, 16)}Guruh xonasi</span></a>`).join('') || `<p class="stu-mu">Hali sinf yoʻq — sinf oching, talabalar havola yoki QR bilan qoʻshiladi.</p>${B('sm', act('newcls'), 'Sinf ochish')}`}</div></section></div>`;
+<div class="stu-tabs stu-top">${['Dars', 'Natijalar', 'Guruhlar'].map((x, i) => tab(x, i === STAB, act('stab', i))).join('')}</div>
+${STAB === 0 ? `<section class="stu-first">${bank()}<div class="stu-hero${live ? '' : ' stu-solo'}"><div class="stu-card stu-les0">${card}</div>${live ? board(t) : ''}</div></section>
+<section><div class="stu-sh"><h2>Darslarim</h2></div><div class="stu-row">${L.map(les).join('')}<button class="stu-card stu-lc stu-new" ${act('new')}><span class="stu-plus">${I(IC.plus, 32)}</span><b>Yangi dars</b><small>Mavzu → tayyor tasma</small></button></div></section>
+<section><div class="stu-sh"><h2>Oʻyinlar va materiallar</h2></div><div class="stu-tabs">${SH.map((x, i) => tab(x, i === SHELF, act('shelf', i))).join('')}</div>${shelf()}</section>
+<section><div class="stu-sh"><h2>Telefonsiz dars</h2></div>${window.TLF.tiles()}</section>`
+: STAB === 1 ? `<section class="stu-first"><div class="stu-res"><div>${natList()}</div>${podium()}</div></section>`
+: `<section class="stu-first"><div class="stu-sh"><h2>Guruhlar</h2>${US7?.ust ? B('wh', act('newcls'), `${I(IC.plus)}Yangi sinf`) : ''}</div><div class="stu-grid">${C.map(c => `<a class="stu-card stu-cls stu-hv" href="#/ustoz/xona/${urlC(c.id)}"><span class="stu-heads">${[0, 1, 2, 3, 4, 5, 6].map(i => A.per(c.nom + i, 'salom', 54)).join('')}</span><b>${esc(c.nom)}</b><small>${c.uni ? 'Universitet guruhi' : fanOf8(c.fan)}</small><span class="stu-b stu-sm stu-nv">${I(IC.door, 16)}Guruh xonasi</span></a>`).join('') || `<p class="stu-mu">Hali sinf yoʻq — sinf oching, talabalar havola yoki QR bilan qoʻshiladi.</p>${B('sm', act('newcls'), 'Sinf ochish')}`}</div></section>`}</div>`;
 }
 
 /* ----- TASMA MUHARRIRI ----- */
@@ -320,7 +319,7 @@ const ACT = {
   runcsv: () => { const r = QK.run; csvSave(`${r.nm}-${new Date(r.ts).toISOString().slice(0, 10)}`, [['Talaba', 'Ball', 'Toʻgʻri', 'Jami'], ...r.rows.map(p => [p.n + (p.tg ? '' : ' (mehmon)'), p.b, p.ok, p.tot])]); },
   rundel: v => { uiAsk('Bu natija oʻchirilsinmi? Qaytarib boʻlmaydi.', { ok: 'Oʻchirish', danger: 1 }).then(y => { if (y) api({ a: 'web.dars.run.del', token: SES, id: v }).then(() => { closeAll(); RUNS = null; redraw(); }); }); },
   // kutubxona va guruhlar
-  shelf: v => { SHELF = +v; redraw(); }, newcls: () => mNewCls(), reload: v => { delete RM[v]; rmLoad(v, 1); route(); },
+  shelf: v => { SHELF = +v; redraw(); }, stab: v => { STAB = +v; redraw(); }, shall: () => { SHALL = SHALL ? 0 : 1; redraw(); }, newcls: () => mNewCls(), reload: v => { delete RM[v]; rmLoad(v, 1); route(); },
   stu: v => { const [id, i] = v.split('|'), R = RM[id], r = R.rows[+i];
     M(`<div class="stu-st">${A.per(r.name, 'salom', 96)}<div><h3>${esc(r.name)}</h3><p class="stu-mu">${r.avg == null ? 'Natija yoʻq' : `Oʻrtacha ${r.avg}`}</p></div></div><div class="stu-bars">${r.c.map(x => `<i style="background:${x == null || x < 0 ? 'var(--stu-h0)' : ring(x)};height:${x == null ? 6 : x < 0 ? 30 : Math.max(8, x)}%"></i>`).join('')}</div>` +
       `<ul class="stu-ul">${R.cols.map((c, j) => `<li><span>${esc(c.title)} · ${colD(c)}</span><b>${r.c[j] == null ? '—' : r.c[j] < 0 ? '✓' : r.c[j]}</b></li>`).reverse().slice(0, 12).join('')}</ul>${r.n && id[0] === 'c' ? B('sm wh', act('kick', `${id}|${r.n}`), 'Sinfdan chiqarish') : ''}`); },

@@ -144,10 +144,6 @@
 .stu-wt{position:relative;overflow:hidden;isolation:isolate}
 .stu-wt>.stu-wi{position:absolute;left:0;top:0;width:calc(100% / var(--k,.2));height:calc(100% / var(--k,.2));transform:scale(var(--k,.2));transform-origin:0 0}
 .stu-wt .o3bg{position:absolute;inset:0}.stu-hush .o3bg *{animation-play-state:paused!important}.stu-gt:hover .stu-hush .o3bg *,.stu-lc:hover .stu-hush .o3bg *{animation-play-state:running!important}
-.stu-flow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 18px}
-.stu-flow div{display:flex;align-items:center;gap:12px;background:var(--c-surface);border:1px solid var(--c-line-2);border-radius:18px;padding:10px 14px;font-weight:800}
-.stu-flow b{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#F5B400;color:#1D1C19;border:1px solid var(--c-line-2)}
-.stu-flow small{display:block;font-weight:600;color:var(--c-muted);font-size:.7812rem}.stu-flow .stu-on{background:var(--c-surface-2)}
 .stu-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:22px;align-items:stretch}
 .stu-les0{padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}.stu-les0 h1{font-size:clamp(1.75rem,3.2vw,2.625rem)}
 .stu-les0 .stu-meta{display:flex;flex-wrap:wrap;gap:8px}.stu-les0 .stu-meta .stu-tab{max-width:100%;white-space:normal;text-align:left;padding:4px 12px;font-size:.8125rem}
@@ -171,8 +167,6 @@
 .stu-lc>.stu-wt{height:116px;--k:.24;border-bottom:3px solid var(--stu-ink)}.stu-lcb{padding:14px;display:flex;flex-direction:column;gap:8px}.stu-lcb b{font-size:1.1875rem;font-weight:900;line-height:1.15}.stu-lcb small{color:var(--c-muted);font-size:.8125rem}
 .stu-lc.stu-cur{outline:4px solid #F5B400;outline-offset:3px}
 .stu-lc.stu-new{width:200px;align-items:center;justify-content:center;gap:10px;border-style:dashed;background:var(--c-surface-2);box-shadow:none;padding:16px}
-.stu-bank{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:16px}.stu-bank div{padding:14px 16px;border:1px solid var(--c-line-2);border-radius:18px;background:var(--c-surface)}
-.stu-bank b{display:block;font-size:1.875rem;font-weight:900;line-height:1}.stu-bank small{color:var(--c-muted);font-weight:700}
 .stu-aic{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:16px;background:linear-gradient(120deg,#ECEBE9,#EFEEEC);margin-bottom:22px;color:#1D1C19}
 .stu-aic .xd{width:64px;height:64px}.stu-aic input{border:2px solid rgba(29,28,25,.2);border-radius:14px;padding:13px 14px;font:inherit;background:#fff;color:#1D1C19;min-width:0}.stu-aic small{grid-column:2/4;color:#57534C;margin-top:-6px}
 .stu-gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;margin-bottom:10px}
@@ -186,8 +180,8 @@
 .stu-p3 span{width:100%;border:1px solid var(--c-line-2);border-bottom:0;border-radius:12px 12px 0 0;text-align:center;font-weight:900;font-size:1.375rem;padding-top:6px}
 .stu-q1 span{height:96px;background:#FFD23F}.stu-q2 span{height:70px;background:#E5E7EB}.stu-q3 span{height:52px;background:#F2B27A}
 .stu-p3 small{font-weight:800;font-size:.7812rem;background:#fff;border-radius:8px;padding:0 6px}
-@media (max-width:980px){.stu-hero,.stu-res{grid-template-columns:1fr}.stu-bank{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:640px){.stu-flow{gap:6px}.stu-flow div{padding:6px 8px;gap:6px;font-size:.8125rem;flex-direction:column;text-align:center}.stu-flow small{display:none}.stu-flow b{width:28px;height:28px}.stu-bank{grid-template-columns:repeat(2,1fr)}.stu-aic{grid-template-columns:1fr}.stu-aic .xd{display:none}.stu-aic small{grid-column:auto}
+@media (max-width:980px){.stu-hero,.stu-res{grid-template-columns:1fr}}
+@media (max-width:640px){.stu-aic{grid-template-columns:1fr}.stu-aic .xd{display:none}.stu-aic small{grid-column:auto}
  .stu-gg{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stu-gt>.stu-wt{height:84px}.stu-gt .stu-gp b{font-size:.9062rem}.stu-les0 .stu-cta .stu-b.stu-lg{width:100%}.stu-dk{min-height:300px}.stu-lc{width:240px}}
 /* tor ekranda sarlavha: faqat faol rol (bosilsa — hammasi) */
 @media (max-width:520px){html:root body header.tb .nav8.nv4:has(.cur4):not(.stu-open) .rb4:not(.cur4){display:none!important}html:root body header.tb .nav8.nv4.stu-open{flex-wrap:wrap!important}html:root body header.tb .nav8.nv4 .rb4{flex:0 0 auto!important;white-space:nowrap}}
@@ -195,7 +189,7 @@
 @media (min-width:861px){.stu-res .stu-run{grid-template-columns:82px minmax(0,1fr) 64px 90px 46px}.stu-res .stu-run b{font-size:.9062rem}}
 @media (max-width:520px){.stu-dr{grid-template-columns:1fr}.stu-qrb{max-width:none;flex-direction:row;justify-content:center}.stu-res .stu-run{min-width:0}}
 .stu-grid{grid-template-columns:repeat(auto-fill,minmax(min(270px,100%),1fr))}
-@media (max-width:400px){.stu-flow div{font-size:.75rem;word-break:keep-all;overflow-wrap:normal}}
+@media (max-width:400px){}
 @keyframes stupop{from{opacity:0;transform:translateY(16px) scale(.94)}}@keyframes stuidle{50%{transform:translateY(-6px)}}@keyframes stusway{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}@keyframes stutw{50%{opacity:.35}}@keyframes stublink{50%{opacity:.2}}
 @media (max-width:860px){.stu{padding:0 12px 60px}.stu-stage .stu-in{grid-template-columns:1fr;padding:64px 14px 18px}.stu-stage .stu-dir{flex-direction:row;gap:10px;justify-content:center}.stu-stage .stu-dir .o3per{width:84px!important;height:84px!important}.stu-stage .stu-say{margin:0}
  .stu-room{padding:16px 10px 22px}.stu-room .stu-desks{grid-template-columns:repeat(4,1fr);gap:14px 6px}.stu-room .stu-desk .o3per{width:48px!important;height:48px!important}.stu-b.stu-lg{width:100%}.stu-ai{grid-template-columns:1fr}
@@ -205,3 +199,10 @@
 .stu-gt.stu-im .stu-wt{background:var(--im) center/cover no-repeat !important}
 .stu-gt.stu-im .stu-wi{display:none !important}
 .stu-cv.stu-cvi{background:var(--im) center/cover no-repeat !important;min-height:120px}
+
+/* 20.11 (egasi polli): Studiya soddalashdi — yuqorida 3 tab, maqsad+AI birinchi, 6 ta o'yin + «Hammasi» */
+.stu-top{margin:4px 0 18px}.stu-top .stu-tab{padding:10px 22px;font-size:1rem}
+.stu-aic{grid-template-columns:auto 1fr auto;margin-bottom:18px}.stu-aiw{display:grid;gap:8px;min-width:0}.stu-aiw b{font-size:1.25rem}.stu-aiw small{grid-column:auto;margin:0}
+.stu-solo{grid-template-columns:1fr}.stu-solo .stu-les0 h1{font-size:1.75rem}
+.stu-more{display:flex;justify-content:center;margin:16px 0 4px}
+.stu .stu-first{padding-top:6px}
