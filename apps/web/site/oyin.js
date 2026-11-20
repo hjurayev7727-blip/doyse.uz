@@ -171,7 +171,7 @@ function tasnif(){var cats=G.cats,deck=shuffle(G.items),i=0,ok=0,BC=['#E9B44C','
 
 /* 3. xotira */
 function xotira(){var P=G.pairs,cards=shuffle(P.map(function(p,k){return {k:k,t:p[0],s:'a'}}).concat(P.map(function(p,k){return {k:k,t:p[1],s:'b'}}))),open1=null,busy=false,moves=0,found=0;
- pin.textContent='';var st=el('div','mst'),mv=el('div','','Yurish: 0'),fd=el('div','','Topildi: 0 / '+P.length);st.appendChild(mv);st.appendChild(fd);pin.appendChild(st);
+ pin.parentNode.scrollTop=0;pin.textContent='';var st=el('div','mst'),mv=el('div','','Yurish: 0'),fd=el('div','','Topildi: 0 / '+P.length);st.appendChild(mv);st.appendChild(fd);pin.appendChild(st);
  var g=el('div','mg');pin.appendChild(g);
  cards.forEach(function(c){var w=el('div','mc'),b=el('button');b.type='button';b.setAttribute('aria-label','Yopiq karta');var bk=el('span','bk');bk.innerHTML='<svg viewBox="0 0 32 32"><path d="M11 9h5.5a7 7 0 0 1 0 14H11z" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>';var fc=el('span','fc'+(c.s=='b'?' b':''),c.t);b.appendChild(bk);b.appendChild(fc);w.appendChild(b);g.appendChild(w);c.w=w;c.b=b;
   b.onclick=function(){if(busy||w.classList.contains('up')||w.classList.contains('done'))return;S.flip();w.classList.add('up');b.setAttribute('aria-label',c.t);
