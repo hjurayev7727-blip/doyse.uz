@@ -44,6 +44,7 @@ D.prepare('INSERT INTO mem (pk, tg, fan, gr, name, ts) VALUES (?, ?, ?, ?, ?, ?)
 await grantDays(S({}), 'u:501:jh', 5, 'admin'); await settle();
 ok(got.length === 0 && !D.prepare("SELECT 1 FROM kv WHERE k LIKE 'apq_%'").get(), 'sozlamasiz — jim');
 ok((await apSync(S({ APLUS_URL: URL0, APLUS_SSO_SECRET: 'qisqa' }), 501)) === null, 'qisqa sir — jim');
+ok((await apSync(S({ APLUS_URL: URL0, APLUS_SSO_SECRET: SEC, APLUS_RO: '1' }), 501)) === null && got.length === 0, 'APLUS_RO=1 — A+ ga yozilmaydi');
 
 // 2) admin kun qo'shdi → holat yuboriladi, imzo to'g'ri
 await grantDays(S(), 'u:501:jh', 5, 'admin'); await settle();

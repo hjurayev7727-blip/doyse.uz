@@ -19,9 +19,10 @@ sub(r'^database_name = "doyse"$', 'database_name = "doyse-sinov"')
 sub(r'^database_id = "[0-9a-f-]{36}"$', f'database_id = "{d1}"')
 sub(r'^bucket_name = "doyse-video"$', 'bucket_name = "doyse-video-sinov"')
 sub(r'^crons = \[.*\]$', 'crons = []')
+sub(r'^APLUS_URL = .*$', 'APLUS_URL = "https://aplus-preview.hjurayev7727.workers.dev"\nAPLUS_RO = "1"')   # 20.11 (A varianti): Sertifikat A+ preview dan o'qiydi; yozuv qulfi (apsync, web.aplus). APLUS_SSO_SECRET — alohida: wrangler secret put (sinov worker)
 sub(r'^APP_URL = .*$', 'APP_URL = "https://sinov.doyse.uz"\nEXTRA_ORIGIN = "https://sinov.doyse.uz"\nMUTE = "1"\nPAYME_TEST = "1"\nAI_MOCK = "1"')   # 20.11: sinovda AI kaliti yo'q — AI tuzsin/kazus namuna javob qaytaradi (kod faqat APP_URL != prod bo'lganda ruxsat beradi)
 t = re.sub(r'^MINI_URL = .*\n', '', t, flags=re.M)   # 15.11: sinov boti eskicha sinov.doyse.uz/talaba ni ochadi (mini.doyse.uz — prod)
-for k in ['PAYME_LIVE', 'HAMJAMIYAT_CHAT_ID', 'HUB_URL', 'HUB_ANON_KEY', 'APLUS_URL', 'APLUS_PAYME_URL', 'ILMIY_PAYME_URL']:
+for k in ['PAYME_LIVE', 'HAMJAMIYAT_CHAT_ID', 'HUB_URL', 'HUB_ANON_KEY', 'APLUS_PAYME_URL', 'ILMIY_PAYME_URL']:
     sub(rf'^{k} = .*\n', '')
 t = t.rstrip('\n') + f'\n\n# 20.11 (egasi polli): sinovda Telegram orqali kirish — kirish so\'rovlari (wl_) prod bazasida, bot ularni tasdiqlaydi. Boshqa hech narsa bu bog\'lama orqali o\'qilmaydi/yozilmaydi (sayt.mjs lk()).\n[[d1_databases]]\nbinding = "LOGIN_DB"\ndatabase_name = "doyse"\ndatabase_id = "{PROD_D1}"\n'
 assert 'doyse.uz' not in re.sub(r'#.*', '', t).replace('sinov.doyse.uz', '').replace('zone_name = "doyse.uz"', ''), 'sinov sozlamasida prod manzili qoldi'

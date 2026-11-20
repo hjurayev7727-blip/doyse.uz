@@ -25,7 +25,7 @@ async function send(env, body) {
     return r.ok && (await r.json().catch(() => null))?.ok === 1;
   } catch { return false; }
 }
-const on = env => Boolean(env?.APLUS_URL && env.APLUS_SSO_SECRET?.length >= 32);
+const on = env => Boolean(env?.APLUS_URL && env.APLUS_SSO_SECRET?.length >= 32 && env.APLUS_RO !== '1');   // 20.11: sinov A+ prod bazasini faqat o'qiydi (APLUS_RO=1) — Premium holati A+ ga yozilmaydi
 
 // Bir marta yuboradi; muvaffaqiyatsiz — navbatga (oldingi cut belgisi saqlanadi). true — A+ qabul qildi yoki yuboradigan narsa yo'q
 export async function apPush(S, tg, cut = false, ref = null) {

@@ -16,7 +16,7 @@ import { obGet } from './onboard.mjs';
 import { fioUsed, nameOfTg } from './fio.mjs';
 import { aplusAdopt } from './apbor.mjs';
 import { stokGet } from './stok.mjs';
-import { APLUS_ACTIONS, APLUS_FORWARD_KEYS } from '@doyse/api/actions';
+import { APLUS_ACTIONS, APLUS_FORWARD_KEYS, APLUS_RO_OK } from '@doyse/api/actions';
 
 const MIN = 60e3, DAY = 864e5;
 const TYPES = ['quiz', 'tasnif', 'xotira'];
@@ -184,6 +184,7 @@ export const PUBLIC_SAYT = {
     const s = await who(S, b.token); if (!s) return { err: 'auth' };
     const env = S.env || {}; if (!env.APLUS_URL || !env.APLUS_SSO_SECRET) return { err: 'off' };
     const a = String(b.x || ''); if (!APLUS_ACTIONS.includes(a)) return { err: 'action' };
+    if (env.APLUS_RO === '1' && !APLUS_RO_OK.includes(a)) return { err: 'ro' };   // sinov: A+ prod bazasiga yozuv yo'q
     const body = { tg: s.tg, name: s.name, a, doyse_premium: !!(await premiumOwn(S, s.tg)) };   // bitta Premium: DOYSE obunasi A+ ni ham ochadi
     for (const k of APLUS_FORWARD_KEYS) if (b[k] !== undefined) body[k] = b[k];
     try {

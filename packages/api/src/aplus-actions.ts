@@ -8,6 +8,9 @@ export const APLUS_ACTIONS = [
   "diag.start", "mock.random", "contest.seen", "ai.explain", "ai.regrade", "report", "premium.payme", "promo", "game.set", "game.done",
 ] as const;
 
+// 20.11: APLUS_RO=1 (sinov, A+ prod bazasiga ulangan) — faqat shu amallar o'tadi; start/save/finish/answer/join/payme/report/promo/ai.* va boshqa yozuvchilar bloklanadi
+export const APLUS_RO_OK = ["home", "dars.home", "dars.material", "dars.read", "mashq.home", "rating", "league", "contests", "results"] as const;
+
 export const APLUS_FORWARD_KEYS = [
   "variant", "id", "attempt", "q", "response", "ms", "group", "option", "full_name", "phone", "data", "slug", "period", "question", "message", "plan", "code", "back", "answers",
 ] as const;
