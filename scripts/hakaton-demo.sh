@@ -23,6 +23,7 @@ if [ ! -d "$P" ]; then
   d1 --file schema.sql
   for m in migrate_v9.sql migrate_v10.sql migrate_v10b.sql migrate_v11.sql migrate_v12.sql migrate_v13.sql migrate_v20.sql migrate_v31.sql migrate_v34_tgmsg.sql migrate_v35_audit.sql; do d1 --file "$m"; done
   d1 --file test/seed.sql
+  d1 --file "$ROOT/scripts/hakaton-demo/kurslar.sql"   # Kurslar katalogi (ak_list, ak_c_, ak_l_ — faqat kontent, 20.11 zaxirasidan)
   d1 --command "INSERT OR REPLACE INTO tg_user (tg,r,st,lang,name,ts,blocked) VALUES (9103,'t','ok','uz','Namuna Ustoz',0,0)"
 fi
 # XOH/KH/FH o'yin kontenti prodda R2 da — lokal R2 ga qo'yiladi (gate.sh dagi kabi)
