@@ -21,6 +21,21 @@
   }
   const ini = s => String(s || '?').trim().charAt(0).toUpperCase();
   const MINI = 'https://mini.doyse.uz/';
+  // 20.11 (12-poll): «Davom etish» (boshlangan mavzu) va «Tavsiya etilgan mavzular» (zaif natija, bo'lmasa yangi). Ma'lumot: talaba stoli bilan bir xil (TP, tpProg, myBest)
+  const fn = id => esc((typeof FANS !== 'undefined' && FANS[id] || [id])[0]);
+  function nextBlocks() {
+    if (typeof TP === 'undefined' || typeof tpProg !== 'function') return '';
+    const L = TP.filter(t => t.games && t.games.length).map(t => ({ t, d: tpProg(t) }));
+    const go = L.find(x => x.d[0] > 0 && x.d[0] < x.d[1]);
+    const best = t => { try { const b = t.games.map(g => typeof myBest === 'function' ? myBest(g)?.p : null).filter(p => p != null); return b.length ? Math.min(...b) : null; } catch { return null; } };
+    const weak = L.filter(x => x !== go && x.d[0] > 0 && (best(x.t) ?? 100) < 70);
+    const fresh = L.filter(x => x !== go && x.d[0] === 0);
+    const rec = [...weak, ...fresh].slice(0, 3);
+    const bar = d => `<span class="bm_bar"><i style="width:${Math.round(d[0] / d[1] * 100)}%"></i></span>`;
+    const goH = go ? `<a class="bm_card bm_go" href="#/talaba/dosye/t${go.t.k}"><small>${fn(go.t.fan)}</small><b>${esc(go.t.title)}</b>${bar(go.d)}<span class="bm_in">${go.d[0]} / ${go.d[1]} bosqich · <u>Davom etish ›</u></span></a>` : '<p class="bm_empty">Hali boshlangan mavzu yo‘q — pastdagi tavsiyadan boshlang.</p>';
+    const recH = rec.length ? rec.map(x => `<a class="bm_card bm_rc" href="#/talaba/dosye/t${x.t.k}"><small>${fn(x.t.fan)} · ${x.d[0] ? 'takrorlash' : 'yangi'}</small><b>${esc(x.t.title)}</b></a>`).join('') : '<p class="bm_empty">Tavsiyalar mashq qilganingizdan keyin chiqadi.</p>';
+    return `<section class="bm_sec"><h2 class="bm_h">Davom etish</h2>${goH}</section><section class="bm_sec"><h2 class="bm_h">Tavsiya etilgan mavzular</h2><div class="bm_rl">${recH}</div></section>`;
+  }
   function home() {
     load(); loadNear();
     const H = BG || {}, dt = H.dt || {}, N = dt.n || 10, done = !!dt.done, n = done ? N : Math.min(N, dt.answered || 0), st = H.streak || {}, P = H.pair, se = H.ser;
@@ -42,6 +57,7 @@
   <div class="m_two"><a class="m_cd m_pt m_pim" href="${MINI}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit"><i class="m_pi" aria-hidden="true" style="--im:url(sayt/mini/g-juft.webp)"></i><span class="m_duo"><i>${esc(ini(nm))}</i><em aria-hidden="true">${fire}</em>${P ? `<i>${esc(ini(P.name))}</i>` : '<i class="m_q">?</i>'}</span><b style="font-size:.9375rem">Juft seriya${P ? ' · ' + (P.n || 0) + ' kun' : ''}</b><span class="m_sm">${P ? esc(P.name) + ' bilan ›' : 'Do‘st toping — seriya birga o‘sadi ›'}</span></a>
    <a class="m_cd m_pt m_pim" href="#/profil" style="text-decoration:none;color:inherit"><i class="m_pi m_md" aria-hidden="true" style="--im:url(sayt/mini/n-top3.webp)"></i><span class="m_sm">Haftalik o‘rin</span>${NR && NR.place ? `<b class="m_n">#${NR.place}</b>${NR.place > 50 && NR.toTop50 > 0 ? `<span class="m_sm">TOP-50 ga ${typeof fmt === 'function' ? fmt(NR.toTop50) : NR.toTop50} XP ›</span>` : '<span class="m_sm m_up">TOP-50 dasiz ›</span>'}` : `<b class="m_n">—</b><span class="m_sm">${NR ? 'Bu hafta mashq qiling — reytingga kirasiz ›' : 'Yuklanmoqda…'}</span>`}</a></div>
   ${se ? `<a class="m_ser" href="${MINI}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit"><span class="m_lay m_bg" data-d="10" aria-hidden="true"></span><span class="m_lamp" aria-hidden="true"></span><span class="m_dim3" aria-hidden="true"></span><span class="m_lay m_dz" data-d="26" aria-hidden="true"><img src="sayt/mini/dz-yozadi.webp" alt=""></span><span class="m_k">KUNLIK SERIAL${se.ep ? ' · ' + se.ep + '-QISM' : ''}</span><b class="m_t">${esc(se.t || 'Kunlik serial')}</b><span style="font-weight:700;font-size:.8438rem;max-width:70%">${se.done ? 'Bugungi qism ko‘rildi' : se.ready === 0 || se.ready === false ? 'Keyingi qism tez orada' : 'Yangi qism tayyor'}</span><span class="m_eps" aria-hidden="true">${Array.from({ length: Math.min(12, tot) }, (_, k) => `<i class="${k < dn ? 'm_on' : ''}"></i>`).join('')}</span><span class="m_go3">${se.done ? 'Ko‘rish' : '▶ Davom etish'}</span><span class="m_shine"></span></a>` : ''}
+  <div class="bm_nx">${nextBlocks()}</div>
   <nav class="m_ways" aria-label="Bo‘limlar">${[['#/abituriyent', 'Sertifikat', 'Milliy sertifikatga kunlik reja', 'd-abituriyent'], ['#/talaba', 'Fanlar', 'Fan imtihonlari uchun mashq', 'd-talaba'], ['#/ekspert', 'Kurslar', 'Amaliyot uchun kurslar', 'd-ekspert'], ['#/ustoz', 'Studiya', 'Dars tuzing va o‘tkazing', 'd-ustoz']].map(([h, t, d, im]) => `<a class="m_way" href="${h}"><img src="sayt/wow/${im}.webp" alt="" width="120" height="120" loading="lazy"><b>${t}</b><small>${d}</small></a>`).join('')}</nav>
  </div>`;
   }
