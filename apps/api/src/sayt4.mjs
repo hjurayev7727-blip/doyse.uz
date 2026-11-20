@@ -2,7 +2,7 @@
 // kv: ugrep_<id> — shikoyatlar; aib_<YYYY-MM> — AI xarajati {usd, n}; aibn_<YYYY-MM> — byudjet tugagani haqida xabar yuborildi;
 //     aiq_<tg>_<kun> — foydalanuvchining kunlik AI so'rovlari.
 import Anthropic from '@anthropic-ai/sdk';
-import { who, oyinGet, oyinList } from './sayt.mjs';
+import { who, oyinGet, oyinList, topics } from './sayt.mjs';
 import { getUser } from './tg.mjs';
 import { issueToken, siteAdmin } from './auth.mjs';
 import { enqueue } from './outbox.mjs';
@@ -29,7 +29,7 @@ export async function rl(S, key, limit, win) {   // atomik: parallel so'rovlar h
 export const LEX_JK = 'https://lex.uz/docs/111457';   // O'zbekiston Respublikasi Jinoyat kodeksi (lex.uz)
 
 /* ---------- AI: Claude Sonnet 5.5 (133), oylik byudjet (134, 137), Lex.uz tekshiruvi (135, 136) ---------- */
-const MODEL = 'claude-sonnet-5-5', PRICE_IN = 2 / 1e6, PRICE_OUT = 10 / 1e6;   // $ / token (Sonnet 5.5: $2 / $10 per MTok)
+const MODEL = 'claude-sonnet-5-5', PRICE_IN = 2 / 1e6, PRICE_OUT = 10 / 1e6, CHAT_MODEL = 'claude-haiku-5-5', HAIKU_IN = 1 / 1e6, HAIKU_OUT = 5 / 1e6;   // Haiku narxi taxminiy (hisob biroz oshirib yoziladi)   // $ / token (Sonnet 5.5: $2 / $10 per MTok)
 const KIND = { quiz: 'q', bosh: 'q', gildirak: 'q', millioner: 'q', katak: 'q', quti: 'q', bahs: 'q', norma: 'nrm', omad: 'ord', tasnif: 'cat', guruh: 'cat', tf: 'tf', tartib: 'ord', anagram: 'word', kross: 'word', soz: 'word', xotira: 'pair', juft: 'pair' };
 const S_ = (props, req) => ({ type: 'object', additionalProperties: false, properties: props, required: req || Object.keys(props) });
 const STR = { type: 'string' }, INT = { type: 'integer' };
@@ -73,9 +73,11 @@ function material(src, b) {
 }
 const jkText = m => { const a = JK[String(m).replace(/[^0-9⁰¹²³⁴⁵⁶⁷⁸⁹]/g, '')]; return a ? a[0] + ': ' + a[1] : null; };
 function client(env) { return new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }); }
-export async function ask(env, system, user, schema) {
+export async function ask(env, system, user, schema, o = {}) {
   if (env.AI_MOCK === '1' && env.APP_URL !== 'https://doyse.uz') return mockAnswer(user, schema);   // faqat lokal sinov (launch.json)
-  const r = await client(env).beta.messages.create({
+  const r = await client(env).beta.messages.create(o.model ? {   // 20.11: suhbat — arzon model, kichik chiqish, zaxira model yo'q (API krediti tejaladi)
+    model: o.model, max_tokens: o.max || 700, output_config: { format: { type: 'json_schema', schema } }, system, messages: [{ role: 'user', content: user }]
+  } : {
     model: MODEL, max_tokens: 16000, betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default',   // xavfsizlik rad etsa — server boshqa modelda qayta ishlaydi
     output_config: { effort: 'medium', format: { type: 'json_schema', schema } },
     system, messages: [{ role: 'user', content: user }]
@@ -91,7 +93,27 @@ function mockAnswer(user, schema) {   // lokal: haqiqiy chaqiruvsiz, sxemaga mos
     : { title: 'AI namuna', cats: ['To‘g‘ri', 'Noto‘g‘ri'], items: [0, 1, 2, 3].map(i => ({ q: 'AI savol ' + (i + 1) + (user.includes('___') ? '' : ' ___'), o: ['To‘g‘ri', 'B', 'C', 'D'], c: 0, e: 'Izoh', m: i < 2 ? String(i + 1) : '', t: 'AI karta ' + i, w: ['jinoyat', 'jazo', 'sud', 'aybdor'][i], h: 'Ta’rif ' + i, a: 'Atama ' + i, b: 'Ta’rif ' + i })) };
   return { data, usage: { input_tokens: 3000, output_tokens: verify ? 600 : 2500 } };
 }
-export const cost = u => (u?.input_tokens || 0) * PRICE_IN + (u?.output_tokens || 0) * PRICE_OUT;
+export const cost = (u, h) => (u?.input_tokens || 0) * (h ? HAIKU_IN : PRICE_IN) + (u?.output_tokens || 0) * (h ? HAIKU_OUT : PRICE_OUT);
+// 20.11: suhbat javobi uchun asos — savoldagi modda (JK), Doyse banki va JK sarlavhalari bo'yicha eng mos parchalar (taxmin emas, faqat shu matnga tayaning)
+const stem = w => w.toLowerCase().replace(/[ʻʼ’'‘`]/g, '').replace(/[^a-z0-9]/g, '').slice(0, 6);
+const words = t => [...new Set(String(t || '').split(/\s+/).map(stem).filter(w => w.length >= 4))];
+let GIDX = null, JIDX = null;
+function gindex() {
+  if (GIDX) return GIDX; GIDX = [];
+  for (const fan of new Set(oyinList().map(x => x.fan))) for (const T of topics(fan)) for (const q of T.mc || []) {
+    const a = q.o?.[fan === 'jh' ? 0 : q.c] || '';
+    GIDX.push({ w: new Set(words(q.q + ' ' + a + ' ' + (q.e || '') + ' ' + T.name)), t: q.q + ' → ' + a + (q.e ? '. ' + q.e : '') + (fan !== 'jh' && q.s ? ' [' + q.s + ']' : '') });
+  }
+  return GIDX;
+}
+function ground(q) {
+  const W = words(q), out = [];
+  for (const m of String(q).matchAll(/(\d{1,3})\s*-?\s*modda/gi)) { const t = jkText(m[1]); if (t && out.length < 2) out.push('JK ' + m[1] + '-modda (lex.uz): ' + t.slice(0, 900)); }
+  JIDX ||= Object.entries(JK).map(([n, a]) => ({ n, w: new Set(words(a[0])) }));
+  for (const [, x] of JIDX.map(x => [W.filter(w => x.w.has(w)).length, x]).filter(a => a[0] >= 2).sort((a, b) => b[0] - a[0]).slice(0, 2)) out.push('JK ' + x.n + '-modda (lex.uz): ' + (jkText(x.n) || '').slice(0, 700));
+  for (const [, x] of gindex().map(x => [W.filter(w => x.w.has(w)).length, x]).filter(a => a[0] >= 2).sort((a, b) => b[0] - a[0]).slice(0, 4)) out.push('DOYSE BANKI: ' + x.t.slice(0, 500));
+  return out.join('\n\n');
+}
 function toEditor(type, d) {   // AI javobi → muharrir (ugValid) formati
   const k = KIND[type], it = (d.items || []).slice(0, 20);
   if (k === 'q') return { items: it.map(x => ({ q: x.q, o: (x.o || []).slice(0, 4), c: Math.max(0, Math.min(3, x.c | 0)), e: x.e || '', m: x.m || '' })) };
@@ -138,19 +160,28 @@ export const PUBLIC_SAYT4 = {
     const q = str(b.q, 500); if (q.length < 3) return { err: 'q' };
     const s = b.token ? await who(S, b.token) : null, day = new Date().toISOString().slice(0, 10);
     let key, max;
-    if (s) { key = 'gaiu_' + day + '_' + s.tg; max = 30; }
-    else { const gid = String(b.gid || '').replace(/[^a-zA-Z0-9]/g, '').slice(0, 24); if (gid.length < 8) return { err: 'q' }; key = 'gai_' + gid; max = 5;
-      if (!(await rl(S, 'gaip:' + (b._ip || 'x'), 20, 86400))) return { err: 'limit', max }; }   // bir IP dan kuniga 20 ta — yangi qurilma id bilan aylanib o'tib bo'lmasin
+    if (s) { key = 'gaiu_' + day + '_' + s.tg; max = 10; }
+    else { const gid = String(b.gid || '').replace(/[^a-zA-Z0-9]/g, '').slice(0, 24); if (gid.length < 8) return { err: 'q' }; key = 'gai_' + gid; max = 3;
+      if (!(await rl(S, 'gaip:' + (b._ip || 'x'), 12, 86400))) return { err: 'limit', max }; }   // bir IP dan kuniga 20 ta — yangi qurilma id bilan aylanib o'tib bo'lmasin
     const used = Number(await S.get(key)) || 0; if (used >= max) return { err: 'limit', max };
     const mk = 'aib_' + month(), B = (await S.get(mk)) || { usd: 0, n: 0 }; if (B.usd >= (Number(env.AI_BUDGET_USD) || 10)) return { err: 'budget' };
     if (!(await rl(S, 'gaif:' + (s ? s.tg : (b._ip || 'x')), 1, 4))) return { err: 'slow' };   // 4 s da 1 ta
     const H = (Array.isArray(b.h) ? b.h : []).slice(-4).map(x => (x?.r === 'a' ? 'Javob: ' : 'Savol: ') + str(x?.t, 300)).join('\n');
-    const sys = 'Siz DOYSE huquq ta’lim platformasining yordamchisisiz. Faqat O‘zbekiston Respublikasi huquqi bo‘yicha savollarga o‘zbek tilida (lotin yozuvida, o‘ g‘ ‘ belgilari bilan) qisqa — 3–5 gapda javob bering. Ishonchingiz komil bo‘lsa, m maydoniga asos moddani yozing (masalan "JK 37-modda"), bo‘lmasa m = "". Modda raqamini o‘ylab topmang. Savol huquqqa tegishli bo‘lmasa, off = 1 qo‘ying va answer ga bir gap yozing: faqat huquq bo‘yicha javob berasiz. Bu yuridik maslahat emas — murakkab holatda advokatga murojaat qilish kerakligini kerak bo‘lsa eslating.';
-    let r; try { r = await ask(env, sys, (H ? 'Oldingi suhbat:\n' + H + '\n\n' : '') + 'Savol: ' + q, S_({ off: INT, answer: STR, m: STR })); } catch (e) { return { err: String(e.message) === 'refusal' ? 'refusal' : 'ai' }; }
+    const hist = H === '', ck = 'gac_' + (await sha(q.toLowerCase().replace(/[^a-z0-9ʻʼ’' ]/g, '').replace(/\s+/g, ' ').trim())).slice(0, 24);
+    if (hist) { const c = await S.get(ck); if (c && now() - c.t < 3 * 864e5) { await S.set(key, used + 1); return { ok: 1, answer: c.a, m: c.m, next: c.x, off: c.o, left: max - used - 1 }; } }   // bir xil savol — keshdan, API sarflanmaydi
+    const G = ground(q);
+    const sys = 'Siz DOYSE platformasining huquq fanlari bo‘yicha o‘qituvchi-yordamchisisiz. Foydalanuvchi huquqdan bilim olmoqchi yoki bilimini tekshirmoqchi. O‘zbek tilida (lotin, o‘ g‘ ‘ belgilari bilan) oddiy, tushunarli tilda 3–5 gapda javob bering. ' +
+      'ASOS: quyida «ASOS» bo‘limida lex.uz dan olingan modda matni va Doyse bazasidagi savol-javoblar berilgan. Qonun normasi, modda raqami, muddat va jazo haqida FAQAT shu asosga tayanib yozing; asosda yo‘q narsani taxmin qilmang va modda raqamini o‘ylab topmang. Asos yetarli bo‘lmasa, buni ochiq ayting («Bazamda bu bo‘yicha aniq modda topilmadi, lex.uz dan tekshiring») va faqat umumiy tushunchani qisqa tushuntiring. ' +
+      'm maydoniga asosdagi modda nomini yozing (masalan "JK 37-modda"); asosda bo‘lmasa m = "". ' +
+      'next maydoniga bitta qisqa ochiq savol yozing: foydalanuvchi shu javobdan nimani xohlagani yoki keyingi qadamni aniqlashtiradi (masalan: «Shu kerak edimi, yoki jazo qismini ham aytaymi?»). ' +
+      'Savol huquq fanlariga (jinoyat, fuqarolik, konstitutsiyaviy, ma’muriy, mehnat, oila, tadbirkorlik, xalqaro huquq va h.k.) tegishli bo‘lmasa, off = 1 qo‘ying, answer ga bir gap yozing: faqat huquq bo‘yicha yordam berasiz; next = "". Bu yuridik maslahat emas.';
+    let r; try { r = await ask(env, sys, (G ? 'ASOS:\n' + G + '\n\n' : 'ASOS: topilmadi.\n\n') + (H ? 'Oldingi suhbat:\n' + H + '\n\n' : '') + 'Savol: ' + q, S_({ off: INT, answer: STR, m: STR, next: STR }), { model: CHAT_MODEL, max: 700 }); } catch (e) { return { err: String(e.message) === 'refusal' ? 'refusal' : 'ai' }; }
     if (!r.data?.answer) return { err: 'ai' };
     await S.set(key, used + 1);
-    B.usd = Math.round((B.usd + cost(r.usage)) * 1e4) / 1e4; B.n++; await S.set(mk, B);
-    return { ok: 1, answer: str(r.data.answer, 900), m: str(r.data.m, 40), off: r.data.off ? 1 : 0, left: max - used - 1 };
+    B.usd = Math.round((B.usd + cost(r.usage, 1)) * 1e4) / 1e4; B.n++; await S.set(mk, B);
+    const out = { a: str(r.data.answer, 900), m: str(r.data.m, 40), x: str(r.data.next, 160), o: r.data.off ? 1 : 0 };
+    if (hist) await S.set(ck, { ...out, t: now() });
+    return { ok: 1, answer: out.a, m: out.m, next: out.x, off: out.o, left: max - used - 1 };
   },
   // 111/133–136: AI bilan o'yin. Creator yoki Premium; oylik byudjet; JK moddalari lex.uz matni bilan tekshiriladi
   async 'web.ug.ai'(S, b) {

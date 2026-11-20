@@ -92,6 +92,8 @@ export async function daily(S) {
     S.db.prepare("DELETE FROM kv WHERE (k >= 'fub_' AND k < ?)").bind('fub_' + dayTK(now() - 2 * 864e5)),   // v30: umumiy bepul Blits belgilari
     S.db.prepare("DELETE FROM kv WHERE (k >= 'zp_' AND k < ?)").bind('zp_' + dayTK(now() - 2 * 864e5)),   // o'yinlar v3: kunlik bepul zanjirlar
     S.db.prepare("DELETE FROM kv WHERE (k >= 'img_' AND k < 'img_\uffff') AND json_extract(v, '$.t') < ?").bind(now() - 7 * 864e5),   // v30: ulashish rasmlari (7 kun)
+    S.db.prepare("DELETE FROM kv WHERE (k >= 'gac_' AND k < 'gac_\uffff') AND json_extract(v, '$.t') < ?").bind(now() - 3 * 864e5),   // 20.11: AI suhbat keshi (3 kun)
+    S.db.prepare("DELETE FROM kv WHERE (k >= 'gaiu_' AND k < ?)").bind('gaiu_' + new Date(now() - 2 * 864e5).toISOString().slice(0, 10)),   // kirganlarning kunlik AI hisoblagichi
     S.db.prepare("DELETE FROM kv WHERE (k >= 'rl_' AND k < 'rl_\uffff') OR (k >= 'adc_' AND k < 'adc_\uffff')"),
     S.db.prepare("DELETE FROM kv WHERE k >= 'lr_' AND k < 'lr_\uffff' AND CAST(json_extract(v, '$.ts') AS INTEGER) < ?").bind(now() - 864e5),   // jonli xonalar: 1 kundan eski
     S.db.prepare("DELETE FROM kv WHERE k >= 'la_' AND k < 'la_\uffff' AND ('lr_' || substr(k, 4, 6)) NOT IN (SELECT k FROM kv WHERE k >= 'lr_' AND k < 'lr_\uffff')"),   // xavfsizlik: cheklov hisoblagichlari va admin kodlari kunlik tozalanadi
