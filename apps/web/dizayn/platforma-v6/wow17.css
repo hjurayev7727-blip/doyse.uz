@@ -61,3 +61,18 @@ html.w17on body,html.w17on .mn{background:#FBF8F0}
 .gai-ft{padding:0 14px 10px;color:#6b655c;font-weight:700}
 @media (max-width:640px){.gai{right:12px;bottom:84px}}
 @media (prefers-reduced-motion:reduce){.gai-t i{animation:none}}
+
+/* 20.11 (egasi polli): kirgan foydalanuvchi Boshi — «Bugun» paneli */
+.bg{max-width:1120px;margin:0 auto;padding:12px 0 40px;display:grid;gap:18px}
+.bg-hi{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 14px}.bg-hi h1{margin:0;font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.05;letter-spacing:-.02em}.bg-dt{color:var(--c-muted,#6b655c);font-weight:700}
+.bg-task{display:grid;gap:14px;padding:20px;background:#FFF3C4;border:2px solid #1D1C19;border-radius:22px;box-shadow:0 4px 0 #1D1C19;color:#1D1C19}
+.bg-tt{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px}.bg-tt>div:first-child{display:grid;gap:2px}
+.bg-k{font-weight:800;font-size:.8125rem;text-transform:uppercase;letter-spacing:.06em;opacity:.7}.bg-big{font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.1}.bg-sm{opacity:.75;font-weight:600}
+.bg-tags{display:flex;gap:8px;flex-wrap:wrap}.bg-tags span{display:inline-flex;align-items:center;gap:6px;background:#fff;border:2px solid #1D1C19;border-radius:999px;padding:6px 12px;font-weight:800}
+.bg-dots{display:flex;gap:6px;flex-wrap:wrap}.bg-dots i{flex:1 1 0;min-width:14px;height:10px;border-radius:999px;background:rgba(29,28,25,.15)}.bg-dots i.on{background:#1E9E57}
+.bg-go{justify-self:start;background:#F5B400;color:#1D1C19;text-decoration:none;font-weight:800;border:2px solid #1D1C19;border-radius:999px;padding:13px 26px;box-shadow:0 4px 0 #1D1C19}.bg-go:active{transform:translateY(2px);box-shadow:0 2px 0 #1D1C19}
+.bg-ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.bg-way{position:relative;display:grid;gap:4px;align-content:start;padding:18px;background:var(--c-surface,#fff);color:var(--c-text,#1D1C19);text-decoration:none;border:2px solid #1D1C19;border-radius:22px;box-shadow:0 4px 0 #1D1C19;transition:transform .15s}.bg-way:hover{transform:translateY(-2px)}
+.bg-wi{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#FFF3C4;border:2px solid #1D1C19;margin-bottom:6px}.bg-way b{font-size:1.1875rem}.bg-way small{color:var(--c-muted,#6b655c);font-weight:600}
+.bg-way em{position:absolute;top:14px;right:14px;font-style:normal;font-weight:800;font-size:.75rem;background:#1D1C19;color:#fff;border-radius:999px;padding:3px 10px}.bg-way.me{background:#FFFBE8}
+@media (max-width:640px){.bg-task{padding:16px}}
