@@ -6,7 +6,7 @@
   let gid = lsG(GID); if (!gid) { gid = Array.from(crypto.getRandomValues(new Uint8Array(12)), x => (x % 36).toString(36)).join(''); lsS(GID, gid); }
   let isOpen = 0, busy = 0, left = null, gate = 0, root = null;
   const EX = ['Zaruriy mudofaa chegarasi qayerda tugaydi?', 'Mehnat shartnomasini bekor qilish tartibi qanday?', 'Jinoyat va maʼmuriy huquqbuzarlik farqi nima?'];
-  const ERRS = { slow: 'Birozdan keyin yozing — AI oldingi savolni tugatayapti.', q: 'Savolni toʻliqroq yozing.', refusal: 'Bu savolga javob bera olmayman.', limit: 'Bugungi savollar tugadi. Ertaga davom ettiramiz.' };
+  const ERRS = { slow: 'Birozdan keyin yozing — AI oldingi savolni tugatayapti.', q: 'Savolni toʻliqroq yozing.', refusal: 'Bu savolga javob bera olmayman.', limit: 'Bugungi savollar tugadi. Ertaga davom ettiramiz.', off: 'AI ustoz tez orada ishga tushadi.' };   // off — 21.11 egasi polli: o'chiq holat «band» emas
   const AIERR = 'AI hozir band. Birozdan keyin urinib koʻring.';
   const save = () => lsS(KEY, JSON.stringify(C.slice(-20)));
   const bub = m => `<div class="gai-m ${m.r === 'a' ? 'gai-a' : 'gai-u'}${m.err ? ' gai-e' : ''}">${esc(m.t)}${m.m ? `<small>Manba: ${esc(m.m)}</small>` : ''}${m.x ? `<em class="gai-nx">${esc(m.x)}</em>` : ''}</div>`;
