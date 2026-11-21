@@ -36,11 +36,11 @@ img{display:block;max-width:100%}
 
 .hero{padding-top:clamp(16px,3.4vh,44px)}
 .hero .hsrch{display:flex;align-items:center;gap:14px;margin:clamp(16px,2.6vh,30px) 0 6px;padding:10px 10px 10px 12px;background:#FBF9F2;border:4px solid #1D1C19;border-radius:999px;box-shadow:0 6px 0 #1D1C19,0 2px 0 #1D1C19 inset}
-.hero .hsrch select{appearance:none;-webkit-appearance:none;font:800 1.125rem/1 var(--f2,inherit);font-family:inherit;padding:16px 46px 16px 22px;border:3px solid #1D1C19;border-radius:999px;background:#F0DC9C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231D1C19' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/20px;color:#1D1C19;cursor:pointer;max-width:16rem}
+.hero .hsrch select{appearance:none;-webkit-appearance:none;font-family:inherit;font-weight:800;font-size:1.125rem;line-height:1;padding:16px 46px 16px 22px;border:3px solid #1D1C19;border-radius:999px;background:#F0DC9C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231D1C19' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/20px;color:#1D1C19;cursor:pointer;max-width:16rem}
 .hero .hsrch>span{color:#F5B400;font-size:1.7rem;line-height:1}
-.hero .hsrch input{flex:1;min-width:0;font:600 1.375rem/1.2 inherit;font-family:inherit;border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;color:#1D1C19;padding:10px 4px}
+.hero .hsrch input{flex:1;min-width:0;font-family:inherit;font-weight:600;font-size:1.375rem;line-height:1.2;border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;color:#1D1C19;padding:10px 4px}
 .hero .hsrch input::placeholder{color:#6B675D;opacity:1}
-.hero .hsrch button{flex:none;width:60px;height:60px;border:3px solid #1D1C19;border-radius:50%;background:#F5B400;color:#1D1C19;font:800 1.7rem/1 inherit;cursor:pointer;box-shadow:0 4px 0 #1D1C19;transition:transform .12s}
+.hero .hsrch button{flex:none;width:60px;height:60px;border:3px solid #1D1C19;border-radius:50%;background:#F5B400;color:#1D1C19;font-family:inherit;font-weight:800;font-size:1.7rem;line-height:1;cursor:pointer;box-shadow:0 4px 0 #1D1C19;transition:transform .12s}
 .hero .hsrch button:hover{transform:translateY(-2px)}.hero .hsrch button:active{transform:translateY(3px);box-shadow:0 1px 0 #1D1C19}
 .hero .hero-top{display:none}   /* namuna: sarlavha → qidiruv → 4 qahramon; matn SEO uchun DOMda qoladi */
 .hero .hsrch .hmic{width:48px;height:48px;border:0;box-shadow:none;background:transparent;color:#1D1C19;display:grid;place-items:center}.hero .hsrch .hmic:hover{transform:none;background:#F3EBD2}.hero .hsrch .hmic.on{color:#E5322D;animation:hmicP 1s infinite}@keyframes hmicP{50%{opacity:.45}}
