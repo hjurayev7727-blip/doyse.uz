@@ -48,7 +48,7 @@ const row10=(tag,attr,n,m)=>`<${tag} class="pr20r" ${attr}><b>${n}</b>${m?`<smal
 function pf10(){if(!WHO&&!V._wl8){V._wl8=1;whoLoad()}if(typeof apLoad==='function'&&!AP)apLoad();
  const r=rankOf(ME.xp||0),i=RANKS.indexOf(r),nx=RANKS[i+1],pc=nx?Math.max(3,Math.round(((ME.xp||0)-r[3])/(nx[3]-r[3])*100)):100,role=WHO?.admin?'Admin':ME.staff?'Ustoz':'Talaba';
  const N=[...pfRuns().map(x=>[`#/talaba/xulosa/${x.id}`,esc(x.nm),`${x.b} ball · ustoz darsi`]),...Object.keys(MYRES).map(id=>[BY[id],MYRES[id]]).filter(x=>x[0]).map(([g,m])=>[`#/o/${g.id}`,esc(g.title),`${m.ok} / ${m.n} · ${esc((FANS[g.fan]||[''])[0])}`])].slice(0,5);
- const top=`<section class="sb4x pr20"><span class="pr20a">${av(ME.name||'D')}</span><div><h2>${esc(ME.name||'Foydalanuvchi')}</h2><p class="pr20m">${role}${AP?.profile_no?` · ID ${hjno(AP.profile_no)}`:''} · ${ME.premium?'Premium':'Bepul'}</p>
+ const top=`<section class="sb4x pr20" data-lv="${esc(r[1])}"><span class="pr20a">${av(ME.name||'D')}</span><div><h2>${esc(ME.name||'Foydalanuvchi')}</h2><p class="pr20m">${role}${AP?.profile_no?` · ID ${hjno(AP.profile_no)}`:''}</p>
   <div class="pr20c"><span>🔥 ${ME.streak||0} kun</span><span>${fmt2(ME.xp||0)} XP</span><span>${fmt2(ME.coin||0)} coin</span>${ME.place?`<span>${ME.place}-o‘rin</span>`:''}</div>
   <div class="pr20u"><b>${esc(r[1])}${nx?` → ${esc(nx[1])}`:''}</b><i><s style="width:${pc}%"></s></i><small>${nx?`${fmt2(nx[3]-(ME.xp||0))} XP qoldi`:'eng yuqori unvon'}</small></div></div></section>`;
  return pg10('pf10',top,
