@@ -161,7 +161,7 @@ export const PUBLIC_SAYT4 = {
     const s = b.token ? await who(S, b.token) : null, day = new Date().toISOString().slice(0, 10);
     let key, max;
     if (s) { key = 'gaiu_' + day + '_' + s.tg; max = 10; }
-    else { const gid = String(b.gid || '').replace(/[^a-zA-Z0-9]/g, '').slice(0, 24); if (gid.length < 8) return { err: 'q' }; key = 'gai_' + gid; max = 3;
+    else { const gid = String(b.gid || '').replace(/[^a-zA-Z0-9]/g, '').slice(0, 24); if (gid.length < 8) return { err: 'q' }; key = 'gai_' + gid; max = 5;
       if (!(await rl(S, 'gaip:' + (b._ip || 'x'), 12, 86400))) return { err: 'limit', max }; }   // bir IP dan kuniga 20 ta — yangi qurilma id bilan aylanib o'tib bo'lmasin
     const used = Number(await S.get(key)) || 0; if (used >= max) return { err: 'limit', max };
     const mk = 'aib_' + month(), B = (await S.get(mk)) || { usd: 0, n: 0 }; if (B.usd >= (Number(env.AI_BUDGET_USD) || 10)) return { err: 'budget' };

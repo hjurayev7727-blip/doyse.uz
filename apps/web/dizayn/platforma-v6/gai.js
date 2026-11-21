@@ -12,7 +12,7 @@
   const bub = m => `<div class="gai-m ${m.r === 'a' ? 'gai-a' : 'gai-u'}${m.err ? ' gai-e' : ''}">${esc(m.t)}${m.m ? `<small>Manba: ${esc(m.m)}</small>` : ''}${m.x ? `<em class="gai-nx">${esc(m.x)}</em>` : ''}</div>`;
   const hidden = () => FS.test(location.hash);
   function body() {
-    const intro = C.length ? '' : `<div class="gai-m gai-a">Salom! Men huquq fanlaridan bilim olishga va bilimingizni tekshirishga yordam beraman. Savolingizni yozing${guest ? ' — 3 ta savol bepul' : ''}.</div><div class="gai-ex">${EX.map(x => `<button type="button" data-gaiq="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
+    const intro = C.length ? '' : `<div class="gai-m gai-a">Salom! Men Doyse AI — huquq fanlaridan bilim olishga va bilimingizni tekshirishga yordam beraman. Savolingizni yozing${guest ? ' — 5 ta savol bepul' : ''}.</div><div class="gai-ex">${EX.map(x => `<button type="button" data-gaiq="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
     return intro + C.map(bub).join('') + (busy ? '<div class="gai-m gai-a gai-t"><i></i><i></i><i></i></div>' : '') +
       (gate ? '<div class="gai-gate"><b>Bepul savollar tugadi</b><p>Davom etish uchun kiring — suhbatingiz saqlanadi.</p><button type="button" class="pill" data-gailogin>Telegram bilan kirish</button></div>' : '');
   }
@@ -39,7 +39,7 @@
   function mount() {
     if (root || !document.body) return;
     root = document.createElement('div'); root.className = 'gai'; root.hidden = true;
-    root.innerHTML = '<div class="gai-p" role="dialog" aria-label="Huquq boʻyicha AI"><div class="gai-h"><b>Huquq boʻyicha AI</b><button type="button" class="gai-x" data-gaix aria-label="Yopish">✕</button></div><div class="gai-ms" aria-live="polite"></div><form class="gai-f"><input maxlength="500" placeholder="Savolingizni yozing…" aria-label="Savol" autocomplete="off"><button class="gai-go" aria-label="Yuborish">➤</button></form><small class="gai-ft"></small></div><button type="button" class="gai-fab" data-gaifab aria-expanded="false"><span aria-hidden="true">✨</span> AI’dan soʻrang</button>';
+    root.innerHTML = '<div class="gai-p" role="dialog" aria-label="Doyse AI"><div class="gai-h"><b>Doyse AI</b><button type="button" class="gai-x" data-gaix aria-label="Yopish">✕</button></div><div class="gai-ms" aria-live="polite"></div><form class="gai-f"><input maxlength="500" placeholder="Savolingizni yozing…" aria-label="Savol" autocomplete="off"><button class="gai-go" aria-label="Yuborish">➤</button></form><small class="gai-ft"></small></div><button type="button" class="gai-fab" data-gaifab aria-expanded="false"><span aria-hidden="true">✨</span> Doyse AI</button>';
     document.body.appendChild(root);
     root.addEventListener('click', e => {
       if (e.target.closest('[data-gaifab]')) { isOpen = isOpen ? 0 : 1; draw(); if (isOpen) setTimeout(() => root.querySelector('input')?.focus(), 60); return; }
@@ -52,5 +52,6 @@
     addEventListener('hashchange', draw);
     draw();
   }
+  window.dyAI = { ask(q) { mount(); isOpen = 1; draw(); send(q); } };   // 21.11: mehmon Boshidagi «Doyse AI» savol qatori shu orqali suhbatni ochadi
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount); else mount();
 })();
