@@ -260,12 +260,3 @@ html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-nv{align-self:ce
 @media (max-width:640px){#vw .ak2-s.rz{flex-basis:260px!important}}
 #vw .ak2-s.rz a{flex:none!important}#vw .ak2-s.rz small{flex:1;align-content:end}#vw .ak2-sl{align-items:stretch}
 
-/* 21.11 (egasi 4-poll): mehmon Boshi — «Doyse AI» savol qatori; sariq, qora, oq, qizil; qalin hoshiya */
-.dyai{max-width:1200px;margin:0 auto 20px;padding:22px 26px;background:#F5B400;color:#1D1C19;border:3px solid #1D1C19;border-radius:22px;box-shadow:0 6px 0 #1D1C19;display:grid;gap:12px}
-.dyai h2{margin:0;font-size:clamp(1.75rem,3.4vw,2.5rem);line-height:1.05}.dyai p{margin:0;font-size:1.125rem;font-weight:600}
-.dyai-f{display:flex;gap:10px}.dyai-f input{flex:1;min-width:0;font:inherit;font-size:1.125rem;padding:14px 18px;border:3px solid #1D1C19;border-radius:999px;background:#fff;color:#1D1C19}
-.dyai-f input:focus-visible,.dyai-f button:focus-visible,.dyai-ex button:focus-visible{outline:4px solid #E5322D;outline-offset:2px}
-.dyai-f button{font:inherit;font-weight:800;font-size:1.125rem;padding:14px 26px;border:3px solid #1D1C19;border-radius:999px;background:#1D1C19;color:#fff;cursor:pointer;white-space:nowrap}
-.dyai-ex{display:flex;flex-wrap:wrap;gap:8px}.dyai-ex button{font:inherit;font-size:1rem;font-weight:700;padding:8px 14px;border:2px solid #1D1C19;border-radius:999px;background:#fff;color:#1D1C19;cursor:pointer}
-.dyai-ex button:hover{background:#1D1C19;color:#fff}
-@media (max-width:600px){.dyai{padding:18px;border-radius:18px}.dyai-f{flex-direction:column}}

@@ -34,16 +34,9 @@
   </nav>
  </div>`;
   }
-  // 21.11 (egasi 4-poll): mehmon Boshi tepasida «Doyse AI» savol qatori — 5 ta bepul savol, keyin kirish; javob suzuvchi suhbat oynasida (gai.js)
-  const DYQ = ['Zaruriy mudofaa chegarasi qayerda tugaydi?', 'Mehnat shartnomasini bekor qilish tartibi qanday?', 'Jinoyat va maʼmuriy huquqbuzarlik farqi nima?'];
-  const dyaiBar = () => `<section class="dyai" aria-label="Doyse AI"><h2>Doyse AI</h2><p>Huquq bo‘yicha savolingizni yozing — javob manba bilan. Mehmon uchun 5 ta savol bepul.</p>
-   <form class="dyai-f"><input maxlength="500" placeholder="Savolingizni yozing…" aria-label="Savol" autocomplete="off"><button type="submit">So‘rash</button></form>
-   <div class="dyai-ex">${DYQ.map(x => `<button type="button" data-dyq="${esc(x)}">${esc(x)}</button>`).join('')}</div></section>`;
-  document.addEventListener('submit', e => { const f = e.target.closest && e.target.closest('.dyai-f'); if (!f) return; e.preventDefault(); const i = f.querySelector('input'), v = i.value.trim(); if (v.length >= 3 && window.dyAI) { i.value = ''; window.dyAI.ask(v); } });
-  document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-dyq]'); if (b && window.dyAI) window.dyAI.ask(b.dataset.dyq); });
   const orig = V.home;
   V.home = a => {
-    if (guest) return dyaiBar() + orig(a);
+    if (guest) return orig(a);
     if (ME.ob?.nw) { ME.ob.nw = 0; setTimeout(() => { location.hash = '#/abituriyent'; }, 0); }   // kirish.js: A+ foydalanuvchisi birinchi kirishda — Sertifikat bo'limiga
     document.documentElement.classList.remove('w17on');
     return (typeof fioBar14 === 'function' ? fioBar14() : '') + home();
