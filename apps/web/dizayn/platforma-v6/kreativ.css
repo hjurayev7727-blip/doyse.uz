@@ -84,8 +84,8 @@
 /* ---------- Profil: yurist guvohnomasi ---------- */
 #vw .pr20{position:relative;max-width:760px;margin:10px auto 0;display:grid!important;grid-template-columns:auto 1fr;gap:22px;align-items:center;padding:84px 28px 26px!important;border:3px solid var(--kq)!important;border-radius:26px!important;background:#fff!important;box-shadow:0 9px 0 var(--kq)!important;overflow:hidden;transition:transform .3s;animation:kvCard .9s cubic-bezier(.2,1.3,.4,1) both}
 #vw .pr20:hover{transform:perspective(900px) rotateY(-6deg) rotateX(3deg)}
-#vw .pr20::before{content:"Doyse yurist guvohnomasi";position:absolute;inset:0 0 auto 0;height:58px;display:flex;align-items:center;padding:0 28px;background:var(--ks);border-bottom:3px solid var(--kq);font-size:1.25rem;font-weight:900;color:var(--kq)}
-#vw .pr20::after{content:"DOYSE";position:absolute;right:26px;bottom:22px;width:104px;height:104px;border-radius:50%;display:grid;place-items:center;border:4px double var(--kr);color:var(--kr);font-weight:900;font-size:1.125rem;letter-spacing:.08em;rotate:-16deg;opacity:.85;animation:kvStamp .5s 1s cubic-bezier(.3,1.8,.5,1) both}
+#vw .pr20::before{content:"Doyse ID kartasi";position:absolute;inset:0 0 auto 0;height:58px;display:flex;align-items:center;padding:0 28px;background:var(--ks);border-bottom:3px solid var(--kq);font-size:1.25rem;font-weight:900;color:var(--kq)}
+#vw .pr20::after{content:attr(data-lv);position:absolute;right:26px;bottom:22px;width:104px;height:104px;border-radius:50%;display:grid;place-items:center;border:4px double var(--kr);color:var(--kr);font-weight:900;font-size:1.125rem;letter-spacing:.08em;rotate:-16deg;opacity:.85;animation:kvStamp .5s 1s cubic-bezier(.3,1.8,.5,1) both}
 #vw .pr20a .av{width:132px!important;height:156px!important;border-radius:14px!important;border:3px solid var(--kq);background:var(--ks)!important;color:var(--kq)!important;font-size:3rem!important;display:grid;place-items:center}
 #vw .pr20 h2{font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.05}#vw .pr20m{font-size:1.0625rem}
 #vw .pr20c span{font-size:1rem}#vw .pr20u{max-width:calc(100% - 130px)}
@@ -101,32 +101,32 @@
 #vw #s9-hisob .pr20r{width:auto!important;flex:none}
 
 /* ---------- Studiya: sahna va pult ---------- */
-html:root body #vw .stu .stu-first{position:relative;display:grid!important;gap:0!important;padding:54px 120px 0!important;background:radial-gradient(60% 90% at 50% 0,rgba(245,180,0,.42),transparent 70%),var(--kq)!important;border:3px solid var(--kq);border-radius:30px;box-shadow:0 9px 0 var(--ks),0 15px 0 var(--kq);overflow:hidden}
-html:root body #vw .stu .stu-first::before,html:root body #vw .stu .stu-first::after{content:"";position:absolute;top:0;bottom:92px;width:52%;z-index:3;background:repeating-linear-gradient(90deg,var(--kr) 0 26px,#B8231F 26px 34px,var(--kr) 34px 52px);border-bottom:10px solid var(--ks);animation:kvCurL 1.5s .25s cubic-bezier(.7,0,.2,1) forwards}
-html:root body #vw .stu .stu-first::before{left:0;border-radius:0 0 60px 0}html:root body #vw .stu .stu-first::after{right:0;border-radius:0 0 0 60px;animation-name:kvCurR}
-html:root body #vw .stu .stu-first .stu-hero{order:1;display:block!important;padding:26px 0 46px}
-html:root body #vw .stu .stu-first .stu-les0{background:none!important;border:0!important;box-shadow:none!important;text-align:center;color:#fff!important;display:grid;justify-items:center;gap:14px;animation:kvSpot 1s 1.2s both}
-html:root body #vw .stu .stu-first .stu-les0 h1{font-size:clamp(2rem,4.4vw,3.4rem)!important;color:#fff!important;line-height:1.02}
-html:root body #vw .stu .stu-first .stu-les0 .stu-mu{color:#E8E4DA!important;font-size:1.125rem!important;max-width:34ch}
-html:root body #vw .stu .stu-first .stu-cta{justify-content:center;gap:14px}
-html:root body #vw .stu .stu-first .stu-cta .stu-lg{font-size:1.25rem!important;padding:18px 34px!important;background:var(--ks)!important;color:var(--kq)!important;border:3px solid var(--ks)!important;box-shadow:0 6px 0 #8a6500!important;animation:kvBeat 1.6s 2.2s ease-in-out infinite}
-html:root body #vw .stu .stu-first .stu-cta .stu-nv{background:#fff!important;color:var(--kq)!important;border:3px solid #fff!important;font-size:1.125rem!important;padding:16px 26px!important}
-html:root body #vw .stu .stu-first .stu-aic{order:2;position:relative;z-index:4;margin:0 -120px!important;padding:20px 28px 20px 150px!important;border:0!important;border-top:5px solid var(--ks)!important;border-radius:0!important;box-shadow:none!important;background:radial-gradient(circle at 44px 50%,var(--kr) 0 13px,transparent 14px),radial-gradient(circle at 84px 50%,var(--ks) 0 13px,transparent 14px),radial-gradient(circle at 124px 50%,#fff 0 13px,transparent 14px),#000!important;color:#fff!important}
-html:root body #vw .stu .stu-first .stu-aic>svg{display:none}
-html:root body #vw .stu .stu-first .stu-aic b{color:#fff!important;font-size:1.1875rem}html:root body #vw .stu .stu-first .stu-aic small{color:#C9C4B8!important;font-size:1rem}
-html:root body #vw .stu .stu-first .stu-aic input{border:3px solid var(--ks)!important;font-size:1.0625rem}
-html:root body #vw .stu .stu-first .stu-aic .stu-nv{background:var(--ks)!important;color:var(--kq)!important;border-color:var(--ks)!important}
+html:root body #vw .stu .stu-first:has(.stu-hero){position:relative;display:grid!important;gap:0!important;padding:54px 120px 0!important;background:radial-gradient(60% 90% at 50% 0,rgba(245,180,0,.42),transparent 70%),var(--kq)!important;border:3px solid var(--kq);border-radius:30px;box-shadow:0 9px 0 var(--ks),0 15px 0 var(--kq);overflow:hidden}
+html:root body #vw .stu .stu-first:has(.stu-hero)::before,html:root body #vw .stu .stu-first:has(.stu-hero)::after{content:"";position:absolute;top:0;bottom:92px;width:52%;z-index:3;background:repeating-linear-gradient(90deg,var(--kr) 0 26px,#B8231F 26px 34px,var(--kr) 34px 52px);border-bottom:10px solid var(--ks);animation:kvCurL 1.5s .25s cubic-bezier(.7,0,.2,1) forwards}
+html:root body #vw .stu .stu-first:has(.stu-hero)::before{left:0;border-radius:0 0 60px 0}html:root body #vw .stu .stu-first:has(.stu-hero)::after{right:0;border-radius:0 0 0 60px;animation-name:kvCurR}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-hero{order:1;display:block!important;padding:26px 0 46px}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-les0{background:none!important;border:0!important;box-shadow:none!important;text-align:center;color:#fff!important;display:grid;justify-items:center;gap:14px;animation:kvSpot 1s 1.2s both}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-les0 h1{font-size:clamp(2rem,4.4vw,3.4rem)!important;color:#fff!important;line-height:1.02}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-les0 .stu-mu{color:#E8E4DA!important;font-size:1.125rem!important;max-width:34ch}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-cta{justify-content:center;gap:14px}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-cta .stu-lg{font-size:1.25rem!important;padding:18px 34px!important;background:var(--ks)!important;color:var(--kq)!important;border:3px solid var(--ks)!important;box-shadow:0 6px 0 #8a6500!important;animation:kvBeat 1.6s 2.2s ease-in-out infinite}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-cta .stu-nv{background:#fff!important;color:var(--kq)!important;border:3px solid #fff!important;font-size:1.125rem!important;padding:16px 26px!important}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic{order:2;position:relative;z-index:4;margin:0 -120px!important;padding:20px 28px 20px 150px!important;border:0!important;border-top:5px solid var(--ks)!important;border-radius:0!important;box-shadow:none!important;background:radial-gradient(circle at 44px 50%,var(--kr) 0 13px,transparent 14px),radial-gradient(circle at 84px 50%,var(--ks) 0 13px,transparent 14px),radial-gradient(circle at 124px 50%,#fff 0 13px,transparent 14px),#000!important;color:#fff!important}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic>svg{display:none}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic b{color:#fff!important;font-size:1.1875rem}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic small{color:#C9C4B8!important;font-size:1rem}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic input{border:3px solid var(--ks)!important;font-size:1.0625rem}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-nv{background:var(--ks)!important;color:var(--kq)!important;border-color:var(--ks)!important}
 #vw .stu-gg{display:flex!important;gap:16px;overflow-x:auto;padding:10px 4px 26px;scroll-snap-type:x proximity}
 #vw .stu-gg .stu-gt{flex:0 0 230px;scroll-snap-align:start;border:3px solid var(--kq)!important;box-shadow:0 6px 0 var(--kq)!important;transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
 #vw .stu-gg .stu-gt:hover{transform:translateY(-10px) rotate(-1.5deg)}
 #vw .stu-gg .stu-gp b{font-size:1.1875rem}#vw .stu-gg .stu-gp small{font-size:1rem}
 #vw .stu-row .stu-lc{border:3px solid var(--kq)!important;box-shadow:0 6px 0 var(--kq)!important}
 @keyframes kvCurL{to{transform:translateX(-82%)}}@keyframes kvCurR{to{transform:translateX(82%)}}@keyframes kvSpot{from{opacity:0;transform:scale(.9)}}
-@media (max-width:860px){html:root body #vw .stu .stu-first{padding:40px 22px 0!important}html:root body #vw .stu .stu-first .stu-aic{margin:0 -22px!important;padding:16px!important;background:#000!important}html:root body #vw .stu .stu-first::before,html:root body #vw .stu .stu-first::after{bottom:auto;height:54%}#vw .stu-gg .stu-gt{flex-basis:190px}}
-@media (prefers-reduced-motion:reduce){html:root body #vw .stu .stu-first::before{transform:translateX(-82%);animation:none}html:root body #vw .stu .stu-first::after{transform:translateX(82%);animation:none}html:root body #vw .stu .stu-first *{animation:none!important}}
-html:root body #vw .stu .stu-first .stu-aic .stu-aiw{flex:1 1 auto;min-width:0}html:root body #vw .stu .stu-first .stu-aic .stu-nv{flex:none;width:auto}
+@media (max-width:860px){html:root body #vw .stu .stu-first:has(.stu-hero){padding:40px 22px 0!important}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic{margin:0 -22px!important;padding:16px!important;background:#000!important}html:root body #vw .stu .stu-first:has(.stu-hero)::before,html:root body #vw .stu .stu-first:has(.stu-hero)::after{bottom:auto;height:54%}#vw .stu-gg .stu-gt{flex-basis:190px}}
+@media (prefers-reduced-motion:reduce){html:root body #vw .stu .stu-first:has(.stu-hero)::before{transform:translateX(-82%);animation:none}html:root body #vw .stu .stu-first:has(.stu-hero)::after{transform:translateX(82%);animation:none}html:root body #vw .stu .stu-first:has(.stu-hero) *{animation:none!important}}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-aiw{flex:1 1 auto;min-width:0}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-nv{flex:none;width:auto}
 @keyframes kvCurLm{to{transform:translateX(-94%)}}@keyframes kvCurRm{to{transform:translateX(94%)}}
-@media (max-width:860px){html:root body #vw .stu .stu-first::before{animation-name:kvCurLm}html:root body #vw .stu .stu-first::after{animation-name:kvCurRm}html:root body #vw .stu .stu-first .stu-les0 h1{font-size:1.75rem!important}html:root body #vw .stu .stu-first .stu-cta{flex-direction:column;align-items:stretch}}
+@media (max-width:860px){html:root body #vw .stu .stu-first:has(.stu-hero)::before{animation-name:kvCurLm}html:root body #vw .stu .stu-first:has(.stu-hero)::after{animation-name:kvCurRm}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-les0 h1{font-size:1.75rem!important}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-cta{flex-direction:column;align-items:stretch}}
 
 /* Studiya, ustoz bo'lmaganlar (talaba, mehmon): bo'sh holat ham sahna — parda ochiladi, o'rtada taklif */
 html:root body #vw .stu.bo14{position:relative;display:grid!important;justify-items:center;align-content:center;gap:22px;min-height:440px;padding:60px 130px 70px!important;margin-top:14px;background:radial-gradient(60% 90% at 50% 0,rgba(245,180,0,.45),transparent 70%),var(--kq)!important;border:3px solid var(--kq)!important;border-radius:30px!important;box-shadow:0 9px 0 var(--ks),0 15px 0 var(--kq)!important;overflow:hidden;text-align:center}
@@ -138,3 +138,130 @@ html:root body #vw .stu.bo14 .bp3{font-size:1.25rem!important;padding:18px 36px!
 html:root body #vw .stu.bo14 .bg3{font-size:1.125rem!important;padding:16px 28px!important;background:#fff!important;color:var(--kq)!important;border:3px solid #fff!important;border-radius:999px!important}
 @media (max-width:860px){html:root body #vw .stu.bo14{padding:46px 34px 56px!important;min-height:360px}html:root body #vw .stu.bo14::before{animation-name:kvCurLm}html:root body #vw .stu.bo14::after{animation-name:kvCurRm}}
 @media (prefers-reduced-motion:reduce){html:root body #vw .stu.bo14::before{transform:translateX(-82%);animation:none}html:root body #vw .stu.bo14::after{transform:translateX(82%);animation:none}html:root body #vw .stu.bo14 *{animation:none!important}}
+
+/* 21.11 (egasi 8-poll): hakaton demosida pulga oid hech narsa ko'rinmaydi */
+a[href="#/narx"],a[href="#/narxlar"],a[href*="startapp=prem"],a[href*="premium"],#vw .ak2-bd:not(.off),[data-go="#/narx"]{display:none!important}
+
+/* ---------- Test ekrani: ish papkasi (21.11, egasi 8-poll) ---------- */
+html:root body #vw .mn2qz{position:relative;max-width:1000px;margin:34px auto 0!important;padding:34px 38px 32px!important;background:#fff!important;border:3px solid var(--kq)!important;border-radius:6px 26px 26px 26px!important;box-shadow:0 9px 0 var(--kq)!important;display:grid;gap:18px;animation:kvPoster .6s cubic-bezier(.2,1.2,.4,1) both}
+html:root body #vw .mn2qz::before{content:"";position:absolute;left:-3px;top:-31px;width:210px;height:31px;background:var(--ks);border:3px solid var(--kq);border-bottom:0;border-radius:14px 22px 0 0}
+html:root body #vw .mn2qh b{font-size:1.25rem}
+html:root body #vw .mn2dt i{height:12px!important;border-radius:12px;border:2px solid var(--kq);background:#fff}
+html:root body #vw .mn2dt i.ok,html:root body #vw .mn2dt i.on{background:var(--kq)}html:root body #vw .mn2dt i.no{background:var(--kr)}
+html:root body #vw .mn2ch{font-size:1rem!important}
+html:root body #vw .mn2qq{font-size:clamp(1.4rem,2.6vw,2rem)!important;line-height:1.22;font-weight:800;margin:0}
+html:root body #vw .mn2os{display:grid;gap:14px}
+html:root body #vw .mn2o{display:flex;align-items:center;gap:16px;padding:16px 20px!important;font-size:1.25rem!important;font-weight:600;text-align:left;background:#fff!important;color:var(--kq)!important;border:3px solid var(--kq)!important;border-radius:18px!important;box-shadow:0 5px 0 var(--kq)!important;transition:transform .15s,background .15s;opacity:1!important}
+html:root body #vw .mn2o>span:first-child{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--kq)!important;color:var(--ks)!important;font-weight:900;font-size:1.25rem}
+html:root body #vw .mn2o:not([disabled]):hover{background:var(--ks)!important;transform:translateY(-3px)}
+html:root body #vw .mn2o.dim{box-shadow:none!important;border-color:#C9C4B8!important;color:#8A867C!important}html:root body #vw .mn2o.dim>span:first-child{background:#C9C4B8!important;color:#fff!important}
+html:root body #vw .mn2o.ok{background:var(--ks)!important;animation:kvBeat .5s ease}
+html:root body #vw .mn2o.no,html:root body #vw .mn2o.bad{background:var(--kr)!important;color:#fff!important;animation:kvShake .4s}
+html:root body #vw .mn2fb{font-size:1.1875rem!important;line-height:1.45;padding:18px 20px!important;border:3px solid var(--kq)!important;border-radius:18px!important;background:#fff!important;color:var(--kq)!important;animation:kvSpot .4s both}
+html:root body #vw .mn2fb.no,html:root body #vw .mn2fb.bad{border-color:var(--kr)!important}
+html:root body #vw .mn2fb small{display:block;margin-top:14px;padding:10px 14px;font-size:1.0625rem!important;line-height:1.4;background:#FFF3C4;border-left:6px solid var(--ks);border-radius:0 12px 12px 0;color:var(--kq)!important;opacity:1!important}
+html:root body #vw .mn2qz .bp3{font-size:1.25rem!important;padding:18px!important;border:3px solid var(--kq)!important;box-shadow:0 6px 0 var(--kq)!important}
+@keyframes kvShake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+@media (max-width:640px){html:root body #vw .mn2qz{padding:24px 16px!important}html:root body #vw .mn2o{font-size:1.0625rem!important;padding:12px 14px!important}}
+/* Fanlar javoni: mayda tuzatishlar */
+#vw .dsy-g5 .dsy-all{background:var(--ks)!important}#vw .dsy-g5 .dsy-all b{font-size:1.1875rem}
+.yx-st img{border-radius:0;background:none!important}
+.lk9,.pl9>.lk9{display:none!important}
+
+/* ---------- 21.11 (demo oldi ko'rigi): mayda matn kamida 16 px; ichki sahifalar ham qalin hoshiyali uslubda ---------- */
+html:root body #vw :is(.fk12 small,.fb12,.fv12 em,.ak2-n,.ak2-dr small,.ak2-cvt,.ak2-k,.ak2-alt,.ak2-pg span,.ak2-pg b,.ak2-box .sub2,.bc,.bc a,.mn3bd b,.mn3bd small,.bk10,.k3,.nt3,.fch,.tr em,.tr b,.stabs button,.sub2,.dsy-chip,.dsy-mu,.ab-b,.ab-tl small,.ab-mh2 small,.ab-wk h3,.pr20u b,.pr20u small,.pr20r small,.lk3b,.ch8,.mn2mx span,.mn2qv,.mn2in span,.stu-card small,.stu-tab,.stu-mu,.stu-mu a,.pr20l small){font-size:1rem!important;line-height:1.35}
+html:root body #vw :is(.fk12,.ak2-box,.mn3bd,.ak2-dr){border:3px solid var(--kq)!important;border-radius:20px!important;box-shadow:0 6px 0 var(--kq)!important;background:#fff}
+html:root body #vw :is(.fk12,.mn3bd){transition:transform .25s cubic-bezier(.3,1.6,.5,1)}html:root body #vw :is(.fk12,.mn3bd):hover{transform:translateY(-8px) rotate(-1deg)}
+html:root body #vw .ak2-dr{box-shadow:0 4px 0 var(--kq)!important;border-radius:16px!important;margin-bottom:10px}
+html:root body #vw .fch{border:3px solid var(--kq)!important;border-radius:999px!important;background:#fff;padding:8px 16px!important}html:root body #vw .fch[aria-pressed=true],html:root body #vw .fch.on{background:var(--ks)!important}
+html:root body #vw .tr{border-bottom:3px solid var(--kq)!important;padding:12px 8px!important;font-size:1.125rem}
+html:root body #vw .tr:nth-child(1){background:var(--ks)}
+html:root body #vw .stabs button[aria-selected=true]{border-bottom:4px solid var(--kr)!important}
+/* demo: aralash til — Google tugmasi inglizcha chiqadi (Google o'zbekchani bermaydi), kursning ruscha/inglizcha nomi */
+html:root body #vw #gglk3,html:root body #vw .ak2-alt{display:none!important}
+html:root body #vw .ak2-pr,html:root body #vw .ak2-cta .sub2{display:none!important}
+@media (max-width:640px){
+ #vw .ab-way{padding-top:74px}#vw .ab-wd{width:60px;height:60px}#vw .ab-wd .ab-i{width:26px;height:26px}#vw .ab-rd{top:calc(74px + 12px)!important;height:36px!important}
+ #vw .ab-wn b{font-size:.9375rem;line-height:1.15;hyphens:auto;overflow-wrap:anywhere}#vw .ab-wn small{display:none}#vw .ab-wn.ab-ch::before{top:-44px;scale:.8}#vw .ab-walk{transform:none}
+ #vw .ab-sts2{gap:8px}#vw .ab-st2{padding:12px 10px}#vw .ab-st2 b{font-size:1.5rem!important;white-space:nowrap}#vw .ab-st2 small{font-size:.9375rem!important}
+ #vw .pr20::after{top:70px;bottom:auto;right:14px}
+ #vw #s9-hisob .pr20l{grid-template-columns:1fr 1fr!important;padding:20px 12px 0}#vw #s9-hisob .pr20r{min-height:84px}
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:16px}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-aiw{display:grid;gap:6px}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic input{width:100%!important;max-width:none!important;box-sizing:border-box}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-nv{align-self:center;padding:14px 24px!important;font-size:1.0625rem!important}
+@media (max-width:640px){#vw .ab-st2.gl b{font-size:1.125rem!important}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic{grid-template-columns:1fr}}
+
+/* ===== 21.11 (egasi 8-poll): rasmli kartalar (rasm.js --im qo'yadi). Hover: rasm yaqinlashadi, karta ko'tariladi; ochilishda ketma-ket chiqadi ===== */
+@keyframes kvUp{from{opacity:0;transform:translateY(22px)}}
+
+/* Kurslar «Tez orada»: butun afisha — muqova, pastda qora lenta, ustida qizil «Tez orada» tasmasi */
+#vw .ak2-s.rz{background:var(--kq)!important;padding:0!important;justify-content:flex-end}
+#vw .ak2-s.rz::before{content:"";position:absolute;inset:0;opacity:1;background:var(--im) center/cover no-repeat;transition:transform .6s cubic-bezier(.2,.8,.2,1);z-index:0}
+#vw .ak2-s.rz:hover::before{transform:scale(1.08)}
+#vw .ak2-s.rz::after{content:"Tez orada";position:absolute;top:16px;left:-34px;z-index:2;rotate:-35deg;background:var(--kr);color:#fff;font-weight:900;font-size:.9375rem;padding:5px 40px;border-block:2px solid var(--kq)}
+#vw .ak2-s.rz>*{position:relative;z-index:1;margin:0!important}
+#vw .ak2-s.rz a{display:block;background:var(--kq);color:#fff!important;padding:14px 16px 2px!important;border-top:3px solid var(--ks)}
+#vw .ak2-s.rz small{display:block;background:var(--kq);color:#D9D4CB!important;padding:4px 16px 14px!important}
+#vw .ak2-s.rz:hover{transform:translateY(-12px)}
+
+/* Sertifikat «Ichkarida» va kirgan Sertifikatdagi vositalar: rasmli eshiklar */
+#vw .ab-tls{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))!important;gap:16px!important}
+#vw .ab-tl.rz{display:flex!important;flex-direction:column;align-items:stretch;gap:2px;padding:0 0 14px!important;min-height:0!important;overflow:hidden;border:3px solid var(--kq)!important;border-radius:20px!important;box-shadow:0 6px 0 var(--kq)!important;background:#fff!important;transition:transform .25s cubic-bezier(.3,1.6,.5,1);animation:kvUp .5s both}
+#vw .ab-tl.rz::before{content:"";display:block;aspect-ratio:16/9;margin-bottom:10px;background:var(--im) center/cover no-repeat;border-bottom:3px solid var(--kq);transition:background-size .6s,transform .6s cubic-bezier(.2,.8,.2,1)}
+#vw .ab-tl.rz:hover{transform:translateY(-8px)}#vw .ab-tl.rz:hover::before{transform:scale(1.06)}
+#vw .ab-tl.rz .ab-ti{position:absolute;top:10px;left:10px;width:44px;height:44px;border-radius:12px;background:var(--ks)!important;border:3px solid var(--kq);display:grid;place-items:center;color:var(--kq)!important}
+#vw .ab-tl.rz{position:relative}
+#vw .ab-tl.rz b{padding:0 16px;font-size:1.25rem!important;line-height:1.15}
+#vw .ab-tl.rz small{padding:0 16px;font-size:1rem!important;color:#55524B!important}
+#vw .ab-tls .ab-tl.rz:nth-child(2){animation-delay:.08s}#vw .ab-tls .ab-tl.rz:nth-child(3){animation-delay:.16s}#vw .ab-tls .ab-tl.rz:nth-child(4){animation-delay:.24s}
+#vw .ab-grp h3{font-size:1.25rem!important;text-transform:none!important;letter-spacing:0!important;margin:6px 0 10px}
+
+/* Sertifikat «Imtihon»: imtihon biletlari */
+#vw .ab-tkr{gap:18px!important;padding:12px 4px 22px!important}
+#vw .ab-tk{flex:0 0 220px!important;min-height:150px!important;padding:18px 22px 18px 30px!important;border:3px solid var(--kq)!important;border-radius:14px!important;box-shadow:0 6px 0 var(--kq)!important;background:radial-gradient(circle at 0 50%,#FBF8F0 0 13px,transparent 14px),radial-gradient(circle at 100% 50%,#FBF8F0 0 13px,transparent 14px),linear-gradient(90deg,transparent 64%,var(--ks) 64%)!important;align-content:space-between!important;transition:transform .25s cubic-bezier(.3,1.6,.5,1);animation:kvUp .5s both}
+#vw .ab-tk::before{content:""!important;position:absolute!important;top:12px!important;bottom:12px!important;left:64%!important;width:0!important;border-left:3px dashed var(--kq)!important;background:none!important}
+#vw .ab-tk b{font-size:2.75rem!important;line-height:1;font-weight:900;letter-spacing:-.03em}
+#vw .ab-tk::after{content:"Rasmiy format · 75 ball";font-size:1rem;font-weight:700;color:#55524B;max-width:60%}
+#vw .ab-tk .ab-i,#vw .ab-tk>svg{position:absolute;right:22px;top:50%;translate:0 -50%;width:34px!important;height:34px!important}
+#vw .ab-tk:hover{transform:translateY(-8px) rotate(-1.5deg)}
+#vw .ab-tk.ms::after{content:"Yechildi";color:var(--kr);font-weight:900}
+#vw .ab-tk.lk{opacity:.6}
+
+/* Studiya kutubxonasi: Kazuslar, Metodikalar, Tayyor darslar */
+#vw .stu-lib.rz{padding:0 0 16px!important;overflow:hidden;border:3px solid var(--kq)!important;border-radius:20px!important;box-shadow:0 6px 0 var(--kq)!important;transition:transform .25s cubic-bezier(.3,1.6,.5,1);animation:kvUp .5s both}
+#vw .stu-lib.rz .stu-cv{height:auto!important;aspect-ratio:16/9;border:0!important;border-bottom:3px solid var(--kq)!important;border-radius:0!important;background:var(--im) center/cover no-repeat!important;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+#vw .stu-lib.rz .stu-cv>svg{display:none}
+#vw .stu-lib.rz:hover{transform:translateY(-8px)}#vw .stu-lib.rz:hover .stu-cv{transform:scale(1.06)}
+#vw .stu-lib.rz>b,#vw .stu-lib.rz>small,#vw .stu-lib.rz .stu-ft{padding:0 18px}
+#vw .stu-lib.rz>b{font-size:1.25rem;line-height:1.2}#vw .stu-lib.rz>small{font-size:1rem!important}
+
+/* Fanlar javoni: «Hamma fanlar» ustida bloklar o'rniga kitob uyumi rasmi */
+#vw .dsy-g5 .dsy-all::before,#vw .dsy-g5 .dsy-all::after{display:none!important}
+#vw .dsy-g5 .dsy-all{height:auto!important;margin-top:0!important;padding:0 0 12px!important;overflow:hidden;background:var(--ks)!important;border:3px solid var(--kq)!important}
+#vw .dsy-g5 .dsy-all i{display:block!important;width:auto!important;height:150px!important;border-radius:0!important;margin:0 0 10px!important;border-bottom:3px solid var(--kq);background:url(/sayt/oyin/kodeks.webp) center/cover no-repeat!important;box-shadow:none!important}
+#vw .dsy-g5 .dsy-all i>svg{display:none}
+#vw .dsy-g5 .dsy-all:hover i{background-size:115%!important}
+
+@media (max-width:640px){#vw .ab-tls{grid-template-columns:1fr 1fr!important;gap:12px!important}#vw .ab-tl.rz b{font-size:1.0625rem!important;padding:0 10px}#vw .ab-tl.rz small{padding:0 10px}#vw .ab-tl.rz .ab-ti{width:36px;height:36px}
+ #vw .ab-tk{flex-basis:180px!important}#vw .ab-tk b{font-size:2.25rem!important}}
+@media (prefers-reduced-motion:reduce){#vw .rz,#vw .rz::before,#vw .ab-tk{animation:none!important;transition:none!important}}
+#vw .ab-tk b{white-space:nowrap}#vw .ab-tk b i{font-style:normal;font-size:1.125rem;font-weight:800;letter-spacing:0;margin-left:2px}
+#vw .ab-tk.lk .ab-i,#vw .ab-tk.lk>svg{right:18px}
+#vw .dsy-g5 .dsy-all{align-items:stretch!important;text-align:center}#vw .dsy-g5 .dsy-all i{align-self:stretch!important;width:auto!important;flex:none}
+/* Studiya «Telefonsiz dars» va «Yangi dars»: rasmli eshik */
+#vw .tlf-tiles{gap:16px!important}
+#vw .tlf-tl1.rz,#vw .stu-new.rz{position:relative;display:flex!important;flex-direction:column;align-items:stretch;text-align:left;gap:4px;padding:0 0 14px!important;overflow:hidden;border:3px solid var(--kq)!important;border-radius:20px!important;box-shadow:0 6px 0 var(--kq)!important;background:#fff!important;transition:transform .25s cubic-bezier(.3,1.6,.5,1);animation:kvUp .5s both}
+#vw .tlf-tl1.rz::before,#vw .stu-new.rz::before{content:"";display:block;aspect-ratio:16/9;margin-bottom:8px;background:var(--im) center/cover no-repeat;border-bottom:3px solid var(--kq);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+#vw .tlf-tl1.rz:hover,#vw .stu-new.rz:hover{transform:translateY(-8px)}#vw .tlf-tl1.rz:hover::before,#vw .stu-new.rz:hover::before{transform:scale(1.06)}
+#vw .tlf-tl1.rz .tlf-i,#vw .stu-new.rz .stu-plus{position:absolute;top:10px;left:10px;width:44px;height:44px;border-radius:12px;border:3px solid var(--kq);display:grid;place-items:center;background:var(--ks)!important;color:var(--kq)!important;margin:0}
+#vw .tlf-tl1.rz b,#vw .stu-new.rz b{padding:0 16px;font-size:1.1875rem}#vw .tlf-tl1.rz small,#vw .stu-new.rz small{padding:0 16px;font-size:1rem!important}
+#vw .stu-new.rz{width:260px}
+/* 21.11: «tiniq, to'liq ko'rinsin» — muqova (16:9) kesilmaydi va ustiga matn tushmaydi: tepada butun rasm, ostida qora lentada nom */
+#vw .ak2-s.rz{flex:0 0 320px!important;height:auto!important;display:flex!important;flex-direction:column;justify-content:flex-start!important}
+#vw .ak2-s.rz::before{position:static!important;inset:auto!important;display:block;aspect-ratio:16/9;width:100%;background:var(--im) center/cover no-repeat!important;border-bottom:3px solid var(--ks);flex:none}
+#vw .ak2-s.rz a{border-top:0!important;padding-top:14px!important;flex:1}
+#vw .ak2-s.rz::after{top:12px;left:-30px;font-size:.875rem;padding:4px 36px}
+#vw .ak2-s.rz:hover::before{transform:none}#vw .ak2-s.rz:hover{transform:translateY(-10px)}
+@media (max-width:640px){#vw .ak2-s.rz{flex-basis:260px!important}}
+#vw .ak2-s.rz a{flex:none!important}#vw .ak2-s.rz small{flex:1;align-content:end}#vw .ak2-sl{align-items:stretch}
