@@ -4,7 +4,7 @@ import { esc, type BotApi, type InlineButton } from "@/lib/bot/api";
 import type { CardInfo } from "@/lib/contest-card";
 import { contestResult, referralResult, SHARE_CARDS, shareCardResult } from "@/lib/share-cards";
 import { discountPct, saleUntilText } from "@/lib/price";
-import { DOYSE_PAY_TG, DOYSE_PAY_WEB, NARX_ZAXIRA, narxQatorlar, type DoyseNarx } from "@/lib/bugungi-narx";
+import { DOYSE_PAY_TG, NARX_ZAXIRA, narxQatorlar, type DoyseNarx } from "@/lib/bugungi-narx";
 import { BOT_LOGIN_PREFIX, hashLoginToken, isLoginToken, tgFromCallback } from "@/lib/bot-login";
 import type { TelegramUser } from "@/lib/telegram";
 import { BOOK_MENU, BOOKS, isBookCode, isBookVariant, sum, VARIANT_LABEL, type BookCode, type BookVariant } from "@/lib/book-catalog";
@@ -1080,14 +1080,14 @@ export const receiptOkText = (title: string, amount: number) =>
 /** Payme — asosiy usul: Mini App'dagi Premium to'lov sahifasi (Payme birinchi) */
 export const paymeButton = (siteUrl: string, path = "/app/premium"): InlineButton[][] => openApp(siteUrl, "💳 Payme orqali to‘lash", path);
 
-/** /premium xabari (16.11): DOYSE tariflari «bugungi narx» bilan; to'lov — DOYSE Mini App yoki doyse.uz */
+/** /premium xabari (16.11): DOYSE tariflari «bugungi narx» bilan; to'lov — DOYSE Mini App (21.11: doyse.uz yopiq) */
 export function doyseOffer(info: Extract<PremiumInfo, { linked: true }>): { html: string; kb: InlineButton[][] } {
   const head = info.until
     ? `💎 <b>Premium faol</b> — ${esc(info.until)} gacha.\n\nUzaytirish — DOYSE tariflari bilan:`
     : "💎 <b>Premium va VIP</b>\n\n✅ Cheksiz mashq va sinov variantlari\n✅ Javob, izoh va qonun moddasi\n✅ Mavzular tahlili";
   return {
     html: `${head}\n\n${narxQatorlar(info.narx ?? NARX_ZAXIRA)}`,
-    kb: [[{ text: "💎 DOYSE’da olish", url: DOYSE_PAY_TG }], [{ text: "🌐 doyse.uz orqali", url: DOYSE_PAY_WEB }]],
+    kb: [[{ text: "💎 DOYSE’da olish", url: DOYSE_PAY_TG }]],   // 21.11: doyse.uz yopiq — veb havola yo'q
   };
 }
 

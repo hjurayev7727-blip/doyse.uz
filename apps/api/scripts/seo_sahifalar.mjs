@@ -1,6 +1,6 @@
 // 14.11 (24-poll 20): Google uchun statik fan/mavzu sahifalari — site/fan/<fan>.html, site/fan/<fan>/<t>.html + sitemap.
 // Ishga tushirish (build_site.py chaqiradi): node --import ./test/_cfstub.mjs scripts/seo_sahifalar.mjs
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { FAN_DEF } from '../src/fan.mjs';
 import { topics } from '../src/sayt.mjs';
@@ -17,8 +17,8 @@ const page = ({ path, title, desc, body, ld }) => `<!doctype html>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${h(title)}</title>
 <meta name="description" content="${h(desc)}">
+<meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="theme-color" content="#FAF7F0">
-<link rel="canonical" href="${U}${path}">
 <link rel="icon" href="/favicon.svg?v=1" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/icon-192.png?v=2">
 <link rel="stylesheet" href="/sayt.css?v=1">
@@ -83,8 +83,7 @@ ${K.length > 3 || Q.length > 2 ? `<div class="yopiq">${K.length > 3 ? `<h2 class
       urls.push(p);
     });
   }
-  const sm = `${SITE}sitemap.xml`, old = readFileSync(sm, 'utf8').replace(/\s*<url><loc>https:\/\/doyse\.uz\/fan\/[^<]*<\/loc><\/url>/g, '');
-  writeFileSync(sm, old.replace('</urlset>', `${urls.map(u => `<url><loc>${U}${u}</loc></url>`).join('\n')}\n</urlset>`));
+  // 21.11 (egasi, 4 poll): sayt yopiq — sitemap yo'q, sahifalar noindex (robots.txt, _headers X-Robots-Tag)
   return urls.length;
 }
 console.log(`seo: ${build()} sahifa`);

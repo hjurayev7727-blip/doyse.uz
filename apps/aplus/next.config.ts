@@ -14,6 +14,7 @@ const nextConfig: NextConfig = {
       {
         source: "/(.*)",
         headers: [
+          { key: "X-Robots-Tag", value: "noindex, nofollow, noarchive, nosnippet" },   // 21.11: platforma yopiq
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           // X-Frame-Options: DENY o'rniga — Telegram Web Mini App'ni iframe ichida ochadi

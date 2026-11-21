@@ -20,6 +20,8 @@ const nunito = Nunito({ variable: "--font-nunito", subsets: ["latin", "cyrillic"
 const inter = Inter({ variable: "--font-inter", subsets: ["latin", "cyrillic"] });
 
 export const metadata: Metadata = {
+  // 21.11 (egasi, 4 poll): platforma yopiq — qidiruv tizimlari indekslamasin (robots.ts, next.config X-Robots-Tag)
+  robots: { index: false, follow: false, nocache: true, googleBot: { index: false, follow: false, noimageindex: true } },
   applicationName: "DOYSE",
   appleWebApp: { capable: true, title: "DOYSE", statusBarStyle: "default" },
   title: { default: "DOYSE — huquqdan milliy sertifikatga tayyorgarlik", template: "%s · DOYSE" },

@@ -11,7 +11,8 @@ export const DOYSE_BOT = "doyse_uz_bot";
 /** Telegram ichida: DOYSE Mini App to'lov oynasi (m6.js m6route: «prem» → paySheet; VIP uchun alohida param yo'q — oynada VIP sukut bo'yicha tanlangan) */
 export const DOYSE_PAY_TG = `https://t.me/${DOYSE_BOT}?startapp=prem`;
 /** Brauzerda: doyse.uz narxlar sahifasi */
-export const DOYSE_PAY_WEB = "https://doyse.uz/#/narx";
+// 21.11 (egasi, 4 poll): doyse.uz yopiq — veb havola o'rniga ham DOYSE bot Mini App
+export const DOYSE_PAY_WEB = DOYSE_PAY_TG;
 
 const int = (x: unknown) => (Number.isFinite(Number(x)) && Number(x) > 0 ? Math.round(Number(x)) : 0);
 

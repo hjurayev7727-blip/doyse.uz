@@ -5,6 +5,8 @@ import { safeNext } from "@/lib/redirect";
 import { sessionCookieOptions } from "@/lib/supabase/cookies";
 
 const PROTECTED = ["/app", "/ustoz", "/admin"];
+// 21.11 (egasi, 4 poll): platforma yopiq — mehmon bosh sahifa (landing) o'rniga to'g'ridan-to'g'ri /kirish ga
+const GUEST_CLOSED = (path: string) => path === "/";
 
 /**
  * 1) Supabase sessiya tokenini yangilab, cookie'ga yozadi.
@@ -13,7 +15,7 @@ const PROTECTED = ["/app", "/ustoz", "/admin"];
  */
 export async function proxy(request: NextRequest) {
   const path = request.nextUrl.pathname;
-  const isProtected = PROTECTED.some((p) => path === p || path.startsWith(`${p}/`));
+  const isProtected = GUEST_CLOSED(path) || PROTECTED.some((p) => path === p || path.startsWith(`${p}/`));
 
   if (!isConfigured) {
     // Supabase hali ulanmagan — yopiq bo'limlar o'rniga kirish sahifasidagi sozlash eslatmasi
@@ -25,7 +27,7 @@ export async function proxy(request: NextRequest) {
     if (!isProtected) return NextResponse.next();
     const url = request.nextUrl.clone();
     url.pathname = "/kirish";
-    url.search = `?keyin=${encodeURIComponent(path + request.nextUrl.search)}`;
+    url.search = GUEST_CLOSED(path) ? "" : `?keyin=${encodeURIComponent(path + request.nextUrl.search)}`;
     return NextResponse.redirect(url);
   }
 
@@ -52,7 +54,7 @@ export async function proxy(request: NextRequest) {
   if (!signedIn && isProtected) {
     const url = request.nextUrl.clone();
     url.pathname = "/kirish";
-    url.search = `?keyin=${encodeURIComponent(path + request.nextUrl.search)}`;
+    url.search = GUEST_CLOSED(path) ? "" : `?keyin=${encodeURIComponent(path + request.nextUrl.search)}`;
     return NextResponse.redirect(url);
   }
   if (signedIn && path === "/kirish") {
