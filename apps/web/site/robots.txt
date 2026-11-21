@@ -1,7 +1,4 @@
+# 21.11 (egasi, 4 poll): doyse.uz yopiq — qidiruv tizimlari va AI kraulerlar indekslamasin.
+# Eslatma: indeksdagi eski sahifalar tushib ketishi uchun barcha javoblarda X-Robots-Tag: noindex bor (_headers).
 User-agent: *
-Allow: /
-Allow: /talaba
-Disallow: /shtab
-Disallow: /shtab.html
-
-Sitemap: https://doyse.uz/sitemap.xml
+Disallow: /

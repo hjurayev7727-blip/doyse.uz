@@ -404,7 +404,7 @@ function vDoyse(){const H=S.H;if(!H)return skel(3);let h='';
  h+='<div class="h2">Ekotizim <small>bir profil — hamma tizim</small></div><div class="orb" id="k-orb"><div class="ring"></div><div class="glow"></div><span class="core"><img src="img/dz-salom.webp" alt=""></span>'+
   ORB.map((p,i)=>'<button type="button" class="pl" data-a="orbp" data-i="'+i+'"><img src="'+p[0]+'" alt=""><small>'+(p[3]?'<i style="background-image:url('+p[3]+')"></i>':'')+p[1]+'</small></button>').join('')+'<span class="hint" aria-hidden="true">↔ Suring — aylanadi · bosing — ochiladi</span></div>';
  return h}
-const ORB=[['img/o-studiya.webp','Studiya','Video darslar va kontent yaratish','img/l-doyse.webp','https://doyse.uz/#/yarat'],['img/l-doyse.webp','doyse.uz sayti','Kompyuterda to‘liq platforma','','https://doyse.uz/'],['img/l-aplus.webp','A+ sertifikat','Milliy sertifikatga tayyorlov','','https://t.me/aplushuquq_bot?startapp=src_doyse'],['img/m-ilmbek.svg','Ilmiy agent','Ilmbek — dissertatsiya va maqola yordamchisi','','https://t.me/ilmiyagentbot?startapp=src_doyse']];
+const ORB=[['img/o-studiya.webp','Studiya','Video darslar va kontent yaratish','img/l-doyse.webp','https://doyse.uz/#/yarat'],['img/l-aplus.webp','A+ sertifikat','Milliy sertifikatga tayyorlov','','https://t.me/aplushuquq_bot?startapp=src_doyse'],['img/m-ilmbek.svg','Ilmiy agent','Ilmbek — dissertatsiya va maqola yordamchisi','','https://t.me/ilmiyagentbot?startapp=src_doyse']];
 // 3D orbita: ellips bo'ylab aylanadi (orqadagilar kichik/xira), suriladi (inersiya); RM/lite da to'xtaydi
 const OB={a:0,v:0,drag:null,moved:0};
 function orbInit(){const o=R.querySelector('#k-orb');if(!o)return;const els=[...o.querySelectorAll('.pl')],calm=RM.matches||S.lite,v0=calm?0:.0035;OB.v=v0;

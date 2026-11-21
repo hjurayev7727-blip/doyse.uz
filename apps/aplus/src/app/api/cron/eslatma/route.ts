@@ -5,7 +5,7 @@ import { BotApiError, esc } from "@/lib/bot/api";
 import { broadcast } from "@/lib/bot/broadcast";
 import { openApp } from "@/lib/bot/handler";
 import { doyseNarx } from "@/lib/cached";
-import { DOYSE_PAY_TG, DOYSE_PAY_WEB, narxQatorlar } from "@/lib/bugungi-narx";
+import { DOYSE_PAY_TG, narxQatorlar } from "@/lib/bugungi-narx";
 import { botApi, flushReferralNotices, notifyUser } from "@/lib/bot/server";
 import { sendDueChannelPosts } from "@/lib/channel";
 import { trialProgressText, type TrialProgress } from "@/lib/marketing-text";
@@ -99,7 +99,7 @@ export async function GET(request: NextRequest) {
     try {
       await api.sendMessage(t.telegram_id, html + trialProgressText(progress as TrialProgress | null) + offerLine, {
         reply_markup: {
-          inline_keyboard: [[{ text: "💎 DOYSE’da olish", url: DOYSE_PAY_TG }], [{ text: "🌐 doyse.uz orqali", url: DOYSE_PAY_WEB }]],
+          inline_keyboard: [[{ text: "💎 DOYSE’da olish", url: DOYSE_PAY_TG }]],
         },
       });
       await admin.from("profiles").update({ trial_notice: t.kind }).eq("id", t.user_id);

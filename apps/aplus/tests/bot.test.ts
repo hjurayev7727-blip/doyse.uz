@@ -276,7 +276,7 @@ describe("botda Premium", () => {
     const { d, sent } = deps({ premiumInfo: async () => info });
     await handleUpdate(msg("/premium"), d);
     const kb = (sent[0].opts as { reply_markup: { inline_keyboard: { url?: string; text: string }[][] } }).reply_markup.inline_keyboard;
-    expect(kb.flat().map((b) => b.url)).toEqual(["https://t.me/doyse_uz_bot?startapp=prem", "https://doyse.uz/#/narx"]);
+    expect(kb.flat().map((b) => b.url)).toEqual(["https://t.me/doyse_uz_bot?startapp=prem"]);
     expect(sent[0].html).toContain("19 990 so‘m");
     expect(sent[0].html).toContain("odatiy narx <s>300 000</s>");
     expect(sent[0].html).not.toContain("29 000");

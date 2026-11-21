@@ -578,7 +578,7 @@ function storyCanvas(rankOnly){const W=1080,Hh=1920,c=document.createElement('ca
   x.fillStyle='rgba(255,255,255,.92)';x.font='120px system-ui';x.fillText('★',W/2,1162);x.fillStyle='#fff';x.font='800 72px "Bricolage Grotesque",system-ui';x.fillText(tr(rn(rk.name)+' liga'),W/2,1350)}
  x.font='800 46px system-ui';x.fillStyle='rgba(255,255,255,.95)';x.fillText(tr('🔥 '+st+' kun seriya'),W/2,1460);
  x.font='700 44px system-ui';x.fillStyle='rgba(255,255,255,.9)';x.fillText(String((ME&&ME.name)||'')+(ME&&ME.sgr?' · '+tr(ME.sgr+'-guruh'):''),W/2,Hh-260);
- x.font='800 42px system-ui';x.fillStyle='#FFE29A';x.fillText(tr('doyse.uz · Sen ham sinab ko‘r → @doyse_uz_bot'),W/2,Hh-180);
+ x.font='800 42px system-ui';x.fillStyle='#FFE29A';x.fillText(tr('Sen ham sinab ko‘r → @doyse_uz_bot'),W/2,Hh-180);
  return c}
 window.yStory=function(rankOnly){hap('light');let c;try{c=storyCanvas(rankOnly)}catch(e){return toast('Rasm tayyorlanmadi')}const url=c.toDataURL('image/jpeg',.88);yStory.u=url;yStory.c=c;
  const o=ov('st9');o.innerHTML='<img class="stimg ydrop" src="'+url+'" alt="Story kartasi"><div style="color:rgba(255,255,255,.6);margin:14px 0 10px;font-size:12px;font-weight:600">9:16 · Telegram va Instagram story uchun</div>'+
