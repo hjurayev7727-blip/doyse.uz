@@ -71,6 +71,7 @@ html.w17on body,html.w17on .mn{background:#FBF8F0}
 .yx-steps{display:flex;gap:7px}.yx-steps i{width:14px;height:22px;border-radius:50% 50% 46% 46%;border:2px solid var(--q);background:#fff}.yx-steps i:nth-child(odd){translate:0 -5px;rotate:-12deg}.yx-steps i:nth-child(even){translate:0 5px;rotate:12deg}.yx-steps i.on{background:var(--q)}
 .yx-go{background:var(--q);color:#fff;font-weight:800;font-size:1.125rem;border-radius:999px;padding:14px 26px;white-space:nowrap}
 .yx-task.ok{background:#fff}.yx-task.ok .yx-flag{background-image:linear-gradient(#1E9E57,#1E9E57)}
+/* 21.11 (DOY-0015): yangi foydalanuvchi — xush kelibsiz sovg'asi */.yx-tags .yx-gift{background:var(--r);color:#fff;border-color:var(--q)}.yx-new .yx-task{outline:4px dashed var(--r);outline-offset:6px}
 .yx-map{position:relative;height:460px;margin-top:6px}
 .yx-road{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .yx-road path{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round}
