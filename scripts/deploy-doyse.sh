@@ -43,7 +43,7 @@ npx turbo run build
 [ -n "$TESTSIZ" ] || (cd "$API" && GATE_UNIT=1 sh test/gate.sh) || { echo "❌ Unit testlar yiqildi — deploy qilinmaydi."; exit 1; }
 toza "Build yoki testlar papkani o'zgartirdi — deploy qilinmaydi"
 # 16.11 audit: Worker hajmi darvozasi — bepul chegara 3 MiB (gzip, wrangler hisobi); 2,8 MiB (2867 KiB) dan oshsa to'xtaydi
-WOUT=$(mktemp -d)
+WOUT=$(mktemp -d "${TMPDIR:-/tmp}/doyse-wout.XXXXXX")   # 21.11: shablonsiz mktemp macOS da tizim papkasini oladi (sandbox rad etadi)
 (cd "$API" && wrangler deploy --dry-run --outdir "$WOUT" > "$WOUT/log.txt" 2>&1) || { cat "$WOUT/log.txt"; echo "❌ wrangler deploy --dry-run yiqildi — deploy qilinmaydi."; exit 1; }
 WGZ=$(sed -n 's/.*gzip: \([0-9.]*\) KiB.*/\1/p' "$WOUT/log.txt" | tail -1)
 [ -n "$WGZ" ] || { cat "$WOUT/log.txt"; echo "❌ Worker hajmini o'lchab bo'lmadi — deploy qilinmaydi."; exit 1; }
