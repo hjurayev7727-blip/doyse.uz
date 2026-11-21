@@ -35,6 +35,15 @@ img{display:block;max-width:100%}
 .act{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 
 .hero{padding-top:clamp(16px,3.4vh,44px)}
+.hero .hsrch{display:flex;align-items:center;gap:14px;margin:clamp(16px,2.6vh,30px) 0 6px;padding:10px 10px 10px 12px;background:#FBF9F2;border:4px solid #1D1C19;border-radius:999px;box-shadow:0 6px 0 #1D1C19,0 2px 0 #1D1C19 inset}
+.hero .hsrch select{appearance:none;-webkit-appearance:none;font:800 1.125rem/1 var(--f2,inherit);font-family:inherit;padding:16px 46px 16px 22px;border:3px solid #1D1C19;border-radius:999px;background:#F0DC9C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231D1C19' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/20px;color:#1D1C19;cursor:pointer;max-width:16rem}
+.hero .hsrch>span{color:#F5B400;font-size:1.7rem;line-height:1}
+.hero .hsrch input{flex:1;min-width:0;font:600 1.375rem/1.2 inherit;font-family:inherit;border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;color:#1D1C19;padding:10px 4px}
+.hero .hsrch input::placeholder{color:#6B675D;opacity:1}
+.hero .hsrch button{flex:none;width:60px;height:60px;border:3px solid #1D1C19;border-radius:50%;background:#F5B400;color:#1D1C19;font:800 1.7rem/1 inherit;cursor:pointer;box-shadow:0 4px 0 #1D1C19;transition:transform .12s}
+.hero .hsrch button:hover{transform:translateY(-2px)}.hero .hsrch button:active{transform:translateY(3px);box-shadow:0 1px 0 #1D1C19}
+.hero .hsrch:focus-within{outline:4px solid #E5322D;outline-offset:4px}
+@media (max-width:700px){.hero .hsrch{flex-wrap:wrap;border-radius:28px;gap:10px}.hero .hsrch select{flex:1;max-width:none}.hero .hsrch>span{display:none}.hero .hsrch input{flex-basis:calc(100% - 74px);order:3}.hero .hsrch button{order:4;width:54px;height:54px}}
 h1{font:800 clamp(2.9rem,min(8.3vw,15.4vh),7.1rem)/.89 var(--f);font-stretch:75%;letter-spacing:-.02em}
 h1 em{font:italic 400 1.05em/.9 var(--it);letter-spacing:-.022em;padding:0 .1em 0 .04em;margin-left:-.04em;
  background:var(--mk-y) no-repeat 0 72%/100% 60%;-webkit-box-decoration-break:clone;box-decoration-break:clone}
