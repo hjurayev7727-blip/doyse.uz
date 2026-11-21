@@ -10,7 +10,7 @@
   const AIERR = 'AI hozir band. Birozdan keyin urinib koʻring.';
   const save = () => lsS(KEY, JSON.stringify(C.slice(-20)));
   const bub = m => `<div class="gai-m ${m.r === 'a' ? 'gai-a' : 'gai-u'}${m.err ? ' gai-e' : ''}">${esc(m.t)}${m.m ? `<small>Manba: ${esc(m.m)}</small>` : ''}${m.x ? `<em class="gai-nx">${esc(m.x)}</em>` : ''}</div>`;
-  const hidden = () => FS.test(location.hash);
+  const hidden = () => FS.test(location.hash) || (!isOpen && /^#?\/?$/.test(location.hash));   // 21.11 (egasi 4-poll): Boshda tepadagi AI qatori bor — yopiq suzuvchi tugma yashiriladi, suhbat ochilsa ko'rinadi
   function body() {
     const intro = C.length ? '' : `<div class="gai-m gai-a">Salom! Men AI ustozman — huquq fanlaridan bilim olishga va bilimingizni tekshirishga yordam beraman. Savolingizni yozing${guest ? ' — 5 ta savol bepul' : ''}.</div><div class="gai-ex">${EX.map(x => `<button type="button" data-gaiq="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
     return intro + C.map(bub).join('') + (busy ? '<div class="gai-m gai-a gai-t"><i></i><i></i><i></i></div>' : '') +
@@ -60,6 +60,5 @@
     const r = new SR(); r.lang = 'uz-UZ'; r.interimResults = false; m.classList.add('on');
     r.onresult = ev => { const i = m.closest('form').querySelector('input'); i.value = ev.results[0][0].transcript; i.focus(); };
     r.onend = r.onerror = () => m.classList.remove('on'); try { r.start(); } catch { m.classList.remove('on'); } });
-  document.addEventListener('click', e => { if (e.target.closest && e.target.closest('[data-aiustoz]')) { e.preventDefault(); window.dyAI.open(); } });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount); else mount();
 })();

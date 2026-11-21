@@ -35,17 +35,8 @@ img{display:block;max-width:100%}
 .act{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 
 .hero{padding-top:clamp(16px,3.4vh,44px)}
-.hero .hsrch{display:flex;align-items:center;gap:14px;margin:clamp(16px,2.6vh,30px) 0 6px;padding:10px 10px 10px 12px;background:#FBF9F2;border:4px solid #1D1C19;border-radius:999px;box-shadow:0 6px 0 #1D1C19,0 2px 0 #1D1C19 inset}
-.hero .hsrch select{appearance:none;-webkit-appearance:none;font-family:inherit;font-weight:800;font-size:1.125rem;line-height:1;padding:16px 46px 16px 22px;border:3px solid #1D1C19;border-radius:999px;background:#F0DC9C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231D1C19' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/20px;color:#1D1C19;cursor:pointer;max-width:16rem}
-.hero .hsrch>span{color:#F5B400;font-size:1.7rem;line-height:1}
-.hero .hsrch input{flex:1;min-width:0;font-family:inherit;font-weight:600;font-size:1.375rem;line-height:1.2;border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;color:#1D1C19;padding:10px 4px}
-.hero .hsrch input::placeholder{color:#6B675D;opacity:1}
-.hero .hsrch button{flex:none;width:60px;height:60px;border:3px solid #1D1C19;border-radius:50%;background:#F5B400;color:#1D1C19;font-family:inherit;font-weight:800;font-size:1.7rem;line-height:1;cursor:pointer;box-shadow:0 4px 0 #1D1C19;transition:transform .12s}
-.hero .hsrch button:hover{transform:translateY(-2px)}.hero .hsrch button:active{transform:translateY(3px);box-shadow:0 1px 0 #1D1C19}
+${HSCSS17('.hero')}
 .hero .hero-top{display:none}   /* namuna: sarlavha → qidiruv → 4 qahramon; matn SEO uchun DOMda qoladi */
-.hero .hsrch .hmic{width:48px;height:48px;border:0;box-shadow:none;background:transparent;color:#1D1C19;display:grid;place-items:center}.hero .hsrch .hmic:hover{transform:none;background:#F3EBD2}.hero .hsrch .hmic.on{color:#E5322D;animation:hmicP 1s infinite}@keyframes hmicP{50%{opacity:.45}}
-.hero .hsrch:focus-within{outline:4px solid #E5322D;outline-offset:4px}
-@media (max-width:700px){.hero .hsrch{flex-wrap:wrap;border-radius:28px;gap:10px}.hero .hsrch select{flex:1;max-width:none}.hero .hsrch>span{display:none}.hero .hsrch input{flex-basis:calc(100% - 74px);order:3}.hero .hsrch button{order:4;width:54px;height:54px}}
 h1{font:800 clamp(2.9rem,min(8.3vw,15.4vh),7.1rem)/.89 var(--f);font-stretch:75%;letter-spacing:-.02em}
 h1 em{font:italic 400 1.05em/.9 var(--it);letter-spacing:-.022em;padding:0 .1em 0 .04em;margin-left:-.04em;
  background:var(--mk-y) no-repeat 0 72%/100% 60%;-webkit-box-decoration-break:clone;box-decoration-break:clone}
@@ -309,12 +300,25 @@ const W17K = [['k-ai-yurist', 'AI bilan xavfsiz va tez ishlashni o‘rganasiz', 
 const W17G = [['g-quiz', 'Viktorina'], ['g-mill', 'Millioner'], ['g-bal', 'Sharlar'], ['g-maze', 'Labirint'], ['g-xot', 'Xotira'], ['g-plane', 'Samolyot']];
 const w17img = n => `/sayt/wow/${n}.webp?v=${IMH}`;
 
+// 21.11 (egasi 4-poll): AI ustoz qatori — mehmon va kirgan Boshda bir xil (bugun.js ham ishlatadi); uslubi wow17.css da
+const HSCSS17 = p => `${p} .hsrch{display:flex;align-items:center;gap:14px;margin:clamp(16px,2.6vh,30px) 0 6px;padding:10px 10px 10px 12px;background:#FBF9F2;border:4px solid #1D1C19;border-radius:999px;box-shadow:0 6px 0 #1D1C19,0 2px 0 #1D1C19 inset}
+${p} .hsrch select{appearance:none;-webkit-appearance:none;font-family:inherit;font-weight:800;font-size:1.125rem;line-height:1;padding:16px 46px 16px 22px;border:3px solid #1D1C19;border-radius:999px;background:#F0DC9C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231D1C19' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/20px;color:#1D1C19;cursor:pointer;max-width:16rem}
+${p} .hsrch>span{color:#F5B400;font-size:1.7rem;line-height:1}
+${p} .hsrch input{flex:1;min-width:0;font-family:inherit;font-weight:600;font-size:1.375rem;line-height:1.2;border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;color:#1D1C19;padding:10px 4px}
+${p} .hsrch input::placeholder{color:#6B675D;opacity:1}
+${p} .hsrch button{flex:none;width:60px;height:60px;border:3px solid #1D1C19;border-radius:50%;background:#F5B400;color:#1D1C19;font-family:inherit;font-weight:800;font-size:1.7rem;line-height:1;cursor:pointer;box-shadow:0 4px 0 #1D1C19;transition:transform .12s}
+${p} .hsrch button:hover{transform:translateY(-2px)}${p} .hsrch button:active{transform:translateY(3px);box-shadow:0 1px 0 #1D1C19}
+${p} .hsrch .hmic{width:48px;height:48px;border:0;box-shadow:none;background:transparent;color:#1D1C19;display:grid;place-items:center}${p} .hsrch .hmic:hover{transform:none;background:#F3EBD2}${p} .hsrch .hmic.on{color:#E5322D;animation:hmicP 1s infinite}@keyframes hmicP{50%{opacity:.45}}
+${p} .hsrch .sl9{width:auto;height:auto;max-width:16rem;padding:16px 46px 16px 22px;border-radius:999px;background:#F0DC9C;font-size:1.125rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:none}   /* kirgan Boshda st9.js sel9 native select o'rniga tugma qo'yadi */
+${p} .hsrch:focus-within{outline:4px solid #E5322D;outline-offset:4px}
+@media (max-width:700px){${p} .hsrch{flex-wrap:wrap;border-radius:28px;gap:10px}${p} .hsrch select{flex:1;max-width:none}${p} .hsrch>span{display:none}${p} .hsrch input{flex-basis:calc(100% - 74px);order:3}${p} .hsrch button{order:4;width:54px;height:54px}${p} .hsrch .sl9~.hmic{order:0}${p} .hsrch .sl9{order:0;flex:1;max-width:none;height:auto;width:auto}}`;   // p — '.hero' (mehmon, shadow DOM ichida) yoki '.yx' (kirgan Bosh)
+const HSRCH17 = () => `<form class="hsrch" role="search"><select aria-label="Fan">${['Jinoyat huquqi','Fuqarolik huquqi','Mehnat huquqi','Konstitutsiyaviy huquq','Maʼmuriy huquq','Oila huquqi'].map(x => `<option>${x}</option>`).join('')}</select><span aria-hidden="true">✦</span><input maxlength="480" placeholder="Zaruriy mudofaa chegarasi qachon buziladi?" aria-label="AI ustozga savol" autocomplete="off"><button type="button" class="hmic" data-hmic aria-label="Ovoz bilan so‘rash"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button><button type="submit" aria-label="Savol berish">→</button></form>`;
 const W17HTML = () => `<style>${W17CSS()}</style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="ink" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".07 .1" numOctaves="2" seed="9" result="m"/><feColorMatrix in="m" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -3.3 0 0 0 2.7" result="k"/><feComposite in="d" in2="k" operator="in"/></filter></defs></svg>
 <div class="pg">
 <section class="hero" data-i="1"><div class="wrap">
  <h1>Doyse AI — yuristlar uchun<br> <em>ta’lim platformasi</em></h1>
- <form class="hsrch" role="search"><select aria-label="Fan">${['Jinoyat huquqi','Fuqarolik huquqi','Mehnat huquqi','Konstitutsiyaviy huquq','Maʼmuriy huquq','Oila huquqi'].map(x => `<option>${x}</option>`).join('')}</select><span aria-hidden="true">✦</span><input maxlength="480" placeholder="Zaruriy mudofaa chegarasi qachon buziladi?" aria-label="AI ustozga savol" autocomplete="off"><button type="button" class="hmic" data-hmic aria-label="Ovoz bilan so‘rash"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button><button type="submit" aria-label="Savol berish">→</button></form>
+ ${HSRCH17()}
  <div class="hero-top">
   <p class="lead">Abituriyent Milliy sertifikatga, talaba fanlarga tayyorlanadi. Ekspert kurslarda o‘qiydi. Ustoz darsini sehrli qiladi.</p>
   <div class="note hand" aria-hidden="true">Qaysi biri sizsiz?<svg viewBox="0 0 92 70" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M70 2C74 30 52 54 12 60"/><path d="M12 60l14-11M12 60l15 6"/></svg></div>

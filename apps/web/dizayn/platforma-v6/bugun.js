@@ -14,6 +14,7 @@
     ['eks', '#/ekspert', 'Kurslar', 'Amaliyot uchun kurslar', 'ekspert'],
     ['ust', '#/ustoz', 'Studiya', 'Dars tuzish va o‘tkazish', 'ustoz']];
   const ROAD = 'M-20 330 C60 330 90 330 150 330 S350 170 450 170 S650 330 750 330 S950 170 1050 170 S1180 170 1220 170';
+  // 21.11 (egasi 4-poll): AI ustoz qatori salomdan keyin (HSRCH17, wow17.js); menyudagi «AI ustoz» tabi olib tashlandi (st4.js)
   // 21.11 (egasi 4-poll, DOY-0015): rol tanlanmagan (ME.ob null) — «Siz shu yerdasiz» belgisi yo'q (avval standart 'talaba' → Fanlar edi)
   const my = () => { if (!ME.staff && !ME.ob) return ''; try { return typeof w18rol === 'function' ? ({ abituriyent: 'abt', talaba: 'tal', ekspert: 'eks', ustoz: 'ust' })[w18rol()] : ''; } catch { return ''; } };
   function home() {
@@ -27,6 +28,7 @@
     return `<div class="yx${fresh ? ' yx-new' : ''}" id="bg">
   <header class="yx-hi"><h1>${fresh ? 'Xush kelibsiz' : hi}${nm ? ', ' + esc(nm) : ''}</h1>
    <div class="yx-tags"><span>${sv('<path d="M12 3c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4-1 3 1 3 1 1 0-2-1-3 1-5z"/>', 18)} ${fresh ? '1-kun' : ser + ' kun'}</span><span${fresh ? ' class="yx-gift" title="Xush kelibsiz sovg‘asi"' : ''}>${sv('<circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h4a1.8 1.8 0 0 1 0 3.5h-3a1.8 1.8 0 0 0 0 3.5h4"/>', 18)} ${fresh ? '+' : ''}${typeof fmt === 'function' ? fmt(coin) : coin}${fresh ? ' sovg‘a' : ''}</span></div></header>
+  ${typeof HSRCH17 === 'function' ? '<style>' + HSCSS17('.yx') + '</style>' + HSRCH17() : ''}
   <a class="yx-task${done ? ' ok' : ''}" href="#/kunlik"><span class="yx-flag" aria-hidden="true"></span>
    <span class="yx-tx"><b>${done ? 'Bugungi qadam bosildi' : (fresh ? 'Birinchi qadam: ' : 'Bugungi qadam: ') + N + ' ta savol'}</b><small>${done ? 'Ertaga yo‘l davom etadi' + (dt.right != null ? ', ' + dt.right + ' / ' + N + ' to‘g‘ri' : '') : 'Taxminan ' + Math.max(2, Math.round(N * 0.6)) + ' daqiqa'}</small></span>
    <span class="yx-steps" role="img" aria-label="${n} / ${N}">${Array.from({ length: N }, (_, k) => `<i class="${k < n ? 'on' : ''}" style="--k:${k}"></i>`).join('')}</span>
