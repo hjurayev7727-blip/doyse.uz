@@ -1,5 +1,5 @@
 #!/bin/sh
-# «Sayt tayyorlanmoqda» oynachasi (egasi 20.11, 22-noyabr gacha). doyse.uz (Pages «dosye», main) — faqat shu oynacha (503); /api, bot, Mini App, A+ tegilmaydi.
+# «Sayt tayyorlanmoqda» oynachasi (egasi 20.11, 23-noyabr gacha; 21.11 egasi +1 sutka). doyse.uz (Pages «dosye», main) — faqat shu oynacha (503); /api, bot, Mini App, A+ tegilmaydi.
 #   sh scripts/bakim.sh sinash   — oldindan ko'rish: https://bakim-test.dosye.pages.dev (prod tegilmaydi)
 #   sh scripts/bakim.sh yoq      — doyse.uz ni oynachaga o'tkazadi va relizni QULFLAYDI (prod deploy faqat RELIZ=1 bilan)
 #   sh scripts/bakim.sh och      — faqat qulfni olib tashlaydi. Haqiqiy saytni chiqarish: RELIZ=1 sh scripts/deploy-doyse.sh prod (qulf o'zi ochiladi)
