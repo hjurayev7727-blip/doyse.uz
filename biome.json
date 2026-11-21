@@ -106,7 +106,8 @@
             "useArrowFunction": "off"
           },
           "style": {
-            "noDescendingSpecificity": "off"
+            "noDescendingSpecificity": "off",
+            "useConst": "off"
           }
         }
       }

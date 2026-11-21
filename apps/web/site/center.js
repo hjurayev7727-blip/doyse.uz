@@ -291,7 +291,7 @@ async function centerCard(force) {
   } catch (e) {}
 }
 // v32: eski bosh sahifa chizgichi (centerPaint), newsV20 va PROF_X olib tashlandi — Bosh: xt.js centerPaint
-const NEWS_T = 0;
+let NEWS_T = 0;
 
 /* v20: «Kunning ishi» — Mini App ichida (botga chiqmasdan): ish, gumonlanuvchilar, dalillar birma-bir, ayblov, izoh va huquqiy savol */
 let KI = null;

@@ -443,7 +443,7 @@ const TEAMCOL = ['#c7c5bf', '#3ddc97', '#e8b84b', '#aba79e', '#ff9e64', '#ff6b7a
 
 /* ---------- guruh modeli (manba — server) ---------- */
 // GR: {'105':{teams:[...],open:['m01','ev:m01e2',...],cum:{team:pts},hist:[],seq,envDone}}
-const GR = {};
+let GR = {};
 GROUPS.forEach(g => {
   GR[g] = { teams: DEFAULT_TEAMS.slice(), orig: DEFAULT_TEAMS.slice(), open: [], cum: {}, hist: [], seq: 0 };
 });
