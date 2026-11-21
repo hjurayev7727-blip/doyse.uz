@@ -9,12 +9,12 @@
     [/teskari sinf/i, R('b-dars')], [/o[ʻ‘']yinli dars/i, O('quiz')], [/tushuntirish/i, O('kodeks')], [/nazorat/i, R('b-nazorat')], [/seminar/i, R('b-seminar')]];
   const KAZUS = [O('court'), R('b-kazus'), O('dalil'), R('b-soya'), O('byuro'), R('b-nazorat'), R('b-savollar-bank'), R('b-kartochka'), O('norma')];
   const set = (el, src) => { if (!src || el.dataset.rz === src) return; el.dataset.rz = src; el.style.setProperty('--im', `url("${src}")`); el.classList.add('rz'); };
-  const ok = new Map();   // kurs muqovasi bor-yo'qligi (yo'q bo'lsa — rasmsiz afisha qoladi)
-  function kurs(li) {
+  const bad = new Set();   // muqovasi yo'q kurs — rasmsiz afisha qoladi
+  function kurs(li) {   // darhol rasmli: yuklanishini kutmaydi (kutganda eski raqamli karta ko'rinib turardi)
     const kod = (li.querySelector('a[href^="#/akademiya/"]')?.getAttribute('href') || '').split('/')[2]; if (!kod) return;
-    const src = `/sayt/muqova/k-${kod}.webp`;
-    if (ok.get(src) === true) return set(li, src); if (ok.has(src)) return;
-    ok.set(src, null); const im = new Image(); im.onload = () => { ok.set(src, true); set(li, src); }; im.onerror = () => ok.set(src, false); im.src = src;
+    const src = `/sayt/muqova/k-${kod}.webp`; if (bad.has(src)) return;
+    if (li.dataset.rz !== src) { const im = new Image(); im.onerror = () => { bad.add(src); li.classList.remove('rz'); delete li.dataset.rz; }; im.src = src; }
+    set(li, src);
   }
   function run() {
     document.querySelectorAll('.ab-tl').forEach(t => set(t, TL[t.querySelector('b')?.textContent.trim()]));

@@ -257,3 +257,11 @@ html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-nv{align-self:ce
 #vw .tlf-tl1.rz .tlf-i,#vw .stu-new.rz .stu-plus{position:absolute;top:10px;left:10px;width:44px;height:44px;border-radius:12px;border:3px solid var(--kq);display:grid;place-items:center;background:var(--ks)!important;color:var(--kq)!important;margin:0}
 #vw .tlf-tl1.rz b,#vw .stu-new.rz b{padding:0 16px;font-size:1.1875rem}#vw .tlf-tl1.rz small,#vw .stu-new.rz small{padding:0 16px;font-size:1rem!important}
 #vw .stu-new.rz{width:260px}
+/* 21.11: «tiniq, to'liq ko'rinsin» — muqova (16:9) kesilmaydi va ustiga matn tushmaydi: tepada butun rasm, ostida qora lentada nom */
+#vw .ak2-s.rz{flex:0 0 320px!important;height:auto!important;display:flex!important;flex-direction:column;justify-content:flex-start!important}
+#vw .ak2-s.rz::before{position:static!important;inset:auto!important;display:block;aspect-ratio:16/9;width:100%;background:var(--im) center/cover no-repeat!important;border-bottom:3px solid var(--ks);flex:none}
+#vw .ak2-s.rz a{border-top:0!important;padding-top:14px!important;flex:1}
+#vw .ak2-s.rz::after{top:12px;left:-30px;font-size:.875rem;padding:4px 36px}
+#vw .ak2-s.rz:hover::before{transform:none}#vw .ak2-s.rz:hover{transform:translateY(-10px)}
+@media (max-width:640px){#vw .ak2-s.rz{flex-basis:260px!important}}
+#vw .ak2-s.rz a{flex:none!important}#vw .ak2-s.rz small{flex:1;align-content:end}#vw .ak2-sl{align-items:stretch}
