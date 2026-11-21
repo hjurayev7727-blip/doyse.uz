@@ -405,6 +405,7 @@ function w17Mount() {
  w17Off?.();
  const R = host.attachShadow({ mode: 'open' }), $$ = s => [...R.querySelectorAll(s)], RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
  R.innerHTML = W17HTML();
+ window.dyAI?.bind?.(R);   // AI ustoz qatori (yuborish, mikrofon) — gai.js
  const T = [], O = [];   // taymerlar va kuzatuvchilar — sahifa qayta chizilganda o'chiriladi
  const off = () => { T.forEach(t => { clearInterval(t); clearTimeout(t); }); O.forEach(o => o.disconnect()); };
  w17Off = off;
