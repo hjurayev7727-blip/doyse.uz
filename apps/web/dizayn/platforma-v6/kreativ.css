@@ -139,8 +139,6 @@ html:root body #vw .stu.bo14 .bg3{font-size:1.125rem!important;padding:16px 28px
 @media (max-width:860px){html:root body #vw .stu.bo14{padding:46px 34px 56px!important;min-height:360px}html:root body #vw .stu.bo14::before{animation-name:kvCurLm}html:root body #vw .stu.bo14::after{animation-name:kvCurRm}}
 @media (prefers-reduced-motion:reduce){html:root body #vw .stu.bo14::before{transform:translateX(-82%);animation:none}html:root body #vw .stu.bo14::after{transform:translateX(82%);animation:none}html:root body #vw .stu.bo14 *{animation:none!important}}
 
-/* 21.11 (egasi 8-poll): hakaton demosida pulga oid hech narsa ko'rinmaydi */
-a[href="#/narx"],a[href="#/narxlar"],a[href*="startapp=prem"],a[href*="premium"],#vw .ak2-bd:not(.off),[data-go="#/narx"]{display:none!important}
 
 /* ---------- Test ekrani: ish papkasi (21.11, egasi 8-poll) ---------- */
 html:root body #vw .mn2qz{position:relative;max-width:1000px;margin:34px auto 0!important;padding:34px 38px 32px!important;background:#fff!important;border:3px solid var(--kq)!important;border-radius:6px 26px 26px 26px!important;box-shadow:0 9px 0 var(--kq)!important;display:grid;gap:18px;animation:kvPoster .6s cubic-bezier(.2,1.2,.4,1) both}
@@ -166,7 +164,6 @@ html:root body #vw .mn2qz .bp3{font-size:1.25rem!important;padding:18px!importan
 /* Fanlar javoni: mayda tuzatishlar */
 #vw .dsy-g5 .dsy-all{background:var(--ks)!important}#vw .dsy-g5 .dsy-all b{font-size:1.1875rem}
 .yx-st img{border-radius:0;background:none!important}
-.lk9,.pl9>.lk9{display:none!important}
 
 /* ---------- 21.11 (demo oldi ko'rigi): mayda matn kamida 16 px; ichki sahifalar ham qalin hoshiyali uslubda ---------- */
 html:root body #vw :is(.fk12 small,.fb12,.fv12 em,.ak2-n,.ak2-dr small,.ak2-cvt,.ak2-k,.ak2-alt,.ak2-pg span,.ak2-pg b,.ak2-box .sub2,.bc,.bc a,.mn3bd b,.mn3bd small,.bk10,.k3,.nt3,.fch,.tr em,.tr b,.stabs button,.sub2,.dsy-chip,.dsy-mu,.ab-b,.ab-tl small,.ab-mh2 small,.ab-wk h3,.pr20u b,.pr20u small,.pr20r small,.lk3b,.ch8,.mn2mx span,.mn2qv,.mn2in span,.stu-card small,.stu-tab,.stu-mu,.stu-mu a,.pr20l small){font-size:1rem!important;line-height:1.35}
@@ -177,9 +174,6 @@ html:root body #vw .fch{border:3px solid var(--kq)!important;border-radius:999px
 html:root body #vw .tr{border-bottom:3px solid var(--kq)!important;padding:12px 8px!important;font-size:1.125rem}
 html:root body #vw .tr:nth-child(1){background:var(--ks)}
 html:root body #vw .stabs button[aria-selected=true]{border-bottom:4px solid var(--kr)!important}
-/* demo: aralash til — Google tugmasi inglizcha chiqadi (Google o'zbekchani bermaydi), kursning ruscha/inglizcha nomi */
-html:root body #vw #gglk3,html:root body #vw .ak2-alt{display:none!important}
-html:root body #vw .ak2-pr,html:root body #vw .ak2-cta .sub2{display:none!important}
 @media (max-width:640px){
  #vw .ab-way{padding-top:74px}#vw .ab-wd{width:60px;height:60px}#vw .ab-wd .ab-i{width:26px;height:26px}#vw .ab-rd{top:calc(74px + 12px)!important;height:36px!important}
  #vw .ab-wn b{font-size:.9375rem;line-height:1.15;hyphens:auto;overflow-wrap:anywhere}#vw .ab-wn small{display:none}#vw .ab-wn.ab-ch::before{top:-44px;scale:.8}#vw .ab-walk{transform:none}
