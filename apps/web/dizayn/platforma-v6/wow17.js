@@ -302,7 +302,8 @@ const W17HTML = () => `<style>${W17CSS()}</style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="ink" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".07 .1" numOctaves="2" seed="9" result="m"/><feColorMatrix in="m" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -3.3 0 0 0 2.7" result="k"/><feComposite in="d" in2="k" operator="in"/></filter></defs></svg>
 <div class="pg">
 <section class="hero" data-i="1"><div class="wrap">
- <h1>Doyse AI — yuristlar uchun<br> <em>ta’lim platformasi</em></h1>
+ <h1>Doyse.uz — yuristlar uchun<br> <em>ta’lim platformasi</em></h1>
+ <form class="hsrch" role="search"><select aria-label="Fan">${['Jinoyat huquqi','Fuqarolik huquqi','Mehnat huquqi','Konstitutsiyaviy huquq','Maʼmuriy huquq','Oila huquqi'].map(x => `<option>${x}</option>`).join('')}</select><span aria-hidden="true">✦</span><input maxlength="480" placeholder="Zaruriy mudofaa chegarasi qachon buziladi?" aria-label="AI ustozga savol" autocomplete="off"><button type="submit" aria-label="Savol berish">→</button></form>
  <div class="hero-top">
   <p class="lead">Abituriyent Milliy sertifikatga, talaba fanlarga tayyorlanadi. Ekspert kurslarda o‘qiydi. Ustoz darsini sehrli qiladi.</p>
   <div class="note hand" aria-hidden="true">Qaysi biri sizsiz?<svg viewBox="0 0 92 70" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M70 2C74 30 52 54 12 60"/><path d="M12 60l14-11M12 60l15 6"/></svg></div>

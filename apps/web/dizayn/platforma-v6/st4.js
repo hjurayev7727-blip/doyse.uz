@@ -9,7 +9,7 @@ const RL4=[['abt','Sertifikat','#/abituriyent'],['tal','Fanlar','#/talaba'],['ek
 const RLMAP4={abituriyent:'abt',aplus:'abt',talaba:'tal',doyse:'tal',kashf:'tal',kazus:'tal',video:'tal',konspekt:'tal',sim:'tal',yozma:'tal',darslar:'tal',o:'tal',
  ustoz:'ust',sinf:'ust',creator:'ust',yarat:'ust',metodika:'ust',pult:'ust',ekspert:'eks',kurs:'eks',akademiya:'eks'};
 const rlNow4=()=>RLMAP4[location.hash.replace(/^#\/?/,'').split('/')[0]]||'';
-const nav4=()=>{const c=rlNow4(),h=/^#?\/?$/.test(location.hash);return `<a class="rb4${h?' cur4':''}" href="#/"${h?' aria-current="page"':''}>Bosh</a>`+RL4.map(([k,n,u])=>`<a class="rb4${k===c?' cur4':''}" href="${u}" data-rol3="${k}"${k===c?' aria-current="page"':''}>${n}</a>`).join('')};
+const nav4=()=>{const c=rlNow4(),h=/^#?\/?$/.test(location.hash);return `<a class="rb4${h?' cur4':''}" href="#/"${h?' aria-current="page"':''}>Bosh</a><a class="rb4" href="#/" data-aiustoz>AI ustoz</a>`+RL4.map(([k,n,u])=>`<a class="rb4${k===c?' cur4':''}" href="${u}" data-rol3="${k}"${k===c?' aria-current="page"':''}>${n}</a>`).join('')};
 function navPaint4(){const n=document.querySelector('header.tb .nav8');if(n){n.classList.add('nv4');n.innerHTML=nav4()}}
 const _sh4=shell;shell=()=>{_sh4();navPaint4();for(const x of document.querySelectorAll('[data-kod2],.srch8'))x.remove()};
 addEventListener('hashchange',navPaint4);

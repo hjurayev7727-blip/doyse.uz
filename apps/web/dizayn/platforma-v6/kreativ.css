@@ -260,3 +260,11 @@ html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-nv{align-self:ce
 @media (max-width:640px){#vw .ak2-s.rz{flex-basis:260px!important}}
 #vw .ak2-s.rz a{flex:none!important}#vw .ak2-s.rz small{flex:1;align-content:end}#vw .ak2-sl{align-items:stretch}
 
+
+/* 21.11 (egasi): Bosh — asosiy qidiruv (fan + AI ustozga savol); AI ustoz tabi suhbat oynasini ochadi */
+.hsrch{display:flex;align-items:center;gap:12px;margin:18px 0 6px;padding:8px 8px 8px 10px;background:#fff;border:3px solid #1D1C19;border-radius:999px;box-shadow:0 5px 0 #1D1C19}
+.hsrch select{font:inherit;font-weight:800;font-size:1.0625rem;padding:12px 16px;border:2px solid #1D1C19;border-radius:999px;background:#F3DFA0;color:#1D1C19;max-width:14rem}
+.hsrch>span{color:#F5B400;font-size:1.4rem}.hsrch input{flex:1;min-width:0;font:inherit;font-size:1.25rem;border:0;outline:0;background:transparent;color:#1D1C19}
+.hsrch button{width:52px;height:52px;border:2px solid #1D1C19;border-radius:50%;background:#F5B400;color:#1D1C19;font-size:1.5rem;font-weight:800;cursor:pointer}
+.hsrch:focus-within{outline:4px solid #E5322D;outline-offset:3px}
+@media (max-width:600px){.hsrch{flex-wrap:wrap;border-radius:24px}.hsrch select{max-width:none;flex:1}.hsrch input{flex-basis:100%;order:3;padding:6px 8px}.hsrch>span{display:none}}
