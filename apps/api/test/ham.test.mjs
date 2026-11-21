@@ -17,7 +17,7 @@ const api = async o =>
 
 const CALLS = [];
 const srv = http.createServer((req, res) => {
-  let b = [];
+  const b = [];
   req.on('data', c => b.push(c));
   req.on('end', () => {
     const method = req.url.split('/').pop();
@@ -159,7 +159,7 @@ ok(CALLS.length === n0, 'boshqa chat so‘rovi — e’tiborsiz');
 // --- 5. kunlik post ---
 n0 = CALLS.length;
 let r = await A({ a: 'ham.post' });
-let polls = callsTo(HAM, n0, 'sendPoll');
+const polls = callsTo(HAM, n0, 'sendPoll');
 ok(r.ok && polls.length === 1 && polls[0].p.type === 'quiz' && polls[0].p.is_anonymous === true, 'kunlik quiz post', {
   r,
   polls,
@@ -176,5 +176,7 @@ ok(callsTo(HAM, n0, 'sendPoll').length === 1, 'hourly cron — takror post yo‘
 
 srv.close();
 console.log(`\nHamjamiyat: ${pass} ta o'tdi, ${fails.length} ta xato`);
-fails.forEach(f => console.log('  ✗ ' + f));
+fails.forEach(f => {
+  console.log('  ✗ ' + f);
+});
 process.exit(fails.length ? 1 : 0);

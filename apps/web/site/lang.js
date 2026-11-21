@@ -1,7 +1,7 @@
 // v10: talaba ilovasi tili (uz / ru / en). Interfeys matnlari o'zbekcha yozilgan; bu fayl ularni lug'at (i18n.js)
 // bo'yicha ko'rsatish paytida almashtiradi: butun matn mos kelsa — to'liq, aks holda ma'lum bo'laklar (eng uzuni birinchi).
 // Savollar va dalillar tarjimasi serverdan keladi (api: lang). LANG — data.js da.
-(function () {
+(() => {
   if (typeof LANG === 'undefined' || LANG === 'uz' || typeof I18N_DICT === 'undefined') return;
   const D = I18N_DICT,
     L = LANG;
@@ -95,14 +95,15 @@ function langPick(el) {
         '</button>',
     )
     .join('');
-  el.querySelectorAll('button').forEach(
-    b =>
-      (b.onclick = () => {
-        try {
-          localStorage.setItem('dy_lang', b.dataset.l);
-          ['bank6', 'bankkey2'].forEach(k => localStorage.removeItem('dy_' + k));
-        } catch (e) {}
-        location.reload();
-      }),
-  );
+  el.querySelectorAll('button').forEach(b => {
+    b.onclick = () => {
+      try {
+        localStorage.setItem('dy_lang', b.dataset.l);
+        ['bank6', 'bankkey2'].forEach(k => {
+          localStorage.removeItem('dy_' + k);
+        });
+      } catch (e) {}
+      location.reload();
+    };
+  });
 }

@@ -15,7 +15,7 @@ function ap(x, o) {
 function apLoad(force) {
   if (!SES || (APL && !force)) return;
   APL = true;
-  ap('home').then(function (r) {
+  ap('home').then(r => {
     AP = r.ok ? r : { err: r.err || 'x' };
     if (/#\/(aplus|profil)/.test(location.hash) || location.hash == '' || location.hash == '#/') route();
   });
@@ -23,7 +23,7 @@ function apLoad(force) {
 function hjno(n) {
   return n ? 'HJ-' + String(n).padStart(6, '0') : '';
 }
-V.aplus = function (a) {
+V.aplus = a => {
   if (guest)
     return '<section class="aph gl"><span class="aplus">A+</span><h1>Milliy sertifikat tayyorlovi</h1><p>Variantlar, Blits, kunlik test va natija tahlili — saytda ham. Kirsangiz A+ dagi natija va Premium shu yerda.</p><div class="acts2" style="margin-top:16px"><button class="pill" data-login>Telegram bilan kirish</button><a class="ghost" style="color:#fff" href="https://t.me/aplushuquq_bot?startapp=doyse_sayt">A+ ilovasi</a></div></section>';
   if (a[1] == 'a' && a[2]) return attPage(a[2]);
@@ -38,7 +38,7 @@ V.aplus = function (a) {
       ' Hozircha A+ ilovasida ishlang.</p><div class="acts2" style="margin-top:16px"><a class="pill" href="https://t.me/aplushuquq_bot?startapp=doyse_sayt">A+ ilovasi</a><button class="ghost" style="color:#fff" data-apre>Qayta urinish</button></div></section>'
     );
   var done = {};
-  (AP.mocks || []).forEach(function (m) {
+  (AP.mocks || []).forEach(m => {
     if (m.finished_at && m.scaled_score != null && !done.last) done.last = m;
   });
   var h =
@@ -57,7 +57,7 @@ V.aplus = function (a) {
     (AP.premium ? '' : ' · Premium') +
     '</button><div class="vars">' +
     (AP.variants || [])
-      .map(function (v) {
+      .map(v => {
         var lock = !v.is_free && !AP.premium;
         return (
           '<div class="vr" ' +
@@ -73,16 +73,14 @@ V.aplus = function (a) {
       })
       .join('') +
     '</div>';
-  var ms = (AP.mocks || []).filter(function (m) {
-    return m.finished_at;
-  });
+  var ms = (AP.mocks || []).filter(m => m.finished_at);
   if (ms.length)
     h +=
       '<div class="hd"><h2>Natijalarim</h2></div><div class="cd gl"><div class="tl">' +
       ms
         .slice(0, 8)
-        .map(function (m) {
-          return (
+        .map(
+          m =>
             '<div class="tr" style="grid-template-columns:1fr auto;cursor:pointer" data-go="#/aplus/a/' +
             m.id +
             '"><div><b>' +
@@ -92,14 +90,11 @@ V.aplus = function (a) {
             (m.correct_count || 0) +
             ' to‘g‘ri</small></div><em>' +
             Math.round(m.scaled_score) +
-            ' / 75</em></div>'
-          );
-        })
+            ' / 75</em></div>',
+        )
         .join('') +
       '</div></div>';
-  var open = (AP.mocks || []).filter(function (m) {
-    return !m.finished_at && new Date(m.deadline_at) > new Date();
-  })[0];
+  var open = (AP.mocks || []).filter(m => !m.finished_at && new Date(m.deadline_at) > new Date())[0];
   if (open)
     h +=
       '<div class="cd gl" style="margin-top:14px"><b>Tugallanmagan sinov bor</b><p class="sub2" style="margin:4px 0 10px">Muddat: ' +
@@ -113,7 +108,7 @@ V.aplus = function (a) {
       '<div class="cd gl"><h2 style="font-size:20px;margin-bottom:10px">Zaif mavzular</h2><div class="tbars">' +
       AP.skills
         .slice(0, 6)
-        .map(function (s) {
+        .map(s => {
           var p = Math.round((s.correct / Math.max(s.answered, 1)) * 100);
           return (
             '<div>' +
@@ -133,17 +128,16 @@ V.aplus = function (a) {
     '<div class="cd gl"><h2 style="font-size:20px;margin-bottom:8px">Guruhlarim</h2>' +
     ((AP.groups || []).length
       ? AP.groups
-          .map(function (g) {
-            return (
+          .map(
+            g =>
               '<div class="ch" style="margin-bottom:6px;grid-template-columns:1fr auto"><div><b>' +
               esc(g.name || 'Guruh') +
               '</b>' +
               (g.paid_until
                 ? '<small class="sub2">to‘langan: ' + new Date(g.paid_until).toLocaleDateString('uz') + '</small>'
                 : '') +
-              '</div><a class="ghost" style="min-height:36px" href="https://t.me/aplushuquq_bot?startapp=dars">Dars</a></div>'
-            );
-          })
+              '</div><a class="ghost" style="min-height:36px" href="https://t.me/aplushuquq_bot?startapp=dars">Dars</a></div>',
+          )
           .join('')
       : '<p class="sub2">Hali guruhda emassiz.</p>') +
     '<button class="ghost" style="margin-top:10px;min-height:40px" data-apgroups>Ochiq guruhlar</button></div></div></div>';
@@ -153,7 +147,7 @@ V.aplus = function (a) {
 function attPage(id) {
   if (!AT || AT.attempt.id != id) {
     AT = null;
-    ap('attempt', { id: id }).then(function (r) {
+    ap('attempt', { id: id }).then(r => {
       if (!r.ok) {
         toast('Urinish topilmadi');
         location.hash = '#/aplus';
@@ -162,28 +156,17 @@ function attPage(id) {
       AT = r;
       ATI = 0;
       ATS = {};
-      (r.answers || []).forEach(function (x) {
+      (r.answers || []).forEach(x => {
         ATS[x.question_id] = x;
       });
       var qi = {};
-      r.questions.forEach(function (q) {
+      r.questions.forEach(q => {
         qi[q.id] = q;
       });
-      var ids =
-        r.attempt.plan && r.attempt.plan.length
-          ? r.attempt.plan.map(function (p) {
-              return p.q;
-            })
-          : r.attempt.question_ids;
-      AT.list = ids
-        .map(function (i) {
-          return qi[i];
-        })
-        .filter(Boolean);
+      var ids = r.attempt.plan && r.attempt.plan.length ? r.attempt.plan.map(p => p.q) : r.attempt.question_ids;
+      AT.list = ids.map(i => qi[i]).filter(Boolean);
       if (!r.attempt.finished_at && r.attempt.mode != 'mock') {
-        var i = AT.list.findIndex(function (q) {
-          return !ATS[q.id];
-        });
+        var i = AT.list.findIndex(q => !ATS[q.id]);
         ATI = i < 0 ? AT.list.length - 1 : i;
       }
       route();
@@ -204,7 +187,7 @@ function attPage(id) {
     qx = ct && sn[q.id] > 1 && Date.now() > sn[q.id] + 12e4;
   if (ct && !sn[q.id]) {
     sn[q.id] = 1;
-    ap('contest.seen', { attempt: at.id, q: q.id }).then(function (r) {
+    ap('contest.seen', { attempt: at.id, q: q.id }).then(r => {
       sn[q.id] = (r && r.seen && Date.parse(r.seen)) || Date.now();
       if (AT && AT.attempt.id == at.id) route();
     });
@@ -261,8 +244,8 @@ function attPage(id) {
       AT.list.length +
       '</small></div><div class="nav90">' +
       AT.list
-        .map(function (x, i) {
-          return (
+        .map(
+          (x, i) =>
             '<button data-apnav="' +
             i +
             '" class="' +
@@ -270,9 +253,8 @@ function attPage(id) {
             (ATS[x.id] ? ' a' : '') +
             '">' +
             (i + 1) +
-            '</button>'
-          );
-        })
+            '</button>',
+        )
         .join('') +
       '</div><button class="pill" style="width:100%;margin-top:14px" data-apfin>Yakunlash</button></div></div>';
   else
@@ -286,7 +268,7 @@ function attPage(id) {
       '</p></div></div>';
   clearInterval(APT);
   if (mock && at.deadline_at)
-    APT = setInterval(function () {
+    APT = setInterval(() => {
       var e = $('apt');
       if (!e) {
         clearInterval(APT);
@@ -328,22 +310,21 @@ function qBody(q, r, lock) {
       (p.statements && p.statements.length
         ? '<ol class="apst" style="margin:-6px 0 14px 18px;padding:0">' +
           p.statements
-            .map(function (s) {
-              return (
+            .map(
+              s =>
                 '<li style="list-style:' +
                 (/^\s*\d+\)/.test(s) ? 'none;margin-left:-18px' : 'decimal') +
                 ';padding:6px 0 6px 4px;color:var(--t1)">' +
                 esc(s) +
-                '</li>'
-              );
-            })
+                '</li>',
+            )
             .join('') +
           '</ol>'
         : '') +
       '<div class="ao">' +
       (p.options || [])
-        .map(function (o, j) {
-          return (
+        .map(
+          (o, j) =>
             '<button data-apo="' +
             j +
             '" data-multi="' +
@@ -356,25 +337,20 @@ function qBody(q, r, lock) {
             (multi ? (sel.indexOf(j) >= 0 ? '✓' : '') : 'ABCDEFGH'[j]) +
             '</i>' +
             esc(o) +
-            '</button>'
-          );
-        })
+            '</button>',
+        )
         .join('') +
       '</div>' +
       (multi ? '<p class="sub2" style="margin-top:8px">Bir nechta javob tanlanadi.</p>' : '')
     );
   }
   if (t == 'matching') {
-    var m =
-      (r && r.map) ||
-      p.left.map(function () {
-        return -1;
-      });
+    var m = (r && r.map) || p.left.map(() => -1);
     return (
       '<div class="ao">' +
       p.left
-        .map(function (l, i) {
-          return (
+        .map(
+          (l, i) =>
             '<div class="ch" style="grid-template-columns:1fr auto;gap:10px"><b style="font-weight:700">' +
             esc(l) +
             '</b><button class="ghost" style="min-height:38px;max-width:260px;text-align:left" data-apm="' +
@@ -383,24 +359,19 @@ function qBody(q, r, lock) {
             dis +
             '>' +
             (m[i] >= 0 ? esc(p.right[m[i]]) : 'Tanlang ▾') +
-            '</button></div>'
-          );
-        })
+            '</button></div>',
+        )
         .join('') +
       '</div><p class="sub2" style="margin-top:8px">Tugmani bosib mos javobni almashtiring.</p>'
     );
   }
   if (t == 'ordering') {
-    var o =
-      (r && r.order) ||
-      p.items.map(function (_, i) {
-        return i;
-      });
+    var o = (r && r.order) || p.items.map((_, i) => i);
     return (
       '<div class="ao">' +
       o
-        .map(function (k, i) {
-          return (
+        .map(
+          (k, i) =>
             '<div class="ch" style="grid-template-columns:32px 1fr auto"><span class="n4" style="width:30px;height:30px;font-size:13px">' +
             (i + 1) +
             '</span><b style="font-weight:700">' +
@@ -413,9 +384,8 @@ function qBody(q, r, lock) {
             i +
             '"' +
             dis +
-            '>↓</button></span></div>'
-          );
-        })
+            '>↓</button></span></div>',
+        )
         .join('') +
       '</div>'
     );
@@ -432,24 +402,9 @@ function ansText(q, a) {
   var p = q.payload || {};
   if (!a) return '';
   if (a.index != null) return (p.options || [])[a.index];
-  if (a.indexes)
-    return a.indexes
-      .map(function (i) {
-        return p.options[i];
-      })
-      .join('; ');
-  if (a.map)
-    return p.left
-      .map(function (l, i) {
-        return l + ' → ' + (p.right[a.map[i]] || '');
-      })
-      .join('; ');
-  if (a.order)
-    return a.order
-      .map(function (i) {
-        return p.items[i];
-      })
-      .join(' → ');
+  if (a.indexes) return a.indexes.map(i => p.options[i]).join('; ');
+  if (a.map) return p.left.map((l, i) => l + ' → ' + (p.right[a.map[i]] || '')).join('; ');
+  if (a.order) return a.order.map(i => p.items[i]).join(' → ');
   return a.show || '';
 }
 function fbBox(q, f) {
@@ -475,9 +430,7 @@ function curResp() {
   if (q.type == 'ordering')
     return (
       r || {
-        order: q.payload.items.map(function (_, i) {
-          return i;
-        }),
+        order: q.payload.items.map((_, i) => i),
       }
     );
   return r || null;
@@ -490,7 +443,7 @@ function setResp(r, save) {
       attempt: AT.attempt.id,
       q: q.id,
       response: r,
-    }).then(function (x) {
+    }).then(x => {
       if (!x.ok && x.reason)
         toast(x.reason == 'expired' || x.reason == 'locked' ? 'Vaqt tugadi' : 'Saqlanmadi: ' + x.reason);
     });
@@ -499,14 +452,14 @@ function setResp(r, save) {
 function apFinish() {
   var md = AT.attempt.mode;
   if (md == 'contest') {
-    ap('contest.finish', { attempt: AT.attempt.id }).then(function () {
+    ap('contest.finish', { attempt: AT.attempt.id }).then(() => {
       AT = null;
       APX = {};
       location.hash = '#/aplus/musobaqa';
     });
     return;
   }
-  ap(md == 'mock' ? 'mock.finish' : 'finish', { attempt: AT.attempt.id }).then(function () {
+  ap(md == 'mock' ? 'mock.finish' : 'finish', { attempt: AT.attempt.id }).then(() => {
     var id = AT.attempt.id;
     AT = null;
     APL = false;
@@ -523,9 +476,7 @@ function attResult() {
     c =
       at.correct_count != null
         ? at.correct_count
-        : Object.keys(ATS).filter(function (k) {
-            return ATS[k].is_correct || (ATS[k].fb && ATS[k].fb.correct);
-          }).length;
+        : Object.keys(ATS).filter(k => ATS[k].is_correct || (ATS[k].fb && ATS[k].fb.correct)).length;
   if (!at.finished_at) {
     apFinish();
     return '<div class="cd gl"><p class="sub2">Natija hisoblanmoqda…</p></div>';
@@ -542,7 +493,7 @@ function attResult() {
     (bd.length
       ? '<div class="cd gl" style="margin-top:16px"><h2 style="font-size:22px;margin-bottom:12px">Hujjatlar bo‘yicha</h2><div class="tbars">' +
         bd
-          .map(function (d) {
+          .map(d => {
             var p = Math.round((d.earned / Math.max(d.max, 1)) * 100);
             return (
               '<div>' +
@@ -564,7 +515,7 @@ function attResult() {
 /* ---------- bosishlar ---------- */
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     var t = e.target.closest(
       '[data-apgo],[data-apvar],[data-aplock],[data-apre],[data-apgroups],[data-apo],[data-apm],[data-apu],[data-apd],[data-apnav],[data-apsend],[data-apnext],[data-apfin]',
     );
@@ -586,7 +537,7 @@ document.addEventListener(
     if (d.apgo || d.apvar) {
       t.disabled = true;
       var x = d.apvar ? ap('mock.start', { variant: +d.apvar }) : ap(d.apgo);
-      x.then(function (r) {
+      x.then(r => {
         t.disabled = false;
         var id = r.id || (r.ok && r.id);
         if (r.ok && id) {
@@ -609,21 +560,20 @@ document.addEventListener(
       return;
     }
     if (d.apgroups != null) {
-      ap('groups.open').then(function (r) {
+      ap('groups.open').then(r => {
         mdl(
           '<h3>Ochiq guruhlar</h3><p class="sub2">Qo‘shilish va to‘lov A+ ilovasida (avvalgidek).</p><div style="display:grid;gap:8px;margin-top:12px">' +
             ((r.list || [])
-              .map(function (g) {
-                return (
+              .map(
+                g =>
                   '<div class="ch" style="grid-template-columns:1fr auto"><div><b>' +
                   esc(g.name) +
                   '</b><small class="sub2">' +
                   esc(g.teacher_name || '') +
                   ' · ' +
                   g.members +
-                  ' a’zo</small></div><a class="pill sm" href="https://t.me/aplushuquq_bot?startapp=dars">Qo‘shilish</a></div>'
-                );
-              })
+                  ' a’zo</small></div><a class="pill sm" href="https://t.me/aplushuquq_bot?startapp=dars">Qo‘shilish</a></div>',
+              )
               .join('') || '<p class="sub2">Hozir ochiq guruh yo‘q.</p>') +
             '</div>',
         );
@@ -644,24 +594,14 @@ document.addEventListener(
       return;
     }
     if (d.apm != null) {
-      var m = (
-          (r && r.map) ||
-          q.payload.left.map(function () {
-            return -1;
-          })
-        ).slice(),
+      var m = ((r && r.map) || q.payload.left.map(() => -1)).slice(),
         i = +d.apm;
       m[i] = m[i] + 1 >= q.payload.right.length ? -1 : m[i] + 1;
       setResp({ map: m }, true);
       return;
     }
     if (d.apu != null || d.apd != null) {
-      var o = (
-          (r && r.order) ||
-          q.payload.items.map(function (_, i) {
-            return i;
-          })
-        ).slice(),
+      var o = ((r && r.order) || q.payload.items.map((_, i) => i)).slice(),
         a2 = +(d.apu != null ? d.apu : d.apd),
         b2 = d.apu != null ? a2 - 1 : a2 + 1;
       if (b2 < 0 || b2 >= o.length) return;
@@ -706,7 +646,7 @@ document.addEventListener(
         return;
       }
       t.disabled = true;
-      ap('answer', { attempt: AT.attempt.id, q: q.id, response: rs, ms: 5000 }).then(function (x) {
+      ap('answer', { attempt: AT.attempt.id, q: q.id, response: rs, ms: 5000 }).then(x => {
         if (!x.ok) {
           toast(
             x.reason == 'limit'
@@ -747,7 +687,7 @@ document.addEventListener(
 /* Profilda Profil ID */
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     if (e.target.closest('[data-logout]')) {
       AP = null;
       APL = false;

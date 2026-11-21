@@ -199,5 +199,7 @@ ok(r.err === 'locked', '5 xato — blok', r);
 ok((await api({ a: 'login', pw: 'testparol1' })).err === 'locked', "blokda to'g'ri parol ham rad");
 
 console.log(`${pass} o'tdi, ${fails.length} xato`);
-fails.forEach(f => console.log(' ✗ ' + f));
+fails.forEach(f => {
+  console.log(' ✗ ' + f);
+});
 process.exit(fails.length ? 1 : 0);

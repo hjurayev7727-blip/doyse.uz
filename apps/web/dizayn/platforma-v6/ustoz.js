@@ -87,7 +87,7 @@ function miniUrl(id) {
   return 'https://t.me/doyse_uz_bot?startapp=u_' + id;
 }
 function qrIn(id, url) {
-  setTimeout(function () {
+  setTimeout(() => {
     var q = $(id);
     if (q && url && window.QRCode && !q.firstChild)
       new QRCode(q, { text: url, width: 150, height: 150, correctLevel: QRCode.CorrectLevel.M });
@@ -95,13 +95,13 @@ function qrIn(id, url) {
 }
 function whoLoad() {
   if (!SES) return Promise.resolve();
-  return api({ a: 'web.who', token: SES }).then(function (r) {
+  return api({ a: 'web.who', token: SES }).then(r => {
     WHO = r.ok ? r : null;
     rerender();
   });
 }
 /* ---------- Mini App'dan kirish (126): talaba sahifasi start_param u_… → sessionStorage tg_init → sayt sessiyasi ---------- */
-(function () {
+(() => {
   var ini = null;
   try {
     ini = sessionStorage.getItem('tg_init');
@@ -110,7 +110,7 @@ function whoLoad() {
     try {
       sessionStorage.removeItem('tg_init');
     } catch (e) {}
-    api({ a: 'web.login.init', init: ini }).then(function (r) {
+    api({ a: 'web.login.init', init: ini }).then(r => {
       if (r.token) {
         SES = r.token;
         sset('dy_web', r.token);
@@ -122,20 +122,20 @@ function whoLoad() {
 function meLoad() {
   whoLoad();
   if (SES)
-    api({ a: 'web.gt.my', token: SES }).then(function (r) {
+    api({ a: 'web.gt.my', token: SES }).then(r => {
       GTMY = r.list || [];
       if (location.hash == '' || location.hash == '#/' || location.hash == '#/dars') route();
     });
 }
 var _boot = boot;
-boot = function (f) {
+boot = f => {
   _boot(f);
   setTimeout(meLoad, 0);
 };
 if (SES) setTimeout(meLoad, 0); // real.js boot(false) bu fayldan oldin ishlagan
 /* ---------- sidebar: «Ustoz» o'rniga «Creator» (114) ---------- */
 var _shell = shell;
-shell = function () {
+shell = () => {
   _shell();
   var sb = $('sb');
   if (!sb) return;
@@ -172,10 +172,8 @@ function jnLoad() {
   if (Date.now() - JNL < 60e3) return;
   JNL = Date.now();
   fetch('/api?action=jonli')
-    .then(function (r) {
-      return r.json();
-    })
-    .then(function (x) {
+    .then(r => r.json())
+    .then(x => {
       if (!x.ok) return;
       JN = x;
       var f = $('jfeed');
@@ -183,13 +181,13 @@ function jnLoad() {
       var c = $('ocnt');
       if (c) c.outerHTML = cntHtml(c.dataset.id);
     })
-    .catch(function () {});
+    .catch(() => {});
 }
 function feedHtml(n) {
   var F = (JN && JN.feed) || [];
   if (!F.length) return '<p class="sub2">Hali natija yo‘q — birinchi bo‘ling.</p>';
   return F.slice(0, n)
-    .map(function (x) {
+    .map(x => {
       var p = Math.round((x.ok / Math.max(1, x.nn)) * 100),
         go = String(x.id).indexOf('u-') == 0 ? '#/u/' + x.id.slice(2) : '#/o/' + x.id;
       return (
@@ -226,7 +224,7 @@ function feedBlock(n, title) {
     '</div>'
   );
 }
-setInterval(function () {
+setInterval(() => {
   if ($('jfeed') && document.visibilityState == 'visible') {
     JNL = 0;
     jnLoad();
@@ -249,8 +247,8 @@ function starsHtml(id, v) {
     esc(id) +
     '">' +
     [1, 2, 3, 4, 5]
-      .map(function (k) {
-        return (
+      .map(
+        k =>
           '<button type="button" role="radio" aria-checked="' +
           (k == v) +
           '" class="' +
@@ -261,9 +259,8 @@ function starsHtml(id, v) {
           esc(id) +
           '" aria-label="' +
           k +
-          ' yulduz">★</button>'
-        );
-      })
+          ' yulduz">★</button>',
+      )
       .join('') +
     '</div>'
   );
@@ -271,34 +268,34 @@ function starsHtml(id, v) {
 function myRate(id) {
   if (!SES || MYR[id] != null) return;
   MYR[id] = 0;
-  api({ a: 'web.myrate', token: SES, id: id }).then(function (r) {
+  api({ a: 'web.myrate', token: SES, id: id }).then(r => {
     MYR[id] = r.v || 0;
     paintStars(id, MYR[id]);
   });
 }
 function paintStars(id, v) {
-  [].forEach.call(document.querySelectorAll('.rst[data-rid="' + id + '"] button'), function (b, i) {
+  [].forEach.call(document.querySelectorAll('.rst[data-rid="' + id + '"] button'), (b, i) => {
     b.classList.toggle('on', i < v);
     b.setAttribute('aria-checked', String(i + 1 == v));
   });
 }
-document.addEventListener('mouseover', function (e) {
+document.addEventListener('mouseover', e => {
   var b = e.target.closest && e.target.closest('.rst button');
   if (!b) return;
   var k = +b.dataset.orate;
-  [].forEach.call(b.parentNode.children, function (x, i) {
+  [].forEach.call(b.parentNode.children, (x, i) => {
     x.classList.toggle('hov', i < k);
   });
 });
-document.addEventListener('mouseout', function (e) {
+document.addEventListener('mouseout', e => {
   var r = e.target.closest && e.target.closest('.rst');
   if (r)
-    [].forEach.call(r.children, function (x) {
+    [].forEach.call(r.children, x => {
       x.classList.remove('hov');
     });
 });
 var _uvo = V.o;
-V.o = function (a) {
+V.o = a => {
   var h = _uvo(a),
     g = BY[a[1]];
   if (!g) return h;
@@ -325,7 +322,7 @@ V.o = function (a) {
 };
 /* natija ekranida baho so'rash; xato savollar serverga (120) */
 var _res = result;
-result = function (ok, total, extra) {
+result = (ok, total, extra) => {
   var g = G;
   _res(ok, total, extra);
   if (!g) return;
@@ -338,10 +335,8 @@ result = function (ok, total, extra) {
   w.insertBefore(d, sv ? sv.nextSibling : null);
 };
 var _sr = saveRes;
-saveRes = function (x) {
-  var wq = (miss || []).map(function (m) {
-    return m.q;
-  });
+saveRes = x => {
+  var wq = (miss || []).map(m => m.q);
   JNL = 0;
   if (x.id == 'u-preview') return Promise.resolve(0);
   if (String(x.id).indexOf('u-') == 0) {
@@ -350,7 +345,7 @@ saveRes = function (x) {
     return Promise.resolve(0);
   }
   if (!SES) return Promise.resolve(0);
-  return api({ a: 'web.result', token: SES, id: x.id, fan: G && G.fan, n: x.n, ok: x.ok, wq: wq }).then(function (r) {
+  return api({ a: 'web.result', token: SES, id: x.id, fan: G && G.fan, n: x.n, ok: x.ok, wq: wq }).then(r => {
     if (r.ok) MYRES[x.id] = { n: x.n, ok: x.ok };
     var s = document.querySelector('.save'); // fan — aralash mashq (mix-*) uchun
     if (s) {
@@ -371,22 +366,18 @@ saveRes = function (x) {
 /* ---------- Bosh: lenta + topshiriqlar; bo'sh qiymatlar yashiriladi (123) ---------- */
 
 var _sm = V.seminar;
-V.seminar = function (a) {
-  return _sm(a) + feedBlock(12);
-};
+V.seminar = a => _sm(a) + feedBlock(12);
 /* ---------- Hamjamiyat o'yinlari (107) — Mashq sahifasida ---------- */
 function hamLoad() {
   if (Date.now() - HAML < 60e3) return;
   HAML = Date.now();
   fetch('/api?action=hamjamiyat')
-    .then(function (r) {
-      return r.json();
-    })
-    .then(function (x) {
+    .then(r => r.json())
+    .then(x => {
       HAM = x;
       if (onR(/#\/(kashf|creator)/)) route();
     })
-    .catch(function () {});
+    .catch(() => {});
 }
 function ugk(x) {
   return (
@@ -416,14 +407,14 @@ function ugk(x) {
 /* ---------- O'yin sahifasi: #/u/<id> ---------- */
 function ugGet(id, cb) {
   if (UG[id]) return cb(UG[id]);
-  api({ a: 'ug.get', id: id }).then(function (r) {
+  api({ a: 'ug.get', id: id }).then(r => {
     if (r.ok) UG[id] = r;
     cb(r);
   });
 }
 var LASTUG = null;
 var _ag = again;
-again = function () {
+again = () => {
   if (G && String(G.id).indexOf('u-') == 0 && LASTUG) {
     playUg(LASTUG);
     return;
@@ -438,11 +429,11 @@ function playUg(g) {
   open(x);
   if (x.set && x.set.col) $('pl').style.setProperty('--a', x.set.col);
 }
-V.u = function (a) {
+V.u = a => {
   var id = a[1] || '',
     g = UG[id];
   if (!g) {
-    ugGet(id, function () {
+    ugGet(id, () => {
       if (location.hash == '#/u/' + id) route();
     });
     return '<div class="cd gl"><p class="sub2">Yuklanmoqda…</p></div>';
@@ -452,11 +443,7 @@ V.u = function (a) {
   var site = 'https://doyse.uz/#/u/' + id,
     mini = miniUrl(id),
     uidv = 'u-' + id,
-    mine =
-      UMINE &&
-      UMINE.some(function (x) {
-        return x.id == id;
-      }),
+    mine = UMINE && UMINE.some(x => x.id == id),
     n = (g.items || g.pairs || []).length,
     col = (g.set && g.set.col) || (T[g.type] || T.quiz)[1];
   myRate(uidv);
@@ -503,8 +490,8 @@ V.u = function (a) {
     (g.top && g.top.length
       ? '<div class="tl">' +
         g.top
-          .map(function (r, i) {
-            return (
+          .map(
+            (r, i) =>
               '<div class="tr"><span class="n">' +
               (i + 1) +
               '</span>' +
@@ -513,9 +500,8 @@ V.u = function (a) {
               esc(r.n) +
               '</b></div><b>' +
               Math.round((r.ok / r.nn) * 100) +
-              '%</b></div>'
-            );
-          })
+              '%</b></div>',
+          )
           .join('') +
         '</div>'
       : '<p class="sub2">Hali natija yo‘q. Birinchi bo‘ling!</p>') +
@@ -541,36 +527,22 @@ V.u = function (a) {
 /* ---------- Creator studiyasi (114, 115) ---------- */
 function mineLoad() {
   if (!SES) return;
-  api({ a: 'web.ug.mine', token: SES }).then(function (r) {
+  api({ a: 'web.ug.mine', token: SES }).then(r => {
     UMINE = r.list || [];
     if (onR(/#\/(yarat|creator|u\/)/) && !WZ) route();
   });
 }
 var STL = { '': ['Qoralama', ''], wait: ['Tekshiruvda', 'w'], ok: ['Katalogda', 'o'], no: ['Rad etildi', 'n'] };
-V.creator = function (a) {
+V.creator = a => {
   if (guest) return loginNeed();
   if (a[1]) return statPage(a[1]);
   if (!UMINE) mineLoad();
   hamLoad();
   var L = UMINE || [],
-    P = L.reduce(function (s, x) {
-      return s + (x.p || 0);
-    }, 0),
-    C = L.reduce(function (s, x) {
-      return s + (x.coins || 0);
-    }, 0),
-    rk = L.filter(function (x) {
-      return x.k;
-    }),
-    R = rk.length
-      ? Math.round(
-          (rk.reduce(function (s, x) {
-            return s + x.r;
-          }, 0) /
-            rk.length) *
-            10,
-        ) / 10
-      : 0;
+    P = L.reduce((s, x) => s + (x.p || 0), 0),
+    C = L.reduce((s, x) => s + (x.coins || 0), 0),
+    rk = L.filter(x => x.k),
+    R = rk.length ? Math.round((rk.reduce((s, x) => s + x.r, 0) / rk.length) * 10) / 10 : 0;
   var h =
     '<div class="hd"><div><h2>Mashqlarim</h2><span class="sub2">' +
     (WHO && (WHO.creator || WHO.ust) ? '<span class="crb">Ustoz</span> ' : '') +
@@ -584,9 +556,7 @@ V.creator = function (a) {
       [R || '—', 'o‘rtacha baho'],
       [C, 'coin mukofot'],
     ]
-      .map(function (x) {
-        return '<div class="cd gl"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>';
-      })
+      .map(x => '<div class="cd gl"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>')
       .join('') +
     '</div>' +
     '<p class="sub2" style="margin:10px 0 0">Katalogdagi o‘yiningiz har 100 marta o‘ynalganda 50 coin olasiz (o‘zingiz o‘ynaganingiz hisoblanmaydi).</p>';
@@ -607,8 +577,8 @@ V.creator = function (a) {
     h +=
       '<div class="hd"><h2>Hafta ustozlari</h2><span class="sub2">o‘yinlari eng ko‘p o‘ynalgan</span></div><div class="cd gl"><div class="tl">' +
       cr
-        .map(function (c, i) {
-          return (
+        .map(
+          (c, i) =>
             '<div class="tr"><span class="n">' +
             (i + 1) +
             '</span>' +
@@ -617,9 +587,8 @@ V.creator = function (a) {
             esc(c.n) +
             '</b></div><b>▶ ' +
             c.p +
-            '</b></div>'
-          );
-        })
+            '</b></div>',
+        )
         .join('') +
       '</div></div>';
   return h;
@@ -665,17 +634,16 @@ function bars(bins, lbl) {
   return (
     '<div class="bars">' +
     bins
-      .map(function (b, i) {
-        return (
+      .map(
+        (b, i) =>
           '<div><i style="height:' +
           Math.max(3, Math.round((b / mx) * 100)) +
           '%"></i><b>' +
           b +
           '</b><span>' +
           lbl(i) +
-          '</span></div>'
-        );
-      })
+          '</span></div>',
+      )
       .join('') +
     '</div>'
   );
@@ -684,7 +652,7 @@ function statPage(id) {
   var s = STAT[id];
   if (!s) {
     STAT[id] = {};
-    api({ a: 'web.ug.stats', token: SES, id: id }).then(function (r) {
+    api({ a: 'web.ug.stats', token: SES, id: id }).then(r => {
       STAT[id] = r;
       route();
     });
@@ -696,7 +664,7 @@ function statPage(id) {
       : '<p class="sub2">Yuklanmoqda…</p>';
   var R = s.rows || [],
     bins = [0, 0, 0, 0, 0];
-  R.forEach(function (r) {
+  R.forEach(r => {
     bins[Math.min(4, Math.floor((r.ok / r.nn) * 5))]++;
   });
   return (
@@ -708,28 +676,15 @@ function statPage(id) {
       [s.game.p, 'marta ishlangan'],
       [R.length, 'o‘yinchi'],
       [s.game.k ? '★ ' + s.game.r : '—', 'baho'],
-      [
-        R.length
-          ? Math.round(
-              (R.reduce(function (a, r) {
-                return a + r.ok / r.nn;
-              }, 0) /
-                R.length) *
-                100,
-            ) + '%'
-          : '—',
-        'o‘rtacha',
-      ],
+      [R.length ? Math.round((R.reduce((a, r) => a + r.ok / r.nn, 0) / R.length) * 100) + '%' : '—', 'o‘rtacha'],
     ]
-      .map(function (x) {
-        return '<div class="cd gl"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>';
-      })
+      .map(x => '<div class="cd gl"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>')
       .join('') +
     '</div>' +
     '<div class="g2" style="margin-top:6px"><div><div class="hd"><h2>Barcha natijalar</h2></div><div class="cd gl"><div class="tl">' +
     (R.length
-      ? R.map(function (r, i) {
-          return (
+      ? R.map(
+          (r, i) =>
             '<div class="tr"><span class="n">' +
             (i + 1) +
             '</span>' +
@@ -744,15 +699,12 @@ function statPage(id) {
             r.ok +
             '/' +
             r.nn +
-            '</b></div>'
-          );
-        }).join('')
+            '</b></div>',
+        ).join('')
       : '<p class="sub2">Hali natija yo‘q.</p>') +
     '</div></div></div>' +
     '<div><div class="hd"><h2>Natijalar taqsimoti</h2></div><div class="cd gl">' +
-    bars(bins, function (i) {
-      return i * 20 + '–' + (i * 20 + 20) + '%';
-    }) +
+    bars(bins, i => i * 20 + '–' + (i * 20 + 20) + '%') +
     '</div></div></div>'
   );
 }
@@ -820,13 +772,11 @@ function lexB(x) {
 function wzRows() {
   var w = WZ,
     k = KIND[w.type],
-    del = function (i) {
-      return '<button class="ghost xb2" data-wdel="' + i + '" aria-label="O‘chirish">×</button>';
-    };
+    del = i => '<button class="ghost xb2" data-wdel="' + i + '" aria-label="O‘chirish">×</button>';
   if (k == 'q')
     return w.items
-      .map(function (x, i) {
-        return (
+      .map(
+        (x, i) =>
           '<div class="cd gl wrow' +
           (x.lex && x.lex.ok === 0 ? ' lexbad' : '') +
           '"><div class="wrh"><b>' +
@@ -845,8 +795,8 @@ function wzRows() {
           esc(x.q) +
           '</textarea>' +
           x.o
-            .map(function (o, j) {
-              return (
+            .map(
+              (o, j) =>
                 '<div class="wop"><button class="ghost ck' +
                 (x.c == j ? ' on' : '') +
                 '" data-wc="' +
@@ -871,33 +821,27 @@ function wzRows() {
                     : w.type == 'bahs'
                       ? 'Pozitsiya ' + String.fromCharCode(65 + j) + (j > 1 ? ' (ixtiyoriy)' : '')
                       : String.fromCharCode(65 + j) + ' javob') +
-                '"></div>'
-              );
-            })
+                '"></div>',
+            )
             .join('') +
           '<input data-wf="e" data-i="' +
           i +
           '" value="' +
           esc(x.e || '') +
-          '" placeholder="Izoh (ixtiyoriy)"></div>'
-        );
-      })
+          '" placeholder="Izoh (ixtiyoriy)"></div>',
+      )
       .join('');
   if (k == 'cat')
     return (
       '<div class="cd gl wrow"><b>' +
       (w.type == 'guruh' ? 'Guruhlar' : 'Toifalar') +
       '</b><div class="cats">' +
-      w.cats
-        .map(function (c, j) {
-          return '<input data-wf="cat" data-j="' + j + '" value="' + esc(c) + '">';
-        })
-        .join('') +
+      w.cats.map((c, j) => '<input data-wf="cat" data-j="' + j + '" value="' + esc(c) + '">').join('') +
       (w.cats.length < 4 ? '<button class="ghost" data-wcat aria-label="Toifa qo‘shish">+</button>' : '') +
       '</div></div>' +
       w.items
-        .map(function (x, i) {
-          return (
+        .map(
+          (x, i) =>
             '<div class="wline">' +
             imgBtn(i, x.im) +
             '<input data-wf="t" data-i="' +
@@ -910,15 +854,14 @@ function wzRows() {
             esc(w.cats[x.c] || '?') +
             '</button>' +
             del(i) +
-            '</div>'
-          );
-        })
+            '</div>',
+        )
         .join('')
     );
   if (k == 'tf')
     return w.items
-      .map(function (x, i) {
-        return (
+      .map(
+        (x, i) =>
           lexB(x) +
           '<div class="wline wl2"><button class="ghost cyc tf' +
           x.c +
@@ -936,9 +879,8 @@ function wzRows() {
           esc(x.e || '') +
           '" placeholder="Izoh" class="sm">' +
           del(i) +
-          '</div>'
-        );
-      })
+          '</div>',
+      )
       .join('');
   if (k == 'ord')
     return (
@@ -948,8 +890,8 @@ function wzRows() {
         : 'To‘g‘ri tartibda yozing — o‘yinda aralashtiriladi.') +
       '</p>' +
       w.items
-        .map(function (x, i) {
-          return (
+        .map(
+          (x, i) =>
             '<div class="wline"><span class="n4">' +
             (i + 1) +
             '</span><input data-wf="t" data-i="' +
@@ -962,15 +904,14 @@ function wzRows() {
             i +
             '" aria-label="Yuqoriga">↑</button>' +
             del(i) +
-            '</div>'
-          );
-        })
+            '</div>',
+        )
         .join('')
     );
   if (k == 'word')
     return w.items
-      .map(function (x, i) {
-        return (
+      .map(
+        (x, i) =>
           '<div class="wline"><input data-wf="w" data-i="' +
           i +
           '" value="' +
@@ -983,13 +924,12 @@ function wzRows() {
           (w.type == 'soz' ? 'Izoh (ixtiyoriy)' : 'Savol / ta’rif') +
           '">' +
           del(i) +
-          '</div>'
-        );
-      })
+          '</div>',
+      )
       .join('');
   return w.pairs
-    .map(function (p, i) {
-      return (
+    .map(
+      (p, i) =>
         '<div class="wline"><input data-wf="pf" data-i="' +
         i +
         '" value="' +
@@ -1000,9 +940,8 @@ function wzRows() {
         esc(p[1]) +
         '" placeholder="Ta’rifi">' +
         del(i) +
-        '</div>'
-      );
-    })
+        '</div>',
+    )
     .join('');
 }
 function prevHtml() {
@@ -1020,11 +959,7 @@ function prevHtml() {
           .replace('___', '<u>&nbsp;?&nbsp;</u>')
           .replace(/\[[^\]]+\]/g, '<u>&nbsp;?&nbsp;</u>') +
         '</div><div class="pvo">' +
-        x.o
-          .map(function (o, j) {
-            return '<span style="--k:' + KC4[j] + '">' + KL4[j] + ' ' + esc(o) + '</span>';
-          })
-          .join('') +
+        x.o.map((o, j) => '<span style="--k:' + KC4[j] + '">' + KL4[j] + ' ' + esc(o) + '</span>').join('') +
         '</div>'
       : '';
   } else if (k == 'cat')
@@ -1032,11 +967,7 @@ function prevHtml() {
       '<div class="pvc">' +
       (g.items && g.items[0] ? esc(g.items[0].t) : '') +
       '</div><div class="pvo">' +
-      (g.cats || [])
-        .map(function (c, j) {
-          return '<span style="--k:' + KC4[j] + '">' + esc(c) + '</span>';
-        })
-        .join('') +
+      (g.cats || []).map((c, j) => '<span style="--k:' + KC4[j] + '">' + esc(c) + '</span>').join('') +
       '</div>';
   else if (k == 'tf')
     b =
@@ -1050,9 +981,7 @@ function prevHtml() {
       ? '<div class="pvl">' +
         g.items
           .slice(0, 4)
-          .map(function (x) {
-            return '<span>⋮⋮ ' + esc(x.t) + '</span>';
-          })
+          .map(x => '<span>⋮⋮ ' + esc(x.t) + '</span>')
           .join('') +
         '</div>'
       : '';
@@ -1065,9 +994,7 @@ function prevHtml() {
         x2.w
           .toUpperCase()
           .split('')
-          .map(function (ch) {
-            return '<span>' + esc(w.type == 'kross' ? '' : ch) + '</span>';
-          })
+          .map(ch => '<span>' + esc(w.type == 'kross' ? '' : ch) + '</span>')
           .join('') +
         '</div>'
       : '';
@@ -1076,9 +1003,7 @@ function prevHtml() {
       ? '<div class="pvo">' +
         g.pairs
           .slice(0, 4)
-          .map(function (p) {
-            return '<span>' + esc(p[0]) + '</span>';
-          })
+          .map(p => '<span>' + esc(p[0]) + '</span>')
           .join('') +
         '</div>'
       : '';
@@ -1115,11 +1040,16 @@ function wzHtml() {
       [30, '30 s'],
       [60, '60 s'],
     ]
-      .map(function (x) {
-        return (
-          '<button data-wset="tm" data-v="' + x[0] + '" aria-pressed="' + (w.set.tm == x[0]) + '">' + x[1] + '</button>'
-        );
-      })
+      .map(
+        x =>
+          '<button data-wset="tm" data-v="' +
+          x[0] +
+          '" aria-pressed="' +
+          (w.set.tm == x[0]) +
+          '">' +
+          x[1] +
+          '</button>',
+      )
       .join('') +
     '</div>' +
     '<small class="sub2">Urinishlar</small><div class="mdt">' +
@@ -1128,11 +1058,16 @@ function wzHtml() {
       [1, '1 marta'],
       [3, '3 marta'],
     ]
-      .map(function (x) {
-        return (
-          '<button data-wset="tr" data-v="' + x[0] + '" aria-pressed="' + (w.set.tr == x[0]) + '">' + x[1] + '</button>'
-        );
-      })
+      .map(
+        x =>
+          '<button data-wset="tr" data-v="' +
+          x[0] +
+          '" aria-pressed="' +
+          (w.set.tr == x[0]) +
+          '">' +
+          x[1] +
+          '</button>',
+      )
       .join('') +
     '</div>' +
     '<small class="sub2">Tartib</small><div class="mdt"><button data-wset="sh" data-v="1" aria-pressed="' +
@@ -1141,8 +1076,8 @@ function wzHtml() {
     (w.set.sh === 0) +
     '">Yozilgandek</button></div>' +
     '<small class="sub2">Rang</small><div class="sw">' +
-    UCOLS.map(function (c) {
-      return (
+    UCOLS.map(
+      c =>
         '<button data-wset="col" data-v="' +
         c +
         '" aria-pressed="' +
@@ -1151,9 +1086,8 @@ function wzHtml() {
         (c || (T[w.type] || T.quiz)[1]) +
         '" aria-label="Rang ' +
         (c || 'odatiy') +
-        '"></button>'
-      );
-    }).join('') +
+        '"></button>',
+    ).join('') +
     '</div></div>' +
     '<div class="cd gl"><button class="ghost" style="min-height:40px;margin-bottom:8px;width:100%" data-wpub aria-pressed="' +
     !!w.pub +
@@ -1167,7 +1101,7 @@ function wzSync() {
   if (!w) return;
   var t = $('wtitle');
   if (t) w.title = t.value;
-  [].forEach.call(document.querySelectorAll('[data-wf]'), function (x) {
+  [].forEach.call(document.querySelectorAll('[data-wf]'), x => {
     var f = x.dataset.wf,
       i = +x.dataset.i,
       j = +x.dataset.j,
@@ -1189,10 +1123,10 @@ function wzGame() {
     g = { id: w.id || '', type: w.type, title: (w.title || '').trim(), pub: w.pub, set: w.set };
   if (k == 'q')
     g.items = w.items
-      .map(function (x) {
+      .map(x => {
         var keep = [],
           c = 0;
-        x.o.forEach(function (s, j) {
+        x.o.forEach((s, j) => {
           s = s.trim();
           if (s) {
             if (j == x.c) c = keep.length;
@@ -1204,56 +1138,22 @@ function wzGame() {
         if (x.m) r.m = x.m;
         return r;
       })
-      .filter(function (x) {
-        return x.q;
-      });
+      .filter(x => x.q);
   else if (k == 'cat') {
-    g.cats = w.cats
-      .map(function (c) {
-        return c.trim();
-      })
-      .filter(Boolean);
+    g.cats = w.cats.map(c => c.trim()).filter(Boolean);
     g.items = w.items
-      .filter(function (x) {
-        return x.t.trim();
-      })
-      .map(function (x) {
+      .filter(x => x.t.trim())
+      .map(x => {
         var r = { t: x.t.trim(), c: Math.min(x.c, g.cats.length - 1), e: '' };
         if (x.im) r.im = x.im;
         return r;
       });
   } else if (k == 'tf')
-    g.items = w.items
-      .filter(function (x) {
-        return x.t.trim();
-      })
-      .map(function (x) {
-        return { t: x.t.trim(), c: x.c, e: (x.e || '').trim() };
-      });
-  else if (k == 'ord')
-    g.items = w.items
-      .filter(function (x) {
-        return x.t.trim();
-      })
-      .map(function (x) {
-        return { t: x.t.trim() };
-      });
+    g.items = w.items.filter(x => x.t.trim()).map(x => ({ t: x.t.trim(), c: x.c, e: (x.e || '').trim() }));
+  else if (k == 'ord') g.items = w.items.filter(x => x.t.trim()).map(x => ({ t: x.t.trim() }));
   else if (k == 'word')
-    g.items = w.items
-      .filter(function (x) {
-        return x.w.trim();
-      })
-      .map(function (x) {
-        return { w: x.w.trim().replace(/\s+/g, ''), h: x.h.trim() };
-      });
-  else
-    g.pairs = w.pairs
-      .filter(function (p) {
-        return p[0].trim() && p[1].trim();
-      })
-      .map(function (p) {
-        return [p[0].trim(), p[1].trim()];
-      });
+    g.items = w.items.filter(x => x.w.trim()).map(x => ({ w: x.w.trim().replace(/\s+/g, ''), h: x.h.trim() }));
+  else g.pairs = w.pairs.filter(p => p[0].trim() && p[1].trim()).map(p => [p[0].trim(), p[1].trim()]);
   return g;
 }
 function prevUp() {
@@ -1263,7 +1163,7 @@ function prevUp() {
     p.innerHTML = prevHtml();
   }
 }
-document.addEventListener('input', function (e) {
+document.addEventListener('input', e => {
   if (e.target.closest && e.target.closest('[data-wf],#wtitle')) prevUp();
 });
 /* matndan import (110): bo'sh qator — yangi savol, * — to'g'ri javob; boshqa turlarda «a - b», «+ / -», «karta | toifa» */
@@ -1284,16 +1184,14 @@ function impParse(txt) {
     txt
       .replace(/\r/g, '')
       .split(/\n\s*\n/)
-      .forEach(function (b) {
+      .forEach(b => {
         var ls = b
           .split('\n')
-          .map(function (s) {
-            return s.trim();
-          })
+          .map(s => s.trim())
           .filter(Boolean);
         if (ls.length < 3) return;
         var x = { q: ls[0].replace(/^\d+[).]\s*/, ''), o: [], c: 0, e: '' };
-        ls.slice(1).forEach(function (l) {
+        ls.slice(1).forEach(l => {
           if (/^izoh:/i.test(l)) {
             x.e = l.replace(/^izoh:\s*/i, '');
             return;
@@ -1310,7 +1208,7 @@ function impParse(txt) {
       });
     return out;
   }
-  L.forEach(function (l) {
+  L.forEach(l => {
     l = l.trim();
     if (!l) return;
     if (k == 'cat') {
@@ -1338,9 +1236,9 @@ function impParse(txt) {
 /* rasm: 640px gacha kichraytirib webp (110) */
 function imgUp(file, cb) {
   var r = new FileReader();
-  r.onload = function () {
+  r.onload = () => {
     var im = new Image();
-    im.onload = function () {
+    im.onload = () => {
       var s = Math.min(1, 640 / Math.max(im.width, im.height)),
         c = document.createElement('canvas');
       c.width = Math.round(im.width * s);
@@ -1348,7 +1246,7 @@ function imgUp(file, cb) {
       c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
       var d = c.toDataURL('image/webp', 0.78);
       if (d.indexOf('data:image/webp') != 0) d = c.toDataURL('image/jpeg', 0.8);
-      api({ a: 'web.ug.img', token: SES, data: d }).then(function (x) {
+      api({ a: 'web.ug.img', token: SES, data: d }).then(x => {
         if (x.ok) cb(x.id);
         else toast(x.err == 'img' ? 'Rasm juda katta.' : 'Rasm yuklanmadi.');
       });
@@ -1357,19 +1255,19 @@ function imgUp(file, cb) {
   };
   r.readAsDataURL(file);
 }
-document.addEventListener('change', function (e) {
+document.addEventListener('change', e => {
   var t = e.target.closest && e.target.closest('[data-wimg]');
   if (!t || !t.files[0] || !WZ) return;
   wzSync();
   var i = +t.dataset.wimg;
   toast('Rasm yuklanmoqda…');
-  imgUp(t.files[0], function (id) {
+  imgUp(t.files[0], id => {
     WZ.items[i].im = id;
     $('wrows').innerHTML = wzRows();
     prevUp();
   });
 });
-V.yarat = function (a) {
+V.yarat = a => {
   if (guest) return loginNeed();
   if (WZ) return wzHtml();
   if (!UMINE) mineLoad();
@@ -1382,8 +1280,8 @@ V.yarat = function (a) {
       ? '<div class="cd gl prm"><div><b>Bepul tarifda 1 ta o‘yin.</b><span class="sub2"> Cheksiz yaratish — Premium. Yoki eski o‘yiningizni o‘chirib, yangisini yarating.</span></div><a class="pill" href="https://t.me/doyse_uz_bot?startapp=prem_doyse" target="_blank" rel="noopener">Premium</a></div>'
       : '') +
     '<div class="tpl12">' +
-    UT.map(function (t) {
-      return (
+    UT.map(
+      t =>
         '<button class="tp" data-wnew="' +
         t +
         '" style="--a:' +
@@ -1394,9 +1292,8 @@ V.yarat = function (a) {
         esc(tl(t)) +
         '</b><small>' +
         esc((T[t] || ['', '', ''])[2]) +
-        '</small></button>'
-      );
-    }).join('') +
+        '</small></button>',
+    ).join('') +
     '</div>' +
     '<div class="hd"><h2>Mening o‘yinlarim</h2></div>' +
     (!UMINE
@@ -1406,7 +1303,7 @@ V.yarat = function (a) {
         : UMINE.map(mineRow).join(''))
   );
 };
-V.my = function () {
+V.my = () => {
   location.hash = '#/creator';
   return '';
 };
@@ -1415,10 +1312,10 @@ function tkLoad() {
   if (TKL || !SES) return;
   TKL = true;
   api({ a: 'web.tok', token: SES }).then(
-    function (r) {
+    r => {
       if (!r.tok && r.err !== 'noteacher' && r.err !== 'auth') {
         TKL = false;
-        setTimeout(function () {
+        setTimeout(() => {
           if (onR(/#\/sinf/)) route();
         }, 1500);
         return;
@@ -1427,9 +1324,9 @@ function tkLoad() {
       if (TK.groups && !SGR) SGR = TK.groups[0];
       if (onR(/#\/sinf/)) route();
     },
-    function () {
+    () => {
       TKL = false;
-      setTimeout(function () {
+      setTimeout(() => {
         if (onR(/#\/sinf/)) route();
       }, 1500);
     },
@@ -1444,7 +1341,7 @@ function grLoad(g, force) {
     tapi('hw.list', { gr: g, limit: 5 }),
     tapi('stud.list', { gr: g }),
     tapi('grp.link', { gr: g }),
-  ]).then(function (r) {
+  ]).then(r => {
     SDATA[g] = {
       q: r[0].list || [],
       gt: r[1].list || [],
@@ -1466,20 +1363,18 @@ var STABS = [
 ];
 function resBlock(rows, n0) {
   var bins = [0, 0, 0, 0, 0];
-  rows.forEach(function (r) {
+  rows.forEach(r => {
     var n = r.n || n0 || 1;
     bins[Math.min(4, Math.floor((r.best / n) * 5))]++;
   });
   return rows.length
     ? '<div class="rsb">' +
-        bars(bins, function (i) {
-          return i * 20 + '%+';
-        }) +
+        bars(bins, i => i * 20 + '%+') +
         '<div class="tl">' +
         rows
           .slice(0, 10)
-          .map(function (r, i) {
-            return (
+          .map(
+            (r, i) =>
               '<div class="tr"><span class="n">' +
               (i + 1) +
               '</span>' +
@@ -1492,14 +1387,13 @@ function resBlock(rows, n0) {
               r.best +
               '/' +
               (r.n || n0) +
-              '</b></div>'
-            );
-          })
+              '</b></div>',
+          )
           .join('') +
         '</div></div>'
     : '';
 }
-V.sinf = function (a) {
+V.sinf = a => {
   if (guest) return loginNeed();
   if (!TK) {
     tkLoad();
@@ -1517,54 +1411,44 @@ V.sinf = function (a) {
     TK.groups.length +
     ' guruh</span></div><a class="ghost" href="/panel" target="_blank" rel="noopener">To‘liq panel</a></div><div class="mdt" style="margin-bottom:10px">' +
     TK.groups
-      .map(function (x) {
-        return '<button data-sgr="' + esc(x) + '" aria-pressed="' + (x == g) + '">' + esc(x) + '</button>';
-      })
+      .map(x => '<button data-sgr="' + esc(x) + '" aria-pressed="' + (x == g) + '">' + esc(x) + '</button>')
       .join('') +
     '</div>' +
     '<div class="stabs" role="tablist">' +
-    STABS.map(function (t) {
-      return '<button role="tab" data-stab="' + t[0] + '" aria-selected="' + (STAB == t[0]) + '">' + t[1] + '</button>';
-    }).join('') +
+    STABS.map(
+      t => '<button role="tab" data-stab="' + t[0] + '" aria-selected="' + (STAB == t[0]) + '">' + t[1] + '</button>',
+    ).join('') +
     '</div>';
   if (!d.ok) return h + '<div class="cd gl"><p class="sub2">Guruh ma’lumotlari yuklanmoqda…</p></div>';
   if (STAB == 'topshiriq') {
     var tasks = d.gt
-      .map(function (t) {
-        return {
-          c: t.c,
-          h:
-            '<div class="cd gl tsk"><div class="tskh"><div><b>' +
-            (I[t.type] || '') +
-            ' ' +
-            esc(t.title) +
-            '</b><small>' +
-            esc(tl(t.type)) +
-            ' · ' +
-            (t.until > Date.now() ? 'muddat: ' + dd(t.until) : 'yopilgan · ' + dd(t.until)) +
-            ' · ' +
-            t.rows.length +
-            ' talaba</small></div><button class="ghost" data-gtdel="' +
-            t.id +
-            '">O‘chirish</button></div>' +
-            resBlock(t.rows) +
-            (t.hard && t.hard.length
-              ? '<div class="hardq"><b>Ko‘p xato qilingan savollar</b>' +
-                t.hard
-                  .map(function (x) {
-                    return '<div><span>' + esc(x.q) + '</span><em>' + x.k + ' ta</em></div>';
-                  })
-                  .join('') +
-                '</div>'
-              : '') +
-            '</div>',
-        };
-      })
+      .map(t => ({
+        c: t.c,
+        h:
+          '<div class="cd gl tsk"><div class="tskh"><div><b>' +
+          (I[t.type] || '') +
+          ' ' +
+          esc(t.title) +
+          '</b><small>' +
+          esc(tl(t.type)) +
+          ' · ' +
+          (t.until > Date.now() ? 'muddat: ' + dd(t.until) : 'yopilgan · ' + dd(t.until)) +
+          ' · ' +
+          t.rows.length +
+          ' talaba</small></div><button class="ghost" data-gtdel="' +
+          t.id +
+          '">O‘chirish</button></div>' +
+          resBlock(t.rows) +
+          (t.hard && t.hard.length
+            ? '<div class="hardq"><b>Ko‘p xato qilingan savollar</b>' +
+              t.hard.map(x => '<div><span>' + esc(x.q) + '</span><em>' + x.k + ' ta</em></div>').join('') +
+              '</div>'
+            : '') +
+          '</div>',
+      }))
       .concat(
-        d.q.map(function (it) {
-          var rows = (it.rows || []).map(function (r) {
-            return { name: r.name, best: r.best, n: r.n, tries: r.tries };
-          });
+        d.q.map(it => {
+          var rows = (it.rows || []).map(r => ({ name: r.name, best: r.best, n: r.n, tries: r.tries }));
           return {
             c: it.c,
             h:
@@ -1586,20 +1470,14 @@ V.sinf = function (a) {
           };
         }),
       )
-      .sort(function (x, y) {
-        return y.c - x.c;
-      });
+      .sort((x, y) => y.c - x.c);
     return (
       h +
       '<div class="acts2" style="margin-bottom:12px"><button class="pill" data-gtnew>+ O‘yin topshirig‘i</button><button class="ghost" data-qnew="' +
       esc(g) +
       '">+ Darslik quizi</button></div>' +
       (tasks.length
-        ? tasks
-            .map(function (x) {
-              return x.h;
-            })
-            .join('')
+        ? tasks.map(x => x.h).join('')
         : '<div class="cd gl"><p class="sub2">Hali topshiriq yo‘q. Istalgan o‘yinni (o‘zingiznikini yoki katalogdagisini) muddat bilan bering — natija, taqsimot va qiyin savollar shu yerda.</p></div>') +
       '<div class="hd"><h2>Seminar vazifasi</h2><span class="sub2">Seminardan keyin · 10 savol</span></div>' +
       gmVazifa(g)
@@ -1611,7 +1489,7 @@ V.sinf = function (a) {
       '<div class="cd gl"><div class="tl">' +
       (d.st.length
         ? d.st
-            .map(function (s, i) {
+            .map((s, i) => {
               var nm = s.canon || s.name;
               return (
                 '<button class="tr trb" data-scard="' +
@@ -1632,7 +1510,7 @@ V.sinf = function (a) {
   if (STAB == 'jurnal') {
     if (!d.jr) {
       d.jr = {};
-      tapi('att.journal', { gr: g }).then(function (r) {
+      tapi('att.journal', { gr: g }).then(r => {
         d.jr = r;
         route();
       });
@@ -1652,8 +1530,8 @@ V.sinf = function (a) {
       h +
       '<div class="acts2" style="margin-bottom:10px"><button class="ghost" data-jcsv>⬇ Excel (CSV)</button></div><div class="cd gl jtab"><table><thead><tr><th>Talaba</th>' +
       J.dates
-        .map(function (x) {
-          return (
+        .map(
+          x =>
             '<th' +
             (x.lv || x.lec || x.task ? ' class="jlv" title="' + esc(x.mnom) + '"' : '') +
             '>' +
@@ -1665,29 +1543,25 @@ V.sinf = function (a) {
                 : x.task
                   ? '<small>' + esc(x.task) + '</small>'
                   : '') +
-            '</th>'
-          );
-        })
+            '</th>',
+        )
         .join('') +
       '<th>%</th><th>O‘rt.</th></tr></thead><tbody>' +
       J.rows
-        .map(function (r) {
-          return (
+        .map(
+          r =>
             '<tr><td>' +
             esc(r.name) +
             '</td>' +
             r.cells
-              .map(function (c) {
-                return '<td class="' + (c.p ? 'p' : 'a') + '">' + (c.p ? (c.s != null ? c.s : '✓') : '—') + '</td>';
-              })
+              .map(c => '<td class="' + (c.p ? 'p' : 'a') + '">' + (c.p ? (c.s != null ? c.s : '✓') : '—') + '</td>')
               .join('') +
             '<td>' +
             (r.rate == null ? '' : r.rate) +
             '</td><td>' +
             (r.avg == null ? '' : r.avg) +
-            '</td></tr>'
-          );
-        })
+            '</td></tr>',
+        )
         .join('') +
       '</tbody></table></div>' +
       lvJr(g, d)
@@ -1719,7 +1593,7 @@ V.sinf = function (a) {
 };
 function cardModal(nm) {
   mdl('<h3>' + esc(nm) + '</h3><p class="sub2" id="scb">Yuklanmoqda…</p>');
-  tapi('stud.card', { gr: SGR, name: nm }).then(function (r) {
+  tapi('stud.card', { gr: SGR, name: nm }).then(r => {
     var b = $('scb');
     if (!b) return;
     if (!r.ok) {
@@ -1739,17 +1613,15 @@ function cardModal(nm) {
         [p.xp || 0, 'XP'],
         [q.n ? q.ok + '/' + q.n : '—', 'quiz'],
       ]
-        .map(function (x) {
-          return '<div class="cd gl"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>';
-        })
+        .map(x => '<div class="cd gl"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>')
         .join('') +
       '</div>' +
       ((r.seminars || []).length
         ? '<b style="display:block;margin:12px 0 6px">Seminarlar</b><div class="tl">' +
           r.seminars
             .slice(0, 8)
-            .map(function (x) {
-              return (
+            .map(
+              x =>
                 '<div class="tr"><span class="n">' +
                 (x.p ? '✓' : '—') +
                 '</span><div><b>' +
@@ -1758,9 +1630,8 @@ function cardModal(nm) {
                 esc(x.d) +
                 '</small></div><b>' +
                 (x.score == null ? '' : x.score) +
-                '</b></div>'
-              );
-            })
+                '</b></div>',
+            )
             .join('') +
           '</div>'
         : '') +
@@ -1771,32 +1642,22 @@ function dayPick() {
   return (
     '<b style="display:block;margin:12px 0 6px">Muddat</b><div class="mdt" id="qd">' +
     [1, 3, 7, 14]
-      .map(function (n, i) {
-        return '<button data-qd="' + n + '" aria-pressed="' + (i == 1) + '">' + n + ' kun</button>';
-      })
+      .map((n, i) => '<button data-qd="' + n + '" aria-pressed="' + (i == 1) + '">' + n + ' kun</button>')
       .join('') +
     '</div>'
   );
 }
 function qNew(g) {
-  var tops = TP.filter(function (t) {
-    return t.fan == 'jh';
-  });
+  var tops = TP.filter(t => t.fan == 'jh');
   mdl(
     '<h3>Darslik quizi · ' +
       esc(g) +
       '</h3><p class="sub2">Darslik bankidan. Talabalar Telegram ilovasida bajaradi, natija Sinflarda.</p><b style="display:block;margin:12px 0 6px">Mavzular (10 tagacha)</b><div class="mdt" id="qts" style="max-height:220px;overflow:auto">' +
-      tops
-        .map(function (t) {
-          return '<button data-qt="' + esc(t.t) + '" aria-pressed="false">' + esc(t.title) + '</button>';
-        })
-        .join('') +
+      tops.map(t => '<button data-qt="' + esc(t.t) + '" aria-pressed="false">' + esc(t.title) + '</button>').join('') +
       '</div>' +
       '<b style="display:block;margin:12px 0 6px">Har mavzudan savol</b><div class="mdt" id="qn">' +
       [10, 20, 30]
-        .map(function (n, i) {
-          return '<button data-qn="' + n + '" aria-pressed="' + (i == 0) + '">' + n + '</button>';
-        })
+        .map((n, i) => '<button data-qn="' + n + '" aria-pressed="' + (i == 0) + '">' + n + '</button>')
         .join('') +
       '</div>' +
       dayPick() +
@@ -1806,18 +1667,21 @@ function qNew(g) {
   );
 }
 function gtModal(gid) {
-  var L = (UMINE || []).map(function (x) {
-    return ['u-' + x.id, x.title, x.type];
-  });
+  var L = (UMINE || []).map(x => ['u-' + x.id, x.title, x.type]);
   if (!UMINE) mineLoad();
   mdl(
     '<h3>O‘yin topshirig‘i</h3><p class="sub2">O‘zingizning yoki katalogdagi o‘yin. Natija Sinflarda: taqsimot va qiyin savollar.</p><b style="display:block;margin:12px 0 6px">Guruh</b><div class="mdt" id="gtg">' +
       ((TK && TK.groups) || [])
-        .map(function (x, i) {
-          return (
-            '<button data-gtg="' + esc(x) + '" aria-pressed="' + (SGR ? x == SGR : i == 0) + '">' + esc(x) + '</button>'
-          );
-        })
+        .map(
+          (x, i) =>
+            '<button data-gtg="' +
+            esc(x) +
+            '" aria-pressed="' +
+            (SGR ? x == SGR : i == 0) +
+            '">' +
+            esc(x) +
+            '</button>',
+        )
         .join('') +
       '</div>' +
       '<b style="display:block;margin:12px 0 6px">O‘yin</b><input id="gtq" placeholder="Qidirish: mavzu yoki nom" style="width:100%;margin-bottom:6px"><div class="mdt" id="gtl" style="max-height:220px;overflow:auto">' +
@@ -1826,36 +1690,25 @@ function gtModal(gid) {
       dayPick() +
       '<div class="acts2" style="margin-top:16px"><button class="pill" data-gtsave>Topshiriq berish</button><button class="ghost" data-x>Bekor</button></div><p class="sub2" id="gterr" aria-live="polite"></p>',
   );
-  setTimeout(function () {
+  setTimeout(() => {
     var q = $('gtq');
     if (q)
-      q.oninput = function () {
+      q.oninput = () => {
         $('gtl').innerHTML = gtList(L, gid, q.value.toLowerCase());
       };
   }, 0);
 }
 function gtList(L, gid, q) {
-  var all = L.concat(
-    D.map(function (g) {
-      return [g.id, g.title, g.type];
-    }),
-  );
-  if (
-    gid &&
-    !all.some(function (x) {
-      return x[0] == gid;
-    })
-  ) {
+  var all = L.concat(D.map(g => [g.id, g.title, g.type]));
+  if (gid && !all.some(x => x[0] == gid)) {
     var u = UG[gid.slice(2)];
     all.unshift([gid, u ? u.title : 'Tanlangan o‘yin', u ? u.type : 'quiz']);
   }
   return all
-    .filter(function (x) {
-      return x[0] == gid || !q || x[1].toLowerCase().indexOf(q) >= 0;
-    })
+    .filter(x => x[0] == gid || !q || x[1].toLowerCase().indexOf(q) >= 0)
     .slice(0, 60)
-    .map(function (x) {
-      return (
+    .map(
+      x =>
         '<button data-gtpick="' +
         esc(x[0]) +
         '" aria-pressed="' +
@@ -1864,15 +1717,14 @@ function gtList(L, gid, q) {
         esc(tl(x[2])) +
         ' · ' +
         esc(x[1]) +
-        '</button>'
-      );
-    })
+        '</button>',
+    )
     .join('');
 }
 /* ---------- jonli xona (112): xost ekrani + o'yinchi telefoni, 1,5 s so'rov ---------- */
 var LV = null,
   LVT = null;
-V.live = function (a) {
+V.live = a => {
   var code = (a[1] || '').replace(/\D/g, '');
   if (!code) {
     location.replace('#/dars');
@@ -1920,7 +1772,7 @@ function lvWord(s, canA) {
 function lvSend() {
   var i = $('lword');
   if (!i || !i.value.trim()) return;
-  api({ a: 'live.ans', code: LV.code, pid: LV.pid, w: i.value }).then(function (r) {
+  api({ a: 'live.ans', code: LV.code, pid: LV.pid, w: i.value }).then(r => {
     if (r.no) {
       toast('Noto‘g‘ri — yana urinib ko‘ring');
       i.select();
@@ -1930,10 +1782,10 @@ function lvSend() {
     }
   });
 }
-document.addEventListener('click', function (e) {
+document.addEventListener('click', e => {
   if (e.target.closest('[data-lword]')) lvSend();
 });
-document.addEventListener('keydown', function (e) {
+document.addEventListener('keydown', e => {
   if (e.key == 'Enter' && e.target.id == 'lword') lvSend();
 });
 function liveTick() {
@@ -1948,7 +1800,7 @@ function liveTick() {
     pid: L.pid || undefined,
     host: L.host || undefined,
     token: L.host ? SES : undefined,
-  }).then(function (s) {
+  }).then(s => {
     var w = $('lvw');
     if (!w) return;
     if (!s.ok && s.err != 'code') return;
@@ -1972,11 +1824,11 @@ function liveTick() {
     if (w.dataset.k == key) return;
     w.dataset.k = key;
     var url = 'https://doyse.uz/#/live/' + L.code,
-      brd = function (n) {
-        return (s.board || [])
+      brd = n =>
+        (s.board || [])
           .slice(0, n)
-          .map(function (r, i) {
-            return (
+          .map(
+            (r, i) =>
               '<div class="tr"><span class="n">' +
               (i + 1) +
               '</span>' +
@@ -1985,11 +1837,9 @@ function liveTick() {
               esc(r.n) +
               '</b></div><b>' +
               r.s +
-              '</b></div>'
-            );
-          })
+              '</b></div>',
+          )
           .join('');
-      };
     if (L.host) {
       var hh =
         '<div class="lvh"><div><small class="sub2">Jonli xona</small><h1>' +
@@ -2035,11 +1885,7 @@ function liveTick() {
         '</h2>' +
         (s.q.o
           ? '<div class="lvo">' +
-            s.q.o
-              .map(function (o, j) {
-                return lopt(o, j, s.ph == 'rev' ? (j == s.q.c ? 'ok' : 'dim') : '', 0);
-              })
-              .join('') +
+            s.q.o.map((o, j) => lopt(o, j, s.ph == 'rev' ? (j == s.q.c ? 'ok' : 'dim') : '', 0)).join('') +
             '</div>'
           : lvWord(s, 0)) +
         (s.ph == 'rev' && s.q.e ? '<p class="sub2" style="margin-top:10px">' + esc(s.q.e) + '</p>' : '') +
@@ -2053,7 +1899,7 @@ function liveTick() {
     if (!L.pid && lvKnown() && !L.auto) {
       L.auto = 1;
       clearInterval(LVT);
-      lvJoin(L.code).then(function (r) {
+      lvJoin(L.code).then(r => {
         if (!r.ok) liveTick();
       });
       return;
@@ -2102,8 +1948,8 @@ function liveTick() {
       (s.q.o
         ? '<div class="lvo">' +
           s.q.o
-            .map(function (o, j) {
-              return lopt(
+            .map((o, j) =>
+              lopt(
                 o,
                 j,
                 s.ph == 'rev'
@@ -2118,8 +1964,8 @@ function liveTick() {
                       ? 'sel'
                       : '',
                 canA,
-              );
-            })
+              ),
+            )
             .join('') +
           '</div>' +
           (canA ? shPuBar(s) : '')
@@ -2149,7 +1995,7 @@ var _lp = null,
   VREC = null,
   YTR = null;
 // 15.11: mavzu sahifasi v19 dan beri yangi tuzilmada (section.kn19) — video bloki eski «Notes» sarlavhasi bo'lmasa Notes bo'limidan oldin qo'yiladi
-var vIns = function (h, x) {
+var vIns = (h, x) => {
   var NT = '<div class="hd"><h2>Notes</h2>',
     KN = '<section class="kn19">';
   return h.indexOf(NT) >= 0
@@ -2157,27 +2003,25 @@ var vIns = function (h, x) {
     : h.replace(KN, '<section class="kn19 vds">' + x + '</section>' + KN);
 };
 // 15.11: v19.js dagi lessonPage blok ichida e'lon qilingan va shu o'rashni bosib ketardi — o'rash butun to'plam yuklangach qo'yiladi
-Promise.resolve().then(function () {
+Promise.resolve().then(() => {
   _lp = lessonPage;
-  lessonPage = function (k) {
+  lessonPage = k => {
     var h = _lp(k);
     if (!VID) {
       fetch('/api?action=video')
-        .then(function (r) {
-          return r.json();
-        })
-        .then(function (x) {
+        .then(r => r.json())
+        .then(x => {
           VID = x.v || {};
           route();
         })
-        .catch(function () {
+        .catch(() => {
           VID = {};
         });
       return h;
     }
     if (SES && !VIDM) {
       VIDM = {};
-      api({ a: 'web.vid.my', token: SES }).then(function (r) {
+      api({ a: 'web.vid.my', token: SES }).then(r => {
         VIDM = r.v || {};
         if (VIDM[k]) route();
       });
@@ -2196,7 +2040,7 @@ Promise.resolve().then(function () {
               '</div><div class="cd gl"><p class="sub2">Bu mavzuga hali video yo‘q.</p></div>',
           )
         : h;
-    setTimeout(function () {
+    setTimeout(() => {
       vidInit(v, k);
     }, 0);
     return vIns(
@@ -2216,7 +2060,7 @@ Promise.resolve().then(function () {
 function ytReady(cb) {
   if (window.YT && YT.Player) return cb();
   var prev = window.onYouTubeIframeAPIReady;
-  window.onYouTubeIframeAPIReady = function () {
+  window.onYouTubeIframeAPIReady = () => {
     prev && prev();
     cb();
   };
@@ -2228,7 +2072,7 @@ function ytReady(cb) {
   }
 }
 // 15.11 (12-poll, 9-savol): javobsiz savoldan oldinga o'tib bo'lmaydi — o'tkazilsa nuqtaga qaytadi; javob va qayergacha ko'rilgani serverga (yengil.mjs web.vid.ans)
-var vMs = function (a) {
+var vMs = a => {
   a = Math.round(a);
   return Math.floor(a / 60) + ':' + String(a % 60).padStart(2, '0');
 };
@@ -2238,7 +2082,7 @@ function vAns(ref, i, ok, t) {
 function vidInit(v, k) {
   clearInterval(YTT);
   var ref = v.id ? 'c_' + v.id : 'k_' + k;
-  ytReady(function () {
+  ytReady(() => {
     var el = $('ytp');
     if (!el || el.tagName != 'DIV') return;
     var done = {},
@@ -2252,10 +2096,10 @@ function vidInit(v, k) {
         height: '100%',
         playerVars: { rel: 0, modestbranding: 1, playsinline: 1 },
         events: {
-          onReady: function () {
+          onReady: () => {
             if (YTP !== P) return;
             clearInterval(YTT);
-            YTT = setInterval(function () {
+            YTT = setInterval(() => {
               if (!$('ytp') || YTP !== P) {
                 clearInterval(YTT);
                 return;
@@ -2273,7 +2117,7 @@ function vidInit(v, k) {
                     if (t > q.at + 2) P.seekTo(q.at, true);
                     P.pauseVideo();
                     open = n;
-                    vidQ(q, function (ok) {
+                    vidQ(q, ok => {
                       done[n] = 1;
                       open = -1;
                       vAns(ref, n, ok, Math.max(mx, q.at));
@@ -2317,18 +2161,19 @@ function vidQ(q, cb) {
     (A3 ? '<span class="vq-gv">' + A3.prop.gavel() + '</span>' : '') +
     '</div><div class="lvo">' +
     q.o
-      .map(function (o, j) {
-        return '<button data-vj="' + j + '" style="--k:' + KC4[j % 4] + '">' + KL4[j % 4] + ' ' + esc(o) + '</button>';
-      })
+      .map(
+        (o, j) =>
+          '<button data-vj="' + j + '" style="--k:' + KC4[j % 4] + '">' + KL4[j % 4] + ' ' + esc(o) + '</button>',
+      )
       .join('') +
     '</div><p class="sub2" id="vqe"></p></div>';
-  d.onclick = function (e) {
+  d.onclick = e => {
     var b = e.target.closest('[data-vj]');
     if (!b || b.disabled) return;
     var j = +b.dataset.vj,
       ok = j == q.c,
       g = d.querySelector('.vq-gv');
-    [].forEach.call(d.querySelectorAll('[data-vj]'), function (x, i) {
+    [].forEach.call(d.querySelectorAll('[data-vj]'), (x, i) => {
       x.disabled = true;
       x.classList.add(i == q.c ? 'ok' : i == j ? 'no' : 'dim');
     });
@@ -2336,7 +2181,7 @@ function vidQ(q, cb) {
     var hd = d.querySelector('.vq-hd svg.xd');
     if (hd && window.XD) hd.outerHTML = XD(ok ? 'togri' : 'hechqisi', 76);
     $('vqe').textContent = (ok ? '✓ To‘g‘ri — majlis davom etadi. ' : '✗ To‘g‘ri javob belgilandi. ') + (q.e || '');
-    setTimeout(function () {
+    setTimeout(() => {
       d.hidden = true;
       cb && cb(ok);
       YTP && YTP.playVideo();
@@ -2354,8 +2199,8 @@ function vidRec(k) {
 }
 function vlistHtml() {
   return VREC.qs
-    .map(function (q, i) {
-      return (
+    .map(
+      (q, i) =>
         '<div class="ch fdr"><span class="n4">' +
         Math.floor(q.at / 60) +
         ':' +
@@ -2366,15 +2211,14 @@ function vlistHtml() {
         esc(q.o[q.c]) +
         '</small></div><button class="ghost" data-vqrm="' +
         i +
-        '" aria-label="O‘chirish">×</button></div>'
-      );
-    })
+        '" aria-label="O‘chirish">×</button></div>',
+    )
     .join('');
 }
 /* ---------- bosish hodisalari ---------- */
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     var t = e.target.closest(
       '[data-orate],[data-sgr],[data-stab],[data-scard],[data-jcsv],[data-bctest],[data-bcsend],[data-qnew],[data-qt],[data-qn],[data-qd],[data-qsave],[data-qdel],[data-gtnew],[data-gtgame],[data-gtg],[data-gtpick],[data-gtsave],[data-gtdel],[data-live],[data-lnext],[data-lin],[data-ljoin],[data-lans],[data-wnew],[data-wadd],[data-wdel],[data-wc],[data-wcy],[data-wtf],[data-wup],[data-wcat],[data-wset],[data-wimrm],[data-wimp],[data-wimpgo],[data-wbankm],[data-wbank],[data-wai],[data-wpub],[data-wsave],[data-wplay],[data-wback],[data-wedit],[data-wrm],[data-uplay],[data-vadd],[data-vload],[data-vmark],[data-vqadd],[data-vqrm],[data-vpub],[data-vsave]',
     );
@@ -2388,7 +2232,7 @@ document.addEventListener(
       }
       var oid = d.oid;
       paintStars(oid, +d.orate);
-      api({ a: 'web.rate', token: SES, id: oid, v: +d.orate }).then(function (r) {
+      api({ a: 'web.rate', token: SES, id: oid, v: +d.orate }).then(r => {
         if (r.ok) {
           MYR[oid] = r.my;
           var l = $('orl');
@@ -2419,32 +2263,18 @@ document.addEventListener(
       var J = SDATA[SGR].jr,
         rows = [
           ['Talaba'].concat(
-            J.dates.map(function (x) {
-              return x.d + (x.lv ? ' jonli' : x.lec ? ' ma’ruza' : x.task ? ' ' + x.task : '');
-            }),
+            J.dates.map(x => x.d + (x.lv ? ' jonli' : x.lec ? ' ma’ruza' : x.task ? ' ' + x.task : '')),
             ['Davomat %', 'O‘rtacha'],
           ),
         ].concat(
-          J.rows.map(function (r) {
-            return [r.name].concat(
-              r.cells.map(function (c) {
-                return c.p ? (c.s != null ? c.s : '+') : '-';
-              }),
+          J.rows.map(r =>
+            [r.name].concat(
+              r.cells.map(c => (c.p ? (c.s != null ? c.s : '+') : '-')),
               [r.rate == null ? '' : r.rate, r.avg == null ? '' : r.avg],
-            );
-          }),
+            ),
+          ),
         );
-      var csv =
-          '\ufeff' +
-          rows
-            .map(function (r) {
-              return r
-                .map(function (v) {
-                  return '"' + String(v).replace(/"/g, '""') + '"';
-                })
-                .join(';');
-            })
-            .join('\n'),
+      var csv = '\ufeff' + rows.map(r => r.map(v => '"' + String(v).replace(/"/g, '""') + '"').join(';')).join('\n'),
         a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
       a.download = 'jurnal-' + SGR + '.csv';
@@ -2459,7 +2289,7 @@ document.addEventListener(
         return;
       }
       t.disabled = true;
-      tapi(d.bctest != null ? 'bc.test' : 'bc.send', { aud: 'gr', gr: SGR, text: tx }).then(function (r) {
+      tapi(d.bctest != null ? 'bc.test' : 'bc.send', { aud: 'gr', gr: SGR, text: tx }).then(r => {
         t.disabled = false;
         if (d.bctest != null) {
           if (r.ok) {
@@ -2483,7 +2313,7 @@ document.addEventListener(
     if (d.qt != null || d.qn || d.qd || d.gtg || d.gtpick) {
       var multi = d.qt != null;
       if (!multi)
-        [].forEach.call(t.parentNode.children, function (x) {
+        [].forEach.call(t.parentNode.children, x => {
           x.setAttribute('aria-pressed', 'false');
         });
       var on = t.getAttribute('aria-pressed') != 'true';
@@ -2492,9 +2322,7 @@ document.addEventListener(
       return;
     }
     if (d.qsave) {
-      var ts = [].map.call(document.querySelectorAll('#qts [aria-pressed=true]'), function (x) {
-          return x.dataset.qt;
-        }),
+      var ts = [].map.call(document.querySelectorAll('#qts [aria-pressed=true]'), x => x.dataset.qt),
         n = +document.querySelector('#qn [aria-pressed=true]').dataset.qn,
         dy = +document.querySelector('#qd [aria-pressed=true]').dataset.qd;
       if (!ts.length) {
@@ -2502,7 +2330,7 @@ document.addEventListener(
         return;
       }
       t.disabled = true;
-      tapi('qvz.new', { gr: d.qsave, ts: ts, n: n, until: Date.now() + dy * 864e5 }).then(function (r) {
+      tapi('qvz.new', { gr: d.qsave, ts: ts, n: n, until: Date.now() + dy * 864e5 }).then(r => {
         t.disabled = false;
         if (!r.ok) {
           $('qerr').textContent = r.err == 'ts' ? 'Bu mavzular darslik bankida yo‘q.' : 'Saqlanmadi (' + r.err + ').';
@@ -2515,9 +2343,9 @@ document.addEventListener(
       return;
     }
     if (d.qdel) {
-      uiAsk('Topshiriq o‘chirilsinmi?', { ok: 'O‘chirish', danger: 1 }).then(function (y) {
+      uiAsk('Topshiriq o‘chirilsinmi?', { ok: 'O‘chirish', danger: 1 }).then(y => {
         if (y)
-          tapi('qvz.del', { gr: d.g, id: d.qdel }).then(function () {
+          tapi('qvz.del', { gr: d.g, id: d.qdel }).then(() => {
             grLoad(d.g, 1);
           });
       });
@@ -2531,7 +2359,7 @@ document.addEventListener(
       if (!TK) {
         tkLoad();
         var gg0 = d.gtgame,
-          tw = setInterval(function () {
+          tw = setInterval(() => {
             if (TK) {
               clearInterval(tw);
               if (TK.groups) gtModal(gg0);
@@ -2556,7 +2384,7 @@ document.addEventListener(
         gr: gg.dataset.gtg,
         gid: gp.dataset.gtpick,
         until: Date.now() + dy2 * 864e5,
-      }).then(function (r) {
+      }).then(r => {
         t.disabled = false;
         if (!r.ok) {
           $('gterr').textContent = 'Saqlanmadi (' + r.err + ').';
@@ -2572,9 +2400,9 @@ document.addEventListener(
       return;
     }
     if (d.gtdel) {
-      uiAsk('Topshiriq o‘chirilsinmi?', { ok: 'O‘chirish', danger: 1 }).then(function (y) {
+      uiAsk('Topshiriq o‘chirilsinmi?', { ok: 'O‘chirish', danger: 1 }).then(y => {
         if (y)
-          api({ a: 'web.gt.del', token: SES, gr: SGR, id: d.gtdel }).then(function () {
+          api({ a: 'web.gt.del', token: SES, gr: SGR, id: d.gtdel }).then(() => {
             grLoad(SGR, 1);
           });
       });
@@ -2582,7 +2410,7 @@ document.addEventListener(
     }
     if (d.lnext != null) {
       t.disabled = true;
-      api({ a: 'web.live.next', token: SES, code: LV.code }).then(function () {
+      api({ a: 'web.live.next', token: SES, code: LV.code }).then(() => {
         $('lvw').dataset.k = '';
         liveTick();
       });
@@ -2602,11 +2430,11 @@ document.addEventListener(
       return;
     }
     if (d.lans != null) {
-      [].forEach.call(t.parentNode.children, function (x) {
+      [].forEach.call(t.parentNode.children, x => {
         x.disabled = true;
       });
       t.classList.add('sel');
-      api({ a: 'live.ans', code: LV.code, pid: LV.pid, j: +d.lans }).then(function (r) {
+      api({ a: 'live.ans', code: LV.code, pid: LV.pid, j: +d.lans }).then(r => {
         if (r.again) {
           toast('Ikkinchi imkon ishladi — yana urinib ko‘ring.');
           $('lvw').dataset.k = '';
@@ -2635,7 +2463,7 @@ document.addEventListener(
       return;
     }
     if (d.wedit) {
-      ugGet(d.wedit, function (g) {
+      ugGet(d.wedit, g => {
         if (!g.ok) return;
         var k = KIND[g.type];
         WZ = {
@@ -2645,10 +2473,8 @@ document.addEventListener(
           pub: g.st == 'ok' || g.st == 'wait' ? 1 : 0,
           set: g.set || { tm: 0, sh: 1, tr: 0, col: '' },
           cats: g.cats || ['To‘g‘ri', 'Noto‘g‘ri'],
-          pairs: (g.pairs || []).map(function (p) {
-            return p.slice();
-          }),
-          items: (g.items || []).map(function (y) {
+          pairs: (g.pairs || []).map(p => p.slice()),
+          items: (g.items || []).map(y => {
             if (k == 'q') {
               var o = y.o.slice();
               while (o.length < 4) o.push('');
@@ -2663,9 +2489,9 @@ document.addEventListener(
       return;
     }
     if (d.wrm) {
-      uiAsk('O‘yin o‘chirilsinmi? Havola ishlamay qoladi.', { ok: 'O‘chirish', danger: 1 }).then(function (y) {
+      uiAsk('O‘yin o‘chirilsinmi? Havola ishlamay qoladi.', { ok: 'O‘chirish', danger: 1 }).then(y => {
         if (y)
-          api({ a: 'web.ug.del', token: SES, id: d.wrm }).then(function () {
+          api({ a: 'web.ug.del', token: SES, id: d.wrm }).then(() => {
             delete UG[d.wrm];
             UMINE = null;
             whoLoad();
@@ -2690,7 +2516,7 @@ document.addEventListener(
         return;
       }
       VREC.yt = m[1];
-      ytReady(function () {
+      ytReady(() => {
         if (YTR && YTR.destroy) YTR.destroy();
         YTR = new YT.Player('ytrec', {
           host: 'https://www.youtube-nocookie.com',
@@ -2716,17 +2542,16 @@ document.addEventListener(
           ? '<div class="vbank" id="vqb"><small class="sub2">Mavzu bankidan tanlang yoki o‘zingiz yozing</small></div>'
           : '') +
         [0, 1, 2, 3]
-          .map(function (j) {
-            return (
+          .map(
+            j =>
               '<div class="wop"><span class="n4">' +
               String.fromCharCode(65 + j) +
               '</span><input id="vqo' +
               j +
               '" placeholder="' +
               (j == 0 ? 'To‘g‘ri javob' : 'Noto‘g‘ri javob') +
-              '"></div>'
-            );
-          })
+              '"></div>',
+          )
           .join('') +
         '<input id="vqe2" placeholder="Izoh (ixtiyoriy)"><button class="pill" data-vqadd="' +
         at +
@@ -2735,20 +2560,14 @@ document.addEventListener(
       return;
     }
     if (d.vqadd) {
-      var o = [0, 1, 2, 3]
-          .map(function (j) {
-            return $('vqo' + j).value.trim();
-          })
-          .filter(Boolean),
+      var o = [0, 1, 2, 3].map(j => $('vqo' + j).value.trim()).filter(Boolean),
         qq = $('vqq').value.trim();
       if (!qq || o.length < 2) {
         $('verr').textContent = 'Savol va kamida 2 javob kerak.';
         return;
       }
       VREC.qs.push({ at: +d.vqadd, q: qq, o: o, c: 0, e: $('vqe2').value.trim() });
-      VREC.qs.sort(function (x, y) {
-        return x.at - y.at;
-      });
+      VREC.qs.sort((x, y) => x.at - y.at);
       $('vform').innerHTML = '';
       $('vlist').innerHTML = vlistHtml();
       YTR && YTR.playVideo && YTR.playVideo();
@@ -2779,7 +2598,7 @@ document.addEventListener(
         title: VREC.title,
         qs: VREC.qs,
         pub: document.querySelector('[data-vpub]').getAttribute('aria-pressed') == 'true' ? 1 : 0,
-      }).then(function (r) {
+      }).then(r => {
         t.disabled = false;
         if (!r.ok) {
           $('verr').textContent =
@@ -2879,9 +2698,7 @@ document.addEventListener(
         $('imperr').textContent = 'Hech narsa topilmadi — namunadagi formatni tekshiring.';
         return;
       }
-      var keep = LST.filter(function (x) {
-        return k == 'pair' ? x[0] : x.q || x.t || x.w;
-      });
+      var keep = LST.filter(x => (k == 'pair' ? x[0] : x.q || x.t || x.w));
       if (k == 'pair') w.pairs = keep.concat(got);
       else w.items = keep.concat(got);
       closeAll();
@@ -2893,16 +2710,15 @@ document.addEventListener(
       mdl(
         '<h3>Bankdan to‘ldirish</h3><p class="sub2">Mavzuni tanlang — tayyor material qo‘shiladi, keyin tahrirlaysiz.</p><div class="mdt" style="max-height:340px;overflow:auto;margin-top:10px">' +
           TP.slice(0, 120)
-            .map(function (t) {
-              return (
+            .map(
+              t =>
                 '<button data-wbank="' +
                 esc(t.k) +
                 '">' +
                 esc(FANS[t.fan] ? FANS[t.fan][0] + ' · ' : '') +
                 esc(t.title) +
-                '</button>'
-              );
-            })
+                '</button>',
+            )
             .join('') +
           '</div>',
       );
@@ -2911,24 +2727,18 @@ document.addEventListener(
     if (d.wbank) {
       var tp = TPK[d.wbank];
       if (!tp) return;
-      var pick = function (ty) {
-          return tp.games.filter(function (x) {
-            return x.type == ty;
-          })[0];
-        },
+      var pick = ty => tp.games.filter(x => x.type == ty)[0],
         src = k == 'cat' ? pick('tasnif') : k == 'pair' || k == 'word' ? pick('xotira') : pick('quiz');
       src = src || tp.games[0];
       closeAll();
       fetch('/api?action=oyin&id=' + src.id)
-        .then(function (r) {
-          return r.json();
-        })
-        .then(function (x) {
+        .then(r => r.json())
+        .then(x => {
           if (!x.ok) return;
           if (!w.title) w.title = x.title;
           var add = [];
           if (x.items && x.type == 'quiz')
-            x.items.forEach(function (y) {
+            x.items.forEach(y => {
               var o = y.o.slice(0, 4);
               if (k == 'q') {
                 if (w.type == 'bosh') return;
@@ -2946,12 +2756,12 @@ document.addEventListener(
             });
           if (x.items && x.type == 'tasnif' && k == 'cat') {
             w.cats = x.cats.slice(0, 4);
-            x.items.forEach(function (y) {
+            x.items.forEach(y => {
               add.push({ t: y.t, c: y.c });
             });
           }
           if (x.pairs)
-            x.pairs.forEach(function (p) {
+            x.pairs.forEach(p => {
               if (k == 'pair') add.push([p[0], p[1]]);
               else if (k == 'word') {
                 var wd = p[0].split(/\s+/)[0].replace(/[^A-Za-zʻʼ‘’'-]/g, '');
@@ -2962,9 +2772,7 @@ document.addEventListener(
             toast('Bu mavzuda shu tur uchun tayyor material yo‘q — matndan import qiling');
             return;
           }
-          var keep = LST.filter(function (y) {
-            return k == 'pair' ? y[0] : y.q || y.t || y.w;
-          });
+          var keep = LST.filter(y => (k == 'pair' ? y[0] : y.q || y.t || y.w));
           if (k == 'pair') w.pairs = keep.concat(add);
           else w.items = keep.concat(add);
           route();
@@ -2979,7 +2787,7 @@ document.addEventListener(
     if (d.wsave != null) {
       var gm = wzGame();
       t.disabled = true;
-      api({ a: 'web.ug.save', token: SES, g: gm }).then(function (r) {
+      api({ a: 'web.ug.save', token: SES, g: gm }).then(r => {
         t.disabled = false;
         if (!r.ok) {
           $('werr').textContent =
@@ -3035,7 +2843,7 @@ document.addEventListener(
 );
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     if (e.target.closest('[data-logout]')) {
       TK = null;
       TKL = false;
@@ -3066,7 +2874,7 @@ function gmLoad(g, force) {
     tapi('sub.list', { gr: g }),
     tapi('act.inactive', { gr: g }),
     tapi('mem.orph', { gr: g }),
-  ]).then(function (r) {
+  ]).then(r => {
     GM[g] = { m: r[0], p: r[1], ia: r[2], or: r[3], ok: 1 };
     if (onR(/#\/sinf/)) route();
   });
@@ -3092,26 +2900,15 @@ function gmGuruh(g) {
   var m = d.m || {},
     teams = m.teams || [],
     none = m.none || [],
-    Q = (m.jreq || [])
-      .map(function (x) {
-        return Object.assign({ j: 1 }, x);
-      })
-      .concat(
-        (m.req || []).filter(function (x) {
-          return x.from === g;
-        }),
-      ),
-    n =
-      teams.reduce(function (a, t) {
-        return a + t.n;
-      }, 0) + none.length,
+    Q = (m.jreq || []).map(x => Object.assign({ j: 1 }, x)).concat((m.req || []).filter(x => x.from === g)),
+    n = teams.reduce((a, t) => a + t.n, 0) + none.length,
     h = '';
   if (Q.length)
     h +=
       '<div class="cd gl tsk gmq"><div class="tskh"><div><b>📨 So‘rovlar (' +
       Q.length +
       ')</b><small>Havola orqali kirmoqchi yoki guruh almashtirmoqchi</small></div></div><div class="tl">' +
-      Q.map(function (x) {
+      Q.map(x => {
         var i = gmRI(x);
         return gmRow(
           { name: x.name, sub: x.j ? 'havola orqali · jurnalda yo‘q' : esc(x.to) + ' guruhiga o‘tmoqchi' },
@@ -3135,8 +2932,8 @@ function gmGuruh(g) {
     teams.length || none.length
       ? '<div class="gmteams">' +
         teams
-          .map(function (t) {
-            return (
+          .map(
+            t =>
               '<div class="cd gl"><b>' +
               esc(t.t) +
               '</b><small class="sub2"> · ' +
@@ -3146,38 +2943,35 @@ function gmGuruh(g) {
               (t.full ? ' · to‘ldi' : '') +
               '</small><div class="tl" style="margin-top:6px">' +
               t.list
-                .map(function (x) {
-                  return (
+                .map(
+                  x =>
                     '<button class="tr trb" data-gmmem="' +
                     gmRI(Object.assign({ team: t.t }, x)) +
                     '"><span class="n">' +
                     av(x.name) +
                     '</span><div><b>' +
                     esc(x.name) +
-                    '</b></div><span class="sub2">›</span></button>'
-                  );
-                })
+                    '</b></div><span class="sub2">›</span></button>',
+                )
                 .join('') +
-              '</div></div>'
-            );
-          })
+              '</div></div>',
+          )
           .join('') +
         (none.length
           ? '<div class="cd gl"><b>Jamoa tanlamagan</b><small class="sub2"> · ' +
             none.length +
             '</small><div class="tl" style="margin-top:6px">' +
             none
-              .map(function (x) {
-                return (
+              .map(
+                x =>
                   '<button class="tr trb" data-gmmem="' +
                   gmRI(Object.assign({ team: '' }, x)) +
                   '"><span class="n">' +
                   av(x.name) +
                   '</span><div><b>' +
                   esc(x.name) +
-                  '</b></div><span class="sub2">›</span></button>'
-                );
-              })
+                  '</b></div><span class="sub2">›</span></button>',
+              )
               .join('') +
             '</div></div>'
           : '') +
@@ -3190,7 +2984,7 @@ function gmGuruh(g) {
       or.length +
       ' kishi</span></div><div class="cd gl"><div class="tl">' +
       or
-        .map(function (x) {
+        .map(x => {
           var i = gmRI(x);
           return gmRow(
             {
@@ -3215,7 +3009,7 @@ function gmGuruh(g) {
       ia.length +
       ' kishi</span></div><div class="cd gl"><div class="tl">' +
       ia
-        .map(function (x) {
+        .map(x => {
           var i = gmRI({ gr: g, name: x.name, k: 'r' });
           return gmRow(
             {
@@ -3230,16 +3024,14 @@ function gmGuruh(g) {
         .join('') +
       '</div></div>';
   var now = Date.now(),
-    PL = ((d.p && d.p.list) || []).filter(function (x) {
-      return x.until > now - 3 * 864e5;
-    });
+    PL = ((d.p && d.p.list) || []).filter(x => x.until > now - 3 * 864e5);
   if (PL.length)
     h +=
       '<div class="hd"><h2 style="font-size:20px">⭐ Premium</h2><span class="sub2">' +
       PL.length +
       '</span></div><div class="cd gl"><div class="tl">' +
       PL.slice(0, 40)
-        .map(function (x) {
+        .map(x => {
           var dl = Math.ceil((x.until - now) / 864e5);
           return gmRow(
             { name: x.name, sub: (x.src === 'trial' ? 'sinov · ' : '') + dd(x.until) + ' gacha' },
@@ -3254,24 +3046,24 @@ function gmGuruh(g) {
       '</div></div>';
   h +=
     '<div class="hd"><h2 style="font-size:20px">Talabani qidirish</h2></div><div class="cd gl"><input id="gmq" placeholder="Ism yoki familiya (kamida 2 harf)" style="width:100%"><div class="tl" id="gmqr" style="margin-top:8px"></div></div>';
-  setTimeout(function () {
+  setTimeout(() => {
     var q = $('gmq');
     if (q)
-      q.oninput = function () {
+      q.oninput = () => {
         clearTimeout(q.t);
-        q.t = setTimeout(function () {
+        q.t = setTimeout(() => {
           var v = q.value.trim(),
             o = $('gmqr');
           if (v.length < 2) {
             o.innerHTML = '';
             return;
           }
-          tapi('stud.find', { gr: g, q: v }).then(function (r) {
+          tapi('stud.find', { gr: g, q: v }).then(r => {
             o.innerHTML =
               ((r && r.list) || [])
                 .slice(0, 12)
-                .map(function (x) {
-                  return (
+                .map(
+                  x =>
                     '<button class="tr trb" data-scard="' +
                     esc(x.name) +
                     '"><span class="n">' +
@@ -3280,9 +3072,8 @@ function gmGuruh(g) {
                     esc(x.name) +
                     '</b><small>' +
                     esc(x.gr || '') +
-                    '</small></div><span class="sub2">›</span></button>'
-                  );
-                })
+                    '</small></div><span class="sub2">›</span></button>',
+                )
                 .join('') || '<p class="sub2">Topilmadi</p>';
           });
         }, 400);
@@ -3302,8 +3093,8 @@ function gmMemModal(i) {
       (x.team ? ' · ' + esc(x.team) : ' · jamoasiz') +
       '</p><b style="display:block;margin:12px 0 6px">Jamoaga o‘tkazish</b><div class="mdt">' +
       (m.teams || [])
-        .map(function (t) {
-          return (
+        .map(
+          t =>
             '<button data-gmteam="' +
             i +
             '" data-t="' +
@@ -3314,9 +3105,8 @@ function gmMemModal(i) {
             esc(t.t) +
             ' · ' +
             t.n +
-            '</button>'
-          );
-        })
+            '</button>',
+        )
         .join('') +
       '</div>' +
       '<div class="acts2" style="margin-top:14px"><button class="ghost" data-scard="' +
@@ -3345,7 +3135,7 @@ function gmNudge(i) {
       i +
       '">Yuborish</button><button class="ghost" data-x>Bekor</button></div><p class="sub2" id="ndE"></p>',
   );
-  tapi('stud.nudge', { gr: x.gr, name: x.name, k: x.k, dry: 1, topic: x.topic }).then(function (r) {
+  tapi('stud.nudge', { gr: x.gr, name: x.name, k: x.k, dry: 1, topic: x.topic }).then(r => {
     var t = $('ndT');
     if (!t) return;
     if (r && r.ok) t.value = r.text;
@@ -3361,7 +3151,7 @@ var VZ = {},
 function vzLoad(g, force) {
   if (VZ[g] && !force) return;
   VZ[g] = {};
-  Promise.all([tapi('hw.list', { gr: g, limit: 8 }), tapi('arch.list', { slim: 1 })]).then(function (r) {
+  Promise.all([tapi('hw.list', { gr: g, limit: 8 }), tapi('arch.list', { slim: 1 })]).then(r => {
     VZ[g] = { hw: r[0], ar: r[1], ok: 1 };
     if (onR(/#\/sinf/)) route();
   });
@@ -3370,19 +3160,15 @@ function gmVazifa(g) {
   vzLoad(g);
   var d = VZ[g] || {};
   if (!d.ok) return '<div class="cd gl"><p class="sub2">Yuklanmoqda…</p></div>';
-  var ar = ((d.ar && d.ar.list) || [])
-      .filter(function (x) {
-        return x.gr === g && (x.mid || x.m);
-      })
-      .slice(0, 6),
+  var ar = ((d.ar && d.ar.list) || []).filter(x => x.gr === g && (x.mid || x.m)).slice(0, 6),
     L = (d.hw && d.hw.list) || [];
   var h =
     '<div class="cd gl"><h2 style="font-size:20px;margin-bottom:6px">Yangi seminar vazifasi</h2><p class="sub2" style="margin-bottom:8px">Yakunlangan seminar mavzusi bo‘yicha: talabaning xatolari + 10 ta savol, muddat 3 kun. Talabalar Telegram ilovasida bajaradi.</p>' +
     (ar.length
       ? '<div class="mdt" id="vzS">' +
         ar
-          .map(function (x, i) {
-            return (
+          .map(
+            (x, i) =>
               '<button data-vzpick="' +
               esc(x.id) +
               '" aria-pressed="' +
@@ -3391,9 +3177,8 @@ function gmVazifa(g) {
               dd(x.ts) +
               ' · ' +
               esc(String(x.mnom || x.mid || x.m).slice(0, 40)) +
-              '</button>'
-            );
-          })
+              '</button>',
+          )
           .join('') +
         '</div><button class="pill" style="margin-top:10px" data-vzmake>Vazifa berish</button>'
       : '<p class="sub2">Bu guruhda yakunlangan seminar hali yo‘q.</p>') +
@@ -3401,7 +3186,7 @@ function gmVazifa(g) {
   h +=
     '<div class="hd"><h2 style="font-size:20px">Joriy vazifalar</h2></div>' +
     (L.length
-      ? L.map(function (x, i) {
+      ? L.map((x, i) => {
           var p = x.n ? Math.round((x.nd * 100) / x.n) : 0,
             op = VZO[x.id];
           return (
@@ -3423,8 +3208,8 @@ function gmVazifa(g) {
             (op
               ? '<div class="tl">' +
                 x.rows
-                  .map(function (s) {
-                    return gmRow(
+                  .map(s =>
+                    gmRow(
                       {
                         name: s.name,
                         sub: s.done
@@ -3438,8 +3223,8 @@ function gmVazifa(g) {
                             gmRI({ gr: g, name: s.name, k: 'r', topic: x.mnom }) +
                             '">🔔</button>'
                         : '',
-                    );
-                  })
+                    ),
+                  )
                   .join('') +
                 '</div>'
               : '') +
@@ -3450,7 +3235,7 @@ function gmVazifa(g) {
   return h;
 }
 var _vsG = V.sinf;
-V.sinf = function (a) {
+V.sinf = a => {
   var h = _vsG(a);
   if (!TK || TK.err || (STAB != 'guruh' && STAB != 'vazifa')) return h;
   var g = SGR || TK.groups[0],
@@ -3460,7 +3245,7 @@ V.sinf = function (a) {
 };
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     var t = e.target.closest(
       '[data-gmreq],[data-gmmem],[data-gmteam],[data-gmkick],[data-gmorph],[data-gmnudge],[data-gmnsend],[data-vzpick],[data-vzmake],[data-vzopen]',
     );
@@ -3472,12 +3257,10 @@ document.addEventListener(
       var x = GMR[+d.gmreq],
         ok = +d.ok;
       t.disabled = true;
-      (x.j ? tapi('mem.jreq', { gr: g, id: x.id, ok: ok }) : tapi('mem.move', { gr: g, pk: x.pk, ok: ok })).then(
-        function (r) {
-          toast(r && r.ok ? (ok ? 'Qabul qilindi ✓' : 'Rad etildi') : uiErr(r && r.err));
-          gmLoad(g, 1);
-        },
-      );
+      (x.j ? tapi('mem.jreq', { gr: g, id: x.id, ok: ok }) : tapi('mem.move', { gr: g, pk: x.pk, ok: ok })).then(r => {
+        toast(r && r.ok ? (ok ? 'Qabul qilindi ✓' : 'Rad etildi') : uiErr(r && r.err));
+        gmLoad(g, 1);
+      });
       return;
     }
     if (d.gmmem != null) {
@@ -3486,7 +3269,7 @@ document.addEventListener(
     }
     if (d.gmteam != null) {
       var m = GMR[+d.gmteam];
-      tapi('mem.team', { gr: g, pk: m.pk, team: d.t }).then(function (r) {
+      tapi('mem.team', { gr: g, pk: m.pk, team: d.t }).then(r => {
         closeAll();
         toast(r && r.ok ? d.t + ' jamoasiga o‘tkazildi ✓' : uiErr(r && r.err));
         gmLoad(g, 1);
@@ -3495,22 +3278,20 @@ document.addEventListener(
     }
     if (d.gmkick != null) {
       var k = GMR[+d.gmkick];
-      uiAsk(k.name + ' guruhdan chiqarilsinmi? Mashq natijalari saqlanadi.', { ok: 'Chiqarish', danger: 1 }).then(
-        function (y) {
-          if (y)
-            tapi('mem.kick', { gr: g, pk: k.pk }).then(function (r) {
-              closeAll();
-              toast(r && r.ok ? 'Chiqarildi' : uiErr(r && r.err));
-              gmLoad(g, 1);
-            });
-        },
-      );
+      uiAsk(k.name + ' guruhdan chiqarilsinmi? Mashq natijalari saqlanadi.', { ok: 'Chiqarish', danger: 1 }).then(y => {
+        if (y)
+          tapi('mem.kick', { gr: g, pk: k.pk }).then(r => {
+            closeAll();
+            toast(r && r.ok ? 'Chiqarildi' : uiErr(r && r.err));
+            gmLoad(g, 1);
+          });
+      });
       return;
     }
     if (d.gmorph != null) {
       var o = GMR[+d.gmorph];
       t.disabled = true;
-      tapi('mem.add', { gr: g, tg: o.tg }).then(function (r) {
+      tapi('mem.add', { gr: g, tg: o.tg }).then(r => {
         toast(r && r.ok ? o.name + ' qo‘shildi ✓' : uiErr(r && r.err));
         gmLoad(g, 1);
       });
@@ -3528,7 +3309,7 @@ document.addEventListener(
         return;
       }
       t.disabled = true;
-      tapi('stud.nudge', { gr: nx.gr, name: nx.name, k: nx.k, text: tx }).then(function (r) {
+      tapi('stud.nudge', { gr: nx.gr, name: nx.name, k: nx.k, text: tx }).then(r => {
         t.disabled = false;
         if (r && r.ok) {
           closeAll();
@@ -3538,7 +3319,7 @@ document.addEventListener(
       return;
     }
     if (d.vzpick != null) {
-      [].forEach.call(t.parentNode.children, function (b) {
+      [].forEach.call(t.parentNode.children, b => {
         b.setAttribute('aria-pressed', 'false');
       });
       t.setAttribute('aria-pressed', 'true');
@@ -3548,21 +3329,17 @@ document.addEventListener(
       var s = document.querySelector('#vzS [aria-pressed=true]');
       if (!s) return;
       t.disabled = true;
-      var go = function (force) {
-        return tapi('hw.make', { id: s.dataset.vzpick, force: force ? 1 : 0 });
-      };
+      var go = force => tapi('hw.make', { id: s.dataset.vzpick, force: force ? 1 : 0 });
       go(0)
-        .then(function (r) {
+        .then(r => {
           if (r && r.dup)
             return uiAsk(
               'Bu seminar uchun vazifa allaqachon berilgan. Qayta berilsinmi? (eskisi yangisi bilan almashadi)',
               { ok: 'Qayta berish' },
-            ).then(function (y) {
-              return y ? go(1) : r;
-            });
+            ).then(y => (y ? go(1) : r));
           return r;
         })
-        .then(function (r) {
+        .then(r => {
           t.disabled = false;
           if (!r || r.dup) return;
           toast(
@@ -3588,73 +3365,59 @@ document.addEventListener(
 var VBANK = null;
 function vBank() {
   var box = $('vqb'),
-    g = ((TPK[VREC.key] || {}).games || []).filter(function (x) {
-      return x.type == 'quiz';
-    })[0];
+    g = ((TPK[VREC.key] || {}).games || []).filter(x => x.type == 'quiz')[0];
   if (!box || !g) return;
   (VBANK && VBANK.id == g.id
     ? Promise.resolve(VBANK)
     : fetch('/api?action=oyin&id=' + g.id)
-        .then(function (r) {
-          return r.json();
-        })
-        .then(function (r) {
+        .then(r => r.json())
+        .then(r => {
           VBANK = {
             id: g.id,
-            it: ((r && r.items) || []).filter(function (x) {
-              return x && x.q && x.o;
-            }),
+            it: ((r && r.items) || []).filter(x => x && x.q && x.o),
           };
           return VBANK;
         })
   )
-    .then(function (B) {
+    .then(B => {
       if (!$('vqb')) return;
       $('vqb').insertAdjacentHTML(
         'beforeend',
         '<div class="vbl">' +
           B.it
             .slice(0, 60)
-            .map(function (x, i) {
-              return '<button type="button" data-vqb="' + i + '">' + esc(x.q) + '</button>';
-            })
+            .map((x, i) => '<button type="button" data-vqb="' + i + '">' + esc(x.q) + '</button>')
             .join('') +
           '</div>',
       );
     })
-    .catch(function () {});
+    .catch(() => {});
 }
-document.addEventListener('click', function (e) {
+document.addEventListener('click', e => {
   var t = e.target.closest('[data-vqb],[data-vstat]');
   if (!t) return;
   e.stopPropagation();
   var d = t.dataset;
   if (d.vqb != null) {
     var x = VBANK.it[+d.vqb],
-      o = [x.o[x.c]].concat(
-        x.o.filter(function (_, j) {
-          return j != x.c;
-        }),
-      );
+      o = [x.o[x.c]].concat(x.o.filter((_, j) => j != x.c));
     $('vqq').value = x.q;
-    [0, 1, 2, 3].forEach(function (j) {
+    [0, 1, 2, 3].forEach(j => {
       $('vqo' + j).value = o[j] || '';
     });
     $('vqe2').value = x.e || '';
-    [].forEach.call(t.parentNode.children, function (b) {
+    [].forEach.call(t.parentNode.children, b => {
       b.setAttribute('aria-pressed', String(b === t));
     });
     return;
   }
-  api({ a: 'web.vid.stats', token: SES, id: d.vstat }).then(function (r) {
+  api({ a: 'web.vid.stats', token: SES, id: d.vstat }).then(r => {
     if (!r.ok) {
       toast(r.err == 'own' ? 'Natijalar faqat video egasiga ko‘rinadi.' : 'Yuklanmadi.');
       return;
     }
     var Q = r.qs,
-      cell = function (v) {
-        return v == null ? '<td class="vs-n">—</td>' : v ? '<td class="vs-ok">✓</td>' : '<td class="vs-no">✗</td>';
-      };
+      cell = v => (v == null ? '<td class="vs-n">—</td>' : v ? '<td class="vs-ok">✓</td>' : '<td class="vs-no">✗</td>');
     mdl(
       '<h3>Video natijalari</h3><p class="sub2">' +
         r.rows.length +
@@ -3663,24 +3426,18 @@ document.addEventListener('click', function (e) {
         ' ta savol</p>' +
         (r.rows.length
           ? '<div class="vstat"><table><tr><th>Talaba</th><th>Ko‘rgan</th>' +
-            Q.map(function (q) {
-              return '<th title="' + esc(q.q) + '">' + vMs(q.at) + '</th>';
-            }).join('') +
+            Q.map(q => '<th title="' + esc(q.q) + '">' + vMs(q.at) + '</th>').join('') +
             '<th>Ball</th></tr>' +
             r.rows
-              .map(function (x) {
-                var ok = Q.filter(function (_, i) {
-                  return x.a[i] == 1;
-                }).length;
+              .map(x => {
+                var ok = Q.filter((_, i) => x.a[i] == 1).length;
                 return (
                   '<tr><td>' +
                   esc(x.n) +
                   '</td><td>' +
                   vMs(x.t) +
                   '</td>' +
-                  Q.map(function (_, i) {
-                    return cell(x.a[i]);
-                  }).join('') +
+                  Q.map((_, i) => cell(x.a[i])).join('') +
                   '<td><b>' +
                   ok +
                   ' / ' +

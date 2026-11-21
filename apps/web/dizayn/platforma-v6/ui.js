@@ -22,7 +22,7 @@ function uiClose() {
 // tasdiq: Promise<boolean>
 function uiAsk(text, opt) {
   opt = opt || {};
-  return new Promise(function (res) {
+  return new Promise(res => {
     var o = uiBox(
       '<p class="uiq">' +
         esc(text) +
@@ -34,7 +34,7 @@ function uiAsk(text, opt) {
         esc(opt.no || 'Bekor') +
         '</button></div>',
     );
-    o.onclick = function (e) {
+    o.onclick = e => {
       var y = e.target.closest('[data-uiok]'),
         n = e.target.closest('[data-uino]') || e.target === o;
       if (!y && !n) return;
@@ -42,7 +42,7 @@ function uiAsk(text, opt) {
       uiClose();
       res(!!y);
     };
-    setTimeout(function () {
+    setTimeout(() => {
       var b = o.querySelector('[data-uiok]');
       b && b.focus();
     }, 30);
@@ -51,7 +51,7 @@ function uiAsk(text, opt) {
 // matn: Promise<string|null>
 function uiText(title, ph, opt) {
   opt = opt || {};
-  return new Promise(function (res) {
+  return new Promise(res => {
     var o = uiBox(
       '<h3 style="margin-bottom:8px">' +
         esc(title) +
@@ -61,7 +61,7 @@ function uiText(title, ph, opt) {
         esc(opt.ok || 'Yuborish') +
         '</button><button class="ghost" data-uino>Bekor</button></div>',
     );
-    o.onclick = function (e) {
+    o.onclick = e => {
       var y = e.target.closest('[data-uiok]'),
         n = e.target.closest('[data-uino]') || e.target === o;
       if (!y && !n) return;
@@ -74,12 +74,12 @@ function uiText(title, ph, opt) {
       uiClose();
       res(y ? v : null);
     };
-    setTimeout(function () {
+    setTimeout(() => {
       $('uitx').focus();
     }, 30);
   });
 }
-document.addEventListener('keydown', function (e) {
+document.addEventListener('keydown', e => {
   if (e.key == 'Escape' && $('uiask') && $('uiask').classList.contains('on')) {
     var n = $('uiask').querySelector('[data-uino]');
     n && n.click();
@@ -88,7 +88,7 @@ document.addEventListener('keydown', function (e) {
 /* tashqi havolalar (159): yangi oyna; brauzer to'ssa — nusxa + QR */
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     var a = e.target.closest('a[href]');
     if (!a) return;
     var h = a.getAttribute('href') || '';
@@ -108,7 +108,7 @@ function tgOpen(h) {
   if (mob) {
     location.href = tg;
     if (m)
-      setTimeout(function () {
+      setTimeout(() => {
         if (!document.hidden) location.href = h;
       }, 1600);
     return;
@@ -120,13 +120,13 @@ function tgOpen(h) {
   if (w) return;
   if (m) {
     var op = 0,
-      mk = function () {
+      mk = () => {
         op = 1;
       };
     addEventListener('blur', mk, { once: true });
     document.addEventListener('visibilitychange', mk, { once: true });
     location.href = tg;
-    setTimeout(function () {
+    setTimeout(() => {
       removeEventListener('blur', mk);
       document.removeEventListener('visibilitychange', mk);
       if (!op) uiTg(h);
@@ -142,16 +142,16 @@ function uiTg(h) {
       '">Havolani nusxalash</button><button class="ghost" data-uino>Yopish</button></div><input readonly value="' +
       esc(h) +
       '" aria-label="Havola" style="position:absolute;left:-9999px">',
-  ).onclick = function (ev) {
+  ).onclick = ev => {
     if (ev.target.closest('[data-uino]') || ev.target === $('uiask')) uiClose();
     var c = ev.target.closest('[data-uicopy]');
     if (c) {
       try {
         navigator.clipboard.writeText(c.dataset.uicopy).then(
-          function () {
+          () => {
             toast('Nusxa olindi ✓');
           },
-          function () {
+          () => {
             $('uiask').querySelector('input').select();
           },
         );
@@ -164,12 +164,12 @@ function uiTg(h) {
 }
 /* bosilganda darhol belgi + so'rov davomida yuklanish (157) */
 var UIN = 0;
-(function () {
+(() => {
   var of = window.fetch;
   window.fetch = function () {
     UIN++;
     document.documentElement.classList.add('uibusy');
-    return of.apply(this, arguments).finally(function () {
+    return of.apply(this, arguments).finally(() => {
       if (--UIN <= 0) {
         UIN = 0;
         document.documentElement.classList.remove('uibusy');
@@ -179,11 +179,11 @@ var UIN = 0;
 })();
 document.addEventListener(
   'pointerdown',
-  function (e) {
+  e => {
     var b = e.target.closest('button,.pill,.ghost,[data-go]');
     if (!b) return;
     b.classList.add('uitap');
-    setTimeout(function () {
+    setTimeout(() => {
       b.classList.remove('uitap');
     }, 350);
   },
@@ -232,22 +232,18 @@ function uiErr(code) {
   return UIERR[code] || 'Bajarilmadi. Sahifani yangilab, qayta urinib ko‘ring.';
 }
 var _uiToast = toast;
-toast = function (m) {
+toast = m => {
   m = String(m == null ? '' : m).replace(
     /^(?:Xato|Saqlanmadi|Yuborilmadi)[:\s(]+([a-z_.0-9]+|undefined)\)?\.?$/,
-    function (_, c) {
-      return uiErr(c);
-    },
+    (_, c) => uiErr(c),
   );
   return _uiToast(m);
 };
 /* «tez kunda» o'yin turi chiplari (161): Hamjamiyat o'yinlari sahifasiga yoki yaratishga; mos turi yo'q chip olib tashlanadi */
 
-V.hj = function (a) {
+V.hj = a => {
   var t = a[1] || '',
-    L = ((HAM && HAM.list) || []).filter(function (x) {
-      return x.type == t;
-    });
+    L = ((HAM && HAM.list) || []).filter(x => x.type == t);
   hamLoad();
   return (
     '<div class="hd"><div><h2>' +
@@ -264,13 +260,13 @@ V.hj = function (a) {
 };
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     var t = e.target.closest('[data-hjnew]');
     if (!t) return;
     e.stopPropagation();
     var ty = t.dataset.hjnew;
     location.hash = '#/yarat';
-    setTimeout(function () {
+    setTimeout(() => {
       var b = document.querySelector('[data-wnew="' + ty + '"]');
       if (b) b.click();
     }, 400);
@@ -279,26 +275,25 @@ document.addEventListener(
 );
 /* lokal sinov: rol almashtirgich (160) — faqat localhost, prodda yo'q */
 if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
-  api({ a: 'dev.roles' }).then(function (x) {
+  api({ a: 'dev.roles' }).then(x => {
     if (!x || !x.roles) return;
     var rb = el('div', 'uirole');
     rb.innerHTML =
       '<b data-uitog>Rol ▾</b>' +
       x.roles
-        .map(function (r) {
-          return (
+        .map(
+          r =>
             '<button data-uirole="' +
             esc(r[1]) +
             '" aria-pressed="' +
             ((sget('dy_web') || '') == r[1]) +
             '">' +
             esc(r[0]) +
-            '</button>'
-          );
-        })
+            '</button>',
+        )
         .join('');
     document.body.appendChild(rb);
-    rb.onclick = function (e) {
+    rb.onclick = e => {
       if (e.target.closest('[data-uitog]')) {
         rb.classList.toggle('open');
         return;
@@ -314,7 +309,7 @@ if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
   });
   /* lokal tugmalar audit (162): ?audit=1 — har ko'rinadigan tugmani bosib, hech narsa o'zgartirmaganlarini ro'yxatlaydi */
   if (/[?&]audit=1/.test(location.search))
-    setTimeout(function () {
+    setTimeout(() => {
       uiAudit();
     }, 3500);
 }
@@ -332,13 +327,12 @@ function uiAudit() {
       '#/sinf',
       '#/admin',
     ],
-    w = function (ms) {
-      return new Promise(function (r) {
+    w = ms =>
+      new Promise(r => {
         setTimeout(r, ms);
-      });
-    },
+      }),
     sel = '#vw button:not([disabled]):not([data-logout]), #vw [data-go], #vw [role=tab], #vw a[href^="#"]';
-  var ss = function (k, v) {
+  var ss = (k, v) => {
     try {
       if (v === undefined) return JSON.parse(sessionStorage.getItem(k));
       sessionStorage.setItem(k, JSON.stringify(v));
@@ -358,7 +352,7 @@ function uiAudit() {
     cnt++;
     return of.apply(this, arguments);
   };
-  (async function () {
+  (async () => {
     for (; st.ri < R.length; st.ri++, st.i = 0) {
       var r = R[st.ri];
       location.hash = r;
@@ -369,27 +363,22 @@ function uiAudit() {
         await w(80);
         location.hash = r;
         await w(900);
-        var e = [].filter.call(document.querySelectorAll(sel), function (x) {
-          return x.offsetParent !== null;
-        })[st.i];
+        var e = [].filter.call(document.querySelectorAll(sel), x => x.offsetParent !== null)[st.i];
         if (!e) continue;
         var lab =
           r + ' · ' + (e.textContent || e.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ').slice(0, 30);
         st.pend = lab;
         ss('aud', st);
-        var snap = function () {
-          return (
-            location.hash +
-            $('vw').innerHTML +
-            cnt +
-            ($('mdl') && $('mdl').className) +
-            ($('uiask') && $('uiask').className) +
-            ($('pl') && $('pl').className) +
-            ($('toast') && $('toast').textContent) +
-            e.className +
-            e.getAttribute('aria-pressed')
-          );
-        };
+        var snap = () =>
+          location.hash +
+          $('vw').innerHTML +
+          cnt +
+          ($('mdl') && $('mdl').className) +
+          ($('uiask') && $('uiask').className) +
+          ($('pl') && $('pl').className) +
+          ($('toast') && $('toast').textContent) +
+          e.className +
+          e.getAttribute('aria-pressed');
         var s0 = snap();
         e.click();
         await w(600);
@@ -409,13 +398,9 @@ function uiAudit() {
       '<h3>Tugmalar audit</h3><p class="sub2">' +
         (st.out.length ? st.out.length + ' ta ta’sirsiz tugma:' : 'Hamma tugma ishlaydi ✓') +
         '</p><ol style="font-size:13px;max-height:50vh;overflow:auto">' +
-        st.out
-          .map(function (x) {
-            return '<li>' + esc(x) + '</li>';
-          })
-          .join('') +
+        st.out.map(x => '<li>' + esc(x) + '</li>').join('') +
         '</ol><button class="ghost" data-uino>Yopish</button>',
-    ).onclick = function (e) {
+    ).onclick = e => {
       if (e.target.closest('[data-uino]')) uiClose();
     };
   })();

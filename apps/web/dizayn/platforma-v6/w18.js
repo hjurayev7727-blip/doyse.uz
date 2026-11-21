@@ -24,7 +24,7 @@ const w18hd = (h, img) =>
 // 18.11 (10-poll, 2): kirgan foydalanuvchining alohida Boshi olib tashlandi — Bosh hamma uchun bitta (wow17.js)
 
 /* boshqa sahifalar: sarlavha + tartib (sahifalar ma'lumot kelgach #vw ni qayta chizadi — MutationObserver) */
-(function () {
+(() => {
   let pend = 0;
   function put() {
     pend = 0;
@@ -35,7 +35,10 @@ const w18hd = (h, img) =>
       r = k[0];
     H.classList.toggle('w18on', !guest);
     H.dataset.w18 = !guest && W18H[r] && !k[1] ? r : '';
-    if (r !== 'abituriyent') document.querySelectorAll('.ab-ov').forEach(x => x.remove()); // tanishtiruv boshqa sahifaga ergashmasin
+    if (r !== 'abituriyent')
+      document.querySelectorAll('.ab-ov').forEach(x => {
+        x.remove();
+      }); // tanishtiruv boshqa sahifaga ergashmasin
     if (guest || !W18H[r] || k[1]) return;
     const root = vw.firstElementChild;
     if (!root) return;

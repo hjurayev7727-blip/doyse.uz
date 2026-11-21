@@ -1,9 +1,7 @@
 /* DOYSE platforma v4 namunasi (qarorlar 75–86: yagona tizim, A+ bo'lim, Darslar, Seminar, Mini App v33 tili). v3 asosida.
    DOYSE platforma v3 namunasi (08.11.2026, qarorlar 55–74). build.py o'raydi: SNAP, IMG, OPENF + shu fayl + o'yin pleyeri (site/oyin.js dan).
    Raqamlar, ismlar va natijalar — NAMUNA: prodda Worker bazadan beradi (71-qaror). */
-var $ = function (i) {
-    return document.getElementById(i);
-  },
+var $ = i => document.getElementById(i),
   still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 function el(t, c, x) {
   var e = document.createElement(t);
@@ -17,9 +15,10 @@ function svg(s) {
   return d.firstChild;
 }
 function esc(s) {
-  return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
-    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
-  });
+  return String(s == null ? '' : s).replace(
+    /[&<>"]/g,
+    c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c],
+  );
 }
 function fmt(x) {
   return String(Math.round(x)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
@@ -107,11 +106,9 @@ function ic(k) {
 }
 
 /* ---------- ma'lumot (namuna raqamlar: id dan barqaror) ---------- */
-var D = SNAP.list.filter(function (g) {
-    return OPENF.indexOf(g.fan) >= 0;
-  }),
+var D = SNAP.list.filter(g => OPENF.indexOf(g.fan) >= 0),
   BY = {};
-D.forEach(function (g) {
+D.forEach(g => {
   BY[g.id] = g;
 });
 function hs(s) {
@@ -128,7 +125,7 @@ function st(g) {
 }
 var TP = [],
   TPK = {};
-D.forEach(function (g) {
+D.forEach(g => {
   var k = g.fan + '-' + g.t;
   if (!TPK[k]) {
     TPK[k] = { k: k, fan: g.fan, t: g.t, title: g.title, games: [] };
@@ -167,7 +164,7 @@ var RANKS = [
 ];
 function rankOf(xp) {
   var r = RANKS[0];
-  RANKS.forEach(function (x) {
+  RANKS.forEach(x => {
     if (xp >= x[3]) r = x;
   });
   return r;
@@ -180,9 +177,7 @@ function myBest(g) {
 function ini(n) {
   return n
     .split(' ')
-    .map(function (x) {
-      return x[0];
-    })
+    .map(x => x[0])
     .join('')
     .slice(0, 2);
 }
@@ -251,23 +246,14 @@ function gk(g, opt) {
   );
 }
 function pick(n, seed, f) {
-  var L = D.filter(
-    f ||
-      function () {
-        return true;
-      },
-  ).slice();
-  L.sort(function (a, b) {
-    return hs(a.id + seed) - hs(b.id + seed);
-  });
+  var L = D.filter(f || (() => true)).slice();
+  L.sort((a, b) => hs(a.id + seed) - hs(b.id + seed));
   return L.slice(0, n);
 }
 function cl(c, i) {
   var L = D.filter(c[2]),
     im = L.slice(0, 3)
-      .map(function (g) {
-        return '<img src="' + cov(g.fan, g.t, g.type) + '" alt="">';
-      })
+      .map(g => '<img src="' + cov(g.fan, g.t, g.type) + '" alt="">')
       .join('');
   return (
     '<div class="cl" data-go="#/kashf/' +
@@ -291,17 +277,13 @@ var feedT = null;
 function feedOn() {}
 function top(n, seed) {
   return NAMES.slice()
-    .sort(function (a, b) {
-      return hs(a + seed) - hs(b + seed);
-    })
+    .sort((a, b) => hs(a + seed) - hs(b + seed))
     .slice(0, n)
-    .map(function (nm, i) {
-      return {
-        n: nm,
-        xp: Math.round(4200 * Math.pow(0.86, i) + (hs(nm + seed) % 90)),
-        g: ['101', '102', '103', '104', '105'][hs(nm) % 5] + '-guruh',
-      };
-    });
+    .map((nm, i) => ({
+      n: nm,
+      xp: Math.round(4200 * 0.86 ** i + (hs(nm + seed) % 90)),
+      g: ['101', '102', '103', '104', '105'][hs(nm) % 5] + '-guruh',
+    }));
 }
 
 var kf = { fan: 'all', typ: 'all', sort: 'pop', lim: 24, col: -1 };
@@ -320,14 +302,10 @@ function fanTiles() {
   return (
     '<div class="fanrow">' +
     Object.keys(FANS)
-      .map(function (f) {
+      .map(f => {
         var on = OPENF.indexOf(f) >= 0,
-          n = TP.filter(function (t) {
-            return t.fan == f;
-          }).length,
-          t0 = TP.filter(function (t) {
-            return t.fan == f;
-          })[0];
+          n = TP.filter(t => t.fan == f).length,
+          t0 = TP.filter(t => t.fan == f)[0];
         return (
           '<div class="fpx' +
           (on ? '' : ' off') +
@@ -350,7 +328,7 @@ function fanTiles() {
     '</div>'
   );
 }
-V.fanlar = function (a) {
+V.fanlar = a => {
   if (a[1]) return fanPage(a[1]);
   return (
     '<div class="hd"><h2 style="font-size:clamp(28px,3vw,38px)">Fanlar</h2><span class="sub2">Fan → mavzu → dars va o‘yin</span></div>' +
@@ -358,9 +336,7 @@ V.fanlar = function (a) {
   );
 };
 function fanPage(f) {
-  var L = TP.filter(function (t) {
-    return t.fan == f;
-  });
+  var L = TP.filter(t => t.fan == f);
   return (
     '<section class="fh2" style="--c:' +
     FANS[f][1] +
@@ -375,12 +351,10 @@ function fanPage(f) {
     '</h1><p style="color:#B7C9C1">' +
     L.length +
     ' mavzu · ' +
-    D.filter(function (x) {
-      return x.fan == f;
-    }).length +
+    D.filter(x => x.fan == f).length +
     ' o‘yin. Har mavzuda uch tur.</p></section>' +
     '<div class="hd"><h2>Mavzular</h2></div><div class="tps">' +
-    L.map(function (t, i) {
+    L.map((t, i) => {
       var p = guest ? 0 : hs(t.k) % 100;
       return (
         '<div class="tp2" style="grid-template-columns:96px 1fr auto"><img src="' +
@@ -399,8 +373,8 @@ function fanPage(f) {
         t.k +
         '" style="--a:#999389"><i>▶</i>Dars</button>' +
         t.games
-          .map(function (g) {
-            return (
+          .map(
+            g =>
               '<button data-go="#/o/' +
               g.id +
               '" style="--a:' +
@@ -409,9 +383,8 @@ function fanPage(f) {
               I[g.type] +
               '</i>' +
               T[g.type][0] +
-              '</button>'
-            );
-          })
+              '</button>',
+          )
           .join('') +
         '</div></div>'
       );
@@ -450,23 +423,20 @@ var NAV = [
   ];
 var Q = '';
 function shell() {
-  var nv = function (x) {
-      return (
-        '<a class="ni" data-nav="' +
-        x[0] +
-        '" href="' +
-        x[1] +
-        '"><span class="ie" style="--ta:' +
-        x[4] +
-        ';--tb:' +
-        x[5] +
-        '">' +
-        (x[0] == 'aplus' ? '<b style="font:800 10px Bricolage">A+</b>' : ic(x[3])) +
-        '</span>' +
-        x[2] +
-        '</a>'
-      );
-    },
+  var nv = x =>
+      '<a class="ni" data-nav="' +
+      x[0] +
+      '" href="' +
+      x[1] +
+      '"><span class="ie" style="--ta:' +
+      x[4] +
+      ';--tb:' +
+      x[5] +
+      '">' +
+      (x[0] == 'aplus' ? '<b style="font:800 10px Bricolage">A+</b>' : ic(x[3])) +
+      '</span>' +
+      x[2] +
+      '</a>',
     r = rankOf(ME.xp),
     nx = RANKS[RANKS.indexOf(r) + 1];
   $('sb').innerHTML =
@@ -504,10 +474,10 @@ function route() {
     k = h[0] || 'home';
   if (k == 'o' && !h[1]) k = 'kashf';
   if (!V[k]) k = 'home';
-  [].forEach.call(document.querySelectorAll('[data-nav]'), function (a) {
+  [].forEach.call(document.querySelectorAll('[data-nav]'), a => {
     a.classList.toggle('on', a.dataset.nav == k || (k == 'o' && a.dataset.nav == 'kashf') || (k == 'yarat' && false));
   });
-  [].forEach.call(document.querySelectorAll('.bt a'), function (a) {
+  [].forEach.call(document.querySelectorAll('.bt a'), a => {
     a.classList.toggle('on', a.dataset.nav == k);
   });
   $('vw').innerHTML = V[k](h);
@@ -520,7 +490,7 @@ function rerender() {
   top2();
   route();
 }
-addEventListener('hashchange', function () {
+addEventListener('hashchange', () => {
   route();
 });
 $('q').addEventListener('input', function () {
@@ -529,7 +499,7 @@ $('q').addEventListener('input', function () {
   if (!/^#\/kashf/.test(location.hash)) location.hash = '#/kashf';
   else route();
 });
-addEventListener('keydown', function (e) {
+addEventListener('keydown', e => {
   if ((e.metaKey || e.ctrlKey) && e.key == 'k') {
     e.preventDefault();
     $('q').focus();
@@ -541,7 +511,7 @@ function toast(m) {
   t.textContent = m;
   t.classList.add('on');
   clearTimeout(tt);
-  tt = setTimeout(function () {
+  tt = setTimeout(() => {
     t.classList.remove('on');
   }, 2600);
 }
@@ -555,7 +525,7 @@ var TOK = null;
 function saveRes() {
   return Promise.resolve(0);
 }
-document.addEventListener('click', function (e) {
+document.addEventListener('click', e => {
   var t = e.target.closest(
     '[data-go],[data-play],[data-login],[data-soon],[data-theme],[data-sort],[data-kfan],[data-ktyp],[data-more],[data-col],[data-rt],[data-rf],[data-my],[data-st],[data-tpl],[data-wz],[data-wfan],[data-wq],[data-ai],[data-copy],[data-lite],[data-dt]',
   );
@@ -628,14 +598,9 @@ document.addEventListener('click', function (e) {
   if (d.ai != null) {
     var tq = ($('aiq') || {}).value || '';
     wz.title = tq ? tq.charAt(0).toUpperCase() + tq.slice(1) : wz.title;
-    var pool = D.filter(function (g) {
-      return g.fan == wz.fan && g.type == 'quiz';
-    });
+    var pool = D.filter(g => g.fan == wz.fan && g.type == 'quiz');
     var x = SNAP.games[(pool[0] || {}).id];
-    if (x)
-      wz.items = x.items.slice(0, 4).map(function (q) {
-        return q.q;
-      });
+    if (x) wz.items = x.items.slice(0, 4).map(q => q.q);
     toast('Namuna: AI taklifi o‘rniga bankdan 4 savol tanlandi');
   }
   if (d.wtt) 0;

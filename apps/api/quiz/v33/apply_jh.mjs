@@ -119,11 +119,11 @@ for (const a of rd('quiz/v33/audit_jh_qz.json')) {
   const srcs = card ? ['quiz/kartochka.json'] : V2;
   const key = card ? 'f' : 'q',
     hit = srcs.flatMap(f => jf(f).filter(z => z[key] === x[key] && z.t === x.t));
-  hit.forEach(z =>
+  hit.forEach(z => {
     Object.keys(fx).forEach(k => {
       if (k in z || k === 'a') z[k] = fx[k];
-    }),
-  );
+    });
+  });
   Object.assign(x, fx);
   log.push('✓ ' + id + (hit.length ? '' : ' (manba nusxasi topilmadi)'));
 }

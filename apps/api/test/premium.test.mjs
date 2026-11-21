@@ -17,7 +17,7 @@ const api = async o =>
 const md5 = s => createHash('md5').update(s).digest('hex');
 const CALLS = [];
 const srv = http.createServer((q, s) => {
-  let b = [];
+  const b = [];
   q.on('data', c => b.push(c));
   q.on('end', () => {
     const m = q.url.split('/').pop();
@@ -151,7 +151,7 @@ ok(r.err === 'none', 'ikki marta tasdiqlanmaydi');
 const FWD = [];
 let apTx = null;
 const aplus = http.createServer((q, s) => {
-  let b = [];
+  const b = [];
   q.on('data', c => b.push(c));
   q.on('end', () => {
     const body = JSON.parse(Buffer.concat(b));
@@ -610,6 +610,8 @@ await A({ a: 'teams.set', gr: '104', teams: ['SIGMA', 'BAYT', 'LOGOS', 'QALQON',
 await A({ a: 'plan.free', gr: '105', free: 1 });
 
 console.log(pass + " o'tdi, " + fails.length + ' xato');
-fails.forEach(f => console.log(' ✗ ' + f));
+fails.forEach(f => {
+  console.log(' ✗ ' + f);
+});
 srv.close();
 process.exit(fails.length ? 1 : 0);

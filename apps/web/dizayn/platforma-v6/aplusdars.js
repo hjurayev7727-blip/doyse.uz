@@ -22,7 +22,7 @@ var APDC = {
 function apdLoad() {
   if (APDL) return;
   APDL = true;
-  ap('dars.home').then(function (r) {
+  ap('dars.home').then(r => {
     APDL = false;
     APD = r.ok ? r : { err: r.err || 'x' };
     if (onR(/^#\/aplus\/dars/)) route();
@@ -32,7 +32,7 @@ function apdTLoad(g) {
   var k = g || 0;
   if (APDTL === k + '…') return;
   APDTL = k + '…';
-  ap('dars.teacher', g ? { group: g } : {}).then(function (r) {
+  ap('dars.teacher', g ? { group: g } : {}).then(r => {
     APDTL = k;
     APDT = r.ok ? r : { err: r.err || 'x' };
     if (onR(/^#\/aplus\/dars\/ustoz/)) route();
@@ -171,8 +171,8 @@ function apdStudent(s) {
     h +=
       '<div class="hd"><h2>Qarzlar</h2><span class="sub2">kechikkan — kamaytirilgan ball</span></div><div class="cd gl apd-sts">' +
       s.debts
-        .map(function (t) {
-          return (
+        .map(
+          t =>
             '<div class="apd-st" style="--c:#F0705E"><span class="apd-n on">!</span><div><b>' +
             esc(t.title) +
             '</b><small>' +
@@ -181,19 +181,16 @@ function apdStudent(s) {
             t.id +
             '" data-kind="' +
             esc(t.kind || '') +
-            '">Topshirish</button></div>'
-          );
-        })
+            '">Topshirish</button></div>',
+        )
         .join('') +
       '</div>';
   if ((s.past || []).length)
     h +=
       '<div class="hd"><h2>O‘tgan kunlar</h2><span class="sub2">materiallar va natijalar</span></div><div class="cd gl apd-sts">' +
       s.past
-        .map(function (p, i) {
-          var dn = p.steps.filter(function (x) {
-            return x.state == 'done';
-          }).length;
+        .map((p, i) => {
+          var dn = p.steps.filter(x => x.state == 'done').length;
           return (
             '<div class="apd-st" style="--c:' +
             (dn == p.steps.length ? '#2BD4A4' : '#E9B44C') +
@@ -217,17 +214,16 @@ function apdStudent(s) {
   h +=
     '<div class="cd gl"><div class="apd-row"><b>Shu hafta</b></div><div class="apd-wk">' +
     (s.week || [])
-      .map(function (w) {
-        return (
+      .map(
+        w =>
           '<span style="--c:' +
           (APDC[w.state] || 'var(--bd)') +
           '" title="' +
           esc(w.day) +
           '"><i></i>' +
           w.label +
-          '</span>'
-        );
-      })
+          '</span>',
+      )
       .join('') +
     '</div><p class="sub2 apd-lg"><i style="--c:#2BD4A4"></i>bajarildi <i style="--c:#E9B44C"></i>qisman <i style="--c:#F0705E"></i>qarz</p></div>';
   var L = s.live;
@@ -247,8 +243,8 @@ function apdStudent(s) {
       '<div class="cd gl"><div class="apd-row"><b>Guruh reytingi · hafta</b></div><div class="tl">' +
       s.rating
         .slice(0, 5)
-        .map(function (r) {
-          return (
+        .map(
+          r =>
             '<div class="tr' +
             (r.me ? ' me' : '') +
             '" style="grid-template-columns:26px 1fr auto"><span class="n">' +
@@ -257,9 +253,8 @@ function apdStudent(s) {
             esc(r.name) +
             '</b><em>' +
             apdPts(r.total) +
-            '</em></div>'
-          );
-        })
+            '</em></div>',
+        )
         .join('') +
       '</div>' +
       (s.my_place > 5 ? '<p class="sub2" style="margin-top:8px">Siz: ' + s.my_place + '-o‘rin</p>' : '') +
@@ -276,26 +271,22 @@ function apdMatHtml(m, back) {
     (m.label ? '<p class="sub2">' + esc(m.label) + '</p>' : '') +
     '<div class="apd-sts" style="margin-top:12px">' +
     ((m.files || [])
-      .map(function (f) {
-        return f.url
+      .map(f =>
+        f.url
           ? '<a class="apd-st apd-file" href="' +
-              esc(f.url) +
-              '" target="_blank" rel="noopener"><span class="apd-n">PDF</span><div><b>' +
-              esc(f.title) +
-              '</b><small>yangi oynada ochiladi · havola 1 soat</small></div><span class="sub2">↗</span></a>'
+            esc(f.url) +
+            '" target="_blank" rel="noopener"><span class="apd-n">PDF</span><div><b>' +
+            esc(f.title) +
+            '</b><small>yangi oynada ochiladi · havola 1 soat</small></div><span class="sub2">↗</span></a>'
           : '<div class="apd-st"><span class="apd-n">PDF</span><div><b>' +
-              esc(f.title) +
-              '</b><small>havola ochilmadi</small></div></div>';
-      })
+            esc(f.title) +
+            '</b><small>havola ochilmadi</small></div></div>',
+      )
       .join('') || '<p class="sub2">Material yo‘q.</p>') +
     '</div>' +
     ((m.key_numbers || m.keyNumbers || []).length
       ? '<p style="margin:14px 0 6px"><b>Tayanch moddalar</b></p><div class="apd-kn">' +
-        (m.key_numbers || [])
-          .map(function (k) {
-            return '<span><b>' + esc(k.n) + '</b>' + esc(k.l) + '</span>';
-          })
-          .join('') +
+        (m.key_numbers || []).map(k => '<span><b>' + esc(k.n) + '</b>' + esc(k.l) + '</span>').join('') +
         '</div>'
       : '') +
     '<div class="acts2" style="margin-top:16px">' +
@@ -314,7 +305,7 @@ function apdStart(id, btn) {
   if (APDBUSY) return;
   APDBUSY = true;
   if (btn) btn.disabled = true;
-  ap('dars.start', { id: +id }).then(function (r) {
+  ap('dars.start', { id: +id }).then(r => {
     APDBUSY = false;
     if (btn) btn.disabled = false;
     if (r.ok && r.id) {
@@ -355,22 +346,14 @@ function apdJoin(J) {
       '<div class="cd gl" style="margin-top:16px"><p class="sub2">Hozir qabul ochiq guruh yo‘q. Yangi guruh ochilganda kanalda e’lon qilinadi.</p></div>'
     );
   var gs = J.groups,
-    g =
-      gs.filter(function (x) {
-        return x.id == APDJ.g;
-      })[0] || gs[0];
+    g = gs.filter(x => x.id == APDJ.g)[0] || gs[0];
   APDJ.g = g.id;
   var os = g.options || [],
-    best = os.reduce(function (b, o) {
-      var off = function (x) {
-        return x.list_price_uzs ? 1 - x.price_uzs / x.list_price_uzs : 0;
-      };
+    best = os.reduce((b, o) => {
+      var off = x => (x.list_price_uzs ? 1 - x.price_uzs / x.list_price_uzs : 0);
       return !b || off(o) >= off(b) ? o : b;
     }, null),
-    o =
-      os.filter(function (x) {
-        return x.code == APDJ.o;
-      })[0] || best;
+    o = os.filter(x => x.code == APDJ.o)[0] || best;
   APDJ.o = o && o.code;
   h +=
     '<div class="g2 apd-g"><div class="cd gl apd-form">' +
@@ -379,8 +362,8 @@ function apdJoin(J) {
       : '') +
     '<b>1. Guruh</b><div class="mdt apd-mdt">' +
     gs
-      .map(function (x) {
-        return (
+      .map(
+        x =>
           '<button data-apdg="' +
           x.id +
           '" aria-pressed="' +
@@ -391,14 +374,13 @@ function apdJoin(J) {
           esc(x.name) +
           ' · ' +
           esc(x.teacher_name || '') +
-          '</button>'
-        );
-      })
+          '</button>',
+      )
       .join('') +
     '</div>' +
     '<b>2. Tarif</b><div class="apd-opts">' +
     os
-      .map(function (x) {
+      .map(x => {
         var off = x.list_price_uzs ? Math.round((1 - x.price_uzs / x.list_price_uzs) * 100) : 0;
         return (
           '<button data-apdo="' +
@@ -463,9 +445,9 @@ function apdImg(f) {
     return;
   }
   var fr = new FileReader();
-  fr.onload = function () {
+  fr.onload = () => {
     var im = new Image();
-    im.onload = function () {
+    im.onload = () => {
       var k = Math.min(1, 1600 / Math.max(im.width, im.height)),
         c = document.createElement('canvas');
       c.width = Math.round(im.width * k);
@@ -487,7 +469,7 @@ function apdImg(f) {
       APDJ.img = d;
       route();
     };
-    im.onerror = function () {
+    im.onerror = () => {
       toast('Rasmni o‘qib bo‘lmadi');
     };
     im.src = fr.result;
@@ -515,8 +497,8 @@ function apdTeacher(g) {
     h +=
       '<div class="mdt apd-mdt" style="margin-top:0">' +
       T.groups
-        .map(function (x) {
-          return (
+        .map(
+          x =>
             '<button data-go="#/aplus/dars/ustoz/' +
             x.id +
             '" aria-pressed="' +
@@ -525,9 +507,8 @@ function apdTeacher(g) {
             esc(x.name.charAt(0)) +
             '</i>' +
             esc(x.name) +
-            '</button>'
-          );
-        })
+            '</button>',
+        )
         .join('') +
       '</div>';
   var n = T.students.length;
@@ -535,11 +516,7 @@ function apdTeacher(g) {
     '<div class="kpis"><div class="cd gl"><b>' +
     (T.has_tasks ? T.done_count + '/' + n : '—') +
     '</b><span>bugun bajardi</span></div><div class="cd gl"><b>' +
-    new Set(
-      T.debts.map(function (d) {
-        return d.name;
-      }),
-    ).size +
+    new Set(T.debts.map(d => d.name)).size +
     '</b><span>qarzdor</span></div><div class="cd gl"><b>' +
     (T.quiz ? T.quiz.people : '21:00') +
     '</b><span>' +
@@ -552,22 +529,21 @@ function apdTeacher(g) {
     ['azo', 'A’zolar · ' + T.members.length],
     ['natija', 'Natija'],
     ['mat', 'Materiallar'],
-    [
-      'sorov',
-      'So‘rovlar · ' +
-        T.requests.filter(function (r) {
-          return r.status == 'pending';
-        }).length,
-    ],
+    ['sorov', 'So‘rovlar · ' + T.requests.filter(r => r.status == 'pending').length],
   ];
   h +=
     '<div class="stabs" role="tablist" style="margin-top:18px">' +
     tabs
-      .map(function (t) {
-        return (
-          '<button role="tab" aria-selected="' + (APDTAB == t[0]) + '" data-apdtab="' + t[0] + '">' + t[1] + '</button>'
-        );
-      })
+      .map(
+        t =>
+          '<button role="tab" aria-selected="' +
+          (APDTAB == t[0]) +
+          '" data-apdtab="' +
+          t[0] +
+          '">' +
+          t[1] +
+          '</button>',
+      )
       .join('') +
     '</div>';
   var K = { quiz: 'Test', vazifa: 'Vazifa', haftalik: 'Haftalik', modul: 'Modul' };
@@ -582,15 +558,15 @@ function apdTeacher(g) {
         ? '<p class="sub2" style="margin-top:8px">Bugun kurs topshirig‘i yo‘q.</p>'
         : '<div class="apd-tt">' +
           T.students
-            .map(function (s) {
-              return (
+            .map(
+              s =>
                 '<div class="apd-tr"><b>' +
                 (s.done ? '✓ ' : '') +
                 esc(s.name) +
                 (s.in_tg ? '' : ' <em class="apd-x">TG yo‘q</em>') +
                 '</b><span>' +
                 s.tasks
-                  .map(function (t) {
+                  .map(t => {
                     var c = t.done ? (t.late ? '#E9B44C' : '#2BD4A4') : t.answered ? '#E9B44C' : '#F0705E';
                     return (
                       '<i style="--c:' +
@@ -611,20 +587,15 @@ function apdTeacher(g) {
                 (s.quiz ? '#BEBBB5' : 'var(--bd)') +
                 '">Quiz ' +
                 (s.quiz ? s.quiz.ok + '/' + (T.quiz ? T.quiz.total : '') : '–') +
-                '</i></span></div>'
-              );
-            })
+                '</i></span></div>',
+            )
             .join('') +
           '</div>') +
       '<p class="sub2 apd-lg" style="margin-top:10px"><i style="--c:#2BD4A4"></i>bajardi <i style="--c:#E9B44C"></i>boshlagan / kechikkan <i style="--c:#F0705E"></i>boshlamagan</p></div>';
     if (T.hard.length)
       h +=
         '<div class="cd gl" style="margin-top:14px"><b>Bugun eng ko‘p xato qilingan savollar</b><ol class="apd-ol">' +
-        T.hard
-          .map(function (x) {
-            return '<li><span>' + esc(x.stem) + '</span><b>' + x.wrong + '/' + x.answered + '</b></li>';
-          })
-          .join('') +
+        T.hard.map(x => '<li><span>' + esc(x.stem) + '</span><b>' + x.wrong + '/' + x.answered + '</b></li>').join('') +
         '</ol></div>';
     if (T.open_answers || T.only_tg || T.only_app)
       h +=
@@ -642,7 +613,7 @@ function apdTeacher(g) {
     h +=
       '<div class="cd gl"><div class="tl">' +
       T.members
-        .map(function (m) {
+        .map(m => {
           var left = m.paid_until ? Math.ceil((new Date(m.paid_until) - new Date()) / 864e5) : null;
           return (
             '<div class="tr" style="grid-template-columns:1fr auto"><div style="min-width:0"><b style="display:block">' +
@@ -675,8 +646,8 @@ function apdTeacher(g) {
     h +=
       '<div class="cd gl"><b>Hafta reytingi</b><div class="tl" style="margin-top:8px">' +
       T.rating
-        .map(function (r) {
-          return (
+        .map(
+          r =>
             '<div class="tr" style="grid-template-columns:26px 1fr auto"><span class="n">' +
             r.place +
             '</span><div style="min-width:0"><b style="display:block">' +
@@ -687,9 +658,8 @@ function apdTeacher(g) {
             apdPts(r.quiz) +
             '</small></div><em>' +
             apdPts(r.total) +
-            '</em></div>'
-          );
-        })
+            '</em></div>',
+        )
         .join('') +
       '</div></div>';
     h +=
@@ -699,17 +669,16 @@ function apdTeacher(g) {
       (T.debts.length
         ? '<div class="tl" style="margin-top:6px">' +
           T.debts
-            .map(function (d) {
-              return (
+            .map(
+              d =>
                 '<div class="tr" style="grid-template-columns:1fr auto"><div style="min-width:0"><b style="display:block">' +
                 esc(d.name) +
                 '</b><small class="sub2">' +
                 esc(d.title) +
                 '</small></div><em style="color:#F0705E">' +
                 dd(d.due) +
-                '</em></div>'
-              );
-            })
+                '</em></div>',
+            )
             .join('') +
           '</div>'
         : '<p class="sub2">Qarz yo‘q.</p>') +
@@ -720,8 +689,8 @@ function apdTeacher(g) {
       '<div class="cd gl apd-sts">' +
       (T.materials.length
         ? T.materials
-            .map(function (m, i) {
-              return (
+            .map(
+              (m, i) =>
                 '<div class="apd-st" style="--c:' +
                 (m.day == T.today ? '#F5C451' : 'var(--tx3)') +
                 ';cursor:pointer" data-apdtmat="' +
@@ -736,9 +705,8 @@ function apdTeacher(g) {
                 esc(m.topic || 'Mavzu') +
                 ' · ' +
                 m.files.length +
-                ' PDF</small></div><span class="sub2">›</span></div>'
-              );
-            })
+                ' PDF</small></div><span class="sub2">›</span></div>',
+            )
             .join('')
         : '<p class="sub2">Bu va keyingi hafta uchun material yo‘q.</p>') +
       '<p class="sub2" style="margin-top:10px">Material qo‘shish — A+ Ustoz rejimi «Vazifa» bo‘limida.</p></div>';
@@ -753,7 +721,7 @@ function apdTeacher(g) {
       (T.requests.length
         ? '<div class="tl">' +
           T.requests
-            .map(function (r) {
+            .map(r => {
               var s = RQ[r.status] || [r.status, 'var(--tx3)'];
               return (
                 '<div class="tr" style="grid-template-columns:1fr auto"><div style="min-width:0"><b style="display:block">' +
@@ -778,7 +746,7 @@ function apdTeacher(g) {
 }
 /* ---------- marshrut va A+ bosh sahifasiga kirish ---------- */
 var _apd = V.aplus;
-V.aplus = function (a) {
+V.aplus = a => {
   if (a[1] == 'dars') return apdPage(a);
   var h = _apd(a);
   if (a[1] == 'a' && APDA[a[2]])
@@ -804,7 +772,7 @@ V.aplus = function (a) {
 };
 document.addEventListener(
   'input',
-  function (e) {
+  e => {
     var i = e.target && e.target.id;
     if (i == 'apdname') APDJ.n = e.target.value;
     if (i == 'apdphone') APDJ.p = e.target.value;
@@ -813,14 +781,14 @@ document.addEventListener(
 );
 document.addEventListener(
   'change',
-  function (e) {
+  e => {
     if (e.target && e.target.id == 'apdfile') apdImg(e.target.files[0]);
   },
   true,
 );
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     var t = e.target.closest(
       '[data-apdre],[data-apdmat],[data-apdread],[data-apdstart],[data-apdgo],[data-apdlive],[data-apdpast],[data-apdpm],[data-apdg],[data-apdo],[data-apdcopy],[data-apdsend],[data-apdpayme],[data-apdtab],[data-apdtmat]',
     );
@@ -854,7 +822,7 @@ document.addEventListener(
     }
     if (d.apdread != null) {
       t.disabled = true;
-      ap('dars.read', { id: +d.apdread }).then(function (r) {
+      ap('dars.read', { id: +d.apdread }).then(r => {
         if (!r.ok) {
           t.disabled = false;
           toast('Belgilanmadi');
@@ -896,8 +864,8 @@ document.addEventListener(
           ((L.top || []).length
             ? '<div class="tl" style="margin-top:12px">' +
               L.top
-                .map(function (r, i) {
-                  return (
+                .map(
+                  (r, i) =>
                     '<div class="tr' +
                     (r.me ? ' me' : '') +
                     '" style="grid-template-columns:26px 1fr auto"><span class="n">' +
@@ -908,9 +876,8 @@ document.addEventListener(
                     r.ok +
                     '/' +
                     L.total +
-                    '</em></div>'
-                  );
-                })
+                    '</em></div>',
+                )
                 .join('') +
               '</div>'
             : '') +
@@ -936,7 +903,7 @@ document.addEventListener(
     }
     if (d.apdpm != null) {
       t.disabled = true;
-      ap('dars.material', { id: +d.apdpm }).then(function (r) {
+      ap('dars.material', { id: +d.apdpm }).then(r => {
         t.disabled = false;
         if (!r.ok) {
           toast('Material ochilmadi');
@@ -965,10 +932,10 @@ document.addEventListener(
     if (d.apdcopy != null) {
       var c = d.apdcopy.replace(/\s/g, '');
       (navigator.clipboard ? navigator.clipboard.writeText(c) : Promise.reject()).then(
-        function () {
+        () => {
           toast('Karta raqami nusxalandi');
         },
-        function () {
+        () => {
           toast(c);
         },
       );
@@ -976,7 +943,7 @@ document.addEventListener(
     }
     if (d.apdpayme != null) {
       t.disabled = true;
-      ap('dars.payme', { group: APDJ.g, option: APDJ.o }).then(function (r) {
+      ap('dars.payme', { group: APDJ.g, option: APDJ.o }).then(r => {
         t.disabled = false;
         if (r.url) location.href = r.url;
         else toast('Payme hozir ishlamayapti — karta orqali to‘lang');
@@ -1000,7 +967,7 @@ document.addEventListener(
       t.disabled = true;
       t.textContent = 'Yuborilmoqda…';
       f.data = APDJ.img;
-      ap('dars.join', f).then(function (r) {
+      ap('dars.join', f).then(r => {
         if (!r.ok) {
           t.disabled = false;
           t.textContent = 'Chekni yuborish';
@@ -1019,7 +986,7 @@ document.addEventListener(
 );
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     if (e.target.closest('[data-logout]')) {
       APD = null;
       APDT = null;

@@ -504,7 +504,9 @@
         // sandiqdan keyin — jim qaytish, kun qaytadan
         at = 0;
         d.style.transition = 'none';
-        W.forEach(w => w.classList.remove('dn', 'cur', 'rdy', 'op'));
+        W.forEach(w => {
+          w.classList.remove('dn', 'cur', 'rdy', 'op');
+        });
         d.style.setProperty('--at', 0);
         W[0].classList.add('cur');
         d.offsetWidth;

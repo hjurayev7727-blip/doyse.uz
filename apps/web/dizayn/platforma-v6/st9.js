@@ -187,6 +187,7 @@ const EI9 = [
   [/[🏆🥇🎯✅🏅⭐🌟]/u, 'ok'],
   [/[🔒🔑🎁🛒💎]/u, 'key'],
   [/[📚📖📝📋📄📰]/u, 'doc'],
+  // biome-ignore lint/suspicious/noMisleadingCharacterClass: ZWJ ketma-ketlik ataylab alohida belgilar sifatida mos keladi
   [/[🎓👨‍🏫]/u, 'kurs'],
 ];
 const ei9 = t => {

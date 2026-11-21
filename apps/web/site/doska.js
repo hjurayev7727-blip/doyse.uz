@@ -3,7 +3,7 @@
    → dk.live (cur) → WebSocket role=t + auth → {t:'bd'} holat / {t:'ba'} javoblar soni; uzilsa — oxirgi holat + dk.view so'rovi.
    Eski 4 raqamli kod (dk.new) — «Kod bilan ulash»; eski (seminar yurituvchi) kalit bilan — avvalgi iframe (shtab?dk=) yo'li.
    data.js dan: API, api, esc. lib/qrcode.min.js — QR modeli (SVG o'zimiz chizamiz). */
-'use strict';
+
 const $ = id => document.getElementById(id),
   LS = 'dyD_';
 const sv = (k, v) => {
@@ -764,7 +764,9 @@ function renderQ(d) {
   );
   requestAnimationFrame(() =>
     requestAnimationFrame(() =>
-      document.querySelectorAll('#bd [data-pw]').forEach(e => (e.style.width = e.dataset.pw + '%')),
+      document.querySelectorAll('#bd [data-pw]').forEach(e => {
+        e.style.width = e.dataset.pw + '%';
+      }),
     ),
   );
   timerPaint();
@@ -1304,10 +1306,18 @@ function sfx(k) {
     [
       [440, 0],
       [330, 0.2],
-    ].forEach(([f, d]) => tone(f, t + d, 0.4, 'triangle', 0.28));
-  else if (k === 'ok') [523, 659, 784, 1047].forEach((f, i) => tone(f, t + i * 0.09, 0.45, 'sine', 0.22));
+    ].forEach(([f, d]) => {
+      tone(f, t + d, 0.4, 'triangle', 0.28);
+    });
+  else if (k === 'ok')
+    [523, 659, 784, 1047].forEach((f, i) => {
+      tone(f, t + i * 0.09, 0.45, 'sine', 0.22);
+    });
   else if (k === 'q') tone(880, t, 0.25, 'sine', 0.1);
-  else if (k === 'pair') [659, 880].forEach((f, i) => tone(f, t + i * 0.18, 0.5, 'sine', 0.25));
+  else if (k === 'pair')
+    [659, 880].forEach((f, i) => {
+      tone(f, t + i * 0.18, 0.5, 'sine', 0.25);
+    });
   else if (k === 'win') {
     [
       [523, 0],
@@ -1316,11 +1326,15 @@ function sfx(k) {
       [1047, 0.45],
       [784, 0.62],
       [1047, 0.76],
-    ].forEach(([f, d]) => tone(f, t + d, d > 0.7 ? 1 : 0.3, 'square', 0.07));
+    ].forEach(([f, d]) => {
+      tone(f, t + d, d > 0.7 ? 1 : 0.3, 'square', 0.07);
+    });
     [
       [262, 0],
       [392, 0.45],
-    ].forEach(([f, d]) => tone(f, t + d, 1, 'triangle', 0.16));
+    ].forEach(([f, d]) => {
+      tone(f, t + d, 1, 'triangle', 0.16);
+    });
   }
 }
 const mf = m => 440 * 2 ** ((m - 69) / 12),
@@ -1380,7 +1394,7 @@ function muteTg() {
   sndHint();
   if (D) (KEY = ''), paint(D);
 }
-['pointerdown', 'keydown'].forEach(t =>
+['pointerdown', 'keydown'].forEach(t => {
   addEventListener(
     t,
     () => {
@@ -1392,8 +1406,8 @@ function muteTg() {
       wake();
     },
     { passive: true },
-  ),
-);
+  );
+});
 
 /* ================= EKRAN O'CHMASIN: Wake Lock + zaxira ko'rinmas video ================= */
 let WL = null,
@@ -1789,7 +1803,9 @@ function cfgShow() {
     }
   }, 3000);
 }
-['mousemove', 'touchstart'].forEach(t => addEventListener(t, cfgShow, { passive: true }));
+['mousemove', 'touchstart'].forEach(t => {
+  addEventListener(t, cfgShow, { passive: true });
+});
 addEventListener('keydown', e => {
   if (e.key === 'f' || e.key === 'F') fs();
   else if (e.key === 'Escape') cfgT(0);

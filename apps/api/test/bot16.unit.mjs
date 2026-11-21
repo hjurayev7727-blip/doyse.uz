@@ -91,9 +91,9 @@ const addU = (tg, name, pks) => {
   D.prepare(
     "INSERT INTO tg_user (tg, r, lang, st, pk, name, blocked, opt) VALUES (?, 's', 'uz', 'ok', ?, ?, 0, '{}')",
   ).run(tg, pks[0], name);
-  pks.forEach((pk, i) =>
-    D.prepare('INSERT INTO mem (pk, tg, fan, name, ts) VALUES (?, ?, ?, ?, ?)').run(pk, tg, ['jh', 'dhn'][i], name, T),
-  );
+  pks.forEach((pk, i) => {
+    D.prepare('INSERT INTO mem (pk, tg, fan, name, ts) VALUES (?, ?, ?, ?, ?)').run(pk, tg, ['jh', 'dhn'][i], name, T);
+  });
 };
 addU(6001, 'Karimov Ali', ['u:6001:jh', 'u:6001:dhn']); // bugun JH 4 + DHN 7 = 11 → eslatma kerak emas (avval xato ketardi)
 addU(6002, 'Valiyev Bek', ['u:6002:jh']); // bugun 3, kecha 12 → «1 kunlik seriya, yana 7»

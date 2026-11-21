@@ -112,7 +112,9 @@ button {
   display: block;
 }
 .wmb {
-  font: 800 40px 'Bricolage Grotesque';
+  font:
+    800 40px 'Bricolage Grotesque',
+    sans-serif;
   letter-spacing: -0.03em;
 }
 .sp {
@@ -212,7 +214,9 @@ button {
 
 /* savol */
 .bq {
-  font: 800 64px / 1.18 'Bricolage Grotesque';
+  font:
+    800 64px / 1.18 'Bricolage Grotesque',
+    sans-serif;
   letter-spacing: -0.02em;
   margin: 18px 0 34px;
   overflow-wrap: anywhere;
@@ -293,7 +297,9 @@ button {
 }
 .bo .pc {
   margin-left: auto;
-  font: 800 40px 'Bricolage Grotesque';
+  font:
+    800 40px 'Bricolage Grotesque',
+    sans-serif;
   position: relative;
   padding-left: 12px;
 }
@@ -365,7 +371,7 @@ button {
 .race .rr b {
   width: 84px;
   text-align: right;
-  font-family: 'Bricolage Grotesque';
+  font-family: 'Bricolage Grotesque', sans-serif;
 }
 .bring {
   position: relative;
@@ -386,14 +392,18 @@ button {
   inset: 0;
   display: grid;
   place-items: center;
-  font: 800 96px 'Bricolage Grotesque';
+  font:
+    800 96px 'Bricolage Grotesque',
+    sans-serif;
   font-variant-numeric: tabular-nums;
 }
 .bring.low .v {
   color: #b00017;
 }
 .cnt {
-  font: 800 84px / 1 'Bricolage Grotesque';
+  font:
+    800 84px / 1 'Bricolage Grotesque',
+    sans-serif;
 }
 .cnt small {
   font-size: 44px;
@@ -408,7 +418,9 @@ button {
   border-radius: 30px;
   background: linear-gradient(135deg, rgba(0, 0, 0, 0.14), rgba(0, 0, 0, 0.05));
   border: 2px solid rgba(0, 0, 0, 0.18);
-  font: 800 54px / 1.2 'Bricolage Grotesque';
+  font:
+    800 54px / 1.2 'Bricolage Grotesque',
+    sans-serif;
   box-shadow: 0 30px 60px -30px #000;
   transform: rotate(-1.2deg);
 }
@@ -438,13 +450,17 @@ button {
   border-radius: 18px;
   display: grid;
   place-items: center;
-  font: 800 30px 'Bricolage Grotesque';
+  font:
+    800 30px 'Bricolage Grotesque',
+    sans-serif;
   color: #fff;
   background: var(--c, #716c62);
 }
 .pj .to {
   margin-left: auto;
-  font: 800 30px 'Bricolage Grotesque';
+  font:
+    800 30px 'Bricolage Grotesque',
+    sans-serif;
   color: var(--ok);
   white-space: nowrap;
 }
@@ -468,7 +484,9 @@ button {
 }
 .numbig {
   margin-top: 30px;
-  font: 800 120px 'Bricolage Grotesque';
+  font:
+    800 120px 'Bricolage Grotesque',
+    sans-serif;
   color: var(--ok);
 }
 /* yomg'ir */
@@ -498,7 +516,9 @@ button {
   align-items: center;
   gap: 26px;
   margin: 18px 0 0;
-  font: 800 44px 'Bricolage Grotesque';
+  font:
+    800 44px 'Bricolage Grotesque',
+    sans-serif;
 }
 .bcard.dz {
   overflow: hidden;
@@ -527,7 +547,9 @@ button {
 .dzr b {
   text-align: center;
   color: var(--gold);
-  font: 800 26px 'Bricolage Grotesque';
+  font:
+    800 26px 'Bricolage Grotesque',
+    sans-serif;
 }
 .dzr .w {
   color: #17663a;
@@ -575,7 +597,9 @@ button {
 }
 /* bosqich yakuni, TOP-5, MVP */
 .h1 {
-  font: 800 66px / 1.05 'Bricolage Grotesque';
+  font:
+    800 66px / 1.05 'Bricolage Grotesque',
+    sans-serif;
   letter-spacing: -0.02em;
   margin-bottom: 34px;
 }
@@ -596,7 +620,7 @@ button {
 }
 .top5 .tr5 .n {
   width: 44px;
-  font-family: 'Bricolage Grotesque';
+  font-family: 'Bricolage Grotesque', sans-serif;
   opacity: 0.6;
 }
 .top5 .tr5 .t {
@@ -606,7 +630,7 @@ button {
 }
 .top5 .tr5 .p {
   margin-left: auto;
-  font-family: 'Bricolage Grotesque';
+  font-family: 'Bricolage Grotesque', sans-serif;
 }
 .mvp {
   border-radius: 34px;
@@ -624,7 +648,9 @@ button {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font: 800 52px 'Bricolage Grotesque';
+  font:
+    800 52px 'Bricolage Grotesque',
+    sans-serif;
   background: linear-gradient(140deg, #ffa3c8, #d63a7c);
   border: 6px solid var(--gold);
   position: relative;
@@ -644,7 +670,9 @@ button {
   color: var(--gold);
 }
 .mvp .n {
-  font: 800 56px / 1.05 'Bricolage Grotesque';
+  font:
+    800 56px / 1.05 'Bricolage Grotesque',
+    sans-serif;
 }
 .mvp .d {
   font-size: 28px;
@@ -670,7 +698,9 @@ button {
   animation: shup 0.7s cubic-bezier(0.2, 1.4, 0.4, 1) both;
 }
 .shp b {
-  font: 800 34px / 1.1 'Bricolage Grotesque';
+  font:
+    800 34px / 1.1 'Bricolage Grotesque',
+    sans-serif;
   display: block;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -688,7 +718,9 @@ button {
   background: var(--card);
   border: 1px solid var(--line);
   border-bottom: 0;
-  font: 800 64px / 1 'Bricolage Grotesque';
+  font:
+    800 64px / 1 'Bricolage Grotesque',
+    sans-serif;
   display: grid;
   place-items: center;
   opacity: 0.9;
@@ -786,7 +818,9 @@ button {
   flex: 1;
 }
 .est b {
-  font: 800 56px / 1 'Bricolage Grotesque';
+  font:
+    800 56px / 1 'Bricolage Grotesque',
+    sans-serif;
   display: block;
 }
 .est span {
@@ -872,7 +906,9 @@ button {
   border: 2px solid var(--line);
   display: grid;
   place-items: center;
-  font: 800 140px 'Bricolage Grotesque';
+  font:
+    800 140px 'Bricolage Grotesque',
+    sans-serif;
   color: var(--gold);
 }
 .lnk {
@@ -885,7 +921,9 @@ button {
 }
 /* kutish (ekran saqlovchi) */
 .clock {
-  font: 800 220px / 1 'Bricolage Grotesque';
+  font:
+    800 220px / 1 'Bricolage Grotesque',
+    sans-serif;
   letter-spacing: -0.04em;
   font-variant-numeric: tabular-nums;
 }
@@ -962,11 +1000,15 @@ button {
   border: 2px solid var(--c);
 }
 .big {
-  font: 800 180px / 1 'Bricolage Grotesque';
+  font:
+    800 180px / 1 'Bricolage Grotesque',
+    sans-serif;
   letter-spacing: -0.03em;
 }
 .room {
-  font: 800 64px 'Bricolage Grotesque';
+  font:
+    800 64px 'Bricolage Grotesque',
+    sans-serif;
   letter-spacing: 0.18em;
   color: var(--gold);
 }
@@ -982,7 +1024,9 @@ button {
   z-index: 4;
 }
 .ovl .bigtx {
-  font: 800 120px 'Bricolage Grotesque';
+  font:
+    800 120px 'Bricolage Grotesque',
+    sans-serif;
 }
 /* sozlama burchagi — juda kichik, sichqoncha qimirlaganda ko'rinadi */
 #cfg {

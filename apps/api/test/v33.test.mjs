@@ -29,7 +29,7 @@ const DAY = 864e5,
   dayTK = (t = Date.now()) => new Date(t + 5 * 3600e3).toISOString().slice(0, 10);
 const CALLS = [];
 const srv = http.createServer((req, res) => {
-  let b = [];
+  const b = [];
   req.on('data', c => b.push(c));
   req.on('end', () => {
     const method = req.url.split('/').pop();
@@ -159,7 +159,7 @@ const hb = await api({ a: 'v33.home', stok: sb });
 ok(hb.ok && hb.dt.mix.s === 0 && hb.dt.mix.n === 10, 'guruhsiz: 10 yangi', hb.dt);
 
 // 3) serial
-let s1 = await api({ a: 'ser.get', stok: sa });
+const s1 = await api({ a: 'ser.get', stok: sa });
 ok(
   s1.ok &&
     s1.ep === 1 &&
@@ -170,7 +170,7 @@ ok(
   'ser.get 1-qism',
   s1,
 );
-let d1 = await api({ a: 'ser.done', stok: sa, ep: 1, ans: s1.qs.map(q => q.c) });
+const d1 = await api({ a: 'ser.done', stok: sa, ep: 1, ans: s1.qs.map(q => q.c) });
 ok(
   d1.ok && d1.right === 3 && d1.coins === 5 && d1.cliff && d1.info.ep === 2 && d1.info.ready === 0,
   '1-qism: 3/3, +5 tanga, davomi ertaga',
@@ -179,7 +179,7 @@ ok(
 ok((await api({ a: 'ser.done', stok: sa, ep: 1, ans: [0, 0, 0] })).dup === 1, 'qayta yuborish — hisoblanmaydi');
 ok((await api({ a: 'ser.get', stok: sa, ep: 2 })).err === 'locked', '2-qism hali yopiq');
 const T1 = Date.now() + DAY + 60e3;
-let s2 = await api({ a: 'ser.get', stok: sa, tt: T1 });
+const s2 = await api({ a: 'ser.get', stok: sa, tt: T1 });
 ok(s2.ok && s2.ep === 2, 'ertasi kuni 2-qism ochildi', s2.info || s2);
 const d2 = await api({ a: 'ser.done', stok: sa, tt: T1, ep: 2, ans: s2.qs.map(q => (q.c + 1) % 4) });
 ok(d2.right === 0 && d2.coins === 5, '2-qism: hammasi xato', d2);
@@ -299,7 +299,7 @@ const inv = await api({ a: 'pair.invite', stok: sb });
 ok(inv.ok && inv.url.includes('startapp=pair_' + inv.code), 'taklif havolasi', inv);
 ok((await api({ a: 'pair.join', stok: sb, code: inv.code })).err === 'self', 'o‘zi bilan — yo‘q');
 ok((await api({ a: 'pair.join', stok: sa, code: 'yoqkod' })).err === 'code', 'noto‘g‘ri kod');
-let pj = await api({ a: 'pair.join', stok: sa, code: 'pair_' + inv.code });
+const pj = await api({ a: 'pair.join', stok: sa, code: 'pair_' + inv.code });
 ok(pj.ok && pj.with === 'Juft Botir', 'juftlik tuzildi', pj);
 ok((await api({ a: 'pair.invite', stok: sa })).err === 'paired', 'juftlikda — yangi taklif yo‘q');
 h = await api({ a: 'v33.home', stok: sa });
@@ -321,7 +321,7 @@ h = await api({ a: 'v33.home', stok: sb });
 ok(h.pair.me === 1 && h.pair.them === 0 && h.pair.n === 0, 'B: bugun men ✓, sherik ⏳', h.pair);
 
 // 8) imtihon simulyatori: bepul — haftasiga 1 marta (B), Premium — cheksiz (A)
-let sm = await api({ a: 'sim.start', stok: sb });
+const sm = await api({ a: 'sim.start', stok: sb });
 ok(
   sm.ok && sm.n === 50 && sm.min === 60 && sm.qs.every(q => q.c === undefined && q.e === undefined),
   'simulyator: 50 savol, 60 daqiqa, javobsiz',
@@ -459,6 +459,8 @@ ok(
 sql(`DELETE FROM cres WHERE cid IN ('${CJ}', '${CD}', '${CO}')`);
 
 console.log(`v33: ${pass} o'tdi, ${fails.length} xato`);
-fails.forEach(f => console.log('  ✗ ' + f));
+fails.forEach(f => {
+  console.log('  ✗ ' + f);
+});
 srv.close();
 process.exit(fails.length ? 1 : 0);

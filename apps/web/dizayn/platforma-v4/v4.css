@@ -215,7 +215,9 @@ h3,
     sans-serif;
 }
 .bx.bh .ring2 small {
-  font: 700 0.75rem Manrope;
+  font:
+    700 0.75rem Manrope,
+    sans-serif;
   opacity: 0.85;
 }
 .bx.s {

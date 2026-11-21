@@ -36,7 +36,7 @@ const until = async (f, ms = 15000, step = 400) => {
 // soxta Telegram (TG_API) — bot xabarlari shu yerga keladi
 const CALLS = [];
 const srv = http.createServer((req, res) => {
-  let b = [];
+  const b = [];
   req.on('data', c => b.push(c));
   req.on('end', () => {
     let p = {};
@@ -291,7 +291,7 @@ try {
     'telefon: ☄️ ta’rif + 4 atama (javobsiz)',
     s.q,
   );
-  let P = await A({ a: 'ses.pult', room: R });
+  const P = await A({ a: 'ses.pult', room: R });
   ok(P.ok && P.q && P.q.c >= 0 && P.q.c < 4 && P.q.iz, 'pult: to‘g‘ri javob faqat ustozda', P.q);
   for (let i = 0; i < 8; i++) r = await A({ a: 'ses.cmd', room: R, c: 'next' }); // ochish → keyingi … → bosqich yakuni
   ok(r.st.ph === 'se' && r.st.si === 0 && r.res && r.res.k === 'Y', 'Y bosqichi tugadi (natija serverda)', r);
@@ -649,5 +649,7 @@ try {
 }
 srv.close();
 console.log(`sem33: ${pass} o'tdi, ${fails.length} xato`);
-fails.forEach(f => console.log('  ✗ ' + f));
+fails.forEach(f => {
+  console.log('  ✗ ' + f);
+});
 process.exit(fails.length ? 1 : 0);

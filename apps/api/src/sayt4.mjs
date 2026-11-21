@@ -7,7 +7,7 @@ import { getUser } from './tg.mjs';
 import { issueToken, siteAdmin } from './auth.mjs';
 import { enqueue } from './outbox.mjs';
 import { JK } from './jk_data.mjs';
-import { UTYPES, ugValid, ugTeacher, ugPremium, ustOpen } from './sayt3.mjs';
+import { UTYPES, ugTeacher, ugPremium, ustOpen } from './sayt3.mjs';
 import { LIM } from './sinf.mjs';
 import { now, rateOk, sha } from './util.mjs';
 import { hubResolve } from './people.mjs';

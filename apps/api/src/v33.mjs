@@ -90,13 +90,13 @@ const parse = v => {
 // ---------- savollar: JH banki (getQZ), arena fanlari (A.Q), serial ----------
 const SER_BY = new Map();
 for (const [fan, sr] of Object.entries(SERIAL))
-  sr.eps.forEach((ep, i) =>
+  sr.eps.forEach((ep, i) => {
     ep.q.forEach((q, j) => {
       const id = 's' + fan[0] + String(i + 1).padStart(2, '0') + '_' + (j + 1);
       q.id = id;
       SER_BY.set(id, { ...q, fan, ser: 1 });
-    }),
-  );
+    });
+  });
 // Talaba fani: stok dagi fan (arena — DHN, XOH, …) yoki JH
 const fanOf = w => {
   const A = arenaOfW(w);
@@ -632,7 +632,9 @@ async function home(S, w, b) {
     ...scoreSql(S, w.pk),
     S.db.prepare(`SELECT k, v FROM kv WHERE k IN (${kk.map(() => '?').join(',')})`).bind(...kk),
   ]);
-  kk.forEach(k => S.cache.set(k, undefined));
+  kk.forEach(k => {
+    S.cache.set(k, undefined);
+  });
   for (const r of kvr.results) S.put(r.k, r.v);
   const st = await streakOf(S, w.pk, str.results),
     sc = await scoreOf(S, w.pk, [sp.results[0], sa.results[0], ss.results[0]]);

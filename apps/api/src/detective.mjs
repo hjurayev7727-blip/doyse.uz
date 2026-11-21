@@ -140,7 +140,7 @@ export async function detAccuse(S, u, id, i) {
   const ok = i === c.answer,
     g = c.suspects[c.answer];
   const solved = await S.get('dts_' + u.pk, []);
-  let txt = (ok ? dx(u.lang, 'ok') : dx(u.lang, 'bad', { g: esc(g.n) })) + '\n\n' + esc(c.why);
+  const txt = (ok ? dx(u.lang, 'ok') : dx(u.lang, 'bad', { g: esc(g.n) })) + '\n\n' + esc(c.why);
   if (!solved.includes(c.id)) {
     if (ok) {
       solved.push(c.id);

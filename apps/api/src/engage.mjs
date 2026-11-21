@@ -4,7 +4,7 @@
 //  • kechki 20:00 «streak xavf ostida», qaytarish (ro'yxat tugatilmagan, 3 va 7 kun faolsiz), A+ Huquq (sesh/juma)
 //  • referal (ikkalasiga +3 kun), xabar limiti (kuniga 3 ta; seminar/to'lov/muhim xabarlar bundan tashqari)
 import { fmtSrc } from './manba.mjs';
-import { now, dayTK, str, miniUrl } from './util.mjs';
+import { now, dayTK, miniUrl } from './util.mjs';
 import { tgApi, enqueue, chatFix, blockVal } from './outbox.mjs';
 import { QZ as QZ0 } from './quiz_data.mjs';
 import { DQ } from './darslik_data.mjs';
@@ -18,7 +18,7 @@ const sdShort = s =>
 import { groupCfg } from './group.mjs';
 import { grSql, legacyGr, legacyName } from './mem.mjs';
 import { GROUPS, isMission } from './game.mjs';
-import { premiumOf, planOf, grantDays, priceFor, fmtSum, OFFER_PRICE, OFFER_MS, offerGive } from './premium.mjs';
+import { premiumOf, planOf, grantDays, fmtSum, OFFER_PRICE, OFFER_MS, offerGive } from './premium.mjs';
 import { seriesMenu, seriesAnswer, groupTournament } from './series.mjs';
 import { DHN_CHAT_ID } from './tgmsg.mjs';
 import { capTakeTg } from './xabarcap.mjs';
@@ -367,7 +367,11 @@ export async function topicsOf(S, gr) {
   let t = gr ? await pick(gr) : [];
   if (!t.length) {
     const all = new Set();
-    for (const g of GROUPS) if (g !== gr) (await pick(g)).forEach(m => all.add(m));
+    for (const g of GROUPS)
+      if (g !== gr)
+        (await pick(g)).forEach(m => {
+          all.add(m);
+        });
     t = [...all];
   }
   t.sort();

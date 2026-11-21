@@ -13,19 +13,15 @@ LU.user = '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>';
 LU.chev = '<path d="m9 6 6 6-6 6"/>';
 /* menyu: tepada suzuvchi kapsula (242) — sarlavha qatoriga bir marta qo'yiladi; skrollda yashirinadi */
 var _sh8 = shell;
-shell = function () {
+shell = () => {
   _sh8();
   var tb = document.querySelector('header.tb');
   if (!tb || tb.querySelector('.nav8')) return;
   tb.insertAdjacentHTML(
     'afterbegin',
     '<a class="brand8" href="#/" aria-label="Doyse"><svg class="lg18" width="30" height="26" viewBox="0 0 58 50" aria-hidden="true"><path d="M2 8a6 6 0 0 1 6-6h14l6 6h22a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z" fill="#F5B400"/><path d="M2 18h54" stroke="#D99A00" stroke-width="3"/></svg><span class="wm18">Doyse AI</span></a><nav class="nav8" aria-label="Asosiy menyu">' +
-      NAV8.filter(function (n) {
-        return n[0] !== 'profil';
-      })
-        .map(function (n) {
-          return '<a data-nav="' + n[0] + '" href="' + n[1] + '">' + n[2] + '</a>';
-        })
+      NAV8.filter(n => n[0] !== 'profil')
+        .map(n => '<a data-nav="' + n[0] + '" href="' + n[1] + '">' + n[2] + '</a>')
         .join('') +
       '</nav>',
   );
@@ -38,7 +34,7 @@ shell = function () {
 var Y8 = 0;
 addEventListener(
   'scroll',
-  function () {
+  () => {
     var y = scrollY,
       h = document.documentElement;
     h.classList.toggle('nav-up', y > Y8 && y > 120);
@@ -50,12 +46,12 @@ addEventListener(
 /* qidiruv: tugma → shisha oyna (241) */
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     var b = e.target.closest('[data-srch]');
     if (b) {
       e.stopPropagation();
       document.documentElement.classList.add('srch-on');
-      setTimeout(function () {
+      setTimeout(() => {
         var q = $('q');
         q && q.focus();
       }, 30);
@@ -66,7 +62,7 @@ document.addEventListener(
   },
   true,
 );
-document.addEventListener('keydown', function (e) {
+document.addEventListener('keydown', e => {
   if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() == 'k') {
     e.preventDefault();
     document.documentElement.classList.add('srch-on');
@@ -102,20 +98,18 @@ route = function () {
       admin: 'profil',
     }[k] || k;
   if (m === 'aplus' && /^#\/aplus\/dars/.test(location.hash)) m = 'dars';
-  [].forEach.call(document.querySelectorAll('.nav8 a,.bt a'), function (a) {
+  [].forEach.call(document.querySelectorAll('.nav8 a,.bt a'), a => {
     a.classList.toggle('on', a.dataset.nav == m);
   });
 };
 /* ---------- Doyselar (219, 220, 229, 232, 237) ---------- */
 function tpProg(t) {
-  var done = t.games.filter(function (g) {
-    return MYRES[g.id];
-  }).length;
+  var done = t.games.filter(g => MYRES[g.id]).length;
   return [done, t.games.length];
 }
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     var b = e.target.closest('[data-df]');
     if (!b) return;
     e.stopPropagation();
@@ -125,9 +119,7 @@ document.addEventListener(
   true,
 );
 var _dl8 = V.darslar;
-V.darslar = function (a) {
-  return a && a[1] == 'm' && a[2] ? _dl8(a) : V.doyse(a);
-};
+V.darslar = a => (a && a[1] == 'm' && a[2] ? _dl8(a) : V.doyse(a));
 
 /* Profil: Creator studiyasi havolasi (250) */
 /* ---------- 09.11 (251–258): rollar = nishonlar; ro'yxatsiz fan tanlash ---------- */

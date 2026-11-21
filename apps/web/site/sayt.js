@@ -1,10 +1,8 @@
 /* doyse.uz sayt v2 (08.11.2026): skrol sahnalari, sarlavha ochilishi, qurilma qiyalanishi, jonli savol sinovi va /api?action=stats raqamlari.
    Har bo'lak o'z elementi sahifada bo'lsagina ishlaydi — bitta fayl 5 sahifaga. */
-(function () {
+(() => {
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches,
-    $ = function (i) {
-      return document.getElementById(i);
-    };
+    $ = i => document.getElementById(i);
   function cl(x) {
     return x < 0 ? 0 : x > 1 ? 1 : x;
   }
@@ -37,9 +35,9 @@
     var q = 0;
     addEventListener(
       'scroll',
-      function () {
+      () => {
         if (!q)
-          q = requestAnimationFrame(function () {
+          q = requestAnimationFrame(() => {
             q = 0;
             paint();
           });
@@ -53,8 +51,8 @@
   /* sarlavha so'zma-so'z ochiladi */
   if (!still && 'IntersectionObserver' in window) {
     var ho = new IntersectionObserver(
-      function (es) {
-        es.forEach(function (e) {
+      es => {
+        es.forEach(e => {
           if (e.isIntersecting) {
             e.target.classList.add('in');
             ho.unobserve(e.target);
@@ -63,24 +61,24 @@
       },
       { threshold: 0.2 },
     );
-    [].forEach.call(document.querySelectorAll('h1,h2'), function (t) {
+    [].forEach.call(document.querySelectorAll('h1,h2'), t => {
       var n = 0;
       (function walk(e) {
-        [].slice.call(e.childNodes).forEach(function (c) {
+        [].slice.call(e.childNodes).forEach(c => {
           if (c.nodeType == 1) {
             walk(c);
             return;
           }
           if (c.nodeType != 3 || !c.textContent.trim()) return;
           var f = document.createDocumentFragment();
-          c.textContent.split(/(\s+)/).forEach(function (w) {
+          c.textContent.split(/(\s+)/).forEach(w => {
             if (!w.trim()) {
               f.appendChild(document.createTextNode(w));
               return;
             }
             var s = el('span', 'wd');
             s.style.setProperty('--i', n++);
-            w.split('‘').forEach(function (p, i) {
+            w.split('‘').forEach((p, i) => {
               if (i) s.appendChild(el('span', 'q', '‘'));
               s.appendChild(document.createTextNode(p));
             });
@@ -102,14 +100,14 @@
   if (!still) {
     addEventListener(
       'pointermove',
-      function (e) {
+      e => {
         if (e.pointerType == 'mouse') tilt((e.clientX / innerWidth) * 2 - 1, (e.clientY / innerHeight) * 2 - 1);
       },
       { passive: true },
     );
     addEventListener(
       'deviceorientation',
-      function (e) {
+      e => {
         if (e.gamma != null) tilt(cl((e.gamma + 30) / 60) * 2 - 1, cl((e.beta - 20) / 60) * 2 - 1);
       },
       { passive: true },
@@ -121,21 +119,21 @@
     var ups = [].slice.call($('ups').children),
       st = [].slice.call(document.querySelectorAll('.st'));
     var io = new IntersectionObserver(
-      function (es) {
-        es.forEach(function (e) {
+      es => {
+        es.forEach(e => {
           if (!e.isIntersecting) return;
           var i = +e.target.dataset.i;
-          st.forEach(function (s, j) {
+          st.forEach((s, j) => {
             s.classList.toggle('on', j == i);
           });
-          ups.forEach(function (m, j) {
+          ups.forEach((m, j) => {
             m.classList.toggle('on', j == i);
           });
         });
       },
       { rootMargin: '-46% 0px -46% 0px' },
     );
-    st.forEach(function (s) {
+    st.forEach(s => {
       io.observe(s);
     });
   }
@@ -248,28 +246,28 @@
       po = $('po'),
       src = $('src'),
       board = $('board');
-    F.forEach(function (f, i) {
+    F.forEach((f, i) => {
       var b = el('button', 'chip', f.n);
       b.type = 'button';
-      b.onclick = function () {
+      b.onclick = () => {
         load(i);
       };
       chips.appendChild(b);
     });
-    var bars = function () {
-      sc.forEach(function (v, i) {
+    var bars = () => {
+      sc.forEach((v, i) => {
         document.querySelector('[data-b="' + i + '"]').style.setProperty('--v', v / 100);
         document.querySelector('[data-n="' + i + '"]').textContent = Math.round(v);
       });
     };
-    var load = function (i) {
+    var load = i => {
       cur = i;
       var f = F[i];
       picked = -1;
       done = false;
       sec = 20;
       sc = [0, 0, 0, 0];
-      [].forEach.call(chips.children, function (b, j) {
+      [].forEach.call(chips.children, (b, j) => {
         b.setAttribute('aria-pressed', j == i);
       });
       board.style.setProperty('--a', f.k);
@@ -280,11 +278,11 @@
       bo.textContent = '';
       po.textContent = '';
       src.textContent = '';
-      f.o.forEach(function (t, j) {
+      f.o.forEach((t, j) => {
         bo.appendChild(el('div', '', t));
         var b = el('button', '', t);
         b.type = 'button';
-        b.onclick = function () {
+        b.onclick = () => {
           pick(j);
         };
         po.appendChild(b);
@@ -292,46 +290,42 @@
       bars();
       go();
     };
-    var go = function () {
+    var go = () => {
       clearInterval(run);
       run = null;
       if (live && !still && !done) run = setInterval(tick, 1000);
     };
-    var tick = function () {
+    var tick = () => {
       sec--;
       $('tm').textContent = $('pt').textContent = sec;
-      sc = sc.map(function (v, i) {
-        return i == 0 ? v : Math.min(82, v + [0, 3.4, 2.8, 2.2][i] + Math.random() * 1.4);
-      });
+      sc = sc.map((v, i) => (i == 0 ? v : Math.min(82, v + [0, 3.4, 2.8, 2.2][i] + Math.random() * 1.4)));
       bars();
       if (sec <= 0) show();
     };
-    var pick = function (j) {
+    var pick = j => {
       if (done) return;
       picked = j;
-      [].forEach.call(po.children, function (b, k) {
+      [].forEach.call(po.children, (b, k) => {
         b.className = k == j ? 'me' : '';
       });
       setTimeout(show, 700);
     };
-    var show = function () {
+    var show = () => {
       if (done) return;
       done = true;
       clearInterval(run);
       run = null;
       var f = F[cur],
         good = picked == f.c;
-      [].forEach.call(bo.children, function (d, k) {
+      [].forEach.call(bo.children, (d, k) => {
         d.className = k == f.c ? 'ok' : 'off';
       });
-      [].forEach.call(po.children, function (b, k) {
+      [].forEach.call(po.children, (b, k) => {
         b.disabled = true;
         b.className = k == f.c ? 'ok' : k == picked ? 'no' : '';
       });
       sc[0] = good ? Math.min(100, Math.max.apply(0, sc) + 12) : Math.max(sc[0], 28);
-      sc = sc.map(function (v, i) {
-        return i ? Math.min(92, v + 8) : v;
-      });
+      sc = sc.map((v, i) => (i ? Math.min(92, v + 8) : v));
       bars();
       src.textContent = '';
       src.appendChild(
@@ -349,14 +343,14 @@
       src.appendChild(el('cite', '', 'Manba: ' + f.s));
       var n = el('button', 'nx', 'Keyingi fan');
       n.type = 'button';
-      n.onclick = function () {
+      n.onclick = () => {
         load((cur + 1) % F.length);
       };
       src.appendChild(n);
     };
     load(0);
     new IntersectionObserver(
-      function (e) {
+      e => {
         live = e[0].isIntersecting;
         go();
       },
@@ -369,28 +363,24 @@
     fl = $('fl'),
     narx = $('narx');
   if (nums.length || fl || narx) {
-    var fmt = function (x) {
-      return String(Math.round(x)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
-    };
+    var fmt = x => String(Math.round(x)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
     fetch('/api?action=stats')
-      .then(function (r) {
-        return r.ok ? r.json() : null;
-      })
-      .then(function (d) {
+      .then(r => (r.ok ? r.json() : null))
+      .then(d => {
         if (!d || !d.ok) return;
-        [].forEach.call(nums, function (b) {
+        [].forEach.call(nums, b => {
           var v = d.n && d.n[b.dataset.s];
           if (v > 0) {
             b.textContent = fmt(v);
             b.parentNode.hidden = false;
           }
         });
-        [].forEach.call(document.querySelectorAll('.nums'), function (w) {
+        [].forEach.call(document.querySelectorAll('.nums'), w => {
           if (w.querySelector('div:not([hidden])')) w.hidden = false;
         });
         if (fl && d.fans) {
           fl.textContent = '';
-          d.fans.forEach(function (f) {
+          d.fans.forEach(f => {
             var li = el('li'),
               i = el('i'),
               on = f.st == 'open';
@@ -422,6 +412,6 @@
             (d.p.trial ? ' Har kim bir marta ' + d.p.trial + ' kunlik bepul sinovdan foydalana oladi.' : '');
         }
       })
-      .catch(function () {});
+      .catch(() => {});
   }
 })();

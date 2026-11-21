@@ -26,13 +26,13 @@ function mdl(html) {
     o.setAttribute('role', 'dialog');
     o.setAttribute('aria-modal', 'true');
     document.body.appendChild(o);
-    o.onclick = function (e) {
+    o.onclick = e => {
       if (e.target === o || e.target.closest('[data-x]')) {
         o.classList.remove('on');
         MDLF && MDLF.focus && MDLF.focus();
       }
     };
-    o.addEventListener('keydown', function (e) {
+    o.addEventListener('keydown', e => {
       if (e.key !== 'Tab') return;
       var f = o.querySelectorAll('button,a[href],input,select,textarea');
       if (!f.length) return;
@@ -53,12 +53,12 @@ function mdl(html) {
   void o.offsetWidth;
   o.dataset.h = location.hash;
   o.classList.add('on');
-  setTimeout(function () {
+  setTimeout(() => {
     var f = o.querySelector('input,select') || o.querySelector('.md button:not(.x)') || o.querySelector('.x');
     if (f) f.focus();
   }, 30);
 } // rAF fon/webview'da to'xtaydi — oyna ochilmay qolardi (163)
-addEventListener('hashchange', function () {
+addEventListener('hashchange', () => {
   var o = $('mdl');
   if (o && o.classList.contains('on') && o.dataset.h !== location.hash) o.classList.remove('on');
 }); // 14.11: boshqa sahifaga o'tilsa oyna yopiladi
@@ -97,9 +97,7 @@ function fJoin(name) {
 function fClass() {
   mdl(
     '<h3>Yangi sinf</h3><p class="sub2">Talabalar kod yoki havola bilan qo‘shiladi.</p><form class="fm" data-f="cls"><label>Sinf nomi<input required placeholder="Masalan: 303-guruh"></label><label>Fan<select>' +
-      OPENF.map(function (f) {
-        return '<option>' + FANS[f][0] + '</option>';
-      }).join('') +
+      OPENF.map(f => '<option>' + FANS[f][0] + '</option>').join('') +
       '</select></label><div class="acts2"><button type="button" class="ghost" data-x>Bekor</button><button class="pill">Yaratish</button></div></form>',
   );
 }
@@ -107,13 +105,9 @@ function fTask() {
   var L = TP.slice(0, 15);
   mdl(
     '<h3>Topshiriq berish</h3><p class="sub2">Talabalarga bot orqali xabar boradi, natija jurnalga tushadi.</p><form class="fm" data-f="task"><label>Sinf<select>' +
-      CLS.map(function (c) {
-        return '<option>' + esc(c[0]) + '</option>';
-      }).join('') +
+      CLS.map(c => '<option>' + esc(c[0]) + '</option>').join('') +
       '</select></label><label>Mavzu va o‘yin<select>' +
-      L.map(function (t) {
-        return '<option>' + esc(t.title) + ' · Viktorina</option>';
-      }).join('') +
+      L.map(t => '<option>' + esc(t.title) + ' · Viktorina</option>').join('') +
       '</select></label><label>Muddat<input type="date" required value="2026-11-15"></label><div class="acts2"><button type="button" class="ghost" data-x>Bekor</button><button class="pill">Topshiriq berish</button></div></form>',
   );
 }
@@ -121,11 +115,7 @@ function fChapter() {
   var it = ((SNAP.games['jh-m03-quiz'] || {}).items || []).slice(0, 4);
   mdl(
     '<h3>Bob o‘qish</h3><p class="sub2">Darslikdan qisqa o‘qish, keyin 20 savollik test.</p><ul class="kons" style="margin:12px 0">' +
-      it
-        .map(function (x) {
-          return '<li>' + esc(x.e) + '</li>';
-        })
-        .join('') +
+      it.map(x => '<li>' + esc(x.e) + '</li>').join('') +
       '</ul><div class="acts2"><button type="button" class="ghost" data-x>Yopish</button><button class="pill" data-btest>20 savollik test</button></div>',
   );
 }
@@ -140,9 +130,7 @@ function fNotif() {
       ['🏆', 'Liga', 'Kumush ligasida 7-o‘rindasiz, 3 pog‘ona yuqorida Oltin zonasi'],
       ['A+', 'A+ Sertifikat', 'Ertaga 8-variant ochiladi'],
     ]
-      .map(function (x) {
-        return '<a href="#/"><i>' + x[0] + '</i><span><b>' + x[1] + '</b>' + x[2] + '</span></a>';
-      })
+      .map(x => '<a href="#/"><i>' + x[0] + '</i><span><b>' + x[1] + '</b>' + x[2] + '</span></a>')
       .join('');
     document.body.appendChild(n);
   }
@@ -170,17 +158,11 @@ function loginDone() {
 }
 function fSave() {
   var P = [];
-  Object.keys(SNAP.games).forEach(function (id) {
+  Object.keys(SNAP.games).forEach(id => {
     var g = SNAP.games[id];
     if (g && g.items)
-      g.items.forEach(function (x) {
-        if (
-          wz.items.indexOf(x.q) >= 0 &&
-          !P.some(function (y) {
-            return y.q == x.q;
-          })
-        )
-          P.push(x);
+      g.items.forEach(x => {
+        if (wz.items.indexOf(x.q) >= 0 && !P.some(y => y.q == x.q)) P.push(x);
       });
   });
   if (!P.length) {
@@ -210,7 +192,7 @@ function fSave() {
       id +
       '">O‘ynab ko‘rish</button>',
   );
-  setTimeout(function () {
+  setTimeout(() => {
     if ($('sqr') && window.QRCode)
       new QRCode($('sqr'), { text: url, width: 144, height: 144, correctLevel: QRCode.CorrectLevel.M });
   }, 60);
@@ -231,7 +213,7 @@ function fInfo(t, p, href) {
 /* «namuna» tugmalari endi ishlaydi: matnga qarab tegishli oqim */
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     var t = e.target.closest('[data-soon],[data-lgok],[data-btest]');
     if (!t) return;
     if (t.hasAttribute('data-lgok')) {
@@ -292,7 +274,7 @@ document.addEventListener(
 );
 document.addEventListener(
   'submit',
-  function (e) {
+  e => {
     var f = e.target.closest('form[data-f]');
     if (!f) return;
     e.preventDefault();
@@ -331,11 +313,11 @@ document.addEventListener(
   },
   true,
 );
-document.addEventListener('keydown', function (e) {
+document.addEventListener('keydown', e => {
   if (e.key == 'Escape') closeAll();
 });
 /* bildirishnoma paneli boshqa joy bosilsa yopilsin */
-document.addEventListener('click', function (e) {
+document.addEventListener('click', e => {
   var n = $('ntf');
   if (n && n.classList.contains('on') && !e.target.closest('.ntf,[data-soon^="Bildirishnoma"]'))
     n.classList.remove('on');

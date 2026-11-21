@@ -2,7 +2,7 @@
    Atributlar: data-act (click), data-act-in (input), data-act-ch (change), data-act-enter (keydown Enter), data-act-pd (pointerdown), data-act-tg (toggle).
    Qiymat grammatikasi (eval yo'q): fn(arg,…);fn2(…) — arg: son, 'satr', true/false/null, this, event, this.value, this.checked, this.parentNode, this.dataset.X.
    Faqat sahifaning o'z funksiyalari chaqiriladi (brauzerning native funksiyalari — fetch, open, eval va h.k. — yo'q). */
-(function () {
+(() => {
   const ARG = { true: true, false: false, null: null };
   function parse(s) {
     const out = [];

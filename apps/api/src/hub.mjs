@@ -156,7 +156,9 @@ export class RoomHub extends DurableObject {
           x: u.searchParams.get('x') || '',
           ts: Date.now(),
         });
-      L.forEach(ws => send(ws, m));
+      L.forEach(ws => {
+        send(ws, m);
+      });
       return Response.json({ n: L.length });
     }
     if (u.pathname === '/rcst') return Response.json({ dk: dks().length, s: this.dkst || null, ts: this.dkts || 0 });
@@ -277,7 +279,9 @@ export class RoomHub extends DurableObject {
     this.tChg = setTimeout(
       () => {
         const s = JSON.stringify({ t: 'chg', k: kind });
-        this.sockets('t').forEach(ws => send(ws, s));
+        this.sockets('t').forEach(ws => {
+          send(ws, s);
+        });
       },
       kind === 'state' ? 40 : 250,
     );
@@ -305,7 +309,9 @@ export class RoomHub extends DurableObject {
       const st = await PUBLIC_ROOM.st(S, { room: this.code, lang });
       if (lang === 'uz') uz = st;
       const msg = JSON.stringify({ t: 'st', d: st });
-      list.forEach(ws => send(ws, msg));
+      list.forEach(ws => {
+        send(ws, msg);
+      });
     }
     if (views.length) await this.boardTo(views, S, uz && { ...uz }); // v33: doska — umumiy holat + javoblar soni, poyga, TOP-5
     count('wsb');
@@ -315,7 +321,9 @@ export class RoomHub extends DurableObject {
     await this.ensureCode();
     await this.groups(S);
     const m = JSON.stringify({ t: 'bd', d: await boardState(S, this.code, st) });
-    list.forEach(ws => send(ws, m));
+    list.forEach(ws => {
+      send(ws, m);
+    });
   }
   // Keyingi taymer: savol muddati (javob ochiladi) yoki server boshqaradigan xonada — keyingi savol (src/sem33.mjs dueOf)
   async arm(S = this.store()) {
@@ -342,7 +350,9 @@ export class RoomHub extends DurableObject {
     const P = await people(S, r);
     if (T.length) {
       const m = JSON.stringify({ t: 'ba', q: P.oid, n: P.ans, of: P.act });
-      T.forEach(ws => send(ws, m));
+      T.forEach(ws => {
+        send(ws, m);
+      });
     }
     if (drv && P.all) {
       const wait = (r.oa || 0) + EARLY - Date.now();

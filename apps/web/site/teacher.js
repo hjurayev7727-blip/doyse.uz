@@ -528,7 +528,7 @@ async function tvReport(send) {
 }
 function tvRepHTML() {
   const R = TV.rep;
-  let h =
+  const h =
     '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h2 style="margin:0">📋 Kunlik hisobot</h2><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">' +
     '<input type="date" value="' +
     esc(TV.repDay) +

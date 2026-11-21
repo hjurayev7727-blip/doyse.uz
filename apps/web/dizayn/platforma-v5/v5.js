@@ -2,7 +2,7 @@
    STATS — prod /api?action=stats (build vaqtida olingan haqiqiy umumiy raqamlar). Shaxsiy raqamlar — namuna. */
 var NM = '<span class="nm">namuna</span>';
 /* karta: kam ma'lumot (nom, fan, natija); statistika ustiga borganda (95-qaror) */
-gk = function (g, opt) {
+gk = (g, opt) => {
   opt = opt || {};
   var s = st(g),
     b = guest ? null : myBest(g);
@@ -60,7 +60,7 @@ var AV = null;
 function tfmt(s) {
   return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
 }
-setInterval(function () {
+setInterval(() => {
   var e = $('avt');
   if (e && AV) {
     AV.t = Math.max(0, AV.t - 1);
@@ -68,9 +68,7 @@ setInterval(function () {
   }
 }, 1000);
 function playRandom(lbl) {
-  var L = D.filter(function (g) {
-      return g.type == 'quiz';
-    }),
+  var L = D.filter(g => g.type == 'quiz'),
     g = L[Math.floor(Math.random() * L.length)];
   CUR = { fan: g.fan, t: g.t };
   toast(lbl);
@@ -138,20 +136,20 @@ var JK = ['#F2786B', '#868074', '#E9B44C', '#14A38B'],
   JS = ['▲', '◆', '●', '■'];
 var jd = { on: false, cur: 0, sec: 20, run: null, picked: -1, done: false, sc: [0, 0, 0, 0] };
 var smode = 'kod';
-V.seminar = function () {
+V.seminar = () => {
   clearInterval(jd.run);
   if (smode == 'doska')
     return (
       '<div class="hd"><h2>Jonli seminar</h2><button class="ghost" data-smode="kod">← Chiqish</button></div><section class="jd"><div class="jdch">' +
-      JF.map(function (f, i) {
-        return '<button data-jf="' + i + '" aria-pressed="' + (jd.cur == i) + '">' + f.n + '</button>';
-      }).join('') +
+      JF.map((f, i) => '<button data-jf="' + i + '" aria-pressed="' + (jd.cur == i) + '">' + f.n + '</button>').join(
+        '',
+      ) +
       '</div><div class="jds"><div class="jdb" id="jdb"><div class="jdi"><div class="jdl"><div class="jdh"><b></b><span id="jdn"></span> · 301-guruh' +
       NM +
       '</div><div class="jdq" id="jdq"></div><div class="jdo" id="jdo"></div></div><div class="jdside"><div class="jdt"><span id="jdtm">20</span><small>soniya</small></div>' +
       ['Sizning jamoa', 'QALQON', 'LOGOS', 'SIGMA']
-        .map(function (n, i) {
-          return (
+        .map(
+          (n, i) =>
             '<div class="jtm' +
             (i ? '' : ' jme') +
             '"><span>' +
@@ -160,15 +158,14 @@ V.seminar = function () {
             i +
             '">0</b></span><i><u data-jb="' +
             i +
-            '"></u></i></div>'
-          );
-        })
+            '"></u></i></div>',
+        )
         .join('') +
       '</div></div></div><div class="jph"><div class="ps"><div class="jpi"><small><span>Javob bering</span><span id="jpt">20</span></small><p id="jpq"></p><div id="jpo" style="display:grid;gap:2.4cqw"></div></div></div></div></div><div class="jdsrc" id="jds"></div></section>'
     );
   if (smode == 'xona') {
     var code = 'K7Q2X';
-    setTimeout(function () {
+    setTimeout(() => {
       var q = $('rqr');
       if (q && window.QRCode)
         new QRCode(q, {
@@ -179,7 +176,7 @@ V.seminar = function () {
         });
       var p = $('ppl'),
         i = 0;
-      var t = setInterval(function () {
+      var t = setInterval(() => {
         if (!$('ppl') || i >= NAMES.length) {
           clearInterval(t);
           return;
@@ -192,9 +189,7 @@ V.seminar = function () {
       '<div class="hd"><h2>Xona ochildi</h2><button class="ghost" data-smode="kod">← Orqaga</button></div><section class="room"><div><span class="tag">Jinoyat tarkibi: obyekt · Viktorina</span><h2 class="cap" style="font-size:clamp(34px,3.4vw,48px);margin-top:8px">Kodni kiriting</h2><div class="code">' +
       code
         .split('')
-        .map(function (c) {
-          return '<span>' + c + '</span>';
-        })
+        .map(c => '<span>' + c + '</span>')
         .join('') +
       '</div><p style="color:#B7C9C1">doyse.uz → Seminar yoki Telegram ilovasida kod kiritiladi. Qo‘shilganlar: <b id="pcnt" style="color:#F5E7C6">0</b>' +
       NM +
@@ -203,11 +198,7 @@ V.seminar = function () {
   }
   return (
     '<div class="joinb"><div><h2>Seminarga kirish</h2><p>Ustoz doskada ko‘rsatgan 5 belgili kodni kiriting yoki QR ni telefon kamerasi bilan skanerlang.</p></div><div class="codein" id="codein">' +
-    [0, 1, 2, 3, 4]
-      .map(function () {
-        return '<input maxlength="1" aria-label="kod belgisi">';
-      })
-      .join('') +
+    [0, 1, 2, 3, 4].map(() => '<input maxlength="1" aria-label="kod belgisi">').join('') +
     '</div></div>' +
     '<div class="hd"><h2>Ustoz uchun</h2></div><div class="cls"><div class="cs2 gl"><span class="tag">Jonli seminar</span><b style="margin-top:6px">Doskada o‘yin</b><p class="sub2" style="margin:6px 0 12px">O‘yinni tanlang — ekranda doska, katta QR va kod; talabalar telefondan jamoa bo‘lib javob beradi.</p><button class="pill sm" data-smode="xona">Seminar ochish</button></div><div class="cs2 gl"><span class="tag" style="--c:#999389">Sinab ko‘rish</span><b style="margin-top:6px">Jonli doska namunasi</b><p class="sub2" style="margin:6px 0 12px">Doska va talaba telefoni yonma-yon: javob bering, jamoalar poygasini ko‘ring.</p><button class="ghost" data-smode="doska">Ochish</button></div><div class="cs2 gl"><span class="tag" style="--c:#F5B83D">Masofaviy</span><b style="margin-top:6px">Ro‘yxatsiz kirish</b><p class="sub2" style="margin:6px 0 12px">Talaba qisqa havola orqali faqat ismi bilan kiradi.</p><a class="ghost" href="/panel">Ustoz paneli</a></div></div>' +
     '<div class="hd"><h2>Bugungi seminarlar' +
@@ -218,7 +209,7 @@ V.seminar = function () {
       ['302-guruh', 'Jinoyatda ishtirokchilik', '13:00', 'jh-m08', 'Hozir', 'wt'],
       ['Konstitutsiya to‘garagi', 'Xalq hokimiyatchiligi', '16:00', 'kh-k04', 'Kutilmoqda', 'wt'],
     ]
-      .map(function (x) {
+      .map(x => {
         var t = TPK[x[3]];
         return (
           '<div class="tp2" style="grid-template-columns:96px 1fr auto"><img src="' +
@@ -255,37 +246,29 @@ function jdLoad(i) {
   $('jpq').textContent = f.q;
   $('jdtm').textContent = $('jpt').textContent = 20;
   $('jds').textContent = '';
-  [].forEach.call(document.querySelectorAll('[data-jf]'), function (x) {
+  [].forEach.call(document.querySelectorAll('[data-jf]'), x => {
     x.setAttribute('aria-pressed', +x.dataset.jf == i);
   });
-  $('jdo').innerHTML = f.o
-    .map(function (o, j) {
-      return '<div style="--k:' + JK[j] + '">' + JS[j] + ' ' + esc(o) + '</div>';
-    })
-    .join('');
+  $('jdo').innerHTML = f.o.map((o, j) => '<div style="--k:' + JK[j] + '">' + JS[j] + ' ' + esc(o) + '</div>').join('');
   $('jpo').innerHTML = f.o
-    .map(function (o, j) {
-      return '<button data-jp="' + j + '" style="--k:' + JK[j] + '">' + JS[j] + ' ' + esc(o) + '</button>';
-    })
+    .map((o, j) => '<button data-jp="' + j + '" style="--k:' + JK[j] + '">' + JS[j] + ' ' + esc(o) + '</button>')
     .join('');
   jdBars();
   clearInterval(jd.run);
-  jd.run = setInterval(function () {
+  jd.run = setInterval(() => {
     if (!$('jdb')) {
       clearInterval(jd.run);
       return;
     }
     jd.sec--;
     $('jdtm').textContent = $('jpt').textContent = jd.sec;
-    jd.sc = jd.sc.map(function (v, k) {
-      return k == 0 ? v : Math.min(82, v + [0, 3.4, 2.8, 2.2][k] + Math.random() * 1.4);
-    });
+    jd.sc = jd.sc.map((v, k) => (k == 0 ? v : Math.min(82, v + [0, 3.4, 2.8, 2.2][k] + Math.random() * 1.4)));
     jdBars();
     if (jd.sec <= 0) jdShow();
   }, 1000);
 }
 function jdBars() {
-  jd.sc.forEach(function (v, i) {
+  jd.sc.forEach((v, i) => {
     var u = document.querySelector('[data-jb="' + i + '"]'),
       n = document.querySelector('[data-jn="' + i + '"]');
     if (u) u.style.setProperty('--v', v / 100);
@@ -298,10 +281,10 @@ function jdShow() {
   clearInterval(jd.run);
   var f = JF[jd.cur],
     good = jd.picked == f.c;
-  [].forEach.call($('jdo').children, function (d, k) {
+  [].forEach.call($('jdo').children, (d, k) => {
     d.className = k == f.c ? 'ok' : 'off';
   });
-  [].forEach.call($('jpo').children, function (b, k) {
+  [].forEach.call($('jpo').children, (b, k) => {
     b.disabled = true;
     b.className = k == f.c ? 'ok' : k == jd.picked ? 'no' : '';
   });
@@ -335,12 +318,12 @@ function flyCoin(x, y, txt) {
   e.style.top = y + 'px';
   document.body.appendChild(e);
   var r = c.getBoundingClientRect();
-  requestAnimationFrame(function () {
+  requestAnimationFrame(() => {
     e.style.transform =
       'translate(' + (r.left + r.width / 2 - x) + 'px,' + (r.top + r.height / 2 - y) + 'px) scale(.6)';
     e.style.opacity = '.2';
   });
-  setTimeout(function () {
+  setTimeout(() => {
     e.remove();
     if (!guest && !txt) {
       ME.coin += 10;
@@ -351,7 +334,7 @@ function flyCoin(x, y, txt) {
 }
 function fx() {
   var still2 = still || document.documentElement.classList.contains('lite');
-  [].forEach.call(document.querySelectorAll('.cnt'), function (b) {
+  [].forEach.call(document.querySelectorAll('.cnt'), b => {
     var to = +b.dataset.to,
       t0 = performance.now();
     if (still2 || !to) {
@@ -360,14 +343,14 @@ function fx() {
     }
     (function f(t) {
       var k = Math.min(1, (t - t0) / 1100);
-      b.textContent = fmt(to * (1 - Math.pow(1 - k, 3)));
+      b.textContent = fmt(to * (1 - (1 - k) ** 3));
       if (k < 1) requestAnimationFrame(f);
     })(t0);
   });
   if (still2) return;
   var ho = new IntersectionObserver(
-    function (es) {
-      es.forEach(function (e) {
+    es => {
+      es.forEach(e => {
         if (e.isIntersecting) {
           e.target.classList.add('in');
           ho.unobserve(e.target);
@@ -376,19 +359,19 @@ function fx() {
     },
     { threshold: 0.15 },
   );
-  [].forEach.call(document.querySelectorAll('#vw .cap,#vw>.hd:first-child h2'), function (t) {
+  [].forEach.call(document.querySelectorAll('#vw .cap,#vw>.hd:first-child h2'), t => {
     if (t.dataset.sp) return;
     t.dataset.sp = 1;
     var n = 0;
     (function walk(e) {
-      [].slice.call(e.childNodes).forEach(function (c) {
+      [].slice.call(e.childNodes).forEach(c => {
         if (c.nodeType == 1) {
           walk(c);
           return;
         }
         if (c.nodeType != 3 || !c.textContent.trim()) return;
         var fr = document.createDocumentFragment();
-        c.textContent.split(/(\s+)/).forEach(function (w) {
+        c.textContent.split(/(\s+)/).forEach(w => {
           if (!w.trim()) {
             fr.appendChild(document.createTextNode(w));
             return;
@@ -404,7 +387,7 @@ function fx() {
     else ho.observe(t);
   });
 }
-new MutationObserver(function () {
+new MutationObserver(() => {
   fx();
   if ($('jdb') && !jd.on) {
     jd.on = true;
@@ -414,7 +397,7 @@ new MutationObserver(function () {
 }).observe($('vw'), { childList: true });
 addEventListener(
   'scroll',
-  function () {
+  () => {
     var d = document.documentElement;
     d.style.setProperty('--sy', (((scrollY / Math.max(1, d.scrollHeight - innerHeight)) * 4) % 1).toFixed(3));
     var h = document.querySelector('.h5');
@@ -424,10 +407,10 @@ addEventListener(
 );
 document.addEventListener(
   'pointermove',
-  function (e) {
+  e => {
     if (e.pointerType != 'mouse') return;
     var g = e.target.closest && e.target.closest('.gk');
-    document.querySelectorAll('.gk[style*="--rx"]').forEach(function (x) {
+    document.querySelectorAll('.gk[style*="--rx"]').forEach(x => {
       if (x != g) {
         x.style.removeProperty('--rx');
         x.style.removeProperty('--ry');
@@ -443,17 +426,13 @@ document.addEventListener(
   },
   { passive: true },
 );
-document.addEventListener('input', function (e) {
+document.addEventListener('input', e => {
   if (!e.target.closest('#codein')) return;
   var I2 = [].slice.call(document.querySelectorAll('#codein input')),
     i = I2.indexOf(e.target);
   e.target.value = e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
   if (e.target.value && I2[i + 1]) I2[i + 1].focus();
-  if (
-    I2.every(function (x) {
-      return x.value;
-    })
-  ) {
+  if (I2.every(x => x.value)) {
     toast('Seminar topildi: 301-guruh (namuna)');
     smode = 'doska';
     route();
@@ -461,7 +440,7 @@ document.addEventListener('input', function (e) {
 });
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     var t = e.target.closest(
       '[data-smode],[data-jf],[data-jp],[data-aa],[data-anav],[data-afin],[data-ablits],[data-akun]',
     );
@@ -481,7 +460,7 @@ document.addEventListener(
     if (d.jp != null) {
       if (jd.done) return;
       jd.picked = +d.jp;
-      [].forEach.call($('jpo').children, function (b, k) {
+      [].forEach.call($('jpo').children, (b, k) => {
         b.style.outline = k == jd.picked ? '3px solid #fff' : '';
       });
       setTimeout(jdShow, 600);

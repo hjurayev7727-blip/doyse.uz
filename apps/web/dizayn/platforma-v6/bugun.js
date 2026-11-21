@@ -1,6 +1,6 @@
 /* 20.11 (egasi polli): kirgan foydalanuvchi Boshi — «Yo'l xaritasi» (21.11): salom + seriya/coin, bugungi qadam, 4 bekatli yo'l (Sertifikat, Fanlar, Kurslar, Studiya).
    Mehmon Boshi (reklama, wow17.js) o'zgarmaydi. Ma'lumot: v33.home (Mini App bilan bir xil). */
-(function () {
+(() => {
   let BG = null,
     BGL = 0;
   function load() {

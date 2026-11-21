@@ -14,7 +14,7 @@
 //     normalizatsiyasi o'zgarmaydi. Faqat duel bosqichining barcha savollari ochilgandan keyin (o.duel = {s, seed}).
 //   * v33: seminar yordami (log kind='help', a={k:'50'|'hint'}): 50/50 bilan berilgan javob bali ko'pi bilan 50% (HELP50 = 0,5 —
 //     to'g'ri × 0,5, tezlik bonusi ham); to'g'ri javoblar soni (ok) va jamoa/guruh foizi o'zgarmaydi. Maslahat balga ta'sir qilmaydi.
-(function (G) {
+(G => {
   const STG = ['a', 'b', 'c', 'd', 'z'],
     HELP50 = 0.5,
     MAXP = 20,

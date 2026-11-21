@@ -498,7 +498,9 @@ function w17Mount() {
       clearInterval(t);
       clearTimeout(t);
     });
-    O.forEach(o => o.disconnect());
+    O.forEach(o => {
+      o.disconnect();
+    });
   };
   w17Off = off;
   const alive = () => host.isConnected || (off(), false);
@@ -516,7 +518,9 @@ function w17Mount() {
   const setScene = i => {
     if (story.dataset.scene === i) return;
     story.dataset.scene = i;
-    ofs.forEach(el => el.classList.toggle('on', el.dataset.of === i));
+    ofs.forEach(el => {
+      el.classList.toggle('on', el.dataset.of === i);
+    });
   };
   const so = new IntersectionObserver(
     es =>
@@ -525,7 +529,9 @@ function w17Mount() {
       }),
     { rootMargin: '-45% 0px -45% 0px' },
   );
-  $$('.scene,.hero,.end').forEach(s => so.observe(s));
+  $$('.scene,.hero,.end').forEach(s => {
+    so.observe(s);
+  });
   O.push(so);
   const watch = (el, fn) => {
     const o = new IntersectionObserver(es => fn(es[0].isIntersecting), { threshold: 0.35 });
@@ -708,7 +714,9 @@ function w17Mount() {
     clearInterval(tyT);
     const gen = board.querySelectorAll('.gen li'),
       done = board.querySelector('.ai .done');
-    gen.forEach(l => l.classList.remove('in'));
+    gen.forEach(l => {
+      l.classList.remove('in');
+    });
     done.classList.remove('in');
     if (RM) {
       typ.textContent = TOPIC;
@@ -720,14 +728,18 @@ function w17Mount() {
       typ.textContent = TOPIC.slice(0, ++n);
       if (n < TOPIC.length) return;
       clearInterval(tyT);
-      gen.forEach((l, i) => T.push(setTimeout(() => l.classList.add('in'), 350 + i * 420)));
+      gen.forEach((l, i) => {
+        T.push(setTimeout(() => l.classList.add('in'), 350 + i * 420));
+      });
       T.push(setTimeout(() => done.classList.add('in'), 350 + gen.length * 420 + 200));
     }, 48);
     T.push(tyT);
   };
   const show = i => {
     board.dataset.p = i;
-    tabs.forEach((t, k) => t.setAttribute('aria-selected', k === i));
+    tabs.forEach((t, k) => {
+      t.setAttribute('aria-selected', k === i);
+    });
     board.classList.remove('run', 'still');
     void board.offsetWidth;
     if (RM || !bOn) {
@@ -752,7 +764,9 @@ function w17Mount() {
     }
     show((+board.dataset.p + 1) % 4);
   }
-  tabs.forEach(t => t.addEventListener('click', () => show(+t.dataset.t)));
+  tabs.forEach(t => {
+    t.addEventListener('click', () => show(+t.dataset.t));
+  });
   board.addEventListener('pointerenter', () => {
     bHold = true;
   });

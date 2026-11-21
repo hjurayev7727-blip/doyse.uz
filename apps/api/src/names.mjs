@@ -58,7 +58,7 @@ export function translit(s) {
       out += ch;
       continue;
     }
-    if (lo === 'е' && (i === 0 || /[\s\-]/.test(t[i - 1]) || VOW.includes(t[i - 1].toLowerCase()))) m = 'ye';
+    if (lo === 'е' && (i === 0 || /[\s-]/.test(t[i - 1]) || VOW.includes(t[i - 1].toLowerCase()))) m = 'ye';
     out += up && m ? m[0].toUpperCase() + m.slice(1) : m;
   }
   return out;
@@ -66,7 +66,7 @@ export function translit(s) {
 
 // Yagona ko'rinish: lotin, tutuq belgilari (o‘ g‘ o' o` -> oʻ gʻ), har so'z bosh harf bilan
 export function canonName(s) {
-  let n = translit(s)
+  const n = translit(s)
     .replace(/([oOgG])[‘’'`ʼ]/g, '$1ʻ')
     .replace(/[‘’`]/g, 'ʼ')
     .replace(/\s+/g, ' ')

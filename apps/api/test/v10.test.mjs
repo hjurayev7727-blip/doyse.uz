@@ -722,5 +722,7 @@ ok(cnt === 1, "eski kalit o'chirildi", cnt);
 }
 
 console.log(pass + " o'tdi, " + fails.length + ' xato');
-fails.forEach(f => console.log(' ✗ ' + f));
+fails.forEach(f => {
+  console.log(' ✗ ' + f);
+});
 process.exit(fails.length ? 1 : 0);

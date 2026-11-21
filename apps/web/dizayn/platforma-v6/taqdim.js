@@ -180,7 +180,9 @@
       g.strokeStyle = col;
       g.lineWidth = Math.max(3, c.width / 260);
       g.beginPath();
-      P.forEach(([x, y], i) => (i ? g.lineTo(x * c.width, y * c.height) : g.moveTo(x * c.width, y * c.height)));
+      P.forEach(([x, y], i) => {
+        i ? g.lineTo(x * c.width, y * c.height) : g.moveTo(x * c.width, y * c.height);
+      });
       g.stroke();
     }
   }

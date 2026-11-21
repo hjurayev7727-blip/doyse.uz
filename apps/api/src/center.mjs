@@ -2,7 +2,7 @@
 // JK kartochkalari, sertifikat, haftalik musobaqa, jonli duel, referal havolasi.
 import { onFO } from './fo.mjs';
 import { fmtSrc } from './manba.mjs';
-import { now, rnd, str, dayTK, rateOk, miniUrl } from './util.mjs';
+import { now, rnd, dayTK, rateOk, miniUrl } from './util.mjs';
 import { QZ as QZ0, CARDS } from './quiz_data.mjs';
 import { DQ } from './darslik_data.mjs';
 // 13.10 (QARORLAR-QUIZ-NURPAY 15): kunlik ish, duel — eski quiz + darslik banki (manba matni to'liq — fmtSrc emas)
@@ -203,13 +203,17 @@ const G_TS = [],
   G_JF = [],
   G_DU = []; // o'yin banki — barcha mavzulardan, barqaror tartibda
 for (const [m, g] of Object.entries(GAMES).sort()) {
-  (g.tasnif || []).forEach(set =>
-    set.cards.forEach(c => G_TS.push({ ttl: set.title, cats: set.cats, t: c.t, c: c.c, s: c.s })),
-  );
+  (g.tasnif || []).forEach(set => {
+    set.cards.forEach(c => {
+      G_TS.push({ ttl: set.title, cats: set.cats, t: c.t, c: c.c, s: c.s });
+    });
+  });
   (g.juft || []).forEach(j => {
     if (j.pairs?.length === 4) G_JF.push(j);
   });
-  (g.duel || []).forEach(d => G_DU.push(d));
+  (g.duel || []).forEach(d => {
+    G_DU.push(d);
+  });
 }
 const fs_ = s => (s ? { s: fmtSrc(s, 'uz') } : {});
 const vMc = (q, r) => {
@@ -346,7 +350,9 @@ export const PUBLIC_HUB = {
         .bind(w.pk),
       S.db.prepare(`SELECT k, v FROM kv WHERE k IN (${kk.map(() => '?').join(',')})`).bind(...kk),
     ]);
-    kk.forEach(k => S.cache.set(k, undefined));
+    kk.forEach(k => {
+      S.cache.set(k, undefined);
+    });
     for (const r of kvr.results) S.put(r.k, r.v);
     const st = await streakOf(S, w.pk, str.results),
       sc = await scoreOf(S, w.pk, [sp.results[0], sa.results[0], ss.results[0]]),

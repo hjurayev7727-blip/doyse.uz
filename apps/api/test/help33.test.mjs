@@ -186,5 +186,7 @@ ok(pa && pb && pb[2] - pa[2] >= 3, '50/50 bilan bal kamroq (≤ 50%)', [pa, pb])
 
 srv.close();
 console.log(`\n${pass} o'tdi, ${fails.length} xato`);
-fails.forEach(f => console.log('  ✗', f));
+fails.forEach(f => {
+  console.log('  ✗', f);
+});
 process.exit(fails.length ? 1 : 0);

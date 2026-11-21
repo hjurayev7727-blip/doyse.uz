@@ -4,34 +4,26 @@ var CQ = null,
 function cqLoad() {
   if (CQL) return;
   CQL = 1;
-  var G = D.filter(function (g) {
-    return g.type == 'quiz' && OPENF.indexOf(g.fan) >= 0;
-  });
+  var G = D.filter(g => g.type == 'quiz' && OPENF.indexOf(g.fan) >= 0);
   if (!G.length) {
     CQL = 0;
     return;
   }
   var g = G[Math.floor(Math.random() * G.length)];
   fetch('/api?action=oyin&id=' + encodeURIComponent(g.id))
-    .then(function (r) {
-      return r.json();
-    })
-    .then(function (x) {
-      var L = (x.items || []).filter(function (i) {
-        return i.o && i.o.length >= 2 && i.o.length <= 4 && i.q.length <= 190;
-      });
+    .then(r => r.json())
+    .then(x => {
+      var L = (x.items || []).filter(i => i.o && i.o.length >= 2 && i.o.length <= 4 && i.q.length <= 190);
       if (!L.length) {
         CQL = 0;
         return;
       }
-      L.sort(function (a, b) {
-        return b.q.length - a.q.length;
-      });
+      L.sort((a, b) => b.q.length - a.q.length);
       var it = L[Math.floor(Math.random() * Math.min(3, L.length))];
       CQ = { g: g, it: it, a: null, no: 100 + Math.floor(Math.random() * 900) };
       if (/^(#\/?)?$/.test(location.hash)) route();
     })
-    .catch(function () {
+    .catch(() => {
       CQL = 0;
     });
 }
@@ -49,9 +41,7 @@ function caseHtml() {
     a = CQ.a,
     ok = a != null && a === it.c,
     t = TPK[CQ.g.fan + '-' + CQ.g.t],
-    fn = (STATS.fans || []).filter(function (f) {
-      return f.id == CQ.g.fan;
-    })[0];
+    fn = (STATS.fans || []).filter(f => f.id == CQ.g.fan)[0];
   var h =
     '<div class="case10' +
     (a != null ? (ok ? ' ok' : ' no') : '') +
@@ -64,7 +54,7 @@ function caseHtml() {
     esc(it.q) +
     '</p><div class="op10">' +
     it.o
-      .map(function (o, i) {
+      .map((o, i) => {
         var cl = a == null ? '' : i === it.c ? ' c' : i === a ? ' w' : ' d';
         if (a == null && i === CQ.h) cl = ' w';
         return (
@@ -106,7 +96,7 @@ function caseHtml() {
 }
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     var b = e.target.closest('[data-cq]');
     if (b && CQ && CQ.a == null) {
       e.stopPropagation();
@@ -137,7 +127,7 @@ document.addEventListener(
       CQ = null;
       CQL = 0;
       cqLoad();
-      var c = document.querySelector('.case10');
+      c = document.querySelector('.case10');
       if (c) c.outerHTML = caseHtml();
     }
   },

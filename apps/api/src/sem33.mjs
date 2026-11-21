@@ -65,7 +65,9 @@ for (const A of ARENAS) {
   const K = A.K || [],
     byT = {},
     G = (GEN[A.id] = { Y: [], T: [], J: [] });
-  K.forEach((c, i) => (byT[c.t] = byT[c.t] || []).push(i));
+  K.forEach((c, i) => {
+    (byT[c.t] = byT[c.t] || []).push(i);
+  });
   const blk = Object.fromEntries(blocks(A).flatMap(b => b.map(t => [t, b])));
   K.forEach((c, i) => {
     // ☄️ Atamalar yomg'iri: ta'rif ko'rsatiladi — 4 atamadan to'g'risi (chalg'ituvchilar — avval shu mavzudan)
@@ -473,7 +475,9 @@ export function buildPlan(fan, mid, tp, P, given = {}, hide = []) {
     let ids = fk === 'jh' ? jhIds(mid, x.k, x.n, used, given[x.k], x.ts) : arIds(A, tp, x.k, x.n, used);
     if (x.k === 'D') ids = ids.slice(0, ids.length - (ids.length % 3)); // 22.10: Duel — raund 3 savoldan (bankda kam bo'lsa raund kamayadi)
     if (!ids.length) continue;
-    ids.forEach(id => used.add(id));
+    ids.forEach(id => {
+      used.add(id);
+    });
     plan[slot] = x.k;
     stages[slot] = ids;
     if (slot !== 'z') i++;
@@ -1294,7 +1298,7 @@ function helpPlan(q, kind) {
   const low = x =>
     String(x)
       .toLowerCase()
-      .replace(/[\[\]ʻʼ'‘’`]/g, '');
+      .replace(/[[\]ʻʼ'‘’`]/g, '');
   if (ttl && !(right && (low(ttl).includes(low(right)) || new RegExp('(^|\\D)' + art + '(\\D|$)').test(right))))
     return { hint: '💡 JK ' + art + '-modda — «' + ttl + '». Shu modda mazmunini eslang.' };
   return wrong.length >= 2 && q.typ !== 'tf'

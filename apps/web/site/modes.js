@@ -513,7 +513,7 @@ function homeExtras() {
       } catch (e) {}
   });
 }
-(function () {
+(() => {
   const st = document.createElement('style');
   st.textContent =
     '.premB{display:inline-block;margin:0 0 10px;padding:6px 12px;border-radius:99px;background:rgba(245,184,61,.12);border:1px solid rgba(245,184,61,.45);color:var(--gold);font-weight:800;font-size:12.5px;cursor:pointer}.nxC{margin-bottom:12px}';

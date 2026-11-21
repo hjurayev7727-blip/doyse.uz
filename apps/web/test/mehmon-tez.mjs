@@ -19,7 +19,7 @@ for (const [hash, mob] of [
   await p.route('**/*', r => {
     const u = new URL(r.request().url());
     if (u.pathname.startsWith('/api')) return r.fulfill({ status: 200, contentType: 'application/json', body: '{}' });
-    let f = path.join(SITE, u.pathname === '/' ? 'index.html' : u.pathname);
+    const f = path.join(SITE, u.pathname === '/' ? 'index.html' : u.pathname);
     if (!existsSync(f)) return r.fulfill({ status: 404, body: '' });
     const t =
       {

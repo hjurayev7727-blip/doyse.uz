@@ -432,7 +432,10 @@ export const ADMIN_GROUP = {
       if (o && n && o !== n && old.includes(o) && teams.includes(n) && !teams.includes(o)) ren[o] = n;
     for (const t of teams) delete ren[t]; // qayta ishlatilgan nom — endi o'zi jamoa
     const keys = Object.keys(ren);
-    if (keys.length > 60) keys.slice(0, keys.length - 60).forEach(k => delete ren[k]);
+    if (keys.length > 60)
+      keys.slice(0, keys.length - 60).forEach(k => {
+        delete ren[k];
+      });
     c.teams = teams;
     c.ren = ren;
     if (c.openT) {

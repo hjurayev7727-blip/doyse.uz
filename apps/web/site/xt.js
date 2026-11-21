@@ -1,7 +1,7 @@
 /* DOYSE v6 «X — Seminar markazi» — talaba ekranlari (dizayn/v6f/toplam.html, X-toplam.png). Oxirgi skript: mavjud funksiyalar ustiga yoziladi,
    API chaqiruvlari va ma'lumot oqimi o'zgarmaydi. Bosh: jonli seminar + haftalik musobaqa, fanlar dastasi, guvohnoma. Tayyorlov: dasta → missiyalar (5 bosqich belgisi).
    Profil: guvohnoma, 9 unvon, 11 nishon. Mashq javobi — Doysecha bilan pastki varaq. Kerakli yadro: x.js (IC, XL, XD, xToast, xSheet, xConfirm). */
-(function () {
+(() => {
   const $ = id => document.getElementById(id),
     E = s =>
       String(s == null ? '' : s).replace(
@@ -103,7 +103,7 @@
   } // img: v30 ning «#navIn .v3Em svg path» rang qoidalari tegmaydi
 
   /* ---------- Telegram paneli X fonida ---------- */
-  window.v3Theme = function () {
+  window.v3Theme = () => {
     try {
       if (TGW && TGW.initData) {
         document.documentElement.classList.toggle('dk', TGW.colorScheme === 'dark');
@@ -145,7 +145,7 @@
       ' kun</button>'
     );
   };
-  window.v3TopPaint = function () {
+  window.v3TopPaint = () => {
     const h = $('homeA');
     if (!h || !ME) return;
     let t = $('v3Top');
@@ -223,7 +223,7 @@
   }
 
   /* Dars tabi: yagona seminar kartasi (jonli bo'lsa «Kirish», bo'lmasa keyingi mavzu) — xona kodi maydoni talaba.html renderCls da shu kartaning ichida */
-  window.xClsHero = function () {
+  window.xClsHero = () => {
     const live = window.XLIVE || '',
       M = typeof MISSIONS !== 'undefined' ? MISSIONS : [],
       O = typeof OPEN !== 'undefined' ? OPEN : [];
@@ -281,7 +281,7 @@
     return { PX, name: r[1], idx: RANKS.indexOf(r), next };
   }
   /* Bosh sahifa */
-  window.centerPaint = function () {
+  window.centerPaint = () => {
     const c = $('center');
     if (!c) return;
     const s = (typeof CST !== 'undefined' && CST) || {};
@@ -409,7 +409,7 @@
       '</span></div>'
     );
   }
-  window.renderPath = function () {
+  window.renderPath = () => {
     const el = $('path');
     if (!el) return;
     const nOpen = MISSIONS.filter(m => OPEN.includes(m.id)).length;
@@ -475,19 +475,18 @@
         '</button>';
     });
     el.innerHTML = h + '</div>';
-    el.querySelectorAll('.xms').forEach(
-      b =>
-        (b.onclick = () => {
-          const id = b.dataset.m;
-          if (OPEN.includes(id)) {
-            xHap('light');
-            openSheet(id);
-          } else {
-            xHap('warning');
-            xToast('Bu missiyani ustoz seminarda ochadi');
-          }
-        }),
-    );
+    el.querySelectorAll('.xms').forEach(b => {
+      b.onclick = () => {
+        const id = b.dataset.m;
+        if (OPEN.includes(id)) {
+          xHap('light');
+          openSheet(id);
+        } else {
+          xHap('warning');
+          xToast('Bu missiyani ustoz seminarda ochadi');
+        }
+      };
+    });
     hdr();
     centerCard();
   };
@@ -565,7 +564,7 @@
     return r;
   };
   // jonlar — SVG yuraklar (emoji emas)
-  window.livesTxt = function () {
+  window.livesTxt = () => {
     if (G && G.review) return '';
     return '';
   };
@@ -710,7 +709,7 @@
   };
 
   /* ---------- v32 (#5–7): ko'rinish rejimi (x.js xView) — Profil kartasi, daraja/natija sahnasi ---------- */
-  window.xViewCard = function () {
+  window.xViewCard = () => {
     const lite = xLite(),
       auto = !xView.saved();
     const sg = (on, v, t) =>
@@ -728,7 +727,7 @@
       '</div></div>'
     );
   };
-  window.xViewSet = function (v) {
+  window.xViewSet = v => {
     xView(v);
     xHap('light');
     try {
@@ -737,7 +736,7 @@
     xToast(v === 'lite' ? '⚡ Oddiy ko‘rinish yoqildi' : '✨ Animatsiyali ko‘rinish yoqildi');
   };
   // sahna: unvon oshdi / katta natija. Oddiy rejimda — faqat toast
-  window.xScene = function (ic, t, sub) {
+  window.xScene = (ic, t, sub) => {
     if (xLite()) return xToast('✅ ' + t + (sub ? ' — ' + sub : ''));
     let o = $('xScn');
     if (!o) {

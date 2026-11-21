@@ -35,14 +35,12 @@ import { now, rnd, cleanSid, rateOk, studentName } from './util.mjs';
 import {
   QA as Q,
   DQA,
-  isDMission,
   STAGES,
   SUSPECTS,
   langOf,
   localize,
   isGroup,
   isMission,
-  isEvidence,
   openEvidenceIds,
   evidenceDocs,
   publicQuestion,
@@ -423,7 +421,9 @@ export const PUBLIC_ROOM = {
           .bind(room, sid, 'rm_' + room),
       );
     const [kv, mine] = await S.db.batch(batch);
-    keys.forEach(k => S.put(k, kv.results.find(x => x.k === k)?.v));
+    keys.forEach(k => {
+      S.put(k, kv.results.find(x => x.k === k)?.v);
+    });
     for (const x of kv.results) if (x.k.startsWith('cfg_')) S.put(x.k, x.v);
 
     const r = await S.get('rm_' + room);

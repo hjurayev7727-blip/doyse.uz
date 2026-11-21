@@ -8,28 +8,18 @@ import { hubLater, hubResolve } from './people.mjs';
 import { arenaOfGr, isArenaGr } from './arena.mjs';
 import { now, sha, rnd, str, strML, studentName, cleanName, rateOk, dayTK, miniUrl } from './util.mjs';
 import { ustAdd } from './sinf.mjs';
-import { GROUPS, isGroup, isMission, MNOM, loadGroups } from './game.mjs';
+import { GROUPS, isGroup, loadGroups } from './game.mjs';
 import { hamId, forMe, hamMention, hamJoin } from './hamjamiyat.mjs'; // 08.10: Hamjamiyat guruhi
 import { canonName, translit, similarInGroup, simKey } from './names.mjs';
 import { progState, pinCheck, progCreate, groupCfg } from './group.mjs';
 import { t, LANGS, escHtml } from './i18n.mjs';
 import { tgApi, enqueue, REPLY } from './outbox.mjs';
-import { stokIssue, stokDropFor } from './stok.mjs';
+import { stokDropFor } from './stok.mjs';
 import { webLoginConfirm, webLoginInfo } from './sayt.mjs';
-import {
-  enrollments,
-  enrollForRoom,
-  fanOf,
-  grLabel,
-  memEnsure,
-  fanEnsure,
-  useEnroll,
-  FAN_DEF,
-  fanList,
-} from './fan.mjs';
-import { memSet, contentGr, isHome, homeGr, homeFan, newPk, legacyGr } from './mem.mjs';
+import { enrollments, enrollForRoom, fanOf, memEnsure, fanEnsure, useEnroll, FAN_DEF, fanList } from './fan.mjs';
+import { memSet, contentGr, isHome, homeFan, newPk, legacyGr } from './mem.mjs';
 import { fioReg } from './fio.mjs';
-import { PUBLIC_AUTH, issueToken, pwGen, siteAdmin, isAdminTg, adminRows } from './auth.mjs';
+import { issueToken, pwGen, siteAdmin, isAdminTg, adminRows } from './auth.mjs';
 import { mnomOf } from './game.mjs';
 import { starsPreCheckout, starsPaid, premiumOf } from './premium.mjs';
 import { payCardMsg, payPaymeMsg, payStarsMsg, payReceipt, teacherDecide } from './grow.mjs';
@@ -461,9 +451,9 @@ async function onPrivate(S, env, m) {
   switch (u.st) {
     case 'lang':
       return say(env, chat, t(L, 'hello'), langKb());
+    // biome-ignore lint/suspicious/noFallthroughSwitchClause: ataylab — kontakt yuborilsa eski bot oqimi (pastga)
     case 'app':
       if (!m.contact) return say(env, chat, t(L, 'welcomeApp'), appKb(env, L)); // v30: ro'yxat ilova ichida (tg.reg); kontakt yuborsa — eski bot oqimi (pastga)
-    // falls through
     case 'phone': {
       const c = m.contact;
       if (!c) return say(env, chat, t(L, 'welcomeApp'), appKb(env, L)); // v30: eski holat — telefon endi shart emas, ilovaga yo'naltiriladi
@@ -908,7 +898,7 @@ async function onCallback(S, env, q) {
     );
   }
   if (!rateOk('cb:' + tg, 20)) return; // eski tugmalarni ketma-ket bosib faollik yig'ish
-  let u = await getUser(S, tg);
+  const u = await getUser(S, tg);
   if (!u || !chat) return;
   const tmp = tmpOf(u);
   if (d.startsWith('l_') && LANGS.includes(d.slice(2))) {

@@ -121,9 +121,13 @@ const FG = {
   mul: { ash: tasnif('mul_tasnif') },
   dhn: { davlat: tasnif('dhn_davlat'), norma: tasnif('dhn_norma'), olim, tasnif: tasnif('dhn_tasnif'), juft },
 };
-warn.forEach(w => console.log('⚠ ' + w));
+warn.forEach(w => {
+  console.log('⚠ ' + w);
+});
 if (errs.length) {
-  errs.forEach(e => console.log('✗ ' + e));
+  errs.forEach(e => {
+    console.log('✗ ' + e);
+  });
   process.exit(1);
 }
 fs.writeFileSync(

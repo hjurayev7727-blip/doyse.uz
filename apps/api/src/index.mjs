@@ -595,7 +595,9 @@ async function onceReq(env, ctx) {
     dhnPostOnce(deps()),
     announceV20(S, env),
   ]);
-  r.filter(x => x.status === 'rejected').forEach(x => console.error('once_req', x.reason?.stack || x.reason));
+  r.filter(x => x.status === 'rejected').forEach(x => {
+    console.error('once_req', x.reason?.stack || x.reason);
+  });
   if (r.every(x => x.status === 'fulfilled')) await S.set('once_req_v38', { t: Date.now() });
 }
 // Cron'dagi bir martalik ishlar (05.10–16.11). Har birining o'z kv belgisi bor; hammasining belgisi turgach — bitta once_cron_v39 belgisi,

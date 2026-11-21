@@ -1,6 +1,6 @@
 /* 21.11 (egasi 8-poll): oddiy ro'yxat qolgan kartalarga mos sahna rasmi — Sertifikat «Ichkarida», Kurslar «Tez orada», Studiya kutubxonasi (Kazus, Metodika, Tayyor dars).
    Mantiq o'zgarmaydi: render'dan keyin kartaga --im va .rz qo'yiladi, ko'rinish kreativ.css da. */
-(function () {
+(() => {
   const R = n => `/sayt/r17/${n}.webp`,
     O = n => `/sayt/oyin/${n}.webp`;
   const TL = {
@@ -73,7 +73,9 @@
     set(li, src);
   }
   function run() {
-    document.querySelectorAll('.ab-tl').forEach(t => set(t, TL[t.querySelector('b')?.textContent.trim()]));
+    document.querySelectorAll('.ab-tl').forEach(t => {
+      set(t, TL[t.querySelector('b')?.textContent.trim()]);
+    });
     document.querySelectorAll('.ak2-s').forEach(kurs);
     document.querySelectorAll('.ab-tk b').forEach(b => {
       const m = /^(\d+)-variant$/.exec(b.textContent.trim());
@@ -87,8 +89,12 @@
       att: R('b-sinf'),
       dav: R('b-sinf'),
     };
-    document.querySelectorAll('.tlf-tl1').forEach(t => set(t, TLF[t.dataset.v] || R('b-sinf'))); // Studiya «Telefonsiz dars»
-    document.querySelectorAll('.stu-new').forEach(t => set(t, R('b-yarat')));
+    document.querySelectorAll('.tlf-tl1').forEach(t => {
+      set(t, TLF[t.dataset.v] || R('b-sinf'));
+    }); // Studiya «Telefonsiz dars»
+    document.querySelectorAll('.stu-new').forEach(t => {
+      set(t, R('b-yarat'));
+    });
     let k = 0;
     document.querySelectorAll('.stu-lib').forEach(c => {
       const t = c.querySelector('b')?.textContent || '',

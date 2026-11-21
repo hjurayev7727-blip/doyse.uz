@@ -93,14 +93,7 @@ function semSec(s) {
   return s.n * (s.k == 'Q' ? Math.max(1, SEMK.mids.length) : 1) * ((semKd(s.k).sec || 30) + 8) + 40;
 } // server bilan bir xil taxmin: element × (vaqt + 8 s) + 40 s
 function semMin() {
-  return Math.max(
-    1,
-    Math.round(
-      SEMK.st.reduce(function (a, s) {
-        return a + semSec(s);
-      }, 0) / 60,
-    ),
-  );
+  return Math.max(1, Math.round(SEMK.st.reduce((a, s) => a + semSec(s), 0) / 60));
 }
 function semJoinUrl(room) {
   return 'https://t.me/doyse_uz_bot?startapp=r_' + room;
@@ -145,11 +138,11 @@ function semLoad(g) {
     tapi('arch.list', { slim: 1 }),
     fan != 'jh' ? tapi('dhn.topics.get', { fan: fan }) : Promise.resolve(null),
     tapi('dk.list', {}),
-  ]).then(function (r) {
+  ]).then(r => {
     var t = r[0] || {},
       p = r[1] || {},
       tp = r[4] || {};
-    (t.kinds || []).forEach(function (x) {
+    (t.kinds || []).forEach(x => {
       ld.kd[x.k] = x;
     });
     ld.tpl = t.tpl || [];
@@ -158,16 +151,12 @@ function semLoad(g) {
     ld.plans = p.list || [];
     ld.last = (p.last && p.last[fan]) || null;
     ld.live = (r[2] && r[2].live) || [];
-    ld.arch = ((r[3] && r[3].list) || []).filter(function (x) {
-      return x.gr == g || (x.lec || []).indexOf(g) >= 0;
-    });
+    ld.arch = ((r[3] && r[3].list) || []).filter(x => x.gr == g || (x.lec || []).indexOf(g) >= 0);
     ld.dk = (r[5] && r[5].list) || [];
-    (tp.all || []).forEach(function (x) {
+    (tp.all || []).forEach(x => {
       ld.tn[x.t] = x.n;
     });
-    ld.topics = (tp.all || []).map(function (x) {
-      return x.t;
-    });
+    ld.topics = (tp.all || []).map(x => x.t);
     ld.open = tp.open || [];
     ld.ok = 1;
     if (SEMK.g == g) semInit(g, 1);
@@ -186,9 +175,7 @@ function semInit(g, force) {
     return;
   }
   if (ld.fan == 'jh') {
-    var done = ld.arch.map(function (x) {
-        return x.mid || x.m;
-      }),
+    var done = ld.arch.map(x => x.mid || x.m),
       i = 0;
     while (i < 14 && done.indexOf('m' + semP2(i + 1)) >= 0) i++;
     SEMK.mids = ['m' + semP2(i + 1)];
@@ -199,11 +186,11 @@ function semInit(g, force) {
 }
 function semUse(plan, src) {
   SEMK.st = (plan || [])
-    .filter(function (x) {
+    .filter(x => {
       var ld = SEMK.ld[SEMK.g];
       return !ld || !Object.keys(ld.kd).length || ld.kd[x.k];
     })
-    .map(function (x) {
+    .map(x => {
       var o = { k: x.k, n: x.n };
       if (x.sec) o.sec = x.sec;
       return o;
@@ -214,26 +201,20 @@ function semAuto() {
   var ld = SEMK.ld[SEMK.g] || { kd: {} },
     all = Object.keys(ld.kd),
     g = all
-      .filter(function (k) {
-        return k != 'Q' && k != 'z';
-      })
-      .sort(function () {
-        return Math.random() - 0.5;
-      })
+      .filter(k => k != 'Q' && k != 'z')
+      .sort(() => Math.random() - 0.5)
       .slice(0, 2 + (Math.random() < 0.5 ? 1 : 0)),
     st = [];
   if (ld.kd.Q) st.push('Q');
   st = st.concat(g);
   if (ld.kd.z && ld.zLast) st.push('z');
-  SEMK.st = st.map(function (k) {
-    return { k: k, n: semKd(k).def || 4 };
-  });
+  SEMK.st = st.map(k => ({ k: k, n: semKd(k).def || 4 }));
   SEMK.src = 'avto';
 } // Avto: Quiz + 2–3 tasodifiy band (+ Verdikt), har safar boshqacha
 
 /* ---------- Sinflar › Seminar ---------- */
 var _semSinf = V.sinf;
-V.sinf = function (a) {
+V.sinf = a => {
   var h = _semSinf(a);
   if (STAB != 'seminar' || !TK || TK.err || guest) return h;
   var i = h.indexOf('class="stabs"');
@@ -258,12 +239,10 @@ function semKons(g) {
   if (SEMK.g != g) semInit(g);
   var fan = ld.fan,
     h = '',
-    live = ld.live.filter(function (x) {
-      return x.gr == g || (x.lec || []).indexOf(g) >= 0;
-    });
+    live = ld.live.filter(x => x.gr == g || (x.lec || []).indexOf(g) >= 0);
   h += live
-    .map(function (x) {
-      return (
+    .map(
+      x =>
         '<a class="cd gl sem-live" href="#/pult/' +
         esc(x.room) +
         '"><span class="live-dot"></span><div><b>Jonli seminar · ' +
@@ -271,14 +250,11 @@ function semKons(g) {
         '</b><small>Xona ' +
         esc(x.room) +
         (x.pend && x.pend.length ? ' · ' + x.pend.length + ' ta kirish so‘rovi' : '') +
-        '</small></div><span class="pill">Pultni ochish</span></a>'
-      );
-    })
+        '</small></div><span class="pill">Pultni ochish</span></a>',
+    )
     .join('');
   // guruh / ma'ruza
-  var fg = TK.groups.filter(function (x) {
-    return semFan(x) == fan;
-  });
+  var fg = TK.groups.filter(x => semFan(x) == fan);
   h +=
     '<div class="cd gl sem-cd"><div class="sem-lb">' +
     (SEMK.lo ? 'Ma’ruza · guruhlarni belgilang (kamida 2 ta)' : 'Guruh: <b>' + esc(semGrN(g)) + '</b>') +
@@ -287,17 +263,16 @@ function semKons(g) {
       ? '<div class="mdt sem-mdt">' +
         (SEMK.lo
           ? fg
-              .map(function (x) {
-                return (
+              .map(
+                x =>
                   '<button data-sem="lecg" data-v="' +
                   esc(x) +
                   '" aria-pressed="' +
                   (SEMK.lec.indexOf(x) >= 0) +
                   '">' +
                   esc(x) +
-                  '</button>'
-                );
-              })
+                  '</button>',
+              )
               .join('')
           : '') +
         '<button data-sem="lec" aria-pressed="' +
@@ -306,7 +281,7 @@ function semKons(g) {
       : '') +
     '<div class="sem-lb">Mavzu · bir nechtasi mumkin</div><div class="mdt sem-mdt sem-mv">' +
     (fan == 'jh'
-      ? SEM_M.map(function (n, i) {
+      ? SEM_M.map((n, i) => {
           var m = 'm' + semP2(i + 1);
           return (
             '<button data-sem="mid" data-v="' +
@@ -321,8 +296,8 @@ function semKons(g) {
           );
         }).join('')
       : ld.topics
-          .map(function (m) {
-            return (
+          .map(
+            m =>
               '<button data-sem="mid" data-v="' +
               esc(m) +
               '" aria-pressed="' +
@@ -331,9 +306,8 @@ function semKons(g) {
               Number(m.slice(1)) +
               '.</b> ' +
               esc(ld.tn[m] || m) +
-              '</button>'
-            );
-          })
+              '</button>',
+          )
           .join('') || '<p class="sub2">Bu fanda mavzular hali ochilmagan.</p>') +
     '</div></div>';
   // kim bilan
@@ -345,9 +319,7 @@ function semKons(g) {
       [0, SEMK.lo ? '👥 Guruhlar' : '👥 Jamoalar'],
     ]
       .concat(SEMK.lo ? [] : [[2, '🎓 Akademik guruhlar']])
-      .map(function (x) {
-        return '<button data-sem="so" data-v="' + x[0] + '" aria-pressed="' + (so == x[0]) + '">' + x[1] + '</button>';
-      })
+      .map(x => '<button data-sem="so" data-v="' + x[0] + '" aria-pressed="' + (so == x[0]) + '">' + x[1] + '</button>')
       .join('') +
     '</div>' +
     '<p class="sub2">' +
@@ -371,9 +343,7 @@ function semKons(g) {
     '</div>';
   // reja
   var rows = SEMK.st,
-    ac = function (id) {
-      return SEMK.src == id;
-    };
+    ac = id => SEMK.src == id;
   h +=
     '<div class="hd sem-hd"><div><h2>Seminar rejasi</h2><span class="sub2">' +
     rows.length +
@@ -387,8 +357,8 @@ function semKons(g) {
     '</button>' +
     (ld.last ? '<button data-sem="last" aria-pressed="' + ac('last') + '">🕘 Oxirgi reja</button>' : '') +
     ld.tpl
-      .map(function (t, i) {
-        return (
+      .map(
+        (t, i) =>
           '<button data-sem="tpl" data-v="' +
           i +
           '" aria-pressed="' +
@@ -397,19 +367,16 @@ function semKons(g) {
           esc(t.n) +
           ' <small class="sem-mu">' +
           (t.min || '') +
-          ' daq</small></button>'
-        );
-      })
+          ' daq</small></button>',
+      )
       .join('') +
     '</div>' +
     (ld.plans.length
       ? '<div class="sem-lb">Mening rejalarim</div><div class="mdt sem-mdt">' +
         ld.plans
-          .filter(function (p) {
-            return p.fan == fan;
-          })
-          .map(function (p) {
-            return (
+          .filter(p => p.fan == fan)
+          .map(
+            p =>
               '<span class="sem-pl"><button data-sem="my" data-v="' +
               esc(p.id) +
               '" aria-pressed="' +
@@ -420,28 +387,26 @@ function semKons(g) {
               (p.min || '') +
               ' daq</small></button><button class="sem-x" data-sem="mydel" data-v="' +
               esc(p.id) +
-              '" aria-label="Rejani o‘chirish">×</button></span>'
-            );
-          })
+              '" aria-label="Rejani o‘chirish">×</button></span>',
+          )
           .join('') +
         '</div>'
       : '') +
     '<div class="sem-tl" aria-hidden="true">' +
     rows
-      .map(function (s, i) {
-        return (
+      .map(
+        (s, i) =>
           '<i style="flex-grow:' +
           semSec(s) +
           ';background:' +
           ['#E3BE6B', '#2BD4B4', '#B2AEA7', '#A19C93', '#F2786B'][i % 5] +
-          '"></i>'
-        );
-      })
+          '"></i>',
+      )
       .join('') +
     '</div>' +
     '<div class="sem-sts">' +
     rows
-      .map(function (s, i) {
+      .map((s, i) => {
         var d = semKd(s.k);
         return (
           '<div class="sem-st"><span class="sem-ic">' +
@@ -478,12 +443,8 @@ function semKons(g) {
     (rows.length < ld.max
       ? '<div class="sem-lb">Band qo‘shish</div><div class="mdt sem-mdt">' +
         Object.keys(ld.kd)
-          .filter(function (k) {
-            return !rows.some(function (s) {
-              return s.k == k;
-            });
-          })
-          .map(function (k) {
+          .filter(k => !rows.some(s => s.k == k))
+          .map(k => {
             var d = ld.kd[k];
             return '<button data-sem="add" data-v="' + k + '">' + emi(d.ic, 16) + ' ' + esc(d.n) + '</button>';
           })
@@ -510,8 +471,8 @@ function semKons(g) {
     '<div class="hd sem-hd"><div><h2>O‘tgan seminarlar</h2><span class="sub2">Hisobot 36 soat ichida to‘liq ochiladi</span></div></div><div class="cd gl"><div class="tl">' +
     (ld.arch
       .slice(0, 12)
-      .map(function (x, i) {
-        return (
+      .map(
+        (x, i) =>
           '<' +
           (x.room ? 'a href="#/pult/' + esc(x.room) + '/rep"' : 'div') +
           ' class="tr sem-tr"><span class="n">' +
@@ -526,9 +487,8 @@ function semKons(g) {
           (x.room ? 'Hisobot ›' : '') +
           '</em></' +
           (x.room ? 'a' : 'div') +
-          '>'
-        );
-      })
+          '>',
+      )
       .join('') || '<p class="sub2">Hali seminar o‘tkazilmagan.</p>') +
     '</div></div>';
   return h;
@@ -540,7 +500,7 @@ function semBody() {
     o = {
       gr: g,
       drv: 1,
-      plan: SEMK.st.map(function (s) {
+      plan: SEMK.st.map(s => {
         var x = { k: s.k, n: s.n };
         if (s.sec) x.sec = s.sec;
         if (jh && SEMK.mids.length > 1) x.ts = SEMK.mids.slice();
@@ -557,9 +517,7 @@ function semBody() {
     ? []
     : SEMK.ag
         .split(/[,;\n]+/)
-        .map(function (x) {
-          return x.trim().slice(0, 12);
-        })
+        .map(x => x.trim().slice(0, 12))
         .filter(Boolean)
         .slice(0, 12);
   if (SEMK.so == 1) o.solo = 1;
@@ -577,7 +535,7 @@ function semOpen() {
   if (o.err) return toast('Kamida 2 ta akademik guruh kiriting');
   SEMK.busy = 1;
   route();
-  tapi('ses.open', o).then(function (r) {
+  tapi('ses.open', o).then(r => {
     SEMK.busy = 0;
     if (!r || !r.room) {
       route();
@@ -604,10 +562,10 @@ function semSavePlan() {
   mdl(
     '<h3>Rejani saqlash</h3><p class="sub2">«Mening rejalarim» ro‘yxatiga qo‘shiladi (ko‘pi bilan 20 ta).</p><input id="semplN" maxlength="40" placeholder="Masalan: Duel bilan tezkor" style="width:100%;margin:12px 0"><div class="acts2"><button class="ghost" data-x>Bekor</button><button class="pill" data-sem="savego">Saqlash</button></div>',
   );
-  SEMP.cb = function () {
+  SEMP.cb = () => {
     var n = ($('semplN') || {}).value || '';
     if (!n.trim()) return (toast('Nom yozing'), false);
-    tapi('ses.plan.save', { name: n.trim(), fan: ld.fan, plan: SEMK.st }).then(function (r) {
+    tapi('ses.plan.save', { name: n.trim(), fan: ld.fan, plan: SEMK.st }).then(r => {
       if (r && r.ok) {
         ld.plans.push(r.plan);
         SEMK.src = 'p' + r.plan.id;
@@ -629,10 +587,10 @@ function semDkPair() {
   mdl(
     '<h3>Doskani ulash</h3><p class="sub2">Doska ekranidagi 4 raqamli kodni yoki QR havolasini kiriting.</p><input id="semdkC" placeholder="1234" style="width:100%;margin:12px 0"><div class="acts2"><button class="ghost" data-x>Bekor</button><button class="pill" data-sem="dkgo">Ulash</button></div>',
   );
-  SEMP.cb = function () {
+  SEMP.cb = () => {
     var t = (($('semdkC') || {}).value || '').trim();
     if (!t) return false;
-    tapi('dk.pair', /^\d{4}$/.test(t) ? { code: t } : { scan: t }).then(function (r) {
+    tapi('dk.pair', /^\d{4}$/.test(t) ? { code: t } : { scan: t }).then(r => {
       if (r && r.ok) {
         closeAll();
         toast('📺 ' + (r.name || 'Doska') + ' ulandi ✓');
@@ -645,7 +603,7 @@ function semDkPair() {
 }
 
 /* ---------- #/pult/XONA: lobbi → pult → hisobot ---------- */
-V.pult = function (a) {
+V.pult = a => {
   if (guest) return loginNeed();
   var room = String(a[1] || '')
       .toUpperCase()
@@ -654,7 +612,7 @@ V.pult = function (a) {
     rep = a[2] == 'rep';
   if (!TK) {
     tkLoad();
-    var iv = setInterval(function () {
+    var iv = setInterval(() => {
       if (TK) {
         clearInterval(iv);
         if (onR(/#\/pult/)) route();
@@ -664,7 +622,7 @@ V.pult = function (a) {
   }
   if (TK.err) return '<div class="cd gl"><p class="sub2">Pult faqat ustozlar uchun.</p></div>';
   var same = SEMP.room == room && (rep ? SEMP.mode == 'rep' : SEMP.mode != 'rep') && (SEMP.P || SEMP.R);
-  setTimeout(function () {
+  setTimeout(() => {
     if (same) semDraw();
     else semStart(room, rep);
   }, 0);
@@ -687,10 +645,10 @@ function semStart(room, rep) {
     return semRep();
   }
   SEMP.mode = '';
-  semRefresh(1).then(function () {
+  semRefresh(1).then(() => {
     if (SEMP.room != room || SEMP.mode == 'rep') return;
     semWsStart(room);
-    SEMP.iv = setInterval(function () {
+    SEMP.iv = setInterval(() => {
       if (!$('semv')) return semStop();
       semTick();
       if (!SEMWS.auth && !document.hidden && Date.now() - SEMP.at > (SEMP.mode == 'lobby' ? 4000 : 3000)) semRefresh();
@@ -706,7 +664,7 @@ function semStop() {
 function semRefresh(now) {
   clearTimeout(SEMP.rt);
   if (!now) {
-    SEMP.rt = setTimeout(function () {
+    SEMP.rt = setTimeout(() => {
       semRefresh(1);
     }, 300);
     return Promise.resolve();
@@ -714,7 +672,7 @@ function semRefresh(now) {
   var room = SEMP.room;
   if (!room) return Promise.resolve();
   SEMP.at = Date.now();
-  return Promise.all([tapi('ses.pult', { room: room }), tapi('dk.state', { room: room })]).then(function (r) {
+  return Promise.all([tapi('ses.pult', { room: room }), tapi('dk.state', { room: room })]).then(r => {
     if (room != SEMP.room) return;
     var P = r[0],
       d = r[1];
@@ -743,7 +701,7 @@ function semRefresh(now) {
     SEMP.mode = P.st.ph == 'lobby' ? 'lobby' : 'pult';
     if (was !== P.st.ph && P.st.ph == 'q') SEMP.w = {};
     if (SEMP.mode == 'lobby')
-      return tapi('ses.data', { room: room }).then(function (x) {
+      return tapi('ses.data', { room: room }).then(x => {
         if (room != SEMP.room) return;
         if (x && x.ok) SEMP.studs = x.students || [];
         semDraw();
@@ -787,8 +745,8 @@ function semPendHtml() {
     SEMP.pend.length +
     ' (jurnalda yo‘q)</div><div class="tl">' +
     SEMP.pend
-      .map(function (p) {
-        return (
+      .map(
+        p =>
           '<div class="tr sem-pr">' +
           av(p.name) +
           '<div><b>' +
@@ -802,9 +760,8 @@ function semPendHtml() {
           esc(p.sid) +
           '">Guruhga</button><button class="ghost" data-sem="pno" data-v="' +
           esc(p.sid) +
-          '" aria-label="Rad etish">✕</button></div></div>'
-        );
-      })
+          '" aria-label="Rad etish">✕</button></div></div>',
+      )
       .join('') +
     '</div></div>'
   );
@@ -830,10 +787,8 @@ function semLobbyHtml() {
     room = SEMP.room,
     S = SEMP.studs,
     T = {},
-    solo = S.every(function (s) {
-      return !s.team || s.team == s.name;
-    }); // «har kim o'zi»: jamoa = ism — guruhlamay
-  S.forEach(function (s) {
+    solo = S.every(s => !s.team || s.team == s.name); // «har kim o'zi»: jamoa = ism — guruhlamay
+  S.forEach(s => {
     var k = solo ? 'Talabalar' : s.team;
     (T[k] = T[k] || []).push(s.name);
   });
@@ -855,21 +810,16 @@ function semLobbyHtml() {
     (S.length
       ? Object.keys(T)
           .sort()
-          .map(function (t) {
-            return (
+          .map(
+            t =>
               '<div class="sem-tm"><small>' +
               esc(t) +
               ' · ' +
               T[t].length +
               '</small><div class="sem-nm">' +
-              T[t]
-                .map(function (n) {
-                  return '<span>' + av(n) + esc(n) + '</span>';
-                })
-                .join('') +
-              '</div></div>'
-            );
-          })
+              T[t].map(n => '<span>' + av(n) + esc(n) + '</span>').join('') +
+              '</div></div>',
+          )
           .join('')
       : '<p class="sub2">Hali hech kim kirmadi — QR ni ko‘rsating.</p>') +
     '</div></div>' +
@@ -906,7 +856,7 @@ function semQHtml(P) {
       '</p>';
   if (Array.isArray(q.o) && q.o.length)
     h += q.o
-      .map(function (o, j) {
+      .map((o, j) => {
         var n = D[String(j)] || 0,
           p = Math.round((n * 100) / tot),
           ok = j === q.c;
@@ -934,39 +884,31 @@ function semQHtml(P) {
       '</details>';
   var A = P.al || [];
   if (A.length) {
-    var avg =
-      A.reduce(function (a, x) {
-        return a + x.ms;
-      }, 0) / A.length;
+    var avg = A.reduce((a, x) => a + x.ms, 0) / A.length;
     h +=
       '<div class="sem-lb" style="margin-top:12px">⏱ Javob berganlar · o‘rtacha ' +
       (avg / 1000).toFixed(1).replace('.', ',') +
       ' s</div><div class="sem-al">' +
-      A.map(function (x) {
-        return (
+      A.map(
+        x =>
           '<div><span>' +
           (x.ok ? '✅' : '❌') +
           '</span><span>' +
           esc(x.n) +
           '</span><b>' +
           (x.ms / 1000).toFixed(1).replace('.', ',') +
-          ' s</b></div>'
-        );
-      }).join('') +
+          ' s</b></div>',
+      ).join('') +
       '</div>';
   }
   return h + '</div>';
 }
 function semDuel(d) {
-  var real = d.p.filter(function (x) {
-      return x[1] !== '~';
-    }),
+  var real = d.p.filter(x => x[1] !== '~'),
     sh = d.p.length - real.length,
     W = d.wn || {},
     L = Object.keys(W)
-      .sort(function (a, b) {
-        return W[b] - W[a];
-      })
+      .sort((a, b) => W[b] - W[a])
       .slice(0, 6),
     nm = d.ph == 'sw' ? 'Swiss · raund ' + (d.k + 1) + '/' + d.ns : d.ph == 'sf' ? 'Yarim final' : 'Final';
   return (
@@ -979,8 +921,8 @@ function semDuel(d) {
         ' juftlik' +
         (sh ? ' + ' + sh + ' soyaga qarshi' : '') +
         '</p><div class="tl">' +
-        L.map(function (t, i) {
-          return (
+        L.map(
+          (t, i) =>
             '<div class="tr"><span class="n">' +
             (i + 1) +
             '</span>' +
@@ -989,15 +931,12 @@ function semDuel(d) {
             esc(t) +
             '</b></div><em>' +
             W[t] +
-            ' g‘alaba</em></div>'
-          );
-        }).join('') +
+            ' g‘alaba</em></div>',
+        ).join('') +
         '</div>'
       : '<div class="tl">' +
         real
-          .map(function (x) {
-            return '<div class="tr sem-tr2"><div><b>' + esc(x[0]) + ' ⚔ ' + esc(x[1]) + '</b></div></div>';
-          })
+          .map(x => '<div class="tr sem-tr2"><div><b>' + esc(x[0]) + ' ⚔ ' + esc(x[1]) + '</b></div></div>')
           .join('') +
         '</div><p class="sub2">Qolganlar tomosha qiladi.</p>') +
     '</div>'
@@ -1054,17 +993,16 @@ function semPultHtml() {
         [-1, '⬇ Osonroq'],
         [0, 'Aralash'],
       ]
-        .map(function (x) {
-          return (
+        .map(
+          x =>
             '<button data-sem="lv" data-v="' +
             x[0] +
             '" aria-pressed="' +
             ((P.lv || 0) == x[0]) +
             '">' +
             x[1] +
-            '</button>'
-          );
-        })
+            '</button>',
+        )
         .join('') +
       '</div>';
   if (s.ph == 'q') {
@@ -1073,7 +1011,7 @@ function semPultHtml() {
       '<div class="cd gl sem-cd"><div class="sem-lb">Javob bermaganlar · ' +
       M.length +
       '</div><div class="sem-nm sem-nmb">' +
-      (M.map(function (m, i) {
+      (M.map((m, i) => {
         var w = SEMP.w[m.n];
         return (
           '<button data-sem="watch" data-v="m' +
@@ -1096,8 +1034,8 @@ function semPultHtml() {
       '</div><div class="tl">' +
       P.out
         .slice(0, 12)
-        .map(function (o, i) {
-          return (
+        .map(
+          (o, i) =>
             '<div class="tr sem-pr">' +
             av(o.n) +
             '<div><b>' +
@@ -1110,9 +1048,8 @@ function semPultHtml() {
             o.ex +
             ' marta</small></div><div class="acts3"><button class="ghost" data-sem="watch" data-v="o' +
             i +
-            '" aria-label="Kuzatyapti">👀</button></div></div>'
-          );
-        })
+            '" aria-label="Kuzatyapti">👀</button></div></div>',
+        )
         .join('') +
       '</div></div>';
   h += semPendHtml() + '</div><div class="sem-pc">';
@@ -1163,8 +1100,8 @@ function semPultHtml() {
         ['mus', 'Fon musiqasi', 'Savol paytida past ovozda', s.mus],
         ['aa', 'Avtomatik o‘tish', 'Javob ochilgach 6 s dan keyin keyingi savol', s.aa],
       ]
-        .map(function (x) {
-          return (
+        .map(
+          x =>
             '<div class="sem-tg"><div><b>' +
             x[1] +
             '</b><small>' +
@@ -1177,9 +1114,8 @@ function semPultHtml() {
             x[0] +
             '" data-on="' +
             (x[3] ? 1 : 0) +
-            '"><i></i></button></div>'
-          );
-        })
+            '"><i></i></button></div>',
+        )
         .join('') +
       '<a class="ghost sem-dka" href="/doska" target="_blank" rel="noopener">Doskani ochish</a></div>' +
       '<button class="ghost sem-end" data-sem="end">Seminarni yakunlash</button>';
@@ -1193,7 +1129,7 @@ function semCmd(c, v) {
     o = { room: SEMP.room, c: c };
   if (c == 'next' || c == 'reveal') o.at = s.at;
   if (v != null) o.v = v;
-  return tapi('ses.cmd', o).then(function (r) {
+  return tapi('ses.cmd', o).then(r => {
     SEMP.busy = 0;
     if (!r || r.err == 'net') {
       toast('Yuborilmadi — internetni tekshiring');
@@ -1231,7 +1167,7 @@ function semCmd(c, v) {
   });
 }
 function semPend(sid, ok, add) {
-  tapi(ok ? 'ses.approve' : 'ses.reject', { room: SEMP.room, sid: sid, add: add ? 1 : 0 }).then(function (r) {
+  tapi(ok ? 'ses.approve' : 'ses.reject', { room: SEMP.room, sid: sid, add: add ? 1 : 0 }).then(r => {
     toast(
       r && r.ok
         ? ok
@@ -1248,7 +1184,7 @@ function semWatch(v, b) {
   var P = SEMP.P,
     x = v[0] == 'm' ? (P.miss || [])[+v.slice(1)] : (P.out || [])[+v.slice(1)];
   if (!x) return;
-  tapi('ses.watch', { room: SEMP.room, sids: x.sids }).then(function (r) {
+  tapi('ses.watch', { room: SEMP.room, sids: x.sids }).then(r => {
     if (r && r.ok) {
       SEMP.w[x.n] = 1;
       if (b && v[0] == 'm') {
@@ -1297,10 +1233,10 @@ function semWsConnect() {
     return;
   }
   SEMWS.ws = ws;
-  ws.onopen = function () {
+  ws.onopen = () => {
     SEMWS.retry = 0;
     clearInterval(SEMWS.ping);
-    SEMWS.ping = setInterval(function () {
+    SEMWS.ping = setInterval(() => {
       try {
         ws.send('ping');
       } catch (e) {}
@@ -1309,7 +1245,7 @@ function semWsConnect() {
       ws.send(JSON.stringify({ id: 1, a: 'auth', tok: TK.tok }));
     } catch (e) {}
   };
-  ws.onmessage = function (e) {
+  ws.onmessage = e => {
     if (e.data === 'pong') return;
     var m;
     try {
@@ -1333,14 +1269,14 @@ function semWsConnect() {
       if (o) o.textContent = m.of;
       if (rg) rg.style.width = (m.of ? Math.round((m.n / m.of) * 100) : 0) + '%';
       clearTimeout(SEMP.rt);
-      SEMP.rt = setTimeout(function () {
+      SEMP.rt = setTimeout(() => {
         semRefresh(1);
       }, 1500);
       return;
     }
     if (m.t === 'chg') semRefresh();
   };
-  ws.onclose = function () {
+  ws.onclose = () => {
     clearInterval(SEMWS.ping);
     if (SEMWS.ws !== ws) return;
     SEMWS.ws = null;
@@ -1349,7 +1285,7 @@ function semWsConnect() {
     SEMWS.t = setTimeout(semWsConnect, [1000, 3000, 8000, 15000][Math.min(SEMWS.retry++, 3)]);
     semRefresh();
   };
-  ws.onerror = function () {};
+  ws.onerror = () => {};
 }
 
 /* ---------- hisobot ---------- */
@@ -1357,7 +1293,7 @@ function semWsConnect() {
 function semFresh() {
   var P = SEMP.P;
   if (!P) return;
-  [P.gr].concat(P.lec || []).forEach(function (g) {
+  [P.gr].concat(P.lec || []).forEach(g => {
     delete SDATA[g];
     delete GM[g];
     delete VZ[g];
@@ -1368,7 +1304,7 @@ function semRep() {
   var room = SEMP.room;
   semFresh();
   semPut('<div class="cd gl"><p class="sub2">Hisobot tayyorlanmoqda…</p></div>');
-  tapi('ses.report', { room: room }).then(function (r) {
+  tapi('ses.report', { room: room }).then(r => {
     if (room != SEMP.room) return;
     SEMP.R = r || { err: 'net' };
     semRepDraw();
@@ -1384,19 +1320,12 @@ function semRepDraw() {
         '</p><a class="pill" href="#/sinf">Sinflarga qaytish</a></div>',
     );
   var T = r.teams || [],
-    tmax = Math.max.apply(
-      null,
-      [1].concat(
-        T.map(function (x) {
-          return x.p || 0;
-        }),
-      ),
-    ),
+    tmax = Math.max.apply(null, [1].concat(T.map(x => x.p || 0))),
     M = ['🥇', '🥈', '🥉'],
     hard = r.hard,
     i = 0;
   SEMP.rows = [];
-  var row = function (x, k) {
+  var row = (x, k) => {
     var j = SEMP.rows.push({ gr: r.gr, name: x.n, k: k, pct: x.pct, topic: r.mnom || semMnom(r.mid) }) - 1;
     return (
       '<div class="tr sem-pr">' +
@@ -1445,9 +1374,7 @@ function semRepDraw() {
       [r.min || 0, 'daqiqa'],
       [(r.stars || []).length, 'yulduz'],
     ]
-      .map(function (x) {
-        return '<div class="cd gl"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>';
-      })
+      .map(x => '<div class="cd gl"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>')
       .join('') +
     '</div><div class="sem-pg"><div class="sem-pm">';
   if (hard && hard.t)
@@ -1466,9 +1393,7 @@ function semRepDraw() {
       '<div class="cd gl sem-cd"><div class="sem-lb">Yulduzlar ⭐</div><div class="tl">' +
       r.stars
         .slice(0, 6)
-        .map(function (x) {
-          return row(x, 'p');
-        })
+        .map(x => row(x, 'p'))
         .join('') +
       '</div></div>';
   if ((r.behind || []).length)
@@ -1476,17 +1401,15 @@ function semRepDraw() {
       '<div class="cd gl sem-cd"><div class="sem-lb">Ortda qolayotganlar</div><div class="tl">' +
       r.behind
         .slice(0, 10)
-        .map(function (x) {
-          return row(x, 'r');
-        })
+        .map(x => row(x, 'r'))
         .join('') +
       '</div></div>';
   h += '</div><div class="sem-pc">';
   if (T.length > 1)
     h +=
       '<div class="cd gl sem-cd"><div class="sem-lb">Jamoalar</div>' +
-      T.map(function (x, i) {
-        return (
+      T.map(
+        (x, i) =>
           '<div class="sem-trw"><span>' +
           (M[i] || i + 1) +
           '</span><b>' +
@@ -1495,9 +1418,8 @@ function semRepDraw() {
           Math.round(((x.p || 0) / tmax) * 100) +
           '%"></i></div><em>' +
           Math.round(x.p || 0) +
-          '</em></div>'
-        );
-      }).join('') +
+          '</em></div>',
+      ).join('') +
       '</div>';
   if (r.att && (r.att.absent || []).length)
     h +=
@@ -1531,7 +1453,7 @@ function semNudge(j) {
   var o = { gr: x.gr, name: x.name, k: x.k, dry: 1 };
   if (x.pct != null) o.pct = x.pct;
   if (x.topic) o.topic = x.topic;
-  tapi('stud.nudge', o).then(function (r) {
+  tapi('stud.nudge', o).then(r => {
     var t = $('semndT');
     if (!t) return;
     if (r && r.ok) t.value = r.text;
@@ -1540,11 +1462,11 @@ function semNudge(j) {
       if (r && r.err == 'often') $('semndB').disabled = true;
     }
   });
-  SEMP.cb = function () {
+  SEMP.cb = () => {
     var t = (($('semndT') || {}).value || '').trim();
     if (!t) return (toast('Matn yozing'), false);
     $('semndB').disabled = true;
-    tapi('stud.nudge', { gr: x.gr, name: x.name, k: x.k, text: t }).then(function (r) {
+    tapi('stud.nudge', { gr: x.gr, name: x.name, k: x.k, text: t }).then(r => {
       if (r && r.ok) {
         closeAll();
         toast('Yuborildi ✓');
@@ -1561,15 +1483,15 @@ function semNudge(j) {
 /* ---------- bosishlar (bitta tinglovchi) ---------- */
 document.addEventListener(
   'pointerdown',
-  function (e) {
+  e => {
     if (e.target.closest && e.target.closest('#semv button')) SEMP.down = 1;
   },
   true,
 );
-['pointerup', 'pointercancel'].forEach(function (t) {
+['pointerup', 'pointercancel'].forEach(t => {
   document.addEventListener(
     t,
-    function () {
+    () => {
       if (!SEMP.down) return;
       SEMP.down = 0;
       if (SEMP.dirty) setTimeout(semDraw, 0);
@@ -1579,14 +1501,14 @@ document.addEventListener(
 });
 document.addEventListener(
   'input',
-  function (e) {
+  e => {
     if (e.target && e.target.id == 'semag') SEMK.ag = e.target.value;
   },
   true,
 );
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     var t = e.target.closest && e.target.closest('[data-sem]');
     if (!t || t.disabled) return;
     e.stopPropagation();
@@ -1644,9 +1566,7 @@ document.addEventListener(
       return;
     }
     if (c == 'my' && ld) {
-      var p = ld.plans.filter(function (x) {
-        return x.id == v;
-      })[0];
+      var p = ld.plans.filter(x => x.id == v)[0];
       if (p) {
         semUse(p.plan, 'p' + v);
         route();
@@ -1655,20 +1575,12 @@ document.addEventListener(
     }
     if (c == 'mydel') {
       semAsk(
-        '«' +
-          ((
-            ld.plans.filter(function (x) {
-              return x.id == v;
-            })[0] || {}
-          ).n || '') +
-          '» rejasi o‘chirilsinmi?',
+        '«' + ((ld.plans.filter(x => x.id == v)[0] || {}).n || '') + '» rejasi o‘chirilsinmi?',
         'O‘chirish',
-        function () {
-          tapi('ses.plan.del', { id: v }).then(function (r) {
+        () => {
+          tapi('ses.plan.del', { id: v }).then(r => {
             if (r && r.ok) {
-              ld.plans = ld.plans.filter(function (x) {
-                return x.id != v;
-              });
+              ld.plans = ld.plans.filter(x => x.id != v);
               toast('O‘chirildi');
               route();
             } else toast('O‘chirilmadi');
@@ -1705,11 +1617,7 @@ document.addEventListener(
     }
     if (c == 'add') {
       if (ld && st.length >= ld.max) return toast('Ko‘pi bilan ' + ld.max + ' bosqich');
-      var zi = st
-          .map(function (x) {
-            return x.k;
-          })
-          .indexOf('z'),
+      var zi = st.map(x => x.k).indexOf('z'),
         ns = { k: v, n: semKd(v).def || 4 };
       if (zi >= 0 && v != 'z') st.splice(zi, 0, ns);
       else st.push(ns);
@@ -1754,7 +1662,7 @@ document.addEventListener(
       semAsk(
         'Savol «Xato/bahsli» deb belgilansinmi? Seminardan chiqadi (ballga ta’sir qilmaydi), bankda yashiriladi va admin navbatiga tushadi.',
         'Belgilash',
-        function () {
+        () => {
           semCmd('bad');
         },
         1,
@@ -1766,7 +1674,7 @@ document.addEventListener(
       semAsk(
         lob ? 'Seminar bekor qilinsinmi?' : 'Seminar hozir yakunlansinmi? Natijalar arxivga yoziladi.',
         lob ? 'Bekor qilish' : 'Yakunlash',
-        function () {
+        () => {
           SEMP.busy = 0;
           semCmd('end');
         },

@@ -1,6 +1,6 @@
 /* 17.11 (egasi 8-poll, docs: memory doyse-sahifa-rasmlar-8poll-1711): rasmsiz sahifalar tepasiga 3D banner — sayt/r17/b-<sahifa>.webp.
    Sahifalar ma'lumot kelgach #vw ni qayta chizadi, shuning uchun banner har chizishdan keyin qayta qo'yiladi (MutationObserver). */
-(function () {
+(() => {
   var B = {
     duel: 1, // 17.11: abituriyent, reyting, profil — w18.js sarlavhasi (3D Doysecha)
     kazus: 1,
@@ -33,9 +33,7 @@
     'savollar-bank': 1,
     daraja: 1,
   }; // 19.11 (12-poll 10): Gemini'da chizildi   // 17.11 kech: ChatGPT'da qayta chizildi — maskot faqat Doysecha, odamlar o'zbek yuzli, rasmiy kiyimda
-  var q = function () {
-    return typeof IMH < 'u' ? IMH : '';
-  };
+  var q = () => (typeof IMH < 'u' ? IMH : '');
   function put() {
     var vw = document.getElementById('vw');
     if (!vw) return;
@@ -71,7 +69,7 @@
   function soon() {
     if (!pend) {
       pend = 1;
-      requestAnimationFrame(function () {
+      requestAnimationFrame(() => {
         pend = 0;
         put();
       });
@@ -90,7 +88,5 @@ window.R17 = {
   n: { first: 1, q100: 1, q500: 1, day10: 1, streak7: 1, streak30: 1, exam: 1, top3: 1, detective: 1, duel: 1, ref: 1 },
   d: { bg: 1, hn: 1, h5: 1, hat: 1, fz: 1, fr_oltin: 1, th_tungi: 1 },
   k: { zm: 1, ns: 1, kl: 1, dm: 1, ks: 1, sp: 1, it: 1, ik: 1, vd: 1 },
-  im: function (p) {
-    return 'url(sayt/r17/' + p + '.webp?v=' + (typeof IMH < 'u' ? IMH : '') + ')';
-  },
+  im: p => 'url(sayt/r17/' + p + '.webp?v=' + (typeof IMH < 'u' ? IMH : '') + ')',
 }; // nishon (n-), do'kon (d-), kazus (k-) rasmlari

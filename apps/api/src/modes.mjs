@@ -223,7 +223,9 @@ export const PUBLIC_MODES = {
           r,
         )
       ).slice(0, 5);
-    weak.forEach(q => ids.add(q.id));
+    weak.forEach(q => {
+      ids.add(q.id);
+    });
     const open = await topicsOf(S, w.gr),
       rest = (
         await seenOrder(

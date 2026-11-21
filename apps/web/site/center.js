@@ -216,7 +216,9 @@ function acHook() {
   const no = e => {
     if (XC && $('sheetIn') && $('sheetIn').contains(e.target)) e.preventDefault();
   };
-  ['copy', 'cut', 'contextmenu', 'selectstart', 'dragstart'].forEach(t => document.addEventListener(t, no));
+  ['copy', 'cut', 'contextmenu', 'selectstart', 'dragstart'].forEach(t => {
+    document.addEventListener(t, no);
+  });
 }
 const acX = (x, i) => x && x.indexOf(i) >= 0;
 const acZero =
@@ -289,7 +291,7 @@ async function centerCard(force) {
   } catch (e) {}
 }
 // v32: eski bosh sahifa chizgichi (centerPaint), newsV20 va PROF_X olib tashlandi — Bosh: xt.js centerPaint
-let NEWS_T = 0;
+const NEWS_T = 0;
 
 /* v20: «Kunning ishi» — Mini App ichida (botga chiqmasdan): ish, gumonlanuvchilar, dalillar birma-bir, ayblov, izoh va huquqiy savol */
 let KI = null;
@@ -851,7 +853,7 @@ function certHtml(r, id) {
     esc(id) +
     ' · Tekshirish: doyse.uz/talaba?cert=' +
     esc(id) +
-    '</div></div><script>onload=()=>setTimeout(()=>print(),300)<\/script></body></html>'
+    '</div></div><script>onload=()=>setTimeout(()=>print(),300)</script></body></html>'
   );
 }
 let CERT = null;

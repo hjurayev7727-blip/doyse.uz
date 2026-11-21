@@ -9,10 +9,10 @@ import { rng, shuf } from './gameq.mjs';
 import { whoAuth, premiumOf } from './premium.mjs';
 import { freeUse, usedToday } from './modes.mjs';
 import { weekStart } from './engage.mjs';
-import { ARENA, arenaOfGr, arenaOfFan, arenaOfId, arenaOfW } from './arena.mjs'; // 09.10 kech: DHN dvigateli — barcha arena fanlari (XOH, KH, FH)
+import { ARENA, arenaOfGr, arenaOfFan, arenaOfW } from './arena.mjs'; // 09.10 kech: DHN dvigateli — barcha arena fanlari (XOH, KH, FH)
 import { GROUPS } from './game.mjs';
 import { groupCfg } from './group.mjs';
-import { getUser, saveUser } from './tg.mjs';
+import { getUser } from './tg.mjs';
 import { stokDropFor } from './stok.mjs';
 import { ev } from './ph.mjs'; // 14.10: PostHog (serverdan)
 import { fanBellSend } from './fan.mjs'; // v30: fan ochilganda «xabar ber» ro'yxatiga (aylanma import — faqat ish vaqtida chaqiriladi)

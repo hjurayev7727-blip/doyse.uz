@@ -75,7 +75,7 @@ function avRows() {
   const d = AV.data;
   if (!d) return [];
   const q = AV.q.toLowerCase();
-  let L = d.rows.filter(
+  const L = d.rows.filter(
     x =>
       (!AV.st || x.status === AV.st) &&
       (!AV.ros || !d.roster || x.inRoster) &&

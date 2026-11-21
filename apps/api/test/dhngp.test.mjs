@@ -25,7 +25,7 @@ const CALLS = [];
 let pid = 0;
 const MEMBERS = { 7001: ['left', 'Aliyev', 'Jasur'], 7002: ['left', 'a', ''], 7003: ['member', 'Karimova', 'Dilnoza'] };
 const srv = http.createServer((req, res) => {
-  let b = [];
+  const b = [];
   req.on('data', c => b.push(c));
   req.on('end', () => {
     const method = req.url.split('/').pop();
@@ -89,7 +89,7 @@ await gmsg(7101, { text: 'Assalomu alaykum, bugungi mavzu qaysi?' });
 await gmsg(7101, { new_chat_members: [user(7101)] });
 await gmsg(7101, { text: '/quiz' });
 await sleep(400);
-let rows = sql('SELECT mid FROM tg_msg WHERE chat = ' + DHN + ' AND mid >= 1000'); // < 1000 — botning o'z xabarlari (outbox), ular tozalanadi
+const rows = sql('SELECT mid FROM tg_msg WHERE chat = ' + DHN + ' AND mid >= 1000'); // < 1000 — botning o'z xabarlari (outbox), ular tozalanadi
 ok(rows.length === 2, 'faqat 2 texnik xabar yozildi (talaba matni yo‘q)', rows);
 
 // --- 2. mavzular va 08:00 e'loni ---
@@ -259,5 +259,7 @@ ok(!r.ok, 'tokensiz ruxsat yo‘q', r);
 
 srv.close();
 console.log(`dhngp: ${pass} ✓, ${fails.length} ✗`);
-fails.forEach(f => console.log('  ✗ ' + f));
+fails.forEach(f => {
+  console.log('  ✗ ' + f);
+});
 process.exit(fails.length ? 1 : 0);

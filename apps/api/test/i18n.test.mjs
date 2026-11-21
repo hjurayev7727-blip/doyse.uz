@@ -116,7 +116,9 @@ const rv = wR.st.at(-1);
 ok(rv.reveal === 1 && CYR.test(rv.q.iz || ''), 'ochilgan izoh ruscha', rv.q);
 r = await A({ a: 'ses.data', room: ROOM });
 ok(r.answers.find(x => x.sid === sidR)?.ok === 1, "to'g'ri deb hisoblandi");
-[wR, wE, wU].forEach(c => c.ws.close());
+[wR, wE, wU].forEach(c => {
+  c.ws.close();
+});
 await A({ a: 'ses.end', room: ROOM });
 
 // --- 3. shtab Mini App: o'qituvchi Telegram + parol (bir marta) ---
@@ -193,6 +195,8 @@ r = await api({ a: 'tg.alogin', init: initData({ id: 6100 }) });
 ok(r.tok, 'admin hali kiradi', r);
 
 console.log(pass + " o'tdi, " + fails.length + ' xato');
-fails.forEach(f => console.log(' ✗ ' + f));
+fails.forEach(f => {
+  console.log(' ✗ ' + f);
+});
 srv.close();
 process.exit(fails.length ? 1 : 0);

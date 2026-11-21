@@ -287,7 +287,9 @@ function netMark(ok) {
   if (ok) NET_FAILS = 0;
   NET_OK = ok;
   try {
-    document.querySelectorAll('.netdot').forEach(d => d.classList.toggle('off', !ok));
+    document.querySelectorAll('.netdot').forEach(d => {
+      d.classList.toggle('off', !ok);
+    });
     var b = document.getElementById('netbar');
     if (b) b.classList.toggle('on', !ok);
   } catch (e) {}
@@ -348,7 +350,9 @@ async function api(obj, ms = 6000, _try = 0, noRetry = false) {
 }
 // Serverdan kelgan bankni Q ga yuklash (talabaga — faqat ochiq missiyalar)
 function loadBank(b) {
-  Object.keys(Q).forEach(k => delete Q[k]);
+  Object.keys(Q).forEach(k => {
+    delete Q[k];
+  });
   if (b && b.Q) Object.assign(Q, b.Q);
 }
 function weekISO(d) {

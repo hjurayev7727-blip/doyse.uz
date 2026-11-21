@@ -31,8 +31,8 @@
       "!apps/web/site/oyin3.css",
       "!apps/web/site/doysecha.js",
       "!**/*.min.js",
-      "!**/vendor/**",
-      "!**/lib/**",
+      "!**/vendor",
+      "!**/lib",
       "!apps/web/site/oyin.js"
     ]
   },
@@ -66,7 +66,9 @@
       },
       "suspicious": {
         "noDoubleEquals": "warn",
-        "noConsole": "off"
+        "noConsole": "off",
+        "noControlCharactersInRegex": "off",
+        "noAssignInExpressions": "off"
       },
       "style": {
         "useConst": "warn",
@@ -76,10 +78,7 @@
     }
   },
   "javascript": {
-    "globals": [
-      "Telegram",
-      "addEventListener"
-    ],
+    "globals": ["Telegram", "addEventListener"],
     "formatter": {
       "quoteStyle": "single",
       "semicolons": "always",
@@ -92,5 +91,25 @@
       "enabled": true,
       "quoteStyle": "single"
     }
-  }
+  },
+  "overrides": [
+    {
+      "includes": ["apps/web/**"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "noUnusedVariables": "off",
+            "noInnerDeclarations": "off"
+          },
+          "complexity": {
+            "noImportantStyles": "off",
+            "useArrowFunction": "off"
+          },
+          "style": {
+            "noDescendingSpecificity": "off"
+          }
+        }
+      }
+    }
+  ]
 }

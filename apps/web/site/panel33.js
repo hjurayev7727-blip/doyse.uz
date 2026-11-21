@@ -660,9 +660,15 @@ function put(h, g, still) {
 function after(root, still) {
   requestAnimationFrame(() =>
     requestAnimationFrame(() => {
-      root.querySelectorAll('.rp').forEach(c => (c.style.strokeDashoffset = c.dataset.to));
-      root.querySelectorAll('.bar i[data-w]').forEach(b => (b.style.width = b.dataset.w + '%'));
-      root.querySelectorAll('[data-h]').forEach(b => (b.style.transform = 'scaleY(' + b.dataset.h + ')'));
+      root.querySelectorAll('.rp').forEach(c => {
+        c.style.strokeDashoffset = c.dataset.to;
+      });
+      root.querySelectorAll('.bar i[data-w]').forEach(b => {
+        b.style.width = b.dataset.w + '%';
+      });
+      root.querySelectorAll('[data-h]').forEach(b => {
+        b.style.transform = 'scaleY(' + b.dataset.h + ')';
+      });
       if (!still) root.querySelectorAll('.cnt').forEach(countUp);
       root.querySelectorAll('.seg').forEach(s => {
         const n = s.querySelectorAll('button').length,
@@ -686,7 +692,7 @@ function countUp(el) {
   }
   const f = t => {
     const k = Math.min(1, (t - t0) / 300),
-      e = 1 - Math.pow(1 - k, 3);
+      e = 1 - (1 - k) ** 3;
     el.textContent = sum(to * e) + s;
     if (k < 1) requestAnimationFrame(f);
   };
@@ -867,7 +873,9 @@ async function uBugun(g) {
   LASTP = (pl && pl.last && pl.last[f]) || null;
   const done = ((ar && ar.list) || []).filter(x => x.gr === GR).map(x => x.mid || x.m);
   if (isAr(f)) {
-    ((tp && tp.all) || []).forEach(x => (ARN[x.t] = x.n));
+    ((tp && tp.all) || []).forEach(x => {
+      ARN[x.t] = x.n;
+    });
     NEXTM = ((tp && tp.open) || []).slice(-1)[0] || '';
   } else NEXTM = (MISSIONS.find(m => !done.includes(m.id)) || MISSIONS[0]).id;
   const D = (dk && dk.list) || [],
@@ -1176,7 +1184,9 @@ async function pSem(g) {
   ]);
   if (g !== GEN) return;
   K.kd = {};
-  ((tpl && tpl.kinds) || []).forEach(x => (K.kd[x.k] = x));
+  ((tpl && tpl.kinds) || []).forEach(x => {
+    K.kd[x.k] = x;
+  });
   K.tpl = (tpl && tpl.tpl) || [];
   K.max = (tpl && tpl.max) || 5;
   K.zLast = tpl ? tpl.zLast : K.fan === 'jh' ? 1 : 0;
@@ -1186,7 +1196,9 @@ async function pSem(g) {
   K.dk = (dk && dk.list) || [];
   K.open = (((cf && cf.groups) || {})[K.gr] || {}).open || [];
   if (isAr(K.fan)) {
-    ((tp && tp.all) || []).forEach(x => (ARN[x.t] = x.n));
+    ((tp && tp.all) || []).forEach(x => {
+      ARN[x.t] = x.n;
+    });
     K.topics = ((tp && tp.all) || []).map(x => x.t);
     const op = (tp && tp.open) || [];
     if (!K.mids.length || !K.mids.every(m => K.topics.includes(m))) K.mids = op.slice(-1);
@@ -1525,7 +1537,7 @@ function stgHtml(s, i) {
 }
 function planHtml() {
   const on = K.st.filter(s => !s.off);
-  let h =
+  const h =
     '<div class="card"><div class="lbl2">Reja manbasi</div><div class="chips">' +
     [
       ['avto', '✨ Avto'],
@@ -1964,7 +1976,7 @@ function pultDraw(g) {
     kn = knOf(s.kind, P.fan),
     end = s.ended;
   if (P.odk && !end) {
-    let h =
+    const h =
       odCard(P) +
       (PULT.pend.length
         ? '<div class="h2 dsp" style="font-size:15px">Kirish so‘rovlari <small>' +
@@ -2187,16 +2199,16 @@ function pultDraw(g) {
   if (!put(h, g, g == null)) return;
   pultTick();
 }
-['pointerdown'].forEach(t =>
+['pointerdown'].forEach(t => {
   document.addEventListener(
     t,
     e => {
       if (PULT.room && e.target.closest && e.target.closest('#view button,#view .chip')) PULT.down = 1;
     },
     true,
-  ),
-);
-['pointerup', 'pointercancel'].forEach(t =>
+  );
+});
+['pointerup', 'pointercancel'].forEach(t => {
   document.addEventListener(
     t,
     () => {
@@ -2205,8 +2217,8 @@ function pultDraw(g) {
       if (PULT.dirty) setTimeout(() => (PULT.mode === 'pult' ? pultDraw() : lobbyDraw()), 0);
     },
     true,
-  ),
-);
+  );
+});
 function pqHtml(P) {
   const q = P.q,
     D = P.dist || {},
@@ -2445,9 +2457,9 @@ async function odTick() {
   if (e) e.textContent = OD.t;
   if (m) m.textContent = OD.tm;
   if (k) k.textContent = odLabel(PULT.P);
-  document
-    .querySelectorAll('#view .chip[onclick^="odC(\'go\'"]')
-    .forEach(x => x.classList.toggle('ac', +x.textContent === s.b));
+  document.querySelectorAll('#view .chip[onclick^="odC(\'go\'"]').forEach(x => {
+    x.classList.toggle('ac', +x.textContent === s.b);
+  });
 }
 setInterval(odTick, 1500);
 function odSheet(k) {
@@ -3600,7 +3612,7 @@ async function uJur(g) {
   JR = j;
   HMR = w;
   const L = ((a && a.list) || []).filter(x => x.gr === GR);
-  let h =
+  const h =
     '<div class="h2 dsp">Jurnal <span style="margin-left:auto"></span>' +
     grPick() +
     '</div>' +
@@ -3644,7 +3656,9 @@ async function uJur(g) {
 function jSeg(i) {
   JSEG = i;
   const s = document.querySelector('#view .seg');
-  s.querySelectorAll('button').forEach((b, k) => b.classList.toggle('on', k === i));
+  s.querySelectorAll('button').forEach((b, k) => {
+    b.classList.toggle('on', k === i);
+  });
   s.querySelector('.th').style.transform = 'translateX(' + i * 100 + '%)';
   $('jTb').innerHTML = jTable();
   after($('jTb'), 1);
@@ -4364,9 +4378,9 @@ function oSeg(i) {
 }
 function oFind(q) {
   q = q.toLowerCase().trim();
-  document
-    .querySelectorAll('#plist .li')
-    .forEach(l => (l.style.display = !q || (l.dataset.n || '').includes(q) ? '' : 'none'));
+  document.querySelectorAll('#plist .li').forEach(l => {
+    l.style.display = !q || (l.dataset.n || '').includes(q) ? '' : 'none';
+  });
   if (ODS === 0) {
     const i = $('sq');
     clearTimeout(oFind.t);
@@ -5198,13 +5212,17 @@ function copyR(i) {
 }
 function mtPick(i, el) {
   MT = ROWS[i];
-  document.querySelectorAll('#mtm .chip').forEach(e => e.classList.toggle('ac', e === el));
+  document.querySelectorAll('#mtm .chip').forEach(e => {
+    e.classList.toggle('ac', e === el);
+  });
 }
 function gdSet(d) {
   $('gd').value = d;
 }
 function hwChip(el) {
-  document.querySelectorAll('#hwS .chip').forEach(c => c.classList.toggle('ac', c === el));
+  document.querySelectorAll('#hwS .chip').forEach(c => {
+    c.classList.toggle('ac', c === el);
+  });
 }
 function hwoTog(i) {
   HWO[i] = !HWO[i];

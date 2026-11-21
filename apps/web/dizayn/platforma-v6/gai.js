@@ -1,5 +1,5 @@
 /* 20.11 (egasi polli): huquq bo'yicha AI suhbat — o'ng pastda suzuvchi tugma. Mehmon 3 savol, keyin kirish (suhbat saqlanadi, kirgach davom etadi); kirgan — kuniga 10. Server: web.ai.ask (sayt4.mjs) */
-(function () {
+(() => {
   const KEY = 'dy_gc',
     GID = 'dy_gid',
     FS = /^#\/(seminar|live|pult|sc|o\/|aplus\/a\/)/;

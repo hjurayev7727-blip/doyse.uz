@@ -95,7 +95,10 @@ window.O3Games = Object.assign(
             ? ''
             : PIECE[c.shape].replace('class="g4e-pc"', `class="g4e-pc" style="rotate:${c.rot * 90}deg"`);
       };
-      const paintAll = () => C.forEach((_, i) => paint(i));
+      const paintAll = () =>
+        C.forEach((_, i) => {
+          paint(i);
+        });
       function walk() {
         over = true;
         S.qa.innerHTML = '';
@@ -328,7 +331,9 @@ window.O3Games = Object.assign(
         over = false,
         drop = null;
       const draw = T => {
-        T.stk.querySelectorAll('.g4e-bk').forEach(b => b.remove());
+        T.stk.querySelectorAll('.g4e-bk').forEach(b => {
+          b.remove();
+        });
         T.stk.insertAdjacentHTML('afterbegin', T.L.map((o, i) => bookEl(i, o)).join(''));
         T.stk.style.setProperty('--h', T.L.length);
         T.stk.querySelector('.g4e-top').style.setProperty('--o', T.L.at(-1) ?? 0);

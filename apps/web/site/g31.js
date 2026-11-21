@@ -3,7 +3,7 @@
    ☄️ Atamalar yomg'iri — 11.10: haqiqiy yomg'ir — atamalar yuqoridan tushadi, ta'rif pastda; 3 jon, tezlashadi, seriya ko'paytiruvchisi. Kartalar — talaba fanidan (server).
    🔗 Zanjir — 5 holat × 3 qadam (JH: Jinoyat · Bosqich · Modda; DHN «Tushuncha zanjiri»: Tushuncha · Turi · Manba — r.lb), har javobdan keyin izoh + manba; xato — shu holat zanjiri tugaydi.
    Yakunda g31.finish {id, n, ok} → {xp, best}. talaba.html/center.js yordamchilari: api, cId, needId, esc, sv, ld, vib, sOK, sBAD, sWIN, confetti, premSheet, PREM, TGW. */
-(function () {
+(() => {
   const st = document.createElement('style');
   st.textContent =
     '#g3Ov{position:fixed;inset:0;z-index:105;display:flex;flex-direction:column;padding:calc(14px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));background:var(--x-bg,#F1F4F2);color:var(--x-ink,#13201E);transform:translateY(100%);transition:transform .3s cubic-bezier(.2,.9,.3,1);overflow-y:auto}' +
@@ -331,7 +331,9 @@ function g3YC() {
     d.style.left = (j % 2 ? W / 2 + 6 : 12) + 'px';
     return { k, el: d, h: hs[k], y: -hs[k] - j * gap, dead: 0 };
   });
-  S.dr.forEach(o => (o.el.style.transform = 'translate3d(0,' + o.y + 'px,0)'));
+  S.dr.forEach(o => {
+    o.el.style.transform = 'translate3d(0,' + o.y + 'px,0)';
+  });
   S.v = Math.min(G3YS.vmax, G3YS.v0 * (1 + G3YS.dv * S.i)) * H * (S.lite ? G3YS.lite : 1);
   S.H = H;
   S.lock = 0;

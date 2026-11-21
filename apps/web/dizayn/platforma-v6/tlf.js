@@ -51,7 +51,9 @@
   };
   const split = n => {
     const t = Array.from({ length: n }, () => []);
-    shuf(S.names).forEach((x, i) => t[i % n].push(x));
+    shuf(S.names).forEach((x, i) => {
+      t[i % n].push(x);
+    });
     S.teams = t;
     S.n = n;
     S.sc = t.map(() => 0);

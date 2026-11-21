@@ -29,7 +29,9 @@ function tartib() {
       readdirSync(H)
         .filter(f => /^oyin4g_.*\.js$/.test(f))
         .sort()
-        .forEach(f => out.push(H + f));
+        .forEach(f => {
+          out.push(H + f);
+        });
     else if (m[0].startsWith("f'mn"))
       for (let i = 1; i < 5; i++) existsSync(H + `mn${i}.js`) && out.push(H + `mn${i}.js`);
   }
@@ -48,7 +50,10 @@ function walk(node, cb, lazy = false, parent = null) {
     if (k === 'type' || k === 'start' || k === 'end') continue;
     const v = node[k];
     const kl = lazy || (fn && !iife && k === 'body');
-    if (Array.isArray(v)) v.forEach(c => walk(c, cb, kl, node));
+    if (Array.isArray(v))
+      v.forEach(c => {
+        walk(c, cb, kl, node);
+      });
     else if (v && typeof v.type === 'string') walk(v, cb, kl, node);
   }
 }
@@ -149,7 +154,10 @@ const olik = [],
   joriy = new Map(); // nom -> {def, oqildi}
 for (const v of voqealar) {
   if (v.t === 'read') {
-    if (v.nom === '*') joriy.forEach(x => (x.oqildi = true));
+    if (v.nom === '*')
+      joriy.forEach(x => {
+        x.oqildi = true;
+      });
     else if (joriy.has(v.nom)) joriy.get(v.nom).oqildi = true;
     continue;
   }
@@ -162,7 +170,11 @@ for (const v of voqealar) {
 }
 // global funksiya takrori: oxirgisi g'olib (bitta skript, hoisting) — oldingilari o'lik
 const fnOxir = new Map();
-voqealar.filter(v => v.t === 'fn').forEach(v => fnOxir.set(v.nom, v));
+voqealar
+  .filter(v => v.t === 'fn')
+  .forEach(v => {
+    fnOxir.set(v.nom, v);
+  });
 for (const v of voqealar.filter(v => v.t === 'fn'))
   if (fnOxir.get(v.nom) !== v && !TEGMA.test(v.fayl)) olik.push({ ...v, kim: fnOxir.get(v.nom) });
 
@@ -208,7 +220,9 @@ if (arg === '--tekshir') {
 }
 if (arg === '--ochir') {
   const fbo = new Map();
-  olik.forEach(o => (fbo.get(o.fayl) || fbo.set(o.fayl, []).get(o.fayl)).push(o));
+  olik.forEach(o => {
+    (fbo.get(o.fayl) || fbo.set(o.fayl, []).get(o.fayl)).push(o);
+  });
   for (const [f, L] of fbo) {
     let src = readFileSync(f, 'utf8');
     for (const o of L.sort((a, b) => b.s - a.s))

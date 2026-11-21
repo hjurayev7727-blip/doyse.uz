@@ -38,7 +38,9 @@ for (const n of files) {
   for (const q of x.quiz) if (q.c < 0 || q.c >= q.o.length) P.push('quiz indeks');
   for (const q of x.games.duel) if (q.c !== 0) P.push('duel c≠0');
   const L = [0, 0, 0, 0];
-  x.quiz.forEach(q => L[q.l]++);
+  x.quiz.forEach(q => {
+    L[q.l]++;
+  });
   if (L[1] < 3 || L[2] < 4 || L[3] < 3) P.push(`qiyinlik ${L.slice(1)}`);
   for (const q of [...x.games.duel, ...x.oyin.boron, ...x.quiz, ...x.syujet.qs]) {
     if (new Set(q.o).size !== q.o.length) P.push('variant takror: ' + q.q.slice(0, 40));

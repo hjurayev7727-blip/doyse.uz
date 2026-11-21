@@ -5,7 +5,6 @@ import { canonName, simKey, ADMIN_NAMES } from './names.mjs';
 import { groupCfg } from './group.mjs';
 import { isGroup } from './game.mjs';
 import { str, now } from './util.mjs';
-import { moveProfile } from './tg.mjs';
 import { stokDropFor } from './stok.mjs';
 import { enqueue } from './outbox.mjs';
 import { t } from './i18n.mjs';

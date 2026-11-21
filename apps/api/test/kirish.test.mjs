@@ -138,5 +138,7 @@ ok(r.ok, 'seminarga kirdi', r);
 r = await api({ a: 'cerr', k: 'js', m: 'TypeError: x', u: 'test', gr: '105' });
 ok(r.ok, 'cerr qabul qilindi', r);
 console.log(`Kirish: ${pass} o'tdi, ${fails.length} xato`);
-fails.forEach(f => console.log('  ✗ ' + f));
+fails.forEach(f => {
+  console.log('  ✗ ' + f);
+});
 process.exit(fails.length ? 1 : 0);

@@ -151,7 +151,7 @@ await sleep(1500);
 const CALLS = [];
 let pollN = 0;
 const srv = http.createServer((req, res) => {
-  let b = [];
+  const b = [];
   req.on('data', c => b.push(c));
   req.on('end', () => {
     const method = req.url.split('/').pop();
@@ -311,7 +311,7 @@ r = await api({ a: 'pay.new', ...W('a4'), method: 'manual', plan: 'y', note: 'yi
 ok(r.ok && r.pending && r.amount === 99000 && r.days === 365, 'pay.new manual yillik: 99 000 / 365', r);
 const OID4 = r.id;
 await sleep(1200);
-let tm = to(T, 'sendMessage', n0).pop();
+const tm = to(T, 'sendMessage', n0).pop();
 ok(
   tm && /99 000 so‘m/.test(tm.text) && /Yillik \(365 kun\)/.test(tm.text),
   'o‘qituvchiga: yillik buyurtmasi',
@@ -369,7 +369,7 @@ if (pcsWired)
 n0 = CALLS.length;
 await say(S.a5[0], undefined, { photo: [{ file_id: 'S5' }] });
 await sleep(1500);
-let tp = to(T, 'sendPhoto', n0).pop();
+const tp = to(T, 'sendPhoto', n0).pop();
 ok(
   tp && /74 250 so‘m/.test(tp.caption) && /Yillik \(365 kun\)/.test(tp.caption) && /jamoa −25%/.test(tp.caption),
   'chek: yillik + jamoa narxi',
@@ -490,7 +490,7 @@ n0 = CALLS.length;
 r = await A({ a: 'retain.run', job: 'battle' });
 await sleep(500);
 ok(r.battle?.posted === 1 && r.battle.ann === 0, 'jang: 1 chatga savol', r.battle);
-let poll = to(-100105, 'sendPoll', n0).pop();
+const poll = to(-100105, 'sendPoll', n0).pop();
 ok(
   poll && poll.type === 'quiz' && poll.open_period === 60 && poll.options.length === 4 && poll.is_anonymous === false,
   'jang: quiz-poll 60 s',
@@ -696,7 +696,9 @@ r = await api({ a: 'retain.run', job: 'gift' });
 ok(r.err === 'auth', 'retain.run — faqat admin');
 
 console.log(pass + " o'tdi, " + fails.length + ' xato');
-fails.forEach(f => console.log(' ✗ ' + f));
+fails.forEach(f => {
+  console.log(' ✗ ' + f);
+});
 if (fails.length && process.env.WLOG) console.log(wlog.slice(-4000));
 srv.close();
 stop();

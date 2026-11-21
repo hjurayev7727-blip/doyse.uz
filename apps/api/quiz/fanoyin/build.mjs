@@ -22,13 +22,25 @@ for (const [dir, n] of files) {
   const okQ = q => q.o.length >= 2 && new Set(q.o).size === q.o.length && q.c >= 0 && q.c < q.o.length && !cyr(q);
   const add = (q, i, tag) =>
     okQ(q) && F.Q.push({ t, k: q.k, q: q.q, o: q.o, c: q.c, e: q.e, s: q.s, l: q.l, id: `fo${t}${h}${tag}${i}` });
-  x.quiz.forEach((q, i) => add(q, i, 'q'));
-  x.games.duel.forEach((q, i) => add({ ...q, k: 'mc', c: 0, l: 2 }, i, 'd'));
-  x.oyin.boron.forEach((q, i) => add({ ...q, k: 'mc', c: 0, l: 1 }, i, 'b'));
+  x.quiz.forEach((q, i) => {
+    add(q, i, 'q');
+  });
+  x.games.duel.forEach((q, i) => {
+    add({ ...q, k: 'mc', c: 0, l: 2 }, i, 'd');
+  });
+  x.oyin.boron.forEach((q, i) => {
+    add({ ...q, k: 'mc', c: 0, l: 1 }, i, 'b');
+  });
   // ⚡ Bo'ron va 🎯 Duel — alohida o'yin (mc dvigateli) ham, bank ham
-  x.oyin.boron.forEach(q => okQ({ ...q, c: 0 }) && F.boron.push({ t, q: q.q, o: q.o, e: q.e, s: q.s }));
-  x.games.duel.forEach(q => okQ({ ...q, c: 0 }) && F.duel.push({ t, q: q.q, o: q.o, e: q.e, s: q.s }));
-  x.oyin.mos.forEach(p => !cyr(p) && F.K.push({ t, f: p.a, b: p.b, s: p.s }));
+  x.oyin.boron.forEach(q => {
+    okQ({ ...q, c: 0 }) && F.boron.push({ t, q: q.q, o: q.o, e: q.e, s: q.s });
+  });
+  x.games.duel.forEach(q => {
+    okQ({ ...q, c: 0 }) && F.duel.push({ t, q: q.q, o: q.o, e: q.e, s: q.s });
+  });
+  x.oyin.mos.forEach(p => {
+    !cyr(p) && F.K.push({ t, f: p.a, b: p.b, s: p.s });
+  });
   for (const s of [...x.games.tasnif, ...x.oyin.tasnif])
     if (s.cards.length >= 6 && s.cards.every(c => c.c >= 0 && c.c < s.cats.length) && !cyr(s))
       F.tasnif.sets.push({

@@ -18,7 +18,7 @@ const api = async o =>
 
 const CALLS = [];
 const srv = http.createServer((req, res) => {
-  let b = [];
+  const b = [];
   req.on('data', c => b.push(c));
   req.on('end', () => {
     const method = req.url.split('/').pop();

@@ -17,7 +17,7 @@ const api = async o =>
 // --- soxta Telegram ---
 const CALLS = [];
 const srv = http.createServer((req, res) => {
-  let b = [];
+  const b = [];
   req.on('data', c => b.push(c));
   req.on('end', () => {
     const method = req.url.split('/').pop(),
@@ -392,6 +392,8 @@ ok(
 );
 
 console.log(pass + " o'tdi, " + fails.length + ' xato');
-fails.forEach(f => console.log(' ✗ ' + f));
+fails.forEach(f => {
+  console.log(' ✗ ' + f);
+});
 srv.close();
 process.exit(fails.length ? 1 : 0);

@@ -84,9 +84,13 @@ for (const t of Object.keys(T)) {
   });
 }
 if (new Set(Q.map(q => q.id)).size !== Q.length) errs.push('id to‘qnashuvi');
-warn.forEach(w => console.log('⚠ ' + w));
+warn.forEach(w => {
+  console.log('⚠ ' + w);
+});
 if (errs.length) {
-  errs.forEach(e => console.log('✗ ' + e));
+  errs.forEach(e => {
+    console.log('✗ ' + e);
+  });
   process.exit(1);
 }
 // 10.10: faqat savoli bor mavzular (bo'sh mavzu ilovada ko'rinmasin); savol umuman bo'lmasa — hammasi (fan «tez kunda»)

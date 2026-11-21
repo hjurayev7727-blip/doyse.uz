@@ -246,7 +246,7 @@ const OFF3 = (n, w) => (n > 0 && w > n ? Math.round((1 - n / w) * 100) : 0);
 // oynalar uchun: «<s>100 000 so‘m</s> 19 990 so‘m»
 const NARX3 = (n, w) =>
   `${OFF3(n, w) ? `<s class="ow16" title="Odatiy narx">${fmt2(w)} so‘m</s> ` : ''}<b>${fmt2(n)} so‘m</b>`;
-let price3 = () => ''; // narxlar bo'limi — st10.js (3 daraja)
+const price3 = () => ''; // narxlar bo'limi — st10.js (3 daraja)
 function cta3() {
   return `<section class="sc3"><div class="cb3 rv2"><div><h2>Bugungi kazus tayyor</h2><p>5 daqiqa: bir holat, bitta qaror, bitta modda. Ro‘yxat Telegram bilan 1 bosishda.</p></div>${bt3('#/', 'Bepul boshlash', 'p', ' data-login')}<span class="cd3" aria-hidden="true">${XD('golib', 120, null, 1)}</span></div></section>`;
 }

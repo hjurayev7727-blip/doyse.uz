@@ -5,7 +5,7 @@
    Ma'lumot: ochilishda bitta v33.home (keshdan darhol chiziladi). Eski qatlamlar (xt.js, v30.js, center.js, modes.js, dhn.js, g31.js) ishlashda davom etadi —
    bu fayl ularning ekranlarini almashtiradi, oynalari (mashq, duel, musobaqa, Premium…) o'zgarmaydi. Yordamchilar: api, cId, ME, CST, PREM, TGW, sv, ld, go, show. */
 /* 3-bosqich (QARORLAR-SAYT-v2 108, 126): startapp=u_<id> — Creator o'yini sayt pleyerida, Telegram imzosi bilan (sessionStorage, URL da emas) avtomatik kirish */
-(function () {
+(() => {
   try {
     var W = window.Telegram && Telegram.WebApp,
       ini = (W && W.initData) || '';
@@ -24,7 +24,7 @@
   } catch (e) {}
 })(); // telegram-web-app.js kechikib yuklanadi — initData URL hash'dan (tgWebAppData)
 
-(function () {
+(() => {
   const $ = id => document.getElementById(id),
     E = s =>
       String(s == null ? '' : s).replace(
@@ -272,7 +272,7 @@
     }
     const f = t => {
       const k = Math.max(0, Math.min(1, (t - t0) / d)),
-        e = 1 - Math.pow(1 - k, 3);
+        e = 1 - (1 - k) ** 3;
       el.textContent = fmt(Math.round(to * e)) + s;
       if (k < 1) requestAnimationFrame(f);
     };
@@ -284,8 +284,12 @@
     } catch (e) {} // 16.11: glass.js skaneri yo'q — yangi chizilgan qismdagi .lg-s/.lg-b va [data-lg-tg]
     requestAnimationFrame(() =>
       requestAnimationFrame(() => {
-        root.querySelectorAll('.rp').forEach(c => (c.style.strokeDashoffset = c.dataset.to));
-        root.querySelectorAll('.ybar i[data-w]').forEach(b => (b.style.width = b.dataset.w + '%'));
+        root.querySelectorAll('.rp').forEach(c => {
+          c.style.strokeDashoffset = c.dataset.to;
+        });
+        root.querySelectorAll('.ybar i[data-w]').forEach(b => {
+          b.style.width = b.dataset.w + '%';
+        });
         root.querySelectorAll('.ycnt').forEach(countUp);
       }),
     );
@@ -507,7 +511,7 @@
         : '');
   }
   /* 14.10: admin/ustoz demo talabasi — «Bepul | Premium» (ko.start, natija hech qayerga yozilmaydi) */
-  window.koDemo = async function (tier, auto) {
+  window.koDemo = async (tier, auto) => {
     let t = null;
     try {
       t = JSON.parse(localStorage.getItem('dyT_tok') || 'null');
@@ -542,12 +546,14 @@
       );
       Object.keys(localStorage)
         .filter(x => x.startsWith('dyko_'))
-        .forEach(x => localStorage.removeItem(x));
+        .forEach(x => {
+          localStorage.removeItem(x);
+        });
     } catch (e) {}
     location.replace('talaba?ko=1&r=' + Date.now().toString(36) + location.hash);
     return 1;
   }; // r — bir xil manzil bo'lsa ham qayta yuklansin
-  window.yRole = function (k) {
+  window.yRole = k => {
     if (k === 'talaba') return;
     hap('light');
     try {
@@ -556,7 +562,9 @@
         sessionStorage.removeItem('dyKo');
         Object.keys(localStorage)
           .filter(x => x.startsWith('dyko_'))
-          .forEach(x => localStorage.removeItem(x));
+          .forEach(x => {
+            localStorage.removeItem(x);
+          });
       }
     } catch (e) {}
     location.href = 'panel' + location.hash;
@@ -592,7 +600,7 @@
     }
     return 0;
   }
-  window.yGate = function (cb, kind) {
+  window.yGate = (cb, kind) => {
     yGate.cb = cb; // kind: 'b' — DOYSE banneri, 's' — seminarga kirish, aks holda — test
     const L = $('yL'),
       host = L && L.classList.contains('open') ? L : document.body; // test qatlami ichida — test orqada ko'rinib turadi
@@ -614,12 +622,12 @@
       '<button class="ybtn w" id="yGateB" style="margin-top:12px;height:50px" onclick="yGateGo()">📢 A’zo bo‘lish</button></div>';
     host.appendChild(g);
   };
-  window.yGateX = function () {
+  window.yGateX = () => {
     const g = $('yGate');
     if (g) g.remove();
     yGate.cb = null;
   }; // yopilsa — keyingi savolda yana chiqadi (majburiy)
-  window.yGateGo = async function () {
+  window.yGateGo = async () => {
     const b = $('yGateB');
     if (b && b.dataset.w) {
       b.textContent = 'Tekshirilmoqda…';
@@ -728,7 +736,7 @@
     ],
     HAF = ['Yakshanba', 'Dushanba', 'Seshanba', 'Chorshanba', 'Payshanba', 'Juma', 'Shanba'];
   /* 13.10 (QARORLAR-QUIZ-NURPAY 38, 85, 93): mavzu ichi — to'liq ekran, bitta ro'yxat, faqat nomlar; NurPay «dalillar» tugmasi yo'q */
-  window.openSheet = function (mid) {
+  window.openSheet = mid => {
     if (typeof mById !== 'function') return;
     curM = mid;
     const m = mById(mid),
@@ -970,7 +978,7 @@
   }
 
   /* ---------- Bugungi vazifa ---------- */
-  window.yDt = async function () {
+  window.yDt = async () => {
     hap('light');
     if (!auth()) return needId && needId();
     let r;
@@ -980,7 +988,7 @@
     if (!r || !r.ok) return toast(r && r.err === 'slow' ? 'Biroz kuting…' : 'Internet aloqasi yo‘q — qayta urining');
     if (!r.qs || !r.qs.length) return toast('Bugun uchun savol topilmadi');
     const a = r.a || [];
-    let start = a.findIndex(x => x === null);
+    const start = a.findIndex(x => x === null);
     if (start < 0) return toast('✓ Bugungi vazifa bajarilgan — ertaga yangisi');
     quiz({
       kind: 'dt',
@@ -1041,7 +1049,7 @@
     } catch (e) {}
     return L;
   }
-  window.yClose = function () {
+  window.yClose = () => {
     const L = $('yL');
     if (L) L.classList.remove('open');
     clearInterval(Q && Q.tm);
@@ -1133,7 +1141,9 @@
           : '') +
         '</div></div>',
     );
-    L.querySelectorAll('.yopt').forEach(b => (b.onclick = () => pick(+b.dataset.k)));
+    L.querySelectorAll('.yopt').forEach(b => {
+      b.onclick = () => pick(+b.dataset.k);
+    });
     L.querySelector('.yqbody').scrollTop = 0;
     if (Q.exam) tick();
   }
@@ -1142,7 +1152,9 @@
       opts = [...$('yL').querySelectorAll('.yopt')];
     if (Q.exam) {
       Q.ans[Q.i] = k;
-      opts.forEach((o, j) => o.classList.toggle('sel', j === k));
+      opts.forEach((o, j) => {
+        o.classList.toggle('sel', j === k);
+      });
       hap('light');
       return;
     }
@@ -1186,7 +1198,7 @@
     }
     const src = String(q.s || '')
         .trim()
-        .replace(/^\(Manba:\s*([^]*)\)$/, '$1'),
+        .replace(/^\(Manba:\s*([\s\S]*)\)$/, '$1'),
       srcH = src ? (/^📚/.test(src) ? E(src) : '📚 Manba: ' + E(src)) : '';
     $('yExp').innerHTML =
       '<div class="yexp"><div class="yrow" style="gap:8px;margin-bottom:6px"><span style="font-size:18px">' +
@@ -1214,7 +1226,7 @@
       if (b) b.scrollTo({ top: b.scrollHeight, behavior: lite() ? 'auto' : 'smooth' });
     }, 120);
   }
-  window.yNext = function () {
+  window.yNext = () => {
     if (!Q) return;
     Q.lock = 0;
     try {
@@ -1243,7 +1255,7 @@
     speechSynthesis.getVoices();
     speechSynthesis.onvoiceschanged = () => {};
   } catch (e) {}
-  window.ySay = function (b) {
+  window.ySay = b => {
     try {
       if (b.classList.contains('on')) {
         speechSynthesis.cancel();
@@ -1352,7 +1364,7 @@
   };
 
   /* ---------- Xato kitobi ---------- */
-  window.yXk = async function () {
+  window.yXk = async () => {
     hap('light');
     let r;
     try {
@@ -1453,7 +1465,7 @@
   }
 
   /* ---------- Kunlik serial ---------- */
-  window.ySer = async function (ep) {
+  window.ySer = async ep => {
     hap('light');
     let r;
     try {
@@ -1500,7 +1512,7 @@
     );
     ySer.r = r;
   };
-  window.ySerGo = function () {
+  window.ySerGo = () => {
     const r = ySer.r;
     if (!r) return;
     const ans = [];
@@ -1528,7 +1540,7 @@
   };
 
   /* 13.10 (QARORLAR-QUIZ-NURPAY 38): Kun testi — yarim oyna (cSheet) emas, serial kabi to'liq ekran */
-  window.dailyOpen = async function () {
+  window.dailyOpen = async () => {
     hap('light');
     let r;
     try {
@@ -1596,7 +1608,7 @@
     );
     if (ok === n && n) confetti();
   }
-  window.yOyin = function (id, r) {
+  window.yOyin = (id, r) => {
     OYG.id = id;
     OYG.r = r;
     if (id === 'boron') return yBoron(r);
@@ -1655,7 +1667,7 @@
       }
     }, 1000);
   }
-  window.bPick = function (k) {
+  window.bPick = k => {
     const B = OYG.b,
       q = B.qs[B.i];
     if (B.lock) return;
@@ -1720,7 +1732,7 @@
         '</div><div id="yExp"></div></div></div>',
     );
   }
-  window.tPick = function (k) {
+  window.tPick = k => {
     const T = OYG.t,
       c = T.s.cards[T.i];
     if (T.lock) return;
@@ -1800,35 +1812,33 @@
         '</div></div><div class="yt2" id="pjCnt" style="text-align:center;font-size:12.5px;margin-top:6px"></div><div id="yExp"><button class="ybtn w" style="margin-top:10px;height:50px" onclick="jSend()">Javobni yuborish</button></div></div></div>',
     );
     const L = $('yL');
-    L.querySelectorAll('.pjl').forEach(
-      b =>
-        (b.onclick = () => {
-          if (S.done) return;
-          S.cur = +b.dataset.pl;
-          jPaint();
-        }),
-    );
-    L.querySelectorAll('.pjr').forEach(
-      b =>
-        (b.onclick = () => {
-          if (S.done) return;
-          const k = +b.dataset.pk,
-            j = S.pa.indexOf(k);
-          if (S.cur == null) {
-            if (j >= 0) {
-              S.pa[j] = null;
-              S.cur = j;
-            }
-          } else {
-            if (j >= 0) S.pa[j] = null;
-            S.pa[S.cur] = k;
-            const nx = S.pa.findIndex(x => x === null);
-            S.cur = nx >= 0 ? nx : null;
+    L.querySelectorAll('.pjl').forEach(b => {
+      b.onclick = () => {
+        if (S.done) return;
+        S.cur = +b.dataset.pl;
+        jPaint();
+      };
+    });
+    L.querySelectorAll('.pjr').forEach(b => {
+      b.onclick = () => {
+        if (S.done) return;
+        const k = +b.dataset.pk,
+          j = S.pa.indexOf(k);
+        if (S.cur == null) {
+          if (j >= 0) {
+            S.pa[j] = null;
+            S.cur = j;
           }
-          hap('light');
-          jPaint();
-        }),
-    );
+        } else {
+          if (j >= 0) S.pa[j] = null;
+          S.pa[S.cur] = k;
+          const nx = S.pa.findIndex(x => x === null);
+          S.cur = nx >= 0 ? nx : null;
+        }
+        hap('light');
+        jPaint();
+      };
+    });
     jPaint();
   }
   function jPaint(res) {
@@ -1857,7 +1867,7 @@
     const c = $('pjCnt');
     if (c && !res) c.textContent = pa.filter(x => x != null).length + ' / ' + pa.length + ' juft';
   }
-  window.jSend = function () {
+  window.jSend = () => {
     const S = OYG.j;
     if (S.pa.some(x => x === null)) {
       const c = $('pjCnt');
@@ -1893,7 +1903,7 @@
   };
 
   /* ---------- juft seriya ---------- */
-  window.yPair = async function () {
+  window.yPair = async () => {
     hap('light');
     const p = H && H.pair;
     if (p)
@@ -1925,7 +1935,7 @@
         "','Keling, DOYSE da juft seriya qilamiz — har kuni 10 ta savol 🔥')\">📤 Do‘stga yuborish</button>",
     );
   };
-  window.yPairLeave = async function () {
+  window.yPairLeave = async () => {
     if (
       !(await xConfirm('Juft seriyani bekor qilasizmi? Ikkalangizda ham tugaydi.', {
         ok: 'Bekor qilish',
@@ -1989,13 +1999,15 @@
     return ((s / 86400) | 0) + ' k ' + p(((s % 86400) / 3600) | 0) + ':' + p(((s % 3600) / 60) | 0) + ':' + p(s % 60);
   };
   setInterval(() => {
-    document.querySelectorAll('[data-ycd]').forEach(e => (e.textContent = cd(monLeft())));
+    document.querySelectorAll('[data-ycd]').forEach(e => {
+      e.textContent = cd(monLeft());
+    });
     document.querySelectorAll('[data-ysz]').forEach(e => {
       const s = H && H.sud;
       if (s) e.textContent = Date.now() >= s.open ? 'Hozir jonli' : cd(s.open - Date.now());
     });
   }, 1000);
-  window.yRank = async function (sc) {
+  window.yRank = async sc => {
     hap('light');
     sc = sc || '';
     const sg = ME && ME.sgr;
@@ -2148,7 +2160,7 @@
     const SD = { yomgir: '60 soniya · 3 jon', zanjir: ar ? '3 qadamda tushuncha' : '3 qadamda kazus' };
     ((G3 && G3.games) || [])
       .filter(g => g.st === 'open')
-      .forEach(g =>
+      .forEach(g => {
         games.push([
           g.ic || '🎮',
           g.n,
@@ -2157,8 +2169,8 @@
           'open',
           1,
           "g31Play('" + E(g.id) + "')",
-        ]),
-      );
+        ]);
+      });
     if (!games.length)
       games.push(
         ['☄️', 'Atamalar yomg‘iri', '3 jon · tezlik oshadi', 'coral', 'open', 1, 'g31Open()'],
@@ -2172,7 +2184,7 @@
     ); // 11.10: duel.new — Premium; Blits — bepul kuniga 1
     ((G3 && G3.games) || [])
       .filter(g => g.st !== 'open')
-      .forEach((g, i) =>
+      .forEach((g, i) => {
         games.push([
           g.ic || '🎮',
           g.n,
@@ -2181,8 +2193,8 @@
           'soon',
           0,
           "yBell('" + E(g.id) + "','" + E(g.n) + "')",
-        ]),
-      );
+        ]);
+      });
     let x =
       '<div class="ycar" style="margin-top:4px">' +
       games
@@ -2380,25 +2392,24 @@
         rows +
         '</div>',
     );
-    el.querySelectorAll('[data-m]').forEach(
-      b =>
-        (b.onclick = () => {
-          const id = b.dataset.m;
-          if (O.includes(id)) {
-            hap('light');
-            openSheet(id);
-          } else {
-            hap('warning');
-            toast('Bu mavzuni ustoz seminarda ochadi');
-          }
-        }),
-    );
+    el.querySelectorAll('[data-m]').forEach(b => {
+      b.onclick = () => {
+        const id = b.dataset.m;
+        if (O.includes(id)) {
+          hap('light');
+          openSheet(id);
+        } else {
+          hap('warning');
+          toast('Bu mavzuni ustoz seminarda ochadi');
+        }
+      };
+    });
   }
   const dDate = t => {
     const d = new Date((typeof t === 'string' ? Date.parse(t) : t) + H5); // g31: at — 'YYYY-MM-DD'
     return d.getUTCDate() + '-' + OY[d.getUTCMonth()];
   };
-  window.yBell = function (id, n) {
+  window.yBell = (id, n) => {
     sv('g3b_' + id, 1);
     hap('light');
     toast('🔔 «' + n + '» ochilganda xabar beramiz');
@@ -2414,7 +2425,7 @@
   }
 
   /* ---------- Fan imtihoni ---------- */
-  window.ySim = function () {
+  window.ySim = () => {
     hap('light');
     const s = (H && H.sim) || {};
     sheet(
@@ -2430,7 +2441,7 @@
           : '<button class="btn" onclick="closeSheet();ySimGo()">Boshlash ▶</button>'),
     );
   };
-  window.ySimGo = async function () {
+  window.ySimGo = async () => {
     let r;
     try {
       r = await yApi({ a: 'sim.start' }, 20000);
@@ -2459,13 +2470,13 @@
     if (b) b.style.transform = 'scaleX(' + Q.left() + ')';
     if (!l && !Q.done) ySimEnd(1);
   }
-  window.yNav2 = function (d) {
+  window.yNav2 = d => {
     if (!Q) return;
     if (d > 0 && Q.i >= Q.qs.length - 1) return ySimEnd();
     Q.i = Math.max(0, Math.min(Q.qs.length - 1, Q.i + d));
     showQ();
   };
-  window.ySimEnd = async function (force) {
+  window.ySimEnd = async force => {
     if (!Q || Q.kind !== 'sim' || Q.done) return;
     const n = Q.ans.filter(x => x != null).length;
     if (
@@ -2642,7 +2653,7 @@
       } catch (e) {}
     }, 1500);
   }
-  window.ySudRem = function (b) {
+  window.ySudRem = b => {
     const s = H && H.sud;
     if (!s) return;
     const on = !ld('sudRem_' + s.cid, 0);
@@ -2819,7 +2830,7 @@
       };
   }
   // QR skaner (Telegram 6.4+): r_<xona> — jonli seminar, j_<kod> — ustoz havolasi (guruhga), hub_dhnc_<kod> — DHN sinf blitsi, dk_ — doska (ustoz uchun)
-  window.yScan = function () {
+  window.yScan = () => {
     hap('light');
     const W = TGW;
     if (!W || !W.showScanQrPopup || !(W.isVersionAtLeast && W.isVersionAtLeast('6.4'))) {
@@ -3215,7 +3226,7 @@
     paint(el, x);
     pmFx(el);
   }
-  window.yLang = function () {
+  window.yLang = () => {
     hap('light');
     sheet('<h2 class="noic" style="margin:0 0 10px">🌐 Til</h2><div id="langBox"></div>');
     setTimeout(() => {
@@ -3224,7 +3235,7 @@
       } catch (e) {}
     }, 0);
   };
-  window.yLite = function () {
+  window.yLite = () => {
     const on = !HTML.classList.contains('lite');
     try {
       xView(on ? 'lite' : 'rich');
@@ -3235,13 +3246,13 @@
     toast(on ? '⚡ Oddiy rejim yoqildi' : '✨ Animatsiyali rejim');
     yProfil();
   };
-  window.yVib = function (b) {
+  window.yVib = b => {
     const on = !vibOn();
     sv('vib33', on ? 1 : 0);
     b.classList.toggle('on', on);
     if (on) hap('light');
   };
-  window.yBuy = async function (id) {
+  window.yBuy = async id => {
     const it = ((H && H.shop) || []).find(x => x.id === id);
     if (!it) return;
     hap('light');
@@ -3302,7 +3313,7 @@
     );
   };
   // «📜 DOYSE sertifikati»: server joriy ism/fan/unvon bilan yozadi, site/diploma.html ochiladi (chop etish / PDF)
-  window.yCert = async function () {
+  window.yCert = async () => {
     hap('light');
     let r;
     try {
@@ -3470,7 +3481,7 @@
     x.fillText(tr('doyse.uz · Sen ham sinab ko‘r → @doyse_uz_bot'), W / 2, Hh - 180);
     return c;
   }
-  window.yStory = function (rankOnly) {
+  window.yStory = rankOnly => {
     hap('light');
     let c;
     try {
@@ -3493,7 +3504,7 @@
       '</button></div>' +
       '<button class="yqx" style="position:absolute;top:calc(16px + env(safe-area-inset-top));right:18px;background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.15);color:#fff" onclick="yOvClose()">✕</button>';
   };
-  window.yStoryGo = async function () {
+  window.yStoryGo = async () => {
     toast('Story tayyorlanmoqda…');
     try {
       const u = await v3Up(yStory.u);
@@ -3502,7 +3513,7 @@
       toast('Story ochilmadi — «Saqlash» ni bosing');
     }
   };
-  window.yStorySave = function () {
+  window.yStorySave = () => {
     const c = yStory.c;
     if (!c) return;
     c.toBlob(
@@ -3861,7 +3872,7 @@
       28,
     );
   }
-  window.yTrial = async function (ev) {
+  window.yTrial = async ev => {
     if (ev) ev.stopPropagation();
     if (typeof KO !== 'undefined' && KO) return koNo();
     hap('light');
@@ -4079,7 +4090,9 @@
       GYA = 1;
       addEventListener('deviceorientation', e => {
         if (e.beta == null) return;
-        document.querySelectorAll('.yphero[data-tilt]').forEach(h => h._gyro && h._gyro(e.beta, e.gamma));
+        document.querySelectorAll('.yphero[data-tilt]').forEach(h => {
+          h._gyro && h._gyro(e.beta, e.gamma);
+        });
       });
     }
   }
@@ -4202,7 +4215,7 @@
       yr: (r.plans || []).find(x => x.k === 'y'),
     };
   }
-  window.yPmEnd = function () {
+  window.yPmEnd = () => {
     clearTimeout(PMTm);
     const el = $('yPmS'),
       f = $('yPmF');
@@ -4211,7 +4224,9 @@
     $('yPm').classList.add('end');
     $('yPm')
       .querySelectorAll('.bars i')
-      .forEach(b => (b.className = 'done'));
+      .forEach(b => {
+        b.className = 'done';
+      });
     const p = pmPlan();
     el.innerHTML =
       '<div class="ypend">' +
@@ -4242,7 +4257,7 @@
         : '');
     pmTimers();
   };
-  window.yPrem = function (o) {
+  window.yPrem = o => {
     o = o || {};
     if ((prem() && !o.force) || koM()) return premPlans();
     if (!auth()) {
@@ -4304,7 +4319,7 @@
     else pmSlide(0);
     pmFx(el);
   };
-  window.yPmClose = function () {
+  window.yPmClose = () => {
     clearTimeout(PMTm);
     const el = $('yPm');
     if (el) el.className = '';
@@ -4316,7 +4331,7 @@
       }
     } catch (e) {}
   };
-  window.yPmBuy = function () {
+  window.yPmBuy = () => {
     hap('medium');
     yPmClose();
     if ($('yL') && $('yL').classList.contains('open')) yClose();
@@ -4348,7 +4363,7 @@
     return true;
   }
   const _ls = window.limitSheet;
-  window.yLimit = window.limitSheet = function (r) {
+  window.yLimit = window.limitSheet = r => {
     if (pmOnce('lim')) return yPrem({ why: 'limit' });
     if (typeof _ls === 'function') return _ls(r);
     yPrem({ why: 'limit', end: 1 });
@@ -4419,7 +4434,7 @@
     mqGuard();
     xkHooks();
     // tab ekranlari
-    window.centerPaint = function () {
+    window.centerPaint = () => {
       try {
         homeExtras();
       } catch (e) {}
@@ -4428,7 +4443,7 @@
       } catch (e) {}
       if (TAB === 'home') yHome();
     };
-    window.renderStat = function () {
+    window.renderStat = () => {
       if (TAB === 'stat') yProfil();
     };
     const _rp = window.renderPath;
@@ -4441,7 +4456,7 @@
       }
       return r;
     };
-    window.v3Doy = function () {
+    window.v3Doy = () => {
       if (TAB === 'doy') yDoy();
     };
     const _rc = window.renderCls;
@@ -4530,7 +4545,7 @@
   }
   // bootMain dan keyin (dhn.js o'ramlari ustidan — bu qatlam eng tashqi bo'ladi)
   // eski «DOYSE yangilandi» (v21) oynasi — v33 ekranlari o'rnida eskirgan
-  window.newsV21 = function () {};
+  window.newsV21 = () => {};
   const _bm = window.bootMain;
   window.bootMain = function () {
     const r = _bm.apply(this, arguments);

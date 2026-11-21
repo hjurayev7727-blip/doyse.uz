@@ -76,177 +76,109 @@ function sp(x) {
   return '<span>' + esc(x) + '</span>';
 }
 var MG = {
-  quiz: function () {
-    return (
-      '<p class="x-q">Insonparvarlik prinsipi JKning qaysi moddasida?</p><div class="x-o4">' +
-      ['6-modda', '7-modda', '8-modda', '10-modda']
-        .map(function (x, i) {
-          return '<span' + (i == 1 ? ' class="x-ok"' : '') + '>' + x + '</span>';
-        })
-        .join('') +
-      '</div>'
-    );
-  },
-  tf: function () {
-    return '<p class="x-q">Maxsus prevensiya jinoiy javobgarlikka tortilgan shaxsga qaratilgan.</p><div class="x-o2"><span class="x-ok">To‘g‘ri</span><span>Noto‘g‘ri</span></div>';
-  },
-  bosh: function () {
-    return '<p class="x-q x-big">Insonparvarlik prinsipi JKning <span class="x-blank"><b class="x-rv">7</b></span>-moddasida mustahkamlangan.</p><div class="x-chips"><span>6</span><span class="x-ok">7</span><span>8</span></div>';
-  },
-  gildirak: function () {
-    return '<div class="x-wh"><i></i><b></b></div><p class="x-q x-rv">Maxsus prevensiya kimga qaratilgan?</p>';
-  },
-  juft: function () {
-    return (
-      '<div class="x-jf"><div>' +
-      sp('Umumiy prevensiya') +
-      sp('Maxsus prevensiya') +
-      sp('Insonparvarlik') +
-      '</div><svg viewBox="0 0 40 90" preserveAspectRatio="none"><path d="M0 15 40 45M0 45 40 15M0 75 40 75"/></svg><div>' +
-      sp('Boshqa shaxslar') +
-      sp('Jinoyatchi shaxs') +
-      sp('7-modda') +
-      '</div></div>'
-    );
-  },
-  tartib: function () {
-    return (
-      '<div class="x-tr9">' +
-      ['Tergovga qadar tekshiruv', 'Dastlabki tergov', 'Sud muhokamasi', 'Hukm']
-        .map(function (x, i) {
-          return '<span style="--i:' + i + '"><em>' + (i + 1) + '</em>' + x + '</span>';
-        })
-        .join('') +
-      '</div>'
-    );
-  },
-  tasnif: function () {
-    return '<div class="x-cd9"><span class="x-mv">Oqibatini istab, bilib turib</span></div><div class="x-bins"><span class="x-hit">Qasd</span><span>Ehtiyotsizlik</span></div>';
-  },
-  guruh: function () {
-    return '<div class="x-cd9"><span class="x-mv">Jinoyat huquqi</span></div><div class="x-bins"><span class="x-hit">Ommaviy huquq</span><span>Xususiy huquq</span></div>';
-  },
-  xotira: function () {
-    return (
-      '<div class="x-fl">' +
-      ['Qasd', 'Ayb', 'Sud', 'Qasd', 'Hukm', 'Ayb']
-        .map(function (x) {
-          return '<span class="' + (x == 'Qasd' || x == 'Ayb' ? 'x-pr' : '') + '"><b>' + x + '</b></span>';
-        })
-        .join('') +
-      '</div>'
-    );
-  },
-  anagram: function () {
-    return (
-      '<div class="x-lt x-mix">' +
-      'GKJOAVLIRBA'
-        .split('')
-        .map(function (c) {
-          return '<span>' + c + '</span>';
-        })
-        .join('') +
-      '</div><div class="x-lt x-rv">' +
-      'JAVOBGARLIK'
-        .split('')
-        .map(function (c, i) {
-          return '<span style="--i:' + i + '">' + c + '</span>';
-        })
-        .join('') +
-      '</div>'
-    );
-  },
-  kross: function () {
-    return (
-      '<div class="x-kr"><div class="x-kh">' +
-      ['H', 'U', 'K', 'M']
-        .map(function (c, i) {
-          return '<span style="--i:' + i + '"><b>' + c + '</b></span>';
-        })
-        .join('') +
-      '</div><div class="x-kv">' +
-      ['S', 'U', 'D']
-        .map(function (c, i) {
-          return '<span style="--i:' + (i + 4) + '"><b>' + c + '</b></span>';
-        })
-        .join('') +
-      '</div></div><small class="x-hint">→ sud qarori · ↓ odil sudlov organi</small>'
-    );
-  },
-  millioner: function () {
-    return (
-      '<div class="x-ml">' +
-      ['1 000 000', '500 000', '250 000', '125 000', '64 000']
-        .map(function (x, i) {
-          return '<span style="--i:' + (4 - i) + '">' + (15 - i) + ' · ' + x + '</span>';
-        })
-        .join('') +
-      '</div>'
-    );
-  },
-  norma: function () {
-    return '<p class="x-q x-big">Jinoyat sodir etguniga qadar <span class="x-blank"><b class="x-rv">o‘n olti</b></span> yoshga to‘lgan shaxslar…</p><div class="x-chips"><span>o‘n to‘rt</span><span class="x-ok">o‘n olti</span><span>o‘n sakkiz</span></div>';
-  },
-  katak: function () {
-    return (
-      '<div class="x-kt">' +
-      ['1', '2', '+15', '4', '✗', '6', '7', '+25', '9']
-        .map(function (x, i) {
-          return '<span class="' + (/[+✗]/.test(x) ? 'x-pr' : '') + '" style="--i:' + i + '">' + x + '</span>';
-        })
-        .join('') +
-      '</div>'
-    );
-  },
-  quti: function () {
-    return (
-      '<div class="x-kt">' +
-      ['?', '?', '★', '?', '?', '?']
-        .map(function (x, i) {
-          return '<span class="' + (x == '★' ? 'x-pr' : '') + '" style="--i:' + i + '">' + x + '</span>';
-        })
-        .join('') +
-      '</div>'
-    );
-  },
-  omad: function () {
-    return '<div class="x-wh"><i></i><b></b></div><p class="x-q x-rv">Tanlandi: 3-bob</p>';
-  },
-  bahs: function () {
-    return '<p class="x-q">Uyiga kirgan o‘g‘rini otdi. Zaruriy mudofaami?</p><div class="x-o2"><span>Ha · 32% → 58%</span><span>Yo‘q · 68% → 42%</span></div>';
-  },
-  soz: function () {
-    return (
-      '<div class="x-sz">' +
-      ['KDALIL', 'QOSAYB', 'HUKMRT', 'ESUDNA']
-        .map(function (r, y) {
-          return r
-            .split('')
-            .map(function (c, x) {
-              var on = (y == 0 && x > 0) || (y == 3 && x > 0 && x < 4);
-              return '<span class="' + (on ? 'x-w' : '') + '">' + c + '</span>';
-            })
-            .join('');
-        })
-        .join('') +
-      '</div>'
-    );
-  },
+  quiz: () =>
+    '<p class="x-q">Insonparvarlik prinsipi JKning qaysi moddasida?</p><div class="x-o4">' +
+    ['6-modda', '7-modda', '8-modda', '10-modda']
+      .map((x, i) => '<span' + (i == 1 ? ' class="x-ok"' : '') + '>' + x + '</span>')
+      .join('') +
+    '</div>',
+  tf: () =>
+    '<p class="x-q">Maxsus prevensiya jinoiy javobgarlikka tortilgan shaxsga qaratilgan.</p><div class="x-o2"><span class="x-ok">To‘g‘ri</span><span>Noto‘g‘ri</span></div>',
+  bosh: () =>
+    '<p class="x-q x-big">Insonparvarlik prinsipi JKning <span class="x-blank"><b class="x-rv">7</b></span>-moddasida mustahkamlangan.</p><div class="x-chips"><span>6</span><span class="x-ok">7</span><span>8</span></div>',
+  gildirak: () => '<div class="x-wh"><i></i><b></b></div><p class="x-q x-rv">Maxsus prevensiya kimga qaratilgan?</p>',
+  juft: () =>
+    '<div class="x-jf"><div>' +
+    sp('Umumiy prevensiya') +
+    sp('Maxsus prevensiya') +
+    sp('Insonparvarlik') +
+    '</div><svg viewBox="0 0 40 90" preserveAspectRatio="none"><path d="M0 15 40 45M0 45 40 15M0 75 40 75"/></svg><div>' +
+    sp('Boshqa shaxslar') +
+    sp('Jinoyatchi shaxs') +
+    sp('7-modda') +
+    '</div></div>',
+  tartib: () =>
+    '<div class="x-tr9">' +
+    ['Tergovga qadar tekshiruv', 'Dastlabki tergov', 'Sud muhokamasi', 'Hukm']
+      .map((x, i) => '<span style="--i:' + i + '"><em>' + (i + 1) + '</em>' + x + '</span>')
+      .join('') +
+    '</div>',
+  tasnif: () =>
+    '<div class="x-cd9"><span class="x-mv">Oqibatini istab, bilib turib</span></div><div class="x-bins"><span class="x-hit">Qasd</span><span>Ehtiyotsizlik</span></div>',
+  guruh: () =>
+    '<div class="x-cd9"><span class="x-mv">Jinoyat huquqi</span></div><div class="x-bins"><span class="x-hit">Ommaviy huquq</span><span>Xususiy huquq</span></div>',
+  xotira: () =>
+    '<div class="x-fl">' +
+    ['Qasd', 'Ayb', 'Sud', 'Qasd', 'Hukm', 'Ayb']
+      .map(x => '<span class="' + (x == 'Qasd' || x == 'Ayb' ? 'x-pr' : '') + '"><b>' + x + '</b></span>')
+      .join('') +
+    '</div>',
+  anagram: () =>
+    '<div class="x-lt x-mix">' +
+    'GKJOAVLIRBA'
+      .split('')
+      .map(c => '<span>' + c + '</span>')
+      .join('') +
+    '</div><div class="x-lt x-rv">' +
+    'JAVOBGARLIK'
+      .split('')
+      .map((c, i) => '<span style="--i:' + i + '">' + c + '</span>')
+      .join('') +
+    '</div>',
+  kross: () =>
+    '<div class="x-kr"><div class="x-kh">' +
+    ['H', 'U', 'K', 'M'].map((c, i) => '<span style="--i:' + i + '"><b>' + c + '</b></span>').join('') +
+    '</div><div class="x-kv">' +
+    ['S', 'U', 'D'].map((c, i) => '<span style="--i:' + (i + 4) + '"><b>' + c + '</b></span>').join('') +
+    '</div></div><small class="x-hint">→ sud qarori · ↓ odil sudlov organi</small>',
+  millioner: () =>
+    '<div class="x-ml">' +
+    ['1 000 000', '500 000', '250 000', '125 000', '64 000']
+      .map((x, i) => '<span style="--i:' + (4 - i) + '">' + (15 - i) + ' · ' + x + '</span>')
+      .join('') +
+    '</div>',
+  norma: () =>
+    '<p class="x-q x-big">Jinoyat sodir etguniga qadar <span class="x-blank"><b class="x-rv">o‘n olti</b></span> yoshga to‘lgan shaxslar…</p><div class="x-chips"><span>o‘n to‘rt</span><span class="x-ok">o‘n olti</span><span>o‘n sakkiz</span></div>',
+  katak: () =>
+    '<div class="x-kt">' +
+    ['1', '2', '+15', '4', '✗', '6', '7', '+25', '9']
+      .map((x, i) => '<span class="' + (/[+✗]/.test(x) ? 'x-pr' : '') + '" style="--i:' + i + '">' + x + '</span>')
+      .join('') +
+    '</div>',
+  quti: () =>
+    '<div class="x-kt">' +
+    ['?', '?', '★', '?', '?', '?']
+      .map((x, i) => '<span class="' + (x == '★' ? 'x-pr' : '') + '" style="--i:' + i + '">' + x + '</span>')
+      .join('') +
+    '</div>',
+  omad: () => '<div class="x-wh"><i></i><b></b></div><p class="x-q x-rv">Tanlandi: 3-bob</p>',
+  bahs: () =>
+    '<p class="x-q">Uyiga kirgan o‘g‘rini otdi. Zaruriy mudofaami?</p><div class="x-o2"><span>Ha · 32% → 58%</span><span>Yo‘q · 68% → 42%</span></div>',
+  soz: () =>
+    '<div class="x-sz">' +
+    ['KDALIL', 'QOSAYB', 'HUKMRT', 'ESUDNA']
+      .map((r, y) =>
+        r
+          .split('')
+          .map((c, x) => {
+            var on = (y == 0 && x > 0) || (y == 3 && x > 0 && x < 4);
+            return '<span class="' + (on ? 'x-w' : '') + '">' + c + '</span>';
+          })
+          .join(''),
+      )
+      .join('') +
+    '</div>',
 };
 function demo(t) {
   return '<div class="dm mg mg-' + t + '">' + (MG[t] ? MG[t]() : '') + '</div>';
 }
 function gtBlock() {
-  var gt =
-    GTMY &&
-    GTMY.filter(function (x) {
-      return x.open;
-    });
+  var gt = GTMY && GTMY.filter(x => x.open);
   if (!gt || !gt.length) return '';
   return (
     '<div class="hd9"><h2>Ustozingizdan</h2></div><div class="cd gl">' +
     gt
-      .map(function (x) {
+      .map(x => {
         var go = x.gid.indexOf('u-') == 0 ? '#/u/' + x.gid.slice(2) : '#/o/' + x.gid;
         return (
           '<div class="ch fdr" data-go="' +
@@ -289,14 +221,14 @@ function strDraw() {
   try {
     L = JSON.parse(B.dataset.links);
   } catch (e) {}
-  var P = function (id) {
+  var P = id => {
     var p = document.querySelector('#ev-' + id + ' .pin');
     if (!p || !p.offsetParent) return null;
     var r = p.getBoundingClientRect();
     return [r.left + r.width / 2 - bb.left, r.top + r.height / 2 - bb.top];
   };
   S.setAttribute('viewBox', '0 0 ' + bb.width + ' ' + bb.height);
-  S.innerHTML = L.map(function (l) {
+  S.innerHTML = L.map(l => {
     var a = P(l[0]),
       c = P(l[1]);
     if (!a || !c) return '';
@@ -327,7 +259,7 @@ addEventListener('resize', strDraw);
 /* galereya: kursor ortidan oltin chegara nuri */
 document.addEventListener(
   'pointermove',
-  function (e) {
+  e => {
     var c = e.target.closest && e.target.closest('.tc9');
     if (!c) return;
     var r = c.getBoundingClientRect();
@@ -348,18 +280,14 @@ function czOpen(id) {
     XD('oylayapti', 72) +
     '<p class="sub2">Doyse ochilmoqda…</p></div>';
   fetch('/api?action=oyin&id=' + encodeURIComponent(id))
-    .then(function (r) {
-      return r.json();
-    })
-    .then(function (o) {
-      var it = (o.items || []).filter(function (x) {
-        return x.o && x.o.length;
-      });
+    .then(r => r.json())
+    .then(o => {
+      var it = (o.items || []).filter(x => x.o && x.o.length);
       if (!it.length) throw 0;
       CZQ = it[Math.floor(Math.random() * it.length)];
       czDraw(null);
     })
-    .catch(function () {
+    .catch(() => {
       z.innerHTML =
         '<div class="czp paper">' +
         XD('hechqisi', 72) +
@@ -387,8 +315,8 @@ function czDraw(pick) {
     esc(q.q) +
     '</h3><div class="czo">' +
     q.o
-      .map(function (o, i) {
-        return (
+      .map(
+        (o, i) =>
           '<button data-czo="' +
           i +
           '" class="' +
@@ -399,9 +327,8 @@ function czDraw(pick) {
           'ABCD'[i] +
           '</span>' +
           esc(o) +
-          '</button>'
-        );
-      })
+          '</button>',
+      )
       .join('') +
     '</div>' +
     (done
@@ -428,7 +355,7 @@ function czDraw(pick) {
 }
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     var t = e.target.closest('[data-case],[data-czo],[data-czx],[data-czn]');
     if (!t) return;
     e.stopPropagation();
@@ -442,7 +369,7 @@ document.addEventListener(
   },
   true,
 );
-document.addEventListener('keydown', function (e) {
+document.addEventListener('keydown', e => {
   var v = e.target.closest && e.target.closest('.ev,.tc9,.bk9,.dcd');
   if (v && (e.key == 'Enter' || e.key == ' ')) {
     e.preventDefault();
@@ -454,7 +381,7 @@ document.addEventListener('keydown', function (e) {
   }
 });
 /* emoji → chiziqli ikonka (craft-floor: emoji ikonka o'rnida emas). Butun sahifa matn tugunlarida, DOM o'zgarganda ham (MutationObserver). */
-(function () {
+(() => {
   var P = {
       grad: '<path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>',
       star: '<path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3l-5.5 2.9 1-6.2L3 9.6l6.2-.9z"/>',
@@ -534,19 +461,8 @@ document.addEventListener('keydown', function (e) {
       '→': '',
     };
   delete M['→'];
-  var keys = Object.keys(M).sort(function (a, b) {
-      return b.length - a.length;
-    }),
-    RE = new RegExp(
-      '(' +
-        keys
-          .map(function (k) {
-            return k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-          })
-          .join('|') +
-        ')\uFE0F?',
-      'g',
-    ),
+  var keys = Object.keys(M).sort((a, b) => b.length - a.length),
+    RE = new RegExp('(' + keys.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')\uFE0F?', 'g'),
     SKIP = /^(SCRIPT|STYLE|TEXTAREA|INPUT|OPTION|TITLE|svg|SVG|CANVAS)$/;
   function ico(k) {
     var a = k.split(' '),
@@ -567,7 +483,7 @@ document.addEventListener('keydown', function (e) {
     else {
       if (SKIP.test(root.nodeName) || (root.closest && root.closest('svg,textarea,[contenteditable],.ei'))) return;
       var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
-        acceptNode: function (n) {
+        acceptNode: n => {
           var p = n.parentNode;
           return p && !SKIP.test(p.nodeName) && !(p.closest && p.closest('svg,textarea,.ei')) && RE.test(n.nodeValue)
             ? ((RE.lastIndex = 0), 1)
@@ -576,7 +492,7 @@ document.addEventListener('keydown', function (e) {
       });
       while (w.nextNode()) L.push(w.currentNode);
     }
-    L.forEach(function (n) {
+    L.forEach(n => {
       var p = n.parentNode;
       if (!p || SKIP.test(p.nodeName)) return;
       RE.lastIndex = 0;
@@ -584,24 +500,22 @@ document.addEventListener('keydown', function (e) {
       RE.lastIndex = 0;
       var s = document.createElement('span');
       s.className = 'eiw';
-      s.innerHTML = esc(n.nodeValue).replace(RE, function (m, k) {
-        return ico(M[k]) || m;
-      });
+      s.innerHTML = esc(n.nodeValue).replace(RE, (m, k) => ico(M[k]) || m);
       p.replaceChild(s, n);
       if (s.childNodes.length === 1 && s.firstChild.nodeType === 3) p.replaceChild(s.firstChild, s);
     });
   }
   var Q = [],
     T = 0;
-  new MutationObserver(function (ms) {
-    ms.forEach(function (m) {
-      m.addedNodes.forEach(function (n) {
+  new MutationObserver(ms => {
+    ms.forEach(m => {
+      m.addedNodes.forEach(n => {
         Q.push(n);
       });
       if (m.type === 'characterData') Q.push(m.target);
     });
     if (!T)
-      T = setTimeout(function () {
+      T = setTimeout(() => {
         T = 0;
         var q = Q;
         Q = [];
@@ -612,12 +526,11 @@ document.addEventListener('keydown', function (e) {
 })();
 /* bo'sh holat (199): «Kirish kerak» — Doysecha bilan */
 var _ln9 = loginNeed;
-loginNeed = function () {
-  return _ln9().replace(
+loginNeed = () =>
+  _ln9().replace(
     '<h2',
     '<div style="display:grid;justify-items:center;margin:-8px 0 10px">' + XD('salom', 110, null, 1) + '</div><h2',
   );
-};
 /* 09.11 (214): kirgan har bir foydalanuvchi profilini ko'radi — «Telegramda ro'yxatdan o'ting» devori yo'q.
    O'qituvchi/admin (talaba statistikasisiz), fanga hali yozilmagan talaba — saytdagi natijalari va Mini App tugmasi bilan. */
 /* 09.11 (217): O'rganish = mavzu doyselari (muqovali), Mashq = ixcham mashq ro'yxati (muqovasiz, tur rangida) — bir-birini takrorlamaydi.
@@ -629,7 +542,7 @@ route = function () {
 };
 /* 09.11 (218): kirishni boshqa tabda/qayta yuklangan sahifada ham yakunlash. iPhone «Telegramda ochish» ni yangi tabda ochadi —
    qaytganda sahifa yangidan yuklanadi va kod yo'qolardi. Kod localStorage da (10 daqiqa) yoki botdagi «Saytga qaytish» havolasida (?wl=). */
-(function () {
+(() => {
   var m = location.search.match(/[?&]wl=([a-z0-9]{6,12})/),
     v = sget('dy_wl') || '',
     code = v.split('|')[0],
@@ -651,7 +564,7 @@ route = function () {
       return;
     }
     busy = 1;
-    api({ a: 'web.login.poll', code: code, k: k }).then(function (x) {
+    api({ a: 'web.login.poll', code: code, k: k }).then(x => {
       busy = 0;
       if (x.token) {
         clearInterval(iv);
@@ -667,8 +580,8 @@ route = function () {
     });
   }
   go();
-  ['visibilitychange', 'focus', 'pageshow'].forEach(function (ev) {
-    (ev == 'visibilitychange' ? document : window).addEventListener(ev, function () {
+  ['visibilitychange', 'focus', 'pageshow'].forEach(ev => {
+    (ev == 'visibilitychange' ? document : window).addEventListener(ev, () => {
       if (document.visibilityState != 'hidden') go();
     });
   });

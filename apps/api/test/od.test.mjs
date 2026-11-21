@@ -96,5 +96,7 @@ ok(oq.room, 'quiet: sinov xonasi ochildi', oq);
 await A({ a: 'ses.cmd', room: oq.room, c: 'end' });
 
 console.log(`od: ${pass} o'tdi, ${fails.length} xato`);
-fails.forEach(f => console.log('  ✗ ' + f));
+fails.forEach(f => {
+  console.log('  ✗ ' + f);
+});
 process.exit(fails.length ? 1 : 0);

@@ -44,7 +44,7 @@ sh(
 // --- soxta Telegram (9913) ---
 const CALLS = [];
 const srv = http.createServer((req, res) => {
-  let b = [];
+  const b = [];
   req.on('data', c => b.push(c));
   req.on('end', () => {
     const method = req.url.split('/').pop();
@@ -505,5 +505,7 @@ try {
 }
 
 console.log(`\nteacher: ${pass} o'tdi, ${fails.length} xato`);
-fails.forEach(f => console.log('  ✗ ' + f));
+fails.forEach(f => {
+  console.log('  ✗ ' + f);
+});
 process.exit(fails.length ? 1 : 0);

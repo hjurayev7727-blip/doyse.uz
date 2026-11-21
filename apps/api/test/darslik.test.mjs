@@ -235,5 +235,7 @@ try {
   console.error(log.slice(-1500));
 }
 console.log(`darslik: ${pass} ✓, ${fails.length} ✗`);
-fails.forEach(f => console.log('✗ ' + f));
+fails.forEach(f => {
+  console.log('✗ ' + f);
+});
 fin(fails.length ? 1 : 0);

@@ -3,12 +3,12 @@
 // Seriya/XP/reyting — har fanda alohida (har yozilishning o'z pk si), Premium — bitta obuna barcha fanlarga (premium.mjs: aka-uka pk lar).
 // kv: fanlar (reestr ustidan yozish), en_<tg> [{fan, gr, pk, name, ts}], pkt_<pk> tg (pk → Telegram).
 import { now, miniUrl } from './util.mjs';
-import { GROUPS, isGroup } from './game.mjs';
+import { isGroup } from './game.mjs';
 import { groupCfg } from './group.mjs';
 import { teamOfPk } from './premium.mjs';
 import { checkInitData, getUser, learner, saveUser } from './tg.mjs';
-import { memOf, memByTg, memsOfTg, memSet, memPatch, contentGr, isHome, homeGr, newPk } from './mem.mjs';
-import { stokIssue, stokDropFor } from './stok.mjs';
+import { memOf, memByTg, memsOfTg, memSet, contentGr, isHome, newPk } from './mem.mjs';
+import { stokIssue } from './stok.mjs';
 import { streakOf } from './engage.mjs';
 import { silentAt } from './xabarcap.mjs';
 import { arenaOfGr, arenaOfFan, arenaReady } from './arena.mjs';

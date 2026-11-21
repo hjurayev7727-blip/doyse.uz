@@ -335,5 +335,7 @@ r = await api({ a: 'chpw', tok: r.tok, old: 'yangiparol2', pw: 'testparol1' });
 ok(r.tok, 'parol qaytarildi');
 
 console.log(`${pass} o'tdi, ${fails.length} xato`);
-fails.forEach(f => console.log(' ✗ ' + f));
+fails.forEach(f => {
+  console.log(' ✗ ' + f);
+});
 process.exit(fails.length ? 1 : 0);

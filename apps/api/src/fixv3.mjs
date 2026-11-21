@@ -2,7 +2,7 @@
 //   1) Abdumannonov Dilshod — rasmiy 105 jurnalida bor, MEHMON'ga xato ko'chirilgan edi → 105 ga qaytariladi (Premium/natijalar bilan; jamoasiz — keyin ustoz tasdig'i)
 //   2) ismlar jurnaldagidek «Familiya Ism» (stud.merge — natija, arxiv, Premium, Telegram bog'lanishi bilan)
 //   3) ro'yxat matnlari yangi ismlar bilan (jamoalar o'zgarmaydi; eski kalitlar alias bo'lib qoladi)
-import { ADMIN_NAMES, canonName, simKey } from './names.mjs';
+import { ADMIN_NAMES, canonName } from './names.mjs';
 import { parseRoster } from './roster.mjs';
 import { groupCfg } from './group.mjs';
 import { moveProfile } from './tg.mjs';

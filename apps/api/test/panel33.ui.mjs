@@ -350,7 +350,7 @@ try {
   }
 
   /* ---------- USTOZ: Bugun, konstruktor ---------- */
-  let P = await asUser(TT, 't');
+  const P = await asUser(TT, 't');
   ok(
     (await P.ev('document.querySelectorAll("#tabs .tab").length')) === 5,
     'ustoz: 5 tab',
@@ -656,7 +656,11 @@ try {
   tgSrv.close();
   web.close();
 }
-errs.filter(Boolean).forEach(e => fails.push('JS xato: ' + String(e).slice(0, 200)));
+errs.filter(Boolean).forEach(e => {
+  fails.push('JS xato: ' + String(e).slice(0, 200));
+});
 console.log(`panel33 UI: ${pass} o'tdi, ${fails.length} xato`);
-fails.forEach(f => console.log('  ✗ ' + f));
+fails.forEach(f => {
+  console.log('  ✗ ' + f);
+});
 process.exit(fails.length ? 1 : 0);

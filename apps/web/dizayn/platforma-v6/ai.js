@@ -18,9 +18,7 @@ function aiModal() {
         ['bank', 'DOYSE mavzusi'],
         ['free', 'Erkin mavzu'],
       ]
-        .map(function (t) {
-          return '<button data-aisrc="' + t[0] + '" aria-selected="' + (AISRC == t[0]) + '">' + t[1] + '</button>';
-        })
+        .map(t => '<button data-aisrc="' + t[0] + '" aria-selected="' + (AISRC == t[0]) + '">' + t[1] + '</button>')
         .join('') +
       '</div>' +
       (AISRC == 'text'
@@ -28,17 +26,13 @@ function aiModal() {
         : AISRC == 'bank'
           ? '<div class="mdt" id="aitp" style="max-height:220px;overflow:auto">' +
             TP.slice(0, 120)
-              .map(function (t) {
-                return '<button data-aitp="' + esc(t.k) + '" aria-pressed="false">' + esc(t.title) + '</button>';
-              })
+              .map(t => '<button data-aitp="' + esc(t.k) + '" aria-pressed="false">' + esc(t.title) + '</button>')
               .join('') +
             '</div>'
           : '<input id="aifr" style="width:100%" placeholder="Masalan: Jinoyat ishtirokchiligi turlari">') +
       '<b style="display:block;margin:12px 0 6px">Nechta element</b><div class="mdt" id="ain">' +
       [5, 8, 12]
-        .map(function (n, i) {
-          return '<button data-ain="' + n + '" aria-pressed="' + (i == 1) + '">' + n + '</button>';
-        })
+        .map((n, i) => '<button data-ain="' + n + '" aria-pressed="' + (i == 1) + '">' + n + '</button>')
         .join('') +
       '</div>' +
       '<div class="acts2" style="margin-top:14px"><button class="pill" data-aigo>Yaratish</button><button class="ghost" data-x>Bekor</button></div><p class="sub2" id="aist" aria-live="polite"></p>',
@@ -62,14 +56,9 @@ function aiApply(r) {
   var ck = r.checks || {},
     bad = 0,
     okn = 0;
-  if (k == 'pair')
-    w.pairs = w.pairs
-      .filter(function (p) {
-        return p[0].trim();
-      })
-      .concat(r.pairs || []);
+  if (k == 'pair') w.pairs = w.pairs.filter(p => p[0].trim()).concat(r.pairs || []);
   else {
-    var add = (r.items || []).map(function (x, i) {
+    var add = (r.items || []).map((x, i) => {
       var y = JSON.parse(JSON.stringify(x));
       if (k == 'q') {
         while (y.o.length < 4) y.o.push('');
@@ -83,17 +72,13 @@ function aiApply(r) {
       return y;
     });
     if (k == 'cat' && r.cats && r.cats.length) w.cats = r.cats;
-    w.items = w.items
-      .filter(function (x) {
-        return x.q || x.t || x.w;
-      })
-      .concat(add);
+    w.items = w.items.filter(x => x.q || x.t || x.w).concat(add);
   }
   return { bad: bad, okn: okn };
 }
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     var t = e.target.closest('[data-aisrc],[data-aitp],[data-ain],[data-aigo],[data-ureport]');
     if (!t || t.disabled) return;
     var d = t.dataset;
@@ -104,7 +89,7 @@ document.addEventListener(
       return;
     }
     if (d.aitp != null || d.ain) {
-      [].forEach.call(t.parentNode.children, function (x) {
+      [].forEach.call(t.parentNode.children, x => {
         x.setAttribute('aria-pressed', 'false');
       });
       t.setAttribute('aria-pressed', 'true');
@@ -130,7 +115,7 @@ document.addEventListener(
       } else b.topic = $('aifr').value;
       t.disabled = true;
       st.textContent = 'AI ishlamoqda… (20–60 soniya)';
-      api(b).then(function (r) {
+      api(b).then(r => {
         t.disabled = false;
         if (!r.ok) {
           st.textContent = AIERR[r.err] || 'Xato.';
@@ -154,9 +139,9 @@ document.addEventListener(
         login(1);
         return;
       }
-      uiText('Qanday xato bor?', 'Masalan: noto‘g‘ri javob, eskirgan modda').then(function (why2) {
+      uiText('Qanday xato bor?', 'Masalan: noto‘g‘ri javob, eskirgan modda').then(why2 => {
         if (why2 == null) return;
-        api({ a: 'ug.report', id: d.ureport, why: why2 }).then(function (r) {
+        api({ a: 'ug.report', id: d.ureport, why: why2 }).then(r => {
           toast(r.ok ? 'Rahmat! Admin ko‘rib chiqadi.' : 'Yuborilmadi');
         });
       });

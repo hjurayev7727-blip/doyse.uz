@@ -9,13 +9,13 @@
 import { foReady } from './fo.mjs';
 import { DurableObject } from 'cloudflare:workers';
 import { now, dayTK, rnd } from './util.mjs';
-import { tgApi, enqueue } from './outbox.mjs';
+import { tgApi } from './outbox.mjs';
 import { QZ } from './quiz_data.mjs';
 import { DQ } from './darslik_data.mjs';
 import { premiumOf } from './premium.mjs';
 import { Store } from './store.mjs';
 import { loadGroups, mnomOf } from './game.mjs';
-import { topicsOf, pickQ, sendQuiz, streakOf, msgOf, botName, HOUR, amqChunk } from './engage.mjs';
+import { topicsOf, pickQ, sendQuiz, streakOf, botName, HOUR, amqChunk } from './engage.mjs';
 
 const byId = new Map(QZ.concat(DQ.map(q => ({ ...q, sd: 1 }))).map(q => [q.id, q])); // 13.10: pickQ (engage) darslik bankidan ham tanlaydi
 const FREE_Q = 3,
@@ -496,7 +496,7 @@ export async function groupTournament(S, chat, gr, o = {}) {
   const env = S.env || {},
     cur = await getSt(S)(chat);
   if (cur && now() - cur.t0 < 30 * 60e3) return false; // turnir davom etmoqda
-  let list = o.qs || [];
+  const list = o.qs || [];
   if (!o.qs) {
     const topics = await topicsOf(S, gr),
       avoid = new Set();

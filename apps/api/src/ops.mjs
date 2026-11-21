@@ -75,7 +75,9 @@ export async function flush(S, force) {
       ),
     );
   } catch {
-    rows.forEach(([k, n]) => count(k, n));
+    rows.forEach(([k, n]) => {
+      count(k, n);
+    });
   }
 }
 export async function logErr(S, where, e) {

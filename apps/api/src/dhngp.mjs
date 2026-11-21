@@ -62,7 +62,9 @@ async function dayQs(S, day) {
       );
     const ids = fresh.slice(0, QN).map(q => q.id);
     if (!ids.length) return null;
-    ids.forEach(id => used.add(id));
+    ids.forEach(id => {
+      used.add(id);
+    });
     await S.set('dhn_gq_used', [...used].slice(-500));
     rec = { ids };
     await S.set('dhn_gq_' + day, rec);

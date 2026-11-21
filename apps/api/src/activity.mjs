@@ -65,7 +65,7 @@ export const normWord = w =>
 export const nameWords = s =>
   String(s || '')
     .trim()
-    .split(/[\s\-]+/)
+    .split(/[\s-]+/)
     .map(normWord)
     .filter(w => w.length >= 2 && !DROP_W.has(w));
 function lev(a, b) {
@@ -625,7 +625,7 @@ export async function groupActivity(S, gr, { from = '', to = '', rooms = null } 
   for (const s of sessions) {
     const pres = new Map(); // personId → {scores[], team, t1}
     const roomsOut = [];
-    let adj = {};
+    const adj = {};
     for (const x of s.rooms) {
       const rec = x.aid ? recs.get(x.aid) : null,
         rows = byRoom.get(x.room) || [],

@@ -56,7 +56,9 @@ export class Store {
         ).results,
       );
     }
-    need.forEach(k => this.cache.set(k, undefined));
+    need.forEach(k => {
+      this.cache.set(k, undefined);
+    });
     for (const r of results) this.put(r.k, r.v);
   }
 

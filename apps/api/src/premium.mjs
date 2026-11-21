@@ -4,8 +4,8 @@
 // To'lov: sayt — Click / Payme / qo'lda (o'qituvchi tasdiqlaydi); Telegram Mini App — faqat Telegram Stars (Telegram qoidasi).
 // Muhit: PAYME_MERCHANT_ID, CLICK_SERVICE_ID, CLICK_MERCHANT_ID (vars); PAYME_KEY, CLICK_SECRET (secrets); PAYME_TEST=1 — sinov kassasi.
 import { now, rnd, str, rateOk, miniUrl, safeEq, sha } from './util.mjs';
-import { Q, STAGES, isGroup, isMission, localize, langOf, GROUPS } from './game.mjs';
-import { groupCfg, pinCheck, progKeyOf } from './group.mjs';
+import { Q, isGroup, isMission, localize, langOf, GROUPS } from './game.mjs';
+import { groupCfg, pinCheck } from './group.mjs';
 import { stokGet } from './stok.mjs';
 import { ev } from './ph.mjs'; // 14.10: PostHog (serverdan)
 import { md5 } from './md5.mjs';
@@ -16,21 +16,7 @@ import { apSyncPk } from './apsync.mjs'; // 16.11 ko'prik: DOYSE Premium/VIP/sin
 import { tgApi, enqueue } from './outbox.mjs';
 import { simKey } from './names.mjs';
 import { adminRows } from './auth.mjs';
-import {
-  memCache,
-  pkOfName,
-  memOf,
-  memLoad,
-  grOfPk,
-  grOfS,
-  sgrOfS,
-  teamOfS,
-  legacyGr,
-  legacyName,
-  grSql,
-  memCond,
-  contentGr,
-} from './mem.mjs';
+import { memCache, pkOfName, memOf, memLoad, grOfPk, legacyGr, legacyName, grSql, contentGr } from './mem.mjs';
 
 const DAY = 864e5;
 // v16 (05.10 poll #3): jamoa chegirmasi (−25%, jamoadan 4 kishi Premium/buyurtma)

@@ -227,11 +227,11 @@ if (mode === 'batch' && (kind === 'gen' || kind === 'ver')) {
     E = JSON.parse(fs.readFileSync(fs.existsSync(vp) ? vp : D + `ser/gen/${t}.json`, 'utf8')).eps;
   E.forEach((e, i) => {
     console.log(`\n## ${i + 1}-qism. ${e.t}\n` + e.s.join(' ') + '\n');
-    e.q.forEach((q, j) =>
+    e.q.forEach((q, j) => {
       console.log(
         `${j + 1}. ${q.q}\n   A) ${q.o[0]} ✓  B) ${q.o[1]}  C) ${q.o[2]}  D) ${q.o[3]}\n   💡 ${q.e} [${q.s}]`,
-      ),
-    );
+      );
+    });
     console.log('➡ ' + e.cliff);
   });
 } else console.log('foydalanish: serial.mjs batch gen|ver [mNN…] | apply | show [mNN]');

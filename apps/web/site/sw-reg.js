@@ -5,18 +5,18 @@ try {
   if ('serviceWorker' in navigator) {
     var _dyHad = !!navigator.serviceWorker.controller;
     var _dyRl = false;
-    navigator.serviceWorker.addEventListener('controllerchange', function () {
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
       if (!_dyHad || _dyRl) return;
       _dyRl = true;
       location.reload();
     });
     navigator.serviceWorker
       .register('sw.js?v=10')
-      .then(function (reg) {
+      .then(reg => {
         try {
           reg.update();
         } catch (e) {}
       })
-      .catch(function () {});
+      .catch(() => {});
   }
 } catch (e) {}

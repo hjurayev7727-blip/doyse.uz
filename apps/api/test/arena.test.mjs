@@ -144,5 +144,7 @@ for (const [fan, GR, IDP, NAME] of FANS) {
   ok(r.ok && r.st === 'soon', fan + ': yopildi', r);
 }
 console.log(`Arena: ${pass} o‘tdi, ${fails.length} xato`);
-fails.forEach(f => console.log('  ✗ ' + f));
+fails.forEach(f => {
+  console.log('  ✗ ' + f);
+});
 process.exit(fails.length ? 1 : 0);

@@ -45,7 +45,7 @@ const dhSrc = s =>
       '</div>'
     : '';
 
-(function () {
+(() => {
   const st = document.createElement('style');
   st.textContent =
     ':root{--dh:#12A27A;--dh2:#68635A;--dhd:#59554D}' +
@@ -96,7 +96,7 @@ function fanApply() {
   if (isDhnU()) dhMashq();
 }
 const _mhDh = modeHub;
-modeHub = function (h) {
+modeHub = h => {
   const cm = /^dhnc_([A-Za-z0-9]{4,6})$/.exec(h || '');
   if (cm) {
     FAN = 'dhn';
@@ -940,19 +940,6 @@ async function dhEnd() {
             .join(', ') +
           '</div>'
         : '');
-  /*cls v2*/ if (false)
-    DH.cls,
-      DH.round,
-      '<div style="font-size:52px;font-weight:900;margin:6px 0">' +
-        right +
-        ' / ' +
-        n +
-        '</div><div class="dim" style="font-size:15px">' +
-        DH.round +
-        '-raund · ⏱ ' +
-        dhMs(ms) +
-        (r && r.ok ? '<br>Jami: <b>' + r.tot + '</b> ball · sinfda <b>' + r.cplace + '-o‘rin</b> / ' + r.cn : '') +
-        '</div><div style="color:var(--dhd);font-weight:900;margin-top:8px">📡 Natijangiz ustoz ekranida</div>';
   dhFull(0);
   const wrong = DH.qs.map((q, i) => ({ q, a: DH.a[i] })).filter(z => z.a !== z.q.c);
   cSheet(
@@ -1160,7 +1147,7 @@ function dhInstall() {
         };
     } catch (e) {}
   };
-  wrap('renderPath', function () {
+  wrap('renderPath', () => {
     dhMashq();
     try {
       hdr();

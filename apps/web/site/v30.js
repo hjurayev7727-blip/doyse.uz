@@ -5,7 +5,7 @@
    • Markazda DOYSE imzo tugmasi (logo — sariq papka): yangiliklar karuseli, lenta + HAMKOR kartalari, TOP-10, do'st, Premium, kanal
    • Profil → «Fanlarim» kartochkalari; «Mehmon» talabaga guruh tanlash kartasi; Telegram tepa/pastki paneli fan rangida
    talaba.html dagi umumiy yordamchilar: $, esc, api, ME, KO, TGW, sv, ld, go, show, vib, closeSheet, premSheet, refOpen, normName. */
-(function () {
+(() => {
   const st = document.createElement('style');
   st.textContent =
     ':root{--v3a:#F5B83D;--v3d:#C98300;--v3t:#2a1d00;--v3s:#FFF4DA}' +
@@ -464,7 +464,9 @@ async function v3Switch(fid) {
       );
       Object.keys(localStorage)
         .filter(k => k.startsWith('dyko_'))
-        .forEach(k => localStorage.removeItem(k));
+        .forEach(k => {
+          localStorage.removeItem(k);
+        });
       sessionStorage.setItem('v3cur', fid);
     } catch (e) {}
     return setTimeout(() => location.reload(), 380);
@@ -483,7 +485,7 @@ async function v3Switch(fid) {
   v3Go(r, fid);
 }
 // Sahifa qayta yuklanganda parda o'sha rangda turib, bosh sahifa chizilgach ochiladi
-(function () {
+(() => {
   let fid = '';
   try {
     fid = sessionStorage.getItem('v3cur') || '';
@@ -510,7 +512,9 @@ async function v3Intro(fid) {
     document.body.appendChild(o);
   }
   const col = d.o || [d.c[0] + '8C', d.c[1] + '8C', d.c[0], d.c[1]];
-  ['o1', 'o2', 'o3', 'o4'].forEach((v, i) => o.style.setProperty('--' + v, col[i]));
+  ['o1', 'o2', 'o3', 'o4'].forEach((v, i) => {
+    o.style.setProperty('--' + v, col[i]);
+  });
   const nm = esc(d.n).replace(/ (\S+)$/, ' <em>$1</em>'),
     gl = null;
   o.innerHTML =
@@ -1019,7 +1023,9 @@ function v3CarAuto() {
   if (!c) return;
   c.onscroll = () => {
     const i = Math.round(c.scrollLeft / (c.clientWidth + 12));
-    document.querySelectorAll('#v3Cd i').forEach((d, j) => d.classList.toggle('on', j === i));
+    document.querySelectorAll('#v3Cd i').forEach((d, j) => {
+      d.classList.toggle('on', j === i);
+    });
   };
   v3CarAuto.t = setInterval(() => {
     const c = v3$('v3Car');

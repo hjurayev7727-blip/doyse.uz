@@ -4,7 +4,7 @@
    • pastdan sheet, tepada toast (2 s), xConfirm/xPrompt (alert/confirm/prompt o'rniga), haptika
    • .lite (reduced-motion / Telegram-Android LOW), fonda (visibilitychange) va ekrandan tashqarida (IntersectionObserver) animatsiya to'xtaydi
    talaba.html, panel.html, shtab.html — har biri o'zi yuklaydi; ekranlar — xt.js (talaba). */
-(function () {
+(() => {
   const XI = {
     home: '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/>',
     pencil: '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
@@ -610,13 +610,12 @@
       xSheet.done = r;
       $x('xSh')
         .querySelectorAll('[data-v]')
-        .forEach(
-          b =>
-            (b.onclick = () => {
-              xHap(b.dataset.v === '1' ? 'medium' : 'light');
-              xSheetClose(b.dataset.v === '1');
-            }),
-        );
+        .forEach(b => {
+          b.onclick = () => {
+            xHap(b.dataset.v === '1' ? 'medium' : 'light');
+            xSheetClose(b.dataset.v === '1');
+          };
+        });
       xHap('warning');
     });
   // prompt() o'rniga: await xPrompt('Savol', 'qiymat') → matn yoki null
@@ -656,7 +655,9 @@
       };
       $x('xSh')
         .querySelectorAll('[data-v]')
-        .forEach(b => (b.onclick = () => go(b.dataset.v === '1')));
+        .forEach(b => {
+          b.onclick = () => go(b.dataset.v === '1');
+        });
     });
   // alert() → toast (uzun matn — sheet). Sinxron alert bloklamas edi, chaqiruvchi kod natija kutmaydi — xavfsiz almashtirish.
   window.alert = m => {
@@ -981,7 +982,11 @@
   document.addEventListener('visibilitychange', () => H.classList.toggle('paused', document.hidden));
   const IO =
     'IntersectionObserver' in window
-      ? new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('off', !e.isIntersecting)))
+      ? new IntersectionObserver(es =>
+          es.forEach(e => {
+            e.target.classList.toggle('off', !e.isIntersecting);
+          }),
+        )
       : null;
   // har ekranda faqat birinchi ko'rinadigan Doysecha jonli (#39); JONLI nuqta bor ekranda — hammasi jim
   function alive() {

@@ -32,7 +32,7 @@ const sql = q => {
 const CALLS = [];
 let pid = 0;
 const srv = http.createServer((req, res) => {
-  let b = [];
+  const b = [];
   req.on('data', c => b.push(c));
   req.on('end', () => {
     const method = req.url.split('/').pop();
@@ -96,7 +96,7 @@ console.error('STEP 1');
 let n0 = CALLS.length;
 r = await A({ a: 'engage.run', h: 8 });
 ok(r.ok && r.am >= 1, 'engage 08:00', r);
-let poll = to(U, 'sendPoll', n0).pop();
+const poll = to(U, 'sendPoll', n0).pop();
 ok(
   poll &&
     poll.type === 'quiz' &&
@@ -808,6 +808,8 @@ if (new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10) < '2026-11-02')
 }
 
 console.log(pass + " o'tdi, " + fails.length + ' xato');
-fails.forEach(f => console.log(' ✗ ' + f));
+fails.forEach(f => {
+  console.log(' ✗ ' + f);
+});
 srv.close();
 process.exit(fails.length ? 1 : 0);

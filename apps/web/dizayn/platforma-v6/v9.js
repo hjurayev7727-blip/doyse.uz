@@ -2,7 +2,7 @@
    admin menyuda faqat egasiga, kursor nuri, raqamlar sanab chiqadi, skrollda paydo bo'lish. ---------- */
 /* ☰ menyu (264) */
 var _sh9 = shell;
-shell = function () {
+shell = () => {
   _sh9();
   var tb = document.querySelector('header.tb');
   if (!tb || tb.querySelector('.mnu9')) return;
@@ -16,11 +16,10 @@ function mmFill() {
     k = on ? on.dataset.nav : 'home';
   m.innerHTML =
     '<nav>' +
-    NAV8.map(function (n, i) {
-      return (
-        '<a href="' + n[1] + '" style="--d:' + i * 45 + 'ms"' + (n[0] == k ? ' class="on"' : '') + '>' + n[2] + '</a>'
-      );
-    }).join('') +
+    NAV8.map(
+      (n, i) =>
+        '<a href="' + n[1] + '" style="--d:' + i * 45 + 'ms"' + (n[0] == k ? ' class="on"' : '') + '>' + n[2] + '</a>',
+    ).join('') +
     '</nav>' +
     '<div class="mm9f">' +
     (guest
@@ -30,7 +29,7 @@ function mmFill() {
 }
 document.addEventListener(
   'click',
-  function (e) {
+  e => {
     var b = e.target.closest('[data-mnu]'),
       h = document.documentElement;
     if (b) {
@@ -43,7 +42,7 @@ document.addEventListener(
   },
   true,
 );
-addEventListener('hashchange', function () {
+addEventListener('hashchange', () => {
   document.documentElement.classList.remove('mm-on');
 });
 var _rt10 = route;
@@ -54,7 +53,7 @@ route = function () {
 /* kursor nuri (276) */
 document.addEventListener(
   'pointermove',
-  function (e) {
+  e => {
     var c = e.target.closest && e.target.closest('.glass8,.cd,.drow,.pl8 a,.pd8');
     if (!c) return;
     var r = c.getBoundingClientRect();
@@ -67,8 +66,8 @@ document.addEventListener(
 var IO9 =
   'IntersectionObserver' in window
     ? new IntersectionObserver(
-        function (es) {
-          es.forEach(function (x) {
+        es => {
+          es.forEach(x => {
             if (!x.isIntersecting) return;
             x.target.classList.add('in9');
             IO9.unobserve(x.target);
@@ -84,7 +83,7 @@ function count9(el) {
     d = 900;
   (function f(t) {
     var p = Math.min(1, (t - t0) / d);
-    el.firstChild.nodeValue = Math.round(to * (1 - Math.pow(1 - p, 3)))
+    el.firstChild.nodeValue = Math.round(to * (1 - (1 - p) ** 3))
       .toLocaleString('ru')
       .replace(/,/g, ' ');
     if (p < 1) requestAnimationFrame(f);
@@ -92,19 +91,15 @@ function count9(el) {
 }
 function fx9() {
   if (!IO9) return;
-  [].forEach.call(document.querySelectorAll('#vw .cd,#vw .drow,#vw .pl8 a,#vw .dh8,#vw .pd8,#vw .lh8'), function (n) {
+  [].forEach.call(document.querySelectorAll('#vw .cd,#vw .drow,#vw .pl8 a,#vw .dh8,#vw .pd8,#vw .lh8'), n => {
     if (!n.classList.contains('rv9')) {
       n.classList.add('rv9');
       if (n.getBoundingClientRect().top < innerHeight) n.classList.add('in9');
       else IO9.observe(n);
     }
   });
-  [].forEach.call(document.querySelectorAll('#vw .kp .cd>b, #tbr .chp'), function (b) {
-    var tn = [].filter
-      .call(b.childNodes, function (c) {
-        return c.nodeType === 3 && /\d/.test(c.nodeValue);
-      })
-      .pop();
+  [].forEach.call(document.querySelectorAll('#vw .kp .cd>b, #tbr .chp'), b => {
+    var tn = [].filter.call(b.childNodes, c => c.nodeType === 3 && /\d/.test(c.nodeValue)).pop();
     if (!tn || b.dataset.cnt != null) return;
     var v = parseInt(tn.nodeValue.replace(/\D/g, ''), 10);
     if (!v) return;

@@ -92,7 +92,9 @@ function ltPaint() {
   if (LT.sec === 'qz' && LT.ed) {
     ltEdCnt('edQ', 250);
     ltEdCnt('edE', 190);
-    [0, 1, 2, 3].forEach(i => ltEdCnt('edO' + i, 90));
+    [0, 1, 2, 3].forEach(i => {
+      ltEdCnt('edO' + i, 90);
+    });
   }
 }
 

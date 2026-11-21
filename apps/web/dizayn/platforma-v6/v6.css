@@ -158,7 +158,9 @@ body {
   background: var(--met);
   color: #241a06;
   box-shadow: none;
-  font: 800 1.125rem Manrope;
+  font:
+    800 1.125rem Manrope,
+    sans-serif;
 }
 .ys small {
   display: block;

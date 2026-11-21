@@ -3,7 +3,7 @@
 import { now, rateOk } from './util.mjs';
 import { rng, shuf } from './gameq.mjs';
 import { whoAuth } from './premium.mjs';
-import { GROUPS, isGroup, quizSec } from './game.mjs';
+import { isGroup, quizSec } from './game.mjs';
 import { DQ } from './darslik_data.mjs';
 
 const kvRange = async (S, pre) =>

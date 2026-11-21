@@ -1,7 +1,7 @@
 /* ---------- 9 yangi o'yin turi (oyin12.js) ----------
    Pleyer kodidan OLDIN, lekin T / I / IMG ta'riflaridan KEYIN shu IIFE ichiga qo'shiladi.
    Faqat ta'riflaydi: T/I/IMG yozuvlari, PLAYERS, PCOUNT. Ma'lumot formatlari — har funksiya ustida. */
-(function () {
+(() => {
   var D = {
     juft: ['Juftlash', '#F2786B', 'Chapdagi tushunchani o‘ngdagi mos javob bilan juftlang.', 'juft'],
     tf: ['To‘g‘ri / Noto‘g‘ri', '#B5B1A9', 'Fikr to‘g‘rimi yoki noto‘g‘ri? Har biriga 15 soniya.', 'quiz'],
@@ -29,9 +29,7 @@
     omad: ['Omad g‘ildiragi', '#F472B6', 'Talaba, mavzu yoki bobni tasodifiy tanlash.', 'gildirak'],
     bahs: ['So‘rovnoma → bahs', '#B5B1A9', 'Ovoz → natija → bahs → qayta ovoz. Fikr qanchaga o‘zgardi?', 'quiz'],
   };
-  var sv = function (p) {
-      return '<svg viewBox="0 0 24 24">' + p + '</svg>';
-    },
+  var sv = p => '<svg viewBox="0 0 24 24">' + p + '</svg>',
     F = ' fill="currentColor"',
     K = ' fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"';
   var Ic = {
@@ -182,7 +180,7 @@ function p12tick(tm, sec, cb) {
     c = tm.querySelector('.t2'),
     b = tm.querySelector('b');
   clearInterval(timer);
-  timer = setInterval(function () {
+  timer = setInterval(() => {
     s--;
     b.textContent = s;
     c.style.strokeDashoffset = tm.C * (1 - s / sec);
@@ -202,7 +200,7 @@ function p12ex(head, txt, label, fn) {
   var nb = p12b('pill', label, fn);
   ex.appendChild(nb);
   pin.appendChild(ex);
-  setTimeout(function () {
+  setTimeout(() => {
     nb.focus({ preventScroll: true });
     ex.scrollIntoView({ block: 'nearest', behavior: still ? 'auto' : 'smooth' });
   }, 60);
@@ -226,8 +224,8 @@ function p12shake(n) {
 }
 function p12opts(x, ans) {
   var os = el('div', 'opts');
-  x.o.forEach(function (t, j) {
-    var b = p12b('op', '', function () {
+  x.o.forEach((t, j) => {
+    var b = p12b('op', '', () => {
       ans(j);
     });
     b.style.setProperty('--k', P12K[j % 4]);
@@ -239,7 +237,7 @@ function p12opts(x, ans) {
   return os;
 }
 function p12mark(os, c, j) {
-  [].forEach.call(os.children, function (b, k) {
+  [].forEach.call(os.children, (b, k) => {
     b.disabled = true;
     b.classList.add(k == c ? 'ok' : k == j ? 'no' : 'dim');
   });
@@ -264,23 +262,15 @@ function p12juft() {
   pin.appendChild(cols);
   pin.appendChild(el('p', 'hint', 'Bir tomondan, so‘ng ikkinchi tomondan bosing'));
   function mk(x, col) {
-    x.b = p12b('p12-it', x.t, function () {
+    x.b = p12b('p12-it', x.t, () => {
       pick(x);
     });
     col.appendChild(x.b);
   }
-  shuffle(
-    P.map(function (p, k) {
-      return { k: k, t: p[0], s: 0 };
-    }),
-  ).forEach(function (x) {
+  shuffle(P.map((p, k) => ({ k: k, t: p[0], s: 0 }))).forEach(x => {
     mk(x, cl);
   });
-  shuffle(
-    P.map(function (p, k) {
-      return { k: k, t: p[1], s: 1 };
-    }),
-  ).forEach(function (x) {
+  shuffle(P.map((p, k) => ({ k: k, t: p[1], s: 1 }))).forEach(x => {
     mk(x, cr);
   });
   function pick(x) {
@@ -301,7 +291,7 @@ function p12juft() {
       R = x.s ? x : a;
     if (L.k == R.k) {
       var c = P12C[done % P12C.length];
-      [L, R].forEach(function (y) {
+      [L, R].forEach(y => {
         y.b.disabled = true;
         y.b.classList.add('ok');
         y.b.style.setProperty('--mc', c);
@@ -313,7 +303,7 @@ function p12juft() {
       p12boom(R.b, 18);
       bar(done / n);
       if (done == n)
-        setTimeout(function () {
+        setTimeout(() => {
           result(first, n);
         }, 700);
     } else {
@@ -344,10 +334,10 @@ function p12tf() {
     var card = el('div', 'p12-card', x.t);
     pin.appendChild(card);
     var bs = el('div', 'p12-tfb'),
-      bn = p12b('p12-no', '✗ Noto‘g‘ri', function () {
+      bn = p12b('p12-no', '✗ Noto‘g‘ri', () => {
         ans(0);
       }),
-      by = p12b('p12-yes', '✓ To‘g‘ri', function () {
+      by = p12b('p12-yes', '✓ To‘g‘ri', () => {
         ans(1);
       });
     bs.appendChild(bn);
@@ -357,7 +347,7 @@ function p12tf() {
     var sx = 0,
       on = false,
       dx = 0;
-    card.onpointerdown = function (e) {
+    card.onpointerdown = e => {
       if (done) return;
       on = true;
       sx = e.clientX;
@@ -365,24 +355,24 @@ function p12tf() {
       card.classList.add('drag');
       card.setPointerCapture(e.pointerId);
     };
-    card.onpointermove = function (e) {
+    card.onpointermove = e => {
       if (!on) return;
       dx = e.clientX - sx;
       card.style.transform = 'translateX(' + dx + 'px) rotate(' + dx / 20 + 'deg)';
       card.classList.toggle('r', dx > 40);
       card.classList.toggle('l', dx < -40);
     };
-    card.onpointerup = card.onpointercancel = function () {
+    card.onpointerup = card.onpointercancel = () => {
       if (!on) return;
       on = false;
       card.classList.remove('drag', 'r', 'l');
       if (Math.abs(dx) > 80) ans(dx > 0 ? 1 : 0);
       else card.style.transform = '';
     };
-    p12tick(tm, 15, function () {
+    p12tick(tm, 15, () => {
       ans(-1);
     });
-    document.onkeydown = function (e) {
+    document.onkeydown = e => {
       if (!done && e.key == 'ArrowRight') ans(1);
       else if (!done && e.key == 'ArrowLeft') ans(0);
       else if (done) p12enter(e);
@@ -412,7 +402,7 @@ function p12tf() {
         v < 0 ? 'Vaqt tugadi.' : good ? 'To‘g‘ri!' : 'Noto‘g‘ri.',
         (x.c ? 'Fikr to‘g‘ri. ' : 'Fikr noto‘g‘ri. ') + (x.e || ''),
         i + 1 < it.length ? 'Keyingi' : 'Natija',
-        function () {
+        () => {
           i++;
           i < it.length ? q() : result(ok, it.length);
         },
@@ -429,23 +419,15 @@ function p12tartib() {
   var it = G.items,
     n = it.length,
     checked = false,
-    ord = it.map(function (x, k) {
-      return k;
-    }),
+    ord = it.map((x, k) => k),
     g = 0;
   do ord = shuffle(ord);
-  while (
-    n > 1 &&
-    g++ < 20 &&
-    ord.every(function (v, j) {
-      return v == j;
-    })
-  );
+  while (n > 1 && g++ < 20 && ord.every((v, j) => v == j));
   p12head('To‘g‘ri tartibga keltiring', G.title);
   var ol = el('ol', 'p12-ol');
   pin.appendChild(ol);
   pin.appendChild(el('p', 'hint', '⠿ dan ushlab suring yoki ↑ ↓ tugmalarini bosing'));
-  ord.forEach(function (k) {
+  ord.forEach(k => {
     var li = el('li', 'p12-row');
     li.k = k;
     var gr = el('span', 'p12-grip', '⠿');
@@ -453,10 +435,10 @@ function p12tartib() {
     li.appendChild(gr);
     li.appendChild(el('b', 'p12-num'));
     li.appendChild(el('span', 'p12-tx', it[k].t));
-    var up = p12b('p12-mv', '↑', function () {
+    var up = p12b('p12-mv', '↑', () => {
         mv(li, -1, up);
       }),
-      dn = p12b('p12-mv', '↓', function () {
+      dn = p12b('p12-mv', '↓', () => {
         mv(li, 1, dn);
       });
     up.setAttribute('aria-label', 'Yuqoriga');
@@ -467,7 +449,7 @@ function p12tartib() {
     drag(li, gr);
   });
   function num() {
-    [].forEach.call(ol.children, function (li, j) {
+    [].forEach.call(ol.children, (li, j) => {
       li.querySelector('.p12-num').textContent = j + 1;
     });
   }
@@ -483,14 +465,14 @@ function p12tartib() {
   }
   function drag(li, gr) {
     var on = false;
-    gr.onpointerdown = function (e) {
+    gr.onpointerdown = e => {
       if (checked) return;
       e.preventDefault();
       on = true;
       li.classList.add('drag');
       gr.setPointerCapture(e.pointerId);
     };
-    gr.onpointermove = function (e) {
+    gr.onpointermove = e => {
       if (!on) return;
       var bef = null,
         rs = [].slice.call(ol.children);
@@ -507,7 +489,7 @@ function p12tartib() {
         num();
       }
     };
-    gr.onpointerup = gr.onpointercancel = function () {
+    gr.onpointerup = gr.onpointercancel = () => {
       if (on) {
         on = false;
         li.classList.remove('drag');
@@ -516,14 +498,14 @@ function p12tartib() {
     };
   }
   var act = el('div', 'p12-act'),
-    cb = p12b('pill', 'Tekshirish', function () {
+    cb = p12b('pill', 'Tekshirish', () => {
       checked = true;
       act.remove();
       var ok = 0;
-      [].forEach.call(ol.children, function (li, j) {
+      [].forEach.call(ol.children, (li, j) => {
         var gd = li.k == j;
         li.classList.add(gd ? 'ok' : 'no');
-        [].forEach.call(li.querySelectorAll('.p12-mv'), function (b) {
+        [].forEach.call(li.querySelectorAll('.p12-mv'), b => {
           b.disabled = true;
         });
         if (gd) ok++;
@@ -542,7 +524,7 @@ function p12tartib() {
         ok + ' / ' + n + ' band to‘g‘ri joyda',
         ok < n ? 'Qizil bandlar ostida to‘g‘ri o‘rni ko‘rsatilgan.' : 'Ketma-ketlik to‘liq to‘g‘ri.',
         'Natija',
-        function () {
+        () => {
           result(ok, n);
         },
       );
@@ -572,12 +554,8 @@ function p12bosh() {
     pin.appendChild(qq);
     var ch = el('div', 'p12-chips'),
       bs = [];
-    shuffle(
-      x.o.map(function (t, j) {
-        return j;
-      }),
-    ).forEach(function (j, m) {
-      var b = p12b('p12-chip', '', function () {
+    shuffle(x.o.map((t, j) => j)).forEach((j, m) => {
+      var b = p12b('p12-chip', '', () => {
         ans(j, b);
       });
       b.j = j;
@@ -587,7 +565,7 @@ function p12bosh() {
       bs.push(b);
     });
     pin.appendChild(ch);
-    document.onkeydown = function (e) {
+    document.onkeydown = e => {
       var m = +e.key;
       if (!done && m >= 1 && m <= bs.length) bs[m - 1].click();
       else if (done) p12enter(e);
@@ -598,7 +576,7 @@ function p12bosh() {
       var good = j == x.c;
       gap.textContent = x.o[j];
       gap.classList.add(good ? 'ok' : 'no');
-      bs.forEach(function (y) {
+      bs.forEach(y => {
         y.disabled = true;
         y.classList.add(y.j == x.c ? 'ok' : y === b ? 'no' : 'dim');
       });
@@ -615,7 +593,7 @@ function p12bosh() {
         good ? 'To‘g‘ri!' : 'Noto‘g‘ri. To‘g‘ri javob: «' + x.o[x.c] + '»',
         x.e,
         i + 1 < it.length ? 'Keyingi' : 'Natija',
-        function () {
+        () => {
           i++;
           i < it.length ? q() : result(ok, it.length);
         },
@@ -681,7 +659,7 @@ function p12gildirak() {
     var a = el('div', 'p12-act');
     a.appendChild(b);
     pin.appendChild(a);
-    setTimeout(function () {
+    setTimeout(() => {
       b.focus({ preventScroll: true });
     }, 60);
   }
@@ -697,7 +675,7 @@ function p12gildirak() {
     sg.style.transform = 'rotate(' + rot + 'deg)';
     S.flip();
     setTimeout(
-      function () {
+      () => {
         busy = false;
         used.push(k);
         segs[k].classList.add('used');
@@ -713,7 +691,7 @@ function p12gildirak() {
     p12qh(k + 1 + '-savol · ' + used.length + ' / ' + n);
     pin.appendChild(el('div', 'qq', x.q));
     var os = p12opts(x, ans);
-    document.onkeydown = function (e) {
+    document.onkeydown = e => {
       var m = '1234'.indexOf(e.key);
       if (m < 0) m = 'abcd'.indexOf(e.key.toLowerCase());
       if (!done && m >= 0 && m < x.o.length) ans(m);
@@ -733,7 +711,7 @@ function p12gildirak() {
         S.no();
         miss.push({ q: x.q, a: x.o[x.c], e: x.e });
       }
-      p12ex(good ? 'To‘g‘ri!' : 'Noto‘g‘ri.', x.e, used.length < n ? 'G‘ildirakka qaytish' : 'Natija', function () {
+      p12ex(good ? 'To‘g‘ri!' : 'Noto‘g‘ri.', x.e, used.length < n ? 'G‘ildirakka qaytish' : 'Natija', () => {
         used.length < n ? home() : result(ok, n);
       });
     }
@@ -753,36 +731,26 @@ function p12anagram() {
       n = Wd.length,
       tries = 0,
       fin = false,
-      ord = Wd.map(function (t, k) {
-        return k;
-      }),
+      ord = Wd.map((t, k) => k),
       g = 0;
     bar(i / it.length);
     do ord = shuffle(ord);
-    while (
-      n > 1 &&
-      g++ < 20 &&
-      ord
-        .map(function (k) {
-          return Wd[k];
-        })
-        .join('') == Wd.join('')
-    );
+    while (n > 1 && g++ < 20 && ord.map(k => Wd[k]).join('') == Wd.join(''));
     pin.textContent = '';
     p12qh(i + 1 + ' / ' + it.length + ' · ' + n + ' harf');
     pin.appendChild(el('div', 'p12-hint', x.h));
     var sl = el('div', 'p12-slots'),
       tl = el('div', 'p12-tiles');
-    var slots = Wd.map(function () {
-      var s = p12b('p12-slot', '', function () {
+    var slots = Wd.map(() => {
+      var s = p12b('p12-slot', '', () => {
         if (s.tile) back(s);
       });
       s.setAttribute('aria-label', 'Bo‘sh katak');
       sl.appendChild(s);
       return s;
     });
-    var tiles = ord.map(function (k) {
-      var b = p12b('p12-tile', Wd[k], function () {
+    var tiles = ord.map(k => {
+      var b = p12b('p12-tile', Wd[k], () => {
         put(b);
       });
       b.tok = Wd[k];
@@ -792,7 +760,7 @@ function p12anagram() {
     pin.appendChild(sl);
     pin.appendChild(tl);
     var act = el('div', 'p12-act'),
-      sk = p12b('ghost', 'O‘tkazib yuborish', function () {
+      sk = p12b('ghost', 'O‘tkazib yuborish', () => {
         end(false);
       });
     act.appendChild(sk);
@@ -800,9 +768,7 @@ function p12anagram() {
     pin.appendChild(el('p', 'hint', 'Harfni bosing yoki klaviaturada yozing · ⌫ qaytaradi'));
     function put(b) {
       if (fin || b.disabled) return;
-      var s = slots.filter(function (z) {
-        return !z.tile;
-      })[0];
+      var s = slots.filter(z => !z.tile)[0];
       if (!s) return;
       s.tile = b;
       s.textContent = b.tok;
@@ -810,12 +776,7 @@ function p12anagram() {
       s.classList.add('f');
       b.disabled = true;
       S.flip();
-      if (
-        slots.every(function (z) {
-          return z.tile;
-        })
-      )
-        chk();
+      if (slots.every(z => z.tile)) chk();
     }
     function back(s) {
       if (fin) return;
@@ -826,14 +787,7 @@ function p12anagram() {
       s.classList.remove('f');
     }
     function chk() {
-      if (
-        slots
-          .map(function (z) {
-            return z.tile.tok;
-          })
-          .join('') == Wd.join('')
-      )
-        end(true);
+      if (slots.map(z => z.tile.tok).join('') == Wd.join('')) end(true);
       else {
         tries++;
         S.no();
@@ -844,7 +798,7 @@ function p12anagram() {
       if (fin) return;
       fin = true;
       act.remove();
-      tiles.forEach(function (b) {
+      tiles.forEach(b => {
         b.disabled = true;
       });
       if (good) {
@@ -856,25 +810,23 @@ function p12anagram() {
       } else {
         S.no();
         miss.push({ q: x.h, a: x.w });
-        slots.forEach(function (z, k) {
+        slots.forEach((z, k) => {
           z.textContent = Wd[k];
           z.classList.add('rev');
         });
       }
-      p12ex(good ? 'To‘g‘ri!' : 'Javob: ' + Wd.join(''), x.e, i + 1 < it.length ? 'Keyingi' : 'Natija', function () {
+      p12ex(good ? 'To‘g‘ri!' : 'Javob: ' + Wd.join(''), x.e, i + 1 < it.length ? 'Keyingi' : 'Natija', () => {
         i++;
         i < it.length ? q() : result(ok, it.length);
       });
     }
-    document.onkeydown = function (e) {
+    document.onkeydown = e => {
       if (fin) {
         p12enter(e);
         return;
       }
       if (e.key == 'Backspace') {
-        var f = slots.filter(function (z) {
-          return z.tile;
-        });
+        var f = slots.filter(z => z.tile);
         if (f.length) {
           e.preventDefault();
           back(f[f.length - 1]);
@@ -884,13 +836,8 @@ function p12anagram() {
       if (e.key.length != 1 || e.ctrlKey || e.metaKey) return;
       var kk = p12key(e.key);
       if (!kk) return;
-      var fr = tiles.filter(function (b) {
-        return !b.disabled && p12key(b.tok) == kk;
-      });
-      var b =
-        fr.filter(function (y) {
-          return y.tok.length == 1;
-        })[0] || fr[0];
+      var fr = tiles.filter(b => !b.disabled && p12key(b.tok) == kk);
+      var b = fr.filter(y => y.tok.length == 1)[0] || fr[0];
       if (b) {
         e.preventDefault();
         put(b);
@@ -930,7 +877,7 @@ function p12layout(W) {
       c1 = c + (1 - d) * (w.length - 1);
     return (Math.max(b.r1, r1) - Math.min(b.r0, r) + 1) * (Math.max(b.c1, c1) - Math.min(b.c0, c) + 1);
   }
-  W.forEach(function (o, idx) {
+  W.forEach((o, idx) => {
     var w = o.tk,
       best = null;
     if (idx)
@@ -962,7 +909,7 @@ function p12layout(W) {
     b.c1 = Math.max(b.c1, best.c + (1 - best.d) * (w.length - 1));
     pl.push({ k: o.k, r: best.r - 0, c: best.c, d: best.d, tk: w });
   });
-  pl.forEach(function (p) {
+  pl.forEach(p => {
     p.r -= b.r0;
     p.c -= b.c0;
   });
@@ -973,25 +920,15 @@ function p12layout(W) {
 function p12kross() {
   clearInterval(timer);
   var it = G.items,
-    L = p12layout(
-      it
-        .map(function (x, k) {
-          return { k: k, tk: p12tok(x.w) };
-        })
-        .sort(function (a, b) {
-          return b.tk.length - a.tk.length;
-        }),
-    ),
+    L = p12layout(it.map((x, k) => ({ k: k, tk: p12tok(x.w) })).sort((a, b) => b.tk.length - a.tk.length)),
     cells = {},
     cur = null,
     checked = false,
     tot = 0;
-  L.pl.sort(function (a, b) {
-    return a.r - b.r || a.c - b.c;
-  });
+  L.pl.sort((a, b) => a.r - b.r || a.c - b.c);
   var nm = {},
     nx = 1;
-  L.pl.forEach(function (p) {
+  L.pl.forEach(p => {
     var key = p.r + ',' + p.c;
     p.n = nm[key] = nm[key] || nx++;
   });
@@ -1003,9 +940,9 @@ function p12kross() {
   var cs = Math.max(26, Math.min(40, Math.floor(((pin.clientWidth || 340) - 40 - (L.C - 1) * 3) / L.C)));
   kg.style.gridTemplateColumns = 'repeat(' + L.C + ',' + cs + 'px)';
   kg.style.setProperty('--cs', cs + 'px');
-  L.pl.forEach(function (p, wi) {
+  L.pl.forEach((p, wi) => {
     p.keys = [];
-    p.tk.forEach(function (t, j) {
+    p.tk.forEach((t, j) => {
       var key = p.r + p.d * j + ',' + (p.c + (1 - p.d) * j);
       p.keys.push(key);
       var c = (cells[key] = cells[key] || { t: t, w: [] });
@@ -1037,17 +974,15 @@ function p12kross() {
   [
     ['Gorizontal', 0],
     ['Vertikal', 1],
-  ].forEach(function (z) {
-    var ws = L.pl.filter(function (p) {
-      return p.d == z[1];
-    });
+  ].forEach(z => {
+    var ws = L.pl.filter(p => p.d == z[1]);
     if (!ws.length) return;
     var bx = el('div');
     bx.appendChild(el('h4', '', z[0]));
     var ul = el('ol');
-    ws.forEach(function (p) {
+    ws.forEach(p => {
       var li = el('li'),
-        b = p12b('', '', function () {
+        b = p12b('', '', () => {
           cur = p;
           cells[p.keys[0]].i.focus();
         });
@@ -1062,14 +997,14 @@ function p12kross() {
   });
   pin.appendChild(cl);
   function hl() {
-    [].forEach.call(kg.querySelectorAll('.on'), function (e) {
+    [].forEach.call(kg.querySelectorAll('.on'), e => {
       e.classList.remove('on');
     });
-    L.pl.forEach(function (p) {
+    L.pl.forEach(p => {
       p.li.classList.toggle('on', p === cur);
     });
     if (cur)
-      cur.keys.forEach(function (k) {
+      cur.keys.forEach(k => {
         cells[k].d.classList.add('on');
       });
   }
@@ -1084,23 +1019,23 @@ function p12kross() {
   }
   function wire(inp, o) {
     var tapped = false;
-    inp.onfocus = function () {
+    inp.onfocus = () => {
       if (!cur || cur.keys.indexOf(inp.key) < 0) cur = L.pl[o.w[0] != null ? o.w[0] : o.w[1]];
       hl();
-      setTimeout(function () {
+      setTimeout(() => {
         inp.select();
       }, 0);
     };
-    inp.onpointerdown = function () {
+    inp.onpointerdown = () => {
       tapped = document.activeElement === inp;
     };
-    inp.onclick = function () {
+    inp.onclick = () => {
       if (tapped && o.w[0] != null && o.w[1] != null) {
         cur = L.pl[o.w[cur === L.pl[o.w[0]] ? 1 : 0]];
         hl();
       }
     };
-    inp.oninput = function () {
+    inp.oninput = () => {
       if (checked) return;
       var tk = p12tok(inp.value);
       if (!tk.length) {
@@ -1120,7 +1055,7 @@ function p12kross() {
       fill();
       step(o, 1);
     };
-    inp.onkeydown = function (e) {
+    inp.onkeydown = e => {
       if (e.key == 'Backspace' && !inp.value) {
         e.preventDefault();
         step(o, -1);
@@ -1149,12 +1084,12 @@ function p12kross() {
     for (var k in cells) if (cells[k].i.value) f++;
     bar(f / tot);
   }
-  document.onkeydown = function (e) {
+  document.onkeydown = e => {
     if (e.target.tagName != 'INPUT') p12enter(e);
   };
   var act = el('div', 'p12-act');
   act.appendChild(
-    p12b('pill', 'Tekshirish', function () {
+    p12b('pill', 'Tekshirish', () => {
       checked = true;
       act.remove();
       cur = null;
@@ -1165,12 +1100,8 @@ function p12kross() {
         o.i.readOnly = true;
         o.d.classList.add(p12key(o.i.value) == p12key(o.t) ? 'ok' : 'no');
       }
-      L.pl.forEach(function (p) {
-        if (
-          p.keys.every(function (k) {
-            return p12key(cells[k].i.value) == p12key(cells[k].t);
-          })
-        ) {
+      L.pl.forEach(p => {
+        if (p.keys.every(k => p12key(cells[k].i.value) == p12key(cells[k].t))) {
           ok++;
           p.li.classList.add('ok');
         } else {
@@ -1188,7 +1119,7 @@ function p12kross() {
         ok + ' / ' + L.pl.length + ' so‘z to‘g‘ri',
         ok < L.pl.length ? 'Qizil kataklar xato yoki bo‘sh.' : 'Krossvord to‘liq yechildi.',
         'Natija',
-        function () {
+        () => {
           result(ok, L.pl.length);
         },
       );
@@ -1201,16 +1132,12 @@ function p12kross() {
 function p12soz() {
   clearInterval(timer);
   var it = G.items,
-    W = it.map(function (x) {
-      return p12tok(x.w);
-    }),
+    W = it.map(x => p12tok(x.w)),
     N = Math.max(
       10,
       Math.max.apply(
         null,
-        W.map(function (w) {
-          return w.length;
-        }),
+        W.map(w => w.length),
       ) + 2,
     ),
     D = [
@@ -1225,17 +1152,13 @@ function p12soz() {
     fd = {},
     n = it.length,
     t0 = Date.now();
-  var ord = W.map(function (w, k) {
-    return k;
-  }).sort(function (a, b) {
-    return W[b].length - W[a].length;
-  });
+  var ord = W.map((w, k) => k).sort((a, b) => W[b].length - W[a].length);
   for (var at = 0; at < 40; at++) {
     if (at && at % 8 == 0) N++;
     M = [];
     for (var r = 0; r < N; r++) M.push([]);
     pos = [];
-    var all = ord.every(function (k) {
+    var all = ord.every(k => {
       var w = W[k];
       for (var t = 0; t < 400; t++) {
         var d = D[Math.floor(Math.random() * 3)],
@@ -1282,7 +1205,7 @@ function p12soz() {
   }
   pin.appendChild(sg);
   var wl = el('ul', 'p12-wl'),
-    LI = it.map(function (x, k) {
+    LI = it.map((x, k) => {
       var li = el('li', '', W[k].join(''));
       if (x.h) li.title = x.h;
       wl.appendChild(li);
@@ -1293,7 +1216,7 @@ function p12soz() {
   act.appendChild(p12b('ghost', 'Tugatish', fin));
   pin.appendChild(act);
   pin.appendChild(el('p', 'hint', 'Harflar ustidan suring yoki birinchi va oxirgi harfni bosing'));
-  timer = setInterval(function () {
+  timer = setInterval(() => {
     var s = Math.round((Date.now() - t0) / 1000);
     tv.textContent = Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
   }, 1000);
@@ -1310,24 +1233,18 @@ function p12soz() {
     return o;
   }
   function paint(p) {
-    [].forEach.call(sg.querySelectorAll('.sel'), function (x) {
+    [].forEach.call(sg.querySelectorAll('.sel'), x => {
       x.classList.remove('sel');
     });
     if (p)
-      p.forEach(function (x) {
+      p.forEach(x => {
         x.classList.add('sel');
       });
   }
   function test(p) {
-    var s = p
-        .map(function (x) {
-          return x.textContent;
-        })
-        .join(''),
+    var s = p.map(x => x.textContent).join(''),
       rv = p
-        .map(function (x) {
-          return x.textContent;
-        })
+        .map(x => x.textContent)
         .reverse()
         .join('');
     for (var k = 0; k < n; k++)
@@ -1335,7 +1252,7 @@ function p12soz() {
         fd[k] = 1;
         found++;
         var col = P12C[k % P12C.length];
-        p.forEach(function (x) {
+        p.forEach(x => {
           x.classList.add('f');
           x.style.setProperty('--fc', col);
         });
@@ -1360,7 +1277,7 @@ function p12soz() {
     var t = document.elementFromPoint(e.clientX, e.clientY);
     return t && t.closest ? t.closest('.p12-sc') : null;
   }
-  sg.onpointerdown = function (e) {
+  sg.onpointerdown = e => {
     var c = cell(e);
     if (!c) return;
     e.preventDefault();
@@ -1372,7 +1289,7 @@ function p12soz() {
       sg.setPointerCapture(e.pointerId);
     } catch (x) {}
   };
-  sg.onpointermove = function (e) {
+  sg.onpointermove = e => {
     if (!dn) return;
     var c = cell(e);
     if (c && c !== a) {
@@ -1383,7 +1300,7 @@ function p12soz() {
       }
     }
   };
-  sg.onpointerup = function () {
+  sg.onpointerup = () => {
     if (!dn) return;
     dn = false;
     if (cur && cur.length > 1) {
@@ -1405,7 +1322,7 @@ function p12soz() {
       paint([a]);
     }
   };
-  sg.onpointercancel = function () {
+  sg.onpointercancel = () => {
     dn = false;
     paint(null);
   };
@@ -1413,7 +1330,7 @@ function p12soz() {
     if (fin.d) return;
     fin.d = 1;
     clearInterval(timer);
-    it.forEach(function (x, k) {
+    it.forEach((x, k) => {
       if (!fd[k]) miss.push({ q: x.h || 'Jadvaldagi so‘z', a: x.w });
     });
     result(found, n);
@@ -1434,10 +1351,10 @@ function p12guruh() {
   pin.appendChild(pool);
   var gs = el('div', 'p12-gs');
   pin.appendChild(gs);
-  var bx = cats.map(function (c, k) {
+  var bx = cats.map((c, k) => {
     var g = el('div', 'p12-g');
     g.style.setProperty('--bc', BC[k % 4]);
-    var h = p12b('p12-gh', c, function () {
+    var h = p12b('p12-gh', c, () => {
       to(k);
     });
     h.setAttribute('aria-label', c + ' guruhiga joylash');
@@ -1445,17 +1362,17 @@ function p12guruh() {
     g.appendChild(h);
     g.appendChild(z);
     g.z = z;
-    g.onclick = function (e) {
+    g.onclick = e => {
       if (e.target === g || e.target === z) to(k);
     };
     gs.appendChild(g);
     return g;
   });
-  pool.onclick = function (e) {
+  pool.onclick = e => {
     if (e.target === pool) to(-1);
   };
-  var cards = shuffle(G.items).map(function (x) {
-    var b = p12b('p12-cd', x.t, function () {
+  var cards = shuffle(G.items).map(x => {
+    var b = p12b('p12-cd', x.t, () => {
       if (b.dr) {
         b.dr = false;
         return;
@@ -1485,11 +1402,7 @@ function p12guruh() {
     b.at = k;
     (k < 0 ? pool : bx[k].z).appendChild(b);
     S.flip();
-    bar(
-      cards.filter(function (y) {
-        return y.at >= 0;
-      }).length / n,
-    );
+    bar(cards.filter(y => y.at >= 0).length / n);
     pool.classList.toggle('e', !pool.children.length);
   }
   function hit(x, y) {
@@ -1505,14 +1418,14 @@ function p12guruh() {
       sy,
       on = false,
       mv = false;
-    b.onpointerdown = function (e) {
+    b.onpointerdown = e => {
       if (checked) return;
       on = true;
       mv = false;
       sx = e.clientX;
       sy = e.clientY;
     };
-    b.onpointermove = function (e) {
+    b.onpointermove = e => {
       if (!on) return;
       var dx = e.clientX - sx,
         dy = e.clientY - sy;
@@ -1526,22 +1439,22 @@ function p12guruh() {
       if (mv) {
         b.style.transform = 'translate(' + dx + 'px,' + dy + 'px)';
         var k = hit(e.clientX, e.clientY);
-        bx.forEach(function (g, j) {
+        bx.forEach((g, j) => {
           g.classList.toggle('hot', j === k);
         });
       }
     };
-    b.onpointerup = b.onpointercancel = function (e) {
+    b.onpointerup = b.onpointercancel = e => {
       if (!on) return;
       on = false;
       if (!mv) return;
       b.dr = true;
-      setTimeout(function () {
+      setTimeout(() => {
         b.dr = false;
       }, 0);
       b.classList.remove('drag');
       b.style.transform = '';
-      bx.forEach(function (g) {
+      bx.forEach(g => {
         g.classList.remove('hot');
       });
       var k = e.type == 'pointerup' ? hit(e.clientX, e.clientY) : null;
@@ -1554,12 +1467,12 @@ function p12guruh() {
   }
   var act = el('div', 'p12-act');
   act.appendChild(
-    p12b('pill', 'Tekshirish', function () {
+    p12b('pill', 'Tekshirish', () => {
       checked = true;
       act.remove();
       if (sel) sel.classList.remove('on');
       var ok = 0;
-      cards.forEach(function (b) {
+      cards.forEach(b => {
         var gd = b.at === b.x.c;
         b.disabled = true;
         b.classList.add(gd ? 'ok' : 'no');
@@ -1579,7 +1492,7 @@ function p12guruh() {
         ok + ' / ' + n + ' karta to‘g‘ri joylandi',
         ok < n ? 'Qizil kartalarda to‘g‘ri guruh ko‘rsatilgan.' : 'Hammasi to‘g‘ri!',
         'Natija',
-        function () {
+        () => {
           result(ok, n);
         },
       );
@@ -1602,20 +1515,18 @@ function p12millioner() {
     i = 0,
     ok = 0,
     help = { h50: 1, mod: 1, zal: 1 },
-    lad = it.map(function (_, k) {
-      return P12M[Math.round(((k + 1) * 15) / n) - 1];
-    }),
+    lad = it.map((_, k) => P12M[Math.round(((k + 1) * 15) / n) - 1]),
     safe = [Math.round(n / 3) - 1, Math.round((2 * n) / 3) - 1];
   function bank(k) {
     var b = 0;
-    safe.forEach(function (x) {
+    safe.forEach(x => {
       if (x <= k) b = lad[x];
     });
     return b;
   } // k-bosqichgacha (k ham) kafolatlangan summa
   function ladder() {
     var L = el('ol', 'p12-lad');
-    lad.forEach(function (v, k) {
+    lad.forEach((v, k) => {
       var li = el('li', (k == i ? 'on ' : '') + (k < i ? 'done ' : '') + (safe.indexOf(k) >= 0 ? 'safe' : ''));
       li.appendChild(el('em', '', k + 1));
       li.appendChild(el('b', '', p12sum(v)));
@@ -1643,8 +1554,8 @@ function p12millioner() {
       ['h50', '50:50'],
       ['mod', 'Modda'],
       ['zal', 'Zal'],
-    ].forEach(function (h) {
-      var b = p12b('p12-hl', h[1], function () {
+    ].forEach(h => {
+      var b = p12b('p12-hl', h[1], () => {
         use(h[0], b);
       });
       b.disabled = !help[h[0]] || (h[0] == 'mod' && !x.s);
@@ -1667,7 +1578,7 @@ function p12millioner() {
     if (i > 0) {
       var a = el('div', 'p12-act');
       a.appendChild(
-        p12b('ghost', 'Pulni olish: ' + p12sum(lad[i - 1]), function () {
+        p12b('ghost', 'Pulni olish: ' + p12sum(lad[i - 1]), () => {
           if (!done) {
             done = true;
             pin = tmp;
@@ -1678,7 +1589,7 @@ function p12millioner() {
       pin.appendChild(a);
     }
     pin = tmp;
-    document.onkeydown = function (e) {
+    document.onkeydown = e => {
       var m = '1234'.indexOf(e.key);
       if (m < 0) m = 'abcd'.indexOf(e.key.toLowerCase());
       if (!done && m >= 0 && m < x.o.length && !os.children[m].disabled) ans(m);
@@ -1690,41 +1601,19 @@ function p12millioner() {
       b.disabled = true;
       S.flip();
       if (k == 'h50') {
-        var wr = shuffle(
-          x.o
-            .map(function (_, j) {
-              return j;
-            })
-            .filter(function (j) {
-              return j != x.c;
-            }),
-        ).slice(0, Math.max(0, x.o.length - 2));
-        wr.forEach(function (j) {
+        var wr = shuffle(x.o.map((_, j) => j).filter(j => j != x.c)).slice(0, Math.max(0, x.o.length - 2));
+        wr.forEach(j => {
           os.children[j].disabled = true;
           os.children[j].classList.add('dim');
         });
       } else if (k == 'mod') info.textContent = 'Yordam — javob shu moddada: ' + x.s + '.';
       else {
-        var live = [].filter
-            .call(os.children, function (c) {
-              return !c.disabled;
-            })
-            .map(function (c) {
-              return [].indexOf.call(os.children, c);
-            }),
-          w = live.map(function (j) {
-            return j == x.c ? 2.2 + Math.random() * 1.8 : Math.random() * 1.4;
-          }),
-          t = w.reduce(function (a, b) {
-            return a + b;
-          }, 0);
+        var live = [].filter.call(os.children, c => !c.disabled).map(c => [].indexOf.call(os.children, c)),
+          w = live.map(j => (j == x.c ? 2.2 + Math.random() * 1.8 : Math.random() * 1.4)),
+          t = w.reduce((a, b) => a + b, 0);
         info.textContent =
           'Zal ovozi (zal ham adashishi mumkin): ' +
-          live
-            .map(function (j, m) {
-              return P12L[j % 4] + ' ' + Math.round((w[m] / t) * 100) + '%';
-            })
-            .join(' · ');
+          live.map((j, m) => P12L[j % 4] + ' ' + Math.round((w[m] / t) * 100) + '%').join(' · ');
       }
     }
     function ans(j) {
@@ -1752,7 +1641,7 @@ function p12millioner() {
           : 'Noto‘g‘ri. To‘g‘ri javob: «' + x.o[x.c] + '»',
         x.e,
         good && !last ? 'Keyingi savol' : 'Natija',
-        function () {
+        () => {
           pin = tmp2;
           if (!good) return end(bank(i - 1), 'xato');
           i++;
@@ -1767,9 +1656,7 @@ function p12millioner() {
 }
 
 function p12esc(t) {
-  return String(t).replace(/[&<>"]/g, function (c) {
-    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
-  });
+  return String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 }
 function p12n(t) {
   return String(t)
@@ -1779,7 +1666,7 @@ function p12n(t) {
     .trim();
 }
 function p12keys(x, ans, done) {
-  return function (e) {
+  return e => {
     var m = '1234'.indexOf(e.key);
     if (m < 0) m = 'abcd'.indexOf(e.key.toLowerCase());
     if (!done() && m >= 0 && m < x.o.length) ans(m);
@@ -1804,12 +1691,12 @@ function p12norma() {
     pin.textContent = '';
     p12qh(i + 1 + ' / ' + it.length + (x.s ? ' · ' + x.s : ''));
     var tx = el('div', 'qq p12-nt');
-    parts.forEach(function (p, k) {
+    parts.forEach((p, k) => {
       if (k % 2 == 0) {
         if (p) tx.appendChild(document.createTextNode(p));
         return;
       }
-      var g = p12b('p12-gap', '?', function () {
+      var g = p12b('p12-gap', '?', () => {
         if (done) return;
         if (g.chip) back(g);
         else {
@@ -1823,14 +1710,8 @@ function p12norma() {
     });
     pin.appendChild(tx);
     var bank = el('div', 'p12-chips');
-    shuffle(
-      gaps
-        .map(function (g) {
-          return g.ans;
-        })
-        .concat((x.o || []).filter(Boolean)),
-    ).forEach(function (w) {
-      var c = p12b('p12-chip', w, function () {
+    shuffle(gaps.map(g => g.ans).concat((x.o || []).filter(Boolean))).forEach(w => {
+      var c = p12b('p12-chip', w, () => {
         put(c);
       });
       bank.appendChild(c);
@@ -1841,16 +1722,14 @@ function p12norma() {
     act.appendChild(chk);
     pin.appendChild(act);
     function free() {
-      return gaps.filter(function (g) {
-        return !g.chip;
-      });
+      return gaps.filter(g => !g.chip);
     }
     function target() {
       return sel && !sel.chip ? sel : free()[0];
     }
     function mark() {
       var f = target();
-      gaps.forEach(function (g) {
+      gaps.forEach(g => {
         g.classList.toggle('on', g === f);
       });
       chk.disabled = free().length > 0;
@@ -1878,10 +1757,10 @@ function p12norma() {
       if (done) return;
       done = true;
       var good = 0;
-      [].forEach.call(bank.children, function (b) {
+      [].forEach.call(bank.children, b => {
         b.disabled = true;
       });
-      gaps.forEach(function (g) {
+      gaps.forEach(g => {
         var y = p12n(g.textContent) == p12n(g.ans);
         g.disabled = true;
         g.classList.remove('on');
@@ -1902,11 +1781,7 @@ function p12norma() {
         S.no();
         miss.push({
           q: x.q.replace(/\[[^\]]+\]/g, '___'),
-          a: gaps
-            .map(function (g) {
-              return g.ans;
-            })
-            .join(', '),
+          a: gaps.map(g => g.ans).join(', '),
           e: x.e,
         });
       }
@@ -1917,14 +1792,14 @@ function p12norma() {
           : good + ' / ' + gaps.length + ' to‘g‘ri — qizil joylarda to‘g‘ri so‘z',
         x.e,
         i + 1 < it.length ? 'Keyingi' : 'Natija',
-        function () {
+        () => {
           i++;
           i < it.length ? q() : result(ok, tot, 'bo‘sh joy');
         },
       );
     }
     mark();
-    document.onkeydown = function (e) {
+    document.onkeydown = e => {
       if (done) p12enter(e);
     };
   }
@@ -1940,18 +1815,16 @@ function p12katak() {
     ok = 0,
     cards = shuffle(
       it
-        .map(function (_, k) {
-          return { k: k, v: [5, 10, 15, 20, 25][Math.floor(Math.random() * 5)] };
-        })
+        .map((_, k) => ({ k: k, v: [5, 10, 15, 20, 25][Math.floor(Math.random() * 5)] }))
         .concat([{ sp: 'x' }, { sp: 's' }]),
     ),
     left = cards.length;
   function setup() {
     p12head('Nechta jamoa?', G.title);
     var a = el('div', 'p12-act');
-    [2, 3, 4].forEach(function (n) {
+    [2, 3, 4].forEach(n => {
       a.appendChild(
-        p12b('pill', n + ' jamoa', function () {
+        p12b('pill', n + ' jamoa', () => {
           for (var j = 0; j < n; j++) TM.push({ n: j + 1 + '-jamoa', p: 0 });
           board();
         }),
@@ -1961,7 +1834,7 @@ function p12katak() {
   }
   function sb() {
     var s = el('div', 'p12-teams');
-    TM.forEach(function (t, j) {
+    TM.forEach((t, j) => {
       var d = el('div', 'p12-tm' + (j == turn ? ' on' : ''));
       d.style.setProperty('--k', P12K[j]);
       d.appendChild(el('span', '', t.n));
@@ -1978,8 +1851,8 @@ function p12katak() {
     sb();
     pin.appendChild(el('p', 'hint', TM[turn].n + ' karta tanlaydi'));
     var g = el('div', 'p12-grid');
-    cards.forEach(function (c, j) {
-      var b = p12b('p12-kt' + (c.r ? ' open' : ''), c.r || String(j + 1), function () {
+    cards.forEach((c, j) => {
+      var b = p12b('p12-kt' + (c.r ? ' open' : ''), c.r || String(j + 1), () => {
         pick(c);
       });
       b.disabled = !!c.r;
@@ -2007,11 +1880,7 @@ function p12katak() {
         c.r = '✗';
         msg = 'Xavfli karta! ' + t.n + ': −10 ball.';
       } else {
-        var o = TM.filter(function (y) {
-            return y !== t;
-          }).sort(function (a, b) {
-            return b.p - a.p;
-          })[0],
+        var o = TM.filter(y => y !== t).sort((a, b) => b.p - a.p)[0],
           tp = t.p;
         t.p = o.p;
         o.p = tp;
@@ -2028,9 +1897,7 @@ function p12katak() {
     p12qh(t.n + ' · ' + c.v + ' ball');
     pin.appendChild(el('div', 'qq', x.q));
     var os = p12opts(x, ans);
-    document.onkeydown = p12keys(x, ans, function () {
-      return done;
-    });
+    document.onkeydown = p12keys(x, ans, () => done);
     function ans(j) {
       if (done) return;
       done = true;
@@ -2051,9 +1918,7 @@ function p12katak() {
     }
   }
   function fin() {
-    var w = TM.slice().sort(function (a, b) {
-      return b.p - a.p;
-    });
+    var w = TM.slice().sort((a, b) => b.p - a.p);
     result(
       ok,
       it.length,
@@ -2070,26 +1935,18 @@ function p12quti() {
     n = it.length,
     opened = 0,
     ok = 0,
-    box = shuffle(
-      shuffle(
-        it.map(function (_, k) {
-          return k;
-        }),
-      ).map(function (k, j) {
-        return { k: k, g: j < 2 };
-      }),
-    );
+    box = shuffle(shuffle(it.map((_, k) => k)).map((k, j) => ({ k: k, g: j < 2 })));
   function grid() {
     clearInterval(timer);
     document.onkeydown = null;
     bar(opened / n);
     p12head('Qutini tanlang', opened + ' / ' + n + ' ochildi · 2 ta oltin quti — ×2 ball');
     var g = el('div', 'p12-grid');
-    box.forEach(function (b, j) {
+    box.forEach((b, j) => {
       var e = p12b(
         'p12-box' + (b.r ? ' open ' + b.r + (b.g ? ' gold' : '') : ''),
         b.r ? (b.g ? '★' : b.r == 'ok' ? '✓' : '✗') : String(j + 1),
-        function () {
+        () => {
           ask(b);
         },
       );
@@ -2108,9 +1965,7 @@ function p12quti() {
     p12qh((b.g ? '★ Oltin quti · ' : 'Quti · ') + v + ' ball');
     pin.appendChild(el('div', 'qq', x.q));
     var os = p12opts(x, ans);
-    document.onkeydown = p12keys(x, ans, function () {
-      return done;
-    });
+    document.onkeydown = p12keys(x, ans, () => done);
     function ans(j) {
       if (done) return;
       done = true;
@@ -2131,7 +1986,7 @@ function p12quti() {
         good ? (b.g ? 'Oltin! +' + v : 'To‘g‘ri! +' + v) : 'Noto‘g‘ri. To‘g‘ri javob: «' + x.o[x.c] + '»',
         x.e,
         opened < n ? 'Qutilarga' : 'Natija',
-        function () {
+        () => {
           if (opened < n) grid();
           else result(ok, n);
         },
@@ -2144,9 +1999,7 @@ function p12quti() {
 /* omad — G.items=[{t}] (2–30): ism, mavzu yoki bob; tasodifiy tanlov vositasi (ball yo‘q) */
 function p12omad() {
   clearInterval(timer);
-  var L = G.items.map(function (x) {
-      return x.t;
-    }),
+  var L = G.items.map(x => x.t),
     rm = true,
     rot = 0,
     busy = false,
@@ -2204,7 +2057,7 @@ function p12omad() {
     pin.appendChild(W);
     var a = el('div', 'p12-act'),
       b = p12b('pill', 'Aylantirish', spin),
-      t = p12b('ghost', '', function () {
+      t = p12b('ghost', '', () => {
         rm = !rm;
         lbl();
       });
@@ -2215,12 +2068,12 @@ function p12omad() {
     a.appendChild(b);
     a.appendChild(t);
     a.appendChild(
-      p12b('ghost', 'Tugatish', function () {
+      p12b('ghost', 'Tugatish', () => {
         result(picked, Math.max(picked, 1), 'tanlandi');
       }),
     );
     pin.appendChild(a);
-    setTimeout(function () {
+    setTimeout(() => {
       b.focus({ preventScroll: true });
     }, 60);
   }
@@ -2234,7 +2087,7 @@ function p12omad() {
     sg.style.transform = 'rotate(' + rot + 'deg)';
     S.flip();
     setTimeout(
-      function () {
+      () => {
         busy = false;
         picked++;
         var v = L[k];
@@ -2246,7 +2099,7 @@ function p12omad() {
         if (rm) L.splice(k, 1);
         if (L.length) p12ex(v, '', 'Yana aylantirish', home);
         else
-          p12ex('Ro‘yxat tugadi', '', 'Natija', function () {
+          p12ex('Ro‘yxat tugadi', '', 'Natija', () => {
             result(picked, picked, 'tanlandi');
           });
       },
@@ -2271,14 +2124,12 @@ function p12bahs() {
       pin.textContent = '';
       p12qh(i + 1 + ' / ' + it.length + ' · ' + (r == 1 ? '1-ovoz' : '2-ovoz (bahsdan keyin)'));
       pin.appendChild(el('div', 'qq', x.q));
-      var n = x.o.map(function () {
-          return 0;
-        }),
+      var n = x.o.map(() => 0),
         os = el('div', 'p12-votes');
-      x.o.forEach(function (t, j) {
+      x.o.forEach((t, j) => {
         var row = el('div', 'p12-vr'),
           cnt = el('b', 'p12-vn', '0'),
-          b = p12b('op', '', function () {
+          b = p12b('op', '', () => {
             n[j]++;
             cnt.textContent = n[j];
             S.flip();
@@ -2289,7 +2140,7 @@ function p12bahs() {
         row.appendChild(b);
         row.appendChild(cnt);
         row.appendChild(
-          p12b('ghost p12-vm', '−', function () {
+          p12b('ghost p12-vm', '−', () => {
             if (n[j]) {
               n[j]--;
               cnt.textContent = n[j];
@@ -2302,23 +2153,17 @@ function p12bahs() {
       pin.appendChild(el('p', 'hint', 'Variantni bosing — har bosish 1 ovoz (qo‘l ko‘targanlar soni)'));
       var a = el('div', 'p12-act');
       a.appendChild(
-        p12b('pill', 'Natijani ochish', function () {
+        p12b('pill', 'Natijani ochish', () => {
           show(r, n);
         }),
       );
       pin.appendChild(a);
     }
     function bars(n, pv) {
-      var sum = function (v) {
-          return (
-            v.reduce(function (a, b) {
-              return a + b;
-            }, 0) || 1
-          );
-        },
+      var sum = v => v.reduce((a, b) => a + b, 0) || 1,
         s = sum(n),
         w = el('div', 'p12-bars');
-      x.o.forEach(function (t, j) {
+      x.o.forEach((t, j) => {
         var p = Math.round((n[j] / s) * 100),
           r = el('div', 'p12-br'),
           bb = el('i');
@@ -2342,7 +2187,7 @@ function p12bahs() {
           'Bahs',
           'Har pozitsiyadan 1–2 kishi fikrini asoslasin: qaysi modda, qaysi holat. So‘ng qayta ovoz beriladi.',
           'Qayta ovoz',
-          function () {
+          () => {
             vote(2);
           },
         );
@@ -2353,7 +2198,7 @@ function p12bahs() {
         x.o[x.c] != null ? 'Huquqiy pozitsiya: «' + x.o[x.c] + '»' : 'Izoh',
         x.e,
         i + 1 < it.length ? 'Keyingi holat' : 'Natija',
-        function () {
+        () => {
           i++;
           if (i < it.length) q();
           else result(it.length, it.length, 'holat muhokama qilindi');

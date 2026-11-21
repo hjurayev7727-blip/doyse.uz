@@ -1,6 +1,6 @@
 // v11: shtab «Lidlar» — botdagi barcha foydalanuvchilar (ro'yxat bosqichi, telefon, guruh, faollik, obuna, to'lov urinishlari)
 // va cron qismlarini qo'lda ishga tushirish (test/tekshiruv).
-import { now, dayTK } from './util.mjs';
+import { now } from './util.mjs';
 import { engageHourly } from './engage.mjs';
 import { contestHourly, contestFinish, contestId } from './center.mjs';
 import { seriesTick } from './series.mjs';

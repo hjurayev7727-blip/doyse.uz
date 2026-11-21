@@ -30,7 +30,7 @@ function applyRole() {
     h.classList.toggle('hide', ROLE !== 't');
   }
 }
-let TOK = (function () {
+let TOK = (() => {
   const t = ld('tok', null);
   return t && t.exp > Date.now() ? t.t : '';
 })();
@@ -348,7 +348,7 @@ async function afterLogin() {
     }
   } catch (e) {}
   try {
-    let t = sessionStorage.getItem('dyTab');
+    const t = sessionStorage.getItem('dyTab');
     if (t) {
       sessionStorage.removeItem('dyTab');
       setTimeout(() => tab(t), 300);
@@ -443,10 +443,10 @@ const TEAMCOL = ['#c7c5bf', '#3ddc97', '#e8b84b', '#aba79e', '#ff9e64', '#ff6b7a
 
 /* ---------- guruh modeli (manba — server) ---------- */
 // GR: {'105':{teams:[...],open:['m01','ev:m01e2',...],cum:{team:pts},hist:[],seq,envDone}}
-let GR = {};
-GROUPS.forEach(
-  g => (GR[g] = { teams: DEFAULT_TEAMS.slice(), orig: DEFAULT_TEAMS.slice(), open: [], cum: {}, hist: [], seq: 0 }),
-);
+const GR = {};
+GROUPS.forEach(g => {
+  GR[g] = { teams: DEFAULT_TEAMS.slice(), orig: DEFAULT_TEAMS.slice(), open: [], cum: {}, hist: [], seq: 0 };
+});
 function applyCfg(groups) {
   // v10: guruhlar ro'yxati serverdan (shtabdan qo'shiladi)
   const keys = Object.keys(groups || {});
@@ -537,13 +537,15 @@ function appBase() {
 
 /* ---------- tablar ---------- */
 function tab(t) {
-  ['ses', 'liga', 'gr', 'arch', 'srv', 'lead', 'act', 'learn', 'tch', 'xab', 'shk', 'amal', 'dhn'].forEach(x =>
-    $(x).classList.toggle('hide', x !== t),
-  );
+  ['ses', 'liga', 'gr', 'arch', 'srv', 'lead', 'act', 'learn', 'tch', 'xab', 'shk', 'amal', 'dhn'].forEach(x => {
+    $(x).classList.toggle('hide', x !== t);
+  });
   try {
     mBarOn(t);
   } catch (e) {}
-  document.querySelectorAll('.tab').forEach(b => b.classList.toggle('on', b.dataset.t === t));
+  document.querySelectorAll('.tab').forEach(b => {
+    b.classList.toggle('on', b.dataset.t === t);
+  });
   if (t === 'liga') {
     renderLigaTabs();
     renderLiga();
@@ -579,7 +581,9 @@ function initSetup() {
     b.textContent = x;
     b.onclick = () => {
       selGr = x;
-      g.querySelectorAll('.pill').forEach(p => p.classList.toggle('on', p.textContent === x));
+      g.querySelectorAll('.pill').forEach(p => {
+        p.classList.toggle('on', p.textContent === x);
+      });
       markDone();
       openWarn();
     };
@@ -594,7 +598,9 @@ function initSetup() {
     b.textContent = x.n + ' · ' + x.nom;
     b.onclick = () => {
       selM = x.id;
-      m.querySelectorAll('.pill').forEach(p => p.classList.remove('on'));
+      m.querySelectorAll('.pill').forEach(p => {
+        p.classList.remove('on');
+      });
       b.classList.add('on');
       openWarn();
     };
@@ -948,7 +954,9 @@ function resumeSes() {
   return true;
 }
 function showOnly(id) {
-  ['lobby', 'liveWrap', 'stageWrap', 'voteWrap', 'finalWrap'].forEach(x => $(x).classList.toggle('hide', x !== id));
+  ['lobby', 'liveWrap', 'stageWrap', 'voteWrap', 'finalWrap'].forEach(x => {
+    $(x).classList.toggle('hide', x !== id);
+  });
   renderLiveBox();
 }
 /* O'qituvchi holatini serverga yuborish (server shu bo'yicha savolni ochadi/yopadi va javob oynasini hisoblaydi) */
@@ -1000,9 +1008,15 @@ function semScore(all) {
   if (SES._sc && SES._sc[key]) return SES._sc[key];
   const m = SES.meta || {},
     rows = [];
-  (SES._S || []).forEach(x => rows.push(Object.assign({ kind: 'join' }, x)));
-  (SES._A || []).forEach(x => rows.push(Object.assign({ kind: 'ans' }, x)));
-  (SES._X || []).forEach(x => rows.push(Object.assign({ kind: 'exit' }, x)));
+  (SES._S || []).forEach(x => {
+    rows.push(Object.assign({ kind: 'join' }, x));
+  });
+  (SES._A || []).forEach(x => {
+    rows.push(Object.assign({ kind: 'ans' }, x));
+  });
+  (SES._X || []).forEach(x => {
+    rows.push(Object.assign({ kind: 'exit' }, x));
+  });
   rows.sort((a, b) => (a.kind === 'join' ? 0 : 1) - (b.kind === 'join' ? 0 : 1) || (a.ts || 0) - (b.ts || 0));
   const sc = SCR.score({
     rows,
@@ -1872,7 +1886,9 @@ function renderTeamSide(id) {
           : ''),
     )
     .join('');
-  el.parentNode.querySelectorAll('.legend').forEach(l => (l.textContent = legendHTML()));
+  el.parentNode.querySelectorAll('.legend').forEach(l => {
+    l.textContent = legendHTML();
+  });
 }
 
 /* v15: DUEL — ikki jamoa yonma-yon: a'zolarning to'g'ri javob % va o'rtacha tezligi (joriy raund, ochilgan savollar) */
@@ -2345,7 +2361,9 @@ function showRace() {
   $('race').classList.add('on');
   stopAdvance();
   setTimeout(() => {
-    document.querySelectorAll('#raceIn .rb i').forEach(el => (el.style.width = el.dataset.w + '%'));
+    document.querySelectorAll('#raceIn .rb i').forEach(el => {
+      el.style.width = el.dataset.w + '%';
+    });
   }, 60);
 }
 function closeRace() {
@@ -3024,7 +3042,9 @@ function csvOut() {
   const ids = allIds();
   const head = ['Ism', 'Jamoa', 'Ball', 'Eng yaxshi ishtirokchi', 'Chiqish'].concat(ids.map(id => id.slice(3)));
   const P = {};
-  sc.sc.persons.forEach(p => (P[p.key] = p));
+  sc.sc.persons.forEach(p => {
+    P[p.key] = p;
+  });
   const rows = sc.sc.persons
     .slice()
     .sort((a, b) => b.p - a.p)
@@ -3057,7 +3077,7 @@ async function openEnvelope() {
   }
   const last = A.slice().sort((a, b) => b.ts - a.ts)[0];
   const per = {};
-  A.forEach(r =>
+  A.forEach(r => {
     Object.keys(r.votes).forEach(n => {
       const key = normNm(n);
       per[key] = per[key] || { n, ok: 0, tot: 0, team: '' };
@@ -3065,11 +3085,11 @@ async function openEnvelope() {
       if (r.votes[n] === k) per[key].ok++;
       const st = (r.studs || []).find(x => normNm(x.n) === key);
       if (st) per[key].team = st.tm;
-    }),
-  );
+    });
+  });
   const fin = Object.keys(last.votes).filter(n => last.votes[n] === k);
   const rows = Object.values(per).sort((a, b) => b.ok - a.ok);
-  let h =
+  const h =
     '<div style="text-align:center"><div style="font-size:60px">🔏</div><h2 style="font-size:34px">SOYA — ' +
     esc(person(CASE.gumon[k]).ism) +
     '</h2>' +
@@ -3179,13 +3199,13 @@ function addToLiga() {
 function loadXLSX() {
   if (window.XLSX) return Promise.resolve(true);
   if (window._xlsxP) return window._xlsxP;
-  window._xlsxP = new Promise(function (res) {
+  window._xlsxP = new Promise(res => {
     var s = document.createElement('script');
     s.src = 'lib/xlsx.mini.min.js?v=10';
-    s.onload = function () {
+    s.onload = () => {
       res(!!window.XLSX);
     };
-    s.onerror = function () {
+    s.onerror = () => {
       res(false);
     };
     document.head.appendChild(s);
@@ -3218,7 +3238,7 @@ async function xlsxJournal(g, btn) {
     return;
   }
   const map = {};
-  A.forEach(r =>
+  A.forEach(r => {
     r.studs.forEach(st => {
       const k = normNm(st.n);
       if (!map[k]) map[k] = { name: st.n, team: st.tm, p: {}, ok: {}, n: {}, at: {} };
@@ -3226,16 +3246,16 @@ async function xlsxJournal(g, btn) {
       map[k].p[r.id] = st.p;
       map[k].ok[r.id] = (st.ok.match(/1/g) || []).length;
       map[k].n[r.id] = r.nQ;
-    }),
-  );
+    });
+  });
   // v10: davomat — seminarga qo'shilgan = keldi; shtabda qo'lda tuzatilgani ustun (r.att)
-  A.forEach(r =>
+  A.forEach(r => {
     Object.keys(r.att || {}).forEach(n => {
       const k = normNm(n);
       if (!map[k]) map[k] = { name: n, team: '', p: {}, ok: {}, n: {}, at: {} };
       map[k].at[r.id] = r.att[n];
-    }),
-  );
+    });
+  });
   const came = (st, r) => (st.at[r.id] != null ? st.at[r.id] === 1 : st.p[r.id] != null);
   const L = Object.keys(map)
     .map(k => map[k])
@@ -3498,15 +3518,15 @@ function renderWeekly() {
   const per = {};
   ld('arch', [])
     .filter(r => r.gr === ligaG && weekISO(r.ts) === wk)
-    .forEach(r =>
+    .forEach(r => {
       (r.studs || []).forEach(s => {
         const k = normNm(s.n);
         if (!per[k]) per[k] = { n: s.n, team: s.tm, xp: 0, ses: 0 };
         per[k].xp = Math.round((per[k].xp + s.p) * 10) / 10;
         per[k].ses++;
         per[k].team = s.tm;
-      }),
-    );
+      });
+    });
   const arr = Object.values(per).sort((a, b) => b.xp - a.xp);
   WKCACHE = arr;
   $('wkList').innerHTML = arr.length
@@ -4350,7 +4370,9 @@ function uiAsk(o) {
     };
     const val = () => {
       const v = {};
-      (o.fields || []).forEach(x => (v[x.id] = $('ua_' + x.id).value));
+      (o.fields || []).forEach(x => {
+        v[x.id] = $('ua_' + x.id).value;
+      });
       return v;
     };
     const ok = async () => {

@@ -131,7 +131,7 @@ ok(
 );
 
 // D1 hisoblagich: first() ham sanaladi
-let cnt = 0;
+const cnt = 0;
 const m = meterDb({
   prepare: q => ({
     bind() {
@@ -167,7 +167,7 @@ ok(
 );
 
 // sayt statistikasi: VIP narxi (reja jadvalidan) va imtihon sanasi (kv exam_date, admin exam.set)
-let ps = await pubStats(S());
+const ps = await pubStats(S());
 ok(
   ps.p.v === 49990 && ps.p.vw === 300000 && ps.p.m === 19990 && ps.p.mw === 100000 && ps.exam === '',
   'pubStats: Premium 19 990 / odatiy 100 000, VIP 49 990 / odatiy 300 000, sana yo‘q — bo‘sh',

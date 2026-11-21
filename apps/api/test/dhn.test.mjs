@@ -382,5 +382,7 @@ r = await api({ a: 'dhn.home' });
 ok(r.err === 'auth', 'ruxsatsiz — auth', r);
 
 console.log(`DHN: ${pass} o‘tdi, ${fails.length} xato`);
-fails.forEach(f => console.log('  ✗ ' + f));
+fails.forEach(f => {
+  console.log('  ✗ ' + f);
+});
 process.exit(fails.length ? 1 : 0);

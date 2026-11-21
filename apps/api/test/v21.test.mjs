@@ -28,7 +28,7 @@ const sql = q => execSync(`npx wrangler d1 execute doyse --local --command ${JSO
 
 const CALLS = [];
 const srv = http.createServer((req, res) => {
-  let b = [];
+  const b = [];
   req.on('data', c => b.push(c));
   req.on('end', () => {
     const method = req.url.split('/').pop(),

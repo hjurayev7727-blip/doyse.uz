@@ -449,7 +449,11 @@ export async function monthlyDiplomas(S, t = now(), opt = {}) {
       // jamoa a'zolariga
       const pks = new Set(mm.map(m => m.pk));
       if (!mm.length) for (const m of d.members) pks.add('a:' + gr + ':' + String(m).toLowerCase());
-      for (const r of B.rows) if (r.team === d.name) r.pks.forEach(p => pks.add(p));
+      for (const r of B.rows)
+        if (r.team === d.name)
+          r.pks.forEach(p => {
+            pks.add(p);
+          });
       const sent = new Set();
       for (const pk of pks) {
         const u = await userOf(S, pk);

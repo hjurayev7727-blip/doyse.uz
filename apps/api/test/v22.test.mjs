@@ -28,7 +28,7 @@ const sql = q => execSync(`npx wrangler d1 execute doyse --local --command ${JSO
 const CALLS = [],
   JPG = Buffer.concat([Buffer.from([0xff, 0xd8, 0xff, 0xe0]), Buffer.alloc(4000, 9)]);
 const srv = http.createServer((req, res) => {
-  let b = [];
+  const b = [];
   req.on('data', c => b.push(c));
   req.on('end', () => {
     if (req.url.includes('/file/bot')) {

@@ -36,7 +36,7 @@ const perm = (n, seed) => {
 
 export const GQ = {};
 for (const [m, g] of Object.entries(GAMES)) {
-  (g.tasnif || []).forEach((s, si) =>
+  (g.tasnif || []).forEach((s, si) => {
     s.cards.forEach((c, ci) => {
       const id = `g_${m}_t${si}_${ci}`;
       GQ[id] = {
@@ -53,8 +53,8 @@ for (const [m, g] of Object.entries(GAMES)) {
         iz: c.e || '',
         src: c.s || '',
       };
-    }),
-  );
+    });
+  });
   (g.juft || []).forEach((j, ji) => {
     const id = `g_${m}_j${ji}`,
       p = perm(j.pairs.length, id); // p[k] — o'ngdagi k-o'rinda turgan juftning asl raqami
@@ -93,7 +93,7 @@ for (const [m, g] of Object.entries(GAMES)) {
 }
 // 13.10: OYIN — Tasnif (ot*), Juftlash 3 juftdan (oj* — qoida ↔ tushuncha va atama ↔ ta'rif), ⚡ Bo'ron (B — 3 variant; vaqtni ustoz belgilaydi)
 for (const [m, g] of Object.entries(OYIN)) {
-  (g.tasnif || []).forEach((s, si) =>
+  (g.tasnif || []).forEach((s, si) => {
     s.cards.forEach((c, ci) => {
       const id = `g_${m}_ot${si}_${ci}`;
       GQ[id] = {
@@ -110,8 +110,8 @@ for (const [m, g] of Object.entries(OYIN)) {
         iz: c.e || '',
         src: c.s || '',
       };
-    }),
-  );
+    });
+  });
   const J = (g.juft || []).map(j => ({ t: j.title, p: j.pairs.slice(0, 3) })),
     M = g.mos || [];
   for (let i = 0; i + 2 < M.length; i += 3) J.push({ t: 'Atama ↔ ta’rif', p: M.slice(i, i + 3).map(x => [x.a, x.b]) });

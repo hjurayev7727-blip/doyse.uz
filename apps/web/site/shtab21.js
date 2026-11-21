@@ -276,7 +276,7 @@ function s21Badge(n) {
 }
 
 /* ---------- telefonda pastki menyu: Sessiya · Guruhlar · Jurnal · Xabar · Yana ---------- */
-(function () {
+(() => {
   const st = document.createElement('style');
   st.textContent =
     '#mBar{display:none}@media (max-width:760px){#hdr .tab{display:none!important}#mBar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,255,255,.9);box-shadow:0 -4px 18px rgba(29,27,25,.08);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}' +
@@ -313,14 +313,9 @@ function mBarInit() {
   document.body.appendChild(b);
 }
 function mBarOn(t) {
-  document
-    .querySelectorAll('#mBar div')
-    .forEach(d =>
-      d.classList.toggle(
-        'on',
-        d.dataset.t === t || (d.dataset.t === 'more' && !['ses', 'gr', 'tch', 'xab'].includes(t)),
-      ),
-    );
+  document.querySelectorAll('#mBar div').forEach(d => {
+    d.classList.toggle('on', d.dataset.t === t || (d.dataset.t === 'more' && !['ses', 'gr', 'tch', 'xab'].includes(t)));
+  });
 }
 function mMore() {
   const all = [...document.querySelectorAll('#hdr .tab')],
@@ -355,13 +350,12 @@ function mMore() {
       );
     }).join('') +
     '</div>';
-  w.querySelectorAll('[data-act-in]').forEach(
-    d =>
-      (d.onclick = () => {
-        w.remove();
-        all[Number(d.dataset.i)].click();
-      }),
-  );
+  w.querySelectorAll('[data-act-in]').forEach(d => {
+    d.onclick = () => {
+      w.remove();
+      all[Number(d.dataset.i)].click();
+    };
+  });
 }
 /* 17.11 CSP: data-act uchun nomli funksiyalar (act.js) */
 function amalMore(k) {

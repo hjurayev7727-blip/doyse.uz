@@ -138,13 +138,13 @@ async function dvClsOpen(code) {
   } catch (e) {}
   if (!r || !r.ok) return alert('Xatolik: ' + (r && r.err));
   const names = {};
-  (r.all || []).forEach(g =>
+  (r.all || []).forEach(g => {
     g.st.forEach(x => {
       const k = x.nm + '|' + x.gr;
       names[k] = names[k] || { nm: x.nm, gr: x.gr, g: {} };
       names[k].g[g.g] = x;
-    }),
-  );
+    });
+  });
   const tot = x => Object.values(x.g).reduce((s, y) => s + y.s, 0),
     L = Object.values(names).sort((a, b) => tot(b) - tot(a));
   DV.cls = { code, all: r.all, L };
@@ -583,7 +583,9 @@ function dvSemInstall() {
         b.textContent = x.n + ' · ' + x.nom;
         b.onclick = () => {
           selM = x.id;
-          m.querySelectorAll('.pill').forEach(p => p.classList.remove('on'));
+          m.querySelectorAll('.pill').forEach(p => {
+            p.classList.remove('on');
+          });
           b.classList.add('on');
           openWarn();
         };
@@ -617,7 +619,9 @@ function dvSemInstall() {
       adm({ a: 'dhn.topics.get', fan: AR[2] })
         .then(r => {
           if (r && r.ok) {
-            (r.all || []).forEach(x => (DV_TN[x.t] = x.n));
+            (r.all || []).forEach(x => {
+              DV_TN[x.t] = x.n;
+            });
             if (SES && SES.ph === 'lobby') {
               const N = (SES.tp || []).map(t => +t.slice(1) + '. ' + (DV_TN[t] || ''));
               if (N.length === 1) $('lobTtl').textContent = AR[0] + ' ' + AR[1] + ' · ' + N[0] + ' · ' + SES.gr + '-1';

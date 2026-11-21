@@ -43,7 +43,7 @@ document.addEventListener('click', e => {
   }
 });
 const _bootK = boot;
-boot = function (f) {
+boot = f => {
   let w = GLW;
   try {
     w = w || sessionStorage.getItem('dy_glw');
