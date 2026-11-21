@@ -14,23 +14,47 @@ import { meterDb } from './ops.mjs';
 
 export class Store {
   // env/ctx — Worker muhiti (Durable Object'ga xabar yuborish uchun); hub — so'rov DO ichida bajarilayotgan bo'lsa
-  constructor(db, env = null, ctx = null, hub = null) { this.db = meterDb(db);   // 06.10: o'qilgan qatorlar hisobi
-    this.env = env; this.ctx = ctx; this.hub = hub; this.cache = new Map(); }
-  later(p) { try { if (this.ctx?.waitUntil) this.ctx.waitUntil(p); } catch { } return p; }
+  constructor(db, env = null, ctx = null, hub = null) {
+    this.db = meterDb(db); // 06.10: o'qilgan qatorlar hisobi
+    this.env = env;
+    this.ctx = ctx;
+    this.hub = hub;
+    this.cache = new Map();
+  }
+  later(p) {
+    try {
+      if (this.ctx?.waitUntil) this.ctx.waitUntil(p);
+    } catch {}
+    return p;
+  }
 
-  put(key, raw) {          // D1 dan kelgan xom matnni keshga qo'yish
-    let v; try { v = raw == null ? undefined : JSON.parse(raw); } catch { v = undefined; }
+  put(key, raw) {
+    // D1 dan kelgan xom matnni keshga qo'yish
+    let v;
+    try {
+      v = raw == null ? undefined : JSON.parse(raw);
+    } catch {
+      v = undefined;
+    }
     this.cache.set(key, v);
   }
 
-  async load(keys) {       // bir nechta kalitni bitta so'rovda o'qish
+  async load(keys) {
+    // bir nechta kalitni bitta so'rovda o'qish
     const need = keys.filter(k => !this.cache.has(k));
     if (!need.length) return;
     // 15.11: D1 bitta so'rovda 100 tadan ortiq parametr qabul qilmaydi («too many SQL variables») — 90 talik bo'laklar
     const results = [];
     for (let i = 0; i < need.length; i += 90) {
       const part = need.slice(i, i + 90);
-      results.push(...(await this.db.prepare(`SELECT k, v FROM kv WHERE k IN (${part.map(() => '?').join(',')})`).bind(...part).all()).results);
+      results.push(
+        ...(
+          await this.db
+            .prepare(`SELECT k, v FROM kv WHERE k IN (${part.map(() => '?').join(',')})`)
+            .bind(...part)
+            .all()
+        ).results,
+      );
     }
     need.forEach(k => this.cache.set(k, undefined));
     for (const r of results) this.put(r.k, r.v);
@@ -44,8 +68,10 @@ export class Store {
 
   async set(key, value) {
     this.cache.set(key, value);
-    await this.db.prepare('INSERT INTO kv (k, v) VALUES (?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v')
-      .bind(key, JSON.stringify(value)).run();
+    await this.db
+      .prepare('INSERT INTO kv (k, v) VALUES (?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v')
+      .bind(key, JSON.stringify(value))
+      .run();
   }
 
   async del(key) {

@@ -1,3 +1,16 @@
 /* O'yin modullari ustidan umumiy tuzatishlar (oxirgi ulanadi): ko'rib tekshirishda topilgan nisbat kamchiliklari */
-.g4c-lbl{overflow-wrap:break-word;word-break:normal;hyphens:auto;font-size:clamp(.75rem,1.5vw,1rem)}
-@media (max-width:759px){.g4d-lad{align-items:center}.g4d-lad>*{max-height:54px;min-height:0}}
+.g4c-lbl {
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: auto;
+  font-size: clamp(0.75rem, 1.5vw, 1rem);
+}
+@media (max-width: 759px) {
+  .g4d-lad {
+    align-items: center;
+  }
+  .g4d-lad > * {
+    max-height: 54px;
+    min-height: 0;
+  }
+}

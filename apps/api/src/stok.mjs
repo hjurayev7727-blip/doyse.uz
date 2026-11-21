@@ -13,9 +13,21 @@ export async function stokGet(S, tok) {
   // v31: token va a'zolik — bitta so'rovda (guruh/ism/jamoa har doim a'zolikdan: token chiqarilgandan keyin guruhga qo'shilgan bo'lsa ham to'g'ri)
   const k = 'sk_' + (await sha(tok));
   if (!S.cache.has(k)) {
-    const r = await S.db.prepare("SELECT kv.v, m.pk, m.tg, m.fan, m.gr, m.name, m.team, m.nch, m.ts FROM kv LEFT JOIN mem m ON m.pk = json_extract(kv.v, '$.pk') WHERE kv.k = ?").bind(k).first();
-    S.put(k, r?.v); const sp = S.cache.get(k)?.pk;
-    if (sp) memPut(S, r.pk ? { pk: r.pk, tg: r.tg, fan: r.fan, gr: r.gr, name: r.name, team: r.team, nch: r.nch, ts: r.ts } : { pk: sp, none: 1 });
+    const r = await S.db
+      .prepare(
+        "SELECT kv.v, m.pk, m.tg, m.fan, m.gr, m.name, m.team, m.nch, m.ts FROM kv LEFT JOIN mem m ON m.pk = json_extract(kv.v, '$.pk') WHERE kv.k = ?",
+      )
+      .bind(k)
+      .first();
+    S.put(k, r?.v);
+    const sp = S.cache.get(k)?.pk;
+    if (sp)
+      memPut(
+        S,
+        r.pk
+          ? { pk: r.pk, tg: r.tg, fan: r.fan, gr: r.gr, name: r.name, team: r.team, nch: r.nch, ts: r.ts }
+          : { pk: sp, none: 1 },
+      );
   }
   const s = await S.get(k);
   if (!s || !(s.exp > now())) return null;
@@ -24,6 +36,9 @@ export async function stokGet(S, tok) {
 }
 // Talaba Telegram bog'lanishi o'zgarganda (ism/guruh) — uning barcha tokenlari bekor
 export async function stokDropFor(S, tg) {
-  await S.db.prepare("DELETE FROM kv WHERE (k >= 'sk_' AND k < 'sk_\uffff') AND json_extract(v, '$.tg') = ?").bind(tg).run();
+  await S.db
+    .prepare("DELETE FROM kv WHERE (k >= 'sk_' AND k < 'sk_\uffff') AND json_extract(v, '$.tg') = ?")
+    .bind(tg)
+    .run();
   S.cache.clear();
 }

@@ -4,6 +4,9 @@ import { miniUrl } from '../src/util.mjs';
 assert.equal(miniUrl({}), 'https://doyse.uz/talaba');
 assert.equal(miniUrl(undefined, '?hub=hw'), 'https://doyse.uz/talaba?hub=hw');
 assert.equal(miniUrl({ APP_URL: 'https://sinov.doyse.uz' }, '?room=AB12'), 'https://sinov.doyse.uz/talaba?room=AB12');
-assert.equal(miniUrl({ APP_URL: 'https://doyse.uz', MINI_URL: 'https://mini.doyse.uz' }, '?prem=1'), 'https://mini.doyse.uz?prem=1');
+assert.equal(
+  miniUrl({ APP_URL: 'https://doyse.uz', MINI_URL: 'https://mini.doyse.uz' }, '?prem=1'),
+  'https://mini.doyse.uz?prem=1',
+);
 assert.equal(new URL(miniUrl({ MINI_URL: 'https://mini.doyse.uz' }, '?prem=1')).searchParams.get('prem'), '1');
 console.log('mini.unit: 5/5 ✅');

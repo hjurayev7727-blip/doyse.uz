@@ -1,84 +1,413 @@
 /* v17 «Arena yorug'» (o'qituvchi 06.10): oq fon, och kulrang kartalar, to'q matn; tugmalar amber/oltin, 3D soya. Talaba ilovasi uchun oxirgi qatlam. */
-:root{--bg:#FFFFFF;--glass:#FFFFFF;--glass2:#F1F2F8;--line:#E6E5E3;--txt:#22211E;--dim:#767167;--gold:#C98300;--gold2:#C98300;--cyan:#C98300;--ok:#16A34A;--bad:#E5484D;--amb:#F5B83D;--ambd:#C98A0B}
-html,body{background:#FFFFFF!important;color:var(--txt)}
-.glass,.card.glass{background:#FFFFFF!important;border:2px solid var(--line)!important;box-shadow:0 4px 0 var(--line)!important}
-.btn{background:var(--amb)!important;color:#2a1d00!important;box-shadow:0 4px 0 var(--ambd)!important}
-.btn:active{box-shadow:0 0 0 var(--ambd)!important}
-.btn.ghost{background:#FFFFFF!important;color:var(--txt)!important;border:2px solid var(--line)!important;box-shadow:0 4px 0 var(--line)!important}
-.chip,.pillS{background:#F1F2F8!important;border:2px solid var(--line)!important;color:var(--txt)}
-#top .logo,.hA .hi{color:var(--txt)}
-.pill{background:#FFFFFF;border:2px solid var(--line);color:var(--txt)}.pill.on{background:var(--amb)!important;color:#2a1d00;border-color:var(--amb)}
-.ring b{background:#FFFFFF}
-.caseC{background:linear-gradient(135deg,#FFF6E0,#FFFFFF)!important}
-.tagA{background:#FFF1D1;color:#9A6400}
-.cdnA,.moreA{color:#B26F00}
-.barA,#pbar{background:#ECEDF4}.barA b,#pbarIn{background:var(--amb)}
-.opt{background:#FFFFFF!important;border:2px solid var(--line)!important;box-shadow:0 4px 0 var(--line)!important;color:var(--txt)}
-.opt.sel{background:#FFF6E0!important;border-color:var(--amb)!important;box-shadow:0 4px 0 var(--ambd)!important}
-.opt.ok{background:#E9F9EF!important;border-color:var(--ok)!important;box-shadow:0 4px 0 #0f7a36!important}
-.opt.bad{background:#FDECEC!important;border-color:var(--bad)!important;box-shadow:0 4px 0 #b3363a!important}
-#qbox .opts>.opt:not(.tcat):not(:has(.ck)):not(:has(.evopt))::before{background:#F1F2F8;color:var(--txt)}
-#qbox .opts>.opt.sel::before{background:var(--amb)!important;color:#2a1d00!important}
-#lvQ .opts.kt .opt{color:#fff!important;border:0!important}
-.izb{background:#FDECEC!important;border:2px solid #F6C9CB!important;border-top:3px solid var(--bad)!important;color:var(--txt)}
-.izb.g{background:#E9F9EF!important;border-color:#BFE8CD!important;border-top-color:var(--ok)!important}
-#navIn{background:#FFFFFF!important;border-top:2px solid var(--line)!important}
-.nbt{color:#A5A097}.nbt.on{color:#B26F00}
-#sheet{background:rgba(34,33,30,.35)}#sheetIn{background:#FFFFFF!important;border:2px solid var(--line)}
-.stgrow{background:#FFFFFF;border:2px solid var(--line)}
-.mqB{background:#FFFFFF;border:2px solid var(--line);color:var(--txt);box-shadow:0 4px 0 var(--line)}
-.folder{background:#F1F2F8;box-shadow:0 5px 0 var(--line)}.mnode.done .folder{background:var(--ok);color:#fff}
-.mnode.cur .folder{background:var(--amb)!important;box-shadow:0 5px 0 var(--ambd),0 0 0 7px rgba(245,184,61,.2)!important}
-input,.field input,#roomIn,.numin{background:#F7F8FC!important;color:var(--txt)!important;border:2px solid var(--line)!important}
-.rowline{border-bottom-color:var(--line)}
-.meRow{background:#FFF6E0!important}
-.stampM{border-color:rgba(229,72,77,.7);color:rgba(229,72,77,.85)}
-.pod .b{color:#2a1d00}
-#netbar{color:#fff}
-.lvDuel{background:#FFF6E0;border-color:#F5D58A}
-.soyaB{background:#FFF6E0;color:#9A6400;border-color:var(--amb)}
-#lvxWm{color:#22211E;opacity:.06}
-.badge{color:#fff}
-#qbox .opts>.opt.ok::before{background:var(--ok)!important;color:#fff!important}
-#qbox .opts>.opt.bad::before{background:var(--bad)!important;color:#fff!important}
+:root {
+  --bg: #ffffff;
+  --glass: #ffffff;
+  --glass2: #f1f2f8;
+  --line: #e6e5e3;
+  --txt: #22211e;
+  --dim: #767167;
+  --gold: #c98300;
+  --gold2: #c98300;
+  --cyan: #c98300;
+  --ok: #16a34a;
+  --bad: #e5484d;
+  --amb: #f5b83d;
+  --ambd: #c98a0b;
+}
+html,
+body {
+  background: #ffffff !important;
+  color: var(--txt);
+}
+.glass,
+.card.glass {
+  background: #ffffff !important;
+  border: 2px solid var(--line) !important;
+  box-shadow: 0 4px 0 var(--line) !important;
+}
+.btn {
+  background: var(--amb) !important;
+  color: #2a1d00 !important;
+  box-shadow: 0 4px 0 var(--ambd) !important;
+}
+.btn:active {
+  box-shadow: 0 0 0 var(--ambd) !important;
+}
+.btn.ghost {
+  background: #ffffff !important;
+  color: var(--txt) !important;
+  border: 2px solid var(--line) !important;
+  box-shadow: 0 4px 0 var(--line) !important;
+}
+.chip,
+.pillS {
+  background: #f1f2f8 !important;
+  border: 2px solid var(--line) !important;
+  color: var(--txt);
+}
+#top .logo,
+.hA .hi {
+  color: var(--txt);
+}
+.pill {
+  background: #ffffff;
+  border: 2px solid var(--line);
+  color: var(--txt);
+}
+.pill.on {
+  background: var(--amb) !important;
+  color: #2a1d00;
+  border-color: var(--amb);
+}
+.ring b {
+  background: #ffffff;
+}
+.caseC {
+  background: linear-gradient(135deg, #fff6e0, #ffffff) !important;
+}
+.tagA {
+  background: #fff1d1;
+  color: #9a6400;
+}
+.cdnA,
+.moreA {
+  color: #b26f00;
+}
+.barA,
+#pbar {
+  background: #ecedf4;
+}
+.barA b,
+#pbarIn {
+  background: var(--amb);
+}
+.opt {
+  background: #ffffff !important;
+  border: 2px solid var(--line) !important;
+  box-shadow: 0 4px 0 var(--line) !important;
+  color: var(--txt);
+}
+.opt.sel {
+  background: #fff6e0 !important;
+  border-color: var(--amb) !important;
+  box-shadow: 0 4px 0 var(--ambd) !important;
+}
+.opt.ok {
+  background: #e9f9ef !important;
+  border-color: var(--ok) !important;
+  box-shadow: 0 4px 0 #0f7a36 !important;
+}
+.opt.bad {
+  background: #fdecec !important;
+  border-color: var(--bad) !important;
+  box-shadow: 0 4px 0 #b3363a !important;
+}
+#qbox .opts > .opt:not(.tcat):not(:has(.ck)):not(:has(.evopt))::before {
+  background: #f1f2f8;
+  color: var(--txt);
+}
+#qbox .opts > .opt.sel::before {
+  background: var(--amb) !important;
+  color: #2a1d00 !important;
+}
+#lvQ .opts.kt .opt {
+  color: #fff !important;
+  border: 0 !important;
+}
+.izb {
+  background: #fdecec !important;
+  border: 2px solid #f6c9cb !important;
+  border-top: 3px solid var(--bad) !important;
+  color: var(--txt);
+}
+.izb.g {
+  background: #e9f9ef !important;
+  border-color: #bfe8cd !important;
+  border-top-color: var(--ok) !important;
+}
+#navIn {
+  background: #ffffff !important;
+  border-top: 2px solid var(--line) !important;
+}
+.nbt {
+  color: #a5a097;
+}
+.nbt.on {
+  color: #b26f00;
+}
+#sheet {
+  background: rgba(34, 33, 30, 0.35);
+}
+#sheetIn {
+  background: #ffffff !important;
+  border: 2px solid var(--line);
+}
+.stgrow {
+  background: #ffffff;
+  border: 2px solid var(--line);
+}
+.mqB {
+  background: #ffffff;
+  border: 2px solid var(--line);
+  color: var(--txt);
+  box-shadow: 0 4px 0 var(--line);
+}
+.folder {
+  background: #f1f2f8;
+  box-shadow: 0 5px 0 var(--line);
+}
+.mnode.done .folder {
+  background: var(--ok);
+  color: #fff;
+}
+.mnode.cur .folder {
+  background: var(--amb) !important;
+  box-shadow:
+    0 5px 0 var(--ambd),
+    0 0 0 7px rgba(245, 184, 61, 0.2) !important;
+}
+input,
+.field input,
+#roomIn,
+.numin {
+  background: #f7f8fc !important;
+  color: var(--txt) !important;
+  border: 2px solid var(--line) !important;
+}
+.rowline {
+  border-bottom-color: var(--line);
+}
+.meRow {
+  background: #fff6e0 !important;
+}
+.stampM {
+  border-color: rgba(229, 72, 77, 0.7);
+  color: rgba(229, 72, 77, 0.85);
+}
+.pod .b {
+  color: #2a1d00;
+}
+#netbar {
+  color: #fff;
+}
+.lvDuel {
+  background: #fff6e0;
+  border-color: #f5d58a;
+}
+.soyaB {
+  background: #fff6e0;
+  color: #9a6400;
+  border-color: var(--amb);
+}
+#lvxWm {
+  color: #22211e;
+  opacity: 0.06;
+}
+.badge {
+  color: #fff;
+}
+#qbox .opts > .opt.ok::before {
+  background: var(--ok) !important;
+  color: #fff !important;
+}
+#qbox .opts > .opt.bad::before {
+  background: var(--bad) !important;
+  color: #fff !important;
+}
 /* v18 rang-barang (o'qituvchi 06.10): och binafsha-ko'k fon, har karta o'z rangida, mashq tugmalari rangli */
-html,body{background:linear-gradient(180deg,#EDECEA 0%,#F3F2F1 100%) fixed!important}
-#navIn{background:rgba(255,255,255,.92)!important}
-#center .ringC{background:linear-gradient(135deg,#7E796E,#69645B)!important;border:0!important;box-shadow:0 5px 0 #524E47!important;color:#fff}
-#center .ringC .dim{color:rgba(255,255,255,.85)!important}#center .ringC .ring b{background:#706B62;color:#fff}
-#center .caseC{background:linear-gradient(135deg,#43403A,#726D63)!important;border:0!important;box-shadow:0 5px 0 #36342F!important;color:#fff}
-#center .caseC .dim{color:rgba(255,255,255,.85)!important}#center .caseC .tagA{background:rgba(255,255,255,.18);color:#FFE29A}#center .caseC .cdnA{color:#FFE29A}
-#center .caseC .stampM{border-color:#FF9EA1;color:#FFB4B6}
-#center .card[onclick^="openSheet"]{background:linear-gradient(135deg,#22C55E,#16A34A)!important;border:0!important;box-shadow:0 5px 0 #0F7A36!important;color:#fff}
-#center .card[onclick^="openSheet"] .dim{color:rgba(255,255,255,.85)!important}#center .card[onclick^="openSheet"] .barA{background:rgba(255,255,255,.3)}#center .card[onclick^="openSheet"] .barA b{background:#fff}
-#center .storyA{background:linear-gradient(135deg,#FFE29A,#FFC94D)!important;border:0!important;box-shadow:0 5px 0 #D99A1C!important;color:#2a1d00}
-#center .storyA .tagA{background:rgba(255,255,255,.55);color:#7A4B00}#center .storyA .moreA{color:#7A4B00}
-.hA .hi{color:#33312C}
-.mqG .mqB{color:#fff;border:0!important}
-.mqG .mqB:nth-child(1){background:#7E796E;box-shadow:0 4px 0 #524E47}.mqG .mqB:nth-child(2){background:#726D63;box-shadow:0 4px 0 #43403A}
-.mqG .mqB:nth-child(3){background:#E5484D;box-shadow:0 4px 0 #A92F33}.mqG .mqB:nth-child(4){background:#A09B91;box-shadow:0 4px 0 #68635A}
-.mqG .mqB:nth-child(5){background:#EC4899;box-shadow:0 4px 0 #A21C5F}.mqG .mqB:nth-child(6){background:#F59E0B;box-shadow:0 4px 0 #B45309}
-.mqG .mqB:nth-child(7){background:#22C55E;box-shadow:0 4px 0 #15803D}.mqG .mqB:nth-child(8){background:#1DB884;box-shadow:0 4px 0 #0F7654}
+html,
+body {
+  background: linear-gradient(180deg, #edecea 0%, #f3f2f1 100%) fixed !important;
+}
+#navIn {
+  background: rgba(255, 255, 255, 0.92) !important;
+}
+#center .ringC {
+  background: linear-gradient(135deg, #7e796e, #69645b) !important;
+  border: 0 !important;
+  box-shadow: 0 5px 0 #524e47 !important;
+  color: #fff;
+}
+#center .ringC .dim {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+#center .ringC .ring b {
+  background: #706b62;
+  color: #fff;
+}
+#center .caseC {
+  background: linear-gradient(135deg, #43403a, #726d63) !important;
+  border: 0 !important;
+  box-shadow: 0 5px 0 #36342f !important;
+  color: #fff;
+}
+#center .caseC .dim {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+#center .caseC .tagA {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffe29a;
+}
+#center .caseC .cdnA {
+  color: #ffe29a;
+}
+#center .caseC .stampM {
+  border-color: #ff9ea1;
+  color: #ffb4b6;
+}
+#center .card[onclick^='openSheet'] {
+  background: linear-gradient(135deg, #22c55e, #16a34a) !important;
+  border: 0 !important;
+  box-shadow: 0 5px 0 #0f7a36 !important;
+  color: #fff;
+}
+#center .card[onclick^='openSheet'] .dim {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+#center .card[onclick^='openSheet'] .barA {
+  background: rgba(255, 255, 255, 0.3);
+}
+#center .card[onclick^='openSheet'] .barA b {
+  background: #fff;
+}
+#center .storyA {
+  background: linear-gradient(135deg, #ffe29a, #ffc94d) !important;
+  border: 0 !important;
+  box-shadow: 0 5px 0 #d99a1c !important;
+  color: #2a1d00;
+}
+#center .storyA .tagA {
+  background: rgba(255, 255, 255, 0.55);
+  color: #7a4b00;
+}
+#center .storyA .moreA {
+  color: #7a4b00;
+}
+.hA .hi {
+  color: #33312c;
+}
+.mqG .mqB {
+  color: #fff;
+  border: 0 !important;
+}
+.mqG .mqB:nth-child(1) {
+  background: #7e796e;
+  box-shadow: 0 4px 0 #524e47;
+}
+.mqG .mqB:nth-child(2) {
+  background: #726d63;
+  box-shadow: 0 4px 0 #43403a;
+}
+.mqG .mqB:nth-child(3) {
+  background: #e5484d;
+  box-shadow: 0 4px 0 #a92f33;
+}
+.mqG .mqB:nth-child(4) {
+  background: #a09b91;
+  box-shadow: 0 4px 0 #68635a;
+}
+.mqG .mqB:nth-child(5) {
+  background: #ec4899;
+  box-shadow: 0 4px 0 #a21c5f;
+}
+.mqG .mqB:nth-child(6) {
+  background: #f59e0b;
+  box-shadow: 0 4px 0 #b45309;
+}
+.mqG .mqB:nth-child(7) {
+  background: #22c55e;
+  box-shadow: 0 4px 0 #15803d;
+}
+.mqG .mqB:nth-child(8) {
+  background: #1db884;
+  box-shadow: 0 4px 0 #0f7654;
+}
 /* v21: 4 ta yangi rejim (Diagnostika, Aqlli, Blits, Variantlar) — jami 12 tugma */
-.mqG .mqB:nth-child(9){background:#7C776C;box-shadow:0 4px 0 #55514A}
-.mqG .mqB:nth-child(10){background:#F97316;box-shadow:0 4px 0 #C2410C}
-.mqG .mqB:nth-child(11){background:#10B981;box-shadow:0 4px 0 #047857}
-.mqG .mqB:nth-child(12){background:#D946EF;box-shadow:0 4px 0 #A21CAF}
+.mqG .mqB:nth-child(9) {
+  background: #7c776c;
+  box-shadow: 0 4px 0 #55514a;
+}
+.mqG .mqB:nth-child(10) {
+  background: #f97316;
+  box-shadow: 0 4px 0 #c2410c;
+}
+.mqG .mqB:nth-child(11) {
+  background: #10b981;
+  box-shadow: 0 4px 0 #047857;
+}
+.mqG .mqB:nth-child(12) {
+  background: #d946ef;
+  box-shadow: 0 4px 0 #a21caf;
+}
 
 /* v20: oynalar (modal, kirish, tahrir) — yorug' fonda o'qiladigan */
-#modal,#introW,#editW{background:rgba(34,33,30,.45)!important;backdrop-filter:blur(4px)}
-#modalIn,#introCard,#editCard{background:#FFFFFF!important;color:var(--txt)!important;border:2px solid var(--line)!important;box-shadow:0 -6px 30px rgba(34,33,30,.18)}
-#modalIn h3,#modalIn b,#introCard h2,#editCard h3{color:var(--txt)}
-#modalIn .dim,#introCard .dim,#editCard .dim{color:var(--dim)!important}
+#modal,
+#introW,
+#editW {
+  background: rgba(34, 33, 30, 0.45) !important;
+  backdrop-filter: blur(4px);
+}
+#modalIn,
+#introCard,
+#editCard {
+  background: #ffffff !important;
+  color: var(--txt) !important;
+  border: 2px solid var(--line) !important;
+  box-shadow: 0 -6px 30px rgba(34, 33, 30, 0.18);
+}
+#modalIn h3,
+#modalIn b,
+#introCard h2,
+#editCard h3 {
+  color: var(--txt);
+}
+#modalIn .dim,
+#introCard .dim,
+#editCard .dim {
+  color: var(--dim) !important;
+}
 /* v20.1 (o'qituvchi): maxfiy hujjat — qizil-qora; boshqa kartalar yorqinroq */
-#center .caseC{background:linear-gradient(135deg,#141414 0%,#2A0A0C 100%)!important;box-shadow:0 5px 0 #000!important;border:0!important}
-#center .caseC .tagA{background:#C8102E!important;color:#fff!important}
-#center .caseC .stampM,.stampM{border:2.5px solid #E11D2E!important;color:#E11D2E!important;font-weight:900}
-#center .caseC .cdnA{color:#FF4D5A!important}
-#center .caseC .dim{color:rgba(255,255,255,.78)!important}
-#center .ringC{background:linear-gradient(135deg,#F28B9C,#6B665D)!important;box-shadow:0 5px 0 #4C4942!important}
-#center .ringC .ring b{background:#757066}
-#center .card[onclick^="openSheet"]{background:linear-gradient(135deg,#34D399,#10B981)!important;box-shadow:0 5px 0 #047857!important}
-#center .storyA{background:linear-gradient(135deg,#FFE066,#FFC300)!important;box-shadow:0 5px 0 #D49B00!important}
-.btn{background:#FFB703!important;box-shadow:0 4px 0 #CC8A00!important}
-html,body{background:linear-gradient(180deg,#EFEEEC 0%,#F1F0EE 100%) fixed!important}
+#center .caseC {
+  background: linear-gradient(135deg, #141414 0%, #2a0a0c 100%) !important;
+  box-shadow: 0 5px 0 #000 !important;
+  border: 0 !important;
+}
+#center .caseC .tagA {
+  background: #c8102e !important;
+  color: #fff !important;
+}
+#center .caseC .stampM,
+.stampM {
+  border: 2.5px solid #e11d2e !important;
+  color: #e11d2e !important;
+  font-weight: 900;
+}
+#center .caseC .cdnA {
+  color: #ff4d5a !important;
+}
+#center .caseC .dim {
+  color: rgba(255, 255, 255, 0.78) !important;
+}
+#center .ringC {
+  background: linear-gradient(135deg, #f28b9c, #6b665d) !important;
+  box-shadow: 0 5px 0 #4c4942 !important;
+}
+#center .ringC .ring b {
+  background: #757066;
+}
+#center .card[onclick^='openSheet'] {
+  background: linear-gradient(135deg, #34d399, #10b981) !important;
+  box-shadow: 0 5px 0 #047857 !important;
+}
+#center .storyA {
+  background: linear-gradient(135deg, #ffe066, #ffc300) !important;
+  box-shadow: 0 5px 0 #d49b00 !important;
+}
+.btn {
+  background: #ffb703 !important;
+  box-shadow: 0 4px 0 #cc8a00 !important;
+}
+html,
+body {
+  background: linear-gradient(180deg, #efeeec 0%, #f1f0ee 100%) fixed !important;
+}

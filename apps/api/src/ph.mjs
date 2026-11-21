@@ -31,26 +31,46 @@ export async function stableUuid(key) {
 export function track(env, ctx, distinctId, event, props = {}, dedupeKey) {
   if (env?.POSTHOG_DISABLED) return;
   const job = (async () => {
-    const id = await distinctId; if (!id) return;
+    const id = await distinctId;
+    if (!id) return;
     const r = await fetch(URL_E, {
-      method: 'POST', headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ api_key: env?.POSTHOG_KEY || PUBLIC_KEY, event, distinct_id: id,
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        api_key: env?.POSTHOG_KEY || PUBLIC_KEY,
+        event,
+        distinct_id: id,
         properties: { app: 'doyse', $lib: 'doyse-worker', $process_person_profile: true, ...props },
-        timestamp: new Date().toISOString(), ...(dedupeKey ? { uuid: await stableUuid(dedupeKey) } : {}) }),
+        timestamp: new Date().toISOString(),
+        ...(dedupeKey ? { uuid: await stableUuid(dedupeKey) } : {}),
+      }),
       signal: AbortSignal.timeout(3000),
     });
     if (!r.ok) console.error('posthog', event, r.status);
   })().catch(() => {});
-  try { ctx?.waitUntil?.(job); } catch { }
+  try {
+    ctx?.waitUntil?.(job);
+  } catch {}
 }
 
 /** Store orqali: who = { tg?, pk?, stok? } — Telegram ID fon rejimida topiladi (javob kutmaydi). «Talaba ko'zi» (ko_) yuborilmaydi */
 export function ev(S, who, event, props, dedupeKey) {
   if (!S || S.dev || String(who?.pk || '').startsWith('ko_')) return;
-  track(S.env, S.ctx, (async () => {
-    let tg = who?.tg;
-    if (!tg && who?.stok) { const s = await stokGet(S, who.stok); if (s?.ko) return null; tg = s?.tg; }
-    if (!tg && who?.pk) tg = (await S.db.prepare('SELECT tg FROM tgu WHERE pk = ?').bind(who.pk).first())?.tg;
-    return tgHash(S.env, tg);
-  })().catch(() => null), event, props, dedupeKey);
+  track(
+    S.env,
+    S.ctx,
+    (async () => {
+      let tg = who?.tg;
+      if (!tg && who?.stok) {
+        const s = await stokGet(S, who.stok);
+        if (s?.ko) return null;
+        tg = s?.tg;
+      }
+      if (!tg && who?.pk) tg = (await S.db.prepare('SELECT tg FROM tgu WHERE pk = ?').bind(who.pk).first())?.tg;
+      return tgHash(S.env, tg);
+    })().catch(() => null),
+    event,
+    props,
+    dedupeKey,
+  );
 }

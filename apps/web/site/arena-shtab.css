@@ -1,20 +1,114 @@
 /* v17 «Arena yorug'» — o'qituvchi paneli va proyektor (o'qituvchi 06.10: ikkalasi ham oq fon, urg'u amber) */
-:root{--bg:#FFFFFF;--glass:#FFFFFF;--glass2:#F1F2F8;--line:#E6E5E3;--txt:#22211E;--dim:#767167;--gold:#C98300;--cyan:#726D63;--ok:#16A34A;--bad:#E5484D;--amb:#F5B83D;--ambd:#C98A0B}
-html,body{background:#F7F8FC!important;color:var(--txt)}
-body::before{display:none!important}
-.glass{background:#FFFFFF!important;border:2px solid var(--line)!important;box-shadow:0 4px 0 var(--line);backdrop-filter:none!important}
-.btn{background:var(--amb)!important;color:#2a1d00!important;box-shadow:0 4px 0 var(--ambd)}
-.btn.ghost{background:#FFFFFF!important;color:var(--txt)!important;border:2px solid var(--line)!important;box-shadow:0 4px 0 var(--line)}
-#hdr .logo{color:var(--txt)}
-input,select,textarea{background:#FFFFFF!important;color:var(--txt)!important;border:2px solid var(--line)!important}
-.pill{background:#FFFFFF;border:2px solid var(--line);color:var(--txt)}.pill.on{background:var(--amb)!important;color:#2a1d00!important;border-color:var(--amb)!important}
-.lopt{background:#FFFFFF!important;border:2px solid var(--line)!important;color:var(--txt)!important;box-shadow:0 4px 0 var(--line)}
-.lopt.ok{background:#E9F9EF!important;border-color:var(--ok)!important}
-.lopt.bad{background:#FDECEC!important;border-color:var(--bad)!important}
-table{color:var(--txt)}th{color:var(--dim)}td,th{border-color:var(--line)!important}
-#race,#gIntro,#uiWrap{background:rgba(247,248,252,.97)!important;color:var(--txt)}
-#raceIn,.bcard{color:var(--txt)}
-.bcard{background:#FFFFFF!important;border:2px solid var(--line)!important}
-.tab{color:var(--dim)}.tab.on{background:var(--amb)!important;color:#2a1d00!important}
-#timerBig{color:var(--txt)}#timerBig.warn{color:var(--bad)}
-*{text-shadow:none!important}
+:root {
+  --bg: #ffffff;
+  --glass: #ffffff;
+  --glass2: #f1f2f8;
+  --line: #e6e5e3;
+  --txt: #22211e;
+  --dim: #767167;
+  --gold: #c98300;
+  --cyan: #726d63;
+  --ok: #16a34a;
+  --bad: #e5484d;
+  --amb: #f5b83d;
+  --ambd: #c98a0b;
+}
+html,
+body {
+  background: #f7f8fc !important;
+  color: var(--txt);
+}
+body::before {
+  display: none !important;
+}
+.glass {
+  background: #ffffff !important;
+  border: 2px solid var(--line) !important;
+  box-shadow: 0 4px 0 var(--line);
+  backdrop-filter: none !important;
+}
+.btn {
+  background: var(--amb) !important;
+  color: #2a1d00 !important;
+  box-shadow: 0 4px 0 var(--ambd);
+}
+.btn.ghost {
+  background: #ffffff !important;
+  color: var(--txt) !important;
+  border: 2px solid var(--line) !important;
+  box-shadow: 0 4px 0 var(--line);
+}
+#hdr .logo {
+  color: var(--txt);
+}
+input,
+select,
+textarea {
+  background: #ffffff !important;
+  color: var(--txt) !important;
+  border: 2px solid var(--line) !important;
+}
+.pill {
+  background: #ffffff;
+  border: 2px solid var(--line);
+  color: var(--txt);
+}
+.pill.on {
+  background: var(--amb) !important;
+  color: #2a1d00 !important;
+  border-color: var(--amb) !important;
+}
+.lopt {
+  background: #ffffff !important;
+  border: 2px solid var(--line) !important;
+  color: var(--txt) !important;
+  box-shadow: 0 4px 0 var(--line);
+}
+.lopt.ok {
+  background: #e9f9ef !important;
+  border-color: var(--ok) !important;
+}
+.lopt.bad {
+  background: #fdecec !important;
+  border-color: var(--bad) !important;
+}
+table {
+  color: var(--txt);
+}
+th {
+  color: var(--dim);
+}
+td,
+th {
+  border-color: var(--line) !important;
+}
+#race,
+#gIntro,
+#uiWrap {
+  background: rgba(247, 248, 252, 0.97) !important;
+  color: var(--txt);
+}
+#raceIn,
+.bcard {
+  color: var(--txt);
+}
+.bcard {
+  background: #ffffff !important;
+  border: 2px solid var(--line) !important;
+}
+.tab {
+  color: var(--dim);
+}
+.tab.on {
+  background: var(--amb) !important;
+  color: #2a1d00 !important;
+}
+#timerBig {
+  color: var(--txt);
+}
+#timerBig.warn {
+  color: var(--bad);
+}
+* {
+  text-shadow: none !important;
+}

@@ -8,7 +8,8 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
 
-const D = fileURLToPath(new URL('./', import.meta.url)), ROOT = D + '../../';
+const D = fileURLToPath(new URL('./', import.meta.url)),
+  ROOT = D + '../../';
 const env = fs.readFileSync(ROOT + '../../../APLUS/.env.local', 'utf8').match(/^ANTHROPIC_API_KEY=(.+)$/m);
 if (!env) throw new Error('ANTHROPIC_API_KEY topilmadi');
 const client = new Anthropic({ apiKey: env[1].trim().replace(/^["']|["']$/g, '') });
@@ -16,19 +17,78 @@ const META = JSON.parse(fs.readFileSync(D + 'text/meta.json', 'utf8'));
 const { QZ } = await import(ROOT + 'src/quiz_data.mjs');
 const OLD = QZ.map(q => `${q.id}: ${q.q} → ${q.o[0]}`).join('\n');
 const RULES = fs.readFileSync(ROOT + 'quiz/QOIDALAR.md', 'utf8').split('## 5.')[0];
-const GEN_MODEL = 'claude-sonnet-5-5', VER_MODEL = 'claude-opus-5-5';
+const GEN_MODEL = 'claude-sonnet-5-5',
+  VER_MODEL = 'claude-opus-5-5';
 
-const Q_ITEM = { type: 'object', additionalProperties: false, required: ['q', 'o', 'e', 'a', 'jk', 'par', 'iq', 'l', 'k'], properties: {
-  q: { type: 'string' }, o: { type: 'array', items: { type: 'string' } }, e: { type: 'string' }, a: { type: 'string' }, jk: { type: 'string' },
-  par: { type: 'string' }, iq: { type: 'string' }, l: { type: 'integer', enum: [1, 2, 3] }, k: { type: 'string', enum: ['vaz', 'raq', 'emas', 'modda', 'naz'] } } };
-const K_ITEM = { type: 'object', additionalProperties: false, required: ['f', 'b', 'jk', 'par', 'iq'], properties: {
-  f: { type: 'string' }, b: { type: 'string' }, jk: { type: 'string' }, par: { type: 'string' }, iq: { type: 'string' } } };
-const GEN_SCHEMA = { type: 'object', additionalProperties: false, required: ['questions', 'cards'], properties: { questions: { type: 'array', items: Q_ITEM }, cards: { type: 'array', items: K_ITEM } } };
-const VER_SCHEMA = { type: 'object', additionalProperties: false, required: ['questions', 'cards'], properties: {
-  questions: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['i', 'v', 'why', 'fix'], properties: {
-    i: { type: 'integer' }, v: { type: 'string', enum: ['ok', 'fix', 'drop'] }, why: { type: 'string' }, fix: { anyOf: [Q_ITEM, { type: 'null' }] } } } },
-  cards: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['i', 'v', 'why', 'fix'], properties: {
-    i: { type: 'integer' }, v: { type: 'string', enum: ['ok', 'fix', 'drop'] }, why: { type: 'string' }, fix: { anyOf: [K_ITEM, { type: 'null' }] } } } } } };
+const Q_ITEM = {
+  type: 'object',
+  additionalProperties: false,
+  required: ['q', 'o', 'e', 'a', 'jk', 'par', 'iq', 'l', 'k'],
+  properties: {
+    q: { type: 'string' },
+    o: { type: 'array', items: { type: 'string' } },
+    e: { type: 'string' },
+    a: { type: 'string' },
+    jk: { type: 'string' },
+    par: { type: 'string' },
+    iq: { type: 'string' },
+    l: { type: 'integer', enum: [1, 2, 3] },
+    k: { type: 'string', enum: ['vaz', 'raq', 'emas', 'modda', 'naz'] },
+  },
+};
+const K_ITEM = {
+  type: 'object',
+  additionalProperties: false,
+  required: ['f', 'b', 'jk', 'par', 'iq'],
+  properties: {
+    f: { type: 'string' },
+    b: { type: 'string' },
+    jk: { type: 'string' },
+    par: { type: 'string' },
+    iq: { type: 'string' },
+  },
+};
+const GEN_SCHEMA = {
+  type: 'object',
+  additionalProperties: false,
+  required: ['questions', 'cards'],
+  properties: { questions: { type: 'array', items: Q_ITEM }, cards: { type: 'array', items: K_ITEM } },
+};
+const VER_SCHEMA = {
+  type: 'object',
+  additionalProperties: false,
+  required: ['questions', 'cards'],
+  properties: {
+    questions: {
+      type: 'array',
+      items: {
+        type: 'object',
+        additionalProperties: false,
+        required: ['i', 'v', 'why', 'fix'],
+        properties: {
+          i: { type: 'integer' },
+          v: { type: 'string', enum: ['ok', 'fix', 'drop'] },
+          why: { type: 'string' },
+          fix: { anyOf: [Q_ITEM, { type: 'null' }] },
+        },
+      },
+    },
+    cards: {
+      type: 'array',
+      items: {
+        type: 'object',
+        additionalProperties: false,
+        required: ['i', 'v', 'why', 'fix'],
+        properties: {
+          i: { type: 'integer' },
+          v: { type: 'string', enum: ['ok', 'fix', 'drop'] },
+          why: { type: 'string' },
+          fix: { anyOf: [K_ITEM, { type: 'null' }] },
+        },
+      },
+    },
+  },
+};
 const N_Q = 30;
 
 // Bank qoidalari (docs/QARORLAR-DARSLIK.md 1–24) — QOIDALAR.md dan USTUN
@@ -69,50 +129,117 @@ UMUMIY SIFAT QOIDALARI:
 ${RULES}`;
 
 const chap = b => ({ ...META[b], text: fs.readFileSync(D + `text/${b}.txt`, 'utf8') });
-const sysBlocks = (sys, rim) => [{ type: 'text', text: sys }, { type: 'text', text: 'ESKI SAVOLLAR BANKI (takrorlamang):\n' + OLD, cache_control: { type: 'ephemeral' } }];
+const sysBlocks = (sys, rim) => [
+  { type: 'text', text: sys },
+  { type: 'text', text: 'ESKI SAVOLLAR BANKI (takrorlamang):\n' + OLD, cache_control: { type: 'ephemeral' } },
+];
 function jk(a) {
-  return [...new Set(String(a).split(/[;,\s]+/).filter(Boolean))].map(n => {
-    n = n.replace(/[¹²³⁴⁵⁶⁷⁸⁹]/g, c => '-' + '¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c) + 1).replace(/[^0-9-]/g, '');
-    try { return execFileSync('python3', [ROOT + 'i18n/jk/art.py', n, 'uz'], { encoding: 'utf8' }); } catch { return ''; }
-  }).join('\n');
+  return [
+    ...new Set(
+      String(a)
+        .split(/[;,\s]+/)
+        .filter(Boolean),
+    ),
+  ]
+    .map(n => {
+      n = n.replace(/[¹²³⁴⁵⁶⁷⁸⁹]/g, c => '-' + '¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c) + 1).replace(/[^0-9-]/g, '');
+      try {
+        return execFileSync('python3', [ROOT + 'i18n/jk/art.py', n, 'uz'], { encoding: 'utf8' });
+      } catch {
+        return '';
+      }
+    })
+    .join('\n');
 }
 function genParams(b) {
   const c = chap(b);
-  return { model: GEN_MODEL, max_tokens: 64000, output_config: { effort: 'medium', format: { type: 'json_schema', schema: GEN_SCHEMA } },
+  return {
+    model: GEN_MODEL,
+    max_tokens: 64000,
+    output_config: { effort: 'medium', format: { type: 'json_schema', schema: GEN_SCHEMA } },
     system: sysBlocks(SYS_GEN, c.rim),
-    messages: [{ role: 'user', content: `Darslik, ${c.rim} bob (${c.title}). Manba matni (${c.src}):\n\n${c.text}\n\nShu bobdan ${N_Q} ta savol va kartochkalar tuzing. Mavzu kodi: ${b}.` }] };
+    messages: [
+      {
+        role: 'user',
+        content: `Darslik, ${c.rim} bob (${c.title}). Manba matni (${c.src}):\n\n${c.text}\n\nShu bobdan ${N_Q} ta savol va kartochkalar tuzing. Mavzu kodi: ${b}.`,
+      },
+    ],
+  };
 }
 function verParams(b) {
-  const c = chap(b), g = JSON.parse(fs.readFileSync(D + `gen/${b}.json`, 'utf8'));
-  const arts = jk(g.questions.map(q => q.a).concat(g.cards.map(k => (k.jk.match(/\d+/) || [''])[0])).join(';'));
-  return { model: VER_MODEL, max_tokens: 64000, output_config: { effort: 'high', format: { type: 'json_schema', schema: VER_SCHEMA } },
+  const c = chap(b),
+    g = JSON.parse(fs.readFileSync(D + `gen/${b}.json`, 'utf8'));
+  const arts = jk(
+    g.questions
+      .map(q => q.a)
+      .concat(g.cards.map(k => (k.jk.match(/\d+/) || [''])[0]))
+      .join(';'),
+  );
+  return {
+    model: VER_MODEL,
+    max_tokens: 64000,
+    output_config: { effort: 'high', format: { type: 'json_schema', schema: VER_SCHEMA } },
     system: sysBlocks(SYS_VER, c.rim),
-    messages: [{ role: 'user', content: `DARSLIK, ${c.rim} bob:\n${c.text}\n\nAMALDAGI JK MODDALARI:\n${arts}\n\nTEKSHIRILADIGAN (i = 0 dan):\n${JSON.stringify(g, null, 1)}` }] };
+    messages: [
+      {
+        role: 'user',
+        content: `DARSLIK, ${c.rim} bob:\n${c.text}\n\nAMALDAGI JK MODDALARI:\n${arts}\n\nTEKSHIRILADIGAN (i = 0 dan):\n${JSON.stringify(g, null, 1)}`,
+      },
+    ],
+  };
 }
 const parse = (m, b) => {
   if (m.stop_reason !== 'end_turn') throw new Error(`${b}: stop_reason=${m.stop_reason}`);
-  const t = m.content.find(x => x.type === 'text'); return JSON.parse(t.text);
+  const t = m.content.find(x => x.type === 'text');
+  return JSON.parse(t.text);
 };
-const usage = (b, u) => console.log(`${b}: in ${u.input_tokens} (+cache ${u.cache_read_input_tokens || 0}/${u.cache_creation_input_tokens || 0}) out ${u.output_tokens}`);
-const save = (dir, b, o) => { fs.mkdirSync(D + dir, { recursive: true }); fs.writeFileSync(D + `${dir}/${b}.json`, JSON.stringify(o, null, 1)); };
+const usage = (b, u) =>
+  console.log(
+    `${b}: in ${u.input_tokens} (+cache ${u.cache_read_input_tokens || 0}/${u.cache_creation_input_tokens || 0}) out ${u.output_tokens}`,
+  );
+const save = (dir, b, o) => {
+  fs.mkdirSync(D + dir, { recursive: true });
+  fs.writeFileSync(D + `${dir}/${b}.json`, JSON.stringify(o, null, 1));
+};
 
 const [mode, ...rest] = process.argv.slice(2);
-const isBatch = mode === 'batch', kind = isBatch ? rest.shift() : mode;
+const isBatch = mode === 'batch',
+  kind = isBatch ? rest.shift() : mode;
 const bs = rest.length ? rest : Object.keys(META);
 const mk = kind === 'gen' ? genParams : kind === 'ver' ? verParams : null;
-if (!mk) { console.log('foydalanish: run.mjs gen|ver bNN… | batch gen|ver [bNN…]'); process.exit(1); }
+if (!mk) {
+  console.log('foydalanish: run.mjs gen|ver bNN… | batch gen|ver [bNN…]');
+  process.exit(1);
+}
 
 if (!isBatch) {
-  await Promise.all(bs.map(async b => {
-    const m = await client.messages.stream(mk(b)).finalMessage();
-    usage(b, m.usage); save(kind, b, parse(m, b));
-  }));
+  await Promise.all(
+    bs.map(async b => {
+      const m = await client.messages.stream(mk(b)).finalMessage();
+      usage(b, m.usage);
+      save(kind, b, parse(m, b));
+    }),
+  );
 } else {
   const batch = await client.messages.batches.create({ requests: bs.map(b => ({ custom_id: b, params: mk(b) })) });
-  console.log('batch', batch.id); fs.appendFileSync(D + 'batches.log', `${new Date().toISOString()} ${kind} ${batch.id} ${bs.join(',')}\n`);
-  let s; do { await new Promise(r => setTimeout(r, 30000)); s = await client.messages.batches.retrieve(batch.id); console.log(s.processing_status, JSON.stringify(s.request_counts)); } while (s.processing_status !== 'ended');
+  console.log('batch', batch.id);
+  fs.appendFileSync(D + 'batches.log', `${new Date().toISOString()} ${kind} ${batch.id} ${bs.join(',')}\n`);
+  let s;
+  do {
+    await new Promise(r => setTimeout(r, 30000));
+    s = await client.messages.batches.retrieve(batch.id);
+    console.log(s.processing_status, JSON.stringify(s.request_counts));
+  } while (s.processing_status !== 'ended');
   for await (const r of await client.messages.batches.results(batch.id)) {
-    if (r.result.type !== 'succeeded') { console.log(r.custom_id, r.result.type, JSON.stringify(r.result.error || '')); continue; }
-    try { usage(r.custom_id, r.result.message.usage); save(kind, r.custom_id, parse(r.result.message, r.custom_id)); } catch (e) { console.log(e.message); }
+    if (r.result.type !== 'succeeded') {
+      console.log(r.custom_id, r.result.type, JSON.stringify(r.result.error || ''));
+      continue;
+    }
+    try {
+      usage(r.custom_id, r.result.message.usage);
+      save(kind, r.custom_id, parse(r.result.message, r.custom_id));
+    } catch (e) {
+      console.log(e.message);
+    }
   }
 }

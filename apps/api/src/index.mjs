@@ -28,7 +28,7 @@ import { ADMIN_OPS, count, flush, logErr, daily, pubStats } from './ops.mjs';
 import { PUBLIC_SAYT, oyinList, oyinGet, who } from './sayt.mjs';
 import { PUBLIC_SAYT3, ADMIN_SAYT3, jonli, videos, hamjamiyat, ugImg } from './sayt3.mjs';
 import { PUBLIC_GOOGLE } from './google.mjs';
-import { xatoTg } from './xato.mjs';   // 14.11: ushlanmagan xato → egasiga Telegram
+import { xatoTg } from './xato.mjs'; // 14.11: ushlanmagan xato → egasiga Telegram
 import { PUBLIC_SAYT4, ADMIN_SAYT4, rl } from './sayt4.mjs';
 import { PUBLIC_OYIN3 } from './oyin3.mjs';
 import { PUBLIC_KAZUS } from './kazus.mjs';
@@ -36,13 +36,13 @@ import { PUBLIC_ONBOARD } from './onboard.mjs';
 import { PUBLIC_ARIZA } from './ariza.mjs';
 import { PUBLIC_SINF, ADMIN_SINF } from './sinf.mjs';
 import { PUBLIC_DARS } from './dars.mjs';
-import { PUBLIC_TAQDIM, tqUp, tqGet } from './taqdim.mjs';   // 15.11: interaktiv taqdimot va yangi javob turlari
-import { PUBLIC_YENGIL } from './yengil.mjs';   // 15.11: yengilliklar va video savollar   // 14.11 24-poll: Ustoz studiyasi — dars ssenariylari
-import { PUBLIC_DOSYE } from './dosye.mjs';   // 14.11: Talaba «Dosye stoli» — ustoz darsi talaba tomonidan
+import { PUBLIC_TAQDIM, tqUp, tqGet } from './taqdim.mjs'; // 15.11: interaktiv taqdimot va yangi javob turlari
+import { PUBLIC_YENGIL } from './yengil.mjs'; // 15.11: yengilliklar va video savollar   // 14.11 24-poll: Ustoz studiyasi — dars ssenariylari
+import { PUBLIC_DOSYE } from './dosye.mjs'; // 14.11: Talaba «Dosye stoli» — ustoz darsi talaba tomonidan
 import { PUBLIC_AKKURS } from './akkurs.mjs';
-import { PUBLIC_AKPROG, ADMIN_AKPROG } from './akprog.mjs';   // 12.11 (qaror 26): kurs progressi, yakuniy test, sertifikat, so'rovlar
+import { PUBLIC_AKPROG, ADMIN_AKPROG } from './akprog.mjs'; // 12.11 (qaror 26): kurs progressi, yakuniy test, sertifikat, so'rovlar
 import { PUBLIC_AKEXTRA, akStats, akWaitJob } from './akextra.mjs';
-import { PUBLIC_KBWEB } from './kbweb.mjs';   // 13.11: kunlik mukofot — saytga kirgan har kimga   // 13.11 12-poll: kutish ro'yxati, baho, kurs TOP 10
+import { PUBLIC_KBWEB } from './kbweb.mjs'; // 13.11: kunlik mukofot — saytga kirgan har kimga   // 13.11 12-poll: kutish ro'yxati, baho, kurs TOP 10
 import { PUBLIC_USTPUL } from './ustpul.mjs';
 import { PUBLIC_VIDEO, vidServe } from './video.mjs';
 import { akademiya } from './akademiya.mjs';
@@ -62,51 +62,182 @@ import { PUBLIC_RETAIN, ADMIN_RETAIN, retainHourly } from './retain.mjs';
 import { PLAN105 } from './roster105.mjs';
 import { PUBLIC_MODES } from './modes.mjs';
 import { PUBLIC_NP } from './nurpay.mjs';
-import { PUBLIC_QVZ, ADMIN_QVZ } from './qvz.mjs';   // 13.10: Quiz vazifasi   // 13.10: NurPay ishi — 15 bobli o'yin   // v21: Blits, Diagnostika, Aqlli mashq
+import { PUBLIC_QVZ, ADMIN_QVZ } from './qvz.mjs'; // 13.10: Quiz vazifasi   // 13.10: NurPay ishi — 15 bobli o'yin   // v21: Blits, Diagnostika, Aqlli mashq
 import { PUBLIC_DHN, ADMIN_DHN, dhnAutoSetup, arenaAutoSetup } from './dhn.mjs';
 import { PUBLIC_FAN, ADMIN_FAN } from './fan.mjs';
 import { PUBLIC_SHARE, shareImg } from './share.mjs';
-import { PUBLIC_GAMES } from './games.mjs';   // v30: fan o'yinlari (docs/QARORLAR-OYINLAR.md)   // v30: natija kartochkasi va Story   // 09.10: ko'p fanli — fan tanlash, qo'shilish   // DHN Arena: 2-fan «Davlat va huquq nazariyasi»
-import { ADMIN_SHTAB21, PUBLIC_SHTAB21, logAdmin } from './shtab21.mjs';   // v21: ommaviy xabar, jurnal, shikoyatlar
+import { PUBLIC_GAMES } from './games.mjs'; // v30: fan o'yinlari (docs/QARORLAR-OYINLAR.md)   // v30: natija kartochkasi va Story   // 09.10: ko'p fanli — fan tanlash, qo'shilish   // DHN Arena: 2-fan «Davlat va huquq nazariyasi»
+import { ADMIN_SHTAB21, PUBLIC_SHTAB21, logAdmin } from './shtab21.mjs'; // v21: ommaviy xabar, jurnal, shikoyatlar
 import { ADMIN_PANEL } from './panel.mjs';
-import { adminCall } from './admingw.mjs';   // 15.11: admin.doyse.uz yagona kirishi
-import { PUBLIC_A31, ADMIN_A31, grpExpire } from './a31.mjs';   // v31: a'zolik
-import { PUBLIC_G31, ADMIN_G31, newsHourly } from './g31.mjs';   // v32: o'yinlar, yangilik qoralamalari   // v22: telefon paneli (Admin / Ustoz), «Talaba ko'zi»
-import { PUBLIC_DOSKA, ADMIN_DOSKA, dkGate } from './doska.mjs';   // 09.10: Doska (proyektor) — juftlash, pult; v33: QR — faqat ko'rish kaliti
+import { adminCall } from './admingw.mjs'; // 15.11: admin.doyse.uz yagona kirishi
+import { PUBLIC_A31, ADMIN_A31, grpExpire } from './a31.mjs'; // v31: a'zolik
+import { PUBLIC_G31, ADMIN_G31, newsHourly } from './g31.mjs'; // v32: o'yinlar, yangilik qoralamalari   // v22: telefon paneli (Admin / Ustoz), «Talaba ko'zi»
+import { PUBLIC_DOSKA, ADMIN_DOSKA, dkGate } from './doska.mjs'; // 09.10: Doska (proyektor) — juftlash, pult; v33: QR — faqat ko'rish kaliti
 import { PUBLIC_S33, ADMIN_S33 } from './sem33.mjs';
-import { PUBLIC_OD } from './od.mjs';   // 30.10: ochiq dars — doyse.uz/od + telefon pulti   // v33: seminar konstruktori, pult (server boshqaradi), hisobot, zaif mavzular, maqtov/eslatma
+import { PUBLIC_OD } from './od.mjs'; // 30.10: ochiq dars — doyse.uz/od + telefon pulti   // v33: seminar konstruktori, pult (server boshqaradi), hisobot, zaif mavzular, maqtov/eslatma
 import { tgApi } from './outbox.mjs';
-import { devHost } from './ph.mjs';   // 14.10: PostHog — localhost so'rovlari yuborilmaydi
+import { devHost } from './ph.mjs'; // 14.10: PostHog — localhost so'rovlari yuborilmaydi
 import { stokGet } from './stok.mjs';
 import { PUBLIC_TG, ADMIN_TG, tgWebhook, weeklyLiga, notifyTeachers, signInitData } from './tg.mjs';
 import { ADMIN_HAM, hamDaily } from './hamjamiyat.mjs';
-import { ADMIN_DHNGP, dhnGroupPosts } from './dhngp.mjs';   // 13.10: DHN guruhi jadvali (standart o'chiq)
-import { PUBLIC_PREMIUM, ADMIN_PREMIUM, paymeHandler, clickHandler , freeEndRemind } from './premium.mjs';
+import { ADMIN_DHNGP, dhnGroupPosts } from './dhngp.mjs'; // 13.10: DHN guruhi jadvali (standart o'chiq)
+import { PUBLIC_PREMIUM, ADMIN_PREMIUM, paymeHandler, clickHandler, freeEndRemind } from './premium.mjs';
 import { PUBLIC_V33, v33Hourly } from './v33.mjs';
-import { PUBLIC_AP } from './apbridge.mjs';   // 16.11: A+ → DOYSE hamyon ko'prigi (server-server, APLUS_SSO_SECRET)
-import { ADMIN_APSYNC, apsyncRetry } from './apsync.mjs';   // 16.11: DOYSE Premium/VIP → A+ (navbat :30 da, backfill apsync.all)
-import { PUBLIC_M6, m6Hourly } from './mini6.mjs';   // 16.11: Mini App v6 (docs/MINI6-REJA.md) — tarif, mavzu testi, jokerlar, do'stlar, asinxron duel, taqvim, guruh kartasi, Sud zali   // v33 (docs/API-v33-S1.md): unvon, tanga/do'kon, serial, Xato kitobi, Bugungi vazifa, juft seriya, simulyator
+import { PUBLIC_AP } from './apbridge.mjs'; // 16.11: A+ → DOYSE hamyon ko'prigi (server-server, APLUS_SSO_SECRET)
+import { ADMIN_APSYNC, apsyncRetry } from './apsync.mjs'; // 16.11: DOYSE Premium/VIP → A+ (navbat :30 da, backfill apsync.all)
+import { PUBLIC_M6, m6Hourly } from './mini6.mjs'; // 16.11: Mini App v6 (docs/MINI6-REJA.md) — tarif, mavzu testi, jokerlar, do'stlar, asinxron duel, taqvim, guruh kartasi, Sud zali   // v33 (docs/API-v33-S1.md): unvon, tanga/do'kon, serial, Xato kitobi, Bugungi vazifa, juft seriya, simulyator
 export { RoomHub } from './hub.mjs';
 export { TgOutbox } from './outbox.mjs';
 export { QuizTimer } from './series.mjs';
 
-const PUBLIC = { ...PUBLIC_ARIZA, ...PUBLIC_SINF, ...PUBLIC_DARS, ...PUBLIC_TAQDIM, ...PUBLIC_YENGIL, ...PUBLIC_DOSYE, ...PUBLIC_G31, ...PUBLIC_A31, ...PUBLIC_AUTH, ...PUBLIC_GROUP, ...PUBLIC_ROOM, ...PUBLIC_NAMES, ...PUBLIC_TG, ...PUBLIC_PREMIUM, ...PUBLIC_HUB, ...PUBLIC_LEARN, ...PUBLIC_RETAIN, ...PUBLIC_MODES, ...PUBLIC_NP, ...PUBLIC_QVZ, ...PUBLIC_DHN, ...PUBLIC_FAN, ...PUBLIC_SHARE, ...PUBLIC_GAMES, ...PUBLIC_DOSKA, ...PUBLIC_SHTAB21, ...PUBLIC_V33, ...PUBLIC_S33, ...PUBLIC_OD, ...PUBLIC_SAYT, ...PUBLIC_SAYT3, ...PUBLIC_GOOGLE, ...PUBLIC_SAYT4, ...PUBLIC_OYIN3, ...PUBLIC_KAZUS, ...PUBLIC_ONBOARD, ...PUBLIC_AKKURS, ...PUBLIC_USTPUL, ...PUBLIC_VIDEO, ...PUBLIC_M6, ...PUBLIC_AP };
-const ADMIN = { ...ADMIN_SINF, ...ADMIN_QVZ, ...ADMIN_G31, ...ADMIN_A31, ...ADMIN_AUTH, ...ADMIN_GROUP, ...ADMIN_ROOM, ...ADMIN_OPS, ...ADMIN_RESULTS, ...ADMIN_NAMES, ...ADMIN_TG, ...ADMIN_PREMIUM, ...ADMIN_GROW, ...ADMIN_LEADS, ...ADMIN_ROSTER, ...ADMIN_ACTIVITY, ...ADMIN_LEARN, ...ADMIN_TEACHER, ...ADMIN_RETAIN, ...ADMIN_FIXV3, ...ADMIN_HAM, ...ADMIN_DHNGP, ...ADMIN_SHTAB21, ...ADMIN_PANEL, ...ADMIN_DHN, ...ADMIN_DOSKA, ...ADMIN_FAN, ...ADMIN_S33, ...ADMIN_SAYT3, ...ADMIN_SAYT4, ...ADMIN_APSYNC };
-Object.assign(PUBLIC, PUBLIC_AKPROG, PUBLIC_AKEXTRA, PUBLIC_KBWEB); Object.assign(ADMIN, ADMIN_AKPROG);
-const ORIGINS = ['https://doyse.uz', 'https://www.doyse.uz', 'https://dosye.pages.dev', 'https://admin.doyse.uz', 'https://mini.doyse.uz'];   // 14.11: admin (Access qulfi ostida), Mini App
-const CRON_DAILY = '0 19 * * *', CRON_WEEKLY = '0 4 * * MON', CRON_HALF = '30 * * * *';   // Cloudflare: '1' = yakshanba! shuning uchun MON     // wrangler.toml dagi bilan bir xil
-const MAX_BODY = 30000, MAX_ADMIN_BODY = 2e6;           // katta tana faqat zaxirani tiklash (bk.import) uchun
+const PUBLIC = {
+  ...PUBLIC_ARIZA,
+  ...PUBLIC_SINF,
+  ...PUBLIC_DARS,
+  ...PUBLIC_TAQDIM,
+  ...PUBLIC_YENGIL,
+  ...PUBLIC_DOSYE,
+  ...PUBLIC_G31,
+  ...PUBLIC_A31,
+  ...PUBLIC_AUTH,
+  ...PUBLIC_GROUP,
+  ...PUBLIC_ROOM,
+  ...PUBLIC_NAMES,
+  ...PUBLIC_TG,
+  ...PUBLIC_PREMIUM,
+  ...PUBLIC_HUB,
+  ...PUBLIC_LEARN,
+  ...PUBLIC_RETAIN,
+  ...PUBLIC_MODES,
+  ...PUBLIC_NP,
+  ...PUBLIC_QVZ,
+  ...PUBLIC_DHN,
+  ...PUBLIC_FAN,
+  ...PUBLIC_SHARE,
+  ...PUBLIC_GAMES,
+  ...PUBLIC_DOSKA,
+  ...PUBLIC_SHTAB21,
+  ...PUBLIC_V33,
+  ...PUBLIC_S33,
+  ...PUBLIC_OD,
+  ...PUBLIC_SAYT,
+  ...PUBLIC_SAYT3,
+  ...PUBLIC_GOOGLE,
+  ...PUBLIC_SAYT4,
+  ...PUBLIC_OYIN3,
+  ...PUBLIC_KAZUS,
+  ...PUBLIC_ONBOARD,
+  ...PUBLIC_AKKURS,
+  ...PUBLIC_USTPUL,
+  ...PUBLIC_VIDEO,
+  ...PUBLIC_M6,
+  ...PUBLIC_AP,
+};
+const ADMIN = {
+  ...ADMIN_SINF,
+  ...ADMIN_QVZ,
+  ...ADMIN_G31,
+  ...ADMIN_A31,
+  ...ADMIN_AUTH,
+  ...ADMIN_GROUP,
+  ...ADMIN_ROOM,
+  ...ADMIN_OPS,
+  ...ADMIN_RESULTS,
+  ...ADMIN_NAMES,
+  ...ADMIN_TG,
+  ...ADMIN_PREMIUM,
+  ...ADMIN_GROW,
+  ...ADMIN_LEADS,
+  ...ADMIN_ROSTER,
+  ...ADMIN_ACTIVITY,
+  ...ADMIN_LEARN,
+  ...ADMIN_TEACHER,
+  ...ADMIN_RETAIN,
+  ...ADMIN_FIXV3,
+  ...ADMIN_HAM,
+  ...ADMIN_DHNGP,
+  ...ADMIN_SHTAB21,
+  ...ADMIN_PANEL,
+  ...ADMIN_DHN,
+  ...ADMIN_DOSKA,
+  ...ADMIN_FAN,
+  ...ADMIN_S33,
+  ...ADMIN_SAYT3,
+  ...ADMIN_SAYT4,
+  ...ADMIN_APSYNC,
+};
+Object.assign(PUBLIC, PUBLIC_AKPROG, PUBLIC_AKEXTRA, PUBLIC_KBWEB);
+Object.assign(ADMIN, ADMIN_AKPROG);
+const ORIGINS = [
+  'https://doyse.uz',
+  'https://www.doyse.uz',
+  'https://dosye.pages.dev',
+  'https://admin.doyse.uz',
+  'https://mini.doyse.uz',
+]; // 14.11: admin (Access qulfi ostida), Mini App
+const CRON_DAILY = '0 19 * * *',
+  CRON_WEEKLY = '0 4 * * MON',
+  CRON_HALF = '30 * * * *'; // Cloudflare: '1' = yakshanba! shuning uchun MON     // wrangler.toml dagi bilan bir xil
+const MAX_BODY = 30000,
+  MAX_ADMIN_BODY = 2e6; // katta tana faqat zaxirani tiklash (bk.import) uchun
 
 function reply(req, body, status = 200) {
-  const headers = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' };
+  const headers = {
+    'Content-Type': 'application/json; charset=utf-8',
+    'Cache-Control': 'no-store',
+    'X-Content-Type-Options': 'nosniff',
+  };
   const origin = req.headers.get('Origin');
   if (ORIGINS.includes(origin)) Object.assign(headers, { 'Access-Control-Allow-Origin': origin, Vary: 'Origin' });
-  if (req.method === 'OPTIONS') Object.assign(headers, { 'Access-Control-Allow-Methods': 'POST, GET', 'Access-Control-Allow-Headers': 'Content-Type', 'Access-Control-Max-Age': '86400' });
-  return new Response(body == null ? null : typeof body === 'string' ? body : JSON.stringify(body), { status, headers });
+  if (req.method === 'OPTIONS')
+    Object.assign(headers, {
+      'Access-Control-Allow-Methods': 'POST, GET',
+      'Access-Control-Allow-Headers': 'Content-Type',
+      'Access-Control-Max-Age': '86400',
+    });
+  return new Response(body == null ? null : typeof body === 'string' ? body : JSON.stringify(body), {
+    status,
+    headers,
+  });
 }
 
 // v22: «Talaba ko'zi bilan» rejimida bajarilmaydigan amallar (reyting, liga, faollik, to'lov, shikoyat, duel, musobaqa)
-const KO_BLOCK = new Set(['prog.save', 'act.add', 'kun.done', 'contest.submit', 'duel.new', 'duel.join', 'duel.ans', 'pay.new', 'pay.receipt', 'sub.trial', 'q.report', 'hw.ans', 'goal.set', 'ref.contest', 'cheat', 'g31.finish', 'shop.buy', 'shop.equip', 'shop.cert', 'dt.ans', 'xk.ans', 'ser.done', 'sim.finish', 'pair.invite', 'pair.join', 'pair.leave', 'ses.help', 'm6.tq.done', 'm6.jk', 'm6.duel.rand.done', 'm6.vip.buy', 'm6.sud.join', 'm6.ml.save', 'm6.sinov.done']);
+const KO_BLOCK = new Set([
+  'prog.save',
+  'act.add',
+  'kun.done',
+  'contest.submit',
+  'duel.new',
+  'duel.join',
+  'duel.ans',
+  'pay.new',
+  'pay.receipt',
+  'sub.trial',
+  'q.report',
+  'hw.ans',
+  'goal.set',
+  'ref.contest',
+  'cheat',
+  'g31.finish',
+  'shop.buy',
+  'shop.equip',
+  'shop.cert',
+  'dt.ans',
+  'xk.ans',
+  'ser.done',
+  'sim.finish',
+  'pair.invite',
+  'pair.join',
+  'pair.leave',
+  'ses.help',
+  'm6.tq.done',
+  'm6.jk',
+  'm6.duel.rand.done',
+  'm6.vip.buy',
+  'm6.sud.join',
+  'm6.ml.save',
+  'm6.sinov.done',
+]);
 // 16-poll (11): sayt amallariga IP bo'yicha limit — izolyat xotirasida (D1 ga yozuvsiz); kirish/token amallari qattiqroq
 function ipSlow(a, ip) {
   if (!ip || !/^(web\.|tg\.alogin|pay\.)/.test(a)) return false;
@@ -115,10 +246,19 @@ function ipSlow(a, ip) {
 }
 // 16.11 audit: izolyat xotirasidagi hisob har Worker nusxasida alohida — yozuv/og'ir ochiq amallarga D1 dagi umumiy hisoblagich (sayt4 rl).
 // Kalit — odam (stok/token/PIN profili), bo'lmasa IP (sinfdagi bitta NAT ortidagi talabalar bir-birini to'smasin). [limit, oyna soniyada]
-const RL_D1 = { 'act.add': [60, 600], 'pay.receipt': [6, 3600], 'pay.new': [20, 3600], 'shr.put': [20, 3600], 'top': [120, 600], 'sub.trial': [10, 3600] };
+const RL_D1 = {
+  'act.add': [60, 600],
+  'pay.receipt': [6, 3600],
+  'pay.new': [20, 3600],
+  'shr.put': [20, 3600],
+  top: [120, 600],
+  'sub.trial': [10, 3600],
+};
 async function d1Slow(S, a, b) {
-  const L = RL_D1[a]; if (!L) return false;
-  const who = b.stok || b.token || (b.gr && b.name ? b.gr + '|' + b.name : '') || b._ip; if (!who) return false;
+  const L = RL_D1[a];
+  if (!L) return false;
+  const who = b.stok || b.token || (b.gr && b.name ? b.gr + '|' + b.name : '') || b._ip;
+  if (!who) return false;
   return !(await rl(S, 'a' + a + ':' + (await sha(String(who))).slice(0, 20), L[0], L[1]));
 }
 async function handle(S, b) {
@@ -127,21 +267,29 @@ async function handle(S, b) {
   if (await d1Slow(S, a, b)) return { err: 'slow' };
   await loadGroups(S);
   if (ADMIN[a]) {
-    const au = await authOf(S, b.tok); if (!au) return { err: 'auth' };
-    b._au = au;   // v22: panel amallari uchun (kim kirgan); mijoz yuborgan _au ustidan yoziladi
-    if (au.dk) {   // 09.10: doska kaliti — faqat seminar yurituvchi amallar (o'z guruhlari xonalari); arxiv — bo'sh
-      { const g = await dkGate(S, a, au); if (g) return g; }   // v33: QR kaliti — faqat ko'rish (DKV_A), eski kalit — DK_A
+    const au = await authOf(S, b.tok);
+    if (!au) return { err: 'auth' };
+    b._au = au; // v22: panel amallari uchun (kim kirgan); mijoz yuborgan _au ustidan yoziladi
+    if (au.dk) {
+      // 09.10: doska kaliti — faqat seminar yurituvchi amallar (o'z guruhlari xonalari); arxiv — bo'sh
+      {
+        const g = await dkGate(S, a, au);
+        if (g) return g;
+      } // v33: QR kaliti — faqat ko'rish (DKV_A), eski kalit — DK_A
       if (a === 'arch.list') return { ok: 1, list: [] };
       if (a === 'dk.live' || a === 'whoami') return ADMIN[a](S, b);
       return au.admin ? ADMIN[a](S, b) : teacherCall(S, a, b, au, ADMIN);
     }
-    const res = au.admin ? await ADMIN[a](S, b) : await teacherCall(S, a, b, au, ADMIN);   // v20: seminarchi ustoz — faqat o'z guruhlari
-    S.later(logAdmin(S, au, a, b, res));   // v21: amallar jurnali
+    const res = au.admin ? await ADMIN[a](S, b) : await teacherCall(S, a, b, au, ADMIN); // v20: seminarchi ustoz — faqat o'z guruhlari
+    S.later(logAdmin(S, au, a, b, res)); // v21: amallar jurnali
     return res;
   }
   if (PUBLIC[a]) {
-    if (b.stok && KO_BLOCK.has(a) && (await stokGet(S, b.stok))?.ko) return { err: 'ko' };   // v22: «Talaba ko'zi» — natija/to'lov/shikoyat yozilmaydi
-    if (b.stok && !/\.(get|my|home|list|st)$/.test(a)) { const ss = await stokGet(S, b.stok); if (ss?.imp) S.later(logAdmin(S, { admin: 1 }, 'imp', { pk: ss.pk, name: ss.name, n: a }, { ok: 1 }, 1)); }   // 13.10 (qaror 69): admin «uning nomidan» — har amal jurnalga
+    if (b.stok && KO_BLOCK.has(a) && (await stokGet(S, b.stok))?.ko) return { err: 'ko' }; // v22: «Talaba ko'zi» — natija/to'lov/shikoyat yozilmaydi
+    if (b.stok && !/\.(get|my|home|list|st)$/.test(a)) {
+      const ss = await stokGet(S, b.stok);
+      if (ss?.imp) S.later(logAdmin(S, { admin: 1 }, 'imp', { pk: ss.pk, name: ss.name, n: a }, { ok: 1 }, 1));
+    } // 13.10 (qaror 69): admin «uning nomidan» — har amal jurnalga
     return PUBLIC[a](S, b);
   }
   return { err: 'unknown' };
@@ -152,71 +300,166 @@ async function ws(req, env, ctx) {
   if (req.headers.get('Upgrade') !== 'websocket') return reply(req, { err: 'upgrade' }, 426);
   const origin = req.headers.get('Origin');
   if (origin && !ORIGINS.includes(origin)) return reply(req, { err: 'origin' }, 403);
-  const u = new URL(req.url), room = String(u.searchParams.get('room') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+  const u = new URL(req.url),
+    room = String(u.searchParams.get('room') || '')
+      .toUpperCase()
+      .replace(/[^A-Z0-9]/g, '')
+      .slice(0, 6);
   if (!room || !(await roomExists(new Store(env.DB, env, ctx), room))) return reply(req, { err: 'room' }, 404);
   count('ws');
-  const q = new URLSearchParams({ room, role: u.searchParams.get('role') === 't' ? 't' : 's', sid: String(u.searchParams.get('sid') || '').slice(0, 24), lang: String(u.searchParams.get('lang') || '').slice(0, 2) });
+  const q = new URLSearchParams({
+    room,
+    role: u.searchParams.get('role') === 't' ? 't' : 's',
+    sid: String(u.searchParams.get('sid') || '').slice(0, 24),
+    lang: String(u.searchParams.get('lang') || '').slice(0, 2),
+  });
   return env.HUB.get(env.HUB.idFromName(room)).fetch(new Request('https://hub/ws?' + q, req));
 }
 
 const app = {
   async fetch(req, env, ctx) {
-    if (env.EXTRA_ORIGIN && !ORIGINS.includes(env.EXTRA_ORIGIN)) ORIGINS.push(env.EXTRA_ORIGIN);   // v31: sinov serveri (wrangler.v31.toml) — prodda yo'q
+    if (env.EXTRA_ORIGIN && !ORIGINS.includes(env.EXTRA_ORIGIN)) ORIGINS.push(env.EXTRA_ORIGIN); // v31: sinov serveri (wrangler.v31.toml) — prodda yo'q
     count('req');
     const S = new Store(env.DB, env, ctx);
     S.dev = devHost(new URL(req.url).hostname);
     ctx.waitUntil(flush(S));
     // Bir martalik e'lon/tozalashlar (v20, v34–v37; har biri o'z kv belgisi bilan): 16.11 audit — har izolyat ochilishida 5 ta D1 yozuvi o'rniga
     // bitta belgi (once_req_v38) o'qiladi; hammasi xatosiz o'tgach belgi qo'yiladi. v35 kick (faqat 12.10) olib tashlandi.
-    if (!globalThis.__once38) { globalThis.__once38 = 1; ctx.waitUntil(onceReq(env, ctx).catch(e => console.error('once_req', e?.stack || e))); }
+    if (!globalThis.__once38) {
+      globalThis.__once38 = 1;
+      ctx.waitUntil(onceReq(env, ctx).catch(e => console.error('once_req', e?.stack || e)));
+    }
     if (req.method === 'OPTIONS') return reply(req, null, 204);
     const u = new URL(req.url);
     if (u.pathname.startsWith('/api/ws')) return ws(req, env, ctx);
-    if (u.pathname === '/api/tg' && req.method === 'POST') return tgWebhook(req, env, ctx, S);   // 08.10: loadGroups — tgWebhook ichida, keraksiz guruh xabarlari filtridan keyin
+    if (u.pathname === '/api/tg' && req.method === 'POST') return tgWebhook(req, env, ctx, S); // 08.10: loadGroups — tgWebhook ichida, keraksiz guruh xabarlari filtridan keyin
     // v10: to'lov tizimlari (server-server)
     try {
-      if (u.pathname === '/api/pay/payme' && req.method === 'POST') { await loadGroups(S); return await paymeHandler(req, env, S); }
-      if (u.pathname === '/api/pay/click' && req.method === 'POST') { await loadGroups(S); return await clickHandler(req, env, S); }
-    } catch (e) { console.error(e?.stack || e); ctx.waitUntil(logErr(S, 'pay', e)); ctx.waitUntil(xatoTg(env, 'fetch', u.pathname, e)); return new Response(JSON.stringify({ error: -8, error_note: 'server' }), { status: 200, headers: { 'Content-Type': 'application/json' } }); }
-    if (req.method === 'GET' && u.pathname.startsWith('/api/img/')) return (await shareImg(S, u.pathname)) || new Response('nf', { status: 404 });
-    if (req.method === 'GET' && u.searchParams.get('action') === 'oyinlar') return new Response(JSON.stringify({ ok: 1, list: oyinList() }), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=3600', 'X-Content-Type-Options': 'nosniff' } });   // sayt platformasi: katalog (bank xotirada, D1 yo'q)
-    if (req.method === 'GET' && u.searchParams.get('action') === 'oyin') {   // har chaqiruvda tasodifiy to'plam (javoblari bilan) — sayt katalogi ochiq,
+      if (u.pathname === '/api/pay/payme' && req.method === 'POST') {
+        await loadGroups(S);
+        return await paymeHandler(req, env, S);
+      }
+      if (u.pathname === '/api/pay/click' && req.method === 'POST') {
+        await loadGroups(S);
+        return await clickHandler(req, env, S);
+      }
+    } catch (e) {
+      console.error(e?.stack || e);
+      ctx.waitUntil(logErr(S, 'pay', e));
+      ctx.waitUntil(xatoTg(env, 'fetch', u.pathname, e));
+      return new Response(JSON.stringify({ error: -8, error_note: 'server' }), {
+        status: 200,
+        headers: { 'Content-Type': 'application/json' },
+      });
+    }
+    if (req.method === 'GET' && u.pathname.startsWith('/api/img/'))
+      return (await shareImg(S, u.pathname)) || new Response('nf', { status: 404 });
+    if (req.method === 'GET' && u.searchParams.get('action') === 'oyinlar')
+      return new Response(JSON.stringify({ ok: 1, list: oyinList() }), {
+        headers: {
+          'Content-Type': 'application/json; charset=utf-8',
+          'Cache-Control': 'public, max-age=3600',
+          'X-Content-Type-Options': 'nosniff',
+        },
+      }); // sayt platformasi: katalog (bank xotirada, D1 yo'q)
+    if (req.method === 'GET' && u.searchParams.get('action') === 'oyin') {
+      // har chaqiruvda tasodifiy to'plam (javoblari bilan) — sayt katalogi ochiq,
       // 16.11 audit: bankni skript bilan yig'ib olishga qarshi IP bo'yicha umumiy (D1) limit
       const ip = req.headers.get('CF-Connecting-IP') || '';
       if (ip && !(await rl(S, 'oy:' + ip, 120, 3600))) return reply(req, { err: 'slow' }, 429);
-      const g = oyinGet(u.searchParams.get('id')); return reply(req, g || { err: 'id' }, g ? 200 : 404);
+      const g = oyinGet(u.searchParams.get('id'));
+      return reply(req, g || { err: 'id' }, g ? 200 : 404);
     }
-    if (req.method === 'POST' && u.pathname === '/api/tq/up') return tqUp(req, env, S);   // 15.11: taqdimot PDF/rasm yuklash (R2)
+    if (req.method === 'POST' && u.pathname === '/api/tq/up') return tqUp(req, env, S); // 15.11: taqdimot PDF/rasm yuklash (R2)
     if (req.method === 'GET' && u.pathname.startsWith('/api/tq/')) return tqGet(req, env, u.pathname.slice(8));
-    if (req.method === 'GET' && u.pathname.startsWith('/api/ugm/')) return (await ugImg(S, u.pathname.slice(9))) || new Response('nf', { status: 404 });   // o'yin rasmi
-    for (const [act, fn, age] of [['jonli', jonli, 60], ['video', videos, 60], ['hamjamiyat', hamjamiyat, 60], ['akst', akStats, 300]]) if (req.method === 'GET' && u.searchParams.get('action') === act) {   // 3-bosqich: lenta/hisoblagichlar, mavzu videolari — edge keshi
-      // 18.11: lokal sinov (darvoza: DEV_ROLES=1, localhost) — kesh yo'q: vizual test keshlagan bo'sh TOP keyingi e2e ni yiqitardi. Prod'da o'zgarish yo'q
-      const lokal = env.DEV_ROLES === '1' && /^http:\/\/(localhost|127\.0\.0\.1)(:|$)/.test(env.APP_URL || '');
-      const key = new Request(u.origin + '/api?action=' + act), hit = lokal ? null : await caches.default.match(key);
+    if (req.method === 'GET' && u.pathname.startsWith('/api/ugm/'))
+      return (await ugImg(S, u.pathname.slice(9))) || new Response('nf', { status: 404 }); // o'yin rasmi
+    for (const [act, fn, age] of [
+      ['jonli', jonli, 60],
+      ['video', videos, 60],
+      ['hamjamiyat', hamjamiyat, 60],
+      ['akst', akStats, 300],
+    ])
+      if (req.method === 'GET' && u.searchParams.get('action') === act) {
+        // 3-bosqich: lenta/hisoblagichlar, mavzu videolari — edge keshi
+        // 18.11: lokal sinov (darvoza: DEV_ROLES=1, localhost) — kesh yo'q: vizual test keshlagan bo'sh TOP keyingi e2e ni yiqitardi. Prod'da o'zgarish yo'q
+        const lokal = env.DEV_ROLES === '1' && /^http:\/\/(localhost|127\.0\.0\.1)(:|$)/.test(env.APP_URL || '');
+        const key = new Request(u.origin + '/api?action=' + act),
+          hit = lokal ? null : await caches.default.match(key);
+        if (hit) return hit;
+        let body;
+        try {
+          body = await fn(S);
+        } catch (e) {
+          console.error(e?.stack || e);
+          return reply(req, { err: 'srv' });
+        }
+        const r = new Response(JSON.stringify(body), {
+          headers: {
+            'Content-Type': 'application/json; charset=utf-8',
+            'Cache-Control': 'public, max-age=' + age,
+            'X-Content-Type-Options': 'nosniff',
+          },
+        });
+        if (!lokal) ctx.waitUntil(caches.default.put(key, r.clone()));
+        return r;
+      }
+    if ((req.method === 'GET' || req.method === 'HEAD') && u.searchParams.get('action') === 'vid')
+      return vidServe(req, env, u); // to'liq video (R2), imzoli havola
+    if (req.method === 'GET' && u.searchParams.get('action') === 'ak') {
+      // Akademiya: kurs/dars matni kv dan, edge keshi 10 daqiqa
+      const kod = u.searchParams.get('kod') || '',
+        dars = u.searchParams.get('dars') || '';
+      const key = new Request(
+          u.origin + '/api?action=ak&kod=' + encodeURIComponent(kod) + '&dars=' + encodeURIComponent(dars),
+        ),
+        hit = await caches.default.match(key);
       if (hit) return hit;
-      let body; try { body = await fn(S); } catch (e) { console.error(e?.stack || e); return reply(req, { err: 'srv' }); }
-      const r = new Response(JSON.stringify(body), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=' + age, 'X-Content-Type-Options': 'nosniff' } });
-      if (!lokal) ctx.waitUntil(caches.default.put(key, r.clone()));
-      return r;
-    }
-    if ((req.method === 'GET' || req.method === 'HEAD') && u.searchParams.get('action') === 'vid') return vidServe(req, env, u);   // to'liq video (R2), imzoli havola
-    if (req.method === 'GET' && u.searchParams.get('action') === 'ak') {   // Akademiya: kurs/dars matni kv dan, edge keshi 10 daqiqa
-      const kod = u.searchParams.get('kod') || '', dars = u.searchParams.get('dars') || '';
-      const key = new Request(u.origin + '/api?action=ak&kod=' + encodeURIComponent(kod) + '&dars=' + encodeURIComponent(dars)), hit = await caches.default.match(key);
-      if (hit) return hit;
-      let body; try { body = await akademiya(S, kod, dars); } catch (e) { console.error(e?.stack || e); return reply(req, { err: 'srv' }); }
-      const r = new Response(JSON.stringify(body), { status: body.ok ? 200 : 404, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': body.ok ? 'public, max-age=600' : 'no-store', 'X-Content-Type-Options': 'nosniff' } });
+      let body;
+      try {
+        body = await akademiya(S, kod, dars);
+      } catch (e) {
+        console.error(e?.stack || e);
+        return reply(req, { err: 'srv' });
+      }
+      const r = new Response(JSON.stringify(body), {
+        status: body.ok ? 200 : 404,
+        headers: {
+          'Content-Type': 'application/json; charset=utf-8',
+          'Cache-Control': body.ok ? 'public, max-age=600' : 'no-store',
+          'X-Content-Type-Options': 'nosniff',
+        },
+      });
       if (body.ok) ctx.waitUntil(caches.default.put(key, r.clone()));
       return r;
     }
-    if (req.method === 'GET' && u.searchParams.get('action') === 'stats') {   // sayt v2: edge keshi 1 soat — D1 ga har tashrifda bormaydi
+    if (req.method === 'GET' && u.searchParams.get('action') === 'stats') {
+      // sayt v2: edge keshi 1 soat — D1 ga har tashrifda bormaydi
       // 15.11: kesh har markazda alohida (Cache API) — tozalash o'rniga versiya: fan holati o'zgarsa `fanv` oshadi, kalit yangilanadi; k=3 — 21 yangi fan (javob o'zgardi)
-      const key = new Request(u.origin + '/api?action=stats&k=5&v=' + ((await S.get('fanv')) || 0)), hit = await caches.default.match(key);
+      const key = new Request(u.origin + '/api?action=stats&k=5&v=' + ((await S.get('fanv')) || 0)),
+        hit = await caches.default.match(key);
       // keshdan olinganda Cloudflare zona sozlamasi (Browser Cache TTL, 4 soat) max-age ni 14400 ga almashtiradi — o'z sarlavhamizni qaytaramiz
-      if (hit) { const h = new Response(hit.body, hit); h.headers.set('Cache-Control', 'public, max-age=60, s-maxage=3600'); return h; }
-      let body; try { body = await pubStats(S); } catch (e) { console.error(e?.stack || e); ctx.waitUntil(logErr(S, 'stats', e)); return reply(req, { err: 'srv' }); }
+      if (hit) {
+        const h = new Response(hit.body, hit);
+        h.headers.set('Cache-Control', 'public, max-age=60, s-maxage=3600');
+        return h;
+      }
+      let body;
+      try {
+        body = await pubStats(S);
+      } catch (e) {
+        console.error(e?.stack || e);
+        ctx.waitUntil(logErr(S, 'stats', e));
+        return reply(req, { err: 'srv' });
+      }
       // brauzer 1 daqiqa, edge 1 soat (s-maxage) — yangi holat foydalanuvchiga ko'pi bilan 1 daqiqada yetadi
-      const r = new Response(JSON.stringify(body), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=60, s-maxage=3600', 'X-Content-Type-Options': 'nosniff' } });
+      const r = new Response(JSON.stringify(body), {
+        headers: {
+          'Content-Type': 'application/json; charset=utf-8',
+          'Cache-Control': 'public, max-age=60, s-maxage=3600',
+          'X-Content-Type-Options': 'nosniff',
+        },
+      });
       ctx.waitUntil(caches.default.put(key, r.clone()));
       return r;
     }
@@ -225,26 +468,62 @@ const app = {
       return reply(req, ping ? { ok: 1, v: 10, q: Object.keys(Q).length, ws: 1 } : { err: 'post only' });
     }
     if (req.method !== 'POST') return reply(req, { err: 'method' }, 405);
-    if (u.pathname === '/api/admin/call') {   // 15.11 (8-poll): admin.doyse.uz — Access JWT + SAYT_ADMINS, ADMIN amallari + jurnal (admingw.mjs)
-      try { await loadGroups(S); return reply(req, await adminCall(S, req, ADMIN, { log: logAdmin })); }
-      catch (e) { console.error(e?.stack || e); count('err'); ctx.waitUntil(logErr(S, 'admin', e)); return reply(req, { err: 'srv' }); }
+    if (u.pathname === '/api/admin/call') {
+      // 15.11 (8-poll): admin.doyse.uz — Access JWT + SAYT_ADMINS, ADMIN amallari + jurnal (admingw.mjs)
+      try {
+        await loadGroups(S);
+        return reply(req, await adminCall(S, req, ADMIN, { log: logAdmin }));
+      } catch (e) {
+        console.error(e?.stack || e);
+        count('err');
+        ctx.waitUntil(logErr(S, 'admin', e));
+        return reply(req, { err: 'srv' });
+      }
     }
 
-    if (Number(req.headers.get('Content-Length') || 0) > MAX_ADMIN_BODY) return reply(req, { err: 'big' });   // 16.11 audit: tana o'qilmasdan oldin
+    if (Number(req.headers.get('Content-Length') || 0) > MAX_ADMIN_BODY) return reply(req, { err: 'big' }); // 16.11 audit: tana o'qilmasdan oldin
     const raw = await req.text();
     if (raw.length > MAX_ADMIN_BODY) return reply(req, { err: 'big' });
-    let b; try { b = JSON.parse(raw); } catch { return reply(req, { err: 'bad json' }); }
+    let b;
+    try {
+      b = JSON.parse(raw);
+    } catch {
+      return reply(req, { err: 'bad json' });
+    }
     if (!b || typeof b !== 'object' || Array.isArray(b)) return reply(req, { err: 'bad' });
-    if (raw.length > MAX_BODY && b.a !== 'bk.import' && b.a !== 'pay.receipt' && !(b.a === 'shr.put' && raw.length < 800000) && !(b.a === 'web.ug.img' && raw.length < 300000) && !(b.a === 'web.aplus' && b.x === 'dars.join' && raw.length < 1990000)) return reply(req, { err: 'big' });   // v30: ulashish rasmi (≤ ~600 KB, share.mjs tekshiradi)   // v21: chek rasmi (≤ 2 MB)
-    b._ip = req.headers.get('CF-Connecting-IP') || '';          // mijoz yuborgan _ip e'tiborga olinmaydi
-    b._ua = (req.headers.get('User-Agent') || '').slice(0, 300);   // 20.11: bot tasdiqlash xabarida qurilma ko'rsatiladi
+    if (
+      raw.length > MAX_BODY &&
+      b.a !== 'bk.import' &&
+      b.a !== 'pay.receipt' &&
+      !(b.a === 'shr.put' && raw.length < 800000) &&
+      !(b.a === 'web.ug.img' && raw.length < 300000) &&
+      !(b.a === 'web.aplus' && b.x === 'dars.join' && raw.length < 1990000)
+    )
+      return reply(req, { err: 'big' }); // v30: ulashish rasmi (≤ ~600 KB, share.mjs tekshiradi)   // v21: chek rasmi (≤ 2 MB)
+    b._ip = req.headers.get('CF-Connecting-IP') || ''; // mijoz yuborgan _ip e'tiborga olinmaydi
+    b._ua = (req.headers.get('User-Agent') || '').slice(0, 300); // 20.11: bot tasdiqlash xabarida qurilma ko'rsatiladi
     // 16.11: A+ ko'prigi imzosi (apbridge.mjs) — sarlavhadan; mijoz tanada yuborgan _apsig ustidan yoziladi
-    b._apsig = String(b.a || '').startsWith('ap.') ? { ts: req.headers.get('x-ap-ts') || '', sig: req.headers.get('x-ap-sig') || '', raw } : null;
-    { const o = req.headers.get('Origin') || ''; b._origin = ORIGINS.includes(o) ? o : ''; }   // 15.11: kirish qaysi domendan boshlangani (admin.doyse.uz) — faqat ruxsat etilgan ro'yxatdan
+    b._apsig = String(b.a || '').startsWith('ap.')
+      ? { ts: req.headers.get('x-ap-ts') || '', sig: req.headers.get('x-ap-sig') || '', raw }
+      : null;
+    {
+      const o = req.headers.get('Origin') || '';
+      b._origin = ORIGINS.includes(o) ? o : '';
+    } // 15.11: kirish qaysi domendan boshlangani (admin.doyse.uz) — faqat ruxsat etilgan ro'yxatdan
     // Mini App brauzerda: init = 'ws:<sayt sessiyasi>' → shu odam nomidan imzolangan initData (sessiya eskirgan bo'lsa — bo'sh → err:'init')
-    if (typeof b.init === 'string' && b.init.startsWith('ws:')) { const s = await who(S, b.init.slice(3)); b.init = s && env.BOT_TOKEN ? await signInitData(env.BOT_TOKEN, { id: s.tg, first_name: s.name }) : ''; }
-    try { return reply(req, await handle(S, b)); }
-    catch (e) { console.error(e?.stack || e); count('err'); ctx.waitUntil(logErr(S, String(b.a || '?'), e)); ctx.waitUntil(xatoTg(env, 'fetch', String(b.a || '?'), e)); return reply(req, { err: 'srv' }); }
+    if (typeof b.init === 'string' && b.init.startsWith('ws:')) {
+      const s = await who(S, b.init.slice(3));
+      b.init = s && env.BOT_TOKEN ? await signInitData(env.BOT_TOKEN, { id: s.tg, first_name: s.name }) : '';
+    }
+    try {
+      return reply(req, await handle(S, b));
+    } catch (e) {
+      console.error(e?.stack || e);
+      count('err');
+      ctx.waitUntil(logErr(S, String(b.a || '?'), e));
+      ctx.waitUntil(xatoTg(env, 'fetch', String(b.a || '?'), e));
+      return reply(req, { err: 'srv' });
+    }
   },
 
   async scheduled(event, env, ctx) {
@@ -253,22 +532,55 @@ const app = {
     // 16.11 audit: soatlik ishlar ikkiga bo'lindi — :00 da foydalanuvchiga xabar yuboradigan ishlar (vaqti o'zgarmaydi),
     //      :30 da texnik ishlar (kutish ro'yxati, liga zaxirasi, DHN/arena sozlash, guruh muddati, baza nazorati, bir martalik ishlar)
     const S = new Store(env.DB, env, ctx);
-    const run = async (k, f) => { try { await f(S); } catch (e) { console.error(k, e?.stack || e); } };
+    const run = async (k, f) => {
+      try {
+        await f(S);
+      } catch (e) {
+        console.error(k, e?.stack || e);
+      }
+    };
     const job = async () => {
-      if (event.cron === PURGE_CRON) return purgeDhn({ db: env.DB, now: Math.floor(Date.now() / 1000), tgApi: (m, p) => tgApi(env, m, p) });   // v34: DHN kunlik tozalash (23:00 Toshkent)
+      if (event.cron === PURGE_CRON)
+        return purgeDhn({ db: env.DB, now: Math.floor(Date.now() / 1000), tgApi: (m, p) => tgApi(env, m, p) }); // v34: DHN kunlik tozalash (23:00 Toshkent)
       await loadGroups(S);
       if (event.cron === CRON_DAILY) await daily(S);
-      else if (event.cron === CRON_WEEKLY) { await weeklyLiga(S, true); await run('inactive', inactiveWeekly); await run('ustozWeekly', ustozWeekly); }
-      else if (event.cron === CRON_HALF) {
-        for (const [k, f] of [['akwait', akWaitJob], ['liga', s => weeklyLiga(s, false)], ['once', onceCron], ['freeEnd', freeEndHourly], ['rr', dbWatch],
-          ['dhn', dhnAutoSetup], ['arena', arenaAutoSetup], ['grpExp', grpExpire], ['apsync', apsyncRetry]]) await run(k, f);
+      else if (event.cron === CRON_WEEKLY) {
+        await weeklyLiga(S, true);
+        await run('inactive', inactiveWeekly);
+        await run('ustozWeekly', ustozWeekly);
+      } else if (event.cron === CRON_HALF) {
+        for (const [k, f] of [
+          ['akwait', akWaitJob],
+          ['liga', s => weeklyLiga(s, false)],
+          ['once', onceCron],
+          ['freeEnd', freeEndHourly],
+          ['rr', dbWatch],
+          ['dhn', dhnAutoSetup],
+          ['arena', arenaAutoSetup],
+          ['grpExp', grpExpire],
+          ['apsync', apsyncRetry],
+        ])
+          await run(k, f);
       } else {
         await closeStale(S);
-        for (const [k, f] of [['grow', growHourly], ['engage', engageHourly], ['news', newsHourly], ['contest', contestHourly], ['learn', learnHourly], ['retain', retainHourly], ['teacher', teacherDaily], ['ham', hamDaily], ['dhngp', dhnGroupPosts], ['v33', v33Hourly], ['m6', m6Hourly]]) await run(k, f);
+        for (const [k, f] of [
+          ['grow', growHourly],
+          ['engage', engageHourly],
+          ['news', newsHourly],
+          ['contest', contestHourly],
+          ['learn', learnHourly],
+          ['retain', retainHourly],
+          ['teacher', teacherDaily],
+          ['ham', hamDaily],
+          ['dhngp', dhnGroupPosts],
+          ['v33', v33Hourly],
+          ['m6', m6Hourly],
+        ])
+          await run(k, f);
       }
     };
     ctx.waitUntil(job().catch(e => Promise.all([logErr(S, 'cron', e), xatoTg(env, 'cron', event.cron, e)])));
-  }
+  },
 };
 
 // So'rov yo'lidagi bir martalik ishlar — bitta belgi (once_req_v38): hammasi xatosiz o'tgach qo'yiladi, keyin har izolyat 1 o'qish bilan o'tadi
@@ -276,90 +588,257 @@ async function onceReq(env, ctx) {
   const S = new Store(env.DB, env, ctx);
   if (await S.get('once_req_v38')) return;
   const deps = () => ({ db: env.DB, now: Math.floor(Date.now() / 1000), tgApi: (m, p) => tgApi(env, m, p) });
-  const r = await Promise.allSettled([annOnce(deps()), deleteOnce(deps()), warnOnce(deps()), dhnPostOnce(deps()), announceV20(S, env)]);
+  const r = await Promise.allSettled([
+    annOnce(deps()),
+    deleteOnce(deps()),
+    warnOnce(deps()),
+    dhnPostOnce(deps()),
+    announceV20(S, env),
+  ]);
   r.filter(x => x.status === 'rejected').forEach(x => console.error('once_req', x.reason?.stack || x.reason));
   if (r.every(x => x.status === 'fulfilled')) await S.set('once_req_v38', { t: Date.now() });
 }
 // Cron'dagi bir martalik ishlar (05.10–16.11). Har birining o'z kv belgisi bor; hammasining belgisi turgach — bitta once_cron_v39 belgisi,
 // keyin har soat 9 ta o'qish o'rniga bitta. Prod bo'lmagan muhitda (APP_URL boshqa) belgilar yozilmaydi — o'zgarishsiz qoladi.
-const ONCE_KEYS = ['fix_v3', 'bot_v6', 'mb_v22', 'mb_v23', 'grp_v20', 'grp_v20b', 'grp_v20c', 'semxp_v1', 'roster_v2', 'roster105_v1'];
+const ONCE_KEYS = [
+  'fix_v3',
+  'bot_v6',
+  'mb_v22',
+  'mb_v23',
+  'grp_v20',
+  'grp_v20b',
+  'grp_v20c',
+  'semxp_v1',
+  'roster_v2',
+  'roster105_v1',
+];
 async function onceCron(S) {
   const env = S.env;
   if (await S.get('once_cron_v39')) return;
   const has = async k => !!(await S.db.prepare('SELECT 1 FROM kv WHERE k = ?').bind(k).first());
   const prod = env.APP_URL === 'https://doyse.uz';
   // 05.10 kech — rasmiy jurnallar bo'yicha tuzatish (bir marta)
-  try { if (prod && !(await has('fix_v3'))) await fixV3(S, false); } catch (e) { console.error('fix_v3', e?.stack || e); await logErr(S, 'fix_v3', e); }
+  try {
+    if (prod && !(await has('fix_v3'))) await fixV3(S, false);
+  } catch (e) {
+    console.error('fix_v3', e?.stack || e);
+    await logErr(S, 'fix_v3', e);
+  }
   // v32: bot menyusi — faqat «DOYSE»; 16.11 (bot_v6): umumiy menyu tugmasi — qayta: miniUrl (mini.doyse.uz)
-  try { if (env.BOT_TOKEN && env.TG_SECRET && !(await has('bot_v6'))) { const r = await ADMIN_TG['tg.setup'](S, {}); await S.set('bot_v6', { t: Date.now(), ok: r.ok || 0 }); } } catch (e) { console.error('bot_v6', e?.stack || e); }
+  try {
+    if (env.BOT_TOKEN && env.TG_SECRET && !(await has('bot_v6'))) {
+      const r = await ADMIN_TG['tg.setup'](S, {});
+      await S.set('bot_v6', { t: Date.now(), ok: r.ok || 0 });
+    }
+  } catch (e) {
+    console.error('bot_v6', e?.stack || e);
+  }
   // v22 (09.10): admin/ustoz chatlaridagi «SHTAB» chap tugmasi → hammaga «DOYSE» (rolga qarab panel yoki talaba ilovasi)
-  try { if (env.BOT_TOKEN && !(await has('mb_v22'))) {
-    const { results } = await S.db.prepare("SELECT tg FROM tg_user WHERE r IN ('t', 'w') AND blocked = 0").all();
-    for (const u of results) await tgApi(env, 'setChatMenuButton', { chat_id: u.tg, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: miniUrl(env) } } }).catch(() => {});
-    await S.set('mb_v22', { t: Date.now(), n: results.length });
-  } } catch (e) { console.error('mb_v22', e?.stack || e); }
+  try {
+    if (env.BOT_TOKEN && !(await has('mb_v22'))) {
+      const { results } = await S.db.prepare("SELECT tg FROM tg_user WHERE r IN ('t', 'w') AND blocked = 0").all();
+      for (const u of results)
+        await tgApi(env, 'setChatMenuButton', {
+          chat_id: u.tg,
+          menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: miniUrl(env) } },
+        }).catch(() => {});
+      await S.set('mb_v22', { t: Date.now(), n: results.length });
+    }
+  } catch (e) {
+    console.error('mb_v22', e?.stack || e);
+  }
   // 16.11 kech (egasi): ustoz/admin chatlaridagi «DOYSE» menyusi panel edi (16.11 kunduzi) → qayta Mini App, talabadek
-  try { if (env.BOT_TOKEN && !(await has('mb_v23'))) {
-    const { results } = await S.db.prepare("SELECT tg FROM tg_user WHERE r IN ('t', 'w') AND blocked = 0").all();
-    for (const u of results) await tgApi(env, 'setChatMenuButton', { chat_id: u.tg, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: miniUrl(env) } } }).catch(() => {});
-    await S.set('mb_v23', { t: Date.now(), n: results.length });
-  } } catch (e) { console.error('mb_v23', e?.stack || e); }
+  try {
+    if (env.BOT_TOKEN && !(await has('mb_v23'))) {
+      const { results } = await S.db.prepare("SELECT tg FROM tg_user WHERE r IN ('t', 'w') AND blocked = 0").all();
+      for (const u of results)
+        await tgApi(env, 'setChatMenuButton', {
+          chat_id: u.tg,
+          menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: miniUrl(env) } },
+        }).catch(() => {});
+      await S.set('mb_v23', { t: Date.now(), n: results.length });
+    }
+  } catch (e) {
+    console.error('mb_v23', e?.stack || e);
+  }
   // v20 (06.10): 101 va 102 guruhlari (seminarchi ustoz uchun); standart 5 jamoa, ro'yxatsiz
-  try { if (prod && !(await has('grp_v20'))) {
-    const cur = await loadGroups(S), list = [...new Set([...cur, '101', '102'])];
-    await S.set('groups', list); await loadGroups(S, true); await S.set('grp_v20', { t: Date.now(), list });
-  } } catch (e) { console.error('grp_v20', e?.stack || e); await logErr(S, 'grp_v20', e); }
+  try {
+    if (prod && !(await has('grp_v20'))) {
+      const cur = await loadGroups(S),
+        list = [...new Set([...cur, '101', '102'])];
+      await S.set('groups', list);
+      await loadGroups(S, true);
+      await S.set('grp_v20', { t: Date.now(), list });
+    }
+  } catch (e) {
+    console.error('grp_v20', e?.stack || e);
+    await logErr(S, 'grp_v20', e);
+  }
   // 06.10: 101/102 — 103–105 ning hammasida ochiq mavzular (yakka mashq va bot quizi uchun)
-  try { if (prod && !(await has('grp_v20b'))) {
-    const base = ['103', '104', '105'].filter(g => GROUPS.includes(g)), sets = [];
-    for (const g of base) sets.push(new Set(((await groupCfg(S, g)).open || []).filter(isMission)));
-    const common = sets.length ? [...sets[0]].filter(m => sets.every(x => x.has(m))) : [], done = {};
-    for (const g of ['101', '102'].filter(x => GROUPS.includes(x))) { const c = await groupCfg(S, g); c.open = [...new Set([...(c.open || []), ...common])]; await S.set('cfg_' + g, c); done[g] = common; }
-    await S.set('grp_v20b', { t: Date.now(), done });
-  } } catch (e) { console.error('grp_v20b', e?.stack || e); await logErr(S, 'grp_v20b', e); }
+  try {
+    if (prod && !(await has('grp_v20b'))) {
+      const base = ['103', '104', '105'].filter(g => GROUPS.includes(g)),
+        sets = [];
+      for (const g of base) sets.push(new Set(((await groupCfg(S, g)).open || []).filter(isMission)));
+      const common = sets.length ? [...sets[0]].filter(m => sets.every(x => x.has(m))) : [],
+        done = {};
+      for (const g of ['101', '102'].filter(x => GROUPS.includes(x))) {
+        const c = await groupCfg(S, g);
+        c.open = [...new Set([...(c.open || []), ...common])];
+        await S.set('cfg_' + g, c);
+        done[g] = common;
+      }
+      await S.set('grp_v20b', { t: Date.now(), done });
+    }
+  } catch (e) {
+    console.error('grp_v20b', e?.stack || e);
+    await logErr(S, 'grp_v20b', e);
+  }
   // 06.10: 101/102 — butun guruhga 7 kun bepul Premium
-  try { if (prod && !(await has('grp_v20c'))) {
-    const until = Date.now() + 7 * 864e5;
-    for (const g of ['101', '102'].filter(x => GROUPS.includes(x))) { const c = await groupCfg(S, g); c.freeUntil = until; await S.set('cfg_' + g, c); }
-    await S.set('grp_v20c', { t: Date.now(), until });
-  } } catch (e) { console.error('grp_v20c', e?.stack || e); await logErr(S, 'grp_v20c', e); }
+  try {
+    if (prod && !(await has('grp_v20c'))) {
+      const until = Date.now() + 7 * 864e5;
+      for (const g of ['101', '102'].filter(x => GROUPS.includes(x))) {
+        const c = await groupCfg(S, g);
+        c.freeUntil = until;
+        await S.set('cfg_' + g, c);
+      }
+      await S.set('grp_v20c', { t: Date.now(), until });
+    }
+  } catch (e) {
+    console.error('grp_v20c', e?.stack || e);
+    await logErr(S, 'grp_v20c', e);
+  }
   // v19 (06.10): seminar prestiji arxivdan + bugun ligaga tushmay qolgan seminar
-  try { if (prod && !(await has('semxp_v1'))) await semXpRebuild(S, false); } catch (e) { console.error('semxp_v1', e?.stack || e); await logErr(S, 'semxp_v1', e); }
+  try {
+    if (prod && !(await has('semxp_v1'))) await semXpRebuild(S, false);
+  } catch (e) {
+    console.error('semxp_v1', e?.stack || e);
+    await logErr(S, 'semxp_v1', e);
+  }
   // 05.10 — 103/104 ro'yxatlari + liga qayta hisoblash (nusxada sinalgan)
-  try { if (prod && !(await has('roster_v2'))) await runV2(S, false); } catch (e) { console.error('roster_v2', e?.stack || e); await logErr(S, 'roster_v2', e); }
+  try {
+    if (prod && !(await has('roster_v2'))) await runV2(S, false);
+  } catch (e) {
+    console.error('roster_v2', e?.stack || e);
+    await logErr(S, 'roster_v2', e);
+  }
   // 05.10 — 105 ro'yxati bo'yicha bir martalik tartiblash (o'qituvchi tasdiqlagan; nusxada sinalgan)
-  try { if (prod && !(await has('roster105_v1')) && (await S.db.prepare("INSERT OR IGNORE INTO kv (k, v) VALUES ('roster105_v1', ?)").bind(String(Date.now())).run()).meta.changes) await S.set('roster105_rep', await rosterApply(S, PLAN105, false)); } catch (e) { console.error('roster105', e?.stack || e); await logErr(S, 'roster105', e); }
-  const n = (await S.db.prepare(`SELECT COUNT(*) n FROM kv WHERE k IN (${ONCE_KEYS.map(() => '?').join(',')})`).bind(...ONCE_KEYS).first())?.n;
+  try {
+    if (
+      prod &&
+      !(await has('roster105_v1')) &&
+      (await S.db.prepare("INSERT OR IGNORE INTO kv (k, v) VALUES ('roster105_v1', ?)").bind(String(Date.now())).run())
+        .meta.changes
+    )
+      await S.set('roster105_rep', await rosterApply(S, PLAN105, false));
+  } catch (e) {
+    console.error('roster105', e?.stack || e);
+    await logErr(S, 'roster105', e);
+  }
+  const n = (
+    await S.db
+      .prepare(`SELECT COUNT(*) n FROM kv WHERE k IN (${ONCE_KEYS.map(() => '?').join(',')})`)
+      .bind(...ONCE_KEYS)
+      .first()
+  )?.n;
   if (n === ONCE_KEYS.length) await S.set('once_cron_v39', { t: Date.now() });
 }
 // 06.10: guruhga berilgan bepul Premium tugashidan ~2 kun oldin eslatma (10:00–20:00 Toshkent)
-async function freeEndHourly(S) { const h = (new Date(Date.now() + 5 * 3600e3)).getUTCHours(); if (S.env.APP_URL === 'https://doyse.uz' && h >= 10 && h < 20) await freeEndRemind(S); }
+async function freeEndHourly(S) {
+  const h = new Date(Date.now() + 5 * 3600e3).getUTCHours();
+  if (S.env.APP_URL === 'https://doyse.uz' && h >= 10 && h < 20) await freeEndRemind(S);
+}
 // Baza va limit nazorati (06.10, 15.11, 16-poll)
 async function dbWatch(S) {
   await flush(S, true);
-  const d = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10), rr = (await S.db.prepare("SELECT n FROM stat WHERE day = ? AND k = 'rr'").bind(d).first())?.n || 0;
-  if (rr > 4.5e6 && (await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('rr_warn_' + d, String(rr)).run()).meta.changes)   // 15.11: 90% (egasi: «90 foizdan oshsa yetadi»)
-    await notifyTeachers(S, 'tAlert', { w: 'Baza', m: '⚠️ Baza limiti 90%: bugun ' + Math.round(rr / 1e5) / 10 + ' mln / 5 mln qator o‘qildi. Limit tugasa ilova ertasigacha ishlamaydi.' });
+  const d = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10),
+    rr = (await S.db.prepare("SELECT n FROM stat WHERE day = ? AND k = 'rr'").bind(d).first())?.n || 0;
+  if (
+    rr > 4.5e6 &&
+    (
+      await S.db
+        .prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)')
+        .bind('rr_warn_' + d, String(rr))
+        .run()
+    ).meta.changes
+  )
+    // 15.11: 90% (egasi: «90 foizdan oshsa yetadi»)
+    await notifyTeachers(S, 'tAlert', {
+      w: 'Baza',
+      m:
+        '⚠️ Baza limiti 90%: bugun ' +
+        Math.round(rr / 1e5) / 10 +
+        ' mln / 5 mln qator o‘qildi. Limit tugasa ilova ertasigacha ishlamaydi.',
+    });
   // 16-poll (15): so'rovlar soni (bepul 100 ming/kun) va xatolar sakrashi — kuniga bir martadan ogohlantirish
-  const st = (await S.db.prepare("SELECT k, n FROM stat WHERE day = ? AND k IN ('req', 'err')").bind(d).all()).results, sn = k => st.find(x => x.k === k)?.n || 0;
-  for (const [k, lim, m] of [['req', 7e4, `⚠️ So‘rovlar 70%: bugun ${sn('req')} / 100 000. Limit tugasa sayt va ilova ertasigacha to‘xtaydi.`], ['err', 50, `⚠️ Bugun ${sn('err')} ta server xatosi. Panel → Holat bo‘limida tafsilot.`]])
-    if (sn(k) > lim && (await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind(`${k}_warn_${d}`, String(sn(k))).run()).meta.changes) await notifyTeachers(S, 'tAlert', { w: 'Limit', m });
+  const st = (await S.db.prepare("SELECT k, n FROM stat WHERE day = ? AND k IN ('req', 'err')").bind(d).all()).results,
+    sn = k => st.find(x => x.k === k)?.n || 0;
+  for (const [k, lim, m] of [
+    ['req', 7e4, `⚠️ So‘rovlar 70%: bugun ${sn('req')} / 100 000. Limit tugasa sayt va ilova ertasigacha to‘xtaydi.`],
+    ['err', 50, `⚠️ Bugun ${sn('err')} ta server xatosi. Panel → Holat bo‘limida tafsilot.`],
+  ])
+    if (
+      sn(k) > lim &&
+      (
+        await S.db
+          .prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)')
+          .bind(`${k}_warn_${d}`, String(sn(k)))
+          .run()
+      ).meta.changes
+    )
+      await notifyTeachers(S, 'tAlert', { w: 'Limit', m });
   // v30: qo'lda to'lov cheki 2 soatdan beri tasdiqlanmagan — adminga (har chek uchun bir marta)
-  const { results: pend } = await S.db.prepare("SELECT p.id, p.amount, p.ts, u.name FROM pay p LEFT JOIN tgu u ON u.pk = p.pk WHERE p.status = 'pending' AND p.ts < ? AND p.ts > ?").bind(Date.now() - 2 * 3600e3, Date.now() - 3 * 864e5).all();
-  for (const p of pend) if ((await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('pw2_' + p.id, String(Date.now())).run()).meta.changes)
-    await notifyTeachers(S, 'tAlert', { w: 'Chek', m: '🧾 Chek ' + Math.floor((Date.now() - p.ts) / 3600e3) + ' soatdan beri kutmoqda — ' + (p.name || '?') + ', ' + p.amount + ' so‘m. Botdagi chek xabarida ✅/❌ bosing.' });
+  const { results: pend } = await S.db
+    .prepare(
+      "SELECT p.id, p.amount, p.ts, u.name FROM pay p LEFT JOIN tgu u ON u.pk = p.pk WHERE p.status = 'pending' AND p.ts < ? AND p.ts > ?",
+    )
+    .bind(Date.now() - 2 * 3600e3, Date.now() - 3 * 864e5)
+    .all();
+  for (const p of pend)
+    if (
+      (
+        await S.db
+          .prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)')
+          .bind('pw2_' + p.id, String(Date.now()))
+          .run()
+      ).meta.changes
+    )
+      await notifyTeachers(S, 'tAlert', {
+        w: 'Chek',
+        m:
+          '🧾 Chek ' +
+          Math.floor((Date.now() - p.ts) / 3600e3) +
+          ' soatdan beri kutmoqda — ' +
+          (p.name || '?') +
+          ', ' +
+          p.amount +
+          ' so‘m. Botdagi chek xabarida ✅/❌ bosing.',
+      });
 }
 
 // 14.11: hech qayerda ushlanmagan xato — javob 500, egasiga Telegram (src/xato.mjs; 1 soatda 1 marta, MUTE/BOT_TOKENsiz jim)
 export default {
   async fetch(req, env, ctx) {
-    await foReady(env);   // 19.11: XOH/KH/FH o'yin kontenti R2 dan (fo.mjs), izolyatsiyada bir marta
-    try { return await app.fetch(req, env, ctx); }
-    catch (e) { console.error(e?.stack || e); ctx.waitUntil(xatoTg(env, 'fetch', new URL(req.url).pathname, e)); return new Response(JSON.stringify({ err: 'srv' }), { status: 500, headers: { 'Content-Type': 'application/json; charset=utf-8' } }); }
+    await foReady(env); // 19.11: XOH/KH/FH o'yin kontenti R2 dan (fo.mjs), izolyatsiyada bir marta
+    try {
+      return await app.fetch(req, env, ctx);
+    } catch (e) {
+      console.error(e?.stack || e);
+      ctx.waitUntil(xatoTg(env, 'fetch', new URL(req.url).pathname, e));
+      return new Response(JSON.stringify({ err: 'srv' }), {
+        status: 500,
+        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      });
+    }
   },
   async scheduled(event, env, ctx) {
     await foReady(env);
-    try { return await app.scheduled(event, env, ctx); }
-    catch (e) { console.error(e?.stack || e); ctx.waitUntil(xatoTg(env, 'cron', event.cron, e)); }
-  }
+    try {
+      return await app.scheduled(event, env, ctx);
+    } catch (e) {
+      console.error(e?.stack || e);
+      ctx.waitUntil(xatoTg(env, 'cron', event.cron, e));
+    }
+  },
 };

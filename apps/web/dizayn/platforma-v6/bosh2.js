@@ -1,46 +1,172 @@
 /* ---------- 10.11 (20-poll): Bosh v2 — mehmonga landing, kirganga dashboard. Etalon: Brilliant (interaktiv) + Linear (sayqal).
    Hero: to'liq kenglik + seminar videosi; Doysecha — hamroh; «uch qatlam» bloki yo'q; fanlar — rangli kartalar; footer — to'liq.
    Ma'lumot: caseHtml/CQ (v10), TP/STATS/OPENF, fanTopics/fanProg/fanColor/fanIcon/joinBox (v18), nextTopic/games19 (v19). ---------- */
-const VID2='/sayt/seminar.mp4';
-const ic2=(d,s=18)=>`<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-const I2={ok:'<path d="m5 12 5 5 9-10"/>',go:'<path d="M5 12h14M13 6l6 6-6 6"/>',sem:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
- fan:'<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',mq:'<path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="5"/>',
- kurs:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',ap:'<path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/>',
- key:'<circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3"/>',x:'<path d="M6 6l12 12M18 6 6 18"/>'};
-const fmt2=n=>Number(n||0).toLocaleString('ru-RU').replace(/,/g,' ');
+const VID2 = '/sayt/seminar.mp4';
+const ic2 = (d, s = 18) =>
+  `<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const I2 = {
+  ok: '<path d="m5 12 5 5 9-10"/>',
+  go: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  sem: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
+  fan: '<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+  mq: '<path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="5"/>',
+  kurs: '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',
+  ap: '<path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/>',
+  key: '<circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3"/>',
+  x: '<path d="M6 6l12 12M18 6 6 18"/>',
+};
+const fmt2 = n =>
+  Number(n || 0)
+    .toLocaleString('ru-RU')
+    .replace(/,/g, ' ');
 
+function fans2() {
+  const F = STATS.fans || [];
+  if (!F.length) return '';
+  return `<section class="sc2"><div class="sh2 rv2"><div><h2>Fanlar</h2><p>Har fanning o‘z savollar banki va mavzulari bor.</p></div><a href="#/fanlar">Hammasi ${ic2(I2.go, 15)}</a></div><div class="fg2">${F.map(
+    f => {
+      const on = f.st === 'open',
+        L = fanTopics(f.id),
+        pc = fanPct(f.id),
+        p = [pc];
+      return `<a class="fc2 gl2 tl2 rv2${on ? '' : ' soon'}" ${on ? `href="#/fanlar/${f.id}" data-df="${f.id}"` : 'aria-disabled="true" tabindex="-1"'} style="--c:${fanColor(f.id)}"><span class="fi2">${fanIcon(f.id, 24)}</span><b>${esc(f.n)}</b><small>${on ? `${L.length} ta doyse${p[0] ? ` · ${pc}%` : ''}` : 'Tayyorlanmoqda'}</small>${on && p[0] ? `<i class="pb2"><i style="width:${pc}%"></i></i>` : ''}</a>`;
+    },
+  ).join('')}</div></section>`;
+}
 
+function foot2() {
+  const F = (STATS.fans || []).filter(f => f.st === 'open');
+  const col = (h, L) =>
+    `<div><b>${h}</b>${L.map(([u, n]) => `<a href="${u}"${/^https/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${n}</a>`).join('')}</div>`;
+  return (
+    `<footer class="ft2"><div class="fw2"><div class="fb2"><a class="brand8" href="#/"><svg width="30" height="26" viewBox="0 0 58 50" aria-hidden="true"><path d="M2 8a6 6 0 0 1 6-6h14l6 6h22a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z" fill="#F5B400"/><path d="M2 18h54" stroke="#D99A00" stroke-width="3"/></svg><span class="wm18">Doyse</span></a><p>Huquq fanlari bo‘yicha real holatlar, seminar va imtihon tayyorlovi.</p></div>` +
+    col('Bo‘limlar', [
+      ['#/', 'Bosh'],
+      ['#/dars', 'Dars'],
+      ['#/kurs', 'Kurs'],
+      ['#/aplus', 'A+'],
+    ]) +
+    col(
+      'Fanlar',
+      F.map(f => ['#/fanlar', esc(f.n)]),
+    ) +
+    col('Yordam', [
+      ['/ustozlar', 'Ustozlar uchun'],
+      ['/talabalar', 'Talabalar uchun'],
+      ['/savollar', 'Savollar'],
+    ]) +
+    col('Aloqa', [
+      ['https://t.me/doyse_uz_bot', 'Telegram bot'],
+      ['https://t.me/huquq_juraev', 'Kanal'],
+      ['/maxfiylik', 'Maxfiylik'],
+      ['/shartlar', 'Shartlar'],
+    ]) +
+    `</div><div class="fl2"><span>© 2026 Sulton Juraev</span><span>Materiallar yuridik maslahat emas.</span></div></footer>`
+  );
+}
 
-
-function fans2(){const F=STATS.fans||[];if(!F.length)return '';
- return `<section class="sc2"><div class="sh2 rv2"><div><h2>Fanlar</h2><p>Har fanning o‘z savollar banki va mavzulari bor.</p></div><a href="#/fanlar">Hammasi ${ic2(I2.go,15)}</a></div><div class="fg2">${F.map(f=>{const on=f.st==='open',L=fanTopics(f.id),pc=fanPct(f.id),p=[pc];
-  return `<a class="fc2 gl2 tl2 rv2${on?'':' soon'}" ${on?`href="#/fanlar/${f.id}" data-df="${f.id}"`:'aria-disabled="true" tabindex="-1"'} style="--c:${fanColor(f.id)}"><span class="fi2">${fanIcon(f.id,24)}</span><b>${esc(f.n)}</b><small>${on?`${L.length} ta doyse${p[0]?` · ${pc}%`:''}`:'Tayyorlanmoqda'}</small>${on&&p[0]?`<i class="pb2"><i style="width:${pc}%"></i></i>`:''}</a>`}).join('')}</div></section>`}
-
-
-
-function foot2(){const F=(STATS.fans||[]).filter(f=>f.st==='open');const col=(h,L)=>`<div><b>${h}</b>${L.map(([u,n])=>`<a href="${u}"${/^https/.test(u)?' target="_blank" rel="noopener"':''}>${n}</a>`).join('')}</div>`;
- return `<footer class="ft2"><div class="fw2"><div class="fb2"><a class="brand8" href="#/"><svg width="30" height="26" viewBox="0 0 58 50" aria-hidden="true"><path d="M2 8a6 6 0 0 1 6-6h14l6 6h22a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z" fill="#F5B400"/><path d="M2 18h54" stroke="#D99A00" stroke-width="3"/></svg><span class="wm18">Doyse</span></a><p>Huquq fanlari bo‘yicha real holatlar, seminar va imtihon tayyorlovi.</p></div>`+
-  col('Bo‘limlar',[['#/','Bosh'],['#/dars','Dars'],['#/kurs','Kurs'],['#/aplus','A+']])+col('Fanlar',F.map(f=>['#/fanlar',esc(f.n)]))+
-  col('Yordam',[['/ustozlar','Ustozlar uchun'],['/talabalar','Talabalar uchun'],['/savollar','Savollar']])+
-  col('Aloqa',[['https://t.me/doyse_uz_bot','Telegram bot'],['https://t.me/huquq_juraev','Kanal'],['/maxfiylik','Maxfiylik'],['/shartlar','Shartlar']])+
-  `</div><div class="fl2"><span>© 2026 Sulton Juraev</span><span>Materiallar yuridik maslahat emas.</span></div></footer>`}
-
-
-addEventListener('hashchange',()=>{if(!/^#\/?$/.test(location.hash))document.documentElement.classList.remove('hb2on')});
+addEventListener('hashchange', () => {
+  if (!/^#\/?$/.test(location.hash)) document.documentElement.classList.remove('hb2on');
+});
 
 /* menyu: «Kod bilan kirish» — doimiy tugma + oyna (joinBox — v18 tinglovchisi) */
-const _sh2=shell;shell=()=>{_sh2();const r=$('tbr');if(!r||document.querySelector('[data-kod2]'))return;r.insertAdjacentHTML('beforebegin',`<button class="kd2" data-kod2>${ic2(I2.key,16)}<span>Kod bilan kirish</span></button>`)};
-document.addEventListener('click',e=>{if(e.target.closest('[data-kod2]')){const o=document.createElement('div');o.className='km2';o.innerHTML=`<div class="kb2 gl2" role="dialog" aria-modal="true" aria-label="Darsga qo‘shilish"><button class="kx2" data-km2x aria-label="Yopish">${ic2(I2.x,18)}</button><h3>Darsga qo‘shilish</h3><p>Doskadagi kodni kiriting: 5 belgi yoki 6 raqam.</p>${joinBox()}</div>`;document.body.appendChild(o);setTimeout(()=>o.querySelector('input')?.focus(),40);return}
- const m=document.querySelector('.km2');if(m&&(e.target.closest('[data-km2x]')||e.target===m))m.remove()});
-addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelector('.km2')?.remove()});
+const _sh2 = shell;
+shell = () => {
+  _sh2();
+  const r = $('tbr');
+  if (!r || document.querySelector('[data-kod2]')) return;
+  r.insertAdjacentHTML(
+    'beforebegin',
+    `<button class="kd2" data-kod2>${ic2(I2.key, 16)}<span>Kod bilan kirish</span></button>`,
+  );
+};
+document.addEventListener('click', e => {
+  if (e.target.closest('[data-kod2]')) {
+    const o = document.createElement('div');
+    o.className = 'km2';
+    o.innerHTML = `<div class="kb2 gl2" role="dialog" aria-modal="true" aria-label="Darsga qo‘shilish"><button class="kx2" data-km2x aria-label="Yopish">${ic2(I2.x, 18)}</button><h3>Darsga qo‘shilish</h3><p>Doskadagi kodni kiriting: 5 belgi yoki 6 raqam.</p>${joinBox()}</div>`;
+    document.body.appendChild(o);
+    setTimeout(() => o.querySelector('input')?.focus(), 40);
+    return;
+  }
+  const m = document.querySelector('.km2');
+  if (m && (e.target.closest('[data-km2x]') || e.target === m)) m.remove();
+});
+addEventListener('keydown', e => {
+  if (e.key === 'Escape') document.querySelector('.km2')?.remove();
+});
 
 /* boy animatsiya: paydo bo'lish, sanagich, 3D egilish, video parallaks — reduced-motion'da o'chadi */
-const RM2=matchMedia('(prefers-reduced-motion: reduce)');let IO2=null;
-function cnt2(b){const to=+b.dataset.n2;if(RM2.matches){b.textContent=fmt2(to);return}const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1200),e=1-(1-k)**3;b.textContent=fmt2(Math.round(to*e));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
-function fx2(){const v=document.querySelector('.v2');if(!v)return;IO2?.disconnect();let i=0;
- IO2=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){x.target.style.setProperty('--d',`${(i++%8)*60}ms`);x.target.classList.add('in');for(const b of x.target.querySelectorAll('[data-n2]'))cnt2(b);IO2.unobserve(x.target)}},{threshold:.12});
- for(const e of v.querySelectorAll('.rv2'))IO2.observe(e)}
-document.addEventListener('pointermove',e=>{if(RM2.matches||e.pointerType!=='mouse')return;const c=e.target.closest('.tl2');if(!c)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
- c.style.setProperty('--rx',`${(-y*8).toFixed(2)}deg`);c.style.setProperty('--ry',`${(x*10).toFixed(2)}deg`);c.style.setProperty('--gx',`${((x+.5)*100).toFixed(1)}%`);c.style.setProperty('--gy',`${((y+.5)*100).toFixed(1)}%`)},{passive:true});
-document.addEventListener('pointerout',e=>{const c=e.target.closest?.('.tl2');if(c&&!c.contains(e.relatedTarget)){c.style.removeProperty('--rx');c.style.removeProperty('--ry')}},{passive:true});
-addEventListener('scroll',()=>{if(RM2.matches)return;const v=document.querySelector('.hv2');if(v)v.style.transform=`translate3d(0,${(scrollY*.35).toFixed(1)}px,0) scale(${(1.06+scrollY*.0002).toFixed(4)})`},{passive:true});
+const RM2 = matchMedia('(prefers-reduced-motion: reduce)');
+let IO2 = null;
+function cnt2(b) {
+  const to = +b.dataset.n2;
+  if (RM2.matches) {
+    b.textContent = fmt2(to);
+    return;
+  }
+  const t0 = performance.now();
+  const f = t => {
+    const k = Math.min(1, (t - t0) / 1200),
+      e = 1 - (1 - k) ** 3;
+    b.textContent = fmt2(Math.round(to * e));
+    if (k < 1) requestAnimationFrame(f);
+  };
+  requestAnimationFrame(f);
+}
+function fx2() {
+  const v = document.querySelector('.v2');
+  if (!v) return;
+  IO2?.disconnect();
+  let i = 0;
+  IO2 = new IntersectionObserver(
+    es => {
+      for (const x of es)
+        if (x.isIntersecting) {
+          x.target.style.setProperty('--d', `${(i++ % 8) * 60}ms`);
+          x.target.classList.add('in');
+          for (const b of x.target.querySelectorAll('[data-n2]')) cnt2(b);
+          IO2.unobserve(x.target);
+        }
+    },
+    { threshold: 0.12 },
+  );
+  for (const e of v.querySelectorAll('.rv2')) IO2.observe(e);
+}
+document.addEventListener(
+  'pointermove',
+  e => {
+    if (RM2.matches || e.pointerType !== 'mouse') return;
+    const c = e.target.closest('.tl2');
+    if (!c) return;
+    const r = c.getBoundingClientRect(),
+      x = (e.clientX - r.left) / r.width - 0.5,
+      y = (e.clientY - r.top) / r.height - 0.5;
+    c.style.setProperty('--rx', `${(-y * 8).toFixed(2)}deg`);
+    c.style.setProperty('--ry', `${(x * 10).toFixed(2)}deg`);
+    c.style.setProperty('--gx', `${((x + 0.5) * 100).toFixed(1)}%`);
+    c.style.setProperty('--gy', `${((y + 0.5) * 100).toFixed(1)}%`);
+  },
+  { passive: true },
+);
+document.addEventListener(
+  'pointerout',
+  e => {
+    const c = e.target.closest?.('.tl2');
+    if (c && !c.contains(e.relatedTarget)) {
+      c.style.removeProperty('--rx');
+      c.style.removeProperty('--ry');
+    }
+  },
+  { passive: true },
+);
+addEventListener(
+  'scroll',
+  () => {
+    if (RM2.matches) return;
+    const v = document.querySelector('.hv2');
+    if (v)
+      v.style.transform = `translate3d(0,${(scrollY * 0.35).toFixed(1)}px,0) scale(${(1.06 + scrollY * 0.0002).toFixed(4)})`;
+  },
+  { passive: true },
+);

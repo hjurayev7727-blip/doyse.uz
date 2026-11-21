@@ -1,144 +1,870 @@
 /* 17.11 (egasi 6-poll): kirgan foydalanuvchi sahifalari WOW tilida (wow17 bilan bir xil): krem qog'oz, zich qora sarlavha + sariq marker,
    3D Doysecha, qog'oz varaqlar. Faqat html.w18on (kirgan) holatida. Shriftlar — wow17.css (Dg17, Ds17, Dh17). */
-html.w18on{--w18p:#FBF8F0;--w18s:#FFFEFA;--w18m:#EFD9A0;--w18i:#111;--w18r:#E2D9C3;--w18y:#F5B400;--w18lift:0 1px 0 rgba(17,17,17,.07),0 14px 22px -14px rgba(70,45,0,.42)}
-html.w18on body{background:var(--w18p)}
-.w18{display:flex;flex-direction:column;gap:22px;padding:8px 0 40px;color:var(--w18i)}
+html.w18on {
+  --w18p: #fbf8f0;
+  --w18s: #fffefa;
+  --w18m: #efd9a0;
+  --w18i: #111;
+  --w18r: #e2d9c3;
+  --w18y: #f5b400;
+  --w18lift: 0 1px 0 rgba(17, 17, 17, 0.07), 0 14px 22px -14px rgba(70, 45, 0, 0.42);
+}
+html.w18on body {
+  background: var(--w18p);
+}
+.w18 {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 8px 0 40px;
+  color: var(--w18i);
+}
 
 /* sarlavha: chapda katta zich sarlavha + sariq marker, o'ngda 3D Doysecha */
-.w18h{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:16px;margin:4px 0 18px}
-.w18h h1{font:800 clamp(2.1rem,5.4vw,4.4rem)/.92 Dg17,system-ui,sans-serif;font-stretch:75%;letter-spacing:-.02em;margin:0;color:var(--w18i)}
-.w18h h1 em{font:italic 400 1.04em/.95 Ds17,"Times New Roman",serif;letter-spacing:-.02em;padding:0 .1em 0 .04em;-webkit-box-decoration-break:clone;box-decoration-break:clone;
- background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M2 8C40 3 120 7 198 4L199 33C150 38 60 34 1 37Z' fill='%23F5B400'/%3E%3C/svg%3E") no-repeat 0 72%/100% 60%}
-.w18dc{width:clamp(110px,16vw,220px);height:auto;filter:drop-shadow(0 14px 14px rgba(70,45,0,.22))}
-.w18home .w18dc{width:clamp(130px,19vw,260px)}
-.w18tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.w18tags span{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;background:#FFE680;font:600 1.15rem/1 Dh17,cursive;transform:rotate(-1deg);box-shadow:1px 8px 10px -8px rgba(70,45,0,.5)}
-.w18tags span:nth-child(2){transform:rotate(1.2deg);background:var(--w18s)}.w18tags span:nth-child(3){transform:rotate(-.6deg);background:var(--w18m)}
-.w18tags svg{width:16px;height:16px}
+.w18h {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 16px;
+  margin: 4px 0 18px;
+}
+.w18h h1 {
+  font:
+    800 clamp(2.1rem, 5.4vw, 4.4rem) / 0.92 Dg17,
+    system-ui,
+    sans-serif;
+  font-stretch: 75%;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: var(--w18i);
+}
+.w18h h1 em {
+  font:
+    italic 400 1.04em / 0.95 Ds17,
+    'Times New Roman',
+    serif;
+  letter-spacing: -0.02em;
+  padding: 0 0.1em 0 0.04em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M2 8C40 3 120 7 198 4L199 33C150 38 60 34 1 37Z' fill='%23F5B400'/%3E%3C/svg%3E")
+    no-repeat 0 72% / 100% 60%;
+}
+.w18dc {
+  width: clamp(110px, 16vw, 220px);
+  height: auto;
+  filter: drop-shadow(0 14px 14px rgba(70, 45, 0, 0.22));
+}
+.w18home .w18dc {
+  width: clamp(130px, 19vw, 260px);
+}
+.w18tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.w18tags span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  background: #ffe680;
+  font:
+    600 1.15rem / 1 Dh17,
+    cursive;
+  transform: rotate(-1deg);
+  box-shadow: 1px 8px 10px -8px rgba(70, 45, 0, 0.5);
+}
+.w18tags span:nth-child(2) {
+  transform: rotate(1.2deg);
+  background: var(--w18s);
+}
+.w18tags span:nth-child(3) {
+  transform: rotate(-0.6deg);
+  background: var(--w18m);
+}
+.w18tags svg {
+  width: 16px;
+  height: 16px;
+}
 
 /* qog'oz varaq */
-.w18sh{position:relative;display:block;background:var(--w18s);border-radius:4px;box-shadow:var(--w18lift);padding:22px 22px 20px;color:var(--w18i);text-decoration:none}
-.w18sh header{font:700 .78rem/1 "Times New Roman",Times,serif;letter-spacing:.14em;padding-bottom:10px;margin-bottom:12px;border-bottom:1.5px solid var(--w18i)}
-.w18sh h2{font:800 clamp(1.4rem,2.6vw,2rem)/1.05 Dg17,system-ui,sans-serif;font-stretch:80%;margin:0 0 8px}
-.w18sh p{margin:0 0 14px;color:#4A463E;font-size:1rem;line-height:1.45}
-.w18tab{position:absolute;top:-14px;left:18px;padding:5px 12px 6px;background:var(--w18m);border-radius:6px 6px 0 0;font:700 .8rem/1 Dg17,system-ui,sans-serif}
-.w18clip{position:absolute;top:-12px;right:26px;width:18px;height:44px;border:3px solid #9A9A9A;border-radius:10px;border-bottom-color:transparent}
-.w18task{border-left:6px solid var(--w18y)}
-.w18task h2{font-size:clamp(1.7rem,3.4vw,2.6rem)}
-.w18b{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;background:var(--w18i);color:#fff !important;border-radius:999px;font:700 1rem/1 Dg17,system-ui,sans-serif;text-decoration:none;border:0}
-.w18b svg{width:16px;height:16px}
-.w18bw{background:transparent;color:var(--w18i) !important;padding:0;min-height:0;text-decoration:underline;text-underline-offset:4px}
-.w18two{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:10px}
-.w18meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
-.w18cta{display:flex;flex-wrap:wrap;gap:10px}
-.w18cta a{min-height:46px}
-.w18kz{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:start}
-.w18kzi{display:block;width:120px;aspect-ratio:3/4;border-radius:3px;background:var(--im,linear-gradient(135deg,#FFE7A3,#F5B400)) center/cover;box-shadow:0 6px 10px -6px rgba(0,0,0,.35);transform:rotate(-2deg)}
-@media (max-width:760px){.w18two{grid-template-columns:1fr}.w18h{grid-template-columns:1fr auto}.w18kz{grid-template-columns:84px 1fr}.w18kzi{width:84px}.w18sh{padding:18px 16px}}
+.w18sh {
+  position: relative;
+  display: block;
+  background: var(--w18s);
+  border-radius: 4px;
+  box-shadow: var(--w18lift);
+  padding: 22px 22px 20px;
+  color: var(--w18i);
+  text-decoration: none;
+}
+.w18sh header {
+  font:
+    700 0.78rem / 1 'Times New Roman',
+    Times,
+    serif;
+  letter-spacing: 0.14em;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 1.5px solid var(--w18i);
+}
+.w18sh h2 {
+  font:
+    800 clamp(1.4rem, 2.6vw, 2rem) / 1.05 Dg17,
+    system-ui,
+    sans-serif;
+  font-stretch: 80%;
+  margin: 0 0 8px;
+}
+.w18sh p {
+  margin: 0 0 14px;
+  color: #4a463e;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+.w18tab {
+  position: absolute;
+  top: -14px;
+  left: 18px;
+  padding: 5px 12px 6px;
+  background: var(--w18m);
+  border-radius: 6px 6px 0 0;
+  font:
+    700 0.8rem / 1 Dg17,
+    system-ui,
+    sans-serif;
+}
+.w18clip {
+  position: absolute;
+  top: -12px;
+  right: 26px;
+  width: 18px;
+  height: 44px;
+  border: 3px solid #9a9a9a;
+  border-radius: 10px;
+  border-bottom-color: transparent;
+}
+.w18task {
+  border-left: 6px solid var(--w18y);
+}
+.w18task h2 {
+  font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+}
+.w18b {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 24px;
+  background: var(--w18i);
+  color: #fff !important;
+  border-radius: 999px;
+  font:
+    700 1rem / 1 Dg17,
+    system-ui,
+    sans-serif;
+  text-decoration: none;
+  border: 0;
+}
+.w18b svg {
+  width: 16px;
+  height: 16px;
+}
+.w18bw {
+  background: transparent;
+  color: var(--w18i) !important;
+  padding: 0;
+  min-height: 0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.w18two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  margin-top: 10px;
+}
+.w18meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+.w18cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.w18cta a {
+  min-height: 46px;
+}
+.w18kz {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+.w18kzi {
+  display: block;
+  width: 120px;
+  aspect-ratio: 3 / 4;
+  border-radius: 3px;
+  background: var(--im, linear-gradient(135deg, #ffe7a3, #f5b400)) center / cover;
+  box-shadow: 0 6px 10px -6px rgba(0, 0, 0, 0.35);
+  transform: rotate(-2deg);
+}
+@media (max-width: 760px) {
+  .w18two {
+    grid-template-columns: 1fr;
+  }
+  .w18h {
+    grid-template-columns: 1fr auto;
+  }
+  .w18kz {
+    grid-template-columns: 84px 1fr;
+  }
+  .w18kzi {
+    width: 84px;
+  }
+  .w18sh {
+    padding: 18px 16px;
+  }
+}
 
 /* boshqa sahifalar: eski 2D sahnalar, takroriy sarlavhalar va Shaffoflik yashiriladi */
-html[data-w18=talaba] .dsy-rm{display:none}
-html[data-w18=talaba] .dsy-stage{grid-template-columns:minmax(0,1fr) !important;min-height:0 !important;background:var(--w18s) !important;box-shadow:var(--w18lift) !important;border:0 !important}
-html[data-w18=abituriyent] .o3bg{display:none}
-html[data-w18=abituriyent] .ab-hero{background:var(--w18s) !important;box-shadow:var(--w18lift) !important;min-height:0 !important}
-html[data-w18=ekspert] .ak2-hd h1,html[data-w18=profil] header.rh4>h1{display:none}
-html[data-w18=profil] .rw10,html[data-w18=profil] #s9-fan{display:none}
-html[data-w18]:not([data-w18=""]) .pgb17{display:none}   /* 19.11: bo'sh data-w18="" ham mos kelib, 17.11 bannerlari kirganlarga umuman ko'rinmasdi */
-html[data-w18=ekspert] .ak2-grid{display:grid}
+html[data-w18='talaba'] .dsy-rm {
+  display: none;
+}
+html[data-w18='talaba'] .dsy-stage {
+  grid-template-columns: minmax(0, 1fr) !important;
+  min-height: 0 !important;
+  background: var(--w18s) !important;
+  box-shadow: var(--w18lift) !important;
+  border: 0 !important;
+}
+html[data-w18='abituriyent'] .o3bg {
+  display: none;
+}
+html[data-w18='abituriyent'] .ab-hero {
+  background: var(--w18s) !important;
+  box-shadow: var(--w18lift) !important;
+  min-height: 0 !important;
+}
+html[data-w18='ekspert'] .ak2-hd h1,
+html[data-w18='profil'] header.rh4 > h1 {
+  display: none;
+}
+html[data-w18='profil'] .rw10,
+html[data-w18='profil'] #s9-fan {
+  display: none;
+}
+html[data-w18]:not([data-w18='']) .pgb17 {
+  display: none;
+} /* 19.11: bo'sh data-w18="" ham mos kelib, 17.11 bannerlari kirganlarga umuman ko'rinmasdi */
+html[data-w18='ekspert'] .ak2-grid {
+  display: grid;
+}
 /* reyting: fan filtri bitta gorizontal qatorda — jadval darhol ko'rinadi */
-html[data-w18=reyting] #vw .fc2{display:flex !important;flex-direction:row !important;flex-wrap:nowrap !important;max-height:none !important;overflow-x:auto;gap:6px;padding-bottom:6px;scrollbar-width:thin}
-html[data-w18=reyting] #vw .fc2 .fch{flex:none !important;width:auto !important;white-space:nowrap}
+html[data-w18='reyting'] #vw .fc2 {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  max-height: none !important;
+  overflow-x: auto;
+  gap: 6px;
+  padding-bottom: 6px;
+  scrollbar-width: thin;
+}
+html[data-w18='reyting'] #vw .fc2 .fch {
+  flex: none !important;
+  width: auto !important;
+  white-space: nowrap;
+}
 /* sayt qatlamlari (ios26/glass) h1/h2/em shriftini !important bilan bosadi — WOW shriftlari ustun tursin */
-html.w18on #vw .w18h h1{font-family:Dg17,system-ui,sans-serif !important;font-weight:800 !important;font-stretch:75% !important;font-size:clamp(2.1rem,5.4vw,4.4rem) !important;line-height:.92 !important;letter-spacing:-.02em !important}
-html.w18on #vw .w18h h1 em{font-family:Ds17,"Times New Roman",serif !important;font-style:italic !important;font-weight:400 !important;font-stretch:100% !important;
- background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M2 8C40 3 120 7 198 4L199 33C150 38 60 34 1 37Z' fill='%23F5B400'/%3E%3C/svg%3E") no-repeat 0 72%/100% 60% !important;color:var(--w18i) !important}
-html.w18on #vw .w18sh h2{font-family:Dg17,system-ui,sans-serif !important;font-weight:800 !important;font-stretch:80% !important}
-html.w18on #vw .w18sh header{font-family:"Times New Roman",Times,serif !important}
-html.w18on #vw .w18tags span{font-family:Dh17,cursive !important;font-weight:600 !important;font-size:1.2rem !important}
-html.w18on #vw .w18b,html.w18on #vw .w18tab{font-family:Dg17,system-ui,sans-serif !important;font-weight:700 !important}
+html.w18on #vw .w18h h1 {
+  font-family: Dg17, system-ui, sans-serif !important;
+  font-weight: 800 !important;
+  font-stretch: 75% !important;
+  font-size: clamp(2.1rem, 5.4vw, 4.4rem) !important;
+  line-height: 0.92 !important;
+  letter-spacing: -0.02em !important;
+}
+html.w18on #vw .w18h h1 em {
+  font-family: Ds17, 'Times New Roman', serif !important;
+  font-style: italic !important;
+  font-weight: 400 !important;
+  font-stretch: 100% !important;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M2 8C40 3 120 7 198 4L199 33C150 38 60 34 1 37Z' fill='%23F5B400'/%3E%3C/svg%3E")
+    no-repeat 0 72% / 100% 60% !important;
+  color: var(--w18i) !important;
+}
+html.w18on #vw .w18sh h2 {
+  font-family: Dg17, system-ui, sans-serif !important;
+  font-weight: 800 !important;
+  font-stretch: 80% !important;
+}
+html.w18on #vw .w18sh header {
+  font-family: 'Times New Roman', Times, serif !important;
+}
+html.w18on #vw .w18tags span {
+  font-family: Dh17, cursive !important;
+  font-weight: 600 !important;
+  font-size: 1.2rem !important;
+}
+html.w18on #vw .w18b,
+html.w18on #vw .w18tab {
+  font-family: Dg17, system-ui, sans-serif !important;
+  font-weight: 700 !important;
+}
 /* glass.css @layer lg shriftni `font-family: var(--f-sys) !important` bilan bosadi (qatlamdagi !important ustun) — o'zgaruvchining o'zini almashtiramiz */
-html.w18on #vw .w18h h1,html.w18on #vw .w18sh h2,html.w18on #vw .w18b,html.w18on #vw .w18tab{--f-sys:Dg17,system-ui,sans-serif}
-html.w18on #vw .w18h h1 em{--f-sys:Ds17,"Times New Roman",serif}
-html.w18on #vw .w18sh header{--f-sys:"Times New Roman",Times,serif}
-html.w18on #vw .w18tags span{--f-sys:Dh17,cursive}
-html[data-w18=reyting] #vw .fc2{align-items:center !important;height:auto !important}
-html[data-w18=reyting] #vw .fc2 .fch{height:auto !important;min-height:38px !important;padding:6px 14px !important;border-radius:999px !important;aspect-ratio:auto !important}
+html.w18on #vw .w18h h1,
+html.w18on #vw .w18sh h2,
+html.w18on #vw .w18b,
+html.w18on #vw .w18tab {
+  --f-sys: Dg17, system-ui, sans-serif;
+}
+html.w18on #vw .w18h h1 em {
+  --f-sys: Ds17, 'Times New Roman', serif;
+}
+html.w18on #vw .w18sh header {
+  --f-sys: 'Times New Roman', Times, serif;
+}
+html.w18on #vw .w18tags span {
+  --f-sys: Dh17, cursive;
+}
+html[data-w18='reyting'] #vw .fc2 {
+  align-items: center !important;
+  height: auto !important;
+}
+html[data-w18='reyting'] #vw .fc2 .fch {
+  height: auto !important;
+  min-height: 38px !important;
+  padding: 6px 14px !important;
+  border-radius: 999px !important;
+  aspect-ratio: auto !important;
+}
 
 /* ---------- 17.11 kech: Mini App tili saytda (apps/telegram/src/m6.css dan) — oq karta, 2px qora hoshiya, «qadam» soya, sariq vazifa kartasi ---------- */
-html.w18on{--m18i:#111;--m18y:#F5B400;--m18l:#FFE7A3;--m18w:#fff;--m18mu:#5B574F;--m18line:#E6E1D6}
-.m18home{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:12px 0 40px;max-width:1100px;margin:0 auto}
-.m18home>.m18greet,.m18home>.m18hero{grid-column:1/-1}
-.m18home>.m18two{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.m18,.m18hero,.m18greet{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:6px;padding:18px 20px;border:2px solid var(--m18i);border-radius:22px;background:var(--m18w);box-shadow:0 4px 0 var(--m18i);color:var(--m18i);text-decoration:none;transition:transform .12s,box-shadow .12s}
-a.m18:hover,.m18btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--m18i)}
-a.m18:active,.m18btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--m18i)}
-.m18greet{min-height:clamp(170px,22vw,250px);justify-content:center;background:linear-gradient(90deg,#FFF8E7 30%,rgba(255,248,231,0) 62%),var(--im) right center/cover no-repeat,var(--m18l)}
-.m18greet.tun{background:linear-gradient(90deg,#141B33 30%,rgba(20,27,51,0) 62%),var(--im) right center/cover no-repeat,#141B33;color:#fff}
-.m18greet>div{max-width:52%;display:flex;flex-direction:column;gap:6px}
-.m18greet b{font:800 clamp(1.8rem,3.6vw,2.8rem)/1.05 Dg17,system-ui,sans-serif;font-stretch:80%}
-.m18greet span{font-weight:600;opacity:.75}
-.m18tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.m18tags span{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:2px solid var(--m18i);border-radius:999px;background:var(--m18w);color:var(--m18i);font-weight:800;opacity:1}
-.m18tags svg,.m18pill svg{width:16px;height:16px}
-.m18hero{background:var(--m18y);gap:14px;padding:22px 24px}
-.m18row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
-.m18k{font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
-.m18big{display:block;font:800 clamp(2.2rem,4.4vw,3.4rem)/1 Dg17,system-ui,sans-serif;font-stretch:80%;margin:4px 0}
-.m18sm{font-size:.95rem;font-weight:700;opacity:.8}
-.m18pill{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:var(--m18w);border:2px solid var(--m18i);font-weight:800;white-space:nowrap}
-.m18path{position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:4px;padding-top:58px}
-.m18path::before{content:"";position:absolute;left:10px;right:24px;bottom:11px;border-top:3px dashed rgba(17,17,17,.45)}
-.m18stw{position:relative;display:flex;justify-content:center}
-.m18st{position:relative;display:block;width:24px;height:24px;border-radius:50%;background:var(--m18w);border:3px solid var(--m18i)}
-.m18st.on{background:var(--m18i)}
-.m18walk{position:absolute;bottom:calc(100% + 2px);left:50%;transform:translateX(-50%);width:62px;height:auto;animation:m18w 1.6s ease-in-out infinite;pointer-events:none}
-@keyframes m18w{50%{transform:translate(-50%,-5px)}}
-.m18chest svg{width:30px;height:30px}
-.m18btn{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:999px;background:var(--m18i);color:#fff !important;font:800 1.1rem/1 Dg17,system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 0 rgba(0,0,0,.35)}
-.m18pt{min-height:150px;padding-right:110px}
-.m18pt b{font:800 1.4rem/1.1 Dg17,system-ui,sans-serif}
-.m18pt b.m18n{font-size:2.6rem}
-.m18pi{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:84px;height:84px;border-radius:18px;background:var(--im) center/cover no-repeat}
-.m18pi.m18md{border-radius:50%}
-.m18kz{grid-column:1/-1;flex-direction:row;align-items:center;gap:18px;background:#FFF8E7}
-.m18kz b{display:block;font:800 1.5rem/1.15 Dg17,system-ui,sans-serif;margin:4px 0}
-@media (max-width:760px){.m18home{grid-template-columns:1fr}.m18home>.m18two{grid-template-columns:1fr}.m18greet>div{max-width:64%}.m18pt{padding-right:96px}.m18walk{width:46px}.m18st{width:18px;height:18px}}
-@media (prefers-reduced-motion:reduce){.m18walk{animation:none}}
+html.w18on {
+  --m18i: #111;
+  --m18y: #f5b400;
+  --m18l: #ffe7a3;
+  --m18w: #fff;
+  --m18mu: #5b574f;
+  --m18line: #e6e1d6;
+}
+.m18home {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  padding: 12px 0 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.m18home > .m18greet,
+.m18home > .m18hero {
+  grid-column: 1 / -1;
+}
+.m18home > .m18two {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.m18,
+.m18hero,
+.m18greet {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px 20px;
+  border: 2px solid var(--m18i);
+  border-radius: 22px;
+  background: var(--m18w);
+  box-shadow: 0 4px 0 var(--m18i);
+  color: var(--m18i);
+  text-decoration: none;
+  transition:
+    transform 0.12s,
+    box-shadow 0.12s;
+}
+a.m18:hover,
+.m18btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 var(--m18i);
+}
+a.m18:active,
+.m18btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--m18i);
+}
+.m18greet {
+  min-height: clamp(170px, 22vw, 250px);
+  justify-content: center;
+  background:
+    linear-gradient(90deg, #fff8e7 30%, rgba(255, 248, 231, 0) 62%),
+    var(--im) right center / cover no-repeat,
+    var(--m18l);
+}
+.m18greet.tun {
+  background:
+    linear-gradient(90deg, #141b33 30%, rgba(20, 27, 51, 0) 62%),
+    var(--im) right center / cover no-repeat,
+    #141b33;
+  color: #fff;
+}
+.m18greet > div {
+  max-width: 52%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.m18greet b {
+  font:
+    800 clamp(1.8rem, 3.6vw, 2.8rem) / 1.05 Dg17,
+    system-ui,
+    sans-serif;
+  font-stretch: 80%;
+}
+.m18greet span {
+  font-weight: 600;
+  opacity: 0.75;
+}
+.m18tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+.m18tags span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 2px solid var(--m18i);
+  border-radius: 999px;
+  background: var(--m18w);
+  color: var(--m18i);
+  font-weight: 800;
+  opacity: 1;
+}
+.m18tags svg,
+.m18pill svg {
+  width: 16px;
+  height: 16px;
+}
+.m18hero {
+  background: var(--m18y);
+  gap: 14px;
+  padding: 22px 24px;
+}
+.m18row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+.m18k {
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+.m18big {
+  display: block;
+  font:
+    800 clamp(2.2rem, 4.4vw, 3.4rem) / 1 Dg17,
+    system-ui,
+    sans-serif;
+  font-stretch: 80%;
+  margin: 4px 0;
+}
+.m18sm {
+  font-size: 0.95rem;
+  font-weight: 700;
+  opacity: 0.8;
+}
+.m18pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--m18w);
+  border: 2px solid var(--m18i);
+  font-weight: 800;
+  white-space: nowrap;
+}
+.m18path {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 4px;
+  padding-top: 58px;
+}
+.m18path::before {
+  content: '';
+  position: absolute;
+  left: 10px;
+  right: 24px;
+  bottom: 11px;
+  border-top: 3px dashed rgba(17, 17, 17, 0.45);
+}
+.m18stw {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+.m18st {
+  position: relative;
+  display: block;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--m18w);
+  border: 3px solid var(--m18i);
+}
+.m18st.on {
+  background: var(--m18i);
+}
+.m18walk {
+  position: absolute;
+  bottom: calc(100% + 2px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 62px;
+  height: auto;
+  animation: m18w 1.6s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes m18w {
+  50% {
+    transform: translate(-50%, -5px);
+  }
+}
+.m18chest svg {
+  width: 30px;
+  height: 30px;
+}
+.m18btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  border-radius: 999px;
+  background: var(--m18i);
+  color: #fff !important;
+  font:
+    800 1.1rem / 1 Dg17,
+    system-ui,
+    sans-serif;
+  text-decoration: none;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.35);
+}
+.m18pt {
+  min-height: 150px;
+  padding-right: 110px;
+}
+.m18pt b {
+  font:
+    800 1.4rem / 1.1 Dg17,
+    system-ui,
+    sans-serif;
+}
+.m18pt b.m18n {
+  font-size: 2.6rem;
+}
+.m18pi {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 84px;
+  height: 84px;
+  border-radius: 18px;
+  background: var(--im) center / cover no-repeat;
+}
+.m18pi.m18md {
+  border-radius: 50%;
+}
+.m18kz {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+  gap: 18px;
+  background: #fff8e7;
+}
+.m18kz b {
+  display: block;
+  font:
+    800 1.5rem / 1.15 Dg17,
+    system-ui,
+    sans-serif;
+  margin: 4px 0;
+}
+@media (max-width: 760px) {
+  .m18home {
+    grid-template-columns: 1fr;
+  }
+  .m18home > .m18two {
+    grid-template-columns: 1fr;
+  }
+  .m18greet > div {
+    max-width: 64%;
+  }
+  .m18pt {
+    padding-right: 96px;
+  }
+  .m18walk {
+    width: 46px;
+  }
+  .m18st {
+    width: 18px;
+    height: 18px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .m18walk {
+    animation: none;
+  }
+}
 /* glass @layer lg shriftni var(--f-sys) bilan bosadi */
-html.w18on #vw .m18greet b,html.w18on #vw .m18big,html.w18on #vw .m18pt b,html.w18on #vw .m18kz b,html.w18on #vw .m18btn{--f-sys:Dg17,system-ui,sans-serif;font-family:Dg17,system-ui,sans-serif !important}
+html.w18on #vw .m18greet b,
+html.w18on #vw .m18big,
+html.w18on #vw .m18pt b,
+html.w18on #vw .m18kz b,
+html.w18on #vw .m18btn {
+  --f-sys: Dg17, system-ui, sans-serif;
+  font-family: Dg17, system-ui, sans-serif !important;
+}
 
 /* boshqa sahifalardagi kartalar ham Mini App kartasi kabi */
-html.w18on #vw .dsy-card,html.w18on #vw .ab-hero,html.w18on #vw .ab-sec .ab-cd,html.w18on #vw .sb4x,html.w18on #vw .stu-card,html.w18on #vw .ak2-grid>*,html.w18on #vw .cd.gl{
- border:2px solid var(--m18i) !important;border-radius:20px !important;box-shadow:0 4px 0 var(--m18i) !important;background:var(--m18w) !important;backdrop-filter:none !important;-webkit-backdrop-filter:none !important}
-html[data-w18=talaba] #vw .dsy-stage{border:0 !important;box-shadow:none !important;background:transparent !important;padding:0 !important}
+html.w18on #vw .dsy-card,
+html.w18on #vw .ab-hero,
+html.w18on #vw .ab-sec .ab-cd,
+html.w18on #vw .sb4x,
+html.w18on #vw .stu-card,
+html.w18on #vw .ak2-grid > *,
+html.w18on #vw .cd.gl {
+  border: 2px solid var(--m18i) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 4px 0 var(--m18i) !important;
+  background: var(--m18w) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+html[data-w18='talaba'] #vw .dsy-stage {
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+}
 
 /* 20.11 (24-poll 14–19): sodda Profil — oq karta, ro'yxat qatorlari */
-#vw .pr20{display:flex;gap:18px;align-items:center;padding:22px !important}
-#vw .pr20>div{flex:1;min-width:0}
-#vw .pf10 .sb4x.s9{padding:18px 22px !important}#vw .pf10 .s9 .kt3 h2{margin:0 0 4px;font-size:1.25rem}
-#vw .pr20a .av{width:72px;height:72px;font-size:1.75rem}
-#vw .pr20 h2{margin:0;font-size:1.5rem;font-weight:800}
-#vw .pr20m{margin:2px 0 10px;color:var(--c-muted,#57534C);font-size:.9375rem}
-#vw .pr20c{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
-#vw .pr20c span{padding:5px 10px;border-radius:999px;background:rgba(245,180,0,.16);font-weight:700;font-size:.8125rem}
-#vw .pr20u{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;font-size:.875rem}
-#vw .pr20u i{height:10px;border-radius:5px;background:rgba(29,28,25,.1);overflow:hidden}#vw .pr20u s{display:block;height:100%;background:#F5B400;border-radius:5px}
-#vw .pr20u small{color:var(--c-muted,#57534C)}
-#vw .pr20l{display:flex;flex-direction:column}
-#vw .pr20r{display:flex;align-items:center;gap:10px;width:100%;padding:13px 4px;border:0;border-bottom:1px solid rgba(29,28,25,.1);background:none;color:inherit;font:inherit;text-align:left;text-decoration:none;cursor:pointer}
-#vw .pr20r:last-child{border-bottom:0}#vw .pr20r b{flex:1;font-weight:700}#vw .pr20r small{color:var(--c-muted,#57534C);font-size:.8125rem}#vw .pr20r span{opacity:.4;font-size:1.25rem}
-#vw .pr20r[data-logout]{color:#B4231B}
-#vw .pr20g{display:flex;align-items:center;gap:12px;padding:12px 4px;border-bottom:1px solid rgba(29,28,25,.1)}#vw .pr20g span{flex:1}#vw .pr20g b,#vw .pr20g small{display:block}#vw .pr20g small{color:var(--c-muted,#57534C);font-size:.8125rem}
-#vw .pr20l .yng-row{border:0;border-bottom:1px solid rgba(29,28,25,.1);border-radius:0;padding:12px 4px}#vw .pr20l .yng-row:last-of-type{border-bottom:0}
-@media (max-width:560px){#vw .pr20{padding:16px !important;gap:12px;align-items:flex-start}#vw .pr20a .av{width:52px;height:52px;font-size:1.25rem}#vw .pr20u{grid-template-columns:1fr auto}#vw .pr20u i{grid-column:1/-1;grid-row:2}}
+#vw .pr20 {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  padding: 22px !important;
+}
+#vw .pr20 > div {
+  flex: 1;
+  min-width: 0;
+}
+#vw .pf10 .sb4x.s9 {
+  padding: 18px 22px !important;
+}
+#vw .pf10 .s9 .kt3 h2 {
+  margin: 0 0 4px;
+  font-size: 1.25rem;
+}
+#vw .pr20a .av {
+  width: 72px;
+  height: 72px;
+  font-size: 1.75rem;
+}
+#vw .pr20 h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+#vw .pr20m {
+  margin: 2px 0 10px;
+  color: var(--c-muted, #57534c);
+  font-size: 0.9375rem;
+}
+#vw .pr20c {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+#vw .pr20c span {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(245, 180, 0, 0.16);
+  font-weight: 700;
+  font-size: 0.8125rem;
+}
+#vw .pr20u {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 10px;
+  align-items: center;
+  font-size: 0.875rem;
+}
+#vw .pr20u i {
+  height: 10px;
+  border-radius: 5px;
+  background: rgba(29, 28, 25, 0.1);
+  overflow: hidden;
+}
+#vw .pr20u s {
+  display: block;
+  height: 100%;
+  background: #f5b400;
+  border-radius: 5px;
+}
+#vw .pr20u small {
+  color: var(--c-muted, #57534c);
+}
+#vw .pr20l {
+  display: flex;
+  flex-direction: column;
+}
+#vw .pr20r {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 13px 4px;
+  border: 0;
+  border-bottom: 1px solid rgba(29, 28, 25, 0.1);
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+#vw .pr20r:last-child {
+  border-bottom: 0;
+}
+#vw .pr20r b {
+  flex: 1;
+  font-weight: 700;
+}
+#vw .pr20r small {
+  color: var(--c-muted, #57534c);
+  font-size: 0.8125rem;
+}
+#vw .pr20r span {
+  opacity: 0.4;
+  font-size: 1.25rem;
+}
+#vw .pr20r[data-logout] {
+  color: #b4231b;
+}
+#vw .pr20g {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 4px;
+  border-bottom: 1px solid rgba(29, 28, 25, 0.1);
+}
+#vw .pr20g span {
+  flex: 1;
+}
+#vw .pr20g b,
+#vw .pr20g small {
+  display: block;
+}
+#vw .pr20g small {
+  color: var(--c-muted, #57534c);
+  font-size: 0.8125rem;
+}
+#vw .pr20l .yng-row {
+  border: 0;
+  border-bottom: 1px solid rgba(29, 28, 25, 0.1);
+  border-radius: 0;
+  padding: 12px 4px;
+}
+#vw .pr20l .yng-row:last-of-type {
+  border-bottom: 0;
+}
+@media (max-width: 560px) {
+  #vw .pr20 {
+    padding: 16px !important;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  #vw .pr20a .av {
+    width: 52px;
+    height: 52px;
+    font-size: 1.25rem;
+  }
+  #vw .pr20u {
+    grid-template-columns: 1fr auto;
+  }
+  #vw .pr20u i {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
 /* 20.11 (24-poll 1–4): Fanlar — 4 fan + «Hamma fanlar» bir qatorda */
-#vw .dsy-grid.dsy-g5{grid-template-columns:repeat(5,minmax(0,1fr))}
-#vw .dsy-all{justify-content:center}
-@media (max-width:860px){#vw .dsy-grid.dsy-g5{grid-template-columns:1fr 1fr}#vw .dsy-g5 .dsy-all{flex-direction:row;gap:12px;padding:12px 16px}#vw .dsy-g5 .dsy-all i{width:44px;height:44px;border-radius:14px}}
+#vw .dsy-grid.dsy-g5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+#vw .dsy-all {
+  justify-content: center;
+}
+@media (max-width: 860px) {
+  #vw .dsy-grid.dsy-g5 {
+    grid-template-columns: 1fr 1fr;
+  }
+  #vw .dsy-g5 .dsy-all {
+    flex-direction: row;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+  #vw .dsy-g5 .dsy-all i {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+  }
+}
 
 /* 20.11 (egasi polli): sahifa sarlavhasi bitta va ixcham — mascot kichik, mazmun birinchi ekranga ko'tariladi */
-.w18h{margin:0 0 12px}.w18h h1{font-size:clamp(1.9rem,3.6vw,2.9rem)}.w18dc{width:clamp(64px,7vw,96px)}.w18home .w18dc{width:clamp(130px,19vw,260px)}
+.w18h {
+  margin: 0 0 12px;
+}
+.w18h h1 {
+  font-size: clamp(1.9rem, 3.6vw, 2.9rem);
+}
+.w18dc {
+  width: clamp(64px, 7vw, 96px);
+}
+.w18home .w18dc {
+  width: clamp(130px, 19vw, 260px);
+}
 
 /* 20.11 (egasi polli): kartochka uslubi yagona — Narx tariflari va Reyting podiumi ham qora qalin hoshiyali (qog'oz fon va muhr saqlanadi) */
-html.w18on #vw .nk16{border:2px solid #1D1C19 !important;border-radius:20px !important;box-shadow:0 4px 0 #1D1C19 !important}
-html.w18on #vw .pod .pd{border:2px solid #1D1C19 !important;border-radius:20px !important;box-shadow:0 4px 0 #1D1C19 !important;background:#fff !important}
+html.w18on #vw .nk16 {
+  border: 2px solid #1d1c19 !important;
+  border-radius: 20px !important;
+  box-shadow: 0 4px 0 #1d1c19 !important;
+}
+html.w18on #vw .pod .pd {
+  border: 2px solid #1d1c19 !important;
+  border-radius: 20px !important;
+  box-shadow: 0 4px 0 #1d1c19 !important;
+  background: #fff !important;
+}

@@ -12,24 +12,56 @@ assert.equal(isFullName('А. И.'), false);
 assert.equal(isFullName(' '), false);
 
 const t = warnTexts();
-assert.ok(t.every(x => x.length <= 4096), 'Telegram limiti');
+assert.ok(
+  t.every(x => x.length <= 4096),
+  'Telegram limiti',
+);
 const ids = t.join('\n').match(/tg:\/\/user\?id=\d+/g);
 assert.equal(ids.length, KICK.length + WARN.length, 'hamma mention qilingan');
 
-function kv() { const m = new Map(); return { prepare(sql) { let a = []; const st = { bind(...x) { a = x; return st; }, async run() {
-  if (sql.startsWith('INSERT INTO kv')) { const k = sql.match(/'(dhn_\w+)'/)[1]; if (m.has(k)) return { meta: { changes: 0 } }; m.set(k, a[0]); return { meta: { changes: 1 } }; }
-  return { meta: { changes: 1 } }; } }; return st; } }; }
+function kv() {
+  const m = new Map();
+  return {
+    prepare(sql) {
+      let a = [];
+      const st = {
+        bind(...x) {
+          a = x;
+          return st;
+        },
+        async run() {
+          if (sql.startsWith('INSERT INTO kv')) {
+            const k = sql.match(/'(dhn_\w+)'/)[1];
+            if (m.has(k)) return { meta: { changes: 0 } };
+            m.set(k, a[0]);
+            return { meta: { changes: 1 } };
+          }
+          return { meta: { changes: 1 } };
+        },
+      };
+      return st;
+    },
+  };
+}
 
-const [k1, k2, k3] = KICK, [w1, w2] = WARN;
+const [k1, k2, k3] = KICK,
+  [w1, w2] = WARN;
 const users = {
-  [k1[0]]: { status: 'member', user: { first_name: 'Ali', last_name: 'Valiyev' } },   // to'g'irlagan — qoladi
-  [k2[0]]: { status: 'member', user: { first_name: k2[1] } },                       // o'zgarmagan — chiqadi
-  [k3[0]]: { status: 'left', user: {} },                                            // allaqachon chiqqan
-  [w1[0]]: { status: 'member', user: { first_name: w1[1] } },                       // shubhali, o'zgarmagan — chiqadi
-  [w2[0]]: { status: 'member', user: { first_name: 'Yangi', last_name: 'Ism' } }     // shubhali, o'zgartirgan — qoladi
+  [k1[0]]: { status: 'member', user: { first_name: 'Ali', last_name: 'Valiyev' } }, // to'g'irlagan — qoladi
+  [k2[0]]: { status: 'member', user: { first_name: k2[1] } }, // o'zgarmagan — chiqadi
+  [k3[0]]: { status: 'left', user: {} }, // allaqachon chiqqan
+  [w1[0]]: { status: 'member', user: { first_name: w1[1] } }, // shubhali, o'zgarmagan — chiqadi
+  [w2[0]]: { status: 'member', user: { first_name: 'Yangi', last_name: 'Ism' } }, // shubhali, o'zgartirgan — qoladi
 };
 const calls = [];
-const tgApi = async (m, p) => { calls.push([m, p.user_id]); if (m === 'getChatMember') return users[p.user_id] ? { ok: true, result: users[p.user_id] } : { ok: true, result: { status: 'member', user: { first_name: 'Ali', last_name: 'Valiyev' } } }; return { ok: true }; };
+const tgApi = async (m, p) => {
+  calls.push([m, p.user_id]);
+  if (m === 'getChatMember')
+    return users[p.user_id]
+      ? { ok: true, result: users[p.user_id] }
+      : { ok: true, result: { status: 'member', user: { first_name: 'Ali', last_name: 'Valiyev' } } };
+  return { ok: true };
+};
 assert.equal(await kickJob({ db: kv(), tgApi, now: 1, day: '2026-10-13' }), null, 'boshqa kunda ishlamaydi');
 const db = kv();
 const rep = await kickJob({ db, tgApi, now: 1, day: '2026-10-12' });

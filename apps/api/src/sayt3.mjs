@@ -22,84 +22,205 @@ import { wkey, liveOpen, MIN_Q, score100, idle } from './jonli.mjs';
 import { openRoomOf } from './room.mjs';
 import { PU, NARX, SERIYA, fresh, acc, activate, answer, report, mistakes } from './shoh.mjs';
 import { whoAuth, premiumOf, extPrem } from './premium.mjs';
-import { cleanChain, teamsOf, total, zfresh, sync, zhit, zpu, stageDone, advance, tick, hard, row, HIT_MAX } from './zanjir.mjs';
+import {
+  cleanChain,
+  teamsOf,
+  total,
+  zfresh,
+  sync,
+  zhit,
+  zpu,
+  stageDone,
+  advance,
+  tick,
+  hard,
+  row,
+  HIT_MAX,
+} from './zanjir.mjs';
 
-const MIN = 60e3, DAY = 864e5;
-export const parse = s => { try { return JSON.parse(s); } catch { return null; } };
-export const kvRange = async (S, pre) => (await S.db.prepare('SELECT k, v FROM kv WHERE k >= ? AND k < ?').bind(pre, pre + '￿').all()).results;
-const rid = n => [...crypto.getRandomValues(new Uint8Array(n))].map(x => 'abcdefghjkmnpqrstuvwxyz23456789'[x % 31]).join('');
-const str = (v, n) => String(v ?? '').replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, n);
+const MIN = 60e3,
+  DAY = 864e5;
+export const parse = s => {
+  try {
+    return JSON.parse(s);
+  } catch {
+    return null;
+  }
+};
+export const kvRange = async (S, pre) =>
+  (
+    await S.db
+      .prepare('SELECT k, v FROM kv WHERE k >= ? AND k < ?')
+      .bind(pre, pre + '￿')
+      .all()
+  ).results;
+const rid = n =>
+  [...crypto.getRandomValues(new Uint8Array(n))].map(x => 'abcdefghjkmnpqrstuvwxyz23456789'[x % 31]).join('');
+const str = (v, n) =>
+  String(v ?? '')
+    .replace(/[\u0000-\u001f]/g, ' ')
+    .trim()
+    .slice(0, n);
 const optOf = u => parse(u?.opt || '{}') || {};
-const uid = v => String(v || '').replace(/^u-/, '').replace(/[^a-z0-9]/g, '').slice(0, 12);
+const uid = v =>
+  String(v || '')
+    .replace(/^u-/, '')
+    .replace(/[^a-z0-9]/g, '')
+    .slice(0, 12);
 const week = () => Math.floor((now() + 3 * DAY) / (7 * DAY));
-const r1 = c => c.rk ? Math.round(c.rs / c.rk * 10) / 10 : 0;
+const r1 = c => (c.rk ? Math.round((c.rs / c.rk) * 10) / 10 : 0);
 
 /* ---------- kim: talaba / Creator (= seminarchi ustoz, 114) / Premium ---------- */
 async function teacherOf(S, tg) {
   const u = await getUser(S, tg);
   // 16-poll (1): sayt admini ham saytda seminar ochadi — id '' → issueToken to'liq admin tokeni (Shtab paneli bilan bir xil huquq)
-  if (siteAdmin(S, tg, u)) return { id: '', name: u.name, groups: GROUPS.filter(g => g !== 'MEHMON' && !isArenaGr(g)) };   // 12.11 28-poll: fan arenalari (DHN, XOH…) sayt ro'yxatlarida yo'q — ular talaba profili guruhi, sinf emas
+  if (siteAdmin(S, tg, u)) return { id: '', name: u.name, groups: GROUPS.filter(g => g !== 'MEHMON' && !isArenaGr(g)) }; // 12.11 28-poll: fan arenalari (DHN, XOH…) sayt ro'yxatlarida yo'q — ular talaba profili guruhi, sinf emas
   if (!u || u.r !== 'w' || u.st !== 'ok' || u.blocked) return null;
   return (await S.get('tch', [])).find(x => x.id === optOf(u).tid && x.on !== 0) || null;
 }
 // 12.11 28-poll: ariza bilan tasdiqlangan ochiq ustoz (ust_<tg>) — mashq cheksiz, AI oyiga 20 (VIP — cheksiz). Universitet paneli, video va kazus huquqi bermaydi (ugTeacher)
-export async function ustOpen(S, tg) { const u = await S.get('ust_' + tg); return u && u.holat === 'ok' ? { vip: Number(u.vip_until) > now() ? 1 : 0 } : null; }
-export const ugTeacher = (S, tg) => teacherOf(S, tg), ugPremium = (S, tg) => premiumTg(S, tg);
+export async function ustOpen(S, tg) {
+  const u = await S.get('ust_' + tg);
+  return u && u.holat === 'ok' ? { vip: Number(u.vip_until) > now() ? 1 : 0 } : null;
+}
+export const ugTeacher = (S, tg) => teacherOf(S, tg),
+  ugPremium = (S, tg) => premiumTg(S, tg);
 // 24-poll (7-savol): bitta Premium — A+ obunasi saytdagi DOYSE Premium'ni ham ochadi. kv apr_<tg> = { until } — web.aplus 'home' javobidan yoziladi
-export const premiumOwn = (S, tg) => premiumTg(S, tg, true);   // faqat DOYSE o'zi bergani (A+ ga shu yuboriladi — aylana bo'lmasin)
+export const premiumOwn = (S, tg) => premiumTg(S, tg, true); // faqat DOYSE o'zi bergani (A+ ga shu yuboriladi — aylana bo'lmasin)
 // 12.11 28-poll: bitta qoida — sayt ham Mini App bilan bir xil hisoblaydi (premiumOf: obuna, imtiyozli kunlar, bepul guruh, sinov, VIP, A+); profilsiz akkaunt — VIP/A+
 async function premiumTg(S, tg, own = false) {
-  for (const e of await enrollments(S, tg)) for (const g of new Set([e.gr, e.sgr].filter(Boolean))) if ((await premiumOf(S, g, e.pk, own)).on) return true;   // fan guruhi va seminar guruhi (bepul guruh ikkalasida bo'lishi mumkin)
+  for (const e of await enrollments(S, tg))
+    for (const g of new Set([e.gr, e.sgr].filter(Boolean))) if ((await premiumOf(S, g, e.pk, own)).on) return true; // fan guruhi va seminar guruhi (bepul guruh ikkalasida bo'lishi mumkin)
   return !!(await extPrem(S, tg, own));
 }
-async function teacherScope(S, b) {   // sayt sessiyasi → Creator va uning guruhlari
-  const s = await who(S, b.token); if (!s) return { err: 'auth' };
-  const T = await teacherOf(S, s.tg); if (!T) return { err: 'noteacher' };
+async function teacherScope(S, b) {
+  // sayt sessiyasi → Creator va uning guruhlari
+  const s = await who(S, b.token);
+  if (!s) return { err: 'auth' };
+  const T = await teacherOf(S, s.tg);
+  if (!T) return { err: 'noteacher' };
   return { s, T };
 }
 
 /* ---------- o'ynalish, baho, jonli lenta ---------- */
 async function feedAdd(S, tg, it) {
-  const u = await getUser(S, tg), name = u && u.st === 'ok' && (u.r === 's' || u.r === 'w') ? str(u.name, 60) : '';
-  const F = (await S.get('feed')) || []; F.unshift({ n: name, ...it, t: now() }); await S.set('feed', F.slice(0, 30));
+  const u = await getUser(S, tg),
+    name = u && u.st === 'ok' && (u.r === 's' || u.r === 'w') ? str(u.name, 60) : '';
+  const F = (await S.get('feed')) || [];
+  F.unshift({ n: name, ...it, t: now() });
+  await S.set('feed', F.slice(0, 30));
   return name;
 }
 // web.result (sayt.mjs) har katalog natijasida chaqiradi
 export async function onPlay(S, g, tg, ok, n, wq) {
-  const k = 'op_' + g.id, c = (await S.get(k)) || { p: 0, rs: 0, rk: 0 }; c.p++; await S.set(k, c);
+  const k = 'op_' + g.id,
+    c = (await S.get(k)) || { p: 0, rs: 0, rk: 0 };
+  c.p++;
+  await S.set(k, c);
   const name = await feedAdd(S, tg, { id: g.id, title: g.title, type: g.type, ok, nn: n });
   await gtRecord(S, tg, name, g.id, ok, n, wq);
 }
-export async function jonli(S) {   // GET /api?action=jonli (60 s kesh)
-  const c = {}; for (const r of await kvRange(S, 'op_')) { const v = parse(r.v); if (v) c[r.k.slice(3)] = { p: v.p, r: r1(v), k: v.rk }; }
+export async function jonli(S) {
+  // GET /api?action=jonli (60 s kesh)
+  const c = {};
+  for (const r of await kvRange(S, 'op_')) {
+    const v = parse(r.v);
+    if (v) c[r.k.slice(3)] = { p: v.p, r: r1(v), k: v.rk };
+  }
   return { ok: 1, feed: (await S.get('feed')) || [], c };
 }
 
 /* ---------- foydalanuvchi o'yinlari: 12 tur (106) ---------- */
-export const UTYPES = ['quiz', 'tasnif', 'xotira', 'juft', 'tf', 'tartib', 'bosh', 'gildirak', 'anagram', 'kross', 'soz', 'guruh', 'millioner', 'norma', 'katak', 'quti', 'omad', 'bahs'];
+export const UTYPES = [
+  'quiz',
+  'tasnif',
+  'xotira',
+  'juft',
+  'tf',
+  'tartib',
+  'bosh',
+  'gildirak',
+  'anagram',
+  'kross',
+  'soz',
+  'guruh',
+  'millioner',
+  'norma',
+  'katak',
+  'quti',
+  'omad',
+  'bahs',
+];
 const IMG_RE = /^[a-z0-9]{10}$/;
-const jkSrc = m => { m = String(m || '').replace(/[^0-9⁰¹²³⁴⁵⁶⁷⁸⁹]/g, '').slice(0, 6); return m ? 'JK ' + m + '-modda (lex.uz)' : ''; };
-function qItem(x) { return { q: str(x?.q, 300), o: (Array.isArray(x?.o) ? x.o : []).slice(0, 4).map(o => str(o, 160)).filter(Boolean), c: Number(x?.c), e: str(x?.e, 400), s: jkSrc(x?.m) || str(x?.s, 60), ...(IMG_RE.test(x?.im) ? { im: x.im } : {}) }; }
+const jkSrc = m => {
+  m = String(m || '')
+    .replace(/[^0-9⁰¹²³⁴⁵⁶⁷⁸⁹]/g, '')
+    .slice(0, 6);
+  return m ? 'JK ' + m + '-modda (lex.uz)' : '';
+};
+function qItem(x) {
+  return {
+    q: str(x?.q, 300),
+    o: (Array.isArray(x?.o) ? x.o : [])
+      .slice(0, 4)
+      .map(o => str(o, 160))
+      .filter(Boolean),
+    c: Number(x?.c),
+    e: str(x?.e, 400),
+    s: jkSrc(x?.m) || str(x?.s, 60),
+    ...(IMG_RE.test(x?.im) ? { im: x.im } : {}),
+  };
+}
 const qBad = x => x.q.length < 3 || x.o.length < 2 || !Number.isInteger(x.c) || x.c < 0 || x.c >= x.o.length;
 const word = w => str(w, 24).replace(/\s+/g, '');
-const QN = { quiz: [3, 40], bosh: [3, 40], gildirak: [3, 40], millioner: [5, 15], katak: [6, 10], quti: [6, 12], bahs: [1, 10] };   // viktorina formatidagi turlar: [min, max] savol
+const QN = {
+  quiz: [3, 40],
+  bosh: [3, 40],
+  gildirak: [3, 40],
+  millioner: [5, 15],
+  katak: [6, 10],
+  quti: [6, 12],
+  bahs: [1, 10],
+}; // viktorina formatidagi turlar: [min, max] savol
 const nGaps = q => (q.match(/\[[^\][]{1,40}\]/g) || []).length;
 export function ugValid(g) {
-  const type = String(g?.type || ''), title = str(g?.title, 80);
+  const type = String(g?.type || ''),
+    title = str(g?.title, 80);
   if (!UTYPES.includes(type)) return { err: 'type' };
   if (title.length < 3) return { err: 'title' };
-  const st = g?.set || {}, set = { tm: [0, 10, 20, 30, 60].includes(Number(st.tm)) ? Number(st.tm) : 0, sh: st.sh === 0 ? 0 : 1, tr: [0, 1, 3].includes(Number(st.tr)) ? Number(st.tr) : 0,
-    col: /^#[0-9a-fA-F]{6}$/.test(st.col || '') ? st.col : '' };
-  const base = { type, title, set }, items = Array.isArray(g.items) ? g.items : [], err = { err: 'items' };
+  const st = g?.set || {},
+    set = {
+      tm: [0, 10, 20, 30, 60].includes(Number(st.tm)) ? Number(st.tm) : 0,
+      sh: st.sh === 0 ? 0 : 1,
+      tr: [0, 1, 3].includes(Number(st.tr)) ? Number(st.tr) : 0,
+      col: /^#[0-9a-fA-F]{6}$/.test(st.col || '') ? st.col : '',
+    };
+  const base = { type, title, set },
+    items = Array.isArray(g.items) ? g.items : [],
+    err = { err: 'items' };
   if (QN[type]) {
-    const [lo, hi] = QN[type], it = items.slice(0, hi).map(qItem);
+    const [lo, hi] = QN[type],
+      it = items.slice(0, hi).map(qItem);
     if (it.length < lo || it.some(qBad) || (type === 'bosh' && it.some(x => !x.q.includes('___')))) return err;
     return { ...base, items: it };
   }
   if (type === 'tasnif' || type === 'guruh') {
-    const cats = (Array.isArray(g.cats) ? g.cats : []).slice(0, 4).map(c => str(c, 40)).filter(Boolean);
-    const it = items.slice(0, 40).map(x => ({ t: str(x?.t, 160), c: Number(x?.c), e: str(x?.e, 300), ...(IMG_RE.test(x?.im) ? { im: x.im } : {}) }));
-    if (cats.length < 2 || it.length < 4 || it.some(x => x.t.length < 2 || !Number.isInteger(x.c) || x.c < 0 || x.c >= cats.length)) return err;
+    const cats = (Array.isArray(g.cats) ? g.cats : [])
+      .slice(0, 4)
+      .map(c => str(c, 40))
+      .filter(Boolean);
+    const it = items.slice(0, 40).map(x => ({
+      t: str(x?.t, 160),
+      c: Number(x?.c),
+      e: str(x?.e, 300),
+      ...(IMG_RE.test(x?.im) ? { im: x.im } : {}),
+    }));
+    if (
+      cats.length < 2 ||
+      it.length < 4 ||
+      it.some(x => x.t.length < 2 || !Number.isInteger(x.c) || x.c < 0 || x.c >= cats.length)
+    )
+      return err;
     return { ...base, cats, items: it };
   }
   if (type === 'tf') {
@@ -107,8 +228,17 @@ export function ugValid(g) {
     if (it.length < 3 || it.some(x => x.t.length < 3)) return err;
     return { ...base, items: it };
   }
-  if (type === 'norma') {   // [so'z] — bo'sh joy (1–6 ta), o — chalg'ituvchilar (ixtiyoriy)
-    const it = items.slice(0, 20).map(x => ({ q: str(x?.q, 800), o: (Array.isArray(x?.o) ? x.o : []).slice(0, 4).map(o => str(o, 40)).filter(Boolean), e: str(x?.e, 400), s: jkSrc(x?.m) || str(x?.s, 60) }));
+  if (type === 'norma') {
+    // [so'z] — bo'sh joy (1–6 ta), o — chalg'ituvchilar (ixtiyoriy)
+    const it = items.slice(0, 20).map(x => ({
+      q: str(x?.q, 800),
+      o: (Array.isArray(x?.o) ? x.o : [])
+        .slice(0, 4)
+        .map(o => str(o, 40))
+        .filter(Boolean),
+      e: str(x?.e, 400),
+      s: jkSrc(x?.m) || str(x?.s, 60),
+    }));
     if (!it.length || it.some(x => nGaps(x.q) < 1 || nGaps(x.q) > 6)) return err;
     return { ...base, items: it };
   }
@@ -123,487 +253,1092 @@ export function ugValid(g) {
     return { ...base, items: it };
   }
   if (type === 'anagram' || type === 'kross' || type === 'soz') {
-    const max = type === 'soz' ? 10 : 12, it = items.slice(0, max).map(x => ({ w: word(x?.w), h: str(x?.h, 160) }));
-    if (it.length < (type === 'anagram' ? 3 : 4) || it.some(x => x.w.length < 2 || (type !== 'soz' && x.h.length < 2) || (type === 'soz' && x.w.length > 12))) return err;
+    const max = type === 'soz' ? 10 : 12,
+      it = items.slice(0, max).map(x => ({ w: word(x?.w), h: str(x?.h, 160) }));
+    if (
+      it.length < (type === 'anagram' ? 3 : 4) ||
+      it.some(x => x.w.length < 2 || (type !== 'soz' && x.h.length < 2) || (type === 'soz' && x.w.length > 12))
+    )
+      return err;
     return { ...base, items: it };
   }
-  const pairs = (Array.isArray(g.pairs) ? g.pairs : []).slice(0, 12).map(p => [str(p?.[0], 60), str(p?.[1], 96)]);   // xotira, juft
+  const pairs = (Array.isArray(g.pairs) ? g.pairs : []).slice(0, 12).map(p => [str(p?.[0], 60), str(p?.[1], 96)]); // xotira, juft
   if (pairs.length < 3 || pairs.some(p => !p[0] || !p[1])) return err;
   return { ...base, pairs };
 }
-const ugCard = g => ({ id: g.id, title: g.title, type: g.type, n: (g.items || g.pairs || []).length, p: g.p || 0, r: r1(g), k: g.rk || 0, by: g.by, cr: g.cr ? 1 : 0, st: g.st || '', why: g.st === 'no' ? g.why || '' : '', feat: g.feat ? 1 : 0, ts: g.ts });
+const ugCard = g => ({
+  id: g.id,
+  title: g.title,
+  type: g.type,
+  n: (g.items || g.pairs || []).length,
+  p: g.p || 0,
+  r: r1(g),
+  k: g.rk || 0,
+  by: g.by,
+  cr: g.cr ? 1 : 0,
+  st: g.st || '',
+  why: g.st === 'no' ? g.why || '' : '',
+  feat: g.feat ? 1 : 0,
+  ts: g.ts,
+});
 async function ugPubIdx(S, id, on) {
-  const L = (await S.get('ugpub')) || [], has = L.includes(id);
-  if (on && !has) { L.unshift(id); await S.set('ugpub', L.slice(0, 500)); }
-  if (!on && has) await S.set('ugpub', L.filter(x => x !== id));
+  const L = (await S.get('ugpub')) || [],
+    has = L.includes(id);
+  if (on && !has) {
+    L.unshift(id);
+    await S.set('ugpub', L.slice(0, 500));
+  }
+  if (!on && has)
+    await S.set(
+      'ugpub',
+      L.filter(x => x !== id),
+    );
 }
-async function ugQueue(S, id, on) { const Q = (await S.get('ugq')) || []; await S.set('ugq', on ? [id, ...Q.filter(x => x !== id)].slice(0, 300) : Q.filter(x => x !== id)); }
+async function ugQueue(S, id, on) {
+  const Q = (await S.get('ugq')) || [];
+  await S.set('ugq', on ? [id, ...Q.filter(x => x !== id)].slice(0, 300) : Q.filter(x => x !== id));
+}
 
 // atomik maydon oshirish: o'yin obyektini to'liq qayta yozmaydi (admin tasdig'i yoki muallif tahriri bilan to'qnashmaydi)
 async function bump(S, k, f, inc) {
-  const r = await S.db.prepare("UPDATE kv SET v = json_set(v, '$." + f + "', COALESCE(json_extract(v, '$." + f + "'), 0) + ?) WHERE k = ? RETURNING json_extract(v, '$." + f + "') n").bind(inc, k).first();
-  S.cache?.delete?.(k); return Number(r?.n || 0);
+  const r = await S.db
+    .prepare(
+      "UPDATE kv SET v = json_set(v, '$." +
+        f +
+        "', COALESCE(json_extract(v, '$." +
+        f +
+        "'), 0) + ?) WHERE k = ? RETURNING json_extract(v, '$." +
+        f +
+        "') n",
+    )
+    .bind(inc, k)
+    .first();
+  S.cache?.delete?.(k);
+  return Number(r?.n || 0);
 }
 // natija: TOP (har o'yinchining eng yaxshisi), o'ynalish, haftalik Creator reytingi, coin (115/128), topshiriq
 async function ugResult(S, g, tg, name, ok, n) {
-  const gk = 'ug_' + g.id; await bump(S, gk, 'p', 1);
-  if (tg && tg !== g.tg) {   // haftalik reyting — faqat kirgan o'yinchilar (mehmon so'rovi bilan sun'iy oshirib bo'lmaydi)
-    const wk = 'cw_' + week(), W = (await S.get(wk)) || {}, a = W[g.tg] || { n: g.by, p: 0 }; a.p++; a.n = g.by; W[g.tg] = a; await S.set(wk, W);
+  const gk = 'ug_' + g.id;
+  await bump(S, gk, 'p', 1);
+  if (tg && tg !== g.tg) {
+    // haftalik reyting — faqat kirgan o'yinchilar (mehmon so'rovi bilan sun'iy oshirib bo'lmaydi)
+    const wk = 'cw_' + week(),
+      W = (await S.get(wk)) || {},
+      a = W[g.tg] || { n: g.by, p: 0 };
+    a.p++;
+    a.n = g.by;
+    W[g.tg] = a;
+    await S.set(wk, W);
   }
   if (tg) {
-    const k = 'ugr_' + g.id, R = (await S.get(k)) || [], i = R.findIndex(x => x.tg === tg), row = { tg, n: name || 'O‘yinchi', ok, nn: n, t: now(), tries: 1 };
-    if (i < 0) R.push(row); else { row.tries = (R[i].tries || 1) + 1; if (ok / n >= R[i].ok / R[i].nn) R[i] = row; else R[i].tries = row.tries; }
-    R.sort((a, b) => b.ok / b.nn - a.ok / a.nn || a.t - b.t); await S.set(k, R.slice(0, 100));
+    const k = 'ugr_' + g.id,
+      R = (await S.get(k)) || [],
+      i = R.findIndex(x => x.tg === tg),
+      row = { tg, n: name || 'O‘yinchi', ok, nn: n, t: now(), tries: 1 };
+    if (i < 0) R.push(row);
+    else {
+      row.tries = (R[i].tries || 1) + 1;
+      if (ok / n >= R[i].ok / R[i].nn) R[i] = row;
+      else R[i].tries = row.tries;
+    }
+    R.sort((a, b) => b.ok / b.nn - a.ok / a.nn || a.t - b.t);
+    await S.set(k, R.slice(0, 100));
     // coin (115): har 100 ta TURLI kirgan o'yinchi (muallifdan boshqa) — 50 coin; mehmon va qayta o'ynash hisoblanmaydi
     if (i < 0 && tg !== g.tg && g.st === 'ok') {
       const uq = await bump(S, gk, 'uq', 1);
-      if (uq > 0 && uq % 100 === 0) { const m = (await memsOfTg(S, g.tg))[0]; if (m) await giveCoins(S, m.pk, 50); await bump(S, gk, 'coins', 50); }
+      if (uq > 0 && uq % 100 === 0) {
+        const m = (await memsOfTg(S, g.tg))[0];
+        if (m) await giveCoins(S, m.pk, 50);
+        await bump(S, gk, 'coins', 50);
+      }
     }
   }
 }
 
 /* ---------- Creator topshirig'i: istalgan o'yin guruhga (109, 120) ---------- */
 export async function gameMeta(S, gid) {
-  if (gid.startsWith('u-')) { const g = await S.get('ug_' + uid(gid)); return g ? { gid, title: g.title, type: g.type } : null; }
-  const g = oyinList().find(x => x.id === gid); return g ? { gid, title: g.title, type: g.type } : null;
+  if (gid.startsWith('u-')) {
+    const g = await S.get('ug_' + uid(gid));
+    return g ? { gid, title: g.title, type: g.type } : null;
+  }
+  const g = oyinList().find(x => x.id === gid);
+  return g ? { gid, title: g.title, type: g.type } : null;
 }
 // 14-poll 3-bosqich: topshiriq kaliti — universitet guruhi (gr) yoki ustoz sinfi ('c' + sinf id, src/sinf.mjs)
 // 14.11: 'r' + dars o'tkazilishi (dars.mjs) — vazifa shu darsda qatnashganlarga beriladi (drj_<tg>)
-export async function taskGroups(S, tg) { return [...(await enrollments(S, tg)).map(e => e.gr), ...((await S.get('clsj_' + tg)) || []).map(id => 'c' + id), ...((await S.get('drj_' + tg)) || []).map(id => 'r' + id)]; }
+export async function taskGroups(S, tg) {
+  return [
+    ...(await enrollments(S, tg)).map(e => e.gr),
+    ...((await S.get('clsj_' + tg)) || []).map(id => 'c' + id),
+    ...((await S.get('drj_' + tg)) || []).map(id => 'r' + id),
+  ];
+}
 async function gtRecord(S, tg, name, gid, ok, n, wq) {
-  const G = await taskGroups(S, tg); if (!G.length) return;
+  const G = await taskGroups(S, tg);
+  if (!G.length) return;
   if (!name) name = (await getUser(S, tg))?.name || '';
-  for (const gr of G) for (const r of await kvRange(S, 'gt_' + gr + '_')) {
-    const t = parse(r.v); if (!t || t.gid !== gid || t.until < now()) continue;
-    const k = 'gtr_' + t.id + '_' + tg, p = (await S.get(k)) || { name, best: 0, n, tries: 0, wq: [] };
-    p.tries++; p.name = name || p.name; p.n = n; if (ok >= p.best) { p.best = ok; p.wq = (Array.isArray(wq) ? wq : []).slice(0, 40).map(x => str(x, 160)); } p.ts = now();
-    await S.set(k, p);
-  }
+  for (const gr of G)
+    for (const r of await kvRange(S, 'gt_' + gr + '_')) {
+      const t = parse(r.v);
+      if (!t || t.gid !== gid || t.until < now()) continue;
+      const k = 'gtr_' + t.id + '_' + tg,
+        p = (await S.get(k)) || { name, best: 0, n, tries: 0, wq: [] };
+      p.tries++;
+      p.name = name || p.name;
+      p.n = n;
+      if (ok >= p.best) {
+        p.best = ok;
+        p.wq = (Array.isArray(wq) ? wq : []).slice(0, 40).map(x => str(x, 160));
+      }
+      p.ts = now();
+      await S.set(k, p);
+    }
 }
 
 /* ---------- jonli xona: Creator o'yinini kod + QR bilan (112) ---------- */
 const LIVE_T = ['quiz', 'bosh', 'gildirak', 'tf', 'millioner', 'kross'];
-const MIL = [100, 200, 300, 500, 1000, 2000, 4000, 8000, 16000, 32000, 64000, 125000, 250000, 500000, 1000000];   // millioner zinasi: savol soni kam bo'lsa teng oraliqda, oxirgisi doim 1 000 000
-const liveQs = g => g.type === 'tf' ? g.items.map(x => ({ q: x.t, o: ['To‘g‘ri', 'Noto‘g‘ri'], c: x.c ? 0 : 1, e: x.e }))
-  : g.type === 'kross' ? g.items.map(x => ({ q: x.h, w: wkey(x.w) }))
-  : g.items.map((x, i, a) => ({ q: x.q, o: x.o, c: x.c, e: x.e, ...(g.type === 'millioner' ? { pts: MIL[Math.round((i + 1) * 15 / a.length) - 1] } : {}) }));
+const MIL = [100, 200, 300, 500, 1000, 2000, 4000, 8000, 16000, 32000, 64000, 125000, 250000, 500000, 1000000]; // millioner zinasi: savol soni kam bo'lsa teng oraliqda, oxirgisi doim 1 000 000
+const liveQs = g =>
+  g.type === 'tf'
+    ? g.items.map(x => ({ q: x.t, o: ['To‘g‘ri', 'Noto‘g‘ri'], c: x.c ? 0 : 1, e: x.e }))
+    : g.type === 'kross'
+      ? g.items.map(x => ({ q: x.h, w: wkey(x.w) }))
+      : g.items.map((x, i, a) => ({
+          q: x.q,
+          o: x.o,
+          c: x.c,
+          e: x.e,
+          ...(g.type === 'millioner' ? { pts: MIL[Math.round(((i + 1) * 15) / a.length) - 1] } : {}),
+        }));
 // R berilsa (savol-javob xonasi) — aniqlik: ok/no; host — ilovadan chiqishlar (f) ham
-const boardAcc = (R, p, host) => { if (!R || R.mode || R.i < 0) return {}; const [ok, no] = acc(R, p); return { ok, no, ...(host && p.f ? { f: p.f } : {}) }; };
+const boardAcc = (R, p, host) => {
+  if (!R || R.mode || R.i < 0) return {};
+  const [ok, no] = acc(R, p);
+  return { ok, no, ...(host && p.f ? { f: p.f } : {}) };
+};
 async function liveBoard(S, code, R, host) {
-  return (await kvRange(S, 'la_' + code + '_')).map(r => parse(r.v)).filter(Boolean).map(p => ({ n: p.n, s: p.s, ...boardAcc(R, p, host) })).sort((a, b) => b.s - a.s).slice(0, 40);
+  return (await kvRange(S, 'la_' + code + '_'))
+    .map(r => parse(r.v))
+    .filter(Boolean)
+    .map(p => ({ n: p.n, s: p.s, ...boardAcc(R, p, host) }))
+    .sort((a, b) => b.s - a.s)
+    .slice(0, 40);
 }
 
-async function liveGame(S, tg, gid, n) {   // o'z o'yini yoki tasdiqlangan hamjamiyat o'yini; katalogdan — faqat viktorina
-  if (gid.startsWith('u-')) { const g = await S.get('ug_' + uid(gid)); return g && (g.tg === tg || g.st === 'ok') ? g : null; }
-  const x = oyinGet(gid, n); return x?.type === 'quiz' ? x : null;
+async function liveGame(S, tg, gid, n) {
+  // o'z o'yini yoki tasdiqlangan hamjamiyat o'yini; katalogdan — faqat viktorina
+  if (gid.startsWith('u-')) {
+    const g = await S.get('ug_' + uid(gid));
+    return g && (g.tg === tg || g.st === 'ok') ? g : null;
+  }
+  const x = oyinGet(gid, n);
+  return x?.type === 'quiz' ? x : null;
 }
 // 13.11: bir nechta mavzu bitta xonada — savollar navbatma-navbat qo'shiladi (40 talik chegarada har mavzudan bor)
 async function liveMix(S, tg, b, n) {
-  const ids = (Array.isArray(b.gids) ? b.gids : [b.gid]).map(x => String(x || '')).filter(Boolean).slice(0, 5);
-  const G = (await Promise.all(ids.map(id => liveGame(S, tg, id, n)))).filter(g => g && (ids.length < 2 || g.type === 'quiz'));
+  const ids = (Array.isArray(b.gids) ? b.gids : [b.gid])
+    .map(x => String(x || ''))
+    .filter(Boolean)
+    .slice(0, 5);
+  const G = (await Promise.all(ids.map(id => liveGame(S, tg, id, n)))).filter(
+    g => g && (ids.length < 2 || g.type === 'quiz'),
+  );
   if (G.length < 2) return G[0] || null;
-  const items = []; for (let i = 0; i < Math.max(...G.map(g => g.items.length)); i++) for (const g of G) if (g.items[i]) items.push(g.items[i]);
+  const items = [];
+  for (let i = 0; i < Math.max(...G.map(g => g.items.length)); i++)
+    for (const g of G) if (g.items[i]) items.push(g.items[i]);
   return { ...G[0], title: `Aralash: ${G.length} mavzu`, items };
 }
-async function liveCode(S) {   // band kod boshqa ustoz xonasini bosib ketmasin
-  for (let i = 0; i < 5; i++) { const c = String(100000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 900000)), R = await S.get('lr_' + c); if (!R || now() - R.ts > 3 * 3600e3) return c; }
+async function liveCode(S) {
+  // band kod boshqa ustoz xonasini bosib ketmasin
+  for (let i = 0; i < 5; i++) {
+    const c = String(100000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 900000)),
+      R = await S.get('lr_' + c);
+    if (!R || now() - R.ts > 3 * 3600e3) return c;
+  }
   return '';
 }
 // [to'g'ri javoblar, javob berilgan savollar]: zanjir xonasi — o'yinchi hisobi; savol-javob xonasi — javoblar xaritasi (javobsiz savol = xato)
-const qn = R => R.chain ? total(R) : R.qs.length;   // zanjir xonasida savollar mijozda — soni zanjirdan
-export const liveOk = (R, p) => R.chain ? [p.ok || 0, (p.ok || 0) + (p.no || 0)] : [R.qs.filter((Q, i) => Q.w ? p.a?.[i] === 1 : p.a?.[i] === Q.c).length, Math.max(0, R.i + 1)];
-async function liveSave(S, R, code) {   // jurnal: kim qatnashdi, necha ball (bir marta) — ustoz sinfi (clsl_) yoki universitet guruhi (lvj_)
+const qn = R => (R.chain ? total(R) : R.qs.length); // zanjir xonasida savollar mijozda — soni zanjirdan
+export const liveOk = (R, p) =>
+  R.chain
+    ? [p.ok || 0, (p.ok || 0) + (p.no || 0)]
+    : [R.qs.filter((Q, i) => (Q.w ? p.a?.[i] === 1 : p.a?.[i] === Q.c)).length, Math.max(0, R.i + 1)];
+async function liveSave(S, R, code) {
+  // jurnal: kim qatnashdi, necha ball (bir marta) — ustoz sinfi (clsl_) yoki universitet guruhi (lvj_)
   if (R.ph !== 'end' || !(R.cls || R.gr) || R.saved) return;
   // b — 100 ballik baho (oltin, qadam, million ball — har xil birlik; jurnalga bitta shkala)
-  const P = (await kvRange(S, 'la_' + code + '_')).map(x => parse(x.v)).filter(p => p?.tg).map(p => { const [ok, n] = liveOk(R, p); return { ...p, ok, b: score100(ok, n, Math.min(MIN_Q, qn(R))) }; }), k = now().toString(36);
-  R.saved = 1; if (!P.length) return;   // hech kim kirmagan xona jurnalga tushmaydi
-  if (R.cls) await S.set('clsl_' + R.cls + '_' + k, { title: R.title, ts: now(), q: qn(R), rows: P.map(p => ({ tg: p.tg, n: p.n, s: p.s, b: p.b })) });
-  if (R.gr) { const rows = groupRows(P); await S.set('lvj_' + R.gr + '_' + k, { title: R.title, mode: R.mode || '', ts: now(), d: dayTK(now()), rows: rows.map(({ pk, ...r }) => r) }); await liveXp(S, 'lv' + k, rows); }
+  const P = (await kvRange(S, 'la_' + code + '_'))
+      .map(x => parse(x.v))
+      .filter(p => p?.tg)
+      .map(p => {
+        const [ok, n] = liveOk(R, p);
+        return { ...p, ok, b: score100(ok, n, Math.min(MIN_Q, qn(R))) };
+      }),
+    k = now().toString(36);
+  R.saved = 1;
+  if (!P.length) return; // hech kim kirmagan xona jurnalga tushmaydi
+  if (R.cls)
+    await S.set('clsl_' + R.cls + '_' + k, {
+      title: R.title,
+      ts: now(),
+      q: qn(R),
+      rows: P.map(p => ({ tg: p.tg, n: p.n, s: p.s, b: p.b })),
+    });
+  if (R.gr) {
+    const rows = groupRows(P);
+    await S.set('lvj_' + R.gr + '_' + k, {
+      title: R.title,
+      mode: R.mode || '',
+      ts: now(),
+      d: dayTK(now()),
+      rows: rows.map(({ pk, ...r }) => r),
+    });
+    await liveXp(S, 'lv' + k, rows);
+  }
 }
 // guruh a'zosi qayta kirgan bo'lsa (boshqa qurilma) — eng yaxshi natijasi bitta qator
-const groupRows = P => Object.values(P.filter(p => p.m).reduce((o, p) => { if (!o[p.tg] || p.s > o[p.tg].s) o[p.tg] = p; return o; }, {})).map(p => ({ n: p.n, s: p.s, ok: p.ok || 0, b: p.b, ...(p.pk ? { pk: p.pk } : {}), ...(p.t != null ? { t: p.t } : {}) })).sort((a, b) => b.s - a.s);
+const groupRows = P =>
+  Object.values(
+    P.filter(p => p.m).reduce((o, p) => {
+      if (!o[p.tg] || p.s > o[p.tg].s) o[p.tg] = p;
+      return o;
+    }, {}),
+  )
+    .map(p => ({
+      n: p.n,
+      s: p.s,
+      ok: p.ok || 0,
+      b: p.b,
+      ...(p.pk ? { pk: p.pk } : {}),
+      ...(p.t != null ? { t: p.t } : {}),
+    }))
+    .sort((a, b) => b.s - a.s);
 // jonli o'yin XP si: to'g'ri javob +10 (20 tagacha) — seminar prestiji yoziladigan joyga (sx_<pk>.xp), unvonga qo'shiladi
 async function liveXp(S, id, rows) {
-  for (const r of rows) { if (!r.pk || !r.ok) continue; const o = await S.get('sx_' + r.pk, { xp: 0, r: {}, h: [] }); if (o.r[id] != null) continue; const v = Math.min(20, r.ok) * 10; o.xp = (o.xp || 0) + v; o.r[id] = v; await S.set('sx_' + r.pk, o); }
+  for (const r of rows) {
+    if (!r.pk || !r.ok) continue;
+    const o = await S.get('sx_' + r.pk, { xp: 0, r: {}, h: [] });
+    if (o.r[id] != null) continue;
+    const v = Math.min(20, r.ok) * 10;
+    o.xp = (o.xp || 0) + v;
+    o.r[id] = v;
+    await S.set('sx_' + r.pk, o);
+  }
 }
-const liveEnd = async (S, R, code) => { R.ph = 'end'; await liveSave(S, R, code); await S.set('lr_' + code, R); };
+const liveEnd = async (S, R, code) => {
+  R.ph = 'end';
+  await liveSave(S, R, code);
+  await S.set('lr_' + code, R);
+};
 // 12.11 28-poll: bir guruh — bitta faollik. Guruhning ochiq jonli xonasi natijasi saqlanib yopiladi (yangi jonli o'yin yoki seminar boshlanganda)
 export async function liveCloseGr(S, gr) {
-  const code = await S.get('lvg_' + gr), R = code ? await S.get('lr_' + code) : null;
+  const code = await S.get('lvg_' + gr),
+    R = code ? await S.get('lr_' + code) : null;
   if (R?.gr === gr && R.ph !== 'end') await liveEnd(S, R, code);
 }
 // xonani guruhga bog'lash: faqat shu guruh ustozi (sayt admini — hamma guruh). '' — bog'lanmagan, null — ruxsat yo'q
-const liveGr = async (S, tg, gr) => !gr ? '' : (await teacherOf(S, tg))?.groups?.map(String).includes(String(gr)) ? String(gr) : null;
-const grOf = R => R.gr ? { gr: R.gr } : {};
+const liveGr = async (S, tg, gr) =>
+  !gr ? '' : (await teacherOf(S, tg))?.groups?.map(String).includes(String(gr)) ? String(gr) : null;
+const grOf = R => (R.gr ? { gr: R.gr } : {});
 // xonaga kim kiryapti: sayt sessiyasi (token), Mini App sessiyasi (stok) yoki mehmon (ism). m — xona guruhining a'zosi (natijasi jurnalga)
 async function liveWho(S, b, R) {
-  const s = b.token ? await who(S, b.token) : null, w = !s && b.stok ? await whoAuth(S, { stok: b.stok }) : null;
-  const e = R.gr && s ? (await enrollments(S, s.tg)).find(x => x.gr === R.gr) : null, m = !!e || (!!R.gr && w?.gr === R.gr);
-  return { n: str(e?.name || s?.name || w?.name || b.name, 40), tg: s?.tg ?? w?.tg ?? w?.pk, m, pk: m ? e?.pk || w?.pk : undefined };   // a'zo — jurnaldagi (ro'yxatdagi) ismi bilan
+  const s = b.token ? await who(S, b.token) : null,
+    w = !s && b.stok ? await whoAuth(S, { stok: b.stok }) : null;
+  const e = R.gr && s ? (await enrollments(S, s.tg)).find(x => x.gr === R.gr) : null,
+    m = !!e || (!!R.gr && w?.gr === R.gr);
+  return {
+    n: str(e?.name || s?.name || w?.name || b.name, 40),
+    tg: s?.tg ?? w?.tg ?? w?.pk,
+    m,
+    pk: m ? e?.pk || w?.pk : undefined,
+  }; // a'zo — jurnaldagi (ro'yxatdagi) ismi bilan
 }
 const pkey = (code, pid) => 'la_' + code + '_' + String(pid || '').replace(/[^a-z0-9]/g, '');
 // o'yinchining kuchaytirgich holati: zaxira, seriya, shu savolga yoqilganlari; sovg'a — javob ochilganda
-const meOf = (R, p, rev) => R.ph === 'lobby' ? {} : { pu: { ...fresh().pu, ...p.pu }, st: (p.st || 0) % SERIYA, narx: NARX, ...(p.u?.i === R.i ? { u: { cut: p.u.cut, x2: p.u.x2 ? 1 : 0, sh: p.u.sh && !p.u.shd ? 1 : 0 } } : {}), ...(rev && p.g?.i === R.i ? { gift: p.g.k } : {}) };
+const meOf = (R, p, rev) =>
+  R.ph === 'lobby'
+    ? {}
+    : {
+        pu: { ...fresh().pu, ...p.pu },
+        st: (p.st || 0) % SERIYA,
+        narx: NARX,
+        ...(p.u?.i === R.i ? { u: { cut: p.u.cut, x2: p.u.x2 ? 1 : 0, sh: p.u.sh && !p.u.shd ? 1 : 0 } } : {}),
+        ...(rev && p.g?.i === R.i ? { gift: p.g.k } : {}),
+      };
 /* ---------- zanjir xonasi (13.11 24-poll): bitta kod — bir nechta o'yin ketma-ket; qoidalar: zanjir.mjs ---------- */
 const zPlayers = async (S, code) => (await kvRange(S, 'la_' + code + '_')).map(x => parse(x.v)).filter(Boolean);
 async function chainNew(S, s, b) {
-  const chain = cleanChain(b.chain), ids = (Array.isArray(b.sets) ? b.sets : []).map(x => String(x || '').replace(/[^a-z0-9-]/gi, '')).filter(Boolean).slice(0, 8);
+  const chain = cleanChain(b.chain),
+    ids = (Array.isArray(b.sets) ? b.sets : [])
+      .map(x => String(x || '').replace(/[^a-z0-9-]/gi, ''))
+      .filter(Boolean)
+      .slice(0, 8);
   // shortcut: ap-… (A+ mavzusi) to'plami serverda tekshirilmaydi — savollarni har mijoz A+ dan o'zi oladi; A+ slug ro'yxati bilan tekshirish kerak bo'lsa shu yerga qo'shiladi
-  const T = ids.map(id => oyinGet(id + '-quiz', 1)).filter(Boolean), X = ids.filter(id => /^ap-[a-z0-9-]{2,60}$/.test(id));
+  const T = ids.map(id => oyinGet(id + '-quiz', 1)).filter(Boolean),
+    X = ids.filter(id => /^ap-[a-z0-9-]{2,60}$/.test(id));
   if (!chain.length || !(T.length + X.length)) return { err: 'type' };
   if (!(await rl(S, 'ln:' + s.tg, 30, 3600))) return { err: 'slow' };
-  const code = await liveCode(S); if (!code) return { err: 'slow' };
-  const gr = await liveGr(S, s.tg, b.gr); if (gr == null) return { err: 'role' };
-  if (gr) { if (await openRoomOf(S, gr)) return { err: 'busy' }; await liveCloseGr(S, gr); }
-  const cls = b.cls ? await S.get('cls_' + String(b.cls).replace(/[^a-z0-9]/g, '')) : null;   // ochiq sinf darsi (Ustoz studiyasi) — natija sinf jurnaliga (clsl_)
-  await S.set('lr_' + code, { host: s.tg, title: T.length > 1 ? `Aralash: ${T.length} mavzu` : T[0]?.title || String(b.title || 'A+ mavzu').slice(0, 80), mode: 'chain', chain, sets: T.map(g => g.fan + '-' + g.t).concat(X), teams: teamsOf(b.teams), st: 0, ph: 'lobby', ts: now(), ...(gr ? { gr } : {}), ...(cls && cls.tg === s.tg ? { cls: cls.id } : {}) });
+  const code = await liveCode(S);
+  if (!code) return { err: 'slow' };
+  const gr = await liveGr(S, s.tg, b.gr);
+  if (gr == null) return { err: 'role' };
+  if (gr) {
+    if (await openRoomOf(S, gr)) return { err: 'busy' };
+    await liveCloseGr(S, gr);
+  }
+  const cls = b.cls ? await S.get('cls_' + String(b.cls).replace(/[^a-z0-9]/g, '')) : null; // ochiq sinf darsi (Ustoz studiyasi) — natija sinf jurnaliga (clsl_)
+  await S.set('lr_' + code, {
+    host: s.tg,
+    title: T.length > 1 ? `Aralash: ${T.length} mavzu` : T[0]?.title || String(b.title || 'A+ mavzu').slice(0, 80),
+    mode: 'chain',
+    chain,
+    sets: T.map(g => g.fan + '-' + g.t).concat(X),
+    teams: teamsOf(b.teams),
+    st: 0,
+    ph: 'lobby',
+    ts: now(),
+    ...(gr ? { gr } : {}),
+    ...(cls && cls.tg === s.tg ? { cls: cls.id } : {}),
+  });
   if (gr) await S.set('lvg_' + gr, code);
   return { ok: 1, code };
 }
 async function chainState(S, b, code, R) {
   if (tick(R, now())) await S.set('lr_' + code, R);
-  const P = await zPlayers(S, code), end = R.ph === 'end';
-  const out = { ok: 1, title: R.title, mode: 'chain', ph: R.ph, st: R.st, chain: R.chain, sets: R.sets, teams: R.teams, left: R.ph === 'gap' ? Math.max(0, R.gapEnds - now()) : 0, log: R.log || [], ...grOf(R),
-    board: P.map(p => row(p, R.st)).sort((a, c) => c.s - a.s).slice(0, 60), ...(end ? { hard: hard(P) } : {}) };
+  const P = await zPlayers(S, code),
+    end = R.ph === 'end';
+  const out = {
+    ok: 1,
+    title: R.title,
+    mode: 'chain',
+    ph: R.ph,
+    st: R.st,
+    chain: R.chain,
+    sets: R.sets,
+    teams: R.teams,
+    left: R.ph === 'gap' ? Math.max(0, R.gapEnds - now()) : 0,
+    log: R.log || [],
+    ...grOf(R),
+    board: P.map(p => row(p, R.st))
+      .sort((a, c) => c.s - a.s)
+      .slice(0, 60),
+    ...(end ? { hard: hard(P) } : {}),
+  };
   const p = b.pid ? await S.get(pkey(code, b.pid)) : null;
-  if (p) { sync(p, R.st); out.me = { ...row(p, R.st), pu: p.pu, x2: p.x2 ? 1 : 0 }; }
+  if (p) {
+    sync(p, R.st);
+    out.me = { ...row(p, R.st), pu: p.pu, x2: p.x2 ? 1 : 0 };
+  }
   return out;
 }
 // kech qo'shilgan — joriy o'yindan, 0 balldan; jamoa bo'lsa kichigiga
 async function chainJoin(S, code, R, pid, who) {
-  const Z = R.teams ? await zPlayers(S, code) : [], cnt = R.teams ? Array.from({ length: R.teams }, (_, t) => Z.filter(x => x.t === t).length) : null;
+  const Z = R.teams ? await zPlayers(S, code) : [],
+    cnt = R.teams ? Array.from({ length: R.teams }, (_, t) => Z.filter(x => x.t === t).length) : null;
   await S.set('la_' + code + '_' + pid, { ...who, ...zfresh(R.st, cnt), lt: now() });
   return { ok: 1, pid, title: R.title };
 }
 // bosqich yopiladi (hamma tugatdi yoki ustoz «Keyingi» bosdi); yakunda jurnal
-async function chainAdvance(S, R, code, P) { advance(R, P, now()); await liveSave(S, R, code); R.ts = now(); await S.set('lr_' + code, R); }
+async function chainAdvance(S, R, code, P) {
+  advance(R, P, now());
+  await liveSave(S, R, code);
+  R.ts = now();
+  await S.set('lr_' + code, R);
+}
 
 /* ---------- Telegram SDK-siz yuborish yo'q: SMS olib tashlandi (125) ---------- */
 
 export const PUBLIC_SAYT3 = {
   // Mini App ichidan sayt sahifasi ochilganda (startapp=u_…, 126): imzolangan initData → sayt sessiyasi, qayta kirishsiz
   async 'web.login.init'(S, b) {
-    const d = await checkInitData(b.init, S.env?.BOT_TOKEN, DAY); if (!d) return { err: 'init' };
+    const d = await checkInitData(b.init, S.env?.BOT_TOKEN, DAY);
+    if (!d) return { err: 'init' };
     const u = await getUser(S, d.user.id);
     return session(S, d.user.id, u?.name || [d.user.first_name, d.user.last_name].filter(Boolean).join(' '));
   },
   // kim: Creator (ustoz), Premium, o'yin limiti (117)
   async 'web.who'(S, b) {
-    const s = await who(S, b.token); if (!s) return { err: 'auth' };
-    const T = await teacherOf(S, s.tg), prem = await premiumTg(S, s.tg), n = ((await S.get('ugl_' + s.tg)) || []).length;
-    const u = await getUser(S, s.tg), O = T ? null : await ustOpen(S, s.tg);
-    return { ok: 1, admin: siteAdmin(S, s.tg, u) ? 1 : 0, staff: u && (u.r === 't' || u.r === 'w') && u.st === 'ok' ? 1 : 0, creator: T ? 1 : 0, groups: T ? T.groups : [], prem: prem ? 1 : 0, ug: n, lim: T || O || prem ? 0 : 1, ust: O ? 1 : 0 };
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    const T = await teacherOf(S, s.tg),
+      prem = await premiumTg(S, s.tg),
+      n = ((await S.get('ugl_' + s.tg)) || []).length;
+    const u = await getUser(S, s.tg),
+      O = T ? null : await ustOpen(S, s.tg);
+    return {
+      ok: 1,
+      admin: siteAdmin(S, s.tg, u) ? 1 : 0,
+      staff: u && (u.r === 't' || u.r === 'w') && u.st === 'ok' ? 1 : 0,
+      creator: T ? 1 : 0,
+      groups: T ? T.groups : [],
+      prem: prem ? 1 : 0,
+      ug: n,
+      lim: T || O || prem ? 0 : 1,
+      ust: O ? 1 : 0,
+    };
   },
   // Creator (seminarchi ustoz) panel tokeni — faqat o'z guruhlari (scope.mjs teacherCall). Sayt admini — to'liq admin tokeni (16-poll).
   async 'web.tok'(S, b) {
-    const r = await teacherScope(S, b); if (r.err) return r;
+    const r = await teacherScope(S, b);
+    if (r.err) return r;
     return { ...(await issueToken(S, r.T.id)), name: r.T.name, groups: r.T.groups };
   },
   async 'web.rate'(S, b) {
-    const s = await who(S, b.token); if (!s) return { err: 'auth' };
-    let id = String(b.id || '').slice(0, 60), v = Number(b.v); if (!(Number.isInteger(v) && v >= 1 && v <= 5)) return { err: 'bad' };
-    if (id.startsWith('u-')) id = 'u-' + uid(id);   // xavfsizlik: «u-<id>.» kabi variantlar alohida baho bo'lib qolmasin
-    const rk = 'orr_' + id + '_' + s.tg, old = Number(await S.get(rk)) || 0;
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    let id = String(b.id || '').slice(0, 60),
+      v = Number(b.v);
+    if (!(Number.isInteger(v) && v >= 1 && v <= 5)) return { err: 'bad' };
+    if (id.startsWith('u-')) id = 'u-' + uid(id); // xavfsizlik: «u-<id>.» kabi variantlar alohida baho bo'lib qolmasin
+    const rk = 'orr_' + id + '_' + s.tg,
+      old = Number(await S.get(rk)) || 0;
     if (id.startsWith('u-')) {
-      const g = await S.get('ug_' + uid(id)); if (!g) return { err: 'bad' };
-      const rs = await bump(S, 'ug_' + g.id, 'rs', v - old), rkn = old ? (g.rk || 0) : await bump(S, 'ug_' + g.id, 'rk', 1); await S.set(rk, v);
-      return { ok: 1, r: rkn ? Math.round(rs / rkn * 10) / 10 : 0, k: rkn, my: v };
+      const g = await S.get('ug_' + uid(id));
+      if (!g) return { err: 'bad' };
+      const rs = await bump(S, 'ug_' + g.id, 'rs', v - old),
+        rkn = old ? g.rk || 0 : await bump(S, 'ug_' + g.id, 'rk', 1);
+      await S.set(rk, v);
+      return { ok: 1, r: rkn ? Math.round((rs / rkn) * 10) / 10 : 0, k: rkn, my: v };
     }
     if (!oyinList().some(x => x.id === id)) return { err: 'bad' };
-    const k = 'op_' + id, c = (await S.get(k)) || { p: 0, rs: 0, rk: 0 };
-    c.rs += v - old; if (!old) c.rk++; await S.set(k, c); await S.set(rk, v);
+    const k = 'op_' + id,
+      c = (await S.get(k)) || { p: 0, rs: 0, rk: 0 };
+    c.rs += v - old;
+    if (!old) c.rk++;
+    await S.set(k, c);
+    await S.set(rk, v);
     return { ok: 1, r: r1(c), k: c.rk, my: v };
   },
-  async 'web.myrate'(S, b) { const s = await who(S, b.token); if (!s) return { err: 'auth' }; return { ok: 1, v: Number(await S.get('orr_' + String(b.id || '') + '_' + s.tg)) || 0 }; },
+  async 'web.myrate'(S, b) {
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    return { ok: 1, v: Number(await S.get('orr_' + String(b.id || '') + '_' + s.tg)) || 0 };
+  },
 
   // ---- o'yin yaratish ----
   async 'web.ug.save'(S, b) {
-    const s = await who(S, b.token); if (!s) return { err: 'auth' };
-    const g = ugValid(b.g); if (g.err) return g;
-    const lk = 'ugl_' + s.tg, L = (await S.get(lk)) || [];
-    let id = uid(b.g?.id), old = null;
-    if (id) { old = await S.get('ug_' + id); if (!old || old.tg !== s.tg) return { err: 'own' }; }
-    else {
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    const g = ugValid(b.g);
+    if (g.err) return g;
+    const lk = 'ugl_' + s.tg,
+      L = (await S.get(lk)) || [];
+    let id = uid(b.g?.id),
+      old = null;
+    if (id) {
+      old = await S.get('ug_' + id);
+      if (!old || old.tg !== s.tg) return { err: 'own' };
+    } else {
       const prem = (await teacherOf(S, s.tg)) || (await ustOpen(S, s.tg)) || (await premiumTg(S, s.tg));
-      if (!prem && L.length >= 1) return { err: 'limit', prem: 1 };   // 117: bepul — 1 ta
+      if (!prem && L.length >= 1) return { err: 'limit', prem: 1 }; // 117: bepul — 1 ta
       if (L.length >= 500) return { err: 'limit' };
-      id = rid(10); L.unshift(id); await S.set(lk, L);
+      id = rid(10);
+      L.unshift(id);
+      await S.set(lk, L);
     }
-    const T = (await teacherOf(S, s.tg)) || (await ustOpen(S, s.tg)), want = b.g?.pub ? 1 : 0;
+    const T = (await teacherOf(S, s.tg)) || (await ustOpen(S, s.tg)),
+      want = b.g?.pub ? 1 : 0;
     // 116: ommaviy — admin tasdig'idan keyin; tahrir qilingan tasdiqlangan o'yin qayta ko'rikka
     const st = want ? 'wait' : '';
-    const it = { ...g, id, tg: s.tg, by: s.name, cr: T ? 1 : 0, st, p: old?.p || 0, rs: old?.rs || 0, rk: old?.rk || 0, coins: old?.coins || 0, c: old?.c || now(), ts: now() };
+    const it = {
+      ...g,
+      id,
+      tg: s.tg,
+      by: s.name,
+      cr: T ? 1 : 0,
+      st,
+      p: old?.p || 0,
+      rs: old?.rs || 0,
+      rk: old?.rk || 0,
+      coins: old?.coins || 0,
+      c: old?.c || now(),
+      ts: now(),
+    };
     await S.set('ug_' + id, it);
-    await ugPubIdx(S, id, false); await ugQueue(S, id, !!want);
+    await ugPubIdx(S, id, false);
+    await ugQueue(S, id, !!want);
     return { ok: 1, id, st };
   },
   async 'web.ug.mine'(S, b) {
-    const s = await who(S, b.token); if (!s) return { err: 'auth' };
-    const L = (await S.get('ugl_' + s.tg)) || []; await S.load(L.map(id => 'ug_' + id));
-    const out = []; for (const id of L) { const g = await S.get('ug_' + id); if (g) out.push({ ...ugCard(g), coins: g.coins || 0 }); }
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    const L = (await S.get('ugl_' + s.tg)) || [];
+    await S.load(L.map(id => 'ug_' + id));
+    const out = [];
+    for (const id of L) {
+      const g = await S.get('ug_' + id);
+      if (g) out.push({ ...ugCard(g), coins: g.coins || 0 });
+    }
     return { ok: 1, list: out };
   },
   async 'web.ug.del'(S, b) {
-    const s = await who(S, b.token); if (!s) return { err: 'auth' };
-    const id = uid(b.id), g = await S.get('ug_' + id); if (!g || g.tg !== s.tg) return { err: 'own' };
-    for (const x of g.items || []) if (x.im) await S.del('ugm_' + x.im);   // o'yin rasmlari ham o'chiriladi
-    await S.del('ug_' + id); await S.del('ugr_' + id); await ugPubIdx(S, id, false); await ugQueue(S, id, false);
-    const lk = 'ugl_' + s.tg; await S.set(lk, ((await S.get(lk)) || []).filter(x => x !== id));
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    const id = uid(b.id),
+      g = await S.get('ug_' + id);
+    if (!g || g.tg !== s.tg) return { err: 'own' };
+    for (const x of g.items || []) if (x.im) await S.del('ugm_' + x.im); // o'yin rasmlari ham o'chiriladi
+    await S.del('ug_' + id);
+    await S.del('ugr_' + id);
+    await ugPubIdx(S, id, false);
+    await ugQueue(S, id, false);
+    const lk = 'ugl_' + s.tg;
+    await S.set(
+      lk,
+      ((await S.get(lk)) || []).filter(x => x !== id),
+    );
     return { ok: 1 };
   },
   // muallif: barcha natijalar (113)
   async 'web.ug.stats'(S, b) {
-    const s = await who(S, b.token); if (!s) return { err: 'auth' };
-    const g = await S.get('ug_' + uid(b.id)); if (!g || g.tg !== s.tg) return { err: 'own' };
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    const g = await S.get('ug_' + uid(b.id));
+    if (!g || g.tg !== s.tg) return { err: 'own' };
     return { ok: 1, game: ugCard(g), rows: ((await S.get('ugr_' + g.id)) || []).map(({ tg, ...r }) => r) };
   },
   // rasm: mijoz 640px gacha kichraytirib webp/jpeg data URL yuboradi (≤150 KB)
   async 'web.ug.img'(S, b) {
-    const s = await who(S, b.token); if (!s) return { err: 'auth' };
-    const d = String(b.data || ''); if (!/^data:image\/(webp|jpeg|png);base64,[A-Za-z0-9+/=]+$/.test(d) || d.length > 200e3) return { err: 'img' };
-    if (!rateOk('ugimg:' + s.tg, 30) || !(await rl(S, 'imgd:' + s.tg, 30, 86400))) return { err: 'limit' };   // kuniga 30 ta rasm
-    const id = rid(10); await S.set('ugm_' + id, { d, tg: s.tg, t: now() }); return { ok: 1, id };
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    const d = String(b.data || '');
+    if (!/^data:image\/(webp|jpeg|png);base64,[A-Za-z0-9+/=]+$/.test(d) || d.length > 200e3) return { err: 'img' };
+    if (!rateOk('ugimg:' + s.tg, 30) || !(await rl(S, 'imgd:' + s.tg, 30, 86400))) return { err: 'limit' }; // kuniga 30 ta rasm
+    const id = rid(10);
+    await S.set('ugm_' + id, { d, tg: s.tg, t: now() });
+    return { ok: 1, id };
   },
   // havola bilan ochiladi; muallif Telegram ID si chiqmaydi; TOP-10 (113)
   async 'ug.get'(S, b) {
-    const g = await S.get('ug_' + uid(b.id)); if (!g) return { err: 'id' };
-    const { tg, rs, coins, ...pub } = g, top = ((await S.get('ugr_' + g.id)) || []).slice(0, 10).map(r => ({ n: r.n, ok: r.ok, nn: r.nn }));
+    const g = await S.get('ug_' + uid(b.id));
+    if (!g) return { err: 'id' };
+    const { tg, rs, coins, ...pub } = g,
+      top = ((await S.get('ugr_' + g.id)) || []).slice(0, 10).map(r => ({ n: r.n, ok: r.ok, nn: r.nn }));
     return { ok: 1, ...pub, r: r1(g), k: g.rk || 0, id: 'u-' + g.id, gid: g.id, fan: 'u', t: '', top };
   },
   async 'ug.res'(S, b) {
-    const g = await S.get('ug_' + uid(b.id)); if (!g) return { err: 'id' };
+    const g = await S.get('ug_' + uid(b.id));
+    if (!g) return { err: 'id' };
     if (!rateOk('ugres:' + g.id, 120)) return { ok: 1 };
     const s = b.token ? await who(S, b.token) : null;
-    if (!(await rl(S, 'ures:' + (s ? s.tg : b._ip || '-'), s ? 200 : 60, 3600))) return { ok: 1 };   // bazadagi cheklov: kirgan — 200/soat, mehmon IP — 60/soat
-    const n = Math.max(1, Math.min(Number(b.n) || 1, 60)), ok = Math.max(0, Math.min(Number(b.ok) || 0, n));
+    if (!(await rl(S, 'ures:' + (s ? s.tg : b._ip || '-'), s ? 200 : 60, 3600))) return { ok: 1 }; // bazadagi cheklov: kirgan — 200/soat, mehmon IP — 60/soat
+    const n = Math.max(1, Math.min(Number(b.n) || 1, 60)),
+      ok = Math.max(0, Math.min(Number(b.ok) || 0, n));
     let name = '';
-    if (s) { name = await feedAdd(S, s.tg, { id: 'u-' + g.id, title: g.title, type: g.type, ok, nn: n }); await gtRecord(S, s.tg, name, 'u-' + g.id, ok, n, b.wq); }
+    if (s) {
+      name = await feedAdd(S, s.tg, { id: 'u-' + g.id, title: g.title, type: g.type, ok, nn: n });
+      await gtRecord(S, s.tg, name, 'u-' + g.id, ok, n, b.wq);
+    }
     await ugResult(S, g, s?.tg || 0, name || s?.name, ok, n);
     return { ok: 1 };
   },
 
   // ---- Creator: topshiriq (istalgan o'yin) ----
   async 'web.gt.new'(S, b) {
-    const r = await teacherScope(S, b); if (r.err) return r;
-    const gr = String(b.gr || ''); if (!r.T.groups.includes(gr)) return { err: 'role' };
-    const m = await gameMeta(S, String(b.gid || '')); if (!m) return { err: 'gid' };
-    const until = Number(b.until) || 0; if (until < now() + 600e3 || until > now() + 31 * DAY) return { err: 'until' };
-    const id = now().toString(36); await S.set('gt_' + gr + '_' + id, { id, gr, ...m, until, c: now(), by: r.T.name });
+    const r = await teacherScope(S, b);
+    if (r.err) return r;
+    const gr = String(b.gr || '');
+    if (!r.T.groups.includes(gr)) return { err: 'role' };
+    const m = await gameMeta(S, String(b.gid || ''));
+    if (!m) return { err: 'gid' };
+    const until = Number(b.until) || 0;
+    if (until < now() + 600e3 || until > now() + 31 * DAY) return { err: 'until' };
+    const id = now().toString(36);
+    await S.set('gt_' + gr + '_' + id, { id, gr, ...m, until, c: now(), by: r.T.name });
     return { ok: 1, id };
   },
   async 'web.gt.list'(S, b) {
-    const r = await teacherScope(S, b); if (r.err) return r;
-    const gr = String(b.gr || ''); if (!r.T.groups.includes(gr)) return { err: 'role' };
-    const L = (await kvRange(S, 'gt_' + gr + '_')).map(x => parse(x.v)).filter(Boolean).sort((a, c) => c.c - a.c).slice(0, 12);
+    const r = await teacherScope(S, b);
+    if (r.err) return r;
+    const gr = String(b.gr || '');
+    if (!r.T.groups.includes(gr)) return { err: 'role' };
+    const L = (await kvRange(S, 'gt_' + gr + '_'))
+      .map(x => parse(x.v))
+      .filter(Boolean)
+      .sort((a, c) => c.c - a.c)
+      .slice(0, 12);
     for (const t of L) {
       const rows = (await kvRange(S, 'gtr_' + t.id + '_')).map(x => parse(x.v)).filter(Boolean);
-      const wq = {}; for (const p of rows) for (const q of p.wq || []) wq[q] = (wq[q] || 0) + 1;
-      t.rows = rows.map(p => ({ name: p.name, best: p.best, n: p.n, tries: p.tries })).sort((a, c) => c.best / c.n - a.best / a.n);
-      t.hard = Object.entries(wq).sort((a, c) => c[1] - a[1]).slice(0, 5).map(([q, k]) => ({ q, k }));   // 120: qaysi savolda ko'p xato
+      const wq = {};
+      for (const p of rows) for (const q of p.wq || []) wq[q] = (wq[q] || 0) + 1;
+      t.rows = rows
+        .map(p => ({ name: p.name, best: p.best, n: p.n, tries: p.tries }))
+        .sort((a, c) => c.best / c.n - a.best / a.n);
+      t.hard = Object.entries(wq)
+        .sort((a, c) => c[1] - a[1])
+        .slice(0, 5)
+        .map(([q, k]) => ({ q, k })); // 120: qaysi savolda ko'p xato
     }
     return { ok: 1, list: L };
   },
   async 'web.gt.del'(S, b) {
-    const r = await teacherScope(S, b); if (r.err) return r;
-    const gr = String(b.gr || ''); if (!r.T.groups.includes(gr)) return { err: 'role' };
-    await S.del('gt_' + gr + '_' + String(b.id || '').replace(/[^a-z0-9]/g, '')); return { ok: 1 };
+    const r = await teacherScope(S, b);
+    if (r.err) return r;
+    const gr = String(b.gr || '');
+    if (!r.T.groups.includes(gr)) return { err: 'role' };
+    await S.del('gt_' + gr + '_' + String(b.id || '').replace(/[^a-z0-9]/g, ''));
+    return { ok: 1 };
   },
   // talaba: o'z guruhlaridagi ochiq topshiriqlar
   async 'web.gt.my'(S, b) {
-    const s = await who(S, b.token); if (!s) return { err: 'auth' };
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
     const out = [];
-    for (const gr of await taskGroups(S, s.tg)) for (const r of await kvRange(S, 'gt_' + gr + '_')) {
-      const t = parse(r.v); if (!t || t.until < now() - 3 * DAY) continue;
-      const p = await S.get('gtr_' + t.id + '_' + s.tg); out.push({ id: t.id, cls: t.cls || null, gid: t.gid, title: t.title, type: t.type, until: t.until, by: t.by, open: t.until > now() ? 1 : 0, best: p ? p.best : null, n: p?.n || 0 });
-    }
+    for (const gr of await taskGroups(S, s.tg))
+      for (const r of await kvRange(S, 'gt_' + gr + '_')) {
+        const t = parse(r.v);
+        if (!t || t.until < now() - 3 * DAY) continue;
+        const p = await S.get('gtr_' + t.id + '_' + s.tg);
+        out.push({
+          id: t.id,
+          cls: t.cls || null,
+          gid: t.gid,
+          title: t.title,
+          type: t.type,
+          until: t.until,
+          by: t.by,
+          open: t.until > now() ? 1 : 0,
+          best: p ? p.best : null,
+          n: p?.n || 0,
+        });
+      }
     return { ok: 1, list: out.sort((a, c) => a.until - c.until) };
   },
 
   // ---- jonli xona (112): faqat savol-javobli turlar ----
   async 'web.live.new'(S, b) {
-    const s = await webWho(S, b); if (!s) return { err: 'auth' };   // Mini App (stok) ham xona ochadi
+    const s = await webWho(S, b);
+    if (!s) return { err: 'auth' }; // Mini App (stok) ham xona ochadi
     if (b.chain) return chainNew(S, s, b);
-    const g = await liveMix(S, s.tg, b, 10), qs = g && LIVE_T.includes(g.type) ? liveQs(g) : [];
+    const g = await liveMix(S, s.tg, b, 10),
+      qs = g && LIVE_T.includes(g.type) ? liveQs(g) : [];
     if (qs.length < 3) return { err: 'type' };
     if (!(await rl(S, 'ln:' + s.tg, 30, 3600))) return { err: 'slow' };
-    const code = await liveCode(S); if (!code) return { err: 'slow' };
-    const gr = await liveGr(S, s.tg, b.gr); if (gr == null) return { err: 'role' };
-    if (gr) { if (await openRoomOf(S, gr)) return { err: 'busy' }; await liveCloseGr(S, gr); }   // seminar ochiq — avval u yakunlanadi (o'zi yopilmaydi: arxiv, liga va uy vazifasini ishga tushiradi)
-    const cls = b.cls ? await S.get('cls_' + String(b.cls).replace(/[^a-z0-9]/g, '')) : null;   // 14-poll: sinf seminari — natija sinf jurnaliga
-    await S.set('lr_' + code, { host: s.tg, title: g.title, qs: qs.slice(0, 40), i: -1, ph: 'lobby', ts: now(), tm: g.type === 'kross' ? 45 : g.type === 'millioner' ? 30 : 20, ...(cls && cls.tg === s.tg ? { cls: cls.id } : {}), ...(gr ? { gr } : {}) });
-    if (gr) await S.set('lvg_' + gr, code);   // guruh talabalari ilovada «Jonli o'yin» tugmasini ko'radi (live.my)
+    const code = await liveCode(S);
+    if (!code) return { err: 'slow' };
+    const gr = await liveGr(S, s.tg, b.gr);
+    if (gr == null) return { err: 'role' };
+    if (gr) {
+      if (await openRoomOf(S, gr)) return { err: 'busy' };
+      await liveCloseGr(S, gr);
+    } // seminar ochiq — avval u yakunlanadi (o'zi yopilmaydi: arxiv, liga va uy vazifasini ishga tushiradi)
+    const cls = b.cls ? await S.get('cls_' + String(b.cls).replace(/[^a-z0-9]/g, '')) : null; // 14-poll: sinf seminari — natija sinf jurnaliga
+    await S.set('lr_' + code, {
+      host: s.tg,
+      title: g.title,
+      qs: qs.slice(0, 40),
+      i: -1,
+      ph: 'lobby',
+      ts: now(),
+      tm: g.type === 'kross' ? 45 : g.type === 'millioner' ? 30 : 20,
+      ...(cls && cls.tg === s.tg ? { cls: cls.id } : {}),
+      ...(gr ? { gr } : {}),
+    });
+    if (gr) await S.set('lvg_' + gr, code); // guruh talabalari ilovada «Jonli o'yin» tugmasini ko'radi (live.my)
     return { ok: 1, code };
   },
   async 'live.join'(S, b) {
-    const code = String(b.code || '').replace(/\D/g, '').slice(0, 6), R = await S.get('lr_' + code); if (!R || now() - R.ts > 3 * 3600e3) return { err: 'code' };
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      R = await S.get('lr_' + code);
+    if (!R || now() - R.ts > 3 * 3600e3) return { err: 'code' };
     if (!rateOk('lj:' + code, 200) || !(await rl(S, 'lj:' + code, 300, 3600))) return { err: 'slow' };
-    const { n, tg, m, pk } = await liveWho(S, b, R); if (R.gr && !m) return { err: 'member' };   // guruh xonasiga faqat guruh a'zolari
+    const { n, tg, m, pk } = await liveWho(S, b, R);
+    if (R.gr && !m) return { err: 'member' }; // guruh xonasiga faqat guruh a'zolari
     if (n.length < 2) return { err: 'name' };
-    const pre = 'la_' + code + '_', was = tg ? (await kvRange(S, pre)).find(x => parse(x.v)?.tg === tg) : null;
-    if (was) return { ok: 1, pid: was.k.slice(pre.length), title: R.title, back: 1 };   // qayta kirgan o'z ballini davom ettiradi
+    const pre = 'la_' + code + '_',
+      was = tg ? (await kvRange(S, pre)).find(x => parse(x.v)?.tg === tg) : null;
+    if (was) return { ok: 1, pid: was.k.slice(pre.length), title: R.title, back: 1 }; // qayta kirgan o'z ballini davom ettiradi
     const pid = rid(8);
-    if (R.chain) return chainJoin(S, code, R, pid, { n, ...(tg ? { tg } : {}), ...(m ? { m: 1 } : {}), ...(pk ? { pk } : {}) });
-    await S.set('la_' + code + '_' + pid, { n, s: 0, a: {}, ...(tg ? { tg } : {}), ...(m ? { m: 1 } : {}), ...(pk ? { pk } : {}), ...fresh() });
+    if (R.chain)
+      return chainJoin(S, code, R, pid, { n, ...(tg ? { tg } : {}), ...(m ? { m: 1 } : {}), ...(pk ? { pk } : {}) });
+    await S.set('la_' + code + '_' + pid, {
+      n,
+      s: 0,
+      a: {},
+      ...(tg ? { tg } : {}),
+      ...(m ? { m: 1 } : {}),
+      ...(pk ? { pk } : {}),
+      ...fresh(),
+    });
     return { ok: 1, pid, title: R.title };
   },
-  async 'live.my'(S, b) {   // talaba: guruhiga ochilgan jonli xona (kod termasdan kiradi)
-    const s = await who(S, b.token); if (!s) return { err: 'auth' };
+  async 'live.my'(S, b) {
+    // talaba: guruhiga ochilgan jonli xona (kod termasdan kiradi)
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
     for (const gr of await taskGroups(S, s.tg)) {
-      const code = await S.get('lvg_' + gr), R = code ? await S.get('lr_' + code) : null;
+      const code = await S.get('lvg_' + gr),
+        R = code ? await S.get('lr_' + code) : null;
       if (idle(R, now())) await liveEnd(S, R, code);
       if (R?.gr === gr && liveOpen(R, now())) return { ok: 1, code, title: R.title, mode: R.mode || '', gr };
     }
     return { ok: 1 };
   },
-  async 'web.live.jr'(S, b) {   // ustoz: guruhning jonli o'yinlari jurnali (oxirgi 20)
-    const r = await teacherScope(S, b); if (r.err) return r;
-    const gr = String(b.gr || ''); if (!r.T.groups.map(String).includes(gr)) return { err: 'role' };
-    return { ok: 1, list: (await kvRange(S, 'lvj_' + gr + '_')).map(x => parse(x.v)).filter(Boolean).sort((a, c) => c.ts - a.ts).slice(0, 20) };
+  async 'web.live.jr'(S, b) {
+    // ustoz: guruhning jonli o'yinlari jurnali (oxirgi 20)
+    const r = await teacherScope(S, b);
+    if (r.err) return r;
+    const gr = String(b.gr || '');
+    if (!r.T.groups.map(String).includes(gr)) return { err: 'role' };
+    return {
+      ok: 1,
+      list: (await kvRange(S, 'lvj_' + gr + '_'))
+        .map(x => parse(x.v))
+        .filter(Boolean)
+        .sort((a, c) => c.ts - a.ts)
+        .slice(0, 20),
+    };
   },
   async 'live.state'(S, b) {
     // kodlarni terib chiqishga qarshi: IP limiti faqat NOTO'G'RI kodga (12.11: sinf bitta Wi-Fi IP dan kiradi — 22+ o'yinchi umumiy limitga urilardi)
-    const code = String(b.code || '').replace(/\D/g, '').slice(0, 6), R = await S.get('lr_' + code); if (!R) return rateOk('ls:' + (b._ip || '-'), 30) ? { err: 'code' } : { err: 'slow' };
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      R = await S.get('lr_' + code);
+    if (!R) return rateOk('ls:' + (b._ip || '-'), 30) ? { err: 'code' } : { err: 'slow' };
     if (R.chain) return chainState(S, b, code, R);
-    if (R.mode) return { err: 'code' };   // eski rejimli xona (14.11 dan yo'q)
-    if (idle(R, now())) await liveEnd(S, R, code);   // 10 daqiqa harakatsiz: natija saqlanib yopiladi
-    const q = R.i >= 0 ? R.qs[R.i] : null, rev = R.ph === 'rev' || R.ph === 'end';
-    const out = { ok: 1, title: R.title, ph: R.ph, i: R.i, n: R.qs.length, ...grOf(R), ends: R.ends || 0, q: !q ? null : q.w ? { q: q.q, len: q.w.length, ...(rev ? { w: q.w } : {}) } : { q: q.q, o: q.o, ...(q.pts ? { pts: q.pts } : {}), ...(rev ? { c: q.c, e: q.e } : {}) } };
-    const p = b.pid ? await S.get(pkey(code, b.pid)) : null, host = !!(b.host && b.token && (await who(S, b.token))?.tg === R.host);
+    if (R.mode) return { err: 'code' }; // eski rejimli xona (14.11 dan yo'q)
+    if (idle(R, now())) await liveEnd(S, R, code); // 10 daqiqa harakatsiz: natija saqlanib yopiladi
+    const q = R.i >= 0 ? R.qs[R.i] : null,
+      rev = R.ph === 'rev' || R.ph === 'end';
+    const out = {
+      ok: 1,
+      title: R.title,
+      ph: R.ph,
+      i: R.i,
+      n: R.qs.length,
+      ...grOf(R),
+      ends: R.ends || 0,
+      q: !q
+        ? null
+        : q.w
+          ? { q: q.q, len: q.w.length, ...(rev ? { w: q.w } : {}) }
+          : { q: q.q, o: q.o, ...(q.pts ? { pts: q.pts } : {}), ...(rev ? { c: q.c, e: q.e } : {}) },
+    };
+    const p = b.pid ? await S.get(pkey(code, b.pid)) : null,
+      host = !!(b.host && b.token && (await who(S, b.token))?.tg === R.host);
     if (p) out.me = { s: p.s, a: p.a[R.i] ?? null, ...meOf(R, p, rev) };
     if (p && R.ph === 'end') out.mine = mistakes(R, p);
-    if (rev || R.ph === 'lobby' || host) out.board = await liveBoard(S, code, R, host);   // savol paytida jadval faqat xostga
-    if (host && R.ph === 'end') out.rep = report(R, (await kvRange(S, 'la_' + code + '_')).map(x => parse(x.v)).filter(Boolean));
+    if (rev || R.ph === 'lobby' || host) out.board = await liveBoard(S, code, R, host); // savol paytida jadval faqat xostga
+    if (host && R.ph === 'end')
+      out.rep = report(R, (await kvRange(S, 'la_' + code + '_')).map(x => parse(x.v)).filter(Boolean));
     return out;
   },
   async 'live.ans'(S, b) {
-    const code = String(b.code || '').replace(/\D/g, '').slice(0, 6), R = await S.get('lr_' + code); if (R?.mode) return { err: 'phase' };   // zanjir xonasida javob — live.hit
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      R = await S.get('lr_' + code);
+    if (R?.mode) return { err: 'phase' }; // zanjir xonasida javob — live.hit
     if (R?.ph !== 'q') return { err: 'phase' };
-    const k = 'la_' + code + '_' + String(b.pid || '').replace(/[^a-z0-9]/g, ''), p = await S.get(k); if (!p) return { err: 'pid' };
+    const k = 'la_' + code + '_' + String(b.pid || '').replace(/[^a-z0-9]/g, ''),
+      p = await S.get(k);
+    if (!p) return { err: 'pid' };
     if (p.a[R.i] != null) return { ok: 1, dup: 1 };
-    const Q = R.qs[R.i], j = Number(b.j), left = Math.max(0, (R.ends || 0) - now()), tez = Math.round(500 + 500 * left / (R.tm * 1000));
-    if (R.ends && now() > R.ends + 1500) return { err: 'phase' };   // vaqt tugadi (1,5 s tarmoq uchun)
-    if (Q.w) {   // krossvord: so'z to'g'ri bo'lguncha qayta urinish mumkin
+    const Q = R.qs[R.i],
+      j = Number(b.j),
+      left = Math.max(0, (R.ends || 0) - now()),
+      tez = Math.round(500 + (500 * left) / (R.tm * 1000));
+    if (R.ends && now() > R.ends + 1500) return { err: 'phase' }; // vaqt tugadi (1,5 s tarmoq uchun)
+    if (Q.w) {
+      // krossvord: so'z to'g'ri bo'lguncha qayta urinish mumkin
       if (wkey(b.w) !== Q.w) return { ok: 1, no: 1 };
-      p.a[R.i] = 1; p.s += tez; await S.set(k, p); return { ok: 1 };
+      p.a[R.i] = 1;
+      p.s += tez;
+      await S.set(k, p);
+      return { ok: 1 };
     }
-    if (!Number.isInteger(j) || j < 0 || j >= Q.o.length || (p.u?.i === R.i && p.u.cut.includes(j))) return { err: 'j' };
-    const r = answer(p, R.i, Q, j, Q.pts || tez); await S.set(k, p);
-    return r.again ? { ok: 1, again: 1, cut: r.cut } : { ok: 1 };   // to'g'ri-xatoligi javob ochilganda ko'rinadi
+    if (!Number.isInteger(j) || j < 0 || j >= Q.o.length || (p.u?.i === R.i && p.u.cut.includes(j)))
+      return { err: 'j' };
+    const r = answer(p, R.i, Q, j, Q.pts || tez);
+    await S.set(k, p);
+    return r.again ? { ok: 1, again: 1, cut: r.cut } : { ok: 1 }; // to'g'ri-xatoligi javob ochilganda ko'rinadi
   },
   // zanjir xonasi: mijozdagi o'yinning har javobi (ok: 1/0); ball va seriyani server hisoblaydi
   async 'live.hit'(S, b) {
-    const code = String(b.code || '').replace(/\D/g, '').slice(0, 6), R = await S.get('lr_' + code); if (!R?.chain || R.ph !== 'play' || Number(b.st) !== R.st) return { err: 'phase' };
-    const k = pkey(code, b.pid), p = await S.get(k); if (!p || p.cs == null) return { err: 'pid' };
-    sync(p, R.st); if (p.d || p.h >= HIT_MAX || !rateOk('lh:' + k, 120)) return { err: 'slow' };
-    const r = zhit(p, !!b.ok, b.ok ? '' : str(b.q, 160)); p.lt = now(); await S.set(k, p);
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      R = await S.get('lr_' + code);
+    if (!R?.chain || R.ph !== 'play' || Number(b.st) !== R.st) return { err: 'phase' };
+    const k = pkey(code, b.pid),
+      p = await S.get(k);
+    if (!p || p.cs == null) return { err: 'pid' };
+    sync(p, R.st);
+    if (p.d || p.h >= HIT_MAX || !rateOk('lh:' + k, 120)) return { err: 'slow' };
+    const r = zhit(p, !!b.ok, b.ok ? '' : str(b.q, 160));
+    p.lt = now();
+    await S.set(k, p);
     return { ok: 1, ...r, s: p.s, st: p.st, pu: p.pu };
   },
   // o'yinchi bosqichni tugatdi; hamma tugatgan bo'lsa — oraliq reyting
   async 'live.fin'(S, b) {
-    const code = String(b.code || '').replace(/\D/g, '').slice(0, 6), R = await S.get('lr_' + code); if (!R?.chain || R.ph !== 'play' || Number(b.st) !== R.st) return { ok: 1 };
-    const k = pkey(code, b.pid), p = await S.get(k); if (!p || p.cs == null) return { err: 'pid' };
-    sync(p, R.st); p.d = 1; p.lt = now(); await S.set(k, p);
-    const P = await zPlayers(S, code); if (stageDone(P, R.st, now())) await chainAdvance(S, R, code, P);
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      R = await S.get('lr_' + code);
+    if (!R?.chain || R.ph !== 'play' || Number(b.st) !== R.st) return { ok: 1 };
+    const k = pkey(code, b.pid),
+      p = await S.get(k);
+    if (!p || p.cs == null) return { err: 'pid' };
+    sync(p, R.st);
+    p.d = 1;
+    p.lt = now();
+    await S.set(k, p);
+    const P = await zPlayers(S, code);
+    if (stageDone(P, R.st, now())) await chainAdvance(S, R, code, P);
     return { ok: 1 };
   },
   // kuchaytirgich: zaxirada bo'lsa — shu savolga yoqiladi; bo'lmasa — coin evaziga olinadi (keyingi bosishda yoqiladi)
   async 'live.pu'(S, b) {
-    const code = String(b.code || '').replace(/\D/g, '').slice(0, 6), R = await S.get('lr_' + code);
-    if (R?.chain && R.ph === 'play') { const zk = pkey(code, b.pid), zp = await S.get(zk); if (!zp || !zpu(sync(zp, R.st), String(b.k || ''))) return { err: 'pu' }; await S.set(zk, zp); return { ok: 1, pu: zp.pu }; }
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      R = await S.get('lr_' + code);
+    if (R?.chain && R.ph === 'play') {
+      const zk = pkey(code, b.pid),
+        zp = await S.get(zk);
+      if (!zp || !zpu(sync(zp, R.st), String(b.k || ''))) return { err: 'pu' };
+      await S.set(zk, zp);
+      return { ok: 1, pu: zp.pu };
+    }
     if (!R || R.mode || R.ph !== 'q') return { err: 'phase' };
-    const k = pkey(code, b.pid), p = await S.get(k), pu = String(b.k || ''); if (!p) return { err: 'pid' };
+    const k = pkey(code, b.pid),
+      p = await S.get(k),
+      pu = String(b.k || '');
+    if (!p) return { err: 'pid' };
     if (!PU.includes(pu) || !rateOk('lp:' + k, 30)) return { err: 'pu' };
-    if (p.pu?.[pu] > 0) { const r = activate(p, pu, R.i, R.qs[R.i]); if (r.ok) await S.set(k, p); return r; }
+    if (p.pu?.[pu] > 0) {
+      const r = activate(p, pu, R.i, R.qs[R.i]);
+      if (r.ok) await S.set(k, p);
+      return r;
+    }
     const pk = p.pk || (p.tg ? (await memsOfTg(S, p.tg))[0]?.pk : null);
     if (!pk || !(await spendCoins(S, pk, NARX))) return { err: 'coins', need: NARX };
-    p.pu = { ...fresh().pu, ...p.pu, [pu]: 1 }; await S.set(k, p); return { ok: 1, bought: 1 };
+    p.pu = { ...fresh().pu, ...p.pu, [pu]: 1 };
+    await S.set(k, p);
+    return { ok: 1, bought: 1 };
   },
   // talaba savol ochiq paytida ilovadan chiqdi (visibilitychange) — xost reytingi va hisobotida ko'rinadi
   async 'live.exit'(S, b) {
-    const code = String(b.code || '').replace(/\D/g, '').slice(0, 6), R = await S.get('lr_' + code); if (!R || R.mode || R.ph !== 'q') return { ok: 1 };
-    const k = pkey(code, b.pid), p = await S.get(k); if (!p || p.a[R.i] != null || !rateOk('lx:' + k, 6)) return { ok: 1 };
-    p.f = (p.f || 0) + 1; await S.set(k, p); return { ok: 1 };
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      R = await S.get('lr_' + code);
+    if (!R || R.mode || R.ph !== 'q') return { ok: 1 };
+    const k = pkey(code, b.pid),
+      p = await S.get(k);
+    if (!p || p.a[R.i] != null || !rateOk('lx:' + k, 6)) return { ok: 1 };
+    p.f = (p.f || 0) + 1;
+    await S.set(k, p);
+    return { ok: 1 };
   },
-  async 'web.live.next'(S, b) {   // xost: lobby → savol → javob ochish → keyingi … → yakun
-    const s = await who(S, b.token); if (!s) return { err: 'auth' };
-    const code = String(b.code || '').replace(/\D/g, '').slice(0, 6), R = await S.get('lr_' + code); if (!R || R.host !== s.tg) return { err: 'own' };
-    if (R.chain) {   // Boshlash → o'yin; o'yin paytida — erta yopish; oraliqda — kutmasdan keyingisi
-      if (R.ph === 'lobby') R.ph = 'play'; else if (R.ph === 'gap') { R.gapEnds = 0; tick(R, now()); } else if (R.ph === 'play') { await chainAdvance(S, R, code, await zPlayers(S, code)); return { ok: 1, ph: R.ph, i: R.st }; }
+  async 'web.live.next'(S, b) {
+    // xost: lobby → savol → javob ochish → keyingi … → yakun
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      R = await S.get('lr_' + code);
+    if (!R || R.host !== s.tg) return { err: 'own' };
+    if (R.chain) {
+      // Boshlash → o'yin; o'yin paytida — erta yopish; oraliqda — kutmasdan keyingisi
+      if (R.ph === 'lobby') R.ph = 'play';
+      else if (R.ph === 'gap') {
+        R.gapEnds = 0;
+        tick(R, now());
+      } else if (R.ph === 'play') {
+        await chainAdvance(S, R, code, await zPlayers(S, code));
+        return { ok: 1, ph: R.ph, i: R.st };
+      }
     } else if (R.mode) R.ph = 'end';
     else if (R.ph === 'q') R.ph = 'rev';
-    else if (R.i + 1 < R.qs.length) { R.i++; R.ph = 'q'; R.ends = now() + R.tm * 1000; }
-    else R.ph = 'end';
+    else if (R.i + 1 < R.qs.length) {
+      R.i++;
+      R.ph = 'q';
+      R.ends = now() + R.tm * 1000;
+    } else R.ph = 'end';
     await liveSave(S, R, code);
-    R.ts = now(); await S.set('lr_' + code, R); return { ok: 1, ph: R.ph, i: R.i };
+    R.ts = now();
+    await S.set('lr_' + code, R);
+    return { ok: 1, ph: R.ph, i: R.i };
   },
 
   // ---- video: Creator o'z guruhlari uchun (121); umumiyga admin tasdig'i ----
   async 'web.vid.save'(S, b) {
-    const r = await teacherScope(S, b); if (r.err) return r;
-    const v = vidValid(b); if (v.err) return v;
-    const id = String(b.id || '').replace(/[^a-z0-9]/g, '').slice(0, 12) || rid(10), old = await S.get('vidc_' + id);
+    const r = await teacherScope(S, b);
+    if (r.err) return r;
+    const v = vidValid(b);
+    if (v.err) return v;
+    const id =
+        String(b.id || '')
+          .replace(/[^a-z0-9]/g, '')
+          .slice(0, 12) || rid(10),
+      old = await S.get('vidc_' + id);
     if (old && old.tid !== r.T.id) return { err: 'own' };
-    await S.set('vidc_' + id, { ...v, id, tid: r.T.id, by: r.T.name, groups: r.T.groups, pub: b.pub ? 'wait' : '', ts: now() });
+    await S.set('vidc_' + id, {
+      ...v,
+      id,
+      tid: r.T.id,
+      by: r.T.name,
+      groups: r.T.groups,
+      pub: b.pub ? 'wait' : '',
+      ts: now(),
+    });
     return { ok: 1, id };
   },
   async 'web.vid.mine'(S, b) {
-    const r = await teacherScope(S, b); if (r.err) return r;
+    const r = await teacherScope(S, b);
+    if (r.err) return r;
     return { ok: 1, list: (await kvRange(S, 'vidc_')).map(x => parse(x.v)).filter(v => v && v.tid === r.T.id) };
   },
-  async 'web.vid.my'(S, b) {   // talaba: guruhi Creator'larining videolari (mavzu bo'yicha)
-    const s = await who(S, b.token); if (!s) return { err: 'auth' };
-    const G = new Set((await enrollments(S, s.tg)).map(e => e.gr)), o = {};
-    for (const x of await kvRange(S, 'vidc_')) { const v = parse(x.v); if (v && v.groups.some(g => G.has(g)) && !o[v.key]) o[v.key] = v; }
+  async 'web.vid.my'(S, b) {
+    // talaba: guruhi Creator'larining videolari (mavzu bo'yicha)
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    const G = new Set((await enrollments(S, s.tg)).map(e => e.gr)),
+      o = {};
+    for (const x of await kvRange(S, 'vidc_')) {
+      const v = parse(x.v);
+      if (v && v.groups.some(g => G.has(g)) && !o[v.key]) o[v.key] = v;
+    }
     return { ok: 1, v: o };
-  }
+  },
 };
 function vidValid(b) {
-  const key = String(b.key || ''); if (!/^[a-z0-9]+-[a-z0-9]+$/.test(key)) return { err: 'key' };
-  const m = String(b.yt || '').match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([A-Za-z0-9_-]{11})/), yt = m ? m[1] : String(b.yt || '');
+  const key = String(b.key || '');
+  if (!/^[a-z0-9]+-[a-z0-9]+$/.test(key)) return { err: 'key' };
+  const m = String(b.yt || '').match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([A-Za-z0-9_-]{11})/),
+    yt = m ? m[1] : String(b.yt || '');
   if (!/^[A-Za-z0-9_-]{11}$/.test(yt)) return { err: 'yt' };
-  const qs = (Array.isArray(b.qs) ? b.qs : []).slice(0, 12).map(x => ({ at: Math.max(1, Math.round(Number(x?.at) || 0)), q: str(x?.q, 300), o: (Array.isArray(x?.o) ? x.o : []).slice(0, 4).map(o => str(o, 160)).filter(Boolean), c: Number(x?.c) || 0, e: str(x?.e, 300) }))
-    .filter(x => x.q && x.o.length >= 2 && x.c < x.o.length).sort((a, c) => a.at - c.at);
+  const qs = (Array.isArray(b.qs) ? b.qs : [])
+    .slice(0, 12)
+    .map(x => ({
+      at: Math.max(1, Math.round(Number(x?.at) || 0)),
+      q: str(x?.q, 300),
+      o: (Array.isArray(x?.o) ? x.o : [])
+        .slice(0, 4)
+        .map(o => str(o, 160))
+        .filter(Boolean),
+      c: Number(x?.c) || 0,
+      e: str(x?.e, 300),
+    }))
+    .filter(x => x.q && x.o.length >= 2 && x.c < x.o.length)
+    .sort((a, c) => a.at - c.at);
   return { key, yt, title: str(b.title, 120), qs };
 }
 
 // GET /api?action=hamjamiyat — tasdiqlangan ommaviy o'yinlar + haftalik Creatorlar (107, 115)
 export async function hamjamiyat(S) {
-  const L = ((await S.get('ugpub')) || []).slice(0, 200); await S.load(L.map(id => 'ug_' + id));
-  const list = []; for (const id of L) { const g = await S.get('ug_' + id); if (g && g.st === 'ok') list.push(ugCard(g)); }
-  list.sort((a, b) => b.feat - a.feat);   // 130: «Tavsiya» oldinda
-  const W = (await S.get('cw_' + week())) || {}, cr = Object.values(W).sort((a, b) => b.p - a.p).slice(0, 10);
+  const L = ((await S.get('ugpub')) || []).slice(0, 200);
+  await S.load(L.map(id => 'ug_' + id));
+  const list = [];
+  for (const id of L) {
+    const g = await S.get('ug_' + id);
+    if (g && g.st === 'ok') list.push(ugCard(g));
+  }
+  list.sort((a, b) => b.feat - a.feat); // 130: «Tavsiya» oldinda
+  const W = (await S.get('cw_' + week())) || {},
+    cr = Object.values(W)
+      .sort((a, b) => b.p - a.p)
+      .slice(0, 10);
   return { ok: 1, list, creators: cr };
 }
 
 export const ADMIN_SAYT3 = {
   // 116: ommaviy o'yinlar navbati
   async 'ug.queue'(S) {
-    const Q = (await S.get('ugq')) || []; await S.load(Q.map(id => 'ug_' + id));
-    const out = []; for (const id of Q) { const g = await S.get('ug_' + id); if (g && g.st === 'wait') { const { tg, ...x } = g; out.push(x); } }
+    const Q = (await S.get('ugq')) || [];
+    await S.load(Q.map(id => 'ug_' + id));
+    const out = [];
+    for (const id of Q) {
+      const g = await S.get('ug_' + id);
+      if (g && g.st === 'wait') {
+        const { tg, ...x } = g;
+        out.push(x);
+      }
+    }
     return { ok: 1, list: out };
   },
-  async 'ug.ok'(S, b) { const g = await S.get('ug_' + uid(b.id)); if (!g) return { err: 'id' }; g.st = 'ok'; g.why = ''; await S.set('ug_' + g.id, g); await ugPubIdx(S, g.id, true); await ugQueue(S, g.id, false); ugNotify(S, g, true); return { ok: 1 }; },   // 132
-  async 'ug.no'(S, b) { const g = await S.get('ug_' + uid(b.id)); if (!g) return { err: 'id' }; g.st = 'no'; g.why = str(b.why, 200); await S.set('ug_' + g.id, g); await ugPubIdx(S, g.id, false); await ugQueue(S, g.id, false); ugNotify(S, g, false, g.why); return { ok: 1 }; },   // 131
+  async 'ug.ok'(S, b) {
+    const g = await S.get('ug_' + uid(b.id));
+    if (!g) return { err: 'id' };
+    g.st = 'ok';
+    g.why = '';
+    await S.set('ug_' + g.id, g);
+    await ugPubIdx(S, g.id, true);
+    await ugQueue(S, g.id, false);
+    ugNotify(S, g, true);
+    return { ok: 1 };
+  }, // 132
+  async 'ug.no'(S, b) {
+    const g = await S.get('ug_' + uid(b.id));
+    if (!g) return { err: 'id' };
+    g.st = 'no';
+    g.why = str(b.why, 200);
+    await S.set('ug_' + g.id, g);
+    await ugPubIdx(S, g.id, false);
+    await ugQueue(S, g.id, false);
+    ugNotify(S, g, false, g.why);
+    return { ok: 1 };
+  }, // 131
   // video: admin to'g'ridan-to'g'ri yoki Creator videosini umumiyga tasdiqlash (vidc id)
   async 'vid.set'(S, b) {
-    if (b.from) { const v = await S.get('vidc_' + String(b.from)); if (!v) return { err: 'id' }; await S.set('vid_' + v.key, { yt: v.yt, title: v.title, qs: v.qs, by: v.by, ts: now() }); v.pub = 'ok'; await S.set('vidc_' + v.id, v); return { ok: 1, key: v.key }; }
-    const v = vidValid(b); if (v.err) return v;
+    if (b.from) {
+      const v = await S.get('vidc_' + String(b.from));
+      if (!v) return { err: 'id' };
+      await S.set('vid_' + v.key, { yt: v.yt, title: v.title, qs: v.qs, by: v.by, ts: now() });
+      v.pub = 'ok';
+      await S.set('vidc_' + v.id, v);
+      return { ok: 1, key: v.key };
+    }
+    const v = vidValid(b);
+    if (v.err) return v;
     await S.set('vid_' + v.key, { yt: v.yt, title: v.title, qs: v.qs, ts: now() });
     return { ok: 1, key: v.key, n: v.qs.length };
   },
-  async 'vid.no'(S, b) { const v = await S.get('vidc_' + String(b.id || '')); if (!v) return { err: 'id' }; v.pub = 'no'; v.why = str(b.why, 200); await S.set('vidc_' + v.id, v); return { ok: 1 }; },
-  async 'vid.queue'(S) { return { ok: 1, list: (await kvRange(S, 'vidc_')).map(x => parse(x.v)).filter(v => v && v.pub === 'wait') }; },
-  async 'vid.del'(S, b) { await S.del('vid_' + String(b.key || '')); return { ok: 1 }; }
+  async 'vid.no'(S, b) {
+    const v = await S.get('vidc_' + String(b.id || ''));
+    if (!v) return { err: 'id' };
+    v.pub = 'no';
+    v.why = str(b.why, 200);
+    await S.set('vidc_' + v.id, v);
+    return { ok: 1 };
+  },
+  async 'vid.queue'(S) {
+    return { ok: 1, list: (await kvRange(S, 'vidc_')).map(x => parse(x.v)).filter(v => v && v.pub === 'wait') };
+  },
+  async 'vid.del'(S, b) {
+    await S.del('vid_' + String(b.key || ''));
+    return { ok: 1 };
+  },
 };
 // GET /api?action=video — umumiy mavzu videolari
 export async function videos(S) {
-  const o = {}; for (const r of await kvRange(S, 'vid_')) { const v = parse(r.v); if (v) o[r.k.slice(4)] = v; }
+  const o = {};
+  for (const r of await kvRange(S, 'vid_')) {
+    const v = parse(r.v);
+    if (v) o[r.k.slice(4)] = v;
+  }
   return { ok: 1, v: o };
 }
 // GET /api/ugm/<id> — o'yin rasmi
 export async function ugImg(S, id) {
-  const v = await S.get('ugm_' + String(id || '').replace(/[^a-z0-9]/g, '').slice(0, 12)); if (!v?.d) return null;
-  const m = v.d.match(/^data:(image\/[a-z]+);base64,(.*)$/); if (!m) return null;
+  const v = await S.get(
+    'ugm_' +
+      String(id || '')
+        .replace(/[^a-z0-9]/g, '')
+        .slice(0, 12),
+  );
+  if (!v?.d) return null;
+  const m = v.d.match(/^data:(image\/[a-z]+);base64,(.*)$/);
+  if (!m) return null;
   const bin = Uint8Array.from(atob(m[2]), c => c.charCodeAt(0));
-  return new Response(bin, { headers: { 'Content-Type': m[1], 'Cache-Control': 'public, max-age=86400', 'X-Content-Type-Options': 'nosniff' } });
+  return new Response(bin, {
+    headers: { 'Content-Type': m[1], 'Cache-Control': 'public, max-age=86400', 'X-Content-Type-Options': 'nosniff' },
+  });
 }

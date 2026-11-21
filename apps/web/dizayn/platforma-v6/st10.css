@@ -1,209 +1,947 @@
 /* 11.11 tun — Figma «Maket v2»: telefon = kompyuterning kichik varianti (bir xil tuzilma, kam ustun, kichik o'lcham) */
 
 /* ----- HEADER: bir qator — logo + 4 rol + avatar; seriya/coin va hamburger yo'q ----- */
-html:root body header.tb #tbr .chp,html:root body header.tb .mnu9,html:root body header.tb label.gs,html:root body header.tb .brand.mtb{display:none!important}
-html:root body header.tb{flex-wrap:nowrap!important;justify-content:space-between;gap:8px}
-html:root body header.tb .nav8.nv4{display:flex!important;order:0!important;flex:0 1 auto!important;background:var(--c-bg)!important}
-@media(max-width:560px){
- html:root body header.tb{padding:8px 16px!important;min-height:52px}
- html:root body header.tb .brand8 .wm18{display:none!important}
- html:root body header.tb .brand8 svg{width:24px;height:20px}
- html:root body header.tb .nav8.nv4{padding:3px!important;gap:2px!important}
- html:root body header.tb .nav8.nv4 .rb4{flex:0 0 auto!important;height:28px!important;padding:0 9px!important;font-size:.75rem!important}
- html:root body header.tb .acc19b .av{width:30px!important;height:30px!important;font-size:.75rem!important}}
-@media(max-width:359px){html:root body header.tb .nav8.nv4 .rb4{padding:0 6px!important;font-size:.75rem!important}}
+html:root body header.tb #tbr .chp,
+html:root body header.tb .mnu9,
+html:root body header.tb label.gs,
+html:root body header.tb .brand.mtb {
+  display: none !important;
+}
+html:root body header.tb {
+  flex-wrap: nowrap !important;
+  justify-content: space-between;
+  gap: 8px;
+}
+html:root body header.tb .nav8.nv4 {
+  display: flex !important;
+  order: 0 !important;
+  flex: 0 1 auto !important;
+  background: var(--c-bg) !important;
+}
+@media (max-width: 560px) {
+  html:root body header.tb {
+    padding: 8px 16px !important;
+    min-height: 52px;
+  }
+  html:root body header.tb .brand8 .wm18 {
+    display: none !important;
+  }
+  html:root body header.tb .brand8 svg {
+    width: 24px;
+    height: 20px;
+  }
+  html:root body header.tb .nav8.nv4 {
+    padding: 3px !important;
+    gap: 2px !important;
+  }
+  html:root body header.tb .nav8.nv4 .rb4 {
+    flex: 0 0 auto !important;
+    height: 28px !important;
+    padding: 0 9px !important;
+    font-size: 0.75rem !important;
+  }
+  html:root body header.tb .acc19b .av {
+    width: 30px !important;
+    height: 30px !important;
+    font-size: 0.75rem !important;
+  }
+}
+@media (max-width: 359px) {
+  html:root body header.tb .nav8.nv4 .rb4 {
+    padding: 0 6px !important;
+    font-size: 0.75rem !important;
+  }
+}
 
 /* ----- KONTEYNER ----- */
-:root body .p10{max-width:1120px;margin:0 auto;width:100%}
-:root body .p10 .rh4,:root body .p10 .sb4x{padding-left:0!important;padding-right:0!important;border:0!important}
-:root body .p10 .sb4x{padding-top:0!important}
-:root body .p10 .s9 .kt3{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 16px}
-:root body .p10 .s9 .kt3 h2{font-size:1.75rem;line-height:34px;margin:0}
-:root body .p10 .s9 .kt3 small{color:var(--c-muted);font-size:.875rem}
+:root body .p10 {
+  max-width: 1120px;
+  margin: 0 auto;
+  width: 100%;
+}
+:root body .p10 .rh4,
+:root body .p10 .sb4x {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  border: 0 !important;
+}
+:root body .p10 .sb4x {
+  padding-top: 0 !important;
+}
+:root body .p10 .s9 .kt3 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 16px;
+}
+:root body .p10 .s9 .kt3 h2 {
+  font-size: 1.75rem;
+  line-height: 34px;
+  margin: 0;
+}
+:root body .p10 .s9 .kt3 small {
+  color: var(--c-muted);
+  font-size: 0.875rem;
+}
 
 /* ----- TEPA BLOK ----- */
-:root body .tp10{display:grid;padding-top:48px!important;padding-bottom:0!important;margin:0}
-:root body .tp10 h1{margin:0;letter-spacing:-.02em}
-:root body .hr10{display:flex;align-items:center}
-:root body .hr10>div{flex:1;min-width:0;display:grid}
-:root body .hr10 .bn3.bp3{flex:none;white-space:nowrap}
-:root body .rw10{display:flex;align-items:center;gap:14px;background:var(--c-surface);border:1px solid var(--c-line-2);min-width:0}
-:root body .rw10>b{flex:none;font-size:1rem}
-:root body .rw10 .fl10{flex:1;min-width:0;color:var(--c-muted);font-size:.9375rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-:root body .rw10 form{flex:1;display:flex;gap:10px;min-width:0;margin:0;padding:0;background:none;border:0;box-shadow:none}
-:root body .rw10 form input{flex:1;min-width:0;padding:0 14px;color:var(--c-text);font:inherit}
-:root body .rw10 form :is(.sl9,select){flex:0 1 200px;min-height:40px;height:40px;border-radius:10px}
-:root body .rw10 :is(button.pill,.bn3.bp3,form button[type=submit]){flex:none;height:36px;min-height:36px;padding:0 16px;border-radius:99px;background:#121212!important;color:#fff!important;border:0;font-size:.8125rem;font-weight:600;box-shadow:none}
-:root body .rw10 .fc2{flex:1;gap:6px;overflow-x:auto;margin:0;padding:0;scrollbar-width:none}
-:root body .rw10 .fc2 button,:root body .rw10 .th4 button{flex:none;height:34px;padding:0 12px;border-radius:99px;border:1px solid var(--c-line-2);background:none;color:var(--c-text);font-size:.8125rem;font-weight:600;white-space:nowrap}
-:root body .rw10 :is(.fc2,.th4) button[aria-pressed=true],:root body .rw10 .fc2 button.on{background:#F5B400;border-color:#F5B400;color:#121212}
-:root body .rw10 .th4{display:flex;gap:6px;overflow:visible}
+:root body .tp10 {
+  display: grid;
+  padding-top: 48px !important;
+  padding-bottom: 0 !important;
+  margin: 0;
+}
+:root body .tp10 h1 {
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+:root body .hr10 {
+  display: flex;
+  align-items: center;
+}
+:root body .hr10 > div {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+}
+:root body .hr10 .bn3.bp3 {
+  flex: none;
+  white-space: nowrap;
+}
+:root body .rw10 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--c-surface);
+  border: 1px solid var(--c-line-2);
+  min-width: 0;
+}
+:root body .rw10 > b {
+  flex: none;
+  font-size: 1rem;
+}
+:root body .rw10 .fl10 {
+  flex: 1;
+  min-width: 0;
+  color: var(--c-muted);
+  font-size: 0.9375rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+:root body .rw10 form {
+  flex: 1;
+  display: flex;
+  gap: 10px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+:root body .rw10 form input {
+  flex: 1;
+  min-width: 0;
+  padding: 0 14px;
+  color: var(--c-text);
+  font: inherit;
+}
+:root body .rw10 form :is(.sl9, select) {
+  flex: 0 1 200px;
+  min-height: 40px;
+  height: 40px;
+  border-radius: 10px;
+}
+:root body .rw10 :is(button.pill, .bn3.bp3, form button[type='submit']) {
+  flex: none;
+  height: 36px;
+  min-height: 36px;
+  padding: 0 16px;
+  border-radius: 99px;
+  background: #121212 !important;
+  color: #fff !important;
+  border: 0;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  box-shadow: none;
+}
+:root body .rw10 .fc2 {
+  flex: 1;
+  gap: 6px;
+  overflow-x: auto;
+  margin: 0;
+  padding: 0;
+  scrollbar-width: none;
+}
+:root body .rw10 .fc2 button,
+:root body .rw10 .th4 button {
+  flex: none;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 99px;
+  border: 1px solid var(--c-line-2);
+  background: none;
+  color: var(--c-text);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+:root body .rw10 :is(.fc2, .th4) button[aria-pressed='true'],
+:root body .rw10 .fc2 button.on {
+  background: #f5b400;
+  border-color: #f5b400;
+  color: #121212;
+}
+:root body .rw10 .th4 {
+  display: flex;
+  gap: 6px;
+  overflow: visible;
+}
 
 /* ----- QISQA KARTA: ikonka tepada, nom ostida; 6 ustun ----- */
-:root body .p10 .g9{display:grid}
-:root body .p10 .t9{position:relative;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:104px;padding:12px 6px;text-align:center;cursor:pointer;font:inherit;color:var(--c-text);background:var(--c-surface);border:1px solid var(--c-line-2)}
-:root body .p10 .t9>span:first-child{width:40px;height:40px;border-radius:12px}
-:root body .p10 .t9 b{font-size:.9375rem;line-height:19px;font-weight:600}
-:root body .p10 .t9 .lk9{position:absolute;top:8px;right:8px;margin:0}
-:root body .p10 .t9:disabled{opacity:.6}
+:root body .p10 .g9 {
+  display: grid;
+}
+:root body .p10 .t9 {
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 104px;
+  padding: 12px 6px;
+  text-align: center;
+  cursor: pointer;
+  font: inherit;
+  color: var(--c-text);
+  background: var(--c-surface);
+  border: 1px solid var(--c-line-2);
+}
+:root body .p10 .t9 > span:first-child {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+}
+:root body .p10 .t9 b {
+  font-size: 0.9375rem;
+  line-height: 19px;
+  font-weight: 600;
+}
+:root body .p10 .t9 .lk9 {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  margin: 0;
+}
+:root body .p10 .t9:disabled {
+  opacity: 0.6;
+}
 
 /* ----- IKKI QATORLI KARTA va FAN: 4 ustun ----- */
-:root body .cg10,:root body .p10 .fg8,:root body .ek10 .ak-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-:root body .c10,:root body .ek10 .ak-card{display:grid;gap:4px;align-content:start;padding:20px;border-radius:18px;text-align:left;text-decoration:none;font:inherit;color:var(--c-text);background:var(--c-surface);border:1px solid var(--c-line-2);box-shadow:none;min-height:0}
-:root body button.c10,:root body a.c10{cursor:pointer}
-:root body .c10 b,:root body .ek10 .ak-card b{font-size:1.0625rem;line-height:22px;font-weight:600}
-:root body .c10 small,:root body .ek10 .ak-card small{font-size:.875rem;line-height:19px;color:var(--c-muted)}
-:root body .c10.off,:root body .ek10 .ak-card:not(.on){opacity:.55}
-:root body .ek10 .ak-card .ak-tag,:root body .ek10 .ak-card:not(.on) .ak-st{display:none}
-:root body .ek10 .ak-card .ak-st{justify-self:start;font-size:.75rem;font-weight:600;color:#8A6400;background:none;padding:0}
-:root body .ek10 .ak-more{margin-top:40px}
-:root body .ek10 .ak-more summary{font-size:1.75rem;line-height:34px;font-weight:700;list-style:none;margin-bottom:16px;cursor:default;pointer-events:none}
-:root body .ek10 .ak-more summary::-webkit-details-marker{display:none}
-:root body .p10 .fk8{padding:20px;border-radius:18px;background:var(--c-surface);border:1px solid var(--c-line-2);box-shadow:none}
-:root body .p10 .fk8 b{font-size:1.0625rem;line-height:22px}
-:root body .md10 .cl8{border:0;box-shadow:none;padding:0;background:none}
-:root body .md10 .pl7{flex-direction:column;align-items:flex-start;gap:12px}
+:root body .cg10,
+:root body .p10 .fg8,
+:root body .ek10 .ak-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+:root body .c10,
+:root body .ek10 .ak-card {
+  display: grid;
+  gap: 4px;
+  align-content: start;
+  padding: 20px;
+  border-radius: 18px;
+  text-align: left;
+  text-decoration: none;
+  font: inherit;
+  color: var(--c-text);
+  background: var(--c-surface);
+  border: 1px solid var(--c-line-2);
+  box-shadow: none;
+  min-height: 0;
+}
+:root body button.c10,
+:root body a.c10 {
+  cursor: pointer;
+}
+:root body .c10 b,
+:root body .ek10 .ak-card b {
+  font-size: 1.0625rem;
+  line-height: 22px;
+  font-weight: 600;
+}
+:root body .c10 small,
+:root body .ek10 .ak-card small {
+  font-size: 0.875rem;
+  line-height: 19px;
+  color: var(--c-muted);
+}
+:root body .c10.off,
+:root body .ek10 .ak-card:not(.on) {
+  opacity: 0.55;
+}
+:root body .ek10 .ak-card .ak-tag,
+:root body .ek10 .ak-card:not(.on) .ak-st {
+  display: none;
+}
+:root body .ek10 .ak-card .ak-st {
+  justify-self: start;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #8a6400;
+  background: none;
+  padding: 0;
+}
+:root body .ek10 .ak-more {
+  margin-top: 40px;
+}
+:root body .ek10 .ak-more summary {
+  font-size: 1.75rem;
+  line-height: 34px;
+  font-weight: 700;
+  list-style: none;
+  margin-bottom: 16px;
+  cursor: default;
+  pointer-events: none;
+}
+:root body .ek10 .ak-more summary::-webkit-details-marker {
+  display: none;
+}
+:root body .p10 .fk8 {
+  padding: 20px;
+  border-radius: 18px;
+  background: var(--c-surface);
+  border: 1px solid var(--c-line-2);
+  box-shadow: none;
+}
+:root body .p10 .fk8 b {
+  font-size: 1.0625rem;
+  line-height: 22px;
+}
+:root body .md10 .cl8 {
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  background: none;
+}
+:root body .md10 .pl7 {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
 
-@media(max-width:900px){:root body .p10 .g9{grid-template-columns:repeat(4,1fr)}:root body .cg10,:root body .p10 .fg8,:root body .ek10 .ak-grid{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:560px){
- :root body .p10 .s9 .kt3 small{font-size:.75rem}
- :root body .ek10 .ak-more{margin-top:20px}:root body .ek10 .ak-more summary{margin-bottom:8px}
- :root body .tp10{padding-top:20px!important}
- :root body .hr10 .bn3.bp3{padding:0 14px}
- :root body .rw10{gap:8px}
- :root body .rw10>b{font-size:.75rem}
- :root body .rw10 .fl10{font-size:.75rem}
- :root body .rw10 form{gap:6px}
- :root body .rw10 form :is(.sl9,select){height:32px;min-height:32px;font-size:.75rem;padding:0 22px 0 8px;background-position:right 8px center}
- :root body .rw10 :is(button.pill,.bn3.bp3,form button[type=submit]){height:32px;min-height:32px;padding:0 12px;font-size:.75rem}
- :root body .rw10 :is(.fc2,.th4) button{height:28px;padding:0 9px;font-size:.75rem}
- :root body .p10 .t9{padding:8px 4px;gap:6px}
- :root body .p10 .t9>span:first-child{width:30px;height:30px;border-radius:9px}
- :root body .p10 .t9>span:first-child svg{width:16px;height:16px}
- :root body .p10 .t9 b{font-size:.75rem;line-height:15px}
- :root body .p10 .t9 .lk9{top:5px;right:5px}
- :root body .cg10,:root body .p10 .fg8,:root body .ek10 .ak-grid{grid-template-columns:1fr 1fr;gap:11px}
- :root body .c10,:root body .ek10 .ak-card,:root body .p10 .fk8{padding:12px;border-radius:16px}
- :root body .c10 b,:root body .ek10 .ak-card b,:root body .p10 .fk8 b{font-size:.8125rem;line-height:17px}
- :root body .c10 small,:root body .ek10 .ak-card small,:root body .p10 .fk8 small{font-size:.75rem;line-height:15px}}
+@media (max-width: 900px) {
+  :root body .p10 .g9 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  :root body .cg10,
+  :root body .p10 .fg8,
+  :root body .ek10 .ak-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  :root body .p10 .s9 .kt3 small {
+    font-size: 0.75rem;
+  }
+  :root body .ek10 .ak-more {
+    margin-top: 20px;
+  }
+  :root body .ek10 .ak-more summary {
+    margin-bottom: 8px;
+  }
+  :root body .tp10 {
+    padding-top: 20px !important;
+  }
+  :root body .hr10 .bn3.bp3 {
+    padding: 0 14px;
+  }
+  :root body .rw10 {
+    gap: 8px;
+  }
+  :root body .rw10 > b {
+    font-size: 0.75rem;
+  }
+  :root body .rw10 .fl10 {
+    font-size: 0.75rem;
+  }
+  :root body .rw10 form {
+    gap: 6px;
+  }
+  :root body .rw10 form :is(.sl9, select) {
+    height: 32px;
+    min-height: 32px;
+    font-size: 0.75rem;
+    padding: 0 22px 0 8px;
+    background-position: right 8px center;
+  }
+  :root body .rw10 :is(button.pill, .bn3.bp3, form button[type='submit']) {
+    height: 32px;
+    min-height: 32px;
+    padding: 0 12px;
+    font-size: 0.75rem;
+  }
+  :root body .rw10 :is(.fc2, .th4) button {
+    height: 28px;
+    padding: 0 9px;
+    font-size: 0.75rem;
+  }
+  :root body .p10 .t9 {
+    padding: 8px 4px;
+    gap: 6px;
+  }
+  :root body .p10 .t9 > span:first-child {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+  }
+  :root body .p10 .t9 > span:first-child svg {
+    width: 16px;
+    height: 16px;
+  }
+  :root body .p10 .t9 b {
+    font-size: 0.75rem;
+    line-height: 15px;
+  }
+  :root body .p10 .t9 .lk9 {
+    top: 5px;
+    right: 5px;
+  }
+  :root body .cg10,
+  :root body .p10 .fg8,
+  :root body .ek10 .ak-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 11px;
+  }
+  :root body .c10,
+  :root body .ek10 .ak-card,
+  :root body .p10 .fk8 {
+    padding: 12px;
+    border-radius: 16px;
+  }
+  :root body .c10 b,
+  :root body .ek10 .ak-card b,
+  :root body .p10 .fk8 b {
+    font-size: 0.8125rem;
+    line-height: 17px;
+  }
+  :root body .c10 small,
+  :root body .ek10 .ak-card small,
+  :root body .p10 .fk8 small {
+    font-size: 0.75rem;
+    line-height: 15px;
+  }
+}
 
 /* header va kontent bitta 1120px ustunda */
-html:root body header.tb{width:100%!important;max-width:1120px!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box}
-:root body #vw:has(>.p10){padding-left:0!important;padding-right:0!important;max-width:1120px!important;margin-left:auto;margin-right:auto}
-:root body .p10 .t9{width:100%;height:100%;box-sizing:border-box;margin:0}
-:root body .p10 .fk8{gap:6px;min-height:0}
-:root body .p10 .fk8>*{margin-top:0!important}
-:root body .p10 .fk8 .br8{margin-top:4px!important}
-:root body .c10{width:100%;box-sizing:border-box;margin:0}
-html:root body header.tb .nav8.nv4{margin:0 auto!important}
-:root body #vw:has(>.p10){padding-top:0!important}
-:root body .p10{padding-top:0!important}
-:root body .rw10 .fc2{display:flex!important;opacity:1!important;visibility:visible!important}
-:root body .rw10 :is(.fc2,.th4) button{opacity:1!important;transform:none!important;filter:none!important;min-height:0;box-shadow:none}
-:root body .rw10 form input{border:0!important;box-shadow:none!important;background:var(--c-bg)!important;height:40px!important;min-height:0!important;letter-spacing:normal!important;text-align:left!important;border-radius:10px!important;margin:0!important;width:auto!important}
-:root body .rw10 :is(button.pill,.bn3.bp3,form button[type=submit]){background-image:none!important;margin:0!important;width:auto!important}
-:root body .rw10 form :is(.sl9,select){white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:auto}
-:root body .th4{background:none!important;padding:0!important}
-@media(max-width:560px){:root body .rw10 form input{height:32px!important;font-size:.75rem!important;padding:0 10px!important}}
-:root body .rw10 .fc2{flex-direction:row!important;flex-wrap:nowrap!important;align-items:center}
-:root body .rw10 :is(.fc2,.th4) button{width:auto!important;flex:none!important}
-html:root body .rw10 form button:not(.sl9){background:#121212!important;color:#fff!important;border:0!important}
-html:root body .rw10 form .sl9{background-color:var(--c-bg)!important;color:var(--c-text)!important;border:0!important}
-:root body .p10 .sb4x{padding-bottom:0!important;margin-bottom:0!important}
-:root body .p10 .ft4{margin-top:56px}
+html:root body header.tb {
+  width: 100% !important;
+  max-width: 1120px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box;
+}
+:root body #vw:has(> .p10) {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  max-width: 1120px !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+:root body .p10 .t9 {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  margin: 0;
+}
+:root body .p10 .fk8 {
+  gap: 6px;
+  min-height: 0;
+}
+:root body .p10 .fk8 > * {
+  margin-top: 0 !important;
+}
+:root body .p10 .fk8 .br8 {
+  margin-top: 4px !important;
+}
+:root body .c10 {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+}
+html:root body header.tb .nav8.nv4 {
+  margin: 0 auto !important;
+}
+:root body #vw:has(> .p10) {
+  padding-top: 0 !important;
+}
+:root body .p10 {
+  padding-top: 0 !important;
+}
+:root body .rw10 .fc2 {
+  display: flex !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+:root body .rw10 :is(.fc2, .th4) button {
+  opacity: 1 !important;
+  transform: none !important;
+  filter: none !important;
+  min-height: 0;
+  box-shadow: none;
+}
+:root body .rw10 form input {
+  border: 0 !important;
+  box-shadow: none !important;
+  background: var(--c-bg) !important;
+  height: 40px !important;
+  min-height: 0 !important;
+  letter-spacing: normal !important;
+  text-align: left !important;
+  border-radius: 10px !important;
+  margin: 0 !important;
+  width: auto !important;
+}
+:root body .rw10 :is(button.pill, .bn3.bp3, form button[type='submit']) {
+  background-image: none !important;
+  margin: 0 !important;
+  width: auto !important;
+}
+:root body .rw10 form :is(.sl9, select) {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: auto;
+}
+:root body .th4 {
+  background: none !important;
+  padding: 0 !important;
+}
+@media (max-width: 560px) {
+  :root body .rw10 form input {
+    height: 32px !important;
+    font-size: 0.75rem !important;
+    padding: 0 10px !important;
+  }
+}
+:root body .rw10 .fc2 {
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center;
+}
+:root body .rw10 :is(.fc2, .th4) button {
+  width: auto !important;
+  flex: none !important;
+}
+html:root body .rw10 form button:not(.sl9) {
+  background: #121212 !important;
+  color: #fff !important;
+  border: 0 !important;
+}
+html:root body .rw10 form .sl9 {
+  background-color: var(--c-bg) !important;
+  color: var(--c-text) !important;
+  border: 0 !important;
+}
+:root body .p10 .sb4x {
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+:root body .p10 .ft4 {
+  margin-top: 56px;
+}
 /* mehmon: «Kirish» tugmasi telefonda bir qatorga sig'adi */
-@media(max-width:560px){html:root body header.tb #tbr .pill{height:28px!important;min-height:0!important;padding:0 10px!important;font-size:.75rem!important}}
-html:not([data-theme=light]) body .ek10 .ak-card .ak-st{color:#F5B400}
+@media (max-width: 560px) {
+  html:root body header.tb #tbr .pill {
+    height: 28px !important;
+    min-height: 0 !important;
+    padding: 0 10px !important;
+    font-size: 0.75rem !important;
+  }
+}
+html:not([data-theme='light']) body .ek10 .ak-card .ak-st {
+  color: #f5b400;
+}
 
 /* ----- ichki sahifalar: bir xil ustun va bo'shliq ----- */
-:root body .p10{padding-left:0!important;padding-right:0!important}
-:root body .p10>.rh4.tp10~:not(.sb4x):not(footer):not(nav){margin-top:20px}
-:root body .p10>nav.ch9{margin-top:16px;padding-bottom:0}
-:root body #vw:has(>.g10){padding-left:0!important;padding-right:0!important;max-width:1120px!important;margin-left:auto;margin-right:auto}
-:root body .g10{padding-left:0!important;padding-right:0!important;margin-left:auto;margin-right:auto;max-width:1120px}
-:root body .p10{border:0!important}
-:root body #vw.w10{padding-left:0!important;padding-right:0!important;max-width:1120px!important;margin-left:auto;margin-right:auto}
-html:root body #vw .rw10 form button:not(.sl9){background:#121212!important;background-image:none!important;color:#fff!important;border:0!important;box-shadow:none!important}
-html:root body #vw .rw10 form input{flex:1 1 auto!important;width:auto!important;max-width:none!important;border:0!important;box-shadow:none!important;background:var(--c-bg)!important;text-transform:none}
+:root body .p10 {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+:root body .p10 > .rh4.tp10 ~ :not(.sb4x):not(footer):not(nav) {
+  margin-top: 20px;
+}
+:root body .p10 > nav.ch9 {
+  margin-top: 16px;
+  padding-bottom: 0;
+}
+:root body #vw:has(> .g10) {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  max-width: 1120px !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+:root body .g10 {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1120px;
+}
+:root body .p10 {
+  border: 0 !important;
+}
+:root body #vw.w10 {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  max-width: 1120px !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+html:root body #vw .rw10 form button:not(.sl9) {
+  background: #121212 !important;
+  background-image: none !important;
+  color: #fff !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+html:root body #vw .rw10 form input {
+  flex: 1 1 auto !important;
+  width: auto !important;
+  max-width: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  background: var(--c-bg) !important;
+  text-transform: none;
+}
 
 /* orqaga havolasi */
-:root body .bk10{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin:16px 0 0;padding:0 14px 0 10px;border:1px solid var(--c-line-2);border-radius:99px;background:var(--c-surface);color:var(--c-text);font:600 .875rem/1 inherit;font-family:inherit;text-decoration:none;cursor:pointer}
-:root body .bk10 svg{transform:rotate(180deg)}
-:root body .bk10+.rh4.tp10{padding-top:12px!important}
-:root body .bk10:hover{border-color:var(--c-text)}
-@media(max-width:560px){:root body .bk10{min-height:36px;margin-top:10px;font-size:.75rem;padding:0 12px 0 8px}:root body .bk10+.rh4.tp10{padding-top:8px!important}}
+:root body .bk10 {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  margin: 16px 0 0;
+  padding: 0 14px 0 10px;
+  border: 1px solid var(--c-line-2);
+  border-radius: 99px;
+  background: var(--c-surface);
+  color: var(--c-text);
+  font: 600 0.875rem / 1 inherit;
+  font-family: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+:root body .bk10 svg {
+  transform: rotate(180deg);
+}
+:root body .bk10 + .rh4.tp10 {
+  padding-top: 12px !important;
+}
+:root body .bk10:hover {
+  border-color: var(--c-text);
+}
+@media (max-width: 560px) {
+  :root body .bk10 {
+    min-height: 36px;
+    margin-top: 10px;
+    font-size: 0.75rem;
+    padding: 0 12px 0 8px;
+  }
+  :root body .bk10 + .rh4.tp10 {
+    padding-top: 8px !important;
+  }
+}
 
 /* ----- TELEFON: footer va ichki sahifa matnlari kompyuterdagining kichik varianti ----- */
-@media(max-width:560px){
- :root body .ft4{margin-top:28px!important;padding:14px 0 18px!important}
- :root body .ft4 .fw4{gap:8px 12px;align-items:center}
- :root body .ft4 .brand8 svg{width:20px;height:17px}
- :root body .ft4 .brand8 .wm18{font-size:.9375rem}
- :root body .ft4 .fw4 nav{gap:0 12px;flex:1 1 100%}
- :root body .ft4 nav a,:root body .ft4 .fl4 a,:root body .ft4 .fl4 button{min-height:32px!important;padding:0!important;font-size:.75rem!important}
- :root body .ft4 .fl4{gap:0 12px;font-size:.75rem;line-height:16px;align-items:center}
- :root body .ft4 .fl4>span:last-child{gap:0 12px}
- :root body .ft4 .fl4 a,:root body .ft4 .fl4 button{font-size:.75rem!important}
- /* matn o'lchamlari */
- :root body #vw.w10{font-size:.875rem;line-height:20px}
- :root body #vw.w10 p{font-size:.875rem;line-height:20px}
- :root body #vw.w10 :is(.nt3,.sub2,small){font-size:.75rem;line-height:17px}
- :root body #vw.w10 h2{font-size:1.0625rem;line-height:21px}
- :root body #vw.w10 h3{font-size:.875rem;line-height:19px}
- :root body #vw.w10 .sl3{font-size:.75rem}
- :root body #vw.w10 :is(.bn3,.pill,button.ghost){min-height:38px;height:auto;padding:8px 16px;font-size:.8125rem}
- :root body #vw.w10 .bn3.bs3{min-height:32px;padding:6px 12px;font-size:.75rem}
- :root body #vw.w10 :is(input,textarea,.sl9){font-size:.875rem}
- :root body #vw.w10 .ch9 a{min-height:34px;padding:0 12px;font-size:.75rem}
- :root body #vw.w10 :is(.gs8,.cd.gl){border-radius:16px}}
-@media(max-width:560px){:root body .ft4 .fw4{justify-content:flex-start}}
+@media (max-width: 560px) {
+  :root body .ft4 {
+    margin-top: 28px !important;
+    padding: 14px 0 18px !important;
+  }
+  :root body .ft4 .fw4 {
+    gap: 8px 12px;
+    align-items: center;
+  }
+  :root body .ft4 .brand8 svg {
+    width: 20px;
+    height: 17px;
+  }
+  :root body .ft4 .brand8 .wm18 {
+    font-size: 0.9375rem;
+  }
+  :root body .ft4 .fw4 nav {
+    gap: 0 12px;
+    flex: 1 1 100%;
+  }
+  :root body .ft4 nav a,
+  :root body .ft4 .fl4 a,
+  :root body .ft4 .fl4 button {
+    min-height: 32px !important;
+    padding: 0 !important;
+    font-size: 0.75rem !important;
+  }
+  :root body .ft4 .fl4 {
+    gap: 0 12px;
+    font-size: 0.75rem;
+    line-height: 16px;
+    align-items: center;
+  }
+  :root body .ft4 .fl4 > span:last-child {
+    gap: 0 12px;
+  }
+  :root body .ft4 .fl4 a,
+  :root body .ft4 .fl4 button {
+    font-size: 0.75rem !important;
+  }
+  /* matn o'lchamlari */
+  :root body #vw.w10 {
+    font-size: 0.875rem;
+    line-height: 20px;
+  }
+  :root body #vw.w10 p {
+    font-size: 0.875rem;
+    line-height: 20px;
+  }
+  :root body #vw.w10 :is(.nt3, .sub2, small) {
+    font-size: 0.75rem;
+    line-height: 17px;
+  }
+  :root body #vw.w10 h2 {
+    font-size: 1.0625rem;
+    line-height: 21px;
+  }
+  :root body #vw.w10 h3 {
+    font-size: 0.875rem;
+    line-height: 19px;
+  }
+  :root body #vw.w10 .sl3 {
+    font-size: 0.75rem;
+  }
+  :root body #vw.w10 :is(.bn3, .pill, button.ghost) {
+    min-height: 38px;
+    height: auto;
+    padding: 8px 16px;
+    font-size: 0.8125rem;
+  }
+  :root body #vw.w10 .bn3.bs3 {
+    min-height: 32px;
+    padding: 6px 12px;
+    font-size: 0.75rem;
+  }
+  :root body #vw.w10 :is(input, textarea, .sl9) {
+    font-size: 0.875rem;
+  }
+  :root body #vw.w10 .ch9 a {
+    min-height: 34px;
+    padding: 0 12px;
+    font-size: 0.75rem;
+  }
+  :root body #vw.w10 :is(.gs8, .cd.gl) {
+    border-radius: 16px;
+  }
+}
+@media (max-width: 560px) {
+  :root body .ft4 .fw4 {
+    justify-content: flex-start;
+  }
+}
 
 /* footer: yozuv kichik, lekin bosish maydoni 44px (ko'rinmas kengaytma) */
-:root body .ft4 nav a,:root body .ft4 .fl4 a,:root body .ft4 .fl4 button{position:relative}
-@media(max-width:560px){:root body .ft4 nav a::after,:root body .ft4 .fl4 a::after,:root body .ft4 .fl4 button::after{content:"";position:absolute;inset:-6px -6px}
- :root body .rw10 form :is(.sl9,select){flex:0 1 128px!important}}
+:root body .ft4 nav a,
+:root body .ft4 .fl4 a,
+:root body .ft4 .fl4 button {
+  position: relative;
+}
+@media (max-width: 560px) {
+  :root body .ft4 nav a::after,
+  :root body .ft4 .fl4 a::after,
+  :root body .ft4 .fl4 button::after {
+    content: '';
+    position: absolute;
+    inset: -6px -6px;
+  }
+  :root body .rw10 form :is(.sl9, select) {
+    flex: 0 1 128px !important;
+  }
+}
 
 /* ----- TELEFON: Bosh sahifa (landing) ham kompyuterdagining kichik varianti ----- */
-@media(max-width:560px){
- :root body #vw:not(.w10) :is(.sc3,.sc2,.s19){padding-top:32px!important}
- :root body #vw:not(.w10) .sr3{margin-top:32px!important}
- :root body #vw:not(.w10) .hr3{padding-top:20px!important}
- :root body #vw:not(.w10) .hr3 h1 b{font-size:2.75rem!important;line-height:42px!important}
- :root body #vw:not(.w10) .hr3 h1 em{font-size:1.5rem!important;line-height:27px!important}
- :root body #vw:not(.w10) .hr3 .ld3{font-size:.9375rem!important;line-height:22px!important}
- :root body #vw:not(.w10) :is(.sc3,.sc2,.s19) h2{font-size:1.375rem!important;line-height:26px!important}
- :root body #vw:not(.w10) :is(.sc3,.sc2,.s19) h3{font-size:1rem!important;line-height:21px!important}
- :root body #vw:not(.w10) :is(.sc3,.sc2,.s19) p{font-size:.875rem!important;line-height:21px!important}
- :root body #vw:not(.w10) :is(.sc3,.sc2,.s19,.sr3) b{font-size:.9375rem;line-height:20px}
- :root body #vw:not(.w10) :is(.sc3,.sc2,.s19) :is(small,li,span){font-size:.8125rem;line-height:19px}
- :root body #vw:not(.w10) .sc3 p.q10{font-size:1rem!important;line-height:22px!important}
- :root body #vw:not(.w10) :is(.hr3,.sc3,.sc2) .bn3{min-height:40px;height:auto;padding:9px 18px;font-size:.875rem}
- :root body #vw:not(.w10) .sc3 b[data-n2],:root body #vw:not(.w10) .pf3 b{font-size:1.75rem!important;line-height:30px!important}}
+@media (max-width: 560px) {
+  :root body #vw:not(.w10) :is(.sc3, .sc2, .s19) {
+    padding-top: 32px !important;
+  }
+  :root body #vw:not(.w10) .sr3 {
+    margin-top: 32px !important;
+  }
+  :root body #vw:not(.w10) .hr3 {
+    padding-top: 20px !important;
+  }
+  :root body #vw:not(.w10) .hr3 h1 b {
+    font-size: 2.75rem !important;
+    line-height: 42px !important;
+  }
+  :root body #vw:not(.w10) .hr3 h1 em {
+    font-size: 1.5rem !important;
+    line-height: 27px !important;
+  }
+  :root body #vw:not(.w10) .hr3 .ld3 {
+    font-size: 0.9375rem !important;
+    line-height: 22px !important;
+  }
+  :root body #vw:not(.w10) :is(.sc3, .sc2, .s19) h2 {
+    font-size: 1.375rem !important;
+    line-height: 26px !important;
+  }
+  :root body #vw:not(.w10) :is(.sc3, .sc2, .s19) h3 {
+    font-size: 1rem !important;
+    line-height: 21px !important;
+  }
+  :root body #vw:not(.w10) :is(.sc3, .sc2, .s19) p {
+    font-size: 0.875rem !important;
+    line-height: 21px !important;
+  }
+  :root body #vw:not(.w10) :is(.sc3, .sc2, .s19, .sr3) b {
+    font-size: 0.9375rem;
+    line-height: 20px;
+  }
+  :root body #vw:not(.w10) :is(.sc3, .sc2, .s19) :is(small, li, span) {
+    font-size: 0.8125rem;
+    line-height: 19px;
+  }
+  :root body #vw:not(.w10) .sc3 p.q10 {
+    font-size: 1rem !important;
+    line-height: 22px !important;
+  }
+  :root body #vw:not(.w10) :is(.hr3, .sc3, .sc2) .bn3 {
+    min-height: 40px;
+    height: auto;
+    padding: 9px 18px;
+    font-size: 0.875rem;
+  }
+  :root body #vw:not(.w10) .sc3 b[data-n2],
+  :root body #vw:not(.w10) .pf3 b {
+    font-size: 1.75rem !important;
+    line-height: 30px !important;
+  }
+}
 
 /* footer kompyuterda ham kontent ustuni bilan bir chiziqda */
-:root body #vw.w10 .ft4{padding-left:0!important;padding-right:0!important;max-width:none}
-:root body .ft4 .fl4{justify-content:space-between!important}
-:root body .ft4 .fl4>span:first-child{margin-left:0!important;margin-right:auto!important}
-@media(max-width:560px){:root body .ft4 .fl4{justify-content:flex-start!important}:root body .ft4 .fl4>span:first-child{margin-right:0!important;flex:1 1 100%}}
+:root body #vw.w10 .ft4 {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  max-width: none;
+}
+:root body .ft4 .fl4 {
+  justify-content: space-between !important;
+}
+:root body .ft4 .fl4 > span:first-child {
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+@media (max-width: 560px) {
+  :root body .ft4 .fl4 {
+    justify-content: flex-start !important;
+  }
+  :root body .ft4 .fl4 > span:first-child {
+    margin-right: 0 !important;
+    flex: 1 1 100%;
+  }
+}
 
 /* footer faqat Bosh sahifada; qolgan sahifalar pastida bo'sh joy */
-:root body #vw:not(.hm10) .ft4{display:none!important}
-:root body #vw.w10{padding-bottom:56px!important}
-@media(max-width:560px){:root body #vw.w10{padding-bottom:32px!important}}
+:root body #vw:not(.hm10) .ft4 {
+  display: none !important;
+}
+:root body #vw.w10 {
+  padding-bottom: 56px !important;
+}
+@media (max-width: 560px) {
+  :root body #vw.w10 {
+    padding-bottom: 32px !important;
+  }
+}
 
 /* Bosh sahifa footeri: ikki tekis qator, chap va o'ng chetlari bir chiziqda, ostida ortiqcha bo'shliq yo'q */
-:root body .ft4{padding-top:20px!important;padding-bottom:20px!important;margin-bottom:0!important}
-:root body .ft4 .fw4,:root body .ft4 .fl4{display:flex;align-items:center!important;justify-content:space-between!important;gap:8px 24px;flex-wrap:wrap;margin:0!important;padding:0!important}
-:root body .ft4 .fl4{margin-top:8px!important}
-:root body .ft4 .fw4 nav,:root body .ft4 .fl4>span:last-child{display:flex;align-items:center;gap:0 24px;flex-wrap:wrap;margin:0;padding:0}
-:root body .ft4 nav a,:root body .ft4 .fl4 a,:root body .ft4 .fl4 button{min-height:32px!important;padding:0!important;margin:0!important;line-height:1!important}
-:root body .ft4 .fl4>span:first-child{display:inline-flex;align-items:center;min-height:32px;margin:0!important;padding:0!important}
-:root body .ft4 .brand8{margin:0!important;padding:0!important}
-:root body #vw.hm10{padding-bottom:0!important}
-:root body #vw.hm10~*:empty{display:none}
-@media(max-width:560px){:root body .ft4{padding-top:14px!important;padding-bottom:16px!important}
- :root body .ft4 .fw4,:root body .ft4 .fl4{justify-content:flex-start!important;gap:0 12px}
- :root body .ft4 .fw4 nav,:root body .ft4 .fl4>span:last-child{gap:0 12px}
- :root body .ft4 .fl4{margin-top:2px!important}}
-:root body .pr3.pr10{grid-template-columns:repeat(3,1fr)}
-@media(max-width:860px){:root body .pr3.pr10{grid-template-columns:1fr}}
+:root body .ft4 {
+  padding-top: 20px !important;
+  padding-bottom: 20px !important;
+  margin-bottom: 0 !important;
+}
+:root body .ft4 .fw4,
+:root body .ft4 .fl4 {
+  display: flex;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px 24px;
+  flex-wrap: wrap;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+:root body .ft4 .fl4 {
+  margin-top: 8px !important;
+}
+:root body .ft4 .fw4 nav,
+:root body .ft4 .fl4 > span:last-child {
+  display: flex;
+  align-items: center;
+  gap: 0 24px;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+}
+:root body .ft4 nav a,
+:root body .ft4 .fl4 a,
+:root body .ft4 .fl4 button {
+  min-height: 32px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  line-height: 1 !important;
+}
+:root body .ft4 .fl4 > span:first-child {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+:root body .ft4 .brand8 {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+:root body #vw.hm10 {
+  padding-bottom: 0 !important;
+}
+:root body #vw.hm10 ~ *:empty {
+  display: none;
+}
+@media (max-width: 560px) {
+  :root body .ft4 {
+    padding-top: 14px !important;
+    padding-bottom: 16px !important;
+  }
+  :root body .ft4 .fw4,
+  :root body .ft4 .fl4 {
+    justify-content: flex-start !important;
+    gap: 0 12px;
+  }
+  :root body .ft4 .fw4 nav,
+  :root body .ft4 .fl4 > span:last-child {
+    gap: 0 12px;
+  }
+  :root body .ft4 .fl4 {
+    margin-top: 2px !important;
+  }
+}
+:root body .pr3.pr10 {
+  grid-template-columns: repeat(3, 1fr);
+}
+@media (max-width: 860px) {
+  :root body .pr3.pr10 {
+    grid-template-columns: 1fr;
+  }
+}

@@ -4,24 +4,47 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 const D = fileURLToPath(new URL('./', import.meta.url));
 const want = { gt: 6, gj: [4, 4], gd: 8, ob: 10, oj: [3, 3, 3, 3], om: 5, ot: 10, qz: 15, sy: 15 };
-const files = fs.readdirSync(D + (process.env.DIR || 'ver')).filter(n => n.endsWith('.json')).sort(), seen = new Map(), rows = [];
+const files = fs
+    .readdirSync(D + (process.env.DIR || 'ver'))
+    .filter(n => n.endsWith('.json'))
+    .sort(),
+  seen = new Map(),
+  rows = [];
 let bad = 0;
 for (const n of files) {
-  const v = JSON.parse(fs.readFileSync(D + (process.env.DIR || 'ver') + '/' + n, 'utf8')), x = v.set, id = n.replace('.json', ''), P = [];
-  const cnt = { gt: x.games.tasnif.reduce((a, s) => a + s.cards.length, 0), gj: x.games.juft.map(s => s.pairs.length), gd: x.games.duel.length, ob: x.oyin.boron.length,
-    oj: x.oyin.juft.map(s => s.pairs.length), om: x.oyin.mos.length, ot: x.oyin.tasnif.reduce((a, s) => a + s.cards.length, 0), qz: x.quiz.length, sy: x.syujet.qs.length };
-  for (const k in want) if (!["gd","ob","qz","sy"].includes(k) || cnt[k] < want[k] - 2) if (JSON.stringify(cnt[k]) !== JSON.stringify(want[k])) P.push(`son ${k}=${JSON.stringify(cnt[k])}`);
+  const v = JSON.parse(fs.readFileSync(D + (process.env.DIR || 'ver') + '/' + n, 'utf8')),
+    x = v.set,
+    id = n.replace('.json', ''),
+    P = [];
+  const cnt = {
+    gt: x.games.tasnif.reduce((a, s) => a + s.cards.length, 0),
+    gj: x.games.juft.map(s => s.pairs.length),
+    gd: x.games.duel.length,
+    ob: x.oyin.boron.length,
+    oj: x.oyin.juft.map(s => s.pairs.length),
+    om: x.oyin.mos.length,
+    ot: x.oyin.tasnif.reduce((a, s) => a + s.cards.length, 0),
+    qz: x.quiz.length,
+    sy: x.syujet.qs.length,
+  };
+  for (const k in want)
+    if (!['gd', 'ob', 'qz', 'sy'].includes(k) || cnt[k] < want[k] - 2)
+      if (JSON.stringify(cnt[k]) !== JSON.stringify(want[k])) P.push(`son ${k}=${JSON.stringify(cnt[k])}`);
   const all = JSON.stringify(x);
   if (/[Ѐ-ӿ]/.test(all)) P.push('kirill');
   if (/ma.ruza(?!chi)|darslik/i.test(all)) P.push('ma’ruza/darslik so‘zi');
-  for (const s of [...x.games.tasnif, ...x.oyin.tasnif]) if (s.cards.some(c => c.c < 0 || c.c >= s.cats.length)) P.push('tasnif indeks');
+  for (const s of [...x.games.tasnif, ...x.oyin.tasnif])
+    if (s.cards.some(c => c.c < 0 || c.c >= s.cats.length)) P.push('tasnif indeks');
   for (const q of x.quiz) if (q.c < 0 || q.c >= q.o.length) P.push('quiz indeks');
   for (const q of x.games.duel) if (q.c !== 0) P.push('duel c≠0');
-  const L = [0, 0, 0, 0]; x.quiz.forEach(q => L[q.l]++); if (L[1] < 3 || L[2] < 4 || L[3] < 3) P.push(`qiyinlik ${L.slice(1)}`);
+  const L = [0, 0, 0, 0];
+  x.quiz.forEach(q => L[q.l]++);
+  if (L[1] < 3 || L[2] < 4 || L[3] < 3) P.push(`qiyinlik ${L.slice(1)}`);
   for (const q of [...x.games.duel, ...x.oyin.boron, ...x.quiz, ...x.syujet.qs]) {
     if (new Set(q.o).size !== q.o.length) P.push('variant takror: ' + q.q.slice(0, 40));
     const k = q.q.toLowerCase().replace(/[^a-z0-9]/g, '');
-    if (seen.has(k)) P.push(`takror (${seen.get(k)}): ${q.q.slice(0, 40)}`); else seen.set(k, id);
+    if (seen.has(k)) P.push(`takror (${seen.get(k)}): ${q.q.slice(0, 40)}`);
+    else seen.set(k, id);
   }
   if (P.length) bad++;
   rows.push({ id, ok: v.ok, P });

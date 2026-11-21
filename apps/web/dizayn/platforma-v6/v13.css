@@ -1,34 +1,175 @@
 /* v13 (307–312): zamonaviylik — nuqtali to'r + yuqoridan nur, gradient sarlavha, aylanuvchi nur chegara, tekis bento. Ranglar va mazmun o'zgarmaydi. */
-@property --a13{syntax:'<angle>';inherits:false;initial-value:0deg}
-body::after{display:block!important;content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:1!important;mix-blend-mode:normal!important;
- background-image:radial-gradient(rgba(245,231,198,.13) 1px,transparent 1.2px)!important;background-size:24px 24px!important;
- -webkit-mask:radial-gradient(80% 60% at 50% 0%,#000 20%,transparent 75%);mask:radial-gradient(80% 60% at 50% 0%,#000 20%,transparent 75%)}
+@property --a13 {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+body::after {
+  display: block !important;
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 1 !important;
+  mix-blend-mode: normal !important;
+  background-image: radial-gradient(rgba(245, 231, 198, 0.13) 1px, transparent 1.2px) !important;
+  background-size: 24px 24px !important;
+  -webkit-mask: radial-gradient(80% 60% at 50% 0%, #000 20%, transparent 75%);
+  mask: radial-gradient(80% 60% at 50% 0%, #000 20%, transparent 75%);
+}
 /* sarlavha: oqdan kulrangga gradient, zich */
-.hx10 h1,.hx8 h1,.dh8 h1{background:linear-gradient(180deg,#FFFFFF 30%,#BDB5A8 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.055em!important}
-.hx10 h1 .acc8,.hx8 h1 .acc8{-webkit-text-fill-color:var(--gold)!important}
-.tag10{border-radius:999px!important;transform:none!important;padding:7px 12px!important;letter-spacing:.14em!important;background:rgba(227,190,107,.08);border-color:rgba(227,190,107,.3)!important}
-.tag10::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:8px;vertical-align:1px;box-shadow:0 0 10px var(--gold);animation:blink13 2s ease-in-out infinite}
-@keyframes blink13{50%{opacity:.35}}
+.hx10 h1,
+.hx8 h1,
+.dh8 h1 {
+  background: linear-gradient(180deg, #ffffff 30%, #bdb5a8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.055em !important;
+}
+.hx10 h1 .acc8,
+.hx8 h1 .acc8 {
+  -webkit-text-fill-color: var(--gold) !important;
+}
+.tag10 {
+  border-radius: 999px !important;
+  transform: none !important;
+  padding: 7px 12px !important;
+  letter-spacing: 0.14em !important;
+  background: rgba(227, 190, 107, 0.08);
+  border-color: rgba(227, 190, 107, 0.3) !important;
+}
+.tag10::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+  margin-right: 8px;
+  vertical-align: 1px;
+  box-shadow: 0 0 10px var(--gold);
+  animation: blink13 2s ease-in-out infinite;
+}
+@keyframes blink13 {
+  50% {
+    opacity: 0.35;
+  }
+}
 /* ish kartasi: tekis, aylanuvchi nur chegara (border beam) */
-.case10{transform:none!important;border-radius:22px!important;animation:none!important}
-.case10.no{animation:shake11 .45s!important}
-.case10::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;pointer-events:none;mix-blend-mode:normal!important;
- background:conic-gradient(from var(--a13),transparent 0 70%,rgba(245,231,198,.9) 82%,var(--gold) 88%,transparent 95%)!important;
- -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:beam13 5s linear infinite}
-@keyframes beam13{to{--a13:360deg}}
-.clip10{display:none!important}.no10{padding-left:0!important}
-.case10{box-shadow:0 0 0 1px rgba(245,231,198,.12),0 40px 80px -40px #000,0 0 120px -40px rgba(227,190,107,.35)!important}
+.case10 {
+  transform: none !important;
+  border-radius: 22px !important;
+  animation: none !important;
+}
+.case10.no {
+  animation: shake11 0.45s !important;
+}
+.case10::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  pointer-events: none;
+  mix-blend-mode: normal !important;
+  background: conic-gradient(
+    from var(--a13),
+    transparent 0 70%,
+    rgba(245, 231, 198, 0.9) 82%,
+    var(--gold) 88%,
+    transparent 95%
+  ) !important;
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: beam13 5s linear infinite;
+}
+@keyframes beam13 {
+  to {
+    --a13: 360deg;
+  }
+}
+.clip10 {
+  display: none !important;
+}
+.no10 {
+  padding-left: 0 !important;
+}
+.case10 {
+  box-shadow:
+    0 0 0 1px rgba(245, 231, 198, 0.12),
+    0 40px 80px -40px #000,
+    0 0 120px -40px rgba(227, 190, 107, 0.35) !important;
+}
 /* stol: qiyshiq va pin yo'q — tekis bento */
-.desk10{background:transparent!important;box-shadow:none!important;padding:0!important;gap:14px!important}
-.dc10{transform:none!important;border-radius:16px!important;padding:8px 8px 14px!important;cursor:pointer!important;animation:none!important;
- box-shadow:inset 0 0 0 1px rgba(245,231,198,.1)!important;transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s!important}
-.dc10::before{display:none!important}
-.dc10 img{border-radius:10px!important;aspect-ratio:16/11!important}
-.dc10:hover{transform:translateY(-4px)!important;box-shadow:inset 0 0 0 1px rgba(227,190,107,.5),0 20px 40px -20px rgba(227,190,107,.35)!important}
-.dc10 small{margin-top:12px!important}
+.desk10 {
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  gap: 14px !important;
+}
+.dc10 {
+  transform: none !important;
+  border-radius: 16px !important;
+  padding: 8px 8px 14px !important;
+  cursor: pointer !important;
+  animation: none !important;
+  box-shadow: inset 0 0 0 1px rgba(245, 231, 198, 0.1) !important;
+  transition:
+    transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.3s !important;
+}
+.dc10::before {
+  display: none !important;
+}
+.dc10 img {
+  border-radius: 10px !important;
+  aspect-ratio: 16 / 11 !important;
+}
+.dc10:hover {
+  transform: translateY(-4px) !important;
+  box-shadow:
+    inset 0 0 0 1px rgba(227, 190, 107, 0.5),
+    0 20px 40px -20px rgba(227, 190, 107, 0.35) !important;
+}
+.dc10 small {
+  margin-top: 12px !important;
+}
 /* yo'l tanlovi: segment */
-.why10{border-radius:999px!important;padding:8px 8px 8px 22px!important;background:rgba(255,255,255,.03)!important}
-.why10 a{height:38px!important}
-@media (max-width:860px){.why10{border-radius:20px!important;padding:14px!important}.desk10{gap:10px!important}}
-@media (prefers-reduced-motion:reduce){.case10::after,.tag10::before{animation:none}}
-@keyframes shake11{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.why10 {
+  border-radius: 999px !important;
+  padding: 8px 8px 8px 22px !important;
+  background: rgba(255, 255, 255, 0.03) !important;
+}
+.why10 a {
+  height: 38px !important;
+}
+@media (max-width: 860px) {
+  .why10 {
+    border-radius: 20px !important;
+    padding: 14px !important;
+  }
+  .desk10 {
+    gap: 10px !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .case10::after,
+  .tag10::before {
+    animation: none;
+  }
+}
+@keyframes shake11 {
+  20%,
+  60% {
+    transform: translateX(-6px);
+  }
+  40%,
+  80% {
+    transform: translateX(6px);
+  }
+}

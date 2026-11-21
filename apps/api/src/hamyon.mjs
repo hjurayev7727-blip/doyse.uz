@@ -3,29 +3,43 @@
 // Eski w3_<pk> o'chirilmaydi (iz bo'lib qoladi): profil birinchi kirganda bir marta qo'shiladi, keyin faqat w3t_ ga yoziladi.
 import { now } from './util.mjs';
 
-const TG = new WeakMap();   // so'rov ichida pk → tg (har Store uchun alohida)
+const TG = new WeakMap(); // so'rov ichida pk → tg (har Store uchun alohida)
 export async function tgOf(S, pk) {
   if (!TG.has(S)) TG.set(S, new Map());
   const m = TG.get(S);
-  if (!m.has(pk)) m.set(pk, (await S.db.prepare('SELECT tg FROM mem WHERE pk = ? AND tg IS NOT NULL').bind(pk).first())?.tg ?? null);
+  if (!m.has(pk))
+    m.set(pk, (await S.db.prepare('SELECT tg FROM mem WHERE pk = ? AND tg IS NOT NULL').bind(pk).first())?.tg ?? null);
   return m.get(pk);
 }
-export const wkOf = async (S, pk) => { const tg = await tgOf(S, pk); return tg ? 'w3t_' + tg : 'w3_' + pk; };
+export const wkOf = async (S, pk) => {
+  const tg = await tgOf(S, pk);
+  return tg ? 'w3t_' + tg : 'w3_' + pk;
+};
 export async function pksOf(S, pk) {
   const tg = await tgOf(S, pk);
-  return tg ? (await S.db.prepare('SELECT pk FROM mem WHERE tg = ? ORDER BY pk').bind(tg).all()).results.map(r => r.pk) : [pk];
+  return tg
+    ? (await S.db.prepare('SELECT pk FROM mem WHERE tg = ? ORDER BY pk').bind(tg).all()).results.map(r => r.pk)
+    : [pk];
 }
 
-const SUM = ['b', 's', 'xs', 'fz', 'h5', 'hn'], OWN = ['o0', 'own', 'pks', 'ts', ...SUM];
+const SUM = ['b', 's', 'xs', 'fz', 'h5', 'hn'],
+  OWN = ['o0', 'own', 'pks', 'ts', ...SUM];
 // Profil hamyonini (w, shu profilning to'g'ri javoblari ok) akkaunt hamyoniga qo'shadi: profilning tangasi (okAll − o0 + b − s) aynan o'tadi
 export function fold(W, w, ok) {
-  w = w || { o0: ok };   // hamyonsiz profil: o'tgan javoblari tangaga aylanmaydi (eski walletEnsure dagi o0 = okTotal kabi)
+  w = w || { o0: ok }; // hamyonsiz profil: o'tgan javoblari tangaga aylanmaydi (eski walletEnsure dagi o0 = okTotal kabi)
   const c = Math.max(0, ok - (w.o0 || 0) + (w.b || 0) - (w.s || 0));
   for (const f of SUM) W[f] = (W[f] || 0) + (w[f] || 0);
   W.o0 = (W.o0 || 0) + ok - c + (w.b || 0) - (w.s || 0);
   W.own = { ...w.own, ...W.own };
   // bir martalik belgilar (m7, ct_…), oxirgi xarid (pt), unvon (rk) — kattasi; taqilgan ramka/mavzu, sertifikat id — birinchisi
-  for (const [k, v] of Object.entries(w)) if (!OWN.includes(k)) W[k] = W[k] === undefined || W[k] === '' ? v : typeof v === 'number' && typeof W[k] === 'number' ? Math.max(W[k], v) : W[k];
+  for (const [k, v] of Object.entries(w))
+    if (!OWN.includes(k))
+      W[k] =
+        W[k] === undefined || W[k] === ''
+          ? v
+          : typeof v === 'number' && typeof W[k] === 'number'
+            ? Math.max(W[k], v)
+            : W[k];
   return W;
 }
 
@@ -34,36 +48,78 @@ export function fold(W, w, ok) {
 export async function walletEnsure(S, pk, okTotal, welcome) {
   const tg = await tgOf(S, pk);
   if (!tg) {
-    const k = 'w3_' + pk, w = await S.get(k); if (w) return w;
-    await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind(k, JSON.stringify({ o0: okTotal, b: welcome, s: 0, xs: 0, fz: 0, h5: 0, hn: 0, own: {}, ts: now() })).run();
-    S.cache.delete(k); return S.get(k);
+    const k = 'w3_' + pk,
+      w = await S.get(k);
+    if (w) return w;
+    await S.db
+      .prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)')
+      .bind(k, JSON.stringify({ o0: okTotal, b: welcome, s: 0, xs: 0, fz: 0, h5: 0, hn: 0, own: {}, ts: now() }))
+      .run();
+    S.cache.delete(k);
+    return S.get(k);
   }
-  const k = 'w3t_' + tg, W0 = await S.get(k);
+  const k = 'w3t_' + tg,
+    W0 = await S.get(k);
   if (W0?.pks?.[pk]) return W0;
   for (let i = 0; i < 5; i++) {
-    const raw = (await S.db.prepare('SELECT v FROM kv WHERE k = ?').bind(k).first())?.v ?? null, W = raw ? JSON.parse(raw) : null;
-    const { results: rows } = await S.db.prepare('SELECT m.pk, (SELECT COALESCE(SUM(a.ok), 0) FROM act a WHERE a.pk = m.pk) ok FROM mem m WHERE m.tg = ?').bind(tg).all();
+    const raw = (await S.db.prepare('SELECT v FROM kv WHERE k = ?').bind(k).first())?.v ?? null,
+      W = raw ? JSON.parse(raw) : null;
+    const { results: rows } = await S.db
+      .prepare('SELECT m.pk, (SELECT COALESCE(SUM(a.ok), 0) FROM act a WHERE a.pk = m.pk) ok FROM mem m WHERE m.tg = ?')
+      .bind(tg)
+      .all();
     const miss = rows.filter(r => !W?.pks?.[r.pk]);
-    S.cache.delete(k); if (W && !miss.length) return W;
+    S.cache.delete(k);
+    if (W && !miss.length) return W;
     const olds = await Promise.all(miss.map(r => S.get('w3_' + r.pk)));
-    const N = W || { o0: 0, b: olds.some(Boolean) ? 0 : welcome, s: 0, xs: 0, fz: 0, h5: 0, hn: 0, own: {}, pks: {}, ts: now() };
-    miss.forEach((r, j) => { fold(N, olds[j], r.ok); N.pks[r.pk] = 1; });
-    const st = W ? S.db.prepare('UPDATE kv SET v = ? WHERE k = ? AND v = ?').bind(JSON.stringify(N), k, raw) : S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind(k, JSON.stringify(N));
+    const N = W || {
+      o0: 0,
+      b: olds.some(Boolean) ? 0 : welcome,
+      s: 0,
+      xs: 0,
+      fz: 0,
+      h5: 0,
+      hn: 0,
+      own: {},
+      pks: {},
+      ts: now(),
+    };
+    miss.forEach((r, j) => {
+      fold(N, olds[j], r.ok);
+      N.pks[r.pk] = 1;
+    });
+    const st = W
+      ? S.db.prepare('UPDATE kv SET v = ? WHERE k = ? AND v = ?').bind(JSON.stringify(N), k, raw)
+      : S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind(k, JSON.stringify(N));
     if ((await st.run()).meta.changes > 0) return N;
   }
-  return (await S.get(k)) || { o0: okTotal, b: 0, s: 0, own: {} };   // 5 marta yutqazdi — keyingi so'rov qo'shadi; bu safar faqat ko'rsatish
+  return (await S.get(k)) || { o0: okTotal, b: 0, s: 0, own: {} }; // 5 marta yutqazdi — keyingi so'rov qo'shadi; bu safar faqat ko'rsatish
 }
 // Admin «akkaunt ko'chirish» (a31 acct.move, mem.tg yangilangandan keyin): eski akkaunt hamyoni yangisiga — profillar (pks) bilan, tangasi aynan
 export async function walletMove(S, from, to) {
   const raw = async k => (await S.db.prepare('SELECT v FROM kv WHERE k = ?').bind(k).first())?.v ?? null;
-  const rf = await raw('w3t_' + from); if (!rf) return;
-  const F = JSON.parse(rf), okF = (await S.db.prepare('SELECT COALESCE(SUM(ok), 0) ok FROM act WHERE pk IN (SELECT value FROM json_each(?))').bind(JSON.stringify(Object.keys(F.pks || {}))).first()).ok;
+  const rf = await raw('w3t_' + from);
+  if (!rf) return;
+  const F = JSON.parse(rf),
+    okF = (
+      await S.db
+        .prepare('SELECT COALESCE(SUM(ok), 0) ok FROM act WHERE pk IN (SELECT value FROM json_each(?))')
+        .bind(JSON.stringify(Object.keys(F.pks || {})))
+        .first()
+    ).ok;
   for (let i = 0; i < 5; i++) {
-    const rt = await raw('w3t_' + to), N = rt ? fold(JSON.parse(rt), F, okF) : F;
+    const rt = await raw('w3t_' + to),
+      N = rt ? fold(JSON.parse(rt), F, okF) : F;
     if (rt) N.pks = { ...N.pks, ...F.pks };
-    const st = rt ? S.db.prepare('UPDATE kv SET v = ? WHERE k = ? AND v = ?').bind(JSON.stringify(N), 'w3t_' + to, rt) : S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('w3t_' + to, JSON.stringify(N));
+    const st = rt
+      ? S.db.prepare('UPDATE kv SET v = ? WHERE k = ? AND v = ?').bind(JSON.stringify(N), 'w3t_' + to, rt)
+      : S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('w3t_' + to, JSON.stringify(N));
     if ((await st.run()).meta.changes > 0) break;
   }
-  await S.db.prepare('DELETE FROM kv WHERE k = ? AND v = ?').bind('w3t_' + from, rf).run();
-  S.cache.delete('w3t_' + from); S.cache.delete('w3t_' + to);
+  await S.db
+    .prepare('DELETE FROM kv WHERE k = ? AND v = ?')
+    .bind('w3t_' + from, rf)
+    .run();
+  S.cache.delete('w3t_' + from);
+  S.cache.delete('w3t_' + to);
 }

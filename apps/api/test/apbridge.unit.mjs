@@ -8,31 +8,62 @@ import { hmacHex } from '../src/util.mjs';
 
 const D = new DatabaseSync(':memory:');
 D.exec(readFileSync(new URL('../schema.sql', import.meta.url), 'utf8'));
-for (const m of ['migrate_v31.sql']) try { D.exec(readFileSync(new URL('../' + m, import.meta.url), 'utf8')); } catch {}
+for (const m of ['migrate_v31.sql'])
+  try {
+    D.exec(readFileSync(new URL('../' + m, import.meta.url), 'utf8'));
+  } catch {}
 function stmt(q) {
-  const st = D.prepare(q); let a = [];
+  const st = D.prepare(q);
+  let a = [];
   const o = {
-    bind(...x) { a = x; return o; },
-    async run() { return { meta: { changes: Number(st.run(...a).changes) } }; },
-    async first() { return st.get(...a) ?? null; },
-    async all() { return { results: st.all(...a), meta: {} }; }
+    bind(...x) {
+      a = x;
+      return o;
+    },
+    async run() {
+      return { meta: { changes: Number(st.run(...a).changes) } };
+    },
+    async first() {
+      return st.get(...a) ?? null;
+    },
+    async all() {
+      return { results: st.all(...a), meta: {} };
+    },
   };
   return o;
 }
-const db = { prepare: stmt, batch: async list => { const r = []; for (const s of list) r.push(await s.all()); return r; } };
+const db = {
+  prepare: stmt,
+  batch: async list => {
+    const r = [];
+    for (const s of list) r.push(await s.all());
+    return r;
+  },
+};
 const SEC = 'lokal-sinov-kaliti-0123456789abcdef0123';
 const S = () => new Store(db, { APLUS_SSO_SECRET: SEC });
 const call = (a, b) => PUBLIC_AP[a](S(), { sec: SEC, ...b });
-D.prepare('INSERT INTO mem (pk, tg, fan, gr, name, ts) VALUES (?, ?, ?, ?, ?, ?)').run('u:777:jh', 777, 'jh', null, 'Sulton J.', Date.now());
+D.prepare('INSERT INTO mem (pk, tg, fan, gr, name, ts) VALUES (?, ?, ?, ?, ?, ?)').run(
+  'u:777:jh',
+  777,
+  'jh',
+  null,
+  'Sulton J.',
+  Date.now(),
+);
 
-let pass = 0; const bad = [];
+let pass = 0;
+const bad = [];
 const ok = (c, m) => (c ? pass++ : bad.push(m));
 
 ok((await PUBLIC_AP['ap.w'](S(), { sec: 'x'.repeat(SEC.length), tg: 777 })).err === 'auth', 'noto‘g‘ri sir — auth');
 ok((await PUBLIC_AP['ap.w'](S(), { tg: 777 })).err === 'auth', 'sirsiz — auth');
 ok((await call('ap.w', { tg: 999 })).err === 'nopk', 'DOYSE profili yo‘q — nopk');
 const w0 = await call('ap.w', { tg: 777 });
-ok(w0.ok === 1 && typeof w0.coin === 'number' && Array.isArray(w0.shop) && w0.shop.some(x => x.id === 'fz'), 'balans va do‘kon');
+ok(
+  w0.ok === 1 && typeof w0.coin === 'number' && Array.isArray(w0.shop) && w0.shop.some(x => x.id === 'fz'),
+  'balans va do‘kon',
+);
 const c0 = w0.coin;
 const g1 = await call('ap.give', { tg: 777, n: 20, key: 'mashq_a1' });
 ok(g1.ok === 1 && g1.coin === c0 + 20, 'berish +20');
@@ -58,27 +89,58 @@ ok((await call('ap.fz', { tg: 777, key: 'fz_777_2026-11-16' })).err === 'max', '
 
 // 16.11 audit: har yechish kaliti alohida eslab qolinadi (oxirgisi emas)
 const w1 = await call('ap.w', { tg: 777 });
-await call('ap.spend', { tg: 777, n: 3, key: 'sp_aa_1' }); await call('ap.spend', { tg: 777, n: 3, key: 'sp_bb_1' });
+await call('ap.spend', { tg: 777, n: 3, key: 'sp_aa_1' });
+await call('ap.spend', { tg: 777, n: 3, key: 'sp_bb_1' });
 const sp3 = await call('ap.spend', { tg: 777, n: 3, key: 'sp_aa_1' });
 ok(sp3.dup === 1 && sp3.coin === w1.coin - 6, 'eski kalit (oxirgisi bo‘lmasa ham) — qayta yechilmaydi');
-const [pa, pb] = await Promise.all([call('ap.spend', { tg: 777, n: 4, key: 'sp_par_1' }), call('ap.spend', { tg: 777, n: 4, key: 'sp_par_1' })]);
-ok([pa, pb].filter(x => x.dup).length === 1 && (await call('ap.w', { tg: 777 })).coin === w1.coin - 10, 'parallel bir kalit — bir marta yechildi');
+const [pa, pb] = await Promise.all([
+  call('ap.spend', { tg: 777, n: 4, key: 'sp_par_1' }),
+  call('ap.spend', { tg: 777, n: 4, key: 'sp_par_1' }),
+]);
+ok(
+  [pa, pb].filter(x => x.dup).length === 1 && (await call('ap.w', { tg: 777 })).coin === w1.coin - 10,
+  'parallel bir kalit — bir marta yechildi',
+);
 for (let i = 0; i < 10; i++) await call('ap.give', { tg: 777, n: 40, key: 'tld2_' + i });
-const b1 = await call('ap.buy', { tg: 777, id: 'fz', key: 'buy_k_1' }), b2 = await call('ap.buy', { tg: 777, id: 'fz', key: 'buy_k_1' });
-ok(b1.ok === 1 && b2.dup === 1 && b2.fz === b1.fz, 'xarid kaliti — qayta urinishda ikki marta sotilmaydi: ' + JSON.stringify([b1, b2]));
+const b1 = await call('ap.buy', { tg: 777, id: 'fz', key: 'buy_k_1' }),
+  b2 = await call('ap.buy', { tg: 777, id: 'fz', key: 'buy_k_1' });
+ok(
+  b1.ok === 1 && b2.dup === 1 && b2.fz === b1.fz,
+  'xarid kaliti — qayta urinishda ikki marta sotilmaydi: ' + JSON.stringify([b1, b2]),
+);
 ok(D.prepare("SELECT v FROM kv WHERE k = 'apk_s_sp_aa_1'").get()?.v.includes('"t"'), 'kalit belgisi muddatli ({t, x})');
 // HMAC sarlavha (yangi format) va eski `sec` — ikkalasi ham
-const raw = JSON.stringify({ a: 'ap.w', tg: 777 }), ts = String(Date.now());
+const raw = JSON.stringify({ a: 'ap.w', tg: 777 }),
+  ts = String(Date.now());
 const sig = await hmacHex(SEC, ts + '.' + raw);
 ok((await PUBLIC_AP['ap.w'](S(), { tg: 777, _apsig: { ts, sig, raw } })).ok === 1, 'HMAC imzo — ok');
-ok((await PUBLIC_AP['ap.w'](S(), { tg: 777, _apsig: { ts, sig, raw: raw + ' ' } })).err === 'auth', 'tana o‘zgarsa — auth');
-ok((await PUBLIC_AP['ap.w'](S(), { tg: 777, _apsig: { ts: String(Date.now() - 10 * 60e3), sig: await hmacHex(SEC, (Date.now() - 10 * 60e3) + '.' + raw), raw } })).err === 'auth', 'eskirgan imzo (10 daqiqa) — auth');
+ok(
+  (await PUBLIC_AP['ap.w'](S(), { tg: 777, _apsig: { ts, sig, raw: raw + ' ' } })).err === 'auth',
+  'tana o‘zgarsa — auth',
+);
+ok(
+  (
+    await PUBLIC_AP['ap.w'](S(), {
+      tg: 777,
+      _apsig: { ts: String(Date.now() - 10 * 60e3), sig: await hmacHex(SEC, Date.now() - 10 * 60e3 + '.' + raw), raw },
+    })
+  ).err === 'auth',
+  'eskirgan imzo (10 daqiqa) — auth',
+);
 // ap.cap (xabarcap.mjs capTakeTg): istisno turlari doim true; oddiy — kuniga 3 (tunda false)
 ok((await call('ap.cap', { tg: 777, kind: 'pay' })).allow === true, 'ap.cap: to‘lov xabari — istisno');
 ok((await PUBLIC_AP['ap.cap'](S(), { tg: 777, kind: 'norm' })).err === 'auth', 'ap.cap: sirsiz — auth');
-const caps = []; for (let i = 0; i < 4; i++) caps.push((await call('ap.cap', { tg: 778, kind: 'norm' })).allow);
-const h = new Date(Date.now() + 5 * 3600e3).getUTCHours(), quiet = h < 8 || h >= 22;
-ok(quiet ? caps.every(x => x === false) : caps.join() === 'true,true,true,false', 'ap.cap: kuniga 3 ta (tunda — 0): ' + caps);
+const caps = [];
+for (let i = 0; i < 4; i++) caps.push((await call('ap.cap', { tg: 778, kind: 'norm' })).allow);
+const h = new Date(Date.now() + 5 * 3600e3).getUTCHours(),
+  quiet = h < 8 || h >= 22;
+ok(
+  quiet ? caps.every(x => x === false) : caps.join() === 'true,true,true,false',
+  'ap.cap: kuniga 3 ta (tunda — 0): ' + caps,
+);
 
-if (bad.length) { console.error('XATO:', bad); process.exit(1); }
+if (bad.length) {
+  console.error('XATO:', bad);
+  process.exit(1);
+}
 console.log(`apbridge.unit: ${pass} ✓`);

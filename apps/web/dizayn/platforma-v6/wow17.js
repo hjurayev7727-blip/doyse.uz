@@ -284,24 +284,90 @@ h1 em{font:italic 400 1.05em/.9 var(--it);letter-spacing:-.022em;padding:0 .1em 
 @media (max-width:319px){.who b{font-size:.75rem}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}`;
 
-const W17LOGO = (w, h) => `<svg width="${w}" height="${h}" viewBox="0 0 58 50" aria-hidden="true"><path d="M2 8a6 6 0 0 1 6-6h14l6 6h22a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z" fill="#F5B400"/><path d="M2 18h54" stroke="#D99A00" stroke-width="3"/></svg>`;
-const W17CLIP = '<svg class="clip" viewBox="0 0 22 58" fill="none" stroke="#7d828a" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 14v28a5.5 5.5 0 0 0 11 0V11a7.5 7.5 0 0 0-15 0v33"/></svg>';
-const W17SEAL = (k, w, fs) => `<svg class="seal" viewBox="0 0 120 120"><g filter="url(#ink)" fill="#E0001B"><circle cx="60" cy="60" r="55" fill="none" stroke="#E0001B" stroke-width="3"/><circle cx="60" cy="60" r="37" fill="none" stroke="#E0001B" stroke-width="1.5"/><path id="sp${k}" d="M14 60a46 46 0 1 1 92 0a46 46 0 1 1-92 0" fill="none"/><text font-family="Times New Roman,serif" font-size="9.4" font-weight="700"><textPath href="#sp${k}" textLength="280" lengthAdjust="spacing">DOYSE.UZ ★ HUQUQIY TA’LIM PLATFORMASI ★</textPath></text><text x="60" y="58" text-anchor="middle" font-family="Times New Roman,serif" font-size="${fs}" font-weight="700">${w}</text><text x="60" y="72" text-anchor="middle" font-family="Times New Roman,serif" font-size="9">2026</text></g></svg>`;
+const W17LOGO = (w, h) =>
+  `<svg width="${w}" height="${h}" viewBox="0 0 58 50" aria-hidden="true"><path d="M2 8a6 6 0 0 1 6-6h14l6 6h22a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z" fill="#F5B400"/><path d="M2 18h54" stroke="#D99A00" stroke-width="3"/></svg>`;
+const W17CLIP =
+  '<svg class="clip" viewBox="0 0 22 58" fill="none" stroke="#7d828a" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 14v28a5.5 5.5 0 0 0 11 0V11a7.5 7.5 0 0 0-15 0v33"/></svg>';
+const W17SEAL = (k, w, fs) =>
+  `<svg class="seal" viewBox="0 0 120 120"><g filter="url(#ink)" fill="#E0001B"><circle cx="60" cy="60" r="55" fill="none" stroke="#E0001B" stroke-width="3"/><circle cx="60" cy="60" r="37" fill="none" stroke="#E0001B" stroke-width="1.5"/><path id="sp${k}" d="M14 60a46 46 0 1 1 92 0a46 46 0 1 1-92 0" fill="none"/><text font-family="Times New Roman,serif" font-size="9.4" font-weight="700"><textPath href="#sp${k}" textLength="280" lengthAdjust="spacing">DOYSE.UZ ★ HUQUQIY TA’LIM PLATFORMASI ★</textPath></text><text x="60" y="58" text-anchor="middle" font-family="Times New Roman,serif" font-size="${fs}" font-weight="700">${w}</text><text x="60" y="72" text-anchor="middle" font-family="Times New Roman,serif" font-size="9">2026</text></g></svg>`;
 // [kalit, rol, sahifa, ruh so'z, maqsad, qo'lyozma, muhr shrifti, rasm bezagi]
 const W17R = [
- ['abituriyent', 'Abituriyent', '#/abituriyent', 'Sertifikat', 'Milliy sertifikat', 'Har kuni ozgina — imtihonda xotirjam.', 10.4, '<svg class="an" viewBox="0 0 360 200" preserveAspectRatio="none"><path d="M46 186C120 178 236 192 318 182" fill="none" stroke="#F5B400" stroke-width="22" stroke-linecap="round" opacity=".85"/></svg>'],
- ['talaba', 'Talaba', '#/talaba', 'Fanlar', 'Fan imtihonlari', 'Yodlama. Ishda qo‘lla!', 12.5, '<svg class="an" viewBox="0 0 360 200" preserveAspectRatio="none"><path d="M190 8C292 2 346 54 338 108C330 180 244 198 172 196C84 194 22 158 26 96C30 34 112 4 206 12" fill="none" stroke="#E0001B" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>'],
- ['ekspert', 'Ekspert', '#/ekspert', 'Kurslar', 'Yangi ko‘nikma', 'Ertaga ishda kerak bo‘ladi.', 12.5, '<svg class="an" viewBox="0 0 360 200" preserveAspectRatio="none" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round"><path d="M40 190C130 187 240 192 322 188" vector-effect="non-scaling-stroke"/><path d="M52 197C140 195 236 198 310 196" vector-effect="non-scaling-stroke"/><path d="M6 26V6h20M354 26V6h-20" vector-effect="non-scaling-stroke"/></svg>'],
- ['ustoz', 'Ustoz', '#/ustoz', 'Studiya', 'Sehrli dars', 'Zerikarli dars bekor qilindi.', 13, '<svg class="an" viewBox="0 0 360 200" preserveAspectRatio="xMidYMax meet" fill="#F5B400"><path d="M44 40l5 13 13 5-13 5-5 13-5-13-13-5 13-5zM318 120l4 10 10 4-10 4-4 10-4-10-10-4 10-4zM70 150l3 8 8 3-8 3-3 8-3-8-8-3 8-3zM296 30l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M40 190C130 184 240 194 322 186" fill="none" stroke="#F5B400" stroke-width="16" stroke-linecap="round" opacity=".85"/></svg>']];
-const W17DA = ['Ryukzakli Doysecha javoblar varaqasi bilan', 'Ko‘zoynakli Doysecha daftar va marker bilan', 'Galstukli Doysecha portfel bilan', 'Sehrgar shlyapali Doysecha ko‘rsatkich bilan'];
-const W17K = [['k-ai-yurist', 'AI bilan xavfsiz va tez ishlashni o‘rganasiz', 'Yurist noutbukda AI yordamchisi bilan ishlamoqda'], ['k-intellektual-mulk', 'Brend, kod va kontentni himoya qilasiz', 'Yurist mijozga tovar belgisi guvohnomasini ko‘rsatmoqda'],
- ['k-sud-yuristi', 'Nizoni sudda yuritishni o‘rganasiz', 'Yurist sud zalida so‘zlamoqda'], ['k-legal-english-shartnoma', 'Ingliz tilida shartnoma yozasiz', 'Yurist ingliz tilidagi shartnomani tahrir qilmoqda'],
- ['k-korporativ-ma', 'M&amp;A bitimini boshidan oxirigacha yuritasiz', 'Ikki tomon bitim bo‘yicha qo‘l berishmoqda'], ['k-legal-design', 'Hujjatni tushunarli va chiroyli qilasiz', 'Yurist sodda va tushunarli shartnomani ko‘rsatmoqda']];
-const W17G = [['g-quiz', 'Viktorina'], ['g-mill', 'Millioner'], ['g-bal', 'Sharlar'], ['g-maze', 'Labirint'], ['g-xot', 'Xotira'], ['g-plane', 'Samolyot']];
+  [
+    'abituriyent',
+    'Abituriyent',
+    '#/abituriyent',
+    'Sertifikat',
+    'Milliy sertifikat',
+    'Har kuni ozgina — imtihonda xotirjam.',
+    10.4,
+    '<svg class="an" viewBox="0 0 360 200" preserveAspectRatio="none"><path d="M46 186C120 178 236 192 318 182" fill="none" stroke="#F5B400" stroke-width="22" stroke-linecap="round" opacity=".85"/></svg>',
+  ],
+  [
+    'talaba',
+    'Talaba',
+    '#/talaba',
+    'Fanlar',
+    'Fan imtihonlari',
+    'Yodlama. Ishda qo‘lla!',
+    12.5,
+    '<svg class="an" viewBox="0 0 360 200" preserveAspectRatio="none"><path d="M190 8C292 2 346 54 338 108C330 180 244 198 172 196C84 194 22 158 26 96C30 34 112 4 206 12" fill="none" stroke="#E0001B" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>',
+  ],
+  [
+    'ekspert',
+    'Ekspert',
+    '#/ekspert',
+    'Kurslar',
+    'Yangi ko‘nikma',
+    'Ertaga ishda kerak bo‘ladi.',
+    12.5,
+    '<svg class="an" viewBox="0 0 360 200" preserveAspectRatio="none" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round"><path d="M40 190C130 187 240 192 322 188" vector-effect="non-scaling-stroke"/><path d="M52 197C140 195 236 198 310 196" vector-effect="non-scaling-stroke"/><path d="M6 26V6h20M354 26V6h-20" vector-effect="non-scaling-stroke"/></svg>',
+  ],
+  [
+    'ustoz',
+    'Ustoz',
+    '#/ustoz',
+    'Studiya',
+    'Sehrli dars',
+    'Zerikarli dars bekor qilindi.',
+    13,
+    '<svg class="an" viewBox="0 0 360 200" preserveAspectRatio="xMidYMax meet" fill="#F5B400"><path d="M44 40l5 13 13 5-13 5-5 13-5-13-13-5 13-5zM318 120l4 10 10 4-10 4-4 10-4-10-10-4 10-4zM70 150l3 8 8 3-8 3-3 8-3-8-8-3 8-3zM296 30l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M40 190C130 184 240 194 322 186" fill="none" stroke="#F5B400" stroke-width="16" stroke-linecap="round" opacity=".85"/></svg>',
+  ],
+];
+const W17DA = [
+  'Ryukzakli Doysecha javoblar varaqasi bilan',
+  'Ko‘zoynakli Doysecha daftar va marker bilan',
+  'Galstukli Doysecha portfel bilan',
+  'Sehrgar shlyapali Doysecha ko‘rsatkich bilan',
+];
+const W17K = [
+  ['k-ai-yurist', 'AI bilan xavfsiz va tez ishlashni o‘rganasiz', 'Yurist noutbukda AI yordamchisi bilan ishlamoqda'],
+  [
+    'k-intellektual-mulk',
+    'Brend, kod va kontentni himoya qilasiz',
+    'Yurist mijozga tovar belgisi guvohnomasini ko‘rsatmoqda',
+  ],
+  ['k-sud-yuristi', 'Nizoni sudda yuritishni o‘rganasiz', 'Yurist sud zalida so‘zlamoqda'],
+  [
+    'k-legal-english-shartnoma',
+    'Ingliz tilida shartnoma yozasiz',
+    'Yurist ingliz tilidagi shartnomani tahrir qilmoqda',
+  ],
+  ['k-korporativ-ma', 'M&amp;A bitimini boshidan oxirigacha yuritasiz', 'Ikki tomon bitim bo‘yicha qo‘l berishmoqda'],
+  ['k-legal-design', 'Hujjatni tushunarli va chiroyli qilasiz', 'Yurist sodda va tushunarli shartnomani ko‘rsatmoqda'],
+];
+const W17G = [
+  ['g-quiz', 'Viktorina'],
+  ['g-mill', 'Millioner'],
+  ['g-bal', 'Sharlar'],
+  ['g-maze', 'Labirint'],
+  ['g-xot', 'Xotira'],
+  ['g-plane', 'Samolyot'],
+];
 const w17img = n => `/sayt/wow/${n}.webp?v=${IMH}`;
 
 // 21.11 (egasi 4-poll): AI ustoz qatori — mehmon va kirgan Boshda bir xil (bugun.js ham ishlatadi); uslubi wow17.css da
-const HSCSS17 = p => `${p} .hsrch{display:flex;align-items:center;gap:14px;margin:clamp(16px,2.6vh,30px) 0 6px;padding:10px 10px 10px 12px;background:#FBF9F2;border:4px solid #1D1C19;border-radius:999px;box-shadow:0 6px 0 #1D1C19,0 2px 0 #1D1C19 inset}
+const HSCSS17 =
+  p => `${p} .hsrch{display:flex;align-items:center;gap:14px;margin:clamp(16px,2.6vh,30px) 0 6px;padding:10px 10px 10px 12px;background:#FBF9F2;border:4px solid #1D1C19;border-radius:999px;box-shadow:0 6px 0 #1D1C19,0 2px 0 #1D1C19 inset}
 ${p} .hsrch select{appearance:none;-webkit-appearance:none;font-family:inherit;font-weight:800;font-size:1.125rem;line-height:1;padding:16px 46px 16px 22px;border:3px solid #1D1C19;border-radius:999px;background:#F0DC9C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231D1C19' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/20px;color:#1D1C19;cursor:pointer;max-width:16rem}
 ${p} .hsrch>span{color:#F5B400;font-size:1.7rem;line-height:1}
 ${p} .hsrch input{flex:1;min-width:0;font-family:inherit;font-weight:600;font-size:1.375rem;line-height:1.2;border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;color:#1D1C19;padding:10px 4px}
@@ -311,8 +377,9 @@ ${p} .hsrch button:hover{transform:translateY(-2px)}${p} .hsrch button:active{tr
 ${p} .hsrch .hmic{width:48px;height:48px;border:0;box-shadow:none;background:transparent;color:#1D1C19;display:grid;place-items:center}${p} .hsrch .hmic:hover{transform:none;background:#F3EBD2}${p} .hsrch .hmic.on{color:#E5322D;animation:hmicP 1s infinite}@keyframes hmicP{50%{opacity:.45}}
 ${p} .hsrch .sl9{width:auto;height:auto;max-width:16rem;padding:16px 46px 16px 22px;border-radius:999px;background:#F0DC9C;font-size:1.125rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:none}   /* kirgan Boshda st9.js sel9 native select o'rniga tugma qo'yadi */
 ${p} .hsrch:focus-within{outline:4px solid #E5322D;outline-offset:4px}
-@media (max-width:700px){${p} .hsrch{flex-wrap:wrap;border-radius:28px;gap:10px}${p} .hsrch select{flex:1;max-width:none}${p} .hsrch>span{display:none}${p} .hsrch input{flex-basis:calc(100% - 74px);order:3}${p} .hsrch button{order:4;width:54px;height:54px}${p} .hsrch .sl9~.hmic{order:0}${p} .hsrch .sl9{order:0;flex:1;max-width:none;height:auto;width:auto}}`;   // p — '.hero' (mehmon, shadow DOM ichida) yoki '.yx' (kirgan Bosh)
-const HSRCH17 = () => `<form class="hsrch" role="search"><select aria-label="Fan">${['Jinoyat huquqi','Fuqarolik huquqi','Mehnat huquqi','Konstitutsiyaviy huquq','Maʼmuriy huquq','Oila huquqi'].map(x => `<option>${x}</option>`).join('')}</select><span aria-hidden="true">✦</span><input maxlength="480" placeholder="Zaruriy mudofaa chegarasi qachon buziladi?" aria-label="AI ustozga savol" autocomplete="off"><button type="button" class="hmic" data-hmic aria-label="Ovoz bilan so‘rash"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button><button type="submit" aria-label="Savol berish">→</button></form>`;
+@media (max-width:700px){${p} .hsrch{flex-wrap:wrap;border-radius:28px;gap:10px}${p} .hsrch select{flex:1;max-width:none}${p} .hsrch>span{display:none}${p} .hsrch input{flex-basis:calc(100% - 74px);order:3}${p} .hsrch button{order:4;width:54px;height:54px}${p} .hsrch .sl9~.hmic{order:0}${p} .hsrch .sl9{order:0;flex:1;max-width:none;height:auto;width:auto}}`; // p — '.hero' (mehmon, shadow DOM ichida) yoki '.yx' (kirgan Bosh)
+const HSRCH17 = () =>
+  `<form class="hsrch" role="search"><select aria-label="Fan">${['Jinoyat huquqi', 'Fuqarolik huquqi', 'Mehnat huquqi', 'Konstitutsiyaviy huquq', 'Maʼmuriy huquq', 'Oila huquqi'].map(x => `<option>${x}</option>`).join('')}</select><span aria-hidden="true">✦</span><input maxlength="480" placeholder="Zaruriy mudofaa chegarasi qachon buziladi?" aria-label="AI ustozga savol" autocomplete="off"><button type="button" class="hmic" data-hmic aria-label="Ovoz bilan so‘rash"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button><button type="submit" aria-label="Savol berish">→</button></form>`;
 const W17HTML = () => `<style>${W17CSS()}</style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="ink" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".07 .1" numOctaves="2" seed="9" result="m"/><feColorMatrix in="m" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -3.3 0 0 0 2.7" result="k"/><feComposite in="d" in2="k" operator="in"/></filter></defs></svg>
 <div class="pg">
@@ -388,129 +455,338 @@ const W17HTML = () => `<style>${W17CSS()}</style>
 
 /* Jinoyat huquqi bankidan haqiqiy savollar (apps/api/src/oyin_data.mjs) */
 const W17BANK = [
- { q: 'Jinoyatning bir qismi O‘zbekistonda yuz bergan bo‘lsa, u qayerda sodir etilgan deb topiladi?', o: ['O‘zbekiston hududida', 'Chet davlatda', 'Ikki davlatda teng', 'Aniqlab bo‘lmaydi'], e: 'JK 11-moddasi 2-qismi «g» bandiga ko‘ra bir necha qilmishdan iborat jinoyatning bir qismi O‘zbekistonda yuz bergan bo‘lsa, u shu yerda sodir etilgan.' },
- { q: 'Aybsiz holda zarar yetkazish qaysi moddada nazarda tutilgan?', o: ['JK 24-modda', 'JK 20-modda', 'JK 22-modda', 'JK 23-modda'], e: 'Kazus (aybsiz holda zarar yetkazish) JK 24-moddada tartibga solingan.' },
- { q: 'Retsidivni aniqlash qaysi JK moddasi bilan bog‘liq?', o: ['34-modda', '33-modda', '64-modda', '78-modda'], e: 'Retsidiv JK 34-moddasida: ilgari uncha og‘ir bo‘lmagan, og‘ir yoki o‘ta og‘ir jinoyat sodir etilganiga qarab belgilanadi.' }];
-const w17stamp = ok => `<svg class="stamp ${ok ? 'ok' : 'no'}" viewBox="0 0 150 56" aria-hidden="true"><g filter="url(#ink)" fill="none" stroke="currentColor"><rect x="3" y="3" width="144" height="50" rx="6" stroke-width="3.5"/><rect x="8.5" y="8.5" width="133" height="39" rx="3" stroke-width="1.2"/><text x="75" y="37" text-anchor="middle" font-family="Times New Roman,serif" font-weight="700" font-size="${ok ? 24 : 27}" letter-spacing="2" fill="currentColor" stroke="none">${ok ? 'TO‘G‘RI' : 'XATO'}</text></g></svg>`;
+  {
+    q: 'Jinoyatning bir qismi O‘zbekistonda yuz bergan bo‘lsa, u qayerda sodir etilgan deb topiladi?',
+    o: ['O‘zbekiston hududida', 'Chet davlatda', 'Ikki davlatda teng', 'Aniqlab bo‘lmaydi'],
+    e: 'JK 11-moddasi 2-qismi «g» bandiga ko‘ra bir necha qilmishdan iborat jinoyatning bir qismi O‘zbekistonda yuz bergan bo‘lsa, u shu yerda sodir etilgan.',
+  },
+  {
+    q: 'Aybsiz holda zarar yetkazish qaysi moddada nazarda tutilgan?',
+    o: ['JK 24-modda', 'JK 20-modda', 'JK 22-modda', 'JK 23-modda'],
+    e: 'Kazus (aybsiz holda zarar yetkazish) JK 24-moddada tartibga solingan.',
+  },
+  {
+    q: 'Retsidivni aniqlash qaysi JK moddasi bilan bog‘liq?',
+    o: ['34-modda', '33-modda', '64-modda', '78-modda'],
+    e: 'Retsidiv JK 34-moddasida: ilgari uncha og‘ir bo‘lmagan, og‘ir yoki o‘ta og‘ir jinoyat sodir etilganiga qarab belgilanadi.',
+  },
+];
+const w17stamp = ok =>
+  `<svg class="stamp ${ok ? 'ok' : 'no'}" viewBox="0 0 150 56" aria-hidden="true"><g filter="url(#ink)" fill="none" stroke="currentColor"><rect x="3" y="3" width="144" height="50" rx="6" stroke-width="3.5"/><rect x="8.5" y="8.5" width="133" height="39" rx="3" stroke-width="1.2"/><text x="75" y="37" text-anchor="middle" font-family="Times New Roman,serif" font-weight="700" font-size="${ok ? 24 : 27}" letter-spacing="2" fill="currentColor" stroke="none">${ok ? 'TO‘G‘RI' : 'XATO'}</text></g></svg>`;
 // savol moddani so'rasa, modda ishorasi javobni ochib qo'yadi — unda umumiy ishora
 function w17hint(e, q) {
- const m = /(JK|FK|MK|Konstitutsiya)\s*(\d+)-modda\S*(?:\s+(\d+)-qism)?/.exec(e || '');
- return m && !/modda/i.test(q) ? `${m[1]} ${m[2]}-modda${m[3] ? `, ${m[3]}-qism` : ''}ni qayta o‘qing.` : 'Savol aynan nimani so‘rayapti? Kalit so‘zni toping.';
+  const m = /(JK|FK|MK|Konstitutsiya)\s*(\d+)-modda\S*(?:\s+(\d+)-qism)?/.exec(e || '');
+  return m && !/modda/i.test(q)
+    ? `${m[1]} ${m[2]}-modda${m[3] ? `, ${m[3]}-qism` : ''}ni qayta o‘qing.`
+    : 'Savol aynan nimani so‘rayapti? Kalit so‘zni toping.';
 }
 
 let w17Off = null;
 function w17Mount() {
- const host = document.getElementById('w17');
- if (!host || host.shadowRoot) return;
- w17Off?.();
- const R = host.attachShadow({ mode: 'open' }), $$ = s => [...R.querySelectorAll(s)], RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
- R.innerHTML = W17HTML();
- window.dyAI?.bind?.(R);   // AI ustoz qatori (yuborish, mikrofon) — gai.js
- const T = [], O = [];   // taymerlar va kuzatuvchilar — sahifa qayta chizilganda o'chiriladi
- const off = () => { T.forEach(t => { clearInterval(t); clearTimeout(t); }); O.forEach(o => o.disconnect()); };
- w17Off = off;
- const alive = () => host.isConnected || (off(), false);
- // sayt sarlavhasi yopishib tursa, «Shaxsiy varaqa» uning ostida to'xtaydi
- const tb = document.querySelector('header.tb');
- host.style.setProperty('--top', `${tb && /sticky|fixed/.test(getComputedStyle(tb).position) ? tb.offsetHeight : 0}px`);
- heroMeta11();
+  const host = document.getElementById('w17');
+  if (!host || host.shadowRoot) return;
+  w17Off?.();
+  const R = host.attachShadow({ mode: 'open' }),
+    $$ = s => [...R.querySelectorAll(s)],
+    RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  R.innerHTML = W17HTML();
+  window.dyAI?.bind?.(R); // AI ustoz qatori (yuborish, mikrofon) — gai.js
+  const T = [],
+    O = []; // taymerlar va kuzatuvchilar — sahifa qayta chizilganda o'chiriladi
+  const off = () => {
+    T.forEach(t => {
+      clearInterval(t);
+      clearTimeout(t);
+    });
+    O.forEach(o => o.disconnect());
+  };
+  w17Off = off;
+  const alive = () => host.isConnected || (off(), false);
+  // sayt sarlavhasi yopishib tursa, «Shaxsiy varaqa» uning ostida to'xtaydi
+  const tb = document.querySelector('header.tb');
+  host.style.setProperty(
+    '--top',
+    `${tb && /sticky|fixed/.test(getComputedStyle(tb).position) ? tb.offsetHeight : 0}px`,
+  );
+  heroMeta11();
 
- /* sahna kuzatuvchisi: varaq, ruh so'z va yorliq almashadi */
- const story = R.getElementById('story'), ofs = $$('[data-of]');
- const setScene = i => { if (story.dataset.scene === i) return; story.dataset.scene = i; ofs.forEach(el => el.classList.toggle('on', el.dataset.of === i)); };
- const so = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) setScene(e.target.dataset.i); }), { rootMargin: '-45% 0px -45% 0px' });
- $$('.scene,.hero,.end').forEach(s => so.observe(s)); O.push(so);
- const watch = (el, fn) => { const o = new IntersectionObserver(es => fn(es[0].isIntersecting), { threshold: .35 }); o.observe(el); O.push(o); };
+  /* sahna kuzatuvchisi: varaq, ruh so'z va yorliq almashadi */
+  const story = R.getElementById('story'),
+    ofs = $$('[data-of]');
+  const setScene = i => {
+    if (story.dataset.scene === i) return;
+    story.dataset.scene = i;
+    ofs.forEach(el => el.classList.toggle('on', el.dataset.of === i));
+  };
+  const so = new IntersectionObserver(
+    es =>
+      es.forEach(e => {
+        if (e.isIntersecting) setScene(e.target.dataset.i);
+      }),
+    { rootMargin: '-45% 0px -45% 0px' },
+  );
+  $$('.scene,.hero,.end').forEach(s => so.observe(s));
+  O.push(so);
+  const watch = (el, fn) => {
+    const o = new IntersectionObserver(es => fn(es[0].isIntersecting), { threshold: 0.35 });
+    o.observe(el);
+    O.push(o);
+  };
 
- R.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.closest?.('figure[data-w17login]')) { e.preventDefault(); if (guest) login(true); else location.hash = '#/kashf'; } });
- R.addEventListener('click', e => {
-  if (e.target.closest('[data-w17login]')) { e.preventDefault(); if (guest) login(true); else location.hash = e.target.closest('figure') ? '#/kashf' : '#/talaba'; return; }   // kirgan: o'yin → O'yinlar, «Davom etish» → Fanlar
-  const s = e.target.closest('[data-sc]');   // rol yorlig'i — sahifa ichida sahnaga; JS'siz href rol sahifasiga olib boradi
-  if (s) { e.preventDefault(); R.getElementById(s.dataset.sc)?.scrollIntoView({ behavior: RM ? 'auto' : 'smooth' }); }
- });
+  R.addEventListener('keydown', e => {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.closest?.('figure[data-w17login]')) {
+      e.preventDefault();
+      if (guest) login(true);
+      else location.hash = '#/kashf';
+    }
+  });
+  R.addEventListener('click', e => {
+    if (e.target.closest('[data-w17login]')) {
+      e.preventDefault();
+      if (guest) login(true);
+      else location.hash = e.target.closest('figure') ? '#/kashf' : '#/talaba';
+      return;
+    } // kirgan: o'yin → O'yinlar, «Davom etish» → Fanlar
+    const s = e.target.closest('[data-sc]'); // rol yorlig'i — sahifa ichida sahnaga; JS'siz href rol sahifasiga olib boradi
+    if (s) {
+      e.preventDefault();
+      R.getElementById(s.dataset.sc)?.scrollIntoView({ behavior: RM ? 'auto' : 'smooth' });
+    }
+  });
 
- /* 1. Javoblar varaqasi */
- const omr = R.getElementById('omr'), oa = R.getElementById('omr-after');
- omr.addEventListener('click', e => {
-  if (e.target.closest('[data-reset]')) { omr.querySelectorAll('.bubbles button').forEach(b => { b.className = ''; b.disabled = false; }); oa.innerHTML = ''; omr.classList.remove('stamped'); omr.querySelector('.stamp')?.remove(); return; }
-  const b = e.target.closest('.bubbles button'); if (!b || b.disabled) return;
-  const ok = b.dataset.o === '1';
-  omr.querySelectorAll('.bubbles button').forEach(x => { x.disabled = true; if (x.dataset.o === '1') x.classList.add('key'); });
-  b.classList.add('pick'); if (!ok) b.classList.add('miss');
-  omr.classList.add('stamped'); omr.querySelector('.bubbles').insertAdjacentHTML('beforeend', w17stamp(ok));
-  oa.innerHTML = `<p class="sticky hand">${ok ? 'Barakalla! ' : 'Hechqisi yo‘q. '}8-dekabr — Konstitutsiya kuni. Sanani bayramdan eslab qoling.</p><button type="button" class="link" data-reset>Qaytadan</button>`;
- });
+  /* 1. Javoblar varaqasi */
+  const omr = R.getElementById('omr'),
+    oa = R.getElementById('omr-after');
+  omr.addEventListener('click', e => {
+    if (e.target.closest('[data-reset]')) {
+      omr.querySelectorAll('.bubbles button').forEach(b => {
+        b.className = '';
+        b.disabled = false;
+      });
+      oa.innerHTML = '';
+      omr.classList.remove('stamped');
+      omr.querySelector('.stamp')?.remove();
+      return;
+    }
+    const b = e.target.closest('.bubbles button');
+    if (!b || b.disabled) return;
+    const ok = b.dataset.o === '1';
+    omr.querySelectorAll('.bubbles button').forEach(x => {
+      x.disabled = true;
+      if (x.dataset.o === '1') x.classList.add('key');
+    });
+    b.classList.add('pick');
+    if (!ok) b.classList.add('miss');
+    omr.classList.add('stamped');
+    omr.querySelector('.bubbles').insertAdjacentHTML('beforeend', w17stamp(ok));
+    oa.innerHTML = `<p class="sticky hand">${ok ? 'Barakalla! ' : 'Hechqisi yo‘q. '}8-dekabr — Konstitutsiya kuni. Sanani bayramdan eslab qoling.</p><button type="button" class="link" data-reset>Qaytadan</button>`;
+  });
 
- /* 2. Ish varag'i: birinchi xatoda ishora, keyin «Asos» */
- const ish = R.getElementById('ish'); let ki = 0, K;
- const drawCase = () => {
-  const a = K.a, ok = a === K.c;
-  let h = `${W17CLIP}<header><b>ISH № ${K.no}</b></header><p class="q">${esc(K.b.q)}</p><div class="opts" role="group" aria-label="Javob variantlari">` +
-   K.o.map((o, i) => { const cl = a == null ? (i === K.h ? 'w' : '') : (i === K.c ? 'c' : i === a ? 'w' : 'dim'); return `<button type="button" class="${cl}" data-i="${i}"${a != null || i === K.h ? ' disabled' : ''}><i>${'ABCD'[i]}</i>${esc(o)}</button>`; }).join('') + (a != null ? w17stamp(ok) : '') + '</div>';
-  if (a == null && K.h != null) h += `<div class="hint"><i class="d d2" aria-hidden="true"></i><p class="hand" style="color:inherit">Javobni aytmayman. ${esc(w17hint(K.b.e, K.b.q))}</p></div>`;
-  if (a != null) h += `<p class="asos"><b>Asos.</b> ${esc(K.b.e)}</p><button type="button" class="link" data-next>Yana bir ish</button>`;
-  ish.classList.toggle('stamped', a != null); ish.innerHTML = h;
- };
- const newCase = () => { const b = W17BANK[ki++ % W17BANK.length], ix = [0, 1, 2, 3].sort(() => Math.random() - .5); K = { b, o: ix.map(i => b.o[i]), c: ix.indexOf(0), a: null, h: null, no: 100 + Math.floor(Math.random() * 900) }; drawCase(); };
- ish.addEventListener('click', e => {
-  if (e.target.closest('[data-next]')) { newCase(); return; }
-  const b = e.target.closest('.opts button'); if (!b || b.disabled || K.a != null) return; const i = +b.dataset.i;
-  if (i !== K.c && K.h == null) { K.h = i; drawCase(); ish.querySelector('.opts .w')?.classList.add('shake'); return; }
-  K.a = i; drawCase();
- });
- newCase();
+  /* 2. Ish varag'i: birinchi xatoda ishora, keyin «Asos» */
+  const ish = R.getElementById('ish');
+  let ki = 0,
+    K;
+  const drawCase = () => {
+    const a = K.a,
+      ok = a === K.c;
+    let h =
+      `${W17CLIP}<header><b>ISH № ${K.no}</b></header><p class="q">${esc(K.b.q)}</p><div class="opts" role="group" aria-label="Javob variantlari">` +
+      K.o
+        .map((o, i) => {
+          const cl = a == null ? (i === K.h ? 'w' : '') : i === K.c ? 'c' : i === a ? 'w' : 'dim';
+          return `<button type="button" class="${cl}" data-i="${i}"${a != null || i === K.h ? ' disabled' : ''}><i>${'ABCD'[i]}</i>${esc(o)}</button>`;
+        })
+        .join('') +
+      (a != null ? w17stamp(ok) : '') +
+      '</div>';
+    if (a == null && K.h != null)
+      h += `<div class="hint"><i class="d d2" aria-hidden="true"></i><p class="hand" style="color:inherit">Javobni aytmayman. ${esc(w17hint(K.b.e, K.b.q))}</p></div>`;
+    if (a != null)
+      h += `<p class="asos"><b>Asos.</b> ${esc(K.b.e)}</p><button type="button" class="link" data-next>Yana bir ish</button>`;
+    ish.classList.toggle('stamped', a != null);
+    ish.innerHTML = h;
+  };
+  const newCase = () => {
+    const b = W17BANK[ki++ % W17BANK.length],
+      ix = [0, 1, 2, 3].sort(() => Math.random() - 0.5);
+    K = { b, o: ix.map(i => b.o[i]), c: ix.indexOf(0), a: null, h: null, no: 100 + Math.floor(Math.random() * 900) };
+    drawCase();
+  };
+  ish.addEventListener('click', e => {
+    if (e.target.closest('[data-next]')) {
+      newCase();
+      return;
+    }
+    const b = e.target.closest('.opts button');
+    if (!b || b.disabled || K.a != null) return;
+    const i = +b.dataset.i;
+    if (i !== K.c && K.h == null) {
+      K.h = i;
+      drawCase();
+      ish.querySelector('.opts .w')?.classList.add('shake');
+      return;
+    }
+    K.a = i;
+    drawCase();
+  });
+  newCase();
 
- /* 3. Kurslar dastasi — ko'rinib turgandagina o'zi varaqlanadi */
- const deck = R.getElementById('deck'), cards = [...deck.children]; let dOn = false, dHold = false;
- const deal = () => {
-  if (!alive() || !dOn || dHold) return;
-  const top = cards.find(c => c.style.getPropertyValue('--p') === '0'); top.classList.add('leave');
-  T.push(setTimeout(() => { cards.forEach(c => { const p = +c.style.getPropertyValue('--p'); c.style.setProperty('--p', p === 0 ? cards.length - 1 : p - 1); }); top.classList.remove('leave'); }, 430));
- };
- watch(deck, v => { dOn = v; }); T.push(setInterval(deal, 2900));
- // 17.11 (egasi 6-poll): o'zi almashadi + surish; bosilganda to'xtaydi (qayta bosish — davom)
- let dx0 = null; const dealNow = () => { const h = dHold, o = dOn; dHold = false; dOn = true; deal(); dHold = h; dOn = o; };
- deck.addEventListener('pointerdown', e => { dx0 = e.clientX; });
- deck.addEventListener('pointerup', e => { if (dx0 == null) return; const dx = e.clientX - dx0; dx0 = null; if (Math.abs(dx) > 40) dealNow(); else dHold = !dHold; });
- deck.style.touchAction = 'pan-y';
+  /* 3. Kurslar dastasi — ko'rinib turgandagina o'zi varaqlanadi */
+  const deck = R.getElementById('deck'),
+    cards = [...deck.children];
+  let dOn = false,
+    dHold = false;
+  const deal = () => {
+    if (!alive() || !dOn || dHold) return;
+    const top = cards.find(c => c.style.getPropertyValue('--p') === '0');
+    top.classList.add('leave');
+    T.push(
+      setTimeout(() => {
+        cards.forEach(c => {
+          const p = +c.style.getPropertyValue('--p');
+          c.style.setProperty('--p', p === 0 ? cards.length - 1 : p - 1);
+        });
+        top.classList.remove('leave');
+      }, 430),
+    );
+  };
+  watch(deck, v => {
+    dOn = v;
+  });
+  T.push(setInterval(deal, 2900));
+  // 17.11 (egasi 6-poll): o'zi almashadi + surish; bosilganda to'xtaydi (qayta bosish — davom)
+  let dx0 = null;
+  const dealNow = () => {
+    const h = dHold,
+      o = dOn;
+    dHold = false;
+    dOn = true;
+    deal();
+    dHold = h;
+    dOn = o;
+  };
+  deck.addEventListener('pointerdown', e => {
+    dx0 = e.clientX;
+  });
+  deck.addEventListener('pointerup', e => {
+    if (dx0 == null) return;
+    const dx = e.clientX - dx0;
+    dx0 = null;
+    if (Math.abs(dx) > 40) dealNow();
+    else dHold = !dHold;
+  });
+  deck.style.touchAction = 'pan-y';
 
- /* 4. Doska: 4 yorliq o'zi almashadi; ustiga kelganda yoki fokusda to'xtaydi */
- const board = R.getElementById('doska'), tabs = $$('[role=tab]'), typ = R.getElementById('typ'), TOPIC = 'Jinoyatda ishtirokchilik', DUR = 5200;
- let bOn = false, bHold = false, bT = 0, tyT = 0;
- const names = ['Saidova G.', 'Mirzayev O.', 'Islomov Sh.', 'Karimova D.', 'Tursunov J.'], th = ['Prinsip', 'Jinoyat', 'Subyekt', 'Ayb', 'Ishtirok'],
-  L = [[3, 3, 2, 3, 3], [3, 2, 2, 1, 3], [2, 3, 3, 2, 1], [3, 3, 1, 2, 2], [2, 1, 3, 3, 2]];
- R.getElementById('heat').innerHTML = `<span></span>${th.map(t => `<span class="th">${t}</span>`).join('')}` + names.map((nm, r) => `<span>${nm}</span>${L[r].map((l, c) => `<span class="c l${l}" style="--n:${r + c}"></span>`).join('')}`).join('');
- const aiPlay = () => {
-  clearInterval(tyT); const gen = board.querySelectorAll('.gen li'), done = board.querySelector('.ai .done');
-  gen.forEach(l => l.classList.remove('in')); done.classList.remove('in');
-  if (RM) { typ.textContent = TOPIC; return; }
-  let n = 0; typ.textContent = '';
-  tyT = setInterval(() => { typ.textContent = TOPIC.slice(0, ++n); if (n < TOPIC.length) return; clearInterval(tyT);
-   gen.forEach((l, i) => T.push(setTimeout(() => l.classList.add('in'), 350 + i * 420))); T.push(setTimeout(() => done.classList.add('in'), 350 + gen.length * 420 + 200)); }, 48);
-  T.push(tyT);
- };
- const show = i => {
-  board.dataset.p = i; tabs.forEach((t, k) => t.setAttribute('aria-selected', k === i));
-  board.classList.remove('run', 'still'); void board.offsetWidth;
-  if (RM || !bOn) { board.classList.add('still'); if (i === 2) typ.textContent = TOPIC; return; }
-  const d = i === 2 ? DUR + 1400 : DUR;
-  board.style.setProperty('--dur', `${d}ms`); board.classList.add('run'); if (i === 2) aiPlay();
-  clearTimeout(bT); bT = setTimeout(next, d); T.push(bT);
- };
- function next() { if (!alive() || !bOn) return; if (bHold) { bT = setTimeout(next, 900); T.push(bT); return; } show((+board.dataset.p + 1) % 4); }
- tabs.forEach(t => t.addEventListener('click', () => show(+t.dataset.t)));
- board.addEventListener('pointerenter', () => { bHold = true; }); board.addEventListener('pointerleave', () => { bHold = false; });
- board.addEventListener('focusin', () => { bHold = true; }); board.addEventListener('focusout', () => { bHold = false; });
- watch(board, v => { const was = bOn; bOn = v; if (v && !was) show(+board.dataset.p); if (!v) clearTimeout(bT); });
- show(0);
+  /* 4. Doska: 4 yorliq o'zi almashadi; ustiga kelganda yoki fokusda to'xtaydi */
+  const board = R.getElementById('doska'),
+    tabs = $$('[role=tab]'),
+    typ = R.getElementById('typ'),
+    TOPIC = 'Jinoyatda ishtirokchilik',
+    DUR = 5200;
+  let bOn = false,
+    bHold = false,
+    bT = 0,
+    tyT = 0;
+  const names = ['Saidova G.', 'Mirzayev O.', 'Islomov Sh.', 'Karimova D.', 'Tursunov J.'],
+    th = ['Prinsip', 'Jinoyat', 'Subyekt', 'Ayb', 'Ishtirok'],
+    L = [
+      [3, 3, 2, 3, 3],
+      [3, 2, 2, 1, 3],
+      [2, 3, 3, 2, 1],
+      [3, 3, 1, 2, 2],
+      [2, 1, 3, 3, 2],
+    ];
+  R.getElementById('heat').innerHTML =
+    `<span></span>${th.map(t => `<span class="th">${t}</span>`).join('')}` +
+    names
+      .map(
+        (nm, r) =>
+          `<span>${nm}</span>${L[r].map((l, c) => `<span class="c l${l}" style="--n:${r + c}"></span>`).join('')}`,
+      )
+      .join('');
+  const aiPlay = () => {
+    clearInterval(tyT);
+    const gen = board.querySelectorAll('.gen li'),
+      done = board.querySelector('.ai .done');
+    gen.forEach(l => l.classList.remove('in'));
+    done.classList.remove('in');
+    if (RM) {
+      typ.textContent = TOPIC;
+      return;
+    }
+    let n = 0;
+    typ.textContent = '';
+    tyT = setInterval(() => {
+      typ.textContent = TOPIC.slice(0, ++n);
+      if (n < TOPIC.length) return;
+      clearInterval(tyT);
+      gen.forEach((l, i) => T.push(setTimeout(() => l.classList.add('in'), 350 + i * 420)));
+      T.push(setTimeout(() => done.classList.add('in'), 350 + gen.length * 420 + 200));
+    }, 48);
+    T.push(tyT);
+  };
+  const show = i => {
+    board.dataset.p = i;
+    tabs.forEach((t, k) => t.setAttribute('aria-selected', k === i));
+    board.classList.remove('run', 'still');
+    void board.offsetWidth;
+    if (RM || !bOn) {
+      board.classList.add('still');
+      if (i === 2) typ.textContent = TOPIC;
+      return;
+    }
+    const d = i === 2 ? DUR + 1400 : DUR;
+    board.style.setProperty('--dur', `${d}ms`);
+    board.classList.add('run');
+    if (i === 2) aiPlay();
+    clearTimeout(bT);
+    bT = setTimeout(next, d);
+    T.push(bT);
+  };
+  function next() {
+    if (!alive() || !bOn) return;
+    if (bHold) {
+      bT = setTimeout(next, 900);
+      T.push(bT);
+      return;
+    }
+    show((+board.dataset.p + 1) % 4);
+  }
+  tabs.forEach(t => t.addEventListener('click', () => show(+t.dataset.t)));
+  board.addEventListener('pointerenter', () => {
+    bHold = true;
+  });
+  board.addEventListener('pointerleave', () => {
+    bHold = false;
+  });
+  board.addEventListener('focusin', () => {
+    bHold = true;
+  });
+  board.addEventListener('focusout', () => {
+    bHold = false;
+  });
+  watch(board, v => {
+    const was = bOn;
+    bOn = v;
+    if (v && !was) show(+board.dataset.p);
+    if (!v) clearTimeout(bT);
+  });
+  show(0);
 }
 
 /* 18.11 (10-poll, 2): Bosh hamma uchun bitta — mehmon Boshi. Kirgan foydalanuvchida faqat tugmalar o'zgaradi («Davom etish»).
    Eski kirgan Boshlar (real.js, bosh2, st3, st5, st12, w18) bu yerdan chaqirilmaydi. */
 V.home = a => {
- if (ME.ob?.nw) { ME.ob.nw = 0; setTimeout(() => { location.hash = '#/abituriyent'; }, 0); }   // kirish.js dan: A+ foydalanuvchisi birinchi kirishda — Abituriyent bo'limiga
- document.documentElement.classList.add('w17on');
- setTimeout(w17Mount, 0);
- return fioBar14() + '<div class="w17" id="w17"></div>';   // fioBar14: kirgan, ismi tasdiqlanmagan foydalanuvchiga ism qatori (kirish.js)
+  if (ME.ob?.nw) {
+    ME.ob.nw = 0;
+    setTimeout(() => {
+      location.hash = '#/abituriyent';
+    }, 0);
+  } // kirish.js dan: A+ foydalanuvchisi birinchi kirishda — Abituriyent bo'limiga
+  document.documentElement.classList.add('w17on');
+  setTimeout(w17Mount, 0);
+  return fioBar14() + '<div class="w17" id="w17"></div>'; // fioBar14: kirgan, ismi tasdiqlanmagan foydalanuvchiga ism qatori (kirish.js)
 };
-addEventListener('hashchange', () => { if (!/^#\/?$/.test(location.hash)) document.documentElement.classList.remove('w17on'); });
+addEventListener('hashchange', () => {
+  if (!/^#\/?$/.test(location.hash)) document.documentElement.classList.remove('w17on');
+});

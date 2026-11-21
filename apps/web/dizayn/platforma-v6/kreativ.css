@@ -1,263 +1,1875 @@
 /* 21.11 (egasi 12-poll): kirgan bo'limlar — har biriga o'z sahnasi. Sariq, qora, oq, qizil; kuchli harakat. Eng oxirgi qatlam (faqat ko'rinish, mantiq o'zgarmaydi). */
-:root{--kq:#1D1C19;--ks:#F5B400;--kr:#E5322D}
+:root {
+  --kq: #1d1c19;
+  --ks: #f5b400;
+  --kr: #e5322d;
+}
 
 /* ---------- Fanlar: kutubxona javoni ---------- */
-#vw .dsy-grid.dsy-g5,#vw .dsy-play{display:flex!important;align-items:flex-end;gap:16px;padding:34px 28px 0;margin-top:20px;border-bottom:22px solid var(--kq);border-radius:0 0 12px 12px;box-shadow:0 7px 0 var(--ks),0 13px 0 var(--kq);background:linear-gradient(transparent calc(100% - 46px),rgba(29,28,25,.07))}
-#vw .dsy-g5 .dsy-fan{flex:1 1 0;min-width:0;height:310px;padding:0 0 12px 16px!important;gap:8px;border-radius:6px 16px 16px 6px!important;box-shadow:none!important;overflow:hidden;position:relative;background:#fff!important;transform-origin:50% 100%;transition:transform .25s cubic-bezier(.3,1.6,.5,1),rotate .25s;animation:kvBook .7s cubic-bezier(.3,1.4,.5,1) both}
-#vw .dsy-g5 .dsy-fan::before{content:"";position:absolute;inset:0 auto 0 0;width:16px;background:repeating-linear-gradient(var(--kq) 0 26px,var(--ks) 26px 32px);border-right:3px solid var(--kq)}
-#vw .dsy-g5 .dsy-fan:nth-child(1){rotate:-2.5deg;animation-delay:.05s}#vw .dsy-g5 .dsy-fan:nth-child(2){rotate:1.5deg;animation-delay:.17s}#vw .dsy-g5 .dsy-fan:nth-child(3){rotate:-1deg;animation-delay:.29s}#vw .dsy-g5 .dsy-fan:nth-child(4){rotate:3deg;animation-delay:.41s}
-#vw .dsy-g5 .dsy-fan:hover,#vw .dsy-g5 .dsy-fan:focus-visible{transform:translateY(-26px);rotate:0deg}
-#vw .dsy-g5 .dsy-fan.dsy-on{transform:translateY(-14px)}
-#vw .dsy-g5 .dsy-fan.dsy-on::after{content:"";position:absolute;top:0;right:18px;width:26px;height:58px;background:var(--kr);border:3px solid var(--kq);border-top:0;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%);animation:kvRib .5s .8s cubic-bezier(.3,1.6,.5,1) both}
-#vw .dsy-g5 .dsy-fcv{height:auto!important;flex:1 1 0;min-height:0;aspect-ratio:auto!important;border:0!important;border-bottom:3px solid var(--kq)!important;border-radius:0!important}
-#vw .dsy-g5 .dsy-fcv .cv12,#vw .dsy-g5 .dsy-fcv img{width:100%;height:100%;object-fit:cover;border-radius:0}
-#vw .dsy-g5 .dsy-fan h3{font-size:1.125rem!important;line-height:1.15;padding:0 12px;margin:0}
-#vw .dsy-g5 .dsy-fan .dsy-bar{margin:0 12px}#vw .dsy-g5 .dsy-fan .dsy-mu{padding:0 12px;font-size:1rem}
-#vw .dsy-g5 .dsy-all{flex:0 0 200px;align-self:flex-end;position:relative;flex-direction:column!important;height:92px;padding:10px 14px!important;margin-top:120px;border-radius:8px!important;box-shadow:none!important;background:var(--ks)!important;justify-content:center;animation:kvBook .7s .55s cubic-bezier(.3,1.4,.5,1) both}
-#vw .dsy-g5 .dsy-all i{display:none}
-#vw .dsy-g5 .dsy-all::before,#vw .dsy-g5 .dsy-all::after{content:"";position:absolute;left:10px;right:-8px;height:38px;border:3px solid var(--kq);border-radius:8px;background:#fff;bottom:calc(100% + 0px)}
-#vw .dsy-g5 .dsy-all::after{left:-6px;right:14px;bottom:calc(100% + 38px);background:var(--kr)}
-#vw .dsy-g5 .dsy-all:hover{transform:translateY(-6px)}
-#vw .dsy-play .dsy-card{flex:1 1 0;min-width:0;border-radius:18px 18px 0 0!important;border-bottom:0!important;box-shadow:none!important;animation:kvBook .6s cubic-bezier(.3,1.4,.5,1) both}
-#vw .dsy-play .dsy-card:nth-child(2){animation-delay:.08s}#vw .dsy-play .dsy-card:nth-child(3){animation-delay:.16s}#vw .dsy-play .dsy-card:nth-child(4){animation-delay:.24s}#vw .dsy-play .dsy-card:nth-child(5){animation-delay:.32s}#vw .dsy-play .dsy-card:nth-child(6){animation-delay:.4s}
-#vw .dsy-play .dsy-card:hover{transform:translateY(-14px) rotate(-2deg)}
-@keyframes kvBook{from{opacity:0;translate:0 -140px}}@keyframes kvRib{from{translate:0 -60px}}
-@media (max-width:860px){#vw .dsy-grid.dsy-g5,#vw .dsy-play{overflow-x:auto;padding:30px 14px 0;gap:12px;scroll-snap-type:x proximity}
- #vw .dsy-g5 .dsy-fan{flex:0 0 168px;height:280px;scroll-snap-align:start}#vw .dsy-g5 .dsy-all{flex:0 0 160px}#vw .dsy-play .dsy-card{flex:0 0 140px}}
-@media (prefers-reduced-motion:reduce){#vw .dsy-g5 *,#vw .dsy-play *{animation:none!important}}
+#vw .dsy-grid.dsy-g5,
+#vw .dsy-play {
+  display: flex !important;
+  align-items: flex-end;
+  gap: 16px;
+  padding: 34px 28px 0;
+  margin-top: 20px;
+  border-bottom: 22px solid var(--kq);
+  border-radius: 0 0 12px 12px;
+  box-shadow:
+    0 7px 0 var(--ks),
+    0 13px 0 var(--kq);
+  background: linear-gradient(transparent calc(100% - 46px), rgba(29, 28, 25, 0.07));
+}
+#vw .dsy-g5 .dsy-fan {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 310px;
+  padding: 0 0 12px 16px !important;
+  gap: 8px;
+  border-radius: 6px 16px 16px 6px !important;
+  box-shadow: none !important;
+  overflow: hidden;
+  position: relative;
+  background: #fff !important;
+  transform-origin: 50% 100%;
+  transition:
+    transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1),
+    rotate 0.25s;
+  animation: kvBook 0.7s cubic-bezier(0.3, 1.4, 0.5, 1) both;
+}
+#vw .dsy-g5 .dsy-fan::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 16px;
+  background: repeating-linear-gradient(var(--kq) 0 26px, var(--ks) 26px 32px);
+  border-right: 3px solid var(--kq);
+}
+#vw .dsy-g5 .dsy-fan:nth-child(1) {
+  rotate: -2.5deg;
+  animation-delay: 0.05s;
+}
+#vw .dsy-g5 .dsy-fan:nth-child(2) {
+  rotate: 1.5deg;
+  animation-delay: 0.17s;
+}
+#vw .dsy-g5 .dsy-fan:nth-child(3) {
+  rotate: -1deg;
+  animation-delay: 0.29s;
+}
+#vw .dsy-g5 .dsy-fan:nth-child(4) {
+  rotate: 3deg;
+  animation-delay: 0.41s;
+}
+#vw .dsy-g5 .dsy-fan:hover,
+#vw .dsy-g5 .dsy-fan:focus-visible {
+  transform: translateY(-26px);
+  rotate: 0deg;
+}
+#vw .dsy-g5 .dsy-fan.dsy-on {
+  transform: translateY(-14px);
+}
+#vw .dsy-g5 .dsy-fan.dsy-on::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 18px;
+  width: 26px;
+  height: 58px;
+  background: var(--kr);
+  border: 3px solid var(--kq);
+  border-top: 0;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+  animation: kvRib 0.5s 0.8s cubic-bezier(0.3, 1.6, 0.5, 1) both;
+}
+#vw .dsy-g5 .dsy-fcv {
+  height: auto !important;
+  flex: 1 1 0;
+  min-height: 0;
+  aspect-ratio: auto !important;
+  border: 0 !important;
+  border-bottom: 3px solid var(--kq) !important;
+  border-radius: 0 !important;
+}
+#vw .dsy-g5 .dsy-fcv .cv12,
+#vw .dsy-g5 .dsy-fcv img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+}
+#vw .dsy-g5 .dsy-fan h3 {
+  font-size: 1.125rem !important;
+  line-height: 1.15;
+  padding: 0 12px;
+  margin: 0;
+}
+#vw .dsy-g5 .dsy-fan .dsy-bar {
+  margin: 0 12px;
+}
+#vw .dsy-g5 .dsy-fan .dsy-mu {
+  padding: 0 12px;
+  font-size: 1rem;
+}
+#vw .dsy-g5 .dsy-all {
+  flex: 0 0 200px;
+  align-self: flex-end;
+  position: relative;
+  flex-direction: column !important;
+  height: 92px;
+  padding: 10px 14px !important;
+  margin-top: 120px;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  background: var(--ks) !important;
+  justify-content: center;
+  animation: kvBook 0.7s 0.55s cubic-bezier(0.3, 1.4, 0.5, 1) both;
+}
+#vw .dsy-g5 .dsy-all i {
+  display: none;
+}
+#vw .dsy-g5 .dsy-all::before,
+#vw .dsy-g5 .dsy-all::after {
+  content: '';
+  position: absolute;
+  left: 10px;
+  right: -8px;
+  height: 38px;
+  border: 3px solid var(--kq);
+  border-radius: 8px;
+  background: #fff;
+  bottom: calc(100% + 0px);
+}
+#vw .dsy-g5 .dsy-all::after {
+  left: -6px;
+  right: 14px;
+  bottom: calc(100% + 38px);
+  background: var(--kr);
+}
+#vw .dsy-g5 .dsy-all:hover {
+  transform: translateY(-6px);
+}
+#vw .dsy-play .dsy-card {
+  flex: 1 1 0;
+  min-width: 0;
+  border-radius: 18px 18px 0 0 !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+  animation: kvBook 0.6s cubic-bezier(0.3, 1.4, 0.5, 1) both;
+}
+#vw .dsy-play .dsy-card:nth-child(2) {
+  animation-delay: 0.08s;
+}
+#vw .dsy-play .dsy-card:nth-child(3) {
+  animation-delay: 0.16s;
+}
+#vw .dsy-play .dsy-card:nth-child(4) {
+  animation-delay: 0.24s;
+}
+#vw .dsy-play .dsy-card:nth-child(5) {
+  animation-delay: 0.32s;
+}
+#vw .dsy-play .dsy-card:nth-child(6) {
+  animation-delay: 0.4s;
+}
+#vw .dsy-play .dsy-card:hover {
+  transform: translateY(-14px) rotate(-2deg);
+}
+@keyframes kvBook {
+  from {
+    opacity: 0;
+    translate: 0 -140px;
+  }
+}
+@keyframes kvRib {
+  from {
+    translate: 0 -60px;
+  }
+}
+@media (max-width: 860px) {
+  #vw .dsy-grid.dsy-g5,
+  #vw .dsy-play {
+    overflow-x: auto;
+    padding: 30px 14px 0;
+    gap: 12px;
+    scroll-snap-type: x proximity;
+  }
+  #vw .dsy-g5 .dsy-fan {
+    flex: 0 0 168px;
+    height: 280px;
+    scroll-snap-align: start;
+  }
+  #vw .dsy-g5 .dsy-all {
+    flex: 0 0 160px;
+  }
+  #vw .dsy-play .dsy-card {
+    flex: 0 0 140px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #vw .dsy-g5 *,
+  #vw .dsy-play * {
+    animation: none !important;
+  }
+}
 
 /* ---------- Sertifikat: imtihonga yo'l ---------- */
-#vw .ab-hero{border:3px solid var(--kq)!important;box-shadow:0 7px 0 var(--kq)!important;background:#fff!important;padding-bottom:26px}
-#vw .ab-hero .o3bg{display:none}
-#vw .ab-way{width:min(980px,100%);padding-top:96px}
-#vw .ab-rd{top:calc(96px + 22px)!important;height:44px!important;border-radius:44px;background:repeating-linear-gradient(90deg,var(--ks) 0 18px,transparent 18px 36px) 0 50%/100% 5px no-repeat,var(--kq)!important;box-shadow:none!important;transform-origin:0 50%;animation:kvRoad 1.1s cubic-bezier(.6,0,.2,1) both}
-#vw .ab-wd{width:88px;height:88px;border:4px solid var(--kq)!important;box-shadow:0 7px 0 var(--kq)!important;background:#fff;color:var(--kq)!important}
-#vw .ab-wd .ab-i{width:38px;height:38px}
-#vw .ab-wn{animation:kvBook .6s cubic-bezier(.3,1.4,.5,1) both;animation-delay:calc(.5s + var(--j,0)*.18s)}
-#vw .ab-wn:nth-of-type(2){--j:1}#vw .ab-wn:nth-of-type(3){--j:2}#vw .ab-wn:nth-of-type(4){--j:3}
-#vw .ab-wn.dn .ab-wd{background:var(--kq)!important;color:var(--ks)!important}
-#vw .ab-wn.cur .ab-wd{background:var(--ks)!important;color:var(--kq)!important;animation:kvPulse 1.3s infinite!important}
-#vw .ab-wn b{font-size:1.1875rem;margin-top:8px}#vw .ab-wn small{font-size:1rem}
-#vw .ab-wn.ab-ch::before{content:"";position:absolute;top:-52px;right:calc(50% - 46px);width:40px;height:48px;border-left:4px solid var(--kq);background:conic-gradient(var(--kr) 25%,#fff 0 50%,var(--kr) 0 75%,#fff 0) 4px 0/18px 18px;clip-path:polygon(0 0,100% 0,100% 30px,10% 30px,10% 100%,0 100%);transform-origin:0 100%;animation:yxWave 1.6s ease-in-out infinite}
-#vw .ab-walk{transform:scale(1.35);transform-origin:50% 100%}
-#vw .ab-bz{border:3px solid var(--kq)!important;box-shadow:0 7px 0 var(--kq)!important}
-#vw .ab-sts2{gap:14px}
-#vw .ab-st2{border:3px solid var(--kq);border-radius:20px;padding:16px 18px;background:#fff}
-#vw .ab-st2 b{font-size:clamp(2.2rem,5vw,3.6rem)!important;line-height:1;letter-spacing:-.02em}#vw .ab-st2 small{font-size:1.0625rem!important}
-#vw .ab-st2:first-child{background:var(--kq);animation:kvFlip .7s .2s cubic-bezier(.3,1.4,.5,1) both;transform-origin:50% 0}
-#vw .ab-st2:first-child b{color:var(--ks)!important}#vw .ab-st2:first-child small{color:#fff!important}
-#vw .ab-st2.gl{background:var(--ks)}#vw .ab-st2.gl small{color:var(--kq)!important}
-#vw .ab-st2:last-child b{color:var(--kr)!important}
-#vw .ab-mb{height:26px!important;border:3px solid var(--kq);border-radius:26px}
-#vw .ab-mb i{background:repeating-linear-gradient(-45deg,var(--ks) 0 14px,#FFD34D 14px 28px)!important;border-radius:20px;animation:kvStripe 1s linear infinite}
-#vw .ab-mb u{background:var(--kr)!important;width:6px!important;top:-12px!important;bottom:-12px!important}
-@keyframes kvRoad{from{transform:scaleX(0)}}@keyframes kvPulse{50%{box-shadow:0 7px 0 var(--kq),0 0 0 12px rgba(229,50,45,.35)}}
-@keyframes kvFlip{from{opacity:0;transform:perspective(600px) rotateX(-90deg)}}@keyframes kvStripe{to{background-position:40px 0}}
+#vw .ab-hero {
+  border: 3px solid var(--kq) !important;
+  box-shadow: 0 7px 0 var(--kq) !important;
+  background: #fff !important;
+  padding-bottom: 26px;
+}
+#vw .ab-hero .o3bg {
+  display: none;
+}
+#vw .ab-way {
+  width: min(980px, 100%);
+  padding-top: 96px;
+}
+#vw .ab-rd {
+  top: calc(96px + 22px) !important;
+  height: 44px !important;
+  border-radius: 44px;
+  background:
+    repeating-linear-gradient(90deg, var(--ks) 0 18px, transparent 18px 36px) 0 50% / 100% 5px no-repeat,
+    var(--kq) !important;
+  box-shadow: none !important;
+  transform-origin: 0 50%;
+  animation: kvRoad 1.1s cubic-bezier(0.6, 0, 0.2, 1) both;
+}
+#vw .ab-wd {
+  width: 88px;
+  height: 88px;
+  border: 4px solid var(--kq) !important;
+  box-shadow: 0 7px 0 var(--kq) !important;
+  background: #fff;
+  color: var(--kq) !important;
+}
+#vw .ab-wd .ab-i {
+  width: 38px;
+  height: 38px;
+}
+#vw .ab-wn {
+  animation: kvBook 0.6s cubic-bezier(0.3, 1.4, 0.5, 1) both;
+  animation-delay: calc(0.5s + var(--j, 0) * 0.18s);
+}
+#vw .ab-wn:nth-of-type(2) {
+  --j: 1;
+}
+#vw .ab-wn:nth-of-type(3) {
+  --j: 2;
+}
+#vw .ab-wn:nth-of-type(4) {
+  --j: 3;
+}
+#vw .ab-wn.dn .ab-wd {
+  background: var(--kq) !important;
+  color: var(--ks) !important;
+}
+#vw .ab-wn.cur .ab-wd {
+  background: var(--ks) !important;
+  color: var(--kq) !important;
+  animation: kvPulse 1.3s infinite !important;
+}
+#vw .ab-wn b {
+  font-size: 1.1875rem;
+  margin-top: 8px;
+}
+#vw .ab-wn small {
+  font-size: 1rem;
+}
+#vw .ab-wn.ab-ch::before {
+  content: '';
+  position: absolute;
+  top: -52px;
+  right: calc(50% - 46px);
+  width: 40px;
+  height: 48px;
+  border-left: 4px solid var(--kq);
+  background: conic-gradient(var(--kr) 25%, #fff 0 50%, var(--kr) 0 75%, #fff 0) 4px 0 / 18px 18px;
+  clip-path: polygon(0 0, 100% 0, 100% 30px, 10% 30px, 10% 100%, 0 100%);
+  transform-origin: 0 100%;
+  animation: yxWave 1.6s ease-in-out infinite;
+}
+#vw .ab-walk {
+  transform: scale(1.35);
+  transform-origin: 50% 100%;
+}
+#vw .ab-bz {
+  border: 3px solid var(--kq) !important;
+  box-shadow: 0 7px 0 var(--kq) !important;
+}
+#vw .ab-sts2 {
+  gap: 14px;
+}
+#vw .ab-st2 {
+  border: 3px solid var(--kq);
+  border-radius: 20px;
+  padding: 16px 18px;
+  background: #fff;
+}
+#vw .ab-st2 b {
+  font-size: clamp(2.2rem, 5vw, 3.6rem) !important;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+#vw .ab-st2 small {
+  font-size: 1.0625rem !important;
+}
+#vw .ab-st2:first-child {
+  background: var(--kq);
+  animation: kvFlip 0.7s 0.2s cubic-bezier(0.3, 1.4, 0.5, 1) both;
+  transform-origin: 50% 0;
+}
+#vw .ab-st2:first-child b {
+  color: var(--ks) !important;
+}
+#vw .ab-st2:first-child small {
+  color: #fff !important;
+}
+#vw .ab-st2.gl {
+  background: var(--ks);
+}
+#vw .ab-st2.gl small {
+  color: var(--kq) !important;
+}
+#vw .ab-st2:last-child b {
+  color: var(--kr) !important;
+}
+#vw .ab-mb {
+  height: 26px !important;
+  border: 3px solid var(--kq);
+  border-radius: 26px;
+}
+#vw .ab-mb i {
+  background: repeating-linear-gradient(-45deg, var(--ks) 0 14px, #ffd34d 14px 28px) !important;
+  border-radius: 20px;
+  animation: kvStripe 1s linear infinite;
+}
+#vw .ab-mb u {
+  background: var(--kr) !important;
+  width: 6px !important;
+  top: -12px !important;
+  bottom: -12px !important;
+}
+@keyframes kvRoad {
+  from {
+    transform: scaleX(0);
+  }
+}
+@keyframes kvPulse {
+  50% {
+    box-shadow:
+      0 7px 0 var(--kq),
+      0 0 0 12px rgba(229, 50, 45, 0.35);
+  }
+}
+@keyframes kvFlip {
+  from {
+    opacity: 0;
+    transform: perspective(600px) rotateX(-90deg);
+  }
+}
+@keyframes kvStripe {
+  to {
+    background-position: 40px 0;
+  }
+}
 
 /* ---------- Kurslar: kino afishasi ---------- */
-#vw .ak2-grid{display:grid!important;grid-template-columns:1fr!important;gap:26px}
-#vw .ak2-c{display:grid!important;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);border:3px solid var(--kq)!important;border-radius:26px!important;box-shadow:0 8px 0 var(--kq)!important;overflow:hidden;background:var(--kq)!important;position:relative;animation:kvPoster .8s cubic-bezier(.2,1.2,.4,1) both}
-#vw .ak2-c::before,#vw .ak2-c::after{content:"";position:absolute;left:0;right:0;height:16px;z-index:2;background:radial-gradient(circle,#FBF8F0 0 4px,transparent 4.5px) 0 50%/26px 16px repeat-x,var(--kq)}
-#vw .ak2-c::before{top:0}#vw .ak2-c::after{bottom:0}
-#vw .ak2-cl{display:block;min-height:420px}
-#vw .ak2-cv{height:100%!important;aspect-ratio:auto!important;border-radius:0!important;border:0!important}
-#vw .ak2-cv .ak2-im{width:100%;height:100%;object-fit:cover;transition:scale 1.2s cubic-bezier(.2,.8,.2,1)}
-#vw .ak2-c:hover .ak2-im{scale:1.07}
-#vw .ak2-cb{display:grid!important;align-content:center;gap:14px;padding:44px 34px!important;background:var(--kq)!important;color:#fff!important}
-#vw .ak2-cn{font-size:clamp(1.9rem,3.4vw,3rem)!important;line-height:1.02;font-weight:900;color:#fff!important;letter-spacing:-.02em}
-#vw .ak2-cb small{font-size:1.125rem!important;color:#D9D4CB!important}
-#vw .ak2-bd{background:var(--kr)!important;color:#fff!important;border:0!important;font-size:1rem!important;padding:5px 14px!important;border-radius:999px}
-#vw .ak2-go{justify-self:start;background:var(--ks)!important;color:var(--kq)!important;border:3px solid var(--ks)!important;border-radius:999px!important;font-size:1.1875rem!important;font-weight:800;padding:15px 30px!important;box-shadow:0 5px 0 #8a6500!important;animation:kvBeat 1.6s .9s ease-in-out infinite}
-#vw .ak2-soon{border:0!important;background:none!important;box-shadow:none!important;padding:0!important;margin-top:34px}
-#vw .ak2-soon summary{font-size:1.75rem;font-weight:900;list-style:none;cursor:default;padding:0 0 14px}#vw .ak2-soon summary::-webkit-details-marker,#vw .ak2-soon summary::after{display:none!important}
-#vw .ak2-soon summary b{background:var(--kr);color:#fff;border-radius:999px;padding:2px 14px;font-size:1.25rem;margin-left:8px}
-#vw .ak2-sl{display:flex!important;gap:18px;overflow-x:auto;padding:8px 4px 26px;margin:0;list-style:none;scroll-snap-type:x proximity;counter-reset:kp}
-#vw .ak2-s{flex:0 0 230px;height:320px;scroll-snap-align:start;counter-increment:kp;position:relative;display:flex!important;flex-direction:column;justify-content:flex-end;gap:8px;padding:18px!important;border:3px solid var(--kq)!important;border-radius:18px!important;background:#fff!important;box-shadow:0 6px 0 var(--kq);transition:transform .25s cubic-bezier(.3,1.6,.5,1);overflow:hidden}
-#vw .ak2-s:nth-child(3n+1){background:var(--ks)!important}#vw .ak2-s:nth-child(3n+2){background:var(--kq)!important}#vw .ak2-s:nth-child(3n+2) a{color:#fff!important}#vw .ak2-s:nth-child(3n+2) small{color:#D9D4CB!important}
-#vw .ak2-s::before{content:counter(kp,decimal-leading-zero);position:absolute;top:6px;left:14px;font-size:5.5rem;font-weight:900;line-height:1;opacity:.16;letter-spacing:-.04em}
-#vw .ak2-s a{font-size:1.3125rem!important;font-weight:900;line-height:1.1;color:var(--kq)!important;text-decoration:none}
-#vw .ak2-s small{font-size:1rem!important;font-weight:700;color:#55524B}
-#vw .ak2-s:hover{transform:translateY(-12px) rotate(-2deg)}
-@keyframes kvPoster{from{opacity:0;transform:scale(.94) translateY(30px)}}@keyframes kvBeat{50%{transform:scale(1.05)}}
-@media (max-width:860px){#vw .ak2-c{grid-template-columns:1fr}#vw .ak2-cl{min-height:240px}#vw .ak2-cb{padding:26px 20px 34px!important}#vw .ak2-s{flex-basis:190px;height:270px}}
+#vw .ak2-grid {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 26px;
+}
+#vw .ak2-c {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  border: 3px solid var(--kq) !important;
+  border-radius: 26px !important;
+  box-shadow: 0 8px 0 var(--kq) !important;
+  overflow: hidden;
+  background: var(--kq) !important;
+  position: relative;
+  animation: kvPoster 0.8s cubic-bezier(0.2, 1.2, 0.4, 1) both;
+}
+#vw .ak2-c::before,
+#vw .ak2-c::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 16px;
+  z-index: 2;
+  background:
+    radial-gradient(circle, #fbf8f0 0 4px, transparent 4.5px) 0 50% / 26px 16px repeat-x,
+    var(--kq);
+}
+#vw .ak2-c::before {
+  top: 0;
+}
+#vw .ak2-c::after {
+  bottom: 0;
+}
+#vw .ak2-cl {
+  display: block;
+  min-height: 420px;
+}
+#vw .ak2-cv {
+  height: 100% !important;
+  aspect-ratio: auto !important;
+  border-radius: 0 !important;
+  border: 0 !important;
+}
+#vw .ak2-cv .ak2-im {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: scale 1.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+#vw .ak2-c:hover .ak2-im {
+  scale: 1.07;
+}
+#vw .ak2-cb {
+  display: grid !important;
+  align-content: center;
+  gap: 14px;
+  padding: 44px 34px !important;
+  background: var(--kq) !important;
+  color: #fff !important;
+}
+#vw .ak2-cn {
+  font-size: clamp(1.9rem, 3.4vw, 3rem) !important;
+  line-height: 1.02;
+  font-weight: 900;
+  color: #fff !important;
+  letter-spacing: -0.02em;
+}
+#vw .ak2-cb small {
+  font-size: 1.125rem !important;
+  color: #d9d4cb !important;
+}
+#vw .ak2-bd {
+  background: var(--kr) !important;
+  color: #fff !important;
+  border: 0 !important;
+  font-size: 1rem !important;
+  padding: 5px 14px !important;
+  border-radius: 999px;
+}
+#vw .ak2-go {
+  justify-self: start;
+  background: var(--ks) !important;
+  color: var(--kq) !important;
+  border: 3px solid var(--ks) !important;
+  border-radius: 999px !important;
+  font-size: 1.1875rem !important;
+  font-weight: 800;
+  padding: 15px 30px !important;
+  box-shadow: 0 5px 0 #8a6500 !important;
+  animation: kvBeat 1.6s 0.9s ease-in-out infinite;
+}
+#vw .ak2-soon {
+  border: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin-top: 34px;
+}
+#vw .ak2-soon summary {
+  font-size: 1.75rem;
+  font-weight: 900;
+  list-style: none;
+  cursor: default;
+  padding: 0 0 14px;
+}
+#vw .ak2-soon summary::-webkit-details-marker,
+#vw .ak2-soon summary::after {
+  display: none !important;
+}
+#vw .ak2-soon summary b {
+  background: var(--kr);
+  color: #fff;
+  border-radius: 999px;
+  padding: 2px 14px;
+  font-size: 1.25rem;
+  margin-left: 8px;
+}
+#vw .ak2-sl {
+  display: flex !important;
+  gap: 18px;
+  overflow-x: auto;
+  padding: 8px 4px 26px;
+  margin: 0;
+  list-style: none;
+  scroll-snap-type: x proximity;
+  counter-reset: kp;
+}
+#vw .ak2-s {
+  flex: 0 0 230px;
+  height: 320px;
+  scroll-snap-align: start;
+  counter-increment: kp;
+  position: relative;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 18px !important;
+  border: 3px solid var(--kq) !important;
+  border-radius: 18px !important;
+  background: #fff !important;
+  box-shadow: 0 6px 0 var(--kq);
+  transition: transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
+  overflow: hidden;
+}
+#vw .ak2-s:nth-child(3n + 1) {
+  background: var(--ks) !important;
+}
+#vw .ak2-s:nth-child(3n + 2) {
+  background: var(--kq) !important;
+}
+#vw .ak2-s:nth-child(3n + 2) a {
+  color: #fff !important;
+}
+#vw .ak2-s:nth-child(3n + 2) small {
+  color: #d9d4cb !important;
+}
+#vw .ak2-s::before {
+  content: counter(kp, decimal-leading-zero);
+  position: absolute;
+  top: 6px;
+  left: 14px;
+  font-size: 5.5rem;
+  font-weight: 900;
+  line-height: 1;
+  opacity: 0.16;
+  letter-spacing: -0.04em;
+}
+#vw .ak2-s a {
+  font-size: 1.3125rem !important;
+  font-weight: 900;
+  line-height: 1.1;
+  color: var(--kq) !important;
+  text-decoration: none;
+}
+#vw .ak2-s small {
+  font-size: 1rem !important;
+  font-weight: 700;
+  color: #55524b;
+}
+#vw .ak2-s:hover {
+  transform: translateY(-12px) rotate(-2deg);
+}
+@keyframes kvPoster {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(30px);
+  }
+}
+@keyframes kvBeat {
+  50% {
+    transform: scale(1.05);
+  }
+}
+@media (max-width: 860px) {
+  #vw .ak2-c {
+    grid-template-columns: 1fr;
+  }
+  #vw .ak2-cl {
+    min-height: 240px;
+  }
+  #vw .ak2-cb {
+    padding: 26px 20px 34px !important;
+  }
+  #vw .ak2-s {
+    flex-basis: 190px;
+    height: 270px;
+  }
+}
 
 /* ---------- Profil: yurist guvohnomasi ---------- */
-#vw .pr20{position:relative;max-width:760px;margin:10px auto 0;display:grid!important;grid-template-columns:auto 1fr;gap:22px;align-items:center;padding:84px 28px 26px!important;border:3px solid var(--kq)!important;border-radius:26px!important;background:#fff!important;box-shadow:0 9px 0 var(--kq)!important;overflow:hidden;transition:transform .3s;animation:kvCard .9s cubic-bezier(.2,1.3,.4,1) both}
-#vw .pr20:hover{transform:perspective(900px) rotateY(-6deg) rotateX(3deg)}
-#vw .pr20::before{content:"Doyse ID kartasi";position:absolute;inset:0 0 auto 0;height:58px;display:flex;align-items:center;padding:0 28px;background:var(--ks);border-bottom:3px solid var(--kq);font-size:1.25rem;font-weight:900;color:var(--kq)}
-#vw .pr20::after{content:attr(data-lv);position:absolute;right:26px;bottom:22px;width:104px;height:104px;border-radius:50%;display:grid;place-items:center;border:4px double var(--kr);color:var(--kr);font-weight:900;font-size:1.125rem;letter-spacing:.08em;rotate:-16deg;opacity:.85;animation:kvStamp .5s 1s cubic-bezier(.3,1.8,.5,1) both}
-#vw .pr20a .av{width:132px!important;height:156px!important;border-radius:14px!important;border:3px solid var(--kq);background:var(--ks)!important;color:var(--kq)!important;font-size:3rem!important;display:grid;place-items:center}
-#vw .pr20 h2{font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.05}#vw .pr20m{font-size:1.0625rem}
-#vw .pr20c span{font-size:1rem}#vw .pr20u{max-width:calc(100% - 130px)}
-#vw #s9-hisob .pr20l{display:flex!important;flex-wrap:wrap;align-items:flex-end;gap:14px;padding:26px 20px 0;border-bottom:22px solid var(--kq);border-radius:0 0 12px 12px;box-shadow:0 7px 0 var(--ks),0 13px 0 var(--kq)}
-#vw #s9-hisob .pr20r{flex:1 1 150px;display:grid!important;gap:4px;justify-items:start;align-content:end;min-height:120px;padding:14px!important;border:3px solid var(--kq)!important;border-bottom:0!important;border-radius:16px 16px 0 0!important;background:#fff;transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
-#vw #s9-hisob .pr20r:nth-child(odd){background:var(--ks)}#vw #s9-hisob .pr20r:hover{transform:translateY(-12px)}
-#vw #s9-hisob .pr20r b{font-size:1.1875rem}#vw #s9-hisob .pr20r>span{display:none}
-#vw #s9-hisob .pr20r[data-logout]{flex:0 0 auto;min-height:0;background:#fff;border-color:var(--kr)!important}
-@keyframes kvCard{from{opacity:0;transform:perspective(900px) rotateY(70deg)}}@keyframes kvStamp{from{opacity:0;scale:2.4}}
-@media (max-width:640px){#vw .pr20{grid-template-columns:1fr;padding:78px 18px 22px!important}#vw .pr20::after{width:78px;height:78px;font-size:.875rem}#vw .pr20u{max-width:none}}
-@media (prefers-reduced-motion:reduce){#vw .ab-hero *,#vw .ab-st2,#vw .ak2-c,#vw .ak2-go,#vw .pr20,#vw .pr20::after{animation:none!important}}
-#vw #s9-hisob .pr20l{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
-#vw #s9-hisob .pr20r{width:auto!important;flex:none}
+#vw .pr20 {
+  position: relative;
+  max-width: 760px;
+  margin: 10px auto 0;
+  display: grid !important;
+  grid-template-columns: auto 1fr;
+  gap: 22px;
+  align-items: center;
+  padding: 84px 28px 26px !important;
+  border: 3px solid var(--kq) !important;
+  border-radius: 26px !important;
+  background: #fff !important;
+  box-shadow: 0 9px 0 var(--kq) !important;
+  overflow: hidden;
+  transition: transform 0.3s;
+  animation: kvCard 0.9s cubic-bezier(0.2, 1.3, 0.4, 1) both;
+}
+#vw .pr20:hover {
+  transform: perspective(900px) rotateY(-6deg) rotateX(3deg);
+}
+#vw .pr20::before {
+  content: 'Doyse ID kartasi';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  padding: 0 28px;
+  background: var(--ks);
+  border-bottom: 3px solid var(--kq);
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: var(--kq);
+}
+#vw .pr20::after {
+  content: attr(data-lv);
+  position: absolute;
+  right: 26px;
+  bottom: 22px;
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 4px double var(--kr);
+  color: var(--kr);
+  font-weight: 900;
+  font-size: 1.125rem;
+  letter-spacing: 0.08em;
+  rotate: -16deg;
+  opacity: 0.85;
+  animation: kvStamp 0.5s 1s cubic-bezier(0.3, 1.8, 0.5, 1) both;
+}
+#vw .pr20a .av {
+  width: 132px !important;
+  height: 156px !important;
+  border-radius: 14px !important;
+  border: 3px solid var(--kq);
+  background: var(--ks) !important;
+  color: var(--kq) !important;
+  font-size: 3rem !important;
+  display: grid;
+  place-items: center;
+}
+#vw .pr20 h2 {
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  line-height: 1.05;
+}
+#vw .pr20m {
+  font-size: 1.0625rem;
+}
+#vw .pr20c span {
+  font-size: 1rem;
+}
+#vw .pr20u {
+  max-width: calc(100% - 130px);
+}
+#vw #s9-hisob .pr20l {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 14px;
+  padding: 26px 20px 0;
+  border-bottom: 22px solid var(--kq);
+  border-radius: 0 0 12px 12px;
+  box-shadow:
+    0 7px 0 var(--ks),
+    0 13px 0 var(--kq);
+}
+#vw #s9-hisob .pr20r {
+  flex: 1 1 150px;
+  display: grid !important;
+  gap: 4px;
+  justify-items: start;
+  align-content: end;
+  min-height: 120px;
+  padding: 14px !important;
+  border: 3px solid var(--kq) !important;
+  border-bottom: 0 !important;
+  border-radius: 16px 16px 0 0 !important;
+  background: #fff;
+  transition: transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+#vw #s9-hisob .pr20r:nth-child(odd) {
+  background: var(--ks);
+}
+#vw #s9-hisob .pr20r:hover {
+  transform: translateY(-12px);
+}
+#vw #s9-hisob .pr20r b {
+  font-size: 1.1875rem;
+}
+#vw #s9-hisob .pr20r > span {
+  display: none;
+}
+#vw #s9-hisob .pr20r[data-logout] {
+  flex: 0 0 auto;
+  min-height: 0;
+  background: #fff;
+  border-color: var(--kr) !important;
+}
+@keyframes kvCard {
+  from {
+    opacity: 0;
+    transform: perspective(900px) rotateY(70deg);
+  }
+}
+@keyframes kvStamp {
+  from {
+    opacity: 0;
+    scale: 2.4;
+  }
+}
+@media (max-width: 640px) {
+  #vw .pr20 {
+    grid-template-columns: 1fr;
+    padding: 78px 18px 22px !important;
+  }
+  #vw .pr20::after {
+    width: 78px;
+    height: 78px;
+    font-size: 0.875rem;
+  }
+  #vw .pr20u {
+    max-width: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #vw .ab-hero *,
+  #vw .ab-st2,
+  #vw .ak2-c,
+  #vw .ak2-go,
+  #vw .pr20,
+  #vw .pr20::after {
+    animation: none !important;
+  }
+}
+#vw #s9-hisob .pr20l {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+#vw #s9-hisob .pr20r {
+  width: auto !important;
+  flex: none;
+}
 
 /* ---------- Studiya: sahna va pult ---------- */
-html:root body #vw .stu .stu-first:has(.stu-hero){position:relative;display:grid!important;gap:0!important;padding:54px 120px 0!important;background:radial-gradient(60% 90% at 50% 0,rgba(245,180,0,.42),transparent 70%),var(--kq)!important;border:3px solid var(--kq);border-radius:30px;box-shadow:0 9px 0 var(--ks),0 15px 0 var(--kq);overflow:hidden}
-html:root body #vw .stu .stu-first:has(.stu-hero)::before,html:root body #vw .stu .stu-first:has(.stu-hero)::after{content:"";position:absolute;top:0;bottom:92px;width:52%;z-index:3;background:repeating-linear-gradient(90deg,var(--kr) 0 26px,#B8231F 26px 34px,var(--kr) 34px 52px);border-bottom:10px solid var(--ks);animation:kvCurL 1.5s .25s cubic-bezier(.7,0,.2,1) forwards}
-html:root body #vw .stu .stu-first:has(.stu-hero)::before{left:0;border-radius:0 0 60px 0}html:root body #vw .stu .stu-first:has(.stu-hero)::after{right:0;border-radius:0 0 0 60px;animation-name:kvCurR}
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-hero{order:1;display:block!important;padding:26px 0 46px}
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-les0{background:none!important;border:0!important;box-shadow:none!important;text-align:center;color:#fff!important;display:grid;justify-items:center;gap:14px;animation:kvSpot 1s 1.2s both}
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-les0 h1{font-size:clamp(2rem,4.4vw,3.4rem)!important;color:#fff!important;line-height:1.02}
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-les0 .stu-mu{color:#E8E4DA!important;font-size:1.125rem!important;max-width:34ch}
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-cta{justify-content:center;gap:14px}
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-cta .stu-lg{font-size:1.25rem!important;padding:18px 34px!important;background:var(--ks)!important;color:var(--kq)!important;border:3px solid var(--ks)!important;box-shadow:0 6px 0 #8a6500!important;animation:kvBeat 1.6s 2.2s ease-in-out infinite}
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-cta .stu-nv{background:#fff!important;color:var(--kq)!important;border:3px solid #fff!important;font-size:1.125rem!important;padding:16px 26px!important}
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic{order:2;position:relative;z-index:4;margin:0 -120px!important;padding:20px 28px 20px 150px!important;border:0!important;border-top:5px solid var(--ks)!important;border-radius:0!important;box-shadow:none!important;background:radial-gradient(circle at 44px 50%,var(--kr) 0 13px,transparent 14px),radial-gradient(circle at 84px 50%,var(--ks) 0 13px,transparent 14px),radial-gradient(circle at 124px 50%,#fff 0 13px,transparent 14px),#000!important;color:#fff!important}
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic>svg{display:none}
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic b{color:#fff!important;font-size:1.1875rem}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic small{color:#C9C4B8!important;font-size:1rem}
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic input{border:3px solid var(--ks)!important;font-size:1.0625rem}
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-nv{background:var(--ks)!important;color:var(--kq)!important;border-color:var(--ks)!important}
-#vw .stu-gg{display:flex!important;gap:16px;overflow-x:auto;padding:10px 4px 26px;scroll-snap-type:x proximity}
-#vw .stu-gg .stu-gt{flex:0 0 230px;scroll-snap-align:start;border:3px solid var(--kq)!important;box-shadow:0 6px 0 var(--kq)!important;transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
-#vw .stu-gg .stu-gt:hover{transform:translateY(-10px) rotate(-1.5deg)}
-#vw .stu-gg .stu-gp b{font-size:1.1875rem}#vw .stu-gg .stu-gp small{font-size:1rem}
-#vw .stu-row .stu-lc{border:3px solid var(--kq)!important;box-shadow:0 6px 0 var(--kq)!important}
-@keyframes kvCurL{to{transform:translateX(-82%)}}@keyframes kvCurR{to{transform:translateX(82%)}}@keyframes kvSpot{from{opacity:0;transform:scale(.9)}}
-@media (max-width:860px){html:root body #vw .stu .stu-first:has(.stu-hero){padding:40px 22px 0!important}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic{margin:0 -22px!important;padding:16px!important;background:#000!important}html:root body #vw .stu .stu-first:has(.stu-hero)::before,html:root body #vw .stu .stu-first:has(.stu-hero)::after{bottom:auto;height:54%}#vw .stu-gg .stu-gt{flex-basis:190px}}
-@media (prefers-reduced-motion:reduce){html:root body #vw .stu .stu-first:has(.stu-hero)::before{transform:translateX(-82%);animation:none}html:root body #vw .stu .stu-first:has(.stu-hero)::after{transform:translateX(82%);animation:none}html:root body #vw .stu .stu-first:has(.stu-hero) *{animation:none!important}}
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-aiw{flex:1 1 auto;min-width:0}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-nv{flex:none;width:auto}
-@keyframes kvCurLm{to{transform:translateX(-94%)}}@keyframes kvCurRm{to{transform:translateX(94%)}}
-@media (max-width:860px){html:root body #vw .stu .stu-first:has(.stu-hero)::before{animation-name:kvCurLm}html:root body #vw .stu .stu-first:has(.stu-hero)::after{animation-name:kvCurRm}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-les0 h1{font-size:1.75rem!important}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-cta{flex-direction:column;align-items:stretch}}
+html:root body #vw .stu .stu-first:has(.stu-hero) {
+  position: relative;
+  display: grid !important;
+  gap: 0 !important;
+  padding: 54px 120px 0 !important;
+  background: radial-gradient(60% 90% at 50% 0, rgba(245, 180, 0, 0.42), transparent 70%), var(--kq) !important;
+  border: 3px solid var(--kq);
+  border-radius: 30px;
+  box-shadow:
+    0 9px 0 var(--ks),
+    0 15px 0 var(--kq);
+  overflow: hidden;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero)::before,
+html:root body #vw .stu .stu-first:has(.stu-hero)::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 92px;
+  width: 52%;
+  z-index: 3;
+  background: repeating-linear-gradient(90deg, var(--kr) 0 26px, #b8231f 26px 34px, var(--kr) 34px 52px);
+  border-bottom: 10px solid var(--ks);
+  animation: kvCurL 1.5s 0.25s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero)::before {
+  left: 0;
+  border-radius: 0 0 60px 0;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero)::after {
+  right: 0;
+  border-radius: 0 0 0 60px;
+  animation-name: kvCurR;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-hero {
+  order: 1;
+  display: block !important;
+  padding: 26px 0 46px;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-les0 {
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  text-align: center;
+  color: #fff !important;
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  animation: kvSpot 1s 1.2s both;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-les0 h1 {
+  font-size: clamp(2rem, 4.4vw, 3.4rem) !important;
+  color: #fff !important;
+  line-height: 1.02;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-les0 .stu-mu {
+  color: #e8e4da !important;
+  font-size: 1.125rem !important;
+  max-width: 34ch;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-cta {
+  justify-content: center;
+  gap: 14px;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-cta .stu-lg {
+  font-size: 1.25rem !important;
+  padding: 18px 34px !important;
+  background: var(--ks) !important;
+  color: var(--kq) !important;
+  border: 3px solid var(--ks) !important;
+  box-shadow: 0 6px 0 #8a6500 !important;
+  animation: kvBeat 1.6s 2.2s ease-in-out infinite;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-cta .stu-nv {
+  background: #fff !important;
+  color: var(--kq) !important;
+  border: 3px solid #fff !important;
+  font-size: 1.125rem !important;
+  padding: 16px 26px !important;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic {
+  order: 2;
+  position: relative;
+  z-index: 4;
+  margin: 0 -120px !important;
+  padding: 20px 28px 20px 150px !important;
+  border: 0 !important;
+  border-top: 5px solid var(--ks) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background:
+    radial-gradient(circle at 44px 50%, var(--kr) 0 13px, transparent 14px),
+    radial-gradient(circle at 84px 50%, var(--ks) 0 13px, transparent 14px),
+    radial-gradient(circle at 124px 50%, #fff 0 13px, transparent 14px), #000 !important;
+  color: #fff !important;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic > svg {
+  display: none;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic b {
+  color: #fff !important;
+  font-size: 1.1875rem;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic small {
+  color: #c9c4b8 !important;
+  font-size: 1rem;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic input {
+  border: 3px solid var(--ks) !important;
+  font-size: 1.0625rem;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-nv {
+  background: var(--ks) !important;
+  color: var(--kq) !important;
+  border-color: var(--ks) !important;
+}
+#vw .stu-gg {
+  display: flex !important;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 10px 4px 26px;
+  scroll-snap-type: x proximity;
+}
+#vw .stu-gg .stu-gt {
+  flex: 0 0 230px;
+  scroll-snap-align: start;
+  border: 3px solid var(--kq) !important;
+  box-shadow: 0 6px 0 var(--kq) !important;
+  transition: transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+#vw .stu-gg .stu-gt:hover {
+  transform: translateY(-10px) rotate(-1.5deg);
+}
+#vw .stu-gg .stu-gp b {
+  font-size: 1.1875rem;
+}
+#vw .stu-gg .stu-gp small {
+  font-size: 1rem;
+}
+#vw .stu-row .stu-lc {
+  border: 3px solid var(--kq) !important;
+  box-shadow: 0 6px 0 var(--kq) !important;
+}
+@keyframes kvCurL {
+  to {
+    transform: translateX(-82%);
+  }
+}
+@keyframes kvCurR {
+  to {
+    transform: translateX(82%);
+  }
+}
+@keyframes kvSpot {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+}
+@media (max-width: 860px) {
+  html:root body #vw .stu .stu-first:has(.stu-hero) {
+    padding: 40px 22px 0 !important;
+  }
+  html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic {
+    margin: 0 -22px !important;
+    padding: 16px !important;
+    background: #000 !important;
+  }
+  html:root body #vw .stu .stu-first:has(.stu-hero)::before,
+  html:root body #vw .stu .stu-first:has(.stu-hero)::after {
+    bottom: auto;
+    height: 54%;
+  }
+  #vw .stu-gg .stu-gt {
+    flex-basis: 190px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:root body #vw .stu .stu-first:has(.stu-hero)::before {
+    transform: translateX(-82%);
+    animation: none;
+  }
+  html:root body #vw .stu .stu-first:has(.stu-hero)::after {
+    transform: translateX(82%);
+    animation: none;
+  }
+  html:root body #vw .stu .stu-first:has(.stu-hero) * {
+    animation: none !important;
+  }
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-aiw {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-nv {
+  flex: none;
+  width: auto;
+}
+@keyframes kvCurLm {
+  to {
+    transform: translateX(-94%);
+  }
+}
+@keyframes kvCurRm {
+  to {
+    transform: translateX(94%);
+  }
+}
+@media (max-width: 860px) {
+  html:root body #vw .stu .stu-first:has(.stu-hero)::before {
+    animation-name: kvCurLm;
+  }
+  html:root body #vw .stu .stu-first:has(.stu-hero)::after {
+    animation-name: kvCurRm;
+  }
+  html:root body #vw .stu .stu-first:has(.stu-hero) .stu-les0 h1 {
+    font-size: 1.75rem !important;
+  }
+  html:root body #vw .stu .stu-first:has(.stu-hero) .stu-cta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
 
 /* Studiya, ustoz bo'lmaganlar (talaba, mehmon): bo'sh holat ham sahna — parda ochiladi, o'rtada taklif */
-html:root body #vw .stu.bo14{position:relative;display:grid!important;justify-items:center;align-content:center;gap:22px;min-height:440px;padding:60px 130px 70px!important;margin-top:14px;background:radial-gradient(60% 90% at 50% 0,rgba(245,180,0,.45),transparent 70%),var(--kq)!important;border:3px solid var(--kq)!important;border-radius:30px!important;box-shadow:0 9px 0 var(--ks),0 15px 0 var(--kq)!important;overflow:hidden;text-align:center}
-html:root body #vw .stu.bo14::before,html:root body #vw .stu.bo14::after{content:"";position:absolute;top:0;bottom:0;width:52%;z-index:3;background:repeating-linear-gradient(90deg,var(--kr) 0 26px,#B8231F 26px 34px,var(--kr) 34px 52px);border-bottom:10px solid var(--ks);animation:kvCurL 1.5s .25s cubic-bezier(.7,0,.2,1) forwards}
-html:root body #vw .stu.bo14::before{left:0;border-radius:0 0 60px 0}html:root body #vw .stu.bo14::after{right:0;border-radius:0 0 0 60px;animation-name:kvCurR}
-html:root body #vw .stu.bo14 .sub2{color:#fff!important;font-size:clamp(1.35rem,2.6vw,2rem)!important;font-weight:800;line-height:1.2;max-width:26ch;margin:0;animation:kvSpot 1s 1.2s both}
-html:root body #vw .stu.bo14 .gl14{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;animation:kvSpot 1s 1.4s both}
-html:root body #vw .stu.bo14 .bp3{font-size:1.25rem!important;padding:18px 36px!important;background:var(--ks)!important;color:var(--kq)!important;border:3px solid var(--ks)!important;border-radius:999px!important;box-shadow:0 6px 0 #8a6500!important;animation:kvBeat 1.6s 2.4s ease-in-out infinite}
-html:root body #vw .stu.bo14 .bg3{font-size:1.125rem!important;padding:16px 28px!important;background:#fff!important;color:var(--kq)!important;border:3px solid #fff!important;border-radius:999px!important}
-@media (max-width:860px){html:root body #vw .stu.bo14{padding:46px 34px 56px!important;min-height:360px}html:root body #vw .stu.bo14::before{animation-name:kvCurLm}html:root body #vw .stu.bo14::after{animation-name:kvCurRm}}
-@media (prefers-reduced-motion:reduce){html:root body #vw .stu.bo14::before{transform:translateX(-82%);animation:none}html:root body #vw .stu.bo14::after{transform:translateX(82%);animation:none}html:root body #vw .stu.bo14 *{animation:none!important}}
-
+html:root body #vw .stu.bo14 {
+  position: relative;
+  display: grid !important;
+  justify-items: center;
+  align-content: center;
+  gap: 22px;
+  min-height: 440px;
+  padding: 60px 130px 70px !important;
+  margin-top: 14px;
+  background: radial-gradient(60% 90% at 50% 0, rgba(245, 180, 0, 0.45), transparent 70%), var(--kq) !important;
+  border: 3px solid var(--kq) !important;
+  border-radius: 30px !important;
+  box-shadow:
+    0 9px 0 var(--ks),
+    0 15px 0 var(--kq) !important;
+  overflow: hidden;
+  text-align: center;
+}
+html:root body #vw .stu.bo14::before,
+html:root body #vw .stu.bo14::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 52%;
+  z-index: 3;
+  background: repeating-linear-gradient(90deg, var(--kr) 0 26px, #b8231f 26px 34px, var(--kr) 34px 52px);
+  border-bottom: 10px solid var(--ks);
+  animation: kvCurL 1.5s 0.25s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+html:root body #vw .stu.bo14::before {
+  left: 0;
+  border-radius: 0 0 60px 0;
+}
+html:root body #vw .stu.bo14::after {
+  right: 0;
+  border-radius: 0 0 0 60px;
+  animation-name: kvCurR;
+}
+html:root body #vw .stu.bo14 .sub2 {
+  color: #fff !important;
+  font-size: clamp(1.35rem, 2.6vw, 2rem) !important;
+  font-weight: 800;
+  line-height: 1.2;
+  max-width: 26ch;
+  margin: 0;
+  animation: kvSpot 1s 1.2s both;
+}
+html:root body #vw .stu.bo14 .gl14 {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+  animation: kvSpot 1s 1.4s both;
+}
+html:root body #vw .stu.bo14 .bp3 {
+  font-size: 1.25rem !important;
+  padding: 18px 36px !important;
+  background: var(--ks) !important;
+  color: var(--kq) !important;
+  border: 3px solid var(--ks) !important;
+  border-radius: 999px !important;
+  box-shadow: 0 6px 0 #8a6500 !important;
+  animation: kvBeat 1.6s 2.4s ease-in-out infinite;
+}
+html:root body #vw .stu.bo14 .bg3 {
+  font-size: 1.125rem !important;
+  padding: 16px 28px !important;
+  background: #fff !important;
+  color: var(--kq) !important;
+  border: 3px solid #fff !important;
+  border-radius: 999px !important;
+}
+@media (max-width: 860px) {
+  html:root body #vw .stu.bo14 {
+    padding: 46px 34px 56px !important;
+    min-height: 360px;
+  }
+  html:root body #vw .stu.bo14::before {
+    animation-name: kvCurLm;
+  }
+  html:root body #vw .stu.bo14::after {
+    animation-name: kvCurRm;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:root body #vw .stu.bo14::before {
+    transform: translateX(-82%);
+    animation: none;
+  }
+  html:root body #vw .stu.bo14::after {
+    transform: translateX(82%);
+    animation: none;
+  }
+  html:root body #vw .stu.bo14 * {
+    animation: none !important;
+  }
+}
 
 /* ---------- Test ekrani: ish papkasi (21.11, egasi 8-poll) ---------- */
-html:root body #vw .mn2qz{position:relative;max-width:1000px;margin:34px auto 0!important;padding:34px 38px 32px!important;background:#fff!important;border:3px solid var(--kq)!important;border-radius:6px 26px 26px 26px!important;box-shadow:0 9px 0 var(--kq)!important;display:grid;gap:18px;animation:kvPoster .6s cubic-bezier(.2,1.2,.4,1) both}
-html:root body #vw .mn2qz::before{content:"";position:absolute;left:-3px;top:-31px;width:210px;height:31px;background:var(--ks);border:3px solid var(--kq);border-bottom:0;border-radius:14px 22px 0 0}
-html:root body #vw .mn2qh b{font-size:1.25rem}
-html:root body #vw .mn2dt i{height:12px!important;border-radius:12px;border:2px solid var(--kq);background:#fff}
-html:root body #vw .mn2dt i.ok,html:root body #vw .mn2dt i.on{background:var(--kq)}html:root body #vw .mn2dt i.no{background:var(--kr)}
-html:root body #vw .mn2ch{font-size:1rem!important}
-html:root body #vw .mn2qq{font-size:clamp(1.4rem,2.6vw,2rem)!important;line-height:1.22;font-weight:800;margin:0}
-html:root body #vw .mn2os{display:grid;gap:14px}
-html:root body #vw .mn2o{display:flex;align-items:center;gap:16px;padding:16px 20px!important;font-size:1.25rem!important;font-weight:600;text-align:left;background:#fff!important;color:var(--kq)!important;border:3px solid var(--kq)!important;border-radius:18px!important;box-shadow:0 5px 0 var(--kq)!important;transition:transform .15s,background .15s;opacity:1!important}
-html:root body #vw .mn2o>span:first-child{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--kq)!important;color:var(--ks)!important;font-weight:900;font-size:1.25rem}
-html:root body #vw .mn2o:not([disabled]):hover{background:var(--ks)!important;transform:translateY(-3px)}
-html:root body #vw .mn2o.dim{box-shadow:none!important;border-color:#C9C4B8!important;color:#8A867C!important}html:root body #vw .mn2o.dim>span:first-child{background:#C9C4B8!important;color:#fff!important}
-html:root body #vw .mn2o.ok{background:var(--ks)!important;animation:kvBeat .5s ease}
-html:root body #vw .mn2o.no,html:root body #vw .mn2o.bad{background:var(--kr)!important;color:#fff!important;animation:kvShake .4s}
-html:root body #vw .mn2fb{font-size:1.1875rem!important;line-height:1.45;padding:18px 20px!important;border:3px solid var(--kq)!important;border-radius:18px!important;background:#fff!important;color:var(--kq)!important;animation:kvSpot .4s both}
-html:root body #vw .mn2fb.no,html:root body #vw .mn2fb.bad{border-color:var(--kr)!important}
-html:root body #vw .mn2fb small{display:block;margin-top:14px;padding:10px 14px;font-size:1.0625rem!important;line-height:1.4;background:#FFF3C4;border-left:6px solid var(--ks);border-radius:0 12px 12px 0;color:var(--kq)!important;opacity:1!important}
-html:root body #vw .mn2qz .bp3{font-size:1.25rem!important;padding:18px!important;border:3px solid var(--kq)!important;box-shadow:0 6px 0 var(--kq)!important}
-@keyframes kvShake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
-@media (max-width:640px){html:root body #vw .mn2qz{padding:24px 16px!important}html:root body #vw .mn2o{font-size:1.0625rem!important;padding:12px 14px!important}}
+html:root body #vw .mn2qz {
+  position: relative;
+  max-width: 1000px;
+  margin: 34px auto 0 !important;
+  padding: 34px 38px 32px !important;
+  background: #fff !important;
+  border: 3px solid var(--kq) !important;
+  border-radius: 6px 26px 26px 26px !important;
+  box-shadow: 0 9px 0 var(--kq) !important;
+  display: grid;
+  gap: 18px;
+  animation: kvPoster 0.6s cubic-bezier(0.2, 1.2, 0.4, 1) both;
+}
+html:root body #vw .mn2qz::before {
+  content: '';
+  position: absolute;
+  left: -3px;
+  top: -31px;
+  width: 210px;
+  height: 31px;
+  background: var(--ks);
+  border: 3px solid var(--kq);
+  border-bottom: 0;
+  border-radius: 14px 22px 0 0;
+}
+html:root body #vw .mn2qh b {
+  font-size: 1.25rem;
+}
+html:root body #vw .mn2dt i {
+  height: 12px !important;
+  border-radius: 12px;
+  border: 2px solid var(--kq);
+  background: #fff;
+}
+html:root body #vw .mn2dt i.ok,
+html:root body #vw .mn2dt i.on {
+  background: var(--kq);
+}
+html:root body #vw .mn2dt i.no {
+  background: var(--kr);
+}
+html:root body #vw .mn2ch {
+  font-size: 1rem !important;
+}
+html:root body #vw .mn2qq {
+  font-size: clamp(1.4rem, 2.6vw, 2rem) !important;
+  line-height: 1.22;
+  font-weight: 800;
+  margin: 0;
+}
+html:root body #vw .mn2os {
+  display: grid;
+  gap: 14px;
+}
+html:root body #vw .mn2o {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px !important;
+  font-size: 1.25rem !important;
+  font-weight: 600;
+  text-align: left;
+  background: #fff !important;
+  color: var(--kq) !important;
+  border: 3px solid var(--kq) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 5px 0 var(--kq) !important;
+  transition:
+    transform 0.15s,
+    background 0.15s;
+  opacity: 1 !important;
+}
+html:root body #vw .mn2o > span:first-child {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--kq) !important;
+  color: var(--ks) !important;
+  font-weight: 900;
+  font-size: 1.25rem;
+}
+html:root body #vw .mn2o:not([disabled]):hover {
+  background: var(--ks) !important;
+  transform: translateY(-3px);
+}
+html:root body #vw .mn2o.dim {
+  box-shadow: none !important;
+  border-color: #c9c4b8 !important;
+  color: #8a867c !important;
+}
+html:root body #vw .mn2o.dim > span:first-child {
+  background: #c9c4b8 !important;
+  color: #fff !important;
+}
+html:root body #vw .mn2o.ok {
+  background: var(--ks) !important;
+  animation: kvBeat 0.5s ease;
+}
+html:root body #vw .mn2o.no,
+html:root body #vw .mn2o.bad {
+  background: var(--kr) !important;
+  color: #fff !important;
+  animation: kvShake 0.4s;
+}
+html:root body #vw .mn2fb {
+  font-size: 1.1875rem !important;
+  line-height: 1.45;
+  padding: 18px 20px !important;
+  border: 3px solid var(--kq) !important;
+  border-radius: 18px !important;
+  background: #fff !important;
+  color: var(--kq) !important;
+  animation: kvSpot 0.4s both;
+}
+html:root body #vw .mn2fb.no,
+html:root body #vw .mn2fb.bad {
+  border-color: var(--kr) !important;
+}
+html:root body #vw .mn2fb small {
+  display: block;
+  margin-top: 14px;
+  padding: 10px 14px;
+  font-size: 1.0625rem !important;
+  line-height: 1.4;
+  background: #fff3c4;
+  border-left: 6px solid var(--ks);
+  border-radius: 0 12px 12px 0;
+  color: var(--kq) !important;
+  opacity: 1 !important;
+}
+html:root body #vw .mn2qz .bp3 {
+  font-size: 1.25rem !important;
+  padding: 18px !important;
+  border: 3px solid var(--kq) !important;
+  box-shadow: 0 6px 0 var(--kq) !important;
+}
+@keyframes kvShake {
+  25% {
+    transform: translateX(-8px);
+  }
+  75% {
+    transform: translateX(8px);
+  }
+}
+@media (max-width: 640px) {
+  html:root body #vw .mn2qz {
+    padding: 24px 16px !important;
+  }
+  html:root body #vw .mn2o {
+    font-size: 1.0625rem !important;
+    padding: 12px 14px !important;
+  }
+}
 /* Fanlar javoni: mayda tuzatishlar */
-#vw .dsy-g5 .dsy-all{background:var(--ks)!important}#vw .dsy-g5 .dsy-all b{font-size:1.1875rem}
-.yx-st img{border-radius:0;background:none!important}
+#vw .dsy-g5 .dsy-all {
+  background: var(--ks) !important;
+}
+#vw .dsy-g5 .dsy-all b {
+  font-size: 1.1875rem;
+}
+.yx-st img {
+  border-radius: 0;
+  background: none !important;
+}
 
 /* ---------- 21.11 (demo oldi ko'rigi): mayda matn kamida 16 px; ichki sahifalar ham qalin hoshiyali uslubda ---------- */
-html:root body #vw :is(.fk12 small,.fb12,.fv12 em,.ak2-n,.ak2-dr small,.ak2-cvt,.ak2-k,.ak2-alt,.ak2-pg span,.ak2-pg b,.ak2-box .sub2,.bc,.bc a,.mn3bd b,.mn3bd small,.bk10,.k3,.nt3,.fch,.tr em,.tr b,.stabs button,.sub2,.dsy-chip,.dsy-mu,.ab-b,.ab-tl small,.ab-mh2 small,.ab-wk h3,.pr20u b,.pr20u small,.pr20r small,.lk3b,.ch8,.mn2mx span,.mn2qv,.mn2in span,.stu-card small,.stu-tab,.stu-mu,.stu-mu a,.pr20l small){font-size:1rem!important;line-height:1.35}
-html:root body #vw :is(.fk12,.ak2-box,.mn3bd,.ak2-dr){border:3px solid var(--kq)!important;border-radius:20px!important;box-shadow:0 6px 0 var(--kq)!important;background:#fff}
-html:root body #vw :is(.fk12,.mn3bd){transition:transform .25s cubic-bezier(.3,1.6,.5,1)}html:root body #vw :is(.fk12,.mn3bd):hover{transform:translateY(-8px) rotate(-1deg)}
-html:root body #vw .ak2-dr{box-shadow:0 4px 0 var(--kq)!important;border-radius:16px!important;margin-bottom:10px}
-html:root body #vw .fch{border:3px solid var(--kq)!important;border-radius:999px!important;background:#fff;padding:8px 16px!important}html:root body #vw .fch[aria-pressed=true],html:root body #vw .fch.on{background:var(--ks)!important}
-html:root body #vw .tr{border-bottom:3px solid var(--kq)!important;padding:12px 8px!important;font-size:1.125rem}
-html:root body #vw .tr:nth-child(1){background:var(--ks)}
-html:root body #vw .stabs button[aria-selected=true]{border-bottom:4px solid var(--kr)!important}
-@media (max-width:640px){
- #vw .ab-way{padding-top:74px}#vw .ab-wd{width:60px;height:60px}#vw .ab-wd .ab-i{width:26px;height:26px}#vw .ab-rd{top:calc(74px + 12px)!important;height:36px!important}
- #vw .ab-wn b{font-size:.9375rem;line-height:1.15;hyphens:auto;overflow-wrap:anywhere}#vw .ab-wn small{display:none}#vw .ab-wn.ab-ch::before{top:-44px;scale:.8}#vw .ab-walk{transform:none}
- #vw .ab-sts2{gap:8px}#vw .ab-st2{padding:12px 10px}#vw .ab-st2 b{font-size:1.5rem!important;white-space:nowrap}#vw .ab-st2 small{font-size:.9375rem!important}
- #vw .pr20::after{top:70px;bottom:auto;right:14px}
- #vw #s9-hisob .pr20l{grid-template-columns:1fr 1fr!important;padding:20px 12px 0}#vw #s9-hisob .pr20r{min-height:84px}
+html:root
+  body
+  #vw
+  :is(
+    .fk12 small,
+    .fb12,
+    .fv12 em,
+    .ak2-n,
+    .ak2-dr small,
+    .ak2-cvt,
+    .ak2-k,
+    .ak2-alt,
+    .ak2-pg span,
+    .ak2-pg b,
+    .ak2-box .sub2,
+    .bc,
+    .bc a,
+    .mn3bd b,
+    .mn3bd small,
+    .bk10,
+    .k3,
+    .nt3,
+    .fch,
+    .tr em,
+    .tr b,
+    .stabs button,
+    .sub2,
+    .dsy-chip,
+    .dsy-mu,
+    .ab-b,
+    .ab-tl small,
+    .ab-mh2 small,
+    .ab-wk h3,
+    .pr20u b,
+    .pr20u small,
+    .pr20r small,
+    .lk3b,
+    .ch8,
+    .mn2mx span,
+    .mn2qv,
+    .mn2in span,
+    .stu-card small,
+    .stu-tab,
+    .stu-mu,
+    .stu-mu a,
+    .pr20l small
+  ) {
+  font-size: 1rem !important;
+  line-height: 1.35;
 }
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:16px}
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-aiw{display:grid;gap:6px}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic input{width:100%!important;max-width:none!important;box-sizing:border-box}
-html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-nv{align-self:center;padding:14px 24px!important;font-size:1.0625rem!important}
-@media (max-width:640px){#vw .ab-st2.gl b{font-size:1.125rem!important}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic{grid-template-columns:1fr}}
+html:root body #vw :is(.fk12, .ak2-box, .mn3bd, .ak2-dr) {
+  border: 3px solid var(--kq) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 6px 0 var(--kq) !important;
+  background: #fff;
+}
+html:root body #vw :is(.fk12, .mn3bd) {
+  transition: transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+html:root body #vw :is(.fk12, .mn3bd):hover {
+  transform: translateY(-8px) rotate(-1deg);
+}
+html:root body #vw .ak2-dr {
+  box-shadow: 0 4px 0 var(--kq) !important;
+  border-radius: 16px !important;
+  margin-bottom: 10px;
+}
+html:root body #vw .fch {
+  border: 3px solid var(--kq) !important;
+  border-radius: 999px !important;
+  background: #fff;
+  padding: 8px 16px !important;
+}
+html:root body #vw .fch[aria-pressed='true'],
+html:root body #vw .fch.on {
+  background: var(--ks) !important;
+}
+html:root body #vw .tr {
+  border-bottom: 3px solid var(--kq) !important;
+  padding: 12px 8px !important;
+  font-size: 1.125rem;
+}
+html:root body #vw .tr:nth-child(1) {
+  background: var(--ks);
+}
+html:root body #vw .stabs button[aria-selected='true'] {
+  border-bottom: 4px solid var(--kr) !important;
+}
+@media (max-width: 640px) {
+  #vw .ab-way {
+    padding-top: 74px;
+  }
+  #vw .ab-wd {
+    width: 60px;
+    height: 60px;
+  }
+  #vw .ab-wd .ab-i {
+    width: 26px;
+    height: 26px;
+  }
+  #vw .ab-rd {
+    top: calc(74px + 12px) !important;
+    height: 36px !important;
+  }
+  #vw .ab-wn b {
+    font-size: 0.9375rem;
+    line-height: 1.15;
+    hyphens: auto;
+    overflow-wrap: anywhere;
+  }
+  #vw .ab-wn small {
+    display: none;
+  }
+  #vw .ab-wn.ab-ch::before {
+    top: -44px;
+    scale: 0.8;
+  }
+  #vw .ab-walk {
+    transform: none;
+  }
+  #vw .ab-sts2 {
+    gap: 8px;
+  }
+  #vw .ab-st2 {
+    padding: 12px 10px;
+  }
+  #vw .ab-st2 b {
+    font-size: 1.5rem !important;
+    white-space: nowrap;
+  }
+  #vw .ab-st2 small {
+    font-size: 0.9375rem !important;
+  }
+  #vw .pr20::after {
+    top: 70px;
+    bottom: auto;
+    right: 14px;
+  }
+  #vw #s9-hisob .pr20l {
+    grid-template-columns: 1fr 1fr !important;
+    padding: 20px 12px 0;
+  }
+  #vw #s9-hisob .pr20r {
+    min-height: 84px;
+  }
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 16px;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-aiw {
+  display: grid;
+  gap: 6px;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic input {
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box;
+}
+html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-nv {
+  align-self: center;
+  padding: 14px 24px !important;
+  font-size: 1.0625rem !important;
+}
+@media (max-width: 640px) {
+  #vw .ab-st2.gl b {
+    font-size: 1.125rem !important;
+  }
+  html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic {
+    grid-template-columns: 1fr;
+  }
+}
 
 /* ===== 21.11 (egasi 8-poll): rasmli kartalar (rasm.js --im qo'yadi). Hover: rasm yaqinlashadi, karta ko'tariladi; ochilishda ketma-ket chiqadi ===== */
-@keyframes kvUp{from{opacity:0;transform:translateY(22px)}}
+@keyframes kvUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+}
 
 /* Kurslar «Tez orada»: butun afisha — muqova, pastda qora lenta, ustida qizil «Tez orada» tasmasi */
-#vw .ak2-s.rz{background:var(--kq)!important;padding:0!important;justify-content:flex-end}
-#vw .ak2-s.rz::before{content:"";position:absolute;inset:0;opacity:1;background:var(--im) center/cover no-repeat;transition:transform .6s cubic-bezier(.2,.8,.2,1);z-index:0}
-#vw .ak2-s.rz:hover::before{transform:scale(1.08)}
-#vw .ak2-s.rz::after{content:"Tez orada";position:absolute;top:16px;left:-34px;z-index:2;rotate:-35deg;background:var(--kr);color:#fff;font-weight:900;font-size:.9375rem;padding:5px 40px;border-block:2px solid var(--kq)}
-#vw .ak2-s.rz>*{position:relative;z-index:1;margin:0!important}
-#vw .ak2-s.rz a{display:block;background:var(--kq);color:#fff!important;padding:14px 16px 2px!important;border-top:3px solid var(--ks)}
-#vw .ak2-s.rz small{display:block;background:var(--kq);color:#D9D4CB!important;padding:4px 16px 14px!important}
-#vw .ak2-s.rz:hover{transform:translateY(-12px)}
+#vw .ak2-s.rz {
+  background: var(--kq) !important;
+  padding: 0 !important;
+  justify-content: flex-end;
+}
+#vw .ak2-s.rz::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 1;
+  background: var(--im) center / cover no-repeat;
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+  z-index: 0;
+}
+#vw .ak2-s.rz:hover::before {
+  transform: scale(1.08);
+}
+#vw .ak2-s.rz::after {
+  content: 'Tez orada';
+  position: absolute;
+  top: 16px;
+  left: -34px;
+  z-index: 2;
+  rotate: -35deg;
+  background: var(--kr);
+  color: #fff;
+  font-weight: 900;
+  font-size: 0.9375rem;
+  padding: 5px 40px;
+  border-block: 2px solid var(--kq);
+}
+#vw .ak2-s.rz > * {
+  position: relative;
+  z-index: 1;
+  margin: 0 !important;
+}
+#vw .ak2-s.rz a {
+  display: block;
+  background: var(--kq);
+  color: #fff !important;
+  padding: 14px 16px 2px !important;
+  border-top: 3px solid var(--ks);
+}
+#vw .ak2-s.rz small {
+  display: block;
+  background: var(--kq);
+  color: #d9d4cb !important;
+  padding: 4px 16px 14px !important;
+}
+#vw .ak2-s.rz:hover {
+  transform: translateY(-12px);
+}
 
 /* Sertifikat «Ichkarida» va kirgan Sertifikatdagi vositalar: rasmli eshiklar */
-#vw .ab-tls{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))!important;gap:16px!important}
-#vw .ab-tl.rz{display:flex!important;flex-direction:column;align-items:stretch;gap:2px;padding:0 0 14px!important;min-height:0!important;overflow:hidden;border:3px solid var(--kq)!important;border-radius:20px!important;box-shadow:0 6px 0 var(--kq)!important;background:#fff!important;transition:transform .25s cubic-bezier(.3,1.6,.5,1);animation:kvUp .5s both}
-#vw .ab-tl.rz::before{content:"";display:block;aspect-ratio:16/9;margin-bottom:10px;background:var(--im) center/cover no-repeat;border-bottom:3px solid var(--kq);transition:background-size .6s,transform .6s cubic-bezier(.2,.8,.2,1)}
-#vw .ab-tl.rz:hover{transform:translateY(-8px)}#vw .ab-tl.rz:hover::before{transform:scale(1.06)}
-#vw .ab-tl.rz .ab-ti{position:absolute;top:10px;left:10px;width:44px;height:44px;border-radius:12px;background:var(--ks)!important;border:3px solid var(--kq);display:grid;place-items:center;color:var(--kq)!important}
-#vw .ab-tl.rz{position:relative}
-#vw .ab-tl.rz b{padding:0 16px;font-size:1.25rem!important;line-height:1.15}
-#vw .ab-tl.rz small{padding:0 16px;font-size:1rem!important;color:#55524B!important}
-#vw .ab-tls .ab-tl.rz:nth-child(2){animation-delay:.08s}#vw .ab-tls .ab-tl.rz:nth-child(3){animation-delay:.16s}#vw .ab-tls .ab-tl.rz:nth-child(4){animation-delay:.24s}
-#vw .ab-grp h3{font-size:1.25rem!important;text-transform:none!important;letter-spacing:0!important;margin:6px 0 10px}
+#vw .ab-tls {
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)) !important;
+  gap: 16px !important;
+}
+#vw .ab-tl.rz {
+  display: flex !important;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 2px;
+  padding: 0 0 14px !important;
+  min-height: 0 !important;
+  overflow: hidden;
+  border: 3px solid var(--kq) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 6px 0 var(--kq) !important;
+  background: #fff !important;
+  transition: transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
+  animation: kvUp 0.5s both;
+}
+#vw .ab-tl.rz::before {
+  content: '';
+  display: block;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 10px;
+  background: var(--im) center / cover no-repeat;
+  border-bottom: 3px solid var(--kq);
+  transition:
+    background-size 0.6s,
+    transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+#vw .ab-tl.rz:hover {
+  transform: translateY(-8px);
+}
+#vw .ab-tl.rz:hover::before {
+  transform: scale(1.06);
+}
+#vw .ab-tl.rz .ab-ti {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--ks) !important;
+  border: 3px solid var(--kq);
+  display: grid;
+  place-items: center;
+  color: var(--kq) !important;
+}
+#vw .ab-tl.rz {
+  position: relative;
+}
+#vw .ab-tl.rz b {
+  padding: 0 16px;
+  font-size: 1.25rem !important;
+  line-height: 1.15;
+}
+#vw .ab-tl.rz small {
+  padding: 0 16px;
+  font-size: 1rem !important;
+  color: #55524b !important;
+}
+#vw .ab-tls .ab-tl.rz:nth-child(2) {
+  animation-delay: 0.08s;
+}
+#vw .ab-tls .ab-tl.rz:nth-child(3) {
+  animation-delay: 0.16s;
+}
+#vw .ab-tls .ab-tl.rz:nth-child(4) {
+  animation-delay: 0.24s;
+}
+#vw .ab-grp h3 {
+  font-size: 1.25rem !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  margin: 6px 0 10px;
+}
 
 /* Sertifikat «Imtihon»: imtihon biletlari */
-#vw .ab-tkr{gap:18px!important;padding:12px 4px 22px!important}
-#vw .ab-tk{flex:0 0 220px!important;min-height:150px!important;padding:18px 22px 18px 30px!important;border:3px solid var(--kq)!important;border-radius:14px!important;box-shadow:0 6px 0 var(--kq)!important;background:radial-gradient(circle at 0 50%,#FBF8F0 0 13px,transparent 14px),radial-gradient(circle at 100% 50%,#FBF8F0 0 13px,transparent 14px),linear-gradient(90deg,transparent 64%,var(--ks) 64%)!important;align-content:space-between!important;transition:transform .25s cubic-bezier(.3,1.6,.5,1);animation:kvUp .5s both}
-#vw .ab-tk::before{content:""!important;position:absolute!important;top:12px!important;bottom:12px!important;left:64%!important;width:0!important;border-left:3px dashed var(--kq)!important;background:none!important}
-#vw .ab-tk b{font-size:2.75rem!important;line-height:1;font-weight:900;letter-spacing:-.03em}
-#vw .ab-tk::after{content:"Rasmiy format · 75 ball";font-size:1rem;font-weight:700;color:#55524B;max-width:60%}
-#vw .ab-tk .ab-i,#vw .ab-tk>svg{position:absolute;right:22px;top:50%;translate:0 -50%;width:34px!important;height:34px!important}
-#vw .ab-tk:hover{transform:translateY(-8px) rotate(-1.5deg)}
-#vw .ab-tk.ms::after{content:"Yechildi";color:var(--kr);font-weight:900}
-#vw .ab-tk.lk{opacity:.6}
+#vw .ab-tkr {
+  gap: 18px !important;
+  padding: 12px 4px 22px !important;
+}
+#vw .ab-tk {
+  flex: 0 0 220px !important;
+  min-height: 150px !important;
+  padding: 18px 22px 18px 30px !important;
+  border: 3px solid var(--kq) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 6px 0 var(--kq) !important;
+  background:
+    radial-gradient(circle at 0 50%, #fbf8f0 0 13px, transparent 14px),
+    radial-gradient(circle at 100% 50%, #fbf8f0 0 13px, transparent 14px),
+    linear-gradient(90deg, transparent 64%, var(--ks) 64%) !important;
+  align-content: space-between !important;
+  transition: transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
+  animation: kvUp 0.5s both;
+}
+#vw .ab-tk::before {
+  content: '' !important;
+  position: absolute !important;
+  top: 12px !important;
+  bottom: 12px !important;
+  left: 64% !important;
+  width: 0 !important;
+  border-left: 3px dashed var(--kq) !important;
+  background: none !important;
+}
+#vw .ab-tk b {
+  font-size: 2.75rem !important;
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+#vw .ab-tk::after {
+  content: 'Rasmiy format · 75 ball';
+  font-size: 1rem;
+  font-weight: 700;
+  color: #55524b;
+  max-width: 60%;
+}
+#vw .ab-tk .ab-i,
+#vw .ab-tk > svg {
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  translate: 0 -50%;
+  width: 34px !important;
+  height: 34px !important;
+}
+#vw .ab-tk:hover {
+  transform: translateY(-8px) rotate(-1.5deg);
+}
+#vw .ab-tk.ms::after {
+  content: 'Yechildi';
+  color: var(--kr);
+  font-weight: 900;
+}
+#vw .ab-tk.lk {
+  opacity: 0.6;
+}
 
 /* Studiya kutubxonasi: Kazuslar, Metodikalar, Tayyor darslar */
-#vw .stu-lib.rz{padding:0 0 16px!important;overflow:hidden;border:3px solid var(--kq)!important;border-radius:20px!important;box-shadow:0 6px 0 var(--kq)!important;transition:transform .25s cubic-bezier(.3,1.6,.5,1);animation:kvUp .5s both}
-#vw .stu-lib.rz .stu-cv{height:auto!important;aspect-ratio:16/9;border:0!important;border-bottom:3px solid var(--kq)!important;border-radius:0!important;background:var(--im) center/cover no-repeat!important;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-#vw .stu-lib.rz .stu-cv>svg{display:none}
-#vw .stu-lib.rz:hover{transform:translateY(-8px)}#vw .stu-lib.rz:hover .stu-cv{transform:scale(1.06)}
-#vw .stu-lib.rz>b,#vw .stu-lib.rz>small,#vw .stu-lib.rz .stu-ft{padding:0 18px}
-#vw .stu-lib.rz>b{font-size:1.25rem;line-height:1.2}#vw .stu-lib.rz>small{font-size:1rem!important}
+#vw .stu-lib.rz {
+  padding: 0 0 16px !important;
+  overflow: hidden;
+  border: 3px solid var(--kq) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 6px 0 var(--kq) !important;
+  transition: transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
+  animation: kvUp 0.5s both;
+}
+#vw .stu-lib.rz .stu-cv {
+  height: auto !important;
+  aspect-ratio: 16 / 9;
+  border: 0 !important;
+  border-bottom: 3px solid var(--kq) !important;
+  border-radius: 0 !important;
+  background: var(--im) center / cover no-repeat !important;
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+#vw .stu-lib.rz .stu-cv > svg {
+  display: none;
+}
+#vw .stu-lib.rz:hover {
+  transform: translateY(-8px);
+}
+#vw .stu-lib.rz:hover .stu-cv {
+  transform: scale(1.06);
+}
+#vw .stu-lib.rz > b,
+#vw .stu-lib.rz > small,
+#vw .stu-lib.rz .stu-ft {
+  padding: 0 18px;
+}
+#vw .stu-lib.rz > b {
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+#vw .stu-lib.rz > small {
+  font-size: 1rem !important;
+}
 
 /* Fanlar javoni: «Hamma fanlar» ustida bloklar o'rniga kitob uyumi rasmi */
-#vw .dsy-g5 .dsy-all::before,#vw .dsy-g5 .dsy-all::after{display:none!important}
-#vw .dsy-g5 .dsy-all{height:auto!important;margin-top:0!important;padding:0 0 12px!important;overflow:hidden;background:var(--ks)!important;border:3px solid var(--kq)!important}
-#vw .dsy-g5 .dsy-all i{display:block!important;width:auto!important;height:150px!important;border-radius:0!important;margin:0 0 10px!important;border-bottom:3px solid var(--kq);background:url(/sayt/oyin/kodeks.webp) center/cover no-repeat!important;box-shadow:none!important}
-#vw .dsy-g5 .dsy-all i>svg{display:none}
-#vw .dsy-g5 .dsy-all:hover i{background-size:115%!important}
+#vw .dsy-g5 .dsy-all::before,
+#vw .dsy-g5 .dsy-all::after {
+  display: none !important;
+}
+#vw .dsy-g5 .dsy-all {
+  height: auto !important;
+  margin-top: 0 !important;
+  padding: 0 0 12px !important;
+  overflow: hidden;
+  background: var(--ks) !important;
+  border: 3px solid var(--kq) !important;
+}
+#vw .dsy-g5 .dsy-all i {
+  display: block !important;
+  width: auto !important;
+  height: 150px !important;
+  border-radius: 0 !important;
+  margin: 0 0 10px !important;
+  border-bottom: 3px solid var(--kq);
+  background: url(/sayt/oyin/kodeks.webp) center / cover no-repeat !important;
+  box-shadow: none !important;
+}
+#vw .dsy-g5 .dsy-all i > svg {
+  display: none;
+}
+#vw .dsy-g5 .dsy-all:hover i {
+  background-size: 115% !important;
+}
 
-@media (max-width:640px){#vw .ab-tls{grid-template-columns:1fr 1fr!important;gap:12px!important}#vw .ab-tl.rz b{font-size:1.0625rem!important;padding:0 10px}#vw .ab-tl.rz small{padding:0 10px}#vw .ab-tl.rz .ab-ti{width:36px;height:36px}
- #vw .ab-tk{flex-basis:180px!important}#vw .ab-tk b{font-size:2.25rem!important}}
-@media (prefers-reduced-motion:reduce){#vw .rz,#vw .rz::before,#vw .ab-tk{animation:none!important;transition:none!important}}
-#vw .ab-tk b{white-space:nowrap}#vw .ab-tk b i{font-style:normal;font-size:1.125rem;font-weight:800;letter-spacing:0;margin-left:2px}
-#vw .ab-tk.lk .ab-i,#vw .ab-tk.lk>svg{right:18px}
-#vw .dsy-g5 .dsy-all{align-items:stretch!important;text-align:center}#vw .dsy-g5 .dsy-all i{align-self:stretch!important;width:auto!important;flex:none}
+@media (max-width: 640px) {
+  #vw .ab-tls {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 12px !important;
+  }
+  #vw .ab-tl.rz b {
+    font-size: 1.0625rem !important;
+    padding: 0 10px;
+  }
+  #vw .ab-tl.rz small {
+    padding: 0 10px;
+  }
+  #vw .ab-tl.rz .ab-ti {
+    width: 36px;
+    height: 36px;
+  }
+  #vw .ab-tk {
+    flex-basis: 180px !important;
+  }
+  #vw .ab-tk b {
+    font-size: 2.25rem !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #vw .rz,
+  #vw .rz::before,
+  #vw .ab-tk {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+#vw .ab-tk b {
+  white-space: nowrap;
+}
+#vw .ab-tk b i {
+  font-style: normal;
+  font-size: 1.125rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  margin-left: 2px;
+}
+#vw .ab-tk.lk .ab-i,
+#vw .ab-tk.lk > svg {
+  right: 18px;
+}
+#vw .dsy-g5 .dsy-all {
+  align-items: stretch !important;
+  text-align: center;
+}
+#vw .dsy-g5 .dsy-all i {
+  align-self: stretch !important;
+  width: auto !important;
+  flex: none;
+}
 /* Studiya «Telefonsiz dars» va «Yangi dars»: rasmli eshik */
-#vw .tlf-tiles{gap:16px!important}
-#vw .tlf-tl1.rz,#vw .stu-new.rz{position:relative;display:flex!important;flex-direction:column;align-items:stretch;text-align:left;gap:4px;padding:0 0 14px!important;overflow:hidden;border:3px solid var(--kq)!important;border-radius:20px!important;box-shadow:0 6px 0 var(--kq)!important;background:#fff!important;transition:transform .25s cubic-bezier(.3,1.6,.5,1);animation:kvUp .5s both}
-#vw .tlf-tl1.rz::before,#vw .stu-new.rz::before{content:"";display:block;aspect-ratio:16/9;margin-bottom:8px;background:var(--im) center/cover no-repeat;border-bottom:3px solid var(--kq);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-#vw .tlf-tl1.rz:hover,#vw .stu-new.rz:hover{transform:translateY(-8px)}#vw .tlf-tl1.rz:hover::before,#vw .stu-new.rz:hover::before{transform:scale(1.06)}
-#vw .tlf-tl1.rz .tlf-i,#vw .stu-new.rz .stu-plus{position:absolute;top:10px;left:10px;width:44px;height:44px;border-radius:12px;border:3px solid var(--kq);display:grid;place-items:center;background:var(--ks)!important;color:var(--kq)!important;margin:0}
-#vw .tlf-tl1.rz b,#vw .stu-new.rz b{padding:0 16px;font-size:1.1875rem}#vw .tlf-tl1.rz small,#vw .stu-new.rz small{padding:0 16px;font-size:1rem!important}
-#vw .stu-new.rz{width:260px}
+#vw .tlf-tiles {
+  gap: 16px !important;
+}
+#vw .tlf-tl1.rz,
+#vw .stu-new.rz {
+  position: relative;
+  display: flex !important;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: left;
+  gap: 4px;
+  padding: 0 0 14px !important;
+  overflow: hidden;
+  border: 3px solid var(--kq) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 6px 0 var(--kq) !important;
+  background: #fff !important;
+  transition: transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
+  animation: kvUp 0.5s both;
+}
+#vw .tlf-tl1.rz::before,
+#vw .stu-new.rz::before {
+  content: '';
+  display: block;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 8px;
+  background: var(--im) center / cover no-repeat;
+  border-bottom: 3px solid var(--kq);
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+#vw .tlf-tl1.rz:hover,
+#vw .stu-new.rz:hover {
+  transform: translateY(-8px);
+}
+#vw .tlf-tl1.rz:hover::before,
+#vw .stu-new.rz:hover::before {
+  transform: scale(1.06);
+}
+#vw .tlf-tl1.rz .tlf-i,
+#vw .stu-new.rz .stu-plus {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 3px solid var(--kq);
+  display: grid;
+  place-items: center;
+  background: var(--ks) !important;
+  color: var(--kq) !important;
+  margin: 0;
+}
+#vw .tlf-tl1.rz b,
+#vw .stu-new.rz b {
+  padding: 0 16px;
+  font-size: 1.1875rem;
+}
+#vw .tlf-tl1.rz small,
+#vw .stu-new.rz small {
+  padding: 0 16px;
+  font-size: 1rem !important;
+}
+#vw .stu-new.rz {
+  width: 260px;
+}
 /* 21.11: «tiniq, to'liq ko'rinsin» — muqova (16:9) kesilmaydi va ustiga matn tushmaydi: tepada butun rasm, ostida qora lentada nom */
-#vw .ak2-s.rz{flex:0 0 320px!important;height:auto!important;display:flex!important;flex-direction:column;justify-content:flex-start!important}
-#vw .ak2-s.rz::before{position:static!important;inset:auto!important;display:block;aspect-ratio:16/9;width:100%;background:var(--im) center/cover no-repeat!important;border-bottom:3px solid var(--ks);flex:none}
-#vw .ak2-s.rz a{border-top:0!important;padding-top:14px!important;flex:1}
-#vw .ak2-s.rz::after{top:12px;left:-30px;font-size:.875rem;padding:4px 36px}
-#vw .ak2-s.rz:hover::before{transform:none}#vw .ak2-s.rz:hover{transform:translateY(-10px)}
-@media (max-width:640px){#vw .ak2-s.rz{flex-basis:260px!important}}
-#vw .ak2-s.rz a{flex:none!important}#vw .ak2-s.rz small{flex:1;align-content:end}#vw .ak2-sl{align-items:stretch}
-
-
+#vw .ak2-s.rz {
+  flex: 0 0 320px !important;
+  height: auto !important;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: flex-start !important;
+}
+#vw .ak2-s.rz::before {
+  position: static !important;
+  inset: auto !important;
+  display: block;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  background: var(--im) center / cover no-repeat !important;
+  border-bottom: 3px solid var(--ks);
+  flex: none;
+}
+#vw .ak2-s.rz a {
+  border-top: 0 !important;
+  padding-top: 14px !important;
+  flex: 1;
+}
+#vw .ak2-s.rz::after {
+  top: 12px;
+  left: -30px;
+  font-size: 0.875rem;
+  padding: 4px 36px;
+}
+#vw .ak2-s.rz:hover::before {
+  transform: none;
+}
+#vw .ak2-s.rz:hover {
+  transform: translateY(-10px);
+}
+@media (max-width: 640px) {
+  #vw .ak2-s.rz {
+    flex-basis: 260px !important;
+  }
+}
+#vw .ak2-s.rz a {
+  flex: none !important;
+}
+#vw .ak2-s.rz small {
+  flex: 1;
+  align-content: end;
+}
+#vw .ak2-sl {
+  align-items: stretch;
+}

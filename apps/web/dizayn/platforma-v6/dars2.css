@@ -1,39 +1,186 @@
 /* 10.11 (20-poll): ilova sahifalari (Dars · Fanlar · Mashqlar · Profil) — Bosh v2 tizimi: shisha kartalar, sariq asosiy tugma, bir xil sarlavhalar. */
-:root #vw .dh8 h1{font:800 clamp(34px,4vw,52px)/1.02 var(--sans)!important;letter-spacing:-.04em!important;color:var(--q2tx2)!important;background:none!important;-webkit-text-fill-color:currentColor}
-:root #vw .hd9 h2,:root #vw .cd.gl>h2{font:800 clamp(22px,2.4vw,30px)/1.1 var(--sans)!important;letter-spacing:-.03em!important;color:var(--q2tx2)!important}
-:root #vw .hd9{margin-top:28px}
-:root #vw .sub2{color:var(--q2mu2)!important}
+:root #vw .dh8 h1 {
+  font: 800 clamp(34px, 4vw, 52px) / 1.02 var(--sans) !important;
+  letter-spacing: -0.04em !important;
+  color: var(--q2tx2) !important;
+  background: none !important;
+  -webkit-text-fill-color: currentColor;
+}
+:root #vw .hd9 h2,
+:root #vw .cd.gl > h2 {
+  font: 800 clamp(22px, 2.4vw, 30px) / 1.1 var(--sans) !important;
+  letter-spacing: -0.03em !important;
+  color: var(--q2tx2) !important;
+}
+:root #vw .hd9 {
+  margin-top: 28px;
+}
+:root #vw .sub2 {
+  color: var(--q2mu2) !important;
+}
 /* kartalar — shisha */
-:root #vw .cd.gl,:root #vw .glass8{background:var(--q2gs2)!important;border:1px solid var(--q2gb2)!important;-webkit-backdrop-filter:blur(20px) saturate(150%);backdrop-filter:blur(20px) saturate(150%);box-shadow:var(--q2hi2),var(--q2sd2)!important;border-radius:24px!important;color:var(--q2tx2)}
-:root #vw .glass8{transition:transform .3s cubic-bezier(.2,0,0,1),background .25s}
-:root #vw .glass8:hover{transform:translateY(-3px);background:var(--q2gs3)!important}
-:root #vw .glass8 b{color:var(--q2tx2)!important}:root #vw .glass8 small{color:var(--q2mu2)!important}
-:root #vw .cd.gl .ch{background:var(--q2gs3)!important;border:1px solid var(--q2gb2)!important;border-radius:18px!important}
-:root #vw .cd.gl .ch b{color:var(--q2tx2)!important}
+:root #vw .cd.gl,
+:root #vw .glass8 {
+  background: var(--q2gs2) !important;
+  border: 1px solid var(--q2gb2) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  backdrop-filter: blur(20px) saturate(150%);
+  box-shadow: var(--q2hi2), var(--q2sd2) !important;
+  border-radius: 24px !important;
+  color: var(--q2tx2);
+}
+:root #vw .glass8 {
+  transition:
+    transform 0.3s cubic-bezier(0.2, 0, 0, 1),
+    background 0.25s;
+}
+:root #vw .glass8:hover {
+  transform: translateY(-3px);
+  background: var(--q2gs3) !important;
+}
+:root #vw .glass8 b {
+  color: var(--q2tx2) !important;
+}
+:root #vw .glass8 small {
+  color: var(--q2mu2) !important;
+}
+:root #vw .cd.gl .ch {
+  background: var(--q2gs3) !important;
+  border: 1px solid var(--q2gb2) !important;
+  border-radius: 18px !important;
+}
+:root #vw .cd.gl .ch b {
+  color: var(--q2tx2) !important;
+}
 /* asosiy tugma — bitta: sariq fon, qora matn; ikkilamchi — shisha */
-:root #vw .pill{background:var(--q2y2)!important;color:#0B0B0D!important;box-shadow:0 10px 26px -12px rgba(255,196,0,.65)!important;border:0!important}
-:root #vw .pill:hover{background:var(--q2y3)!important}
-:root #vw .ghost,:root #vw .ghost9{background:var(--q2gs2)!important;color:var(--q2tx2)!important;border:1px solid var(--q2gb2)!important}
+:root #vw .pill {
+  background: var(--q2y2) !important;
+  color: #0b0b0d !important;
+  box-shadow: 0 10px 26px -12px rgba(255, 196, 0, 0.65) !important;
+  border: 0 !important;
+}
+:root #vw .pill:hover {
+  background: var(--q2y3) !important;
+}
+:root #vw .ghost,
+:root #vw .ghost9 {
+  background: var(--q2gs2) !important;
+  color: var(--q2tx2) !important;
+  border: 1px solid var(--q2gb2) !important;
+}
 /* kod maydoni */
-:root #vw .jn18 input{background:var(--q2gs3)!important;border:1.5px solid rgba(127,127,127,.32)!important;color:var(--q2tx2)!important;border-radius:14px!important}
-:root #vw .jn18 input::placeholder{color:var(--q2mu2)}
+:root #vw .jn18 input {
+  background: var(--q2gs3) !important;
+  border: 1.5px solid rgba(127, 127, 127, 0.32) !important;
+  color: var(--q2tx2) !important;
+  border-radius: 14px !important;
+}
+:root #vw .jn18 input::placeholder {
+  color: var(--q2mu2);
+}
 /* fan chiplari (Fanlar tabi) */
-:root #vw .fchip8 .fc8{background:var(--q2gs2)!important;border:1px solid var(--q2gb2)!important;color:var(--q2tx2)!important}
-:root #vw .fchip8 .fc8.on{background:var(--q2tx2)!important;color:var(--q2bg2)!important}
+:root #vw .fchip8 .fc8 {
+  background: var(--q2gs2) !important;
+  border: 1px solid var(--q2gb2) !important;
+  color: var(--q2tx2) !important;
+}
+:root #vw .fchip8 .fc8.on {
+  background: var(--q2tx2) !important;
+  color: var(--q2bg2) !important;
+}
 /* mavzular yo'li (Fanlar) — har mavzu shisha qator, joriy mavzu sariq tugma bilan */
-:root #vw .path18{max-width:none;display:grid;gap:10px}
-:root #vw .pr18{background:var(--q2gs2);border:1px solid var(--q2gb2);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:var(--q2hi2);padding:12px 16px 12px 12px;border-radius:18px;color:var(--q2tx2)}
-:root #vw .pr18::before{display:none}
-:root #vw .pr18:hover{background:var(--q2gs3);transform:translateX(3px)}
-:root #vw .pr18 .pt18 b{color:var(--q2tx2)!important}:root #vw .pr18 .pt18 small{color:var(--q2mu2)!important}
-:root #vw .pr18.cur{background:var(--q2gs3);box-shadow:0 0 0 2px var(--c),0 18px 36px -20px var(--c)}
-:root #vw .pr18 .go18{margin-left:auto;background:var(--q2y2)!important;color:#0B0B0D!important;border-radius:999px;padding:9px 18px;font-weight:700}
-:root #vw .pr18.done .pt18 small{color:#16A34A!important}
+:root #vw .path18 {
+  max-width: none;
+  display: grid;
+  gap: 10px;
+}
+:root #vw .pr18 {
+  background: var(--q2gs2);
+  border: 1px solid var(--q2gb2);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  box-shadow: var(--q2hi2);
+  padding: 12px 16px 12px 12px;
+  border-radius: 18px;
+  color: var(--q2tx2);
+}
+:root #vw .pr18::before {
+  display: none;
+}
+:root #vw .pr18:hover {
+  background: var(--q2gs3);
+  transform: translateX(3px);
+}
+:root #vw .pr18 .pt18 b {
+  color: var(--q2tx2) !important;
+}
+:root #vw .pr18 .pt18 small {
+  color: var(--q2mu2) !important;
+}
+:root #vw .pr18.cur {
+  background: var(--q2gs3);
+  box-shadow:
+    0 0 0 2px var(--c),
+    0 18px 36px -20px var(--c);
+}
+:root #vw .pr18 .go18 {
+  margin-left: auto;
+  background: var(--q2y2) !important;
+  color: #0b0b0d !important;
+  border-radius: 999px;
+  padding: 9px 18px;
+  font-weight: 700;
+}
+:root #vw .pr18.done .pt18 small {
+  color: #16a34a !important;
+}
 /* konstruktor turlari — ikonka · matn ustma-ust, «Konstruktorda →» pastda (sarlavha bo'linmaydi) */
-:root #vw .tg18.k .ty18{display:grid;grid-template-columns:48px 1fr;grid-template-rows:auto auto;column-gap:14px;align-items:center;padding:16px;background:var(--q2gs2)!important;border:1px solid var(--q2gb2)!important;border-radius:20px;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
-:root #vw .tg18.k .ty18 .ti18{grid-row:1/3}
-:root #vw .tg18.k .ty18>span{min-width:0}
-:root #vw .tg18.k .ty18 b{display:block;word-break:normal;overflow-wrap:normal;hyphens:none;color:var(--q2tx2)!important}
-:root #vw .tg18.k .ty18 small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;white-space:normal;color:var(--q2mu2)!important}
-:root #vw .tg18.k .ty18 em{grid-column:2;justify-self:start;margin-top:6px;font-style:normal;font-size:.8125rem;font-weight:700;color:var(--q2tx2)}
-:root #vw .tg18.k .ty18 .ti18{width:48px!important;height:48px!important;min-width:0!important;margin:0!important}
+:root #vw .tg18.k .ty18 {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 14px;
+  align-items: center;
+  padding: 16px;
+  background: var(--q2gs2) !important;
+  border: 1px solid var(--q2gb2) !important;
+  border-radius: 20px;
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+:root #vw .tg18.k .ty18 .ti18 {
+  grid-row: 1 / 3;
+}
+:root #vw .tg18.k .ty18 > span {
+  min-width: 0;
+}
+:root #vw .tg18.k .ty18 b {
+  display: block;
+  word-break: normal;
+  overflow-wrap: normal;
+  hyphens: none;
+  color: var(--q2tx2) !important;
+}
+:root #vw .tg18.k .ty18 small {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  white-space: normal;
+  color: var(--q2mu2) !important;
+}
+:root #vw .tg18.k .ty18 em {
+  grid-column: 2;
+  justify-self: start;
+  margin-top: 6px;
+  font-style: normal;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--q2tx2);
+}
+:root #vw .tg18.k .ty18 .ti18 {
+  width: 48px !important;
+  height: 48px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}

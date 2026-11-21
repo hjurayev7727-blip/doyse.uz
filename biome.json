@@ -1,0 +1,96 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true,
+    "defaultBranch": "main"
+  },
+  "files": {
+    "includes": [
+      "apps/api/src/**/*.mjs",
+      "apps/api/src/**/*.js",
+      "apps/api/scripts/**/*.mjs",
+      "apps/api/quiz/**/*.mjs",
+      "apps/api/test/**/*.mjs",
+      "apps/web/site/*.js",
+      "apps/web/site/*.css",
+      "apps/web/dizayn/**/*.js",
+      "apps/web/dizayn/**/*.css",
+      "apps/web/test/**/*.mjs",
+      "!apps/api/src/*_data.mjs",
+      "!apps/api/src/data*.mjs",
+      "!apps/web/site/i18n.js",
+      "!apps/web/dizayn/platforma-v6/kz3data.js",
+      "!apps/web/site/platforma.*",
+      "!apps/web/site/mehmon.*",
+      "!apps/web/site/ldr.*",
+      "!apps/web/site/yukla.*",
+      "!apps/web/site/glass.*",
+      "!apps/web/site/oyin3core.js",
+      "!apps/web/site/oyin3.css",
+      "!apps/web/site/doysecha.js",
+      "!**/*.min.js",
+      "!**/vendor/**",
+      "!**/lib/**",
+      "!apps/web/site/oyin.js"
+    ]
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 120,
+    "lineEnding": "lf"
+  },
+  "assist": {
+    "enabled": false
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended",
+      "complexity": {
+        "noExcessiveCognitiveComplexity": {
+          "level": "warn",
+          "options": {
+            "maxAllowedComplexity": 25
+          }
+        },
+        "noUselessCatch": "error"
+      },
+      "correctness": {
+        "noUnusedVariables": "warn",
+        "noUnusedImports": "error",
+        "noUnusedFunctionParameters": "off"
+      },
+      "suspicious": {
+        "noDoubleEquals": "warn",
+        "noConsole": "off"
+      },
+      "style": {
+        "useConst": "warn",
+        "noParameterAssign": "off",
+        "useTemplate": "off"
+      }
+    }
+  },
+  "javascript": {
+    "globals": [
+      "Telegram",
+      "addEventListener"
+    ],
+    "formatter": {
+      "quoteStyle": "single",
+      "semicolons": "always",
+      "trailingCommas": "all",
+      "arrowParentheses": "asNeeded"
+    }
+  },
+  "css": {
+    "formatter": {
+      "enabled": true,
+      "quoteStyle": "single"
+    }
+  }
+}

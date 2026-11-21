@@ -1,52 +1,245 @@
 /* doyse.uz huquqiy hujjatlar (maxfiylik, shartlar) — 16.11: sayt v2 yashil uslubi o'rniga joriy brend (iliq oq, qora matn, sariq aksent).
    Eski sayt v2 sahifalari (ustozlar/talabalar/fanlar/savollar) olib tashlangan, ular _redirects orqali saytning #/ bo'limlariga o'tadi. */
-@font-face{font-family:B;src:url(fonts/bricolage-latin.woff2) format("woff2");font-weight:200 800;font-display:swap}
-@font-face{font-family:B;src:url(fonts/bricolage-latin-ext.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-024F,U+2018-201F}
-:root{--bg:#FAF7F0;--card:#fff;--ink:#111112;--mut:#5E5747;--y:#F5B400;--line:rgba(17,17,18,.09);
- --sys:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Segoe UI",Roboto,system-ui,sans-serif}
-*{box-sizing:border-box;margin:0}
-html{-webkit-text-size-adjust:100%;background:var(--bg)}
-body{background:var(--bg);color:var(--ink);font:500 17px/1.6 var(--sys);-webkit-font-smoothing:antialiased}
-a{color:inherit}
-img{display:block;max-width:100%}
-:focus-visible{outline:2px solid var(--y);outline-offset:3px;border-radius:8px}
-.w{width:min(880px,100% - 32px);margin-inline:auto}
+@font-face {
+  font-family: B;
+  src: url(fonts/bricolage-latin.woff2) format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: B;
+  src: url(fonts/bricolage-latin-ext.woff2) format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+  unicode-range: U+0100-024F, U+2018-201F;
+}
+:root {
+  --bg: #faf7f0;
+  --card: #fff;
+  --ink: #111112;
+  --mut: #5e5747;
+  --y: #f5b400;
+  --line: rgba(17, 17, 18, 0.09);
+  --sys: -apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Segoe UI', Roboto, system-ui, sans-serif;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  background: var(--bg);
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 500 17px / 1.6 var(--sys);
+  -webkit-font-smoothing: antialiased;
+}
+a {
+  color: inherit;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+:focus-visible {
+  outline: 2px solid var(--y);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+.w {
+  width: min(880px, 100% - 32px);
+  margin-inline: auto;
+}
 
 /* sarlavha — saytdagidek: papka + Doyse, kapsula menyu, sariq «Kirish» */
-.nav{position:sticky;top:0;z-index:10;background:rgba(250,247,240,.82);-webkit-backdrop-filter:blur(14px) saturate(1.6);backdrop-filter:blur(14px) saturate(1.6);border-bottom:1px solid var(--line)}
-.nav .w{display:flex;align-items:center;gap:16px;height:64px;width:min(1120px,100% - 32px)}
-.brand{display:flex;align-items:center;gap:9px;font-family:B,var(--sys);font-weight:800;font-size:19px;text-decoration:none;letter-spacing:-.02em}
-.brand img{border-radius:7px}
-.nav ul{display:flex;gap:4px;list-style:none;padding:4px;margin:0 auto;border-radius:999px;background:var(--card);box-shadow:0 0 0 1px var(--line)}
-.nav li a{display:block;padding:7px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--mut);text-decoration:none}
-.nav li a:hover{color:var(--ink);background:rgba(17,17,18,.05)}
-.pill{display:inline-flex;align-items:center;padding:9px 20px;border-radius:999px;background:var(--y);color:var(--ink);font-weight:800;font-size:15px;text-decoration:none;box-shadow:0 4px 12px -6px rgba(180,120,0,.6)}
-@media (max-width:760px){.nav ul{display:none}.nav .w{justify-content:space-between}}
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(250, 247, 240, 0.82);
+  -webkit-backdrop-filter: blur(14px) saturate(1.6);
+  backdrop-filter: blur(14px) saturate(1.6);
+  border-bottom: 1px solid var(--line);
+}
+.nav .w {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 64px;
+  width: min(1120px, 100% - 32px);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-family: B, var(--sys);
+  font-weight: 800;
+  font-size: 19px;
+  text-decoration: none;
+  letter-spacing: -0.02em;
+}
+.brand img {
+  border-radius: 7px;
+}
+.nav ul {
+  display: flex;
+  gap: 4px;
+  list-style: none;
+  padding: 4px;
+  margin: 0 auto;
+  border-radius: 999px;
+  background: var(--card);
+  box-shadow: 0 0 0 1px var(--line);
+}
+.nav li a {
+  display: block;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--mut);
+  text-decoration: none;
+}
+.nav li a:hover {
+  color: var(--ink);
+  background: rgba(17, 17, 18, 0.05);
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 20px;
+  border-radius: 999px;
+  background: var(--y);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 15px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px -6px rgba(180, 120, 0, 0.6);
+}
+@media (max-width: 760px) {
+  .nav ul {
+    display: none;
+  }
+  .nav .w {
+    justify-content: space-between;
+  }
+}
 
 /* hujjat sarlavhasi */
-.ph{padding:56px 0 28px}
-.k{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);background:var(--y);padding:5px 12px;border-radius:999px}
-h1,h2,h3{font-family:B,var(--sys);font-weight:800;letter-spacing:-.025em;line-height:1.1;text-wrap:balance}
-h1{font-size:clamp(34px,6vw,52px);margin-top:16px}
-.sub{color:var(--mut);font-size:18px;margin-top:12px;max-width:640px}
+.ph {
+  padding: 56px 0 28px;
+}
+.k {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: var(--y);
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+h1,
+h2,
+h3 {
+  font-family: B, var(--sys);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(34px, 6vw, 52px);
+  margin-top: 16px;
+}
+.sub {
+  color: var(--mut);
+  font-size: 18px;
+  margin-top: 12px;
+  max-width: 640px;
+}
 
 /* matn kartasi */
-.sec{padding:0 0 64px}
-.doc{background:var(--card);border-radius:24px;padding:clamp(22px,4vw,44px);box-shadow:0 0 0 1px var(--line),0 12px 30px -20px rgba(60,40,0,.25)}
-.doc h2{font-size:22px;margin:34px 0 10px}
-.doc h2:first-of-type{margin-top:18px}
-.doc p,.doc li{color:#2A2721}
-.doc p+p{margin-top:10px}
-.doc ul{padding-left:22px;margin:10px 0}
-.doc li+li{margin-top:6px}
-.doc a{text-decoration:underline;text-decoration-color:var(--y);text-decoration-thickness:2px;text-underline-offset:3px}
-.doc b{color:var(--ink)}
-.upd{display:inline-block;font-size:14px;font-weight:700;color:var(--mut);background:var(--bg);padding:6px 12px;border-radius:10px}
+.sec {
+  padding: 0 0 64px;
+}
+.doc {
+  background: var(--card);
+  border-radius: 24px;
+  padding: clamp(22px, 4vw, 44px);
+  box-shadow:
+    0 0 0 1px var(--line),
+    0 12px 30px -20px rgba(60, 40, 0, 0.25);
+}
+.doc h2 {
+  font-size: 22px;
+  margin: 34px 0 10px;
+}
+.doc h2:first-of-type {
+  margin-top: 18px;
+}
+.doc p,
+.doc li {
+  color: #2a2721;
+}
+.doc p + p {
+  margin-top: 10px;
+}
+.doc ul {
+  padding-left: 22px;
+  margin: 10px 0;
+}
+.doc li + li {
+  margin-top: 6px;
+}
+.doc a {
+  text-decoration: underline;
+  text-decoration-color: var(--y);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+.doc b {
+  color: var(--ink);
+}
+.upd {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--mut);
+  background: var(--bg);
+  padding: 6px 12px;
+  border-radius: 10px;
+}
 
 /* pastki qism */
-footer{border-top:1px solid var(--line);padding:24px 0 40px}
-footer .w{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;font-size:14px;font-weight:600;color:var(--mut)}
-footer a{text-decoration:none}
-footer a:hover{color:var(--ink)}
-footer span{margin-left:auto}
-@media (max-width:600px){footer span{margin-left:0;width:100%}}
+footer {
+  border-top: 1px solid var(--line);
+  padding: 24px 0 40px;
+}
+footer .w {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--mut);
+}
+footer a {
+  text-decoration: none;
+}
+footer a:hover {
+  color: var(--ink);
+}
+footer span {
+  margin-left: auto;
+}
+@media (max-width: 600px) {
+  footer span {
+    margin-left: 0;
+    width: 100%;
+  }
+}

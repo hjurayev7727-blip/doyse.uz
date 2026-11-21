@@ -5,9 +5,19 @@ import { fileURLToPath } from 'node:url';
 import { FAN_DEF } from '../src/fan.mjs';
 import { topics } from '../src/sayt.mjs';
 
-const SITE = fileURLToPath(new URL('../../web/site/', import.meta.url)), U = 'https://doyse.uz';
-const h = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-const cut = (s, n) => { s = String(s || '').replace(/\s+/g, ' ').trim(); return s.length <= n ? s : `${s.slice(0, n - 1).replace(/\s+\S*$/, '')}…`; };
+const SITE = fileURLToPath(new URL('../../web/site/', import.meta.url)),
+  U = 'https://doyse.uz';
+const h = s =>
+  String(s ?? '').replace(
+    /[&<>"']/g,
+    c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c],
+  );
+const cut = (s, n) => {
+  s = String(s || '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return s.length <= n ? s : `${s.slice(0, n - 1).replace(/\s+\S*$/, '')}…`;
+};
 const APP = 'https://t.me/doyse_uz_bot/app';
 
 const page = ({ path, title, desc, body, ld }) => `<!doctype html>
@@ -47,11 +57,16 @@ const page = ({ path, title, desc, body, ld }) => `<!doctype html>
 </html>
 `;
 
-const crumbs = L => ({ '@type': 'BreadcrumbList', itemListElement: L.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: U + p })) });
+const crumbs = L => ({
+  '@type': 'BreadcrumbList',
+  itemListElement: L.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: U + p })),
+});
 
 // Namuna savol: to'g'ri javob bankda q.c (jh bo'ronida — 0); javob yopiq <details> ichida
-const sample = (fan, q) => { const c = fan === 'jh' ? 0 : q.c;
-  return `<article><b>${h(q.q)}</b><ol type="A">${q.o.map(o => `<li>${h(o)}</li>`).join('')}</ol><details><summary>Javob</summary><p><b>${'ABCD'[c]}) ${h(q.o[c])}</b>${q.e ? ` — ${h(q.e)}` : ''}${q.s ? ` <small>(${h(q.s)})</small>` : ''}</p></details></article>`; };
+const sample = (fan, q) => {
+  const c = fan === 'jh' ? 0 : q.c;
+  return `<article><b>${h(q.q)}</b><ol type="A">${q.o.map(o => `<li>${h(o)}</li>`).join('')}</ol><details><summary>Javob</summary><p><b>${'ABCD'[c]}) ${h(q.o[c])}</b>${q.e ? ` — ${h(q.e)}` : ''}${q.s ? ` <small>(${h(q.s)})</small>` : ''}</p></details></article>`;
+};
 
 export function build() {
   rmSync(`${SITE}fan`, { recursive: true, force: true });
@@ -60,31 +75,120 @@ export function build() {
     const T = topics(fan).filter(t => t.mc.length || t.k.length);
     if (!T.length) continue;
     mkdirSync(`${SITE}fan/${fan}`, { recursive: true });
-    const fp = `/fan/${fan}`, fd = `${F.n}: ${T.length} mavzu bo‘yicha asosiy tushunchalar, namuna test savollari va javoblar. DOYSE — yuristlar uchun ta’lim platformasi.`;
-    writeFileSync(`${SITE}fan/${fan}.html`, page({ path: fp, title: `${F.n} — mavzular va test savollari | DOYSE`, desc: cut(fd, 160),
-      ld: { '@context': 'https://schema.org', '@graph': [crumbs([['Fanlar', '/fanlar'], [F.n, fp]]), { '@type': 'Course', name: F.n, description: fd, inLanguage: 'uz', provider: { '@type': 'Organization', name: 'DOYSE', url: U } }] },
-      body: `<section class="ph"><div class="w"><p class="bc"><a href="/fanlar">Fanlar</a> / ${h(F.n)}</p><span class="k">Fan</span><h1>${h(F.n)}</h1><p class="sub">${T.length} mavzu. Har mavzuda asosiy tushunchalar, namuna savollar va ilovada mashq.</p></div></section>
+    const fp = `/fan/${fan}`,
+      fd = `${F.n}: ${T.length} mavzu bo‘yicha asosiy tushunchalar, namuna test savollari va javoblar. DOYSE — yuristlar uchun ta’lim platformasi.`;
+    writeFileSync(
+      `${SITE}fan/${fan}.html`,
+      page({
+        path: fp,
+        title: `${F.n} — mavzular va test savollari | DOYSE`,
+        desc: cut(fd, 160),
+        ld: {
+          '@context': 'https://schema.org',
+          '@graph': [
+            crumbs([
+              ['Fanlar', '/fanlar'],
+              [F.n, fp],
+            ]),
+            {
+              '@type': 'Course',
+              name: F.n,
+              description: fd,
+              inLanguage: 'uz',
+              provider: { '@type': 'Organization', name: 'DOYSE', url: U },
+            },
+          ],
+        },
+        body: `<section class="ph"><div class="w"><p class="bc"><a href="/fanlar">Fanlar</a> / ${h(F.n)}</p><span class="k">Fan</span><h1>${h(F.n)}</h1><p class="sub">${T.length} mavzu. Har mavzuda asosiy tushunchalar, namuna savollar va ilovada mashq.</p></div></section>
 <section class="sec" style="padding-top:0"><div class="w"><ol class="tl">${T.map((t, i) => `<li><a href="${fp}/${t.t}"><b>${i + 1}</b><span>${h(t.name)}</span><small>${t.mc.length} savol</small></a></li>`).join('')}</ol>
-<div class="ctas" style="margin-top:28px"><a class="pill" href="/#/daraja">Bepul daraja testi</a></div></div></section>` }));
+<div class="ctas" style="margin-top:28px"><a class="pill" href="/#/daraja">Bepul daraja testi</a></div></div></section>`,
+      }),
+    );
     urls.push(fp);
     T.forEach((t, i) => {
-      const p = `${fp}/${t.t}`, K = t.k.filter(c => c.f && c.b), Q = t.mc.filter(q => q.o?.length >= 2);   // 18.11 (10-poll, 3/5): hammasi HTML da; mehmonga ochiq qism + registration wall
-      const d = cut(`${t.name} — ${F.n}. ${K.slice(0, 2).map(c => `${c.f}: ${c.b}`).join('. ')}`, 160);
-      const pv = T[i - 1], nx = T[i + 1];
-      writeFileSync(`${SITE}fan/${fan}/${t.t}.html`, page({ path: p, title: `${cut(t.name, 60)} — ${F.n} | DOYSE`, desc: d,
-        ld: { '@context': 'https://schema.org', '@graph': [crumbs([['Fanlar', '/fanlar'], [F.n, fp], [t.name, p]]), { '@type': 'LearningResource', isAccessibleForFree: false, hasPart: { '@type': 'WebPageElement', isAccessibleForFree: false, cssSelector: '.yopiq' }, name: t.name, about: F.n, inLanguage: 'uz', learningResourceType: 'Mavzu konspekti va test', provider: { '@type': 'Organization', name: 'DOYSE', url: U } }] },
-        body: `<section class="ph"><div class="w"><p class="bc"><a href="/fanlar">Fanlar</a> / <a href="${fp}">${h(F.n)}</a></p><span class="k">${i + 1}-mavzu</span><h1>${h(t.name)}</h1>
+      const p = `${fp}/${t.t}`,
+        K = t.k.filter(c => c.f && c.b),
+        Q = t.mc.filter(q => q.o?.length >= 2); // 18.11 (10-poll, 3/5): hammasi HTML da; mehmonga ochiq qism + registration wall
+      const d = cut(
+        `${t.name} — ${F.n}. ${K.slice(0, 2)
+          .map(c => `${c.f}: ${c.b}`)
+          .join('. ')}`,
+        160,
+      );
+      const pv = T[i - 1],
+        nx = T[i + 1];
+      writeFileSync(
+        `${SITE}fan/${fan}/${t.t}.html`,
+        page({
+          path: p,
+          title: `${cut(t.name, 60)} — ${F.n} | DOYSE`,
+          desc: d,
+          ld: {
+            '@context': 'https://schema.org',
+            '@graph': [
+              crumbs([
+                ['Fanlar', '/fanlar'],
+                [F.n, fp],
+                [t.name, p],
+              ]),
+              {
+                '@type': 'LearningResource',
+                isAccessibleForFree: false,
+                hasPart: { '@type': 'WebPageElement', isAccessibleForFree: false, cssSelector: '.yopiq' },
+                name: t.name,
+                about: F.n,
+                inLanguage: 'uz',
+                learningResourceType: 'Mavzu konspekti va test',
+                provider: { '@type': 'Organization', name: 'DOYSE', url: U },
+              },
+            ],
+          },
+          body: `<section class="ph"><div class="w"><p class="bc"><a href="/fanlar">Fanlar</a> / <a href="${fp}">${h(F.n)}</a></p><span class="k">${i + 1}-mavzu</span><h1>${h(t.name)}</h1>
 <div class="ctas"><a class="pill" href="/#/darslar/m/${fan}-${t.t}">Mashqni boshlash</a><a class="pill" style="background:transparent;border:1px solid currentColor;color:inherit" href="${APP}">Telegram ilovasi</a></div></div></section>
-<section class="sec" style="padding-top:0"><div class="w">${K.length ? `<h2 class="h2">Asosiy tushunchalar</h2><ul class="kc">${K.slice(0, 3).map(c => `<li><b>${h(c.f)}</b>${h(c.b)}</li>`).join('')}</ul>` : ''}
-${Q.length ? `<h2 class="h2" style="margin-top:32px">Namuna savollar</h2><div class="qz">${Q.slice(0, 2).map(q => sample(fan, q)).join('')}</div>` : ''}
-${K.length > 3 || Q.length > 2 ? `<div class="yopiq">${K.length > 3 ? `<h2 class="h2" style="margin-top:32px">Yana ${K.length - 3} ta tushuncha</h2><ul class="kc">${K.slice(3).map(c => `<li><b>${h(c.f)}</b>${h(c.b)}</li>`).join('')}</ul>` : ''}${Q.length > 2 ? `<h2 class="h2" style="margin-top:32px">Barcha savollar (${Q.length})</h2><div class="qz">${Q.slice(2).map(q => sample(fan, q)).join('')}</div>` : ''}</div>
-<div class="devor"><b>Davomi ro‘yxatdan o‘tganlar uchun</b><p>Yana ${Math.max(0, K.length - 3)} ta tushuncha va ${Math.max(0, Q.length - 2)} ta savol javoblari bilan. Kirish — Telegram orqali, bepul.</p><a class="pill" href="/#/darslar/m/${fan}-${t.t}">Ro‘yxatdan o‘tib davom etish</a></div>` : ''}
-<nav class="nx">${pv ? `<a href="${fp}/${pv.t}">← ${h(cut(pv.name, 50))}</a>` : '<span></span>'}${nx ? `<a href="${fp}/${nx.t}">${h(cut(nx.name, 50))} →</a>` : ''}</nav></div></section>` }));
+<section class="sec" style="padding-top:0"><div class="w">${
+            K.length
+              ? `<h2 class="h2">Asosiy tushunchalar</h2><ul class="kc">${K.slice(0, 3)
+                  .map(c => `<li><b>${h(c.f)}</b>${h(c.b)}</li>`)
+                  .join('')}</ul>`
+              : ''
+          }
+${
+  Q.length
+    ? `<h2 class="h2" style="margin-top:32px">Namuna savollar</h2><div class="qz">${Q.slice(0, 2)
+        .map(q => sample(fan, q))
+        .join('')}</div>`
+    : ''
+}
+${
+  K.length > 3 || Q.length > 2
+    ? `<div class="yopiq">${
+        K.length > 3
+          ? `<h2 class="h2" style="margin-top:32px">Yana ${K.length - 3} ta tushuncha</h2><ul class="kc">${K.slice(3)
+              .map(c => `<li><b>${h(c.f)}</b>${h(c.b)}</li>`)
+              .join('')}</ul>`
+          : ''
+      }${
+        Q.length > 2
+          ? `<h2 class="h2" style="margin-top:32px">Barcha savollar (${Q.length})</h2><div class="qz">${Q.slice(2)
+              .map(q => sample(fan, q))
+              .join('')}</div>`
+          : ''
+      }</div>
+<div class="devor"><b>Davomi ro‘yxatdan o‘tganlar uchun</b><p>Yana ${Math.max(0, K.length - 3)} ta tushuncha va ${Math.max(0, Q.length - 2)} ta savol javoblari bilan. Kirish — Telegram orqali, bepul.</p><a class="pill" href="/#/darslar/m/${fan}-${t.t}">Ro‘yxatdan o‘tib davom etish</a></div>`
+    : ''
+}
+<nav class="nx">${pv ? `<a href="${fp}/${pv.t}">← ${h(cut(pv.name, 50))}</a>` : '<span></span>'}${nx ? `<a href="${fp}/${nx.t}">${h(cut(nx.name, 50))} →</a>` : ''}</nav></div></section>`,
+        }),
+      );
       urls.push(p);
     });
   }
-  const sm = `${SITE}sitemap.xml`, old = readFileSync(sm, 'utf8').replace(/\s*<url><loc>https:\/\/doyse\.uz\/fan\/[^<]*<\/loc><\/url>/g, '');
-  writeFileSync(sm, old.replace('</urlset>', `${urls.map(u => `<url><loc>${U}${u}</loc></url>`).join('\n')}\n</urlset>`));
+  const sm = `${SITE}sitemap.xml`,
+    old = readFileSync(sm, 'utf8').replace(/\s*<url><loc>https:\/\/doyse\.uz\/fan\/[^<]*<\/loc><\/url>/g, '');
+  writeFileSync(
+    sm,
+    old.replace('</urlset>', `${urls.map(u => `<url><loc>${U}${u}</loc></url>`).join('\n')}\n</urlset>`),
+  );
   return urls.length;
 }
 console.log(`seo: ${build()} sahifa`);

@@ -1,17 +1,20 @@
 // Jonli savol-javob xonasi (13.11 4-poll): kuchaytirgich, seriya, aniqlik, yakuniy hisobot — sof mantiq (bazasiz).
 // Xona saqlash va amallar — sayt3.mjs (live.ans, live.pu, live.exit, live.state).
-export const PU = ['ff', 'x2', 'sh'];   // 50/50, ikki karra ball, ikkinchi imkon
-export const NARX = 15, SERIYA = 3;   // coin narxi; ketma-ket shuncha to'g'ri javob — sovg'a
-export const right = (Q, a) => Q.w ? a === 1 : a === Q.c;
-export const fresh = () => ({ pu: { ff: 1, x2: 0, sh: 0 }, st: 0 });   // boshlang'ich: bitta 50/50 — tugma nima qilishini ko'rsatadi
+export const PU = ['ff', 'x2', 'sh']; // 50/50, ikki karra ball, ikkinchi imkon
+export const NARX = 15,
+  SERIYA = 3; // coin narxi; ketma-ket shuncha to'g'ri javob — sovg'a
+export const right = (Q, a) => (Q.w ? a === 1 : a === Q.c);
+export const fresh = () => ({ pu: { ff: 1, x2: 0, sh: 0 }, st: 0 }); // boshlang'ich: bitta 50/50 — tugma nima qilishini ko'rsatadi
 
 // [to'g'ri, xato]: ochilgan savollar bo'yicha; javobsiz qolgan savol — xato, hozir ochiq turgan javobsiz savol sanalmaydi
 export function acc(R, p) {
-  let ok = 0, no = 0;
+  let ok = 0,
+    no = 0;
   for (let i = 0; i <= R.i; i++) {
     const a = p.a?.[i];
     if (a == null && i === R.i && R.ph === 'q') continue;
-    if (right(R.qs[i], a)) ok++; else no++;
+    if (right(R.qs[i], a)) ok++;
+    else no++;
   }
   return [ok, no];
 }
@@ -24,34 +27,64 @@ export function activate(p, k, i, Q, rnd = Math.random) {
   if (u[k]) return { err: 'dup' };
   if (k === 'ff') {
     const w = Q.o.map((_, j) => j).filter(j => j !== Q.c && !u.cut.includes(j));
-    if (w.length < 2) return { err: 'pu' };   // ikki variantli savolda 50/50 ma'nosiz
+    if (w.length < 2) return { err: 'pu' }; // ikki variantli savolda 50/50 ma'nosiz
     for (let n = 0; n < 2; n++) u.cut.push(w.splice(Math.floor(rnd() * w.length), 1)[0]);
   }
-  u[k] = 1; p.u = u; p.pu[k]--;
+  u[k] = 1;
+  p.u = u;
+  p.pu[k]--;
   return { ok: 1, cut: u.cut };
 }
 
 // Variantli savolga javob: p ni o'zgartiradi. { again, cut } — «Ikkinchi imkon» ishladi (javob yozilmadi); aks holda { right, d, gift? }
 export function answer(p, i, Q, j, pts, rnd = Math.random) {
   const u = p.u?.i === i ? p.u : {};
-  if (i > 0 && p.a[i - 1] == null) p.st = 0;   // oldingi savol javobsiz qolgan — seriya uziladi
-  if (j !== Q.c && u.sh && !u.shd) { u.shd = 1; u.cut.push(j); return { again: 1, cut: u.cut }; }
+  if (i > 0 && p.a[i - 1] == null) p.st = 0; // oldingi savol javobsiz qolgan — seriya uziladi
+  if (j !== Q.c && u.sh && !u.shd) {
+    u.shd = 1;
+    u.cut.push(j);
+    return { again: 1, cut: u.cut };
+  }
   p.a[i] = j;
-  if (j !== Q.c) { p.st = 0; return { right: 0, d: 0 }; }
+  if (j !== Q.c) {
+    p.st = 0;
+    return { right: 0, d: 0 };
+  }
   const d = pts * (u.x2 ? 2 : 1);
-  p.s += d; p.st = (p.st || 0) + 1;
+  p.s += d;
+  p.st = (p.st || 0) + 1;
   if (p.st % SERIYA) return { right: 1, d };
   const gift = PU[Math.floor(rnd() * PU.length)];
-  p.pu = { ...fresh().pu, ...p.pu, [gift]: (p.pu?.[gift] || 0) + 1 }; p.g = { i, k: gift };
+  p.pu = { ...fresh().pu, ...p.pu, [gift]: (p.pu?.[gift] || 0) + 1 };
+  p.g = { i, k: gift };
   return { right: 1, d, gift };
 }
 
 // Xost hisoboti: talaba × savol (1 to'g'ri, 0 xato, null javobsiz), ilovadan chiqishlar, eng qiyin 3 savol
 export function report(R, P) {
   const qs = R.qs.slice(0, R.i + 1);
-  const rows = P.map(p => ({ n: p.n, s: p.s, f: p.f || 0, a: qs.map((Q, i) => p.a?.[i] == null ? null : right(Q, p.a[i]) ? 1 : 0) })).sort((a, b) => b.s - a.s).slice(0, 60);
-  const hard = qs.map((Q, i) => ({ i, q: Q.q, p: rows.length ? Math.round(100 * rows.filter(r => r.a[i] === 1).length / rows.length) : 0 })).sort((a, b) => a.p - b.p).slice(0, 3);
+  const rows = P.map(p => ({
+    n: p.n,
+    s: p.s,
+    f: p.f || 0,
+    a: qs.map((Q, i) => (p.a?.[i] == null ? null : right(Q, p.a[i]) ? 1 : 0)),
+  }))
+    .sort((a, b) => b.s - a.s)
+    .slice(0, 60);
+  const hard = qs
+    .map((Q, i) => ({
+      i,
+      q: Q.q,
+      p: rows.length ? Math.round((100 * rows.filter(r => r.a[i] === 1).length) / rows.length) : 0,
+    }))
+    .sort((a, b) => a.p - b.p)
+    .slice(0, 3);
   return { n: qs.length, rows, hard };
 }
 // Talabaning o'z xatolari (yakunda): qayta mashq uchun savol to'liq beriladi
-export const mistakes = (R, p) => R.qs.slice(0, R.i + 1).filter((Q, i) => !right(Q, p.a?.[i])).slice(0, 20).map(Q => Q.w ? { q: Q.q, w: Q.w } : { q: Q.q, o: Q.o, c: Q.c, e: Q.e || '' });
+export const mistakes = (R, p) =>
+  R.qs
+    .slice(0, R.i + 1)
+    .filter((Q, i) => !right(Q, p.a?.[i]))
+    .slice(0, 20)
+    .map(Q => (Q.w ? { q: Q.q, w: Q.w } : { q: Q.q, o: Q.o, c: Q.c, e: Q.e || '' }));

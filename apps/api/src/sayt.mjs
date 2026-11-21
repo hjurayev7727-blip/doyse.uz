@@ -10,7 +10,7 @@ import { memByTg } from './mem.mjs';
 import { addAct } from './engage.mjs';
 import { now, sha, kvUpdate } from './util.mjs';
 import { onPlay, ugPremium, premiumOwn } from './sayt3.mjs';
-import { extPrem } from './premium.mjs';   // 14.11 kirish qoidasi: web.fans da VIP holati (sayt «harakat» yordamchisi uchun)
+import { extPrem } from './premium.mjs'; // 14.11 kirish qoidasi: web.fans da VIP holati (sayt «harakat» yordamchisi uchun)
 import { rl } from './sayt4.mjs';
 import { obGet } from './onboard.mjs';
 import { fioUsed, nameOfTg } from './fio.mjs';
@@ -18,28 +18,66 @@ import { aplusAdopt } from './apbor.mjs';
 import { stokGet } from './stok.mjs';
 import { APLUS_ACTIONS, APLUS_FORWARD_KEYS, APLUS_RO_OK } from '@doyse/api/actions';
 
-const MIN = 60e3, DAY = 864e5;
+const MIN = 60e3,
+  DAY = 864e5;
 const TYPES = ['quiz', 'tasnif', 'xotira'];
-const rnd = n => [...crypto.getRandomValues(new Uint8Array(n))].map(x => 'abcdefghjkmnpqrstuvwxyz23456789'[x % 31]).join('');
-const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const rnd = n =>
+  [...crypto.getRandomValues(new Uint8Array(n))].map(x => 'abcdefghjkmnpqrstuvwxyz23456789'[x % 31]).join('');
+const shuf = a => {
+  a = a.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
 const short = (s, n) => String(s || '').length <= n;
 
 // fan -> [{t, name, mc, tn, k}] (mavzular va ular bo'yicha material)
 export function topics(fan) {
-  if (fan === 'jh') return Object.keys(OYIN).map(t => ({ t, name: TOPICS[t]?.uz || t, mc: OYIN[t].boron || [], tas: OYIN[t].tasnif || [], k: (OYIN[t].mos || []).map(x => ({ f: x.a, b: x.b })) }));
-  const A = arenaOfFan(fan); if (!A) return [];
-  return A.TOPICS.map(t => ({ t, name: A.T[t], mc: A.Q.filter(q => q.t === t && q.k === 'mc'), tn: A.Q.filter(q => q.t === t && q.k === 'tn'), k: A.K.filter(c => c.t === t) }));
+  if (fan === 'jh')
+    return Object.keys(OYIN).map(t => ({
+      t,
+      name: TOPICS[t]?.uz || t,
+      mc: OYIN[t].boron || [],
+      tas: OYIN[t].tasnif || [],
+      k: (OYIN[t].mos || []).map(x => ({ f: x.a, b: x.b })),
+    }));
+  const A = arenaOfFan(fan);
+  if (!A) return [];
+  return A.TOPICS.map(t => ({
+    t,
+    name: A.T[t],
+    mc: A.Q.filter(q => q.t === t && q.k === 'mc'),
+    tn: A.Q.filter(q => q.t === t && q.k === 'tn'),
+    k: A.K.filter(c => c.t === t),
+  }));
 }
 const xoPairs = T => T.k.filter(c => short(c.f, 60) && short(c.b, 96));
-const has = (T, type) => type === 'quiz' ? T.mc.length >= 4 :   // 14.11: 4 — yangi 21 fanning minimal banki (mavzuda 4 test); eski fanlarda 4–5 testli mavzu yo'q, ularga ta'siri yo'q
-   type === 'tasnif' ? (T.tas?.length || (T.tn?.length || 0) >= 6) : xoPairs(T).length >= 4;
+const has = (T, type) =>
+  type === 'quiz'
+    ? T.mc.length >= 4
+    : // 14.11: 4 — yangi 21 fanning minimal banki (mavzuda 4 test); eski fanlarda 4–5 testli mavzu yo'q, ularga ta'siri yo'q
+      type === 'tasnif'
+      ? T.tas?.length || (T.tn?.length || 0) >= 6
+      : xoPairs(T).length >= 4;
 
 let LIST = null;
 export function oyinList() {
   if (LIST) return LIST;
   LIST = [];
-  for (const fan of Object.keys(FAN_DEF)) for (const T of topics(fan)) for (const type of TYPES) if (has(T, type))
-    LIST.push({ id: fan + '-' + T.t + '-' + type, fan, t: T.t, type, title: T.name, n: type === 'quiz' ? Math.min(10, T.mc.length) : type === 'xotira' ? Math.min(6, xoPairs(T).length) : 8 });
+  for (const fan of Object.keys(FAN_DEF))
+    for (const T of topics(fan))
+      for (const type of TYPES)
+        if (has(T, type))
+          LIST.push({
+            id: fan + '-' + T.t + '-' + type,
+            fan,
+            t: T.t,
+            type,
+            title: T.name,
+            n: type === 'quiz' ? Math.min(10, T.mc.length) : type === 'xotira' ? Math.min(6, xoPairs(T).length) : 8,
+          });
   return LIST;
 }
 
@@ -49,30 +87,63 @@ function virtGame(id, fan) {
   if (!FAN_DEF[fan]) return null;
   const mx = /^mix-([a-z]{2,12})$/.exec(id);
   if (mx) return { id, type: mx[1], fan, title: 'Aralash mashq', max: 12 };
-  const v = VIRT[id]; return v ? { id, type: 'quiz', fan, title: v[0], max: v[1] } : null;
+  const v = VIRT[id];
+  return v ? { id, type: 'quiz', fan, title: v[0], max: v[1] } : null;
 }
 // 21-qaror: mavzu progressi orqaga qaytmasin — har mashqning eng yaxshi natijasi (wb_<tg>), 30 talik tarixdan mustaqil
 async function bestSet(S, tg, id, n, ok) {
-  const B = (await S.get('wb_' + tg)) || {}, p = B[id];
+  const B = (await S.get('wb_' + tg)) || {},
+    p = B[id];
   if (p && p[1] / p[0] >= ok / n) return;
-  B[id] = [n, ok]; await S.set('wb_' + tg, B);
+  B[id] = [n, ok];
+  await S.set('wb_' + tg, B);
 }
 
-export function oyinGet(id, n = 10) {   // n — viktorinadagi savollar soni (jonli o'yin mavzu bankidan ko'proq oladi)
+export function oyinGet(id, n = 10) {
+  // n — viktorinadagi savollar soni (jonli o'yin mavzu bankidan ko'proq oladi)
   const [fan, t, type] = String(id || '').split('-');
   if (!FAN_DEF[fan] || !TYPES.includes(type)) return null;
-  const T = topics(fan).find(x => x.t === t); if (!T || !has(T, type)) return null;
+  const T = topics(fan).find(x => x.t === t);
+  if (!T || !has(T, type)) return null;
   const base = { ok: 1, id, fan, t, type, title: T.name };
-  if (type === 'quiz') return { ...base, items: shuf(T.mc).slice(0, n).map(q => {
-    const c = fan === 'jh' ? 0 : q.c;   // jh bo'roni: to'g'ri javob bankda birinchi
-    const ix = shuf(q.o.map((_, i) => i));   // 14.11: bankda to'g'ri javob ~55% «A» — har fanda aralashtiramiz
-    return { q: q.q, o: ix.map(i => q.o[i]), c: ix.indexOf(c), e: q.e, s: fan === 'jh' ? '' : q.s || '' };
-  }) };
+  if (type === 'quiz')
+    return {
+      ...base,
+      items: shuf(T.mc)
+        .slice(0, n)
+        .map(q => {
+          const c = fan === 'jh' ? 0 : q.c; // jh bo'roni: to'g'ri javob bankda birinchi
+          const ix = shuf(q.o.map((_, i) => i)); // 14.11: bankda to'g'ri javob ~55% «A» — har fanda aralashtiramiz
+          return { q: q.q, o: ix.map(i => q.o[i]), c: ix.indexOf(c), e: q.e, s: fan === 'jh' ? '' : q.s || '' };
+        }),
+    };
   if (type === 'tasnif') {
-    if (T.tas?.length) { const s = T.tas[Math.floor(Math.random() * T.tas.length)]; return { ...base, title: s.title, cats: s.cats, items: shuf(s.cards).slice(0, 8).map(c => ({ t: c.t, c: c.c, e: c.e || '' })) }; }
-    return { ...base, title: 'To‘g‘rimi yoki noto‘g‘rimi?', cats: ['To‘g‘ri', 'Noto‘g‘ri'], items: shuf(T.tn).slice(0, 8).map(q => ({ t: q.q, c: q.c, e: q.e || '' })) };
+    if (T.tas?.length) {
+      const s = T.tas[Math.floor(Math.random() * T.tas.length)];
+      return {
+        ...base,
+        title: s.title,
+        cats: s.cats,
+        items: shuf(s.cards)
+          .slice(0, 8)
+          .map(c => ({ t: c.t, c: c.c, e: c.e || '' })),
+      };
+    }
+    return {
+      ...base,
+      title: 'To‘g‘rimi yoki noto‘g‘rimi?',
+      cats: ['To‘g‘ri', 'Noto‘g‘ri'],
+      items: shuf(T.tn)
+        .slice(0, 8)
+        .map(q => ({ t: q.q, c: q.c, e: q.e || '' })),
+    };
   }
-  return { ...base, pairs: shuf(xoPairs(T)).slice(0, 6).map(c => [c.f, c.b]) };
+  return {
+    ...base,
+    pairs: shuf(xoPairs(T))
+      .slice(0, 6)
+      .map(c => [c.f, c.b]),
+  };
 }
 
 /* ---------- kirish ---------- */
@@ -80,22 +151,34 @@ export function oyinGet(id, n = 10) {   // n — viktorinadagi savollar soni (jo
 // Eski ochiq kalitlar (ws_<token>, 30 kunda o'zi tugaydi) hamon o'qiladi.
 const wsKey = async tok => 'ws_' + (await sha('ws:' + tok));
 export async function session(S, tg, name) {
-  const tok = rnd(32); await S.set(await wsKey(tok), { tg, name: String(name || '').slice(0, 60), exp: now() + 365 * DAY });   // 18.11 (egasi): chiqmaguncha — 1 yil, har kirishda uzayadi (who)
+  const tok = rnd(32);
+  await S.set(await wsKey(tok), { tg, name: String(name || '').slice(0, 60), exp: now() + 365 * DAY }); // 18.11 (egasi): chiqmaguncha — 1 yil, har kirishda uzayadi (who)
   return { ok: 1, token: tok, name: String(name || '').slice(0, 60) };
 }
 export async function who(S, tok) {
   if (!/^[a-z0-9]{32}$/.test(String(tok || ''))) return null;
-  const k = await wsKey(tok); let s = await S.get(k), old = 0;
-  if (!s) { s = await S.get('ws_' + tok); old = !!s; }
+  const k = await wsKey(tok);
+  let s = await S.get(k),
+    old = 0;
+  if (!s) {
+    s = await S.get('ws_' + tok);
+    old = !!s;
+  }
   if (!s || s.exp <= now()) return null;
   // 18.11 (egasi, 4-poll): «chiqmaguncha» — faol sessiya muddati sutkada bir marta 1 yilga uzayadi; eski ochiq kalit xeshli kalitga ko'chadi
-  if (old || s.exp - now() < 364 * DAY) { const n = { ...s, exp: now() + 365 * DAY }; S.later(S.set(k, n)); if (old) S.later(S.del('ws_' + tok)); return n; }
+  if (old || s.exp - now() < 364 * DAY) {
+    const n = { ...s, exp: now() + 365 * DAY };
+    S.later(S.set(k, n));
+    if (old) S.later(S.del('ws_' + tok));
+    return n;
+  }
   return s;
 }
 // sayt (token) yoki Mini App (stok) — ikkalasi bitta Telegram akkauntiga (tg) olib boradi: kunlik limit va natija umumiy
 export async function webWho(S, b) {
   if (b.token) return who(S, b.token);
-  const s = b.stok ? await stokGet(S, b.stok) : null; return s?.tg ? s : null;
+  const s = b.stok ? await stokGet(S, b.stok) : null;
+  return s?.tg ? s : null;
 }
 // Bot: /start wl_<kod> -> tasdiq tugmasi; callback wl:<kod> -> so'rov tasdiqlanadi (tg.mjs chaqiradi)
 // Xavfsizlik (09.11): begona odam o'z kodini yuborib, qurbon tasdiqlasa sessiya unga o'tardi — endi brauzerdagi raqam botda tanlanadi;
@@ -103,19 +186,83 @@ export async function webWho(S, b) {
 // 17.11 xavfsizlik: 3 → 6 raqam (ko'r-ko'rona bosish 1/3 o'rniga 1/6), botda qaysi domen va qachon boshlangani ham ko'rinadi
 // 20.11 (egasi polli): sinov serverida bot kaliti yo'q — kirish so'rovlari (faqat wl_<kod>) prod bazasidagi LOGIN_DB ga yoziladi; prod bot ularni o'z bazasida topib tasdiqlaydi.
 // Prodda LOGIN_DB yo'q — oddiy S. Boshqa kalit (wl_ dan boshqa) bu orqali o'tmaydi.
-const lk = S => { const D = S.env?.LOGIN_DB; if (!D) return S; const ok = k => /^wl_[a-z0-9]{1,12}$/.test(k);
-  return { async get(k) { if (!ok(k)) return null; const r = await D.prepare('SELECT v FROM kv WHERE k = ?').bind(k).first(); try { return r ? JSON.parse(r.v) : null; } catch { return null; } },
-    async set(k, v) { if (ok(k)) await D.prepare('INSERT INTO kv (k, v) VALUES (?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v').bind(k, JSON.stringify(v)).run(); },
-    async del(k) { if (ok(k)) await D.prepare('DELETE FROM kv WHERE k = ?').bind(k).run(); } }; };
+const lk = S => {
+  const D = S.env?.LOGIN_DB;
+  if (!D) return S;
+  const ok = k => /^wl_[a-z0-9]{1,12}$/.test(k);
+  return {
+    async get(k) {
+      if (!ok(k)) return null;
+      const r = await D.prepare('SELECT v FROM kv WHERE k = ?').bind(k).first();
+      try {
+        return r ? JSON.parse(r.v) : null;
+      } catch {
+        return null;
+      }
+    },
+    async set(k, v) {
+      if (ok(k))
+        await D.prepare('INSERT INTO kv (k, v) VALUES (?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v')
+          .bind(k, JSON.stringify(v))
+          .run();
+    },
+    async del(k) {
+      if (ok(k)) await D.prepare('DELETE FROM kv WHERE k = ?').bind(k).run();
+    },
+  };
+};
 // 20.11 (egasi polli, donme.uz uslubi): botda raqam TANLANMAYDI — qurilma, IP va kod ko'rsatiladi, bitta [Tasdiqlash]/[Bekor] tugmasi. Kod saytdagi bilan solishtiriladi (fishingga qarshi).
-const devOf = ua => { ua = String(ua || ''); const br = /Edg\//.test(ua) ? 'Edge' : /OPR\/|Opera/.test(ua) ? 'Opera' : /Firefox\//.test(ua) ? 'Firefox' : /Chrome\/|CriOS/.test(ua) ? 'Chrome' : /Safari\//.test(ua) ? 'Safari' : 'Brauzer', os = /Windows/.test(ua) ? 'Windows' : /iPhone|iPad|iOS/.test(ua) ? 'iOS' : /Android/.test(ua) ? 'Android' : /Mac OS X|Macintosh/.test(ua) ? 'macOS' : /Linux/.test(ua) ? 'Linux' : ''; return br + (os ? ' · ' + os : ''); };
-export async function webLoginInfo(S, code) { const r = await S.get('wl_' + String(code || '').replace(/[^a-z0-9]/g, '').slice(0, 12)); if (!r || r.st !== 'wait' || now() - r.t > 5 * MIN) return null; return { o: r.o || '', t: r.t, ip: r.ip || '', dev: r.dev || '', num: r.num || 0 }; }
-export async function webLoginConfirm(S, code, tg, name, n) {   // n: 'ok' | 'no' (eski xabarlardagi raqam ham — r.num bo'lsa tekshiriladi)
-  code = String(code || '').replace(/[^a-z0-9]/g, '').slice(0, 12);
+const devOf = ua => {
+  ua = String(ua || '');
+  const br = /Edg\//.test(ua)
+      ? 'Edge'
+      : /OPR\/|Opera/.test(ua)
+        ? 'Opera'
+        : /Firefox\//.test(ua)
+          ? 'Firefox'
+          : /Chrome\/|CriOS/.test(ua)
+            ? 'Chrome'
+            : /Safari\//.test(ua)
+              ? 'Safari'
+              : 'Brauzer',
+    os = /Windows/.test(ua)
+      ? 'Windows'
+      : /iPhone|iPad|iOS/.test(ua)
+        ? 'iOS'
+        : /Android/.test(ua)
+          ? 'Android'
+          : /Mac OS X|Macintosh/.test(ua)
+            ? 'macOS'
+            : /Linux/.test(ua)
+              ? 'Linux'
+              : '';
+  return br + (os ? ' · ' + os : '');
+};
+export async function webLoginInfo(S, code) {
+  const r = await S.get(
+    'wl_' +
+      String(code || '')
+        .replace(/[^a-z0-9]/g, '')
+        .slice(0, 12),
+  );
+  if (!r || r.st !== 'wait' || now() - r.t > 5 * MIN) return null;
+  return { o: r.o || '', t: r.t, ip: r.ip || '', dev: r.dev || '', num: r.num || 0 };
+}
+export async function webLoginConfirm(S, code, tg, name, n) {
+  // n: 'ok' | 'no' (eski xabarlardagi raqam ham — r.num bo'lsa tekshiriladi)
+  code = String(code || '')
+    .replace(/[^a-z0-9]/g, '')
+    .slice(0, 12);
   const r = await S.get('wl_' + code);
   if (!r || r.st !== 'wait' || now() - r.t > 5 * MIN) return false;
-  if (n === 'no') { await S.set('wl_' + code, { ...r, st: 'no' }); return 'no'; }
-  if (r.num && n !== 'ok' && Number(n) !== r.num) { await S.set('wl_' + code, { ...r, st: 'bad' }); return 'num'; }
+  if (n === 'no') {
+    await S.set('wl_' + code, { ...r, st: 'no' });
+    return 'no';
+  }
+  if (r.num && n !== 'ok' && Number(n) !== r.num) {
+    await S.set('wl_' + code, { ...r, st: 'bad' });
+    return 'num';
+  }
   await S.set('wl_' + code, { ...r, st: 'ok', tg, name: String(name || '').slice(0, 60) });
   return true;
 }
@@ -123,22 +270,56 @@ export async function webLoginConfirm(S, code, tg, name, n) {   // n: 'ok' | 'no
 async function tgWidgetOk(env, d) {
   if (!env.BOT_TOKEN || !d || typeof d !== 'object' || !d.hash || !d.id) return false;
   if (now() / 1000 - Number(d.auth_date) > 86400) return false;
-  const str = Object.keys(d).filter(k => k !== 'hash' && d[k] != null).sort().map(k => k + '=' + d[k]).join('\n');
-  const key = await crypto.subtle.importKey('raw', await crypto.subtle.digest('SHA-256', new TextEncoder().encode(env.BOT_TOKEN)), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
-  const sig = [...new Uint8Array(await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(str)))].map(x => x.toString(16).padStart(2, '0')).join('');
+  const str = Object.keys(d)
+    .filter(k => k !== 'hash' && d[k] != null)
+    .sort()
+    .map(k => k + '=' + d[k])
+    .join('\n');
+  const key = await crypto.subtle.importKey(
+    'raw',
+    await crypto.subtle.digest('SHA-256', new TextEncoder().encode(env.BOT_TOKEN)),
+    { name: 'HMAC', hash: 'SHA-256' },
+    false,
+    ['sign'],
+  );
+  const sig = [...new Uint8Array(await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(str)))]
+    .map(x => x.toString(16).padStart(2, '0'))
+    .join('');
   return sig === String(d.hash);
 }
 
 // monorepo: ro'yxatlar bitta joyda — packages/api/src/aplus-actions.ts (A+ ham shuni ishlatadi)
 export const PUBLIC_SAYT = {
   // 15.11: `o` — kirish boshlangan domen; botdagi «Saytga qaytish» o'sha yerga (admin.doyse.uz dan kirganda doyse.uz ga otib yuborardi)
-  async 'web.login.start'(S, b) { if (b?._ip && !(await rl(S, 'wl:' + b._ip, 30, 600))) return { err: 'slow' }; const code = rnd(10), k = rnd(24), num = 100000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 900000); await lk(S).set('wl_' + code, { st: 'wait', t: now(), k, num, o: b?._origin || '', ip: String(b?._ip || '').slice(0, 45), dev: devOf(b?._ua) }); return { ok: 1, code, k, num, bot: S.env?.BOT_USERNAME || 'doyse_uz_bot' }; },
+  async 'web.login.start'(S, b) {
+    if (b?._ip && !(await rl(S, 'wl:' + b._ip, 30, 600))) return { err: 'slow' };
+    const code = rnd(10),
+      k = rnd(24),
+      num = 100000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 900000);
+    await lk(S).set('wl_' + code, {
+      st: 'wait',
+      t: now(),
+      k,
+      num,
+      o: b?._origin || '',
+      ip: String(b?._ip || '').slice(0, 45),
+      dev: devOf(b?._ua),
+    });
+    return { ok: 1, code, k, num, bot: S.env?.BOT_USERNAME || 'doyse_uz_bot' };
+  },
   async 'web.login.poll'(S, b) {
-    const L = lk(S), code = String(b.code || '').replace(/[^a-z0-9]/g, '').slice(0, 12), r = code && await L.get('wl_' + code);
+    const L = lk(S),
+      code = String(b.code || '')
+        .replace(/[^a-z0-9]/g, '')
+        .slice(0, 12),
+      r = code && (await L.get('wl_' + code));
     if (!r || now() - r.t > 10 * MIN) return { err: 'expired' };
     // 17.11 xavfsizlik (login CSRF): kodni bilgan begona brauzer (?wl= havolasi) sessiya ololmaydi — faqat start'ni boshlagan brauzerdagi sir k bilan
     if (r.k && String(b.k || '') !== r.k) return { err: 'key' };
-    if (r.st === 'no') { await L.del('wl_' + code); return { err: 'cancel' }; }
+    if (r.st === 'no') {
+      await L.del('wl_' + code);
+      return { err: 'cancel' };
+    }
     if (r.st !== 'ok') return { ok: 1, wait: 1 };
     await L.del('wl_' + code);
     return session(S, r.tg, r.name);
@@ -149,68 +330,105 @@ export const PUBLIC_SAYT = {
   },
   // Bitta tizim, ikki eshik (QURISH-REJA 1-bosqich): sayt sessiyasi → Mini App talaba tokeni (stok). Keyin sayt Mini App amallarini (v33.home, me.stats, top…) shu stok bilan chaqiradi.
   async 'web.fans'(S, b) {
-    const s = await who(S, b.token); if (!s) return { err: 'auth' };
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
     let u = await getUser(S, s.tg);
-    const pro = { prem: (await ugPremium(S, s.tg)) ? 1 : 0, vip: (await extPrem(S, s.tg, true)) ? 1 : 0, ob: (await obGet(S, s.tg)) || null, fio: (await fioUsed(S, s.tg)) ? 1 : 0 };   // 10.11 (28-poll): saytda Premium holati va onboarding; 12.11: fio — «Ism-familiyani o'zgartirish» ishlatilgan
+    const pro = {
+      prem: (await ugPremium(S, s.tg)) ? 1 : 0,
+      vip: (await extPrem(S, s.tg, true)) ? 1 : 0,
+      ob: (await obGet(S, s.tg)) || null,
+      fio: (await fioUsed(S, s.tg)) ? 1 : 0,
+    }; // 10.11 (28-poll): saytda Premium holati va onboarding; 12.11: fio — «Ism-familiyani o'zgartirish» ishlatilgan
     // 14.11 (8-poll): fan tanlash YO'Q — kirgan har kim (talaba, ustoz, Creator, admin, Google veb-hisobi) fanga o'zi yoziladi; birinchi ochiq fandan boshlanadi
     const fan0 = async () => (await fanList(S)).find(f => f.st === 'open')?.id || '';
     if (!u || (u.r === 's' && u.st !== 'ok')) {
-      if (!pro.ob && (pro.ob = await aplusAdopt(S, s.tg))) pro.prem = (await ugPremium(S, s.tg)) ? 1 : 0;   // 14.11: A+ foydalanuvchisi — so'roqsiz Abituriyent
-      const name = await nameOfTg(S, s.tg, s.name), j = await webJoin(S, s.tg, name, await fan0());
-      if (j.err) return { ok: 1, noreg: 1, ...pro, name };   // ochiq fan yo'q (yoki yozilmadi) — eski holat
+      if (!pro.ob && (pro.ob = await aplusAdopt(S, s.tg))) pro.prem = (await ugPremium(S, s.tg)) ? 1 : 0; // 14.11: A+ foydalanuvchisi — so'roqsiz Abituriyent
+      const name = await nameOfTg(S, s.tg, s.name),
+        j = await webJoin(S, s.tg, name, await fan0());
+      if (j.err) return { ok: 1, noreg: 1, ...pro, name }; // ochiq fan yo'q (yoki yozilmadi) — eski holat
       u = await getUser(S, s.tg);
     }
     let E = learner(u) ? await enrollments(S, u.tg) : [];
     if (learner(u) && !E.length && !(await webJoin(S, u.tg, u.name, await fan0())).err) E = await enrollments(S, u.tg);
     const my = E.map(e => ({ fan: e.fan, gr: e.gr, sgr: e.sgr || '' }));
-    if (u.r !== 's') return { ok: 1, staff: 1, ...pro, r: u.r, name: (u.name !== 'Shtab' && u.name) || s.name, my };   // 10.11: ustoz ham o'quvchi   // 09.11: st tekshirilmaydi — ustoz/admin qayta ro'yxatga yuborilmaydi
+    if (u.r !== 's') return { ok: 1, staff: 1, ...pro, r: u.r, name: (u.name !== 'Shtab' && u.name) || s.name, my }; // 10.11: ustoz ham o'quvchi   // 09.11: st tekshirilmaydi — ustoz/admin qayta ro'yxatga yuborilmaydi
     const last = (await S.get('enl_' + u.tg)) || '';
     // 09.11: Mini App'dagi har qanday fan (saytda hali «tez kunda» bo'lsa ham) — profil va seriya bitta
     return { ok: 1, ...pro, name: u.name || s.name, last, my };
   },
-  async 'web.join'(S, b) {   // 09.11 (251): ro'yxatsiz — Telegram sessiyasi + fan tanlovi yetadi
-    const s = await who(S, b.token); if (!s) return { err: 'auth' };
+  async 'web.join'(S, b) {
+    // 09.11 (251): ro'yxatsiz — Telegram sessiyasi + fan tanlovi yetadi
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
     return webJoin(S, s.tg, s.name, String(b.fan || ''));
   },
   async 'web.use'(S, b) {
-    const s = await who(S, b.token); if (!s) return { err: 'auth' };
-    const u = await getUser(S, s.tg); if (!learner(u)) return { err: 'noreg' };
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    const u = await getUser(S, s.tg);
+    if (!learner(u)) return { err: 'noreg' };
     const e = (await enrollments(S, u.tg)).find(x => x.fan === String(b.fan || ''));
-    return e ? useEnroll(S, u, e) : webJoin(S, s.tg, u.name, String(b.fan || ''));   // 14.11: yozilmagan fan — ochilganda o'zi yoziladi
+    return e ? useEnroll(S, u, e) : webJoin(S, s.tg, u.name, String(b.fan || '')); // 14.11: yozilmagan fan — ochilganda o'zi yoziladi
   },
   // 2-bosqich (QURISH-REJA, 75/100-qarorlar): A+ Sertifikat saytda. Brauzer A+ ga to'g'ridan-to'g'ri ulanmaydi: DOYSE sessiyasidagi
   // telegram_id bilan A+ serverining /api/doyse route'iga (APLUS_SSO_SECRET) proksi. Baholash/limit/Premium — A+ ning o'z kodi.
   async 'web.aplus'(S, b) {
-    const s = await who(S, b.token); if (!s) return { err: 'auth' };
-    const env = S.env || {}; if (!env.APLUS_URL || !env.APLUS_SSO_SECRET) return { err: 'off' };
-    const a = String(b.x || ''); if (!APLUS_ACTIONS.includes(a)) return { err: 'action' };
-    if (env.APLUS_RO === '1' && !APLUS_RO_OK.includes(a)) return { err: 'ro' };   // sinov: A+ prod bazasiga yozuv yo'q
-    const body = { tg: s.tg, name: s.name, a, doyse_premium: !!(await premiumOwn(S, s.tg)) };   // bitta Premium: DOYSE obunasi A+ ni ham ochadi
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    const env = S.env || {};
+    if (!env.APLUS_URL || !env.APLUS_SSO_SECRET) return { err: 'off' };
+    const a = String(b.x || '');
+    if (!APLUS_ACTIONS.includes(a)) return { err: 'action' };
+    if (env.APLUS_RO === '1' && !APLUS_RO_OK.includes(a)) return { err: 'ro' }; // sinov: A+ prod bazasiga yozuv yo'q
+    const body = { tg: s.tg, name: s.name, a, doyse_premium: !!(await premiumOwn(S, s.tg)) }; // bitta Premium: DOYSE obunasi A+ ni ham ochadi
     for (const k of APLUS_FORWARD_KEYS) if (b[k] !== undefined) body[k] = b[k];
     try {
-      const r = await fetch(env.APLUS_URL.replace(/\/$/, '') + '/api/doyse', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-doyse-secret': env.APLUS_SSO_SECRET }, body: JSON.stringify(body) });
+      const r = await fetch(env.APLUS_URL.replace(/\/$/, '') + '/api/doyse', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-doyse-secret': env.APLUS_SSO_SECRET },
+        body: JSON.stringify(body),
+      });
       const j = await r.json().catch(() => null);
-      if (a === 'home' && j?.ok) {   // A+ ning O'Z obunasi (own_premium) — DOYSE Premium'ni ochadi; maydon yo'q (eski A+) — ochmaydi (DOYSE dan kelgan huquq qaytib keshlanmasin)
-        const own = j.own_premium === true, until = Date.parse(j.premium_until || '') || now() + 864e5;
-        if (own) await S.set('apr_' + s.tg, { until }); else await S.del('apr_' + s.tg);
+      if (a === 'home' && j?.ok) {
+        // A+ ning O'Z obunasi (own_premium) — DOYSE Premium'ni ochadi; maydon yo'q (eski A+) — ochmaydi (DOYSE dan kelgan huquq qaytib keshlanmasin)
+        const own = j.own_premium === true,
+          until = Date.parse(j.premium_until || '') || now() + 864e5;
+        if (own) await S.set('apr_' + s.tg, { until });
+        else await S.del('apr_' + s.tg);
       }
       return j || { err: 'aplus', code: r.status };
-    } catch (e) { return { err: 'aplus' }; }
+    } catch (e) {
+      return { err: 'aplus' };
+    }
   },
-  async 'web.me'(S, b) { const s = await who(S, b.token); if (!s) return { err: 'auth' }; return { ok: 1, name: s.name, res: (await S.get('wr_' + s.tg)) || [], best: (await S.get('wb_' + s.tg)) || {} }; },
-  async 'web.logout'(S, b) { if (await who(S, b.token)) { await S.del(await wsKey(b.token)); await S.del('ws_' + b.token); } return { ok: 1 }; },
+  async 'web.me'(S, b) {
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    return { ok: 1, name: s.name, res: (await S.get('wr_' + s.tg)) || [], best: (await S.get('wb_' + s.tg)) || {} };
+  },
+  async 'web.logout'(S, b) {
+    if (await who(S, b.token)) {
+      await S.del(await wsKey(b.token));
+      await S.del('ws_' + b.token);
+    }
+    return { ok: 1 };
+  },
   // natija: profil tarixiga va (fanga yozilgan bo'lsa) shu fandagi kunlik faollikka — seriya shu orqali o'sadi
   async 'web.result'(S, b) {
-    const s = await webWho(S, b); if (!s) return { err: 'auth' };
-    const g = oyinList().find(x => x.id === b.id) || virtGame(String(b.id || ''), String(b.fan || '')); if (!g) return { err: 'id' };
-    if (!(await rl(S, 'wres:' + s.tg, 200, 3600))) return { err: 'slow' };   // xavfsizlik: lenta/TOP ni to'ldirib yuborish cheklovi
-    const n = Math.max(1, Math.min(Number(b.n) || 0, g.max || 12)), ok = Math.max(0, Math.min(Number(b.ok) || 0, n));
+    const s = await webWho(S, b);
+    if (!s) return { err: 'auth' };
+    const g = oyinList().find(x => x.id === b.id) || virtGame(String(b.id || ''), String(b.fan || ''));
+    if (!g) return { err: 'id' };
+    if (!(await rl(S, 'wres:' + s.tg, 200, 3600))) return { err: 'slow' }; // xavfsizlik: lenta/TOP ni to'ldirib yuborish cheklovi
+    const n = Math.max(1, Math.min(Number(b.n) || 0, g.max || 12)),
+      ok = Math.max(0, Math.min(Number(b.ok) || 0, n));
     const x = { id: g.id, title: g.title, type: g.type, fan: g.fan, n, ok, t: now() };
-    await kvUpdate(S, 'wr_' + s.tg, [], L => [x, ...(Array.isArray(L) ? L : [])].slice(0, 30));   // 16.11 audit: parallel natijalar yo'qolmaydi
-    const m = await memByTg(S, s.tg, g.fan); if (m) await addAct(S, m.pk, n, ok);
-    if (g.max) return { ok: 1, act: m ? 1 : 0 };   // katalogdan tashqari: lenta va mavzu progressiga kirmaydi
+    await kvUpdate(S, 'wr_' + s.tg, [], L => [x, ...(Array.isArray(L) ? L : [])].slice(0, 30)); // 16.11 audit: parallel natijalar yo'qolmaydi
+    const m = await memByTg(S, s.tg, g.fan);
+    if (m) await addAct(S, m.pk, n, ok);
+    if (g.max) return { ok: 1, act: m ? 1 : 0 }; // katalogdan tashqari: lenta va mavzu progressiga kirmaydi
     await bestSet(S, s.tg, g.id, n, ok);
-    await onPlay(S, g, s.tg, ok, n, b.wq);   // 3-bosqich: o'ynalish soni + jonli lenta
+    await onPlay(S, g, s.tg, ok, n, b.wq); // 3-bosqich: o'ynalish soni + jonli lenta
     return { ok: 1, act: m ? 1 : 0 };
-  }
+  },
 };
