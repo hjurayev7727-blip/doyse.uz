@@ -191,3 +191,69 @@ html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic{display:grid!importan
 html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-aiw{display:grid;gap:6px}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic input{width:100%!important;max-width:none!important;box-sizing:border-box}
 html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic .stu-nv{align-self:center;padding:14px 24px!important;font-size:1.0625rem!important}
 @media (max-width:640px){#vw .ab-st2.gl b{font-size:1.125rem!important}html:root body #vw .stu .stu-first:has(.stu-hero) .stu-aic{grid-template-columns:1fr}}
+
+/* ===== 21.11 (egasi 8-poll): rasmli kartalar (rasm.js --im qo'yadi). Hover: rasm yaqinlashadi, karta ko'tariladi; ochilishda ketma-ket chiqadi ===== */
+@keyframes kvUp{from{opacity:0;transform:translateY(22px)}}
+
+/* Kurslar «Tez orada»: butun afisha — muqova, pastda qora lenta, ustida qizil «Tez orada» tasmasi */
+#vw .ak2-s.rz{background:var(--kq)!important;padding:0!important;justify-content:flex-end}
+#vw .ak2-s.rz::before{content:"";position:absolute;inset:0;opacity:1;background:var(--im) center/cover no-repeat;transition:transform .6s cubic-bezier(.2,.8,.2,1);z-index:0}
+#vw .ak2-s.rz:hover::before{transform:scale(1.08)}
+#vw .ak2-s.rz::after{content:"Tez orada";position:absolute;top:16px;left:-34px;z-index:2;rotate:-35deg;background:var(--kr);color:#fff;font-weight:900;font-size:.9375rem;padding:5px 40px;border-block:2px solid var(--kq)}
+#vw .ak2-s.rz>*{position:relative;z-index:1;margin:0!important}
+#vw .ak2-s.rz a{display:block;background:var(--kq);color:#fff!important;padding:14px 16px 2px!important;border-top:3px solid var(--ks)}
+#vw .ak2-s.rz small{display:block;background:var(--kq);color:#D9D4CB!important;padding:4px 16px 14px!important}
+#vw .ak2-s.rz:hover{transform:translateY(-12px)}
+
+/* Sertifikat «Ichkarida» va kirgan Sertifikatdagi vositalar: rasmli eshiklar */
+#vw .ab-tls{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))!important;gap:16px!important}
+#vw .ab-tl.rz{display:flex!important;flex-direction:column;align-items:stretch;gap:2px;padding:0 0 14px!important;min-height:0!important;overflow:hidden;border:3px solid var(--kq)!important;border-radius:20px!important;box-shadow:0 6px 0 var(--kq)!important;background:#fff!important;transition:transform .25s cubic-bezier(.3,1.6,.5,1);animation:kvUp .5s both}
+#vw .ab-tl.rz::before{content:"";display:block;aspect-ratio:16/9;margin-bottom:10px;background:var(--im) center/cover no-repeat;border-bottom:3px solid var(--kq);transition:background-size .6s,transform .6s cubic-bezier(.2,.8,.2,1)}
+#vw .ab-tl.rz:hover{transform:translateY(-8px)}#vw .ab-tl.rz:hover::before{transform:scale(1.06)}
+#vw .ab-tl.rz .ab-ti{position:absolute;top:10px;left:10px;width:44px;height:44px;border-radius:12px;background:var(--ks)!important;border:3px solid var(--kq);display:grid;place-items:center;color:var(--kq)!important}
+#vw .ab-tl.rz{position:relative}
+#vw .ab-tl.rz b{padding:0 16px;font-size:1.25rem!important;line-height:1.15}
+#vw .ab-tl.rz small{padding:0 16px;font-size:1rem!important;color:#55524B!important}
+#vw .ab-tls .ab-tl.rz:nth-child(2){animation-delay:.08s}#vw .ab-tls .ab-tl.rz:nth-child(3){animation-delay:.16s}#vw .ab-tls .ab-tl.rz:nth-child(4){animation-delay:.24s}
+#vw .ab-grp h3{font-size:1.25rem!important;text-transform:none!important;letter-spacing:0!important;margin:6px 0 10px}
+
+/* Sertifikat «Imtihon»: imtihon biletlari */
+#vw .ab-tkr{gap:18px!important;padding:12px 4px 22px!important}
+#vw .ab-tk{flex:0 0 220px!important;min-height:150px!important;padding:18px 22px 18px 30px!important;border:3px solid var(--kq)!important;border-radius:14px!important;box-shadow:0 6px 0 var(--kq)!important;background:radial-gradient(circle at 0 50%,#FBF8F0 0 13px,transparent 14px),radial-gradient(circle at 100% 50%,#FBF8F0 0 13px,transparent 14px),linear-gradient(90deg,transparent 64%,var(--ks) 64%)!important;align-content:space-between!important;transition:transform .25s cubic-bezier(.3,1.6,.5,1);animation:kvUp .5s both}
+#vw .ab-tk::before{content:""!important;position:absolute!important;top:12px!important;bottom:12px!important;left:64%!important;width:0!important;border-left:3px dashed var(--kq)!important;background:none!important}
+#vw .ab-tk b{font-size:2.75rem!important;line-height:1;font-weight:900;letter-spacing:-.03em}
+#vw .ab-tk::after{content:"Rasmiy format · 75 ball";font-size:1rem;font-weight:700;color:#55524B;max-width:60%}
+#vw .ab-tk .ab-i,#vw .ab-tk>svg{position:absolute;right:22px;top:50%;translate:0 -50%;width:34px!important;height:34px!important}
+#vw .ab-tk:hover{transform:translateY(-8px) rotate(-1.5deg)}
+#vw .ab-tk.ms::after{content:"Yechildi";color:var(--kr);font-weight:900}
+#vw .ab-tk.lk{opacity:.6}
+
+/* Studiya kutubxonasi: Kazuslar, Metodikalar, Tayyor darslar */
+#vw .stu-lib.rz{padding:0 0 16px!important;overflow:hidden;border:3px solid var(--kq)!important;border-radius:20px!important;box-shadow:0 6px 0 var(--kq)!important;transition:transform .25s cubic-bezier(.3,1.6,.5,1);animation:kvUp .5s both}
+#vw .stu-lib.rz .stu-cv{height:auto!important;aspect-ratio:16/9;border:0!important;border-bottom:3px solid var(--kq)!important;border-radius:0!important;background:var(--im) center/cover no-repeat!important;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+#vw .stu-lib.rz .stu-cv>svg{display:none}
+#vw .stu-lib.rz:hover{transform:translateY(-8px)}#vw .stu-lib.rz:hover .stu-cv{transform:scale(1.06)}
+#vw .stu-lib.rz>b,#vw .stu-lib.rz>small,#vw .stu-lib.rz .stu-ft{padding:0 18px}
+#vw .stu-lib.rz>b{font-size:1.25rem;line-height:1.2}#vw .stu-lib.rz>small{font-size:1rem!important}
+
+/* Fanlar javoni: «Hamma fanlar» ustida bloklar o'rniga kitob uyumi rasmi */
+#vw .dsy-g5 .dsy-all::before,#vw .dsy-g5 .dsy-all::after{display:none!important}
+#vw .dsy-g5 .dsy-all{height:auto!important;margin-top:0!important;padding:0 0 12px!important;overflow:hidden;background:var(--ks)!important;border:3px solid var(--kq)!important}
+#vw .dsy-g5 .dsy-all i{display:block!important;width:auto!important;height:150px!important;border-radius:0!important;margin:0 0 10px!important;border-bottom:3px solid var(--kq);background:url(/sayt/oyin/kodeks.webp) center/cover no-repeat!important;box-shadow:none!important}
+#vw .dsy-g5 .dsy-all i>svg{display:none}
+#vw .dsy-g5 .dsy-all:hover i{background-size:115%!important}
+
+@media (max-width:640px){#vw .ab-tls{grid-template-columns:1fr 1fr!important;gap:12px!important}#vw .ab-tl.rz b{font-size:1.0625rem!important;padding:0 10px}#vw .ab-tl.rz small{padding:0 10px}#vw .ab-tl.rz .ab-ti{width:36px;height:36px}
+ #vw .ab-tk{flex-basis:180px!important}#vw .ab-tk b{font-size:2.25rem!important}}
+@media (prefers-reduced-motion:reduce){#vw .rz,#vw .rz::before,#vw .ab-tk{animation:none!important;transition:none!important}}
+#vw .ab-tk b{white-space:nowrap}#vw .ab-tk b i{font-style:normal;font-size:1.125rem;font-weight:800;letter-spacing:0;margin-left:2px}
+#vw .ab-tk.lk .ab-i,#vw .ab-tk.lk>svg{right:18px}
+#vw .dsy-g5 .dsy-all{align-items:stretch!important;text-align:center}#vw .dsy-g5 .dsy-all i{align-self:stretch!important;width:auto!important;flex:none}
+/* Studiya «Telefonsiz dars» va «Yangi dars»: rasmli eshik */
+#vw .tlf-tiles{gap:16px!important}
+#vw .tlf-tl1.rz,#vw .stu-new.rz{position:relative;display:flex!important;flex-direction:column;align-items:stretch;text-align:left;gap:4px;padding:0 0 14px!important;overflow:hidden;border:3px solid var(--kq)!important;border-radius:20px!important;box-shadow:0 6px 0 var(--kq)!important;background:#fff!important;transition:transform .25s cubic-bezier(.3,1.6,.5,1);animation:kvUp .5s both}
+#vw .tlf-tl1.rz::before,#vw .stu-new.rz::before{content:"";display:block;aspect-ratio:16/9;margin-bottom:8px;background:var(--im) center/cover no-repeat;border-bottom:3px solid var(--kq);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+#vw .tlf-tl1.rz:hover,#vw .stu-new.rz:hover{transform:translateY(-8px)}#vw .tlf-tl1.rz:hover::before,#vw .stu-new.rz:hover::before{transform:scale(1.06)}
+#vw .tlf-tl1.rz .tlf-i,#vw .stu-new.rz .stu-plus{position:absolute;top:10px;left:10px;width:44px;height:44px;border-radius:12px;border:3px solid var(--kq);display:grid;place-items:center;background:var(--ks)!important;color:var(--kq)!important;margin:0}
+#vw .tlf-tl1.rz b,#vw .stu-new.rz b{padding:0 16px;font-size:1.1875rem}#vw .tlf-tl1.rz small,#vw .stu-new.rz small{padding:0 16px;font-size:1rem!important}
+#vw .stu-new.rz{width:260px}
