@@ -54,6 +54,12 @@
   }
   window.dyAI = { ask(q) { mount(); isOpen = 1; draw(); send(q); }, open() { mount(); isOpen = 1; draw(); setTimeout(() => root.querySelector('input')?.focus(), 60); } };   // 21.11: mehmon Boshidagi «Doyse AI» savol qatori shu orqali suhbatni ochadi
   document.addEventListener('submit', e => { const f = e.target.closest && e.target.closest('.hsrch'); if (!f) return; e.preventDefault(); const i = f.querySelector('input'), v = i.value.trim(); if (v.length < 3) { i.focus(); return; } i.value = ''; window.dyAI.ask('(' + f.querySelector('select').value + ') ' + v); });
+  // 21.11 (egasi namunasi): qidiruvdagi mikrofon — brauzer ovozni matnga aylantiradi (uz-UZ); qo'llamasa tugma yashiriladi
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  document.addEventListener('click', e => { const m = e.target.closest && e.target.closest('[data-hmic]'); if (!m) return; if (!SR) { m.hidden = true; return; }
+    const r = new SR(); r.lang = 'uz-UZ'; r.interimResults = false; m.classList.add('on');
+    r.onresult = ev => { const i = m.closest('form').querySelector('input'); i.value = ev.results[0][0].transcript; i.focus(); };
+    r.onend = r.onerror = () => m.classList.remove('on'); try { r.start(); } catch { m.classList.remove('on'); } });
   document.addEventListener('click', e => { if (e.target.closest && e.target.closest('[data-aiustoz]')) { e.preventDefault(); window.dyAI.open(); } });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount); else mount();
 })();
