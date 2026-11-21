@@ -42,6 +42,7 @@ img{display:block;max-width:100%}
 .hero .hsrch input::placeholder{color:#6B675D;opacity:1}
 .hero .hsrch button{flex:none;width:60px;height:60px;border:3px solid #1D1C19;border-radius:50%;background:#F5B400;color:#1D1C19;font:800 1.7rem/1 inherit;cursor:pointer;box-shadow:0 4px 0 #1D1C19;transition:transform .12s}
 .hero .hsrch button:hover{transform:translateY(-2px)}.hero .hsrch button:active{transform:translateY(3px);box-shadow:0 1px 0 #1D1C19}
+.hero .hero-top{display:none}   /* namuna: sarlavha → qidiruv → 4 qahramon; matn SEO uchun DOMda qoladi */
 .hero .hsrch:focus-within{outline:4px solid #E5322D;outline-offset:4px}
 @media (max-width:700px){.hero .hsrch{flex-wrap:wrap;border-radius:28px;gap:10px}.hero .hsrch select{flex:1;max-width:none}.hero .hsrch>span{display:none}.hero .hsrch input{flex-basis:calc(100% - 74px);order:3}.hero .hsrch button{order:4;width:54px;height:54px}}
 h1{font:800 clamp(2.9rem,min(8.3vw,15.4vh),7.1rem)/.89 var(--f);font-stretch:75%;letter-spacing:-.02em}
