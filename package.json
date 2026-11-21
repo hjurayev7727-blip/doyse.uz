@@ -2,11 +2,16 @@
   "name": "doyse.uz",
   "private": true,
   "packageManager": "npm@11.19.0",
-  "workspaces": ["apps/*", "packages/*"],
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
     "build": "turbo run build",
     "test": "turbo run test",
-    "lint": "turbo run lint"
+    "lint": "turbo run lint",
+    "format": "biome format --write .",
+    "stil": "biome ci --diagnostic-level=error ."
   },
   "devDependencies": {
     "turbo": "^2.5.0"
