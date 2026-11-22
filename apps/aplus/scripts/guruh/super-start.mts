@@ -2,7 +2,7 @@
 // SUPER 10.10 start (12-poll): 1) tanishtiruv (pin) 2) dastur albomi + PDF (pin) 3) bilim darajasi testi 4) bugungi dars posti + PDF
 // 5) 09:00/14:00 topshiriq postlari (muddat yakshanba 23:59) 6) mavjud a'zolarga shaxsiy reja (lib/care.ts welcomeCare).
 // Avval: migratsiya 101 + super-setup.mts. --dry: Telegram'ga hech narsa ketmaydi va bazaga yozilmaydi, matnlar konsolda.
-// NEXT_PUBLIC_SITE_URL=https://aplushuquq.vercel.app npx tsx --conditions=react-server scripts/guruh/super-start.mts [--dry]
+// NEXT_PUBLIC_SITE_URL=https://huquq.doyse.uz npx tsx --conditions=react-server scripts/guruh/super-start.mts [--dry]
 import { readFileSync } from "node:fs";
 process.loadEnvFile(".env.local");
 const DRY = process.argv.includes("--dry");

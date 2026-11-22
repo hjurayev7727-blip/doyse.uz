@@ -3,7 +3,7 @@
 // hisobi borlar ilovadagi guruhga qo'shiladi, yo'qlari «ulanmagan» bo'lib 06:00/20:00 postlarda eslatiladi.
 // npx tsx --conditions=react-server scripts/guruh/azolar-import.mts <chat_id> <tg_id,...>
 process.loadEnvFile(".env.local");
-process.env.NEXT_PUBLIC_SITE_URL = "https://aplushuquq.vercel.app";
+process.env.NEXT_PUBLIC_SITE_URL = "https://huquq.doyse.uz";
 const { seeTgMember } = await import("../../src/lib/guruh.ts");
 const { createClient } = await import("@supabase/supabase-js");
 const db = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SECRET_KEY!, { auth: { persistSession: false } });

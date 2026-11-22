@@ -39,6 +39,6 @@ const text = [
   empty.length ? `\n⚪️ <b>Ochib, javob bermagan (${empty.length}):</b> ${empty.join(", ")}` : "",
   none.length ? `\n❌ <b>Boshlamagan (${none.length}):</b> ${none.join(", ")}` : "",
 ].filter(Boolean).join("\n");
-const r = await (await fetch(`https://api.telegram.org/bot${T}/sendMessage`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ chat_id: owner, parse_mode: "HTML", text, reply_markup: { inline_keyboard: [[{ text: "📊 Ustoz rejimi", web_app: { url: `https://aplushuquq.vercel.app/tg?keyin=${encodeURIComponent(`/ustoz/natija?g=${asg!.group_id}`)}` } }]] } }) })).json() as any;
+const r = await (await fetch(`https://api.telegram.org/bot${T}/sendMessage`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ chat_id: owner, parse_mode: "HTML", text, reply_markup: { inline_keyboard: [[{ text: "📊 Ustoz rejimi", web_app: { url: `https://huquq.doyse.uz/tg?keyin=${encodeURIComponent(`/ustoz/natija?g=${asg!.group_id}`)}` } }]] } }) })).json() as any;
 console.log(r.ok ? "yuborildi" : r.description);
 console.log(text.replace(/<[^>]+>/g, ""));

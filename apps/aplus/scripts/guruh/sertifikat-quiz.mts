@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any -- bir martalik skript, Telegram/Supabase javoblari */
 // Sertifikat formatidagi qiyin jonli quiz (bazadagi 3-daraja savollar): npx tsx --conditions=react-server scripts/guruh/sertifikat-quiz.mts <group_id> <soni> <HH:MM> [--dry]
 process.loadEnvFile(".env.local");
-process.env.NEXT_PUBLIC_SITE_URL = "https://aplushuquq.vercel.app";
+process.env.NEXT_PUBLIC_SITE_URL = "https://huquq.doyse.uz";
 const { createClient } = await import("@supabase/supabase-js");
 const { finishQuiz, appLink } = await import("../../src/lib/guruh.ts");
 const db = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SECRET_KEY!, { auth: { persistSession: false } });
