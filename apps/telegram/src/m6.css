@@ -662,3 +662,20 @@ body.k-certp{margin:0;background:var(--k-white);color:var(--k-ink)}
 .sxup{display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px;border-radius:14px;border:1.5px dashed var(--k-edge);text-align:center;cursor:pointer;margin-bottom:10px}
 .sxup img{max-width:100%;max-height:180px;border-radius:10px}.sxup.on{border-style:solid;border-color:var(--k-ok)}
 #m6 .cd.sxpw{border:1.5px solid var(--k-no)}
+/* 25.11 (sert-kreativ): «Milliy sertifikat» — «Yuridik fanlar» komponentlari (hero yo‘li, rasmli kartalar, qonunlar xaritasi); sariq faqat asosiy kartada */
+.sx .hero .big{font-size:1.625rem;line-height:1.08}
+.sxv .k{color:var(--k-mute)}.sxv .eps i.on{background:var(--k-ok)}
+.sxcd{min-height:0}
+.sxcd .cd3{margin-top:6px}
+.sxcd .cd3 div{background:var(--k-chip);border:0}
+.sxcd .cd3 b{background:none;-webkit-text-fill-color:var(--k-ink);color:var(--k-ink)}
+.sxcd .cd3 span{color:var(--k-mute)}
+.tyc.sx2{grid-template-columns:1fr 1fr}
+.tyc.sx2 button{min-height:128px;gap:6px}
+.tyc.sx2 button b{font-family:var(--f-d);font-size:1.125rem}
+.tyc.sx2 button small{font-size:.75rem;font-weight:700;color:var(--k-mute)}
+.tyc.sx2 button span.e img{width:64px;height:64px;border-radius:18px}
+.tkt .r.sxtk{justify-content:center;gap:0;text-align:center}
+.sxtk b{font-family:var(--f-d);font-weight:800;font-size:2.25rem;line-height:1}
+.sxtk span{font-weight:800;font-size:.875rem}.sxtk small{font-size:.75rem;font-weight:700}
+.sxd .path{margin:0 4px}
