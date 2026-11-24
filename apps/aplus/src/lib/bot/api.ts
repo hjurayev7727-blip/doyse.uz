@@ -13,6 +13,10 @@ export class BotApiError extends Error {
   get isBlocked() {
     return this.code === 403 || (this.code === 400 && /chat not found|user is deactivated/i.test(this.description));
   }
+  /** Eskirgan inline/callback so'rov (foydalanuvchi yozishda davom etgan yoki javob kechikkan) — ops xatosi emas */
+  get isStale() {
+    return this.code === 400 && /query is too old|query ID is invalid/i.test(this.description);
+  }
 }
 
 export type InlineButton = { text: string; url?: string; web_app?: { url: string }; callback_data?: string; switch_inline_query?: string };

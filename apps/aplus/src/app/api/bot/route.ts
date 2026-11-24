@@ -30,7 +30,7 @@ export async function POST(request: NextRequest) {
   } catch (e) {
     // Telegram 200 olmasa bir xil yangilanishni qayta-qayta yuboradi — xatoni loglab, 200 qaytaramiz
     // Foydalanuvchi botni bloklagani — ops xatosi emas
-    if (e instanceof BotApiError && e.isBlocked) console.error("bot update", update.update_id, e.message);
+    if (e instanceof BotApiError && (e.isBlocked || e.isStale)) console.error("bot update", update.update_id, e.message);
     else await recordFailure("bot update", e);
   }
   // Rejalashtirilgan ommaviy xabarlar — bot trafigi bilan fonda tekshiriladi (20 soniyada bir marta)
