@@ -22,7 +22,9 @@ Ikki yo'l ko'rildi:
 
 SEO sahifalari (`site/fan/**`, statik) yuklovchini ishlatmaydi — ular o'zgarmaydi.
 
-`?site=1` — `dy_site=1` ni yozadi va saytni ochadi (eslab qolinadi). `?site=0` — tanlovni o'chiradi (keyingi ochilishda yana Mini App).
+`?site=1` — `dy_site=1` ni yozadi va saytni ochadi (eslab qolinadi). `?site=0` — tanlovni o'chiradi va telefonda darhol Mini App'ga o'tadi.
+
+Saytga qaytgan telefon foydalanuvchisi uchun sayt Profili → Hisob ro'yxatida **«Telefon ko'rinishi»** (`/?site=0`) chiqadi (`st10.js`, `tlfKor10`). Shart: `dy_site=1`, telefon (yuklovchidagi bilan bir xil o'lchov) va Telegram ichida emas (`tg_init` yo'q — u yerda yo'naltirish ishlamaydi, havola befoyda bo'lardi).
 
 ## Manzillar mosligi
 

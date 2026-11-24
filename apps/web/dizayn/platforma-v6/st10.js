@@ -215,6 +215,7 @@ function pf10() {
           US7?.ust ? row10('button', 'data-stu="acc" data-v="prof"', 'Ustoz sahifam') : '',
           WHO?.admin ? row10('a', 'href="#/admin"', 'Admin panel ↗') : '',
           row10('a', 'href="https://t.me/doyse_uz_bot/app"', 'Telegram ilovasi'),
+          tlfKor10() ? row10('a', 'href="/?site=0"', 'Telefon ko‘rinishi', 'DOYSE ilovasi') : '',
           row10('button', 'data-logout', 'Chiqish'),
         ].join('')}</div>`,
       ) +
@@ -222,6 +223,19 @@ function pf10() {
   );
 }
 V.profil = () => (guest ? loginNeed() : pf10());
+// 25.11 (DOY-0022): telefonda «Kompyuter ko'rinishi» (dy_site=1) tanlangan bo'lsa — Mini App'ga qaytish; ?site=0 ni ldr.js o'qiydi. Telegram ichida (tg_init) emas — u yerda yo'naltirish yo'q
+const tlfKor10 = () => {
+  try {
+    return (
+      sget('dy_site') === '1' &&
+      !sessionStorage.getItem('tg_init') &&
+      Math.min(screen.width, screen.height) < 768 &&
+      matchMedia('(pointer:coarse)').matches
+    );
+  } catch (e) {
+    return false;
+  }
+};
 // 12.11 (11-qaror): Mini App'dagi «Ismni tuzatish» bilan bir xil amal (me.rename, bir marta) — sayt sessiyasi 'ws:' orqali
 const fio10 = name =>
   api({ a: 'me.rename', init: 'ws:' + SES, name }).then(r => {
