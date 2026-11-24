@@ -4,10 +4,9 @@
 // «select … for update» o'rniga: o'qish → hisoblash → bitta atomik batch, batch boshida assertStmt bilan holat qayta tekshiriladi.
 import { assertStmt, guardClear, iso, NOW } from "../sql";
 import type { Row, Sql, Stmt } from "../types";
+import { isUnique, num, one } from "./shared";
 
 const TIMEOUT = 12 * 3600 * 1000;
-const num = (v: unknown) => (v == null ? null : Number(v));
-const isUnique = (e: unknown, idx?: string) => e instanceof Error && /UNIQUE constraint/.test(e.message) && (!idx || e.message.includes(idx));
 
 /**
  * Postgres `ts + make_interval(months => n)` (UTC, oy oxiri qisiladi) — SQL da, batch ichida triggerlardan keyingi holat bilan.
@@ -24,9 +23,6 @@ const SUBS_END = `max(${NOW}, coalesce((SELECT max(ends_at) FROM subscriptions W
 
 const maxIso = (...xs: (string | null | undefined)[]) => xs.filter((x): x is string => !!x).reduce((a, b) => (b > a ? b : a));
 
-async function one(sql: Sql, q: string, p: unknown[] = []): Promise<Row | null> {
-  return (await sql.all(q, p))[0] ?? null;
-}
 
 // ---------------- yordamchi funksiyalar (sql tilidagilar) ----------------
 

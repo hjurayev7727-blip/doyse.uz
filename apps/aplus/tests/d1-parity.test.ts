@@ -29,7 +29,7 @@ const pgRpc = async (fn: string, args: unknown[]) => {
   const ph = args.map((a, i) => `$${i + 1}${typeof a === "object" && a !== null ? "::jsonb" : ""}`).join(", ");
   return (await pg.query<{ r: unknown }>(`select public.${fn}(${ph}) as r`, args.map((a) => (typeof a === "object" && a !== null ? JSON.stringify(a) : a)))).rows[0].r;
 };
-const d1Rpc = (fn: string, args: Record<string, unknown>) => RPCS[fn](d1, args);
+const d1Rpc = (fn: string, args: Record<string, unknown>) => RPCS[fn](d1, args, { uid: null });
 
 /** Vaqt, tasodifiy kod va id larni solishtirishdan chiqaramiz */
 const norm = (x: unknown): unknown => JSON.parse(JSON.stringify(x), (k, v) =>

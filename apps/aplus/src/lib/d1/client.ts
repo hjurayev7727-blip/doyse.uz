@@ -8,7 +8,8 @@ import type { Kind, Row, RtSchema, Sql } from "./types";
 
 type PgErr = ReturnType<typeof pgError>;
 type Res<T = unknown> = { data: T | null; error: PgErr | null; count: number | null; status: number; statusText: string };
-export type RpcFn = (sql: Sql, args: Record<string, unknown>) => Promise<unknown>;
+/** ctx.uid — Postgres auth.uid() o'rnida: chaqiruvchi foydalanuvchi (admin klientda null) */
+export type RpcFn = (sql: Sql, args: Record<string, unknown>, ctx: { uid: string | null }) => Promise<unknown>;
 
 const qi = (s: string) => `"${s.replace(/"/g, '""')}"`;
 const err = (message: string, code = "XX000"): PgErr => ({ message, code, details: null, hint: null });
@@ -404,12 +405,12 @@ class RpcCall<T = unknown> implements PromiseLike<Res<T>> {
 
 const notYet = (what: string) => async () => ({ data: null, error: err(`D1: ${what} hali ko'chirilmagan (docs/D1-KOCHIRISH.md)`) });
 
-export function createD1Client(sql: Sql, rpcs: Record<string, RpcFn>, schema: RtSchema = SCHEMA) {
+export function createD1Client(sql: Sql, rpcs: Record<string, RpcFn>, schema: RtSchema = SCHEMA, ctx: { uid: string | null } = { uid: null }) {
   return {
     from: <T = unknown>(table: string) => new Query<T>(sql, schema, table),
     rpc: <T = unknown>(name: string, args: Record<string, unknown> = {}) => {
       const fn = rpcs[name];
-      return new RpcCall<T>(() => (fn ? fn(sql, args) : Promise.reject(new Error(`D1: RPC ${name} hali ko'chirilmagan`))), name);
+      return new RpcCall<T>(() => (fn ? fn(sql, args, ctx) : Promise.reject(new Error(`D1: RPC ${name} hali ko'chirilmagan`))), name);
     },
     // Fayllar R2 ga alohida ko'chadi (docs/D1-KOCHIRISH.md, «Storage»); auth — Telegram ID ga
     storage: { from: () => ({ upload: notYet("storage"), remove: notYet("storage"), download: notYet("storage"), createSignedUrl: notYet("storage"), getPublicUrl: () => ({ data: { publicUrl: "" } }) }) },
