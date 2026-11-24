@@ -458,8 +458,9 @@ const notYet = (what: string) => async () => ({ data: null, error: err(`D1: ${wh
 /**
  * opts.rls — foydalanuvchi klienti (RLS siyosatlari ctx.uid bilan). opts.auth — supabase.auth o'rnini bosuvchi obyekt (src/lib/d1/auth.ts).
  */
-export function createD1Client(sql: Sql, rpcs: Record<string, RpcFn>, schema: RtSchema = SCHEMA, ctx: { uid: string | null } = { uid: null },
-  opts: { rls?: boolean; auth?: object; storage?: object } = {}) {
+const AUTH_STUB = { getClaims: notYet("auth"), admin: { getUserById: notYet("auth"), createUser: notYet("auth"), generateLink: notYet("auth") } };
+export function createD1Client<A extends object = typeof AUTH_STUB>(sql: Sql, rpcs: Record<string, RpcFn>, schema: RtSchema = SCHEMA, ctx: { uid: string | null } = { uid: null },
+  opts: { rls?: boolean; auth?: A; storage?: object } = {}) {
   return {
     from: <T = unknown>(table: string) => new Query<T>(sql, schema, table, opts.rls ? { uid: ctx.uid } : null),
     rpc: <T = unknown>(name: string, args: Record<string, unknown> = {}) => {
@@ -468,7 +469,7 @@ export function createD1Client(sql: Sql, rpcs: Record<string, RpcFn>, schema: Rt
     },
     // Fayllar R2 ga alohida ko'chadi (docs/D1-KOCHIRISH.md, «Storage»); auth — Telegram ID ga
     storage: opts.storage ?? { from: () => ({ upload: notYet("storage"), remove: notYet("storage"), download: notYet("storage"), createSignedUrl: notYet("storage"), getPublicUrl: () => ({ data: { publicUrl: "" } }) }) },
-    auth: opts.auth ?? { getClaims: notYet("auth"), admin: { getUserById: notYet("auth"), createUser: notYet("auth"), generateLink: notYet("auth") } },
+    auth: (opts.auth ?? AUTH_STUB) as A,
     sql,
   };
 }

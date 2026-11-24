@@ -11,7 +11,11 @@ export async function createSupabase() {
   const cookieStore = await cookies();
   // DB=d1: Telegram ID sessiyasi (imzolangan cookie) + RLS siyosatlarining D1 nusxasi (src/lib/d1/rls.ts)
   if (dbMode() === "d1")
-    return (await d1UserClient(cookieStore, sessionCookieOptions(env().NEXT_PUBLIC_SITE_URL) as Record<string, unknown>)) as unknown as ReturnType<typeof createServerClient>;
+    return (await d1UserClient(cookieStore, sessionCookieOptions(env().NEXT_PUBLIC_SITE_URL) as Record<string, unknown>)) as unknown as ReturnType<typeof supabaseUserClient>;
+  return supabaseUserClient(cookieStore);
+}
+
+function supabaseUserClient(cookieStore: Awaited<ReturnType<typeof cookies>>) {
   const { NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY, NEXT_PUBLIC_SITE_URL } = env();
   return createServerClient(NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY, {
     cookieOptions: sessionCookieOptions(NEXT_PUBLIC_SITE_URL),
@@ -34,7 +38,11 @@ export async function createSupabase() {
  */
 export function createSupabaseAdmin() {
   // DB=d1: xuddi shu API (from/rpc) D1 ustida — o'tish faqat sozlama (src/lib/d1)
-  if (dbMode() === "d1") return d1Client() as unknown as ReturnType<typeof createClient>;
+  if (dbMode() === "d1") return d1Client() as unknown as ReturnType<typeof supabaseAdminClient>;
+  return supabaseAdminClient();
+}
+
+function supabaseAdminClient() {
   const { NEXT_PUBLIC_SUPABASE_URL } = env();
   return createClient(NEXT_PUBLIC_SUPABASE_URL, serverEnv().SUPABASE_SECRET_KEY, {
     auth: { persistSession: false, autoRefreshToken: false },
