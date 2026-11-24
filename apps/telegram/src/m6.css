@@ -43,7 +43,7 @@ body.kob #m6{top:36px}
 .k-logo::before{content:"";position:absolute;left:0;top:-4px;width:12px;height:6px;border-radius:4px 4px 0 0;background:var(--k-brand-d)}
 .k-hdr .tt{font-family:var(--f-d);font-weight:800;font-size:1.25rem;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pill{display:inline-flex;align-items:center;gap:5px;font-size:.7812rem;font-weight:800;padding:5px 10px;border-radius:999px;background:var(--k-card);border:1.5px solid var(--k-line);white-space:nowrap;flex:none;min-height:30px}
-.k-hdr .fanp{max-width:62%;overflow:hidden;text-overflow:ellipsis;display:block;line-height:18px}
+.k-hdr .fanp{max-width:62%;flex:none;overflow:hidden;text-overflow:ellipsis;display:block;line-height:18px}
 .bell{position:relative}.bell i{position:absolute;top:2px;right:4px;width:8px;height:8px;border-radius:50%;background:var(--k-red)}
 .scr{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:12px 12px 18px;display:flex;flex-direction:column;gap:11px;-webkit-overflow-scrolling:touch}
 .scr>*,.qz>*,.sh>*{flex-shrink:0}
@@ -53,7 +53,7 @@ body.kob #m6{top:36px}
 .k-tab svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .h2{font-family:var(--f-d);font-weight:800;font-size:1.125rem;margin:6px 2px 0;display:flex;align-items:baseline;gap:8px}
 .h2 small{font-family:var(--f-b);font-size:.7812rem;color:var(--k-mute);font-weight:700}
-.sm{font-size:.7812rem;color:var(--k-mute);font-weight:700}
+.sm{font-size:.8438rem;color:var(--k-mute);font-weight:700}
 .cd{background:var(--k-card);border:1.5px solid var(--k-line);border-bottom-width:4px;border-radius:var(--rad);padding:11px 12px}
 .row{display:flex;align-items:center;gap:10px;min-width:0;width:100%}
 .row>.tx{min-width:0;flex:1}
@@ -589,3 +589,11 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
 .k-tab{border-radius:26px}
 .tkt,.idc .sd{border:0!important;box-shadow:0 1px 0 var(--k-sh-a2),0 12px 28px -14px var(--k-sh-a)}
 .tkt::before,.tkt::after{border:0!important}
+/* 24.11 kech — ko‘rib chiqish (9 band): tugallangan mavzu yashil (qora emas); kichik rasm — yumaloq taglik;
+   bo‘sh holat matni; sarlavhada fan tanlovi bo‘lsa — sarlavha yashiriladi (faol tab pastda ko‘rinadi); Dars qadamlari bir xil */
+.mn .node:not(.new):not(.cur){--cc:var(--k-grn-d);--tc:var(--k-white);box-shadow:0 6px 0 var(--k-ok)}
+.pt .pi{border-radius:50%}
+.pt b.n.e0{font-size:1.125rem;line-height:1.15;margin-top:18px}
+.k-hdr:has(.fanp) .tt{display:none}.k-hdr:has(.fanp) .fanp{max-width:none;flex:1;min-width:0}
+.stp3 span{background:var(--k-brand-l)!important}
+.dk2:not(.sud){padding:10px 13px}
