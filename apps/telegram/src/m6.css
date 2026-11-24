@@ -3,7 +3,7 @@
    Medal/emoji/chizmalar o‘z rangida (filter bilan bo‘yalmaydi). Variantlar javobdan oldin bir xil rangda. */
 :root{
  --k-lg1:rgba(255,255,255,.84);--k-lg2:rgba(255,255,255,.62);--k-lg3:rgba(255,255,255,.72);--k-lgr1:rgba(255,255,255,.95);--k-lgr2:rgba(255,255,255,.45);--k-lgr3:rgba(255,255,255,.55);--k-lgr4:rgba(255,255,255,.35);--k-lgsp:rgba(255,255,255,.6);--k-lgln:rgba(27,26,23,.12);--k-lgsh:rgba(40,30,0,.38);--k-lgt1:rgba(255,222,110,.96);--k-lgt2:rgba(245,180,0,.92);--k-lgt3:rgba(150,95,0,.25);--k-lgt4:rgba(201,143,0,.6);
- --k-bg:#FFFBF2;--k-card:#FFFFFF;--k-ink:#1B1A17;--k-mute:#615C52;--k-line:#E7E0CF;--k-edge:#D6C9A6;--k-chip:#F1ECDF;--k-white:#FFFFFF;--k-black:#000000;
+ --k-bg:#FFFBF2;--k-card:#FFFFFF;--k-ink:#1B1A17;--k-mute:#615C52;--k-line:#E7E0CF;--k-edge:#D6C9A6;--k-sh-a:rgba(90,60,0,.2);--k-sh-a2:rgba(60,40,0,.05);--k-glow-a:rgba(245,160,0,.55);--k-hero2:#FFD84A;--k-chip:#F1ECDF;--k-white:#FFFFFF;--k-black:#000000;
  --k-brand:#F5B400;--k-brand-d:#C98F00;--k-brand-l:#FFF1C2;--k-brand-ink:#3A2E00;--k-brand-tx:#6A4A00;
  --k-red:#F0483C;--k-red-d:#C22E24;--k-red-l:#FFE2DE;
  --k-grn:#2FB866;--k-grn-d:#1A7A41;--k-grn-l:#DDF5E6;
@@ -91,14 +91,10 @@ body.kob #m6{top:36px}
 .path .st.on{background:var(--k-ink)}
 .path .chest{font-size:1.5rem;line-height:1}
 .walker{position:absolute;bottom:calc(100% - 2px);left:50%;transform:translateX(-50%);pointer-events:none}
-.greet{border-radius:var(--rad);padding:12px 13px;display:flex;flex-direction:column;gap:8px}
-.greet.tong,.greet.kun,.greet.kech{background:linear-gradient(135deg,var(--k-brand-l),var(--k-bg))}
-.greet.tun{background:var(--k-dark);color:var(--k-white)}
-.greet.tun .sm{color:var(--k-dark-tx)}
+.greet{padding:4px 4px 0;margin-top:6px;display:flex;flex-direction:column;gap:8px}
 .greet .hi{display:flex;align-items:center;gap:10px}
-.greet .hi span.e{font-size:2.125rem;line-height:1}
-.greet .hi b{font-family:var(--f-d);font-weight:800;font-size:1.375rem;line-height:1.05;display:block}
-.greet .fact{background:var(--k-wash);border-radius:14px;padding:9px 11px;font-size:.8438rem;font-weight:700;line-height:1.4;display:flex;gap:8px;align-items:flex-start;color:var(--k-ink)}
+.greet .hi b{font-family:var(--f-d);font-weight:800;font-size:1.75rem;line-height:1.05;display:block}
+.greet .fact{background:var(--k-card);box-shadow:0 8px 20px -14px var(--k-sh-a);border-radius:14px;padding:9px 11px;font-size:.8438rem;font-weight:700;line-height:1.4;display:flex;gap:8px;align-items:flex-start;color:var(--k-ink)}
 .greet .fact button{font-size:.9375rem;font-weight:800;margin-left:auto;color:var(--k-ink);min-width:44px;min-height:44px}
 .pt{display:flex!important;flex-direction:column;gap:4px;padding:12px!important;text-align:left!important;min-height:118px;width:100%}
 .pt .duo{display:flex;align-items:center;gap:2px}
@@ -154,7 +150,6 @@ body.kob #m6{top:36px}
 .gauge{position:relative;width:96px;height:56px;flex:none}
 .gauge svg{width:100%;height:100%}
 .post{position:relative;overflow:hidden;border-radius:var(--rad);padding:12px;color:var(--k-white);display:flex!important;flex-direction:column;gap:6px;text-align:left!important;min-height:178px;width:100%;border-bottom:4px solid var(--k-sh)}
-.post.d{background:linear-gradient(160deg,var(--k-dark3),var(--k-ink))}
 .post.b{background:var(--k-brand);color:var(--k-ink)}
 .post .vs{display:flex;align-items:center;justify-content:center;gap:6px;margin:4px 0}
 .post .vs i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:.8125rem;color:var(--k-ink);border:2.5px solid var(--k-white);background:var(--k-brand)}
@@ -543,7 +538,6 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
 .bx span img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
 .shop button span img{width:56px;height:56px;object-fit:cover;border-radius:14px;display:block}
 .r17b{height:118px;border-radius:var(--rad);background:center/cover no-repeat var(--k-chip);border:1.5px solid var(--k-line);flex-shrink:0}
-.dk2.sud{background-image:linear-gradient(color-mix(in srgb,var(--k-dark) 86%,transparent),color-mix(in srgb,var(--k-dark) 62%,transparent)),url(r17/b-musobaqa.webp);background-size:cover;background-position:center}
 .book{background:linear-gradient(180deg,color-mix(in srgb,var(--cc) 10%,transparent) 20%,color-mix(in srgb,var(--k-dark) 88%,transparent) 78%),var(--im) center/cover no-repeat,var(--cc)}   /* 17.11: fan muqovasi kitob kartasida (muqova/<fan>.webp); rasm bo'lmasa — avvalgi rang */
 .book.dk{color:var(--k-white)}.book.dk .pg{background:var(--k-wh35)}.book.dk .pg i{background:var(--k-white)}
 /* 17.11: mavzu oynasi — tepada mavzu rasmi (tm/), savol turlarida 3D ikonkalar (img/ty-*.webp) */
@@ -552,10 +546,6 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
 .tyc button span.e img{width:46px;height:46px;border-radius:13px;display:block}
 .tyc .mix span.e img{width:48px;height:48px}
 /* 17.11: Bosh — salom kartasi vaqtga mos sahna (img/g-*), Juft seriya va Haftalik o'rin kartalarida 3D rasm */
-.greet.im{position:relative;overflow:hidden;min-height:158px;justify-content:space-between;background:linear-gradient(90deg,color-mix(in srgb,var(--k-bg) 94%,transparent) 40%,transparent 72%),var(--im) right center/cover no-repeat,var(--k-brand-l)}
-.greet.im.tun{background:linear-gradient(90deg,color-mix(in srgb,var(--k-dark) 94%,transparent) 40%,transparent 72%),var(--im) right center/cover no-repeat,var(--k-dark)}
-.greet.im .hi{max-width:58%}
-.greet.im .fact{background:color-mix(in srgb,var(--k-white) 92%,transparent)}
 .pt.pim{position:relative;overflow:hidden}
 .pt .pi{position:absolute;right:6px;top:6px;width:50px;height:50px;border-radius:14px;background:var(--im) center/cover no-repeat;opacity:.95;pointer-events:none}
 .pt .pi.md{border-radius:50%}
@@ -572,8 +562,32 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
 .pill.ltb{padding:5px 9px;font-size:1rem}
 .pill.ltb[aria-checked="true"]{background:var(--k-brand);border-color:var(--k-ink)}
 
-/* 24.11 (4-poll): «Kunlik serial» — krem karta, mascot rasmi qoladi (tungi fon, chiroq, qoraytirish olib tashlandi) */
-.ser{background:var(--k-brand-l);color:var(--k-ink);border:1.5px solid var(--k-edge);border-bottom-width:4px;box-shadow:none}
-.ser .k{color:var(--k-brand-tx)}
-.ser .eps i{background:color-mix(in srgb,var(--k-ink) 14%,transparent)}
+/* ===== 24.11 kech — «A · Yumshoq 3D» uslubi (namuna docs/wow/a.html, 4-poll). Faqat shu blok uslubni belgilaydi:
+   oq kartalar, katta yumaloq burchak, ramka yo‘q — yumshoq soya; sariq faqat asosiy kartada, qizil faqat o‘yin/jonli belgida;
+   rangni 3D rasm beradi. Katta qora karta faqat Premium. ===== */
+#m6{--rad:24px}
+.cd,.mk,.shc,.post,.ser,.dk2.sud,.bnr{border:0!important;border-radius:var(--rad);box-shadow:0 1px 0 var(--k-sh-a2),0 12px 28px -14px var(--k-sh-a)}
+.cd,.mk,.post,.ser,.dk2.sud,.bnr{background:var(--k-card)!important;color:var(--k-ink)}
+.hero{border:0;border-radius:28px;background:linear-gradient(150deg,var(--k-hero2),var(--k-brand) 70%);box-shadow:0 18px 34px -16px var(--k-glow-a)}
+.btn{border-radius:18px}
+/* serial — oq karta, qizil «jonli» yorliq */
+.ser .k{color:var(--k-red-d)}
+.ser .eps i{background:var(--k-chip)}.ser .eps i.on{background:var(--k-red)}
 .ser .go3{background:var(--k-brand);border-bottom:3px solid var(--k-brand-d)}
+/* o‘yinlar — oq karta; Duel qizil belgi, Blits sariq chaqmoq */
+.post small{color:var(--k-mute)}
+.post.d small:first-child{color:var(--k-red-d)}.post.d .vs i{border-color:var(--k-red)}.post.d .vs i.w{background:var(--k-chip)}
+.post.b .bolt{color:var(--k-brand)}
+.post .gox{background:var(--k-brand);border-bottom:3px solid var(--k-brand-d)}
+.post.d .gox{background:var(--k-red);color:var(--k-white);border-bottom-color:var(--k-red-d)}
+/* Sud zali — oq karta, rasm xira; yangiliklar — oq */
+.dk2.sud{background-image:linear-gradient(color-mix(in srgb,var(--k-card) 88%,transparent),color-mix(in srgb,var(--k-card) 70%,transparent)),url(r17/b-musobaqa.webp)!important;background-size:cover!important}
+.dk2.sud .sm{color:var(--k-mute)}
+.dk2.sud .gold{background:none;-webkit-text-fill-color:var(--k-red-d);color:var(--k-red-d)}
+.dk2.sud .btn.dkb{background:var(--k-chip)!important;color:var(--k-ink)!important;border:0!important}
+.bnr .dots i{background:var(--k-line)}
+.sto .face{background:var(--k-brand-l);color:var(--k-ink)}
+/* suzuvchi menyu: faol tab — sariq kapsula */
+.k-tab{border-radius:26px}
+.tkt,.idc .sd{border:0!important;box-shadow:0 1px 0 var(--k-sh-a2),0 12px 28px -14px var(--k-sh-a)}
+.tkt::before,.tkt::after{border:0!important}

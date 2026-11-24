@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=375"><title>B · Papka</title>
+<link rel="stylesheet" href="_base.css">
+<style>
+body{background:#F7F2E6;color:#1B1A17}
+.hd{display:flex;align-items:center;gap:8px;padding:16px 16px 4px}.hd .t{font-size:22px;flex:1}
+.chip{background:#fff;border-radius:10px;padding:6px 10px;font-weight:800;font-size:13px;border:1.5px solid #E5DCC6}
+.wrap{padding:22px 14px 12px;display:flex;flex-direction:column;gap:26px}
+/* papka: tepada yorliq, tana — qog'oz */
+.fd{position:relative;background:#fff;border-radius:4px 20px 20px 20px;padding:16px;box-shadow:0 10px 24px -16px rgba(70,50,0,.35)}
+.fd::before{content:attr(data-l);position:absolute;left:0;top:-22px;height:24px;padding:4px 14px 0;border-radius:12px 12px 0 0;background:inherit;font-size:11px;font-weight:800;letter-spacing:.1em}
+.fd.y{background:#FFD23F}.fd.y::before{background:#FFD23F;color:#5A3E00}
+.fd.r::before{color:#C22E24}.fd.k::before{color:#6B6356}
+.hero h2{font-size:34px;line-height:1}.hero .m{position:absolute;right:8px;top:-40px;width:128px;filter:drop-shadow(0 10px 10px rgba(90,60,0,.25))}
+.prog{display:flex;align-items:center;gap:10px;margin:14px 0 12px;font-weight:800;font-size:13px}.prog div{flex:1;height:10px;border-radius:10px;background:rgba(255,255,255,.6)}.prog div i{display:block;width:30%;height:100%;border-radius:10px;background:#1B1A17}
+.btn{display:block;text-align:center;font-family:D;font-weight:800;font-size:17px;padding:13px;border-radius:14px;background:#fff;border:1.5px solid #1B1A17;box-shadow:0 3px 0 #1B1A17}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.two .fd{min-height:118px}.two img{position:absolute;right:10px;top:12px;width:48px}.two b{display:block;font-size:28px;margin-top:20px}.two span{font-size:12.5px;font-weight:700;color:#6B6356}
+.stamp{position:absolute;right:14px;top:12px;transform:rotate(-8deg);border:2px solid #C22E24;color:#C22E24;font-weight:800;font-size:11px;letter-spacing:.12em;padding:2px 7px;border-radius:6px}
+.ser{display:flex;gap:12px;align-items:center}.ser img{width:92px}.ser b{font-size:22px;display:block}
+.row{display:flex;align-items:center;gap:12px}.row img{width:52px}.go{margin-left:auto;background:#F0483C;color:#fff;font-weight:800;border-radius:12px;padding:9px 14px;font-size:14px}
+.tab{background:#fff;border-top:1.5px solid #E5DCC6}.tab b.on{background:#FFD23F}.tab i{background:#1B1A17;mask:radial-gradient(circle,#000 55%,transparent 56%)}
+</style>
+<div class="ph">
+<div class="hd"><img src="../img/l-doyse.webp" width="30"><span class="t f-d">Doyse</span><span class="chip">🪙 120</span><span class="chip">🔥 4</span></div>
+<div class="wrap">
+ <div class="fd y hero" data-l="BUGUNGI VAZIFA"><img class="m" src="../img/dz-salom.webp"><h2 class="f-d">10 savol</h2><div style="font-weight:700;font-size:13px">≈ 6 daqiqa · aralash</div>
+  <div class="prog"><div><i></i></div>3/10</div><a class="btn">▶ Davom etish</a></div>
+ <div class="two">
+  <div class="fd k" data-l="SERIYA"><img src="../img/g-juft.webp" style="border-radius:12px"><b class="f-d">0 kun</b><span>Do‘st toping →</span></div>
+  <div class="fd k" data-l="REYTING"><img src="../r17/n-top3.webp"><b class="f-d">—</b><span>Mashq qiling →</span></div>
+ </div>
+ <div class="fd r ser" data-l="KUNLIK SERIAL"><span class="stamp">YANGI</span><img src="../img/dz-yozadi.webp"><div><span style="font-size:12px;font-weight:800;color:#6B6356">1-QISM</span><b class="f-d">Tungi ariza</b><span style="font-size:13px;font-weight:700">Davom etish →</span></div></div>
+ <div class="fd r row" data-l="O‘YIN"><img src="../r17/n-duel.webp"><div><b class="f-d" style="font-size:18px;display:block">Duel 1 ga 1</b><span style="font-size:12.5px;font-weight:700;color:#6B6356">3 kishi kutyapti</span></div><span class="go">O‘ynash</span></div>
+</div></div>
+<nav class="tab"><b class="on"><i></i>Bosh</b><b><i></i>Mashq</b><b><i></i>DOYSE</b><b><i></i>Dars</b><b><i></i>Profil</b></nav>
