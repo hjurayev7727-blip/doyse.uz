@@ -110,7 +110,7 @@ const ic=(n,c)=>'<svg class="i'+(c?' '+c:'')+'" viewBox="0 0 24 24" aria-hidden=
 
 /* ---------- holat ---------- */
 const S={tab:0,H:null,T:null,nz:null,tl:null,news:[],near:null,sud:null,grp:undefined,ml:null,cal:null,fr:null,st:null,hub:undefined,live:'',fans:LSG('fans')||null,
- tp:LSG('tp')||{},diag:LSG('diag'),blits:LSG('blits')||0,seen:LSG('seen')||[],fact:0,cyr:LSG('cyr')===1,lite:LSG('lite')===1,sub:null,mounted:false};
+ tp:LSG('tp')||{},diag:LSG('diag'),blits:LSG('blits')||0,seen:LSG('seen')||[],cyr:LSG('cyr')===1,lite:LSG('lite')===1,sub:null,mounted:false};
 const fanId=()=>(S.H&&S.H.fan)||me().fan||'jh';   // talaba o‘z (joriy) fanida ishlaydi; boshqa fan — javon orqali (fan.use / fan.join)
 const tier=()=>(S.T&&S.T.tier)||(S.H&&S.H.prem?'pro':'free');
 const pro=()=>tier()!=='free',vip=()=>tier()==='vip';
@@ -173,18 +173,16 @@ function back(){if(R.querySelector('.sv'))return A.sclose();if(R.querySelector('
 const shh=(n,cls,t,s)=>'<div class="shh">'+(n?'<span class="ic '+cls+'" aria-hidden="true">'+(I[n]?ic(n):n)+'</span>':'')+'<div class="tx"><h3>'+t+'</h3>'+(s?'<span class="sm">'+s+'</span>':'')+'</div><button type="button" class="k-x" data-a="close" aria-label="Yopish">×</button></div>';
 
 /* ---------- Bosh ---------- */
-const FACTS=['JK 4-m. 2-q.: hech kim sud hukmisiz jinoyatda aybli deb topilmaydi.','JK 8-m. 2-q.: hech kim aynan bitta jinoyat uchun ikki marta javobgarlikka tortilmaydi.','JK 5-m.: ijtimoiy mavqe va kelib chiqish qonun oldidagi tenglikka ta’sir qilmaydi.','JK 7-m. 1-q.: jazo jismoniy azob berish yoki qadr-qimmatni kamsitishni maqsad qilmaydi.'];
 const WD=['Yakshanba','Dushanba','Seshanba','Chorshanba','Payshanba','Juma','Shanba'],MO=['yanvar','fevral','mart','aprel','may','iyun','iyul','avgust','sentabr','oktabr','noyabr','dekabr'];
 const tm=t=>{const d=new Date(t);return WD[d.getDay()]+' '+pad(d.getHours())+':'+pad(d.getMinutes())};
-function facts(){if(fanId()==='jh')return FACTS;return (S.dtq||[]).map(q=>String(q.e||'').split(/\.\s/)[0]).filter(x=>x.length>20&&x.length<200)}
 const DTC=10;   // Bugungi vazifa sandig‘i — v33.mjs COIN.dt
 // «▲ N o‘rin bu hafta»: shu haftada shu qurilmada birinchi ko‘rilgan o‘ringa nisbatan (shortcut: server haftalik o‘rin tarixini saqlamaydi — kerak bo‘lsa m6.near ga qo‘shiladi)
 function upW(NR){if(!NR||!NR.place||!NR.week)return 0;let b=LSG('wk');if(!b||b.w!==NR.week){b={w:NR.week,p:NR.place};LSS('wk',b)}return Math.max(0,b.p-NR.place)}
 function vBosh(){const H=S.H;if(!H)return skel(4);if(NE.home)return netE('home',NE.home);
- const hr=new Date().getHours(),tz=hr>=5&&hr<11?'Xayrli tong':hr<17?'Xayrli kun':hr<21?'Xayrli kech':'Xayrli tun',d=new Date(),F=facts();
+ const hr=new Date().getHours(),tz=hr>=5&&hr<11?'Xayrli tong':hr<17?'Xayrli kun':hr<21?'Xayrli kech':'Xayrli tun',d=new Date();
  const dt=H.dt||{},N=dt.n||10,n=dt.done?N:Math.min(N,dt.answered||0),done=!!dt.done,st=H.streak||{};
  let h='<div class="greet"><div class="hi"><div><b>'+tz+', '+E(firstName())+'</b><span class="sm">'+WD[d.getDay()]+', '+d.getDate()+'-'+MO[d.getMonth()]+'</span></div></div>'+
-  (F.length?'<div class="fact">'+ic('bulb')+'<span><b style="font-weight:800">Kun fakti.</b> '+E(F[S.fact%F.length])+'</span>'+(F.length>1?'<button type="button" data-a="fact" aria-label="Boshqa fakt">↻</button>':'')+'</div>':'')+'</div>';
+  '</div>';
  h+='<div class="hero"><div class="row" style="align-items:flex-start"><div class="tx"><div class="k">Bugungi vazifa</div><div class="big">'+(done?'Bajarildi ✓':N+' savol')+'</div><div class="sm">'+(done?'Ertaga yangi yo‘l · '+(dt.right!=null?dt.right+' / '+N+' to‘g‘ri':''):'≈ '+Math.max(2,Math.round(N*0.6))+' daqiqa · aralash mavzulardan')+'</div></div>'+(st.streak?'<span class="pill">'+ic('fire')+' '+st.streak+' kun</span>':'')+'</div>'+
   '<div class="path" role="img" aria-label="Bugungi yo‘l: '+n+' / '+N+'">'+Array.from({length:N},(_,k)=>'<span class="stw"><i class="st'+(k<n?' on':'')+'"></i>'+(k===n&&!done?'<span class="walker">'+XH('salom',40)+'</span>':'')+'</span>').join('')+'<span class="stw"><span class="chest" aria-hidden="true">'+(done?ic('coin'):ic('gift'))+'</span>'+(done?'<span class="walker">'+XH('golib',40)+'</span>':'')+'</span></div>'+
   '<div class="row sm" style="justify-content:space-between;font-weight:800"><span>'+n+' / '+N+'</span><span>'+(done?'✓':'+'+DTC+' 🪙')+'</span></div><button type="button" class="btn'+(done?' wh':'')+'" data-a="'+(done?'nextstep':'daily')+'">'+(done?nextLbl():n?'▶ Davom etish':'▶ Boshlash')+'</button></div>';
@@ -595,7 +593,6 @@ const A={
  daily:e=>busy(e,startDaily),
  retry:e=>{const k=e.dataset.k;delete NE[k];if(k==='home'||k==='tl')return refresh();delete LZ[k];render(1)},
  nextstep:e=>{if(nextStep()[0]==='serial')return A.serial(e);const T=topics();S.tab=1;render();SCR.scrollTop=0;if(T.length)topicSheet(Math.max(0,T.findIndex(t=>t.p<60)))},
- fact:()=>{S.fact++;render(1)},
  juft:()=>{const P=S.H&&S.H.pair;sheet(shh('fire','g','Juft seriya','Do‘st bilan birga har kuni')+(P?'<div class="emp" style="padding:8px">'+XDs('golib',90)+'<b>'+E(P.name)+' bilan · '+(P.n||0)+' kun</b><span class="sm">Ikkalangiz bugungi vazifani bajarsangiz — seriya o‘sadi.'+(P.me?' Siz bugun bajardingiz ✓':'')+(P.them?' Sherigingiz bajardi ✓':'')+'</span></div><button type="button" class="btn wh" data-a="pairleave">Juftlikni bekor qilish</button>':'<div class="emp" style="padding:8px">'+XDs('oylayapti',90)+'<b>Hali juftingiz yo‘q</b><span class="sm">Do‘stingizga havola yuboring. U qo‘shilgach, ikkalangiz bugungi vazifani bajarsangiz — seriya o‘sadi.</span></div><button type="button" class="btn yl" data-a="invite">Do‘stni taklif qilish</button>'))},
  invite:e=>busy(e,async()=>{const r=await call('pair.invite',{});if(r&&r.url){closeSheet();share(r.url,'DOYSE’da juft seriya boshlaymiz! 🔥')}else toast(errT(r))}),
  pairleave:e=>busy(e,async()=>{const r=await call('pair.leave',{});closeSheet();toast(r&&r.ok?'Juftlik bekor qilindi':errT(r));refresh()}),
@@ -692,7 +689,6 @@ function lazy(){const once=(k,f)=>{if(LZ[k])return;LZ[k]=1;f().then(e=>{if(e)NE[
  if(S.tab===3)once('dars',async()=>{const [t,ml]=await Promise.all([call('teams',{gr:me().sgr||me().gr}),pro()?call('m6.ml.list',{}):null]);S.live=t&&t.ok&&t.live&&String(typeof ld==='function'?ld('leftRoom',''):'')!==t.live?t.live:'';S.ml=ml&&ml.ok?ml.list:[]});
  if(S.tab===1)once('dn',async()=>{const r=await call('m6.duel.n',{});S.dn=r&&r.ok?r.n:0});
  if(S.tab===4)once('prof',async()=>{const t=tgw(),[c,f,s,hb]=await Promise.all([call('m6.cal',{}),call('m6.fr',{}),call('me.stats',{}),t&&t.initData&&!t.web?call('hub.me',{init:t.initData}):null]);if(bad(c)&&bad(f)&&bad(s))return 1;S.cal=c&&c.ok?c:{days:[]};S.fr=f&&f.ok?f.list||[]:[];S.st=s&&!s.err?s:{badges:[]};S.hub=hb&&hb.ok?hb.hub:null});
- if(S.tab===0&&fanId()!=='jh')once('dtq',async()=>{const r=await call('dt.get',{});if(r&&r.ok)S.dtq=r.qs});
 }
 // xato bloki: bo‘sh holat yoki 0 qiymatlar o‘rniga — sababi va «Qayta urinish» (e — server xato kodi; yo‘q/1/'net' — tarmoq)
 const netE=(k,e)=>'<div class="emp" role="alert" style="padding:8px">'+ic('globe')+'<span class="sm">'+(e&&e!==1&&e!=='net'?errT({err:e}):'Internet sekin — ma’lumot yuklanmadi.')+'</span><button type="button" class="btn wh sm2" data-a="retry" data-k="'+k+'">Qayta urinish</button></div>';

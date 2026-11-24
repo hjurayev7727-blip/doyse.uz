@@ -94,8 +94,6 @@ body.kob #m6{top:36px}
 .greet{padding:4px 4px 0;margin-top:6px;display:flex;flex-direction:column;gap:8px}
 .greet .hi{display:flex;align-items:center;gap:10px}
 .greet .hi b{font-family:var(--f-d);font-weight:800;font-size:1.75rem;line-height:1.05;display:block}
-.greet .fact{background:var(--k-card);box-shadow:0 8px 20px -14px var(--k-sh-a);border-radius:14px;padding:9px 11px;font-size:.8438rem;font-weight:700;line-height:1.4;display:flex;gap:8px;align-items:flex-start;color:var(--k-ink)}
-.greet .fact button{font-size:.9375rem;font-weight:800;margin-left:auto;color:var(--k-ink);min-width:44px;min-height:44px}
 .pt{display:flex!important;flex-direction:column;gap:4px;padding:12px!important;text-align:left!important;min-height:118px;width:100%}
 .pt .duo{display:flex;align-items:center;gap:2px}
 .pt .duo i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:.75rem;border:2px solid var(--k-ink);background:var(--k-brand)}
