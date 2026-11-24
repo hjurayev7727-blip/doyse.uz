@@ -231,8 +231,8 @@ for key, src_ in OUT.items():
     tmp.unlink()
     if ext == 'js':
         (MAPD / (nom + '.tmp.js.map')).rename(MAPD / (NAMES[key] + '.map'))
-# yuklovchi: sessiya (yoki Telegram tg_init) bo'lsa — to'liq bundle, aks holda mehmon bundle'i. CSP inline skriptni taqiqlaydi — alohida fayl
-yk = "(function(){var t=null;try{var q=new URLSearchParams(location.search),g=q.get('tgi');if(g){sessionStorage.setItem('tg_init',g);q.delete('tgi');history.replaceState(null,'',location.pathname+(q+''?'?'+q:'')+location.hash)}}catch(e){}try{var hh=location.hash,i=hh.indexOf('tgWebAppData=');if(i>=0){var v=hh.slice(i+13).split('&')[0];sessionStorage.setItem('tg_init',decodeURIComponent(v));var go=(new URLSearchParams(location.search).get('go')||'').replace(/[^a-z0-9]/g,'');if(go)localStorage.setItem('dy_keyin','#/'+go);else localStorage.removeItem('dy_keyin');history.replaceState(null,'',location.pathname+location.search+'#/'+(go||''))}}catch(e){}try{t=localStorage.getItem('dy_web')||sessionStorage.getItem('tg_init')}catch(e){}if(!t&&/^#\/(fanlar|talaba|doyse|darslar|abituriyent|milliy|daraja|kurs|akademiya|ekspert|ustoz)(\/|\?|$)/.test(location.hash))t=1;var s=document.createElement('script');s.src='/'+(t?'%s':'%s');document.head.appendChild(s)})();\n" % (NAMES['js'], NAMES['mjs'])
+# yuklovchi (manba: ldr.js): telefon → mini.doyse.uz (25.11); sessiya (yoki Telegram tg_init) bo'lsa — to'liq bundle, aks holda mehmon bundle'i
+yk = (H / 'ldr.js').read_text().replace('__TOLIQ__', NAMES['js']).replace('__MEHMON__', NAMES['mjs'])
 NAMES['yk'] = 'ldr.%s.js' % hashlib.md5(yk.encode()).hexdigest()[:10]   # 18.11 hotfix: doyse.uz/y* ni boshqa Cloudflare worker ushlaydi (404 «Not found») — yuklovchi nomi «y» bilan boshlanmasin
 (S / NAMES['yk']).write_text(yk)
 TITLE = 'Doyse.uz — yuristlar uchun ta’lim platformasi'   # egasi qarori 16.11; st11.js heroT11 bilan bir xil
