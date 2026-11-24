@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 vi.mock("@/lib/supabase/server", () => ({ createSupabaseAdmin: () => ({}) }));
 
-import { CHANNEL_FOOTER, withFooter } from "@/lib/channel";
+import { CHANNEL_BUTTONS, CHANNEL_FOOTER, stripSignature, withFooter } from "@/lib/channel";
 
 describe("kanal pastki qatori", () => {
   it("eski imzoni olib, 5 havolani qo'shadi", () => {
@@ -20,5 +20,21 @@ describe("kanal pastki qatori", () => {
     const long = "x".repeat(1000);
     expect(withFooter(long)).toBe(long);
     expect(withFooter(long, 4096)).toContain(CHANNEL_FOOTER);
+  });
+});
+
+describe("kanal tugmalari (8-poll 24.11)", () => {
+  it("bitta qatorda 3 tugma: DOYSE bot, doyse.uz, sultonjuraev.uz", () => {
+    expect(CHANNEL_BUTTONS).toHaveLength(1);
+    expect(CHANNEL_BUTTONS[0].map((b) => b.url)).toEqual([
+      "https://t.me/doyse_uz_bot?startapp=src_kanal", "https://doyse.uz", "https://sultonjuraev.uz",
+    ]);
+  });
+  it("kanal matni: imzo olinadi, havola qatori qo'shilmaydi", () => {
+    expect(stripSignature("Matn\n\n⚖️ Sulton Juraev")).toBe("Matn");
+  });
+  it("eski yo'q kanal havolasi qolmagan", () => {
+    expect(CHANNEL_FOOTER).not.toContain("t.me/huquq_juraev\"");
+    expect(CHANNEL_FOOTER).toContain("t.me/huquq_jurayev");
   });
 });
