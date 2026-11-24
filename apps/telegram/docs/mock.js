@@ -5,7 +5,9 @@
   try {
     localStorage.clear();
     const s = (k, v) => localStorage.setItem('dy_' + k, JSON.stringify(v));
-    s('me', ME); s('owner', 'demo00000000000'); s('intro6', 1); s('ob33', 1); s('news20', 1); s('news21', 1); s('pinAsk', 1); s('chnSub', '1'); s('tgNudge', Date.now());
+    if (!/[?&]guest=1/.test(location.search)) { s('me', ME); s('owner', 'demo00000000000'); } s('intro6', 1); s('ob33', 1); s('news20', 1); s('news21', 1); s('pinAsk', 1); s('chnSub', '1'); s('tgNudge', Date.now());
+    localStorage.setItem('m6_lite', '0'); // sekin telefon so'rovi suratga tushmasin
+    if (!/[?&]guest=1/.test(location.search)) localStorage.setItem('dy_web', 'w'.repeat(32)); // 25.11: brauzer yo'li (ws:<token>); ?guest=1 — kirish ekrani
   } catch (e) {}
   window.__API = [];
   const R = { 'tg.auth': { ok: true, stok: 'demo', gr: '103', name: ME.name }, teams: { ok: true, teams: ['BAYT', 'LOGOS', 'SIGMA'] },
@@ -22,6 +24,25 @@
       return { ok: 1, me: 'b', st, a: { name: 'Karimov Aziz', n: 2, s: 1 }, b: st === 'wait' ? null : { name: ME.name, n: 0, s: 0 }, t0, now: Date.now(), per: 12, n: 10,
         qs: st === 'run' ? qs : undefined, res: st === 'end' ? { a: 6, b: 8, win: 'b' } : undefined };
     } };
+  // 25.11: «Milliy sertifikat» rejimi (?rejim=sert). ?ap=0 — A+ a'zosi emas (bugungi qadam, reyting va guruh yo'q)
+  const AP0 = /[?&]ap=0/.test(location.search);
+  const QL = [[1, 'Davlat va huquq nazariyasi asoslari', 1, 60], [2, 'Huquqiy davlat tushunchasi', 1, 42], [3, 'O‘zbekiston Respublikasi Konstitutsiyasi', 2, 120], [4, 'Saylov kodeksi', 2, 38], [5, 'Fuqarolik kodeksi (umumiy qism)', 3, 74], [6, 'Jinoyat kodeksi (umumiy qism)', 3, 3]];
+  const SQ = i => ({ q: 'Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi qanday davlat hisoblanadi?', o: ['Suveren demokratik respublika', 'Monarxiya', 'Federativ davlat', 'Konfederatsiya'], c: 0, e: 'Konstitutsiyaning 1-moddasi.', s: 'Konstitutsiya 1-m.' });
+  Object.assign(R, {
+    'sert.home': { ok: 1, kirgan: 1, rasmiy: { y1: 32, y2: 3, o: 10, vaqt: 5400 }, bestRasmiy: 64,
+      qonunlar: QL.map(([n, nom, bolim, k]) => ({ id: 'q' + n, n, nom, bolim, soni: { y1: k, y2: 0, o: 0 }, best: n === 3 ? 80 : null })) },
+    'sert.set': { ok: 1, qonun: 'q3', title: 'O‘zbekiston Respublikasi Konstitutsiyasi', q: Array.from({ length: 10 }, (_, i) => SQ(i)), p: [], t: [], w: [] },
+    'sert.test': b => ({ ok: 1, id: 'T1', vaqt: b.tur === 'rasmiy' ? 5400 : 1080, title: b.tur === 'rasmiy' ? 'Rasmiy formatdagi sinov' : 'O‘zbekiston Respublikasi Konstitutsiyasi',
+      savollar: [0, 1, 2].map(i => ({ tur: 'y1', q: SQ(i).q, o: SQ(i).o })).concat([{ tur: 'o', q: 'Konstitutsiya qaysi yili qabul qilingan?' }]) }),
+    'sert.finish': { ok: 1, togri: 3, jami: 4, tur: { y1: { togri: 3, jami: 3 }, o: { togri: 0, jami: 1 } }, res: [{ i: 3, ok: 0, tur: 'o', sizniki: '1991', javob: '1992', e: '1992-yil 8-dekabrda qabul qilingan.', s: 'Konstitutsiya' }] },
+    'web.login.init': { ok: 1, token: 'w'.repeat(32), name: ME.name }, 'web.login.start': { ok: 1, code: 'abc123', k: 'k1', num: 37, bot: 'doyse_uz_bot' }, 'web.login.poll': { ok: 1, wait: 1 },
+    'web.aplus': b => AP0 ? { err: 'none' } : ({
+      home: { ok: true, days_left: 47, plan: { steps: [{ key: 'daily', title: 'Kunlik test', detail: '20 savol · 15 daqiqa', done: true }, { key: 'variant', title: '3-variant (sinov imtihoni)', detail: 'Rasmiy format · 90 daqiqa', done: false }, { key: 'review', title: 'Xatolar ustida ishlash', detail: '12 ta savol', done: false }] } },
+      rating: { ok: true, list: [['Karimov Aziz', 'Toshkent', 182], ['Rahimova Malika', 'Samarqand', 176], [ME.name, 'Toshkent', 171, 1], ['Yusupov Bekzod', 'Andijon', 160]].map(([name, region, score, me], k) => ({ rank: k + 1, name, region, score, is_me: !!me })) },
+      'dars.home': { ok: true, exam_days: 47, student: { group: { name: 'GIPER' }, my_place: 3, current: 1, is_today: true, current_label: '25-noyabr', topic: 'Konstitutsiyaviy tuzum asoslari',
+        steps: [{ title: 'Materialni o‘qish', sub: '15 bet', state: 'done' }, { title: 'Test', sub: '20 savol', state: 'open' }, { title: 'Jonli quiz', sub: '20:00 da', state: '' }] } },
+    })[b.x] || { err: 'x' },
+  });
   const T0 = Date.now();
   const real = window.fetch;
   window.fetch = async (u, o) => {

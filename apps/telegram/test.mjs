@@ -201,4 +201,24 @@ for (const [a, b] of M6P) {
   for (const q of ['?room=ABC&sp=r_ABC', '?duel=D1&sp=duel_D1', '?hub=daily', '?ko=1', '?cert=1', '?cert=1&print=1']) assert.equal(m6(q, ''), true, q + ' — m6');
   for (const q of ['?dk=AB', '?room=ABC&eski=1']) assert.equal(m6(q, ''), false, q + ' — eski oqim');
 }
+// 10. Ikki rejim (25.11, TELEFON-BITTA-ILOVA): havola → bot → saqlangan tanlov → «fan»
+{
+  const ctx = vm.createContext({ URLSearchParams });
+  vm.runInContext(fs.readFileSync(path.join(DIST, 'm6.js'), 'utf8'), ctx);
+  const md = ctx.m6mode;
+  assert.equal(md('?rejim=sert', { tg: 1 }), 'sert', '?rejim=sert — DOYSE botda ham sertifikat');
+  assert.equal(md('?rejim=fan', { tg: 1, ap: 1 }), 'fan', '?rejim=fan — A+ botda ham fanlar');
+  assert.equal(md('?sp=sert', { tg: 1 }), 'sert', 'startapp=sert');
+  assert.equal(md('?sp=aplus_x1', {}), 'sert', 'startapp=aplus_…');
+  assert.equal(md('?sp=doyse', { tg: 1, ap: 1 }), 'fan', 'startapp=doyse');
+  assert.equal(md('', { tg: 1, ap: 1 }), 'sert', 'A+ bot ochdi — Milliy sertifikat');
+  assert.equal(md('', { tg: 1, ls: 'sert' }), 'fan', 'DOYSE bot ochdi — Yuridik fanlar (saqlangan tanlovdan ustun)');
+  assert.equal(md('', { ls: 'sert' }), 'sert', 'brauzer: oxirgi tanlov eslab qolinadi');
+  assert.equal(md('', { ls: 'xyz' }), 'fan', 'noto‘g‘ri saqlangan qiymat — fan');
+  assert.equal(md('?hub=daily&sp=hub_daily', { ls: 'sert' }), 'sert', 'hub havolasi rejimni o‘zgartirmaydi');
+  assert.equal(ctx.m6route('?sp=sert'), null, 'startapp=sert — bo‘lim havolasi emas');
+  const js = fs.readFileSync(path.join(HERE, 'src/m6.js'), 'utf8');
+  assert.match(js, /\[sxBosh,sxMashq,sxDoyse,sxDars,vProfil\]/, 'sertifikat rejimida menyu o‘sha 5 bo‘lim, Profil umumiy');
+  assert.match(js, /\[\['sert','Milliy sertifikat'\],\['fan','Yuridik fanlar'\]\]/, 'sarlavhada almashtirgich');
+}
 console.log('✅ telegram: %d fayl, inline CSS tokenlarda, %d juft AA, m6: %d juft AA, kirill/havola/tarif/statik testlari', refs.length, PAIRS.length, M6P.length);

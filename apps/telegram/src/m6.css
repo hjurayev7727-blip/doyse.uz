@@ -172,7 +172,7 @@ body.kob #m6{top:36px}
 .ov .top{display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top,0px)) 14px 10px;border-bottom:1px solid var(--k-line)}
 .ov .top b{font-family:var(--f-d);font-weight:800;font-size:1.1875rem;flex:1}
 .k-x{width:44px;height:44px;border-radius:12px;background:var(--k-chip)!important;display:grid!important;place-items:center;font-family:system-ui,sans-serif;font-weight:300;font-size:1.625rem;line-height:1;flex:none}
-.dim{position:absolute;inset:0;z-index:30;background:var(--k-shade);display:flex;align-items:flex-end}
+#m6 .dim{position:absolute;inset:0;z-index:30;background:var(--k-shade);display:flex;align-items:flex-end}   /* 25.11: #m6 ichida — eski onboarding/kirish ekranidagi .dim (xira matn) qora qatlamga aylanmasin */
 .sh{width:100%;max-height:88%;overflow-y:auto;background:var(--k-bg);border-radius:26px 26px 0 0;padding:8px 14px calc(18px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:11px;animation:k-up .22s ease-out}
 .sh::before{content:"";align-self:center;width:42px;height:5px;border-radius:5px;background:var(--k-line);margin-bottom:2px}
 @keyframes k-up{from{transform:translateY(30px);opacity:.4}}
@@ -626,3 +626,27 @@ body.k-certp{margin:0;background:var(--k-white);color:var(--k-ink)}
 .k-cert .s{font-size:1.125rem;line-height:1.6;max-width:200mm}
 .k-cert .f{margin-top:26px;font-size:.8125rem;color:var(--k-mute)}
 .k-cert.no{width:auto;height:auto;border:0;font-family:system-ui,sans-serif}
+/* 25.11: ikki rejim (TELEFON-BITTA-ILOVA) — sarlavhada «Milliy sertifikat | Yuridik fanlar» almashtirgichi; «Milliy sertifikat» ekranlari (sx*) — «A · Yumshoq 3D» */
+.k-hdr{flex-wrap:wrap}
+.k-mode{flex-basis:100%;display:flex;gap:4px;margin-top:6px;padding:3px;border-radius:15px;background:var(--k-chip)}
+.k-mode button{flex:1;min-height:40px;border-radius:12px;text-align:center!important;font-weight:800;font-size:.8125rem;color:var(--k-mute)}
+.k-mode button[aria-checked="true"]{background:var(--k-card);color:var(--k-ink);box-shadow:0 1px 0 var(--k-sh-a2),0 6px 14px -8px var(--k-sh-a)}
+#m6>.scr{padding-top:calc(126px + env(safe-area-inset-top,0px))}
+.sxl{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px}
+.sxl .tx{display:flex;flex-direction:column;flex:1;min-width:0}
+.ic.y{background:var(--k-brand-l)}.ic.o{background:var(--k-chip)}
+.sxr{display:flex;flex-direction:column;gap:10px;padding:14px}
+.sxr .k{font-weight:800;font-size:.8125rem;color:var(--k-mute)}.sxr .big{font-family:var(--f-d);font-size:1.375rem;font-weight:800}
+.sxq{display:flex;flex-direction:column;gap:10px;padding:12px 14px}.sxq.off{opacity:.6}
+.sxq .row,.sxs{display:flex;align-items:center;gap:10px}.sxq .tx,.sxs .tx{display:flex;flex-direction:column;flex:1;min-width:0}
+.sxn{width:34px;height:34px;border-radius:50%;flex:none;display:grid;place-items:center;font-family:var(--f-d);font-weight:800;background:var(--k-brand-l);color:var(--k-brand-ink)}
+.sxn.no{background:var(--k-no-l);color:var(--k-no)}.sxs.ok .sxn{background:var(--k-ok-l);color:var(--k-ok)}
+.sxd{display:flex;flex-direction:column;gap:10px;padding:14px}.sxd .t{font-family:var(--f-d);font-size:1.125rem}
+.sxtm{position:sticky;top:0;z-index:1;justify-content:space-between;padding:8px 4px;background:var(--k-bg)}
+#k-sxtm{font-family:var(--f-d);font-size:1.5rem}#k-sxtm.low{color:var(--k-no)}
+.sxts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.sxtq{display:flex;flex-direction:column;gap:8px}.sxtq em{font-style:normal;font-weight:800;color:var(--k-mute)}
+.sxsc{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:16px}
+.sxtr{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.sxtr span{display:flex;flex-direction:column;padding:6px 10px;border-radius:12px;background:var(--k-chip);font-size:.75rem}.sxtr b{font-size:1rem}
+.sx .rk .tx{display:flex;flex-direction:column;min-width:0}
