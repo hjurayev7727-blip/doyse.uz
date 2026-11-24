@@ -62,7 +62,8 @@ export function finish(st: TableStats): TableStats {
 }
 
 /** Eksport: Postgres qatorlari bo'lagi → INSERT lar; stats va hash yangilanadi */
-export function exportChunk(schema: RtSchema, table: string, rows: Row[], st: TableStats): string[] {
+/** defer — keyin tiklanadigan FK ustunlari (order.ts → deferredCols); ularning UPDATE lari fixups ga yoziladi */
+export function exportChunk(schema: RtSchema, table: string, rows: Row[], st: TableStats, defer: string[] = [], fixups: string[] = []): string[] {
   const cols = schema[table].c;
   const names = Object.keys(cols);
   const out: string[] = [];
@@ -78,7 +79,12 @@ export function exportChunk(schema: RtSchema, table: string, rows: Row[], st: Ta
     st.rows++;
     addRow(st.sums, cols, d1);
     addHash(st, canon(cols, d1));
-    const tuple = `(${names.map((c) => lit(d1[c])).join(", ")})`;
+    const tuple = `(${names.map((c) => (defer.includes(c) ? "NULL" : lit(d1[c]))).join(", ")})`;
+    const back = defer.filter((c) => d1[c] != null);
+    if (back.length) {
+      const pk = schema[table].pk.length ? schema[table].pk : names;
+      fixups.push(`UPDATE "${table}" SET ${back.map((c) => `"${c}" = ${lit(d1[c])}`).join(", ")} WHERE ${pk.map((k) => `"${k}" = ${lit(d1[k])}`).join(" AND ")};`);
+    }
     // D1: bitta SQL bayonot 100 KB dan oshmasin
     if (size + tuple.length > 90_000) flush();
     buf.push(tuple);

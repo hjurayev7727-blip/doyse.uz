@@ -6,7 +6,7 @@ import { join } from "node:path";
 import type { DatabaseSync } from "node:sqlite";
 import { beforeAll, describe, expect, it } from "vitest";
 import { diffStats, exportChunk, newStats, orderBy, statsOf } from "../scripts/d1/transfer";
-import { tableOrderRt } from "../scripts/d1/order";
+import { deferredCols, tableOrderRt } from "../scripts/d1/order";
 import { RPCS } from "../src/lib/d1/rpc";
 import { addMonthsSql } from "../src/lib/d1/rpc/money";
 import { createD1Client } from "../src/lib/d1/client";
@@ -39,14 +39,17 @@ async function copyPgToD1() {
   lite = createD1TestDb(":memory:", { triggers: false });
   d1 = sqliteSql(lite);
   const bad: string[] = [];
+  const defer = deferredCols(SCHEMA), fixups: string[] = [];
   for (const t of tableOrderRt(SCHEMA)) {
     const rows = (await pg.query<Row>(`select * from public."${t}" order by ${orderBy(SCHEMA, t)}`)).rows;
     const st = newStats();
-    for (const s of exportChunk(SCHEMA, t, rows, st)) lite.exec(s);
+    for (const s of exportChunk(SCHEMA, t, rows, st, defer[t], fixups)) lite.exec(s);
+    if (defer[t]) continue; // xesh fixup dan keyin tekshiriladi (parity.ts dagi kabi) — bu yerda faqat sikl yo'q jadvallar
     const back = statsOf(SCHEMA, t, lite.prepare(`select * from "${t}"`).all() as Row[], true);
     const d = diffStats(st, back);
     if (d.length) bad.push(`${t}: ${d.join("; ")}`);
   }
+  for (const f of fixups) lite.exec(f);
   // Triggerlar importdan KEYIN (aks holda import paytida referal/obuna triggerlari qayta ishlaydi)
   lite.exec(readFileSync(join(__dirname, "..", "d1", "0002_triggers.sql"), "utf8"));
   return bad;

@@ -9,7 +9,7 @@ import { copyFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { SCHEMA } from "../../src/lib/d1/schema.gen";
 import type { Row } from "../../src/lib/d1/types";
-import { tableOrderRt } from "./order";
+import { deferredCols, tableOrderRt } from "./order";
 import { exportChunk, finish, newStats, orderBy, type TableStats } from "./transfer";
 
 const arg = (k: string) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : undefined; };
@@ -48,6 +48,8 @@ copyFileSync(join(d1, "0003_auth.sql"), join(outDir, "01_auth_schema.sql"));
 
 const manifest: { source: string; at: string; tables: Record<string, TableStats>; files: string[] } = { source, at: new Date().toISOString(), tables: {}, files: ["00_schema.sql", "01_auth_schema.sql"] };
 const order = tableOrderRt(SCHEMA);
+const defer = deferredCols(SCHEMA, order);
+const fixups: string[] = [];
 let i = 0;
 for (const t of order) {
   const st = newStats();
@@ -55,7 +57,7 @@ for (const t of order) {
   // Katta jadvallar bo'laklab (keyset emas — OFFSET; 176 MB uchun yetarli, bitta snapshot ichida barqaror)
   for (let off = 0; ; off += 5000) {
     const rows = await query(`select * from public."${t}" order by ${orderBy(SCHEMA, t)} limit 5000 offset ${off}`);
-    parts.push(...exportChunk(SCHEMA, t, rows, st));
+    parts.push(...exportChunk(SCHEMA, t, rows, st, defer[t], fixups));
     if (rows.length < 5000) break;
   }
   manifest.tables[t] = finish(st);
@@ -66,11 +68,12 @@ for (const t of order) {
   }
 }
 // Supabase Auth: faqat id va email (parol xeshi, tokenlar ko'chirilmaydi) — Google bilan kirganlarni bog'lash uchun
-const au = await query(`select id::text id, email, coalesce(raw_app_meta_data, '{}'::jsonb) - 'provider' - 'providers' as app_meta, created_at from auth.users order by id`);
+const au = await query(`select id::text id, email, coalesce(raw_app_meta_data, '{}'::jsonb) - 'provider' - 'providers' as app_meta, coalesce((to_jsonb(u) ->> 'created_at')::timestamptz, now()) as created_at from auth.users u order by id`);
 const sq = (v: unknown) => (v == null ? "NULL" : `'${String(v).replace(/'/g, "''")}'`);
 writeFileSync(join(outDir, "80_auth_users.sql"), au.map((r) =>
   `INSERT INTO auth_users (id, email, app_meta, created_at) VALUES (${sq(r.id)}, ${sq(r.email)}, ${sq(JSON.stringify(r.app_meta ?? {}))}, ${sq(new Date(r.created_at as string).toISOString())});`).join("\n") + "\n");
-manifest.files.push("80_auth_users.sql", "90_triggers.sql");
+writeFileSync(join(outDir, "85_fk_fixups.sql"), ["PRAGMA defer_foreign_keys = true;", ...fixups].join("\n") + "\n");
+manifest.files.push("80_auth_users.sql", "85_fk_fixups.sql", "90_triggers.sql");
 manifest.tables.auth_users = { rows: au.length, sums: {} };
 writeFileSync(join(outDir, "manifest.json"), JSON.stringify(manifest, null, 1) + "\n");
 await close();

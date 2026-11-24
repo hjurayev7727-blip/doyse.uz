@@ -9,7 +9,7 @@ import type { PGlite } from "@electric-sql/pglite";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { DatabaseSync } from "node:sqlite";
-import { tableOrderRt } from "../../scripts/d1/order";
+import { deferredCols, tableOrderRt } from "../../scripts/d1/order";
 import { diffStats, exportChunk, newStats, orderBy, statsOf } from "../../scripts/d1/transfer";
 import type { RpcFn } from "../../src/lib/d1/client";
 import { RPCS } from "../../src/lib/d1/rpc";
@@ -37,11 +37,19 @@ export async function parity(o: { bundle?: boolean; rpcs?: Record<string, RpcFn>
     lite = createD1TestDb(":memory:", { triggers: false });
     d1 = sqliteSql(lite);
     const bad: string[] = [];
-    for (const t of tableOrderRt(SCHEMA)) {
+    const defer = deferredCols(SCHEMA);
+    const fixups: string[] = [];
+    const stats = new Map<string, ReturnType<typeof newStats>>();
+    const order = tableOrderRt(SCHEMA);
+    for (const t of order) {
       const rows = (await pg.query<Row>(`select * from public."${t}" order by ${orderBy(SCHEMA, t)}`)).rows;
       const st = newStats();
-      for (const s of exportChunk(SCHEMA, t, rows, st)) lite.exec(s);
-      const d = diffStats(st, statsOf(SCHEMA, t, lite.prepare(`select * from "${t}"`).all() as Row[], true));
+      for (const s of exportChunk(SCHEMA, t, rows, st, defer[t], fixups)) lite.exec(s);
+      stats.set(t, st);
+    }
+    for (const f of fixups) lite.exec(f);
+    for (const t of order) {
+      const d = diffStats(stats.get(t)!, statsOf(SCHEMA, t, lite.prepare(`select * from "${t}"`).all() as Row[], true));
       if (d.length) bad.push(`${t}: ${d.join("; ")}`);
     }
     // auth.users → auth_users (eksport skriptidagi kabi: id, email, app_metadata)

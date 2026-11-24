@@ -3,6 +3,7 @@
 import type { RpcFn } from "../client";
 import { createGroupRequest, createManualPayment, createPaymeGroupOrder, discounted, paymeRpc, planAvailable, premiumCredit } from "./money";
 import { RPCS_CONTEST } from "./contest";
+import { RPCS_PAY } from "./pay";
 import { addPremiumDays, aplusOwnPremium, myPremiumUntil, userIsPremium } from "./shared";
 
 const RPCS_MONEY: Record<string, RpcFn> = {
@@ -22,4 +23,4 @@ const RPCS_MONEY: Record<string, RpcFn> = {
   person_projects: async () => { throw new Error("function public.person_projects does not exist"); },
 };
 
-export const RPCS: Record<string, RpcFn> = { ...RPCS_MONEY, ...RPCS_CONTEST };
+export const RPCS: Record<string, RpcFn> = { ...RPCS_MONEY, ...RPCS_CONTEST, ...RPCS_PAY };

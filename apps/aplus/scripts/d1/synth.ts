@@ -68,6 +68,12 @@ export async function buildSynthetic(users = 1381) {
       select p.id, 1 + (p.telegram_id % 15)::int, coalesce(nullif(p.full_name, ''), 'Sinov'), p.phone, 'oy',
              (array['pending','joined','rejected'])[1 + (p.telegram_id % 3)::int], now() - interval '2 days'
       from public.profiles p where p.role = 'student' and p.telegram_id % 9 = 0;
+    -- payments.group_request_id ↔ group_requests.payment_id (FK sikli — import tartibi tekshiruvi)
+    insert into public.payments (user_id, provider, amount_uzs, months, status, group_request_id, receipt_path, receipt_sha256, created_at)
+      select r.user_id, 'manual', 250000, 1, 'pending', r.id, 'receipts/g' || r.id || '.jpg', encode(sha256(('g' || r.id)::bytea), 'hex'), r.created_at
+      from public.group_requests r where r.status = 'pending'
+        and not exists (select 1 from public.payments p where p.user_id = r.user_id and p.status = 'pending' and p.provider = 'manual');
+    update public.group_requests r set payment_id = p.id from public.payments p where p.group_request_id = r.id;
     insert into public.app_settings (key, value) values ('d1_sinov', '{"izoh": "sintetik", "ro''yxat": [1, 2.5, true, null]}') on conflict do nothing;
   `);
   return db;

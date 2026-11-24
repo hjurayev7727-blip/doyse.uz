@@ -5,7 +5,7 @@ import { join } from "node:path";
 import type { DatabaseSync } from "node:sqlite";
 import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
 import { buildSynthetic } from "../scripts/d1/synth";
-import { tableOrderRt } from "../scripts/d1/order";
+import { deferredCols, tableOrderRt } from "../scripts/d1/order";
 import { exportChunk, newStats, orderBy } from "../scripts/d1/transfer";
 import { SCHEMA } from "../src/lib/d1/schema.gen";
 import type { Row } from "../src/lib/d1/types";
@@ -23,10 +23,12 @@ beforeAll(async () => {
   vi.stubEnv("PAYME_FORWARD_SECRET", SECRET);
   const pg = await buildSynthetic(200);
   lite = createD1TestDb(":memory:", { triggers: false });
+  const defer = deferredCols(SCHEMA), fixups: string[] = [];
   for (const t of tableOrderRt(SCHEMA)) {
     const rows = (await pg.query<Row>(`select * from public."${t}" order by ${orderBy(SCHEMA, t)}`)).rows;
-    for (const s of exportChunk(SCHEMA, t, rows, newStats())) lite.exec(s);
+    for (const s of exportChunk(SCHEMA, t, rows, newStats(), defer[t], fixups)) lite.exec(s);
   }
+  for (const f of fixups) lite.exec(f);
   lite.exec(readFileSync(join(__dirname, "..", "d1", "0002_triggers.sql"), "utf8"));
   await pg.close();
 }, 120_000);
