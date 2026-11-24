@@ -7,7 +7,7 @@
  --k-brand:#F5B400;--k-brand-d:#C98F00;--k-brand-l:#FFF1C2;--k-brand-ink:#3A2E00;--k-brand-tx:#6A4A00;
  --k-red:#F0483C;--k-red-d:#C22E24;--k-red-l:#FFE2DE;
  --k-grn:#2FB866;--k-grn-d:#1A7A41;--k-grn-l:#DDF5E6;
- --k-sky:#3D9BE9;--k-sky-d:#2477BD;
+ --k-sky:#3D9BE9;--k-sky-d:#2477BD;--k-sky-l:#E2F0FC;
  --k-dark:#1F1D19;--k-dark2:#2A2721;--k-dark3:#3A362E;--k-dark-tx:#CFC8B8;--k-gold1:#FFE9A6;--k-gold2:#F2B63A;--k-gold3:#B9770E;--k-gold-ink:#3A2600;
  --k-ok:#17703A;--k-ok-l:#DDF5E6;--k-no:#B3281F;--k-no-l:#FFE2DE;--k-live:#C22E24;--k-live-d:#8F1E17;
  --k-paper:#FFFDF4;--k-paper-ln:#EDE6D3;--k-paper-bd:#E2D7BC;--k-paper-tx:#6B5C3A;--k-hukm:#FFFDF6;--k-hukm-bd:#9C7A3C;
@@ -577,3 +577,38 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
 .ser .k{color:var(--k-brand-tx)}
 .ser .eps i{background:color-mix(in srgb,var(--k-ink) 14%,transparent)}
 .ser .go3{background:var(--k-brand);border-bottom:3px solid var(--k-brand-d)}
+
+/* 24.11 kech (4-poll + egasi: «bir xil to‘rtburchak ramka bosib ketgan»):
+   ramka o‘rniga yumshoq soya; karta TURI bo‘yicha och fon + yorqin belgi —
+   vazifa/o‘qish sariq, o‘yin/duel qizil, reyting/natija ko‘k, jamoa/seriya yashil. Qora katta karta faqat Premium. */
+.cd,.mk,.shc,.ser{border:0!important;box-shadow:0 1px 2px var(--k-sh2),0 6px 16px -8px var(--k-sh)}
+.hero{border:0;box-shadow:0 10px 22px -12px var(--k-glowy),inset 0 -4px 0 var(--k-brand-d)}
+.tn-y{background:var(--k-brand-l)!important}
+.tn-b,.pt[data-a="reyting"]{background:var(--k-sky-l)!important}
+.tn-g,.pt[data-a="juft"]{background:var(--k-grn-l)!important}
+.tn-r{background:var(--k-red-l)!important}
+.pt[data-a="reyting"] .n,.tn-b .h2{color:var(--k-sky-d)}
+.pt[data-a="juft"] .duo i{border-color:var(--k-grn-d)}
+/* o‘yin — qizil: Duel kartasi och qizil, Sud zali och qizil rasm ustida */
+.post.d{background:var(--k-red-l);color:var(--k-ink)}
+.post.d small{color:var(--k-red-d)}
+.post.d .vs i{border-color:var(--k-red)}
+.post.d .vs i.w{background:var(--k-card)}
+.post{border-bottom:0;box-shadow:0 1px 2px var(--k-sh2),0 6px 16px -8px var(--k-sh)}
+.dk2.sud{background:linear-gradient(color-mix(in srgb,var(--k-red-l) 90%,transparent),color-mix(in srgb,var(--k-red-l) 72%,transparent)),url(r17/b-musobaqa.webp) center/cover;color:var(--k-ink);border-bottom:0}
+.dk2.sud .sm{color:var(--k-mute)}
+.dk2.sud .gold{background:none;-webkit-text-fill-color:var(--k-red-d);color:var(--k-red-d)}
+.dk2.sud .btn.dkb{background:var(--k-card)!important;color:var(--k-ink)!important;border:0!important;box-shadow:0 2px 0 var(--k-red)}
+/* yangiliklar: neytral qora o‘rniga navbatma-navbat och rang (sariq, ko‘k, yashil, qizil) */
+:is(.bnr,.sto,.sv).c1,:is(.bnr,.sto,.sv).c6{--cc:var(--k-brand-l)}
+:is(.bnr,.sto,.sv).c3,:is(.bnr,.sto,.sv).c7{--cc:var(--k-sky-l)}
+:is(.bnr,.sto,.sv).c5{--cc:var(--k-grn-l)}
+:is(.bnr,.sto,.sv).c8{--cc:var(--k-red-l)}
+.bnr{background:var(--cc)!important;color:var(--k-ink)}
+.bnr .dots i{background:color-mix(in srgb,var(--k-ink) 22%,transparent)}
+.sto .face{color:var(--k-ink)}
+.sv{background:var(--cc)!important;color:var(--k-ink)}
+.sv .bars i{background:color-mix(in srgb,var(--k-ink) 18%,transparent)}.sv .bars i b{background:var(--k-ink)}
+/* kechki salom: yorug' fon, tun rasmi o'ngda qoladi */
+.greet.tun,.greet.im.tun{background:linear-gradient(90deg,color-mix(in srgb,var(--k-sky-l) 96%,transparent) 42%,transparent 74%),var(--im) right center/cover no-repeat,var(--k-sky-l);color:var(--k-ink)}
+.greet.tun .sm{color:var(--k-mute)}
