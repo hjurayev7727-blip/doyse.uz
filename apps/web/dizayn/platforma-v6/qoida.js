@@ -48,7 +48,7 @@ document.addEventListener(
 
 // 20.11 (poll): mehmon (sessiyasi yo'q) Bosh + 4 bo'limni ko'radi: Fanlar, Sertifikat (#/abituriyent + 4 savolli #/daraja), Kurslar, Studiya (#/ustoz). Qolgan manzil — Bosh + kirish oynasi, manzil eslab qolinadi va kirgach ochiladi.
 // Mehmon bundle'ida bo'limlar yo'q: bo'lim ochilsa sahifa qayta yuklanadi — ldr.js manzilga qarab to'liq bundle'ni tanlaydi (build_site.py, MEHMON_OCHIQ bilan bir xil)
-const MEHMON_OCHIQ = /^#\/(fanlar|talaba|doyse|darslar|abituriyent|daraja|kurs|akademiya|ekspert|ustoz)(\/|\?|$)/;
+const MEHMON_OCHIQ = /^#\/(fanlar|talaba|doyse|darslar|abituriyent|milliy|daraja|kurs|akademiya|ekspert|ustoz)(\/|\?|$)/;
 const mehmonmi = () => !SES && !sget('dy_web');
 const _rtQ = route;
 route = (...a) => {
