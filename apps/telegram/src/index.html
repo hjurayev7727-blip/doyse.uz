@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>DOYSE</title>
 <script>/* 16.11 Mini App v6: yangi interfeys (m6.js). «Eski ko‘rinish» 24.11 yopildi (m6_old eski belgisi o‘chiriladi). room/duel/cert/hub/prem/paid havolalarini m6 o‘zi o‘qiydi (m6route);
-   24.11: duel, sertifikat (?cert=…&print=1 ham) va uyga vazifa/maqsad hub’lari m6 da. Faqat jonli seminar xonasi (?room=) — m6 sahifani «eski=1» bilan qayta ochadi (docs/ESKI-YOPISH.md). */
+   24.11: duel, sertifikat (?cert=…&print=1 ham) va uyga vazifa/maqsad hub’lari m6 da. 25.11: jonli seminar xonasi (?room=) ham m6 da (m6xona.js);
+   ?room=KOD&eski=1 — eski interfeys, real seminar uchun zaxira (docs/ESKI-YOPISH.md). */
 window.M6=(function(){try{localStorage.removeItem("m6_old")}catch(e){}return !/[?&](dk|eski)=/.test(location.search)})();if(window.M6)document.documentElement.className="m6"</script>
 <link rel="manifest" href="manifest.json">
 <!-- v6 X: shriftlar o‘zimizda (site/fonts, woff2, lotin + kirill) — Google Fonts so‘rovi yo‘q -->
@@ -1720,7 +1721,7 @@ try{if('serviceWorker' in navigator){
  navigator.serviceWorker.register('sw.js?v=10').then(function(reg){try{reg.update()}catch(e){}}).catch(function(){});
 }}catch(e){}
 </script>
-<script>if(!M6)document.write('<script src="xt.js?v=7"><\/script><script src="v33.js?v=47"><\/script>');else document.write('<script src="doysecha.js"><\/script><script src="lib/qrcode.min.js"><\/script><script src="m6.js"><\/script>')   // v6: Doysecha, guvohnoma QR, yangi interfeys</script>
+<script>if(!M6)document.write('<script src="xt.js?v=7"><\/script><script src="v33.js?v=47"><\/script>');else document.write('<script src="doysecha.js"><\/script><script src="lib/qrcode.min.js"><\/script><script src="m6.js"><\/script><script src="m6xona.js"><\/script>')   // v6: Doysecha, guvohnoma QR, yangi interfeys, jonli seminar xonasi</script>
 <script>/* mini.doyse.uz (14.11, poll): Mini App sayt bilan bir xil yorug' rangda — Telegram qorong'i bo'lsa ham (x.js/xt.js qo'ygan html.dk olib tashlanadi). «Tungi sud» (do'kon mavzusi, html.th-tungi) o'zi qorong'i qoladi. */
 (function(){const H=document.documentElement;
  new MutationObserver(()=>{if(H.classList.contains('dk'))H.classList.remove('dk')}).observe(H,{attributes:true,attributeFilter:['class']});H.classList.remove('dk')})();</script>

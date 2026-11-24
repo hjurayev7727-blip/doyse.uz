@@ -83,7 +83,7 @@ function stamp() {
 
 // 16.11 (I4): Mini App o'z JS fayllari dist da minifikatsiya qilinadi (esbuild — umumiy node_modules da, apps/web devDependency).
 // esbuild topilmasa — ogohlantirish, fayl o'zgarmaydi. CSS siqilmaydi: test.mjs m6.css token blokidagi #RRGGBB qiymatlarini o'qiydi.
-export const MINJS = ['m6.js'];
+export const MINJS = ['m6.js', 'm6xona.js'];
 async function minify() {
   let esb;
   try { esb = await import('esbuild'); } catch { console.warn('esbuild topilmadi — minifikatsiyasiz'); return; }

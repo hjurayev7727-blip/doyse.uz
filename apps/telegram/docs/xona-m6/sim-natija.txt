@@ -1,0 +1,19 @@
+Jonli seminar xonasi — simulyatsiya natijasi (25.11.2026). docs/xona-sim.js, sahifa docs/_shot/index.html?room=AB12&sim=1, 375×812, Playwright.
+ok=true · 15 qadam · 32 tekshiruv · sahifada JS xatosi: 0
+Zaxira: ?room=AB12&eski=1 → window.M6=false, #m6 yo'q, eski #cls ko'rinishi ochiq (15-zaxira-eski1.png; mockda «room» javobi yo'q — shuning uchun kod formasi)
+
+— 0 kirish-jamoa: ?room=AB12 → m6 ichida xona; WebSocket /ws?room=AB12&sid=…
+— 1 lobbi: err:team → jamoa tanlash → join ok; ulanganlar 14 → 15 (faqat raqam); o'z jamoasi belgilangan; lobbidan kirganga lateRules chiqmaydi
+— 2 bosqich-ochilishi: BLITS, 3-2-1
+— 3 savol-joker: 4 variant (A–D), taymer, maslahat jokeri → ses.help
+— 4 javob-kutish: ans q=m01a_1 v=1 (asl indeks), jamoa BAYT
+— 5 javob-ochildi: to'g'ri variant, izoh, shaxsiy natija saqlandi
+— 6 sardor-soya: sardor SOYA → soya, bitta noto'g'ri variant yashirildi
+— 7 anti-cheat: exit → 1/3 ogohlantirish, suv belgisi
+— 8 bosqich-yakuni: 75%, chegara 50%, MVP, yangi dalil (roomev), shaxsiy 16/20
+— 9 duel-final: FINAL BAYT vs LOGOS banneri, duel javobi
+— 10 yarim-final-tomosha: TOP-4 emas — tomosha, javob yo'q
+— 11 pauza
+— 12 gumon-ovozi: 6 gumonlanuvchi, tasdiq → ans q=v1 v=1
+— 13 yakun: podium, g'olib, +72 ball, aloqa yopildi
+— 14 chiqish: qatlam yopildi, ?room o'chdi, leftRoom=AB12, Dars bo'limi

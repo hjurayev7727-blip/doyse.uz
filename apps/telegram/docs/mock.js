@@ -51,6 +51,7 @@
       'dars.payme': { url: null },
     })[b.x] || { err: 'x' },
   });
+  window.__MOCKR = R; // 25.11: xona-sim.js jonli seminar javoblarini shu yerga qo'shadi
   const T0 = Date.now();
   const real = window.fetch;
   window.fetch = async (u, o) => {

@@ -102,7 +102,7 @@ for (const [a, b] of M6P) {
     ['VI bo‘lim', 'VI бўлим'], ['XX asr', 'XX аср'], ['IV bob', 'IV боб'], ['III', 'III'], ['XII', 'XII'], ['MILLI', 'МИЛЛИ']])
     assert.equal(c(a), b, 'kirill: ' + a);
 }
-// 7. Kirish havolalari (m6route): v6 qaysi bo‘limni ochadi; 24.11: duel/sertifikat — m6 ekrani, noma’lum hub — Bosh; faqat jonli seminar xonasi — eski oqim
+// 7. Kirish havolalari (m6route): v6 qaysi bo‘limni ochadi; 24.11: duel/sertifikat — m6 ekrani, noma’lum hub — Bosh; 25.11: jonli seminar xonasi ham m6 (m6xona.js)
 {
   const ctx = vm.createContext({ URLSearchParams });
   vm.runInContext(fs.readFileSync(path.join(DIST, 'm6.js'), 'utf8'), ctx);
@@ -112,7 +112,8 @@ for (const [a, b] of M6P) {
   assert.deepEqual(r('?hub=contest'), { k: 'tab', tab: 2, a: '' });
   assert.deepEqual(r('?hub=nz'), { k: 'tab', tab: 1, a: '' });
   assert.deepEqual(r('?hub=badges'), { k: 'tab', tab: 4, a: '' });
-  assert.deepEqual(r('?room=AB12&sp=r_AB12'), { k: 'old' }, 'jonli seminar xonasi — hozircha eski oqim (docs/ESKI-YOPISH.md)');
+  assert.deepEqual(r('?room=AB12&sp=r_AB12'), { k: 'room', id: 'AB12' }, 'jonli seminar xonasi — m6 (docs/ESKI-YOPISH.md)');
+  assert.deepEqual(r('?room=ab12&spd=1'), { k: 'room', id: 'AB12' }, 'seminar o‘rtasida qayta yuklansa — xonaga qaytadi');
   assert.deepEqual(r('?duel=D1234567&sp=duel_D1234567'), { k: 'duel', id: 'D1234567' });
   assert.deepEqual(r('?cert=X1'), { k: 'cert', id: 'X1' });
   assert.deepEqual(r('?cert=X1&print=1'), { k: 'cert', id: 'X1' });
@@ -228,6 +229,30 @@ for (const [a, b] of M6P) {
   }
   assert.match(js, /tgw\(\)&&tgw\(\)\.web\?ln\('site'/, 'Kompyuter ko‘rinishi — faqat brauzerda');
   assert.match(js, /\[\['sert','Milliy sertifikat'\],\['fan','Yuridik fanlar'\]\]/, 'sarlavhada almashtirgich');
+}
+// 12. Jonli seminar xonasi m6 da (25.11, docs/ESKI-YOPISH.md): dvigatel index.html da, ko‘rinish m6xona.js da; zaxira ?room=KOD&eski=1
+{
+  const xj = fs.readFileSync(path.join(HERE, 'src/m6xona.js'), 'utf8'), js = fs.readFileSync(path.join(HERE, 'src/m6.js'), 'utf8'), src = fs.readFileSync(path.join(HERE, 'src/index.html'), 'utf8');
+  assert.match(src, /document\.write\('<script src="doysecha\.js">[^']*<script src="m6\.js"><\\\/script><script src="m6xona\.js"><\\\/script>'\)/, 'm6xona.js faqat m6 da, m6.js dan keyin');
+  assert.ok(fs.existsSync(path.join(DIST, 'm6xona.js')), 'dist/m6xona.js');
+  // dvigatel chaqiradigan har bir ko‘rinish funksiyasi m6 da almashtirilgan (aks holda xt.js/v33.js yordamchisi yo‘q — ReferenceError)
+  for (const f of ['renderCls', 'joinRoom', 'leaveRoom', 'clsMsg', 'nameForm', 'teamForm', 'introScreen', 'stageEndScreen', 'voteScreen', 'endScreen', 'xWaitHtml',
+    'duelBanner', 'swBanner', 'duelWatch', 'stageIntro', 'lateRules', 'liveRender', 'lvSoya', 'lvHelp', 'lvxWm', 'docHTML', 'openDoc']) {
+    assert.match(src, new RegExp('function ' + f + '\\('), 'index.html dvigatelida ' + f + ' bor');
+    assert.match(xj, new RegExp('W\\.' + f + '='), 'm6xona.js ' + f + ' ni almashtiradi');
+  }
+  // m6 ekranlarida eski interfeys yordamchilari yo‘q
+  assert.doesNotMatch(xj, /\b(xShield|xTeamCol|XL\.|xConfirm|xClsHero|v3ShareSheet|premSheet|openModal|confetti)\(/, 'm6xona.js: eski yordamchi chaqirilmaydi');
+  assert.doesNotMatch(xj, /#[0-9a-fA-F]{3,8}\b|rgba?\(/, 'm6xona.js: qattiq rang yo‘q');
+  // server amallari dvigateldagidek: room (HTTP), join/st/ans/soya/exit (rpc), roomev, ses.help, tg.team
+  for (const a of ["a:'room'", "a:'join'", "a:'st'", "a:'ans'", "a:'roomev'", "a:'exit'", "a:'soya'", "a:'ses.help'", "a:'tg.team'"]) assert.ok(src.includes(a), 'dvigatel amali ' + a);
+  for (const a of ["a:'room'", "a:'soya'", "a:'ses.help'", "a:'tg.team'"]) assert.ok(xj.includes(a), 'm6xona amali ' + a);
+  assert.match(js, /if\(r\.k==='room'\)return \(\)=>W\.m6Room\(r\.id\)/, 'm6 route: ?room → m6Room (sahifa qayta ochilmaydi)');
+  assert.doesNotMatch(js, /eski','1'/, 'm6.js endi eski=1 ga yubormaydi');
+  assert.match(js, /function goRoom\(code\)\{W\.m6Room\(code\)\}/, 'Dars kodi/QR — m6 xonasi');
+  assert.match(js, /if\(R\.querySelector\('#k-xn'\)\)return W\.m6RoomBack\(\)/, 'Telegram «Orqaga» — chiqishni so‘raydi');
+  assert.match(js, /closeSheet\(\)\{R\.querySelectorAll\(':scope>\.dim'\)/, 'sheet yopilishi xona ichidagi elementlarga tegmaydi');
+  assert.match(xj, /e\.classList\.remove\('dim'\);e\.classList\.add\('xm'\)/, 'qView .dim yorliqlari m6 sheet qatlamiga aylanmaydi');
 }
 // 11. A+ guruh to'lovi (25.11, 5-qadam): narx va summa mijozdan yuborilmaydi — faqat guruh/tarif kodi, ism, telefon, chek (A+ serverda hisoblaydi)
 {
