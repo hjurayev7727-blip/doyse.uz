@@ -376,7 +376,7 @@ export async function taskPost(g: CourseGroup, day: string, t: DayTask): Promise
   const bot = env().NEXT_PUBLIC_TELEGRAM_BOT_USERNAME ?? "aplushuquq_bot";
   const keyboard: Keyboard = [
     [{ text: start, url: taskLink(t.id) }],
-    [{ text: "📖 O‘qish materiali", url: appLink(g) }, { text: "❓ Savol berish", url: `https://t.me/${bot}?startapp=yordam` }],
+    [{ text: "📖 O‘qish materiali", url: `https://t.me/${bot}?startapp=oqish` }, { text: "❓ Savol berish", url: `https://t.me/${bot}?startapp=yordam` }],
     [{ text: "📊 Natijam", url: `https://t.me/${bot}?startapp=natijalar` }],
   ];
   return (await postAndPin(g, day, `task_${t.id}`, text, false, undefined, undefined, keyboard)) !== null;

@@ -149,8 +149,8 @@ body {
 
 /* Vazifa/sinov ishlanayotganda pastki menyu yashiriladi (useHideTabs) */
 html[data-tg-focus] nav.tab { display: none !important; }
-/* tab-bar yo'q — uning uchun qoldirilgan pb-28 (112px) bo'shlig'i ham kerak emas */
-html[data-tg-focus] main { padding-bottom: calc(16px + env(safe-area-inset-bottom)) !important; }
+/* tab-bar yo'q, lekin dars testida pastki «Javobni tekshirish» paneli (.test-cta, ~80px) qotirilgan — oxirgi javob uning ostida qolmasin (24.11) */
+html[data-tg-focus] main { padding-bottom: calc(104px + env(safe-area-inset-bottom)) !important; }
 
 /* Sekin internet: yuborilgan tugma — aylanuvchi belgi va qayta bosish yo'q (PendingGuard) */
 button[aria-busy="true"] { position: relative; pointer-events: none; opacity: .75; }
