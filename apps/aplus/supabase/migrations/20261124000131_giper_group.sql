@@ -10,6 +10,7 @@ declare
   abc constant text := 'abcdefghjkmnpqrstuvwxyz23456789';
   fc text := '';
 begin
+  if owner is null then raise notice 'Egasi profili yo''q (bo''sh/test baza) — GIPER guruhi qo''shilmaydi'; return; end if;
   if exists (select 1 from groups where tg_chat_id = -1003934488605) then
     raise notice 'GIPER guruhi allaqachon bor'; return;
   end if;
