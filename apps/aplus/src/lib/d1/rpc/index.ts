@@ -2,6 +2,7 @@
 // Har guruh o'z faylida `RPCS_<GURUH>` eksport qiladi; bu yerda birlashtiriladi.
 import type { RpcFn } from "../client";
 import { createGroupRequest, createManualPayment, createPaymeGroupOrder, discounted, paymeRpc, planAvailable, premiumCredit } from "./money";
+import { RPCS_CONTEST } from "./contest";
 import { addPremiumDays, aplusOwnPremium, myPremiumUntil, userIsPremium } from "./shared";
 
 const RPCS_MONEY: Record<string, RpcFn> = {
@@ -21,4 +22,4 @@ const RPCS_MONEY: Record<string, RpcFn> = {
   person_projects: async () => { throw new Error("function public.person_projects does not exist"); },
 };
 
-export const RPCS: Record<string, RpcFn> = { ...RPCS_MONEY };
+export const RPCS: Record<string, RpcFn> = { ...RPCS_MONEY, ...RPCS_CONTEST };

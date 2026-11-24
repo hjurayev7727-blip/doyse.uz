@@ -70,7 +70,10 @@ export async function parity(o: { bundle?: boolean; rpcs?: Record<string, RpcFn>
         return { data: null, error: (e as Error).message };
       }
     };
-    return uid ? asUser(pg, uid, run) : run();
+    if (uid) return asUser(pg, uid, run);
+    // asUser sessiya darajasida yozadi — anon chaqiruvdan oldin tozalanadi (aks holda oldingi uid qoladi)
+    await pg.query(`select set_config('request.jwt.claim.sub', '', false)`);
+    return run();
   }
 
   async function d1Call(fn: string, args: Record<string, unknown>, uid: string | null) {
