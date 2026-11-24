@@ -1,0 +1,8646 @@
+{
+ "generatedFrom": "supabase/migrations (PGlite)",
+ "tables": {
+  "admin_log": {
+   "name": "admin_log",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('admin_log_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "actor",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "action",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "target",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "detail",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": false,
+     "default": "'{}'::jsonb",
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "actor"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "admin_log_actor_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "admin_log_created_idx",
+     "def": "CREATE INDEX admin_log_created_idx ON public.admin_log USING btree (created_at DESC)"
+    }
+   ]
+  },
+  "ads_spend": {
+   "name": "ads_spend",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": true
+    },
+    {
+     "name": "source",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "day",
+     "pgType": "date",
+     "array": false,
+     "nullable": false,
+     "default": "uz_today()",
+     "identity": false
+    },
+    {
+     "name": "amount_uzs",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "note",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [
+    "CHECK ((amount_uzs > 0))",
+    "CHECK ((source ~ '^[a-z0-9_]{1,40}$'::text))"
+   ],
+   "indexes": [
+    {
+     "name": "ads_spend_source",
+     "def": "CREATE INDEX ads_spend_source ON public.ads_spend USING btree (source)"
+    }
+   ]
+  },
+  "ai_usage": {
+   "name": "ai_usage",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('ai_usage_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "purpose",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "model",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "input_tokens",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "output_tokens",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "ai_usage_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "announcement_seen": {
+   "name": "announcement_seen",
+   "columns": [
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "announcement_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "seen_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "clicked_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "user_id",
+    "announcement_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "announcement_id"
+     ],
+     "table": "announcements",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "announcement_seen_announcement_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "announcement_seen_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "announcements": {
+   "name": "announcements",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('announcements_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "body",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "''::text",
+     "identity": false
+    },
+    {
+     "name": "tag",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'yangilik'::text",
+     "identity": false
+    },
+    {
+     "name": "button_text",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "action",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "color",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'gold'::text",
+     "identity": false
+    },
+    {
+     "name": "carousel",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "audience",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'all'::text",
+     "identity": false
+    },
+    {
+     "name": "starts_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "ends_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'draft'::text",
+     "identity": false
+    },
+    {
+     "name": "views",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "clicks",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "created_by",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "updated_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "created_by"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "announcements_created_by_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK (((action IS NULL) OR (action ~ '^(/app[A-Za-z0-9/_?=&-]*|startapp=[A-Za-z0-9_-]{1,64}|tg:[A-Za-z0-9_]{5,32}(\\?startapp=[A-Za-z0-9_-]{1,64})?)$'::text)))",
+    "CHECK ((audience = ANY (ARRAY['all'::text, 'premium'::text, 'free'::text])))",
+    "CHECK ((char_length(body) <= 600))",
+    "CHECK ((char_length(button_text) <= 40))",
+    "CHECK (((ends_at IS NULL) OR (ends_at > starts_at)))",
+    "CHECK ((color = ANY (ARRAY['gold'::text, 'blue'::text, 'green'::text, 'purple'::text, 'red'::text, 'navy'::text])))",
+    "CHECK ((status = ANY (ARRAY['draft'::text, 'active'::text, 'archived'::text])))",
+    "CHECK ((tag = ANY (ARRAY['yangilik'::text, 'musobaqa'::text, 'aksiya'::text, 'hamkor'::text])))",
+    "CHECK (((char_length(title) >= 3) AND (char_length(title) <= 120)))"
+   ],
+   "indexes": [
+    {
+     "name": "announcements_live_idx",
+     "def": "CREATE INDEX announcements_live_idx ON public.announcements USING btree (status, starts_at DESC)"
+    }
+   ]
+  },
+  "app_settings": {
+   "name": "app_settings",
+   "columns": [
+    {
+     "name": "key",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "value",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "updated_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "updated_by",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "key"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "updated_by"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "a",
+     "name": "app_settings_updated_by_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "articles": {
+   "name": "articles",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('articles_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "document_id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "number",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "body",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "revised_on",
+     "pgType": "date",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [
+    [
+     "document_id",
+     "number"
+    ]
+   ],
+   "fks": [
+    {
+     "cols": [
+      "document_id"
+     ],
+     "table": "documents",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "articles_document_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "assignments": {
+   "name": "assignments",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('assignments_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "group_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "mode",
+     "pgType": "attempt_mode",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false,
+     "enum": [
+      "practice",
+      "mock",
+      "review",
+      "daily",
+      "contest",
+      "assignment"
+     ]
+    },
+    {
+     "name": "topic_id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "template_id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "question_count",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "due_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "course_item_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "kind",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'custom'::text",
+     "identity": false
+    },
+    {
+     "name": "doc_numbers",
+     "pgType": "int4",
+     "array": true,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "written_count",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "guide",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "course_item_id"
+     ],
+     "table": "course_items",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "assignments_course_item_id_fkey"
+    },
+    {
+     "cols": [
+      "group_id"
+     ],
+     "table": "groups",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "assignments_group_id_fkey"
+    },
+    {
+     "cols": [
+      "template_id"
+     ],
+     "table": "exam_templates",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "a",
+     "name": "assignments_template_id_fkey"
+    },
+    {
+     "cols": [
+      "topic_id"
+     ],
+     "table": "topics",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "a",
+     "name": "assignments_topic_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "assignments_course_item",
+     "def": "CREATE UNIQUE INDEX assignments_course_item ON public.assignments USING btree (group_id, course_item_id) WHERE (course_item_id IS NOT NULL)"
+    }
+   ]
+  },
+  "attempt_answers": {
+   "name": "attempt_answers",
+   "columns": [
+    {
+     "name": "attempt_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "question_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "response",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "is_correct",
+     "pgType": "bool",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "points",
+     "pgType": "numeric",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "time_ms",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "ai_feedback",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "answered_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "attempt_id",
+    "question_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "attempt_id"
+     ],
+     "table": "attempts",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "attempt_answers_attempt_id_fkey"
+    },
+    {
+     "cols": [
+      "question_id"
+     ],
+     "table": "questions",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "a",
+     "name": "attempt_answers_question_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "attempt_answers_answered_at_idx",
+     "def": "CREATE INDEX attempt_answers_answered_at_idx ON public.attempt_answers USING btree (answered_at)"
+    },
+    {
+     "name": "attempt_answers_question_idx",
+     "def": "CREATE INDEX attempt_answers_question_idx ON public.attempt_answers USING btree (question_id)"
+    }
+   ]
+  },
+  "attempt_joker_uses": {
+   "name": "attempt_joker_uses",
+   "columns": [
+    {
+     "name": "attempt_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "question_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "kind",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "seq",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "gone",
+     "pgType": "int4",
+     "array": true,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "paid",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "attempt_id",
+    "question_id",
+    "kind"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "attempt_id"
+     ],
+     "table": "attempts",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "attempt_joker_uses_attempt_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((kind = ANY (ARRAY['50'::text, 'mod'::text])))"
+   ],
+   "indexes": []
+  },
+  "attempt_jokers": {
+   "name": "attempt_jokers",
+   "columns": [
+    {
+     "name": "attempt_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "kind",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "n",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "attempt_id",
+    "kind"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "attempt_id"
+     ],
+     "table": "attempts",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "attempt_jokers_attempt_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((kind = ANY (ARRAY['50'::text, 'mod'::text])))"
+   ],
+   "indexes": []
+  },
+  "attempts": {
+   "name": "attempts",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": "gen_random_uuid()",
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "mode",
+     "pgType": "attempt_mode",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false,
+     "enum": [
+      "practice",
+      "mock",
+      "review",
+      "daily",
+      "contest",
+      "assignment"
+     ]
+    },
+    {
+     "name": "template_id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "topic_id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "assignment_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "question_ids",
+     "pgType": "int8",
+     "array": true,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "started_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "deadline_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "finished_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "raw_score",
+     "pgType": "numeric",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "scaled_score",
+     "pgType": "numeric",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "grade",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "correct_count",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "breakdown",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "plan",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "variant_id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "label",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "leaves",
+     "pgType": "int2",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "flagged",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "q_seen",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": false,
+     "default": "'{}'::jsonb",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "assignment_id"
+     ],
+     "table": "assignments",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "attempts_assignment_fk"
+    },
+    {
+     "cols": [
+      "template_id"
+     ],
+     "table": "exam_templates",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "a",
+     "name": "attempts_template_id_fkey"
+    },
+    {
+     "cols": [
+      "topic_id"
+     ],
+     "table": "topics",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "a",
+     "name": "attempts_topic_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "attempts_user_id_fkey"
+    },
+    {
+     "cols": [
+      "variant_id"
+     ],
+     "table": "mock_variants",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "attempts_variant_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((label = ANY (ARRAY['diagnostic'::text, 'smart'::text, 'blitz'::text, 'duel'::text])))"
+   ],
+   "indexes": [
+    {
+     "name": "attempts_assignment_idx",
+     "def": "CREATE INDEX attempts_assignment_idx ON public.attempts USING btree (assignment_id) WHERE (assignment_id IS NOT NULL)"
+    },
+    {
+     "name": "attempts_user_id_idx",
+     "def": "CREATE INDEX attempts_user_id_idx ON public.attempts USING btree (user_id)"
+    },
+    {
+     "name": "attempts_user_idx",
+     "def": "CREATE INDEX attempts_user_idx ON public.attempts USING btree (user_id, started_at DESC)"
+    }
+   ]
+  },
+  "badges": {
+   "name": "badges",
+   "columns": [
+    {
+     "name": "code",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "description",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "icon",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "code"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [],
+   "indexes": []
+  },
+  "bot_chats": {
+   "name": "bot_chats",
+   "columns": [
+    {
+     "name": "chat_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "type",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "updated_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "chat_id"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [],
+   "indexes": []
+  },
+  "bot_deletions": {
+   "name": "bot_deletions",
+   "columns": [
+    {
+     "name": "chat_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "message_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "delete_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "chat_id",
+    "message_id"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [],
+   "indexes": []
+  },
+  "bot_hw_state": {
+   "name": "bot_hw_state",
+   "columns": [
+    {
+     "name": "tg_user_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "homework_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "updated_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "tg_user_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "homework_id"
+     ],
+     "table": "group_homeworks",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "bot_hw_state_homework_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "bot_logins": {
+   "name": "bot_logins",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": "gen_random_uuid()",
+     "identity": false
+    },
+    {
+     "name": "token_hash",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "expires_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "(now() + '00:10:00'::interval)",
+     "identity": false
+    },
+    {
+     "name": "tg",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "confirmed_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "used_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [
+    [
+     "token_hash"
+    ]
+   ],
+   "fks": [],
+   "checks": [
+    "CHECK ((token_hash ~ '^[a-f0-9]{64}$'::text))"
+   ],
+   "indexes": [
+    {
+     "name": "bot_logins_created_idx",
+     "def": "CREATE INDEX bot_logins_created_idx ON public.bot_logins USING btree (created_at)"
+    },
+    {
+     "name": "bot_logins_expires_idx",
+     "def": "CREATE INDEX bot_logins_expires_idx ON public.bot_logins USING btree (expires_at)"
+    }
+   ]
+  },
+  "bot_notices": {
+   "name": "bot_notices",
+   "columns": [
+    {
+     "name": "key",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "key"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [],
+   "indexes": []
+  },
+  "bot_starts": {
+   "name": "bot_starts",
+   "columns": [
+    {
+     "name": "telegram_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "source",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "referrer",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "telegram_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "referrer"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "bot_starts_referrer_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "bot_starts_referrer_idx",
+     "def": "CREATE INDEX bot_starts_referrer_idx ON public.bot_starts USING btree (referrer) WHERE (referrer IS NOT NULL)"
+    }
+   ]
+  },
+  "broadcast_recipients": {
+   "name": "broadcast_recipients",
+   "columns": [
+    {
+     "name": "broadcast_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "ok",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "sent_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "message_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "deleted",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "broadcast_id",
+    "user_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "broadcast_id"
+     ],
+     "table": "broadcasts",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "broadcast_recipients_broadcast_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "broadcast_recipients_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "broadcast_recipients_user_idx",
+     "def": "CREATE INDEX broadcast_recipients_user_idx ON public.broadcast_recipients USING btree (user_id)"
+    }
+   ]
+  },
+  "broadcasts": {
+   "name": "broadcasts",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('broadcasts_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "created_by",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "segment",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "body",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "button_text",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "button_path",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'draft'::text",
+     "identity": false
+    },
+    {
+     "name": "total",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "sent",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "failed",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "tested_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "started_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "finished_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "scheduled_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "photo_file_id",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "lock_until",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "deleted_count",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "created_by"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "broadcasts_created_by_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK (((char_length(body) >= 1) AND (char_length(body) <= 4000)))",
+    "CHECK ((segment = ANY (ARRAY['all'::text, 'free'::text, 'premium'::text, 'inactive3'::text, 'not_onboarded'::text, 'no_diagnostic'::text])))",
+    "CHECK ((status = ANY (ARRAY['draft'::text, 'tested'::text, 'scheduled'::text, 'sending'::text, 'done'::text, 'deleting'::text, 'deleted'::text])))"
+   ],
+   "indexes": [
+    {
+     "name": "broadcasts_created_idx",
+     "def": "CREATE INDEX broadcasts_created_idx ON public.broadcasts USING btree (created_at DESC)"
+    }
+   ]
+  },
+  "care_question_votes": {
+   "name": "care_question_votes",
+   "columns": [
+    {
+     "name": "question_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "question_id",
+    "user_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "question_id"
+     ],
+     "table": "care_questions",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "care_question_votes_question_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "care_question_votes_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "care_questions": {
+   "name": "care_questions",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": true
+    },
+    {
+     "name": "group_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "tg_user_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "name",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "body",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "message_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "answered_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "group_id"
+     ],
+     "table": "groups",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "care_questions_group_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "care_questions_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "care_questions_group",
+     "def": "CREATE INDEX care_questions_group ON public.care_questions USING btree (group_id, answered_at)"
+    },
+    {
+     "name": "care_questions_msg",
+     "def": "CREATE UNIQUE INDEX care_questions_msg ON public.care_questions USING btree (group_id, message_id)"
+    }
+   ]
+  },
+  "care_reviews": {
+   "name": "care_reviews",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": true
+    },
+    {
+     "name": "group_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "kind",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "ref",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "draft",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "final",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'draft'::text",
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "decided_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [
+    [
+     "kind",
+     "user_id",
+     "ref"
+    ]
+   ],
+   "fks": [
+    {
+     "cols": [
+      "group_id"
+     ],
+     "table": "groups",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "care_reviews_group_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "care_reviews_user_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((kind = ANY (ARRAY['yozma'::text, 'hafta'::text])))",
+    "CHECK ((status = ANY (ARRAY['draft'::text, 'sent'::text, 'skipped'::text])))"
+   ],
+   "indexes": [
+    {
+     "name": "care_reviews_group_status",
+     "def": "CREATE INDEX care_reviews_group_status ON public.care_reviews USING btree (group_id, status)"
+    }
+   ]
+  },
+  "channel_posts": {
+   "name": "channel_posts",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('channel_posts_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "chat",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "send_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "photo_file_id",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "text",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "buttons",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": false,
+     "default": "'[]'::jsonb",
+     "identity": false
+    },
+    {
+     "name": "sent_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "error",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "photo_file_ids",
+     "pgType": "text",
+     "array": true,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "poll",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "video_file_id",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [
+    "CHECK (((poll IS NULL) OR ((jsonb_typeof((poll -> 'options'::text)) = 'array'::text) AND ((jsonb_array_length((poll -> 'options'::text)) >= 2) AND (jsonb_array_length((poll -> 'options'::text)) <= 10)) AND ((((poll ->> 'correct'::text))::integer >= 0) AND (((poll ->> 'correct'::text))::integer <= (jsonb_array_length((poll -> 'options'::text)) - 1))) AND (length(text) <= 300))))"
+   ],
+   "indexes": []
+  },
+  "client_logs": {
+   "name": "client_logs",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": true
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "kind",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "url",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "ua",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "message",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "extra",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "client_logs_created_idx",
+     "def": "CREATE INDEX client_logs_created_idx ON public.client_logs USING btree (created_at DESC)"
+    },
+    {
+     "name": "client_logs_kind_created_idx",
+     "def": "CREATE INDEX client_logs_kind_created_idx ON public.client_logs USING btree (kind, created_at DESC)"
+    }
+   ]
+  },
+  "coin_days": {
+   "name": "coin_days",
+   "columns": [
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "day",
+     "pgType": "date",
+     "array": false,
+     "nullable": false,
+     "default": "uz_today()",
+     "identity": false
+    },
+    {
+     "name": "n",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "user_id",
+    "day"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "coin_days_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "contest_entries": {
+   "name": "contest_entries",
+   "columns": [
+    {
+     "name": "contest_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "attempt_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "score",
+     "pgType": "numeric",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "rank",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "correct",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "duration_sec",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "finished_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "prize_manual_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "contest_id",
+    "user_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "attempt_id"
+     ],
+     "table": "attempts",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "contest_entries_attempt_id_fkey"
+    },
+    {
+     "cols": [
+      "contest_id"
+     ],
+     "table": "contests",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "contest_entries_contest_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "contest_entries_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "contest_entries_user_idx",
+     "def": "CREATE INDEX contest_entries_user_idx ON public.contest_entries USING btree (user_id)"
+    }
+   ]
+  },
+  "contests": {
+   "name": "contests",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('contests_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "template_id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "question_ids",
+     "pgType": "int8",
+     "array": true,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "starts_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "ends_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "is_premium",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "true",
+     "identity": false
+    },
+    {
+     "name": "topic_id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "finalized",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "duration_min",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "shuffle_first",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "shuffle_options",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "require_telegram",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "results_posted_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "kind",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "announced_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "prize_awarded_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "interim_posted_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "cards_sent_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "template_id"
+     ],
+     "table": "exam_templates",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "a",
+     "name": "contests_template_id_fkey"
+    },
+    {
+     "cols": [
+      "topic_id"
+     ],
+     "table": "topics",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "a",
+     "name": "contests_topic_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK (((duration_min >= 1) AND (duration_min <= 600)))",
+    "CHECK (((shuffle_first >= 2) AND (shuffle_first <= 500)))",
+    "CHECK ((ends_at > starts_at))"
+   ],
+   "indexes": []
+  },
+  "course_items": {
+   "name": "course_items",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('course_items_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "plan_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "day",
+     "pgType": "date",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "kind",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "doc_numbers",
+     "pgType": "int4",
+     "array": true,
+     "nullable": false,
+     "default": "'{}'::integer[]",
+     "identity": false
+    },
+    {
+     "name": "test_count",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "written_count",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "source_day",
+     "pgType": "date",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [
+    [
+     "plan_id",
+     "day",
+     "kind"
+    ]
+   ],
+   "fks": [
+    {
+     "cols": [
+      "plan_id"
+     ],
+     "table": "course_plans",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "course_items_plan_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((kind = ANY (ARRAY['quiz'::text, 'vazifa'::text, 'haftalik'::text, 'modul'::text])))",
+    "CHECK (((test_count >= 1) AND (test_count <= 60)))",
+    "CHECK (((written_count >= 0) AND (written_count <= 30)))"
+   ],
+   "indexes": [
+    {
+     "name": "course_items_plan_day",
+     "def": "CREATE INDEX course_items_plan_day ON public.course_items USING btree (plan_id, day)"
+    }
+   ]
+  },
+  "course_plans": {
+   "name": "course_plans",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('course_plans_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "owner_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "owner_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "course_plans_owner_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "daily_usage": {
+   "name": "daily_usage",
+   "columns": [
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "day",
+     "pgType": "date",
+     "array": false,
+     "nullable": false,
+     "default": "uz_today()",
+     "identity": false
+    },
+    {
+     "name": "questions",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "mocks",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "ai_calls",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "user_id",
+    "day"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "daily_usage_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "dars_reads": {
+   "name": "dars_reads",
+   "columns": [
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "homework_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "read_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "user_id",
+    "homework_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "homework_id"
+     ],
+     "table": "group_homeworks",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "dars_reads_homework_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "dars_reads_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "day_quiz_items": {
+   "name": "day_quiz_items",
+   "columns": [
+    {
+     "name": "day",
+     "pgType": "date",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "idx",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "question",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "options",
+     "pgType": "text",
+     "array": true,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "correct",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "explanation",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "day",
+    "idx"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [],
+   "indexes": []
+  },
+  "documents": {
+   "name": "documents",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('documents_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "number",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "code",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "short_title",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "lex_url",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "priority",
+     "pgType": "bpchar",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "module",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "adopted_on",
+     "pgType": "date",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "revised_on",
+     "pgType": "date",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [
+    [
+     "code"
+    ],
+    [
+     "number"
+    ]
+   ],
+   "fks": [],
+   "checks": [
+    "CHECK (((module >= 1) AND (module <= 5)))",
+    "CHECK ((priority = ANY (ARRAY['A'::bpchar, 'B'::bpchar, 'C'::bpchar])))"
+   ],
+   "indexes": []
+  },
+  "doyse_premium_pending": {
+   "name": "doyse_premium_pending",
+   "columns": [
+    {
+     "name": "telegram_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "plan",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "ends_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "ref",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "updated_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "telegram_id"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [],
+   "indexes": []
+  },
+  "duels": {
+   "name": "duels",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": "gen_random_uuid()",
+     "identity": false
+    },
+    {
+     "name": "creator",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "opponent",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "question_ids",
+     "pgType": "int8",
+     "array": true,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "kind",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'friend'::text",
+     "identity": false
+    },
+    {
+     "name": "c_attempt",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "o_attempt",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "c_correct",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "c_ms",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "o_correct",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "o_ms",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "coin_paid",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "c_attempt"
+     ],
+     "table": "attempts",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "duels_c_attempt_fkey"
+    },
+    {
+     "cols": [
+      "creator"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "duels_creator_fkey"
+    },
+    {
+     "cols": [
+      "o_attempt"
+     ],
+     "table": "attempts",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "duels_o_attempt_fkey"
+    },
+    {
+     "cols": [
+      "opponent"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "duels_opponent_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK (((opponent IS NULL) OR (opponent <> creator)))",
+    "CHECK ((kind = ANY (ARRAY['friend'::text, 'rand'::text])))"
+   ],
+   "indexes": [
+    {
+     "name": "duels_c_attempt",
+     "def": "CREATE INDEX duels_c_attempt ON public.duels USING btree (c_attempt) WHERE (c_attempt IS NOT NULL)"
+    },
+    {
+     "name": "duels_creator",
+     "def": "CREATE INDEX duels_creator ON public.duels USING btree (creator, created_at DESC)"
+    },
+    {
+     "name": "duels_o_attempt",
+     "def": "CREATE INDEX duels_o_attempt ON public.duels USING btree (o_attempt) WHERE (o_attempt IS NOT NULL)"
+    },
+    {
+     "name": "duels_open_rand",
+     "def": "CREATE INDEX duels_open_rand ON public.duels USING btree (created_at) WHERE ((kind = 'rand'::text) AND (opponent IS NULL))"
+    },
+    {
+     "name": "duels_opponent",
+     "def": "CREATE INDEX duels_opponent ON public.duels USING btree (opponent, created_at DESC)"
+    }
+   ]
+  },
+  "exam_templates": {
+   "name": "exam_templates",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('exam_templates_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "slug",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "duration_min",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "blueprint",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "raw_max",
+     "pgType": "numeric",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "scale_max",
+     "pgType": "numeric",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "grades",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "is_active",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "true",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [
+    [
+     "slug"
+    ]
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": []
+  },
+  "friend_codes": {
+   "name": "friend_codes",
+   "columns": [
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "code",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "user_id"
+   ],
+   "uniques": [
+    [
+     "code"
+    ]
+   ],
+   "fks": [
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "friend_codes_user_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((code ~ '^[a-z0-9]{8}$'::text))"
+   ],
+   "indexes": []
+  },
+  "friendships": {
+   "name": "friendships",
+   "columns": [
+    {
+     "name": "a",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "b",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "pair",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "a",
+    "b"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "a"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "friendships_a_fkey"
+    },
+    {
+     "cols": [
+      "b"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "friendships_b_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((a < b))"
+   ],
+   "indexes": [
+    {
+     "name": "friendships_b",
+     "def": "CREATE INDEX friendships_b ON public.friendships USING btree (b)"
+    }
+   ]
+  },
+  "group_courses": {
+   "name": "group_courses",
+   "columns": [
+    {
+     "name": "group_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "plan_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "shift_days",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "group_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "group_id"
+     ],
+     "table": "groups",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "group_courses_group_id_fkey"
+    },
+    {
+     "cols": [
+      "plan_id"
+     ],
+     "table": "course_plans",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "group_courses_plan_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "group_homeworks": {
+   "name": "group_homeworks",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('group_homeworks_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "chat_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "body",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "due_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "group_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "topic",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "questions",
+     "pgType": "text",
+     "array": true,
+     "nullable": false,
+     "default": "'{}'::text[]",
+     "identity": false
+    },
+    {
+     "name": "materials",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": false,
+     "default": "'[]'::jsonb",
+     "identity": false
+    },
+    {
+     "name": "day",
+     "pgType": "date",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "key_numbers",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": false,
+     "default": "'[]'::jsonb",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "group_id"
+     ],
+     "table": "groups",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "group_homeworks_group_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "group_homeworks_day",
+     "def": "CREATE INDEX group_homeworks_day ON public.group_homeworks USING btree (group_id, day)"
+    },
+    {
+     "name": "group_homeworks_group",
+     "def": "CREATE INDEX group_homeworks_group ON public.group_homeworks USING btree (group_id, created_at DESC)"
+    }
+   ]
+  },
+  "group_members": {
+   "name": "group_members",
+   "columns": [
+    {
+     "name": "group_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "joined_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "premium_granted_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "paid_until",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "expiry_notified_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "notice_key",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "red_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "ext_requested_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "group_id",
+    "user_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "group_id"
+     ],
+     "table": "groups",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "group_members_group_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "group_members_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "group_members_user_idx",
+     "def": "CREATE INDEX group_members_user_idx ON public.group_members USING btree (user_id)"
+    }
+   ]
+  },
+  "group_posts": {
+   "name": "group_posts",
+   "columns": [
+    {
+     "name": "group_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "day",
+     "pgType": "date",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "kind",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "message_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "group_id",
+    "day",
+    "kind"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "group_id"
+     ],
+     "table": "groups",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "group_posts_group_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "group_quiz_answers": {
+   "name": "group_quiz_answers",
+   "columns": [
+    {
+     "name": "poll_id",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "tg_user_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "name",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "''::text",
+     "identity": false
+    },
+    {
+     "name": "username",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "option",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "is_correct",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "answered_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "poll_id",
+    "tg_user_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "poll_id"
+     ],
+     "table": "group_quiz_polls",
+     "fcols": [
+      "poll_id"
+     ],
+     "onDelete": "c",
+     "name": "group_quiz_answers_poll_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "group_quiz_polls": {
+   "name": "group_quiz_polls",
+   "columns": [
+    {
+     "name": "poll_id",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "quiz_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "idx",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "correct",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "message_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "question",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "options",
+     "pgType": "text",
+     "array": true,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "explanation",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "poll_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "quiz_id"
+     ],
+     "table": "group_quizzes",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "group_quiz_polls_quiz_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "group_quiz_polls_quiz",
+     "def": "CREATE INDEX group_quiz_polls_quiz ON public.group_quiz_polls USING btree (quiz_id)"
+    }
+   ]
+  },
+  "group_quizzes": {
+   "name": "group_quizzes",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('group_quizzes_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "chat_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "total",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'running'::text",
+     "identity": false
+    },
+    {
+     "name": "started_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "ended_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "group_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "day",
+     "pgType": "date",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "next_idx",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "next_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "lock_until",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "group_id"
+     ],
+     "table": "groups",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "group_quizzes_group_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((status = ANY (ARRAY['running'::text, 'done'::text])))"
+   ],
+   "indexes": [
+    {
+     "name": "group_quizzes_chat_running",
+     "def": "CREATE INDEX group_quizzes_chat_running ON public.group_quizzes USING btree (chat_id) WHERE (status = 'running'::text)"
+    },
+    {
+     "name": "group_quizzes_group_day",
+     "def": "CREATE UNIQUE INDEX group_quizzes_group_day ON public.group_quizzes USING btree (group_id, day) WHERE ((group_id IS NOT NULL) AND (day IS NOT NULL))"
+    }
+   ]
+  },
+  "group_requests": {
+   "name": "group_requests",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('group_requests_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "group_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "full_name",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "phone",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'pending'::text",
+     "identity": false
+    },
+    {
+     "name": "payment_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "decided_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "option_code",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'oy'::text",
+     "identity": false
+    },
+    {
+     "name": "tg_invite",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "group_id"
+     ],
+     "table": "groups",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "group_requests_group_id_fkey"
+    },
+    {
+     "cols": [
+      "payment_id"
+     ],
+     "table": "payments",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "group_requests_payment_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "group_requests_user_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK (((length(full_name) >= 2) AND (length(full_name) <= 120)))",
+    "CHECK (((length(phone) >= 7) AND (length(phone) <= 20)))",
+    "CHECK ((status = ANY (ARRAY['pending'::text, 'joined'::text, 'rejected'::text])))"
+   ],
+   "indexes": [
+    {
+     "name": "group_requests_group_idx",
+     "def": "CREATE INDEX group_requests_group_idx ON public.group_requests USING btree (group_id, status, created_at DESC)"
+    },
+    {
+     "name": "group_requests_user_idx",
+     "def": "CREATE INDEX group_requests_user_idx ON public.group_requests USING btree (user_id, created_at DESC)"
+    }
+   ]
+  },
+  "groups": {
+   "name": "groups",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('groups_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "teacher_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "name",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "invite_code",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "substr(replace((gen_random_uuid())::text, '-'::text, ''::text), 1, 10)",
+     "identity": false
+    },
+    {
+     "name": "grants_premium",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "free_code",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "substr(replace((gen_random_uuid())::text, '-'::text, ''::text), 1, 12)",
+     "identity": false
+    },
+    {
+     "name": "accepts_requests",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "true",
+     "identity": false
+    },
+    {
+     "name": "archived_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "seats",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "options",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "tg_chat_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "tg_title",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "billing_day",
+     "pgType": "int2",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "quiz_days",
+     "pgType": "int2",
+     "array": true,
+     "nullable": false,
+     "default": "'{1,2,3,4}'::smallint[]",
+     "identity": false
+    },
+    {
+     "name": "personal_care",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [
+    [
+     "free_code"
+    ],
+    [
+     "invite_code"
+    ]
+   ],
+   "fks": [
+    {
+     "cols": [
+      "teacher_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "groups_teacher_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK (((billing_day >= 1) AND (billing_day <= 28)))",
+    "CHECK (((seats IS NULL) OR ((seats >= 1) AND (seats <= 1000))))"
+   ],
+   "indexes": []
+  },
+  "homework_answers": {
+   "name": "homework_answers",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('homework_answers_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "homework_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "tg_user_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "name",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "''::text",
+     "identity": false
+    },
+    {
+     "name": "username",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "body",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "late",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "question_no",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "homework_id"
+     ],
+     "table": "group_homeworks",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "homework_answers_homework_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "homework_answers_user_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK (((char_length(body) >= 1) AND (char_length(body) <= 4096)))"
+   ],
+   "indexes": [
+    {
+     "name": "homework_answers_app",
+     "def": "CREATE UNIQUE INDEX homework_answers_app ON public.homework_answers USING btree (homework_id, user_id, question_no) WHERE ((user_id IS NOT NULL) AND (question_no IS NOT NULL))"
+    },
+    {
+     "name": "homework_answers_hw",
+     "def": "CREATE INDEX homework_answers_hw ON public.homework_answers USING btree (homework_id, tg_user_id)"
+    }
+   ]
+  },
+  "league_groups": {
+   "name": "league_groups",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('league_groups_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "week_start",
+     "pgType": "date",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "tier",
+     "pgType": "int2",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "size",
+     "pgType": "int2",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [
+    "CHECK (((tier >= 0) AND (tier <= 3)))"
+   ],
+   "indexes": [
+    {
+     "name": "league_groups_open_idx",
+     "def": "CREATE INDEX league_groups_open_idx ON public.league_groups USING btree (week_start, tier, size)"
+    }
+   ]
+  },
+  "league_members": {
+   "name": "league_members",
+   "columns": [
+    {
+     "name": "week_start",
+     "pgType": "date",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "group_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "tier",
+     "pgType": "int2",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "final_rank",
+     "pgType": "int2",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "final_score",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "moved",
+     "pgType": "int2",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "joined_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "week_start",
+    "user_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "group_id"
+     ],
+     "table": "league_groups",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "league_members_group_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "league_members_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "league_members_group_idx",
+     "def": "CREATE INDEX league_members_group_idx ON public.league_members USING btree (group_id)"
+    }
+   ]
+  },
+  "league_players": {
+   "name": "league_players",
+   "columns": [
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "tier",
+     "pgType": "int2",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "updated_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "user_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "league_players_user_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK (((tier >= 0) AND (tier <= 3)))"
+   ],
+   "indexes": []
+  },
+  "league_rollovers": {
+   "name": "league_rollovers",
+   "columns": [
+    {
+     "name": "week_start",
+     "pgType": "date",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "done_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "week_start"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [],
+   "indexes": []
+  },
+  "materials": {
+   "name": "materials",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('materials_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "topic_id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "kind",
+     "pgType": "material_kind",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false,
+     "enum": [
+      "summary",
+      "video",
+      "flashcards",
+      "infographic"
+     ]
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "body",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "url",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "is_premium",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "content_status",
+     "array": false,
+     "nullable": false,
+     "default": "'draft'::content_status",
+     "identity": false,
+     "enum": [
+      "draft",
+      "review",
+      "published",
+      "archived"
+     ]
+    },
+    {
+     "name": "sort",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "topic_id"
+     ],
+     "table": "topics",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "materials_topic_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "mock_variants": {
+   "name": "mock_variants",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('mock_variants_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "number",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "plan",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "is_free",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "is_active",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "true",
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [
+    [
+     "number"
+    ]
+   ],
+   "fks": [],
+   "checks": [
+    "CHECK (((number >= 1) AND (number <= 99)))"
+   ],
+   "indexes": []
+  },
+  "nurture_sends": {
+   "name": "nurture_sends",
+   "columns": [
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "step",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'sent'::text",
+     "identity": false
+    },
+    {
+     "name": "sent_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "user_id",
+    "step"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "nurture_sends_user_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((status = ANY (ARRAY['sent'::text, 'skipped'::text])))"
+   ],
+   "indexes": []
+  },
+  "ops_alerts": {
+   "name": "ops_alerts",
+   "columns": [
+    {
+     "name": "key",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "last_sent_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "suppressed",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "detail",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "key"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [
+    "CHECK (((length(key) >= 1) AND (length(key) <= 200)))"
+   ],
+   "indexes": []
+  },
+  "ops_failures": {
+   "name": "ops_failures",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": true
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "job",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "error",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [
+    "CHECK (((length(job) >= 1) AND (length(job) <= 80)))"
+   ],
+   "indexes": [
+    {
+     "name": "ops_failures_created_idx",
+     "def": "CREATE INDEX ops_failures_created_idx ON public.ops_failures USING btree (created_at DESC)"
+    }
+   ]
+  },
+  "payme_orders": {
+   "name": "payme_orders",
+   "columns": [
+    {
+     "name": "code",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "plan_code",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "months",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "amount_uzs",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'new'::text",
+     "identity": false
+    },
+    {
+     "name": "payment_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "kind",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'plan'::text",
+     "identity": false
+    },
+    {
+     "name": "group_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "option_code",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "credit_uzs",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "promo_code",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "welcomed_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "book_code",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "book_variant",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "ship_info",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "notified_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "code"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "group_id"
+     ],
+     "table": "groups",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "payme_orders_group_id_fkey"
+    },
+    {
+     "cols": [
+      "payment_id"
+     ],
+     "table": "payments",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "payme_orders_payment_id_fkey"
+    },
+    {
+     "cols": [
+      "plan_code"
+     ],
+     "table": "plans",
+     "fcols": [
+      "code"
+     ],
+     "onDelete": "a",
+     "name": "payme_orders_plan_code_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "payme_orders_user_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((amount_uzs > 0))",
+    "CHECK ((book_code = ANY (ARRAY['qt'::text, 'dha'::text, 'ikki'::text])))",
+    "CHECK ((book_variant = ANY (ARRAY['rangli'::text, 'oddiy'::text, 'pdf'::text])))",
+    "CHECK ((code ~ '^A[A-Z0-9]{9}$'::text))",
+    "CHECK ((kind = ANY (ARRAY['plan'::text, 'group'::text, 'book'::text])))",
+    "CHECK ((((kind = 'plan'::text) AND (plan_code IS NOT NULL) AND (months IS NOT NULL)) OR ((kind = 'group'::text) AND (group_id IS NOT NULL) AND (option_code IS NOT NULL) AND (months IS NOT NULL)) OR ((kind = 'book'::text) AND (book_code IS NOT NULL) AND (book_variant IS NOT NULL))))",
+    "CHECK ((months > 0))",
+    "CHECK ((status = ANY (ARRAY['new'::text, 'paid'::text, 'cancelled'::text, 'refunded'::text])))"
+   ],
+   "indexes": [
+    {
+     "name": "payme_orders_user_idx",
+     "def": "CREATE INDEX payme_orders_user_idx ON public.payme_orders USING btree (user_id, created_at DESC)"
+    }
+   ]
+  },
+  "payme_transactions": {
+   "name": "payme_transactions",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "order_code",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "amount",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "state",
+     "pgType": "int2",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "reason",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "payme_time",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "create_time",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "perform_time",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "cancel_time",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "order_code"
+     ],
+     "table": "payme_orders",
+     "fcols": [
+      "code"
+     ],
+     "onDelete": "c",
+     "name": "payme_transactions_order_code_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((state = ANY (ARRAY[1, 2, '-1'::integer, '-2'::integer])))"
+   ],
+   "indexes": [
+    {
+     "name": "payme_tx_one_active",
+     "def": "CREATE UNIQUE INDEX payme_tx_one_active ON public.payme_transactions USING btree (order_code) WHERE (state = 1)"
+    },
+    {
+     "name": "payme_tx_order_idx",
+     "def": "CREATE INDEX payme_tx_order_idx ON public.payme_transactions USING btree (order_code)"
+    },
+    {
+     "name": "payme_tx_time_idx",
+     "def": "CREATE INDEX payme_tx_time_idx ON public.payme_transactions USING btree (payme_time)"
+    }
+   ]
+  },
+  "payments": {
+   "name": "payments",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('payments_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "provider",
+     "pgType": "payment_provider",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false,
+     "enum": [
+      "manual",
+      "click",
+      "payme",
+      "uzum",
+      "stars"
+     ]
+    },
+    {
+     "name": "amount_uzs",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "months",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "1",
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "payment_status",
+     "array": false,
+     "nullable": false,
+     "default": "'pending'::payment_status",
+     "identity": false,
+     "enum": [
+      "pending",
+      "paid",
+      "rejected",
+      "refunded"
+     ]
+    },
+    {
+     "name": "external_id",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "receipt_path",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "reviewed_by",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "paid_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "plan_code",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "reject_reason",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "receipt_sha256",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "fake",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "group_request_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "promo_code",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "credit_uzs",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [
+    [
+     "provider",
+     "external_id"
+    ]
+   ],
+   "fks": [
+    {
+     "cols": [
+      "group_request_id"
+     ],
+     "table": "group_requests",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "payments_group_request_id_fkey"
+    },
+    {
+     "cols": [
+      "plan_code"
+     ],
+     "table": "plans",
+     "fcols": [
+      "code"
+     ],
+     "onDelete": "a",
+     "name": "payments_plan_code_fkey"
+    },
+    {
+     "cols": [
+      "reviewed_by"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "a",
+     "name": "payments_reviewed_by_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "payments_user_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((amount_uzs > 0))"
+   ],
+   "indexes": [
+    {
+     "name": "payments_group_request_idx",
+     "def": "CREATE INDEX payments_group_request_idx ON public.payments USING btree (group_request_id) WHERE (group_request_id IS NOT NULL)"
+    },
+    {
+     "name": "payments_one_pending",
+     "def": "CREATE UNIQUE INDEX payments_one_pending ON public.payments USING btree (user_id) WHERE ((status = 'pending'::payment_status) AND (provider = 'manual'::payment_provider))"
+    },
+    {
+     "name": "payments_receipt_unique",
+     "def": "CREATE UNIQUE INDEX payments_receipt_unique ON public.payments USING btree (receipt_sha256) WHERE ((receipt_sha256 IS NOT NULL) AND (status = ANY (ARRAY['pending'::payment_status, 'paid'::payment_status])))"
+    },
+    {
+     "name": "payments_user_created",
+     "def": "CREATE INDEX payments_user_created ON public.payments USING btree (user_id, created_at DESC)"
+    }
+   ]
+  },
+  "plans": {
+   "name": "plans",
+   "columns": [
+    {
+     "name": "code",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "months",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "price_uzs",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "is_active",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "true",
+     "identity": false
+    },
+    {
+     "name": "sort",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "offer_until",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "offer_contest",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "offer_group",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "ends_on",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "list_price_uzs",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "sale_until",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "offer_trial",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "code"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "offer_contest"
+     ],
+     "table": "contests",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "plans_offer_contest_fkey"
+    },
+    {
+     "cols": [
+      "offer_group"
+     ],
+     "table": "groups",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "plans_offer_group_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK (((list_price_uzs IS NULL) OR (list_price_uzs > 0)))",
+    "CHECK (((months >= 1) AND (months <= 24)))",
+    "CHECK ((price_uzs > 0))"
+   ],
+   "indexes": []
+  },
+  "profiles": {
+   "name": "profiles",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "full_name",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "''::text",
+     "identity": false
+    },
+    {
+     "name": "avatar_url",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "role",
+     "pgType": "user_role",
+     "array": false,
+     "nullable": false,
+     "default": "'student'::user_role",
+     "identity": false,
+     "enum": [
+      "student",
+      "teacher",
+      "author",
+      "reviewer",
+      "admin"
+     ]
+    },
+    {
+     "name": "goal",
+     "pgType": "user_goal",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false,
+     "enum": [
+      "abituriyent",
+      "oqituvchi",
+      "boshqa"
+     ]
+    },
+    {
+     "name": "region",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "script",
+     "pgType": "script_kind",
+     "array": false,
+     "nullable": false,
+     "default": "'latin'::script_kind",
+     "identity": false,
+     "enum": [
+      "latin",
+      "cyrillic"
+     ]
+    },
+    {
+     "name": "telegram_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "telegram_username",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "streak_days",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "streak_best",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "last_active_on",
+     "pgType": "date",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "updated_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "bot_enabled",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "notify_morning",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "true",
+     "identity": false
+    },
+    {
+     "name": "notify_evening",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "true",
+     "identity": false
+    },
+    {
+     "name": "leaderboard_visible",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "true",
+     "identity": false
+    },
+    {
+     "name": "diagnostic_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "trial_used_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "trial_notice",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "bot_pay_plan",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "bot_pay_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "ref_code",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "partner",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "partner_payout",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'premium'::text",
+     "identity": false
+    },
+    {
+     "name": "trial_offer_until",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "bot_pay_file",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "bot_pay_file_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "bot_pay_reminded_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "fake_receipts",
+     "pgType": "int2",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "onboarded_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "phone",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "blocked_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "blocked_reason",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "perms",
+     "pgType": "text",
+     "array": true,
+     "nullable": false,
+     "default": "'{}'::text[]",
+     "identity": false
+    },
+    {
+     "name": "teacher_share",
+     "pgType": "int2",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "discount_code",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "discount_pct",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "discount_scope",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "discount_until",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "diag_reminded_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "limit_offer_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "checkout_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "checkout_kind",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "checkout_ref",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "checkout_via",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "pay_nudge_1h_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "pay_nudge_24h_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "comeback_offer_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "discount_reminded_until",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "discount_min_uzs",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "channel_member",
+     "pgType": "bool",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "channel_checked_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "channel_bonus_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [
+    [
+     "ref_code"
+    ],
+    [
+     "telegram_id"
+    ]
+   ],
+   "fks": [
+    {
+     "cols": [
+      "id"
+     ],
+     "table": "users",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "profiles_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK (((checkout_kind IS NULL) OR (checkout_kind = ANY (ARRAY['premium'::text, 'dars'::text]))))",
+    "CHECK (((checkout_via IS NULL) OR (checkout_via = ANY (ARRAY['bot'::text, 'card'::text, 'payme'::text, 'stars'::text]))))",
+    "CHECK ((partner_payout = ANY (ARRAY['premium'::text, 'cash'::text])))",
+    "CHECK (((phone IS NULL) OR ((length(phone) >= 7) AND (length(phone) <= 20))))",
+    "CHECK ((ref_code ~ '^[a-z0-9]{6,16}$'::text))",
+    "CHECK (((teacher_share >= 0) AND (teacher_share <= 100)))"
+   ],
+   "indexes": [
+    {
+     "name": "profiles_checkout_at_idx",
+     "def": "CREATE INDEX profiles_checkout_at_idx ON public.profiles USING btree (checkout_at) WHERE (checkout_at IS NOT NULL)"
+    },
+    {
+     "name": "profiles_discount_until_idx",
+     "def": "CREATE INDEX profiles_discount_until_idx ON public.profiles USING btree (discount_until) WHERE (discount_code IS NOT NULL)"
+    }
+   ]
+  },
+  "promo_codes": {
+   "name": "promo_codes",
+   "columns": [
+    {
+     "name": "code",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "days",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "max_uses",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "used",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "expires_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "active",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "true",
+     "identity": false
+    },
+    {
+     "name": "note",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_by",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "kind",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'days'::text",
+     "identity": false
+    },
+    {
+     "name": "pct",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "scope",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'all'::text",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "code"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "created_by"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "promo_codes_created_by_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((code ~ '^[A-Z0-9_-]{3,32}$'::text))",
+    "CHECK ((kind = ANY (ARRAY['days'::text, 'discount'::text])))",
+    "CHECK (((max_uses IS NULL) OR (max_uses > 0)))",
+    "CHECK (((pct IS NULL) OR ((pct >= 1) AND (pct <= 90))))",
+    "CHECK ((scope = ANY (ARRAY['all'::text, 'premium'::text, 'dars'::text])))",
+    "CHECK ((((kind = 'days'::text) AND ((days >= 1) AND (days <= 365))) OR ((kind = 'discount'::text) AND (pct IS NOT NULL))))"
+   ],
+   "indexes": []
+  },
+  "promo_redemptions": {
+   "name": "promo_redemptions",
+   "columns": [
+    {
+     "name": "code",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "code",
+    "user_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "code"
+     ],
+     "table": "promo_codes",
+     "fcols": [
+      "code"
+     ],
+     "onDelete": "c",
+     "name": "promo_redemptions_code_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "promo_redemptions_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "questions": {
+   "name": "questions",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('questions_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "type",
+     "pgType": "question_type",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false,
+     "enum": [
+      "single",
+      "multi",
+      "matching",
+      "ordering",
+      "fill_blank",
+      "case",
+      "open"
+     ]
+    },
+    {
+     "name": "stem",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "context",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "payload",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": false,
+     "default": "'{}'::jsonb",
+     "identity": false
+    },
+    {
+     "name": "answer",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "explanation",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "rubric",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "article_ids",
+     "pgType": "int8",
+     "array": true,
+     "nullable": false,
+     "default": "'{}'::bigint[]",
+     "identity": false
+    },
+    {
+     "name": "source_note",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "topic_id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "document_id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "difficulty",
+     "pgType": "int2",
+     "array": false,
+     "nullable": false,
+     "default": "2",
+     "identity": false
+    },
+    {
+     "name": "irt_b",
+     "pgType": "float4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "cognitive",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "content_status",
+     "array": false,
+     "nullable": false,
+     "default": "'draft'::content_status",
+     "identity": false,
+     "enum": [
+      "draft",
+      "review",
+      "published",
+      "archived"
+     ]
+    },
+    {
+     "name": "source",
+     "pgType": "content_source",
+     "array": false,
+     "nullable": false,
+     "default": "'author'::content_source",
+     "identity": false,
+     "enum": [
+      "import",
+      "author",
+      "ai"
+     ]
+    },
+    {
+     "name": "legacy_key",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "author_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "reviewer_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "version",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "1",
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "updated_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "pool",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'practice'::text",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [
+    [
+     "legacy_key"
+    ]
+   ],
+   "fks": [
+    {
+     "cols": [
+      "author_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "questions_author_id_fkey"
+    },
+    {
+     "cols": [
+      "document_id"
+     ],
+     "table": "documents",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "questions_document_id_fkey"
+    },
+    {
+     "cols": [
+      "reviewer_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "questions_reviewer_id_fkey"
+    },
+    {
+     "cols": [
+      "topic_id"
+     ],
+     "table": "topics",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "questions_topic_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((cognitive = ANY (ARRAY['quyi'::text, 'yuqori'::text])))",
+    "CHECK (((difficulty >= 1) AND (difficulty <= 3)))",
+    "CHECK ((pool = ANY (ARRAY['practice'::text, 'variant'::text])))"
+   ],
+   "indexes": [
+    {
+     "name": "questions_doc_idx",
+     "def": "CREATE INDEX questions_doc_idx ON public.questions USING btree (document_id) WHERE (status = 'published'::content_status)"
+    },
+    {
+     "name": "questions_pool_idx",
+     "def": "CREATE INDEX questions_pool_idx ON public.questions USING btree (pool) WHERE (status = 'published'::content_status)"
+    },
+    {
+     "name": "questions_status_idx",
+     "def": "CREATE INDEX questions_status_idx ON public.questions USING btree (status)"
+    },
+    {
+     "name": "questions_topic_idx",
+     "def": "CREATE INDEX questions_topic_idx ON public.questions USING btree (topic_id) WHERE (status = 'published'::content_status)"
+    }
+   ]
+  },
+  "rate_buckets": {
+   "name": "rate_buckets",
+   "columns": [
+    {
+     "name": "key",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "bucket",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "n",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "1",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "key",
+    "bucket"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [],
+   "indexes": []
+  },
+  "referral_milestones": {
+   "name": "referral_milestones",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('referral_milestones_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "level",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'review'::text",
+     "identity": false
+    },
+    {
+     "name": "note",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "decided_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "decided_by",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [
+    [
+     "user_id",
+     "level"
+    ]
+   ],
+   "fks": [
+    {
+     "cols": [
+      "decided_by"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "referral_milestones_decided_by_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "referral_milestones_user_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((level = ANY (ARRAY[5, 10])))",
+    "CHECK ((status = ANY (ARRAY['review'::text, 'approved'::text, 'sent'::text, 'rejected'::text])))"
+   ],
+   "indexes": []
+  },
+  "referral_rewards": {
+   "name": "referral_rewards",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('referral_rewards_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "referrer",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "referee",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "kind",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "payment_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "days",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "amount_uzs",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'credited'::text",
+     "identity": false
+    },
+    {
+     "name": "notified_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "payment_id"
+     ],
+     "table": "payments",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "referral_rewards_payment_id_fkey"
+    },
+    {
+     "cols": [
+      "referee"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "referral_rewards_referee_fkey"
+    },
+    {
+     "cols": [
+      "referrer"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "referral_rewards_referrer_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((amount_uzs >= 0))",
+    "CHECK ((days >= 0))",
+    "CHECK ((kind = ANY (ARRAY['mock'::text, 'paid'::text, 'commission'::text])))",
+    "CHECK ((status = ANY (ARRAY['credited'::text, 'accrued'::text, 'paid_out'::text, 'void'::text])))"
+   ],
+   "indexes": [
+    {
+     "name": "referral_rewards_once",
+     "def": "CREATE UNIQUE INDEX referral_rewards_once ON public.referral_rewards USING btree (referee, kind) WHERE (kind = ANY (ARRAY['mock'::text, 'paid'::text]))"
+    },
+    {
+     "name": "referral_rewards_payment",
+     "def": "CREATE UNIQUE INDEX referral_rewards_payment ON public.referral_rewards USING btree (payment_id, kind) WHERE (kind = 'commission'::text)"
+    },
+    {
+     "name": "referral_rewards_referrer_idx",
+     "def": "CREATE INDEX referral_rewards_referrer_idx ON public.referral_rewards USING btree (referrer, created_at DESC)"
+    }
+   ]
+  },
+  "reports": {
+   "name": "reports",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('reports_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "question_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "message",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "report_status",
+     "array": false,
+     "nullable": false,
+     "default": "'open'::report_status",
+     "identity": false,
+     "enum": [
+      "open",
+      "accepted",
+      "rejected"
+     ]
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "rewarded",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "question_id"
+     ],
+     "table": "questions",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "reports_question_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "reports_user_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK (((char_length(message) >= 3) AND (char_length(message) <= 1000)))"
+   ],
+   "indexes": [
+    {
+     "name": "reports_question_idx",
+     "def": "CREATE INDEX reports_question_idx ON public.reports USING btree (question_id)"
+    }
+   ]
+  },
+  "review_queue": {
+   "name": "review_queue",
+   "columns": [
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "question_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "box",
+     "pgType": "int2",
+     "array": false,
+     "nullable": false,
+     "default": "1",
+     "identity": false
+    },
+    {
+     "name": "due_on",
+     "pgType": "date",
+     "array": false,
+     "nullable": false,
+     "default": "uz_today()",
+     "identity": false
+    },
+    {
+     "name": "lapses",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "user_id",
+    "question_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "question_id"
+     ],
+     "table": "questions",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "review_queue_question_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "review_queue_user_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK (((box >= 1) AND (box <= 5)))"
+   ],
+   "indexes": [
+    {
+     "name": "review_due_idx",
+     "def": "CREATE INDEX review_due_idx ON public.review_queue USING btree (user_id, due_on)"
+    }
+   ]
+  },
+  "spec_sections": {
+   "name": "spec_sections",
+   "columns": [
+    {
+     "name": "code",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "parent",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "sort",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "code"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [],
+   "indexes": []
+  },
+  "subscriptions": {
+   "name": "subscriptions",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('subscriptions_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "plan",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'premium'::text",
+     "identity": false
+    },
+    {
+     "name": "starts_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "ends_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "source",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'payment'::text",
+     "identity": false
+    },
+    {
+     "name": "payment_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "payment_id"
+     ],
+     "table": "payments",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "subscriptions_payment_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "subscriptions_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "subscriptions_doyse_user",
+     "def": "CREATE UNIQUE INDEX subscriptions_doyse_user ON public.subscriptions USING btree (user_id) WHERE (source = 'doyse'::text)"
+    },
+    {
+     "name": "subscriptions_payment_idx",
+     "def": "CREATE INDEX subscriptions_payment_idx ON public.subscriptions USING btree (payment_id) WHERE (payment_id IS NOT NULL)"
+    },
+    {
+     "name": "subscriptions_user_idx",
+     "def": "CREATE INDEX subscriptions_user_idx ON public.subscriptions USING btree (user_id, ends_at DESC)"
+    }
+   ]
+  },
+  "support_leads": {
+   "name": "support_leads",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": true
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "telegram_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "channel",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "name",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "''::text",
+     "identity": false
+    },
+    {
+     "name": "question",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "summary",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "temp",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "reason",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "''::text",
+     "identity": false
+    },
+    {
+     "name": "draft",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "cta",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'none'::text",
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'pending'::text",
+     "identity": false
+    },
+    {
+     "name": "sent_text",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "decided_by",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "decided_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "kind",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'support'::text",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "decided_by"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "support_leads_decided_by_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "support_leads_user_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK ((channel = ANY (ARRAY['bot'::text, 'app'::text])))",
+    "CHECK (((telegram_id IS NOT NULL) OR (user_id IS NOT NULL)))",
+    "CHECK (((status = 'pending'::text) = (decided_at IS NULL)))",
+    "CHECK ((cta = ANY (ARRAY['none'::text, 'premium'::text, 'dars'::text])))",
+    "CHECK (((length(draft) >= 1) AND (length(draft) <= 1200)))",
+    "CHECK ((kind = ANY (ARRAY['support'::text, 'reengage3'::text, 'reengage7'::text])))",
+    "CHECK ((length(name) <= 200))",
+    "CHECK (((length(question) >= 1) AND (length(question) <= 3000)))",
+    "CHECK ((length(reason) <= 200))",
+    "CHECK ((length(sent_text) <= 3500))",
+    "CHECK ((status = ANY (ARRAY['pending'::text, 'sent'::text, 'edited'::text, 'rejected'::text])))",
+    "CHECK (((length(summary) >= 1) AND (length(summary) <= 300)))",
+    "CHECK ((temp = ANY (ARRAY['hot'::text, 'warm'::text, 'cold'::text])))"
+   ],
+   "indexes": [
+    {
+     "name": "support_leads_created_idx",
+     "def": "CREATE INDEX support_leads_created_idx ON public.support_leads USING btree (created_at DESC)"
+    },
+    {
+     "name": "support_leads_kind_idx",
+     "def": "CREATE INDEX support_leads_kind_idx ON public.support_leads USING btree (kind, status, created_at DESC)"
+    },
+    {
+     "name": "support_leads_pending_idx",
+     "def": "CREATE INDEX support_leads_pending_idx ON public.support_leads USING btree (created_at DESC) WHERE (status = 'pending'::text)"
+    }
+   ]
+  },
+  "support_messages": {
+   "name": "support_messages",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": true
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "telegram_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "channel",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "role",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "body",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "handoff",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "operator_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "operator_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "support_messages_operator_id_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "support_messages_user_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK (((length(body) >= 1) AND (length(body) <= 4000)))",
+    "CHECK ((channel = ANY (ARRAY['bot'::text, 'app'::text])))",
+    "CHECK ((role = ANY (ARRAY['user'::text, 'ai'::text, 'operator'::text, 'system'::text])))"
+   ],
+   "indexes": [
+    {
+     "name": "support_messages_created_idx",
+     "def": "CREATE INDEX support_messages_created_idx ON public.support_messages USING btree (created_at DESC)"
+    },
+    {
+     "name": "support_messages_tg_idx",
+     "def": "CREATE INDEX support_messages_tg_idx ON public.support_messages USING btree (telegram_id, created_at DESC) WHERE (telegram_id IS NOT NULL)"
+    },
+    {
+     "name": "support_messages_user_idx",
+     "def": "CREATE INDEX support_messages_user_idx ON public.support_messages USING btree (user_id, created_at DESC) WHERE (user_id IS NOT NULL)"
+    }
+   ]
+  },
+  "support_quota": {
+   "name": "support_quota",
+   "columns": [
+    {
+     "name": "key",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "day",
+     "pgType": "date",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "count",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "key",
+    "day"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [
+    "CHECK (((length(key) >= 1) AND (length(key) <= 200)))"
+   ],
+   "indexes": []
+  },
+  "support_relay": {
+   "name": "support_relay",
+   "columns": [
+    {
+     "name": "admin_chat_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "admin_message_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "telegram_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "admin_chat_id",
+    "admin_message_id"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "support_relay_user_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK (((telegram_id IS NOT NULL) OR (user_id IS NOT NULL)))"
+   ],
+   "indexes": [
+    {
+     "name": "support_relay_created_idx",
+     "def": "CREATE INDEX support_relay_created_idx ON public.support_relay USING btree (created_at)"
+    }
+   ]
+  },
+  "support_sessions": {
+   "name": "support_sessions",
+   "columns": [
+    {
+     "name": "telegram_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "mode",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "until",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "telegram_id"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [
+    "CHECK ((mode = ANY (ARRAY['ai'::text, 'op'::text])))"
+   ],
+   "indexes": []
+  },
+  "tg_group_members": {
+   "name": "tg_group_members",
+   "columns": [
+    {
+     "name": "chat_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "tg_user_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "name",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "''::text",
+     "identity": false
+    },
+    {
+     "name": "username",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "status",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": "'member'::text",
+     "identity": false
+    },
+    {
+     "name": "source",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "first_seen",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "last_seen",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    },
+    {
+     "name": "left_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "invited_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "invite_name",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "gift_sent_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    }
+   ],
+   "pk": [
+    "chat_id",
+    "tg_user_id"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [
+    "CHECK ((status = ANY (ARRAY['member'::text, 'admin'::text, 'left'::text, 'kicked'::text])))"
+   ],
+   "indexes": [
+    {
+     "name": "tg_group_members_user",
+     "def": "CREATE INDEX tg_group_members_user ON public.tg_group_members USING btree (tg_user_id)"
+    }
+   ]
+  },
+  "topic_skill": {
+   "name": "topic_skill",
+   "columns": [
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "unit",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "level",
+     "pgType": "int2",
+     "array": false,
+     "nullable": false,
+     "default": "2",
+     "identity": false
+    },
+    {
+     "name": "streak",
+     "pgType": "int2",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "answered",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "correct",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    },
+    {
+     "name": "updated_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "user_id",
+    "unit"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "topic_skill_user_id_fkey"
+    }
+   ],
+   "checks": [
+    "CHECK (((level >= 1) AND (level <= 3)))"
+   ],
+   "indexes": []
+  },
+  "topics": {
+   "name": "topics",
+   "columns": [
+    {
+     "name": "id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "nextval('topics_id_seq'::regclass)",
+     "identity": false
+    },
+    {
+     "name": "parent_id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "document_id",
+     "pgType": "int4",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "spec_code",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "title",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "slug",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "sort",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": "0",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "id"
+   ],
+   "uniques": [
+    [
+     "slug"
+    ]
+   ],
+   "fks": [
+    {
+     "cols": [
+      "document_id"
+     ],
+     "table": "documents",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "n",
+     "name": "topics_document_id_fkey"
+    },
+    {
+     "cols": [
+      "parent_id"
+     ],
+     "table": "topics",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "topics_parent_id_fkey"
+    },
+    {
+     "cols": [
+      "spec_code"
+     ],
+     "table": "spec_sections",
+     "fcols": [
+      "code"
+     ],
+     "onDelete": "n",
+     "name": "topics_spec_code_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "topics_parent_idx",
+     "def": "CREATE INDEX topics_parent_idx ON public.topics USING btree (parent_id)"
+    }
+   ]
+  },
+  "user_badges": {
+   "name": "user_badges",
+   "columns": [
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "badge_code",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "earned_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "user_id",
+    "badge_code"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "badge_code"
+     ],
+     "table": "badges",
+     "fcols": [
+      "code"
+     ],
+     "onDelete": "c",
+     "name": "user_badges_badge_code_fkey"
+    },
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "user_badges_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "variant_unlocks": {
+   "name": "variant_unlocks",
+   "columns": [
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "number",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "user_id",
+    "number"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "variant_unlocks_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  },
+  "weekly_reports": {
+   "name": "weekly_reports",
+   "columns": [
+    {
+     "name": "user_id",
+     "pgType": "uuid",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "week_start",
+     "pgType": "date",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "data",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "sent_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "user_id",
+    "week_start"
+   ],
+   "uniques": [],
+   "fks": [
+    {
+     "cols": [
+      "user_id"
+     ],
+     "table": "profiles",
+     "fcols": [
+      "id"
+     ],
+     "onDelete": "c",
+     "name": "weekly_reports_user_id_fkey"
+    }
+   ],
+   "checks": [],
+   "indexes": []
+  }
+ }
+}

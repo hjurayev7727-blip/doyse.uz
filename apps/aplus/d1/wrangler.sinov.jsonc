@@ -1,0 +1,8 @@
+// Faqat LOKAL mashq uchun (wrangler d1 execute --local --config d1/wrangler.sinov.jsonc).
+// Prod: o'tish kechasi `wrangler d1 create aplus` → asosiy wrangler.jsonc ga d1_databases (binding APLUS_DB) qo'shiladi (docs/D1-RUNBOOK.md).
+{
+  "name": "aplus-d1-sinov",
+  "main": "../cf-worker.ts",
+  "compatibility_date": "2026-10-20",
+  "d1_databases": [{ "binding": "APLUS_DB", "database_name": "aplus", "database_id": "00000000-0000-0000-0000-000000000000" }]
+}
