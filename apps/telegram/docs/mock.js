@@ -26,6 +26,12 @@
     } };
   // 25.11: «Milliy sertifikat» rejimi (?rejim=sert). ?ap=0 — A+ a'zosi emas (bugungi qadam, reyting va guruh yo'q)
   const AP0 = /[?&]ap=0/.test(location.search);
+  // 25.11 (5-qadam): ?dars=join|pending|renew — A+ guruh to'lovi holatlari
+  const DM = (/[?&]dars=(\w+)/.exec(location.search) || [])[1];
+  const OPTS = [{ code: 'oy', title: '1 oy', price_uzs: 290000, list_price_uzs: 390000 }, { code: 'kurs', title: 'Butun kurs (4 oy)', price_uzs: 990000, list_price_uzs: 1560000 }];
+  const CARD = { number: '8600 1234 5678 9012', holder: 'A+ HUQUQ' };
+  const JOIN = { status: DM === 'pending' ? 'pending' : 'open', last_group: 'GIPER', groups: [{ id: 7, name: 'GIPER', teacher_name: 'Jo‘rayev S.', options: OPTS }, { id: 8, name: 'LEADER', teacher_name: 'Karimova D.', options: OPTS.slice(0, 1) }], card: CARD, payme: true, credit: 0, name: ME.name, has_phone: false };
+  const GIPER = { id: 7, name: 'GIPER', paid_until: new Date(Date.now() + (DM === 'renew' ? 2 : 20) * 864e5).toISOString() };
   const QL = [[1, 'Davlat va huquq nazariyasi asoslari', 1, 60], [2, 'Huquqiy davlat tushunchasi', 1, 42], [3, 'O‘zbekiston Respublikasi Konstitutsiyasi', 2, 120], [4, 'Saylov kodeksi', 2, 38], [5, 'Fuqarolik kodeksi (umumiy qism)', 3, 74], [6, 'Jinoyat kodeksi (umumiy qism)', 3, 3]];
   const SQ = i => ({ q: 'Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi qanday davlat hisoblanadi?', o: ['Suveren demokratik respublika', 'Monarxiya', 'Federativ davlat', 'Konfederatsiya'], c: 0, e: 'Konstitutsiyaning 1-moddasi.', s: 'Konstitutsiya 1-m.' });
   Object.assign(R, {
@@ -39,8 +45,10 @@
     'web.aplus': b => AP0 ? { err: 'none' } : ({
       home: { ok: true, days_left: 47, plan: { steps: [{ key: 'daily', title: 'Kunlik test', detail: '20 savol · 15 daqiqa', done: true }, { key: 'variant', title: '3-variant (sinov imtihoni)', detail: 'Rasmiy format · 90 daqiqa', done: false }, { key: 'review', title: 'Xatolar ustida ishlash', detail: '12 ta savol', done: false }] } },
       rating: { ok: true, list: [['Karimov Aziz', 'Toshkent', 182], ['Rahimova Malika', 'Samarqand', 176], [ME.name, 'Toshkent', 171, 1], ['Yusupov Bekzod', 'Andijon', 160]].map(([name, region, score, me], k) => ({ rank: k + 1, name, region, score, is_me: !!me })) },
-      'dars.home': { ok: true, exam_days: 47, student: { group: { name: 'GIPER' }, my_place: 3, current: 1, is_today: true, current_label: '25-noyabr', topic: 'Konstitutsiyaviy tuzum asoslari',
+      'dars.home': DM === 'join' || DM === 'pending' ? { ok: true, exam_days: 47, student: null, join: JOIN } : { ok: true, exam_days: 47, student: { group: GIPER, renew: DM === 'renew' ? { groups: [{ id: 7, name: 'GIPER', teacher_name: '' }], options: OPTS, card: CARD, payme: true, hasPhone: true, credit: 0 } : undefined, my_place: 3, current: 1, is_today: true, current_label: '25-noyabr', topic: 'Konstitutsiyaviy tuzum asoslari',
         steps: [{ title: 'Materialni o‘qish', sub: '15 bet', state: 'done' }, { title: 'Test', sub: '20 savol', state: 'open' }, { title: 'Jonli quiz', sub: '20:00 da', state: '' }] } },
+      'dars.join': b.data && b.group ? { ok: true, message: 'So‘rov va chek qabul qilindi! To‘lov tasdiqlangach guruhga avtomatik qo‘shilasiz — botda xabar keladi.' } : { ok: false, message: 'Chek rasmini yuklang' },
+      'dars.payme': { url: null },
     })[b.x] || { err: 'x' },
   });
   const T0 = Date.now();

@@ -650,3 +650,15 @@ body.k-certp{margin:0;background:var(--k-white);color:var(--k-ink)}
 .sxtr{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
 .sxtr span{display:flex;flex-direction:column;padding:6px 10px;border-radius:12px;background:var(--k-chip);font-size:.75rem}.sxtr b{font-size:1rem}
 .sx .rk .tx{display:flex;flex-direction:column;min-width:0}
+/* A+ guruh to'lovi (25.11, 5-qadam) */
+.sxj{display:flex;flex-direction:column;gap:8px;padding:14px}
+.sxjg,.sxjo{display:flex;flex-wrap:wrap;gap:8px}
+.sxjg .chip{font:inherit;font-weight:700;font-size:.875rem;padding:8px 12px;border-radius:12px;border:1.5px solid var(--k-line);background:var(--k-card);color:var(--k-ink);min-height:40px}
+.sxjo .opt{font:inherit;display:flex;flex-direction:column;align-items:flex-start;gap:2px;flex:1 1 9rem;padding:10px 12px;border-radius:14px;border:1.5px solid var(--k-line);background:var(--k-card);color:var(--k-ink);text-align:left}
+.sxjo .opt small{font-size:.75rem;color:var(--k-mute);font-weight:700}.sxjo .opt b{font-size:1.0625rem}.sxjo .opt s{font-size:.75rem;color:var(--k-mute)}.sxjo .opt em{font-style:normal;font-weight:800;font-size:.75rem;color:var(--k-ok)}
+.sxjg [aria-pressed="true"],.sxjo [aria-pressed="true"]{border-color:var(--k-ink);background:var(--k-hero2)}
+.sxcard{width:100%;font:inherit;text-align:left;border:1.5px dashed var(--k-edge);background:var(--k-chip);margin:8px 0}
+.sxcard b{font-size:1.125rem;letter-spacing:.06em}
+.sxup{display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px;border-radius:14px;border:1.5px dashed var(--k-edge);text-align:center;cursor:pointer;margin-bottom:10px}
+.sxup img{max-width:100%;max-height:180px;border-radius:10px}.sxup.on{border-style:solid;border-color:var(--k-ok)}
+#m6 .cd.sxpw{border:1.5px solid var(--k-no)}

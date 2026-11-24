@@ -229,4 +229,14 @@ for (const [a, b] of M6P) {
   assert.match(js, /tgw\(\)&&tgw\(\)\.web\?ln\('site'/, 'Kompyuter ko‘rinishi — faqat brauzerda');
   assert.match(js, /\[\['sert','Milliy sertifikat'\],\['fan','Yuridik fanlar'\]\]/, 'sarlavhada almashtirgich');
 }
+// 11. A+ guruh to'lovi (25.11, 5-qadam): narx va summa mijozdan yuborilmaydi — faqat guruh/tarif kodi, ism, telefon, chek (A+ serverda hisoblaydi)
+{
+  const js = fs.readFileSync(path.join(HERE, 'src/m6.js'), 'utf8');
+  const calls = [...js.matchAll(/apCall\('dars\.(join|payme)',([^)]*)\)/g)];
+  assert.equal(calls.length, 2, 'dars.join va dars.payme — web.aplus ko‘prigi orqali, bittadan');
+  assert.match(calls.find(c => c[1] === 'payme')[2], /^\{group:SXJ\.g,option:SXJ\.o\}$/, 'Payme: faqat guruh va tarif kodi');
+  assert.match(js, /const o=\{group:SXJ\.g,option:SXJ\.o,data:SXJ\.img\}/, 'chek: guruh, tarif, rasm');
+  assert.doesNotMatch(js.slice(js.indexOf('async function sxJPay'), js.indexOf('/* o‘yin: m6')), /price|amount|sum:/, 'pul miqdori mijozdan ketmaydi');
+  assert.match(js, /d\.length>19e5/, 'chek ≤ 1,9 MB (Worker ruxsati 1,99 MB)');
+}
 console.log('✅ telegram: %d fayl, inline CSS tokenlarda, %d juft AA, m6: %d juft AA, kirill/havola/tarif/statik testlari', refs.length, PAIRS.length, M6P.length);

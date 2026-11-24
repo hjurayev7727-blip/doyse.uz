@@ -552,7 +552,7 @@ async function payGo(k){const e=R.querySelector('#k-payE'),vipK=k==='vip';const 
  if(e){e.textContent=r&&r.pending?'So‘rov qabul qilindi — tasdiqlanishini kuting.':errT(r);e.hidden=false}}
 // paid_<id> bilan qaytganda Payme tasdig‘i bir necha soniya kechikishi mumkin — 8 marta, 2,5 s oralig‘ida
 async function payPoll(n){await payCheck();if(payWatch&&n<8)setTimeout(()=>payPoll(n+1),2500);else if(payWatch&&n>=8)toast('To‘lov hali tasdiqlanmadi — bir necha daqiqadan keyin Profilda tarifni tekshiring')}
-async function payCheck(){if(!payWatch||Date.now()-payWatch.t>30*60e3)return;
+async function payCheck(){if(SX.pw){SX.pw=0;sxRe()}if(!payWatch||Date.now()-payWatch.t>30*60e3)return;
  if(!payWatch.vip&&payWatch.id){const r=await call('pay.check',{id:payWatch.id});if(r&&r.status==='paid'){payWatch=null;toast('✅ Premium faollashdi!');await refresh();return}}
  const T=await call('m6.tier',{});if(T&&T.ok){const was=tier();S.T=T;if(T.tier!==was){payWatch=null;toast(T.tier==='vip'?'👑 VIP faollashdi!':'✅ Premium faollashdi!');render(1)}}}
 
@@ -720,14 +720,62 @@ function sxDoyse(){const R=SX.rt;let h='<div class="r17b" style="background-imag
 const SXS={done:'✓',late:'!',live:'●'};
 function sxDars(){const D_=SX.dh,s=D_&&!D_.err&&D_.student,g=s&&s.group;let h='<div class="r17b" style="background-image:url(r17/b-dars.webp)" aria-hidden="true"></div>';
  if(D_===undefined)return h+sxWait('sxd');
+ if(!g&&D_.join)return h+sxJoin(D_.join,D_.exam_days);
  if(!g)return h+'<div class="cd emp">'+XDs('oylayapti',110)+'<b>A+ guruh darslari</b><span class="sm">Siz hali A+ guruhida emassiz. Guruhga qo‘shilsangiz, darslar, topshiriqlar va jadval shu yerda chiqadi.</span><button type="button" class="btn yl sm2" data-a="tab" data-tab="1">Hozircha — qonunlar bo‘yicha mashq</button></div>';
- h+='<div class="cd row"><span class="av" style="width:44px;height:44px;font-size:1rem" aria-hidden="true">'+E(ini(g.name||'A+'))+'</span><div class="tx"><b style="font-size:1rem">'+E(g.name||'A+ guruhi')+'</b><span class="sm">'+(D_.exam_days!=null?'Imtihongacha '+D_.exam_days+' kun':'')+(s.my_place?' · reytingda '+s.my_place+'-o‘rin':'')+'</span></div></div>';
+ h+='<div class="cd row"><span class="av" style="width:44px;height:44px;font-size:1rem" aria-hidden="true">'+E(ini(g.name||'A+'))+'</span><div class="tx"><b style="font-size:1rem">'+E(g.name||'A+ guruhi')+'</b><span class="sm">'+(D_.exam_days!=null?'Imtihongacha '+D_.exam_days+' kun':'')+(s.my_place?' · reytingda '+s.my_place+'-o‘rin':'')+'</span></div></div>'+sxPaid(g,s.renew);
  if(s.current)h+='<div class="cd sxd"><span class="sm">'+(s.is_today?'Bugungi dars':'Oxirgi dars')+(s.current_label?' · '+E(s.current_label):'')+'</span><b class="t">'+E(s.topic||'Dars')+'</b>'+
   (s.steps||[]).map((x,k)=>'<div class="row sxs'+(x.state==='done'?' ok':'')+'"><span class="sxn" aria-hidden="true">'+(SXS[x.state]||k+1)+'</span><div class="tx"><b>'+E(x.title||'')+'</b>'+(x.sub||x.score?'<span class="sm">'+E(x.sub||'')+(x.score?' · '+E(x.score):'')+'</span>':'')+'</div></div>').join('')+
   '<button type="button" class="btn yl" data-a="sxdars">Darsni ochish ↗</button></div>';
  else h+='<div class="cd"><span class="sm">Kurs topshiriqlari dars kunlari 06:00 da shu yerda ochiladi.'+(s.next_label?' Keyingi dars: <b>'+E(s.next_label)+'</b>.':'')+'</span></div>';
  if((s.debts||[]).length)h+='<div class="h2">Qarzlar <small>kechikkan</small></div><div class="cd">'+s.debts.map(t=>'<div class="row sxs"><span class="sxn no" aria-hidden="true">!</span><div class="tx"><b>'+E(t.title)+'</b><span class="sm">'+E(t.sub||'')+'</span></div></div>').join('')+'</div>';
  return h}
+/* ---------- A+ guruh to‘lovi (25.11, 5-qadam; docs/APLUS-TOLOV-USTOZ.md) ----------
+   Narx, chek tekshiruvi, Payme buyurtmasi, a’zolik muddati — A+ serverida (dars.join / dars.payme); bu yerda faqat forma (saytdagi aplusdars.js bilan bir xil). */
+const SXJ={g:null,o:null,n:null,p:'',img:null};
+const som=n=>fmt(n)+' so‘m';
+const SXE={ro:'Sinov rejimi: to‘lov yuborilmaydi.',off:'A+ hozir ulanmagan — birozdan keyin urining.',aplus:'A+ serveri javob bermadi — qayta urining.'};
+const sxErr=r=>(r&&r.message)||SXE[ER(r)]||errT(r);
+const sxLeft=d=>d?Math.ceil((Date.parse(d)-Date.now())/864e5):null;
+function sxPaid(g,rn){const L=sxLeft(g.paid_until);if(L==null)return '';
+ const warn=L<=3;let h='<div class="cd row'+(warn?' sxpw':'')+'"><span class="ic '+(warn?'o':'y')+'" aria-hidden="true">'+ic('clock')+'</span><div class="tx"><b>'+(L<0?'To‘lov muddati o‘tgan':L===0?'To‘lov muddati bugun tugaydi':L+' kun qoldi')+'</b><span class="sm">'+certDs(Date.parse(g.paid_until))+' gacha to‘langan</span></div></div>';
+ if(!warn)return h;
+ return h+(rn?sxPayForm(Object.assign({status:'open'},rn),1):'<div class="cd"><span class="sm">Uzaytirish uchun A+ adminiga yozing — to‘lov tasdiqlangach muddat avtomatik uzayadi.</span></div>')}
+function sxJoin(J,ex){return '<div class="cd sxj"><b style="font-size:1rem">Guruhda o‘qish</b><span class="sm">Ustoz bilan har kuni: dars materiali, kunlik test, uy vazifasi, jonli quiz va haftalik reyting.'+(ex!=null?' Imtihongacha '+ex+' kun.':'')+'</span></div>'+sxPayForm(J,0)+
+ '<button type="button" class="cd row sxl" data-a="pay"><span class="ic y" aria-hidden="true">'+ic('crown')+'</span><div class="tx"><b>Guruhsiz — Premium</b><span class="sm">A+ kursi va DOYSE mashqlari bitta obunada · Payme</span></div><span class="chev" aria-hidden="true">›</span></button>'}
+function sxPayForm(J,renew){
+ if(J.status==='pending')return '<div class="cd sxj"><b>So‘rovingiz ko‘rib chiqilmoqda</b><span class="sm">'+(J.last_group?E(J.last_group)+' guruhi · ':'')+'To‘lov cheki admin tekshiruvida. Tasdiqlangach guruhga avtomatik qo‘shilasiz — botda xabar keladi.</span><button type="button" class="btn wh sm2" data-a="sxjre">Yangilash</button></div>';
+ const gs=J.groups||[];if(J.status==='closed'||!gs.length)return '<div class="cd"><span class="sm">Hozir qabul ochiq guruh yo‘q. Yangi guruh ochilganda kanalda e’lon qilinadi.</span></div>';
+ const g=gs.find(x=>x.id===SXJ.g)||gs[0];SXJ.g=g.id;
+ const os=g.options||J.options||[],off=x=>x.list_price_uzs?1-x.price_uzs/x.list_price_uzs:0,best=os.reduce((b,x)=>!b||off(x)>=off(b)?x:b,null),o=os.find(x=>x.code===SXJ.o)||best;SXJ.o=o&&o.code;
+ let h='<div class="cd sxj">'+(J.status==='rejected'?'<span class="err">Oldingi so‘rov rad etilgan — to‘g‘ri chekni qayta yuboring.</span>':'');
+ if(!renew)h+='<b>1. Guruh</b><div class="sxjg">'+gs.map(x=>'<button type="button" class="chip" data-a="sxjg" data-g="'+x.id+'" aria-pressed="'+(x.id===g.id)+'">'+E(x.name)+(x.teacher_name?' · '+E(x.teacher_name):'')+'</button>').join('')+'</div>';
+ h+='<b>'+(renew?'Uzaytirish':'2. Tarif')+'</b><div class="sxjo">'+os.map(x=>{const p=Math.round(off(x)*100);return '<button type="button" class="opt" data-a="sxjo" data-o="'+E(x.code)+'" aria-pressed="'+(o&&x.code===o.code)+'"><small>'+E(x.title||x.code)+(best&&x.code===best.code&&p?' · eng foydali':'')+'</small><b>'+som(x.price_uzs)+'</b>'+(x.list_price_uzs?'<s>'+som(x.list_price_uzs)+'</s> <em>−'+p+'%</em>':'')+'</button>'}).join('')+'</div>';
+ if(J.credit)h+='<span class="sm">Premium qoldig‘ingiz ('+som(J.credit)+') narxdan ayirilgan.</span>';
+ if(!renew||!J.hasPhone&&!J.has_phone)h+=(renew?'':'<b>3. Ma’lumotlar</b><label class="sm" for="k-sxjn">Ism-familiya</label><input class="in" id="k-sxjn" data-sxj="n" maxlength="120" autocomplete="name" value="'+E(SXJ.n!=null?SXJ.n:J.name||'')+'">')+
+  (J.has_phone||J.hasPhone?'':'<label class="sm" for="k-sxjp">Telefon</label><input class="in" id="k-sxjp" data-sxj="p" type="tel" inputmode="tel" autocomplete="tel" placeholder="90 123 45 67" value="'+E(SXJ.p)+'">');
+ h+='</div>';
+ if(J.payme)h+='<div class="cd sxj"><b>Payme orqali</b><span class="sm">Karta bilan onlayn — tasdiq avtomatik, chek kerak emas.</span><button type="button" class="btn yl" data-a="sxjpay">Payme · '+(o?som(o.price_uzs):'')+'</button></div>';
+ if(J.card)h+='<div class="cd sxj"><b>Karta orqali (chek bilan)</b><span class="sm">'+(o?som(o.price_uzs)+' ni':'To‘lovni')+' kartaga o‘tkazing va chek rasmini yuklang.'+(J.card.note?' '+E(J.card.note):'')+'</span>'+
+  '<button type="button" class="cd row sxcard" data-a="sxjcopy" data-n="'+E(J.card.number)+'"><div class="tx"><b>'+E(J.card.number)+'</b><span class="sm">'+E(J.card.holder||'')+' · nusxalash</span></div></button>'+
+  '<label class="sxup'+(SXJ.img?' on':'')+'"><input type="file" accept="image/*" id="k-sxjf" hidden>'+(SXJ.img?'<img src="'+SXJ.img+'" alt="Tanlangan chek"><span class="sm">Chek tanlandi · almashtirish</span>':'<b>📎 Chek rasmini tanlang</b><span class="sm">JPG, PNG · skrinshot ham bo‘ladi</span>')+'</label>'+
+  '<button type="button" class="btn yl" data-a="sxjsend" data-r="'+(renew?1:0)+'">Chekni yuborish</button><span class="sm">Chekni admin tekshiradi. Soxta yoki takroriy chek qabul qilinmaydi.</span></div>';
+ return h}
+function sxRe(){delete LZ.sxd;SX.dh=undefined;render(1)}
+/* chek: ≤1600 px JPEG, ≤2 MB data URL (A+ chegarasi 2,2 MB; Worker ruxsati 1,99 MB) */
+function sxImg(f){if(!f)return;if(!/^image\//.test(f.type))return toast('Faqat rasm (JPG, PNG)');
+ const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,1600/Math.max(im.width,im.height)),c=D.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);
+  const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);let q=.85,d=c.toDataURL('image/jpeg',q);while(d.length>19e5&&q>.4){q-=.15;d=c.toDataURL('image/jpeg',q)}
+  if(d.length>19e5)return toast('Rasm juda katta');SXJ.img=d;render(1)};im.onerror=()=>toast('Rasmni o‘qib bo‘lmadi');im.src=fr.result};fr.readAsDataURL(f)}
+async function sxJPay(){const r=await apCall('dars.payme',{group:SXJ.g,option:SXJ.o});
+ if(r&&r.url){SX.pw=1;openL(r.url);toast('To‘lov oynasi ochildi — to‘lagach shu yerga qayting');return}
+ toast(r&&r.err?sxErr(r):'Payme hozir ishlamayapti — karta orqali to‘lang')}
+async function sxJSend(el){const n=SXJ.n!=null?SXJ.n.trim():String((SX.dh&&SX.dh.join&&SX.dh.join.name)||'').trim(),ph=R.querySelector('#k-sxjp');
+ if(el.dataset.r!=='1'&&n.length<2)return toast('Ism-familiyangizni yozing');
+ if(ph&&SXJ.p.replace(/\D/g,'').length<9)return toast('Telefon raqamini to‘g‘ri kiriting');
+ if(!SXJ.img)return toast('Avval chek rasmini tanlang');
+ const o={group:SXJ.g,option:SXJ.o,data:SXJ.img};if(n)o.full_name=n;if(ph)o.phone=SXJ.p.trim();
+ const r=await apCall('dars.join',o);if(!r||!r.ok)return toast(sxErr(r));
+ SXJ.img=null;sheet(shh('check','y','Chek qabul qilindi',E(r.message||''))+'<button type="button" class="btn yl" data-a="close">Yaxshi</button>');sxRe()}
 /* o‘yin: m6 test dvigateli (javoblar to‘plamda — natija serverga yozilmaydi, saytdagi O3S o‘yini kabi) */
 async function sxOyin(id){const r=await call('sert.set',{qonun:id},12000);if(!r||!r.ok)return toast(errT(r));
  if((r.q||[]).length<3)return toast('Bu qonun bo‘yicha o‘yin savollari hali yetarli emas');
@@ -849,6 +897,9 @@ Object.assign(A,{   // 25.11: rejim almashtirgich va «Milliy sertifikat» amall
  sxans:e=>{const T=SX.run;if(!T)return;const i=+e.dataset.i,j=+e.dataset.j;T.ans[i]=j;R.querySelectorAll('#k-sx'+i+' .op').forEach(o=>{const on=+o.dataset.j===j;o.classList.toggle('on',on);o.setAttribute('aria-pressed',String(on))});sxTick()},
  sxfin:()=>sxFinish(0),sxfin2:()=>sxFinish(0,1),sxcont:()=>sxTest(),
  site:()=>{location.href='https://doyse.uz/?site=1'},   // brauzer: saytning kompyuter ko‘rinishi (sayt dy_site=1 eslaydi)
+ sxjg:e=>{SXJ.g=+e.dataset.g;SXJ.o=null;render(1)},sxjo:e=>{SXJ.o=e.dataset.o;render(1)},sxjre:()=>sxRe(),
+ sxjpay:e=>busy(e,sxJPay),sxjsend:e=>busy(e,()=>sxJSend(e)),
+ sxjcopy:e=>{const n=e.dataset.n.replace(/\s/g,'');(navigator.clipboard?navigator.clipboard.writeText(n):Promise.reject()).then(()=>toast('Karta raqami nusxalandi'),()=>toast(e.dataset.n))},
  sxap:()=>openL('https://doyse.uz/#/abituriyent'),sxdars:()=>openL('https://doyse.uz/#/aplus/dars')
 });
 async function jk(kind){if(KOM()){toast(ERRT.ko);return null}const r=await call('m6.jk',{kind});if(r&&r.ok){coinSet(r.coin);return r}toast(ER(r)==='coin'?'Tanga yetmaydi — '+(r.need||(kind==='50'?10:15))+' 🪙 kerak':errT(r));return null}
@@ -895,7 +946,8 @@ function events(){
  R.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&R.contains(b)){const f=A[b.dataset.a];if(f){e.preventDefault();f(b)}return}const t=e.target.closest('[data-tab]');if(t)A.tab(t)});
  R.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='k-kodF')busy(e.target.querySelector('button'),()=>joinCode(R.querySelector('#k-kodIn').value));
   if(e.target.id==='k-numF'){const v=R.querySelector('#k-numIn').value.trim(),er=R.querySelector('#k-numE');if(!/^-?\d+([.,]\d+)?$/.test(v)){er.textContent='Faqat son yozing, masalan 3.';er.hidden=false;return}answer(v)}});
- R.addEventListener('input',e=>{const id=e.target.id;if(id==='k-mkR'){DB.n=+e.target.value;mkSync()}else if(id==='k-pkR'){const v=+e.target.value,cap=capN();if(cap&&v>cap){pkSet(cap);if(!e.target.dataset.w){e.target.dataset.w=1;toast(pro()?'Ko‘prog‘i — VIP’da (cheklovsiz)':(cap+1)+'–'+proN()+' — Premium, cheklovsiz — VIP')}return}pkSet(v)}else if(id==='k-kodIn')R.querySelector('#k-kodE').hidden=true;else if(id==='k-numIn')R.querySelector('#k-numE').hidden=true;else if(e.target.dataset&&e.target.dataset.sxin!=null&&SX.run){SX.run.ans[+e.target.dataset.sxin]=e.target.value;sxTick()}});
+ R.addEventListener('input',e=>{const id=e.target.id;if(id==='k-mkR'){DB.n=+e.target.value;mkSync()}else if(id==='k-pkR'){const v=+e.target.value,cap=capN();if(cap&&v>cap){pkSet(cap);if(!e.target.dataset.w){e.target.dataset.w=1;toast(pro()?'Ko‘prog‘i — VIP’da (cheklovsiz)':(cap+1)+'–'+proN()+' — Premium, cheklovsiz — VIP')}return}pkSet(v)}else if(id==='k-kodIn')R.querySelector('#k-kodE').hidden=true;else if(id==='k-numIn')R.querySelector('#k-numE').hidden=true;else if(e.target.dataset&&e.target.dataset.sxj)SXJ[e.target.dataset.sxj]=e.target.value;else if(e.target.dataset&&e.target.dataset.sxin!=null&&SX.run){SX.run.ans[+e.target.dataset.sxin]=e.target.value;sxTick()}});
+ R.addEventListener('change',e=>{if(e.target.id==='k-sxjf')sxImg(e.target.files&&e.target.files[0])});
  D.addEventListener('keydown',e=>{if(e.key==='Escape'&&S.mounted)back()});
  W.addEventListener('resize',()=>{if(S.tab===1)drawMap()});
  D.addEventListener('visibilitychange',()=>{if(!D.hidden&&S.mounted){payCheck();if(Date.now()-(S.lastR||0)>60e3){S.lastR=Date.now();refresh()}}});

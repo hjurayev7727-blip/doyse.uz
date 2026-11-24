@@ -6,6 +6,7 @@ import { fmt, grName, kun, som } from "@/lib/fmt.ts";
 import { XAVF } from "@/lib/sections.ts";
 import type { ActSpec } from "../_c/Act.tsx";
 import { ActCard, Head, KvCard, ListCard, read, rowsOf, Tabs, tab, type R } from "../_c/Kit.tsx";
+import { davomat, qarzdorlar } from "@/lib/qarz.ts";
 
 const T: [string, string][] = [["doyse", "DOYSE guruhlari"], ["aplus", "A+ guruhlari"], ["ustozlar", "Ustozlar"]];
 const s = (v: unknown) => String(v ?? "");
@@ -163,6 +164,16 @@ async function AplusGroup({ g, opts }: { g: R; opts: [string, string][] }) {
             fields: [{ k: "to", label: "Yangi guruh", type: "select", options: other }], before: { guruh: name }, after: { guruh: "{to}" } } as ActSpec] : []),
           { side: "aplus", a: "removeMember", label: "Chiqarish", kind: "d", title: `${s(x.name)}: guruhdan chiqarish`, form: { group, user: s(x.user_id) }, danger: XAVF.xabar, before: { guruh: name }, after: { guruh: "yo'q", talaba: "botda xabar oladi" } },
         ]} />
+      {/* 25.11 (5-qadam, docs APLUS-TOLOV-USTOZ): A+ «Ustoz rejimi»siz — to'lov qarzdorlari va davomat shu yerda, r.group dan */}
+      {!r.err && <div className="cols">
+        <ListCard title="To'lov qarzdorlari" side="aplus" rows={qarzdorlar(rowsOf(r, "members"))} empty="Muddati o'tgan yoki 3 kun ichida tugaydigan a'zo yo'q."
+          note="Talaba Mini App'da (Milliy sertifikat → Dars) Payme yoki chek bilan uzaytiradi; chek «Pul» bo'limida tasdiqlanadi."
+          cols={[{ k: "name", t: "Ism" }, { k: "qoldi", t: "Holat", v: (x) => { const n = Number(x.qoldi); return <span className={`chip ${n < 0 ? "c-bad" : "c-warn"}`}>{n < 0 ? `${-n} kun o'tgan` : n === 0 ? "bugun tugaydi" : `${n} kun qoldi`}</span>; } }, { k: "paid_until", t: "Gacha", v: (x) => kun(s(x.paid_until)) }]}
+          acts={(x) => [{ side: "aplus", a: "extendMember", label: "Uzaytir", title: `${s(x.name)}: muddatni uzaytirish`, form: { group, user: s(x.user_id) }, danger: XAVF.pul,
+            fields: [{ k: "act", label: "Qancha", type: "select", options: [["3", "+3 kun"], ["7", "+7 kun"], ["14", "+14 kun"], ["free", "bepul oy"]] }], before: { muddat: kun(s(x.paid_until)) }, after: { muddat: "{act}" } }]} />
+        <ListCard title="Davomat · 3+ kun faolsiz" side="aplus" rows={davomat(rowsOf(r, "members"))} empty="Hamma a'zo so'nggi 3 kunda mashq qilgan."
+          cols={[{ k: "name", t: "Ism" }, { k: "yoq", t: "Faolsiz", v: (x) => (x.yoq == null ? "hech qachon" : `${x.yoq} kun`) }, { k: "done", t: "Vazifa", num: true }]} />
+      </div>}
     </>
   );
 }
