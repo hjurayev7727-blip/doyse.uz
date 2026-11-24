@@ -1,6 +1,6 @@
 import "server-only";
 import { toMiniAppLink } from "@/lib/telegram";
-import type { BotApi } from "@/lib/bot/api";
+import { createBotApi, type BotApi } from "@/lib/bot/api";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 
 /** Asosiy kanal @huquq_juraev (marketing postlari). Raqamli id — username o'zgarsa ham ishlaydi */
@@ -42,7 +42,10 @@ type Post = {
 };
 
 /** Vaqti kelgan kanal postlarini bot nomidan yuboradi (kanal cron’i 12:00/13:00 va eslatma cron’i 08:00/20:00 chaqiradi). */
-export async function sendDueChannelPosts(api: BotApi): Promise<{ sent: number; due: number }> {
+/** Kanal postlari @sultonjuraev_bot dan (egasi 24.11, MED-0016): CHANNEL_BOT_TOKEN bo'lsa shu bot, bo'lmasa asosiy bot.
+ * Diqqat: Telegram file_id har bot uchun alohida — kanal posti rasmini shu bot orqali yuklang (yoki https URL bering). */
+export async function sendDueChannelPosts(mainApi: BotApi): Promise<{ sent: number; due: number }> {
+  const channelApi = process.env.CHANNEL_BOT_TOKEN ? createBotApi(process.env.CHANNEL_BOT_TOKEN) : mainApi;
   const admin = createSupabaseAdmin();
   const { data } = await admin.from("channel_posts").select("id, chat, photo_file_id, photo_file_ids, video_file_id, text, buttons, poll")
     .is("sent_at", null).lte("send_at", new Date().toISOString()).order("send_at").limit(10).returns<Post[]>();
@@ -52,7 +55,8 @@ export async function sendDueChannelPosts(api: BotApi): Promise<{ sent: number; 
     const { data: claimed } = await admin.from("channel_posts").update({ sent_at: new Date().toISOString() }).eq("id", p.id).is("sent_at", null).select("id");
     if (!claimed?.length) continue;
     // «Mini App 1-o'rinda»: eski ?start= havolalari ?startapp= ga — bosilganda to'g'ridan Mini App ochiladi
-    const own = p.chat === CHANNEL; // 3 tugma faqat kanalga (guruh postlariga emas)
+    const own = p.chat === CHANNEL; // 3 tugma va kanal boti faqat kanalga (guruh postlariga emas)
+    const api = own ? channelApi : mainApi;
     const buttons = [...p.buttons.map((row) => row.map((b) => ({ ...b, url: toMiniAppLink(b.url) }))), ...(own ? CHANNEL_BUTTONS : [])];
     const markup = buttons.length ? { reply_markup: { inline_keyboard: buttons } } : {};
     // Karusel (Bot API sendRichMessage): matn «<tg-slideshow» bilan boshlansa — rich HTML; qator oxirgi </p> ichiga qo'shiladi
