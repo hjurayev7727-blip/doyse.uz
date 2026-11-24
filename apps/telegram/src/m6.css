@@ -597,3 +597,32 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
 .k-hdr:has(.fanp) .tt{display:none}.k-hdr:has(.fanp) .fanp{max-width:none;flex:1;min-width:0}
 .stp3 span{background:var(--k-brand-l)!important}
 .dk2:not(.sud){padding:10px 13px}
+/* 24.11: jonli duel va sertifikat (eski interfeysdan ko‘chdi, docs/ESKI-YOPISH.md) — «A · Yumshoq 3D»: oq karta ramkasiz, qizil faqat «JONLI» belgida */
+.dub{display:flex;align-items:center;gap:10px;background:var(--k-card);border-radius:var(--rad);padding:10px 14px;box-shadow:0 1px 0 var(--k-sh-a2),0 12px 28px -14px var(--k-sh-a)}
+.dub .lvm{display:inline-flex;align-items:center;gap:4px;font-size:.75rem;font-weight:800;color:var(--k-red-d);letter-spacing:.04em;margin-right:auto}
+.dub .lvm svg{width:16px;height:16px}
+.dub .sc{display:flex;flex-direction:column;align-items:center;min-width:64px;max-width:7.5rem}
+.dub .sc b{font-family:var(--f-d);font-size:1.5rem;line-height:1.1}
+.dub .sc .sm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.dub em{font-style:normal;font-weight:800;color:var(--k-mute)}
+.dct{font-family:var(--f-d);font-size:4rem;line-height:1}
+.dres{font-family:var(--f-d);font-size:2.25rem}
+.k-ct{display:flex;flex-direction:column;gap:8px;background:var(--k-card);border-radius:var(--rad);padding:16px;box-shadow:0 1px 0 var(--k-sh-a2),0 12px 28px -14px var(--k-sh-a)}
+.k-ct .ok{display:inline-flex;align-items:center;gap:6px;color:var(--k-ok);font-weight:800}
+.k-ct .ok svg{width:18px;height:18px}
+.k-ct .no{color:var(--k-no);font-weight:700}
+.k-ct .nm{font-family:var(--f-d);font-size:1.25rem}
+.k-cg{position:fixed;inset:0;z-index:300;background:var(--k-shade);display:flex;align-items:flex-end;justify-content:center;font-family:'M6 Text',system-ui,sans-serif;color:var(--k-ink)}
+.k-cg .in{position:relative;width:100%;max-width:30rem;background:var(--k-bg);border-radius:24px 24px 0 0;padding:44px 16px calc(16px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:12px}
+.k-cg .k-x{position:absolute;top:8px;right:10px;width:44px;height:44px;border:0;background:none;font-size:1.5rem;color:var(--k-ink)}
+.k-cg .btn{border:0;padding:14px;font-weight:800;font-size:1rem;background:var(--k-brand);color:var(--k-brand-ink)}
+.k-cg .emp,.k-cg .sm{color:var(--k-mute)}
+/* chop etiladigan sertifikat (?cert=…&print=1) — A4 albom */
+@page{size:A4 landscape;margin:0}
+body.k-certp{margin:0;background:var(--k-white);color:var(--k-ink)}
+.k-cert{width:297mm;height:210mm;box-sizing:border-box;padding:22mm;border:10px double var(--k-gold3);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:Georgia,serif}
+.k-cert h1{font-size:2.625rem;letter-spacing:8px;color:var(--k-gold3);margin:0}
+.k-cert h2{font-size:1.875rem;margin:18px 0 6px}
+.k-cert .s{font-size:1.125rem;line-height:1.6;max-width:200mm}
+.k-cert .f{margin-top:26px;font-size:.8125rem;color:var(--k-mute)}
+.k-cert.no{width:auto;height:auto;border:0;font-family:system-ui,sans-serif}

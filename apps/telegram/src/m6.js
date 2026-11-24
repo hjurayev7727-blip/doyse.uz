@@ -30,14 +30,17 @@
  // URL, @nik, e-pochta va domenlar o‘zgarmaydi; raqamlar va «JK 4-m. 2-q.» → «ЖК 4-м. 2-қ.» (o‘qiladi)
  G.m6cyr=s=>String(s).replace(/(https?:\/\/\S+|[\w.-]+@[\w.-]+|@\w+|\b[\w-]+\.(?:uz|com|me|org|ru)\b\S*)|([A-Za-z][A-Za-z'‘’ʻʼ`]*)/g,(m,skip,w)=>skip?m:word(w));
  /* Kirish havolasi (index.html start_param → ?room/duel/hub/cert/prem/paid/sp) → v6 dagi joy.
-    old — eski oqim (jonli seminar xonasi, jonli duel, sertifikat, uyga vazifa/maqsad: v6 da dvigateli yo‘q); tab — bo‘lim (+ amal) */
- const HUB={daily:[0,'daily'],dt:[0,'daily'],contest:[2],top:[2,'reyting'],nz:[1],blitz:[1,'blits'],diag:[1,'diag'],smart:[1,'aqlli'],badges:[4]};
+    old — eski oqim (faqat jonli seminar xonasi, docs/ESKI-YOPISH.md); duel/cert — m6 ekrani; tab — bo‘lim (+ amal).
+    24.11: noma’lum hub (uyga vazifa, maqsad — v6 da yo‘q) eski oqimga emas, Boshga */
+ const HUB={daily:[0,'daily'],dt:[0,'daily'],contest:[2],top:[2,'reyting'],nz:[1],blitz:[1,'blits'],diag:[1,'diag'],smart:[1,'aqlli'],badges:[4],var:[1],modes:[1]};
  G.m6route=s=>{const q=new URLSearchParams(s),sp=q.get('sp')||'',h=q.get('hub')||'',id=x=>String(x).replace(/[^A-Za-z0-9]/g,'').slice(0,16);
   if(q.get('spd'))return null;   // bu havola allaqachon ishlangan (sahifa qayta yuklangan)
-  if(q.get('room')||q.get('duel')||q.get('cert'))return {k:'old'};
+  if(q.get('room'))return {k:'old'};
+  if(q.get('cert'))return {k:'cert',id:id(q.get('cert'))};
+  if(q.get('duel'))return {k:'duel',id:id(q.get('duel'))};
   if(q.get('paid'))return {k:'paid',id:id(q.get('paid'))};
   if(q.get('prem'))return {k:'pay'};
-  if(h)return HUB[h]?{k:'tab',tab:HUB[h][0],a:HUB[h][1]||''}:{k:'old'};
+  if(h){const x=HUB[h]||[0];return {k:'tab',tab:x[0],a:x[1]||''}}
   if(/^(j|pair)_[A-Za-z0-9]{4,16}$/.test(sp))return {k:'sp',sp};
   return null};
  /* To‘lov oynasi tariflari (16.11 qarori 7): narx faqat serverdan (sub.status plans, m6.tier vip) — narxsiz tarif chiqmaydi.
@@ -582,9 +585,78 @@ async function scanned(s){let m=s.match(/startapp=([A-Za-z0-9_-]+)/)||s.match(/^
  if(/^j_[A-Za-z0-9]{4,16}$/.test(p)){const t=tgw();const r=await call('tg.join',{init:t&&t.initData,code:p.slice(2)},12000);toast(r&&r.ok?(r.pending?'So‘rov yuborildi — ustoz tasdiqlaydi':'Guruhga qo‘shildingiz!'):errT(r));if(r&&r.ok&&!r.pending){try{ME=meFrom(r,ME);sv('me',ME)}catch(e){}location.reload()}return true}
  if(/^pair_/.test(p)){const r=await call('pair.join',{code:p});toast(r&&r.ok?'🔥 Juft seriya boshlandi!':errT(r));refresh();return true}
  if(/^hub_/.test(p)){go6('?hub='+encodeURIComponent(p.slice(4)));return true}
- if(/^duel_[A-Za-z0-9]{4,16}$/.test(p)){toOld({duel:p.slice(5)});return true}
+ if(/^duel_[A-Za-z0-9]{4,16}$/.test(p)){duelJoin(p.slice(5));return true}
  if(/^paid_[A-Za-z0-9]{4,16}$/.test(p)){go6('?paid='+p.slice(5));return true}
  return false}
+
+/* ---------- jonli duel (?duel=, duel_ QR, «Do‘stni chaqirish»): duel.join/state/ans/cancel — eski center.js duelLoop bilan bir xil.
+   Ilovadan chiqish (cheat, server qoidasi): 2-chiqish — joriy savol 0 ball, 3-chiqish — qolgan savollar javobsiz ---------- */
+let DU=null,DUG=0;
+const DUE={busy:'Bu duel band — boshqa raqib qo‘shilgan.',old:'Duel muddati o‘tgan (24 soat).',cancel:'Duel bekor qilingan.',fan:'Bu duel boshqa fandan — avval o‘sha fanga o‘ting.',none:'Duel topilmadi.',auth:ERRT.auth};
+async function duelJoin(id){if(KOM())return toast(ERRT.ko);const r=await call('duel.join',{id},10000);
+ if(!r||!r.ok)return sheet(shh('swords','o','Jonli duel','Do‘st bilan 1 ga 1')+'<p style="font-weight:600">'+E(DUE[ER(r)]||errT(r))+'</p><button type="button" class="btn wh" data-a="close">Yopish</button>');
+ liveDuel(id)}
+function liveDuel(id){duStop();closeSheet();DU={id,shown:-1,sent:-1,n:0,w:0};D.addEventListener('visibilitychange',duVis);duKick()}
+function duStop(){DUG++;if(DU)clearTimeout(DU.t);DU=null;D.removeEventListener('visibilitychange',duVis)}
+function duKick(){if(!DU)return;clearTimeout(DU.t);duLoop(++DUG)}
+function duDraw(h){let o=R.querySelector('#k-ld');if(!o){o=over('Jonli duel','<div class="qz" id="k-ldB"></div>','ld');DU.ov=1}o.querySelector('#k-ldB').innerHTML=h}
+const duBar=(my,op)=>'<div class="dub" id="k-dub"><span class="lvm">'+ic('swords')+' JONLI</span><div class="sc"><b>'+(my?my.s:0)+'</b><span class="sm">Siz</span></div><em>:</em><div class="sc"><b>'+(op?op.s:0)+'</b><span class="sm">'+(op?E(op.name):'kutilmoqda…')+'</span></div></div>';
+async function duLoop(g){if(!DU||g!==DUG)return;
+ const nx=ms=>{if(DU&&g===DUG){clearTimeout(DU.t);DU.t=setTimeout(()=>duLoop(g),ms)}};
+ const r=await call('duel.state',{id:DU.id},8000);if(!DU||g!==DUG)return;
+ if(DU.ov&&!R.querySelector('#k-ld'))return duStop();   // foydalanuvchi oynani yopdi — so‘rov to‘xtaydi (kutilayotgan duel bekor bo‘lmaydi, eski oqim kabi)
+ if(ER(r)==='net')return nx(1500);
+ if(!r.ok){duDraw('<div class="emp">'+XDs('hechqisi',90)+'<b>'+E(DUE[ER(r)]||errT(r))+'</b></div>');return duStop()}
+ const me=r.me,op=me==='a'?r.b:r.a,my=me==='a'?r.a:r.b,bar=duBar(my,op);
+ if(r.st==='cancel'){duDraw(bar+'<div class="emp">'+XDs('hechqisi',90)+'<b>Duel bekor qilingan</b></div><button type="button" class="btn wh" data-a="closeov">Yopish</button>');return duStop()}
+ if(r.st==='wait'){if(DU.w!==1){DU.w=1;duDraw(bar+'<div class="emp">'+XDs('oylayapti',96)+'<b>Raqib kutilmoqda…</b><span class="sm">Havolani do‘stingizga yuboring. U kirishi bilan duel boshlanadi: 10 savol, har biriga '+(r.per||12)+' soniya.</span></div><button type="button" class="btn wh" data-a="ducancel">Bekor qilish</button>')}return nx(1500)}
+ if(r.st==='end'){const w=r.res&&r.res.win,won=w===me,o=me==='a'?'b':'a';hap(won?'ok':'no');
+  duDraw(duBar(my,op)+'<div class="emp">'+XDs(won?'golib':w?'hechqisi':'togri',110)+'<b style="font-family:var(--f-d);font-size:1.5rem">'+(w?(won?'G‘alaba!':'Mag‘lubiyat'):'Durang')+'</b><b class="dres">'+(r.res?Number(r.res[me])+' : '+Number(r.res[o]):'')+'</b></div><button type="button" class="btn yl" data-a="duagain">Yana duel</button><button type="button" class="btn wh" data-a="closeov">Yopish</button>');
+  return duStop()}
+ const per=r.per||12,el=(r.now-r.t0)/1000,N=r.n||10;
+ if(el<0){duDraw(bar+'<div class="emp"><b class="dct">'+Math.ceil(-el)+'</b><span class="sm">Duel boshlanmoqda</span></div>');DU.w=3;return nx(500)}
+ const i=my?my.n:0;
+ if(DU.out||i>=N||!r.qs){if(DU.w!==2){DU.w=2;duDraw(bar+'<div class="emp">'+XDs('oylayapti',90)+'<b>'+(DU.out?'Siz ilovadan 3 marta chiqdingiz — qolgan savollar javobsiz.':'Raqib tugatishi kutilmoqda…')+'</b></div>')}else{const b=R.querySelector('#k-dub');if(b)b.outerHTML=bar}return nx(1000)}
+ const q=r.qs[i],left=Math.max(0,(i+1)*per-el);
+ if(DU.shown!==i){DU.shown=i;DU.w=0;
+  duDraw(bar+'<div class="paper"><div class="ph2"><span>'+(i+1)+' / '+N+'</span><span class="pill" id="k-duT" aria-live="off">⏱ '+Math.ceil(left)+'</span></div><div class="qt">'+E(q.q)+'</div>'+(q.s?'<span class="mnb">'+ic('book')+' '+E(q.s)+'</span>':'')+'</div>'+
+   (q.o||[]).map((o,k)=>'<button type="button" class="op" data-a="duans" data-i="'+i+'" data-k="'+k+'"><i>'+'ABCDE'[k]+'</i><span>'+E(o)+'</span></button>').join(''))}
+ else{const t=R.querySelector('#k-duT');if(t)t.textContent='⏱ '+Math.ceil(left);const b=R.querySelector('#k-dub');if(b)b.outerHTML=bar}
+ if(left<=0&&DU.sent!==i)return duAns(i,-1);
+ nx(1000)}
+async function duAns(i,v){if(!DU||DU.sent===i)return;DU.sent=i;const id=DU.id,B=[...R.querySelectorAll('#k-ld .op')];B.forEach(b=>{b.disabled=true});
+ const r=await call('duel.ans',{id,i,v},8000);
+ if(r&&r.ok&&!r.dup&&DU&&DU.shown===i){if(B[r.c])B[r.c].classList.add('ok');if(v>=0&&v!==r.c&&B[v])B[v].classList.add('no');if(v>=0)hap(r.right?'ok':'no')}
+ if(DU&&DU.id===id)setTimeout(()=>{if(DU&&DU.id===id)duKick()},700)}
+function duVis(){if(!DU)return;
+ if(!D.hidden){if(DU.msg){toast(DU.msg);DU.msg=''}return}
+ const i=DU.shown;if(i<0||DU.sent===i||DU.out||DU.w)return;   // faqat ochiq savol paytida
+ DU.n=Math.min(3,DU.n+1);call('cheat',{kind:'duel',id:DU.id,q:i,n:DU.n});
+ if(DU.n===1)DU.msg='Savol paytida ilovadan chiqmang — 2-marta savol 0 ball bo‘ladi.';
+ if(DU.n===2){DU.msg='2-chiqish: bu savol 0 ball.';duAns(i,-1)}
+ if(DU.n>=3){DU.out=1;DU.msg='3-chiqish: qolgan savollarga javob berolmaysiz.'}}
+
+/* ---------- sertifikat (?cert=ID — tekshirish, profilsiz ham; &print=1 — chop etiladigan A4 sahifa): cert.get (ochiq) ---------- */
+const certDs=ts=>{const d=new Date(ts);return pad(d.getDate())+'.'+pad(d.getMonth()+1)+'.'+d.getFullYear()};
+const certGr=r=>r.gr&&r.gr!=='MEHMON'?' ('+E(r.gr)+')':'';
+const certCard=(r,id)=>r&&r.ok?'<div class="k-ct"><span class="ok">'+ic('check')+' Haqiqiy sertifikat</span><b class="nm">'+E(r.name)+'<span class="sm">'+certGr(r)+'</span></b><span>Imtihon rejimi: <b>'+Number(r.pct)+'%</b> · «<b>'+E(r.grade)+'</b>»</span>'+(r.ex?'<span class="no">Testdan chiqishlar: '+Number(r.ex)+'</span>':'')+'<span class="sm">Sana: '+certDs(r.ts)+' · ID: '+E(id)+'</span></div><button type="button" class="btn yl" data-a="certpr" data-k="'+E(id)+'">Chop etish / PDF</button>'
+ :'<div class="emp">'+XDs('hechqisi',90)+'<b>Sertifikat topilmadi</b><span class="sm">ID noto‘g‘ri yoki sertifikat bekor qilingan: '+E(id)+'</span></div>';
+async function certOpen(id){id=String(id||'').replace(/[^A-Za-z0-9]/g,'').slice(0,24);if(!id)return;
+ const r=await call('cert.get',{id},10000);if(ER(r)==='net')return S.mounted?toast(ERRT.net):null;
+ D.querySelectorAll('.k-cg').forEach(x=>x.remove());
+ if(S.mounted)return over('Sertifikat','<div class="qz">'+certCard(r,id)+'</div>','ct');
+ // profilsiz (onboarding ustida): alohida karta — ro‘yxatdan o‘tish ekranini buzmaydi
+ const d=D.createElement('div');d.className='k-cg';d.setAttribute('role','dialog');d.setAttribute('aria-label','Sertifikat');
+ d.innerHTML='<div class="in"><button type="button" class="k-x" aria-label="Yopish">×</button>'+certCard(r,id)+'</div>';
+ d.querySelector('.k-x').onclick=()=>d.remove();const p=d.querySelector('[data-a=certpr]');if(p)p.onclick=()=>certPrint(id);D.body.append(d)}
+function certPrint(id){const u=location.origin+location.pathname+'?cert='+encodeURIComponent(id)+'&print=1',t=tgw();
+ try{if(t&&t.initData&&t.openLink)return t.openLink(u)}catch(e){}   // Telegram WebView chop etolmaydi — tashqi brauzerda
+ location.href=u}
+async function certPage(id){id=String(id||'').replace(/[^A-Za-z0-9]/g,'').slice(0,24);const r=await call('cert.get',{id},10000),L=D.querySelector('link[href^="m6.css"]');
+ const h=r&&r.ok?'<div class="k-cert"><h1>DOYSE</h1><div class="s">'+E(String(r.fan||'Jinoyat huquqi · Umumiy qism').toUpperCase())+'</div><h2>SERTIFIKAT</h2><div class="s">Ushbu sertifikat <b>'+E(r.name)+'</b>'+certGr(r)+'ga DOYSE platformasida imtihon rejimini <b>'+Number(r.pct)+'%</b> natija bilan «<b>'+E(r.grade)+'</b>» bahoga topshirgani uchun berildi.</div><div class="f">Sana: '+certDs(r.ts)+' · ID: '+E(id)+' · Tekshirish: doyse.uz/talaba?cert='+E(id)+'</div></div>'
+  :'<div class="k-cert no">Sertifikat topilmadi: '+E(id)+'</div>';
+ D.open();D.write('<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DOYSE sertifikat '+E(id)+'</title>'+(L?'<link rel="stylesheet" href="'+E(L.href)+'">':'')+'</head><body class="k-certp">'+h+(r&&r.ok?'<script>onload=()=>setTimeout(()=>print(),300)<\/script>':'')+'</body></html>');D.close()}
+W.certOpen=certOpen;W.certPage=certPage;   // index.html boot: ?cert=…&print=1 va profilsiz ?cert=
 
 /* ---------- harakatlar ---------- */
 const A={
@@ -613,7 +685,11 @@ const A={
  diaggo:e=>busy(e,startDiag),
  duel:()=>sheet(shh('swords','o','Duel','10 savol · kim ko‘proq to‘g‘ri topadi')+'<div class="emp" style="padding:6px">'+XDs('hayrat',86)+'<b>Raqib tanlang</b><span class="sm">Tasodifiy raqib — sizga yaqin darajadagi talabaning natijasi. Do‘stni havola bilan ham chaqirish mumkin.</span></div><button type="button" class="btn yl" data-a="duelgo">Tasodifiy raqib</button><button type="button" class="btn wh" data-a="fduel">Do‘stni chaqirish</button>'),
  duelgo:e=>busy(e,startDuel),
- fduel:e=>busy(e,async()=>{const r=await call('duel.new',Object.assign({fan:fanId()},e&&e.dataset.f?{to:e.dataset.f}:{}));if(r&&r.link){closeSheet();if(r.sent){toast('Chaqiruv yuborildi, do‘stingiz javobini kutamiz')}else share(r.link,'DOYSE’da duelga chaqiraman! ⚔️');if(r.id)setTimeout(()=>toOld({duel:r.id}),r.sent?1500:600)}else if(ER(r)==='prem'||ER(r)==='pro'||ER(r)==='premium')paySheet('Do‘st bilan duel — Premium’da');else toast(errT(r))}),
+ duans:e=>duAns(+e.dataset.i,+e.dataset.k),
+ ducancel:e=>busy(e,async()=>{const id=DU&&DU.id;duStop();closeOver('ld');if(id){const r=await call('duel.cancel',{id},8000);toast(r&&r.ok?'Duel bekor qilindi':errT(r))}}),
+ certpr:e=>certPrint(e.dataset.k),
+ duagain:()=>{closeOver('ld');A.duel()},
+ fduel:e=>busy(e,async()=>{const r=await call('duel.new',Object.assign({fan:fanId()},e&&e.dataset.f?{to:e.dataset.f}:{}));if(r&&r.link){closeSheet();if(r.sent){toast('Chaqiruv yuborildi, do‘stingiz javobini kutamiz')}else share(r.link,'DOYSE’da duelga chaqiraman! ⚔️');if(r.id)setTimeout(()=>liveDuel(r.id),r.sent?1500:600)}else if(ER(r)==='prem'||ER(r)==='pro'||ER(r)==='premium')paySheet('Do‘st bilan duel — Premium’da');else toast(errT(r))}),
  blits:e=>busy(e,startBlitz),
  join:e=>busy(e,async()=>{const r=await call('m6.sud.join',{on:S.sud&&S.sud.joined?0:1});if(r&&r.ok){S.sud=r;render(1);toast(r.joined?'Ro‘yxatga yozildingiz':'Ro‘yxatdan chiqdingiz')}else toast(errT(r))}),
  // «Eslatma» — alohida amal (m6.sud.remind {on}): ro‘yxatga yozmaydi va undan chiqarmaydi; holat — javobdagi rem
@@ -712,7 +788,7 @@ function events(){
  const t=tgw();try{t&&t.BackButton&&t.BackButton.onClick(back)}catch(e){}
 }
 try{localStorage.removeItem('m6_jh')}catch(e){}   // 16.11 dagi JH-only sessiya keshi (endi kerak emas)
-// kirish havolasi (m6route): eski oqim — sahifa «eski=1» bilan qayta ochiladi (index.html M6 regexi); qolgani — shu yerda
+// kirish havolasi (m6route): faqat jonli seminar xonasi — sahifa «eski=1» bilan qayta ochiladi (index.html M6 regexi, docs/ESKI-YOPISH.md); qolgani — shu yerda
 function toOld(p){const u=new URL(location.href);for(const k in p)u.searchParams.set(k,p[k]);u.searchParams.set('eski','1');location.replace(u.toString())}
 function go6(q){const u=new URL(location.href);u.searchParams.delete('spd');new URLSearchParams(q).forEach((v,k)=>u.searchParams.set(k,v));history.replaceState(null,'',u.toString());const f=route();if(f==='stop')return;closeOver();closeSheet();render();SCR.scrollTop=0;if(f)f()}
 function route(){const r=m6route(location.search);if(!r)return null;
@@ -720,6 +796,8 @@ function route(){const r=m6route(location.search);if(!r)return null;
  const u=new URL(location.href);['room','duel','hub','prem','paid','cert'].forEach(k=>u.searchParams.delete(k));u.searchParams.set('spd','1');history.replaceState(null,'',u.toString());
  if(r.k==='tab'){S.tab=r.tab;return r.a?()=>A[r.a](null):null}
  if(r.k==='pay')return ()=>paySheet('');
+ if(r.k==='duel')return ()=>duelJoin(r.id);
+ if(r.k==='cert')return ()=>certOpen(r.id);
  if(r.k==='paid')return ()=>{payWatch={id:r.id,vip:/^V/.test(r.id),t:Date.now()};toast('To‘lov tekshirilmoqda…');payPoll(0)};
  return ()=>scanned(r.sp)}
 W.m6Mount=function(v){

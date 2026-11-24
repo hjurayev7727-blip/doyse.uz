@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>DOYSE</title>
-<script>/* 16.11 Mini App v6: yangi interfeys (m6.js). «Eski ko‘rinish» 24.11 yopildi (m6_old eski belgisi o‘chiriladi). room/duel/hub/prem/paid havolalarini m6 o‘zi o‘qiydi (m6route);
-   v6 da dvigateli yo‘q oqimlar (jonli seminar xonasi, jonli duel, sertifikat, uyga vazifa) — m6 sahifani «eski=1» bilan qayta ochadi. */
-window.M6=(function(){try{localStorage.removeItem("m6_old")}catch(e){}return !/[?&](cert|dk|print|eski)=/.test(location.search)})();if(window.M6)document.documentElement.className="m6"</script>
+<script>/* 16.11 Mini App v6: yangi interfeys (m6.js). «Eski ko‘rinish» 24.11 yopildi (m6_old eski belgisi o‘chiriladi). room/duel/cert/hub/prem/paid havolalarini m6 o‘zi o‘qiydi (m6route);
+   24.11: duel, sertifikat (?cert=…&print=1 ham) va uyga vazifa/maqsad hub’lari m6 da. Faqat jonli seminar xonasi (?room=) — m6 sahifani «eski=1» bilan qayta ochadi (docs/ESKI-YOPISH.md). */
+window.M6=(function(){try{localStorage.removeItem("m6_old")}catch(e){}return !/[?&](dk|eski)=/.test(location.search)})();if(window.M6)document.documentElement.className="m6"</script>
 <link rel="manifest" href="manifest.json">
 <!-- v6 X: shriftlar o‘zimizda (site/fonts, woff2, lotin + kirill) — Google Fonts so‘rovi yo‘q -->
 <script>document.write(M6?'<link rel="preload" href="fonts/bricolage-latin.woff2?v=1" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/golos-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>':'<link rel="preload" href="fonts/manrope-latin.woff2?v=1" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/bricolage-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>')</script>   <!-- 16.11: m6 — o‘z shriftlari (Manrope m6 da ishlatilmaydi); eski ko‘rinish — Manrope + Bricolage -->
@@ -1681,7 +1681,7 @@ const BMF=()=>{if(BT_S||!BT.length)return;BT_S=1;let x='';try{const n=performanc
 setTimeout(BMF,25000);
 (async()=>{
  BM('start ko'+(KO?1:0));await BIG_READY;BM('big');if(document.readyState==="loading")await new Promise(r=>document.addEventListener("DOMContentLoaded",r));   // v6 X: xt.js (sahifa oxirida) yuklangach; tezlik-v6: bank IndexedDB dan (≤1,5 s)
- // v14: ?cert=ID — sertifikatni tekshirish profilsiz ham; &print=1 — chop etiladigan sahifa (Telegramdan tashqi brauzerda ochiladi)
+ // v14: ?cert=ID — sertifikatni tekshirish profilsiz ham; &print=1 — chop etiladigan sahifa (Telegramdan tashqi brauzerda ochiladi). 24.11: certPage/certOpen — m6.js
  const CP=new URLSearchParams(location.search),CID=(CP.get('cert')||'').replace(/[^A-Za-z0-9]/g,'');
  if(CID&&CP.get('print'))return certPage(CID);
  if(CID&&!ME)setTimeout(()=>certOpen(CID),700);
