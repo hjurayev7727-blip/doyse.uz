@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>DOYSE</title>
-<script>/* 16.11 Mini App v6: yangi interfeys (m6.js). Profil → «Eski ko‘rinish» — localStorage.m6_old="1" (2 hafta). room/duel/hub/prem/paid havolalarini m6 o‘zi o‘qiydi (m6route);
+<script>/* 16.11 Mini App v6: yangi interfeys (m6.js). «Eski ko‘rinish» 24.11 yopildi (m6_old eski belgisi o‘chiriladi). room/duel/hub/prem/paid havolalarini m6 o‘zi o‘qiydi (m6route);
    v6 da dvigateli yo‘q oqimlar (jonli seminar xonasi, jonli duel, sertifikat, uyga vazifa) — m6 sahifani «eski=1» bilan qayta ochadi. */
-window.M6=(function(){try{if(localStorage.getItem("m6_old")==="1")return false}catch(e){}return !/[?&](cert|dk|print|eski)=/.test(location.search)})();if(window.M6)document.documentElement.className="m6"</script>
+window.M6=(function(){try{localStorage.removeItem("m6_old")}catch(e){}return !/[?&](cert|dk|print|eski)=/.test(location.search)})();if(window.M6)document.documentElement.className="m6"</script>
 <link rel="manifest" href="manifest.json">
 <!-- v6 X: shriftlar o‘zimizda (site/fonts, woff2, lotin + kirill) — Google Fonts so‘rovi yo‘q -->
 <script>document.write(M6?'<link rel="preload" href="fonts/bricolage-latin.woff2?v=1" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/golos-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>':'<link rel="preload" href="fonts/manrope-latin.woff2?v=1" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/bricolage-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>')</script>   <!-- 16.11: m6 — o‘z shriftlari (Manrope m6 da ishlatilmaydi); eski ko‘rinish — Manrope + Bricolage -->
@@ -409,9 +409,6 @@ html.rich .xrow,html.rich .mqB,html.rich .g3C{transition:transform .12s}html.ric
 <link rel="stylesheet" href="tokens.css?v=2">
 <link rel="stylesheet" href="mini.css?v=2">   <!-- ?v= shart: *.css bir yilga keshlanadi (_headers) — o'zgarganda oshiring -->
 <script>if(M6)document.write('<link rel="stylesheet" href="m6.css">')</script>   <!-- m6 klasslari (.btn, .row…) eski interfeysga tegmasin — faqat m6 rejimida -->
-<style>/* eski ko‘rinishdagi «Yangi ko‘rinish» tugmasi (m6_old) — ranglar tokens.css dan */
-#m6back{position:fixed;z-index:9999;bottom:calc(92px + env(safe-area-inset-bottom,0px));right:12px;font:800 13px/1 system-ui,sans-serif;padding:10px 13px;border-radius:999px;border:2px solid var(--c-text);background:var(--c-brand);color:var(--c-brand-ink);box-shadow:0 3px 0 var(--c-text);cursor:pointer}
-body:has(#home.hide) #m6back{display:none}</style>
 </head>
 <body>
 <div id="introW" class="hide">
@@ -1726,7 +1723,5 @@ try{if('serviceWorker' in navigator){
  new MutationObserver(()=>{if(H.classList.contains('dk'))H.classList.remove('dk')}).observe(H,{attributes:true,attributeFilter:['class']});H.classList.remove('dk')})();</script>
 <script>if(!M6)document.write('<link rel="stylesheet" href="oyin3.css?v=203"><script src="oyin3core.js?v=203"><\/script><script src="o3mini.js?v=2"><\/script>')</script>   <!-- 13.11: O'yinlar v3 — sayt bilan bitta dvigatel -->
 <script>if(!M6)document.write('<link rel="stylesheet" href="glass.css?v=15"><script src="glass.js?v=12"><\/script>')</script>   <!-- 15.11: Liquid Glass (packages/ui) — oxirgi qatlam -->
-<script>/* v6: eski ko‘rinishdan yangisiga qaytish tugmasi (faqat m6_old="1" bo‘lsa) */
-(function(){try{if(localStorage.getItem('m6_old')!=='1')return}catch(e){return}var b=document.createElement('button');b.id='m6back';b.className='noic';b.type='button';b.textContent='✨ Yangi ko‘rinish';b.onclick=function(){try{localStorage.removeItem('m6_old')}catch(e){}location.replace(location.pathname+location.hash)};document.body.appendChild(b)})()</script>
 </body>
 </html>

@@ -186,11 +186,11 @@ for (const [a, b] of M6P) {
 {
   const src = html.match(/<script>([^<]*window\.M6=[\s\S]*?)<\/script>/)[1];
   const m6 = (search, hash, old) => {
-    const ctx = vm.createContext({ URLSearchParams, location: { search, hash }, localStorage: { getItem: () => old ? '1' : null }, document: { documentElement: {} } });
+    const ctx = vm.createContext({ URLSearchParams, location: { search, hash }, localStorage: { getItem: () => old ? '1' : null, removeItem: () => {} }, document: { documentElement: {} } });
     ctx.window = ctx; vm.runInContext(src, ctx); return ctx.M6;
   };
   assert.equal(m6('', '#tgWebAppData=x&tgWebAppVersion=8.0'), true, 'oddiy kirish — m6');
-  assert.equal(m6('', '', true), false, 'Eski ko‘rinish tanlangan — eski oqim');
+  assert.equal(m6('', '', true), true, '24.11: «Eski ko‘rinish» yopildi — eski m6_old belgisi ham m6 ochadi');
   for (const p of ['r_ABC12', 'hub_dhnc_5', 'duel_x9', 'prem']) assert.equal(m6('', '#tgWebAppStartParam=' + p), true, 'startapp ' + p + ' — m6 (konvertor → m6route)');
   for (const q of ['?room=ABC&sp=r_ABC', '?duel=D1&sp=duel_D1', '?hub=daily', '?ko=1']) assert.equal(m6(q, ''), true, q + ' — m6');
   for (const q of ['?cert=1', '?dk=AB', '?print=1', '?room=ABC&eski=1']) assert.equal(m6(q, ''), false, q + ' — eski oqim');

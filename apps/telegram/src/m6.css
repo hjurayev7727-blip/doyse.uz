@@ -3,7 +3,7 @@
    Medal/emoji/chizmalar o‘z rangida (filter bilan bo‘yalmaydi). Variantlar javobdan oldin bir xil rangda. */
 :root{
  --k-lg1:rgba(255,255,255,.84);--k-lg2:rgba(255,255,255,.62);--k-lg3:rgba(255,255,255,.72);--k-lgr1:rgba(255,255,255,.95);--k-lgr2:rgba(255,255,255,.45);--k-lgr3:rgba(255,255,255,.55);--k-lgr4:rgba(255,255,255,.35);--k-lgsp:rgba(255,255,255,.6);--k-lgln:rgba(27,26,23,.12);--k-lgsh:rgba(40,30,0,.38);--k-lgt1:rgba(255,222,110,.96);--k-lgt2:rgba(245,180,0,.92);--k-lgt3:rgba(150,95,0,.25);--k-lgt4:rgba(201,143,0,.6);
- --k-bg:#FFFBF2;--k-card:#FFFFFF;--k-ink:#1B1A17;--k-mute:#615C52;--k-line:#E7E0CF;--k-chip:#F1ECDF;--k-white:#FFFFFF;--k-black:#000000;
+ --k-bg:#FFFBF2;--k-card:#FFFFFF;--k-ink:#1B1A17;--k-mute:#615C52;--k-line:#E7E0CF;--k-edge:#D6C9A6;--k-chip:#F1ECDF;--k-white:#FFFFFF;--k-black:#000000;
  --k-brand:#F5B400;--k-brand-d:#C98F00;--k-brand-l:#FFF1C2;--k-brand-ink:#3A2E00;--k-brand-tx:#6A4A00;
  --k-red:#F0483C;--k-red-d:#C22E24;--k-red-l:#FFE2DE;
  --k-grn:#2FB866;--k-grn-d:#1A7A41;--k-grn-l:#DDF5E6;
@@ -14,7 +14,7 @@
  --k-h1:#FFE7A3;--k-h2:#FFC93D;--k-h3:#F5A300;--k-h4:#C77A00;--k-wood1:#C99A62;--k-wood2:#9C6F3B;
  --k-on2:#7CFF9B;
  --k-shade:rgba(20,19,16,.45);--k-glass:rgba(255,251,242,.88);--k-glass2:rgba(255,255,255,.9);--k-wash:rgba(255,255,255,.72);
- --k-sh:rgba(0,0,0,.22);--k-night:#0E1430;--k-ndim1:rgba(10,14,36,.92);--k-ndim2:rgba(10,14,36,.55);--k-ndim3:rgba(10,14,36,0);--k-lamp:rgba(255,196,80,.5);--k-glowy:rgba(245,180,0,.45);--k-sh3d:rgba(40,30,0,.24);--k-shine:rgba(255,255,255,.28);--k-shcard:rgba(27,26,23,.45);--k-sh2:rgba(0,0,0,.12);--k-wh35:rgba(255,255,255,.35);--k-wh20:rgba(255,255,255,.2)}
+ --k-sh:rgba(0,0,0,.22);--k-glowy:rgba(245,180,0,.45);--k-sh3d:rgba(40,30,0,.24);--k-shine:rgba(255,255,255,.28);--k-shcard:rgba(27,26,23,.45);--k-sh2:rgba(0,0,0,.12);--k-wh35:rgba(255,255,255,.35);--k-wh20:rgba(255,255,255,.2)}
 
 /* ---- shriftlar (lokal: Baloo 2/Nunito yo‘q — eng yaqini Bricolage Grotesque + Golos Text; kirill sarlavhada Manrope) ---- */
 /* «Q» (U+0051) Bricolage da tagiga chizilgandek ko‘rinadi — u faqat zaxira shriftdan olinadi */
@@ -62,7 +62,9 @@ body.kob #m6{top:36px}
 :is(.ic,.stp3 span).y{background:var(--k-brand-l)}:is(.ic,.stp3 span).r{background:var(--k-red-l)}:is(.ic,.stp3 span).g{background:var(--k-grn-l)}:is(.ic,.stp3 span).o{background:var(--k-chip)}.ic.n{background:var(--k-chip)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .chev{color:var(--k-mute);font-weight:800;font-size:1.125rem}
-.btn{display:block;width:100%;font-family:var(--f-d)!important;font-weight:800;font-size:1.0625rem;text-align:center!important;padding:12px;border-radius:15px;background:var(--k-ink)!important;color:var(--k-white)!important;border-bottom:4px solid var(--k-black)!important;min-height:48px}
+.btn{display:block;width:100%;font-family:var(--f-d)!important;font-weight:800;font-size:1.0625rem;text-align:center!important;padding:12px;border-radius:15px;background:var(--k-brand)!important;color:var(--k-ink)!important;border-bottom:4px solid var(--k-brand-d)!important;min-height:48px}
+/* 24.11 (4-poll): asosiy tugma sariq; sariq kartalar ichida oq bo‘ladi */
+:is(.hero,.tkt .r,.post.b,.pay .tmr) .btn:not(.wh){background:var(--k-card)!important;border-bottom-color:var(--k-edge)!important}
 .btn.yl{background:var(--k-brand)!important;color:var(--k-ink)!important;border-bottom-color:var(--k-brand-d)!important}
 .btn.wh{background:var(--k-card)!important;color:var(--k-ink)!important;border:1.5px solid var(--k-line)!important;border-bottom-width:4px!important}
 .btn.sm2{font-size:.9062rem;padding:9px;min-height:42px}
@@ -77,7 +79,7 @@ body.kob #m6{top:36px}
 .skel{height:84px;border-radius:var(--rad);background:var(--k-chip);animation:k-pls 1.2s ease-in-out infinite alternate}
 @keyframes k-pls{to{opacity:.5}}
 /* asosiy karta */
-.hero{background:var(--k-brand);border:2px solid var(--k-ink);border-bottom-width:5px;border-radius:24px;padding:13px;display:flex;flex-direction:column;gap:10px;color:var(--k-ink)}
+.hero{background:var(--k-brand);border:1.5px solid var(--k-edge);border-bottom-width:4px;border-radius:24px;padding:13px;display:flex;flex-direction:column;gap:10px;color:var(--k-ink)}
 .hero .k{font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .hero .big{font-family:var(--f-d);font-weight:800;font-size:1.9375rem;line-height:1}
 .hero .sm{color:var(--k-brand-ink)}
@@ -108,12 +110,8 @@ body.kob #m6{top:36px}
 .ser{position:relative;overflow:hidden;border-radius:var(--rad);padding:14px;color:var(--k-white);background:radial-gradient(120% 120% at 100% 0%,var(--k-dark3),var(--k-ink) 65%);display:flex;flex-direction:column;gap:7px;text-align:left!important;width:100%}
 .ser .k{font-size:.75rem;font-weight:800;letter-spacing:.12em;color:var(--k-brand)}
 .ser b.t{font-family:var(--f-d);font-weight:800;font-size:1.75rem;line-height:1.05;max-width:64%}
-.ser{min-height:220px;background:var(--k-night);box-shadow:0 18px 30px -14px var(--k-shcard)}
+.ser{min-height:220px}
 .ser>*{position:relative;z-index:5}
-.ser .lay.bg{inset:-14px;z-index:0;background:url(img/tun-fon.webp) 70% 50%/cover}
-.ser .dim3{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--k-ndim1) 0%,var(--k-ndim2) 55%,var(--k-ndim3) 100%)}
-.ser .lamp{position:absolute;z-index:1;right:6%;top:30%;width:150px;height:150px;border-radius:50%;background:radial-gradient(closest-side,var(--k-lamp),transparent);animation:k-lamp 4s ease-in-out infinite;mix-blend-mode:screen}
-@keyframes k-lamp{0%,100%{opacity:.75}47%{opacity:1}50%{opacity:.6}53%{opacity:1}}
 .ser .lay.dz{z-index:2;right:-14px;bottom:-26px;width:180px}
 .ser .lay.dz img{width:100%;display:block;filter:drop-shadow(0 12px 16px var(--k-sh))}
 .ser .eps{max-width:62%}
@@ -209,7 +207,7 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .tyc{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
 .tyc button{position:relative;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:78px;padding:8px 4px!important;border-radius:16px;background:var(--tc)!important;border:2px solid transparent!important;text-align:center!important;font-size:.75rem;font-weight:800;line-height:1.15;transition:transform .12s}
 .tyc button span.e{font-size:1.75rem;line-height:1}
-.tyc button[aria-pressed="true"]{border-color:var(--k-ink)!important;box-shadow:0 4px 0 var(--k-ink);transform:translateY(-3px)}
+.tyc button[aria-pressed="true"]{border-color:var(--k-brand-d)!important;box-shadow:0 4px 0 var(--k-brand-d);transform:translateY(-3px)}
 .tyc button[aria-pressed="true"]::after{content:"✓";position:absolute;top:-7px;right:-7px;width:22px;height:22px;border-radius:50%;background:var(--k-ink);color:var(--k-white);font-size:.75rem;display:grid;place-items:center}
 .tyc .mix{grid-column:1/-1;flex-direction:row!important;justify-content:flex-start!important;gap:10px!important;min-height:60px;padding:10px 14px!important;font-size:.875rem;text-align:left!important;background:var(--k-brand-l)!important}
 .tyc .mix small{display:block;font-size:.75rem;font-weight:700;color:var(--k-mute);letter-spacing:2px}
@@ -234,7 +232,7 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .jk button{flex:1;display:flex!important;align-items:center;justify-content:center;gap:5px;font-size:.7812rem;font-weight:800;padding:8px 6px!important;border-radius:12px;background:var(--k-card)!important;border:1.5px dashed var(--k-ink)!important;min-height:40px}
 .jk button.used{opacity:.45;text-decoration:line-through}
 .jk .cn{font-size:.75rem;font-weight:800;color:var(--k-mute);white-space:nowrap}
-.op{display:flex;gap:10px;align-items:flex-start;width:100%;padding:13px 12px!important;border-radius:15px;background:var(--k-card)!important;border:2px solid var(--k-ink)!important;border-bottom-width:5px!important;font-weight:700;font-size:.9062rem;line-height:1.35;text-align:left!important;transition:transform .08s}
+.op{display:flex;gap:10px;align-items:flex-start;width:100%;padding:13px 12px!important;border-radius:15px;background:var(--k-card)!important;border:1.5px solid var(--k-edge)!important;border-bottom-width:4px!important;font-weight:700;font-size:.9062rem;line-height:1.35;text-align:left!important;transition:transform .08s}
 .op:active:not([disabled]){transform:translateY(3px);border-bottom-width:2px!important}
 .op i{font-style:normal;font-family:var(--f-d);font-weight:800;width:30px;height:30px;border-radius:10px;background:var(--k-brand);color:var(--k-ink);display:grid;place-items:center;flex:none;font-size:.9375rem;border:2px solid var(--k-ink)}
 .op.ok{background:var(--k-ok-l)!important;border-color:var(--k-grn-d)!important}.op.ok i{background:var(--k-grn-d);color:var(--k-white);border-color:var(--k-grn-d)}
@@ -282,7 +280,7 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .chestb.bl{background:var(--k-chip)!important}
 .chestb span{font-size:2.5rem;line-height:1}
 .chestb.open span{animation:k-pop .4s}
-.shc{border-radius:22px;padding:16px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;background:linear-gradient(150deg,var(--k-h2),var(--k-brand));border:2px solid var(--k-ink);box-shadow:0 5px 0 var(--k-ink)}
+.shc{border-radius:22px;padding:16px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;background:linear-gradient(150deg,var(--k-h2),var(--k-brand));border:1.5px solid var(--k-edge);box-shadow:0 4px 0 var(--k-edge)}
 .shc b.s{font-family:var(--f-d);font-weight:800;font-size:2.5rem;line-height:1}
 .shc .sm{color:var(--k-brand-ink)}
 /* DOYSE tabi */
@@ -361,8 +359,8 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .rk .tx{flex:1;min-width:0}
 .rk.me{background:var(--k-brand-l);border-radius:12px;border-bottom-color:transparent}
 /* Dars */
-.tkt{display:grid;grid-template-columns:minmax(0,1fr) 118px;background:var(--k-card);border:2px solid var(--k-ink);border-radius:20px;position:relative}
-.tkt::before,.tkt::after{content:"";position:absolute;right:109px;width:18px;height:18px;border-radius:50%;background:var(--k-bg);border:2px solid var(--k-ink);z-index:1}
+.tkt{display:grid;grid-template-columns:minmax(0,1fr) 118px;background:var(--k-card);border:1.5px solid var(--k-edge);border-radius:20px;position:relative}
+.tkt::before,.tkt::after{content:"";position:absolute;right:109px;width:18px;height:18px;border-radius:50%;background:var(--k-bg);border:2px solid var(--k-edge);z-index:1}
 .tkt::before{top:-11px;clip-path:inset(50% 0 0 0)}.tkt::after{bottom:-11px;clip-path:inset(0 0 50% 0)}
 .tkt .l{padding:12px 12px 12px 14px;display:flex;flex-direction:column;gap:3px;min-width:0}
 .tkt .l .k{font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--k-mute)}
@@ -370,9 +368,9 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .tkt .l .ln{font-size:.8125rem;font-weight:700}
 .tkt .r{border-left:2px dashed var(--k-ink);background:var(--k-brand);border-radius:0 18px 18px 0;padding:10px 8px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
 .tkt .scanb{display:flex!important;flex-direction:column;align-items:center;gap:2px;font-weight:800;font-size:.7812rem}
-.tkt .scanb span{width:52px;height:52px;border-radius:16px;background:var(--k-card);border:2px solid var(--k-ink);display:grid;place-items:center;font-size:1.625rem;box-shadow:0 3px 0 var(--k-ink)}
-.tkt input{font:inherit;font-weight:800;font-size:1rem;letter-spacing:.12em;text-align:center;width:100%;padding:6px 4px;border-radius:10px;border:2px solid var(--k-ink);background:var(--k-card);color:var(--k-ink);text-transform:uppercase}
-.tkt .go2{font-size:.7812rem;font-weight:800;min-height:44px;padding:7px 0!important;width:100%;border-radius:9px;background:var(--k-ink)!important;color:var(--k-white)!important;text-align:center!important}
+.tkt .scanb span{width:52px;height:52px;border-radius:16px;background:var(--k-card);border:2px solid var(--k-edge);display:grid;place-items:center;font-size:1.625rem;box-shadow:0 3px 0 var(--k-edge)}
+.tkt input{font:inherit;font-weight:800;font-size:1rem;letter-spacing:.12em;text-align:center;width:100%;padding:6px 4px;border-radius:10px;border:2px solid var(--k-edge);background:var(--k-card);color:var(--k-ink);text-transform:uppercase}
+.tkt .go2{font-size:.7812rem;font-weight:800;min-height:44px;padding:7px 0!important;width:100%;border-radius:9px;background:var(--k-card)!important;color:var(--k-ink)!important;text-align:center!important}
 .tkt .err{font-size:.75rem;line-height:1.2}
 .tkt label{font-size:.75rem;font-weight:800}
 .wk{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
@@ -393,14 +391,14 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .stp3 div{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;font-size:.75rem;font-weight:800;line-height:1.2}
 .stp3 span{width:54px;height:54px;border-radius:18px;display:grid;place-items:center;font-size:1.625rem;position:relative}
 .stp3 span::after{content:attr(data-n);position:absolute;top:-6px;right:-6px;width:20px;height:20px;border-radius:50%;background:var(--k-ink);color:var(--k-white);font-size:.75rem;display:grid;place-items:center}
-.mk{background:var(--k-brand-l);border-radius:var(--rad);padding:13px;display:flex;flex-direction:column;gap:9px;border:2px solid var(--k-ink);border-bottom-width:5px}
+.mk{background:var(--k-brand-l);border-radius:var(--rad);padding:13px;display:flex;flex-direction:column;gap:9px;border:1.5px solid var(--k-edge);border-bottom-width:4px}
 .mk b.t{font-family:var(--f-d);font-weight:800;font-size:1.25rem;line-height:1.1}
 .mk .sm{color:var(--k-ink)}
 .stepn{display:flex;align-items:center;gap:8px;font-family:var(--f-d);font-weight:800;font-size:1rem}
 .stepn i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--k-ink);color:var(--k-white);display:grid;place-items:center;font-size:.8125rem}
 .tch{display:flex;flex-wrap:wrap;gap:6px}
 .tch button{min-width:44px;min-height:40px;padding:7px 9px!important;border-radius:12px;font-family:var(--f-d);font-weight:800;font-size:.9375rem;background:var(--k-card)!important;border:1.5px solid var(--k-line)!important;text-align:center!important}
-.tch button[aria-pressed="true"]{background:var(--k-ink)!important;color:var(--k-white)!important;border-color:var(--k-ink)!important}
+.tch button[aria-pressed="true"]{background:var(--k-brand)!important;color:var(--k-ink)!important;border-color:var(--k-brand-d)!important}
 .gch{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .gch button{display:flex!important;flex-direction:column;align-items:center;gap:4px;padding:10px 4px!important;border-radius:16px;background:var(--k-card)!important;border:1.5px solid var(--k-line)!important;font-weight:800;font-size:.7812rem;text-align:center!important}
 .gch button span{font-size:1.625rem;line-height:1}
@@ -409,7 +407,7 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .idc{flex:none;display:block!important;width:100%;perspective:1000px;height:212px}
 .idc .in3{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
 .idc.fl .in3{transform:rotateY(180deg)}
-.idc .sd{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;text-align:left;background:linear-gradient(135deg,var(--k-brand-l),var(--k-card) 55%,var(--k-brand-l));border:2px solid var(--k-ink);box-shadow:0 5px 0 var(--k-ink)}
+.idc .sd{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;text-align:left;background:linear-gradient(135deg,var(--k-brand-l),var(--k-card) 55%,var(--k-brand-l));border:1.5px solid var(--k-edge);box-shadow:0 4px 0 var(--k-edge)}
 #m6.pr .idc .sd{border:3px solid transparent;background:linear-gradient(135deg,var(--k-brand-l),var(--k-card) 55%,var(--k-brand-l)) padding-box,linear-gradient(120deg,var(--k-gold1),var(--k-gold2),var(--k-gold3),var(--k-gold2)) border-box;box-shadow:0 5px 0 var(--k-gold3)}
 .idc .sd.b{transform:rotateY(180deg)}
 /* do‘kon: «Guvohnoma foni» (bg) — old tomonga nozik naqsh, faqat tokenlar */
@@ -523,7 +521,7 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
 .plan{position:relative;display:grid!important;grid-template-columns:minmax(0,1fr) 4.5rem;column-gap:8px;row-gap:3px;align-items:center;width:100%;min-height:44px;padding:16px 12px 12px 14px!important;border-radius:6px;background:var(--k-paper)!important;border:1px solid var(--k-paper-bd)!important;box-shadow:inset 0 0 0 4px var(--k-paper),inset 0 0 0 5px var(--k-paper-ln);color:var(--k-ink);text-align:left!important}
 .plan>*{grid-column:1}
 .plan[aria-checked="true"]{border-color:var(--k-brand-d)!important;outline:3px solid var(--k-brand);outline-offset:0}
-.plan.rec{border:2px solid var(--k-ink)!important}
+.plan.rec{border:1.5px solid var(--k-edge)!important}
 .plan:focus-visible{outline:3px solid var(--k-sky);outline-offset:2px}
 .plan .rib{position:absolute;top:-.75rem;left:12px;font-size:.75rem;font-weight:800;letter-spacing:.06em;padding:3px 10px;border-radius:4px;background:var(--k-ink);color:var(--k-brand)}
 .plan .pn{display:flex;align-items:center;gap:8px;font-family:var(--f-d);font-weight:800;font-size:.875rem;letter-spacing:.14em;text-transform:uppercase}
@@ -573,3 +571,9 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
 .szr[aria-checked="true"] .tg2{background:var(--k-grn-d)}.szr[aria-checked="true"] .tg2::after{left:21px}
 .pill.ltb{padding:5px 9px;font-size:1rem}
 .pill.ltb[aria-checked="true"]{background:var(--k-brand);border-color:var(--k-ink)}
+
+/* 24.11 (4-poll): «Kunlik serial» — krem karta, mascot rasmi qoladi (tungi fon, chiroq, qoraytirish olib tashlandi) */
+.ser{background:var(--k-brand-l);color:var(--k-ink);border:1.5px solid var(--k-edge);border-bottom-width:4px;box-shadow:none}
+.ser .k{color:var(--k-brand-tx)}
+.ser .eps i{background:color-mix(in srgb,var(--k-ink) 14%,transparent)}
+.ser .go3{background:var(--k-brand);border-bottom:3px solid var(--k-brand-d)}
