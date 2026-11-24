@@ -1,0 +1,42 @@
+{
+  "_izoh": "Faqat avtotest va lokal sinov uchun namuna (prod bazaga yuklanmaydi). Haqiqiy savollar keyingi bosqichda generatsiya va tekshiruvdan o'tadi.",
+  "savollar": [
+    { "qonun": "konst", "mavzu": "2.1", "tur": "y1", "q": "O‘zbekiston Respublikasining davlat tili qaysi?", "o": ["O‘zbek tili", "Rus tili", "Ingliz tili", "Qoraqalpoq tili"], "c": 0, "e": "Konstitutsiyaga ko‘ra davlat tili — o‘zbek tili.", "modda": "Konstitutsiya" },
+    { "qonun": "konst", "mavzu": "2.1", "tur": "y1", "q": "O‘zbekiston Respublikasining poytaxti qaysi shahar?", "o": ["Toshkent", "Samarqand", "Buxoro", "Nukus"], "c": 0, "e": "Poytaxt — Toshkent shahri.", "modda": "Konstitutsiya" },
+    { "qonun": "konst", "mavzu": "2.4", "tur": "y1", "q": "Oliy Majlis qaysi palatalardan iborat?", "o": ["Qonunchilik palatasi va Senat", "Faqat Senat", "Faqat Qonunchilik palatasi", "Vazirlar Mahkamasi va Senat"], "c": 0, "e": "Oliy Majlis ikki palatadan — Qonunchilik palatasi va Senatdan iborat.", "modda": "Konstitutsiya" },
+    { "qonun": "konst", "mavzu": "2.1", "tur": "y1", "q": "Quyidagilardan qaysi biri davlat ramzlariga kiradi?", "o": ["Davlat madhiyasi", "Milliy valyuta", "Poytaxt", "Davlat tili"], "c": 0, "e": "Davlat ramzlari — bayroq, gerb va madhiya.", "modda": "Konstitutsiya" },
+    { "qonun": "konst", "mavzu": "2.4", "tur": "y1", "q": "Mamlakatda sud hokimiyatini kim amalga oshiradi?", "o": ["Sudlar", "Prokuratura", "Hokimlar", "Vazirlar Mahkamasi"], "c": 0, "e": "Sud hokimiyatini faqat sudlar amalga oshiradi.", "modda": "Konstitutsiya" },
+    { "qonun": "konst", "mavzu": "2.4", "tur": "y1", "q": "Davlat hokimiyati qanday tamoyil asosida tashkil etiladi?", "o": ["Hokimiyatlar bo‘linishi", "Hokimiyatlar birligi", "Monarxiya", "Partiyaviy boshqaruv"], "c": 0, "e": "Davlat hokimiyati qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linadi.", "modda": "Konstitutsiya" },
+    { "qonun": "konst", "mavzu": "2.3", "tur": "y1", "q": "Konstitutsiyaga ko‘ra inson huquq va erkinliklari kimga tegishli?", "o": ["Har bir insonga", "Faqat fuqarolarga", "Faqat voyaga yetganlarga", "Faqat davlat xizmatchilariga"], "c": 0, "e": "Asosiy huquq va erkinliklar har bir insonga tegishli.", "modda": "Konstitutsiya" },
+    { "qonun": "konst", "mavzu": "2.1", "tur": "y1", "q": "Konstitutsiya davlatning qanday hujjati hisoblanadi?", "o": ["Asosiy qonuni", "Qonunosti hujjati", "Xalqaro shartnomasi", "Hukumat qarori"], "c": 0, "e": "Konstitutsiya — davlatning asosiy qonuni.", "modda": "Konstitutsiya" },
+    { "qonun": "konst", "mavzu": "2.4", "tur": "y2", "q": "Fuqaro A. o‘z huquqi buzilganini aytib, Konstitutsiyaga muvofiq himoya so‘ramoqchi. U qaysi yo‘lni tanlay oladi?", "o": ["Sudga murojaat qilish", "Faqat hokimga xat yozish", "Hech qayerga murojaat qila olmaydi", "Faqat chet el sudiga murojaat qilish"], "c": 0, "e": "Har kimga o‘z huquq va erkinliklarini sud orqali himoya qilish kafolatlanadi.", "modda": "Konstitutsiya" },
+    { "qonun": "konst", "mavzu": "2.1", "tur": "o", "q": "O‘zbekiston Respublikasining poytaxti qaysi shahar? (bir so‘z bilan yozing)", "javob": ["Toshkent", "Toshkent shahri"], "e": "Poytaxt — Toshkent.", "modda": "Konstitutsiya" },
+    { "qonun": "konst", "mavzu": "2.4", "tur": "o", "q": "Oliy Majlisning yuqori palatasi qanday nomlanadi?", "javob": ["Senat"], "e": "Yuqori palata — Senat.", "modda": "Konstitutsiya" },
+    { "qonun": "bayroq", "mavzu": "2.1", "tur": "y1", "q": "Davlat bayrog‘i qaysi guruh hujjatlariga ko‘ra davlat ramzi hisoblanadi?", "o": ["Konstitutsiya va maxsus qonun", "Faqat hukumat qarori", "Faqat odat", "Xalqaro shartnoma"], "c": 0, "e": "Davlat bayrog‘i Konstitutsiya va maxsus qonun bilan belgilanadi.", "modda": "Qonun" }
+  ],
+  "juft": [
+    { "qonun": "konst", "a": "Qonunchilik palatasi", "b": "Oliy Majlisning quyi palatasi" },
+    { "qonun": "konst", "a": "Senat", "b": "Oliy Majlisning yuqori palatasi" },
+    { "qonun": "konst", "a": "Toshkent", "b": "Respublika poytaxti" },
+    { "qonun": "konst", "a": "O‘zbek tili", "b": "Davlat tili" }
+  ],
+  "tasnif": [
+    {
+      "qonun": "konst",
+      "title": "Hokimiyat tarmoqlari",
+      "cats": ["Qonun chiqaruvchi", "Ijro etuvchi", "Sud"],
+      "items": [
+        { "t": "Oliy Majlis", "c": 0 },
+        { "t": "Senat", "c": 0 },
+        { "t": "Vazirlar Mahkamasi", "c": 1 },
+        { "t": "Konstitutsiyaviy sud", "c": 2 },
+        { "t": "Oliy sud", "c": 2 }
+      ]
+    }
+  ],
+  "soz": [
+    { "qonun": "konst", "w": "senat", "h": "Oliy Majlisning yuqori palatasi" },
+    { "qonun": "konst", "w": "gerb", "h": "Bayroq va madhiya bilan birga davlat ramzi" },
+    { "qonun": "konst", "w": "sud", "h": "Sud hokimiyatini amalga oshiruvchi organ" }
+  ]
+}

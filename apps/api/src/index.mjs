@@ -31,6 +31,7 @@ import { PUBLIC_GOOGLE } from './google.mjs';
 import { xatoTg } from './xato.mjs'; // 14.11: ushlanmagan xato → egasiga Telegram
 import { PUBLIC_SAYT4, ADMIN_SAYT4, rl } from './sayt4.mjs';
 import { PUBLIC_OYIN3 } from './oyin3.mjs';
+import { PUBLIC_SERT, ADMIN_SERT } from './sert.mjs'; // 24.11 APL-0010: huquq milliy sertifikati — 40 qonun testlari va o'yinlari (D1)
 import { PUBLIC_KAZUS } from './kazus.mjs';
 import { PUBLIC_ONBOARD } from './onboard.mjs';
 import { PUBLIC_ARIZA } from './ariza.mjs';
@@ -132,6 +133,7 @@ const PUBLIC = {
   ...PUBLIC_VIDEO,
   ...PUBLIC_M6,
   ...PUBLIC_AP,
+  ...PUBLIC_SERT,
 };
 const ADMIN = {
   ...ADMIN_SINF,
@@ -165,6 +167,7 @@ const ADMIN = {
   ...ADMIN_SAYT3,
   ...ADMIN_SAYT4,
   ...ADMIN_APSYNC,
+  ...ADMIN_SERT,
 };
 Object.assign(PUBLIC, PUBLIC_AKPROG, PUBLIC_AKEXTRA, PUBLIC_KBWEB);
 Object.assign(ADMIN, ADMIN_AKPROG);
