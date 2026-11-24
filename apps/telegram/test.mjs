@@ -219,6 +219,14 @@ for (const [a, b] of M6P) {
   assert.equal(ctx.m6route('?sp=sert'), null, 'startapp=sert — bo‘lim havolasi emas');
   const js = fs.readFileSync(path.join(HERE, 'src/m6.js'), 'utf8');
   assert.match(js, /\[sxBosh,sxMashq,sxDoyse,sxDars,vProfil\]/, 'sertifikat rejimida menyu o‘sha 5 bo‘lim, Profil umumiy');
+  // telefon yo'naltirish (DOY-0022 2-qadam): #dyw=<token> → dy_web, URL tozalanadi; Profil'da «Kompyuter ko‘rinishi» faqat brauzerda
+  {
+    const src = html.match(/if\(!IN_TG\)\{const m=\/\(\?:\^#\|&\)dyw=[^\n]*/)[0];
+    const run = hash => { let tok = '', rep = null; const ctx = vm.createContext({ IN_TG: false, location: { hash, pathname: '/', search: '?rejim=sert' }, webTok: v => { tok = v; }, history: { replaceState: (a, b, u) => { rep = u; } } }); vm.runInContext(src, ctx); return [tok, rep]; };
+    assert.deepEqual(run('#dyw=' + 'a1'.repeat(16)), ['a1'.repeat(16), '/?rejim=sert'], '#dyw → dy_web, hash tozalanadi');
+    assert.deepEqual(run('#dyw=QWERTY'), ['', null], 'noto‘g‘ri token — tegilmaydi');
+  }
+  assert.match(js, /tgw\(\)&&tgw\(\)\.web\?ln\('site'/, 'Kompyuter ko‘rinishi — faqat brauzerda');
   assert.match(js, /\[\['sert','Milliy sertifikat'\],\['fan','Yuridik fanlar'\]\]/, 'sarlavhada almashtirgich');
 }
 console.log('✅ telegram: %d fayl, inline CSS tokenlarda, %d juft AA, m6: %d juft AA, kirill/havola/tarif/statik testlari', refs.length, PAIRS.length, M6P.length);

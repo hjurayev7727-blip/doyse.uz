@@ -477,7 +477,7 @@ const SHOP_OLD=new Set(['hn','h5','th_tungi']);   // eski interfeys jokerlari va
 function szList(){const sw=(k,ik,b,on)=>'<button type="button" class="szr" data-a="'+k+'" role="switch" aria-checked="'+on+'"><img src="img/sz-'+ik+'.webp" alt="" loading="lazy"><b>'+b+'</b><i class="tg2" aria-hidden="true"></i></button>',
  ln=(a,ik,b,v,u)=>'<button type="button" class="szr" data-a="'+a+'"'+(u?' data-u="'+u+'"':'')+'><img src="img/sz-'+ik+'.webp" alt="" loading="lazy"><b>'+b+'</b>'+(v?'<span class="sm">'+v+'</span>':'')+'<span class="chev" aria-hidden="true">›</span></button>';
  return '<div class="h2">Sozlamalar</div><div class="cd szl">'+sw('lot','lot','Kirill yozuv',S.cyr)+sw('lite','kor','Oddiy rejim',S.lite)+ln('link','yor','Yordam','botda',botU())+
-  (me().staff?ln('link','ust','Ustoz paneli','↗','https://doyse.uz/panel'):'')+(me().adm?ln('link','adm','Admin','↗','https://admin.doyse.uz/'):'')+'</div>'}
+  (tgw()&&tgw().web?ln('site','kor','Kompyuter ko‘rinishi','↗'):'')+(me().staff?ln('link','ust','Ustoz paneli','↗','https://doyse.uz/panel'):'')+(me().adm?ln('link','adm','Admin','↗','https://admin.doyse.uz/'):'')+'</div>'}
 function vProfil(){const H=S.H;if(!H)return skel(4);const eb=NE.home?netE('home',NE.home):'';
  const rk=H.rank||{},lgI=Math.max(0,LG.findIndex(x=>x[0]===rk.k)),fr=H.fr==='fr_oltin',hb=S.hub&&S.hub.profile_no,T=topics().filter(t=>t.p>0),best=T.slice().sort((a,b)=>b.p-a.p)[0],worst=T.slice().sort((a,b)=>a.p-b.p)[0];
  const xp=+H.xp||0,nx=rk.next&&rk.next.at,pc=nx?Math.min(100,Math.round(xp/nx*100)):100,stt=H.stats||{};
@@ -848,6 +848,7 @@ Object.assign(A,{   // 25.11: rejim almashtirgich va «Milliy sertifikat» amall
  sxo:e=>busy(e,()=>{closeOver('sxt');return sxOyin(e.dataset.q)}),
  sxans:e=>{const T=SX.run;if(!T)return;const i=+e.dataset.i,j=+e.dataset.j;T.ans[i]=j;R.querySelectorAll('#k-sx'+i+' .op').forEach(o=>{const on=+o.dataset.j===j;o.classList.toggle('on',on);o.setAttribute('aria-pressed',String(on))});sxTick()},
  sxfin:()=>sxFinish(0),sxfin2:()=>sxFinish(0,1),sxcont:()=>sxTest(),
+ site:()=>{location.href='https://doyse.uz/?site=1'},   // brauzer: saytning kompyuter ko‘rinishi (sayt dy_site=1 eslaydi)
  sxap:()=>openL('https://doyse.uz/#/abituriyent'),sxdars:()=>openL('https://doyse.uz/#/aplus/dars')
 });
 async function jk(kind){if(KOM()){toast(ERRT.ko);return null}const r=await call('m6.jk',{kind});if(r&&r.ok){coinSet(r.coin);return r}toast(ER(r)==='coin'?'Tanga yetmaydi — '+(r.need||(kind==='50'?10:15))+' 🪙 kerak':errT(r));return null}

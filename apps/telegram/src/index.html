@@ -1512,6 +1512,9 @@ function miniTheme(){if(!TGW)return;
  try{TGW.setHeaderColor('bg_color');TGW.setBackgroundColor&&TGW.setBackgroundColor('bg_color');TGW.setBottomBarColor&&TGW.setBottomBarColor('bg_color')}catch(e){}}
 let TGP=null,TGW=null;
 const IN_TG=/tgWebAppData=/.test(location.hash);
+// 25.11 (DOY-0022 2-qadam, apps/web/docs/TELEFON-YONALTIRISH.md): doyse.uz telefonda → mini.doyse.uz/#dyw=<sayt sessiyasi>. localStorage domenga bog'liq —
+// token shu yerda dy_web ga yoziladi va URL dan darhol olib tashlanadi (tarix/ulashishda qolmasin). Faqat Telegram'dan tashqarida, initData o'qilishidan oldin.
+if(!IN_TG){const m=/(?:^#|&)dyw=([a-z0-9]{32})(?:&|$)/.exec(location.hash);if(m){webTok(m[1]);history.replaceState(null,'',location.pathname+location.search)}}
 // tezlik-v6: telegram-web-app.js 3 s ichida yuklanmasa — ilova usiz davom etadi
 let NETK=1;   // «Qayta urinish» bosilganda kutish vaqtlari oshadi (sekin tarmoq)
 function loadTgJs(){return new Promise(r=>{if(window.Telegram&&Telegram.WebApp)return r(true);setTimeout(()=>r(!!(window.Telegram&&Telegram.WebApp)),3000*NETK);const s=document.createElement('script');s.src='https://telegram.org/js/telegram-web-app.js';s.onload=()=>r(!!(window.Telegram&&Telegram.WebApp));s.onerror=()=>r(false);document.head.appendChild(s)})}
