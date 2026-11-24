@@ -10,7 +10,7 @@ const root = join(__dirname, "..", "..");
 export function createD1TestDb(file = ":memory:", o: { triggers?: boolean } = {}) {
   const db = new DatabaseSync(file);
   db.exec("PRAGMA foreign_keys = ON;");
-  for (const f of ["0001_aplus.sql", ...(o.triggers === false ? [] : ["0002_triggers.sql"])]) db.exec(readFileSync(join(root, "d1", f), "utf8"));
+  for (const f of ["0001_aplus.sql", "0003_auth.sql", ...(o.triggers === false ? [] : ["0002_triggers.sql"])]) db.exec(readFileSync(join(root, "d1", f), "utf8"));
   return db;
 }
 

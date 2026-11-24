@@ -17,6 +17,8 @@ const RPCS_MONEY: Record<string, RpcFn> = {
   is_premium: (sql, _a, ctx) => userIsPremium(sql, ctx.uid),
   my_premium_until: (sql, _a, ctx) => myPremiumUntil(sql, ctx.uid),
   aplus_own_premium: (sql, a) => aplusOwnPremium(sql, String(a.p_user)),
+  // Postgres'da ham yo'q (yagona tizim keyin qo'shadi) — chaqiruvchilar xatoni null deb oladi
+  person_projects: async () => { throw new Error("function public.person_projects does not exist"); },
 };
 
 export const RPCS: Record<string, RpcFn> = { ...RPCS_MONEY };

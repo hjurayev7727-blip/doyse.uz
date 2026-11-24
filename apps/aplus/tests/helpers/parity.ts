@@ -44,6 +44,9 @@ export async function parity(o: { bundle?: boolean; rpcs?: Record<string, RpcFn>
       const d = diffStats(st, statsOf(SCHEMA, t, lite.prepare(`select * from "${t}"`).all() as Row[], true));
       if (d.length) bad.push(`${t}: ${d.join("; ")}`);
     }
+    // auth.users → auth_users (eksport skriptidagi kabi: id, email, app_metadata)
+    for (const u of (await pg.query<Row>(`select id::text id, email, coalesce(raw_app_meta_data, '{}'::jsonb)::text app_meta from auth.users`)).rows)
+      lite.prepare(`INSERT INTO auth_users (id, email, app_meta) VALUES (?, ?, ?)`).run(u.id as string, (u.email as string | null) ?? null, u.app_meta as string);
     lite.exec(readFileSync(join(__dirname, "..", "..", "d1", "0002_triggers.sql"), "utf8"));
     if (bad.length) throw new Error(`eksport/import farqi: ${bad.join(" | ")}`);
   }

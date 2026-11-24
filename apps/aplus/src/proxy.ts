@@ -1,5 +1,7 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { dbMode } from "@/lib/d1/mode";
+import { SESSION_COOKIE, verifySession } from "@/lib/d1/session";
 import { env, isConfigured } from "@/lib/env";
 import { safeNext } from "@/lib/redirect";
 import { sessionCookieOptions } from "@/lib/supabase/cookies";
@@ -14,6 +16,9 @@ const PROTECTED = ["/app", "/ustoz", "/admin"];
 export async function proxy(request: NextRequest) {
   const path = request.nextUrl.pathname;
   const isProtected = PROTECTED.some((p) => path === p || path.startsWith(`${p}/`));
+
+  // DB=d1: Supabase sessiyasi yo'q — imzolangan Telegram ID cookie (src/lib/d1/session.ts)
+  if (dbMode() === "d1") return gate(request, path, isProtected, Boolean(await verifySession(request.cookies.get(SESSION_COOKIE)?.value)), NextResponse.next({ request }));
 
   if (!isConfigured) {
     // Supabase hali ulanmagan — yopiq bo'limlar o'rniga kirish sahifasidagi sozlash eslatmasi
@@ -47,8 +52,11 @@ export async function proxy(request: NextRequest) {
 
   // getClaims() JWT imzosini tekshiradi; getSession() dan farqli ravishda ishonchli
   const { data } = await supabase.auth.getClaims();
-  const signedIn = Boolean(data?.claims?.sub);
+  return gate(request, path, isProtected, Boolean(data?.claims?.sub), response);
+}
 
+/** Yopiq bo'limga kirmagan — /kirish; kirgan va /kirish da — so'ralgan sahifaga */
+function gate(request: NextRequest, path: string, isProtected: boolean, signedIn: boolean, response: NextResponse) {
   if (!signedIn && isProtected) {
     const url = request.nextUrl.clone();
     url.pathname = "/kirish";

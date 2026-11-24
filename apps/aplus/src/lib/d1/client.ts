@@ -2,7 +2,8 @@
 // DB=d1 bo'lganda createSupabaseAdmin() shu klientni qaytaradi (src/lib/supabase/server.ts).
 // Faqat ilovada ishlatiladigan qism: select (embed, !inner, count), eq/neq/gt/gte/lt/lte/like/ilike/in/is/not/or/match/contains,
 // order/limit/range/single/maybeSingle, insert/upsert/update/delete (+select). RLS yo'q — chaqiruvchi huquqni o'zi tekshiradi.
-import { decode, encode, pgError } from "./sql";
+import { assertStmt, decode, encode, guardClear, pgError } from "./sql";
+import { rlsCond } from "./rls";
 import { SCHEMA } from "./schema.gen";
 import type { Kind, Row, RtSchema, Sql } from "./types";
 
@@ -81,7 +82,16 @@ class Query<T = unknown> implements PromiseLike<Res<T>> {
   private upOpts: { onConflict?: string; ignoreDuplicates?: boolean } = {};
   private card: "many" | "single" | "maybe" = "many";
   private throwing = false;
-  constructor(private sql: Sql, private schema: RtSchema, private table: string) {}
+  /** rls: foydalanuvchi klienti (Postgres RLS nusxasi, src/lib/d1/rls.ts); null — admin klient */
+  constructor(private sql: Sql, private schema: RtSchema, private table: string, private rls: { uid: string | null } | null = null) {}
+
+  /** RLS sharti (admin klientda yo'q). Parametrlar p ga SQL tartibida qo'shiladi. */
+  private pol(table: string, cmd: "SELECT" | "INSERT" | "UPDATE" | "DELETE", kind: "using" | "check", alias: string, p: unknown[]): string[] {
+    if (!this.rls) return [];
+    const c = rlsCond(table, cmd, kind, alias, this.rls.uid);
+    p.push(...c.params);
+    return [c.sql];
+  }
 
   select(cols = "*", opts: Opts = {}) {
     this.sel = cols;
@@ -223,7 +233,8 @@ class Query<T = unknown> implements PromiseLike<Res<T>> {
     const r = this.rel(parent, e);
     const ca = `e${depth}_${e.as}`;
     const on = r.pc.map((c, i) => `${ca}.${qi(r.cc[i])} = ${pa}.${qi(c)}`);
-    const where = [...on, ...this.embedFilters(path).map((f) => this.cond(e.rel, ca, { ...f, col: f.col.slice(path.length) }, p))].join(" AND ");
+    const where = [...on, ...this.embedFilters(path).map((f) => this.cond(e.rel, ca, { ...f, col: f.col.slice(path.length) }, p)),
+      ...this.pol(e.rel, "SELECT", "using", ca, p)].join(" AND ");
     if (e.children.length === 1 && e.children[0].kind === "count")
       return `(SELECT json_array(json_object('count', count(*))) FROM ${qi(e.rel)} ${ca} WHERE ${where})`;
     const obj = `json_object(${this.jsonCols(e.rel, ca, e.children, p, path, depth)})`;
@@ -245,6 +256,7 @@ class Query<T = unknown> implements PromiseLike<Res<T>> {
         ...r.pc.map((c, i) => `${ca}.${qi(r.cc[i])} = ${pa}.${qi(c)}`),
         ...this.embedFilters(sub).map((f) => this.cond(e.rel, ca, { ...f, col: f.col.slice(sub.length) }, p)),
         ...this.innerSql(e.rel, ca, e.children, p, sub, depth + 1),
+        ...this.pol(e.rel, "SELECT", "using", ca, p),
       ];
       out.push(`EXISTS (SELECT 1 FROM ${qi(e.rel)} ${ca} WHERE ${conds.join(" AND ")})`);
     }
@@ -254,6 +266,8 @@ class Query<T = unknown> implements PromiseLike<Res<T>> {
   private whereSql(p: unknown[], sel: Sel[] = []): string {
     const own = this.filters.filter((f) => !("col" in f) || !f.col.includes("."));
     const conds = [...own.map((f) => this.cond(this.table, "t", f, p)), ...this.innerSql(this.table, "t", sel, p, "", 0)];
+    const cmd = this.mode === "update" ? "UPDATE" : this.mode === "delete" ? "DELETE" : "SELECT";
+    conds.push(...this.pol(this.table, cmd, "using", "t", p));
     return conds.length ? ` WHERE ${conds.join(" AND ")}` : "";
   }
 
@@ -292,8 +306,12 @@ class Query<T = unknown> implements PromiseLike<Res<T>> {
       if (e && head !== e.as) f.col = `${e.as}.${f.col.slice(head.length + 1)}`;
     }
     const wp: unknown[] = [];
-    const w = where ? ` WHERE ${where.sql}` : this.whereSql(wp, sel);
-    if (where) wp.push(...where.params);
+    let w: string;
+    if (where) {
+      wp.push(...where.params);
+      const rp = this.pol(this.table, "SELECT", "using", "t", wp);
+      w = ` WHERE (${where.sql})${rp.length ? ` AND ${rp[0]}` : ""}`;
+    } else w = this.whereSql(wp, sel);
     let count: number | null = null;
     if (this.selOpts.count) {
       const r = await this.sql.all(`SELECT count(*) AS n FROM ${qi(this.table)} t${w}`, wp);
@@ -329,13 +347,17 @@ class Query<T = unknown> implements PromiseLike<Res<T>> {
     if (this.mode === "insert" || this.mode === "upsert") {
       for (const row of this.values) {
         const [keys, vals] = this.enc(row);
+        if (this.rls) await this.checkValues(keys, vals);
         let s = keys.length
           ? `INSERT INTO ${qi(this.table)} (${keys.map(qi).join(", ")}) VALUES (${keys.map(() => "?").join(", ")})`
           : `INSERT INTO ${qi(this.table)} DEFAULT VALUES`;
         if (this.mode === "upsert") {
           const target = this.upOpts.onConflict ? this.upOpts.onConflict.split(",").map((x) => x.trim()) : t.pk;
           const set = keys.filter((k) => !target.includes(k));
-          s += ` ON CONFLICT (${target.map(qi).join(", ")}) DO ${this.upOpts.ignoreDuplicates || !set.length ? "NOTHING" : `UPDATE SET ${set.map((k) => `${qi(k)} = excluded.${qi(k)}`).join(", ")}`}`;
+          const up: unknown[] = [];
+          const upW = this.pol(this.table, "UPDATE", "using", qi(this.table), up);
+          s += ` ON CONFLICT (${target.map(qi).join(", ")}) DO ${this.upOpts.ignoreDuplicates || !set.length ? "NOTHING" : `UPDATE SET ${set.map((k) => `${qi(k)} = excluded.${qi(k)}`).join(", ")}${upW.length ? ` WHERE ${upW[0]}` : ""}`}`;
+          vals.push(...up);
         }
         stmts.push({ sql: `${s} RETURNING *`, params: vals });
       }
@@ -346,11 +368,39 @@ class Query<T = unknown> implements PromiseLike<Res<T>> {
       if (this.mode === "update") {
         const [keys, vals] = this.enc(this.values[0]);
         if (!keys.length) return { data: null, error: err("update: bo'sh qiymat"), count: null, status: 400, statusText: "Bad Request" };
+        if (this.rls) {
+          // USING: yangilanadigan qatorlar; WITH CHECK: yangilangandan keyingi qatorlar — bitta batch, buzilsa hammasi bekor
+          const ids = (await this.sql.all(`SELECT t.rowid AS r FROM ${qi(this.table)} AS t${w}`, wp)).map((r) => Number(r.r));
+          if (!ids.length) return this.sel === undefined ? { data: null, error: null, count: 0, status: 204, statusText: "No Content" } : this.shape([], 0);
+          const inIds = `t.rowid IN (${ids.join(",")})`;
+          const cp: unknown[] = [];
+          const chk = this.pol(this.table, "UPDATE", "check", "t", cp)[0];
+          const res = await this.sql.batch([
+            { sql: `UPDATE ${qi(this.table)} AS t SET ${keys.map((k) => `${qi(k)} = ?`).join(", ")} WHERE ${inIds} RETURNING *`, params: vals },
+            assertStmt(`NOT EXISTS (SELECT 1 FROM ${qi(this.table)} AS t WHERE ${inIds} AND NOT ${chk})`, cp),
+            guardClear,
+          ]).catch((e) => { throw /d1_guard/.test(String(e)) ? Object.assign(new Error(`new row violates row-level security policy for table "${this.table}"`), { pg: "42501" }) : e; });
+          return this.afterWrite(res[0]);
+        }
         stmts.push({ sql: `UPDATE ${qi(this.table)} AS t SET ${keys.map((k) => `${qi(k)} = ?`).join(", ")}${w} RETURNING *`, params: [...vals, ...wp] });
       } else stmts.push({ sql: `DELETE FROM ${qi(this.table)} AS t${w} RETURNING *`, params: wp });
     }
     const res = stmts.length === 1 ? [await this.sql.all(stmts[0].sql, stmts[0].params)] : await this.sql.batch(stmts);
-    const raw = res.flat();
+    return this.afterWrite(res.flat());
+  }
+
+  /** INSERT ning WITH CHECK i: berilgan qiymatlar (qolgan ustunlar NULL) bilan shart; bajarilmasa — 42501 */
+  private async checkValues(keys: string[], vals: unknown[]) {
+    const cols = Object.keys(this.tbl().c);
+    const p: unknown[] = [];
+    const row = cols.map((c) => { const i = keys.indexOf(c); if (i < 0) return `NULL AS ${qi(c)}`; p.push(vals[i]); return `? AS ${qi(c)}`; }).join(", ");
+    const chk = this.pol(this.table, "INSERT", "check", "t", p)[0];
+    const ok = await this.sql.all(`SELECT 1 FROM (SELECT ${row}) AS t WHERE ${chk}`, p);
+    if (!ok.length) throw Object.assign(new Error(`new row violates row-level security policy for table "${this.table}"`), { pg: "42501" });
+  }
+
+  private async afterWrite(raw: Row[]): Promise<Res<T>> {
+    const t = this.tbl();
     const count = this.selOpts.count ? raw.length : null;
     if (this.sel === undefined) return { data: null, error: null, count, status: 201, statusText: "Created" };
     // Qaytariladigan qatorlar: kalit (pk) bo'yicha qayta o'qiladi — select() dagi embed va tur kodlash bir joyda
@@ -405,16 +455,20 @@ class RpcCall<T = unknown> implements PromiseLike<Res<T>> {
 
 const notYet = (what: string) => async () => ({ data: null, error: err(`D1: ${what} hali ko'chirilmagan (docs/D1-KOCHIRISH.md)`) });
 
-export function createD1Client(sql: Sql, rpcs: Record<string, RpcFn>, schema: RtSchema = SCHEMA, ctx: { uid: string | null } = { uid: null }) {
+/**
+ * opts.rls — foydalanuvchi klienti (RLS siyosatlari ctx.uid bilan). opts.auth — supabase.auth o'rnini bosuvchi obyekt (src/lib/d1/auth.ts).
+ */
+export function createD1Client(sql: Sql, rpcs: Record<string, RpcFn>, schema: RtSchema = SCHEMA, ctx: { uid: string | null } = { uid: null },
+  opts: { rls?: boolean; auth?: object; storage?: object } = {}) {
   return {
-    from: <T = unknown>(table: string) => new Query<T>(sql, schema, table),
+    from: <T = unknown>(table: string) => new Query<T>(sql, schema, table, opts.rls ? { uid: ctx.uid } : null),
     rpc: <T = unknown>(name: string, args: Record<string, unknown> = {}) => {
       const fn = rpcs[name];
       return new RpcCall<T>(() => (fn ? fn(sql, args, ctx) : Promise.reject(new Error(`D1: RPC ${name} hali ko'chirilmagan`))), name);
     },
     // Fayllar R2 ga alohida ko'chadi (docs/D1-KOCHIRISH.md, «Storage»); auth — Telegram ID ga
-    storage: { from: () => ({ upload: notYet("storage"), remove: notYet("storage"), download: notYet("storage"), createSignedUrl: notYet("storage"), getPublicUrl: () => ({ data: { publicUrl: "" } }) }) },
-    auth: { getClaims: notYet("auth"), admin: { getUserById: notYet("auth"), createUser: notYet("auth"), generateLink: notYet("auth") } },
+    storage: opts.storage ?? { from: () => ({ upload: notYet("storage"), remove: notYet("storage"), download: notYet("storage"), createSignedUrl: notYet("storage"), getPublicUrl: () => ({ data: { publicUrl: "" } }) }) },
+    auth: opts.auth ?? { getClaims: notYet("auth"), admin: { getUserById: notYet("auth"), createUser: notYet("auth"), generateLink: notYet("auth") } },
     sql,
   };
 }

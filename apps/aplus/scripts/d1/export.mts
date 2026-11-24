@@ -44,8 +44,9 @@ mkdirSync(outDir, { recursive: true });
 const d1 = join(import.meta.dirname, "..", "..", "d1");
 copyFileSync(join(d1, "0001_aplus.sql"), join(outDir, "00_schema.sql"));
 copyFileSync(join(d1, "0002_triggers.sql"), join(outDir, "90_triggers.sql"));
+copyFileSync(join(d1, "0003_auth.sql"), join(outDir, "01_auth_schema.sql"));
 
-const manifest: { source: string; at: string; tables: Record<string, TableStats>; files: string[] } = { source, at: new Date().toISOString(), tables: {}, files: ["00_schema.sql"] };
+const manifest: { source: string; at: string; tables: Record<string, TableStats>; files: string[] } = { source, at: new Date().toISOString(), tables: {}, files: ["00_schema.sql", "01_auth_schema.sql"] };
 const order = tableOrderRt(SCHEMA);
 let i = 0;
 for (const t of order) {
@@ -65,11 +66,10 @@ for (const t of order) {
   }
 }
 // Supabase Auth: faqat id va email (parol xeshi, tokenlar ko'chirilmaydi) — Google bilan kirganlarni bog'lash uchun
-const au = synthetic ? [] : await query(`select id::text, email, created_at from auth.users order by id`);
-writeFileSync(join(outDir, "80_auth_users.sql"), [
-  `CREATE TABLE IF NOT EXISTS auth_users (id TEXT PRIMARY KEY, email TEXT, created_at TEXT);`,
-  ...au.map((r) => `INSERT INTO auth_users VALUES ('${r.id}', ${r.email == null ? "NULL" : `'${String(r.email).replace(/'/g, "''")}'`}, '${new Date(r.created_at as string).toISOString()}');`),
-].join("\n") + "\n");
+const au = await query(`select id::text id, email, coalesce(raw_app_meta_data, '{}'::jsonb) - 'provider' - 'providers' as app_meta, created_at from auth.users order by id`);
+const sq = (v: unknown) => (v == null ? "NULL" : `'${String(v).replace(/'/g, "''")}'`);
+writeFileSync(join(outDir, "80_auth_users.sql"), au.map((r) =>
+  `INSERT INTO auth_users (id, email, app_meta, created_at) VALUES (${sq(r.id)}, ${sq(r.email)}, ${sq(JSON.stringify(r.app_meta ?? {}))}, ${sq(new Date(r.created_at as string).toISOString())});`).join("\n") + "\n");
 manifest.files.push("80_auth_users.sql", "90_triggers.sql");
 manifest.tables.auth_users = { rows: au.length, sums: {} };
 writeFileSync(join(outDir, "manifest.json"), JSON.stringify(manifest, null, 1) + "\n");
