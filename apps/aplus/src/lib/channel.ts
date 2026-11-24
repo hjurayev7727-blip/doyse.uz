@@ -16,13 +16,15 @@ export const CHANNEL_FOOTER =
   `${link("aplus", "DOYSE · A+", "https://t.me/aplushuquq_bot?startapp=kanal")}   ${link("doyse", "DOYSE", "https://t.me/doyse_uz_bot?startapp=src_kanal")}   ` +
   link("ilmiy", "Ilmiy agent", "https://t.me/ilmiyagentbot?startapp=kanal");
 
-/** Kanal postlari tagidagi 3 rangli tugma (8-poll 24.11 + 5-poll 24.11, MED-0016).
+/** Kanal postlari tagidagi tugmalar (MED-0016, 24.11): tepada keng ko'k SULTON JURAEV, pastda yashil DOYSE · DOYSE.UZ.
  * shortcut: animatsiyali logo (icon_custom_emoji_id) kanalda faqat bot Fragment username olgach ishlaydi — olingach qo'shiladi */
-export const CHANNEL_BUTTONS = [[
-  { text: "SULTON JURAEV", url: "https://sultonjuraev.uz", style: "primary" },
-  { text: "DOYSE", url: "https://t.me/doyse_uz_bot?startapp=src_kanal", style: "success" },
-  { text: "DOYSE.UZ", url: "https://doyse.uz", style: "danger" },
-]];
+export const CHANNEL_BUTTONS = [
+  [{ text: "SULTON JURAEV", url: "https://sultonjuraev.uz", style: "primary" }],
+  [
+    { text: "DOYSE", url: "https://t.me/doyse_uz_bot?startapp=src_kanal", style: "success" },
+    { text: "DOYSE.UZ", url: "https://doyse.uz", style: "success" },
+  ],
+];
 
 /** Eski imzoni («⚖️ Sulton Juraev», «⚖️ @huquq_…») olib tashlaydi */
 export const stripSignature = (html: string) => html.replace(/\n*^[ \t]*⚖️[^\n]*(Sulton Juraev|@huquq_)[^\n]*$/gm, "").trimEnd();
