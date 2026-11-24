@@ -10,7 +10,7 @@ Har bir qadam faqat egasining «ha» si bilan bajariladi. Prod bazaga yozish, de
   - A+ cronlari (UTC): 01:00 kurs (Toshkentda 06:00, GIPER vazifasi), 03:00, 07:00, 08:00, 15:00, 15:30, 16:45. Toshkent vaqti bilan 22:00 dan 06:00 gacha birorta ham cron yo'q.
   - Test kunlarida muddat 23:59 da tugaydi, oyna esa undan keyin boshlanadi.
   - GIPER 25.11–22.12 davom etadi; 12–13.12 uning o'rtasi (egasining «8–12.12» taxmini).
-- **Shart:** `npx tsx scripts/d1/coverage.mts` 0 kod bilan chiqishi va «Mashq» qismi sinov D1 da o'tgan bo'lishi kerak. Shart bajarilmasa, sana suriladi.
+- **Shart:** `npx tsx scripts/d1/coverage.mts` 0 kod bilan chiqishi (25.11 dan beri chiqadi), «Mashq» qismi sinov D1 da o'tishi va Google bo'yicha qaror qabul qilingan bo'lishi kerak. Shart bajarilmasa, sana suriladi.
 - **Kutilayotgan to'xtash:** taxminan 02:10–03:45, ya'ni 1,5 soat. Bu vaqtda sayt va bot ma'lumotni o'qiydi, lekin yozish (to'lov, test javobi) xato beradi. Payme xato olganda keyinroq qayta urinadi. Aniq vaqt sinov D1 dagi mashqda o'lchanadi (176 MB).
 
 ## Oldindan (T−7 … T−1)
@@ -36,8 +36,18 @@ cd "/Users/sultan/CLAUDE AI/AI STARTUPS/EKOTIZIM/doyse.uz/apps/aplus"
    ```bash
    npx tsx scripts/d1/load.mts verify "$TMPDIR/aplus-d1-mashq" --wrangler local --persist-to "$TMPDIR/aplus-d1-state"
    ```
-3. **Sinov D1 (remote, ma'lumot sintetik):** `wrangler d1 create aplus-sinov` → `aplus-sinov` worker'iga binding `APLUS_DB` va `DB=d1` qo'shiladi → import va verify (`--db aplus-sinov --wrangler remote`, `APLUS_D1_REMOTE=ha`) → sinov manzilida har rol (talaba, ustoz, admin), bot va Payme bosib ko'riladi. **Import vaqti shu yerda o'lchanadi.**
-4. **Fayllar R2 ga** (683 MB) bazadan oldin ko'chiriladi. Havolalar R2 ga almashtirilgan kod relizda bo'lishi kerak.
+3. **Sinov D1 (remote, ma'lumot sintetik):** `wrangler d1 create aplus-sinov` → `aplus-sinov` worker'iga `APLUS_DB`, `APLUS_FILES` (alohida sinov R2 bucket) binding'lari, `DB=d1` va o'z `AUTH_SECRET` i qo'shiladi → import va verify (`--db aplus-sinov --wrangler remote`, `APLUS_D1_REMOTE=ha`) → sinov manzilida har rol (talaba, ustoz, admin), bot va Payme bosib ko'riladi. **Import vaqti shu yerda o'lchanadi.**
+4. **Fayllar R2 ga** (683 MB) bazadan oldin ko'chiriladi (egasi «ha» desa; cheklarda shaxsiy ma'lumot bor):
+   ```bash
+   npx wrangler r2 bucket create aplus-files
+   ```
+   ```bash
+   APLUS_R2_COPY=ha npx tsx scripts/d1/r2-copy.mts --out "/Users/sultan/CLAUDE AI/AI STARTUPS/EKOTIZIM/migratsiya/aplus-d1/r2"
+   ```
+   ```bash
+   APLUS_R2_COPY=ha npx tsx scripts/d1/r2-copy.mts --out "/Users/sultan/CLAUDE AI/AI STARTUPS/EKOTIZIM/migratsiya/aplus-d1/r2" --verify
+   ```
+   `SUPABASE_URL` va `SUPABASE_SECRET_KEY` terminalda beriladi va faylga yozilmaydi. Skript qayta ishga tushirilsa davom etadi, o'tish kechasi faqat yangi fayllarni oladi.
 5. **Bog'lanmay qolgan foydalanuvchilar ro'yxati** egasiga ko'rsatiladi (faqat soni va id; telefon yoki email chatga chiqarilmaydi):
    ```sql
    select count(*) from public.profiles p left join auth.users u on u.id = p.id
@@ -48,9 +58,18 @@ cd "/Users/sultan/CLAUDE AI/AI STARTUPS/EKOTIZIM/doyse.uz/apps/aplus"
    npx wrangler d1 create aplus
    ```
    Chiqqan `database_id` reliz branchidagi `wrangler.jsonc` ga yoziladi:
-   `"d1_databases": [{ "binding": "APLUS_DB", "database_name": "aplus", "database_id": "<id>" }]` va `"vars": { "DB": "d1" }`.
+   - `"d1_databases": [{ "binding": "APLUS_DB", "database_name": "aplus", "database_id": "<id>" }]`
+   - `"r2_buckets": [{ "binding": "APLUS_FILES", "bucket_name": "aplus-files" }]`
+   - `"vars": { "DB": "d1" }`
+
    Bu o'zgarish **faqat o'tish kechasi** deploy qilinadi.
-7. Guruhlar va kanalga bir kun oldin xabar: «13.12 kechasi 02:00–04:00 texnik ishlar».
+
+   Sessiya va fayl havolalari kaliti (32+ belgi, tasodifiy, egasining terminalida yaratiladi, chatga chiqmaydi):
+   ```bash
+   openssl rand -base64 48 | npx wrangler secret put AUTH_SECRET --name aplus
+   ```
+7. **Google bilan kirish (egasi qarori).** D1 rejimida Google ishlamaydi. Variantlar: tugmani yashirish, egasining Google OAuth mijozi bilan o'z yo'lini yozish, yoki DOYSE orqali kirish. Qaror o'tishdan oldin qabul qilinishi kerak.
+8. Guruhlar va kanalga bir kun oldin xabar: «13.12 kechasi 02:00–04:00 texnik ishlar».
 
 ## O'tish kechasi
 
@@ -81,6 +100,11 @@ select pg_terminate_backend(pid) from pg_stat_activity where usename = 'authenti
 ```
 Tekshiruv: Supabase'ga yangi ulanishda `show default_transaction_read_only;` → `on`. A+ da test javobini yuborib ko'riladi: xato chiqishi kerak.
 
+**02:12 — 2a. Oxirgi fayllar R2 ga** (faqat yangilari; Supabase Storage o'qish uchun ochiq qoladi):
+```bash
+APLUS_R2_COPY=ha npx tsx scripts/d1/r2-copy.mts --out "/Users/sultan/CLAUDE AI/AI STARTUPS/EKOTIZIM/migratsiya/aplus-d1/r2"
+```
+
 **02:15 — 3. Eksport** (bitta read-only snapshot, papka repodan tashqarida):
 ```bash
 npx tsx scripts/d1/export.mts --out "$BK/eksport"
@@ -93,7 +117,7 @@ APLUS_D1_REMOTE=ha npx tsx scripts/d1/load.mts import "$BK/eksport" --wrangler r
 ```bash
 APLUS_D1_REMOTE=ha npx tsx scripts/d1/load.mts verify "$BK/eksport" --wrangler remote --config wrangler.jsonc --db aplus
 ```
-`verify` har jadval bo'yicha qator soni va checksum'ni manifest bilan solishtiradi. Natija «hammasi mos» bo'lmasa, jarayon to'xtatiladi va «Qaytarish A» bajariladi.
+`verify` har jadval bo'yicha qator soni va checksum'ni manifest bilan solishtiradi. FK sikli `85_fk_fixups.sql` da tiklanadi, triggerlar oxirida qo'llanadi (`90_triggers.sql`). Natija «hammasi mos» bo'lmasa, jarayon to'xtatiladi va «Qaytarish A» bajariladi.
 
 **02:50 — 5. Biznes tekshiruvi.** Bir xil savol ikki tomonda beriladi va javoblar teng bo'lishi kerak:
 
@@ -105,10 +129,12 @@ APLUS_D1_REMOTE=ha npx tsx scripts/d1/load.mts verify "$BK/eksport" --wrangler r
 | Ochiq Payme | `select state, count(*) from payme_transactions group by 1` | `SELECT state, count(*) FROM payme_transactions GROUP BY 1` |
 | Triggerlar | — | `SELECT count(*) FROM sqlite_master WHERE type='trigger'` → 18 |
 
-**03:00 — 6. Deploy** `DB=d1` va `APLUS_DB` binding bilan. Bu reliz sessiyasining odatiy prod deploy yo'li (`scripts/deploy-aplus.sh`), 6-oldindan qadamdagi `wrangler.jsonc` bilan.
+**03:00 — 6. Deploy** `DB=d1`, `APLUS_DB` va `APLUS_FILES` binding'lari va `AUTH_SECRET` bilan. Bu reliz sessiyasining odatiy prod deploy yo'li (`scripts/deploy-aplus.sh`), 6-oldindan qadamdagi `wrangler.jsonc` bilan.
 
 **03:15 — 7. Jonli tekshiruv:**
-- Mini App (A+ bot → «Milliy sertifikat») ochiladi va bugungi qadam ko'rinadi.
+- Mini App (A+ bot → «Milliy sertifikat») ochiladi va bugungi qadam ko'rinadi. Eski sessiyalar bekor bo'lgan, Mini App avtomatik kiradi.
+- Sayt: «Telegram orqali kirish» ishlaydi, `/app` ochiladi. Chiqish ham ishlaydi.
+- Ustoz: material PDF havolasi ochiladi (`/api/fayl`, R2). Admin: chek rasmi ochiladi.
 - Bot: `/start`, menyu tugmasi.
 - Payme: yangi buyurtmada faqat `CheckPerformTransaction` (pul yechilmaydi):
   ```bash
