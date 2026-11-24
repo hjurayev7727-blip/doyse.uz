@@ -53,7 +53,7 @@ Bu branch `apps/telegram` ga tegmaydi. Mini App quyidagilarni qabul qilishi kera
 2. `#dyw=<token>` — Telegram'dan tashqarida (hash'da `tgWebAppData` yo'q) token `^[a-z0-9]{32}$` bo'lsa `webTok(token)`, keyin `history.replaceState(null, '', location.pathname + location.search)`. Ilova initData'ni o'qishdan **oldin** ishlashi kerak.
 3. Profil (faqat brauzerda, Telegram ichida emas): «Kompyuter ko'rinishi» havolasi → `https://doyse.uz/?site=1`.
 
-2-band qilinmaguncha yo'naltirish ishlaydi, lekin kirgan talaba Mini App'da qayta kiradi (bot tasdig'i).
+Holat (25.11): uchala band `claude/mini-rejimlar-455c96` da bajarilgan (rejimlar c7c6342, kelishuv 89582b4). Ikkala branch **bitta relizda** chiqishi kerak: Mini App'siz chiqsa, kirgan talaba Mini App'da qayta kiradi (bot tasdig'i).
 
 ## Tekshiruv
 
