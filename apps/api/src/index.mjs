@@ -79,7 +79,7 @@ import { PUBLIC_OD } from './od.mjs'; // 30.10: ochiq dars — doyse.uz/od + tel
 import { tgApi } from './outbox.mjs';
 import { devHost } from './ph.mjs'; // 14.10: PostHog — localhost so'rovlari yuborilmaydi
 import { stokGet } from './stok.mjs';
-import { PUBLIC_TG, ADMIN_TG, tgWebhook, weeklyLiga, notifyTeachers, signInitData } from './tg.mjs';
+import { PUBLIC_TG, ADMIN_TG, tgWebhook, weeklyLiga, notifyTeachers, signInitData, checkInitData } from './tg.mjs';
 import { ADMIN_HAM, hamDaily } from './hamjamiyat.mjs';
 import { ADMIN_DHNGP, dhnGroupPosts } from './dhngp.mjs'; // 13.10: DHN guruhi jadvali (standart o'chiq)
 import { PUBLIC_PREMIUM, ADMIN_PREMIUM, paymeHandler, clickHandler, freeEndRemind } from './premium.mjs';
@@ -517,6 +517,17 @@ const app = {
     if (typeof b.init === 'string' && b.init.startsWith('ws:')) {
       const s = await who(S, b.init.slice(3));
       b.init = s && env.BOT_TOKEN ? await signInitData(env.BOT_TOKEN, { id: s.tg, first_name: s.name }) : '';
+    }
+    // 25.11 (yagona Mini App, TELEFON-BITTA-ILOVA): @aplushuquq_bot ham mini.doyse.uz ni ochadi — uning imzosi (APLUS_BOT_TOKEN)
+    // shu yerda DOYSE bot imzosiga o'giriladi; tg.* amallari bitta bo'lib qoladi. Telegram ID ikkala botda bir xil.
+    // _bot — mijozdan kelgani e'tiborga olinmaydi; tg.auth uni «ap:1» qilib qaytaradi (rejim tanlovi uchun).
+    b._bot = '';
+    if (typeof b.init === 'string' && b.init && env.APLUS_BOT_TOKEN && env.BOT_TOKEN && !(await checkInitData(b.init, env.BOT_TOKEN))) {
+      const d = await checkInitData(b.init, env.APLUS_BOT_TOKEN);
+      if (d) {
+        b.init = await signInitData(env.BOT_TOKEN, d.user, d.start);
+        b._bot = 'aplus';
+      }
     }
     try {
       return reply(req, await handle(S, b));

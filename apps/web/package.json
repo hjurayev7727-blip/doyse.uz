@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "python3 dizayn/platforma-v6/build_site.py"
+    "build": "python3 dizayn/platforma-v6/build_site.py",
+    "test": "node test/ldr-telefon.mjs"
   },
   "dependencies": {
     "@doyse/ui": "*"
