@@ -24,7 +24,7 @@ const stageIn=()=>{const g=PZ&&PZ.items.find(x=>x.grand),m=PZ&&PZ.season&&PZ.sea
  return pic('r17/b-musobaqa','bg')+'<span class="y4cap">'+(g?'<em>Bosh sovrin</em><b>'+E(g.n)+'</b>'+(m>=0?'<small>Siz '+(m+1)+'-o‘rindasiz</small>':''):'<b>Sovg‘alar</b><small>Mavsum poygasida qatnashing</small>')+'</span>'};
 async function pzLoad(){if(Date.now()-pzT<60e3)return;pzT=Date.now();const r=await call('y9.shop',{},12000);if(r&&r.ok){PZ=r;const e=K.R().querySelector('.y4stage');if(e)e.innerHTML=stageIn()}}
 W.m6yHome=()=>{if(K.R&&K.R())pzLoad();return '<button type="button" class="y4stage" data-a="y9shop">'+stageIn()+'</button>'+
- '<button type="button" class="y4day" data-a="y8kz"><span><small>BUGUNGI KAZUS</small><b>60 soniya</b><i>▶ Yechish</i></span>'+pic('img/dz-yozadi','y4float')+'</button>'};
+ '<button type="button" class="y4day" data-a="y8kz"><span><small>BUGUNGI KAZUS</small><b>60 soniya</b><i>▶ Yechish</i></span>'+pic('img/dz-yozadi','y4float')+'</button>'+W.m6yYaratRow()};
 W.m6yGrid=()=>'<div class="h2">Musobaqa</div>'+grid([['y9shop','r17/d-fr_oltin','Sovg‘alar'],['y10home','r17/n-q100','Vazifalar'],['y8liga','r17/n-top3','OTM ligasi'],['y9chat','img/sz-yor','Chat']]);
 W.m6yMashq=()=>'<div class="h2">AI mashg‘ulotlar</div>'+grid([['y8sud','img/ty-ev','Sud zali'],['y8huj','img/ty-multi','Hujjat'],['y8qonun','img/ty-mc','Qonun']]);
 W.m6yProfil=()=>grid([['y8pas','img/sz-ust','Pasport'],['y8prog','img/ty-sort','Prognoz'],['y9gift','r17/n-ref','Tanga sovg‘a']]);
@@ -181,20 +181,22 @@ const YR={src:'free',type:'quiz',res:null,mine:null,busy:0};
 const UERR9={coins:'Tanga yetmaydi: 300 tanga kerak.',prem:'Bu turdan foydalanish uchun Premium kerak.',month:'Bu oy uchun bepul yaratishlar tugadi.',limit:'Bugungi limit tugadi yoki juda tez — birozdan keyin.',budget:'AI oylik byudjeti tugadi.',off:'AI hozircha o‘chiq.',src:'Mavzu yoki matnni to‘liqroq yozing.',type:'Bu tur hozir ishlamaydi.',refusal:'Bu mavzuga o‘yin yaratilmadi.',ai:'AI javob bermadi — qayta urinib ko‘ring. Tanga qaytarildi.',items:'Juda kam savol qoldi — kamida 3–4 tasini saqlang.',title:'Nom juda qisqa.'};
 const yErr=r=>{const e=r&&(r.e||r.err);toast(UERR9[e]||errT(r));if(e==='coins')A.coinplus&&A.coinplus()};
 const srcBtn=(k,t,off)=>'<button type="button" class="y11s'+(YR.src===k?' on':'')+'"'+(off?' disabled':' data-a="y11src" data-k="'+k+'"')+'>'+t+'</button>';
-W.m6yYarat=()=>{const typ=x=>'<button type="button" class="y4t'+(YR.type===x[0]?' y11on':'')+'" data-a="y11type" data-k="'+x[0]+'">'+pic(x[2])+'<b>'+x[1]+'</b></button>';
- return '<div class="y11gen"><b class="y11h">Nimani o‘rganamiz?</b>'+
+W.m6yYarat=()=>{const cap='<div class="h2">Yarat <small>bilim va o‘yin generatori</small></div>';const typ=x=>'<button type="button" class="y4t'+(YR.type===x[0]?' y11on':'')+'" data-a="y11type" data-k="'+x[0]+'">'+pic(x[2])+'<b>'+x[1]+'</b></button>';
+ return cap+'<div class="y11gen"><b class="y11h">Nimani o‘rganamiz?</b>'+
   '<textarea class="in" id="y11q" rows="'+(YR.src==='text'?6:2)+'" maxlength="'+(YR.src==='text'?12000:200)+'" placeholder="'+(YR.src==='text'?'Konspekt yoki matnni shu yerga qo‘ying':'Mavzu yozing: zaruriy mudofaa…')+'"></textarea>'+
   '<div class="y11src">'+srcBtn('free','✍ Mavzu')+srcBtn('text','📄 Matn')+srcBtn('pdf','📎 PDF (tez orada)',1)+srcBtn('bank','📚 Bazadan (tez orada)',1)+'</div>'+
   '<button type="button" class="btn yl" data-a="y11go">✨ '+E(UGN[YR.type])+' yaratish'+(K.pro()?'':' · 300 tanga')+'</button>'+
   '<span class="sm" style="text-align:center">'+(K.pro()?'Premium: yaratish tangasiz':'Premium va ustozlar uchun tangasiz')+' · savollar lex.uz bilan tekshiriladi</span></div>'+
   '<div class="h2">O‘yin turi</div><div class="y4grid">'+UGT.slice(0,6).map(typ).join('')+'</div>'+
   '<button type="button" class="btn wh" data-a="y11all">Hamma turlar ('+UGT.length+')</button>'+
-  '<div class="h2">Mening o‘yinlarim</div><div id="y11mine">'+mineHtml()+'</div>'};
+  '<div class="h2">Mening o‘yinlarim</div><div id="y11mine">'+mineHtml()+'</div><div class="h2">Musobaqa</div>'};
 function mineHtml(){const L=YR.mine;if(!L)return '<div class="skel" aria-hidden="true"></div>';
  if(!L.length)return card(note('Hali o‘yin yo‘q — yuqorida birinchisini yarating.'));
  return '<ul class="y11l">'+L.slice(0,20).map(g=>'<li><span><b>'+E(g.title)+'</b><small>'+E(UGN[g.type]||g.type)+(g.p?' · '+g.p+' marta':'')+'</small></span><button type="button" class="y4price" data-a="y11play" data-id="'+E(g.id)+'">▶</button></li>').join('')+'</ul>'}
 W.m6yYaratOn=async()=>{if(YR.mine)return;const r=await call('web.ug.mine',{},12000);YR.mine=r&&r.ok?r.list:[];const e=q$('#y11mine');if(e)e.innerHTML=mineHtml()};
-const rerender=()=>A.tab({dataset:{tab:3}});
+const rerender=()=>{const y=K.R().querySelector('.scr');const t=y?y.scrollTop:0;A.tab({dataset:{tab:2}});const z=K.R().querySelector('.scr');if(z)z.scrollTop=t};
+A.y11open=()=>A.tab({dataset:{tab:2}});
+W.m6yYaratRow=t=>'<button type="button" class="cd y8t y11row" data-a="y11open">'+ic('spark')+'<b>'+(t||'O‘yin yaratish')+'</b><span class="sm">Mavzu yozing — AI o‘yin tuzadi</span></button>';
 A.y11src=e=>{YR.src=e.dataset.k;rerender()};
 A.y11type=e=>{YR.type=e.dataset.k;rerender()};
 A.y11all=()=>{K.sheet('<b class="k-st">O‘yin turi</b><div class="y11all">'+UGT.map(x=>'<button type="button" class="y11s'+(YR.type===x[0]?' on':'')+'" data-a="y11pick" data-k="'+x[0]+'">'+x[1]+'</button>').join('')+'</div>')};

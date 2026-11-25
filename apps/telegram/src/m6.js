@@ -157,8 +157,9 @@ function notes(){const H=S.H||{},L=[];
  S.news.filter((n,k)=>!S.seen.includes(n.id||k)).slice(0,3).forEach(n=>L.push([n.ic||'news',n.t,0]));
  return L}
 // 26.11 (egasi, v8 4-poll): bitta qatorli sariq tepa — avatar · «Salom» + rejim ▾ · tanga (+) · qo'ng'iroq; rejim pastdan oynada
-const DT=()=>S.mode==='sert'?3:5;   // «Darslarim» ko'rinishi: sertifikatda 3-tab, fanlarda Mashq ichidan ochiladigan 5
-const TT=t=>t===5?'Darslarim':S.mode!=='sert'&&t===3?'Yarat':TN[t];
+// 26.11 (egasi 8-poll): 5 tab qaytdi — Bosh · Mashq · DOYSE (markazda, sariq doira) · Dars · Profil; generator DOYSE tepasida
+const DT=()=>3;
+const TT=t=>TN[t];
 function hdr(){const unread=notes().some(n=>n[2]);
  R.querySelector('.k-hdr').innerHTML='<span class="k-av" aria-hidden="true"><img src="img/dz-salom.webp" alt=""></span>'+
   '<button type="button" class="k-md" data-a="modesheet" aria-label="Rejimni almashtirish"><small>Salom, '+E(firstName())+(S.tab?' · '+E(TT(S.tab)):'')+'</small><b>'+(S.mode==='sert'?'Milliy sertifikat':'Yuridik fanlar')+' <i>▾</i></b></button>'+
@@ -167,14 +168,13 @@ function hdr(){const unread=notes().some(n=>n[2]);
 function modeSheet(){const o=(m,img,t,d)=>'<button type="button" class="k-mo'+(S.mode===m?' on':'')+'" data-a="mode" data-m="'+m+'" role="radio" aria-checked="'+(S.mode===m)+'"><img src="'+img+'" alt=""><span><b>'+t+'</b><small>'+d+'</small></span><i aria-hidden="true"></i></button>';
  sheet('<b class="k-st">Rejimni tanlang</b><div role="radiogroup" aria-label="Rejim">'+o('fan','img/l-doyse.webp','Yuridik fanlar','Universitet fanlari: mashq, seminar, duel')+(SERT?o('sert','img/l-aplus.webp','Milliy sertifikat','A+ tayyorlov: 40 qonun, testlar'):'')+'</div>'+
   '<button type="button" class="k-mo" data-a="lite" role="switch" aria-checked="'+S.lite+'">'+ic('bolt')+'<span><b>Oddiy rejim</b><small>Effektlar o‘chadi, tezroq ishlaydi</small></span><i aria-hidden="true"></i></button><span class="sm" style="text-align:center">Tanga, poyga va do‘kon ikkala rejimda bitta</span>')}
-function tabs(){const yr=S.mode!=='sert',cur=S.tab===5?1:S.tab;
- R.querySelector('.k-tab').innerHTML=[0,1,3,2,4].map(i=>{const mid=yr&&i===3;return '<button type="button" data-tab="'+i+'"'+(mid?' class="k-mid"':'')+(cur===i?' aria-current="page"':'')+'><svg viewBox="0 0 24 24" aria-hidden="true">'+(mid?'<path d="M12 5v14M5 12h14"/>':IC[i])+'</svg>'+(mid?'Yarat':TN[i])+'</button>'}).join('')}
+function tabs(){R.querySelector('.k-tab').innerHTML=TN.map((n,i)=>'<button type="button" data-tab="'+i+'"'+(i===2?' class="k-mid"':'')+(S.tab===i?' aria-current="page"':'')+'>'+(i===2?'<span class="k-mlogo" aria-hidden="true"><img src="img/dz-salom.webp" alt=""></span>':'<svg viewBox="0 0 24 24" aria-hidden="true">'+IC[i]+'</svg>')+n+'</button>').join('')}
 function coinSet(v){if(S.H)S.H.coins=v;R.querySelectorAll('[data-coin]').forEach(e=>e.textContent=fmt(v))}
 function render(keep){R.classList.toggle('pr',pro());R.classList.toggle('lite',S.lite);hdr();tabs();const y=SCR.scrollTop;
  R.classList.toggle('sx',S.mode==='sert');
- if(S.mode==='sert'){if(S.tab===5)S.tab=3;SCR.innerHTML=[sxBosh,sxMashq,sxDoyse,sxDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;sxLazy();if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===0)sxcdTick();if(S.tab===2)orbInit();if(S.tab===4)lazy();return}
- SCR.innerHTML=(S.tab===5?vDars:S.tab===3&&W.m6yYarat?W.m6yYarat:[vBosh,vMashq,vDoyse,vDars,vProfil][S.tab])();if(keep)SCR.scrollTop=y;
- if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===2){sudTick();orbInit()}if(S.tab===0)bnTick();if(S.tab===3&&W.m6yYaratOn)W.m6yYaratOn();lazy()}
+ if(S.mode==='sert'){if(S.tab>4)S.tab=3;SCR.innerHTML=[sxBosh,sxMashq,sxDoyse,sxDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;sxLazy();if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===0)sxcdTick();if(S.tab===2){orbInit();W.m6yYaratOn&&W.m6yYaratOn()}if(S.tab===4)lazy();return}
+ if(S.tab>4)S.tab=3;SCR.innerHTML=[vBosh,vMashq,vDoyse,vDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;
+ if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===2){sudTick();orbInit()}if(S.tab===0)bnTick();if(S.tab===2&&W.m6yYaratOn)W.m6yYaratOn();lazy()}
 function liteSet(v){S.lite=v;LSS('lite',v?1:0);R.classList.toggle('lite',v);R.querySelectorAll('[data-a="lite"]').forEach(e=>e.setAttribute('aria-checked',String(v)))}
 // 17.11: sekin telefonni o'lchaymiz (kadr tezligi + xotira); tanlov qilinmagan bo'lsa tavsiya oynasi, «Yo'q» → 7 kun so'ramaymiz. Tez telefonda hech narsa chiqmaydi.
 function liteProbe(){if(S.lite||LSG('lite')!==null||Date.now()-(LSG('liteAsk')||0)<7*864e5||RM.matches)return;
@@ -226,7 +226,7 @@ const skel=n=>Array.from({length:n},()=>'<div class="skel" aria-hidden="true"></
 
 /* ---------- Mashq ---------- */
 function vMashq(){const T=topics(),C2=2*Math.PI*40;let h='';
- h+=(W.m6yAI?W.m6yAI():'')+'<div class="k-mrow"><button type="button" class="cd k-mr" data-a="fans">'+ic('book')+'<span><small>Fan</small><b>'+E(fanName())+' ▾</b></span></button><button type="button" class="cd k-mr" data-a="tab" data-tab="5">'+ic('scale')+'<span><small>Seminar</small><b>Darslarim ›</b></span></button></div>';
+ h+=(W.m6yAI?W.m6yAI():'')+'<div class="k-mrow"><button type="button" class="cd k-mr" data-a="fans">'+ic('book')+'<span><small>Fan</small><b>'+E(fanName())+' ▾</b></span></button><button type="button" class="cd k-mr" data-a="y11open">'+ic('spark')+'<span><small>Generator</small><b>O‘yin yaratish ›</b></span></button></div>';
  h+=W.m6yMashq?W.m6yMashq():'';
  if(!T.length){h+='<div class="emp">'+XDs('oylayapti',110)+'<b>'+E(fanName())+'</b><span class="sm">'+(NE.tl&&!S.tl?'Internet sekin — mavzular yuklanmadi.</span>'+netE('tl')+'<span>':S.tl?'Bu fanning mavzular xaritasi hali tayyor emas. Aqlli mashq, Diagnostika va o‘yinlar ishlaydi.':'Mavzular yuklanmoqda…')+'</span></div>'}
  else{const done=T.filter(t=>t.p>=60).length,stars=T.reduce((a,t)=>a+t.st,0),cur=Math.max(0,T.findIndex(t=>t.p<60)),X=[50,79,50,21];
@@ -413,7 +413,7 @@ async function startSer(){const r=await call('ser.get',{},12000);if(ER(r)==='loc
 
 /* ---------- DOYSE tabi ---------- */
 const CTF={klassik:'«Klassik»: 20 ta test savoli',tasnif:'«Tasnif marafoni»: 20 ta holatni toifaga ajrating',aralash:'«Aralash duel»: test + tasnif + juftlash'};   // center.mjs CT_FMTS, v33.js CTF bilan bir xil; davomiylik — center.mjs CT_MIN (16), sovrin — TOP-10 ga tanga
-function vDoyse(){const H=S.H;if(!H)return skel(3);let h='';
+function vDoyse(){const H=S.H;if(!H)return skel(3);let h=W.m6yYarat?W.m6yYarat():'';
  if(S.news.length)h+='<div class="stories" role="list" aria-label="Yangiliklar">'+S.news.map((x,k)=>'<button type="button" role="listitem" class="sto '+dk(k)+(S.seen.includes(x.id||k)?'':' new')+'" data-a="story" data-k="'+k+'"><span class="ring"><span class="face" aria-hidden="true">'+(x.ic?E(x.ic):ic('news'))+'</span></span><small>'+E(x.tag||x.t)+'</small></button>').join('')+'</div>';
  if(W.m6yGrid)h+=W.m6yGrid();
  const sd=H.sud||{},sz=S.sud||{},now=Date.now(),live=sd.live||(sd.open&&now>=sd.open&&now<sd.close),L=sudLeft(sd.open);
@@ -467,6 +467,7 @@ function vDars(){const g=S.grp,H=S.H||{};let h='<div class="r17b" style="backgro
  else h+=NE.grp?netE('grp'):'<div class="skel" aria-hidden="true"></div>';
  h+='<div class="mk"><div class="row"><span style="font-size:1.875rem" aria-hidden="true">'+ic('spark')+'</span><div class="tx"><b class="t">O‘zingiz uchun dars</b><span class="sm">Mavzu, o‘yin va savol sonini o‘zingiz tanlang — 3 qadam.</span></div>'+(pro()?'':'<span class="prm">'+ic('star')+' Premium</span>')+'</div><button type="button" class="btn" data-a="mkopen">Dars yaratish</button>'+
   (pro()&&S.ml&&S.ml.length?'<div class="cd lst" style="padding:4px 10px">'+S.ml.map((l,k)=>'<button type="button" class="row" data-a="mkplay" data-k="'+k+'"><span class="ic y" style="width:34px;height:34px;font-size:1.0625rem" aria-hidden="true">▶</span><div class="tx"><b style="font-size:.875rem">'+E(l.name)+'</b><span class="sm">'+l.n+' savol · '+(l.topics||[]).length+' mavzu</span></div></button>').join('')+'</div>':'')+'</div>';
+ h+=W.m6yYaratRow?W.m6yYaratRow('Darsga o‘yin yaratish'):'';
  return h}
 const DB={t:new Set(),g:new Set(['mc']),n:12};
 function mkName(){const T=topics(),t=T.filter(x=>DB.t.has(x.id)).map(x=>x.no),g=[...DB.g].map(k=>TY[k]);return 'Mavzu '+t.slice(0,3).join(', ')+(t.length>3?' +'+(t.length-3):'')+' · '+g.slice(0,2).join(' + ')}
@@ -749,7 +750,7 @@ function sxMashq(){const H=SX.home;if(!H)return sxWait('sxh');
     h+='<div class="mn" style="--x:'+x+'%">'+(cu?'<span class="hz">hozir</span>':'')+'<button type="button" class="node c'+(q.n%9)+(cu?' cur':p?'':' new')+'" data-a="sxq" data-q="'+E(q.id)+'" aria-label="'+q.n+'-qonun: '+E(q.nom)+', '+(q.best!=null?'eng yaxshi '+q.best+'%':'boshlanmagan')+'">'+q.n+'</button><div class="stars" aria-hidden="true">'+'★'.repeat(st)+'<i>'+'★'.repeat(3-st)+'</i></div><div class="nt">'+E(q.nom)+'</div>'+(cu?'<span class="mw" aria-hidden="true" style="'+(x>50?'left:calc('+x+'% - 120px)':'left:calc('+x+'% + 46px)')+'">'+XDs('salom',62)+'</span>':'')+'</div>'});
    h+='</div>'})}
  return h+'<div class="h2">Butun kurs bo‘yicha</div>'+sxSer()}
-function sxDoyse(){const R_=SX.rt;let h='<div class="r17b" style="background-image:url(r17/b-reyting.webp)" aria-hidden="true"></div>';
+function sxDoyse(){const R_=SX.rt;let h=(W.m6yYarat?W.m6yYarat():'')+'<div class="r17b" style="background-image:url(r17/b-reyting.webp)" aria-hidden="true"></div>';
  const L=R_&&!R_.err?R_.list||[]:null;
  h+='<div class="cd" style="display:flex;flex-direction:column;gap:6px"><div class="row"><b style="flex:1;font-size:.9688rem">Haftalik reyting</b><span class="sm">A+ · Milliy sertifikat</span></div>';
  if(R_===undefined)h+=NE.sxr?netE('sxr'):'<div class="skel" aria-hidden="true"></div>';
@@ -970,8 +971,8 @@ const bad=r=>!r||ER(r)==='net';
 function lazy(){const once=(k,f)=>{if(LZ[k])return;LZ[k]=1;f().then(e=>{if(e)NE[k]=1;else delete NE[k];if(S.mounted)render(1)},()=>{})};
  if(S.tab===0||S.tab===2)once('near',async()=>{const r=await call('m6.near',{fan:fanId()});if(bad(r))return 1;S.near=r.ok?r:{top3:[],near:[]}});
  if(S.tab===2)once('sud',async()=>{const r=await call('m6.sud',{});if(bad(r))return 1;S.sud=r.ok?r:{}});
- if(S.tab===5||S.tab===4)once('grp',async()=>{const r=await call('m6.grp',{});if(bad(r))return 1;S.grp=r.ok?r.grp||null:null});
- if(S.tab===5)once('dars',async()=>{const [t,ml]=await Promise.all([call('teams',{gr:me().sgr||me().gr}),pro()?call('m6.ml.list',{}):null]);S.live=t&&t.ok&&t.live&&String(typeof ld==='function'?ld('leftRoom',''):'')!==t.live?t.live:'';S.ml=ml&&ml.ok?ml.list:[]});
+ if(S.tab===3||S.tab===4)once('grp',async()=>{const r=await call('m6.grp',{});if(bad(r))return 1;S.grp=r.ok?r.grp||null:null});
+ if(S.tab===3)once('dars',async()=>{const [t,ml]=await Promise.all([call('teams',{gr:me().sgr||me().gr}),pro()?call('m6.ml.list',{}):null]);S.live=t&&t.ok&&t.live&&String(typeof ld==='function'?ld('leftRoom',''):'')!==t.live?t.live:'';S.ml=ml&&ml.ok?ml.list:[]});
  if(S.tab===1)once('dn',async()=>{const r=await call('m6.duel.n',{});S.dn=r&&r.ok?r.n:0});
  if(S.tab===4)once('prof',async()=>{const t=tgw(),[c,f,s,hb]=await Promise.all([call('m6.cal',{}),call('m6.fr',{}),call('me.stats',{}),t&&t.initData&&!t.web?call('hub.me',{init:t.initData}):null]);if(bad(c)&&bad(f)&&bad(s))return 1;S.cal=c&&c.ok?c:{days:[]};S.fr=f&&f.ok?f.list||[]:[];S.st=s&&!s.err?s:{badges:[]};S.hub=hb&&hb.ok?hb.hub:null});
 }
