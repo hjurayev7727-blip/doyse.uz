@@ -35,6 +35,17 @@ export async function verifyFileUrl(key: string, e: string, s: string, now = Dat
 
 const err = (message: string, statusCode = "500") => ({ data: null, error: { message, statusCode } });
 
+/**
+ * Eski fayllar R2 ga ko'chirilmadi (egasi 25.11: «faqat bundan keyingi fayllar»): R2 da yo'q kalit
+ * Supabase Storage'dan o'qiladi. Supabase yozishdan yopilgan, lekin o'qish uchun ochiq qoladi.
+ */
+export async function legacyFile(key: string): Promise<Response | null> {
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL, k = process.env.SUPABASE_SECRET_KEY;
+  if (!url || !k || key.includes("..")) return null;
+  const r = await fetch(`${url.replace(/\/$/, "")}/storage/v1/object/${key.split("/").map(encodeURIComponent).join("/")}`, { headers: { authorization: `Bearer ${k}`, apikey: k } });
+  return r.ok ? r : null;
+}
+
 export function d1Storage(r2: unknown) {
   const b = r2 as R2Like | undefined;
   return {
@@ -56,7 +67,10 @@ export function d1Storage(r2: unknown) {
         async download(path: string) {
           if (!b) return err("APLUS_FILES (R2) binding yo'q");
           const o = await b.get(key(path));
-          if (!o) return err("Object not found", "404");
+          if (!o) {
+            const l = await legacyFile(key(path));
+            return l ? { data: await l.blob(), error: null } : err("Object not found", "404");
+          }
           return { data: new Blob([await o.arrayBuffer()], { type: o.httpMetadata?.contentType ?? "application/octet-stream" }), error: null };
         },
         async createSignedUrl(path: string, ttl: number) {

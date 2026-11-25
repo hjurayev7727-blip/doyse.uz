@@ -50,13 +50,30 @@ const manifest: { source: string; at: string; tables: Record<string, TableStats>
 const order = tableOrderRt(SCHEMA);
 const defer = deferredCols(SCHEMA, order);
 const fixups: string[] = [];
+// Egasi 25.11 (8 poll): faqat kerakli va kelajakdagi ma'lumot. To'liq nusxa pg_dump faylida qoladi.
+// Loglar va zaxira jadvallar ko'chmaydi (D1 da bo'sh, verify 0 qator kutadi).
+const SKIP = new Set(["client_logs", "channel_posts_zaxira_1109", "channel_posts_zaxira_2411", "bot_notices", "broadcast_recipients", "nurture_sends"]);
+// Test tarixi: obunasi bor, guruhda yoki oxirgi 30 kunda test ishlaganlar (egasi: «oxirgi 30 kunda faollar»)
+const K = `(select user_id from public.subscriptions where ends_at > now() union select user_id from public.group_members union select user_id from public.attempts where started_at > now() - interval '30 days')`;
+const ATT = `(select id from public.attempts where user_id in ${K})`;
+const WHERE: Record<string, string> = {
+  attempts: `user_id in ${K}`,
+  review_queue: `user_id in ${K}`,
+  attempt_answers: `attempt_id in ${ATT}`,
+  attempt_jokers: `attempt_id in ${ATT}`,
+  attempt_joker_uses: `attempt_id in ${ATT}`,
+};
+// Ko'chmagan urinishga ishora (FK SET NULL) — Postgres'dagi o'chirish kabi NULL bo'ladi
+const NULLIFY: Record<string, string[]> = { contest_entries: ["attempt_id"], duels: ["c_attempt", "o_attempt"] };
+const cols = (t: string) => Object.keys(SCHEMA[t].c).map((c) => (NULLIFY[t]?.includes(c) ? `case when "${c}" in ${ATT} then "${c}" end as "${c}"` : `"${c}"`)).join(", ");
 let i = 0;
 for (const t of order) {
   const st = newStats();
+  if (SKIP.has(t)) { manifest.tables[t] = finish(st); continue; }
   const parts: string[] = ["PRAGMA defer_foreign_keys = true;"];
   // Katta jadvallar bo'laklab (keyset emas — OFFSET; 176 MB uchun yetarli, bitta snapshot ichida barqaror)
   for (let off = 0; ; off += 5000) {
-    const rows = await query(`select * from public."${t}" order by ${orderBy(SCHEMA, t)} limit 5000 offset ${off}`);
+    const rows = await query(`select ${cols(t)} from public."${t}"${WHERE[t] ? ` where ${WHERE[t]}` : ""} order by ${orderBy(SCHEMA, t)} limit 5000 offset ${off}`);
     parts.push(...exportChunk(SCHEMA, t, rows, st, defer[t], fixups));
     if (rows.length < 5000) break;
   }

@@ -8,4 +8,8 @@ export const CRONS: Record<string, string> = {
   "0 8 * * *": "/api/cron/kanal",
   "30 15 * * *": "/api/cron/natija",
   "45 16 * * *": "/api/cron/natija",
+  // 25.11 (D1 o'tishi): har daqiqalik tick Supabase pg_cron dan Worker ga; faqat DB=d1 da (cf-worker.ts), aks holda pg_cron bilan ikki marta yurardi
+  "* * * * *": "/api/cron/tick",
 };
+/** vercel.json da yo'q (Vercel o'chgan) — faqat Cloudflare */
+export const CF_ONLY = new Set(["* * * * *"]);
