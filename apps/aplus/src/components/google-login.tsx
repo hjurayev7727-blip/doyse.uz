@@ -2,13 +2,16 @@
 import { useState } from "react";
 import { createSupabaseBrowser } from "@/lib/supabase/client";
 
-export function GoogleLogin({ next }: { next: string }) {
+export function GoogleLogin({ next, d1 = false }: { next: string; d1?: boolean }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   async function signIn() {
     setBusy(true);
     setError(null);
+    // DB=d1: o'z OAuth marshrutimiz (src/app/auth/google) — route handler, to'liq navigatsiya kerak
+    // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+    if (d1) return void window.location.assign(`${window.location.origin}/auth/google?keyin=${encodeURIComponent(next)}`);
     const redirectTo = `${window.location.origin}/auth/callback?keyin=${encodeURIComponent(next)}`;
     const { error } = await createSupabaseBrowser().auth.signInWithOAuth({ provider: "google", options: { redirectTo } });
     if (error) {

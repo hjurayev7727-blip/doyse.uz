@@ -14,12 +14,12 @@ O'tish kechasi bajariladigan buyruqlar alohida faylda: [D1-RUNBOOK.md](D1-RUNBOO
 | Login: Supabase Auth → Telegram ID | ✅ Imzolangan sessiya cookie'si va `auth.*` API ning ilova ishlatadigan qismi (`src/lib/d1/auth.ts`, `session.ts`) |
 | RLS | ✅ 48 siyosat D1 foydalanuvchi klientiga ko'chirildi (`src/lib/d1/rls.ts`) |
 | Storage → R2 | ✅ Kod yo'li (`src/lib/d1/storage.ts`, `/api/fayl`) va nusxa skripti (`scripts/d1/r2-copy.mts`) tayyor. Fayllarning o'zi hali ko'chirilmagan |
-| Google bilan kirish | ⚠️ D1 rejimida ishlamaydi. Egasi qaror qiladi (pastda) |
+| Google bilan kirish | ✅ O'z OAuth yo'li (`src/lib/d1/google.ts`), egasi 25.11: Google qoladi |
 | Eksport, import, tekshiruv | ✅ Sintetik 1381 foydalanuvchida mashq qilindi, hammasi mos keldi (FK sikli ham) |
 | Testlar | ✅ 745/745, `DB=supabase` va `DB=d1` ikkalasida ham o'tadi |
 | `DB=d1\|supabase` bayrog'i | ✅ Standart qiymati `supabase`, jonli A+ ishi o'zgarmaydi |
 
-O'tish darvozasi `npx tsx scripts/d1/coverage.mts`. Hozir **0** kod bilan chiqadi: 140/140 RPC ko'chirilgan, `auth`/`storage` ning ishlatiladigan hamma metodi D1 klientida bor. Faqat Google bo'yicha ogohlantirish beradi.
+O'tish darvozasi `npx tsx scripts/d1/coverage.mts`. Hozir **0** kod bilan chiqadi: 140/140 RPC ko'chirilgan, `auth`/`storage` ning ishlatiladigan hamma metodi D1 klientida bor. Google chaqiruvlari D1 tarmog'i bor fayllarda joiz, ogohlantirish yo'q.
 
 ## Arxitektura: o'tish = bitta sozlama
 
@@ -81,10 +81,7 @@ Postgres'dan ataylab farq qiladigan joylar:
 - **Kirish yo'li o'zgarmadi** (`src/lib/auth-telegram.ts`): Telegram imzosi tekshiriladi → `admin.createUser`/`getUserById` → `generateLink` → `verifyOtp`. D1 da bular `auth_users` va bir martalik `auth_tokens` jadvallari orqali ishlaydi. Kod 5 daqiqa amal qiladi, faqat xeshi saqlanadi. `createUser` Postgres'dagi `handle_new_user` triggeri bilan bir xil profil yaratadi.
 - **`proxy.ts`** `DB=d1` bo'lganda Supabase o'rniga `ap_s` imzosini tekshiradi. `supabase` rejimidagi yo'l o'zgarmagan.
 - **O'tishda.** Eski Supabase sessiyalari bekor bo'ladi. Mini App va bot avtomatik kiradi. Saytdan kirganlar Telegram orqali qayta kiradi.
-- **Google.** `signInWithOAuth`/`exchangeCodeForSession` Supabase OAuth'ga bog'liq. D1 rejimida Google tugmasi `/kirish?xato=google` ga qaytaradi. Variantlar:
-  1. o'tishdan oldin Google tugmasini yashirish (Telegram yagona yo'l);
-  2. Google OAuth mijozini (Client ID va secret) egasi beradi va o'z OAuth yo'li yoziladi (taxminan 1 kun);
-  3. DOYSE'ning kirish yo'li ishlatiladi.
+- **Google (egasi 25.11: qoladi).** D1 rejimida o'z OAuth 2.0 kod oqimi: `/auth/google` (state + PKCE S256, `ap_g` cookie 10 daqiqa, `path=/auth`) → Google → `/auth/callback` (state tekshiruvi, kod `oauth2.googleapis.com/token` da almashtiriladi, id_token dagi `aud`/`iss`/`exp`/`email_verified` tekshiriladi) → `auth_users` dan email bo'yicha (Supabase'dagidek yo'q bo'lsa yaratiladi) → `ap_s` sessiyasi. Kerak: `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` (secret) va Google Cloud konsolida «Authorized redirect URI» ga `https://huquq.doyse.uz/auth/callback` qo'shilishi. Supabase rejimi o'zgarmagan. Test: `tests/d1-google.test.ts`.
 
   Google orqali kirgan va Telegram'i bog'lanmagan foydalanuvchilar soni runbook'ning «Oldindan» qismidagi 5-bandda chiqariladi.
 
@@ -119,7 +116,7 @@ Postgres'dan ataylab farq qiladigan joylar:
 | Haqiqiy workerd D1 da sinalmagan (sandboxda port ochish taqiqlangan, testlar node:sqlite da) | Runbook, «Oldindan» qismi, 2–3-bandlar: wrangler local va sinov D1 da bir marta. Ayniqsa batch ichidagi `SELECT changes()` (`cleanup_logs`) va JS sonlarining D1 da qanday bog'lanishi tekshiriladi |
 | Poyga holatlari (parallel to'lov, sovrin, claim) faqat mantiq bo'yicha tekshirilgan, yuk testi yo'q | Guard + unique indeks. Sinov D1 da parallel chaqiruvlar bosib ko'riladi |
 | RLS qo'lda ko'chirilgan | `tests/d1-auth.test.ts`: o'z/begona/ustoz/anon, embed, UPDATE va INSERT. Yangi siyosat qo'shilsa `rls.ts` ham yangilanadi |
-| Google bilan kirish | Egasi qarori (yuqorida) |
+| Google bilan kirish | Ko'chirildi (`src/lib/d1/google.ts`) |
 | Vaqt formati (`…Z`) | Hamma yozuv `encode()` orqali o'tadi |
 | D1 bitta bayonot hajmi 100 KB | Eksport 90 KB lik bo'laklarga bo'ladi |
 

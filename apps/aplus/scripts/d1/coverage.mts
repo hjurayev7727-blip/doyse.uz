@@ -10,7 +10,7 @@ const files: string[] = [];
 const walk = (d: string) => { for (const f of readdirSync(d)) { const p = join(d, f); if (statSync(p).isDirectory()) walk(p); else if (/\.tsx?$/.test(f) && !p.includes("/lib/d1/")) files.push(p); } };
 walk(src);
 const called = new Map<string, Set<string>>();
-// D1 klientida bor metodlar; Google (signInWithOAuth/exchangeCodeForSession) — egasi qarori, ogohlantirish
+// D1 klientida bor metodlar; Google (signInWithOAuth/exchangeCodeForSession) faylda D1 tarmog'i bo'lsa joiz (src/lib/d1/google.ts)
 const AUTH_OK = new Set(["getClaims", "getUser", "signOut", "verifyOtp", "admin.getUserById", "admin.createUser", "admin.generateLink"]);
 const AUTH_WARN = new Set(["signInWithOAuth", "exchangeCodeForSession"]);
 const STORAGE_OK = new Set(["upload", "remove", "download", "createSignedUrl", "createSignedUrls", "getPublicUrl"]);
@@ -20,15 +20,16 @@ const add = (m: Map<string, Set<string>>, k: string, f: string) => (m.get(k) ?? 
 for (const f of files) {
   const s = readFileSync(f, "utf8");
   const rel = f.slice(src.length + 1);
+  const d1Branch = /dbMode\(\) === "d1"|if \(d1\)/.test(s); // Supabase chaqiruvi yonida D1 yo'li bor
   for (const m of s.matchAll(/\.rpc\(\s*["'`]([a-z_0-9]+)/g)) (called.get(m[1]) ?? called.set(m[1], new Set()).get(m[1])!).add(rel);
   for (const m of s.matchAll(/\.auth\.(admin\.)?([a-zA-Z]+)\(/g)) {
     const k = `${m[1] ?? ""}${m[2]}`;
     if (k === "uid") continue; // SQL matnidagi auth.uid()
-    if (AUTH_WARN.has(k)) add(warn, k, rel); else if (!AUTH_OK.has(k)) add(bad.auth, k, rel);
+    if (AUTH_WARN.has(k)) { if (!d1Branch) add(warn, k, rel); } else if (!AUTH_OK.has(k)) add(bad.auth, k, rel);
   }
   for (const m of s.matchAll(/storage\s*\.from\([^)]*\)\s*\.([a-zA-Z]+)\(/g)) if (!STORAGE_OK.has(m[1])) add(bad.storage, m[1], rel);
   // Brauzer klienti (createSupabaseBrowser) D1 da yo'q: faqat Google tugmasi ishlatsa — ogohlantirish
-  if (/createSupabaseBrowser\(/.test(s) && !rel.startsWith("lib/supabase/")) { if (/signInWithOAuth/.test(s)) add(warn, "brauzer klienti (Google)", rel); else bad.browser.add(rel); }
+  if (/createSupabaseBrowser\(/.test(s) && !rel.startsWith("lib/supabase/")) { if (/signInWithOAuth/.test(s)) { if (!d1Branch) add(warn, "brauzer klienti (Google)", rel); } else bad.browser.add(rel); }
 }
 const missing = [...called.keys()].filter((n) => !RPCS[n]).sort();
 console.log(`RPC: ${called.size} chaqiriladi, ${called.size - missing.length} ko'chirilgan, ${missing.length} qolgan`);

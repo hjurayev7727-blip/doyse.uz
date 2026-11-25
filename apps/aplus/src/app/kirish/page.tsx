@@ -5,6 +5,7 @@ import { Logo } from "@/components/logo";
 import { TelegramBotLogin } from "@/components/telegram-bot-login";
 import { env, isConfigured } from "@/lib/env";
 import { safeNext } from "@/lib/redirect";
+import { dbMode } from "@/lib/d1/mode";
 
 export const metadata: Metadata = { title: "Kirish" };
 
@@ -48,7 +49,7 @@ export default async function LoginPage({ searchParams }: PageProps<"/kirish">) 
             )}
             {/* Asosiy yo'l — faqat Telegram. Google faqat oldin shu orqali ro'yxatdan o'tganlar uchun, yashirin havola */}
             {showGoogle ? (
-              <GoogleLogin next={next} />
+              <GoogleLogin next={next} d1={dbMode() === "d1"} />
             ) : (
               <p className="text-center text-xs text-mute">
                 <Link href={`/kirish?google=1&keyin=${encodeURIComponent(next)}`} className="underline">Oldin Google orqali ro&apos;yxatdan o&apos;tganmisiz?</Link>

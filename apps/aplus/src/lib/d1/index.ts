@@ -29,3 +29,6 @@ export async function d1UserClient(jar: CookieJar, cookieOpts: Record<string, un
   const claims = await readSession(jar);
   return createD1Client(sql, RPCS, SCHEMA, { uid: claims?.sub ?? null }, { rls: true, auth: userAuth(sql, jar, cookieOpts, claims), storage: d1Storage(env.APLUS_FILES) });
 }
+
+/** Xom SQL (auth marshrutlari uchun: Google kirishi) */
+export const d1RawSql = () => d1Sql(binding().APLUS_DB!);

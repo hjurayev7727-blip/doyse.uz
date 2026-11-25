@@ -1,6 +1,6 @@
 // supabase.auth API ning A+ ishlatadigan qismi — D1 ustida (Supabase Auth o'rnida, Telegram ID bilan kirish).
 // Kirish yo'li o'zgarmaydi (src/lib/auth-telegram.ts): admin.createUser/getUserById/generateLink → auth.verifyOtp → cookie.
-// Google (signInWithOAuth/exchangeCodeForSession) D1 rejimida yo'q: o'z OAuth mijozi kerak (egasi qarori, docs/D1-KOCHIRISH.md).
+// Google: o'z OAuth mijozi — src/lib/d1/google.ts, marshrutlar /auth/google va /auth/callback (egasi 25.11: Google qoladi).
 import { NOW } from "./sql";
 import { SESSION_COOKIE, SESSION_TTL_SEC, signSession, verifySession, type Claims } from "./session";
 import type { Row, Sql } from "./types";
@@ -78,8 +78,9 @@ export function userAuth(sql: Sql, jar: CookieJar, cookieOpts: Record<string, un
       return { data: { user: { id: r.user_id, email: u?.email ?? null }, session: {} }, error: null };
     },
     async signOut() { setCookie("", 0); return { error: null }; },
-    signInWithOAuth: async () => fail("Google bilan kirish D1 rejimida hali yo'q"),
-    exchangeCodeForSession: async () => fail("Google bilan kirish D1 rejimida hali yo'q"),
+    // D1 da Google /auth/google marshruti orqali (src/lib/d1/google.ts)
+    signInWithOAuth: async () => fail("D1: Google kirishi /auth/google orqali"),
+    exchangeCodeForSession: async () => fail("D1: Google kodi /auth/callback da almashtiriladi"),
   };
 }
 

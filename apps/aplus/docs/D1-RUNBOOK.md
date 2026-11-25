@@ -67,8 +67,10 @@ cd "/Users/sultan/CLAUDE AI/AI STARTUPS/EKOTIZIM/doyse.uz/apps/aplus"
    Sessiya va fayl havolalari kaliti (32+ belgi, tasodifiy, egasining terminalida yaratiladi, chatga chiqmaydi):
    ```bash
    openssl rand -base64 48 | npx wrangler secret put AUTH_SECRET --name aplus
+   npx wrangler secret put GOOGLE_CLIENT_ID --name aplus      # Supabase'dagi Google mijozi bilan bir xil
+   npx wrangler secret put GOOGLE_CLIENT_SECRET --name aplus  # va Google konsolida redirect URI: https://huquq.doyse.uz/auth/callback
    ```
-7. **Google bilan kirish (egasi qarori).** D1 rejimida Google ishlamaydi. Variantlar: tugmani yashirish, egasining Google OAuth mijozi bilan o'z yo'lini yozish, yoki DOYSE orqali kirish. Qaror o'tishdan oldin qabul qilinishi kerak.
+7. **Google bilan kirish (egasi 25.11: qoladi).** Google Cloud konsolida shu OAuth mijozining «Authorized redirect URIs» ro'yxatiga `https://huquq.doyse.uz/auth/callback` qo'shiladi; 6-banddagi `GOOGLE_CLIENT_ID`/`GOOGLE_CLIENT_SECRET` secret'lari qo'yiladi. Sinov D1 da Google bilan bir marta kirib ko'riladi.
 8. Guruhlar va kanalga bir kun oldin xabar: «13.12 kechasi 02:00–04:00 texnik ishlar».
 
 ## O'tish kechasi
