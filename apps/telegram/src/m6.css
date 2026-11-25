@@ -774,3 +774,32 @@ html.m6on #lvxWm{position:fixed;inset:0;z-index:300;pointer-events:none;overflow
 html.m6on #lvxOv{position:fixed;inset:0;z-index:400;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:28px;text-align:center;background:var(--k-bg);color:var(--k-ink);font:800 1.0625rem/1.45 'M6 Text',system-ui,sans-serif}
 html.m6on #lvxOv button{border:0;border-radius:18px;padding:14px 28px;font:800 1rem 'M6 Text',system-ui,sans-serif;background:var(--k-brand);color:var(--k-ink)}
 html.m6on body.lvxHid #lvQ{filter:blur(9px)}
+
+/* ---- Kirish (onboarding, index.html #onb) — m6 uslubi (25.11, DOY-0025). Oqim va id lar o'zgarmaydi, faqat ko'rinish.
+   m6 ildizi (#m6) hali ochilmagan: shriftlar shu yerda; .btn umumiy m6 qoidasidan keladi. ---- */
+html:not(.m6on) body{background:var(--k-bg)!important}   /* eski inline body{background:…!important} ustidan */
+html:not(.m6on) body::before{display:none}
+#onb{--f-d:'M6 Display','Trebuchet MS',system-ui,sans-serif;--f-b:'M6 Text','Segoe UI',system-ui,sans-serif;
+ font-family:var(--f-b);color:var(--k-ink);padding:calc(22px + env(safe-area-inset-top,0px)) 16px 28px;max-width:440px;margin:0 auto}
+#onb .big{display:flex;align-items:center;justify-content:center;gap:10px;font-family:var(--f-d);font-weight:800;font-size:2.25rem;letter-spacing:0;color:var(--k-ink);text-shadow:none;animation:none;margin:18px 0 10px;text-transform:none}
+#onb .big .k-logo{width:34px;height:26px;margin-top:6px}
+#onb .big .k-logo::before{width:15px;height:8px;top:-6px}
+#onb .sub{font-size:.9375rem;font-weight:600;color:var(--k-mute);margin:10px 0 18px;text-align:center}
+#onb .glass{background:var(--k-card);border:1.5px solid var(--k-line);border-bottom-width:4px;border-radius:18px;box-shadow:0 12px 28px -18px var(--k-sh-a);backdrop-filter:none;-webkit-backdrop-filter:none}
+#onb .dim{color:var(--k-mute)}
+#onb label.dim,#onb #obGrWrap>.dim,#onb #obTm~.dim,#onb .glass>div>.dim:first-child{font-weight:800;letter-spacing:.08em!important;font-size:.75rem!important}
+#onb .pills{display:flex;flex-wrap:wrap;gap:8px}
+#onb .pill,#obLang .pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:14px;background:var(--k-card);color:var(--k-ink);
+ border:1.5px solid var(--k-line);border-bottom-width:4px;font-family:var(--f-d);font-weight:800;font-size:.9375rem;cursor:pointer;transition:transform .12s}
+#onb .pill:active{transform:translateY(2px)}
+#onb .pill.on,#obLang .pill.on{background:var(--k-brand);color:var(--k-ink);border-color:var(--k-brand-d)}
+#obLang{display:flex;justify-content:center;gap:8px}
+#onb input{width:100%;font:inherit;font-size:1rem;padding:12px 14px;border-radius:14px;border:1.5px solid var(--k-line);background:var(--k-card);color:var(--k-ink);box-shadow:none}
+#onb input:focus{outline:3px solid var(--k-sky-d);outline-offset:1px;border-color:var(--k-edge)}
+#onb #obErr2{color:var(--k-red-d)!important;font-weight:700}
+#onb .btn{box-shadow:none!important}
+#onb .btn.ghost{background:var(--k-card)!important;color:var(--k-ink)!important;border:1.5px solid var(--k-line)!important;border-bottom-width:4px!important}
+#onb #obErr2 .btn{font-size:.9688rem;padding:11px;text-align:left!important}
+#onb #obErr2>div{color:var(--k-ink)!important}
+#tgGateBox .glass{text-align:center}
+#tgGateBox [style*="font-weight:900"]{font-family:var(--f-d);font-weight:800!important;font-size:1.25rem!important;color:var(--k-ink)}
