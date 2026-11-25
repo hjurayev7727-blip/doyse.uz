@@ -5,7 +5,6 @@ import { tgOf } from './hamyon.mjs';
 import { whoAuth } from './premium.mjs';
 import Anthropic from '@anthropic-ai/sdk';
 import { who, webWho, oyinGet, oyinList, topics } from './sayt.mjs';
-import { coinSpend, giveCoins } from './v33.mjs';
 import { getUser } from './tg.mjs';
 import { issueToken, siteAdmin } from './auth.mjs';
 import { enqueue } from './outbox.mjs';
@@ -496,6 +495,7 @@ export const PUBLIC_SAYT4 = {
       }
       return { err: 'budget' };
     }
+    const { coinSpend, giveCoins } = payPk ? await import('./v33.mjs') : {}; // dinamik: statik import aylanma bog'liqlik beradi (engage setResume)
     if (payPk && !(await coinSpend(S, payPk, UG_COIN)).ok) return { err: 'coins', need: UG_COIN };
     const back = async e => {
       if (payPk) await giveCoins(S, payPk, UG_COIN);
