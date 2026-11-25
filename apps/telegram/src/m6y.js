@@ -189,7 +189,7 @@ W.m6yYarat=()=>{const cap='<div class="h2">Yarat <small>bilim va o‘yin generat
   '<span class="sm" style="text-align:center">'+(K.pro()?'Premium: yaratish tangasiz':'Premium va ustozlar uchun tangasiz')+' · savollar lex.uz bilan tekshiriladi</span></div>'+
   '<div class="h2">O‘yin turi</div><div class="y4grid">'+UGT.slice(0,6).map(typ).join('')+'</div>'+
   '<button type="button" class="btn wh" data-a="y11all">Hamma turlar ('+UGT.length+')</button>'+
-  '<div class="h2">Mening o‘yinlarim</div><div id="y11mine">'+mineHtml()+'</div><div class="h2">Musobaqa</div>'};
+  '<div class="h2">Mening o‘yinlarim</div><div id="y11mine">'+mineHtml()+'</div>'};
 function mineHtml(){const L=YR.mine;if(!L)return '<div class="skel" aria-hidden="true"></div>';
  if(!L.length)return card(note('Hali o‘yin yo‘q — yuqorida birinchisini yarating.'));
  return '<ul class="y11l">'+L.slice(0,20).map(g=>'<li><span><b>'+E(g.title)+'</b><small>'+E(UGN[g.type]||g.type)+(g.p?' · '+g.p+' marta':'')+'</small></span><button type="button" class="y4price" data-a="y11play" data-id="'+E(g.id)+'">▶</button></li>').join('')+'</ul>'}

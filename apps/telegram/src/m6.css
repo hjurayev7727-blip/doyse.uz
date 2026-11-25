@@ -885,3 +885,25 @@ html:not(.m6on) body::before{display:none}
 #m6 .y11rm{flex:none;width:34px;height:34px;border-radius:10px;background:var(--k-bg);font-weight:900;color:var(--k-mute)}
 .stp4{display:flex;justify-content:space-between}.stp4 span{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:.75rem;font-weight:800;color:var(--k-mute)}.stp4 i{width:30px;height:30px;border-radius:50%;background:var(--k-card);display:grid;place-items:center;font-style:normal}.stp4 .ok i{background:var(--k-brand-l)}.stp4 .on i{background:var(--k-brand)}
 #k-y8 input.in{font:inherit;font-weight:800;width:100%;padding:10px 12px;border-radius:12px;border:1.5px solid var(--k-line);margin:6px 0}
+
+/* 26.11 (egasi): qora kartalar yo'q — sariq va oq; bir xil qalin ramkalar o'rniga yengil soya (minimal) */
+#m6{--k-soft:0 1px 2px var(--k-sh-a2),0 8px 20px -14px var(--k-sh-a)}
+#m6 .cd,#m6 .btn.wh,#m6 .hero,#m6 .y4t,#m6 .y4o,#m6 .st4 div,#m6 .shop button,#m6 .shelf,#m6 .gch button,#m6 .op,#m6 .mk,#m6 .y11gen,#m6 .y11l,#m6 .k-mr{border:0!important;box-shadow:var(--k-soft)!important}
+#m6 .r17b{border:0}
+#m6 .y4day,#m6 .y4stage{box-shadow:var(--k-soft)!important}
+#m6 .btn{border-bottom:0!important;box-shadow:0 2px 0 var(--k-brand-d)!important}#m6 .btn.wh{box-shadow:var(--k-soft)!important}
+#m6 .y11gen{outline:2px solid var(--k-brand);outline-offset:-2px}
+/* sariq — urg'u kartalari */
+#m6 .dk2,#m6 .sud{background:var(--k-brand-l);color:var(--k-ink);border:0;box-shadow:var(--k-soft)}
+#m6 .dk2 .sm,#m6 .cd3 span{color:var(--k-mute)}
+#m6 .dk2 .gold,#m6 .cd3 b{background:none;-webkit-background-clip:initial;background-clip:initial;color:var(--k-ink)}
+#m6 .cd3 div{background:var(--k-card);border:0;box-shadow:var(--k-soft)}
+#m6 .btn.dkb{background:var(--k-card)!important;color:var(--k-ink)!important;border:0!important;box-shadow:var(--k-soft)!important}
+#m6 .ser{background:linear-gradient(135deg,var(--k-hero2),var(--k-brand));color:var(--k-ink);box-shadow:var(--k-soft)}
+#m6 .ser .k{color:var(--k-brand-tx)}#m6 .ser .eps i{background:var(--k-wh35)}#m6 .ser .eps i.on{background:var(--k-ink)}#m6 .ser .go3{background:var(--k-white);border-bottom:0}
+#m6 .combo{background:var(--k-brand)!important;color:var(--k-ink)!important;border-color:var(--k-brand)!important}
+#m6 .c0,#m6 .c1,#m6 .c2,#m6 .c3,#m6 .c4,#m6 .c5,#m6 .c6,#m6 .c7,#m6 .c8{--cc:var(--k-brand);--tc:var(--k-ink)}
+#m6 .bnr{color:var(--k-ink);background:linear-gradient(120deg,var(--k-hero2),var(--k-brand))}#m6 .bnr .dots i{background:var(--k-wh35)}#m6 .bnr .dots i.on{background:var(--k-ink)}
+#m6 .sto .face{color:var(--k-ink)}
+#m6 .pay .k-x{background:var(--k-chip)!important;color:var(--k-ink)}
+#m6 .avs i{border-color:var(--k-brand-l)}
