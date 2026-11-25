@@ -62,6 +62,7 @@ async function user(tg, name, extra = {}) {
   put('sk_' + (await sha(tok)), { tg, pk, gr: 'MEHMON', name, exp: Date.now() + DAY });
   return { pk, stok: tok };
 }
+import { PUBLIC_Y10, passLevel, kzPost } from '../src/y10.mjs';
 import { PUBLIC_Y9 } from '../src/y9.mjs';
 import { PUBLIC_Y8, kazusOf, forecast, qonunClean, ligaRows } from '../src/y8.mjs';
 
@@ -203,6 +204,25 @@ ok((await c9('y9.chat', { stok: U2.stok })).list.length === 0, 'chat: 3 shikoyat
 ok((await c9('y9.chat', { stok: A.stok })).list[0].r === 3, 'chat: admin ko‘radi');
 await c9('y9.mod', { stok: A.stok, id: m.list[0].id, ban: 1 });
 ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: bloklandi');
+
+// --- 26.11: vazifalar va Mavsum yo'li ---
+const c10 = (a, b) => PUBLIC_Y10[a](mkS(), b);
+D.prepare('INSERT INTO act (pk, day, n, ok) VALUES (?, ?, 120, 80)').run(U2.pk, day);
+let h10 = await c10('y10.home', { stok: U2.stok });
+ok(
+  h10.ok && h10.quests[0].have === 100 && h10.quests[2].have === 0 && h10.pass.level === 0,
+  'vazifa: hisob ' + JSON.stringify(h10),
+);
+const [x1, x2] = await Promise.all([1, 2].map(() => c10('y10.claim', { stok: U2.stok, id: 'ans' })));
+ok(
+  [x1, x2].filter(x => x.got === 50).length === 1,
+  'vazifa: mukofot bir marta ' + JSON.stringify([x1.got, x2.got, x1.err, x2.err]),
+);
+ok((await c10('y10.claim', { stok: U2.stok, id: 'kz' })).err === 'notyet', 'vazifa: bajarilmagan');
+h10 = await c10('y10.home', { stok: U.stok });
+ok(h10.quests[2].have === 1 && passLevel(20) === 0 && passLevel(999) === 10, 'vazifa: kazus sanaldi');
+ok((await c10('y10.claim', { stok: U.stok, id: 'prem' })).err === 'pro', 'yo‘l: premium qatori bepulga yopiq');
+ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
 
 console.log(bad.length ? 'YIQILDI:\n - ' + bad.join('\n - ') : `y8.unit: ${pass}/${pass} OK`);
 process.exit(bad.length ? 1 : 0);

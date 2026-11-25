@@ -1,0 +1,135 @@
+// 26.11 (egasi: «yoz»): haftalik vazifalar, Mavsum yo'li, OTM jamoaviy maqsadi, kunlik kazus posti.
+// Mukofot faqat tanga (kosmetika/joker) — yutuq balli va real sovg'a bermaydi, shuning uchun mashq tangasi qoidasiga zid emas.
+// Mavsum yo'li: bepul qator hammaga, ikkinchi qator Premium/VIP ga (yangi to'lov oqimi yo'q).
+// kv: y10q_<hafta>_<uid> {id:1}; y10p_<mavsum until>_<uid> {f, p}; y10g_<hafta>_<uid>; y10kz_<kun> post belgisi.
+import { whoAuth } from './premium.mjs';
+import { tierOf, weekList } from './mini6.mjs';
+import { giveCoins } from './v33.mjs';
+import { uidOf } from './y9.mjs';
+import { ligaRows, OTM } from './y8.mjs';
+import { weekStart, DAY, tkHour, msgOf, botName } from './engage.mjs';
+import { enqueue } from './outbox.mjs';
+import { now, dayTK, kvUpdate } from './util.mjs';
+
+const fail = e => ({ err: e, e });
+export const QUESTS = [
+  { id: 'ans', t: '100 ta savolga javob bering', need: 100, coin: 50 },
+  { id: 'day', t: '4 kun faol bo‘ling', need: 4, coin: 50 },
+  { id: 'kz', t: '3 ta kunlik kazusni to‘g‘ri yeching', need: 3, coin: 80 },
+];
+export const PASS = { step: 30, max: 10, free: 30, prem: 70 };
+export const GOAL = { xp: 5000, coin: 100 }; // OTM haftalik jamoaviy maqsadi
+export const passLevel = yb => Math.min(PASS.max, Math.floor((yb || 0) / PASS.step));
+
+async function me(S, b) {
+  const w = await whoAuth(S, b);
+  return w && !String(w.pk).startsWith('ko_') ? { ...w, uid: await uidOf(S, w) } : null;
+}
+async function weekStats(S, w) {
+  const from = String(weekStart()),
+    { results } = await S.db
+      .prepare('SELECT day, SUM(n) n FROM act WHERE pk = ? AND day >= ? GROUP BY day')
+      .bind(w.pk, from)
+      .all();
+  let kz = 0;
+  for (let i = 0; i < 7; i++) {
+    const d = dayTK(now() - i * DAY);
+    if (d < from) break;
+    if ((await S.get('y8kz_' + d + '_' + w.uid))?.good) kz++;
+  }
+  return { ans: results.reduce((a, r) => a + r.n, 0), day: results.filter(r => r.n > 0).length, kz };
+}
+async function view(S, w) {
+  const wk = weekStart(),
+    st = await weekStats(S, w),
+    got = (await S.get('y10q_' + wk + '_' + w.uid)) || {},
+    season = await S.get('y9season'),
+    open = season && now() <= season.until,
+    yb = open ? season.rows[w.uid]?.yb || 0 : 0,
+    claimed = open ? (await S.get('y10p_' + season.until + '_' + w.uid)) || { f: 0, p: 0 } : { f: 0, p: 0 },
+    { tier } = await tierOf(S, w),
+    uni = (await S.get('y8uni')) || {},
+    u = uni[w.pk] || '';
+  let goal = null;
+  if (u) {
+    const list = await weekList(S, '', ''),
+      row = ligaRows(list, uni).find(r => r.u === u);
+    goal = {
+      name: OTM[u],
+      xp: row?.xp || 0,
+      need: GOAL.xp,
+      coin: GOAL.coin,
+      mine: (list.find(x => x.pk === w.pk)?.p || 0) > 0 ? 1 : 0,
+      got: (await S.get('y10g_' + wk + '_' + w.uid)) ? 1 : 0,
+    };
+  }
+  return {
+    ok: 1,
+    quests: QUESTS.map(q => ({ ...q, have: Math.min(q.need, st[q.id]), got: got[q.id] ? 1 : 0 })),
+    pass: open
+      ? { name: season.name, yb, level: passLevel(yb), ...PASS, claimed, premium: tier === 'free' ? 0 : 1 }
+      : null,
+    goal,
+  };
+}
+// belgi avval atomar qo'yiladi, keyin tanga — ikki parallel bosish ikki marta bermaydi
+async function once(S, key, field, val) {
+  let first = false;
+  await kvUpdate(S, key, {}, v => {
+    first = (v[field] || 0) < val;
+    return first ? { ...v, [field]: val } : undefined;
+  });
+  S.cache.delete(key);
+  return first;
+}
+
+export const PUBLIC_Y10 = {
+  async 'y10.home'(S, b) {
+    const w = await me(S, b);
+    return w ? view(S, w) : { err: 'auth' };
+  },
+  async 'y10.claim'(S, b) {
+    const w = await me(S, b);
+    if (!w) return { err: 'auth' };
+    const v = await view(S, w),
+      id = String(b.id || ''),
+      wk = weekStart();
+    let coin = 0;
+    const q = v.quests.find(x => x.id === id);
+    if (q) {
+      if (q.have < q.need) return fail('notyet');
+      if (await once(S, 'y10q_' + wk + '_' + w.uid, id, 1)) coin = q.coin;
+    } else if (id === 'free' || id === 'prem') {
+      if (!v.pass) return fail('season');
+      if (id === 'prem' && !v.pass.premium) return fail('pro');
+      const f = id === 'free' ? 'f' : 'p',
+        season = await S.get('y9season'),
+        have = v.pass.claimed[f] || 0,
+        lv = v.pass.level;
+      if (lv <= have) return fail('notyet');
+      if (await once(S, 'y10p_' + season.until + '_' + w.uid, f, lv))
+        coin = (lv - have) * (f === 'f' ? PASS.free : PASS.prem);
+    } else if (id === 'goal') {
+      const g = v.goal;
+      if (!g || g.xp < g.need || !g.mine) return fail('notyet');
+      if (await once(S, 'y10g_' + wk + '_' + w.uid, 'g', 1)) coin = g.coin;
+    } else return fail('bad');
+    if (!coin) return fail('done');
+    await giveCoins(S, w.pk, coin);
+    return { ...(await view(S, w)), got: coin };
+  },
+};
+
+// 09:00 (Toshkent) da kunlik kazus e'loni. KZ_CHAT berilmagan bo'lsa — o'chiq (egasi yoqadi). Kanalga web_app tugma bo'lmaydi — startapp havola.
+export async function kzPost(S, t = now()) {
+  const chat = S.env?.KZ_CHAT;
+  if (!chat || tkHour(t) !== 9 || !S.env.OUTBOX) return 0;
+  if (!(await once(S, 'y10kz_' + dayTK(t), 's', 1))) return 0;
+  const url = 'https://t.me/' + botName(S.env) + '?startapp=hub_kz';
+  await enqueue(S, [
+    msgOf(chat, '⚖️ <b>Bugungi kazus</b>\nBitta vaziyat, 60 soniya. Yechib ko‘ring.', {
+      inline_keyboard: [[{ text: 'Kazusni yechish', url }]],
+    }),
+  ]);
+  return 1;
+}

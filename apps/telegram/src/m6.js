@@ -32,7 +32,7 @@
  /* Kirish havolasi (index.html start_param → ?room/duel/hub/cert/prem/paid/sp) → v6 dagi joy.
     room — jonli seminar xonasi (25.11: m6xona.js; ?room=KOD&eski=1 — eski interfeys, zaxira); duel/cert — m6 ekrani; tab — bo‘lim (+ amal).
     24.11: noma’lum hub (uyga vazifa, maqsad — v6 da yo‘q) eski oqimga emas, Boshga */
- const HUB={daily:[0,'daily'],dt:[0,'daily'],contest:[2],top:[2,'reyting'],nz:[1],blitz:[1,'blits'],diag:[1,'diag'],smart:[1,'aqlli'],badges:[4],var:[1],modes:[1]};
+ const HUB={kz:[0,'y8kz'],daily:[0,'daily'],dt:[0,'daily'],contest:[2],top:[2,'reyting'],nz:[1],blitz:[1,'blits'],diag:[1,'diag'],smart:[1,'aqlli'],badges:[4],var:[1],modes:[1]};
  G.m6route=s=>{const q=new URLSearchParams(s),sp=q.get('sp')||'',h=q.get('hub')||'',id=x=>String(x).replace(/[^A-Za-z0-9]/g,'').slice(0,16);
   if(q.get('room'))return {k:'room',id:id(q.get('room')).toUpperCase().slice(0,6)};   // spd dan oldin: seminar o‘rtasida sahifa qayta yuklansa — xonaga qaytadi
   if(q.get('spd'))return null;   // bu havola allaqachon ishlangan (sahifa qayta yuklangan)
@@ -41,7 +41,7 @@
   if(q.get('paid'))return {k:'paid',id:id(q.get('paid'))};
   if(q.get('prem'))return {k:'pay'};
   if(h){const x=HUB[h]||[0];return {k:'tab',tab:x[0],a:x[1]||''}}
-  if(/^(j|pair)_[A-Za-z0-9]{4,16}$/.test(sp)||/^pas_[a-f0-9]{20}$/.test(sp))return {k:'sp',sp};
+  if(/^(j|pair)_[A-Za-z0-9]{4,16}$/.test(sp)||/^pas_[a-f0-9]{20}$/.test(sp)||sp==='hub_kz')return {k:'sp',sp};
   return null};
  /* 25.11 (TELEFON-BITTA-ILOVA): ikki rejim — «sert» (Milliy sertifikat, A+) va «fan» (Yuridik fanlar, bugungi Mini App).
     Tartib: kirish havolasi (?rejim=sert|fan yoki startapp=sert…/fan…) → Telegram ichida qaysi bot ochgani (A+ bot → sert, DOYSE bot → fan)

@@ -14,7 +14,7 @@ const note=t=>'<span class="sm">'+t+'</span>';
 const load=async(title,a,o)=>{open(title,'<div class="skel" aria-hidden="true"></div>');const r=await call(a,o||{},12000);if(bad(r)){closeOver('y8');return null}return q$('#k-y8')?r:null};
 
 const G=[['Bugun',[['y8kz','clock','Kunlik kazus','60 soniya'],['y8prog','target','Ball prognozi','Hozir topshirsangiz'],['y8qonun','news','Qonun o‘zgardi','3 savol']]],
- ['Musobaqa',[['y9shop','gift','Sovg‘alar','Yutuq balli'],['y8liga','trophy','OTM ligasi','Haftalik'],['y8pas','medal','Yurist pasporti','Ulashing'],['y9chat','chat','Chat','Umumiy suhbat']]],
+ ['Musobaqa',[['y10home','flag','Vazifalar','Mavsum yo‘li'],['y9shop','gift','Sovg‘alar','Yutuq balli'],['y8liga','trophy','OTM ligasi','Haftalik'],['y8pas','medal','Yurist pasporti','Ulashing'],['y9chat','chat','Chat','Umumiy suhbat']]],
  ['AI',[['y8ustoz','bulb','AI ustoz','Suhbat, ovoz'],['y8huj','book','Hujjat trenajyori','Tekshiruv'],['y8sud','scale','AI sud zali','Rol o‘yini']]]];
 const tile=x=>'<button type="button" class="cd y8t" data-a="'+x[0]+'">'+ic(x[1])+'<b>'+x[2]+'</b><span class="sm">'+x[3]+'</span></button>';
 W.m6yGrid=()=>G.map(g=>'<div class="h2">'+g[0]+'</div><div class="two">'+g[1].map(tile).join('')+'</div>').join('');
@@ -107,7 +107,7 @@ A.y8say=()=>{const v=voice(),m=CH[CH.length-1];if(!v||!m)return;speechSynthesis.
 // Boshdagi asosiy qator (sayt kabi, 21.11: AI ustoz salomdan keyin)
 W.m6yAI=()=>'<button type="button" class="cd y8t" data-a="y8ustoz">'+ic('bulb')+'<b>AI ustoz</b><span class="sm">Huquqdan savolingizni yozing yoki ayting</span></button>';
 /* 9. Sovg'alar (yutuq balli) va tanga sovg'asi */
-const E9={coins:'Yetarli emas.',sold:'Tugab qoldi.',item:'Bu sovg‘a sotib olinmaydi.',sum:'10 dan 100 gacha tanga kiriting.',code:'Kod topilmadi.',self:'O‘zingizga yubora olmaysiz.',daymax:'Bugungi yuborish chegarasi tugadi (100).',tomax:'Do‘stingizning bugungi qabul chegarasi to‘lgan.',link:'Havola, @nik va telefon raqami yozib bo‘lmaydi.',word:'Odobsiz so‘z yozib bo‘lmaydi.',ban:'Chatda yozish sizga yopilgan.',slow:'Biroz kuting.',bad:'Maydonlarni to‘ldiring.'};
+const E9={notyet:'Hali bajarilmagan.',done:'Allaqachon olingan.',season:'Mavsum ochilmagan.',coins:'Yetarli emas.',sold:'Tugab qoldi.',item:'Bu sovg‘a sotib olinmaydi.',sum:'10 dan 100 gacha tanga kiriting.',code:'Kod topilmadi.',self:'O‘zingizga yubora olmaysiz.',daymax:'Bugungi yuborish chegarasi tugadi (100).',tomax:'Do‘stingizning bugungi qabul chegarasi to‘lgan.',link:'Havola, @nik va telefon raqami yozib bo‘lmaydi.',word:'Odobsiz so‘z yozib bo‘lmaydi.',ban:'Chatda yozish sizga yopilgan.',slow:'Biroz kuting.',bad:'Maydonlarni to‘ldiring.'};
 const bad9=r=>{const e=r&&(r.e||r.err);if(E9[e]){toast(E9[e]);return true}return bad(r)};
 const v=id=>(q$('#'+id)||{}).value||'';
 const inp=(id,ph)=>'<input class="in" id="'+id+'" placeholder="'+ph+'">';
@@ -119,7 +119,7 @@ function shopDraw(r){SH=r;const S=r.season,grand=r.items.filter(x=>x.grand),item
  (S&&S.top.length?card('<b>Mavsum reytingi</b>'+S.top.slice(0,10).map((x,i)=>'<div class="row'+(x.me?' y8me':'')+'"><b>'+(i+1)+'</b><span class="tx">'+E(x.name)+'</span><b>'+x.yb+'</b></div>').join('')):'')+
  '<div class="h2">Sovg‘alar</div>'+(items.length?items.map(x=>card('<b>'+E(x.n)+'</b>'+note(E(x.d)+' · qoldi: '+x.q)+btn('y9buy',x.p+' ball',x.q&&r.yb>=x.p?'yl':'wh',' data-id="'+x.id+'"')+(r.admin?btn('y9del','O‘chirish','wh',' data-id="'+x.id+'"'):''))).join(''):card(note('Sovg‘alar tez orada qo‘shiladi.')))+
  (r.orders.length?'<div class="h2">Buyurtmalar</div>'+r.orders.map(o=>card('<b>'+E(o.item)+'</b>'+note((o.name?E(o.name)+' · ':'')+ST[o.st])+(r.admin&&o.st==='new'?btn('y9ord','Topshirildi','yl',' data-op="ok" data-id="'+o.id+'"')+btn('y9ord','Rad etish','wh',' data-op="no" data-id="'+o.id+'"'):''))).join(''):'')+
- btn('y9gift','Do‘stga tanga sovg‘a qilish','wh')+(r.admin?btn('y9admin','Boshqaruv (admin)','wh'):''))}
+ btn('y9gift','Do‘stga tanga sovg‘a qilish','wh')+btn('y8go','Kosmetika — tanga do‘koni','wh',' data-tab="4"')+(r.admin?btn('y9admin','Boshqaruv (admin)','wh'):''))}
 A.y9shop=async()=>{const r=await load('Sovg‘alar','y9.shop');if(r)shopDraw(r)};
 const adm=async o=>{const r=await call('y9.adm',o,12000);if(!bad9(r)){shopDraw(r);toast('Saqlandi')}};
 A.y9buy=e=>busy(e,async()=>{const r=await call('y9.buy',{id:e.dataset.id},12000);if(!bad9(r)){shopDraw(r);toast('Buyurtma qabul qilindi')}});
@@ -147,4 +147,15 @@ const chatDo=async(a,o)=>{const r=await call(a,o,12000);if(!bad9(r)){chatDraw(r)
 A.y9say=e=>busy(e,async()=>{const t=q$('#y9ct');if(t&&t.value.trim()&&await chatDo('y9.say',{t:t.value}))t.value=''});
 A.y9rep=e=>busy(e,()=>chatDo('y9.report',{id:e.dataset.id}));
 A.y9mod=e=>busy(e,()=>chatDo('y9.mod',{id:e.dataset.id,ban:e.dataset.ban?1:0}));
+/* 11. Vazifalar, Mavsum yo'li, OTM maqsadi (mukofot — tanga) */
+const bar=(h,n)=>'<div class="bar"><i style="width:'+Math.min(100,Math.round(h*100/Math.max(1,n)))+'%"></i></div>';
+const claim=(id,t,on,got)=>got?note('✓ Olingan'):btn('y10c',t,on?'yl':'wh',' data-id="'+id+'"'+(on?'':' disabled'));
+function taskDraw(r){const P=r.pass,g=r.goal;
+ set('<div class="h2">Bu hafta</div>'+r.quests.map(q=>card('<b>'+q.t+'</b>'+bar(q.have,q.need)+note(q.have+' / '+q.need)+claim(q.id,'+'+q.coin+' tanga',q.have>=q.need,q.got))).join('')+
+ '<div class="h2">Mavsum yo‘li</div>'+(P?card('<b>'+E(P.name)+' · '+P.level+'-pog‘ona / '+P.max+'</b>'+bar(P.yb%P.step||(P.level===P.max?P.step:0),P.step)+note('Har '+P.step+' yutuq balli — bitta pog‘ona. Bepul: +'+P.free+', Premium: yana +'+P.prem+' tanga.')+
+  claim('free','Bepul mukofotni olish',P.level>P.claimed.f,P.level>0&&P.level<=P.claimed.f)+(P.premium?claim('prem','Premium mukofotini olish',P.level>P.claimed.p,P.level>0&&P.level<=P.claimed.p):btn('y10prem','Premium qatorini ochish','wh'))):card(note('Mavsum hali ochilmagan.')))+
+ '<div class="h2">OTM maqsadi</div>'+(g?card('<b>'+E(g.name)+'</b>'+bar(g.xp,g.need)+note(g.xp+' / '+g.need+' XP · hissa qo‘shganlarga +'+g.coin+' tanga')+claim('goal','Mukofotni olish',g.xp>=g.need&&g.mine,g.got)):card(note('OTM ni tanlang.')+btn('y8liga','OTM tanlash','wh'))))}
+A.y10home=async()=>{const r=await load('Vazifalar','y10.home');if(r)taskDraw(r)};
+A.y10c=e=>busy(e,async()=>{const r=await call('y10.claim',{id:e.dataset.id},12000);if(!bad9(r)){taskDraw(r);toast('+'+r.got+' tanga')}});
+A.y10prem=()=>paySheet('Mavsum yo‘lining ikkinchi qatori — Premium va VIP uchun.');
 })();

@@ -26,7 +26,7 @@ const window = {
   },
 };
 vm.runInNewContext(fs.readFileSync(new URL('./src/m6y.js', import.meta.url), 'utf8'), { window, document: {}, setInterval: () => 0, clearInterval() {} });
-assert.equal((window.m6yGrid().match(/data-a="y[89]/g) || []).length, 10);
+assert.equal((window.m6yGrid().match(/data-a="y(8|9|10)/g) || []).length, 11);
 const want = { y8kz: 'Boshlash', y8prog: '73% · A', y8pas: '&#60;b&#62;Ali', y8liga: '240 XP', y8qonun: 'O‘zgarish', y8huj: 'Ariza', y8sud: 'Himoyachi', y8ustoz: 'Men AI ustozman' };
 R['web.ai.ask'] = { ok: 1, answer: 'Sinov javobi', m: 'JK 37-modda', next: '', left: 9 };
 for (const [a, w] of Object.entries(want)) {
@@ -54,4 +54,7 @@ assert.ok(html.includes('y9send'));
 await A.y9chat();
 await new Promise(z => setTimeout(z, 10));
 assert.ok(html.includes('&#60;img&#62;') && html.includes('Shikoyat'), html.slice(0, 200));
+R['y10.home'] = { ok: 1, quests: [{ id: 'ans', t: '100 savol', need: 100, have: 100, coin: 50, got: 0 }], pass: { name: 'Bahor', yb: 40, level: 1, step: 30, max: 10, free: 30, prem: 70, claimed: { f: 0, p: 0 }, premium: 0 }, goal: null };
+await A.y10home();
+assert.ok(html.includes('+50 tanga') && html.includes('1-pog') && html.includes('y10prem'), html.slice(0, 300));
 console.log('✅ m6y: ekranlar ochildi, kazus oqimi va qonun yozuvi chizildi');
