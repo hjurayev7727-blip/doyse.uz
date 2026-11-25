@@ -1,0 +1,49 @@
+name: deploy
+# 25.11 (egasi): «git push = prod». main ga push → testlar → doyse.uz (Worker + sayt) va mini.doyse.uz avtomatik chiqadi.
+# Terminalda «ha/yo'q» va wrangler login yo'q. Push qilish — egasining tasdig'i (push faqat egasi).
+# Ichida o'sha skriptlar yuradi (main, toza papka, unit darvoza, Worker hajmi, maxfiy fayl, D1 zaxira) — tekshiruvlar o'zgarmagan.
+# Bir martalik sozlash: sh scripts/github-sirlar.sh (Cloudflare tokeni va Access qiymatlarini GitHub secrets ga qo'yadi).
+# Qo'lda qayta yurgizish: GitHub → Actions → deploy → Run workflow.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: deploy-prod
+  cancel-in-progress: false   # yarim chiqqan deploy uzilmasin; keyingi push navbatda kutadi
+jobs:
+  prod:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      # admin gateway (scripts/access-prod.sh): bo'sh bo'lsa admin yopiq chiqadi, sayt va bot ishlaydi
+      ACCESS_TEAM_DOMAIN: ${{ secrets.ACCESS_TEAM_DOMAIN }}
+      PROD_ACCESS_AUD: ${{ secrets.PROD_ACCESS_AUD }}
+      PROD_ADMIN_EMAILS: ${{ secrets.PROD_ADMIN_EMAILS }}
+      HAMMASI: "1"   # skriptlardagi «ha/yo'q» savollari o'tkazib yuboriladi
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # skriptlar prod/mini-prod teglari va tarixni tekshiradi
+      - name: Token bormi
+        run: '[ -n "$CLOUDFLARE_API_TOKEN" ] || { echo "❌ CLOUDFLARE_API_TOKEN secret yo''q — sh scripts/github-sirlar.sh"; exit 1; }'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: mkdir -p ../ZAXIRA   # deploy-doyse.sh D1 zaxirasini shu yerga yozadi
+      - name: doyse.uz — Worker va sayt
+        run: sh scripts/deploy-doyse.sh prod
+      - name: D1 zaxirasi (30 kun)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: doyse-d1-${{ github.sha }}
+          path: ${{ github.workspace }}/../ZAXIRA/*.sql
+          retention-days: 30
+          if-no-files-found: ignore
+      - name: mini.doyse.uz — Mini App
+        run: sh scripts/deploy-mini.sh sinov && sh scripts/deploy-mini.sh prod
