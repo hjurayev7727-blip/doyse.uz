@@ -3679,6 +3679,107 @@
     }
    ]
   },
+  "giper_results": {
+   "name": "giper_results",
+   "columns": [
+    {
+     "name": "variant",
+     "pgType": "text",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "tg_user_id",
+     "pgType": "int8",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "name",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "username",
+     "pgType": "text",
+     "array": false,
+     "nullable": true,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "correct",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "closed",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "open",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "answered",
+     "pgType": "int4",
+     "array": false,
+     "nullable": false,
+     "default": null,
+     "identity": false
+    },
+    {
+     "name": "late",
+     "pgType": "bool",
+     "array": false,
+     "nullable": false,
+     "default": "false",
+     "identity": false
+    },
+    {
+     "name": "answers",
+     "pgType": "jsonb",
+     "array": false,
+     "nullable": false,
+     "default": "'{}'::jsonb",
+     "identity": false
+    },
+    {
+     "name": "created_at",
+     "pgType": "timestamptz",
+     "array": false,
+     "nullable": false,
+     "default": "now()",
+     "identity": false
+    }
+   ],
+   "pk": [
+    "variant",
+    "tg_user_id"
+   ],
+   "uniques": [],
+   "fks": [],
+   "checks": [],
+   "indexes": []
+  },
   "group_courses": {
    "name": "group_courses",
    "columns": [

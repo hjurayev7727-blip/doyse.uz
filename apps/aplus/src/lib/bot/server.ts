@@ -400,6 +400,7 @@ export function botDeps(api: BotApi): BotDeps {
       mode: getSupportMode,
       setMode: setSupportMode,
     },
+    giper: async (u, t) => (await import("@/lib/giper-server")).giperAnswer(u, t),
     book: {
       order: async (u, b, v) => (await import("@/lib/book-server")).createBookOrder(u, b, v),
       shipInfo: async (u, text) => (await import("@/lib/book-server")).bookShipInfo(u, text),
