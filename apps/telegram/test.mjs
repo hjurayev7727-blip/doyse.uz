@@ -212,7 +212,9 @@ assert.match(html, /window\.M6=true;/, 'M6 doim yoqiq');
     assert.deepEqual(run('#dyw=QWERTY'), ['', null], 'noto‘g‘ri token — tegilmaydi');
   }
   assert.match(js, /tgw\(\)&&tgw\(\)\.web\?ln\('site'/, 'Kompyuter ko‘rinishi — faqat brauzerda');
-  assert.match(js, /\[\['sert','Milliy sertifikat'\],\['fan','Yuridik fanlar'\]\]/, 'sarlavhada almashtirgich');
+  // 26.11 (egasi, v8): rejim sarlavhadagi «▾» tugmasi orqali pastdan oynada
+  assert.match(js, /data-a="modesheet"/, 'sarlavhada rejim tugmasi');
+  assert.match(js, /o\('sert','img\/l-aplus\.webp','Milliy sertifikat'/, 'rejim oynasida Milliy sertifikat');
 }
 // 12. Jonli seminar xonasi m6 da (25.11, docs/ESKI-YOPISH.md): dvigatel index.html da, ko‘rinish m6xona.js da; eski zaxira 25.11 da olib tashlandi
 {

@@ -62,6 +62,7 @@ async function user(tg, name, extra = {}) {
   put('sk_' + (await sha(tok)), { tg, pk, gr: 'MEHMON', name, exp: Date.now() + DAY });
   return { pk, stok: tok };
 }
+import { PUBLIC_V33 } from '../src/v33.mjs';
 import { PUBLIC_Y10, passLevel, kzPost } from '../src/y10.mjs';
 import { PUBLIC_Y9 } from '../src/y9.mjs';
 import { PUBLIC_Y8, kazusOf, forecast, qonunClean, ligaRows } from '../src/y8.mjs';
@@ -223,6 +224,48 @@ h10 = await c10('y10.home', { stok: U.stok });
 ok(h10.quests[2].have === 1 && passLevel(20) === 0 && passLevel(999) === 10, 'vazifa: kazus sanaldi');
 ok((await c10('y10.claim', { stok: U.stok, id: 'prem' })).err === 'pro', 'yo‘l: premium qatori bepulga yopiq');
 ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
+
+// --- 26.11: «Yarat» — generator Mini App'dan (stok), Premium bo'lmaganga 300 tanga ---
+{
+  const { PUBLIC_SAYT4: P4, UG_COIN } = await import('../src/sayt4.mjs');
+  const { PUBLIC_SAYT3: P3 } = await import('../src/sayt3.mjs').then(m => ({
+    PUBLIC_SAYT3: Object.values(m).find(v => v?.['web.ug.save']),
+  }));
+  const home = async u => (await PUBLIC_V33['v33.home'](mkS(), { stok: u.stok })).coins;
+  put('aib_' + new Date().toISOString().slice(0, 7), { usd: 0, n: 0 });
+  ENV.AI_ON = '1';
+  const G = await user(9201, 'Generator Talaba');
+  const { giveCoins: gc } = await import('../src/v33.mjs');
+  await gc(mkS(), G.pk, 100);
+  const c0 = await home(G);
+  ok(
+    (await P4['web.ug.ai'](mkS(), { stok: G.stok, type: 'quiz', src: 'free', topic: 'Zaruriy mudofaa chegarasi' }))
+      .err === 'coins',
+    'yarat: tanga yetmasa — coins',
+  );
+  await gc(mkS(), G.pk, 400);
+  const g1 = await P4['web.ug.ai'](mkS(), {
+    stok: G.stok,
+    type: 'quiz',
+    src: 'free',
+    topic: 'Zaruriy mudofaa chegarasi',
+  });
+  ok(
+    g1.ok && g1.items.length >= 3 && (await home(G)) === c0 + 400 - UG_COIN,
+    'yarat: AI o‘yin, 300 tanga yechildi ' + JSON.stringify([g1.err, c0, await home(G)]),
+  );
+  const sv = await P3['web.ug.save'](mkS(), {
+    stok: G.stok,
+    g: { type: 'quiz', title: g1.title || 'Sinov o‘yini', items: g1.items, set: {} },
+  });
+  ok(sv.ok && sv.id, 'yarat: saqlandi ' + JSON.stringify(sv));
+  const mine = await P3['web.ug.mine'](mkS(), { stok: G.stok });
+  ok(mine.ok && mine.list.length === 1, 'yarat: mening o‘yinlarim');
+  ok(
+    (await P4['web.ug.ai'](mkS(), { stok: 'z'.repeat(32), type: 'quiz', topic: 'xxxxxxxxxx' })).err === 'auth',
+    'yarat: soxta stok — auth',
+  );
+}
 
 console.log(bad.length ? 'YIQILDI:\n - ' + bad.join('\n - ') : `y8.unit: ${pass}/${pass} OK`);
 process.exit(bad.length ? 1 : 0);

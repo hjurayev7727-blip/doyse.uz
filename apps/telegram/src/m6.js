@@ -156,17 +156,25 @@ function notes(){const H=S.H||{},L=[];
  const sd=H.sud;if(sd&&sd.open&&sd.open>Date.now()&&sd.open-Date.now()<864e5)L.push(['scale','Sud zali '+tm(sd.open)+' da boshlanadi.',1]);
  S.news.filter((n,k)=>!S.seen.includes(n.id||k)).slice(0,3).forEach(n=>L.push([n.ic||'news',n.t,0]));
  return L}
+// 26.11 (egasi, v8 4-poll): bitta qatorli sariq tepa — avatar · «Salom» + rejim ▾ · tanga (+) · qo'ng'iroq; rejim pastdan oynada
+const DT=()=>S.mode==='sert'?3:5;   // «Darslarim» ko'rinishi: sertifikatda 3-tab, fanlarda Mashq ichidan ochiladigan 5
+const TT=t=>t===5?'Darslarim':S.mode!=='sert'&&t===3?'Yarat':TN[t];
 function hdr(){const unread=notes().some(n=>n[2]);
- const right=S.tab===1&&S.mode!=='sert'?'<button type="button" class="pill fanp" data-a="fans" aria-label="Fanni almashtirish: '+E(fanName())+'">'+ic('book')+' '+E(fanName())+' ▾</button>':'<span class="pill" aria-label="Tangalar">'+ic('coin')+' <span data-coin>'+fmt(coins())+'</span></span>';
- R.querySelector('.k-hdr').innerHTML='<i class="k-logo" aria-hidden="true"></i><span class="tt">'+(S.tab===0?'Doyse':TN[S.tab])+'</span>'+right+'<button type="button" class="pill ltb" data-a="lite" role="switch" aria-checked="'+S.lite+'" aria-label="Oddiy rejim" title="Oddiy rejim">'+ic('bolt')+'</button>'+'<button type="button" class="pill bell" data-a="notif" aria-label="Bildirishnomalar">'+ic('bell')+(unread?'<i></i>':'')+'</button>'+
-  (SERT?'<div class="k-mode" role="radiogroup" aria-label="Rejim">'+[['sert','Milliy sertifikat'],['fan','Yuridik fanlar']].map(([k,n])=>'<button type="button" role="radio" data-a="mode" data-m="'+k+'" aria-checked="'+(S.mode===k)+'">'+n+'</button>').join('')+'</div>':'')}
-function tabs(){R.querySelector('.k-tab').innerHTML=TN.map((n,i)=>'<button type="button" data-tab="'+i+'"'+(S.tab===i?' aria-current="page"':'')+'><svg viewBox="0 0 24 24" aria-hidden="true">'+IC[i]+'</svg>'+n+'</button>').join('')}
+ R.querySelector('.k-hdr').innerHTML='<span class="k-av" aria-hidden="true"><img src="img/dz-salom.webp" alt=""></span>'+
+  '<button type="button" class="k-md" data-a="modesheet" aria-label="Rejimni almashtirish"><small>Salom, '+E(firstName())+(S.tab?' · '+E(TT(S.tab)):'')+'</small><b>'+(S.mode==='sert'?'Milliy sertifikat':'Yuridik fanlar')+' <i>▾</i></b></button>'+
+  '<button type="button" class="k-wal" data-a="coinplus" aria-label="Tangalar: '+fmt(coins())+'">'+ic('coin')+'<span data-coin>'+fmt(coins())+'</span><em aria-hidden="true">+</em></button>'+
+  '<button type="button" class="pill bell" data-a="notif" aria-label="Bildirishnomalar">'+ic('bell')+(unread?'<i></i>':'')+'</button>'}
+function modeSheet(){const o=(m,img,t,d)=>'<button type="button" class="k-mo'+(S.mode===m?' on':'')+'" data-a="mode" data-m="'+m+'" role="radio" aria-checked="'+(S.mode===m)+'"><img src="'+img+'" alt=""><span><b>'+t+'</b><small>'+d+'</small></span><i aria-hidden="true"></i></button>';
+ sheet('<b class="k-st">Rejimni tanlang</b><div role="radiogroup" aria-label="Rejim">'+o('fan','img/l-doyse.webp','Yuridik fanlar','Universitet fanlari: mashq, seminar, duel')+(SERT?o('sert','img/l-aplus.webp','Milliy sertifikat','A+ tayyorlov: 40 qonun, testlar'):'')+'</div>'+
+  '<button type="button" class="k-mo" data-a="lite" role="switch" aria-checked="'+S.lite+'">'+ic('bolt')+'<span><b>Oddiy rejim</b><small>Effektlar o‘chadi, tezroq ishlaydi</small></span><i aria-hidden="true"></i></button><span class="sm" style="text-align:center">Tanga, poyga va do‘kon ikkala rejimda bitta</span>')}
+function tabs(){const yr=S.mode!=='sert',cur=S.tab===5?1:S.tab;
+ R.querySelector('.k-tab').innerHTML=[0,1,3,2,4].map(i=>{const mid=yr&&i===3;return '<button type="button" data-tab="'+i+'"'+(mid?' class="k-mid"':'')+(cur===i?' aria-current="page"':'')+'><svg viewBox="0 0 24 24" aria-hidden="true">'+(mid?'<path d="M12 5v14M5 12h14"/>':IC[i])+'</svg>'+(mid?'Yarat':TN[i])+'</button>'}).join('')}
 function coinSet(v){if(S.H)S.H.coins=v;R.querySelectorAll('[data-coin]').forEach(e=>e.textContent=fmt(v))}
 function render(keep){R.classList.toggle('pr',pro());R.classList.toggle('lite',S.lite);hdr();tabs();const y=SCR.scrollTop;
  R.classList.toggle('sx',S.mode==='sert');
- if(S.mode==='sert'){SCR.innerHTML=[sxBosh,sxMashq,sxDoyse,sxDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;sxLazy();if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===0)sxcdTick();if(S.tab===2)orbInit();if(S.tab===4)lazy();return}
- SCR.innerHTML=[vBosh,vMashq,vDoyse,vDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;
- if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===2){sudTick();orbInit()}if(S.tab===0)bnTick();lazy()}
+ if(S.mode==='sert'){if(S.tab===5)S.tab=3;SCR.innerHTML=[sxBosh,sxMashq,sxDoyse,sxDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;sxLazy();if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===0)sxcdTick();if(S.tab===2)orbInit();if(S.tab===4)lazy();return}
+ SCR.innerHTML=(S.tab===5?vDars:S.tab===3&&W.m6yYarat?W.m6yYarat:[vBosh,vMashq,vDoyse,vDars,vProfil][S.tab])();if(keep)SCR.scrollTop=y;
+ if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===2){sudTick();orbInit()}if(S.tab===0)bnTick();if(S.tab===3&&W.m6yYaratOn)W.m6yYaratOn();lazy()}
 function liteSet(v){S.lite=v;LSS('lite',v?1:0);R.classList.toggle('lite',v);R.querySelectorAll('[data-a="lite"]').forEach(e=>e.setAttribute('aria-checked',String(v)))}
 // 17.11: sekin telefonni o'lchaymiz (kadr tezligi + xotira); tanlov qilinmagan bo'lsa tavsiya oynasi, «Yo'q» → 7 kun so'ramaymiz. Tez telefonda hech narsa chiqmaydi.
 function liteProbe(){if(S.lite||LSG('lite')!==null||Date.now()-(LSG('liteAsk')||0)<7*864e5||RM.matches)return;
@@ -196,9 +204,7 @@ function upW(NR){if(!NR||!NR.place||!NR.week)return 0;let b=LSG('wk');if(!b||b.w
 function vBosh(){const H=S.H;if(!H)return skel(4);if(NE.home)return netE('home',NE.home);
  const hr=new Date().getHours(),tz=hr>=5&&hr<11?'Xayrli tong':hr<17?'Xayrli kun':hr<21?'Xayrli kech':'Xayrli tun',d=new Date();
  const dt=H.dt||{},N=dt.n||10,n=dt.done?N:Math.min(N,dt.answered||0),done=!!dt.done,st=H.streak||{};
- let h='<div class="greet"><div class="hi"><div><b>'+tz+', '+E(firstName())+'</b><span class="sm">'+WD[d.getDay()]+', '+d.getDate()+'-'+MO[d.getMonth()]+'</span></div></div>'+
-  '</div>';
- if(W.m6yAI)h+=W.m6yAI();
+ let h=W.m6yHome?W.m6yHome():'';
  h+='<div class="hero"><div class="row" style="align-items:flex-start"><div class="tx"><div class="k">Bugungi vazifa</div><div class="big">'+(done?'Bajarildi ✓':N+' savol')+'</div><div class="sm">'+(done?'Ertaga yangi yo‘l · '+(dt.right!=null?dt.right+' / '+N+' to‘g‘ri':''):'≈ '+Math.max(2,Math.round(N*0.6))+' daqiqa · aralash mavzulardan')+'</div></div>'+(st.streak?'<span class="pill">'+ic('fire')+' '+st.streak+' kun</span>':'')+'</div>'+
   '<div class="path" role="img" aria-label="Bugungi yo‘l: '+n+' / '+N+'">'+Array.from({length:N},(_,k)=>'<span class="stw"><i class="st'+(k<n?' on':'')+'"></i>'+(k===n&&!done?'<span class="walker">'+XH('salom',40)+'</span>':'')+'</span>').join('')+'<span class="stw"><span class="chest" aria-hidden="true">'+(done?ic('coin'):ic('gift'))+'</span>'+(done?'<span class="walker">'+XH('golib',40)+'</span>':'')+'</span></div>'+
   '<div class="row sm" style="justify-content:space-between;font-weight:800"><span>'+n+' / '+N+'</span><span>'+(done?'✓':'+'+DTC+' 🪙')+'</span></div><button type="button" class="btn'+(done?' wh':'')+'" data-a="'+(done?'nextstep':'daily')+'">'+(done?nextLbl():n?'▶ Davom etish':'▶ Boshlash')+'</button></div>';
@@ -208,7 +214,6 @@ function vBosh(){const H=S.H;if(!H)return skel(4);if(NE.home)return netE('home',
  const se=H.ser;if(!se)h+='<div class="cd row sm" aria-label="Kunlik serial"><span aria-hidden="true">'+ic('film')+'</span><span>Kunlik serial: yangi qism ochilganda shu yerda chiqadi va bot eslatadi.</span></div>';
  if(se){const tot=se.total||se.avail||5,dn=Math.min(tot,se.ep&&se.done?se.ep:Math.max(0,(se.ep||1)-1));
   h+='<button type="button" class="ser" data-a="serial" data-tilt><span class="lay dz" data-d="26" aria-hidden="true"><img src="img/dz-yozadi.webp" alt=""></span><span class="k">KUNLIK SERIAL'+(se.ep?' · '+se.ep+'-QISM':'')+'</span><b class="t">'+E(se.t||'Kunlik serial')+'</b><span style="font-weight:700;font-size:.8438rem;max-width:70%">'+(se.done?'Bugungi qism ko‘rildi'+(se.nextAt?' · keyingisi '+tm(se.nextAt):''):se.ready===0||se.ready===false?'Keyingi qism'+(se.nextAt?' '+tm(se.nextAt):' tez orada'):'Yangi qism tayyor')+'</span><span class="eps" aria-hidden="true">'+Array.from({length:Math.min(12,tot)},(_,k)=>'<i class="'+(k<dn?'on':'')+'"></i>').join('')+'</span><span class="go3">'+(se.done?'Ko‘rish':'▶ Davom etish')+'</span><span class="shine"></span></button>'}
- if(W.m6yHome)h+=W.m6yHome();
  if(S.news.length)h+=bnr();
  return h}
 // vazifa bajarilgach: yangi serial qismi bo‘lsa — serial, aks holda keyingi mavzu
@@ -221,6 +226,8 @@ const skel=n=>Array.from({length:n},()=>'<div class="skel" aria-hidden="true"></
 
 /* ---------- Mashq ---------- */
 function vMashq(){const T=topics(),C2=2*Math.PI*40;let h='';
+ h+=(W.m6yAI?W.m6yAI():'')+'<div class="k-mrow"><button type="button" class="cd k-mr" data-a="fans">'+ic('book')+'<span><small>Fan</small><b>'+E(fanName())+' ▾</b></span></button><button type="button" class="cd k-mr" data-a="tab" data-tab="5">'+ic('scale')+'<span><small>Seminar</small><b>Darslarim ›</b></span></button></div>';
+ h+=W.m6yMashq?W.m6yMashq():'';
  if(!T.length){h+='<div class="emp">'+XDs('oylayapti',110)+'<b>'+E(fanName())+'</b><span class="sm">'+(NE.tl&&!S.tl?'Internet sekin — mavzular yuklanmadi.</span>'+netE('tl')+'<span>':S.tl?'Bu fanning mavzular xaritasi hali tayyor emas. Aqlli mashq, Diagnostika va o‘yinlar ishlaydi.':'Mavzular yuklanmoqda…')+'</span></div>'}
  else{const done=T.filter(t=>t.p>=60).length,stars=T.reduce((a,t)=>a+t.st,0),cur=Math.max(0,T.findIndex(t=>t.p<60)),X=[50,79,50,21];
   h+='<div class="fcov" data-tilt role="img" aria-label="'+E(fanName())+'"><img class="lay" data-d="14" src="muqova/'+E(String(fanId()).toLowerCase())+'.webp" alt="" onerror="this.parentNode.remove()"><span class="shine"></span></div>';
@@ -492,6 +499,7 @@ function vProfil(){const H=S.H;if(!H)return skel(4);const eb=NE.home?netE('home'
   '<div class="row" style="gap:12px;align-items:flex-start"><span class="av'+(fr?' fr':'')+'" aria-hidden="true">'+E(ini(me().name))+'</span><div class="tx"><div class="nm">'+E(me().name||'')+'</div><span class="sm ik">'+ic('medal')+' '+E(rk.name||LG[lgI][2])+' liga · '+E(fanName())+'</span>'+(hb?'<div class="id" data-nl>ID: '+E(hb)+'</div>':'')+'</div>'+(hb?'<span class="qrm">'+qrSvg('DOYSE:'+hb)+'</span>':'')+'</div>'+
   '<div class="row" style="gap:8px"><div class="bar" style="flex:1"><i style="width:'+pc+'%"></i></div><span class="sm ik">'+fmt(xp)+(nx?' / '+fmt(nx):'')+' XP</span></div><span class="sm" style="text-align:right">↻ bosing — orqasi</span></div>'+
   '<div class="sd b"><div class="hd2"><i class="k-logo"></i>Ma’lumotlar</div><div class="bk"><div><span>Guruh</span>'+E(me().sgr||'—')+'</div><div><span>Ustoz</span>'+E(S.grp&&S.grp.teacher||'—')+'</div><div><span>Eng kuchli mavzu</span>'+(best?best.no+' · '+best.p+'%':'—')+'</div><div><span>Eng zaif mavzu</span>'+(worst&&worst!==best?worst.no+' · '+worst.p+'%':'—')+'</div><div><span>Eng uzun seriya</span>'+((H.streak&&H.streak.best)||0)+' kun</div><div><span>Tarif</span>'+(vip()?ic('crown')+' VIP':pro()?ic('star')+' Premium':'Bepul')+'</div></div><span class="sm" style="text-align:right;margin-top:auto">↻ old tomoni</span></div></div></button>';
+ h+=W.m6yProfil?W.m6yProfil():'';
  h+=szList();
  h+='<div class="cd" style="display:flex;flex-direction:column;gap:8px"><div class="row"><b style="flex:1;font-size:.9688rem">Faollik</b><span class="sm">so‘nggi 12 hafta</span></div>'+heat()+'<div class="lg" aria-hidden="true">kam <i></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> ko‘p</div></div>';
  h+='<div class="st4"><div><b>'+fmt(stt.total||0)+'</b><span>javob</span></div><div><b>'+(stt.acc!=null?Math.round(stt.acc<=1?stt.acc*100:stt.acc):0)+'%</b><span>aniqlik</span></div><div><b>'+((H.streak&&H.streak.streak)||0)+'</b><span>seriya</span></div><div><b>'+fmt(xp)+'</b><span>XP</span></div></div>';
@@ -924,7 +932,7 @@ const A={
  home:()=>{closeOver();S.tab=0;render();SCR.scrollTop=0}
 };
 Object.assign(A,{   // 25.11: rejim almashtirgich va «Milliy sertifikat» amallari
- mode:e=>modeSet(e.dataset.m),
+ mode:e=>modeSet(e.dataset.m),modesheet:()=>modeSheet(),coinplus:()=>{S.tab=4;closeOver();closeSheet();render();setTimeout(()=>{const x=R.querySelector('.shop');x&&x.scrollIntoView({block:'center'})},60)},
  sxr:()=>{const R_=SX.home&&SX.home.rasmiy;sheet(shh('clock','y','Rasmiy formatdagi sinov',R_?(R_.y1+R_.y2+R_.o)+' topshiriq · '+R_.vaqt/60+' daqiqa':'')+'<p style="font-weight:600">Sinov rasmiy imtihon tartibida: vaqt ketadi, oxirida natija va xatolar tahlili chiqadi.</p><button type="button" class="btn yl" data-a="sxrgo">▶ Boshlash</button>')},
  sxrgo:e=>busy(e,()=>sxStart({tur:'rasmiy'})),
  sxq:e=>sxSheet(e.dataset.q),
@@ -962,8 +970,8 @@ const bad=r=>!r||ER(r)==='net';
 function lazy(){const once=(k,f)=>{if(LZ[k])return;LZ[k]=1;f().then(e=>{if(e)NE[k]=1;else delete NE[k];if(S.mounted)render(1)},()=>{})};
  if(S.tab===0||S.tab===2)once('near',async()=>{const r=await call('m6.near',{fan:fanId()});if(bad(r))return 1;S.near=r.ok?r:{top3:[],near:[]}});
  if(S.tab===2)once('sud',async()=>{const r=await call('m6.sud',{});if(bad(r))return 1;S.sud=r.ok?r:{}});
- if(S.tab===3||S.tab===4)once('grp',async()=>{const r=await call('m6.grp',{});if(bad(r))return 1;S.grp=r.ok?r.grp||null:null});
- if(S.tab===3)once('dars',async()=>{const [t,ml]=await Promise.all([call('teams',{gr:me().sgr||me().gr}),pro()?call('m6.ml.list',{}):null]);S.live=t&&t.ok&&t.live&&String(typeof ld==='function'?ld('leftRoom',''):'')!==t.live?t.live:'';S.ml=ml&&ml.ok?ml.list:[]});
+ if(S.tab===5||S.tab===4)once('grp',async()=>{const r=await call('m6.grp',{});if(bad(r))return 1;S.grp=r.ok?r.grp||null:null});
+ if(S.tab===5)once('dars',async()=>{const [t,ml]=await Promise.all([call('teams',{gr:me().sgr||me().gr}),pro()?call('m6.ml.list',{}):null]);S.live=t&&t.ok&&t.live&&String(typeof ld==='function'?ld('leftRoom',''):'')!==t.live?t.live:'';S.ml=ml&&ml.ok?ml.list:[]});
  if(S.tab===1)once('dn',async()=>{const r=await call('m6.duel.n',{});S.dn=r&&r.ok?r.n:0});
  if(S.tab===4)once('prof',async()=>{const t=tgw(),[c,f,s,hb]=await Promise.all([call('m6.cal',{}),call('m6.fr',{}),call('me.stats',{}),t&&t.initData&&!t.web?call('hub.me',{init:t.initData}):null]);if(bad(c)&&bad(f)&&bad(s))return 1;S.cal=c&&c.ok?c:{days:[]};S.fr=f&&f.ok?f.list||[]:[];S.st=s&&!s.err?s:{badges:[]};S.hub=hb&&hb.ok?hb.hub:null});
 }
@@ -1002,15 +1010,15 @@ function route(){const r=m6route(location.search);if(!r)return null;
  if(r.k==='paid')return ()=>{payWatch={id:r.id,vip:/^V/.test(r.id),t:Date.now()};toast('To‘lov tekshirilmoqda…');payPoll(0)};
  return ()=>scanned(r.sp)}
 // m6xona.js (jonli seminar) uchun — m6 ichki yordamchilari
-W.m6k={E,ic,XDs,shh,toast,sheet,closeSheet,closeOver,backBtn,share,botU,paySheet,fanName,over,call,busy,errT,qrSvg,A,R:()=>R,H:()=>S.H,tab:t=>{if(t===3)LZ.dars=0;S.tab=t;closeOver();closeSheet();render();SCR.scrollTop=0}};
+W.m6k={E,ic,XDs,shh,toast,sheet,closeSheet,closeOver,backBtn,share,botU,paySheet,fanName,over,call,busy,errT,qrSvg,A,pro,openL,R:()=>R,H:()=>S.H,tab:t=>{if(t===3){LZ.dars=0;t=DT()}S.tab=t;closeOver();closeSheet();render();SCR.scrollTop=0}};
 W.m6Mount=function(v){
- if(S.mounted){if(v==='cls'){S.tab=3;LZ.dars=0;render()}else if(v==='re'){if(!(S.fans||[]).length)loadFans().then(()=>render(1));delete LZ.prof;if(S.stok!==me().stok){S.stok=me().stok;Object.keys(LZ).forEach(k=>delete LZ[k]);refresh()}}return}
+ if(S.mounted){if(v==='cls'){S.tab=DT();LZ.dars=0;render()}else if(v==='re'){if(!(S.fans||[]).length)loadFans().then(()=>render(1));delete LZ.prof;if(S.stok!==me().stok){S.stok=me().stok;Object.keys(LZ).forEach(k=>delete LZ[k]);refresh()}}return}
  S.stok=me().stok;
  S.mounted=true;S.lastR=Date.now();
  const H=D.documentElement;H.classList.add('m6','m6on');for(const s of D.querySelectorAll('style'))s.media='not all';   // eski inline uslublar o‘chadi
  R=D.createElement('div');R.id='m6';R.className='noic';R.innerHTML='<header class="k-hdr"></header><main class="scr" tabindex="-1"></main><nav class="k-tab" aria-label="Asosiy bo‘limlar"></nav>';D.body.append(R);SCR=R.querySelector('.scr');
  S.mode=!SERT?'fan':m6mode(location.search,{tg:!!(tgw()&&!tgw().web),ap:typeof TGP!=='undefined'&&TGP&&TGP.ap,ls:LSG('rejim')});LSS('rejim',S.mode);
- if(v==='cls')S.tab=3;
+ if(v==='cls')S.tab=DT();
  const rt=route();if(rt==='stop')return;
  events();emOn();cyrOn();render();if(rt)setTimeout(rt,300);setTimeout(liteProbe,4000);
  try{const t=tgw();t&&t.setHeaderColor&&t.setHeaderColor('bg_color')}catch(e){}

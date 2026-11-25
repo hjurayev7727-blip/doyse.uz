@@ -631,7 +631,7 @@ body.k-certp{margin:0;background:var(--k-white);color:var(--k-ink)}
 .k-mode{flex-basis:100%;display:flex;gap:4px;margin-top:6px;padding:3px;border-radius:15px;background:var(--k-chip)}
 .k-mode button{flex:1;min-height:40px;border-radius:12px;text-align:center!important;font-weight:800;font-size:.8125rem;color:var(--k-mute)}
 .k-mode button[aria-checked="true"]{background:var(--k-card);color:var(--k-ink);box-shadow:0 1px 0 var(--k-sh-a2),0 6px 14px -8px var(--k-sh-a)}
-#m6>.scr{padding-top:calc(126px + env(safe-area-inset-top,0px))}
+#m6>.scr{padding-top:calc(78px + env(safe-area-inset-top,0px))}
 .sxl{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px}
 .sxl .tx{display:flex;flex-direction:column;flex:1;min-width:0}
 .ic.y{background:var(--k-brand-l)}.ic.o{background:var(--k-chip)}
@@ -849,3 +849,38 @@ html:not(.m6on) body::before{display:none}
 #m6 .y4cta{position:relative;overflow:hidden}.y4cta::after{content:"";position:absolute;top:0;bottom:0;left:-60px;width:40px;background:linear-gradient(90deg,transparent,var(--k-wh35),transparent);transform:skewX(-20deg);animation:y4sh 2.6s infinite}@keyframes y4sh{60%,100%{left:120%}}
 @media (prefers-reduced-motion:reduce){.y4float,.y4cta::after{animation:none}}
 #m6.lite .y4float,#m6.lite .y4cta::after{animation:none}
+
+/* 26.11 (egasi, v8): bitta qatorli sariq tepa, rejim oynasi, markazdagi «Yarat» */
+#m6 .k-hdr{background:var(--k-brand);flex-wrap:nowrap;gap:8px;padding:8px 10px}
+#m6 .k-hdr::before{display:none}
+.k-av{flex:none;width:38px;height:38px;border-radius:50%;background:var(--k-white);padding:2px}.k-av img{width:100%;height:100%;object-fit:contain}
+#m6 .k-md{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;text-align:left;color:var(--k-ink)}
+.k-md small{font-size:.75rem;font-weight:700;color:var(--k-brand-ink);max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.k-md b{font-family:var(--f-d);font-size:1.0625rem;display:flex;align-items:center;gap:4px;white-space:nowrap}.k-md i{font-style:normal;font-size:.75rem;background:var(--k-white);border-radius:7px;padding:1px 5px}
+#m6 .k-wal{flex:none;display:flex;align-items:center;gap:5px;background:var(--k-white);border-radius:20px;padding:4px 4px 4px 9px;font-weight:800;color:var(--k-ink);min-height:36px}
+.k-wal svg{width:18px;height:18px}.k-wal em{font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--k-red-d);color:var(--k-white);display:grid;place-items:center;font-weight:900}
+#m6 .k-hdr .bell{flex:none;background:var(--k-white)}
+.k-st{font-family:var(--f-d);font-size:1.25rem}
+#m6 .k-mo{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px;margin-top:8px;border-radius:18px;background:var(--k-bg);border:2px solid transparent;color:var(--k-ink)}
+.k-mo img,.k-mo>svg{width:40px;height:40px;object-fit:contain;flex:none}.k-mo span{flex:1;display:flex;flex-direction:column}.k-mo b{font-size:1.0625rem}.k-mo small{font-size:.8125rem;color:var(--k-mute);font-weight:600}
+.k-mo>i{width:22px;height:22px;border-radius:50%;border:2px solid var(--k-edge);flex:none}
+#m6 .k-mo.on,#m6 .k-mo[aria-checked="true"]{border-color:var(--k-brand);background:var(--k-brand-l)}.k-mo.on>i,.k-mo[aria-checked="true"]>i{border:7px solid var(--k-brand);background:var(--k-white)}
+#m6 .k-tab .k-mid{background:var(--k-red-d);color:var(--k-white);transform:translateY(-8px);border-radius:18px;box-shadow:0 4px 0 var(--k-live-d)}
+#m6 .k-tab .k-mid[aria-current="page"]{background:var(--k-red-d)}
+.k-mrow{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#m6 .k-mr{display:flex;align-items:center;gap:8px;text-align:left;color:var(--k-ink);min-width:0}.k-mr span{display:flex;flex-direction:column;min-width:0}.k-mr small{font-size:.75rem;color:var(--k-mute);font-weight:700}.k-mr b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* 26.11: «Yarat» generator */
+.y11gen{display:flex;flex-direction:column;gap:10px;background:var(--k-card);border:2px solid var(--k-brand);border-radius:20px;padding:14px}
+.y11h{font-family:var(--f-d);font-size:1.1875rem}
+.y11gen textarea.in{font:inherit;font-weight:600;width:100%;padding:11px 12px;border-radius:13px;border:1.5px solid var(--k-line);background:var(--k-bg);color:var(--k-ink);font-size:1rem}
+.y11src,.y11all{display:flex;flex-wrap:wrap;gap:6px}
+#m6 .y11s{font:inherit;font-size:.8125rem;font-weight:800;border-radius:12px;padding:7px 10px;background:var(--k-bg);color:var(--k-mute);border:1.5px solid var(--k-line);min-height:36px}
+#m6 .y11s.on{background:var(--k-brand-l);color:var(--k-ink);border-color:var(--k-brand)}#m6 .y11s:disabled{opacity:.55}
+#m6 .y4t.y11on{box-shadow:0 0 0 3px var(--k-brand),0 4px 0 var(--k-brand-d)}
+.y11l{list-style:none;background:var(--k-card);border-radius:18px;padding:0 12px}.y11l li{display:flex;align-items:center;gap:10px;min-height:54px;padding:6px 0}.y11l li+li{border-top:1px solid var(--k-line)}
+.y11l li>span{flex:1;display:flex;flex-direction:column;min-width:0}.y11l small{font-size:.8125rem;color:var(--k-mute);font-weight:600}.y11l .y11x b{text-decoration:line-through;color:var(--k-mute)}
+.y11l .tag{flex:none;font-weight:800;font-size:.75rem;background:var(--k-brand-l);border-radius:10px;padding:3px 8px}.y11l .tag.red{background:var(--k-red-l);color:var(--k-red-d)}
+#m6 .y11rm{flex:none;width:34px;height:34px;border-radius:10px;background:var(--k-bg);font-weight:900;color:var(--k-mute)}
+.stp4{display:flex;justify-content:space-between}.stp4 span{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:.75rem;font-weight:800;color:var(--k-mute)}.stp4 i{width:30px;height:30px;border-radius:50%;background:var(--k-card);display:grid;place-items:center;font-style:normal}.stp4 .ok i{background:var(--k-brand-l)}.stp4 .on i{background:var(--k-brand)}
+#k-y8 input.in{font:inherit;font-weight:800;width:100%;padding:10px 12px;border-radius:12px;border:1.5px solid var(--k-line);margin:6px 0}

@@ -722,7 +722,7 @@ export const PUBLIC_SAYT3 = {
 
   // ---- o'yin yaratish ----
   async 'web.ug.save'(S, b) {
-    const s = await who(S, b.token);
+    const s = await webWho(S, b);
     if (!s) return { err: 'auth' };
     const g = ugValid(b.g);
     if (g.err) return g;
@@ -765,7 +765,7 @@ export const PUBLIC_SAYT3 = {
     return { ok: 1, id, st };
   },
   async 'web.ug.mine'(S, b) {
-    const s = await who(S, b.token);
+    const s = await webWho(S, b);
     if (!s) return { err: 'auth' };
     const L = (await S.get('ugl_' + s.tg)) || [];
     await S.load(L.map(id => 'ug_' + id));

@@ -22,11 +22,16 @@ const window = {
     E: s => String(s ?? '').replace(/[&<>"]/g, c => '&#' + c.charCodeAt(0) + ';'),
     ic: () => '', toast: t => assert.fail('toast: ' + t), over: (_t, h) => { html = h; }, closeOver() {},
     call: async a => R[a] || { err: 'x' }, busy: async (_e, f) => f(), errT: r => r.err, share() {}, botU: () => 'https://t.me/bot',
-    paySheet() {}, qrSvg: () => '<svg></svg>', R: () => ({ querySelector: s => (s === '.y4stage' ? null : el) }), A,
+    paySheet() {},
+    pro: () => false,
+    openL() {},
+    sheet() {},
+    closeSheet() {}, qrSvg: () => '<svg></svg>', R: () => ({ querySelector: s => (s === '.y4stage' ? null : el) }), A,
   },
 };
 vm.runInNewContext(fs.readFileSync(new URL('./src/m6y.js', import.meta.url), 'utf8'), { window, document: {}, setInterval: () => 0, clearInterval() {} });
-assert.equal((window.m6yGrid().match(/data-a="y(8|9|10)/g) || []).length, 11);
+assert.equal(['m6yHome', 'm6yGrid', 'm6yMashq', 'm6yProfil'].map(f => window[f]()).join('').match(/data-a="y(8|9|10)/g).length, 12);
+assert.ok(window.m6yYarat().includes('y11go') && window.m6yYarat().includes('Hamma turlar'));
 const want = { y8kz: 'Boshlash', y8prog: '73% · A', y8pas: '&#60;b&#62;Ali', y8liga: '240 XP', y8qonun: 'O‘zgarish', y8huj: 'Ariza', y8sud: 'Himoyachi', y8ustoz: 'Men AI ustozman' };
 R['web.ai.ask'] = { ok: 1, answer: 'Sinov javobi', m: 'JK 37-modda', next: '', left: 9 };
 for (const [a, w] of Object.entries(want)) {

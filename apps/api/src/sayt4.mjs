@@ -4,7 +4,8 @@
 import { tgOf } from './hamyon.mjs';
 import { whoAuth } from './premium.mjs';
 import Anthropic from '@anthropic-ai/sdk';
-import { who, oyinGet, oyinList, topics } from './sayt.mjs';
+import { who, webWho, oyinGet, oyinList, topics } from './sayt.mjs';
+import { coinSpend, giveCoins } from './v33.mjs';
 import { getUser } from './tg.mjs';
 import { issueToken, siteAdmin } from './auth.mjs';
 import { enqueue } from './outbox.mjs';
@@ -307,6 +308,7 @@ function toEditor(type, d) {
   return { pairs: it.map(x => [x.a, x.b]), pm: it.map(x => x.m || '') };
 }
 
+export const UG_COIN = 300; // 26.11: Mini App «Yarat» — Premium/ustoz bo'lmaganlar uchun AI o'yin narxi
 export const PUBLIC_SAYT4 = {
   // 129: admin — faqat admin Telegram akkaunti (tg_user r='t') bilan kirgan sayt sessiyasi
   // xavfsizlik: sayt sessiyasi yetarli emas — har kirishda botga 6 xonali kod (5 daqiqa, 5 urinish), token 12 soat (TOKEN_TTL)
@@ -459,13 +461,15 @@ export const PUBLIC_SAYT4 = {
   },
   // 111/133–136: AI bilan o'yin. Creator yoki Premium; oylik byudjet; JK moddalari lex.uz matni bilan tekshiriladi
   async 'web.ug.ai'(S, b) {
-    const s = await who(S, b.token);
+    const s = await webWho(S, b); // 26.11: Mini App «Yarat» tabi ham (stok)
     if (!s) return { err: 'auth' };
     const env = S.env || {};
     if (env.AI_ON !== '1' || (!env.ANTHROPIC_API_KEY && !(env.AI_MOCK === '1' && env.APP_URL !== 'https://doyse.uz')))
       return { err: 'off' };
     const ust = (await ugTeacher(S, s.tg)) ? null : await ustOpen(S, s.tg);
-    if (!ust && !(await ugTeacher(S, s.tg)) && !(await ugPremium(S, s.tg))) return { err: 'prem' };
+    // 26.11 (egasi poll): ustoz/Premium — avvalgidek; qolganlar — har yaratish UG_COIN tanga (AI xato bersa qaytariladi)
+    const payPk = !ust && !(await ugTeacher(S, s.tg)) && !(await ugPremium(S, s.tg)) ? s.pk : null;
+    if (payPk === undefined) return { err: 'prem' }; // sayt sessiyasida pk yo'q — avvalgidek Premium so'raladi
     const uk = 'aiu_' + month() + '_' + s.tg; // ochiq ustoz: oyiga LIM.ai ta (VIP — cheksiz); universitet ustozi va Premium — avvalgidek
     if (ust && !ust.vip && ((await S.get(uk)) || 0) >= LIM.ai) return { err: 'month', lim: LIM.ai };
     const type = String(b.type || '');
@@ -492,7 +496,12 @@ export const PUBLIC_SAYT4 = {
       }
       return { err: 'budget' };
     }
-    if (!(await rl(S, 'aib:' + s.tg, 1, 20)) || !(await rl(S, 'aid:' + s.tg, 10, 86400))) return { err: 'limit' }; // atomik: 20 s da 1 ta, kuniga 10 ta
+    if (payPk && !(await coinSpend(S, payPk, UG_COIN)).ok) return { err: 'coins', need: UG_COIN };
+    const back = async e => {
+      if (payPk) await giveCoins(S, payPk, UG_COIN);
+      return { err: e };
+    };
+    if (!(await rl(S, 'aib:' + s.tg, 1, 20)) || !(await rl(S, 'aid:' + s.tg, 10, 86400))) return back('limit'); // atomik: 20 s da 1 ta, kuniga 10 ta
     const n = Math.max(3, Math.min(Number(b.n) || 8, 15)),
       k = KIND[type];
     const sys =
@@ -510,9 +519,9 @@ export const PUBLIC_SAYT4 = {
     try {
       gen = await ask(env, sys, user, schemaOf(k));
     } catch (e) {
-      return { err: String(e.message) === 'refusal' ? 'refusal' : 'ai' };
+      return back(String(e.message) === 'refusal' ? 'refusal' : 'ai');
     }
-    if (!gen.data) return { err: 'ai' };
+    if (!gen.data) return back('ai');
     if (ust && !ust.vip) await S.set(uk, ((await S.get(uk)) || 0) + 1);
     let usd = cost(gen.usage);
     // Lex.uz tekshiruvi (136): JK moddasi ko'rsatilgan elementlar rasmiy matn (lex.uz dan olingan jk_data) bilan qayta tekshiriladi

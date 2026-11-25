@@ -14,19 +14,20 @@ const note=t=>'<span class="sm">'+t+'</span>';
 const load=async(title,a,o)=>{open(title,'<div class="skel" aria-hidden="true"></div>');const r=await call(a,o||{},12000);if(bad(r)){closeOver('y8');return null}return q$('#k-y8')?r:null};
 
 /* 26.11 (egasi tasdiqlagan namuna v4): sahna banneri, kazus bloki, 3 ustunli 3D kartalar */
-const G=[['Musobaqa',[['y10home','r17/n-q100','Vazifalar'],['y8liga','r17/n-top3','OTM ligasi'],['y9chat','img/sz-yor','Chat']]],
- ['O‘rganish',[['y8ustoz','img/dz-salom','AI ustoz'],['y8sud','img/ty-ev','Sud zali'],['y8qonun','img/ty-mc','Qonun'],['y8prog','img/ty-sort','Prognoz'],['y8huj','img/ty-multi','Hujjat'],['y8pas','img/sz-ust','Pasport']]]];
+/* 26.11 (egasi, v8): featurelar ma'nosi bo'yicha — Bosh: sovrin + kazus; Mashq: AI mashg'ulotlar; DOYSE: musobaqa; Profil: pasport, prognoz */
 const pic=(f,c)=>'<img src="'+f+'.webp" alt="" loading="lazy"'+(c?' class="'+c+'"':'')+'>';
 const tile=x=>'<button type="button" class="y4t" data-a="'+x[0]+'">'+pic(x[1])+'<b>'+x[2]+'</b></button>';
+const grid=L=>'<div class="y4grid">'+L.map(tile).join('')+'</div>';
 // bosh sovrin — faqat admin kiritgan bo'lsa; yo'q bo'lsa banner «Sovg'alar»
 let PZ=null,pzT=0;
 const stageIn=()=>{const g=PZ&&PZ.items.find(x=>x.grand),m=PZ&&PZ.season&&PZ.season.top.findIndex(x=>x.me);
- return pic('r17/b-musobaqa','bg')+'<span class="y4cap">'+(g?'<em>Bosh sovrin</em><b>'+E(g.n)+'</b>'+(m>=0?'<small>Siz '+(m+1)+'-o‘rindasiz</small>':''):'<b>Sovg‘alar</b><small>Yutuq balli yig‘ing</small>')+'</span>'};
+ return pic('r17/b-musobaqa','bg')+'<span class="y4cap">'+(g?'<em>Bosh sovrin</em><b>'+E(g.n)+'</b>'+(m>=0?'<small>Siz '+(m+1)+'-o‘rindasiz</small>':''):'<b>Sovg‘alar</b><small>Mavsum poygasida qatnashing</small>')+'</span>'};
 async function pzLoad(){if(Date.now()-pzT<60e3)return;pzT=Date.now();const r=await call('y9.shop',{},12000);if(r&&r.ok){PZ=r;const e=K.R().querySelector('.y4stage');if(e)e.innerHTML=stageIn()}}
-W.m6yGrid=()=>{if(K.R&&K.R())pzLoad();return '<button type="button" class="y4stage" data-a="y9shop">'+stageIn()+'</button>'+
- '<button type="button" class="y4day" data-a="y8kz"><span><small>BUGUNGI KAZUS</small><b>60 soniya</b><i>▶ Yechish</i></span>'+pic('img/dz-yozadi','y4float')+'</button>'+
- G.map(g=>'<div class="h2">'+g[0]+'</div><div class="y4grid">'+g[1].map(tile).join('')+'</div>').join('')};
-W.m6yHome=()=>'<button type="button" class="cd y8t" data-a="y8kz">'+ic('clock')+'<b>Kunlik kazus · 60 soniya</b><span class="sm">Hammaga bitta kazus — bugun yeching va natijani ulashing</span></button>';
+W.m6yHome=()=>{if(K.R&&K.R())pzLoad();return '<button type="button" class="y4stage" data-a="y9shop">'+stageIn()+'</button>'+
+ '<button type="button" class="y4day" data-a="y8kz"><span><small>BUGUNGI KAZUS</small><b>60 soniya</b><i>▶ Yechish</i></span>'+pic('img/dz-yozadi','y4float')+'</button>'};
+W.m6yGrid=()=>'<div class="h2">Musobaqa</div>'+grid([['y9shop','r17/d-fr_oltin','Sovg‘alar'],['y10home','r17/n-q100','Vazifalar'],['y8liga','r17/n-top3','OTM ligasi'],['y9chat','img/sz-yor','Chat']]);
+W.m6yMashq=()=>'<div class="h2">AI mashg‘ulotlar</div>'+grid([['y8sud','img/ty-ev','Sud zali'],['y8huj','img/ty-multi','Hujjat'],['y8qonun','img/ty-mc','Qonun']]);
+W.m6yProfil=()=>grid([['y8pas','img/sz-ust','Pasport'],['y8prog','img/ty-sort','Prognoz'],['y9gift','r17/n-ref','Tanga sovg‘a']]);
 
 /* 1. kazus */
 let tm=0,KZ=null;
@@ -171,4 +172,51 @@ function taskDraw(r){const P=r.pass,g=r.goal;
 A.y10home=async()=>{const r=await load('Vazifalar','y10.home');if(r)taskDraw(r)};
 A.y10c=e=>busy(e,async()=>{const r=await call('y10.claim',{id:e.dataset.id},12000);if(!bad9(r)){taskDraw(r);toast('+'+r.got+' tanga')}});
 A.y10prem=()=>paySheet('Mavsum yo‘lining ikkinchi qatori — Premium va VIP uchun.');
+/* 12. «Yarat» — bilim va o'yin generatori (26.11, egasi 8-poll). Server: web.ug.ai / web.ug.save / web.ug.mine (stok bilan).
+   Ustoz va Premium — avvalgidek; qolganlar har yaratishga 300 tanga (AI xato bersa qaytadi). O'yin doyse.uz/#/u/<id> da o'ynaladi. */
+const UGT=[['quiz','Quiz','img/ty-mc'],['millioner','Millioner','img/ty-num'],['juft','Juftlash','img/ty-tf'],['tasnif','Tasnif','img/ty-sort'],['kross','Krossvord','img/ty-multi'],['gildirak','G‘ildirak','img/ty-mix'],
+ ['tf','To‘g‘ri / noto‘g‘ri'],['xotira','Xotira'],['tartib','Tartib'],['bosh','Bo‘sh joy'],['anagram','Anagramma'],['soz','So‘z topish'],['guruh','Guruhlash'],['norma','Norma'],['katak','Katak'],['quti','Sirli quti'],['omad','Omad'],['bahs','Bahs']];
+const UGN=Object.fromEntries(UGT.map(x=>[x[0],x[1]]));
+const YR={src:'free',type:'quiz',res:null,mine:null,busy:0};
+const UERR9={coins:'Tanga yetmaydi: 300 tanga kerak.',prem:'Bu turdan foydalanish uchun Premium kerak.',month:'Bu oy uchun bepul yaratishlar tugadi.',limit:'Bugungi limit tugadi yoki juda tez — birozdan keyin.',budget:'AI oylik byudjeti tugadi.',off:'AI hozircha o‘chiq.',src:'Mavzu yoki matnni to‘liqroq yozing.',type:'Bu tur hozir ishlamaydi.',refusal:'Bu mavzuga o‘yin yaratilmadi.',ai:'AI javob bermadi — qayta urinib ko‘ring. Tanga qaytarildi.',items:'Juda kam savol qoldi — kamida 3–4 tasini saqlang.',title:'Nom juda qisqa.'};
+const yErr=r=>{const e=r&&(r.e||r.err);toast(UERR9[e]||errT(r));if(e==='coins')A.coinplus&&A.coinplus()};
+const srcBtn=(k,t,off)=>'<button type="button" class="y11s'+(YR.src===k?' on':'')+'"'+(off?' disabled':' data-a="y11src" data-k="'+k+'"')+'>'+t+'</button>';
+W.m6yYarat=()=>{const typ=x=>'<button type="button" class="y4t'+(YR.type===x[0]?' y11on':'')+'" data-a="y11type" data-k="'+x[0]+'">'+pic(x[2])+'<b>'+x[1]+'</b></button>';
+ return '<div class="y11gen"><b class="y11h">Nimani o‘rganamiz?</b>'+
+  '<textarea class="in" id="y11q" rows="'+(YR.src==='text'?6:2)+'" maxlength="'+(YR.src==='text'?12000:200)+'" placeholder="'+(YR.src==='text'?'Konspekt yoki matnni shu yerga qo‘ying':'Mavzu yozing: zaruriy mudofaa…')+'"></textarea>'+
+  '<div class="y11src">'+srcBtn('free','✍ Mavzu')+srcBtn('text','📄 Matn')+srcBtn('pdf','📎 PDF (tez orada)',1)+srcBtn('bank','📚 Bazadan (tez orada)',1)+'</div>'+
+  '<button type="button" class="btn yl" data-a="y11go">✨ '+E(UGN[YR.type])+' yaratish'+(K.pro()?'':' · 300 tanga')+'</button>'+
+  '<span class="sm" style="text-align:center">'+(K.pro()?'Premium: yaratish tangasiz':'Premium va ustozlar uchun tangasiz')+' · savollar lex.uz bilan tekshiriladi</span></div>'+
+  '<div class="h2">O‘yin turi</div><div class="y4grid">'+UGT.slice(0,6).map(typ).join('')+'</div>'+
+  '<button type="button" class="btn wh" data-a="y11all">Hamma turlar ('+UGT.length+')</button>'+
+  '<div class="h2">Mening o‘yinlarim</div><div id="y11mine">'+mineHtml()+'</div>'};
+function mineHtml(){const L=YR.mine;if(!L)return '<div class="skel" aria-hidden="true"></div>';
+ if(!L.length)return card(note('Hali o‘yin yo‘q — yuqorida birinchisini yarating.'));
+ return '<ul class="y11l">'+L.slice(0,20).map(g=>'<li><span><b>'+E(g.title)+'</b><small>'+E(UGN[g.type]||g.type)+(g.p?' · '+g.p+' marta':'')+'</small></span><button type="button" class="y4price" data-a="y11play" data-id="'+E(g.id)+'">▶</button></li>').join('')+'</ul>'}
+W.m6yYaratOn=async()=>{if(YR.mine)return;const r=await call('web.ug.mine',{},12000);YR.mine=r&&r.ok?r.list:[];const e=q$('#y11mine');if(e)e.innerHTML=mineHtml()};
+const rerender=()=>A.tab({dataset:{tab:3}});
+A.y11src=e=>{YR.src=e.dataset.k;rerender()};
+A.y11type=e=>{YR.type=e.dataset.k;rerender()};
+A.y11all=()=>{K.sheet('<b class="k-st">O‘yin turi</b><div class="y11all">'+UGT.map(x=>'<button type="button" class="y11s'+(YR.type===x[0]?' on':'')+'" data-a="y11pick" data-k="'+x[0]+'">'+x[1]+'</button>').join('')+'</div>')};
+A.y11pick=e=>{YR.type=e.dataset.k;K.closeSheet();rerender()};
+A.y11play=e=>K.openL('https://doyse.uz/#/u/'+e.dataset.id);
+const itemsOf=r=>r.items?r.items.map(x=>x.q||x.t||x.w||''):(r.pairs||[]).map(p=>p[0]+' — '+p[1]);
+function resDraw(){const r=YR.res,L=itemsOf(r),ch=r.checks||{};
+ set('<div class="stp4">'+[['✓','Manba'],['✓','Tur'],['3','Tekshiruv'],['4','Tayyor']].map((x,i)=>'<span class="'+(i<2?'ok':i===2?'on':'')+'"><i>'+x[0]+'</i>'+x[1]+'</span>').join('')+'</div>'+
+  card('<small>'+E(UGN[YR.type])+' · '+L.length+' ta</small><input class="in" id="y11t" maxlength="80" value="'+E(r.title||'')+'">'+note('Har savolni ko‘rib chiqing: noto‘g‘risini ✕ bilan olib tashlang.'))+
+  '<ul class="y11l">'+L.map((t,i)=>{const c=ch[i],st=c?c.ok===1?'<span class="tag">lex.uz ✓</span>':c.ok===0?'<span class="tag red">zid</span>':'<span class="tag">tekshiring</span>':'';
+   return '<li class="'+(r.rm&&r.rm[i]?'y11x':'')+'"><span><b>'+E(t)+'</b>'+(c&&c.ok!==1&&c.why?'<small>'+E(c.why)+'</small>':'')+'</span>'+st+'<button type="button" class="y11rm" data-a="y11rm" data-i="'+i+'" aria-label="Olib tashlash">✕</button></li>'}).join('')+'</ul>'+
+  btn('y11save','Saqlash va ulashish'))}
+A.y11go=e=>busy(e,async()=>{const q=(q$('#y11q')||{}).value||'';if(q.trim().length<3)return toast(UERR9.src);
+ e.textContent='Yaratilmoqda… (30–60 soniya)';const o={type:YR.type,src:YR.src,n:8};if(YR.src==='text')o.text=q;else o.topic=q;
+ const r=await call('web.ug.ai',o,120000);e.textContent='✨ Yaratish';if(!r||!r.ok)return yErr(r);
+ // AI zid deb topganlari oldindan belgilanadi — muallif qaytarishi mumkin
+ r.rm={};Object.keys(r.checks||{}).forEach(i=>{if(r.checks[i].ok===0)r.rm[i]=1});YR.res=r;open('Yangi o‘yin','');resDraw()});
+A.y11rm=e=>{const r=YR.res;if(!r)return;const i=+e.dataset.i;r.rm[i]=r.rm[i]?0:1;resDraw()};
+A.y11save=e=>busy(e,async()=>{const r=YR.res,keep=(x,i)=>!r.rm[i],g={type:YR.type,title:((q$('#y11t')||{}).value||r.title||'').trim(),set:{}};
+ if(r.items)g.items=r.items.filter(keep);if(r.cats)g.cats=r.cats;if(r.pairs)g.pairs=r.pairs.filter(keep);
+ const s=await call('web.ug.save',{g},15000);if(!s||!s.ok)return yErr(s);
+ const url='https://doyse.uz/#/u/'+s.id;YR.mine=null;
+ set(card('<div class="y8big">Tayyor!</div>'+note(E(g.title)+' · '+((g.items||g.pairs).length)+' ta savol'))+btn('y11play','▶ O‘ynash','yl',' data-id="'+E(s.id)+'"')+btn('y11sh','Do‘stlarga ulashish','wh',' data-u="'+E(url)+'" data-t="'+E(g.title)+'"')+note('Jonli seminarda o‘ynatish: doyse.uz → Studiya → O‘yinlarim.'))});
+A.y11sh=e=>share(e.dataset.u,'DOYSE o‘yini: '+e.dataset.t);
 })();
