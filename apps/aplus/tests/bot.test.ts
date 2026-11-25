@@ -183,6 +183,8 @@ describe("createBotApi", () => {
     expect(new BotApiError("sendMessage", 403, "Forbidden: bot was blocked by the user").isBlocked).toBe(true);
     expect(new BotApiError("sendMessage", 400, "Bad Request: chat not found").isBlocked).toBe(true);
     expect(new BotApiError("sendMessage", 500, "x").isBlocked).toBe(false);
+    expect(new BotApiError("answerInlineQuery", 400, "Bad Request: query is too old and response timeout expired or query ID is invalid").isStale).toBe(true);
+    expect(new BotApiError("sendMessage", 400, "Bad Request: chat not found").isStale).toBe(false);
   });
   it("esc", () => expect(esc("<a & b>")).toBe("&lt;a &amp; b&gt;"));
 });

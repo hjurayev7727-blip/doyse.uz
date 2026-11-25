@@ -1,15 +1,14 @@
 <!DOCTYPE html>
-<html lang="uz" class="x xt" data-theme="light">
+<html lang="uz" class="m6" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>DOYSE</title>
-<script>/* 16.11 Mini App v6: yangi interfeys (m6.js). «Eski ko‘rinish» 24.11 yopildi (m6_old eski belgisi o‘chiriladi). room/duel/cert/hub/prem/paid havolalarini m6 o‘zi o‘qiydi (m6route);
-   24.11: duel, sertifikat (?cert=…&print=1 ham) va uyga vazifa/maqsad hub’lari m6 da. Faqat jonli seminar xonasi (?room=) — m6 sahifani «eski=1» bilan qayta ochadi (docs/ESKI-YOPISH.md). */
-window.M6=(function(){try{localStorage.removeItem("m6_old")}catch(e){}return !/[?&](dk|eski)=/.test(location.search)})();if(window.M6)document.documentElement.className="m6"</script>
+<script>/* Mini App = m6 (m6.js). 25.11 tozalash: eski interfeys («eski» havola zaxirasi, v33 qatlamlari) olib tashlandi — docs/ESKI-YOPISH.md. */
+window.M6=true;try{localStorage.removeItem("m6_old")}catch(e){}</script>
 <link rel="manifest" href="manifest.json">
 <!-- v6 X: shriftlar o‘zimizda (site/fonts, woff2, lotin + kirill) — Google Fonts so‘rovi yo‘q -->
-<script>document.write(M6?'<link rel="preload" href="fonts/bricolage-latin.woff2?v=1" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/golos-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>':'<link rel="preload" href="fonts/manrope-latin.woff2?v=1" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/bricolage-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>')</script>   <!-- 16.11: m6 — o‘z shriftlari (Manrope m6 da ishlatilmaydi); eski ko‘rinish — Manrope + Bricolage -->
+<link rel="preload" href="fonts/bricolage-latin.woff2?v=1" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/golos-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png?v=2">
@@ -42,8 +41,6 @@ h1,h2{letter-spacing:.5px}
 .netdot{width:9px;height:9px;border-radius:99px;background:var(--ok);transition:.3s}
 #introW{position:fixed;inset:0;z-index:95;background:color-mix(in srgb,var(--c-text) 47%,transparent);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;padding:22px}
 #introCard{width:min(430px,94vw);text-align:center;background:var(--glass);border:1px solid var(--line);border-radius:26px;padding:30px 24px}
-#editW{position:fixed;inset:0;z-index:96;background:color-mix(in srgb,var(--c-text) 47%,transparent);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;padding:20px}
-#editCard{width:min(420px,94vw);background:var(--glass);border:1px solid var(--line);border-radius:24px;padding:24px}
 #netbar{position:fixed;left:0;right:0;top:0;z-index:90;background:linear-gradient(90deg,var(--c-danger),var(--c-danger));color:var(--c-primary-ink);
  font-size:13px;font-weight:700;text-align:center;padding:9px 14px;line-height:1.35;
  transform:translateY(-100%);transition:.25s;pointer-events:none}
@@ -53,54 +50,27 @@ h1,h2{letter-spacing:.5px}
 .joker{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:9px 16px;border-radius:12px;background:color-mix(in srgb,var(--c-primary) 10%,transparent);border:1px solid color-mix(in srgb,var(--c-primary) 40%,transparent);color:var(--cyan);font-weight:800;font-size:13px;cursor:pointer}
 .joker:disabled{opacity:.35}
 .opt.gone{opacity:.25;pointer-events:none}
-.meRow{background:color-mix(in srgb,var(--c-brand) 12%,transparent)!important;border-radius:10px}
 /* onboarding */
 #onb{padding:40px 22px}
 #onb .big{font-size:34px;font-weight:900;letter-spacing:8px;color:var(--gold);text-align:center;margin:30px 0 6px}
 #onb .sub{text-align:center;color:var(--dim);font-size:14px;margin-bottom:28px}
-.field{margin:14px 0}
-.field input{width:100%;background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:15px;font-size:17px;color:var(--txt);outline:none}
 .pills{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 .pill{padding:11px 20px;border-radius:999px;background:var(--glass);border:1px solid var(--line);font-size:15px;font-weight:700;cursor:pointer;transition:.15s}
 .pill.on{background:var(--gold);color:var(--c-brand-ink);border-color:var(--gold)}
 /* path */
 #path{padding:8px 18px 20px;position:relative}
-.mnode{display:flex;align-items:center;gap:14px;margin:10px 0;position:relative}
-.mnode .rail{position:absolute;left:31px;top:-26px;width:2px;height:26px;background:linear-gradient(var(--line),transparent);z-index:0}
-.mnode:nth-child(even){flex-direction:row-reverse}
-.mnode:nth-child(even) .rail{left:auto;right:31px}
-.folder{width:64px;height:64px;min-width:64px;border-radius:20px;display:flex;align-items:center;justify-content:center;font-size:28px;position:relative;z-index:1;border:1px solid var(--line);background:var(--glass);transition:.2s}
-.mnode.lock .folder{filter:grayscale(1);opacity:.45}
-.mnode.cur .folder{background:linear-gradient(135deg,color-mix(in srgb,var(--c-brand) 28%,transparent),color-mix(in srgb,var(--c-brand) 8%,transparent));border-color:var(--gold);box-shadow:0 0 0 0 color-mix(in srgb,var(--c-brand) 50%,transparent);animation:pulse 1.8s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--c-brand) 45%,transparent)}70%{box-shadow:0 0 0 14px color-mix(in srgb,var(--c-brand) 0%,transparent)}100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--c-brand) 0%,transparent)}}
-.mnode .mi{flex:1;padding:10px 14px}
-.mnode .num{font-size:11px;color:var(--dim);letter-spacing:2px;font-weight:800}
-.mnode .nm{font-size:17px;font-weight:900;letter-spacing:1px}
-.mnode .stars{font-size:13px;color:var(--gold);letter-spacing:2px;margin-top:2px;min-height:16px}
-.mnode.lock .mi{opacity:.4}
 /* sheet */
 #sheet{position:fixed;inset:0;background:color-mix(in srgb,var(--c-text) 36%,transparent);z-index:40;display:flex;align-items:flex-end;justify-content:center;opacity:0;pointer-events:none;transition:.25s}
 #sheet.on{opacity:1;pointer-events:auto}
-#sheetIn{width:100%;max-width:520px;background:var(--c-surface-2);border:1px solid var(--line);border-radius:28px 28px 0 0;padding:22px;transform:translateY(40px);transition:.25s;max-height:82vh;overflow:auto}
-#sheet.on #sheetIn{transform:none}
-.stgrow{display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:16px;background:var(--glass);border:1px solid var(--line);margin:8px 0;cursor:pointer}
-.stgrow.lock{opacity:.4;pointer-events:none}.stgrow.prem{opacity:.75;border-style:dashed}
-.stgrow .ic{font-size:22px;width:34px;text-align:center}
-.stgrow .t{flex:1;font-weight:800;font-size:15px}
-.stgrow .st{font-size:13px;color:var(--gold);letter-spacing:1px}
 /* play */
 #play{padding:14px 18px}
-#phead{display:flex;align-items:center;gap:10px;margin-bottom:10px}
-#lives{font-size:18px;letter-spacing:2px}
 #combo{font-size:13px;font-weight:900;color:var(--cyan);min-width:44px;text-align:center}
 #combo.hot{color:var(--gold);animation:pop .3s}
 @keyframes pop{50%{transform:scale(1.5)}}
-#pbar{flex:1;height:8px;border-radius:99px;background:var(--glass);overflow:hidden}
-#pbarIn{height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--gold));border-radius:99px;transition:.3s}
 #tmr{width:46px;height:46px;min-width:46px;position:relative}
 #tmr svg{transform:rotate(-90deg)}
 #tmr .tt{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:14px}
-#qcard{padding:20px;margin-bottom:12px;animation:slideIn .25s}
 @keyframes slideIn{from{opacity:0;transform:translateX(24px)}to{opacity:1}}
 #qtxt{font-size:17.5px;font-weight:700;line-height:1.45}
 #qtag{font-size:11px;letter-spacing:2px;color:var(--dim);font-weight:800;margin-bottom:8px}
@@ -109,7 +79,6 @@ h1,h2{letter-spacing:.5px}
 @media(max-width:820px){
  .opt{padding:20px 18px;font-size:17.5px;margin:12px 0;border-radius:18px;min-height:62px}
  .btn{padding:16px 24px;font-size:17px}
- #nav .nbt{padding:10px 6px}
 }
 .opt.sel{border-color:var(--cyan);background:color-mix(in srgb,var(--c-primary) 18%,transparent);box-shadow:inset 0 0 0 2px var(--cyan);font-weight:800}
 .opt.sel::after{content:'✓';position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--cyan);font-weight:900;font-size:20px}
@@ -122,33 +91,19 @@ h1,h2{letter-spacing:.5px}
 #izoh.g{background:color-mix(in srgb,var(--c-ok) 8%,transparent);border-color:color-mix(in srgb,var(--c-ok) 35%,transparent)}
 #izoh b{color:var(--gold)}
 @keyframes slideUp{from{opacity:0;transform:translateY(14px)}to{opacity:1}}
-#xpfly{position:fixed;font-weight:900;color:var(--gold);font-size:22px;z-index:60;pointer-events:none;animation:fly 1s forwards}
 @keyframes fly{to{transform:translateY(-70px);opacity:0}}
-.fab{padding:16px;border-radius:18px;background:color-mix(in srgb,var(--c-brand) 7%,transparent);border:1px solid color-mix(in srgb,var(--c-brand) 30%,transparent);font-size:14.5px;line-height:1.55;margin-bottom:12px}
-.fab .ft{font-weight:900;letter-spacing:2px;color:var(--gold);font-size:12px;margin-bottom:6px}
 /* result */
 #res{padding:40px 22px;text-align:center}
 #res .stars3{font-size:44px;letter-spacing:8px;margin:18px 0}
-#res .xpbig{font-size:40px;font-weight:900;color:var(--gold)}
-#res .lbl{color:var(--dim);font-size:13px;letter-spacing:2px}
 /* nav */
 #nav{position:fixed;bottom:0;left:0;right:0;z-index:30;display:flex;justify-content:center}
 #navIn{display:flex;gap:4px;width:100%;max-width:520px;background:color-mix(in srgb,var(--c-text) 46%,transparent);border-top:1px solid var(--line);backdrop-filter:blur(16px);padding:8px 6px calc(8px + env(safe-area-inset-bottom))}
-.nbt{flex:1;text-align:center;padding:7px 2px;border-radius:14px;cursor:pointer;color:var(--dim);font-size:10.5px;font-weight:800;letter-spacing:.4px}
-.nbt .i{font-size:21px;display:block;margin-bottom:2px}
-.nbt.on{color:var(--gold);background:var(--glass)}
 .badge{display:inline-block;min-width:18px;padding:1px 5px;border-radius:99px;background:var(--bad);color:var(--c-primary-ink);font-size:10px;font-weight:900;margin-left:3px}
 /* sections */
 .sec{padding:10px 18px}
 .card{padding:16px;margin:10px 0}
-.rowline{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
-.rowline:last-child{border-bottom:none}
 .bar{height:8px;border-radius:99px;background:var(--glass2);overflow:hidden;flex:1}
-.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--cyan),var(--gold));border-radius:99px}
-/* class mode */
-#cls .bigopt{font-size:19px;padding:22px;font-weight:800}
-#clsWait{text-align:center;padding:50px 20px;color:var(--dim)}
-.dotp{display:inline-block;animation:blink 1.2s infinite}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--cyan),var(--gold));border-radius:99px}/* class mode */
 @keyframes blink{50%{opacity:.2}}
 /* confetti */
 .cf{position:fixed;top:-12px;z-index:70;font-size:16px;animation:cfall linear forwards;pointer-events:none}
@@ -191,14 +146,6 @@ option{background:var(--c-surface-2)}
 .gauge{height:14px;border-radius:99px;background:var(--glass2);overflow:hidden;position:relative;margin:10px 0 4px}
 .gauge i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--bad),var(--gold),var(--ok));transition:1s}
 .gauge .mk{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--c-surface);opacity:.7}
-.recap{font-size:14px;line-height:1.6;padding-left:2px}
-.recap div::before{content:'▸ ';color:var(--gold)}
-.suspect{display:flex;align-items:center;gap:12px}
-.suspect .av{width:42px;height:42px;min-width:42px;border-radius:12px;background:var(--glass2);display:flex;align-items:center;justify-content:center;font-weight:900;color:var(--gold)}
-.stepbar{display:flex;gap:6px;margin:6px 0 12px}
-.stepbar span{flex:1;height:6px;border-radius:99px;background:var(--glass2)}
-.stepbar span.on{background:var(--gold)}.stepbar span.done{background:var(--ok)}
-
 /* ===== DOYSE sayqal v6l — mavjud uslub ustidan (cascade override) ===== */
 :root{--gold:var(--c-brand-text);--gold2:var(--c-brand);--cyan:var(--c-brand-text);--ok:var(--c-ok);--bad:var(--c-danger);--txt:var(--c-text);--dim:var(--c-muted)}
 body{background:var(--c-surface-2)}
@@ -215,7 +162,6 @@ body::before{background:radial-gradient(1080px 600px at 84% -12%,color-mix(in sr
 .pill{transition:.15s}.pill:hover{border-color:color-mix(in srgb,var(--c-brand) 50%,transparent);transform:translateY(-1px)}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes glowp{0%,100%{filter:brightness(1)}50%{filter:brightness(1.14)}}
-
 /* --- talaba:kirish, tanlov, natija, hujjat sayqali --- */
 #onb .big{text-shadow:0 0 26px color-mix(in srgb,var(--c-brand) 45%,transparent);animation:rise .5s}
 #onb .pill,.pills .pill{padding:12px 22px}
@@ -225,13 +171,9 @@ body::before{background:radial-gradient(1080px 600px at 84% -12%,color-mix(in sr
 .opt.ok{background:linear-gradient(135deg,color-mix(in srgb,var(--c-ok) 24%,transparent),color-mix(in srgb,var(--c-ok) 8%,transparent))!important;box-shadow:0 10px 26px color-mix(in srgb,var(--c-ok) 24%,transparent)}
 .opt.ok::after{content:'✓';position:absolute;right:12px;top:50%;transform:translateY(-50%);width:27px;height:27px;line-height:27px;text-align:center;border-radius:50%;background:var(--ok);color:var(--c-brand-ink);font-weight:900;font-size:16px;box-shadow:0 0 14px color-mix(in srgb,var(--c-ok) 60%,transparent)}
 .opt.bad{background:linear-gradient(135deg,color-mix(in srgb,var(--c-danger) 22%,transparent),color-mix(in srgb,var(--c-danger) 7%,transparent))!important;box-shadow:0 10px 26px color-mix(in srgb,var(--c-danger) 20%,transparent)}
-#qcard{box-shadow:0 18px 48px color-mix(in srgb,var(--c-text) 17%,transparent)}
-.mnode.cur .folder{box-shadow:0 0 0 0 color-mix(in srgb,var(--c-brand) 50%,transparent),0 12px 30px color-mix(in srgb,var(--c-brand) 25%,transparent)}
-#res .xpbig{text-shadow:0 0 24px color-mix(in srgb,var(--c-brand) 50%,transparent)}
 #res .stars3{filter:drop-shadow(0 4px 14px color-mix(in srgb,var(--c-brand) 50%,transparent));animation:rise .5s}
 .doc{box-shadow:0 14px 36px color-mix(in srgb,var(--c-text) 20%,transparent)}
 .chip{background:linear-gradient(180deg,color-mix(in srgb,var(--c-text) 9%,transparent),color-mix(in srgb,var(--c-text) 5%,transparent))}
-
 button.pill{color:var(--txt);font-family:inherit}
 /* v15:jonli seminar — anti-cheat (suv belgisi, xiralashtirish, nusxalash taqiqi), SOYA, jamoa natijasi */
 #lvQ{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
@@ -240,19 +182,14 @@ body.lvxHid #lvQ{filter:blur(18px)}
 #lvxOv{position:fixed;inset:0;z-index:99;background:color-mix(in srgb,var(--c-danger) 97%,transparent);color:var(--c-primary-ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:28px;text-align:center;font-weight:800;font-size:19px;line-height:1.5}
 #lvxOv button{background:var(--c-surface);color:var(--c-danger);border:0;border-radius:14px;padding:13px 28px;font-weight:900;font-size:16px;font-family:inherit}
 #lvQ .opt.gone,#lvQ .frag.gone{opacity:.22;text-decoration:line-through;pointer-events:none}
-.prR{font-size:14px;margin:4px 0;padding:8px 10px;border-radius:12px;background:var(--glass);border:1px solid var(--line)}.prL{margin:12px 0}.prT{font-weight:700;margin-bottom:6px;font-size:15px}.prC{display:flex;gap:6px}
 .tcatG{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tcatG .opt.tcat{margin:0;min-height:88px;text-align:center;font-size:16.5px;font-weight:800;display:flex;align-items:center;justify-content:center}
 .pjG{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pj{display:block;width:100%;text-align:left;margin:0 0 8px;padding:12px 10px 12px 34px;border-radius:14px;border:1px solid var(--line);background:var(--glass);color:var(--txt);font-family:inherit;font-size:14px;font-weight:600;position:relative;min-height:58px;cursor:pointer}
 .pj .pjn{position:absolute;left:8px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;border:1px dashed var(--line);font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center}
 .pj.on{border-color:var(--pc);box-shadow:inset 0 0 0 2px var(--pc)}.pj.on .pjn{background:var(--pc);border-color:var(--pc);color:var(--c-brand-ink)}
 .pj.cur{border-color:var(--pc);box-shadow:0 0 0 3px var(--pc);transform:translateY(-1px)}.pj:disabled{opacity:1;cursor:default}
 .pj.ok::after{content:'✓';position:absolute;right:8px;top:6px;color:var(--ok);font-weight:900}.pj.bad::after{content:'✗';position:absolute;right:8px;top:6px;color:var(--bad);font-weight:900}
-.lvDuel{margin-top:8px;padding:8px 10px;border-radius:12px;background:color-mix(in srgb,var(--c-brand) 8%,transparent);border:1px solid color-mix(in srgb,var(--c-brand) 35%,transparent);font-size:13px;text-align:center}.lvDuel b.me{color:var(--gold);text-decoration:underline}
 .pk{flex:1;padding:11px 0;border-radius:12px;border:1px solid var(--line);background:var(--glass);color:var(--txt);font-weight:900;font-family:inherit;font-size:16px}.pk.sel{background:var(--gold);color:var(--c-brand-ink)}.pk.ok{background:var(--ok);color:var(--c-brand-ink)}.pk.bad{background:var(--bad);color:var(--c-primary-ink)}
-.hpRow{display:flex;gap:8px;margin-top:10px}.hpB{flex:1;border:1px solid var(--line,color-mix(in srgb,var(--c-text) 15%,transparent));background:color-mix(in srgb,var(--c-text) 5%,transparent);color:inherit;border-radius:12px;padding:9px;font-weight:800;font-size:13.5px;font-family:inherit}.hpB:disabled{opacity:.45}.hpL{color:var(--gold);font-size:12.5px;text-decoration:underline;cursor:pointer}
 #lvQ .opt.gone,#lvQ .frag.gone{transition:opacity .3s}html.lite #lvQ .opt.gone,html.lite #lvQ .frag.gone{transition:none}
-.soyaB{margin-top:10px;width:100%;border:1px dashed var(--gold);background:color-mix(in srgb,var(--c-brand) 8%,transparent);color:var(--gold);border-radius:14px;padding:11px;font-weight:800;font-family:inherit;font-size:14px}
-.tmrow{display:grid;grid-template-columns:auto 1fr 44px 20px;gap:8px;align-items:center;font-size:13px;margin:5px 0}.tmrow .gauge{margin:0;height:10px}.tmrow.me{font-weight:900;color:var(--gold)}
 /* ===== v16 «Tungi Dosye» (o'qituvchi tasdiqlagan namuna:dizayn/yakuniy.html) — oxirgi qatlam ===== */
 :root{--bg:var(--c-bg);--glass:var(--c-surface);--glass2:var(--c-surface-2);--line:var(--c-line);--gold:var(--c-brand-text);--gold2:var(--c-brand);--cyan:var(--c-brand-text);--ok:var(--c-ok);--bad:var(--c-danger);--txt:var(--c-text);--dim:var(--c-muted);--r:16px;
  --hf:'Exo 2',Inter,system-ui,sans-serif;--sf:'Source Serif 4',Georgia,serif;--mf:'IBM Plex Mono',ui-monospace,monospace}
@@ -272,20 +209,10 @@ h1,h2,h3{font-family:var(--hf);letter-spacing:.2px}
 #chMe{font-family:Inter;font-weight:600}
 /* kirish */
 #onb .big{font-family:var(--hf);font-weight:800;letter-spacing:6px;color:var(--txt);text-shadow:none}
-.pill{background:var(--glass);border-radius:12px}.pill.on{background:var(--gold);color:var(--c-brand-ink);box-shadow:0 3px 0 var(--c-brand-text)!important}
-/* mavzular yo'li */
-.folder{border-radius:50%;width:60px;height:56px;min-width:60px;background:var(--glass2);border:0;box-shadow:0 5px 0 color-mix(in srgb,var(--c-text) 18%,transparent);font-size:24px}
-.mnode.done .folder,.mnode.ok .folder{background:var(--ok)}
-.mnode.cur .folder{background:var(--gold)!important;border:0;box-shadow:0 5px 0 var(--c-brand-text),0 0 0 7px color-mix(in srgb,var(--c-brand) 16%,transparent)!important;animation:none}
-.mnode .num{font-family:var(--mf);font-weight:600;letter-spacing:1px}
-.mnode .nm{font-family:var(--sf);font-weight:700;font-size:17px;letter-spacing:0}
-.mnode .rail{background:linear-gradient(color-mix(in srgb,var(--c-text) 12%,transparent),transparent)}
-#sheetIn{background:var(--c-surface-2)}
-.stgrow{background:var(--glass);border-radius:14px}
+.pill{background:var(--glass);border-radius:12px}.pill.on{background:var(--gold);color:var(--c-brand-ink);box-shadow:0 3px 0 var(--c-brand-text)!important}/* mavzular yo'li */
 /* savol */
 .qtxt,#qtxt{font-family:var(--sf);font-weight:600;font-size:18.5px;line-height:1.42}
 .qtag,#qtag{font-family:var(--mf);font-weight:600;color:var(--gold);letter-spacing:1px}
-#pbarIn{background:var(--gold)}#pbar{background:var(--glass2);height:6px}
 #combo{color:var(--gold);font-family:var(--mf)}
 .opt{background:var(--glass)!important;border:1.5px solid var(--c-surface-2);border-radius:14px;box-shadow:0 3px 0 var(--c-surface-2);font-weight:500}
 .opt:active{transform:translateY(3px);box-shadow:none}
@@ -294,13 +221,8 @@ h1,h2,h3{font-family:var(--hf);letter-spacing:.2px}
 .opt.ok{background:color-mix(in srgb,var(--c-ok) 13%,transparent)!important;border-color:var(--ok);box-shadow:0 3px 0 var(--c-surface-2)!important}
 .opt.bad{background:color-mix(in srgb,var(--c-danger) 11%,transparent)!important;border-color:var(--bad);box-shadow:0 3px 0 var(--c-surface-2)!important}
 #izoh,.izb{border-radius:18px}
-.stepbar span{height:5px}
 /* pastki menyu */
 #navIn{background:var(--c-surface-2);border-top:1px solid var(--line);backdrop-filter:none;-webkit-backdrop-filter:none}
-.nbt{font-family:Inter;font-weight:600;letter-spacing:0;color:var(--c-muted)}
-.nbt .i{height:22px;display:flex;justify-content:center;margin-bottom:3px}
-.nbt .i svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.nbt.on{color:var(--gold);background:transparent}
 /* jonli seminar:Kahoot plitalari — rang/shakl joylashuvga bog'liq, variantlar har talabada aralash, harf yo'q */
 #lvQ .opts.kt .opt{color:var(--c-primary-ink);border:0!important;font-weight:700;padding-left:46px;min-height:62px}
 #lvQ .opts.kt .opt::before{position:absolute;left:15px;top:50%;transform:translateY(-50%);font-size:17px;opacity:.9}
@@ -326,89 +248,36 @@ h1,h2,h3{font-family:var(--hf);letter-spacing:.2px}
 .pod .b{width:100%;border-radius:12px 12px 0 0;display:grid;place-items:center;font:800 26px var(--hf);color:var(--c-brand-ink)}
 .pod .n{font-weight:700;font-size:12px;max-width:100%;text-align:center;line-height:1.2;overflow-wrap:anywhere}.pod .s{font:600 12px var(--mf);color:var(--dim)}
 .pod .me .n{color:var(--gold)}
-
-.stampM{position:absolute;right:10px;top:12px;transform:rotate(12deg);border:2px solid color-mix(in srgb,var(--c-danger) 60%,transparent);color:color-mix(in srgb,var(--c-danger) 75%,transparent);font:800 10.5px var(--hf);padding:2px 9px;border-radius:4px;letter-spacing:2.5px}
-.caseC .stampM+div{padding-right:84px}
-.stampX{display:inline-block;transform:rotate(-6deg);border:2px solid var(--ok);color:var(--ok);font:800 11.5px var(--hf);letter-spacing:3px;padding:3px 12px;border-radius:4px}
-
 /* v16 bosh sahifa (namuna A) */
-#homeA{padding:14px 16px 20px;display:flex;flex-direction:column}
 #center{display:flex;flex-direction:column;gap:12px}
 #center .card{margin:0;padding:14px}
 .hA{display:flex;justify-content:space-between;align-items:center;padding-top:6px}
 .hA .hi{font:800 24px var(--hf)}.hA .dim{font-size:12.5px}
-.pillS{background:var(--glass2);border-radius:99px;padding:7px 12px;font:600 14px var(--mf)}
-.ringC{display:flex;gap:14px;align-items:center}
 .ring{width:64px;height:64px;min-width:64px;border-radius:50%;display:grid;place-items:center}
 .ring b{width:50px;height:50px;border-radius:50%;background:var(--glass);display:grid;place-items:center;font:700 14px var(--mf)}
 .t2{font-weight:700;font-size:15.5px;line-height:1.3}
 #center .dim{font-size:12.5px;margin-top:3px}
-.caseC{background:linear-gradient(135deg,var(--c-surface-2),var(--c-surface-2))!important;position:relative;overflow:hidden}
-.caseC .t2{font:700 17px var(--hf);margin:9px 0 2px}
-.tagA{display:inline-block;background:color-mix(in srgb,var(--c-brand) 14%,transparent);color:var(--gold);border-radius:6px;padding:3px 7px;font:600 10.5px var(--mf);letter-spacing:.6px}
-.cdnA{margin-top:9px;color:var(--gold);font:600 13px var(--mf)}
-.barA{height:6px;background:var(--glass2);border-radius:9px;overflow:hidden}.barA b{display:block;height:100%;background:var(--gold);border-radius:9px}
-.storyA summary{list-style:none;cursor:pointer}.storyA summary::-webkit-details-marker{display:none}
-.clampA{font-size:13px;line-height:1.5;margin-top:7px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.storyA[open] .clampA{display:block}.storyA[open] .moreA{display:none}
-.moreA{color:var(--gold);font-size:12.5px;font-weight:600;margin-top:4px}
-#center .btn.mt{margin-top:6px}
-/* v16 Mashq tabi */
-.mqG{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.mqB{display:flex;flex-direction:column;align-items:center;gap:4px;padding:11px 2px;border-radius:14px;background:var(--glass);border:1px solid var(--line);color:var(--txt);font:600 11.5px Inter;box-shadow:0 3px 0 var(--c-surface-2);cursor:pointer}
-.mqB span{font-size:21px}.mqB:active{transform:translateY(3px);box-shadow:none}
-.mqX{display:flex;justify-content:space-between;align-items:center;cursor:pointer;margin-top:12px!important}.mqX b{font-size:22px;color:var(--dim)}
-.secH{font:700 16px var(--hf);margin:18px 0 4px;display:flex;justify-content:space-between;align-items:center}
+#center .btn.mt{margin-top:6px}/* v16 Mashq tabi */
 .evB{margin:6px 0 2px}
-#mashq #path{padding:0 0 20px}#mashq .secH{margin:20px 0 6px}
-#chMe,#chRank,#chXP,#top .chip[title="Prestij"]{display:none!important}
-
-/* v16 yakka mashq:A–D chip (seminarda yo'q — u yerda plitalar), javob oynasi */
-#qbox .opts{counter-reset:o}
-#qbox .opts>.opt:not(.tcat):not(:has(.ck)):not(:has(.evopt)){display:flex;align-items:center;gap:11px;padding-right:44px}
-#qbox .opts>.opt:not(.tcat):not(:has(.ck)):not(:has(.evopt))::before{counter-increment:o;content:counter(o,upper-alpha);width:28px;height:28px;min-width:28px;border-radius:8px;background:var(--glass2);display:grid;place-items:center;font:700 13px var(--mf);color:var(--txt)}
-#qbox .opts>.opt.sel::before{background:var(--gold) !important;color:var(--c-brand-ink) !important}
-#qbox .opts>.opt.ok::before{background:var(--ok) !important;color:var(--c-brand-ink) !important}
-#qbox .opts>.opt.bad::before{background:var(--bad) !important;color:var(--c-brand-ink) !important}
+#mashq #path{padding:0 0 20px}
+#chMe,#top .chip[title="Prestij"]{display:none!important}/* v16 yakka mashq:A–D chip (seminarda yo'q — u yerda plitalar), javob oynasi */
 .izb{border-top:3px solid var(--bad)!important;border-radius:18px!important}
 .izb.g{border-top-color:var(--ok)!important}
 .opt.bad.sel::after{content:'✕'!important;background:var(--bad)!important;color:var(--c-primary-ink)!important}
-
 /* v20:bosqich ochilishi (telefon) */
 #lvIntro{position:fixed;inset:0;z-index:95;display:none;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:28px;text-align:center;color:var(--c-primary-ink);background:radial-gradient(circle at 50% 30%,var(--fan-kh),var(--fan-kh) 70%)}
 #lvIntro.on{display:flex;animation:liIn .35s ease}
 @keyframes liIn{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
-#lvIntro .li-ic{font-size:72px;line-height:1;animation:liBob 1.4s ease-in-out infinite}
 @keyframes liBob{50%{transform:translateY(-8px)}}
-#lvIntro .li-nm{font:800 40px var(--hf);letter-spacing:3px}
-#lvIntro .li-tg{font-size:16px;opacity:.92;max-width:320px;line-height:1.45}
-#lvIntro .li-row{margin-top:6px;background:color-mix(in srgb,var(--c-text) 16%,transparent);border-radius:99px;padding:8px 16px;font-weight:700;font-size:15px}
-#lvIntro .li-sub{font-size:13px;opacity:.85}
-#lvIntro .li-cd{font:800 84px var(--hf);min-height:96px;color:var(--c-brand-text)}
-#lvIntro .li-cd.pop{animation:liPop .6s ease}
 @keyframes liPop{from{transform:scale(1.8);opacity:0}to{transform:none;opacity:1}}
 #lvT.w5{color:var(--bad)!important;animation:w5 .5s ease-in-out infinite alternate}
 @keyframes w5{to{transform:scale(1.2)}}
 /* 09.10 tezlik:kuchsiz telefonlarda shisha (blur) effekti qotishga sabab — o‘chirildi */
 *,*::before,*::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 </style>
-<script>if(!M6)document.write('<link rel="stylesheet" href="arena.css?v=5"><link rel="stylesheet" href="x.css?v=2"><link rel="stylesheet" href="v33.css?v=20">')</script>   <!-- m6 da eski qatlamlar yuklanmaydi -->
-<style>/* v32 (#5–7): «Oddiy» (html.lite — x.css animatsiyani o'chiradi) va «Animatsiyali» (html.rich) */
-html.lite *{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
-html.lite body.fgw,html.lite body.fgw #app{background:var(--x-bg)!important}html.lite #fgEmb,html.lite #v3On .mesh,html.lite .cf{display:none!important}
-html.rich body::after{content:'';position:fixed;inset:-15%;z-index:0;pointer-events:none;background:radial-gradient(38% 28% at 18% 12%,color-mix(in srgb,var(--xfan,var(--c-brand)) 15%,transparent),transparent 70%),radial-gradient(34% 26% at 86% 78%,color-mix(in srgb,var(--xfan,var(--c-brand)) 11%,transparent),transparent 70%);animation:xbg 24s ease-in-out infinite alternate;will-change:transform}
-@keyframes xbg{to{transform:translate3d(5%,-4%,0) scale(1.08)}}html.paused body::after{animation-play-state:paused}
-html.rich .sec:not(.hide),html.rich #home:not(.hide),html.rich #res:not(.hide){animation:xin .28s cubic-bezier(.2,.8,.2,1)}@keyframes xin{from{opacity:0;transform:translateY(8px)}}
-html.rich .xrow,html.rich .mqB,html.rich .g3C{transition:transform .12s}html.rich .xrow:active,html.rich .mqB:active,html.rich .g3C:active{transform:scale(.97)}
-.xseg{display:flex;gap:4px;border-radius:13px;padding:3px;background:var(--x-sf,var(--c-surface))}.xseg b{flex:1;text-align:center;font-size:13px;padding:9px 2px;border-radius:10px;cursor:pointer;color:var(--x-mute)}.xseg b.on{background:var(--x-card,var(--c-surface));color:var(--x-emd,var(--c-primary));box-shadow:0 1px 3px color-mix(in srgb,var(--c-text) 6%,transparent)}
-#xScn{position:fixed;inset:0;z-index:120;display:grid;place-items:center;background:color-mix(in srgb,var(--c-text) 30%,transparent);opacity:0;pointer-events:none;transition:opacity .25s}#xScn.on{opacity:1;pointer-events:auto}
-#xScn .xsc{width:min(320px,86vw);background:var(--x-card,var(--c-surface));color:var(--x-ink);border-radius:26px;padding:26px 20px 18px;text-align:center;transform:scale(.7);transition:transform .45s cubic-bezier(.2,1.6,.4,1)}#xScn.on .xsc{transform:none}
-#xScn .xsci{display:inline-grid;place-items:center;width:84px;height:84px;border-radius:50%;background:radial-gradient(circle,var(--c-brand),var(--c-brand));color:var(--c-brand-text);animation:xpop 1.2s ease-in-out infinite alternate}#xScn .xsci .ic{width:42px;height:42px}
-#xScn b{display:block;font:900 22px var(--fd,system-ui);margin:14px 0 4px}#xScn span:not(.xsci){display:block;font-size:15px;color:var(--x-mute)}@keyframes xpop{to{transform:scale(1.08) rotate(-4deg)}}#xScn .xb{display:block;width:100%;margin-top:16px}
-</style>
 <link rel="stylesheet" href="tokens.css?v=2">
 <link rel="stylesheet" href="mini.css?v=2">   <!-- ?v= shart: *.css bir yilga keshlanadi (_headers) — o'zgarganda oshiring -->
-<script>if(M6)document.write('<link rel="stylesheet" href="m6.css">')</script>   <!-- m6 klasslari (.btn, .row…) eski interfeysga tegmasin — faqat m6 rejimida -->
+<link rel="stylesheet" href="m6.css">   <!-- m6 klasslari (.btn, .row…) eski interfeysga tegmasin — faqat m6 rejimida -->
 </head>
 <body>
 <div id="introW" class="hide">
@@ -424,10 +293,9 @@ html.rich .xrow,html.rich .mqB,html.rich .g3C{transition:transform .12s}html.ric
 <div id="modal" class="hide" onclick="if(event.target===this)closeModal()"><div id="modalIn" class="lg-s"></div></div>
 <div id="netbar" role="status">⚠ Internet aloqasi yo‘q — qayta ulanmoqda…</div>
 <div id="app">
-
  <!-- ONBOARDING -->
  <div id="onb">
-  <div class="big">DOYSE</div>
+  <div class="big"><i class="k-logo" aria-hidden="true"></i>doyse</div>
   <div id="obLang" style="text-align:center;margin:4px 0 8px"></div>
   <div class="sub" id="obSub">Guruh va jamoangizni tanlang</div>
   <!-- Guruh + jamoa tanlash (QR bilan kelganda) -->
@@ -443,56 +311,18 @@ html.rich .xrow,html.rich .mqB,html.rich .g3C{transition:transform .12s}html.ric
    <button class="btn mt" id="obPickBtn" onclick="obDone2()">Kirish</button>
   </div>
  </div>
-
-
- <div id="home" class="hide"><div id="qvzHome" style="padding:0 16px"></div><div id="homeA"></div></div>
- <div id="mashq" class="hide sec"><div id="mqTools"></div><div id="path"></div></div>
- <div id="sheet" onclick="if(event.target===this&&!(typeof cBusy==='function'&&cBusy()))closeSheet()"><div id="sheetIn" class="lg-s"></div></div>
-
- <!-- YAKKA O'YIN -->
- <div id="play" class="hide">
-  <div id="phead">
-   <div id="lives">❤️❤️❤️</div>
-   <div id="pbar"><div id="pbarIn"></div></div>
-   <div id="combo"></div>
-   <div id="tmr"><svg width="46" height="46"><circle cx="23" cy="23" r="19" fill="none" stroke="var(--c-line)" stroke-width="4"/><circle id="tArc" cx="23" cy="23" r="19" fill="none" stroke="#F5B83D" stroke-width="4" stroke-linecap="round" stroke-dasharray="119.4" stroke-dashoffset="0"/></svg><div class="tt" id="tNum"></div></div>
-  </div>
-  <div id="qbox"></div>
-  <button id="nextBtn" class="btn mt hide" onclick="nextQ()">Davom etish</button>
-  <div style="text-align:center;margin-top:18px"><span onclick="quitStage()" style="cursor:pointer;color:var(--dim);font-size:13px;text-decoration:underline">Bosqichdan chiqish</span></div>
- </div>
-
- <div id="res" class="hide"></div>
- <div id="mist" class="hide sec"></div>
- <div id="stat" class="hide sec"></div>
- <div id="jild" class="hide sec"></div>
- <div id="cls" class="hide sec"></div>
-
- <div id="nav" class="hide"><div id="navIn" class="lg-s">
-  <div class="nbt on" data-v="home" onclick="go('home')"><span class="i"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span>Bosh</div>
-  <div class="nbt" data-v="mashq" onclick="go('mashq')"><span class="i"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg></span>Mashq<span id="mBadge" class="badge hide">0</span></div>
-  <div class="nbt" data-v="cls" onclick="go('cls')"><span class="i"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg></span>Seminar</div>
-  <div class="nbt" data-v="stat" onclick="go('stat')"><span class="i"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>Profil</div>
- </div></div>
 </div>
 <script>/* 15.11 admin v3: admin.doyse.uz ichidagi telefon oynasi — «ko'zi bilan / nomidan» sessiyasi manzil xeshida keladi (#dyko=…). Faqat freym ichida; xesh darhol o'chiriladi. */
 /* 16.11: Telegram ichida doyse.uz paneli «Demo talaba» ham shu yo'l bilan keladi (#dyko=…&tgWebAppData=…) — Telegram ma'lumoti xeshda qoladi. */
 (function(){try{var m=/^#dyko=([^&]+)(?:&(.*))?$/.exec(location.hash);if(m&&(window.top!==window||/tgWebAppData=/.test(m[2]||''))){sessionStorage.setItem('dyKo',decodeURIComponent(m[1]));history.replaceState(null,'',location.pathname+'?ko=1'+(m[2]?'#'+m[2]:''))}}catch(e){}})()</script>
-<script>if(!M6)document.write('<script src="x.js?v=5"><\/script>')</script>   <!-- m6: emoji→ikonka almashtirgich kerak emas (tabiiy rang) -->
 <script src="score.js?v=21"></script>
 <script src="data.js?v=18"></script>
 <script src="doyse.js?v=10"></script>
 <script>if(typeof LANG!=='undefined'&&LANG!=='uz')document.write('<script src="i18n.js?v=29"><\/script>')</script>   <!-- 116 KB lug‘at — faqat rus/ingliz tilida -->
 <script src="lang.js?v=11"></script>
-<script>if(!M6)document.write('<script src="center.js?v=35"><\/script><script src="modes.js?v=12"><\/script>')</script>
-<script>/* 09.10 kech (QARORLAR-FANLAR-v2 #13): arena kodi (DHN/XOH/KH/FH) faqat shu fan talabasiga; JH talabasiga yuklanmaydi.
-   Noma'lum holat (yangi foydalanuvchi, seminar QR, hub, Talaba ko'zi) — yuklanadi. Fan keyin arenaga o'zgarsa — tgBoot sahifani qayta yuklaydi. */
-(function(){var g='',q=location.search;try{var ko=sessionStorage.getItem('dyKo');if(ko)g=(JSON.parse(ko)||{}).gr||'';else{var m=JSON.parse(localStorage.getItem('dy_me')||'null');g=m&&m.gr||''}}catch(e){}
- window.AR_LAZY=!!g&&!/^(DHN|XOH|KH|FH|MOL|MUL|MH)$/.test(g)&&!/[?&](room|hub)=/.test(q);if(!window.AR_LAZY&&!M6)document.write('<script src="dhn.js?v=30"><\/script>')})()</script>
-<script>if(!M6)document.write('<script src="v30.js?v=11"><\/script><script src="games.js?v=9"><\/script><script src="g31.js?v=5"><\/script>')</script>
 <script>
 // 22.10 (cerr: «toast/yFu is not defined»): v33.js sahifa oxirida yuklanadi — undan oldingi chaqiruvlar uchun zaxira; v33.js o'zinikini ustidan yozadi
-function toast(t){try{console.log(t)}catch(e){}}function yFu(){return 0}
+function toast(t){try{console.log(t)}catch(e){}}
 // v21: startapp parametri (t.me/doyse_uz_bot?startapp=hub_contest) → odatdagi URL parametrlari (room, hub, duel, cert, prem, diplom)
 (function(){try{const h=new URLSearchParams(location.hash.slice(1));let sp=h.get('tgWebAppStartParam')||new URLSearchParams(location.search).get('tgWebAppStartParam')||'';if(!sp)sp=new URLSearchParams(h.get('tgWebAppData')||'').get('start_param')||'';
  sp=sp.replace(/[^A-Za-z0-9_-]/g,'').slice(0,64);if(!sp)return;const q=new URLSearchParams(location.search);if(q.get('sp')===sp)return;
@@ -537,7 +367,6 @@ let SND=ld('snd',true);
 let IZ2={};   // id -> batafsil izoh matni yoki 1 (bor, hali yuklanmagan — izOpen)
 const BIG_READY=Promise.all([ldBig('bank6',null),ldBig('iz2',{})]).then(([b,i])=>{if(b&&!BANKC){BANKC=b;loadBank(b.bank);evLoad(b.evx);evLoad(ld('evt6',[]))}if(i&&!Object.keys(IZ2).length)IZ2=i});
 const ROOMP=(new URLSearchParams(location.search).get('room')||'').toUpperCase();
-
 /* ================= audio + haptika ================= */
 let AC=null;
 function ac(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}return AC}
@@ -546,46 +375,24 @@ const sOK=()=>{tone(660,0,.12);tone(880,.1,.18)};
 const sBAD=()=>{tone(180,0,.25,'sawtooth',.09)};
 const sTICK=()=>{tone(1200,0,.03,'square',.05)};
 const sWIN=()=>{[523,659,784,1047].forEach((f,i)=>tone(f,i*.12,.22))};
-const sUP=()=>{[392,523,659,784,1047].forEach((f,i)=>tone(f,i*.09,.3))};
 const sDOC=()=>{[330,392,494,659].forEach((f,i)=>tone(f,i*.14,.35,'triangle',.1))};
 function vib(p){if(document.documentElement.classList.contains('lite'))return;try{const H=window.Telegram&&Telegram.WebApp&&Telegram.WebApp.HapticFeedback;
  if(H&&Telegram.WebApp.platform&&Telegram.WebApp.platform!=='unknown'){if(Array.isArray(p))H.notificationOccurred(p.length>2?'error':'warning');else H.impactOccurred(p>=30?'medium':'light');return}
  if(navigator.vibrate)navigator.vibrate(p)}catch(e){}}
-
 /* ================= util ================= */
 const $=id=>document.getElementById(id);
 const VIEWS=['onb','home','mashq','play','res','mist','stat','jild','cls','doy'];
 const TABOF={home:'home',mashq:'mashq',mist:'mashq',cls:'cls',jild:'cls',stat:'stat',doy:'doy'};   // v30: markazda DOYSE tabi   // v16: 4 ta tab — Xatolar Mashq ichida, Dalillar Seminar ichida
 function show(v){VIEWS.forEach(x=>{const e=$(x);if(e)e.classList.toggle('hide',x!==v)});   // 16.11: m6 da ba'zi eski ko'rinishlar (doy) yo'q — null bo'lsa o'tkazib yuboriladi
- $('nav').classList.toggle('hide',v==='onb'||v==='play'||v==='res');}
-function go(v){if(window.M6&&ME&&window.m6Mount&&v!=='onb')return m6Mount(v);   // v6: yangi interfeys
- show(v);if(v==='home'&&typeof qvzLoad==='function')qvzLoad();   /* 13.10 Quiz vazifasi eslatmasi */
- document.querySelectorAll('.nbt').forEach(b=>b.classList.toggle('on',b.dataset.v===(TABOF[v]||v)));
- if(v==='home'||v==='mashq')renderPath();if(v==='mist')renderMist();if(v==='stat')renderStat();if(v==='jild')renderJild();if(v==='cls')renderCls();if(v==='doy'&&typeof v3Doy==='function')v3Doy();}
+ }
+function go(v){if(ME&&window.m6Mount&&v!=='onb')return m6Mount(v);   // m6: hamma bo'lim m6 da; eski DOM faqat kirish (onb) uchun
+ show(v)}
 function confetti(n){if(document.documentElement.classList.contains('lite'))return;const cl=['#F5B83D','#2FD07F','#D9D4CB','#E5484D','#EEF1F7'];for(let i=0;i<(n||34);i++){const d=document.createElement('div');d.className='cf';d.style.cssText='width:7px;height:12px;border-radius:2px;background:'+cl[i%cl.length];d.style.left=Math.random()*100+'vw';d.style.animationDuration=(2.3+Math.random()*1.6)+'s';document.body.appendChild(d);setTimeout(()=>d.remove(),4200)}}
-function xpFly(txt){const d=document.createElement('div');d.id='xpfly';d.textContent=txt;d.style.left='45vw';d.style.top='38vh';document.body.appendChild(d);setTimeout(()=>d.remove(),1000)}
 function shortName(n){n=String(n||'').trim().split(/\s+/);return n.length>1?(n[0]+' '+n[1][0]+'.'):(n[0]||'')}
-function hdr(){   // v32: yashirin #top paneli olib tashlandi — faqat Xatolar nishonchasi
- const due=dueMist().length;$('mBadge').classList.toggle('hide',!due);$('mBadge').textContent=due;}
-function addXP(n){if(!n)return;const old=rankOf(XP).r[1];XP+=n;sv('xp',XP);
- if(WX.w!==weekISO()){WX={w:weekISO(),xp:0}}WX.xp+=n;sv('wx',WX);
- if(rankOf(XP).r[1]!==old){sUP();vib([40,60,40,60,120]);confetti(50)}
- hdr()}
+function hdr(){}   // eski sarlavha/nav nishonchasi (#mBadge) m6 da yo'q; sarlavhani m6 o'zi chizadi
 function mById(mid){return MISSIONS.find(x=>x.id===mid)||{n:'',nom:mid,ikon:'',mavzu:'',mod:''}}
-
 /* ================= dalillar ================= */
-function evSet(){return new Set(EVOPEN)}
-function docHTML(d,locked){
- if(!d)return '';
- if(locked)return '<div class="doc lock"><div class="dh"><span>'+esc(d.n)+'</span><span>🔒 YOPIQ</span></div><div class="dm" style="margin-top:6px;font-size:13.5px">Bu dalil guruh bosqichni '+UNLOCK_PCT+'% dan yuqori natija bilan yutganda ochiladi.</div></div>';
- return '<div class="doc"><div class="dh"><span>'+esc(d.n)+' · '+esc(d.tur).toUpperCase()+'</span><span>'+esc(d.sana)+'</span></div>'+
-  (/konvert/i.test(d.tur)?'<div class="stamp">MUHRLANGAN</div>':'<div class="stamp">MAXFIY</div>')+
-  '<div class="ds">'+esc(d.sarlavha)+'</div><div class="dm">'+esc(d.matn)+'</div></div>';
-}
-function openDoc(id){const d=evGet(id);if(!d)return;openModal(docHTML(d,false)+'<button class="btn ghost lg-b mt" onclick="closeModal()">Yopish</button>')}
-function openModal(h){$('modalIn').innerHTML=h;$('modal').classList.remove('hide')}
 function closeModal(){$('modal').classList.add('hide')}
-
 /* ================= savol ko'rinishi (telefon) ================= */
 // box ichiga savolni chizadi; onAns(kodlangan asl javob) chaqiriladi
 function qView(box,qq,tag,onAns){
@@ -654,12 +461,10 @@ function qResult(box,qq,a){
  box.appendChild(iz);
  return ok;
 }
-
 // tezlik-v6: batafsil izoh ochilganda — shu mavzuning yuklanmagan izohlari bitta so'rovda
 async function izOpen(el,id){if(!el.open||typeof IZ2[id]==='string')return;const box=el.querySelector('div'),m=Q[id]&&Q[id].m;
  const ids=[id,...Object.keys(IZ2).filter(k=>k!==id&&IZ2[k]===1&&Q[k]&&Q[k].m===m)].slice(0,80);let r;try{r=await api(Object.assign({a:'iz2',gr:ME.gr,ids,lang:LANG},progId()||{}),8000,0,true)}catch(e){}
  if(r&&r.ok){Object.assign(IZ2,r.iz2||{});svBig('iz2',IZ2)}box.textContent=typeof IZ2[id]==='string'?IZ2[id]:'Izohni yuklab bo‘lmadi — internetni tekshirib, qayta oching.'}
-
 /* ================= onboarding: guruh + jamoa (+ ism) ================= */
 let OB_GR='',OB_TM='';
 function obInit(){langPick($('obLang'));obShowPick()}
@@ -717,7 +522,7 @@ async function obDone2(){
  $('obPickBtn').disabled=false;cBootOnce();
 }
 // v11: ?duel= / ?hub= havolalari birinchi kirishda ham (jamoa tanlangandan keyin) bir marta ishlaydi
-let _cbd=0;function cBootOnce(){if(_cbd||window.M6)return;_cbd=1;setTimeout(()=>{try{centerBoot()}catch(e){}},600)}
+function cBootOnce(){}   // markaz (center.js) m6 da yo'q
 /* v11: bitta telefon — bir nechta talaba. Mahalliy natija (XP, yulduzlar, xatolar, Premium, bank, javoblar) qaysi profilniki ekani
    'owner' kalitida saqlanadi; profil almashsa — tozalanadi, boshqa profilning ma'lumoti hech qachon serverga yuborilmaydi. */
 const meFan=m=>m.fan||(typeof V3G!=='undefined'&&V3G[m.gr])||'jh';
@@ -733,14 +538,9 @@ function wipeLocal(){
 function ownSwitch(){const k=meKey();if(!k)return;const o=ld('owner','');if(o===k)return;
  const [og,...on]=o.split('|');if(on.join('|')===normName(ME.name)&&((typeof V3G!=='undefined'&&V3G[og])||'jh')===meFan(ME)){sv('owner',k);return}   // v31: eski «guruh|ism» egasi — shu fan va ism: tozalanmaydi
  wipeLocal();sv('owner',k)}
-async function logoutMe(){if(!await xConfirm('Profildan chiqasizmi?',{ok:'Chiqish',danger:1}))return;rtStop();clearTimeout(_pmT);
- // saqlanmagan oxirgi natija serverga (sahifa yopilsa ham yetib boradi), keyin mahalliy ma'lumot tozalanadi
- const id=progId();if(id&&ld('owner','')===meKey())try{navigator.sendBeacon(API,new Blob([JSON.stringify(Object.assign({a:'prog.save',blob:myBlob()},id))],{type:'text/plain'}))}catch(e){}
- ME=null;sv('me',null);wipeLocal();sv('owner','');location.reload()}
 /* Xona so'rovlari uchun kimlik: qurilma sid + jamoa + ism */
 function idp(){const o={sid:ME&&ME.sid,team:ME&&(ME.pteam!=null?ME.pteam:ME.team),name:ME&&ME.name,lang:LANG,...(ME&&ME.ag&&ME.agR===CR?{ag:ME.ag}:{})};   // 22.10: ag — akademik guruh, faqat shu xonada tanlangan bo'lsa (har dars yangidan so'raladi)
 if(ME&&ME.stok)o.stok=ME.stok;return o}
-
 /* ================= progress zaxirasi (v9: guruh + ism + 4 xonali PIN; yangi telefonda tiklanadi) ================= */
 function myBlob(){return {v:6,ts:Date.now(),xp:XP,prog6:PROG,mist6:MIST,wx:WX}}
 // Progress kimligi: guruh + ism + PIN. PINsiz — faqat shu qurilmada.
@@ -781,25 +581,6 @@ async function restoreMe(cand,claim){
  return false;
 }
 // PIN va ismni o'zgartirish (Natijam bo'limi)
-function profileForm(){
- openModal('<div style="font-weight:900;font-size:18px">🔐 Profil va PIN</div>'+
-  '<label for="pfName" class="dim" style="display:block;font-size:12px;margin-top:14px">Familiya Ism</label><input id="pfName" maxlength="40" value="'+esc(ME.name||'')+'" style="width:100%;box-sizing:border-box;background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:12px;color:var(--txt);font-size:16px;margin-top:6px">'+
-  '<label for="pfPin" class="dim" style="display:block;font-size:12px;margin-top:12px">4 xonali PIN</label><input id="pfPin" type="password" inputmode="numeric" maxlength="4" value="'+esc(ME.pin||'')+'" style="width:100%;box-sizing:border-box;background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:12px;color:var(--txt);font-size:20px;letter-spacing:8px;text-align:center;margin-top:6px">'+
-  '<div class="dim" style="font-size:12px;margin-top:6px;line-height:1.45">Boshqa telefonda natijani tiklash uchun aynan shu ism va PIN kerak bo‘ladi.</div>'+
-  '<div id="pfErr" role="alert" style="color:var(--bad);font-size:13px;min-height:18px;margin-top:8px"></div>'+
-  '<button class="btn" id="pfOk">Saqlash</button><button class="btn ghost lg-b mt" onclick="closeModal()">Bekor qilish</button>');
- $('pfOk').onclick=async()=>{const n=$('pfName').value.replace(/[<>"`\\{}]/g,'').replace(/\s+/g,' ').trim().slice(0,40),p=$('pfPin').value.trim();
-  if(!nameOk(n)){$('pfErr').textContent=errTxt('name');return}
-  if(!/^\d{4}$/.test(p)){$('pfErr').textContent='PIN 4 ta raqamdan iborat bo‘lishi kerak';return}
-  $('pfErr').textContent='Tekshirilmoqda…';
-  // PIN avval tekshiriladi, keyin saqlanadi. Sinxronlanmagan (PINsiz) natija yangi ismga o'tadi; boshqa sinxron profilga o'tilsa — mahalliy tozalanadi
-  const was=!!progId(),k0=meKey(),res=await restoreMe({gr:ME.gr,name:n,pin:p},!was||meKey({gr:ME.gr,name:n})===k0);hdr();
-  if(meKey()!==k0)try{CST=null;CST_TS=0}catch(e){}
-  if(res==='net'){$('pfErr').textContent='Internet aloqasi yo‘q — tarmoqni tekshirib, qayta urining.';return}
-  if(res==='pin'){$('pfErr').textContent=PROG_ERR==='pinlock'?'Juda ko‘p xato urinish — 15 daqiqadan keyin qayta urining.':'Bu ism bilan saqlangan natija boshqa PIN bilan himoyalangan. To‘g‘ri PINni kiriting.';return}
-  closeModal();if(res===true)alert('Natijangiz tiklandi: '+XP+' prestij.');renderStat()};
-}
-
 /* ================= bulut: jamoalar, jonli xona, ochiq missiyalar banki va dalillar ================= */
 async function evRefresh(){
  if(!ME||!CR)return;
@@ -807,213 +588,30 @@ async function evRefresh(){
   if(r.ok){evLoad(r.ev);EVOPEN=r.ev.map(d=>d.id);sv('evopen',EVOPEN);sv('evt6',r.ev)}}catch(e){}
 }
 // v9: jamoa nomi o'zgargan bo'lsa yangisiga o'tish; o'chirilgan bo'lsa tanlash oynasi
-function fixTeam(teams,ren){
- if(!ME||!Array.isArray(teams)||!teams.length||teams.includes(ME.team))return;
- if(ME.tg){if(!ME.sgr||CR)return;ME.team='';sv('me',ME);hdr();return teamStart()}   // v31: jamoa serverda (a'zolik) — guruhsizga so'ralmaydi
- if(teams.length===1){ME.team=teams[0];sv('me',ME);hdr();return}
- let t=ME.team,h=0;ren=ren||{};while(!teams.includes(t)&&ren[t]&&h++<10)t=ren[t];
- if(teams.includes(t)){ME.team=t;sv('me',ME);hdr();return}
- if(CR)return;   // jonli seminarda — o'sha yerda tanlanadi
- openModal('<div style="font-weight:900;font-size:18px">👥 Jamoangizni tanlang</div><div class="dim mt" style="font-size:13px">O‘qituvchi jamoalar ro‘yxatini o‘zgartirgan.</div><div class="pills mt" id="tmP"></div>');
- teams.forEach(x=>{const b=document.createElement('button');b.className='pill';b.textContent=x;b.onclick=()=>{ME.team=x;sv('me',ME);hdr();closeModal()};$('tmP').appendChild(b)});
-}
-async function syncCfg(force){
- if(!ME||window.M6)return;   // v6: m6 o‘z ma’lumotini o‘zi oladi (bank kerak emas)
- try{
-  const r=await api({a:'teams',gr:ME.gr});
-  if(r.ok){TEAMS=r.teams||TEAMS;sv('teams',TEAMS);fixTeam(r.teams,r.ren);window.XLIVE=r.live||'';   // v6 X: Boshdagi jonli seminar kartasi
-   // Guruhda jonli seminar ochilgan bo'lsa — talaba avtomatik seminarga o'tadi (yakka mashq o'rtasida emas)
-   const playing=!$('play').classList.contains('hide');
-   if(r.live&&!CR&&!playing&&!KO&&String(ld('leftRoom',''))!==r.live){CR=r.live;go('cls')}
-   const evk=(r.open||[]).concat(((r.openT||{})[ME.team])||[]).filter(x=>String(x).startsWith('ev:')).sort().join(',');   // v15: + jamoa dalillari
-   const need=force||!BANKC||ld('bankkey2',null)!==r.ok2||ld('evkey',null)!==evk||ld('banklang','uz')!==LANG||Date.now()-ld('bankts',0)>6*3600e3||ld('izv',0)!==2;
-   if(need&&!(CR&&!force)){
-    const b=await api(Object.assign({a:'bank',gr:ME.gr,lang:LANG,team:ME.team,izl:1},progId()||{}),20000);   // izl — Premium izohlar alohida (izOpen)
-    if(b.ok){BANKC={open:b.open,bank:b.bank,evx:b.evx};svBig('bank6',BANKC);sv('bankkey2',b.ok2);sv('banklang',LANG);sv('bankts',Date.now());
-     const iz={};(b.iz2k||[]).forEach(id=>iz[id]=typeof IZ2[id]==='string'?IZ2[id]:1);IZ2=Object.assign(iz,b.iz2||{});svBig('iz2',IZ2);sv('izv',2);
-     PREM={on:b.prem?1:0,free:b.free?1:0,until:b.until||0,stc:b.stc||{}};sv('prem',PREM);sv('evkey',evk);loadBank(b.bank);evLoad(b.evx);
-     OPEN=b.open||[];sv('open',OPEN);evLoad(b.ev);EVOPEN=b.ev.map(d=>d.id);sv('evopen',EVOPEN);sv('evt6',b.ev)}
-   }
-  }
- }catch(e){}
- hdr();
- if(!$('home').classList.contains('hide'))renderPath();
- if(!$('jild').classList.contains('hide'))renderJild();
-}
-
+function syncCfg(){}   // m6 o'z ma'lumotini o'zi oladi (bank kerak emas)
 /* ================= yo'l (yakka mashq) ================= */
-function stKey(mid,s){return mid+'.'+s}
-function mStars(mid){const ss=missionStages(mid);let tot=0;ss.forEach(st=>{const p=PROG[stKey(mid,st.s)];tot+=(p&&p.stars)||0});return{got:tot,max:ss.length*3,doneAll:ss.length&&ss.every(st=>PROG[stKey(mid,st.s)]&&PROG[stKey(mid,st.s)].done)}}
-function renderPath(){
- const el=$('path');el.innerHTML='';
- const nOpen=MISSIONS.filter(m=>OPEN.includes(m.id)).length;
- el.insertAdjacentHTML('beforeend','<h3 class="secH">Mavzular <span class="dim" style="font:600 12px var(--mf)">'+nOpen+'/'+MISSIONS.length+'</span></h3>');
- let curSet=false;
- MISSIONS.forEach((m,i)=>{
-  const open=OPEN.includes(m.id);const st=mStars(m.id);
-  const d=document.createElement('div');d.className='mnode'+(open?(st.doneAll?' done':''):' lock');
-  if(open&&!st.doneAll&&!curSet){d.classList.add('cur');curSet=true}
-  d.innerHTML=(i?'<div class="rail"></div>':'')+'<div class="folder">'+(open?(st.doneAll?'✓':'<b style="font:800 19px var(--hf);color:var(--c-brand-ink)">'+m.n+'</b>'):'🔒')+'</div>'+
-   '<div class="mi glass"><div class="num">DOYSE '+m.n+' · '+esc(m.mod)+'</div><div class="nm">'+m.nom+'</div>'+
-   '<div class="stars">'+(open?st.got+'/'+st.max+' yulduz':'')+'</div></div>';
-  if(open)d.onclick=()=>openSheet(m.id);
-  else d.onclick=()=>{vib(30);sBAD();const mi=d.querySelector('.mi');if(mi.dataset.h)return;mi.dataset.h=1;const n=document.createElement('div');n.style.cssText='font-size:12px;margin-top:4px;color:var(--gold)';n.textContent='🔒 Bu dosyeni o‘qituvchi seminarda ochadi';mi.appendChild(n);setTimeout(()=>{n.remove();delete mi.dataset.h},2600)};
-  el.appendChild(d);
- });
- hdr();centerCard();
-}
 let curM=null;
-function openSheet(mid){
- curM=mid;const m=mById(mid);const ss=missionStages(mid);
- let h='<div class="dim" style="letter-spacing:3px;font-size:11px;font-weight:800">DOYSE '+m.n+' · '+esc(m.mavzu)+' · '+esc(m.mod)+'</div>'+
-  '<h2 style="margin:6px 0 14px;font-size:24px">'+m.ikon+' '+m.nom+'</h2>';
- let prevDone=true;
- ss.forEach(st=>{const p=PROG[stKey(mid,st.s)];const lock=!prevDone;
-  h+='<div class="stgrow'+(lock?' lock':'')+'" onclick="startStage(\''+mid+'\',\''+st.s+'\')"><div class="ic">'+(lock?'🔒':st.meta[1])+'</div><div class="t">'+st.meta[0]+'<div class="dim" style="font-size:12px;font-weight:600">'+st.ids.length+' ta savol</div></div><div class="st">'+(p?'★'.repeat(Math.max(0,Math.min(3,p.stars|0)))+'☆'.repeat(3-Math.max(0,Math.min(3,p.stars|0))):'')+'</div></div>';
-  prevDone=!!(p&&p.done)});
- if(!PREM.on){const have=new Set(ss.map(x=>x.s));STAGES.forEach(s=>{const n=(PREM.stc[mid]||{})[s];if(!n||have.has(s))return;
-  h+='<div class="stgrow prem" onclick="premSheet()"><div class="ic">⭐</div><div class="t">'+STAGE_META[s][0]+'<div class="dim" style="font-size:12px;font-weight:600">'+n+' ta savol · Premium</div></div><div class="st">🔒</div></div>'})}
- h+='<div class="stgrow" onclick="closeSheet();mosStart(\''+mid+'\')"><div class="ic">🧩</div><div class="t">Moslashtirish<div class="dim" style="font-size:12px;font-weight:600">Atama ↔ ta’rif</div></div><div class="st"></div></div>';   /* 13.10 QARORLAR-QUIZ-NURPAY 22 */
- if(/^m(0[1-9]|10)$/.test(mid))h+='<div class="stgrow" onclick="closeSheet();modeStart(\'t\',\''+mid+'\')"><div class="ic">📘</div><div class="t">Darslik testi<div class="dim" style="font-size:12px;font-weight:600">Rustambayev, Nurmuhammedova (2026) · manbasi bilan</div></div><div class="st"></div></div>';   /* 13.10 QARORLAR-DARSLIK 22 */
- h+='<button class="btn ghost lg-b mt" onclick="closeSheet();go(\'jild\')">📁 Shu ishning dalillari</button>';
- $('sheetIn').innerHTML=h;$('sheet').classList.add('on');
-}
-function closeSheet(){$('sheet').classList.remove('on','full')}
-
+function closeSheet(){const e=$('sheet');if(e)e.classList.remove('on','full')}   // eski #sheet olib tashlandi; m6 o'z oynasini yopadi
 let G=null,tick=null;
-function startStage(mid,s){
- closeSheet();const st=missionStages(mid).find(x=>x.s===s);if(!st)return;
- let ids=st.ids.slice();if(s!=='z'&&s!=='d')ids=shuffle(ids);
- const first=!(PROG[stKey(mid,s)]&&PROG[stKey(mid,s)].done);
- G={mid,s,ids,idx:0,lives:3,combo:0,xp:0,mistakes:0,first,review:false};
- show('play');renderQ();
-}
 function q(){return Q[G.ids[G.idx]]}
-function startTimer(sec){
- stopTimer();G.leftMs=sec*1000;G.t0=Date.now();const arc=$('tArc'),num=$('tNum');const C=119.4;
- tick=setInterval(()=>{const left=G.leftMs-(Date.now()-G.t0);const fr=Math.max(0,left/(sec*1000));
-  arc.style.strokeDashoffset=C*(1-fr);arc.style.stroke=fr<.25?'var(--c-danger)':'var(--c-brand)';num.textContent=Math.max(0,Math.ceil(left/1000));
-  if(left<=0){stopTimer();if(G.view)G.view.lock();answer(null)}},150);
-}
-function stopTimer(){if(tick){clearInterval(tick);tick=null}}
-function renderQ(){
- const qq=q();if(!qq)return endStage();
- $('pbarIn').style.width=(G.idx/G.ids.length*100)+'%';
- $('lives').textContent=livesTxt();
- $('combo').textContent=G.combo>1?('x'+G.combo):'';$('combo').className=G.combo>2?'hot':'';
- $('nextBtn').classList.add('hide');
- const tag='['+(G.idx+1)+'/'+G.ids.length+'] '+(G.review?'TAKROR':STAGE_META[qq.st.slice(3)][0]);
- G.view=qView($('qbox'),qq,tag,a=>answer(a));
- startTimer(qq.sec||60);
-}
-function livesTxt(){const l=Math.max(0,Math.min(3,G.lives|0));return G.review?'🔁':'❤️'.repeat(l)+'🖤'.repeat(3-l)}
-function answer(a){
- if(G.over||(!G.review&&G.lives<=0))return;   // jonlar tugagan — yangi javob qabul qilinmaydi
- stopTimer();const qq=q();const ms=Date.now()-G.t0;
- const ok=qResult($('qbox'),qq,a);try{actTrack(ok)}catch(e){}
- if(ok){G.combo++;sOK();vib(20);let gained=0;
-  if(G.review){gained=5;clearMist(qq.id)}else if(G.first){gained=qXP(qq,ms,G.combo)}
-  if(gained){G.xp+=gained;xpFly('+'+gained)}
- }else{G.combo=0;G.mistakes++;sBAD();vib([60,40,60]);if(!G.review){pushMist(qq.id);G.lives--}}
- $('lives').textContent=livesTxt();
- if(G.lives<=0&&!G.review){G.over=true;setTimeout(failStage,1800);return}
- $('nextBtn').classList.remove('hide');
- setTimeout(()=>{try{$('nextBtn').scrollIntoView({behavior:'smooth',block:'end'})}catch(e){}},100);
-}
-function nextQ(){if(G.over)return;G.idx++;if(G.idx>=G.ids.length)endStage();else{renderQ();window.scrollTo(0,0)}}
-async function quitStage(){if(!await xConfirm('Bosqichdan chiqasizmi? Natija saqlanmaydi.',{ok:'Chiqish',no:'Davom etish',danger:1}))return;stopTimer();go('home');if(G&&G.mid)openSheet(G.mid)}
-function failStage(){show('res');
- $('res').innerHTML='<div style="font-size:52px">💥</div><h2 style="margin:12px 0">Ish to‘xtadi</h2><div class="dim">Jonlar tugadi. Xatolar jildga yozildi — moddani qayta o‘qib, yana urinib ko‘ring.</div>'+
-  '<button class="btn mt" onclick="startStage(G.mid,G.s)">Qayta urinish</button><button class="btn ghost lg-b mt" onclick="go(\'home\')">Yo‘lga qaytish</button>';}
-function endStage(){
- stopTimer();try{setTimeout(pushMe,400)}catch(e){}
- if(G.review){show('res');sWIN();$('res').innerHTML='<div style="font-size:52px">🧹</div><h2 style="margin:12px 0">Jild tozalandi</h2><div class="xpbig">+'+G.xp+'</div><div class="lbl">PRESTIJ</div><button class="btn mt" onclick="go(\'mist\')">Davom etish</button>';addXP(G.xp);return}
- const stars=G.mistakes===0?3:G.mistakes<=2?2:1;const key=stKey(G.mid,G.s);const prev=PROG[key];
- if(G.first){PROG[key]={done:true,stars,xp:G.xp};addXP(G.xp)}else if(prev&&stars>prev.stars){PROG[key].stars=stars}
- sv('prog6',PROG);show('res');
- let h='<div class="stars3">'+'⭐'.repeat(stars)+'<span style="opacity:.2">'+'⭐'.repeat(3-stars)+'</span></div>';
- h+=G.first?'<div class="xpbig">+'+G.xp+'</div><div class="lbl">PRESTIJ</div>':'<div class="lbl">MASHQ REJIMI · prestij birinchi urinishda yozilgan</div>';
- if(stars===3){confetti(40);sWIN()}else sOK();
- h+='<button class="btn mt" onclick="go(\'home\');openSheet(G.mid)">Davom etish</button>';
- $('res').innerHTML=h;
-}
 
 /* ================= xatolar jildi ================= */
 const STEPS=[1,3,7];
 function pushMist(id){const m=MIST[id]||{step:0,wrong:0};m.wrong++;m.due=Date.now()+STEPS[Math.min(m.step,2)]*864e5;MIST[id]=m;sv('mist6',MIST);hdr()}
-function clearMist(id){const m=MIST[id];if(!m)return;m.step++;if(m.step>=3)delete MIST[id];else m.due=Date.now()+STEPS[Math.min(m.step,2)]*864e5;sv('mist6',MIST);hdr()}
 function dueMist(){const now=Date.now();return Object.keys(MIST).filter(id=>MIST[id].due<=now&&Q[id])}
-function renderMist(){
- if(!PREM.on){$('mist').innerHTML='<h2 style="margin:8px 0 4px">🔁 Xatolar jildi</h2>'+premCard('Xato qilgan savollaringiz 1, 3 va 7 kundan keyin qaytadi va yodda qoladi. Xatolar jildi — Premium imkoniyat.');return}
- const due=dueMist();const all=Object.keys(MIST).filter(id=>Q[id]);
- let h='<h2 style="margin:8px 0 4px">🔁 Xatolar jildi</h2><div class="dim" style="font-size:13.5px">Xato qilgan savollaringiz 1, 3 va 7 kundan keyin qaytadi. Tozalash — har savolga +5 prestij.</div>';
- h+='<div class="card glass center"><div style="font-size:40px;font-weight:900;color:'+(due.length?'var(--bad)':'var(--ok)')+'">'+due.length+'</div><div class="lbl dim" style="font-size:12px;letter-spacing:2px">HOZIR TAKRORGA TAYYOR</div><div class="dim mt" style="font-size:13px">Jami jildda: '+all.length+' ta</div>'+
-  (due.length?'<button class="btn mt" onclick="startReview()">Tozalashni boshlash</button>':'<div class="mt" style="font-size:26px">✨</div>')+'</div>';
- if(all.length)h+='<div class="card glass">'+all.slice(0,30).map(id=>{const m=MIST[id];const left=Math.max(0,Math.ceil((m.due-Date.now())/864e5));const t=plainT(Q[id]);
-  return '<div class="rowline"><div style="flex:1;font-size:13.5px">'+esc(t.slice(0,80))+(t.length>80?'…':'')+'</div><div class="dim" style="font-size:12px;white-space:nowrap">'+(m.due<=Date.now()?'tayyor':left+' kun')+'</div></div>'}).join('')+'</div>';
- h+='<div id="qmist"></div>';
- $('mist').innerHTML=h;qmistLoad();
-}
 // v12: botdagi quizda xato qilingan savollar (server)
-async function qmistLoad(){const el=$('qmist');if(!el||!progId())return;let r;try{r=await api(Object.assign({a:'qmist'},progId()))}catch(e){return}
- if(!r.ok||!r.list.length)return;
- el.innerHTML='<h3 style="margin:16px 0 6px">🎯 Botdagi quiz xatolari ('+r.list.length+')</h3><div class="card glass">'+r.list.slice(0,30).map(x=>'<details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary class="notr" style="cursor:pointer;font-size:13.5px">'+esc(x.q.length>90?x.q.slice(0,88)+'…':x.q)+'</summary><div class="notr" style="font-size:13px;margin-top:6px;line-height:1.5">✅ <b>'+esc(x.a)+'</b><div class="dim" style="margin-top:4px">'+esc(x.e)+'</div></div></details>').join('')+
-  '</div><button class="btn mt" onclick="try{TGW?TGW.openTelegramLink(\'https://t.me/'+r.bot+'?start=quizmis\'):location.href=\'https://t.me/'+r.bot+'?start=quizmis\'}catch(e){}">🔁 Botda «Xatolarim» testini yechish</button>'}
-function startReview(){if(!PREM.on)return premSheet();const ids=shuffle(dueMist()).slice(0,12);if(!ids.length)return;
- G={mid:null,s:'r',ids,idx:0,lives:3,combo:0,xp:0,mistakes:0,first:false,review:true};show('play');renderQ()}
 /* ================= DALILLAR JILDI ================= */
-function renderJild(){
- const E=evSet();
- let h='<h2 style="margin:8px 0 4px">📁 DOYSE jildi</h2><div class="dim" style="font-size:13px;line-height:1.5">'+esc(CASE.nom)+'. Guruhingiz seminarlarda ochgan dalillar shu yerda. Seminarga kelmagan bo‘lsangiz ham o‘qiy olasiz.</div>';
- h+='<div class="card glass"><div style="font-size:12px;letter-spacing:2px;color:var(--gold);font-weight:900;margin-bottom:6px">ISHTIROKCHILAR</div>'+
-  CASE.shaxslar.map(p=>'<div class="rowline"><div class="suspect"><div class="av">'+esc(p.q)+'</div><div><div style="font-weight:800;font-size:14.5px">'+esc(p.ism)+'</div><div class="dim" style="font-size:12.5px">'+esc(p.rol)+'</div></div></div></div>').join('')+'</div>';
- let any=false;
- MISSIONS.slice().reverse().forEach(m=>{
-  const ids=(CASE.m[m.id]||{ev:[]}).ev.map(e=>e.id);const open=ids.filter(id=>E.has(id));
-  if(!open.length)return;any=true;
-  h+='<div class="card glass"><div style="display:flex;align-items:center;gap:8px"><div style="font-weight:900">'+m.ikon+' DOYSE '+m.n+' · '+m.nom+'</div><div class="sp" style="flex:1"></div><div class="dim" style="font-size:12px">'+open.length+'/'+ids.length+'</div></div>';
-  ids.forEach(id=>{const d=evGet(id);if(!d)return;
-   if(E.has(id))h+='<div class="rowline" style="cursor:pointer" onclick="openDoc(\''+id+'\')"><div style="flex:1"><div style="font-size:11px;letter-spacing:1.5px;color:var(--gold);font-weight:900">'+esc(d.n)+' · '+esc(String(d.tur).toUpperCase())+'</div><div style="font-weight:700;font-size:14.5px">'+esc(d.sarlavha)+'</div></div><div>📄</div></div>';
-   else h+='<div class="rowline" style="opacity:.45"><div style="flex:1"><div style="font-size:11px;letter-spacing:1.5px;font-weight:900">'+esc(d.n)+'</div><div style="font-size:13.5px">🔒 Yopiq dalil</div></div></div>';
-  });
-  h+='</div>';
- });
- if(!any)h+='<div class="card glass center dim">Hali birorta dalil ochilmagan. Birinchi seminarda ochiladi.</div>';
- $('jild').innerHTML=h;
-}
-
 /* ================= statistika ================= */
 // v19 (06.10): unvon serverdagi umumiy balldan (yakka mashq prestiji + bot quiz + jonli seminar prestiji) — har qurilmada bir xil
-const PXV=()=>Math.max(XP,(typeof CST!=='undefined'&&CST&&CST.score)||0);
-function semHist(){const L=(typeof CST!=='undefined'&&CST&&CST.sem)||[];if(!L.length)return '';
- return '<div class="card glass"><div class="dim" style="font-size:12px;letter-spacing:2px;margin-bottom:8px">JONLI SEMINARLAR</div>'+L.map(x=>'<div class="rowline"><div style="flex:1"><div style="font-weight:700;font-size:14px">'+(()=>{const m=MISSIONS.find(z=>z.id===x.m);return m?Number(m.n)+'-mavzu. '+m.nom:esc(x.m)})()+'</div><div class="dim" style="font-size:12px">'+esc(String(x.d||'').split('-').reverse().join('.'))+' · '+esc(x.t||'')+(x.pl?' · '+x.pl+'-o‘rin':'')+(x.mvp?' · ⭐ MVP'+(x.mvp>1?' ×'+x.mvp:''):'')+'</div></div><div style="text-align:right"><b>'+Number(x.p)+'</b><div class="dim" style="font-size:12px">'+x.k+'/'+x.q+' · +'+x.x+' ⚡</div></div></div>').join('')+'</div>'}
+
 // v30 (10.10, QARORLAR-FAN-ALMASHTIRISH #10–12): Profil A+ uslubida — ism kartasi · Fanlarim (kartochkalar, v30.js) · Natijalar · Premium · Sozlamalar.
 // PIN bloki, mavzular kesimi (Tayyorlovda), «Fanni o'zgartirish», do'st/A+ (DOYSE tabida) — olib tashlandi.
 // v31 (poll #22): ism — bir marta talaba o'zi, keyin faqat admin
 async function renameMe(){const v=prompt('Familiya va ismingiz (faqat bir marta tuzatiladi):',(ME&&ME.name)||'');if(v==null)return;
  const name=v.replace(/[<>"`\\{}]/g,'').replace(/\s+/g,' ').trim().slice(0,40);if(!nameOk(name))return alert('Familiya va ismni to‘liq yozing (masalan: Karimov Aziz)');
  let r;try{r=await api({a:'me.rename',init:TGW.initData,name},10000,0,true)}catch(e){}
- if(r&&r.err==='once'){sv('nch',1);renderStat();return alert('Ism avval tuzatilgan. Yana o‘zgartirish — admin orqali (botga yozing).')}
- if(!r||!r.ok)return alert('Xato — qayta urining.');sv('nch',1);const own=ld('owner','')===meKey();ME=meFrom(r,ME);sv('me',ME);if(own)sv('owner',meKey());hdr();renderStat()}   // o'sha odam — lokal natija tozalanmaydi
-function renderStat(){
- const PX=PXV();const{r,next}=rankOf(PX);const s=(typeof CST!=='undefined'&&CST)||{};
- const wk=Math.max(WX.w===weekISO()?WX.xp:0,s.wk||0);
- let h='<h2 style="margin:8px 0">Profil</h2>';
- h+='<div class="v3Id"><div class="nm">'+esc((ME&&ME.name)||'')+'</div><div class="sb">'+(typeof v3FanLine==='function'?v3FanLine():esc((ME&&ME.gr)||''))+(ME&&ME.team?' · '+esc(ME.team):'')+'</div>'+
-  '<div class="kp"><div><b>'+r[2]+' '+esc(r[1])+'</b><small>unvon</small></div><div><b>🔥 '+(s.streak||0)+'</b><small>seriya</small></div><div><b>'+PX+'</b><small>prestij</small></div></div>'+
-  (next?'<div class="v3Bar"><i style="width:'+Math.min(100,Math.round(PX/next[0]*100))+'%"></i></div><div class="v3Nx">keyingi unvon: '+next[0]+' prestij</div>':'')+'</div>';
- h+='<div id="v3Hub">'+(typeof v3HubCard==='function'?v3HubCard():'')+'</div>';h+='<div id="v3Fans">'+(typeof v3FanCards==='function'?v3FanCards():'')+'</div>';
- // v31: seminar guruhi (ustoz havolasi bilan) va jamoa; ism — bir marta tuzatiladi
- if(!KO)h+='<div class="v3H">Seminar guruhi</div><div class="card glass">'+(ME&&ME.sgr?'<div class="rowline"><div style="flex:1">'+esc(ME.sgr)+'-guruh</div><b>'+(ME.team?esc(ME.team):'<a href="#" onclick="event.preventDefault();teamStart()">Jamoa tanlash ›</a>')+'</b></div>':'<div class="dim" style="font-size:13px;line-height:1.5">Siz guruhsiz o‘qiyapsiz — barcha mashqlar ochiq. Seminarga qo‘shilish uchun ustozingiz bergan havola yoki QR kodni bosing.</div>')+'</div>';
- h+='<div class="v3H">Natijalar</div><div class="card glass"><div class="rowline"><div style="flex:1">Bu hafta</div><b style="color:var(--gold)">'+wk+' prestij</b></div></div>'+semHist()+'<div class="card glass" onclick="topOpen('+(ME&&ME.sgr?'\'liga\'':'')+')" style="cursor:pointer;display:flex;justify-content:space-between;align-items:center"><span>📊 '+(ME&&ME.sgr?'Jamoalar ligasi va reyting':'Haftalik reyting')+'</span><b>›</b></div>';   // v32 (B2): liga — topOpen oynasida
- h+='<div class="v3H">Premium</div><div class="card glass" onclick="premSheet()" style="cursor:pointer">'+(PREM.on?(PREM.free?'⭐ Premium — guruhingiz uchun bepul':'⭐ Premium · '+fmtDate(PREM.until)+' gacha'):'Bepul tarif · <b style="color:var(--gold)">Premium imkoniyatlari ›</b>')+'</div>';
- h+=(typeof xViewCard==='function'?xViewCard():'')+'<div class="v3H">Sozlamalar</div><div class="card glass"><div id="langBox" style="margin:2px 0 10px"></div>'+
-  '<button class="btn ghost lg-b" onclick="SND=!SND;sv(\'snd\',SND);renderStat()">'+(SND?'🔊 Ovoz: yoqilgan':'🔇 Ovoz: o‘chirilgan')+'</button>'+
-  (TGW&&TGW.initData&&!KO&&!ld('nch',0)?'<button class="btn ghost lg-b mt" onclick="renameMe()">✏️ Ismni tuzatish (1 marta)</button>':'')+
-  (TGW&&TGW.initData?'':'<button class="btn ghost lg-b mt" onclick="logoutMe()">⎋ Profildan chiqish</button>')+'</div>';
- setTimeout(()=>langPick($('langBox')),0);
- $('stat').innerHTML=h;
-}
+ if(r&&r.err==='once'){sv('nch',1);return alert('Ism avval tuzatilgan. Yana o‘zgartirish — admin orqali (botga yozing).')}
+ if(!r||!r.ok)return alert('Xato — qayta urining.');sv('nch',1);const own=ld('owner','')===meKey();ME=meFrom(r,ME);sv('me',ME);if(own)sv('owner',meKey());hdr()}   // o'sha odam — lokal natija tozalanmaydi
 /* ================= JONLI SEMINAR (v9) =================
    WebSocket: server holat o'zgarganda o'zi yuboradi (savol, pauza, javob ochilishi) — telefon so'rab turmaydi.
    Ulanish uzilsa: avtomatik qayta ulanish + vaqtincha moslashuvchan so'rov (savolda 2 s, boshqa paytda 3 s, yashirin tabda 20 s).
@@ -1029,7 +627,6 @@ let JOIN_RE=0;   // 05.10: rad etilgandan keyin «Qayta so‘rash» — yangi so
 function joinRetry(){JOIN_RE=1;lastKey='';liveSync()}
 function errTxt(e){return EMSG[e]||'Kutilmagan xato. Sahifani yangilab ko‘ring.'}
 function nameOk(n){const w=String(n||'').trim().split(/\s+/).filter(x=>x.replace(/[^\p{L}]/gu,'').length>=2);return w.length>=2&&String(n).trim().length>=5}
-
 /* ---- aloqa qatlami ---- */
 const RT={ws:null,room:'',open:false,seq:0,pend:{},retry:0,timer:null,ping:null,poll:null,fails:0};
 function wsUrl(room){const base=/^https?:/.test(API)?API.replace(/^http/,'ws'):((location.protocol==='https:'?'wss://':'ws://')+location.host+API);
@@ -1070,40 +667,8 @@ async function pollRun(){if(!RT.room)return;
  try{const st=await rpc(Object.assign({a:'st'},idp()),7000);RT.fails=0;liveRender(st,false)}catch(e){RT.fails++;netFail()}
  pollKick()}
 try{document.addEventListener('visibilitychange',()=>{if(!document.hidden&&RT.room){if(!RT.ws)rtConnect();pollKick(0)}})}catch(e){}
-
 /* ---- xona ---- */
 const EVB='<button class="btn ghost lg-b small evB" onclick="go(\'jild\')">🗂 Dalillar</button>';
-function renderCls(){
- if(!CR){
-  $('cls').innerHTML='<div class="xhdr" style="padding-top:8px"><span class="lg">'+XL.full(36)+XL.wm()+'</span>'+EVB.replace('btn ghost small evB','xpill')+'</div>'+   // v6 X
-   // 10.10 kech: Boshdagi seminar kartasi shu yerga ko'chdi — bitta karta: seminar holati + xona kodi (xt.js xClsHero)
-   '<div class="xsh" style="margin-top:12px">'+(typeof xClsHero==='function'?xClsHero():'<span class="xlv idle"><i></i>Dars · jonli seminar</span><h2>Seminarga kirish</h2>')+
-   '<label for="roomIn" style="display:block;font:600 13px var(--fb);color:color-mix(in srgb,var(--c-primary-ink) 85%,transparent);margin-top:14px">Proyektordagi QR kodni skanerlang yoki 5 belgili xona kodini kiriting</label>'+
-   '<input id="roomIn" class="rin" style="margin-top:8px" maxlength="6" placeholder="KOD" autocomplete="off" inputmode="latin">'+
-   '<div id="roomErr" class="rer" role="alert"></div>'+
-   '<button class="xgo w" style="margin-top:6px" onclick="joinRoom($(\'roomIn\').value)">Kirish</button></div>'+
-   '<div id="qvzBox">'+(typeof qvzHtml==='function'?qvzHtml():'')+'</div>';   /* 13.10 Quiz vazifasi */
-  if(typeof qvzLoad==='function')qvzLoad();
-  const ri=$('roomIn');if(ri)ri.onkeydown=e=>{if(e.key==='Enter')joinRoom(ri.value)};
-  if(ROOMP&&!renderCls._auto){renderCls._auto=1;setTimeout(()=>{const x=$('roomIn');if(x){x.value=ROOMP.replace(/[^A-Z0-9]/g,'').slice(0,6);joinRoom(x.value)}},50)}
-  return;
- }
- $('cls').innerHTML=EVB+'<div id="clsLive"><div class="card glass center dim">Ulanmoqda…</div></div>'+
-  '<div style="margin-top:30px;padding-top:12px;border-top:1px solid var(--line);text-align:center"><button onclick="leaveRoom()" style="background:transparent;border:1px solid var(--line);color:var(--dim);border-radius:999px;padding:11px 22px;font-size:14px;font-weight:700;font-family:inherit;cursor:pointer">Seminardan chiqish</button></div>';
- lastKey='';JOINED='';rtStart(CR);
-}
-async function joinRoom(code){
- if(KO){alert('👁 Talaba ko‘zi rejimida jonli seminarga qo‘shilmaysiz — proyektorda ko‘rinib qolmaslik uchun.');return}
- const c=String(code||'').trim().toUpperCase().replace(/[^A-Z0-9]/g,'');const er=$('roomErr');
- if(c.length<4){if(er)er.textContent='Xona kodi 5 ta belgidan iborat.';return}
- if(er)er.textContent='Tekshirilmoqda…';
- let r;try{r=await api({a:'room',room:c})}catch(e){if(er)er.textContent=errTxt('net');return}
- if(!r.ok){if(er)er.textContent=errTxt(r.err);return}
- if(r.lec||r.gst)LEC=1;   // ma'ruza / masofaviy guruh: kanal talabi yo'q (20.10, 21.10 poll)
- CR=c;sv('leftRoom','');sWIN();renderCls();
-}
-async function leaveRoom(){if(!await xConfirm('Jonli seminardan chiqasizmi? Xona kodi bilan qayta kira olasiz.',{ok:'Chiqish',no:'Qolish',danger:1}))return;
- if(CR)sv('leftRoom',CR);CR=null;lastKey='';JOINED='';rtStop();try{history.replaceState(null,'',location.pathname)}catch(e){}go('home')}
 // Qo'shilish (idempotent): ism va jamoa tekshiriladi
 async function liveSync(){
  if(!CR||!ME)return;
@@ -1130,258 +695,29 @@ async function liveSync(){
  }
  pollKick(0);
 }
-function nameForm(){const box=$('clsLive');if(!box)return;lastKey='nameform';
- box.innerHTML='<div class="glass card"><div style="font-weight:900;font-size:18px">✍️ Familiya va ismingiz</div><div class="dim mt" style="font-size:13px">Jurnal va natijalarda shu nom bilan ko‘rinasiz.</div>'+
-  '<label for="nfIn" class="dim" style="display:block;font-size:12px;margin-top:12px">Familiya Ism</label><input id="nfIn" maxlength="40" autocomplete="name" value="'+esc(nameOk(ME.name)?ME.name:'')+'" placeholder="Masalan: Karimov Aziz" style="width:100%;box-sizing:border-box;background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:12px;color:var(--txt);font-size:16px;margin-top:6px">'+
-  '<div id="nfErr" role="alert" style="color:var(--bad);font-size:13px;min-height:18px;margin-top:8px"></div><button class="btn mt" id="nfBtn">Davom etish</button></div>';
- const go2=()=>{const v=$('nfIn').value.replace(/[<>"`\\{}]/g,'').replace(/\s+/g,' ').trim().slice(0,40);if(!nameOk(v)){$('nfErr').textContent=errTxt('name');return}
-  const k0=meKey();ME.name=v;sv('me',ME);if(ld('owner','')===k0)sv('owner',meKey());hdr();JOINED='';lastKey='';liveSync();pushMe()};
- $('nfBtn').onclick=go2;$('nfIn').onkeydown=e=>{if(e.key==='Enter')go2()};
-}
-async function teamForm(){const box=$('clsLive');if(!box)return;lastKey='teamform';
- box.innerHTML='<div class="glass card center dim">Jamoalar yuklanmoqda…</div>';
- let teams=[],ag=0;try{const r=await api({a:'room',room:CR});teams=r.teams||[];ag=r.ag?1:0}catch(e){}
- if(ag){box.innerHTML='<div class="glass card"><div style="font-weight:900;font-size:18px">🎓 Guruhingizni tanlang</div><div class="dim mt" style="font-size:13px">Natija akademik guruhlar kesimida ham ko‘rinadi.</div><div class="pills mt" id="tfP"></div></div>';   // 22.10: akademik guruh — faqat shu xona uchun
-  teams.forEach(t=>{const b=document.createElement('button');b.className='pill'+(t===ME.ag?' on':'');b.textContent=t;b.onclick=()=>{ME.ag=t;ME.agR=CR;sv('me',ME);JOINED='';lastKey='';liveSync()};$('tfP').appendChild(b)});return}   // oldingi tanlov belgilangan (taklif)
- if(teams.length===1){ME.team=teams[0];sv('me',ME);TEAMS=teams;sv('teams',TEAMS);hdr();JOINED='';lastKey='';return liveSync()}
- box.innerHTML='<div class="glass card"><div style="font-weight:900;font-size:18px">👥 '+(LEC?'Guruhingizni tanlang':'Jamoangizni tanlang')+'</div><div class="dim mt" style="font-size:13px">'+(LEC?'Ma’ruzada guruhlar o‘zaro bellashadi.':'O‘qituvchi jamoalar ro‘yxatini o‘zgartirgan.')+'</div><div class="pills mt" id="tfP"></div></div>';
- teams.forEach(t=>{const b=document.createElement('button');b.className='pill';b.textContent=t;b.onclick=()=>{ME.team=t;sv('me',ME);TEAMS=teams;sv('teams',TEAMS);hdr();JOINED='';lastKey='';if(ME.tg&&TGW&&TGW.initData)api({a:'tg.team',init:TGW.initData,fan:ME.fan,team:t},8000,0,true).catch(()=>{});liveSync()};$('tfP').appendChild(b)});   // v31: tanlov serverga ham
- if(!teams.length)$('tfP').innerHTML='<div class="dim">Jamoalar topilmadi.</div>';
-}
-function clsMsg(ic,t,sub,key){const box=$('clsLive');if(!box)return;if(key&&lastKey===key)return;lastKey=key||'';clearInterval(LT);LT=null;
- box.innerHTML='<div class="glass card center"><div style="font-size:42px">'+ic+'</div><div class="mt" style="font-weight:800">'+t+'</div>'+(sub?'<div class="dim mt" style="font-size:13px">'+sub+'</div>':'')+'</div>'}
-function stageBar(){const cur=STAGES.indexOf(META.stg);return '<div class="stepbar">'+STAGES.map((s,i)=>'<span class="'+(i<cur||META.ph==='vote'||META.ph==='ve'||META.ph==='end'?'done':(i===cur?'on':''))+'"></span>').join('')+'</div>'}
-function introScreen(box){ // v6 X lobbi: xona kodi + ulanganlar soni (faqat raqam yangilanadi), jamoalar, «tayyorman»; pastda o'tgan safar, vazifa, 1-dalil, reja
- const m=mById(META.mid);const c=CASE.m[META.mid]||{oldin:[],vazifa:''};const e1=evGet(META.mid+'e1');
- const TM=(Array.isArray(META.teams)&&META.teams.length?META.teams:TEAMS)||[],fn=(typeof v3Def==='function'?v3Def(v3Cur()).n:'Jinoyat huquqi');
- box.innerHTML='<div class="xsh"><span class="xlv xlive"><i></i>Jonli · '+esc(fn)+' · '+esc((ME.gr||'')+'-guruh')+'</span><h2>'+Number(m.n)+'-missiya seminari</h2><p>'+esc(m.nom)+'</p>'+
-  '<div class="cd"><div><small>Xona kodi</small><b>'+esc(CR)+'</b></div><div class="n"><b id="lobCnt" data-x="1">'+Number(META.n||0)+'</b><small>kishi ulandi</small></div></div></div>'+
-  (META.ind?'<div class="glass card mt center"><div style="font-size:34px">🎓</div><div style="font-weight:900;font-size:19px;margin-top:4px">'+esc(ME.name)+'</div><div class="dim mt" style="font-size:14px;line-height:1.5">Bugun har kim o‘zi uchun ishlaydi. Eng yaxshi 10 talaba ekranda ko‘rsatiladi.</div></div>':'<div class="xsec"><b>Jamoangiz</b><span>'+TM.length+' jamoa</span></div><div class="xtms">'+TM.map(t=>'<div class="xtm2'+(t===ME.team?' on':'')+'" style="--tc:'+xTeamCol(t)+'">'+xShield(t,34)+'<div style="min-width:0"><b>'+esc(t)+'</b><small>'+(t===ME.team?'Siz · '+esc(shortName(ME.name))+(window.yCB?yCB():''):'jamoa')+'</small></div>'+(t===ME.team?'<span class="okc">'+IC('check')+'</span>':'')+'</div>').join('')+
-  (TM.length%2?'<div style="display:grid;place-items:center">'+XD('salom',78,'#E9A20F',1)+'</div>':'')+'</div>')+
-  '<div class="xready">'+IC('check','sm')+(META.ind?'Tayyorman':esc(ME.team)+' — tayyorman')+'</div><div class="xwait dotp">'+(stKind(META.plan,'a')==='a'?'Ustoz BLITS bosqichini boshlashini kuting':'Ustoz birinchi bosqichni boshlashini kuting')+'</div>'+
-  (META.plan?'<div class="card glass center mt"><div class="dim" style="font-size:12px;letter-spacing:2px">BUGUNGI REJA</div><div style="font-weight:800;margin-top:6px;line-height:1.7">'+STAGES.filter(x=>META.plan[x]).map(x=>{const m=stMeta(META.plan,x);return '<span style="white-space:nowrap">'+m[1]+' '+esc(m[0])+'</span>'}).join(' → ')+'</div></div>':'')+
-  '<div class="glass card mt"><div class="qtag">O‘TGAN SAFAR</div><div class="recap">'+c.oldin.map(x=>'<div>'+esc(x)+'</div>').join('')+'</div>'+
-  '<div class="qtag" style="margin-top:14px">BUGUNGI VAZIFA</div><div style="font-size:15px;font-weight:700;line-height:1.5">'+esc(c.vazifa)+'</div></div>'+
-  '<div class="qtag" style="margin:14px 4px 0">🔓 BUGUNGI 1-DALIL</div>'+docHTML(e1,!!(e1&&e1._locked))+
-  '<div class="dim" style="font-size:12.5px;line-height:1.5;margin:12px 4px">Keyingi dalil har jamoaga o‘z natijasi bilan ochiladi: BLITS 50%, BRIFING 60%, EKSPERTIZA 70%. Har bosqich 20 ball. Savol paytida ilovadan chiqmang — bu qayd etiladi.</div>';
-}
 // v15: har jamoa o'z natijasi bilan (chegara: BLITS 50, BRIFING 60, EKSPERTIZA 70); guruh % — kichik
-function stageEndScreen(box){
- const s=META.stg;const nm=stMeta(META.plan,s)[0];const R=META.res||{},T=R.t||{},th=R.th||(SEMSCORE.TH[s]||0),my=T[ME.team]||{p:0};const pct=Number(my.p)||0;const ne=META.ne||(STAGE_EV[s]?META.mid+'e'+STAGE_EV[s]:'');
- let h='<div class="glass card center">'+stageBar()+'<div class="qtag">'+nm+' YAKUNLANDI</div><div style="font-size:44px;font-weight:900;color:'+(!th||pct>=th?'var(--ok)':'var(--bad)')+'">'+pct+'%</div><div class="dim" style="font-size:12.5px">'+(META.ind?'sizning natijangiz':'jamoangiz ('+esc(ME.team)+') natijasi')+(th?' · chegara '+th+'%':'')+'</div>'+
-  '<div class="gauge"><i style="width:'+Math.min(100,pct)+'%"></i>'+(th?'<div class="mk" style="left:'+th+'%"></div>':'')+'</div>'+
-  (META.ind?[]:Object.keys(T)).map(t=>'<div class="tmrow'+(t===ME.team?' me':'')+'"><span>'+esc(t)+'</span><div class="gauge"><i style="width:'+Math.min(100,T[t].p||0)+'%"></i>'+(th?'<div class="mk" style="left:'+th+'%"></div>':'')+'</div><b>'+(T[t].p||0)+'%</b><span>'+(STAGE_EV[s]?(T[t].o?'🔓':'🔒'):'')+'</span></div>').join('')+
-  '<div class="dim" style="font-size:12px;margin-top:6px">guruh: '+(Number(R.pct!=null?R.pct:META.pct)||0)+'%</div></div>';
- if(R.duel&&R.duel.champ)h+='<div class="card glass center" style="border-color:var(--gold)">⚔️ <b>DUEL chempioni:</b> '+esc(R.duel.champ)+(R.duel.champ===ME.team?'<div class="mt" style="color:var(--gold);font-weight:800">'+(META.ind?'Bu siz! 🏆':'Bu sizning jamoangiz! 🏆')+'</div>':'')+'</div>';
- if(R.mvp)h+='<div class="card glass center" style="border-color:var(--gold)">⭐ <b>Eng yaxshi ishtirokchi:</b> '+esc(R.mvp.n)+(window.yCB&&SEMSCORE.pkey(R.mvp.n)===SEMSCORE.pkey(ME.name)?yCB():'')+(META.ind?'':' <span class="dim">· '+esc(R.mvp.tm)+'</span>')+(SEMSCORE.pkey(R.mvp.n)===SEMSCORE.pkey(ME.name)?'<div class="mt" style="color:var(--gold);font-weight:800">Bu siz! Shaxsiy ligaga +3 ball 🎉</div>':'')+'</div>';
- if(STAGE_EV[s]&&my.o){const d=evGet(ne);h+='<div class="dim center" style="font-size:12px;letter-spacing:2px;margin:12px 0 0;color:var(--gold)">🔓 '+(META.ind?'SIZGA':'JAMOANGIZGA')+' YANGI DALIL OCHILDI'+(my.by?' (sotib olindi ← '+esc(my.by)+')':'')+'</div>'+docHTML(d,!!(d&&d._locked))}
- else if(STAGE_EV[s])h+='<div class="card glass center"><div style="font-size:34px">🔒</div><div style="font-weight:800">'+(META.ind?'Dalil sizga yopiq qoldi':'Dalil jamoangizga yopiq qoldi')+'</div><div class="dim mt" style="font-size:13px">'+(META.ind?'Siz chegaraga yetmadingiz. Keyingi bosqichda ko‘proq to‘g‘ri javob bering — dalilni o‘qituvchi ham ochib berishi mumkin.':'Jamoangiz chegaraga yetmadi. Dalilni ochgan jamoadan sotib olish mumkin (−5 ball) — bu haqda o‘qituvchi qaror qiladi.')+'</div></div>';
- // v20: shaxsiy bosqich bali va jamoalarning umumiy hisobi (serverdan)
- const mp=(R.pp||{})[SEMSCORE.pkey(ME.name)];
- if(mp)h+='<div class="card glass center"><div class="dim" style="font-size:12.5px">Sizning bosqich natijangiz</div><div style="font:800 30px var(--hf);color:var(--gold)">'+mp[0]+' <span style="font-size:15px">/ 20</span></div><div class="dim" style="font-size:12.5px">'+Math.round(mp[1])+' / '+mp[3]+' to‘g‘ri</div></div>';
- const TT=(META.tot||[]).slice().sort((a,b)=>b.p-a.p),myI=TT.findIndex(x=>x.n===ME.team);   // masofaviy: TOP-10 + o'z o'rni
- if(TT.length)h+='<div class="card glass"><div class="dim" style="font-size:12px;letter-spacing:2px;margin-bottom:6px">'+(META.ind?'TOP-10'+(myI>=10?' · siz '+(myI+1)+'-o‘rinda':''):'UMUMIY HISOB')+'</div>'+(META.ind?TT.slice(0,10):TT).map((x,i)=>'<div class="rowline'+(x.n===ME.team?' meRow':'')+'"><div style="width:26px;font-weight:900">'+(i+1)+'</div><div style="flex:1;font-weight:800">'+esc(x.n)+(x.n===ME.team?' · siz':'')+'</div><b style="color:var(--gold)">'+x.p+'</b></div>').join('')+'</div>';
- LAST_SE={nm,pct,mp:mp?mp[0]:null};
- h+='<div class="card glass center dim"><span class="dotp">Keyingi bosqichni o‘qituvchi boshlaydi…</span></div>';
- box.innerHTML=h;
-}
 /* v20: bosqich ochilishi (proyektordagidek) — ikonka, nom, qoida, jamoangiz o'rni, sardor, oldingi bosqich; so'ng 3-2-1.
    Server bosqichning 1-savoliga 6 s qo'shadi — ochilish javob vaqtidan olinmaydi. Kech ochilgan telefonda — qolgan vaqtga moslanadi. */
 let LAST_SE=null,LAST_INTRO='';
-function stageIntro(st,qq){
- if(Number(st.qi)!==0||!qq)return;const key=CR+'|'+st.stg;if(LAST_INTRO===key)return;
- const total=Math.round((qq.sec||60)*(qq.g?1000:800))+6000,left=Number(qq.left)||0,rem=Math.min(6000,6000-(total-left));
- if(rem<900)return;LAST_INTRO=key;
- const k=stKind(st.plan,st.stg),m=STAGE_META[k]||STAGE_META[st.stg]||['',''];
- const TT=(st.tot||[]).slice().sort((a,b)=>b.p-a.p),pl=TT.findIndex(x=>x.n===ME.team),cap=(st.cap||{})[ME.team];
- let o=$('lvIntro');if(!o){o=document.createElement('div');o.id='lvIntro';document.body.appendChild(o)}
- o.innerHTML='<div class="li-ic">'+m[1]+'</div><div class="li-nm">'+esc(m[0])+'</div><div class="li-tg">'+esc(GAME_INTRO[k]||'')+'</div>'+
-  (pl>=0?'<div class="li-row">'+(st.ind?'🎓 Siz':'🛡 '+esc(ME.team))+' — '+(pl+1)+'-o‘rinda · '+TT[pl].p+' ball</div>':'<div class="li-row">🛡 '+esc(ME.team||'')+'</div>')+
-  (cap&&!st.ind?'<div class="li-row">👑 Sardor: '+esc(cap)+'</div>':'')+
-  (LAST_SE?'<div class="li-sub">Oldingi bosqich ('+esc(LAST_SE.nm)+'): '+(st.ind?'siz '+LAST_SE.pct+'%':'jamoangiz '+LAST_SE.pct+'%'+(LAST_SE.mp!=null?' · siz '+LAST_SE.mp+' ball':''))+'</div>':'')+
-  '<div class="li-cd" id="liCd"></div>';
- o.classList.add('on');try{sDOC();vib([30,40,30])}catch(e){}
- const t0=Date.now(),cd=$('liCd');clearInterval(stageIntro.t);
- stageIntro.t=setInterval(()=>{const r=rem-(Date.now()-t0);if(r<=0){clearInterval(stageIntro.t);o.classList.remove('on');return}
-  if(r<=3000){const n=Math.ceil(r/1000);if(cd.textContent!==String(n)){cd.textContent=n;cd.classList.remove('pop');void cd.offsetWidth;cd.classList.add('pop');try{sTICK();vib(20)}catch(e){}}}},100);
-}
-function lateRules(){const M=$('modal'),I=$('modalIn');if(!M||!I)return;
- I.innerHTML='<h3 style="margin:0 0 8px">👋 Seminar davom etmoqda</h3><div style="font-size:14px;line-height:1.6">• Faqat siz qo‘shilgandan keyin ochilgan savollar hisoblanadi.<br>• Har savolga birinchi javobingiz qabul qilinadi.<br>• To‘g‘ri/xato — o‘qituvchi javobni ochganda ko‘rinadi.<br>• Ilovadan chiqmang: 1-marta ogohlantirish, 2-marta savol 0 ball, 3-marta javob yopiladi.<br>• Jamoangiz foizi yangi dalil ochadi.</div><button class="btn mt" onclick="closeModal()">Tushundim</button>';
- M.classList.remove('hide')}
 async function sendAns(q,v){
  let last={err:'net'};
  for(let i=0;i<3;i++){try{const r=await rpc(Object.assign({a:'ans',q,v},idp()),5000);if(!r||r.err!=='slow')return r;last=r}catch(e){last={err:'net'}}
   await new Promise(z=>setTimeout(z,350+i*450))}
  return last;
 }
-function voteScreen(box,openId,my){
- let h='<div class="glass card">'+stageBar()+'<div class="qtag">GUMON OVOZI · DOYSE '+mById(META.mid).n+'</div><div style="font-weight:900;font-size:19px;line-height:1.35">Sizningcha, «SOYA» kim?</div><div class="dim" style="font-size:13px;margin-top:6px">Bugungi dalillarga tayanib ovoz bering. To‘g‘ri javob faqat oxirgi seminarda konvert ochilganda ma’lum bo‘ladi.</div></div>';
- const closed=META.ph==='ve';
- h+=CASE.gumon.map((id,i)=>{const p=person(id);return '<button class="opt'+(my!=null&&Number(my)===i?' sel':'')+'" data-v="'+i+'"'+(my!=null||closed?' disabled':'')+'><div class="suspect"><div class="av">'+esc(p.q)+'</div><div><div style="font-weight:800">'+esc(p.ism)+'</div><div class="dim" style="font-size:12.5px">'+esc(p.rol)+'</div></div></div></button>'}).join('');
- if(my!=null)h+='<div class="izb g">✅ Ovozingiz qabul qilindi. Natija proyektorda.</div>';
- else if(closed)h+='<div class="izb">⏱ Ovoz berish yopildi.</div>';
- h+='<div id="voteErr" role="alert" class="dim center" style="color:var(--bad);font-size:13px;min-height:18px"></div>';
- box.innerHTML=h;
- if(my==null&&!closed)box.querySelectorAll('[data-v]').forEach(b=>b.onclick=async()=>{const i=Number(b.dataset.v);
-  if(!await xConfirm(person(CASE.gumon[i]).ism+' — ovozingizni tasdiqlaysizmi?',{ok:'Ovoz berish'}))return;
-  box.querySelectorAll('[data-v]').forEach(x=>x.disabled=true);
-  const r=await sendAns(openId,i);
-  if(r&&r.err){$('voteErr').textContent='⚠ '+errTxt(r.err);box.querySelectorAll('[data-v]').forEach(x=>x.disabled=false);if(r.err==='nojoin'){JOINED='';liveSync()}return}
-  clsAns[CR+'|'+openId]={a:i};sv('cans',clsAns);sOK();lastKey='';liveRender(META,true)});
-}
-function podium(f){const t=((f&&f.t)||[]).slice(0,3);if(t.length<2)return '';   // v6 X: jamoa rangidagi ustunlar, 1-o'rinda Doysecha «G'olib»
- const H=[176,136,112],ord=t.length===3?[1,0,2]:[1,0];
- return '<div class="xpod">'+ord.map(r=>{const x=t[r],c=xTeamCol(x.n);return '<div class="xpd'+(x.n===ME.team?' me':'')+'" style="height:'+H[r]+'px;background:'+c+'">'+(r===0?'<span style="margin-top:-62px">'+XD('golib',64,c,1)+'</span>':'')+'<b>'+(r+1)+'</b><span>'+esc(x.n)+'</span><small>'+Number(x.p)+' ball</small></div>'}).join('')+'</div>'+
-  ((f.mv||[]).length?'<div class="xwt"><div class="qtag">'+IC('star','sm f-gold fill')+' ENG YAXSHI ISHTIROKCHILAR</div>'+f.mv.map(m=>'<div style="margin-top:6px"><b>'+esc(m.n)+'</b><span class="dim"> · '+esc(m.t)+(m.k>1?' · ×'+m.k:'')+'</span></div>').join('')+'</div>':'')}
-function endScreen(box,st){
- const R=clsRes[CR]||{};const ids=Object.keys(R);let ok=ids.filter(k=>R[k]).length,tot=ids.length,sp='';
- const ps=st&&st.fin&&st.fin.ps&&st.fin.ps[SEMSCORE.pkey(ME.name)];   // v20: serverdagi natija (qayta ochilsa ham bir xil)
- if(ps){ok=ps[0];tot=ps[1];sp='<div class="dim" style="font-size:12.5px;margin-top:6px">Seminar bali: <b>'+ps[2]+'</b> / 100 · ⚡ +'+ps[3]+' prestij</div>'}
- const f=st&&st.fin,T=(f&&f.t)||[],m=mById(META&&META.mid),nm=(typeof dueMist==='function'?dueMist().length:0);
- box.innerHTML='<div class="center"><div class="dim" style="font-size:13px">'+(m.n?Number(m.n)+'-missiya seminari yakunlandi':'Seminar yakunlandi')+'</div><h2 style="margin:2px 0 0;font-size:26px">'+(T[0]&&T[0].p>0?esc(T[0].n)+' g‘olib!':'Ish yopildi')+'</h2></div>'+podium(f)+
-  '<div class="xwt"><div class="hd">'+xShield(ME.team,30)+'<div style="flex:1;min-width:0"><small>Sizning hissangiz</small><b style="font-size:24px">'+(ps?'+'+ps[2]+' ball':ok+' to‘g‘ri')+'</b></div><div style="text-align:right"><b>'+ok+' / '+tot+'</b><small>to‘g‘ri</small></div></div>'+
-  (ids.length?'<div class="xqrow">'+ids.slice(0,20).map((k,i)=>'<i class="'+(R[k]?'':'x')+'">'+(i+1)+'</i>').join('')+'</div>':'')+sp+'</div>'+
-  (nm?'<button class="btn mt" onclick="go(\'mist\')">🗂 '+nm+' ta xatoni ko‘rish</button><div class="xwait">Xatolar jildiga qo‘shildi</div>':'<button class="btn mt" onclick="go(\'mist\')">🔁 Xatolarim ustida ishlash</button>')+
-  '<button class="btn ghost lg-b mt" onclick="go(\'jild\')">📁 Ochilgan dalillarni o‘qish</button>'+
-  (typeof v3ShareSheet==='function'?'<button class="btn ghost lg-b mt" onclick="v3SemShare('+ok+','+tot+','+(ps?ps[2]:'null')+')">📸 Natijani ulashish / Story</button>':'');   // v30
-}
 // v6 X: javobdan keyin kutish — jamoalar jonli jadvali, qolgan vaqt va keyingi savol (#20); faqat raqamlar yangilanadi
-function xWaitHtml(done){const TT=((META&&META.tot)||[]).slice().sort((a,b)=>b.p-a.p),mx=Math.max(1,...TT.map(x=>x.p||0)),qi=Number(META&&META.qi)||0,qn=Number(META&&META.qn)||0;
- return '<div class="hd">'+XD('oylayapti',60,xTeamCol(ME.team),1)+'<div style="flex:1;min-width:0"><b>'+(done?'Javob qabul qilindi':'Javob yuborilmoqda…')+'</b><small>Natija ustoz ochganda chiqadi</small></div></div>'+
-  (TT.length?TT.slice(0,6).map((x,i)=>'<div class="xst'+(x.n===ME.team?' me':'')+'"><span>'+(i+1)+'</span><span style="min-width:0"><span style="display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(x.n)+'</span><span class="bb"><i style="background:'+xTeamCol(x.n)+';transform:scaleX('+((x.p||0)/mx).toFixed(3)+')"></i></span></span><span>'+Number(x.p||0)+'</span></div>').join(''):'')+
-  '<div class="xnx">'+IC('hourglass','sm')+'<span>'+(qi+1<qn?'Keyingi: '+(qi+2)+'/'+qn+'-savol':'Bosqich yakuni')+'</span><b id="xWtT"></b></div>'}
 // v30: seminar natijasi — jamoa o'rni (fin.t tartibi) va shaxsiy ball; chatga kartochka yoki Story
-function v3SemShare(ok,tot,sc){const f=META&&META.fin,rk=f&&ME.team?((f.t||[]).findIndex(x=>x.n===ME.team)+1):0;
- v3ShareSheet({fan:'jh',tag:'Seminar',big:sc!=null?sc+'/100':ok+'/'+tot,sub:rk?(META.ind?rk+'-o‘rin':'Jamoa '+ME.team+' · '+rk+'-o‘rin'):ok+' / '+tot+' to‘g‘ri',
-  cap:'⚖ <b>Jinoyat huquqi seminari</b>: '+(sc!=null?'<b>'+sc+'</b>/100 ball':'<b>'+ok+'/'+tot+'</b>')+(rk?(META.ind?' · '+rk+'-o‘rin 🏆':' · jamoamiz '+rk+'-o‘rinda 🏆'):'')+'\nDOYSE’da sen ham sinab ko‘r 👇',btn:'⚖ DOYSE’ni ochish'})}
 // Serverdan kelgan holatni chizish. bc=true — umumiy (broadcast) holat: shaxsiy javob mahalliy xotiradan olinadi.
-async function liveRender(st,bc){
- if(!CR||!st)return;const box=$('clsLive');if(!box)return;
- if(st.err==='room'){clsMsg('🕵️','Seminar topilmadi','Kod: '+esc(CR)+'. Xona yopilgan bo‘lishi mumkin.','noroom');rtStop();return}
- if(st.err)return;
- if(lastKey==='nameform'||lastKey==='teamform')return;
- if(JOINED!==CR&&(lastKey==='pend'||lastKey==='rej')){if(lastKey==='pend'&&bc)pollKick(300);return}   // 05.10: tasdiq kutilmoqda — holat o'zgarsa darhol qayta so'raladi
- META=st;
- if(st.kicked||(st.kk||[]).includes(ME.sid)){clsMsg('🚫','Seminardan chetlatildingiz','O‘qituvchiga murojaat qiling.','kick');rtStop();return}
- // jamoa nomi o'zgargan bo'lsa — yangisiga o'tish (yoki tanlash)
- if(Array.isArray(st.teams)&&st.teams.length&&!st.teams.includes(ME.team)){
-  let t=ME.team,h=0;const ren=st.ren||{};while(!st.teams.includes(t)&&ren[t]&&h++<10)t=ren[t];
-  if(st.teams.includes(t)){ME.team=t;sv('me',ME);hdr()}else{JOINED='';return teamForm()}
- }
- if(JOINED!==CR)return;
- const evs=[...new Set((st.ev||[]).concat(((st.evT||{})[ME.team])||[]))],ek=evs.slice().sort().join(',');   // v15: guruh + jamoa dalillari
- if(st.ex!=null)lvxInit(st.ex);
- if(ek!==evKeyL){const had=new Set(EVOPEN);const need=evs.some(id=>!had.has(id)||!EVTXT[id]);evKeyL=ek;if(need){await evRefresh();lastKey=''}}
- if(st.lk){clsMsg('🔇','O‘qituvchini tinglang','Ekran o‘qituvchi tomonidan vaqtincha qulflandi.','lk');return}
- if(st.pz){clsMsg('⏸','Pauza','O‘qituvchi o‘yinni vaqtincha to‘xtatdi.','pz');return}
- const ph=st.ph||'lobby';const openId=st.open||'';
- if(ph==='end'||st.ended){const ek='end'+(st.fin?1:0);if(lastKey!==ek){const first=!String(lastKey).startsWith('end');lastKey=ek;clearInterval(LT);endScreen(box,st);if(first){confetti(30);sWIN();vib(30);syncCfg(true)}}if(st.fin)rtStop();else if(!box._finT)box._finT=setTimeout(rtStop,30000);return}
- if(ph==='lobby'){const k='lobby|'+st.mid+'|'+(EVTXT[st.mid+'e1']?1:0)+'|'+JSON.stringify(st.plan||'');if(lastKey!==k){lastKey=k;introScreen(box)}else{const c=$('lobCnt');if(c)c.textContent=c.dataset.x?Number(st.n||0):(st.n?' · qo‘shilganlar: '+Number(st.n):'')}return}   // tezlik-v6: soni o'zgarsa — faqat raqam
- if(ph==='se'){const my=((st.res||{}).t||{})[ME.team]||{},k='se|'+st.stg+'|'+(st.ne||'')+'|'+st.pct+'|'+(my.o?1:0)+'|'+(my.by||'')+'|'+(st.ne&&EVTXT[st.ne]?1:0)+'|'+((st.res||{}).mvp?1:0);if(lastKey!==k){lastKey=k;clearInterval(LT);stageEndScreen(box);if(my.o&&st.ne){sDOC();vib([40,60,40])}}return}
- if(ph==='vote'||ph==='ve'){const my=(st.my&&st.my.a!=null)?st.my.a:((clsAns[CR+'|'+openId]||{}).a);const k='vote|'+ph+'|'+openId+'|'+(my!=null?my:'');if(lastKey!==k){lastKey=k;clearInterval(LT);voteScreen(box,openId,my)}return}
- // savol
- const qq=st.q;
- if(qq&&LVX.lock){if(lastKey!=='cheat'){lastKey='cheat';clearInterval(LT);box.innerHTML='<div class="glass card center" style="border-color:var(--bad)"><div style="font-size:46px">⛔</div><div class="mt" style="font-weight:900;color:var(--bad)">Javob berish yopildi</div><div class="dim mt" style="font-size:13px">Siz savol paytida ilovadan 3 marta chiqdingiz. Seminarning qolgan qismida javob bera olmaysiz. O‘qituvchiga xabar yuborildi.</div></div>'}return}
- if(!qq){if(lastKey!=='wait'){lastKey='wait';clearInterval(LT);box.innerHTML='<div class="glass card center dim"><span class="dotp">Keyingi savol…</span></div>'}return}
- if(st.duel&&st.duel.on&&!st.duel.on.includes(ME.team)){const k='watch|'+openId;if(lastKey!==k){lastKey=k;clearInterval(LT);box.innerHTML=duelWatch(st)}return}   // 22.10: yarim final/final — tomosha
- if(qq.evo)evLoad(qq.evo);
- const key=CR+'|'+openId,loc=clsAns[key];
- if(st.my&&st.my.a!=null&&!loc){clsAns[key]={a:st.my.a};sv('cans',clsAns)}
- const myA=(st.my&&st.my.a!=null)?st.my.a:(loc?loc.a:undefined);
- if(lastKey!=='q|'+openId){
-  lastKey='q|'+openId;box._w5=0;stageIntro(st,qq);if(window.yGate&&yGate.mid&&window.yGateX){yGateX();yGate.mid=0}   // kanal taklifi yangi savolni to'smasin
-  const sm=({Q:['QUIZ',''],D:['DUEL','']})[st.kind]||STAGE_META[String(qq.st).slice(3)]||['SAVOL',''];   // 22.10: arenada Quiz/Duel Blits bankidan — nomi bosqich turidan
-  const tp=((st.tot||[]).find(x=>x.n===ME.team)||{}).p;   // v6 X: jamoa · ball, bosqich chipi, «Javob vaqti» + chiziq
-  box.innerHTML='<div class="glass card" style="padding:12px 16px">'+stageBar()+'<div class="xqh"><span style="display:flex;align-items:center;gap:8px;font:800 14.5px var(--fd);min-width:0">'+xShield(ME.team,24)+esc(ME.team)+(tp!=null?' · '+Number(tp)+' ball':'')+'</span><span class="xstp">'+esc(sm[0])+' · '+(Number(st.qi)+1)+'/'+Number(st.qn)+'</span></div><div class="xqh" style="margin-top:10px"><span class="dim" style="font-size:13px">Javob vaqti</span><b id="lvT" aria-live="off" style="font-variant-numeric:tabular-nums"></b></div><div class="xtb2"><b id="xTb"></b></div>'+(qq.g&&Number(st.qi)===0?'<div class="dim" style="font-size:12.5px;margin-top:4px">'+esc(GAME_INTRO[qq.g]||'')+'</div>':'')+duelBanner(st.duel)+'</div><div id="lvQ"></div>';
-  qCtl=qView($('lvQ'),qq,'SAVOL',async a=>{
-   clsAns[key]={a};sv('cans',clsAns);sTICK();vib(25);{const os=$('lvQ').querySelector('.opts.kt');if(os)os.classList.add('has')}
-   const w=document.createElement('div');w.className='xwt';w.id='lvWait';w.innerHTML=xWaitHtml(0);$('lvQ').appendChild(w);
-   const r=await sendAns(openId,a);
-   const ww=$('lvWait');
-   if(r&&r.ok){if(ww)ww.innerHTML=xWaitHtml(1);chnNudge();return}
-   if(ww){ww.className='izb';ww.textContent='⚠ '+errTxt(r&&r.err)}
-   if(r&&r.err==='nojoin'){JOINED='';liveSync()}
-   if(r&&r.err==='cheat'){LVX.lock=1;lvxSave();lastKey='';liveRender(META,true);return}
-   if(r&&['paused','bad','locked','net','srv','slow','nojoin'].includes(r.err)){delete clsAns[key];sv('cans',clsAns);
-    setTimeout(()=>{if(lastKey==='q|'+openId&&!META.reveal){lastKey='';liveRender(META,true)}},1800)}
-  });
-  box._end=Date.now()+(Number(qq.left)||0);box._q=openId;
-  ktTiles(qq);
-  if(myA!==undefined&&myA!==null){qCtl.lock();markMine($('lvQ'),qq,myA);const os=$('lvQ').querySelector('.opts.kt');if(os)os.classList.add('has')}
-  sTICK();vib(15);lvxWm();
- }else if(!st.reveal)box._end=Date.now()+(Number(qq.left)||0);
- lvSoya(st,qq,openId,(clsAns[key]||{}).a);
- lvHelp(st,qq,openId,(clsAns[key]||{}).a);   // v33: 50/50 va 💡 maslahat (lvSoya dan keyin — u .gone ni qayta hisoblaydi)
- // mahalliy taymer — har soniyada (server yangi holat yuborguncha)
- clearInterval(LT);LT=null;
- const T=$('lvT');
- if(!st.reveal&&T){const tk=()=>{const left=Math.max(0,Math.ceil(((box._end||0)-Date.now())/1000));T.textContent=left?Math.floor(left/60)+':'+String(left%60).padStart(2,'0'):'0:00';{const tb=$('xTb');if(tb)tb.style.transform='scaleX('+Math.min(1,left/(Number(qq.sec)||60)).toFixed(3)+')';const wt=$('xWtT');if(wt)wt.textContent=left+' s'}T.classList.toggle('w5',left>0&&left<=5);if(left>0&&left<=5&&!box._w5&&!(clsAns[CR+'|'+openId])){box._w5=1;vib([60,40,60]);sTICK()}
-   if(!left){clearInterval(LT);LT=null;pollKick(RT.open?4500:3300)}};tk();LT=setInterval(tk,1000)}
- if(st.reveal&&qq.c!==undefined&&!$('lvQ').dataset.rv){
-  $('lvQ').dataset.rv=1;if(qCtl)qCtl.lock();{const os=$('lvQ').querySelector('.opts.kt');if(os){os.classList.remove('has');os.classList.add('rv')}}const w=$('lvWait');if(w)w.remove();if(T)T.textContent='';
-  const a=(myA===undefined)?null:myA;const ok=qResult($('lvQ'),qq,a);
-  if(st.bonus){const b=document.createElement('div');b.className='izb g';b.innerHTML='⭐ <b>BONUS ×2 savol edi!</b> Bu savol ikki baravar hisoblanadi.';$('lvQ').appendChild(b);if(ok)confetti(24)}
-  clsRes[CR]=clsRes[CR]||{};clsRes[CR][openId]=ok?1:0;sv('cres',clsRes);
-  if(ok){sOK();vib(20)}else{sBAD();vib([60,40,60]);if(Q[qq.id])pushMist(qq.id)}
- }
-}
 /* v16: Kahoot plitalari — faqat bitta javobli savollarda; rang/shakl joylashuvga bog'liq, variantlar har talabada aralash => «qizilni bos» deb aytib bo'lmaydi */
 function ktTiles(qq){const os=$('lvQ')&&$('lvQ').querySelector('.opts');if(!os||qq.g==='T'||!['mc','tf'].includes(qq.typ))return;
  os.classList.add('kt');if((qq.o||[]).length<=4&&(qq.o||[]).every(x=>String(x).length<=60))os.classList.add('k2')}
 /* ===== v15: DUEL — joriy raund va jamoalar (o'z jamoangiz ajratiladi) ===== */
 // 22.10: kanal taklifi — kirishda emas, javob bergach kutish paytida; har talabaga boshqa savolda (sid bo'yicha 1–4-javob), a'zo bo'lmasa har 3-javobda
 function chnNudge(){try{if(LEC||!window.yChnOk||yChnOk()||!ME||!ME.sid||!CR)return;const k='chn_'+CR,n=(ld(k,0)||0)+1;sv(k,n);const f=1+[...ME.sid].reduce((a,c)=>a+c.charCodeAt(0),0)%4;if(n<f||(n-f)%3)return;yGate(null,'w');yGate.mid=1}catch(e){}}
-function duelBanner(d){if(d&&d.sw)return swBanner(d);if(!d||!d.a)return '';const nm=d.two?(d.k+1)+'-RAUND':['1-YARIM FINAL','2-YARIM FINAL','FINAL'][d.k]||'';const mine=d.a===ME.team||d.b===ME.team;
- const tn=t=>'<b class="'+(t===ME.team?'me':'')+'">'+esc(t)+'</b>';
- return '<div class="lvDuel">⚔️ '+esc(nm)+': '+tn(d.a)+' vs '+tn(d.b)+'<div class="dim" style="font-size:12px;margin-top:2px">'+(mine?(META.ind?'Siz maydondasiz! 🔥':'Jamoangiz maydonda! 🔥'):(META.ind?'Bu raundda kuzatuvchisiz — baribir javob bering, ball hisoblanadi.':'Jamoangiz bu raundda kuzatuvchi — baribir javob bering, shaxsiy ball hisoblanadi.'))+'</div></div>'}
 // 22.10 (QARORLAR-REJIM-DUEL): Swiss Duel — hamma juftlikda; yarim final/final — faqat TOP-4, qolganlar tomosha qiladi
-function swBanner(d){const x=(d.p||[]).find(p=>p[0]===ME.team||p[1]===ME.team),W=d.wn||{},me=META.ind?'Siz':'Jamoangiz',
- nm=d.ph==='sw'?'RAUND '+(d.k+1)+'/'+d.ns:d.ph==='sf'?'YARIM FINAL':'FINAL';
- if(!x)return '<div class="lvDuel">⚔️ '+nm+'<div class="dim" style="font-size:12px;margin-top:2px">'+me+' bu raundda juftliksiz — javob bering, ball hisoblanadi.</div></div>';
- const op=x[0]===ME.team?x[1]:x[0];
- return '<div class="lvDuel">⚔️ '+nm+' · '+(op==='~'?'raqib: <b>👤 Soya</b>':'raqib: <b>'+esc(op)+'</b>')+(d.ph==='sw'?' · '+(W[ME.team]||0)+'–'+(op==='~'?'?':(W[op]||0)):'')+
-  '<div class="dim" style="font-size:12px;margin-top:2px">'+(op==='~'?'Soya — shu raunddagi o‘rtacha natija. Undan ko‘p to‘g‘ri yoki tezroq javob bering.':d.ph==='sw'?'Raund 3 savol: ko‘p to‘g‘ri javob yutadi, teng bo‘lsa — tezlik.':'TOP-4 maydonda — hamma sizni kuzatyapti! 🔥')+'</div></div>'}
-function duelWatch(st){const d=st.duel,q=st.q||{},nm=d.ph==='sf'?'Yarim final':'Final';
- return '<div class="glass card center"><div style="font-size:40px">👀</div><div style="font:800 20px var(--fd);margin-top:4px">'+nm+' — tomosha</div><div class="dim mt" style="font-size:13px">TOP-4 maydonda. Siz bu bosqichda javob bermaysiz — Swiss natijangiz saqlangan.</div></div>'+
-  (d.p||[]).map(x=>'<div class="glass card center" style="font-weight:800;font-size:16px">'+esc(x[0])+' <span style="color:var(--gold)">⚔</span> '+esc(x[1])+'</div>').join('')+
-  (q.t?'<div class="glass card"><div class="dim" style="font-size:12px;letter-spacing:2px;margin-bottom:6px">SAVOL</div>'+esc(q.t)+'</div>':'')}
 /* ===== v33: seminar yordami — ½ 50/50 va 💡 maslahat (do'kon inventari yInv().h5/.hn, bosqichda 1 ta; server ses.help) ===== */
 const LVH={},HPE={none:'Inventarda qolmagan',used:'Bu bosqichda yordam ishlatilgan',type:'Bu savolga mos emas',answered:'Javob allaqachon berilgan',closed:'Savol yopildi',late:'Vaqt tugadi',cheat:'Javob berish yopilgan',nojoin:'Seminarga qayta qo‘shiling',auth:'Telegram orqali kiring',ko:'Ko‘rish rejimida mavjud emas'};
-function lvHelp(st,qq,openId,myA){const box=$('lvQ');if(!box)return;
- const k=CR+'|'+openId,u=LVH[k]||{},sk=CR+'|'+st.stg;
- if(u.hide)box.querySelectorAll('[data-o]').forEach(b=>{if(u.hide.includes(Number(b.dataset.o)))b.classList.add('gone')});
- const n=qq.typ==='err'?errFrags(qq.t).length:(qq.o||[]).length,zk=(st.kind||st.stg)==='z'&&(!st.fan||st.fan==='jh');
- let el=$('lvHelp');
- if(!ME.stok||qq.g||zk||!['mc','tf','num','err','ev'].includes(qq.typ)){if(el)el.remove();return}
- if(!el){el=document.createElement('div');el.id='lvHelp';box.parentNode.insertBefore(el,box.nextSibling)}
- const inv=(window.yInv&&yInv())||{},n5=Number(inv.h5)||0,nh=Number(inv.hn)||0,off=st.reveal||myA!=null||LVX.lock||LVH[sk];
- const c5=qq.typ==='mc'&&n>=4,key=[n5,nh,off?1:0,u.hint||'',el.dataset.e||''].join('|');if(el.dataset.k===key)return;el.dataset.k=key;
- el.innerHTML=(u.hint?'<div class="izb g" style="margin-top:8px">'+esc(u.hint)+'</div>':'')+
-  '<div class="hpRow">'+(c5?'<button class="hpB" data-h="50"'+(off||!n5?' disabled':'')+'>½ 50/50 ('+n5+')</button>':'')+'<button class="hpB" data-h="hint"'+(off||!nh?' disabled':'')+'>💡 Maslahat ('+nh+')</button></div>'+
-  ((!n5&&c5)||!nh?'<div class="center" style="margin-top:4px"><a class="hpL" onclick="go(\'stat\')">DOYSE SHOP’da sotib olish</a></div>':'')+
-  (el.dataset.e?'<div class="dim center" style="font-size:12px;margin-top:4px">'+esc(el.dataset.e)+'</div>':'');
- el.querySelectorAll('[data-h]').forEach(b=>b.onclick=async()=>{const kind=b.dataset.h;el.querySelectorAll('[data-h]').forEach(x=>x.disabled=true);
-  let r;try{r=await api(Object.assign({a:'ses.help',room:CR,q:openId,kind},idp()),8000,0,true)}catch(e){r={err:'net'}}
-  if(r&&r.ok){LVH[k]={hide:r.hide,hint:r.hint};LVH[sk]=1;inv[kind==='50'?'h5':'hn']=Math.max(0,(kind==='50'?n5:nh)-1);el.dataset.e='';vib([20,30,20])}
-  else{if(r&&(r.err==='used'||r.err==='answered'))LVH[sk]=1;if(r&&r.err==='none')inv[kind==='50'?'h5':'hn']=0;el.dataset.e='⚠ '+(HPE[r&&r.err]||errTxt(r&&r.err));vib([60,40,60])}
-  el.dataset.k='';lvHelp(META,qq,openId,(clsAns[k]||{}).a)});
-}
 /* ===== v15: jonli seminar — SOYA maslahati (jamoa sardori) ===== */
-function lvSoya(st,qq,openId,myA){const box=$('lvQ');if(!box)return;
- const h=(st.hide||{})[ME.team];box.querySelectorAll('[data-o]').forEach(b=>b.classList.toggle('gone',h!=null&&Number(b.dataset.o)===Number(h)));
- let el=$('lvCap');const cap=(st.cap||{})[ME.team],me=cap&&SEMSCORE.pkey(cap)===SEMSCORE.pkey(ME.name);
- const n=qq.typ==='err'?errFrags(qq.t).length:(qq.o||[]).length,typOk=['mc','multi','ev','err','sort'].includes(qq.typ)&&n>=3;
- const can=me&&!st.reveal&&typOk&&!(st.soyaU||[]).includes(ME.team)&&(myA===undefined||myA===null)&&!LVX.lock;
- if(!cap){if(el)el.remove();return}
- if(!el){el=document.createElement('div');el.id='lvCap';box.parentNode.insertBefore(el,box.nextSibling)}
- const k=[cap,can?1:0,h==null?'':h].join('|');if(el.dataset.k===k)return;el.dataset.k=k;
- el.innerHTML='<div class="dim center" style="font-size:12.5px;margin-top:8px">👑 '+(me?'Siz — jamoa sardori (shu bosqichda)':'Jamoa sardori: '+esc(cap))+'</div>'+
-  (h!=null?'<div class="dim center" style="font-size:12.5px;color:var(--gold)">🕶 SOYA maslahati: bitta noto‘g‘ri variant olib tashlandi</div>':'')+
-  (can?'<button class="soyaB" id="soyaBtn">🕶 SOYA maslahati — bitta noto‘g‘ri variantni olib tashlash (jamoa −2 ball)</button>':'');
- const b=$('soyaBtn');if(b)b.onclick=async()=>{if(!(await lvxConfirm('SOYA maslahati: joriy savolning bitta noto‘g‘ri varianti butun jamoangiz uchun yashiriladi. Jamoa −2 ball. Bosqichda faqat 1 marta. Davom etasizmi?')))return;
-  b.disabled=true;let r;try{r=await rpc({a:'soya',q:openId},6000)}catch(e){r={err:'net'}}
-  if(r&&r.ok){sOK();vib(20);st.hide=Object.assign({},st.hide,{[ME.team]:r.o});st.soyaU=(st.soyaU||[]).concat([ME.team]);lvSoya(st,qq,openId,myA)}else{b.disabled=false;alert('⚠ '+errTxt(r&&r.err))}};
-}
 /* ===== v15: anti-cheat — savol ochiq turganda ilovadan chiqish =====
    1-chiqish — qizil ogohlantirish, 2 — shu savol 0 ball (server), 3 — seminarning qolgan qismida javob berish yopiladi (+ o'qituvchiga xabar).
    Yashirin paytda savol xiralashadi; ism + vaqt suv belgisi; belgilash/nusxalash/uzoq bosish taqiqlangan. */
@@ -1391,12 +727,7 @@ function lvxSave(){if(CR)sv('lvx_'+CR,{n:LVX.n,lock:LVX.lock})}
 function lvxInit(n){if(LVX.room!==CR){const o=ld('lvx_'+CR,{n:0,lock:0});Object.assign(LVX,{room:CR,n:o.n||0,lock:o.lock||0})}
  if(n!=null&&Number(n)>=LVX.n){LVX.n=Number(n);if(LVX.n>=3)LVX.lock=1;lvxSave()}lvxHook()}
 const lvxOn=()=>!!(CR&&JOINED===CR&&META&&META.ph==='q'&&META.q&&!META.reveal&&!META.lk&&!META.pz&&!LVX.lock&&$('lvQ'));
-async function lvxConfirm(m){LVX.mute=1;try{return confirm(m)}finally{setTimeout(()=>{LVX.mute=0},800)}}   // o'z oynamiz fokusni oladi — chiqish emas
-function lvxWm(){let w=$('lvxWm');const on=lvxOn()&&!$('cls').classList.contains('hide');
- if(!on){if(w)w.style.display='none';return}
- if(!w){w=document.createElement('div');w.id='lvxWm';w.className='notr';document.body.appendChild(w)}
- w.style.display='';const d=new Date(),l=esc((ME&&ME.name)||'')+' · '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')+':'+String(d.getSeconds()).padStart(2,'0');
- if(w.dataset.l!==l){w.dataset.l=l;w.innerHTML=Array(40).fill('<div>'+Array(4).fill(l).join(' &nbsp; ')+'</div>').join('')}}
+   // o'z oynamiz fokusni oladi — chiqish emas
 function lvxLeave(force,q0){if((!force&&!lvxOn())||LVX.away||LVX.mute)return;LVX.away=1;document.body.classList.add('lvxHid');
  const q=q0||META.open;rpc({a:'exit',q},8000).then(r=>{if(!r||!r.ok||r.skip)return;
   if(!r.dup){LVX.n=r.n;LVX.pend=r.n}if(r.lock)LVX.lock=1;lvxSave();if(!document.hidden&&!LVX.away)lvxBack()}).catch(()=>{LVX.n=Math.min(3,LVX.n+1);LVX.pend=LVX.n;lvxSave()})}
@@ -1422,7 +753,6 @@ function markMine(box,qq,a){ // qayta ochilganda o'z javobini belgilash
  else if(qq.typ==='pair'){box._pa=String(a).split(',').map(x=>x===''?null:Number(x));box._pjs=null;pjPaint(box)}
  else box.querySelectorAll('[data-o]').forEach(b=>{if(Number(b.dataset.o)===Number(a))b.classList.add('sel')});
 }
-
 /* ================= kirish yo'riqnomasi ================= */
 const INTRO=[   // v21: 2 ekran, so'ng darhol birinchi vazifa («Keyingi qadam»)
  {i:'🗂',t:'Jonli seminar',x:'Seminarda ustoz Quiz va o‘yinlardan reja tuzadi. Telefoningizdan javob berasiz, natija doskada jonli ko‘rinadi, eng yaxshilar TOP-5 ga chiqadi.'},   // 13.10 (qaror 79): «SOYA kim?» ovozi yo'q
@@ -1436,73 +766,14 @@ function introRender(){const s=INTRO[introI];
  $('introNext').textContent=(introI===INTRO.length-1)?'Boshlash':'Keyingi';}
 function introNext(){if(introI<INTRO.length-1){introI++;introRender();vib(10)}else introDone()}
 function introDone(){sv('intro6',1);$('introW').classList.add('hide');if(TG_REG===0&&ME&&typeof nextStep==='function')setTimeout(()=>{try{eval(nextStep()[3])}catch(e){}},300)}   // v21: darhol birinchi vazifa
-
 /* ================= v10: Premium (freemium) ================= */
 let PREM=Object.assign({on:1,free:1,until:0,stc:{}},ld('prem',{}));
 const PAIDP=(new URLSearchParams(location.search).get('paid')||'').replace(/[^A-Z0-9]/g,'').slice(0,12);
-function fmtDate(t){const d=new Date(t);return String(d.getDate()).padStart(2,'0')+'.'+String(d.getMonth()+1).padStart(2,'0')+'.'+d.getFullYear()}
-function premCard(txt){return '<div class="card glass" style="border-color:var(--gold)"><div style="font-weight:900;font-size:17px">⭐ DOYSE Premium</div><div class="dim" style="font-size:13.5px;line-height:1.5;margin-top:6px">'+esc(txt)+'</div><button class="btn mt" onclick="premSheet()">Batafsil</button></div>'}
 // 11.10 (Premium birinchi o'rinda): premSheet — Premium sahifasi (v33.js yPrem: slayd → narx); premPlans — tariflar va to'lov (o'zgarmagan)
-function premSheet(){return typeof yPrem==='function'?yPrem():premPlans()}
-async function premPlans(){
- const id=progId();
- if(!id){alert('Avval profilingizga PIN o‘rnating («Natijam» → «Ism va PIN»).');return}
- $('sheetIn').innerHTML='<div class="dim">Yuklanmoqda…</div>';$('sheet').classList.add('on');
- let r;try{r=await api(Object.assign({a:'sub.status'},id))}catch(e){$('sheetIn').innerHTML='<div class="dim">Internet aloqasi yo‘q — tarmoqni tekshirib, javobni qayta bosing.</div>';return}
- if(!r.ok){$('sheetIn').innerHTML='<div class="dim">Profil xatosi — profildan chiqib qayta kiring.</div>';return}
- let h='<div class="xpr">'+XD('golib',84,'#E9A20F',1)+'<div><h2>DOYSE Premium</h2><p>Bitta obuna — barcha fanlar</p></div></div>';   // v6 X
- if(r.on)h+='<div class="xok">'+(r.free?'✅ Guruhingiz uchun bepul':r.temp?'⏳ Chek tekshirilmoqda — Premium vaqtincha ochiq':r.grace?'⚠️ Muddati '+fmtDate(r.until)+' da tugagan — '+fmtDate(r.graceUntil)+' gacha ochiq':'✅ Faol, muddati: '+fmtDate(r.until)+(r.trial?' (sinov)':''))+'</div>';
- if(!r.free&&r.offerUntil&&r.full>r.price)h+='<div class="xof">🎁<div><b>Maxsus taklif — '+Number(r.price).toLocaleString('ru-RU')+' so‘m</b><small>muddati: '+fmtDate(r.offerUntil)+' · <s>'+Number(r.full).toLocaleString('ru-RU')+'</s></small></div></div>';
- h+='<div class="xft"><span>🎯 Yakka mashq: barcha 5 bosqich</span><span>⚡ Cheksiz mashq va Blits</span><span>🗂 Xatolar jildi — takrorlash</span><span>📊 Shaxsiy tahlil va tavsiyalar</span></div>';
- if(!r.free){
-  // v16: tariflar (oylik / yillik — v34) + jamoa chegirmasi
-  const PL=(r.plans&&r.plans.length)?r.plans:[{k:'m',price:r.price,full:r.full,days:r.days}];if(!PL.some(p=>p.k===PREM_K))PREM_K=PL[0].k;
-  h+=PL.map(p=>'<div class="xpl'+(p.k===PREM_K?' on':'')+'" role="radio" aria-checked="'+(p.k===PREM_K)+'" onclick="PREM_K=\''+p.k+'\';premPlans()"><span class="rd"></span><div><b>'+(p.k==='y'?'Yillik':'Oylik')+'</b><small>'+(p.days+(p.creditDays||0))+' kun'+(p.credit?' · semestr qoldig‘i −'+Number(p.credit).toLocaleString('ru-RU'):'')+(p.perMonth?' · oyiga '+Number(p.perMonth).toLocaleString('ru-RU'):'')+(p.team?' · jamoa −'+(r.team&&r.team.pct||25)+'%':'')+'</small></div><div class="pr"><b>'+Number(p.price).toLocaleString('ru-RU')+'</b>'+(p.full>p.price?'<s>'+Number(p.full).toLocaleString('ru-RU')+' so‘m</s>':'<small>so‘m</small>')+'</div></div>').join('');
-  if(r.team&&!r.team.on&&r.team.left>0)h+='<div class="dim" style="font-size:12.5px;margin-top:10px;text-align:center">👥 '+esc(r.team.name)+': '+r.team.n+'/'+r.team.need+' — yana '+r.team.left+' kishi Premium olsa, hammaga −'+(r.team.pct||25)+'%</div>';
-  if(!r.trialUsed&&!r.on&&r.trialDays&&!(r.offerUntil>Date.now()&&r.full>r.price))h+='<button class="btn mt" onclick="premTrial()">🎁 '+r.trialDays+' kun bepul sinab ko‘rish</button>';
-  if(TGW&&!TGW.web)h+=payTgHtml(r);   // 09.10: Payme (tavsiya etiladi) → karta + chek ilova ichida → Stars
-  else{   // 09.10: Payme — birinchi va asosiy; Click va qo'lda to'lov — pastda, ikkinchi darajali
-   h+=payPaymeHtml(r);
-   if(r.methods.click)h+='<button class="btn'+(r.methods.payme?' ghost':'')+' mt" onclick="premPay(\'click\')">Click orqali to‘lash</button>';
-   if(r.methods.manual)h+='<div class="card glass mt" style="font-size:13.5px;line-height:1.5"><b>Qo‘lda to‘lov</b><div class="notr" style="margin:6px 0">'+esc(r.manual)+'</div>'+(r.pending?'<div style="color:var(--gold)">⏳ So‘rovingiz o‘qituvchida — tasdiqlanishini kuting.</div>':'<input id="payNote" maxlength="200" placeholder="Izoh: qachon, qaysi kartadan" style="width:100%;box-sizing:border-box"><button class="btn ghost lg-b mt" onclick="premPay(\'manual\')">To‘lov qildim</button>')+'</div>';
-  }
-  if(r.on&&!r.temp)h+='<div class="dim" style="font-size:12.5px;margin-top:8px">To‘lov qilsangiz, muddat joriy muddat oxiridan uzaytiriladi'+(r.until>Date.now()&&!r.trial&&!r.grace?' — <b style="color:var(--gold)">+3 kun bonus</b>':'')+'.</div>';
- }
- h+='<div id="payErr" style="color:var(--bad);font-size:13px;min-height:18px;margin-top:8px"></div><button class="btn ghost lg-b mt" onclick="closeSheet()">Yopish</button>';
- $('sheetIn').innerHTML=h;
-}
-async function premTrial(){if(KO)return koNo();try{const r=await api(Object.assign({a:'sub.trial'},progId()));if(r.ok){closeSheet();await syncCfg(true);sWIN();alert('🎁 Sinov boshlandi, muddati: '+fmtDate(r.until));if(!$('stat').classList.contains('hide'))renderStat()}else $('payErr').textContent=r.err==='used'?'Sinov muddati avval ishlatilgan.':r.err==='tgonly'?'Sinov faqat Telegram orqali kirgan profilga beriladi. @doyse_uz_bot orqali kiring.':'Xato: '+r.err}catch(e){$('payErr').textContent='Internet aloqasi yo‘q — tarmoqni tekshirib, javobni qayta bosing.'}}
-function premBot(bot){if(KO)return koNo();const u='https://t.me/'+bot+'?start=pay';try{TGW.openTelegramLink(u);setTimeout(()=>{try{TGW.close()}catch(e){}},400)}catch(e){location.href=u}}
+function premSheet(){if(window.m6k)m6k.paySheet()}   // Premium oynasi — m6 (eski premPlans olib tashlandi)
 let PREM_K='m';   // tanlangan tarif: m — oylik, y — yillik
-async function premPay(method){
- if(KO)return koNo();
- const o=Object.assign({a:'pay.new',method,plan:PREM_K},progId());if(method==='manual')o.note=($('payNote')||{}).value||'';
- let r;try{r=await api(o,12000,0,true)}catch(e){$('payErr').textContent='Internet aloqasi yo‘q — tarmoqni tekshirib, javobni qayta bosing.';return}
- if(!r.ok){$('payErr').textContent='To‘lovni boshlab bo‘lmadi: '+r.err;return}
- if(method==='manual'){premPlans();return}
- if(method==='stars'){try{TGW.openInvoice(r.invoice,st=>{if(st==='paid')premWait(r.id)})}catch(e){$('payErr').textContent='Telegram to‘lov oynasi ochilmadi.'}return}
- sv('payOrder',r.id);if(TGW&&!TGW.web){try{TGW.openLink(r.url)}catch(e){location.href=r.url;return}setTimeout(()=>premWait(r.id),4000);return}location.href=r.url;   // v21: Payme Mini App ichidan (tashqi brauzerda)
-}
-async function premWait(id){
- for(let i=0;i<12;i++){try{const r=await api(Object.assign({a:'pay.check',id},progId()));if(r.status==='paid'){sv('payOrder',null);await syncCfg(true);sWIN();confetti(40);alert('✅ Premium faollashdi, muddati: '+fmtDate(r.until));if(!$('stat').classList.contains('hide'))renderStat();return true}if(r.status==='cancel')break}catch(e){}await new Promise(z=>setTimeout(z,2500))}
- alert('To‘lov hali tasdiqlanmadi. Bir necha daqiqadan keyin «Natijam» → «Premium» ni oching.');return false}
 const REC={due:x=>'🔁 '+x.n+' ta savol takrorga tayyor — «Xatolar» bo‘limini oching.',weak:x=>'📉 Qayta ishlang: '+mName(x.mid),finish:x=>'▶ Bosqichlarni yakunlang: '+mName(x.mid),attend:x=>'📅 Seminarlarda qatnashish: '+x.a+' / '+x.s,good:()=>'👏 Zo‘r! Shu tarzda davom eting.'};
 function mName(mid){const m=mById(mid);return m?Number(m.n)+'-mavzu. '+m.nom:mid}   // v15: o‘quv dasturi nomi
-async function tahlilSheet(){
- $('sheetIn').innerHTML='<div class="dim">Yuklanmoqda…</div>';$('sheet').classList.add('on');
- let r;try{r=await api(Object.assign({a:'tahlil',lang:LANG},progId()||{}))}catch(e){$('sheetIn').innerHTML='<div class="dim">Internet aloqasi yo‘q — tarmoqni tekshirib, javobni qayta bosing.</div>';return}
- if(!r.ok){if(r.err==='premium')return premSheet();$('sheetIn').innerHTML='<div class="dim">Profil xatosi — profildan chiqib qayta kiring.</div>';return}
- let h='<h2 style="margin:0 0 4px">📊 Shaxsiy tahlil</h2><div class="dim" style="font-size:13px">Seminarlar: '+r.attended+' / '+r.sessions+' · '+r.xp+' prestij</div>';
- h+='<div class="card glass mt"><div style="font-size:12px;letter-spacing:2px;color:var(--gold);font-weight:900;margin-bottom:6px">TAVSIYALAR</div>'+r.rec.map(x=>'<div class="rowline" style="font-size:14px">'+esc((REC[x.k]||(()=>x.k))(x))+'</div>').join('')+'</div>';
- const T=r.topics.filter(x=>x.score!=null);
- if(T.length)h+='<div class="card glass"><div style="font-size:12px;letter-spacing:2px;color:var(--gold);font-weight:900;margin-bottom:6px">MAVZULAR BO‘YICHA</div>'+T.map(x=>{const m=mById(x.mid)||{};const c=x.score>=75?'var(--ok)':x.score>=50?'var(--gold)':'var(--bad)';
-  return '<div style="margin:8px 0"><div style="display:flex;font-size:13.5px"><div style="flex:1">'+esc((m.n||'')+' · '+(m.mavzu||x.mid))+'</div><b style="color:'+c+'">'+x.score+'%</b></div><div style="height:6px;border-radius:9px;background:var(--line);margin-top:4px"><div style="height:6px;border-radius:9px;width:'+x.score+'%;background:'+c+'"></div></div>'+
-  '<div class="dim" style="font-size:11.5px;margin-top:3px">'+(x.semN?'seminar: '+x.semOk+'/'+x.semN:'')+(x.maxStars?(x.semN?' · ':'')+'yakka mashq: '+x.stars+'/'+x.maxStars+' ★':'')+'</div></div>'}).join('')+'</div>';
- if(r.hard.length)h+='<div class="card glass"><div style="font-size:12px;letter-spacing:2px;color:var(--gold);font-weight:900;margin-bottom:6px">ENG KO‘P XATO QILINGAN SAVOLLAR</div>'+r.hard.map(x=>'<div class="rowline"><div style="flex:1;font-size:13px">'+esc(x.t)+'</div><div style="color:var(--bad);font-weight:800;font-size:12px;white-space:nowrap">× '+x.wrong+'</div></div>').join('')+'</div>';
- h+='<button class="btn ghost lg-b mt" onclick="closeSheet()">Yopish</button>';
- $('sheetIn').innerHTML=h;
-}
-
 /* ================= v10: Telegram Mini App ================= */
 // mini.doyse.uz: Telegram sarlavha/fon/pastki panel — doim sayt tokeni --c-bg (packages/ui/tokens.css).
 // xt.js/v33.js o'z ranglarini (#F1F4F2, #EDF3F1…) chaqiradi — shuning uchun Telegram funksiyalarining o'zi bir marta o'raladi; «Tungi sud» (th-tungi) rangi o'zgarmaydi.
@@ -1582,7 +853,6 @@ async function tgBoot(){
  TGP=r;
  // v31: profil = Telegram + fan — guruh, jamoa va ism har doim serverdan (a'zolik); jamoa tanlash kerak bo'lsa — «team» ekrani
  const prev=ME;ME=meFrom(r,prev);sv('me',ME);
- if(window.AR_LAZY&&/^(DHN|XOH|KH|FH|MOL|MUL|MH)$/.test(r.gr)){location.reload();return 'stop'}   // arena kodi yuklanmagan edi
  if(r.transfer)setTimeout(()=>{try{v3Toast('So‘rov yuborildi: '+r.transfer.to+'-guruhga o‘tishni ustozingiz tasdiqlaydi')}catch(e){}},1500);
  if(r.pending)setTimeout(()=>{try{v3Toast('So‘rov yuborildi: '+r.pending.gr+'-guruhga qo‘shilishni ustozingiz tasdiqlaydi')}catch(e){}},1500);   // v32: jurnalda yo'q
  if(r.jfio&&typeof yJoin==='function')setTimeout(()=>yJoin(r.jfio),900);else if(r.fio&&!ld('nch',0))setTimeout(()=>{try{renameMe()}catch(e){}},1200);   // 12.11 (11-qaror): guruhga qo'shilishda ism-familiya bir marta
@@ -1613,7 +883,6 @@ async function teamDo(){
 function teamEnter(){TEAM_MODE=0;const s=$('obSkip');if(s)s.remove();$('obName').closest('div').style.display='';
  ownSwitch();TEAMS=ld('teams',DEFAULT_TEAMS);hdr();sWIN();if(ROOMP)go('cls');else{go('home');introShow()}
  restoreMe().then(()=>{syncCfg(true);hdr()});cBootOnce()}
-
 /* ================= v21: ro'yxat ilova ichida ================= */
 // Guruh (havola/QR dan avtomatik yoki 1 bosish; «Keyinroq» = MEHMON) + familiya-ism + jamoa. Telefon keyinroq (to'lovda).
 let TG_REG=0,REG_PICK='',REG_FRESH=0,REG_SIM=[],REG_CLS='';
@@ -1655,8 +924,7 @@ async function regDo(){
  restoreMe().then(()=>{syncCfg(true);hdr()});cBootOnce();
 }
 // m6: ro'yxatdan keyin Bosh sahifa emas — bugungi vazifaning birinchi savoli (m6route ?hub=daily)
-function firstTask(){if(!window.M6)return;const u=new URL(location.href);if(u.searchParams.get('hub')||u.searchParams.get('sp'))return;u.searchParams.set('hub','daily');history.replaceState(null,'',u.toString())}
-
+function firstTask(){const u=new URL(location.href);if(u.searchParams.get('hub')||u.searchParams.get('sp'))return;u.searchParams.set('hub','daily');history.replaceState(null,'',u.toString())}
 /* ================= v22: Talaba ko'zi bilan ================= */
 async function koBoot(){
  let tm=[];try{const r=await api({a:'teams',gr:KO.gr});if(r&&r.ok)tm=r.teams||[]}catch(e){}BM('teams');
@@ -1667,16 +935,11 @@ async function koBoot(){
  document.body.appendChild(bar);document.body.style.paddingTop='36px';document.body.classList.add('kob');   /* 13.10: to'liq ekranli qatlamlar banner ostidan boshlanadi */
  if(/tgWebAppData=/.test(location.hash)&&await loadTgJs()){TGW=Telegram.WebApp;try{TGW.ready();TGW.expand();miniTheme()}catch(e){}}
  BM('tg2');bootMain();BM('home');BMF();ownSwitch();cBootOnce()}
-function koNo(){alert('👁 Demo talaba: to‘lov va sinov o‘chirilgan. Bu — talaba nima ko‘rishini ko‘rsatish uchun.')}
 function koExit(){try{sessionStorage.removeItem('dyKo');Object.keys(localStorage).filter(k=>k.startsWith('dyko_')).forEach(k=>localStorage.removeItem(k))}catch(e){}location.replace((KO&&KO.back||'panel')+location.hash)}
-
 /* ================= boot ================= */
 function bootMain(){
- if(window.M6&&ME&&window.m6Mount)return m6Mount();   // v6
- obInit();
- if(ME){hdr();if(ROOMP)go('cls');else{go('home');introShow()}setTimeout(syncCfg,ROOMP?4000:0);
-  if(!progId())setTimeout(()=>{if(!ld('pinAsk',0)&&!CR&&!LEC){sv('pinAsk',1);profileForm()}},1500)}
- else show('onb');
+ if(ME&&window.m6Mount)return m6Mount();   // m6
+ obInit();show('onb');   // profil yo'q — kirish ekrani
 }
 // 15.11 vaqtinchalik: mini.doyse.uz birinchi ochilishda sekin — bosqich vaqtlari BITTA xabarda (cerr jurnali); alohida xabarlar bir-birini bosib yuborardi
 const BT=[];let BT_S=0;const BM=m=>{if(location.hostname==='mini.doyse.uz')BT.push(m+'@'+Math.round(performance.now()))};
@@ -1701,12 +964,11 @@ setTimeout(BMF,25000);
  if(tb==='team'){teamStart(TGP);setTimeout(()=>{if(TEAM_MODE)cerr('onb','60 s jamoa tanlash ekranida')},60000);return}
  if(tb==='reg'){if(await lecGuest())return;regStart();return}
  if(tb==='net'&&!(ME&&ME.stok)){netGate();return}
- if(FAST){if(ME&&ME.gr!==G0){location.reload();return}try{hdr()}catch(e){}if(window.M6&&window.m6Mount)m6Mount('re');   /* v6: Telegram tekshiruvidan keyin yangi profil bilan qayta yuklash */if(!navigator.onLine)try{netMark(false)}catch(e){}}
+ if(FAST){if(ME&&ME.gr!==G0){location.reload();return}try{hdr()}catch(e){}if(window.m6Mount)m6Mount('re');   /* v6: Telegram tekshiruvidan keyin yangi profil bilan qayta yuklash */if(!navigator.onLine)try{netMark(false)}catch(e){}}
  else{
  if(!tb&&!(ME&&ME.stok)){if(await lecGuest())return;tgGate(IN_TG);return}      // v30: PIN bilan kirish olib tashlandi — faqat Telegram (bot) orqali
  bootMain();
  if(ME){ownSwitch();cBootOnce()}}
- if(!window.M6&&ME&&(PAIDP||ld('payOrder',null))){const id=PAIDP||ld('payOrder',null);setTimeout(()=>premWait(id),800)}   // m6: ?paid= ni o'zi tekshiradi (m6route)
  };window._tgFlow=flow;await flow();
 })();
 setInterval(()=>{if(ME)syncCfg()},120000);
@@ -1714,17 +976,15 @@ try{if('serviceWorker' in navigator){
  var _dyHad=!!navigator.serviceWorker.controller;
  var _dyRl=false;
  // yangi versiya: imtihon / musobaqa / duel / yakka bosqich o'rtasida qayta yuklanmaydi — tugagach (yoki ilova fonga o'tganda) yuklanadi
- var _dyBusy=function(){try{return (typeof cBusy==='function'&&cBusy(1))||!$('play').classList.contains('hide')}catch(e){return false}};
+ var _dyBusy=function(){try{return typeof cBusy==='function'&&cBusy(1)}catch(e){return false}};
  var _dyRel=function(){if(_dyRl)return;if(_dyBusy())return setTimeout(_dyRel,5000);_dyRl=true;location.reload()};
  navigator.serviceWorker.addEventListener('controllerchange',function(){if(!_dyHad||_dyRl)return;_dyRel()});
  navigator.serviceWorker.register('sw.js?v=10').then(function(reg){try{reg.update()}catch(e){}}).catch(function(){});
 }}catch(e){}
 </script>
-<script>if(!M6)document.write('<script src="xt.js?v=7"><\/script><script src="v33.js?v=47"><\/script>');else document.write('<script src="doysecha.js"><\/script><script src="lib/qrcode.min.js"><\/script><script src="m6.js"><\/script>')   // v6: Doysecha, guvohnoma QR, yangi interfeys</script>
+<script src="doysecha.js"></script><script src="lib/qrcode.min.js"></script><script src="m6.js"></script><script src="m6xona.js"></script>   <!-- Doysecha, guvohnoma QR, m6 interfeysi, jonli seminar xonasi -->
 <script>/* mini.doyse.uz (14.11, poll): Mini App sayt bilan bir xil yorug' rangda — Telegram qorong'i bo'lsa ham (x.js/xt.js qo'ygan html.dk olib tashlanadi). «Tungi sud» (do'kon mavzusi, html.th-tungi) o'zi qorong'i qoladi. */
 (function(){const H=document.documentElement;
  new MutationObserver(()=>{if(H.classList.contains('dk'))H.classList.remove('dk')}).observe(H,{attributes:true,attributeFilter:['class']});H.classList.remove('dk')})();</script>
-<script>if(!M6)document.write('<link rel="stylesheet" href="oyin3.css?v=203"><script src="oyin3core.js?v=203"><\/script><script src="o3mini.js?v=2"><\/script>')</script>   <!-- 13.11: O'yinlar v3 — sayt bilan bitta dvigatel -->
-<script>if(!M6)document.write('<link rel="stylesheet" href="glass.css?v=15"><script src="glass.js?v=12"><\/script>')</script>   <!-- 15.11: Liquid Glass (packages/ui) — oxirgi qatlam -->
 </body>
 </html>

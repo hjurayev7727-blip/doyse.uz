@@ -83,7 +83,7 @@ export function GroupsCrudSample() {
             <RowMenu items={[
               { label: "Tahrirlash", sheet: <EditGroup name={g.n} />, title: "Guruhni tahrirlash" },
               { label: "Nusxa olish", action: noop, fields: {} },
-              { label: "Taklif havolasini nusxalash", copy: "https://aplushuquq.vercel.app/app/qoshilish/abc123" },
+              { label: "Taklif havolasini nusxalash", copy: "https://huquq.doyse.uz/app/qoshilish/abc123" },
               g.m === "0"
                 ? { label: "O‘chirish", action: noop, fields: {}, confirm: "Guruh butunlay o‘chiriladi. Rostdan ham?", danger: true }
                 : { label: "Arxivlash", action: noop, fields: {}, confirm: "Guruh arxivlanadi (a’zolar saqlanadi). Rostdan ham?", danger: true },

@@ -147,12 +147,31 @@ ok(ss.ok && ss.urinish.find(u => u.tur === 'mavzu').k === 2, 'stat');
 const U = { id: 777001, first_name: 'Sinov' };
 const SA = env => new Store(db, env);
 const apInit = await signInitData('111:aplus-bot', U);
-ok((await PUBLIC_SAYT3['web.login.init'](SA({ BOT_TOKEN: '222:doyse-bot' }), { init: apInit })).err === 'init', 'A+ imzosi kalitsiz — rad');
-const li = await PUBLIC_SAYT3['web.login.init'](SA({ BOT_TOKEN: '222:doyse-bot', APLUS_BOT_TOKEN: '111:aplus-bot' }), { init: apInit });
+ok(
+  (await PUBLIC_SAYT3['web.login.init'](SA({ BOT_TOKEN: '222:doyse-bot' }), { init: apInit })).err === 'init',
+  'A+ imzosi kalitsiz — rad',
+);
+const li = await PUBLIC_SAYT3['web.login.init'](SA({ BOT_TOKEN: '222:doyse-bot', APLUS_BOT_TOKEN: '111:aplus-bot' }), {
+  init: apInit,
+});
 ok(li.token, 'A+ imzosi bilan kirish: ' + JSON.stringify(li).slice(0, 120));
 const dyInit = await signInitData('222:doyse-bot', U);
-ok((await PUBLIC_SAYT3['web.login.init'](SA({ BOT_TOKEN: '222:doyse-bot', APLUS_BOT_TOKEN: '111:aplus-bot' }), { init: dyInit })).token, 'DOYSE imzosi ham ishlaydi');
-ok((await PUBLIC_SAYT3['web.login.init'](SA({ BOT_TOKEN: '222:doyse-bot', APLUS_BOT_TOKEN: '111:aplus-bot' }), { init: apInit.replace('Sinov', 'Soxta') })).err === 'init', 'soxta imzo — rad');
+ok(
+  (
+    await PUBLIC_SAYT3['web.login.init'](SA({ BOT_TOKEN: '222:doyse-bot', APLUS_BOT_TOKEN: '111:aplus-bot' }), {
+      init: dyInit,
+    })
+  ).token,
+  'DOYSE imzosi ham ishlaydi',
+);
+ok(
+  (
+    await PUBLIC_SAYT3['web.login.init'](SA({ BOT_TOKEN: '222:doyse-bot', APLUS_BOT_TOKEN: '111:aplus-bot' }), {
+      init: apInit.replace('Sinov', 'Soxta'),
+    })
+  ).err === 'init',
+  'soxta imzo — rad',
+);
 const hm = await P['sert.home'](SA({}), { token: li.token });
 ok(hm.kirgan === 1, 'A+ orqali kirgan foydalanuvchi sert.home da tanildi');
 

@@ -25,3 +25,11 @@ describe("daysLeft", () => {
     expect(daysLeft("2026-12-23")).toBe(0);
   });
 });
+
+describe("taskPostsOn", () => {
+  it("GIPER (8) ga vazifa posti chiqmaydi, boshqalarga chiqadi", async () => {
+    const { taskPostsOn } = await import("@/lib/guruh");
+    expect(taskPostsOn(8)).toBe(false);
+    expect(taskPostsOn(1)).toBe(true);
+  });
+});

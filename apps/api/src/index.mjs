@@ -522,7 +522,13 @@ const app = {
     // shu yerda DOYSE bot imzosiga o'giriladi; tg.* amallari bitta bo'lib qoladi. Telegram ID ikkala botda bir xil.
     // _bot — mijozdan kelgani e'tiborga olinmaydi; tg.auth uni «ap:1» qilib qaytaradi (rejim tanlovi uchun).
     b._bot = '';
-    if (typeof b.init === 'string' && b.init && env.APLUS_BOT_TOKEN && env.BOT_TOKEN && !(await checkInitData(b.init, env.BOT_TOKEN))) {
+    if (
+      typeof b.init === 'string' &&
+      b.init &&
+      env.APLUS_BOT_TOKEN &&
+      env.BOT_TOKEN &&
+      !(await checkInitData(b.init, env.BOT_TOKEN))
+    ) {
       const d = await checkInitData(b.init, env.APLUS_BOT_TOKEN);
       if (d) {
         b.init = await signInitData(env.BOT_TOKEN, d.user, d.start);
