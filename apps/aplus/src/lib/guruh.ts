@@ -328,6 +328,10 @@ export async function morningPost(g: CourseGroup, day: string, deadline = Date.n
 
 /** Topshiriq turi → guruhga chiqadigan soat (Toshkent) */
 export const TASK_HOUR: Record<string, number> = { quiz: 9, modul: 10, haftalik: 10, vazifa: 14 };
+// 25.11 (egasi): GIPER (8) guruhiga 09:00/10:00 vazifa postlari chiqmaydi — u yerda o'z quiz to'lqinlari; topshiriqlar platformada qoladi.
+// shortcut: guruh id kodda, bunday guruh ko'paysa groups jadvaliga ustun qo'shilsin
+const TASK_POSTS_OFF = new Set([8]);
+export const taskPostsOn = (groupId: number) => !TASK_POSTS_OFF.has(groupId);
 const TASK_NAME: Record<string, string> = { quiz: "Kunlik test", vazifa: "Uy vazifasi", modul: "Modul yakuniy testi", haftalik: "Haftalik test" };
 
 /** Aynan shu topshiriqni bitta bosishda ochadigan Mini App havolasi */
@@ -384,6 +388,7 @@ export async function taskPost(g: CourseGroup, day: string, t: DayTask): Promise
 
 /** Soati kelgan topshiriqlar posti (har biri bir marta — group_posts) */
 export async function taskPosts(g: CourseGroup, day: string, hour: number): Promise<void> {
+  if (!taskPostsOn(g.id)) return;
   const { tasks } = await dayTasks(g.id, day);
   // Bir soatga ikki topshiriq tushsa — bittadan, keyingisi keyingi tickda (postlar birdaniga chiqmasin)
   for (const t of tasks.filter((x) => TASK_HOUR[x.kind] === hour)) if (await taskPost(g, day, t)) return;
