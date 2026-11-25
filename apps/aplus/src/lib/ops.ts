@@ -3,9 +3,9 @@ import "server-only";
 // Mini App xatolari ko'payishi. Har holat ops_alert_claim bilan bir necha soatda bir marta yuboriladi.
 import { botApi } from "@/lib/bot/server";
 import { staffChats } from "@/lib/admin-chat";
-import { courseGroups, quizDay, quizItems, teacherTg, uzNow } from "@/lib/guruh";
+import { courseGroups, quizDay, quizHasOwnItems, quizItems, teacherTg, uzNow } from "@/lib/guruh";
 import {
-  ALERT_WINDOW_SEC, RECEIPT_HOURS, clientErrorsFinding, failureFinding, materialsCheckDue, materialsFinding, opsHtml, quizCheckDue, quizFinding, receiptsFinding, type Finding,
+  ALERT_WINDOW_SEC, RECEIPT_HOURS, clientErrorsFinding, failureFinding, materialsCheckDue, materialsFinding, opsHtml, quizBankFinding, quizCheckDue, quizFinding, receiptsFinding, type Finding,
 } from "@/lib/ops-rules";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 
@@ -71,6 +71,9 @@ export async function collectFindings(d = new Date()): Promise<Finding[]> {
       const row = (hw ?? []).find((h) => Number(h.group_id) === g.id);
       if (!row?.materials?.length) out.push({ ...materialsFinding(g, tomorrow, !row), to: await teacherTg(g) });
     }
+    // 24.11: ertangi jonli quiz uchun bankda savol yo'q — quiz zaxira (takroriy) savollar bilan o'tadi; bankni to'ldirish kerak
+    const tdow = new Date(`${tomorrow}T00:00:00Z`).getUTCDay();
+    for (const g of groups) if (quizDay(g, tdow) && !(await quizHasOwnItems(tomorrow, g.id))) out.push(quizBankFinding(g, tomorrow));
   });
   await step("client_errors", async () => {
     const { data } = await db().rpc("ops_client_errors", { p_now: d.toISOString() });

@@ -45,6 +45,14 @@ export function quizFinding(g: { id: number; name: string }, day: string): Findi
   };
 }
 
+export function quizBankFinding(g: { id: number; name: string }, day: string): Finding {
+  return {
+    key: `quizbank:${g.id}:${day}`,
+    windowSec: QUIZ_WINDOW_SEC,
+    html: `🧠 «${esc(g.name)}» guruhida ertangi (${day}) jonli quiz hujjatlari uchun savol bankida savol yo‘q. Quiz eski mavzulardan takroriy savollar bilan o‘tadi — bankni to‘ldiring.`,
+  };
+}
+
 /** 20:00–20:59 — ertangi kun materiali tekshiriladi (ertalabki postgacha tuzatishga vaqt bor) */
 export function materialsCheckDue(now: { mins: number }): boolean {
   return now.mins >= 20 * 60 && now.mins < 21 * 60;

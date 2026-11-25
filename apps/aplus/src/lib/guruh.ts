@@ -525,6 +525,13 @@ export async function quizItems(day: string, groupId: number | null = null): Pro
   if (groupId) {
     const banked = await bankQuiz(groupId, day);
     if (banked) return banked;
+    // 24.11 (GIPER): kursi hali boshlanmagan guruhga boshqa guruhlarning kun fayllari quiz bo'lib ketmasin
+    const { data: gc } = await admin.from("group_courses").select("plan_id, shift_days").eq("group_id", groupId).maybeSingle<{ plan_id: number; shift_days: number }>();
+    if (gc) {
+      const planDay = new Date(Date.parse(`${day}T00:00:00Z`) - gc.shift_days * 86400_000).toISOString().slice(0, 10);
+      const { count } = await admin.from("course_items").select("id", { count: "exact", head: true }).eq("plan_id", gc.plan_id).lte("day", planDay);
+      if (!count) return [];
+    }
   }
   const src = await sourceDay(groupId, day);
   let { data } = await admin.from("day_quiz_items").select("question, options, correct, explanation").eq("day", src).order("idx").returns<QuizItem[]>();
@@ -537,8 +544,36 @@ export async function quizItems(day: string, groupId: number | null = null): Pro
     ({ data } = await admin.from("day_quiz_items").select("question, options, correct, explanation").gt("day", src).lte("day", to).order("day").order("idx").returns<QuizItem[]>());
   }
   const all = data ?? [];
+  if (!all.length && groupId) return backupQuiz(groupId, day);
   const n = Math.min(QUIZ_N, all.length);
   return Array.from({ length: n }, (_, i) => all[Math.floor((i * all.length) / n)]);
+}
+
+/**
+ * 24.11 (4-poll): kun hujjatlari bankda yo'q va kun fayli ham yo'q — quiz o'tmay qolmasin: guruh oxirgi 3 haftada o'qigan
+ * hujjatlar bo'yicha bank savollaridan takroriy quiz (yetmasa — butun bankdan). ops ertangi kun uchun buni oldindan ogohlantiradi.
+ */
+async function backupQuiz(groupId: number, day: string): Promise<QuizItem[]> {
+  const { data: gc } = await db().from("group_courses").select("plan_id, shift_days").eq("group_id", groupId).maybeSingle<{ plan_id: number; shift_days: number }>();
+  if (!gc) return [];
+  const planDay = new Date(Date.parse(`${day}T00:00:00Z`) - gc.shift_days * 86400_000).toISOString().slice(0, 10);
+  const from = new Date(Date.parse(`${planDay}T00:00:00Z`) - 21 * 86400_000).toISOString().slice(0, 10);
+  const { data: recent } = await db().from("course_items").select("doc_numbers").eq("plan_id", gc.plan_id).gte("day", from).lt("day", planDay).returns<{ doc_numbers: number[] | null }[]>();
+  const { data: past } = await db().from("group_quiz_polls").select("question, group_quizzes!inner(group_id, day)").eq("group_quizzes.group_id", groupId).lt("group_quizzes.day", day).returns<{ question: string }[]>();
+  const asked = new Set((past ?? []).map((p) => p.question));
+  const pool = await quizBank();
+  const key = `backup:${groupId}:${day}`;
+  let got = pickFromBank([...new Set((recent ?? []).flatMap((i) => i.doc_numbers ?? []))], asked, key, QUIZ_N, pool);
+  if (got.length < 10) got = pickFromBank([...new Set(pool.flatMap((q) => q.docs))], asked, key, QUIZ_N, pool);
+  return got.map(({ question, options, correct, explanation }) => ({ question, options, correct, explanation }));
+}
+
+/** ops uchun: shu kun quizi o'z savollari bilanmi (bank yoki kun fayli), yoki zaxira/bo'sh */
+export async function quizHasOwnItems(day: string, groupId: number): Promise<boolean> {
+  if (await bankQuiz(groupId, day)) return true;
+  const src = await sourceDay(groupId, day);
+  const { count } = await db().from("day_quiz_items").select("idx", { count: "exact", head: true }).eq("day", src);
+  return !!count;
 }
 
 export async function startQuiz(g: CourseGroup, day: string) {
