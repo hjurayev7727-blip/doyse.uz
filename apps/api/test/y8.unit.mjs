@@ -188,6 +188,13 @@ ok(
   ['coins', undefined].includes((await c9('y9.gift', { stok: U.stok, code, n: 100 })).err),
   'sovg‘a: balans tekshiriladi',
 );
+const { giveCoins } = await import('../src/v33.mjs');
+await giveCoins(mkS(), U.pk, 200);
+await new Promise(z => setTimeout(z, 10100));
+const gf = await c9('y9.gift', { stok: U.stok, code, n: 90 });
+ok(gf.ok && gf.sent === 81, 'sovg‘a: 10% komissiya bilan yetdi ' + JSON.stringify(gf));
+await new Promise(z => setTimeout(z, 10100));
+ok((await c9('y9.gift', { stok: U.stok, code, n: 20 })).err === 'daymax', 'sovg‘a: kunlik chegara');
 ok((await c9('y9.say', { stok: U.stok, t: 'yozing +998 90 123 45 67' })).err === 'link', 'chat: telefon yo‘q');
 const m = await c9('y9.say', { stok: U.stok, t: 'Salom hammaga' });
 ok(m.ok && m.list.length === 1 && m.list[0].me === 1, 'chat: yuborildi');
