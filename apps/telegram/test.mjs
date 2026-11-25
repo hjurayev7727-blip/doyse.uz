@@ -4,16 +4,19 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
-import { localRefs, recolor, family, RECOLOR } from './build.mjs';
+import { localRefs } from './build.mjs';
 
 const HERE = import.meta.dirname, DIST = path.join(HERE, 'dist');
 const html = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
 
 // 1. index.html ishlatadigan har bir lokal fayl dist da bor
 const refs = localRefs(html);
-assert.ok(refs.length > 25, 'havolalar juda kam: ' + refs.length);
-for (const f of [...refs, 'tokens.css', 'mini.css', '_headers', 'fonts/manrope-latin.woff2']) assert.ok(fs.existsSync(path.join(DIST, f)), 'dist da yo\'q: ' + f);
-assert.ok(html.indexOf('href="mini.css?') > html.indexOf('href="v33.css'), 'mini.css v33.css dan keyin bo\'lishi kerak');
+assert.ok(refs.length > 12, 'havolalar juda kam: ' + refs.length);
+for (const f of [...refs, 'tokens.css', 'mini.css', '_headers', 'fonts/golos-latin.woff2']) assert.ok(fs.existsSync(path.join(DIST, f)), 'dist da yo\'q: ' + f);
+assert.ok(html.indexOf('href="m6.css?') > html.indexOf('href="mini.css?'), 'm6.css mini.css dan keyin bo\'lishi kerak');
+// 25.11 tozalash: eski interfeys qatlamlari Mini App'ga yuklanmaydi
+for (const f of ['x.js', 'xt.js', 'v33.js', 'v30.js', 'center.js', 'modes.js', 'dhn.js', 'games.js', 'g31.js', 'oyin3core.js', 'glass.js', 'x.css', 'v33.css', 'arena.css', 'glass.css'])
+  assert.ok(!refs.includes(f), 'eski qatlam yuklanmoqda: ' + f);
 // 15.11: tokens.css/mini.css versiyasiz edi — *.css bir yilga keshlanadi, eski ranglar yangi v33.css bilan aralashdi (to'q kartada to'q matn)
 assert.deepEqual(html.match(/(?:href|src)="[^":?]+\.(?:css|js)"/g), null, 'versiyasiz (?v= siz) lokal css/js havolasi');
 // har ?v= — dist dagi faylning sha1 (8 belgi): qo'lda yozilgan raqam qolmagan va mazmunga mos
@@ -27,14 +30,6 @@ assert.deepEqual(css.match(COL), null, 'inline CSS da qattiq rang');
 assert.deepEqual(fs.readFileSync(path.join(DIST, 'mini.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').match(COL), null, 'mini.css da qattiq rang');
 assert.match(html, /<html[^>]*data-theme="light"/);   // 15.11 kech: faqat yorug' tema
 assert.doesNotMatch(html, /setHeaderColor\('#/, 'Telegram sarlavhasi qattiq rang bilan');
-
-// 2b. dist dagi x.css/v33.css/arena.css: zumrad/marjon faqat «Tungi sud» va .dk qoidalarida qolishi mumkin
-assert.equal(family(20, 163, 139), 'zumrad'); assert.equal(family(245, 122, 93), 'marjon'); assert.equal(family(229, 72, 77), ''); assert.equal(family(18, 183, 106), '');
-assert.match(recolor('.a{color:#1A9E89;background:rgba(20,163,139,.12)}html.x.dk .b{color:#1A9E89}').css, /^\.a\{color:var\(--c-primary\);background:color-mix\(in srgb,var\(--c-primary\) 12%,transparent\)\}html\.x\.dk \.b\{color:#1A9E89\}$/);
-for (const f of RECOLOR) {
-  const left = recolor(fs.readFileSync(path.join(DIST, f), 'utf8')).n;
-  assert.equal(left, 0, f + ': ' + left + ' ta eski rang qolgan');
-}
 
 // 3. tokenlar (faqat yorug' tema): matn/fon juftlari AA
 const tok = fs.readFileSync(path.join(DIST, 'tokens.css'), 'utf8');
@@ -148,10 +143,10 @@ for (const [a, b] of M6P) {
 // 8. Statik: v6 qoidalari (16.11 audit)
 {
   const js = fs.readFileSync(path.join(HERE, 'src/m6.js'), 'utf8'), src = fs.readFileSync(path.join(HERE, 'src/index.html'), 'utf8'), m6c = fs.readFileSync(path.join(HERE, 'src/m6.css'), 'utf8');
-  assert.match(src, /return !\/\[\?&\]\(dk\|eski\)=\//, 'index.html M6 regexi room/hub/duel/cert ni eski ko‘rinishga yubormasin');
+  assert.doesNotMatch(src, /document\.write\((?!'<script src="i18n)|[?&]eski=|!M6/, 'index.html da eski ko‘rinish yo‘li qolmagan (25.11)');
   assert.doesNotMatch(js, /toOld\(\{duel/, 'duel eski oqimga yuborilmasin'); assert.match(js, /W\.certPage=certPage/, '?cert=…&print=1 — m6.js certPage');
   assert.match(js, /call\('cheat',\{kind:'duel'/, 'jonli duel: ilovadan chiqish serverga (2 — 0 ball, 3 — javobsiz)');
-  assert.match(src, /document\.write\(M6\?'[^']*golos-latin[^']*':'[^']*manrope-latin/, 'Manrope preload faqat eski ko‘rinishda, m6 da — o‘z shriftlari');
+  assert.match(src, /preload" href="fonts\/golos-latin/, 'm6 shrifti oldindan yuklanadi'); assert.doesNotMatch(src, /manrope-latin/, 'Manrope (eski ko‘rinish shrifti) yuklanmaydi');
   assert.match(src, /return 'net'/, 'tgBoot tarmoq xatosini ro‘yxatdan ajratadi');
   assert.match(src, /function netGate\(\)[\s\S]{0,800}Qayta urinish/, '«Internet sekin · Qayta urinish» ekrani');
   assert.doesNotMatch(src.slice(src.indexOf('function regStart'), src.indexOf('function regSimilar')), /requestWriteAccess/, 'yozish ruxsati ism ekranida so‘ralmasin');
@@ -189,19 +184,8 @@ for (const [a, b] of M6P) {
   assert.match(js, /if\(SH\.length\)h\+='<div class="h2">Tanga do‘koni/, 'bo‘sh do‘kon yashirilsin');
   assert.match(js, /if\(!lv&&!bo\)return ''/, 'sinov natijasida bo‘sh karta yo‘q');
 }
-// 9. M6 tanlovi (index.html boshidagi skript): room/hub/duel/cert va startapp havolalari ham m6 da (m6route o‘qiydi); faqat dk/eski — eski oqim
-{
-  const src = html.match(/<script>([^<]*window\.M6=[\s\S]*?)<\/script>/)[1];
-  const m6 = (search, hash, old) => {
-    const ctx = vm.createContext({ URLSearchParams, location: { search, hash }, localStorage: { getItem: () => old ? '1' : null, removeItem: () => {} }, document: { documentElement: {} } });
-    ctx.window = ctx; vm.runInContext(src, ctx); return ctx.M6;
-  };
-  assert.equal(m6('', '#tgWebAppData=x&tgWebAppVersion=8.0'), true, 'oddiy kirish — m6');
-  assert.equal(m6('', '', true), true, '24.11: «Eski ko‘rinish» yopildi — eski m6_old belgisi ham m6 ochadi');
-  for (const p of ['r_ABC12', 'hub_dhnc_5', 'duel_x9', 'prem']) assert.equal(m6('', '#tgWebAppStartParam=' + p), true, 'startapp ' + p + ' — m6 (konvertor → m6route)');
-  for (const q of ['?room=ABC&sp=r_ABC', '?duel=D1&sp=duel_D1', '?hub=daily', '?ko=1', '?cert=1', '?cert=1&print=1']) assert.equal(m6(q, ''), true, q + ' — m6');
-  for (const q of ['?dk=AB', '?room=ABC&eski=1']) assert.equal(m6(q, ''), false, q + ' — eski oqim');
-}
+// 9. Mini App doim m6 (25.11: «Eski ko‘rinish» va ?eski=1 zaxirasi olib tashlandi)
+assert.match(html, /window\.M6=true;/, 'M6 doim yoqiq');
 // 10. Ikki rejim (25.11, TELEFON-BITTA-ILOVA): havola → bot → saqlangan tanlov → «fan»
 {
   const ctx = vm.createContext({ URLSearchParams });
@@ -230,22 +214,22 @@ for (const [a, b] of M6P) {
   assert.match(js, /tgw\(\)&&tgw\(\)\.web\?ln\('site'/, 'Kompyuter ko‘rinishi — faqat brauzerda');
   assert.match(js, /\[\['sert','Milliy sertifikat'\],\['fan','Yuridik fanlar'\]\]/, 'sarlavhada almashtirgich');
 }
-// 12. Jonli seminar xonasi m6 da (25.11, docs/ESKI-YOPISH.md): dvigatel index.html da, ko‘rinish m6xona.js da; zaxira ?room=KOD&eski=1
+// 12. Jonli seminar xonasi m6 da (25.11, docs/ESKI-YOPISH.md): dvigatel index.html da, ko‘rinish m6xona.js da; eski zaxira 25.11 da olib tashlandi
 {
   const xj = fs.readFileSync(path.join(HERE, 'src/m6xona.js'), 'utf8'), js = fs.readFileSync(path.join(HERE, 'src/m6.js'), 'utf8'), src = fs.readFileSync(path.join(HERE, 'src/index.html'), 'utf8');
-  assert.match(src, /document\.write\('<script src="doysecha\.js">[^']*<script src="m6\.js"><\\\/script><script src="m6xona\.js"><\\\/script>'\)/, 'm6xona.js faqat m6 da, m6.js dan keyin');
+  assert.ok(src.indexOf('<script src="m6xona.js">') > src.indexOf('<script src="m6.js">'), 'm6xona.js m6.js dan keyin');
   assert.ok(fs.existsSync(path.join(DIST, 'm6xona.js')), 'dist/m6xona.js');
   // dvigatel chaqiradigan har bir ko‘rinish funksiyasi m6 da almashtirilgan (aks holda xt.js/v33.js yordamchisi yo‘q — ReferenceError)
   for (const f of ['renderCls', 'joinRoom', 'leaveRoom', 'clsMsg', 'nameForm', 'teamForm', 'introScreen', 'stageEndScreen', 'voteScreen', 'endScreen', 'xWaitHtml',
     'duelBanner', 'swBanner', 'duelWatch', 'stageIntro', 'lateRules', 'liveRender', 'lvSoya', 'lvHelp', 'lvxWm', 'docHTML', 'openDoc']) {
-    assert.match(src, new RegExp('function ' + f + '\\('), 'index.html dvigatelida ' + f + ' bor');
+    assert.doesNotMatch(src, new RegExp('function ' + f + '\\('), 'index.html da eski ko‘rinish ' + f + ' qolmagan (m6xona.js da)');
     assert.match(xj, new RegExp('W\\.' + f + '='), 'm6xona.js ' + f + ' ni almashtiradi');
   }
   // m6 ekranlarida eski interfeys yordamchilari yo‘q
   assert.doesNotMatch(xj, /\b(xShield|xTeamCol|XL\.|xConfirm|xClsHero|v3ShareSheet|premSheet|openModal|confetti)\(/, 'm6xona.js: eski yordamchi chaqirilmaydi');
   assert.doesNotMatch(xj, /#[0-9a-fA-F]{3,8}\b|rgba?\(/, 'm6xona.js: qattiq rang yo‘q');
   // server amallari dvigateldagidek: room (HTTP), join/st/ans/soya/exit (rpc), roomev, ses.help, tg.team
-  for (const a of ["a:'room'", "a:'join'", "a:'st'", "a:'ans'", "a:'roomev'", "a:'exit'", "a:'soya'", "a:'ses.help'", "a:'tg.team'"]) assert.ok(src.includes(a), 'dvigatel amali ' + a);
+  for (const a of ["a:'join'", "a:'st'", "a:'ans'", "a:'roomev'", "a:'exit'"]) assert.ok(src.includes(a), 'dvigatel amali ' + a);
   for (const a of ["a:'room'", "a:'soya'", "a:'ses.help'", "a:'tg.team'"]) assert.ok(xj.includes(a), 'm6xona amali ' + a);
   assert.match(js, /if\(r\.k==='room'\)return \(\)=>W\.m6Room\(r\.id\)/, 'm6 route: ?room → m6Room (sahifa qayta ochilmaydi)');
   assert.doesNotMatch(js, /eski','1'/, 'm6.js endi eski=1 ga yubormaydi');
