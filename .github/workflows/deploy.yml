@@ -37,12 +37,14 @@ jobs:
       - run: mkdir -p ../ZAXIRA   # deploy-doyse.sh D1 zaxirasini shu yerga yozadi
       - name: doyse.uz — Worker va sayt
         run: sh scripts/deploy-doyse.sh prod
+      - run: cp ../ZAXIRA/*.sql "$RUNNER_TEMP/" 2>/dev/null || true   # upload-artifact «..» li yo'lni qabul qilmaydi
+        if: always()
       - name: D1 zaxirasi (30 kun)
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: doyse-d1-${{ github.sha }}
-          path: ${{ github.workspace }}/../ZAXIRA/*.sql
+          path: ${{ runner.temp }}/*.sql
           retention-days: 30
           if-no-files-found: ignore
       - name: mini.doyse.uz — Mini App
