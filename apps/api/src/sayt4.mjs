@@ -148,6 +148,40 @@ const jkText = m => {
   const a = JK[String(m).replace(/[^0-9⁰¹²³⁴⁵⁶⁷⁸⁹]/g, '')];
   return a ? a[0] + ': ' + a[1] : null;
 };
+// 26.11: PDF yoki rasm — Claude o'zi o'qiydi (base64). Hajm: so'rov tanasi 2 MB gacha (index.mjs)
+const FILE_MAT =
+  'MANBA: biriktirilgan fayl (ma’ruza, darslik yoki konspekt). Faqat shu fayldagi ma’lumotdan foydalaning.';
+const FILE_T = { 'application/pdf': 'document', 'image/jpeg': 'image', 'image/png': 'image', 'image/webp': 'image' };
+function fileAtt(f) {
+  const t = FILE_T[f?.mime],
+    d = String(f?.b64 || '');
+  if (!t || d.length < 100 || d.length > 1950000 || !/^[A-Za-z0-9+/=]+$/.test(d)) return null;
+  return [{ type: t, source: { type: 'base64', media_type: f.mime, data: d } }];
+}
+// DOYSE bankidan o'yin: AI va tangasiz; faqat savol-javobli turlar (quiz kabi). Mavzu — kalit (fan-t) yoki nomidan qidiriladi
+function bankGame(b) {
+  if (KIND[String(b.type)] !== 'q') return { err: 'banktype' };
+  const q = String(b.topic || '')
+      .toLowerCase()
+      .trim(),
+    L = oyinList(),
+    hit =
+      L.find(x => x.fan + '-' + x.t === q) ||
+      (q.length >= 3 &&
+        L.find(x =>
+          String(x.title || '')
+            .toLowerCase()
+            .includes(q),
+        ));
+  const g =
+    hit && oyinGet(L.filter(x => x.fan === hit.fan && x.t === hit.t).find(x => x.type === 'quiz')?.id || hit.id);
+  const items = (g?.items || [])
+    .filter(x => x.q && Array.isArray(x.o) && x.o.length >= 2)
+    .slice(0, Math.max(3, Math.min(Number(b.n) || 8, 15)))
+    .map(x => ({ q: x.q, o: x.o.slice(0, 4), c: Math.max(0, Math.min(3, x.c | 0)), e: x.e || '', m: '' }));
+  if (items.length < 3) return { err: 'nobank' };
+  return { ok: 1, title: str(g.title, 80), items, checks: {}, lex: LEX_JK, usd: 0, bank: 1 };
+}
 function client(env) {
   return new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
 }
@@ -161,7 +195,7 @@ export async function ask(env, system, user, schema, o = {}) {
           max_tokens: o.max || 700,
           output_config: { format: { type: 'json_schema', schema } },
           system,
-          messages: [{ role: 'user', content: user }],
+          messages: [{ role: 'user', content: o.att ? [...o.att, { type: 'text', text: user }] : user }],
         }
       : {
           model: MODEL,
@@ -170,7 +204,7 @@ export async function ask(env, system, user, schema, o = {}) {
           fallbacks: 'default', // xavfsizlik rad etsa — server boshqa modelda qayta ishlaydi
           output_config: { effort: 'medium', format: { type: 'json_schema', schema } },
           system,
-          messages: [{ role: 'user', content: user }],
+          messages: [{ role: 'user', content: o.att ? [...o.att, { type: 'text', text: user }] : user }],
         },
   );
   if (r.stop_reason === 'refusal') throw new Error('refusal');
@@ -462,6 +496,7 @@ export const PUBLIC_SAYT4 = {
   async 'web.ug.ai'(S, b) {
     const s = await webWho(S, b); // 26.11: Mini App «Yarat» tabi ham (stok)
     if (!s) return { err: 'auth' };
+    if (b.src === 'bank') return bankGame(b); // 26.11 (egasi poll): DOYSE bazasidan — AI'siz va bepul
     const env = S.env || {};
     if (env.AI_ON !== '1' || (!env.ANTHROPIC_API_KEY && !(env.AI_MOCK === '1' && env.APP_URL !== 'https://doyse.uz')))
       return { err: 'off' };
@@ -473,8 +508,14 @@ export const PUBLIC_SAYT4 = {
     if (ust && !ust.vip && ((await S.get(uk)) || 0) >= LIM.ai) return { err: 'month', lim: LIM.ai };
     const type = String(b.type || '');
     if (!UTYPES.includes(type)) return { err: 'type' };
-    const src = ['text', 'bank', 'free'].includes(b.src) ? b.src : 'free',
-      mat = material(src, b);
+    const src = ['text', 'free', 'file'].includes(b.src) ? b.src : 'free',
+      att = src === 'file' ? fileAtt(b.file) : null,
+      mat =
+        src === 'file'
+          ? att
+            ? FILE_MAT + (b.topic ? '\nMAVZU (ixtiyoriy): ' + str(b.topic, 200) : '')
+            : null
+          : material(src, b);
     if (!mat || mat.length < 20) return { err: 'src' };
     const mk = 'aib_' + month(),
       B = (await S.get(mk)) || { usd: 0, n: 0 },
@@ -517,7 +558,7 @@ export const PUBLIC_SAYT4 = {
       '. title — o‘yin nomi (qisqa).';
     let gen;
     try {
-      gen = await ask(env, sys, user, schemaOf(k));
+      gen = await ask(env, sys, user, schemaOf(k), att ? { att } : {});
     } catch (e) {
       return back(String(e.message) === 'refusal' ? 'refusal' : 'ai');
     }

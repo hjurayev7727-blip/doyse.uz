@@ -2,12 +2,13 @@
 // Yutuq balli faqat server baholaydigan manbadan (hozir: kunlik kazus) — mashq tangasi (act.add) soxtalashtirilishi mumkin.
 // Hisob Telegram ID bo'yicha (fan almashtirib ikki marta yig'ib bo'lmaydi). Tasodifiy yutuq yo'q; bosh sovrin — mavsum reytingi, admin tasdiqlaydi.
 // Premium/VIP yutuq balliga hech qanday ustunlik bermaydi.
-// kv: y9yb_<uid> {yb}; y9season {name, until, rows:{uid:{n,yb,ms}}}; y9shop {items, orders}; y9chat [xabar]; y9ban {uid:1}; y9g_<kun>_<uid> {out,in}.
-import { whoAuth } from './premium.mjs';
+// kv: y9season {name, until, rows:{uid:{n,pk,e0}}} (e0 — qo'shilgandagi «topilgan tanga»); y9shop {items, orders}; y9chat [xabar]; y9ban {uid:1}; y9g_<kun>_<uid> {out,in}.
+import { whoAuth, paymeSiteOrder, COIN_PACKS } from './premium.mjs';
 import { shortName } from './mini6.mjs';
 import { rl } from './sayt4.mjs';
-import { coinSpend, giveCoins } from './v33.mjs';
-import { tgOf } from './hamyon.mjs';
+import { coinSpend, giveCoins, coinBal, coinEarned } from './v33.mjs';
+import { tgOf, walletEnsure } from './hamyon.mjs';
+import { scoreOf } from './engage.mjs';
 import { isAdminTg } from './auth.mjs';
 import { now, dayTK, rnd, str, kvUpdate } from './util.mjs';
 
@@ -22,30 +23,56 @@ async function me(S, b) {
   const tg = w.tg || (await tgOf(S, w.pk));
   return { ...w, tg, uid: String(tg || w.pk), admin: isAdminTg(S, tg) };
 }
-const balOf = async (S, uid) => (await S.get('y9yb_' + uid))?.yb || 0;
-
-// kunlik kazusdan chaqiriladi: balans va (ochiq bo'lsa) mavsum reytingi
-export async function ybAdd(S, uid, name, yb, ms) {
-  await kvUpdate(S, 'y9yb_' + uid, { yb: 0 }, v => ({ yb: v.yb + yb }));
-  await kvUpdate(S, 'y9season', null, s => {
-    if (!s || now() > s.until) return undefined;
-    const r = s.rows[uid] || { n: shortName(name).name, yb: 0, ms: 0 };
-    s.rows[uid] = { ...r, yb: r.yb + yb, ms: r.ms + ms };
-    return s;
-  });
+// 26.11 (egasi, 12-poll + «o'zim yuristman, to'g'ri»): yagona valyuta — tanga (pulga ham sotiladi). Sovg'alar tangaga, juda qimmat.
+// Mavsum poygasi: qatnashuvchi mavsumda TOPGAN tanga (sarflagani ayirilmaydi) bo'yicha; 1-o'rin — bosh sovrin. 1 000 000 — orzu chizig'i.
+export const RACE_GOAL = 1000000;
+const balOf = async (S, w) => coinBal(S, w.pk);
+// poygaga avtomatik qo'shiladi (do'kon/poyga ochilganda): boshlang'ich «topilgan» qiymati yoziladi
+async function raceJoin(S, w) {
+  const s = await S.get('y9season');
+  if (!s || now() > s.until || s.rows[w.uid]) return;
+  await walletEnsure(S, w.pk, (await scoreOf(S, w.pk)).ok); // hamyon (va xush kelibsiz tangasi) qo'shilishdan oldin — poygaga sanalmasin
+  const e0 = await coinEarned(S, w.pk);
+  await kvUpdate(S, 'y9season', null, x =>
+    !x || x.rows[w.uid]
+      ? undefined
+      : { ...x, rows: { ...x.rows, [w.uid]: { n: shortName(w.name).name, pk: w.pk, e0 } } },
+  );
 }
-export const seasonTop = (s, n = 20) =>
-  Object.entries(s?.rows || {})
-    .sort(([, a], [, b]) => b.yb - a.yb || a.ms - b.ms)
-    .slice(0, n)
-    .map(([uid, r]) => ({ uid, name: r.n, yb: r.yb }));
-
+const TOPC = { t: 0, k: '', list: [] };
+export async function raceTop(S, s, n = 20, uid = '') {
+  if (!s) return [];
+  const key = s.until + ':' + Object.keys(s.rows).length;
+  if (TOPC.k === key && now() - TOPC.t < 60e3) {
+    // ro'yxat keshdan (1 daqiqa), so'ragan odamning o'z natijasi — doim yangi
+    const r = s.rows[uid],
+      L = TOPC.list.map(x => ({ ...x }));
+    if (r) {
+      const me = L.find(x => x.uid === uid);
+      if (me) me.yb = Math.max(0, (await coinEarned(S, r.pk)) - r.e0);
+      L.sort((a, b) => b.yb - a.yb);
+    }
+    return L.slice(0, n);
+  }
+  // shortcut: har qatnashuvchi uchun hisob (5 daqiqa kesh); qatnashuvchilar minglab bo'lsa — jadvalga o'tkazish
+  const L = [];
+  for (const [uid, r] of Object.entries(s.rows))
+    L.push({ uid, name: r.n, yb: Math.max(0, (await coinEarned(S, r.pk)) - r.e0) });
+  L.sort((a, b) => b.yb - a.yb);
+  Object.assign(TOPC, { t: now(), k: key, list: L });
+  return L.slice(0, n);
+}
+export const seasonTop = raceTop;
 async function shopView(S, w) {
+  await raceJoin(S, w);
   const shop = (await S.get('y9shop')) || { items: [], orders: [] },
-    season = await S.get('y9season');
+    season = await S.get('y9season'),
+    top = season ? await raceTop(S, season, 50, w.uid) : [];
   return {
     ok: 1,
-    yb: await balOf(S, w.uid),
+    yb: await balOf(S, w),
+    goal: RACE_GOAL,
+    packs: Object.entries(COIN_PACKS).map(([k, [n, p]]) => ({ k, n, p })),
     admin: w.admin ? 1 : 0,
     items: shop.items,
     orders: shop.orders
@@ -57,7 +84,9 @@ async function shopView(S, w) {
           name: season.name,
           until: season.until,
           // uid mijozga chiqmaydi
-          top: seasonTop(season).map(x => ({ name: x.name, yb: x.yb, me: x.uid === w.uid ? 1 : 0 })),
+          top: top.slice(0, 20).map(x => ({ name: x.name, yb: x.yb, me: x.uid === w.uid ? 1 : 0 })),
+          mine: top.find(x => x.uid === w.uid)?.yb || 0,
+          place: top.findIndex(x => x.uid === w.uid) + 1,
         }
       : null,
   };
@@ -99,24 +128,29 @@ export const PUBLIC_Y9 = {
     const id = String(b.id || ''),
       it = ((await S.get('y9shop'))?.items || []).find(x => x.id === id);
     if (!it || it.grand) return fail('item');
-    let paid = false;
-    await kvUpdate(S, 'y9yb_' + w.uid, { yb: 0 }, v => {
-      paid = v.yb >= it.p;
-      return paid ? { yb: v.yb - it.p } : undefined;
-    });
-    if (!paid) return fail('coins');
+    if (!(await coinSpend(S, w.pk, it.p)).ok) return fail('coins');
     let got = false;
     await kvUpdate(S, 'y9shop', { items: [], orders: [] }, s => {
       const x = s.items.find(i => i.id === id);
       got = !!x && x.q > 0;
       if (!got) return undefined;
       x.q--;
-      s.orders.unshift({ id: rnd(8), uid: w.uid, name: w.name, item: x.n, iid: id, p: it.p, st: 'new', ts: now() });
+      s.orders.unshift({
+        id: rnd(8),
+        uid: w.uid,
+        pk: w.pk,
+        name: w.name,
+        item: x.n,
+        iid: id,
+        p: it.p,
+        st: 'new',
+        ts: now(),
+      });
       s.orders = s.orders.slice(0, 500);
       return s;
     });
     if (!got) {
-      await kvUpdate(S, 'y9yb_' + w.uid, { yb: 0 }, v => ({ yb: v.yb + it.p }));
+      await giveCoins(S, w.pk, it.p);
       return fail('sold');
     }
     return shopView(S, w);
@@ -152,7 +186,7 @@ export const PUBLIC_Y9 = {
         }
         return s;
       });
-      if (back) await kvUpdate(S, 'y9yb_' + back.uid, { yb: 0 }, v => ({ yb: v.yb + back.p }));
+      if (back?.pk) await giveCoins(S, back.pk, back.p);
     } else if (op === 'season') {
       const name = str(b.n, 60),
         days = b.days | 0;
@@ -170,6 +204,22 @@ export const PUBLIC_Y9 = {
     return shopView(S, w);
   },
 
+  // tanga paketi: Payme buyurtmasi (id «T…»); to'lov tasdiqlangach premium.orderPaid → coinPaid tanga qo'shadi
+  async 'y9.coin.buy'(S, b) {
+    const w = await me(S, b);
+    if (!w?.tg) return { err: 'auth' };
+    const P = COIN_PACKS[String(b.k || '')];
+    if (!P) return fail('bad');
+    if (!(await rl(S, 'y9cb:' + w.uid, 3, 60))) return fail('slow');
+    return paymeSiteOrder(S, {
+      id: 'T' + rnd(9),
+      pk: w.pk,
+      gr: 'coin',
+      name: String(w.name || 'Foydalanuvchi').slice(0, 80),
+      amount: P[1],
+      note: 'coin:' + P[0],
+    });
+  },
   // tanga sovg'asi: pulsiz, kunlik chegara, 10% komissiya (yo'qoladi). Oluvchi — pasport kodi bo'yicha
   async 'y9.gift'(S, b) {
     const w = await me(S, b);

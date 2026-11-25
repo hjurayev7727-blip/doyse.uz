@@ -5,7 +5,7 @@
 import { whoAuth } from './premium.mjs';
 import { tierOf, weekList } from './mini6.mjs';
 import { giveCoins } from './v33.mjs';
-import { uidOf } from './y9.mjs';
+import { uidOf, raceTop } from './y9.mjs';
 import { ligaRows, OTM } from './y8.mjs';
 import { weekStart, DAY, tkHour, msgOf, botName } from './engage.mjs';
 import { enqueue } from './outbox.mjs';
@@ -17,7 +17,7 @@ export const QUESTS = [
   { id: 'day', t: '4 kun faol bo‘ling', need: 4, coin: 50 },
   { id: 'kz', t: '3 ta kunlik kazusni to‘g‘ri yeching', need: 3, coin: 80 },
 ];
-export const PASS = { step: 30, max: 10, free: 30, prem: 70 };
+export const PASS = { step: 1000, max: 10, free: 30, prem: 70 }; // 26.11: pog'ona — mavsumda topilgan 1 000 tanga
 export const GOAL = { xp: 5000, coin: 100 }; // OTM haftalik jamoaviy maqsadi
 export const passLevel = yb => Math.min(PASS.max, Math.floor((yb || 0) / PASS.step));
 
@@ -45,7 +45,7 @@ async function view(S, w) {
     got = (await S.get('y10q_' + wk + '_' + w.uid)) || {},
     season = await S.get('y9season'),
     open = season && now() <= season.until,
-    yb = open ? season.rows[w.uid]?.yb || 0 : 0,
+    yb = open ? (await raceTop(S, season, 10000, w.uid)).find(x => x.uid === w.uid)?.yb || 0 : 0,
     claimed = open ? (await S.get('y10p_' + season.until + '_' + w.uid)) || { f: 0, p: 0 } : { f: 0, p: 0 },
     { tier } = await tierOf(S, w),
     uni = (await S.get('y8uni')) || {},

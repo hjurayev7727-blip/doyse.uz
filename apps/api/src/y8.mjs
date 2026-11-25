@@ -8,7 +8,8 @@ import { tierOf, weekList, jsonPut, shortName, tqTake } from './mini6.mjs';
 import { ask, cost, month, rl } from './sayt4.mjs';
 import { scoreOf, rankOf, streakOf, weekStart, DAY } from './engage.mjs';
 import { isAdminTg } from './auth.mjs';
-import { ybAdd, uidOf } from './y9.mjs';
+import { uidOf } from './y9.mjs';
+import { giveCoins } from './v33.mjs';
 import { now, dayTK, rnd, str, strML, sha, kvUpdate } from './util.mjs';
 
 const fail = e => ({ err: e, e });
@@ -199,7 +200,7 @@ export const PUBLIC_Y8 = {
       if (!first) return kzView(S, w, t);
       const st = await kzStat(S, day);
       await S.set('y8kzs_' + day, { n: st.n + 1, ok: st.ok + (good ? 1 : 0) }); // shortcut: atomar emas, ko'rsatkich uchun yetarli
-      if (good && !isKo(w.pk)) await ybAdd(S, uid, w.name, kzPoints(s), s);
+      if (good && !isKo(w.pk)) await giveCoins(S, w.pk, kzPoints(s)); // 26.11: kazus mukofoti — tanga
     }
     return kzView(S, w, t);
   },

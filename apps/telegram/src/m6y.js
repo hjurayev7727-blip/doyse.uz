@@ -119,28 +119,34 @@ A.y8say=()=>{const v=voice(),m=CH[CH.length-1];if(!v||!m)return;speechSynthesis.
 // Boshdagi asosiy qator (sayt kabi, 21.11: AI ustoz salomdan keyin)
 W.m6yAI=()=>'<button type="button" class="cd y8t" data-a="y8ustoz">'+ic('bulb')+'<b>AI ustoz</b><span class="sm">Huquqdan savolingizni yozing yoki ayting</span></button>';
 /* 9. Sovg'alar (yutuq balli) va tanga sovg'asi */
-const E9={notyet:'Hali bajarilmagan.',done:'Allaqachon olingan.',season:'Mavsum ochilmagan.',coins:'Yetarli emas.',sold:'Tugab qoldi.',item:'Bu sovg‘a sotib olinmaydi.',sum:'10 dan 100 gacha tanga kiriting.',code:'Kod topilmadi.',self:'O‘zingizga yubora olmaysiz.',daymax:'Bugungi yuborish chegarasi tugadi (100).',tomax:'Do‘stingizning bugungi qabul chegarasi to‘lgan.',link:'Havola, @nik va telefon raqami yozib bo‘lmaydi.',word:'Odobsiz so‘z yozib bo‘lmaydi.',ban:'Chatda yozish sizga yopilgan.',slow:'Biroz kuting.',bad:'Maydonlarni to‘ldiring.'};
+const E9={banktype:'Bazadan faqat savol-javobli turlar (Quiz, Millioner…) yaratiladi.',nobank:'Bu mavzu bo‘yicha bazada savol yetarli emas.',notyet:'Hali bajarilmagan.',done:'Allaqachon olingan.',season:'Mavsum ochilmagan.',coins:'Yetarli emas.',sold:'Tugab qoldi.',item:'Bu sovg‘a sotib olinmaydi.',sum:'10 dan 100 gacha tanga kiriting.',code:'Kod topilmadi.',self:'O‘zingizga yubora olmaysiz.',daymax:'Bugungi yuborish chegarasi tugadi (100).',tomax:'Do‘stingizning bugungi qabul chegarasi to‘lgan.',link:'Havola, @nik va telefon raqami yozib bo‘lmaydi.',word:'Odobsiz so‘z yozib bo‘lmaydi.',ban:'Chatda yozish sizga yopilgan.',slow:'Biroz kuting.',bad:'Maydonlarni to‘ldiring.'};
 const bad9=r=>{const e=r&&(r.e||r.err);if(E9[e]){toast(E9[e]);return true}return bad(r)};
 const v=id=>(q$('#'+id)||{}).value||'';
 const inp=(id,ph)=>'<input class="in" id="'+id+'" placeholder="'+ph+'">';
-const ST={new:'Kutilmoqda',done:'Topshirildi',no:'Rad etildi (ball qaytdi)'};
+const ST={new:'Kutilmoqda',done:'Topshirildi',no:'Rad etildi (tanga qaytdi)'};
 let SH=null;
 const PIC=['r17/d-hat','r17/d-fr_oltin','r17/d-hn','r17/d-bg'];
-const pod=(x,n)=>x?'<div class="y4p q'+n+'"><span>'+E(x.name.slice(0,1))+'</span><b>'+E(x.name)+'</b><div><strong>'+n+'</strong><small>'+x.yb+' ball</small></div></div>':'<div class="y4p"></div>';
-function shopDraw(r){SH=r;const S=r.season,grand=r.items.filter(x=>x.grand),items=r.items.filter(x=>!x.grand),top=S?S.top:[],me=top.findIndex(x=>x.me),gap=top.length&&me!==0?top[0].yb-r.yb+1:0;
- set(scene('r17/b-reyting','<span class="y4bal">'+r.yb+' ball</span>')+
- grand.map(x=>card('<small>Bosh sovrin'+(S?' · '+E(S.name):'')+'</small><div class="y8big">'+E(x.n)+'</div>'+note(S?'Mavsum yakunida 1-o‘ringa · '+new Date(S.until).toLocaleDateString('ru-RU')+' gacha':'Mavsum hali ochilmagan.')+(r.admin?btn('y9del','O‘chirish','wh',' data-id="'+x.id+'"'):''))).join('')+
- (top.length?card('<div class="y4pod">'+pod(top[1],2)+pod(top[0],1)+pod(top[2],3)+'</div><div class="bar"><i style="width:'+Math.min(100,Math.round(r.yb*100/Math.max(1,top[0].yb)))+'%"></i></div>'+note(me===0?'Siz 1-o‘rindasiz':'1-o‘ringa '+gap+' ball qoldi'+(me>0?' · siz '+(me+1)+'-o‘rindasiz':''))):'')+
- '<div class="h2">Do‘kon</div>'+(items.length?'<div class="y4grid">'+items.map((x,i)=>'<div class="y4t">'+pic(PIC[i%PIC.length])+'<b>'+E(x.n)+'</b><small>'+E(x.d)+(x.d?' · ':'')+'qoldi: '+x.q+'</small><button type="button" class="y4price" data-a="y9buy" data-id="'+x.id+'"'+(x.q&&r.yb>=x.p?'':' disabled')+'>'+x.p+' ball</button>'+(r.admin?'<button type="button" class="y9l" data-a="y9del" data-id="'+x.id+'">O‘chirish</button>':'')+'</div>').join('')+'</div>':card(note('Sovg‘alar tez orada qo‘shiladi.')))+
+const fm=n=>Number(n||0).toLocaleString('ru-RU').replace(/,/g,' ');
+const pod=(x,n)=>x?'<div class="y4p q'+n+'"><span>'+E(x.name.slice(0,1))+'</span><b>'+E(x.name)+'</b><div><strong>'+n+'</strong><small>'+fm(x.yb)+' 🪙</small></div></div>':'<div class="y4p"></div>';
+/* 26.11 (egasi): yagona valyuta — tanga. Paketlar (Payme) → do'kon → mavsum poygasi (bosh sovrin, 1-o'rin). Poyga — mavsumda TOPILGAN tanga */
+function shopDraw(r){SH=r;const S=r.season,grand=r.items.filter(x=>x.grand),items=r.items.filter(x=>!x.grand),top=S?S.top:[],mine=S?S.mine:0,gap=top.length&&S.place!==1?Math.max(1,top[0].yb-mine+1):0;
+ set(scene('r17/b-reyting','<span class="y4bal">🪙 '+fm(r.yb)+'</span>')+
+ '<div class="y9packs">'+(r.packs||[]).map(p=>'<button type="button" class="y9pk'+(p.k==='5k'?' on':'')+'" data-a="y9pack" data-k="'+p.k+'"><b>🪙 '+fm(p.n)+'</b><small>'+fm(p.p)+' so‘m</small></button>').join('')+'</div>'+
+ (S?card('<small>MAVSUM POYGASI · '+E(S.name)+'</small><div class="y8big">'+(grand.length?E(grand[0].n):'Bosh sovrin')+'</div>'+note('Mavsumda eng ko‘p tanga topgan 1-o‘rin oladi · '+new Date(S.until).toLocaleDateString('ru-RU')+' gacha')+
+  (top.length?'<div class="y4pod">'+pod(top[1],2)+pod(top[0],1)+pod(top[2],3)+'</div>':'')+
+  '<div class="bar"><i style="width:'+Math.min(100,Math.max(1,Math.round(mine*100/(r.goal||1e6))))+'%"></i></div>'+note('Siz: '+fm(mine)+' 🪙'+(S.place?' · '+S.place+'-o‘rin':'')+(gap?' · 1-o‘ringa '+fm(gap)+' 🪙':'')+' · orzu chizig‘i '+fm(r.goal)+' 🪙')+
+  grand.map(x=>r.admin?btn('y9del','Bosh sovrinni o‘chirish','wh',' data-id="'+x.id+'"'):'').join('')):card(note('Mavsum poygasi hali ochilmagan.')))+
+ '<div class="h2">Sovg‘alar</div>'+(items.length?'<div class="y4grid">'+items.map((x,i)=>'<div class="y4t">'+pic(PIC[i%PIC.length])+'<b>'+E(x.n)+'</b><small>'+E(x.d)+(x.d?' · ':'')+'qoldi: '+x.q+'</small><button type="button" class="y4price" data-a="y9buy" data-id="'+x.id+'"'+(x.q&&r.yb>=x.p?'':' disabled')+'>🪙 '+fm(x.p)+'</button>'+(r.admin?'<button type="button" class="y9l" data-a="y9del" data-id="'+x.id+'">O‘chirish</button>':'')+'</div>').join('')+'</div>':card(note('Sovg‘alar tez orada qo‘shiladi.')))+
  (r.orders.length?'<div class="h2">Buyurtmalar</div>'+r.orders.map(o=>card('<b>'+E(o.item)+'</b>'+note((o.name?E(o.name)+' · ':'')+ST[o.st])+(r.admin&&o.st==='new'?btn('y9ord','Topshirildi','yl',' data-op="ok" data-id="'+o.id+'"')+btn('y9ord','Rad etish','wh',' data-op="no" data-id="'+o.id+'"'):''))).join(''):'')+
- btn('y8go','▶ Ball yig‘ish — bugungi kazus','yl y4cta',' data-k="kz"')+btn('y9gift','Do‘stga tanga sovg‘a qilish','wh')+btn('y8go','Kosmetika — tanga do‘koni','wh',' data-tab="4"')+(r.admin?btn('y9admin','Boshqaruv (admin)','wh'):'')+note('Ball faqat kunlik kazusdan. Tanga va Premium ball bermaydi.'))}
+ btn('y8go','▶ Tanga yig‘ish — bugungi kazus','yl y4cta',' data-k="kz"')+btn('y9gift','Do‘stga tanga sovg‘a qilish','wh')+btn('y8go','Bezaklar — tanga do‘koni','wh',' data-tab="4"')+(r.admin?btn('y9admin','Boshqaruv (admin)','wh'):''))}
+A.y9pack=e=>busy(e,async()=>{const r=await call('y9.coin.buy',{k:e.dataset.k},15000);if(!r||!r.url){const x=r&&(r.e||r.err);return toast(x==='method'?'Payme hozircha o‘chiq.':errT(r))}W.m6pay&&W.m6pay(r)});
 A.y9shop=async()=>{const r=await load('Sovg‘alar','y9.shop');if(r)shopDraw(r)};
 const adm=async o=>{const r=await call('y9.adm',o,12000);if(!bad9(r)){shopDraw(r);toast('Saqlandi')}};
 A.y9buy=e=>busy(e,async()=>{const r=await call('y9.buy',{id:e.dataset.id},12000);if(!bad9(r)){shopDraw(r);toast('Buyurtma qabul qilindi')}});
 A.y9del=e=>busy(e,()=>adm({op:'del',id:e.dataset.id}));
 A.y9ord=e=>busy(e,()=>adm({op:e.dataset.op,id:e.dataset.id}));
 A.y9admin=()=>set(card('<b>Mavsum ochish</b>'+inp('y9sn','Nomi, masalan Bahor 2027')+inp('y9sd','Necha kun')+btn('y9season','Ochish (reyting noldan)'))+
- card('<b>Sovg‘a qo‘shish</b>'+inp('y9n','Nomi')+inp('y9d','Izoh')+inp('y9p','Narxi (ball)')+inp('y9q','Soni')+btn('y9add','Qo‘shish')+btn('y9add','Bosh sovrin qilib qo‘shish','wh',' data-g="1"'))+
+ card('<b>Sovg‘a qo‘shish</b>'+inp('y9n','Nomi')+inp('y9d','Izoh')+inp('y9p','Narxi (tanga)')+inp('y9q','Soni')+btn('y9add','Qo‘shish')+btn('y9add','Bosh sovrin qilib qo‘shish','wh',' data-g="1"'))+
  card('<b>Yopiq kazus qo‘shish</b><textarea class="in" id="y9k" rows="6" placeholder="1-qator: savol&#10;keyingi qatorlar: variantlar, to‘g‘risi oldiga *"></textarea>'+btn('y9kz','Qo‘shish'))+btn('y9shop','‹ Orqaga','wh'));
 A.y9season=e=>busy(e,()=>adm({op:'season',n:v('y9sn'),days:+v('y9sd')}));
 A.y9add=e=>busy(e,()=>adm({op:'item',n:v('y9n'),d:v('y9d'),p:+v('y9p'),q:+v('y9q'),grand:e.dataset.g?1:0}));
@@ -166,7 +172,7 @@ const bar=(h,n)=>'<div class="bar"><i style="width:'+Math.min(100,Math.round(h*1
 const claim=(id,t,on,got)=>got?note('✓ Olingan'):btn('y10c',t,on?'yl':'wh',' data-id="'+id+'"'+(on?'':' disabled'));
 function taskDraw(r){const P=r.pass,g=r.goal;
  set('<div class="h2">Bu hafta</div>'+r.quests.map(q=>card('<b>'+q.t+'</b>'+bar(q.have,q.need)+note(q.have+' / '+q.need)+claim(q.id,'+'+q.coin+' tanga',q.have>=q.need,q.got))).join('')+
- '<div class="h2">Mavsum yo‘li</div>'+(P?card('<b>'+E(P.name)+' · '+P.level+'-pog‘ona / '+P.max+'</b>'+bar(P.yb%P.step||(P.level===P.max?P.step:0),P.step)+note('Har '+P.step+' yutuq balli — bitta pog‘ona. Bepul: +'+P.free+', Premium: yana +'+P.prem+' tanga.')+
+ '<div class="h2">Mavsum yo‘li</div>'+(P?card('<b>'+E(P.name)+' · '+P.level+'-pog‘ona / '+P.max+'</b>'+bar(P.yb%P.step||(P.level===P.max?P.step:0),P.step)+note('Mavsumda har '+fm(P.step)+' tanga topsangiz — bitta pog‘ona. Bepul: +'+P.free+', Premium: yana +'+P.prem+' tanga.')+
   claim('free','Bepul mukofotni olish',P.level>P.claimed.f,P.level>0&&P.level<=P.claimed.f)+(P.premium?claim('prem','Premium mukofotini olish',P.level>P.claimed.p,P.level>0&&P.level<=P.claimed.p):btn('y10prem','Premium qatorini ochish','wh'))):card(note('Mavsum hali ochilmagan.')))+
  '<div class="h2">OTM maqsadi</div>'+(g?card('<b>'+E(g.name)+'</b>'+bar(g.xp,g.need)+note(g.xp+' / '+g.need+' XP · hissa qo‘shganlarga +'+g.coin+' tanga')+claim('goal','Mukofotni olish',g.xp>=g.need&&g.mine,g.got)):card(note('OTM ni tanlang.')+btn('y8liga','OTM tanlash','wh'))))}
 A.y10home=async()=>{const r=await load('Vazifalar','y10.home');if(r)taskDraw(r)};
@@ -179,13 +185,15 @@ const UGT=[['quiz','Quiz','img/ty-mc'],['millioner','Millioner','img/ty-num'],['
 const UGN=Object.fromEntries(UGT.map(x=>[x[0],x[1]]));
 const YR={src:'free',type:'quiz',res:null,mine:null,busy:0};
 const UERR9={coins:'Tanga yetmaydi: 300 tanga kerak.',prem:'Bu turdan foydalanish uchun Premium kerak.',month:'Bu oy uchun bepul yaratishlar tugadi.',limit:'Bugungi limit tugadi yoki juda tez — birozdan keyin.',budget:'AI oylik byudjeti tugadi.',off:'AI hozircha o‘chiq.',src:'Mavzu yoki matnni to‘liqroq yozing.',type:'Bu tur hozir ishlamaydi.',refusal:'Bu mavzuga o‘yin yaratilmadi.',ai:'AI javob bermadi — qayta urinib ko‘ring. Tanga qaytarildi.',items:'Juda kam savol qoldi — kamida 3–4 tasini saqlang.',title:'Nom juda qisqa.'};
-const yErr=r=>{const e=r&&(r.e||r.err);toast(UERR9[e]||errT(r));if(e==='coins')A.coinplus&&A.coinplus()};
+const yErr=r=>{const e=r&&(r.e||r.err);toast(UERR9[e]||E9[e]||errT(r));if(e==='coins')A.coinplus&&A.coinplus()};
 const srcBtn=(k,t,off)=>'<button type="button" class="y11s'+(YR.src===k?' on':'')+'"'+(off?' disabled':' data-a="y11src" data-k="'+k+'"')+'>'+t+'</button>';
 W.m6yYarat=()=>{const cap='<div class="h2">Yarat <small>bilim va o‘yin generatori</small></div>';const typ=x=>'<button type="button" class="y4t'+(YR.type===x[0]?' y11on':'')+'" data-a="y11type" data-k="'+x[0]+'">'+pic(x[2])+'<b>'+x[1]+'</b></button>';
  return cap+'<div class="y11gen"><b class="y11h">Nimani o‘rganamiz?</b>'+
-  '<textarea class="in" id="y11q" rows="'+(YR.src==='text'?6:2)+'" maxlength="'+(YR.src==='text'?12000:200)+'" placeholder="'+(YR.src==='text'?'Konspekt yoki matnni shu yerga qo‘ying':'Mavzu yozing: zaruriy mudofaa…')+'"></textarea>'+
-  '<div class="y11src">'+srcBtn('free','✍ Mavzu')+srcBtn('text','📄 Matn')+srcBtn('pdf','📎 PDF (tez orada)',1)+srcBtn('bank','📚 Bazadan (tez orada)',1)+'</div>'+
-  '<button type="button" class="btn yl" data-a="y11go">✨ '+E(UGN[YR.type])+' yaratish'+(K.pro()?'':' · 300 tanga')+'</button>'+
+  (YR.src==='bank'?'<button type="button" class="y11f" data-a="y11bk">📚 '+E(YR.bkn||'Mavzuni tanlang')+' ▾</button>':
+   YR.src==='file'?'<label class="y11f"><input type="file" id="y11file" accept="application/pdf,image/*" hidden><span id="y11fn">📎 PDF yoki rasm tanlang (1,4 MB gacha)</span></label><textarea class="in" id="y11q" rows="2" maxlength="200" placeholder="Mavzu (ixtiyoriy)"></textarea>':
+  '<textarea class="in" id="y11q" rows="'+(YR.src==='text'?6:2)+'" maxlength="'+(YR.src==='text'?12000:200)+'" placeholder="'+(YR.src==='text'?'Konspekt yoki matnni shu yerga qo‘ying':'Mavzu yozing: zaruriy mudofaa…')+'"></textarea>')+
+  '<div class="y11src">'+srcBtn('free','✍ Mavzu')+srcBtn('text','📄 Matn')+srcBtn('file','📎 PDF / rasm')+srcBtn('bank','📚 Bazadan · bepul')+'</div>'+
+  '<button type="button" class="btn yl" data-a="y11go">✨ '+E(UGN[YR.type])+' yaratish'+(YR.src==='bank'||K.pro()?'':' · 300 tanga')+'</button>'+
   '<span class="sm" style="text-align:center">'+(K.pro()?'Premium: yaratish tangasiz':'Premium va ustozlar uchun tangasiz')+' · savollar lex.uz bilan tekshiriladi</span></div>'+
   '<div class="h2">O‘yin turi</div><div class="y4grid">'+UGT.slice(0,6).map(typ).join('')+'</div>'+
   '<button type="button" class="btn wh" data-a="y11all">Hamma turlar ('+UGT.length+')</button>'+
@@ -200,6 +208,9 @@ W.m6yYaratRow=t=>'<button type="button" class="cd y8t y11row" data-a="y11open">'
 A.y11src=e=>{YR.src=e.dataset.k;rerender()};
 A.y11type=e=>{YR.type=e.dataset.k;rerender()};
 A.y11all=()=>{K.sheet('<b class="k-st">O‘yin turi</b><div class="y11all">'+UGT.map(x=>'<button type="button" class="y11s'+(YR.type===x[0]?' on':'')+'" data-a="y11pick" data-k="'+x[0]+'">'+x[1]+'</button>').join('')+'</div>')};
+// mavzu ro'yxati — native <select> emas (Telegram Android'da ochilmaydi)
+A.y11bk=()=>{K.sheet('<b class="k-st">Mavzu</b><div class="y11all">'+K.topics().map(t=>'<button type="button" class="y11s'+(YR.bk===K.fanId()+'-'+t.id?' on':'')+'" data-a="y11bkp" data-k="'+E(K.fanId()+'-'+t.id)+'" data-n="'+E(t.name||t.id)+'">'+E(t.name||t.id)+'</button>').join('')+'</div>')};
+A.y11bkp=e=>{YR.bk=e.dataset.k;YR.bkn=e.dataset.n;K.closeSheet();rerender()};
 A.y11pick=e=>{YR.type=e.dataset.k;K.closeSheet();rerender()};
 A.y11play=e=>K.openL('https://doyse.uz/#/u/'+e.dataset.id);
 const itemsOf=r=>r.items?r.items.map(x=>x.q||x.t||x.w||''):(r.pairs||[]).map(p=>p[0]+' — '+p[1]);
@@ -209,8 +220,16 @@ function resDraw(){const r=YR.res,L=itemsOf(r),ch=r.checks||{};
   '<ul class="y11l">'+L.map((t,i)=>{const c=ch[i],st=c?c.ok===1?'<span class="tag">lex.uz ✓</span>':c.ok===0?'<span class="tag red">zid</span>':'<span class="tag">tekshiring</span>':'';
    return '<li class="'+(r.rm&&r.rm[i]?'y11x':'')+'"><span><b>'+E(t)+'</b>'+(c&&c.ok!==1&&c.why?'<small>'+E(c.why)+'</small>':'')+'</span>'+st+'<button type="button" class="y11rm" data-a="y11rm" data-i="'+i+'" aria-label="Olib tashlash">✕</button></li>'}).join('')+'</ul>'+
   btn('y11save','Saqlash va ulashish'))}
-A.y11go=e=>busy(e,async()=>{const q=(q$('#y11q')||{}).value||'';if(q.trim().length<3)return toast(UERR9.src);
- e.textContent='Yaratilmoqda… (30–60 soniya)';const o={type:YR.type,src:YR.src,n:8};if(YR.src==='text')o.text=q;else o.topic=q;
+let FILE=null;
+// rasm — 1600 px gacha JPEG ga siqiladi; PDF — o'zicha (so'rov 2 MB gacha)
+function fileRead(f){return new Promise((ok,no)=>{const fr=new FileReader();fr.onerror=no;
+ if(/^image\//.test(f.type)){fr.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,1600/Math.max(im.width,im.height)),c=D.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);ok({mime:'image/jpeg',b64:c.toDataURL('image/jpeg',.8).split(',')[1]})};im.onerror=no;im.src=fr.result};fr.readAsDataURL(f)}
+ else{fr.onload=()=>ok({mime:'application/pdf',b64:String(fr.result).split(',')[1]});fr.readAsDataURL(f)}})}
+D.addEventListener('change',async e=>{if(e.target.id!=='y11file')return;const f=e.target.files&&e.target.files[0];FILE=null;if(!f)return;
+ try{const x=await fileRead(f);if(x.b64.length>1900000)return toast('Fayl juda katta — 1,4 MB gacha PDF yoki rasm tanlang.');FILE=x;const n=q$('#y11fn');if(n)n.textContent='✓ '+f.name}catch(er){toast('Faylni o‘qib bo‘lmadi.')}});
+A.y11go=e=>busy(e,async()=>{const q=(q$('#y11q')||{}).value||'',o={type:YR.type,src:YR.src,n:8};
+ if(YR.src==='bank'){if(!YR.bk)return toast('Avval mavzuni tanlang.');o.topic=YR.bk}else if(YR.src==='file'){if(!FILE)return toast('Avval PDF yoki rasm tanlang.');o.file=FILE;o.topic=q}else{if(q.trim().length<3)return toast(UERR9.src);if(YR.src==='text')o.text=q;else o.topic=q}
+ e.textContent=YR.src==='bank'?'Tayyorlanmoqda…':'Yaratilmoqda… (30–60 soniya)';
  const r=await call('web.ug.ai',o,120000);e.textContent='✨ Yaratish';if(!r||!r.ok)return yErr(r);
  // AI zid deb topganlari oldindan belgilanadi — muallif qaytarishi mumkin
  r.rm={};Object.keys(r.checks||{}).forEach(i=>{if(r.checks[i].ok===0)r.rm[i]=1});YR.res=r;open('Yangi o‘yin','');resDraw()});

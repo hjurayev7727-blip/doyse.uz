@@ -25,11 +25,13 @@ const window = {
     paySheet() {},
     pro: () => false,
     openL() {},
+    topics: () => [{ id: 'm01', name: 'Mavzu 1' }],
+    fanId: () => 'jh',
     sheet() {},
     closeSheet() {}, qrSvg: () => '<svg></svg>', R: () => ({ querySelector: s => (s === '.y4stage' ? null : el) }), A,
   },
 };
-vm.runInNewContext(fs.readFileSync(new URL('./src/m6y.js', import.meta.url), 'utf8'), { window, document: {}, setInterval: () => 0, clearInterval() {} });
+vm.runInNewContext(fs.readFileSync(new URL('./src/m6y.js', import.meta.url), 'utf8'), { window, document: { addEventListener() {} }, setInterval: () => 0, clearInterval() {} });
 assert.equal(['m6yHome', 'm6yGrid', 'm6yMashq', 'm6yProfil'].map(f => window[f]()).join('').match(/data-a="y(8|9|10)/g).length, 12);
 assert.ok(window.m6yYarat().includes('y11go') && window.m6yYarat().includes('Hamma turlar'));
 const want = { y8kz: 'Boshlash', y8prog: '73% · A', y8pas: '&#60;b&#62;Ali', y8liga: '240 XP', y8qonun: 'O‘zgarish', y8huj: 'Ariza', y8sud: 'Himoyachi', y8ustoz: 'Men AI ustozman' };
@@ -48,10 +50,10 @@ A.y8qopen(btn({ i: '0' }));
 assert.ok(html.includes('lex.uz'));
 await A.y8ex(btn({ i: '0' }));
 assert.ok(html.includes('Sinov javobi') && html.includes('JK 37-modda'), html.slice(0, 200));
-R['y9.shop'] = { ok: 1, yb: 30, admin: 1, items: [{ id: 'g', n: 'iPhone 18', d: '', p: 0, q: 0, grand: 1 }, { id: 'k', n: 'Kitob', d: 'd', p: 20, q: 1 }], orders: [{ id: 'o', item: 'Kitob', st: 'new', name: 'Ali' }], season: { name: 'Bahor', until: 2e12, top: [{ name: 'Ali', yb: 30, me: 1 }] } };
+R['y9.shop'] = { ok: 1, yb: 30, goal: 1e6, packs: [{ k: '1k', n: 1000, p: 19900 }], admin: 1, items: [{ id: 'g', n: 'iPhone 18', d: '', p: 0, q: 0, grand: 1 }, { id: 'k', n: 'Kitob', d: 'd', p: 20, q: 1 }], orders: [{ id: 'o', item: 'Kitob', st: 'new', name: 'Ali' }], season: { name: 'Bahor', until: 2e12, mine: 30, place: 1, top: [{ name: 'Ali', yb: 30, me: 1 }] } };
 R['y9.chat'] = { ok: 1, admin: 0, list: [{ id: 'm', n: 'Bek', t: '<img>', me: 0 }] };
 await A.y9shop();
-assert.ok(html.includes('iPhone 18') && html.includes('20 ball') && html.includes('Topshirildi') && html.includes('y4pod'));
+assert.ok(html.includes('iPhone 18') && html.includes('🪙 20') && html.includes('Topshirildi') && html.includes('y4pod') && html.includes('y9pack'));
 A.y9admin();
 assert.ok(html.includes('y9kz'));
 await A.y9gift();

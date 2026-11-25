@@ -563,13 +563,14 @@ function payDraw(keep){const L=m6plans(S.sub,S.T,tier());
  const sh=keep&&R.querySelector('.dim .sh');if(sh){sh.innerHTML=h;const f=sh.querySelector('[aria-checked="true"]');f&&f.focus({preventScroll:true});return}
  sheet(h);const d=R.querySelector('.dim .sh');d&&d.setAttribute('aria-labelledby','k-payT')}
 let payWatch=null;
+W.m6pay=r=>{payWatch={id:r.id,vip:false,t:Date.now()};openL(r.url);toast('To‘lov oynasi ochildi — to‘lagach shu yerga qayting')};   // 26.11: tanga paketi (y9.coin.buy)
 async function payGo(k){const e=R.querySelector('#k-payE'),vipK=k==='vip';const r=vipK?await call('m6.vip.buy',{},15000):await call('pay.new',{method:'payme',plan:k==='y'?'y':'m'},15000);
  if(r&&r.url){payWatch={id:r.id,vip:vipK,t:Date.now()};openL(r.url);closeSheet();toast('To‘lov oynasi ochildi — to‘lagach shu yerga qayting');return}
  if(e){e.textContent=r&&r.pending?'So‘rov qabul qilindi — tasdiqlanishini kuting.':errT(r);e.hidden=false}}
 // paid_<id> bilan qaytganda Payme tasdig‘i bir necha soniya kechikishi mumkin — 8 marta, 2,5 s oralig‘ida
 async function payPoll(n){await payCheck();if(payWatch&&n<8)setTimeout(()=>payPoll(n+1),2500);else if(payWatch&&n>=8)toast('To‘lov hali tasdiqlanmadi — bir necha daqiqadan keyin Profilda tarifni tekshiring')}
 async function payCheck(){if(SX.pw){SX.pw=0;sxRe()}if(!payWatch||Date.now()-payWatch.t>30*60e3)return;
- if(!payWatch.vip&&payWatch.id){const r=await call('pay.check',{id:payWatch.id});if(r&&r.status==='paid'){payWatch=null;toast('✅ Premium faollashdi!');await refresh();return}}
+ if(!payWatch.vip&&payWatch.id){const T_=/^T/.test(payWatch.id),r=await call('pay.check',{id:payWatch.id});if(r&&r.status==='paid'){payWatch=null;toast(T_?'🪙 Tangalar hisobingizga qo‘shildi!':'✅ Premium faollashdi!');await refresh();return}if(T_)return}
  const T=await call('m6.tier',{});if(T&&T.ok){const was=tier();S.T=T;if(T.tier!==was){payWatch=null;toast(T.tier==='vip'?'👑 VIP faollashdi!':'✅ Premium faollashdi!');render(1)}}}
 
 /* birinchi kunlik vazifa tugagach (16.11 qarori 2c, F1): bot yozish ruxsati — sababi bilan, natijasi tekshiriladi; ustoz kanali */
@@ -933,7 +934,7 @@ const A={
  home:()=>{closeOver();S.tab=0;render();SCR.scrollTop=0}
 };
 Object.assign(A,{   // 25.11: rejim almashtirgich va «Milliy sertifikat» amallari
- mode:e=>modeSet(e.dataset.m),modesheet:()=>modeSheet(),coinplus:()=>{S.tab=4;closeOver();closeSheet();render();setTimeout(()=>{const x=R.querySelector('.shop');x&&x.scrollIntoView({block:'center'})},60)},
+ mode:e=>modeSet(e.dataset.m),modesheet:()=>modeSheet(),coinplus:()=>{closeSheet();A.y9shop?A.y9shop():(S.tab=4,render())},
  sxr:()=>{const R_=SX.home&&SX.home.rasmiy;sheet(shh('clock','y','Rasmiy formatdagi sinov',R_?(R_.y1+R_.y2+R_.o)+' topshiriq · '+R_.vaqt/60+' daqiqa':'')+'<p style="font-weight:600">Sinov rasmiy imtihon tartibida: vaqt ketadi, oxirida natija va xatolar tahlili chiqadi.</p><button type="button" class="btn yl" data-a="sxrgo">▶ Boshlash</button>')},
  sxrgo:e=>busy(e,()=>sxStart({tur:'rasmiy'})),
  sxq:e=>sxSheet(e.dataset.q),
@@ -1011,7 +1012,7 @@ function route(){const r=m6route(location.search);if(!r)return null;
  if(r.k==='paid')return ()=>{payWatch={id:r.id,vip:/^V/.test(r.id),t:Date.now()};toast('To‘lov tekshirilmoqda…');payPoll(0)};
  return ()=>scanned(r.sp)}
 // m6xona.js (jonli seminar) uchun — m6 ichki yordamchilari
-W.m6k={E,ic,XDs,shh,toast,sheet,closeSheet,closeOver,backBtn,share,botU,paySheet,fanName,over,call,busy,errT,qrSvg,A,pro,openL,R:()=>R,H:()=>S.H,tab:t=>{if(t===3){LZ.dars=0;t=DT()}S.tab=t;closeOver();closeSheet();render();SCR.scrollTop=0}};
+W.m6k={E,ic,XDs,shh,toast,sheet,closeSheet,closeOver,backBtn,share,botU,paySheet,fanName,over,call,busy,errT,qrSvg,A,pro,openL,topics,fanId,R:()=>R,H:()=>S.H,tab:t=>{if(t===3){LZ.dars=0;t=DT()}S.tab=t;closeOver();closeSheet();render();SCR.scrollTop=0}};
 W.m6Mount=function(v){
  if(S.mounted){if(v==='cls'){S.tab=DT();LZ.dars=0;render()}else if(v==='re'){if(!(S.fans||[]).length)loadFans().then(()=>render(1));delete LZ.prof;if(S.stok!==me().stok){S.stok=me().stok;Object.keys(LZ).forEach(k=>delete LZ[k]);refresh()}}return}
  S.stok=me().stok;

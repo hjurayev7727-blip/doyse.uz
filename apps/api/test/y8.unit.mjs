@@ -161,33 +161,64 @@ const U = await user(9101, 'Aliyev Vali'),
   U4 = await user(9104, 'Eshmat Jon');
 ok((await c9('y9.adm', { stok: U.stok, op: 'season', n: 'x', days: 5 })).err === 'auth', 'do‘kon: talaba admin emas');
 await c9('y9.adm', { stok: A.stok, op: 'season', n: 'Sinov', days: 5 });
-const sh = await c9('y9.adm', { stok: A.stok, op: 'item', n: 'Kitob', p: 15, q: 1 });
+const sh = await c9('y9.adm', { stok: A.stok, op: 'item', n: 'Kitob', p: 100, q: 1 });
 const item9 = sh.items[0].id;
-ok((await c9('y9.buy', { stok: U.stok, id: item9 })).err === 'coins', 'do‘kon: ball yetmaydi');
+const bal9 = async u => (await c9('y9.shop', { stok: u.stok })).yb;
+const b0 = await bal9(U);
+ok(b0 < 100 && (await c9('y9.buy', { stok: U.stok, id: item9 })).err === 'coins', 'do‘kon: tanga yetmaydi');
 ENV.AI_ON = '1';
 await call('y8.kz.start', { stok: U.stok });
 const kzq = JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('y8kzq_' + day).v);
 await Promise.all([1, 2].map(() => call('y8.kz.ans', { stok: U.stok, c: kzq.c })));
 let v9 = await c9('y9.shop', { stok: U.stok });
 ok(
-  v9.yb === 20 && v9.season.top[0].me === 1 && !JSON.stringify(v9).includes('9101'),
-  'ball: bir marta, uid chiqmaydi ' + JSON.stringify(v9),
+  v9.yb === b0 + 20 &&
+    v9.season.mine === 20 &&
+    v9.season.top[0].me === 1 &&
+    !JSON.stringify(v9).includes('9101') &&
+    v9.packs.length === 3,
+  'kazus: tanga bir marta, poygada sanaldi, uid chiqmaydi ' + JSON.stringify(v9),
 );
+const { giveCoins: gc9 } = await import('../src/v33.mjs');
+await gc9(mkS(), U.pk, 100);
 await new Promise(z => setTimeout(z, 5100));
 const bought = await c9('y9.buy', { stok: U.stok, id: item9 });
 ok(
-  bought.ok && bought.yb === 5 && bought.items[0].q === 0 && bought.orders[0].st === 'new',
-  'do‘kon: sotib olindi ' + JSON.stringify(bought),
+  bought.ok &&
+    bought.yb === b0 + 20 &&
+    bought.items[0].q === 0 &&
+    bought.orders[0].st === 'new' &&
+    bought.season.mine === 120,
+  'do‘kon: tangaga sotib olindi, poyga sarfdan kamaymaydi ' + JSON.stringify(bought),
 );
 const rej = await c9('y9.adm', { stok: A.stok, op: 'no', id: bought.orders[0].id });
 await c9('y9.adm', { stok: A.stok, op: 'no', id: bought.orders[0].id });
-ok(rej.items[0].q === 1 && (await c9('y9.shop', { stok: U.stok })).yb === 20, 'do‘kon: rad — ball bir marta qaytadi');
+ok(rej.items[0].q === 1 && (await bal9(U)) === b0 + 120, 'do‘kon: rad — tanga bir marta qaytadi');
+// tanga paketi: Payme buyurtmasi → to'lov → tanga bir marta
+{
+  const { orderPaid, orderGet, COIN_PACKS } = await import('../src/premium.mjs');
+  const o = await c9('y9.coin.buy', { stok: U.stok, k: '1k' });
+  if (o.err === 'method') {
+    D.prepare(
+      'INSERT INTO pay (id, pk, gr, name, method, amount, days, status, note, ts) VALUES (?, ?, ?, ?, ?, ?, 0, ?, ?, ?)',
+    ).run('Tsinov0001', U.pk, 'coin', 'x', 'payme', COIN_PACKS['1k'][1], 'new', 'coin:1000', Date.now());
+    o.id = 'Tsinov0001';
+  }
+  const before = await bal9(U),
+    ord = await orderGet(mkS(), o.id);
+  await orderPaid(mkS(), ord, 'pm1');
+  await orderPaid(mkS(), ord, 'pm1');
+  ok(
+    ord.amount === 19900 && (await bal9(U)) === before + 1000,
+    'paket: 1 000 tanga bir marta ' + JSON.stringify([o.err, before, await bal9(U)]),
+  );
+}
 const code = (await call('y8.pas', { stok: U2.stok })).id,
   own = (await call('y8.pas', { stok: U.stok })).id;
 ok((await c9('y9.gift', { stok: U.stok, code: own, n: 10 })).err === 'self', 'sovg‘a: o‘ziga yo‘q');
 ok((await c9('y9.gift', { stok: U.stok, code, n: 500 })).err === 'sum', 'sovg‘a: chegara');
 ok(
-  ['coins', undefined].includes((await c9('y9.gift', { stok: U.stok, code, n: 100 })).err),
+  ['coins', undefined].includes((await c9('y9.gift', { stok: U4.stok, code, n: 100 })).err),
   'sovg‘a: balans tekshiriladi',
 );
 const { giveCoins } = await import('../src/v33.mjs');
@@ -221,7 +252,7 @@ ok(
 );
 ok((await c10('y10.claim', { stok: U2.stok, id: 'kz' })).err === 'notyet', 'vazifa: bajarilmagan');
 h10 = await c10('y10.home', { stok: U.stok });
-ok(h10.quests[2].have === 1 && passLevel(20) === 0 && passLevel(999) === 10, 'vazifa: kazus sanaldi');
+ok(h10.quests[2].have === 1 && passLevel(999) === 0 && passLevel(10000) === 10, 'vazifa: kazus sanaldi');
 ok((await c10('y10.claim', { stok: U.stok, id: 'prem' })).err === 'pro', 'yo‘l: premium qatori bepulga yopiq');
 ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
 
@@ -264,6 +295,27 @@ ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
   ok(
     (await P4['web.ug.ai'](mkS(), { stok: 'z'.repeat(32), type: 'quiz', topic: 'xxxxxxxxxx' })).err === 'auth',
     'yarat: soxta stok — auth',
+  );
+  const c1 = await home(G);
+  const bk = await P4['web.ug.ai'](mkS(), { stok: G.stok, type: 'quiz', src: 'bank', topic: 'jh-m01' });
+  ok(
+    bk.ok && bk.bank === 1 && bk.items.length >= 3 && (await home(G)) === c1,
+    'yarat: bazadan — AI va tangasiz ' + JSON.stringify([bk.err, c1]),
+  );
+  ok(
+    (await P4['web.ug.ai'](mkS(), { stok: G.stok, type: 'juft', src: 'bank', topic: 'jh-m01' })).err === 'banktype',
+    'yarat: bazadan faqat savol turlari',
+  );
+  ok(
+    (
+      await P4['web.ug.ai'](mkS(), {
+        stok: G.stok,
+        type: 'quiz',
+        src: 'file',
+        file: { mime: 'application/x-sh', b64: 'A'.repeat(200) },
+      })
+    ).err === 'src',
+    'yarat: noma’lum fayl turi rad',
   );
 }
 

@@ -468,8 +468,24 @@ export async function grantDays(S, pk, days, src) {
 }
 
 // Buyurtma bajarildi (har qanday usul): obuna uzaytiriladi, talabaga (Telegram bo'lsa) xabar
+// 26.11 (egasi): tanga paketlari — id «T…», gr 'coin', note 'coin:<soni>'; to'langach tanga bir marta qo'shiladi
+export const COIN_PACKS = { '1k': [1000, 19900], '5k': [5000, 89900], '15k': [15000, 249000] };
+export const isCoinOrder = o => o?.gr === 'coin' && /^coin:\d+$/.test(o.note || '');
+async function coinPaid(S, o, ext) {
+  const r = await S.db
+    .prepare(
+      "UPDATE pay SET status = 'paid', ext = COALESCE(?, ext), done = ? WHERE id = ? AND status IN ('new', 'pending')",
+    )
+    .bind(ext || null, now(), o.id)
+    .run();
+  if (!r.meta?.changes) return { ...((await orderGet(S, o.id)) || o), dup: 1 };
+  const { giveCoins } = await import('./v33.mjs'); // statik import aylanma bog'liqlik beradi
+  await giveCoins(S, o.pk, Number(o.note.slice(5)));
+  return { ...o, status: 'paid' };
+}
 export async function orderPaid(S, o, ext) {
   if (o.status === 'paid') return o;
+  if (isCoinOrder(o)) return coinPaid(S, o, ext); // 26.11: tanga paketi
   if (isAkOrder(o)) return akPaid(S, o, ext); // 10.11: Akademiya kursi — Premium kunlari emas; kurs avval ochiladi, keyin buyurtma yopiladi
   if (isVipOrder(o)) {
     const v = await vipPaid(S, o, ext);

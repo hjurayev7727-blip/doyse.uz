@@ -255,6 +255,7 @@ const KO_BLOCK = new Set([
   'y9.buy',
   'y9.adm',
   'y9.gift',
+  'y9.coin.buy',
   'y9.say',
   'y9.report',
   'y9.mod',
@@ -519,6 +520,7 @@ const app = {
       b.a !== 'pay.receipt' &&
       !(b.a === 'shr.put' && raw.length < 800000) &&
       !(b.a === 'web.ug.img' && raw.length < 300000) &&
+      !(b.a === 'web.ug.ai' && raw.length < MAX_ADMIN_BODY) && // 26.11: PDF/rasm manbasi
       !(b.a === 'web.aplus' && b.x === 'dars.join' && raw.length < 1990000)
     )
       return reply(req, { err: 'big' }); // v30: ulashish rasmi (≤ ~600 KB, share.mjs tekshiradi)   // v21: chek rasmi (≤ 2 MB)

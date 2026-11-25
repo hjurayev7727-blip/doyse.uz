@@ -185,6 +185,16 @@ async function semTopic(S, w, F) {
 const walletEnsure = (S, pk, okTotal) =>
   isKo(pk) ? { o0: okTotal, b: 0, s: 0, xs: 0, fz: 0, h5: 0, hn: 0, own: {} } : hamyon(S, pk, okTotal, COIN.welcome);
 const walGet = async (S, pk) => S.get(await wkOf(S, pk));
+// 26.11: poyga va do'kon uchun — joriy balans va jami topilgan (sarflanganini ayirmasdan) tanga
+export async function coinBal(S, pk) {
+  const ok = (await scoreOf(S, pk)).ok;
+  return coinsOf((await S.get(await wkOf(S, pk))) || { o0: ok }, ok);
+}
+export async function coinEarned(S, pk) {
+  const ok = (await scoreOf(S, pk)).ok,
+    w = (await S.get(await wkOf(S, pk))) || { o0: ok };
+  return Math.max(0, ok - (w.o0 || 0) + (w.b || 0));
+}
 const coinsOf = (w, okTotal) => Math.max(0, okTotal - (w.o0 || 0) + (w.b || 0) - (w.s || 0));
 // Atomar o'zgartirish: json_set juftliklari (path, ifoda) + qo'shimcha WHERE shart. Qaytaradi: o'zgardimi
 async function wAtomic(S, pk, sets, where = '1', binds = []) {

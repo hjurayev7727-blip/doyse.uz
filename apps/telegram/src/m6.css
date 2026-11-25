@@ -907,3 +907,11 @@ html:not(.m6on) body::before{display:none}
 #m6 .sto .face{color:var(--k-ink)}
 #m6 .pay .k-x{background:var(--k-chip)!important;color:var(--k-ink)}
 #m6 .avs i{border-color:var(--k-brand-l)}
+
+/* 26.11: tanga paketlari, generator fayli */
+.y9packs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#m6 .y9pk{font:inherit;display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px;border-radius:16px;background:var(--k-card);box-shadow:var(--k-soft);color:var(--k-ink);position:relative}
+.y9pk b{font-size:1rem}.y9pk small{font-size:.75rem;color:var(--k-mute);font-weight:700}#m6 .y9pk.on{outline:2px solid var(--k-brand)}
+#m6 .y9pk.on::before{content:"FOYDALI";position:absolute;top:-9px;background:var(--k-red-d);color:var(--k-white);font-size:.75rem;font-weight:900;border-radius:8px;padding:0 6px}
+.y11f{display:block;padding:14px;border-radius:13px;border:1.5px dashed var(--k-edge);background:var(--k-bg);text-align:center;font-weight:700;cursor:pointer}
+.y11gen select.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius:13px;border:1.5px solid var(--k-line);background:var(--k-bg);color:var(--k-ink)}
