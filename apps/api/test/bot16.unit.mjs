@@ -71,6 +71,11 @@ ok(
   (await checkInitData(p.toString(), TOK)) === null && (await checkInitData(fresh, '999:zzz')) === null,
   'buzilgan imzo / boshqa token — rad',
 );
+// 25.11: A+ bot initData qayta imzolanganda start_param saqlanadi (index.mjs, yagona Mini App)
+{
+  const w = await checkInitData(await signInitData(TOK, user, 'sert'), TOK);
+  ok(w?.user.id === 42 && w.start === 'sert', 'start_param bilan qayta imzo — o‘tadi, start saqlanadi');
+}
 
 // --- capTake: hamma kind bitta me'yorda (Toshkent kunduzi bo'lsa) ---
 const S = new Store(db, {});

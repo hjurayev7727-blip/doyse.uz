@@ -1,0 +1,418 @@
+// Huquq milliy sertifikati (APL-0010, 24.11.2026): 40 qonun bo'yicha testlar va o'yinlar, hammasi D1 da (migrate_sert.sql).
+// Hammaga ochiq: mehmon ham yechadi, natija faqat kirgan foydalanuvchiga saqlanadi.
+//   sert.home   — qonunlar ro'yxati, savollar soni, foydalanuvchining eng yaxshi natijasi
+//   sert.set    — bitta qonun bo'yicha o'yin to'plami (DOYSE o'yin dvigateli formatida: q, p, t, w)
+//   sert.test   — test boshlash: mavzu (bitta qonun) yoki rasmiy (32 Y-1 + 3 Y-2 + 10 ochiq, 90 daqiqa); javobsiz qaytadi
+//   sert.finish — javoblarni serverda tekshirish; ochiq javob: aniq moslik, bo'lmasa AI (Haiku) baholaydi
+//   sert.my     — foydalanuvchining oxirgi urinishlari
+// Admin: sert.import (savollar va o'yin ma'lumotlarini qo'shish/yangilash), sert.stat, sert.holat.
+import { webWho } from './sayt.mjs';
+import { rl, ask } from './sayt4.mjs';
+
+export const RASMIY = { y1: 32, y2: 3, o: 10, vaqt: 90 * 60 };
+export const MAVZU = { y: 15, o: 3, soniya: 60 }; // har savolga 1 daqiqa
+const AI_KUN = 60; // bitta foydalanuvchi (yoki IP) uchun kunlik AI baholash
+const TURLAR = ['y1', 'y2', 'o'];
+const J = (s, d = null) => {
+  try {
+    return s == null ? d : JSON.parse(s);
+  } catch {
+    return d;
+  }
+};
+const shuf = a => {
+  const b = a.slice();
+  for (let i = b.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [b[i], b[j]] = [b[j], b[i]];
+  }
+  return b;
+};
+const str = (v, n) =>
+  String(v ?? '')
+    .trim()
+    .slice(0, n);
+
+// Ochiq javobni solishtirish uchun: kichik harf, tutuq belgisi bir xil, tinish belgilarsiz, bitta bo'shliq
+export const norm = s =>
+  String(s ?? '')
+    .toLowerCase()
+    .replace(/[ʻʼ’‘`´']/g, "'")
+    .replace(/[«»"“”„.,;:!?()[\]{}\-–—/\\]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+// Aniq moslik: normallashtirilgan matn teng; javob faqat son bo'lsa — foydalanuvchi matnidagi yagona son shu bo'lsa ham to'g'ri
+export function mos(user, accepted) {
+  const u = norm(user);
+  if (!u) return false;
+  for (const a of accepted || []) {
+    const n = norm(a);
+    if (n && u === n) return true;
+    if (/^\d+$/.test(n)) {
+      const nums = u.match(/\d+/g) || [];
+      if (nums.length === 1 && nums[0] === n) return true;
+    }
+  }
+  return false;
+}
+
+async function aiMos(S, b, who, q, accepted, user) {
+  const env = S.env || {};
+  if (env.AI_ON !== '1' || !(env.ANTHROPIC_API_KEY || env.AI_MOCK === '1')) return false;
+  if (!(await rl(S, 'sertai:' + (who?.tg || b._ip || 'x'), AI_KUN, 86400))) return false;
+  try {
+    const r = await ask(
+      env,
+      'Siz huquq bo‘yicha test tekshiruvchisiz. Talaba javobi to‘g‘ri javob bilan mazmunan bir xilmi — shuni aniqlang. Imlo xatosi, kirill/lotin farqi, so‘z tartibi va qo‘shimcha izoh muhim emas; mazmun boshqacha, noaniq yoki qisman bo‘lsa — noto‘g‘ri.',
+      `Savol: ${q}\nTo‘g‘ri javob(lar): ${accepted.join(' | ')}\nTalaba javobi: ${str(user, 300)}`,
+      { type: 'object', properties: { ok: { type: 'boolean' } }, required: ['ok'], additionalProperties: false },
+      { model: 'claude-haiku-5-5', max: 100 },
+    );
+    return r?.data?.ok === true;
+  } catch {
+    return false;
+  }
+}
+
+// variantlarni aralashtirish: p — yangi tartib (p[i] = asl indeks), to'g'ri javob indeksi qayta hisoblanadi
+const mix = o => shuf(o.map((_, i) => i));
+const qOut = r => ({ q: r.q, o: J(r.o, []), c: r.c, e: r.e || '', s: r.modda || '' });
+
+async function qonunOf(S, id) {
+  return S.db.prepare('SELECT id, nom, bolim, mavzu FROM sert_qonun WHERE id = ?').bind(str(id, 40)).first();
+}
+
+export const PUBLIC_SERT = {
+  async 'sert.home'(S, b) {
+    const [L, C] = await Promise.all([
+      S.db.prepare('SELECT id, n, nom, bolim, mavzu, hajm, lex FROM sert_qonun ORDER BY n').all(),
+      S.db.prepare("SELECT qonun, tur, COUNT(*) k FROM sert_savol WHERE holat = 'ok' GROUP BY qonun, tur").all(),
+    ]);
+    const cnt = {};
+    for (const r of C.results || []) (cnt[r.qonun] ||= { y1: 0, y2: 0, o: 0 })[r.tur] = r.k;
+    const who = await webWho(S, b);
+    const best = {};
+    if (who?.tg) {
+      const R = await S.db
+        .prepare(
+          'SELECT qonun, tur, MAX(togri * 100 / jami) p FROM sert_urinish WHERE tg = ? AND tugadi IS NOT NULL GROUP BY qonun, tur',
+        )
+        .bind(who.tg)
+        .all();
+      for (const r of R.results || []) best[r.tur === 'rasmiy' ? '_rasmiy' : r.qonun] = r.p;
+    }
+    return {
+      ok: 1,
+      kirgan: who?.tg ? 1 : 0,
+      rasmiy: RASMIY,
+      qonunlar: (L.results || []).map(q => ({
+        ...q,
+        soni: cnt[q.id] || { y1: 0, y2: 0, o: 0 },
+        best: best[q.id] ?? null,
+      })),
+      bestRasmiy: best._rasmiy ?? null,
+    };
+  },
+
+  // o'yin to'plami: javoblari bilan (o'yin brauzerda o'tadi) — shuning uchun IP bo'yicha cheklov
+  async 'sert.set'(S, b) {
+    if (b._ip && !(await rl(S, 'sertset:' + b._ip, 120, 3600))) return { err: 'slow' };
+    const Q = await qonunOf(S, b.qonun);
+    if (!Q) return { err: 'qonun' };
+    const n = Math.min(40, Math.max(5, Number(b.n) || 30));
+    const [q, p, t, w] = await Promise.all([
+      S.db
+        .prepare(
+          "SELECT q, o, c, e, modda FROM sert_savol WHERE qonun = ? AND holat = 'ok' AND tur IN ('y1','y2') ORDER BY RANDOM() LIMIT ?",
+        )
+        .bind(Q.id, n)
+        .all(),
+      S.db.prepare('SELECT a, b FROM sert_juft WHERE qonun = ? ORDER BY RANDOM() LIMIT 12').bind(Q.id).all(),
+      S.db
+        .prepare('SELECT title, cats, items FROM sert_tasnif WHERE qonun = ? ORDER BY RANDOM() LIMIT 2')
+        .bind(Q.id)
+        .all(),
+      S.db.prepare('SELECT w, h FROM sert_soz WHERE qonun = ? ORDER BY RANDOM() LIMIT 10').bind(Q.id).all(),
+    ]);
+    return {
+      ok: 1,
+      qonun: Q.id,
+      title: Q.nom,
+      q: (q.results || []).map(r => {
+        const x = qOut(r),
+          ix = mix(x.o);
+        return { ...x, o: ix.map(i => x.o[i]), c: ix.indexOf(x.c) };
+      }),
+      p: (p.results || []).map(r => [r.a, r.b]),
+      t: (t.results || []).map(r => ({ title: r.title, cats: J(r.cats, []), items: J(r.items, []) })),
+      w: (w.results || []).map(r => ({ w: r.w, h: r.h })),
+    };
+  },
+
+  async 'sert.test'(S, b) {
+    if (b._ip && !(await rl(S, 'serttest:' + b._ip, 30, 3600))) return { err: 'slow' };
+    const rasmiy = b.tur === 'rasmiy';
+    const pick = (tur, k, qonun) =>
+      S.db
+        .prepare(
+          `SELECT id, tur, q, o FROM sert_savol WHERE holat = 'ok' AND ${tur === 'y' ? "tur IN ('y1','y2')" : 'tur = ?'}${qonun ? ' AND qonun = ?' : ''} ORDER BY RANDOM() LIMIT ?`,
+        )
+        .bind(...(tur === 'y' ? [] : [tur]), ...(qonun ? [qonun] : []), k)
+        .all()
+        .then(r => r.results || []);
+    let Q = null,
+      parts;
+    if (rasmiy) parts = await Promise.all([pick('y1', RASMIY.y1), pick('y2', RASMIY.y2), pick('o', RASMIY.o)]);
+    else {
+      Q = await qonunOf(S, b.qonun);
+      if (!Q) return { err: 'qonun' };
+      parts = await Promise.all([pick('y', MAVZU.y, Q.id), pick('o', MAVZU.o, Q.id)]);
+    }
+    const L = parts.flat();
+    if (rasmiy ? parts.some((p, i) => p.length < [RASMIY.y1, RASMIY.y2, RASMIY.o][i]) : L.length < 5)
+      return { err: 'kam', bor: L.length };
+    const items = L.map(r => {
+      const o = J(r.o, null);
+      return { r, ix: o ? mix(o) : null, o };
+    });
+    const id = crypto.randomUUID(),
+      who = await webWho(S, b),
+      vaqt = rasmiy ? RASMIY.vaqt : L.length * MAVZU.soniya;
+    await S.db
+      .prepare(
+        'INSERT INTO sert_urinish (id, tg, tur, qonun, savollar, jami, vaqt, ts) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+      )
+      .bind(
+        id,
+        who?.tg || null,
+        rasmiy ? 'rasmiy' : 'mavzu',
+        Q?.id || null,
+        JSON.stringify(items.map(x => [x.r.id, x.ix])),
+        L.length,
+        vaqt,
+        Date.now(),
+      )
+      .run();
+    return {
+      ok: 1,
+      id,
+      vaqt,
+      title: rasmiy ? 'Rasmiy formatdagi sinov' : Q.nom,
+      savollar: items.map((x, i) => ({ i, tur: x.r.tur, q: x.r.q, o: x.ix ? x.ix.map(k => x.o[k]) : null })),
+    };
+  },
+
+  async 'sert.finish'(S, b) {
+    const U = await S.db.prepare('SELECT * FROM sert_urinish WHERE id = ?').bind(str(b.id, 40)).first();
+    if (!U) return { err: 'id' };
+    if (U.tugadi) return { ok: 1, ...J(U.natija, {}), takror: 1 };
+    const who = await webWho(S, b);
+    if (U.tg && U.tg !== who?.tg) return { err: 'auth' };
+    const L = J(U.savollar, []),
+      A = Array.isArray(b.javoblar) ? b.javoblar.slice(0, L.length) : [];
+    const ids = L.map(x => x[0]);
+    const R = await S.db
+      .prepare(`SELECT id, tur, q, o, c, javob, e, modda FROM sert_savol WHERE id IN (${ids.map(() => '?').join(',')})`)
+      .bind(...ids)
+      .all();
+    const by = new Map((R.results || []).map(r => [r.id, r]));
+    const res = [];
+    for (let i = 0; i < L.length; i++) {
+      const [sid, ix] = L[i],
+        r = by.get(sid);
+      if (!r) {
+        res.push({ i, ok: 0, yoq: 1 });
+        continue;
+      }
+      const a = A[i];
+      if (r.tur === 'o') {
+        const acc = J(r.javob, []),
+          ok = a != null && String(a).trim() !== '' && (mos(a, acc) || (await aiMos(S, b, who, r.q, acc, a)));
+        res.push({ i, tur: r.tur, ok: ok ? 1 : 0, javob: acc[0] || '', sizniki: str(a, 300), e: r.e, s: r.modda });
+      } else {
+        const o = J(r.o, []),
+          j = Number.isInteger(a) ? a : -1,
+          ok = j >= 0 && ix?.[j] === r.c;
+        res.push({
+          i,
+          tur: r.tur,
+          ok: ok ? 1 : 0,
+          c: ix ? ix.indexOf(r.c) : r.c,
+          javob: o[r.c] || '',
+          e: r.e,
+          s: r.modda,
+        });
+      }
+    }
+    const togri = res.filter(x => x.ok).length,
+      tur = {};
+    for (const x of res) {
+      const t = (tur[x.tur || 'y1'] ||= { togri: 0, jami: 0 });
+      t.jami++;
+      if (x.ok) t.togri++;
+    }
+    const natija = { togri, jami: L.length, tur, res, kech: Date.now() - U.ts > (U.vaqt + 60) * 1000 ? 1 : 0 };
+    const up = await S.db
+      .prepare(
+        'UPDATE sert_urinish SET javoblar = ?, natija = ?, togri = ?, tugadi = ? WHERE id = ? AND tugadi IS NULL',
+      )
+      .bind(JSON.stringify(A), JSON.stringify(natija), togri, Date.now(), U.id)
+      .run();
+    if (!up.meta?.changes) {
+      const again = await S.db.prepare('SELECT natija FROM sert_urinish WHERE id = ?').bind(U.id).first();
+      return { ok: 1, ...J(again?.natija, natija), takror: 1 }; // parallel ikkinchi yuborish — birinchi natija qoladi
+    }
+    return { ok: 1, ...natija };
+  },
+
+  async 'sert.my'(S, b) {
+    const who = await webWho(S, b);
+    if (!who?.tg) return { err: 'auth' };
+    const R = await S.db
+      .prepare(
+        'SELECT u.id, u.tur, u.qonun, q.nom, u.togri, u.jami, u.ts FROM sert_urinish u LEFT JOIN sert_qonun q ON q.id = u.qonun WHERE u.tg = ? AND u.tugadi IS NOT NULL ORDER BY u.ts DESC LIMIT 20',
+      )
+      .bind(who.tg)
+      .all();
+    return { ok: 1, list: R.results || [] };
+  },
+};
+
+// ---------- admin: bazani to'ldirish ----------
+// Har yozuv tekshiriladi; noto'g'risi o'tkazib yuboriladi va sababi qaytadi. Bir chaqiruvda 500 tagacha.
+export function savolXato(x, qonunlar) {
+  if (!qonunlar.has(x.qonun)) return 'qonun';
+  if (!TURLAR.includes(x.tur)) return 'tur';
+  if (typeof x.q !== 'string' || x.q.trim().length < 10 || x.q.length > 3000) return 'q';
+  if (typeof x.mavzu !== 'string' || !/^\d\.\d$/.test(x.mavzu)) return 'mavzu';
+  if (x.tur === 'o') {
+    if (!Array.isArray(x.javob) || !x.javob.length || x.javob.some(a => typeof a !== 'string' || !a.trim()))
+      return 'javob';
+  } else {
+    if (!Array.isArray(x.o) || x.o.length < 2 || x.o.length > 6 || x.o.some(a => typeof a !== 'string' || !a.trim()))
+      return 'o';
+    if (!Number.isInteger(x.c) || x.c < 0 || x.c >= x.o.length) return 'c';
+    if (new Set(x.o.map(norm)).size !== x.o.length) return 'o-takror';
+  }
+  if (x.qiyin != null && ![1, 2, 3].includes(x.qiyin)) return 'qiyin';
+  return null;
+}
+
+export const ADMIN_SERT = {
+  async 'sert.import'(S, b) {
+    const Q = new Set(((await S.db.prepare('SELECT id FROM sert_qonun').all()).results || []).map(r => r.id));
+    const out = { ok: 1, savol: 0, juft: 0, tasnif: 0, soz: 0, xato: [] };
+    const stm = [];
+    const take = (k, n = 500) => (Array.isArray(b[k]) ? b[k].slice(0, n) : []);
+    take('savollar').forEach((x, i) => {
+      const e = savolXato(x, Q);
+      if (e) {
+        out.xato.push({ k: 'savollar', i, e });
+        return;
+      }
+      stm.push(
+        S.db
+          .prepare(
+            `INSERT INTO sert_savol (qonun, mavzu, tur, q, o, c, javob, e, modda, qiyin, manba, ts) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+             ON CONFLICT(qonun, q) DO UPDATE SET mavzu = excluded.mavzu, tur = excluded.tur, o = excluded.o, c = excluded.c, javob = excluded.javob,
+             e = excluded.e, modda = excluded.modda, qiyin = excluded.qiyin, manba = excluded.manba, holat = 'ok', ts = excluded.ts`,
+          )
+          .bind(
+            x.qonun,
+            x.mavzu,
+            x.tur,
+            x.q.trim(),
+            x.tur === 'o' ? null : JSON.stringify(x.o),
+            x.tur === 'o' ? null : x.c,
+            x.tur === 'o' ? JSON.stringify(x.javob) : null,
+            str(x.e, 2000),
+            str(x.modda, 200),
+            x.qiyin || 2,
+            str(x.manba, 300),
+            Date.now(),
+          ),
+      );
+      out.savol++;
+    });
+    take('juft').forEach((x, i) => {
+      if (!Q.has(x.qonun) || !str(x.a, 200) || !str(x.b, 400)) {
+        out.xato.push({ k: 'juft', i, e: 'juft' });
+        return;
+      }
+      stm.push(
+        S.db
+          .prepare(
+            'INSERT INTO sert_juft (qonun, a, b) VALUES (?, ?, ?) ON CONFLICT(qonun, a) DO UPDATE SET b = excluded.b',
+          )
+          .bind(x.qonun, str(x.a, 200), str(x.b, 400)),
+      );
+      out.juft++;
+    });
+    take('tasnif').forEach((x, i) => {
+      const okT =
+        Q.has(x.qonun) &&
+        str(x.title, 200) &&
+        Array.isArray(x.cats) &&
+        x.cats.length >= 2 &&
+        x.cats.length <= 4 &&
+        Array.isArray(x.items) &&
+        x.items.length >= 4 &&
+        x.items.every(it => str(it?.t, 300) && Number.isInteger(it.c) && it.c >= 0 && it.c < x.cats.length);
+      if (!okT) {
+        out.xato.push({ k: 'tasnif', i, e: 'tasnif' });
+        return;
+      }
+      stm.push(
+        S.db
+          .prepare(
+            'INSERT INTO sert_tasnif (qonun, title, cats, items) VALUES (?, ?, ?, ?) ON CONFLICT(qonun, title) DO UPDATE SET cats = excluded.cats, items = excluded.items',
+          )
+          .bind(
+            x.qonun,
+            str(x.title, 200),
+            JSON.stringify(x.cats.map(c => str(c, 80))),
+            JSON.stringify(x.items.map(it => ({ t: str(it.t, 300), c: it.c, e: str(it.e, 500) }))),
+          ),
+      );
+      out.tasnif++;
+    });
+    take('soz').forEach((x, i) => {
+      const w = str(x.w, 10).toLowerCase();
+      if (!Q.has(x.qonun) || !/^[a-zʻ‘’']{3,10}$/.test(w) || !str(x.h, 300)) {
+        out.xato.push({ k: 'soz', i, e: 'soz' });
+        return;
+      }
+      stm.push(
+        S.db
+          .prepare(
+            'INSERT INTO sert_soz (qonun, w, h) VALUES (?, ?, ?) ON CONFLICT(qonun, w) DO UPDATE SET h = excluded.h',
+          )
+          .bind(x.qonun, w, str(x.h, 300)),
+      );
+      out.soz++;
+    });
+    for (let i = 0; i < stm.length; i += 50) await S.db.batch(stm.slice(i, i + 50));
+    return out;
+  },
+  async 'sert.stat'(S) {
+    const R = await S.db
+      .prepare(
+        'SELECT q.id, q.nom, q.hajm, s.tur, s.holat, COUNT(s.id) k FROM sert_qonun q LEFT JOIN sert_savol s ON s.qonun = q.id GROUP BY q.id, s.tur, s.holat ORDER BY q.n',
+      )
+      .all();
+    const u = await S.db
+      .prepare(
+        'SELECT tur, COUNT(*) k, AVG(togri * 100.0 / jami) p FROM sert_urinish WHERE tugadi IS NOT NULL GROUP BY tur',
+      )
+      .all();
+    return { ok: 1, savollar: R.results || [], urinish: u.results || [] };
+  },
+  async 'sert.holat'(S, b) {
+    const h = b.holat === 'yashirin' ? 'yashirin' : 'ok';
+    const r = await S.db
+      .prepare('UPDATE sert_savol SET holat = ? WHERE id = ?')
+      .bind(h, Number(b.id) || 0)
+      .run();
+    return r.meta?.changes ? { ok: 1 } : { err: 'id' };
+  },
+};

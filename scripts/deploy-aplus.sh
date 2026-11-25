@@ -17,7 +17,7 @@ SUB="hjurayev7727.workers.dev"
 if [ "$M" = sinovbaza ]; then SITE="https://admin-sinov.doyse.uz"; ENV=sinov; KERAK="SUPABASE_SECRET_KEY"
 elif [ "$M" = sinov ]; then SITE="https://aplus-preview.$SUB"; ENV=preview; KERAK="DATABASE_URL SUPABASE_SECRET_KEY"
 else SITE="https://huquq.doyse.uz"; ENV=""; KERAK="DATABASE_URL SUPABASE_SECRET_KEY TELEGRAM_BOT_TOKEN TELEGRAM_WEBHOOK_SECRET CRON_SECRET PAYME_MERCHANT_ID PAYME_FORWARD_SECRET DOYSE_SSO_SECRET ANTHROPIC_API_KEY YAGONA_ID"; fi
-ask() { printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; read -r a; [ "$(printf '%s' "$a" | tr -cd '[:alpha:]' | tr '[:upper:]' '[:lower:]')" = "ha" ] || { echo "To'xtatildi."; exit 1; }; }
+ask() { [ -z "$HAMMASI" ] || return 0; printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; read -r a; [ "$(printf '%s' "$a" | tr -cd '[:alpha:]' | tr '[:upper:]' '[:lower:]')" = "ha" ] || { echo "To'xtatildi."; exit 1; }; }
 toza() { [ -z "$(git status --porcelain)" ] || { echo "❌ $1:"; git status --short; exit 1; }; }
 # A+ kodiga ta'sir qiladigan yo'llar: sinovdagi va hozirgi commit shu yo'llarda bir xil bo'lsa — DOYSE commitlari sinovni bekor qilmaydi
 KOD="apps/aplus packages package.json package-lock.json"
@@ -125,7 +125,7 @@ if [ -n "$ACC" ]; then wrangler deploy --env "" --var "CF_ACCESS_TEAM_DOMAIN:$AC
 else echo "⚠️  scripts/sinov.env da PROD_ACCESS_AUD / PROD_ADMIN_EMAILS yo'q — A+ admin route'i yopiq chiqadi (sayt va bot ishlaydi)."; wrangler deploy --env ""; fi
 git tag -f aplus-prod HEAD
 echo "✅ A+ prod tayyor: $SITE ($(git rev-parse --short HEAD)). Muammo bo'lsa 15 daqiqa ichida: cd apps/aplus && npx wrangler rollback --name aplus"
-if git remote get-url origin > /dev/null 2>&1; then
+if [ -z "$HAMMASI" ] && git remote get-url origin > /dev/null 2>&1; then
   ask "GitHub (yopiq repo) ga push qilaymi?"
   git push origin main
 fi

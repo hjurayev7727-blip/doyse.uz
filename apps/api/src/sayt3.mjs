@@ -652,7 +652,11 @@ async function chainAdvance(S, R, code, P) {
 export const PUBLIC_SAYT3 = {
   // Mini App ichidan sayt sahifasi ochilganda (startapp=u_…, 126): imzolangan initData → sayt sessiyasi, qayta kirishsiz
   async 'web.login.init'(S, b) {
-    const d = await checkInitData(b.init, S.env?.BOT_TOKEN, DAY);
+    // 24.11 (APL-0010, yagona platforma): @aplushuquq_bot Mini App'i ham doyse.uz ni ochadi — uning imzosi APLUS_BOT_TOKEN bilan tekshiriladi.
+    // Telegram ID ikkala botda bir xil, shuning uchun hisob bitta.
+    const d =
+      (await checkInitData(b.init, S.env?.BOT_TOKEN, DAY)) ||
+      (S.env?.APLUS_BOT_TOKEN ? await checkInitData(b.init, S.env.APLUS_BOT_TOKEN, DAY) : null);
     if (!d) return { err: 'init' };
     const u = await getUser(S, d.user.id);
     return session(S, d.user.id, u?.name || [d.user.first_name, d.user.last_name].filter(Boolean).join(' '));

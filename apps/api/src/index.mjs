@@ -31,6 +31,7 @@ import { PUBLIC_GOOGLE } from './google.mjs';
 import { xatoTg } from './xato.mjs'; // 14.11: ushlanmagan xato → egasiga Telegram
 import { PUBLIC_SAYT4, ADMIN_SAYT4, rl } from './sayt4.mjs';
 import { PUBLIC_OYIN3 } from './oyin3.mjs';
+import { PUBLIC_SERT, ADMIN_SERT } from './sert.mjs'; // 24.11 APL-0010: huquq milliy sertifikati — 40 qonun testlari va o'yinlari (D1)
 import { PUBLIC_KAZUS } from './kazus.mjs';
 import { PUBLIC_ONBOARD } from './onboard.mjs';
 import { PUBLIC_ARIZA } from './ariza.mjs';
@@ -78,7 +79,7 @@ import { PUBLIC_OD } from './od.mjs'; // 30.10: ochiq dars — doyse.uz/od + tel
 import { tgApi } from './outbox.mjs';
 import { devHost } from './ph.mjs'; // 14.10: PostHog — localhost so'rovlari yuborilmaydi
 import { stokGet } from './stok.mjs';
-import { PUBLIC_TG, ADMIN_TG, tgWebhook, weeklyLiga, notifyTeachers, signInitData } from './tg.mjs';
+import { PUBLIC_TG, ADMIN_TG, tgWebhook, weeklyLiga, notifyTeachers, signInitData, checkInitData } from './tg.mjs';
 import { ADMIN_HAM, hamDaily } from './hamjamiyat.mjs';
 import { ADMIN_DHNGP, dhnGroupPosts } from './dhngp.mjs'; // 13.10: DHN guruhi jadvali (standart o'chiq)
 import { PUBLIC_PREMIUM, ADMIN_PREMIUM, paymeHandler, clickHandler, freeEndRemind } from './premium.mjs';
@@ -132,6 +133,7 @@ const PUBLIC = {
   ...PUBLIC_VIDEO,
   ...PUBLIC_M6,
   ...PUBLIC_AP,
+  ...PUBLIC_SERT,
 };
 const ADMIN = {
   ...ADMIN_SINF,
@@ -165,6 +167,7 @@ const ADMIN = {
   ...ADMIN_SAYT3,
   ...ADMIN_SAYT4,
   ...ADMIN_APSYNC,
+  ...ADMIN_SERT,
 };
 Object.assign(PUBLIC, PUBLIC_AKPROG, PUBLIC_AKEXTRA, PUBLIC_KBWEB);
 Object.assign(ADMIN, ADMIN_AKPROG);
@@ -514,6 +517,17 @@ const app = {
     if (typeof b.init === 'string' && b.init.startsWith('ws:')) {
       const s = await who(S, b.init.slice(3));
       b.init = s && env.BOT_TOKEN ? await signInitData(env.BOT_TOKEN, { id: s.tg, first_name: s.name }) : '';
+    }
+    // 25.11 (yagona Mini App, TELEFON-BITTA-ILOVA): @aplushuquq_bot ham mini.doyse.uz ni ochadi — uning imzosi (APLUS_BOT_TOKEN)
+    // shu yerda DOYSE bot imzosiga o'giriladi; tg.* amallari bitta bo'lib qoladi. Telegram ID ikkala botda bir xil.
+    // _bot — mijozdan kelgani e'tiborga olinmaydi; tg.auth uni «ap:1» qilib qaytaradi (rejim tanlovi uchun).
+    b._bot = '';
+    if (typeof b.init === 'string' && b.init && env.APLUS_BOT_TOKEN && env.BOT_TOKEN && !(await checkInitData(b.init, env.BOT_TOKEN))) {
+      const d = await checkInitData(b.init, env.APLUS_BOT_TOKEN);
+      if (d) {
+        b.init = await signInitData(env.BOT_TOKEN, d.user, d.start);
+        b._bot = 'aplus';
+      }
     }
     try {
       return reply(req, await handle(S, b));

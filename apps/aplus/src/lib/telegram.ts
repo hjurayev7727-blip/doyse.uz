@@ -100,7 +100,7 @@ export function verifyWebAppInitData(
 export function startAppPath(param: string | null | undefined): string | null {
   if (!param) return null;
   const fixed: Record<string, string> = {
-    dars: "/app/dars", premium: "/app/premium", musobaqa: "/app/musobaqa", mashq: "/app/mashq", imtihon: "/app/imtihon",
+    dars: "/app/dars", oqish: "/app/dars/oqish/bugun", premium: "/app/premium", musobaqa: "/app/musobaqa", mashq: "/app/mashq", imtihon: "/app/imtihon",
     kunlik: "/api/kunlik", diag: "/api/diag", diagnostika: "/api/diag", sinov: "/api/sinov", app: "/app", hamjamiyat: "/app/mashq", vazifa: "/app/dars", natijalar: "/app/natijalar", yordam: "/app/yordam", haftalik: "/app/natijalar/haftalik", klub: "/app/premium/klub",
     kanal: "/app/aplus", oila: "/app/profil", // 25.10 Huquq oilasi: kanal kartasi (+3 kun) va do'stlar taraqqiyoti
   };

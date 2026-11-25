@@ -638,7 +638,9 @@ window.Oyin3 = env => {
     document.documentElement.classList.add('o3lock');
   }
   async function start3() {
-    if (env.authed()) {
+    if (O3.cur[0]?.free) {
+      // 24.11 APL-0010: sertifikat to'plamlari hammaga bepul — kunlik 3 ta chegara qo'llanmaydi
+    } else if (env.authed()) {
       const r = await env.api({ a: 'web.play' });
       if (r && r.err === 'limit') return limitSheet();
       if (r?.ok) {

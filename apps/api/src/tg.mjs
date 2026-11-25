@@ -1526,14 +1526,16 @@ export async function checkInitData(init, token, maxAge = 864e5) {
 }
 
 // Brauzer (Telegramsiz): sayt sessiyasi egasi uchun checkInitData o'tadigan satr — tg.* amallari ikki eshik uchun bitta bo'lib qoladi
-export async function signInitData(token, user) {
+// start — Mini App kirish parametri (25.11: A+ bot imzosi qayta imzolanganda start_param yo'qolmasin)
+export async function signInitData(token, user, start) {
   const ad = Math.floor(now() / 1000),
-    uj = JSON.stringify(user);
-  return new URLSearchParams({
-    auth_date: ad,
-    user: uj,
-    hash: hex(await hmac(await hmac('WebAppData', token), 'auth_date=' + ad + '\nuser=' + uj)),
-  }).toString();
+    uj = JSON.stringify(user),
+    p = { auth_date: String(ad), ...(start ? { start_param: String(start) } : {}), user: uj },
+    dcs = Object.keys(p)
+      .sort()
+      .map(k => k + '=' + p[k])
+      .join('\n');
+  return new URLSearchParams({ ...p, hash: hex(await hmac(await hmac('WebAppData', token), dcs)) }).toString();
 }
 
 export const PUBLIC_TG = {
@@ -1591,7 +1593,10 @@ export const PUBLIC_TG = {
       });
     // 16.11 (egasi): ustoz/admin Mini App'da o'z talaba profili bilan, talabadek (avval: teacher:1 → panel/demo). Profili bo'lmasa quyida guruhsiz JH ochiladi;
     // rol (r='t'/'w') va panel huquqlari o'zgarmaydi — staff/adm faqat Profil'dagi «Ustoz paneli»/«Admin» tugmalari uchun
-    const sf = u.r === 't' || u.r === 'w' ? { staff: u.r, ...(siteAdmin(S, u.tg, u) ? { adm: 1 } : {}) } : {};
+    const sf = {
+      ...(u.r === 't' || u.r === 'w' ? { staff: u.r, ...(siteAdmin(S, u.tg, u) ? { adm: 1 } : {}) } : {}),
+      ...(b._bot === 'aplus' ? { ap: 1 } : {}), // 25.11: A+ bot ochdi — Mini App «Milliy sertifikat» rejimida (index.mjs)
+    };
     await memEnsure(S, u.tg);
     const rc =
       room ||

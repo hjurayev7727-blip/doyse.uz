@@ -5,21 +5,62 @@
   try {
     localStorage.clear();
     const s = (k, v) => localStorage.setItem('dy_' + k, JSON.stringify(v));
-    s('me', ME); s('owner', 'demo00000000000'); s('intro6', 1); s('ob33', 1); s('news20', 1); s('news21', 1); s('pinAsk', 1); s('chnSub', '1'); s('tgNudge', Date.now());
+    if (!/[?&]guest=1/.test(location.search)) { s('me', ME); s('owner', 'demo00000000000'); } s('intro6', 1); s('ob33', 1); s('news20', 1); s('news21', 1); s('pinAsk', 1); s('chnSub', '1'); s('tgNudge', Date.now());
+    localStorage.setItem('m6_lite', '0'); // sekin telefon so'rovi suratga tushmasin
+    if (!/[?&]guest=1/.test(location.search)) localStorage.setItem('dy_web', 'w'.repeat(32)); // 25.11: brauzer yo'li (ws:<token>); ?guest=1 — kirish ekrani
   } catch (e) {}
   window.__API = [];
   const R = { 'tg.auth': { ok: true, stok: 'demo', gr: '103', name: ME.name }, teams: { ok: true, teams: ['BAYT', 'LOGOS', 'SIGMA'] },
     // 16.11: m6 (yangi interfeys) uchun minimal javoblar — Bosh/Mashq/DOYSE ekranlari to'ladi
     'v33.home': { ok: true, fan: 'jh', coins: 120, streak: { streak: 4, best: 7 }, dt: { n: 10, answered: 3 }, ser: { ep: 1, t: 'Tungi ariza', total: 8, ready: 1 }, sud: {} },
     'm6.topics': { ok: true, list: [['t1', 'Jinoyat qonuni'], ['t2', 'Jinoyat tushunchasi'], ['t3', 'Jinoyat tarkibi'], ['t4', 'Ishtirokchilik']].map(([id, name]) => ({ id, name, cnt: 30 })) },
-    'nz.my': { ok: true, topics: [{ t: 't1', n: 10, acc: 0.8 }, { t: 't2', n: 6, acc: 0.5 }] } };
+    'nz.my': { ok: true, topics: [{ t: 't1', n: 10, acc: 0.8 }, { t: 't2', n: 6, acc: 0.5 }] },
+    // 24.11: sertifikat va jonli duel (?cert=C123, ?duel=D1234567, ?duel=W1234567 — kutish, ?duel=E1234567 — natija)
+    'cert.get': b => (b.id === 'C123' ? { ok: 1, id: 'C123', name: ME.name, gr: '103', pct: 92, grade: 'A’lo', ex: 0, ts: Date.parse('2026-11-20') } : { err: 'none' }),
+    'duel.join': { ok: 1, me: 'b' }, 'duel.ans': { ok: 1, right: 0, c: 1 }, 'duel.cancel': { ok: 1 }, cheat: { ok: 1 },
+    'duel.state': b => {
+      const st = /^W/.test(b.id) ? 'wait' : /^E/.test(b.id) ? 'end' : 'run', t0 = T0 - 3000;
+      const qs = Array.from({ length: 10 }, (_, i) => ({ q: (i + 1) + '. Jinoyat javobgarligiga necha yoshdan tortiladi (umumiy qoida)?', o: ['14 yosh', '16 yosh', '18 yosh', '13 yosh'], s: 'JK 17-m.' }));
+      return { ok: 1, me: 'b', st, a: { name: 'Karimov Aziz', n: 2, s: 1 }, b: st === 'wait' ? null : { name: ME.name, n: 0, s: 0 }, t0, now: Date.now(), per: 12, n: 10,
+        qs: st === 'run' ? qs : undefined, res: st === 'end' ? { a: 6, b: 8, win: 'b' } : undefined };
+    } };
+  // 25.11: «Milliy sertifikat» rejimi (?rejim=sert). ?ap=0 — A+ a'zosi emas (bugungi qadam, reyting va guruh yo'q)
+  const AP0 = /[?&]ap=0/.test(location.search);
+  // 25.11 (5-qadam): ?dars=join|pending|renew — A+ guruh to'lovi holatlari
+  const DM = (/[?&]dars=(\w+)/.exec(location.search) || [])[1];
+  const OPTS = [{ code: 'oy', title: '1 oy', price_uzs: 290000, list_price_uzs: 390000 }, { code: 'kurs', title: 'Butun kurs (4 oy)', price_uzs: 990000, list_price_uzs: 1560000 }];
+  const CARD = { number: '8600 1234 5678 9012', holder: 'A+ HUQUQ' };
+  const JOIN = { status: DM === 'pending' ? 'pending' : 'open', last_group: 'GIPER', groups: [{ id: 7, name: 'GIPER', teacher_name: 'Jo‘rayev S.', options: OPTS }, { id: 8, name: 'LEADER', teacher_name: 'Karimova D.', options: OPTS.slice(0, 1) }], card: CARD, payme: true, credit: 0, name: ME.name, has_phone: false };
+  const GIPER = { id: 7, name: 'GIPER', paid_until: new Date(Date.now() + (DM === 'renew' ? 2 : 20) * 864e5).toISOString() };
+  const QL = [[1, 'Davlat va huquq nazariyasi asoslari', 1, 60], [2, 'Huquqiy davlat tushunchasi', 1, 42], [3, 'O‘zbekiston Respublikasi Konstitutsiyasi', 2, 120], [4, 'Saylov kodeksi', 2, 38], [5, 'Fuqarolik kodeksi (umumiy qism)', 3, 74], [6, 'Jinoyat kodeksi (umumiy qism)', 3, 3]];
+  const SQ = i => ({ q: 'Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi qanday davlat hisoblanadi?', o: ['Suveren demokratik respublika', 'Monarxiya', 'Federativ davlat', 'Konfederatsiya'], c: 0, e: 'Konstitutsiyaning 1-moddasi.', s: 'Konstitutsiya 1-m.' });
+  Object.assign(R, {
+    'sert.home': { ok: 1, kirgan: 1, rasmiy: { y1: 32, y2: 3, o: 10, vaqt: 5400 }, bestRasmiy: 64,
+      qonunlar: QL.map(([n, nom, bolim, k]) => ({ id: 'q' + n, n, nom, bolim, soni: { y1: k, y2: 0, o: 0 }, best: n === 3 ? 80 : null })) },
+    'sert.set': { ok: 1, qonun: 'q3', title: 'O‘zbekiston Respublikasi Konstitutsiyasi', q: Array.from({ length: 10 }, (_, i) => SQ(i)), p: [], t: [], w: [] },
+    'sert.test': b => ({ ok: 1, id: 'T1', vaqt: b.tur === 'rasmiy' ? 5400 : 1080, title: b.tur === 'rasmiy' ? 'Rasmiy formatdagi sinov' : 'O‘zbekiston Respublikasi Konstitutsiyasi',
+      savollar: [0, 1, 2].map(i => ({ tur: 'y1', q: SQ(i).q, o: SQ(i).o })).concat([{ tur: 'o', q: 'Konstitutsiya qaysi yili qabul qilingan?' }]) }),
+    'sert.finish': { ok: 1, togri: 3, jami: 4, tur: { y1: { togri: 3, jami: 3 }, o: { togri: 0, jami: 1 } }, res: [{ i: 3, ok: 0, tur: 'o', sizniki: '1991', javob: '1992', e: '1992-yil 8-dekabrda qabul qilingan.', s: 'Konstitutsiya' }] },
+    'web.login.init': { ok: 1, token: 'w'.repeat(32), name: ME.name }, 'web.login.start': { ok: 1, code: 'abc123', k: 'k1', num: 37, bot: 'doyse_uz_bot' }, 'web.login.poll': { ok: 1, wait: 1 },
+    'web.aplus': b => AP0 ? { err: 'none' } : ({
+      home: { ok: true, days_left: 47, streak: 6, plan: { steps: [{ key: 'daily', title: 'Kunlik test', detail: '20 savol · 15 daqiqa', done: true }, { key: 'variant', title: '3-variant (sinov imtihoni)', detail: 'Rasmiy format · 90 daqiqa', done: false }, { key: 'review', title: 'Xatolar ustida ishlash', detail: '12 ta savol', done: false }] } },
+      rating: { ok: true, list: [['Karimov Aziz', 'Toshkent', 182], ['Rahimova Malika', 'Samarqand', 176], [ME.name, 'Toshkent', 171, 1], ['Yusupov Bekzod', 'Andijon', 160]].map(([name, region, score, me], k) => ({ rank: k + 1, name, region, score, is_me: !!me })) },
+      'dars.home': DM === 'join' || DM === 'pending' ? { ok: true, exam_days: 47, student: null, join: JOIN } : { ok: true, exam_days: 47, student: { group: GIPER, renew: DM === 'renew' ? { groups: [{ id: 7, name: 'GIPER', teacher_name: '' }], options: OPTS, card: CARD, payme: true, hasPhone: true, credit: 0 } : undefined, my_place: 3, current: 1, is_today: true, current_label: '25-noyabr', topic: 'Konstitutsiyaviy tuzum asoslari',
+        steps: [{ title: 'Materialni o‘qish', sub: '15 bet', state: 'done' }, { title: 'Test', sub: '20 savol', state: 'open' }, { title: 'Jonli quiz', sub: '20:00 da', state: '' }] } },
+      'dars.join': b.data && b.group ? { ok: true, message: 'So‘rov va chek qabul qilindi! To‘lov tasdiqlangach guruhga avtomatik qo‘shilasiz — botda xabar keladi.' } : { ok: false, message: 'Chek rasmini yuklang' },
+      'dars.payme': { url: null },
+    })[b.x] || { err: 'x' },
+  });
+  window.__MOCKR = R; // 25.11: xona-sim.js jonli seminar javoblarini shu yerga qo'shadi
+  const T0 = Date.now();
   const real = window.fetch;
   window.fetch = async (u, o) => {
     if (!/\/api\b/.test(String(u))) return real(u, o);
-    let a = ''; try { a = JSON.parse(o && o.body || '{}').a || ''; } catch (e) {}
+    let a = '', body = {}; try { body = JSON.parse(o && o.body || '{}'); a = body.a || ''; } catch (e) {}
     if (!a) a = new URL(String(u), 'https://mini.doyse.uz').searchParams.get('action') || '';
     window.__API.push(a);
-    return new Response(JSON.stringify(R[a] || { ok: false, err: 'mock' }), { status: 200, headers: { 'Content-Type': 'application/json' } });
+    const v = typeof R[a] === 'function' ? R[a](body) : R[a];
+    return new Response(JSON.stringify(v || { ok: false, err: 'mock' }), { status: 200, headers: { 'Content-Type': 'application/json' } });
   };
   // animatsiyasiz — yakuniy holat suratga tushsin
   document.addEventListener('DOMContentLoaded', () => document.head.insertAdjacentHTML('beforeend', '<style>*,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;transition-duration:0s!important}</style>'));
