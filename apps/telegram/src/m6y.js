@@ -13,9 +13,11 @@ const card=h=>'<div class="cd">'+h+'</div>';
 const note=t=>'<span class="sm">'+t+'</span>';
 const load=async(title,a,o)=>{open(title,'<div class="skel" aria-hidden="true"></div>');const r=await call(a,o||{},12000);if(bad(r)){closeOver('y8');return null}return q$('#k-y8')?r:null};
 
-const LIST=[['y8kz','clock','Kunlik kazus','60 soniya'],['y8prog','target','Ball prognozi','Hozir topshirsangiz'],['y8pas','medal','Yurist pasporti','Ulashing'],['y8liga','trophy','OTM ligasi','Haftalik'],['y8qonun','news','Qonun o‘zgardi','3 savol'],['y8huj','book','Hujjat trenajyori','AI'],['y8sud','scale','AI sud zali','AI'],['y8ustoz','bulb','AI ustoz','Suhbat, ovoz']];
+const G=[['Bugun',[['y8kz','clock','Kunlik kazus','60 soniya'],['y8prog','target','Ball prognozi','Hozir topshirsangiz'],['y8qonun','news','Qonun o‘zgardi','3 savol']]],
+ ['Musobaqa',[['y9shop','gift','Sovg‘alar','Yutuq balli'],['y8liga','trophy','OTM ligasi','Haftalik'],['y8pas','medal','Yurist pasporti','Ulashing'],['y9chat','chat','Chat','Umumiy suhbat']]],
+ ['AI',[['y8ustoz','bulb','AI ustoz','Suhbat, ovoz'],['y8huj','book','Hujjat trenajyori','Tekshiruv'],['y8sud','scale','AI sud zali','Rol o‘yini']]]];
 const tile=x=>'<button type="button" class="cd y8t" data-a="'+x[0]+'">'+ic(x[1])+'<b>'+x[2]+'</b><span class="sm">'+x[3]+'</span></button>';
-W.m6yGrid=()=>'<div class="h2">Yangi imkoniyatlar</div><div class="two">'+LIST.map(tile).join('')+'</div>';
+W.m6yGrid=()=>G.map(g=>'<div class="h2">'+g[0]+'</div><div class="two">'+g[1].map(tile).join('')+'</div>').join('');
 W.m6yHome=()=>'<button type="button" class="cd y8t" data-a="y8kz">'+ic('clock')+'<b>Kunlik kazus · 60 soniya</b><span class="sm">Hammaga bitta kazus — bugun yeching va natijani ulashing</span></button>';
 
 /* 1. kazus */
@@ -104,4 +106,45 @@ A.y8ex=e=>busy(e,()=>ask(EX[+e.dataset.i]));
 A.y8say=()=>{const v=voice(),m=CH[CH.length-1];if(!v||!m)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(m.t);u.voice=v;u.lang=v.lang;speechSynthesis.speak(u)};
 // Boshdagi asosiy qator (sayt kabi, 21.11: AI ustoz salomdan keyin)
 W.m6yAI=()=>'<button type="button" class="cd y8t" data-a="y8ustoz">'+ic('bulb')+'<b>AI ustoz</b><span class="sm">Huquqdan savolingizni yozing yoki ayting</span></button>';
+/* 9. Sovg'alar (yutuq balli) va tanga sovg'asi */
+const E9={coins:'Yetarli emas.',sold:'Tugab qoldi.',item:'Bu sovg‘a sotib olinmaydi.',sum:'10 dan 100 gacha tanga kiriting.',code:'Kod topilmadi.',self:'O‘zingizga yubora olmaysiz.',daymax:'Bugungi yuborish chegarasi tugadi (100).',tomax:'Do‘stingizning bugungi qabul chegarasi to‘lgan.',link:'Havola, @nik va telefon raqami yozib bo‘lmaydi.',word:'Odobsiz so‘z yozib bo‘lmaydi.',ban:'Chatda yozish sizga yopilgan.',slow:'Biroz kuting.',bad:'Maydonlarni to‘ldiring.'};
+const bad9=r=>{const e=r&&(r.e||r.err);if(E9[e]){toast(E9[e]);return true}return bad(r)};
+const v=id=>(q$('#'+id)||{}).value||'';
+const inp=(id,ph)=>'<input class="in" id="'+id+'" placeholder="'+ph+'">';
+const ST={new:'Kutilmoqda',done:'Topshirildi',no:'Rad etildi (ball qaytdi)'};
+let SH=null;
+function shopDraw(r){SH=r;const S=r.season,grand=r.items.filter(x=>x.grand),items=r.items.filter(x=>!x.grand);
+ set(card('<span class="sm">Yutuq ballingiz</span><div class="y8big">'+r.yb+'</div>'+note('Ball faqat kunlik kazusdan: to‘g‘ri javob 10 + tezlik 10 gacha. Tanga va Premium ball bermaydi.'))+
+ grand.map(x=>card('<span class="sm">Bosh sovrin'+(S?' · '+E(S.name):'')+'</span><div class="y8big">'+E(x.n)+'</div>'+note(S?'Mavsum yakunida reytingda 1-o‘ringa. '+new Date(S.until).toLocaleDateString('ru-RU')+' gacha.':'Mavsum hali ochilmagan.')+(r.admin?btn('y9del','O‘chirish','wh',' data-id="'+x.id+'"'):''))).join('')+
+ (S&&S.top.length?card('<b>Mavsum reytingi</b>'+S.top.slice(0,10).map((x,i)=>'<div class="row'+(x.me?' y8me':'')+'"><b>'+(i+1)+'</b><span class="tx">'+E(x.name)+'</span><b>'+x.yb+'</b></div>').join('')):'')+
+ '<div class="h2">Sovg‘alar</div>'+(items.length?items.map(x=>card('<b>'+E(x.n)+'</b>'+note(E(x.d)+' · qoldi: '+x.q)+btn('y9buy',x.p+' ball',x.q&&r.yb>=x.p?'yl':'wh',' data-id="'+x.id+'"')+(r.admin?btn('y9del','O‘chirish','wh',' data-id="'+x.id+'"'):''))).join(''):card(note('Sovg‘alar tez orada qo‘shiladi.')))+
+ (r.orders.length?'<div class="h2">Buyurtmalar</div>'+r.orders.map(o=>card('<b>'+E(o.item)+'</b>'+note((o.name?E(o.name)+' · ':'')+ST[o.st])+(r.admin&&o.st==='new'?btn('y9ord','Topshirildi','yl',' data-op="ok" data-id="'+o.id+'"')+btn('y9ord','Rad etish','wh',' data-op="no" data-id="'+o.id+'"'):''))).join(''):'')+
+ btn('y9gift','Do‘stga tanga sovg‘a qilish','wh')+(r.admin?btn('y9admin','Boshqaruv (admin)','wh'):''))}
+A.y9shop=async()=>{const r=await load('Sovg‘alar','y9.shop');if(r)shopDraw(r)};
+const adm=async o=>{const r=await call('y9.adm',o,12000);if(!bad9(r)){shopDraw(r);toast('Saqlandi')}};
+A.y9buy=e=>busy(e,async()=>{const r=await call('y9.buy',{id:e.dataset.id},12000);if(!bad9(r)){shopDraw(r);toast('Buyurtma qabul qilindi')}});
+A.y9del=e=>busy(e,()=>adm({op:'del',id:e.dataset.id}));
+A.y9ord=e=>busy(e,()=>adm({op:e.dataset.op,id:e.dataset.id}));
+A.y9admin=()=>set(card('<b>Mavsum ochish</b>'+inp('y9sn','Nomi, masalan Bahor 2027')+inp('y9sd','Necha kun')+btn('y9season','Ochish (reyting noldan)'))+
+ card('<b>Sovg‘a qo‘shish</b>'+inp('y9n','Nomi')+inp('y9d','Izoh')+inp('y9p','Narxi (ball)')+inp('y9q','Soni')+btn('y9add','Qo‘shish')+btn('y9add','Bosh sovrin qilib qo‘shish','wh',' data-g="1"'))+
+ card('<b>Yopiq kazus qo‘shish</b><textarea class="in" id="y9k" rows="6" placeholder="1-qator: savol&#10;keyingi qatorlar: variantlar, to‘g‘risi oldiga *"></textarea>'+btn('y9kz','Qo‘shish'))+btn('y9shop','‹ Orqaga','wh'));
+A.y9season=e=>busy(e,()=>adm({op:'season',n:v('y9sn'),days:+v('y9sd')}));
+A.y9add=e=>busy(e,()=>adm({op:'item',n:v('y9n'),d:v('y9d'),p:+v('y9p'),q:+v('y9q'),grand:e.dataset.g?1:0}));
+A.y9kz=e=>busy(e,()=>{const l=v('y9k').split('\n').map(s=>s.trim()).filter(Boolean),o=l.slice(1);return adm({op:'kazus',q:l[0],o:o.map(s=>s.replace(/^\*\s*/,'')),c:o.findIndex(s=>s[0]==='*')})});
+A.y9gift=async()=>{const r=await load('Tanga sovg‘asi','y8.pas');if(!r)return;
+ set(card('<span class="sm">Sizning kodingiz</span><b style="word-break:break-all">'+r.id+'</b>'+btn('y9code','Kodni ulashish','wh',' data-c="'+r.id+'"'))+card(inp('y9gc','Do‘stingizning kodi')+inp('y9gn','Tanga (10–100)')+btn('y9send','Yuborish')+note('10% komissiya. Kuniga 100 tagacha. Tanga pulga sotilmaydi.')))};
+A.y9code=e=>share(botU()+'?startapp=pas_'+e.dataset.c,'Mening kodim: '+e.dataset.c);
+A.y9send=e=>busy(e,async()=>{const r=await call('y9.gift',{code:v('y9gc'),n:+v('y9gn')},12000);if(!bad9(r)){toast(r.to+' ga '+r.sent+' tanga yuborildi');q$('#y9gn').value=''}});
+
+/* 10. Umumiy chat: ochiq turganda 15 soniyada yangilanadi */
+let ct=0;
+function chatDraw(r){const o=q$('#y9cl');if(!o)return;
+ o.innerHTML=r.list.length?r.list.map(m=>'<div class="cd'+(m.me?' y8me':'')+'"><span class="sm">'+E(m.n)+(m.r?' · shikoyat: '+m.r:'')+'</span><p>'+E(m.t)+'</p>'+
+  (!m.me?'<button type="button" class="y9l" data-a="y9rep" data-id="'+m.id+'">Shikoyat</button>':'')+(r.admin?'<button type="button" class="y9l" data-a="y9mod" data-id="'+m.id+'">O‘chirish</button><button type="button" class="y9l" data-a="y9mod" data-id="'+m.id+'" data-ban="1">Bloklash</button>':'')+'</div>').join(''):card(note('Hali xabar yo‘q — birinchi bo‘ling.'))}
+const chatGet=async()=>{if(!q$('#y9cl'))return clearInterval(ct);const r=await call('y9.chat',{},12000);if(r&&r.ok)chatDraw(r)};
+A.y9chat=()=>{open('Chat',note('Hurmat bilan yozing. 3 ta shikoyat tushgan xabar yashiriladi.')+'<div id="y9cl" class="y8" aria-live="polite"></div><textarea class="in" id="y9ct" rows="2" maxlength="300" placeholder="Xabar"></textarea>'+btn('y9say','Yuborish'));clearInterval(ct);ct=setInterval(chatGet,15000);chatGet()};
+const chatDo=async(a,o)=>{const r=await call(a,o,12000);if(!bad9(r)){chatDraw(r);return true}};
+A.y9say=e=>busy(e,async()=>{const t=q$('#y9ct');if(t&&t.value.trim()&&await chatDo('y9.say',{t:t.value}))t.value=''});
+A.y9rep=e=>busy(e,()=>chatDo('y9.report',{id:e.dataset.id}));
+A.y9mod=e=>busy(e,()=>chatDo('y9.mod',{id:e.dataset.id,ban:e.dataset.ban?1:0}));
 })();

@@ -8,7 +8,8 @@ import { tierOf, weekList, jsonPut, shortName, tqTake } from './mini6.mjs';
 import { ask, cost, month, rl } from './sayt4.mjs';
 import { scoreOf, rankOf, streakOf, weekStart, DAY } from './engage.mjs';
 import { isAdminTg } from './auth.mjs';
-import { now, dayTK, rnd, str, strML, sha } from './util.mjs';
+import { ybAdd, uidOf } from './y9.mjs';
+import { now, dayTK, rnd, str, strML, sha, kvUpdate } from './util.mjs';
 
 const fail = e => ({ err: e, e });
 const who = async (S, b) => (await whoAuth(S, b)) || null;
@@ -17,18 +18,29 @@ const isKo = pk => String(pk || '').startsWith('ko_');
 // ---------- 1. Kunlik kazus 60 s ----------
 const KZ = SQ.filter(q => q.lv === 'q'); // «qiyin» daraja — vaziyatli savollar
 export const KZ_SEC = 60;
-export function kazusOf(day) {
+export function kazusOf(day, bank = KZ) {
   let h = 0;
   for (const c of day) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-  return KZ[h % KZ.length];
+  return bank[h % bank.length];
 }
+// admin yopiq bank qo'shgan bo'lsa — o'sha (javobi ochiq bazada yo'q); kun davomida savol almashmasin deb kv ga muhrlanadi
+async function kzToday(S, day) {
+  let q = await S.get('y8kzq_' + day);
+  if (q) return q;
+  const own = (await S.get('y8kzbank')) || [];
+  q = kazusOf(day, own.length ? own : KZ);
+  await S.set('y8kzq_' + day, { q: q.q, o: q.o, c: q.c });
+  return q;
+}
+// yutuq balli: to'g'ri javob 10 + tezlik 0–10
+export const kzPoints = s => 10 + Math.max(0, Math.min(10, Math.round((KZ_SEC - s) / 5)));
 async function kzStat(S, day) {
   return (await S.get('y8kzs_' + day)) || { n: 0, ok: 0 };
 }
 async function kzView(S, w, t) {
   const day = dayTK(t),
-    q = kazusOf(day),
-    mine = await S.get('y8kz_' + day + '_' + w.pk),
+    q = await kzToday(S, day),
+    mine = await S.get('y8kz_' + day + '_' + (await uidOf(S, w))),
     st = await kzStat(S, day),
     done = !!mine && mine.c !== undefined;
   const out = {
@@ -160,7 +172,7 @@ export const PUBLIC_Y8 = {
   async 'y8.kz.start'(S, b) {
     const w = await who(S, b);
     if (!w) return { err: 'auth' };
-    const k = 'y8kz_' + dayTK() + '_' + w.pk;
+    const k = 'y8kz_' + dayTK() + '_' + (await uidOf(S, w));
     if (!(await S.get(k))) await S.set(k, { t0: now() });
     return kzView(S, w, now());
   },
@@ -169,17 +181,25 @@ export const PUBLIC_Y8 = {
     if (!w) return { err: 'auth' };
     const t = now(),
       day = dayTK(t),
-      k = 'y8kz_' + day + '_' + w.pk,
+      uid = await uidOf(S, w),
+      k = 'y8kz_' + day + '_' + uid,
       m = await S.get(k);
     if (!m?.t0) return fail('start');
     if (m.c === undefined) {
-      const q = kazusOf(day),
+      const q = await kzToday(S, day),
         c = Number.isInteger(b.c) && b.c >= 0 && b.c < q.o.length ? b.c : -1,
         s = Math.round((t - m.t0) / 1000),
         good = c === q.c && s <= KZ_SEC + 5; // +5 s — tarmoq kechikishi
-      await S.set(k, { ...m, c, s: Math.min(s, KZ_SEC), good: good ? 1 : 0 });
+      let first = false;
+      await kvUpdate(S, k, null, x => {
+        first = x?.c === undefined;
+        return first ? { ...x, c, s: Math.min(s, KZ_SEC), good: good ? 1 : 0 } : undefined;
+      });
+      S.cache.delete(k);
+      if (!first) return kzView(S, w, t);
       const st = await kzStat(S, day);
       await S.set('y8kzs_' + day, { n: st.n + 1, ok: st.ok + (good ? 1 : 0) }); // shortcut: atomar emas, ko'rsatkich uchun yetarli
+      if (good && !isKo(w.pk)) await ybAdd(S, uid, w.name, kzPoints(s), s);
     }
     return kzView(S, w, t);
   },

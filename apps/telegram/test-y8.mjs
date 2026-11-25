@@ -26,7 +26,7 @@ const window = {
   },
 };
 vm.runInNewContext(fs.readFileSync(new URL('./src/m6y.js', import.meta.url), 'utf8'), { window, document: {}, setInterval: () => 0, clearInterval() {} });
-assert.equal((window.m6yGrid().match(/data-a="y8/g) || []).length, 8);
+assert.equal((window.m6yGrid().match(/data-a="y[89]/g) || []).length, 10);
 const want = { y8kz: 'Boshlash', y8prog: '73% · A', y8pas: '&#60;b&#62;Ali', y8liga: '240 XP', y8qonun: 'O‘zgarish', y8huj: 'Ariza', y8sud: 'Himoyachi', y8ustoz: 'Men AI ustozman' };
 R['web.ai.ask'] = { ok: 1, answer: 'Sinov javobi', m: 'JK 37-modda', next: '', left: 9 };
 for (const [a, w] of Object.entries(want)) {
@@ -43,4 +43,15 @@ A.y8qopen(btn({ i: '0' }));
 assert.ok(html.includes('lex.uz'));
 await A.y8ex(btn({ i: '0' }));
 assert.ok(html.includes('Sinov javobi') && html.includes('JK 37-modda'), html.slice(0, 200));
-console.log('✅ m6y: 8 ekran ochildi, kazus oqimi va qonun yozuvi chizildi');
+R['y9.shop'] = { ok: 1, yb: 30, admin: 1, items: [{ id: 'g', n: 'iPhone 18', d: '', p: 0, q: 0, grand: 1 }, { id: 'k', n: 'Kitob', d: 'd', p: 20, q: 1 }], orders: [{ id: 'o', item: 'Kitob', st: 'new', name: 'Ali' }], season: { name: 'Bahor', until: 2e12, top: [{ name: 'Ali', yb: 30, me: 1 }] } };
+R['y9.chat'] = { ok: 1, admin: 0, list: [{ id: 'm', n: 'Bek', t: '<img>', me: 0 }] };
+await A.y9shop();
+assert.ok(html.includes('iPhone 18') && html.includes('20 ball') && html.includes('Topshirildi'));
+A.y9admin();
+assert.ok(html.includes('y9kz'));
+await A.y9gift();
+assert.ok(html.includes('y9send'));
+await A.y9chat();
+await new Promise(z => setTimeout(z, 10));
+assert.ok(html.includes('&#60;img&#62;') && html.includes('Shikoyat'), html.slice(0, 200));
+console.log('✅ m6y: ekranlar ochildi, kazus oqimi va qonun yozuvi chizildi');

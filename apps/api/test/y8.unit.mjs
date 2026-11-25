@@ -62,6 +62,7 @@ async function user(tg, name, extra = {}) {
   put('sk_' + (await sha(tok)), { tg, pk, gr: 'MEHMON', name, exp: Date.now() + DAY });
   return { pk, stok: tok };
 }
+import { PUBLIC_Y9 } from '../src/y9.mjs';
 import { PUBLIC_Y8, kazusOf, forecast, qonunClean, ligaRows } from '../src/y8.mjs';
 
 const call = (a, b) => PUBLIC_Y8[a](mkS(), b);
@@ -149,6 +150,52 @@ ok(
   (await PUBLIC_SAYT4['web.ai.ask'](mkS(), { stok: F.stok, q: 'Savol bor' })).err === 'budget',
   'AI ustoz: stok bilan kirdi (byudjetgacha yetdi)',
 );
+
+// --- 26.11: sovg'a do'koni, tanga sovg'asi, chat ---
+const c9 = (a, b) => PUBLIC_Y9[a](mkS(), b);
+const U = await user(9101, 'Aliyev Vali'),
+  U2 = await user(9102, 'Boqiyev Sami'),
+  U3 = await user(9103, 'Davron Ota'),
+  U4 = await user(9104, 'Eshmat Jon');
+ok((await c9('y9.adm', { stok: U.stok, op: 'season', n: 'x', days: 5 })).err === 'auth', 'do‘kon: talaba admin emas');
+await c9('y9.adm', { stok: A.stok, op: 'season', n: 'Sinov', days: 5 });
+const sh = await c9('y9.adm', { stok: A.stok, op: 'item', n: 'Kitob', p: 15, q: 1 });
+const item9 = sh.items[0].id;
+ok((await c9('y9.buy', { stok: U.stok, id: item9 })).err === 'coins', 'do‘kon: ball yetmaydi');
+ENV.AI_ON = '1';
+await call('y8.kz.start', { stok: U.stok });
+const kzq = JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('y8kzq_' + day).v);
+await Promise.all([1, 2].map(() => call('y8.kz.ans', { stok: U.stok, c: kzq.c })));
+let v9 = await c9('y9.shop', { stok: U.stok });
+ok(
+  v9.yb === 20 && v9.season.top[0].me === 1 && !JSON.stringify(v9).includes('9101'),
+  'ball: bir marta, uid chiqmaydi ' + JSON.stringify(v9),
+);
+await new Promise(z => setTimeout(z, 5100));
+const bought = await c9('y9.buy', { stok: U.stok, id: item9 });
+ok(
+  bought.ok && bought.yb === 5 && bought.items[0].q === 0 && bought.orders[0].st === 'new',
+  'do‘kon: sotib olindi ' + JSON.stringify(bought),
+);
+const rej = await c9('y9.adm', { stok: A.stok, op: 'no', id: bought.orders[0].id });
+await c9('y9.adm', { stok: A.stok, op: 'no', id: bought.orders[0].id });
+ok(rej.items[0].q === 1 && (await c9('y9.shop', { stok: U.stok })).yb === 20, 'do‘kon: rad — ball bir marta qaytadi');
+const code = (await call('y8.pas', { stok: U2.stok })).id,
+  own = (await call('y8.pas', { stok: U.stok })).id;
+ok((await c9('y9.gift', { stok: U.stok, code: own, n: 10 })).err === 'self', 'sovg‘a: o‘ziga yo‘q');
+ok((await c9('y9.gift', { stok: U.stok, code, n: 500 })).err === 'sum', 'sovg‘a: chegara');
+ok(
+  ['coins', undefined].includes((await c9('y9.gift', { stok: U.stok, code, n: 100 })).err),
+  'sovg‘a: balans tekshiriladi',
+);
+ok((await c9('y9.say', { stok: U.stok, t: 'yozing +998 90 123 45 67' })).err === 'link', 'chat: telefon yo‘q');
+const m = await c9('y9.say', { stok: U.stok, t: 'Salom hammaga' });
+ok(m.ok && m.list.length === 1 && m.list[0].me === 1, 'chat: yuborildi');
+for (const x of [U2, U3, U4]) await c9('y9.report', { stok: x.stok, id: m.list[0].id });
+ok((await c9('y9.chat', { stok: U2.stok })).list.length === 0, 'chat: 3 shikoyat — yashirildi');
+ok((await c9('y9.chat', { stok: A.stok })).list[0].r === 3, 'chat: admin ko‘radi');
+await c9('y9.mod', { stok: A.stok, id: m.list[0].id, ban: 1 });
+ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: bloklandi');
 
 console.log(bad.length ? 'YIQILDI:\n - ' + bad.join('\n - ') : `y8.unit: ${pass}/${pass} OK`);
 process.exit(bad.length ? 1 : 0);
