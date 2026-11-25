@@ -140,7 +140,7 @@ A.y9send=e=>busy(e,async()=>{const r=await call('y9.gift',{code:v('y9gc'),n:+v('
 let ct=0;
 function chatDraw(r){const o=q$('#y9cl');if(!o)return;
  o.innerHTML=r.list.length?r.list.map(m=>'<div class="cd'+(m.me?' y8me':'')+'"><span class="sm">'+E(m.n)+(m.r?' · shikoyat: '+m.r:'')+'</span><p>'+E(m.t)+'</p>'+
-  (!m.me?'<button type="button" class="y9l" data-a="y9rep" data-id="'+m.id+'">Shikoyat</button>':'')+(r.admin?'<button type="button" class="y9l" data-a="y9mod" data-id="'+m.id+'">O‘chirish</button><button type="button" class="y9l" data-a="y9mod" data-id="'+m.id+'" data-ban="1">Bloklash</button>':'')+'</div>').join(''):card(note('Hali xabar yo‘q — birinchi bo‘ling.'))}
+  (!m.me?'<button type="button" class="y9l" data-a="y9rep" data-id="'+m.id+'">Shikoyat</button>':'')+(r.admin?'<button type="button" class="y9l" data-a="y9mod" data-id="'+m.id+'">O‘chirish</button>'+(m.me?'':'<button type="button" class="y9l" data-a="y9mod" data-id="'+m.id+'" data-ban="1">Bloklash</button>'):'')+'</div>').join(''):card(note('Hali xabar yo‘q — birinchi bo‘ling.'))}
 const chatGet=async()=>{if(!q$('#y9cl'))return clearInterval(ct);const r=await call('y9.chat',{},12000);if(r&&r.ok)chatDraw(r)};
 A.y9chat=()=>{open('Chat',note('Hurmat bilan yozing. 3 ta shikoyat tushgan xabar yashiriladi.')+'<div id="y9cl" class="y8" aria-live="polite"></div><textarea class="in" id="y9ct" rows="2" maxlength="300" placeholder="Xabar"></textarea>'+btn('y9say','Yuborish'));clearInterval(ct);ct=setInterval(chatGet,15000);chatGet()};
 const chatDo=async(a,o)=>{const r=await call(a,o,12000);if(!bad9(r)){chatDraw(r);return true}};
