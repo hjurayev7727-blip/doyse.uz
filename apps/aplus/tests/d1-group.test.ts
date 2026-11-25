@@ -24,7 +24,9 @@ const sorted = (x: unknown) => (Array.isArray(x) ? [...x].sort((a, b) => (key(a)
 
 async function cmp(fn: string, args: Record<string, unknown> = {}, uid: string | null = null, o: { sort?: boolean; err?: boolean } = {}) {
   const r = await P.rpc(fn, args, uid);
-  const f = (d: unknown) => norm(o.sort ? sorted(norm(fix(d))) : fix(d));
+  // course_pending: due_at teng bo'lsa array_agg tartibi Postgres'da aniqlanmagan — titles to'plam sifatida solishtiriladi
+  const tl = (d: unknown) => (fn === "course_pending" && Array.isArray(d) ? (d as { titles?: string[] }[]).map((x) => ({ ...x, titles: [...(x.titles ?? [])].sort() })) : d);
+  const f = (d: unknown) => norm(o.sort ? sorted(norm(tl(fix(d)))) : fix(d));
   if (o.err) {
     expect(!!r.d1.error, `${fn} xato (pg: ${r.pg.error})`).toBe(true);
     expect(!!r.pg.error, `${fn} pg xato`).toBe(true);
