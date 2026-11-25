@@ -33,6 +33,7 @@ run bot16.unit.mjs node --import ./test/_cfstub.mjs test/bot16.unit.mjs   # 16.1
 run duel.unit.mjs node --import ./test/_cfstub.mjs test/duel.unit.mjs   # 16.11: duel.new {to} — do'stga chaqiruv, top «me»
 run mini6.unit.mjs node --import ./test/_cfstub.mjs test/mini6.unit.mjs   # 16.11: Mini App v6 — tarif chegarasi, bepul kunlik limit, tq.done tekshiruvi, jokerlar, VIP
 run sert.unit.mjs node --import ./test/_cfstub.mjs test/sert.unit.mjs   # 24.11 APL-0010: huquq sertifikati — import, o'yin to'plami, test va baholash
+run sert_import.unit.mjs node --import ./test/_cfstub.mjs test/sert_import.unit.mjs   # 25.11 DOY-0025: GIPER va eski A+ banki → sert_savol (iqtibos tekshiruvi)
 # 13.11: qator oxiridagi «+» izoh ichida qolsa, keyingi qator chaqiruvga aylanadi (Ustoz sahifasi shunday yiqilgan)
 run "izohdagi +" sh -c '! grep -nE "[[:space:]]//[^\"]*[+][[:space:]]*$" ../web/dizayn/platforma-v6/*.js'
 # 15.11: har bir sayt/Mini App JS fayli sintaksisdan o'tadi — v33.js da izoh `}catch(e){}` ni yutib, fayl 3 kun prodda butunlay ishlamagan

@@ -118,9 +118,9 @@ const I={coin:'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/
 const ic=(n,c)=>'<svg class="i'+(c?' '+c:'')+'" viewBox="0 0 24 24" aria-hidden="true">'+(I[n]||'')+'</svg>';
 
 /* ---------- holat ---------- */
-// 25.11 (DOY-0025, egasi): «Milliy sertifikat» rejimi prodda vaqtincha yopiq — sert_* jadvallari prod bazasida yo'q.
-// shortcut: bayroq qo'lda; savol bazasi prodga ko'chgach true qiling (rejim tugmasi, A+ bot → sert, A+ to'lovi qaytadi).
-const SERT=false;
+// 25.11 (DOY-0025, egasi): «Milliy sertifikat» rejimi — sert_* bazasi prodga ko'chdi (GIPER + tekshirilgan A+ banki, 526 savol).
+// Bazani yopish kerak bo'lsa false: rejim tugmasi yo'qoladi, hamma «Yuridik fanlar» da.
+const SERT=true;
 const S={tab:0,H:null,T:null,nz:null,tl:null,news:[],near:null,sud:null,grp:undefined,ml:null,cal:null,fr:null,st:null,hub:undefined,live:'',fans:LSG('fans')||null,
  tp:LSG('tp')||{},diag:LSG('diag'),blits:LSG('blits')||0,seen:LSG('seen')||[],cyr:LSG('cyr')===1,lite:LSG('lite')===1,sub:null,mounted:false,mode:'fan'};
 const fanId=()=>(S.H&&S.H.fan)||me().fan||'jh';   // talaba o‘z (joriy) fanida ishlaydi; boshqa fan — javon orqali (fan.use / fan.join)
