@@ -110,11 +110,13 @@ function whoLoad() {
     try {
       sessionStorage.removeItem('tg_init');
     } catch (e) {}
+    const h0 = location.hash; // 26.11: Mini App «O'ynash» havolasi (#/u/<id>, #/o/<id>) kirishdan keyin yo'qolmasin
     api({ a: 'web.login.init', init: ini }).then(r => {
       if (r.token) {
         SES = r.token;
         sset('dy_web', r.token);
         boot(true);
+        if (/^#\/[uo]\/[\w-]+$/.test(h0)) setTimeout(() => (location.hash = h0), 0);
       }
     });
   }
