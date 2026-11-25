@@ -195,7 +195,7 @@ const pctOf = g => (g[0] ? Math.round((g[1] * 100) / g[0]) : null);
 
 // ---------- reyting (haftalik, `top` bilan bir xil) — isolate keshi ----------
 const TOPC = new Map();
-async function weekList(S, gr, fan) {
+export async function weekList(S, gr, fan) {
   const ck = (gr || '') + '|' + (fan || ''),
     wk = weekStart(),
     c = TOPC.get(ck);
@@ -355,7 +355,7 @@ async function bonus(S, w, n, t) {
   return !!(await tqTake(S, dayTK(t), id, 'm6bn_', TQ.bday)) && (await giveCoins(S, w.pk, TQ.bonus));
 }
 // kv JSON obyektiga bitta kalitni atomar yozish (v — qiymat; null — o'chirish). Obyekt ≤ 5000 kalit; to'lgan bo'lsa — false
-async function jsonPut(S, k, key, v) {
+export async function jsonPut(S, k, key, v) {
   key = String(key);
   if (/["\\]/.test(key)) return false;
   const path = '$."' + key + '"';

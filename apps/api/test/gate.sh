@@ -32,6 +32,7 @@ run xabarcap.unit.mjs node --import ./test/_cfstub.mjs test/xabarcap.unit.mjs   
 run bot16.unit.mjs node --import ./test/_cfstub.mjs test/bot16.unit.mjs   # 16.11: server-B bot o'zgarishlari
 run duel.unit.mjs node --import ./test/_cfstub.mjs test/duel.unit.mjs   # 16.11: duel.new {to} — do'stga chaqiruv, top «me»
 run mini6.unit.mjs node --import ./test/_cfstub.mjs test/mini6.unit.mjs   # 16.11: Mini App v6 — tarif chegarasi, bepul kunlik limit, tq.done tekshiruvi, jokerlar, VIP
+run y8.unit.mjs node --import ./test/_cfstub.mjs test/y8.unit.mjs   # 25.11: 8 ta yangi imkoniyat
 run sert.unit.mjs node --import ./test/_cfstub.mjs test/sert.unit.mjs   # 24.11 APL-0010: huquq sertifikati — import, o'yin to'plami, test va baholash
 run sert_import.unit.mjs node --import ./test/_cfstub.mjs test/sert_import.unit.mjs   # 25.11 DOY-0025: GIPER va eski A+ banki → sert_savol (iqtibos tekshiruvi)
 # 13.11: qator oxiridagi «+» izoh ichida qolsa, keyingi qator chaqiruvga aylanadi (Ustoz sahifasi shunday yiqilgan)

@@ -1,0 +1,92 @@
+/* 25.11: 8 ta yangi imkoniyat (api/src/y8.mjs). m6.js yordamchilari — W.m6k. Matn hammasi E() orqali; ranglar faqat m6.css tokenlari. */
+(function(){
+'use strict';
+const W=window,D=document,K=W.m6k;if(!K)return;
+const {E,ic,toast,over,closeOver,call,busy,errT,share,botU,paySheet,qrSvg,A}=K;
+const ERR={pro:'Bugungi bepul sinov ishlatilgan. Premium bilan kuniga 10 ta.',limit:'Bugungi AI limiti tugadi — ertaga davom etasiz.',off:'AI hozircha o‘chiq.',budget:'AI oylik byudjeti tugadi.',short:'Matn juda qisqa.',slow:'Biroz kuting.',week:'OTM ni haftada bir marta almashtirish mumkin.',refusal:'Bu so‘rovga javob berilmadi.',ai:'AI javob bermadi — qayta urinib ko‘ring.',ko:'Talaba ko‘zi rejimida mumkin emas.'};
+const bad=r=>{if(r&&r.ok)return false;const e=r&&(r.e||r.err);if(e==='pro')paySheet(ERR.pro);else toast(ERR[e]||errT(r));return true};
+const q$=s=>K.R().querySelector(s);
+const open=(title,h)=>over(title,'<div class="y8">'+h+'</div>','y8');
+const set=h=>{const e=q$('#k-y8 .y8');if(e)e.innerHTML=h};
+const btn=(a,t,cls,data)=>'<button type="button" class="btn '+(cls||'yl')+'" data-a="'+a+'"'+(data||'')+'>'+t+'</button>';
+const card=h=>'<div class="cd">'+h+'</div>';
+const note=t=>'<span class="sm">'+t+'</span>';
+const load=async(title,a,o)=>{open(title,'<div class="skel" aria-hidden="true"></div>');const r=await call(a,o||{},12000);if(bad(r)){closeOver('y8');return null}return q$('#k-y8')?r:null};
+
+const LIST=[['y8kz','clock','Kunlik kazus','60 soniya'],['y8prog','target','Ball prognozi','Hozir topshirsangiz'],['y8pas','medal','Yurist pasporti','Ulashing'],['y8liga','trophy','OTM ligasi','Haftalik'],['y8qonun','news','Qonun o‘zgardi','3 savol'],['y8huj','book','Hujjat trenajyori','AI'],['y8sud','scale','AI sud zali','AI'],['y8ustoz','bolt','Ovozli ustoz','AI']];
+const tile=x=>'<button type="button" class="cd y8t" data-a="'+x[0]+'">'+ic(x[1])+'<b>'+x[2]+'</b><span class="sm">'+x[3]+'</span></button>';
+W.m6yGrid=()=>'<div class="h2">Yangi imkoniyatlar</div><div class="two">'+LIST.map(tile).join('')+'</div>';
+W.m6yHome=()=>'<button type="button" class="cd y8t" data-a="y8kz">'+ic('clock')+'<b>Kunlik kazus · 60 soniya</b><span class="sm">Hammaga bitta kazus — bugun yeching va natijani ulashing</span></button>';
+
+/* 1. kazus */
+let tm=0,KZ=null;
+function kzDraw(r){KZ=r;clearInterval(tm);
+ if(r.done){const t='DOYSE kunlik kazus '+r.day+': '+(r.good?'✅ '+r.s+' soniyada':'❌')+' · yechganlarning '+Math.round(r.okN*100/Math.max(1,r.n))+'% i to‘g‘ri topdi. Siz-chi?';
+  set(card('<b>'+(r.good?'To‘g‘ri! '+r.s+' soniya':'Bu safar bo‘lmadi')+'</b>'+note(r.n+' kishidan '+r.okN+' tasi to‘g‘ri'))+card(E(r.q.t))+
+   r.q.o.map((o,i)=>'<div class="cd'+(i===r.right?' y8ok':i===r.pick?' y8no':'')+'">'+E(o)+'</div>').join('')+btn('y8kzsh','Natijani ulashish','yl',' data-t="'+E(t)+'"'));return}
+ if(r.el<0){set(card('<b>Bitta kazus, '+r.sec+' soniya</b>'+note('Boshlaganingizdan keyin vaqt to‘xtamaydi.'))+btn('y8kzgo','▶ Boshlash'));return}
+ const end=Date.now()+(r.sec-r.el)*1000;
+ set('<div class="y8time" id="k-y8t" role="timer"></div>'+card('<b>'+E(r.q.t)+'</b>')+r.q.o.map((o,i)=>btn('y8kza',E(o),'wh',' data-i="'+i+'"')).join(''));
+ const tick=()=>{const e=q$('#k-y8t');if(!e)return clearInterval(tm);const s=Math.max(0,Math.ceil((end-Date.now())/1000));e.textContent=s+' s';if(!s){clearInterval(tm);kzAns(-1)}};tick();tm=setInterval(tick,500)}
+async function kzAns(c){clearInterval(tm);const r=await call('y8.kz.ans',{c},12000);if(!bad(r))kzDraw(r)}
+A.y8kz=async()=>{const r=await load('Kunlik kazus','y8.kz.get');if(r)kzDraw(r)};
+A.y8kzgo=e=>busy(e,async()=>{const r=await call('y8.kz.start',{},12000);if(!bad(r))kzDraw(r)});
+A.y8kza=e=>busy(e,()=>kzAns(+e.dataset.i));
+A.y8kzsh=e=>share(botU(),e.dataset.t);
+
+/* 2. prognoz */
+A.y8prog=async()=>{const r=await load('Ball prognozi','y8.prog');if(!r)return;
+ set(r.f?card('<span class="sm">Hozir topshirsangiz taxminan</span><div class="y8big">'+r.f.pct+'% · '+r.f.lv+'</div>'+note('Oxirgi 30 kun: '+r.n+' javob, '+r.right+' to‘g‘ri'+(r.best!=null?' · sinov testi: '+r.best+'%':'')+'. Bu taxmin, kafolat emas.')):
+  card('<b>Hali ma’lumot kam</b>'+note('Prognoz uchun 30 kunda kamida '+r.min+' ta javob kerak. Hozir: '+r.n+'.'))+btn('y8go','Mashqga o‘tish','yl',' data-tab="1"'))};
+A.y8go=e=>{closeOver('y8');A.tab(e)};
+
+/* 3. pasport */
+const pasHtml=(p,url)=>card('<div class="y8big">'+E(p.name)+'</div><b>'+E(p.rank)+'</b>'+note(p.otm?E(p.otm):'')+'<div class="row"><b class="tx">'+p.sc.score+' ball</b><b>'+(p.st.streak||0)+' kun seriya</b><b>'+p.badges.length+' nishon</b></div>'+(p.best!=null?note('Sinov testi: '+p.best+'%'):''))+(url?'<div class="y8qr">'+qrSvg(url)+'</div>':'');
+let PAS=null;
+A.y8pas=async()=>{const r=await load('Yurist pasporti','y8.pas');if(!r)return;PAS=botU()+'?startapp=pas_'+r.id;set(pasHtml(r,PAS)+btn('y8pash','Ulashish'))};
+A.y8pash=()=>share(PAS,'Mening yurist pasportim — DOYSE');
+W.m6yPub=async id=>{const r=await load('Yurist pasporti','y8.pas.pub',{id});if(r)set(pasHtml(r)+btn('y8pas','Mening pasportim'))};
+
+/* 4. liga */
+function ligaDraw(r){set((r.rows.length?r.rows.map((x,i)=>card('<div class="row"><b>'+(i+1)+'</b><span class="tx">'+E(x.name)+'<br><span class="sm">'+x.n+' faol</span></span><b>'+x.xp+' XP</b></div>')).join(''):card(note('Bu hafta hali natija yo‘q — OTM ni tanlab birinchi bo‘ling.')))+
+ '<div class="h2">'+(r.my?'Siz: '+E(r.otm[r.my]):'OTM ni tanlang')+'</div>'+Object.keys(r.otm).map(k=>btn('y8uni',E(r.otm[k]),k===r.my?'yl':'wh',' data-u="'+k+'"')).join(''))}
+A.y8liga=async()=>{const r=await load('OTM ligasi','y8.liga');if(r)ligaDraw(r)};
+A.y8uni=e=>busy(e,async()=>{const r=await call('y8.liga.set',{u:e.dataset.u},12000);if(!bad(r))ligaDraw(r)});
+
+/* 5. qonun */
+let QN=[],ADM=0;
+function qnList(){set((QN.length?QN.map((x,i)=>btn('y8qopen',E(x.t),'wh',' data-i="'+i+'"')).join(''):card(note('Hozircha yangi yozuv yo‘q.')))+(ADM?btn('y8qform','+ Yozuv qo‘shish (admin)','wh'):''))}
+A.y8qonun=async()=>{const r=await load('Qonun o‘zgardi','y8.qonun');if(r){QN=r.list;ADM=r.admin;qnList()}};
+A.y8qback=()=>qnList();
+A.y8qopen=e=>{const x=QN[+e.dataset.i];if(!x)return;set(card('<b>'+E(x.t)+'</b><p>'+E(x.d)+'</p>')+btn('link','lex.uz da o‘qish','wh',' data-u="'+E(x.url)+'"')+
+ x.qs.map((q,n)=>card('<b>'+(n+1)+'. '+E(q.q)+'</b>'+q.o.map((o,j)=>btn('y8qa',E(o),'wh',' data-ok="'+(j===q.c?1:0)+'"')).join(''))).join('')+(ADM?btn('y8qdel','O‘chirish (admin)','wh',' data-id="'+x.id+'"'):'')+btn('y8qback','‹ Ro‘yxat','wh'))};
+A.y8qa=e=>{e.parentElement.querySelectorAll('button').forEach(b=>{b.disabled=true;if(b.dataset.ok==='1')b.classList.add('y8ok')});if(e.dataset.ok!=='1')e.classList.add('y8no')};
+A.y8qdel=e=>busy(e,async()=>{const r=await call('y8.qonun.add',{del:e.dataset.id},12000);if(!bad(r)){QN=r.list;qnList()}});
+A.y8qform=()=>set('<input class="in" id="y8qt" placeholder="Sarlavha" maxlength="140"><textarea class="in" id="y8qd" rows="5" placeholder="Nima o‘zgardi" maxlength="1200"></textarea><input class="in" id="y8qu" placeholder="https://lex.uz/docs/…">'+
+ [1,2,3].map(n=>'<textarea class="in" id="y8qq'+n+'" rows="4" placeholder="'+n+'-savol (ixtiyoriy)&#10;1-qator: savol&#10;keyingi qatorlar: variantlar, to‘g‘risi oldiga *"></textarea>').join('')+btn('y8qsave','Saqlash'));
+A.y8qsave=e=>busy(e,async()=>{const v=id=>(q$('#'+id)||{}).value||'';
+ const qs=[1,2,3].map(n=>v('y8qq'+n).split('\n').map(s=>s.trim()).filter(Boolean)).filter(l=>l.length).map(l=>{const o=l.slice(1);return {q:l[0],o:o.map(s=>s.replace(/^\*\s*/,'')),c:o.findIndex(s=>s[0]==='*')}});
+ const r=await call('y8.qonun.add',{t:v('y8qt'),d:v('y8qd'),url:v('y8qu').trim(),qs},12000);if(!bad(r)){QN=r.list;qnList()}});
+
+/* 6–8. AI */
+let AI=null,SUD=null;
+const aiHead=()=>note(AI.on?'Bugun qolgan AI urinishi: '+AI.left+'. AI xato qilishi mumkin.':'AI hozircha o‘chiq.');
+async function ai(title){const r=await load(title,'y8.ai.info');if(r)AI=r;return r}
+A.y8huj=async()=>{if(await ai('Hujjat trenajyori'))set(aiHead()+Object.keys(AI.hujjat).map(k=>btn('y8hk',E(AI.hujjat[k].t),'wh',' data-k="'+k+'"')).join(''))};
+A.y8hk=e=>{const k=e.dataset.k,h=AI.hujjat[k];set(card('<b>'+E(h.t)+'</b><p>'+E(h.v)+'</p>')+'<textarea class="in" id="y8ht" rows="12" maxlength="3500" placeholder="Hujjat matnini yozing"></textarea>'+btn('y8hs','Tekshirtirish','yl',' data-k="'+k+'"')+'<div id="y8hr"></div>')};
+A.y8hs=e=>busy(e,async()=>{e.textContent='Tekshirilmoqda…';const r=await call('y8.hujjat',{k:e.dataset.k,text:(q$('#y8ht')||{}).value||''},60000);e.textContent='Tekshirtirish';if(bad(r))return;
+ const o=q$('#y8hr');if(o)o.innerHTML=card('<div class="y8big">'+r.ball+'/100</div>'+r.xato.map(x=>'<p>• '+E(x)+'</p>').join('')+'<p><b>Tavsiya:</b> '+E(r.tavsiya)+'</p>')});
+
+A.y8sud=async()=>{if(await ai('AI sud zali'))set(aiHead()+Object.keys(AI.sud).map(k=>card('<b>'+E(AI.sud[k].t)+'</b><p>'+E(AI.sud[k].f)+'</p>'+btn('y8sk','Himoyachi bo‘laman','yl',' data-k="'+k+'" data-s="advokat"')+btn('y8sk','Ayblovchi bo‘laman','wh',' data-k="'+k+'" data-s="prokuror"'))).join(''))};
+A.y8sk=e=>{SUD={k:e.dataset.k,side:e.dataset.s,fresh:1};set(card(E(AI.sud[SUD.k].f))+'<div id="y8sl" aria-live="polite"></div><textarea class="in" id="y8st" rows="4" maxlength="800" placeholder="Nutqingiz"></textarea>'+btn('y8ss','So‘z berish'))};
+A.y8ss=e=>busy(e,async()=>{const t=q$('#y8st'),L=q$('#y8sl');if(!t||!L)return;const text=t.value;e.textContent='Zal tinglamoqda…';const r=await call('y8.sud',{k:SUD.k,side:SUD.side,text,new:SUD.fresh},60000);e.textContent='So‘z berish';if(bad(r))return;SUD.fresh=0;
+ L.insertAdjacentHTML('beforeend','<div class="cd y8me">'+E(text)+'</div>'+card(E(r.javob)+note(r.turn+'/'+r.max))+(r.done?card('<div class="y8big">'+r.ball+'/100</div><p>'+E(r.xulosa)+'</p>'):''));t.value='';if(r.done){t.remove();e.remove()}});
+
+const SR=W.SpeechRecognition||W.webkitSpeechRecognition;
+const voice=()=>(W.speechSynthesis?speechSynthesis.getVoices():[]).find(v=>/^uz/i.test(v.lang));
+A.y8ustoz=async()=>{if(await ai('Ovozli ustoz'))set(aiHead()+'<textarea class="in" id="y8uq" rows="3" maxlength="500" placeholder="Savolingiz"></textarea>'+(SR?btn('y8mic','🎙 Ovoz bilan aytish','wh'):note('Bu qurilmada ovozli yozish yo‘q — matn bilan yozing.'))+btn('y8ua','So‘rash')+'<div id="y8ur" aria-live="polite"></div>')};
+A.y8mic=e=>{try{const r=new SR();r.lang='uz-UZ';r.onresult=x=>{const t=q$('#y8uq');if(t)t.value=x.results[0][0].transcript};r.onerror=()=>toast('Mikrofon ishlamadi — matn bilan yozing.');r.onend=()=>{e.textContent='🎙 Ovoz bilan aytish'};r.start();e.textContent='Tinglayapman…'}catch(x){toast('Mikrofon ishlamadi — matn bilan yozing.')}};
+let SAY='';
+A.y8ua=e=>busy(e,async()=>{const t=q$('#y8uq');e.textContent='O‘ylayapti…';const r=await call('y8.ustoz',{q:t?t.value:''},60000);e.textContent='So‘rash';if(bad(r))return;SAY=r.javob;const o=q$('#y8ur');if(o){o.innerHTML=card('<p>'+E(SAY)+'</p>'+(voice()?btn('y8say','🔊 Eshitish','wh'):''));if(voice())A.y8say()}});
+A.y8say=()=>{const v=voice();if(!v)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(SAY);u.voice=v;u.lang=v.lang;speechSynthesis.speak(u)};
+})();

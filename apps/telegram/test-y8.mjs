@@ -1,0 +1,43 @@
+// m6y.js tutun testi: soxta W.m6k bilan 8 ta ekran ochiladi, server javobi shakli bilan HTML yig'iladi (brauzersiz).
+import fs from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+
+const otm = { tdyu: 'TDYU' };
+const R = {
+  'y8.kz.get': { ok: 1, day: 'd', sec: 60, el: -1, done: false, q: { t: 'Kazus?', o: ['A', 'B'] } },
+  'y8.kz.start': { ok: 1, sec: 60, el: 0, done: false, q: { t: 'Kazus?', o: ['A', 'B'] } },
+  'y8.kz.ans': { ok: 1, day: 'd', done: true, pick: 1, right: 0, good: 0, s: 9, n: 10, okN: 4, q: { t: 'Kazus?', o: ['A', 'B'] } },
+  'y8.prog': { ok: 1, n: 120, right: 90, best: 70, min: 50, f: { pct: 73, lv: 'A' } },
+  'y8.pas': { ok: 1, id: 'a'.repeat(20), name: '<b>Ali', rank: 'Kumush', sc: { score: 2100 }, st: { streak: 4 }, badges: ['x'], best: 70, otm: 'TDYU' },
+  'y8.liga': { ok: 1, my: 'tdyu', otm, rows: [{ name: 'TDYU', n: 3, xp: 240 }] },
+  'y8.qonun': { ok: 1, admin: 1, list: [{ id: 'q', t: 'O‘zgarish', d: 'D', url: 'https://lex.uz/x', qs: [{ q: 'S?', o: ['a', 'b'], c: 0 }] }] },
+  'y8.ai.info': { ok: 1, on: 1, left: 1, hujjat: { ariza: { t: 'Ariza', v: 'V' } }, sud: { ogirlik: { t: 'Telefon', f: 'F' } } },
+};
+let html = '';
+const el = { set innerHTML(v) { html = v; }, textContent: '' };
+const A = {};
+const window = {
+  m6k: {
+    E: s => String(s ?? '').replace(/[&<>"]/g, c => '&#' + c.charCodeAt(0) + ';'),
+    ic: () => '', toast: t => assert.fail('toast: ' + t), over: (_t, h) => { html = h; }, closeOver() {},
+    call: async a => R[a] || { err: 'x' }, busy: async (_e, f) => f(), errT: r => r.err, share() {}, botU: () => 'https://t.me/bot',
+    paySheet() {}, qrSvg: () => '<svg></svg>', R: () => ({ querySelector: () => el }), A,
+  },
+};
+vm.runInNewContext(fs.readFileSync(new URL('./src/m6y.js', import.meta.url), 'utf8'), { window, document: {}, setInterval: () => 0, clearInterval() {} });
+assert.equal((window.m6yGrid().match(/data-a="y8/g) || []).length, 8);
+const want = { y8kz: 'Boshlash', y8prog: '73% · A', y8pas: '&#60;b&#62;Ali', y8liga: '240 XP', y8qonun: 'O‘zgarish', y8huj: 'Ariza', y8sud: 'Himoyachi', y8ustoz: 'Savolingiz' };
+for (const [a, w] of Object.entries(want)) {
+  html = '';
+  await A[a]();
+  assert.ok(html.includes(w), a + ': ' + html.slice(0, 200));
+}
+const btn = d => ({ dataset: d, textContent: '' });
+await A.y8kzgo(btn({}));
+assert.ok(html.includes('data-a="y8kza"'));
+await A.y8kza(btn({ i: '1' }));
+assert.ok(html.includes('Natijani ulashish'));
+A.y8qopen(btn({ i: '0' }));
+assert.ok(html.includes('lex.uz'));
+console.log('✅ m6y: 8 ekran ochildi, kazus oqimi va qonun yozuvi chizildi');

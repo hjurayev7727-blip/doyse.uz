@@ -33,6 +33,7 @@ import { PUBLIC_SAYT4, ADMIN_SAYT4, rl } from './sayt4.mjs';
 import { PUBLIC_OYIN3 } from './oyin3.mjs';
 import { PUBLIC_SERT, ADMIN_SERT } from './sert.mjs'; // 24.11 APL-0010: huquq milliy sertifikati — 40 qonun testlari va o'yinlari (D1)
 import { PUBLIC_KAZUS } from './kazus.mjs';
+import { PUBLIC_Y8 } from './y8.mjs'; // 25.11: 8 ta yangi imkoniyat
 import { PUBLIC_ONBOARD } from './onboard.mjs';
 import { PUBLIC_ARIZA } from './ariza.mjs';
 import { PUBLIC_SINF, ADMIN_SINF } from './sinf.mjs';
@@ -132,6 +133,7 @@ const PUBLIC = {
   ...PUBLIC_USTPUL,
   ...PUBLIC_VIDEO,
   ...PUBLIC_M6,
+  ...PUBLIC_Y8,
   ...PUBLIC_AP,
   ...PUBLIC_SERT,
 };
@@ -240,6 +242,13 @@ const KO_BLOCK = new Set([
   'm6.sud.join',
   'm6.ml.save',
   'm6.sinov.done',
+  'y8.kz.start',
+  'y8.kz.ans',
+  'y8.liga.set',
+  'y8.qonun.add',
+  'y8.hujjat',
+  'y8.sud',
+  'y8.ustoz',
 ]);
 // 16-poll (11): sayt amallariga IP bo'yicha limit — izolyat xotirasida (D1 ga yozuvsiz); kirish/token amallari qattiqroq
 function ipSlow(a, ip) {

@@ -189,6 +189,17 @@ function mockAnswer(user, schema) {
       },
       usage: { input_tokens: 2500, output_tokens: 500 },
     };
+  if (schema.properties.javob || schema.properties.tavsiya)
+    return {
+      data: {
+        javob: 'Lokal sinov javobi (AI chaqirilmadi).',
+        ball: 70,
+        xulosa: 'Lokal sinov xulosasi.',
+        xato: ['Namuna kamchilik.'],
+        tavsiya: 'Namuna tavsiya.',
+      },
+      usage: { input_tokens: 800, output_tokens: 300 },
+    };
   const verify = !!schema.properties.checks;
   const data = verify
     ? {
