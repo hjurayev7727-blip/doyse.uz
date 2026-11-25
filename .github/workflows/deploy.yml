@@ -1,5 +1,7 @@
 name: deploy
-# 25.11 (egasi): «git push = prod». main ga push → testlar → doyse.uz (Worker + sayt) va mini.doyse.uz avtomatik chiqadi.
+# 25.11 (egasi): «git push = prod». main ga push → testlar → doyse.uz (Worker + sayt), mini.doyse.uz,
+# admin.doyse.uz va huquq.doyse.uz (A+, ikkalasi faqat o'z kodi o'zgarganda) avtomatik chiqadi.
+# main ga commit o'zi push bo'ladi: scripts/avto-push.sh (.git/hooks post-commit, post-merge).
 # Terminalda «ha/yo'q» va wrangler login yo'q. Push qilish — egasining tasdig'i (push faqat egasi).
 # Ichida o'sha skriptlar yuradi (main, toza papka, unit darvoza, Worker hajmi, maxfiy fayl, D1 zaxira) — tekshiruvlar o'zgarmagan.
 # Bir martalik sozlash: sh scripts/github-sirlar.sh (Cloudflare tokeni va Access qiymatlarini GitHub secrets ga qo'yadi).
@@ -49,3 +51,29 @@ jobs:
           if-no-files-found: ignore
       - name: mini.doyse.uz — Mini App
         run: sh scripts/deploy-mini.sh sinov && sh scripts/deploy-mini.sh prod
+      # admin va A+ og'ir build — faqat o'z kodi (yoki shu workflow) o'zgarganda chiqadi
+      - name: Admin va A+ o'zgarganmi
+        id: ozg
+        env:
+          B: ${{ github.event.before }}
+        run: |
+          o() { [ -z "$B" ] || ! git cat-file -e "$B^{commit}" 2>/dev/null || ! git diff --quiet "$B" HEAD -- .github/workflows/deploy.yml packages package.json package-lock.json "$@"; }
+          if o apps/admin scripts/deploy-admin.sh; then echo admin=1 >> "$GITHUB_OUTPUT"; fi
+          if o apps/aplus scripts/deploy-aplus.sh; then echo aplus=1 >> "$GITHUB_OUTPUT"; fi
+      # gitda yo'q fayllar secrets dan (scripts/github-sirlar.sh qo'yadi)
+      - name: Sozlama fayllari
+        if: steps.ozg.outputs.admin || steps.ozg.outputs.aplus
+        env:
+          SINOV_ENV: ${{ secrets.SINOV_ENV }}
+          ENV_APLUS: ${{ secrets.ENV_APLUS }}
+        run: |
+          [ -n "$SINOV_ENV" ] && [ -n "$ENV_APLUS" ] || { echo "❌ SINOV_ENV / ENV_APLUS secret yo'q — sh scripts/github-sirlar.sh"; exit 1; }
+          printf '%s\n' "$SINOV_ENV" > scripts/sinov.env
+          printf '%s\n' "$ENV_APLUS" > scripts/.env.aplus
+      # 25.11 (egasi): sinov bosqichi majburiy emas — skriptlarning «avval sinov» tekshiruvi shu commit bilan qondiriladi
+      - name: admin.doyse.uz — admin paneli
+        if: steps.ozg.outputs.admin
+        run: git tag -f admin-sinov HEAD && sh scripts/deploy-admin.sh prod
+      - name: huquq.doyse.uz — A+
+        if: steps.ozg.outputs.aplus
+        run: git tag -f aplus-sinov HEAD && sh scripts/deploy-aplus.sh prod

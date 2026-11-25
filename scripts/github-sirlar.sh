@@ -10,6 +10,10 @@ T="$HOME/.config/doyse/cf_token"
 [ -f "$T" ] || { echo "❌ $T yo'q — Cloudflare tokenini avval: sh scripts/cf-token-qosh.sh"; exit 1; }
 tr -d ' \r\n' < "$T" | gh secret set CLOUDFLARE_API_TOKEN
 echo "✅ CLOUDFLARE_API_TOKEN"
+# admin va A+ deploy uchun butun fayllar (gitda yo'q): CI ularni qayta yozadi
+for f in sinov.env:SINOV_ENV .env.aplus:ENV_APLUS; do
+  if [ -f "scripts/${f%%:*}" ]; then gh secret set "${f#*:}" < "scripts/${f%%:*}"; echo "✅ ${f#*:}"; else echo "— scripts/${f%%:*} yo'q (admin/A+ avtomatik chiqmaydi)"; fi
+done
 if [ -f scripts/sinov.env ]; then
   . scripts/sinov.env
   for k in ACCESS_TEAM_DOMAIN PROD_ACCESS_AUD PROD_ADMIN_EMAILS; do
