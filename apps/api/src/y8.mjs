@@ -90,7 +90,7 @@ export function qonunClean(b) {
   return { t, d, url, qs };
 }
 
-// ---------- 6–8. AI (hujjat trenajyori, sud zali, ustoz) ----------
+// ---------- 6–7. AI (hujjat trenajyori, sud zali). 8-«Ovozli ustoz» — saytdagi AI ustoz (web.ai.ask, sayt4.mjs) ----------
 // 25.11 (egasi): Premium/VIP, bepulga kuniga 1 sinov; umumiy oylik byudjet aib_<oy>.
 export const AI_DAY = { free: 1, pro: 10, vip: 30 };
 const aiOn = env =>
@@ -352,24 +352,6 @@ export const PUBLIC_Y8 = {
       done: Z.done,
       ...(last ? { ball: ball(r.data.ball), xulosa: str(r.data.xulosa, 500) } : {}),
     };
-  },
-  // Ovozli ustoz: ovoz mijozda (mikrofon / o'qib berish), serverga faqat matn keladi
-  async 'y8.ustoz'(S, b) {
-    const w = await who(S, b);
-    if (!w) return { err: 'auth' };
-    const q = clean(b.q).slice(0, 500);
-    if (q.length < 3) return fail('short');
-    const r = await aiRun(
-      S,
-      w,
-      'Siz DOYSE huquq ustozisiz. O‘zbek tilida (lotin) og‘zaki nutqqa mos 3–5 sodda gapda javob bering: belgilar, ro‘yxat va qisqartmalarsiz. Modda raqamiga ishonchingiz komil bo‘lmasa aytmang. Huquqqa aloqasiz savolga: faqat huquq bo‘yicha yordam berasiz deng. Bu yuridik maslahat emas.',
-      'Savol: ' + q,
-      OBJ({ javob: STR }),
-      CHEAP,
-    );
-    if (r.err) return fail(r.err);
-    const a = str(r.data.javob, 900);
-    return a ? { ok: 1, javob: a } : fail('ai');
   },
 };
 

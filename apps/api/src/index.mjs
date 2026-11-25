@@ -248,7 +248,6 @@ const KO_BLOCK = new Set([
   'y8.qonun.add',
   'y8.hujjat',
   'y8.sud',
-  'y8.ustoz',
 ]);
 // 16-poll (11): sayt amallariga IP bo'yicha limit — izolyat xotirasida (D1 ga yozuvsiz); kirish/token amallari qattiqroq
 function ipSlow(a, ip) {

@@ -27,7 +27,8 @@ const window = {
 };
 vm.runInNewContext(fs.readFileSync(new URL('./src/m6y.js', import.meta.url), 'utf8'), { window, document: {}, setInterval: () => 0, clearInterval() {} });
 assert.equal((window.m6yGrid().match(/data-a="y8/g) || []).length, 8);
-const want = { y8kz: 'Boshlash', y8prog: '73% · A', y8pas: '&#60;b&#62;Ali', y8liga: '240 XP', y8qonun: 'O‘zgarish', y8huj: 'Ariza', y8sud: 'Himoyachi', y8ustoz: 'Savolingiz' };
+const want = { y8kz: 'Boshlash', y8prog: '73% · A', y8pas: '&#60;b&#62;Ali', y8liga: '240 XP', y8qonun: 'O‘zgarish', y8huj: 'Ariza', y8sud: 'Himoyachi', y8ustoz: 'Men AI ustozman' };
+R['web.ai.ask'] = { ok: 1, answer: 'Sinov javobi', m: 'JK 37-modda', next: '', left: 9 };
 for (const [a, w] of Object.entries(want)) {
   html = '';
   await A[a]();
@@ -40,4 +41,6 @@ await A.y8kza(btn({ i: '1' }));
 assert.ok(html.includes('Natijani ulashish'));
 A.y8qopen(btn({ i: '0' }));
 assert.ok(html.includes('lex.uz'));
+await A.y8ex(btn({ i: '0' }));
+assert.ok(html.includes('Sinov javobi') && html.includes('JK 37-modda'), html.slice(0, 200));
 console.log('✅ m6y: 8 ekran ochildi, kazus oqimi va qonun yozuvi chizildi');

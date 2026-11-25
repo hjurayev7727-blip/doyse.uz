@@ -13,7 +13,7 @@ const card=h=>'<div class="cd">'+h+'</div>';
 const note=t=>'<span class="sm">'+t+'</span>';
 const load=async(title,a,o)=>{open(title,'<div class="skel" aria-hidden="true"></div>');const r=await call(a,o||{},12000);if(bad(r)){closeOver('y8');return null}return q$('#k-y8')?r:null};
 
-const LIST=[['y8kz','clock','Kunlik kazus','60 soniya'],['y8prog','target','Ball prognozi','Hozir topshirsangiz'],['y8pas','medal','Yurist pasporti','Ulashing'],['y8liga','trophy','OTM ligasi','Haftalik'],['y8qonun','news','Qonun o‘zgardi','3 savol'],['y8huj','book','Hujjat trenajyori','AI'],['y8sud','scale','AI sud zali','AI'],['y8ustoz','bolt','Ovozli ustoz','AI']];
+const LIST=[['y8kz','clock','Kunlik kazus','60 soniya'],['y8prog','target','Ball prognozi','Hozir topshirsangiz'],['y8pas','medal','Yurist pasporti','Ulashing'],['y8liga','trophy','OTM ligasi','Haftalik'],['y8qonun','news','Qonun o‘zgardi','3 savol'],['y8huj','book','Hujjat trenajyori','AI'],['y8sud','scale','AI sud zali','AI'],['y8ustoz','bulb','AI ustoz','Suhbat, ovoz']];
 const tile=x=>'<button type="button" class="cd y8t" data-a="'+x[0]+'">'+ic(x[1])+'<b>'+x[2]+'</b><span class="sm">'+x[3]+'</span></button>';
 W.m6yGrid=()=>'<div class="h2">Yangi imkoniyatlar</div><div class="two">'+LIST.map(tile).join('')+'</div>';
 W.m6yHome=()=>'<button type="button" class="cd y8t" data-a="y8kz">'+ic('clock')+'<b>Kunlik kazus · 60 soniya</b><span class="sm">Hammaga bitta kazus — bugun yeching va natijani ulashing</span></button>';
@@ -82,11 +82,26 @@ A.y8sk=e=>{SUD={k:e.dataset.k,side:e.dataset.s,fresh:1};set(card(E(AI.sud[SUD.k]
 A.y8ss=e=>busy(e,async()=>{const t=q$('#y8st'),L=q$('#y8sl');if(!t||!L)return;const text=t.value;e.textContent='Zal tinglamoqda…';const r=await call('y8.sud',{k:SUD.k,side:SUD.side,text,new:SUD.fresh},60000);e.textContent='So‘z berish';if(bad(r))return;SUD.fresh=0;
  L.insertAdjacentHTML('beforeend','<div class="cd y8me">'+E(text)+'</div>'+card(E(r.javob)+note(r.turn+'/'+r.max))+(r.done?card('<div class="y8big">'+r.ball+'/100</div><p>'+E(r.xulosa)+'</p>'):''));t.value='';if(r.done){t.remove();e.remove()}});
 
+/* 8. AI ustoz — saytdagi suhbat (web.ai.ask, gai.js bilan bir xil: tarix, manba, keyingi savol) + ovoz */
 const SR=W.SpeechRecognition||W.webkitSpeechRecognition;
 const voice=()=>(W.speechSynthesis?speechSynthesis.getVoices():[]).find(v=>/^uz/i.test(v.lang));
-A.y8ustoz=async()=>{if(await ai('Ovozli ustoz'))set(aiHead()+'<textarea class="in" id="y8uq" rows="3" maxlength="500" placeholder="Savolingiz"></textarea>'+(SR?btn('y8mic','🎙 Ovoz bilan aytish','wh'):note('Bu qurilmada ovozli yozish yo‘q — matn bilan yozing.'))+btn('y8ua','So‘rash')+'<div id="y8ur" aria-live="polite"></div>')};
+const EX=['Zaruriy mudofaa chegarasi qayerda tugaydi?','Mehnat shartnomasini bekor qilish tartibi qanday?','Jinoyat va ma’muriy huquqbuzarlik farqi nima?'];
+const UERR={limit:'Bugungi savollar tugadi. Ertaga davom ettiramiz.',off:'AI ustoz tez orada ishga tushadi.',slow:'Birozdan keyin yozing.',q:'Savolni to‘liqroq yozing.',refusal:'Bu savolga javob bera olmayman.',budget:'AI oylik byudjeti tugadi.'};
+const CH=[];let left=null;
+function chat(){const o=q$('#y8cl');if(!o)return;
+ o.innerHTML=(CH.length?'':card('<p>Salom! Men AI ustozman — savolingizni yozing.</p>')+EX.map((x,i)=>btn('y8ex',E(x),'wh',' data-i="'+i+'"')).join(''))+
+  CH.map(m=>'<div class="cd'+(m.r==='u'?' y8me':'')+'"><p>'+E(m.t)+'</p>'+(m.m?note('Manba: '+E(m.m)):'')+(m.x?'<p><em>'+E(m.x)+'</em></p>':'')+'</div>').join('')+
+  (voice()&&CH.length&&CH[CH.length-1].r==='a'?btn('y8say','🔊 Eshitish','wh'):'');
+ const n=q$('#y8cn');if(n)n.textContent=left==null?'Kuniga 10 ta savol. AI xato qilishi mumkin.':'Bugun qolgan: '+left}
+async function ask(q){q=String(q||'').trim();if(q.length<3)return toast(UERR.q);
+ const h=CH.filter(x=>!x.err).slice(-8).map(x=>({r:x.r,t:x.t}));CH.push({r:'u',t:q.slice(0,500)});chat();
+ const r=await call('web.ai.ask',{q,h},60000);
+ if(r&&r.ok){CH.push({r:'a',t:r.answer,m:r.m||'',x:r.next||''});if(r.left!=null)left=r.left}else CH.push({r:'a',t:UERR[r&&(r.e||r.err)]||'AI hozir band. Birozdan keyin urinib ko‘ring.',err:1});chat()}
+A.y8ustoz=()=>{open('AI ustoz','<span class="sm" id="y8cn"></span><div id="y8cl" class="y8" aria-live="polite"></div><textarea class="in" id="y8uq" rows="2" maxlength="500" placeholder="Savolingiz"></textarea>'+(SR?btn('y8mic','🎙 Ovoz bilan aytish','wh'):'')+btn('y8ua','So‘rash'));chat()};
 A.y8mic=e=>{try{const r=new SR();r.lang='uz-UZ';r.onresult=x=>{const t=q$('#y8uq');if(t)t.value=x.results[0][0].transcript};r.onerror=()=>toast('Mikrofon ishlamadi — matn bilan yozing.');r.onend=()=>{e.textContent='🎙 Ovoz bilan aytish'};r.start();e.textContent='Tinglayapman…'}catch(x){toast('Mikrofon ishlamadi — matn bilan yozing.')}};
-let SAY='';
-A.y8ua=e=>busy(e,async()=>{const t=q$('#y8uq');e.textContent='O‘ylayapti…';const r=await call('y8.ustoz',{q:t?t.value:''},60000);e.textContent='So‘rash';if(bad(r))return;SAY=r.javob;const o=q$('#y8ur');if(o){o.innerHTML=card('<p>'+E(SAY)+'</p>'+(voice()?btn('y8say','🔊 Eshitish','wh'):''));if(voice())A.y8say()}});
-A.y8say=()=>{const v=voice();if(!v)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(SAY);u.voice=v;u.lang=v.lang;speechSynthesis.speak(u)};
+A.y8ua=e=>busy(e,async()=>{const t=q$('#y8uq'),q=t?t.value:'';if(t&&q.trim().length>2)t.value='';await ask(q)});
+A.y8ex=e=>busy(e,()=>ask(EX[+e.dataset.i]));
+A.y8say=()=>{const v=voice(),m=CH[CH.length-1];if(!v||!m)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(m.t);u.voice=v;u.lang=v.lang;speechSynthesis.speak(u)};
+// Boshdagi asosiy qator (sayt kabi, 21.11: AI ustoz salomdan keyin)
+W.m6yAI=()=>'<button type="button" class="cd y8t" data-a="y8ustoz">'+ic('bulb')+'<b>AI ustoz</b><span class="sm">Huquqdan savolingizni yozing yoki ayting</span></button>';
 })();

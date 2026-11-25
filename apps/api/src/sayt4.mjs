@@ -1,6 +1,8 @@
 // doyse.uz — admin bo'limi (#/admin) va AI bilan o'yin yaratish (QARORLAR-SAYT-v2 128–137).
 // kv: ugrep_<id> — shikoyatlar; aib_<YYYY-MM> — AI xarajati {usd, n}; aibn_<YYYY-MM> — byudjet tugagani haqida xabar yuborildi;
 //     aiq_<tg>_<kun> — foydalanuvchining kunlik AI so'rovlari.
+import { tgOf } from './hamyon.mjs';
+import { whoAuth } from './premium.mjs';
 import Anthropic from '@anthropic-ai/sdk';
 import { who, oyinGet, oyinList, topics } from './sayt.mjs';
 import { getUser } from './tg.mjs';
@@ -373,8 +375,15 @@ export const PUBLIC_SAYT4 = {
     if (env.AI_ON !== '1' || !env.ANTHROPIC_API_KEY) return { err: 'off' };
     const q = str(b.q, 500);
     if (q.length < 3) return { err: 'q' };
-    const s = b.token ? await who(S, b.token) : null,
-      day = new Date().toISOString().slice(0, 10);
+    let s = b.token ? await who(S, b.token) : null;
+    // 26.11: Mini App ham shu AI ustozni ishlatadi (stok); hisob va limit saytniki bilan bitta (tg bo'yicha)
+    if (!s && b.stok) {
+      const w = await whoAuth(S, b),
+        tg = w && (w.tg || (await tgOf(S, w.pk)));
+      if (!tg) return { err: 'auth' };
+      s = { tg };
+    }
+    const day = new Date().toISOString().slice(0, 10);
     let key, max;
     if (s) {
       key = 'gaiu_' + day + '_' + s.tg;

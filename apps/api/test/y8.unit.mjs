@@ -120,7 +120,7 @@ const text = 'Sudga da’vo arizasi. '.repeat(10);
 const h1 = await call('y8.hujjat', { stok: F.stok, k: 'ariza', text });
 ok(h1.ok && h1.ball === 70, 'hujjat: mock baho ' + JSON.stringify(h1));
 await new Promise(z => setTimeout(z, 3100));
-ok((await call('y8.ustoz', { stok: F.stok, q: 'Da’vo muddati nima?' })).err === 'pro', 'AI: bepul 2-sinov — pro');
+ok((await call('y8.hujjat', { stok: F.stok, k: 'ariza', text })).err === 'pro', 'AI: bepul 2-sinov — pro');
 const s1 = await call('y8.sud', {
   stok: A.stok,
   k: 'ogirlik',
@@ -132,7 +132,23 @@ await new Promise(z => setTimeout(z, 3100));
 const s2 = await call('y8.sud', { stok: A.stok, k: 'ogirlik', text: 'Zo‘rlik ishlatilmagan, buni isbotlang.' });
 ok(s2.ok && s2.turn === 2, 'sud: 2-yurish kunlik sinovni yemaydi ' + JSON.stringify(s2));
 ENV.AI_ON = '0';
-ok((await call('y8.ustoz', { stok: A.stok, q: 'Savol bor' })).err === 'off', 'AI o‘chiq — off');
+ok((await call('y8.hujjat', { stok: A.stok, k: 'ariza', text })).err === 'off', 'AI o‘chiq — off');
+
+// saytdagi AI ustoz Mini App'dan (stok): auth o'tadi (o'chiq/kalitsiz — off), soxta stok — auth
+ENV.AI_ON = '1';
+ENV.ANTHROPIC_API_KEY = 'x';
+const { PUBLIC_SAYT4 } = await import('../src/sayt4.mjs').then(m => ({
+  PUBLIC_SAYT4: Object.values(m).find(v => v?.['web.ai.ask']),
+}));
+ok(
+  (await PUBLIC_SAYT4['web.ai.ask'](mkS(), { stok: 'z'.repeat(32), q: 'Savol bor' })).err === 'auth',
+  'AI ustoz: soxta stok — auth',
+);
+put('aib_' + new Date().toISOString().slice(0, 7), { usd: 99, n: 1 });
+ok(
+  (await PUBLIC_SAYT4['web.ai.ask'](mkS(), { stok: F.stok, q: 'Savol bor' })).err === 'budget',
+  'AI ustoz: stok bilan kirdi (byudjetgacha yetdi)',
+);
 
 console.log(bad.length ? 'YIQILDI:\n - ' + bad.join('\n - ') : `y8.unit: ${pass}/${pass} OK`);
 process.exit(bad.length ? 1 : 0);
