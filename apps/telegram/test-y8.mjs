@@ -22,7 +22,7 @@ const window = {
     E: s => String(s ?? '').replace(/[&<>"]/g, c => '&#' + c.charCodeAt(0) + ';'),
     ic: () => '', toast: t => assert.fail('toast: ' + t), over: (_t, h) => { html = h; }, closeOver() {},
     call: async a => R[a] || { err: 'x' }, busy: async (_e, f) => f(), errT: r => r.err, share() {}, botU: () => 'https://t.me/bot',
-    paySheet() {}, qrSvg: () => '<svg></svg>', R: () => ({ querySelector: () => el }), A,
+    paySheet() {}, qrSvg: () => '<svg></svg>', R: () => ({ querySelector: s => (s === '.y4stage' ? null : el) }), A,
   },
 };
 vm.runInNewContext(fs.readFileSync(new URL('./src/m6y.js', import.meta.url), 'utf8'), { window, document: {}, setInterval: () => 0, clearInterval() {} });
@@ -46,7 +46,7 @@ assert.ok(html.includes('Sinov javobi') && html.includes('JK 37-modda'), html.sl
 R['y9.shop'] = { ok: 1, yb: 30, admin: 1, items: [{ id: 'g', n: 'iPhone 18', d: '', p: 0, q: 0, grand: 1 }, { id: 'k', n: 'Kitob', d: 'd', p: 20, q: 1 }], orders: [{ id: 'o', item: 'Kitob', st: 'new', name: 'Ali' }], season: { name: 'Bahor', until: 2e12, top: [{ name: 'Ali', yb: 30, me: 1 }] } };
 R['y9.chat'] = { ok: 1, admin: 0, list: [{ id: 'm', n: 'Bek', t: '<img>', me: 0 }] };
 await A.y9shop();
-assert.ok(html.includes('iPhone 18') && html.includes('20 ball') && html.includes('Topshirildi'));
+assert.ok(html.includes('iPhone 18') && html.includes('20 ball') && html.includes('Topshirildi') && html.includes('y4pod'));
 A.y9admin();
 assert.ok(html.includes('y9kz'));
 await A.y9gift();
