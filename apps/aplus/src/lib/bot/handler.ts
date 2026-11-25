@@ -114,6 +114,8 @@ export type BotDeps = {
   contestCard(telegramId: number): Promise<CardInfo | null>;
   /** Yordam: AI yordamchi, operatorga yozish va operator javobi (lib/support-server.ts) */
   support?: SupportDeps;
+  /** GIPER 21:00 qog'oz testi: «G-NN …» javoblarini baholaydi (lib/giper-server.ts); null — GIPER matni emas */
+  giper?: (user: TgUser, text: string) => Promise<string | null>;
   /** Kitob buyurtmasi (lib/book-server.ts) */
   book?: {
     /** Payme buyurtmasi; Premium + elektron — PDF darhol yuboriladi (free); off — Payme o'chiq yoki xato */
@@ -683,6 +685,13 @@ export async function handleUpdate(u: Update, d: BotDeps): Promise<void> {
     return;
   }
   if (!m.text) return;
+  if (d.giper) {
+    const g = await d.giper(m.from, m.text);
+    if (g) {
+      await d.api.sendMessage(chat, g);
+      return;
+    }
+  }
   // Bosma kitob to'langan, manzil kutilmoqda — shu matn manzil sifatida operatorga
   if (d.book && !m.text.startsWith("/") && (await d.book.shipInfo(m.from, m.text).catch(() => false))) {
     await d.api.sendMessage(chat, "✅ <b>Ma’lumotlaringiz qabul qilindi.</b>\n\nOperator yetkazish narxi va muddatini shu chatda aytadi. Rahmat!");
