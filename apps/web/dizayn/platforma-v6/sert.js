@@ -206,7 +206,13 @@
     return pg10('sx', top, body);
   }
 
+  // 25.11 (egasi): sert_* jadvallari va savol banki prod D1 da yo'q — chiqquncha yopiq (Mini App: SERT=false). Ochish: true.
+  const SERT_OCHIQ = false;
   V.milliy = h => {
+    if (!SERT_OCHIQ) {
+      setTimeout(() => location.replace('#/abituriyent'), 0);
+      return ld10('Milliy sertifikat');
+    }
     const sub = h?.[1] || '';
     if (sub === 'test' && SX.run) return testView();
     if (sub === 'natija' && SX.res) return natija();
