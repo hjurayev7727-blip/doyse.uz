@@ -1,8 +1,8 @@
 name: tekshiruv
+# main ga push da alohida yurmaydi: deploy.yml uni chaqiradi va o'tmasa prod chiqmaydi (25.11, DOY-0027)
 on:
-  push:
-    branches: [main]
   pull_request:
+  workflow_call:
 jobs:
   build-test:
     runs-on: ubuntu-latest
