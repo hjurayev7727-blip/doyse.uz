@@ -170,7 +170,7 @@ ENV.AI_ON = '1';
 await call('y8.kz.start', { stok: U.stok });
 const kzq = JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('y8kzq_' + day).v);
 await Promise.all([1, 2].map(() => call('y8.kz.ans', { stok: U.stok, c: kzq.c })));
-let v9 = await c9('y9.shop', { stok: U.stok });
+const v9 = await c9('y9.shop', { stok: U.stok });
 ok(
   v9.yb === b0 + 20 &&
     v9.season.mine === 20 &&
@@ -292,6 +292,24 @@ ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
   ok(sv.ok && sv.id, 'yarat: saqlandi ' + JSON.stringify(sv));
   const mine = await P3['web.ug.mine'](mkS(), { stok: G.stok });
   ok(mine.ok && mine.list.length === 1, 'yarat: mening o‘yinlarim');
+  // 26.11: Mini App (stok) — statistika va jonli o'yin xosti
+  const st = await P3['web.ug.stats'](mkS(), { stok: G.stok, id: sv.id });
+  ok(st.ok && Array.isArray(st.rows), 'yarat: statistika stok bilan ' + JSON.stringify(st).slice(0, 80));
+  ok((await P3['web.ug.stats'](mkS(), { stok: F.stok, id: sv.id })).err === 'own', 'yarat: statistika faqat muallifga');
+  const lv = await P3['web.live.new'](mkS(), { stok: G.stok, gid: 'u-' + sv.id });
+  ok(lv.ok && /^\d{6}$/.test(lv.code), 'jonli: Mini App xona ochdi ' + JSON.stringify(lv));
+  const j = await P3['live.join'](mkS(), { stok: F.stok, code: lv.code });
+  ok(j.ok && j.pid, 'jonli: talaba qo‘shildi ' + JSON.stringify(j));
+  ok(
+    (await P3['web.live.next'](mkS(), { stok: F.stok, code: lv.code })).err === 'own',
+    'jonli: talaba boshqara olmaydi',
+  );
+  ok((await P3['web.live.next'](mkS(), { stok: G.stok, code: lv.code })).ph === 'q', 'jonli: xost boshladi');
+  const hs = await P3['live.state'](mkS(), { stok: G.stok, code: lv.code, host: 1 });
+  ok(hs.ok && hs.ph === 'q' && hs.board?.length === 1, 'jonli: xost holati va jadval');
+  const ps = await P3['live.state'](mkS(), { stok: F.stok, code: lv.code, pid: j.pid, host: 1 });
+  ok(ps.ok && !ps.board, 'jonli: talaba host=1 bilan jadvalni ko‘rmaydi');
+  ok((await P3['live.ans'](mkS(), { code: lv.code, pid: j.pid, j: 0 })).ok, 'jonli: javob qabul qilindi');
   ok(
     (await P4['web.ug.ai'](mkS(), { stok: 'z'.repeat(32), type: 'quiz', topic: 'xxxxxxxxxx' })).err === 'auth',
     'yarat: soxta stok — auth',

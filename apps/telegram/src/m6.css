@@ -918,3 +918,8 @@ html:not(.m6on) body::before{display:none}
 /* 26.11 (Telegram Web sinovi): yangi oynalar uzun bo'lsa pastga surilmasdi — «Saqlash» ko'rinmasdi */
 .ov>.y8{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}
 .y9gp{display:block;width:112px;height:112px;margin:6px auto 0;border-radius:20px}
+/* 26.11: o'yin statistikasi va jonli o'yin (m6y.js y11*) */
+.y11kpi{display:grid;grid-template-columns:1fr 1fr;gap:8px}.y11kpi .cd{text-align:center;padding:12px}.y11kpi b{display:block;font-family:var(--f-d);font-size:1.5rem}
+.y11code{font-size:2.75rem;letter-spacing:.12em;text-align:center}
+.y11qr{display:flex;justify-content:center;margin:8px 0}.y11qr svg{width:168px;height:168px;background:var(--k-card);padding:8px;border-radius:12px}
+.y11o{margin:8px 0 0;padding-left:22px;display:grid;gap:6px}

@@ -31,7 +31,7 @@ const window = {
     closeSheet() {}, qrSvg: () => '<svg></svg>', R: () => ({ querySelector: s => (s === '.y4stage' ? null : el) }), A,
   },
 };
-vm.runInNewContext(fs.readFileSync(new URL('./src/m6y.js', import.meta.url), 'utf8'), { window, document: { addEventListener() {} }, setInterval: () => 0, clearInterval() {} });
+vm.runInNewContext(fs.readFileSync(new URL('./src/m6y.js', import.meta.url), 'utf8'), { window, document: { addEventListener() {} }, setInterval: () => 0, clearInterval() {}, setTimeout: () => 0, clearTimeout() {} });
 assert.equal(['m6yHome', 'm6yGrid', 'm6yMashq', 'm6yProfil'].map(f => window[f]()).join('').match(/data-a="y(8|9|10)/g).length, 12);
 assert.ok(window.m6yYarat().includes('y11go') && window.m6yYarat().includes('Hamma turlar'));
 const want = { y8kz: 'Boshlash', y8prog: '73% · A', y8pas: '&#60;b&#62;Ali', y8liga: '240 XP', y8qonun: 'O‘zgarish', y8huj: 'Ariza', y8sud: 'Himoyachi', y8ustoz: 'Men AI ustozman' };
@@ -64,4 +64,30 @@ assert.ok(html.includes('&#60;img&#62;') && html.includes('Shikoyat'), html.slic
 R['y10.home'] = { ok: 1, quests: [{ id: 'ans', t: '100 savol', need: 100, have: 100, coin: 50, got: 0 }], pass: { name: 'Bahor', yb: 40, level: 1, step: 30, max: 10, free: 30, prem: 70, claimed: { f: 0, p: 0 }, premium: 0 }, goal: null };
 await A.y10home();
 assert.ok(html.includes('+50 tanga') && html.includes('1-pog') && html.includes('y10prem'), html.slice(0, 300));
+// 26.11: o'yin kartasi, statistika, jonli o'yin (ustoz va talaba)
+A.y11card(btn({ id: 'u-ab12' }));
+assert.ok(html.includes('y11stat') && html.includes('startapp=u_ab12'), html.slice(0, 200));
+R['web.ug.stats'] = { ok: 1, game: { title: 'O‘yin', p: 3, k: 0 }, rows: [{ n: 'Ali', ok: 4, nn: 8, tries: 2 }] };
+await A.y11stat(btn({ id: 'ab12' }));
+assert.ok(html.includes('50%') && html.includes('4 / 8') && html.includes('Ali'), html.slice(0, 300));
+R['web.live.new'] = { ok: 1, code: '123456' };
+R['live.state'] = { ok: 1, title: 'T', ph: 'lobby', i: -1, n: 3, board: [{ n: 'Bek', s: 0 }] };
+await A.y11live(btn({ id: 'ab12' }));
+await new Promise(z => setTimeout(z, 10));
+assert.ok(html.includes('123456') && html.includes('y11lnext') && html.includes('Bek'), html.slice(0, 300));
+R['live.state'] = { ok: 1, title: 'T', ph: 'rev', i: 0, n: 3, q: { q: 'S?', o: ['a', 'b'], c: 1 }, board: [] };
+R['web.live.next'] = { ok: 1 };
+await A.y11lnext(btn({}));
+await new Promise(z => setTimeout(z, 10));
+assert.ok(html.includes('To‘g‘ri javob: <b>b') && html.includes('Keyingi savol'), html.slice(0, 300));
+A.y11lx();
+R['live.join'] = { ok: 1, pid: 'p1' };
+R['live.state'] = { ok: 1, title: 'T', ph: 'q', i: 0, n: 3, q: { q: 'S?', o: ['a', 'b'] }, me: { s: 0, a: null } };
+window.m6yLive('lv_123456');
+await new Promise(z => setTimeout(z, 10));
+assert.ok(html.includes('data-a="y11la"'), html.slice(0, 300));
+R['live.ans'] = { ok: 1 };
+await A.y11la(btn({ k: '1' }));
+assert.ok(html.includes('Javob qabul qilindi'), html.slice(0, 300));
+A.y11lx();
 console.log('✅ m6y: ekranlar ochildi, kazus oqimi va qonun yozuvi chizildi');

@@ -202,7 +202,7 @@ W.m6yYarat=()=>{const cap='<div class="h2">Yarat <small>bilim va o‘yin generat
   '<div class="h2">Mening o‘yinlarim</div><div id="y11mine">'+mineHtml()+'</div>'};
 function mineHtml(){const L=YR.mine;if(!L)return '<div class="skel" aria-hidden="true"></div>';
  if(!L.length)return card(note('Hali o‘yin yo‘q — yuqorida birinchisini yarating.'));
- return '<ul class="y11l">'+L.slice(0,20).map(g=>'<li><span><b>'+E(g.title)+'</b><small>'+E(UGN[g.type]||g.type)+(g.p?' · '+g.p+' marta':'')+'</small></span><button type="button" class="y4price" data-a="y11play" data-id="'+E(g.id)+'">▶</button></li>').join('')+'</ul>'}
+ return '<ul class="y11l">'+L.slice(0,20).map(g=>'<li><span><b>'+E(g.title)+'</b><small>'+E(UGN[g.type]||g.type)+(g.p?' · '+g.p+' marta':'')+'</small></span><button type="button" class="y4price" data-a="y11card" data-id="'+E(g.id)+'">▶</button></li>').join('')+'</ul>'}
 W.m6yYaratOn=async()=>{if(YR.mine)return;const r=await call('web.ug.mine',{},12000);YR.mine=r&&r.ok?r.list:[];const e=q$('#y11mine');if(e)e.innerHTML=mineHtml()};
 const rerender=()=>{const y=K.R().querySelector('.scr');const t=y?y.scrollTop:0;A.tab({dataset:{tab:2}});const z=K.R().querySelector('.scr');if(z)z.scrollTop=t};
 A.y11open=()=>A.tab({dataset:{tab:2}});
@@ -240,6 +240,55 @@ A.y11save=e=>busy(e,async()=>{const r=YR.res,keep=(x,i)=>!r.rm[i],g={type:YR.typ
  if(r.items)g.items=r.items.filter(keep);if(r.cats)g.cats=r.cats;if(r.pairs)g.pairs=r.pairs.filter(keep);
  const s=await call('web.ug.save',{g},15000);if(!s||!s.ok)return yErr(s);
  const url=K.botU()+'?startapp=u_'+s.id;YR.mine=null;
- set(card('<div class="y8big">Tayyor!</div>'+note(E(g.title)+' · '+((g.items||g.pairs).length)+' ta savol'))+btn('y11play','▶ O‘ynash','yl',' data-id="'+E(s.id)+'"')+btn('y11sh','Do‘stlarga ulashish','wh',' data-u="'+E(url)+'" data-t="'+E(g.title)+'"')+note('Jonli seminarda o‘ynatish: doyse.uz → Studiya → O‘yinlarim.'))});
+ set(card('<div class="y8big">Tayyor!</div>'+note(E(g.title)+' · '+((g.items||g.pairs).length)+' ta savol'))+btn('y11play','▶ O‘ynash','yl',' data-id="'+E(s.id)+'"')+btn('y11sh','Do‘stlarga ulashish','wh',' data-u="'+E(url)+'" data-t="'+E(g.title)+'"')+(LVT.includes(g.type)?btn('y11live','Jonli o‘tkazish','wh',' data-id="'+E(s.id)+'"'):''))});
 A.y11sh=e=>share(e.dataset.u,'DOYSE o‘yini: '+e.dataset.t);
+
+/* 26.11: «Mening o'yinlarim» — o'yin kartasi: O'ynash, Jonli o'tkazish, Statistika, Ulashish (saytga chiqmasdan).
+   Jonli o'yin saytdagi bilan bitta (web.live.*, lr_<kod>): ustoz Mini App'da boshqaradi; talabalar Mini App'da (startapp=lv_<kod> yoki
+   «Kod bilan kirish») yoki saytda qatnashadi. Holat live.state dan 2 s da bir olinadi; oyna yopilsa so'rov to'xtaydi. */
+const LVT=['quiz','bosh','gildirak','tf','millioner','kross'];
+const rid=x=>String(x||'').replace(/^u-/,'').replace(/[^a-z0-9]/g,'');
+ERR.own='Statistika faqat o‘yin muallifiga ko‘rinadi.';
+A.y11card=e=>{const id=rid(e.dataset.id),g=(YR.mine||[]).find(x=>rid(x.id)===id)||{id,title:'O‘yin'};
+ open(g.title,card('<div class="y8big">'+E(g.title)+'</div>'+note(E(UGN[g.type]||g.type||'')+(g.p?' · '+g.p+' marta o‘ynalgan':'')))+
+  btn('y11play','▶ O‘ynash','yl',' data-id="'+id+'"')+(LVT.includes(g.type)?btn('y11live','Jonli o‘tkazish','wh',' data-id="'+id+'"'):'')+
+  btn('y11stat','Statistika','wh',' data-id="'+id+'"')+btn('y11sh','Do‘stlarga ulashish','wh',' data-u="'+E(botU()+'?startapp=u_'+id)+'" data-t="'+E(g.title)+'"'))};
+A.y11stat=async e=>{const r=await load('Statistika','web.ug.stats',{id:rid(e.dataset.id)});if(!r)return;
+ const L=r.rows||[],g=r.game||{},avg=L.length?Math.round(L.reduce((a,x)=>a+x.ok/Math.max(1,x.nn),0)*100/L.length)+'%':'—';
+ set(card('<div class="y8big">'+E(g.title)+'</div>')+'<div class="y11kpi">'+[[g.p||0,'marta o‘ynalgan'],[L.length,'o‘yinchi'],[avg,'o‘rtacha natija'],[g.k?'★ '+g.r:'—','baho']].map(x=>'<div class="cd"><b>'+E(x[0])+'</b><span class="sm">'+x[1]+'</span></div>').join('')+'</div>'+
+  '<div class="h2">Natijalar</div>'+(L.length?'<ul class="y11l">'+L.slice(0,50).map((x,i)=>'<li><span><b>'+(i+1)+'. '+E(x.n||'Mehmon')+'</b><small>'+(x.tries||1)+' urinish</small></span><b>'+x.ok+' / '+x.nn+'</b></li>').join('')+'</ul>':card(note('Hali hech kim o‘ynamagan — o‘yinni ulashing.'))))};
+let LV=null;
+const lvOn=()=>LV&&q$('#k-y8');
+const lvTick=()=>{clearTimeout(LV&&LV.t);if(lvOn())LV.t=setTimeout(lvPoll,2000);else LV=null};
+async function lvPoll(){if(!lvOn())return;const r=await call('live.state',LV.host?{code:LV.code,host:1}:{code:LV.code,pid:LV.pid},8000);if(!lvOn())return;
+ if(r&&r.ok){LV.s=r;(LV.host?lvHost:lvPlay)()}else if(r&&r.err==='code'){set(card(note('Jonli o‘yin yakunlangan yoki kod noto‘g‘ri.'))+btn('y11lx','Yopish','wh'));LV=null;return}
+ lvTick()}
+const brd=(L,n)=>L&&L.length?'<ul class="y11l">'+L.slice(0,n).map((x,i)=>'<li><span><b>'+(i+1)+'. '+E(x.n)+'</b></span><b>'+(x.s||0)+'</b></li>').join('')+'</ul>':card(note('Hali hech kim yo‘q.'));
+const lvAns=q=>E(q.o?q.o[q.c]:q.w||'');
+const lvTop=s=>'<small>'+(s.i+1)+' / '+s.n+' · '+E(s.title)+'</small>';
+function lvHost(){const s=LV.s,q=s.q,B=s.board||[],j=botU()+'?startapp=lv_'+LV.code;
+ if(s.ph==='lobby')return set(card('<small>JONLI O‘YIN · '+E(s.title)+'</small><div class="y8big y11code">'+LV.code+'</div>'+note('Talabalar QR’ni skanerlaydi yoki DOYSE → «Kod bilan kirish» ga kodni yozadi.')+'<div class="y11qr">'+qrSvg(j)+'</div>')+
+  btn('y11sh','Havolani guruhga yuborish','wh',' data-u="'+E(j)+'" data-t="'+E('Jonli o‘yin «'+s.title+'» · kod '+LV.code)+'"')+'<div class="h2">Qo‘shilganlar · '+B.length+'</div>'+brd(B,40)+btn('y11lnext','Boshlash'));
+ if(s.ph==='q')return set(card(lvTop(s)+'<div class="y8big">'+E(q.q)+'</div>'+(q.o?'<ol class="y11o">'+q.o.map(x=>'<li>'+E(x)+'</li>').join('')+'</ol>':note(q.len+' harfli so‘z'))+note('Qolgan vaqt: '+Math.max(0,Math.round((s.ends-Date.now())/1000))+' s'))+btn('y11lnext','Javobni ochish')+'<div class="h2">Reyting</div>'+brd(B,5));
+ if(s.ph==='rev')return set(card(lvTop(s)+'<div class="y8big">'+E(q.q)+'</div>'+note('To‘g‘ri javob: <b>'+lvAns(q)+'</b>')+(q.e?note(E(q.e)):''))+btn('y11lnext',s.i+1>=s.n?'Yakunlash':'Keyingi savol')+'<div class="h2">Reyting</div>'+brd(B,5));
+ set(card('<div class="y8big">Yakun!</div>'+note(E(s.title)+' · '+B.length+' qatnashchi'))+'<div class="h2">G‘oliblar</div>'+brd(B,10)+btn('y11lx','Yopish','wh'));LV.t=0;LV=null}
+function lvPlay(){const s=LV.s,q=s.q,m=s.me||{},B=s.board||[];
+ if(s.ph==='lobby')return set(card('<div class="y8big">'+E(s.title)+'</div>'+note('Siz qo‘shildingiz. Ustoz boshlashini kuting…'))+'<div class="h2">Qatnashchilar · '+B.length+'</div>'+brd(B,40));
+ if(s.ph==='q'){if(m.a!=null||LV.sent===s.i)return set(card(lvTop(s)+'<div class="y8big">Javob qabul qilindi</div>'+note('Ustoz javobni ochishini kuting.')));
+  if(LV.qi===s.i&&q$('#y11lq'))return;LV.qi=s.i;   // savol chizilgan — yozayotgan so'zi o'chmasin
+  return set('<div id="y11lq">'+card(lvTop(s)+'<div class="y8big">'+E(q.q)+'</div>')+(q.o?q.o.map((x,k)=>btn('y11la',E(x),'wh',' data-k="'+k+'"')).join(''):'<input class="in" id="y11lw" maxlength="'+(q.len||30)+'" placeholder="'+q.len+' harfli so‘z" autocomplete="off">'+btn('y11la','Yuborish'))+'</div>')}
+ if(s.ph==='rev')return set(card(lvTop(s)+'<div class="y8big">'+(m.a==null?'Javob berilmadi':(q.o?m.a===q.c:m.a===1)?'To‘g‘ri! ✓':'Xato ✗')+'</div>'+note('To‘g‘ri javob: <b>'+lvAns(q)+'</b>')+note('Ballingiz: <b>'+(m.s||0)+'</b>')));
+ set(card('<div class="y8big">Yakun!</div>'+note('Ballingiz: <b>'+(m.s||0)+'</b> · '+(B.filter(x=>x.s>(m.s||0)).length+1)+'-o‘rin'))+'<div class="h2">G‘oliblar</div>'+brd(B,10)+btn('y11lx','Yopish','wh'));LV=null}
+A.y11live=e=>busy(e,async()=>{const r=await call('web.live.new',{gid:'u-'+rid(e.dataset.id)},12000);
+ if(!r||!r.ok)return toast({type:'Bu o‘yin jonli o‘tkazilmaydi (kamida 3 ta savol kerak).',slow:'Biroz kuting.',busy:'Guruhda jonli dars ochiq.'}[r&&r.err]||errT(r));
+ LV={code:r.code,host:1};open('Jonli o‘yin','<div class="skel" aria-hidden="true"></div>');lvPoll()});
+A.y11lnext=e=>busy(e,async()=>{if(!LV)return;const r=await call('web.live.next',{code:LV.code},8000);if(!r||!r.ok)return toast(errT(r));clearTimeout(LV.t);lvPoll()});
+A.y11la=e=>busy(e,async()=>{if(!LV||!LV.s)return;const s=LV.s,o={code:LV.code,pid:LV.pid};if(s.q&&s.q.o)o.j=+e.dataset.k;else{const w=(q$('#y11lw')||{}).value||'';if(!w.trim())return;o.w=w}
+ const r=await call('live.ans',o,8000);if(r&&r.no)return toast('Noto‘g‘ri — yana urinib ko‘ring.');if(!r||!r.ok)return toast(r&&r.err==='phase'?'Vaqt tugadi.':errT(r));LV.sent=s.i;lvPlay()});
+A.y11lx=()=>{if(LV)clearTimeout(LV.t);LV=null;closeOver('y8')};
+// talaba: kod (6 raqam) yoki startapp=lv_<kod> — jonli o'yinga Mini App ichida qo'shiladi
+W.m6yLive=code=>{code=String(code||'').replace(/\D/g,'').slice(0,6);if(LV)clearTimeout(LV.t);open('Jonli o‘yin','<div class="skel" aria-hidden="true"></div>');
+ (async()=>{const r=await call('live.join',{code},12000);if(!q$('#k-y8'))return;
+  if(!r||!r.ok)return set(card(note({code:'Kod topilmadi yoki o‘yin tugagan.',member:'Bu o‘yin faqat guruh a’zolari uchun.',name:'Ismingiz topilmadi — profilni to‘ldiring.',slow:'Biroz kuting.'}[r&&r.err]||errT(r)))+btn('y11lx','Yopish','wh'));
+  LV={code,pid:r.pid};lvPoll()})()};
 })();

@@ -41,7 +41,7 @@
   if(q.get('paid'))return {k:'paid',id:id(q.get('paid'))};
   if(q.get('prem'))return {k:'pay'};
   if(h){const x=HUB[h]||[0];return {k:'tab',tab:x[0],a:x[1]||''}}
-  if(/^(j|pair)_[A-Za-z0-9]{4,16}$/.test(sp)||/^pas_[a-f0-9]{20}$/.test(sp)||/^u_[a-z0-9]{4,24}$/.test(sp)||sp==='hub_kz')return {k:'sp',sp};
+  if(/^(j|pair)_[A-Za-z0-9]{4,16}$/.test(sp)||/^pas_[a-f0-9]{20}$/.test(sp)||/^u_[a-z0-9]{4,24}$/.test(sp)||/^lv_\d{6}$/.test(sp)||sp==='hub_kz')return {k:'sp',sp};
   return null};
  /* 25.11 (TELEFON-BITTA-ILOVA): ikki rejim — «sert» (Milliy sertifikat, A+) va «fan» (Yuridik fanlar, bugungi Mini App).
     Tartib: kirish havolasi (?rejim=sert|fan yoki startapp=sert…/fan…) → Telegram ichida qaysi bot ochgani (A+ bot → sert, DOYSE bot → fan)
@@ -603,7 +603,7 @@ function notifOpen(){const L=notes();over('Bildirishnomalar','<div class="qz">'+
 async function joinCode(v){const er=R.querySelector('#k-kodE'),sh=m=>{if(er){er.textContent=m;er.hidden=false}else toast(m)};v=String(v||'').trim().toUpperCase();
  if(!/^[A-Z0-9]{4,6}$/.test(v))return sh('Kod 4–6 ta belgi. Ustoz ekranidagi kodni kiriting.');
  const r=await call('room',{room:v},8000);if(r&&r.ok)return goRoom(v);
- if(/^\d{6}$/.test(v))return openL('https://doyse.uz/#/live/'+v);
+ if(/^\d{6}$/.test(v))return W.m6yLive(v);   // 26.11: jonli o'yin — Mini App ichida
  sh(r&&r.err==='net'?ERRT.net:'Bunday dars topilmadi. Kodni tekshiring.')}
 function goRoom(code){W.m6Room(code)}   // 25.11: jonli seminar — m6 ichida (m6xona.js)
 async function scanned(s){let m=s.match(/startapp=([A-Za-z0-9_-]+)/)||s.match(/^([A-Za-z0-9_-]+)$/),p=m?m[1]:'';const rq=s.match(/[?&]room=([A-Za-z0-9]{4,6})/i);if(rq)p='r_'+rq[1];
@@ -612,6 +612,7 @@ async function scanned(s){let m=s.match(/startapp=([A-Za-z0-9_-]+)/)||s.match(/^
  if(/^j_[A-Za-z0-9]{4,16}$/.test(p)){const t=tgw();const r=await call('tg.join',{init:t&&t.initData,code:p.slice(2)},12000);toast(r&&r.ok?(r.pending?'So‘rov yuborildi — ustoz tasdiqlaydi':'Guruhga qo‘shildingiz!'):errT(r));if(r&&r.ok&&!r.pending){try{ME=meFrom(r,ME);sv('me',ME)}catch(e){}location.reload()}return true}
  if(/^pas_/.test(p)){W.m6yPub&&W.m6yPub(p.slice(4));return true}
  if(/^u_[a-z0-9]{4,24}$/.test(p)){ugPlay(p.slice(2));return true}
+ if(/^lv_\d{6}$/.test(p)){W.m6yLive(p.slice(3));return true}
  if(/^pair_/.test(p)){const r=await call('pair.join',{code:p});toast(r&&r.ok?'🔥 Juft seriya boshlandi!':errT(r));refresh();return true}
  if(/^hub_/.test(p)){go6('?hub='+encodeURIComponent(p.slice(4)));return true}
  if(/^duel_[A-Za-z0-9]{4,16}$/.test(p)){duelJoin(p.slice(5));return true}

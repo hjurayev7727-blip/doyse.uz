@@ -796,7 +796,7 @@ export const PUBLIC_SAYT3 = {
   },
   // muallif: barcha natijalar (113)
   async 'web.ug.stats'(S, b) {
-    const s = await who(S, b.token);
+    const s = await webWho(S, b); // 26.11: Mini App (stok) ham
     if (!s) return { err: 'auth' };
     const g = await S.get('ug_' + uid(b.id));
     if (!g || g.tg !== s.tg) return { err: 'own' };
@@ -1023,7 +1023,7 @@ export const PUBLIC_SAYT3 = {
           : { q: q.q, o: q.o, ...(q.pts ? { pts: q.pts } : {}), ...(rev ? { c: q.c, e: q.e } : {}) },
     };
     const p = b.pid ? await S.get(pkey(code, b.pid)) : null,
-      host = !!(b.host && b.token && (await who(S, b.token))?.tg === R.host);
+      host = !!(b.host && (b.token || b.stok) && (await webWho(S, b))?.tg === R.host);
     if (p) out.me = { s: p.s, a: p.a[R.i] ?? null, ...meOf(R, p, rev) };
     if (p && R.ph === 'end') out.mine = mistakes(R, p);
     if (rev || R.ph === 'lobby' || host) out.board = await liveBoard(S, code, R, host); // savol paytida jadval faqat xostga
@@ -1141,8 +1141,8 @@ export const PUBLIC_SAYT3 = {
     return { ok: 1 };
   },
   async 'web.live.next'(S, b) {
-    // xost: lobby → savol → javob ochish → keyingi … → yakun
-    const s = await who(S, b.token);
+    // xost: lobby → savol → javob ochish → keyingi … → yakun (26.11: Mini App xosti — stok)
+    const s = await webWho(S, b);
     if (!s) return { err: 'auth' };
     const code = String(b.code || '')
         .replace(/\D/g, '')
