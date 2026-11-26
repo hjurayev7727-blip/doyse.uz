@@ -917,3 +917,4 @@ html:not(.m6on) body::before{display:none}
 .y11gen select.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius:13px;border:1.5px solid var(--k-line);background:var(--k-bg);color:var(--k-ink)}
 /* 26.11 (Telegram Web sinovi): yangi oynalar uzun bo'lsa pastga surilmasdi — «Saqlash» ko'rinmasdi */
 .ov>.y8{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+.y9gp{display:block;width:112px;height:112px;margin:6px auto 0;border-radius:20px}

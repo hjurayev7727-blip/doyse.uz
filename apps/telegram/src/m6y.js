@@ -126,17 +126,19 @@ const inp=(id,ph)=>'<input class="in" id="'+id+'" placeholder="'+ph+'">';
 const ST={new:'Kutilmoqda',done:'Topshirildi',no:'Rad etildi (tanga qaytdi)'};
 let SH=null;
 const PIC=['r17/d-hat','r17/d-fr_oltin','r17/d-hn','r17/d-bg'];
+// sovg'a rasmi nomidan; mos kelmasa bezak rasmi
+const SVP=x=>{const n=(x.n||'').toLowerCase();return /kitob|kodeks|book/.test(n)?'img/sv-kitob':/futbolka|kiyim|shirt/.test(n)?'img/sv-futbolka':/airpod|quloq|naushnik/.test(n)?'img/sv-quloqchin':/iphone|telefon|smartfon/.test(n)?'img/sv-telefon':''};
 const fm=n=>Number(n||0).toLocaleString('ru-RU').replace(/,/g,' ');
 const pod=(x,n)=>x?'<div class="y4p q'+n+'"><span>'+E(x.name.slice(0,1))+'</span><b>'+E(x.name)+'</b><div><strong>'+n+'</strong><small>'+fm(x.yb)+' 🪙</small></div></div>':'<div class="y4p"></div>';
 /* 26.11 (egasi): yagona valyuta — tanga. Paketlar (Payme) → do'kon → mavsum poygasi (bosh sovrin, 1-o'rin). Poyga — mavsumda TOPILGAN tanga */
 function shopDraw(r){SH=r;const S=r.season,grand=r.items.filter(x=>x.grand),items=r.items.filter(x=>!x.grand),top=S?S.top:[],mine=S?S.mine:0,gap=top.length&&S.place!==1?Math.max(1,top[0].yb-mine+1):0;
  set(scene('r17/b-reyting','<span class="y4bal">🪙 '+fm(r.yb)+'</span>')+
  '<div class="y9packs">'+(r.packs||[]).map(p=>'<button type="button" class="y9pk'+(p.k==='5k'?' on':'')+'" data-a="y9pack" data-k="'+p.k+'"><b>🪙 '+fm(p.n)+'</b><small>'+fm(p.p)+' so‘m</small></button>').join('')+'</div>'+
- (S?card('<small>MAVSUM POYGASI · '+E(S.name)+'</small><div class="y8big">'+(grand.length?E(grand[0].n):'Bosh sovrin')+'</div>'+note('Mavsumda eng ko‘p tanga topgan 1-o‘rin oladi · '+new Date(S.until).toLocaleDateString('ru-RU')+' gacha')+
+ (S?card('<small>MAVSUM POYGASI · '+E(S.name)+'</small>'+(grand.length?pic(SVP(grand[0])||'img/sv-telefon','y9gp'):'')+'<div class="y8big">'+(grand.length?E(grand[0].n):'Bosh sovrin')+'</div>'+note('Mavsumda eng ko‘p tanga topgan 1-o‘rin oladi · '+new Date(S.until).toLocaleDateString('ru-RU')+' gacha')+
   (top.length?'<div class="y4pod">'+pod(top[1],2)+pod(top[0],1)+pod(top[2],3)+'</div>':'')+
   '<div class="bar"><i style="width:'+Math.min(100,Math.max(1,Math.round(mine*100/(r.goal||1e6))))+'%"></i></div>'+note('Siz: '+fm(mine)+' 🪙'+(S.place?' · '+S.place+'-o‘rin':'')+(gap?' · 1-o‘ringa '+fm(gap)+' 🪙':'')+' · orzu chizig‘i '+fm(r.goal)+' 🪙')+
   grand.map(x=>r.admin?btn('y9del','Bosh sovrinni o‘chirish','wh',' data-id="'+x.id+'"'):'').join('')):card(note('Mavsum poygasi hali ochilmagan.')))+
- '<div class="h2">Sovg‘alar</div>'+(items.length?'<div class="y4grid">'+items.map((x,i)=>'<div class="y4t">'+pic(PIC[i%PIC.length])+'<b>'+E(x.n)+'</b><small>'+E(x.d)+(x.d?' · ':'')+'qoldi: '+x.q+'</small><button type="button" class="y4price" data-a="y9buy" data-id="'+x.id+'"'+(x.q&&r.yb>=x.p?'':' disabled')+'>🪙 '+fm(x.p)+'</button>'+(r.admin?'<button type="button" class="y9l" data-a="y9del" data-id="'+x.id+'">O‘chirish</button>':'')+'</div>').join('')+'</div>':card(note('Sovg‘alar tez orada qo‘shiladi.')))+
+ '<div class="h2">Sovg‘alar</div>'+(items.length?'<div class="y4grid">'+items.map((x,i)=>'<div class="y4t">'+pic(SVP(x)||PIC[i%PIC.length])+'<b>'+E(x.n)+'</b><small>'+E(x.d)+(x.d?' · ':'')+'qoldi: '+x.q+'</small><button type="button" class="y4price" data-a="y9buy" data-id="'+x.id+'"'+(x.q&&r.yb>=x.p?'':' disabled')+'>🪙 '+fm(x.p)+'</button>'+(r.admin?'<button type="button" class="y9l" data-a="y9del" data-id="'+x.id+'">O‘chirish</button>':'')+'</div>').join('')+'</div>':card(note('Sovg‘alar tez orada qo‘shiladi.')))+
  (r.orders.length?'<div class="h2">Buyurtmalar</div>'+r.orders.map(o=>card('<b>'+E(o.item)+'</b>'+note((o.name?E(o.name)+' · ':'')+ST[o.st])+(r.admin&&o.st==='new'?btn('y9ord','Topshirildi','yl',' data-op="ok" data-id="'+o.id+'"')+btn('y9ord','Rad etish','wh',' data-op="no" data-id="'+o.id+'"'):''))).join(''):'')+
  btn('y8go','▶ Tanga yig‘ish — bugungi kazus','yl y4cta',' data-k="kz"')+btn('y9gift','Do‘stga tanga sovg‘a qilish','wh')+btn('y8go','Bezaklar — tanga do‘koni','wh',' data-tab="4"')+(r.admin?btn('y9admin','Boshqaruv (admin)','wh'):''))}
 A.y9pack=e=>busy(e,async()=>{const r=await call('y9.coin.buy',{k:e.dataset.k},15000);if(!r||!r.url){const x=r&&(r.e||r.err);return toast(x==='method'?'Payme hozircha o‘chiq.':errT(r))}W.m6pay&&W.m6pay(r)});
