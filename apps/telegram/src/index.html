@@ -782,13 +782,15 @@ function miniTheme(){if(!TGW)return;
   TGW[k]=function(c){const H=document.documentElement;return f.call(this,H.classList.contains('th-tungi')?c:(getComputedStyle(H).getPropertyValue(H.classList.contains('m6dk')?'--k-bg':'--c-bg').trim()||'#FFFFFF'))}})}
  try{TGW.setHeaderColor('bg_color');TGW.setBackgroundColor&&TGW.setBackgroundColor('bg_color');TGW.setBottomBarColor&&TGW.setBottomBarColor('bg_color')}catch(e){}}
 let TGP=null,TGW=null;
+// v15 (27.11, egasi): telefonda butun ekran (Bot API 8.0) — Telegram tayyor bo'lishi bilan; gorizontal surishda yopilmasin (7.7)
+function tgFs(){try{const v=k=>TGW.isVersionAtLeast&&TGW.isVersionAtLeast(k);if(v('7.7')&&TGW.disableVerticalSwipes)TGW.disableVerticalSwipes();if(v('8.0')&&TGW.requestFullscreen&&/android|ios/.test(String(TGW.platform))&&!TGW.isFullscreen)TGW.requestFullscreen()}catch(e){}}
 const IN_TG=/tgWebAppData=/.test(location.hash);
 // 25.11 (DOY-0022 2-qadam, apps/web/docs/TELEFON-YONALTIRISH.md): doyse.uz telefonda → mini.doyse.uz/#dyw=<sayt sessiyasi>. localStorage domenga bog'liq —
 // token shu yerda dy_web ga yoziladi va URL dan darhol olib tashlanadi (tarix/ulashishda qolmasin). Faqat Telegram'dan tashqarida, initData o'qilishidan oldin.
 if(!IN_TG){const m=/(?:^#|&)dyw=([a-z0-9]{32})(?:&|$)/.exec(location.hash);if(m){webTok(m[1]);history.replaceState(null,'',location.pathname+location.search)}}
 // tezlik-v6: telegram-web-app.js 3 s ichida yuklanmasa — ilova usiz davom etadi
 let NETK=1;   // «Qayta urinish» bosilganda kutish vaqtlari oshadi (sekin tarmoq)
-function loadTgJs(){return new Promise(r=>{if(window.Telegram&&Telegram.WebApp)return r(true);setTimeout(()=>r(!!(window.Telegram&&Telegram.WebApp)),3000*NETK);const s=document.createElement('script');s.src='https://telegram.org/js/telegram-web-app.js';s.onload=()=>r(!!(window.Telegram&&Telegram.WebApp));s.onerror=()=>r(false);document.head.appendChild(s)})}
+function loadTgJs(){return new Promise(r=>{if(window.Telegram&&Telegram.WebApp)return r(true);setTimeout(()=>r(!!(window.Telegram&&Telegram.WebApp)),3000*NETK);const s=document.createElement('script');s.src='https://telegram.org/js/telegram-web-app.js?59';s.onload=()=>r(!!(window.Telegram&&Telegram.WebApp));s.onerror=()=>r(false);document.head.appendChild(s)})}
 // Bot orqali kirish talab qilinganda (ro'yxatdan o'tmagan / tgreq)
 let TG_GATED=0,LEC=0;
 // ma'ruza (20.10): QR dagi xona bir nechta guruhniki bo'lsa — ro'yxatsiz talaba ham ism yozib, guruhini tanlab kiradi (bot shart emas)
@@ -840,7 +842,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!webTok()
 async function tgBoot(){
  if(!IN_TG){const w=webTok();if(!w)return false;TGW=webTGW(w)}
  else{if(!await loadTgJs())return 'net';   // Telegram ichida skript yuklanmadi — tarmoq, ro'yxat emas
- TGW=Telegram.WebApp;try{TGW.ready();TGW.expand();miniTheme()}catch(e){}}
+ TGW=Telegram.WebApp;try{TGW.ready();TGW.expand();tgFs();miniTheme()}catch(e){}}
  if(!TGW.initData)return false;
  BM('tgjs');let r;try{r=await api({a:'tg.auth',init:TGW.initData,gr:(ME&&ME.gr)||undefined,fan:(ME&&ME.fan)||undefined,room:ROOMP||undefined},10000*NETK)}catch(e){return 'net'}
  BM('auth');if(r&&r.err==='init'&&TGW.web){webTok(null);sv('me',null);location.reload();return 'stop'}   // sayt sessiyasi eskirgan — keshdagi bosh sahifa emas, kirish ekrani
@@ -933,7 +935,7 @@ async function koBoot(){
  if(KO.full)bar.style.background='var(--c-brand-text)';bar.style.color='var(--c-primary-ink)';   /* 13.10 (qaror 66–69): haqiqiy talaba / admin «uning nomidan» */
  bar.innerHTML='<span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+(KO.full?'🕶 Admin: '+esc(KO.name)+' nomidan · jurnalga yoziladi':KO.name?'👁 '+esc(KO.name)+' ko‘zi bilan · '+esc(KO.gr):'👁 Demo talaba · '+esc(KO.gr)+'-guruh · natija yozilmaydi')+'</span><span style="flex:1"></span><button onclick="koExit()" style="border:0;border-radius:99px;padding:5px 12px;font:800 12.5px Inter;background:var(--c-primary);color:var(--c-primary-ink)">Chiqish</button>';
  document.body.appendChild(bar);document.body.style.paddingTop='36px';document.body.classList.add('kob');   /* 13.10: to'liq ekranli qatlamlar banner ostidan boshlanadi */
- if(/tgWebAppData=/.test(location.hash)&&await loadTgJs()){TGW=Telegram.WebApp;try{TGW.ready();TGW.expand();miniTheme()}catch(e){}}
+ if(/tgWebAppData=/.test(location.hash)&&await loadTgJs()){TGW=Telegram.WebApp;try{TGW.ready();TGW.expand();tgFs();miniTheme()}catch(e){}}
  BM('tg2');bootMain();BM('home');BMF();ownSwitch();cBootOnce()}
 function koExit(){try{sessionStorage.removeItem('dyKo');Object.keys(localStorage).filter(k=>k.startsWith('dyko_')).forEach(k=>localStorage.removeItem(k))}catch(e){}location.replace((KO&&KO.back||'panel')+location.hash)}
 /* ================= boot ================= */
