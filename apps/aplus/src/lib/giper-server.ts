@@ -74,3 +74,55 @@ export async function giperReyting(variant: string, top = 15): Promise<{ total: 
   const all = (data ?? []) as { name: string | null; username: string | null; correct: number }[];
   return { total: all.length, rows: all.slice(0, top).map((x) => ({ name: x.name || (x.username ? `@${x.username}` : "Talaba"), correct: x.correct })) };
 }
+
+// ─────────────── GIPER kunlik quiz (Mac'dagi quiz_yubor.py yuboradi) ───────────────
+export const GIPER_CHAT = -1003934488605;
+const GIPER_GROUP = 8;
+const GIPER_START = "2026-11-25";
+
+type Poll = { poll_id: string; idx: number; correct: number; message_id: number; question: string; options: string[]; explanation: string };
+
+/** Yuborilgan pollarni kun quiziga yozadi: bot poll_answer'ni shu ro'yxat bo'yicha saqlaydi. */
+export async function giperQuizPolls(day: string, polls: Poll[]): Promise<number> {
+  const admin = createSupabaseAdmin();
+  const { data: old } = await admin.from("group_quizzes").select("id").eq("chat_id", GIPER_CHAT).eq("day", day).limit(1).maybeSingle<{ id: number }>();
+  let id = old?.id;
+  if (!id) {
+    // status 'done': A+ jonli quiz dvigateli (quizTick) bu qatorni yurgizmasin
+    const { data, error } = await admin.from("group_quizzes")
+      .insert({ chat_id: GIPER_CHAT, group_id: GIPER_GROUP, day, title: `GIPER ${day} quiz`, total: 100, status: "done", ended_at: new Date().toISOString() })
+      .select("id").single<{ id: number }>();
+    if (error || !data) throw new Error(`group_quizzes: ${error?.message}`);
+    id = data.id;
+  }
+  if (polls.length) {
+    const { error } = await admin.from("group_quiz_polls").upsert(polls.map((p) => ({ ...p, quiz_id: id })), { onConflict: "poll_id" });
+    if (error) throw new Error(`group_quiz_polls: ${error.message}`);
+  }
+  return id;
+}
+
+/** 22:30 natija posti uchun xom ma'lumot: a'zolar, har kun bo'yicha quiz to'g'ri/javob, G testlari. */
+export async function giperNatija() {
+  const admin = createSupabaseAdmin();
+  const { data: members } = await admin.from("tg_group_members").select("tg_user_id, name, username").eq("chat_id", GIPER_CHAT).eq("status", "member");
+  const { data: quizzes } = await admin.from("group_quizzes").select("id, day").eq("chat_id", GIPER_CHAT).gte("day", GIPER_START);
+  const dayOf = new Map((quizzes ?? []).map((q) => [Number(q.id), String(q.day)]));
+  const quiz: Record<string, Record<string, { ok: number; n: number }>> = {};
+  const total: Record<string, number> = {};
+  if (dayOf.size) {
+    const { data: polls } = await admin.from("group_quiz_polls").select("quiz_id").in("quiz_id", [...dayOf.keys()]);
+    for (const p of polls ?? []) total[dayOf.get(Number(p.quiz_id))!] = (total[dayOf.get(Number(p.quiz_id))!] ?? 0) + 1;
+    const { data: ans } = await admin.from("group_quiz_answers").select("tg_user_id, is_correct, group_quiz_polls!inner(quiz_id)")
+      .in("group_quiz_polls.quiz_id", [...dayOf.keys()])
+      .returns<{ tg_user_id: number; is_correct: boolean; group_quiz_polls: { quiz_id: number } }[]>();
+    for (const a of ans ?? []) {
+      const d = dayOf.get(Number(a.group_quiz_polls.quiz_id))!;
+      const r = ((quiz[d] ??= {})[String(a.tg_user_id)] ??= { ok: 0, n: 0 });
+      r.n++;
+      if (a.is_correct) r.ok++;
+    }
+  }
+  const { data: tests } = await admin.from("giper_results").select("variant, tg_user_id, correct, late");
+  return { members: members ?? [], quiz, total, tests: tests ?? [] };
+}
