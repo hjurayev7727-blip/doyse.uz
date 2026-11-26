@@ -12,7 +12,7 @@ const MAX = 300 << 10,
   CT = { jpg: 'image/jpeg', webp: 'image/webp', png: 'image/png' },
   PATH = /^([a-z0-9]{16})\.(jpg|webp|png)$/;
 
-export const avUrl = a => (a && a.id ? '/api/av/' + a.id + '.' + a.x + '?v=' + a.v : '');
+export const avUrl = a => (a?.id ? '/api/av/' + a.id + '.' + a.x + '?v=' + a.v : '');
 
 // base64 (data: prefiksi bilan yoki usiz) → Uint8Array; noto'g'ri bo'lsa null
 export function b64(s) {
@@ -33,23 +33,23 @@ export const PUBLIC_AV = {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };
     if (isKo(w.pk)) return { err: 'ko' };
-    const R2 = S.env && S.env.VID;
+    const R2 = S.env?.VID;
     if (!R2) return { err: 'off' };
     if (String(b.img || '').length > MAX * 1.4) return { err: 'size' };
     if (!(await rl(S, 'avu:' + w.pk, 10, 3600))) return { err: 'slow' };
     const k = 'm6av_' + w.pk,
       old = await S.get(k);
     if (b.del) {
-      if (old && old.id) await R2.delete('av/' + old.id + '.' + old.x);
+      if (old?.id) await R2.delete('av/' + old.id + '.' + old.x);
       await S.set(k, null);
       return { ok: 1, url: '' };
     }
     const u8 = b64(b.img),
-      x = u8 && fileKind(u8);
+      x = u8 ? fileKind(u8) : '';
     if (!CT[x]) return { err: 'type' };
     if (u8.length > MAX) return { err: 'size' };
-    const id = (old && old.id) || rnd(16, 'abcdefghijkmnpqrstuvwxyz23456789');
-    if (old && old.id && old.x !== x) await R2.delete('av/' + id + '.' + old.x);
+    const id = old?.id || rnd(16, 'abcdefghijkmnpqrstuvwxyz23456789');
+    if (old?.id && old.x !== x) await R2.delete('av/' + id + '.' + old.x);
     await R2.put('av/' + id + '.' + x, u8, { httpMetadata: { contentType: CT[x] } });
     const a = { id, x, v: now() };
     await S.set(k, a);
@@ -64,6 +64,11 @@ export async function avGet(env, path) {
   const o = await env.VID.get('av/' + path);
   if (!o) return new Response('nf', { status: 404 });
   return new Response(o.body, {
-    headers: { 'Content-Type': CT[m[2]], 'Cache-Control': 'public, max-age=86400', 'X-Content-Type-Options': 'nosniff', etag: o.httpEtag },
+    headers: {
+      'Content-Type': CT[m[2]],
+      'Cache-Control': 'public, max-age=86400',
+      'X-Content-Type-Options': 'nosniff',
+      etag: o.httpEtag,
+    },
   });
 }
