@@ -1,0 +1,322 @@
+[
+{
+"docs": [
+48
+],
+"question": "OAV muassisi bo‘la OLMAYDIGANLAR? (8-m.)\n1) 18 yoshga to‘lmagan shaxs\n2) chet el ulushi 20% bo‘lgan yuridik shaxs\n3) qasddan jinoyati uchun sudlanganligi tugallanmagan shaxs\n4) ehtiyotsiz jinoyati uchun sudlanganligi tugallangan shaxs\n5) faoliyati taqiqlangan NNT",
+"options": [
+"2, 3, 5",
+"2, 4, 5",
+"1, 2, 4",
+"1, 3, 5"
+],
+"correct": 3,
+"explanation": "8-m.: 18 yoshga to‘lmagan, qasddan jinoyati uchun sudlanganligi tugallanmagan shaxs va faoliyati taqiqlangan NNT muassis bo‘lolmaydi; chet el ulushi chegarasi — 30%.",
+"darslik": false,
+"src_id": 12
+},
+{
+"docs": [
+48
+],
+"question": "Veb-sayt OAV sifatida ro‘yxatdan o‘tkazilganda arizada qaysi ma’lumotlar TALAB QILINMAYDI? (OAV qonuni, 20-m.)\n1) tarqatilish hududi\n2) moliyalashtirish manbalari\n3) hajmi\n4) maqsad va vazifalari\n5) davriyligi",
+"options": [
+"1, 3",
+"2, 5",
+"3, 5",
+"1, 4"
+],
+"correct": 0,
+"explanation": "20-m.: veb-saytda domen nomi ko‘rsatiladi, tarqatilish hududi va hajmi haqidagi ma’lumotlar talab qilinmaydi.",
+"darslik": false,
+"src_id": 72
+},
+{
+"docs": [
+48
+],
+"question": "“Sharq ufqi” gazetasi elektron shaklini saytga joylay boshladi: reklamalar olib tashlangan, ayrim materiallar qisqartirilgan, qolgan mazmuni aynan bir xil. Tahririyat nima qilishi kerak? (OAV qonuni, 27-m.)",
+"options": [
+"Alohida OAV sifatida ro‘yxatdan o‘tkazadi, chunki reklamalar olib tashlangan",
+"Ro‘yxatdan o‘tkazmasdan tarqatadi, organni yozma xabardor qiladi",
+"Alohida OAV sifatida ro‘yxatdan o‘tkazadi, chunki materiallar qisqartirilgan",
+"Hech narsa qilmaydi: ro‘yxat ham, organni xabardor qilish ham shart emas"
+],
+"correct": 1,
+"explanation": "27-m.: mazmun aynan bir xil bo‘lsa (reklamani olib tashlash, hajmni qisqartirish buzilish emas), ro‘yxatdan o‘tkazmasdan tarqatiladi; organ yozma xabardor qilinadi.",
+"darslik": false,
+"src_id": 311
+},
+{
+"docs": [
+48
+],
+"question": "“Media Plus” MChJ “Kun.Info” OAVning muassisi. MChJ ustav fondida chet el investitsiyalari ulushi 20% dan 35% ga oshdi. Muassis zimmasida qanday majburiyat yuzaga keladi? (OAV qonuni, 14-m.)",
+"options": [
+"Hech narsa: ulush ellik foizdan oshmagan",
+"OAVni to‘xtatish haqida sudga ariza berish",
+"Tashqi ishlar vazirligida akkreditatsiyadan o‘tish",
+"Ro‘yxatdan o‘tkazuvchi organni xabardor etish"
+],
+"correct": 3,
+"explanation": "14-m.: chet el ulushi 8-m. to‘rtinchi qismidagi chegaradan (30%) oshsa, muassis ustav fondi o‘zgargani haqida ro‘yxatdan o‘tkazuvchi organni xabardor etadi.",
+"darslik": false,
+"src_id": 590
+},
+{
+"docs": [
+48
+],
+"question": "Ro‘yxatdan o‘tkazishni rad etish (22-m.). To‘g‘risi?\n1) maqsadi qonunga zid — rad asosi\n2) muassisning boshqa OAVi bor — rad asosi\n3) o‘xshash nomli OAV avval o‘tgan — rad asosi\n4) rad etish bildirishi uch kunda yuboriladi\n5) rad etishga sudga shikoyat qilsa bo‘ladi",
+"options": [
+"1, 4, 5",
+"1, 3, 5",
+"2, 3, 5",
+"1, 2, 4"
+],
+"correct": 1,
+"explanation": "22-m.: rad asoslari — maqsadning qonunchilikka zidligi, o‘xshash nomli OAV avval o‘tganligi va b.; bildirish bir kunda yuboriladi; qaror ustidan sudga shikoyat qilinadi.",
+"darslik": false,
+"src_id": 637
+},
+{
+"docs": [
+48
+],
+"question": "Ro‘yxatdan o‘tkazish: XATOLARI? (15, 19, 20, 23-m.)\n1) arizani bosh muharrir beradi\n2) ariza o‘n kunda ko‘rib chiqiladi\n3) yagona muassis arizasiga faqat ustav ilova qilinadi\n4) guvohnomani organ o‘zi haqiqiy emas deb topadi\n5) faoliyat ro‘yxatdan o‘tgach boshlanadi",
+"options": [
+"2, 4",
+"1, 3",
+"1, 4",
+"4, 5"
+],
+"correct": 2,
+"explanation": "19-m.: arizani muassis beradi, o‘n kunda ko‘riladi; 20-m.: yagona muassisda faqat ustav; 23-m.: guvohnomani faqat sud haqiqiy emas deb topadi; 15-m.: faoliyat ro‘yxatdan keyin.",
+"darslik": false,
+"src_id": 816
+},
+{
+"docs": [
+48
+],
+"question": "“Bilim” jurnali ro‘yxatdan o‘tgach, muassis moliyalashtirish manbalarini o‘zgartirdi; nomi, muassisi, maqsadi va ixtisoslashuvi o‘zgarmadi. Muassis nima qilishi shart? (OAV qonuni, 20-m.)",
+"options": [
+"Ro‘yxatdan o‘tkazuvchi organni uch kunda yozma xabardor qilish",
+"Ro‘yxatdan o‘tkazuvchi organni bir oyda yozma xabardor qilish",
+"Hech narsa: bu ma’lumot ro‘yxatdan o‘tkazishda talab etilmaydi",
+"Jurnalni belgilangan tartibda qayta ro‘yxatdan o‘tkazish"
+],
+"correct": 1,
+"explanation": "20-m.: muassis, nom, til, maqsad, ixtisoslashuv o‘zgarsa — qayta ro‘yxatdan o‘tish; qolgan hollarda organ bir oy muddatda yozma xabardor qilinadi.",
+"darslik": false,
+"src_id": 931
+},
+{
+"docs": [
+48
+],
+"question": "Ro‘yxatdan o‘tkazuvchi organ “Yangi davr” gazetasiga yozma ogohlantirish, so‘ng 2026-yil 5-mayda takroriy ogohlantirish yubordi; buzilish bartaraf etilmadi. Chiqarishni to‘xtatib turish qachondan va qanday mumkin? (OAV qonuni, 24-m.)",
+"options": [
+"5-iyundan keyin, organning o‘z qarori bilan",
+"5-iyundan keyin, organ arizasiga ko‘ra sud qarori bilan",
+"15-maydan keyin, organ arizasiga ko‘ra sud qarori bilan",
+"5-noyabrdan keyin, organ arizasiga ko‘ra sud qarori bilan"
+],
+"correct": 1,
+"explanation": "24-m.: to‘xtatib turish organ arizasi asosida sud qarori bilan, buzilish takroriy ogohlantirishdan keyin bir oy ichida bartaraf etilmasa. 5-may + 1 oy = 5-iyun.",
+"darslik": false,
+"src_id": 1129
+},
+{
+"docs": [
+48
+],
+"question": "«Zamon» jurnali tahririyati nazorat nusxalarini muassis va ro‘yxatdan o‘tkazuvchi organga haq evaziga yubormoqchi, majburiy nusxalar ro‘yxatini esa o‘zi tuzdi. To‘g‘ri baho bering. (OAV qonuni, 29-m.)",
+"options": [
+"Nazorat nusxasi haq evaziga; majburiy nusxalar ro‘yxatini tahririyatning o‘zi belgilaydi",
+"Nazorat nusxasi bepul; majburiy nusxalar ro‘yxatini muassis belgilaydi",
+"Nazorat nusxasi haq evaziga; ro‘yxatni ro‘yxatdan o‘tkazuvchi organ belgilaydi",
+"Nazorat nusxasi bepul; majburiy nusxalar ro‘yxatini Vazirlar Mahkamasi belgilaydi"
+],
+"correct": 3,
+"explanation": "29-m.: nazorat nusxalari tahririyat, muassis va ro‘yxatdan o‘tkazuvchi organga bepul yuboriladi; majburiy nusxalar ro‘yxatini Vazirlar Mahkamasi belgilaydi.",
+"darslik": false,
+"src_id": 1908
+},
+{
+"docs": [
+48
+],
+"question": "«Yangi kun» jurnalisti Dilshod vazirlik veb-portalidagi statistik ko‘rsatkichlarni maqolasiga kiritdi; keyin ular haqiqatga mos emasligi ma’lum bo‘ldi. Jurnalist javobgarmi? (OAV qonuni, 40-m.)",
+"options": [
+"Yo‘q, buning uchun faqat bosh muharrir javob beradi",
+"Ha, chunki u tahririyatning shtatdagi xodimi",
+"Yo‘q, ma’lumot davlat organi saytidan olingan",
+"Ha, chunki tarqatishdan oldin tekshirishi shart edi"
+],
+"correct": 2,
+"explanation": "40-m.: ma’lumot davlat organlari matbuot xizmatlari yoki rasmiy veb-saytlaridan olingan bo‘lsa, bosh muharrir va jurnalist javobgar bo‘lmaydi.",
+"darslik": false,
+"src_id": 2077
+},
+{
+"docs": [
+48
+],
+"question": "«Mezon» telekanali tuman hokimligiga viloyat sog‘liqni saqlash boshqarmasi faoliyati haqida so‘rov yubordi; bu hokimlik vakolatiga kirmaydi. Hokimlik nima qilishi kerak? (OAV qonuni, 35¹-m.)",
+"options": [
+"O‘n kunda vakolatli organga yuborib, telekanalni xabardor qilish",
+"Bir oy ichida vakolatli organga yuborish, telekanalni xabardor qilmaslik",
+"Yetti kunda o‘zi ko‘rib chiqib, rad javobini berish",
+"Uch ish kunida vakolatli organga yuborib, telekanalni xabardor qilish"
+],
+"correct": 3,
+"explanation": "35¹-m.: so‘rov organ vakolatiga kirmasa, ro‘yxatga olingan kundan uch ish kuni ichida vakolatli organga yuboriladi, OAV xabardor qilinadi.",
+"darslik": false,
+"src_id": 2263
+},
+{
+"docs": [
+48
+],
+"question": "OAVdan qaysi maqsadda foydalanish TAQIQLANADI? (6-m.)\n1) davlat organlarini tanqidiy tahlil qilish\n2) davlat sirini oshkor etish\n3) prokuror yozma ruxsati bilan tergov materialini e’lon qilish\n4) milliy, irqiy, diniy adovat qo‘zg‘atish\n5) pornografiyani targ‘ib etish",
+"options": [
+"1, 3, 5",
+"2, 3, 5",
+"2, 4, 5",
+"1, 2, 4"
+],
+"correct": 2,
+"explanation": "6-m.: davlat sirini oshkor etish, milliy, irqiy, etnik, diniy adovat qo‘zg‘atish, pornografiya targ‘ibi taqiqlanadi; tergov materiallari faqat yozma ruxsatsiz e’lon qilinmaydi.",
+"darslik": false,
+"src_id": 2272
+},
+{
+"docs": [
+48
+],
+"question": "Davlatning OAVni qo‘llab-quvvatlash yo‘llari qaysilar? (5¹-m.)\n1) moddiy-texnika bazasini mustahkamlash\n2) qo‘llab-quvvatlash jamg‘armalari faoliyatini tashkil etish\n3) bosh muharrirni davlat organi tayinlashi\n4) tahririyat xodimlarini ijtimoiy qo‘llab-quvvatlash",
+"options": [
+"1, 2, 4",
+"1, 3, 4",
+"2, 3, 4",
+"1, 2, 3"
+],
+"correct": 0,
+"explanation": "5¹-m.: moddiy-texnika bazasini mustahkamlash, jamg‘armalar faoliyatini tashkil etish, xodimlarni ijtimoiy qo‘llab-quvvatlash; bosh muharrirni muassis tayinlaydi (16-m.).",
+"darslik": false,
+"src_id": 2398
+},
+{
+"docs": [
+48
+],
+"question": "Ro‘yxatdan o‘tkazish TALAB ETILMAYDIGANLAR? (21-m.)\n1) universitetning 90 nusxali ichki byulleteni\n2) zavodning 300 nusxali ichki gazetasi\n3) vazirlikning faqat o‘z normativ hujjatlari nashri\n4) kabel tarmog‘idagi teledastur\n5) bosma nashrning alohida nomli ilovasi",
+"options": [
+"1, 3, 4",
+"3, 4, 5",
+"1, 2, 4",
+"2, 3, 5"
+],
+"correct": 0,
+"explanation": "21-m.: davlat organining faqat rasmiy hujjatlar uchun OAVi, o‘z ehtiyoji uchun 100 nusxagacha nashr va kabel dasturlari ro‘yxatdan o‘tkazilmaydi; 300 nusxa chegaradan oshadi.",
+"darslik": false,
+"src_id": 2599
+},
+{
+"docs": [
+48
+],
+"question": "To‘xtatish va tugatish (24-m.). To‘g‘risi?\n1) qayta boshlashni organ hal qiladi\n2) to‘xtatish — organ arizasi bilan sud qarori\n3) muassis ustavdagi hollarda to‘xtata oladi\n4) tugatilsa, tahririyat shu nomli OAVni ruxsatsiz ochadi\n5) tugatish guvohnoma amalini tugatadi",
+"options": [
+"1, 2, 4",
+"2, 4, 5",
+"2, 3, 5",
+"1, 3, 5"
+],
+"correct": 2,
+"explanation": "24-m.: to‘xtatish va tugatish organ arizasi asosida sud qarori bilan; muassis ustav yoki shartnomadagi hollarda haqli; tugatish guvohnoma amalini tugatadi.",
+"darslik": false,
+"src_id": 2604
+},
+{
+"docs": [
+48
+],
+"question": "Har bir davriy nashr chiqarilishida nima ko‘rsatilishi SHART? (18-m.)\n1) muassisning nomi\n2) tahririyat xodimlari soni\n3) bosma nashrda indeks, adad, baho\n4) bosh muharrir o‘rinbosarlari F.I.Sh.\n5) chiqarishga mas’ul xodim F.I.Sh.",
+"options": [
+"1, 3, 5",
+"2, 3, 4",
+"1, 2, 5",
+"3, 4, 5"
+],
+"correct": 0,
+"explanation": "18-m.: muassis nomi, chiqarilishga mas’ul xodimning F.I.Sh., bosma nashrda indeks, adad, baho ko‘rsatiladi; xodimlar soni va o‘rinbosarlar talab qilinmaydi.",
+"darslik": false,
+"src_id": 2865
+},
+{
+"docs": [
+48
+],
+"question": "«Tong» gazetasi Botir Nazarovning sha’nini tahqirlovchi, haqiqatga mos bo‘lmagan ma’lumot e’lon qildi. Botir 2026-yil 10-martda raddiya topshirdi. Raddiya qachon va qanday e’lon qilinishi shart? (OAV qonuni, 34-m.)",
+"options": [
+"navbatdagi sonda, tahririyat tanlagan istalgan sahifada",
+"25-martgacha, gazetaning birinchi sahifasida alohida",
+"10-aprelgacha, ayni o‘sha sahifada maxsus rukn ostida",
+"faqat sud qarori kuchga kirgach, istalgan sahifada"
+],
+"correct": 2,
+"explanation": "34-m.: gazetada raddiya olingan kundan bir oy ichida, material bosilgan sahifada maxsus rukn ostida e’lon qilinadi. 10-mart + 1 oy = 10-aprel.",
+"darslik": false,
+"src_id": 3144
+},
+{
+"docs": [
+48
+],
+"question": "Viloyat mahalliy bozoriga 40 ta OAV chiqariladi. «Ziyo Media» MChJ eng ko‘pi bilan nechtasining muassisi (hammuassisi) bo‘la oladi? (OAV qonuni, 30-m.)",
+"options": [
+"8 ta",
+"20 ta",
+"12 ta",
+"10 ta"
+],
+"correct": 3,
+"explanation": "30-m.: hech bir shaxs tegishli bozordagi OAVlarning 25 foizidan ortig‘iga muassis (hammuassis) bo‘lolmaydi. 40 × 25% = 10 ta.",
+"darslik": false,
+"src_id": 3250
+},
+{
+"docs": [
+48
+],
+"question": "Sud OAV chiqarilishini tugatishi uchun asoslar? (24-m.)\n1) OAV olti oydan ziyod chiqmagan\n2) sudning to‘xtatib turish qarori bajarilmagan\n3) bosh muharrir lavozimidan ozod qilingan\n4) muntazam buzilish va avval yozma ogohlantirishlar\n5) muassislar tarkibi o‘zgargan",
+"options": [
+"1, 3, 4",
+"1, 2, 4",
+"1, 2, 3, 4",
+"2, 4, 5"
+],
+"correct": 1,
+"explanation": "24-m.: tugatish asoslari — muntazam buzilish va yozma ogohlantirishlar, sudning to‘xtatish qarori bajarilmagani, OAVning olti oydan ziyod chiqmagani va boshqa hollar.",
+"darslik": false,
+"src_id": 3377
+},
+{
+"docs": [
+48
+],
+"question": "«Haqiqat» jurnalida korxona tanqid qilindi. Direktor tahririyatdan ismini sir tutishni so‘ragan manba kimligini yozma ravishda talab qildi. Tahririyat qanday yo‘l tutadi? (OAV qonuni, 33-m.)",
+"options": [
+"Bosh muharrir yozma ruxsati bilan manbani oshkor etishi shart",
+"Muassis roziligi bilan manba nomini oshkor etishga haqli",
+"Talab yozma bo‘lgani uchun manbani oshkor etishi shart",
+"Manbaning yozma roziligisiz nomini oshkor etishga haqli emas"
+],
+"correct": 3,
+"explanation": "33-m.: tahririyat nomini oshkor etmaslik sharti bilan axborot bergan manbani uning yozma roziligisiz oshkor etishga haqli emas.",
+"darslik": false,
+"src_id": 2473
+}
+]

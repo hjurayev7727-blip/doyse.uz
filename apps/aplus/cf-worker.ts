@@ -4,11 +4,12 @@ import handler from "./.open-next/worker.js";
 import { CRONS } from "./cf-crons";
 import { oldHostRedirect } from "./cf-redirect";
 
-type Env = { CRON_SECRET?: string; NEXT_PUBLIC_SITE_URL?: string; DB?: string };
+type Env = { CRON_SECRET?: string; NEXT_PUBLIC_SITE_URL?: string; DB?: string; MAINT?: string };
 
 const worker = {
   fetch: ((req, env, ctx) => oldHostRedirect(req) ?? handler.fetch(req, env, ctx)) as typeof handler.fetch,
   async scheduled(event: { cron: string }, env: Env, ctx: { waitUntil(p: Promise<unknown>): void }) {
+    if (env.MAINT === "1") return; // baza ko'chirish: cron yozuvsiz yarim ishlab, xabarni ikki marta yubormasin
     const path = CRONS[event.cron];
     if (!path) throw new Error(`cron uchun yo'l yo'q: ${event.cron}`);
     const tick = path === "/api/cron/tick";

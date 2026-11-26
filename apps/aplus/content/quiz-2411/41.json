@@ -1,0 +1,322 @@
+[
+ {
+  "docs": [
+   41
+  ],
+  "question": "17 yoshli Rustamning ish vaqtining uchdan bir qismi yuk tashish. Unga temir yo‘lda vagonetkada 380 kg yuk tashish topshirildi; yo‘l 250 m, qiyalikning eng yuqori balandligi 3 m. Topshiriq Nizomga muvofiqmi? (Og‘ir yuk nizomi, ilova, 2-izoh)",
+  "options": [
+   "Muvofiq: yuk o‘g‘il bolalar uchun belgilangan 405 kg dan oshmaydi",
+   "Muvofiq emas: qiyalik 0,012 bo‘lib, 0,01 lik chegaradan oshadi",
+   "Muvofiq emas: 380 kg yuk o‘g‘il bolalar uchun belgilangan chegaradan oshadi",
+   "Muvofiq: vagonetkalar uchun qiyalik 0,02 gacha bo‘lishiga ruxsat etiladi"
+  ],
+  "correct": 1,
+  "explanation": "2-izoh: qiyalik = eng yuqori balandlik : yo‘l uzunligi = 3 : 250 = 0,012. Ilova: vagonetkada faqat qiyaligi 0,01 dan oshmagan temir yo‘lda tashishga ruxsat etiladi.",
+  "darslik": false,
+  "src_id": 49
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "0,01 qiyalik sharti qaysilarga qo‘yilgan? (Og‘ir yuk nizomi, ilova)\n1) qo‘lda ko‘tarish va tashish\n2) bir g‘ildirakli aravacha, taxtali yo‘lak\n3) ikki g‘ildirakli aravacha, notekis yo‘l, ko‘prik\n4) uch-to‘rt g‘ildirakli aravacha, tekis yo‘l\n5) vagonetka, temir yo‘l",
+  "options": [
+   "1, 3, 5",
+   "2, 4, 5",
+   "1, 2, 4",
+   "2, 3, 5"
+  ],
+  "correct": 0,
+  "explanation": "Ilova: 0,01 sharti — qo‘lda, ikki g‘ildirakli aravachada notekis yo‘l va ko‘priklarda, vagonetkada temir yo‘lda. Taxtali yo‘lak va tekis yo‘l uchun — 0,02.",
+  "darslik": false,
+  "src_id": 145
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "17 yoshli Boburning ish vaqtining uchdan bir qismi yuk ko‘tarish va tashish. Unga qiyaliksiz polda 10 kg mahsulot solingan, o‘zi 4 kg keladigan yashikni qo‘lda tashish topshirildi. Nizomga muvofiqmi? (Og‘ir yuk nizomi, ilova, 1-izoh)",
+  "options": [
+   "Muvofiq: mahsulotning o‘zi 10 kg, yashik og‘irligi normaga qo‘shilmaydi",
+   "Muvofiq: bu holatda o‘g‘il bolalar uchun 39 kg gacha norma qo‘llaniladi",
+   "Muvofiq emas: unga 4,1 kg dan og‘ir yuk ko‘tarish taqiqlanadi",
+   "Muvofiq emas: yashik bilan birga 14 kg, bu 13 kg lik chegaradan oshadi"
+  ],
+  "correct": 3,
+  "explanation": "1-izoh: normalar moslama og‘irligini ham o‘z ichiga oladi: 10 + 4 = 14 kg. Ilova: qo‘lda ko‘tarishda o‘g‘il bolalar uchun 13 kg gacha — chegaradan oshadi.",
+  "darslik": false,
+  "src_id": 203
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "15 yoshli Kamolaning ish vaqtining uchdan bir qismi yuk tashish. Usta unga qiyaligi 0,01 bo‘lgan tekis yo‘lda to‘rt g‘ildirakli aravachada 20 kg yuk tashishni topshirdi. Nizomga muvofiqmi? (Og‘ir yuk nizomi, 7-b.)",
+  "options": [
+   "Muvofiq: tekis yo‘lda qiyalik 0,02 dan oshmasa, aravachadan foydalanishga ruxsat etiladi",
+   "Muvofiq emas: yuk o‘n olti yoshgacha bo‘lgan qizlar uchun 3,5 kg lik chegaradan oshadi",
+   "Muvofiq emas: o‘n olti yoshgacha bo‘lganlarga aravachada yuk ko‘chirish man etilgan",
+   "Muvofiq: to‘rt g‘ildirakli aravachada qizlar uchun 52 kg gacha norma belgilangan"
+  ],
+  "correct": 2,
+  "explanation": "7-b.: o‘n olti yoshgacha bo‘lgan voyaga yetmaganlarga aravacha va vagonetka yordamida yuk tashishga ruxsat etilmaydi — og‘irlik va qiyalikdan qat’i nazar.",
+  "darslik": false,
+  "src_id": 374
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "Qaysilar MOS EMAS? (Og‘ir yuk nizomi, 3–7-b., ilova)\n1) 16–18 yosh, faqat qo‘lda — 4,1 kg gacha\n2) 16 yoshgacha, 1/3 qo‘lda, o‘g‘il — 6,5 kg\n3) 16 yoshgacha, faqat qo‘lda — 3,5 kg\n4) 16–18 yosh, 1/3 qo‘lda, o‘g‘il — 13 kg\n5) 16 yoshgacha, aravacha — ilova normasida",
+  "options": [
+   "4, 5",
+   "3, 5",
+   "1, 3",
+   "2, 4"
+  ],
+  "correct": 1,
+  "explanation": "6-b.: 16 yoshgacha, faqat qo‘lda — 2 kg (3 mos emas). 7-b.: 16 yoshgacha aravacha va vagonetkada tashish man (5 mos emas). 1, 2, 4 — 4, 5-b. va ilovaga mos.",
+  "darslik": false,
+  "src_id": 440
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "15 yoshli Azizbekning ish vaqtining uchdan bir qismi qo‘lda yuk ko‘tarish va tashish. Unga 1,2 kg li savatda 5 kg olma tashish topshirildi. Nizomga muvofiqmi? (Og‘ir yuk nizomi, 5-b., 1-izoh)",
+  "options": [
+   "Muvofiq: savat bilan 6,2 kg, 6,5 kg dan oshmaydi",
+   "Muvofiq: o‘g‘il bolalar qo‘lda 13 kg gacha yuk ko‘tarishi mumkin",
+   "Muvofiq emas: savat bilan birga yuk 4,1 kg lik chegaradan oshadi",
+   "Muvofiq emas: o‘n olti yoshgacha bo‘lganlar uchun chegara 2 kg"
+  ],
+  "correct": 0,
+  "explanation": "5-b.: 16 yoshgacha, ish vaqtining 1/3 qismi qo‘lda — o‘g‘il bolalar uchun 6,5 kg. 1-izoh: savat og‘irligi qo‘shiladi: 5 + 1,2 = 6,2 kg — chegaradan oshmaydi.",
+  "darslik": false,
+  "src_id": 453
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "Nodira 16 yoshga to‘lgan kuni ishga qabul qilindi. Ish vaqtining uchdan bir qismi qo‘lda yuk ko‘tarish va tashish, qiyalik 0,01 dan oshmaydi. Uning uchun yuk normasi chegarasi qancha? (Og‘ir yuk nizomi, 3-b., ilova)",
+  "options": [
+   "2 kg gacha",
+   "3,5 kg gacha",
+   "4,1 kg gacha",
+   "7 kg gacha"
+  ],
+  "correct": 3,
+  "explanation": "3-b.: 16–18 yoshlilarning ish vaqtining 1/3 qismi yuk bilan bog‘liq bo‘lsa, ilova qo‘llanadi. Ilova: qo‘lda ko‘tarishda qizlar uchun 7 kg gacha.",
+  "darslik": false,
+  "src_id": 572
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "Aravachada tashish normalari: qaysilar to‘g‘ri? (Og‘ir yuk nizomi, ilova)\n1) uch-to‘rt g‘ildirakli, o‘g‘il — 52 kg\n2) bir g‘ildirakli, o‘g‘il — 39 kg\n3) ikki g‘ildirakli, qiz — 47 kg\n4) uch-to‘rt g‘ildirakli, qiz — 52 kg\n5) ikki g‘ildirakli, o‘g‘il — 47 kg",
+  "options": [
+   "1, 3, 4",
+   "2, 3, 4",
+   "2, 4, 5",
+   "1, 2, 5"
+  ],
+  "correct": 2,
+  "explanation": "Ilova: bir g‘ildirakli — o‘g‘il 39 kg; ikki g‘ildirakli — o‘g‘il 47 kg (qizlarga ruxsat yo‘q); uch-to‘rt g‘ildirakli — o‘g‘il 67 kg, qiz 52 kg.",
+  "darslik": false,
+  "src_id": 585
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "16–18 yoshlilar normalari: qaysilar to‘g‘ri? (Og‘ir yuk nizomi, ilova)\n1) qo‘lda, o‘g‘il — 13 kg gacha\n2) vagonetka, qiz — 405 kg gacha\n3) qo‘lda, qiz — 7 kg gacha\n4) bir g‘ildirakli, qiz — 39 kg gacha\n5) uch-to‘rt g‘ildirakli, o‘g‘il — 67 kg gacha",
+  "options": [
+   "2, 4, 5",
+   "1, 3, 5",
+   "1, 4, 5",
+   "1, 2, 3"
+  ],
+  "correct": 1,
+  "explanation": "Ilova: qo‘lda — o‘g‘il 13, qiz 7 kg; uch-to‘rt g‘ildirakli — o‘g‘il 67 kg. Vagonetkada qizlar uchun 224 kg; bir g‘ildirakli aravacha qizlarga ruxsat etilmaydi.",
+  "darslik": false,
+  "src_id": 997
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "17 yoshli Doniyorning ish vaqtining uchdan bir qismi yuk tashish. U ikki g‘ildirakli aravachada 45 kg yukni ko‘prikdan olib o‘tishi kerak: yo‘l 100 m, qiyalikning eng yuqori balandligi 1,5 m. Nizomga muvofiqmi? (Og‘ir yuk nizomi, ilova, 2-izoh)",
+  "options": [
+   "Muvofiq emas: qiyalik 0,015 — 0,01 lik chegaradan oshadi",
+   "Muvofiq emas: yuk ikki g‘ildirakli aravacha uchun chegaradan oshadi",
+   "Muvofiq: ko‘prik ustida qiyalik sharti qo‘llanilmaydi",
+   "Muvofiq: qiyalik 0,015 bo‘lib, 0,02 lik chegaradan oshmaydi"
+  ],
+  "correct": 0,
+  "explanation": "2-izoh: 1,5 : 100 = 0,015. Ilova: ikki g‘ildirakli aravachada tekis yo‘lda 0,02 gacha, notekis yo‘l va ko‘priklarda esa 0,01 dan oshmagan qiyalikda ruxsat etiladi.",
+  "darslik": false,
+  "src_id": 1583
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "17 yoshli Zarinaning ish vaqtining uchdan bir qismi yuk tashish. Rahbar uni (1) bir g‘ildirakli aravachada 30 kg va (2) uch g‘ildirakli aravachada 60 kg yuk tashishga jalb qilmoqchi. Bunga qanday baho beriladi? (Og‘ir yuk nizomi, 3-b., ilova)",
+  "options": [
+   "faqat (2) zid: bir g‘ildirakda qizlarga 39 kg, uch g‘ildirakda 52 kg gacha",
+   "ikkalasi joiz: bir g‘ildirakda 39 kg, uch g‘ildirakda 67 kg gacha",
+   "faqat (1) zid: bir g‘ildirak qizlarga taqiqlangan, uch g‘ildirakda 67 kg gacha",
+   "ikkalasi zid: bir g‘ildirak qizlarga taqiqlangan, uch g‘ildirakda 52 kg gacha"
+  ],
+  "correct": 3,
+  "explanation": "Ilova: bir g‘ildirakli aravacha qizlarga ruxsat etilmaydi; uch-to‘rt g‘ildirakli aravachada qizlar uchun 52 kg gacha (67 kg — o‘g‘il bolalarga). Ikkala topshiriq ham zid.",
+  "darslik": false,
+  "src_id": 1782
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "Ilovaga ko‘ra uch va to‘rt g‘ildirakli aravachada yuk tashishga qanday harakatlanish sharoitida ruxsat etiladi? (Og‘ir yuk nizomi, ilova)",
+  "options": [
+   "qiyalik balandligi 0,01 dan yuqori bo‘lmagan notekis yo‘lda va ko‘priklarda",
+   "qiyalik balandligi 0,01 dan yuqori bo‘lmagan temir yo‘llarda",
+   "qiyalik balandligi 0,02 dan yuqori bo‘lmagan tekis yo‘lda",
+   "qiyalik balandligi 0,02 dan yuqori bo‘lmagan faqat taxtali yo‘lakda"
+  ],
+  "correct": 2,
+  "explanation": "Ilova: uch va to‘rt g‘ildirakli aravachada qiyalik balandligi 0,02 dan yuqori bo‘lmagan tekis yo‘lda harakatlanishga ruxsat etiladi.",
+  "darslik": false,
+  "src_id": 1792
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "Qaysilar to‘g‘ri? (Og‘ir yuk nizomi, 4–7-b.)\n1) 16 yoshgacha, faqat qo‘lda — 4 kg\n2) 16–18 yosh, faqat qo‘lda — 4,1 kg, aravacha man\n3) 16 yoshgacha, 1/3 qo‘lda — o‘g‘il 6,5, qiz 3,5 kg\n4) 16 yoshgacha, rozilik bilan vagonetka mumkin\n5) moslama og‘irligi normaga kiradi",
+  "options": [
+   "2, 4, 5",
+   "2, 3, 5",
+   "1, 3, 5",
+   "1, 2, 3"
+  ],
+  "correct": 1,
+  "explanation": "4-b.: 16–18 yosh, faqat qo‘lda — 4,1 kg, aravacha va vagonetka man. 5-b.: 6,5/3,5 kg. 6-b.: faqat qo‘lda — 2 kg. 7-b.: 16 yoshgacha vagonetka man. 1-izoh: moslama kiradi.",
+  "darslik": false,
+  "src_id": 2141
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "Qaysilar to‘g‘ri? (Og‘ir yuk nizomi, III bo‘lim)\n1) Adliya vazirligi qarori bilan tasdiqlangan\n2) Kasaba uyushmalari bilan kelishilgan\n3) Savdo-sanoat palatasi bilan kelishilgan\n4) Mehnat va SSV qarori bilan tasdiqlangan\n5) Vazirlar Mahkamasi bilan kelishilgan",
+  "options": [
+   "2, 3, 4",
+   "1, 2, 3",
+   "2, 4, 5",
+   "1, 3, 5"
+  ],
+  "correct": 0,
+  "explanation": "III bo‘lim: Nizom Kasaba uyushmalari Federatsiyasi Kengashi va Savdo-sanoat palatasi bilan kelishilgan; Mehnat va Sog‘liqni saqlash vazirliklari qarori bilan tasdiqlangan.",
+  "darslik": false,
+  "src_id": 2391
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "17 yoshli Ravshanning ish vaqtining uchdan bir qismi yuk tashish. U to‘rt g‘ildirakli aravachada 60 kg yukni tekis yo‘ldan olib o‘tadi: yo‘l 200 m, qiyalikning eng yuqori balandligi 3,6 m. Nizomga muvofiqmi? (Og‘ir yuk nizomi, ilova, 2-izoh)",
+  "options": [
+   "Muvofiq emas: qiyalik 0,018 bo‘lib, 0,01 lik chegaradan oshadi",
+   "Muvofiq: to‘rt g‘ildirakli aravacha uchun qiyalik sharti belgilanmagan",
+   "Muvofiq emas: yuk o‘g‘il bolalar uchun belgilangan 52 kg dan oshadi",
+   "Muvofiq: yuk 67 kg dan, qiyalik esa 0,02 dan oshmaydi"
+  ],
+  "correct": 3,
+  "explanation": "2-izoh: 3,6 : 200 = 0,018. Ilova: uch-to‘rt g‘ildirakli aravachada o‘g‘il bolalarga 67 kg gacha, qiyaligi 0,02 dan oshmagan tekis yo‘lda. 60 < 67, 0,018 < 0,02.",
+  "darslik": false,
+  "src_id": 2409
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "17 yoshli Dilnozaning ish vaqtining uchdan bir qismi yuk tashish. Unga qiyaligi 0,008 bo‘lgan temir yo‘lda vagonetkada 230 kg yuk tashish topshirildi. Nizomga muvofiqmi? (Og‘ir yuk nizomi, ilova)",
+  "options": [
+   "Muvofiq emas: vagonetkada tashish qizlarga ruxsat etilmaydi",
+   "Muvofiq: qiyalik 0,01 dan oshmagani uchun og‘irlik cheklanmaydi",
+   "Muvofiq emas: yuk qizlar uchun belgilangan 224 kg dan oshadi",
+   "Muvofiq: vagonetkada 405 kg gacha tashishga ruxsat etiladi"
+  ],
+  "correct": 2,
+  "explanation": "Ilova: vagonetkada o‘g‘il bolalarga 405 kg, qizlarga 224 kg gacha, qiyaligi 0,01 dan oshmagan temir yo‘lda. Qiyalik sharti bajarilgan, lekin 230 > 224 kg.",
+  "darslik": false,
+  "src_id": 2546
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "16–18 yoshli qizlar normalari: qaysilar XATO? (Og‘ir yuk nizomi, ilova)\n1) qo‘lda — 7 kg gacha\n2) ikki g‘ildirakli aravacha — 47 kg gacha\n3) bir g‘ildirakli aravacha — ruxsat yo‘q\n4) uch-to‘rt g‘ildirakli aravacha — 52 kg gacha\n5) vagonetka — 405 kg gacha",
+  "options": [
+   "3, 4",
+   "2, 5",
+   "2, 4",
+   "1, 3"
+  ],
+  "correct": 1,
+  "explanation": "Ilova, qizlar: qo‘lda 7 kg, bir va ikki g‘ildirakli aravacha — ruxsat yo‘q, uch-to‘rt g‘ildirakli — 52 kg, vagonetka — 224 kg (405 kg — o‘g‘il bolalarga).",
+  "darslik": false,
+  "src_id": 2634
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "Qaysilar to‘g‘ri? (Og‘ir yuk nizomi, 3-b., ilova)\n1) ilova 16 yoshgachaga ham tegishli\n2) normaga moslama og‘irligi ham kiradi\n3) ilova 16–18 yoshda, 1/3 vaqt yuk bo‘lsa qo‘llanadi\n4) qiyalik = uzunlik : eng yuqori balandlik\n5) qizlarga 3 xil tashish turida norma bor",
+  "options": [
+   "2, 3, 5",
+   "1, 2, 4",
+   "1, 3, 5",
+   "2, 4, 5"
+  ],
+  "correct": 0,
+  "explanation": "1-izoh: moslama og‘irligi kiradi. 3-b.: ilova 16–18 yoshlilarga qo‘llanadi. 2-izoh: qiyalik = eng yuqori balandlik : yo‘l uzunligi. Qizlarga: qo‘lda, uch-to‘rt g‘ildirak, vagonetka.",
+  "darslik": false,
+  "src_id": 2818
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "Akmal yuridik shaxs ham, yakka tartibdagi tadbirkor ham emas. U hovlisidagi issiqxonada ishlash uchun 17 yoshli Jasur bilan yozma kontrakt tuzdi. Jasurga Nizom tatbiq etiladimi? (Og‘ir yuk nizomi, 1-b.)",
+  "options": [
+   "Tatbiq etilmaydi: Nizom faqat korxonalar, tashkilotlar va muassasalarda qo‘llaniladi",
+   "Tatbiq etiladi, lekin faqat Jasur ishlab chiqarish amaliyotini o‘tayotgan bo‘lsa",
+   "Tatbiq etilmaydi: Nizom faqat o‘n olti yoshgacha bo‘lgan xodimlarga taalluqli",
+   "Tatbiq etiladi: Nizom ayrim fuqarolar ixtiyoridagi xodimlarga ham taalluqli"
+  ],
+  "correct": 3,
+  "explanation": "1-b.: Nizom barcha korxonalar, shuningdek ayrim fuqarolar ixtiyorida mehnat shartnomasi (kontrakt) bo‘yicha ishlayotgan 18 yoshgacha bo‘lgan xodimlarga qo‘llaniladi.",
+  "darslik": false,
+  "src_id": 302
+ },
+ {
+  "docs": [
+   41
+  ],
+  "question": "O‘n olti yoshgacha bo‘lgan voyaga yetmaganning ish vaqti faqat qo‘lda yuk ko‘tarish va tashishdan iborat bo‘lsa, Nizom qanday norma belgilaydi? (Og‘ir yuk nizomi, 6-b.)",
+  "options": [
+   "o‘g‘il bolalar uchun 6,5 kg, qiz bolalar uchun 3,5 kg",
+   "o‘g‘il bolalar uchun 13 kg, qiz bolalar uchun 7 kg",
+   "jinsidan qat’i nazar 2 kg dan og‘ir bo‘lmagan",
+   "jinsidan qat’i nazar 4,1 kg dan og‘ir bo‘lmagan"
+  ],
+  "correct": 2,
+  "explanation": "6-b.: 16 yoshgacha bo‘lganlarning ish vaqti faqat qo‘lda ko‘tarish va tashishdan iborat bo‘lsa, norma 2 kg dan og‘ir bo‘lmasligi lozim (jins ajratilmagan).",
+  "darslik": false,
+  "src_id": 983
+ }
+]
