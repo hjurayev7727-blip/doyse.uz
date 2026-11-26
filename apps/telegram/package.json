@@ -5,7 +5,7 @@
   "description": "DOYSE Telegram Mini App (mini.doyse.uz) — statik, Cloudflare Pages",
   "scripts": {
     "build": "node build.mjs",
-    "test": "node test.mjs && node test-y8.mjs",
+    "test": "node test.mjs && node test-y8.mjs && node test-ug.mjs",
     "dev": "node dev.mjs"
   },
   "dependencies": {

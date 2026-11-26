@@ -181,7 +181,7 @@ A.y10home=async()=>{const r=await load('Vazifalar','y10.home');if(r)taskDraw(r)}
 A.y10c=e=>busy(e,async()=>{const r=await call('y10.claim',{id:e.dataset.id},12000);if(!bad9(r)){taskDraw(r);toast('+'+r.got+' tanga')}});
 A.y10prem=()=>paySheet('Mavsum yo‘lining ikkinchi qatori — Premium va VIP uchun.');
 /* 12. «Yarat» — bilim va o'yin generatori (26.11, egasi 8-poll). Server: web.ug.ai / web.ug.save / web.ug.mine (stok bilan).
-   Ustoz va Premium — avvalgidek; qolganlar har yaratishga 300 tanga (AI xato bersa qaytadi). O'yin doyse.uz/#/u/<id> da o'ynaladi. */
+   Ustoz va Premium — avvalgidek; qolganlar har yaratishga 300 tanga (AI xato bersa qaytadi). O'yin Mini App ichida (startapp=u_<id>) o'ynaladi. */
 const UGT=[['quiz','Quiz','img/ty-mc'],['millioner','Millioner','img/ty-num'],['juft','Juftlash','img/ty-tf'],['tasnif','Tasnif','img/ty-sort'],['kross','Krossvord','img/ty-multi'],['gildirak','G‘ildirak','img/ty-mix'],
  ['tf','To‘g‘ri / noto‘g‘ri'],['xotira','Xotira'],['tartib','Tartib'],['bosh','Bo‘sh joy'],['anagram','Anagramma'],['soz','So‘z topish'],['guruh','Guruhlash'],['norma','Norma'],['katak','Katak'],['quti','Sirli quti'],['omad','Omad'],['bahs','Bahs']];
 const UGN=Object.fromEntries(UGT.map(x=>[x[0],x[1]]));
@@ -214,7 +214,7 @@ A.y11all=()=>{K.sheet('<b class="k-st">O‘yin turi</b><div class="y11all">'+UGT
 A.y11bk=()=>{K.sheet('<b class="k-st">Mavzu</b><div class="y11all">'+K.topics().map(t=>'<button type="button" class="y11s'+(YR.bk===K.fanId()+'-'+t.id?' on':'')+'" data-a="y11bkp" data-k="'+E(K.fanId()+'-'+t.id)+'" data-n="'+E(t.name||t.id)+'">'+E(t.name||t.id)+'</button>').join('')+'</div>')};
 A.y11bkp=e=>{YR.bk=e.dataset.k;YR.bkn=e.dataset.n;K.closeSheet();rerender()};
 A.y11pick=e=>{YR.type=e.dataset.k;K.closeSheet();rerender()};
-A.y11play=e=>K.openL('https://doyse.uz/#/u/'+e.dataset.id);
+A.y11play=e=>K.ugPlay(e.dataset.id);
 const itemsOf=r=>r.items?r.items.map(x=>x.q||x.t||x.w||''):(r.pairs||[]).map(p=>p[0]+' — '+p[1]);
 function resDraw(){const r=YR.res,L=itemsOf(r),ch=r.checks||{};
  set('<div class="stp4">'+[['✓','Manba'],['✓','Tur'],['3','Tekshiruv'],['4','Tayyor']].map((x,i)=>'<span class="'+(i<2?'ok':i===2?'on':'')+'"><i>'+x[0]+'</i>'+x[1]+'</span>').join('')+'</div>'+
@@ -239,7 +239,7 @@ A.y11rm=e=>{const r=YR.res;if(!r)return;const i=+e.dataset.i;r.rm[i]=r.rm[i]?0:1
 A.y11save=e=>busy(e,async()=>{const r=YR.res,keep=(x,i)=>!r.rm[i],g={type:YR.type,title:((q$('#y11t')||{}).value||r.title||'').trim(),set:{}};
  if(r.items)g.items=r.items.filter(keep);if(r.cats)g.cats=r.cats;if(r.pairs)g.pairs=r.pairs.filter(keep);
  const s=await call('web.ug.save',{g},15000);if(!s||!s.ok)return yErr(s);
- const url='https://doyse.uz/#/u/'+s.id;YR.mine=null;
+ const url=K.botU()+'?startapp=u_'+s.id;YR.mine=null;
  set(card('<div class="y8big">Tayyor!</div>'+note(E(g.title)+' · '+((g.items||g.pairs).length)+' ta savol'))+btn('y11play','▶ O‘ynash','yl',' data-id="'+E(s.id)+'"')+btn('y11sh','Do‘stlarga ulashish','wh',' data-u="'+E(url)+'" data-t="'+E(g.title)+'"')+note('Jonli seminarda o‘ynatish: doyse.uz → Studiya → O‘yinlarim.'))});
 A.y11sh=e=>share(e.dataset.u,'DOYSE o‘yini: '+e.dataset.t);
 })();

@@ -41,7 +41,7 @@
   if(q.get('paid'))return {k:'paid',id:id(q.get('paid'))};
   if(q.get('prem'))return {k:'pay'};
   if(h){const x=HUB[h]||[0];return {k:'tab',tab:x[0],a:x[1]||''}}
-  if(/^(j|pair)_[A-Za-z0-9]{4,16}$/.test(sp)||/^pas_[a-f0-9]{20}$/.test(sp)||sp==='hub_kz')return {k:'sp',sp};
+  if(/^(j|pair)_[A-Za-z0-9]{4,16}$/.test(sp)||/^pas_[a-f0-9]{20}$/.test(sp)||/^u_[a-z0-9]{4,24}$/.test(sp)||sp==='hub_kz')return {k:'sp',sp};
   return null};
  /* 25.11 (TELEFON-BITTA-ILOVA): ikki rejim — «sert» (Milliy sertifikat, A+) va «fan» (Yuridik fanlar, bugungi Mini App).
     Tartib: kirish havolasi (?rejim=sert|fan yoki startapp=sert…/fan…) → Telegram ichida qaysi bot ochgani (A+ bot → sert, DOYSE bot → fan)
@@ -355,6 +355,7 @@ async function finish(o,res,ok,tot){
   else if(o.kind==='ser'){const r=net(await callR('ser.done',{ep:o.ep,ans:al()}));if(r&&r.ok)R0.coin=r.coins}
   else if(o.kind==='contest'){const r=net(await callR('contest.submit',{ans:al()}));if(r&&r.ok)R0.score=r.score;else if(r&&!r.dup&&!R0.err)R0.err=errT(r)}
   else if(o.kind==='dt'){if(S.dtRes)R0.coin=S.dtRes.coins}
+  else if(o.kind==='ug')net(await callR('ug.res',{id:o.id,n:tot,ok}))
  }catch(e){}
  return R0}
 // har savol o‘z mavzusiga (q.m): {mavzu: foiz}
@@ -610,6 +611,7 @@ async function scanned(s){let m=s.match(/startapp=([A-Za-z0-9_-]+)/)||s.match(/^
  if(/^\d{6}$/.test(p)){joinCode(p);return true}
  if(/^j_[A-Za-z0-9]{4,16}$/.test(p)){const t=tgw();const r=await call('tg.join',{init:t&&t.initData,code:p.slice(2)},12000);toast(r&&r.ok?(r.pending?'So‘rov yuborildi — ustoz tasdiqlaydi':'Guruhga qo‘shildingiz!'):errT(r));if(r&&r.ok&&!r.pending){try{ME=meFrom(r,ME);sv('me',ME)}catch(e){}location.reload()}return true}
  if(/^pas_/.test(p)){W.m6yPub&&W.m6yPub(p.slice(4));return true}
+ if(/^u_[a-z0-9]{4,24}$/.test(p)){ugPlay(p.slice(2));return true}
  if(/^pair_/.test(p)){const r=await call('pair.join',{code:p});toast(r&&r.ok?'🔥 Juft seriya boshlandi!':errT(r));refresh();return true}
  if(/^hub_/.test(p)){go6('?hub='+encodeURIComponent(p.slice(4)));return true}
  if(/^duel_[A-Za-z0-9]{4,16}$/.test(p)){duelJoin(p.slice(5));return true}
@@ -825,6 +827,21 @@ async function sxJSend(el){const n=SXJ.n!=null?SXJ.n.trim():String((SX.dh&&SX.dh
 async function sxOyin(id){const r=await call('sert.set',{qonun:id},12000);if(!r||!r.ok)return toast(errT(r));
  if((r.q||[]).length<3)return toast('Bu qonun bo‘yicha o‘yin savollari hali yetarli emas');
  quiz({kind:'sx',qid:id,qs:shuf(r.q).slice(0,10).map(x=>Object.assign({},x,{s:x.s?'Manba: '+x.s:''})),no:'MS',jk:false,again:1,title:r.title})}
+/* 26.11: Yarat'da yaratilgan o'yin (ug_<id>) Mini App ichida o'ynaladi — saytga chiqmaydi. Har tur test savoliga aylanadi:
+   juftlash/xotira → juftini tanlash, tasnif → guruhni tanlash, so'z → izohdan atama, tartib → N-o'rindagisi, tf → To'g'ri/Noto'g'ri. */
+async function ugPlay(id){id=String(id||'').replace(/^u-/,'').replace(/[^a-z0-9]/g,'');const r=await call('ug.get',{id},12000);
+ if(!r||!r.ok)return toast(r&&r.err==='id'?'O‘yin topilmadi yoki o‘chirilgan.':errT(r));
+ const it=r.items||[],f=it[0]||{},ms=m=>m?String(m):'',pool=(a,x)=>shuf(a.filter(y=>y!==x)).slice(0,3),
+  mk=(t,ok,wr,e,m)=>{const o=shuf([ok,...wr]);return {t,o,c:o.indexOf(ok),iz:e||'',s:ms(m)}};
+ let qs;
+ if(r.pairs){const B=r.pairs.map(p=>p[1]);qs=r.pairs.map((p,i)=>mk(p[0],p[1],pool(B,p[1]),'',(r.pm||[])[i]))}
+ else if(r.cats)qs=it.map(x=>({t:'«'+x.t+'» qaysi guruhga kiradi?',o:r.cats,c:x.c|0,s:ms(x.m)}));
+ else if(f.w!=null){const B=it.map(x=>x.w);qs=it.map(x=>mk(x.h||'Atamani toping',x.w,pool(B,x.w),'',x.m))}
+ else if(f.q==null&&f.c==null){const B=it.map(x=>x.t);qs=it.map((x,i)=>mk('To‘g‘ri tartibda '+(i+1)+'-o‘rinda qaysi biri turadi?',x.t,pool(B,x.t)))}
+ else if(f.q==null)qs=it.map(x=>({typ:'tf',t:x.t,o:['To‘g‘ri','Noto‘g‘ri'],c:x.c?0:1,iz:x.e||'',s:ms(x.m)}));
+ else qs=it.map(x=>{const c=x.c|0;return mk(x.q,(x.o||[])[c],(x.o||[]).filter((_,k)=>k!==c),x.e,x.m)});
+ qs=qs.filter(q=>q.t&&q.o&&q.o.length>=2&&q.c>=0).map((q,i)=>Object.assign({id:'u'+i,typ:'mc'},q));
+ quiz({kind:'ug',id,qs:r.set&&r.set.sh===0?qs:shuf(qs),no:'UG',jk:false,again:1,title:r.title||'O‘yin'})}
 /* test: sert.test → savollar ro‘yxati (taymer) → sert.finish → natija va xatolar */
 async function sxStart(o){const r=await call('sert.test',o,15000);
  if(ER(r)==='kam')return toast(o.tur==='rasmiy'?'Rasmiy sinov uchun savollar bazasi hali to‘lmagan':'Bu qonun bo‘yicha savollar hali kam');
@@ -930,7 +947,7 @@ const A={
  share:()=>{const o=RQ.o;sheet(shh('','','Do‘stga yuborish','Natija kartasi Telegram’da yuboriladi')+'<div class="shc">'+XDs(RQ.pc>=80?'golib':RQ.pc>=50?'togri':'hechqisi',90)+'<b class="s">'+RQ.ok+' / '+RQ.tot+'</b><span style="font-size:1.625rem" aria-label="'+RQ.st+' yulduz">'+ic('star').repeat(RQ.st||0)+'</span><b style="font-size:.875rem">'+E(String(o.title).split(' · ')[0])+'</b><span class="sm">DOYSE · '+E(me().name||'')+' · aniqlik '+RQ.pc+'%</span></div><button type="button" class="btn yl" data-a="sharego">Telegram’da yuborish</button>')},
  sharego:()=>{closeSheet();share(botU()+'?startapp','DOYSE: «'+String(RQ.o.title).split(' · ')[0]+'» — '+RQ.ok+' / '+RQ.tot+' ('+RQ.pc+'%) '+'⭐'.repeat(RQ.st||0)+'. Sen ham sinab ko‘r!')},
  chest:e=>{if(e.classList.contains('open'))return;e.classList.add('open');e.innerHTML='<span aria-hidden="true">'+ic('coin')+'</span>+'+e.dataset.n+' tanga';hap('ok')},
- again:()=>{const o=RQ&&RQ.o;closeOver('res');if(!o)return;if(o.kind==='sx')return sxOyin(o.qid);if(o.kind==='sv')return startSinov(o.k);if(o.kind==='tq'&&o.ti!=null&&!o.mk){S.tab=1;render();topicSheet(o.ti)}else if(o.kind==='xk')startXk();else if(o.kind==='blitz')startBlitz();else if(o.kind==='duel')startDuel();else render()},
+ again:()=>{const o=RQ&&RQ.o;closeOver('res');if(!o)return;if(o.kind==='ug')return ugPlay(o.id);if(o.kind==='sx')return sxOyin(o.qid);if(o.kind==='sv')return startSinov(o.k);if(o.kind==='tq'&&o.ti!=null&&!o.mk){S.tab=1;render();topicSheet(o.ti)}else if(o.kind==='xk')startXk();else if(o.kind==='blitz')startBlitz();else if(o.kind==='duel')startDuel();else render()},
  home:()=>{closeOver();S.tab=0;render();SCR.scrollTop=0}
 };
 Object.assign(A,{   // 25.11: rejim almashtirgich va «Milliy sertifikat» amallari
@@ -1012,7 +1029,7 @@ function route(){const r=m6route(location.search);if(!r)return null;
  if(r.k==='paid')return ()=>{payWatch={id:r.id,vip:/^V/.test(r.id),t:Date.now()};toast('To‘lov tekshirilmoqda…');payPoll(0)};
  return ()=>scanned(r.sp)}
 // m6xona.js (jonli seminar) uchun — m6 ichki yordamchilari
-W.m6k={E,ic,XDs,shh,toast,sheet,closeSheet,closeOver,backBtn,share,botU,paySheet,fanName,over,call,busy,errT,qrSvg,A,pro,openL,topics,fanId,R:()=>R,H:()=>S.H,tab:t=>{if(t===3){LZ.dars=0;t=DT()}S.tab=t;closeOver();closeSheet();render();SCR.scrollTop=0}};
+W.m6k={ugPlay,E,ic,XDs,shh,toast,sheet,closeSheet,closeOver,backBtn,share,botU,paySheet,fanName,over,call,busy,errT,qrSvg,A,pro,openL,topics,fanId,R:()=>R,H:()=>S.H,tab:t=>{if(t===3){LZ.dars=0;t=DT()}S.tab=t;closeOver();closeSheet();render();SCR.scrollTop=0}};
 W.m6Mount=function(v){
  if(S.mounted){if(v==='cls'){S.tab=DT();LZ.dars=0;render()}else if(v==='re'){if(!(S.fans||[]).length)loadFans().then(()=>render(1));delete LZ.prof;if(S.stok!==me().stok){S.stok=me().stok;Object.keys(LZ).forEach(k=>delete LZ[k]);refresh()}}return}
  S.stok=me().stok;
