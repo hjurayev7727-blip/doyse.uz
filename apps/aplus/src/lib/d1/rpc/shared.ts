@@ -31,7 +31,21 @@ export const PREMIUM_SQL = `(EXISTS (SELECT 1 FROM subscriptions s WHERE s.user_
   OR EXISTS (SELECT 1 FROM group_members gm JOIN groups g ON g.id = gm.group_id WHERE gm.user_id = ? AND g.grants_premium = 1))`;
 export async function userIsPremium(sql: Sql, user: string | null): Promise<boolean> {
   if (!user) return false;
-  return bool((await one(sql, `SELECT ${PREMIUM_SQL} v`, [user, user]))?.v);
+  return bool((await one(sql, `SELECT ${PREMIUM_SQL} v`, [user, user]))?.v) || doysePremium(sql, user);
+}
+/** 26.11 (DOY-0027, 3-bosqich «bitta Premium»): DOYSE jadvallari shu D1 bazada — shu Telegram akkauntning DOYSE Premium / sinov (sub)
+ *  va VIP (kv ust_/vip_) huquqi to'g'ridan-to'g'ri. premium.sync ko'prigi faqat o'zgarishda yuborardi: 13 kishidan 2 tasi A+ da ko'rinardi.
+ *  DOYSE jadvallari yo'q baza (sinov/test) — false. */
+export async function doysePremium(sql: Sql, user: string): Promise<boolean> {
+  try {
+    const t = Date.now();
+    return !!(await one(sql, `SELECT 1 v FROM profiles p WHERE p.id = ?1 AND p.telegram_id IS NOT NULL AND (
+      EXISTS (SELECT 1 FROM sub s WHERE s.until > ?2 AND s.pk IN (SELECT pk FROM tg_user WHERE tg = p.telegram_id UNION SELECT pk FROM mem WHERE tg = p.telegram_id))
+      OR EXISTS (SELECT 1 FROM kv WHERE k = 'ust_' || p.telegram_id AND json_extract(v, '$.vip_until') > ?2)
+      OR EXISTS (SELECT 1 FROM kv WHERE k = 'vip_' || p.telegram_id AND json_extract(v, '$.until') > ?2))`, [user, t]));
+  } catch {
+    return false;
+  }
 }
 /** aplus_own_premium: DOYSE manbasidan kelmagan Premium */
 export async function aplusOwnPremium(sql: Sql, user: string): Promise<boolean> {

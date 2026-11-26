@@ -78,6 +78,13 @@ A+ `profiles` ↔ DOYSE `tg_user`/`mem` Telegram ID bo'yicha bog'lanadi. Admin p
 | `duels`, `badges`, `user_badges` | `duel`, `badge` | bitta nishonlar va duel tarixi |
 | `broadcasts`, `broadcast_recipients`, `bot_notices` | `tg_msg`, ommaviy xabar | bitta xabar tizimi va ro'yxat |
 
+#### 3a. Bitta Premium — bajarildi (26.11)
+Ko'priklar (`premium.sync` va `apr_` keshi) faqat o'zgarishda yoki saytga kirganda yozardi. A+ dagi 32 faol obunadan 3 tasi DOYSE da, DOYSE dagi 13 tasidan 2 tasi A+ da ko'rinardi.
+Endi ikkala tomon bir-birining jadvalini shu bazadan o'qiydi:
+- DOYSE `premium.mjs` `aplusOwn`: A+ ning o'z obunasi (`source <> 'doyse'`) yoki `grants_premium` guruh;
+- A+ `rpc/shared.ts` `doysePremium`: DOYSE `sub` va VIP (`kv ust_/vip_`).
+Ko'priklar zaxira sifatida qoladi. A+ `premium_until` ko'rinishi va `PREMIUM_SQL` ishlatilgan ikkilamchi joylar (reyting toji, e'lon auditoriyasi) hali eski qoidada.
+
 ### 4. A+ ekranlarini Mini App'ga (asta-sekin)
 Guruh, uy vazifasi, kurs rejasi DOYSE Worker'ga ko'chgach Next.js A+ ilovasi yopiladi. Telefon: Mini App; kompyuter: doyse.uz.
 

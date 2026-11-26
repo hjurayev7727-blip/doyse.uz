@@ -103,8 +103,31 @@ export async function extPrem(S, tg, own = false) {
   if (Number(u?.vip_until) > now()) return Number(u.vip_until);
   const v = await S.get('vip_' + tg);
   if (Number(v?.until) > now()) return Number(v.until); // ustoz bo'lmagan akkaunt VIP si (ulush.mjs vipOch)
-  const a = own ? null : await S.get('apr_' + tg);
-  return Number(a?.until) > now() ? Number(a.until) : 0;
+  if (own) return 0;
+  const a = await S.get('apr_' + tg);
+  if (Number(a?.until) > now()) return Number(a.until);
+  return aplusOwn(S, tg);
+}
+// 26.11 (DOY-0027, 3-bosqich «bitta Premium»): A+ jadvallari shu D1 bazada — A+ ning O'Z obunasi (aplus_own_premium qoidasi:
+// source <> 'doyse' faol obuna yoki grants_premium guruh a'zoligi) to'g'ridan-to'g'ri o'qiladi. apr_ keshi faqat saytga kirganda yozilardi —
+// A+ dagi 32 faol obunadan 3 tasi DOYSE da ko'rinardi. Jadvallar yo'q baza (sinov/unit) — 0.
+export async function aplusOwn(S, tg) {
+  try {
+    const r = await S.db
+      .prepare(
+        `SELECT (SELECT max(s.ends_at) FROM subscriptions s WHERE s.user_id = p.id AND s.source <> 'doyse'
+           AND strftime('%Y-%m-%dT%H:%M:%fZ','now') BETWEEN s.starts_at AND s.ends_at) e,
+         EXISTS (SELECT 1 FROM group_members gm JOIN groups g ON g.id = gm.group_id WHERE gm.user_id = p.id AND g.grants_premium = 1) g
+         FROM profiles p WHERE p.telegram_id = ? AND p.blocked_at IS NULL ORDER BY e DESC LIMIT 1`,
+      )
+      .bind(Number(tg))
+      .first();
+    const e = Date.parse(r?.e || '') || 0;
+    if (e > now()) return e;
+    return r?.g ? now() + DAY : 0; // guruh a'zoligi muddatsiz — har so'rovda yangilanadi
+  } catch {
+    return 0;
+  }
 }
 export async function premiumOf(S, gr, pk, own = false) {
   if (String(pk || '').startsWith('ko_'))
