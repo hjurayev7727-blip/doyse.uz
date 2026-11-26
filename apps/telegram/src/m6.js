@@ -231,7 +231,7 @@ function vBosh(){const H=S.H;if(!H)return skel(4);if(NE.home)return netE('home',
  let h=greet()+stories([se&&se.ready!==0&&se.ready!==false&&!se.done?stIt('data-a="serial"','img/dz-yozadi.webp',(se.ep?se.ep+'-qism':'Serial')):'',stIt('data-a="y9shop"','r17/d-fr_oltin.webp','Sovg‘alar')])+roleSeg();
  h+=today({at:'data-a="'+(done?'nextstep':'daily')+'"',k:'BUGUNGI VAZIFA · '+n+'/'+N,t:done?'Bajarildi ✓':N+' savol',s:done?(dt.right!=null?dt.right+' / '+N+' to‘g‘ri · ':'')+'ertaga yangisi':'≈ '+Math.max(2,Math.round(N*0.6))+' daqiqa · +'+DTC+' tanga',img:'img/ty-ev.webp',btn:done?nextLbl():n?'▶ Davom etish':'▶ Boshlash'});
  const s0=+st.streak||0,ms=nextMs(s0);
- h+=rings([{l:'Seriya',v:s0+' kun',p:s0/ms,c:'y'},{l:'Vazifa',v:n+'/'+N,p:n/N,c:'r'},{l:'Rekord',v:(+st.best||s0)+' kun',p:(+st.best||0)?s0/st.best:0,c:'k'}],'data-a="juft" aria-label="Seriya '+s0+' kun, vazifa '+n+' / '+N+'"');
+ h+=rings([{l:'Seriya',v:s0+' kun',p:s0/ms,c:'y'},{l:'Vazifa',v:n+'/'+N,p:n/N,c:'r'},{l:'Rekord',v:(+st.best||s0)+' kun',p:(+st.best||0)?s0/st.best:0,c:'k'}],'data-a="v15st" aria-label="Seriya '+s0+' kun, vazifa '+n+' / '+N+'"');
  h+='<div class="two v15two"><button type="button" class="cd v15m" data-a="juft"><span class="duo"><i>'+E(ini(me().name))+'</i><em aria-hidden="true">'+ic('fire')+'</em><i'+(P?'>'+E(ini(P.name)):' class="q">?')+'</i></span><b>'+(P?'Juft · '+(P.n||0)+' kun':'Juft seriya')+'</b><span class="sm">'+(P?E(P.name)+(P.me&&!P.them?' · kutilmoqda':''):'Do‘st toping')+' ›</span></button>'+
   '<button type="button" class="cd v15m" data-a="reyting"><span class="sm">Haftalik o‘rin</span><b class="n">'+(NR&&NR.place?'#'+NR.place:'—')+'</b><span class="sm'+(NR&&upW(NR)?' up':'')+'">'+(NR&&NR.place?(upW(NR)?'▲ '+upW(NR)+' bu hafta':'reyting')+' ›':NR?'Mashq qiling ›':NE.near?'Yuklanmadi':'Yuklanmoqda…')+'</span></button></div>';
  h+='<div class="h2">Davom etish</div><div class="v15sh">';
@@ -366,7 +366,7 @@ function fx(g){if(RM.matches||S.lite)return;const qv=R.querySelector('#k-quiz');
  else{const e=qv.querySelector('.op.no,.ex.no');e&&e.classList.add('shk')}}
 
 /* natija: yakunlovchi amallar (har tur o‘z API si bilan) */
-async function finish(o,res,ok,tot){
+async function finish(o,res,ok,tot){setTimeout(homeAsk,2500);
  const R0={},al=()=>o.qs.map((_,i)=>typeof Z.al[i]==='number'?Z.al[i]:-1),net=r=>{if(ER(r)==='net')R0.err=SAVE_NET;return r},
   ans=Z.qs.map((q,i)=>Z.res[i]===undefined?null:{id:q.id,a:Z.al[i]}).filter(Boolean);   // server baholaydi (16.11)
  try{
@@ -517,12 +517,38 @@ const SHOP_OLD=new Set(['hn','h5','th_tungi']);   // eski interfeys jokerlari va
 // 17.11 (egasi 6-poll): Sozlamalar — ixcham ro'yxat, on/off; Bildirishnomalar olib tashlandi
 function szList(){const sw=(k,ik,b,on)=>'<button type="button" class="szr" data-a="'+k+'" role="switch" aria-checked="'+on+'"><img src="img/sz-'+ik+'.webp" alt="" loading="lazy"><b>'+b+'</b><i class="tg2" aria-hidden="true"></i></button>',
  ln=(a,ik,b,v,u)=>'<button type="button" class="szr" data-a="'+a+'"'+(u?' data-u="'+u+'"':'')+'><img src="img/sz-'+ik+'.webp" alt="" loading="lazy"><b>'+b+'</b>'+(v?'<span class="sm">'+v+'</span>':'')+'<span class="chev" aria-hidden="true">›</span></button>';
- return '<div class="h2">Sozlamalar</div><div class="cd szl">'+sw('lot','lot','Kirill yozuv',S.cyr)+sw('lite','kor','Oddiy rejim',S.lite)+ln('link','yor','Yordam','botda',botU())+
+ return '<div class="h2">Sozlamalar</div><div class="cd szl">'+ln('theme','kor','Tema',THM[LSG('theme')||'auto'])+sw('lot','lot','Kirill yozuv',S.cyr)+sw('lite','kor','Oddiy rejim',S.lite)+ln('link','yor','Yordam','botda',botU())+
   (tgw()&&tgw().web?ln('site','kor','Kompyuter ko‘rinishi','↗'):'')+(me().staff?ln('link','ust','Ustoz paneli','↗','https://doyse.uz/panel'):'')+(me().adm?ln('link','adm','Admin','↗','https://admin.doyse.uz/'):'')+'</div>'}
+// ---- v15 4-bosqich: Telegram profili ----
+const tgU=()=>{const t=tgw();return (t&&t.initDataUnsafe&&t.initDataUnsafe.user)||{}};
+const avSrc=()=>S.av||(/^https:\/\/t\.me\//.test(tgU().photo_url||'')?tgU().photo_url:'');
+function pHead(){const a=avSrc(),n=me().name||'',it=(at,i,t,b)=>'<button type="button" '+at+'>'+ic(i)+'<span>'+t+'</span>'+(b||'')+'</button>';
+ if(S.av===undefined){S.av=null;call('m6.av',{}).then(r=>{if(r&&r.ok){S.av=r.url||null;if(S.tab===4)render(1)}})}
+ return '<div class="v15p"><span class="cv" aria-hidden="true">'+(a?'<img src="'+E(a)+'" alt="">':'')+'</span><div class="av2">'+(a?'<img src="'+E(a)+'" alt="">':'<span>'+E(ini(n))+'</span>')+'<label class="cam" for="k-avf" aria-label="Rasm qo‘yish">'+ic('cam')+'</label></div><input type="file" id="k-avf" accept="image/*" hidden>'+
+  '<b class="nm">'+E(n)+'</b><span class="sm">'+E(fanName())+(me().sgr?' · '+E(me().sgr)+'-guruh':'')+'</span>'+
+  '<div class="v15pa">'+it('data-a="y9chat"','chat','Chat')+'<label for="k-avf">'+ic('cam')+'<span>Rasm</span></label>'+it('data-a="y9shop"','medal','Ramka')+it('data-a="pshare"','share','Ulashish')+'</div></div>'}
+// rasm → 256×256 WebP (markazdan kesiladi) → m6.av.set
+async function avUp(f){if(!f||!/^image\//.test(f.type))return toast('Rasm tanlang');
+ const u=URL.createObjectURL(f);try{const im=new Image();im.src=u;await im.decode();const c=D.createElement('canvas'),s=Math.min(im.naturalWidth,im.naturalHeight);c.width=c.height=256;
+  c.getContext('2d').drawImage(im,(im.naturalWidth-s)/2,(im.naturalHeight-s)/2,s,s,0,0,256,256);
+  const r=await call('m6.av.set',{img:c.toDataURL('image/webp',0.86)},20000);if(!r||!r.ok)return toast(r&&r.err==='slow'?'Juda tez — keyinroq urinib ko‘ring':errT(r));S.av=r.url;hap('ok');render(1);toast('Rasm qo‘yildi')}
+ catch(e){toast('Rasmni ochib bo‘lmadi')}finally{URL.revokeObjectURL(u)}}
+// Telegram story (Bot API 7.8): rasm ochiq https manzil bo'lishi shart
+function tgStory(img,text){const t=tgw();if(t&&!t.web&&t.shareToStory&&t.isVersionAtLeast&&t.isVersionAtLeast('7.8')){try{t.shareToStory(location.origin+'/'+img,{text:String(text).slice(0,200)});return}catch(e){}}share(botU()+'?startapp=u',text)}
+// «Bosh ekranga qo'shish» (Bot API 8.0) — birinchi yakunlangan mashqdan keyin bir marta, o'rnatilmagan bo'lsa
+function homeAsk(){const t=tgw();if(!t||t.web||LSG('homeAsk')||!t.addToHomeScreen||!t.isVersionAtLeast||!t.isVersionAtLeast('8.0'))return;LSS('homeAsk',1);
+ const ask=()=>sheet(shh('','','Zo‘r ishladingiz!','DOYSE ni telefon ekraniga qo‘yasizmi? Keyingi safar bitta bosishda ochiladi.')+'<button type="button" class="btn yl" data-a="homeadd">Ekranga qo‘shish</button><button type="button" class="btn wh" data-a="close">Keyinroq</button>');
+ try{t.checkHomeScreenStatus?t.checkHomeScreenStatus(s=>{if(s!=='added'&&s!=='unsupported')ask()}):ask()}catch(e){}}
+// seriya oynasi: bosqich, storyga ulashish, emoji-status (custom emoji ID — TG.fire, bot sozlamasida bo'lsa)
+const EMO=()=>typeof TG!=='undefined'&&TG&&TG.fire;
+function streakSheet(){const st=(S.H||{}).streak||{},s0=+st.streak||0,ms=nextMs(s0),t=tgw(),em=EMO()&&t&&!t.web&&t.setEmojiStatus&&t.isVersionAtLeast&&t.isVersionAtLeast('8.0');
+ sheet(shh('fire','r','Seriya · '+s0+' kun','Keyingi bosqich: '+ms+' kun · rekord '+(+st.best||s0)+' kun')+'<div class="bar"><i style="width:'+Math.round(s0/ms*100)+'%"></i></div>'+
+  '<button type="button" class="btn yl" data-a="stshare">Storyga ulashish</button>'+(em?'<button type="button" class="btn wh" data-a="stemo">🔥 Emoji-status qo‘yish</button>':'')+'<button type="button" class="btn wh" data-a="close">Yopish</button>')}
+const THM={auto:'Avto (Telegram)',light:'Yorug‘',dark:'Qora'};
 function vProfil(){const H=S.H;if(!H)return skel(4);const eb=NE.home?netE('home',NE.home):'';
  const rk=H.rank||{},lgI=Math.max(0,LG.findIndex(x=>x[0]===rk.k)),fr=H.fr==='fr_oltin',hb=S.hub&&S.hub.profile_no,T=topics().filter(t=>t.p>0),best=T.slice().sort((a,b)=>b.p-a.p)[0],worst=T.slice().sort((a,b)=>a.p-b.p)[0];
  const xp=+H.xp||0,nx=rk.next&&rk.next.at,pc=nx?Math.min(100,Math.round(xp/nx*100)):100,stt=H.stats||{};
- let h=eb+'<button type="button" class="idc'+(owns('bg')?' bgp':'')+'" data-a="idflip" aria-label="Talaba guvohnomasi — bosing, orqasini ko‘ring"><div class="in3"><div class="sd"><div class="hd2"><i class="k-logo"></i>DOYSE · Talaba guvohnomasi'+(vip()?'<span class="prm" style="margin-left:auto">'+ic('crown')+' VIP</span>':pro()?'<span class="prm" style="margin-left:auto">'+ic('star')+' PREMIUM</span>':'')+'</div>'+
+ let h=eb+pHead()+'<button type="button" class="idc'+(owns('bg')?' bgp':'')+'" data-a="idflip" aria-label="Talaba guvohnomasi — bosing, orqasini ko‘ring"><div class="in3"><div class="sd"><div class="hd2"><i class="k-logo"></i>DOYSE · Talaba guvohnomasi'+(vip()?'<span class="prm" style="margin-left:auto">'+ic('crown')+' VIP</span>':pro()?'<span class="prm" style="margin-left:auto">'+ic('star')+' PREMIUM</span>':'')+'</div>'+
   '<div class="row" style="gap:12px;align-items:flex-start"><span class="av'+(fr?' fr':'')+'" aria-hidden="true">'+E(ini(me().name))+'</span><div class="tx"><div class="nm">'+E(me().name||'')+'</div><span class="sm ik">'+ic('medal')+' '+E(rk.name||LG[lgI][2])+' liga · '+E(fanName())+'</span>'+(hb?'<div class="id" data-nl>ID: '+E(hb)+'</div>':'')+'</div>'+(hb?'<span class="qrm">'+qrSvg('DOYSE:'+hb)+'</span>':'')+'</div>'+
   '<div class="row" style="gap:8px"><div class="bar" style="flex:1"><i style="width:'+pc+'%"></i></div><span class="sm ik">'+fmt(xp)+(nx?' / '+fmt(nx):'')+' XP</span></div><span class="sm" style="text-align:right">↻ bosing — orqasi</span></div>'+
   '<div class="sd b"><div class="hd2"><i class="k-logo"></i>Ma’lumotlar</div><div class="bk"><div><span>Guruh</span>'+E(me().sgr||'—')+'</div><div><span>Ustoz</span>'+E(S.grp&&S.grp.teacher||'—')+'</div><div><span>Eng kuchli mavzu</span>'+(best?best.no+' · '+best.p+'%':'—')+'</div><div><span>Eng zaif mavzu</span>'+(worst&&worst!==best?worst.no+' · '+worst.p+'%':'—')+'</div><div><span>Eng uzun seriya</span>'+((H.streak&&H.streak.best)||0)+' kun</div><div><span>Tarif</span>'+(vip()?ic('crown')+' VIP':pro()?ic('star')+' Premium':'Bepul')+'</div></div><span class="sm" style="text-align:right;margin-top:auto">↻ old tomoni</span></div></div></button>';
@@ -888,6 +914,12 @@ function sxRes(){const X=SX.res,p=X.jami?Math.round(X.togri*100/X.jami):0,NOM={y
 function modeSet(m,quiet){if(m!=='sert'&&m!=='fan'||S.mode===m||m==='sert'&&!SERT)return;S.mode=m;LSS('rejim',m);closeOver();closeSheet();render();SCR.scrollTop=0;if(m==='fan'&&!S.H)refresh();if(!quiet)toast(m==='sert'?'Milliy sertifikat':'Yuridik fanlar')}
 
 const A={
+ theme:()=>{const o=['auto','light','dark'],m=o[(o.indexOf(LSG('theme')||'auto')+1)%3];LSS('theme',m);themeSet();render(1);toast('Tema: '+THM[m])},
+ pshare:()=>tgStory('img/l-doyse.webp',(me().name||'')+' — DOYSE da huquq o‘rganyapman'),
+ v15st:()=>streakSheet(),
+ stshare:()=>{const s=((S.H||{}).streak||{}).streak||0;tgStory('img/dz-salom.webp',s+' kunlik seriya — DOYSE')},
+ stemo:()=>{try{tgw().setEmojiStatus(EMO(),{duration:7*86400},ok=>toast(ok?'Status qo‘yildi':'Bekor qilindi'))}catch(e){toast('Telegram bu imkoniyatni bermadi')}},
+ homeadd:()=>{closeSheet();try{tgw().addToHomeScreen()}catch(e){}},
  orbp:e=>{if(OB.moved>6)return;const p=ORB[+e.dataset.i];if(!p)return;hap();sheet('<img class="orbfly" src="'+p[0]+'" alt=""><b style="font-family:var(--f-d);font-size:1.5rem">'+p[1]+'</b><span class="sm">'+p[2]+'</span><button type="button" class="btn yl" data-a="link" data-u="'+p[4]+'">Ochish</button>')},
  tab:e=>{S.tab=+e.dataset.tab;closeOver();closeSheet();render();SCR.scrollTop=0},
  daily:e=>busy(e,startDaily),
@@ -1013,7 +1045,7 @@ function lazy(){const once=(k,f)=>{if(LZ[k])return;LZ[k]=1;f().then(e=>{if(e)NE[
 const netE=(k,e)=>'<div class="emp" role="alert" style="padding:8px">'+ic('globe')+'<span class="sm">'+(e&&e!==1&&e!=='net'?errT({err:e}):'Internet sekin — ma’lumot yuklanmadi.')+'</span><button type="button" class="btn wh sm2" data-a="retry" data-k="'+k+'">Qayta urinish</button></div>';
 
 /* ---------- o‘rnatish ---------- */
-function events(){
+function events(){R.addEventListener('change',e=>{if(e.target&&e.target.id==='k-avf'){avUp(e.target.files[0]);e.target.value=''}});
  // orbita: sudrash (inersiya bilan); tilt + parallax: [data-tilt] ichidagi [data-d] qatlamlar chuqurligiga qarab
  const tilt=(c,x,y)=>{c.style.transform=x||y?'perspective(800px) rotateX('+(-y*7).toFixed(2)+'deg) rotateY('+(x*9).toFixed(2)+'deg)':'';c.style.setProperty('--sx',(50+x*50)+'%');c.style.setProperty('--sy',(50+y*50)+'%');
   c.querySelectorAll('[data-d]').forEach(l=>{const d=+l.dataset.d;l.style.transform=x||y?'translate3d('+(-x*d).toFixed(1)+'px,'+(-y*d*.6).toFixed(1)+'px,0)':''})};

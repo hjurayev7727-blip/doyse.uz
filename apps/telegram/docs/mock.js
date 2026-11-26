@@ -13,6 +13,7 @@
   const R = { 'tg.auth': { ok: true, stok: 'demo', gr: '103', name: ME.name }, teams: { ok: true, teams: ['BAYT', 'LOGOS', 'SIGMA'] },
     // 16.11: m6 (yangi interfeys) uchun minimal javoblar — Bosh/Mashq/DOYSE ekranlari to'ladi
     'v33.home': { ok: true, fan: 'jh', coins: 120, streak: { streak: 4, best: 7 }, dt: { n: 10, answered: 3 }, ser: { ep: 1, t: 'Tungi ariza', total: 8, ready: 1 }, sud: {} },
+    'm6.av': { ok: true, url: '' }, 'm6.av.set': { ok: true, url: 'img/dz-yozadi.webp' },
     'm6.topics': { ok: true, list: [['t1', 'Jinoyat qonuni'], ['t2', 'Jinoyat tushunchasi'], ['t3', 'Jinoyat tarkibi'], ['t4', 'Ishtirokchilik']].map(([id, name]) => ({ id, name, cnt: 30 })) },
     'nz.my': { ok: true, topics: [{ t: 't1', n: 10, acc: 0.8 }, { t: 't2', n: 6, acc: 0.5 }] },
     // 24.11: sertifikat va jonli duel (?cert=C123, ?duel=D1234567, ?duel=W1234567 — kutish, ?duel=E1234567 — natija)

@@ -1004,3 +1004,20 @@ html.m6dk .v15c .k{color:var(--k-brand)}
 .v15t .btn{width:auto!important;max-width:none!important;flex:none}
 .v15t .btn{white-space:nowrap;position:relative;z-index:1}
 .v15t img{width:132px;right:-10px}
+
+/* ===== v15 4-bosqich: Telegram profili ===== */
+.v15p{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 12px 14px;margin-bottom:12px;border-radius:28px;background:var(--k-card);overflow:hidden}
+.v15p .cv{display:block;align-self:stretch;height:104px;margin:0 -12px;background:linear-gradient(160deg,var(--k-h2),var(--k-brand-d));overflow:hidden}
+.v15p .cv img{width:100%;height:100%;object-fit:cover;filter:blur(18px) saturate(1.3);transform:scale(1.25)}
+.v15p .av2{position:relative;width:108px;height:108px;margin-top:-58px;border-radius:50%;border:4px solid var(--k-card);background:var(--k-brand-l);display:grid;place-items:center}
+.v15p .av2>img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.v15p .av2>span{font:800 2rem var(--f-d);color:var(--k-brand-ink)}
+.v15p .cam{position:absolute;right:-2px;bottom:2px;width:36px;height:36px;border-radius:50%;background:var(--k-brand);color:var(--k-black);display:grid;place-items:center;border:3px solid var(--k-card);cursor:pointer}
+.v15p .cam svg{width:18px;height:18px}
+.v15p .nm{font:800 1.5rem var(--f-d);margin-top:8px}
+.v15pa{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;align-self:stretch;margin-top:14px}
+.v15pa>*{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0 8px;border-radius:14px;background:var(--k-chip);font-size:.8125rem;font-weight:700;cursor:pointer}
+.v15pa svg{width:22px;height:22px}
+
+/* v15: tungi temada sariq/tilla fonli elementlarda matn doim qora (matn tokeni oq bo'lib qolmasin) */
+html.m6dk :is(.k-logo,.k-tab button[aria-current="page"],.btn,.btn.yl,.prm,.bar i,.hero,.pt .duo i,.ser .eps i.on,.mn .node.cur,.wdots i.y,.post.b,.post .vs i,.rng,.qd i.cur,.op i,.cf2 i:nth-child(6n+1),.cf2 i:nth-child(6n+4),.cf2 i:nth-child(6n),.shc,.gold,.gl,.cd3 b,.avs i,.sto.new .ring,.p1,.tkt .r,.wk .sem i,.av,.tch button[aria-pressed="true"],#m6.pr .idc .sd,#m6.pr .idc.bgp .sd:not(.b),.heat i.l1,.heat i.l2,.heat i.l3,.heat i.l4,.lg i.l1,.lg i.l2,.lg i.l3,.lg i.l4,.stp.me>i,.fr2 .a2,.wlg i.y,.pay .tmr,.plan[aria-checked="true"] .rd,.pill.ltb[aria-checked="true"],.ser .go3,.post .gox,.k-cg .btn,.sxjg [aria-pressed="true"],.sxjo [aria-pressed="true"],.xt2,.xt3,.xg i,.xtb b,html.m6on #lvxOv button,#onb .pill.on,#obLang .pill.on,#m6 .y4day,#m6 .y4price,#m6 .y4o:active,.y4p>div,.k-mlogo,.stp4 .on i,#m6 .ser,#m6 .combo,#m6 .bnr,.v15s .rg,.v15seg>i,.v15t .btn,.v15r .y,.v15c .pb i,.v15kod .go2,.v15p .cv,.v15p .cam){--k-ink:var(--k-black);--k-mute:var(--k-brand-ink)}
