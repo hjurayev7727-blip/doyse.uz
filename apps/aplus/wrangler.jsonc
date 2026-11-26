@@ -4,11 +4,12 @@
   "main": "cf-worker.ts",
   "compatibility_date": "2026-10-20",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
-  "triggers": { "crons": ["0 1 * * *", "0 15 * * *", "0 3 * * *", "0 7 * * *", "0 8 * * *", "30 15 * * *", "45 16 * * *", "* * * * *"] },
+  // 26.11 baza birlashtirish 1-bosqichi: cronlar vaqtincha o'chiq (asl ro'yxat: docs/BAZA-BIRLASHTIRISH-2611.md)
+  "triggers": { "crons": [] },
   // 25.11 (egasi «HOZIR»): A+ bazasi Cloudflare D1 da (docs/D1-RUNBOOK.md). Qaytarish: DB ni "supabase" qilib deploy + otish.sh qaytar
   "d1_databases": [{ "binding": "APLUS_DB", "database_name": "aplus", "database_id": "a6002fbb-a1e9-47b4-a760-7b2a638473e0" }],
   "r2_buckets": [{ "binding": "APLUS_FILES", "bucket_name": "aplus-files" }],
-  "vars": { "DB": "d1" },
+  "vars": { "DB": "d1", "MAINT": "1" },
   // 16.11: huquq.doyse.uz — Custom Domain (DNS va sertifikatni Cloudflare o'zi yaratadi). workers_dev ANIQ true: routes bo'lsa
   // wrangler uni sukut bo'yicha o'chiradi, eski hostdagi webhook/Payme/DOYSE ko'prigi esa shu hostda ishlashda davom etadi.
   "workers_dev": true,
