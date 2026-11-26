@@ -15,7 +15,7 @@ export SUPABASE_URL
 [ -f "$ENVF" ] && { set -a; . "$ENVF"; set +a; }
 need() { for v in "$@"; do eval "[ -n \"\${$v}\" ]" || { echo "❌ $v yo'q: nusxalang va sh scripts/d1/kalit.sh $v"; exit 1; }; done; }
 pg() { npx tsx scripts/d1/pg.mts "$1"; }
-d1() { npx wrangler d1 execute aplus --remote --json --command "$1" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.stringify(JSON.parse(s)[0].results)))'; }
+d1() { npx wrangler d1 execute doyse --remote --json --command "$1" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.stringify(JSON.parse(s)[0].results)))'; }
 
 case "$1" in
 tayyor)

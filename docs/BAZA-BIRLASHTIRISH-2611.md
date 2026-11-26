@@ -39,6 +39,13 @@ Rad etilgan yo'l: A+ ekranlarini DOYSE Worker'ga qayta yozib, keyin ko'chirish. 
 - A+ `MAINT=1` rejimi: `src/lib/d1/sql.ts` (yozuv rad, o'qish ishlaydi), test `tests/d1-maint.test.ts`.
 - Skript: `scripts/baza-birlashtir.sh` (olchov · zaxira · sinov · `KOCHIR=ha` kochir · solishtir).
 
+## 1-bosqich natijasi (26.11, kunduzi — egasi «hozir»)
+- A+ `MAINT=1` (yozuv yopiq), cron handler MAINT da o'zi to'xtaydi (`cf-worker.ts`).
+- Ikki urinish D1 tomonidan to'liq bekor qilindi (baza o'zgarmadi): 1) FK ota jadvali keyin yaratilgan; 2) aylana FK `payments.group_request_id` ↔ `group_requests.payment_id` — D1 importi `defer_foreign_keys` ni ushlamaydi.
+- Yechim: `scripts/sql-tartib.py` — jadvallar FK tartibida, aylana va o'ziga FK ustunlari (`payments.group_request_id`, `topics.parent_id`) avval NULL, keyin 101 ta UPDATE; eksportdagi `DELETE FROM sqlite_sequence` chiqarilmaydi (DOYSE hisoblagichlari saqlanadi).
+- 3-urinish: 169 510 so'rov, 11,7 s. `solishtir`: 89 jadvalda yozuvlar soni bir xil. doyse: 130 jadval, 18 trigger.
+- `APLUS_DB` → `doyse` (`1cb51e9b…`). Eski `aplus` baza 7 kun qoladi (qaytish yo'li).
+
 ## Bosqichlar
 
 ### 0. Tayyorgarlik (xavfsiz, prodga tegmaydi) — 2–3 soat

@@ -58,7 +58,7 @@ kochir)
   [ "$ESKI" = '[{"n": 0}]' ] || { echo "❌ doyse da A+ jadvallari allaqachon bor — ikki marta import qilinmaydi"; exit 1; }
   T=$(date +%F-%H%M); F="$Z/aplus-d1-$T-kochirish.sql"
   W d1 export aplus --remote --output "$F" > /dev/null 2>&1
-  grep -v "_cf_KV" "$F" > "$F.import"
+  python3 scripts/sql-tartib.py "$F" "$F.import"
   W d1 execute doyse --remote --file "$F.import" --yes
   echo "✅ import tugadi. Endi: sh $0 solishtir" ;;
 solishtir)
