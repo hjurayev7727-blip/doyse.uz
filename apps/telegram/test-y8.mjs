@@ -92,3 +92,9 @@ await A.y11la(btn({ k: '1' }));
 assert.ok(html.includes('Javob qabul qilindi'), html.slice(0, 300));
 A.y11lx();
 console.log('✅ m6y: ekranlar ochildi, kazus oqimi va qonun yozuvi chizildi');
+// 26.11: yangi imkoniyatlar A+ («Milliy sertifikat») rejimida ham — Bosh, Mashq, DOYSE
+{
+  const m6 = fs.readFileSync(new URL('./src/m6.js', import.meta.url), 'utf8');
+  for (const [f, w] of [['sxBosh', 'm6yHome'], ['sxMashq', 'm6yMashq'], ['sxDoyse', 'm6yGrid']])
+    assert.ok(new RegExp('function ' + f + '\\(\\)\\{[^\\n]*' + w).test(m6), f + ' da ' + w + ' yo‘q');
+}
