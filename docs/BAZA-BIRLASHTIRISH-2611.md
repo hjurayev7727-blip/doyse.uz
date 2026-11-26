@@ -30,6 +30,15 @@ Nega shu yo'l:
 
 Rad etilgan yo'l: A+ ekranlarini DOYSE Worker'ga qayta yozib, keyin ko'chirish. Bu haftalar oladi va xatolar xavfi katta. U 4-bosqichda, asta-sekin qilinadi.
 
+## 0-bosqich natijasi (26.11, 14:40)
+- Hajm: `doyse` 45,5 MB (39 jadval), `aplus` 47,4 MB (89 jadval) — birga ~93 MB (chegara 10 GB).
+- Yuklama (24 soat): yozuv so'rovlari 6 945 + 6 068, o'qish 31 ming + 25 ming so'rov.
+- Prod nomlari solishtirildi: to'qnashuv faqat `_cf_KV` (Cloudflare ichki) — ko'chirishda o'tkaziladi.
+- Zaxira: `ZAXIRA/aplus-d1-2026-11-26-*-birlashtirish-oldi.sql` (54 MB), `ZAXIRA/doyse-d1-2026-11-26-*-birlashtirish-oldi.sql` (46 MB).
+- Lokal sinov (haqiqiy ma'lumot): 129 jadval, FK xato 0, `integrity_check` ok, import ~45 s.
+- A+ `MAINT=1` rejimi: `src/lib/d1/sql.ts` (yozuv rad, o'qish ishlaydi), test `tests/d1-maint.test.ts`.
+- Skript: `scripts/baza-birlashtir.sh` (olchov · zaxira · sinov · `KOCHIR=ha` kochir · solishtir).
+
 ## Bosqichlar
 
 ### 0. Tayyorgarlik (xavfsiz, prodga tegmaydi) — 2–3 soat

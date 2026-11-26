@@ -8,8 +8,17 @@ export interface D1Like {
 }
 interface D1Stmt { all(): Promise<{ results?: Row[]; meta?: { changes?: number } }> }
 
-export function d1Sql(db: D1Like): Sql {
-  const st = (sql: string, p: unknown[] = []) => (p.length ? db.prepare(sql).bind(...p) : db.prepare(sql));
+/** Texnik ishlar (MAINT=1, baza ko'chirilayotganda — docs/BAZA-BIRLASHTIRISH-2611.md): o'qish ishlaydi, yozuv rad etiladi */
+export const MAINT_MSG = "Texnik ishlar ketmoqda — 15 daqiqadan keyin qayta urinib ko'ring.";
+const WRITE = /^\s*(insert|update|delete|replace|create|drop|alter)\b/i;
+export const isWrite = (sql: string) => WRITE.test(sql);
+
+export function d1Sql(db: D1Like, maint = false): Sql {
+  const st0 = (sql: string, p: unknown[] = []) => (p.length ? db.prepare(sql).bind(...p) : db.prepare(sql));
+  const st = (sql: string, p: unknown[] = []) => {
+    if (maint && isWrite(sql)) throw new Error(MAINT_MSG);
+    return st0(sql, p);
+  };
   return {
     all: async (sql, p) => (await st(sql, p).all()).results ?? [],
     run: async (sql, p) => {
