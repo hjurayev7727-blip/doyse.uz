@@ -7,7 +7,6 @@ import { whoAuth } from './premium.mjs';
 import { tierOf, weekList, jsonPut, shortName, tqTake } from './mini6.mjs';
 import { ask, cost, month, rl } from './sayt4.mjs';
 import { scoreOf, rankOf, streakOf, weekStart, DAY } from './engage.mjs';
-import { isAdminTg } from './auth.mjs';
 import { uidOf } from './y9.mjs';
 import { giveCoins } from './v33.mjs';
 import { now, dayTK, rnd, str, strML, sha, kvUpdate } from './util.mjs';
@@ -261,24 +260,7 @@ export const PUBLIC_Y8 = {
   async 'y8.qonun'(S, b) {
     const w = await who(S, b);
     if (!w) return { err: 'auth' };
-    return { ok: 1, list: (await S.get('y8qn')) || [], admin: isAdminTg(S, w.tg) ? 1 : 0 };
-  },
-  async 'y8.qonun.add'(S, b) {
-    const w = await who(S, b);
-    if (!w || !isAdminTg(S, w.tg)) return { err: 'auth' };
-    const L = (await S.get('y8qn')) || [];
-    if (b.del) {
-      await S.set(
-        'y8qn',
-        L.filter(x => x.id !== String(b.del)),
-      );
-    } else {
-      const x = qonunClean(b);
-      if (!x) return fail('bad');
-      L.unshift({ id: rnd(8), ts: now(), ...x });
-      await S.set('y8qn', L.slice(0, 30));
-    }
-    return PUBLIC_Y8['y8.qonun'](S, b);
+    return { ok: 1, list: (await S.get('y8qn')) || [] };
   },
 
   async 'y8.ai.info'(S, b) {
@@ -385,3 +367,27 @@ async function pasport(S, pk, name) {
     u = ((await S.get('y8uni')) || {})[pk];
   return { name: shortName(name).name, rank: rankOf(sc.score).name, sc, st, badges, best, otm: OTM[u] || '' };
 }
+// 26.11 (egasi 3-poll): «Qonun o'zgardi» yozuvini qo'shish/o'chirish — faqat admin.doyse.uz (admin gateway)
+export const ADMIN_Y8 = {
+  async 'qonun.add'(S, b) {
+    if (typeof b.qs === 'string')
+      try {
+        b = { ...b, qs: JSON.parse(b.qs) }; // panel formasi JSON matn yuboradi
+      } catch {
+        return fail('bad');
+      }
+    const L = (await S.get('y8qn')) || [];
+    if (b.del) {
+      await S.set(
+        'y8qn',
+        L.filter(x => x.id !== String(b.del)),
+      );
+    } else {
+      const x = qonunClean(b);
+      if (!x) return fail('bad');
+      L.unshift({ id: rnd(8), ts: now(), ...x });
+      await S.set('y8qn', L.slice(0, 30));
+    }
+    return { ok: 1, n: (await S.get('y8qn'))?.length || 0 };
+  },
+};

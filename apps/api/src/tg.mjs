@@ -17,7 +17,7 @@ import { tgApi, enqueue, REPLY } from './outbox.mjs';
 import { stokDropFor } from './stok.mjs';
 import { webLoginConfirm, webLoginInfo } from './sayt.mjs';
 import { enrollments, enrollForRoom, fanOf, memEnsure, fanEnsure, useEnroll, FAN_DEF, fanList } from './fan.mjs';
-import { memSet, contentGr, isHome, homeFan, newPk, legacyGr } from './mem.mjs';
+import { memSet, memPatch, contentGr, isHome, homeFan, newPk, legacyGr } from './mem.mjs';
 import { fioReg } from './fio.mjs';
 import { issueToken, pwGen, siteAdmin, isAdminTg, adminRows } from './auth.mjs';
 import { mnomOf } from './game.mjs';
@@ -1639,6 +1639,11 @@ export const PUBLIC_TG = {
       String(b.fan || '') || (b.gr ? await fanOf(S, String(b.gr)) : '') || (await S.get('enl_' + u.tg)) || '';
     const e = L.find(x => x.fan === want || x.gr === want) || L.find(x => x.pk === u.pk) || L[0];
     if (!e) return { err: 'noreg', bot: S.env?.BOT_USERNAME || '' };
+    // 26.11 (egasi 3-poll): «Shtab» — bot admin/ustoz kodida yozgan texnik nom; profil, reyting va o'yin muallifida Telegram ismi chiqsin
+    if (e.name === 'Shtab') {
+      const nm = cleanName([d.user.first_name, d.user.last_name].filter(Boolean).join(' ')).slice(0, 40);
+      if (nm && nm !== 'Shtab') e.name = (await memPatch(S, e.pk, { name: nm }))?.name || nm;
+    }
     return { ...(await useEnroll(S, u, e)), needTeam: 0, room, ...(jfio ? { jfio } : {}), ...sf }; // v31: oddiy ochilishda jamoa so'ralmaydi (faqat havola/QR bilan qo'shilganda yoki seminar lobbisida)
   },
   // 10.10 (poll #7): talaba telefonidagi JS xatosi / kirishda qolib ketish — kunlik xulosa uchun (kv cerr_<kun>, 200 tagacha)

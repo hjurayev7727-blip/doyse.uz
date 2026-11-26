@@ -274,7 +274,7 @@ const ugCard = g => ({
   p: g.p || 0,
   r: r1(g),
   k: g.rk || 0,
-  by: g.by,
+  by: g.by === 'Shtab' ? '' : g.by, // 26.11: texnik nom (bot admin kodi) muallif sifatida ko'rinmasin
   cr: g.cr ? 1 : 0,
   st: g.st || '',
   why: g.st === 'no' ? g.why || '' : '',
@@ -819,6 +819,7 @@ export const PUBLIC_SAYT3 = {
     if (!g) return { err: 'id' };
     const { tg, rs, coins, ...pub } = g,
       top = ((await S.get('ugr_' + g.id)) || []).slice(0, 10).map(r => ({ n: r.n, ok: r.ok, nn: r.nn }));
+    if (pub.by === 'Shtab') pub.by = '';
     return { ok: 1, ...pub, r: r1(g), k: g.rk || 0, id: 'u-' + g.id, gid: g.id, fan: 'u', t: '', top };
   },
   async 'ug.res'(S, b) {

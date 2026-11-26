@@ -1,5 +1,5 @@
 # Admin v3: ekran → amal jadvali
-YASALGAN — `node apps/admin/scripts/ekranlar.mjs` (qo'lda tahrirlamang). Jami 295 amal: ekranda 213, ustoz dars vositasi (faqat zaxira) 30, faqat zaxira 52.
+YASALGAN — `node apps/admin/scripts/ekranlar.mjs` (qo'lda tahrirlamang). Jami 303 amal: ekranda 213, ustoz dars vositasi (faqat zaxira) 30, faqat zaxira 60.
 Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar» → umumiy forma (`/amal/<tomon>/<amal>`) orqali ishlaydi (tasdiq oynasi + jurnal bilan).
 
 ## Ekranlarda (213)
@@ -253,7 +253,7 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `qvz.list` | Quiz vazifalari va natijalar | ko'rish | — |
 | DOYSE | `qvz.new` | Quiz vazifasi yaratish | o'zgartiradi | — |
 
-## Faqat zaxirada — qolganlari (52)
+## Faqat zaxirada — qolganlari (60)
 Bir martalik/eskirgan tuzatishlar, kirish (parol, token), cron qo'lda ishga tushirish, xom eksport va ekranga hali chiqmagan kam ishlatiladigan amallar.
 | Tomon | Amal | Nima | Turi | Ekran |
 |---|---|---|---|---|
@@ -293,9 +293,17 @@ Bir martalik/eskirgan tuzatishlar, kirish (parol, token), cron qo'lda ishga tush
 | DOYSE | `logout` | Chiqish (tokenni o'chirish) | o'zgartiradi | — |
 | DOYSE | `whoami` | Kim kirganini aniqlash (rol, guruhlar) | ko'rish | — |
 | DOYSE | `bank.all` | Savollar banki (to'liq) | ko'rish | — |
+| DOYSE | `chat.del` | Chat yozuvini o'chirish (ban=1 — muallifni bloklash) | o'zgartiradi | — |
 | DOYSE | `dhn.setup` | DHN guruhi bir martalik sozlash | o'zgartiradi | — |
+| DOYSE | `kazus.add` | Yopiq kazus qo'shish (variantlar har qatorda) | o'zgartiradi | — |
 | DOYSE | `news.set` | Yangiliklarni almashtirish | o'zgartiradi | — |
+| DOYSE | `qonun.add` | «Qonun o'zgardi» yozuvi (del — o'chirish) | o'zgartiradi | — |
 | DOYSE | `qz.check` | Savolni tekshirish | ko'rish | — |
+| DOYSE | `season.open` | Mavsum poygasini ochish (reyting noldan) | o'zgartiradi | — |
+| DOYSE | `shop.del` | Sovg'ani o'chirish | o'zgartiradi | — |
+| DOYSE | `shop.item` | Sovg'a qo'shish (tangada; grand=1 — mavsum bosh sovrini) | o'zgartiradi | — |
+| DOYSE | `shop.order` | Sovg'a buyurtmasi: topshirildi (1) yoki rad (0 — tanga qaytadi) | o'zgartiradi | — |
+| DOYSE | `shop.view` | Do'kon, poyga, chat va kazus banki holati | ko'rish | — |
 | DOYSE | `ug.full` | O'yin to'liq matni | ko'rish | — |
 | DOYSE | `vid.del` | Videoni o'chirish | o'zgartiradi | — |
 | DOYSE | `arch.add` | Seminar natijasini arxivga yozish | o'zgartiradi | — |

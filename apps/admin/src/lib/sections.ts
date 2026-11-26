@@ -54,6 +54,14 @@ export const EXAM_DATE: FieldSpec = { label: "Imtihon sanasi", kind: "date", hin
 export const AMAL_FIELD: Record<string, Record<string, FieldSpec>> = {
   "adm.fan.name": { n: { label: "Yangi nomi", hint: "bo'sh qoldirilsa — asl nom qaytadi" } },
   "exam.set": { date: EXAM_DATE },
+  // 26.11 (3-poll): Mini App'dan ko'chgan do'kon/poyga amallari
+  "shop.item": { n: { label: "Sovg'a nomi", hint: "masalan: AirPods; nomida kitob/futbolka/quloqchin/telefon bo'lsa — Mini App'da mos rasm" }, d: { label: "Izoh" }, p: { label: "Narxi (tanga)", kind: "num" }, q: { label: "Soni", kind: "num" }, grand: { label: "Mavsum bosh sovrinimi", kind: "pick", options: [["0", "Yo'q — oddiy sovg'a"], ["1", "Ha — bosh sovrin (narx va son shart emas)"]] } },
+  "shop.del": { id: { label: "Sovg'a ID", hint: "«Do'kon holati» ro'yxatidan" } },
+  "shop.order": { id: { label: "Buyurtma ID", hint: "«Do'kon holati» ro'yxatidan" }, ok: { label: "Qaror", kind: "pick", options: [["1", "Topshirildi"], ["0", "Rad etish — tanga qaytadi"]] } },
+  "season.open": { n: { label: "Mavsum nomi", hint: "masalan: Qish 2026" }, days: { label: "Necha kun", kind: "num", hint: "1–366; reyting noldan boshlanadi" } },
+  "kazus.add": { q: { label: "Savol", kind: "long" }, o: { label: "Variantlar", kind: "lines", hint: "har qatorda bitta, 2–4 ta" }, c: { label: "To'g'ri variant raqami", kind: "num", hint: "0 — birinchisi" } },
+  "chat.del": { id: { label: "Xabar ID", hint: "«Do'kon holati» → chat" }, ban: { label: "Muallif bloklansinmi", kind: "pick", options: [["0", "Yo'q — faqat xabar"], ["1", "Ha — barcha xabarlari o'chadi"]] } },
+  "qonun.add": { t: { label: "Sarlavha" }, d: { label: "Nima o'zgardi", kind: "long" }, url: { label: "lex.uz havolasi" }, qs: { label: "Savollar", kind: "json", hint: '[{"q":"Savol?","o":["A","B"],"c":0}] — 3 tagacha, ixtiyoriy' }, del: { label: "O'chiriladigan yozuv ID", hint: "faqat o'chirishda; qolganini bo'sh qoldiring" } },
 };
 
 // Forma qiymatini tekshirish (bo'sh — o'tkaziladi: parametrlar ixtiyoriy). Xato bo'lsa — odam tilida sabab

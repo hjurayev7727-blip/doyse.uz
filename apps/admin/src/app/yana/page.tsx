@@ -9,6 +9,7 @@ const ASOSIY: T[] = [
   ["/xabarlar", "Ommaviy xabar", "hammaga yoki guruhga bot xabari, tarix", "send", ""],
   ["/kontent?t=shikoyatlar", "Shikoyatlar", "savol va o'yin shikoyatlari", "flag", "r"],
   ["/seminar?t=doska", "Doska", "ulangan proyektorlar va doska pulti", "board", "k"],
+  ["/amal/doyse/shop.view", "Do'kon va poyga", "sovg'alar, buyurtmalar, mavsum, chat, yopiq kazus (Mini App'dan ko'chdi)", "star", "k"],
   ["/matnlar", "Sozlama", "tariflar, to'lov, bot matnlari, promo-kodlar", "gear", "k"],
   ["/statistika?t=server", "Texnik", "server holati, xatolar, zaxira", "wrench", "w"],
 ];

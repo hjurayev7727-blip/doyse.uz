@@ -68,19 +68,13 @@ A.y8liga=async()=>{const r=await load('OTM ligasi','y8.liga');if(r)ligaDraw(r)};
 A.y8uni=e=>busy(e,async()=>{const r=await call('y8.liga.set',{u:e.dataset.u},12000);if(!bad(r))ligaDraw(r)});
 
 /* 5. qonun */
-let QN=[],ADM=0;
-function qnList(){set((QN.length?QN.map((x,i)=>btn('y8qopen',E(x.t),'wh',' data-i="'+i+'"')).join(''):card(note('Hozircha yangi yozuv yo‘q.')))+(ADM?btn('y8qform','+ Yozuv qo‘shish (admin)','wh'):''))}
-A.y8qonun=async()=>{const r=await load('Qonun o‘zgardi','y8.qonun');if(r){QN=r.list;ADM=r.admin;qnList()}};
+let QN=[];   // 26.11 (3-poll): yozuv qo'shish/o'chirish — admin.doyse.uz (qonun.add)
+function qnList(){set((QN.length?QN.map((x,i)=>btn('y8qopen',E(x.t),'wh',' data-i="'+i+'"')).join(''):card(note('Hozircha yangi yozuv yo‘q.'))))}
+A.y8qonun=async()=>{const r=await load('Qonun o‘zgardi','y8.qonun');if(r){QN=r.list;qnList()}};
 A.y8qback=()=>qnList();
 A.y8qopen=e=>{const x=QN[+e.dataset.i];if(!x)return;set(card('<b>'+E(x.t)+'</b><p>'+E(x.d)+'</p>')+btn('link','lex.uz da o‘qish','wh',' data-u="'+E(x.url)+'"')+
- x.qs.map((q,n)=>card('<b>'+(n+1)+'. '+E(q.q)+'</b>'+q.o.map((o,j)=>btn('y8qa',E(o),'wh',' data-ok="'+(j===q.c?1:0)+'"')).join(''))).join('')+(ADM?btn('y8qdel','O‘chirish (admin)','wh',' data-id="'+x.id+'"'):'')+btn('y8qback','‹ Ro‘yxat','wh'))};
+ x.qs.map((q,n)=>card('<b>'+(n+1)+'. '+E(q.q)+'</b>'+q.o.map((o,j)=>btn('y8qa',E(o),'wh',' data-ok="'+(j===q.c?1:0)+'"')).join(''))).join('')+btn('y8qback','‹ Ro‘yxat','wh'))};
 A.y8qa=e=>{e.parentElement.querySelectorAll('button').forEach(b=>{b.disabled=true;if(b.dataset.ok==='1')b.classList.add('y8ok')});if(e.dataset.ok!=='1')e.classList.add('y8no')};
-A.y8qdel=e=>busy(e,async()=>{const r=await call('y8.qonun.add',{del:e.dataset.id},12000);if(!bad(r)){QN=r.list;qnList()}});
-A.y8qform=()=>set('<input class="in" id="y8qt" placeholder="Sarlavha" maxlength="140"><textarea class="in" id="y8qd" rows="5" placeholder="Nima o‘zgardi" maxlength="1200"></textarea><input class="in" id="y8qu" placeholder="https://lex.uz/docs/…">'+
- [1,2,3].map(n=>'<textarea class="in" id="y8qq'+n+'" rows="4" placeholder="'+n+'-savol (ixtiyoriy)&#10;1-qator: savol&#10;keyingi qatorlar: variantlar, to‘g‘risi oldiga *"></textarea>').join('')+btn('y8qsave','Saqlash'));
-A.y8qsave=e=>busy(e,async()=>{const v=id=>(q$('#'+id)||{}).value||'';
- const qs=[1,2,3].map(n=>v('y8qq'+n).split('\n').map(s=>s.trim()).filter(Boolean)).filter(l=>l.length).map(l=>{const o=l.slice(1);return {q:l[0],o:o.map(s=>s.replace(/^\*\s*/,'')),c:o.findIndex(s=>s[0]==='*')}});
- const r=await call('y8.qonun.add',{t:v('y8qt'),d:v('y8qd'),url:v('y8qu').trim(),qs},12000);if(!bad(r)){QN=r.list;qnList()}});
 
 /* 6–8. AI */
 let AI=null,SUD=null;
@@ -136,23 +130,13 @@ function shopDraw(r){SH=r;const S=r.season,grand=r.items.filter(x=>x.grand),item
  '<div class="y9packs">'+(r.packs||[]).map(p=>'<button type="button" class="y9pk'+(p.k==='5k'?' on':'')+'" data-a="y9pack" data-k="'+p.k+'"><b>🪙 '+fm(p.n)+'</b><small>'+fm(p.p)+' so‘m</small></button>').join('')+'</div>'+
  (S?card('<small>MAVSUM POYGASI · '+E(S.name)+'</small>'+(grand.length?pic(SVP(grand[0])||'img/sv-telefon','y9gp'):'')+'<div class="y8big">'+(grand.length?E(grand[0].n):'Bosh sovrin')+'</div>'+note('Mavsumda eng ko‘p tanga topgan 1-o‘rin oladi · '+new Date(S.until).toLocaleDateString('ru-RU')+' gacha')+
   (top.length?'<div class="y4pod">'+pod(top[1],2)+pod(top[0],1)+pod(top[2],3)+'</div>':'')+
-  '<div class="bar"><i style="width:'+Math.min(100,Math.max(1,Math.round(mine*100/(r.goal||1e6))))+'%"></i></div>'+note('Siz: '+fm(mine)+' 🪙'+(S.place?' · '+S.place+'-o‘rin':'')+(gap?' · 1-o‘ringa '+fm(gap)+' 🪙':'')+' · orzu chizig‘i '+fm(r.goal)+' 🪙')+
-  grand.map(x=>r.admin?btn('y9del','Bosh sovrinni o‘chirish','wh',' data-id="'+x.id+'"'):'').join('')):card(note('Mavsum poygasi hali ochilmagan.')))+
- '<div class="h2">Sovg‘alar</div>'+(items.length?'<div class="y4grid">'+items.map((x,i)=>'<div class="y4t">'+pic(SVP(x)||PIC[i%PIC.length])+'<b>'+E(x.n)+'</b><small>'+E(x.d)+(x.d?' · ':'')+'qoldi: '+x.q+'</small><button type="button" class="y4price" data-a="y9buy" data-id="'+x.id+'"'+(x.q&&r.yb>=x.p?'':' disabled')+'>🪙 '+fm(x.p)+'</button>'+(r.admin?'<button type="button" class="y9l" data-a="y9del" data-id="'+x.id+'">O‘chirish</button>':'')+'</div>').join('')+'</div>':card(note('Sovg‘alar tez orada qo‘shiladi.')))+
- (r.orders.length?'<div class="h2">Buyurtmalar</div>'+r.orders.map(o=>card('<b>'+E(o.item)+'</b>'+note((o.name?E(o.name)+' · ':'')+ST[o.st])+(r.admin&&o.st==='new'?btn('y9ord','Topshirildi','yl',' data-op="ok" data-id="'+o.id+'"')+btn('y9ord','Rad etish','wh',' data-op="no" data-id="'+o.id+'"'):''))).join(''):'')+
- btn('y8go','▶ Tanga yig‘ish — bugungi kazus','yl y4cta',' data-k="kz"')+btn('y9gift','Do‘stga tanga sovg‘a qilish','wh')+btn('y8go','Bezaklar — tanga do‘koni','wh',' data-tab="4"')+(r.admin?btn('y9admin','Boshqaruv (admin)','wh'):''))}
+  (S.staff?note('Ustoz va admin poygada qatnashmaydi — reyting va sovrin faqat talabalar uchun.'):'<div class="bar"><i style="width:'+Math.min(100,Math.max(1,Math.round(mine*100/(r.goal||1e6))))+'%"></i></div>'+note('Siz: '+fm(mine)+' 🪙'+(S.place?' · '+S.place+'-o‘rin':'')+(gap?' · 1-o‘ringa '+fm(gap)+' 🪙':'')+' · orzu chizig‘i '+fm(r.goal)+' 🪙'))):card(note('Mavsum poygasi hali ochilmagan.')))+
+ '<div class="h2">Sovg‘alar</div>'+(items.length?'<div class="y4grid">'+items.map((x,i)=>'<div class="y4t">'+pic(SVP(x)||PIC[i%PIC.length])+'<b>'+E(x.n)+'</b><small>'+E(x.d)+(x.d?' · ':'')+'qoldi: '+x.q+'</small><button type="button" class="y4price" data-a="y9buy" data-id="'+x.id+'"'+(x.q&&r.yb>=x.p?'':' disabled')+'>🪙 '+fm(x.p)+'</button>'+'</div>').join('')+'</div>':card(note('Sovg‘alar tez orada qo‘shiladi.')))+
+ (r.orders.length?'<div class="h2">Buyurtmalar</div>'+r.orders.map(o=>card('<b>'+E(o.item)+'</b>'+note(ST[o.st]))).join(''):'')+
+ btn('y8go','▶ Tanga yig‘ish — bugungi kazus','yl y4cta',' data-k="kz"')+btn('y9gift','Do‘stga tanga sovg‘a qilish','wh')+btn('y8go','Bezaklar — tanga do‘koni','wh',' data-tab="4"'))}
 A.y9pack=e=>busy(e,async()=>{const r=await call('y9.coin.buy',{k:e.dataset.k},15000);if(!r||!r.url){const x=r&&(r.e||r.err);return toast(x==='method'?'Payme hozircha o‘chiq.':errT(r))}W.m6pay&&W.m6pay(r)});
 A.y9shop=async()=>{const r=await load('Sovg‘alar','y9.shop');if(r)shopDraw(r)};
-const adm=async o=>{const r=await call('y9.adm',o,12000);if(!bad9(r)){shopDraw(r);toast('Saqlandi')}};
 A.y9buy=e=>busy(e,async()=>{const r=await call('y9.buy',{id:e.dataset.id},12000);if(!bad9(r)){shopDraw(r);toast('Buyurtma qabul qilindi')}});
-A.y9del=e=>busy(e,()=>adm({op:'del',id:e.dataset.id}));
-A.y9ord=e=>busy(e,()=>adm({op:e.dataset.op,id:e.dataset.id}));
-A.y9admin=()=>set(card('<b>Mavsum ochish</b>'+inp('y9sn','Nomi, masalan Bahor 2027')+inp('y9sd','Necha kun')+btn('y9season','Ochish (reyting noldan)'))+
- card('<b>Sovg‘a qo‘shish</b>'+inp('y9n','Nomi')+inp('y9d','Izoh')+inp('y9p','Narxi (tanga)')+inp('y9q','Soni')+btn('y9add','Qo‘shish')+btn('y9add','Bosh sovrin qilib qo‘shish','wh',' data-g="1"'))+
- card('<b>Yopiq kazus qo‘shish</b><textarea class="in" id="y9k" rows="6" placeholder="1-qator: savol&#10;keyingi qatorlar: variantlar, to‘g‘risi oldiga *"></textarea>'+btn('y9kz','Qo‘shish'))+btn('y9shop','‹ Orqaga','wh'));
-A.y9season=e=>busy(e,()=>adm({op:'season',n:v('y9sn'),days:+v('y9sd')}));
-A.y9add=e=>busy(e,()=>adm({op:'item',n:v('y9n'),d:v('y9d'),p:+v('y9p'),q:+v('y9q'),grand:e.dataset.g?1:0}));
-A.y9kz=e=>busy(e,()=>{const l=v('y9k').split('\n').map(s=>s.trim()).filter(Boolean),o=l.slice(1);return adm({op:'kazus',q:l[0],o:o.map(s=>s.replace(/^\*\s*/,'')),c:o.findIndex(s=>s[0]==='*')})});
 A.y9gift=async()=>{const r=await load('Tanga sovg‘asi','y8.pas');if(!r)return;
  set(card('<span class="sm">Sizning kodingiz</span><b data-nl style="word-break:break-all">'+r.id+'</b>'+btn('y9code','Kodni ulashish','wh',' data-c="'+r.id+'"'))+card(inp('y9gc','Do‘stingizning kodi')+inp('y9gn','Tanga (10–100)')+btn('y9send','Yuborish')+note('10% komissiya. Kuniga 100 tagacha. Tanga pulga sotilmaydi.')))};
 A.y9code=e=>share(botU()+'?startapp=pas_'+e.dataset.c,'Mening kodim: '+e.dataset.c);
@@ -161,14 +145,13 @@ A.y9send=e=>busy(e,async()=>{const r=await call('y9.gift',{code:v('y9gc'),n:+v('
 /* 10. Umumiy chat: ochiq turganda 15 soniyada yangilanadi */
 let ct=0;
 function chatDraw(r){const o=q$('#y9cl');if(!o)return;
- o.innerHTML=r.list.length?r.list.map(m=>'<div class="cd'+(m.me?' y8me':'')+'"><span class="sm">'+E(m.n)+(m.r?' · shikoyat: '+m.r:'')+'</span><p data-nl>'+E(m.t)+'</p>'+
-  (!m.me?'<button type="button" class="y9l" data-a="y9rep" data-id="'+m.id+'">Shikoyat</button>':'')+(r.admin?'<button type="button" class="y9l" data-a="y9mod" data-id="'+m.id+'">O‘chirish</button>'+(m.me?'':'<button type="button" class="y9l" data-a="y9mod" data-id="'+m.id+'" data-ban="1">Bloklash</button>'):'')+'</div>').join(''):card(note('Hali xabar yo‘q — birinchi bo‘ling.'))}
+ o.innerHTML=r.list.length?r.list.map(m=>'<div class="cd'+(m.me?' y8me':'')+'"><span class="sm">'+E(m.n)+'</span><p data-nl>'+E(m.t)+'</p>'+
+  (!m.me?'<button type="button" class="y9l" data-a="y9rep" data-id="'+m.id+'">Shikoyat</button>':'')+'</div>').join(''):card(note('Hali xabar yo‘q — birinchi bo‘ling.'))}
 const chatGet=async()=>{if(!q$('#y9cl'))return clearInterval(ct);const r=await call('y9.chat',{},12000);if(r&&r.ok)chatDraw(r)};
 A.y9chat=()=>{open('Chat',note('Hurmat bilan yozing. 3 ta shikoyat tushgan xabar yashiriladi.')+'<div id="y9cl" class="y8" aria-live="polite"></div><textarea class="in" id="y9ct" rows="2" maxlength="300" placeholder="Xabar"></textarea>'+btn('y9say','Yuborish'));clearInterval(ct);ct=setInterval(chatGet,15000);chatGet()};
 const chatDo=async(a,o)=>{const r=await call(a,o,12000);if(!bad9(r)){chatDraw(r);return true}};
 A.y9say=e=>busy(e,async()=>{const t=q$('#y9ct');if(t&&t.value.trim()&&await chatDo('y9.say',{t:t.value}))t.value=''});
 A.y9rep=e=>busy(e,()=>chatDo('y9.report',{id:e.dataset.id}));
-A.y9mod=e=>busy(e,()=>chatDo('y9.mod',{id:e.dataset.id,ban:e.dataset.ban?1:0}));
 /* 11. Vazifalar, Mavsum yo'li, OTM maqsadi (mukofot — tanga) */
 const bar=(h,n)=>'<div class="bar"><i style="width:'+Math.min(100,Math.round(h*100/Math.max(1,n)))+'%"></i></div>';
 const claim=(id,t,on,got)=>got?note('✓ Olingan'):btn('y10c',t,on?'yl':'wh',' data-id="'+id+'"'+(on?'':' disabled'));

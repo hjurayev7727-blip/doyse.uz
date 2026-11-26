@@ -298,6 +298,14 @@ Ustun «ustoz ham» — `scope.mjs` bo'yicha seminarchi ustoz ham chaqira oladi 
 | Fan mavzulari (DHN/arena) | `dhn.topics.get` | shtab_dhn.js, panel33.js | dhn.mjs:270 | R | kv | ustoz ham |
 | Fan mavzularini ochish/yopish | `dhn.topics.set` | shtab_dhn.js | dhn.mjs:271 | W | kv | ustoz ham |
 | DHN guruhi bir martalik sozlash | `dhn.setup` | — (UI yo'q) | dhn.mjs:277 | W | tgu, kv:groups*,cfg_*,dhcl* | eskirgan |
+| Do'kon, poyga, chat va kazus banki holati | `shop.view` | admin.doyse.uz | y9.mjs:1 | R | kv:y9shop,y9season,y9chat,y8kzbank | 26.11: Mini App'dan ko'chdi |
+| Sovg'a qo'shish (tangada; grand=1 — mavsum bosh sovrini) | `shop.item` | admin.doyse.uz | y9.mjs:1 | W | kv:y9shop | 26.11 |
+| Sovg'ani o'chirish | `shop.del` | admin.doyse.uz | y9.mjs:1 | W | kv:y9shop | o'chiradi |
+| Sovg'a buyurtmasi: topshirildi (1) yoki rad (0 — tanga qaytadi) | `shop.order` | admin.doyse.uz | y9.mjs:1 | W | kv:y9shop, tanga | 26.11 |
+| Mavsum poygasini ochish (reyting noldan) | `season.open` | admin.doyse.uz | y9.mjs:1 | W | kv:y9season | eski mavsum y9season_prev ga |
+| Yopiq kazus qo'shish (variantlar har qatorda) | `kazus.add` | admin.doyse.uz | y9.mjs:1 | W | kv:y8kzbank | 26.11 |
+| Chat yozuvini o'chirish (ban=1 — muallifni bloklash) | `chat.del` | admin.doyse.uz | y9.mjs:1 | W | kv:y9chat,y9ban | o'chiradi |
+| «Qonun o'zgardi» yozuvi (del — o'chirish) | `qonun.add` | admin.doyse.uz | y8.mjs:1 | W | kv:y8qn | faqat lex.uz havolasi; qs — JSON |
 | Yangiliklar ro'yxati | `news.get` | panel33.js, admin2.js | fan.mjs:172 | R | kv:news* |  |
 | Yangiliklarni almashtirish | `news.set` | — (UI yo'q) | fan.mjs:174 | W | kv:news* |  |
 | Yangilik qo'shish | `news.add` | panel33.js, admin2.js | fan.mjs:175 | W | kv:news* |  |

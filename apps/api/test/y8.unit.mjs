@@ -64,8 +64,8 @@ async function user(tg, name, extra = {}) {
 }
 import { PUBLIC_V33 } from '../src/v33.mjs';
 import { PUBLIC_Y10, passLevel, kzPost } from '../src/y10.mjs';
-import { PUBLIC_Y9 } from '../src/y9.mjs';
-import { PUBLIC_Y8, kazusOf, forecast, qonunClean, ligaRows } from '../src/y8.mjs';
+import { PUBLIC_Y9, ADMIN_Y9 } from '../src/y9.mjs';
+import { PUBLIC_Y8, ADMIN_Y8, kazusOf, forecast, qonunClean, ligaRows } from '../src/y8.mjs';
 
 const call = (a, b) => PUBLIC_Y8[a](mkS(), b);
 let pass = 0;
@@ -114,9 +114,11 @@ ok(
 
 ok(qonunClean({ t: 'T', d: 'D', url: 'https://evil.uz/x' }) === null, 'qonun: faqat lex.uz');
 const item = { t: 'O‘zgarish', d: 'Matn', url: 'https://lex.uz/docs/1', qs: [{ q: 'S?', o: ['a', 'b'], c: 1 }] };
-ok((await call('y8.qonun.add', { stok: F.stok, ...item })).err === 'auth', 'qonun: talaba qo‘sha olmaydi');
-const q = await call('y8.qonun.add', { stok: A.stok, ...item });
-ok(q.ok && q.list.length === 1 && q.admin === 1, 'qonun: admin qo‘shdi ' + JSON.stringify(q));
+// 26.11 (3-poll): qo'shish faqat admin.doyse.uz (ADMIN xaritasi); Mini App'da amal yo'q
+ok(!PUBLIC_Y8['y8.qonun.add'], 'qonun: Mini App orqali qo‘shib bo‘lmaydi');
+await ADMIN_Y8['qonun.add'](mkS(), { ...item, qs: JSON.stringify(item.qs) });
+const q = await call('y8.qonun', { stok: F.stok });
+ok(q.ok && q.list.length === 1 && q.admin === undefined, 'qonun: admin paneldan qo‘shildi ' + JSON.stringify(q));
 
 // AI: bepulga kuniga 1; kill-switch
 const text = 'Sudga da’vo arizasi. '.repeat(10);
@@ -159,10 +161,19 @@ const U = await user(9101, 'Aliyev Vali'),
   U2 = await user(9102, 'Boqiyev Sami'),
   U3 = await user(9103, 'Davron Ota'),
   U4 = await user(9104, 'Eshmat Jon');
-ok((await c9('y9.adm', { stok: U.stok, op: 'season', n: 'x', days: 5 })).err === 'auth', 'do‘kon: talaba admin emas');
-await c9('y9.adm', { stok: A.stok, op: 'season', n: 'Sinov', days: 5 });
-const sh = await c9('y9.adm', { stok: A.stok, op: 'item', n: 'Kitob', p: 100, q: 1 });
-const item9 = sh.items[0].id;
+const a9 = (a, b) => ADMIN_Y9[a](mkS(), b);
+ok(!PUBLIC_Y9['y9.adm'] && !PUBLIC_Y9['y9.mod'], 'do‘kon: admin amallari Mini App’da yo‘q');
+await a9('season.open', { n: 'Sinov', days: '5' });
+await a9('shop.item', { n: 'Kitob', p: '100', q: '1' });
+const item9 = (await a9('shop.view', {})).items[0].id;
+{
+  const k0 = (await a9('shop.view', {})).kazus;
+  await a9('kazus.add', { q: 'Yopiq kazus?', o: 'A\nB\nC', c: '1' });
+  ok(
+    (await a9('shop.view', {})).kazus === k0 + 1 && (await a9('kazus.add', { q: 'x', o: 'A', c: '0' })).err === 'bad',
+    'kazus: admin paneldan qo‘shildi',
+  );
+}
 const bal9 = async u => (await c9('y9.shop', { stok: u.stok })).yb;
 const b0 = await bal9(U);
 ok(b0 < 100 && (await c9('y9.buy', { stok: U.stok, id: item9 })).err === 'coins', 'do‘kon: tanga yetmaydi');
@@ -179,6 +190,21 @@ ok(
     v9.packs.length === 3,
   'kazus: tanga bir marta, poygada sanaldi, uid chiqmaydi ' + JSON.stringify(v9),
 );
+// 26.11 (3-poll): ustoz va admin poygada yo'q; avval qo'shilib qolgani olib tashlanadi
+const T9 = await user(9109, 'Ustoz Bek');
+D.prepare("UPDATE tg_user SET r = 't' WHERE tg = ?").run(9109);
+{
+  const s = JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('y9season').v);
+  s.rows['9109'] = { n: 'Ustoz', pk: T9.pk, e0: 0 };
+  put('y9season', s);
+}
+const vt9 = await c9('y9.shop', { stok: T9.stok });
+await c9('y9.shop', { stok: A.stok });
+const rows9 = JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('y9season').v).rows;
+ok(
+  vt9.season.staff === 1 && !rows9['9109'] && !rows9['9005'] && rows9['9101'],
+  'poyga: ustoz va admin qatnashmaydi ' + JSON.stringify(Object.keys(rows9)),
+);
 const { giveCoins: gc9 } = await import('../src/v33.mjs');
 await gc9(mkS(), U.pk, 100);
 await new Promise(z => setTimeout(z, 5100));
@@ -191,9 +217,10 @@ ok(
     bought.season.mine === 120,
   'do‘kon: tangaga sotib olindi, poyga sarfdan kamaymaydi ' + JSON.stringify(bought),
 );
-const rej = await c9('y9.adm', { stok: A.stok, op: 'no', id: bought.orders[0].id });
-await c9('y9.adm', { stok: A.stok, op: 'no', id: bought.orders[0].id });
-ok(rej.items[0].q === 1 && (await bal9(U)) === b0 + 120, 'do‘kon: rad — tanga bir marta qaytadi');
+await a9('shop.order', { id: bought.orders[0].id, ok: '0' });
+await a9('shop.order', { id: bought.orders[0].id, ok: '0' });
+const rej = await a9('shop.view', {});
+ok(rej.items[0].q === 1 && rej.orders[0].name && (await bal9(U)) === b0 + 120, 'do‘kon: rad — tanga bir marta qaytadi');
 // tanga paketi: Payme buyurtmasi → to'lov → tanga bir marta
 {
   const { orderPaid, orderGet, COIN_PACKS } = await import('../src/premium.mjs');
@@ -233,8 +260,8 @@ const m = await c9('y9.say', { stok: U.stok, t: 'Salom hammaga' });
 ok(m.ok && m.list.length === 1 && m.list[0].me === 1, 'chat: yuborildi');
 for (const x of [U2, U3, U4]) await c9('y9.report', { stok: x.stok, id: m.list[0].id });
 ok((await c9('y9.chat', { stok: U2.stok })).list.length === 0, 'chat: 3 shikoyat — yashirildi');
-ok((await c9('y9.chat', { stok: A.stok })).list[0].r === 3, 'chat: admin ko‘radi');
-await c9('y9.mod', { stok: A.stok, id: m.list[0].id, ban: 1 });
+ok((await a9('shop.view', {})).chat[0].r === 3, 'chat: admin panelda ko‘radi');
+await a9('chat.del', { id: m.list[0].id, ban: '1' });
 ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: bloklandi');
 
 // --- 26.11: vazifalar va Mavsum yo'li ---

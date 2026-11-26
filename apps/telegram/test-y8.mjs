@@ -54,9 +54,8 @@ assert.ok(html.includes('Sinov javobi') && html.includes('JK 37-modda'), html.sl
 R['y9.shop'] = { ok: 1, yb: 30, goal: 1e6, packs: [{ k: '1k', n: 1000, p: 19900 }], admin: 1, items: [{ id: 'g', n: 'iPhone 18', d: '', p: 0, q: 0, grand: 1 }, { id: 'k', n: 'Kitob', d: 'd', p: 20, q: 1 }], orders: [{ id: 'o', item: 'Kitob', st: 'new', name: 'Ali' }], season: { name: 'Bahor', until: 2e12, mine: 30, place: 1, top: [{ name: 'Ali', yb: 30, me: 1 }] } };
 R['y9.chat'] = { ok: 1, admin: 0, list: [{ id: 'm', n: 'Bek', t: '<img>', me: 0 }] };
 await A.y9shop();
-assert.ok(html.includes('iPhone 18') && html.includes('🪙 20') && html.includes('Topshirildi') && html.includes('y4pod') && html.includes('y9pack'));
-A.y9admin();
-assert.ok(html.includes('y9kz'));
+assert.ok(html.includes('iPhone 18') && html.includes('🪙 20') && !html.includes('Topshirildi') && !html.includes('y9admin') && html.includes('y4pod') && html.includes('y9pack'));
+assert.ok(!A.y9admin && !A.y9mod && !A.y8qform, 'admin amallari Mini App’da yo‘q (admin.doyse.uz)');
 await A.y9gift();
 assert.ok(html.includes('y9send'));
 await A.y9chat();

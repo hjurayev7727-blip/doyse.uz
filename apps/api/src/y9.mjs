@@ -21,7 +21,15 @@ async function me(S, b) {
   const w = await whoAuth(S, b);
   if (!w || isKo(w.pk)) return null;
   const tg = w.tg || (await tgOf(S, w.pk));
-  return { ...w, tg, uid: String(tg || w.pk), admin: isAdminTg(S, tg) };
+  const r = tg ? (await S.db.prepare('SELECT r FROM tg_user WHERE tg = ?').bind(tg).first())?.r : '';
+  // 26.11 (egasi 3-poll): ustoz va admin — talabalar musobaqasida (poyga, sovrin) qatnashmaydi
+  return {
+    ...w,
+    tg,
+    uid: String(tg || w.pk),
+    admin: isAdminTg(S, tg),
+    staff: r === 't' || r === 'w' || isAdminTg(S, tg),
+  };
 }
 // 26.11 (egasi, 12-poll + «o'zim yuristman, to'g'ri»): yagona valyuta — tanga (pulga ham sotiladi). Sovg'alar tangaga, juda qimmat.
 // Mavsum poygasi: qatnashuvchi mavsumda TOPGAN tanga (sarflagani ayirilmaydi) bo'yicha; 1-o'rin — bosh sovrin. 1 000 000 — orzu chizig'i.
@@ -30,6 +38,16 @@ const balOf = async (S, w) => coinBal(S, w.pk);
 // poygaga avtomatik qo'shiladi (do'kon/poyga ochilganda): boshlang'ich «topilgan» qiymati yoziladi
 async function raceJoin(S, w) {
   const s = await S.get('y9season');
+  if (w.staff) {
+    // avval qo'shilib qolgan ustoz/admin — poygadan olib tashlanadi
+    if (s?.rows[w.uid])
+      await kvUpdate(S, 'y9season', null, x => {
+        if (!x?.rows[w.uid]) return undefined;
+        const { [w.uid]: _, ...rows } = x.rows;
+        return { ...x, rows };
+      });
+    return;
+  }
   if (!s || now() > s.until || s.rows[w.uid]) return;
   await walletEnsure(S, w.pk, (await scoreOf(S, w.pk)).ok); // hamyon (va xush kelibsiz tangasi) qo'shilishdan oldin — poygaga sanalmasin
   const e0 = await coinEarned(S, w.pk);
@@ -73,12 +91,11 @@ async function shopView(S, w) {
     yb: await balOf(S, w),
     goal: RACE_GOAL,
     packs: Object.entries(COIN_PACKS).map(([k, [n, p]]) => ({ k, n, p })),
-    admin: w.admin ? 1 : 0,
     items: shop.items,
     orders: shop.orders
-      .filter(o => w.admin || o.uid === w.uid)
+      .filter(o => o.uid === w.uid)
       .slice(0, 50)
-      .map(o => ({ id: o.id, item: o.item, st: o.st, name: w.admin ? o.name : undefined })),
+      .map(o => ({ id: o.id, item: o.item, st: o.st })),
     season: season
       ? {
           name: season.name,
@@ -87,6 +104,7 @@ async function shopView(S, w) {
           top: top.slice(0, 20).map(x => ({ name: x.name, yb: x.yb, me: x.uid === w.uid ? 1 : 0 })),
           mine: top.find(x => x.uid === w.uid)?.yb || 0,
           place: top.findIndex(x => x.uid === w.uid) + 1,
+          ...(w.staff ? { staff: 1 } : {}),
         }
       : null,
   };
@@ -101,15 +119,13 @@ async function chatView(S, w) {
   const L = (await S.get('y9chat')) || [];
   return {
     ok: 1,
-    admin: w.admin ? 1 : 0,
-    list: L.filter(m => w.admin || m.r.length < CHAT_HIDE)
+    list: L.filter(m => m.r.length < CHAT_HIDE)
       .slice(-50)
       .map(m => ({
         id: m.id,
         n: m.n,
         t: m.t,
         me: m.u === w.uid ? 1 : 0,
-        ...(w.admin ? { r: m.r.length } : {}),
       })),
   };
 }
@@ -156,54 +172,6 @@ export const PUBLIC_Y9 = {
     return shopView(S, w);
   },
   // admin: sovg'a qo'shish/o'chirish, buyurtmani topshirish/rad etish, mavsum ochish, yopiq kazus qo'shish
-  async 'y9.adm'(S, b) {
-    const w = await me(S, b);
-    if (!w?.admin) return { err: 'auth' };
-    const op = String(b.op || '');
-    if (op === 'item') {
-      const it = { n: str(b.n, 80), d: str(b.d, 200), p: b.p | 0, q: b.q | 0, grand: b.grand ? 1 : 0 };
-      if (!it.n || (!it.grand && (it.p < 1 || it.q < 1))) return fail('bad');
-      await kvUpdate(S, 'y9shop', { items: [], orders: [] }, s => {
-        s.items = [...s.items, { id: rnd(8), ...it }].slice(-30);
-        return s;
-      });
-    } else if (op === 'del') {
-      await kvUpdate(S, 'y9shop', { items: [], orders: [] }, s => {
-        s.items = s.items.filter(x => x.id !== String(b.id));
-        return s;
-      });
-    } else if (op === 'ok' || op === 'no') {
-      let back = null;
-      await kvUpdate(S, 'y9shop', { items: [], orders: [] }, s => {
-        back = null;
-        const o = s.orders.find(x => x.id === String(b.id) && x.st === 'new');
-        if (!o) return undefined;
-        o.st = op === 'ok' ? 'done' : 'no';
-        if (op === 'no') {
-          back = o;
-          const it = s.items.find(x => x.id === o.iid);
-          if (it) it.q++;
-        }
-        return s;
-      });
-      if (back?.pk) await giveCoins(S, back.pk, back.p);
-    } else if (op === 'season') {
-      const name = str(b.n, 60),
-        days = b.days | 0;
-      if (!name || days < 1 || days > 366) return fail('bad');
-      const old = await S.get('y9season');
-      if (old) await S.set('y9season_prev', old);
-      await S.set('y9season', { name, until: now() + days * 864e5, rows: {} });
-    } else if (op === 'kazus') {
-      const q = str(b.q, 500),
-        o = (Array.isArray(b.o) ? b.o : []).slice(0, 4).map(v => str(v, 200)),
-        c = b.c | 0;
-      if (!q || o.length < 2 || o.some(v => !v) || c < 0 || c >= o.length) return fail('bad');
-      await kvUpdate(S, 'y8kzbank', [], L => [...L, { id: rnd(8), q, o, c }].slice(-400));
-    } else return fail('bad');
-    return shopView(S, w);
-  },
-
   // tanga paketi: Payme buyurtmasi (id «T…»); to'lov tasdiqlangach premium.orderPaid → coinPaid tanga qo'shadi
   async 'y9.coin.buy'(S, b) {
     const w = await me(S, b);
@@ -291,12 +259,87 @@ export const PUBLIC_Y9 = {
     });
     return chatView(S, w);
   },
-  async 'y9.mod'(S, b) {
-    const w = await me(S, b);
-    if (!w?.admin) return { err: 'auth' };
+};
+
+// 26.11 (egasi 3-poll): do'kon, mavsum, yopiq kazus va chat moderatsiyasi — faqat admin.doyse.uz (admin gateway, Access + SAYT_ADMINS).
+// Mini App'da admin tugmalari yo'q; amallar ADMIN xaritasida (index.mjs), ro'yxati docs/ADMIN-INVENTAR.md → packages/api admin-registry.
+async function admOp(S, op, b) {
+  if (op === 'item') {
+    const it = { n: str(b.n, 80), d: str(b.d, 200), p: b.p | 0, q: b.q | 0, grand: b.grand ? 1 : 0 };
+    if (!it.n || (!it.grand && (it.p < 1 || it.q < 1))) return fail('bad');
+    await kvUpdate(S, 'y9shop', { items: [], orders: [] }, s => {
+      s.items = [...s.items, { id: rnd(8), ...it }].slice(-30);
+      return s;
+    });
+  } else if (op === 'del') {
+    await kvUpdate(S, 'y9shop', { items: [], orders: [] }, s => {
+      s.items = s.items.filter(x => x.id !== String(b.id));
+      return s;
+    });
+  } else if (op === 'ok' || op === 'no') {
+    let back = null;
+    await kvUpdate(S, 'y9shop', { items: [], orders: [] }, s => {
+      back = null;
+      const o = s.orders.find(x => x.id === String(b.id) && x.st === 'new');
+      if (!o) return undefined;
+      o.st = op === 'ok' ? 'done' : 'no';
+      if (op === 'no') {
+        back = o;
+        const it = s.items.find(x => x.id === o.iid);
+        if (it) it.q++;
+      }
+      return s;
+    });
+    if (back?.pk) await giveCoins(S, back.pk, back.p);
+  } else if (op === 'season') {
+    const name = str(b.n, 60),
+      days = b.days | 0;
+    if (!name || days < 1 || days > 366) return fail('bad');
+    const old = await S.get('y9season');
+    if (old) await S.set('y9season_prev', old);
+    await S.set('y9season', { name, until: now() + days * 864e5, rows: {} });
+  } else if (op === 'kazus') {
+    const q = str(b.q, 500),
+      o = (Array.isArray(b.o) ? b.o : []).slice(0, 4).map(v => str(v, 200)),
+      c = b.c | 0;
+    if (!q || o.length < 2 || o.some(v => !v) || c < 0 || c >= o.length) return fail('bad');
+    await kvUpdate(S, 'y8kzbank', [], L => [...L, { id: rnd(8), q, o, c }].slice(-400));
+  } else return fail('bad');
+  return { ok: 1 };
+}
+const lines = v =>
+  (Array.isArray(v) ? v : String(v || '').split(/\r?\n|\|/)).map(x => String(x).trim()).filter(Boolean);
+export const ADMIN_Y9 = {
+  async 'shop.view'(S) {
+    const shop = (await S.get('y9shop')) || { items: [], orders: [] },
+      season = await S.get('y9season');
+    return {
+      ok: 1,
+      items: shop.items,
+      orders: shop.orders.slice(0, 100),
+      season: season
+        ? {
+            name: season.name,
+            until: season.until,
+            n: Object.keys(season.rows).length,
+            top: await raceTop(S, season, 20),
+          }
+        : null,
+      kazus: ((await S.get('y8kzbank')) || []).length,
+      chat: ((await S.get('y9chat')) || []).slice(-50).map(m => ({ id: m.id, n: m.n, t: m.t, r: m.r.length })),
+    };
+  },
+  'shop.item': (S, b) =>
+    admOp(S, 'item', { n: b.n, d: b.d, p: Number(b.p), q: Number(b.q), grand: Number(b.grand) === 1 }),
+  'shop.del': (S, b) => admOp(S, 'del', { id: b.id }),
+  'shop.order': (S, b) => admOp(S, Number(b.ok) === 1 ? 'ok' : 'no', { id: b.id }),
+  'season.open': (S, b) => admOp(S, 'season', { n: b.n, days: Number(b.days) }),
+  'kazus.add': (S, b) => admOp(S, 'kazus', { q: b.q, o: lines(b.o), c: Number(b.c) }),
+  async 'chat.del'(S, b) {
     const m = ((await S.get('y9chat')) || []).find(x => x.id === String(b.id));
-    if (m && b.ban) await kvUpdate(S, 'y9ban', {}, v => ({ ...v, [m.u]: 1 }));
-    await kvUpdate(S, 'y9chat', [], L => L.filter(x => (b.ban && m ? x.u !== m.u : x.id !== String(b.id))));
-    return chatView(S, w);
+    if (!m) return fail('bad');
+    if (Number(b.ban) === 1) await kvUpdate(S, 'y9ban', {}, v => ({ ...v, [m.u]: 1 }));
+    await kvUpdate(S, 'y9chat', [], L => L.filter(x => (Number(b.ban) === 1 ? x.u !== m.u : x.id !== m.id)));
+    return { ok: 1 };
   },
 };
