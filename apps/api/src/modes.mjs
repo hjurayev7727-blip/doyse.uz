@@ -106,6 +106,40 @@ const pub = (q, r) => {
   };
 };
 
+// sertifikat banki → Blits savollari (variantlar aralashtiriladi; c — to'g'ri javob indeksi, mijoz tekshiradi — fanlardagi Blits kabi)
+async function sertBlitz(S, r) {
+  const R = await S.db
+    .prepare(
+      "SELECT id, qonun, q, o, c, e, modda FROM sert_savol WHERE tur = 'y1' AND holat = 'ok' ORDER BY random() LIMIT ?",
+    )
+    .bind(BLITZ_N)
+    .all();
+  return (R.results || [])
+    .map(x => {
+      let o;
+      try {
+        o = JSON.parse(x.o || '[]');
+      } catch {
+        return null;
+      }
+      if (!Array.isArray(o) || o.length < 2 || !o[x.c]) return null;
+      const p = shuf(
+        o.map((_, i) => i),
+        r,
+      );
+      return {
+        id: 's' + x.id,
+        t: x.qonun,
+        q: x.q,
+        o: p.map(i => o[i]),
+        c: p.indexOf(x.c),
+        e: x.e,
+        ...(x.modda ? { s: 'Manba: ' + x.modda } : {}),
+      };
+    })
+    .filter(Boolean);
+}
+
 export const PUBLIC_MODES = {
   async 'mode.home'(S, b) {
     const w = await whoAuth(S, b);
@@ -131,6 +165,16 @@ export const PUBLIC_MODES = {
   async 'blitz.start'(S, b) {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };
+    if (b.bank === 'sert') {
+      // 26.11 (egasi 4-poll): «Milliy sertifikat» rejimida Blits — sertifikat banki (sert_savol, bir javobli), qoidasi fanlardagi bilan bir xil
+      if (!rateOk('bz:' + w.pk, 6)) return { err: 'slow' };
+      const f = await freeUse(S, w, 'b');
+      if (f.err) return f;
+      const qs = await sertBlitz(S, rng('bzs' + w.pk + now()));
+      if (qs.length < 5) return { err: 'kam' };
+      ev(S, w, 'practice.started', { mode: 'blits', subject: 'sert' });
+      return { ok: 1, sec: blitzSec(qs), qs };
+    }
     const nj = notJh(w);
     if (nj) return nj;
     if (!rateOk('bz:' + w.pk, 6)) return { err: 'slow' };

@@ -348,7 +348,7 @@ async function finish(o,res,ok,tot){
   if(o.kind==='tq'){const loc=tpLocal(res),r=KOM()?null:net(await callR('m6.tq.done',Object.assign({fan:o.fan,res:ans},o.topics?{topics:o.topics}:{topic:o.topic})));
    if(r&&r.ok){R0.coin=r.coin;R0.xp=r.xp;R0.right=r.right;R0.list=r.res;if(r.left!=null&&S.T&&S.T.tq)S.T.tq.left=r.left}else if(r&&ER(r)&&ER(r)!=='net')R0.err=errT(r);
    const P=r&&r.ok&&r.tp||loc;Object.keys(P).forEach(t=>setTp(t,P[t]))}
-  else if(o.kind==='xk'||o.kind==='blitz'){net(await callR('xk.ans',{res}));if(o.kind==='blitz'){net(await callR('act.add',{n:tot,ok}));if(ok>S.blits){S.blits=ok;LSS('blits',ok);R0.rec=1}}}
+  else if(o.kind==='xk'||o.kind==='blitz'){if(!o.bank)net(await callR('xk.ans',{res}));if(o.kind==='blitz'){net(await callR('act.add',{n:tot,ok}));if(ok>S.blits){S.blits=ok;LSS('blits',ok);R0.rec=1}}}
   else if(o.kind==='sv'){R0.sv=svStats(res);const r=KOM()?null:net(await callR('m6.sinov.done',{res:ans}));if(r&&r.ok){R0.sv={byLvl:r.byLvl,byBo:r.byBo};R0.right=r.right;R0.coin=r.coin;R0.xp=r.xp;if(r.best)S.svb=r.best}else if(r&&ER(r)!=='net')R0.err=errT(r)}
   else if(o.kind==='diag'){const r=net(await callR('diag.finish',{res}));if(r&&!r.err){S.diag={lv:r.level,pc:r.pct};LSS('diag',S.diag);R0.lv=r.level;R0.weak=r.weak}}
   else if(o.kind==='duel'){const r=net(await callR('m6.duel.rand.done',{id:o.id,ans:al()}));if(r&&r.ok){R0.duel=r;R0.coin=r.coin}else if(!R0.err)R0.err=errT(r)}
@@ -405,7 +405,7 @@ async function startXk(){const H=S.H||{};if(!(H.xk&&H.xk.due)){
  const r=await call('xk.due',{n:10},12000);if(!r||!r.ok||!r.qs||!r.qs.length)return toast(r&&r.ok?'Takrorlash uchun savol yo‘q':errT(r));
  quiz({kind:'xk',qs:r.qs,no:'AQ',title:'Aqlli mashq · xatolaringiz',again:1})}
 async function startDiag(){const r=await call('diag.start',{},12000);if(ER(r)==='limit')return paySheet('Bepul tarifda Diagnostika kuniga 1 marta. Premium bilan cheklovsiz.');if(!r||!r.qs)return toast(errT(r));quiz({kind:'diag',qs:r.qs,no:'DG',title:'Diagnostika'})}
-async function startBlitz(){const r=await call('blitz.start',{},12000);if(ER(r)==='limit')return paySheet('Bugungi bepul Blitslar tugadi. Premium bilan cheklovsiz.');if(!r||!r.qs)return toast(errT(r));quiz({kind:'blitz',qs:r.qs,sec:r.sec||30,no:'BL',title:'Blits · '+(r.sec||30)+' soniya',jk:false,again:1})}
+async function startBlitz(){const sb=S.mode==='sert';const r=await call('blitz.start',sb?{bank:'sert'}:{},12000);if(ER(r)==='kam')return toast('Sertifikat bankida savol hali kam');if(ER(r)==='limit')return paySheet('Bugungi bepul Blitslar tugadi. Premium bilan cheklovsiz.');if(!r||!r.qs)return toast(errT(r));quiz({kind:'blitz',bank:sb?'sert':'',qs:r.qs,sec:r.sec||30,no:'BL',title:(sb?'Sertifikat blitsi · ':'Blits · ')+(r.sec||30)+' soniya',jk:false,again:1})}
 async function startDuel(){const r=await call('m6.duel.rand',{},12000);if(!r||!r.ok||!r.qs)return toast(errT(r));
  const o=r.opp||{};quiz({kind:'duel',id:r.id,qs:r.qs,sec:r.per||12,no:'DU',jk:false,title:'Duel · raqib: '+(o.name||'talaba')+(o.xp!=null?' ('+fmt(o.xp)+' XP)':''),again:1})}
 async function startSer(){const r=await call('ser.get',{},12000);if(ER(r)==='locked')return toast('Keyingi qism '+(r.nextAt?tm(r.nextAt):'tez orada')+' ochiladi');if(!r||!r.ok)return toast(errT(r));
@@ -743,7 +743,7 @@ function sxBosh0(){const P=SX.ap,ok=P&&!P.err,pl=ok&&P.plan,st=pl?(pl.steps||[])
 function sxSheet(id){const L=sxQ(),q=L.find(x=>x.id===id);if(!q)return;const n=sxN(q),off=n<5,p=sxP(q),d=off?' disabled':'';
  sheet('<div class="tpc" aria-hidden="true"><img src="muqova/'+SXC[q.bolim]+'.webp" alt=""></div><div class="shh"><span class="ic c'+(q.n%9)+'" style="background:var(--cc);color:var(--tc,var(--k-white));font-family:var(--f-d);font-weight:800;font-size:1.125rem" aria-hidden="true">'+q.n+'</span><div class="tx"><h3>'+E(q.nom)+'</h3><span class="sm">'+(off?'Savollar tayyorlanmoqda':n+' ta savol'+(q.best!=null?' · eng yaxshi '+q.best+'%':''))+'</span></div><button type="button" class="k-x" data-a="close" aria-label="Yopish">×</button></div><div class="bar"><i style="width:'+p+'%"></i></div>'+
  '<div class="tyc sx2"><button type="button" data-a="sxo" data-q="'+E(q.id)+'"'+d+'><span class="e" aria-hidden="true"><img src="img/ty-mix.webp" alt=""></span><b>O‘yin</b><small>10 savol · tezkor</small></button><button type="button" data-a="sxt" data-q="'+E(q.id)+'"'+d+'><span class="e" aria-hidden="true"><img src="img/ty-mc.webp" alt=""></span><b>Test</b><small>Vaqt bilan · tahlil</small></button></div>')}
-function sxMashq(){return (W.m6yMashq?W.m6yMashq():'')+sxMashq0()}
+function sxMashq(){return '<button type="button" class="cd y8t y11row" data-a="blits">'+ic('bolt')+'<b>Sertifikat blitsi</b><span class="sm">10 savol · tezlik · tanga va XP</span></button>'+(W.m6yMashq?W.m6yMashq():'')+sxMashq0()}
 function sxMashq0(){const H=SX.home;if(!H)return sxWait('sxh');
  if(H.err)return '<div class="emp">'+XDs('oylayapti',110)+'<b>Ma’lumot yuklanmadi</b><span class="sm">'+errT(H)+'</span><button type="button" class="btn wh sm2" data-a="retry" data-k="sxh">Qayta urinish</button></div>';
  let h='';const T=SX.run,L=sxQ(),C2=2*Math.PI*40,X=[50,79,50,21];

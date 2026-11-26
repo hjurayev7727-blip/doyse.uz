@@ -156,6 +156,12 @@ ok(f3.togri === 0 && f3.res.every(r => r.javob), 'xato javoblar va to‘g‘ri j
     D.prepare('SELECT n FROM act WHERE pk = ?').get('u:7001:jh').n === f4.jami,
     'sert: qayta yuborish ikki marta sanamaydi',
   );
+  const { PUBLIC_MODES } = await import('../src/modes.mjs');
+  const bz = await PUBLIC_MODES['blitz.start'](S(), { stok: tok, bank: 'sert' });
+  ok(
+    (bz.ok && bz.qs.length >= 5 && bz.qs.every(q => q.id[0] === 's' && q.o[q.c])) || bz.err === 'kam',
+    'sert blits: sertifikat bankidan ' + JSON.stringify(bz).slice(0, 160),
+  );
 }
 
 // rasmiy sinov: savol yetmasa — aniq xabar
