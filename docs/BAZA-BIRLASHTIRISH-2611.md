@@ -85,6 +85,9 @@ Endi ikkala tomon bir-birining jadvalini shu bazadan o'qiydi:
 - A+ `rpc/shared.ts` `doysePremium`: DOYSE `sub` va VIP (`kv ust_/vip_`).
 Ko'priklar zaxira sifatida qoladi. A+ `premium_until` ko'rinishi va `PREMIUM_SQL` ishlatilgan ikkilamchi joylar (reyting toji, e'lon auditoriyasi) hali eski qoidada.
 
+#### 3b. Payme — ikki kassa qoladi (egasi, 26.11)
+DOYSE va A+ o'z Payme kassalari bilan ishlaydi; birlashtirilmaydi. Umumiy hisobot admin «Pul» sahifasida allaqachon bor.
+
 ### 4. A+ ekranlarini Mini App'ga (asta-sekin)
 Guruh, uy vazifasi, kurs rejasi DOYSE Worker'ga ko'chgach Next.js A+ ilovasi yopiladi. Telefon: Mini App; kompyuter: doyse.uz.
 
