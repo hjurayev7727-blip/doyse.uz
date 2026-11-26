@@ -970,9 +970,9 @@ html.m6dk,html.m6dk body,html.m6dk #m6{color-scheme:dark}
 .v15r svg{width:100px;height:100px;flex:none}
 .v15r circle{fill:none;stroke-width:12;stroke-linecap:round}.v15r .b{opacity:.18}.v15r .f{transition:stroke-dashoffset 1.2s}
 .v15r .y{stroke:var(--k-brand);background:var(--k-brand)}.v15r .r{stroke:var(--k-red);background:var(--k-red)}.v15r .k{stroke:var(--k-ink);background:var(--k-ink)}
-.v15r .lg{flex:1;display:flex;flex-direction:column;gap:6px}
-.v15r .lg span{display:flex;align-items:center;gap:8px;font-weight:700}
-.v15r .lg i{width:10px;height:10px;border-radius:50%}.v15r .lg b{margin-left:auto;font-family:var(--f-d)}
+.v15r .lgd{flex:1;display:flex;flex-direction:column;gap:6px}
+.v15r .lgd span{display:flex;align-items:center;gap:8px;font-weight:700}
+.v15r .lgd i{width:10px;height:10px;border-radius:50%}.v15r .lgd b{margin-left:auto;font-family:var(--f-d)}
 .v15two{margin-top:12px}.v15m{display:flex;flex-direction:column;gap:2px;text-align:left}
 .v15m b{font-size:.9375rem}.v15m .n{font-family:var(--f-d);font-size:1.5rem}
 .v15sh{display:flex;gap:12px;overflow-x:auto;margin:0 -14px;padding:2px 14px 6px;scrollbar-width:none}.v15sh::-webkit-scrollbar{display:none}
@@ -988,3 +988,19 @@ html.m6dk .v15c .k{color:var(--k-brand)}
 .v15m .duo i.q{background:var(--k-chip);color:var(--k-mute)}.v15m .duo em{display:grid;color:var(--k-red)}.v15m .duo em svg{width:16px;height:16px}
 .v15c img{width:78px;right:-4px;top:-4px}.v15c .k,.v15c b{max-width:100%;padding-right:0}.v15c .k{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .v15c{padding-top:70px}
+
+/* ===== v15 3-bosqich: Mashq/DOYSE/Dars ===== */
+.v15kod{margin-top:12px}.v15kod .r{display:flex;gap:10px;align-items:flex-end}
+.v15kod .scanb{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 12px;border-radius:14px;background:var(--k-chip);font-weight:800;font-size:.8125rem}
+.v15kod form{flex:1}
+.scr>.v15seg:first-child,.scr>.v15t:first-child{margin-top:4px}
+.v15kod .scanb{display:none}
+.v15kod form{flex-direction:row!important;flex-wrap:wrap;align-items:center;gap:8px!important}
+.v15kod label{font-weight:800;white-space:nowrap}
+.v15kod input{flex:1;min-width:0;height:44px;border-radius:12px;border:0;background:var(--k-chip);color:var(--k-ink);text-align:center;font:800 1.125rem var(--f-d);letter-spacing:.2em}
+.v15kod .go2{height:44px;padding:0 16px;border-radius:12px;background:var(--k-brand);color:var(--k-black);font-weight:800}
+.v15kod .err{flex-basis:100%}
+.v15t .t.tl{font-size:1.375rem}
+.v15t .btn{width:auto!important;max-width:none!important;flex:none}
+.v15t .btn{white-space:nowrap;position:relative;z-index:1}
+.v15t img{width:132px;right:-10px}
