@@ -244,9 +244,6 @@ function vBosh(){const H=S.H;if(!H)return skel(4);if(NE.home)return netE('home',
 // vazifa bajarilgach: yangi serial qismi bo‘lsa — serial, aks holda keyingi mavzu
 function nextStep(){const se=(S.H||{}).ser;return se&&!se.done&&se.ready!==0&&se.ready!==false?['serial','▶ Serialni ochish']:['mashq','▶ Mashqni davom ettirish']}
 const nextLbl=()=>nextStep()[1];
-let BN=0,bnI;
-function bnr(){const L=S.news,k=BN%L.length,x=L[k];return '<button type="button" class="bnr '+dk(k)+'" id="k-bnr" data-a="story" data-k="'+k+'" aria-live="polite"><span class="e" aria-hidden="true">'+(x.ic?E(x.ic):ic('news'))+'</span><span><b>'+E(x.t)+'</b>'+(x.d?'<small>'+E(String(x.d).slice(0,120))+'</small>':'')+'</span><span class="dots" aria-hidden="true">'+L.map((_,j)=>'<i class="'+(j===k?'on':'')+'"></i>').join('')+'</span></button>'}
-function bnTick(){clearInterval(bnI);if(RM.matches||S.lite||S.news.length<2)return;bnI=setInterval(()=>{const e=R.querySelector('#k-bnr');if(!e||S.tab!==0){clearInterval(bnI);return}BN++;e.outerHTML=bnr()},4000)}
 const skel=n=>Array.from({length:n},()=>'<div class="skel" aria-hidden="true"></div>').join('')+'<span class="sm" role="status" style="text-align:center">Yuklanmoqda…</span>';
 
 /* ---------- Mashq ---------- */
