@@ -312,6 +312,41 @@ async function afterAct(S, pk, before, after) {
 // 12.11 (qaror 27): nishonlar odamga — bir Telegram akkauntning hamma fan profillari yig'iladi (eng erta olingan sana)
 export const badgeSql = (S, pk) =>
   S.db.prepare(`SELECT b, MIN(ts) ts FROM badge WHERE pk IN ${PKS} GROUP BY b ORDER BY ts`).bind(pk);
+// 26.11 (DOY-0027, 3d): A+ nishonlari shu bazada (user_badges) — odamning nishonlariga qo'shiladi. Bir xil yutuq DOYSE kodiga
+// (takrorsiz, eng erta sana), faqat A+ dagisi — A+ nomi bilan 'ap_<code>'. A+ jadvallari yo'q baza — o'zgarishsiz.
+export const AP_BADGE = {
+  first_test: 'first',
+  q_100: 'q100',
+  q_500: 'q500',
+  streak_7: 'streak7',
+  streak_30: 'streak30',
+  contest_top3: 'top3',
+};
+export async function withAplusBadges(S, tg, bs) {
+  if (!tg) return bs;
+  let rows = [];
+  try {
+    rows = (
+      await S.db
+        .prepare(
+          'SELECT ub.badge_code c, b.title t, b.icon i, MIN(ub.earned_at) e FROM user_badges ub JOIN badges b ON b.code = ub.badge_code JOIN profiles p ON p.id = ub.user_id WHERE p.telegram_id = ? GROUP BY 1',
+        )
+        .bind(Number(tg))
+        .all()
+    ).results;
+  } catch {
+    return bs;
+  }
+  const by = new Map(bs.map(x => [x.b, x]));
+  for (const r of rows) {
+    const b = AP_BADGE[r.c] || 'ap_' + r.c,
+      ts = Date.parse(r.e || '') || now(),
+      cur = by.get(b);
+    if (cur) cur.ts = Math.min(Number(cur.ts) || ts, ts);
+    else by.set(b, { b, ts, ...(AP_BADGE[r.c] ? {} : { name: (r.i ? r.i + ' ' : '') + r.t }) });
+  }
+  return [...by.values()].sort((a, b) => a.ts - b.ts);
+}
 // hisobdan kelib chiqadigan nishonlar (javoblar soni, seriya) yetishmasa — beriladi: afterAct faqat chegaradan o'tgan paytda beradi,
 // boshqa fan profilida yig'ilgan yoki eski kunlardagi seriya ham hisobga olinsin. Xabarsiz (eski yutuq).
 export async function badgeSync(S, pk, have, sc, st) {

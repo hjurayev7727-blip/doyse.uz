@@ -3,6 +3,7 @@
 import { DatabaseSync } from 'node:sqlite';
 import { Store } from '../src/store.mjs';
 import { extPrem, aplusOwn } from '../src/premium.mjs';
+import { withAplusBadges } from '../src/engage.mjs';
 
 const mk = withAplus => {
   const D = new DatabaseSync(':memory:');
@@ -61,6 +62,19 @@ ok((await extPrem(S, 104)) === 0, 'bloklangan profil ochmaydi');
 ok((await extPrem(S, 105)) > Date.now(), "grants_premium guruh a'zosi ochadi");
 ok((await extPrem(S, 999)) === 0, "A+ profili yo'q — 0");
 ok((await aplusOwn(mk(false).S, 101)) === 0, "A+ jadvallari yo'q baza — xatosiz 0");
+
+// 3d: A+ nishonlari — bir xil yutuq DOYSE kodiga (takrorsiz, eng erta sana), faqat A+ dagisi 'ap_<code>' nomi bilan
+D.exec(`CREATE TABLE badges (code TEXT PRIMARY KEY, title TEXT, icon TEXT); CREATE TABLE user_badges (user_id TEXT, badge_code TEXT, earned_at TEXT);
+  INSERT INTO badges VALUES ('first_test', 'Birinchi qadam', '🎯'), ('week_star', 'Hafta yulduzi', '⭐');
+  INSERT INTO user_badges VALUES ('a', 'first_test', '2026-10-01T00:00:00Z'), ('a', 'week_star', '2026-10-05T00:00:00Z')`);
+const mb = await withAplusBadges(S, 101, [
+  { b: 'first', ts: Date.parse('2026-11-01') },
+  { b: 'q100', ts: Date.parse('2026-11-02') },
+]);
+ok(mb.length === 3, "first takrorlanmaydi, week_star qo'shiladi");
+ok(mb.find(x => x.b === 'first').ts === Date.parse('2026-10-01T00:00:00Z'), 'eng erta sana olinadi');
+ok(mb.find(x => x.b === 'ap_week_star')?.name === '⭐ Hafta yulduzi', 'faqat A+ nishoni A+ nomi bilan');
+ok((await withAplusBadges(mk(false).S, 101, [{ b: 'q100', ts: 1 }])).length === 1, "A+ jadvallari yo'q — o'zgarishsiz");
 
 console.log(`aplusown.unit: ${pass} ✓, ${bad.length} ✗`);
 for (const m of bad) console.log('  ✗', m);

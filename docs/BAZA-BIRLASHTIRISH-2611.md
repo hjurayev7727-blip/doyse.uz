@@ -92,6 +92,10 @@ DOYSE va A+ o'z Payme kassalari bilan ishlaydi; birlashtirilmaydi. Umumiy hisobo
 Hamyon 16.11 dan beri bitta (`w3t_<tg>`, A+ ko'prik `ap.*` orqali). Uzilish: DOYSE profili yo'q A+ talabasiga `nopk` qaytardi — oxirgi 7 kun faol 94 tadan 66 tasining tangasi yozilmasdi.
 Egasi qarori: hamyon Telegram ID bo'yicha ochiladi (`pk = 'tg:<tg>'` → o'sha `w3t_<tg>`). Keyin DOYSE profili ochilsa, `walletEnsure` uni shu hamyonga qo'shadi.
 
+#### 3d. Duel va nishonlar (26.11)
+- Duel: A+ `duels` da 3 ta yozuv; sertifikat dueli 26.11 dan DOYSE duelida (`m6.duel.rand bank:'sert'`). Ko'chiriladigan narsa yo'q.
+- Nishonlar: `me.stats` A+ `user_badges` ni Telegram ID bo'yicha qo'shadi (`engage.mjs withAplusBadges`). Bir xil yutuq DOYSE kodiga (first_test→first, q_100→q100, q_500→q500, streak_7→streak7, streak_30→streak30, contest_top3→top3), faqat A+ dagisi `ap_<code>` A+ nomi bilan.
+
 ### 4. A+ ekranlarini Mini App'ga (asta-sekin)
 Guruh, uy vazifasi, kurs rejasi DOYSE Worker'ga ko'chgach Next.js A+ ilovasi yopiladi. Telefon: Mini App; kompyuter: doyse.uz.
 

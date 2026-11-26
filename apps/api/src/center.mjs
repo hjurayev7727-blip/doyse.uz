@@ -23,6 +23,7 @@ import {
   BADGES,
   award,
   badgeSql,
+  withAplusBadges,
   badgeSync,
   topWeek,
   topicsOf,
@@ -362,6 +363,7 @@ export const PUBLIC_HUB = {
     const bs = bsr.results,
       got = await badgeSync(S, w.pk, new Set(bs.map(x => x.b)), sc, st);
     for (const b of got) bs.push({ b, ts: now() });
+    const bsAll = await withAplusBadges(S, tgr.results[0]?.tg || w.tg, bs);
     const me = String(w.tg || w.pk),
       fl = all,
       tg = tgr.results[0],
@@ -394,7 +396,7 @@ export const PUBLIC_HUB = {
       premGrace: p.grace ? p.graceUntil : 0,
       premTemp: p.temp ? 1 : 0,
       premTrial: p.trial ? 1 : 0,
-      badges: bs.map(x => ({ b: x.b, name: BADGES[x.b] || x.b, ts: x.ts })),
+      badges: bsAll.map(x => ({ b: x.b, name: x.name || BADGES[x.b] || x.b, ts: x.ts })),
       allBadges: BADGES,
       place: mine >= 0 ? mine + 1 : 0,
       gplace: gmine >= 0 ? gmine + 1 : 0,
