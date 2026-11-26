@@ -1003,3 +1003,33 @@ html.m6dk .v15c .k{color:var(--k-brand)}
 /* v15: tungi temada sariq/tilla fonli elementlarda matn doim qora (matn tokeni oq bo'lib qolmasin) */
 html.m6dk :is(.k-logo,.k-tab button[aria-current="page"],.btn,.btn.yl,.prm,.bar i,.hero,.pt .duo i,.ser .eps i.on,.mn .node.cur,.wdots i.y,.post.b,.post .vs i,.rng,.qd i.cur,.op i,.cf2 i:nth-child(6n+1),.cf2 i:nth-child(6n+4),.cf2 i:nth-child(6n),.shc,.gold,.gl,.cd3 b,.avs i,.p1,.wk .sem i,.av,.tch button[aria-pressed="true"],#m6.pr .idc .sd,#m6.pr .idc.bgp .sd:not(.b),.heat i.l1,.heat i.l2,.heat i.l3,.heat i.l4,.lg i.l1,.lg i.l2,.lg i.l3,.lg i.l4,.stp.me>i,.fr2 .a2,.wlg i.y,.pay .tmr,.plan[aria-checked="true"] .rd,.pill.ltb[aria-checked="true"],.ser .go3,.post .gox,.k-cg .btn,.sxjg [aria-pressed="true"],.sxjo [aria-pressed="true"],.xt2,.xt3,.xg i,.xtb b,html.m6on #lvxOv button,#onb .pill.on,#obLang .pill.on,#m6 .y4day,#m6 .y4price,#m6 .y4o:active,.y4p>div,.k-mlogo,.stp4 .on i,#m6 .ser,#m6 .combo,.v15s .rg,.v15seg>i,.v15t .btn,.v15r .y,.v15c .pb i,.v15kod .go2,.v15p .cv,.v15p .cam){--k-ink:var(--k-black);--k-mute:var(--k-brand-ink)}
 .v15pb{display:block;height:8px;border-radius:4px;background:var(--k-chip);overflow:hidden;margin:6px 0 4px}.v15pb i{display:block;height:100%;border-radius:4px;background:var(--k-brand)}
+/* ===== v15 5-bosqich (27.11, egasi: «namunadek emas»): eski bloklar v15 tilida — funksiyalar o'zgarmaydi ===== */
+#m6 .h2{font-size:1.375rem;letter-spacing:-.01em;margin:18px 2px 2px}
+/* 3D plitka panjaralari -> iOS guruhlangan ro'yxat */
+#m6 .y4grid{display:flex;flex-direction:column;gap:0;background:var(--k-card);border-radius:20px;overflow:hidden;box-shadow:var(--k-soft)}
+#m6 .y4grid>.y4t{flex-direction:row;justify-content:flex-start;gap:12px;text-align:left;padding:10px 14px;min-height:60px;border-radius:0;box-shadow:none!important;background:none;position:relative}
+#m6 .y4grid>.y4t+.y4t::before{content:"";position:absolute;top:0;left:66px;right:0;height:1px;background:var(--k-line)}
+#m6 .y4grid>.y4t::after{content:"›";margin-left:auto;color:var(--k-mute);font-size:1.375rem;font-weight:600}
+#m6 .y4grid>.y4t img{width:40px;height:40px;border-radius:10px}
+#m6 .y4grid>.y4t b{font-size:1rem}
+#m6 .y4grid>.y4t.y11on{box-shadow:inset 4px 0 0 var(--k-brand)!important;background:var(--k-brand-l)}
+/* Sud zali va Premium bannerlari -> qora / oq v15 kartasi */
+#m6 .dk2.sud{background:var(--k-ink-bg)!important;color:var(--k-white);border-radius:28px;padding:18px}
+#m6 .dk2.sud .sm{color:var(--k-dark-tx)}
+#m6 .dk2.sud .gold{color:var(--k-brand);-webkit-text-fill-color:var(--k-brand)}
+#m6 .dk2.sud .btn.dkb{background:var(--k-brand)!important;color:var(--k-black)!important}
+#m6 .dk2:not(.sud){background:var(--k-card);color:var(--k-ink);border-radius:20px;padding:14px 16px}
+#m6 .r17b{display:none}
+/* umumiy kartalar: bir xil radius va yumshoq soya */
+#m6 .cd,#m6 .mk,#m6 .y8t,#m6 .k-mr,#m6 .st4 div,#m6 .shelf{border-radius:20px}
+#m6 .btn.wh{background:var(--k-surf);color:var(--k-ink)}
+html.m6dk #m6 .btn.wh{background:var(--k-chip);color:var(--kd-ink)!important;--k-ink:var(--kd-ink)!important;--k-mute:var(--kd-mute)!important}
+/* tungi tema: kontrast tekshiruvidan (27.11) */
+html.m6dk #m6 .mn .node:not(.new){color:var(--k-black)}
+html.m6dk #m6 .dk2 .gold{color:var(--k-brand)!important;-webkit-text-fill-color:var(--k-brand)}
+html.m6dk #m6 .v15p .av2>span,html.m6dk #m6 .sxn{color:var(--k-brand)!important}
+html.m6dk #m6 .av{color:var(--k-black)!important}
+html.m6dk #m6 .post.b{--k-ink:var(--kd-ink)!important;--k-mute:var(--kd-mute)!important;color:var(--kd-ink)}
+html.m6dk #m6 .post .vs i.w{color:var(--kd-ink)}
+#m6 .szl .chev{color:var(--k-mute)}
+#m6 .dk2:not(.sud) .chev{color:var(--k-mute)}
