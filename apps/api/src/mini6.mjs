@@ -23,6 +23,7 @@ import { whoAuth, premiumOf, paymeSiteOrder, PLAN_DEF, planOf } from './premium.
 import { Q, bankFor, isMission, langOf, TOPICS } from './game.mjs';
 import { ARENA, arenaOfW } from './arena.mjs';
 import { rng, shuf } from './gameq.mjs';
+import { sertQs } from './modes.mjs';
 import { addAct, scoreOf, topWeek, weekStart, msgOf, STREAK_N, HOUR, DAY } from './engage.mjs';
 import { capTakeTg } from './xabarcap.mjs';
 import { enqueue } from './outbox.mjs';
@@ -701,7 +702,8 @@ export const PUBLIC_M6 = {
     if (!w) return { err: 'auth' };
     if (!rateOk('m6dr:' + w.pk, 10)) return { err: 'slow' };
     const A = arenaOfW(w),
-      fan = A ? A.id : 'jh',
+      sert = b.bank === 'sert', // 26.11 (egasi 4-poll): «Milliy sertifikat» dueli — sertifikat banki, alohida raqiblar havzasi
+      fan = sert ? 'sert' : A ? A.id : 'jh',
       xp = (await scoreOf(S, w.pk)).score;
     const cand = ((await S.get('m6dp_' + fan)) || [])
       .filter(x => x.pk !== w.pk)
@@ -710,7 +712,8 @@ export const PUBLIC_M6 = {
     const c = cand[Math.floor(Math.random() * cand.length)],
       opp = c ? { name: c.name, ini: c.ini, xp: c.xp, ok: c.ok } : botOpp(xp);
     const id = 'R' + rnd(8),
-      qs = duelQs(id, A);
+      qs = sert ? await sertQs(S, rng(id), { n: 10 }) : duelQs(id, A);
+    if (qs.length < 5) return { err: 'kam' };
     if (!isKo(w.pk)) await S.set('m6d_' + w.pk, { id, fan, cs: qs.map(q => q.c), opp, xp, ts: now() });
     return { ok: 1, id, fan, opp, qs, per: DUEL_PER };
   },

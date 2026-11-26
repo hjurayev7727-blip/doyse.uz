@@ -7,7 +7,7 @@ import { MNOM, isMission } from './game.mjs';
 import { rng, shuf, seenOrder, seenAdd } from './gameq.mjs';
 import { whoAuth, premiumOf, planOf, offerOf } from './premium.mjs';
 import { getQZ, weakTopics, ltBump } from './learn.mjs';
-import { topicsOf } from './engage.mjs';
+import { topicsOf, addAct } from './engage.mjs';
 import { fmtSrc } from './manba.mjs';
 import { arenaOfW } from './arena.mjs';
 import { ev } from './ph.mjs'; // 14.10: PostHog (serverdan)
@@ -106,14 +106,25 @@ const pub = (q, r) => {
   };
 };
 
-// sertifikat banki → Blits savollari (variantlar aralashtiriladi; c — to'g'ri javob indeksi, mijoz tekshiradi — fanlardagi Blits kabi)
-async function sertBlitz(S, r) {
-  const R = await S.db
-    .prepare(
-      "SELECT id, qonun, q, o, c, e, modda FROM sert_savol WHERE tur = 'y1' AND holat = 'ok' ORDER BY random() LIMIT ?",
-    )
-    .bind(BLITZ_N)
-    .all();
+// 26.11 (egasi 4-poll): sertifikat banki (sert_savol, bir javobli) → Blits/Diagnostika/Duel/Aqlli mashq savollari.
+// Variantlar aralashtiriladi; c — to'g'ri javob indeksi (fanlardagi Blits/Duel kabi mijoz tekshiradi). id — 's' + sert_savol.id.
+// per — har qonundan nechta (diagnostika), ids — aniq savollar (aqlli mashq).
+export async function sertQs(S, r, { n = BLITZ_N, per = 0, ids = null } = {}) {
+  const col = 'id, qonun, q, o, c, e, modda',
+    base = "FROM sert_savol WHERE tur = 'y1' AND holat = 'ok'";
+  const R = ids
+    ? await S.db
+        .prepare(`SELECT ${col} ${base} AND id IN (${ids.map(() => '?').join(',')})`)
+        .bind(...ids)
+        .all()
+    : per
+      ? await S.db
+          .prepare(
+            `SELECT ${col} FROM (SELECT ${col}, ROW_NUMBER() OVER (PARTITION BY qonun ORDER BY random()) rn ${base}) WHERE rn <= ? LIMIT ?`,
+          )
+          .bind(per, n)
+          .all()
+      : await S.db.prepare(`SELECT ${col} ${base} ORDER BY random() LIMIT ?`).bind(n).all();
   return (R.results || [])
     .map(x => {
       let o;
@@ -138,6 +149,53 @@ async function sertBlitz(S, r) {
       };
     })
     .filter(Boolean);
+}
+const sertId = x => (/^s\d+$/.test(String(x || '')) ? Number(String(x).slice(1)) : 0);
+
+// sertifikat diagnostikasi natijasi: qonunlar bo'yicha; faollik va tanga — fanlardagi kabi addAct (mijoz act.add chaqirmaydi)
+async function sertDiag(S, w, b) {
+  const set = await S.get('dgsq_' + w.pk),
+    took =
+      set &&
+      (
+        await S.db
+          .prepare('DELETE FROM kv WHERE k = ?')
+          .bind('dgsq_' + w.pk)
+          .run()
+      ).meta.changes > 0;
+  S.cache.delete('dgsq_' + w.pk);
+  if (!took) return { err: 'nosess' };
+  const L = (Array.isArray(b.res) ? b.res : []).filter(x => set.includes(String(x.id))).slice(0, 60);
+  if (!L.length) return { err: 'bad' };
+  const ids = L.map(x => sertId(x.id)),
+    R = await S.db
+      .prepare(
+        `SELECT s.id, s.qonun, q.nom FROM sert_savol s JOIN sert_qonun q ON q.id = s.qonun WHERE s.id IN (${ids.map(() => '?').join(',')})`,
+      )
+      .bind(...ids)
+      .all(),
+    by = new Map((R.results || []).map(r => [r.id, r])),
+    per = {};
+  for (const x of L) {
+    const q = by.get(sertId(x.id));
+    if (!q) continue;
+    const p = (per[q.qonun] ||= [0, 0, q.nom]);
+    p[0]++;
+    if (x.ok) p[1]++;
+  }
+  const n = Object.values(per).reduce((a, x) => a + x[0], 0),
+    ok = Object.values(per).reduce((a, x) => a + x[1], 0),
+    pct = n ? Math.round((ok * 100) / n) : 0,
+    level = pct >= 85 ? 'A+' : pct >= 70 ? 'A' : pct >= 55 ? 'B' : pct >= 40 ? 'C' : 'D',
+    weak = Object.entries(per)
+      .filter(([, x]) => x[1] < x[0])
+      .slice(0, 5)
+      .map(([t, x]) => ({ t, name: x[2] }));
+  await addAct(S, w.pk, n, ok);
+  const res = { ts: now(), n, ok, pct, level, weak };
+  await S.set('dgs_' + w.pk, res);
+  ev(S, w, 'practice.completed', { mode: 'd', subject: 'sert', total: n, correct_count: ok, score_pct: pct });
+  return { ok: 1, ...res };
 }
 
 export const PUBLIC_MODES = {
@@ -170,7 +228,7 @@ export const PUBLIC_MODES = {
       if (!rateOk('bz:' + w.pk, 6)) return { err: 'slow' };
       const f = await freeUse(S, w, 'b');
       if (f.err) return f;
-      const qs = await sertBlitz(S, rng('bzs' + w.pk + now()));
+      const qs = await sertQs(S, rng('bzs' + w.pk + now()));
       if (qs.length < 5) return { err: 'kam' };
       ev(S, w, 'practice.started', { mode: 'blits', subject: 'sert' });
       return { ok: 1, sec: blitzSec(qs), qs };
@@ -195,6 +253,23 @@ export const PUBLIC_MODES = {
   async 'diag.start'(S, b) {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };
+    if (b.bank === 'sert') {
+      // sertifikat diagnostikasi: har qonundan bittadan (40 tagacha) — qaysi qonunlar zaif
+      if (!rateOk('dg:' + w.pk, 6)) return { err: 'slow' };
+      if (await S.get('dgs_' + w.pk)) {
+        const f = await freeUse(S, w, 'd');
+        if (f.err) return f;
+      }
+      const qs = await sertQs(S, rng('dgs' + w.pk + now()), { per: 1, n: 40 });
+      if (qs.length < 5) return { err: 'kam' };
+      if (!String(w.pk).startsWith('ko_'))
+        await S.set(
+          'dgsq_' + w.pk,
+          qs.map(q => q.id),
+        ); // yakun shu to'plam bilan bir marta
+      ev(S, w, 'practice.started', { mode: 'd', subject: 'sert' });
+      return { ok: 1, qs };
+    }
     const nj = notJh(w);
     if (nj) return nj;
     if (!rateOk('dg:' + w.pk, 6)) return { err: 'slow' };
@@ -215,6 +290,7 @@ export const PUBLIC_MODES = {
   async 'diag.finish'(S, b) {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };
+    if (b.bank === 'sert') return sertDiag(S, w, b);
     const nj = notJh(w);
     if (nj) return nj;
     const by = new Map((await getQZ(S)).map(q => [q.id, q])),

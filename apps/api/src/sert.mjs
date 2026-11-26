@@ -272,6 +272,31 @@ export const PUBLIC_SERT = {
     return { ok: 1, ...natija, ...(pk ? { xp: 2 * togri, coin: togri } : {}) };
   },
 
+  // 26.11 (egasi 4-poll): «Aqlli mashq» sertifikat rejimida — oxirgi 30 ta testdagi xato bir javobli savollar (10 tagacha)
+  // shortcut: faqat sert testlari xatolari; Blits/Duel/Diagnostika xatolari ham kerak bo'lsa — alohida xato daftari jadvali
+  async 'sert.xk'(S, b) {
+    const who = await webWho(S, b);
+    if (!who?.tg) return { err: 'auth' };
+    const R = await S.db
+      .prepare(
+        'SELECT savollar, natija FROM sert_urinish WHERE tg = ? AND tugadi IS NOT NULL ORDER BY ts DESC LIMIT 30',
+      )
+      .bind(who.tg)
+      .all();
+    const ids = new Set();
+    for (const u of R.results || []) {
+      const L = J(u.savollar, []),
+        N = J(u.natija, {});
+      for (const x of N.res || []) if (!x.ok && x.tur !== 'o' && L[x.i]) ids.add(L[x.i][0]);
+    }
+    if (!ids.size) return { ok: 1, qs: [] };
+    const { sertQs } = await import('./modes.mjs');
+    const { rng } = await import('./gameq.mjs');
+    return {
+      ok: 1,
+      qs: (await sertQs(S, rng('sxk' + who.tg + Date.now()), { ids: [...ids].slice(0, 40) })).slice(0, 10),
+    };
+  },
   async 'sert.my'(S, b) {
     const who = await webWho(S, b);
     if (!who?.tg) return { err: 'auth' };

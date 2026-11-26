@@ -99,3 +99,8 @@ console.log('✅ m6y: ekranlar ochildi, kazus oqimi va qonun yozuvi chizildi');
     assert.ok(new RegExp('function ' + f + '\\(\\)\\{[^\\n]*' + w).test(m6), f + ' da ' + w + ' yo‘q');
   assert.ok(m6.includes("call('m6.near',{fan:''})") && !m6.includes("apCall('rating')"), 'reyting ikkala rejimda bitta (umumiy)');
 }
+// 26.11: A+ rejimi Mashq'ida 4 ta sertifikat mashqi (blits, duel, aqlli, diag) — sertifikat banki bilan
+{
+  const m6 = fs.readFileSync(new URL('./src/m6.js', import.meta.url), 'utf8');
+  for (const k of ["'diag.start',bk", "'m6.duel.rand',bk", "call('sert.xk'", "bank:'sert'"]) assert.ok(m6.includes(k), 'sert mashq: ' + k);
+}

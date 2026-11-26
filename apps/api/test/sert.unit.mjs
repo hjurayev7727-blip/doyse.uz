@@ -162,6 +162,39 @@ ok(f3.togri === 0 && f3.res.every(r => r.javob), 'xato javoblar va to‘g‘ri j
     (bz.ok && bz.qs.length >= 5 && bz.qs.every(q => q.id[0] === 's' && q.o[q.c])) || bz.err === 'kam',
     'sert blits: sertifikat bankidan ' + JSON.stringify(bz).slice(0, 160),
   );
+  // diagnostika: har qonundan bittadan, yakun bir marta sanaladi
+  for (const { id } of D.prepare("SELECT id FROM sert_qonun WHERE id != 'konst' LIMIT 6").all())
+    D.prepare(
+      'INSERT INTO sert_savol (qonun, mavzu, tur, q, o, c, ts) VALUES (?, \'x\', \'y1\', ?, \'["A","B","C","D"]\', 1, 1)',
+    ).run(id, 'Diag savoli ' + id);
+  const dg = await PUBLIC_MODES['diag.start'](S(), { stok: tok, bank: 'sert' });
+  if (dg.ok) {
+    const n0 = D.prepare('SELECT n FROM act WHERE pk = ?').get('u:7001:jh').n;
+    const res = dg.qs.map((q, i) => ({ id: q.id, ok: i % 2 ? 1 : 0 }));
+    const df = await PUBLIC_MODES['diag.finish'](S(), { stok: tok, bank: 'sert', res });
+    ok(
+      df.ok && df.n === dg.qs.length && df.level && Array.isArray(df.weak),
+      'sert diag: natija ' + JSON.stringify(df).slice(0, 160),
+    );
+    ok(
+      (await PUBLIC_MODES['diag.finish'](S(), { stok: tok, bank: 'sert', res })).err === 'nosess',
+      'sert diag: ikki marta yakunlanmaydi',
+    );
+    ok(D.prepare('SELECT n FROM act WHERE pk = ?').get('u:7001:jh').n === n0 + df.n, 'sert diag: faollik bir marta');
+  } else ok(dg.err === 'kam', 'sert diag: ' + JSON.stringify(dg));
+  // aqlli mashq: sertifikat testidagi xatolar
+  const xk = await P['sert.xk'](S(), { stok: tok });
+  ok(
+    xk.ok && Array.isArray(xk.qs) && xk.qs.every(q => q.id[0] === 's' && q.o[q.c]),
+    'sert xk: ' + JSON.stringify(xk).slice(0, 160),
+  );
+  // duel: sertifikat banki, alohida havza
+  const { PUBLIC_M6 } = await import('../src/mini6.mjs');
+  const du = await PUBLIC_M6['m6.duel.rand'](S(), { stok: tok, bank: 'sert' });
+  ok(
+    (du.ok && du.fan === 'sert' && du.qs.every(q => q.id[0] === 's')) || du.err === 'kam',
+    'sert duel: ' + JSON.stringify(du).slice(0, 160),
+  );
 }
 
 // rasmiy sinov: savol yetmasa — aniq xabar
