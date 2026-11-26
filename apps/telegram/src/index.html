@@ -8,7 +8,7 @@
 window.M6=true;try{localStorage.removeItem("m6_old")}catch(e){}</script>
 <link rel="manifest" href="manifest.json">
 <!-- v6 X: shriftlar o‘zimizda (site/fonts, woff2, lotin + kirill) — Google Fonts so‘rovi yo‘q -->
-<link rel="preload" href="fonts/bricolage-latin.woff2?v=1" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/golos-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/bricolage-latin.woff2?v=1" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/golos-latin.woff2?v=1" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/nunito-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png?v=2">
@@ -779,7 +779,7 @@ function mName(mid){const m=mById(mid);return m?Number(m.n)+'-mavzu. '+m.nom:mid
 // xt.js/v33.js o'z ranglarini (#F1F4F2, #EDF3F1…) chaqiradi — shuning uchun Telegram funksiyalarining o'zi bir marta o'raladi; «Tungi sud» (th-tungi) rangi o'zgarmaydi.
 function miniTheme(){if(!TGW)return;
  if(!TGW._mini){TGW._mini=1;['setHeaderColor','setBackgroundColor','setBottomBarColor'].forEach(k=>{const f=TGW[k];if(typeof f!=='function')return;
-  TGW[k]=function(c){const H=document.documentElement;return f.call(this,H.classList.contains('th-tungi')?c:(getComputedStyle(H).getPropertyValue('--c-bg').trim()||'#FFFFFF'))}})}
+  TGW[k]=function(c){const H=document.documentElement;return f.call(this,H.classList.contains('th-tungi')?c:(getComputedStyle(H).getPropertyValue(H.classList.contains('m6dk')?'--k-bg':'--c-bg').trim()||'#FFFFFF'))}})}
  try{TGW.setHeaderColor('bg_color');TGW.setBackgroundColor&&TGW.setBackgroundColor('bg_color');TGW.setBottomBarColor&&TGW.setBottomBarColor('bg_color')}catch(e){}}
 let TGP=null,TGW=null;
 const IN_TG=/tgWebAppData=/.test(location.hash);

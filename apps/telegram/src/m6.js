@@ -181,6 +181,12 @@ function liteProbe(){if(S.lite||LSG('lite')!==null||Date.now()-(LSG('liteAsk')||
  let n=0,t0=0;const f=t=>{if(!t0)t0=t;n++;if(t-t0<2000)return requestAnimationFrame(f);const fps=n*1000/(t-t0),mem=navigator.deviceMemory||8;
   if((fps<35||mem<=2)&&!R.querySelector('.dim')&&D.visibilityState==='visible')sheet(shh('win','g','Telefoningiz uchun oddiy rejim','')+'<p style="font-weight:600">Telefoningizda ilova sekinroq ishlayapti. Oddiy rejimda effektlar o‘chadi va hammasi tezroq ochiladi. Istalgan vaqtda ⚡ tugmasi bilan qaytarasiz.</p><button type="button" class="btn yl" data-a="liteOk">Ha, yoqing</button><button type="button" class="btn wh" data-a="liteNo">Yo‘q, rahmat</button>')};
  requestAnimationFrame(f)}
+// v15 tungi tema: Profil kaliti (auto|light|dark), auto — Telegram colorScheme (brauzerda tizim sozlamasi)
+function themeSet(){const m=LSG('theme')||'auto',t=tgw(),dk=m==='dark'||(m==='auto'&&(t&&!t.web?t.colorScheme==='dark':W.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches));
+ D.documentElement.classList.toggle('m6dk',!!dk);try{typeof miniTheme==='function'&&miniTheme()}catch(e){}}
+// v15 Telegram: butun ekran va gorizontal surishda yopilmaslik (Bot API 8.0 / 7.7)
+function tgFull(){const t=tgw();if(!t||t.web)return;try{t.isVersionAtLeast&&t.isVersionAtLeast('7.7')&&t.disableVerticalSwipes&&t.disableVerticalSwipes()}catch(e){}
+ try{t.isVersionAtLeast&&t.isVersionAtLeast('8.0')&&t.requestFullscreen&&/android|ios/.test(String(t.platform))&&t.requestFullscreen()}catch(e){}}
 function toast(t){R.querySelectorAll('.toast').forEach(x=>x.remove());const d=D.createElement('div');d.className='toast';d.setAttribute('role','status');d.textContent=t;R.append(d);setTimeout(()=>d.remove(),2600)}
 
 /* ---------- qoplamalar ---------- */
@@ -1036,7 +1042,8 @@ W.m6Mount=function(v){
  if(v==='cls')S.tab=DT();
  const rt=route();if(rt==='stop')return;
  events();emOn();cyrOn();render();if(rt)setTimeout(rt,300);setTimeout(liteProbe,4000);
- try{const t=tgw();t&&t.setHeaderColor&&t.setHeaderColor('bg_color')}catch(e){}
+ themeSet();try{const t=tgw();t&&t.onEvent&&t.onEvent('themeChanged',themeSet)}catch(e){}
+ tgFull();
  refresh();
  call('news.list',{fan:fanId(),prem:pro()?1:0}).then(r=>{if(r&&r.ok&&Array.isArray(r.list)){S.news=r.list.slice(0,8);render(1)}});
  if(!S.fans)loadFans().then(()=>render(1));
