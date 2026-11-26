@@ -279,8 +279,8 @@ function lvPlay(){const s=LV.s,q=s.q,m=s.me||{},B=s.board||[];
   return set('<div id="y11lq">'+card(lvTop(s)+'<div class="y8big">'+E(q.q)+'</div>')+(q.o?q.o.map((x,k)=>btn('y11la',E(x),'wh',' data-k="'+k+'"')).join(''):'<input class="in" id="y11lw" maxlength="'+(q.len||30)+'" placeholder="'+q.len+' harfli so‘z" autocomplete="off">'+btn('y11la','Yuborish'))+'</div>')}
  if(s.ph==='rev')return set(card(lvTop(s)+'<div class="y8big">'+(m.a==null?'Javob berilmadi':(q.o?m.a===q.c:m.a===1)?'To‘g‘ri! ✓':'Xato ✗')+'</div>'+note('To‘g‘ri javob: <b>'+lvAns(q)+'</b>')+note('Ballingiz: <b>'+(m.s||0)+'</b>')));
  set(card('<div class="y8big">Yakun!</div>'+note('Ballingiz: <b>'+(m.s||0)+'</b> · '+(B.filter(x=>x.s>(m.s||0)).length+1)+'-o‘rin'))+'<div class="h2">G‘oliblar</div>'+brd(B,10)+btn('y11lx','Yopish','wh'));LV=null}
-A.y11live=e=>busy(e,async()=>{const r=await call('web.live.new',{gid:'u-'+rid(e.dataset.id)},12000);
- if(!r||!r.ok)return toast({type:'Bu o‘yin jonli o‘tkazilmaydi (kamida 3 ta savol kerak).',slow:'Biroz kuting.',busy:'Guruhda jonli dars ochiq.'}[r&&r.err]||errT(r));
+A.y11live=e=>busy(e,async()=>{const r=await call('web.live.new',{gid:'u-'+rid(e.dataset.id),gr:''},12000);   // gr:'' — ID() dagi o'z guruhi «guruh xonasi» deb tushunilmasin (role)
+ if(!r||!r.ok)return toast({type:'Bu o‘yin jonli o‘tkazilmaydi (kamida 3 ta savol kerak).',slow:'Biroz kuting.',busy:'Guruhda jonli dars ochiq.',role:'Bu guruh sizga biriktirilmagan.'}[r&&r.err]||errT(r));
  LV={code:r.code,host:1};open('Jonli o‘yin','<div class="skel" aria-hidden="true"></div>');lvPoll()});
 A.y11lnext=e=>busy(e,async()=>{if(!LV)return;const r=await call('web.live.next',{code:LV.code},8000);if(!r||!r.ok)return toast(errT(r));clearTimeout(LV.t);lvPoll()});
 A.y11la=e=>busy(e,async()=>{if(!LV||!LV.s)return;const s=LV.s,o={code:LV.code,pid:LV.pid};if(s.q&&s.q.o)o.j=+e.dataset.k;else{const w=(q$('#y11lw')||{}).value||'';if(!w.trim())return;o.w=w}

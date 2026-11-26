@@ -15,13 +15,14 @@ const R = {
   'y8.ai.info': { ok: 1, on: 1, left: 1, hujjat: { ariza: { t: 'Ariza', v: 'V' } }, sud: { ogirlik: { t: 'Telefon', f: 'F' } } },
 };
 let html = '';
+const LAST = {};
 const el = { set innerHTML(v) { html = v; }, textContent: '' };
 const A = {};
 const window = {
   m6k: {
     E: s => String(s ?? '').replace(/[&<>"]/g, c => '&#' + c.charCodeAt(0) + ';'),
     ic: () => '', toast: t => assert.fail('toast: ' + t), over: (_t, h) => { html = h; }, closeOver() {},
-    call: async a => R[a] || { err: 'x' }, busy: async (_e, f) => f(), errT: r => r.err, share() {}, botU: () => 'https://t.me/bot',
+    call: async (a, o) => ((LAST[a] = o), R[a] || { err: 'x' }), busy: async (_e, f) => f(), errT: r => r.err, share() {}, botU: () => 'https://t.me/bot',
     paySheet() {},
     pro: () => false,
     openL() {},
@@ -74,6 +75,7 @@ R['web.live.new'] = { ok: 1, code: '123456' };
 R['live.state'] = { ok: 1, title: 'T', ph: 'lobby', i: -1, n: 3, board: [{ n: 'Bek', s: 0 }] };
 await A.y11live(btn({ id: 'ab12' }));
 await new Promise(z => setTimeout(z, 10));
+assert.equal(LAST['web.live.new'].gr, '');
 assert.ok(html.includes('123456') && html.includes('y11lnext') && html.includes('Bek'), html.slice(0, 300));
 R['live.state'] = { ok: 1, title: 'T', ph: 'rev', i: 0, n: 3, q: { q: 'S?', o: ['a', 'b'], c: 1 }, board: [] };
 R['web.live.next'] = { ok: 1 };
