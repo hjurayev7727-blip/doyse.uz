@@ -23,6 +23,7 @@ run audit.unit.mjs node --import ./test/_cfstub.mjs test/audit.unit.mjs   # 16.1
 run apbridge.unit.mjs node --import ./test/_cfstub.mjs test/apbridge.unit.mjs   # 16.11: A+ → DOYSE hamyon ko'prigi
 run apsync.unit.mjs node --import ./test/_cfstub.mjs test/apsync.unit.mjs   # 16.11: DOYSE Premium/VIP/sinov → A+ ko'prigi (imzo, navbat, cron, backfill)
 run aplusown.unit.mjs node --import ./test/_cfstub.mjs test/aplusown.unit.mjs   # 26.11: bitta Premium — A+ obunasi shu bazadan DOYSE Premium ochadi
+run bchamma.unit.mjs node --import ./test/_cfstub.mjs test/bchamma.unit.mjs   # 26.11: «Hammaga (DOYSE + A+)» — A+ ga bitta rejalashtirilgan xabar
 run dosye.unit.mjs node --import ./test/_cfstub.mjs test/dosye.unit.mjs   # 14.11: Talaba dosye stoli — o'z qatori, shohsupa, bosqich ko'rinishi
 run javob.unit.mjs node --import ./test/_cfstub.mjs test/javob.unit.mjs   # 14.11: to'g'ri javob bitta o'ringa yopishmasin
 run google.unit.mjs node --import ./test/_cfstub.mjs test/google.unit.mjs   # 14.11: Google ID token imzosi, aud, iss, muddat

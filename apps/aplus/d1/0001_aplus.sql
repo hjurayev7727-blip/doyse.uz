@@ -506,7 +506,7 @@ CREATE TABLE IF NOT EXISTS "broadcasts" (
   "deleted_count" INTEGER NOT NULL DEFAULT 0,
   FOREIGN KEY ("created_by") REFERENCES "profiles" ("id") ON DELETE SET NULL,
   CHECK (((length(body) >= 1) AND (length(body) <= 4000))),
-  CHECK ((segment IN ('all', 'free', 'premium', 'inactive3', 'not_onboarded', 'no_diagnostic'))),
+  CHECK ((segment IN ('all', 'free', 'premium', 'inactive3', 'not_onboarded', 'no_diagnostic', 'doysesiz'))),
   CHECK ((status IN ('draft', 'tested', 'scheduled', 'sending', 'done', 'deleting', 'deleted')))
 );
 CREATE INDEX IF NOT EXISTS "broadcasts_created_idx" ON "broadcasts" (created_at DESC);

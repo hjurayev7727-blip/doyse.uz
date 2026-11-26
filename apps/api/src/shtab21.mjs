@@ -151,9 +151,21 @@ async function audience(S, aud, gr) {
         'EXISTS (SELECT 1 FROM sub s WHERE s.pk = u.pk AND s.until > ?)';
     return (await S.db.prepare(q).bind(t).all()).results;
   }
-  return (await S.db.prepare(ok).all()).results;
+  return (await S.db.prepare(ok).all()).results; // all, hamma
+}
+// 26.11 (DOY-0027 3e, egasi «Hammaga»): A+ boti orqali — DOYSE botida (aud 'all') yo'q A+ foydalanuvchilari. Shu bazadagi A+ jadvallari;
+// yuborishni A+ cron o'zi qiladi (broadcasts status 'scheduled', segment 'doysesiz' — A+ group.ts broadcastTargets bilan bir xil shart).
+const AP_ONLY =
+  "FROM profiles p WHERE p.telegram_id IS NOT NULL AND p.bot_enabled = 1 AND NOT EXISTS (SELECT 1 FROM tg_user u WHERE u.tg = p.telegram_id AND u.r = 's' AND u.blocked = 0 AND u.st = 'ok')";
+async function apOnlyCount(S) {
+  try {
+    return Number((await S.db.prepare('SELECT count(*) n ' + AP_ONLY).first())?.n) || 0;
+  } catch {
+    return 0; // A+ jadvallari yo'q baza (sinov)
+  }
 }
 const AUD = {
+  hamma: 'Hammaga (DOYSE + A+)',
   all: 'Barcha talabalar',
   gr: 'Guruh',
   prem: 'Premium',
@@ -168,8 +180,14 @@ const bcKb = (env, b) =>
 
 export const ADMIN_SHTAB21 = {
   async 'bc.count'(S, b) {
-    const r = await audience(S, b.aud, String(b.gr || ''));
-    return { ok: 1, n: r.length, off: r.filter(u => !optOn(u, 'promo')).length };
+    const r = await audience(S, b.aud, String(b.gr || '')),
+      ap = b.aud === 'hamma' ? await apOnlyCount(S) : 0;
+    return {
+      ok: 1,
+      n: r.length + ap,
+      off: r.filter(u => !optOn(u, 'promo')).length,
+      ...(b.aud === 'hamma' ? { ap } : {}),
+    };
   },
   // 1) o'zimga sinov — shtabga ulangan admin akkaunt(lar)iga; shu matn+tugma sinovdan o'tgan deb belgilanadi
   async 'bc.test'(S, b) {
@@ -219,6 +237,21 @@ export const ADMIN_SHTAB21 = {
     prev.skipped = [...new Set([...(prev.skipped || []), ...skip])].filter(x => !got.has(x));
     prev.last = now();
     prev.rounds = (prev.rounds || 0) + 1;
+    if (b.aud === 'hamma' && !prev.ap) {
+      // A+ qismi — bir marta (keyingi «Yuborish» faqat DOYSE botida hali olmaganlarga)
+      try {
+        const r = await S.db
+          .prepare(
+            "INSERT INTO broadcasts (segment, body, button_text, button_path, status, tested_at, scheduled_at) VALUES ('doysesiz', ?, ?, ?, 'scheduled', strftime('%Y-%m-%dT%H:%M:%fZ','now'), strftime('%Y-%m-%dT%H:%M:%fZ','now')) RETURNING id",
+          )
+          .bind(text.slice(0, 4000), b.btn ? str(b.btn, 40) : null, b.btn ? '/app' : null)
+          .first();
+        prev.ap = r?.id || 0;
+      } catch (e) {
+        console.error('bc aplus', e?.stack || e);
+        prev.ap = 0;
+      }
+    }
     await S.set(id, prev);
     enqueue(S, out);
     // v32 (audit C): ommaviy xabar limitsiz ketadi, lekin shu kungi hisobga kiradi — keyin reklama/eslatma ustma-ust tushmaydi
@@ -236,7 +269,15 @@ export const ADMIN_SHTAB21 = {
         console.error('bc cap', e?.stack || e);
       }
     }
-    return { ok: 1, id, n: out.length, total: prev.sent.length, skipped: skip.length, already: got.size };
+    return {
+      ok: 1,
+      id,
+      n: out.length,
+      total: prev.sent.length,
+      skipped: skip.length,
+      already: got.size,
+      ...(b.aud === 'hamma' ? { ap: prev.ap || 0 } : {}),
+    };
   },
   async 'bc.list'(S, b) {
     const au = b?._au,

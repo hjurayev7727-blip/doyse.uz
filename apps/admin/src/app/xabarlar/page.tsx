@@ -24,7 +24,7 @@ export default async function Xabarlar({ searchParams }: { searchParams: Promise
 }
 
 async function Ommaviy() {
-  const AUD = [["all", "Hammaga"], ["prem", "Premium"], ["free", "Bepul"], ["inc", "Kirmay qolganlar"]] as const;
+  const AUD = [["hamma", "Hammaga (DOYSE + A+)"], ["all", "DOYSE talabalari"], ["prem", "Premium"], ["free", "Bepul"], ["inc", "Kirmay qolganlar"]] as const;
   const n = await Promise.all(AUD.map(([a]) => read("doyse", "bc.count", { aud: a })));
   const opts: [string, string][] = AUD.map(([a, t], i) => [a, `${t} — ${n[i]!.err ? "?" : fmt(Number(n[i]!.n) || 0)} kishi`]);
   const fields = [{ k: "aud", label: "Kimga", type: "select" as const, options: opts }, { k: "text", label: "Matn", type: "long" as const, hint: "3500 belgigacha" }, { k: "btn", label: "Tugma matni (Mini App ochadi)", opt: true }];
@@ -75,7 +75,7 @@ async function Guruh() {
   );
 }
 
-const SEG: [string, string][] = [["all", "hammaga"], ["free", "bepul"], ["premium", "Premium"], ["inactive3", "3 kun kirmaganlar"], ["not_onboarded", "ro'yxatdan to'liq o'tmaganlar"], ["no_diagnostic", "diagnostika qilmaganlar"]];
+const SEG: [string, string][] = [["all", "hammaga"], ["free", "bepul"], ["premium", "Premium"], ["inactive3", "3 kun kirmaganlar"], ["not_onboarded", "ro'yxatdan to'liq o'tmaganlar"], ["no_diagnostic", "diagnostika qilmaganlar"], ["doysesiz", "DOYSE botida yo'qlar"]];
 const BST: Record<string, string> = { draft: "qoralama", tested: "sinovdan o'tgan", scheduled: "rejalangan", sending: "yuborilmoqda", done: "yuborilgan" };
 async function AplusBc() {
   const f = (r: R | null) => [

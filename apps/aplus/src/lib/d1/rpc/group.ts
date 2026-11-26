@@ -259,6 +259,9 @@ async function botUserStats(sql: Sql, a: A) {
 
 const SUB_ACTIVE = `EXISTS (SELECT 1 FROM subscriptions s WHERE s.user_id = p.id AND s.starts_at <= ${NOW} AND s.ends_at > ${NOW})`;
 
+// 26.11 'doysesiz': DOYSE botida (talaba, faol, ro'yxatdan o'tgan) yo'qlar — DOYSE «Hammaga» xabarining A+ qismi.
+// Shart faqat shu segmentda qo'shiladi: tg_user jadvali yo'q bazada (sinov) boshqa segmentlar ishlayversin.
+const DOYSESIZ = `WHEN 'doysesiz' THEN NOT EXISTS (SELECT 1 FROM tg_user u WHERE u.tg = p.telegram_id AND u.r = 's' AND u.blocked = 0 AND u.st = 'ok')`;
 function broadcastTargets(sql: Sql, a: A) {
   const lim = a.p_limit === undefined ? 1000000 : a.p_limit;
   return sql.all(`
@@ -273,6 +276,7 @@ function broadcastTargets(sql: Sql, a: A) {
         WHEN 'not_onboarded' THEN p.onboarded_at IS NULL
         WHEN 'no_diagnostic' THEN p.diagnostic_at IS NULL AND p.role = 'student'
           AND NOT EXISTS (SELECT 1 FROM attempts a WHERE a.user_id = p.id AND a.label = 'diagnostic')
+        ${a.p_segment === "doysesiz" ? DOYSESIZ : ""}
         ELSE 0 END
     ORDER BY p.created_at LIMIT ?3`, [a.p_broadcast ?? null, a.p_segment, Math.max(Number(lim ?? 0), 0)]);
 }

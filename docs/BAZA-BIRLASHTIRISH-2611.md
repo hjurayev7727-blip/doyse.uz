@@ -96,6 +96,12 @@ Egasi qarori: hamyon Telegram ID bo'yicha ochiladi (`pk = 'tg:<tg>'` → o'sha `
 - Duel: A+ `duels` da 3 ta yozuv; sertifikat dueli 26.11 dan DOYSE duelida (`m6.duel.rand bank:'sert'`). Ko'chiriladigan narsa yo'q.
 - Nishonlar: `me.stats` A+ `user_badges` ni Telegram ID bo'yicha qo'shadi (`engage.mjs withAplusBadges`). Bir xil yutuq DOYSE kodiga (first_test→first, q_100→q100, q_500→q500, streak_7→streak7, streak_30→streak30, contest_top3→top3), faqat A+ dagisi `ap_<code>` A+ nomi bilan.
 
+#### 3e. «Hammaga» ommaviy xabar (26.11, egasi tanlovi)
+Bot faqat o'zini ishga tushirganga yoza oladi: DOYSE boti 5 429, A+ boti 781, ikkalasida 135 kishi. Admin «Xabarlar» → «Hammaga (DOYSE + A+)»:
+DOYSE boti o'z talabalariga yuboradi (kimga ketgani `bc_<h>`), A+ ga bir marta rejalashtirilgan xabar yoziladi — segment `doysesiz`
+(DOYSE botida faol talaba bo'lmagan A+ foydalanuvchilari), uni A+ cron `processScheduled` yuboradi (kimga ketgani `broadcast_recipients`). 135 kishiga bir marta.
+Prod: `apps/aplus/d1/0005_broadcast_doysesiz.sql` (CHECK uchun jadval qayta qurildi, 9 qator saqlandi; zaxira `ZAXIRA/broadcasts-2026-11-26-oldin-0005.json`).
+
 ### 4. A+ ekranlarini Mini App'ga (asta-sekin)
 Guruh, uy vazifasi, kurs rejasi DOYSE Worker'ga ko'chgach Next.js A+ ilovasi yopiladi. Telefon: Mini App; kompyuter: doyse.uz.
 
