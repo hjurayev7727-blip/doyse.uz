@@ -58,7 +58,24 @@ const ok = (c, m) => (c ? pass++ : bad.push(m));
 
 ok((await PUBLIC_AP['ap.w'](S(), { sec: 'x'.repeat(SEC.length), tg: 777 })).err === 'auth', 'noto‘g‘ri sir — auth');
 ok((await PUBLIC_AP['ap.w'](S(), { tg: 777 })).err === 'auth', 'sirsiz — auth');
-ok((await call('ap.w', { tg: 999 })).err === 'nopk', 'DOYSE profili yo‘q — nopk');
+{
+  // 26.11: DOYSE profili yo'q — hamyon Telegram akkauntga (w3t_999) ochiladi; keyin DOYSE profili shu hamyonga qo'shiladi
+  const w0 = await call('ap.w', { tg: 999 });
+  ok(w0.ok === 1 && typeof w0.coin === 'number', 'DOYSE profili yo‘q — hamyon baribir ochiladi');
+  const g = await call('ap.give', { tg: 999, n: 5, key: 'att_nopk1' });
+  ok(g.ok === 1 && g.coin === w0.coin + 5, 'profilsiz talabaga tanga yoziladi');
+  ok((await call('ap.w', { tg: 0 })).err === 'nopk', 'noto‘g‘ri tg — nopk');
+  D.prepare('INSERT INTO mem (pk, tg, fan, gr, name, ts) VALUES (?, ?, ?, ?, ?, ?)').run(
+    'u:999:jh',
+    999,
+    'jh',
+    null,
+    'Yangi',
+    Date.now(),
+  );
+  const w1 = await call('ap.w', { tg: 999 });
+  ok(w1.ok === 1 && w1.coin === g.coin, 'keyin DOYSE profili ochilsa — tangalar o‘sha hamyonda qoladi');
+}
 const w0 = await call('ap.w', { tg: 777 });
 ok(
   w0.ok === 1 && typeof w0.coin === 'number' && Array.isArray(w0.shop) && w0.shop.some(x => x.id === 'fz'),

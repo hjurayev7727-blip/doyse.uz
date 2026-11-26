@@ -1,6 +1,7 @@
 // A+ → DOYSE hamyon ko'prigi (16.11, egasi: «tanga DOYSE bilan umumiy — bitta profil, bitta hamyon»).
 // Faqat server-server: A+ serveri so'rovni APLUS_SSO_SECRET bilan imzolaydi (x-ap-ts, x-ap-sig) yoki eskicha tanadagi `sec` ga qo'yadi; brauzer chaqira olmaydi.
-// Hamyon — Telegram akkauntga bitta (hamyon.mjs: w3t_<tg>); DOYSE profili (mem.tg) bo'lmasa — { err: 'nopk' } (A+ «DOYSE'ni oching» deydi).
+// Hamyon — Telegram akkauntga bitta (hamyon.mjs: w3t_<tg>). 26.11 (egasi): DOYSE profili (mem.tg) bo'lmasa ham hamyon ochiladi — pk = 'tg:<tg>'
+// (o'sha w3t_<tg>; keyin DOYSE profili ochilsa walletEnsure uni shu hamyonga qo'shadi). Oldin { err: 'nopk' } — faol A+ talabalarining 66/94 tangasi yozilmasdi.
 // Tanga formulasi v33.mjs dagi bilan bir xil: to'g'ri javoblar − o0 + b − s. Berish/yechish/xarid — har kalit bir marta (kv apk_*, 30 kun), belgi va balans bitta batch'da.
 // node --import ./test/_cfstub.mjs test/apbridge.unit.mjs
 import { walletEnsure, wkOf } from './hamyon.mjs';
@@ -65,7 +66,9 @@ async function onceApply(S, pk, mk, sets, where = '1', binds = []) {
 async function who(S, b) {
   if (!(await authOk(S, b))) return { e: { err: 'auth' } };
   const pk = await pkOf(S, Number(b.tg));
-  return pk ? { pk } : { e: { err: 'nopk' } };
+  if (pk) return { pk };
+  const tg = Number(b.tg);
+  return Number.isSafeInteger(tg) && tg > 0 ? { pk: 'tg:' + tg } : { e: { err: 'nopk' } };
 }
 const out = v => ({ ok: 1, coin: v.coin, fz: v.w.fz || 0, own: Object.keys(v.w.own || {}) });
 const BAL = n => `? - ${J('$.o0')} + ${J('$.b')} - ${J('$.s')} >= ${n}`;

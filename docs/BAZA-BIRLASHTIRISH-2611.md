@@ -88,6 +88,10 @@ Ko'priklar zaxira sifatida qoladi. A+ `premium_until` ko'rinishi va `PREMIUM_SQL
 #### 3b. Payme — ikki kassa qoladi (egasi, 26.11)
 DOYSE va A+ o'z Payme kassalari bilan ishlaydi; birlashtirilmaydi. Umumiy hisobot admin «Pul» sahifasida allaqachon bor.
 
+#### 3c. Bitta hamyon (26.11)
+Hamyon 16.11 dan beri bitta (`w3t_<tg>`, A+ ko'prik `ap.*` orqali). Uzilish: DOYSE profili yo'q A+ talabasiga `nopk` qaytardi — oxirgi 7 kun faol 94 tadan 66 tasining tangasi yozilmasdi.
+Egasi qarori: hamyon Telegram ID bo'yicha ochiladi (`pk = 'tg:<tg>'` → o'sha `w3t_<tg>`). Keyin DOYSE profili ochilsa, `walletEnsure` uni shu hamyonga qo'shadi.
+
 ### 4. A+ ekranlarini Mini App'ga (asta-sekin)
 Guruh, uy vazifasi, kurs rejasi DOYSE Worker'ga ko'chgach Next.js A+ ilovasi yopiladi. Telefon: Mini App; kompyuter: doyse.uz.
 
