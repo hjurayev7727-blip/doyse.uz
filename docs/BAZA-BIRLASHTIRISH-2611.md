@@ -1,0 +1,79 @@
+# A+ va DOYSE — bitta baza: reja (26.11.2026, DOY-0027, egasi 4-poll)
+
+Egasi: «Milliy sertifikat va Yuridik fanlar bir xil baza va tizimda ishlashi kerak».
+
+## Hozirgi holat
+
+| | DOYSE (Yuridik fanlar, Mini App, sayt) | A+ (Milliy sertifikat ilovasi, huquq.doyse.uz) |
+|---|---|---|
+| Baza | Cloudflare D1 `doyse` (`1cb51e9b…`) | Cloudflare D1 `aplus` (`a6002fbb…`), 25.11 da Supabase'dan ko'chgan |
+| Jadvallar | 33 ta (+ kv kalitlari) | 89 ta |
+| Ilova | `apps/api` Worker + `apps/telegram` Mini App | `apps/aplus` Next.js Worker, 8 ta cron |
+| Bir xil nomli jadval | — | **yo'q** (to'qnashuv tekshirildi) |
+
+26.11 kuni allaqachon birlashtirildi (kod orqali, baza ko'chirilmadi):
+- sertifikat savollari va testlari DOYSE bazasida (`sert_*`);
+- sertifikat testi, Blits, Duel, Diagnostika, Aqlli mashq: XP, tanga, seriya, umumiy reyting va vazifalar;
+- Mini App'da ikkala rejimda bir xil ekranlar.
+
+A+ bazasida qolganlar: guruhlar va a'zolar, kurs rejalari, uy vazifalari, guruh quizlari, A+ obunasi va to'lovlari (Payme), promo-kodlar, referal, A+ ligasi, bot xabarlari, qo'llab-quvvatlash.
+
+## Tanlangan yo'l: bitta D1 bazaga ko'chirish, jadval nomlari o'zgarmaydi
+
+A+ ning 89 ta jadvali `doyse` bazasiga xuddi shu nomlar bilan ko'chiriladi. A+ ilovasining `APLUS_DB` bog'lanishi `doyse` bazasiga qaratiladi. A+ kodi deyarli o'zgarmaydi: faqat `apps/aplus/wrangler.jsonc` dagi `database_id`.
+
+Nega shu yo'l:
+- jadval nomlari to'qnashmaydi;
+- A+ dagi 140 ta funksiya (RPC) va 18 ta trigger qayta yozilmaydi;
+- birinchi kundan bitta baza, bitta zaxira, bitta admin;
+- qaytish oson: bog'lanishni eski `aplus` bazaga qaytarish kifoya (7 kun saqlanadi).
+
+Rad etilgan yo'l: A+ ekranlarini DOYSE Worker'ga qayta yozib, keyin ko'chirish. Bu haftalar oladi va xatolar xavfi katta. U 4-bosqichda, asta-sekin qilinadi.
+
+## Bosqichlar
+
+### 0. Tayyorgarlik (xavfsiz, prodga tegmaydi) — 2–3 soat
+1. Ikkala prod bazaning hajmini va jadvallardagi yozuvlar sonini o'lchash (Cloudflare kaliti kerak: `CLOUDFLARE_API_TOKEN`, faqat D1 o'qish/yozish huquqi).
+2. Ikkala bazaning to'liq eksporti (`wrangler d1 export`), R2 ga va lokal ZAXIRA ga.
+3. Lokal sinov: DOYSE nusxasiga A+ nusxasini qo'shish, A+ ilovasini shu bazada ishga tushirish, A+ testlari (`apps/aplus` vitest + parity) va DOYSE darvozasi (`test/gate.sh`).
+4. A+ da `MAINT=1` rejimi (yozuvsiz ishlash) va uning testi.
+5. Ko'chirish skripti: `scripts/baza-birlashtir.sh` — eksport → import → yozuvlar sonini solishtirish → natija hisobot.
+
+### 1. Ko'chirish (prod) — tun, 10–20 daqiqa A+ yozish to'xtaydi
+1. A+ yozishini to'xtatish va cronlarni o'chirish. D1 da Supabase'dagi kabi «faqat o'qish» sozlamasi yo'q, shuning uchun 0-bosqichda A+ ga `MAINT=1` muhit o'zgaruvchisi qo'shiladi: yozuv amallari «Texnik ishlar, 15 daqiqadan keyin urinib ko'ring» qaytaradi.
+2. A+ bazasini eksport qilib `doyse` ga import qilish.
+3. Har jadvalda yozuvlar soni ikkala bazada bir xilligini tekshirish.
+4. `apps/aplus/wrangler.jsonc`: `APLUS_DB` → `doyse` bazasi. Deploy.
+5. A+ ni ochish, cronlarni yoqish. Telegram'da sinash: kirish, test, guruh, to'lov sahifasi.
+6. Eski `aplus` baza 7 kun «faqat o'qish» holatida qoladi, keyin o'chiriladi (tasdiq bilan).
+
+Qaytish: `APLUS_DB` ni eski bazaga qaytarib deploy qilish. Ko'chirish paytidagi A+ yozuvlari bo'lmaydi, chunki yozish yopiq turadi.
+
+### 2. Bitta odam — 1 kun
+A+ `profiles` ↔ DOYSE `tg_user`/`mem` Telegram ID bo'yicha bog'lanadi. Admin panelda bitta odam kartasi: A+ guruhi, obunasi va DOYSE faolligi bir joyda.
+
+### 3. Takrorlarni birlashtirish — har biri alohida reliz, 3–5 kun
+| A+ | DOYSE | Natija |
+|---|---|---|
+| `subscriptions`, `plans` | `sub` | bitta Premium/VIP: biri sotib olsa, ikkala rejimda amal qiladi |
+| `payments`, `payme_orders`, `payme_transactions` | `pay`, `ptx` | bitta Payme kassasi va hisobot |
+| `coin_days` | tanga (`v33`) | bitta hamyon |
+| `league_*`, `weekly_reports` | `act` + OTM ligasi | bitta reyting (kod qismi 26.11 da qilingan) |
+| `duels`, `badges`, `user_badges` | `duel`, `badge` | bitta nishonlar va duel tarixi |
+| `broadcasts`, `broadcast_recipients`, `bot_notices` | `tg_msg`, ommaviy xabar | bitta xabar tizimi va ro'yxat |
+
+### 4. A+ ekranlarini Mini App'ga (asta-sekin)
+Guruh, uy vazifasi, kurs rejasi DOYSE Worker'ga ko'chgach Next.js A+ ilovasi yopiladi. Telefon: Mini App; kompyuter: doyse.uz.
+
+## Xavflar
+
+- **Bitta baza — bitta nosozlik nuqtasi.** D1 to'xtasa, ikkala tizim birga to'xtaydi (hozir ham Cloudflare bitta).
+- **Yozish yuklamasi.** D1 bitta yozuvchi. A+ cronlari (har daqiqa `tick`) DOYSE yozuvlari bilan navbatga turadi. 1-bosqichdan keyin bir hafta kuzatiladi.
+- **Hajm chegarasi** 10 GB. 0-bosqichda o'lchanadi.
+- **Migratsiyalar.** A+ migratsiyalari endi `doyse` bazaga yuritiladi. Ikkala jamoa qoidasi: bitta baza, bitta migratsiya papkasi.
+- **Talabalarga xabar.** 10–20 daqiqa A+ ishlamasligi tunda qilinadi, guruhlarga texnik xabar yozilmaydi (QAT'IY qoida).
+
+## Egasidan kerak
+1. Cloudflare API kaliti (faqat D1 huquqi) — clipboard skripti orqali, chatga emas.
+2. 1-bosqich uchun tun vaqti (masalan 02:00–03:00).
+3. Har bosqichdan oldin tasdiq: prod va bazaga yozish faqat egasi aytganda.
