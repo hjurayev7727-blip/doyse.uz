@@ -8,6 +8,7 @@
 // Admin: sert.import (savollar va o'yin ma'lumotlarini qo'shish/yangilash), sert.stat, sert.holat.
 import { webWho } from './sayt.mjs';
 import { rl, ask } from './sayt4.mjs';
+import { addAct } from './engage.mjs';
 
 export const RASMIY = { y1: 32, y2: 3, o: 10, vaqt: 90 * 60 };
 export const MAVZU = { y: 15, o: 3, soniya: 60 }; // har savolga 1 daqiqa
@@ -262,7 +263,13 @@ export const PUBLIC_SERT = {
       const again = await S.db.prepare('SELECT natija FROM sert_urinish WHERE id = ?').bind(U.id).first();
       return { ok: 1, ...J(again?.natija, natija), takror: 1 }; // parallel ikkinchi yuborish — birinchi natija qoladi
     }
-    return { ok: 1, ...natija };
+    // 26.11 (egasi 4-poll): sertifikat testi fanlar bilan bitta tizimda — faollik, seriya, XP (2×), tanga (to'g'ri javob),
+    // haftalik reyting, OTM ligasi, mavsum poygasi va vazifalar addAct orqali (mini6 m6.tq.done bilan bir xil qoida)
+    const pk =
+      who?.pk ||
+      (who?.tg ? (await S.db.prepare('SELECT pk FROM tg_user WHERE tg = ?').bind(who.tg).first())?.pk : null);
+    if (pk) await addAct(S, pk, L.length, togri);
+    return { ok: 1, ...natija, ...(pk ? { xp: 2 * togri, coin: togri } : {}) };
   },
 
   async 'sert.my'(S, b) {

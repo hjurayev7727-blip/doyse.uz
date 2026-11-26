@@ -132,6 +132,32 @@ const f3 = await P['sert.finish'](S(), {
 });
 ok(f3.togri === 0 && f3.res.every(r => r.javob), 'xato javoblar va to‘g‘ri javob ko‘rsatiladi');
 
+// 26.11 (4-poll): kirgan foydalanuvchining sertifikat testi umumiy tizimga yoziladi — faollik (act), XP, tanga
+{
+  const { sha } = await import('../src/util.mjs');
+  const tok = 'sertsinov'.padEnd(40, 'x');
+  D.prepare('INSERT INTO kv (k, v) VALUES (?, ?)').run(
+    'sk_' + (await sha(tok)),
+    JSON.stringify({ tg: 7001, pk: 'u:7001:jh', gr: 'MEHMON', name: 'Sinov', exp: Date.now() + 864e5 }),
+  );
+  const t4 = await P['sert.test'](S(), { qonun: 'konst', stok: tok });
+  const f4 = await P['sert.finish'](S(), {
+    id: t4.id,
+    stok: tok,
+    javoblar: t4.savollar.map(x => (x.tur === 'o' ? 'bilmayman' : x.o.indexOf(asl[x.q]))),
+  });
+  const a4 = D.prepare('SELECT n, ok FROM act WHERE pk = ?').get('u:7001:jh');
+  ok(
+    f4.coin === f4.togri && f4.xp === 2 * f4.togri && a4?.n === f4.jami && a4?.ok === f4.togri,
+    'sert: faollik/tanga umumiy tizimga ' + JSON.stringify([f4.togri, a4]),
+  );
+  await P['sert.finish'](S(), { id: t4.id, stok: tok, javoblar: [] });
+  ok(
+    D.prepare('SELECT n FROM act WHERE pk = ?').get('u:7001:jh').n === f4.jami,
+    'sert: qayta yuborish ikki marta sanamaydi',
+  );
+}
+
 // rasmiy sinov: savol yetmasa — aniq xabar
 const r = await P['sert.test'](S(), { tur: 'rasmiy' });
 ok(r.err === 'kam', 'rasmiy: savol kam');
@@ -141,7 +167,7 @@ const sid = D.prepare("SELECT id FROM sert_savol WHERE tur = 'y2'").get().id;
 ok((await A['sert.holat'](S(), { id: sid, holat: 'yashirin' })).ok, 'yashirish');
 ok((await P['sert.home'](S(), {})).qonunlar[0].soni.y2 === 0, 'yashirin savol ko‘rinmaydi');
 const ss = await A['sert.stat'](S(), {});
-ok(ss.ok && ss.urinish.find(u => u.tur === 'mavzu').k === 2, 'stat');
+ok(ss.ok && ss.urinish.find(u => u.tur === 'mavzu').k === 3, 'stat');
 
 // yagona platforma (24.11): @aplushuquq_bot Mini App imzosi bilan saytga kirish — APLUS_BOT_TOKEN bo'lsa qabul qilinadi
 const U = { id: 777001, first_name: 'Sinov' };
