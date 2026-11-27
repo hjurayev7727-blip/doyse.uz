@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import KALIT from "@/lib/giper-kalit.json";
-import { gradeGiper, parseAnswers, rightAnswer, variantOf } from "@/lib/giper-test";
+import { gradeGiper, looksLikeAnswers, parseAnswers, rightAnswer, variantOf, variantOnDate } from "@/lib/giper-test";
 
 const fullText = (v: string) => {
   const k = (KALIT as Record<string, { k: (string | { s: string })[] }>)[v].k;
@@ -41,5 +41,16 @@ describe("GIPER test baholash", () => {
     expect(r.wrong).toEqual([2]);
     expect(r.missing).toHaveLength(42);
     expect(rightAnswer("G-02", 2)).toBe("D");
+  });
+
+  it("«G-NN» siz javob ro'yxati (27.11 haqiqiy xabarlar) — test deb taniladi", () => {
+    const zulfiya = "1C\n2B\n3C\n4A\n5A\n6B\n7A\n8A\n9A\n10A\n11C\n12B\n13A\n14C\n15A\n16D\n17A\n18D\n19A\n20B\n21B\n22D\n23A\n24A\n25C\n26C\n27D\n28B\n29B\n30A\n31A\n32A\n33A\n34C\n35C\n36.282 ta\n37.1916-yil\n38.7kundan\n39. Urush va tinchlik\n40.10yillik\n41.7 yil\n42.48 soat\n43. 60kun\n44.100ming nafar\n45.bo'g'ini";
+    expect(looksLikeAnswers(zulfiya)).toBe(true);
+    expect(gradeGiper("G-03", `G-03\n${zulfiya}`).correct).toBe(26);
+    expect(looksLikeAnswers("3-test\n" + zulfiya)).toBe(true);
+    expect(looksLikeAnswers("35,36 39-savollarga to'g'ri javob berganmanku")).toBe(false);
+    expect(looksLikeAnswers("Salom, test qachon?")).toBe(false);
+    expect(variantOnDate("2026-11-27")).toBe("G-03");
+    expect(variantOnDate("2026-01-01")).toBeNull();
   });
 });

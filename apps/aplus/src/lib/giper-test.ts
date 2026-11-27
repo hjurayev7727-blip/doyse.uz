@@ -57,6 +57,17 @@ export function variantOf(text: string): string | null {
   return VARIANTS[v] ? v : null;
 }
 
+/** «G-NN» yozilmagan javob ro'yxati uchun: shu sanadagi (Toshkent kuni) variant. */
+export function variantOnDate(sana: string): string | null {
+  return Object.keys(VARIANTS).find((v) => VARIANTS[v].sana === sana) ?? null;
+}
+
+/** 20+ raqamli javob bo'lsa — bu test javoblari (oddiy savol emas). «3-test» sarlavhasi tashlanadi. */
+export const TEST_HEADER = /^\s*\d{1,2}\s*-?\s*test\b[^\n]*\n?/i;
+export function looksLikeAnswers(text: string): boolean {
+  return Object.keys(parseAnswers(text.replace(TEST_HEADER, ""))).length >= 20;
+}
+
 export function variantDate(v: string): string | null {
   return VARIANTS[v]?.sana ?? null;
 }

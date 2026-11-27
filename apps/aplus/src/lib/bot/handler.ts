@@ -660,6 +660,15 @@ export async function handleUpdate(u: Update, d: BotDeps): Promise<void> {
   // Hamjamiyatga kirish so'rovi kutilayotgan bo'lsa — /start bilan tasdiqlanadi
   if (d.community && /^\/start(\s|$)/.test(m.text ?? "")) await d.community.approvePending(tgId);
 
+  // GIPER test javoblari — ochiq /vazifa holatidan oldin (27.11: javob vazifaga tushib qolgan edi)
+  if (d.giper && m.text) {
+    const g = await d.giper(m.from, m.text);
+    if (g) {
+      await d.api.sendMessage(chat, g);
+      return;
+    }
+  }
+
   // Yozma vazifa javoblari (/vazifa → matnlar → /tayyor)
   if (await homeworkFlow(m, d)) return;
 
@@ -685,13 +694,6 @@ export async function handleUpdate(u: Update, d: BotDeps): Promise<void> {
     return;
   }
   if (!m.text) return;
-  if (d.giper) {
-    const g = await d.giper(m.from, m.text);
-    if (g) {
-      await d.api.sendMessage(chat, g);
-      return;
-    }
-  }
   // Bosma kitob to'langan, manzil kutilmoqda — shu matn manzil sifatida operatorga
   if (d.book && !m.text.startsWith("/") && (await d.book.shipInfo(m.from, m.text).catch(() => false))) {
     await d.api.sendMessage(chat, "✅ <b>Ma’lumotlaringiz qabul qilindi.</b>\n\nOperator yetkazish narxi va muddatini shu chatda aytadi. Rahmat!");

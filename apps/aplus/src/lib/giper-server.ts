@@ -1,6 +1,6 @@
 import "server-only";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
-import { gradeGiper, rightAnswer, variantDate, variantOf, type GiperResult } from "@/lib/giper-test";
+import { TEST_HEADER, gradeGiper, looksLikeAnswers, rightAnswer, variantDate, variantOf, variantOnDate, type GiperResult } from "@/lib/giper-test";
 
 // Toshkent UTC+5: test 21:00 da chiqadi, kalit 22:30 da — undan keyingi javob reytingga kirmaydi
 const at = (sana: string, hm: string) => Date.parse(`${sana}T${hm}:00+05:00`);
@@ -10,7 +10,16 @@ type User = { id: number; first_name?: string; last_name?: string; username?: st
 
 /** Bot shaxsiy chati: «G-NN ...» matni bo'lsa baholab javob matnini qaytaradi, aks holda null. */
 export async function giperAnswer(user: User, text: string, now = Date.now()): Promise<string | null> {
-  const variant = variantOf(text);
+  let variant = variantOf(text);
+  // 27.11: talabalar «G-03» yozmay javob yubordi — AI/operatorga ketdi. GIPER a'zosi test kuni 21:00 dan keyin
+  // 20+ javob yuborsa, shu kungi variant deb olinadi.
+  if (!variant && looksLikeAnswers(text)) {
+    const v = variantOnDate(new Date(now + 5 * 3600_000).toISOString().slice(0, 10));
+    if (v && now >= at(variantDate(v)!, "21:00") && (await isGiperMember(user.id))) {
+      variant = v;
+      text = `${v}\n${text.replace(TEST_HEADER, "")}`;
+    }
+  }
   if (!variant) return null;
   const sana = variantDate(variant)!;
   if (now < at(sana, "21:00")) return `⏳ <b>${variant}</b> testi ${sana.slice(8, 10)}.${sana.slice(5, 7)} kuni 21:00 da chiqadi. Javoblarni shundan keyin yuboring.`;
@@ -81,6 +90,11 @@ const GIPER_GROUP = 8;
 const GIPER_START = "2026-11-25";
 
 type Poll = { poll_id: string; idx: number; correct: number; message_id: number; question: string; options: string[]; explanation: string };
+
+async function isGiperMember(tgId: number): Promise<boolean> {
+  const { data } = await createSupabaseAdmin().from("tg_group_members").select("tg_user_id").eq("chat_id", GIPER_CHAT).eq("tg_user_id", tgId).eq("status", "member").maybeSingle();
+  return !!data;
+}
 
 /** Yuborilgan pollarni kun quiziga yozadi: bot poll_answer'ni shu ro'yxat bo'yicha saqlaydi. */
 export async function giperQuizPolls(day: string, polls: Poll[]): Promise<number> {
