@@ -1,5 +1,5 @@
 # Admin v3: ekran → amal jadvali
-YASALGAN — `node apps/admin/scripts/ekranlar.mjs` (qo'lda tahrirlamang). Jami 303 amal: ekranda 213, ustoz dars vositasi (faqat zaxira) 30, faqat zaxira 60.
+YASALGAN — `node apps/admin/scripts/ekranlar.mjs` (qo'lda tahrirlamang). Jami 305 amal: ekranda 213, ustoz dars vositasi (faqat zaxira) 30, faqat zaxira 62.
 Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar» → umumiy forma (`/amal/<tomon>/<amal>`) orqali ishlaydi (tasdiq oynasi + jurnal bilan).
 
 ## Ekranlarda (213)
@@ -253,7 +253,7 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `qvz.list` | Quiz vazifalari va natijalar | ko'rish | — |
 | DOYSE | `qvz.new` | Quiz vazifasi yaratish | o'zgartiradi | — |
 
-## Faqat zaxirada — qolganlari (60)
+## Faqat zaxirada — qolganlari (62)
 Bir martalik/eskirgan tuzatishlar, kirish (parol, token), cron qo'lda ishga tushirish, xom eksport va ekranga hali chiqmagan kam ishlatiladigan amallar.
 | Tomon | Amal | Nima | Turi | Ekran |
 |---|---|---|---|---|
@@ -294,6 +294,8 @@ Bir martalik/eskirgan tuzatishlar, kirish (parol, token), cron qo'lda ishga tush
 | DOYSE | `whoami` | Kim kirganini aniqlash (rol, guruhlar) | ko'rish | — |
 | DOYSE | `bank.all` | Savollar banki (to'liq) | ko'rish | — |
 | DOYSE | `chat.del` | Chat yozuvini o'chirish (ban=1 — muallifni bloklash) | o'zgartiradi | — |
+| DOYSE | `coin.ban` | Tanga bloki (off=1 — ochish) | o'zgartiradi | — |
+| DOYSE | `coin.log` | Tanga jurnali (stavka, bozor, ustoz, sovg'a) va bloklanganlar | ko'rish | — |
 | DOYSE | `dhn.setup` | DHN guruhi bir martalik sozlash | o'zgartiradi | — |
 | DOYSE | `kazus.add` | Yopiq kazus qo'shish (variantlar har qatorda) | o'zgartiradi | — |
 | DOYSE | `news.set` | Yangiliklarni almashtirish | o'zgartiradi | — |

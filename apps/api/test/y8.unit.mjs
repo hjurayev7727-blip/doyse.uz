@@ -262,8 +262,12 @@ for (const x of [U2, U3, U4]) await c9('y9.report', { stok: x.stok, id: m.list[0
 ok((await c9('y9.chat', { stok: U2.stok })).list.length === 0, 'chat: 3 shikoyat — yashirildi');
 ok((await a9('shop.view', {})).chat[0].r === 3, 'chat: admin panelda ko‘radi');
 // 28.11: xonalar — begona guruh, do'st bo'lmagan shaxsiy chat va noma'lum xona rad etiladi
-for (const room of ['g', 'f:0000000000', 'zz']) ok((await c9('y9.say', { stok: U2.stok, t: 'Salom', room })).err === 'room', 'chat: ruxsatsiz xona — ' + room);
-ok((await c9('y9.chat', { stok: U2.stok, room: 'f:0000000000' })).err === 'room', 'chat: begona shaxsiy chat o‘qilmaydi');
+for (const room of ['g', 'f:0000000000', 'zz'])
+  ok((await c9('y9.say', { stok: U2.stok, t: 'Salom', room })).err === 'room', 'chat: ruxsatsiz xona — ' + room);
+ok(
+  (await c9('y9.chat', { stok: U2.stok, room: 'f:0000000000' })).err === 'room',
+  'chat: begona shaxsiy chat o‘qilmaydi',
+);
 await a9('chat.del', { id: m.list[0].id, ban: '1' });
 ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: bloklandi');
 
@@ -279,10 +283,19 @@ ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: blokl
   ok((await coinBal(mkS(), V.pk)) === b0, 'tanga: act.add (mijoz hisobi) tanga bermaydi');
   put('bzs_' + V.pk, { id: 'S1', cs: [0, 1, 2, 3], ts: Date.now() - 60e3 });
   const bd = await PUBLIC_MODES['blitz.done'](mkS(), { stok: V.stok, sid: 'S1', ans: [0, 1, 0, 3] });
-  ok(bd.ok && bd.right === 3 && (await coinBal(mkS(), V.pk)) === b0 + 3, 'tanga: blits server baholadi (3 to‘g‘ri = 3 tanga) ' + JSON.stringify(bd));
-  ok((await PUBLIC_MODES['blitz.done'](mkS(), { stok: V.stok, sid: 'S1', ans: [0, 1, 2, 3] })).err === 'nosess', 'tanga: blits sessiyasi bir martalik');
+  ok(
+    bd.ok && bd.right === 3 && (await coinBal(mkS(), V.pk)) === b0 + 3,
+    'tanga: blits server baholadi (3 to‘g‘ri = 3 tanga) ' + JSON.stringify(bd),
+  );
+  ok(
+    (await PUBLIC_MODES['blitz.done'](mkS(), { stok: V.stok, sid: 'S1', ans: [0, 1, 2, 3] })).err === 'nosess',
+    'tanga: blits sessiyasi bir martalik',
+  );
   put('bzs_' + V.pk, { id: 'S2', cs: [0, 1, 2, 3], ts: Date.now() - 1000 });
-  ok((await PUBLIC_MODES['blitz.done'](mkS(), { stok: V.stok, sid: 'S2', ans: [0, 1, 2, 3] })).right === 0, 'tanga: juda tez javob hisobga olinmaydi');
+  ok(
+    (await PUBLIC_MODES['blitz.done'](mkS(), { stok: V.stok, sid: 'S2', ans: [0, 1, 2, 3] })).right === 0,
+    'tanga: juda tez javob hisobga olinmaydi',
+  );
   // katalog: 4 daraja, afsonaviy soni cheklangan, yutuq bezagi sotilmaydi, taqilgani chatda ko'rinadi
   const { giveCoins: gc } = await import('../src/v33.mjs');
   await gc(mkS(), V.pk, 20000);
@@ -294,47 +307,99 @@ ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: blokl
   ok((await cv('shop.equip', { nc: 'nc_tilla' })).nc === 'nc_tilla', 'katalog: taqildi');
   ok((await cv('shop.equip', { un: 'un_sudya' })).err === 'item', 'katalog: olinmaganini taqib bo‘lmaydi');
   const hm = await cv('v33.home', {});
-  ok(hm.nc === 'nc_tilla' && hm.shop.find(x => x.id === 'fr_olmos').left === 100 && hm.shop.find(x => x.id === 'fr_olmos').r === 'a', 'katalog: home da daraja va qoldiq');
+  ok(
+    hm.nc === 'nc_tilla' &&
+      hm.shop.find(x => x.id === 'fr_olmos').left === 100 &&
+      hm.shop.find(x => x.id === 'fr_olmos').r === 'a',
+    'katalog: home da daraja va qoldiq',
+  );
   const ch = await PUBLIC_Y9['y9.say'](mkS(), { stok: V.stok, t: 'Salom, sudyalar' });
   ok(ch.ok && ch.list.at(-1).lk?.nc === 'nc_tilla', 'katalog: chatda bezak ko‘rinadi');
   ok((await PUBLIC_Y9['y9.ann'](mkS(), {})).list[0].id === 'nc_tilla', 'katalog: epik xarid afsonalar lentasida');
   const pr = await cv('shop.buy', { id: 'pr_oy' });
   ok(pr.ok && pr.until > Date.now() + 29 * 864e5, 'tanga: Premium 1 oy 3 000 tangaga ' + JSON.stringify(pr));
-  ok((await PUBLIC_Y9['y9.shop'](mkS(), { stok: V.stok })).packs.find(x => x.k === '5k').b === 10, 'paket: bonus foizi ko‘rinadi');
+  ok(
+    (await PUBLIC_Y9['y9.shop'](mkS(), { stok: V.stok })).packs.find(x => x.k === '5k').b === 10,
+    'paket: bonus foizi ko‘rinadi',
+  );
   // limitdan keyin tanga bilan yana bir marta
   const { PUBLIC_M6 } = await import('../src/mini6.mjs');
-  const mo = (b2) => PUBLIC_M6['m6.more'](mkS(), { stok: V.stok, ...b2 });
+  const mo = b2 => PUBLIC_M6['m6.more'](mkS(), { stok: V.stok, ...b2 });
   ok((await mo({ k: 'fu', m: 'b' })).err === 'nolimit', 'more: limit yo‘q — tanga yechilmaydi');
   const d0 = (await import('../src/util.mjs')).dayTK();
   put('fu_' + d0 + '_' + V.pk, { b: 1 });
-  const cb = await coinBal(mkS(), V.pk), m1 = await mo({ k: 'fu', m: 'b' });
+  const cb = await coinBal(mkS(), V.pk),
+    m1 = await mo({ k: 'fu', m: 'b' });
   ok(m1.ok && (await coinBal(mkS(), V.pk)) === cb - 60, 'more: 60 tanga — blits yana ochildi ' + JSON.stringify(m1));
   await PUBLIC_Y9['y9.shop'](mkS(), { stok: V.stok }); // poygaga qo'shiladi
   const tp = await PUBLIC_Y9['y9.tops'](mkS(), {});
-  ok(tp.ok && tp.boy.length >= 1 && tp.kol.some(x => x.lk?.nc === 'nc_tilla'), 'reyting: boylar va kolleksionerlar (bezak bilan) ' + JSON.stringify(tp.kol));
+  ok(
+    tp.ok && tp.boy.length >= 1 && tp.kol.some(x => x.lk?.nc === 'nc_tilla'),
+    'reyting: boylar va kolleksionerlar (bezak bilan) ' + JSON.stringify(tp.kol),
+  );
   // aksiyalar va ulashish
   const { dealOf, priceOf, onSale, SHOP } = await import('../src/v33.mjs');
   const dl = SHOP.find(x => x.id === dealOf());
-  ok(dl && priceOf(dl) < dl.p && (await cv('v33.home', {})).shop.find(x => x.id === dl.id).was === dl.p, 'aksiya: kunlik chegirma -30% ko‘rinadi');
-  ok(onSale(SHOP.find(x => x.id === 'fr_konst'), Date.parse('2026-12-05T08:00:00Z')) && !onSale(SHOP.find(x => x.id === 'fr_konst'), Date.parse('2026-12-20T08:00:00Z')), 'aksiya: bayram to‘plami faqat o‘z kunlarida');
-  ok(onSale(SHOP.find(x => x.id === 'fr_yangiyil'), Date.parse('2027-01-05T08:00:00Z')), 'aksiya: yil oxiridan o‘tuvchi oyna');
-  const s1 = await PUBLIC_Y9['y9.shr'](mkS(), { stok: V.stok, k: 'natija' }), s2 = await PUBLIC_Y9['y9.shr'](mkS(), { stok: V.stok, k: 'natija' });
+  ok(
+    dl && priceOf(dl) < dl.p && (await cv('v33.home', {})).shop.find(x => x.id === dl.id).was === dl.p,
+    'aksiya: kunlik chegirma -30% ko‘rinadi',
+  );
+  ok(
+    onSale(
+      SHOP.find(x => x.id === 'fr_konst'),
+      Date.parse('2026-12-05T08:00:00Z'),
+    ) &&
+      !onSale(
+        SHOP.find(x => x.id === 'fr_konst'),
+        Date.parse('2026-12-20T08:00:00Z'),
+      ),
+    'aksiya: bayram to‘plami faqat o‘z kunlarida',
+  );
+  ok(
+    onSale(
+      SHOP.find(x => x.id === 'fr_yangiyil'),
+      Date.parse('2027-01-05T08:00:00Z'),
+    ),
+    'aksiya: yil oxiridan o‘tuvchi oyna',
+  );
+  const s1 = await PUBLIC_Y9['y9.shr'](mkS(), { stok: V.stok, k: 'natija' }),
+    s2 = await PUBLIC_Y9['y9.shr'](mkS(), { stok: V.stok, k: 'natija' });
   ok(s1.coin === 10 && s2.coin === 0, 'ulashish: kuniga bir marta +10');
   // bozor: bezak sotuvga (taqilgani yechiladi), boshqa sotib oladi, sotuvchi 90% oladi
   const W2 = await user(9778, 'Sotuvchi Xaridor');
   await gc(mkS(), W2.pk, 5000);
   const pt = await PUBLIC_Y9['bz.put'](mkS(), { stok: V.stok, id: 'nc_tilla', p: 1000 });
-  ok(pt.ok && (await cv('v33.home', {})).nc === '' && !(await cv('v33.home', {})).own.includes('nc_tilla'), 'bozor: sotuvga qo‘yildi, egasidan olindi');
-  const sb0 = await coinBal(mkS(), V.pk), by = await PUBLIC_Y9['bz.buy'](mkS(), { stok: W2.stok, l: pt.l });
-  ok(by.ok && (await coinBal(mkS(), V.pk)) === sb0 + 900 && (await PUBLIC_V33['v33.home'](mkS(), { stok: W2.stok })).own.includes('nc_tilla'), 'bozor: sotildi, sotuvchiga 900 (10% platforma)');
+  ok(
+    pt.ok && (await cv('v33.home', {})).nc === '' && !(await cv('v33.home', {})).own.includes('nc_tilla'),
+    'bozor: sotuvga qo‘yildi, egasidan olindi',
+  );
+  const sb0 = await coinBal(mkS(), V.pk),
+    by = await PUBLIC_Y9['bz.buy'](mkS(), { stok: W2.stok, l: pt.l });
+  ok(
+    by.ok &&
+      (await coinBal(mkS(), V.pk)) === sb0 + 900 &&
+      (await PUBLIC_V33['v33.home'](mkS(), { stok: W2.stok })).own.includes('nc_tilla'),
+    'bozor: sotildi, sotuvchiga 900 (10% platforma)',
+  );
   ok((await PUBLIC_Y9['bz.buy'](mkS(), { stok: W2.stok, l: pt.l })).err === 'sold', 'bozor: ikki marta sotilmaydi');
   const { ADMIN_Y9: AD } = await import('../src/y9.mjs');
   await AD['coin.ban'](mkS(), { pk: W2.pk });
-  ok((await PUBLIC_Y9['bz.put'](mkS(), { stok: W2.stok, id: 'nc_tilla', p: 50 })).err === 'ban' && (await AD['coin.log'](mkS(), {})).list.some(x => x.k === 'bozor'), 'jurnal: bozor yozildi, bloklangan sota olmaydi');
+  ok(
+    (await PUBLIC_Y9['bz.put'](mkS(), { stok: W2.stok, id: 'nc_tilla', p: 50 })).err === 'ban' &&
+      (await AD['coin.log'](mkS(), {})).list.some(x => x.k === 'bozor'),
+    'jurnal: bozor yozildi, bloklangan sota olmaydi',
+  );
   const { annWeekly } = await import('../src/y9.mjs');
   let an = -1;
-  try { an = await annWeekly(mkS()); } catch (e) { an = String(e.message || e); }
-  ok(an === 1 || /fetch|network|ENOTFOUND|token/i.test(String(an)), 'kanal: haftalik afsonalar posti tayyorlandi ' + an);
+  try {
+    an = await annWeekly(mkS());
+  } catch (e) {
+    an = String(e.message || e);
+  }
+  ok(
+    an === 1 || /fetch|network|ENOTFOUND|token/i.test(String(an)),
+    'kanal: haftalik afsonalar posti tayyorlandi ' + an,
+  );
 }
 
 // --- 26.11: vazifalar va Mavsum yo'li ---

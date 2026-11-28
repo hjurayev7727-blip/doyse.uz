@@ -493,7 +493,12 @@ export async function grantDays(S, pk, days, src) {
 // Buyurtma bajarildi (har qanday usul): obuna uzaytiriladi, talabaga (Telegram bo'lsa) xabar
 // 26.11 (egasi): tanga paketlari — id «T…», gr 'coin', note 'coin:<soni>'; to'langach tanga bir marta qo'shiladi
 // 28.11 (egasi 20-poll): kirish paketi + bonusli paketlar — [tanga (bonus bilan), so'm, bonus %]
-export const COIN_PACKS = { 300: [300, 4900], '1k': [1000, 19900], '5k': [5500, 89900, 10], '12k': [14400, 238800, 20] };
+export const COIN_PACKS = {
+  300: [300, 4900],
+  '1k': [1000, 19900],
+  '5k': [5500, 89900, 10],
+  '12k': [14400, 238800, 20],
+};
 export const FIRST_BONUS = 0.5; // birinchi tanga xaridi +50%
 export const isCoinOrder = o => o?.gr === 'coin' && /^coin:\d+$/.test(o.note || '');
 async function coinPaid(S, o, ext) {

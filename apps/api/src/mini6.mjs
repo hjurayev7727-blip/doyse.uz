@@ -749,7 +749,15 @@ export const PUBLIC_M6 = {
       if (r && (await giveCoins(S, w.pk, DUEL6.win))) coin = DUEL6.win;
     }
     const sn = shortName(w.name); // havza: tirik odam natijasi (raqiblar uchun) — 16.11: atomar (parallel yakunlar bir-birini o'chirmaydi)
-    await poolPut(S, 'm6dp_' + s.fan, { pk: w.pk, name: sn.name, ini: sn.ini, xp: s.xp, ok, ts: t, lk: (await looks(S, [w.pk])).get(w.pk) });
+    await poolPut(S, 'm6dp_' + s.fan, {
+      pk: w.pk,
+      name: sn.name,
+      ini: sn.ini,
+      xp: s.xp,
+      ok,
+      ts: t,
+      lk: (await looks(S, [w.pk])).get(w.pk),
+    });
     return { ok: 1, win, coin, me: ok, opp: s.opp.ok };
   },
 
@@ -789,7 +797,10 @@ export const PUBLIC_M6 = {
       if (!used) return fail('nolimit');
       if (!(await coinSpend(S, w.pk, p)).ok) return { ...fail('coins'), need: p };
       for (const x of keys) {
-        await S.db.prepare('UPDATE kv SET v = CAST(v AS INTEGER) - 1 WHERE k = ? AND CAST(v AS INTEGER) > 0').bind(x).run();
+        await S.db
+          .prepare('UPDATE kv SET v = CAST(v AS INTEGER) - 1 WHERE k = ? AND CAST(v AS INTEGER) > 0')
+          .bind(x)
+          .run();
         S.cache.delete(x);
       }
     } else {
@@ -800,7 +811,11 @@ export const PUBLIC_M6 = {
       if (!(await coinSpend(S, w.pk, p)).ok) return { ...fail('coins'), need: p };
       delete u[m];
       await S.set(fk, u);
-      if (T.tg) await S.db.prepare('DELETE FROM kv WHERE k = ?').bind('fub_' + d + '_' + T.tg).run();
+      if (T.tg)
+        await S.db
+          .prepare('DELETE FROM kv WHERE k = ?')
+          .bind('fub_' + d + '_' + T.tg)
+          .run();
       S.cache.delete('fub_' + d + '_' + T.tg);
     }
     return { ok: 1, spent: p };
@@ -829,7 +844,10 @@ export const PUBLIC_M6 = {
       toTop50 = list.length >= 50 ? 2 * (list[49].p + 1) : 2;
     }
     // 28.11 (egasi 20-poll): taqilgan bezaklar reytingda ko'rinadi (lk: fr ramka · nc ism rangi · un unvon · dk Doysecha kiyimi)
-    const L = await looks(S, [...list.slice(0, 3), ...list.slice(Math.max(0, i - 2), i + 2)].map(x => x.pk));
+    const L = await looks(
+      S,
+      [...list.slice(0, 3), ...list.slice(Math.max(0, i - 2), i + 2)].map(x => x.pk),
+    );
     const lk = pk => (L.get(pk) ? { lk: L.get(pk) } : {});
     near.forEach(n => {
       const x = list[n.place - 1];

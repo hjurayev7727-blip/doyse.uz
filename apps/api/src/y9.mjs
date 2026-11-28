@@ -6,7 +6,18 @@
 import { whoAuth, paymeSiteOrder, COIN_PACKS } from './premium.mjs';
 import { shortName, PERM_GRS, friendPk } from './mini6.mjs';
 import { rl } from './sayt4.mjs';
-import { coinSpend, giveCoins, coinBal, coinEarned, looks, coinStat, coinLog, coinBanned, ownTake, ownGive, SHOP_BY } from './v33.mjs';
+import {
+  coinSpend,
+  giveCoins,
+  coinBal,
+  looks,
+  coinStat,
+  coinLog,
+  coinBanned,
+  ownTake,
+  ownGive,
+  SHOP_BY,
+} from './v33.mjs';
 import { tgOf, walletEnsure } from './hamyon.mjs';
 import { scoreOf, botName } from './engage.mjs';
 import { isAdminTg } from './auth.mjs';
@@ -81,8 +92,7 @@ export async function raceTop(S, s, n = 20, uid = '') {
   }
   // shortcut: har qatnashuvchi uchun hisob (5 daqiqa kesh); qatnashuvchilar minglab bo'lsa — jadvalga o'tkazish
   const L = [];
-  for (const [uid, r] of Object.entries(s.rows))
-    L.push({ uid, name: r.n, yb: await raceScore(S, r) });
+  for (const [uid, r] of Object.entries(s.rows)) L.push({ uid, name: r.n, yb: await raceScore(S, r) });
   L.sort((a, b) => b.yb - a.yb);
   Object.assign(TOPC, { t: now(), k: key, list: L });
   return L.slice(0, n);
@@ -169,7 +179,9 @@ export async function annWeekly(S) {
     chat_id: CHN,
     text,
     parse_mode: 'HTML',
-    reply_markup: { inline_keyboard: [[{ text: '🏆 Do‘kon', url: 'https://t.me/' + botName(S.env || {}) + '?startapp=hub_shop' }]] },
+    reply_markup: {
+      inline_keyboard: [[{ text: '🏆 Do‘kon', url: 'https://t.me/' + botName(S.env || {}) + '?startapp=hub_shop' }]],
+    },
   });
   return L.length;
 }
@@ -282,11 +294,21 @@ export const PUBLIC_Y9 = {
     const R = Object.values(s?.rows || {}).slice(0, 500),
       L = [];
     for (const r of R) L.push({ pk: r.pk, name: r.n, ...(await coinStat(S, r.pk)) });
-    const lk = await looks(S, L.map(x => x.pk)),
-      out = (arr, f) => arr.slice(0, 10).map(x => ({ name: x.name, v: x[f], ...(lk.get(x.pk) ? { lk: lk.get(x.pk) } : {}) }));
+    const lk = await looks(
+        S,
+        L.map(x => x.pk),
+      ),
+      out = (arr, f) =>
+        arr.slice(0, 10).map(x => ({ name: x.name, v: x[f], ...(lk.get(x.pk) ? { lk: lk.get(x.pk) } : {}) }));
     const v = {
-      boy: out([...L].sort((a, z) => z.bal - a.bal), 'bal'),
-      kol: out(L.filter(x => x.kn).sort((a, z) => z.kol - a.kol), 'kn'),
+      boy: out(
+        [...L].sort((a, z) => z.bal - a.bal),
+        'bal',
+      ),
+      kol: out(
+        L.filter(x => x.kn).sort((a, z) => z.kol - a.kol),
+        'kn',
+      ),
     };
     await S.set('y9tops', { t: now(), v });
     return { ok: 1, ...v };
@@ -325,7 +347,9 @@ export const PUBLIC_Y9 = {
     if (!(await rl(S, 'bzput:' + w.uid, 10, 3600))) return fail('slow');
     if (!(await ownTake(S, w.pk, id))) return fail('item');
     const l = rnd(8);
-    await kvUpdate(S, 'bzr', [], L => [{ l, id, p, pk: w.pk, n: shortName(w.name).name, ts: now() }, ...L].slice(0, 300));
+    await kvUpdate(S, 'bzr', [], L =>
+      [{ l, id, p, pk: w.pk, n: shortName(w.name).name, ts: now() }, ...L].slice(0, 300),
+    );
     await coinLog(S, 'bozor+', w.pk, p, '', id);
     return { ok: 1, l };
   },
@@ -370,11 +394,16 @@ export const PUBLIC_Y9 = {
     if (!w?.tg || !w.staff) return { err: 'auth' };
     const n = Math.floor(Number(b.n) || 0);
     if (n < 1 || n > 100) return fail('bad');
-    const to = await S.db.prepare('SELECT pk, name FROM mem WHERE pk = ?').bind(String(b.pk || '')).first();
+    const to = await S.db
+      .prepare('SELECT pk, name FROM mem WHERE pk = ?')
+      .bind(String(b.pk || ''))
+      .first();
     if (!to || to.pk === w.pk) return fail('who');
     const mk = 'urw_' + new Date().toISOString().slice(0, 7) + '_' + w.uid,
       r = await S.db
-        .prepare("INSERT INTO kv (k, v) VALUES (?1, ?3) ON CONFLICT(k) DO UPDATE SET v = CAST(v AS INTEGER) + ?3 WHERE CAST(v AS INTEGER) + ?3 <= ?2 RETURNING v")
+        .prepare(
+          'INSERT INTO kv (k, v) VALUES (?1, ?3) ON CONFLICT(k) DO UPDATE SET v = CAST(v AS INTEGER) + ?3 WHERE CAST(v AS INTEGER) + ?3 <= ?2 RETURNING v',
+        )
         .bind(mk, 2000, n)
         .first();
     if (!r) return fail('month');
@@ -405,7 +434,9 @@ export const PUBLIC_Y9 = {
     if (!(await rl(S, 'y9say:' + w.uid, 1, 10)) || !(await rl(S, 'y9sayd:' + w.uid, 30, 86400))) return fail('slow');
     // shortcut: har xonada bitta kalitda oxirgi 100 xabar; chat gavjumlashsa — alohida jadval yoki Durable Object
     await kvUpdate(S, key, [], L =>
-      [...L, { id: rnd(8), u: w.uid, n: shortName(w.name).name, t, ts: now(), r: [], ...(lk ? { lk } : {}) }].slice(-100),
+      [...L, { id: rnd(8), u: w.uid, n: shortName(w.name).name, t, ts: now(), r: [], ...(lk ? { lk } : {}) }].slice(
+        -100,
+      ),
     );
     return chatView(S, w, key);
   },

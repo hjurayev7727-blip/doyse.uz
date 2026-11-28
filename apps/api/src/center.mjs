@@ -768,7 +768,9 @@ export const PUBLIC_HUB = {
       await S.set('dji_' + d.a + '_' + w.pk, now());
       const { giveCoins } = await import('./v33.mjs');
       const c = await S.db
-        .prepare("INSERT INTO kv (k, v) VALUES (?1, '1') ON CONFLICT(k) DO UPDATE SET v = CAST(v AS INTEGER) + 1 WHERE CAST(v AS INTEGER) < 10 RETURNING v")
+        .prepare(
+          "INSERT INTO kv (k, v) VALUES (?1, '1') ON CONFLICT(k) DO UPDATE SET v = CAST(v AS INTEGER) + 1 WHERE CAST(v AS INTEGER) < 10 RETURNING v",
+        )
         .bind('djc_' + dayTK() + '_' + d.a)
         .first();
       if (c) await giveCoins(S, d.a, 20);
