@@ -160,7 +160,8 @@ A.y9ann=async()=>{const r=await load('Afsonalar','y9.ann');if(!r)return;set(r.li
 // 28.11 (egasi, namunadek ajrat): «+» — coin olish (paketlar + bepul topish), coin — hamyon (balans · Olish · Yuborish · Sarflash)
 // bepul topish qiymatlari server konstantalaridan: v33 COIN (dt 10, ep 5, m7 50), act.ok 1, mini6 DUEL6.win 10
 const EARN=[['Bugungi vazifa','Har kuni','+10','daily'],['Har to‘g‘ri javob','Mashqda','+1','blits'],['Duelda yutish','Har g‘alaba','+10','duel'],['Serialning yangi qismi','Har qism','+5','serial'],['7 kunlik seriya','Bosqich','+50','v15st']];
-function topDraw(r){set(seg('coin')+'<div class="n-bal"><span>Balans</span><b><i class="n-c" aria-hidden="true"></i>'+fm(r.yb)+'</b></div><div class="y9packs">'+(r.packs||[]).map(p=>'<button type="button" class="y9pk'+(p.k==='5k'?' on':'')+'" data-a="y9pack" data-k="'+p.k+'">'+(p.b?'<em class="n-bon">+'+p.b+'%</em>':'')+'<b>'+ic('coin')+' '+fm(p.n)+'</b><small>'+fm(p.p)+' so‘m</small></button>').join('')+'</div>'+
+function topDraw(r){const g=W.m6Goal&&W.m6Goal(r.yb);set(seg('coin')+'<div class="n-bal n-wallet"><span>Balans</span><b><i class="n-c" aria-hidden="true"></i>'+fm(r.yb)+'</b></div><div class="y9packs">'+(r.packs||[]).map(p=>'<button type="button" class="y9pk'+(p.k==='5k'?' on':'')+'" data-a="y9pack" data-k="'+p.k+'">'+(p.b?'<em class="n-bon">+'+p.b+'%</em>':'')+'<b>'+ic('coin')+' '+fm(p.n)+'</b><small>'+fm(p.p)+' so‘m</small></button>').join('')+'</div>'+
+ (g?'<button type="button" class="n-goal" data-a="deco"><b>Keyingi maqsad: '+E(g.n)+'</b><span class="bar"><i style="width:'+Math.min(100,Math.round(r.yb*100/g.p))+'%"></i></span><small>'+(r.yb>=g.p?'Coin yetarli — oching ›':'Yana '+fm(g.p-r.yb)+' coin ›')+'</small></button>':'')+
  '<div class="h2">Bepul topish</div><div class="n-grp">'+EARN.map(x=>'<button type="button" class="n-cell" data-a="y9earn" data-k="'+x[3]+'"><span class="tx"><b>'+x[0]+'</b><small>'+x[1]+'</small></span><b class="n-plusv">'+x[2]+'</b></button>').join('')+'</div>')}
 W.m6yShopClose=()=>closeOver('y8');
 A.y9top=async()=>{const r=await load('Coin olish','y9.shop');if(r)topDraw(r)};
@@ -177,7 +178,8 @@ A.y9send=e=>busy(e,async()=>{const r=await call('y9.gift',{code:v('y9gc'),n:+v('
    matn y9.chat orqali. WS ulanmasa — 5 s so'rov. Qayta chizishda surish joyi saqlanadi (pastda tursa — pastga). */
 const RXS=['👏','🔥','❤️','😂','👍'];
 const STK={salom:'img/dz-salom.webp',yozadi:'img/dz-yozadi.webp',olov:'r17/n-streak7.webp',zor:'r17/n-top3.webp'};
-const body=m=>/^\/api\/voice\/[a-z0-9]{20}\.(webm|mp4|ogg)$/.test(m.aud||'')?'<audio class="chau" controls preload="none" src="'+m.aud+'"></audio>':/^D[A-Za-z0-9]{4,15}$/.test(m.duel||'')?'<span class="cht">⚔️ Duel chaqiruvi · 10 savol</span>':m.stk&&STK[m.stk]?'<img class="chst" src="'+STK[m.stk]+'" alt="Stiker">':/^\/api\/story\/[a-z0-9]{20}\.jpg$/.test(m.img||'')?'<img class="chim" src="'+m.img+'" alt="Rasm" loading="lazy">':'<span class="cht" data-nl>'+E(m.t)+'</span>';
+const cardH=c=>c.k==='res'?'<span class="chk res"><small>🏆 NATIJA</small><b>'+E(c.t)+'</b><em>'+(+c.ok||0)+' / '+(+c.n||0)+'</em></span>':'<span class="chk"><small>❓ YORDAM KERAK</small><b data-nl>'+E(c.t)+'</b>'+(c.o||[]).map((x,i)=>'<i>'+'ABCDEF'[i]+') '+E(x)+'</i>').join('')+'</span>';
+const body=m=>m.card?cardH(m.card):/^\/api\/voice\/[a-z0-9]{20}\.(webm|mp4|ogg)$/.test(m.aud||'')?'<audio class="chau" controls preload="none" src="'+m.aud+'"></audio>':/^D[A-Za-z0-9]{4,15}$/.test(m.duel||'')?'<span class="cht">⚔️ Duel chaqiruvi · 10 savol</span>':m.stk&&STK[m.stk]?'<img class="chst" src="'+STK[m.stk]+'" alt="Stiker">':/^\/api\/story\/[a-z0-9]{20}\.jpg$/.test(m.img||'')?'<img class="chim" src="'+m.img+'" alt="Rasm" loading="lazy">':'<span class="cht" data-nl>'+E(m.t)+'</span>';
 let CR='',CL=[],RP=null,SEL='',WS=null,ct=0,tyT=0,tyS=0,RM=null,rmT=0;
 const seen=()=>{try{return JSON.parse(localStorage.getItem('dy_chseen'))||{}}catch(e){return {}}};
 const markSeen=()=>{const o=seen();o[CR||'all']=Date.now();try{localStorage.setItem('dy_chseen',JSON.stringify(o))}catch(e){}const x=RM&&RM.find(v=>v.room===CR);if(x)x.unread=0;badge()};
@@ -203,14 +205,24 @@ function wsOpen(t){if(!t||WS||typeof WebSocket!=='function'||!q$('#y9cl'))return
   w.onmessage=e=>{if(!q$('#y9cl'))return chatStop();if(/^on:\d+$/.test(e.data)){const o=q$('#y9on');if(o){const n=+e.data.slice(3);o.hidden=n<2;o.textContent=n+' kishi shu yerda'}return}if(e.data==='new')chatGet();else if(e.data==='typing'){const h=q$('#y9ty');if(h){h.hidden=false;clearTimeout(tyT);tyT=setTimeout(()=>{h.hidden=true},3000)}}};
   w.onclose=()=>{if(WS===w)WS=null}}catch(e){}}
 A.y9chat=e=>{const d=(e&&e.dataset)||{};chatStop();CR=d.room||'';CL=[];RP=null;SEL='';
- open(E(d.t||'Umumiy chat'),'<div class="chat"><div class="chon" id="y9on" hidden></div><div class="chpin" id="y9pin" hidden></div><div class="chl" id="y9cl" aria-live="polite"><div class="skel" aria-hidden="true"></div></div><div class="chty" id="y9ty" hidden>yozmoqda…</div><div class="chrp" id="y9rpb" hidden></div>'+
+ open(E(d.t||'Umumiy chat'),'<div class="chat"><div class="chon" id="y9on" hidden></div><div class="chpin" id="y9pin" hidden></div>'+(CR?'':'<div id="y9kz" class="kzv" hidden></div>')+'<div class="chl" id="y9cl" aria-live="polite"><div class="skel" aria-hidden="true"></div></div><div class="chty" id="y9ty" hidden>yozmoqda…</div><div class="chrp" id="y9rpb" hidden></div>'+
   '<div class="chsp" id="y9stk" hidden>'+Object.keys(STK).map(k=>'<button type="button" data-a="y9st" data-k="'+k+'" aria-label="Stiker"><img src="'+STK[k]+'" alt=""></button>').join('')+'</div>'+
-  '<div class="chx" id="y9more" hidden>'+(CR.startsWith('f:')?'<label class="chic" aria-label="Rasm yuborish">📎<input type="file" accept="image/*" id="y9img" hidden></label>'+(typeof MediaRecorder==='function'?'<button type="button" class="chic" data-a="y9mic" id="y9mic" aria-label="Ovozli xabar yozish">🎤</button>':'')+'<button type="button" class="chic" data-a="y9duel" aria-label="Duelga chaqirish">⚔️</button>':'')+'<button type="button" class="chic" data-a="y9stt" aria-label="Stikerlar">🙂</button></div><div class="chf"><button type="button" class="chic" data-a="y9plus" aria-label="Rasm, ovoz, stiker" aria-expanded="false">＋</button><textarea class="in" id="y9ct" rows="1" maxlength="300" placeholder="Xabar" aria-label="Xabar"></textarea><button type="button" class="chs" data-a="y9say" aria-label="Yuborish">➤</button></div></div>');
+  '<div class="chx" id="y9more" hidden>'+(CR.startsWith('f:')?'<label class="chic" aria-label="Rasm yuborish">📎<input type="file" accept="image/*" id="y9img" hidden></label>'+(typeof MediaRecorder==='function'?'<button type="button" class="chic" data-a="y9mic" id="y9mic" aria-label="Ovozli xabar yozish">🎤</button>':'')+'':'')+'<button type="button" class="chic" data-a="y9duel" aria-label="Duelga chaqirish">⚔️</button><button type="button" class="chic" data-a="y9stt" aria-label="Stikerlar">🙂</button></div><div class="chf"><button type="button" class="chic" data-a="y9plus" aria-label="Rasm, ovoz, stiker" aria-expanded="false">＋</button><textarea class="in" id="y9ct" rows="1" maxlength="300" placeholder="Xabar" aria-label="Xabar"></textarea><button type="button" class="chs" data-a="y9say" aria-label="Yuborish">➤</button></div></div>');
  const cl=q$('#y9cl');if(cl&&cl.addEventListener)cl.addEventListener('keydown',ev=>{if((ev.key==='Enter'||ev.key===' ')&&ev.target.classList.contains('chb')){ev.preventDefault();ev.target.click()}});
  const f=q$('#y9img');if(f&&f.addEventListener)f.addEventListener('change',()=>sendImg(f));
  const t=q$('#y9ct');if(t&&t.addEventListener){t.addEventListener('input',()=>{if(WS&&WS.readyState===1&&Date.now()-tyS>2500){tyS=Date.now();WS.send('typing')}});t.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&!ev.shiftKey){ev.preventDefault();A.y9say(ev)}})}
+ if(!CR)ovzLoad();
  // WS ochiq bo'lsa 30 s, bo'lmasa 5 s
  let n=0;ct=setInterval(()=>{if(!q$('#y9cl'))return chatStop();n++;if(!(WS&&WS.readyState===1)||n%6===0)chatGet()},5000);return chatGet()};
+// kunlik kazus ovozi: umumiy chat tepasida
+let OVZ=null;
+function ovzDraw(r){const h=q$('#y9kz');if(!h||!r)return;OVZ=r;const all=r.cnt.reduce((a,b)=>a+b,0),done=r.mine>=0||r.c!=null,open=r.open!==false;h.hidden=false;
+ h.innerHTML='<button type="button" class="kzh" data-a="y9kzt" aria-expanded="'+open+'"><b>⚖️ Bugungi kazus</b><small>'+all+' ovoz'+(open?' ▴':' ▾')+'</small></button>'+(open?'<p data-nl>'+E(r.q)+'</p>'+r.o.map((x,i)=>{const pc=all?Math.round(r.cnt[i]*100/all):0;return '<button type="button" class="kzo'+(r.c===i?' ok':'')+(r.mine===i?' my':'')+'" data-a="y9kzv" data-i="'+i+'"'+(done?' disabled':'')+'>'+(done?'<u style="width:'+pc+'%"></u>':'')+'<span data-nl>'+E(x)+'</span>'+(done?'<em>'+pc+'%</em>':'')+'</button>'}).join('')+(r.c==null?'<small>To‘g‘ri javob 20:00 da ochiladi</small>':''):'')}
+async function ovzLoad(pick){const r=await call('y9.kz',pick==null?{}:{pick},12000);if(r&&r.ok){r.open=OVZ?OVZ.open:undefined;ovzDraw(r)}}
+A.y9kzv=e=>busy(e,()=>ovzLoad(+e.dataset.i));
+A.y9kzt=()=>{if(OVZ){OVZ.open=OVZ.open===false;ovzDraw(OVZ)}};
+// natija yoki savolni umumiy chatga yuborish (test ekranidan)
+W.m6ChatCard=async card=>{const r=await call('y9.say',{room:'',card},12000);if(!bad9(r))toast('Umumiy chatga yuborildi')};
 const chatDo=async(a,o)=>{const r=await call(a,Object.assign({room:CR},o),12000);if(!bad9(r)){CL=r.list||[];pinDraw(r);return true}};
 const rpDraw=()=>{const h=q$('#y9rpb');if(!h)return;h.hidden=!RP;h.innerHTML=RP?'<span><b>'+E(RP.n)+'</b>'+E(RP.t.slice(0,80))+'</span><button type="button" data-a="y9rpx" aria-label="Javobni bekor qilish">×</button>':''};
 let sending=false;
@@ -320,7 +332,7 @@ function mineHtml(){const L=YR.mine;if(!L)return '<div class="skel" aria-hidden=
  return '<ul class="y11l">'+L.slice(0,20).map(g=>'<li><span><b>'+E(g.title)+'</b><small>'+E(UGN[g.type]||g.type)+(g.p?' · '+g.p+' marta':'')+'</small></span><button type="button" class="y4price" data-a="y11card" data-id="'+E(g.id)+'">▶</button></li>').join('')+'</ul>'}
 W.m6yYaratOn=async()=>{if(YR.mine)return;const r=await call('web.ug.mine',{},12000);YR.mine=r&&r.ok?r.list:[];const e=q$('#y11mine');if(e)e.innerHTML=mineHtml()};
 const rerender=()=>{const y=K.R().querySelector('.scr');const t=y?y.scrollTop:0;A.tab({dataset:{tab:1}});const z=K.R().querySelector('.scr');if(z)z.scrollTop=t};
-A.y11open=()=>{A.tab({dataset:{tab:1}});const g=q$('#k-gen');g&&W.m6Scroll(g)};   // 28.11: Yarat namunadek Mashq'da
+A.y11open=()=>{A.tab({dataset:{tab:1}});A.mtab({dataset:{k:2}})};   // 28.11: Yarat namunadek Mashq'da
 W.m6yYaratRow=t=>'<button type="button" class="cd y8t y11row" data-a="y11open">'+ic('spark')+'<b>'+(t||'O‘yin yaratish')+'</b><span class="sm">Mavzu yozing — AI o‘yin tuzadi</span></button>';
 A.y11src=e=>{YR.src=e.dataset.k;rerender()};
 A.y11type=e=>{YR.type=e.dataset.k;rerender()};

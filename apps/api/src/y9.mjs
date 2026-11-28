@@ -25,6 +25,7 @@ import { scoreOf, botName } from './engage.mjs';
 import { isAdminTg } from './auth.mjs';
 import { now, dayTK, rnd, str, kvUpdate, sha } from './util.mjs';
 import { b64 } from './avatar.mjs';
+import { INLINE_SRC } from './modes.mjs';
 import { fileKind } from './taqdim.mjs';
 import { tgApi } from './outbox.mjs';
 
@@ -201,8 +202,32 @@ async function roomKey(S, w, room) {
 export const RX = ['👏', '🔥', '❤️', '😂', '👍'];
 export const STICKERS = ['salom', 'yozadi', 'olov', 'zor'];
 // xabar matni yo'q bo'lsa — ro'yxat va bildirishnomada ko'rsatiladigan yozuv
+// 29.11 (egasi poll): o'yinli chat — natija kartasi va savolni ulashish; matn oddiy xabar kabi tekshiriladi
+export const cardOf = c => {
+  if (c?.k === 'res') {
+    const n = Math.min(200, Math.max(1, c.n | 0));
+    return { k: 'res', t: str(c.t, 60).trim(), ok: Math.min(n, Math.max(0, c.ok | 0)), n };
+  }
+  if (c?.k !== 'q') return null;
+  const t = str(c.t, 300).trim();
+  const o = (Array.isArray(c.o) ? c.o : []).slice(0, 6).map(x => str(x, 120).trim());
+  return t ? { k: 'q', t, o } : null;
+};
+const cardText = c => (c ? [c.t, ...(c.o || [])].join(' ') : '');
 const brief = m =>
-  m.img ? '📷 Rasm' : m.aud ? '🎤 Ovozli xabar' : m.duel ? '⚔️ Duel chaqiruvi' : m.stk ? 'Stiker' : m.t;
+  m.card
+    ? m.card.k === 'res'
+      ? '🏆 Natija'
+      : '❓ Savol'
+    : m.img
+      ? '📷 Rasm'
+      : m.aud
+        ? '🎤 Ovozli xabar'
+        : m.duel
+          ? '⚔️ Duel chaqiruvi'
+          : m.stk
+            ? 'Stiker'
+            : m.t;
 const visible = L => L.filter(m => m.r.length < CHAT_HIDE);
 // signal xonasi nomi: kalitning o'zi (DM da pk lar bor) tashqariga chiqmaydi
 export const chatTicket = async key => (await sha('chws|' + key)).slice(0, 24);
@@ -228,6 +253,7 @@ async function chatView(S, w, key = 'y9chat') {
           ? { t: 'Fayl muddati tugagan (30 kun)' }
           : { ...(m.img ? { img: m.img } : {}), ...(m.aud ? { aud: m.aud } : {}) }),
         ...(m.duel ? { duel: m.duel } : {}),
+        ...(m.card ? { card: m.card } : {}),
         ts: m.ts,
         me: m.u === w.uid ? 1 : 0,
         ...(m.lk ? { lk: m.lk } : {}),
@@ -563,6 +589,37 @@ export const PUBLIC_Y9 = {
     await coinLog(S, 'ustoz', to.pk, n, w.pk);
     return { ok: 1, n, to: shortName(to.name).name };
   },
+  // Kunlik kazus ovozi: kuniga bitta sertifikat savoli, to'g'ri javob 20:00 (Toshkent) dan keyin ochiladi
+  async 'y9.kz'(S, b) {
+    const w = await me(S, b);
+    if (!w?.tg) return { err: 'auth' };
+    const base = "FROM sert_savol WHERE tur = 'y1' AND holat = 'ok'";
+    const total = (await S.db.prepare(`SELECT COUNT(*) n ${base}`).first())?.n || 0;
+    if (!total) return { err: 'kam' };
+    const day = dayTK();
+    const q = await S.db
+      .prepare(`SELECT q, o, c ${base} ORDER BY id LIMIT 1 OFFSET ?`)
+      .bind(Math.floor(Date.parse(day) / 864e5) % total)
+      .first();
+    const o = JSON.parse(q.o || '[]'),
+      pick = Number(b.pick),
+      open = new Date(now() + 5 * 3600e3).getUTCHours() >= 20,
+      key = 'kzv_' + day;
+    let votes = (await S.get(key)) || {};
+    // ovoz bir marta; javob ochilgach ovoz qabul qilinmaydi
+    if (!open && Number.isInteger(pick) && pick >= 0 && pick < o.length)
+      votes =
+        (await kvUpdate(S, key, {}, v => (w.uid in v ? undefined : { ...v, [w.uid]: pick }))) || (await S.get(key));
+    const cnt = o.map((_, i) => Object.values(votes).filter(v => v === i).length);
+    return {
+      ok: 1,
+      q: String(q.q).replace(INLINE_SRC, ''),
+      o,
+      cnt,
+      mine: votes[w.uid] ?? -1,
+      ...(open ? { c: q.c } : {}),
+    };
+  },
   async 'y9.ann'(S, b) {
     return { ok: 1, list: ((await S.get('tg_ann')) || []).slice(0, 20) };
   },
@@ -615,17 +672,18 @@ export const PUBLIC_Y9 = {
       pic = b.img ? String(b.img) : '',
       voice = b.aud ? String(b.aud) : '',
       duel = /^D[A-Za-z0-9]{4,15}$/.test(String(b.duel || '')) ? String(b.duel) : '';
-    const media = stk || pic || voice || duel,
+    const card = cardOf(b.card);
+    const media = stk || pic || voice || duel || card,
       t = media ? '' : str(b.t, 300).trim();
     if (!media && t.length < 1) return fail('short');
     const key = await roomKey(S, w, b.room),
       at = key ? mentions((await S.get(key)) || [], t) : { tags: [], uids: [] };
-    const bad = chatBad(at.tags.reduce((s, x) => s.split(x).join(' '), t));
+    const bad = chatBad(at.tags.reduce((s, x) => s.split(x).join(' '), t) + cardText(card));
     if (bad) return fail(bad);
     const lk = (await looks(S, [w.pk])).get(w.pk); // 28.11: xabar egasining bezagi (yozilgan paytdagi)
     if (!key) return fail('room');
-    // egasi 28.11 (13-savol): rasm faqat o'zaro do'stlar o'rtasida (shaxsiy chat)
-    if ((pic || voice || duel) && !key.startsWith('y9dm_')) return fail('room');
+    // egasi 28.11 (13-savol): rasm faqat o'zaro do'stlar o'rtasida (shaxsiy chat); duel kartasi 29.11 dan hamma xonada
+    if ((pic || voice) && !key.startsWith('y9dm_')) return fail('room');
     // duel kartasini faqat chaqiruvni o'zi yaratgan odam yuboradi
     if (
       duel &&
@@ -657,6 +715,7 @@ export const PUBLIC_Y9 = {
           ...(stk ? { stk } : {}),
           ...(aud ? { aud } : {}),
           ...(duel ? { duel } : {}),
+          ...(card ? { card } : {}),
           ...(lk ? { lk } : {}),
           ...(L.some(m => m.id === rp) ? { rp } : {}),
         },

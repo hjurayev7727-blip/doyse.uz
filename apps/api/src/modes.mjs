@@ -115,7 +115,7 @@ const pub = (q, r) => {
   };
 };
 
-const INLINE_SRC = /\s*\([A-Za-zʼ‘’]{1,8},?\s*\d+[^()]{0,12}-m\.\)/g;
+export const INLINE_SRC = /\s*\([A-Za-zʼ‘’]{1,8},?\s*\d+[^()]{0,12}-m\.\)/g;
 export const sertSrc = (nom, modda) => {
   const m = String(modda);
   return [nom, /^\d+[¹²³]?$/.test(m) ? m + '-modda' : m].filter(Boolean).join(', ');

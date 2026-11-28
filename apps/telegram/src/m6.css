@@ -1232,7 +1232,7 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .op .opc{margin-left:auto;font-size:.875rem;font-weight:800;color:var(--k-mute);flex:none}
 
 #m6 .k-shseg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;background:var(--k-chip);border-radius:16px;padding:4px}
-#m6 .k-shseg button{min-height:44px;border:0;border-radius:12px;background:none;color:var(--k-mute);font:inherit;font-weight:800;font-size:.75rem;padding:0 2px;cursor:pointer}
+#m6 .k-shseg button{text-align:center;min-height:44px;border:0;border-radius:12px;background:none;color:var(--k-mute);font:inherit;font-weight:800;font-size:.75rem;padding:0 2px;cursor:pointer}
 #m6 .k-shseg button[aria-pressed=true]{background:var(--k-brand);color:var(--k-black)}
 
 #m6 .chst{width:120px;height:120px;object-fit:contain}
@@ -1336,3 +1336,37 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .ov>.y8.y8chat,#m6 .ov .y8.y8chat{min-height:100%}
 /* 29.11: rasm bo'lmasa yoki ochilmasa avatar o'rnida maskot */
 #m6 .v15p .av2{background-image:url(img/dz-salom.webp);background-size:82%;background-position:center;background-repeat:no-repeat}
+/* 29.11 (egasi 16-poll): Mashq tablari, oq test kartasi, ramka namunasi, bitta sovrin kartasi, o'yinli chat, coin hamyoni */
+#m6 .k-mtabs{display:flex;gap:4px;border-bottom:1.5px solid var(--k-line);flex:none}
+#m6 .k-mtabs button{flex:1;min-height:44px;text-align:center;font-weight:800;color:var(--k-mute);border-bottom:3px solid transparent}
+#m6 .k-mtabs button[aria-selected=true]{color:var(--k-ink);border-bottom-color:var(--k-brand)}
+#m6 .paper.oq{background:var(--k-card);border-color:var(--k-line);border-radius:18px}
+#m6 .paper.oq::before,#m6 .paper.oq .ph2{display:none}
+#m6 .shop button span.frp{width:56px;height:56px;border-radius:50%;background:var(--k-brand-l);display:grid;place-items:center;margin:4px 0 6px}
+#m6 .shop button span.frp img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+#m6 .k-pzw:not(:empty)+.k-passw{margin-top:-13px}
+#m6 .k-pzw+.k-passw .k-pass{background:var(--k-ink-bg);color:var(--k-white);border:0;box-shadow:none;width:100%}
+#m6 .k-pass .sm{color:inherit}
+#m6 .k-pz small:not(.pzd){display:block}
+#m6 .chk{display:flex;flex-direction:column;gap:3px;min-width:190px}
+#m6 .chk small{font-size:.75rem;font-weight:800;color:var(--k-brand-tx)}
+#m6 .chk i{font-style:normal;font-size:.875rem}
+#m6 .chk.res em{font-style:normal;font-weight:900;font-size:1.75rem;line-height:1.1}
+#m6 .kzv{flex:none;max-height:46%;overflow-y:auto;background:var(--k-card);border:1.5px solid var(--k-brand);border-radius:16px;padding:8px 10px;margin-bottom:6px;display:flex;flex-direction:column;gap:6px}
+#m6 .kzv[hidden]{display:none}
+#m6 .kzv .kzh{display:flex;justify-content:space-between;align-items:center;min-height:32px}
+#m6 .kzv p{margin:0;font-weight:700;font-size:.875rem}
+#m6 .kzv .kzo{position:relative;display:flex;justify-content:space-between;gap:8px;min-height:40px;align-items:center;padding:6px 10px;border:1.5px solid var(--k-line);border-radius:12px;overflow:hidden;font-size:.875rem}
+#m6 .kzv .kzo u{position:absolute;left:0;top:0;bottom:0;background:var(--k-brand-l)}
+#m6 .kzv .kzo span,#m6 .kzv .kzo em{position:relative;font-style:normal}
+#m6 .kzv .kzo.my{border-color:var(--k-brand)}
+#m6 .kzv .kzo.ok{border-color:var(--k-ok)}
+#m6 .n-wallet .n-c{animation:coinspin 3.2s linear infinite}
+@keyframes coinspin{to{transform:rotateY(360deg)}}
+@media (prefers-reduced-motion:reduce){#m6 .n-wallet .n-c{animation:none}}
+#m6 .n-goal{display:flex;flex-direction:column;gap:6px;width:100%;padding:12px 14px;border-radius:18px;background:var(--k-card);border:1.5px solid var(--k-brand);text-align:left}
+#m6 .y9pk.on::before{left:0;right:auto;transform:none}
+#m6 .y9pk.on .n-bon{right:-4px;top:auto;bottom:-8px}
+#m6 .k-live{display:flex;flex-direction:row;align-items:center;gap:10px;text-align:left}
+#m6 .k-live .tx{flex:1;min-width:0;display:flex;flex-direction:column}
+#m6 .k-live .btn{width:auto;flex:none;margin:0}

@@ -618,5 +618,27 @@ ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
   ok((await T['team.home'](mkS(), { stok: U7.stok })).team?.xp === 0, 'jamoa: haftalik ball');
 }
 
+// --- o'yinli chat (29.11): natija/savol kartasi va kunlik kazus ovozi ---
+{
+  const U8 = await user(9501, 'Karta Egasi');
+  const { cardOf } = await import('../src/y9.mjs');
+  ok(cardOf({ k: 'res', t: 'Blits', ok: 99, n: 10 }).ok === 10 && cardOf({ k: 'x' }) === null, 'karta: chegaralar');
+  const r = await c9('y9.say', { stok: U8.stok, card: { k: 'q', t: 'Nikoh yoshi?', o: ['18', '16'] } });
+  ok(r.ok && r.list.at(-1).card?.o.length === 2, 'karta: savol chatga tushdi ' + JSON.stringify(r).slice(0, 120));
+  const bad8 = await c9('y9.say', { stok: U8.stok, card: { k: 'q', t: 'yozing t.me/x', o: [] } });
+  ok(bad8.err === 'link', 'karta: havola o‘tmaydi');
+  D.exec(readFileSync(new URL('../migrate_sert.sql', import.meta.url), 'utf8'));
+  D.exec(
+    "INSERT OR IGNORE INTO sert_qonun (id, n, nom, bolim, mavzu, hajm) VALUES ('ok', 1, 'Oila kodeksi', 1, 'Oila', 'k')",
+  );
+  D.exec(
+    `INSERT INTO sert_savol (qonun, mavzu, tur, q, o, c, holat, ts) VALUES ('ok', 'Nikoh', 'y1', 'Nikoh yoshi? (OK, 15-m.)', '["18","16"]', 0, 'ok', 1)`,
+  );
+  const k = await c9('y9.kz', { stok: U8.stok, pick: 1 });
+  ok(k.ok && k.mine === 1 && k.cnt[1] === 1 && !k.q.includes('(OK'), 'kazus ovozi ' + JSON.stringify(k).slice(0, 160));
+  const k2 = await c9('y9.kz', { stok: U8.stok, pick: 0 });
+  ok(k2.mine === 1 && k2.cnt[0] === 0, 'kazus: ovoz bir marta');
+}
+
 console.log(bad.length ? 'YIQILDI:\n - ' + bad.join('\n - ') : `y8.unit: ${pass}/${pass} OK`);
 process.exit(bad.length ? 1 : 0);
