@@ -163,7 +163,7 @@ const TT=t=>TN[t];
 function hdr(){const unread=notes().filter(n=>n[2]).length,hr=new Date().getHours(),d=new Date(),tz=hr>=5&&hr<11?'Xayrli tong':hr<17?'Xayrli kun':hr<21?'Xayrli kech':'Xayrli tun';
  R.querySelector('.k-hdr').innerHTML=(S.tab?'<b class="n-tt">'+E(TT(S.tab))+'</b>':'<span class="n-gr"><b>'+tz+', '+E(firstName())+'</b><small>'+dayW[d.getDay()]+', '+d.getDate()+'-'+monW[d.getMonth()]+'</small></span>')+
   (S.tab===0?'<button type="button" class="n-bell" data-a="notif" aria-label="Bildirishnomalar">'+ic('bell')+(unread?'<em>'+unread+'</em>':'')+'</button>':S.tab===4?'<button type="button" class="n-bell" data-a="modesheet" aria-label="Sozlamalar">'+ic('gear')+'</button>':'')+
-  '<button type="button" class="n-coin" data-a="coinplus" aria-label="Tangalar: '+fmt(coins())+'"><i aria-hidden="true"></i><span data-coin>'+fmt(coins())+'</span></button><button type="button" class="n-plus" data-a="coinplus" aria-label="Tanga olish">+</button>'}
+  '<button type="button" class="n-coin" data-a="wallet" aria-label="Tangalar: '+fmt(coins())+'"><i aria-hidden="true"></i><span data-coin>'+fmt(coins())+'</span></button><button type="button" class="n-plus" data-a="coinplus" aria-label="Tanga olish">+</button>'}
 function modeSheet(){const o=(m,img,t,d)=>'<button type="button" class="k-mo'+(S.mode===m?' on':'')+'" data-a="mode" data-m="'+m+'" role="radio" aria-checked="'+(S.mode===m)+'"><img src="'+img+'" alt=""><span><b>'+t+'</b><small>'+d+'</small></span><i aria-hidden="true"></i></button>';
  sheet('<b class="k-st">Rejimni tanlang</b><div role="radiogroup" aria-label="Rejim">'+o('fan','img/l-doyse.webp','Yuridik fanlar','Universitet fanlari: mashq, seminar, duel')+(SERT?o('sert','img/l-aplus.webp','Milliy sertifikat','A+ tayyorlov: 40 qonun, testlar'):'')+'</div>'+
   '<button type="button" class="k-mo" data-a="lite" role="switch" aria-checked="'+S.lite+'">'+ic('bolt')+'<span><b>Oddiy rejim</b><small>Effektlar o‘chadi, tezroq ishlaydi</small></span><i aria-hidden="true"></i></button><span class="sm" style="text-align:center">Tanga, poyga va do‘kon ikkala rejimda bitta</span>')}
@@ -1025,7 +1025,7 @@ const A={
  home:()=>{closeOver();S.tab=0;render();SCR.scrollTop=0}
 };
 Object.assign(A,{   // 25.11: rejim almashtirgich va «Milliy sertifikat» amallari
- mode:e=>modeSet(e.dataset.m),modesheet:()=>modeSheet(),coinplus:()=>{closeSheet();A.y9shop?A.y9shop():(S.tab=4,render())},
+ mode:e=>modeSet(e.dataset.m),modesheet:()=>modeSheet(),coinplus:()=>{closeSheet();A.y9top?A.y9top():(S.tab=4,render())},wallet:()=>{closeSheet();A.y9wal?A.y9wal():(S.tab=4,render())},
  sxr:()=>{const R_=SX.home&&SX.home.rasmiy;sheet(shh('clock','y','Rasmiy formatdagi sinov',R_?(R_.y1+R_.y2+R_.o)+' topshiriq · '+R_.vaqt/60+' daqiqa':'')+'<p style="font-weight:600">Sinov rasmiy imtihon tartibida: vaqt ketadi, oxirida natija va xatolar tahlili chiqadi.</p><button type="button" class="btn yl" data-a="sxrgo">▶ Boshlash</button>')},
  sxrgo:e=>busy(e,()=>sxStart({tur:'rasmiy'})),
  sxq:e=>sxSheet(e.dataset.q),
