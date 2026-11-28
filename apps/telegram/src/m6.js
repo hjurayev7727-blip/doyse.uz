@@ -169,7 +169,7 @@ function modeSheet(){const o=(m,img,t,d)=>'<button type="button" class="k-mo'+(S
   '<button type="button" class="k-mo" data-a="lite" role="switch" aria-checked="'+S.lite+'">'+ic('bolt')+'<span><b>Oddiy rejim</b><small>Effektlar o‘chadi, tezroq ishlaydi</small></span><i aria-hidden="true"></i></button><span class="sm" style="text-align:center">Tanga, poyga va do‘kon ikkala rejimda bitta</span>')}
 function tabs(){R.querySelector('.k-tab').innerHTML=TN.map((n,i)=>'<button type="button" data-tab="'+i+'"'+(i===2?' class="k-mid"':'')+(S.tab===i?' aria-current="page"':'')+'>'+(i===2?'<span class="k-mlogo" aria-hidden="true"><img src="img/dz-salom.webp" alt=""></span>':'<svg viewBox="0 0 24 24" aria-hidden="true">'+IC[i]+'</svg>')+n+'</button>').join('')}
 function coinSet(v){if(S.H)S.H.coins=v;R.querySelectorAll('[data-coin]').forEach(e=>e.textContent=fmt(v))}
-function render(keep){R.classList.toggle('pr',pro());['th_tungi','th_konst','th_oltin'].forEach(t=>D.documentElement.classList.toggle(t,!!S.H&&S.H.th===t));if(S.H&&S.H.th==='th_tungi')D.documentElement.classList.add('m6dk');R.classList.toggle('lite',S.lite);hdr();tabs();const y=SCR.scrollTop;
+function render(keep){R.classList.toggle('pr',pro());['th_tungi','th_konst','th_oltin'].forEach(t=>D.documentElement.classList.toggle(t,!!S.H&&S.H.th===t));R.classList.toggle('lite',S.lite);hdr();tabs();const y=SCR.scrollTop;
  R.classList.toggle('sx',S.mode==='sert');
  if(S.mode==='sert'){if(S.tab>4)S.tab=3;SCR.innerHTML=[sxBosh,sxMashq,sxDoyse,sxDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;sxLazy();if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===0)sxcdTick();if(S.tab===2)orbInit();if(S.tab===1&&W.m6yYaratOn)W.m6yYaratOn();if(S.tab===0||S.tab===2||S.tab===4)lazy();return}
  if(S.tab>4)S.tab=3;SCR.innerHTML=[vBosh,vMashq,vDoyse,vDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;
@@ -549,11 +549,11 @@ async function mkRun(L){const ty=[...new Set((L.types||[]).map(gty).filter(k=>TY
 
 /* ---------- Profil ---------- */
 const LG=[['bronza','','Bronza'],['kumush','','Kumush'],['oltin','','Oltin'],['olmos','','Olmos']];
-const SHOP_OLD=new Set(['hn','h5','th_tungi']);   // eski interfeys jokerlari va «Tungi sud» mavzusi — m6 da ishlatilmaydi
+const SHOP_OLD=new Set(['hn','h5']);   // 28.11: «Tungi sud» endi m6 bezak mavzusi   // eski interfeys jokerlari va «Tungi sud» mavzusi — m6 da ishlatilmaydi
 // 17.11 (egasi 6-poll): Sozlamalar — ixcham ro'yxat, on/off; Bildirishnomalar olib tashlandi
 function szList(){const sw=(k,ik,b,on)=>'<button type="button" class="szr" data-a="'+k+'" role="switch" aria-checked="'+on+'"><img src="img/sz-'+ik+'.webp" alt="" loading="lazy"><b>'+b+'</b><i class="tg2" aria-hidden="true"></i></button>',
  ln=(a,ik,b,v,u)=>'<button type="button" class="szr" data-a="'+a+'"'+(u?' data-u="'+u+'"':'')+'><img src="img/sz-'+ik+'.webp" alt="" loading="lazy"><b>'+b+'</b>'+(v?'<span class="sm">'+v+'</span>':'')+'<span class="chev" aria-hidden="true">›</span></button>';
- return '<div class="h2">Sozlamalar</div><div class="cd szl">'+ln('theme','kor','Tema',THM[LSG('theme')||'auto'])+sw('lot','lot','Kirill yozuv',S.cyr)+sw('lite','kor','Oddiy rejim',S.lite)+ln('link','yor','Yordam','botda',botU())+
+ return '<div class="h2">Sozlamalar</div><div class="cd szl">'+ln('theme','kor','Tema',THM[LSG('theme')||'auto'])+ln('fsz','lot','Matn o‘lchami',FSZ[LSG('fsz')||0][0])+sw('lot','lot','Kirill yozuv',S.cyr)+sw('lite','kor','Oddiy rejim',S.lite)+ln('link','yor','Yordam','botda',botU())+
   (tgw()&&tgw().web?ln('site','kor','Kompyuter ko‘rinishi','↗'):'')+(me().staff?ln('link','ust','Ustoz paneli','↗','https://doyse.uz/panel'):'')+(me().adm?ln('link','adm','Admin','↗','https://admin.doyse.uz/'):'')+'</div>'}
 // ---- v15 4-bosqich: Telegram profili ----
 const tgU=()=>{const t=tgw();return (t&&t.initDataUnsafe&&t.initDataUnsafe.user)||{}};
@@ -581,6 +581,8 @@ const EMO=()=>typeof TG!=='undefined'&&TG&&TG.fire;
 function streakSheet(){const st=(S.H||{}).streak||{},s0=+st.streak||0,ms=nextMs(s0),t=tgw(),em=EMO()&&t&&!t.web&&t.setEmojiStatus&&t.isVersionAtLeast&&t.isVersionAtLeast('8.0');
  sheet(shh('fire','r','Seriya · '+s0+' kun','Keyingi bosqich: '+ms+' kun · rekord '+(+st.best||s0)+' kun')+'<div class="bar"><i style="width:'+Math.round(s0/ms*100)+'%"></i></div>'+
   '<button type="button" class="btn yl" data-a="stshare">Storyga ulashish</button>'+(em?'<button type="button" class="btn wh" data-a="stemo">🔥 Emoji-status qo‘yish</button>':'')+'<button type="button" class="btn wh" data-a="close">Yopish</button>')}
+const FSZ=[['Odatiy','100%'],['Katta','112.5%'],['Juda katta','125%']];
+function fszSet(){D.documentElement.style.fontSize=FSZ[+LSG('fsz')||0][1]}
 const THM={auto:'Avto (Telegram)',light:'Yorug‘',dark:'Qora'};
 function vProfil(){const H=S.H;if(!H)return skel(4);const eb=NE.home?netE('home',NE.home):'';
  const rk=H.rank||{},lgI=Math.max(0,LG.findIndex(x=>x[0]===rk.k)),fr=H.fr==='fr_oltin',hb=S.hub&&S.hub.profile_no,T=topics().filter(t=>t.p>0),best=T.slice().sort((a,b)=>b.p-a.p)[0],worst=T.slice().sort((a,b)=>a.p-b.p)[0];
@@ -619,7 +621,7 @@ function badges(st){const H=S.H||{},got=new Set(((st&&st.badges)||[]).map(b=>b.b
 function heat(){const C=S.cal;if(!C)return '<div class="skel" aria-hidden="true" style="height:120px"></div>';const L=C.days||[];if(!L.some(Boolean))return '<div class="emp" style="padding:8px"><span class="sm">Hali faollik yo‘q — bugungi vazifadan boshlang.</span></div>';
  const f0=C.from?new Date(C.from):new Date(Date.now()-83*864e5),off=(f0.getDay()+6)%7,cols=Math.ceil((off+L.length)/7),lv=v=>!v?'':v<5?'l1':v<10?'l2':v<20?'l3':'l4',dn=['Du','','Ch','','Ju','','Ya'];
  let h='<div class="heat" role="img" aria-label="So‘nggi 12 hafta faolligi" style="grid-template-columns:22px repeat('+cols+',1fr)">';
- for(let d=0;d<7;d++){h+='<small>'+dn[d]+'</small>';for(let w=0;w<cols;w++){const k=w*7+d-off;h+=k<0||k>=L.length?'<i style="visibility:hidden"></i>':'<i class="'+lv(L[k])+(k===L.length-1?' td':'')+'"></i>'}}
+ for(let d=0;d<7;d++){h+='<small>'+dn[d]+'</small>';for(let w=0;w<cols;w++){const k=w*7+d-off;h+=k<0||k>=L.length?'<i style="visibility:hidden"></i>':'<i class="'+lv(L[k])+(k===L.length-1?' td':'')+'" data-a="hday" data-n="'+(L[k]||0)+'" data-t="'+(f0.getTime()+k*864e5)+'"></i>'}}
  return h+'</div>'}
 function qrSvg(t){try{if(!W.QRCode)return '';const div=D.createElement('div'),q=new QRCode(div,{text:t,width:64,height:64,correctLevel:QRCode.CorrectLevel.M}),m=q._oQRCode,n=m.getModuleCount();let p='';for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(m.isDark(r,c))p+='M'+c+' '+r+'h1v1h-1z';return '<svg viewBox="-1 -1 '+(n+2)+' '+(n+2)+'" shape-rendering="crispEdges" aria-hidden="true"><path d="'+p+'"/></svg>'}catch(e){return ''}}
 
@@ -962,6 +964,8 @@ function sxRes(){const X=SX.res,p=X.jami?Math.round(X.togri*100/X.jami):0,NOM={y
 function modeSet(m,quiet){if(m!=='sert'&&m!=='fan'||S.mode===m||m==='sert'&&!SERT)return;S.mode=m;LSS('rejim',m);closeOver();closeSheet();render();SCR.scrollTop=0;if(m==='fan'&&!S.H)refresh();if(!quiet)toast(m==='sert'?'Milliy sertifikat':'Yuridik fanlar')}
 
 const A={
+ hday:e=>{const d=new Date(+e.dataset.t);toast(d.getDate()+'-'+monW[d.getMonth()]+' · '+(+e.dataset.n?e.dataset.n+' ta javob':'faollik yo‘q'))},
+ fsz:()=>{const k=((+LSG('fsz')||0)+1)%3;LSS('fsz',k);fszSet();render(1);toast('Matn: '+FSZ[k][0])},   // 28.11 HIG: matn kattaligi
  theme:()=>{const o=['auto','light','dark'],m=o[(o.indexOf(LSG('theme')||'auto')+1)%3];LSS('theme',m);themeSet();render(1);toast('Tema: '+THM[m])},
  pshare:()=>tgStory('img/l-doyse.webp',(me().name||'')+' — DOYSE da huquq o‘rganyapman','bezak'),
  v15st:()=>streakSheet(),
@@ -1151,7 +1155,7 @@ W.m6Mount=function(v){
  if(v==='cls')S.tab=DT();
  const rt=route();if(rt==='stop')return;
  events();emOn();cyrOn();render();if(rt)setTimeout(rt,300);setTimeout(liteProbe,4000);
- themeSet();try{const t=tgw();t&&t.onEvent&&t.onEvent('themeChanged',themeSet)}catch(e){}
+ themeSet();fszSet();try{const t=tgw();t&&t.onEvent&&t.onEvent('themeChanged',themeSet)}catch(e){}
  tgFull();
  refresh();
  call('news.list',{fan:fanId(),prem:pro()?1:0}).then(r=>{if(r&&r.ok&&Array.isArray(r.list)){S.news=r.list.slice(0,8);render(1)}});

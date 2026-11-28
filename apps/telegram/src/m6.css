@@ -17,6 +17,7 @@
  --k-sh:rgba(0,0,0,.22);--k-glowy:rgba(245,180,0,.45);--k-sh3d:rgba(40,30,0,.24);--k-shine:rgba(255,255,255,.28);--k-shcard:rgba(27,26,23,.45);--k-sh2:rgba(0,0,0,.12);--k-wh35:rgba(255,255,255,.35);--k-wh20:rgba(255,255,255,.2);
  --k-surf:#FFFFFF;--k-ink-bg:#111111;
  --k-fr-brz:#B87333;--k-fr-sil:#C0C6CF;--k-fr-dia:#7FDBFF;--k-fr-dia2:#B388FF;--k-fr-fire:#FF6A00;--k-nc-red:#D7263D;--k-nc-blue:#1E6FD9;--k-nc-gold:#8F6200;--k-r-o:#636366;--k-r-n:#1E6FD9;--k-r-e:#8E44D6;--k-r-a:#E0A100;--k-th-oltin:#FFF4D1;--k-th-konst:#EAF3FF;--k-gb-konst1:#1E6FD9;--k-gb-konst2:#0A3D91;--k-gb-oltin1:#F2B63A;--k-gb-oltin2:#8A5A00;
+ --k-th-tungi:#E8EBF4;--k-th-tungi2:#1B2440;--k-th-tungi3:#0B1020;
  --k-g1a:#5AC8FA;--k-g1b:#0A84FF;--k-g2a:#5EE07A;--k-g2b:#28B446;--k-g3a:#FF7A70;--k-g3b:#FF3B30;--k-g4a:#FFE066;--k-g4b:#FFC800;--k-g5a:#FFB340;--k-g5b:#FF8A00;--k-g6a:#4A4A52;--k-g6b:#1C1C1E;--k-g7a:#DA8FFF;--k-g7b:#A845E8;--k-shd1:#F4F6FA;--k-shd2:#9AA6B8;--k-shd-tx:#4A5568;--k-sil:#C7C7CC;--k-brz:#D08A4A;--k-ico-sh:rgba(0,0,0,.18);--k-ico-hl:rgba(255,255,255,.4);--k-mc-sh:rgba(0,0,0,.92);--k-lock:rgba(0,0,0,.55);--k-wh70:rgba(255,255,255,.7);--k-wh60:rgba(255,255,255,.6);--k-wh10:rgba(255,255,255,.1);--k-pass-hl:rgba(255,255,255,.22);
  --kd-bg:#000000;--kd-card:#1C1C1E;--kd-surf:#2C2C2E;--kd-ink:#FFFFFF;--kd-ink-bg:#2C2C2E;--kd-mute:#AEAEB2;--kd-line:#38383A;--kd-edge:#48484A;--kd-chip:#2C2C2E;--kd-paper:#1C1C1E;--kd-paper-ln:#38383A;--kd-paper-bd:#48484A;--kd-paper-tx:#C7C7CC;--kd-hukm:#1C1C1E;--kd-hukm-bd:#8E6A2E;--kd-brand-l:#3A2E00;--kd-red-l:#3A1512;--kd-grn-l:#0F2E1C;--kd-ok-l:#0F2E1C;--kd-no-l:#3A1512;--kd-ok:#30D158;--kd-no:#FF6961;--kd-glass:rgba(28,28,30,.88);--kd-glass2:rgba(28,28,30,.9);--kd-wash:rgba(28,28,30,.72);--kd-lg1:rgba(44,44,46,.84);--kd-lg2:rgba(44,44,46,.62);--kd-lg3:rgba(44,44,46,.72);--kd-lgr1:rgba(58,58,60,.95);--kd-lgln:rgba(255,255,255,.12);--kd-sh-a2:rgba(0,0,0,.4)}
 
@@ -1176,3 +1177,9 @@ html.th_oltin{--k-bg:var(--k-th-oltin)}html.th_konst{--k-bg:var(--k-th-konst)}
 html.m6dk .lkn.lk-nc_tilla{color:var(--k-brand)}html.m6dk .lkn.lk-nc_qizil{color:var(--k-g3a)}html.m6dk .lkn.lk-nc_kok{color:var(--k-g1a)}
 html.m6dk .lkn.lk-nc_kamalak{background-image:linear-gradient(90deg,var(--k-g3a),var(--k-g1a),var(--k-g2a),var(--k-g7a),var(--k-g3a))}
 .n-bon,.n-ico em{background:var(--k-red-d)}
+/* animatsiya: profil va duelda jonli; ro'yxatlarda (liga, chat, reyting) tinch */
+#m6 :is(.n-grp,.n-chats,.y8) [class*="lk-"]{animation:none}
+/* «Tungi sud» — tungi rejim emas, bezak mavzusi: sovuq tun foni va to'q ko'k guvohnoma */
+html.th_tungi{--k-bg:var(--k-th-tungi)}
+html.th_tungi #m6 .n-pass:not([class*="gb_"]){background:linear-gradient(140deg,var(--k-th-tungi2),var(--k-th-tungi3))}
+#m6 .heat i[data-a]{cursor:pointer}
