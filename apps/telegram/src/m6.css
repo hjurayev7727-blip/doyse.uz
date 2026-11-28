@@ -1165,3 +1165,4 @@ html.th_oltin{--k-bg:var(--k-th-oltin)}html.th_konst{--k-bg:var(--k-th-konst)}
 #m6 .n-stk button{flex:none;min-height:40px;padding:0 14px;border-radius:12px;background:var(--k-chip);color:var(--k-ink);font-weight:800}
 #m6 .n-stk button[aria-pressed="true"]{background:var(--k-brand);color:var(--k-black);box-shadow:0 3px 0 var(--k-brand-d)}
 .n-sell{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--k-line)}.n-sell b{flex:1;min-width:0}#m6 .n-sell input{width:90px;height:40px;border-radius:10px;border:0;background:var(--k-chip);color:var(--k-ink);text-align:center;font-weight:800}
+.av2[class*="lk-dk_"]::after{font-size:1.875rem;top:-16px;right:-6px}
