@@ -105,7 +105,7 @@ async function ask(q){q=String(q||'').trim();if(q.length<3)return toast(UERR.q);
  const h=CH.filter(x=>!x.err).slice(-8).map(x=>({r:x.r,t:x.t}));CH.push({r:'u',t:q.slice(0,500)});chat();
  const r=await call('web.ai.ask',{q,h},60000);
  if(r&&r.ok){CH.push({r:'a',t:r.answer,m:r.m||'',x:r.next||''});if(r.left!=null)left=r.left}else CH.push({r:'a',t:UERR[r&&(r.e||r.err)]||'AI hozir band. Birozdan keyin urinib ko‘ring.',err:1});chat()}
-A.y8ustoz=()=>{open('AI ustoz','<span class="sm" id="y8cn"></span><div id="y8cl" class="y8" aria-live="polite"></div><textarea class="in" id="y8uq" rows="2" maxlength="500" placeholder="Savolingiz"></textarea>'+(SR?btn('y8mic','🎙 Ovoz bilan aytish','wh'):'')+btn('y8ua','So‘rash'));chat()};
+A.y8ustoz=e=>{open('AI ustoz','<span class="sm" id="y8cn"></span><div id="y8cl" class="y8" aria-live="polite"></div><textarea class="in" id="y8uq" rows="2" maxlength="500" placeholder="Savolingiz"></textarea>'+(SR?btn('y8mic','🎙 Ovoz bilan aytish','wh'):'')+btn('y8ua','So‘rash'));chat();const q=e&&e.dataset&&e.dataset.q,t=q&&q$('#y8uq');if(t)t.value=q};
 A.y8mic=e=>{try{const r=new SR();r.lang='uz-UZ';r.onresult=x=>{const t=q$('#y8uq');if(t)t.value=x.results[0][0].transcript};r.onerror=()=>toast('Mikrofon ishlamadi — matn bilan yozing.');r.onend=()=>{e.textContent='🎙 Ovoz bilan aytish'};r.start();e.textContent='Tinglayapman…'}catch(x){toast('Mikrofon ishlamadi — matn bilan yozing.')}};
 A.y8ua=e=>busy(e,async()=>{const t=q$('#y8uq'),q=t?t.value:'';if(t&&q.trim().length>2)t.value='';await ask(q)});
 A.y8ex=e=>busy(e,()=>ask(EX[+e.dataset.i]));
@@ -188,7 +188,7 @@ function mineHtml(){const L=YR.mine;if(!L)return '<div class="skel" aria-hidden=
  return '<ul class="y11l">'+L.slice(0,20).map(g=>'<li><span><b>'+E(g.title)+'</b><small>'+E(UGN[g.type]||g.type)+(g.p?' · '+g.p+' marta':'')+'</small></span><button type="button" class="y4price" data-a="y11card" data-id="'+E(g.id)+'">▶</button></li>').join('')+'</ul>'}
 W.m6yYaratOn=async()=>{if(YR.mine)return;const r=await call('web.ug.mine',{},12000);YR.mine=r&&r.ok?r.list:[];const e=q$('#y11mine');if(e)e.innerHTML=mineHtml()};
 const rerender=()=>{const y=K.R().querySelector('.scr');const t=y?y.scrollTop:0;A.tab({dataset:{tab:2}});const z=K.R().querySelector('.scr');if(z)z.scrollTop=t};
-A.y11open=()=>A.tab({dataset:{tab:2}});
+A.y11open=()=>{A.tab({dataset:{tab:1}});const g=q$('#k-gen');g&&g.scrollIntoView({block:'start'})};   // 28.11: Yarat namunadek Mashq'da
 W.m6yYaratRow=t=>'<button type="button" class="cd y8t y11row" data-a="y11open">'+ic('spark')+'<b>'+(t||'O‘yin yaratish')+'</b><span class="sm">Mavzu yozing — AI o‘yin tuzadi</span></button>';
 A.y11src=e=>{YR.src=e.dataset.k;rerender()};
 A.y11type=e=>{YR.type=e.dataset.k;rerender()};

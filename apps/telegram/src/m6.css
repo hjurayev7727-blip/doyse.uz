@@ -16,6 +16,7 @@
  --k-shade:rgba(20,19,16,.45);--k-glass:rgba(255,251,242,.88);--k-glass2:rgba(255,255,255,.9);--k-wash:rgba(255,255,255,.72);
  --k-sh:rgba(0,0,0,.22);--k-glowy:rgba(245,180,0,.45);--k-sh3d:rgba(40,30,0,.24);--k-shine:rgba(255,255,255,.28);--k-shcard:rgba(27,26,23,.45);--k-sh2:rgba(0,0,0,.12);--k-wh35:rgba(255,255,255,.35);--k-wh20:rgba(255,255,255,.2);
  --k-surf:#FFFFFF;--k-ink-bg:#111111;
+ --k-g1a:#5AC8FA;--k-g1b:#0A84FF;--k-g2a:#5EE07A;--k-g2b:#28B446;--k-g3a:#FF7A70;--k-g3b:#FF3B30;--k-g4a:#FFE066;--k-g4b:#FFC800;--k-g5a:#FFB340;--k-g5b:#FF8A00;--k-g6a:#4A4A52;--k-g6b:#1C1C1E;--k-g7a:#DA8FFF;--k-g7b:#A845E8;--k-shd1:#F4F6FA;--k-shd2:#9AA6B8;--k-shd-tx:#4A5568;--k-sil:#C7C7CC;--k-brz:#D08A4A;--k-ico-sh:rgba(0,0,0,.18);--k-ico-hl:rgba(255,255,255,.4);--k-mc-sh:rgba(0,0,0,.92);--k-lock:rgba(0,0,0,.55);--k-wh70:rgba(255,255,255,.7);--k-wh60:rgba(255,255,255,.6);--k-wh10:rgba(255,255,255,.1);--k-pass-hl:rgba(255,255,255,.22);
  --kd-bg:#000000;--kd-card:#1C1C1E;--kd-surf:#2C2C2E;--kd-ink:#FFFFFF;--kd-ink-bg:#2C2C2E;--kd-mute:#AEAEB2;--kd-line:#38383A;--kd-edge:#48484A;--kd-chip:#2C2C2E;--kd-paper:#1C1C1E;--kd-paper-ln:#38383A;--kd-paper-bd:#48484A;--kd-paper-tx:#C7C7CC;--kd-hukm:#1C1C1E;--kd-hukm-bd:#8E6A2E;--kd-brand-l:#3A2E00;--kd-red-l:#3A1512;--kd-grn-l:#0F2E1C;--kd-ok-l:#0F2E1C;--kd-no-l:#3A1512;--kd-ok:#30D158;--kd-no:#FF6961;--kd-glass:rgba(28,28,30,.88);--kd-glass2:rgba(28,28,30,.9);--kd-wash:rgba(28,28,30,.72);--kd-lg1:rgba(44,44,46,.84);--kd-lg2:rgba(44,44,46,.62);--kd-lg3:rgba(44,44,46,.72);--kd-lgr1:rgba(58,58,60,.95);--kd-lgln:rgba(255,255,255,.12);--kd-sh-a2:rgba(0,0,0,.4)}
 
 /* ---- shriftlar (lokal: Baloo 2/Nunito yo‘q — eng yaqini Bricolage Grotesque + Golos Text; kirill sarlavhada Manrope) ---- */
@@ -1005,14 +1006,7 @@ html.m6dk :is(.k-logo,.k-tab button[aria-current="page"],.btn,.btn.yl,.prm,.bar 
 .v15pb{display:block;height:8px;border-radius:4px;background:var(--k-chip);overflow:hidden;margin:6px 0 4px}.v15pb i{display:block;height:100%;border-radius:4px;background:var(--k-brand)}
 /* ===== v15 5-bosqich (27.11, egasi: «namunadek emas»): eski bloklar v15 tilida — funksiyalar o'zgarmaydi ===== */
 #m6 .h2{font-size:1.375rem;letter-spacing:-.01em;margin:18px 2px 2px}
-/* 3D plitka panjaralari -> iOS guruhlangan ro'yxat */
-#m6 .y4grid{display:flex;flex-direction:column;gap:0;background:var(--k-card);border-radius:20px;overflow:hidden;box-shadow:var(--k-soft)}
-#m6 .y4grid>.y4t{flex-direction:row;justify-content:flex-start;gap:12px;text-align:left;padding:10px 14px;min-height:60px;border-radius:0;box-shadow:none!important;background:none;position:relative}
-#m6 .y4grid>.y4t+.y4t::before{content:"";position:absolute;top:0;left:66px;right:0;height:1px;background:var(--k-line)}
-#m6 .y4grid>.y4t::after{content:"›";margin-left:auto;color:var(--k-mute);font-size:1.375rem;font-weight:600}
-#m6 .y4grid>.y4t img{width:40px;height:40px;border-radius:10px}
-#m6 .y4grid>.y4t b{font-size:1rem}
-#m6 .y4grid>.y4t.y11on{box-shadow:inset 4px 0 0 var(--k-brand)!important;background:var(--k-brand-l)}
+/* 28.11: bu yerdagi iOS ro'yxat qoidalari olib tashlandi (namunada yo'q edi) — plitkalar pastdagi «namuna mosligi» blokida */
 /* Sud zali va Premium bannerlari -> qora / oq v15 kartasi */
 #m6 .dk2.sud{background:var(--k-ink-bg)!important;color:var(--k-white);border-radius:28px;padding:18px}
 #m6 .dk2.sud .sm{color:var(--k-dark-tx)}
@@ -1033,3 +1027,98 @@ html.m6dk #m6 .post.b{--k-ink:var(--kd-ink)!important;--k-mute:var(--kd-mute)!im
 html.m6dk #m6 .post .vs i.w{color:var(--kd-ink)}
 #m6 .szl .chev{color:var(--k-mute)}
 #m6 .dk2:not(.sud) .chev{color:var(--k-mute)}
+
+/* ===== 28.11 namuna mosligi (egasi 10-poll, docs/ixcham-2611/MOSLIK-2811.md): v15 namunadagi bloklar 1:1 ===== */
+/* sarlavha: chapda salom/sarlavha, o'ngda qo'ng'iroq + sariq tanga + sariq «+» */
+#m6 .k-hdr{background:var(--k-bg);box-shadow:none;align-items:center}
+.n-gr{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.1}.n-gr b{font-family:var(--f-d);font-weight:800;font-size:1.25rem;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.n-gr small{color:var(--k-mute);font-weight:600;font-size:.9375rem;margin-top:2px}
+.n-tt{flex:1;min-width:0;font-family:var(--f-d);font-weight:800;font-size:1.5rem;letter-spacing:-.02em}
+#m6 .n-bell,#m6 .n-coin,#m6 .n-plus{flex:none;height:40px;display:inline-flex;align-items:center;justify-content:center;background:var(--k-card);color:var(--k-ink);box-shadow:0 1px 3px var(--k-sh2);font-weight:800;position:relative}
+#m6 .n-bell{width:40px;border-radius:50%}.n-bell svg{width:20px;height:20px}
+.n-bell em{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;border-radius:10px;background:var(--k-red);color:var(--k-white);font-style:normal;font-size:.75rem;font-weight:800;display:grid;place-items:center;border:2px solid var(--k-bg)}
+#m6 .n-coin{gap:6px;padding:0 10px 0 11px;border-radius:99px 0 0 99px;font-size:.9375rem;white-space:nowrap}
+.n-coin i{width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--k-gold1),var(--k-brand) 55%,var(--k-gold3))}
+#m6 .n-plus{width:36px;margin-left:-8px;border-radius:0 99px 99px 0;background:var(--k-brand);color:var(--k-black);font-weight:900;font-size:1.25rem}
+/* storylar: Natijam «+», guruh, § */
+.v15s.add .rg{background:none;border:2px dashed var(--k-mute);padding:2px}.v15s.add .in{font-size:1.5rem;font-weight:800}
+.v15s .in.n-gid{background:var(--k-ink-bg);color:var(--k-brand);font-weight:900;font-size:1.0625rem}.v15s .in.n-par{font-weight:900}
+.v15seg button[data-m="fan"]::before{content:"📚 "}.v15seg button[data-m="sert"]::before{content:"🏆 "}
+/* AI qatori (qora) */
+.n-aib{background:var(--k-ink-bg);color:var(--k-white);border-radius:20px;padding:12px;margin-top:14px}
+#m6 .n-aiin{display:flex;align-items:center;gap:10px;width:100%;height:48px;border-radius:24px;background:var(--k-dark2);color:var(--k-wh70);padding:0 6px;font-size:1rem;text-align:left}
+.n-aiin .ava,.n-aih .ava{flex:none;border-radius:50%;background:var(--k-brand);display:grid;place-items:center;overflow:hidden}.n-aiin .ava{width:34px;height:34px}.n-aiin .ava img{width:30px;margin-top:6px}
+.n-aiin .go{margin-left:auto;width:36px;height:36px;border-radius:50%;background:var(--k-brand);color:var(--k-black);display:grid;place-items:center;font-weight:900}
+.n-chips{display:flex;gap:8px;overflow-x:auto;margin-top:10px;scrollbar-width:none}.n-chips::-webkit-scrollbar{display:none}
+#m6 .n-chips button{flex:none;white-space:nowrap;background:var(--k-dark2);color:var(--k-white);border-radius:12px;padding:9px 13px;font-size:.9375rem;font-weight:700}
+.n-aih{display:flex;align-items:center;gap:12px;margin-bottom:12px}.n-aih .ava{width:52px;height:52px}.n-aih .ava img{width:46px;margin-top:6px}
+.n-aih b{display:block;font-family:var(--f-d);font-size:1.125rem}.n-aih small{color:var(--k-wh70);font-size:.9375rem}.n-aib .star{color:var(--k-brand)}
+.n-aigrp{border-radius:16px;overflow:hidden;background:var(--kd-card)}.n-aigrp .n-cell b{color:var(--k-white)}.n-aigrp .n-cell small{color:var(--k-wh60)}.n-aigrp .chev{color:var(--k-brand)}.n-aigrp .n-cell+.n-cell::before{left:14px;background:var(--k-wh10)}
+/* Davom etish — rasmli karusel; javon */
+.n-shelf{display:flex;gap:12px;overflow-x:auto;margin:0 -14px;padding:2px 14px 8px;scrollbar-width:none}.n-shelf::-webkit-scrollbar{display:none}
+#m6 .n-mc{flex:0 0 228px;height:240px;border-radius:20px;overflow:hidden;background:var(--k-black);color:var(--k-white);text-align:left;position:relative}
+.n-mc .im{position:absolute;inset:0;background:center/cover;opacity:.8}.n-mc::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,var(--k-mc-sh))}
+.n-mc .b{position:absolute;left:14px;right:14px;bottom:14px;z-index:2;display:flex;flex-direction:column}
+.n-mc em{font-style:normal;font-size:.9375rem;font-weight:800;letter-spacing:.06em;color:var(--k-brand)}.n-mc em.r{color:var(--k-g3a)}
+.n-mc b{font-family:var(--f-d);font-size:1.375rem;font-weight:800;line-height:1.1;margin:6px 0}.n-mc small{font-size:.9375rem;opacity:.8}
+.n-mc .pb,.n-book .pb,.n-pass .pb{display:block;height:8px;border-radius:4px;background:var(--k-wh20);overflow:hidden;margin-top:10px}.n-mc .pb i,.n-book .pb i,.n-pass .pb i{display:block;height:100%;border-radius:4px;background:var(--k-brand)}
+.n-mc .lockd{position:absolute;inset:0;z-index:3;display:grid;place-items:center;background:var(--k-lock);font-weight:700}
+#m6 .n-book{flex:0 0 120px;text-align:left;color:var(--k-ink)}
+.n-book .cv{height:166px;border-radius:6px 14px 14px 6px;background:var(--k-ink-bg) center/cover;box-shadow:inset 5px 0 0 var(--k-sh),0 8px 18px var(--k-sh2);color:var(--k-white);padding:14px 10px 10px 16px;display:flex;flex-direction:column;justify-content:space-between}
+.n-book .cv.y{background:linear-gradient(160deg,var(--k-h2),var(--k-brand));color:var(--k-black)}.n-book .cv.k{background:linear-gradient(160deg,var(--k-g6a),var(--k-g6b))}
+.n-book .cv em{align-self:flex-end;font-style:normal;background:var(--k-brand);color:var(--k-black);font-size:.9375rem;font-weight:800;border-radius:7px;padding:1px 7px}.n-book .cv em.k{background:var(--k-black);color:var(--k-brand)}
+.n-book .cv strong{margin-top:auto;font-family:var(--f-d);font-size:1.0625rem;line-height:1.1}.n-book b{display:block;font-size:.9375rem;margin-top:8px}.n-book .pb{background:var(--k-chip)}
+/* O'yinlar — 4×2 3D ikonka panjarasi (namuna .apps/.ico) */
+.n-apps,#m6 .y4grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 6px;background:var(--k-card);border-radius:20px;padding:18px 8px;box-shadow:none}
+#m6 .n-app{display:flex;flex-direction:column;align-items:center;gap:7px;font-size:.875rem;font-weight:700;text-align:center;line-height:1.1;color:var(--k-ink);min-width:0}
+.n-ico{width:62px;height:62px;border-radius:16px;position:relative;display:grid;place-items:center;background:var(--k-chip);box-shadow:0 4px 0 var(--k-ico-sh),inset 0 1px 0 var(--k-ico-hl)}
+.n-app:active .n-ico,#m6 .y4t:active img{transform:translateY(3px)}
+.n-ico img{width:50px;height:50px;object-fit:contain;filter:drop-shadow(0 2px 3px var(--k-sh))}
+.n-ico em{position:absolute;top:-7px;right:-9px;height:22px;border-radius:11px;background:var(--k-red);color:var(--k-white);font-style:normal;font-size:.75rem;font-weight:800;display:grid;place-items:center;padding:0 7px;border:2px solid var(--k-card)}
+.g1{background:linear-gradient(160deg,var(--k-g1a),var(--k-g1b))}.g2{background:linear-gradient(160deg,var(--k-g2a),var(--k-g2b))}.g3{background:linear-gradient(160deg,var(--k-g3a),var(--k-g3b))}.g4{background:linear-gradient(160deg,var(--k-g4a),var(--k-g4b))}.g5{background:linear-gradient(160deg,var(--k-g5a),var(--k-g5b))}.g6{background:linear-gradient(160deg,var(--k-g6a),var(--k-g6b))}.g7{background:linear-gradient(160deg,var(--k-g7a),var(--k-g7b))}
+.n-ico.n-num{color:var(--k-white);flex-direction:column}.n-ico.n-num b{font-family:var(--f-d);font-size:1.5rem;font-weight:900;line-height:1}.n-ico.n-num .st{font-style:normal;font-size:.75rem;color:var(--k-white);letter-spacing:-1px}.n-ico.n-num .st s{text-decoration:none;opacity:.4}
+.n-ico.cur{outline:3px solid var(--k-brand);outline-offset:3px}.n-ico.g4.n-num{color:var(--k-black)}.n-ico.g4.n-num .st{color:var(--k-black)}
+/* eski 3D plitkalar (Musobaqa, AI, O'yin turi, Pasport, Ekotizim) — iOS ro'yxat emas, namunadagi ikonka panjarasi */
+#m6 .y4grid>.y4t{background:none;box-shadow:none!important;padding:0;border-radius:0;gap:7px}
+#m6 .y4grid>.y4t img{width:62px;height:62px;padding:6px;border-radius:16px;object-fit:contain;background:linear-gradient(160deg,var(--k-g4a),var(--k-g4b));box-shadow:0 4px 0 var(--k-ico-sh),inset 0 1px 0 var(--k-ico-hl)}
+#m6 .y4grid>.y4t:nth-child(7n+1) img{background:linear-gradient(160deg,var(--k-g1a),var(--k-g1b))}#m6 .y4grid>.y4t:nth-child(7n+2) img{background:linear-gradient(160deg,var(--k-g2a),var(--k-g2b))}#m6 .y4grid>.y4t:nth-child(7n+3) img{background:linear-gradient(160deg,var(--k-g3a),var(--k-g3b))}#m6 .y4grid>.y4t:nth-child(7n+5) img{background:linear-gradient(160deg,var(--k-g5a),var(--k-g5b))}#m6 .y4grid>.y4t:nth-child(7n+6) img{background:linear-gradient(160deg,var(--k-g6a),var(--k-g6b))}#m6 .y4grid>.y4t:nth-child(7n) img{background:linear-gradient(160deg,var(--k-g7a),var(--k-g7b))}
+#m6 .y4grid>.y4t b{font-size:.875rem;font-weight:700}
+#m6 .y4grid>.y4t.y11on img{outline:3px solid var(--k-brand);outline-offset:3px}
+/* AI mashg'ulotlar 2×2 */
+.n-aig{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#m6 .n-aic{background:var(--k-card);border-radius:20px;padding:14px;text-align:left;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;color:var(--k-ink);box-shadow:var(--k-soft)}
+.n-aic img{position:absolute;top:10px;right:10px;width:64px;height:64px;object-fit:contain}.n-aic img.cov{top:0;left:0;right:0;width:100%;height:86px;object-fit:cover}
+.n-aic b{font-family:var(--f-d);font-size:1.125rem;margin-top:70px}.n-aic small{font-size:.875rem;color:var(--k-mute)}
+.n-lk{font-size:.8125rem;font-weight:800;color:var(--k-black);background:var(--k-brand);border-radius:12px;padding:3px 10px;vertical-align:3px;font-family:var(--f-b)}
+/* ro'yxat (chatlar, liga, guruh) */
+.n-grp{background:var(--k-card);border-radius:20px;overflow:hidden}
+#m6 .n-cell{display:flex;align-items:center;gap:12px;padding:12px 14px;width:100%;text-align:left;position:relative;min-height:60px;color:inherit}
+.n-cell+.n-cell::before{content:"";position:absolute;top:0;left:62px;right:0;height:1px;background:var(--k-line)}
+.n-cell .tx{flex:1;min-width:0}.n-cell b{display:block;font-size:1.0625rem;font-weight:700}.n-cell small{display:block;font-size:.9375rem;color:var(--k-mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.n-cell .chev{color:var(--k-mute);font-size:1.375rem}.n-cell.me{background:var(--k-brand-l)}
+.n-cell .si{width:36px;height:36px;flex:none;border-radius:12px;display:grid;place-items:center;font-weight:800;background:var(--k-ink-bg);color:var(--k-white)}.n-cell .si.ln{background:var(--k-chip);color:var(--k-ink)}.n-cell .si svg{width:20px;height:20px}
+.n-cell .si.p1{background:var(--k-brand);color:var(--k-black)}.n-cell .si.p2{background:var(--k-sil);color:var(--k-black)}.n-cell .si.p3{background:var(--k-brz)}
+.n-chats .cav{width:50px;height:50px;flex:none;border-radius:50%;display:grid;place-items:center;font-family:var(--f-d);font-weight:900;font-size:1.125rem;background:var(--k-ink-bg);color:var(--k-white)}.n-chats .cav.y{background:linear-gradient(160deg,var(--k-h2),var(--k-brand));color:var(--k-black)}.n-chats .cav svg{width:24px;height:24px}
+.n-chats .n-cell+.n-cell::before{left:76px}
+.n-tchr{font-size:.8125rem;font-weight:800;background:var(--k-brand);color:var(--k-black);border-radius:6px;padding:1px 6px;vertical-align:2px}
+.n-lh{display:flex;align-items:center;gap:12px;padding:14px;background:var(--k-chip)}.n-lh b{font-family:var(--f-d);font-size:1.1875rem;display:block}.n-lh small{font-size:.9375rem;color:var(--k-mute)}
+.n-lh .shd{width:46px;height:52px;clip-path:polygon(50% 0,100% 18%,100% 64%,50% 100%,0 64%,0 18%);background:linear-gradient(160deg,var(--k-shd1),var(--k-shd2));display:grid;place-items:center;font-weight:900;color:var(--k-shd-tx);font-family:var(--f-d)}
+.n-empty{background:var(--k-card);border-radius:20px;padding:22px 16px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.n-empty img{width:90px;height:90px;object-fit:contain;margin-bottom:6px}.n-empty b{font-family:var(--f-d);font-size:1.1875rem}.n-empty p{font-size:.9375rem;color:var(--k-mute);margin:4px 0 12px}
+/* Dars: boshqa dars kodi */
+.n-kod{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--k-card);border-radius:20px;padding:10px 10px 10px 16px;margin-top:12px;font-weight:700}
+.n-kod label{flex:1;white-space:nowrap}
+#m6 .n-kod input{width:110px;height:44px;border-radius:12px;border:0;background:var(--k-bg);color:var(--k-ink);text-align:center;font:800 1.125rem var(--f-d);letter-spacing:.18em}
+#m6 .n-kod .go2{width:44px;height:44px;border-radius:12px;background:var(--k-brand);color:var(--k-black);font-weight:900;font-size:1.125rem}
+.n-kod .err{flex-basis:100%;color:var(--k-red-d);font-size:.875rem}
+.n-aib.dk{margin-top:14px;padding:16px}
+/* Profil: qora guvohnoma */
+#m6 .n-pass{position:relative;display:flex;flex-direction:column;width:100%;min-height:160px;margin-top:16px;border-radius:18px;padding:16px 18px;color:var(--k-white);text-align:left;overflow:hidden;background:linear-gradient(140deg,var(--k-g6a),var(--k-black))}
+.n-pass::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,var(--k-pass-hl),transparent 40%);pointer-events:none}
+.n-pass .k{font-size:.8125rem;font-weight:800;letter-spacing:.08em;opacity:.75}.n-pass .num{font-family:var(--f-d);font-size:1.75rem;font-weight:800;color:var(--k-brand);margin-top:12px;letter-spacing:-.02em}
+.n-pass .r{display:flex;justify-content:space-between;gap:10px;margin-top:auto;padding-top:12px;font-size:.9375rem;font-weight:600}.n-pass .r .y{color:var(--k-brand)}
+/* kirish (onboarding) ham Nunito */
+#onb{--f-d:'M6 N','M6 Display',system-ui,sans-serif;--f-b:'M6 N','M6 Text',system-ui,sans-serif}
+
+.k-tab button:not(.k-mid) svg{fill:currentColor;stroke:none}
+.n-empty .btn{width:auto;padding:0 22px}
+.n-aigrp .n-cell .chev{color:var(--k-brand)}.v15seg button[data-m]::before{margin-right:4px}
