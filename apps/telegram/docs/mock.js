@@ -66,6 +66,7 @@
     if (!a) a = new URL(String(u), 'https://mini.doyse.uz').searchParams.get('action') || '';
     window.__API.push(a);
     const v = typeof R[a] === 'function' ? R[a](body) : R[a];
+    if (!v) (window.__MISS = window.__MISS || []).push(a + (body.x ? '/' + body.x : '')); // bosib-test: soxta javob yo'q
     return new Response(JSON.stringify(v || { ok: false, err: 'mock' }), { status: 200, headers: { 'Content-Type': 'application/json' } });
   };
   // animatsiyasiz — yakuniy holat suratga tushsin
