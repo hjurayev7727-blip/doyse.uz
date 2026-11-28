@@ -7,6 +7,9 @@
 set -e
 cd "$(dirname "$0")/.."
 ROOT="$PWD"; API="$ROOT/apps/api"; WEB="$ROOT/apps/web"; M="${1:-}"
+# 28.11 xavfsizlik (DOY-0030): apps/web/site butunlay Pages ga yuklanadi — sir/xom fayl tushib qolsa, deploy to'xtaydi
+BAD=$(find "$WEB/site" -type f \( -name '.env*' -o -name '.dev.vars' -o -name '*.md' -o -name '*.bak' -o -name '*.sql' -o -name '*.map' -o -name '*.pem' -o -name '*.key' \) | head -5)
+[ -z "$BAD" ] || { echo "❌ apps/web/site da ommaga chiqmasligi kerak bo'lgan fayl: $BAD"; exit 1; }
 case "$M" in sinov|prod) ;; *) echo "foydalanish: sh scripts/deploy-doyse.sh sinov|prod"; exit 2 ;; esac
 export PATH="$HOME/.local/node/bin:$ROOT/node_modules/.bin:$PATH"
 # 20.11 (egasi): «Sayt tayyorlanmoqda» davrida prod QULFLANGAN — faqat egasi «chiqar» degach: RELIZ=1 (haqiqiy sayt, qulf o'zi ochiladi); API_FAQAT=1 — faqat Worker (sayt oynachada qoladi)

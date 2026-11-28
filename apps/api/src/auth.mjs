@@ -1,7 +1,7 @@
 // Shtab (o'qituvchi) kirishi: parol xeshi, 12 soatlik tokenlar, bir martalik tiklash kodi.
 // v9: xato urinishlar bloki IP bo'yicha (5 xato -> shu IP 15 daqiqa), umumiy zaxira blok
 //     (barcha IP lardan 1 soatda 30 xato -> 15 daqiqa). Tokenlar alohida qatorlarda (tk_<xesh>).
-import { now, sha, rnd } from './util.mjs';
+import { now, sha, rnd, safeEq } from './util.mjs';
 import { GROUPS, isGroup } from './game.mjs';
 
 const TOKEN_TTL = 12 * 3600e3,
@@ -11,10 +11,27 @@ const G_WINDOW = 3600e3,
   G_MAX = 30;
 const SETUP_HASH = 'e65fa0fb38c428dde04cdb2bc402bdd5c31f3baba4647b032e8b931fe6be8e31'; // birinchi o'rnatish kaliti xeshi
 
-async function hashPw(pw, salt) {
+// 28.11 xavfsizlik: PBKDF2-SHA256 (Workers chegarasi — 100 000 iteratsiya); eski 300×SHA-256 xesh to'g'ri kirishda yangilanadi
+const PB_ITER = 100000;
+async function legacyHash(pw, salt) {
   let h = salt + '|' + pw;
   for (let i = 0; i < 300; i++) h = await sha(salt + h);
   return h;
+}
+async function hashPw(pw, salt) {
+  const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(String(pw)), 'PBKDF2', false, ['deriveBits']);
+  const bits = await crypto.subtle.deriveBits(
+    { name: 'PBKDF2', hash: 'SHA-256', salt: new TextEncoder().encode(salt), iterations: PB_ITER },
+    k,
+    256,
+  );
+  return 'p2$' + [...new Uint8Array(bits)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+// { ok, up } — up: eski formatdagi xesh, yangisiga almashtirish kerak
+async function verifyPw(pw, salt, h) {
+  if (!salt || !h) return { ok: false };
+  const p2 = String(h).startsWith('p2$');
+  return { ok: safeEq(p2 ? await hashPw(pw, salt) : await legacyHash(pw, salt), h), up: !p2 };
 }
 const pwValid = pw => typeof pw === 'string' && pw.length >= 8 && pw.length <= 64;
 
@@ -30,7 +47,10 @@ export async function pwGen(S) {
 }
 async function checkPassword(S, pw) {
   const p = await S.get('pw');
-  return !!p && (await hashPw(String(pw), p.s)) === p.h;
+  if (!p) return false;
+  const v = await verifyPw(String(pw), p.s, p.h);
+  if (v.ok && v.up) await S.set('pw', { ...p, h: await hashPw(String(pw), p.s) }); // g o'zgarmaydi — tg.alogin buzilmaydi
+  return v.ok;
 }
 
 async function newRecoveryCode(S) {
@@ -190,12 +210,19 @@ export const PUBLIC_AUTH = {
     if (bl) return bl;
     if (!(await checkPassword(S, b.pw))) {
       // v20: seminarchi ustoz paroli (shtab «Ustozlar» bo'limida admin yaratadi)
-      const T = (await S.get('tch', [])).filter(x => x.on !== 0 && x.s && x.h);
-      for (const t of T)
-        if ((await hashPw(String(b.pw || ''), t.s)) === t.h) {
+      const L = await S.get('tch', []),
+        T = L.filter(x => x.on !== 0 && x.s && x.h);
+      for (const t of T) {
+        const v = await verifyPw(String(b.pw || ''), t.s, t.h);
+        if (v.ok) {
+          if (v.up) {
+            t.h = await hashPw(String(b.pw), t.s);
+            await S.set('tch', L);
+          }
           await clearFails(S, b);
           return { ...(await issueToken(S, t.id)), name: t.name, groups: t.groups };
         }
+      }
       const f = await registerFail(S, b);
       return f.err ? f : { err: 'pw', left: f.left };
     }
@@ -257,7 +284,7 @@ export const ADMIN_AUTH = {
     if (b.pw != null && b.pw !== '') {
       if (!pwValid(b.pw)) return { err: 'short' };
       if (await checkPassword(S, b.pw)) return { err: 'same' }; // admin paroli bilan bir xil bo'lmasin
-      for (const x of L) if (x !== t && x.s && (await hashPw(String(b.pw), x.s)) === x.h) return { err: 'same' };
+      for (const x of L) if (x !== t && (await verifyPw(String(b.pw), x.s, x.h)).ok) return { err: 'same' };
       t.s = rnd(16, 'abcdef0123456789');
       t.h = await hashPw(String(b.pw), t.s);
     }

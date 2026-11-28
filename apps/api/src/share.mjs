@@ -3,6 +3,7 @@
 // 'shr.prep' — Bot API savePreparedInlineMessage: rasm + izoh + tugma (t.me/<bot>?startapp=ref_<kod> — do'stga −30%, engage.refRegister);
 // mijoz WebApp.shareMessage(id) bilan yuboradi; Story — WebApp.shareToStory(url) (mijozda).
 import { now, rnd, rateOk } from './util.mjs';
+import { fileKind } from './taqdim.mjs';
 import { whoAuth } from './premium.mjs';
 import { tgApi } from './outbox.mjs';
 import { refCode, botName } from './engage.mjs';
@@ -23,6 +24,9 @@ export const PUBLIC_SHARE = {
     if (!rateOk('shr:' + w.pk, 12)) return { err: 'slow' };
     const m = /^data:image\/(jpeg|png);base64,([A-Za-z0-9+/=]+)$/.exec(String(b.img || ''));
     if (!m || m[2].length > MAX_B64) return { err: 'img' };
+    // 28.11 audit: tur mijoz yozgan prefiksdan emas, fayl imzosidan (fileKind)
+    const k = fileKind(Uint8Array.from(atob(m[2].slice(0, 32)), c => c.charCodeAt(0)));
+    if (k !== (m[1] === 'png' ? 'png' : 'jpg')) return { err: 'img' };
     const id = rnd(12, 'abcdefghijkmnpqrstuvwxyz23456789');
     await S.set('img_' + id, { t: now(), ct: 'image/' + m[1], b: m[2], pk: w.pk });
     return { ok: 1, id, url: base(S.env || {}) + '/api/img/' + id + (m[1] === 'png' ? '.png' : '.jpg') };
@@ -72,6 +76,11 @@ export async function shareImg(S, path) {
   if (!im || now() - im.t > TTL) return new Response('nf', { status: 404 });
   const bin = Uint8Array.from(atob(im.b), c => c.charCodeAt(0));
   return new Response(bin, {
-    headers: { 'Content-Type': im.ct, 'Cache-Control': 'public, max-age=604800', 'Access-Control-Allow-Origin': '*' },
+    headers: {
+      'Content-Type': im.ct,
+      'X-Content-Type-Options': 'nosniff',
+      'Cache-Control': 'public, max-age=604800',
+      'Access-Control-Allow-Origin': '*',
+    },
   });
 }

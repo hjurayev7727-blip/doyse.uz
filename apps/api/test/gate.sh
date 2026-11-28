@@ -20,6 +20,7 @@ run yengil.unit.mjs node --import ./test/_cfstub.mjs test/yengil.unit.mjs   # 15
 run narx16.unit.mjs node test/narx16.unit.mjs   # 16.11: «Bugungi narx» taymeri va chizilgan narx (sayt)
 run pay.unit.mjs node --import ./test/_cfstub.mjs test/pay.unit.mjs   # 16.11 audit: to'lov — Payme/Click/Stars/qo'lda, atomarlik, grace, taklif, VIP
 run audit.unit.mjs node --import ./test/_cfstub.mjs test/audit.unit.mjs   # 16.11 audit: safeEq, kvUpdate poygasi, kv muddatlari, sessiya xeshi, snapshot
+run xavf2811.unit.mjs node --import ./test/_cfstub.mjs test/xavf2811.unit.mjs   # 28.11 audit (DOY-0030): PBKDF2 parol xeshi, eski xeshdan yangilanish
 run apbridge.unit.mjs node --import ./test/_cfstub.mjs test/apbridge.unit.mjs   # 16.11: A+ → DOYSE hamyon ko'prigi
 run apsync.unit.mjs node --import ./test/_cfstub.mjs test/apsync.unit.mjs   # 16.11: DOYSE Premium/VIP/sinov → A+ ko'prigi (imzo, navbat, cron, backfill)
 run aplusown.unit.mjs node --import ./test/_cfstub.mjs test/aplusown.unit.mjs   # 26.11: bitta Premium — A+ obunasi shu bazadan DOYSE Premium ochadi

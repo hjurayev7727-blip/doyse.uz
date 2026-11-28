@@ -17,7 +17,12 @@ const nextConfig: NextConfig = {
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           // X-Frame-Options: DENY o'rniga — Telegram Web Mini App'ni iframe ichida ochadi
-          { key: "Content-Security-Policy", value: "frame-ancestors 'self' https://*.telegram.org" },
+          // 28.11 audit (DOY-0030): object/base — xavfsiz qism; to'liq script-src (nonce) — Mini App CSP ishi bilan birga
+          {
+            key: "Content-Security-Policy",
+            value: "frame-ancestors 'self' https://*.telegram.org; object-src 'none'; base-uri 'self'",
+          },
+          { key: "Strict-Transport-Security", value: "max-age=31536000; includeSubDomains" },
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
         ],
       },
