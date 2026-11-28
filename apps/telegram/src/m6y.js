@@ -142,7 +142,7 @@ A.y9ann=async()=>{const r=await load('Afsonalar','y9.ann');if(!r)return;set(r.li
 // 28.11 (egasi, namunadek ajrat): «+» — tanga olish (paketlar + bepul topish), tanga — hamyon (balans · Olish · Yuborish · Sarflash)
 // bepul topish qiymatlari server konstantalaridan: v33 COIN (dt 10, ep 5, m7 50), act.ok 1, mini6 DUEL6.win 10
 const EARN=[['Bugungi vazifa','Har kuni','+10','daily'],['Har to‘g‘ri javob','Mashqda','+1','blits'],['Duelda yutish','Har g‘alaba','+10','duel'],['Serialning yangi qismi','Har qism','+5','serial'],['7 kunlik seriya','Bosqich','+50','v15st']];
-function topDraw(r){set('<div class="n-bal"><span>Balans</span><b><i class="n-c" aria-hidden="true"></i>'+fm(r.yb)+'</b></div><div class="y9packs">'+(r.packs||[]).map(p=>'<button type="button" class="y9pk'+(p.k==='5k'?' on':'')+'" data-a="y9pack" data-k="'+p.k+'"><b>🪙 '+fm(p.n)+'</b><small>'+fm(p.p)+' so‘m</small></button>').join('')+'</div>'+
+function topDraw(r){set('<div class="n-bal"><span>Balans</span><b><i class="n-c" aria-hidden="true"></i>'+fm(r.yb)+'</b></div><div class="y9packs">'+(r.packs||[]).map(p=>'<button type="button" class="y9pk'+(p.k==='5k'?' on':'')+'" data-a="y9pack" data-k="'+p.k+'">'+(p.b?'<em class="n-bon">+'+p.b+'%</em>':'')+'<b>🪙 '+fm(p.n)+'</b><small>'+fm(p.p)+' so‘m</small></button>').join('')+'</div>'+
  '<div class="h2">Bepul topish</div><div class="n-grp">'+EARN.map(x=>'<button type="button" class="n-cell" data-a="y9earn" data-k="'+x[3]+'"><span class="tx"><b>'+x[0]+'</b><small>'+x[1]+'</small></span><b class="n-plusv">'+x[2]+'</b></button>').join('')+'</div>')}
 A.y9top=async()=>{const r=await load('Tanga olish','y9.shop');if(r)topDraw(r)};
 A.y9earn=e=>{closeOver('y8');A[e.dataset.k]&&A[e.dataset.k](e)};

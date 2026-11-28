@@ -1010,7 +1010,7 @@ const A={
   if(e.classList.contains('own')){if(slot){const q=await eq(S.H[slot]===k?'':k);if(q&&q.ok)toast(q[slot]?x.n+' taqildi':'Yechildi')}else toast('Bu sizda bor');return}
   if(x.ach)return toast('Bu bezak sotilmaydi — '+E(x.d));if(x.left===0)return toast('Afsonaviy bezak tugadi');
   if(coins()<x.p)return A.coinplus();
-  const r=await call('shop.buy',{id:k});if(r&&r.ok){coinSet(r.coins);S.H.inv=r.inv||S.H.inv;S.H.own=r.own||S.H.own;if(x.left!=null)x.left=Math.max(0,x.left-1);if(slot)await eq(k);else render(1);toast(x.n+' sotib olindi'+(slot?' va taqildi':''))}else toast(ER(r)==='coins'?'Tanga yetmaydi':ER(r)==='owned'?'Bu sizda bor':ER(r)==='sold'?'Afsonaviy bezak tugadi':ER(r)==='ach'?'Bu bezak faqat yutuq bilan':ER(r)==='max'?'Ko‘pi bilan shuncha saqlash mumkin':errT(r))}),
+  const r=await call('shop.buy',{id:k});if(r&&r.ok){coinSet(r.coins);S.H.inv=r.inv||S.H.inv;S.H.own=r.own||S.H.own;if(x.left!=null)x.left=Math.max(0,x.left-1);if(r.until){S.T=null;refresh()}if(slot)await eq(k);else render(1);toast(r.until?'Premium faollashdi':x.n+' sotib olindi'+(slot?' va taqildi':''))}else toast(ER(r)==='coins'?'Tanga yetmaydi':ER(r)==='owned'?'Bu sizda bor':ER(r)==='sold'?'Afsonaviy bezak tugadi':ER(r)==='ach'?'Bu bezak faqat yutuq bilan':ER(r)==='max'?'Ko‘pi bilan shuncha saqlash mumkin':errT(r))}),
  lot:()=>{S.cyr=!S.cyr;LSS('cyr',S.cyr?1:0);cyrOn();closeOver();render(1);toast(S.cyr?'Кирилл ёзуви':'Lotin yozuvi')},
  lite:()=>{liteSet(!S.lite);toast(S.lite?'Oddiy rejim yoqildi — tezroq ishlaydi':'Oddiy rejim o‘chirildi')},
  liteOk:()=>{closeSheet();liteSet(true);toast('Oddiy rejim yoqildi')},

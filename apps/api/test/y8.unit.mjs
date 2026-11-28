@@ -187,7 +187,7 @@ ok(
     v9.season.mine === 20 &&
     v9.season.top[0].me === 1 &&
     !JSON.stringify(v9).includes('9101') &&
-    v9.packs.length === 3,
+    v9.packs.length === 4,
   'kazus: tanga bir marta, poygada sanaldi, uid chiqmaydi ' + JSON.stringify(v9),
 );
 // 26.11 (3-poll): ustoz va admin poygada yo'q; avval qo'shilib qolgani olib tashlanadi
@@ -236,8 +236,8 @@ ok(rej.items[0].q === 1 && rej.orders[0].name && (await bal9(U)) === b0 + 120, '
   await orderPaid(mkS(), ord, 'pm1');
   await orderPaid(mkS(), ord, 'pm1');
   ok(
-    ord.amount === 19900 && (await bal9(U)) === before + 1000,
-    'paket: 1 000 tanga bir marta ' + JSON.stringify([o.err, before, await bal9(U)]),
+    ord.amount === 19900 && (await bal9(U)) === before + 1500,
+    'paket: 1 000 tanga bir marta (birinchi xarid +50%) ' + JSON.stringify([o.err, before, await bal9(U)]),
   );
 }
 const code = (await call('y8.pas', { stok: U2.stok })).id,
@@ -298,6 +298,9 @@ ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: blokl
   const ch = await PUBLIC_Y9['y9.say'](mkS(), { stok: V.stok, t: 'Salom, sudyalar' });
   ok(ch.ok && ch.list.at(-1).lk?.nc === 'nc_tilla', 'katalog: chatda bezak ko‘rinadi');
   ok((await PUBLIC_Y9['y9.ann'](mkS(), {})).list[0].id === 'nc_tilla', 'katalog: epik xarid afsonalar lentasida');
+  const pr = await cv('shop.buy', { id: 'pr_oy' });
+  ok(pr.ok && pr.until > Date.now() + 29 * 864e5, 'tanga: Premium 1 oy 3 000 tangaga ' + JSON.stringify(pr));
+  ok((await PUBLIC_Y9['y9.shop'](mkS(), { stok: V.stok })).packs.find(x => x.k === '5k').b === 10, 'paket: bonus foizi ko‘rinadi');
 }
 
 // --- 26.11: vazifalar va Mavsum yo'li ---

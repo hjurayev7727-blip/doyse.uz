@@ -492,7 +492,9 @@ export async function grantDays(S, pk, days, src) {
 
 // Buyurtma bajarildi (har qanday usul): obuna uzaytiriladi, talabaga (Telegram bo'lsa) xabar
 // 26.11 (egasi): tanga paketlari — id «T…», gr 'coin', note 'coin:<soni>'; to'langach tanga bir marta qo'shiladi
-export const COIN_PACKS = { '1k': [1000, 19900], '5k': [5000, 89900], '15k': [15000, 249000] };
+// 28.11 (egasi 20-poll): kirish paketi + bonusli paketlar — [tanga (bonus bilan), so'm, bonus %]
+export const COIN_PACKS = { 300: [300, 4900], '1k': [1000, 19900], '5k': [5500, 89900, 10], '12k': [14400, 238800, 20] };
+export const FIRST_BONUS = 0.5; // birinchi tanga xaridi +50%
 export const isCoinOrder = o => o?.gr === 'coin' && /^coin:\d+$/.test(o.note || '');
 async function coinPaid(S, o, ext) {
   const r = await S.db
@@ -503,7 +505,12 @@ async function coinPaid(S, o, ext) {
     .run();
   if (!r.meta?.changes) return { ...((await orderGet(S, o.id)) || o), dup: 1 };
   const { giveCoins } = await import('./v33.mjs'); // statik import aylanma bog'liqlik beradi
-  await giveCoins(S, o.pk, Number(o.note.slice(5)));
+  const n = Number(o.note.slice(5)),
+    first = !(await S.db
+      .prepare("SELECT 1 FROM pay WHERE pk = ? AND gr = 'coin' AND status = 'paid' AND id <> ? LIMIT 1")
+      .bind(o.pk, o.id)
+      .first());
+  await giveCoins(S, o.pk, first ? Math.round(n * (1 + FIRST_BONUS)) : n); // 28.11: birinchi xarid bonusi
   return { ...o, status: 'paid' };
 }
 export async function orderPaid(S, o, ext) {

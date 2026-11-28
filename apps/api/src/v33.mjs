@@ -60,6 +60,8 @@ export const SHOP = [
   { id: 'fz', ic: '❄️', n: 'Seriyani muzlatish', d: '1 kun himoya', p: 400, cur: 't', max: 3 },
   { id: 'fr_oltin', ic: '🖼️', n: 'Oltin ramka', d: 'profil hoshiyasi', p: 1500, cur: 't', cos: 'fr', r: 'e' },
   { id: 'th_tungi', ic: '🎨', n: '«Tungi sud» mavzusi', d: 'ilova ko‘rinishi', p: 2500, cur: 't', cos: 'th', r: 'e' },
+  // 28.11 (egasi 20-poll): Premium tangaga — tanga endi faqat server baholagan natijadan (noCoinAct), 11.11 dagi xavf yopildi
+  { id: 'pr_oy', ic: '⭐', n: 'Premium · 1 oy', d: 'hamma imkoniyat', p: 3000, cur: 't', days: 30, every: 0 },
   // 28.11 (egasi 20-poll): ko'rinadigan bezaklar — reyting, chat, duel, profil va storyda. r: o oddiy · n noyob · e epik · a afsonaviy;
   // lim — afsonaviylar umumiy soni (tugasa qaytmaydi); ach — faqat yutuq bilan olinadi (sotilmaydi, obro' belgisi)
   { id: 'fr_bronza', ic: '🟤', n: 'Bronza ramka', d: 'avatar hoshiyasi', p: 300, cur: 't', cos: 'fr', r: 'o' },

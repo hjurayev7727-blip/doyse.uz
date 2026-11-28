@@ -90,7 +90,7 @@ async function shopView(S, w) {
     ok: 1,
     yb: await balOf(S, w),
     goal: RACE_GOAL,
-    packs: Object.entries(COIN_PACKS).map(([k, [n, p]]) => ({ k, n, p })),
+    packs: Object.entries(COIN_PACKS).map(([k, [n, p, bo]]) => ({ k, n, p, ...(bo ? { b: bo } : {}) })),
     items: shop.items,
     orders: shop.orders
       .filter(o => o.uid === w.uid)
