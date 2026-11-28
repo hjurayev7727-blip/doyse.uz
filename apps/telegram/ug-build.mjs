@@ -10,6 +10,38 @@ const cut = (s, a, b) => {
   if (i < 0 || j < 0) throw new Error('ug-build: manbada topilmadi: ' + (i < 0 ? a : b));
   return s.slice(i, j);
 };
+// 29.11 (egasi poll): sayt o'yinlarining to'q yashil mavzusi Mini App'ning yorug' krem-sariq ko'rinishiga o'tkaziladi.
+const DARKBG = /#(?:030f0d|041512|06110e|06201a|071a16|072019|0a2620|0b231e|0d4136|0e2f28|0e3a31)\b/gi;
+// to'q fon uchun tanlangan och matn ranglari yorug' fonda ko'rinmaydi: sariqlari to'q oltinga, qolgani qoraga
+const ink = (all, a, hex) => {
+  const [r, g, b] = [0, 2, 4].map(i => Number.parseInt(hex.slice(i, i + 2), 16));
+  if (0.3 * r + 0.59 * g + 0.11 * b < 150) return all;
+  return a + (r - b > 60 ? '#8a6100' : '#111111');
+};
+export const lighten = css =>
+  css
+    .replace(/((?:^|[;{\s])color:\s*)#([0-9a-f]{6})\b/gi, ink)
+    .replace(/((?:^|[;{\s])color:\s*)var\(--(?:a|gold2)\)/g, '$1#8a6100')
+    .replace(/rgba\((?:255,\s*255,\s*255|243,\s*246,\s*241),/g, 'rgba(17, 17, 17,')
+    .replace(/rgba\(3,\s*15,\s*13,/g, 'rgba(252, 246, 241,')
+    .replace(/(background[^;{}]*?)(#[0-9a-f]{6})/gi, (all, a, c) => (c.match(DARKBG) ? a + '#fcf6f1' : all))
+    .replace(/#(?:2bd4a4|2bd4b4)\b/gi, '#ffc800')
+    // eski oltin gradient (tugma, karta) o'rniga ilovaning tekis sarig'i
+    .replace(/(background[^;{}]*?)linear-gradient\([^;{}]*?#(?:f8ebcb|e6cf97|c9a35c|e2cc98|b9975b)[^;{}]*?\)(?=\s*[;}!])/gi, '$1#ffc800');
+export const LIGHT = `
+:host{--bg:#fcf6f1;--bg2:#f4eee2;--card:#fff;--card2:#f6f0e3;--gold:#e3a600;--gold2:#111;--txt:#111;--dim:#5f5a50;--line:rgba(17,17,17,.12);--ok:#17703a;--no:#c0392b;--a:#8a6100!important;--mono:'M6 N',system-ui,sans-serif}
+.dyb,.dyb *{font-family:'M6 N',system-ui,sans-serif!important}
+.dyb,.pl{background:#fcf6f1!important;color:#111}
+.pl:before{display:none}
+.pt{background:#fcf6f1!important}
+.qq,.intro h2,.intro h1{text-shadow:none!important;color:#111!important}
+.intro .art{box-shadow:none!important;background:#fff1c2!important;color:#111!important}
+.op,.p12-lad li,.res{box-shadow:0 8px 20px -14px rgba(90,60,0,.35)}
+.op{background:#fff!important;color:#111!important}
+.p12-box:not(.open){background:#ffc800!important;color:#111!important;box-shadow:0 8px 20px -14px rgba(90,60,0,.5)!important}
+.btn,.go,.intro button{background:#ffc800!important;color:#111!important;border:0!important}
+`;
+
 const swap = (s, a, b) => {
   if (s.split(a).length !== 2) throw new Error('ug-build: bir marta uchramadi: ' + a);
   return s.replace(a, () => b);
@@ -18,9 +50,9 @@ const swap = (s, a, b) => {
 export function buildEngine(web) {
   const read = f => fs.readFileSync(path.join(web, f), 'utf8');
   const oy = read('site/oyin.js');
-  const o12 = read('dizayn/platforma-v6/oyin12.js');
+  const o12 = swap(read('dizayn/platforma-v6/oyin12.js'), '15 bosqich, savollar qiyinlashib boradi.', 'Bosqichma-bosqich, savollar qiyinlashib boradi.');
   const shell = read('dizayn/platforma-v6/shell-src.html');
-  const css = (read('site/oyin.css') + '\n' + read('dizayn/platforma-v6/oyin12.css'))
+  const css = lighten(read('site/oyin.css') + '\n' + read('dizayn/platforma-v6/oyin12.css'))
     .replace(/:root/g, ':host')
     .replace(/url\([^)]*\/(?:oyin|sayt)\/[^)]*\)/g, 'none')
     .replace(/(^|[{},]\s*|\*\/\s*)(?:html|body)(?=[\s.{:,[])/gm, '$1.dyb');
@@ -43,7 +75,7 @@ export function buildEngine(web) {
   player = swap(player, 'function again(){var id=G.id,n=G.n;open({id:id,n:n,type:G.type,fan:G.fan,title:G.title})}', 'function again(){DYAGAIN()}');
   player = swap(player, "var m=$('plm');", "DYHAP(c);var m=$('plm');");
 
-  const styles = css + '\n.dyb{height:100%;margin:0}.art .dyart{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}.art .dyart svg{position:static;width:96px;height:96px}.pl.on{padding-top:env(safe-area-inset-top)}';
+  const styles = css + '\n.dyb{height:100%;margin:0}.art .dyart{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}.art .dyart svg{position:static;width:96px;height:96px}.pl.on{padding-top:env(safe-area-inset-top)}' + LIGHT;
 
   // har o'yinda yangi Shadow DOM va yangi dvigatel nusxasi — eski taymer/holat qolmaydi
   return `/* yig'ilgan: apps/telegram/ug-build.mjs — qo'lda tahrirlanmaydi */

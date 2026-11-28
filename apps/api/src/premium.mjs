@@ -504,9 +504,9 @@ export async function grantDays(S, pk, days, src) {
 // 28.11 (egasi 20-poll): kirish paketi + bonusli paketlar — [coin (bonus bilan), so'm, bonus %]
 export const COIN_PACKS = {
   300: [30, 4900], // 28.11 (egasi): narxlar ÷10 — paketlardagi coin ham ÷10 (so'm o'zgarmaydi)
-  '1k': [100, 19900],
-  '5k': [550, 89900, 10],
-  '12k': [1440, 238800, 20],
+  '1k': [100, 14900], // 29.11 (egasi poll): har katta paketda bitta coin arzonroq (163 → 149 → 127 → 111 so‘m)
+  '5k': [550, 69900, 10],
+  '12k': [1440, 159900, 20],
 };
 export const FIRST_BONUS = 0.5; // birinchi coin xaridi +50%
 export const isCoinOrder = o => o?.gr === 'coin' && /^coin:\d+$/.test(o.note || '');

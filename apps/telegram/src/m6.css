@@ -254,7 +254,7 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .cf2 i:nth-child(6n+1){background:var(--k-brand)}.cf2 i:nth-child(6n+2){background:var(--k-red)}.cf2 i:nth-child(6n+3){background:var(--k-grn)}.cf2 i:nth-child(6n+4){background:var(--k-brand-d)}.cf2 i:nth-child(6n+5){background:var(--k-ink-bg)}.cf2 i:nth-child(6n){background:var(--k-h2)}to{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}
 .fly{position:absolute;z-index:51;font-weight:800;font-size:.9375rem;pointer-events:none;animation:k-fly .9s ease-out forwards}to{transform:translateY(-70px);opacity:0}
 .shk{animation:k-shk .4s}20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}0%{transform:scale(.4);opacity:0}70%{transform:scale(1.15)}
-.cfm{display:flex;gap:8px;align-items:center;background:var(--k-ink-bg);color:var(--k-white);padding:10px 12px;border-radius:14px;font-weight:700;font-size:.9375rem}
+.cfm{position:fixed;z-index:60;left:16px;right:16px;top:40%;flex-wrap:wrap;box-shadow:0 0 0 100vmax var(--k-sh-a);display:flex;gap:8px;align-items:center;background:var(--k-ink-bg);color:var(--k-white);padding:10px 12px;border-radius:14px;font-weight:700;font-size:.9375rem}
 .cfm>span{flex:1}
 .cfm button{padding:7px 11px!important;border-radius:10px!important;font-weight:800;font-size:.9375rem;background:var(--k-surf)!important;color:var(--k-ink)!important;min-height:36px}
 .cfm button.r2{background:var(--k-live)!important;color:var(--k-white)!important}
@@ -1194,7 +1194,7 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .chrp button{border:0;background:none;color:var(--k-ink);font-size:1.25rem;min-width:44px;min-height:44px;cursor:pointer}
 #m6 .chf{display:flex;gap:8px;align-items:flex-end;padding:8px 0 max(8px,env(safe-area-inset-bottom))}
 #m6 .chf .in{flex:1;resize:none;min-height:44px;max-height:120px;margin:0}
-#m6 .chs{width:44px;height:44px;border-radius:50%;border:0;background:var(--k-brand);color:var(--k-black);font-size:1.125rem;cursor:pointer;flex:none}
+#m6 .chs{width:44px;height:44px;border-radius:50%;border:0;background:var(--k-brand);color:var(--k-black);font-size:1.125rem;cursor:pointer;flex:none;text-align:center}
 /* 28.11: Bosh sarlavhasiga chat tugmasi qo'shildi — salomlashuv sinmasin */
 #m6 .n-gr{min-width:0;flex:1}
 #m6 .n-gr b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.2}
@@ -1334,3 +1334,5 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .y8 .y8bar textarea.in{flex:1;resize:none}
 #m6 .y8 .y8bar .btn{width:auto;margin:0;padding:0 16px;min-height:46px}
 #m6 .ov>.y8.y8chat,#m6 .ov .y8.y8chat{min-height:100%}
+/* 29.11: rasm bo'lmasa yoki ochilmasa avatar o'rnida maskot */
+#m6 .v15p .av2{background-image:url(img/dz-salom.webp);background-size:82%;background-position:center;background-repeat:no-repeat}

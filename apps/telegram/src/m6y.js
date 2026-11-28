@@ -152,7 +152,7 @@ function shopDraw(r){SH=r;const S=r.season,grand=r.items.filter(x=>x.grand),item
  (r.orders.length?'<div class="h2">Buyurtmalar</div>'+r.orders.map(o=>card('<b>'+E(o.item)+'</b>'+note(ST[o.st]))).join(''):'')+
  btn('y8go','▶ Coin yig‘ish — bugungi kazus','yl y4cta',' data-k="kz"')+btn('y9gift','Do‘stga coin sovg‘a qilish','wh')+btn('y8go','Bezaklar — DOYSE Shop','wh',' data-tab="4"'))}
 A.y9pack=e=>busy(e,async()=>{const r=await call('y9.coin.buy',{k:e.dataset.k},15000);if(!r||!r.url){const x=r&&(r.e||r.err);return toast(x==='method'?'Payme hozircha o‘chiq.':errT(r))}W.m6pay&&W.m6pay(r)});
-A.y9bz=()=>{closeOver('y8');A.deco();const h=[...K.R().querySelectorAll('.h2')].find(x=>x.textContent.startsWith('Bozor'));h&&h.scrollIntoView({block:'start'})};
+A.y9bz=()=>{closeOver('y8');A.deco();const h=[...K.R().querySelectorAll('.h2')].find(x=>x.textContent.startsWith('Bozor'));h&&W.m6Scroll(h)};
 A.y9shop=async()=>{const r=await load('DOYSE Shop','y9.shop');if(r)shopDraw(r)};
 // 28.11: «Afsonalar» — noyob, epik va afsonaviy xaridlar lentasi
 const RAR9={n:'Noyob',e:'Epik',a:'Afsonaviy'};
@@ -320,7 +320,7 @@ function mineHtml(){const L=YR.mine;if(!L)return '<div class="skel" aria-hidden=
  return '<ul class="y11l">'+L.slice(0,20).map(g=>'<li><span><b>'+E(g.title)+'</b><small>'+E(UGN[g.type]||g.type)+(g.p?' · '+g.p+' marta':'')+'</small></span><button type="button" class="y4price" data-a="y11card" data-id="'+E(g.id)+'">▶</button></li>').join('')+'</ul>'}
 W.m6yYaratOn=async()=>{if(YR.mine)return;const r=await call('web.ug.mine',{},12000);YR.mine=r&&r.ok?r.list:[];const e=q$('#y11mine');if(e)e.innerHTML=mineHtml()};
 const rerender=()=>{const y=K.R().querySelector('.scr');const t=y?y.scrollTop:0;A.tab({dataset:{tab:1}});const z=K.R().querySelector('.scr');if(z)z.scrollTop=t};
-A.y11open=()=>{A.tab({dataset:{tab:1}});const g=q$('#k-gen');g&&g.scrollIntoView({block:'start'})};   // 28.11: Yarat namunadek Mashq'da
+A.y11open=()=>{A.tab({dataset:{tab:1}});const g=q$('#k-gen');g&&W.m6Scroll(g)};   // 28.11: Yarat namunadek Mashq'da
 W.m6yYaratRow=t=>'<button type="button" class="cd y8t y11row" data-a="y11open">'+ic('spark')+'<b>'+(t||'O‘yin yaratish')+'</b><span class="sm">Mavzu yozing — AI o‘yin tuzadi</span></button>';
 A.y11src=e=>{YR.src=e.dataset.k;rerender()};
 A.y11type=e=>{YR.type=e.dataset.k;rerender()};
@@ -344,7 +344,7 @@ function fileRead(f){return new Promise((ok,no)=>{const fr=new FileReader();fr.o
  else{fr.onload=()=>ok({mime:'application/pdf',b64:String(fr.result).split(',')[1]});fr.readAsDataURL(f)}})}
 D.addEventListener('change',async e=>{if(e.target.id!=='y11file')return;const f=e.target.files&&e.target.files[0];FILE=null;if(!f)return;
  try{const x=await fileRead(f);if(x.b64.length>1900000)return toast('Fayl juda katta — 1,4 MB gacha PDF yoki rasm tanlang.');FILE=x;const n=q$('#y11fn');if(n)n.textContent='✓ '+f.name}catch(er){toast('Faylni o‘qib bo‘lmadi.')}});
-A.y11go=e=>busy(e,async()=>{const q=(q$('#y11q')||{}).value||'',o={type:YR.type,src:YR.src,n:8};
+A.y11go=e=>busy(e,async()=>{const q=(q$('#y11q')||{}).value||'',o={type:YR.type,src:YR.src,n:YR.type==='millioner'?15:8};
  if(YR.src==='bank'){if(!YR.bk)return toast('Avval mavzuni tanlang.');o.topic=YR.bk}else if(YR.src==='file'){if(!FILE)return toast('Avval PDF yoki rasm tanlang.');o.file=FILE;o.topic=q}else{if(q.trim().length<3)return toast(UERR9.src);if(YR.src==='text')o.text=q;else o.topic=q}
  e.textContent=YR.src==='bank'?'Tayyorlanmoqda…':'Yaratilmoqda… (30–60 soniya)';
  const r=await call('web.ug.ai',o,120000);e.textContent='✨ Yaratish';if(!r||!r.ok)return yErr(r);

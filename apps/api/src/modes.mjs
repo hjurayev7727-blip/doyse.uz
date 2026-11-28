@@ -115,6 +115,12 @@ const pub = (q, r) => {
   };
 };
 
+const INLINE_SRC = /\s*\([A-Za-zʼ‘’]{1,8},?\s*\d+[^()]{0,12}-m\.\)/g;
+export const sertSrc = (nom, modda) => {
+  const m = String(modda);
+  return [nom, /^\d+[¹²³]?$/.test(m) ? m + '-modda' : m].filter(Boolean).join(', ');
+};
+
 // 26.11 (egasi 4-poll): sertifikat banki (sert_savol, bir javobli) → Blits/Diagnostika/Duel/Aqlli mashq savollari.
 // Variantlar aralashtiriladi; c — to'g'ri javob indeksi (fanlardagi Blits/Duel kabi mijoz tekshiradi). id — 's' + sert_savol.id.
 // per — har qonundan nechta (diagnostika), ids — aniq savollar (aqlli mashq).
@@ -134,6 +140,9 @@ export async function sertQs(S, r, { n = BLITZ_N, per = 0, ids = null } = {}) {
           .bind(per, n)
           .all()
       : await S.db.prepare(`SELECT ${col} ${base} ORDER BY random() LIMIT ?`).bind(n).all();
+  // 29.11 (egasi poll): ekranda qonun to‘liq nomi; savol ichidagi «(OK, 29-m.)» yashiriladi, baza o‘zgarmaydi
+  const L = await S.db.prepare('SELECT id, nom FROM sert_qonun').all();
+  const nom = new Map((L.results || []).map(x => [x.id, x.nom]));
   return (R.results || [])
     .map(x => {
       let o;
@@ -150,11 +159,11 @@ export async function sertQs(S, r, { n = BLITZ_N, per = 0, ids = null } = {}) {
       return {
         id: 's' + x.id,
         t: x.qonun,
-        q: x.q,
+        q: String(x.q).replace(INLINE_SRC, ''),
         o: p.map(i => o[i]),
         c: p.indexOf(x.c),
         e: x.e,
-        ...(x.modda ? { s: 'Manba: ' + x.modda } : {}),
+        ...(x.modda ? { s: 'Manba: ' + sertSrc(nom.get(x.qonun), x.modda) } : {}),
       };
     })
     .filter(Boolean);

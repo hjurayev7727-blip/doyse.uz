@@ -237,7 +237,7 @@ ok(rej.items[0].q === 1 && rej.orders[0].name && (await bal9(U)) === b0 + 120, '
   await orderPaid(mkS(), ord, 'pm1');
   await orderPaid(mkS(), ord, 'pm1');
   ok(
-    ord.amount === 19900 && (await bal9(U)) === before + 1500,
+    ord.amount === 14900 && (await bal9(U)) === before + 1500,
     'paket: 1 000 tanga bir marta (birinchi xarid +50%) ' + JSON.stringify([o.err, before, await bal9(U)]),
   );
 }

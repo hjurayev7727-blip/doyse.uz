@@ -344,6 +344,11 @@ function pkSet(n){const R2=R.querySelector('#k-pkR');if(!R2)return;const MX=+R2.
  R.querySelector('#k-pkM').textContent=all?'mavzudagi hamma savol · har 10 to‘g‘ri javobga coin':'≈ '+Math.max(2,Math.round(v*0.6))+' daqiqa · +'+(Math.floor(v/10)+5)+' coin gacha';   // to‘g‘ri javob 1 coin + yakun bonusi 5 (mini6 TQ.bonus)
  const m=v<=10?'salom':v<=20?'golib':'hayrat',X=R.querySelector('#k-sldX');if(X.dataset.m!==m){X.dataset.m=m;X.innerHTML=XDs(m,70)}}
 
+// faqat ilovaning o'z aylanuvchi qatlamini suradi; scrollIntoView Telegram oynasini ham surib, sarlavha yo'qolardi
+function inScroll(el,near){let p=el.parentElement;while(p&&p.id!=='m6'&&!(p.scrollHeight>p.clientHeight&&/auto|scroll/.test(getComputedStyle(p).overflowY)))p=p.parentElement;if(!p||p.id==='m6')return;
+ const a=el.getBoundingClientRect(),b=p.getBoundingClientRect(),d=near?Math.min(a.top-b.top,Math.max(0,a.bottom-b.bottom)):a.top-b.top;p.scrollBy({top:d,behavior:RM.matches?'auto':'smooth'})}
+W.m6Scroll=inScroll;
+
 /* ---------- savol: normallashtirish ---------- */
 function nq(q,src){if(typeof q.q==='string')return {id:q.id,typ:'mc',t:q.q,o:q.o||[],c:q.c,iz:q.e||'',s:q.s,top:q.t,why:q.why};return Object.assign({},q,{typ:q.typ||'mc'})}
 function manba(q){const s=String(q.s||'');
@@ -374,7 +379,7 @@ function qDraw(){const q=Z.qs[Z.i],a=Z.ans,done=a!==null,L='ABCDE',dis=done?' di
  if(done){const g=Z.res[Z.i],G=['Zo‘r! Davom etamiz.','Aynan shunday!','To‘ppa-to‘g‘ri! Davom etamiz.'],B=['Hechqisi, bu mavzuni yana bir o‘qib chiqing.','Yaqin edi! Izohga e’tibor bering.','Bu savol Aqlli mashqqa tushadi — yana uchrashamiz.'],end=Z.i+1>=Z.qs.length||Z.hp===0;
   h+='<div class="say">'+XDs(g?'togri':'hechqisi',52)+'<p>'+E((g?G:B)[Z.i%3])+(Z.combo>=3&&g?' 🔥 '+Z.combo+' ta ketma-ket!':'')+(a===-1?' Vaqt tugadi.':'')+(Z.hp===0?' Jonlar tugadi.':'')+'</p></div>'+(q.iz?'<div class="ex '+(g?'ok':'no')+'"><b>'+(g?'To‘g‘ri!':'Xato')+'</b><div>'+E(q.iz)+'</div></div>':'')+'<button type="button" class="btn yl" data-a="next">'+(end?'Natijani ko‘rish':'Keyingi →')+'</button>'}
  h+='</div>';const was=R.querySelector('#k-quiz');const d=over(null,h,'quiz');if(was)d.style.animation='none';
- if(done){const nb=d.querySelector('[data-a="next"]');if(nb&&mainBtn(nb.textContent,()=>A.next()))nb.hidden=true;const ex=d.querySelector('.ex,.say');ex&&ex.scrollIntoView({block:'nearest',behavior:RM.matches?'auto':'smooth'})}else{Z.qt0=Date.now();const f=d.querySelector('.op:not([disabled]),.seg,#k-numIn');f&&f.focus({preventScroll:true})}
+ if(done){const nb=d.querySelector('[data-a="next"]');if(nb&&mainBtn(nb.textContent,()=>A.next()))nb.hidden=true;const ex=d.querySelector('.ex,.say');ex&&inScroll(ex,1)}else{Z.qt0=Date.now();const f=d.querySelector('.op:not([disabled]),.seg,#k-numIn');f&&f.focus({preventScroll:true})}
  tick()}
 function tick(){clearInterval(tmrI);const o=Z.o;if(!o.sec)return;
  const per=o.kind==='duel',end=per?Z.qt0+o.sec*1000:Z.t0+o.sec*1000;
@@ -581,7 +586,7 @@ const tgU=()=>{const t=tgw();return (t&&t.initDataUnsafe&&t.initDataUnsafe.user)
 const avSrc=()=>S.av||(/^https:\/\/t\.me\//.test(tgU().photo_url||'')?tgU().photo_url:'');
 function pHead(){const a=avSrc(),n=me().name||'',it=(at,i,t,b)=>'<button type="button" '+at+'>'+ic(i)+'<span>'+t+'</span>'+(b||'')+'</button>';
  if(S.av===undefined){S.av=null;call('m6.av',{}).then(r=>{if(r&&r.ok){S.av=r.url||null;if(S.tab===4)render(1)}})}
- const L=myLk();return '<div class="v15p"><span class="cv" aria-hidden="true">'+(a?'<img src="'+E(a)+'" alt="">':'')+'</span><div class="av2'+lkA(L)+'">'+(a?'<img src="'+E(a)+'" alt="">':'<span>'+E(ini(n))+'</span>')+'<label class="cam" for="k-avf" aria-label="Rasm qo‘yish">'+ic('cam')+'</label></div><input type="file" id="k-avf" accept="image/*" hidden>'+
+ const L=myLk();return '<div class="v15p"><span class="cv" aria-hidden="true">'+(a?'<img src="'+E(a)+'" alt="">':'')+'</span><div class="av2'+lkA(L)+'">'+(a?'<img src="'+E(a)+'" alt="">':'')+'<label class="cam" for="k-avf" aria-label="Rasm qo‘yish">'+ic('cam')+'</label></div><input type="file" id="k-avf" accept="image/*" hidden>'+
   '<b class="nm">'+lkN(E(n),L)+'</b><span class="sm">'+E(fanName())+(me().sgr?' · '+E(me().sgr)+'-guruh':'')+'</span>'+
   '<div class="v15pa">'+it('data-a="y9chat"','chat','Chat')+'<label for="k-avf">'+ic('cam')+'<span>Rasm</span></label>'+it('data-a="deco"','medal','Ramka')+it('data-a="pshare"','share','Ulashish')+'</div></div>'}
 // rasm → 256×256 WebP (markazdan kesiladi) → m6.av.set
@@ -1105,8 +1110,8 @@ const A={
  ncat:e=>{NF=e.dataset.c;closeOver();notifOpen()},
  nt:e=>{const g=e.dataset.go;if(!g)return;closeOver();g==='tab2'?A.tab({dataset:{tab:2}}):A[g](e)},
  lvj:e=>W.m6yLive(e.dataset.c),
- ptab:e=>{S.ptab=e.dataset.p;render(1);const x=R.querySelector('.k-ptabs');x&&x.scrollIntoView({block:'start',behavior:'smooth'})},
- deco:()=>{if(W.m6yShopClose)W.m6yShopClose();S.ptab='bezak';if(S.tab!==4){S.tab=4}render(1);const x=R.querySelector('.k-ptabs');x&&x.scrollIntoView({block:'start',behavior:'smooth'})},
+ ptab:e=>{S.ptab=e.dataset.p;render(1);const x=R.querySelector('.k-ptabs');x&&inScroll(x)},
+ deco:()=>{if(W.m6yShopClose)W.m6yShopClose();S.ptab='bezak';if(S.tab!==4){S.tab=4}render(1);setTimeout(()=>{const x=R.querySelector('.k-ptabs');x&&inScroll(x)},350)},
  hday:e=>{const d=new Date(+e.dataset.t);toast(d.getDate()+'-'+monW[d.getMonth()]+' · '+(+e.dataset.n?e.dataset.n+' ta javob':'faollik yo‘q'))},
  fsz:()=>{const k=((+LSG('fsz')||0)+1)%3;LSS('fsz',k);fszSet();render(1);toast('Matn: '+FSZ[k][0])},   // 28.11 HIG: matn kattaligi
  theme:()=>{const o=['auto','light','dark'],m=o[(o.indexOf(LSG('theme')||'auto')+1)%3];LSS('theme',m);themeSet();render(1);toast('Tema: '+THM[m])},
@@ -1186,8 +1191,9 @@ const A={
  more:e=>busy(e,async()=>{const r=await call('m6.more',{k:e.dataset.k,m:e.dataset.m});if(r&&r.ok){coinSet(Math.max(0,coins()-r.spent));closeSheet();const f=MOREF;MOREF=null;if(f)f();else toast('Ochildi — davom eting')}else if(ER(r)==='coins'){closeSheet();A.coinplus()}else toast(errT(r))}),
  pay:()=>paySheet(''),paygo:e=>busy(e,()=>payGo(e.dataset.k)),psel:e=>{PSEL=e.dataset.k;payDraw(1)},
  close:()=>closeSheet(),closeov:e=>{const o=e.closest('.ov');o&&o.remove();backBtn();render(1);if(!R.querySelector('.ov'))ovBack()},
- qexit:()=>{const q=R.querySelector('#k-qz');if(!q||q.querySelector('.cfm'))return;const d=D.createElement('div');d.className='cfm';d.setAttribute('role','alertdialog');d.innerHTML='<span>Chiqasizmi? Bu urinish natijasi saqlanmaydi.</span><button type="button" data-a="qstay">Davom etish</button><button type="button" class="r2" data-a="qquit">Chiqish</button>';q.prepend(d);d.querySelector('button').focus()},
- qstay:e=>e.closest('.cfm').remove(),
+ qexit:()=>{const q=R.querySelector('#k-qz');if(!q||q.querySelector('.cfm'))return;const d=D.createElement('div');d.className='cfm';d.setAttribute('role','alertdialog');d.innerHTML='<span>Chiqasizmi? Bu urinish natijasi saqlanmaydi.</span><button type="button" data-a="qstay">Davom etish</button><button type="button" class="r2" data-a="qquit">Chiqish</button>';q.append(d);Z.pz=Date.now();clearInterval(tmrI);d.querySelector('button').focus()},
+ // chiqish so'rovi ochiq turganda vaqt to'xtaydi
+ qstay:e=>{e.closest('.cfm').remove();const w=Date.now()-Z.pz;Z.t0+=w;Z.qt0+=w;tick()},
  qquit:()=>{clearInterval(tmrI);Z=null;closeOver('quiz');render(1)},
  ans:e=>answer(+e.dataset.k),sprint:e=>busy(e,()=>startBlitz(1)),
  mtog:e=>{const k=+e.dataset.k;Z.sel=Z.sel.includes(k)?Z.sel.filter(x=>x!==k):Z.sel.concat(k);qDraw()},
