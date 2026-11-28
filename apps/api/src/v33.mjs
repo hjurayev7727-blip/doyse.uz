@@ -195,6 +195,14 @@ export async function coinEarned(S, pk) {
     w = (await S.get(await wkOf(S, pk))) || { o0: ok };
   return Math.max(0, ok - (w.o0 || 0) + (w.b || 0));
 }
+// 28.11 (egasi: «hammasi serverda baholansin»): mijoz yuborgan (tekshirilmagan) to'g'ri javoblar XP va seriyaga qo'shiladi,
+// lekin tanga bermaydi — hamyon offseti (o0) shuncha oshadi. Tanga faqat server baholagan oqimlardan (vazifa, test, sinov, duel, serial, blits).
+export async function noCoinAct(S, pk, ok) {
+  ok = Math.max(0, Math.floor(Number(ok) || 0));
+  if (!ok || isKo(pk)) return;
+  if (!(await walGet(S, pk))) return void (await walletEnsure(S, pk, (await scoreOf(S, pk)).ok));
+  await wAtomic(S, pk, [['$.o0', J('$.o0') + ' + ' + ok]]);
+}
 const coinsOf = (w, okTotal) => Math.max(0, okTotal - (w.o0 || 0) + (w.b || 0) - (w.s || 0));
 // Atomar o'zgartirish: json_set juftliklari (path, ifoda) + qo'shimcha WHERE shart. Qaytaradi: o'zgardimi
 async function wAtomic(S, pk, sets, where = '1', binds = []) {

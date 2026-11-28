@@ -43,7 +43,7 @@ import { memByTg } from './mem.mjs';
 import { getQZ } from './learn.mjs';
 import { seenOrder, seenAdd } from './gameq.mjs';
 import { ARENAS, ARENA, arenaOfGr, arenaOfW } from './arena.mjs'; // v30: Duel va Musobaqa arena fanlarida ham (o'z banki, 4 variantli savollar)
-import { contestCoins, ctNew, CT_MINSC } from './v33.mjs'; // musobaqa sovrini — tanga (18.10 dan faqat tanga)
+import { contestCoins, ctNew, CT_MINSC, noCoinAct } from './v33.mjs'; // musobaqa sovrini — tanga (18.10 dan faqat tanga)
 
 const byId = new Map(QZ.map(q => [q.id, q]));
 // Eski (o'chirilgan/qayta raqamlangan) id — QZ[0] emas, id bo'yicha barqaror boshqa savol (duel ikkala tomonga bir xil)
@@ -331,7 +331,10 @@ export const PUBLIC_HUB = {
         n = cut;
       }
     }
-    if (n) await addAct(S, w.pk, n, ok);
+    if (n) {
+      await addAct(S, w.pk, n, ok);
+      await noCoinAct(S, w.pk, ok); // 28.11: tekshirilmagan natija tanga bermaydi
+    }
     return { ok: 1, ...(await streakOf(S, w.pk)) };
   },
   // Men: streak, unvon, nishonlar, haftalik o'rin, referal havolasi

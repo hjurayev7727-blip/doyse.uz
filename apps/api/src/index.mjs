@@ -217,6 +217,7 @@ function reply(req, body, status = 200) {
 // v22: «Talaba ko'zi bilan» rejimida bajarilmaydigan amallar (reyting, liga, faollik, to'lov, shikoyat, duel, musobaqa)
 const KO_BLOCK = new Set([
   'm6.av.set',
+  'blitz.done',
   'prog.save',
   'act.add',
   'kun.done',
@@ -273,6 +274,7 @@ function ipSlow(a, ip) {
 // Kalit — odam (stok/token/PIN profili), bo'lmasa IP (sinfdagi bitta NAT ortidagi talabalar bir-birini to'smasin). [limit, oyna soniyada]
 const RL_D1 = {
   'act.add': [60, 600],
+  'blitz.done': [60, 600],
   'pay.receipt': [6, 3600],
   'pay.new': [20, 3600],
   'shr.put': [20, 3600],

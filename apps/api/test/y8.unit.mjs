@@ -267,6 +267,24 @@ ok((await c9('y9.chat', { stok: U2.stok, room: 'f:0000000000' })).err === 'room'
 await a9('chat.del', { id: m.list[0].id, ban: '1' });
 ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: bloklandi');
 
+// --- 28.11: tekshirilmagan natija tanga bermaydi; Blits serverda baholanadi ---
+{
+  const { PUBLIC_HUB } = await import('../src/center.mjs');
+  const { PUBLIC_MODES } = await import('../src/modes.mjs');
+  const { coinBal } = await import('../src/v33.mjs');
+  const V = await user(9777, 'Valiyev Tanga');
+  await PUBLIC_HUB['act.add'](mkS(), { stok: V.stok, n: 1, ok: 1 }); // hamyon ochiladi (xush kelibsiz tangasi bilan)
+  const b0 = await coinBal(mkS(), V.pk);
+  await PUBLIC_HUB['act.add'](mkS(), { stok: V.stok, n: 40, ok: 40 });
+  ok((await coinBal(mkS(), V.pk)) === b0, 'tanga: act.add (mijoz hisobi) tanga bermaydi');
+  put('bzs_' + V.pk, { id: 'S1', cs: [0, 1, 2, 3], ts: Date.now() - 60e3 });
+  const bd = await PUBLIC_MODES['blitz.done'](mkS(), { stok: V.stok, sid: 'S1', ans: [0, 1, 0, 3] });
+  ok(bd.ok && bd.right === 3 && (await coinBal(mkS(), V.pk)) === b0 + 3, 'tanga: blits server baholadi (3 to‘g‘ri = 3 tanga) ' + JSON.stringify(bd));
+  ok((await PUBLIC_MODES['blitz.done'](mkS(), { stok: V.stok, sid: 'S1', ans: [0, 1, 2, 3] })).err === 'nosess', 'tanga: blits sessiyasi bir martalik');
+  put('bzs_' + V.pk, { id: 'S2', cs: [0, 1, 2, 3], ts: Date.now() - 1000 });
+  ok((await PUBLIC_MODES['blitz.done'](mkS(), { stok: V.stok, sid: 'S2', ans: [0, 1, 2, 3] })).right === 0, 'tanga: juda tez javob hisobga olinmaydi');
+}
+
 // --- 26.11: vazifalar va Mavsum yo'li ---
 const c10 = (a, b) => PUBLIC_Y10[a](mkS(), b);
 D.prepare('INSERT INTO act (pk, day, n, ok) VALUES (?, ?, 120, 80)').run(U2.pk, day);

@@ -93,6 +93,13 @@ export const blitzSec = qs => {
   );
   return n <= 2000 ? 25 : n <= 2200 ? 30 : 45;
 };
+const BZ_TTL = 15 * 60e3,
+  BZ_MIN_MS = 1200; // blits sessiyasi muddati; bitta to'g'ri javobga eng kam vaqt
+async function bzSave(S, pk, qs) {
+  const id = Math.random().toString(36).slice(2, 10);
+  await S.set('bzs_' + pk, { id, cs: qs.map(q => q.c), ts: now() });
+  return id;
+}
 const pub = (q, r) => {
   const p = shuf([0, 1, 2, 3], r);
   return {
@@ -220,6 +227,23 @@ export const PUBLIC_MODES = {
       })(),
     }; // v30: full — Boshdagi sanoq kartasi uchun
   },
+  // 28.11 (egasi: hammasi serverda baholansin): Blits natijasi — server saqlagan to'g'ri javoblar bilan solishtiriladi (blitz.done)
+  async 'blitz.done'(S, b) {
+    const w = await whoAuth(S, b);
+    if (!w) return { err: 'auth' };
+    const k = 'bzs_' + w.pk,
+      s = await S.get(k);
+    if (!s || s.id !== String(b.sid || '')) return { err: 'nosess' };
+    await S.db.prepare('DELETE FROM kv WHERE k = ?').bind(k).run();
+    S.cache.delete(k);
+    const el = now() - s.ts;
+    if (el > BZ_TTL) return { err: 'old' };
+    const A = Array.isArray(b.ans) ? b.ans : [],
+      N = A.filter(a => Number.isInteger(a) && a >= 0).length,
+      ok = Math.min(s.cs.filter((c, i) => A[i] === c).length, Math.floor(el / BZ_MIN_MS)); // inson tezligidan tez javob — hisobga olinmaydi
+    if (N) await addAct(S, w.pk, N, ok);
+    return { ok: 1, n: N, right: ok, cs: s.cs };
+  },
   async 'blitz.start'(S, b) {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };
@@ -231,7 +255,7 @@ export const PUBLIC_MODES = {
       const qs = await sertQs(S, rng('bzs' + w.pk + now()));
       if (qs.length < 5) return { err: 'kam' };
       ev(S, w, 'practice.started', { mode: 'blits', subject: 'sert' });
-      return { ok: 1, sec: blitzSec(qs), qs };
+      return { ok: 1, sec: blitzSec(qs), qs, sid: await bzSave(S, w.pk, qs) };
     }
     const nj = notJh(w);
     if (nj) return nj;
@@ -248,7 +272,8 @@ export const PUBLIC_MODES = {
       qs.map(q => q.id),
     ); // v32: ko'rilmaganlar avval
     ev(S, w, 'practice.started', { mode: 'blits', subject: 'jh' });
-    return { ok: 1, sec: blitzSec(qs), qs: qs.map(q => pub(q, r)) };
+    const pq = qs.map(q => pub(q, r));
+    return { ok: 1, sec: blitzSec(qs), qs: pq, sid: await bzSave(S, w.pk, pq) };
   },
   async 'diag.start'(S, b) {
     const w = await whoAuth(S, b);
