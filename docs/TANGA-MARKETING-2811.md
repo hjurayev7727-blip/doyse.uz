@@ -32,7 +32,7 @@ Hozirgi asos (kodda): `v33.mjs` SHOP (7 buyum: guvohnoma foni 150, maslahat 200,
 Pulga sotiladigan va o'tkaziladigan tangani chegarasiz tikish qimorga yaqin: O'zbekiston qonunchiligi, Telegram Mini App va Payme qoidalari bo'yicha hisob yopilishi mumkin. Bozor (18) va stavka birga — tangani pulga aylantirish yo'li (firibgarlik, «tanga sotuvchilar») ochiladi. Qurishda kamida: shubhali o'tkazmalar jurnali, admin.doyse.uz da bloklash, yosh/oferta matni — egasi bilan alohida kelishiladi.
 
 ## Holat
-Qarorlar yozildi, kod hali yozilmagan. Mini App dizayni (`namuna-2811`) va xavfsizlik tuzatishlari (`xavfsizlik-2811`) alohida branchlarda, prodda emas.
+Kod yozildi (pastdagi jadval), prodda emas. Mini App dizayni (`namuna-2811`) va xavfsizlik tuzatishlari (`xavfsizlik-2811`) alohida branchlarda, prodda emas.
 
 ## Bajarildi (28.11, branch `tanga-2811`, prodda EMAS)
 
