@@ -272,35 +272,55 @@ ok(
 {
   await new Promise(z => setTimeout(z, 10100));
   const m = await c9('y9.say', { stok: U.stok, t: 'Ikkinchi xabar' });
-  ok(m.list.at(-1).ts > 0 && /^[a-f0-9]{24}$/.test(m.ws), 'chat: vaqt va signal tiketi ' + JSON.stringify(m).slice(0, 120));
+  ok(
+    m.list.at(-1).ts > 0 && /^[a-f0-9]{24}$/.test(m.ws),
+    'chat: vaqt va signal tiketi ' + JSON.stringify(m).slice(0, 120),
+  );
   const id = m.list.at(-1).id,
     rr = await c9('y9.say', { stok: U2.stok, t: 'Va alaykum', rp: id });
   ok(rr.list.at(-1).q?.t === 'Ikkinchi xabar', 'chat: javob — asl xabar iqtibosi');
   let x = await c9('y9.react', { stok: U2.stok, id, e: '👏' });
-  ok(x.list.find(v => v.id === id).rx?.[0].join() === '👏,1,1', 'chat: reaksiya qo‘shildi ' + JSON.stringify(x.list.find(v => v.id === id).rx));
+  ok(
+    x.list.find(v => v.id === id).rx?.[0].join() === '👏,1,1',
+    'chat: reaksiya qo‘shildi ' + JSON.stringify(x.list.find(v => v.id === id).rx),
+  );
   ok((await c9('y9.react', { stok: U2.stok, id, e: '<b>' })).err === 'room', 'chat: begona reaksiya yo‘q');
   x = await c9('y9.react', { stok: U2.stok, id, e: '👏' });
   ok(!x.list.find(v => v.id === id).rx, 'chat: qayta bosilsa olib tashlanadi');
   const rooms = (await c9('y9.rooms', { stok: U.stok })).rooms,
     gen = rooms.find(r => r.room === '');
   ok(gen?.unread >= 1 && gen.last.t === 'Va alaykum', 'chat: o‘qilmagan va oxirgi xabar ' + JSON.stringify(gen));
-  const seen = (await c9('y9.rooms', { stok: U.stok, seen: { all: Date.now() + 1000 } })).rooms.find(r => r.room === '');
+  const seen = (await c9('y9.rooms', { stok: U.stok, seen: { all: Date.now() + 1000 } })).rooms.find(
+    r => r.room === '',
+  );
   ok(seen.unread === 0, 'chat: ko‘rilgandan keyin o‘qilmagan yo‘q');
   await new Promise(z => setTimeout(z, 10100));
   const st = await c9('y9.say', { stok: U2.stok, stk: 'salom' });
   ok(st.list.at(-1).stk === 'salom' && st.list.at(-1).t === '', 'chat: stiker');
   ok((await c9('y9.say', { stok: U2.stok, stk: '../x' })).err === 'short', 'chat: noma’lum stiker yo‘q');
-  ok((await c9('y9.say', { stok: U2.stok, img: 'data:image/jpeg;base64,/9j/4AAQ' })).err === 'room', 'chat: umumiy xonaga rasm yo‘q');
+  ok(
+    (await c9('y9.say', { stok: U2.stok, img: 'data:image/jpeg;base64,/9j/4AAQ' })).err === 'room',
+    'chat: umumiy xonaga rasm yo‘q',
+  );
   const { quietHour, mentions } = await import('../src/y9.mjs');
-  const L = [{ n: 'Vali A.', u: '9101' }, { n: 'Sami B.', u: '9102' }];
+  const L = [
+    { n: 'Vali A.', u: '9101' },
+    { n: 'Sami B.', u: '9102' },
+  ];
   ok(mentions(L, 'Salom @Sami, qalaysan').uids.join() === '9102', '@eslatma: tanilgan ism');
   ok(!mentions(L, '@Samiya va @begona_user').uids.length, '@eslatma: boshqa so‘z emas');
   await new Promise(z => setTimeout(z, 10100));
-  ok((await c9('y9.say', { stok: U2.stok, t: 'yozing @begona_user ga' })).err === 'link', 'chat: noma’lum @nom — havola');
+  ok(
+    (await c9('y9.say', { stok: U2.stok, t: 'yozing @begona_user ga' })).err === 'link',
+    'chat: noma’lum @nom — havola',
+  );
   const first = (await c9('y9.chat', { stok: U2.stok })).list.at(-1).n.split(' ')[0];
   const at = await c9('y9.say', { stok: U2.stok, t: 'Zo‘r @' + first });
   ok(at.ok, 'chat: @eslatma o‘tadi ' + first + ' ' + JSON.stringify(at).slice(0, 80));
-  ok(quietHour(Date.UTC(2026, 10, 28, 19)) && !quietHour(Date.UTC(2026, 10, 28, 7)), 'chat: sokin soatlar 23–08 (Toshkent)');
+  ok(
+    quietHour(Date.UTC(2026, 10, 28, 19)) && !quietHour(Date.UTC(2026, 10, 28, 7)),
+    'chat: sokin soatlar 23–08 (Toshkent)',
+  );
 }
 await a9('chat.del', { id: m.list[0].id, ban: '1' });
 ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: bloklandi');
