@@ -43,7 +43,7 @@ import { memByTg } from './mem.mjs';
 import { getQZ } from './learn.mjs';
 import { seenOrder, seenAdd } from './gameq.mjs';
 import { ARENAS, ARENA, arenaOfGr, arenaOfW } from './arena.mjs'; // v30: Duel va Musobaqa arena fanlarida ham (o'z banki, 4 variantli savollar)
-import { contestCoins, ctNew, CT_MINSC, noCoinAct } from './v33.mjs'; // musobaqa sovrini — tanga (18.10 dan faqat tanga)
+import { contestCoins, ctNew, CT_MINSC, noCoinAct, coinSpend, giveCoins, coinLog, coinBanned } from './v33.mjs'; // musobaqa sovrini — tanga (18.10 dan faqat tanga)
 
 const byId = new Map(QZ.map(q => [q.id, q]));
 // Eski (o'chirilgan/qayta raqamlangan) id — QZ[0] emas, id bo'yicha barqaror boshqa savol (duel ikkala tomonga bir xil)
@@ -688,11 +688,19 @@ export const PUBLIC_HUB = {
     const id = 'D' + rnd(7),
       qs = pickSet([], 10, id, A).map(q => q.id),
       link = 'https://t.me/' + botName(S.env || {}) + '?startapp=duel_' + id;
+    // 28.11 (egasi 20-poll): tanga stavkasi — chegarasiz; garov yaratishda yechiladi, g'olib 2× (platforma 10%) oladi
+    const stake = Math.max(0, Math.floor(Number(b.stake) || 0));
+    if (stake) {
+      if (await coinBanned(S, w.pk)) return { err: 'ban' };
+      if (!(await coinSpend(S, w.pk, stake)).ok) return { err: 'coins', need: stake };
+      await S.set('dsk_' + id, stake);
+      await coinLog(S, 'stavka', w.pk, stake, '', id);
+    }
     await S.db
       .prepare("INSERT INTO duel (id, a, an, qids, st, ts) VALUES (?, ?, ?, ?, 'wait', ?)")
       .bind(id, w.pk, w.name, JSON.stringify(qs), now())
       .run();
-    if (!to) return { ok: 1, id, link };
+    if (!to) return { ok: 1, id, link, ...(stake ? { stake } : {}) };
     await S.set('dto_' + id, to);
     const u = await S.db.prepare('SELECT tg, lang FROM tgu WHERE pk = ? AND blocked = 0').bind(to).first();
     const { capTakeTg } = await import('./xabarcap.mjs');
@@ -741,11 +749,20 @@ export const PUBLIC_HUB = {
         ids.length === 10 && ids.every(id => byId.has(id) || ARQ.has(id))
           ? d.qids
           : JSON.stringify(pickSet([], 10, d.id + 'r', DA).map(q => q.id));
+    const stake = Number(await S.get('dsk_' + d.id)) || 0;
+    if (stake) {
+      if (await coinBanned(S, w.pk)) return { err: 'ban' };
+      if (!(await coinSpend(S, w.pk, stake)).ok) return { err: 'coins', need: stake, stake };
+    }
     const r = await S.db
       .prepare("UPDATE duel SET b = ?, bn = ?, st = 'run', t0 = ?, qids = ? WHERE id = ? AND b IS NULL")
       .bind(w.pk, w.name, now() + 5000, qids, d.id)
       .run();
-    if (!r.meta.changes) return { err: 'busy' };
+    if (!r.meta.changes) {
+      if (stake) await giveCoins(S, w.pk, stake);
+      return { err: 'busy' };
+    }
+    if (stake) await coinLog(S, 'stavka', w.pk, stake, d.a, d.id);
     // 28.11 (egasi 20-poll): havola orqali duelga kirgan har yangi odam uchun chaqiruvchiga tanga (kuniga 10 tagacha kishi)
     if (!(await S.get('dji_' + d.a + '_' + w.pk))) {
       await S.set('dji_' + d.a + '_' + w.pk, now());
@@ -783,6 +800,8 @@ export const PUBLIC_HUB = {
       per: DUEL_PER,
       n: 10,
     };
+    const stk = Number(await S.get('dsk_' + d.id)) || 0;
+    if (stk) out.stake = stk; // 28.11: tanga stavkasi
     if (d.st === 'run' && now() >= d.t0) {
       const ids = JSON.parse(d.qids),
         r = rng(d.id);
@@ -824,7 +843,10 @@ export const PUBLIC_HUB = {
       .prepare("UPDATE duel SET st = 'cancel' WHERE id = ? AND a = ? AND st = 'wait' AND b IS NULL")
       .bind(String(b.id || ''), w.pk)
       .run();
-    return r.meta.changes ? { ok: 1 } : { err: 'state' };
+    if (!r.meta.changes) return { err: 'state' };
+    const stake = Number(await S.get('dsk_' + String(b.id || ''))) || 0;
+    if (stake) await giveCoins(S, w.pk, stake);
+    return { ok: 1 };
   },
   async 'duel.mine'(S, b) {
     const w = await auth(S, b);
@@ -914,6 +936,18 @@ async function duelEnd(S, d, ap, bp, out) {
   await addAct(S, d.a, ap.length, out.res.a);
   if (d.b) await addAct(S, d.b, bp.length, out.res.b);
   const wpk = out.res.win === 'a' ? d.a : out.res.win === 'b' ? d.b : null;
+  const stake = Number(await S.get('dsk_' + d.id)) || 0;
+  if (stake && d.b) {
+    if (wpk) {
+      const prize = Math.floor(stake * 2 * 0.9);
+      await giveCoins(S, wpk, prize);
+      await coinLog(S, 'yutuq', wpk, prize, wpk === d.a ? d.b : d.a, d.id);
+      out.prize = prize;
+    } else {
+      await giveCoins(S, d.a, stake);
+      await giveCoins(S, d.b, stake);
+    }
+  }
   if (wpk) {
     const u = await S.db.prepare('SELECT tg, lang FROM tgu WHERE pk = ?').bind(wpk).first();
     await award(S, wpk, ['duel'], u);

@@ -95,7 +95,7 @@ export const SHOP = [
   // 13.10 (qaror 89): «Huquq bilimdoni» nishoni sotuvdan olindi; 12.11 (qaror 27): nishonlar sotilmaydi, mehnat bilan olinadi (engage.mjs BADGES, me.stats)
   // 12.11 (qaror 26): «DOYSE sertifikati» (6000 tanga) sotuvdan olindi — sertifikat Akademiya kursi yakunida beriladi (akprog.mjs); sotib olganlarga shop.cert ishlayveradi
 ];
-const SHOP_BY = new Map(SHOP.map(x => [x.id, x]));
+export const SHOP_BY = new Map(SHOP.map(x => [x.id, x]));
 export const SLOTS = ['fr', 'th', 'nc', 'un', 'dk', 'gb']; // taqiladigan joylar
 // 28.11 (egasi 20-poll): aksiyalar — bayram oynasi, kunlik chegirma (-30%, kuniga bitta bezak), imtihon mavsumi (yanvar, iyun)
 const md = t => dayTK(t).slice(5);
@@ -300,6 +300,31 @@ async function annPush(S, w, it) {
   await kvUpdate(S, 'tg_ann', [], L =>
     [{ n: String(w.name || '').trim().split(/\s+/).slice(0, 2).join(' '), id: it.id, it: it.n, r: it.r, ts: now() }, ...L].slice(0, 30),
   );
+}
+// 28.11 (egasi 20-poll, stavka/bozor xavfi qabul qilingan): tanga harakatlari jurnali va bloklash.
+// cjl — oxirgi 1000 yozuv {t, k, pk, n, to, x}; cban — {pk: 1} stavka, bozor va sovg'adan bloklangan.
+export async function coinLog(S, k, pk, n, to = '', x = '') {
+  await kvUpdate(S, 'cjl', [], L => [{ t: now(), k, pk, n, ...(to ? { to } : {}), ...(x ? { x } : {}) }, ...L].slice(0, 1000));
+}
+export const coinBanned = async (S, pk) => !!((await S.get('cban')) || {})[pk];
+// kosmetikani egasidan olish (bozorga qo'yish) / berish (sotib olgan)
+export async function ownTake(S, pk, id) {
+  const k = await wkOf(S, pk),
+    sl = SHOP_BY.get(id)?.cos;
+  const r = await S.db
+    .prepare(
+      `UPDATE kv SET v = json_remove(${sl && SLOTS.includes(sl) ? `CASE WHEN json_extract(v, '$.${sl}') = ? THEN json_set(v, '$.${sl}', '') ELSE v END` : 'v'}, '$.own.${id}') WHERE k = ? AND json_extract(v, '$.own.${id}') IS NOT NULL`,
+    )
+    .bind(...(sl && SLOTS.includes(sl) ? [id] : []), k)
+    .run();
+  S.cache.delete(k);
+  return r.meta.changes > 0;
+}
+export async function ownGive(S, pk, id) {
+  if (isKo(pk)) return false;
+  const ok = (await scoreOf(S, pk)).ok;
+  await walletEnsure(S, pk, ok);
+  return wAtomic(S, pk, [['$.own.' + id, '1']], `json_extract(v, '$.own.${id}') IS NULL`);
 }
 // 28.11 (egasi 20-poll): mavsum poygasi — topilgan + sarflangan (ishlatilgan) tanga; boylar — balans; kolleksiya — bezaklar darajasi bo'yicha
 export async function coinStat(S, pk) {

@@ -139,6 +139,23 @@ ok(
   'top: kirmagan — me yo‘q, ichki maydonlar chiqmaydi',
 );
 
+// 28.11: tanga stavkasi — garov, bekor qilsa qaytadi, g'olib 2× (−10%)
+{
+  const { giveCoins, coinBal } = await import('../src/v33.mjs');
+  await giveCoins(mkS(), A.pk, 1000);
+  await giveCoins(mkS(), B.pk, 1000);
+  const a0 = await coinBal(mkS(), A.pk), b0 = await coinBal(mkS(), B.pk);
+  let s = await call('duel.new', { stok: A.stok, stake: 300 });
+  ok(s.ok && s.stake === 300 && (await coinBal(mkS(), A.pk)) === a0 - 300, 'stavka: garov yechildi', s);
+  ok((await call('duel.cancel', { stok: A.stok, id: s.id })).ok && (await coinBal(mkS(), A.pk)) === a0, 'stavka: bekor — qaytdi');
+  ok((await call('duel.new', { stok: A.stok, stake: 999999 })).err === 'coins', 'stavka: tanga yetmasa — yo‘q');
+  s = await call('duel.new', { stok: A.stok, stake: 300 });
+  ok((await call('duel.join', { stok: B.stok, id: s.id })).ok && (await coinBal(mkS(), B.pk)) === b0 - 300, 'stavka: raqib ham qo‘ydi');
+  const ap = Array.from({ length: 10 }, (_, i) => ({ ok: i < 7, t: 1000 })), bp = Array.from({ length: 10 }, (_, i) => ({ ok: i < 3, t: 1000 }));
+  D.prepare('UPDATE duel SET ap = ?, bp = ?, t0 = ? WHERE id = ?').run(JSON.stringify(ap), JSON.stringify(bp), T - 3600e3, s.id);
+  const st = await call('duel.state', { stok: A.stok, id: s.id });
+  ok(st.st === 'end' && st.prize === 540 && (await coinBal(mkS(), A.pk)) === a0 - 300 + 540 + 7, 'stavka: g‘olib 540 oldi (+7 to‘g‘ri javob)', { p: st.prize, bal: await coinBal(mkS(), A.pk), a0 });
+}
 if (bad.length) {
   console.error('XATO:\n ✗ ' + bad.join('\n ✗ '));
   process.exit(1);
