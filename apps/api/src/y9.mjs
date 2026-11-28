@@ -6,7 +6,7 @@
 import { whoAuth, paymeSiteOrder, COIN_PACKS } from './premium.mjs';
 import { shortName, PERM_GRS, friendPk } from './mini6.mjs';
 import { rl } from './sayt4.mjs';
-import { coinSpend, giveCoins, coinBal, coinEarned } from './v33.mjs';
+import { coinSpend, giveCoins, coinBal, coinEarned, looks } from './v33.mjs';
 import { tgOf, walletEnsure } from './hamyon.mjs';
 import { scoreOf } from './engage.mjs';
 import { isAdminTg } from './auth.mjs';
@@ -140,6 +140,7 @@ async function chatView(S, w, key = 'y9chat') {
         n: m.n,
         t: m.t,
         me: m.u === w.uid ? 1 : 0,
+        ...(m.lk ? { lk: m.lk } : {}),
       })),
   };
 }
@@ -242,6 +243,10 @@ export const PUBLIC_Y9 = {
     return { ok: 1, sent: net, coin: sp.coin, to: shortName(to.name).name };
   },
 
+  // 28.11 (egasi 20-poll): noyob va undan yuqori xaridlar — ilovadagi «Yangi afsonalar»
+  async 'y9.ann'(S, b) {
+    return { ok: 1, list: ((await S.get('tg_ann')) || []).slice(0, 20) };
+  },
   async 'y9.chat'(S, b) {
     const w = await me(S, b);
     if (!w) return { err: 'auth' };
@@ -256,12 +261,13 @@ export const PUBLIC_Y9 = {
     if (t.length < 1) return fail('short');
     const bad = chatBad(t);
     if (bad) return fail(bad);
-    const key = await roomKey(S, w, b.room);
+    const key = await roomKey(S, w, b.room),
+      lk = (await looks(S, [w.pk])).get(w.pk); // 28.11: xabar egasining bezagi (yozilgan paytdagi)
     if (!key) return fail('room');
     if (!(await rl(S, 'y9say:' + w.uid, 1, 10)) || !(await rl(S, 'y9sayd:' + w.uid, 30, 86400))) return fail('slow');
     // shortcut: har xonada bitta kalitda oxirgi 100 xabar; chat gavjumlashsa — alohida jadval yoki Durable Object
     await kvUpdate(S, key, [], L =>
-      [...L, { id: rnd(8), u: w.uid, n: shortName(w.name).name, t, ts: now(), r: [] }].slice(-100),
+      [...L, { id: rnd(8), u: w.uid, n: shortName(w.name).name, t, ts: now(), r: [], ...(lk ? { lk } : {}) }].slice(-100),
     );
     return chatView(S, w, key);
   },

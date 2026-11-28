@@ -283,6 +283,21 @@ ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: blokl
   ok((await PUBLIC_MODES['blitz.done'](mkS(), { stok: V.stok, sid: 'S1', ans: [0, 1, 2, 3] })).err === 'nosess', 'tanga: blits sessiyasi bir martalik');
   put('bzs_' + V.pk, { id: 'S2', cs: [0, 1, 2, 3], ts: Date.now() - 1000 });
   ok((await PUBLIC_MODES['blitz.done'](mkS(), { stok: V.stok, sid: 'S2', ans: [0, 1, 2, 3] })).right === 0, 'tanga: juda tez javob hisobga olinmaydi');
+  // katalog: 4 daraja, afsonaviy soni cheklangan, yutuq bezagi sotilmaydi, taqilgani chatda ko'rinadi
+  const { giveCoins: gc } = await import('../src/v33.mjs');
+  await gc(mkS(), V.pk, 20000);
+  const cv = (a, b) => PUBLIC_V33[a](mkS(), { stok: V.stok, ...b });
+  ok((await cv('shop.buy', { id: 'un_100kun' })).err === 'ach', 'katalog: yutuq bezagi sotilmaydi');
+  put('shl_dk_toj', 20);
+  ok((await cv('shop.buy', { id: 'dk_toj' })).err === 'sold', 'katalog: afsonaviy tugadi');
+  ok((await cv('shop.buy', { id: 'nc_tilla' })).ok, 'katalog: tilla ism olindi');
+  ok((await cv('shop.equip', { nc: 'nc_tilla' })).nc === 'nc_tilla', 'katalog: taqildi');
+  ok((await cv('shop.equip', { un: 'un_sudya' })).err === 'item', 'katalog: olinmaganini taqib bo‘lmaydi');
+  const hm = await cv('v33.home', {});
+  ok(hm.nc === 'nc_tilla' && hm.shop.find(x => x.id === 'fr_olmos').left === 100 && hm.shop.find(x => x.id === 'fr_olmos').r === 'a', 'katalog: home da daraja va qoldiq');
+  const ch = await PUBLIC_Y9['y9.say'](mkS(), { stok: V.stok, t: 'Salom, sudyalar' });
+  ok(ch.ok && ch.list.at(-1).lk?.nc === 'nc_tilla', 'katalog: chatda bezak ko‘rinadi');
+  ok((await PUBLIC_Y9['y9.ann'](mkS(), {})).list[0].id === 'nc_tilla', 'katalog: epik xarid afsonalar lentasida');
 }
 
 // --- 26.11: vazifalar va Mavsum yo'li ---

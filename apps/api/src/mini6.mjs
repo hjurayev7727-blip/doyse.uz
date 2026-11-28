@@ -28,7 +28,7 @@ import { addAct, scoreOf, topWeek, weekStart, msgOf, STREAK_N, HOUR, DAY } from 
 import { capTakeTg } from './xabarcap.mjs';
 import { enqueue } from './outbox.mjs';
 import { ltBump } from './learn.mjs';
-import { xkRecord, coinSpend, giveCoins, pairStreak, Q6, XK6 } from './v33.mjs';
+import { xkRecord, coinSpend, giveCoins, pairStreak, Q6, XK6, looks } from './v33.mjs';
 import { contestId, contestWin, ctFanSuf, duelQs, DUEL_PER } from './center.mjs';
 import { tgOf, wkOf } from './hamyon.mjs';
 import { groupCfg } from './group.mjs';
@@ -710,7 +710,7 @@ export const PUBLIC_M6 = {
       .sort((a, c) => Math.abs(a.xp - xp) - Math.abs(c.xp - xp))
       .slice(0, 3);
     const c = cand[Math.floor(Math.random() * cand.length)],
-      opp = c ? { name: c.name, ini: c.ini, xp: c.xp, ok: c.ok } : botOpp(xp);
+      opp = c ? { name: c.name, ini: c.ini, xp: c.xp, ok: c.ok, ...(c.lk ? { lk: c.lk } : {}) } : botOpp(xp);
     const id = 'R' + rnd(8),
       qs = sert ? await sertQs(S, rng(id), { n: 10 }) : duelQs(id, A);
     if (qs.length < 5) return { err: 'kam' };
@@ -748,7 +748,7 @@ export const PUBLIC_M6 = {
       if (r && (await giveCoins(S, w.pk, DUEL6.win))) coin = DUEL6.win;
     }
     const sn = shortName(w.name); // havza: tirik odam natijasi (raqiblar uchun) — 16.11: atomar (parallel yakunlar bir-birini o'chirmaydi)
-    await poolPut(S, 'm6dp_' + s.fan, { pk: w.pk, name: sn.name, ini: sn.ini, xp: s.xp, ok, ts: t });
+    await poolPut(S, 'm6dp_' + s.fan, { pk: w.pk, name: sn.name, ini: sn.ini, xp: s.xp, ok, ts: t, lk: (await looks(S, [w.pk])).get(w.pk) });
     return { ok: 1, win, coin, me: ok, opp: s.opp.ok };
   },
 
@@ -792,10 +792,17 @@ export const PUBLIC_M6 = {
         .concat({ place, name: w.name, xp: 0, me: 1 });
       toTop50 = list.length >= 50 ? 2 * (list[49].p + 1) : 2;
     }
+    // 28.11 (egasi 20-poll): taqilgan bezaklar reytingda ko'rinadi (lk: fr ramka · nc ism rangi · un unvon · dk Doysecha kiyimi)
+    const L = await looks(S, [...list.slice(0, 3), ...list.slice(Math.max(0, i - 2), i + 2)].map(x => x.pk));
+    const lk = pk => (L.get(pk) ? { lk: L.get(pk) } : {});
+    near.forEach(n => {
+      const x = list[n.place - 1];
+      if (x) Object.assign(n, lk(x.pk));
+    });
     return {
       ok: 1,
       week: weekStart(),
-      top3: list.slice(0, 3).map(x => ({ name: x.name, xp: xp(x) })),
+      top3: list.slice(0, 3).map(x => ({ name: x.name, xp: xp(x), ...lk(x.pk) })),
       near,
       place,
       toTop50,
