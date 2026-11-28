@@ -33,6 +33,8 @@ fi
 case "$F" in *.gz) U="$(mktemp "${TMPDIR:-/tmp}/sinov-d1.XXXXXX")"; gunzip -c "$F" > "$U"; F2="$U" ;; *) F2="$F"; U="" ;; esac
 grep -q '^CREATE TABLE kv ' "$F2" || { echo "❌ Zaxira fayli kutilgan shaklda emas ($F) — to'xtatildi."; [ -n "$U" ] && rm -f "$U"; exit 1; }
 echo "Manba: $F"
+# 28.11: 26.11 birlashtirishdan keyin aylana FK (payments ↔ group_requests) — D1 importi FK ni darhol tekshiradi, eksport tartibi «no such table» beradi
+O="$(mktemp "${TMPDIR:-/tmp}/sinov-tartib.XXXXXX")"; python3 "$ROOT/scripts/sql-tartib.py" "$F2" "$O"; [ -n "$U" ] && rm -f "$U"; F2="$O"; U="$O"
 
 # --- sinov bazasini tozalash (faqat doyse-sinov) va import ---
 L="$(mktemp "${TMPDIR:-/tmp}/sinov-drop.XXXXXX")"
