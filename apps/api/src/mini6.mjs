@@ -354,6 +354,7 @@ async function friends(S, w) {
       name: name ? shortName(name).name : 'Talaba',
       ini: iniOf(name),
       streak: f.pair ? f.ps : streakFrom(D.get(pk) || new Map()),
+      today: D.get(pk)?.has(dayTK()) ? 1 : 0,
       xp: 2 * (X.get(pk) || 0),
       ...(f.pair ? { pair: 1 } : {}),
     });

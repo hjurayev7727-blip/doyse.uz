@@ -1319,9 +1319,8 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 
 /* 28.11: chat ovozi */
 #m6 .chau{display:block;width:220px;max-width:100%;height:40px}
-#m6 .chf{flex-wrap:wrap}
-#m6 .chf textarea.in{flex:1 1 100%;order:-1;width:100%}
-#m6 .chf .chs{margin-left:auto}
+#m6 .chx{display:flex;gap:8px;padding:6px 0 0}
+#m6 .chx[hidden]{display:none}
 
 /* 28.11: Sahna bahosi */
 #m6 .shr5{display:flex;gap:4px}
@@ -1338,3 +1337,22 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 /* 28.11: Liga ekrani */
 #m6 .k-lg{grid-template-columns:repeat(3,minmax(0,1fr))}
 #m6 .k-up{padding:8px 12px;color:var(--k-grn-d,var(--k-grn));font-weight:800;font-size:.75rem}
+
+/* 28.11: namuna — chat qatori va filtr, kafolat bloki, to'lov usullari */
+#m6 .k-frrow{display:flex;gap:10px;overflow-x:auto;padding:0 0 10px}
+#m6 .k-frrow button{flex:0 0 60px;display:flex;flex-direction:column;align-items:center;gap:4px;border:0;background:none;color:var(--k-ink);font:inherit;font-size:.75rem;cursor:pointer;min-height:76px}
+#m6 .k-frrow .a2{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--k-chip);font-weight:800;position:relative}
+#m6 .k-frrow .a2.on::after{content:"";position:absolute;right:2px;bottom:2px;width:12px;height:12px;border-radius:50%;background:var(--k-grn);border:2px solid var(--k-card)}
+#m6 .k-chf{display:flex;gap:8px;margin:8px 0}
+#m6 .k-chf button{min-height:44px;padding:0 14px;border:0;border-radius:99px;background:var(--k-chip);color:var(--k-ink);font:inherit;font-weight:800;font-size:.875rem;cursor:pointer}
+#m6 .k-chf button[aria-pressed=true]{background:var(--k-ink);color:var(--k-card)}
+#m6 .k-live{width:100%;border:0;font:inherit;color:var(--k-ink);text-align:left;cursor:pointer;margin-bottom:10px}
+#m6 .k-mon{grid-template-columns:repeat(2,minmax(0,1fr))}
+#m6 .k-kaf{display:flex;flex-direction:column;gap:4px;width:100%;padding:12px;border:1.5px solid var(--k-grn);border-radius:16px;background:none;color:var(--k-ink);font:inherit;text-align:left;cursor:pointer}
+#m6 .sxway{display:flex;flex-direction:column;gap:8px}
+#m6 .sxway button{display:flex;align-items:center;gap:10px;min-height:60px;padding:10px 14px;border:1.5px solid var(--k-edge);border-radius:16px;background:var(--k-card);color:var(--k-ink);font:inherit;text-align:left;cursor:pointer}
+#m6 .sxway button span{flex:1;display:flex;flex-direction:column}
+#m6 .sxway button small{font-size:.75rem;opacity:.75}
+#m6 .sxway i{width:18px;height:18px;border-radius:50%;border:2px solid var(--k-edge)}
+#m6 .sxway [aria-checked=true]{border-color:var(--k-ink)}
+#m6 .sxway [aria-checked=true] i{background:var(--k-ink);border-color:var(--k-ink)}

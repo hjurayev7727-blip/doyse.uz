@@ -203,7 +203,7 @@ function wsOpen(t){if(!t||WS||typeof WebSocket!=='function'||!q$('#y9cl'))return
 A.y9chat=e=>{const d=(e&&e.dataset)||{};chatStop();CR=d.room||'';CL=[];RP=null;SEL='';
  open(E(d.t||'Umumiy chat'),'<div class="chat"><div class="chon" id="y9on" hidden></div><div class="chpin" id="y9pin" hidden></div><div class="chl" id="y9cl" aria-live="polite"><div class="skel" aria-hidden="true"></div></div><div class="chty" id="y9ty" hidden>yozmoqda…</div><div class="chrp" id="y9rpb" hidden></div>'+
   '<div class="chsp" id="y9stk" hidden>'+Object.keys(STK).map(k=>'<button type="button" data-a="y9st" data-k="'+k+'" aria-label="Stiker"><img src="'+STK[k]+'" alt=""></button>').join('')+'</div>'+
-  '<div class="chf">'+(CR.startsWith('f:')?'<label class="chic" aria-label="Rasm yuborish">📎<input type="file" accept="image/*" id="y9img" hidden></label>'+(typeof MediaRecorder==='function'?'<button type="button" class="chic" data-a="y9mic" id="y9mic" aria-label="Ovozli xabar yozish">🎤</button>':'')+'<button type="button" class="chic" data-a="y9duel" aria-label="Duelga chaqirish">⚔️</button>':'')+'<button type="button" class="chic" data-a="y9stt" aria-label="Stikerlar">🙂</button><textarea class="in" id="y9ct" rows="1" maxlength="300" placeholder="Xabar" aria-label="Xabar"></textarea><button type="button" class="chs" data-a="y9say" aria-label="Yuborish">➤</button></div></div>');
+  '<div class="chx" id="y9more" hidden>'+(CR.startsWith('f:')?'<label class="chic" aria-label="Rasm yuborish">📎<input type="file" accept="image/*" id="y9img" hidden></label>'+(typeof MediaRecorder==='function'?'<button type="button" class="chic" data-a="y9mic" id="y9mic" aria-label="Ovozli xabar yozish">🎤</button>':'')+'<button type="button" class="chic" data-a="y9duel" aria-label="Duelga chaqirish">⚔️</button>':'')+'<button type="button" class="chic" data-a="y9stt" aria-label="Stikerlar">🙂</button></div><div class="chf"><button type="button" class="chic" data-a="y9plus" aria-label="Rasm, ovoz, stiker" aria-expanded="false">＋</button><textarea class="in" id="y9ct" rows="1" maxlength="300" placeholder="Xabar" aria-label="Xabar"></textarea><button type="button" class="chs" data-a="y9say" aria-label="Yuborish">➤</button></div></div>');
  const cl=q$('#y9cl');if(cl&&cl.addEventListener)cl.addEventListener('keydown',ev=>{if((ev.key==='Enter'||ev.key===' ')&&ev.target.classList.contains('chb')){ev.preventDefault();ev.target.click()}});
  const f=q$('#y9img');if(f&&f.addEventListener)f.addEventListener('change',()=>sendImg(f));
  const t=q$('#y9ct');if(t&&t.addEventListener){t.addEventListener('input',()=>{if(WS&&WS.readyState===1&&Date.now()-tyS>2500){tyS=Date.now();WS.send('typing')}});t.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&!ev.shiftKey){ev.preventDefault();A.y9say(ev)}})}
@@ -214,6 +214,7 @@ const rpDraw=()=>{const h=q$('#y9rpb');if(!h)return;h.hidden=!RP;h.innerHTML=RP?
 let sending=false;
 A.y9say=async()=>{const t=q$('#y9ct');if(sending||!t||!t.value.trim())return;sending=true;const v=t.value,rp=RP;
  try{if(await chatDo('y9.say',Object.assign({t:v},rp?{rp:rp.id}:{}))){if(t.value===v)t.value='';RP=null;rpDraw();paint(true);markSeen()}}finally{sending=false}};
+A.y9plus=e=>{const h=q$('#y9more');if(!h)return;h.hidden=!h.hidden;e&&e.setAttribute&&e.setAttribute('aria-expanded',String(!h.hidden))};
 A.y9stt=()=>{const h=q$('#y9stk');if(h)h.hidden=!h.hidden};
 A.y9st=async e=>{A.y9stt();if(await chatDo('y9.say',{stk:e.dataset.k})){paint(true);markSeen()}};
 // rasm: ≤ 1280 px JPEG, faqat shaxsiy chat (server ham tekshiradi)
@@ -265,11 +266,23 @@ A.shrec=e=>{const title=((q$('#k-sht')||{}).value||'').trim();if(!REC&&title.len
 // suhbatlar ro'yxati (Chat tabi) va o'qilmaganlar belgisi
 const unread=()=>(RM||[]).reduce((a,x)=>a+x.unread,0);
 function badge(){W.m6unread=unread();const R=K.R&&K.R();if(!R||!R.querySelectorAll)return;R.querySelectorAll('[data-unread]').forEach(e=>{const n=W.m6unread;e.textContent=n>99?'99+':n;e.hidden=!n})}
+// namuna: qidiruv va Hammasi / Jamoalar / Shaxsiy filtri
+let RF='all',RQ_='';
+const inF=x=>(RF==='all'||(RF==='dm'?x.room.startsWith('f:'):!x.room.startsWith('f:')&&x.room!==''))&&(!RQ_||String(x.title).toLowerCase().includes(RQ_));
 function roomsHtml(){if(!RM)return '<div class="skel" aria-hidden="true"></div>';
- return '<div class="n-grp n-chats">'+RM.map(x=>{const g=x.room==='g',f=x.room.startsWith('f:');
+ const L=RM.filter(inF);
+ return '<div class="k-chf">'+[['all','Hammasi'],['team','Jamoalar'],['dm','Shaxsiy']].map(x=>'<button type="button" data-a="y9flt" data-f="'+x[0]+'" aria-pressed="'+(RF===x[0])+'">'+x[1]+'</button>').join('')+'</div>'+(!L.length?'<div class="cd"><span class="sm">Bu bo‘limda suhbat yo‘q.</span></div>':'')+'<div class="n-grp n-chats">'+L.map(x=>{const g=x.room==='g',f=x.room.startsWith('f:');
   return '<button type="button" class="n-cell" data-a="y9chat" data-room="'+E(x.room)+'" data-t="'+E(x.title)+'"><span class="cav '+(f?'r':g?'k':'y')+'">'+(x.room?ini1(x.title):'d')+'</span><span class="tx"><b>'+E(x.title)+'</b><small>'+(x.last?E(x.last.n)+': '+E(x.last.t):'Hali xabar yo‘q')+'</small></span><span class="chmeta"><small>'+(x.last?hm(x.last.ts):'')+'</small>'+(x.unread?'<em>'+(x.unread>99?'99+':x.unread)+'</em>':'')+'</span></button>'}).join('')+'</div>'}
 W.m6yRoomsLoad=async force=>{if(!force&&Date.now()-rmT<20e3)return;rmT=Date.now();const r=await call('y9.rooms',{seen:seen()},12000);if(!r||!r.ok)return;RM=r.rooms;const R=K.R&&K.R(),h=R&&R.querySelector('.k-rooms');if(h)h.innerHTML=roomsHtml();badge()};
-W.m6yRooms=()=>{W.m6yRoomsLoad();return '<div class="k-rooms">'+roomsHtml()+'</div>'};
+const roomsPaint=()=>{const R=K.R&&K.R(),h=R&&R.querySelector('.k-rooms');if(h)h.innerHTML=roomsHtml()};
+A.y9flt=e=>{RF=e.dataset.f;roomsPaint()};
+W.m6yRooms=()=>{W.m6yRoomsLoad();setTimeout(()=>{const q=K.R().querySelector('#k-chq');if(q&&!q.dataset.on){q.dataset.on=1;q.addEventListener('input',()=>{RQ_=q.value.trim().toLowerCase();roomsPaint()})}},0);
+ return '<input class="in" id="k-chq" type="search" placeholder="Qidirish" aria-label="Suhbat qidirish" value="'+E(RQ_)+'"><div class="k-rooms">'+roomsHtml()+'</div>'};
+// namuna: yaqin 24 soatdagi ustoz efiri tepada
+let LS_=null,lsT=0;
+const liveIn=()=>{const e=LS_&&LS_.find(x=>x.ts<Date.now()+864e5);return e?'<button type="button" class="cd row k-live" data-a="y9sh"><div class="tx"><b>Jonli sahna · '+E(e.title)+'</b><span class="sm">'+new Date(e.ts).toLocaleString('ru-RU',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+' · '+(+e.n)+' kishi</span></div><span class="btn yl sm2">Kirish</span></button>':''};
+async function liveLoad(){if(Date.now()-lsT<60e3)return;lsT=Date.now();const r=await call('sh.home',{},12000);if(r&&r.ok){LS_=r.events;const e=K.R().querySelector('.k-livew');if(e)e.innerHTML=liveIn()}}
+W.m6yLiveSahna=()=>{liveLoad();return '<div class="k-livew">'+liveIn()+'</div>'};
 /* 11. Vazifalar, Mavsum yo'li, OTM maqsadi (mukofot — coin) */
 const bar=(h,n)=>'<div class="bar"><i style="width:'+Math.min(100,Math.round(h*100/Math.max(1,n)))+'%"></i></div>';
 const claim=(id,t,on,got)=>got?note('✓ Olingan'):btn('y10c',t,on?'yl':'wh',' data-id="'+id+'"'+(on?'':' disabled'));
