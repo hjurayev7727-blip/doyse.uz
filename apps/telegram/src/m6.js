@@ -604,6 +604,8 @@ function vProfil(){const H=S.H;if(!H)return skel(4);const eb=NE.home?netE('home'
   GRP.forEach(([g,t])=>{const L=SH.filter(x=>g?x.cos===g:!x.cos||x.cos==='m6');if(!L.length)return;
    h+='<div class="sm n-sg">'+t+'</div><div class="shop">'+L.map(x=>{const o=own.has(x.id),cnt=inv[x.id],sold=x.left===0&&!o;
     return '<button type="button" class="'+(o?'own':'')+(eqd(x)?' eq':'')+(x.r?' r-'+x.r:'')+'" data-a="buy" data-k="'+E(x.id)+'"'+(sold||x.ach&&!o?' aria-disabled="true"':'')+'>'+(x.r?'<em class="rar">'+RAR[x.r]+'</em>':'')+'<span aria-hidden="true">'+(SHI6.has(x.id)?'<img src="r17/d-'+E(x.id)+'.webp" alt="" loading="lazy">':x.ic?E(x.ic):ic('gift'))+'</span><b>'+E(x.n)+'</b><small>'+(eqd(x)?'✓ Taqilgan':o?(x.cos&&x.cos!=='m6'?'Taqish':'✓ Sizda'):x.ach?'Yutuq bilan':sold?'Tugadi':(cnt?'×'+cnt+' · ':'')+(x.was?'<s>'+fmt(x.was)+'</s> ':'')+'🪙 '+fmt(x.p)+(x.left!=null?' · qoldi '+x.left:''))+'</small>'+(x.was?'<em class="n-bon">-30%</em>':x.bay?'<em class="n-bon y">Bayram</em>':'')+'</button>'}).join('')+'</div>'})}
+ // 28.11 (egasi 20-poll): bozor — bezaklarni o'zaro sotish
+ const BZ=S.bz;h+='<div class="h2">Bozor</div>'+(BZ&&BZ.length?'<div class="shop">'+BZ.map(x=>'<button type="button" class="'+(x.r?'r-'+E(x.r):'')+'" data-a="'+(x.me?'bzoff':'bzbuy')+'" data-l="'+E(x.l)+'">'+(x.r?'<em class="rar">'+RAR[x.r]+'</em>':'')+'<span aria-hidden="true">'+E(x.ic||'')+'</span><b>'+E(x.n||'')+'</b><small>'+(x.me?'Sotuvdan olish':fmt(x.p)+' tanga · '+E(x.who))+'</small></button>').join('')+'</div>':'')+'<button type="button" class="btn wh" data-a="bzsell">Bezagimni sotish</button>';
  const until=S.T&&S.T.until||(H.pp&&H.pp.until),days=until?Math.max(0,Math.ceil((until-Date.now())/864e5)):0;
  h+=pro()?'<div class="dk2"><div class="row"><span style="font-size:1.5rem" aria-hidden="true">'+ic('crown')+'</span><div class="tx"><span class="gold" style="font-size:1.25rem;display:block">'+(vip()?'VIP':'Premium')+(until?' · '+days+' kun qoldi':'')+'</span>'+(until?'<span class="sm">'+new Date(until).toLocaleDateString('ru-RU')+' gacha</span>':'')+'</div><button type="button" class="btn yl sm2 au" data-a="pay">'+(vip()?'Uzaytirish':'VIP ga o‘tish')+'</button></div><div class="gl"></div></div>'
   :'<button type="button" class="dk2" data-a="pay"><div class="row"><span style="font-size:1.5rem" aria-hidden="true">'+ic('crown')+'</span><div class="tx"><span class="gold" style="font-size:1.25rem;display:block">DOYSE Premium</span><span class="sm">Cheksiz mashq, '+proN()+' tagacha savol, o‘z darsingiz</span></div><span class="chev" style="color:var(--k-gold1)">›</span></div><div class="gl"></div></button>';
@@ -721,6 +723,7 @@ async function scanned(s){let m=s.match(/startapp=([A-Za-z0-9_-]+)/)||s.match(/^
 let DU=null,DUG=0;
 const DUE={busy:'Bu duel band — boshqa raqib qo‘shilgan.',old:'Duel muddati o‘tgan (24 soat).',cancel:'Duel bekor qilingan.',fan:'Bu duel boshqa fandan — avval o‘sha fanga o‘ting.',none:'Duel topilmadi.',auth:ERRT.auth};
 async function duelJoin(id){if(KOM())return toast(ERRT.ko);const r=await call('duel.join',{id},10000);
+ if(ER(r)==='coins')return sheet(shh('swords','o','Stavka · '+fmt(r.stake||r.need||0)+' tanga','')+'<button type="button" class="btn yl" data-a="coinplus">Tanga olish</button><button type="button" class="btn wh" data-a="close">Yopish</button>');
  if(!r||!r.ok)return sheet(shh('swords','o','Jonli duel','Do‘st bilan 1 ga 1')+'<p style="font-weight:600">'+E(DUE[ER(r)]||errT(r))+'</p><button type="button" class="btn wh" data-a="close">Yopish</button>');
  liveDuel(id)}
 function liveDuel(id){duStop();closeSheet();DU={id,shown:-1,sent:-1,n:0,w:0};D.addEventListener('visibilitychange',duVis);duKick()}
@@ -989,13 +992,20 @@ const A={
  sinov:()=>svSheet(),svgo:e=>busy(e,()=>startSinov(e.dataset.k)),
  diag:()=>sheet(shh('compass','y','Diagnostika',pro()?'cheklovsiz':'1/kun bepul')+'<p style="font-weight:600">Savollar hamma mavzulardan. Natijaga qarab darajangizni va qaysi mavzudan boshlashni aytamiz.</p><button type="button" class="btn yl" data-a="diaggo">▶ Boshlash</button>'),
  diaggo:e=>busy(e,startDiag),
- duel:()=>sheet(shh('swords','o','Duel','10 savol · kim ko‘proq to‘g‘ri topadi')+'<div class="emp" style="padding:6px">'+XDs('hayrat',86)+'<b>Raqib tanlang</b><span class="sm">Tasodifiy raqib — sizga yaqin darajadagi talabaning natijasi. Do‘stni havola bilan ham chaqirish mumkin.</span></div><button type="button" class="btn yl" data-a="duelgo">Tasodifiy raqib</button><button type="button" class="btn wh" data-a="fduel">Do‘stni chaqirish</button>'),
+ duel:()=>{const st=S.stk||0,c=n=>'<button type="button" data-a="stk" data-n="'+n+'" aria-pressed="'+(st===n)+'">'+(n?fmt(n):'Yo‘q')+'</button>';
+  sheet(shh('swords','o','Duel','10 savol')+'<div class="n-stk"><span class="sm">Stavka</span><div>'+[0,50,100,500,1000,5000].map(c).join('')+'</div></div><button type="button" class="btn yl" data-a="duelgo">Tasodifiy raqib</button><button type="button" class="btn wh" data-a="fduel">Do‘stni chaqirish'+(st?' · '+fmt(st)+' tanga':'')+'</button>')},
+ stk:e=>{S.stk=+e.dataset.n||0;A.duel()},
+ bzsell:()=>{const H=S.H||{},own=new Set(H.own||[]),L=(H.shop||[]).filter(x=>own.has(x.id)&&x.cos&&x.cos!=='m6'&&!x.ach);
+  sheet(shh('coin','y','Bezagimni sotish','')+(L.length?L.map(x=>'<div class="n-sell"><b>'+E(x.ic||'')+' '+E(x.n)+'</b><input type="number" inputmode="numeric" min="10" id="k-bz-'+E(x.id)+'" value="'+(x.was||x.p)+'" aria-label="Narx"><button type="button" class="btn yl sm2" data-a="bzput" data-k="'+E(x.id)+'">Sotish</button></div>').join(''):'<span class="sm">Sotish uchun bezak yo‘q</span>'))},
+ bzput:e=>busy(e,async()=>{const k=e.dataset.k,p=+(R.querySelector('#k-bz-'+k)||{}).value||0;const r=await call('bz.put',{id:k,p});if(r&&r.ok){closeSheet();S.bz=null;delete LZ.bz;await refresh();toast('Bozorga qo‘yildi')}else toast(errT(r))}),
+ bzbuy:e=>busy(e,async()=>{const r=await call('bz.buy',{l:e.dataset.l});if(r&&r.ok){S.bz=null;delete LZ.bz;await refresh();toast('Sotib olindi')}else if(ER(r)==='coins')A.coinplus();else toast(ER(r)==='sold'?'Allaqachon sotilgan':ER(r)==='owned'?'Bu sizda bor':errT(r))}),
+ bzoff:e=>busy(e,async()=>{const r=await call('bz.off',{l:e.dataset.l});if(r&&r.ok){S.bz=null;delete LZ.bz;await refresh();toast('Sotuvdan olindi')}else toast(errT(r))}),
  duelgo:e=>busy(e,startDuel),
  duans:e=>duAns(+e.dataset.i,+e.dataset.k),
  ducancel:e=>busy(e,async()=>{const id=DU&&DU.id;duStop();closeOver('ld');if(id){const r=await call('duel.cancel',{id},8000);toast(r&&r.ok?'Duel bekor qilindi':errT(r))}}),
  certpr:e=>certPrint(e.dataset.k),
  duagain:()=>{closeOver('ld');A.duel()},
- fduel:e=>busy(e,async()=>{const r=await call('duel.new',Object.assign({fan:fanId()},e&&e.dataset.f?{to:e.dataset.f}:{}));if(r&&r.link){closeSheet();if(r.sent){toast('Chaqiruv yuborildi, do‘stingiz javobini kutamiz')}else share(r.link,'DOYSE’da duelga chaqiraman! ⚔️');if(r.id)setTimeout(()=>liveDuel(r.id),r.sent?1500:600)}else if(ER(r)==='prem'||ER(r)==='pro'||ER(r)==='premium')paySheet('Do‘st bilan duel — Premium’da');else toast(errT(r))}),
+ fduel:e=>busy(e,async()=>{const r=await call('duel.new',Object.assign({fan:fanId(),stake:S.stk||0},e&&e.dataset.f?{to:e.dataset.f}:{}));if(ER(r)==='coins'){closeSheet();return A.coinplus()}if(r&&r.link){closeSheet();if(r.sent){toast('Chaqiruv yuborildi, do‘stingiz javobini kutamiz')}else share(r.link,'DOYSE’da duelga chaqiraman! ⚔️');if(r.id)setTimeout(()=>liveDuel(r.id),r.sent?1500:600)}else if(ER(r)==='prem'||ER(r)==='pro'||ER(r)==='premium')paySheet('Do‘st bilan duel — Premium’da');else toast(errT(r))}),
  blits:e=>busy(e,startBlitz),
  join:e=>busy(e,async()=>{const r=await call('m6.sud.join',{on:S.sud&&S.sud.joined?0:1});if(r&&r.ok){S.sud=r;render(1);toast(r.joined?'Ro‘yxatga yozildingiz':'Ro‘yxatdan chiqdingiz')}else toast(errT(r))}),
  // «Eslatma» — alohida amal (m6.sud.remind {on}): ro‘yxatga yozmaydi va undan chiqarmaydi; holat — javobdagi rem
@@ -1087,6 +1097,7 @@ function lazy(){const once=(k,f)=>{if(LZ[k])return;LZ[k]=1;f().then(e=>{if(e)NE[
  if(S.tab===0||S.tab===2)once('near',async()=>{const r=await call('m6.near',{fan:''});if(bad(r))return 1;S.near=r.ok?r:{top3:[],near:[]}});
  if(S.tab===0&&!S.cal)once('cal',async()=>{const c=await call('m6.cal',{});if(bad(c))return 1;S.cal=c&&c.ok?c:{days:[]}});   // 28.11: Bosh «Hafta» halqasi
  if(S.tab===2)once('sud',async()=>{const r=await call('m6.sud',{});if(bad(r))return 1;S.sud=r.ok?r:{}});
+ if(S.tab===4&&!S.bz)once('bz',async()=>{const r=await call('bz.list',{});if(bad(r))return 1;S.bz=r&&r.ok?r.list:[]});
  if(S.tab===2&&!S.tops)once('tops',async()=>{const r=await call('y9.tops',{});if(bad(r))return 1;S.tops=r&&r.ok?r:{boy:[],kol:[]}});
  if(S.tab===2&&!S.fr)once('fr',async()=>{const f=await call('m6.fr',{});if(bad(f))return 1;S.fr=f&&f.ok?f.list||[]:[]});   // 28.11: DOYSE chatlari — do'stlar
  if(S.tab===2||S.tab===3||S.tab===4)once('grp',async()=>{const r=await call('m6.grp',{});if(bad(r))return 1;S.grp=r.ok?r.grp||null:null});

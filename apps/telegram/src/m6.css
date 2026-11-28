@@ -1161,3 +1161,7 @@ html.th_oltin{--k-bg:var(--k-th-oltin)}html.th_konst{--k-bg:var(--k-th-konst)}
 #m6 .n-pass.gb_oltin{background:linear-gradient(140deg,var(--k-gb-oltin1),var(--k-gb-oltin2))}
 .y9pk{position:relative}.n-bon{position:absolute;top:-9px;right:-6px;font-style:normal;font-size:.75rem;font-weight:900;background:var(--k-red);color:var(--k-white);border-radius:8px;padding:1px 6px}
 .n-bon.y{background:var(--k-brand);color:var(--k-black)}#m6 .shop button .n-bon{top:-8px;right:-4px}#m6 .shop small s{opacity:.6}
+.n-stk{display:flex;flex-direction:column;gap:8px;margin:4px 0 6px}.n-stk>div{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+#m6 .n-stk button{flex:none;min-height:40px;padding:0 14px;border-radius:12px;background:var(--k-chip);color:var(--k-ink);font-weight:800}
+#m6 .n-stk button[aria-pressed="true"]{background:var(--k-brand);color:var(--k-black);box-shadow:0 3px 0 var(--k-brand-d)}
+.n-sell{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--k-line)}.n-sell b{flex:1;min-width:0}#m6 .n-sell input{width:90px;height:40px;border-radius:10px;border:0;background:var(--k-chip);color:var(--k-ink);text-align:center;font-weight:800}
