@@ -4,10 +4,11 @@ import { requireUser } from "@/lib/auth";
 import { topicIcon, Ill } from "@/components/v6/ui";
 import { PLAN_DAYS, type WeeklyData } from "@/lib/weekly-text";
 import { Ico } from "@/components/ico";
+import { uzDate } from "@/lib/uz-date";
 
 export const metadata: Metadata = { title: "Haftalik tahlil" };
 
-const fmt = (d: string) => new Date(`${d}T12:00:00+05:00`).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" });
+const fmt = (d: string) => uzDate(new Date(`${d}T12:00:00+05:00`), { month: "long" });
 
 /** v7 (Profil → Natijalar): haftalik shaxsiy tahlil. Bepulda 1-zaif mavzu ochiq, qolgani xira — Premium */
 export default async function Haftalik() {

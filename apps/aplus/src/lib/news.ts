@@ -1,6 +1,7 @@
 // «Yangiliklar» (migratsiya 099): A+ tabidagi karusel va lenta. Jadval hali yo'q bo'lsa — bo'sh ro'yxat.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { startAppPath } from "@/lib/telegram";
+import { uzDate } from "@/lib/uz-date";
 
 export type NewsTag = "yangilik" | "musobaqa" | "aksiya" | "hamkor";
 export type NewsColor = "gold" | "blue" | "green" | "purple" | "red" | "navy";
@@ -54,5 +55,5 @@ export function newsWhen(iso: string, now = Date.now()): string {
   const at = Date.parse(iso);
   if (d(at) === d(now)) return `bugun · ${time}`;
   if (d(at) === d(now - 86_400_000)) return `kecha · ${time}`;
-  return new Date(iso).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "short" });
+  return uzDate(new Date(iso), { month: "short" });
 }

@@ -3,6 +3,7 @@ import "server-only";
 import { esc } from "@/lib/bot/api";
 import { notifyUser } from "@/lib/bot/server";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
+import { uzDate } from "@/lib/uz-date";
 
 export async function welcomePremiumAfterPayme(transactionId: unknown): Promise<void> {
   if (typeof transactionId !== "string" || !transactionId) return;
@@ -18,7 +19,7 @@ export async function welcomePremiumAfterPayme(transactionId: unknown): Promise<
     admin.from("subscriptions").select("ends_at").eq("user_id", userId).order("ends_at", { ascending: false }).limit(1).maybeSingle<{ ends_at: string }>(),
   ]);
   const name = (p?.full_name ?? "").split(" ")[0];
-  const until = sub?.ends_at ? new Date(sub.ends_at).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" }) : null;
+  const until = sub?.ends_at ? uzDate(new Date(sub.ends_at), { month: "long" }) : null;
   await notifyUser(userId,
     `👑 <b>${name ? `${esc(name)}, t` : "T"}abriklaymiz — endi siz Premium a’zosiz!</b>${until ? `\n\n${until} gacha hammasi ochiq:` : "\n\nHammasi ochiq:"}\n✅ Cheksiz mashq\n✅ 10 ta sinov varianti\n✅ Haftalik shaxsiy tahlil\n✅ Premium klub`,
     { text: "👑 Boshlash", path: "/app/premium" }, [], "pay");

@@ -8,6 +8,7 @@ import { ExpiryCard, FirstStepCard, LimitCard, PremiumBadge, StatsIfAny } from "
 import { GradeBadge, SectionTitle, Stat } from "@/components/ui";
 import { daysUntil } from "@/lib/dates";
 import { buildTodayPlan, EXAM_DATE, type PlanStep } from "@/lib/plan";
+import { uzDate } from "@/lib/uz-date";
 
 const DAY = 86_400_000;
 const PERSONAS = {
@@ -32,7 +33,7 @@ export default async function DevBosh({ searchParams }: { searchParams: Promise<
   const p = PERSONAS[key];
   const plan = buildTodayPlan(p.plan);
   const daysLeft = daysUntil(EXAM_DATE);
-  const examDay = EXAM_DATE.toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" });
+  const examDay = uzDate(EXAM_DATE, { month: "long" });
 
   return (
     <div className="min-h-dvh bg-bg pb-24">

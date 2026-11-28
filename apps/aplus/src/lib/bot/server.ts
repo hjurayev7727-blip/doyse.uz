@@ -13,6 +13,7 @@ import { greetNewMember, seeTgMember } from "@/lib/guruh";
 import * as hamjamiyat from "@/lib/hamjamiyat";
 import { CHANNEL } from "@/lib/channel";
 import { htmlToCyrillic, latinToCyrillicSafe } from "@/lib/translit";
+import { uzDate } from "@/lib/uz-date";
 
 let cached: { token: string; api: BotApi } | null = null;
 const blockedCache = new Map<number, { blocked: boolean; at: number }>();
@@ -274,7 +275,7 @@ export function botDeps(api: BotApi): BotDeps {
         .returns<{ groups: { name: string } }[]>();
       const viaGroup = gm?.[0]?.groups?.name ?? null;
       const until = subs?.[0]?.ends_at
-        ? new Date(subs[0].ends_at).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long", year: "numeric" })
+        ? uzDate(new Date(subs[0].ends_at), { month: "long", year: "numeric" })
         : null;
       return {
         linked: true,
@@ -526,7 +527,7 @@ export async function untilText(userId: string): Promise<string> {
   const { data } = await createSupabaseAdmin().from("subscriptions").select("ends_at").eq("user_id", userId).order("ends_at", { ascending: false }).limit(1)
     .maybeSingle<{ ends_at: string }>();
   if (!data || Date.parse(data.ends_at) < Date.now()) return "";
-  return ` — ${new Date(data.ends_at).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long", year: "numeric" })} gacha`;
+  return ` — ${uzDate(new Date(data.ends_at), { month: "long", year: "numeric" })} gacha`;
 }
 
 /** Savoldagi xato haqida yangi xabar — adminlarga savol, javob va tugmalar bilan. Hech qachon xato tashlamaydi. */

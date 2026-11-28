@@ -6,6 +6,7 @@ import { requireUser } from "@/lib/auth";
 import { effectiveStreak } from "@/lib/dates";
 import { BadgeIcon } from "@/components/icons";
 import { Ico } from "@/components/ico";
+import { uzDate } from "@/lib/uz-date";
 
 export const metadata: Metadata = { title: "Natijalar" };
 
@@ -41,7 +42,7 @@ export default async function Results() {
   const skillRows = ((skills ?? []) as Skill[]).filter((s) => s.answered > 0);
   const best = history.reduce<Mock | null>((b, m) => (!b || Number(m.scaled_score) > Number(b.scaled_score) ? m : b), null);
   const last = history.at(-1) ?? null;
-  const fmt = (s: string) => new Date(s).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "short" });
+  const fmt = (s: string) => uzDate(new Date(s), { month: "short" });
 
   return (
     <div className="space-y-8">

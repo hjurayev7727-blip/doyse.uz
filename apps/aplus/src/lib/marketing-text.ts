@@ -1,5 +1,6 @@
 // Marketing xabarlari matni — sof funksiyalar (cron va testlar ishlatadi).
 import { esc } from "@/lib/bot/api";
+import { uzDate } from "@/lib/uz-date";
 
 export type ContestSummary = {
   title: string; questions: number; participants: number; avg: number | null; prize?: boolean;
@@ -92,7 +93,7 @@ export const PAYME_LINE = "💳 <b>Payme orqali</b> bir daqiqada to‘laysiz —
 
 /** Sinov tugaganda 24 soatlik shaxsiy taklif matni (muddat — Toshkent vaqtida). payme — Payme yoqilganmi */
 export function trialOfferText(plans: { title: string; price_uzs: number; list_price_uzs: number | null }[], until: Date, payme = false): string {
-  const t = until.toLocaleString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
+  const t = uzDate(until, { month: "long", hour: "2-digit", minute: "2-digit" });
   const lines = plans.map((p) => {
     const old = p.list_price_uzs && p.list_price_uzs > p.price_uzs ? ` <s>${sum(p.list_price_uzs)}</s>` : "";
     return `💎 ${esc(p.title.split(" · ")[0])} —${old} <b>${sum(p.price_uzs)}</b>`;

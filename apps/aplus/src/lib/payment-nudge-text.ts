@@ -1,5 +1,6 @@
 // Tugallanmagan to'lov va chegirma eslatmalari — sof funksiyalar (cron va testlar ishlatadi). 09.10 qarori.
 import { esc } from "@/lib/bot/api";
+import { uzDate } from "@/lib/uz-date";
 
 export const COMEBACK_PCT = 10;
 
@@ -15,7 +16,7 @@ const first = (full: string) => esc(full.split(" ")[0] || "do‘st");
 /** SQL public.discounted bilan bir xil yaxlitlash (1000 so'mgacha) */
 export const withPct = (price: number, pct: number) => Math.round((price * (100 - pct)) / 100 / 1000) * 1000;
 const clock = (iso: string) => new Date(iso).toLocaleTimeString("uz-UZ", { timeZone: "Asia/Tashkent", hour: "2-digit", minute: "2-digit", hour12: false });
-const when = (iso: string) => new Date(iso).toLocaleString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", hour12: false });
+const when = (iso: string) => uzDate(new Date(iso), { month: "long", hour: "2-digit", minute: "2-digit" });
 
 /** Jim soatlar: 22:00–08:00 (Toshkent) — bu vaqtda shaxsiy eslatma yuborilmaydi */
 export function isQuietHour(d: Date = new Date()): boolean {

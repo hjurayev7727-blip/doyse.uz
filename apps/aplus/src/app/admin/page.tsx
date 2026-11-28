@@ -4,6 +4,7 @@ import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { LinkList, PageHead, StatGroup, TodayTasks, type Task } from "./_ui/blocks";
 import { adminCounts, requireStaff } from "./_ui/data";
 import { tabsFor } from "./_ui/sections";
+import { uzDate } from "@/lib/uz-date";
 
 export const metadata: Metadata = { title: "Admin · Bugun" };
 
@@ -32,7 +33,7 @@ export default async function AdminToday() {
     { key: "requests", count: c.requests, href: "/admin/sorovlar", oldest: c.requests && oldestReq.data && isAdmin ? ago(oldestReq.data.created_at) : undefined },
     { key: "reports", count: c.reports, href: "/admin/shikoyatlar" },
   ];
-  const today = new Date().toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", weekday: "long", day: "numeric", month: "long" });
+  const today = uzDate(new Date(), { weekday: "long", month: "long" });
 
   return (
     <div className="space-y-6">

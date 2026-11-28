@@ -1,3 +1,4 @@
+import { uzDate } from "@/lib/uz-date";
 /** Toshkent vaqti bo'yicha sanagacha qolgan to'liq kunlar (server komponentida har so'rovda hisoblanadi). */
 export function daysUntil(target: Date, now: Date = new Date()): number {
   const day = (d: Date) => Date.parse(d.toLocaleDateString("en-CA", { timeZone: "Asia/Tashkent" }));
@@ -17,7 +18,7 @@ export function tashkentMonthStart(now: Date = new Date()): number {
 
 /** "12-oktabr, 20:00" — Toshkent vaqti */
 export function fmtWhen(s: string): string {
-  return new Date(s).toLocaleString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
+  return uzDate(new Date(s), { month: "long", hour: "2-digit", minute: "2-digit" });
 }
 
 /** Ko'rsatish uchun streak: oxirgi faol kun kecha yoki bugundan oldin bo'lsa — uzilgan (0) */

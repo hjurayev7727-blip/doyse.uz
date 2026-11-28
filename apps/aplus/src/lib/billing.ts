@@ -15,6 +15,7 @@ import { createSupabaseAdmin } from "@/lib/supabase/server";
  *  Avtomatik chiqarish YO'Q. Test rejimida o'quvchi/ustozga ketadigan xabarlar faqat adminlarga boradi.
  */
 import { GRACE_DAYS } from "@/lib/billing-const";
+import { uzDate } from "@/lib/uz-date";
 export { GRACE_DAYS };
 
 type Row = {
@@ -34,7 +35,7 @@ const tz = (t: number | string) => new Date(t).toLocaleDateString("en-CA", { tim
 export function daysUntil(paidUntil: string, now = Date.now()): number {
   return Math.round((Date.parse(tz(paidUntil)) - Date.parse(tz(now))) / 86400_000);
 }
-const dueText = (s: string) => new Date(s).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" });
+const dueText = (s: string) => uzDate(new Date(s), { month: "long" });
 
 /** Xabar: real rejimda — egasiga; test rejimida — adminlarga «kimga ketardi» belgisi bilan */
 async function deliver(test: boolean, to: { id: string; name: string; telegram_id: number | null; enabled?: boolean }, html: string, kb: InlineButton[][] = []) {

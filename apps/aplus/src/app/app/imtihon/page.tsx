@@ -5,6 +5,7 @@ import { GradeBadge, Notice, PageHeader, SectionTitle } from "@/components/ui";
 import { requireUser } from "@/lib/auth";
 import { getTemplate } from "@/lib/mock-server";
 import { startMockExam, startVariant } from "./actions";
+import { uzDate } from "@/lib/uz-date";
 
 export const metadata: Metadata = { title: "Sinov imtihoni" };
 
@@ -22,7 +23,7 @@ type Row = {
 };
 type Variant = { id: number; number: number; title: string; is_free: boolean };
 
-const fmtDate = (s: string) => new Date(s).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" });
+const fmtDate = (s: string) => uzDate(new Date(s), { month: "long" });
 
 export default async function MockHome({ searchParams }: PageProps<"/app/imtihon">) {
   const { supabase, profile } = await requireUser();

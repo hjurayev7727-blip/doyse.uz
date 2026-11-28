@@ -18,6 +18,7 @@ import { isWallet, walletOf } from "@/lib/doyse-wallet";
 import { startAppLink } from "@/lib/telegram";
 import { FriendsCard, ShopCard } from "@/components/v8/social";
 import { Loyihalar, ProfileId } from "./loyihalar";
+import { uzDate } from "@/lib/uz-date";
 
 export const metadata: Metadata = { title: "Profil" };
 
@@ -81,7 +82,7 @@ export default async function ProfilePage({ searchParams }: PageProps<"/app/prof
     </>} d={{
       name: profile.full_name, premium: Boolean(premium),
       frame: isWallet(wallet) && wallet.own.includes("fr_oltin"), heat, tier: league.kind === "fallback" ? 0 : league.tier, idText: hub?.profile_no != null ? profileCode(hub.profile_no) : null,
-      premiumText: premium ? (until ? `${new Date(until as string).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" })}gacha` : "guruh orqali") : "Bepul tarif",
+      premiumText: premium ? (until ? `${uzDate(new Date(until as string), { month: "long" })}gacha` : "guruh orqali") : "Bepul tarif",
       answered, accuracy: answered ? Math.round((correctN / answered) * 100) : null,
       bestStreak: Math.max(profile.streak_best ?? 0, profile.streak_days ?? 0),
       grade: mock?.grade ?? null, gradeNote: mock?.grade ? "kutilayotgan daraja · oxirgi sinov" : "sinov ishlang — daraja chiqadi",

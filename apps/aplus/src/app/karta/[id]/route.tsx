@@ -3,6 +3,7 @@
 import { ImageResponse } from "next/og";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { cardName } from "@/lib/contest-card";
+import { uzDate } from "@/lib/uz-date";
 
 type Entry = { contest_id: number; user_id: string; rank: number | null; correct: number | null; attempt_id: string };
 
@@ -41,7 +42,7 @@ export async function GET(_req: Request, ctx: { params: Promise<{ id: string }> 
   const name = cardName(p?.full_name);
   const total = a?.question_ids.length ?? 45;
   const participants = count ?? 0;
-  const date = new Date(c.starts_at).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" });
+  const date = uzDate(new Date(c.starts_at), { month: "long" });
   const rank = e.rank;
   const medal = rank <= 3 ? ["#e2c15a", "#dcdbd7", "#e6c2a0"][rank - 1] : "#e2c15a";
   const title = c.title.toUpperCase();

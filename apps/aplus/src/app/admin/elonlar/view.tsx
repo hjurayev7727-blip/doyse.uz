@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Ill } from "@/components/v6/ui";
 import { COLORS, TAG_LABEL, type NewsColor, type NewsTag } from "@/lib/news";
 import { deleteAnnouncement, setAnnouncementStatus } from "./actions";
+import { uzDate } from "@/lib/uz-date";
 
 export type AnnRow = {
   id: number; title: string; tag: NewsTag; color: NewsColor; carousel: boolean; audience: "all" | "premium" | "free";
@@ -10,7 +11,7 @@ export type AnnRow = {
 };
 export type AnnFilter = "all" | "faol" | "rejada" | "qoralama";
 const AUD = { all: "Hammaga", premium: "Premium", free: "Bepul" } as const;
-const when = (s: string) => new Date(s).toLocaleString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", hour12: false });
+const when = (s: string) => uzDate(new Date(s), { month: "short", hour: "2-digit", minute: "2-digit" });
 
 export function stateOf(r: AnnRow, now: number): Exclude<AnnFilter, "all"> | "arxiv" {
   if (r.status === "archived" || (r.ends_at && Date.parse(r.ends_at) <= now)) return "arxiv";

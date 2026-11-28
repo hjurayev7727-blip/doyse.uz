@@ -19,6 +19,7 @@ import { serverNow } from "@/lib/dates";
 import { PremiumWelcome } from "@/components/v7/premium-welcome";
 import { paymentCelebrationKey } from "@/lib/miniapp";
 import { Ico } from "@/components/ico";
+import { uzDate } from "@/lib/uz-date";
 
 export const metadata: Metadata = { title: "Premium" };
 
@@ -49,7 +50,7 @@ const SINOV_TEXT: Record<string, string> = {
   xato: "Sinovni yoqib bo'lmadi. Birozdan keyin qayta urinib ko'ring.",
 };
 
-const fmtDate = (s: string) => new Date(s).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long", year: "numeric" });
+const fmtDate = (s: string) => uzDate(new Date(s), { month: "long", year: "numeric" });
 
 export default async function PremiumPage({ searchParams }: PageProps<"/app/premium">) {
   const { supabase, userId, profile } = await requireUser();
@@ -152,7 +153,7 @@ export default async function PremiumPage({ searchParams }: PageProps<"/app/prem
               <RequestForm {...darsPay} />
             </>
           ) : viaGroup.paid_until ? (
-            <p className="text-sm text-mute">Keyingi kurs to‘lovi: <b>{new Date(viaGroup.paid_until).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" })}</b>. To‘lov 3 kun qolganda shu yerda va Dars bo‘limida chiqadi.</p>
+            <p className="text-sm text-mute">Keyingi kurs to‘lovi: <b>{uzDate(new Date(viaGroup.paid_until), { month: "long" })}</b>. To‘lov 3 kun qolganda shu yerda va Dars bo‘limida chiqadi.</p>
           ) : null}
         </section>
       )}

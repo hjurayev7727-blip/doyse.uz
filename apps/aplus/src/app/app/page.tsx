@@ -22,6 +22,7 @@ import { isWallet, spendFreeze } from "@/lib/doyse-wallet";
 import type { NewsSlide } from "@/components/v8/client";
 import { BoshView } from "./bosh-view";
 import { startAssignment } from "./mashq/actions";
+import { uzDate } from "@/lib/uz-date";
 
 export const metadata: Metadata = { title: "Bugun" };
 
@@ -153,7 +154,7 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
     purple: "linear-gradient(120deg,#3F3C36,#5A564E)", red: "linear-gradient(120deg,#2B2822,#14130F)", navy: "linear-gradient(120deg,#1F1D19,#3A3631)" };
   const NEWS_EMOJI: Record<string, string> = { yangilik: "📰", musobaqa: "🏟️", aksiya: "🎁", hamkor: "🤝" };
   const slides: NewsSlide[] = [
-    ...(nextContest ? [{ emoji: "🏟️", title: nextContest.title, sub: new Date(nextContest.starts_at).toLocaleString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }), bg: NEWS_BG.red, href: `/app/musobaqa/${nextContest.id}` }] : []),
+    ...(nextContest ? [{ emoji: "🏟️", title: nextContest.title, sub: uzDate(new Date(nextContest.starts_at), { month: "long", hour: "2-digit", minute: "2-digit" }), bg: NEWS_BG.red, href: `/app/musobaqa/${nextContest.id}` }] : []),
     ...news.map((n) => ({ emoji: NEWS_EMOJI[n.tag] ?? "📰", title: n.title, sub: n.body.slice(0, 70), bg: NEWS_BG[n.color] ?? NEWS_BG.blue, href: "/app/aplus" })),
   ].slice(0, 4);
   const part = dayPart();
@@ -162,14 +163,14 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
   return (
     <BoshView d={{
       sun: part.sun, night: part.night,
-      dateText: new Date().toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", weekday: "long", day: "numeric", month: "long" }),
+      dateText: uzDate(new Date(), { weekday: "long", month: "long" }),
       facts: dailyFacts(),
       cal: calendar(usage21 ?? [], profile.diagnostic_at ? String(profile.diagnostic_at).slice(0, 10) : null),
-      examText: exam.toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" }),
+      examText: uzDate(exam, { month: "long" }),
       rank: { place: rankPlace, sub: ligaText },
       slides,
       pair: pf ? { name: pf.name, streak: pf.streak, todayMe: pf.todayMe, todayThem: pf.todayThem } : null,
-      premiumUntil: premiumUntil ? new Date(premiumUntil).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" }) : null,
+      premiumUntil: premiumUntil ? uzDate(new Date(premiumUntil), { month: "long" }) : null,
       firstName, greeting: greeting(), daysLeft, streak, week: weekStrip(streak, lastActive),
       step: profile.diagnostic_at ? step : null, allDone: Boolean(profile.diagnostic_at) && !step,
       used: usedToday, target: plan.target, leftToday: Math.max(0, plan.target - usedToday),
@@ -212,7 +213,7 @@ function Assignments({ items }: { items: Assignment[] }) {
         <div key={a.id} className="asg">
           <span className="min-w-0">
             <b className="truncate">{a.title}</b>
-            <small>{a.group_name} · {a.question_count} savol{a.due_at && ` · ${new Date(a.due_at).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "short" })} gacha`}</small>
+            <small>{a.group_name} · {a.question_count} savol{a.due_at && ` · ${uzDate(new Date(a.due_at), { month: "short" })} gacha`}</small>
           </span>
           {a.finished ? (
             <Link href={`/app/mashq/s/${a.attempt_id}/natija`} className="ml-auto shrink-0 text-sm font-extrabold text-ok">{Math.round(Number(a.score))}%</Link>

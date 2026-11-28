@@ -7,6 +7,7 @@ import { can, requireRole, requireUser } from "@/lib/auth";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { notifyUser } from "@/lib/bot/server";
 import { assignmentText, groupGuideText, topicTotals } from "@/lib/group-text";
+import { uzDate } from "@/lib/uz-date";
 
 // Barcha yozuvlar o'qituvchining o'z klienti orqali — RLS guruh egaligini tekshiradi.
 
@@ -60,7 +61,7 @@ export async function createAssignment(form: FormData) {
   if (error) redirect(`/ustoz/vazifa?g=${groupId}&xato=server`);
   // O'quvchilarga botda xabar
   const { data: members } = await supabase.from("group_members").select("user_id").eq("group_id", input.data.group).returns<{ user_id: string }[]>();
-  const due = input.data.due ? new Date(`${input.data.due}T12:00:00+05:00`).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" }) : null;
+  const due = input.data.due ? uzDate(new Date(`${input.data.due}T12:00:00+05:00`), { month: "long" }) : null;
   const html = assignmentText({ title: input.data.title, topic: topic.title, count: input.data.count, due });
   for (const m of members ?? []) await notifyUser(m.user_id, html, { text: "📝 Vazifani boshlash", path: "/app" }, [], "group");
   revalidatePath("/ustoz", "layout");

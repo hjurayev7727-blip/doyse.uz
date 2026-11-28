@@ -12,10 +12,11 @@ import { regenerateFreeCode, regenerateInvite, removeMember, sendGroupGuide } fr
 import { CopyLink } from "../copy-link";
 import { ustozContext, type UstozSP } from "../data";
 import { Section, short, TEAL, UstozHead } from "../parts";
+import { uzDate } from "@/lib/uz-date";
 
 export const metadata: Metadata = { title: "Ustoz · Guruh" };
 const REQ: Record<string, string> = { pending: "Chek admin tekshiruvida", joined: "Qo‘shildi", rejected: "Rad etildi" };
-const dd = (s: string) => new Date(s).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "short" });
+const dd = (s: string) => uzDate(new Date(s), { month: "short" });
 const ago = (day: string | null) => {
   if (!day) return "hali faol emas";
   const n = Math.round((Date.parse(new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Tashkent" })) - Date.parse(day)) / 86400_000);

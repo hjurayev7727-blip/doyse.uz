@@ -1,3 +1,4 @@
+import { uzDate } from "@/lib/uz-date";
 // «Mening loyihalarim» (yagona tizim, 04.11 B varianti): Profil ID va boshqa loyihalar kartochkasi uchun sof mantiq.
 // Ma'lumot bazadagi public.person_projects(uuid) dan keladi (EKOTIZIM/migratsiya/merge-template.sql, 4c).
 export type AppCode = "aplus" | "ilmiy" | "doyse";
@@ -15,7 +16,7 @@ export const profileCode = (no: number) => `HJ-${String(no).padStart(6, "0")}`;
 
 export type ProjectRow = (typeof PROJECTS)[number] & { status: "here" | "premium" | "joined" | "open"; note: string; url: string | null };
 
-const fmt = (iso: string) => new Date(iso).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" });
+const fmt = (iso: string) => uzDate(new Date(iso), { month: "long" });
 
 /** Joriy ilova birinchi, keyin qolganlari; joriydan boshqasiga Mini App havolasi (startapp=src_<joriy>) */
 export function projectRows(p: Projects, here: AppCode): ProjectRow[] {

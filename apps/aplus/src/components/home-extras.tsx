@@ -1,10 +1,11 @@
 import { ArrowRight, Crown, Hourglass, Sparkles, Stethoscope } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { uzDate } from "@/lib/uz-date";
 
 /** Premium nishoni (Bosh tepasidagi kartada): oltin, muddati bilan */
 export function PremiumBadge({ until }: { until: string | null }) {
-  const d = until ? new Date(until).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent", day: "numeric", month: "long" }) : null;
+  const d = until ? uzDate(new Date(until), { month: "long" }) : null;
   return (
     <span className="inline-flex items-center gap-1.5 rounded-full bg-gold-grad px-2.5 py-1 text-[.75rem] font-extrabold tracking-wide text-navy shadow-[0_6px_16px_-8px_rgba(201,162,39,.9)]">
       <Crown size={13} strokeWidth={2.4} aria-hidden /> PREMIUM{d ? ` · ${d}gacha` : ""}
