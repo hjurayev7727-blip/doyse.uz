@@ -277,7 +277,7 @@ function streakFrom(days) {
   return s;
 }
 // Do'stlar pk lari (juft seriya sherigi + oxirgi FR_DAYS kundagi duel sheriklari, ≤ 10) → Map(pk → {pair?, ps?})
-async function friendMap(S, w) {
+export async function friendMap(S, w) {
   const P = new Map(),
     pr = await S.get('jr3_' + w.pk);
   if (pr?.w) {

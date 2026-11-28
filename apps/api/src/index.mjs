@@ -92,6 +92,7 @@ import { ADMIN_APSYNC, apsyncRetry } from './apsync.mjs'; // 16.11: DOYSE Premiu
 import { PUBLIC_AV, avGet } from './avatar.mjs'; // 27.11: Mini App profil rasmi (R2 av/)
 import { PUBLIC_M6, m6Hourly } from './mini6.mjs'; // 16.11: Mini App v6 (docs/MINI6-REJA.md) — tarif, mavzu testi, jokerlar, do'stlar, asinxron duel, taqvim, guruh kartasi, Sud zali   // v33 (docs/API-v33-S1.md): unvon, tanga/do'kon, serial, Xato kitobi, Bugungi vazifa, juft seriya, simulyator
 export { RoomHub } from './hub.mjs';
+export { ChatHub } from './chathub.mjs';
 export { TgOutbox } from './outbox.mjs';
 export { QuizTimer } from './series.mjs';
 
@@ -331,6 +332,16 @@ async function handle(S, b) {
 }
 
 // WebSocket: xona mavjudligi tekshiriladi, so'ng o'sha xonaning Durable Object'iga uzatiladi
+// chat signali (28.11): xona — y9.chat bergan tiket; matn bu yerdan o'tmaydi
+function chatWs(req, env) {
+  if (req.headers.get('Upgrade') !== 'websocket') return reply(req, { err: 'upgrade' }, 426);
+  const origin = req.headers.get('Origin');
+  if (origin && !ORIGINS.includes(origin)) return reply(req, { err: 'origin' }, 403);
+  const t = String(new URL(req.url).searchParams.get('t') || '');
+  if (!/^[a-f0-9]{24}$/.test(t) || !env.CHAT) return reply(req, { err: 'room' }, 404);
+  return env.CHAT.get(env.CHAT.idFromName(t)).fetch(req);
+}
+
 async function ws(req, env, ctx) {
   if (req.headers.get('Upgrade') !== 'websocket') return reply(req, { err: 'upgrade' }, 426);
   const origin = req.headers.get('Origin');
@@ -366,6 +377,7 @@ const app = {
     }
     if (req.method === 'OPTIONS') return reply(req, null, 204);
     const u = new URL(req.url);
+    if (u.pathname === '/api/chatws') return chatWs(req, env);
     if (u.pathname.startsWith('/api/ws')) return ws(req, env, ctx);
     if (u.pathname === '/api/tg' && req.method === 'POST') return tgWebhook(req, env, ctx, S); // 08.10: loadGroups — tgWebhook ichida, keraksiz guruh xabarlari filtridan keyin
     // v10: to'lov tizimlari (server-server)

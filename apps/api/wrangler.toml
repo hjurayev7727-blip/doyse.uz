@@ -44,6 +44,14 @@ new_sqlite_classes = ["TgOutbox"]
 tag = "v3"
 new_sqlite_classes = ["QuizTimer"]
 
+[[durable_objects.bindings]]
+name = "CHAT"
+class_name = "ChatHub"
+
+[[migrations]]
+tag = "v4"
+new_sqlite_classes = ["ChatHub"]
+
 # v10: Telegram. Maxfiy qiymatlar (BOT_TOKEN, TG_SECRET) — faqat `wrangler secret put` bilan, bu faylga YOZILMAYDI.
 [vars]
 BOT_USERNAME = "doyse_uz_bot"

@@ -4,7 +4,7 @@
 // Premium/VIP yutuq balliga hech qanday ustunlik bermaydi.
 // kv: y9season {name, until, rows:{uid:{n,pk,e0}}} (e0 — qo'shilgandagi «topilgan tanga»); y9shop {items, orders}; y9chat [xabar]; y9ban {uid:1}; y9g_<kun>_<uid> {out,in}.
 import { whoAuth, paymeSiteOrder, COIN_PACKS } from './premium.mjs';
-import { shortName, PERM_GRS, friendPk } from './mini6.mjs';
+import { shortName, PERM_GRS, friendPk, friendMap, friendId } from './mini6.mjs';
 import { rl } from './sayt4.mjs';
 import {
   coinSpend,
@@ -21,7 +21,7 @@ import {
 import { tgOf, walletEnsure } from './hamyon.mjs';
 import { scoreOf, botName } from './engage.mjs';
 import { isAdminTg } from './auth.mjs';
-import { now, dayTK, rnd, str, kvUpdate } from './util.mjs';
+import { now, dayTK, rnd, str, kvUpdate, sha } from './util.mjs';
 import { tgApi } from './outbox.mjs';
 
 const fail = e => ({ err: e, e });
@@ -146,20 +146,79 @@ async function roomKey(S, w, room) {
   }
   return null;
 }
+export const RX = ['👏', '🔥', '❤️', '😂', '👍'];
+const visible = L => L.filter(m => m.r.length < CHAT_HIDE);
+// signal xonasi nomi: kalitning o'zi (DM da pk lar bor) tashqariga chiqmaydi
+export const chatTicket = async key => (await sha('chws|' + key)).slice(0, 24);
 async function chatView(S, w, key = 'y9chat') {
-  const L = (await S.get(key)) || [];
+  const L = visible((await S.get(key)) || []),
+    byId = new Map(L.map(m => [m.id, m]));
   return {
     ok: 1,
-    list: L.filter(m => m.r.length < CHAT_HIDE)
-      .slice(-50)
-      .map(m => ({
+    ws: await chatTicket(key),
+    list: L.slice(-50).map(m => {
+      const q = m.rp && byId.get(m.rp),
+        rx = Object.entries(m.x || {}).map(([e, u]) => [e, u.length, u.includes(w.uid) ? 1 : 0]);
+      return {
         id: m.id,
         n: m.n,
         t: m.t,
+        ts: m.ts,
         me: m.u === w.uid ? 1 : 0,
         ...(m.lk ? { lk: m.lk } : {}),
-      })),
+        ...(q ? { q: { n: q.n, t: q.t.slice(0, 80) } } : {}),
+        ...(rx.length ? { rx } : {}),
+      };
+    }),
   };
+}
+async function poke(S, key) {
+  const H = S.env?.CHAT;
+  if (!H) return;
+  try {
+    await H.get(H.idFromName(await chatTicket(key))).fetch('https://chat/poke');
+  } catch (e) {
+    console.error('chat poke', e?.message || e);
+  }
+}
+// ro'yxat: har xonaning oxirgi xabari va o'qilmaganlar soni (oxirgi ko'rilgan vaqtni mijoz yuboradi — serverda holat yo'q)
+async function chatRooms(S, w, seen) {
+  const rooms = [{ room: '', title: 'Umumiy chat' }];
+  const g = String(w.sgr || '');
+  if (PERM_GRS.has(g)) rooms.push({ room: 'g', title: g + '-guruh' });
+  for (const [pk] of [...(await friendMap(S, w))].slice(0, 10)) {
+    const r = await S.db.prepare('SELECT name FROM mem WHERE pk = ?').bind(pk).first();
+    rooms.push({ room: 'f:' + (await friendId(pk)), title: r?.name ? shortName(r.name).name : 'Talaba' });
+  }
+  for (const x of rooms) {
+    const key = await roomKey(S, w, x.room),
+      L = key ? visible((await S.get(key)) || []) : [],
+      m = L.at(-1),
+      since = Number(seen?.[x.room || 'all']) || 0;
+    x.last = m ? { n: m.u === w.uid ? 'Siz' : m.n, t: m.t.slice(0, 80), ts: m.ts } : null;
+    x.unread = L.filter(v => v.ts > since && v.u !== w.uid).length;
+  }
+  return { ok: 1, rooms: rooms.sort((a, b) => (b.last?.ts || 0) - (a.last?.ts || 0)) };
+}
+// shaxsiy xabar → qabul qiluvchiga bot xabari: bir suhbatdan 10 daqiqada ko'pi bilan 1 ta, 23:00–08:00 (Toshkent) jim
+export const quietHour = (t = Date.now()) => {
+  const h = new Date(t + 5 * 36e5).getUTCHours();
+  return h >= 23 || h < 8;
+};
+async function dmNotify(S, w, key, text) {
+  if (quietHour()) return;
+  const to = key.slice(5).split('_').find(p => p !== String(w.pk));
+  const tg = to && (await tgOf(S, to));
+  if (!tg || !(await rl(S, 'y9ntf:' + tg + ':' + (await chatTicket(key)), 1, 600))) return;
+  const u = await S.db.prepare('SELECT blocked FROM tg_user WHERE tg = ?').bind(tg).first();
+  if (u?.blocked) return;
+  await tgApi(S.env, 'sendMessage', {
+    chat_id: tg,
+    text: '💬 ' + shortName(w.name).name + ': ' + text.slice(0, 120),
+    reply_markup: {
+      inline_keyboard: [[{ text: 'Chatni ochish', url: 'https://t.me/' + botName(S.env || {}) + '?startapp=hub_chat' }]],
+    },
+  });
 }
 
 // 28.11 (egasi 20-poll): haftalik «Yangi afsonalar» — kanalga (dushanba cron). Faqat ism-familiya, bezak nomi; imzosiz.
@@ -420,6 +479,30 @@ export const PUBLIC_Y9 = {
     const key = await roomKey(S, w, b.room);
     return key ? chatView(S, w, key) : fail('room');
   },
+  async 'y9.rooms'(S, b) {
+    const w = await me(S, b);
+    return w ? chatRooms(S, w, b.seen) : { err: 'auth' };
+  },
+  async 'y9.react'(S, b) {
+    const w = await me(S, b);
+    if (!w?.tg) return { err: 'auth' };
+    const key = await roomKey(S, w, b.room),
+      e = String(b.e || '');
+    if (!key || !RX.includes(e)) return fail('room');
+    if (!(await rl(S, 'y9rx:' + w.uid, 60, 3600))) return fail('slow');
+    await kvUpdate(S, key, [], L => {
+      const m = L.find(x => x.id === String(b.id));
+      if (!m) return undefined;
+      const x = m.x || {},
+        u = x[e] || [];
+      x[e] = u.includes(w.uid) ? u.filter(v => v !== w.uid) : [...u, w.uid].slice(-200);
+      if (!x[e].length) delete x[e];
+      m.x = x;
+      return L;
+    });
+    await poke(S, key);
+    return chatView(S, w, key);
+  },
   async 'y9.say'(S, b) {
     const w = await me(S, b);
     if (!w?.tg) return { err: 'auth' };
@@ -431,13 +514,27 @@ export const PUBLIC_Y9 = {
     const key = await roomKey(S, w, b.room),
       lk = (await looks(S, [w.pk])).get(w.pk); // 28.11: xabar egasining bezagi (yozilgan paytdagi)
     if (!key) return fail('room');
-    if (!(await rl(S, 'y9say:' + w.uid, 1, 10)) || !(await rl(S, 'y9sayd:' + w.uid, 30, 86400))) return fail('slow');
+    // 28.11: suhbat uchun — 10 s da 5 ta, kuniga 300 ta (oldin 1 ta / 30 ta edi)
+    if (!(await rl(S, 'y9say:' + w.uid, 5, 10)) || !(await rl(S, 'y9sayd:' + w.uid, 300, 86400))) return fail('slow');
+    const rp = String(b.rp || '').slice(0, 16);
     // shortcut: har xonada bitta kalitda oxirgi 100 xabar; chat gavjumlashsa — alohida jadval yoki Durable Object
     await kvUpdate(S, key, [], L =>
-      [...L, { id: rnd(8), u: w.uid, n: shortName(w.name).name, t, ts: now(), r: [], ...(lk ? { lk } : {}) }].slice(
-        -100,
-      ),
+      [
+        ...L,
+        {
+          id: rnd(8),
+          u: w.uid,
+          n: shortName(w.name).name,
+          t,
+          ts: now(),
+          r: [],
+          ...(lk ? { lk } : {}),
+          ...(L.some(m => m.id === rp) ? { rp } : {}),
+        },
+      ].slice(-100),
     );
+    await poke(S, key);
+    if (key.startsWith('y9dm_')) await dmNotify(S, w, key, t);
     return chatView(S, w, key);
   },
   async 'y9.report'(S, b) {

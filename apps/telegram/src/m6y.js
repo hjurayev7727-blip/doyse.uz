@@ -160,17 +160,54 @@ A.y9gift=async()=>{const r=await load('Tanga sovg‘asi','y8.pas');if(!r)return;
 A.y9code=e=>share(botU()+'?startapp=pas_'+e.dataset.c,'Mening kodim: '+e.dataset.c);
 A.y9send=e=>busy(e,async()=>{const r=await call('y9.gift',{code:v('y9gc'),n:+v('y9gn')},12000);if(!bad9(r)){toast(r.to+' ga '+r.sent+' tanga yuborildi');q$('#y9gn').value=''}});
 
-/* 10. Umumiy chat: ochiq turganda 15 soniyada yangilanadi */
-let ct=0;
-function chatDraw(r){const o=q$('#y9cl');if(!o)return;
- o.innerHTML=r.list.length?r.list.map(m=>'<div class="cd'+(m.me?' y8me':'')+'"><span class="sm">'+(W.m6lk?W.m6lk.n(E(m.n),m.lk):E(m.n))+'</span><p data-nl>'+E(m.t)+'</p>'+
-  (!m.me?'<button type="button" class="y9l" data-a="y9rep" data-id="'+m.id+'">Shikoyat</button>':'')+'</div>').join(''):card(note('Hali xabar yo‘q — birinchi bo‘ling.'))}
-let CR='';   // 28.11: joriy xona — '' umumiy · 'g' guruh · 'f:<id>' do'st
-const chatGet=async()=>{if(!q$('#y9cl'))return clearInterval(ct);const r=await call('y9.chat',{room:CR},12000);if(r&&r.e==='room'){clearInterval(ct);return chatDraw({list:[]})}if(r&&r.ok)chatDraw(r)};
-A.y9chat=e=>{const d=(e&&e.dataset)||{};CR=d.room||'';open(d.t||'Chat','<div id="y9cl" class="y8" aria-live="polite"></div><textarea class="in" id="y9ct" rows="2" maxlength="300" placeholder="Xabar"></textarea>'+btn('y9say','Yuborish'));clearInterval(ct);ct=setInterval(chatGet,15000);chatGet()};
-const chatDo=async(a,o)=>{const r=await call(a,Object.assign({room:CR},o),12000);if(!bad9(r)){chatDraw(r);return true}};
-A.y9say=e=>busy(e,async()=>{const t=q$('#y9ct');if(t&&t.value.trim()&&await chatDo('y9.say',{t:t.value}))t.value=''});
-A.y9rep=e=>busy(e,()=>chatDo('y9.report',{id:e.dataset.id}));
+/* 10. Chat (28.11, DOY-0034): pufakchalar, vaqt, javob, reaksiya, o'qilmagan; WebSocket faqat «yangi»/«yozmoqda» signali,
+   matn y9.chat orqali. WS ulanmasa — 5 s so'rov. Qayta chizishda surish joyi saqlanadi (pastda tursa — pastga). */
+const RXS=['👏','🔥','❤️','😂','👍'];
+let CR='',CL=[],RP=null,SEL='',WS=null,ct=0,tyT=0,tyS=0,RM=null,rmT=0;
+const seen=()=>{try{return JSON.parse(localStorage.getItem('dy_chseen'))||{}}catch(e){return {}}};
+const markSeen=()=>{const o=seen();o[CR||'all']=Date.now();try{localStorage.setItem('dy_chseen',JSON.stringify(o))}catch(e){}const x=RM&&RM.find(v=>v.room===CR);if(x)x.unread=0;badge()};
+const hm=t=>{if(!t)return '';const d=new Date(t),z=n=>(n<10?'0':'')+n;return z(d.getHours())+':'+z(d.getMinutes())};
+const dayK=t=>{const d=new Date(t);return d.getDate()+'.'+(d.getMonth()+1)};
+const ini1=n=>E(String(n||'?').trim().charAt(0).toUpperCase());
+function bubble(m,k){const day=m.ts&&(!k||dayK(CL[k-1].ts)!==dayK(m.ts))?'<div class="chd">'+(dayK(m.ts)===dayK(Date.now())?'Bugun':dayK(m.ts))+'</div>':'';
+ return day+'<div class="chm'+(m.me?' me':'')+'">'+(m.me?'':'<span class="cha" aria-hidden="true">'+ini1(m.n)+'</span>')+
+  '<div class="chw"><button type="button" class="chb" data-a="y9msg" data-id="'+E(m.id)+'">'+(m.me?'':'<b class="chn">'+(W.m6lk?W.m6lk.n(E(m.n),m.lk):E(m.n))+'</b>')+
+  (m.q?'<span class="chq"><b>'+E(m.q.n)+'</b>'+E(m.q.t)+'</span>':'')+'<span class="cht" data-nl>'+E(m.t)+'</span><i class="chtm">'+hm(m.ts)+'</i></button>'+
+  (m.rx?'<div class="chrx">'+m.rx.map(r=>'<button type="button" class="'+(r[2]?'on':'')+'" data-a="y9rx" data-id="'+E(m.id)+'" data-e="'+r[0]+'">'+r[0]+' '+(+r[1]||0)+'</button>').join('')+'</div>':'')+
+  (SEL===m.id?'<div class="chact">'+RXS.map(e=>'<button type="button" data-a="y9rx" data-id="'+E(m.id)+'" data-e="'+e+'" aria-label="'+e+'">'+e+'</button>').join('')+'<button type="button" class="tx" data-a="y9reply" data-id="'+E(m.id)+'">Javob</button>'+(m.me?'':'<button type="button" class="tx" data-a="y9rep" data-id="'+E(m.id)+'">Shikoyat</button>')+'</div>':'')+'</div></div>'}
+function paint(stick){const o=q$('#y9cl');if(!o)return;const near=o.scrollHeight-o.scrollTop-o.clientHeight<80,top=o.scrollTop;
+ o.innerHTML=CL.length?CL.map(bubble).join(''):'<div class="chd">Hali xabar yo‘q — birinchi bo‘ling.</div>';o.scrollTop=stick||near?o.scrollHeight:top}
+function chatDraw(r){const first=!CL.length;CL=r.list||[];paint(first);wsOpen(r.ws);markSeen()}
+const chatGet=async()=>{if(!q$('#y9cl'))return chatStop();const room=CR,r=await call('y9.chat',{room},12000);if(room!==CR||!q$('#y9cl'))return;if(r&&r.e==='room'){chatStop();return chatDraw({list:[]})}if(r&&r.ok)chatDraw(r)};
+function chatStop(){clearInterval(ct);ct=0;if(WS){const w=WS;WS=null;try{w.close()}catch(e){}}}
+function wsOpen(t){if(!t||WS||typeof WebSocket!=='function'||!q$('#y9cl'))return;
+ try{const w=new WebSocket((location.protocol==='https:'?'wss://':'ws://')+location.host+'/api/chatws?t='+encodeURIComponent(t));WS=w;
+  w.onmessage=e=>{if(!q$('#y9cl'))return chatStop();if(e.data==='new')chatGet();else if(e.data==='typing'){const h=q$('#y9ty');if(h){h.hidden=false;clearTimeout(tyT);tyT=setTimeout(()=>{h.hidden=true},3000)}}};
+  w.onclose=()=>{if(WS===w)WS=null}}catch(e){}}
+A.y9chat=e=>{const d=(e&&e.dataset)||{};chatStop();CR=d.room||'';CL=[];RP=null;SEL='';
+ open(E(d.t||'Umumiy chat'),'<div class="chat"><div class="chl" id="y9cl" aria-live="polite"><div class="skel" aria-hidden="true"></div></div><div class="chty" id="y9ty" hidden>yozmoqda…</div><div class="chrp" id="y9rpb" hidden></div>'+
+  '<div class="chf"><textarea class="in" id="y9ct" rows="1" maxlength="300" placeholder="Xabar" aria-label="Xabar"></textarea><button type="button" class="chs" data-a="y9say" aria-label="Yuborish">➤</button></div></div>');
+ const t=q$('#y9ct');if(t&&t.addEventListener){t.addEventListener('input',()=>{if(WS&&WS.readyState===1&&Date.now()-tyS>2500){tyS=Date.now();WS.send('typing')}});t.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&!ev.shiftKey){ev.preventDefault();A.y9say(ev)}})}
+ // WS ochiq bo'lsa 30 s, bo'lmasa 5 s
+ let n=0;ct=setInterval(()=>{if(!q$('#y9cl'))return chatStop();n++;if(!(WS&&WS.readyState===1)||n%6===0)chatGet()},5000);return chatGet()};
+const chatDo=async(a,o)=>{const r=await call(a,Object.assign({room:CR},o),12000);if(!bad9(r)){CL=r.list||[];return true}};
+const rpDraw=()=>{const h=q$('#y9rpb');if(!h)return;h.hidden=!RP;h.innerHTML=RP?'<span><b>'+E(RP.n)+'</b>'+E(RP.t.slice(0,80))+'</span><button type="button" data-a="y9rpx" aria-label="Javobni bekor qilish">×</button>':''};
+let sending=false;
+A.y9say=async()=>{const t=q$('#y9ct');if(sending||!t||!t.value.trim())return;sending=true;const v=t.value,rp=RP;
+ try{if(await chatDo('y9.say',Object.assign({t:v},rp?{rp:rp.id}:{}))){if(t.value===v)t.value='';RP=null;rpDraw();paint(true);markSeen()}}finally{sending=false}};
+A.y9msg=e=>{SEL=SEL===e.dataset.id?'':e.dataset.id;paint()};
+A.y9reply=e=>{RP=CL.find(m=>m.id===e.dataset.id)||null;SEL='';rpDraw();paint();const t=q$('#y9ct');t&&t.focus&&t.focus()};
+A.y9rpx=()=>{RP=null;rpDraw()};
+A.y9rx=async e=>{SEL='';if(await chatDo('y9.react',{id:e.dataset.id,e:e.dataset.e}))paint()};
+A.y9rep=async e=>{SEL='';if(await chatDo('y9.report',{id:e.dataset.id})){paint();toast('Shikoyat yuborildi')}};
+// suhbatlar ro'yxati (Chat tabi) va o'qilmaganlar belgisi
+const unread=()=>(RM||[]).reduce((a,x)=>a+x.unread,0);
+function badge(){W.m6unread=unread();const R=K.R&&K.R();if(!R||!R.querySelectorAll)return;R.querySelectorAll('[data-unread]').forEach(e=>{const n=W.m6unread;e.textContent=n>99?'99+':n;e.hidden=!n})}
+function roomsHtml(){if(!RM)return '<div class="skel" aria-hidden="true"></div>';
+ return '<div class="n-grp n-chats">'+RM.map(x=>{const g=x.room==='g',f=x.room.startsWith('f:');
+  return '<button type="button" class="n-cell" data-a="y9chat" data-room="'+E(x.room)+'" data-t="'+E(x.title)+'"><span class="cav '+(f?'r':g?'k':'y')+'">'+(x.room?ini1(x.title):'d')+'</span><span class="tx"><b>'+E(x.title)+'</b><small>'+(x.last?E(x.last.n)+': '+E(x.last.t):'Hali xabar yo‘q')+'</small></span><span class="chmeta"><small>'+(x.last?hm(x.last.ts):'')+'</small>'+(x.unread?'<em>'+(x.unread>99?'99+':x.unread)+'</em>':'')+'</span></button>'}).join('')+'</div>'}
+W.m6yRoomsLoad=async force=>{if(!force&&Date.now()-rmT<20e3)return;rmT=Date.now();const r=await call('y9.rooms',{seen:seen()},12000);if(!r||!r.ok)return;RM=r.rooms;const R=K.R&&K.R(),h=R&&R.querySelector('.k-rooms');if(h)h.innerHTML=roomsHtml();badge()};
+W.m6yRooms=()=>{W.m6yRoomsLoad();return '<div class="k-rooms">'+roomsHtml()+'</div>'};
 /* 11. Vazifalar, Mavsum yo'li, OTM maqsadi (mukofot — tanga) */
 const bar=(h,n)=>'<div class="bar"><i style="width:'+Math.min(100,Math.round(h*100/Math.max(1,n)))+'%"></i></div>';
 const claim=(id,t,on,got)=>got?note('✓ Olingan'):btn('y10c',t,on?'yl':'wh',' data-id="'+id+'"'+(on?'':' disabled'));

@@ -32,7 +32,7 @@
  /* Kirish havolasi (index.html start_param → ?room/duel/hub/cert/prem/paid/sp) → v6 dagi joy.
     room — jonli seminar xonasi (25.11: m6xona.js; ?room=KOD&eski=1 — eski interfeys, zaxira); duel/cert — m6 ekrani; tab — bo‘lim (+ amal).
     24.11: noma’lum hub (uyga vazifa, maqsad — v6 da yo‘q) eski oqimga emas, Boshga */
- const HUB={shop:[0,'y9shop'],kz:[0,'y8kz'],daily:[0,'daily'],dt:[0,'daily'],contest:[2],top:[2,'reyting'],nz:[1],blitz:[1,'blits'],diag:[1,'diag'],smart:[1,'aqlli'],badges:[4],var:[1],modes:[1]};
+ const HUB={chat:[2],shop:[0,'y9shop'],kz:[0,'y8kz'],daily:[0,'daily'],dt:[0,'daily'],contest:[2],top:[2,'reyting'],nz:[1],blitz:[1,'blits'],diag:[1,'diag'],smart:[1,'aqlli'],badges:[4],var:[1],modes:[1]};
  G.m6route=s=>{const q=new URLSearchParams(s),sp=q.get('sp')||'',h=q.get('hub')||'',id=x=>String(x).replace(/[^A-Za-z0-9]/g,'').slice(0,16);
   if(q.get('room'))return {k:'room',id:id(q.get('room')).toUpperCase().slice(0,6)};   // spd dan oldin: seminar o‘rtasida sahifa qayta yuklansa — xonaga qaytadi
   if(q.get('spd'))return null;   // bu havola allaqachon ishlangan (sahifa qayta yuklangan)
@@ -147,7 +147,7 @@ function setTp(t,pct){const f=fanId();S.tp[f]=S.tp[f]||{};S.tp[f][t]=Math.max(+S
 /* ---------- ildiz, sarlavha, tablar ---------- */
 let R,SCR;
 const IC=['<path d="M12 3.2 2.8 10.6a1 1 0 0 0 1.25 1.56L5 11.4V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-8.6l.95.76a1 1 0 0 0 1.25-1.56z"/>','<path d="M7 6h10a5 5 0 0 1 4.9 6l-.8 4.2a3 3 0 0 1-5.2 1.4L14 15.5h-4l-1.9 2.1a3 3 0 0 1-5.2-1.4L2.1 12A5 5 0 0 1 7 6zm0 3.2a.9.9 0 0 0-.9.9v1H5.2a.9.9 0 0 0 0 1.8h.9v.9a.9.9 0 0 0 1.8 0v-.9h.9a.9.9 0 0 0 0-1.8h-.9v-1A.9.9 0 0 0 7 9.2zm9.5.3a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zm-2 2.6a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z"/>','<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6"/>','<path d="M4 5h16a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-3a2 2 0 0 0 0-4V7a2 2 0 0 1 2-2zm11 2v2h1.5V7zm0 4v2h1.5v-2zm0 4v2h1.5v-2z"/>','<circle cx="12" cy="8" r="4.2"/><path d="M3.5 20.2C4.6 16.4 8 14 12 14s7.4 2.4 8.5 6.2a.8.8 0 0 1-.8 1H4.3a.8.8 0 0 1-.8-1z"/>'];   // 28.11: namunadagi to'liq (filled) tab ikonkalari
-const TN=['Bosh','Mashq','DOYSE','Dars','Profil'];
+const TN=['Bosh','Mashq','Chat','Dars','Profil'];
 function notes(){const H=S.H||{},L=[];
  if(H.streak&&H.streak.streak&&!H.streak.today)L.push(['fire','Seriyangiz '+H.streak.streak+' kun — bugun ham vazifani bajaring, uzilmasin.',1,'daily']);
  if(H.dt&&!H.dt.done)L.push(['target','Bugungi vazifa: '+(H.dt.answered||0)+' / '+(H.dt.n||10)+' bajarildi.',1,'daily']);
@@ -162,17 +162,17 @@ const DT=()=>3;
 const TT=t=>TN[t];
 function hdr(){const unread=notes().filter(n=>n[2]).length,hr=new Date().getHours(),d=new Date(),tz=hr>=5&&hr<11?'Xayrli tong':hr<17?'Xayrli kun':hr<21?'Xayrli kech':'Xayrli tun';
  R.querySelector('.k-hdr').innerHTML=(S.tab?'<b class="n-tt">'+E(TT(S.tab))+'</b>':'<span class="n-gr"><b>'+tz+', '+E(firstName())+'</b><small>'+dayW[d.getDay()]+', '+d.getDate()+'-'+monW[d.getMonth()]+'</small></span>')+
-  (S.tab===0?'<button type="button" class="n-bell" data-a="notif" aria-label="Bildirishnomalar">'+ic('bell')+(unread?'<em>'+unread+'</em>':'')+'</button>':S.tab===4?'<button type="button" class="n-bell" data-a="modesheet" aria-label="Sozlamalar">'+ic('gear')+'</button>':'')+
+  (S.tab===0?'<button type="button" class="n-bell" data-a="tab" data-tab="2" aria-label="Chatlar">'+ic('chat')+'<em data-unread'+(W.m6unread?'':' hidden')+'>'+(W.m6unread||'')+'</em></button><button type="button" class="n-bell" data-a="notif" aria-label="Bildirishnomalar">'+ic('bell')+(unread?'<em>'+unread+'</em>':'')+'</button>':S.tab===4?'<button type="button" class="n-bell" data-a="modesheet" aria-label="Sozlamalar">'+ic('gear')+'</button>':'')+
   '<button type="button" class="n-coin" data-a="wallet" aria-label="Tangalar: '+fmt(coins())+'"><i aria-hidden="true"></i><span data-coin>'+fmt(coins())+'</span></button><button type="button" class="n-plus" data-a="coinplus" aria-label="Tanga olish">+</button>'}
 function modeSheet(){const o=(m,img,t,d)=>'<button type="button" class="k-mo'+(S.mode===m?' on':'')+'" data-a="mode" data-m="'+m+'" role="radio" aria-checked="'+(S.mode===m)+'"><img src="'+img+'" alt=""><span><b>'+t+'</b><small>'+d+'</small></span><i aria-hidden="true"></i></button>';
  sheet('<b class="k-st">Rejimni tanlang</b><div role="radiogroup" aria-label="Rejim">'+o('fan','img/l-doyse.webp','Yuridik fanlar','Universitet fanlari: mashq, seminar, duel')+(SERT?o('sert','img/l-aplus.webp','Milliy sertifikat','A+ tayyorlov: 40 qonun, testlar'):'')+'</div>'+
   '<button type="button" class="k-mo" data-a="lite" role="switch" aria-checked="'+S.lite+'">'+ic('bolt')+'<span><b>Oddiy rejim</b><small>Effektlar o‘chadi, tezroq ishlaydi</small></span><i aria-hidden="true"></i></button><span class="sm" style="text-align:center">Tanga, poyga va do‘kon ikkala rejimda bitta</span>')}
-function tabs(){R.querySelector('.k-tab').innerHTML=TN.map((n,i)=>'<button type="button" data-tab="'+i+'"'+(i===2?' class="k-mid"':'')+(S.tab===i?' aria-current="page"':'')+'>'+(i===2?'<span class="k-mlogo" aria-hidden="true"><img src="img/dz-salom.webp" alt=""></span>':'<svg viewBox="0 0 24 24" aria-hidden="true">'+IC[i]+'</svg>')+n+'</button>').join('')}
+function tabs(){R.querySelector('.k-tab').innerHTML=TN.map((n,i)=>'<button type="button" data-tab="'+i+'"'+(i===2?' class="k-mid"':'')+(S.tab===i?' aria-current="page"':'')+'>'+(i===2?'<span class="k-mlogo" aria-hidden="true"><img src="img/dz-salom.webp" alt=""></span>':'<svg viewBox="0 0 24 24" aria-hidden="true">'+IC[i]+'</svg>')+n+(i===2?'<em class="k-unr" data-unread'+(W.m6unread?'':' hidden')+'>'+(W.m6unread||'')+'</em>':'')+'</button>').join('')}
 function coinSet(v){if(S.H)S.H.coins=v;R.querySelectorAll('[data-coin]').forEach(e=>e.textContent=fmt(v))}
-function render(keep){R.classList.toggle('pr',pro());['th_tungi','th_konst','th_oltin'].forEach(t=>D.documentElement.classList.toggle(t,!!S.H&&S.H.th===t));R.classList.toggle('lite',S.lite);hdr();tabs();const y=SCR.scrollTop;
+function render(keep){R.classList.toggle('pr',pro());if(W.m6yRoomsLoad)W.m6yRoomsLoad();['th_tungi','th_konst','th_oltin'].forEach(t=>D.documentElement.classList.toggle(t,!!S.H&&S.H.th===t));R.classList.toggle('lite',S.lite);hdr();tabs();const y=SCR.scrollTop;
  R.classList.toggle('sx',S.mode==='sert');
- if(S.mode==='sert'){if(S.tab>4)S.tab=3;SCR.innerHTML=[sxBosh,sxMashq,sxDoyse,sxDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;sxLazy();if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===0)sxcdTick();if(S.tab===2)orbInit();if(S.tab===1&&W.m6yYaratOn)W.m6yYaratOn();if(S.tab===0||S.tab===2||S.tab===4)lazy();return}
- if(S.tab>4)S.tab=3;SCR.innerHTML=[vBosh,vMashq,vDoyse,vDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;
+ if(S.mode==='sert'){if(S.tab>4)S.tab=3;SCR.innerHTML=[sxBosh,sxMashq,()=>vChat()+sxDoyse(),sxDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;sxLazy();if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===0)sxcdTick();if(S.tab===2)orbInit();if(S.tab===1&&W.m6yYaratOn)W.m6yYaratOn();if(S.tab===0||S.tab===2||S.tab===4)lazy();return}
+ if(S.tab>4)S.tab=3;SCR.innerHTML=[vBosh,()=>vMashq()+vDoyse(),vChat,vDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;
  if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===2){sudTick();orbInit()}if(S.tab===1&&W.m6yYaratOn)W.m6yYaratOn();lazy()}
 function liteSet(v){S.lite=v;LSS('lite',v?1:0);R.classList.toggle('lite',v);R.querySelectorAll('[data-a="lite"]').forEach(e=>e.setAttribute('aria-checked',String(v)))}
 // 17.11: sekin telefonni o'lchaymiz (kadr tezligi + xotira); tanlov qilinmagan bo'lsa tavsiya oynasi, «Yo'q» → 7 kun so'ramaymiz. Tez telefonda hech narsa chiqmaydi.
@@ -458,13 +458,10 @@ async function startSer(){const r=await call('ser.get',{},12000);if(ER(r)==='loc
 /* ---------- DOYSE tabi ---------- */
 const CTF={klassik:'«Klassik»: 20 ta test savoli',tasnif:'«Tasnif marafoni»: 20 ta holatni toifaga ajrating',aralash:'«Aralash duel»: test + tasnif + juftlash'};   // center.mjs CT_FMTS, v33.js CTF bilan bir xil; davomiylik — center.mjs CT_MIN (16), sovrin — TOP-10 ga tanga
 // 28.11 (egasi 10-poll): DOYSE namunadek — Duel · Chatlar · Liga; Yarat → Mashq; Musobaqa, Sud zali, Ekotizim pastda (3D panjara)
+// 28.11 (16-poll): Chat tabi — suhbatlar; Duel va Liga Mashq tabiga ko'chdi
+function vChat(){return '<div class="h2">Suhbatlar</div>'+(W.m6yRooms?W.m6yRooms():'')}
 function vDoyse(){const H=S.H;if(!H)return skel(3);const rk=H.rank||{},NR=S.near,g=S.grp;
  let h=today({at:'data-a="duel"',k:E(String(rk.name||'Bronza').toUpperCase())+' LIGA'+(NR&&NR.place?' · #'+NR.place:''),t:'Duel',s:(S.dn>0?S.dn+' kishi kutyapti · ':'')+'10 savol · tasodifiy raqib',img:'img/r-n-duel-t.webp',btn:ic('swords')+' Chaqirish'});
- h+='<div class="h2">Chatlar</div><div class="n-grp n-chats">'+
-  '<button type="button" class="n-cell" data-a="y9chat"><span class="cav y">d</span><span class="tx"><b>Umumiy chat</b><small>Hamma talabalar</small></span><span class="chev">›</span></button>'+
-  (g&&g.gid?'<button type="button" class="n-cell" data-a="y9chat" data-room="g" data-t="'+E(g.gid)+'-guruh"><span class="cav k">'+E(g.gid)+'</span><span class="tx"><b>'+E(g.gid)+'-guruh <span class="n-tchr">ustoz</span></b><small>'+(g.teacher?'Ustoz '+E(g.teacher)+' · ':'')+(g.n||0)+' talaba</small></span><span class="chev">›</span></button>':'')+
-  (S.fr||[]).slice(0,6).map(f=>'<button type="button" class="n-cell" data-a="y9chat" data-room="f:'+E(f.id||'')+'" data-t="'+E(f.name)+'"><span class="cav r">'+E(f.ini)+'</span><span class="tx"><b>'+E(f.name)+'</b><small>'+(f.pair?'Juft seriya · ':'')+(f.streak?f.streak+' kun seriya':'Do‘st')+'</small></span><span class="chev">›</span></button>').join('')+
-  '<button type="button" class="n-cell" data-a="y8liga"><span class="cav k">'+ic('cap')+'</span><span class="tx"><b>OTM ligasi</b><small>Universitetlar bellashuvi</small></span><span class="chev">›</span></button></div>';
  h+='<div class="h2">Liga</div>';
  if(!NR)h+=NE.near?netE('near'):'<div class="skel" aria-hidden="true"></div>';
  else if(!((NR.top3&&NR.top3.length)||(NR.near&&NR.near.length)))h+='<div class="n-empty"><img src="img/dz-salom.webp" alt=""><b>Bu hafta hali natija yo‘q</b><p>Birinchi o‘yindan keyin reytingga tushasiz</p><button type="button" class="btn yl" data-a="tab" data-tab="1">▶ Birinchi o‘yin</button></div>';

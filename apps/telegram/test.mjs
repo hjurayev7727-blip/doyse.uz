@@ -183,7 +183,7 @@ for (const [a, b] of M6P) {
   assert.match(js, /Keyingi musobaqa hali e’lon qilinmagan/, 'Sud zali: e’lon qilinmagan holat');
   assert.match(js, /if\(SH\.length\)\{h\+='<div class="h2">Tanga do‘koni/, 'bo‘sh do‘kon yashirilsin');
   assert.match(js, /if\(!lv&&!bo\)return ''/, 'sinov natijasida bo‘sh karta yo‘q');
-  assert.match(js, /const HUB=\{shop:\[0,'y9shop'\]/, 'kanal «Do‘kon» tugmasi do‘konni ochadi');
+  assert.match(js, /shop:\[0,'y9shop'\]/, 'kanal «Do‘kon» tugmasi do‘konni ochadi');
   assert.doesNotMatch(js, /doyse\.uz\/#\/live/, 'jonli o‘yin Mini App ichida');
   assert.match(fs.readFileSync(path.join(HERE, 'src/m6y.js'), 'utf8'), /const rerender=[^\n]*tab:1/, 'Yarat tanlovi Mashq tabida qoladi');
 }
@@ -206,7 +206,7 @@ assert.match(html, /window\.M6=true;/, 'M6 doim yoqiq');
   assert.equal(md('?hub=daily&sp=hub_daily', { ls: 'sert' }), 'sert', 'hub havolasi rejimni o‘zgartirmaydi');
   assert.equal(ctx.m6route('?sp=sert'), null, 'startapp=sert — bo‘lim havolasi emas');
   const js = fs.readFileSync(path.join(HERE, 'src/m6.js'), 'utf8');
-  assert.match(js, /\[sxBosh,sxMashq,sxDoyse,sxDars,vProfil\]/, 'sertifikat rejimida menyu o‘sha 5 bo‘lim, Profil umumiy');
+  assert.match(js, /\[sxBosh,sxMashq,\(\)=>vChat\(\)\+sxDoyse\(\),sxDars,vProfil\]/, 'sertifikat rejimida menyu o‘sha 5 bo‘lim, Profil umumiy');
   // telefon yo'naltirish (DOY-0022 2-qadam): #dyw=<token> → dy_web, URL tozalanadi; Profil'da «Kompyuter ko‘rinishi» faqat brauzerda
   {
     const src = html.match(/if\(!IN_TG\)\{const m=\/\(\?:\^#\|&\)dyw=[^\n]*/)[0];
