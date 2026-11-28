@@ -10,6 +10,7 @@ export class ChatHub extends DurableObject {
     }
     const [client, server] = Object.values(new WebSocketPair());
     this.ctx.acceptWebSocket(server);
+    this.online();
     return new Response(null, { status: 101, webSocket: client });
   }
   cast(m, not) {
@@ -26,9 +27,13 @@ export class ChatHub extends DurableObject {
     ws.serializeAttachment({ t });
     this.cast('typing', ws);
   }
+  online(gone) {
+    this.cast('on:' + this.ctx.getWebSockets().filter(w => w !== gone).length, gone);
+  }
   webSocketClose(ws) {
     try {
       ws.close();
     } catch {}
+    this.online(ws);
   }
 }

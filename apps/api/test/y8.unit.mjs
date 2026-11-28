@@ -291,6 +291,8 @@ ok(
   ok(st.list.at(-1).stk === 'salom' && st.list.at(-1).t === '', 'chat: stiker');
   ok((await c9('y9.say', { stok: U2.stok, stk: '../x' })).err === 'short', 'chat: noma’lum stiker yo‘q');
   ok((await c9('y9.say', { stok: U2.stok, img: 'data:image/jpeg;base64,/9j/4AAQ' })).err === 'room', 'chat: umumiy xonaga rasm yo‘q');
+  ok((await c9('y9.pin', { stok: U2.stok, id })).err === 'room', 'chat: oddiy talaba umumiy xonada pin qilolmaydi');
+  ok(!(await c9('y9.chat', { stok: U2.stok })).canPin, 'chat: canPin yo‘q');
   const { quietHour, mentions } = await import('../src/y9.mjs');
   const L = [{ n: 'Vali A.', u: '9101' }, { n: 'Sami B.', u: '9102' }];
   ok(mentions(L, 'Salom @Sami, qalaysan').uids.join() === '9102', '@eslatma: tanilgan ism');

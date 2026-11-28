@@ -181,25 +181,27 @@ function bubble(m,k){const day=m.ts&&(!k||dayK(CL[k-1].ts)!==dayK(m.ts))?'<div c
   '<div class="chw"><button type="button" class="chb" data-a="y9msg" data-id="'+E(m.id)+'">'+(m.me?'':'<b class="chn">'+(W.m6lk?W.m6lk.n(E(m.n),m.lk):E(m.n))+'</b>')+
   (m.q?'<span class="chq"><b>'+E(m.q.n)+'</b>'+E(m.q.t)+'</span>':'')+body(m)+'<i class="chtm">'+hm(m.ts)+'</i></button>'+
   (m.rx?'<div class="chrx">'+m.rx.map(r=>'<button type="button" class="'+(r[2]?'on':'')+'" data-a="y9rx" data-id="'+E(m.id)+'" data-e="'+r[0]+'">'+r[0]+' '+(+r[1]||0)+'</button>').join('')+'</div>':'')+
-  (SEL===m.id?'<div class="chact">'+RXS.map(e=>'<button type="button" data-a="y9rx" data-id="'+E(m.id)+'" data-e="'+e+'" aria-label="'+e+'">'+e+'</button>').join('')+'<button type="button" class="tx" data-a="y9reply" data-id="'+E(m.id)+'">Javob</button>'+(m.me?'':'<button type="button" class="tx" data-a="y9at" data-id="'+E(m.id)+'" aria-label="Eslatish">@</button><button type="button" class="tx" data-a="y9rep" data-id="'+E(m.id)+'">Shikoyat</button>')+'</div>':'')+'</div></div>'}
+  (SEL===m.id?'<div class="chact">'+RXS.map(e=>'<button type="button" data-a="y9rx" data-id="'+E(m.id)+'" data-e="'+e+'" aria-label="'+e+'">'+e+'</button>').join('')+'<button type="button" class="tx" data-a="y9reply" data-id="'+E(m.id)+'">Javob</button>'+(CP?'<button type="button" class="tx" data-a="y9pin" data-id="'+E(m.id)+'">Pin</button>':'')+(m.me?'':'<button type="button" class="tx" data-a="y9at" data-id="'+E(m.id)+'" aria-label="Eslatish">@</button><button type="button" class="tx" data-a="y9rep" data-id="'+E(m.id)+'">Shikoyat</button>')+'</div>':'')+'</div></div>'}
 function paint(stick){const o=q$('#y9cl');if(!o)return;const near=o.scrollHeight-o.scrollTop-o.clientHeight<80,top=o.scrollTop;
  o.innerHTML=CL.length?CL.map(bubble).join(''):'<div class="chd">Hali xabar yo‘q — birinchi bo‘ling.</div>';o.scrollTop=stick||near?o.scrollHeight:top}
-function chatDraw(r){const first=!CL.length;CL=r.list||[];paint(first);wsOpen(r.ws);markSeen()}
+let CP=0;
+function pinDraw(r){CP=r.canPin||0;const h=q$('#y9pin');if(!h)return;const p=r.pin;h.hidden=!p;h.innerHTML=p?'<span><b>📌 '+E(p.n)+'</b>'+E(p.t)+'</span>'+(CP?'<button type="button" data-a="y9pin" data-id="" aria-label="Pinni olib tashlash">×</button>':''):''}
+function chatDraw(r){const first=!CL.length;CL=r.list||[];pinDraw(r);paint(first);wsOpen(r.ws);markSeen()}
 const chatGet=async()=>{if(!q$('#y9cl'))return chatStop();const room=CR,r=await call('y9.chat',{room},12000);if(room!==CR||!q$('#y9cl'))return;if(r&&r.e==='room'){chatStop();return chatDraw({list:[]})}if(r&&r.ok)chatDraw(r)};
 function chatStop(){clearInterval(ct);ct=0;if(WS){const w=WS;WS=null;try{w.close()}catch(e){}}}
 function wsOpen(t){if(!t||WS||typeof WebSocket!=='function'||!q$('#y9cl'))return;
  try{const w=new WebSocket((location.protocol==='https:'?'wss://':'ws://')+location.host+'/api/chatws?t='+encodeURIComponent(t));WS=w;
-  w.onmessage=e=>{if(!q$('#y9cl'))return chatStop();if(e.data==='new')chatGet();else if(e.data==='typing'){const h=q$('#y9ty');if(h){h.hidden=false;clearTimeout(tyT);tyT=setTimeout(()=>{h.hidden=true},3000)}}};
+  w.onmessage=e=>{if(!q$('#y9cl'))return chatStop();if(/^on:\d+$/.test(e.data)){const o=q$('#y9on');if(o){const n=+e.data.slice(3);o.hidden=n<2;o.textContent=n+' kishi shu yerda'}return}if(e.data==='new')chatGet();else if(e.data==='typing'){const h=q$('#y9ty');if(h){h.hidden=false;clearTimeout(tyT);tyT=setTimeout(()=>{h.hidden=true},3000)}}};
   w.onclose=()=>{if(WS===w)WS=null}}catch(e){}}
 A.y9chat=e=>{const d=(e&&e.dataset)||{};chatStop();CR=d.room||'';CL=[];RP=null;SEL='';
- open(E(d.t||'Umumiy chat'),'<div class="chat"><div class="chl" id="y9cl" aria-live="polite"><div class="skel" aria-hidden="true"></div></div><div class="chty" id="y9ty" hidden>yozmoqda…</div><div class="chrp" id="y9rpb" hidden></div>'+
+ open(E(d.t||'Umumiy chat'),'<div class="chat"><div class="chon" id="y9on" hidden></div><div class="chpin" id="y9pin" hidden></div><div class="chl" id="y9cl" aria-live="polite"><div class="skel" aria-hidden="true"></div></div><div class="chty" id="y9ty" hidden>yozmoqda…</div><div class="chrp" id="y9rpb" hidden></div>'+
   '<div class="chsp" id="y9stk" hidden>'+Object.keys(STK).map(k=>'<button type="button" data-a="y9st" data-k="'+k+'" aria-label="Stiker"><img src="'+STK[k]+'" alt=""></button>').join('')+'</div>'+
   '<div class="chf">'+(CR.startsWith('f:')?'<label class="chic" aria-label="Rasm yuborish">📎<input type="file" accept="image/*" id="y9img" hidden></label>':'')+'<button type="button" class="chic" data-a="y9stt" aria-label="Stikerlar">🙂</button><textarea class="in" id="y9ct" rows="1" maxlength="300" placeholder="Xabar" aria-label="Xabar"></textarea><button type="button" class="chs" data-a="y9say" aria-label="Yuborish">➤</button></div></div>');
  const f=q$('#y9img');if(f&&f.addEventListener)f.addEventListener('change',()=>sendImg(f));
  const t=q$('#y9ct');if(t&&t.addEventListener){t.addEventListener('input',()=>{if(WS&&WS.readyState===1&&Date.now()-tyS>2500){tyS=Date.now();WS.send('typing')}});t.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&!ev.shiftKey){ev.preventDefault();A.y9say(ev)}})}
  // WS ochiq bo'lsa 30 s, bo'lmasa 5 s
  let n=0;ct=setInterval(()=>{if(!q$('#y9cl'))return chatStop();n++;if(!(WS&&WS.readyState===1)||n%6===0)chatGet()},5000);return chatGet()};
-const chatDo=async(a,o)=>{const r=await call(a,Object.assign({room:CR},o),12000);if(!bad9(r)){CL=r.list||[];return true}};
+const chatDo=async(a,o)=>{const r=await call(a,Object.assign({room:CR},o),12000);if(!bad9(r)){CL=r.list||[];pinDraw(r);return true}};
 const rpDraw=()=>{const h=q$('#y9rpb');if(!h)return;h.hidden=!RP;h.innerHTML=RP?'<span><b>'+E(RP.n)+'</b>'+E(RP.t.slice(0,80))+'</span><button type="button" data-a="y9rpx" aria-label="Javobni bekor qilish">×</button>':''};
 let sending=false;
 A.y9say=async()=>{const t=q$('#y9ct');if(sending||!t||!t.value.trim())return;sending=true;const v=t.value,rp=RP;
@@ -214,6 +216,7 @@ async function sendImg(f){const file=f.files&&f.files[0];f.value='';if(!file||!/
 A.y9msg=e=>{SEL=SEL===e.dataset.id?'':e.dataset.id;paint()};
 A.y9reply=e=>{RP=CL.find(m=>m.id===e.dataset.id)||null;SEL='';rpDraw();paint();const t=q$('#y9ct');t&&t.focus&&t.focus()};
 A.y9rpx=()=>{RP=null;rpDraw()};
+A.y9pin=async e=>{SEL='';if(await chatDo('y9.pin',{id:e.dataset.id}))paint()};
 // @eslatma — server shu xonada yozgan ismni taniydi va egasiga bot xabari yuboradi
 A.y9at=e=>{const m=CL.find(v=>v.id===e.dataset.id),t=q$('#y9ct');SEL='';paint();if(!m||!t)return;t.value=(t.value?t.value.replace(/\s*$/,' '):'')+'@'+String(m.n).split(' ')[0]+' ';t.focus&&t.focus()};
 A.y9rx=async e=>{SEL='';if(await chatDo('y9.react',{id:e.dataset.id,e:e.dataset.e}))paint()};

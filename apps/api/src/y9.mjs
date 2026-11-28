@@ -164,12 +164,16 @@ const brief = m => (m.img ? '📷 Rasm' : m.stk ? 'Stiker' : m.t);
 const visible = L => L.filter(m => m.r.length < CHAT_HIDE);
 // signal xonasi nomi: kalitning o'zi (DM da pk lar bor) tashqariga chiqmaydi
 export const chatTicket = async key => (await sha('chws|' + key)).slice(0, 24);
+const canPin = (w, key) => key.startsWith('y9dm_') || !!w.staff;
 async function chatView(S, w, key = 'y9chat') {
   const L = visible((await S.get(key)) || []),
-    byId = new Map(L.map(m => [m.id, m]));
+    byId = new Map(L.map(m => [m.id, m])),
+    pin = byId.get(await S.get('pin_' + key));
   return {
     ok: 1,
     ws: await chatTicket(key),
+    ...(pin ? { pin: { id: pin.id, n: pin.n, t: brief(pin).slice(0, 80) } } : {}),
+    ...(canPin(w, key) ? { canPin: 1 } : {}),
     list: L.slice(-50).map(m => {
       const q = m.rp && byId.get(m.rp),
         rx = Object.entries(m.x || {}).map(([e, u]) => [e, u.length, u.includes(w.uid) ? 1 : 0]);
@@ -509,6 +513,17 @@ export const PUBLIC_Y9 = {
   async 'y9.rooms'(S, b) {
     const w = await me(S, b);
     return w ? chatRooms(S, w, b.seen) : { err: 'auth' };
+  },
+  async 'y9.pin'(S, b) {
+    const w = await me(S, b);
+    if (!w?.tg) return { err: 'auth' };
+    const key = await roomKey(S, w, b.room);
+    if (!key || !canPin(w, key)) return fail('room');
+    const id = String(b.id || ''),
+      has = ((await S.get(key)) || []).some(m => m.id === id);
+    await S.set('pin_' + key, has ? id : null); // bo'sh yoki noma'lum id — pin olib tashlanadi
+    await poke(S, key);
+    return chatView(S, w, key);
   },
   async 'y9.react'(S, b) {
     const w = await me(S, b);
