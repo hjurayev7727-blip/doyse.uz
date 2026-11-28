@@ -6,7 +6,7 @@
 import { whoAuth, paymeSiteOrder, COIN_PACKS } from './premium.mjs';
 import { shortName, PERM_GRS, friendPk } from './mini6.mjs';
 import { rl } from './sayt4.mjs';
-import { coinSpend, giveCoins, coinBal, coinEarned, looks } from './v33.mjs';
+import { coinSpend, giveCoins, coinBal, coinEarned, looks, coinStat } from './v33.mjs';
 import { tgOf, walletEnsure } from './hamyon.mjs';
 import { scoreOf } from './engage.mjs';
 import { isAdminTg } from './auth.mjs';
@@ -50,14 +50,20 @@ async function raceJoin(S, w) {
   }
   if (!s || now() > s.until || s.rows[w.uid]) return;
   await walletEnsure(S, w.pk, (await scoreOf(S, w.pk)).ok); // hamyon (va xush kelibsiz tangasi) qo'shilishdan oldin — poygaga sanalmasin
-  const e0 = await coinEarned(S, w.pk);
+  const cs0 = await coinStat(S, w.pk),
+    e0 = cs0.earned,
+    a0 = cs0.earned + cs0.spent;
   await kvUpdate(S, 'y9season', null, x =>
     !x || x.rows[w.uid]
       ? undefined
-      : { ...x, rows: { ...x.rows, [w.uid]: { n: shortName(w.name).name, pk: w.pk, e0 } } },
+      : { ...x, rows: { ...x.rows, [w.uid]: { n: shortName(w.name).name, pk: w.pk, e0, a0 } } },
   );
 }
 const TOPC = { t: 0, k: '', list: [] };
+const raceScore = async (S, r) => {
+  const c = await coinStat(S, r.pk);
+  return Math.max(0, r.a0 != null ? c.earned + c.spent - r.a0 : c.earned - r.e0);
+};
 export async function raceTop(S, s, n = 20, uid = '') {
   if (!s) return [];
   const key = s.until + ':' + Object.keys(s.rows).length;
@@ -67,7 +73,7 @@ export async function raceTop(S, s, n = 20, uid = '') {
       L = TOPC.list.map(x => ({ ...x }));
     if (r) {
       const me = L.find(x => x.uid === uid);
-      if (me) me.yb = Math.max(0, (await coinEarned(S, r.pk)) - r.e0);
+      if (me) me.yb = await raceScore(S, r);
       L.sort((a, b) => b.yb - a.yb);
     }
     return L.slice(0, n);
@@ -75,7 +81,7 @@ export async function raceTop(S, s, n = 20, uid = '') {
   // shortcut: har qatnashuvchi uchun hisob (5 daqiqa kesh); qatnashuvchilar minglab bo'lsa — jadvalga o'tkazish
   const L = [];
   for (const [uid, r] of Object.entries(s.rows))
-    L.push({ uid, name: r.n, yb: Math.max(0, (await coinEarned(S, r.pk)) - r.e0) });
+    L.push({ uid, name: r.n, yb: await raceScore(S, r) });
   L.sort((a, b) => b.yb - a.yb);
   Object.assign(TOPC, { t: now(), k: key, list: L });
   return L.slice(0, n);
@@ -244,6 +250,23 @@ export const PUBLIC_Y9 = {
   },
 
   // 28.11 (egasi 20-poll): noyob va undan yuqori xaridlar — ilovadagi «Yangi afsonalar»
+  // 28.11: Boylar (balans) va Kolleksionerlar (bezaklar darajasi) — do'kon qatnashchilari orasida, 5 daqiqa kesh
+  async 'y9.tops'(S, b) {
+    const s = await S.get('y9season'),
+      c = await S.get('y9tops');
+    if (c && now() - c.t < 300e3) return { ok: 1, ...c.v };
+    const R = Object.values(s?.rows || {}).slice(0, 500),
+      L = [];
+    for (const r of R) L.push({ pk: r.pk, name: r.n, ...(await coinStat(S, r.pk)) });
+    const lk = await looks(S, L.map(x => x.pk)),
+      out = (arr, f) => arr.slice(0, 10).map(x => ({ name: x.name, v: x[f], ...(lk.get(x.pk) ? { lk: lk.get(x.pk) } : {}) }));
+    const v = {
+      boy: out([...L].sort((a, z) => z.bal - a.bal), 'bal'),
+      kol: out(L.filter(x => x.kn).sort((a, z) => z.kol - a.kol), 'kn'),
+    };
+    await S.set('y9tops', { t: now(), v });
+    return { ok: 1, ...v };
+  },
   async 'y9.ann'(S, b) {
     return { ok: 1, list: ((await S.get('tg_ann')) || []).slice(0, 20) };
   },

@@ -214,8 +214,8 @@ ok(
     bought.yb === b0 + 20 &&
     bought.items[0].q === 0 &&
     bought.orders[0].st === 'new' &&
-    bought.season.mine === 120,
-  'do‘kon: tangaga sotib olindi, poyga sarfdan kamaymaydi ' + JSON.stringify(bought),
+    bought.season.mine === 220,
+  'do‘kon: tangaga sotib olindi, poygada topilgan + sarflangan sanaladi (28.11) ' + JSON.stringify(bought),
 );
 await a9('shop.order', { id: bought.orders[0].id, ok: '0' });
 await a9('shop.order', { id: bought.orders[0].id, ok: '0' });
@@ -309,6 +309,9 @@ ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: blokl
   put('fu_' + d0 + '_' + V.pk, { b: 1 });
   const cb = await coinBal(mkS(), V.pk), m1 = await mo({ k: 'fu', m: 'b' });
   ok(m1.ok && (await coinBal(mkS(), V.pk)) === cb - 60, 'more: 60 tanga — blits yana ochildi ' + JSON.stringify(m1));
+  await PUBLIC_Y9['y9.shop'](mkS(), { stok: V.stok }); // poygaga qo'shiladi
+  const tp = await PUBLIC_Y9['y9.tops'](mkS(), {});
+  ok(tp.ok && tp.boy.length >= 1 && tp.kol.some(x => x.lk?.nc === 'nc_tilla'), 'reyting: boylar va kolleksionerlar (bezak bilan) ' + JSON.stringify(tp.kol));
 }
 
 // --- 26.11: vazifalar va Mavsum yo'li ---

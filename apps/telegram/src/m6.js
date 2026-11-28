@@ -473,6 +473,8 @@ function vDoyse(){const H=S.H;if(!H)return skel(3);const rk=H.rank||{},NR=S.near
    (NR.top3||[]).map((x,k)=>row(k+1,E(x.name),'',x.xp,0,x.lk)).join('')+
    (NR.near||[]).filter(n=>n.place>3).map(n=>row(n.place,n.me?'Siz':E(n.name),n.me&&NR.toTop50>0&&NR.place>50?'TOP-50 gacha '+fmt(NR.toTop50)+' XP':'',n.xp,n.me,n.me?myLk():n.lk)).join('')+
    '<button type="button" class="n-cell" data-a="reyting"><span class="si ln">'+ic('trophy')+'</span><span class="tx"><b>To‘liq reyting</b></span><span class="chev">›</span></button></div>'}
+ const TP=S.tops,tl=(t,L,u)=>L&&L.length?'<div class="h2">'+t+'</div><div class="n-grp">'+L.slice(0,5).map((x,k)=>'<div class="n-cell"><span class="si p'+Math.min(k+1,4)+lkA(x.lk)+'">'+(k+1)+'</span><span class="tx"><b>'+lkN(E(x.name),x.lk)+'</b></span><b>'+fmt(x.v)+u+'</b></div>').join('')+'</div>':'';
+ if(TP)h+=tl('Boylar',TP.boy,' tanga')+tl('Kolleksionerlar',TP.kol,' bezak');   // 28.11: raqobat
  if(W.m6yGrid)h+=W.m6yGrid();
  const sd=H.sud||{},sz=S.sud||{},now=Date.now(),live=sd.live||(sd.open&&now>=sd.open&&now<sd.close),L=sudLeft(sd.open);
  const na=!live&&!sd.open&&!H.err;   // musobaqa hali e’lon qilinmagan — tugmalarsiz matn
@@ -1084,6 +1086,7 @@ function lazy(){const once=(k,f)=>{if(LZ[k])return;LZ[k]=1;f().then(e=>{if(e)NE[
  if(S.tab===0||S.tab===2)once('near',async()=>{const r=await call('m6.near',{fan:''});if(bad(r))return 1;S.near=r.ok?r:{top3:[],near:[]}});
  if(S.tab===0&&!S.cal)once('cal',async()=>{const c=await call('m6.cal',{});if(bad(c))return 1;S.cal=c&&c.ok?c:{days:[]}});   // 28.11: Bosh «Hafta» halqasi
  if(S.tab===2)once('sud',async()=>{const r=await call('m6.sud',{});if(bad(r))return 1;S.sud=r.ok?r:{}});
+ if(S.tab===2&&!S.tops)once('tops',async()=>{const r=await call('y9.tops',{});if(bad(r))return 1;S.tops=r&&r.ok?r:{boy:[],kol:[]}});
  if(S.tab===2&&!S.fr)once('fr',async()=>{const f=await call('m6.fr',{});if(bad(f))return 1;S.fr=f&&f.ok?f.list||[]:[]});   // 28.11: DOYSE chatlari — do'stlar
  if(S.tab===2||S.tab===3||S.tab===4)once('grp',async()=>{const r=await call('m6.grp',{});if(bad(r))return 1;S.grp=r.ok?r.grp||null:null});
  if(S.tab===3)once('dars',async()=>{const [t,ml]=await Promise.all([call('teams',{gr:me().sgr||me().gr}),pro()?call('m6.ml.list',{}):null]);S.live=t&&t.ok&&t.live&&String(typeof ld==='function'?ld('leftRoom',''):'')!==t.live?t.live:'';S.ml=ml&&ml.ok?ml.list:[]});

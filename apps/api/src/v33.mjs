@@ -276,6 +276,19 @@ async function annPush(S, w, it) {
     [{ n: String(w.name || '').trim().split(/\s+/).slice(0, 2).join(' '), id: it.id, it: it.n, r: it.r, ts: now() }, ...L].slice(0, 30),
   );
 }
+// 28.11 (egasi 20-poll): mavsum poygasi — topilgan + sarflangan (ishlatilgan) tanga; boylar — balans; kolleksiya — bezaklar darajasi bo'yicha
+export async function coinStat(S, pk) {
+  const ok = (await scoreOf(S, pk)).ok,
+    w = (await S.get(await wkOf(S, pk))) || { o0: ok };
+  const own = Object.keys(w.own || {}).map(id => SHOP_BY.get(id)).filter(x => x?.cos);
+  return {
+    earned: Math.max(0, ok - (w.o0 || 0) + (w.b || 0)),
+    spent: w.s || 0,
+    bal: coinsOf(w, ok),
+    kol: own.reduce((a, x) => a + ({ o: 1, n: 3, e: 8, a: 25 }[x.r] || 1), 0),
+    kn: own.length,
+  };
+}
 const coinsOf = (w, okTotal) => Math.max(0, okTotal - (w.o0 || 0) + (w.b || 0) - (w.s || 0));
 // Atomar o'zgartirish: json_set juftliklari (path, ifoda) + qo'shimcha WHERE shart. Qaytaradi: o'zgardimi
 async function wAtomic(S, pk, sets, where = '1', binds = []) {
