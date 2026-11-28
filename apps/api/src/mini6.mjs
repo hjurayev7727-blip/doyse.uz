@@ -536,7 +536,16 @@ export const PUBLIC_M6 = {
         cid,
         ts: t,
       });
-    return { ok: 1, fan, topic, ...(multi ? { topics: tps } : {}), tier: T.tier, qs: await withPeers(S, fan, out), cap, left };
+    return {
+      ok: 1,
+      fan,
+      topic,
+      ...(multi ? { topics: tps } : {}),
+      tier: T.tier,
+      qs: await withPeers(S, fan, out),
+      cap,
+      left,
+    };
   },
   // Yakun: {fan, topic | topics[], res:[{id, a}]} → {xp, coin, pct, tp:{mavzu: foiz}, left}. Faqat oxirgi berilgan to'plam, bir marta; har savol o'z mavzusiga yoziladi.
   // 16.11: a — talaba javobi (variant indeksi, multi — massiv, num — son); to'g'riligini server javob kaliti (cs) bilan baholaydi, mijozning «ok» i hisobga olinmaydi

@@ -153,11 +153,16 @@ ok(
 {
   const q0 = (await call('m6.tq', { stok: V.stok, fan: 'jh', topic: 'm01', n: 40, types: ['tf'] })).qs[0];
   ok(q0 && !q0.pc, 'foiz: namuna yetarli bo‘lmasa yo‘q');
-  D.prepare("INSERT OR REPLACE INTO kv (k, v) VALUES (?, ?)").run('qs_jh_' + q0.id, JSON.stringify([15, 5]));
-  const q1 = (await call('m6.tq', { stok: V.stok, fan: 'jh', topic: 'm01', n: 40, types: ['tf'] })).qs.find(q => q.id === q0.id);
+  D.prepare('INSERT OR REPLACE INTO kv (k, v) VALUES (?, ?)').run('qs_jh_' + q0.id, JSON.stringify([15, 5]));
+  const q1 = (await call('m6.tq', { stok: V.stok, fan: 'jh', topic: 'm01', n: 40, types: ['tf'] })).qs.find(
+    q => q.id === q0.id,
+  );
   ok(q1?.pc?.join() === '75,25', 'foiz: variantlar bo‘yicha ' + JSON.stringify(q1?.pc));
   await call('m6.tq.done', { stok: V.stok, fan: 'jh', topic: 'm01', res: [{ id: q0.id, a: 1 }] });
-  ok(JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('qs_jh_' + q0.id).v).join() === '15,6', 'foiz: yakunda sanaladi');
+  ok(
+    JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('qs_jh_' + q0.id).v).join() === '15,6',
+    'foiz: yakunda sanaladi',
+  );
 }
 
 // --- m6.tq.done tekshiruvi ---

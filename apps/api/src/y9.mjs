@@ -247,7 +247,9 @@ async function notify(S, w, tg, key, text) {
     chat_id: tg,
     text: '💬 ' + shortName(w.name).name + ': ' + text.slice(0, 120),
     reply_markup: {
-      inline_keyboard: [[{ text: 'Chatni ochish', url: 'https://t.me/' + botName(S.env || {}) + '?startapp=hub_chat' }]],
+      inline_keyboard: [
+        [{ text: 'Chatni ochish', url: 'https://t.me/' + botName(S.env || {}) + '?startapp=hub_chat' }],
+      ],
     },
   });
 }
@@ -589,7 +591,20 @@ export const PUBLIC_Y9 = {
     );
     await poke(S, key);
     // egasi 28.11: bot xabari faqat shaxsiy xabar va @eslatma uchun (10 daq 1 ta, 23–08 jim)
-    if (key.startsWith('y9dm_')) await notify(S, w, await tgOf(S, key.slice(5).split('_').find(p => p !== String(w.pk))), key, brief({ t, img, stk }));
+    if (key.startsWith('y9dm_'))
+      await notify(
+        S,
+        w,
+        await tgOf(
+          S,
+          key
+            .slice(5)
+            .split('_')
+            .find(p => p !== String(w.pk)),
+        ),
+        key,
+        brief({ t, img, stk }),
+      );
     else
       for (const u of at.uids.filter(u => u !== w.uid && /^\d+$/.test(u)).slice(0, 3))
         await notify(S, w, Number(u), key, t);
