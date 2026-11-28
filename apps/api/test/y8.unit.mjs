@@ -560,5 +560,41 @@ ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
   );
 }
 
+// --- 28.11: talabalar bozori va Sahna ---
+{
+  const { PUBLIC_BOZOR: B, ADMIN_BOZOR: AB } = await import('../src/bozor.mjs');
+  const { coinStat, giveCoins: gc } = await import('../src/v33.mjs');
+  const S1 = await user(9301, 'Sotuvchi Talaba'),
+    X1 = await user(9302, 'Xaridor Talaba');
+  const go = (a, b) => B[a](mkS(), b);
+  const text = 'Konstitutsiyaviy huquq bo‘yicha qisqa konspekt. '.repeat(4);
+  ok(
+    (await go('mk.add', { stok: S1.stok, title: 'Konspekt 1', text, price: 5 })).err === 'price',
+    'bozor: narx chegarasi',
+  );
+  const a1 = await go('mk.add', { stok: S1.stok, title: 'Konspekt 1', text, price: 100 });
+  const id = a1.items?.find(x => x.mine)?.id;
+  ok(a1.ok && id, 'bozor: topshirildi ' + JSON.stringify(a1).slice(0, 120));
+  ok((await go('mk.buy', { stok: X1.stok, id })).err === 'item', 'bozor: tasdiqsiz sotilmaydi');
+  await AB['mk.ok'](mkS(), { id });
+  await gc(mkS(), X1.pk, 500);
+  await gc(mkS(), S1.pk, 0); // sotuvchi hamyoni (xush kelibsiz coini) oldindan ochiladi
+  const s0 = await coinStat(mkS(), S1.pk),
+    x0 = await coinStat(mkS(), X1.pk);
+  const [b1, b2] = await Promise.all([1, 2].map(() => go('mk.buy', { stok: X1.stok, id })));
+  ok([b1, b2].filter(r => r.ok).length === 1, 'bozor: ikki marta yechilmaydi ' + JSON.stringify([b1.err, b2.err]));
+  const s1 = await coinStat(mkS(), S1.pk),
+    x1 = await coinStat(mkS(), X1.pk);
+  ok(s1.bal - s0.bal === 90 && x0.bal - x1.bal === 100, 'bozor: 10% komissiya');
+  const race = c => c.earned + c.spent - c.mk;
+  ok(race(s1) === race(s0) && race(x1) === race(x0), 'bozor: poyga balli o‘zgarmaydi');
+  ok((await go('mk.read', { stok: X1.stok, id })).text.startsWith('Konstitutsiyaviy'), 'bozor: xaridor o‘qiydi');
+  await AB['sh.event'](mkS(), { title: 'Ochiq efir', at: '2099-01-10 19:00' });
+  const h = await go('sh.home', { stok: X1.stok });
+  const r = await go('sh.rsvp', { stok: X1.stok, id: h.events[0].id });
+  ok(r.events[0].me === 1 && r.events[0].n === 1, 'sahna: qatnashaman');
+  ok((await go('sh.add', { stok: X1.stok, title: 'Nutqim bir', aud: 'AAAA' })).err === 'bad', 'sahna: yaroqsiz ovoz');
+}
+
 console.log(bad.length ? 'YIQILDI:\n - ' + bad.join('\n - ') : `y8.unit: ${pass}/${pass} OK`);
 process.exit(bad.length ? 1 : 0);

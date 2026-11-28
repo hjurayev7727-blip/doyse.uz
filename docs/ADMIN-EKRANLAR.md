@@ -1,8 +1,8 @@
 # Admin v3: ekran → amal jadvali
-YASALGAN — `node apps/admin/scripts/ekranlar.mjs` (qo'lda tahrirlamang). Jami 305 amal: ekranda 213, ustoz dars vositasi (faqat zaxira) 30, faqat zaxira 62.
+YASALGAN — `node apps/admin/scripts/ekranlar.mjs` (qo'lda tahrirlamang). Jami 311 amal: ekranda 217, ustoz dars vositasi (faqat zaxira) 30, faqat zaxira 64.
 Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar» → umumiy forma (`/amal/<tomon>/<amal>`) orqali ishlaydi (tasdiq oynasi + jurnal bilan).
 
-## Ekranlarda (213)
+## Ekranlarda (217)
 | Tomon | Amal | Nima | Turi | Ekran |
 |---|---|---|---|---|
 | A+ | `r.bottexts` | Bot matnlari | ko'rish | Sozlamalar va matnlar |
@@ -126,6 +126,8 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `fan.st` | Fanlar holati | ko'rish | Kontent, Sozlamalar va matnlar |
 | DOYSE | `g31.adm` | O'yinlar (g31) boshqaruv ro'yxati | ko'rish | Kontent |
 | DOYSE | `g31.set` | O'yin sozlamasi | o'zgartiradi | Kontent |
+| DOYSE | `mk.official` | Bozorga DOYSE materiali qo'shish | o'zgartiradi | Kontent |
+| DOYSE | `mk.queue` | Bozor: tasdiq kutayotgan materiallar | ko'rish | Kontent |
 | DOYSE | `news.add` | Yangilik qo'shish | o'zgartiradi | Kontent |
 | DOYSE | `news.del` | Yangilik o'chirish | o'zgartiradi | Kontent |
 | DOYSE | `news.drafts` | Yangilik qoralamalari | ko'rish | Kontent, Bugun / Pul |
@@ -138,6 +140,8 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `qz.list` | Savol muharriri: ro'yxat | ko'rish | Kontent |
 | DOYSE | `qz.reset` | Savolni aslga qaytarish | o'zgartiradi | Kontent |
 | DOYSE | `qz.save` | Savolni saqlash | o'zgartiradi | Kontent |
+| DOYSE | `sh.event` | Sahna: ustoz efiri e'loni (vaqt: 2026-12-01 19:00) | o'zgartiradi | Kontent |
+| DOYSE | `sh.queue` | Sahna: tasdiq kutayotgan chiqishlar | ko'rish | Kontent |
 | DOYSE | `ug.cat` | Katalog + shikoyatlar | ko'rish | Kontent |
 | DOYSE | `ug.feat` | O'yinni «Tavsiya» qilish | o'zgartiradi | Kontent |
 | DOYSE | `ug.hide` | Katalogdan yashirish | o'zgartiradi | Kontent |
@@ -253,7 +257,7 @@ Hech bir amal yo'qolmagan: ekranda bo'lmaganlari ham menyudagi «Boshqa amallar�
 | DOYSE | `qvz.list` | Quiz vazifalari va natijalar | ko'rish | — |
 | DOYSE | `qvz.new` | Quiz vazifasi yaratish | o'zgartiradi | — |
 
-## Faqat zaxirada — qolganlari (62)
+## Faqat zaxirada — qolganlari (64)
 Bir martalik/eskirgan tuzatishlar, kirish (parol, token), cron qo'lda ishga tushirish, xom eksport va ekranga hali chiqmagan kam ishlatiladigan amallar.
 | Tomon | Amal | Nima | Turi | Ekran |
 |---|---|---|---|---|
@@ -294,14 +298,16 @@ Bir martalik/eskirgan tuzatishlar, kirish (parol, token), cron qo'lda ishga tush
 | DOYSE | `whoami` | Kim kirganini aniqlash (rol, guruhlar) | ko'rish | — |
 | DOYSE | `bank.all` | Savollar banki (to'liq) | ko'rish | — |
 | DOYSE | `chat.del` | Chat yozuvini o'chirish (ban=1 — muallifni bloklash) | o'zgartiradi | — |
-| DOYSE | `coin.ban` | Tanga bloki (off=1 — ochish) | o'zgartiradi | — |
-| DOYSE | `coin.log` | Tanga jurnali (stavka, bozor, ustoz, sovg'a) va bloklanganlar | ko'rish | — |
 | DOYSE | `dhn.setup` | DHN guruhi bir martalik sozlash | o'zgartiradi | — |
 | DOYSE | `kazus.add` | Yopiq kazus qo'shish (variantlar har qatorda) | o'zgartiradi | — |
+| DOYSE | `mk.no` | Bozor materialini rad etish | o'zgartiradi | — |
+| DOYSE | `mk.ok` | Bozor materialini tasdiqlash | o'zgartiradi | — |
 | DOYSE | `news.set` | Yangiliklarni almashtirish | o'zgartiradi | — |
 | DOYSE | `qonun.add` | «Qonun o'zgardi» yozuvi (del — o'chirish) | o'zgartiradi | — |
 | DOYSE | `qz.check` | Savolni tekshirish | ko'rish | — |
 | DOYSE | `season.open` | Mavsum poygasini ochish (reyting noldan) | o'zgartiradi | — |
+| DOYSE | `sh.no` | Sahna chiqishini rad etish | o'zgartiradi | — |
+| DOYSE | `sh.ok` | Sahna chiqishini tasdiqlash | o'zgartiradi | — |
 | DOYSE | `shop.del` | Sovg'ani o'chirish | o'zgartiradi | — |
 | DOYSE | `shop.item` | Sovg'a qo'shish (tangada; grand=1 — mavsum bosh sovrini) | o'zgartiradi | — |
 | DOYSE | `shop.order` | Sovg'a buyurtmasi: topshirildi (1) yoki rad (0 — tanga qaytadi) | o'zgartiradi | — |

@@ -466,6 +466,7 @@ export async function coinStat(S, pk) {
   return {
     earned: Math.max(0, Math.floor(ok - (w.o0 || 0) + (w.b || 0))),
     spent: w.s || 0,
+    mk: w.mk || 0,
     bal: coinsOf(w, ok),
     kol: own.reduce((a, x) => a + ({ o: 1, n: 3, e: 8, a: 25 }[x.r] || 1), 0),
     kn: own.length,
@@ -1520,6 +1521,11 @@ export async function coinSpend(S, pk, n) {
     [ok],
   );
   return { ok: done, coin: coinsOf((await walGet(S, pk)) || {}, ok) };
+}
+// bozor aylanmasi (xarid ham, sotuv ham): poyga ballidan ayiriladi
+export async function mkFlow(S, pk, n) {
+  if (isKo(pk) || !n) return false;
+  return wAtomic(S, pk, [['$.mk', J('$.mk') + ' + ' + n]]);
 }
 export async function giveCoins(S, pk, n) {
   await walletEnsure(S, pk, (await scoreOf(S, pk)).cok);

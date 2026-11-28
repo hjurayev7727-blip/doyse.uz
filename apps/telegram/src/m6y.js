@@ -133,7 +133,7 @@ const fm=n=>Number(n||0).toLocaleString('ru-RU').replace(/,/g,' ');
 const pod=(x,n)=>x?'<div class="y4p q'+n+'"><span>'+E(x.name.slice(0,1))+'</span><b>'+E(x.name)+'</b><div><strong>'+n+'</strong><small>'+fm(x.yb)+' coin</small></div></div>':'<div class="y4p"></div>';
 /* 26.11 (egasi): yagona valyuta — coin. Paketlar (Payme) → do'kon → mavsum poygasi (bosh sovrin, 1-o'rin). Poyga — mavsumda TOPILGAN coin */
 // 28.11 (egasi 12-poll): bitta DOYSE Shop — Coin · Bezaklar · Bozor
-const seg=k=>'<div class="k-shseg">'+[['coin','Coin','y9top'],['sov','Sovrinlar','y9shop'],['bez','Bezaklar','deco'],['bozor','Bozor','y9bz']].map(x=>'<button type="button" data-a="'+x[2]+'" aria-pressed="'+(k===x[0])+'">'+x[1]+'</button>').join('')+'</div>';
+const seg=k=>'<div class="k-shseg">'+[['coin','Coin','y9top'],['sov','Sovrinlar','y9shop'],['bez','Bezaklar','deco'],['bozor','Bozor','y9bz'],['mk','Konspektlar','y9mk']].map(x=>'<button type="button" data-a="'+x[2]+'" aria-pressed="'+(k===x[0])+'">'+x[1]+'</button>').join('')+'</div>';
 function shopDraw(r){SH=r;const S=r.season,grand=r.items.filter(x=>x.grand),items=r.items.filter(x=>!x.grand),top=S?S.top:[],mine=S?S.mine:0,gap=top.length&&S.place!==1?Math.max(1,top[0].yb-mine+1):0;
  set(seg('sov')+scene('r17/b-reyting','<span class="y4bal">'+ic('coin')+' '+fm(r.yb)+'</span>')+
  btn('y9top','+ Coin olish','wh')+
@@ -215,14 +215,15 @@ async function sendImg(f){const file=f.files&&f.files[0];f.value='';if(!file||!/
  try{const im=new Image();im.src=u;await im.decode();const k=Math.min(1,1280/Math.max(im.naturalWidth,im.naturalHeight)),c=D.createElement('canvas');c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);
   toast('Rasm yuborilmoqda…');if(await chatDo('y9.say',{img:c.toDataURL('image/jpeg',0.82)})){paint(true);markSeen()}}
  catch(e){toast('Rasmni ochib bo‘lmadi')}finally{URL.revokeObjectURL(u)}}
-// ovoz: bosib yoziladi, yana bosilsa yuboriladi; 30 s da o'zi to'xtaydi
+// ovoz: bosib yoziladi, yana bosilsa tugaydi; 30 s da o'zi to'xtaydi (chat va Sahna)
 let REC=null;
-A.y9mic=async()=>{if(REC)return REC.stop();let st;try{st=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){return toast('Mikrofonga ruxsat berilmadi')}
- const parts=[],r=new MediaRecorder(st,{audioBitsPerSecond:24000}),room=CR,btn=q$('#y9mic'),end=setTimeout(()=>r.state!=='inactive'&&r.stop(),30000);
+async function rec(btn,done){if(REC)return REC.stop();let st;try{st=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){return toast('Mikrofonga ruxsat berilmadi')}
+ const parts=[],r=new MediaRecorder(st,{audioBitsPerSecond:24000}),end=setTimeout(()=>r.state!=='inactive'&&r.stop(),30000),old=btn?btn.textContent:'';
  r.ondataavailable=ev=>parts.push(ev.data);
- r.onstop=()=>{clearTimeout(end);REC=null;st.getTracks().forEach(x=>x.stop());if(btn)btn.textContent='🎤';if(room!==CR||!q$('#y9cl'))return;
-  const fr=new FileReader();fr.onload=async()=>{if(await chatDo('y9.say',{aud:String(fr.result).replace(/^data:[^,]*,/,'')})){paint(true);markSeen()}};fr.readAsDataURL(new Blob(parts,{type:r.mimeType}))};
- REC=r;r.start();if(btn)btn.textContent='⏹';toast('Yozilmoqda… yuborish uchun yana bosing')};
+ r.onstop=()=>{clearTimeout(end);REC=null;st.getTracks().forEach(x=>x.stop());if(btn)btn.textContent=old;
+  const fr=new FileReader();fr.onload=()=>done(String(fr.result).replace(/^data:[^,]*,/,''));fr.readAsDataURL(new Blob(parts,{type:r.mimeType}))};
+ REC=r;r.start();if(btn)btn.textContent='⏹';toast('Yozilmoqda… tugatish uchun yana bosing')}
+A.y9mic=()=>{const room=CR;return rec(q$('#y9mic'),async aud=>{if(room===CR&&q$('#y9cl')&&await chatDo('y9.say',{aud})){paint(true);markSeen()}})};
 A.y9duel=async()=>{const r=await call('duel.new',{},12000);if(r&&r.err==='premium')return toast('Duel yaratish — Premium’da');if(!r||!r.id)return toast('Chaqiruv yaratilmadi');
  if(await chatDo('y9.say',{duel:r.id})){paint(true);markSeen();toast('Chaqiruv yuborildi')}};
 A.y9msg=e=>{SEL=SEL===e.dataset.id?'':e.dataset.id;paint()};
@@ -233,6 +234,28 @@ A.y9pin=async e=>{SEL='';if(await chatDo('y9.pin',{id:e.dataset.id}))paint()};
 A.y9at=e=>{const m=CL.find(v=>v.id===e.dataset.id),t=q$('#y9ct');SEL='';paint();if(!m||!t)return;t.value=(t.value?t.value.replace(/\s*$/,' '):'')+'@'+String(m.n).split(' ')[0]+' ';t.focus&&t.focus()};
 A.y9rx=async e=>{SEL='';if(await chatDo('y9.react',{id:e.dataset.id,e:e.dataset.e}))paint()};
 A.y9rep=async e=>{SEL='';if(await chatDo('y9.report',{id:e.dataset.id})){paint();toast('Shikoyat yuborildi')}};
+/* 28.11 (egasi 18-poll): talabalar bozori (konspekt) va Sahna — hammasi moderatsiyadan o'tadi (server: bozor.mjs) */
+const BZE={title:'Sarlavha 5–60 belgi bo‘lsin, havolasiz',text:'Matn kamida 100 belgi bo‘lsin',price:'Narx 10–500 coin',coin:'Coin yetmaydi',done:'Bu material sizda bor',item:'Material topilmadi',slow:'Kunlik chegara tugadi — ertaga urining',ban:'Bozordan foydalanish cheklangan',bad:'Yuborib bo‘lmadi'};
+const bzFail=r=>{if(r&&r.ok)return false;toast(BZE[r&&r.err]||'Ulanishda xato — qayta urining');return true};
+const WAIT={wait:'Tekshirilmoqda',no:'Rad etilgan',ok:'E’lon qilingan'};
+let BZL=null;
+function mkDraw(r){BZL=r;set(seg('mk')+note('Hisobingizda '+fm(r.coin)+' coin')+(r.items.length?r.items.map(x=>card('<b>'+E(x.title)+'</b>'+note(E(x.n)+(x.sold?' · '+(+x.sold)+' marta olingan':'')+(x.mine?' · '+WAIT[x.st]:''))+
+  (x.mine||x.own?btn('mkread','O‘qish','wh',' data-id="'+E(x.id)+'"'):btn('mkbuy',ic('coin')+' '+fm(x.price)+' — sotib olish','yl',' data-id="'+E(x.id)+'"')))).join(''):card(note('Hali material yo‘q — birinchi bo‘ling.')))+btn('mkform','Konspekt sotish','wh'))}
+A.y9mk=async()=>{const r=await load('Konspektlar','mk.home');if(r&&!bzFail(r))mkDraw(r)};
+A.mkform=()=>set(seg('mk')+card('<label class="sm" for="k-mkt">Sarlavha</label><input class="in" id="k-mkt" maxlength="60"><label class="sm" for="k-mkx">Matn (100–4000 belgi)</label><textarea class="in" id="k-mkx" rows="8" maxlength="4000"></textarea><label class="sm" for="k-mkp">Narx (10–500 coin)</label><input class="in" id="k-mkp" type="number" inputmode="numeric" min="10" max="500" value="30">'+note('Material tekshiruvdan o‘tgach bozorga chiqadi. Sotuvdan 90 foizi sizga.')+btn('mksend','Tekshiruvga yuborish')));
+A.mksend=e=>busy(e,async()=>{const v=id=>(q$(id)||{}).value||'';const r=await call('mk.add',{title:v('#k-mkt'),text:v('#k-mkx'),price:+v('#k-mkp')},15000);if(!bzFail(r)){mkDraw(r);toast('Tekshiruvga yuborildi')}});
+A.mkbuy=e=>busy(e,async()=>{const id=e.dataset.id,r=await call('mk.buy',{id},12000);if(!bzFail(r)){mkDraw(r);toast('Sotib olindi')}});
+A.mkread=e=>busy(e,async()=>{const r=await call('mk.read',{id:e.dataset.id},12000);if(!bzFail(r))set(seg('mk')+card('<b>'+E(r.title)+'</b>'+note(E(r.n))+'<p style="white-space:pre-wrap">'+E(r.text)+'</p>')+btn('y9mk','‹ Ro‘yxatga','wh'))});
+function shDraw(r){const at=t=>new Date(t).toLocaleString('ru-RU',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
+ set('<div class="h2">Ustoz efirlari</div>'+(r.events.length?r.events.map(x=>card('<b>'+E(x.title)+'</b>'+note(at(x.ts)+' · '+(+x.n)+' kishi qatnashadi')+btn('shgo',x.me?'✓ Qatnashaman':'Qatnashaman',x.me?'wh':'yl',' data-id="'+E(x.id)+'" aria-pressed="'+!!x.me+'"'))).join(''):card(note('Hozircha e’lon yo‘q.')))+
+  '<div class="h2">Talabalar chiqishi</div>'+r.items.map(x=>card('<b>'+E(x.title)+'</b>'+note(E(x.n)+(x.mine?' · '+WAIT[x.st]:'')+(x.votes?' · ★ '+(+x.avg)+' ('+(+x.votes)+')':''))+(/^\/api\/sahna\/[a-z0-9]{20}\.(webm|mp4|ogg)$/.test(x.aud||'')?'<audio class="chau" controls preload="none" src="'+x.aud+'"></audio>':'')+
+   (!x.mine&&x.st!=='wait'?'<div class="shr5" role="group" aria-label="Baholash">'+[1,2,3,4,5].map(v=>'<button type="button" data-a="shrate" data-id="'+E(x.id)+'" data-v="'+v+'" aria-label="'+v+' ball" aria-pressed="'+(x.my===v)+'">'+(v<=x.my?'★':'☆')+'</button>').join('')+'</div>':''))).join('')+
+  (typeof MediaRecorder==='function'?card('<label class="sm" for="k-sht">Mavzu</label><input class="in" id="k-sht" maxlength="60">'+note('30 soniyagacha ovozli chiqish. Tekshiruvdan o‘tgach hamma eshitadi.')+btn('shrec','🎤 Yozish')):''))}
+A.y9sh=async()=>{const r=await load('Sahna','sh.home');if(r&&!bzFail(r))shDraw(r)};
+A.shgo=e=>busy(e,async()=>{const r=await call('sh.rsvp',{id:e.dataset.id},12000);if(!bzFail(r))shDraw(r)});
+A.shrate=e=>busy(e,async()=>{const r=await call('sh.rate',{id:e.dataset.id,v:+e.dataset.v},12000);if(!bzFail(r))shDraw(r)});
+A.shrec=e=>{const title=((q$('#k-sht')||{}).value||'').trim();if(!REC&&title.length<5)return toast('Avval mavzuni yozing (kamida 5 belgi)');
+ return rec(e,async aud=>{const r=await call('sh.add',{title,aud},20000);if(!bzFail(r)){shDraw(r);toast('Tekshiruvga yuborildi')}})};
 // suhbatlar ro'yxati (Chat tabi) va o'qilmaganlar belgisi
 const unread=()=>(RM||[]).reduce((a,x)=>a+x.unread,0);
 function badge(){W.m6unread=unread();const R=K.R&&K.R();if(!R||!R.querySelectorAll)return;R.querySelectorAll('[data-unread]').forEach(e=>{const n=W.m6unread;e.textContent=n>99?'99+':n;e.hidden=!n})}

@@ -9,6 +9,7 @@ import { rl } from './sayt4.mjs';
 import {
   coinSpend,
   giveCoins,
+  mkFlow,
   coinBal,
   looks,
   coinStat,
@@ -108,17 +109,19 @@ async function raceJoin(S, w) {
   await walletEnsure(S, w.pk, (await scoreOf(S, w.pk)).cok); // hamyon (va xush kelibsiz coinsi) qo'shilishdan oldin — poygaga sanalmasin
   const cs0 = await coinStat(S, w.pk),
     e0 = cs0.earned,
-    a0 = cs0.earned + cs0.spent;
+    a0 = cs0.earned + cs0.spent,
+    m0 = cs0.mk;
   await kvUpdate(S, 'y9season', null, x =>
     !x || x.rows[w.uid]
       ? undefined
-      : { ...x, rows: { ...x.rows, [w.uid]: { n: shortName(w.name).name, pk: w.pk, e0, a0 } } },
+      : { ...x, rows: { ...x.rows, [w.uid]: { n: shortName(w.name).name, pk: w.pk, e0, a0, m0 } } },
   );
 }
 const TOPC = { t: 0, k: '', list: [] };
 const raceScore = async (S, r) => {
   const c = await coinStat(S, r.pk);
-  return Math.max(0, r.a0 != null ? c.earned + c.spent - r.a0 : c.earned - r.e0);
+  const bozor = c.mk - (r.m0 || 0); // 28.11: talabalar bozori aylanmasi sanalmaydi
+  return Math.max(0, (r.a0 != null ? c.earned + c.spent - r.a0 : c.earned - r.e0) - bozor);
 };
 export async function raceTop(S, s, n = 20, uid = '') {
   if (!s) return [];
@@ -516,11 +519,15 @@ export const PUBLIC_Y9 = {
     });
     if (!x || !(await ownGive(S, w.pk, x.id))) {
       await giveCoins(S, w.pk, x0.p); // sotilib ketgan yoki bezak allaqachon bor — coin qaytadi
+      await mkFlow(S, w.pk, 2 * x0.p); // yechish va qaytarish poygaga sanalmaydi
       if (x) await ownGive(S, x.pk, x.id);
       return fail(x ? 'owned' : 'sold');
     }
     const net = Math.floor(x.p * 0.9);
     await giveCoins(S, x.pk, net);
+    // 28.11 (egasi): bozor aylanmasi iPhone poygasiga sanalmaydi
+    await mkFlow(S, w.pk, x.p);
+    await mkFlow(S, x.pk, net);
     await coinLog(S, 'bozor', w.pk, x.p, x.pk, x.id);
     return { ok: 1, id: x.id };
   },

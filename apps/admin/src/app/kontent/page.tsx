@@ -6,7 +6,7 @@ import { XAVF } from "@/lib/sections.ts";
 import type { ActSpec, Fld } from "../_c/Act.tsx";
 import { Head, ListCard, read, rowsOf, Tabs, tab, type R } from "../_c/Kit.tsx";
 
-const T: [string, string][] = [["fanlar", "Fanlar"], ["savollar", "Savollar"], ["shikoyatlar", "Shikoyatlar"], ["yangiliklar", "Yangiliklar"], ["oyinlar", "O'yinlar va video"], ["musobaqalar", "Musobaqalar"], ["elonlar", "E'lonlar"]];
+const T: [string, string][] = [["fanlar", "Fanlar"], ["savollar", "Savollar"], ["shikoyatlar", "Shikoyatlar"], ["yangiliklar", "Yangiliklar"], ["oyinlar", "O'yinlar va video"], ["musobaqalar", "Musobaqalar"], ["elonlar", "E'lonlar"], ["bozor", "Bozor va Sahna"]];
 const s = (v: unknown) => String(v ?? "");
 const ST: Record<string, [string, string]> = { open: ["ochiq", "c-ok"], soon: ["tez kunda", "c-warn"], test: ["sinovda", "c-info"] };
 const chip = (st: unknown) => <span className={`chip ${ST[s(st)]?.[1] ?? ""}`}>{ST[s(st)]?.[0] ?? s(st)}</span>;
@@ -24,6 +24,7 @@ export default async function Kontent({ searchParams }: { searchParams: Promise<
       {t === "oyinlar" && <Oyinlar />}
       {t === "musobaqalar" && <Musobaqalar />}
       {t === "elonlar" && <Elonlar />}
+      {t === "bozor" && <BozorSahna />}
     </>
   );
 }
@@ -121,6 +122,27 @@ async function Shikoyatlar() {
           { side: "doyse", a: "ug.hide", label: "Katalogdan olish", kind: "d", title: `«${s(r.title)}»: katalogdan olish`, form: { id: s(r.id) }, danger: XAVF.xabar, fields: [{ k: "why", label: "Sabab (muallifga)", value: "Shikoyat asosida katalogdan olindi" }], after: { natija: "katalogdan olinadi", muallif: "xabar oladi" } },
           { side: "doyse", a: "ug.repclear", label: "Shikoyatni tozalash", title: `«${s(r.title)}»: shikoyatlarni tozalash`, form: { id: s(r.id) }, danger: XAVF.ochir, after: { natija: "o'yin qoladi" } },
         ]} />
+    </>
+  );
+}
+
+async function BozorSahna() {
+  const decide = (kind: "mk" | "sh", r: R): ActSpec[] => [
+    { side: "doyse", a: `${kind}.ok`, label: "Tasdiqlash", kind: "p", title: `«${s(r.title)}»: tasdiqlash`, form: { id: s(r.id) }, danger: XAVF.yoz, after: { natija: "hammaga ko'rinadi" } },
+    { side: "doyse", a: `${kind}.no`, label: "Rad etish", kind: "d", title: `«${s(r.title)}»: rad etish`, form: { id: s(r.id) }, danger: XAVF.yoz, after: { natija: "ko'rinmaydi" } },
+  ];
+  return (
+    <>
+      <ListCard title="Bozor: tasdiq kutayotganlar" side="doyse" a="mk.queue" empty="Navbat bo'sh."
+        top={[{ side: "doyse", a: "mk.official", label: "DOYSE materiali qo'shish", kind: "p", title: "DOYSE materiali", danger: XAVF.yoz,
+          fields: [{ k: "title", label: "Sarlavha" }, { k: "text", label: "Matn", type: "long" }, { k: "price", label: "Narx (coin)" }], after: { sarlavha: "{title}", narx: "{price}" } }]}
+        cols={[{ k: "n", t: "Muallif" }, { k: "title", t: "Sarlavha" }, { k: "price", t: "Coin", num: true }, { k: "text", t: "Matn", v: (r) => <span style={{ whiteSpace: "pre-wrap" }}>{s(r.text)}</span> }]}
+        acts={(r) => decide("mk", r)} />
+      <ListCard title="Sahna: tasdiq kutayotgan chiqishlar" side="doyse" a="sh.queue" empty="Navbat bo'sh."
+        top={[{ side: "doyse", a: "sh.event", label: "Efir e'loni", kind: "p", title: "Ustoz efiri", danger: XAVF.yoz,
+          fields: [{ k: "title", label: "Mavzu" }, { k: "at", label: "Vaqti", hint: "2026-12-01 19:00 (Toshkent)" }], after: { mavzu: "{title}", vaqt: "{at}" } }]}
+        cols={[{ k: "n", t: "Kim" }, { k: "title", t: "Mavzu" }, { k: "aud", t: "Tinglash", v: (r) => <a href={`https://mini.doyse.uz${s(r.aud)}`} target="_blank" rel="noopener noreferrer">Ovozni ochish</a> }]}
+        acts={(r) => decide("sh", r)} />
     </>
   );
 }

@@ -1278,8 +1278,8 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 
 #m6 .op .opc{margin-left:auto;font-size:.875rem;font-weight:800;color:var(--k-mute);flex:none}
 
-#m6 .k-shseg{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--k-chip);border-radius:16px;padding:4px}
-#m6 .k-shseg button{min-height:44px;border:0;border-radius:12px;background:none;color:var(--k-mute);font:inherit;font-weight:800;font-size:.875rem;cursor:pointer}
+#m6 .k-shseg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;background:var(--k-chip);border-radius:16px;padding:4px}
+#m6 .k-shseg button{min-height:44px;border:0;border-radius:12px;background:none;color:var(--k-mute);font:inherit;font-weight:800;font-size:.75rem;padding:0 2px;cursor:pointer}
 #m6 .k-shseg button[aria-pressed=true]{background:var(--k-brand);color:var(--k-black)}
 
 #m6 .chst{width:120px;height:120px;object-fit:contain}
@@ -1322,3 +1322,7 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .chf{flex-wrap:wrap}
 #m6 .chf textarea.in{flex:1 1 100%;order:-1;width:100%}
 #m6 .chf .chs{margin-left:auto}
+
+/* 28.11: Sahna bahosi */
+#m6 .shr5{display:flex;gap:4px}
+#m6 .shr5 button{flex:1;min-height:44px;border:0;border-radius:12px;background:var(--k-chip);color:var(--k-brand);font-size:1.25rem;cursor:pointer}

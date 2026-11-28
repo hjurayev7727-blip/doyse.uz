@@ -35,7 +35,8 @@ import { PUBLIC_SERT, ADMIN_SERT } from './sert.mjs'; // 24.11 APL-0010: huquq m
 import { PUBLIC_KAZUS } from './kazus.mjs';
 import { PUBLIC_Y10, kzPost } from './y10.mjs'; // 26.11: vazifalar, Mavsum yo'li, kazus posti
 import { PUBLIC_Y9, ADMIN_Y9, annWeekly, mediaPurge } from './y9.mjs';
-import { PUBLIC_TEAM } from './team.mjs'; // 26.11: sovg'a do'koni, coin sovg'asi, chat
+import { PUBLIC_TEAM } from './team.mjs';
+import { PUBLIC_BOZOR, ADMIN_BOZOR } from './bozor.mjs'; // 26.11: sovg'a do'koni, coin sovg'asi, chat
 import { PUBLIC_Y8, ADMIN_Y8 } from './y8.mjs'; // 25.11: 8 ta yangi imkoniyat
 import { PUBLIC_ONBOARD } from './onboard.mjs';
 import { PUBLIC_ARIZA } from './ariza.mjs';
@@ -142,6 +143,7 @@ const PUBLIC = {
   ...PUBLIC_Y8,
   ...PUBLIC_Y9,
   ...PUBLIC_TEAM,
+  ...PUBLIC_BOZOR,
   ...PUBLIC_Y10,
   ...PUBLIC_AP,
   ...PUBLIC_SERT,
@@ -175,6 +177,7 @@ const ADMIN = {
   ...ADMIN_DOSKA,
   ...ADMIN_Y8, // 26.11: «Qonun o'zgardi» — admin.doyse.uz
   ...ADMIN_Y9, // 26.11: do'kon, mavsum, yopiq kazus, chat moderatsiyasi — admin.doyse.uz
+  ...ADMIN_BOZOR,
   ...ADMIN_FAN,
   ...ADMIN_S33,
   ...ADMIN_SAYT3,
@@ -266,6 +269,11 @@ const KO_BLOCK = new Set([
   'y9.gift',
   'y9.coin.buy',
   'y10.buy',
+  'mk.add',
+  'mk.buy',
+  'sh.add',
+  'sh.rsvp',
+  'sh.rate',
   'y9.say',
   'y9.report',
   'team.new',
@@ -430,6 +438,8 @@ const app = {
     if (req.method === 'GET' && u.pathname.startsWith('/api/story/')) return cardGet(env, u.pathname.slice(11)); // 28.11: story kartasi
     if (req.method === 'GET' && u.pathname.startsWith('/api/voice/'))
       return voiceGet(env, u.pathname.slice(11), req.headers.get('Range')); // 28.11: chat ovozi
+    if (req.method === 'GET' && u.pathname.startsWith('/api/sahna/'))
+      return voiceGet(env, u.pathname.slice(11), req.headers.get('Range'), 'sahna/'); // 28.11: Sahna chiqishlari
     if (req.method === 'GET' && u.pathname.startsWith('/api/ugm/'))
       return (await ugImg(S, u.pathname.slice(9))) || new Response('nf', { status: 404 }); // o'yin rasmi
     for (const [act, fn, age] of [
@@ -557,6 +567,7 @@ const app = {
       !(b.a === 'web.ug.img' && raw.length < 300000) &&
       !(b.a === 'm6.card' && raw.length < 800000) &&
       !(b.a === 'y9.say' && (b.img || b.aud) && raw.length < 800000) &&
+      !(b.a === 'sh.add' && raw.length < 800000) &&
       !(b.a === 'web.ug.ai' && raw.length < MAX_ADMIN_BODY) && // 26.11: PDF/rasm manbasi
       !(b.a === 'web.aplus' && b.x === 'dars.join' && raw.length < 1990000)
     )

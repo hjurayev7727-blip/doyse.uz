@@ -290,7 +290,7 @@ Ustun «ustoz ham» — `scope.mjs` bo'yicha seminarchi ustoz ham chaqira oladi 
 | Ustozni bloklash/ochish | `ust.block` | st7.js | sinf.mjs:241 | W | kv:ust_* |  |
 | Ustozga VIP berish/olish | `ust.vip` | st7.js | sinf.mjs:246 | W | kv:ust_* |  |
 
-#### Kontent (34)
+#### Kontent (42)
 
 | Funksiya | action (`a`) | Mijoz fayli | Server handler | R/W | D1 / kv | Izoh |
 |---|---|---|---|---|---|---|
@@ -306,6 +306,14 @@ Ustun «ustoz ham» — `scope.mjs` bo'yicha seminarchi ustoz ham chaqira oladi 
 | Yopiq kazus qo'shish (variantlar har qatorda) | `kazus.add` | admin.doyse.uz | y9.mjs:1 | W | kv:y8kzbank | 26.11 |
 | Chat yozuvini o'chirish (ban=1 — muallifni bloklash) | `chat.del` | admin.doyse.uz | y9.mjs:1 | W | kv:y9chat,y9ban | o'chiradi |
 | «Qonun o'zgardi» yozuvi (del — o'chirish) | `qonun.add` | admin.doyse.uz | y8.mjs:1 | W | kv:y8qn | faqat lex.uz havolasi; qs — JSON |
+| Bozor: tasdiq kutayotgan materiallar | `mk.queue` | admin.doyse.uz | bozor.mjs:1 | R | kv:mk_list,sh_list,sh_ev | 28.11 |
+| Bozor materialini tasdiqlash | `mk.ok` | admin.doyse.uz | bozor.mjs:1 | W | kv:mk_list,sh_list,sh_ev | 28.11 |
+| Bozor materialini rad etish | `mk.no` | admin.doyse.uz | bozor.mjs:1 | W | kv:mk_list,sh_list,sh_ev | 28.11 |
+| Bozorga DOYSE materiali qo'shish | `mk.official` | admin.doyse.uz | bozor.mjs:1 | W | kv:mk_list,sh_list,sh_ev | 28.11 |
+| Sahna: tasdiq kutayotgan chiqishlar | `sh.queue` | admin.doyse.uz | bozor.mjs:1 | R | kv:mk_list,sh_list,sh_ev | 28.11 |
+| Sahna chiqishini tasdiqlash | `sh.ok` | admin.doyse.uz | bozor.mjs:1 | W | kv:mk_list,sh_list,sh_ev | 28.11 |
+| Sahna chiqishini rad etish | `sh.no` | admin.doyse.uz | bozor.mjs:1 | W | kv:mk_list,sh_list,sh_ev | 28.11 |
+| Sahna: ustoz efiri e'loni (vaqt: 2026-12-01 19:00) | `sh.event` | admin.doyse.uz | bozor.mjs:1 | W | kv:mk_list,sh_list,sh_ev | 28.11 |
 | Yangiliklar ro'yxati | `news.get` | panel33.js, admin2.js | fan.mjs:172 | R | kv:news* |  |
 | Yangiliklarni almashtirish | `news.set` | — (UI yo'q) | fan.mjs:174 | W | kv:news* |  |
 | Yangilik qo'shish | `news.add` | panel33.js, admin2.js | fan.mjs:175 | W | kv:news* |  |

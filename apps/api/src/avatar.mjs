@@ -83,9 +83,9 @@ export async function cardGet(env, path) {
 
 // GET /api/voice/<id>.<tur> — chatdagi ovozli xabar
 const VOICE = /^[a-z0-9]{20}\.(webm|mp4|ogg)$/;
-export async function voiceGet(env, path, range) {
+export async function voiceGet(env, path, range, dir = 'story/') {
   const m = VOICE.exec(path),
-    o = env.VID && m ? await env.VID.get('story/' + path) : null;
+    o = env.VID && m ? await env.VID.get(dir + path) : null;
   if (!o) return new Response('nf', { status: 404 });
   const head = {
     'Content-Type': 'audio/' + m[1],
