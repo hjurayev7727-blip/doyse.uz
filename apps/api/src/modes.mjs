@@ -159,7 +159,7 @@ export async function sertQs(S, r, { n = BLITZ_N, per = 0, ids = null } = {}) {
 }
 const sertId = x => (/^s\d+$/.test(String(x || '')) ? Number(String(x).slice(1)) : 0);
 
-// sertifikat diagnostikasi natijasi: qonunlar bo'yicha; faollik va tanga — fanlardagi kabi addAct (mijoz act.add chaqirmaydi)
+// sertifikat diagnostikasi natijasi: qonunlar bo'yicha; faollik va coin — fanlardagi kabi addAct (mijoz act.add chaqirmaydi)
 async function sertDiag(S, w, b) {
   const set = await S.get('dgsq_' + w.pk),
     took =

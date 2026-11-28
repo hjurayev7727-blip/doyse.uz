@@ -54,8 +54,8 @@ assert.ok(html.includes('Sinov javobi') && html.includes('JK 37-modda'), html.sl
 R['y9.shop'] = { ok: 1, yb: 30, goal: 1e6, packs: [{ k: '1k', n: 1000, p: 19900 }], admin: 1, items: [{ id: 'g', n: 'iPhone 18', d: '', p: 0, q: 0, grand: 1 }, { id: 'k', n: 'Kitob', d: 'd', p: 20, q: 1 }], orders: [{ id: 'o', item: 'Kitob', st: 'new', name: 'Ali' }], season: { name: 'Bahor', until: 2e12, mine: 30, place: 1, top: [{ name: 'Ali', yb: 30, me: 1 }] } };
 R['y9.chat'] = { ok: 1, admin: 0, list: [{ id: 'm', n: 'Bek', t: '<img>', me: 0 }] };
 await A.y9shop();
-assert.ok(html.includes('iPhone 18') && html.includes('🪙 20') && !html.includes('Topshirildi') && !html.includes('y9admin') && html.includes('y4pod') && html.includes('y9top'));
-// 28.11: «+» — tanga olish (paketlar + bepul topish), tanga — hamyon
+assert.ok(html.includes('iPhone 18') && html.includes('20') && !html.includes('Topshirildi') && !html.includes('y9admin') && html.includes('y4pod') && html.includes('y9top'));
+// 28.11: «+» — coin olish (paketlar + bepul topish), coin — hamyon
 await A.y9top();
 assert.ok(html.includes('y9pack') && /19\s900/.test(html) && html.includes('Bepul topish'));
 await A.y9wal();
@@ -70,7 +70,7 @@ A.y9msg(btn({ id: 'm' }));
 assert.ok(html.includes('Shikoyat') && html.includes('data-a="y9reply"') && html.includes('data-a="y9rx"'), 'xabar bosilsa — reaksiya, javob, shikoyat: ' + html.slice(0, 300));
 R['y10.home'] = { ok: 1, quests: [{ id: 'ans', t: '100 savol', need: 100, have: 100, coin: 50, got: 0 }], pass: { name: 'Bahor', yb: 40, level: 1, step: 30, max: 10, free: 30, prem: 70, claimed: { f: 0, p: 0 }, premium: 0 }, goal: null };
 await A.y10home();
-assert.ok(html.includes('+50 tanga') && html.includes('1-pog') && html.includes('y10prem'), html.slice(0, 300));
+assert.ok(html.includes('+50 coin') && html.includes('1-pog') && html.includes('y10prem'), html.slice(0, 300));
 // 26.11: o'yin kartasi, statistika, jonli o'yin (ustoz va talaba)
 A.y11card(btn({ id: 'u-ab12' }));
 assert.ok(html.includes('y11stat') && html.includes('startapp=u_ab12'), html.slice(0, 200));

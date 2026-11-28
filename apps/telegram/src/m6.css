@@ -1246,3 +1246,28 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .n-gr small{display:none}
 #m6 .n-gr b{font-size:1.0625rem}
 #m6 .k-hdr .n-bell{flex:none}
+
+/* 28.11: yagona coin belgisi — img/coin.svg */
+#m6 .n-coin i,#m6 .n-c{background:url(img/coin.svg) center/contain no-repeat;box-shadow:none}
+#m6 .n-coin i{width:24px;height:24px}
+#m6 .n-c{width:1em;height:1em}
+#m6 img.ci{width:1.15em;height:1.15em;vertical-align:-.2em}
+
+/* 28.11: Profil — 3 raqam va tablar (Instagram uslubi, DOY-0034) */
+#m6 .k-p3{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:8px}
+#m6 .k-p3 div{background:var(--k-card);border-radius:18px;padding:10px 4px}
+#m6 .k-p3 b{display:block;font-family:var(--f-d);font-size:1.375rem}
+#m6 .k-p3 span{font-size:.8125rem;color:var(--k-mute)}
+#m6 .k-ptabs{display:flex;border-bottom:1px solid var(--k-line);scroll-margin-top:var(--hh,64px)}
+#m6 .k-ptabs button{flex:1;min-height:44px;border:0;background:none;color:var(--k-mute);font:inherit;font-weight:800;font-size:.9375rem;cursor:pointer}
+#m6 .k-ptabs button[aria-pressed=true]{color:var(--k-ink);box-shadow:inset 0 -3px 0 var(--k-ink)}
+
+/* 28.11: A+ vitrina (DOY-0034) */
+#m6 .k-hero{background:var(--k-brand);color:var(--k-black);cursor:default}
+#m6 .k-hero .k,#m6 .k-hero .sm{color:var(--k-black)}
+#m6 .k-plan{display:flex;flex-direction:column;gap:8px}
+#m6 .k-plan.best{box-shadow:inset 0 0 0 2px var(--k-ink)}
+#m6 .k-plan .nm{font-family:var(--f-d);font-size:1.25rem}
+#m6 .k-plan .pr{font-family:var(--f-d);font-size:1.5rem}
+#m6 .k-plan .pr small{font-size:.875rem;color:var(--k-mute)}
+#m6 .k-plan ul{margin:0;padding-left:20px;font-size:.9375rem;line-height:1.6}

@@ -199,7 +199,7 @@ export const PUBLIC_Y8 = {
       if (!first) return kzView(S, w, t);
       const st = await kzStat(S, day);
       await S.set('y8kzs_' + day, { n: st.n + 1, ok: st.ok + (good ? 1 : 0) }); // shortcut: atomar emas, ko'rsatkich uchun yetarli
-      if (good && !isKo(w.pk)) await giveCoins(S, w.pk, kzPoints(s)); // 26.11: kazus mukofoti — tanga
+      if (good && !isKo(w.pk)) await giveCoins(S, w.pk, kzPoints(s)); // 26.11: kazus mukofoti — coin
     }
     return kzView(S, w, t);
   },

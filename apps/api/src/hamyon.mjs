@@ -3,8 +3,8 @@
 // Eski w3_<pk> o'chirilmaydi (iz bo'lib qoladi): profil birinchi kirganda bir marta qo'shiladi, keyin faqat w3t_ ga yoziladi.
 import { now } from './util.mjs';
 
-// 28.11 (egasi): tanga 28.11 dan — har kun akkaunt bo'yicha ⌊to'g'ri/10⌋, kuniga ≤ 30; oldingi javoblar tanga bermaydi.
-// Hamyon formulasi: tanga = cok − o0 + b − s, cok — shu qoida bo'yicha son (XP dagi ok emas).
+// 28.11 (egasi): coin 28.11 dan — har kun akkaunt bo'yicha ⌊to'g'ri/10⌋, kuniga ≤ 30; oldingi javoblar coin bermaydi.
+// Hamyon formulasi: coin = cok − o0 + b − s, cok — shu qoida bo'yicha son (XP dagi ok emas).
 export const COIN_RULE = { from: '2026-11-28', per: 10, day: 30 };
 // pks — profillar to'plami SQL i (masalan «(SELECT value FROM json_each(?))»), alias — act jadvali nomi
 export const cokOf = (pks, a = 'act') =>
@@ -34,9 +34,9 @@ export async function pksOf(S, pk) {
 
 const SUM = ['b', 's', 'xs', 'fz', 'h5', 'hn'],
   OWN = ['o0', 'own', 'pks', 'ts', ...SUM];
-// Profil hamyonini (w, shu profilning to'g'ri javoblari ok) akkaunt hamyoniga qo'shadi: profilning tangasi (okAll − o0 + b − s) aynan o'tadi
+// Profil hamyonini (w, shu profilning to'g'ri javoblari ok) akkaunt hamyoniga qo'shadi: profilning coinsi (okAll − o0 + b − s) aynan o'tadi
 export function fold(W, w, ok) {
-  w = w || { o0: ok }; // hamyonsiz profil: o'tgan javoblari tangaga aylanmaydi (eski walletEnsure dagi o0 = okTotal kabi)
+  w = w || { o0: ok }; // hamyonsiz profil: o'tgan javoblari coinga aylanmaydi (eski walletEnsure dagi o0 = okTotal kabi)
   const c = Math.max(0, ok - (w.o0 || 0) + (w.b || 0) - (w.s || 0));
   for (const f of SUM) W[f] = (W[f] || 0) + (w[f] || 0);
   W.o0 = (W.o0 || 0) + ok - c + (w.b || 0) - (w.s || 0);
@@ -105,7 +105,7 @@ export async function walletEnsure(S, pk, okTotal, welcome) {
   }
   return (await S.get(k)) || { o0: okTotal, b: 0, s: 0, own: {} }; // 5 marta yutqazdi — keyingi so'rov qo'shadi; bu safar faqat ko'rsatish
 }
-// Admin «akkaunt ko'chirish» (a31 acct.move, mem.tg yangilangandan keyin): eski akkaunt hamyoni yangisiga — profillar (pks) bilan, tangasi aynan
+// Admin «akkaunt ko'chirish» (a31 acct.move, mem.tg yangilangandan keyin): eski akkaunt hamyoni yangisiga — profillar (pks) bilan, coinsi aynan
 export async function walletMove(S, from, to) {
   const raw = async k => (await S.db.prepare('SELECT v FROM kv WHERE k = ?').bind(k).first())?.v ?? null;
   const rf = await raw('w3t_' + from);

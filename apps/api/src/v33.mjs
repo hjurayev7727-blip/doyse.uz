@@ -1,10 +1,10 @@
 // v33 (docs/QARORLAR-v33.md, 20-poll 11.10 kech; docs/API-v33-S1.md): talaba serveri —
-// unvonlar (Bronza → Kumush → Oltin → Olmos), tanga + do'kon, kunlik serial, «Xato kitobi» (1-3-7), aqlli «Bugungi vazifa»
+// unvonlar (Bronza → Kumush → Oltin → Olmos), coin + do'kon, kunlik serial, «Xato kitobi» (1-3-7), aqlli «Bugungi vazifa»
 // (5 yangi + 3 takror + 2 seminarga), do'st bilan juft seriya, imtihon simulyatori, hammasi bitta `v33.home` so'rovida.
 // Auth — whoAuth (stok yoki gr+name+pin). D1 o'qishini tejash: holat kv kalitlarida, home — bitta db.batch().
 // kv kalitlari (pk — fan profili):
 //   w3t_<tg>  hamyon — Telegram akkauntga bitta (12.11, hamyon.mjs; + pks{} — qo'shilgan profillar); Telegramsiz profil — w3_<pk>
-//   w3_<pk>   hamyon {o0 — tanga hisobi boshlangan paytdagi to'g'ri javoblar, b — bonus tanga, s — sarflangan tanga, xs — sarflangan XP,
+//   w3_<pk>   hamyon {o0 — coin hisobi boshlangan paytdagi to'g'ri javoblar, b — bonus coin, s — sarflangan coin, xs — sarflangan XP,
 //             fz — muzlatishlar, h5 — 50/50, hn — maslahat, own{} — kosmetika, fr/th — taqilgan ramka/mavzu, pw — Premium olingan hafta,
 //             rk — oxirgi ko'rilgan unvon, m7/m30/m100 — seriya bonuslari}
 //   fzd_<pk>  muzlatilgan kunlar ['YYYY-MM-DD'] (engage.streakOf hisobga oladi)
@@ -50,8 +50,8 @@ export const RANKS33 = [
   ['oltin', 'Oltin', 5000],
   ['olmos', 'Olmos', 12000],
 ]; // XP (engage.scoreOf: xp + 2×to'g'ri + seminar prestiji)
-export const COIN = { welcome: 50, dt: 10, ep: 5, m7: 50, m30: 200, m100: 500 }; // + har to'g'ri javob (act.ok) — 1 tanga
-// 28.11 (egasi): tanga sekinlashdi (10 javob = 1 tanga, kuniga ≤ 30) — narxlar ÷10. 11.10 (egasi, 8-poll): DOYSE SHOP arzon bo'lmasin — mehnat bilan yetiladi (1 to'g'ri javob = 1 tanga). Narx bo'yicha o'sish tartibida
+export const COIN = { welcome: 50, dt: 10, ep: 5, m7: 50, m30: 200, m100: 500 }; // + har to'g'ri javob (act.ok) — 1 coin
+// 28.11 (egasi): coin sekinlashdi (10 javob = 1 coin, kuniga ≤ 30) — narxlar ÷10. 11.10 (egasi, 8-poll): DOYSE SHOP arzon bo'lmasin — mehnat bilan yetiladi (1 to'g'ri javob = 1 coin). Narx bo'yicha o'sish tartibida
 export const SHOP = [
   { id: 'bg', ic: '🪪', n: 'Guvohnoma foni', d: 'profil foni', p: 15, cur: 't', cos: 'm6', r: 'o' }, // 16.11 Mini App v6 kosmetikasi (cos 'm6' — egalik own{} da; taqish Mini App v6 mijozida)
   { id: 'hn', ic: '💡', n: 'Maslahat', d: 'seminarda 1 marta', p: 20, cur: 't', max: 9 },
@@ -60,7 +60,7 @@ export const SHOP = [
   { id: 'fz', ic: '❄️', n: 'Seriyani muzlatish', d: '1 kun himoya', p: 40, cur: 't', max: 3 },
   { id: 'fr_oltin', ic: '🖼️', n: 'Oltin ramka', d: 'profil hoshiyasi', p: 150, cur: 't', cos: 'fr', r: 'e' },
   { id: 'th_tungi', ic: '🎨', n: '«Tungi sud» mavzusi', d: 'ilova ko‘rinishi', p: 250, cur: 't', cos: 'th', r: 'e' },
-  // 28.11 (egasi 20-poll): Premium tangaga — tanga endi faqat server baholagan natijadan (noCoinAct), 11.11 dagi xavf yopildi
+  // 28.11 (egasi 20-poll): Premium coinga — coin endi faqat server baholagan natijadan (noCoinAct), 11.11 dagi xavf yopildi
   { id: 'pr_oy', ic: '⭐', n: 'Premium · 1 oy', d: 'hamma imkoniyat', p: 300, cur: 't', days: 30, every: 0 },
   // 28.11 (egasi 20-poll): ko'rinadigan bezaklar — reyting, chat, duel, profil va storyda. r: o oddiy · n noyob · e epik · a afsonaviy;
   // lim — afsonaviylar umumiy soni (tugasa qaytmaydi); ach — faqat yutuq bilan olinadi (sotilmaydi, obro' belgisi)
@@ -133,7 +133,7 @@ export const SHOP = [
     cos: 'gb',
     r: 'n',
   },
-  { id: 'gb_oltin', ic: '🪙', n: 'Oltin guvohnoma', d: 'guvohnoma dizayni', p: 220, cur: 't', cos: 'gb', r: 'e' },
+  { id: 'gb_oltin', ic: 'coin', n: 'Oltin guvohnoma', d: 'guvohnoma dizayni', p: 220, cur: 't', cos: 'gb', r: 'e' },
   {
     id: 'th_konst',
     ic: '🇺🇿',
@@ -189,9 +189,9 @@ export const SHOP = [
     r: 'e',
     on: ['03-15', '03-25'],
   },
-  // 11.11 (xavfsizlik): «Premium 7 kun» (3000 tanga) sotuvdan olindi — mashq natijasini mijoz yuboradi (act.add), server tekshira olmaydi: soxta ball tangaga, tanga Premiumga aylanardi
+  // 11.11 (xavfsizlik): «Premium 7 kun» (3000 coin) sotuvdan olindi — mashq natijasini mijoz yuboradi (act.add), server tekshira olmaydi: soxta ball coinga, coin Premiumga aylanardi
   // 13.10 (qaror 89): «Huquq bilimdoni» nishoni sotuvdan olindi; 12.11 (qaror 27): nishonlar sotilmaydi, mehnat bilan olinadi (engage.mjs BADGES, me.stats)
-  // 12.11 (qaror 26): «DOYSE sertifikati» (6000 tanga) sotuvdan olindi — sertifikat Akademiya kursi yakunida beriladi (akprog.mjs); sotib olganlarga shop.cert ishlayveradi
+  // 12.11 (qaror 26): «DOYSE sertifikati» (6000 coin) sotuvdan olindi — sertifikat Akademiya kursi yakunida beriladi (akprog.mjs); sotib olganlarga shop.cert ishlayveradi
 ];
 export const SHOP_BY = new Map(SHOP.map(x => [x.id, x]));
 export const SLOTS = ['fr', 'th', 'nc', 'un', 'dk', 'gb']; // taqiladigan joylar
@@ -344,12 +344,12 @@ async function semTopic(S, w, F) {
   return order.find(t => !open.includes(t)) || order[order.length - 1] || null;
 }
 
-// ---------- hamyon (tanga, inventar) ----------
+// ---------- hamyon (coin, inventar) ----------
 // 12.11 (19-qaror): hamyon — Telegram akkauntga bitta (hamyon.mjs: w3t_<tg>, eski profil hamyonlari bir marta qo'shiladi)
 const walletEnsure = (S, pk, okTotal) =>
   isKo(pk) ? { o0: okTotal, b: 0, s: 0, xs: 0, fz: 0, h5: 0, hn: 0, own: {} } : hamyon(S, pk, okTotal, COIN.welcome);
 const walGet = async (S, pk) => S.get(await wkOf(S, pk));
-// 26.11: poyga va do'kon uchun — joriy balans va jami topilgan (sarflanganini ayirmasdan) tanga
+// 26.11: poyga va do'kon uchun — joriy balans va jami topilgan (sarflanganini ayirmasdan) coin
 export async function coinBal(S, pk) {
   const ok = (await scoreOf(S, pk)).cok;
   return coinsOf((await S.get(await wkOf(S, pk))) || { o0: ok }, ok);
@@ -360,12 +360,12 @@ export async function coinEarned(S, pk) {
   return Math.max(0, Math.floor(ok - (w.o0 || 0) + (w.b || 0)));
 }
 // 28.11 (egasi: «hammasi serverda baholansin»): mijoz yuborgan (tekshirilmagan) to'g'ri javoblar XP va seriyaga qo'shiladi,
-// lekin tanga bermaydi — hamyon offseti (o0) shuncha oshadi. Tanga faqat server baholagan oqimlardan (vazifa, test, sinov, duel, serial, blits).
+// lekin coin bermaydi — hamyon offseti (o0) shuncha oshadi. Coin faqat server baholagan oqimlardan (vazifa, test, sinov, duel, serial, blits).
 export async function noCoinAct(S, pk, ok) {
   ok = Math.max(0, Math.floor(Number(ok) || 0));
   if (!ok || isKo(pk)) return;
   if (!(await walGet(S, pk))) return void (await walletEnsure(S, pk, (await scoreOf(S, pk)).cok));
-  await wAtomic(S, pk, [['$.o0', J('$.o0') + ' + ' + ok / COIN_RULE.per]]); // 28.11: tanga birligida (10 javob = 1 tanga)
+  await wAtomic(S, pk, [['$.o0', J('$.o0') + ' + ' + ok / COIN_RULE.per]]); // 28.11: coin birligida (10 javob = 1 coin)
 }
 // afsonaviy soni: shl_<id> — sotilgan nusxalar (atomar)
 async function limTake(S, it) {
@@ -429,7 +429,7 @@ async function annPush(S, w, it) {
     ].slice(0, 30),
   );
 }
-// 28.11 (egasi 20-poll, stavka/bozor xavfi qabul qilingan): tanga harakatlari jurnali va bloklash.
+// 28.11 (egasi 20-poll, stavka/bozor xavfi qabul qilingan): coin harakatlari jurnali va bloklash.
 // cjl — oxirgi 1000 yozuv {t, k, pk, n, to, x}; cban — {pk: 1} stavka, bozor va sovg'adan bloklangan.
 export async function coinLog(S, k, pk, n, to = '', x = '') {
   await kvUpdate(S, 'cjl', [], L =>
@@ -456,7 +456,7 @@ export async function ownGive(S, pk, id) {
   await walletEnsure(S, pk, ok);
   return wAtomic(S, pk, [['$.own.' + id, '1']], `json_extract(v, '$.own.${id}') IS NULL`);
 }
-// 28.11 (egasi 20-poll): mavsum poygasi — topilgan + sarflangan (ishlatilgan) tanga; boylar — balans; kolleksiya — bezaklar darajasi bo'yicha
+// 28.11 (egasi 20-poll): mavsum poygasi — topilgan + sarflangan (ishlatilgan) coin; boylar — balans; kolleksiya — bezaklar darajasi bo'yicha
 export async function coinStat(S, pk) {
   const ok = (await scoreOf(S, pk)).cok,
     w = (await S.get(await wkOf(S, pk))) || { o0: ok };
@@ -499,9 +499,9 @@ async function addCoins(S, pk, n, once) {
       )
     : wAtomic(S, pk, [['$.b', J('$.b') + ' + ' + n]]);
 }
-// Haftalik musobaqa sovrini — tanga, har musobaqada (har fan alohida) bir marta.
+// Haftalik musobaqa sovrini — coin, har musobaqada (har fan alohida) bir marta.
 // 11.10 musobaqasi (CT_OLD gacha): 500/300/200/100 + Premium kunlari (o'tkazilgan, o'zgarmaydi).
-// 18.10 dan (egasi, 8-poll 11.10): Premium yo'q, faqat tanga — TOP-10 ga 100, 90 … 10, kamida CT_MINSC/20 ball.
+// 18.10 dan (egasi, 8-poll 11.10): Premium yo'q, faqat coin — TOP-10 ga 100, 90 … 10, kamida CT_MINSC/20 ball.
 export const CT_OLD = '2026-10-11',
   CT_MINSC = 10;
 export const CT_COINS = [100, 90, 80, 70, 60, 50, 40, 30, 20, 10],
@@ -1044,7 +1044,7 @@ async function home(S, w, b) {
     un: wal.un || '',
     dk: wal.dk || '',
     gb: wal.gb || '',
-    premAt: wal.pt ? wal.pt + 30 * DAY : 0, // tanga evaziga Premium yana qachon olinadi (0 — hozir)
+    premAt: wal.pt ? wal.pt + 30 * DAY : 0, // coin evaziga Premium yana qachon olinadi (0 — hozir)
     streak: { ...st, fz: wal.fz || 0, frozen: ((await S.get('fzd_' + w.pk)) || []).slice(-7) },
     dt,
     xk: xs,
@@ -1070,7 +1070,7 @@ async function chnBonus(S, pk, tg) {
   if (await S.get(bk)) return 0;
   await S.set(bk, now());
   await grantDays(S, pk, CHN_BONUS_DAYS, 'chn');
-  await giveCoins(S, pk, 50); // 28.11: kanal obunasi — bir martalik tanga ham
+  await giveCoins(S, pk, 50); // 28.11: kanal obunasi — bir martalik coin ham
   return CHN_BONUS_DAYS;
 }
 export const CHN = '-1003824613070'; // @huquq_juraev — raqamli id: username o'zgarsa ham ishlaydi
@@ -1098,7 +1098,7 @@ export const PUBLIC_V33 = {
     if (!onSale(it, t)) return { err: 'item' };
     const P = priceOf(it, t);
     const nx = it.days ? (wal.pt || 0) + it.every * DAY : 0;
-    if (nx > t) return { err: 'month', next: nx }; // Premium tanga evaziga — `every` kunda bir marta
+    if (nx > t) return { err: 'month', next: nx }; // Premium coin evaziga — `every` kunda bir marta
     const bal = coinsOf(wal, sc.cok);
     if (bal < P) return { err: 'coins', need: P, have: bal };
     const have = `? - ${J('$.o0')} + ${J('$.b')} - ${J('$.s')} >= ${P}`,

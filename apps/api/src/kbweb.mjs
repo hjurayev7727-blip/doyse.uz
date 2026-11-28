@@ -21,7 +21,7 @@ async function accWallet(S, tg) {
   S.cache.delete(k);
   return S.get(k);
 }
-// tanga = profillarning tanga javoblari (hamyon.mjs COIN_RULE) − o0 + bonus − sarf (v33 coinsOf bilan bir xil)
+// coin = profillarning coin javoblari (hamyon.mjs COIN_RULE) − o0 + bonus − sarf (v33 coinsOf bilan bir xil)
 async function balance(S, W) {
   const pks = Object.keys(W?.pks || {});
   const ok = pks.length ? (await S.db.prepare(`SELECT ${COK_JSON_SQL} ok`).bind(JSON.stringify(pks)).first()).ok : 0;

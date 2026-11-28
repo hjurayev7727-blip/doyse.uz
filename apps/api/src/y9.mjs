@@ -1,8 +1,8 @@
-// 26.11 (egasi poll): himoyalangan «Yutuq balli» + sovg'a do'koni, tanga sovg'asi (pulsiz), umumiy chat.
-// Yutuq balli faqat server baholaydigan manbadan (hozir: kunlik kazus) — mashq tangasi (act.add) soxtalashtirilishi mumkin.
+// 26.11 (egasi poll): himoyalangan «Yutuq balli» + sovg'a do'koni, coin sovg'asi (pulsiz), umumiy chat.
+// Yutuq balli faqat server baholaydigan manbadan (hozir: kunlik kazus) — mashq coinsi (act.add) soxtalashtirilishi mumkin.
 // Hisob Telegram ID bo'yicha (fan almashtirib ikki marta yig'ib bo'lmaydi). Tasodifiy yutuq yo'q; bosh sovrin — mavsum reytingi, admin tasdiqlaydi.
 // Premium/VIP yutuq balliga hech qanday ustunlik bermaydi.
-// kv: y9season {name, until, rows:{uid:{n,pk,e0}}} (e0 — qo'shilgandagi «topilgan tanga»); y9shop {items, orders}; y9chat [xabar]; y9ban {uid:1}; y9g_<kun>_<uid> {out,in}.
+// kv: y9season {name, until, rows:{uid:{n,pk,e0}}} (e0 — qo'shilgandagi «topilgan coin»); y9shop {items, orders}; y9chat [xabar]; y9ban {uid:1}; y9g_<kun>_<uid> {out,in}.
 import { whoAuth, paymeSiteOrder, COIN_PACKS } from './premium.mjs';
 import { shortName, PERM_GRS, friendPk, friendMap, friendId } from './mini6.mjs';
 import { rl } from './sayt4.mjs';
@@ -43,8 +43,8 @@ async function me(S, b) {
     staff: r === 't' || r === 'w' || isAdminTg(S, tg),
   };
 }
-// 26.11 (egasi, 12-poll + «o'zim yuristman, to'g'ri»): yagona valyuta — tanga (pulga ham sotiladi). Sovg'alar tangaga, juda qimmat.
-// Mavsum poygasi: qatnashuvchi mavsumda TOPGAN tanga (sarflagani ayirilmaydi) bo'yicha; 1-o'rin — bosh sovrin. 1 000 000 — orzu chizig'i.
+// 26.11 (egasi, 12-poll + «o'zim yuristman, to'g'ri»): yagona valyuta — coin (pulga ham sotiladi). Sovg'alar coinga, juda qimmat.
+// Mavsum poygasi: qatnashuvchi mavsumda TOPGAN coin (sarflagani ayirilmaydi) bo'yicha; 1-o'rin — bosh sovrin. 1 000 000 — orzu chizig'i.
 export const RACE_GOAL = 1000000;
 const balOf = async (S, w) => coinBal(S, w.pk);
 // poygaga avtomatik qo'shiladi (do'kon/poyga ochilganda): boshlang'ich «topilgan» qiymati yoziladi
@@ -61,7 +61,7 @@ async function raceJoin(S, w) {
     return;
   }
   if (!s || now() > s.until || s.rows[w.uid]) return;
-  await walletEnsure(S, w.pk, (await scoreOf(S, w.pk)).cok); // hamyon (va xush kelibsiz tangasi) qo'shilishdan oldin — poygaga sanalmasin
+  await walletEnsure(S, w.pk, (await scoreOf(S, w.pk)).cok); // hamyon (va xush kelibsiz coinsi) qo'shilishdan oldin — poygaga sanalmasin
   const cs0 = await coinStat(S, w.pk),
     e0 = cs0.earned,
     a0 = cs0.earned + cs0.spent;
@@ -298,7 +298,7 @@ export const PUBLIC_Y9 = {
     return shopView(S, w);
   },
   // admin: sovg'a qo'shish/o'chirish, buyurtmani topshirish/rad etish, mavsum ochish, yopiq kazus qo'shish
-  // tanga paketi: Payme buyurtmasi (id «T…»); to'lov tasdiqlangach premium.orderPaid → coinPaid tanga qo'shadi
+  // coin paketi: Payme buyurtmasi (id «T…»); to'lov tasdiqlangach premium.orderPaid → coinPaid coin qo'shadi
   async 'y9.coin.buy'(S, b) {
     const w = await me(S, b);
     if (!w?.tg) return { err: 'auth' };
@@ -314,7 +314,7 @@ export const PUBLIC_Y9 = {
       note: 'coin:' + P[0],
     });
   },
-  // tanga sovg'asi: pulsiz, kunlik chegara, 10% komissiya (yo'qoladi). Oluvchi — pasport kodi bo'yicha
+  // coin sovg'asi: pulsiz, kunlik chegara, 10% komissiya (yo'qoladi). Oluvchi — pasport kodi bo'yicha
   async 'y9.gift'(S, b) {
     const w = await me(S, b);
     if (w && (await coinBanned(S, w.pk))) return fail('ban');
@@ -383,7 +383,7 @@ export const PUBLIC_Y9 = {
     await S.set('y9tops', { t: now(), v });
     return { ok: 1, ...v };
   },
-  // 28.11 (egasi 20-poll): natija yoki bezakni story'ga ulashish — har turi kuniga 1 marta +10 tanga
+  // 28.11 (egasi 20-poll): natija yoki bezakni story'ga ulashish — har turi kuniga 1 marta +10 coin
   async 'y9.shr'(S, b) {
     const w = await me(S, b);
     if (!w?.tg) return { err: 'auth' };
@@ -392,7 +392,7 @@ export const PUBLIC_Y9 = {
     await giveCoins(S, w.pk, 10);
     return { ok: 1, coin: 10 };
   },
-  // ---------- 28.11 (egasi 20-poll): bozor — bezaklarni o'zaro tangaga sotish, platforma 10% ----------
+  // ---------- 28.11 (egasi 20-poll): bozor — bezaklarni o'zaro coinga sotish, platforma 10% ----------
   // kv bzr: [{l, id, p, pk, n, ts}] — sotuvdagi bezaklar (oxirgi 300)
   async 'bz.list'(S, b) {
     const w = await me(S, b);
@@ -449,7 +449,7 @@ export const PUBLIC_Y9 = {
       return x ? L.filter(y => y !== x) : undefined;
     });
     if (!x || !(await ownGive(S, w.pk, x.id))) {
-      await giveCoins(S, w.pk, x0.p); // sotilib ketgan yoki bezak allaqachon bor — tanga qaytadi
+      await giveCoins(S, w.pk, x0.p); // sotilib ketgan yoki bezak allaqachon bor — coin qaytadi
       if (x) await ownGive(S, x.pk, x.id);
       return fail(x ? 'owned' : 'sold');
     }
@@ -458,7 +458,7 @@ export const PUBLIC_Y9 = {
     await coinLog(S, 'bozor', w.pk, x.p, x.pk, x.id);
     return { ok: 1, id: x.id };
   },
-  // ---------- ustoz mukofoti: yaxshi javob uchun talabaga tanga (oyiga 2 000 tagacha, bir martada 100 gacha) ----------
+  // ---------- ustoz mukofoti: yaxshi javob uchun talabaga coin (oyiga 2 000 tagacha, bir martada 100 gacha) ----------
   async 'y9.reward'(S, b) {
     const w = await me(S, b);
     if (!w?.tg || !w.staff) return { err: 'auth' };

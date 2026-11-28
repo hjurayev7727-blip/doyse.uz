@@ -1,8 +1,8 @@
-// A+ → DOYSE hamyon ko'prigi (16.11, egasi: «tanga DOYSE bilan umumiy — bitta profil, bitta hamyon»).
+// A+ → DOYSE hamyon ko'prigi (16.11, egasi: «coin DOYSE bilan umumiy — bitta profil, bitta hamyon»).
 // Faqat server-server: A+ serveri so'rovni APLUS_SSO_SECRET bilan imzolaydi (x-ap-ts, x-ap-sig) yoki eskicha tanadagi `sec` ga qo'yadi; brauzer chaqira olmaydi.
 // Hamyon — Telegram akkauntga bitta (hamyon.mjs: w3t_<tg>). 26.11 (egasi): DOYSE profili (mem.tg) bo'lmasa ham hamyon ochiladi — pk = 'tg:<tg>'
-// (o'sha w3t_<tg>; keyin DOYSE profili ochilsa walletEnsure uni shu hamyonga qo'shadi). Oldin { err: 'nopk' } — faol A+ talabalarining 66/94 tangasi yozilmasdi.
-// Tanga formulasi v33.mjs dagi bilan bir xil: to'g'ri javoblar − o0 + b − s. Berish/yechish/xarid — har kalit bir marta (kv apk_*, 30 kun), belgi va balans bitta batch'da.
+// (o'sha w3t_<tg>; keyin DOYSE profili ochilsa walletEnsure uni shu hamyonga qo'shadi). Oldin { err: 'nopk' } — faol A+ talabalarining 66/94 coinsi yozilmasdi.
+// Coin formulasi v33.mjs dagi bilan bir xil: to'g'ri javoblar − o0 + b − s. Berish/yechish/xarid — har kalit bir marta (kv apk_*, 30 kun), belgi va balans bitta batch'da.
 // node --import ./test/_cfstub.mjs test/apbridge.unit.mjs
 import { walletEnsure, wkOf } from './hamyon.mjs';
 import { scoreOf } from './engage.mjs';
@@ -99,7 +99,7 @@ export const PUBLIC_AP = {
     const kind = /^[a-z]{2,12}$/.test(String(b.kind || '')) ? String(b.kind) : 'norm';
     return { ok: 1, allow: await capTakeTg(S, tg, kind) };
   },
-  // Tanga berish (A+ mashq natijasi, duel g'alabasi): n ≤ giveMax, kalit bir martalik
+  // Coin berish (A+ mashq natijasi, duel g'alabasi): n ≤ giveMax, kalit bir martalik
   async 'ap.give'(S, b) {
     const u = await who(S, b);
     if (u.e) return u.e;
@@ -111,7 +111,7 @@ export const PUBLIC_AP = {
     if (r === 'dup') return { err: 'dup' };
     return r === 'ok' ? out(await view(S, u.pk)) : { err: 'retry' };
   },
-  // Tanga yechish (jokerlar, sinov varianti): balans yetsa — atomar; `key` bo'yicha qayta urinishda ikki marta yechilmaydi ({ ok, dup: 1 })
+  // Coin yechish (jokerlar, sinov varianti): balans yetsa — atomar; `key` bo'yicha qayta urinishda ikki marta yechilmaydi ({ ok, dup: 1 })
   async 'ap.spend'(S, b) {
     const u = await who(S, b);
     if (u.e) return u.e;

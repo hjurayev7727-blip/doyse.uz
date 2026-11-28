@@ -158,7 +158,7 @@ function fileAtt(f) {
   if (!t || d.length < 100 || d.length > 1950000 || !/^[A-Za-z0-9+/=]+$/.test(d)) return null;
   return [{ type: t, source: { type: 'base64', media_type: f.mime, data: d } }];
 }
-// DOYSE bankidan o'yin: AI va tangasiz; faqat savol-javobli turlar (quiz kabi). Mavzu — kalit (fan-t) yoki nomidan qidiriladi
+// DOYSE bankidan o'yin: AI va coinsiz; faqat savol-javobli turlar (quiz kabi). Mavzu — kalit (fan-t) yoki nomidan qidiriladi
 function bankGame(b) {
   if (KIND[String(b.type)] !== 'q') return { err: 'banktype' };
   const q = String(b.topic || '')
@@ -341,7 +341,7 @@ function toEditor(type, d) {
   return { pairs: it.map(x => [x.a, x.b]), pm: it.map(x => x.m || '') };
 }
 
-export const UG_COIN = 30; // 28.11 (egasi): ÷10 (tanga sekinlashdi). 26.11: Mini App «Yarat» — Premium/ustoz bo'lmaganlar uchun AI o'yin narxi
+export const UG_COIN = 30; // 28.11 (egasi): ÷10 (coin sekinlashdi). 26.11: Mini App «Yarat» — Premium/ustoz bo'lmaganlar uchun AI o'yin narxi
 export const PUBLIC_SAYT4 = {
   // 129: admin — faqat admin Telegram akkaunti (tg_user r='t') bilan kirgan sayt sessiyasi
   // xavfsizlik: sayt sessiyasi yetarli emas — har kirishda botga 6 xonali kod (5 daqiqa, 5 urinish), token 12 soat (TOKEN_TTL)
@@ -501,7 +501,7 @@ export const PUBLIC_SAYT4 = {
     if (env.AI_ON !== '1' || (!env.ANTHROPIC_API_KEY && !(env.AI_MOCK === '1' && env.APP_URL !== 'https://doyse.uz')))
       return { err: 'off' };
     const ust = (await ugTeacher(S, s.tg)) ? null : await ustOpen(S, s.tg);
-    // 26.11 (egasi poll): ustoz/Premium — avvalgidek; qolganlar — har yaratish UG_COIN tanga (AI xato bersa qaytariladi)
+    // 26.11 (egasi poll): ustoz/Premium — avvalgidek; qolganlar — har yaratish UG_COIN coin (AI xato bersa qaytariladi)
     const payPk = !ust && !(await ugTeacher(S, s.tg)) && !(await ugPremium(S, s.tg)) ? s.pk : null;
     if (payPk === undefined) return { err: 'prem' }; // sayt sessiyasida pk yo'q — avvalgidek Premium so'raladi
     const uk = 'aiu_' + month() + '_' + s.tg; // ochiq ustoz: oyiga LIM.ai ta (VIP — cheksiz); universitet ustozi va Premium — avvalgidek

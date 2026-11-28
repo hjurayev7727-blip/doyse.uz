@@ -1,5 +1,5 @@
 // 26.11 (egasi: «yoz»): haftalik vazifalar, Mavsum yo'li, OTM jamoaviy maqsadi, kunlik kazus posti.
-// Mukofot faqat tanga (kosmetika/joker) — yutuq balli va real sovg'a bermaydi, shuning uchun mashq tangasi qoidasiga zid emas.
+// Mukofot faqat coin (kosmetika/joker) — yutuq balli va real sovg'a bermaydi, shuning uchun mashq coinsi qoidasiga zid emas.
 // Mavsum yo'li: bepul qator hammaga, ikkinchi qator Premium/VIP ga (yangi to'lov oqimi yo'q).
 // kv: y10q_<hafta>_<uid> {id:1}; y10p_<mavsum until>_<uid> {f, p}; y10g_<hafta>_<uid>; y10kz_<kun> post belgisi.
 import { whoAuth } from './premium.mjs';
@@ -17,7 +17,7 @@ export const QUESTS = [
   { id: 'day', t: '4 kun faol bo‘ling', need: 4, coin: 50 },
   { id: 'kz', t: '3 ta kunlik kazusni to‘g‘ri yeching', need: 3, coin: 80 },
 ];
-export const PASS = { step: 1000, max: 10, free: 30, prem: 70 }; // 26.11: pog'ona — mavsumda topilgan 1 000 tanga
+export const PASS = { step: 1000, max: 10, free: 30, prem: 70 }; // 26.11: pog'ona — mavsumda topilgan 1 000 coin
 export const GOAL = { xp: 5000, coin: 100 }; // OTM haftalik jamoaviy maqsadi
 export const passLevel = yb => Math.min(PASS.max, Math.floor((yb || 0) / PASS.step));
 
@@ -72,7 +72,7 @@ async function view(S, w) {
     goal,
   };
 }
-// belgi avval atomar qo'yiladi, keyin tanga — ikki parallel bosish ikki marta bermaydi
+// belgi avval atomar qo'yiladi, keyin coin — ikki parallel bosish ikki marta bermaydi
 async function once(S, key, field, val) {
   let first = false;
   await kvUpdate(S, key, {}, v => {

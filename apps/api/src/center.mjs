@@ -43,7 +43,7 @@ import { memByTg } from './mem.mjs';
 import { getQZ } from './learn.mjs';
 import { seenOrder, seenAdd } from './gameq.mjs';
 import { ARENAS, ARENA, arenaOfGr, arenaOfW } from './arena.mjs'; // v30: Duel va Musobaqa arena fanlarida ham (o'z banki, 4 variantli savollar)
-import { contestCoins, ctNew, CT_MINSC, noCoinAct, coinSpend, giveCoins, coinLog, coinBanned } from './v33.mjs'; // musobaqa sovrini — tanga (18.10 dan faqat tanga)
+import { contestCoins, ctNew, CT_MINSC, noCoinAct, coinSpend, giveCoins, coinLog, coinBanned } from './v33.mjs'; // musobaqa sovrini — coin (18.10 dan faqat coin)
 
 const byId = new Map(QZ.map(q => [q.id, q]));
 // Eski (o'chirilgan/qayta raqamlangan) id — QZ[0] emas, id bo'yicha barqaror boshqa savol (duel ikkala tomonga bir xil)
@@ -333,7 +333,7 @@ export const PUBLIC_HUB = {
     }
     if (n) {
       await addAct(S, w.pk, n, ok);
-      await noCoinAct(S, w.pk, ok); // 28.11: tekshirilmagan natija tanga bermaydi
+      await noCoinAct(S, w.pk, ok); // 28.11: tekshirilmagan natija coin bermaydi
     }
     return { ok: 1, ...(await streakOf(S, w.pk)) };
   },
@@ -688,7 +688,7 @@ export const PUBLIC_HUB = {
     const id = 'D' + rnd(7),
       qs = pickSet([], 10, id, A).map(q => q.id),
       link = 'https://t.me/' + botName(S.env || {}) + '?startapp=duel_' + id;
-    // 28.11 (egasi 20-poll): tanga stavkasi — chegarasiz; garov yaratishda yechiladi, g'olib 2× (platforma 10%) oladi
+    // 28.11 (egasi 20-poll): coin stavkasi — chegarasiz; garov yaratishda yechiladi, g'olib 2× (platforma 10%) oladi
     const stake = Math.max(0, Math.floor(Number(b.stake) || 0));
     if (stake) {
       if (await coinBanned(S, w.pk)) return { err: 'ban' };
@@ -763,7 +763,7 @@ export const PUBLIC_HUB = {
       return { err: 'busy' };
     }
     if (stake) await coinLog(S, 'stavka', w.pk, stake, d.a, d.id);
-    // 28.11 (egasi 20-poll): havola orqali duelga kirgan har yangi odam uchun chaqiruvchiga tanga (kuniga 10 tagacha kishi)
+    // 28.11 (egasi 20-poll): havola orqali duelga kirgan har yangi odam uchun chaqiruvchiga coin (kuniga 10 tagacha kishi)
     if (!(await S.get('dji_' + d.a + '_' + w.pk))) {
       await S.set('dji_' + d.a + '_' + w.pk, now());
       const { giveCoins } = await import('./v33.mjs');
@@ -803,7 +803,7 @@ export const PUBLIC_HUB = {
       n: 10,
     };
     const stk = Number(await S.get('dsk_' + d.id)) || 0;
-    if (stk) out.stake = stk; // 28.11: tanga stavkasi
+    if (stk) out.stake = stk; // 28.11: coin stavkasi
     if (d.st === 'run' && now() >= d.t0) {
       const ids = JSON.parse(d.qids),
         r = rng(d.id);
@@ -965,7 +965,7 @@ const CT = {
     btn: '🏁 Musobaqaga kirish',
     res: '🏆 <b>Musobaqa yakunlandi</b>\nSiz {i}-o‘rin: {s}/20',
     prize: '\n🎁 Sovg‘a: {d} kun Premium!',
-    coins: '\n🪙 +{n} coin — DOYSE SHOP’da sarflang!',
+    coins: '\ncoin +{n} coin — DOYSE SHOP’da sarflang!',
     klassik: 'Klassik',
     tasnif: 'Tasnif marafoni',
     aralash: 'Aralash duel',
@@ -980,7 +980,7 @@ const CT = {
     btn: '🏁 Войти в турнир',
     res: '🏆 <b>Турнир завершён</b>\nВаше место: {i} — {s}/20',
     prize: '\n🎁 Приз: {d} дней Premium!',
-    coins: '\n🪙 +{n} коинов — тратьте в DOYSE SHOP!',
+    coins: '\ncoin +{n} коинов — тратьте в DOYSE SHOP!',
     klassik: 'Классика',
     tasnif: 'Марафон классификации',
     aralash: 'Смешанная дуэль',
@@ -996,7 +996,7 @@ const CT = {
     btn: '🏁 Join the contest',
     res: '🏆 <b>Contest finished</b>\nYour place: {i} — {s}/20',
     prize: '\n🎁 Prize: {d} days of Premium!',
-    coins: '\n🪙 +{n} coins — spend them in DOYSE SHOP!',
+    coins: '\ncoin +{n} coins — spend them in DOYSE SHOP!',
     klassik: 'Classic',
     tasnif: 'Sorting marathon',
     aralash: 'Mixed duel',
@@ -1146,7 +1146,7 @@ export async function contestFinish(S, cid, force, chats = true) {
     )
     .bind(cid)
     .all();
-  // 11.10 gacha: Premium kunlari (v30: arena fanlarida faqat 1-o'ringa) + tanga. 18.10 dan (8-poll): Premium yo'q — har fan reytingida TOP-10 ga coin, kamida CT_MINSC ball
+  // 11.10 gacha: Premium kunlari (v30: arena fanlarida faqat 1-o'ringa) + coin. 18.10 dan (8-poll): Premium yo'q — har fan reytingida TOP-10 ga coin, kamida CT_MINSC ball
   const nw = ctNew(cid),
     prize = nw ? [] : chats ? [30, 14, 7] : [30],
     medal = ['🥇', '🥈', '🥉'],

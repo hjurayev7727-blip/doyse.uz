@@ -574,7 +574,7 @@ function round(fan, g) {
   }
   return null;
 }
-// Baholash: ok — to'g'ri elementlar soni; bet/auction — tangalar ham
+// Baholash: ok — to'g'ri elementlar soni; bet/auction — coinlar ham
 function grade(g, R, ans, bets) {
   const k = R.key,
     a = Array.isArray(ans) ? ans : [];

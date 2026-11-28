@@ -34,7 +34,7 @@ import { PUBLIC_OYIN3 } from './oyin3.mjs';
 import { PUBLIC_SERT, ADMIN_SERT } from './sert.mjs'; // 24.11 APL-0010: huquq milliy sertifikati — 40 qonun testlari va o'yinlari (D1)
 import { PUBLIC_KAZUS } from './kazus.mjs';
 import { PUBLIC_Y10, kzPost } from './y10.mjs'; // 26.11: vazifalar, Mavsum yo'li, kazus posti
-import { PUBLIC_Y9, ADMIN_Y9, annWeekly } from './y9.mjs'; // 26.11: sovg'a do'koni, tanga sovg'asi, chat
+import { PUBLIC_Y9, ADMIN_Y9, annWeekly } from './y9.mjs'; // 26.11: sovg'a do'koni, coin sovg'asi, chat
 import { PUBLIC_Y8, ADMIN_Y8 } from './y8.mjs'; // 25.11: 8 ta yangi imkoniyat
 import { PUBLIC_ONBOARD } from './onboard.mjs';
 import { PUBLIC_ARIZA } from './ariza.mjs';
@@ -90,7 +90,7 @@ import { PUBLIC_V33, v33Hourly } from './v33.mjs';
 import { PUBLIC_AP } from './apbridge.mjs'; // 16.11: A+ → DOYSE hamyon ko'prigi (server-server, APLUS_SSO_SECRET)
 import { ADMIN_APSYNC, apsyncRetry } from './apsync.mjs'; // 16.11: DOYSE Premium/VIP → A+ (navbat :30 da, backfill apsync.all)
 import { PUBLIC_AV, avGet } from './avatar.mjs'; // 27.11: Mini App profil rasmi (R2 av/)
-import { PUBLIC_M6, m6Hourly } from './mini6.mjs'; // 16.11: Mini App v6 (docs/MINI6-REJA.md) — tarif, mavzu testi, jokerlar, do'stlar, asinxron duel, taqvim, guruh kartasi, Sud zali   // v33 (docs/API-v33-S1.md): unvon, tanga/do'kon, serial, Xato kitobi, Bugungi vazifa, juft seriya, simulyator
+import { PUBLIC_M6, m6Hourly } from './mini6.mjs'; // 16.11: Mini App v6 (docs/MINI6-REJA.md) — tarif, mavzu testi, jokerlar, do'stlar, asinxron duel, taqvim, guruh kartasi, Sud zali   // v33 (docs/API-v33-S1.md): unvon, coin/do'kon, serial, Xato kitobi, Bugungi vazifa, juft seriya, simulyator
 export { RoomHub } from './hub.mjs';
 export { ChatHub } from './chathub.mjs';
 export { TgOutbox } from './outbox.mjs';

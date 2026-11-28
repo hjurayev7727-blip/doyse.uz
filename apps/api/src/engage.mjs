@@ -255,7 +255,7 @@ export async function streakOf(S, pk, rows) {
   }
   return { streak: s, today: td, best, alive: td >= STREAK_N };
 }
-// cok — tanga beradigan javoblar (hamyon.mjs COIN_RULE), ok — XP/unvon uchun o'zgarmagan
+// cok — coin beradigan javoblar (hamyon.mjs COIN_RULE), ok — XP/unvon uchun o'zgarmagan
 const COK_SQL = cokOf(PKS);
 export const scoreSql = (S, pk) => [
   S.db
@@ -549,7 +549,7 @@ async function refComplete(S, pk, u) {
   if (!ch.meta.changes) return;
   const inv = await S.db.prepare('SELECT tg, pk, lang FROM tg_user WHERE tg = ?').bind(r.by_tg).first();
   await grantDays(S, pk, 3, 'ref');
-  const { giveCoins } = await import('./v33.mjs'); // 28.11 (egasi 20-poll): referal — tanga ham (statik import aylanma)
+  const { giveCoins } = await import('./v33.mjs'); // 28.11 (egasi 20-poll): referal — coin ham (statik import aylanma)
   await giveCoins(S, pk, REF_COIN.yangi);
   if (u) enqueue(S, [msgOf(u.tg, tx(u.lang, 'refGot'))]);
   if (inv?.pk) {

@@ -3,6 +3,8 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+for (const f of ['m6.js', 'm6y.js', 'm6xona.js']) execFileSync(process.execPath, ['--check', new URL('./src/' + f, import.meta.url).pathname.replace(/%20/g, ' ')]);
 import vm from 'node:vm';
 import { localRefs } from './build.mjs';
 
@@ -181,8 +183,9 @@ for (const [a, b] of M6P) {
   assert.match(js, /if\(NE\.home\)return netE\('home',NE\.home\)/, 'v33.home yiqilsa Bosh da xato + Qayta urinish');
   assert.match(js, /const eb=NE\.home\?netE\('home',NE\.home\)/, 'Profilda ham');
   assert.match(js, /Keyingi musobaqa hali e’lon qilinmagan/, 'Sud zali: e’lon qilinmagan holat');
-  assert.match(js, /if\(SH\.length\)\{h\+='<div class="h2">Tanga do‘koni/, 'bo‘sh do‘kon yashirilsin');
+  assert.match(js, /if\(SH\.length\)\{h\+='<div class="h2">DOYSE Shop/, 'bo‘sh do‘kon yashirilsin');
   assert.match(js, /if\(!lv&&!bo\)return ''/, 'sinov natijasida bo‘sh karta yo‘q');
+  assert.doesNotMatch(js, /#\/abituriyent/, 'A+ davom etish ilova ichida');
   assert.match(js, /shop:\[0,'y9shop'\]/, 'kanal «Do‘kon» tugmasi do‘konni ochadi');
   assert.doesNotMatch(js, /doyse\.uz\/#\/live/, 'jonli o‘yin Mini App ichida');
   assert.match(fs.readFileSync(path.join(HERE, 'src/m6y.js'), 'utf8'), /const rerender=[^\n]*tab:1/, 'Yarat tanlovi Mashq tabida qoladi');

@@ -10,7 +10,7 @@
 //   m6s_<pk>            oxirgi berilgan mavzu testi {fan, topic, tps, ids, cs, fr, cid, ts} — m6.tq.done bir marta tekshiradi va o'chiradi (cs — javob kaliti, natija serverda baholanadi)
 //   m6d_<pk>            asinxron duel sessiyasi {id, fan, cs, opp, xp, ts}
 //   m6dp_<fan>          duel natijalari havzasi [{pk, name, ini, xp, ok, ts}] (≤ 60; pk mijozga chiqmaydi)
-//   m6dw_<kun>_<tg|pk>  bugun tanga berilgan duel g'alabalari soni
+//   m6dw_<kun>_<tg|pk>  bugun coin berilgan duel g'alabalari soni
 //   m6fr_<pk>           do'stlar ro'yxati keshi {ts, list} (1 soat)
 //   m6ml_<pk>           «O'zingiz uchun dars» [≤ 5]
 //   m6sv_<pk>           «O'zingizni sinab ko'ring» oxirgi to'plami {ids, sample, ts} — m6.sinov.done bir marta
@@ -36,10 +36,10 @@ import { grMems } from './mem.mjs';
 import { SQ } from './sinov_data.mjs';
 
 // ---------- sozlamalar ----------
-export const MORE = { ai: 30, tq: 60, fu: 60 }; // 28.11: limitdan keyin yana bir marta — tanga narxi
-export const TQ = { free: 10, pro: 20, min: 5, day: 3, extra: 3, bonus: 5, bday: 5 }; // mavzu testi: tarif chegarasi, eng kam savol, bepul kunlik soni, yakunlanmagan qo'shimcha boshlash, yakun bonusi (tanga, ≥ 5 savol) va kunlik bonus soni
-export const JK = { 50: 10, mod: 15 }; // jokerlar narxi (tanga)
-export const DUEL6 = { win: 10, day: 5, ttl: 3600e3, pool: 60 }; // g'alaba tangasi, kuniga tangali g'alaba, sessiya muddati, havza hajmi
+export const MORE = { ai: 30, tq: 60, fu: 60 }; // 28.11: limitdan keyin yana bir marta — coin narxi
+export const TQ = { free: 10, pro: 20, min: 5, day: 3, extra: 3, bonus: 5, bday: 5 }; // mavzu testi: tarif chegarasi, eng kam savol, bepul kunlik soni, yakunlanmagan qo'shimcha boshlash, yakun bonusi (coin, ≥ 5 savol) va kunlik bonus soni
+export const JK = { 50: 10, mod: 15 }; // jokerlar narxi (coin)
+export const DUEL6 = { win: 10, day: 5, ttl: 3600e3, pool: 60 }; // g'alaba coinsi, kuniga coinli g'alaba, sessiya muddati, havza hajmi
 const ML_MAX = 5,
   FR_TTL = 3600e3,
   TOP_TTL = 10 * 60e3,
@@ -162,7 +162,7 @@ async function takeOnce(S, k) {
 }
 
 // ---------- «O'zingizni sinab ko'ring» (JH 500 test: 16.11 — 300, 17.11 — +200) ----------
-// Premium 20/30/50, VIP yana 'all' (hammasi, 500); bepul — doim bir xil 5 ta namuna (har xil bo'limdan bittadan oson), xp/tanga yo'q
+// Premium 20/30/50, VIP yana 'all' (hammasi, 500); bepul — doim bir xil 5 ta namuna (har xil bo'limdan bittadan oson), xp/coin yo'q
 export const SV = { n: [20, 30, 50], sample: 5 };
 const LVO = { o: 0, or: 1, q: 2 },
   SVBY = new Map(SQ.map(q => [q.id, q]));
@@ -350,7 +350,7 @@ export function mlClean(b) {
   return { name, topics, types, n };
 }
 
-// Yakun bonusi (≥ TQ.min savol): kuniga ko'pi bilan TQ.bday marta (Premium/VIP cheksiz sessiya ochadi — tanga fermasi bo'lmasin)
+// Yakun bonusi (≥ TQ.min savol): kuniga ko'pi bilan TQ.bday marta (Premium/VIP cheksiz sessiya ochadi — coin fermasi bo'lmasin)
 async function bonus(S, w, n, t) {
   if (n < TQ.min) return false;
   const id = w.tg || (await tgOf(S, w.pk)) || w.pk;
@@ -552,7 +552,7 @@ export const PUBLIC_M6 = {
       g[0]++;
       g[1] += x.ok;
     }
-    await addAct(S, w.pk, n, ok); // faollik, seriya, reyting; XP = 2 × to'g'ri, tanga = to'g'ri javoblar (engage.scoreOf, v33.coinsOf)
+    await addAct(S, w.pk, n, ok); // faollik, seriya, reyting; XP = 2 × to'g'ri, coin = to'g'ri javoblar (engage.scoreOf, v33.coinsOf)
     if (fan === curFan(w)) {
       // Xato kitobi va zaif mavzular — talabaning shu fan profili (xk.due / nz.my shu profilni o'qiydi)
       if (fan === 'jh') {
@@ -615,7 +615,7 @@ export const PUBLIC_M6 = {
       best: isKo(w.pk) ? null : (await S.get('m6svb_' + w.pk)) || null,
     };
   },
-  // Yakun: {res:[{id, a}]} → {xp, coin, pct, n, right, byLvl:{oson, orta, qiyin}, byBo:{1..10}, best}. Namuna — xp/tanga yo'q; bir marta. a — tanlangan variant (server baholaydi)
+  // Yakun: {res:[{id, a}]} → {xp, coin, pct, n, right, byLvl:{oson, orta, qiyin}, byBo:{1..10}, best}. Namuna — xp/coin yo'q; bir marta. a — tanlangan variant (server baholaydi)
   async 'm6.sinov.done'(S, b) {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };
@@ -659,7 +659,7 @@ export const PUBLIC_M6 = {
       byBo: Object.fromEntries(Object.entries(Bo).map(([k2, g]) => [k2, pctOf(g)])),
     };
     if (s.sample) return { ...out, xp: 0, coin: 0, sample: true };
-    await addAct(S, w.pk, n, ok); // m6.tq bilan bir xil: XP = 2 × to'g'ri, tanga = to'g'ri javoblar + yakun bonusi
+    await addAct(S, w.pk, n, ok); // m6.tq bilan bir xil: XP = 2 × to'g'ri, coin = to'g'ri javoblar + yakun bonusi
     const coin = ok + ((await bonus(S, w, n, now())) ? TQ.bonus : 0);
     const bk = 'm6svb_' + w.pk,
       old = await S.get(bk);
@@ -671,7 +671,7 @@ export const PUBLIC_M6 = {
     return { ...out, xp: 2 * ok, coin, best };
   },
 
-  // Joker: {kind:'50'|'mod'} → 10 / 15 tanga atomar yechiladi
+  // Joker: {kind:'50'|'mod'} → 10 / 15 coin atomar yechiladi
   async 'm6.jk'(S, b) {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };
@@ -739,7 +739,7 @@ export const PUBLIC_M6 = {
     await addAct(S, w.pk, N, ok);
     let coin = 0;
     if (win) {
-      // tangali g'alaba — kuniga DUEL6.day ta (atomar hisob)
+      // coinli g'alaba — kuniga DUEL6.day ta (atomar hisob)
       const r = await S.db
         .prepare(
           "INSERT INTO kv (k, v) VALUES (?1, '1') ON CONFLICT(k) DO UPDATE SET v = CAST(v AS INTEGER) + 1 WHERE CAST(v AS INTEGER) < ?2 RETURNING v",
@@ -778,7 +778,7 @@ export const PUBLIC_M6 = {
   },
 
   // Haftalik reyting (`top` bilan bir xil): shohsupa, men atrofida (2 yuqori, men, 1 past), TOP-50 gacha XP
-  // 28.11 (egasi 20-poll: «tangaga hamma narsa»): limitga urilganda — tanga bilan bugun yana bir marta.
+  // 28.11 (egasi 20-poll: «coinga hamma narsa»): limitga urilganda — coin bilan bugun yana bir marta.
   // Hisoblagich bittaga qaytariladi (tekshiruv kodi o'zgarmaydi). k: ai — AI so'rov, tq — mavzu testi, fu — bepul rejim (m: b blits, d diagnostika…)
   async 'm6.more'(S, b) {
     const w = await whoAuth(S, b);
