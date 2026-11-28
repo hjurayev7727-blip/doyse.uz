@@ -64,6 +64,7 @@ async function user(tg, name, extra = {}) {
 }
 import { PUBLIC_V33 } from '../src/v33.mjs';
 import { PUBLIC_Y10, passLevel, kzPost } from '../src/y10.mjs';
+import { PAY_TARGETS } from '../src/premium.mjs';
 import { PUBLIC_Y9, ADMIN_Y9 } from '../src/y9.mjs';
 import { PUBLIC_Y8, ADMIN_Y8, kazusOf, forecast, qonunClean, ligaRows } from '../src/y8.mjs';
 
@@ -477,6 +478,15 @@ ok(h10.quests[2].have === 1 && passLevel(29) === 0 && passLevel(10000) === 30, '
 ok((await c10('y10.claim', { stok: U.stok, id: 'prem' })).err === 'pro', 'yo‘l: premium qatori bepulga yopiq');
 // Sertifikat Pass: kassa ulanmagan sinovda buyurtma yaratilmaydi; mavsumsiz — 'season'
 ok(['method', 'season'].includes((await c10('y10.buy', { stok: U.stok })).err), 'pass: kassasiz sotilmaydi');
+// 29.11: kassa bitta — DOYSE buyurtma kodi boshqa mahsulot prefiksiga (A+, Ilmiy agent) tushsa, Payme so'rovi o'shalarga ketadi
+{
+  const prefixes = PAY_TARGETS.map(t => t.prefix);
+  for (const f of ['y10', 'y9', 'premium', 'akkurs', 'mini6', 'ustpul']) {
+    const src = readFileSync(new URL('../src/' + f + '.mjs', import.meta.url), 'utf8');
+    for (const [, p] of src.matchAll(/id: '([A-Z])' \+ rnd\(9\)/g))
+      ok(!prefixes.includes(p), f + ': buyurtma prefiksi band emas — ' + p);
+  }
+}
 ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
 
 // --- 26.11: «Yarat» — generator Mini App'dan (stok), Premium bo'lmaganga 300 tanga ---

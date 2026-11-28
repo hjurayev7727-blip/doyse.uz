@@ -123,7 +123,9 @@ for (const [a, b] of M6P) {
   assert.equal(ctx.m6route('?hub=daily&spd=1'), null, 'ishlangan havola qayta ishlanmasin');
   assert.equal(ctx.m6route(''), null);
   // to‘lov tariflari: narx serverdan; yillik tejami oylik × 12 ga nisbatan; narxsiz tarif yo‘q; was — chizilgan odatiy narx (16.11 «Bugungi narx»)
-  const P = { ok: 1, plans: [{ k: 'm', price: 19990, days: 30, was: 100000 }, { k: 'y', price: 99000, days: 365, perMonth: 8137, was: 0 }] }, T = { vip: { price: 49990, days: 30, was: 300000 } };
+  const P = { ok: 1, plans: [{ k: 'm', price: 19990, days: 30, was: 100000, aks_until: 4102444800000 }, { k: 'y', price: 99000, days: 365, perMonth: 8137, was: 0 }] }, T = { vip: { price: 49990, days: 30, was: 300000, aks_until: 4102444800000 } };
+  // 29.11 (egasi): aksiya muddati bo'lmasa chizilgan narx va taymer yo'q
+  assert.equal(ctx.m6plans({ plans: [{ k: 'm', price: 19990, days: 30, was: 100000 }] }, {}, 'free')[0].was, 0);
   const L = JSON.parse(JSON.stringify(ctx.m6plans(P, T, 'free')));
   assert.deepEqual(L.map(x => [x.k, x.price, x.was, x.off]), [['y', 99000, 0, Math.round((1 - 99000 / (19990 * 12)) * 100)], ['m', 19990, 100000, 80], ['vip', 49990, 300000, 83]]);
   assert.equal(L[0].save, Math.round((1 - 99000 / (19990 * 12)) * 100)); assert.equal(L[0].rec, undefined); assert.equal(L.find(x => x.k === 'vip').rec, 1, 'tavsiya — VIP (egasi 16.11)');

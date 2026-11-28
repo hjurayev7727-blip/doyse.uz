@@ -41,7 +41,7 @@ html.m6on #app,html.m6on #introW,html.m6on #modal,html.m6on #sheet{display:none!
 html.m6on #netbar{position:fixed;z-index:200;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom,0px));padding:10px 12px;border-radius:14px;background:var(--k-ink-bg);color:var(--k-white);font:700 .84375rem 'M6 Text',system-ui,sans-serif;text-align:center;display:none}
 html.m6on #netbar.on{display:block}
 #m6{--st:max(env(safe-area-inset-top,0px),calc(var(--tg-safe-area-inset-top,0px) + var(--tg-content-safe-area-inset-top,0px)));--f-d:'M6 N','M6 Display',system-ui,sans-serif;--f-b:'M6 N','M6 Text',system-ui,sans-serif;--rad:18px;
- position:fixed;inset:0;display:flex;flex-direction:column;background:var(--k-bg);color:var(--k-ink);font-family:var(--f-b);font-size:.9375rem;line-height:1.45;-webkit-text-size-adjust:100%;overflow:hidden}
+ position:fixed;inset:0;display:flex;flex-direction:column;background:var(--k-bg);color:var(--k-ink);font-family:var(--f-b);font-size:.9375rem;line-height:1.45;-webkit-text-size-adjust:100%;overflow:hidden;overflow:clip}
 body.kob #m6{top:36px}
 #m6 *{box-sizing:border-box}
 :where(#m6) button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit;-webkit-tap-highlight-color:transparent}
@@ -194,7 +194,7 @@ button.row{background:none;border:0;padding:10px 0;min-height:44px;color:inherit
 .tg2[aria-checked="true"]{background:var(--k-grn-d)}.tg2[aria-checked="true"]::after{left:21px}
 input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius:13px;border:1.5px solid var(--k-line);background:var(--k-card);color:var(--k-ink);font-size:1rem}
 .err{color:var(--k-no);font-size:.9375rem;font-weight:800}
-.toast{position:absolute;left:14px;right:14px;bottom:calc(86px + env(safe-area-inset-bottom,0px));z-index:60;background:var(--k-ink-bg);color:var(--k-white);font-weight:700;font-size:.9375rem;padding:11px 14px;border-radius:14px;text-align:center;pointer-events:none;animation:k-up .2s ease-out}
+.toast{position:absolute;left:14px;right:14px;top:calc(6px + var(--st));z-index:60;background:var(--k-ink-bg);color:var(--k-white);font-weight:700;font-size:.9375rem;padding:11px 14px;border-radius:14px;text-align:center;pointer-events:none;animation:k-up .2s ease-out}
 /* mavzu oynasi */
 .sld{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 12px 12px;border-radius:22px;background:var(--k-brand-l);text-align:center}
 .sld .num{font-family:var(--f-d);font-weight:800;font-size:2.875rem;line-height:.9}
@@ -476,6 +476,8 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
  -webkit-backdrop-filter:blur(14px) saturate(190%);backdrop-filter:blur(14px) saturate(190%);
  box-shadow:inset 0 1px 0 var(--k-lgr1),inset 0 -1px 0 var(--k-lgr2),inset 1px 0 0 var(--k-lgr3),inset -1px 0 0 var(--k-lgr4),inset 0 0 18px var(--k-lgr4),0 0 0 .5px var(--k-lgln),0 12px 28px -12px var(--k-lgsh)}
 .k-hdr{top:calc(8px + var(--st));border-radius:22px;padding:9px 12px 8px}
+/* 29.11: sarlavha tepasi va burchaklarida kontent ko‘rinmasin — ekran chetiga yopishadi */
+.k-hdr{top:0;left:0;right:0;border-radius:0 0 22px 22px;padding-top:calc(9px + var(--st))}
 .k-tab{bottom:calc(10px + env(safe-area-inset-bottom,0px));border-radius:30px;padding:6px}
 .k-hdr::before,.k-tab::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(120% 90% at 15% 0%,var(--k-lgsp),transparent 46%)}
 .k-hdr>*,.k-tab>*{position:relative}
@@ -916,7 +918,7 @@ html.m6dk,html.m6dk body,html.m6dk #m6{color-scheme:dark}
 .v15seg{position:relative;display:grid;grid-template-columns:1fr 1fr;height:44px;padding:4px;margin-top:14px;border-radius:14px;background:var(--k-chip)}
 .v15seg button{position:relative;z-index:1;font-weight:800;font-size:.9375rem;color:var(--k-mute);border-radius:10px;white-space:nowrap}
 .v15seg button[aria-selected="true"]{color:var(--k-black)}
-.v15seg>i{position:absolute;top:4px;left:4px;width:calc(50% - 4px);height:36px;border-radius:10px;background:var(--k-brand);box-shadow:0 2px 0 var(--k-brand-d);transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+.v15seg>i{position:absolute;top:4px;left:4px;width:calc(50% - 4px);height:36px;border-radius:10px;background:var(--k-card);box-shadow:0 1px 4px var(--k-sh2);transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
 .v15seg.s>i{transform:translateX(100%)}
 .v15t{position:relative;display:block;width:100%;text-align:left;margin-top:12px;min-height:186px;padding:20px 146px 20px 20px;border-radius:28px;background:var(--k-card);color:var(--k-ink);overflow:hidden;box-shadow:0 8px 24px var(--k-sh-a2)}
 .v15t .k{display:flex;align-items:center;gap:6px;font-size:.9375rem;font-weight:900;letter-spacing:.06em;color:var(--k-mute)}
@@ -997,7 +999,7 @@ html.m6dk #m6 .post .vs i.w{color:var(--kd-ink)}
 /* storylar: Natijam «+», guruh, § */
 .v15s.add .rg{background:none;border:2px dashed var(--k-mute);padding:2px}.v15s.add .in{font-size:1.5rem;font-weight:800}
 .v15s .in.n-gid{background:var(--k-ink-bg);color:var(--k-brand);font-weight:900;font-size:1.0625rem}.v15s .in.n-par{font-weight:900}
-.v15seg button[data-m="fan"]::before{content:"📚 "}.v15seg button[data-m="sert"]::before{content:"🏆 "}
+
 /* AI qatori (qora) */
 .n-aib{background:var(--k-ink-bg);color:var(--k-white);border-radius:20px;padding:12px;margin-top:14px}
 #m6 .n-aiin{display:flex;align-items:center;gap:10px;width:100%;height:48px;border-radius:24px;background:var(--k-dark2);color:var(--k-wh70);padding:0 6px;font-size:1rem;text-align:left}
@@ -1075,7 +1077,7 @@ html.m6dk #m6 .post .vs i.w{color:var(--kd-ink)}
 
 .k-tab button:not(.k-mid) svg{fill:currentColor;stroke:none}
 .n-empty .btn{width:auto;padding:0 22px}
-.n-aigrp .n-cell .chev{color:var(--k-brand)}.v15seg button[data-m]::before{margin-right:6px}.v15seg button[data-m]{display:inline-flex;align-items:center;justify-content:center;gap:0}
+.n-aigrp .n-cell .chev{color:var(--k-brand)}.v15seg button[data-m]{display:inline-flex;align-items:center;justify-content:center;gap:0}
 .n-chats .cav.r{background:var(--k-red)}
 .n-bal,.n-wal{display:flex;flex-direction:column;align-items:flex-start;background:var(--k-card);border-radius:20px;padding:16px 18px}.n-bal span,.n-wal span{color:var(--k-mute);font-weight:700}
 .n-bal b{font-family:var(--f-d);font-size:1.75rem;font-weight:900}.n-wal b{font-family:var(--f-d);font-size:2.75rem;font-weight:900;letter-spacing:-.03em;margin:4px 0 14px}
@@ -1122,7 +1124,7 @@ html.th_oltin{--k-bg:var(--k-th-oltin)}html.th_konst{--k-bg:var(--k-th-konst)}
 /* ===== 28.11 Apple HIG (egasi 10-poll, docs/HIG-2811.md): bosish maydoni 44 px, kontrast 4.5:1 ===== */
 #m6 :is(.n-chips button,.n-stk button,.y11s,.btn.sm2,.n-bell,.n-coin,.n-plus){min-height:44px}
 #m6 .n-bell{width:44px;height:44px}#m6 .n-coin,#m6 .n-plus{height:44px}#m6 .n-plus{width:40px}
-.v15seg{height:52px}.v15seg>i{height:44px}
+.v15seg{height:48px}.v15seg>i{height:40px}
 .v15p .cam{width:44px;height:44px;right:-6px;bottom:-2px}
 /* kontrast: ism ranglari (oq fonda ≥4.5:1, tungi temada yorqin variant), belgilar to'q fonda, kamalak — sarig'isiz */
 .lkn.lk-nc_kamalak{background-image:linear-gradient(90deg,var(--k-nc-red),var(--k-nc-blue),var(--k-grn-d),var(--k-r-e),var(--k-nc-red))}
@@ -1298,8 +1300,16 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .k-chf button{min-height:44px;padding:0 14px;border:0;border-radius:99px;background:var(--k-chip);color:var(--k-ink);font:inherit;font-weight:800;font-size:.875rem;cursor:pointer}
 #m6 .k-chf button[aria-pressed=true]{background:var(--k-ink);color:var(--k-card)}
 #m6 .k-live{width:100%;border:0;font:inherit;color:var(--k-ink);text-align:left;cursor:pointer;margin-bottom:10px}
-#m6 .k-mon{grid-template-columns:repeat(2,minmax(0,1fr))}
-#m6 .k-kaf{display:flex;flex-direction:column;gap:4px;width:100%;padding:12px;border:1.5px solid var(--k-grn);border-radius:16px;background:none;color:var(--k-ink);font:inherit;text-align:left;cursor:pointer}
+#m6 .k-mon{display:flex;flex-direction:column;gap:8px}
+#m6 .k-mon button{display:flex;align-items:center;gap:10px;width:100%;min-height:56px;padding:8px 12px;border:1.5px solid var(--k-line);border-radius:14px;background:var(--k-card);color:var(--k-ink);font:inherit;cursor:pointer}
+#m6 .k-mon button[aria-pressed=true]{border-color:var(--k-ink)}
+#m6 .k-mon i{width:18px;height:18px;border-radius:50%;border:2px solid var(--k-mute);flex:none}
+#m6 .k-mon button[aria-pressed=true] i{border:6px solid var(--k-ink)}
+#m6 .k-mon b{flex:1;text-align:left}
+#m6 .k-mon span{font-weight:800;text-align:right}
+#m6 .k-mon small{display:block;font-weight:400;font-size:.8125rem;color:var(--k-mute)}
+#m6 .sxl{padding:12px 14px}
+#m6 .k-kaf{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;padding:12px;border:1.5px solid var(--k-grn);border-radius:16px;background:none;color:var(--k-ink);font:inherit;text-align:left;cursor:pointer}
 #m6 .sxway{display:flex;flex-direction:column;gap:8px}
 #m6 .sxway button{display:flex;align-items:center;gap:10px;min-height:60px;padding:10px 14px;border:1.5px solid var(--k-edge);border-radius:16px;background:var(--k-card);color:var(--k-ink);font:inherit;text-align:left;cursor:pointer}
 #m6 .sxway button span{flex:1;display:flex;flex-direction:column}
@@ -1307,3 +1317,20 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .sxway i{width:18px;height:18px;border-radius:50%;border:2px solid var(--k-edge)}
 #m6 .sxway [aria-checked=true]{border-color:var(--k-ink)}
 #m6 .sxway [aria-checked=true] i{background:var(--k-ink);border-color:var(--k-ink)}
+
+/* 29.11 (egasi, 20-qaror): sovrin + mavsum yo'li — bitta ixcham blok */
+#m6 .k-pz{padding:10px 12px;border-radius:18px 18px 0 0;margin:0}
+#m6 .k-pz .pzi{width:52px;height:64px}
+#m6 .k-pz b{font-size:1.0625rem}
+#m6 .k-pz i,#m6 .k-pz small:not(.pzd){display:none}
+#m6 .k-pz .pzt u{min-width:36px;padding:2px 4px}
+#m6 .k-pzw:empty+.k-passw .k-pass{border-radius:18px}
+#m6 .k-pass{padding:10px 12px;border-radius:0 0 18px 18px;gap:4px}
+#m6 .k-pass>*:nth-child(n+3){display:none}
+/* AI ustoz: chat — namunalar chip, yozish qatori doim pastda */
+#m6 .y8 .y8exs{display:flex;flex-wrap:wrap;gap:8px}
+#m6 .y8 .y8exs .btn{width:auto;margin:0;min-height:36px;padding:8px 12px;font-size:.875rem;font-weight:600;border-radius:999px;box-shadow:none;text-align:left}
+#m6 .y8 .y8bar{position:sticky;bottom:0;display:flex;gap:8px;align-items:flex-end;padding:8px 0;background:var(--k-bg);margin-top:auto}
+#m6 .y8 .y8bar textarea.in{flex:1;resize:none}
+#m6 .y8 .y8bar .btn{width:auto;margin:0;padding:0 16px;min-height:46px}
+#m6 .ov>.y8.y8chat,#m6 .ov .y8.y8chat{min-height:100%}

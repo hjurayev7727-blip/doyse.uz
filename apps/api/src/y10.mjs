@@ -95,7 +95,7 @@ export const PUBLIC_Y10 = {
     if (await S.get('y10own_' + season.until + '_' + w.uid)) return fail('done');
     if (!(await rl(S, 'y10buy:' + w.uid, 3, 60))) return fail('slow');
     return paymeSiteOrder(S, {
-      id: 'P' + rnd(9),
+      id: 'S' + rnd(9), // 'P' va 'A' — shu kassadagi boshqa mahsulotlarniki (premium.PAY_TARGETS)
       pk: w.pk,
       gr: 'pass',
       name: String(w.name || 'Foydalanuvchi').slice(0, 80),
