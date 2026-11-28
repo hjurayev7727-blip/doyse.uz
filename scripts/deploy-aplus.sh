@@ -23,7 +23,8 @@ toza() { [ -z "$(git status --porcelain)" ] || { echo "❌ $1:"; git status --sh
 KOD="apps/aplus packages package.json package-lock.json"
 
 B=$(git symbolic-ref --short -q HEAD || true)
-[ "$B" = main ] || { echo "❌ Deploy faqat main branchdan (hozir: ${B:-aniqlanmadi})."; exit 1; }
+# 28.11 (egasi polli): sinov reliz branchidan ham chiqadi; prod — faqat main
+[ "$B" = main ] || [ "$M" != prod ] || { echo "❌ Prod faqat main branchdan (hozir: ${B:-aniqlanmadi})."; exit 1; }
 toza "Commit qilinmagan o'zgarish bor — deploy qilinmaydi"
 if git rev-parse -q --verify refs/tags/aplus-prod > /dev/null; then
   git merge-base --is-ancestor aplus-prod HEAD || { echo "❌ HEAD oxirgi A+ prod ($(git rev-parse --short aplus-prod)) ni o'z ichiga olmaydi — eski nusxa."; exit 1; }

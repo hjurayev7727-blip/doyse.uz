@@ -6,7 +6,7 @@ Dars faqat ustoz paneli, admin talabaga xos reklama ko'radi, o'z guruhiga qo'shi
 
 | # | Savol | Qaror |
 |---|---|---|
-| 1 | Almashtirgich | Sarlavhada segment «Talaba · Ustoz · Admin» — faqat bir nechta roli borlarga |
+| 1 | Almashtirgich | Faqat kompyuterdagi chap panelda «Talaba · Ustoz · Admin». Mini App sarlavhasida almashtirgich va «… rejimi» belgisi yo'q (28.11: ustoz va admin aralashib ketardi) |
 | 2 | Ajratish | Har rejim o'z rangi: Talaba — navy, Ustoz — yashil-firuza, Admin — oltin (sarlavha chizig'i, faol tab, belgi) |
 | 3 | Ustoz tablari | Bugun · Guruh · Natija · Vazifa · Profil |
 | 4 | Admin tablari | Hozirgi 5 tab (Bugun · Pul · Odamlar · Kontent · Yana); ustoz admin panelga kirmaydi |
@@ -18,7 +18,7 @@ Dars faqat ustoz paneli, admin talabaga xos reklama ko'radi, o'z guruhiga qo'shi
 | 10 | Chekni tasdiqlash | Faqat admin (ustoz so'rovni ko'radi, tasdiqlamaydi) |
 | 11 | A'zoni chiqarish | Ustoz ham, admin ham |
 | 12 | Ko'rinish | Ustoz faqat o'z guruhlarini ko'radi |
-| 13 | Boshlang'ich rejim | Oxirgi tanlangan; birinchi marta — eng asosiy roli |
+| 13 | Boshlang'ich rejim | Har doim asosiy rol: admin → ustoz → talaba; oxirgi rejim eslab qolinmaydi (28.11) |
 | 14 | Reklama | Ustoz/Admin rejimida talaba takliflari (diagnostika, Premium, sinov) yashiriladi |
 | 15 | Ikki rol | Ustoz guruh a'zosi bo'lsa — talaba Dars'i Talaba rejimida |
 | 16 | Talaba ko'zi | Ustoz rejimida «Talaba ko'zi» tugmasi (faqat ko'rish) |
