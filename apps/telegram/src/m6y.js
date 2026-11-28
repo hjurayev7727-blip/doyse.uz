@@ -27,6 +27,7 @@ const prizeIn=()=>{const g=PZ&&PZ.items.find(x=>x.grand),S=PZ&&PZ.season;if(!g)r
  return '<button type="button" class="k-pz" data-a="y9shop"><span><em>BOSH SOVRIN'+(S?' · '+E(S.name):'')+'</em><b>'+E(g.n)+'</b>'+
   '<small>'+(S?'Mavsumda eng ko‘p coin topgan 1-o‘rin oladi · '+left+' kun qoldi':'Tez orada boshlanadi')+'</small>'+
   (S&&S.place&&!S.staff?'<small>Siz '+S.place+'-o‘rindasiz</small>':'')+'<i>Qanday yutish →</i>'+(/iphone/i.test(g.n)?'<small class="pzd">Apple ushbu tanlov homiysi emas.</small>':'')+'</span>'+pic(SVP(g)||'img/sv-telefon','pzi')+'</button>'};
+W.m6yPrizeName=()=>{const g=PZ&&PZ.items.find(x=>x.grand);return g?g.n:''};
 W.m6yPrize=()=>{if(K.R&&K.R())pzLoad();return '<div class="k-pzw">'+prizeIn()+'</div>'};
 async function pzLoad(){if(Date.now()-pzT<60e3)return;pzT=Date.now();const r=await call('y9.shop',{},12000);if(r&&r.ok){PZ=r;const e=K.R().querySelector('.y4stage');if(e)e.innerHTML=stageIn();const z=K.R().querySelector('.k-pzw');if(z)z.innerHTML=prizeIn()}}
 W.m6yHome=()=>{if(K.R&&K.R())pzLoad();return '<button type="button" class="y4stage" data-a="y9shop">'+stageIn()+'</button>'+
@@ -238,8 +239,7 @@ A.y10c=e=>busy(e,async()=>{const r=await call('y10.claim',{id:e.dataset.id},1200
 A.y10prem=()=>paySheet('Mavsum yo‘lining ikkinchi qatori — Premium va VIP uchun.');
 /* 12. «Yarat» — bilim va o'yin generatori (26.11, egasi 8-poll). Server: web.ug.ai / web.ug.save / web.ug.mine (stok bilan).
    Ustoz va Premium — avvalgidek; qolganlar har yaratishga 30 coin (AI xato bersa qaytadi). O'yin Mini App ichida (startapp=u_<id>) o'ynaladi. */
-const UGT=[['quiz','Quiz','img/ty-mc'],['millioner','Millioner','img/ty-num'],['juft','Juftlash','img/ty-tf'],['tasnif','Tasnif','img/ty-sort'],['kross','Krossvord','img/ty-multi'],['gildirak','G‘ildirak','img/ty-mix'],
- ['tf','To‘g‘ri / noto‘g‘ri'],['xotira','Xotira'],['tartib','Tartib'],['bosh','Bo‘sh joy'],['anagram','Anagramma'],['soz','So‘z topish'],['guruh','Guruhlash'],['norma','Norma'],['katak','Katak'],['quti','Sirli quti'],['omad','Omad'],['bahs','Bahs']];
+const UGT=[['quiz','Quiz','img/ty-mc'],['millioner','Millioner','r17/n-top3'],['juft','Juftlash','img/ty-tf'],['tasnif','Tasnif','img/ty-sort'],['kross','Krossvord','r17/b-konspekt'],['gildirak','G‘ildirak','img/ty-mix'],['tf','To‘g‘ri / noto‘g‘ri','r17/n-first'],['xotira','Xotira','img/ty-multi'],['tartib','Tartib','img/ty-num'],['bosh','Bo‘sh joy','img/ty-err'],['anagram','Anagramma','r17/n-q100'],['soz','So‘z topish','r17/n-detective'],['guruh','Guruhlash','r17/b-kashf'],['norma','Norma','r17/b-savollar-bank'],['katak','Katak','r17/n-q500'],['quti','Sirli quti','r17/d-fz'],['omad','Omad','r17/n-day10'],['bahs','Bahs','r17/n-duel']];
 const UGN=Object.fromEntries(UGT.map(x=>[x[0],x[1]]));
 const YR={src:'free',type:'quiz',res:null,mine:null,busy:0};
 const UERR9={coins:'Coin yetmaydi: 30 coin kerak.',prem:'Bu turdan foydalanish uchun Premium kerak.',month:'Bu oy uchun bepul yaratishlar tugadi.',limit:'Bugungi limit tugadi yoki juda tez — birozdan keyin.',budget:'AI oylik byudjeti tugadi.',off:'AI hozircha o‘chiq.',src:'Mavzu yoki matnni to‘liqroq yozing.',type:'Bu tur hozir ishlamaydi.',refusal:'Bu mavzuga o‘yin yaratilmadi.',ai:'AI javob bermadi — qayta urinib ko‘ring. Coin qaytarildi.',items:'Juda kam savol qoldi — kamida 3–4 tasini saqlang.',title:'Nom juda qisqa.'};
