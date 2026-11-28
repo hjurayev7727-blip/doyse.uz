@@ -1192,3 +1192,12 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 /* HIG motion: «Harakatni kamaytirish» — hamma animatsiya va o'tish deyarli darhol */
 @media (prefers-reduced-motion:reduce){#m6 *,#m6 *::before,#m6 *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 #m6>.scr{padding-top:calc(var(--hh,calc(78px + var(--st))) + 10px)}   /* 28.11 HIG: katta matnda ham sarlavha ostidan */
+
+/* 28.11: bosh sovrin kartasi (DOY-0034) — ikkala temada ham qora */
+#m6 .k-pz{display:flex;align-items:center;gap:12px;width:100%;padding:16px;border:0;border-radius:24px;background:var(--k-ink-bg);color:var(--k-white);font:inherit;text-align:left;cursor:pointer;margin:0 0 12px}
+#m6 .k-pz span{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+#m6 .k-pz em{font-style:normal;font-weight:800;font-size:.8125rem;color:var(--k-brand);letter-spacing:.04em}
+#m6 .k-pz b{font-family:var(--f-d);font-size:1.375rem;line-height:1.1}
+#m6 .k-pz small{font-size:.8125rem;color:var(--k-white)}
+#m6 .k-pz i{font-style:normal;align-self:flex-start;margin-top:6px;background:var(--k-brand);color:var(--k-black);font-weight:800;font-size:.9375rem;padding:10px 16px;border-radius:99px}
+#m6 .k-pz .pzi{width:104px;height:128px;object-fit:cover;border-radius:18px;flex:none}

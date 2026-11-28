@@ -109,3 +109,8 @@ console.log('✅ m6y: ekranlar ochildi, kazus oqimi va qonun yozuvi chizildi');
   const m6 = fs.readFileSync(new URL('./src/m6.js', import.meta.url), 'utf8');
   for (const k of ["'diag.start',bk", "'m6.duel.rand',bk", "call('sert.xk'", "bank:'sert'"]) assert.ok(m6.includes(k), 'sert mashq: ' + k);
 }
+
+// 28.11: bosh sovrin kartasi — mavsum ochilmagan bo'lsa ham chiziladi
+{ const src = (await import('node:fs')).readFileSync(new URL('./src/m6y.js', import.meta.url), 'utf8');
+  assert.match(src, /Tez orada boshlanadi/);
+  assert.match(window.m6yPrize(), /class="k-pzw"/); }

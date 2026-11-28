@@ -22,7 +22,13 @@ const grid=L=>'<div class="y4grid">'+L.map(tile).join('')+'</div>';
 let PZ=null,pzT=0;
 const stageIn=()=>{const g=PZ&&PZ.items.find(x=>x.grand),m=PZ&&PZ.season&&PZ.season.top.findIndex(x=>x.me);
  return pic('r17/b-musobaqa','bg')+'<span class="y4cap">'+(g?'<em>Bosh sovrin</em><b>'+E(g.n)+'</b>'+(m>=0?'<small>Siz '+(m+1)+'-o‘rindasiz</small>':''):'<b>Sovg‘alar</b><small>Mavsum poygasida qatnashing</small>')+'</span>'};
-async function pzLoad(){if(Date.now()-pzT<60e3)return;pzT=Date.now();const r=await call('y9.shop',{},12000);if(r&&r.ok){PZ=r;const e=K.R().querySelector('.y4stage');if(e)e.innerHTML=stageIn()}}
+const prizeIn=()=>{const g=PZ&&PZ.items.find(x=>x.grand),S=PZ&&PZ.season;if(!g)return '';
+ const left=S?Math.max(0,Math.ceil((S.until-Date.now())/864e5)):0;
+ return '<button type="button" class="k-pz" data-a="y9shop"><span><em>BOSH SOVRIN'+(S?' · '+E(S.name):'')+'</em><b>'+E(g.n)+'</b>'+
+  '<small>'+(S?'Mavsumda eng ko‘p tanga topgan 1-o‘rin oladi · '+left+' kun qoldi':'Tez orada boshlanadi')+'</small>'+
+  (S&&S.place&&!S.staff?'<small>Siz '+S.place+'-o‘rindasiz</small>':'')+'<i>Qanday yutish →</i></span>'+pic(SVP(g)||'img/sv-telefon','pzi')+'</button>'};
+W.m6yPrize=()=>{if(K.R&&K.R())pzLoad();return '<div class="k-pzw">'+prizeIn()+'</div>'};
+async function pzLoad(){if(Date.now()-pzT<60e3)return;pzT=Date.now();const r=await call('y9.shop',{},12000);if(r&&r.ok){PZ=r;const e=K.R().querySelector('.y4stage');if(e)e.innerHTML=stageIn();const z=K.R().querySelector('.k-pzw');if(z)z.innerHTML=prizeIn()}}
 W.m6yHome=()=>{if(K.R&&K.R())pzLoad();return '<button type="button" class="y4stage" data-a="y9shop">'+stageIn()+'</button>'+
  '<button type="button" class="y4day" data-a="y8kz"><span><small>BUGUNGI KAZUS</small><b>60 soniya</b><i>▶ Yechish</i></span>'+pic('img/dz-yozadi','y4float')+'</button>'+W.m6yYaratRow()};
 W.m6yGrid=()=>'<div class="h2">Musobaqa</div>'+grid([['y9shop','r17/d-fr_oltin','Sovg‘alar'],['y10home','r17/n-q100','Vazifalar'],['y8liga','r17/n-top3','OTM ligasi'],['y9chat','img/sz-yor','Chat']]);
@@ -130,7 +136,7 @@ function shopDraw(r){SH=r;const S=r.season,grand=r.items.filter(x=>x.grand),item
  btn('y9top','+ Tanga olish','wh')+
  (S?card('<small>MAVSUM POYGASI · '+E(S.name)+'</small>'+(grand.length?pic(SVP(grand[0])||'img/sv-telefon','y9gp'):'')+'<div class="y8big">'+(grand.length?E(grand[0].n):'Bosh sovrin')+'</div>'+note('Mavsumda eng ko‘p tanga topgan 1-o‘rin oladi · '+new Date(S.until).toLocaleDateString('ru-RU')+' gacha')+
   (top.length?'<div class="y4pod">'+pod(top[1],2)+pod(top[0],1)+pod(top[2],3)+'</div>':'')+
-  (S.staff?note('Ustoz va admin poygada qatnashmaydi — reyting va sovrin faqat talabalar uchun.'):'<div class="bar"><i style="width:'+Math.min(100,Math.max(1,Math.round(mine*100/(r.goal||1e6))))+'%"></i></div>'+note('Siz: '+fm(mine)+' 🪙'+(S.place?' · '+S.place+'-o‘rin':'')+(gap?' · 1-o‘ringa '+fm(gap)+' 🪙':'')+' · orzu chizig‘i '+fm(r.goal)+' 🪙'))):card(note('Mavsum poygasi hali ochilmagan.')))+
+  (S.staff?note('Ustoz va admin poygada qatnashmaydi — reyting va sovrin faqat talabalar uchun.'):'<div class="bar"><i style="width:'+Math.min(100,Math.max(1,Math.round(mine*100/(r.goal||1e6))))+'%"></i></div>'+note('Siz: '+fm(mine)+' 🪙'+(S.place?' · '+S.place+'-o‘rin':'')+(gap?' · 1-o‘ringa '+fm(gap)+' 🪙':'')+' · orzu chizig‘i '+fm(r.goal)+' 🪙'))):card((grand.length?'<small>BOSH SOVRIN · TEZ ORADA</small>'+pic(SVP(grand[0])||'img/sv-telefon','y9gp')+'<div class="y8big">'+E(grand[0].n)+'</div>':'')+note('Mavsum poygasi hali ochilmagan.')))+
  '<div class="h2">Sovg‘alar</div>'+(items.length?'<div class="y4grid">'+items.map((x,i)=>'<div class="y4t">'+pic(SVP(x)||PIC[i%PIC.length])+'<b>'+E(x.n)+'</b><small>'+E(x.d)+(x.d?' · ':'')+'qoldi: '+x.q+'</small><button type="button" class="y4price" data-a="y9buy" data-id="'+x.id+'"'+(x.q&&r.yb>=x.p?'':' disabled')+'>🪙 '+fm(x.p)+'</button>'+'</div>').join('')+'</div>':card(note('Sovg‘alar tez orada qo‘shiladi.')))+
  (r.orders.length?'<div class="h2">Buyurtmalar</div>'+r.orders.map(o=>card('<b>'+E(o.item)+'</b>'+note(ST[o.st]))).join(''):'')+
  btn('y8go','▶ Tanga yig‘ish — bugungi kazus','yl y4cta',' data-k="kz"')+btn('y9gift','Do‘stga tanga sovg‘a qilish','wh')+btn('y8go','Bezaklar — tanga do‘koni','wh',' data-tab="4"'))}
