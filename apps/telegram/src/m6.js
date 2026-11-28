@@ -645,7 +645,7 @@ async function paySheet(why){if(KOM())return toast(ERRT.ko);PWHY=why||'';
 let PT=0;
 const plan=x=>'<button type="button" class="plan'+(x.rec?' rec':'')+'" role="radio" aria-checked="'+(x.k===PSEL)+'" data-a="psel" data-k="'+x.k+'">'+
  (x.rec?'<span class="rib">Tavsiya etamiz</span>':'')+
- '<span class="pn"><i class="rd" aria-hidden="true"></i>'+x.t+'</span>'+
+ '<span class="pn"><i class="rd" aria-hidden="true"></i>'+E(x.t)+'</span>'+
  (x.was?'<span class="pw"><s>'+fmt(x.was)+' so‘m</s> <span>odatiy narx</span></span>':'')+
  '<span class="pp"><b>'+fmt(x.price)+'</b> so‘m / '+(x.days>=365?'yil':x.days+' kun')+(x.pm?' · oyiga ≈ '+fmt(x.pm):'')+(x.off>0?' <span class="off">−'+x.off+'%</span>':'')+'</span>'+
  (x.was?'<span class="pseal" aria-hidden="true"><span>Bugungi</span><span>narx</span></span>':'')+
