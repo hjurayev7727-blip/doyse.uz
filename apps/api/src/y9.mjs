@@ -74,6 +74,22 @@ async function chatAudio(S, w, data) {
   await R2.put('story/' + id, u8, { httpMetadata: { contentType: 'audio/' + k } });
   return '/api/voice/' + id;
 }
+// 28.11 (egasi 18-poll, 11): chatdagi rasm va ovoz 30 kundan keyin o'chiriladi (story kartalari ham shu yo'lda — ular 24 soatlik)
+export const MEDIA_TTL = 30 * 864e5;
+export async function mediaPurge(env, t = Date.now()) {
+  const R2 = env?.VID;
+  if (!R2?.list) return 0;
+  let cursor,
+    n = 0;
+  do {
+    const r = await R2.list({ prefix: 'story/', cursor, limit: 500 }),
+      old = r.objects.filter(o => t - new Date(o.uploaded).getTime() > MEDIA_TTL).map(o => o.key);
+    if (old.length) await R2.delete(old);
+    n += old.length;
+    cursor = r.truncated ? r.cursor : null;
+  } while (cursor);
+  return n;
+}
 const balOf = async (S, w) => coinBal(S, w.pk);
 // poygaga avtomatik qo'shiladi (do'kon/poyga ochilganda): boshlang'ich «topilgan» qiymati yoziladi
 async function raceJoin(S, w) {
@@ -168,6 +184,10 @@ async function roomKey(S, w, room) {
     const g = String(w.sgr || '');
     return PERM_GRS.has(g) ? 'y9chat_g_' + g : null;
   }
+  if (room === 't') {
+    const id = await S.get('tmof_' + w.pk);
+    return id ? 'y9chat_t_' + id : null;
+  }
   if (room.startsWith('f:')) {
     const pk = await friendPk(S, w, room.slice(2, 12));
     return pk ? 'y9dm_' + [String(w.pk), String(pk)].sort().join('_') : null;
@@ -199,9 +219,10 @@ async function chatView(S, w, key = 'y9chat') {
         id: m.id,
         n: m.n,
         t: m.t,
-        ...(m.img ? { img: m.img } : {}),
         ...(m.stk ? { stk: m.stk } : {}),
-        ...(m.aud ? { aud: m.aud } : {}),
+        ...((m.img || m.aud) && now() - m.ts > MEDIA_TTL
+          ? { t: 'Fayl muddati tugagan (30 kun)' }
+          : { ...(m.img ? { img: m.img } : {}), ...(m.aud ? { aud: m.aud } : {}) }),
         ...(m.duel ? { duel: m.duel } : {}),
         ts: m.ts,
         me: m.u === w.uid ? 1 : 0,
@@ -226,6 +247,9 @@ async function chatRooms(S, w, seen) {
   const rooms = [{ room: '', title: 'Umumiy chat' }];
   const g = String(w.sgr || '');
   if (PERM_GRS.has(g)) rooms.push({ room: 'g', title: g + '-guruh' });
+  const tid = await S.get('tmof_' + w.pk),
+    team = tid ? await S.get('tm_' + tid) : null;
+  if (team) rooms.push({ room: 't', title: team.name });
   for (const [pk] of [...(await friendMap(S, w))].slice(0, 10)) {
     const r = await S.db.prepare('SELECT name FROM mem WHERE pk = ?').bind(pk).first();
     rooms.push({ room: 'f:' + (await friendId(pk)), title: r?.name ? shortName(r.name).name : 'Talaba' });

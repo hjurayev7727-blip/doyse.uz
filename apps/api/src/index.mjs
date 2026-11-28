@@ -34,7 +34,8 @@ import { PUBLIC_OYIN3 } from './oyin3.mjs';
 import { PUBLIC_SERT, ADMIN_SERT } from './sert.mjs'; // 24.11 APL-0010: huquq milliy sertifikati — 40 qonun testlari va o'yinlari (D1)
 import { PUBLIC_KAZUS } from './kazus.mjs';
 import { PUBLIC_Y10, kzPost } from './y10.mjs'; // 26.11: vazifalar, Mavsum yo'li, kazus posti
-import { PUBLIC_Y9, ADMIN_Y9, annWeekly } from './y9.mjs'; // 26.11: sovg'a do'koni, coin sovg'asi, chat
+import { PUBLIC_Y9, ADMIN_Y9, annWeekly, mediaPurge } from './y9.mjs';
+import { PUBLIC_TEAM } from './team.mjs'; // 26.11: sovg'a do'koni, coin sovg'asi, chat
 import { PUBLIC_Y8, ADMIN_Y8 } from './y8.mjs'; // 25.11: 8 ta yangi imkoniyat
 import { PUBLIC_ONBOARD } from './onboard.mjs';
 import { PUBLIC_ARIZA } from './ariza.mjs';
@@ -140,6 +141,7 @@ const PUBLIC = {
   ...PUBLIC_AV,
   ...PUBLIC_Y8,
   ...PUBLIC_Y9,
+  ...PUBLIC_TEAM,
   ...PUBLIC_Y10,
   ...PUBLIC_AP,
   ...PUBLIC_SERT,
@@ -265,6 +267,9 @@ const KO_BLOCK = new Set([
   'y9.coin.buy',
   'y9.say',
   'y9.report',
+  'team.new',
+  'team.join',
+  'team.leave',
   'y10.claim',
 ]);
 // 16-poll (11): sayt amallariga IP bo'yicha limit — izolyat xotirasida (D1 ga yozuvsiz); kirish/token amallari qattiqroq
@@ -616,6 +621,7 @@ const app = {
         return purgeDhn({ db: env.DB, now: Math.floor(Date.now() / 1000), tgApi: (m, p) => tgApi(env, m, p) }); // v34: DHN kunlik tozalash (23:00 Toshkent)
       await loadGroups(S);
       if (event.cron === CRON_DAILY) await daily(S);
+      if (event.cron === CRON_DAILY) await mediaPurge(env);
       else if (event.cron === CRON_WEEKLY) {
         await weeklyLiga(S, true);
         await run('inactive', inactiveWeekly);

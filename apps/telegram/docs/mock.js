@@ -51,13 +51,14 @@
     'web.aplus': b => AP0 ? { err: 'none' } : ({
       home: { ok: true, days_left: 47, streak: 6, plan: { steps: [{ key: 'daily', title: 'Kunlik test', detail: '20 savol · 15 daqiqa', done: true }, { key: 'variant', title: '3-variant (sinov imtihoni)', detail: 'Rasmiy format · 90 daqiqa', done: false }, { key: 'review', title: 'Xatolar ustida ishlash', detail: '12 ta savol', done: false }] } },
       rating: { ok: true, list: [['Karimov Aziz', 'Toshkent', 182], ['Rahimova Malika', 'Samarqand', 176], [ME.name, 'Toshkent', 171, 1], ['Yusupov Bekzod', 'Andijon', 160]].map(([name, region, score, me], k) => ({ rank: k + 1, name, region, score, is_me: !!me })) },
-      'dars.home': DM === 'join' || DM === 'pending' ? { ok: true, exam_days: 47, student: null, join: JOIN } : { ok: true, exam_days: 47, student: { group: GIPER, renew: DM === 'renew' ? { groups: [{ id: 7, name: 'GIPER', teacher_name: '' }], options: OPTS, card: CARD, payme: true, hasPhone: true, credit: 0 } : undefined, my_place: 3, current: 1, is_today: true, current_label: '25-noyabr', topic: 'Konstitutsiyaviy tuzum asoslari',
+      'dars.home': DM === 'join' || DM === 'pending' ? { ok: true, exam_days: 47, student: null, join: JOIN } : { ok: true, teacher: true, exam_days: 47, student: { group: GIPER, renew: DM === 'renew' ? { groups: [{ id: 7, name: 'GIPER', teacher_name: '' }], options: OPTS, card: CARD, payme: true, hasPhone: true, credit: 0 } : undefined, my_place: 3, current: 1, is_today: true, current_label: '25-noyabr', topic: 'Konstitutsiyaviy tuzum asoslari',
         material: { id: 5, topic: 'Konstitutsiyaviy tuzum asoslari', read: false, files: [{ title: 'Ma’ruza (PDF)', url: 'https://example.com/m.pdf' }], key_numbers: [{ n: '1-modda', l: 'davlat shakli' }] }, past: [{ label: '23-noyabr', topic: 'Davlat', files: 1, material_id: 4, steps: [{ state: 'done' }, { state: 'late' }] }], debts: [{ id: 12, title: 'Uy vazifasi', sub: '2 kun kechikdi' }],
         steps: [{ key: 'read', title: 'Materialni o‘qish', sub: '15 bet', state: 'done' }, { key: 'test', title: 'Test', sub: '20 savol', state: 'open', assignmentId: 11 }, { key: 'live', title: 'Jonli quiz', sub: '20:00 da', state: '' }] } },
       'dars.join': b.data && b.group ? { ok: true, message: 'So‘rov va chek qabul qilindi! To‘lov tasdiqlangach guruhga avtomatik qo‘shilasiz — botda xabar keladi.' } : { ok: false, message: 'Chek rasmini yuklang' },
       'dars.payme': { url: null },
       contests: { ok: 1, list: [{ id: 3, title: 'Haftalik musobaqa', starts_at: new Date(Date.now() - 36e5).toISOString(), ends_at: new Date(Date.now() + 36e5).toISOString(), is_premium: false, my: null }] },
       'contest.start': { ok: true, id: '00000000-0000-0000-0000-000000000001' }, 'contest.save': { ok: true }, 'contest.seen': { ok: true }, 'contest.finish': { ok: true },
+      'dars.teacher': { ok: 1, groups: [{ id: 7, name: 'GIPER' }], group: { id: 7, name: 'GIPER' }, today_label: '28-noyabr', students: [{ name: 'Karimov Aziz', done: false, in_tg: true }, { name: 'Rahimova Malika', done: true }], has_tasks: true, done_count: 1, debts: [{ name: 'Karimov Aziz', title: 'Uy vazifasi' }], rating: [{ place: 1, name: 'Rahimova Malika', total: 92 }], materials: [{ label: '28-noyabr', topic: 'Davlat', files: [{ title: 'Ma’ruza', url: 'https://example.com/a.pdf' }] }] },
       'dars.read': { ok: 1 }, 'dars.material': { ok: 1, id: 4, label: '23-noyabr', topic: 'Davlat', files: [], key_numbers: [] },
       'dars.start': { ok: true, id: '00000000-0000-0000-0000-000000000001' },
       attempt: { ok: 1, attempt: { id: '00000000-0000-0000-0000-000000000001', mode: 'practice', question_ids: [1, 2, 3, 4], finished_at: null, correct_count: 3 }, answers: [],
@@ -68,6 +69,7 @@
   R['y9.rooms'] = { ok: 1, rooms: [{ room: 'f:abc', title: 'Aziz', unread: 0 }] };
   R['y9.chat'] = R['y9.say'] = { ok: 1, list: [{ id: 'a', n: 'Aziz', t: '', duel: 'Dabcdefg', ts: Date.now(), me: 0 }, { id: 'b', n: 'Men', t: '', aud: '/api/voice/' + 'a'.repeat(20) + '.mp4', ts: Date.now(), me: 1 }] };
   R['y8.prog'] = { ok: 1, n: 240, right: 180 };
+  R['team.home'] = R['team.new'] = R['team.leave'] = { ok: 1, max: 5, team: { name: 'Adolat', place: 2, xp: 340, link: 'https://t.me/x?startapp=team_abcd2345', members: [{ name: 'Men', xp: 200, me: 1 }, { name: 'Aziz', xp: 140 }] }, top: [{ name: 'Mizon', xp: 500, n: 5 }, { name: 'Adolat', xp: 340, n: 2 }] };
   window.__MOCKR = R; // 25.11: xona-sim.js jonli seminar javoblarini shu yerga qo'shadi
   const T0 = Date.now();
   const real = window.fetch;

@@ -26,7 +26,7 @@ export function b64(s) {
 const CARD = /^([a-z0-9]{20})\.jpg$/;
 export const PUBLIC_AV = {
   // 28.11 (DOY-0034): Telegram story kartasi — mijoz chizgan 1080×1920 JPEG, shareToStory uchun ochiq manzil kerak
-  // shortcut: R2 'story/' fayllari o'chirilmaydi; ko'paysa bucket lifecycle qoidasi (7 kun)
+  // 'story/' fayllari 30 kundan keyin kunlik cron'da o'chiriladi (y9.mediaPurge)
   async 'm6.card'(S, b) {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };
