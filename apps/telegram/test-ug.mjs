@@ -1,43 +1,40 @@
-// ugPlay tutun testi: m6.js dagi funksiya ajratib olinadi, har o'yin turi (q/tf/cat/pair/word/ord) test savoliga aylanishi tekshiriladi.
+// ugPlay: test turi Mini App testiga, qolgan 17 tur o'z dvigateliga (ug-engine.js) boradi — testga aylanmaydi.
 import fs from 'node:fs';
 import vm from 'node:vm';
+import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
+import { buildEngine } from './ug-build.mjs';
 
 const src = fs.readFileSync(new URL('./src/m6.js', import.meta.url), 'utf8');
-const fn = src.slice(src.indexOf('async function ugPlay'), src.indexOf('\n', src.indexOf(" quiz({kind:'ug'")) + 1);
-const G = {
-  q: { ok: 1, title: 'Q', items: [{ q: 'S1?', o: ['a', 'b', 'c'], c: 2, e: 'iz', m: '37' }, { q: 'S2?', o: ['x', 'y'], c: 0 }] },
-  tf: { ok: 1, items: [{ t: 'Rost', c: 1 }, { t: 'Yolg‘on', c: 0 }] },
-  cat: { ok: 1, cats: ['A', 'B'], items: [{ t: 'p', c: 1 }] },
-  pair: { ok: 1, pairs: [['a1', 'b1'], ['a2', 'b2'], ['a3', 'b3']] },
-  word: { ok: 1, items: [{ w: 'JINOYAT', h: 'Qilmish' }, { w: 'JAZO', h: 'Choralar' }] },
-  ord: { ok: 1, set: { sh: 0 }, items: [{ t: '1' }, { t: '2' }, { t: '3' }] },
-};
-let got, want;
+const a = src.indexOf('const ugLoad='), b = src.indexOf('\n', src.indexOf(" quiz({kind:'ug'")) + 1;
+let got, game, want;
 const ctx = {
-  call: async (a, b) => (assert.equal(a, 'ug.get'), assert.equal(b.id, 'abc12'), G[want]),
-  toast: t => assert.fail(t), errT: r => r.err,
-  shuf: a => a.slice().reverse(),
-  quiz: o => { got = o; },
+  call: async (x, p) => (assert.equal(x, 'ug.get'), assert.equal(p.id, 'abc12'), game),
+  toast: t => assert.fail(t), errT: r => r.err, shuf: x => x.slice().reverse(), tgw: () => null, backBtn: () => {},
+  quiz: o => { got = o; }, window: { DYUG: { play: (g, o) => { want = [g, o]; }, stop: () => {} } }, D: {},
 };
 vm.createContext(ctx);
-vm.runInContext(fn + ';this.ugPlay=ugPlay', ctx);
-for (const k of Object.keys(G)) {
-  want = k; got = null;
-  await ctx.ugPlay('u-abc12');
-  assert.ok(got && got.kind === 'ug' && got.id === 'abc12', k);
-  assert.ok(got.qs.length > 0, k + ': savol yo‘q');
-  for (const q of got.qs) assert.ok(q.t && q.o.length >= 2 && q.o[q.c] !== undefined, k + ': ' + JSON.stringify(q));
+vm.runInContext(src.slice(a, b) + ';this.ugPlay=ugPlay', ctx);
+game = { ok: 1, type: 'quiz', items: [{ q: 'S1?', o: ['a', 'b', 'c'], c: 2, e: 'iz', m: '37' }] };
+await ctx.ugPlay('u-abc12');
+assert.equal(got.kind, 'ug'); assert.equal(got.qs[0].o[got.qs[0].c], 'c'); assert.equal(got.qs[0].s, '37'); assert.equal(want, undefined);
+for (const type of ['kross', 'juft', 'norma', 'millioner', 'tartib', 'tf']) {
+  game = { ok: 1, type, items: [] }; got = want = undefined;
+  await ctx.ugPlay('abc12');
+  assert.ok(want && want[0].type === type && !got, type + ': o‘z dvigatelida ochilsin');
+  assert.equal(typeof want[1].onResult, 'function');
 }
-want = 'q'; await ctx.ugPlay('abc12');
-const s1 = got.qs.find(q => q.t === 'S1?');
-assert.equal(s1.o[s1.c], 'c'); assert.equal(s1.s, '37'); assert.equal(s1.iz, 'iz');
-want = 'tf'; await ctx.ugPlay('abc12');
-assert.equal(got.qs.find(q => q.t === 'Rost').c, 0);
-want = 'ord'; await ctx.ugPlay('abc12');
-assert.equal(got.qs[0].o[got.qs[0].c], '1');
-G.norma = { ok: 1, type: 'norma', items: [{ q: 'Nikoh yoshi [o‘n sakkiz] yosh, [FHDY] qayd etadi.', o: ['o‘n olti', 'sud', 'hokim'], s: '15' }] };
-want = 'norma'; await ctx.ugPlay('abc12');
-assert.equal(got.qs.length, 2, 'norma: har bo‘sh joy — bitta savol');
-for (const q of got.qs) assert.ok(['o‘n sakkiz', 'FHDY'].includes(q.o[q.c]) && q.t.includes('___') && !q.t.includes('['), 'norma: ' + JSON.stringify(q));
-console.log('✅ ugPlay: 7 tur Mini App testiga aylandi (norma javobi to‘g‘ri)');
+
+// dvigatel yig'iladi, sintaksisi to'g'ri va Yarat'dagi barcha turlar uchun pleyer bor
+const eng = buildEngine(fileURLToPath(new URL('../web', import.meta.url)));
+new vm.Script(eng);
+const y = fs.readFileSync(new URL('./src/m6y.js', import.meta.url), 'utf8');
+const list = y.slice(y.indexOf('const UGT='), y.indexOf('];', y.indexOf('const UGT=')));
+const types = [...list.matchAll(/\['([a-z]+)'/g)].map(m => m[1]);
+assert.ok(types.length >= 18, 'UGT: ' + types.length);
+for (const t of types) assert.ok(['quiz', 'tasnif', 'xotira'].includes(t) || new RegExp('\\b' + t + ': p12' + t).test(eng), t + ': dvigatel yo‘q');
+console.log('✅ ugPlay: ' + types.length + ' tur — har biri o‘z dvigatelida');
+
+for (const f of ["flyCoin"]) assert.ok(eng.includes("function " + f), f + " ta’rifi yo‘q");
+
+assert.ok(!/url\([^)]*\/(oyin|sayt)\//.test(eng), 'dvigatel CSS ida sayt rasmiga havola qolmasin');

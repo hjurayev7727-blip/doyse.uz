@@ -920,21 +920,16 @@ async function sxJSend(el){const n=SXJ.n!=null?SXJ.n.trim():String((SX.dh&&SX.dh
 async function sxOyin(id){const r=await call('sert.set',{qonun:id},12000);if(!r||!r.ok)return toast(errT(r));
  if((r.q||[]).length<3)return toast('Bu qonun bo‘yicha o‘yin savollari hali yetarli emas');
  quiz({kind:'sx',qid:id,qs:shuf(r.q).slice(0,10).map(x=>Object.assign({},x,{s:x.s?'Manba: '+x.s:''})),no:'MS',jk:false,again:1,title:r.title})}
-/* 26.11: Yarat'da yaratilgan o'yin (ug_<id>) Mini App ichida o'ynaladi — saytga chiqmaydi. Har tur test savoliga aylanadi:
-   juftlash/xotira → juftini tanlash, tasnif → guruhni tanlash, so'z → izohdan atama, tartib → N-o'rindagisi, tf → To'g'ri/Noto'g'ri. */
+/* 28.11 (egasi): Yarat o'yinlari o'z dvigatelida (saytdagi 18 tur, ug-engine.js); faqat oddiy test Mini App ko'rinishida */
+const ugLoad=()=>window.DYUG?Promise.resolve():new Promise((ok,no)=>{const s=D.createElement('script');s.src='ug-engine.js?v=__UGV__';s.onload=ok;s.onerror=()=>{s.remove();no()};D.head.appendChild(s)});
 async function ugPlay(id){id=String(id||'').replace(/^u-/,'').replace(/[^a-z0-9]/g,'');const r=await call('ug.get',{id},12000);
  if(!r||!r.ok)return toast(r&&r.err==='id'?'O‘yin topilmadi yoki o‘chirilgan.':errT(r));
- const it=r.items||[],f=it[0]||{},ms=m=>m?String(m):'',pool=(a,x)=>shuf(a.filter(y=>y!==x)).slice(0,3),
-  mk=(t,ok,wr,e,m)=>{const o=shuf([ok,...wr]);return {t,o,c:o.indexOf(ok),iz:e||'',s:ms(m)}};
- let qs;
- if(r.pairs){const B=r.pairs.map(p=>p[1]);qs=r.pairs.map((p,i)=>mk(p[0],p[1],pool(B,p[1]),'',(r.pm||[])[i]))}
- else if(r.cats)qs=it.map(x=>({t:'«'+x.t+'» qaysi guruhga kiradi?',o:r.cats,c:x.c|0,s:ms(x.m)}));
- else if(f.w!=null){const B=it.map(x=>x.w);qs=it.map(x=>mk(x.h||'Atamani toping',x.w,pool(B,x.w),'',x.m))}
- else if(f.q==null&&f.c==null){const B=it.map(x=>x.t);qs=it.map((x,i)=>mk('To‘g‘ri tartibda '+(i+1)+'-o‘rinda qaysi biri turadi?',x.t,pool(B,x.t)))}
- else if(f.q==null)qs=it.map(x=>({typ:'tf',t:x.t,o:['To‘g‘ri','Noto‘g‘ri'],c:x.c?0:1,iz:x.e||'',s:ms(x.m)}));
- else if(r.type==='norma')qs=[].concat(...it.map(x=>{const p=String(x.q).split(/\[([^\]]+)\]/);return p.filter((_,k)=>k%2).map((w,g)=>mk(p.map((s,k)=>k%2?(k===2*g+1?'___':s):s).join(''),w,pool((x.o||[]).concat(w),w),x.e,x.m||x.s))}));
- else qs=it.map(x=>{const c=x.c|0;return mk(x.q,(x.o||[])[c],(x.o||[]).filter((_,k)=>k!==c),x.e,x.m)});
- qs=qs.filter(q=>q.t&&q.o&&q.o.length>=2&&q.c>=0).map((q,i)=>Object.assign({id:'u'+i,typ:'mc'},q));
+ if(r.type&&r.type!=='quiz'){
+  try{await ugLoad()}catch(e){return toast('O‘yin yuklanmadi — internetni tekshiring')}
+  const t=tgw(),back=()=>window.DYUG.stop();try{t&&t.BackButton&&(t.BackButton.show(),t.BackButton.onClick(back))}catch(e){}
+  return window.DYUG.play(r,{onResult:x=>call('ug.res',{id,n:x.n,ok:x.ok},12000).then(v=>!!(v&&v.ok)),onClose:()=>{try{t&&t.BackButton&&t.BackButton.offClick(back)}catch(e){}backBtn()}})}
+ const it=r.items||[],qs=it.map((x,i)=>{const c=x.c|0,ok=(x.o||[])[c],o=shuf((x.o||[]).slice());return {id:'u'+i,typ:'mc',t:x.q,o,c:o.indexOf(ok),iz:x.e||'',s:x.m?String(x.m):''}}).filter(q=>q.t&&q.o.length>=2&&q.c>=0);
+ if(!qs.length)return toast('Bu o‘yinda savol yo‘q.');
  quiz({kind:'ug',id,qs:r.set&&r.set.sh===0?qs:shuf(qs),no:'UG',jk:false,again:1,title:r.title||'O‘yin'})}
 /* test: sert.test → savollar ro‘yxati (taymer) → sert.finish → natija va xatolar */
 async function sxStart(o){const r=await call('sert.test',o,15000);
