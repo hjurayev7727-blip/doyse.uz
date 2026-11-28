@@ -211,8 +211,6 @@ const DTC=10;   // Bugungi vazifa sandig‘i — v33.mjs COIN.dt
 function upW(NR){if(!NR||!NR.place||!NR.week)return 0;let b=LSG('wk');if(!b||b.w!==NR.week){b={w:NR.week,p:NR.place};LSS('wk',b)}return Math.max(0,b.p-NR.place)}
 // ---- v15 (27.11): Apple Today uslubi — umumiy bo'laklar ----
 const dayW=['Yakshanba','Dushanba','Seshanba','Chorshanba','Payshanba','Juma','Shanba'],monW=['yanvar','fevral','mart','aprel','may','iyun','iyul','avgust','sentabr','oktabr','noyabr','dekabr'];
-function greet(){const hr=new Date().getHours(),d=new Date(),tz=hr>=5&&hr<11?'Xayrli tong':hr<17?'Xayrli kun':hr<21?'Xayrli kech':'Xayrli tun';
- return '<div class="v15g"><h1>'+tz+', '+E(firstName())+'</h1><span>'+dayW[d.getDay()]+', '+d.getDate()+'-'+monW[d.getMonth()]+'</span></div>'}
 // rol kaliti: Yuridik fanlar | Milliy sertifikat (mavjud data-a="mode")
 function roleSeg(){if(!SERT)return '';const b=(m,t)=>'<button type="button" role="tab" aria-selected="'+(S.mode===m)+'" data-a="mode" data-m="'+m+'">'+t+'</button>';
  return '<div class="v15seg'+(S.mode==='sert'?' s':'')+'" role="tablist" aria-label="Rejim"><i aria-hidden="true"></i>'+b('fan','Yuridik fanlar')+b('sert','Milliy sertifikat')+'</div>'}
@@ -848,7 +846,7 @@ function sxKal(L,left){const D2=['Ya','Du','Se','Ch','Pa','Ju','Sh'],weak=L.filt
  return '<div class="h2">Haftalik reja'+(left?' <small>imtihongacha '+left+' kun</small>':'')+'</div><div class="k-kal">'+days.join('')+'</div>'}
 function sxBosh0(){const P=SX.ap,ok=P&&!P.err,pl=ok&&P.plan,st=pl?(pl.steps||[]):[],nx=st.find(x=>!x.done),dn=st.filter(x=>x.done).length,L=sxQ(),c=L[sxCur(L)];
  const hr=new Date().getHours(),tz=hr>=5&&hr<11?'Xayrli tong':hr<17?'Xayrli kun':hr<21?'Xayrli kech':'Xayrli tun';
- let h=greet()+stories([stIt('data-a="y9shop"','img/sovrin-iphone2.webp','Sovrin')])+(W.m6yPrize?W.m6yPrize():'')+roleSeg();
+ let h=stories([stIt('data-a="y9shop"','img/sovrin-iphone2.webp','Sovrin')])+(W.m6yPrize?W.m6yPrize():'')+roleSeg();
  const sxLeft=(sudLeft(sxEx(P))||[0])[0];
  const walk=(n,i,done)=>'<span class="stw"><i class="st'+(done?' on':'')+'"></i>'+(i?'<span class="walker">'+XH('salom',40)+'</span>':'')+'</span>';
  if(pl)h+=today({dk:1,at:'data-a="sxap"',k:'A+ · BUGUNGI REJA · '+dn+'/'+st.length,t:nx?E(nx.title||''):'Reja bajarildi ✓',s:(nx?E(nx.detail||''):'Ertaga yangi reja')+(sxLeft?' · imtihongacha '+sxLeft+' kun':''),img:'img/dz-yozadi.webp',btn:nx?'▶ Davom etamiz':'Rejani ko‘rish'});
@@ -1193,7 +1191,7 @@ Object.assign(A,{   // 25.11: rejim almashtirgich va «Milliy sertifikat» amall
  sxjcopy:e=>{const n=e.dataset.n.replace(/\s/g,'');(navigator.clipboard?navigator.clipboard.writeText(n):Promise.reject()).then(()=>toast('Karta raqami nusxalandi'),()=>toast(e.dataset.n))},
  sxap:e=>{const pl=SX.ap&&!SX.ap.err&&SX.ap.plan,nx=pl&&(pl.steps||[]).find(x=>!x.done),L=sxQ(),t=nx?String(nx.title||'').trim().toLowerCase():'',q=(t&&L.find(x=>String(x.nom).trim().toLowerCase()===t))||L[sxCur(L)];
  if(!q){S.tab=1;render();SCR.scrollTop=0;return}return sxN(q)<5?toast('Bu qonun savollari tayyorlanmoqda'):busy(e,()=>sxStart({qonun:q.id}))}, y9dl:e=>{closeOver();return duelJoin(e.dataset.id)},
- apct:e=>busy(e,async()=>{const r=await apCall('contest.start',{id:+e.dataset.id});if(!r||!r.ok||!r.id)return toast(r&&r.reason==='premium'?'Bu musobaqa — A+ Premium’da':apErr(r));return apOpen(r.id)}),
+ apct:()=>openL('https://doyse.uz/#/aplus/musobaqa'),   // 28.11: urinish bir marta — ilova ichidagi topshirish haqiqiy A+ da sinalgunicha saytda (contest.* kodi apOpen da qoldi)
  wrapped:e=>busy(e,async()=>{const r=await call('y8.prog',{},12000);if(!r||!r.ok)return toast(errT(r));if(!r.n)return toast('Hali javob yo‘q — bir test ishlang');
   return tgStory({k:'natija',kicker:'30 kunlik yakunim',big:r.n,sub:'savol · '+Math.round(r.right*100/r.n)+'% to‘g‘ri'},'DOYSE’da 30 kunda '+r.n+' ta savol ishladim')}),
  sxpar:e=>busy(e,async()=>{const r=await sxPayUrl();if(!r||!r.url)return toast(sxErr(r));openL('https://t.me/share/url?url='+encodeURIComponent(r.url)+'&text='+encodeURIComponent('A+ guruhi uchun to‘lov havolasi (Payme)'))}),
