@@ -881,11 +881,64 @@ function sxDars(){const D_=SX.dh,s=D_&&!D_.err&&D_.student,g=s&&s.group;let h=''
  const sp=s.steps||[],sd=sp.filter(x=>x.state==='done').length,nx=sp.findIndex(x=>x.state!=='done');
  h+=today({dk:1,at:'data-a="tab" data-tab="1"',k:'A+ · '+E(g.name||'guruh'),t:E(s.current?s.topic||'Dars':'Keyingi dars'),s:(s.current?(s.is_today?'Bugungi dars':'Oxirgi dars')+(s.current_label?' · '+E(s.current_label):''):s.next_label?E(s.next_label):'Topshiriqlar dars kuni 06:00 da ochiladi')+(s.my_place?' · guruhda '+s.my_place+'-o‘rin':''),img:'img/dz-yozadi.webp',btn:D_.exam_days!=null?D_.exam_days+' kun imtihongacha':'Mashqqa o‘tish'})+sxPaid(g,s.renew);
  if(s.current)h+='<div class="cd sxd"><span class="sm">'+sd+' / '+sp.length+' qadam bajarildi</span>'+(sp.length?'<span class="v15pb" role="img" aria-label="Dars qadamlari: '+sd+' / '+sp.length+'"><i style="width:'+Math.round(sd/sp.length*100)+'%"></i></span>':'')+
-  sp.map((x,k)=>'<div class="row sxs'+(x.state==='done'?' ok':'')+'"><span class="sxn" aria-hidden="true">'+(SXS[x.state]||k+1)+'</span><div class="tx"><b>'+E(x.title||'')+'</b>'+(x.sub||x.score?'<span class="sm">'+E(x.sub||'')+(x.score?' · '+E(x.score):'')+'</span>':'')+'</div></div>').join('')+
-  '<button type="button" class="btn yl" data-a="sxdars">Darsni ochish ↗</button></div>';
- if((s.debts||[]).length)h+='<div class="h2">Qarzlar <small>kechikkan</small></div><div class="cd">'+s.debts.map(t=>'<div class="row sxs"><span class="sxn no" aria-hidden="true">!</span><div class="tx"><b>'+E(t.title)+'</b><span class="sm">'+E(t.sub||'')+'</span></div></div>').join('')+'</div>';
+  sp.map((x,k)=>'<div class="row sxs'+(x.state==='done'?' ok':'')+'"><span class="sxn" aria-hidden="true">'+(SXS[x.state]||k+1)+'</span><div class="tx"><b>'+E(x.title||'')+'</b>'+(x.sub||x.score?'<span class="sm">'+E(x.sub||'')+(x.score?' · '+E(x.score):'')+'</span>':'')+'</div>'+apStepBtn(x,s)+'</div>').join('')+'</div>';
+ if((s.debts||[]).length)h+='<div class="h2">Qarzlar <small>kechikkan</small></div><div class="cd">'+s.debts.map(t=>'<div class="row sxs"><span class="sxn no" aria-hidden="true">!</span><div class="tx"><b>'+E(t.title)+'</b><span class="sm">'+E(t.sub||'')+'</span></div>'+(t.id?'<button type="button" class="btn yl sm2" data-a="apgo" data-id="'+(+t.id)+'">Topshirish</button>':'')+'</div>').join('')+'</div>';
+ if((s.past||[]).length)h+='<div class="h2">O‘tgan kunlar</div><div class="n-grp">'+s.past.map(p=>'<button type="button" class="n-cell"'+(p.material_id?' data-a="apmat" data-id="'+(+p.material_id)+'"':' disabled')+'><span class="si ln">'+(p.steps||[]).filter(x=>x.state==='done').length+'/'+(p.steps||[]).length+'</span><span class="tx"><b>'+E(p.label||'')+'</b><small>'+E(p.topic||'Dars')+(p.files?' · '+p.files+' PDF':'')+'</small></span><span class="chev">›</span></button>').join('')+'</div>';
  h+='<div class="mk"><div class="row"><span style="font-size:1.875rem" aria-hidden="true">'+ic('spark')+'</span><div class="tx"><b class="t">O‘zingiz mashq qiling</b><span class="sm">40 ta qonun — har biriga o‘yin va test, bepul.</span></div></div><button type="button" class="btn" data-a="tab" data-tab="1">Qonunlar xaritasi</button></div>';
  return h}
+/* ---------- A+ dars ilova ichida (28.11): material va topshiriq. Mantiq va baholash — A+ serverida (dars.*, attempt, mock.save/finish, answer/finish) ---------- */
+function apStepBtn(x,s){const b=(a,t,id)=>'<button type="button" class="btn '+(x.state==='done'?'wh':'yl')+' sm2" data-a="'+a+'"'+(id?' data-id="'+(+id)+'"':'')+'>'+t+'</button>';
+ if(x.key==='read')return s.material?b('apmat',x.state==='done'?'Ochish':'O‘qish',s.material.id):'';
+ if(x.key==='live')return b('aplive','Guruh');
+ return x.assignmentId&&!(x.score&&x.state==='done')?b('apgo',E(x.chip||'Boshlash'),x.assignmentId):''}
+async function apMat(id){const s=SX.dh&&SX.dh.student;let m=s&&s.material&&+s.material.id===id?s.material:null;
+ if(!m){const r=await apCall('dars.material',{id});if(!r||!r.ok)return toast(sxErr(r));m=r}
+ sheet(shh('book','y',E(m.topic||'Dars materiali'),E(m.label||''))+((m.files||[]).map(f=>f.url?'<button type="button" class="btn wh" data-a="apfile" data-u="'+E(f.url)+'">'+E(f.title)+' ↗</button>':'<span class="sm">'+E(f.title)+' — havola ochilmadi</span>').join('')||'<span class="sm">Material yo‘q.</span>')+
+  ((m.key_numbers||[]).length?'<b>Tayanch moddalar</b>'+m.key_numbers.map(k=>'<span class="sm"><b>'+E(k.n)+'</b> — '+E(k.l)+'</span>').join(''):''));
+ if(m.read===false){m.read=true;apCall('dars.read',{id}).then(r=>{if(r&&r.ok)sxRe()})}}
+const APE={overdue:'Muddat butunlay o‘tgan',not_found:'Topshiriq topilmadi',template:'Test hali tayyor emas',questions:'Test hali tayyor emas',limit:'Bugungi bepul limit tugadi',expired:'Vaqt tugadi',locked:'Vaqt tugadi',duplicate:'Bu savolga javob berilgan'};
+const apErr=r=>APE[r&&r.reason]||sxErr(r);
+let AT=null;
+async function apGo(id){const r=await apCall('dars.start',{id});if(!r||!r.ok||!r.id)return toast(apErr(r));closeSheet();return apOpen(r.id)}
+async function apOpen(id){const r=await apCall('attempt',{id});if(!r||!r.ok)return toast(apErr(r));
+ const at=r.attempt,by={},ans={};(r.questions||[]).forEach(q=>{by[q.id]=q});(r.answers||[]).forEach(a=>{ans[a.question_id]={v:a.response,done:1}});
+ const list=(at.plan&&at.plan.length?at.plan.map(p=>p.q):at.question_ids||[]).map(i=>by[i]).filter(Boolean),mock=at.mode==='mock';
+ const first=list.findIndex(q=>!ans[q.id]);
+ clearInterval(AT&&AT.tm);AT={at,list,ans,mock,i:first<0?0:first};
+ if(at.finished_at)return apResult();
+ if(!list.length)return toast('Test hali tayyor emas');
+ if(first<0&&!mock)return apFinish();
+ if(at.deadline_at)AT.tm=setInterval(apTick,1000);apDraw()}
+const apLeft=()=>Math.max(0,Math.round((Date.parse(AT.at.deadline_at)-Date.now())/1000));
+function apTick(){if(!AT||!R.querySelector('#k-apt'))return clearInterval(AT&&AT.tm);const s=apLeft(),el=R.querySelector('#k-aptm');if(el){el.textContent=mmss(s);el.classList.toggle('low',s<60)}if(!s){clearInterval(AT.tm);apFinish()}}
+function apBody(q,v,lock){const p=q.payload||{},d=lock?' disabled':'';v=v||{};
+ if(p.options){const multi=q.type==='multi',sel=multi?v.indexes||[]:v.index!=null?[v.index]:[];
+  return (p.statements||[]).map(x=>'<div class="sm">'+E(x)+'</div>').join('')+p.options.map((o,j)=>'<button type="button" class="op'+(sel.includes(j)?' on':'')+'" data-a="apo" data-j="'+j+'" aria-pressed="'+sel.includes(j)+'"'+d+'><i>'+'ABCDEFGH'[j]+'</i><span>'+E(o)+'</span></button>').join('')+(multi?'<span class="sm">Bir nechta javob tanlanadi.</span>':'')}
+ if(q.type==='matching')return p.left.map((l,i)=>'<label class="sm">'+E(l)+'<select class="in" data-apm="'+i+'"'+d+'><option value="-1">Tanlang</option>'+p.right.map((r,j)=>'<option value="'+j+'"'+(v.map&&v.map[i]===j?' selected':'')+'>'+E(r)+'</option>').join('')+'</select></label>').join('');
+ if(q.type==='ordering')return (v.order||p.items.map((_,i)=>i)).map((k,i)=>'<div class="row apord"><b>'+(i+1)+'.</b><span class="tx">'+E(p.items[k])+'</span><button type="button" class="btn wh sm2" data-a="apmv" data-i="'+i+'" data-d="-1" aria-label="Yuqoriga"'+d+'>↑</button><button type="button" class="btn wh sm2" data-a="apmv" data-i="'+i+'" data-d="1" aria-label="Pastga"'+d+'>↓</button></div>').join('');
+ return '<label class="sm" for="k-apin">Javob</label><input class="in" id="k-apin" data-apin maxlength="300" autocomplete="off" value="'+E(v.text||'')+'"'+d+'>'}
+function apShow(q,a){const p=q.payload||{};if(!a)return '';if(a.index!=null)return (p.options||[])[a.index];if(a.indexes)return a.indexes.map(i=>p.options[i]).join('; ');
+ if(a.map)return p.left.map((l,i)=>l+' → '+(p.right[a.map[i]]||'')).join('; ');if(a.order)return a.order.map(i=>p.items[i]).join(' → ');return a.show||a.text||''}
+function apDraw(){const T=AT,q=T.list[T.i],A_=T.ans[q.id]||{},f=A_.fb,last=T.i===T.list.length-1,lock=!T.mock&&!!A_.done;
+ const nav=T.mock?'<div class="two"><button type="button" class="btn wh" data-a="apnav" data-d="-1"'+(T.i?'':' disabled')+'>‹ Oldingi</button>'+(last?'<button type="button" class="btn yl" data-a="apfin">Yakunlash</button>':'<button type="button" class="btn yl" data-a="apnav" data-d="1">Keyingi ›</button>')+'</div>'
+  :lock?'<button type="button" class="btn yl" data-a="'+(last?'apfin2':'apnav')+'" data-d="1">'+(last?'Natijani ko‘rish':'Keyingi ›')+'</button>':'<button type="button" class="btn yl" data-a="apsend">Javobni yuborish</button>';
+ over(T.mock?'Sinov imtihoni':'Topshiriq','<div class="qz"><div class="row sxtm">'+(T.at.deadline_at?'<b id="k-aptm" role="timer">'+mmss(apLeft())+'</b>':'')+'<span class="sm">'+(T.i+1)+' / '+T.list.length+'</span></div><div class="paper sxtq">'+(q.context?'<div class="sm apctx">'+E(q.context)+'</div>':'')+'<div class="qt">'+E(q.stem||'')+'</div>'+apBody(q,A_.v,lock)+'</div>'+
+  (f?'<div class="ex'+(f.correct?' ok':'')+'"><b>'+(f.correct?'To‘g‘ri!':'Noto‘g‘ri. To‘g‘ri javob: '+E(apShow(q,f.answer)))+'</b>'+(f.explanation?'<div>'+E(f.explanation)+'</div>':'')+'</div>':'')+nav+'</div>','apt')}
+// javobni holatga yozish; sinov imtihonida darrov serverga saqlanadi
+function apSet(v){const q=AT.list[AT.i];AT.ans[q.id]={v};if(AT.mock&&v)apCall('mock.save',{attempt:AT.at.id,q:q.id,response:v}).then(r=>{if(!r||!r.ok)toast(r&&r.reason?apErr(r):'Javob saqlanmadi — qayta tanlang')})}
+async function apSend(){const T=AT,q=T.list[T.i];let v=(T.ans[q.id]||{}).v;
+ if(q.type==='ordering'&&!v)v={order:q.payload.items.map((_,i)=>i)};
+ if(!v||(v.indexes&&!v.indexes.length)||(v.map&&v.map.includes(-1))||v.text==='')return toast('Avval javobni tanlang');
+ const r=await apCall('answer',{attempt:T.at.id,q:q.id,response:v,ms:5000});
+ if(!r||!r.ok){if(r&&r.reason==='duplicate'){T.ans[q.id]={v,done:1};return apDraw()}return toast(apErr(r))}
+ T.ans[q.id]={v,done:1,fb:r};hap(r.correct?'ok':'no');apDraw()}
+async function apFinish(){const T=AT;if(!T||T.sending)return;T.sending=1;clearInterval(T.tm);closeSheet();
+ const r=await apCall(T.mock?'mock.finish':'finish',{attempt:T.at.id});
+ if(!r||r.ok===false||ER(r)){T.sending=0;return toast(apErr(r))}
+ const a=await apCall('attempt',{id:T.at.id});if(a&&a.ok)T.at=a.attempt;apResult()}
+function apResult(){const T=AT,at=T.at,n=T.list.length;closeOver('apt',1);
+ over('Natija','<div class="qz"><div class="cd sxsc">'+XDs('golib',90)+'<b class="dres">'+(T.mock?Math.round(at.scaled_score||0)+' / 75':(at.correct_count||0)+' / '+n)+'</b><span class="sm">'+(T.mock?(at.grade?'Daraja: '+E(at.grade)+' · ':'')+(at.correct_count||0)+' ta to‘g‘ri':'to‘g‘ri javob')+'</span></div><button type="button" class="btn yl" data-a="close">Darsga qaytish</button></div>','apt');
+ AT=null;sxRe()}
 /* ---------- A+ guruh to‘lovi (25.11, 5-qadam; docs/APLUS-TOLOV-USTOZ.md) ----------
    Narx, chek tekshiruvi, Payme buyurtmasi, a’zolik muddati — A+ serverida (dars.join / dars.payme); bu yerda faqat forma (saytdagi aplusdars.js bilan bir xil). */
 const SXJ={g:null,o:null,n:null,p:'',img:null};
@@ -1105,7 +1158,12 @@ Object.assign(A,{   // 25.11: rejim almashtirgich va «Milliy sertifikat» amall
  sxjpay:e=>busy(e,sxJPay),sxjm:e=>{SXJ.m=e.dataset.m;render(1)},sxjopen:()=>{SXJ.form=1;render()},sxjback:()=>{SXJ.form=0;render()},sxjsend:e=>busy(e,()=>sxJSend(e)),
  sxjcopy:e=>{const n=e.dataset.n.replace(/\s/g,'');(navigator.clipboard?navigator.clipboard.writeText(n):Promise.reject()).then(()=>toast('Karta raqami nusxalandi'),()=>toast(e.dataset.n))},
  sxap:e=>{const pl=SX.ap&&!SX.ap.err&&SX.ap.plan,nx=pl&&(pl.steps||[]).find(x=>!x.done),L=sxQ(),t=nx?String(nx.title||'').trim().toLowerCase():'',q=(t&&L.find(x=>String(x.nom).trim().toLowerCase()===t))||L[sxCur(L)];
- if(!q){S.tab=1;render();SCR.scrollTop=0;return}return sxN(q)<5?toast('Bu qonun savollari tayyorlanmoqda'):busy(e,()=>sxStart({qonun:q.id}))},sxdars:()=>openL('https://doyse.uz/#/aplus/dars')
+ if(!q){S.tab=1;render();SCR.scrollTop=0;return}return sxN(q)<5?toast('Bu qonun savollari tayyorlanmoqda'):busy(e,()=>sxStart({qonun:q.id}))}, apmat:e=>busy(e,()=>apMat(+e.dataset.id)),apfile:e=>openL(e.dataset.u),aplive:()=>openL('https://t.me/aplushuquq_bot?startapp=dars'),apgo:e=>busy(e,()=>apGo(+e.dataset.id)),
+ apo:e=>{if(!AT)return;const q=AT.list[AT.i],j=+e.dataset.j;let v;if(q.type==='multi'){const L=((AT.ans[q.id]||{}).v||{}).indexes||[];v={indexes:L.includes(j)?L.filter(x=>x!==j):[...L,j].sort((a,b)=>a-b)}}else v={index:j};apSet(v);
+  R.querySelectorAll('#k-apt .op').forEach(o=>{const on=v.indexes?v.indexes.includes(+o.dataset.j):+o.dataset.j===j;o.classList.toggle('on',on);o.setAttribute('aria-pressed',String(on))})},
+ apmv:e=>{if(!AT)return;const q=AT.list[AT.i],o=[...(((AT.ans[q.id]||{}).v||{}).order||q.payload.items.map((_,i)=>i))],i=+e.dataset.i,k=i+ +e.dataset.d;if(k<0||k>=o.length)return;[o[i],o[k]]=[o[k],o[i]];apSet({order:o});apDraw()},
+ apnav:e=>{if(!AT)return;AT.i=Math.max(0,Math.min(AT.list.length-1,AT.i+ +e.dataset.d));apDraw()},apsend:e=>busy(e,apSend),
+ apfin:()=>{const bo=AT.list.filter(q=>!AT.ans[q.id]).length;if(!bo)return apFinish();sheet(shh('flag','y','Yakunlaysizmi?',bo+' ta savolga javob berilmagan')+'<button type="button" class="btn yl" data-a="apfin2">Ha, yakunlash</button><button type="button" class="btn wh" data-a="close">Davom etish</button>')},apfin2:()=>apFinish()
 });
 async function jk(kind){if(KOM()){toast(ERRT.ko);return null}const r=await call('m6.jk',{kind});if(r&&r.ok){coinSet(r.coin);return r}toast(ER(r)==='coin'?'Coin yetmaydi — '+(r.need||(kind==='50'?10:15))+' coin kerak':errT(r));return null}
 function rankOpen(){const N=S.near;over('Haftalik reyting','<div class="qz"><div class="sm">'+E(fanName())+' · bu hafta</div>'+(N&&N.top3&&N.top3.length?podium()+'<div class="cd" style="padding:4px 10px" id="k-rkl"><div class="sm" style="padding:8px">Yuklanmoqda…</div></div>':'<div class="emp">'+XDs('salom',90)+'<b>Hali natija yo‘q</b><span class="sm">Bu haftaning birinchi natijalari shu yerda chiqadi.</span></div>')+'</div>','rk');
@@ -1156,7 +1214,10 @@ function events(){R.addEventListener('change',e=>{if(e.target&&e.target.id==='k-
  R.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='k-kodF')busy(e.target.querySelector('button'),()=>joinCode(R.querySelector('#k-kodIn').value));
   if(e.target.id==='k-numF'){const v=R.querySelector('#k-numIn').value.trim(),er=R.querySelector('#k-numE');if(!/^-?\d+([.,]\d+)?$/.test(v)){er.textContent='Faqat son yozing, masalan 3.';er.hidden=false;return}answer(v)}});
  R.addEventListener('input',e=>{const id=e.target.id;if(id==='k-mkR'){DB.n=+e.target.value;mkSync()}else if(id==='k-pkR'){const v=+e.target.value,cap=capN();if(cap&&v>cap){pkSet(cap);if(!e.target.dataset.w){e.target.dataset.w=1;toast(pro()?'Ko‘prog‘i — VIP’da (cheklovsiz)':(cap+1)+'–'+proN()+' — Premium, cheklovsiz — VIP')}return}pkSet(v)}else if(id==='k-kodIn')R.querySelector('#k-kodE').hidden=true;else if(id==='k-numIn')R.querySelector('#k-numE').hidden=true;else if(e.target.dataset&&e.target.dataset.sxj)SXJ[e.target.dataset.sxj]=e.target.value;else if(e.target.dataset&&e.target.dataset.sxin!=null&&SX.run){SX.run.ans[+e.target.dataset.sxin]=e.target.value;sxTick()}});
- R.addEventListener('change',e=>{if(e.target.id==='k-sxjf')sxImg(e.target.files&&e.target.files[0])});
+ R.addEventListener('change',e=>{if(e.target.id==='k-sxjf')sxImg(e.target.files&&e.target.files[0]);
+  const t=e.target;if(!AT||!t.dataset)return;const q=AT.list[AT.i];
+  if(t.dataset.apm!=null){const m=[...(((AT.ans[q.id]||{}).v||{}).map||q.payload.left.map(()=>-1))];m[+t.dataset.apm]=+t.value;if(AT.mock&&m.includes(-1))AT.ans[q.id]={v:{map:m}};else apSet({map:m})}
+  if(t.dataset.apin!=null){const x=t.value.trim();if(x)apSet({text:x});else delete AT.ans[q.id]}});
  D.addEventListener('keydown',e=>{if(e.key==='Escape'&&S.mounted)back()});
  W.addEventListener('resize',()=>{if(S.tab===1)drawMap()});
  D.addEventListener('visibilitychange',()=>{if(!D.hidden&&S.mounted){payCheck();if(Date.now()-(S.lastR||0)>60e3){S.lastR=Date.now();refresh()}}});

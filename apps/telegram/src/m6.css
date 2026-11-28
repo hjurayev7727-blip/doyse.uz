@@ -1309,3 +1309,10 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .k-kal small{font-size:.75rem;font-weight:700}
 #m6 .k-kal b{font-family:var(--f-d);font-size:1.25rem}
 #m6 .k-kal span{font-size:.75rem;max-width:60px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+
+/* 28.11: A+ topshiriq ichida */
+#m6 .apord .tx{flex:1;min-width:0}
+#m6 .apctx{white-space:pre-line}
+#m6 .qz select.in{width:100%;margin-top:4px}
+#m6 .sxs>.btn,#m6 .apord>.btn{width:auto;flex:none;margin-left:auto}
+#m6 .apord>.btn{margin-left:0;min-width:44px}

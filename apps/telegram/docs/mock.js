@@ -52,9 +52,15 @@
       home: { ok: true, days_left: 47, streak: 6, plan: { steps: [{ key: 'daily', title: 'Kunlik test', detail: '20 savol · 15 daqiqa', done: true }, { key: 'variant', title: '3-variant (sinov imtihoni)', detail: 'Rasmiy format · 90 daqiqa', done: false }, { key: 'review', title: 'Xatolar ustida ishlash', detail: '12 ta savol', done: false }] } },
       rating: { ok: true, list: [['Karimov Aziz', 'Toshkent', 182], ['Rahimova Malika', 'Samarqand', 176], [ME.name, 'Toshkent', 171, 1], ['Yusupov Bekzod', 'Andijon', 160]].map(([name, region, score, me], k) => ({ rank: k + 1, name, region, score, is_me: !!me })) },
       'dars.home': DM === 'join' || DM === 'pending' ? { ok: true, exam_days: 47, student: null, join: JOIN } : { ok: true, exam_days: 47, student: { group: GIPER, renew: DM === 'renew' ? { groups: [{ id: 7, name: 'GIPER', teacher_name: '' }], options: OPTS, card: CARD, payme: true, hasPhone: true, credit: 0 } : undefined, my_place: 3, current: 1, is_today: true, current_label: '25-noyabr', topic: 'Konstitutsiyaviy tuzum asoslari',
-        steps: [{ title: 'Materialni o‘qish', sub: '15 bet', state: 'done' }, { title: 'Test', sub: '20 savol', state: 'open' }, { title: 'Jonli quiz', sub: '20:00 da', state: '' }] } },
+        material: { id: 5, topic: 'Konstitutsiyaviy tuzum asoslari', read: false, files: [{ title: 'Ma’ruza (PDF)', url: 'https://example.com/m.pdf' }], key_numbers: [{ n: '1-modda', l: 'davlat shakli' }] }, past: [{ label: '23-noyabr', topic: 'Davlat', files: 1, material_id: 4, steps: [{ state: 'done' }, { state: 'late' }] }], debts: [{ id: 12, title: 'Uy vazifasi', sub: '2 kun kechikdi' }],
+        steps: [{ key: 'read', title: 'Materialni o‘qish', sub: '15 bet', state: 'done' }, { key: 'test', title: 'Test', sub: '20 savol', state: 'open', assignmentId: 11 }, { key: 'live', title: 'Jonli quiz', sub: '20:00 da', state: '' }] } },
       'dars.join': b.data && b.group ? { ok: true, message: 'So‘rov va chek qabul qilindi! To‘lov tasdiqlangach guruhga avtomatik qo‘shilasiz — botda xabar keladi.' } : { ok: false, message: 'Chek rasmini yuklang' },
       'dars.payme': { url: null },
+      'dars.read': { ok: 1 }, 'dars.material': { ok: 1, id: 4, label: '23-noyabr', topic: 'Davlat', files: [], key_numbers: [] },
+      'dars.start': { ok: true, id: '00000000-0000-0000-0000-000000000001' },
+      attempt: { ok: 1, attempt: { id: '00000000-0000-0000-0000-000000000001', mode: 'practice', question_ids: [1, 2, 3, 4], finished_at: null, correct_count: 3 }, answers: [],
+        questions: [{ id: 1, type: 'single', stem: 'Konstitutsiya qachon qabul qilingan?', context: null, payload: { options: ['1991', '1992', '1993'] } }, { id: 2, type: 'matching', stem: 'Moslashtiring', payload: { left: ['Parlament', 'Hukumat'], right: ['Ijro', 'Qonun chiqaruvchi'] } }, { id: 3, type: 'ordering', stem: 'Tartiblang', payload: { items: ['Qonun', 'Konstitutsiya'] } }, { id: 4, type: 'open', stem: 'Poytaxt?', payload: {} }] },
+      answer: { ok: true, correct: true, explanation: 'Izoh.' }, finish: { ok: true },
     })[b.x] || { err: 'x' },
   });
   window.__MOCKR = R; // 25.11: xona-sim.js jonli seminar javoblarini shu yerga qo'shadi
