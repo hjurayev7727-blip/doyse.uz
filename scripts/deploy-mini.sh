@@ -14,7 +14,8 @@ ask() { [ -z "$HAMMASI" ] || return 0; printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; r
 toza() { [ -z "$(git status --porcelain)" ] || { echo "❌ $1:"; git status --short; exit 1; }; }
 
 B=$(git symbolic-ref --short -q HEAD || true)
-[ "$B" = main ] || { echo "❌ Deploy faqat main branchdan (hozir: ${B:-aniqlanmadi})."; exit 1; }
+# 28.11 (egasi polli): sinov reliz branchidan ham chiqadi; prod — faqat main
+[ "$B" = main ] || [ "$M" = sinov ] || { echo "❌ Prod faqat main branchdan (hozir: ${B:-aniqlanmadi})."; exit 1; }
 toza "Commit qilinmagan o'zgarish bor — deploy qilinmaydi"
 if git rev-parse -q --verify refs/tags/mini-prod > /dev/null; then
   git merge-base --is-ancestor mini-prod HEAD || { echo "❌ HEAD oxirgi Mini App prod ($(git rev-parse --short mini-prod)) ni o'z ichiga olmaydi — eski nusxa."; exit 1; }

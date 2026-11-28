@@ -21,7 +21,8 @@ wrangler() { n=0; until command wrangler "$@"; do n=$((n+1)); [ "$n" -ge 3 ] && 
 toza() { [ -z "$(git status --porcelain)" ] || { echo "❌ $1:"; git status --short; exit 1; }; }
 
 B=$(git symbolic-ref --short -q HEAD || true)
-[ "$B" = main ] || { echo "❌ Deploy faqat main branchdan (hozir: ${B:-aniqlanmadi})."; exit 1; }
+# 28.11 (egasi polli): sinov reliz branchidan ham chiqadi; prod — faqat main
+[ "$B" = main ] || [ "$M" = sinov ] || { echo "❌ Prod faqat main branchdan (hozir: ${B:-aniqlanmadi})."; exit 1; }
 toza "Commit qilinmagan o'zgarish bor — deploy qilinmaydi"
 if git rev-parse -q --verify refs/tags/prod > /dev/null; then
   git merge-base --is-ancestor prod HEAD || { echo "❌ HEAD oxirgi prod ($(git rev-parse --short prod)) ni o'z ichiga olmaydi — eski nusxa."; exit 1; }
