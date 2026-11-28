@@ -174,7 +174,7 @@ function bubble(m,k){const day=m.ts&&(!k||dayK(CL[k-1].ts)!==dayK(m.ts))?'<div c
   '<div class="chw"><button type="button" class="chb" data-a="y9msg" data-id="'+E(m.id)+'">'+(m.me?'':'<b class="chn">'+(W.m6lk?W.m6lk.n(E(m.n),m.lk):E(m.n))+'</b>')+
   (m.q?'<span class="chq"><b>'+E(m.q.n)+'</b>'+E(m.q.t)+'</span>':'')+'<span class="cht" data-nl>'+E(m.t)+'</span><i class="chtm">'+hm(m.ts)+'</i></button>'+
   (m.rx?'<div class="chrx">'+m.rx.map(r=>'<button type="button" class="'+(r[2]?'on':'')+'" data-a="y9rx" data-id="'+E(m.id)+'" data-e="'+r[0]+'">'+r[0]+' '+(+r[1]||0)+'</button>').join('')+'</div>':'')+
-  (SEL===m.id?'<div class="chact">'+RXS.map(e=>'<button type="button" data-a="y9rx" data-id="'+E(m.id)+'" data-e="'+e+'" aria-label="'+e+'">'+e+'</button>').join('')+'<button type="button" class="tx" data-a="y9reply" data-id="'+E(m.id)+'">Javob</button>'+(m.me?'':'<button type="button" class="tx" data-a="y9rep" data-id="'+E(m.id)+'">Shikoyat</button>')+'</div>':'')+'</div></div>'}
+  (SEL===m.id?'<div class="chact">'+RXS.map(e=>'<button type="button" data-a="y9rx" data-id="'+E(m.id)+'" data-e="'+e+'" aria-label="'+e+'">'+e+'</button>').join('')+'<button type="button" class="tx" data-a="y9reply" data-id="'+E(m.id)+'">Javob</button>'+(m.me?'':'<button type="button" class="tx" data-a="y9at" data-id="'+E(m.id)+'" aria-label="Eslatish">@</button><button type="button" class="tx" data-a="y9rep" data-id="'+E(m.id)+'">Shikoyat</button>')+'</div>':'')+'</div></div>'}
 function paint(stick){const o=q$('#y9cl');if(!o)return;const near=o.scrollHeight-o.scrollTop-o.clientHeight<80,top=o.scrollTop;
  o.innerHTML=CL.length?CL.map(bubble).join(''):'<div class="chd">Hali xabar yo‘q — birinchi bo‘ling.</div>';o.scrollTop=stick||near?o.scrollHeight:top}
 function chatDraw(r){const first=!CL.length;CL=r.list||[];paint(first);wsOpen(r.ws);markSeen()}
@@ -198,6 +198,8 @@ A.y9say=async()=>{const t=q$('#y9ct');if(sending||!t||!t.value.trim())return;sen
 A.y9msg=e=>{SEL=SEL===e.dataset.id?'':e.dataset.id;paint()};
 A.y9reply=e=>{RP=CL.find(m=>m.id===e.dataset.id)||null;SEL='';rpDraw();paint();const t=q$('#y9ct');t&&t.focus&&t.focus()};
 A.y9rpx=()=>{RP=null;rpDraw()};
+// @eslatma — server shu xonada yozgan ismni taniydi va egasiga bot xabari yuboradi
+A.y9at=e=>{const m=CL.find(v=>v.id===e.dataset.id),t=q$('#y9ct');SEL='';paint();if(!m||!t)return;t.value=(t.value?t.value.replace(/\s*$/,' '):'')+'@'+String(m.n).split(' ')[0]+' ';t.focus&&t.focus()};
 A.y9rx=async e=>{SEL='';if(await chatDo('y9.react',{id:e.dataset.id,e:e.dataset.e}))paint()};
 A.y9rep=async e=>{SEL='';if(await chatDo('y9.report',{id:e.dataset.id})){paint();toast('Shikoyat yuborildi')}};
 // suhbatlar ro'yxati (Chat tabi) va o'qilmaganlar belgisi

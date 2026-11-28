@@ -205,10 +205,21 @@ export const quietHour = (t = Date.now()) => {
   const h = new Date(t + 5 * 36e5).getUTCHours();
   return h >= 23 || h < 8;
 };
-async function dmNotify(S, w, key, text) {
+// @eslatma: shu xonada yozgan odamning ismi (m.n ning birinchi so'zi). Noma'lum @nom — havola deb rad etilaveradi.
+export function mentions(L, t) {
+  const found = [],
+    uids = new Set();
+  for (const m of L) {
+    const tag = '@' + String(m.n).split(' ')[0],
+      i = t.indexOf(tag);
+    if (i < 0 || /[\p{L}\p{N}_‘’ʻʼ']/u.test(t.charAt(i + tag.length))) continue;
+    if (!found.includes(tag)) found.push(tag);
+    uids.add(m.u);
+  }
+  return { tags: found, uids: [...uids] };
+}
+async function notify(S, w, tg, key, text) {
   if (quietHour()) return;
-  const to = key.slice(5).split('_').find(p => p !== String(w.pk));
-  const tg = to && (await tgOf(S, to));
   if (!tg || !(await rl(S, 'y9ntf:' + tg + ':' + (await chatTicket(key)), 1, 600))) return;
   const u = await S.db.prepare('SELECT blocked FROM tg_user WHERE tg = ?').bind(tg).first();
   if (u?.blocked) return;
@@ -509,10 +520,11 @@ export const PUBLIC_Y9 = {
     if (((await S.get('y9ban')) || {})[w.uid]) return fail('ban');
     const t = str(b.t, 300).trim();
     if (t.length < 1) return fail('short');
-    const bad = chatBad(t);
-    if (bad) return fail(bad);
     const key = await roomKey(S, w, b.room),
-      lk = (await looks(S, [w.pk])).get(w.pk); // 28.11: xabar egasining bezagi (yozilgan paytdagi)
+      at = key ? mentions((await S.get(key)) || [], t) : { tags: [], uids: [] };
+    const bad = chatBad(at.tags.reduce((s, x) => s.split(x).join(' '), t));
+    if (bad) return fail(bad);
+    const lk = (await looks(S, [w.pk])).get(w.pk); // 28.11: xabar egasining bezagi (yozilgan paytdagi)
     if (!key) return fail('room');
     // 28.11: suhbat uchun — 10 s da 5 ta, kuniga 300 ta (oldin 1 ta / 30 ta edi)
     if (!(await rl(S, 'y9say:' + w.uid, 5, 10)) || !(await rl(S, 'y9sayd:' + w.uid, 300, 86400))) return fail('slow');
@@ -534,7 +546,11 @@ export const PUBLIC_Y9 = {
       ].slice(-100),
     );
     await poke(S, key);
-    if (key.startsWith('y9dm_')) await dmNotify(S, w, key, t);
+    // egasi 28.11: bot xabari faqat shaxsiy xabar va @eslatma uchun (10 daq 1 ta, 23–08 jim)
+    if (key.startsWith('y9dm_')) await notify(S, w, await tgOf(S, key.slice(5).split('_').find(p => p !== String(w.pk))), key, t);
+    else
+      for (const u of at.uids.filter(u => u !== w.uid && /^\d+$/.test(u)).slice(0, 3))
+        await notify(S, w, Number(u), key, t);
     return chatView(S, w, key);
   },
   async 'y9.report'(S, b) {

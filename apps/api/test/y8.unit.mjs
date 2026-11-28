@@ -286,7 +286,15 @@ ok(
   ok(gen?.unread >= 1 && gen.last.t === 'Va alaykum', 'chat: o‘qilmagan va oxirgi xabar ' + JSON.stringify(gen));
   const seen = (await c9('y9.rooms', { stok: U.stok, seen: { all: Date.now() + 1000 } })).rooms.find(r => r.room === '');
   ok(seen.unread === 0, 'chat: ko‘rilgandan keyin o‘qilmagan yo‘q');
-  const { quietHour } = await import('../src/y9.mjs');
+  const { quietHour, mentions } = await import('../src/y9.mjs');
+  const L = [{ n: 'Vali A.', u: '9101' }, { n: 'Sami B.', u: '9102' }];
+  ok(mentions(L, 'Salom @Sami, qalaysan').uids.join() === '9102', '@eslatma: tanilgan ism');
+  ok(!mentions(L, '@Samiya va @begona_user').uids.length, '@eslatma: boshqa so‘z emas');
+  await new Promise(z => setTimeout(z, 10100));
+  ok((await c9('y9.say', { stok: U2.stok, t: 'yozing @begona_user ga' })).err === 'link', 'chat: noma’lum @nom — havola');
+  const first = (await c9('y9.chat', { stok: U2.stok })).list.at(-1).n.split(' ')[0];
+  const at = await c9('y9.say', { stok: U2.stok, t: 'Zo‘r @' + first });
+  ok(at.ok, 'chat: @eslatma o‘tadi ' + first + ' ' + JSON.stringify(at).slice(0, 80));
   ok(quietHour(Date.UTC(2026, 10, 28, 19)) && !quietHour(Date.UTC(2026, 10, 28, 7)), 'chat: sokin soatlar 23–08 (Toshkent)');
 }
 await a9('chat.del', { id: m.list[0].id, ban: '1' });
