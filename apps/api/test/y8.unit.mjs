@@ -596,5 +596,17 @@ ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
   ok((await go('sh.add', { stok: X1.stok, title: 'Nutqim bir', aud: 'AAAA' })).err === 'bad', 'sahna: yaroqsiz ovoz');
 }
 
+// --- jamoa: tuzish va ko'rish (28.11 prod xatosi: weekStart sana satri qaytaradi) ---
+{
+  const { PUBLIC_TEAM: T } = await import('../src/team.mjs');
+  const U7 = await user(9401, 'Jamoa Sardori');
+  const r = await T['team.new'](mkS(), { stok: U7.stok, name: 'Adolat' });
+  ok(
+    r.ok && r.team?.name === 'Adolat' && r.team.members.length === 1,
+    'jamoa: tuzildi ' + JSON.stringify(r).slice(0, 120),
+  );
+  ok((await T['team.home'](mkS(), { stok: U7.stok })).team?.xp === 0, 'jamoa: haftalik ball');
+}
+
 console.log(bad.length ? 'YIQILDI:\n - ' + bad.join('\n - ') : `y8.unit: ${pass}/${pass} OK`);
 process.exit(bad.length ? 1 : 0);

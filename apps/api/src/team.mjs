@@ -7,7 +7,7 @@ import { botName, weekStart } from './engage.mjs';
 import { shortName } from './mini6.mjs';
 import { rl } from './sayt4.mjs';
 import { chatBad } from './y9.mjs';
-import { dayTK, kvUpdate, rnd, str } from './util.mjs';
+import { kvUpdate, rnd, str } from './util.mjs';
 
 export const TEAM_MAX = 5;
 const me = async (S, b) => {
@@ -23,7 +23,7 @@ async function weekXp(S, pks) {
   if (!pks.length) return new Map();
   const { results } = await S.db
     .prepare(`SELECT pk, SUM(ok) ok FROM act WHERE pk IN (${pks.map(() => '?')}) AND day >= ? GROUP BY pk`)
-    .bind(...pks, dayTK(weekStart()))
+    .bind(...pks, weekStart())
     .all();
   return new Map(results.map(r => [r.pk, 2 * (Number(r.ok) || 0)]));
 }
