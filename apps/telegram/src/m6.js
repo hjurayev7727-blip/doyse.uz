@@ -230,6 +230,8 @@ const stIt=(a,img,lbl,cls)=>'<button type="button" class="v15s'+(cls?' '+cls:'')
 const cover=()=>'muqova/'+E(String(fanId()).toLowerCase())+'.webp';
 function aiBar(){return '<div class="n-aib"><button type="button" class="n-aiin" data-a="y8ustoz"><span class="ava"><img src="img/dz-salom.webp" alt=""></span>Doysecha AI’dan so‘rang…<span class="go" aria-hidden="true">↑</span></button><div class="n-chips">'+['Xatolarimni tushuntir','Kazusni tushuntir','Bugungi mavzuni tushuntir'].map(q=>'<button type="button" data-a="y8ustoz" data-q="'+q+'">'+q+'</button>').join('')+'</div></div>'}
 const mcCard=(a,img,k,t,sm,pb,lock,kc)=>'<button type="button" class="n-mc" '+a+'><span class="im" style="background-image:url('+img+')"></span><span class="b"><em'+(kc?' class="'+kc+'"':'')+'>'+k+'</em><b>'+t+'</b>'+(sm?'<small>'+sm+'</small>':'')+(pb!=null?'<span class="pb" aria-hidden="true"><i style="width:'+pb+'%"></i></span>':'')+'</span>'+(lock?'<span class="lockd">'+lock+'</span>':'')+'</button>';
+// «Hafta»: shu haftada (Du–bugun) faol bo'lgan kunlar / 7 — m6.cal dan (namuna 28.11)
+function wk(){const L=(S.cal&&S.cal.days)||[],k=(new Date().getDay()+6)%7+1,d=L.slice(-k).filter(Boolean).length;return {l:'Hafta',v:S.cal?d+'/7':'…',p:d/7,c:'k'}}
 function vBosh(){const H=S.H;if(!H)return skel(4);if(NE.home)return netE('home',NE.home);
  const dt=H.dt||{},N=dt.n||10,n=dt.done?N:Math.min(N,dt.answered||0),done=!!dt.done,st=H.streak||{},se=H.ser,P=H.pair,g=S.grp;
  const serOk=se&&se.ready!==0&&se.ready!==false;
@@ -241,7 +243,7 @@ function vBosh(){const H=S.H;if(!H)return skel(4);if(NE.home)return netE('home',
   stIt('data-a="y9shop"','r17/d-fr_oltin.webp','Sovg‘alar')])+roleSeg();
  h+=today({at:'data-a="'+(done?'nextstep':'daily')+'"',k:'BUGUN · '+n+'/'+N,t:done?'Bajarildi ✓':'Bugungi vazifa',s:done?(dt.right!=null?dt.right+' / '+N+' to‘g‘ri · ':'')+'ertaga yangisi':N+' savol · ≈ '+Math.max(2,Math.round(N*0.6))+' daqiqa · +'+DTC+' tanga',img:'img/ty-ev.webp',btn:done?nextLbl():n?'▶ Davom etish':'▶ Boshlash'});
  const s0=+st.streak||0,ms=nextMs(s0);
- h+=rings([{l:'Seriya',v:s0+' kun',p:s0/ms,c:'y'},{l:'Vazifa',v:n+'/'+N,p:n/N,c:'r'},{l:'Rekord',v:(+st.best||s0)+' kun',p:(+st.best||0)?s0/st.best:0,c:'k'}],'data-a="v15st" aria-label="Seriya '+s0+' kun, vazifa '+n+' / '+N+'"');
+ h+=rings([{l:'Seriya',v:s0+' kun',p:s0/ms,c:'y'},{l:'Vazifa',v:n+'/'+N,p:n/N,c:'r'},wk()],'data-a="v15st" aria-label="Seriya '+s0+' kun, vazifa '+n+' / '+N+'"');
  h+=aiBar();
  h+='<div class="h2">Davom etish</div><div class="n-shelf">';
  if(se){const tot=se.total||se.avail||5,dn=Math.min(tot,se.ep&&se.done?se.ep:Math.max(0,(se.ep||1)-1));
@@ -1059,6 +1061,7 @@ const LZ={},NE={};   // NE[k] — bo‘lim tarmoq xatosi bilan yuklanmadi («Qay
 const bad=r=>!r||ER(r)==='net';
 function lazy(){const once=(k,f)=>{if(LZ[k])return;LZ[k]=1;f().then(e=>{if(e)NE[k]=1;else delete NE[k];if(S.mounted)render(1)},()=>{})};
  if(S.tab===0||S.tab===2)once('near',async()=>{const r=await call('m6.near',{fan:''});if(bad(r))return 1;S.near=r.ok?r:{top3:[],near:[]}});
+ if(S.tab===0&&!S.cal)once('cal',async()=>{const c=await call('m6.cal',{});if(bad(c))return 1;S.cal=c&&c.ok?c:{days:[]}});   // 28.11: Bosh «Hafta» halqasi
  if(S.tab===2)once('sud',async()=>{const r=await call('m6.sud',{});if(bad(r))return 1;S.sud=r.ok?r:{}});
  if(S.tab===3||S.tab===4)once('grp',async()=>{const r=await call('m6.grp',{});if(bad(r))return 1;S.grp=r.ok?r.grp||null:null});
  if(S.tab===3)once('dars',async()=>{const [t,ml]=await Promise.all([call('teams',{gr:me().sgr||me().gr}),pro()?call('m6.ml.list',{}):null]);S.live=t&&t.ok&&t.live&&String(typeof ld==='function'?ld('leftRoom',''):'')!==t.live?t.live:'';S.ml=ml&&ml.ok?ml.list:[]});
