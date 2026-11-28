@@ -812,7 +812,7 @@ function tgGate(inTg){
 // 16.11 (P0): sekin tarmoqda yangi odam «botda ro'yxatdan o'ting» ekraniga tushardi — tarmoq xatosi alohida, «Qayta urinish» bilan
 function netGate(){show('onb');$('obPick').style.display='none';$('obSub').textContent='';
  let g=$('tgGateBox');if(!g){g=document.createElement('div');g.id='tgGateBox';$('obPick').parentNode.insertBefore(g,$('obPick'))}
- g.innerHTML='<div class="glass" role="alert" style="padding:20px;margin-top:10px;text-align:center"><div style="font-weight:900;font-size:1.125rem;margin:8px 0">Internet sekin</div><div class="dim" style="font-size:.875rem;line-height:1.5">DOYSE serveriga ulanib bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.</div><button class="btn mt" id="netRetry" style="min-height:44px" onclick="netRetry()">Qayta urinish</button></div>'}
+ g.innerHTML='<div class="glass" role="alert" style="padding:20px;margin-top:10px;text-align:center"><div style="font-weight:900;font-size:1.125rem;margin:8px 0">Internet sekin</div><div class="dim" style="font-size:.9375rem;line-height:1.5">DOYSE serveriga ulanib bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.</div><button class="btn mt" id="netRetry" style="min-height:44px" onclick="netRetry()">Qayta urinish</button></div>'}
 async function netRetry(){const b=$('netRetry');if(b){b.disabled=true;b.textContent='Ulanmoqda…'}NETK=Math.min(4,NETK+1);if(window._tgFlow)await window._tgFlow()}
 // Brauzer (Telegramsiz): sayt sessiyasi (dy_web — doyse.uz bilan bitta) initData o'rnida; Telegram'ga xos amallar oddiy havola yoki jim o'tadi
 function webTok(v){try{if(v===undefined){const t=localStorage.getItem('dy_web')||'';return /^[a-z0-9]{32}$/.test(t)?t:''}v?localStorage.setItem('dy_web',v):localStorage.removeItem('dy_web')}catch(e){}return ''}
