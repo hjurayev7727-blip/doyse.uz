@@ -209,7 +209,6 @@ const WD=['Yakshanba','Dushanba','Seshanba','Chorshanba','Payshanba','Juma','Sha
 const tm=t=>{const d=new Date(t);return WD[d.getDay()]+' '+pad(d.getHours())+':'+pad(d.getMinutes())};
 const DTC=10;   // Bugungi vazifa sandig‘i — v33.mjs COIN.dt
 // «▲ N o‘rin bu hafta»: shu haftada shu qurilmada birinchi ko‘rilgan o‘ringa nisbatan (shortcut: server haftalik o‘rin tarixini saqlamaydi — kerak bo‘lsa m6.near ga qo‘shiladi)
-function upW(NR){if(!NR||!NR.place||!NR.week)return 0;let b=LSG('wk');if(!b||b.w!==NR.week){b={w:NR.week,p:NR.place};LSS('wk',b)}return Math.max(0,b.p-NR.place)}
 // ---- v15 (27.11): Apple Today uslubi — umumiy bo'laklar ----
 const dayW=['Yakshanba','Dushanba','Seshanba','Chorshanba','Payshanba','Juma','Shanba'],monW=['yanvar','fevral','mart','aprel','may','iyun','iyul','avgust','sentabr','oktabr','noyabr','dekabr'];
 // rol kaliti: Yuridik fanlar | Milliy sertifikat (mavjud data-a="mode")
@@ -293,7 +292,6 @@ function vMashq(){const T=topics(),cur=Math.max(0,T.findIndex(t=>t.p<60));
   '<button type="button" class="n-aic" data-a="y8kz"><img src="img/r-n-detective-t.webp" alt=""><b>Kazus tahlili</b><small>60 soniyalik kazus</small></button></div>';
  return h}
 /* «O‘zingizni sinab ko‘ring» — JH 500 test (Diagnostika o‘rnida). Bepul: 5 ta namuna; Premium 20/30/50; VIP yana «Hammasi» */
-function svCard(){const b=S.svb;return '<button type="button" class="cd st2" data-a="sinov"><div class="row"><span class="ic y" style="width:48px;height:48px;font-size:1.5625rem" aria-hidden="true">'+ic('flask')+'</span><div class="tx"><b style="font-size:1rem">O‘zingizni sinab ko‘ring</b><span class="sm">500 ta JH testi · oson → o‘rta → qiyin'+(b&&b.pct!=null?' · eng yaxshi: '+b.pct+'%':'')+'</span></div>'+(pro()?'':'<span class="pill" aria-label="Premium">'+ic('lock')+'</span>')+'</div><span class="btn wh sm2">'+(pro()?'▶ Boshlash':'▶ 5 ta namuna')+'</span></button>'}
 function svSheet(){const n=b=>'<button type="button" class="btn '+(b===20?'yl':'wh')+'" data-a="svgo" data-k="'+b+'">'+b+' savol</button>';
  sheet(shh('flask','y','O‘zingizni sinab ko‘ring','500 ta JH testi · 10 bo‘lim × 3 daraja')+'<p style="font-weight:600">Savollar oson → o‘rta → qiyin tartibida, hamma bo‘limlardan teng ulushda. Natijada har daraja va bo‘lim bo‘yicha foiz chiqadi.</p>'+
  (pro()?'<div class="two">'+n(20)+n(30)+'</div>'+n(50)+(vip()?'<button type="button" class="btn yl" data-a="svgo" data-k="all">'+ic('crown')+' Hammasi · cheklovsiz</button>':'<button type="button" class="lkh" data-a="pay">'+ic('crown')+' Hammasi — VIP’da (cheklovsiz)</button>')

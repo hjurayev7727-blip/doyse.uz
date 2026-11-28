@@ -73,6 +73,9 @@
   R['mk.home'] = R['mk.add'] = R['mk.buy'] = { ok: 1, coin: 120, min: 10, max: 500, items: [{ id: 'a1', title: 'Konstitutsiyaviy huquq konspekti', n: 'Aziz K.', price: 30, sold: 4 }, { id: 'a2', title: 'Fuqarolik kodeksi sxemalari', n: 'DOYSE', price: 50, sold: 0, off: 1, own: 1 }] };
   R['mk.read'] = { ok: 1, title: 'Fuqarolik kodeksi sxemalari', n: 'DOYSE', text: 'Birinchi bo‘lim.\nIkkinchi bo‘lim.' };
   R['sh.home'] = R['sh.rsvp'] = R['sh.rate'] = { ok: 1, events: [{ id: 'e1', title: 'Konstitutsiya bo‘yicha ochiq efir', ts: Date.now() + 864e5, n: 12, me: 0 }], items: [{ id: 's1', title: 'Sud nutqi mashqi', n: 'Malika R.', aud: '/api/sahna/' + 'a'.repeat(20) + '.mp4', avg: 4.5, votes: 8, my: 0 }] };
+  R['elo.home'] = { ok: 1, fan: 'jh', top: [{ place: 1, name: 'Sevara M.', r: 1112 }, { place: 2, name: 'Siz', r: 1040, me: 1 }], mine: [{ fan: 'jh', r: 1040 }] };
+  R['y9.start'] = { ok: 1, bonus: 50, coin: 170, until: Date.now() + 28 * 864e5 };
+  R['y8.liga'] = { ok: 1, my: 'tdyu', otm: { tdyu: 'TDYU' }, week: 1, rows: [{ u: 'tdyu', name: 'TDYU', n: 12, xp: 840 }] };
   window.__MOCKR = R; // 25.11: xona-sim.js jonli seminar javoblarini shu yerga qo'shadi
   const T0 = Date.now();
   const real = window.fetch;

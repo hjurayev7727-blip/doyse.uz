@@ -731,7 +731,9 @@ export const PUBLIC_M6 = {
       like = 'elof!_%!_';
     const [top, mine] = await Promise.all([
       S.db
-        .prepare('SELECT substr(k, ?2) pk, CAST(v AS INTEGER) r FROM kv WHERE substr(k, 1, ?1) = ?3 ORDER BY r DESC LIMIT 20')
+        .prepare(
+          'SELECT substr(k, ?2) pk, CAST(v AS INTEGER) r FROM kv WHERE substr(k, 1, ?1) = ?3 ORDER BY r DESC LIMIT 20',
+        )
         .bind(pre.length, pre.length + 1, pre)
         .all(),
       S.db
@@ -742,9 +744,12 @@ export const PUBLIC_M6 = {
     const pks = top.results.map(x => x.pk),
       names = new Map(
         pks.length
-          ? (await S.db.prepare(`SELECT pk, name FROM mem WHERE pk IN (${pks.map(() => '?')})`).bind(...pks).all()).results.map(
-              r => [r.pk, r.name],
-            )
+          ? (
+              await S.db
+                .prepare(`SELECT pk, name FROM mem WHERE pk IN (${pks.map(() => '?')})`)
+                .bind(...pks)
+                .all()
+            ).results.map(r => [r.pk, r.name])
           : [],
       );
     return {

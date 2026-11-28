@@ -945,12 +945,18 @@ async function home(S, w, b) {
     const bonus = await streakBonus(S, w.pk, st.streak, wal);
     if (bonus || up) wal = (await walGet(S, w.pk)) || wal;
   }
-  const p = await premiumOf(S, w.gr, w.pk),
+  // 28.11: bog'liq bo'lmagan o'qishlar parallel (Bosh sahifa tezligi)
+  const [p, book0, ds, serRaw, pr] = await Promise.all([
+      premiumOf(S, w.gr, w.pk),
+      S.get(XK(w.pk)),
+      S.get('dt_' + w.pk),
+      S.get(SERK(F, w.pk)),
+      S.get(PR(w.pk)),
+    ]),
     prem = p.on ? 1 : 0;
   // Bugungi vazifa: bugungi sessiya bo'lsa — uning holati, bo'lmasa — reja (aralashma)
-  const book = (await S.get(XK(w.pk))) || {},
-    xs = xkStat(book, t),
-    ds = await S.get('dt_' + w.pk);
+  const book = book0 || {},
+    xs = xkStat(book, t);
   let dt;
   if (ds && ds.d === day) {
     const a = ds.a.filter(x => x !== null).length;
@@ -971,10 +977,9 @@ async function home(S, w, b) {
     dt = { n: DT.N, answered: 0, right: 0, done: 0, mix: { n: DT.N - x - s, x, s } };
   }
   // Serial (faqat JH va DHN)
-  const ser = serInfo(F.id, await S.get(SERK(F, w.pk)), t);
+  const ser = serInfo(F.id, serRaw, t);
   // Juft seriya
   let pair = null;
-  const pr = await S.get(PR(w.pk));
   if (pr?.id) {
     const pa = await S.get('jp3_' + pr.id);
     if (pa) {

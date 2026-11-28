@@ -18,7 +18,7 @@
 import { foReady } from './fo.mjs';
 import { PURGE_CRON, purgeDhn, dhnPostOnce, warnOnce, deleteOnce, annOnce } from './tgmsg.mjs';
 import { Store } from './store.mjs';
-import { rateOk, miniUrl, sha } from './util.mjs';
+import { rateOk, miniUrl, sha, kvUpdate } from './util.mjs';
 import { authOf, PUBLIC_AUTH, ADMIN_AUTH } from './auth.mjs';
 import { teacherCall } from './scope.mjs';
 import { announceV20 } from './announce.mjs';
@@ -606,7 +606,17 @@ const app = {
       }
     }
     try {
-      return reply(req, await handle(S, b));
+      const t0 = Date.now(),
+        res = await handle(S, b);
+      const ms = Date.now() - t0;
+      // 28.11 (egasi: tezlik): 2 s dan sekin amallar yoziladi — srv.stat da ko'rinadi (ogohlantirishsiz)
+      if (ms > 2000)
+        S.later(
+          kvUpdate(S, 'slowlog', [], L =>
+            [{ t: Date.now(), a: String(b.a).slice(0, 32), ms }, ...L].slice(0, 50),
+          ).catch(() => {}),
+        );
+      return reply(req, res);
     } catch (e) {
       console.error(e?.stack || e);
       count('err');

@@ -124,7 +124,6 @@ A.y8ua=e=>busy(e,async()=>{const t=q$('#y8uq'),q=t?t.value:'';if(t&&q.trim().len
 A.y8ex=e=>busy(e,()=>ask(EX[+e.dataset.i]));
 A.y8say=()=>{const v=voice(),m=CH[CH.length-1];if(!v||!m)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(m.t);u.voice=v;u.lang=v.lang;speechSynthesis.speak(u)};
 // Boshdagi asosiy qator (sayt kabi, 21.11: AI ustoz salomdan keyin)
-W.m6yAI=()=>'<button type="button" class="cd y8t" data-a="y8ustoz">'+ic('bulb')+'<b>AI ustoz</b><span class="sm">Huquqdan savolingizni yozing yoki ayting</span></button>';
 /* 9. Sovg'alar (yutuq balli) va coin sovg'asi */
 const E9={banktype:'Bazadan faqat savol-javobli turlar (Quiz, Millioner…) yaratiladi.',nobank:'Bu mavzu bo‘yicha bazada savol yetarli emas.',notyet:'Hali bajarilmagan.',done:'Allaqachon olingan.',season:'Mavsum ochilmagan.',coins:'Yetarli emas.',sold:'Tugab qoldi.',item:'Bu sovg‘a sotib olinmaydi.',sum:'10 dan 100 gacha coin kiriting.',code:'Kod topilmadi.',self:'O‘zingizga yubora olmaysiz.',daymax:'Bugungi yuborish chegarasi tugadi (100).',tomax:'Do‘stingizning bugungi qabul chegarasi to‘lgan.',link:'Havola, @nik va telefon raqami yozib bo‘lmaydi.',word:'Odobsiz so‘z yozib bo‘lmaydi.',ban:'Chatda yozish sizga yopilgan.',slow:'Biroz kuting.',bad:'Maydonlarni to‘ldiring.'};
 const bad9=r=>{const e=r&&(r.e||r.err);if(E9[e]){toast(E9[e]);return true}return bad(r)};

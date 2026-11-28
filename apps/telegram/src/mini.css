@@ -34,7 +34,6 @@ html.x.x:not(.th-tungi),html.x.x:not(.th-tungi) body{background:var(--c-bg)!impo
 #netbar{background:var(--c-red-fill)!important;color:var(--c-red-ink)!important}
 /* 15.11 kech (v3, yorug'): --ac endi sariq (asosiy rang) — oq/och fonda matn sifatida o'qilmaydi; urg'uli matn qora, sariq faqat fon */
 .ychip.ac{color:var(--c-text)}
-html.x.y33 #navIn .ytab.on{color:var(--c-text)!important}
 /* sariq kartadagi «+10» oq edi — kartaning qora matnini oladi */
 .yt2 b{color:inherit!important}
 /* 15.11 kech (v3 to'liq skan): sariq/oltin matn och fonda o'qilmaydi — matn qora; sariq avatar ustida qora */

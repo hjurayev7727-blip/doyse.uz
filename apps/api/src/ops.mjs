@@ -486,6 +486,7 @@ export const ADMIN_OPS = {
       counts: cnt,
       rooms,
       errs: await S.get('errs', []),
+      slow: await S.get('slowlog', []),
       errTop: errTop(await S.get('errs', [])),
       sv: now(),
     };
