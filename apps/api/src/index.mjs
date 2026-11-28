@@ -89,7 +89,7 @@ import { PUBLIC_PREMIUM, ADMIN_PREMIUM, paymeHandler, clickHandler, freeEndRemin
 import { PUBLIC_V33, v33Hourly } from './v33.mjs';
 import { PUBLIC_AP } from './apbridge.mjs'; // 16.11: A+ → DOYSE hamyon ko'prigi (server-server, APLUS_SSO_SECRET)
 import { ADMIN_APSYNC, apsyncRetry } from './apsync.mjs'; // 16.11: DOYSE Premium/VIP → A+ (navbat :30 da, backfill apsync.all)
-import { PUBLIC_AV, avGet } from './avatar.mjs'; // 27.11: Mini App profil rasmi (R2 av/)
+import { PUBLIC_AV, avGet, cardGet } from './avatar.mjs'; // 27.11: Mini App profil rasmi (R2 av/)
 import { PUBLIC_M6, m6Hourly } from './mini6.mjs'; // 16.11: Mini App v6 (docs/MINI6-REJA.md) — tarif, mavzu testi, jokerlar, do'stlar, asinxron duel, taqvim, guruh kartasi, Sud zali   // v33 (docs/API-v33-S1.md): unvon, coin/do'kon, serial, Xato kitobi, Bugungi vazifa, juft seriya, simulyator
 export { RoomHub } from './hub.mjs';
 export { ChatHub } from './chathub.mjs';
@@ -218,6 +218,7 @@ function reply(req, body, status = 200) {
 // v22: «Talaba ko'zi bilan» rejimida bajarilmaydigan amallar (reyting, liga, faollik, to'lov, shikoyat, duel, musobaqa)
 const KO_BLOCK = new Set([
   'm6.av.set',
+  'm6.card',
   'blitz.done',
   'm6.more',
   'prog.save',
@@ -420,6 +421,7 @@ const app = {
     if (req.method === 'POST' && u.pathname === '/api/tq/up') return tqUp(req, env, S); // 15.11: taqdimot PDF/rasm yuklash (R2)
     if (req.method === 'GET' && u.pathname.startsWith('/api/tq/')) return tqGet(req, env, u.pathname.slice(8));
     if (req.method === 'GET' && u.pathname.startsWith('/api/av/')) return avGet(env, u.pathname.slice(8)); // 27.11: profil rasmi
+    if (req.method === 'GET' && u.pathname.startsWith('/api/story/')) return cardGet(env, u.pathname.slice(11)); // 28.11: story kartasi
     if (req.method === 'GET' && u.pathname.startsWith('/api/ugm/'))
       return (await ugImg(S, u.pathname.slice(9))) || new Response('nf', { status: 404 }); // o'yin rasmi
     for (const [act, fn, age] of [
@@ -545,6 +547,7 @@ const app = {
       b.a !== 'pay.receipt' &&
       !(b.a === 'shr.put' && raw.length < 800000) &&
       !(b.a === 'web.ug.img' && raw.length < 300000) &&
+      !(b.a === 'm6.card' && raw.length < 800000) &&
       !(b.a === 'web.ug.ai' && raw.length < MAX_ADMIN_BODY) && // 26.11: PDF/rasm manbasi
       !(b.a === 'web.aplus' && b.x === 'dars.join' && raw.length < 1990000)
     )

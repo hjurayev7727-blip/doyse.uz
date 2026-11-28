@@ -131,8 +131,10 @@ const SVP=x=>{const n=(x.n||'').toLowerCase();return /kitob|kodeks|book/.test(n)
 const fm=n=>Number(n||0).toLocaleString('ru-RU').replace(/,/g,' ');
 const pod=(x,n)=>x?'<div class="y4p q'+n+'"><span>'+E(x.name.slice(0,1))+'</span><b>'+E(x.name)+'</b><div><strong>'+n+'</strong><small>'+fm(x.yb)+' coin</small></div></div>':'<div class="y4p"></div>';
 /* 26.11 (egasi): yagona valyuta — coin. Paketlar (Payme) → do'kon → mavsum poygasi (bosh sovrin, 1-o'rin). Poyga — mavsumda TOPILGAN coin */
+// 28.11 (egasi 12-poll): bitta DOYSE Shop — Coin · Bezaklar · Bozor
+const seg=k=>'<div class="k-shseg">'+[['coin','Coin','y9top'],['sov','Sovrinlar','y9shop'],['bez','Bezaklar','deco'],['bozor','Bozor','y9bz']].map(x=>'<button type="button" data-a="'+x[2]+'" aria-pressed="'+(k===x[0])+'">'+x[1]+'</button>').join('')+'</div>';
 function shopDraw(r){SH=r;const S=r.season,grand=r.items.filter(x=>x.grand),items=r.items.filter(x=>!x.grand),top=S?S.top:[],mine=S?S.mine:0,gap=top.length&&S.place!==1?Math.max(1,top[0].yb-mine+1):0;
- set(scene('r17/b-reyting','<span class="y4bal">'+ic('coin')+' '+fm(r.yb)+'</span>')+
+ set(seg('sov')+scene('r17/b-reyting','<span class="y4bal">'+ic('coin')+' '+fm(r.yb)+'</span>')+
  btn('y9top','+ Coin olish','wh')+
  (S?card('<small>MAVSUM POYGASI · '+E(S.name)+'</small>'+(grand.length?pic(SVP(grand[0])||'img/sv-telefon','y9gp'):'')+'<div class="y8big">'+(grand.length?E(grand[0].n):'Bosh sovrin')+'</div>'+note('Mavsumda eng ko‘p coin topgan 1-o‘rin oladi · '+new Date(S.until).toLocaleDateString('ru-RU')+' gacha')+
   (top.length?'<div class="y4pod">'+pod(top[1],2)+pod(top[0],1)+pod(top[2],3)+'</div>':'')+
@@ -141,6 +143,7 @@ function shopDraw(r){SH=r;const S=r.season,grand=r.items.filter(x=>x.grand),item
  (r.orders.length?'<div class="h2">Buyurtmalar</div>'+r.orders.map(o=>card('<b>'+E(o.item)+'</b>'+note(ST[o.st]))).join(''):'')+
  btn('y8go','▶ Coin yig‘ish — bugungi kazus','yl y4cta',' data-k="kz"')+btn('y9gift','Do‘stga coin sovg‘a qilish','wh')+btn('y8go','Bezaklar — DOYSE Shop','wh',' data-tab="4"'))}
 A.y9pack=e=>busy(e,async()=>{const r=await call('y9.coin.buy',{k:e.dataset.k},15000);if(!r||!r.url){const x=r&&(r.e||r.err);return toast(x==='method'?'Payme hozircha o‘chiq.':errT(r))}W.m6pay&&W.m6pay(r)});
+A.y9bz=()=>{closeOver('y8');A.deco();const h=[...K.R().querySelectorAll('.h2')].find(x=>x.textContent.startsWith('Bozor'));h&&h.scrollIntoView({block:'start'})};
 A.y9shop=async()=>{const r=await load('DOYSE Shop','y9.shop');if(r)shopDraw(r)};
 // 28.11: «Afsonalar» — noyob, epik va afsonaviy xaridlar lentasi
 const RAR9={n:'Noyob',e:'Epik',a:'Afsonaviy'};
@@ -148,8 +151,9 @@ A.y9ann=async()=>{const r=await load('Afsonalar','y9.ann');if(!r)return;set(r.li
 // 28.11 (egasi, namunadek ajrat): «+» — coin olish (paketlar + bepul topish), coin — hamyon (balans · Olish · Yuborish · Sarflash)
 // bepul topish qiymatlari server konstantalaridan: v33 COIN (dt 10, ep 5, m7 50), act.ok 1, mini6 DUEL6.win 10
 const EARN=[['Bugungi vazifa','Har kuni','+10','daily'],['Har to‘g‘ri javob','Mashqda','+1','blits'],['Duelda yutish','Har g‘alaba','+10','duel'],['Serialning yangi qismi','Har qism','+5','serial'],['7 kunlik seriya','Bosqich','+50','v15st']];
-function topDraw(r){set('<div class="n-bal"><span>Balans</span><b><i class="n-c" aria-hidden="true"></i>'+fm(r.yb)+'</b></div><div class="y9packs">'+(r.packs||[]).map(p=>'<button type="button" class="y9pk'+(p.k==='5k'?' on':'')+'" data-a="y9pack" data-k="'+p.k+'">'+(p.b?'<em class="n-bon">+'+p.b+'%</em>':'')+'<b>'+ic('coin')+' '+fm(p.n)+'</b><small>'+fm(p.p)+' so‘m</small></button>').join('')+'</div>'+
+function topDraw(r){set(seg('coin')+'<div class="n-bal"><span>Balans</span><b><i class="n-c" aria-hidden="true"></i>'+fm(r.yb)+'</b></div><div class="y9packs">'+(r.packs||[]).map(p=>'<button type="button" class="y9pk'+(p.k==='5k'?' on':'')+'" data-a="y9pack" data-k="'+p.k+'">'+(p.b?'<em class="n-bon">+'+p.b+'%</em>':'')+'<b>'+ic('coin')+' '+fm(p.n)+'</b><small>'+fm(p.p)+' so‘m</small></button>').join('')+'</div>'+
  '<div class="h2">Bepul topish</div><div class="n-grp">'+EARN.map(x=>'<button type="button" class="n-cell" data-a="y9earn" data-k="'+x[3]+'"><span class="tx"><b>'+x[0]+'</b><small>'+x[1]+'</small></span><b class="n-plusv">'+x[2]+'</b></button>').join('')+'</div>')}
+W.m6yShopClose=()=>closeOver('y8');
 A.y9top=async()=>{const r=await load('Coin olish','y9.shop');if(r)topDraw(r)};
 A.y9earn=e=>{closeOver('y8');A[e.dataset.k]&&A[e.dataset.k](e)};
 A.y9wal=async()=>{const r=await load('DOYSE Shop','y9.shop');if(!r)return;

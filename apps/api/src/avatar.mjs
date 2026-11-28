@@ -23,7 +23,23 @@ export function b64(s) {
   }
 }
 
+const CARD = /^([a-z0-9]{20})\.jpg$/;
 export const PUBLIC_AV = {
+  // 28.11 (DOY-0034): Telegram story kartasi — mijoz chizgan 1080×1920 JPEG, shareToStory uchun ochiq manzil kerak
+  // shortcut: R2 'story/' fayllari o'chirilmaydi; ko'paysa bucket lifecycle qoidasi (7 kun)
+  async 'm6.card'(S, b) {
+    const w = await whoAuth(S, b);
+    if (!w) return { err: 'auth' };
+    if (isKo(w.pk)) return { err: 'ko' };
+    const R2 = S.env?.VID;
+    if (!R2) return { err: 'off' };
+    const u8 = String(b.img || '').length < 700000 ? b64(b.img) : null;
+    if (!u8 || fileKind(u8) !== 'jpg') return { err: 'type' };
+    if (!(await rl(S, 'card:' + w.pk, 20, 3600))) return { err: 'slow' };
+    const id = rnd(20, 'abcdefghijkmnpqrstuvwxyz23456789');
+    await R2.put('story/' + id + '.jpg', u8, { httpMetadata: { contentType: CT.jpg } });
+    return { ok: 1, url: '/api/story/' + id + '.jpg' };
+  },
   async 'm6.av'(S, b) {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };
@@ -56,6 +72,14 @@ export const PUBLIC_AV = {
     return { ok: 1, url: avUrl(a) };
   },
 };
+
+export async function cardGet(env, path) {
+  const o = env.VID && CARD.test(path) ? await env.VID.get('story/' + path) : null;
+  if (!o) return new Response('nf', { status: 404 });
+  return new Response(o.body, {
+    headers: { 'Content-Type': CT.jpg, 'Cache-Control': 'public, max-age=86400', 'X-Content-Type-Options': 'nosniff' },
+  });
+}
 
 // GET /api/av/<id>.<tur>
 export async function avGet(env, path) {

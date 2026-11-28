@@ -18,7 +18,7 @@
 //   m6sud_<cid>         Sud zaliga yozilganlar {pk: initsiallar} (atomar json_set/json_remove)
 //   m6sdr_<cid>         Sud zali eslatmasi {pk: tg} — boshlanishidan 1 soat oldin m6Hourly yuboradi (m6sdrs_<cid> — bir marta)
 //   m6sudl_<cid>        tugagan musobaqa TOP-3 keshi
-import { now, dayTK, rnd, rateOk, sha, str, miniUrl } from './util.mjs';
+import { now, dayTK, rnd, rateOk, sha, str, miniUrl, kvUpdate } from './util.mjs';
 import { whoAuth, premiumOf, paymeSiteOrder, PLAN_DEF, planOf } from './premium.mjs';
 import { Q, bankFor, isMission, langOf, TOPICS } from './game.mjs';
 import { ARENA, arenaOfW } from './arena.mjs';
@@ -91,6 +91,32 @@ export async function tierOf(S, w) {
   return p.on ? { tier: 'pro', until: p.until || 0, tg } : { tier: 'free', until: 0, tg };
 }
 export const capOf = (tier, total) => (tier === 'vip' ? total : tier === 'pro' ? TQ.pro : TQ.free);
+
+// 28.11 (egasi 24-poll): «boshqalar qaysi variantni tanladi» — faqat mc/tf (variant tartibi hammada bir xil);
+// foiz 20 ta javob yig'ilgandan keyin ko'rsatiladi. kv: qs_<fan>_<savol> = [variant sanog'i]
+export const PEER_MIN = 20;
+const peerable = q => q.typ === 'mc' || q.typ === 'tf';
+async function withPeers(S, fan, qs) {
+  return Promise.all(
+    qs.map(async q => {
+      const d = peerable(q) && (await S.get('qs_' + fan + '_' + q.id)),
+        n = d ? d.reduce((a, v) => a + v, 0) : 0;
+      return n >= PEER_MIN ? { ...q, pc: q.o.map((_, i) => Math.round(((d[i] || 0) * 100) / n)) } : q;
+    }),
+  );
+}
+async function countPeers(S, fan, res) {
+  for (const x of res) {
+    const a = x?.a;
+    if (!Number.isInteger(a) || a < 0 || a > 5) continue;
+    await kvUpdate(S, 'qs_' + fan + '_' + String(x.id), [], d => {
+      const r = [...d];
+      while (r.length <= a) r.push(0);
+      r[a]++;
+      return r;
+    });
+  }
+}
 
 // ---------- mavzu testi ----------
 // Bank ko'rinishi `bank` amalidagidek (withSrc(localize(q)) — javob c va izoh iz bilan). JH — 7 turli bank (Q); arena fani — A.Q:
@@ -510,7 +536,7 @@ export const PUBLIC_M6 = {
         cid,
         ts: t,
       });
-    return { ok: 1, fan, topic, ...(multi ? { topics: tps } : {}), tier: T.tier, qs: out, cap, left };
+    return { ok: 1, fan, topic, ...(multi ? { topics: tps } : {}), tier: T.tier, qs: await withPeers(S, fan, out), cap, left };
   },
   // Yakun: {fan, topic | topics[], res:[{id, a}]} → {xp, coin, pct, tp:{mavzu: foiz}, left}. Faqat oxirgi berilgan to'plam, bir marta; har savol o'z mavzusiga yoziladi.
   // 16.11: a — talaba javobi (variant indeksi, multi — massiv, num — son); to'g'riligini server javob kaliti (cs) bilan baholaydi, mijozning «ok» i hisobga olinmaydi
@@ -534,6 +560,7 @@ export const PUBLIC_M6 = {
       seen.add(id);
     }
     if (!(await takeOnce(S, k))) return fail('nosess');
+    await countPeers(S, s.fan, res);
     let left = -1;
     if (s.fr) {
       const used = await tqTake(S, dayTK(s.ts), s.cid);
