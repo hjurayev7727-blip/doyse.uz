@@ -1316,3 +1316,9 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .qz select.in{width:100%;margin-top:4px}
 #m6 .sxs>.btn,#m6 .apord>.btn{width:auto;flex:none;margin-left:auto}
 #m6 .apord>.btn{margin-left:0;min-width:44px}
+
+/* 28.11: chat ovozi */
+#m6 .chau{display:block;width:220px;max-width:100%;height:40px}
+#m6 .chf{flex-wrap:wrap}
+#m6 .chf textarea.in{flex:1 1 100%;order:-1;width:100%}
+#m6 .chf .chs{margin-left:auto}

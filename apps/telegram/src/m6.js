@@ -613,6 +613,7 @@ function vProfil(){const H=S.H;if(!H)return skel(4);const eb=NE.home?netE('home'
  if(PT==='set')h+=szList()+'<button type="button" class="btn wh" data-a="modesheet">O‘qish rejimi</button>';
  if(PT==='sert')h+=(W.m6yProfil?W.m6yProfil():'')+'<div class="cd"><div class="row"><b style="flex:1">Liga zinapoyasi</b>'+(rk.next?'<span class="sm">'+E(rk.next.name)+'gacha '+fmt(Math.max(0,rk.next.at-xp))+' XP</span>':'')+'</div><div class="stairs">'+LG.map((m,k)=>'<div class="stp'+(k===lgI?' me':'')+'">'+(k===lgI?'<span class="you">Siz</span>':'')+'<span class="medal'+(k<=lgI?'':' lk')+'" aria-hidden="true">'+ic('medal')+'</span><b>'+m[2]+'</b><i style="height:'+(26+k*26)+'px"></i></div>').join('')+'</div></div>';
  const st=S.st,BG=badges(st);
+ if(PT==='yutuq')h+='<button type="button" class="btn wh" data-a="wrapped">30 kunlik yakunim — story</button>';
  if(PT==='yutuq')h+='<div class="h2">Yutuqlar <small>'+(st?BG.filter(b=>b[2]).length+' / '+BG.length:'')+'</small></div>'+(st?'<div class="shelf">'+BG.map(b=>'<div class="bx'+(b[2]?'':' off')+'"><span aria-hidden="true">'+(MD6[b[0]]?'<img src="r17/n-'+MD6[b[0]]+'.webp" alt="" loading="lazy">':ic(b[0]))+'</span><small>'+b[1]+(b[2]?'':'<i class="vh"> — hali olinmagan</i>')+'</small></div>').join('')+'</div>':'<div class="skel" aria-hidden="true"></div>');
  const F=S.fr;if(PT==='dost')h+='<div class="h2">Do‘stlar <small>'+(F?F.length+' ta':'')+'</small></div><div class="cd" style="padding:4px 12px">'+(F?F.map(f=>'<div class="fr2"><span class="a2" aria-hidden="true">'+E(f.ini)+'</span><div class="tx"><b style="font-size:.9375rem">'+E(f.name)+(f.pair?' · juft':'')+'</b><span class="sm">'+(f.streak?ic('fire')+' '+f.streak+' kun · ':'seriya yo‘q · ')+fmt(f.xp)+' XP</span></div><button type="button" class="btn wh sm2 au" data-a="fduel" data-f="'+E(f.id||'')+'">'+ic('swords')+' Duel</button></div>').join('')+(F.length?'':'<div class="sm" style="padding:10px 2px">Hali do‘st yo‘q — juft seriya yoki duel orqali qo‘shiladi.</div>'):(NE.prof?netE('prof'):'<div class="sm" style="padding:10px 2px">Yuklanmoqda…</div>'))+'<button type="button" class="btn yl sm2" data-a="invite" style="margin:6px 0 8px">+ Do‘st qo‘shish</button></div>';
  const own=new Set([].concat(H.own||[],(S.T&&S.T.owned)||[])),inv=H.inv||{};
@@ -759,7 +760,7 @@ async function duLoop(g){if(!DU||g!==DUG)return;
  if(r.st==='cancel'){duDraw(bar+'<div class="emp">'+XDs('hechqisi',90)+'<b>Duel bekor qilingan</b></div><button type="button" class="btn wh" data-a="closeov">Yopish</button>');return duStop()}
  if(r.st==='wait'){if(DU.w!==1){DU.w=1;duDraw(bar+'<div class="emp">'+XDs('oylayapti',96)+'<b>Raqib kutilmoqda…</b><span class="sm">Havolani do‘stingizga yuboring. U kirishi bilan duel boshlanadi: 10 savol, har biriga '+(r.per||12)+' soniya.</span></div><button type="button" class="btn wh" data-a="ducancel">Bekor qilish</button>')}return nx(1500)}
  if(r.st==='end'){const w=r.res&&r.res.win,won=w===me,o=me==='a'?'b':'a';hap(won?'ok':'no');
-  duDraw(duBar(my,op)+'<div class="emp">'+XDs(won?'golib':w?'hechqisi':'togri',110)+'<b style="font-family:var(--f-d);font-size:1.5rem">'+(w?(won?'G‘alaba!':'Mag‘lubiyat'):'Durang')+'</b><b class="dres">'+(r.res?Number(r.res[me])+' : '+Number(r.res[o]):'')+'</b></div><button type="button" class="btn yl" data-a="duagain">Yana duel</button><button type="button" class="btn wh" data-a="closeov">Yopish</button>');
+  duDraw(duBar(my,op)+'<div class="emp">'+XDs(won?'golib':w?'hechqisi':'togri',110)+'<b style="font-family:var(--f-d);font-size:1.5rem">'+(w?(won?'G‘alaba!':'Mag‘lubiyat'):'Durang')+'</b><b class="dres">'+(r.res?Number(r.res[me])+' : '+Number(r.res[o]):'')+'</b>'+(r.elo?'<span class="sm">Duel reytingingiz: '+Number(r.elo)+'</span>':'')+'</div><button type="button" class="btn yl" data-a="duagain">Yana duel</button><button type="button" class="btn wh" data-a="closeov">Yopish</button>');
   return duStop()}
  const per=r.per||12,el=(r.now-r.t0)/1000,N=r.n||10;
  if(el<0){duDraw(bar+'<div class="emp"><b class="dct">'+Math.ceil(-el)+'</b><span class="sm">Duel boshlanmoqda</span></div>');DU.w=3;return nx(500)}
@@ -823,6 +824,7 @@ async function apCall(x,o){let k=await wtok();if(!k)return {err:'auth'};let r=aw
 function sxLazy(){const once=(k,f)=>{if(LZ[k])return;LZ[k]=1;f().then(e=>{if(e)NE[k]=1;else delete NE[k];if(S.mounted&&S.mode==='sert')render(1)},()=>{})};
  once('sxh',async()=>{const r=await call('sert.home',{},12000);if(bad(r))return 1;SX.home=r.ok?r:{err:ER(r)}});
  if(S.tab===0||S.tab===3)once('sxa',async()=>{const r=await apCall('home');SX.ap=r&&r.ok?r:{err:ER(r)||'x'}});
+ if(S.tab===1)once('sxct',async()=>{const r=await apCall('contests');SX.ct=r&&r.ok?r.list||[]:[]});
  if(S.tab===3)once('sxd',async()=>{const r=await apCall('dars.home');if(bad(r))return 1;SX.dh=r&&r.ok?r:{err:ER(r)||'x'}})}
 const sxWait=k=>NE[k]?netE(k):skel(2);
 /* 25.11 (sert-kreativ): «Milliy sertifikat» ekranlari «Yuridik fanlar» komponentlarida — hero yo‘li, rasmli kartalar, qonunlar xaritasi (rasmlar mavjud: muqova/, r17/, img/) */
@@ -858,7 +860,11 @@ function sxBosh0(){const P=SX.ap,ok=P&&!P.err,pl=ok&&P.plan,st=pl?(pl.steps||[])
 function sxSheet(id){const L=sxQ(),q=L.find(x=>x.id===id);if(!q)return;const n=sxN(q),off=n<5,p=sxP(q),d=off?' disabled':'';
  sheet('<div class="tpc" aria-hidden="true"><img src="muqova/'+SXC[q.bolim]+'.webp" alt=""></div><div class="shh"><span class="ic c'+(q.n%9)+'" style="background:var(--cc);color:var(--tc,var(--k-white));font-family:var(--f-d);font-weight:800;font-size:1.125rem" aria-hidden="true">'+q.n+'</span><div class="tx"><h3>'+E(q.nom)+'</h3><span class="sm">'+(off?'Savollar tayyorlanmoqda':n+' ta savol'+(q.best!=null?' · eng yaxshi '+q.best+'%':''))+'</span></div><button type="button" class="k-x" data-a="close" aria-label="Yopish">×</button></div><div class="bar"><i style="width:'+p+'%"></i></div>'+
  '<div class="tyc sx2"><button type="button" data-a="sxo" data-q="'+E(q.id)+'"'+d+'><span class="e" aria-hidden="true"><img src="img/ty-mix.webp" alt=""></span><b>O‘yin</b><small>10 savol · tezkor</small></button><button type="button" data-a="sxt" data-q="'+E(q.id)+'"'+d+'><span class="e" aria-hidden="true"><img src="img/ty-mc.webp" alt=""></span><b>Test</b><small>Vaqt bilan · tahlil</small></button></div>')}
-function sxMashq(){return roleSeg()+today({dk:1,at:'data-a="blits"',k:'A+ · 40 QONUN',t:'A+ blits',s:'Sertifikat savollari · tezkor',img:'img/ty-mix.webp',btn:'▶ O‘ynash'})+'<div class="h2">Sertifikat mashqlari</div><div class="y4grid">'+[['blits','n-q100','Blits'],['duel','n-duel','Duel'],['aqlli','n-detective','Aqlli mashq'],['diag','n-exam','Diagnostika']].map(x=>'<button type="button" class="y4t" data-a="'+x[0]+'"><img src="r17/'+x[1]+'.webp" alt="" loading="lazy"><b>'+x[2]+'</b></button>').join('')+'</div>'+(W.m6yYarat?'<div id="k-gen">'+W.m6yYarat()+'</div>':'')+(W.m6yMashq?W.m6yMashq():'')+sxMashq0()}
+function sxMashq(){return roleSeg()+today({dk:1,at:'data-a="blits"',k:'A+ · 40 QONUN',t:'A+ blits',s:'Sertifikat savollari · tezkor',img:'img/ty-mix.webp',btn:'▶ O‘ynash'})+'<div class="h2">Sertifikat mashqlari</div><div class="y4grid">'+[['blits','n-q100','Blits'],['duel','n-duel','Duel'],['aqlli','n-detective','Aqlli mashq'],['diag','n-exam','Diagnostika']].map(x=>'<button type="button" class="y4t" data-a="'+x[0]+'"><img src="r17/'+x[1]+'.webp" alt="" loading="lazy"><b>'+x[2]+'</b></button>').join('')+'</div>'+sxContests()+(W.m6yYarat?'<div id="k-gen">'+W.m6yYarat()+'</div>':'')+(W.m6yMashq?W.m6yMashq():'')+sxMashq0()}
+function sxContests(){const C=SX.ct;if(!C||!C.length)return '';const now=Date.now();
+ const L=C.filter(c=>Date.parse(c.ends_at)>now-7*864e5).slice(0,5);if(!L.length)return '';
+ return '<div class="h2">A+ musobaqalar</div><div class="n-grp">'+L.map(c=>{const live=Date.parse(c.starts_at)<=now&&Date.parse(c.ends_at)>now,soon=Date.parse(c.starts_at)>now,done=c.my&&!live;
+  return '<button type="button" class="n-cell"'+(live?' data-a="apct" data-id="'+(+c.id)+'"':' disabled')+'><span class="si ln">🏆</span><span class="tx"><b>'+E(c.title||'Musobaqa')+'</b><small>'+(live?'Hozir ochiq':soon?'Boshlanadi: '+new Date(c.starts_at).toLocaleDateString('ru-RU'):done&&c.my.rank?c.my.rank+'-o‘rin':'Tugagan')+(c.is_premium?' · Premium':'')+'</small></span>'+(live?'<span class="chev">›</span>':'')+'</button>'}).join('')+'</div>'}
 function sxMashq0(){const H=SX.home;if(!H)return sxWait('sxh');
  if(H.err)return '<div class="emp">'+XDs('oylayapti',110)+'<b>Ma’lumot yuklanmadi</b><span class="sm">'+errT(H)+'</span><button type="button" class="btn wh sm2" data-a="retry" data-k="sxh">Qayta urinish</button></div>';
  let h='';const T=SX.run,L=sxQ(),C2=2*Math.PI*40,X=[50,79,50,21];
@@ -902,7 +908,7 @@ let AT=null;
 async function apGo(id){const r=await apCall('dars.start',{id});if(!r||!r.ok||!r.id)return toast(apErr(r));closeSheet();return apOpen(r.id)}
 async function apOpen(id){const r=await apCall('attempt',{id});if(!r||!r.ok)return toast(apErr(r));
  const at=r.attempt,by={},ans={};(r.questions||[]).forEach(q=>{by[q.id]=q});(r.answers||[]).forEach(a=>{ans[a.question_id]={v:a.response,done:1}});
- const list=(at.plan&&at.plan.length?at.plan.map(p=>p.q):at.question_ids||[]).map(i=>by[i]).filter(Boolean),mock=at.mode==='mock';
+ const list=(at.plan&&at.plan.length?at.plan.map(p=>p.q):at.question_ids||[]).map(i=>by[i]).filter(Boolean),mock=at.mode==='mock'||at.mode==='contest';
  const first=list.findIndex(q=>!ans[q.id]);
  clearInterval(AT&&AT.tm);AT={at,list,ans,mock,i:first<0?0:first};
  if(at.finished_at)return apResult();
@@ -919,13 +925,13 @@ function apBody(q,v,lock){const p=q.payload||{},d=lock?' disabled':'';v=v||{};
  return '<label class="sm" for="k-apin">Javob</label><input class="in" id="k-apin" data-apin maxlength="300" autocomplete="off" value="'+E(v.text||'')+'"'+d+'>'}
 function apShow(q,a){const p=q.payload||{};if(!a)return '';if(a.index!=null)return (p.options||[])[a.index];if(a.indexes)return a.indexes.map(i=>p.options[i]).join('; ');
  if(a.map)return p.left.map((l,i)=>l+' → '+(p.right[a.map[i]]||'')).join('; ');if(a.order)return a.order.map(i=>p.items[i]).join(' → ');return a.show||a.text||''}
-function apDraw(){const T=AT,q=T.list[T.i],A_=T.ans[q.id]||{},f=A_.fb,last=T.i===T.list.length-1,lock=!T.mock&&!!A_.done;
+function apDraw(){const T=AT,q=T.list[T.i];if(T.at.mode==='contest'){T.seen=T.seen||{};if(!T.seen[q.id]){T.seen[q.id]=1;apCall('contest.seen',{attempt:T.at.id,q:q.id})}}const A_=T.ans[q.id]||{},f=A_.fb,last=T.i===T.list.length-1,lock=!T.mock&&!!A_.done;
  const nav=T.mock?'<div class="two"><button type="button" class="btn wh" data-a="apnav" data-d="-1"'+(T.i?'':' disabled')+'>‹ Oldingi</button>'+(last?'<button type="button" class="btn yl" data-a="apfin">Yakunlash</button>':'<button type="button" class="btn yl" data-a="apnav" data-d="1">Keyingi ›</button>')+'</div>'
   :lock?'<button type="button" class="btn yl" data-a="'+(last?'apfin2':'apnav')+'" data-d="1">'+(last?'Natijani ko‘rish':'Keyingi ›')+'</button>':'<button type="button" class="btn yl" data-a="apsend">Javobni yuborish</button>';
- over(T.mock?'Sinov imtihoni':'Topshiriq','<div class="qz"><div class="row sxtm">'+(T.at.deadline_at?'<b id="k-aptm" role="timer">'+mmss(apLeft())+'</b>':'')+'<span class="sm">'+(T.i+1)+' / '+T.list.length+'</span></div><div class="paper sxtq">'+(q.context?'<div class="sm apctx">'+E(q.context)+'</div>':'')+'<div class="qt">'+E(q.stem||'')+'</div>'+apBody(q,A_.v,lock)+'</div>'+
+ over(T.at.mode==='contest'?'Musobaqa':T.mock?'Sinov imtihoni':'Topshiriq','<div class="qz"><div class="row sxtm">'+(T.at.deadline_at?'<b id="k-aptm" role="timer">'+mmss(apLeft())+'</b>':'')+'<span class="sm">'+(T.i+1)+' / '+T.list.length+'</span></div><div class="paper sxtq">'+(q.context?'<div class="sm apctx">'+E(q.context)+'</div>':'')+'<div class="qt">'+E(q.stem||'')+'</div>'+apBody(q,A_.v,lock)+'</div>'+
   (f?'<div class="ex'+(f.correct?' ok':'')+'"><b>'+(f.correct?'To‘g‘ri!':'Noto‘g‘ri. To‘g‘ri javob: '+E(apShow(q,f.answer)))+'</b>'+(f.explanation?'<div>'+E(f.explanation)+'</div>':'')+'</div>':'')+nav+'</div>','apt')}
 // javobni holatga yozish; sinov imtihonida darrov serverga saqlanadi
-function apSet(v){const q=AT.list[AT.i];AT.ans[q.id]={v};if(AT.mock&&v)apCall('mock.save',{attempt:AT.at.id,q:q.id,response:v}).then(r=>{if(!r||!r.ok)toast(r&&r.reason?apErr(r):'Javob saqlanmadi — qayta tanlang')})}
+function apSet(v){const q=AT.list[AT.i];AT.ans[q.id]={v};if(AT.mock&&v)apCall(AT.at.mode==='contest'?'contest.save':'mock.save',{attempt:AT.at.id,q:q.id,response:v}).then(r=>{if(!r||!r.ok)toast(r&&r.reason?apErr(r):'Javob saqlanmadi — qayta tanlang')})}
 async function apSend(){const T=AT,q=T.list[T.i];let v=(T.ans[q.id]||{}).v;
  if(q.type==='ordering'&&!v)v={order:q.payload.items.map((_,i)=>i)};
  if(!v||(v.indexes&&!v.indexes.length)||(v.map&&v.map.includes(-1))||v.text==='')return toast('Avval javobni tanlang');
@@ -933,8 +939,9 @@ async function apSend(){const T=AT,q=T.list[T.i];let v=(T.ans[q.id]||{}).v;
  if(!r||!r.ok){if(r&&r.reason==='duplicate'){T.ans[q.id]={v,done:1};return apDraw()}return toast(apErr(r))}
  T.ans[q.id]={v,done:1,fb:r};hap(r.correct?'ok':'no');apDraw()}
 async function apFinish(){const T=AT;if(!T||T.sending)return;T.sending=1;clearInterval(T.tm);closeSheet();
- const r=await apCall(T.mock?'mock.finish':'finish',{attempt:T.at.id});
+ const ct=T.at.mode==='contest',r=await apCall(ct?'contest.finish':T.mock?'mock.finish':'finish',{attempt:T.at.id});
  if(!r||r.ok===false||ER(r)){T.sending=0;return toast(apErr(r))}
+ if(ct){closeOver('apt');AT=null;delete LZ.sxct;render(1);return toast('Javoblar qabul qilindi — natija musobaqa tugagach')}
  const a=await apCall('attempt',{id:T.at.id});if(a&&a.ok)T.at=a.attempt;apResult()}
 function apResult(){const T=AT,at=T.at,n=T.list.length;closeOver('apt',1);
  over('Natija','<div class="qz"><div class="cd sxsc">'+XDs('golib',90)+'<b class="dres">'+(T.mock?Math.round(at.scaled_score||0)+' / 75':(at.correct_count||0)+' / '+n)+'</b><span class="sm">'+(T.mock?(at.grade?'Daraja: '+E(at.grade)+' · ':'')+(at.correct_count||0)+' ta to‘g‘ri':'to‘g‘ri javob')+'</span></div><button type="button" class="btn yl" data-a="close">Darsga qaytish</button></div>','apt');
@@ -972,7 +979,7 @@ function sxPayForm(J,renew){
  h+='</div>';
  const M=J.payme&&SXJ.m!=='card'?'payme':'card',chip=(m,t)=>'<button type="button" class="chip" data-a="sxjm" data-m="'+m+'" aria-pressed="'+(M===m)+'">'+t+'</button>';
  if(J.payme&&J.card)h+='<div class="sxjg">'+chip('payme','Payme')+chip('card','Karta orqali')+'</div>';
- if(J.payme&&M==='payme')h+='<div class="cd sxj"><b>Payme orqali</b><span class="sm">Karta bilan onlayn — tasdiq avtomatik, chek kerak emas.</span><button type="button" class="btn yl" data-a="sxjpay">Payme · '+(o?som(o.price_uzs):'')+'</button></div>';
+ if(J.payme&&M==='payme')h+='<div class="cd sxj"><b>Payme orqali</b><span class="sm">Karta bilan onlayn — tasdiq avtomatik, chek kerak emas.</span><button type="button" class="btn yl" data-a="sxjpay">Payme · '+(o?som(o.price_uzs):'')+'</button><button type="button" class="btn wh sm2" data-a="sxpar">Ota-onaga yuborish</button></div>';
  if(J.card&&M==='card')h+='<div class="cd sxj"><b>Karta orqali (chek bilan)</b><span class="sm">'+(o?som(o.price_uzs)+' ni':'To‘lovni')+' kartaga o‘tkazing va chek rasmini yuklang.'+(J.card.note?' '+E(J.card.note):'')+'</span>'+
   '<button type="button" class="cd row sxcard" data-a="sxjcopy" data-n="'+E(J.card.number)+'"><div class="tx"><b>'+E(J.card.number)+'</b><span class="sm">'+E(J.card.holder||'')+' · nusxalash</span></div></button>'+
   '<label class="sxup'+(SXJ.img?' on':'')+'"><input type="file" accept="image/*" id="k-sxjf" hidden>'+(SXJ.img?'<img src="'+SXJ.img+'" alt="Tanlangan chek"><span class="sm">Chek tanlandi · almashtirish</span>':'<b>📎 Chek rasmini tanlang</b><span class="sm">JPG, PNG · skrinshot ham bo‘ladi</span>')+'</label>'+
@@ -984,7 +991,8 @@ function sxImg(f){if(!f)return;if(!/^image\//.test(f.type))return toast('Faqat r
  const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,1600/Math.max(im.width,im.height)),c=D.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);
   const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);let q=.85,d=c.toDataURL('image/jpeg',q);while(d.length>19e5&&q>.4){q-=.15;d=c.toDataURL('image/jpeg',q)}
   if(d.length>19e5)return toast('Rasm juda katta');SXJ.img=d;render(1)};im.onerror=()=>toast('Rasmni o‘qib bo‘lmadi');im.src=fr.result};fr.readAsDataURL(f)}
-async function sxJPay(){const r=await apCall('dars.payme',{group:SXJ.g,option:SXJ.o});
+const sxPayUrl=()=>apCall('dars.payme',{group:SXJ.g,option:SXJ.o});
+async function sxJPay(){const r=await sxPayUrl();
  if(r&&r.url){SX.pw=1;openL(r.url);toast('To‘lov oynasi ochildi — to‘lagach shu yerga qayting');return}
  toast(r&&r.err?sxErr(r):'Payme hozir ishlamayapti — karta orqali to‘lang')}
 async function sxJSend(el){const n=SXJ.n!=null?SXJ.n.trim():String((SX.dh&&SX.dh.join&&SX.dh.join.name)||'').trim(),ph=R.querySelector('#k-sxjp');
@@ -1158,7 +1166,12 @@ Object.assign(A,{   // 25.11: rejim almashtirgich va «Milliy sertifikat» amall
  sxjpay:e=>busy(e,sxJPay),sxjm:e=>{SXJ.m=e.dataset.m;render(1)},sxjopen:()=>{SXJ.form=1;render()},sxjback:()=>{SXJ.form=0;render()},sxjsend:e=>busy(e,()=>sxJSend(e)),
  sxjcopy:e=>{const n=e.dataset.n.replace(/\s/g,'');(navigator.clipboard?navigator.clipboard.writeText(n):Promise.reject()).then(()=>toast('Karta raqami nusxalandi'),()=>toast(e.dataset.n))},
  sxap:e=>{const pl=SX.ap&&!SX.ap.err&&SX.ap.plan,nx=pl&&(pl.steps||[]).find(x=>!x.done),L=sxQ(),t=nx?String(nx.title||'').trim().toLowerCase():'',q=(t&&L.find(x=>String(x.nom).trim().toLowerCase()===t))||L[sxCur(L)];
- if(!q){S.tab=1;render();SCR.scrollTop=0;return}return sxN(q)<5?toast('Bu qonun savollari tayyorlanmoqda'):busy(e,()=>sxStart({qonun:q.id}))}, apmat:e=>busy(e,()=>apMat(+e.dataset.id)),apfile:e=>openL(e.dataset.u),aplive:()=>openL('https://t.me/aplushuquq_bot?startapp=dars'),apgo:e=>busy(e,()=>apGo(+e.dataset.id)),
+ if(!q){S.tab=1;render();SCR.scrollTop=0;return}return sxN(q)<5?toast('Bu qonun savollari tayyorlanmoqda'):busy(e,()=>sxStart({qonun:q.id}))}, y9dl:e=>{closeOver();return duelJoin(e.dataset.id)},
+ apct:e=>busy(e,async()=>{const r=await apCall('contest.start',{id:+e.dataset.id});if(!r||!r.ok||!r.id)return toast(r&&r.reason==='premium'?'Bu musobaqa — A+ Premium’da':apErr(r));return apOpen(r.id)}),
+ wrapped:e=>busy(e,async()=>{const r=await call('y8.prog',{},12000);if(!r||!r.ok)return toast(errT(r));if(!r.n)return toast('Hali javob yo‘q — bir test ishlang');
+  return tgStory({k:'natija',kicker:'30 kunlik yakunim',big:r.n,sub:'savol · '+Math.round(r.right*100/r.n)+'% to‘g‘ri'},'DOYSE’da 30 kunda '+r.n+' ta savol ishladim')}),
+ sxpar:e=>busy(e,async()=>{const r=await sxPayUrl();if(!r||!r.url)return toast(sxErr(r));openL('https://t.me/share/url?url='+encodeURIComponent(r.url)+'&text='+encodeURIComponent('A+ guruhi uchun to‘lov havolasi (Payme)'))}),
+ apmat:e=>busy(e,()=>apMat(+e.dataset.id)),apfile:e=>openL(e.dataset.u),aplive:()=>openL('https://t.me/aplushuquq_bot?startapp=dars'),apgo:e=>busy(e,()=>apGo(+e.dataset.id)),
  apo:e=>{if(!AT)return;const q=AT.list[AT.i],j=+e.dataset.j;let v;if(q.type==='multi'){const L=((AT.ans[q.id]||{}).v||{}).indexes||[];v={indexes:L.includes(j)?L.filter(x=>x!==j):[...L,j].sort((a,b)=>a-b)}}else v={index:j};apSet(v);
   R.querySelectorAll('#k-apt .op').forEach(o=>{const on=v.indexes?v.indexes.includes(+o.dataset.j):+o.dataset.j===j;o.classList.toggle('on',on);o.setAttribute('aria-pressed',String(on))})},
  apmv:e=>{if(!AT)return;const q=AT.list[AT.i],o=[...(((AT.ans[q.id]||{}).v||{}).order||q.payload.items.map((_,i)=>i))],i=+e.dataset.i,k=i+ +e.dataset.d;if(k<0||k>=o.length)return;[o[i],o[k]]=[o[k],o[i]];apSet({order:o});apDraw()},

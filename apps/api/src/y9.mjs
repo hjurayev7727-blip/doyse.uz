@@ -57,6 +57,23 @@ async function chatImg(S, w, data) {
   await R2.put('story/' + id + '.jpg', u8, { httpMetadata: { contentType: 'image/jpeg' } });
   return '/api/story/' + id + '.jpg';
 }
+// ovozli xabar (≤ ~30 s): faqat shaxsiy chat, kuniga 20 ta; imzo tekshiriladi, R2 «story/» da taxmin qilib bo'lmas nom bilan
+export function audioKind(u8) {
+  const h = (n, a) => a.every((v, i) => u8[n + i] === v);
+  if (h(0, [0x1a, 0x45, 0xdf, 0xa3])) return 'webm';
+  if (h(4, [0x66, 0x74, 0x79, 0x70])) return 'mp4';
+  if (h(0, [0x4f, 0x67, 0x67, 0x53])) return 'ogg';
+  return '';
+}
+async function chatAudio(S, w, data) {
+  const R2 = S.env?.VID,
+    u8 = data.length < 700000 ? b64(data) : null,
+    k = u8 ? audioKind(u8) : '';
+  if (!R2 || !k || !(await rl(S, 'y9aud:' + w.uid, 20, 86400))) return '';
+  const id = rnd(20, 'abcdefghijkmnpqrstuvwxyz23456789') + '.' + k;
+  await R2.put('story/' + id, u8, { httpMetadata: { contentType: 'audio/' + k } });
+  return '/api/voice/' + id;
+}
 const balOf = async (S, w) => coinBal(S, w.pk);
 // poygaga avtomatik qo'shiladi (do'kon/poyga ochilganda): boshlang'ich «topilgan» qiymati yoziladi
 async function raceJoin(S, w) {
@@ -160,7 +177,8 @@ async function roomKey(S, w, room) {
 export const RX = ['👏', '🔥', '❤️', '😂', '👍'];
 export const STICKERS = ['salom', 'yozadi', 'olov', 'zor'];
 // xabar matni yo'q bo'lsa — ro'yxat va bildirishnomada ko'rsatiladigan yozuv
-const brief = m => (m.img ? '📷 Rasm' : m.stk ? 'Stiker' : m.t);
+const brief = m =>
+  m.img ? '📷 Rasm' : m.aud ? '🎤 Ovozli xabar' : m.duel ? '⚔️ Duel chaqiruvi' : m.stk ? 'Stiker' : m.t;
 const visible = L => L.filter(m => m.r.length < CHAT_HIDE);
 // signal xonasi nomi: kalitning o'zi (DM da pk lar bor) tashqariga chiqmaydi
 export const chatTicket = async key => (await sha('chws|' + key)).slice(0, 24);
@@ -183,6 +201,8 @@ async function chatView(S, w, key = 'y9chat') {
         t: m.t,
         ...(m.img ? { img: m.img } : {}),
         ...(m.stk ? { stk: m.stk } : {}),
+        ...(m.aud ? { aud: m.aud } : {}),
+        ...(m.duel ? { duel: m.duel } : {}),
         ts: m.ts,
         me: m.u === w.uid ? 1 : 0,
         ...(m.lk ? { lk: m.lk } : {}),
@@ -552,9 +572,12 @@ export const PUBLIC_Y9 = {
     if (!w?.tg) return { err: 'auth' };
     if (((await S.get('y9ban')) || {})[w.uid]) return fail('ban');
     const stk = STICKERS.includes(b.stk) ? b.stk : '',
-      pic = b.img ? String(b.img) : '';
-    const t = stk || pic ? '' : str(b.t, 300).trim();
-    if (!stk && !pic && t.length < 1) return fail('short');
+      pic = b.img ? String(b.img) : '',
+      voice = b.aud ? String(b.aud) : '',
+      duel = /^D[A-Za-z0-9]{4,15}$/.test(String(b.duel || '')) ? String(b.duel) : '';
+    const media = stk || pic || voice || duel,
+      t = media ? '' : str(b.t, 300).trim();
+    if (!media && t.length < 1) return fail('short');
     const key = await roomKey(S, w, b.room),
       at = key ? mentions((await S.get(key)) || [], t) : { tags: [], uids: [] };
     const bad = chatBad(at.tags.reduce((s, x) => s.split(x).join(' '), t));
@@ -562,7 +585,13 @@ export const PUBLIC_Y9 = {
     const lk = (await looks(S, [w.pk])).get(w.pk); // 28.11: xabar egasining bezagi (yozilgan paytdagi)
     if (!key) return fail('room');
     // egasi 28.11 (13-savol): rasm faqat o'zaro do'stlar o'rtasida (shaxsiy chat)
-    if (pic && !key.startsWith('y9dm_')) return fail('room');
+    if ((pic || voice || duel) && !key.startsWith('y9dm_')) return fail('room');
+    // duel kartasini faqat chaqiruvni o'zi yaratgan odam yuboradi
+    if (
+      duel &&
+      !(await S.db.prepare("SELECT 1 FROM duel WHERE id = ? AND a = ? AND st = 'wait'").bind(duel, w.pk).first())
+    )
+      return fail('bad');
     // 28.11: suhbat uchun — 10 s da 5 ta, kuniga 300 ta (oldin 1 ta / 30 ta edi)
     if (!(await rl(S, 'y9say:' + w.uid, 5, 10)) || !(await rl(S, 'y9sayd:' + w.uid, 300, 86400))) return fail('slow');
     const rp = String(b.rp || '').slice(0, 16);
@@ -572,6 +601,8 @@ export const PUBLIC_Y9 = {
       img = await chatImg(S, w, pic);
       if (!img) return fail('bad');
     }
+    const aud = voice ? await chatAudio(S, w, voice) : '';
+    if (voice && !aud) return fail('bad');
     await kvUpdate(S, key, [], L =>
       [
         ...L,
@@ -584,6 +615,8 @@ export const PUBLIC_Y9 = {
           r: [],
           ...(img ? { img } : {}),
           ...(stk ? { stk } : {}),
+          ...(aud ? { aud } : {}),
+          ...(duel ? { duel } : {}),
           ...(lk ? { lk } : {}),
           ...(L.some(m => m.id === rp) ? { rp } : {}),
         },
@@ -603,7 +636,7 @@ export const PUBLIC_Y9 = {
             .find(p => p !== String(w.pk)),
         ),
         key,
-        brief({ t, img, stk }),
+        brief({ t, img, stk, aud, duel }),
       );
     else
       for (const u of at.uids.filter(u => u !== w.uid && /^\d+$/.test(u)).slice(0, 3))

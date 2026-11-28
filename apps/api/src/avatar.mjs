@@ -81,6 +81,31 @@ export async function cardGet(env, path) {
   });
 }
 
+// GET /api/voice/<id>.<tur> — chatdagi ovozli xabar
+const VOICE = /^[a-z0-9]{20}\.(webm|mp4|ogg)$/;
+export async function voiceGet(env, path, range) {
+  const m = VOICE.exec(path),
+    o = env.VID && m ? await env.VID.get('story/' + path) : null;
+  if (!o) return new Response('nf', { status: 404 });
+  const head = {
+    'Content-Type': 'audio/' + m[1],
+    'Accept-Ranges': 'bytes',
+    'Cache-Control': 'private, max-age=86400',
+    'X-Content-Type-Options': 'nosniff',
+  };
+  // iOS pleyeri Range so'raydi (fayl kichik — butunlay o'qib kesamiz)
+  const buf = await new Response(o.body).arrayBuffer(),
+    r = /^bytes=(\d+)-(\d*)$/.exec(range || '');
+  if (!r) return new Response(buf, { headers: head });
+  const a = Number(r[1]),
+    z = Math.min(r[2] ? Number(r[2]) : buf.byteLength - 1, buf.byteLength - 1);
+  if (a > z) return new Response(null, { status: 416, headers: { 'Content-Range': 'bytes */' + buf.byteLength } });
+  return new Response(buf.slice(a, z + 1), {
+    status: 206,
+    headers: { ...head, 'Content-Range': `bytes ${a}-${z}/${buf.byteLength}` },
+  });
+}
+
 // GET /api/av/<id>.<tur>
 export async function avGet(env, path) {
   const m = PATH.exec(path);

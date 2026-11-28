@@ -56,6 +56,8 @@
         steps: [{ key: 'read', title: 'Materialni o‘qish', sub: '15 bet', state: 'done' }, { key: 'test', title: 'Test', sub: '20 savol', state: 'open', assignmentId: 11 }, { key: 'live', title: 'Jonli quiz', sub: '20:00 da', state: '' }] } },
       'dars.join': b.data && b.group ? { ok: true, message: 'So‘rov va chek qabul qilindi! To‘lov tasdiqlangach guruhga avtomatik qo‘shilasiz — botda xabar keladi.' } : { ok: false, message: 'Chek rasmini yuklang' },
       'dars.payme': { url: null },
+      contests: { ok: 1, list: [{ id: 3, title: 'Haftalik musobaqa', starts_at: new Date(Date.now() - 36e5).toISOString(), ends_at: new Date(Date.now() + 36e5).toISOString(), is_premium: false, my: null }] },
+      'contest.start': { ok: true, id: '00000000-0000-0000-0000-000000000001' }, 'contest.save': { ok: true }, 'contest.seen': { ok: true }, 'contest.finish': { ok: true },
       'dars.read': { ok: 1 }, 'dars.material': { ok: 1, id: 4, label: '23-noyabr', topic: 'Davlat', files: [], key_numbers: [] },
       'dars.start': { ok: true, id: '00000000-0000-0000-0000-000000000001' },
       attempt: { ok: 1, attempt: { id: '00000000-0000-0000-0000-000000000001', mode: 'practice', question_ids: [1, 2, 3, 4], finished_at: null, correct_count: 3 }, answers: [],
@@ -63,6 +65,9 @@
       answer: { ok: true, correct: true, explanation: 'Izoh.' }, finish: { ok: true },
     })[b.x] || { err: 'x' },
   });
+  R['y9.rooms'] = { ok: 1, rooms: [{ room: 'f:abc', title: 'Aziz', unread: 0 }] };
+  R['y9.chat'] = R['y9.say'] = { ok: 1, list: [{ id: 'a', n: 'Aziz', t: '', duel: 'Dabcdefg', ts: Date.now(), me: 0 }, { id: 'b', n: 'Men', t: '', aud: '/api/voice/' + 'a'.repeat(20) + '.mp4', ts: Date.now(), me: 1 }] };
+  R['y8.prog'] = { ok: 1, n: 240, right: 180 };
   window.__MOCKR = R; // 25.11: xona-sim.js jonli seminar javoblarini shu yerga qo'shadi
   const T0 = Date.now();
   const real = window.fetch;

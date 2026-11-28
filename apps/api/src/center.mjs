@@ -812,6 +812,7 @@ export const PUBLIC_HUB = {
         await duelEnd(S, d, ap, bp, out);
     }
     if (d.st === 'end') out.res = duelRes(d, ap, bp);
+    if (out.st === 'end') out.elo = await eloOf(S, w.pk);
     return out;
   },
   async 'duel.ans'(S, b) {
@@ -930,6 +931,18 @@ function duelRes(d, ap, bp) {
   const win = sa > sb ? 'a' : sb > sa ? 'b' : t(ap) < t(bp) ? 'a' : t(bp) < t(ap) ? 'b' : null;
   return { a: sa, b: sb, win };
 }
+// duel reytingi (Elo): boshlang'ich 1000, K=24
+export function elo(ra, rb, win) {
+  const e = 1 / (1 + 10 ** ((rb - ra) / 400)),
+    d = Math.round(24 * ((win === 'a' ? 1 : win === 'b' ? 0 : 0.5) - e));
+  return [ra + d, rb - d];
+}
+const eloOf = async (S, pk) => Number(await S.get('elo_' + pk)) || 1000;
+async function eloUpdate(S, a, b, win) {
+  const [ra, rb] = elo(await eloOf(S, a), await eloOf(S, b), win);
+  await S.set('elo_' + a, ra);
+  await S.set('elo_' + b, rb);
+}
 async function duelEnd(S, d, ap, bp, out) {
   const r = await S.db.prepare("UPDATE duel SET st = 'end' WHERE id = ? AND st = 'run'").bind(d.id).run();
   out.st = 'end';
@@ -938,6 +951,7 @@ async function duelEnd(S, d, ap, bp, out) {
   await addAct(S, d.a, ap.length, out.res.a);
   if (d.b) await addAct(S, d.b, bp.length, out.res.b);
   const wpk = out.res.win === 'a' ? d.a : out.res.win === 'b' ? d.b : null;
+  if (d.b) await eloUpdate(S, d.a, d.b, out.res.win);
   const stake = Number(await S.get('dsk_' + d.id)) || 0;
   if (stake && d.b) {
     if (wpk) {

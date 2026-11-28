@@ -169,7 +169,7 @@ A.y9send=e=>busy(e,async()=>{const r=await call('y9.gift',{code:v('y9gc'),n:+v('
    matn y9.chat orqali. WS ulanmasa — 5 s so'rov. Qayta chizishda surish joyi saqlanadi (pastda tursa — pastga). */
 const RXS=['👏','🔥','❤️','😂','👍'];
 const STK={salom:'img/dz-salom.webp',yozadi:'img/dz-yozadi.webp',olov:'r17/n-streak7.webp',zor:'r17/n-top3.webp'};
-const body=m=>m.stk&&STK[m.stk]?'<img class="chst" src="'+STK[m.stk]+'" alt="Stiker">':/^\/api\/story\/[a-z0-9]{20}\.jpg$/.test(m.img||'')?'<img class="chim" src="'+m.img+'" alt="Rasm" loading="lazy">':'<span class="cht" data-nl>'+E(m.t)+'</span>';
+const body=m=>/^\/api\/voice\/[a-z0-9]{20}\.(webm|mp4|ogg)$/.test(m.aud||'')?'<audio class="chau" controls preload="none" src="'+m.aud+'"></audio>':/^D[A-Za-z0-9]{4,15}$/.test(m.duel||'')?'<span class="cht">⚔️ Duel chaqiruvi · 10 savol</span>':m.stk&&STK[m.stk]?'<img class="chst" src="'+STK[m.stk]+'" alt="Stiker">':/^\/api\/story\/[a-z0-9]{20}\.jpg$/.test(m.img||'')?'<img class="chim" src="'+m.img+'" alt="Rasm" loading="lazy">':'<span class="cht" data-nl>'+E(m.t)+'</span>';
 let CR='',CL=[],RP=null,SEL='',WS=null,ct=0,tyT=0,tyS=0,RM=null,rmT=0;
 const seen=()=>{try{return JSON.parse(localStorage.getItem('dy_chseen'))||{}}catch(e){return {}}};
 const markSeen=()=>{const o=seen();o[CR||'all']=Date.now();try{localStorage.setItem('dy_chseen',JSON.stringify(o))}catch(e){}const x=RM&&RM.find(v=>v.room===CR);if(x)x.unread=0;badge()};
@@ -177,9 +177,10 @@ const hm=t=>{if(!t)return '';const d=new Date(t),z=n=>(n<10?'0':'')+n;return z(d
 const dayK=t=>{const d=new Date(t);return d.getDate()+'.'+(d.getMonth()+1)};
 const ini1=n=>E(String(n||'?').trim().charAt(0).toUpperCase());
 function bubble(m,k){const day=m.ts&&(!k||dayK(CL[k-1].ts)!==dayK(m.ts))?'<div class="chd">'+(dayK(m.ts)===dayK(Date.now())?'Bugun':dayK(m.ts))+'</div>':'';
+ const dl=!m.me&&/^D[A-Za-z0-9]{4,15}$/.test(m.duel||'')?'<button type="button" class="btn yl sm2" data-a="y9dl" data-id="'+m.duel+'">Qabul qilish</button>':'';
  return day+'<div class="chm'+(m.me?' me':'')+'">'+(m.me?'':'<span class="cha" aria-hidden="true">'+ini1(m.n)+'</span>')+
-  '<div class="chw"><button type="button" class="chb" data-a="y9msg" data-id="'+E(m.id)+'">'+(m.me?'':'<b class="chn">'+(W.m6lk?W.m6lk.n(E(m.n),m.lk):E(m.n))+'</b>')+
-  (m.q?'<span class="chq"><b>'+E(m.q.n)+'</b>'+E(m.q.t)+'</span>':'')+body(m)+'<i class="chtm">'+hm(m.ts)+'</i></button>'+
+  '<div class="chw"><div class="chb" role="button" tabindex="0" data-a="y9msg" data-id="'+E(m.id)+'">'+(m.me?'':'<b class="chn">'+(W.m6lk?W.m6lk.n(E(m.n),m.lk):E(m.n))+'</b>')+
+  (m.q?'<span class="chq"><b>'+E(m.q.n)+'</b>'+E(m.q.t)+'</span>':'')+body(m)+'<i class="chtm">'+hm(m.ts)+'</i></div>'+dl+
   (m.rx?'<div class="chrx">'+m.rx.map(r=>'<button type="button" class="'+(r[2]?'on':'')+'" data-a="y9rx" data-id="'+E(m.id)+'" data-e="'+r[0]+'">'+r[0]+' '+(+r[1]||0)+'</button>').join('')+'</div>':'')+
   (SEL===m.id?'<div class="chact">'+RXS.map(e=>'<button type="button" data-a="y9rx" data-id="'+E(m.id)+'" data-e="'+e+'" aria-label="'+e+'">'+e+'</button>').join('')+'<button type="button" class="tx" data-a="y9reply" data-id="'+E(m.id)+'">Javob</button>'+(CP?'<button type="button" class="tx" data-a="y9pin" data-id="'+E(m.id)+'">Pin</button>':'')+(m.me?'':'<button type="button" class="tx" data-a="y9at" data-id="'+E(m.id)+'" aria-label="Eslatish">@</button><button type="button" class="tx" data-a="y9rep" data-id="'+E(m.id)+'">Shikoyat</button>')+'</div>':'')+'</div></div>'}
 function paint(stick){const o=q$('#y9cl');if(!o)return;const near=o.scrollHeight-o.scrollTop-o.clientHeight<80,top=o.scrollTop;
@@ -196,7 +197,8 @@ function wsOpen(t){if(!t||WS||typeof WebSocket!=='function'||!q$('#y9cl'))return
 A.y9chat=e=>{const d=(e&&e.dataset)||{};chatStop();CR=d.room||'';CL=[];RP=null;SEL='';
  open(E(d.t||'Umumiy chat'),'<div class="chat"><div class="chon" id="y9on" hidden></div><div class="chpin" id="y9pin" hidden></div><div class="chl" id="y9cl" aria-live="polite"><div class="skel" aria-hidden="true"></div></div><div class="chty" id="y9ty" hidden>yozmoqda…</div><div class="chrp" id="y9rpb" hidden></div>'+
   '<div class="chsp" id="y9stk" hidden>'+Object.keys(STK).map(k=>'<button type="button" data-a="y9st" data-k="'+k+'" aria-label="Stiker"><img src="'+STK[k]+'" alt=""></button>').join('')+'</div>'+
-  '<div class="chf">'+(CR.startsWith('f:')?'<label class="chic" aria-label="Rasm yuborish">📎<input type="file" accept="image/*" id="y9img" hidden></label>':'')+'<button type="button" class="chic" data-a="y9stt" aria-label="Stikerlar">🙂</button><textarea class="in" id="y9ct" rows="1" maxlength="300" placeholder="Xabar" aria-label="Xabar"></textarea><button type="button" class="chs" data-a="y9say" aria-label="Yuborish">➤</button></div></div>');
+  '<div class="chf">'+(CR.startsWith('f:')?'<label class="chic" aria-label="Rasm yuborish">📎<input type="file" accept="image/*" id="y9img" hidden></label>'+(typeof MediaRecorder==='function'?'<button type="button" class="chic" data-a="y9mic" id="y9mic" aria-label="Ovozli xabar yozish">🎤</button>':'')+'<button type="button" class="chic" data-a="y9duel" aria-label="Duelga chaqirish">⚔️</button>':'')+'<button type="button" class="chic" data-a="y9stt" aria-label="Stikerlar">🙂</button><textarea class="in" id="y9ct" rows="1" maxlength="300" placeholder="Xabar" aria-label="Xabar"></textarea><button type="button" class="chs" data-a="y9say" aria-label="Yuborish">➤</button></div></div>');
+ const cl=q$('#y9cl');if(cl&&cl.addEventListener)cl.addEventListener('keydown',ev=>{if((ev.key==='Enter'||ev.key===' ')&&ev.target.classList.contains('chb')){ev.preventDefault();ev.target.click()}});
  const f=q$('#y9img');if(f&&f.addEventListener)f.addEventListener('change',()=>sendImg(f));
  const t=q$('#y9ct');if(t&&t.addEventListener){t.addEventListener('input',()=>{if(WS&&WS.readyState===1&&Date.now()-tyS>2500){tyS=Date.now();WS.send('typing')}});t.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&!ev.shiftKey){ev.preventDefault();A.y9say(ev)}})}
  // WS ochiq bo'lsa 30 s, bo'lmasa 5 s
@@ -213,6 +215,16 @@ async function sendImg(f){const file=f.files&&f.files[0];f.value='';if(!file||!/
  try{const im=new Image();im.src=u;await im.decode();const k=Math.min(1,1280/Math.max(im.naturalWidth,im.naturalHeight)),c=D.createElement('canvas');c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);
   toast('Rasm yuborilmoqda…');if(await chatDo('y9.say',{img:c.toDataURL('image/jpeg',0.82)})){paint(true);markSeen()}}
  catch(e){toast('Rasmni ochib bo‘lmadi')}finally{URL.revokeObjectURL(u)}}
+// ovoz: bosib yoziladi, yana bosilsa yuboriladi; 30 s da o'zi to'xtaydi
+let REC=null;
+A.y9mic=async()=>{if(REC)return REC.stop();let st;try{st=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){return toast('Mikrofonga ruxsat berilmadi')}
+ const parts=[],r=new MediaRecorder(st,{audioBitsPerSecond:24000}),room=CR,btn=q$('#y9mic'),end=setTimeout(()=>r.state!=='inactive'&&r.stop(),30000);
+ r.ondataavailable=ev=>parts.push(ev.data);
+ r.onstop=()=>{clearTimeout(end);REC=null;st.getTracks().forEach(x=>x.stop());if(btn)btn.textContent='🎤';if(room!==CR||!q$('#y9cl'))return;
+  const fr=new FileReader();fr.onload=async()=>{if(await chatDo('y9.say',{aud:String(fr.result).replace(/^data:[^,]*,/,'')})){paint(true);markSeen()}};fr.readAsDataURL(new Blob(parts,{type:r.mimeType}))};
+ REC=r;r.start();if(btn)btn.textContent='⏹';toast('Yozilmoqda… yuborish uchun yana bosing')};
+A.y9duel=async()=>{const r=await call('duel.new',{},12000);if(r&&r.err==='premium')return toast('Duel yaratish — Premium’da');if(!r||!r.id)return toast('Chaqiruv yaratilmadi');
+ if(await chatDo('y9.say',{duel:r.id})){paint(true);markSeen();toast('Chaqiruv yuborildi')}};
 A.y9msg=e=>{SEL=SEL===e.dataset.id?'':e.dataset.id;paint()};
 A.y9reply=e=>{RP=CL.find(m=>m.id===e.dataset.id)||null;SEL='';rpDraw();paint();const t=q$('#y9ct');t&&t.focus&&t.focus()};
 A.y9rpx=()=>{RP=null;rpDraw()};
