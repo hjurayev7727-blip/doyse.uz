@@ -221,9 +221,12 @@ const revCards=due=>(due?'<button type="button" class="cd row k-rev" data-a="aql
 const kzCard=()=>'<button type="button" class="v15c" data-a="y8kz"><img src="img/ty-mc.webp" alt="" aria-hidden="true"><span class="k">BUGUNGI KAZUS</span><b>60 soniya</b><span class="sm">Bitta kazus — tezkor javob</span></button>';
 const nextMs=n=>[3,7,30,100,365].find(x=>x>n)||n+1;
 // story qatori: jonli/serial/sovg'a + yangiliklar (ko'rilgani kulrang)
+// 28.11 (egasi): storylar rasmli — muqova yorliq/sarlavhadagi so'zdan; admin yozgan emoji o'rniga rasm
+const SCOV=[[/sertifikat|milliy/i,'sertifikat'],[/imtihon|test|sinov/i,'imtihon'],[/seminar|jonli/i,'seminar'],[/dars|ustoz/i,'dars'],[/duel/i,'duel'],[/musobaqa|sovrin|yutuq|tanlov/i,'musobaqa'],[/reyting|liga/i,'reyting'],[/hamkor|taklif|do.st/i,'taklif'],[/kitob|konspekt|kodeks/i,'konspekt'],[/o.yin|yarat/i,'yarat'],[/narx|premium|chegirma|aksiya/i,'narx']];
+const scov=n=>{const t=String((n.tag||'')+' '+(n.t||''));const m=SCOV.find(x=>x[0].test(t));return 'r17/b-'+(m?m[1]:'kashf')+'.webp'};
 function stories(x){const it=(cls,a,ini,lbl,extra)=>'<button type="button" class="v15s'+(cls?' '+cls:'')+'" '+a+'><span class="rg"><span class="in">'+ini+'</span></span>'+(extra||'')+'<small>'+lbl+'</small></button>';
  let h=(x||[]).join('');
- h+=S.news.map((n,k)=>it(S.seen.includes(n.id||k)?'seen':'','data-a="story" data-k="'+k+'"',n.ic?E(n.ic):ic('news'),E(String(n.tag||n.t||'Yangilik').slice(0,12)))).join('');
+ h+=S.news.map((n,k)=>it(S.seen.includes(n.id||k)?'seen':'','data-a="story" data-k="'+k+'"','<img src="'+scov(n)+'" alt="" loading="lazy">',E(String(n.tag||n.t||'Yangilik')))).join('');
  return h?'<div class="v15st" role="list" aria-label="Storylar">'+h+'</div>':''}
 const stIt=(a,img,lbl,cls)=>'<button type="button" class="v15s'+(cls?' '+cls:'')+'" '+a+'><span class="rg"><span class="in"><img src="'+img+'" alt=""></span></span>'+(cls==='live'?'<em>JONLI</em>':'')+'<small>'+lbl+'</small></button>';
 // 28.11 (egasi 10-poll): Bosh namunadek — storylar · rol kaliti · Bugungi vazifa · halqalar · AI qatori · Davom etish (rasmli karusel)
@@ -245,7 +248,7 @@ function vBosh(){const H=S.H;if(!H)return skel(4);if(NE.home)return netE('home',
   '<button type="button" class="v15s add" data-a="stshare"><span class="rg"><span class="in">+</span></span><small>Natijam</small></button>',
   g&&g.gid?'<button type="button" class="v15s" data-a="tab" data-tab="3"><span class="rg"><span class="in n-gid">'+E(g.gid)+'</span></span><small>Ustoz</small></button>':'',
   serOk&&!se.done?stIt('data-a="serial"','img/dz-yozadi.webp',(se.ep?se.ep+'-qism':'Serial')):'',
-  '<button type="button" class="v15s" data-a="y8qonun"><span class="rg"><span class="in n-par">§</span></span><small>Qonun</small></button>',
+  stIt('data-a="y8qonun"','r17/b-savollar-bank.webp','Qonun'),
   stIt('data-a="y9ann"','r17/d-fr_oltin.webp','Afsonalar')])+(W.m6yPrize?W.m6yPrize():'')+roleSeg();
  h+=today({at:'data-a="'+(done?'nextstep':'daily')+'"',k:'BUGUN · '+n+'/'+N,t:done?'Bajarildi ✓':'Bugungi vazifa',s:done?(dt.right!=null?dt.right+' / '+N+' to‘g‘ri · ':'')+'ertaga yangisi':N+' savol · ≈ '+Math.max(2,Math.round(N*0.6))+' daqiqa · +'+DTC+' coin',img:'img/ty-ev.webp',btn:done?nextLbl():n?'▶ Davom etish':'▶ Boshlash'});
  h+=revCards((S.H||{}).xk&&S.H.xk.due);
@@ -498,7 +501,7 @@ let sudI;function sudTick(){clearInterval(sudI);const f=()=>{const e=R.querySele
 let SV=0,SVt;
 function storyOpen(k){clearTimeout(SVt);const o=R.querySelector('.sv');o&&o.remove();if(k<0)k=0;const L=S.news;if(k>=L.length)return A.sclose();SV=k;const x=L[k],key=x.id||k;if(!S.seen.includes(key)){S.seen.push(key);LSS('seen',S.seen.slice(-60))}
  const d=D.createElement('div');d.className='sv '+dk(k);d.setAttribute('role','dialog');d.setAttribute('aria-label','Yangilik: '+x.t);
- d.innerHTML='<div class="bars" aria-hidden="true">'+L.map((_,i)=>'<i class="'+(i<k?'done':i===k?'run':'')+'"><b></b></i>').join('')+'</div><div class="row" style="margin-top:10px"><span style="font-weight:800;flex:1">'+E(x.tag||'Yangilik')+'</span><button type="button" class="k-x" data-a="sclose" aria-label="Yopish">×</button></div><div class="body"><span class="e" aria-hidden="true">'+(x.ic?E(x.ic):ic('news'))+'</span><h4>'+E(x.t)+'</h4>'+(x.d?'<p>'+E(x.d)+'</p>':'')+'</div>'+(x.go?'<button type="button" class="btn yl" data-a="sgo">'+E(x.b||'Ko‘rish')+'</button>':'<button type="button" class="btn yl" data-a="sclose">Yopish</button>')+'<button type="button" class="nav" style="left:0" data-a="sprev" aria-label="Oldingi"></button><button type="button" class="nav" style="right:0" data-a="snext" aria-label="Keyingi"></button>';
+ d.innerHTML='<div class="bars" aria-hidden="true">'+L.map((_,i)=>'<i class="'+(i<k?'done':i===k?'run':'')+'"><b></b></i>').join('')+'</div><div class="row" style="margin-top:10px"><span style="font-weight:800;flex:1">'+E(x.tag||'Yangilik')+'</span><button type="button" class="k-x" data-a="sclose" aria-label="Yopish">×</button></div><div class="body"><img class="svim" src="'+scov(x)+'" alt=""><h4>'+E(x.t)+'</h4>'+(x.d?'<p>'+E(x.d)+'</p>':'')+'</div>'+(x.go?'<button type="button" class="btn yl" data-a="sgo">'+E(x.b||'Ko‘rish')+'</button>':'<button type="button" class="btn yl" data-a="sclose">Yopish</button>')+'<button type="button" class="nav" style="left:0" data-a="sprev" aria-label="Oldingi"></button><button type="button" class="nav" style="right:0" data-a="snext" aria-label="Keyingi"></button>';
  R.append(d);backBtn();d.querySelector('.k-x').focus({preventScroll:true});if(!RM.matches&&!S.lite)SVt=setTimeout(()=>storyOpen(SV+1),5000)}
 // news.list «go»: tab:<bo‘lim>, pl:<ilova>, prem, https://…
 const TABK={bosh:0,home:0,mashq:1,tayyorlov:1,doyse:2,doy:2,dars:3,cls:3,seminar:3,profil:4,stat:4};

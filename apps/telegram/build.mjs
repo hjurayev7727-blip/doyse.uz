@@ -72,7 +72,7 @@ async function build() {
   fs.cpSync(path.join(SITE, 'sayt/muqova'), path.join(DIST, 'muqova'), { recursive: true, filter: f => !/[\\/](?:[kb]-[^\\/]*|[^\\/]+\.jpg)$/.test(f) });
   // 17.11: saytdagi 3D rasmlar (sayt/r17) — nishon medallari (n-*), do'kon predmetlari (d-*) va 3 banner; CSP img-src 'self' bo'lgani uchun o'z domenidan
   fs.cpSync(path.join(SITE, 'oyin/m'), path.join(DIST, 'tm'), { recursive: true });   // 17.11: mavzu oynasi tepasidagi mavzu rasmi (<fan>-<mavzu>.webp)
-  fs.cpSync(path.join(SITE, 'sayt/r17'), path.join(DIST, 'r17'), { recursive: true, filter: f => !/\.webp$/.test(f) || /[\\/](?:[nd]-[^\\/]+|b-(?:musobaqa|reyting|dars))\.webp$/.test(f) });
+  fs.cpSync(path.join(SITE, 'sayt/r17'), path.join(DIST, 'r17'), { recursive: true, filter: f => !/\.webp$/.test(f) || /[\\/](?:[nd]-[^\\/]+|b-(?:imtihon|sertifikat|seminar|duel|musobaqa|reyting|taklif|konspekt|yarat|narx|kashf|savollar-bank|ustozlar|dars))\.webp$/.test(f) });
   // 28.11: o'yin dvigatellari (18 tur) — alohida fayl, faqat o'yin boshlanganda yuklanadi
   const eng = buildEngine(path.join(SITE, '..'));
   fs.writeFileSync(path.join(DIST, 'ug-engine.js'), eng);

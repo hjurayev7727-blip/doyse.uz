@@ -1289,3 +1289,8 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .chsp[hidden]{display:none}
 #m6 .chsp button{border:0;border-radius:16px;background:var(--k-card);padding:6px;cursor:pointer;flex:none}
 #m6 .chsp img{width:64px;height:64px;object-fit:contain;display:block}
+
+/* 28.11: rasmli storylar */
+.v15s .in img{width:100%;height:100%;object-fit:cover}
+.v15s small{max-width:76px;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.15;text-align:center}
+#m6 .sv .svim{width:100%;max-height:44vh;object-fit:cover;border-radius:24px}
