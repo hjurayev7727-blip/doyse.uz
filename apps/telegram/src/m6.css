@@ -16,6 +16,7 @@
  --k-shade:rgba(20,19,16,.45);--k-glass:rgba(255,251,242,.88);--k-glass2:rgba(255,255,255,.9);--k-wash:rgba(255,255,255,.72);
  --k-sh:rgba(0,0,0,.22);--k-glowy:rgba(245,180,0,.45);--k-sh3d:rgba(40,30,0,.24);--k-shine:rgba(255,255,255,.28);--k-shcard:rgba(27,26,23,.45);--k-sh2:rgba(0,0,0,.12);--k-wh35:rgba(255,255,255,.35);--k-wh20:rgba(255,255,255,.2);
  --k-surf:#FFFFFF;--k-ink-bg:#111111;
+ --k-fr-brz:#B87333;--k-fr-sil:#C0C6CF;--k-fr-dia:#7FDBFF;--k-fr-dia2:#B388FF;--k-fr-fire:#FF6A00;--k-nc-red:#D7263D;--k-nc-blue:#1E6FD9;--k-nc-gold:#C98A00;--k-r-o:#8E8E93;--k-r-n:#1E6FD9;--k-r-e:#8E44D6;--k-r-a:#E0A100;--k-th-oltin:#FFF4D1;--k-th-konst:#EAF3FF;--k-gb-konst1:#1E6FD9;--k-gb-konst2:#0A3D91;--k-gb-oltin1:#F2B63A;--k-gb-oltin2:#8A5A00;
  --k-g1a:#5AC8FA;--k-g1b:#0A84FF;--k-g2a:#5EE07A;--k-g2b:#28B446;--k-g3a:#FF7A70;--k-g3b:#FF3B30;--k-g4a:#FFE066;--k-g4b:#FFC800;--k-g5a:#FFB340;--k-g5b:#FF8A00;--k-g6a:#4A4A52;--k-g6b:#1C1C1E;--k-g7a:#DA8FFF;--k-g7b:#A845E8;--k-shd1:#F4F6FA;--k-shd2:#9AA6B8;--k-shd-tx:#4A5568;--k-sil:#C7C7CC;--k-brz:#D08A4A;--k-ico-sh:rgba(0,0,0,.18);--k-ico-hl:rgba(255,255,255,.4);--k-mc-sh:rgba(0,0,0,.92);--k-lock:rgba(0,0,0,.55);--k-wh70:rgba(255,255,255,.7);--k-wh60:rgba(255,255,255,.6);--k-wh10:rgba(255,255,255,.1);--k-pass-hl:rgba(255,255,255,.22);
  --kd-bg:#000000;--kd-card:#1C1C1E;--kd-surf:#2C2C2E;--kd-ink:#FFFFFF;--kd-ink-bg:#2C2C2E;--kd-mute:#AEAEB2;--kd-line:#38383A;--kd-edge:#48484A;--kd-chip:#2C2C2E;--kd-paper:#1C1C1E;--kd-paper-ln:#38383A;--kd-paper-bd:#48484A;--kd-paper-tx:#C7C7CC;--kd-hukm:#1C1C1E;--kd-hukm-bd:#8E6A2E;--kd-brand-l:#3A2E00;--kd-red-l:#3A1512;--kd-grn-l:#0F2E1C;--kd-ok-l:#0F2E1C;--kd-no-l:#3A1512;--kd-ok:#30D158;--kd-no:#FF6961;--kd-glass:rgba(28,28,30,.88);--kd-glass2:rgba(28,28,30,.9);--kd-wash:rgba(28,28,30,.72);--kd-lg1:rgba(44,44,46,.84);--kd-lg2:rgba(44,44,46,.62);--kd-lg3:rgba(44,44,46,.72);--kd-lgr1:rgba(58,58,60,.95);--kd-lgln:rgba(255,255,255,.12);--kd-sh-a2:rgba(0,0,0,.4)}
 
@@ -1130,3 +1131,31 @@ html.m6dk #m6 .post .vs i.w{color:var(--kd-ink)}
 .n-wacts i{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:1.375rem;font-weight:900;background:var(--k-chip)}.n-wacts button:first-child i{background:var(--k-brand);color:var(--k-black);box-shadow:0 3px 0 var(--k-brand-d)}
 .n-plusv{color:var(--k-grn-d)}
 .n-bal b,.n-wal b{display:flex;align-items:center;gap:10px}.n-c{width:.8em;height:.8em;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--k-gold1),var(--k-brand) 55%,var(--k-gold3));box-shadow:0 2px 0 var(--k-gold3)}
+
+/* ===== 28.11 tanga bezaklari (egasi 20-poll): boshqalarga ko'rinadi ===== */
+.lk-fr_bronza{outline:3px solid var(--k-fr-brz);outline-offset:2px}.lk-fr_kumush{outline:3px solid var(--k-fr-sil);outline-offset:2px}.lk-fr_oltin{outline:3px solid var(--k-brand);outline-offset:2px}
+.lk-fr_olmos{outline:3px solid var(--k-fr-dia);outline-offset:2px;box-shadow:0 0 12px var(--k-fr-dia)}
+.lk-fr_jonli{outline:3px solid var(--k-fr-dia2);outline-offset:2px;animation:lkj 2.4s linear infinite}
+@keyframes lkj{0%{outline-color:var(--k-fr-dia2)}33%{outline-color:var(--k-fr-dia)}66%{outline-color:var(--k-brand)}100%{outline-color:var(--k-fr-dia2)}}
+.lk-fr_seriya{outline:3px solid var(--k-fr-fire);outline-offset:2px;box-shadow:0 0 10px var(--k-fr-fire)}
+[class*="lk-dk_"]{position:relative;overflow:visible!important}
+[class*="lk-dk_"]::after{position:absolute;top:-12px;right:-8px;font-size:1.0625rem;line-height:1;filter:drop-shadow(0 1px 1px var(--k-sh))}
+.lk-dk_kozoynak::after{content:"👓"}.lk-dk_bolga::after{content:"🔨"}.lk-dk_mantiya::after{content:"🎓"}.lk-dk_toj::after{content:"👑"}
+.lkn.lk-nc_qizil{color:var(--k-nc-red)}.lkn.lk-nc_kok{color:var(--k-nc-blue)}.lkn.lk-nc_tilla{color:var(--k-nc-gold)}
+.lkn.lk-nc_kamalak{background:linear-gradient(90deg,var(--k-nc-red),var(--k-brand),var(--k-g2b),var(--k-nc-blue),var(--k-g7b));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:lkk 4s linear infinite}
+@keyframes lkk{to{background-position:200% 0}}
+.unv{display:inline-block;margin-left:6px;font-size:.75rem;font-weight:800;padding:1px 7px;border-radius:8px;background:var(--k-ink-bg);color:var(--k-brand);vertical-align:2px}
+#m6.lite [class*="lk-"]{animation:none}
+@media (prefers-reduced-motion:reduce){[class*="lk-"]{animation:none!important}}
+/* do'kon: guruhlar, daraja, taqilgan */
+.n-sg{font-weight:800;margin:12px 2px 6px}
+#m6 .shop button{position:relative}#m6 .shop button.eq{box-shadow:0 0 0 3px var(--k-brand)!important}
+#m6 .shop button[aria-disabled="true"]{opacity:.55}
+.rar{position:absolute;top:6px;left:6px;font-style:normal;font-size:.75rem;font-weight:800;color:var(--k-white);border-radius:8px;padding:1px 6px;background:var(--k-r-o)}
+.n-cell .rar{position:static}
+.rar.r-n,.r-n .rar{background:var(--k-r-n)}.rar.r-e,.r-e .rar{background:var(--k-r-e)}.rar.r-a,.r-a .rar{background:var(--k-r-a);color:var(--k-black)}
+#m6 .shop button.r-a{box-shadow:0 0 0 2px var(--k-r-a),0 6px 16px var(--k-glowy)!important}
+/* ilova mavzulari va guvohnoma */
+html.th_oltin{--k-bg:var(--k-th-oltin)}html.th_konst{--k-bg:var(--k-th-konst)}
+#m6 .n-pass.gb_konst{background:linear-gradient(140deg,var(--k-gb-konst1),var(--k-gb-konst2))}
+#m6 .n-pass.gb_oltin{background:linear-gradient(140deg,var(--k-gb-oltin1),var(--k-gb-oltin2))}

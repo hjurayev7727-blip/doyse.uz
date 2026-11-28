@@ -181,7 +181,7 @@ for (const [a, b] of M6P) {
   assert.match(js, /if\(NE\.home\)return netE\('home',NE\.home\)/, 'v33.home yiqilsa Bosh da xato + Qayta urinish');
   assert.match(js, /const eb=NE\.home\?netE\('home',NE\.home\)/, 'Profilda ham');
   assert.match(js, /Keyingi musobaqa hali e’lon qilinmagan/, 'Sud zali: e’lon qilinmagan holat');
-  assert.match(js, /if\(SH\.length\)h\+='<div class="h2">Tanga do‘koni/, 'bo‘sh do‘kon yashirilsin');
+  assert.match(js, /if\(SH\.length\)\{h\+='<div class="h2">Tanga do‘koni/, 'bo‘sh do‘kon yashirilsin');
   assert.match(js, /if\(!lv&&!bo\)return ''/, 'sinov natijasida bo‘sh karta yo‘q');
 }
 // 9. Mini App doim m6 (25.11: «Eski ko‘rinish» va ?eski=1 zaxirasi olib tashlandi)

@@ -100,7 +100,7 @@ function chat(){const o=q$('#y8cl');if(!o)return;
  o.innerHTML=(CH.length?'':card('<p>Salom! Men AI ustozman — savolingizni yozing.</p>')+EX.map((x,i)=>btn('y8ex',E(x),'wh',' data-i="'+i+'"')).join(''))+
   CH.map(m=>'<div class="cd'+(m.r==='u'?' y8me':'')+'"><p>'+E(m.t)+'</p>'+(m.m?note('Manba: '+E(m.m)):'')+(m.x?'<p><em>'+E(m.x)+'</em></p>':'')+'</div>').join('')+
   (voice()&&CH.length&&CH[CH.length-1].r==='a'?btn('y8say','🔊 Eshitish','wh'):'');
- const n=q$('#y8cn');if(n)n.textContent=left==null?'Kuniga 10 ta savol. AI xato qilishi mumkin.':'Bugun qolgan: '+left}
+ const n=q$('#y8cn');if(n)n.textContent=''}
 async function ask(q){q=String(q||'').trim();if(q.length<3)return toast(UERR.q);
  const h=CH.filter(x=>!x.err).slice(-8).map(x=>({r:x.r,t:x.t}));CH.push({r:'u',t:q.slice(0,500)});chat();
  const r=await call('web.ai.ask',{q,h},60000);
@@ -136,30 +136,32 @@ function shopDraw(r){SH=r;const S=r.season,grand=r.items.filter(x=>x.grand),item
  btn('y8go','▶ Tanga yig‘ish — bugungi kazus','yl y4cta',' data-k="kz"')+btn('y9gift','Do‘stga tanga sovg‘a qilish','wh')+btn('y8go','Bezaklar — tanga do‘koni','wh',' data-tab="4"'))}
 A.y9pack=e=>busy(e,async()=>{const r=await call('y9.coin.buy',{k:e.dataset.k},15000);if(!r||!r.url){const x=r&&(r.e||r.err);return toast(x==='method'?'Payme hozircha o‘chiq.':errT(r))}W.m6pay&&W.m6pay(r)});
 A.y9shop=async()=>{const r=await load('Sovg‘alar','y9.shop');if(r)shopDraw(r)};
+// 28.11: «Afsonalar» — noyob, epik va afsonaviy xaridlar lentasi
+const RAR9={n:'Noyob',e:'Epik',a:'Afsonaviy'};
+A.y9ann=async()=>{const r=await load('Afsonalar','y9.ann');if(!r)return;set(r.list.length?'<div class="n-grp">'+r.list.map(x=>'<div class="n-cell"><span class="tx"><b>'+E(x.n)+'</b><small>'+E(x.it)+'</small></span><em class="rar r-'+E(x.r)+'">'+(RAR9[x.r]||'')+'</em></div>').join('')+'</div>':card(note('Hali noyob bezak olinmagan — birinchi bo‘ling!'))+btn('tab','Do‘konga o‘tish','yl',' data-tab="4"'))};
 // 28.11 (egasi, namunadek ajrat): «+» — tanga olish (paketlar + bepul topish), tanga — hamyon (balans · Olish · Yuborish · Sarflash)
 // bepul topish qiymatlari server konstantalaridan: v33 COIN (dt 10, ep 5, m7 50), act.ok 1, mini6 DUEL6.win 10
-const EARN=[['Bugungi vazifa','Har kuni','+10','daily'],['Har to‘g‘ri javob','Mashqda','+1','blits'],['Duelda yutish','Kuniga 5 tagacha','+10','duel'],['Serialning yangi qismi','Har qism','+5','serial'],['7 kunlik seriya','Bosqich','+50','v15st']];
+const EARN=[['Bugungi vazifa','Har kuni','+10','daily'],['Har to‘g‘ri javob','Mashqda','+1','blits'],['Duelda yutish','Har g‘alaba','+10','duel'],['Serialning yangi qismi','Har qism','+5','serial'],['7 kunlik seriya','Bosqich','+50','v15st']];
 function topDraw(r){set('<div class="n-bal"><span>Balans</span><b><i class="n-c" aria-hidden="true"></i>'+fm(r.yb)+'</b></div><div class="y9packs">'+(r.packs||[]).map(p=>'<button type="button" class="y9pk'+(p.k==='5k'?' on':'')+'" data-a="y9pack" data-k="'+p.k+'"><b>🪙 '+fm(p.n)+'</b><small>'+fm(p.p)+' so‘m</small></button>').join('')+'</div>'+
  '<div class="h2">Bepul topish</div><div class="n-grp">'+EARN.map(x=>'<button type="button" class="n-cell" data-a="y9earn" data-k="'+x[3]+'"><span class="tx"><b>'+x[0]+'</b><small>'+x[1]+'</small></span><b class="n-plusv">'+x[2]+'</b></button>').join('')+'</div>')}
 A.y9top=async()=>{const r=await load('Tanga olish','y9.shop');if(r)topDraw(r)};
 A.y9earn=e=>{closeOver('y8');A[e.dataset.k]&&A[e.dataset.k](e)};
 A.y9wal=async()=>{const r=await load('Hamyon','y9.shop');if(!r)return;
- set('<div class="n-wal"><span>Balans</span><b><i class="n-c" aria-hidden="true"></i>'+fm(r.yb)+'</b><div class="n-wacts"><button type="button" data-a="y9top"><i>+</i>Olish</button><button type="button" data-a="y9gift"><i>↗</i>Yuborish</button><button type="button" data-a="y9shop"><i>🎁</i>Sarflash</button></div></div>'+
-  note('Tanga — yagona valyuta: sovg‘alar, bezaklar va mavsum poygasi uchun.'))};
+ set('<div class="n-wal"><span>Balans</span><b><i class="n-c" aria-hidden="true"></i>'+fm(r.yb)+'</b><div class="n-wacts"><button type="button" data-a="y9top"><i>+</i>Olish</button><button type="button" data-a="y9gift"><i>↗</i>Yuborish</button><button type="button" data-a="y9shop"><i>🎁</i>Sarflash</button></div></div>')};
 A.y9buy=e=>busy(e,async()=>{const r=await call('y9.buy',{id:e.dataset.id},12000);if(!bad9(r)){shopDraw(r);toast('Buyurtma qabul qilindi')}});
 A.y9gift=async()=>{const r=await load('Tanga sovg‘asi','y8.pas');if(!r)return;
- set(card('<span class="sm">Sizning kodingiz</span><b data-nl style="word-break:break-all">'+r.id+'</b>'+btn('y9code','Kodni ulashish','wh',' data-c="'+r.id+'"'))+card(inp('y9gc','Do‘stingizning kodi')+inp('y9gn','Tanga (10–100)')+btn('y9send','Yuborish')+note('10% komissiya. Kuniga 100 tagacha. Tanga pulga sotilmaydi.')))};
+ set(card('<span class="sm">Sizning kodingiz</span><b data-nl style="word-break:break-all">'+r.id+'</b>'+btn('y9code','Kodni ulashish','wh',' data-c="'+r.id+'"'))+card(inp('y9gc','Do‘stingizning kodi')+inp('y9gn','Tanga soni')+btn('y9send','Yuborish')))};
 A.y9code=e=>share(botU()+'?startapp=pas_'+e.dataset.c,'Mening kodim: '+e.dataset.c);
 A.y9send=e=>busy(e,async()=>{const r=await call('y9.gift',{code:v('y9gc'),n:+v('y9gn')},12000);if(!bad9(r)){toast(r.to+' ga '+r.sent+' tanga yuborildi');q$('#y9gn').value=''}});
 
 /* 10. Umumiy chat: ochiq turganda 15 soniyada yangilanadi */
 let ct=0;
 function chatDraw(r){const o=q$('#y9cl');if(!o)return;
- o.innerHTML=r.list.length?r.list.map(m=>'<div class="cd'+(m.me?' y8me':'')+'"><span class="sm">'+E(m.n)+'</span><p data-nl>'+E(m.t)+'</p>'+
+ o.innerHTML=r.list.length?r.list.map(m=>'<div class="cd'+(m.me?' y8me':'')+'"><span class="sm">'+(W.m6lk?W.m6lk.n(E(m.n),m.lk):E(m.n))+'</span><p data-nl>'+E(m.t)+'</p>'+
   (!m.me?'<button type="button" class="y9l" data-a="y9rep" data-id="'+m.id+'">Shikoyat</button>':'')+'</div>').join(''):card(note('Hali xabar yo‘q — birinchi bo‘ling.'))}
 let CR='';   // 28.11: joriy xona — '' umumiy · 'g' guruh · 'f:<id>' do'st
 const chatGet=async()=>{if(!q$('#y9cl'))return clearInterval(ct);const r=await call('y9.chat',{room:CR},12000);if(r&&r.e==='room'){clearInterval(ct);return chatDraw({list:[]})}if(r&&r.ok)chatDraw(r)};
-A.y9chat=e=>{const d=(e&&e.dataset)||{};CR=d.room||'';open(d.t||'Chat',note('Hurmat bilan yozing. 3 ta shikoyat tushgan xabar yashiriladi.')+'<div id="y9cl" class="y8" aria-live="polite"></div><textarea class="in" id="y9ct" rows="2" maxlength="300" placeholder="Xabar"></textarea>'+btn('y9say','Yuborish'));clearInterval(ct);ct=setInterval(chatGet,15000);chatGet()};
+A.y9chat=e=>{const d=(e&&e.dataset)||{};CR=d.room||'';open(d.t||'Chat','<div id="y9cl" class="y8" aria-live="polite"></div><textarea class="in" id="y9ct" rows="2" maxlength="300" placeholder="Xabar"></textarea>'+btn('y9say','Yuborish'));clearInterval(ct);ct=setInterval(chatGet,15000);chatGet()};
 const chatDo=async(a,o)=>{const r=await call(a,Object.assign({room:CR},o),12000);if(!bad9(r)){chatDraw(r);return true}};
 A.y9say=e=>busy(e,async()=>{const t=q$('#y9ct');if(t&&t.value.trim()&&await chatDo('y9.say',{t:t.value}))t.value=''});
 A.y9rep=e=>busy(e,()=>chatDo('y9.report',{id:e.dataset.id}));
