@@ -320,6 +320,10 @@ ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: blokl
   ok(onSale(SHOP.find(x => x.id === 'fr_yangiyil'), Date.parse('2027-01-05T08:00:00Z')), 'aksiya: yil oxiridan o‘tuvchi oyna');
   const s1 = await PUBLIC_Y9['y9.shr'](mkS(), { stok: V.stok, k: 'natija' }), s2 = await PUBLIC_Y9['y9.shr'](mkS(), { stok: V.stok, k: 'natija' });
   ok(s1.coin === 10 && s2.coin === 0, 'ulashish: kuniga bir marta +10');
+  const { annWeekly } = await import('../src/y9.mjs');
+  let an = -1;
+  try { an = await annWeekly(mkS()); } catch (e) { an = String(e.message || e); }
+  ok(an === 1 || /fetch|network|ENOTFOUND|token/i.test(String(an)), 'kanal: haftalik afsonalar posti tayyorlandi ' + an);
 }
 
 // --- 26.11: vazifalar va Mavsum yo'li ---

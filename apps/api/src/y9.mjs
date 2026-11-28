@@ -8,9 +8,10 @@ import { shortName, PERM_GRS, friendPk } from './mini6.mjs';
 import { rl } from './sayt4.mjs';
 import { coinSpend, giveCoins, coinBal, coinEarned, looks, coinStat } from './v33.mjs';
 import { tgOf, walletEnsure } from './hamyon.mjs';
-import { scoreOf } from './engage.mjs';
+import { scoreOf, botName } from './engage.mjs';
 import { isAdminTg } from './auth.mjs';
 import { now, dayTK, rnd, str, kvUpdate } from './util.mjs';
+import { tgApi } from './outbox.mjs';
 
 const fail = e => ({ err: e, e });
 const isKo = pk => String(pk || '').startsWith('ko_');
@@ -149,6 +150,28 @@ async function chatView(S, w, key = 'y9chat') {
         ...(m.lk ? { lk: m.lk } : {}),
       })),
   };
+}
+
+// 28.11 (egasi 20-poll): haftalik «Yangi afsonalar» — kanalga (dushanba cron). Faqat ism-familiya, bezak nomi; imzosiz.
+const RAR_T = { n: 'Noyob', e: 'Epik', a: 'Afsonaviy' };
+export async function annWeekly(S) {
+  const L = ((await S.get('tg_ann')) || []).filter(x => now() - x.ts < 7 * 864e5 && x.r !== 'n');
+  if (!L.length) return 0;
+  const esc = t => String(t).replace(/[<>&]/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' })[c]);
+  const text =
+    '✨ <b>Haftaning afsonalari</b>\n\n' +
+    L.slice(0, 10)
+      .map(x => '• ' + esc(x.n) + ' — ' + esc(x.it) + ' <i>(' + RAR_T[x.r] + ')</i>')
+      .join('\n') +
+    '\n\nAfsonaviy bezaklar soni cheklangan.';
+  const { CHN } = await import('./v33.mjs');
+  await tgApi(S.env, 'sendMessage', {
+    chat_id: CHN,
+    text,
+    parse_mode: 'HTML',
+    reply_markup: { inline_keyboard: [[{ text: '🏆 Do‘kon', url: 'https://t.me/' + botName(S.env || {}) + '?startapp=hub_shop' }]] },
+  });
+  return L.length;
 }
 
 export const GIFT = { fee: 0.1, out: 100, in: 200, min: 10 };

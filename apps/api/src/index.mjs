@@ -34,7 +34,7 @@ import { PUBLIC_OYIN3 } from './oyin3.mjs';
 import { PUBLIC_SERT, ADMIN_SERT } from './sert.mjs'; // 24.11 APL-0010: huquq milliy sertifikati — 40 qonun testlari va o'yinlari (D1)
 import { PUBLIC_KAZUS } from './kazus.mjs';
 import { PUBLIC_Y10, kzPost } from './y10.mjs'; // 26.11: vazifalar, Mavsum yo'li, kazus posti
-import { PUBLIC_Y9, ADMIN_Y9 } from './y9.mjs'; // 26.11: sovg'a do'koni, tanga sovg'asi, chat
+import { PUBLIC_Y9, ADMIN_Y9, annWeekly } from './y9.mjs'; // 26.11: sovg'a do'koni, tanga sovg'asi, chat
 import { PUBLIC_Y8, ADMIN_Y8 } from './y8.mjs'; // 25.11: 8 ta yangi imkoniyat
 import { PUBLIC_ONBOARD } from './onboard.mjs';
 import { PUBLIC_ARIZA } from './ariza.mjs';
@@ -596,6 +596,7 @@ const app = {
         await weeklyLiga(S, true);
         await run('inactive', inactiveWeekly);
         await run('ustozWeekly', ustozWeekly);
+        await run('annWeekly', annWeekly); // 28.11: kanalga haftalik «afsonalar»
       } else if (event.cron === CRON_HALF) {
         for (const [k, f] of [
           ['akwait', akWaitJob],
