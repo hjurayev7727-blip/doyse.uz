@@ -1,7 +1,6 @@
 "use client";
-// Rejim almashtirgichi (sarlavhada, faqat bir nechta roli borlarga) va oxirgi rejimni eslab qolish
+// Rejim almashtirgichi — faqat kompyuterdagi chap panelda; Mini App sarlavhasida yo'q (egasi qarori 28.11)
 import Link from "next/link";
-import { useEffect } from "react";
 
 export type ModeKey = "talaba" | "ustoz" | "admin";
 export const MODE_STYLE: Record<ModeKey, { label: string; color: string; soft: string; text: string; home: string }> = {
@@ -9,14 +8,6 @@ export const MODE_STYLE: Record<ModeKey, { label: string; color: string; soft: s
   ustoz: { label: "Ustoz", color: "#0f8f7e", soft: "#e2f5f1", text: "#0b6b5f", home: "/ustoz" },
   admin: { label: "Admin", color: "#c9a227", soft: "#f8efd2", text: "#8a6a10", home: "/admin" },
 };
-
-/** Joriy rejimni cookie'ga yozadi (ilova keyingi safar shu rejimda ochiladi) */
-export function ModeMark({ mode }: { mode: ModeKey }) {
-  useEffect(() => {
-    document.cookie = `rejim=${mode}; path=/; max-age=${60 * 60 * 24 * 365}; samesite=lax`;
-  }, [mode]);
-  return null;
-}
 
 export function ModeSwitch({ mode, modes, dark = false }: { mode: ModeKey; modes: ModeKey[]; dark?: boolean }) {
   if (modes.length < 2) return null;
@@ -34,8 +25,3 @@ export function ModeSwitch({ mode, modes, dark = false }: { mode: ModeKey; modes
   );
 }
 
-/** Rejim belgisi: «USTOZ REJIMI» */
-export function ModeBadge({ mode }: { mode: ModeKey }) {
-  const s = MODE_STYLE[mode];
-  return <span className="rounded-full px-2.5 py-1 text-[.75rem] font-extrabold tracking-wider uppercase" style={{ background: s.soft, color: s.text }}>{s.label} rejimi</span>;
-}

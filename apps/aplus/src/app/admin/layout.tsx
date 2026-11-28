@@ -1,7 +1,7 @@
 import { ArrowLeft, ShieldCheck } from "lucide-react";
 import Link from "next/link";
 import { Logo } from "@/components/logo";
-import { ModeBadge, ModeMark, ModeSwitch } from "@/components/rejim";
+import { ModeSwitch } from "@/components/rejim";
 import { availableModes } from "@/lib/rejim";
 import { adminCounts, requireStaff } from "./_ui/data";
 import { AdminBottomNav, AdminSideNav } from "./_ui/nav";
@@ -35,13 +35,10 @@ export default async function AdminLayout({ children }: LayoutProps<"/admin">) {
       </aside>
 
       <div className="flex min-w-0 flex-1 flex-col">
-        <ModeMark mode="admin" />
         <header className="sticky top-0 z-20 border-b border-line bg-card lg:hidden" style={{ borderTop: "4px solid #c9a227" }}>
           <div className="flex items-center justify-between px-4 py-2.5">
             <Logo href="/admin" tone="dark" />
-            <ModeBadge mode="admin" />
           </div>
-          <div className="px-4 pb-2.5"><ModeSwitch mode="admin" modes={modes} /></div>
         </header>
         <main className="mx-auto w-full max-w-3xl flex-1 px-4 pt-5 pb-28 lg:px-8 lg:pt-8 lg:pb-12">{children}</main>
         <AdminBottomNav tabs={tabs} badges={badges} />

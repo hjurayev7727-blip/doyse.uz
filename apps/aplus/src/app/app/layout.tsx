@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { BottomNav, SideNav } from "@/components/app-nav";
 import { Logo } from "@/components/logo";
-import { ModeMark, ModeSwitch } from "@/components/rejim";
+import { ModeSwitch } from "@/components/rejim";
 import { availableModes } from "@/lib/rejim";
 import { ScriptSwitch } from "@/components/script-switch";
 import { MobileTop } from "@/components/v6/top";
@@ -48,9 +48,7 @@ export default async function AppLayout({ children }: LayoutProps<"/app">) {
       <div className="flex min-w-0 flex-1 flex-col">
         <OpenInTelegram bot={env().NEXT_PUBLIC_TELEGRAM_BOT_USERNAME ?? "aplushuquq_bot"} />
         {/* Telefon: yuqori panel — logo · lotin/kirill · bildirishnomalar (Ilmiy agent uslubi) */}
-        <ModeMark mode="talaba" />
-        <MobileTop script={profile.script === "cyrillic" ? "cyrillic" : "latin"} framed={modes.length > 1} />
-        {modes.length > 1 && <div className="px-4 pb-2.5 lg:hidden"><ModeSwitch mode="talaba" modes={modes} /></div>}
+        <MobileTop script={profile.script === "cyrillic" ? "cyrillic" : "latin"} />
         <main className="mx-auto w-full max-w-5xl flex-1 px-4 pt-2 pb-28 sm:px-6 lg:px-10 lg:pt-10 lg:pb-12">{children}</main>
         <BottomNav />
         <ScriptSwitch script={profile.script === "cyrillic" ? "cyrillic" : "latin"} />
