@@ -721,6 +721,44 @@ export const PUBLIC_M6 = {
   },
 
   // Do'stlar: juft seriya sherigi + jonli duel sheriklari → {list:[{id, name, ini, streak, xp, pair?}]}
+  // Liga → Fan Elo va profildagi fan reytinglari (duel natijalaridan; kv elof_<fan>_<pk>)
+  async 'elo.home'(S, b) {
+    const w = await whoAuth(S, b);
+    if (!w) return { err: 'auth' };
+    const fan = /^[a-z0-9_]{1,16}$/.test(String(b.fan || '')) ? String(b.fan) : 'jh',
+      pre = 'elof_' + fan + '_',
+      like = 'elof!_%!_';
+    const [top, mine] = await Promise.all([
+      S.db
+        .prepare('SELECT substr(k, ?2) pk, CAST(v AS INTEGER) r FROM kv WHERE substr(k, 1, ?1) = ?3 ORDER BY r DESC LIMIT 20')
+        .bind(pre.length, pre.length + 1, pre)
+        .all(),
+      S.db
+        .prepare("SELECT k, CAST(v AS INTEGER) r FROM kv WHERE k LIKE ?1 ESCAPE '!' AND substr(k, -?2) = ?3")
+        .bind(like + '%', String(w.pk).length + 1, '_' + w.pk)
+        .all(),
+    ]);
+    const pks = top.results.map(x => x.pk),
+      names = new Map(
+        pks.length
+          ? (await S.db.prepare(`SELECT pk, name FROM mem WHERE pk IN (${pks.map(() => '?')})`).bind(...pks).all()).results.map(
+              r => [r.pk, r.name],
+            )
+          : [],
+      );
+    return {
+      ok: 1,
+      fan,
+      top: top.results.map((x, i) => ({
+        place: i + 1,
+        name: names.get(x.pk) ? shortName(names.get(x.pk)).name : 'Talaba',
+        r: x.r,
+        ...(x.pk === w.pk ? { me: 1 } : {}),
+      })),
+      mine: mine.results.map(x => ({ fan: x.k.slice(5, -(String(w.pk).length + 1)), r: x.r })),
+    };
+  },
+
   async 'm6.fr'(S, b) {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };

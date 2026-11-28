@@ -1326,3 +1326,15 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 /* 28.11: Sahna bahosi */
 #m6 .shr5{display:flex;gap:4px}
 #m6 .shr5 button{flex:1;min-height:44px;border:0;border-radius:12px;background:var(--k-chip);color:var(--k-brand);font-size:1.25rem;cursor:pointer}
+
+/* 28.11: namunadagi taymer, seriya va mavsum yo'li kartasi */
+#m6 .k-pz .pzt{flex:none;flex-direction:row;gap:6px;flex-wrap:wrap}
+#m6 .k-pz .pzt u{display:flex;flex-direction:column;align-items:center;min-width:44px;padding:4px 6px;border-radius:10px;background:var(--k-chip);color:var(--k-ink);text-decoration:none;font-size:.75rem}
+#m6 .k-pz .pzt b{font-size:1rem}
+#m6 .n-fire{width:auto;padding:0 10px;gap:4px;border-radius:99px;font-weight:800}
+#m6 .k-passw:empty{display:none}
+#m6 .k-pass{display:flex;flex-direction:column;gap:6px;width:100%;border:0;text-align:left;font:inherit;color:var(--k-ink);cursor:pointer;margin:0 0 12px}
+
+/* 28.11: Liga ekrani */
+#m6 .k-lg{grid-template-columns:repeat(3,minmax(0,1fr))}
+#m6 .k-up{padding:8px 12px;color:var(--k-grn-d,var(--k-grn));font-weight:800;font-size:.75rem}

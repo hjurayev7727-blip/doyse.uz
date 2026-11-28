@@ -700,6 +700,7 @@ export const PUBLIC_HUB = {
       .prepare("INSERT INTO duel (id, a, an, qids, st, ts) VALUES (?, ?, ?, ?, 'wait', ?)")
       .bind(id, w.pk, w.name, JSON.stringify(qs), now())
       .run();
+    await S.set('dfan_' + id, A?.id || 'jh');
     if (!to) return { ok: 1, id, link, ...(stake ? { stake } : {}) };
     await S.set('dto_' + id, to);
     const u = await S.db.prepare('SELECT tg, lang FROM tgu WHERE pk = ? AND blocked = 0').bind(to).first();
@@ -937,11 +938,15 @@ export function elo(ra, rb, win) {
     d = Math.round(24 * ((win === 'a' ? 1 : win === 'b' ? 0 : 0.5) - e));
   return [ra + d, rb - d];
 }
-const eloOf = async (S, pk) => Number(await S.get('elo_' + pk)) || 1000;
-async function eloUpdate(S, a, b, win) {
+const eloOf = async (S, pk, fan) => Number(await S.get(fan ? 'elof_' + fan + '_' + pk : 'elo_' + pk)) || 1000;
+async function eloUpdate(S, a, b, win, fan) {
   const [ra, rb] = elo(await eloOf(S, a), await eloOf(S, b), win);
   await S.set('elo_' + a, ra);
   await S.set('elo_' + b, rb);
+  // fan bo'yicha reyting (Liga → Fan Elo, profil): elof_<fan>_<pk>
+  const [fa, fb] = elo(await eloOf(S, a, fan), await eloOf(S, b, fan), win);
+  await S.set('elof_' + fan + '_' + a, fa);
+  await S.set('elof_' + fan + '_' + b, fb);
 }
 async function duelEnd(S, d, ap, bp, out) {
   const r = await S.db.prepare("UPDATE duel SET st = 'end' WHERE id = ? AND st = 'run'").bind(d.id).run();
@@ -951,7 +956,7 @@ async function duelEnd(S, d, ap, bp, out) {
   await addAct(S, d.a, ap.length, out.res.a);
   if (d.b) await addAct(S, d.b, bp.length, out.res.b);
   const wpk = out.res.win === 'a' ? d.a : out.res.win === 'b' ? d.b : null;
-  if (d.b) await eloUpdate(S, d.a, d.b, out.res.win);
+  if (d.b) await eloUpdate(S, d.a, d.b, out.res.win, (await S.get('dfan_' + d.id)) || 'jh');
   const stake = Number(await S.get('dsk_' + d.id)) || 0;
   if (stake && d.b) {
     if (wpk) {

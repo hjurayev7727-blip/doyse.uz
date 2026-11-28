@@ -10,6 +10,7 @@ import {
   coinSpend,
   giveCoins,
   mkFlow,
+  startBonus,
   coinBal,
   looks,
   coinStat,
@@ -328,6 +329,14 @@ export async function annWeekly(S) {
 export const GIFT = { fee: 0.1, out: 100, in: 200, min: 10 };
 
 export const PUBLIC_Y9 = {
+  // e'lon oynasi: start bonusi (bir marta) va mavsum tugash sanasi
+  async 'y9.start'(S, b) {
+    const w = await me(S, b);
+    if (!w) return { err: 'auth' };
+    const s = await S.get('y9season'),
+      bonus = await startBonus(S, w.pk);
+    return { ok: 1, bonus, coin: await coinBal(S, w.pk), until: s && now() <= s.until ? s.until : 0 };
+  },
   async 'y9.shop'(S, b) {
     const w = await me(S, b);
     return w ? shopView(S, w) : { err: 'auth' };

@@ -1527,6 +1527,17 @@ export async function mkFlow(S, pk, n) {
   if (isKo(pk) || !n) return false;
   return wAtomic(S, pk, [['$.mk', J('$.mk') + ' + ' + n]]);
 }
+// 28.11 (egasi 16-poll): «Yangi o'yin» start bonusi — bir martalik, faqat hisoblar yangidan boshlanganidan oldingi hamyonlarga; poygaga sanalmaydi
+export const START_BONUS = { n: 50, before: Date.parse('2026-11-29T00:00:00+05:00') };
+export async function startBonus(S, pk) {
+  if (isKo(pk)) return 0;
+  await walletEnsure(S, pk, (await scoreOf(S, pk)).cok);
+  const w = (await walGet(S, pk)) || {};
+  if (w.start || !(w.ts < START_BONUS.before)) return 0;
+  if (!(await addCoins(S, pk, START_BONUS.n, '$.start'))) return 0;
+  await mkFlow(S, pk, START_BONUS.n);
+  return START_BONUS.n;
+}
 export async function giveCoins(S, pk, n) {
   await walletEnsure(S, pk, (await scoreOf(S, pk)).cok);
   return addCoins(S, pk, n);

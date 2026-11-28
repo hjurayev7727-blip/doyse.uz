@@ -22,10 +22,16 @@ const grid=L=>'<div class="y4grid">'+L.map(tile).join('')+'</div>';
 let PZ=null,pzT=0;
 const stageIn=()=>{const g=PZ&&PZ.items.find(x=>x.grand),m=PZ&&PZ.season&&PZ.season.top.findIndex(x=>x.me);
  return pic('r17/b-musobaqa','bg')+'<span class="y4cap">'+(g?'<em>Bosh sovrin</em><b>'+E(g.n)+'</b>'+(m>=0?'<small>Siz '+(m+1)+'-o‘rindasiz</small>':''):'<b>Sovg‘alar</b><small>Mavsum poygasida qatnashing</small>')+'</span>'};
+// mavsum taymeri (namuna): kun · soat · daqiqa
+const countdown=t=>{const m=Math.max(0,Math.floor((t-Date.now())/6e4));return '<span class="pzt" role="timer">'+[[Math.floor(m/1440),'kun'],[Math.floor(m/60)%24,'soat'],[m%60,'daq']].map(x=>'<u><b>'+x[0]+'</b>'+x[1]+'</u>').join('')+'</span>'};
+// Bosh sahifada mavsum yo'li (Pass) kartasi — progress bosilsa Vazifalar
+let PS=null,psT=0;
+const passIn=()=>{const P=PS&&PS.pass;if(!P)return '';return '<button type="button" class="cd k-pass" data-a="y10home"><b>Mavsum yo‘li · '+(+P.level)+' / '+(+P.max)+'-pog‘ona</b><span class="v15pb" aria-hidden="true"><i style="width:'+Math.round(P.level*100/Math.max(1,P.max))+'%"></i></span><span class="sm">'+(P.premium?'Sertifikat Pass ochiq':'Vazifalar va Sertifikat Pass')+' ›</span></button>'};
+async function passLoad(){if(Date.now()-psT<60e3)return;psT=Date.now();const r=await call('y10.home',{},12000);if(r&&r.ok){PS=r;const e=K.R().querySelector('.k-passw');if(e)e.innerHTML=passIn()}}
+W.m6yPass=()=>{if(K.R&&K.R())passLoad();return '<div class="k-passw">'+passIn()+'</div>'};
 const prizeIn=()=>{const g=PZ&&PZ.items.find(x=>x.grand),S=PZ&&PZ.season;if(!g)return '';
- const left=S?Math.max(0,Math.ceil((S.until-Date.now())/864e5)):0;
  return '<button type="button" class="k-pz" data-a="y9shop"><span><em>BOSH SOVRIN'+(S?' · '+E(S.name):'')+'</em><b>'+E(g.n)+'</b>'+
-  '<small>'+(S?'Mavsumda eng ko‘p coin topgan 1-o‘rin oladi · '+left+' kun qoldi':'Tez orada boshlanadi')+'</small>'+
+  '<small>'+(S?'Mavsumda eng ko‘p coin topgan 1-o‘rin oladi':'Tez orada boshlanadi')+'</small>'+(S?countdown(S.until):'')+
   (S&&S.place&&!S.staff?'<small>Siz '+S.place+'-o‘rindasiz</small>':'')+'<i>Qanday yutish →</i>'+(/iphone/i.test(g.n)?'<small class="pzd">Apple ushbu tanlov homiysi emas.</small>':'')+'</span>'+pic(SVP(g)||'img/sv-telefon','pzi')+'</button>'};
 W.m6yPrizeName=()=>{const g=PZ&&PZ.items.find(x=>x.grand);return g?g.n:''};
 W.m6yPrize=()=>{if(K.R&&K.R())pzLoad();return '<div class="k-pzw">'+prizeIn()+'</div>'};
