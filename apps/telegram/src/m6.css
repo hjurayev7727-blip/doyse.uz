@@ -1141,7 +1141,7 @@ html.m6dk #m6 .post .vs i.w{color:var(--kd-ink)}
 .lk-fr_seriya{outline:3px solid var(--k-fr-fire);outline-offset:2px;box-shadow:0 0 10px var(--k-fr-fire)}
 [class*="lk-dk_"]{position:relative;overflow:visible!important}
 [class*="lk-dk_"]::after{position:absolute;top:-12px;right:-8px;font-size:1.0625rem;line-height:1;filter:drop-shadow(0 1px 1px var(--k-sh))}
-.lk-dk_kozoynak::after{content:"👓"}.lk-dk_bolga::after{content:"🔨"}.lk-dk_mantiya::after{content:"🎓"}.lk-dk_toj::after{content:"👑"}
+.lk-dk_kozoynak::after{content:"👓";content:"👓"/""}.lk-dk_bolga::after{content:"🔨";content:"🔨"/""}.lk-dk_mantiya::after{content:"🎓";content:"🎓"/""}.lk-dk_toj::after{content:"👑";content:"👑"/""}
 .lkn.lk-nc_qizil{color:var(--k-nc-red)}.lkn.lk-nc_kok{color:var(--k-nc-blue)}.lkn.lk-nc_tilla{color:var(--k-nc-gold)}
 .lkn.lk-nc_kamalak{background:linear-gradient(90deg,var(--k-nc-red),var(--k-brand),var(--k-g2b),var(--k-nc-blue),var(--k-g7b));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:lkk 4s linear infinite}
 @keyframes lkk{to{background-position:200% 0}}
@@ -1183,3 +1183,11 @@ html.m6dk .lkn.lk-nc_kamalak{background-image:linear-gradient(90deg,var(--k-g3a)
 html.th_tungi{--k-bg:var(--k-th-tungi)}
 html.th_tungi #m6 .n-pass:not([class*="gb_"]){background:linear-gradient(140deg,var(--k-th-tungi2),var(--k-th-tungi3))}
 #m6 .heat i[data-a]{cursor:pointer}
+/* audit: yordamchi matn 15 px (narx, holat, nishon, statistika), belgilar 13 px qoladi */
+#m6 :is(.shop small,.shelf small,.st4 span,.stairs b,.h2 small,.bx small){font-size:.9375rem}
+#m6 .n-plus{width:44px}
+.n-bell em,.n-chats .cav.r{background:var(--k-red-d)}
+html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color:var(--kd-mute)}
+/* HIG motion: «Harakatni kamaytirish» — hamma animatsiya va o'tish deyarli darhol */
+@media (prefers-reduced-motion:reduce){#m6 *,#m6 *::before,#m6 *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+#m6>.scr{padding-top:calc(var(--hh,calc(78px + var(--st))) + 10px)}   /* 28.11 HIG: katta matnda ham sarlavha ostidan */

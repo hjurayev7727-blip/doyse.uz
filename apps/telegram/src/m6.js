@@ -583,6 +583,8 @@ function streakSheet(){const st=(S.H||{}).streak||{},s0=+st.streak||0,ms=nextMs(
   '<button type="button" class="btn yl" data-a="stshare">Storyga ulashish</button>'+(em?'<button type="button" class="btn wh" data-a="stemo">🔥 Emoji-status qo‘yish</button>':'')+'<button type="button" class="btn wh" data-a="close">Yopish</button>')}
 const FSZ=[['Odatiy','100%'],['Katta','112.5%'],['Juda katta','125%']];
 function fszSet(){D.documentElement.style.fontSize=FSZ[+LSG('fsz')||0][1]}
+// sarlavha balandligi o'zgarsa (katta matn, uzun ism) — kontent tepasi unga ergashadi
+function hdrFit(){const h=R&&R.querySelector('.k-hdr');if(!h||!W.ResizeObserver)return;new ResizeObserver(()=>R.style.setProperty('--hh',Math.ceil(h.getBoundingClientRect().bottom)+'px')).observe(h)}
 const THM={auto:'Avto (Telegram)',light:'Yorug‘',dark:'Qora'};
 function vProfil(){const H=S.H;if(!H)return skel(4);const eb=NE.home?netE('home',NE.home):'';
  const rk=H.rank||{},lgI=Math.max(0,LG.findIndex(x=>x[0]===rk.k)),fr=H.fr==='fr_oltin',hb=S.hub&&S.hub.profile_no,T=topics().filter(t=>t.p>0),best=T.slice().sort((a,b)=>b.p-a.p)[0],worst=T.slice().sort((a,b)=>a.p-b.p)[0];
@@ -1155,7 +1157,7 @@ W.m6Mount=function(v){
  if(v==='cls')S.tab=DT();
  const rt=route();if(rt==='stop')return;
  events();emOn();cyrOn();render();if(rt)setTimeout(rt,300);setTimeout(liteProbe,4000);
- themeSet();fszSet();try{const t=tgw();t&&t.onEvent&&t.onEvent('themeChanged',themeSet)}catch(e){}
+ themeSet();fszSet();hdrFit();try{const t=tgw();t&&t.onEvent&&t.onEvent('themeChanged',themeSet)}catch(e){}
  tgFull();
  refresh();
  call('news.list',{fan:fanId(),prem:pro()?1:0}).then(r=>{if(r&&r.ok&&Array.isArray(r.list)){S.news=r.list.slice(0,8);render(1)}});
