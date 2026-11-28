@@ -10,6 +10,8 @@ const ASOSIY: T[] = [
   ["/kontent?t=shikoyatlar", "Shikoyatlar", "savol va o'yin shikoyatlari", "flag", "r"],
   ["/seminar?t=doska", "Doska", "ulangan proyektorlar va doska pulti", "board", "k"],
   ["/amal/doyse/shop.view", "Do'kon va poyga", "sovg'alar, buyurtmalar, mavsum, chat, yopiq kazus (Mini App'dan ko'chdi)", "star", "k"],
+  ["/amal/doyse/coin.log", "Tanga jurnali", "stavka, bozor, ustoz mukofoti, sovg'alar; bloklanganlar", "list", "r"],
+  ["/amal/doyse/coin.ban", "Tanga bloki", "pk bo'yicha stavka/bozor/sovg'adan bloklash (off=1 — ochish)", "flag", "r"],
   ["/matnlar", "Sozlama", "tariflar, to'lov, bot matnlari, promo-kodlar", "gear", "k"],
   ["/statistika?t=server", "Texnik", "server holati, xatolar, zaxira", "wrench", "w"],
 ];

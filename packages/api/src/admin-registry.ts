@@ -87,6 +87,8 @@ export const DOYSE_AMALLAR: DoyseAmal[] = [
   {"a":"season.open","t":"Mavsum poygasini ochish (reyting noldan)","s":"kontent","g":"Kontent","w":1,"x":"yoz","p":["n","days"],"n":"eski mavsum y9season_prev ga"},
   {"a":"kazus.add","t":"Yopiq kazus qo'shish (variantlar har qatorda)","s":"kontent","g":"Kontent","w":1,"x":"yoz","p":["q","o","c"],"n":"26.11"},
   {"a":"chat.del","t":"Chat yozuvini o'chirish (ban=1 — muallifni bloklash)","s":"kontent","g":"Kontent","w":1,"x":"ochir","p":["id","ban"],"n":"o'chiradi"},
+  {"a":"coin.log","t":"Tanga jurnali (stavka, bozor, ustoz, sovg'a) va bloklanganlar","s":"kontent","g":"Kontent","w":0,"x":"","p":[],"n":"28.11: oxirgi 300 yozuv"},
+  {"a":"coin.ban","t":"Tanga bloki (off=1 — ochish)","s":"kontent","g":"Kontent","w":1,"x":"yoz","p":["pk","off"],"n":"28.11: stavka, bozor va sovg'adan bloklaydi"},
   {"a":"qonun.add","t":"«Qonun o'zgardi» yozuvi (del — o'chirish)","s":"kontent","g":"Kontent","w":1,"x":"ochir","p":["qs","del","t","d","url"],"n":"faqat lex.uz havolasi; qs — JSON"},
   {"a":"news.get","t":"Yangiliklar ro'yxati","s":"kontent","g":"Kontent","w":0,"x":"","p":[],"n":""},
   {"a":"news.set","t":"Yangiliklarni almashtirish","s":"kontent","g":"Kontent","w":1,"x":"yoz","p":["list"],"n":""},
