@@ -320,6 +320,17 @@ ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: blokl
   ok(onSale(SHOP.find(x => x.id === 'fr_yangiyil'), Date.parse('2027-01-05T08:00:00Z')), 'aksiya: yil oxiridan o‘tuvchi oyna');
   const s1 = await PUBLIC_Y9['y9.shr'](mkS(), { stok: V.stok, k: 'natija' }), s2 = await PUBLIC_Y9['y9.shr'](mkS(), { stok: V.stok, k: 'natija' });
   ok(s1.coin === 10 && s2.coin === 0, 'ulashish: kuniga bir marta +10');
+  // bozor: bezak sotuvga (taqilgani yechiladi), boshqa sotib oladi, sotuvchi 90% oladi
+  const W2 = await user(9778, 'Sotuvchi Xaridor');
+  await gc(mkS(), W2.pk, 5000);
+  const pt = await PUBLIC_Y9['bz.put'](mkS(), { stok: V.stok, id: 'nc_tilla', p: 1000 });
+  ok(pt.ok && (await cv('v33.home', {})).nc === '' && !(await cv('v33.home', {})).own.includes('nc_tilla'), 'bozor: sotuvga qo‘yildi, egasidan olindi');
+  const sb0 = await coinBal(mkS(), V.pk), by = await PUBLIC_Y9['bz.buy'](mkS(), { stok: W2.stok, l: pt.l });
+  ok(by.ok && (await coinBal(mkS(), V.pk)) === sb0 + 900 && (await PUBLIC_V33['v33.home'](mkS(), { stok: W2.stok })).own.includes('nc_tilla'), 'bozor: sotildi, sotuvchiga 900 (10% platforma)');
+  ok((await PUBLIC_Y9['bz.buy'](mkS(), { stok: W2.stok, l: pt.l })).err === 'sold', 'bozor: ikki marta sotilmaydi');
+  const { ADMIN_Y9: AD } = await import('../src/y9.mjs');
+  await AD['coin.ban'](mkS(), { pk: W2.pk });
+  ok((await PUBLIC_Y9['bz.put'](mkS(), { stok: W2.stok, id: 'nc_tilla', p: 50 })).err === 'ban' && (await AD['coin.log'](mkS(), {})).list.some(x => x.k === 'bozor'), 'jurnal: bozor yozildi, bloklangan sota olmaydi');
   const { annWeekly } = await import('../src/y9.mjs');
   let an = -1;
   try { an = await annWeekly(mkS()); } catch (e) { an = String(e.message || e); }

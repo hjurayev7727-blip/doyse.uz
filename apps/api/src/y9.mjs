@@ -6,7 +6,7 @@
 import { whoAuth, paymeSiteOrder, COIN_PACKS } from './premium.mjs';
 import { shortName, PERM_GRS, friendPk } from './mini6.mjs';
 import { rl } from './sayt4.mjs';
-import { coinSpend, giveCoins, coinBal, coinEarned, looks, coinStat } from './v33.mjs';
+import { coinSpend, giveCoins, coinBal, coinEarned, looks, coinStat, coinLog, coinBanned, ownTake, ownGive, SHOP_BY } from './v33.mjs';
 import { tgOf, walletEnsure } from './hamyon.mjs';
 import { scoreOf, botName } from './engage.mjs';
 import { isAdminTg } from './auth.mjs';
@@ -235,6 +235,7 @@ export const PUBLIC_Y9 = {
   // tanga sovg'asi: pulsiz, kunlik chegara, 10% komissiya (yo'qoladi). Oluvchi — pasport kodi bo'yicha
   async 'y9.gift'(S, b) {
     const w = await me(S, b);
+    if (w && (await coinBanned(S, w.pk))) return fail('ban');
     if (!w?.tg) return { err: 'auth' };
     const n = b.n | 0,
       code = String(b.code || '')
@@ -298,6 +299,88 @@ export const PUBLIC_Y9 = {
     if (!(await rl(S, 'y9shr:' + k + ':' + w.uid, 1, 86400))) return { ok: 1, coin: 0 };
     await giveCoins(S, w.pk, 10);
     return { ok: 1, coin: 10 };
+  },
+  // ---------- 28.11 (egasi 20-poll): bozor — bezaklarni o'zaro tangaga sotish, platforma 10% ----------
+  // kv bzr: [{l, id, p, pk, n, ts}] — sotuvdagi bezaklar (oxirgi 300)
+  async 'bz.list'(S, b) {
+    const w = await me(S, b);
+    if (!w) return { err: 'auth' };
+    const L = (await S.get('bzr')) || [];
+    return {
+      ok: 1,
+      list: L.slice(0, 100).map(x => {
+        const it = SHOP_BY.get(x.id) || {};
+        return { l: x.l, id: x.id, n: it.n, ic: it.ic, r: it.r, p: x.p, who: x.n, me: x.pk === w.pk ? 1 : 0 };
+      }),
+    };
+  },
+  async 'bz.put'(S, b) {
+    const w = await me(S, b);
+    if (!w?.tg) return { err: 'auth' };
+    if (await coinBanned(S, w.pk)) return fail('ban');
+    const id = String(b.id || ''),
+      it = SHOP_BY.get(id),
+      p = Math.floor(Number(b.p) || 0);
+    if (!it?.cos || it.cos === 'm6' || it.ach || p < 10) return fail('bad');
+    if (!(await rl(S, 'bzput:' + w.uid, 10, 3600))) return fail('slow');
+    if (!(await ownTake(S, w.pk, id))) return fail('item');
+    const l = rnd(8);
+    await kvUpdate(S, 'bzr', [], L => [{ l, id, p, pk: w.pk, n: shortName(w.name).name, ts: now() }, ...L].slice(0, 300));
+    await coinLog(S, 'bozor+', w.pk, p, '', id);
+    return { ok: 1, l };
+  },
+  async 'bz.off'(S, b) {
+    const w = await me(S, b);
+    if (!w) return { err: 'auth' };
+    let x = null;
+    await kvUpdate(S, 'bzr', [], L => {
+      x = L.find(y => y.l === String(b.l || '') && y.pk === w.pk);
+      return x ? L.filter(y => y !== x) : undefined;
+    });
+    if (!x) return fail('item');
+    await ownGive(S, w.pk, x.id);
+    return { ok: 1 };
+  },
+  async 'bz.buy'(S, b) {
+    const w = await me(S, b);
+    if (!w?.tg) return { err: 'auth' };
+    if (await coinBanned(S, w.pk)) return fail('ban');
+    const x0 = ((await S.get('bzr')) || []).find(y => y.l === String(b.l || ''));
+    if (!x0) return fail('sold');
+    if (x0.pk === w.pk) return fail('own');
+    if (!(await coinSpend(S, w.pk, x0.p)).ok) return { ...fail('coins'), need: x0.p };
+    let x = null;
+    await kvUpdate(S, 'bzr', [], L => {
+      x = L.find(y => y.l === x0.l);
+      return x ? L.filter(y => y !== x) : undefined;
+    });
+    if (!x || !(await ownGive(S, w.pk, x.id))) {
+      await giveCoins(S, w.pk, x0.p); // sotilib ketgan yoki bezak allaqachon bor — tanga qaytadi
+      if (x) await ownGive(S, x.pk, x.id);
+      return fail(x ? 'owned' : 'sold');
+    }
+    const net = Math.floor(x.p * 0.9);
+    await giveCoins(S, x.pk, net);
+    await coinLog(S, 'bozor', w.pk, x.p, x.pk, x.id);
+    return { ok: 1, id: x.id };
+  },
+  // ---------- ustoz mukofoti: yaxshi javob uchun talabaga tanga (oyiga 2 000 tagacha, bir martada 100 gacha) ----------
+  async 'y9.reward'(S, b) {
+    const w = await me(S, b);
+    if (!w?.tg || !w.staff) return { err: 'auth' };
+    const n = Math.floor(Number(b.n) || 0);
+    if (n < 1 || n > 100) return fail('bad');
+    const to = await S.db.prepare('SELECT pk, name FROM mem WHERE pk = ?').bind(String(b.pk || '')).first();
+    if (!to || to.pk === w.pk) return fail('who');
+    const mk = 'urw_' + new Date().toISOString().slice(0, 7) + '_' + w.uid,
+      r = await S.db
+        .prepare("INSERT INTO kv (k, v) VALUES (?1, ?3) ON CONFLICT(k) DO UPDATE SET v = CAST(v AS INTEGER) + ?3 WHERE CAST(v AS INTEGER) + ?3 <= ?2 RETURNING v")
+        .bind(mk, 2000, n)
+        .first();
+    if (!r) return fail('month');
+    await giveCoins(S, to.pk, n);
+    await coinLog(S, 'ustoz', to.pk, n, w.pk);
+    return { ok: 1, n, to: shortName(to.name).name };
   },
   async 'y9.ann'(S, b) {
     return { ok: 1, list: ((await S.get('tg_ann')) || []).slice(0, 20) };
@@ -416,6 +499,20 @@ export const ADMIN_Y9 = {
   'shop.order': (S, b) => admOp(S, Number(b.ok) === 1 ? 'ok' : 'no', { id: b.id }),
   'season.open': (S, b) => admOp(S, 'season', { n: b.n, days: Number(b.days) }),
   'kazus.add': (S, b) => admOp(S, 'kazus', { q: b.q, o: lines(b.o), c: Number(b.c) }),
+  async 'coin.log'(S, b) {
+    const L = (await S.get('cjl')) || [];
+    return { ok: 1, list: L.slice(0, 300), ban: Object.keys((await S.get('cban')) || {}) };
+  },
+  async 'coin.ban'(S, b) {
+    const pk = String(b.pk || '');
+    if (!pk) return { err: 'bad' };
+    await kvUpdate(S, 'cban', {}, B => {
+      if (Number(b.off) === 1) delete B[pk];
+      else B[pk] = 1;
+      return B;
+    });
+    return { ok: 1 };
+  },
   async 'chat.del'(S, b) {
     const m = ((await S.get('y9chat')) || []).find(x => x.id === String(b.id));
     if (!m) return fail('bad');
