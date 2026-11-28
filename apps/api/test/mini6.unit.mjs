@@ -8,6 +8,7 @@ import { PLAN_DEF, premiumOf } from '../src/premium.mjs';
 import { PUBLIC_M6, TQ, JK, tierOf, topicPool, shortName, ansOk, sudRemind } from '../src/mini6.mjs';
 import { PUBLIC_V33 } from '../src/v33.mjs';
 import { SQ } from '../src/sinov_data.mjs';
+import { cokOf } from '../src/hamyon.mjs';
 
 const D = new DatabaseSync(':memory:');
 D.exec(readFileSync(new URL('../schema.sql', import.meta.url), 'utf8'));
@@ -430,7 +431,7 @@ ok(
 // --- jokerlar ---
 D.prepare("INSERT INTO act (pk, day, n, ok) VALUES (?, '2026-01-01', 100, 100)").run(F.pk);
 put('w3t_9001', {
-  o0: 100 + Number(D.prepare('SELECT SUM(ok) s FROM act WHERE pk = ? AND day <> ?').get(F.pk, '2026-01-01').s || 0),
+  o0: Number(D.prepare(`SELECT ${cokOf('(?)')} c`).get(F.pk).c), // 28.11: hamyon offseti — tanga birligida (hamyon.mjs COIN_RULE)
   b: 20,
   s: 0,
   xs: 0,

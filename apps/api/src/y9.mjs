@@ -61,7 +61,7 @@ async function raceJoin(S, w) {
     return;
   }
   if (!s || now() > s.until || s.rows[w.uid]) return;
-  await walletEnsure(S, w.pk, (await scoreOf(S, w.pk)).ok); // hamyon (va xush kelibsiz tangasi) qo'shilishdan oldin — poygaga sanalmasin
+  await walletEnsure(S, w.pk, (await scoreOf(S, w.pk)).cok); // hamyon (va xush kelibsiz tangasi) qo'shilishdan oldin — poygaga sanalmasin
   const cs0 = await coinStat(S, w.pk),
     e0 = cs0.earned,
     a0 = cs0.earned + cs0.spent;

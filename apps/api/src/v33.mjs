@@ -41,7 +41,7 @@ import { openTopics } from './dhn.mjs';
 import { contestId, contestWin, contestFmt } from './center.mjs';
 import { SERIAL } from './serial_data.mjs';
 import { tgApi } from './outbox.mjs';
-import { walletEnsure as hamyon, wkOf, pksOf, tgOf } from './hamyon.mjs';
+import { walletEnsure as hamyon, wkOf, pksOf, tgOf, COIN_RULE } from './hamyon.mjs';
 
 // ---------- sozlamalar (docs/API-v33-S1.md da hujjatlangan) ----------
 export const RANKS33 = [
@@ -51,28 +51,28 @@ export const RANKS33 = [
   ['olmos', 'Olmos', 12000],
 ]; // XP (engage.scoreOf: xp + 2×to'g'ri + seminar prestiji)
 export const COIN = { welcome: 50, dt: 10, ep: 5, m7: 50, m30: 200, m100: 500 }; // + har to'g'ri javob (act.ok) — 1 tanga
-// 11.10 (egasi, 8-poll): DOYSE SHOP arzon bo'lmasin — mehnat bilan yetiladi (1 to'g'ri javob = 1 tanga). Narx bo'yicha o'sish tartibida
+// 28.11 (egasi): tanga sekinlashdi (10 javob = 1 tanga, kuniga ≤ 30) — narxlar ÷10. 11.10 (egasi, 8-poll): DOYSE SHOP arzon bo'lmasin — mehnat bilan yetiladi (1 to'g'ri javob = 1 tanga). Narx bo'yicha o'sish tartibida
 export const SHOP = [
-  { id: 'bg', ic: '🪪', n: 'Guvohnoma foni', d: 'profil foni', p: 150, cur: 't', cos: 'm6', r: 'o' }, // 16.11 Mini App v6 kosmetikasi (cos 'm6' — egalik own{} da; taqish Mini App v6 mijozida)
-  { id: 'hn', ic: '💡', n: 'Maslahat', d: 'seminarda 1 marta', p: 200, cur: 't', max: 9 },
-  { id: 'h5', ic: '✂️', n: '50/50', d: 'seminarda 1 marta', p: 300, cur: 't', max: 9 },
-  { id: 'hat', ic: '🎩', n: 'Doysecha shlyapasi', d: 'Doysecha kiyimi', p: 350, cur: 't', cos: 'm6', r: 'o' },
-  { id: 'fz', ic: '❄️', n: 'Seriyani muzlatish', d: '1 kun himoya', p: 400, cur: 't', max: 3 },
-  { id: 'fr_oltin', ic: '🖼️', n: 'Oltin ramka', d: 'profil hoshiyasi', p: 1500, cur: 't', cos: 'fr', r: 'e' },
-  { id: 'th_tungi', ic: '🎨', n: '«Tungi sud» mavzusi', d: 'ilova ko‘rinishi', p: 2500, cur: 't', cos: 'th', r: 'e' },
+  { id: 'bg', ic: '🪪', n: 'Guvohnoma foni', d: 'profil foni', p: 15, cur: 't', cos: 'm6', r: 'o' }, // 16.11 Mini App v6 kosmetikasi (cos 'm6' — egalik own{} da; taqish Mini App v6 mijozida)
+  { id: 'hn', ic: '💡', n: 'Maslahat', d: 'seminarda 1 marta', p: 20, cur: 't', max: 9 },
+  { id: 'h5', ic: '✂️', n: '50/50', d: 'seminarda 1 marta', p: 30, cur: 't', max: 9 },
+  { id: 'hat', ic: '🎩', n: 'Doysecha shlyapasi', d: 'Doysecha kiyimi', p: 35, cur: 't', cos: 'm6', r: 'o' },
+  { id: 'fz', ic: '❄️', n: 'Seriyani muzlatish', d: '1 kun himoya', p: 40, cur: 't', max: 3 },
+  { id: 'fr_oltin', ic: '🖼️', n: 'Oltin ramka', d: 'profil hoshiyasi', p: 150, cur: 't', cos: 'fr', r: 'e' },
+  { id: 'th_tungi', ic: '🎨', n: '«Tungi sud» mavzusi', d: 'ilova ko‘rinishi', p: 250, cur: 't', cos: 'th', r: 'e' },
   // 28.11 (egasi 20-poll): Premium tangaga — tanga endi faqat server baholagan natijadan (noCoinAct), 11.11 dagi xavf yopildi
-  { id: 'pr_oy', ic: '⭐', n: 'Premium · 1 oy', d: 'hamma imkoniyat', p: 3000, cur: 't', days: 30, every: 0 },
+  { id: 'pr_oy', ic: '⭐', n: 'Premium · 1 oy', d: 'hamma imkoniyat', p: 300, cur: 't', days: 30, every: 0 },
   // 28.11 (egasi 20-poll): ko'rinadigan bezaklar — reyting, chat, duel, profil va storyda. r: o oddiy · n noyob · e epik · a afsonaviy;
   // lim — afsonaviylar umumiy soni (tugasa qaytmaydi); ach — faqat yutuq bilan olinadi (sotilmaydi, obro' belgisi)
-  { id: 'fr_bronza', ic: '🟤', n: 'Bronza ramka', d: 'avatar hoshiyasi', p: 300, cur: 't', cos: 'fr', r: 'o' },
-  { id: 'fr_kumush', ic: '⚪', n: 'Kumush ramka', d: 'avatar hoshiyasi', p: 800, cur: 't', cos: 'fr', r: 'n' },
-  { id: 'fr_olmos', ic: '💎', n: 'Olmos ramka', d: 'avatar hoshiyasi', p: 6000, cur: 't', cos: 'fr', r: 'a', lim: 100 },
+  { id: 'fr_bronza', ic: '🟤', n: 'Bronza ramka', d: 'avatar hoshiyasi', p: 30, cur: 't', cos: 'fr', r: 'o' },
+  { id: 'fr_kumush', ic: '⚪', n: 'Kumush ramka', d: 'avatar hoshiyasi', p: 80, cur: 't', cos: 'fr', r: 'n' },
+  { id: 'fr_olmos', ic: '💎', n: 'Olmos ramka', d: 'avatar hoshiyasi', p: 600, cur: 't', cos: 'fr', r: 'a', lim: 100 },
   {
     id: 'fr_jonli',
     ic: '✨',
     n: 'Jonli ramka',
     d: 'aylanuvchi hoshiya',
-    p: 9000,
+    p: 900,
     cur: 't',
     cos: 'fr',
     r: 'a',
@@ -89,25 +89,25 @@ export const SHOP = [
     r: 'e',
     ach: 'seriya30',
   },
-  { id: 'nc_qizil', ic: '🔴', n: 'Qizil ism', d: 'ism rangi', p: 400, cur: 't', cos: 'nc', r: 'o' },
-  { id: 'nc_kok', ic: '🔵', n: 'Ko‘k ism', d: 'ism rangi', p: 900, cur: 't', cos: 'nc', r: 'n' },
-  { id: 'nc_tilla', ic: '🟡', n: 'Tilla ism', d: 'ism rangi', p: 2000, cur: 't', cos: 'nc', r: 'e' },
+  { id: 'nc_qizil', ic: '🔴', n: 'Qizil ism', d: 'ism rangi', p: 40, cur: 't', cos: 'nc', r: 'o' },
+  { id: 'nc_kok', ic: '🔵', n: 'Ko‘k ism', d: 'ism rangi', p: 90, cur: 't', cos: 'nc', r: 'n' },
+  { id: 'nc_tilla', ic: '🟡', n: 'Tilla ism', d: 'ism rangi', p: 200, cur: 't', cos: 'nc', r: 'e' },
   {
     id: 'nc_kamalak',
     ic: '🌈',
     n: 'Kamalak ism',
     d: 'jilolanuvchi ism',
-    p: 7000,
+    p: 700,
     cur: 't',
     cos: 'nc',
     r: 'a',
     lim: 100,
   },
-  { id: 'un_tergovchi', ic: '🔎', n: '«Tergovchi» unvoni', d: 'ism ostida', p: 500, cur: 't', cos: 'un', r: 'o' },
-  { id: 'un_advokat', ic: '🛡️', n: '«Advokat» unvoni', d: 'ism ostida', p: 1000, cur: 't', cos: 'un', r: 'n' },
-  { id: 'un_prokuror', ic: '⚖️', n: '«Prokuror» unvoni', d: 'ism ostida', p: 1000, cur: 't', cos: 'un', r: 'n' },
-  { id: 'un_sudya', ic: '👨‍⚖️', n: '«Sudya» unvoni', d: 'ism ostida', p: 2500, cur: 't', cos: 'un', r: 'e' },
-  { id: 'un_raisi', ic: '🏛️', n: '«Sud raisi» unvoni', d: 'ism ostida', p: 8000, cur: 't', cos: 'un', r: 'a', lim: 30 },
+  { id: 'un_tergovchi', ic: '🔎', n: '«Tergovchi» unvoni', d: 'ism ostida', p: 50, cur: 't', cos: 'un', r: 'o' },
+  { id: 'un_advokat', ic: '🛡️', n: '«Advokat» unvoni', d: 'ism ostida', p: 100, cur: 't', cos: 'un', r: 'n' },
+  { id: 'un_prokuror', ic: '⚖️', n: '«Prokuror» unvoni', d: 'ism ostida', p: 100, cur: 't', cos: 'un', r: 'n' },
+  { id: 'un_sudya', ic: '👨‍⚖️', n: '«Sudya» unvoni', d: 'ism ostida', p: 250, cur: 't', cos: 'un', r: 'e' },
+  { id: 'un_raisi', ic: '🏛️', n: '«Sud raisi» unvoni', d: 'ism ostida', p: 800, cur: 't', cos: 'un', r: 'a', lim: 30 },
   {
     id: 'un_100kun',
     ic: '💯',
@@ -119,27 +119,27 @@ export const SHOP = [
     r: 'a',
     ach: 'seriya100',
   },
-  { id: 'dk_kozoynak', ic: '👓', n: 'Doysecha ko‘zoynagi', d: 'maskot kiyimi', p: 450, cur: 't', cos: 'dk', r: 'o' },
-  { id: 'dk_bolga', ic: '🔨', n: 'Sudya bolg‘achasi', d: 'maskot kiyimi', p: 900, cur: 't', cos: 'dk', r: 'n' },
-  { id: 'dk_mantiya', ic: '🥋', n: 'Sudya mantiyasi', d: 'maskot kiyimi', p: 1800, cur: 't', cos: 'dk', r: 'e' },
-  { id: 'dk_toj', ic: '👑', n: 'Doysecha toji', d: 'maskot kiyimi', p: 10000, cur: 't', cos: 'dk', r: 'a', lim: 20 },
+  { id: 'dk_kozoynak', ic: '👓', n: 'Doysecha ko‘zoynagi', d: 'maskot kiyimi', p: 45, cur: 't', cos: 'dk', r: 'o' },
+  { id: 'dk_bolga', ic: '🔨', n: 'Sudya bolg‘achasi', d: 'maskot kiyimi', p: 90, cur: 't', cos: 'dk', r: 'n' },
+  { id: 'dk_mantiya', ic: '🥋', n: 'Sudya mantiyasi', d: 'maskot kiyimi', p: 180, cur: 't', cos: 'dk', r: 'e' },
+  { id: 'dk_toj', ic: '👑', n: 'Doysecha toji', d: 'maskot kiyimi', p: 1000, cur: 't', cos: 'dk', r: 'a', lim: 20 },
   {
     id: 'gb_konst',
     ic: '📜',
     n: '«Konstitutsiya» guvohnomasi',
     d: 'guvohnoma dizayni',
-    p: 900,
+    p: 90,
     cur: 't',
     cos: 'gb',
     r: 'n',
   },
-  { id: 'gb_oltin', ic: '🪙', n: 'Oltin guvohnoma', d: 'guvohnoma dizayni', p: 2200, cur: 't', cos: 'gb', r: 'e' },
+  { id: 'gb_oltin', ic: '🪙', n: 'Oltin guvohnoma', d: 'guvohnoma dizayni', p: 220, cur: 't', cos: 'gb', r: 'e' },
   {
     id: 'th_konst',
     ic: '🇺🇿',
     n: '«Konstitutsiya» mavzusi',
     d: 'ilova ko‘rinishi',
-    p: 1500,
+    p: 150,
     cur: 't',
     cos: 'th',
     r: 'n',
@@ -149,7 +149,7 @@ export const SHOP = [
     ic: '🏆',
     n: '«Oltin» mavzusi',
     d: 'ilova ko‘rinishi',
-    p: 5000,
+    p: 500,
     cur: 't',
     cos: 'th',
     r: 'a',
@@ -161,7 +161,7 @@ export const SHOP = [
     ic: '🇺🇿',
     n: 'Konstitutsiya ramkasi',
     d: '8-dekabr to‘plami',
-    p: 1200,
+    p: 120,
     cur: 't',
     cos: 'fr',
     r: 'e',
@@ -172,7 +172,7 @@ export const SHOP = [
     ic: '🎄',
     n: 'Yangi yil ramkasi',
     d: 'bayram to‘plami',
-    p: 1200,
+    p: 120,
     cur: 't',
     cos: 'fr',
     r: 'e',
@@ -183,7 +183,7 @@ export const SHOP = [
     ic: '🌷',
     n: 'Navro‘z ramkasi',
     d: 'bayram to‘plami',
-    p: 1200,
+    p: 120,
     cur: 't',
     cos: 'fr',
     r: 'e',
@@ -351,21 +351,21 @@ const walletEnsure = (S, pk, okTotal) =>
 const walGet = async (S, pk) => S.get(await wkOf(S, pk));
 // 26.11: poyga va do'kon uchun — joriy balans va jami topilgan (sarflanganini ayirmasdan) tanga
 export async function coinBal(S, pk) {
-  const ok = (await scoreOf(S, pk)).ok;
+  const ok = (await scoreOf(S, pk)).cok;
   return coinsOf((await S.get(await wkOf(S, pk))) || { o0: ok }, ok);
 }
 export async function coinEarned(S, pk) {
-  const ok = (await scoreOf(S, pk)).ok,
+  const ok = (await scoreOf(S, pk)).cok,
     w = (await S.get(await wkOf(S, pk))) || { o0: ok };
-  return Math.max(0, ok - (w.o0 || 0) + (w.b || 0));
+  return Math.max(0, Math.floor(ok - (w.o0 || 0) + (w.b || 0)));
 }
 // 28.11 (egasi: «hammasi serverda baholansin»): mijoz yuborgan (tekshirilmagan) to'g'ri javoblar XP va seriyaga qo'shiladi,
 // lekin tanga bermaydi — hamyon offseti (o0) shuncha oshadi. Tanga faqat server baholagan oqimlardan (vazifa, test, sinov, duel, serial, blits).
 export async function noCoinAct(S, pk, ok) {
   ok = Math.max(0, Math.floor(Number(ok) || 0));
   if (!ok || isKo(pk)) return;
-  if (!(await walGet(S, pk))) return void (await walletEnsure(S, pk, (await scoreOf(S, pk)).ok));
-  await wAtomic(S, pk, [['$.o0', J('$.o0') + ' + ' + ok]]);
+  if (!(await walGet(S, pk))) return void (await walletEnsure(S, pk, (await scoreOf(S, pk)).cok));
+  await wAtomic(S, pk, [['$.o0', J('$.o0') + ' + ' + ok / COIN_RULE.per]]); // 28.11: tanga birligida (10 javob = 1 tanga)
 }
 // afsonaviy soni: shl_<id> — sotilgan nusxalar (atomar)
 async function limTake(S, it) {
@@ -452,26 +452,26 @@ export async function ownTake(S, pk, id) {
 }
 export async function ownGive(S, pk, id) {
   if (isKo(pk)) return false;
-  const ok = (await scoreOf(S, pk)).ok;
+  const ok = (await scoreOf(S, pk)).cok;
   await walletEnsure(S, pk, ok);
   return wAtomic(S, pk, [['$.own.' + id, '1']], `json_extract(v, '$.own.${id}') IS NULL`);
 }
 // 28.11 (egasi 20-poll): mavsum poygasi — topilgan + sarflangan (ishlatilgan) tanga; boylar — balans; kolleksiya — bezaklar darajasi bo'yicha
 export async function coinStat(S, pk) {
-  const ok = (await scoreOf(S, pk)).ok,
+  const ok = (await scoreOf(S, pk)).cok,
     w = (await S.get(await wkOf(S, pk))) || { o0: ok };
   const own = Object.keys(w.own || {})
     .map(id => SHOP_BY.get(id))
     .filter(x => x?.cos);
   return {
-    earned: Math.max(0, ok - (w.o0 || 0) + (w.b || 0)),
+    earned: Math.max(0, Math.floor(ok - (w.o0 || 0) + (w.b || 0))),
     spent: w.s || 0,
     bal: coinsOf(w, ok),
     kol: own.reduce((a, x) => a + ({ o: 1, n: 3, e: 8, a: 25 }[x.r] || 1), 0),
     kn: own.length,
   };
 }
-const coinsOf = (w, okTotal) => Math.max(0, okTotal - (w.o0 || 0) + (w.b || 0) - (w.s || 0));
+const coinsOf = (w, cok) => Math.max(0, Math.floor(cok - (w.o0 || 0) + (w.b || 0) - (w.s || 0)));
 // Atomar o'zgartirish: json_set juftliklari (path, ifoda) + qo'shimcha WHERE shart. Qaytaradi: o'zgardimi
 async function wAtomic(S, pk, sets, where = '1', binds = []) {
   const k = await wkOf(S, pk),
@@ -510,7 +510,7 @@ export const ctNew = cid => String(cid).slice(1, 11) > CT_OLD; // cid: 'cYYYY-MM
 export async function contestCoins(S, pk, place, cid) {
   const n = (ctNew(cid) ? CT_COINS : CT_COINS_OLD)[place - 1];
   if (!n || isKo(pk)) return 0;
-  await walletEnsure(S, pk, (await scoreOf(S, pk)).ok);
+  await walletEnsure(S, pk, (await scoreOf(S, pk)).cok);
   return (await addCoins(S, pk, n, '$.ct_' + cid.replace(/[^a-z0-9]/gi, ''))) ? n : 0;
 }
 // Seminar yordami (S2/room ishlatadi): kind '50' | 'hint'. Inventarda bo'lsa — bittaga kamaytiradi va true
@@ -924,7 +924,7 @@ async function home(S, w, b) {
   for (const r of kvr.results) S.put(r.k, r.v);
   const st = await streakOf(S, w.pk, str.results),
     sc = await scoreOf(S, w.pk, [sp.results[0], sa.results[0], ss.results[0]]);
-  let wal = await walletEnsure(S, w.pk, sc.ok);
+  let wal = await walletEnsure(S, w.pk, sc.cok);
   if (!isKo(w.pk))
     for (const it of SHOP)
       if (it.ach && !wal.own?.[it.id] && ACH[it.ach]?.(st)) {
@@ -1035,7 +1035,7 @@ async function home(S, w, b) {
     rank: { ...rk, up },
     xp: sc.score,
     xpFree: Math.max(0, sc.score - (wal.xs || 0)),
-    coins: coinsOf(wal, sc.ok),
+    coins: coinsOf(wal, sc.cok),
     inv: { fz: wal.fz || 0, h5: wal.h5 || 0, hn: wal.hn || 0 },
     own: Object.keys(wal.own || {}),
     fr: wal.fr || '',
@@ -1092,14 +1092,14 @@ export const PUBLIC_V33 = {
     if (!it) return { err: 'item' };
     const t = tNow(S, b),
       sc = await scoreOf(S, w.pk),
-      wal = await walletEnsure(S, w.pk, sc.ok);
+      wal = await walletEnsure(S, w.pk, sc.cok);
     if (it.cos && wal.own?.[it.id]) return { err: 'owned' };
     if (it.ach) return { err: 'ach' };
     if (!onSale(it, t)) return { err: 'item' };
     const P = priceOf(it, t);
     const nx = it.days ? (wal.pt || 0) + it.every * DAY : 0;
     if (nx > t) return { err: 'month', next: nx }; // Premium tanga evaziga — `every` kunda bir marta
-    const bal = coinsOf(wal, sc.ok);
+    const bal = coinsOf(wal, sc.cok);
     if (bal < P) return { err: 'coins', need: P, have: bal };
     const have = `? - ${J('$.o0')} + ${J('$.b')} - ${J('$.s')} >= ${P}`,
       sets = [['$.s', J('$.s') + ' + ' + P]];
@@ -1117,7 +1117,7 @@ export const PUBLIC_V33 = {
       where += ` AND ${J('$.' + it.id)} < ${it.max}`;
     }
     if (it.lim && !(await limTake(S, it))) return { err: 'sold' };
-    if (!(await wAtomic(S, w.pk, sets, where, [sc.ok]))) {
+    if (!(await wAtomic(S, w.pk, sets, where, [sc.cok]))) {
       if (it.lim) await limGive(S, it);
       return { err: 'retry' };
     }
@@ -1128,13 +1128,13 @@ export const PUBLIC_V33 = {
         ok: 1,
         id: it.id,
         until: await grantDays(S, w.pk, it.days, 'shop'),
-        coins: coinsOf(nw, sc.ok),
+        coins: coinsOf(nw, sc.cok),
         premAt: nw.pt + it.every * DAY,
       }; // 'shop' — faol pullik obuna manbasi saqlanadi (premium.mjs BONUS_SRC)
     return {
       ok: 1,
       id: it.id,
-      coins: coinsOf(nw, sc.ok),
+      coins: coinsOf(nw, sc.cok),
       inv: { fz: nw.fz || 0, h5: nw.h5 || 0, hn: nw.hn || 0 },
       own: Object.keys(nw.own || {}),
     };
@@ -1503,14 +1503,14 @@ async function examPrize(S, w, res, late) {
 // Jonli o'yin kuchaytirgichi (sayt3.mjs live.pu): balans yetsa — atomar yechiladi (shop.buy sharti bilan bir xil)
 export async function spendCoins(S, pk, n) {
   if (isKo(pk)) return false;
-  const ok = (await scoreOf(S, pk)).ok;
+  const ok = (await scoreOf(S, pk)).cok;
   await walletEnsure(S, pk, ok);
   return wAtomic(S, pk, [['$.s', J('$.s') + ' + ' + n]], `? - ${J('$.o0')} + ${J('$.b')} - ${J('$.s')} >= ${n}`, [ok]);
 }
 // 16.11 Mini App v6 jokerlari (mini6.mjs m6.jk): atomar yechish (spendCoins sharti) + yangi balans
 export async function coinSpend(S, pk, n) {
   if (isKo(pk)) return { ok: false, coin: 0 };
-  const ok = (await scoreOf(S, pk)).ok;
+  const ok = (await scoreOf(S, pk)).cok;
   await walletEnsure(S, pk, ok);
   const done = await wAtomic(
     S,
@@ -1522,6 +1522,6 @@ export async function coinSpend(S, pk, n) {
   return { ok: done, coin: coinsOf((await walGet(S, pk)) || {}, ok) };
 }
 export async function giveCoins(S, pk, n) {
-  await walletEnsure(S, pk, (await scoreOf(S, pk)).ok);
+  await walletEnsure(S, pk, (await scoreOf(S, pk)).cok);
   return addCoins(S, pk, n);
 }

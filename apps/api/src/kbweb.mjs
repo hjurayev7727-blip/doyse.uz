@@ -2,7 +2,7 @@
 // Hamyon — akkauntniki (w3t_<tg>): fan profili bo'lsa walletEnsure (profillar qo'shiladi), bo'lmasa bo'sh akkaunt hamyoni ochiladi.
 // Maydonlar hamyondagi kbd, kbn (16.11: Mini App dagi eski kb.get / kb.olish olib tashlandi — hech kim chaqirmasdi).
 import { who } from './sayt.mjs';
-import { walletEnsure } from './hamyon.mjs';
+import { walletEnsure, COK_JSON_SQL } from './hamyon.mjs';
 import { scoreOf, DAY } from './engage.mjs';
 import { COIN } from './v33.mjs';
 import { KB, kbStep } from './kb.mjs';
@@ -12,7 +12,7 @@ const tNow = (S, b) => (b?.tt && /^http:\/\/127\.0\.0\.1[:/]/.test(S.env?.TG_API
 
 async function accWallet(S, tg) {
   const pk = (await S.db.prepare('SELECT pk FROM mem WHERE tg = ? ORDER BY pk LIMIT 1').bind(tg).first())?.pk;
-  if (pk) return walletEnsure(S, pk, (await scoreOf(S, pk)).ok, COIN.welcome);
+  if (pk) return walletEnsure(S, pk, (await scoreOf(S, pk)).cok, COIN.welcome);
   const k = 'w3t_' + tg;
   await S.db
     .prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)')
@@ -21,18 +21,11 @@ async function accWallet(S, tg) {
   S.cache.delete(k);
   return S.get(k);
 }
-// tanga = profillarning to'g'ri javoblari − o0 + bonus − sarf (v33 coinsOf bilan bir xil)
+// tanga = profillarning tanga javoblari (hamyon.mjs COIN_RULE) − o0 + bonus − sarf (v33 coinsOf bilan bir xil)
 async function balance(S, W) {
   const pks = Object.keys(W?.pks || {});
-  const ok = pks.length
-    ? (
-        await S.db
-          .prepare('SELECT COALESCE(SUM(ok), 0) ok FROM act WHERE pk IN (SELECT value FROM json_each(?))')
-          .bind(JSON.stringify(pks))
-          .first()
-      ).ok
-    : 0;
-  return Math.max(0, ok - (W?.o0 || 0) + (W?.b || 0) - (W?.s || 0));
+  const ok = pks.length ? (await S.db.prepare(`SELECT ${COK_JSON_SQL} ok`).bind(JSON.stringify(pks)).first()).ok : 0;
+  return Math.max(0, Math.floor(ok - (W?.o0 || 0) + (W?.b || 0) - (W?.s || 0)));
 }
 
 export const PUBLIC_KBWEB = {

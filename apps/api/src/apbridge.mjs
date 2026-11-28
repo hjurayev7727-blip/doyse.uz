@@ -31,9 +31,9 @@ async function pkOf(S, tg) {
   return results.map(r => r.pk).find(pk => !String(pk).startsWith('ko_')) ?? null;
 }
 async function view(S, pk) {
-  const ok = (await scoreOf(S, pk)).ok,
+  const ok = (await scoreOf(S, pk)).cok,
     w = await walletEnsure(S, pk, ok, COIN.welcome);
-  return { ok, w, coin: Math.max(0, ok - (w.o0 || 0) + (w.b || 0) - (w.s || 0)) };
+  return { ok, w, coin: Math.max(0, Math.floor(ok - (w.o0 || 0) + (w.b || 0) - (w.s || 0))) };
 }
 // Bir martalik amal (16.11 audit): kalit belgisi (kv apk_*, {t, x}) va hamyon o'zgarishi — bitta batch (tranzaksiya).
 // Belgi faqat shart (where) bajarilsa yoziladi; hamyon faqat belgida shu chaqiruvning x tokeni bo'lsa o'zgaradi.

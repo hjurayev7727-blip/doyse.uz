@@ -168,8 +168,8 @@ ok(
   );
   const st = await call('duel.state', { stok: A.stok, id: s.id });
   ok(
-    st.st === 'end' && st.prize === 540 && (await coinBal(mkS(), A.pk)) === a0 - 300 + 540 + 7,
-    'stavka: g‘olib 540 oldi (+7 to‘g‘ri javob)',
+    st.st === 'end' && st.prize === 540 && (await coinBal(mkS(), A.pk)) === a0 - 300 + 540,
+    'stavka: g‘olib 540 oldi (7 to‘g‘ri javob < 10 — 28.11 qoidasida tanga yo‘q)',
     { p: st.prize, bal: await coinBal(mkS(), A.pk), a0 },
   );
 }

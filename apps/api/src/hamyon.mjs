@@ -3,6 +3,14 @@
 // Eski w3_<pk> o'chirilmaydi (iz bo'lib qoladi): profil birinchi kirganda bir marta qo'shiladi, keyin faqat w3t_ ga yoziladi.
 import { now } from './util.mjs';
 
+// 28.11 (egasi): tanga 28.11 dan — har kun akkaunt bo'yicha ⌊to'g'ri/10⌋, kuniga ≤ 30; oldingi javoblar tanga bermaydi.
+// Hamyon formulasi: tanga = cok − o0 + b − s, cok — shu qoida bo'yicha son (XP dagi ok emas).
+export const COIN_RULE = { from: '2026-11-28', per: 10, day: 30 };
+// pks — profillar to'plami SQL i (masalan «(SELECT value FROM json_each(?))»), alias — act jadvali nomi
+export const cokOf = (pks, a = 'act') =>
+  `(SELECT COALESCE(SUM(c), 0) FROM (SELECT MIN(SUM(${a}.ok) / ${COIN_RULE.per}, ${COIN_RULE.day}) c FROM act ${a === 'act' ? '' : a} WHERE ${a}.pk IN ${pks} AND ${a}.day >= '${COIN_RULE.from}' GROUP BY ${a}.day))`;
+export const COK_JSON_SQL = cokOf('(SELECT value FROM json_each(?))');
+
 const TG = new WeakMap(); // so'rov ichida pk → tg (har Store uchun alohida)
 export async function tgOf(S, pk) {
   if (!TG.has(S)) TG.set(S, new Map());
@@ -67,7 +75,7 @@ export async function walletEnsure(S, pk, okTotal, welcome) {
     const raw = (await S.db.prepare('SELECT v FROM kv WHERE k = ?').bind(k).first())?.v ?? null,
       W = raw ? JSON.parse(raw) : null;
     const { results: rows } = await S.db
-      .prepare('SELECT m.pk, (SELECT COALESCE(SUM(a.ok), 0) FROM act a WHERE a.pk = m.pk) ok FROM mem m WHERE m.tg = ?')
+      .prepare(`SELECT m.pk, ${cokOf('(m.pk)', 'a')} ok FROM mem m WHERE m.tg = ?`)
       .bind(tg)
       .all();
     const miss = rows.filter(r => !W?.pks?.[r.pk]);
@@ -105,7 +113,7 @@ export async function walletMove(S, from, to) {
   const F = JSON.parse(rf),
     okF = (
       await S.db
-        .prepare('SELECT COALESCE(SUM(ok), 0) ok FROM act WHERE pk IN (SELECT value FROM json_each(?))')
+        .prepare(`SELECT ${COK_JSON_SQL} ok`)
         .bind(JSON.stringify(Object.keys(F.pks || {})))
         .first()
     ).ok;

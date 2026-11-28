@@ -4,6 +4,7 @@
 //  • kechki 20:00 «streak xavf ostida», qaytarish (ro'yxat tugatilmagan, 3 va 7 kun faolsiz), A+ Huquq (sesh/juma)
 //  • referal (ikkalasiga +3 kun), xabar limiti (kuniga 3 ta; seminar/to'lov/muhim xabarlar bundan tashqari)
 import { fmtSrc } from './manba.mjs';
+import { cokOf } from './hamyon.mjs';
 import { now, dayTK, miniUrl } from './util.mjs';
 import { tgApi, enqueue, chatFix, blockVal } from './outbox.mjs';
 import { QZ as QZ0 } from './quiz_data.mjs';
@@ -254,11 +255,15 @@ export async function streakOf(S, pk, rows) {
   }
   return { streak: s, today: td, best, alive: td >= STREAK_N };
 }
+// cok — tanga beradigan javoblar (hamyon.mjs COIN_RULE), ok — XP/unvon uchun o'zgarmagan
+const COK_SQL = cokOf(PKS);
 export const scoreSql = (S, pk) => [
   S.db
     .prepare(`SELECT json_object('xp', COALESCE(SUM(json_extract(json, '$.xp')), 0)) json FROM prog WHERE k IN ${PKS}`)
     .bind(pk),
-  S.db.prepare(`SELECT COALESCE(SUM(n),0) n, COALESCE(SUM(ok),0) ok FROM act WHERE pk IN ${PKS}`).bind(pk),
+  S.db
+    .prepare(`SELECT COALESCE(SUM(n),0) n, COALESCE(SUM(ok),0) ok, ${COK_SQL} cok FROM act WHERE pk IN ${PKS}`)
+    .bind(pk),
   S.db
     .prepare(
       `SELECT json_object('xp', COALESCE(SUM(json_extract(v, '$.xp')), 0)) v FROM kv WHERE k IN (SELECT 'sx_' || pk FROM ${PKS})`,
@@ -279,7 +284,7 @@ export async function scoreOf(S, pk, pre) {
   try {
     sx = Number(JSON.parse(sxr?.v || '{}').xp) || 0;
   } catch {}
-  return { xp, n: a.n, ok: a.ok, sx, score: xp + 2 * a.ok + sx };
+  return { xp, n: a.n, ok: a.ok, cok: a.cok || 0, sx, score: xp + 2 * a.ok + sx };
 }
 
 // faollikdan keyin: nishonlar, unvon, referal

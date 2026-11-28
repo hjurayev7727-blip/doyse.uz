@@ -49,3 +49,8 @@ Kod yozildi (pastdagi jadval), prodda emas. Mini App dizayni (`namuna-2811`) va 
 | 18, 19 | 4f633e2, 8956eb0, 733c06b | bozor (sotuvchiga 90%), ustoz mukofoti (backend), admin: jurnal va blok |
 
 Ochiq: saytdagi (kompyuter) o'yinlar hozir tanga bermaydi — ular ham serverda baholanishi kerak; ustoz mukofoti uchun ustoz panelida tugma; A+ rasmiy sinovi hozir bepul va cheklovsiz — tangaga ochadigan narsa yo'q.
+
+## 28.11 kechqurun — tanga qoidasi o'zgardi (egasi 4-poll)
+- Tanga 28.11 dan hisoblanadi: har kun akkaunt bo'yicha ⌊to'g'ri javob / 10⌋, kuniga ≤ 30 (`apps/api/src/hamyon.mjs` COIN_RULE). XP/unvon o'zgarmadi.
+- Eski qoldiq, bonus va sarflar nolga tushirildi (`scripts/tanga-qayta-2811.sql`); bezaklar egasida qoldi.
+- Do'kon narxlari ÷10, tanga paketlari ÷10 (so'm o'zgarmadi), AI o'yin 30 tanga, stavkalar 5–500. Bonuslar (kirish, seriya, duel) o'zgarmadi.

@@ -177,12 +177,12 @@ A.y10home=async()=>{const r=await load('Vazifalar','y10.home');if(r)taskDraw(r)}
 A.y10c=e=>busy(e,async()=>{const r=await call('y10.claim',{id:e.dataset.id},12000);if(!bad9(r)){taskDraw(r);toast('+'+r.got+' tanga')}});
 A.y10prem=()=>paySheet('Mavsum yo‘lining ikkinchi qatori — Premium va VIP uchun.');
 /* 12. «Yarat» — bilim va o'yin generatori (26.11, egasi 8-poll). Server: web.ug.ai / web.ug.save / web.ug.mine (stok bilan).
-   Ustoz va Premium — avvalgidek; qolganlar har yaratishga 300 tanga (AI xato bersa qaytadi). O'yin Mini App ichida (startapp=u_<id>) o'ynaladi. */
+   Ustoz va Premium — avvalgidek; qolganlar har yaratishga 30 tanga (AI xato bersa qaytadi). O'yin Mini App ichida (startapp=u_<id>) o'ynaladi. */
 const UGT=[['quiz','Quiz','img/ty-mc'],['millioner','Millioner','img/ty-num'],['juft','Juftlash','img/ty-tf'],['tasnif','Tasnif','img/ty-sort'],['kross','Krossvord','img/ty-multi'],['gildirak','G‘ildirak','img/ty-mix'],
  ['tf','To‘g‘ri / noto‘g‘ri'],['xotira','Xotira'],['tartib','Tartib'],['bosh','Bo‘sh joy'],['anagram','Anagramma'],['soz','So‘z topish'],['guruh','Guruhlash'],['norma','Norma'],['katak','Katak'],['quti','Sirli quti'],['omad','Omad'],['bahs','Bahs']];
 const UGN=Object.fromEntries(UGT.map(x=>[x[0],x[1]]));
 const YR={src:'free',type:'quiz',res:null,mine:null,busy:0};
-const UERR9={coins:'Tanga yetmaydi: 300 tanga kerak.',prem:'Bu turdan foydalanish uchun Premium kerak.',month:'Bu oy uchun bepul yaratishlar tugadi.',limit:'Bugungi limit tugadi yoki juda tez — birozdan keyin.',budget:'AI oylik byudjeti tugadi.',off:'AI hozircha o‘chiq.',src:'Mavzu yoki matnni to‘liqroq yozing.',type:'Bu tur hozir ishlamaydi.',refusal:'Bu mavzuga o‘yin yaratilmadi.',ai:'AI javob bermadi — qayta urinib ko‘ring. Tanga qaytarildi.',items:'Juda kam savol qoldi — kamida 3–4 tasini saqlang.',title:'Nom juda qisqa.'};
+const UERR9={coins:'Tanga yetmaydi: 30 tanga kerak.',prem:'Bu turdan foydalanish uchun Premium kerak.',month:'Bu oy uchun bepul yaratishlar tugadi.',limit:'Bugungi limit tugadi yoki juda tez — birozdan keyin.',budget:'AI oylik byudjeti tugadi.',off:'AI hozircha o‘chiq.',src:'Mavzu yoki matnni to‘liqroq yozing.',type:'Bu tur hozir ishlamaydi.',refusal:'Bu mavzuga o‘yin yaratilmadi.',ai:'AI javob bermadi — qayta urinib ko‘ring. Tanga qaytarildi.',items:'Juda kam savol qoldi — kamida 3–4 tasini saqlang.',title:'Nom juda qisqa.'};
 const yErr=r=>{const e=r&&(r.e||r.err);toast(UERR9[e]||E9[e]||errT(r));if(e==='coins')A.coinplus&&A.coinplus()};
 const srcBtn=(k,t,off)=>'<button type="button" class="y11s'+(YR.src===k?' on':'')+'"'+(off?' disabled':' data-a="y11src" data-k="'+k+'"')+'>'+t+'</button>';
 W.m6yYarat=()=>{const cap='<div class="h2">Yarat <small>bilim va o‘yin generatori</small></div>';const typ=x=>'<button type="button" class="y4t'+(YR.type===x[0]?' y11on':'')+'" data-a="y11type" data-k="'+x[0]+'">'+pic(x[2])+'<b>'+x[1]+'</b></button>';
@@ -191,7 +191,7 @@ W.m6yYarat=()=>{const cap='<div class="h2">Yarat <small>bilim va o‘yin generat
    YR.src==='file'?'<label class="y11f"><input type="file" id="y11file" accept="application/pdf,image/*" hidden><span id="y11fn">📎 PDF yoki rasm tanlang (1,4 MB gacha)</span></label><textarea class="in" id="y11q" rows="2" maxlength="200" placeholder="Mavzu (ixtiyoriy)"></textarea>':
   '<textarea class="in" id="y11q" rows="'+(YR.src==='text'?6:2)+'" maxlength="'+(YR.src==='text'?12000:200)+'" placeholder="'+(YR.src==='text'?'Konspekt yoki matnni shu yerga qo‘ying':'Mavzu yozing: zaruriy mudofaa…')+'"></textarea>')+
   '<div class="y11src">'+srcBtn('free','✍ Mavzu')+srcBtn('text','📄 Matn')+srcBtn('file','📎 PDF / rasm')+srcBtn('bank','📚 Bazadan · bepul')+'</div>'+
-  '<button type="button" class="btn yl" data-a="y11go">✨ '+E(UGN[YR.type])+' yaratish'+(YR.src==='bank'||K.pro()?'':' · 300 tanga')+'</button>'+
+  '<button type="button" class="btn yl" data-a="y11go">✨ '+E(UGN[YR.type])+' yaratish'+(YR.src==='bank'||K.pro()?'':' · 30 tanga')+'</button>'+
   '<span class="sm" style="text-align:center">'+(K.pro()?'Premium: yaratish tangasiz':'Premium va ustozlar uchun tangasiz')+' · savollar lex.uz bilan tekshiriladi</span></div>'+
   '<div class="h2">O‘yin turi</div><div class="y4grid">'+UGT.slice(0,6).map(typ).join('')+'</div>'+
   '<button type="button" class="btn wh" data-a="y11all">Hamma turlar ('+UGT.length+')</button>'+

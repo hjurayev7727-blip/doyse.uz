@@ -1,6 +1,6 @@
 // hamyon.mjs — akkauntga bitta hamyon, eski profil hamyonlarini qo'shish (node:sqlite bilan haqiqiy SQL): node test/hamyon.unit.mjs
 import { DatabaseSync } from 'node:sqlite';
-import { walletEnsure, walletMove, wkOf } from '../src/hamyon.mjs';
+import { walletEnsure, walletMove, wkOf, cokOf, COIN_RULE } from '../src/hamyon.mjs';
 const D = new DatabaseSync(':memory:');
 D.exec(
   'CREATE TABLE kv (k TEXT PRIMARY KEY, v TEXT NOT NULL); CREATE TABLE act (pk TEXT, day TEXT, n INTEGER, ok INTEGER, PRIMARY KEY (pk, day)); CREATE TABLE mem (pk TEXT PRIMARY KEY, tg INTEGER, fan TEXT)',
@@ -39,12 +39,17 @@ const mkS = () => {
   return S;
 };
 const put = (k, v) => D.prepare('INSERT OR REPLACE INTO kv (k, v) VALUES (?, ?)').run(k, JSON.stringify(v));
-const act = (pk, ok) =>
+// 28.11 qoidasi: c tanga = 10·c to'g'ri javob; kunlik chegaraga (30) urilmasligi uchun har 30 tanga — alohida kun
+let dayN = 0;
+const ins = (pk, day, ok) =>
   D.prepare(
     'INSERT INTO act (pk, day, n, ok) VALUES (?, ?, ?, ?) ON CONFLICT(pk, day) DO UPDATE SET n = n + excluded.n, ok = ok + excluded.ok',
-  ).run(pk, '2026-11-12', ok, ok);
-const okAll = tg =>
-  D.prepare('SELECT COALESCE(SUM(ok), 0) ok FROM act WHERE pk IN (SELECT pk FROM mem WHERE tg = ?)').get(tg).ok;
+  ).run(pk, day, ok, ok);
+const act = (pk, c) => {
+  for (; c > 0; c -= COIN_RULE.day)
+    ins(pk, `2026-12-${String(++dayN).padStart(2, '0')}`, Math.min(c, COIN_RULE.day) * COIN_RULE.per);
+};
+const okAll = tg => D.prepare(`SELECT ${cokOf('(SELECT pk FROM mem WHERE tg = ?)')} ok`).get(tg).ok;
 const coins = (w, ok) => Math.max(0, ok - (w.o0 || 0) + (w.b || 0) - (w.s || 0)); // v33.coinsOf
 let pass = 0;
 const bad = [];
@@ -129,6 +134,17 @@ W = JSON.parse(D.prepare("SELECT v FROM kv WHERE k = 'w3t_9140'").get().v);
 ok(
   coins(W, okAll(9140)) === 205 && W.pks.pE && W.pks.pF && !D.prepare("SELECT 1 FROM kv WHERE k = 'w3t_9141'").get(),
   "akkaunt ko'chirildi: 155 + 50 = 205: " + coins(W, okAll(9140)),
+);
+// 28.11: qoida — 28.11 dan oldingi javoblar, 10 dan kami tanga bermaydi; kuniga ≤ 30 (akkaunt bo'yicha)
+D.exec("INSERT INTO mem VALUES ('pR1', 9150, 'jh'), ('pR2', 9150, 'dhn')");
+ins('pR1', '2026-11-27', 5000);
+ins('pR1', '2026-11-28', 19);
+ins('pR1', '2026-11-29', 400);
+ins('pR2', '2026-11-29', 400);
+ins('pR2', '2026-11-30', 25);
+ok(
+  okAll(9150) === 1 + 30 + 2,
+  'qoida: 28.11 dan, ⌊/10⌋, kuniga ≤ 30 (ikki profil bir kunda — bitta chegara): ' + okAll(9150),
 );
 console.log(`hamyon: ${pass} o'tdi, ${bad.length} yiqildi`);
 for (const b of bad) console.log('  ✗', b);

@@ -333,7 +333,7 @@ function topicSheet(i){const T=topics(),t=T[i];if(!t)return;TI=i;const cap=capN(
 function pkSet(n){const R2=R.querySelector('#k-pkR');if(!R2)return;const MX=+R2.dataset.mx,cap=capN(),v=Math.max(5,Math.min(n,cap||MX,MX));PK=v;R2.value=v;
  R2.style.setProperty('--f',((v-5)/(MX-5)*100)+'%');R2.style.setProperty('--lk',(cap?Math.min(100,(cap-5)/(MX-5)*100):100)+'%');
  const all=!cap&&v>=MX;R.querySelector('#k-pkN').textContent=all?'Hammasi':v;R.querySelector('#k-pkU').textContent=all?'':'savol';R.querySelector('#k-pkT').textContent=all?'hammasi':v;
- R.querySelector('#k-pkM').textContent=all?'mavzudagi hamma savol · har to‘g‘ri javobga 🪙':'≈ '+Math.max(2,Math.round(v*0.6))+' daqiqa · +'+(v+5)+' 🪙 gacha';   // to‘g‘ri javob 1 🪙 + yakun bonusi 5 (mini6 TQ.bonus)
+ R.querySelector('#k-pkM').textContent=all?'mavzudagi hamma savol · har 10 to‘g‘ri javobga 🪙':'≈ '+Math.max(2,Math.round(v*0.6))+' daqiqa · +'+(Math.floor(v/10)+5)+' 🪙 gacha';   // to‘g‘ri javob 1 🪙 + yakun bonusi 5 (mini6 TQ.bonus)
  const m=v<=10?'salom':v<=20?'golib':'hayrat',X=R.querySelector('#k-sldX');if(X.dataset.m!==m){X.dataset.m=m;X.innerHTML=XDs(m,70)}}
 
 /* ---------- savol: normallashtirish ---------- */
@@ -999,7 +999,7 @@ const A={
  diag:()=>sheet(shh('compass','y','Diagnostika',pro()?'cheklovsiz':'1/kun bepul')+'<p style="font-weight:600">Savollar hamma mavzulardan. Natijaga qarab darajangizni va qaysi mavzudan boshlashni aytamiz.</p><button type="button" class="btn yl" data-a="diaggo">▶ Boshlash</button>'),
  diaggo:e=>busy(e,startDiag),
  duel:()=>{const st=S.stk||0,c=n=>'<button type="button" data-a="stk" data-n="'+n+'" aria-pressed="'+(st===n)+'">'+(n?fmt(n):'Yo‘q')+'</button>';
-  sheet(shh('swords','o','Duel','10 savol')+'<div class="n-stk"><span class="sm">Stavka</span><div>'+[0,50,100,500,1000,5000].map(c).join('')+'</div></div><button type="button" class="btn yl" data-a="duelgo">Tasodifiy raqib</button><button type="button" class="btn wh" data-a="fduel">Do‘stni chaqirish'+(st?' · '+fmt(st)+' tanga':'')+'</button>')},
+  sheet(shh('swords','o','Duel','10 savol')+'<div class="n-stk"><span class="sm">Stavka</span><div>'+[0,5,10,50,100,500].map(c).join('')+'</div></div><button type="button" class="btn yl" data-a="duelgo">Tasodifiy raqib</button><button type="button" class="btn wh" data-a="fduel">Do‘stni chaqirish'+(st?' · '+fmt(st)+' tanga':'')+'</button>')},
  stk:e=>{S.stk=+e.dataset.n||0;A.duel()},
  bzsell:()=>{const H=S.H||{},own=new Set(H.own||[]),L=(H.shop||[]).filter(x=>own.has(x.id)&&x.cos&&x.cos!=='m6'&&!x.ach);
   sheet(shh('coin','y','Bezagimni sotish','')+(L.length?L.map(x=>'<div class="n-sell"><b>'+E(x.ic||'')+' '+E(x.n)+'</b><input type="number" inputmode="numeric" min="10" id="k-bz-'+E(x.id)+'" value="'+(x.was||x.p)+'" aria-label="Narx"><button type="button" class="btn yl sm2" data-a="bzput" data-k="'+E(x.id)+'">Sotish</button></div>').join(''):'<span class="sm">Sotish uchun bezak yo‘q</span>'))},

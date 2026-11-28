@@ -284,8 +284,8 @@ ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: blokl
   put('bzs_' + V.pk, { id: 'S1', cs: [0, 1, 2, 3], ts: Date.now() - 60e3 });
   const bd = await PUBLIC_MODES['blitz.done'](mkS(), { stok: V.stok, sid: 'S1', ans: [0, 1, 0, 3] });
   ok(
-    bd.ok && bd.right === 3 && (await coinBal(mkS(), V.pk)) === b0 + 3,
-    'tanga: blits server baholadi (3 to‘g‘ri = 3 tanga) ' + JSON.stringify(bd),
+    bd.ok && bd.right === 3 && (await coinBal(mkS(), V.pk)) === b0,
+    'tanga: blits server baholadi (3 to‘g‘ri < 10 — 28.11 qoidasida tanga yo‘q) ' + JSON.stringify(bd),
   );
   ok(
     (await PUBLIC_MODES['blitz.done'](mkS(), { stok: V.stok, sid: 'S1', ans: [0, 1, 2, 3] })).err === 'nosess',
@@ -431,8 +431,8 @@ ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
   put('aib_' + new Date().toISOString().slice(0, 7), { usd: 0, n: 0 });
   ENV.AI_ON = '1';
   const G = await user(9201, 'Generator Talaba');
-  const { giveCoins: gc } = await import('../src/v33.mjs');
-  await gc(mkS(), G.pk, 100);
+  const { giveCoins: gc, spendCoins: sp } = await import('../src/v33.mjs');
+  await sp(mkS(), G.pk, (await home(G)) - (UG_COIN - 1)); // 28.11: narx 30 < xush kelibsiz 50 — balans narxdan 1 kam
   const c0 = await home(G);
   ok(
     (await P4['web.ug.ai'](mkS(), { stok: G.stok, type: 'quiz', src: 'free', topic: 'Zaruriy mudofaa chegarasi' }))
@@ -448,7 +448,7 @@ ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
   });
   ok(
     g1.ok && g1.items.length >= 3 && (await home(G)) === c0 + 400 - UG_COIN,
-    'yarat: AI o‘yin, 300 tanga yechildi ' + JSON.stringify([g1.err, c0, await home(G)]),
+    'yarat: AI o‘yin, UG_COIN tanga yechildi ' + JSON.stringify([g1.err, c0, await home(G)]),
   );
   const sv = await P3['web.ug.save'](mkS(), {
     stok: G.stok,
