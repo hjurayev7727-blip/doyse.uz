@@ -279,7 +279,13 @@ const RL_D1 = {
   top: [120, 600],
   'sub.trial': [10, 3600],
 };
+// 28.11 audit (DOY-0030): kirish/token va ochiq dars pulti — faqat IP bo'yicha (tanadagi token har so'rovda almashtirilishi mumkin)
+const RL_IP = { 'od.cmd': [900, 600], 'od.sv': [300, 600], 'od.st': [600, 600] },
+  LOGIN_RL = [60, 600]; // sinf bitta NAT ortida kirsa ham yetadi
+const ipRl = a => RL_IP[a] || (/^(web\.login\.|tg\.alogin|web\.tok|web\.admtok)/.test(a) ? LOGIN_RL : null);
 async function d1Slow(S, a, b) {
+  const I = ipRl(a);
+  if (I) return !!b._ip && !(await rl(S, 'i' + a + ':' + (await sha(String(b._ip))).slice(0, 20), I[0], I[1]));
   const L = RL_D1[a];
   if (!L) return false;
   const who = b.stok || b.token || (b.gr && b.name ? b.gr + '|' + b.name : '') || b._ip;

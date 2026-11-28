@@ -1,7 +1,8 @@
 // 30.10.2026 ochiq dars «Jinoiy to‘da izidan»: doyse.uz/od/ (Dars.html, proyektor) ↔ doyse.uz/od/pult.html (ustoz telefoni).
 // Kanal — Dars.html yasagan tasodifiy kalit (pult QR ichida); faqat navigatsiya buyruqlari, hech qanday shaxsiy ma'lumot yo'q.
 // Dars.html har ~0,7 s od.get so'raydi; pult — od.cmd yuboradi va od.get dagi st (joriy ekran) ni ko'rsatadi.
-// shortcut: od_<kalit> qatorlari o'chirilmaydi (bir dars — 1 qator), ko'p darsda ishlatilsa tozalash cron'i qo'shilsin.
+// 28.11: od_/odv_/ods_ qatorlari 30 kundan keyin kunlik cron'da o'chadi; yozuv amallari IP bo'yicha D1 limitida (index.mjs RL_IP).
+// shortcut: boshqaruv kaliti QR dagi tasodifiy kalitning o'zi (ustoz login'i yo'q) — pult QR'ini ko'rgan kishi boshqara oladi; ustoz tokeni pult UX'i bilan birga.
 import { now } from './util.mjs';
 
 const key = k => (/^[a-z0-9]{16,40}$/.test(String(k || '')) ? 'od_' + k : null);
@@ -90,6 +91,7 @@ export const PUBLIC_OD = {
         gm: x.gm ? 1 : 0,
         j: x.j ?? null,
         sc: x.sc ?? null,
+        at: now(), // 28.11: kunlik cron 30 kundan eski kanallarni tozalaydi (ops.mjs kvTtl)
       }; // gm — ekran o'yin boshlanadigan joyda (pult «Keyingi» o'yinni boshlaydi)
     if (JSON.stringify(st).length > 3000) return { err: 'big' }; // javob kaliti (j) va ballar (sc) — kichik obyektlar
     await S.set('ods_' + k.slice(3), st); // alohida kalit — od.cmd bilan poyga yo'q

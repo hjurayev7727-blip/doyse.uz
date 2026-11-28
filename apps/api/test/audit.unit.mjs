@@ -115,7 +115,7 @@ ok(
 ok((await who(S(), s.token))?.tg === 77 && !(await who(S(), 'a'.repeat(32))), 'who: yangi sessiya');
 put('ws_' + 'b'.repeat(32), JSON.stringify({ tg: 78, name: 'Eski', exp: T + DAY }));
 ok((await who(S(), 'b'.repeat(32)))?.tg === 78, 'who: eski ochiq sessiya hamon ishlaydi');
-// 18.11 (egasi): «chiqmaguncha» — muddati yaqinlashgan sessiya 1 yilga uzayadi
+// 28.11 (egasi, DOY-0030): muddati yaqinlashgan sessiya 90 kunga uzayadi; 1 yillik eskisi ham 90 kunga tushadi
 const tmp = await session(S(), 79, 'Vali'),
   hk = 'ws_' + (await sha('ws:' + tmp.token));
 D.prepare('UPDATE kv SET v = ? WHERE k = ?').run(
@@ -126,8 +126,9 @@ const ss = S();
 await who(ss, tmp.token);
 await new Promise(r => setTimeout(r, 50));
 ok(
-  JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get(hk).v).exp > Date.now() + 360 * DAY,
-  'who: faol sessiya 1 yilga uzayadi',
+  JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get(hk).v).exp > Date.now() + 89 * DAY &&
+    JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get(hk).v).exp <= Date.now() + 90 * DAY,
+  'who: faol sessiya 90 kunga uzayadi',
 );
 
 // D1 hisoblagich: first() ham sanaladi

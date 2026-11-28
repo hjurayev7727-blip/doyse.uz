@@ -8,7 +8,7 @@ import { FAN_DEF, enrollments, useEnroll, webJoin, fanList } from './fan.mjs';
 import { getUser, learner } from './tg.mjs';
 import { memByTg } from './mem.mjs';
 import { addAct } from './engage.mjs';
-import { now, sha, kvUpdate } from './util.mjs';
+import { now, sha, kvUpdate, safeEq } from './util.mjs';
 import { onPlay, ugPremium, premiumOwn } from './sayt3.mjs';
 import { extPrem } from './premium.mjs'; // 14.11 kirish qoidasi: web.fans da VIP holati (sayt «harakat» yordamchisi uchun)
 import { rl } from './sayt4.mjs';
@@ -150,9 +150,10 @@ export function oyinGet(id, n = 10) {
 // 16.11 audit: sessiya bazada tokenning xeshi bilan (ws_<sha256>) — baza nusxasi sizsa ham sessiyani o'g'irlab bo'lmaydi.
 // Eski ochiq kalitlar (ws_<token>, 30 kunda o'zi tugaydi) hamon o'qiladi.
 const wsKey = async tok => 'ws_' + (await sha('ws:' + tok));
+const SESS = 90 * DAY; // 28.11 (egasi, DOY-0030 poll): 1 yil o'rniga 90 kun; faol foydalanuvchida har kuni uzayadi
 export async function session(S, tg, name) {
   const tok = rnd(32);
-  await S.set(await wsKey(tok), { tg, name: String(name || '').slice(0, 60), exp: now() + 365 * DAY }); // 18.11 (egasi): chiqmaguncha — 1 yil, har kirishda uzayadi (who)
+  await S.set(await wsKey(tok), { tg, name: String(name || '').slice(0, 60), exp: now() + SESS });
   return { ok: 1, token: tok, name: String(name || '').slice(0, 60) };
 }
 export async function who(S, tok) {
@@ -165,9 +166,9 @@ export async function who(S, tok) {
     old = !!s;
   }
   if (!s || s.exp <= now()) return null;
-  // 18.11 (egasi, 4-poll): «chiqmaguncha» — faol sessiya muddati sutkada bir marta 1 yilga uzayadi; eski ochiq kalit xeshli kalitga ko'chadi
-  if (old || s.exp - now() < 364 * DAY) {
-    const n = { ...s, exp: now() + 365 * DAY };
+  // faol sessiya muddati sutkada bir marta SESS ga uzayadi (1 yillik eski sessiyalar ham 90 kunga tushadi); eski ochiq kalit xeshli kalitga ko'chadi
+  if (old || s.exp - now() < SESS - DAY || s.exp - now() > SESS) {
+    const n = { ...s, exp: now() + SESS };
     S.later(S.set(k, n));
     if (old) S.later(S.del('ws_' + tok));
     return n;
@@ -285,7 +286,7 @@ async function tgWidgetOk(env, d) {
   const sig = [...new Uint8Array(await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(str)))]
     .map(x => x.toString(16).padStart(2, '0'))
     .join('');
-  return sig === String(d.hash);
+  return safeEq(sig, String(d.hash));
 }
 
 // monorepo: ro'yxatlar bitta joyda — packages/api/src/aplus-actions.ts (A+ ham shuni ishlatadi)

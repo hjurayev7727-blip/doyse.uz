@@ -6,7 +6,7 @@
 import { DHN_CHAT_ID, isTechMsg, logDhnMsg, sendDhn } from './tgmsg.mjs';
 import { hubLater, hubResolve } from './people.mjs';
 import { arenaOfGr, isArenaGr } from './arena.mjs';
-import { now, sha, rnd, str, strML, studentName, cleanName, rateOk, dayTK, miniUrl } from './util.mjs';
+import { now, sha, rnd, str, strML, studentName, cleanName, rateOk, dayTK, miniUrl, safeEq } from './util.mjs';
 import { ustAdd } from './sinf.mjs';
 import { GROUPS, isGroup, loadGroups } from './game.mjs';
 import { hamId, forMe, hamMention, hamJoin } from './hamjamiyat.mjs'; // 08.10: Hamjamiyat guruhi
@@ -207,7 +207,7 @@ const say = (env, chat, text, kb) =>
 
 // ---------- webhook ----------
 export async function tgWebhook(req, env, ctx, S) {
-  if (!env.TG_SECRET || req.headers.get('X-Telegram-Bot-Api-Secret-Token') !== env.TG_SECRET)
+  if (!env.TG_SECRET || !safeEq(req.headers.get('X-Telegram-Bot-Api-Secret-Token'), env.TG_SECRET))
     return new Response('forbidden', { status: 403 });
   let u;
   try {

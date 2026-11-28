@@ -133,6 +133,9 @@ export const kvTtl = t => [
   ['pg_', 'pg_\uffff', NUM, t - 30 * D_],
   ['prf_', 'prf_\uffff', NUM, t - 30 * D_], // to'lov batch belgilari
   ['aj_', 'aj_' + (t - 365 * D_).toString(36).padStart(9, '0'), 'length(k) > ?', 0], // admin jurnali — 1 yil (kalitda vaqt)
+  ['od_', 'od_￿', "json_extract(v, '$.t') < ?", t - 30 * D_], // 28.11: ochiq dars pulti kanallari — 30 kun
+  ['odv_', 'odv_￿', "json_extract(v, '$.t') < ?", t - 30 * D_],
+  ['ods_', 'ods_￿', "COALESCE(json_extract(v, '$.at'), 0) < ?", t - 30 * D_],
 ];
 // Kunlik cron: snapshot + eski snapshot/statistika/xonalarni tozalash
 export async function daily(S) {
