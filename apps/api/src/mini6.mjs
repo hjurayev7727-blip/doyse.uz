@@ -36,6 +36,7 @@ import { grMems } from './mem.mjs';
 import { SQ } from './sinov_data.mjs';
 
 // ---------- sozlamalar ----------
+export const MORE = { ai: 30, tq: 60, fu: 60 }; // 28.11: limitdan keyin yana bir marta — tanga narxi
 export const TQ = { free: 10, pro: 20, min: 5, day: 3, extra: 3, bonus: 5, bday: 5 }; // mavzu testi: tarif chegarasi, eng kam savol, bepul kunlik soni, yakunlanmagan qo'shimcha boshlash, yakun bonusi (tanga, ≥ 5 savol) va kunlik bonus soni
 export const JK = { 50: 10, mod: 15 }; // jokerlar narxi (tanga)
 export const DUEL6 = { win: 10, day: 5, ttl: 3600e3, pool: 60 }; // g'alaba tangasi, kuniga tangali g'alaba, sessiya muddati, havza hajmi
@@ -769,6 +770,41 @@ export const PUBLIC_M6 = {
   },
 
   // Haftalik reyting (`top` bilan bir xil): shohsupa, men atrofida (2 yuqori, men, 1 past), TOP-50 gacha XP
+  // 28.11 (egasi 20-poll: «tangaga hamma narsa»): limitga urilganda — tanga bilan bugun yana bir marta.
+  // Hisoblagich bittaga qaytariladi (tekshiruv kodi o'zgarmaydi). k: ai — AI so'rov, tq — mavzu testi, fu — bepul rejim (m: b blits, d diagnostika…)
+  async 'm6.more'(S, b) {
+    const w = await whoAuth(S, b);
+    if (!w) return { err: 'auth' };
+    if (isKo(w.pk)) return { err: 'ko' };
+    const k = String(b.k || ''),
+      p = MORE[k];
+    if (!p) return fail('bad');
+    const T = await tierOf(S, w),
+      d = dayTK(),
+      id = T.tg || w.pk;
+    const keys =
+      k === 'ai' ? ['y8ai_' + d + '_' + id] : k === 'tq' ? ['m6tq_' + d + '_' + id, 'm6ts_' + d + '_' + id] : null;
+    if (keys) {
+      const used = Number(await S.get(keys[0])) || 0;
+      if (!used) return fail('nolimit');
+      if (!(await coinSpend(S, w.pk, p)).ok) return { ...fail('coins'), need: p };
+      for (const x of keys) {
+        await S.db.prepare('UPDATE kv SET v = CAST(v AS INTEGER) - 1 WHERE k = ? AND CAST(v AS INTEGER) > 0').bind(x).run();
+        S.cache.delete(x);
+      }
+    } else {
+      const m = String(b.m || '').slice(0, 3),
+        fk = 'fu_' + d + '_' + w.pk,
+        u = (await S.get(fk)) || {};
+      if (!m || !u[m]) return fail('nolimit');
+      if (!(await coinSpend(S, w.pk, p)).ok) return { ...fail('coins'), need: p };
+      delete u[m];
+      await S.set(fk, u);
+      if (T.tg) await S.db.prepare('DELETE FROM kv WHERE k = ?').bind('fub_' + d + '_' + T.tg).run();
+      S.cache.delete('fub_' + d + '_' + T.tg);
+    }
+    return { ok: 1, spent: p };
+  },
   async 'm6.near'(S, b) {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };

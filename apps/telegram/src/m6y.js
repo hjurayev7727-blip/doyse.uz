@@ -4,7 +4,7 @@
 const W=window,D=document,K=W.m6k;if(!K)return;
 const {E,ic,toast,over,closeOver,call,busy,errT,share,botU,paySheet,qrSvg,A}=K;
 const ERR={pro:'Bugungi bepul sinov ishlatilgan. Premium bilan kuniga 10 ta.',limit:'Bugungi AI limiti tugadi — ertaga davom etasiz.',off:'AI hozircha o‘chiq.',budget:'AI oylik byudjeti tugadi.',short:'Matn juda qisqa.',slow:'Biroz kuting.',week:'OTM ni haftada bir marta almashtirish mumkin.',refusal:'Bu so‘rovga javob berilmadi.',ai:'AI javob bermadi — qayta urinib ko‘ring.',ko:'Talaba ko‘zi rejimida mumkin emas.'};
-const bad=r=>{if(r&&r.ok)return false;const e=r&&(r.e||r.err);if(e==='pro')paySheet(ERR.pro);else toast(ERR[e]||errT(r));return true};
+const bad=r=>{if(r&&r.ok)return false;const e=r&&(r.e||r.err);if((e==='pro'||e==='limit')&&W.m6more)W.m6more('ai','',null);else if(e==='pro')paySheet(ERR.pro);else toast(ERR[e]||errT(r));return true};   // 28.11: AI limiti — tanga bilan davom
 const q$=s=>K.R().querySelector(s);
 const open=(title,h)=>over(title,'<div class="y8">'+h+'</div>','y8');
 const set=h=>{const e=q$('#k-y8 .y8');if(e)e.innerHTML=h};

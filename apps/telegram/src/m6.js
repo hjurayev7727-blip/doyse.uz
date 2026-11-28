@@ -433,7 +433,7 @@ async function busy(el,f){if(el&&el.dataset.busy)return;if(el){el.dataset.busy=1
 async function startTopic(i,btn){const t=topics()[i];if(!t)return;
  const all=!capN()&&PK>=+(R.querySelector('#k-pkR')||{dataset:{mx:999}}).dataset.mx;
  const r=await call('m6.tq',{fan:fanId(),topic:t.id,n:all?999:PK,types:[...TS],lang:LNG()},15000);const er=R.querySelector('#k-tqE');
- if(ER(r)==='limit'){const was=S.T&&S.T.tq?+S.T.tq.left:0;if(S.T&&S.T.tq)S.T.tq.left=0;return paySheet(was>0?'Bugun juda ko‘p mashq boshlandi va yakunlanmadi. Boshlangan mashqni oxirigacha ishlang — ertaga yana '+dayN()+' ta, yoki Premium bilan cheksiz.':'Bugungi bepul mashqlar tugadi. Ertaga yana '+dayN()+' ta — yoki Premium bilan cheksiz.')}
+ if(ER(r)==='limit'){if(S.T&&S.T.tq)S.T.tq.left=0;return moreSheet('tq','',null)}
  if(ER(r)==='cap'){return paySheet('Bu tarifda '+(r.cap||capN())+' tagacha savol. Ko‘prog‘i — '+(pro()?'VIP’da (cheklovsiz)':'Premium va VIP’da')+'.')}
  if(!r||!r.ok){if(er){er.textContent=errT(r);er.hidden=false}else toast(errT(r));return}
  if(!r.qs.length){if(er){er.textContent=TS.size?'Bu turdagi savol bu mavzuda yo‘q — boshqa tur tanlang.':'Bu mavzuning savollari hali tayyor emas.';er.hidden=false}return}
@@ -447,8 +447,8 @@ async function startXk(){if(S.mode==='sert'){const r=await call('sert.xk',{},120
   return sheet(shh('target','o','Aqlli mashq','Xatolar va zaif mavzular')+'<div class="emp" style="padding:6px">'+XDs('salom',90)+'<b>'+(H.xk&&H.xk.total?'Bugun takrorlash yo‘q':'Hali xatolar yo‘q')+'</b><span class="sm">'+(H.xk&&H.xk.total?'Xatolar 1, 3 va 7 kundan keyin qayta beriladi — kerakli kuni shu yerda chiqadi.':'Biror mavzuni ishlang — xato qilgan savollaringiz shu yerga yig‘iladi va kerakli vaqtda qayta beriladi.')+'</span></div><button type="button" class="btn yl" data-a="tab" data-tab="1">Mavzularga</button>')}
  const r=await call('xk.due',{n:10},12000);if(!r||!r.ok||!r.qs||!r.qs.length)return toast(r&&r.ok?'Takrorlash uchun savol yo‘q':errT(r));
  quiz({kind:'xk',qs:r.qs,no:'AQ',title:'Aqlli mashq · xatolaringiz',again:1})}
-async function startDiag(){const sb=S.mode==='sert',bk=sb?{bank:'sert'}:{};const r=await call('diag.start',bk,12000);if(ER(r)==='kam')return toast('Sertifikat bankida savol hali kam');if(ER(r)==='limit')return paySheet('Bepul tarifda Diagnostika kuniga 1 marta. Premium bilan cheklovsiz.');if(!r||!r.qs)return toast(errT(r));quiz({kind:'diag',bank:sb?'sert':'',qs:r.qs,no:'DG',title:sb?'Sertifikat diagnostikasi · 40 qonun':'Diagnostika'})}
-async function startBlitz(){const sb=S.mode==='sert';const r=await call('blitz.start',sb?{bank:'sert'}:{},12000);if(ER(r)==='kam')return toast('Sertifikat bankida savol hali kam');if(ER(r)==='limit')return paySheet('Bugungi bepul Blitslar tugadi. Premium bilan cheklovsiz.');if(!r||!r.qs)return toast(errT(r));quiz({kind:'blitz',bank:sb?'sert':'',sid:r.sid,qs:r.qs,sec:r.sec||30,no:'BL',title:(sb?'Sertifikat blitsi · ':'Blits · ')+(r.sec||30)+' soniya',jk:false,again:1})}
+async function startDiag(){const sb=S.mode==='sert',bk=sb?{bank:'sert'}:{};const r=await call('diag.start',bk,12000);if(ER(r)==='kam')return toast('Sertifikat bankida savol hali kam');if(ER(r)==='limit')return moreSheet('fu','d',startDiag);if(!r||!r.qs)return toast(errT(r));quiz({kind:'diag',bank:sb?'sert':'',qs:r.qs,no:'DG',title:sb?'Sertifikat diagnostikasi · 40 qonun':'Diagnostika'})}
+async function startBlitz(){const sb=S.mode==='sert';const r=await call('blitz.start',sb?{bank:'sert'}:{},12000);if(ER(r)==='kam')return toast('Sertifikat bankida savol hali kam');if(ER(r)==='limit')return moreSheet('fu','b',startBlitz);if(!r||!r.qs)return toast(errT(r));quiz({kind:'blitz',bank:sb?'sert':'',sid:r.sid,qs:r.qs,sec:r.sec||30,no:'BL',title:(sb?'Sertifikat blitsi · ':'Blits · ')+(r.sec||30)+' soniya',jk:false,again:1})}
 async function startDuel(){const sb=S.mode==='sert',bk=sb?{bank:'sert'}:{};const r=await call('m6.duel.rand',bk,12000);if(ER(r)==='kam')return toast('Sertifikat bankida savol hali kam');if(!r||!r.ok||!r.qs)return toast(errT(r));
  const o=r.opp||{};quiz({kind:'duel',id:r.id,qs:r.qs,sec:r.per||12,no:'DU',jk:false,title:'Duel · raqib: '+(o.name||'talaba')+(o.xp!=null?' ('+fmt(o.xp)+' XP)':''),again:1})}
 async function startSer(){const r=await call('ser.get',{},12000);if(ER(r)==='locked')return toast('Keyingi qism '+(r.nextAt?tm(r.nextAt):'tez orada')+' ochiladi');if(!r||!r.ok)return toast(errT(r));
@@ -541,7 +541,7 @@ function mkSync(){const e=R.querySelector('#k-mkT');if(!e)return;const T=topics(
 // bitta so‘rov: server savollarni mavzularga teng bo‘ladi, yakunda har savol o‘z mavzusiga yoziladi
 async function mkRun(L){const ty=[...new Set((L.types||[]).map(gty).filter(k=>TY[k]))],tp=L.topics||[];if(!tp.length)return;
  const r=await call('m6.tq',{fan:fanId(),topics:tp,n:vip()?L.n:Math.min(L.n,capN()||L.n),types:ty,lang:LNG()},15000);
- if(ER(r)==='limit'){const was=S.T&&S.T.tq?+S.T.tq.left:0;if(S.T&&S.T.tq)S.T.tq.left=0;return paySheet(was>0?'Bugun juda ko‘p mashq boshlandi va yakunlanmadi. Boshlangan mashqni oxirigacha ishlang — ertaga yana '+dayN()+' ta, yoki Premium bilan cheksiz.':'Bugungi bepul mashqlar tugadi. Ertaga yana '+dayN()+' ta — yoki Premium bilan cheksiz.')}
+ if(ER(r)==='limit'){if(S.T&&S.T.tq)S.T.tq.left=0;return moreSheet('tq','',null)}
  if(!r||!r.ok)return toast(errT(r));if(!r.qs.length)return toast('Tanlangan mavzularda savol topilmadi');
  quiz({kind:'tq',fan:r.fan||fanId(),topic:tp[0],topics:r.topics||tp,ti:null,no:'OD',qs:r.qs,title:'O‘z darsingiz · '+L.name,mk:1})}
 
@@ -620,6 +620,11 @@ function qrSvg(t){try{if(!W.QRCode)return '';const div=D.createElement('div'),q=
 
 /* ---------- to‘lov ---------- */
 let PSEL='',PWHY='';
+// 28.11 (egasi: «tangaga hamma narsa»): limitga urilganda — tanga bilan yana bir marta yoki Premium
+const MORE={ai:30,tq:60,fu:60};let MOREF=null;
+function moreSheet(k,m,again){if(KOM())return toast(ERRT.ko);MOREF=again||null;
+ sheet(shh('coin','y','Yana bir marta?','')+'<button type="button" class="btn yl" data-a="more" data-k="'+k+'" data-m="'+(m||'')+'">'+ic('coin')+' '+MORE[k]+' tanga bilan davom</button><button type="button" class="btn wh" data-a="pay">Premium — cheklovsiz</button>')}
+W.m6more=moreSheet;
 async function paySheet(why){if(KOM())return toast(ERRT.ko);PWHY=why||'';
  if(!(S.sub&&S.sub.ok)){sheet(shh('crown','y','Tariflar','yuklanmoqda…')+'<div class="skel" aria-hidden="true"></div>');
   const [r,T]=await Promise.all([call('sub.status',{}),S.T?null:call('m6.tier',{})]);if(T&&T.ok)S.T=T;
@@ -1018,6 +1023,7 @@ const A={
  notif:()=>notifOpen(),
  wa:e=>{const t=tgw();try{t.requestWriteAccess(ok=>{LSS('wa',ok?1:2);e.remove();toast(ok?'Rahmat — eslatmalar botda keladi':'Ruxsat berilmadi — seriya eslatmasi kelmaydi')})}catch(x){toast('Telegram bu so‘rovni qo‘llamaydi — ilovani yangilang')}},
  chn:e=>{openL(CHN);e.textContent='Tekshirilmoqda…';const on=async()=>{if(D.hidden)return;D.removeEventListener('visibilitychange',on);const r=await call('chn.sub',{});if(r&&r.ok&&r.sub){try{sv('chnSub',1)}catch(x){}e.remove();toast('Rahmat — kanalga a’zo bo‘ldingiz'+(r.bonus?' · +'+r.bonus+' kun Premium':''))}else{e.textContent='Kanalga a’zo bo‘lish';toast('Hali a’zo emassiz — kanalda «Join» ni bosing')}};D.addEventListener('visibilitychange',on)},
+ more:e=>busy(e,async()=>{const r=await call('m6.more',{k:e.dataset.k,m:e.dataset.m});if(r&&r.ok){coinSet(Math.max(0,coins()-r.spent));closeSheet();const f=MOREF;MOREF=null;if(f)f();else toast('Ochildi — davom eting')}else if(ER(r)==='coins'){closeSheet();A.coinplus()}else toast(errT(r))}),
  pay:()=>paySheet(''),paygo:e=>busy(e,()=>payGo(e.dataset.k)),psel:e=>{PSEL=e.dataset.k;payDraw(1)},
  close:()=>closeSheet(),closeov:e=>{const o=e.closest('.ov');o&&o.remove();backBtn();render(1);if(!R.querySelector('.ov'))ovBack()},
  qexit:()=>{const q=R.querySelector('#k-qz');if(!q||q.querySelector('.cfm'))return;const d=D.createElement('div');d.className='cfm';d.setAttribute('role','alertdialog');d.innerHTML='<span>Chiqasizmi? Bu urinish natijasi saqlanmaydi.</span><button type="button" data-a="qstay">Davom etish</button><button type="button" class="r2" data-a="qquit">Chiqish</button>';q.prepend(d);d.querySelector('button').focus()},

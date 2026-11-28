@@ -301,6 +301,14 @@ ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: blokl
   const pr = await cv('shop.buy', { id: 'pr_oy' });
   ok(pr.ok && pr.until > Date.now() + 29 * 864e5, 'tanga: Premium 1 oy 3 000 tangaga ' + JSON.stringify(pr));
   ok((await PUBLIC_Y9['y9.shop'](mkS(), { stok: V.stok })).packs.find(x => x.k === '5k').b === 10, 'paket: bonus foizi ko‘rinadi');
+  // limitdan keyin tanga bilan yana bir marta
+  const { PUBLIC_M6 } = await import('../src/mini6.mjs');
+  const mo = (b2) => PUBLIC_M6['m6.more'](mkS(), { stok: V.stok, ...b2 });
+  ok((await mo({ k: 'fu', m: 'b' })).err === 'nolimit', 'more: limit yo‘q — tanga yechilmaydi');
+  const d0 = (await import('../src/util.mjs')).dayTK();
+  put('fu_' + d0 + '_' + V.pk, { b: 1 });
+  const cb = await coinBal(mkS(), V.pk), m1 = await mo({ k: 'fu', m: 'b' });
+  ok(m1.ok && (await coinBal(mkS(), V.pk)) === cb - 60, 'more: 60 tanga — blits yana ochildi ' + JSON.stringify(m1));
 }
 
 // --- 26.11: vazifalar va Mavsum yo'li ---

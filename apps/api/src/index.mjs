@@ -218,6 +218,7 @@ function reply(req, body, status = 200) {
 const KO_BLOCK = new Set([
   'm6.av.set',
   'blitz.done',
+  'm6.more',
   'prog.save',
   'act.add',
   'kun.done',
@@ -275,6 +276,7 @@ function ipSlow(a, ip) {
 const RL_D1 = {
   'act.add': [60, 600],
   'blitz.done': [60, 600],
+  'm6.more': [30, 3600],
   'pay.receipt': [6, 3600],
   'pay.new': [20, 3600],
   'shr.put': [20, 3600],
