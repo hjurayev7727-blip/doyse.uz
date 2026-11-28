@@ -36,6 +36,7 @@ export const LIGHT = `
 .pt{background:#fcf6f1!important}
 .qq,.intro h2,.intro h1{text-shadow:none!important;color:#111!important}
 .intro .art{box-shadow:none!important;background:#fff1c2!important;color:#111!important}
+.art:before,.art:after{display:none!important}
 .op,.p12-lad li,.res{box-shadow:0 8px 20px -14px rgba(90,60,0,.35)}
 .op{background:#fff!important;color:#111!important}
 .p12-box:not(.open){background:#ffc800!important;color:#111!important;box-shadow:0 8px 20px -14px rgba(90,60,0,.5)!important}
