@@ -511,6 +511,12 @@ async function coinPaid(S, o, ext) {
       .bind(o.pk, o.id)
       .first());
   await giveCoins(S, o.pk, first ? Math.round(n * (1 + FIRST_BONUS)) : n); // 28.11: birinchi xarid bonusi
+  // 28.11: taklif qilgan do'stga xariddan 10% tanga
+  const ref = await S.db
+    .prepare('SELECT u.pk FROM ref r JOIN tg_user u ON u.tg = r.by_tg WHERE r.pk = ? LIMIT 1')
+    .bind(o.pk)
+    .first();
+  if (ref?.pk && ref.pk !== o.pk) await giveCoins(S, ref.pk, Math.floor(n * 0.1));
   return { ...o, status: 'paid' };
 }
 export async function orderPaid(S, o, ext) {

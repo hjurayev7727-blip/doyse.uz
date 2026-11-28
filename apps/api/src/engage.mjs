@@ -523,6 +523,7 @@ export const optOn = (u, k) => {
 
 // ---------- referal ----------
 export const refCode = tg => Number(tg).toString(36);
+export const REF_COIN = { taklif: 200, yangi: 100, xarid: 0.1 }; // 28.11: ro'yxat bonusi va do'st xarididan ulush
 export async function refRegister(S, pk, byCode) {
   const by = parseInt(String(byCode || ''), 36);
   if (!by || !pk) return;
@@ -543,9 +544,12 @@ async function refComplete(S, pk, u) {
   if (!ch.meta.changes) return;
   const inv = await S.db.prepare('SELECT tg, pk, lang FROM tg_user WHERE tg = ?').bind(r.by_tg).first();
   await grantDays(S, pk, 3, 'ref');
+  const { giveCoins } = await import('./v33.mjs'); // 28.11 (egasi 20-poll): referal — tanga ham (statik import aylanma)
+  await giveCoins(S, pk, REF_COIN.yangi);
   if (u) enqueue(S, [msgOf(u.tg, tx(u.lang, 'refGot'))]);
   if (inv?.pk) {
     await grantDays(S, inv.pk, 3, 'ref');
+    await giveCoins(S, inv.pk, REF_COIN.taklif);
     // 25.10 Huquq oilasi: taraqqiyot (5 — elektron kitoblar, 10 — sertifikat + bosma kitob); sovg'a — xodim tekshiruvidan keyin
     const a = Number(
       (await S.db.prepare('SELECT COUNT(*) c FROM ref WHERE by_tg = ? AND done = 1').bind(r.by_tg).first())?.c || 0,

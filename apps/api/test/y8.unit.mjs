@@ -312,6 +312,14 @@ ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: blokl
   await PUBLIC_Y9['y9.shop'](mkS(), { stok: V.stok }); // poygaga qo'shiladi
   const tp = await PUBLIC_Y9['y9.tops'](mkS(), {});
   ok(tp.ok && tp.boy.length >= 1 && tp.kol.some(x => x.lk?.nc === 'nc_tilla'), 'reyting: boylar va kolleksionerlar (bezak bilan) ' + JSON.stringify(tp.kol));
+  // aksiyalar va ulashish
+  const { dealOf, priceOf, onSale, SHOP } = await import('../src/v33.mjs');
+  const dl = SHOP.find(x => x.id === dealOf());
+  ok(dl && priceOf(dl) < dl.p && (await cv('v33.home', {})).shop.find(x => x.id === dl.id).was === dl.p, 'aksiya: kunlik chegirma -30% ko‘rinadi');
+  ok(onSale(SHOP.find(x => x.id === 'fr_konst'), Date.parse('2026-12-05T08:00:00Z')) && !onSale(SHOP.find(x => x.id === 'fr_konst'), Date.parse('2026-12-20T08:00:00Z')), 'aksiya: bayram to‘plami faqat o‘z kunlarida');
+  ok(onSale(SHOP.find(x => x.id === 'fr_yangiyil'), Date.parse('2027-01-05T08:00:00Z')), 'aksiya: yil oxiridan o‘tuvchi oyna');
+  const s1 = await PUBLIC_Y9['y9.shr'](mkS(), { stok: V.stok, k: 'natija' }), s2 = await PUBLIC_Y9['y9.shr'](mkS(), { stok: V.stok, k: 'natija' });
+  ok(s1.coin === 10 && s2.coin === 0, 'ulashish: kuniga bir marta +10');
 }
 
 // --- 26.11: vazifalar va Mavsum yo'li ---

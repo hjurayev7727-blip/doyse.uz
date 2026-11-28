@@ -570,7 +570,8 @@ async function avUp(f){if(!f||!/^image\//.test(f.type))return toast('Rasm tanlan
   const r=await call('m6.av.set',{img:c.toDataURL('image/webp',0.86)},20000);if(!r||!r.ok)return toast(r&&r.err==='slow'?'Juda tez — keyinroq urinib ko‘ring':errT(r));S.av=r.url;hap('ok');render(1);toast('Rasm qo‘yildi')}
  catch(e){toast('Rasmni ochib bo‘lmadi')}finally{URL.revokeObjectURL(u)}}
 // Telegram story (Bot API 7.8): rasm ochiq https manzil bo'lishi shart
-function tgStory(img,text){const t=tgw();if(t&&!t.web&&t.shareToStory&&t.isVersionAtLeast&&t.isVersionAtLeast('7.8')){try{t.shareToStory(location.origin+'/'+img,{text:String(text).slice(0,200)});return}catch(e){}}share(botU()+'?startapp=u',text)}
+function tgStory(img,text,k){call('y9.shr',{k:k||'natija'}).then(r=>{if(r&&r.coin){coinSet(coins()+r.coin);toast('+'+r.coin+' tanga — ulashganingiz uchun')}});   // 28.11: ulashish bonusi
+const t=tgw();if(t&&!t.web&&t.shareToStory&&t.isVersionAtLeast&&t.isVersionAtLeast('7.8')){try{t.shareToStory(location.origin+'/'+img,{text:String(text).slice(0,200)});return}catch(e){}}share(botU()+'?startapp=u',text)}
 // «Bosh ekranga qo'shish» (Bot API 8.0) — birinchi yakunlangan mashqdan keyin bir marta, o'rnatilmagan bo'lsa
 function homeAsk(){const t=tgw();if(!t||t.web||LSG('homeAsk')||!t.addToHomeScreen||!t.isVersionAtLeast||!t.isVersionAtLeast('8.0'))return;LSS('homeAsk',1);
  const ask=()=>sheet(shh('','','Zo‘r ishladingiz!','DOYSE ni telefon ekraniga qo‘yasizmi? Keyingi safar bitta bosishda ochiladi.')+'<button type="button" class="btn yl" data-a="homeadd">Ekranga qo‘shish</button><button type="button" class="btn wh" data-a="close">Keyinroq</button>');
@@ -602,7 +603,7 @@ function vProfil(){const H=S.H;if(!H)return skel(4);const eb=NE.home?netE('home'
  if(SH.length){h+='<div class="h2">Tanga do‘koni <small>'+ic('coin')+' <span data-coin>'+fmt(coins())+'</span></small></div>';
   GRP.forEach(([g,t])=>{const L=SH.filter(x=>g?x.cos===g:!x.cos||x.cos==='m6');if(!L.length)return;
    h+='<div class="sm n-sg">'+t+'</div><div class="shop">'+L.map(x=>{const o=own.has(x.id),cnt=inv[x.id],sold=x.left===0&&!o;
-    return '<button type="button" class="'+(o?'own':'')+(eqd(x)?' eq':'')+(x.r?' r-'+x.r:'')+'" data-a="buy" data-k="'+E(x.id)+'"'+(sold||x.ach&&!o?' aria-disabled="true"':'')+'>'+(x.r?'<em class="rar">'+RAR[x.r]+'</em>':'')+'<span aria-hidden="true">'+(SHI6.has(x.id)?'<img src="r17/d-'+E(x.id)+'.webp" alt="" loading="lazy">':x.ic?E(x.ic):ic('gift'))+'</span><b>'+E(x.n)+'</b><small>'+(eqd(x)?'✓ Taqilgan':o?(x.cos&&x.cos!=='m6'?'Taqish':'✓ Sizda'):x.ach?'Yutuq bilan':sold?'Tugadi':(cnt?'×'+cnt+' · ':'')+'🪙 '+fmt(x.p)+(x.left!=null?' · qoldi '+x.left:''))+'</small></button>'}).join('')+'</div>'})}
+    return '<button type="button" class="'+(o?'own':'')+(eqd(x)?' eq':'')+(x.r?' r-'+x.r:'')+'" data-a="buy" data-k="'+E(x.id)+'"'+(sold||x.ach&&!o?' aria-disabled="true"':'')+'>'+(x.r?'<em class="rar">'+RAR[x.r]+'</em>':'')+'<span aria-hidden="true">'+(SHI6.has(x.id)?'<img src="r17/d-'+E(x.id)+'.webp" alt="" loading="lazy">':x.ic?E(x.ic):ic('gift'))+'</span><b>'+E(x.n)+'</b><small>'+(eqd(x)?'✓ Taqilgan':o?(x.cos&&x.cos!=='m6'?'Taqish':'✓ Sizda'):x.ach?'Yutuq bilan':sold?'Tugadi':(cnt?'×'+cnt+' · ':'')+(x.was?'<s>'+fmt(x.was)+'</s> ':'')+'🪙 '+fmt(x.p)+(x.left!=null?' · qoldi '+x.left:''))+'</small>'+(x.was?'<em class="n-bon">-30%</em>':x.bay?'<em class="n-bon y">Bayram</em>':'')+'</button>'}).join('')+'</div>'})}
  const until=S.T&&S.T.until||(H.pp&&H.pp.until),days=until?Math.max(0,Math.ceil((until-Date.now())/864e5)):0;
  h+=pro()?'<div class="dk2"><div class="row"><span style="font-size:1.5rem" aria-hidden="true">'+ic('crown')+'</span><div class="tx"><span class="gold" style="font-size:1.25rem;display:block">'+(vip()?'VIP':'Premium')+(until?' · '+days+' kun qoldi':'')+'</span>'+(until?'<span class="sm">'+new Date(until).toLocaleDateString('ru-RU')+' gacha</span>':'')+'</div><button type="button" class="btn yl sm2 au" data-a="pay">'+(vip()?'Uzaytirish':'VIP ga o‘tish')+'</button></div><div class="gl"></div></div>'
   :'<button type="button" class="dk2" data-a="pay"><div class="row"><span style="font-size:1.5rem" aria-hidden="true">'+ic('crown')+'</span><div class="tx"><span class="gold" style="font-size:1.25rem;display:block">DOYSE Premium</span><span class="sm">Cheksiz mashq, '+proN()+' tagacha savol, o‘z darsingiz</span></div><span class="chev" style="color:var(--k-gold1)">›</span></div><div class="gl"></div></button>';
@@ -625,7 +626,7 @@ let PSEL='',PWHY='';
 // 28.11 (egasi: «tangaga hamma narsa»): limitga urilganda — tanga bilan yana bir marta yoki Premium
 const MORE={ai:30,tq:60,fu:60};let MOREF=null;
 function moreSheet(k,m,again){if(KOM())return toast(ERRT.ko);MOREF=again||null;
- sheet(shh('coin','y','Yana bir marta?','')+'<button type="button" class="btn yl" data-a="more" data-k="'+k+'" data-m="'+(m||'')+'">'+ic('coin')+' '+MORE[k]+' tanga bilan davom</button><button type="button" class="btn wh" data-a="pay">Premium — cheklovsiz</button>')}
+ const pr=(S.H&&S.H.more&&S.H.more[k])||MORE[k];sheet(shh('coin','y','Yana bir marta?','')+'<button type="button" class="btn yl" data-a="more" data-k="'+k+'" data-m="'+(m||'')+'">'+ic('coin')+' '+pr+' tanga bilan davom</button><button type="button" class="btn wh" data-a="pay">Premium — cheklovsiz</button>')}
 W.m6more=moreSheet;
 async function paySheet(why){if(KOM())return toast(ERRT.ko);PWHY=why||'';
  if(!(S.sub&&S.sub.ok)){sheet(shh('crown','y','Tariflar','yuklanmoqda…')+'<div class="skel" aria-hidden="true"></div>');
@@ -959,7 +960,7 @@ function modeSet(m,quiet){if(m!=='sert'&&m!=='fan'||S.mode===m||m==='sert'&&!SER
 
 const A={
  theme:()=>{const o=['auto','light','dark'],m=o[(o.indexOf(LSG('theme')||'auto')+1)%3];LSS('theme',m);themeSet();render(1);toast('Tema: '+THM[m])},
- pshare:()=>tgStory('img/l-doyse.webp',(me().name||'')+' — DOYSE da huquq o‘rganyapman'),
+ pshare:()=>tgStory('img/l-doyse.webp',(me().name||'')+' — DOYSE da huquq o‘rganyapman','bezak'),
  v15st:()=>streakSheet(),
  stshare:()=>{const s=((S.H||{}).streak||{}).streak||0;tgStory('img/dz-salom.webp',s+' kunlik seriya — DOYSE')},
  stemo:()=>{try{tgw().setEmojiStatus(EMO(),{duration:7*86400},ok=>toast(ok?'Status qo‘yildi':'Bekor qilindi'))}catch(e){toast('Telegram bu imkoniyatni bermadi')}},

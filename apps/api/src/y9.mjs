@@ -267,6 +267,15 @@ export const PUBLIC_Y9 = {
     await S.set('y9tops', { t: now(), v });
     return { ok: 1, ...v };
   },
+  // 28.11 (egasi 20-poll): natija yoki bezakni story'ga ulashish — har turi kuniga 1 marta +10 tanga
+  async 'y9.shr'(S, b) {
+    const w = await me(S, b);
+    if (!w?.tg) return { err: 'auth' };
+    const k = ['natija', 'bezak'].includes(b.k) ? b.k : 'natija';
+    if (!(await rl(S, 'y9shr:' + k + ':' + w.uid, 1, 86400))) return { ok: 1, coin: 0 };
+    await giveCoins(S, w.pk, 10);
+    return { ok: 1, coin: 10 };
+  },
   async 'y9.ann'(S, b) {
     return { ok: 1, list: ((await S.get('tg_ann')) || []).slice(0, 20) };
   },

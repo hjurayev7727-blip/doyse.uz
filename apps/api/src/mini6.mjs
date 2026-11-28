@@ -28,7 +28,7 @@ import { addAct, scoreOf, topWeek, weekStart, msgOf, STREAK_N, HOUR, DAY } from 
 import { capTakeTg } from './xabarcap.mjs';
 import { enqueue } from './outbox.mjs';
 import { ltBump } from './learn.mjs';
-import { xkRecord, coinSpend, giveCoins, pairStreak, Q6, XK6, looks } from './v33.mjs';
+import { xkRecord, coinSpend, giveCoins, pairStreak, Q6, XK6, looks, examSeason } from './v33.mjs';
 import { contestId, contestWin, ctFanSuf, duelQs, DUEL_PER } from './center.mjs';
 import { tgOf, wkOf } from './hamyon.mjs';
 import { groupCfg } from './group.mjs';
@@ -777,7 +777,7 @@ export const PUBLIC_M6 = {
     if (!w) return { err: 'auth' };
     if (isKo(w.pk)) return { err: 'ko' };
     const k = String(b.k || ''),
-      p = MORE[k];
+      p = MORE[k] && (examSeason() ? Math.round(MORE[k] / 2) : MORE[k]); // imtihon mavsumida yarim narx
     if (!p) return fail('bad');
     const T = await tierOf(S, w),
       d = dayTK(),

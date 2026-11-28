@@ -87,12 +87,33 @@ export const SHOP = [
   { id: 'gb_oltin', ic: '🪙', n: 'Oltin guvohnoma', d: 'guvohnoma dizayni', p: 2200, cur: 't', cos: 'gb', r: 'e' },
   { id: 'th_konst', ic: '🇺🇿', n: '«Konstitutsiya» mavzusi', d: 'ilova ko‘rinishi', p: 1500, cur: 't', cos: 'th', r: 'n' },
   { id: 'th_oltin', ic: '🏆', n: '«Oltin» mavzusi', d: 'ilova ko‘rinishi', p: 5000, cur: 't', cos: 'th', r: 'a', lim: 200 },
+  // bayram to'plamlari — faqat shu kunlari sotiladi (MM-DD, Toshkent vaqti)
+  { id: 'fr_konst', ic: '🇺🇿', n: 'Konstitutsiya ramkasi', d: '8-dekabr to‘plami', p: 1200, cur: 't', cos: 'fr', r: 'e', on: ['12-01', '12-10'] },
+  { id: 'fr_yangiyil', ic: '🎄', n: 'Yangi yil ramkasi', d: 'bayram to‘plami', p: 1200, cur: 't', cos: 'fr', r: 'e', on: ['12-20', '01-10'] },
+  { id: 'fr_navruz', ic: '🌷', n: 'Navro‘z ramkasi', d: 'bayram to‘plami', p: 1200, cur: 't', cos: 'fr', r: 'e', on: ['03-15', '03-25'] },
   // 11.11 (xavfsizlik): «Premium 7 kun» (3000 tanga) sotuvdan olindi — mashq natijasini mijoz yuboradi (act.add), server tekshira olmaydi: soxta ball tangaga, tanga Premiumga aylanardi
   // 13.10 (qaror 89): «Huquq bilimdoni» nishoni sotuvdan olindi; 12.11 (qaror 27): nishonlar sotilmaydi, mehnat bilan olinadi (engage.mjs BADGES, me.stats)
   // 12.11 (qaror 26): «DOYSE sertifikati» (6000 tanga) sotuvdan olindi — sertifikat Akademiya kursi yakunida beriladi (akprog.mjs); sotib olganlarga shop.cert ishlayveradi
 ];
 const SHOP_BY = new Map(SHOP.map(x => [x.id, x]));
 export const SLOTS = ['fr', 'th', 'nc', 'un', 'dk', 'gb']; // taqiladigan joylar
+// 28.11 (egasi 20-poll): aksiyalar — bayram oynasi, kunlik chegirma (-30%, kuniga bitta bezak), imtihon mavsumi (yanvar, iyun)
+const md = t => dayTK(t).slice(5);
+export const onSale = (it, t = now()) => {
+  if (!it.on) return true;
+  const [a, z] = it.on,
+    d = md(t);
+  return a <= z ? d >= a && d <= z : d >= a || d <= z;
+};
+export const dealOf = (t = now()) => {
+  const L = SHOP.filter(x => x.cos && x.cos !== 'm6' && !x.ach && !x.lim && !x.on && x.p),
+    d = dayTK(t);
+  let h = 0;
+  for (const ch of d) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  return L[h % L.length]?.id || '';
+};
+export const priceOf = (it, t = now()) => (it.id === dealOf(t) ? Math.round((it.p * 0.7) / 10) * 10 : it.p);
+export const examSeason = (t = now()) => ['01', '06'].includes(dayTK(t).slice(5, 7));
 // Boshqalarga ko'rinadigan ko'rinish (reyting, chat, duel): taqilgan bezaklar
 export const lookOf = wal => {
   const o = {};
@@ -263,8 +284,12 @@ async function limGive(S, it) {
 }
 async function shopList(S) {
   const out = [];
-  for (const { id, ic, n, d, p, cur, cos, r, lim, ach } of SHOP) {
-    const x = { id, ic, n, d, p, cur, ...(cos ? { cos } : {}), ...(r ? { r } : {}), ...(ach ? { ach: 1 } : {}) };
+  const t = now(),
+    deal = dealOf(t);
+  for (const it of SHOP) {
+    const { id, ic, n, d, p, cur, cos, r, lim, ach, on } = it;
+    if (on && !onSale(it, t)) continue;
+    const x = { id, ic, n, d, p: priceOf(it, t), ...(id === deal ? { was: p } : {}), ...(on ? { bay: 1 } : {}), cur, ...(cos ? { cos } : {}), ...(r ? { r } : {}), ...(ach ? { ach: 1 } : {}) };
     if (lim) x.left = Math.max(0, lim - (Number(await S.get('shl_' + id)) || 0));
     out.push(x);
   }
@@ -874,6 +899,7 @@ async function home(S, w, b) {
     nb: wal.own?.nb_bilim ? 1 : 0,
     cert: wal.own?.cert ? 1 : 0, // «Huquq bilimdoni» nishoni, DOYSE sertifikati
     shop: await shopList(S),
+    more: Object.fromEntries(Object.entries({ ai: 30, tq: 60, fu: 60 }).map(([k, v]) => [k, examSeason(t) ? Math.round(v / 2) : v])), // m6.more narxi
   };
 }
 
@@ -885,6 +911,7 @@ async function chnBonus(S, pk, tg) {
   if (await S.get(bk)) return 0;
   await S.set(bk, now());
   await grantDays(S, pk, CHN_BONUS_DAYS, 'chn');
+  await giveCoins(S, pk, 50); // 28.11: kanal obunasi — bir martalik tanga ham
   return CHN_BONUS_DAYS;
 }
 export const CHN = '-1003824613070'; // @huquq_juraev — raqamli id: username o'zgarsa ham ishlaydi
@@ -909,12 +936,14 @@ export const PUBLIC_V33 = {
       wal = await walletEnsure(S, w.pk, sc.ok);
     if (it.cos && wal.own?.[it.id]) return { err: 'owned' };
     if (it.ach) return { err: 'ach' };
+    if (!onSale(it, t)) return { err: 'item' };
+    const P = priceOf(it, t);
     const nx = it.days ? (wal.pt || 0) + it.every * DAY : 0;
     if (nx > t) return { err: 'month', next: nx }; // Premium tanga evaziga — `every` kunda bir marta
     const bal = coinsOf(wal, sc.ok);
-    if (bal < it.p) return { err: 'coins', need: it.p, have: bal };
-    const have = `? - ${J('$.o0')} + ${J('$.b')} - ${J('$.s')} >= ${it.p}`,
-      sets = [['$.s', J('$.s') + ' + ' + it.p]];
+    if (bal < P) return { err: 'coins', need: P, have: bal };
+    const have = `? - ${J('$.o0')} + ${J('$.b')} - ${J('$.s')} >= ${P}`,
+      sets = [['$.s', J('$.s') + ' + ' + P]];
     let where = have;
     if (it.cos) {
       sets.push(['$.own.' + it.id, '1']);

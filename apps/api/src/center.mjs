@@ -746,6 +746,16 @@ export const PUBLIC_HUB = {
       .bind(w.pk, w.name, now() + 5000, qids, d.id)
       .run();
     if (!r.meta.changes) return { err: 'busy' };
+    // 28.11 (egasi 20-poll): havola orqali duelga kirgan har yangi odam uchun chaqiruvchiga tanga (kuniga 10 tagacha kishi)
+    if (!(await S.get('dji_' + d.a + '_' + w.pk))) {
+      await S.set('dji_' + d.a + '_' + w.pk, now());
+      const { giveCoins } = await import('./v33.mjs');
+      const c = await S.db
+        .prepare("INSERT INTO kv (k, v) VALUES (?1, '1') ON CONFLICT(k) DO UPDATE SET v = CAST(v AS INTEGER) + 1 WHERE CAST(v AS INTEGER) < 10 RETURNING v")
+        .bind('djc_' + dayTK() + '_' + d.a)
+        .first();
+      if (c) await giveCoins(S, d.a, 20);
+    }
     return { ok: 1, me: 'b' };
   },
   // Holat (har 1 soniyada so'raladi): savollar t0 dan keyin beriladi; har savolga 12 soniya (v15: 15 → 12)
