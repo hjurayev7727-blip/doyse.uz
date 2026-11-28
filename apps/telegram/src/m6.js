@@ -241,7 +241,7 @@ const mcCard=(a,img,k,t,sm,pb,lock,kc)=>'<button type="button" class="n-mc" '+a+
 function vBosh(){const H=S.H;if(!H)return skel(4);if(NE.home)return netE('home',NE.home);
  const dt=H.dt||{},N=dt.n||10,n=dt.done?N:Math.min(N,dt.answered||0),done=!!dt.done,st=H.streak||{},se=H.ser,P=H.pair,g=S.grp;
  const serOk=se&&se.ready!==0&&se.ready!==false;
- let h=stories([stIt('data-a="y9shop"','img/sv-telefon.webp','Sovrin'),S.live?stIt('data-a="joinlive"','img/dz-salom.webp','Seminar','live'):'',
+ let h=stories([stIt('data-a="y9shop"','img/sovrin-iphone.webp','Sovrin'),S.live?stIt('data-a="joinlive"','img/dz-salom.webp','Seminar','live'):'',
   '<button type="button" class="v15s add" data-a="stshare"><span class="rg"><span class="in">+</span></span><small>Natijam</small></button>',
   g&&g.gid?'<button type="button" class="v15s" data-a="tab" data-tab="3"><span class="rg"><span class="in n-gid">'+E(g.gid)+'</span></span><small>Ustoz</small></button>':'',
   serOk&&!se.done?stIt('data-a="serial"','img/dz-yozadi.webp',(se.ep?se.ep+'-qism':'Serial')):'',
@@ -831,7 +831,7 @@ function sxSer(){const H=SX.home;if(!H||H.err)return '';const R_=H.rasmiy,b=H.be
 function sxBosh(){return sxBosh0()+(W.m6yHome?'<div class="h2">Davom etish</div><div class="v15sh">'+kzCard()+'</div>'+(W.m6yYaratRow?W.m6yYaratRow():''):'')}
 function sxBosh0(){const P=SX.ap,ok=P&&!P.err,pl=ok&&P.plan,st=pl?(pl.steps||[]):[],nx=st.find(x=>!x.done),dn=st.filter(x=>x.done).length,L=sxQ(),c=L[sxCur(L)];
  const hr=new Date().getHours(),tz=hr>=5&&hr<11?'Xayrli tong':hr<17?'Xayrli kun':hr<21?'Xayrli kech':'Xayrli tun';
- let h=greet()+stories([stIt('data-a="y9shop"','img/sv-telefon.webp','Sovrin')])+(W.m6yPrize?W.m6yPrize():'')+roleSeg();
+ let h=greet()+stories([stIt('data-a="y9shop"','img/sovrin-iphone.webp','Sovrin')])+(W.m6yPrize?W.m6yPrize():'')+roleSeg();
  const sxLeft=(sudLeft(sxEx(P))||[0])[0];
  const walk=(n,i,done)=>'<span class="stw"><i class="st'+(done?' on':'')+'"></i>'+(i?'<span class="walker">'+XH('salom',40)+'</span>':'')+'</span>';
  if(pl)h+=today({dk:1,at:'data-a="sxap"',k:'A+ · BUGUNGI REJA · '+dn+'/'+st.length,t:nx?E(nx.title||''):'Reja bajarildi ✓',s:(nx?E(nx.detail||''):'Ertaga yangi reja')+(sxLeft?' · imtihongacha '+sxLeft+' kun':''),img:'img/dz-yozadi.webp',btn:nx?'▶ Davom etamiz':'Rejani ko‘rish'});

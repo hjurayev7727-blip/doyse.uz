@@ -26,7 +26,7 @@ const prizeIn=()=>{const g=PZ&&PZ.items.find(x=>x.grand),S=PZ&&PZ.season;if(!g)r
  const left=S?Math.max(0,Math.ceil((S.until-Date.now())/864e5)):0;
  return '<button type="button" class="k-pz" data-a="y9shop"><span><em>BOSH SOVRIN'+(S?' · '+E(S.name):'')+'</em><b>'+E(g.n)+'</b>'+
   '<small>'+(S?'Mavsumda eng ko‘p coin topgan 1-o‘rin oladi · '+left+' kun qoldi':'Tez orada boshlanadi')+'</small>'+
-  (S&&S.place&&!S.staff?'<small>Siz '+S.place+'-o‘rindasiz</small>':'')+'<i>Qanday yutish →</i></span>'+pic(SVP(g)||'img/sv-telefon','pzi')+'</button>'};
+  (S&&S.place&&!S.staff?'<small>Siz '+S.place+'-o‘rindasiz</small>':'')+'<i>Qanday yutish →</i>'+(/iphone/i.test(g.n)?'<small class="pzd">Apple ushbu tanlov homiysi emas.</small>':'')+'</span>'+pic(SVP(g)||'img/sv-telefon','pzi')+'</button>'};
 W.m6yPrize=()=>{if(K.R&&K.R())pzLoad();return '<div class="k-pzw">'+prizeIn()+'</div>'};
 async function pzLoad(){if(Date.now()-pzT<60e3)return;pzT=Date.now();const r=await call('y9.shop',{},12000);if(r&&r.ok){PZ=r;const e=K.R().querySelector('.y4stage');if(e)e.innerHTML=stageIn();const z=K.R().querySelector('.k-pzw');if(z)z.innerHTML=prizeIn()}}
 W.m6yHome=()=>{if(K.R&&K.R())pzLoad();return '<button type="button" class="y4stage" data-a="y9shop">'+stageIn()+'</button>'+
@@ -127,7 +127,7 @@ const ST={new:'Kutilmoqda',done:'Topshirildi',no:'Rad etildi (coin qaytdi)'};
 let SH=null;
 const PIC=['r17/d-hat','r17/d-fr_oltin','r17/d-hn','r17/d-bg'];
 // sovg'a rasmi nomidan; mos kelmasa bezak rasmi
-const SVP=x=>{const n=(x.n||'').toLowerCase();return /kitob|kodeks|book/.test(n)?'img/sv-kitob':/futbolka|kiyim|shirt/.test(n)?'img/sv-futbolka':/airpod|quloq|naushnik/.test(n)?'img/sv-quloqchin':/iphone|telefon|smartfon/.test(n)?'img/sv-telefon':''};
+const SVP=x=>{const n=(x.n||'').toLowerCase();return /kitob|kodeks|book/.test(n)?'img/sv-kitob':/futbolka|kiyim|shirt/.test(n)?'img/sv-futbolka':/airpod|quloq|naushnik/.test(n)?'img/sv-quloqchin':/iphone/.test(n)?'img/sovrin-iphone':/telefon|smartfon/.test(n)?'img/sv-telefon':''};
 const fm=n=>Number(n||0).toLocaleString('ru-RU').replace(/,/g,' ');
 const pod=(x,n)=>x?'<div class="y4p q'+n+'"><span>'+E(x.name.slice(0,1))+'</span><b>'+E(x.name)+'</b><div><strong>'+n+'</strong><small>'+fm(x.yb)+' coin</small></div></div>':'<div class="y4p"></div>';
 /* 26.11 (egasi): yagona valyuta — coin. Paketlar (Payme) → do'kon → mavsum poygasi (bosh sovrin, 1-o'rin). Poyga — mavsumda TOPILGAN coin */
