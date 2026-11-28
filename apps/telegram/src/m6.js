@@ -249,6 +249,7 @@ function vBosh(){const H=S.H;if(!H)return skel(4);if(NE.home)return netE('home',
   stIt('data-a="y9ann"','r17/d-fr_oltin.webp','Afsonalar')])+(W.m6yPrize?W.m6yPrize():'')+roleSeg();
  h+=today({at:'data-a="'+(done?'nextstep':'daily')+'"',k:'BUGUN · '+n+'/'+N,t:done?'Bajarildi ✓':'Bugungi vazifa',s:done?(dt.right!=null?dt.right+' / '+N+' to‘g‘ri · ':'')+'ertaga yangisi':N+' savol · ≈ '+Math.max(2,Math.round(N*0.6))+' daqiqa · +'+DTC+' coin',img:'img/ty-ev.webp',btn:done?nextLbl():n?'▶ Davom etish':'▶ Boshlash'});
  h+=revCards((S.H||{}).xk&&S.H.xk.due);
+ if(!S.diag&&!(S.H&&S.H.lv&&S.H.lv.code))h+='<button type="button" class="cd row k-rev" data-a="diag"><span class="ic y" aria-hidden="true">'+ic('target')+'</span><div class="tx"><b>Darajangizni bilib oling</b><span class="sm">Qisqa diagnostika — zaif mavzularingiz chiqadi</span></div><span class="chev" aria-hidden="true">›</span></button>';
 
  h+=aiBar();
  h+='<div class="h2">Davom etish</div><div class="n-shelf">';

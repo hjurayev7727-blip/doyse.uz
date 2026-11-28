@@ -167,6 +167,8 @@ A.y9send=e=>busy(e,async()=>{const r=await call('y9.gift',{code:v('y9gc'),n:+v('
 /* 10. Chat (28.11, DOY-0034): pufakchalar, vaqt, javob, reaksiya, o'qilmagan; WebSocket faqat «yangi»/«yozmoqda» signali,
    matn y9.chat orqali. WS ulanmasa — 5 s so'rov. Qayta chizishda surish joyi saqlanadi (pastda tursa — pastga). */
 const RXS=['👏','🔥','❤️','😂','👍'];
+const STK={salom:'img/dz-salom.webp',yozadi:'img/dz-yozadi.webp',olov:'r17/n-streak7.webp',zor:'r17/n-top3.webp'};
+const body=m=>m.stk&&STK[m.stk]?'<img class="chst" src="'+STK[m.stk]+'" alt="Stiker">':/^\/api\/story\/[a-z0-9]{20}\.jpg$/.test(m.img||'')?'<img class="chim" src="'+m.img+'" alt="Rasm" loading="lazy">':'<span class="cht" data-nl>'+E(m.t)+'</span>';
 let CR='',CL=[],RP=null,SEL='',WS=null,ct=0,tyT=0,tyS=0,RM=null,rmT=0;
 const seen=()=>{try{return JSON.parse(localStorage.getItem('dy_chseen'))||{}}catch(e){return {}}};
 const markSeen=()=>{const o=seen();o[CR||'all']=Date.now();try{localStorage.setItem('dy_chseen',JSON.stringify(o))}catch(e){}const x=RM&&RM.find(v=>v.room===CR);if(x)x.unread=0;badge()};
@@ -176,7 +178,7 @@ const ini1=n=>E(String(n||'?').trim().charAt(0).toUpperCase());
 function bubble(m,k){const day=m.ts&&(!k||dayK(CL[k-1].ts)!==dayK(m.ts))?'<div class="chd">'+(dayK(m.ts)===dayK(Date.now())?'Bugun':dayK(m.ts))+'</div>':'';
  return day+'<div class="chm'+(m.me?' me':'')+'">'+(m.me?'':'<span class="cha" aria-hidden="true">'+ini1(m.n)+'</span>')+
   '<div class="chw"><button type="button" class="chb" data-a="y9msg" data-id="'+E(m.id)+'">'+(m.me?'':'<b class="chn">'+(W.m6lk?W.m6lk.n(E(m.n),m.lk):E(m.n))+'</b>')+
-  (m.q?'<span class="chq"><b>'+E(m.q.n)+'</b>'+E(m.q.t)+'</span>':'')+'<span class="cht" data-nl>'+E(m.t)+'</span><i class="chtm">'+hm(m.ts)+'</i></button>'+
+  (m.q?'<span class="chq"><b>'+E(m.q.n)+'</b>'+E(m.q.t)+'</span>':'')+body(m)+'<i class="chtm">'+hm(m.ts)+'</i></button>'+
   (m.rx?'<div class="chrx">'+m.rx.map(r=>'<button type="button" class="'+(r[2]?'on':'')+'" data-a="y9rx" data-id="'+E(m.id)+'" data-e="'+r[0]+'">'+r[0]+' '+(+r[1]||0)+'</button>').join('')+'</div>':'')+
   (SEL===m.id?'<div class="chact">'+RXS.map(e=>'<button type="button" data-a="y9rx" data-id="'+E(m.id)+'" data-e="'+e+'" aria-label="'+e+'">'+e+'</button>').join('')+'<button type="button" class="tx" data-a="y9reply" data-id="'+E(m.id)+'">Javob</button>'+(m.me?'':'<button type="button" class="tx" data-a="y9at" data-id="'+E(m.id)+'" aria-label="Eslatish">@</button><button type="button" class="tx" data-a="y9rep" data-id="'+E(m.id)+'">Shikoyat</button>')+'</div>':'')+'</div></div>'}
 function paint(stick){const o=q$('#y9cl');if(!o)return;const near=o.scrollHeight-o.scrollTop-o.clientHeight<80,top=o.scrollTop;
@@ -190,7 +192,9 @@ function wsOpen(t){if(!t||WS||typeof WebSocket!=='function'||!q$('#y9cl'))return
   w.onclose=()=>{if(WS===w)WS=null}}catch(e){}}
 A.y9chat=e=>{const d=(e&&e.dataset)||{};chatStop();CR=d.room||'';CL=[];RP=null;SEL='';
  open(E(d.t||'Umumiy chat'),'<div class="chat"><div class="chl" id="y9cl" aria-live="polite"><div class="skel" aria-hidden="true"></div></div><div class="chty" id="y9ty" hidden>yozmoqda…</div><div class="chrp" id="y9rpb" hidden></div>'+
-  '<div class="chf"><textarea class="in" id="y9ct" rows="1" maxlength="300" placeholder="Xabar" aria-label="Xabar"></textarea><button type="button" class="chs" data-a="y9say" aria-label="Yuborish">➤</button></div></div>');
+  '<div class="chsp" id="y9stk" hidden>'+Object.keys(STK).map(k=>'<button type="button" data-a="y9st" data-k="'+k+'" aria-label="Stiker"><img src="'+STK[k]+'" alt=""></button>').join('')+'</div>'+
+  '<div class="chf">'+(CR.startsWith('f:')?'<label class="chic" aria-label="Rasm yuborish">📎<input type="file" accept="image/*" id="y9img" hidden></label>':'')+'<button type="button" class="chic" data-a="y9stt" aria-label="Stikerlar">🙂</button><textarea class="in" id="y9ct" rows="1" maxlength="300" placeholder="Xabar" aria-label="Xabar"></textarea><button type="button" class="chs" data-a="y9say" aria-label="Yuborish">➤</button></div></div>');
+ const f=q$('#y9img');if(f&&f.addEventListener)f.addEventListener('change',()=>sendImg(f));
  const t=q$('#y9ct');if(t&&t.addEventListener){t.addEventListener('input',()=>{if(WS&&WS.readyState===1&&Date.now()-tyS>2500){tyS=Date.now();WS.send('typing')}});t.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&!ev.shiftKey){ev.preventDefault();A.y9say(ev)}})}
  // WS ochiq bo'lsa 30 s, bo'lmasa 5 s
  let n=0;ct=setInterval(()=>{if(!q$('#y9cl'))return chatStop();n++;if(!(WS&&WS.readyState===1)||n%6===0)chatGet()},5000);return chatGet()};
@@ -199,6 +203,13 @@ const rpDraw=()=>{const h=q$('#y9rpb');if(!h)return;h.hidden=!RP;h.innerHTML=RP?
 let sending=false;
 A.y9say=async()=>{const t=q$('#y9ct');if(sending||!t||!t.value.trim())return;sending=true;const v=t.value,rp=RP;
  try{if(await chatDo('y9.say',Object.assign({t:v},rp?{rp:rp.id}:{}))){if(t.value===v)t.value='';RP=null;rpDraw();paint(true);markSeen()}}finally{sending=false}};
+A.y9stt=()=>{const h=q$('#y9stk');if(h)h.hidden=!h.hidden};
+A.y9st=async e=>{A.y9stt();if(await chatDo('y9.say',{stk:e.dataset.k})){paint(true);markSeen()}};
+// rasm: ≤ 1280 px JPEG, faqat shaxsiy chat (server ham tekshiradi)
+async function sendImg(f){const file=f.files&&f.files[0];f.value='';if(!file||!/^image\//.test(file.type))return;const u=URL.createObjectURL(file);
+ try{const im=new Image();im.src=u;await im.decode();const k=Math.min(1,1280/Math.max(im.naturalWidth,im.naturalHeight)),c=D.createElement('canvas');c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+  toast('Rasm yuborilmoqda…');if(await chatDo('y9.say',{img:c.toDataURL('image/jpeg',0.82)})){paint(true);markSeen()}}
+ catch(e){toast('Rasmni ochib bo‘lmadi')}finally{URL.revokeObjectURL(u)}}
 A.y9msg=e=>{SEL=SEL===e.dataset.id?'':e.dataset.id;paint()};
 A.y9reply=e=>{RP=CL.find(m=>m.id===e.dataset.id)||null;SEL='';rpDraw();paint();const t=q$('#y9ct');t&&t.focus&&t.focus()};
 A.y9rpx=()=>{RP=null;rpDraw()};

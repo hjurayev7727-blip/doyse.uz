@@ -548,6 +548,7 @@ const app = {
       !(b.a === 'shr.put' && raw.length < 800000) &&
       !(b.a === 'web.ug.img' && raw.length < 300000) &&
       !(b.a === 'm6.card' && raw.length < 800000) &&
+      !(b.a === 'y9.say' && b.img && raw.length < 800000) &&
       !(b.a === 'web.ug.ai' && raw.length < MAX_ADMIN_BODY) && // 26.11: PDF/rasm manbasi
       !(b.a === 'web.aplus' && b.x === 'dars.join' && raw.length < 1990000)
     )

@@ -1279,3 +1279,11 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .k-shseg{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--k-chip);border-radius:16px;padding:4px}
 #m6 .k-shseg button{min-height:44px;border:0;border-radius:12px;background:none;color:var(--k-mute);font:inherit;font-weight:800;font-size:.875rem;cursor:pointer}
 #m6 .k-shseg button[aria-pressed=true]{background:var(--k-brand);color:var(--k-black)}
+
+#m6 .chst{width:120px;height:120px;object-fit:contain}
+#m6 .chim{max-width:240px;width:100%;border-radius:12px;display:block}
+#m6 .chic{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:var(--k-chip);font-size:1.25rem;cursor:pointer;flex:none}
+#m6 .chsp{display:flex;gap:8px;overflow-x:auto;padding:4px 0}
+#m6 .chsp[hidden]{display:none}
+#m6 .chsp button{border:0;border-radius:16px;background:var(--k-card);padding:6px;cursor:pointer;flex:none}
+#m6 .chsp img{width:64px;height:64px;object-fit:contain;display:block}

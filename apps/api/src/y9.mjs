@@ -22,6 +22,8 @@ import { tgOf, walletEnsure } from './hamyon.mjs';
 import { scoreOf, botName } from './engage.mjs';
 import { isAdminTg } from './auth.mjs';
 import { now, dayTK, rnd, str, kvUpdate, sha } from './util.mjs';
+import { b64 } from './avatar.mjs';
+import { fileKind } from './taqdim.mjs';
 import { tgApi } from './outbox.mjs';
 
 const fail = e => ({ err: e, e });
@@ -46,6 +48,15 @@ async function me(S, b) {
 // 26.11 (egasi, 12-poll + «o'zim yuristman, to'g'ri»): yagona valyuta — coin (pulga ham sotiladi). Sovg'alar coinga, juda qimmat.
 // Mavsum poygasi: qatnashuvchi mavsumda TOPGAN coin (sarflagani ayirilmaydi) bo'yicha; 1-o'rin — bosh sovrin. 1 000 000 — orzu chizig'i.
 export const RACE_GOAL = 1000000;
+// chat rasmi: mijoz ≤ 1280 px JPEG qilib yuboradi; R2 «story/» yo'li bilan bir xil ochiq, taxmin qilib bo'lmas manzil
+async function chatImg(S, w, data) {
+  const R2 = S.env?.VID,
+    u8 = data.length < 700000 ? b64(data) : null;
+  if (!R2 || !u8 || fileKind(u8) !== 'jpg' || !(await rl(S, 'y9img:' + w.uid, 20, 86400))) return '';
+  const id = rnd(20, 'abcdefghijkmnpqrstuvwxyz23456789');
+  await R2.put('story/' + id + '.jpg', u8, { httpMetadata: { contentType: 'image/jpeg' } });
+  return '/api/story/' + id + '.jpg';
+}
 const balOf = async (S, w) => coinBal(S, w.pk);
 // poygaga avtomatik qo'shiladi (do'kon/poyga ochilganda): boshlang'ich «topilgan» qiymati yoziladi
 async function raceJoin(S, w) {
@@ -147,6 +158,9 @@ async function roomKey(S, w, room) {
   return null;
 }
 export const RX = ['👏', '🔥', '❤️', '😂', '👍'];
+export const STICKERS = ['salom', 'yozadi', 'olov', 'zor'];
+// xabar matni yo'q bo'lsa — ro'yxat va bildirishnomada ko'rsatiladigan yozuv
+const brief = m => (m.img ? '📷 Rasm' : m.stk ? 'Stiker' : m.t);
 const visible = L => L.filter(m => m.r.length < CHAT_HIDE);
 // signal xonasi nomi: kalitning o'zi (DM da pk lar bor) tashqariga chiqmaydi
 export const chatTicket = async key => (await sha('chws|' + key)).slice(0, 24);
@@ -163,10 +177,12 @@ async function chatView(S, w, key = 'y9chat') {
         id: m.id,
         n: m.n,
         t: m.t,
+        ...(m.img ? { img: m.img } : {}),
+        ...(m.stk ? { stk: m.stk } : {}),
         ts: m.ts,
         me: m.u === w.uid ? 1 : 0,
         ...(m.lk ? { lk: m.lk } : {}),
-        ...(q ? { q: { n: q.n, t: q.t.slice(0, 80) } } : {}),
+        ...(q ? { q: { n: q.n, t: brief(q).slice(0, 80) } } : {}),
         ...(rx.length ? { rx } : {}),
       };
     }),
@@ -195,7 +211,7 @@ async function chatRooms(S, w, seen) {
       L = key ? visible((await S.get(key)) || []) : [],
       m = L.at(-1),
       since = Number(seen?.[x.room || 'all']) || 0;
-    x.last = m ? { n: m.u === w.uid ? 'Siz' : m.n, t: m.t.slice(0, 80), ts: m.ts } : null;
+    x.last = m ? { n: m.u === w.uid ? 'Siz' : m.n, t: brief(m).slice(0, 80), ts: m.ts } : null;
     x.unread = L.filter(v => v.ts > since && v.u !== w.uid).length;
   }
   return { ok: 1, rooms: rooms.sort((a, b) => (b.last?.ts || 0) - (a.last?.ts || 0)) };
@@ -518,18 +534,27 @@ export const PUBLIC_Y9 = {
     const w = await me(S, b);
     if (!w?.tg) return { err: 'auth' };
     if (((await S.get('y9ban')) || {})[w.uid]) return fail('ban');
-    const t = str(b.t, 300).trim();
-    if (t.length < 1) return fail('short');
+    const stk = STICKERS.includes(b.stk) ? b.stk : '',
+      pic = b.img ? String(b.img) : '';
+    const t = stk || pic ? '' : str(b.t, 300).trim();
+    if (!stk && !pic && t.length < 1) return fail('short');
     const key = await roomKey(S, w, b.room),
       at = key ? mentions((await S.get(key)) || [], t) : { tags: [], uids: [] };
     const bad = chatBad(at.tags.reduce((s, x) => s.split(x).join(' '), t));
     if (bad) return fail(bad);
     const lk = (await looks(S, [w.pk])).get(w.pk); // 28.11: xabar egasining bezagi (yozilgan paytdagi)
     if (!key) return fail('room');
+    // egasi 28.11 (13-savol): rasm faqat o'zaro do'stlar o'rtasida (shaxsiy chat)
+    if (pic && !key.startsWith('y9dm_')) return fail('room');
     // 28.11: suhbat uchun — 10 s da 5 ta, kuniga 300 ta (oldin 1 ta / 30 ta edi)
     if (!(await rl(S, 'y9say:' + w.uid, 5, 10)) || !(await rl(S, 'y9sayd:' + w.uid, 300, 86400))) return fail('slow');
     const rp = String(b.rp || '').slice(0, 16);
     // shortcut: har xonada bitta kalitda oxirgi 100 xabar; chat gavjumlashsa — alohida jadval yoki Durable Object
+    let img = '';
+    if (pic) {
+      img = await chatImg(S, w, pic);
+      if (!img) return fail('bad');
+    }
     await kvUpdate(S, key, [], L =>
       [
         ...L,
@@ -540,6 +565,8 @@ export const PUBLIC_Y9 = {
           t,
           ts: now(),
           r: [],
+          ...(img ? { img } : {}),
+          ...(stk ? { stk } : {}),
           ...(lk ? { lk } : {}),
           ...(L.some(m => m.id === rp) ? { rp } : {}),
         },
@@ -547,7 +574,7 @@ export const PUBLIC_Y9 = {
     );
     await poke(S, key);
     // egasi 28.11: bot xabari faqat shaxsiy xabar va @eslatma uchun (10 daq 1 ta, 23–08 jim)
-    if (key.startsWith('y9dm_')) await notify(S, w, await tgOf(S, key.slice(5).split('_').find(p => p !== String(w.pk))), key, t);
+    if (key.startsWith('y9dm_')) await notify(S, w, await tgOf(S, key.slice(5).split('_').find(p => p !== String(w.pk))), key, brief({ t, img, stk }));
     else
       for (const u of at.uids.filter(u => u !== w.uid && /^\d+$/.test(u)).slice(0, 3))
         await notify(S, w, Number(u), key, t);
