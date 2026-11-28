@@ -52,11 +52,12 @@
  /* To‘lov oynasi tariflari (16.11 qarori 7): narx faqat serverdan (sub.status plans, m6.tier vip) — narxsiz tarif chiqmaydi.
     «Tavsiya» — VIP (egasi 16.11). Yillik faqat aksiyada (reja yr_on=1) keladi, tejami oylik × 12 ga nisbatan. VIP foydalanuvchiga faqat VIP (uzaytirish).
     «Bugungi narx» (16.11, NARX-SPEC): was — odatiy (chizilgan) narx serverdan; was yo‘q/0 yoki narxdan katta emas — chizilgan narx, foiz va muhr yo‘q. off — chegirma foizi. */
- G.m6plans=(P,T,t)=>{const pl=k=>((P&&P.plans)||[]).find(x=>x.k===k&&+x.price>0),m=pl('m'),y=pl('y'),v=T&&T.vip&&+T.vip.price>0?T.vip:null,L=[],
+ G.m6plans=(P,T,t)=>{const pl=k=>((P&&P.plans)||[]).find(x=>x.k===k&&+x.price>0),m=pl('m'),q=pl('q'),y=pl('y'),v=T&&T.vip&&+T.vip.price>0?T.vip:null,L=[],
    was=(x,pr)=>+x.was>pr?+x.was:0,off=(pr,w)=>w?Math.round((1-pr/w)*100):0;
   if(t!=='vip'){
    const save=y&&m?Math.round((1-y.price/(m.price*12))*100):0;
    if(y){const w=was(y,+y.price);L.push({k:'y',price:+y.price,days:+y.days||365,pm:+y.perMonth||0,t:'Yillik Premium',who:'Butun o‘quv yili — imtihon va sertifikatga tayyorlanuvchilar uchun',save,was:w,off:w?off(+y.price,w):save})}
+   if(q){const w=was(q,+q.price),sv=m?Math.round((1-q.price/(m.price*3))*100):0;L.push({k:'q',price:+q.price,days:+q.days||90,pm:+q.perMonth||0,t:'3 oylik Premium',who:'Imtihongacha tayyorlanish uchun',save:sv,was:w,off:w?off(+q.price,w):sv})}
    if(m){const w=was(m,+m.price);L.push({k:'m',price:+m.price,days:+m.days||30,t:'Oylik Premium',who:'Bir oy sinab ko‘rish yoki bitta sessiyaga tayyorlanish uchun',was:w,off:off(+m.price,w)})}}
   if(v){const w=was(v,+v.price);L.push({k:'vip',price:+v.price,days:+v.days||30,t:'VIP',who:'Eng ko‘p mashq qiluvchilar uchun — mavzudagi hamma savol bir urinishda',rec:1,was:w,off:off(+v.price,w)})}
   return L};
@@ -680,13 +681,13 @@ function payDraw(keep){const L=m6plans(S.sub,S.T,tier());
  sheet(h);const d=R.querySelector('.dim .sh');d&&d.setAttribute('aria-labelledby','k-payT')}
 let payWatch=null;
 W.m6pay=r=>{payWatch={id:r.id,vip:false,t:Date.now()};openL(r.url);toast('To‘lov oynasi ochildi — to‘lagach shu yerga qayting')};   // 26.11: coin paketi (y9.coin.buy)
-async function payGo(k){const e=R.querySelector('#k-payE'),vipK=k==='vip';const r=vipK?await call('m6.vip.buy',{},15000):await call('pay.new',{method:'payme',plan:k==='y'?'y':'m'},15000);
+async function payGo(k){const e=R.querySelector('#k-payE'),vipK=k==='vip';const r=vipK?await call('m6.vip.buy',{},15000):await call('pay.new',{method:'payme',plan:k==='y'||k==='q'?k:'m'},15000);
  if(r&&r.url){payWatch={id:r.id,vip:vipK,t:Date.now()};openL(r.url);closeSheet();toast('To‘lov oynasi ochildi — to‘lagach shu yerga qayting');return}
  if(e){e.textContent=r&&r.pending?'So‘rov qabul qilindi — tasdiqlanishini kuting.':errT(r);e.hidden=false}}
 // paid_<id> bilan qaytganda Payme tasdig‘i bir necha soniya kechikishi mumkin — 8 marta, 2,5 s oralig‘ida
 async function payPoll(n){await payCheck();if(payWatch&&n<8)setTimeout(()=>payPoll(n+1),2500);else if(payWatch&&n>=8)toast('To‘lov hali tasdiqlanmadi — bir necha daqiqadan keyin Profilda tarifni tekshiring')}
 async function payCheck(){if(SX.pw){SX.pw=0;sxRe()}if(!payWatch||Date.now()-payWatch.t>30*60e3)return;
- if(!payWatch.vip&&payWatch.id){const T_=/^T/.test(payWatch.id),r=await call('pay.check',{id:payWatch.id});if(r&&r.status==='paid'){payWatch=null;toast(T_?'Coinlar hisobingizga qo‘shildi!':'✅ Premium faollashdi!');await refresh();return}if(T_)return}
+ if(!payWatch.vip&&payWatch.id){const payWatch0=payWatch.id,T_=/^T/.test(payWatch0),r=await call('pay.check',{id:payWatch.id});if(r&&r.status==='paid'){payWatch=null;toast(T_?'Coinlar hisobingizga qo‘shildi!':/^P/.test(payWatch0)?'✅ Sertifikat Pass ochildi!':'✅ Premium faollashdi!');await refresh();return}if(T_)return}
  const T=await call('m6.tier',{});if(T&&T.ok){const was=tier();S.T=T;if(T.tier!==was){payWatch=null;toast(T.tier==='vip'?'👑 VIP faollashdi!':'✅ Premium faollashdi!');render(1)}}}
 
 /* birinchi kunlik vazifa tugagach (16.11 qarori 2c, F1): bot yozish ruxsati — sababi bilan, natijasi tekshiriladi; ustoz kanali */

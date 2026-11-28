@@ -38,6 +38,10 @@ export const PLAN_DEF = {
   yr_price: 99000,
   yr_days: 365,
   yr_on: 0,
+  // 28.11 (egasi 18-poll): 3 oylik Premium — 49 900 so'm
+  q_price: 49900,
+  q_days: 90,
+  q_on: 1,
   team_pct: 25,
   team_min: 4,
   // 11.11.2026 aksiyasi: ikkala tarifga −49%, 23:59 (Toshkent) da o'zi o'chadi; keyingi aksiya — plan.set orqali
@@ -49,19 +53,24 @@ export const PLAN_DEF = {
   vip_days: VIP.kun,
 };
 export const planOf = async S => ({ ...PLAN_DEF, ...(await S.get('plan', {})) });
-// Tariflar: 'm' — oylik, 'y' — yillik. Eski 's' (semestr: bot tugmalari, kv pl_*) — yillikka
-export const PLAN_KEYS = ['m', 'y'];
+// Tariflar: 'm' — oylik, 'q' — 3 oylik, 'y' — yillik. Eski 's' (semestr: bot tugmalari, kv pl_*) — yillikka
+export const PLAN_KEYS = ['m', 'q', 'y'];
+const PLAN_PRE = { q: 'q', y: 'yr' };
 export const planKey = k => (k === 's' ? 'y' : PLAN_KEYS.includes(k) ? k : null);
-export const planPick = (plan, k) =>
-  planKey(k) === 'y' && plan.yr_on
-    ? {
-        k: 'y',
-        price: plan.yr_price,
-        days: plan.yr_days,
-        stars: Math.max(1, Math.round((plan.stars * plan.yr_price) / plan.price)),
-      }
-    : { k: 'm', price: plan.price, days: plan.days, stars: plan.stars };
-export const planList = plan => (plan.yr_on ? PLAN_KEYS : ['m']).map(k => planPick(plan, k));
+const planOn = (plan, k) => k === 'm' || !!plan[PLAN_PRE[k] + '_on'];
+export const planPick = (plan, k) => {
+  const key = planKey(k);
+  if (!key || key === 'm' || !planOn(plan, key))
+    return { k: 'm', price: plan.price, days: plan.days, stars: plan.stars };
+  const price = plan[PLAN_PRE[key] + '_price'];
+  return {
+    k: key,
+    price,
+    days: plan[PLAN_PRE[key] + '_days'],
+    stars: Math.max(1, Math.round((plan.stars * price) / plan.price)),
+  };
+};
+export const planList = plan => PLAN_KEYS.filter(k => planOn(plan, k)).map(k => planPick(plan, k));
 export const teamPrice = (plan, price) => Math.round((price * (100 - plan.team_pct)) / 100);
 // Umumiy aksiya narxi (100 so'mga yaxlitlab); aksiya yo'q yoki tugagan bo'lsa — 0
 export const salePrice = (plan, full) =>
@@ -524,9 +533,23 @@ async function coinPaid(S, o, ext) {
   if (ref?.pk && ref.pk !== o.pk) await giveCoins(S, ref.pk, Math.floor(n * 0.1));
   return { ...o, status: 'paid' };
 }
+// 28.11: Sertifikat Pass — to'langach shu mavsum uchun pullik qator ochiladi
+async function passPaid(S, o, ext) {
+  const [, until, uid] = String(o.note).split(':'),
+    r = await S.db
+      .prepare(
+        "UPDATE pay SET status = 'paid', ext = COALESCE(?, ext), done = ? WHERE id = ? AND status IN ('new', 'pending')",
+      )
+      .bind(ext || null, now(), o.id)
+      .run();
+  // takroriy chaqiruvda ham belgi yoziladi (zararsiz) — orada uzilgan bo'lsa tiklanadi
+  await S.set('y10own_' + until + '_' + uid, now());
+  return r.meta?.changes ? { ...o, status: 'paid' } : { ...((await orderGet(S, o.id)) || o), dup: 1 };
+}
 export async function orderPaid(S, o, ext) {
   if (o.status === 'paid') return o;
   if (isCoinOrder(o)) return coinPaid(S, o, ext); // 26.11: coin paketi
+  if (o.gr === 'pass' && /^pass:/.test(o.note || '')) return passPaid(S, o, ext);
   if (isAkOrder(o)) return akPaid(S, o, ext); // 10.11: Akademiya kursi — Premium kunlari emas; kurs avval ochiladi, keyin buyurtma yopiladi
   if (isVipOrder(o)) {
     const v = await vipPaid(S, o, ext);
@@ -1417,6 +1440,9 @@ export const ADMIN_PREMIUM = {
       yr_price: int(x.yr_price, 1000, 10e6, p.yr_price),
       yr_days: int(x.yr_days, 1, 400, p.yr_days),
       yr_on: x.yr_on == null ? p.yr_on : x.yr_on ? 1 : 0,
+      q_price: int(x.q_price, 1000, 10e6, p.q_price),
+      q_days: int(x.q_days, 1, 200, p.q_days),
+      q_on: x.q_on == null ? p.q_on : x.q_on ? 1 : 0,
       team_pct: int(x.team_pct, 0, 90, p.team_pct),
       team_min: int(x.team_min, 2, 30, p.team_min),
       sale_pct: int(x.sale_pct, 0, 90, p.sale_pct),

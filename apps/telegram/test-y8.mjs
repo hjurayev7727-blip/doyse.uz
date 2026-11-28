@@ -68,9 +68,9 @@ await new Promise(z => setTimeout(z, 10));
 assert.ok(html.includes('&#60;img&#62;') && !html.includes('Shikoyat'), html.slice(0, 200));
 A.y9msg(btn({ id: 'm' }));
 assert.ok(html.includes('Shikoyat') && html.includes('data-a="y9reply"') && html.includes('data-a="y9rx"'), 'xabar bosilsa — reaksiya, javob, shikoyat: ' + html.slice(0, 300));
-R['y10.home'] = { ok: 1, quests: [{ id: 'ans', t: '100 savol', need: 100, have: 100, coin: 50, got: 0 }], pass: { name: 'Bahor', yb: 40, level: 1, step: 30, max: 10, free: 30, prem: 70, claimed: { f: 0, p: 0 }, premium: 0 }, goal: null };
+R['y10.home'] = { ok: 1, quests: [{ id: 'ans', t: '100 savol', need: 100, have: 100, coin: 50, got: 0 }], pass: { name: 'Bahor', yb: 40, level: 1, step: 30, max: 30, free: 3, prem: 7, price: 29900, claimed: { f: 0, p: 0 }, premium: 0 }, goal: null };
 await A.y10home();
-assert.ok(html.includes('+50 coin') && html.includes('1-pog') && html.includes('y10prem'), html.slice(0, 300));
+assert.ok(html.includes('+50 coin') && html.includes('1-pog') && html.includes('y10buy'), html.slice(0, 300));
 // 26.11: o'yin kartasi, statistika, jonli o'yin (ustoz va talaba)
 A.y11card(btn({ id: 'u-ab12' }));
 assert.ok(html.includes('y11stat') && html.includes('startapp=u_ab12'), html.slice(0, 200));

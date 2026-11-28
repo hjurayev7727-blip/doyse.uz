@@ -473,8 +473,10 @@ ok(
 );
 ok((await c10('y10.claim', { stok: U2.stok, id: 'kz' })).err === 'notyet', 'vazifa: bajarilmagan');
 h10 = await c10('y10.home', { stok: U.stok });
-ok(h10.quests[2].have === 1 && passLevel(999) === 0 && passLevel(10000) === 10, 'vazifa: kazus sanaldi');
+ok(h10.quests[2].have === 1 && passLevel(29) === 0 && passLevel(10000) === 30, 'vazifa: kazus sanaldi');
 ok((await c10('y10.claim', { stok: U.stok, id: 'prem' })).err === 'pro', 'yo‘l: premium qatori bepulga yopiq');
+// Sertifikat Pass: kassa ulanmagan sinovda buyurtma yaratilmaydi; mavsumsiz — 'season'
+ok(['method', 'season'].includes((await c10('y10.buy', { stok: U.stok })).err), 'pass: kassasiz sotilmaydi');
 ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
 
 // --- 26.11: «Yarat» — generator Mini App'dan (stok), Premium bo'lmaganga 300 tanga ---

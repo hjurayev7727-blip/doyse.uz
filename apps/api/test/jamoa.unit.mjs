@@ -23,3 +23,14 @@ assert.equal(await mediaPurge(env, t), 1);
 assert.deepEqual(gone, ['story/eski.jpg']);
 assert.equal(await mediaPurge({}, t), 0);
 console.log('media tozalash: o‘tdi');
+// 3 oylik Premium: 49 900 so'm / 90 kun; yillik faqat yoqilganda
+const { PLAN_DEF, planPick, planList } = await import('../src/premium.mjs');
+assert.deepEqual([planPick(PLAN_DEF, 'q').price, planPick(PLAN_DEF, 'q').days], [49900, 90]);
+assert.equal(
+  planList(PLAN_DEF)
+    .map(p => p.k)
+    .join(),
+  'm,q',
+);
+assert.equal(planPick(PLAN_DEF, 'y').k, 'm');
+assert.equal(planPick({ ...PLAN_DEF, q_on: 0 }, 'q').k, 'm');

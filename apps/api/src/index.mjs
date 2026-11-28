@@ -265,6 +265,7 @@ const KO_BLOCK = new Set([
   'y9.buy',
   'y9.gift',
   'y9.coin.buy',
+  'y10.buy',
   'y9.say',
   'y9.report',
   'team.new',

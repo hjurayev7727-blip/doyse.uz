@@ -1,15 +1,17 @@
 // 26.11 (egasi: «yoz»): haftalik vazifalar, Mavsum yo'li, OTM jamoaviy maqsadi, kunlik kazus posti.
 // Mukofot faqat coin (kosmetika/joker) — yutuq balli va real sovg'a bermaydi, shuning uchun mashq coinsi qoidasiga zid emas.
-// Mavsum yo'li: bepul qator hammaga, ikkinchi qator Premium/VIP ga (yangi to'lov oqimi yo'q).
+// Mavsum yo'li (28.11, egasi 18-poll): 30 pog'ona; bepul qator hammaga, ikkinchi qator — Sertifikat Pass (29 900 so'm, har mavsumga alohida).
 // kv: y10q_<hafta>_<uid> {id:1}; y10p_<mavsum until>_<uid> {f, p}; y10g_<hafta>_<uid>; y10kz_<kun> post belgisi.
 import { whoAuth } from './premium.mjs';
-import { tierOf, weekList } from './mini6.mjs';
-import { giveCoins } from './v33.mjs';
+import { weekList } from './mini6.mjs';
+import { giveCoins, ownGive } from './v33.mjs';
 import { uidOf, raceTop } from './y9.mjs';
 import { ligaRows, OTM } from './y8.mjs';
 import { weekStart, DAY, tkHour, msgOf, botName } from './engage.mjs';
 import { enqueue } from './outbox.mjs';
-import { now, dayTK, kvUpdate } from './util.mjs';
+import { paymeSiteOrder } from './premium.mjs';
+import { rl } from './sayt4.mjs';
+import { now, dayTK, kvUpdate, rnd } from './util.mjs';
 
 const fail = e => ({ err: e, e });
 export const QUESTS = [
@@ -17,7 +19,9 @@ export const QUESTS = [
   { id: 'day', t: '4 kun faol bo‘ling', need: 4, coin: 50 },
   { id: 'kz', t: '3 ta kunlik kazusni to‘g‘ri yeching', need: 3, coin: 80 },
 ];
-export const PASS = { step: 1000, max: 10, free: 30, prem: 70 }; // 26.11: pog'ona — mavsumda topilgan 1 000 coin
+// pog'ona — mavsumda topilgan 30 coin (kunlik chegara bilan ~30 kunda to'liq yo'l)
+export const PASS = { step: 30, max: 30, free: 3, prem: 7, price: 29900 };
+const PASS_BEZAK = { 10: 'fr_bronza', 20: 'fr_kumush', 30: 'fr_oltin' }; // pullik qatorda shu pog'onalarda bezak
 export const GOAL = { xp: 5000, coin: 100 }; // OTM haftalik jamoaviy maqsadi
 export const passLevel = yb => Math.min(PASS.max, Math.floor((yb || 0) / PASS.step));
 
@@ -47,7 +51,7 @@ async function view(S, w) {
     open = season && now() <= season.until,
     yb = open ? (await raceTop(S, season, 10000, w.uid)).find(x => x.uid === w.uid)?.yb || 0 : 0,
     claimed = open ? (await S.get('y10p_' + season.until + '_' + w.uid)) || { f: 0, p: 0 } : { f: 0, p: 0 },
-    { tier } = await tierOf(S, w),
+    owned = open ? !!(await S.get('y10own_' + season.until + '_' + w.uid)) : false,
     uni = (await S.get('y8uni')) || {},
     u = uni[w.pk] || '';
   let goal = null;
@@ -66,9 +70,7 @@ async function view(S, w) {
   return {
     ok: 1,
     quests: QUESTS.map(q => ({ ...q, have: Math.min(q.need, st[q.id]), got: got[q.id] ? 1 : 0 })),
-    pass: open
-      ? { name: season.name, yb, level: passLevel(yb), ...PASS, claimed, premium: tier === 'free' ? 0 : 1 }
-      : null,
+    pass: open ? { name: season.name, yb, level: passLevel(yb), ...PASS, claimed, premium: owned ? 1 : 0 } : null,
     goal,
   };
 }
@@ -84,6 +86,23 @@ async function once(S, key, field, val) {
 }
 
 export const PUBLIC_Y10 = {
+  // Sertifikat Pass sotib olish (Payme); a'zolik premium.orderPaid → passPaid da yoziladi
+  async 'y10.buy'(S, b) {
+    const w = await me(S, b);
+    if (!w) return { err: 'auth' };
+    const season = await S.get('y9season');
+    if (!season || now() > season.until) return fail('season');
+    if (await S.get('y10own_' + season.until + '_' + w.uid)) return fail('done');
+    if (!(await rl(S, 'y10buy:' + w.uid, 3, 60))) return fail('slow');
+    return paymeSiteOrder(S, {
+      id: 'P' + rnd(9),
+      pk: w.pk,
+      gr: 'pass',
+      name: String(w.name || 'Foydalanuvchi').slice(0, 80),
+      amount: PASS.price,
+      note: 'pass:' + season.until + ':' + w.uid,
+    });
+  },
   async 'y10.home'(S, b) {
     const w = await me(S, b);
     return w ? view(S, w) : { err: 'auth' };
@@ -107,8 +126,12 @@ export const PUBLIC_Y10 = {
         have = v.pass.claimed[f] || 0,
         lv = v.pass.level;
       if (lv <= have) return fail('notyet');
-      if (await once(S, 'y10p_' + season.until + '_' + w.uid, f, lv))
+      if (await once(S, 'y10p_' + season.until + '_' + w.uid, f, lv)) {
         coin = (lv - have) * (f === 'f' ? PASS.free : PASS.prem);
+        if (f === 'p')
+          for (const [at, item] of Object.entries(PASS_BEZAK))
+            if (have < Number(at) && lv >= Number(at)) await ownGive(S, w.pk, item);
+      }
     } else if (id === 'goal') {
       const g = v.goal;
       if (!g || g.xp < g.need || !g.mine) return fail('notyet');
