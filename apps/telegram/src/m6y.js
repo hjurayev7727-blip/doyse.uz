@@ -200,7 +200,7 @@ function mineHtml(){const L=YR.mine;if(!L)return '<div class="skel" aria-hidden=
  if(!L.length)return card(note('Hali o‘yin yo‘q — yuqorida birinchisini yarating.'));
  return '<ul class="y11l">'+L.slice(0,20).map(g=>'<li><span><b>'+E(g.title)+'</b><small>'+E(UGN[g.type]||g.type)+(g.p?' · '+g.p+' marta':'')+'</small></span><button type="button" class="y4price" data-a="y11card" data-id="'+E(g.id)+'">▶</button></li>').join('')+'</ul>'}
 W.m6yYaratOn=async()=>{if(YR.mine)return;const r=await call('web.ug.mine',{},12000);YR.mine=r&&r.ok?r.list:[];const e=q$('#y11mine');if(e)e.innerHTML=mineHtml()};
-const rerender=()=>{const y=K.R().querySelector('.scr');const t=y?y.scrollTop:0;A.tab({dataset:{tab:2}});const z=K.R().querySelector('.scr');if(z)z.scrollTop=t};
+const rerender=()=>{const y=K.R().querySelector('.scr');const t=y?y.scrollTop:0;A.tab({dataset:{tab:1}});const z=K.R().querySelector('.scr');if(z)z.scrollTop=t};
 A.y11open=()=>{A.tab({dataset:{tab:1}});const g=q$('#k-gen');g&&g.scrollIntoView({block:'start'})};   // 28.11: Yarat namunadek Mashq'da
 W.m6yYaratRow=t=>'<button type="button" class="cd y8t y11row" data-a="y11open">'+ic('spark')+'<b>'+(t||'O‘yin yaratish')+'</b><span class="sm">Mavzu yozing — AI o‘yin tuzadi</span></button>';
 A.y11src=e=>{YR.src=e.dataset.k;rerender()};

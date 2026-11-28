@@ -66,6 +66,7 @@ body.kob #m6{top:36px}
 .sm{font-size:.9375rem;color:var(--k-mute);font-weight:700}
 .cd{background:var(--k-card);border:1.5px solid var(--k-line);border-bottom-width:4px;border-radius:var(--rad);padding:11px 12px}
 .row{display:flex;align-items:center;gap:10px;min-width:0;width:100%}
+button.row{background:none;border:0;padding:10px 0;min-height:44px;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .row>.tx{min-width:0;flex:1}
 .row b{display:block;font-weight:800;font-size:.9375rem;line-height:1.2}
 .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:1.3125rem;flex:none}
