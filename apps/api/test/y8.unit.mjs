@@ -261,6 +261,9 @@ ok(m.ok && m.list.length === 1 && m.list[0].me === 1, 'chat: yuborildi');
 for (const x of [U2, U3, U4]) await c9('y9.report', { stok: x.stok, id: m.list[0].id });
 ok((await c9('y9.chat', { stok: U2.stok })).list.length === 0, 'chat: 3 shikoyat — yashirildi');
 ok((await a9('shop.view', {})).chat[0].r === 3, 'chat: admin panelda ko‘radi');
+// 28.11: xonalar — begona guruh, do'st bo'lmagan shaxsiy chat va noma'lum xona rad etiladi
+for (const room of ['g', 'f:0000000000', 'zz']) ok((await c9('y9.say', { stok: U2.stok, t: 'Salom', room })).err === 'room', 'chat: ruxsatsiz xona — ' + room);
+ok((await c9('y9.chat', { stok: U2.stok, room: 'f:0000000000' })).err === 'room', 'chat: begona shaxsiy chat o‘qilmaydi');
 await a9('chat.del', { id: m.list[0].id, ban: '1' });
 ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: bloklandi');
 

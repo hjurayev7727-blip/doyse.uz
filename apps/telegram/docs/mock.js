@@ -14,6 +14,7 @@
     // 16.11: m6 (yangi interfeys) uchun minimal javoblar — Bosh/Mashq/DOYSE ekranlari to'ladi
     'v33.home': { ok: true, fan: 'jh', coins: 120, streak: { streak: 4, best: 7 }, dt: { n: 10, answered: 3 }, ser: { ep: 1, t: 'Tungi ariza', total: 8, ready: 1 }, sud: {} },
     'm6.cal': { ok: true, days: Array.from({ length: 84 }, (_, i) => (i > 70 && i % 3 ? 12 : i % 5 ? 0 : 4)) }, // 28.11: faollik (Hafta halqasi, Profil)
+    'm6.fr': { ok: true, list: [{ id: 'a1b2c3d4e5', name: 'Bekzod A.', ini: 'BA', streak: 3, xp: 240 }] }, 'm6.grp': { ok: true, grp: { gid: '103', teacher: 'Jo‘rayev S.', n: 28, faces: ['DR', 'MS'], days: [1, 3], rank: 2 } },
     'm6.av': { ok: true, url: '' }, 'm6.av.set': { ok: true, url: 'img/dz-yozadi.webp' },
     'm6.topics': { ok: true, list: [['t1', 'Jinoyat qonuni'], ['t2', 'Jinoyat tushunchasi'], ['t3', 'Jinoyat tarkibi'], ['t4', 'Ishtirokchilik']].map(([id, name]) => ({ id, name, cnt: 30 })) },
     'nz.my': { ok: true, topics: [{ t: 't1', n: 10, acc: 0.8 }, { t: 't2', n: 6, acc: 0.5 }] },

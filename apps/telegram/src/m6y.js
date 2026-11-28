@@ -147,9 +147,10 @@ let ct=0;
 function chatDraw(r){const o=q$('#y9cl');if(!o)return;
  o.innerHTML=r.list.length?r.list.map(m=>'<div class="cd'+(m.me?' y8me':'')+'"><span class="sm">'+E(m.n)+'</span><p data-nl>'+E(m.t)+'</p>'+
   (!m.me?'<button type="button" class="y9l" data-a="y9rep" data-id="'+m.id+'">Shikoyat</button>':'')+'</div>').join(''):card(note('Hali xabar yo‘q — birinchi bo‘ling.'))}
-const chatGet=async()=>{if(!q$('#y9cl'))return clearInterval(ct);const r=await call('y9.chat',{},12000);if(r&&r.ok)chatDraw(r)};
-A.y9chat=()=>{open('Chat',note('Hurmat bilan yozing. 3 ta shikoyat tushgan xabar yashiriladi.')+'<div id="y9cl" class="y8" aria-live="polite"></div><textarea class="in" id="y9ct" rows="2" maxlength="300" placeholder="Xabar"></textarea>'+btn('y9say','Yuborish'));clearInterval(ct);ct=setInterval(chatGet,15000);chatGet()};
-const chatDo=async(a,o)=>{const r=await call(a,o,12000);if(!bad9(r)){chatDraw(r);return true}};
+let CR='';   // 28.11: joriy xona — '' umumiy · 'g' guruh · 'f:<id>' do'st
+const chatGet=async()=>{if(!q$('#y9cl'))return clearInterval(ct);const r=await call('y9.chat',{room:CR},12000);if(r&&r.e==='room'){clearInterval(ct);return chatDraw({list:[]})}if(r&&r.ok)chatDraw(r)};
+A.y9chat=e=>{const d=(e&&e.dataset)||{};CR=d.room||'';open(d.t||'Chat',note('Hurmat bilan yozing. 3 ta shikoyat tushgan xabar yashiriladi.')+'<div id="y9cl" class="y8" aria-live="polite"></div><textarea class="in" id="y9ct" rows="2" maxlength="300" placeholder="Xabar"></textarea>'+btn('y9say','Yuborish'));clearInterval(ct);ct=setInterval(chatGet,15000);chatGet()};
+const chatDo=async(a,o)=>{const r=await call(a,Object.assign({room:CR},o),12000);if(!bad9(r)){chatDraw(r);return true}};
 A.y9say=e=>busy(e,async()=>{const t=q$('#y9ct');if(t&&t.value.trim()&&await chatDo('y9.say',{t:t.value}))t.value=''});
 A.y9rep=e=>busy(e,()=>chatDo('y9.report',{id:e.dataset.id}));
 /* 11. Vazifalar, Mavsum yo'li, OTM maqsadi (mukofot — tanga) */

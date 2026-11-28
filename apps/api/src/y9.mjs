@@ -4,7 +4,7 @@
 // Premium/VIP yutuq balliga hech qanday ustunlik bermaydi.
 // kv: y9season {name, until, rows:{uid:{n,pk,e0}}} (e0 — qo'shilgandagi «topilgan tanga»); y9shop {items, orders}; y9chat [xabar]; y9ban {uid:1}; y9g_<kun>_<uid> {out,in}.
 import { whoAuth, paymeSiteOrder, COIN_PACKS } from './premium.mjs';
-import { shortName } from './mini6.mjs';
+import { shortName, PERM_GRS, friendPk } from './mini6.mjs';
 import { rl } from './sayt4.mjs';
 import { coinSpend, giveCoins, coinBal, coinEarned } from './v33.mjs';
 import { tgOf, walletEnsure } from './hamyon.mjs';
@@ -115,8 +115,22 @@ export const CHAT_HIDE = 3;
 const BAD = /(https?:\/\/|t\.me\/|www\.|\.(uz|com|ru)\b|@\w{4,}|(\+?\d[\s()-]?){7,})/i;
 const SOK = /(jalab|qotoq|qo.?toq|am(ing|ingni)\b|sik(ay|ib|ish)|haromi|dalbay|\bбля|\bхуй|пизд|\bсука\b|ебан)/i;
 export const chatBad = t => (BAD.test(t) ? 'link' : SOK.test(t) ? 'word' : '');
-async function chatView(S, w) {
-  const L = (await S.get('y9chat')) || [];
+// 28.11 (egasi, namuna): xonalar — '' umumiy · 'g' o'z doimiy guruhi · 'f:<do'st id>' shaxsiy (faqat m6.fr dagi do'st bilan)
+async function roomKey(S, w, room) {
+  room = String(room || '');
+  if (!room) return 'y9chat';
+  if (room === 'g') {
+    const g = String(w.sgr || '');
+    return PERM_GRS.has(g) ? 'y9chat_g_' + g : null;
+  }
+  if (room.startsWith('f:')) {
+    const pk = await friendPk(S, w, room.slice(2, 12));
+    return pk ? 'y9dm_' + [String(w.pk), String(pk)].sort().join('_') : null;
+  }
+  return null;
+}
+async function chatView(S, w, key = 'y9chat') {
+  const L = (await S.get(key)) || [];
   return {
     ok: 1,
     list: L.filter(m => m.r.length < CHAT_HIDE)
@@ -230,7 +244,9 @@ export const PUBLIC_Y9 = {
 
   async 'y9.chat'(S, b) {
     const w = await me(S, b);
-    return w ? chatView(S, w) : { err: 'auth' };
+    if (!w) return { err: 'auth' };
+    const key = await roomKey(S, w, b.room);
+    return key ? chatView(S, w, key) : fail('room');
   },
   async 'y9.say'(S, b) {
     const w = await me(S, b);
@@ -240,24 +256,28 @@ export const PUBLIC_Y9 = {
     if (t.length < 1) return fail('short');
     const bad = chatBad(t);
     if (bad) return fail(bad);
+    const key = await roomKey(S, w, b.room);
+    if (!key) return fail('room');
     if (!(await rl(S, 'y9say:' + w.uid, 1, 10)) || !(await rl(S, 'y9sayd:' + w.uid, 30, 86400))) return fail('slow');
-    // shortcut: bitta kalitda oxirgi 100 xabar; chat gavjumlashsa — alohida jadval yoki Durable Object
-    await kvUpdate(S, 'y9chat', [], L =>
+    // shortcut: har xonada bitta kalitda oxirgi 100 xabar; chat gavjumlashsa — alohida jadval yoki Durable Object
+    await kvUpdate(S, key, [], L =>
       [...L, { id: rnd(8), u: w.uid, n: shortName(w.name).name, t, ts: now(), r: [] }].slice(-100),
     );
-    return chatView(S, w);
+    return chatView(S, w, key);
   },
   async 'y9.report'(S, b) {
     const w = await me(S, b);
     if (!w?.tg) return { err: 'auth' };
+    const key = await roomKey(S, w, b.room);
+    if (!key) return fail('room');
     if (!(await rl(S, 'y9rep:' + w.uid, 10, 86400))) return fail('slow');
-    await kvUpdate(S, 'y9chat', [], L => {
+    await kvUpdate(S, key, [], L => {
       const m = L.find(x => x.id === String(b.id));
       if (!m || m.u === w.uid || m.r.includes(w.uid)) return undefined;
       m.r.push(w.uid);
       return L;
     });
-    return chatView(S, w);
+    return chatView(S, w, key);
   },
 };
 

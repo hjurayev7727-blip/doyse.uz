@@ -456,7 +456,8 @@ function vDoyse(){const H=S.H;if(!H)return skel(3);const rk=H.rank||{},NR=S.near
  let h=today({at:'data-a="duel"',k:E(String(rk.name||'Bronza').toUpperCase())+' LIGA'+(NR&&NR.place?' · #'+NR.place:''),t:'Duel',s:(S.dn>0?S.dn+' kishi kutyapti · ':'')+'10 savol · tasodifiy raqib',img:'img/r-n-duel-t.webp',btn:ic('swords')+' Chaqirish'});
  h+='<div class="h2">Chatlar</div><div class="n-grp n-chats">'+
   '<button type="button" class="n-cell" data-a="y9chat"><span class="cav y">d</span><span class="tx"><b>Umumiy chat</b><small>Hurmat bilan yozing · hamma talabalar</small></span><span class="chev">›</span></button>'+
-  (g&&g.gid?'<button type="button" class="n-cell" data-a="tab" data-tab="3"><span class="cav k">'+E(g.gid)+'</span><span class="tx"><b>'+E(g.gid)+'-guruh <span class="n-tchr">ustoz</span></b><small>'+(g.teacher?'Ustoz '+E(g.teacher)+' · ':'')+(g.n||0)+' talaba</small></span><span class="chev">›</span></button>':'')+
+  (g&&g.gid?'<button type="button" class="n-cell" data-a="y9chat" data-room="g" data-t="'+E(g.gid)+'-guruh"><span class="cav k">'+E(g.gid)+'</span><span class="tx"><b>'+E(g.gid)+'-guruh <span class="n-tchr">ustoz</span></b><small>'+(g.teacher?'Ustoz '+E(g.teacher)+' · ':'')+(g.n||0)+' talaba</small></span><span class="chev">›</span></button>':'')+
+  (S.fr||[]).slice(0,6).map(f=>'<button type="button" class="n-cell" data-a="y9chat" data-room="f:'+E(f.id||'')+'" data-t="'+E(f.name)+'"><span class="cav r">'+E(f.ini)+'</span><span class="tx"><b>'+E(f.name)+'</b><small>'+(f.pair?'Juft seriya · ':'')+(f.streak?f.streak+' kun seriya':'Do‘st')+'</small></span><span class="chev">›</span></button>').join('')+
   '<button type="button" class="n-cell" data-a="y8liga"><span class="cav k">'+ic('cap')+'</span><span class="tx"><b>OTM ligasi</b><small>Universitetlar bellashuvi</small></span><span class="chev">›</span></button></div>';
  h+='<div class="h2">Liga</div>';
  if(!NR)h+=NE.near?netE('near'):'<div class="skel" aria-hidden="true"></div>';
@@ -1063,7 +1064,8 @@ function lazy(){const once=(k,f)=>{if(LZ[k])return;LZ[k]=1;f().then(e=>{if(e)NE[
  if(S.tab===0||S.tab===2)once('near',async()=>{const r=await call('m6.near',{fan:''});if(bad(r))return 1;S.near=r.ok?r:{top3:[],near:[]}});
  if(S.tab===0&&!S.cal)once('cal',async()=>{const c=await call('m6.cal',{});if(bad(c))return 1;S.cal=c&&c.ok?c:{days:[]}});   // 28.11: Bosh «Hafta» halqasi
  if(S.tab===2)once('sud',async()=>{const r=await call('m6.sud',{});if(bad(r))return 1;S.sud=r.ok?r:{}});
- if(S.tab===3||S.tab===4)once('grp',async()=>{const r=await call('m6.grp',{});if(bad(r))return 1;S.grp=r.ok?r.grp||null:null});
+ if(S.tab===2&&!S.fr)once('fr',async()=>{const f=await call('m6.fr',{});if(bad(f))return 1;S.fr=f&&f.ok?f.list||[]:[]});   // 28.11: DOYSE chatlari — do'stlar
+ if(S.tab===2||S.tab===3||S.tab===4)once('grp',async()=>{const r=await call('m6.grp',{});if(bad(r))return 1;S.grp=r.ok?r.grp||null:null});
  if(S.tab===3)once('dars',async()=>{const [t,ml]=await Promise.all([call('teams',{gr:me().sgr||me().gr}),pro()?call('m6.ml.list',{}):null]);S.live=t&&t.ok&&t.live&&String(typeof ld==='function'?ld('leftRoom',''):'')!==t.live?t.live:'';S.ml=ml&&ml.ok?ml.list:[]});
  if(S.tab===1)once('dn',async()=>{const r=await call('m6.duel.n',{});S.dn=r&&r.ok?r.n:0});
  if(S.tab===4)once('prof',async()=>{const t=tgw(),[c,f,s,hb]=await Promise.all([call('m6.cal',{}),call('m6.fr',{}),call('me.stats',{}),t&&t.initData&&!t.web?call('hub.me',{init:t.initData}):null]);if(bad(c)&&bad(f)&&bad(s))return 1;S.cal=c&&c.ok?c:{days:[]};S.fr=f&&f.ok?f.list||[]:[];S.st=s&&!s.err?s:{badges:[]};S.hub=hb&&hb.ok?hb.hub:null});
