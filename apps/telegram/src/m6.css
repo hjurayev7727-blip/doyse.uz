@@ -1030,8 +1030,8 @@ html.m6dk #m6 .post .vs i.w{color:var(--kd-ink)}
 
 /* ===== 28.11 namuna mosligi (egasi 10-poll, docs/ixcham-2611/MOSLIK-2811.md): v15 namunadagi bloklar 1:1 ===== */
 /* sarlavha: chapda salom/sarlavha, o'ngda qo'ng'iroq + sariq tanga + sariq «+» */
-#m6 .k-hdr{background:var(--k-bg);box-shadow:none;align-items:center}
-.n-gr{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.1}.n-gr b{font-family:var(--f-d);font-weight:800;font-size:1.25rem;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.n-gr small{color:var(--k-mute);font-weight:600;font-size:.9375rem;margin-top:2px}
+#m6 .k-hdr{background:linear-gradient(var(--k-bg) 72%,transparent);box-shadow:none;align-items:center;backdrop-filter:none;-webkit-backdrop-filter:none}
+.n-gr{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.1}.n-gr b{font-family:var(--f-d);font-weight:800;font-size:1.25rem;letter-spacing:-.02em;line-height:1.15;overflow-wrap:anywhere}.n-gr small{color:var(--k-mute);font-weight:600;font-size:.9375rem;margin-top:2px}
 .n-tt{flex:1;min-width:0;font-family:var(--f-d);font-weight:800;font-size:1.5rem;letter-spacing:-.02em}
 #m6 .n-bell,#m6 .n-coin,#m6 .n-plus{flex:none;height:40px;display:inline-flex;align-items:center;justify-content:center;background:var(--k-card);color:var(--k-ink);box-shadow:0 1px 3px var(--k-sh2);font-weight:800;position:relative}
 #m6 .n-bell{width:40px;border-radius:50%}.n-bell svg{width:20px;height:20px}
@@ -1062,8 +1062,8 @@ html.m6dk #m6 .post .vs i.w{color:var(--kd-ink)}
 .n-mc b{font-family:var(--f-d);font-size:1.375rem;font-weight:800;line-height:1.1;margin:6px 0}.n-mc small{font-size:.9375rem;opacity:.8}
 .n-mc .pb,.n-book .pb,.n-pass .pb{display:block;height:8px;border-radius:4px;background:var(--k-wh20);overflow:hidden;margin-top:10px}.n-mc .pb i,.n-book .pb i,.n-pass .pb i{display:block;height:100%;border-radius:4px;background:var(--k-brand)}
 .n-mc .lockd{position:absolute;inset:0;z-index:3;display:grid;place-items:center;background:var(--k-lock);font-weight:700}
-#m6 .n-book{flex:0 0 120px;text-align:left;color:var(--k-ink)}
-.n-book .cv{height:166px;border-radius:6px 14px 14px 6px;background:var(--k-ink-bg) center/cover;box-shadow:inset 5px 0 0 var(--k-sh),0 8px 18px var(--k-sh2);color:var(--k-white);padding:14px 10px 10px 16px;display:flex;flex-direction:column;justify-content:space-between}
+#m6 .n-book{flex:0 0 120px;display:flex;flex-direction:column;align-self:flex-start;text-align:left;color:var(--k-ink)}
+.n-book .cv{flex:none;box-sizing:border-box;height:166px;border-radius:6px 14px 14px 6px;background:var(--k-ink-bg) center/cover;box-shadow:inset 5px 0 0 var(--k-sh),0 8px 18px var(--k-sh2);color:var(--k-white);padding:14px 10px 10px 16px;display:flex;flex-direction:column;justify-content:space-between}
 .n-book .cv.y{background:linear-gradient(160deg,var(--k-h2),var(--k-brand));color:var(--k-black)}.n-book .cv.k{background:linear-gradient(160deg,var(--k-g6a),var(--k-g6b))}
 .n-book .cv em{align-self:flex-end;font-style:normal;background:var(--k-brand);color:var(--k-black);font-size:.9375rem;font-weight:800;border-radius:7px;padding:1px 7px}.n-book .cv em.k{background:var(--k-black);color:var(--k-brand)}
 .n-book .cv strong{margin-top:auto;font-family:var(--f-d);font-size:1.0625rem;line-height:1.1}.n-book b{display:block;font-size:.9375rem;margin-top:8px}.n-book .pb{background:var(--k-chip)}
@@ -1121,4 +1121,4 @@ html.m6dk #m6 .post .vs i.w{color:var(--kd-ink)}
 
 .k-tab button:not(.k-mid) svg{fill:currentColor;stroke:none}
 .n-empty .btn{width:auto;padding:0 22px}
-.n-aigrp .n-cell .chev{color:var(--k-brand)}.v15seg button[data-m]::before{margin-right:4px}
+.n-aigrp .n-cell .chev{color:var(--k-brand)}.v15seg button[data-m]::before{margin-right:6px}.v15seg button[data-m]{display:inline-flex;align-items:center;justify-content:center;gap:0}
