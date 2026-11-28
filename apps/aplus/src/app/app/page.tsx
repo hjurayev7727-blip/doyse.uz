@@ -30,10 +30,10 @@ type Skill = { unit: string; title: string; level: number; answered: number; cor
 export default async function Today({ searchParams }: PageProps<"/app">) {
   const { supabase, profile, userId } = await requireUser();
   const sp = await searchParams;
-  // Ilova ochilganda — oxirgi tanlangan rejim (ustoz/admin); almashtirgichdan «Talaba» bosilsa — ?rejim=talaba (docs/ROLLAR.md #13)
+  // Ilova ochilganda — asosiy rol (admin, keyin ustoz); «Talaba» havolasi — ?rejim=talaba (docs/ROLLAR.md #13)
   if (sp.rejim !== "talaba") {
     const modes = await availableModes(profile);
-    const mode = modes.length > 1 ? await entryMode(modes) : "talaba";
+    const mode = modes.length > 1 ? entryMode(modes) : "talaba";
     if (mode !== "talaba") redirect(MODE_HOME[mode]);
   }
   if (!profile.onboarded_at) redirect("/app/xush");
