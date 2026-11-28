@@ -33,3 +33,19 @@ Pulga sotiladigan va o'tkaziladigan tangani chegarasiz tikish qimorga yaqin: O'z
 
 ## Holat
 Qarorlar yozildi, kod hali yozilmagan. Mini App dizayni (`namuna-2811`) va xavfsizlik tuzatishlari (`xavfsizlik-2811`) alohida branchlarda, prodda emas.
+
+## Bajarildi (28.11, branch `tanga-2811`, prodda EMAS)
+
+| Qaror | Commit | Nima |
+|---|---|---|
+| Himoya (egasi: «hammasi serverda baholansin») | 36420ce | `act.add` tanga bermaydi (XP/seriya qoladi); Blits serverda baholanadi |
+| 5–8 bezaklar | a937986, 641760a | 4 daraja, cheklangan afsonaviylar, yutuq bezaklari; liga/chat/duel/profilda ko'rinadi; «Afsonalar» |
+| 1, 4, 16 | aefd283 | Premium 3 000 tanga; paketlar 300/1 000/5 500/14 400; 1-xarid +50% |
+| 2 | 7baef3f | limitdan keyin tanga bilan yana bir marta (AI 30, mavzu testi 60, Blits/Diagnostika 60) |
+| 9, 11 | ee1682e | poyga = topilgan + sarflangan; Boylar, Kolleksionerlar |
+| 14, 15, 16 | b21cdf0 | referal +200/+100 va xariddan 10%; story +10 (kuniga 1); kanal +50; duel havolasi +20; kunlik −30%, bayram to'plamlari, imtihon mavsumi |
+| 12 | e6c8b01 | kanalga haftalik «Haftaning afsonalari» |
+| 10, 13 | 24527ae, 8956eb0 | chegarasiz duel stavkasi (garov, g'olib 2× −10%), jurnal, bloklash |
+| 18, 19 | 4f633e2, 8956eb0, 733c06b | bozor (sotuvchiga 90%), ustoz mukofoti (backend), admin: jurnal va blok |
+
+Ochiq: saytdagi (kompyuter) o'yinlar hozir tanga bermaydi — ular ham serverda baholanishi kerak; ustoz mukofoti uchun ustoz panelida tugma; A+ rasmiy sinovi hozir bepul va cheklovsiz — tangaga ochadigan narsa yo'q.
