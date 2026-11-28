@@ -24,6 +24,8 @@ export const MODES = ['b', 'd', 's', 'v'];
 export const DARS_N = 10; // blits, diagnostika, aqlli, variant
 export const BLITZ_N = 10,
   BLITZ_SEC = 30,
+  SPRINT_N = 60, // 28.11 (egasi 24-poll): «Kazus sprint» — 3 daqiqa, 3 xatoda tugaydi
+  SPRINT_SEC = 180,
   DIAG_PER = 2,
   SMART_N = 10,
   LIM_PCT = 20,
@@ -252,10 +254,10 @@ export const PUBLIC_MODES = {
       if (!rateOk('bz:' + w.pk, 6)) return { err: 'slow' };
       const f = await freeUse(S, w, 'b');
       if (f.err) return f;
-      const qs = await sertQs(S, rng('bzs' + w.pk + now()));
+      const qs = await sertQs(S, rng('bzs' + w.pk + now()), b.sprint ? { n: SPRINT_N } : {});
       if (qs.length < 5) return { err: 'kam' };
       ev(S, w, 'practice.started', { mode: 'blits', subject: 'sert' });
-      return { ok: 1, sec: blitzSec(qs), qs, sid: await bzSave(S, w.pk, qs) };
+      return { ok: 1, sec: b.sprint ? SPRINT_SEC : blitzSec(qs), qs, sid: await bzSave(S, w.pk, qs) };
     }
     const nj = notJh(w);
     if (nj) return nj;
@@ -265,7 +267,7 @@ export const PUBLIC_MODES = {
     const ts = await topicsOf(S, w.gr),
       pool = (await getQZ(S)).filter(q => !ts.length || ts.includes(q.t)),
       r = rng('bz' + w.pk + now());
-    const qs = (await seenOrder(S, w.pk, pool, r)).slice(0, BLITZ_N);
+    const qs = (await seenOrder(S, w.pk, pool, r)).slice(0, b.sprint ? SPRINT_N : BLITZ_N);
     await seenAdd(
       S,
       w.pk,
@@ -273,7 +275,7 @@ export const PUBLIC_MODES = {
     ); // v32: ko'rilmaganlar avval
     ev(S, w, 'practice.started', { mode: 'blits', subject: 'jh' });
     const pq = qs.map(q => pub(q, r));
-    return { ok: 1, sec: blitzSec(qs), qs: pq, sid: await bzSave(S, w.pk, pq) };
+    return { ok: 1, sec: b.sprint ? SPRINT_SEC : blitzSec(qs), qs: pq, sid: await bzSave(S, w.pk, pq) };
   },
   async 'diag.start'(S, b) {
     const w = await whoAuth(S, b);

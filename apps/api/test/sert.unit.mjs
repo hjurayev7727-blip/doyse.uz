@@ -162,6 +162,8 @@ ok(f3.togri === 0 && f3.res.every(r => r.javob), 'xato javoblar va to‘g‘ri j
     (bz.ok && bz.qs.length >= 5 && bz.qs.every(q => q.id[0] === 's' && q.o[q.c])) || bz.err === 'kam',
     'sert blits: sertifikat bankidan ' + JSON.stringify(bz).slice(0, 160),
   );
+  const sp = await PUBLIC_MODES['blitz.start'](S(), { stok: tok, bank: 'sert', sprint: 1 });
+  ok((sp.ok && sp.sec === 180 && sp.qs.length <= 60) || sp.err === 'kam', 'sert sprint: 3 daqiqa ' + sp.sec);
   // diagnostika: har qonundan bittadan, yakun bir marta sanaladi
   for (const { id } of D.prepare("SELECT id FROM sert_qonun WHERE id != 'konst' LIMIT 6").all())
     D.prepare(

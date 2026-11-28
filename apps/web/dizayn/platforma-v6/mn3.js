@@ -21,7 +21,7 @@ const mn3Ms = {
   busy: 'Bu duelga boshqa raqib qo‘shilib bo‘lgan.',
   old: 'Duel muddati o‘tgan.',
   cancel: 'Duel bekor qilingan.',
-  coins: 'Tanga yetmaydi.',
+  coins: 'Coin yetmaydi.',
   owned: 'Bu sizda bor.',
   max: 'Zaxira to‘la.',
   ko: '«Talaba ko‘zi» rejimida bajarilmaydi.',

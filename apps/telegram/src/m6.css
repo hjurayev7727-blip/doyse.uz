@@ -1300,3 +1300,12 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .chpin span{flex:1;min-width:0;display:flex;flex-direction:column;overflow:hidden;white-space:nowrap}
 #m6 .chpin button{border:0;background:none;color:var(--k-ink);font-size:1.25rem;min-width:44px;min-height:44px;cursor:pointer}
 #m6 .chpin[hidden],#m6 .chon[hidden]{display:none}
+
+/* 28.11: 7 kunlik imtihon rejasi */
+#m6 .k-kal{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+#m6 .k-kal button{flex:0 0 68px;display:flex;flex-direction:column;align-items:center;gap:2px;border:0;border-radius:16px;background:var(--k-card);color:var(--k-ink);font:inherit;padding:8px 4px;min-height:80px;cursor:pointer}
+#m6 .k-kal button:disabled{opacity:.55;cursor:default}
+#m6 .k-kal .td{background:var(--k-brand);color:var(--k-black)}
+#m6 .k-kal small{font-size:.75rem;font-weight:700}
+#m6 .k-kal b{font-family:var(--f-d);font-size:1.25rem}
+#m6 .k-kal span{font-size:.75rem;max-width:60px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
