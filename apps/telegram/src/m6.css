@@ -1345,7 +1345,7 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .shop button span.frp{width:56px;height:56px;border-radius:50%;background:var(--k-brand-l);display:grid;place-items:center;margin:4px 0 6px}
 #m6 .shop button span.frp img{width:100%;height:100%;border-radius:50%;object-fit:cover}
 #m6 .k-pzw:not(:empty)+.k-passw{margin-top:-13px}
-#m6 .k-pzw+.k-passw .k-pass{background:var(--k-ink-bg);color:var(--k-white);border:0;box-shadow:none;width:100%}
+#m6 .k-pzw+.k-passw .k-pass{background:var(--k-ink-bg)!important;color:var(--k-white);border:0;box-shadow:none;width:100%}
 #m6 .k-pass .sm{color:inherit}
 #m6 .k-pz small:not(.pzd){display:block}
 #m6 .chk{display:flex;flex-direction:column;gap:3px;min-width:190px}
