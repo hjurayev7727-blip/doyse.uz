@@ -128,7 +128,7 @@ const ST={new:'Kutilmoqda',done:'Topshirildi',no:'Rad etildi (coin qaytdi)'};
 let SH=null;
 const PIC=['r17/d-hat','r17/d-fr_oltin','r17/d-hn','r17/d-bg'];
 // sovg'a rasmi nomidan; mos kelmasa bezak rasmi
-const SVP=x=>{const n=(x.n||'').toLowerCase();return /kitob|kodeks|book/.test(n)?'img/sv-kitob':/futbolka|kiyim|shirt/.test(n)?'img/sv-futbolka':/airpod|quloq|naushnik/.test(n)?'img/sv-quloqchin':/iphone/.test(n)?'img/sovrin-iphone':/telefon|smartfon/.test(n)?'img/sv-telefon':''};
+const SVP=x=>{const n=(x.n||'').toLowerCase();return /kitob|kodeks|book/.test(n)?'img/sv-kitob':/futbolka|kiyim|shirt/.test(n)?'img/sv-futbolka':/airpod|quloq|naushnik/.test(n)?'img/sv-quloqchin':/iphone/.test(n)?'img/sovrin-iphone2':/telefon|smartfon/.test(n)?'img/sv-telefon':''};
 const fm=n=>Number(n||0).toLocaleString('ru-RU').replace(/,/g,' ');
 const pod=(x,n)=>x?'<div class="y4p q'+n+'"><span>'+E(x.name.slice(0,1))+'</span><b>'+E(x.name)+'</b><div><strong>'+n+'</strong><small>'+fm(x.yb)+' coin</small></div></div>':'<div class="y4p"></div>';
 /* 26.11 (egasi): yagona valyuta — coin. Paketlar (Payme) → do'kon → mavsum poygasi (bosh sovrin, 1-o'rin). Poyga — mavsumda TOPILGAN coin */
