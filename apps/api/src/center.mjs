@@ -44,6 +44,7 @@ import { getQZ } from './learn.mjs';
 import { seenOrder, seenAdd } from './gameq.mjs';
 import { ARENAS, ARENA, arenaOfGr, arenaOfW } from './arena.mjs'; // v30: Duel va Musobaqa arena fanlarida ham (o'z banki, 4 variantli savollar)
 import { contestCoins, ctNew, CT_MINSC, noCoinAct, coinSpend, giveCoins, coinLog, coinBanned } from './v33.mjs'; // musobaqa sovrini — coin (18.10 dan faqat coin)
+import { CH } from './chemp_data.mjs'; // 29.11 chempionati savollari (DOY-0038)
 
 const byId = new Map(QZ.map(q => [q.id, q]));
 // Eski (o'chirilgan/qayta raqamlangan) id — QZ[0] emas, id bo'yicha barqaror boshqa savol (duel ikkala tomonga bir xil)
@@ -187,6 +188,10 @@ export const ctFanSuf = w => {
 export const CH_DAY = '2026-11-29';
 export const isCh = cid => cid.slice(1, 11) === CH_DAY;
 const ctMin = cid => (isCh(cid) ? 30 : CT_MIN);
+// chempionat savollari: CH.jh — asosiy cid, CH.dhn — cid_dhn; to'g'ri javob o[0] da (view shunday kutadi)
+const chList = cid => (isCh(cid) ? (/_dhn$/.test(cid) ? CH.dhn : cid.length === 11 ? CH.jh : null) : null);
+// havola ?hub=chjh|chdhn — talaba qaysi fanni tanlaganidan qat'i nazar o'sha chempionatga kiradi
+const chSuf = (b, t) => (isCh(contestId(t)) ? ({ jh: '', dhn: '_dhn' }[b?.fan] ?? null) : null);
 export function contestWin(cid) {
   const d0 = Date.parse(cid.slice(1, 11) + (isCh(cid) ? 'T21:00:00Z' : 'T20:00:00Z')) - 5 * HOUR,
     m = isCh(cid) ? 30 : 20;
@@ -251,6 +256,8 @@ const vJf = (x, r) => {
 };
 // Musobaqa elementlari: tanlov — cid bo'yicha hammaga bir xil; variantlar/toifalar/juftlar tartibi — talaba bo'yicha (r)
 export function contestItems(cid, r, fmt = contestFmt(cid)) {
+  const L = chList(cid);
+  if (L?.length) return shuffled(L, r).map(q => vMc(q, r));
   const R = rng(cid + ':' + fmt);
   const af = /_([a-z]+)$/.exec(cid);
   if (af) {
@@ -595,7 +602,7 @@ export const PUBLIC_HUB = {
   async 'contest.get'(S, b) {
     const w = await auth(S, b),
       t = tNow(S, b),
-      cid = contestId(t) + (w ? ctFanSuf(w) : ''),
+      cid = contestId(t) + (chSuf(b, t) ?? (w ? ctFanSuf(w) : '')),
       win = contestWin(cid),
       fmt = /_[a-z]+$/.test(cid) ? 'klassik' : contestFmt(cid);
     const st = t < win.open ? 'soon' : t <= win.close ? 'open' : 'closed';
@@ -606,7 +613,8 @@ export const PUBLIC_HUB = {
       open: win.open,
       close: win.close,
       now: t,
-      n: 20,
+      n: chList(cid)?.length || 20,
+      ...(chList(cid) ? { title: 'Yakshanba chempionati · ' + (/_dhn$/.test(cid) ? 'DHN' : 'Jinoyat huquqi') } : {}),
       min: ctMin(cid),
       fmt,
       nfmt: /_[a-z]+$/.test(cid) ? 'klassik' : contestFmt(nextCid(t + (st === 'closed' ? DAY : 0))),
@@ -644,7 +652,7 @@ export const PUBLIC_HUB = {
     const w = await auth(S, b);
     if (!w) return { err: 'auth' };
     const t = tNow(S, b),
-      cid = contestId(t) + ctFanSuf(w),
+      cid = contestId(t) + (chSuf(b, t) ?? ctFanSuf(w)),
       win = contestWin(cid);
     if (t < win.open || t > win.grace) return { err: 'closed' };
     const r = await S.db.prepare('SELECT * FROM cres WHERE cid = ? AND pk = ?').bind(cid, w.pk).first();

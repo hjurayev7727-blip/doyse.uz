@@ -40,6 +40,7 @@
   if(q.get('duel'))return {k:'duel',id:id(q.get('duel'))};
   if(q.get('paid'))return {k:'paid',id:id(q.get('paid'))};
   if(q.get('prem'))return {k:'pay'};
+  if(/^ch(jh|dhn|sert)$/.test(h))return {k:'chemp',f:h.slice(2)};   // 29.11 chempionat havolasi (startapp=hub_chjh|hub_chdhn|hub_chsert)
   if(h){const x=HUB[h]||[0];return {k:'tab',tab:x[0],a:x[1]||''}}
   if(/^(j|pair)_[A-Za-z0-9]{4,16}$/.test(sp)||/^pas_[a-f0-9]{20}$/.test(sp)||/^u_[a-z0-9]{4,24}$/.test(sp)||/^lv_\d{6}$/.test(sp)||sp==='hub_kz')return {k:'sp',sp};
   return null};
@@ -47,7 +48,7 @@
     Tartib: kirish havolasi (?rejim=sert|fan yoki startapp=sert…/fan…) → Telegram ichida qaysi bot ochgani (A+ bot → sert, Doyse bot → fan)
     → brauzerda oxirgi tanlov (localStorage) → «fan». o = {tg: Telegram ichida, ap: tg.auth «ap:1» (A+ bot), ls: saqlangan tanlov} */
  const MODE={sert:'sert',milliy:'sert',aplus:'sert',ap:'sert',fan:'fan',yuridik:'fan',doyse:'fan'};
- G.m6mode=(s,o)=>{o=o||{};const q=new URLSearchParams(s||''),r=MODE[String(q.get('rejim')||'').toLowerCase()],sp=/^([a-z]+)(?:_|$)/.exec(String(q.get('sp')||'').toLowerCase());
+ G.m6mode=(s,o)=>{o=o||{};const q=new URLSearchParams(s||''),ch=/^ch(jh|dhn|sert)$/.exec(String(q.get('hub')||''));if(ch)return ch[1]==='sert'?'sert':'fan';const r=MODE[String(q.get('rejim')||'').toLowerCase()],sp=/^([a-z]+)(?:_|$)/.exec(String(q.get('sp')||'').toLowerCase());
   if(r)return r;if(sp&&MODE[sp[1]])return MODE[sp[1]];if(o.tg)return o.ap?'sert':'fan';return o.ls==='sert'||o.ls==='fan'?o.ls:'fan'};
  /* To‘lov oynasi tariflari (16.11 qarori 7): narx faqat serverdan (sub.status plans, m6.tier vip) — narxsiz tarif chiqmaydi.
     «Tavsiya» — VIP (egasi 16.11). Yillik faqat aksiyada (reja yr_on=1) keladi, tejami oylik × 12 ga nisbatan. VIP foydalanuvchiga faqat VIP (uzaytirish).
@@ -412,7 +413,7 @@ async function finish(o,res,ok,tot){setTimeout(homeAsk,2500);
   else if(o.kind==='diag'){const r=net(await callR('diag.finish',Object.assign({res},o.bank?{bank:o.bank}:{})));if(r&&!r.err){if(!o.bank){S.diag={lv:r.level,pc:r.pct};LSS('diag',S.diag)}R0.lv=r.level;R0.weak=r.weak}}
   else if(o.kind==='duel'){const r=net(await callR('m6.duel.rand.done',{id:o.id,ans:al()}));if(r&&r.ok){R0.duel=r;R0.coin=r.coin}else if(!R0.err)R0.err=errT(r)}
   else if(o.kind==='ser'){const r=net(await callR('ser.done',{ep:o.ep,ans:al()}));if(r&&r.ok)R0.coin=r.coins}
-  else if(o.kind==='contest'){const r=net(await callR('contest.submit',{ans:al()}));if(r&&r.ok)R0.score=r.score;else if(r&&!r.dup&&!R0.err)R0.err=errT(r)}
+  else if(o.kind==='contest'){const r=net(await callR('contest.submit',o.fan?{ans:al(),fan:o.fan}:{ans:al()}));if(r&&r.ok)R0.score=r.score;else if(r&&!r.dup&&!R0.err)R0.err=errT(r)}
   else if(o.kind==='dt'){if(S.dtRes)R0.coin=S.dtRes.coins}
   else if(o.kind==='ug')net(await callR('ug.res',{id:o.id,n:tot,ok}))
  }catch(e){}
@@ -1093,6 +1094,16 @@ async function ugPlay(id){id=String(id||'').replace(/^u-/,'').replace(/[^a-z0-9]
  const it=r.items||[],qs=it.map((x,i)=>{const c=x.c|0,ok=(x.o||[])[c],o=shuf((x.o||[]).slice());return {id:'u'+i,typ:'mc',t:x.q,o,c:o.indexOf(ok),iz:x.e||'',s:x.m?String(x.m):''}}).filter(q=>q.t&&q.o.length>=2&&q.c>=0);
  if(!qs.length)return toast('Bu o‘yinda savol yo‘q.');
  quiz({kind:'ug',id,qs:r.set&&r.set.sh===0?qs:shuf(qs),no:'UG',jk:false,again:1,title:r.title||'O‘yin'})}
+/* 29.11 yakshanba chempionati (DOY-0038): havoladan to‘g‘ri testga — fanlar contest.get {fan}, sertifikat sert.test {tur:'chemp'} */
+async function chemp(f){
+ if(f==='sert'){if(S.mode!=='sert')modeSet('sert',1);const r=await call('sert.test',{tur:'chemp'},15000);
+  if(r&&r.ok){closeSheet();closeOver('sxr',1);SX.run=Object.assign({},r,{ans:r.savollar.map(()=>null),end:Date.now()+r.vaqt*1000,qonun:null});SX.res=null;return sxTest()}
+  return chMsg(ER(r))}
+ if(S.mode!=='fan')modeSet('fan',1);
+ const r=await call('contest.get',{fan:f},12000);
+ if(r&&r.qs&&r.qs.length&&!(r.my&&r.my.done))return quiz({kind:'contest',qs:r.qs,no:'SZ',jk:false,fan:f,title:r.title||'Yakshanba chempionati'});
+ chMsg(r&&r.my&&r.my.done?'done':r&&r.st==='soon'?'soon':r&&r.st==='closed'?'closed':ER(r))}
+function chMsg(k){toast({soon:'Chempionat bugun 21:00 da boshlanadi',done:'Siz bu chempionatda qatnashgansiz',closed:'Chempionat yakunlangan',auth:'Avval Telegram orqali kiring'}[k]||'Chempionatni ochib bo‘lmadi — qayta urinib ko‘ring')}
 /* test: sert.test → savollar ro‘yxati (taymer) → sert.finish → natija va xatolar */
 async function sxStart(o){const r=await call('sert.test',o,15000);
  if(ER(r)==='kam')return toast(o.tur==='rasmiy'?'Rasmiy sinov uchun savollar bazasi hali to‘lmagan':'Bu qonun bo‘yicha savollar hali kam');
@@ -1341,6 +1352,7 @@ function route(){const r=m6route(location.search);if(!r)return null;
  if(r.k==='tab'){S.tab=r.tab;return r.a?()=>A[r.a](null):null}
  if(r.k==='pay')return ()=>paySheet('');
  if(r.k==='duel')return ()=>duelJoin(r.id);
+ if(r.k==='chemp')return ()=>chemp(r.f);
  if(r.k==='cert')return ()=>certOpen(r.id);
  if(r.k==='paid')return ()=>{payWatch={id:r.id,vip:/^V/.test(r.id),t:Date.now()};toast('To‘lov tekshirilmoqda…');payPoll(0)};
  return ()=>scanned(r.sp)}
