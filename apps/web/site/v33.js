@@ -584,7 +584,10 @@
       });
     } catch (e) {}
   }, 4000); // modes.js va seminar lobbisi uchun
-  const CHN_LEFT = ['Kanaldan chiqib ketdingizmi?', 'Biz har bir a’zomizni ko‘rib turamiz — bizni tark etmang. Arzimas bir bosish bilan kanalimiz rivojiga hissa qo‘shing.'];
+  const CHN_LEFT = [
+    'Kanaldan chiqib ketdingizmi?',
+    'Biz har bir a’zomizni ko‘rib turamiz — bizni tark etmang. Arzimas bir bosish bilan kanalimiz rivojiga hissa qo‘shing.',
+  ];
   function yChnOk() {
     const demo = typeof KO !== 'undefined' && KO && !KO.name;
     return (!demo && !(typeof TGW !== 'undefined' && TGW && TGW.initData)) || Date.now() - ld('chnSub', 0) < 36e5;
@@ -613,15 +616,20 @@
     g.id = 'yGate';
     g.className = 'ygate';
     g.innerHTML =
-      '<div class="ygs" onclick="yGateX()"></div><div class="ygp"><div class="yrow" style="gap:12px;align-items:center"><span class="ytile" style="--a:#A4A097;--b:#514E47"><span>📢</span></span><div class="ycol"><div class="yt1" style="font-size:16px">' + (yChnCheck.left ? CHN_LEFT[0] : 'Bir qadam qoldi 🔥') + '</div><div class="yt2" style="font-size:12.5px;line-height:1.4">' + (yChnCheck.left ? CHN_LEFT[1] + '</div></div></div>' : 'Ustoz kanaliga qo‘shiling — ' +
-      (kind === 'b'
-        ? 'yangiliklar birinchi sizga'
-        : kind === 's'
-          ? 'shundan keyin seminarga kirasiz'
-          : kind === 'w'
-            ? 'keyingi savolgacha bir bosishda'
-            : 'test shu joydan davom etadi') +
-      '.</div></div></div>') +
+      '<div class="ygs" onclick="yGateX()"></div><div class="ygp"><div class="yrow" style="gap:12px;align-items:center"><span class="ytile" style="--a:#A4A097;--b:#514E47"><span>📢</span></span><div class="ycol"><div class="yt1" style="font-size:16px">' +
+      (yChnCheck.left ? CHN_LEFT[0] : 'Bir qadam qoldi 🔥') +
+      '</div><div class="yt2" style="font-size:12.5px;line-height:1.4">' +
+      (yChnCheck.left
+        ? CHN_LEFT[1] + '</div></div></div>'
+        : 'Ustoz kanaliga qo‘shiling — ' +
+          (kind === 'b'
+            ? 'yangiliklar birinchi sizga'
+            : kind === 's'
+              ? 'shundan keyin seminarga kirasiz'
+              : kind === 'w'
+                ? 'keyingi savolgacha bir bosishda'
+                : 'test shu joydan davom etadi') +
+          '.</div></div></div>') +
       '<button class="ybtn w" id="yGateB" style="margin-top:12px;height:50px" onclick="yGateGo()">📢 A’zo bo‘lish</button></div>';
     host.appendChild(g);
   };

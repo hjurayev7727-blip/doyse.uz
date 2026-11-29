@@ -1130,7 +1130,10 @@ export const CHN_COIN = 50,
   CHN_TTL = 3600e3; // 29.11 (egasi): a'zolik keshi 1 soat — chiqib ketgan odamga darvoza ko'pi bilan 1 soatda qaytadi
 export const chnCoinDue = (p, t, sub) => (!p ? '' : !sub ? 'drop' : t - p.t >= CHN_COIN_WAIT ? 'pay' : 'wait');
 const chnMember = cm =>
-  ['member', 'administrator', 'creator'].includes(cm.result?.status) || (cm.result?.status === 'restricted' && cm.result.is_member) ? 1 : 0;
+  ['member', 'administrator', 'creator'].includes(cm.result?.status) ||
+  (cm.result?.status === 'restricted' && cm.result.is_member)
+    ? 1
+    : 0;
 async function chnCoin(S, pk, t, sub) {
   const k = 'chnc_' + pk,
     d = chnCoinDue(await S.get(k), t, sub);
