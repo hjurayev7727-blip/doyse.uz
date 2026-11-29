@@ -26,6 +26,9 @@ export async function tgApi(env, method, params, file) {
     params = { ...params };
     delete params._ab;
     delete params._d;
+    // 29.11: navbatdagi e'lonlarda kanal nomi xato yozilgan edi (@huquq_jurayev) — yuborishda to'g'rilanadi
+    for (const k of ['caption', 'text'])
+      if (typeof params[k] === 'string') params[k] = params[k].replaceAll('@huquq_jurayev', '@huquq_juraev');
   }
   if (!tok) return { ok: false, description: 'no token' };
   if (webTg(params?.chat_id)) return { ok: true, result: { message_id: 0 }, muted: true }; // 14.11: veb-hisobda Telegram yo'q — yuborilmaydi, navbat qatori yopiladi

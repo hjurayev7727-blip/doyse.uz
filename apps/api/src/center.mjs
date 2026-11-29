@@ -1240,12 +1240,12 @@ const esc = s => String(s ?? '').replace(/[<>&]/g, c => ({ '<': '&lt;', '>': '&g
 // Navbatga hozir qo'yiladi, OUTBOX uni `at` vaqtida yuboradi (_d — boshqa xabarlarni ushlamaydi, _ab — A+ boti nomidan).
 const CH_T55 = Date.parse('2026-11-29T15:55:00Z'),
   CH_T21 = Date.parse('2026-11-29T16:00:00Z'),
-  CH_KANAL = '@huquq_jurayev',
+  CH_KANAL = '-1003824613070', // @huquq_juraev (v33 CHN) — username emas, raqamli id
   CH_L = s => 'https://t.me/doyse_uz_bot?startapp=hub_ch' + s;
 export const CH_TIME =
-  '⏰ <b>Diqqat: chempionat vaqti o‘zgardi!</b>\n\nBugungi yakshanba chempionati <b>20:00 da emas, 21:00 da</b> boshlanadi — Doyse platformasida.\n\nUch yo‘nalish: ⚖️ Jinoyat huquqi, 🏛 Davlat va huquq nazariyasi hamda 🎓 Huquq milliy sertifikati.\n\nKirish tugmalari <b>20:55 da</b> shu yerda e’lon qilinadi — kuzatib boring!\n\n📢 @huquq_jurayev · 🤖 @doyse_uz_bot';
+  '⏰ <b>Diqqat: chempionat vaqti o‘zgardi!</b>\n\nBugungi yakshanba chempionati <b>20:00 da emas, 21:00 da</b> boshlanadi — Doyse platformasida.\n\nUch yo‘nalish: ⚖️ Jinoyat huquqi, 🏛 Davlat va huquq nazariyasi hamda 🎓 Huquq milliy sertifikati.\n\nKirish tugmalari <b>20:55 da</b> shu yerda e’lon qilinadi — kuzatib boring!\n\n📢 @huquq_juraev · 🤖 @doyse_uz_bot';
 export const CH_ANN =
-  '🏆 <b>YAKSHANBA CHEMPIONATI — 5 DAQIQADAN KEYIN!</b>\n\nBugun soat <b>21:00</b> da Doyse platformasida uch yo‘nalishda bilim bellashuvi boshlanadi:\n\n⚖️ <b>Jinoyat huquqi</b> — 30 savol · 30 daqiqa\n🏛 <b>Davlat va huquq nazariyasi</b> — 30 savol · 30 daqiqa\n🎓 <b>Huquq milliy sertifikati</b> — 45 talik rasmiy format · 90 daqiqa\n\n✅ Savollar yangi — chempionat uchun maxsus tuzilgan\n🥇 Har yo‘nalishda TOP-3 g‘olibga coin\n⏱ Har kim bir marta ishlaydi, tezlik ham hisobga olinadi\n\n👇 <b>Yo‘nalishingizni tanlang va 21:00 da birinchilardan bo‘lib boshlang!</b>\n\n📢 @huquq_jurayev · 🤖 @doyse_uz_bot';
+  '🏆 <b>YAKSHANBA CHEMPIONATI — 5 DAQIQADAN KEYIN!</b>\n\nBugun soat <b>21:00</b> da Doyse platformasida uch yo‘nalishda bilim bellashuvi boshlanadi:\n\n⚖️ <b>Jinoyat huquqi</b> — 30 savol · 30 daqiqa\n🏛 <b>Davlat va huquq nazariyasi</b> — 30 savol · 30 daqiqa\n🎓 <b>Huquq milliy sertifikati</b> — 45 talik rasmiy format · 90 daqiqa\n\n✅ Savollar yangi — chempionat uchun maxsus tuzilgan\n🥇 Har yo‘nalishda TOP-3 g‘olibga coin\n⏱ Har kim bir marta ishlaydi, tezlik ham hisobga olinadi\n\n👇 <b>Yo‘nalishingizni tanlang va 21:00 da birinchilardan bo‘lib boshlang!</b>\n\n📢 @huquq_juraev · 🤖 @doyse_uz_bot';
 export const CH_KB = {
   inline_keyboard: [
     [{ text: '⚖️ Jinoyat huquqi — boshlash', url: CH_L('jh') }],
@@ -1260,10 +1260,29 @@ export async function chAnnounce(S, t = now()) {
       (await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind(k, String(t)).run()).meta.changes > 0,
     chats = (await S.db.prepare('SELECT DISTINCT chat FROM tg_chat').all()).results.map(r => r.chat),
     out = {};
+  // kanal alohida belgi bilan (birinchi deployda kanal manzili xato edi — guruh/talabalarga qayta ketmasin)
+  if (await mark('ch_kanal_2911')) {
+    await enqueue(S, [
+      msgOf(CH_KANAL, CH_TIME),
+      {
+        m: 'sendPhoto',
+        p: {
+          chat_id: CH_KANAL,
+          photo: (env.MINI_URL || 'https://mini.doyse.uz') + '/img/chemp-2911.jpg',
+          caption: CH_ANN,
+          parse_mode: 'HTML',
+          reply_markup: CH_KB,
+          _d: 1,
+        },
+        at: Math.max(t, CH_T55),
+      },
+    ]);
+    out.kanal = 1;
+  }
   if (await mark('ch_time_2911')) {
     await enqueue(
       S,
-      [CH_KANAL, ...chats].map(c => msgOf(c, CH_TIME)),
+      chats.map(c => msgOf(c, CH_TIME)),
     );
     out.time = chats.length + 1;
   }
@@ -1300,7 +1319,7 @@ export async function chAnnounce(S, t = now()) {
       } catch (e) {
         console.error('chAnn ap', e?.stack || e);
       }
-    const all = [...[CH_KANAL, ...chats, ...st].map(c => ph(c)), ...ap.map(c => ph(c, 1))];
+    const all = [...[...chats, ...st].map(c => ph(c)), ...ap.map(c => ph(c, 1))];
     for (let i = 0; i < all.length; i += 1000) await enqueue(S, all.slice(i, i + 1000)); // OUTBOX bitta so'rovda 2000 tagacha oladi
     out.ann = { chats: chats.length, st: st.length, ap: ap.length };
   }
