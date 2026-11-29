@@ -54,7 +54,7 @@ const RING=270;
 const opts=(r,act)=>r.q.o.map((o,i)=>'<button type="button" class="y4o'+(r.done?i===r.right?' ok':i===r.pick?' no':'':'')+'"'+(act?' data-a="y8kza" data-i="'+i+'"':' disabled')+'><i>'+'ABCD'[i]+'</i><span>'+E(o)+'</span></button>').join('');
 const qcard=r=>card('<small>KUNLIK KAZUS</small><b class="y4q">'+E(r.q.t)+'</b>');
 function kzDraw(r){KZ=r;clearInterval(tm);
- if(r.done){const t='Doyse kunlik kazus '+r.day+': '+(r.good?'✅ '+r.s+' soniyada':'❌')+' · yechganlarning '+Math.round(r.okN*100/Math.max(1,r.n))+'% i to‘g‘ri topdi. Siz-chi?';
+ if(r.done){if(W.m6mis)W.m6mis('kz');const t='Doyse kunlik kazus '+r.day+': '+(r.good?'✅ '+r.s+' soniyada':'❌')+' · yechganlarning '+Math.round(r.okN*100/Math.max(1,r.n))+'% i to‘g‘ri topdi. Siz-chi?';
   set(scene('r17/b-dars')+card('<b>'+(r.good?'To‘g‘ri! '+r.s+' soniya':'Bu safar bo‘lmadi')+'</b>'+note(r.n+' kishidan '+r.okN+' tasi to‘g‘ri'))+qcard(r)+opts(r)+btn('y8kzsh','Natijani ulashish','yl',' data-t="'+E(t)+'"'));return}
  if(r.el<0){set(scene('r17/b-dars')+card('<b>Bitta kazus, '+r.sec+' soniya</b>'+note('Boshlaganingizdan keyin vaqt to‘xtamaydi.'))+btn('y8kzgo','▶ Boshlash'));return}
  const end=Date.now()+(r.sec-r.el)*1000;
