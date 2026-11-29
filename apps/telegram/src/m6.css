@@ -1370,3 +1370,21 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .k-live{display:flex;flex-direction:row;align-items:center;gap:10px;text-align:left}
 #m6 .k-live .tx{flex:1;min-width:0;display:flex;flex-direction:column}
 #m6 .k-live .btn{width:auto;flex:none;margin:0}
+
+/* 29.11: do'kon vitrinasi va coin tarixi */
+#m6 .shop button span.shpv{width:80px;height:80px;border-radius:50%;display:grid;place-items:center;margin:20px 0 8px;font-size:2.75rem;background:var(--k-chip)}
+#m6 .shop button span.shpv.tx,#m6 .shhero .shpv.tx{border-radius:16px;width:100%;max-width:130px;font-size:1.125rem;font-weight:900;overflow:hidden}
+#m6 .shop button span.shpv span{font-size:inherit}
+#m6 .shpv img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+#m6 .shop button.r-n{background:color-mix(in srgb,var(--k-r-n) 12%,var(--k-card))!important}
+#m6 .shop button.r-e{background:color-mix(in srgb,var(--k-r-e) 14%,var(--k-card))!important}
+#m6 .shop button.r-a{background:color-mix(in srgb,var(--k-r-a) 22%,var(--k-card))!important}
+#m6 .shhero{display:flex;align-items:center;gap:16px;width:100%;text-align:left;border:0;border-radius:24px;padding:20px;background:var(--k-ink-bg);color:var(--k-white);font:inherit;cursor:pointer}
+#m6 .shhero .shpv{flex:none;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--k-card);color:var(--k-ink);font-size:1.125rem;font-weight:900}
+#m6 .shhero .tx{display:flex;flex-direction:column;gap:4px}#m6 .shhero em{font-style:normal;font-weight:800;font-size:.8125rem;color:var(--k-brand)}#m6 .shhero b{font-size:1.25rem}
+.shtry{display:flex;flex-direction:column;align-items:center;gap:8px;padding:24px;border-radius:20px;background:var(--k-chip);font-size:1.375rem;font-weight:900}
+.shtry>.shpv{width:128px;height:128px;border-radius:50%;display:block}.shtry>.shpv>span,.shtry>.shpv img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover}
+.n-minv{color:var(--k-mute)}
+/* 29.11: flex ustunida ro'yxat 0 balandlikka siqilmasin; natija ekranidagi sovrin kartasi to'liq eni va bo'yi bilan */
+.y8>.n-grp{flex:none}
+#m6 .k-pzw,#m6 .k-passw{width:100%;flex:none}

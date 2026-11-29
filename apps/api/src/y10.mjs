@@ -138,7 +138,7 @@ export const PUBLIC_Y10 = {
       if (await once(S, 'y10g_' + wk + '_' + w.uid, 'g', 1)) coin = g.coin;
     } else return fail('bad');
     if (!coin) return fail('done');
-    await giveCoins(S, w.pk, coin);
+    await giveCoins(S, w.pk, coin, 'Vazifa mukofoti');
     return { ...(await view(S, w)), got: coin };
   },
 };

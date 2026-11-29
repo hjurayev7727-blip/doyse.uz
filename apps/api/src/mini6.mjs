@@ -826,7 +826,7 @@ export const PUBLIC_M6 = {
         )
         .bind('m6dw_' + dayTK(t) + '_' + id, DUEL6.day)
         .first();
-      if (r && (await giveCoins(S, w.pk, DUEL6.win))) coin = DUEL6.win;
+      if (r && (await giveCoins(S, w.pk, DUEL6.win, 'Duel g‘alabasi'))) coin = DUEL6.win;
     }
     const sn = shortName(w.name); // havza: tirik odam natijasi (raqiblar uchun) — 16.11: atomar (parallel yakunlar bir-birini o'chirmaydi)
     await poolPut(S, 'm6dp_' + s.fan, {

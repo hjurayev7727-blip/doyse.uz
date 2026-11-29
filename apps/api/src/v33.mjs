@@ -485,10 +485,22 @@ async function wAtomic(S, pk, sets, where = '1', binds = []) {
   return r.meta.changes > 0;
 }
 const J = p => `COALESCE(json_extract(v, '${p}'), 0)`;
-async function addCoins(S, pk, n, once) {
+// 29.11 (egasi 16-poll): kirim-chiqim tarixi — cjh_<hamyon>, oxirgi 40 yozuv. Yozilmay qolsa ham coin amali buzilmaydi.
+const histAdd = async (S, pk, n, why) =>
+  kvUpdate(S, 'cjh_' + (await wkOf(S, pk)), [], L => [{ t: now(), n, w: why }, ...L].slice(0, 40)).catch(() => {});
+export async function coinHist(S, pk) {
+  const ok = (await scoreOf(S, pk)).cok,
+    w = (await S.get(await wkOf(S, pk))) || { o0: ok };
+  return {
+    list: (await S.get('cjh_' + (await wkOf(S, pk)))) || [],
+    quiz: Math.max(0, Math.floor(ok - (w.o0 || 0))),
+    spent: w.s || 0,
+  };
+}
+async function addCoins(S, pk, n, once, why = 'Mukofot') {
   // once — '$.m7' kabi bir martalik belgi
   if (isKo(pk) || !n) return false;
-  return once
+  const done = await (once
     ? wAtomic(
         S,
         pk,
@@ -498,7 +510,9 @@ async function addCoins(S, pk, n, once) {
         ],
         `json_extract(v, '${once}') IS NULL`,
       )
-    : wAtomic(S, pk, [['$.b', J('$.b') + ' + ' + n]]);
+    : wAtomic(S, pk, [['$.b', J('$.b') + ' + ' + n]]));
+  if (done) await histAdd(S, pk, n, why);
+  return done;
 }
 // Haftalik musobaqa sovrini — coin, har musobaqada (har fan alohida) bir marta.
 // 11.10 musobaqasi (CT_OLD gacha): 500/300/200/100 + Premium kunlari (o'tkazilgan, o'zgarmaydi).
@@ -1127,6 +1141,7 @@ export const PUBLIC_V33 = {
       if (it.lim) await limGive(S, it);
       return { err: 'retry' };
     }
+    await histAdd(S, w.pk, -P, it.n);
     if (it.cos && it.r && it.r !== 'o') await annPush(S, w, it);
     const nw = await walGet(S, w.pk);
     if (it.days)
@@ -1507,14 +1522,22 @@ async function examPrize(S, w, res, late) {
 }
 // 3-bosqich sayqali (QARORLAR-SAYT-v2 115): Creator o'yini har 100 o'ynalishda muallifga coin — sayt3.mjs chaqiradi
 // Jonli o'yin kuchaytirgichi (sayt3.mjs live.pu): balans yetsa — atomar yechiladi (shop.buy sharti bilan bir xil)
-export async function spendCoins(S, pk, n) {
+export async function spendCoins(S, pk, n, why = 'Xarid') {
   if (isKo(pk)) return false;
   const ok = (await scoreOf(S, pk)).cok;
   await walletEnsure(S, pk, ok);
-  return wAtomic(S, pk, [['$.s', J('$.s') + ' + ' + n]], `? - ${J('$.o0')} + ${J('$.b')} - ${J('$.s')} >= ${n}`, [ok]);
+  const done = await wAtomic(
+    S,
+    pk,
+    [['$.s', J('$.s') + ' + ' + n]],
+    `? - ${J('$.o0')} + ${J('$.b')} - ${J('$.s')} >= ${n}`,
+    [ok],
+  );
+  if (done) await histAdd(S, pk, -n, why);
+  return done;
 }
 // 16.11 Mini App v6 jokerlari (mini6.mjs m6.jk): atomar yechish (spendCoins sharti) + yangi balans
-export async function coinSpend(S, pk, n) {
+export async function coinSpend(S, pk, n, why = 'Xarid') {
   if (isKo(pk)) return { ok: false, coin: 0 };
   const ok = (await scoreOf(S, pk)).cok;
   await walletEnsure(S, pk, ok);
@@ -1525,6 +1548,7 @@ export async function coinSpend(S, pk, n) {
     `? - ${J('$.o0')} + ${J('$.b')} - ${J('$.s')} >= ${n}`,
     [ok],
   );
+  if (done) await histAdd(S, pk, -n, why);
   return { ok: done, coin: coinsOf((await walGet(S, pk)) || {}, ok) };
 }
 // bozor aylanmasi (xarid ham, sotuv ham): poyga ballidan ayiriladi
@@ -1539,11 +1563,11 @@ export async function startBonus(S, pk) {
   await walletEnsure(S, pk, (await scoreOf(S, pk)).cok);
   const w = (await walGet(S, pk)) || {};
   if (w.start || !(w.ts < START_BONUS.before)) return 0;
-  if (!(await addCoins(S, pk, START_BONUS.n, '$.start'))) return 0;
+  if (!(await addCoins(S, pk, START_BONUS.n, '$.start', 'Start bonusi'))) return 0;
   await mkFlow(S, pk, START_BONUS.n);
   return START_BONUS.n;
 }
-export async function giveCoins(S, pk, n) {
+export async function giveCoins(S, pk, n, why) {
   await walletEnsure(S, pk, (await scoreOf(S, pk)).cok);
-  return addCoins(S, pk, n);
+  return addCoins(S, pk, n, undefined, why);
 }

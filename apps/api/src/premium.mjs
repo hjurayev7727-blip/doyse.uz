@@ -524,7 +524,7 @@ async function coinPaid(S, o, ext) {
       .prepare("SELECT 1 FROM pay WHERE pk = ? AND gr = 'coin' AND status = 'paid' AND id <> ? LIMIT 1")
       .bind(o.pk, o.id)
       .first());
-  await giveCoins(S, o.pk, first ? Math.round(n * (1 + FIRST_BONUS)) : n); // 28.11: birinchi xarid bonusi
+  await giveCoins(S, o.pk, first ? Math.round(n * (1 + FIRST_BONUS)) : n, 'Coin xaridi'); // 28.11: birinchi xarid bonusi
   // 28.11: taklif qilgan do'stga xariddan 10% coin
   const ref = await S.db
     .prepare('SELECT u.pk FROM ref r JOIN tg_user u ON u.tg = r.by_tg WHERE r.pk = ? LIMIT 1')

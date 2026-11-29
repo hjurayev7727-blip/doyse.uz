@@ -648,9 +648,11 @@ function vProfil(){const H=S.H;if(!H)return skel(4);const eb=NE.home?netE('home'
  const RAR={o:'Oddiy',n:'Noyob',e:'Epik',a:'Afsonaviy'},GRP=[['fr','Ramkalar'],['nc','Ism rangi'],['un','Unvonlar'],['dk','Doysecha kiyimi'],['gb','Guvohnoma'],['th','Ilova mavzusi'],['','Foydali']];
  const eqd=x=>x.cos&&H[x.cos]===x.id;
  if(SH.length){h+='<div class="h2">DOYSE Shop <small id="k-deco">'+ic('coin')+' <span data-coin>'+fmt(coins())+'</span></small></div>';
+  const W7=SH.filter(x=>TRY6.has(x.cos)&&!own.has(x.id)&&!x.ach&&x.left!==0),wk=W7[Math.floor(Date.now()/6048e5)%(W7.length||1)];
+  if(wk)h+='<button type="button" class="shhero r-'+E(wk.r||'o')+'" data-a="shtry" data-k="'+E(wk.id)+'">'+shPrev(wk,myLk())+'<span class="tx"><em>HAFTA TANLOVI · '+RAR[wk.r||'o']+'</em><b>'+E(wk.n)+'</b><small>'+ic('coin')+' '+fmt(wk.p)+' · o‘lchab ko‘rish ›</small></span></button>';
   GRP.forEach(([g,t])=>{const L=SH.filter(x=>g?x.cos===g:!x.cos||x.cos==='m6');if(!L.length)return;
    h+='<div class="sm n-sg">'+t+'</div><div class="shop">'+L.map(x=>{const o=own.has(x.id),cnt=inv[x.id],sold=x.left===0&&!o;
-    return '<button type="button" class="'+(o?'own':'')+(eqd(x)?' eq':'')+(x.r?' r-'+x.r:'')+'" data-a="buy" data-k="'+E(x.id)+'"'+(sold||x.ach&&!o?' aria-disabled="true"':'')+'>'+(x.r?'<em class="rar">'+RAR[x.r]+'</em>':'')+'<span aria-hidden="true"'+(g==='fr'?' class="frp lk-'+E(x.id)+'"':'')+'>'+(g==='fr'?'<img src="'+E(avSrc()||'img/dz-salom.webp')+'" alt="">':SHI6.has(x.id)?'<img src="r17/d-'+E(x.id)+'.webp" alt="" loading="lazy">':x.ic?E(x.ic):ic('gift'))+'</span><b>'+E(x.n)+'</b><small>'+(eqd(x)?'✓ Taqilgan':o?(x.cos&&x.cos!=='m6'?'Taqish':'✓ Sizda'):x.ach?'Yutuq bilan':sold?'Tugadi':(cnt?'×'+cnt+' · ':'')+(x.was?'<s>'+fmt(x.was)+'</s> ':'')+ic('coin')+' '+fmt(x.p)+(x.left!=null?' · qoldi '+x.left:''))+'</small>'+(x.was?'<em class="n-bon">-30%</em>':x.bay?'<em class="n-bon y">Bayram</em>':'')+'</button>'}).join('')+'</div>'})}
+    return '<button type="button" class="'+(o?'own':'')+(eqd(x)?' eq':'')+(x.r?' r-'+x.r:'')+'" data-a="'+(TRY6.has(x.cos)?'shtry':'buy')+'" data-k="'+E(x.id)+'"'+(sold||x.ach&&!o?' aria-disabled="true"':'')+'>'+(x.r?'<em class="rar">'+RAR[x.r]+'</em>':'')+shPrev(x,myLk())+'<b>'+E(x.n)+'</b><small>'+(eqd(x)?'✓ Taqilgan':o?(x.cos&&x.cos!=='m6'?'Taqish':'✓ Sizda'):x.ach?'Yutuq bilan':sold?'Tugadi':(cnt?'×'+cnt+' · ':'')+(x.was?'<s>'+fmt(x.was)+'</s> ':'')+ic('coin')+' '+fmt(x.p)+(x.left!=null?' · qoldi '+x.left:''))+'</small>'+(x.was?'<em class="n-bon">-30%</em>':x.bay?'<em class="n-bon y">Bayram</em>':'')+'</button>'}).join('')+'</div>'})}
  // 28.11 (egasi 20-poll): bozor — bezaklarni o'zaro sotish
  const BZ=S.bz;if(PT==='bezak')h+='<div class="h2">Bozor</div>'+(BZ&&BZ.length?'<div class="shop">'+BZ.map(x=>'<button type="button" class="'+(x.r?'r-'+E(x.r):'')+'" data-a="'+(x.me?'bzoff':'bzbuy')+'" data-l="'+E(x.l)+'">'+(x.r?'<em class="rar">'+RAR[x.r]+'</em>':'')+'<span aria-hidden="true">'+E(x.ic||'')+'</span><b>'+E(x.n||'')+'</b><small>'+(x.me?'Sotuvdan olish':fmt(x.p)+' coin · '+E(x.who))+'</small></button>').join('')+'</div>':'')+'<button type="button" class="btn wh" data-a="bzsell">Bezagimni sotish</button>';
  const until=S.T&&S.T.until||(H.pp&&H.pp.until),days=until?Math.max(0,Math.ceil((until-Date.now())/864e5)):0;
@@ -659,6 +661,16 @@ function vProfil(){const H=S.H;if(!H)return skel(4);const eb=NE.home?netE('home'
   return h}
 // prototipdagi 8 nishon — haqiqiy ma’lumotdan (me.stats nishonlari, seriya, reyting, mavzular, tarif)
 // 17.11: nishon va do'kon uchun saytdagi 3D rasmlar (build.mjs → r17/); rasmi yo'q nishon — ikonka
+// 29.11 (egasi 16-poll): do'kon vitrinasi — katta ko'rinish, profilda o'lchab ko'rish, haftalik tanlov
+const TRY6=new Set(['fr','nc','un','dk']);
+function shPrev(x,lk){const c=x.cos,L=Object.assign({},lk,{[c]:x.id}),nm=E(firstName()),av='<img src="'+E(avSrc()||'img/dz-salom.webp')+'" alt="">';
+ return c==='fr'?'<span class="shpv frp lk-'+E(x.id)+'">'+av+'</span>':c==='dk'?'<span class="shpv lk-'+E(x.id)+'"><img src="img/dz-salom.webp" alt=""></span>':c==='nc'?'<span class="shpv tx"><span class="lkn lk-'+E(x.id)+'">'+nm+'</span></span>':c==='un'?'<span class="shpv tx"><span class="unv">'+(UNV[L.un]||E(x.n))+'</span></span>':'<span class="shpv" aria-hidden="true">'+(SHI6.has(x.id)?'<img src="r17/d-'+E(x.id)+'.webp" alt="" loading="lazy">':x.ic?E(x.ic):ic('gift'))+'</span>'}
+function trySheet(k){const H=S.H||{},x=(H.shop||[]).find(y=>y.id===k);if(!x)return;const own=(H.own||[]).includes(k),on=H[x.cos]===k,L=Object.assign(myLk(),{[x.cos]:k});
+ sheet(shh('','',E(x.n),'Profilingizda shunday ko‘rinadi')+'<div class="shtry r-'+E(x.r||'o')+'"><span class="shpv frp'+(L.fr?' lk-'+E(L.fr):'')+'"><span class="'+(L.dk?'lk-'+E(L.dk):'')+'"><img src="'+E(avSrc()||'img/dz-salom.webp')+'" alt=""></span></span>'+lkN(E(firstName()),L)+'</div>'+
+  (x.ach&&!own?'<span class="sm">'+E(x.d)+' bilan olinadi</span>':'<button type="button" class="btn yl'+(own?' own':'')+'" data-a="buy" data-k="'+E(k)+'">'+(on?'Yechish':own?'Taqish':ic('coin')+' '+fmt(x.p)+' — olish')+'</button>'))}
+// hamyondagi qisqa vitrina: to'rt bezak, bosilsa do'kon ochiladi
+W.m6Vitrina=()=>{const H=S.H||{},own=new Set(H.own||[]),L=(H.shop||[]).filter(x=>TRY6.has(x.cos)&&!own.has(x.id)&&!x.ach&&x.left!==0).slice(0,4);
+ return L.length?'<div class="h2">Bezaklar</div><div class="shop">'+L.map(x=>'<button type="button" class="'+(x.r?'r-'+E(x.r):'')+'" data-a="deco">'+shPrev(x,myLk())+'<b>'+E(x.n)+'</b><small>'+ic('coin')+' '+fmt(x.p)+'</small></button>').join('')+'</div>':''};
 const MD6={target:'first',hundred:'q100',flask:'exam',compass:'exam',fire:'streak7',swords:'duel',trophy:'top3',book:'q500'},SHI6=new Set(['bg','hat','fz','fr_oltin','hn','h5','th_tungi']);
 function badges(st){const H=S.H||{},got=new Set(((st&&st.badges)||[]).map(b=>b.b)),tot=+((H.stats||{}).total||(st&&st.total)||0),NR=S.near;
  return [['target','Birinchi mashq',got.has('first')||tot>0],['hundred','100 javob',got.has('q100')||tot>=100],fanId()==='jh'?['flask','500 test sinovi',!!S.svb]:['compass','Diagnostika',!!(S.diag||(S.H&&S.H.lv&&S.H.lv.code))],['fire','7 kunlik seriya',got.has('streak7')||((H.streak&&H.streak.best)||0)>=7],
@@ -1179,7 +1191,8 @@ const A={
   closeOver('mk');await mkRun(L)}),
  mkplay:e=>busy(e,()=>mkRun(S.ml[+e.dataset.k])),
  idflip:e=>e.classList.toggle('fl'),
- buy:e=>busy(e,async()=>{const k=e.dataset.k,x=((S.H&&S.H.shop)||[]).find(y=>y.id===k);if(!x)return;const slot=x.cos&&x.cos!=='m6'?x.cos:'';
+ shtry:e=>trySheet(e.dataset.k),
+ buy:e=>busy(e,async()=>{const k=e.dataset.k,x=((S.H&&S.H.shop)||[]).find(y=>y.id===k);if(!x)return;closeSheet();const slot=x.cos&&x.cos!=='m6'?x.cos:'';
   const eq=async id=>{const q=await call('shop.equip',{[slot]:id});if(q&&q.ok){Object.assign(S.H,q);render(1)}return q};
   if(e.classList.contains('own')){if(slot){const q=await eq(S.H[slot]===k?'':k);if(q&&q.ok)toast(q[slot]?x.n+' taqildi':'Yechildi')}else toast('Bu sizda bor');return}
   if(x.ach)return toast('Bu bezak sotilmaydi — '+E(x.d));if(x.left===0)return toast('Afsonaviy bezak tugadi');

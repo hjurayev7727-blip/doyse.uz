@@ -121,14 +121,14 @@ export const PUBLIC_BOZOR = {
       return first ? [...L, x.id] : undefined;
     });
     if (!first) return fail('done');
-    if (!(await coinSpend(S, w.pk, x.price)).ok) {
+    if (!(await coinSpend(S, w.pk, x.price, 'Bozordan xarid')).ok) {
       await kvUpdate(S, 'mkown_' + w.uid, [], L => L.filter(v => v !== x.id));
       return fail('coin');
     }
     if (!x.off) {
       const net = x.price - Math.ceil(x.price * MK.fee);
       await mkFlow(S, w.pk, x.price); // xaridorning sarfi poygaga sanalmaydi
-      await giveCoins(S, x.pk, net);
+      await giveCoins(S, x.pk, net, 'Bozorda sotuv');
       await mkFlow(S, x.pk, net); // sotuvchining daromadi ham
     }
     await patch(S, 'mk_list', x.id, v => {

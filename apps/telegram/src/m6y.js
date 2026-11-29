@@ -162,12 +162,16 @@ A.y9ann=async()=>{const r=await load('Afsonalar','y9.ann');if(!r)return;set(r.li
 const EARN=[['Bugungi vazifa','Har kuni','+10','daily'],['Har to‘g‘ri javob','Mashqda','+1','blits'],['Duelda yutish','Har g‘alaba','+10','duel'],['Serialning yangi qismi','Har qism','+5','serial'],['7 kunlik seriya','Bosqich','+50','v15st']];
 function topDraw(r){const g=W.m6Goal&&W.m6Goal(r.yb);set(seg('coin')+'<div class="n-bal n-wallet"><span>Balans</span><b><i class="n-c" aria-hidden="true"></i>'+fm(r.yb)+'</b></div><div class="y9packs">'+(r.packs||[]).map(p=>'<button type="button" class="y9pk'+(p.k==='5k'?' on':'')+'" data-a="y9pack" data-k="'+p.k+'">'+(p.b?'<em class="n-bon">+'+p.b+'%</em>':'')+'<b>'+ic('coin')+' '+fm(p.n)+'</b><small>'+fm(p.p)+' so‘m</small></button>').join('')+'</div>'+
  (g?'<button type="button" class="n-goal" data-a="deco"><b>Keyingi maqsad: '+E(g.n)+'</b><span class="bar"><i style="width:'+Math.min(100,Math.round(r.yb*100/g.p))+'%"></i></span><small>'+(r.yb>=g.p?'Coin yetarli — oching ›':'Yana '+fm(g.p-r.yb)+' coin ›')+'</small></button>':'')+
- '<div class="h2">Bepul topish</div><div class="n-grp">'+EARN.map(x=>'<button type="button" class="n-cell" data-a="y9earn" data-k="'+x[3]+'"><span class="tx"><b>'+x[0]+'</b><small>'+x[1]+'</small></span><b class="n-plusv">'+x[2]+'</b></button>').join('')+'</div>')}
+ '<div class="h2">Bepul topish</div><div class="n-grp">'+EARN.map(x=>'<button type="button" class="n-cell" data-a="y9earn" data-k="'+x[3]+'"><span class="tx"><b>'+x[0]+'</b><small>'+x[1]+'</small></span><b class="n-plusv">'+x[2]+'</b></button>').join('')+'</div><div id="k-hist"></div>');histLoad()}
+async function histLoad(){const r=await call('y9.hist',{},12000),e=q$('#k-hist');if(!e||!r||!r.ok)return;
+ const cell=(t,s,n)=>'<div class="n-cell"><span class="tx"><b>'+t+'</b><small>'+s+'</small></span><b class="'+(n>0?'n-plusv':'n-minv')+'">'+(n>0?'+':'−')+fm(Math.abs(n))+'</b></div>';
+ const L=r.list.map(x=>cell(E(x.w),new Date(x.t).toLocaleDateString('ru-RU'),x.n)).join('')+(r.quiz?cell('Mashqda topilgan','Jami',r.quiz):'');
+ e.innerHTML='<div class="h2">Tarix</div>'+(L?'<div class="n-grp">'+L+'</div>':card(note('Hali harakat yo‘q.')))}
 W.m6yShopClose=()=>closeOver('y8');
 A.y9top=async()=>{const r=await load('Coin olish','y9.shop');if(r)topDraw(r)};
 A.y9earn=e=>{closeOver('y8');A[e.dataset.k]&&A[e.dataset.k](e)};
 A.y9wal=async()=>{const r=await load('DOYSE Shop','y9.shop');if(!r)return;
- set('<div class="n-wal"><span>Balans</span><b><i class="n-c" aria-hidden="true"></i>'+fm(r.yb)+'</b><div class="n-wacts"><button type="button" data-a="y9top"><i>+</i>Olish</button><button type="button" data-a="y9gift"><i>↗</i>Yuborish</button><button type="button" data-a="y9shop"><i>🎁</i>Sarflash</button></div></div>')};
+ set('<div class="n-wal"><span>Balans</span><b><i class="n-c" aria-hidden="true"></i>'+fm(r.yb)+'</b><div class="n-wacts"><button type="button" data-a="y9top"><i>+</i>Olish</button><button type="button" data-a="y9gift"><i>↗</i>Yuborish</button><button type="button" data-a="y9shop"><i>🎁</i>Sarflash</button></div></div>'+(W.m6Vitrina?W.m6Vitrina():'')+'<div id="k-hist"></div>');histLoad()};
 A.y9buy=e=>busy(e,async()=>{const r=await call('y9.buy',{id:e.dataset.id},12000);if(!bad9(r)){shopDraw(r);toast('Buyurtma qabul qilindi')}});
 A.y9gift=async()=>{const r=await load('Coin sovg‘asi','y8.pas');if(!r)return;
  set(card('<span class="sm">Sizning kodingiz</span><b data-nl style="word-break:break-all">'+r.id+'</b>'+btn('y9code','Kodni ulashish','wh',' data-c="'+r.id+'"'))+card(inp('y9gc','Do‘stingizning kodi')+inp('y9gn','Coin soni')+btn('y9send','Yuborish')))};

@@ -9,6 +9,7 @@ import { rl } from './sayt4.mjs';
 import {
   coinSpend,
   giveCoins,
+  coinHist,
   mkFlow,
   startBonus,
   coinBal,
@@ -367,6 +368,10 @@ export const PUBLIC_Y9 = {
     const w = await me(S, b);
     return w ? shopView(S, w) : { err: 'auth' };
   },
+  async 'y9.hist'(S, b) {
+    const w = await me(S, b);
+    return w ? { ok: 1, ...(await coinHist(S, w.pk)) } : { err: 'auth' };
+  },
   async 'y9.buy'(S, b) {
     const w = await me(S, b);
     if (!w?.tg) return { err: 'auth' }; // sovg'a topshirish uchun Telegram akkaunt shart
@@ -374,7 +379,7 @@ export const PUBLIC_Y9 = {
     const id = String(b.id || ''),
       it = ((await S.get('y9shop'))?.items || []).find(x => x.id === id);
     if (!it || it.grand) return fail('item');
-    if (!(await coinSpend(S, w.pk, it.p)).ok) return fail('coins');
+    if (!(await coinSpend(S, w.pk, it.p, it.n)).ok) return fail('coins');
     let got = false;
     await kvUpdate(S, 'y9shop', { items: [], orders: [] }, s => {
       const x = s.items.find(i => i.id === id);
@@ -396,7 +401,7 @@ export const PUBLIC_Y9 = {
       return s;
     });
     if (!got) {
-      await giveCoins(S, w.pk, it.p);
+      await giveCoins(S, w.pk, it.p, 'Qaytarildi');
       return fail('sold');
     }
     return shopView(S, w);
@@ -449,13 +454,13 @@ export const PUBLIC_Y9 = {
       await book(w.uid, 'out', -n, GIFT.out);
       return fail('tomax');
     }
-    const sp = await coinSpend(S, w.pk, n);
+    const sp = await coinSpend(S, w.pk, n, 'Sovg‘a yuborildi');
     if (!sp.ok) {
       await book(w.uid, 'out', -n, GIFT.out);
       await book(tuid, 'in', -net, GIFT.in);
       return fail('coins');
     }
-    await giveCoins(S, to.pk, net);
+    await giveCoins(S, to.pk, net, 'Do‘stdan sovg‘a');
     return { ok: 1, sent: net, coin: sp.coin, to: shortName(to.name).name };
   },
 
@@ -546,20 +551,20 @@ export const PUBLIC_Y9 = {
     const x0 = ((await S.get('bzr')) || []).find(y => y.l === String(b.l || ''));
     if (!x0) return fail('sold');
     if (x0.pk === w.pk) return fail('own');
-    if (!(await coinSpend(S, w.pk, x0.p)).ok) return { ...fail('coins'), need: x0.p };
+    if (!(await coinSpend(S, w.pk, x0.p, 'Bozordan xarid')).ok) return { ...fail('coins'), need: x0.p };
     let x = null;
     await kvUpdate(S, 'bzr', [], L => {
       x = L.find(y => y.l === x0.l);
       return x ? L.filter(y => y !== x) : undefined;
     });
     if (!x || !(await ownGive(S, w.pk, x.id))) {
-      await giveCoins(S, w.pk, x0.p); // sotilib ketgan yoki bezak allaqachon bor — coin qaytadi
+      await giveCoins(S, w.pk, x0.p, 'Qaytarildi'); // sotilib ketgan yoki bezak allaqachon bor — coin qaytadi
       await mkFlow(S, w.pk, 2 * x0.p); // yechish va qaytarish poygaga sanalmaydi
       if (x) await ownGive(S, x.pk, x.id);
       return fail(x ? 'owned' : 'sold');
     }
     const net = Math.floor(x.p * 0.9);
-    await giveCoins(S, x.pk, net);
+    await giveCoins(S, x.pk, net, 'Bozorda sotuv');
     // 28.11 (egasi): bozor aylanmasi iPhone poygasiga sanalmaydi
     await mkFlow(S, w.pk, x.p);
     await mkFlow(S, x.pk, net);
