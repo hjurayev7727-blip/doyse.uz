@@ -31,16 +31,19 @@ export const giveSets = n => [
   ['$.lb', LB],
   ['$.b', `${J('$.b')} + ${Number(n)}`],
 ];
-// topilgan bonus: bugungi qoldiqqa sig'gani eb ga qo'shiladi; gl — shu chaqiruvda berilgani. day — dayTK() satri
+// topilgan bonus: bugungi qoldiqqa sig'gani eb ga qo'shiladi, ortgani navbatga (q) o'tib keyingi kunlarda beriladi (29.11 egasi);
+// gl — shu chaqiruvda berilgani. n = 0 — faqat navbatni bo'shatish. day — dayTK() satri
 export const earnSets = (n, day) => {
   const used = `(CASE WHEN json_extract(v, '$.gd') = '${day}' THEN ${J('$.gn')} ELSE 0 END)`,
-    g = `MAX(0, MIN(${Number(n)}, ${EARN.day} - ${used}))`;
+    want = `(${J('$.q')} + ${Number(n)})`,
+    g = `MAX(0, MIN(${want}, ${EARN.day} - ${used}))`;
   return [
     ['$.lb', LB],
     ['$.eb', `${J('$.eb')} + ${g}`],
     ['$.gn', `${used} + ${g}`],
     ['$.gd', `'${day}'`],
     ['$.gl', g],
+    ['$.q', `${want} - ${g}`],
   ];
 };
 
@@ -70,7 +73,7 @@ export async function pksOf(S, pk) {
     : [pk];
 }
 
-const SUM = ['b', 'eb', 's', 'xs', 'fz', 'h5', 'hn'],
+const SUM = ['b', 'eb', 'q', 's', 'xs', 'fz', 'h5', 'hn'],
   OWN = ['o0', 'lb', 'own', 'pks', 'ts', ...SUM];
 // Profil hamyonini (w, shu profilning to'g'ri javoblari ok) akkaunt hamyoniga qo'shadi: profilning coinsi (okAll − o0 + b − s) aynan o'tadi
 export function fold(W, w, ok) {

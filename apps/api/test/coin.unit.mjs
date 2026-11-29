@@ -23,9 +23,20 @@ run(earnSets(50, '2026-12-01'));
 run(earnSets(50, '2026-12-01'));
 assert.equal(get().gl, 20);
 assert.equal(get().eb, 70);
+assert.equal(get().q, 30); // ortgani navbatda
+run(earnSets(0, '2026-12-01'));
+assert.equal(get().q, 30); // bugun joy yo'q
 assert.equal(balOf(get(), 33), 330 + EARN.day);
 run(earnSets(10, '2026-12-02'));
-assert.equal(get().eb, 80);
+assert.equal(get().eb, 110); // 30 navbatdan + 10
+assert.equal(get().q, 0);
+// katta mukofot bir necha kunga bo'linadi
+run(earnSets(200, '2026-12-03'));
+assert.deepEqual([get().gl, get().q], [70, 130]);
+run(earnSets(0, '2026-12-04'));
+run(earnSets(0, '2026-12-05'));
+assert.deepEqual([get().gl, get().q], [60, 0]);
+put({ o0: 0, b: 617, s: 320, eb: 80, lb: 617 });
 
 // o'tkazma/qaytarish: balansga kiradi, topilganga emas
 const before = earnedOf(get(), 33);

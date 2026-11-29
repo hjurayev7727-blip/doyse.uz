@@ -41,7 +41,7 @@ import { openTopics } from './dhn.mjs';
 import { contestId, contestWin, contestFmt } from './center.mjs';
 import { SERIAL } from './serial_data.mjs';
 import { tgApi } from './outbox.mjs';
-import { walletEnsure as hamyon, wkOf, pksOf, tgOf, COIN_RULE, balOf, earnedOf, balSql, earnSets, giveSets } from './hamyon.mjs';
+import { walletEnsure as hamyon, wkOf, pksOf, tgOf, COIN_RULE, balOf, earnedOf, balSql, earnSets, giveSets, EARN } from './hamyon.mjs';
 
 // ---------- sozlamalar (docs/API-v33-S1.md da hujjatlangan) ----------
 export const RANKS33 = [
@@ -496,10 +496,11 @@ export async function coinHist(S, pk) {
     spent: w.s || 0,
   };
 }
+const PENDING = 'Navbatdagi mukofot';
 async function addCoins(S, pk, n, once, why = 'Mukofot', mark = 1) {
   // topilgan bonus (kunlik tavan, sekinlashuv). once — '$.m7' kabi belgi: qiymati mark bo'lsa qayta berilmaydi
   // (bir martalik — 1; kuniga bir marta — kun satri). Qaytaradi: balansga qo'shilgan coin
-  if (isKo(pk) || !n) return 0;
+  if (isKo(pk) || (!n && why !== PENDING)) return 0;
   const day = dayTK(),
     done = await wAtomic(
       S,
@@ -972,7 +973,8 @@ async function home(S, w, b) {
     )
       up = { from: RANKS33[wal.rk]?.[0] || 'bronza', to: rk.k, name: rk.name };
     const bonus = await streakBonus(S, w.pk, st.streak, wal);
-    if (bonus || up) wal = (await walGet(S, w.pk)) || wal;
+    const late = wal.q && (wal.gd !== dayTK() || wal.gn < EARN.day) ? await addCoins(S, w.pk, 0, undefined, PENDING) : 0;
+    if (bonus || late || up) wal = (await walGet(S, w.pk)) || wal;
   }
   // 28.11: bog'liq bo'lmagan o'qishlar parallel (Bosh sahifa tezligi)
   const [p, book0, ds, serRaw, pr] = await Promise.all([

@@ -72,4 +72,5 @@ Sabab: bir kunda 600 dan ortiq bepul coin yig'ish mumkin edi, Premium esa 300 co
 | 12 | Branchda turadi, egasi tasdig'idan keyin prod |
 
 Hamyon: `coin = netOf(cok − o0 + lb + eb) − lb + b − s`. `eb` — bonusdan topilgani, `lb` — eski qoidadagi `b`,
-`b` — xarid, o'tkazma, qaytarish. Tavandan oshgan bonus berilmaydi va keyinga o'tmaydi (bir martalik mukofotlar ham).
+`b` — xarid, o'tkazma, qaytarish. Tavandan oshgan bonus navbatga (`q`) o'tadi va keyingi kunlarda tavan ichida
+beriladi (egasi 29.11): yangi mukofot kelganda yoki ilova ochilganda.
