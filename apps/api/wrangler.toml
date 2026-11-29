@@ -12,9 +12,10 @@ routes = [
   { pattern = "mini.doyse.uz/api*", zone_name = "doyse.uz" },
 ]
 
-# 29.11 tezlik: bitta so'rov D1 ga ketma-ket 10+ murojaat qiladi — Worker bazaga (EEUR) yaqin ishlasin
+# 29.11 tezlik: bitta so'rov D1 ga ketma-ket 10+ murojaat qiladi — Worker baza (Varshava) yonida ishlasin.
+# mode="smart" ishlatilmaydi: Worker'ni Mayamiga yuborib API'ni 2 barobar sekinlashtirgan.
 [placement]
-mode = "smart"
+region = "azure:polandcentral"
 
 [[d1_databases]]
 binding = "DB"
