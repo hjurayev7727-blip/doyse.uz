@@ -900,7 +900,7 @@ const sxEx=P=>P&&!P.err&&P.days_left!=null?new Date().setHours(0,0,0,0)+P.days_l
 function sxSer(){const H=SX.home;if(!H||H.err)return '';const R_=H.rasmiy,b=H.bestRasmiy;
  return today({at:'data-a="sxr"',k:'RASMIY SINOV · '+R_.vaqt/60+' DAQIQA',t:(R_.y1+R_.y2+R_.o)+' topshiriq',s:R_.y1+' bir javobli · '+R_.y2+' vaziyatli · '+R_.o+' ochiq · '+(b!=null?'eng yaxshi '+b+'%':'hali ishlanmagan'),img:'img/mk-oylaydi.webp',btn:'▶ Boshlash'})}
 // 26.11: yangi imkoniyatlar (sovrin, kazus, AI mashg'ulotlar, musobaqa) A+ rejimida ham (8-poll «A+ bir xil 5 tab»)
-function sxBosh(){return sxBosh0()+(W.m6yHome?'<div class="h2">Davom etish</div><div class="v15sh">'+kzCard()+'</div>'+(W.m6yYaratRow?W.m6yYaratRow():''):'')}
+function sxBosh(){return sxBosh0()+(W.m6yHome?'<div class="h2">Davom etish</div><div class="v15sh">'+(typeof kzCard==='function'?kzCard():'')+'</div>'+(W.m6yYaratRow?W.m6yYaratRow():''):'')}
 // 28.11 (egasi 24-poll): imtihon kalendari — eng zaif qonunlardan 7 kunlik reja; kun o'tsa reja natijaga qarab o'zi qayta tuziladi
 function sxKal(L,left){const D2=['Ya','Du','Se','Ch','Pa','Ju','Sh'],weak=L.filter(q=>sxN(q)>=5).sort((a,b)=>sxP(a)-sxP(b));if(!weak.length)return '';
  let w=0;const days=[0,1,2,3,4,5,6].map(i=>{const d=new Date(Date.now()+i*864e5),rest=d.getDay()===0,q=rest?null:weak[w++%weak.length];
