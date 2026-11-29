@@ -13,6 +13,7 @@
  --k-paper:#FFFDF4;--k-paper-ln:#EDE6D3;--k-paper-bd:#E2D7BC;--k-paper-tx:#6B5C3A;--k-hukm:#FFFDF6;--k-hukm-bd:#9C7A3C;
  --k-h1:#FFE7A3;--k-h2:#FFC93D;--k-h3:#F5A300;--k-h4:#C77A00;--k-wood1:#C99A62;--k-wood2:#9C6F3B;
  --k-on2:#7CFF9B;
+ --kd-pu-l:#2A2350;--kd-or-l:#3A2410;--kd-bl-l:#162740;
  --k-tc0:#6C4BE8;--k-tc1:#1A7A41;--k-tc2:#C22E24;--k-tc3:#2477BD;--k-tc4:#B86A00;--k-or:#FF8A1F;--k-wh16:rgba(255,255,255,.16);
  --k-map1:#E9FBF0;--k-map2:#FFF7DA;--k-map3:#FFEFE6;--k-map1d:#16261C;--k-map2d:#2A2410;--k-map3d:#2A1A12;--k-mapln:rgba(108,75,232,.25);--k-pu-l:#EEE9FF;--k-or-l:#FFEEDD;--k-bl-l:#E4EEFF;
  --k-shade:rgba(20,19,16,.45);--k-glass:rgba(255,251,242,.88);--k-glass2:rgba(255,255,255,.9);--k-wash:rgba(255,255,255,.72);
@@ -21,7 +22,7 @@
  --k-fr-brz:#B87333;--k-fr-sil:#C0C6CF;--k-fr-dia:#7FDBFF;--k-fr-dia2:#B388FF;--k-fr-fire:#FF6A00;--k-nc-red:#D7263D;--k-nc-blue:#1E6FD9;--k-nc-gold:#8F6200;--k-r-o:#636366;--k-r-n:#1E6FD9;--k-r-e:#8E44D6;--k-r-a:#E0A100;--k-th-oltin:#FFF4D1;--k-th-konst:#EAF3FF;--k-gb-konst1:#1E6FD9;--k-gb-konst2:#0A3D91;--k-gb-oltin1:#F2B63A;--k-gb-oltin2:#8A5A00;
  --k-th-tungi:#E8EBF4;--k-th-tungi2:#1B2440;--k-th-tungi3:#0B1020;
  --k-g1a:#5AC8FA;--k-g1b:#0A84FF;--k-g2a:#5EE07A;--k-g2b:#28B446;--k-g3a:#FF7A70;--k-g3b:#FF3B30;--k-g4a:#FFE066;--k-g4b:#FFC800;--k-g5a:#FFB340;--k-g5b:#FF8A00;--k-g6a:#4A4A52;--k-g6b:#1C1C1E;--k-g7a:#DA8FFF;--k-g7b:#A845E8;--k-shd1:#F4F6FA;--k-shd2:#9AA6B8;--k-shd-tx:#4A5568;--k-sil:#C7C7CC;--k-brz:#D08A4A;--k-ico-sh:rgba(0,0,0,.18);--k-ico-hl:rgba(255,255,255,.4);--k-mc-sh:rgba(0,0,0,.92);--k-lock:rgba(0,0,0,.55);--k-wh70:rgba(255,255,255,.7);--k-wh60:rgba(255,255,255,.6);--k-wh10:rgba(255,255,255,.1);--k-pass-hl:rgba(255,255,255,.22);
- --kd-bg:#000000;--kd-card:#1C1C1E;--kd-surf:#2C2C2E;--kd-ink:#FFFFFF;--kd-ink-bg:#2C2C2E;--kd-mute:#AEAEB2;--kd-line:#38383A;--kd-edge:#48484A;--kd-chip:#2C2C2E;--kd-paper:#1C1C1E;--kd-paper-ln:#38383A;--kd-paper-bd:#48484A;--kd-paper-tx:#C7C7CC;--kd-hukm:#1C1C1E;--kd-hukm-bd:#8E6A2E;--kd-brand-l:#3A2E00;--kd-red-l:#3A1512;--kd-grn-l:#0F2E1C;--kd-ok-l:#0F2E1C;--kd-no-l:#3A1512;--kd-ok:#30D158;--kd-no:#FF6961;--kd-glass:rgba(28,28,30,.88);--kd-glass2:rgba(28,28,30,.9);--kd-wash:rgba(28,28,30,.72);--kd-lg1:rgba(44,44,46,.84);--kd-lg2:rgba(44,44,46,.62);--kd-lg3:rgba(44,44,46,.72);--kd-lgr1:rgba(58,58,60,.95);--kd-lgln:rgba(255,255,255,.12);--kd-sh-a2:rgba(0,0,0,.4)}
+ --kd-bg:#14120E;--kd-card:#1F1C16;--kd-surf:#2A261D;--kd-ink:#FFFFFF;--kd-ink-bg:#2A261D;--kd-mute:#B3AA97;--kd-line:#332E24;--kd-edge:#48484A;--kd-chip:#2A261D;--kd-paper:#1F1C16;--kd-paper-ln:#38383A;--kd-paper-bd:#48484A;--kd-paper-tx:#C7C7CC;--kd-hukm:#1C1C1E;--kd-hukm-bd:#8E6A2E;--kd-brand-l:#3A2E00;--kd-red-l:#3A1512;--kd-grn-l:#0F2E1C;--kd-ok-l:#0F2E1C;--kd-no-l:#3A1512;--kd-ok:#30D158;--kd-no:#FF6961;--kd-glass:rgba(28,28,30,.88);--kd-glass2:rgba(28,28,30,.9);--kd-wash:rgba(28,28,30,.72);--kd-lg1:rgba(44,44,46,.84);--kd-lg2:rgba(44,44,46,.62);--kd-lg3:rgba(44,44,46,.72);--kd-lgr1:rgba(58,58,60,.95);--kd-lgln:rgba(255,255,255,.12);--kd-sh-a2:rgba(0,0,0,.4)}
 
 /* ---- shriftlar (lokal: Baloo 2/Nunito yo‘q — eng yaqini Bricolage Grotesque + Golos Text; kirill sarlavhada Manrope) ---- */
 /* «Q» (U+0051) Bricolage da tagiga chizilgandek ko‘rinadi — u faqat zaxira shriftdan olinadi */
@@ -461,7 +462,7 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
 .shop button span img{width:56px;height:56px;object-fit:cover;border-radius:14px;display:block}
 .book{background:linear-gradient(180deg,color-mix(in srgb,var(--cc) 10%,transparent) 20%,color-mix(in srgb,var(--k-dark) 88%,transparent) 78%),var(--im) center/cover no-repeat,var(--cc)}   /* 17.11: fan muqovasi kitob kartasida (muqova/<fan>.webp); rasm bo'lmasa — avvalgi rang */
 .book.dk{color:var(--k-white)}.book.dk .pg{background:var(--k-wh35)}.book.dk .pg i{background:var(--k-surf)}
-/* 17.11: mavzu oynasi — tepada mavzu rasmi (tm/), savol turlarida 3D ikonkalar (img/ty-*.webp) */
+/* 17.11: mavzu oynasi — tepada mavzu rasmi (tm/), savol turlarida 3D ikonkalar (img/t2-*.webp) */
 .tpc{border-radius:var(--rad);overflow:hidden;aspect-ratio:16/9;max-height:180px;flex-shrink:0;background:var(--k-chip)}
 .tpc img{width:100%;height:100%;object-fit:cover;display:block}
 .tyc button span.e img{width:46px;height:46px;border-radius:13px;display:block}
@@ -1412,8 +1413,6 @@ html.m6dk #m6 .n-apps .n-ico{background:var(--k-chip)}
 #m6 .k-mtabs{background:var(--k-card);border-radius:999px;padding:4px;display:grid;grid-auto-flow:column;grid-auto-columns:1fr}
 #m6 .k-mtabs button{border-radius:999px;border:0;font-weight:800;min-height:44px}
 #m6 .k-mtabs button[aria-selected="true"]{background:var(--k-brand);color:var(--k-brand-ink)}
-.k-ai{position:absolute;right:max(10px,env(safe-area-inset-right,0px));bottom:calc(82px + env(safe-area-inset-bottom,0px));z-index:4;width:64px;height:76px;border:0;background:none;padding:0}
-.k-ai img{width:64px;height:auto;filter:drop-shadow(0 6px 10px var(--k-sh))}
 #m6 .k-t3{grid-template-columns:repeat(3,1fr)}
 .k-strk .tx{justify-content:center}
 .k-mini{flex:0 0 62%;scroll-snap-align:start;border:0;padding:0;text-align:left;font:inherit;color:var(--k-ink);background:var(--k-card);border-radius:22px;overflow:hidden}
@@ -1449,3 +1448,12 @@ html.m6dk #m6 .n-apps .n-ico{background:var(--k-chip)}
 #m6 .k-chf.k-mtabs{gap:0;padding:4px;background:var(--k-card);border-radius:999px}
 #m6 .k-chf.k-mtabs button{background:none;box-shadow:none;border:0}
 #m6 .k-chf.k-mtabs button[aria-pressed="true"]{background:var(--k-brand);color:var(--k-brand-ink)}
+/* 29.11 (telefon): sarlavha — chapda rejim/nom, o'ngda tugmalar; coin to'liq yumaloq */
+#m6 .k-hdr .grow{flex:1 1 auto;min-width:4px}
+#m6 .k-hdr .n-tt{flex:0 1 auto}
+#m6 .k-hdr .n-coin{border-radius:999px;padding:0 14px 0 10px}
+#m6 .k-hdr{padding:8px max(14px,env(safe-area-inset-right,0px)) 8px max(14px,env(safe-area-inset-left,0px))}
+/* maskot gapi ixcham */
+.k-say img{width:52px;flex-basis:52px}
+.k-say p{font-size:.9375rem;padding:10px 12px}
+html.m6dk{--k-pu-l:var(--kd-pu-l);--k-or-l:var(--kd-or-l);--k-bl-l:var(--kd-bl-l)}
