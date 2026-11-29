@@ -229,7 +229,7 @@ const nextMs=n=>[3,7,30,100,365].find(x=>x>n)||n+1;
 // story qatori: jonli/serial/sovg'a + yangiliklar (ko'rilgani kulrang)
 // 28.11 (egasi): storylar rasmli — muqova yorliq/sarlavhadagi so'zdan; admin yozgan emoji o'rniga rasm
 const SCOV=[[/sertifikat|milliy/i,'sertifikat'],[/imtihon|test|sinov/i,'imtihon'],[/seminar|jonli/i,'seminar'],[/dars|ustoz/i,'dars'],[/duel/i,'duel'],[/musobaqa|sovrin|yutuq|tanlov/i,'musobaqa'],[/reyting|liga/i,'reyting'],[/hamkor|taklif|do.st/i,'taklif'],[/kitob|konspekt|kodeks/i,'konspekt'],[/o.yin|yarat/i,'yarat'],[/narx|premium|chegirma|aksiya/i,'narx']];
-const scov=n=>{const t=String((n.tag||'')+' '+(n.t||''));const m=SCOV.find(x=>x[0].test(t));return 'r17/b-'+(m?m[1]:'kashf')+'.webp'};
+const scov=n=>{const t=String((n.tag||'')+' '+(n.t||''));const m=SCOV.find(x=>x[0].test(t));const k=m?m[1]:'kashf';return (['musobaqa','duel','taklif','yarat'].includes(k)?'img/r17/b-':'r17/b-')+k+'.webp'};   // eski maskotsiz nusxalar Mini App'da
 function stories(x){const it=(cls,a,ini,lbl,extra)=>'<button type="button" class="v15s'+(cls?' '+cls:'')+'" '+a+'><span class="rg"><span class="in">'+ini+'</span></span>'+(extra||'')+'<small>'+lbl+'</small></button>';
  let h=(x||[]).join('');
  h+=S.news.map((n,k)=>it(S.seen.includes(n.id||k)?'seen':'','data-a="story" data-k="'+k+'"','<img src="'+scov(n)+'" alt="" loading="lazy">',E(String(n.tag||n.t||'Yangilik')))).join('');
@@ -1340,7 +1340,9 @@ function route(){const r=m6route(location.search);if(!r)return null;
  if(r.k==='paid')return ()=>{payWatch={id:r.id,vip:/^V/.test(r.id),t:Date.now()};toast('To‘lov tekshirilmoqda…');payPoll(0)};
  return ()=>scanned(r.sp)}
 // m6xona.js (jonli seminar) uchun — m6 ichki yordamchilari
-W.m6k={ugPlay,E,ic,XDs,shh,toast,sheet,closeSheet,closeOver,backBtn,share,botU,paySheet,fanName,over,call,busy,errT,qrSvg,A,pro,openL,topics,fanId,R:()=>R,H:()=>S.H,tab:t=>{if(t===3){LZ.dars=0;t=DT()}S.tab=t;closeOver();closeSheet();render();SCR.scrollTop=0}};
+// auksion lotining ko'rinishi — do'kondagi buyum bo'yicha (avatar ramkada, ism rangida va h.k.)
+const prevById=id=>{const x=((S.H&&S.H.shop)||[]).find(y=>y.id===id);return x?shPrev(x,myLk()):''};
+W.m6k={prevById,ugPlay,E,ic,XDs,shh,toast,sheet,closeSheet,closeOver,backBtn,share,botU,paySheet,fanName,over,call,busy,errT,qrSvg,A,pro,openL,topics,fanId,R:()=>R,H:()=>S.H,tab:t=>{if(t===3){LZ.dars=0;t=DT()}S.tab=t;closeOver();closeSheet();render();SCR.scrollTop=0}};
 W.m6Mount=function(v){
  if(S.mounted){if(v==='cls'){S.tab=DT();LZ.dars=0;render()}else if(v==='re'){if(!(S.fans||[]).length)loadFans().then(()=>render(1));delete LZ.prof;if(S.stok!==me().stok){S.stok=me().stok;Object.keys(LZ).forEach(k=>delete LZ[k]);refresh()}}return}
  S.stok=me().stok;

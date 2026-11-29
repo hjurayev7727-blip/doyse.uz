@@ -1303,3 +1303,16 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 .nt-m b{font-size:1.375rem;color:var(--k-ink)}
 .nt-d{display:block;text-align:left}.nt-d summary{padding:12px;text-align:center;font-weight:800;font-size:1rem;cursor:pointer}
 .nt-d>*+*{margin-top:8px}.nt-d>.btn{width:100%}
+/* 29.11 (DOY-0035): auksion lotlari — buyumning o'zi chapda, narx va qolgan vaqt, bitta stavka tugmasi */
+.au{display:flex;align-items:center;gap:12px;padding:12px;border-radius:20px;background:var(--k-card);border:1px solid var(--k-line);margin:0 0 10px}
+.au .pv{flex:0 0 64px;height:64px;display:grid;place-items:center;border-radius:16px;background:var(--k-chip);overflow:hidden}
+.au .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.au .tx small{font-size:.8125rem;color:var(--k-mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.au .tx b{font-family:var(--f-d);font-size:1.25rem;font-weight:800;display:flex;align-items:center;gap:6px}
+.au .tx em{font-style:normal;font-weight:700;color:var(--k-ink)}
+.au .pp{flex:none;border:0;border-radius:999px;padding:10px 16px;font:inherit;font-weight:800;background:var(--k-brand);color:var(--k-brand-ink);min-height:44px}
+.au.big{padding:18px;background:linear-gradient(135deg,var(--k-brand-l),var(--k-card))}
+.au.big .pv{flex-basis:84px;height:84px}
+.au.big .tx b{font-size:1.625rem}
+.au.dy{border-color:var(--k-brand)}
+.au .au-n{font-size:.75rem;text-align:center;padding:4px}
