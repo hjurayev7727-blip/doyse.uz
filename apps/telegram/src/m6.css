@@ -1388,3 +1388,18 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 /* 29.11: flex ustunida ro'yxat 0 balandlikka siqilmasin; natija ekranidagi sovrin kartasi to'liq eni va bo'yi bilan */
 .y8>.n-grp{flex:none}
 #m6 .k-pzw,#m6 .k-passw{width:100%;flex:none}
+/* 29.11 natija «sokin oq» */
+#m6 .qz.nt{align-items:stretch;text-align:center;gap:10px}
+#m6 .qz.nt>*{flex:none}
+.nt-ring{position:relative;width:200px;height:200px;margin:4px auto 0}
+.nt-ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.nt-ring circle{fill:none;stroke:var(--k-chip);stroke-width:9}
+.nt-ring circle.f{stroke:var(--k-ink);stroke-linecap:round}
+.nt-ring span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:6px;font-size:1.375rem;color:var(--k-mute)}
+.nt-ring b{font-size:4rem;font-weight:900;color:var(--k-ink)}
+.nt h3{margin:0;font-size:1rem}.nt p{margin:0;font-size:1rem;color:var(--k-mute)}
+.nt-m{display:grid;grid-template-columns:repeat(3,1fr);background:var(--k-card);border-radius:18px;padding:12px 4px}
+.nt-m span{display:flex;flex-direction:column;font-size:.8125rem;color:var(--k-mute)}.nt-m span+span{border-left:1px solid var(--k-line)}
+.nt-m b{font-size:1.375rem;color:var(--k-ink)}
+.nt-d{display:block;text-align:left}.nt-d summary{padding:12px;text-align:center;font-weight:800;font-size:1rem;cursor:pointer}
+.nt-d>*+*{margin-top:8px}.nt-d>.btn{width:100%}

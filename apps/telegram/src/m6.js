@@ -429,19 +429,20 @@ async function result(){clearInterval(tmrI);if(!Z)return;const o=Z.o,tot=o.sec&&
  if(X.list){const by=new Map(X.list.map(x=>[String(x.id),!!x.ok]));RQ.res=RQ.qs.map((q,i)=>by.has(String(q.id))?by.get(String(q.id)):RQ.res[i])}
  if(X.right!=null){ok=+X.right;pc=Math.round(ok*100/Math.max(1,tot));RQ.ok=ok;RQ.pc=pc}
  if(o.kind==='dt'||o.kind==='ser'||o.kind==='tq'||o.kind==='sv'||o.kind==='diag'||o.kind==='duel'||o.kind==='blitz')refresh();
- const st=pc>=80?3:pc>=50?2:pc>0?1:0,pass=pc>=50,mood=pc>=80?'golib':pc>=50?'togri':'hechqisi';RQ.st=st;
- const msg=o.kind==='duel'&&X.duel?(X.duel.win?'G‘alaba! Raqib '+X.duel.opp+' ta topgan edi.':'Bu safar raqib kuchliroq: '+X.duel.opp+' ta to‘g‘ri.'):o.kind==='sx'?(pc>=80?'Zo‘r! Qonunni yaxshi bilasiz — endi testda sinab ko‘ring.':pc>=50?'Yaxshi. Izohlarni o‘qib, yana bir marta o‘ynang.':'Hechqisi yo‘q — izohlarni o‘qib, qayta o‘ynang.'):o.kind==='sv'?(pc>=80?'Zo‘r! Fanni yaxshi bilasiz.':pc>=50?'Yaxshi. Pastdagi zaif bo‘limlarni takrorlang.':'Hechqisi yo‘q — pastdagi bo‘limlarni takrorlab, qayta sinab ko‘ring.'):pc>=80?'Zo‘r! Mavzuni yaxshi bilasiz.':pc>=50?'Yaxshi. Yana bir marta ishlasangiz — mustahkamlanadi.':'Hechqisi yo‘q — xatolar Aqlli mashqqa tushdi, ular bilan qayta ishlaymiz.';
- const T=topics(),nextT=o.kind==='tq'&&o.ti!=null&&o.ti<T.length-1,d=new Date();
- over('Natija','<div class="qz" style="align-items:center;text-align:center">'+
-  '<div class="hukm"><h3>HUKM</h3><div class="meta2">DOYSE talabalar sudi · Toshkent sh., '+d.getDate()+'-'+MO[d.getMonth()]+' '+d.getFullYear()+'</div>'+
-  '<p>Talaba <b>'+E(me().name||'')+'</b> «'+E(String(o.title).split(' · ')[0])+'» bo‘yicha <b>'+tot+'</b> savoldan <b>'+ok+'</b> tasiga to‘g‘ri javob berib, aniqligi <b>'+pc+'%</b> ekani aniqlandi.</p>'+
-  '<div class="qr2">QAROR QILINDI:</div><p>'+E(msg)+(X.lv?' Darajangiz: <span data-nl>'+E(X.lv)+'</span>.':'')+(X.rec?' 🏆 Yangi rekord!':'')+'</p><div class="stars3" role="img" aria-label="'+st+' yulduz">'+[0,1,2].map(k=>'<span class="'+(k<st?'':'off')+'">'+ic('star')+'</span>').join('')+'</div><span class="seal '+(pass?'ok':'no')+'">'+(pass?'QABUL QILINDI':'QAYTA KO‘RIB CHIQILSIN')+'</span><span class="judge">'+XH(mood,64)+'</span></div>'+
-  (X.err?'<span class="err" role="alert">'+E(X.err)+'</span>':'')+svBlock(X.sv)+(o.sample?'<button type="button" class="btn yl" data-a="pay">'+ic('star')+' To‘liq test — 20 / 30 / 50 savol, Premium</button>':'')+
-  (W.m6yPrize?W.m6yPrize():'')+'<div class="h2" style="align-self:flex-start;margin:4px 0 0">Savollar <small>bosing — izoh</small></div><div class="qstrip">'+RQ.qs.map((_,k)=>'<button type="button" class="'+(RQ.res[k]===true?'k1':RQ.res[k]===false?'k0':'kn')+'" data-a="rq" data-k="'+k+'" aria-label="'+(k+1)+'-savol: '+(RQ.res[k]===true?'to‘g‘ri':RQ.res[k]===false?'xato':'javobsiz')+'">'+(k+1)+'</button>').join('')+'</div>'+
-  '<div class="two" style="width:100%">'+(X.coin>0?'<button type="button" class="chestb" data-a="chest" data-n="'+X.coin+'"><span aria-hidden="true">'+ic('gift')+'</span>Sandiqni ochish</button>':'<div class="chestb"><span aria-hidden="true">'+(st>=2?ic('medal'):ic('book'))+'</span>'+st+' yulduz'+'</div>')+'<button type="button" class="chestb bl" data-a="share"><span aria-hidden="true">'+ic('share')+'</span>Do‘stga yuborish</button></div>'+'<button type="button" class="btn yl" data-a="rstory">'+ic('share')+' Storyga joylash</button><button type="button" class="btn wh" data-a="rchat" data-t="'+E(String(o.title).split(' · ')[0])+'" data-ok="'+ok+'" data-n="'+tot+'">💬 Chatga ulashish</button>'+
-  '<div style="display:flex;flex-direction:column;gap:8px;width:100%;margin-top:2px">'+
-  (nextT?'<button type="button" class="btn yl" data-a="topic" data-i="'+(o.ti+1)+'">Keyingi mavzu →</button><button type="button" class="btn wh" data-a="again">Yana shu mavzu</button>':o.kind==='tq'?'<button type="button" class="btn yl" data-a="again">Yana shu mavzu</button>':o.again?'<button type="button" class="btn yl" data-a="again">Yana bir marta</button>':'')+
-  '<button type="button" class="btn wh" data-a="home">Bosh sahifa</button></div></div>','res');render(1);
+ const T=topics(),nextT=o.kind==='tq'&&o.ti!=null&&o.ti<T.length-1;
+ // 29.11 (egasi: «sokin oq» namunasi, 36-poll R11): halqa + 3 ko‘rsatkich + xatolar; qolgani «Tafsilot» ichida
+ const title=String(o.title).split(' · ')[0],bad=tot-ok,sec=Math.round((Date.now()-zz.t0)/1000),btn=(a,t,c,d)=>'<button type="button" class="btn '+c+'" data-a="'+a+'"'+(d||'')+'>'+t+'</button>';
+ const note=(o.kind==='duel'&&X.duel?(X.duel.win?'G‘alaba! ':'Raqib kuchliroq. ')+'Raqib: '+(+X.duel.opp)+' ta to‘g‘ri.':X.lv?'Darajangiz: '+E(X.lv):X.rec?'Yangi rekord!':'');
+ const next=nextT?['topic','Keyingi mavzu →',' data-i="'+(o.ti+1)+'"']:o.kind==='tq'||o.again?['again',o.kind==='tq'?'Yana shu mavzu':'Yana bir marta','']:['home','Bosh sahifa',''];
+ over('Natija','<div class="qz nt">'+
+  '<div class="nt-ring" role="img" aria-label="'+tot+' savoldan '+ok+' tasi to‘g‘ri"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/>'+(ok?'<circle class="f" cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="'+pc+' 100"/>':'')+'</svg><span><b>'+ok+'</b> / '+tot+'</span></div>'+
+  '<h3>'+E(title)+'</h3>'+(note?'<p>'+note+'</p>':'')+
+  '<div class="nt-m"><span><b>'+pc+'%</b>aniqlik</span><span><b>'+Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0')+'</b>vaqt</span><span><b>+'+(+X.coin||0)+'</b>coin</span></div>'+
+  (X.err?'<span class="err" role="alert">'+E(X.err)+'</span>':'')+svBlock(X.sv)+(o.sample?btn('pay',ic('star')+' To‘liq test — 20 / 30 / 50 savol, Premium','yl'):'')+
+  (bad>0?btn('rxato','Xatolarni mashq qil · '+bad,'yl'):'')+btn(next[0],next[1],bad>0?'wh':'yl',next[2])+
+  '<details class="nt-d"><summary>Tafsilot</summary><div class="qstrip">'+RQ.qs.map((_,k)=>'<button type="button" class="'+(RQ.res[k]===true?'k1':RQ.res[k]===false?'k0':'kn')+'" data-a="rq" data-k="'+k+'" aria-label="'+(k+1)+'-savol: '+(RQ.res[k]===true?'to‘g‘ri':RQ.res[k]===false?'xato':'javobsiz')+'">'+(k+1)+'</button>').join('')+'</div>'+
+  btn('rstory',ic('share')+' Storyga joylash','wh')+btn('rchat','Chatga ulashish','wh',' data-t="'+E(title)+'" data-ok="'+ok+'" data-n="'+tot+'"')+btn('share','Do‘stga yuborish','wh')+
+  (nextT?btn('again','Yana shu mavzu','wh'):'')+(next[0]!=='home'?btn('home','Bosh sahifa','wh'):'')+(W.m6yPrize?W.m6yPrize():'')+'</details></div>','res');render(1);
  if(o.kind==='dt')setTimeout(askAfterDaily,1200);
  if(o.sample)setTimeout(()=>{if(R.querySelector('#k-res'))paySheet('Namuna tugadi: '+ok+' / '+tot+'. To‘liq test — 20, 30 yoki 50 savol, daraja va bo‘limlar bo‘yicha tahlil bilan.')},900)}
 
@@ -1227,6 +1228,7 @@ const A={
  share:()=>{const o=RQ.o;sheet(shh('','','Do‘stga yuborish','Natija kartasi Telegram’da yuboriladi')+'<div class="shc">'+XDs(RQ.pc>=80?'golib':RQ.pc>=50?'togri':'hechqisi',90)+'<b class="s">'+RQ.ok+' / '+RQ.tot+'</b><span style="font-size:1.625rem" aria-label="'+RQ.st+' yulduz">'+ic('star').repeat(RQ.st||0)+'</span><b style="font-size:.9375rem">'+E(String(o.title).split(' · ')[0])+'</b><span class="sm">DOYSE · '+E(me().name||'')+' · aniqlik '+RQ.pc+'%</span></div><button type="button" class="btn yl" data-a="sharego">Telegram’da yuborish</button>')},
  sharego:()=>{closeSheet();share(botU()+'?startapp','DOYSE: «'+String(RQ.o.title).split(' · ')[0]+'» — '+RQ.ok+' / '+RQ.tot+' ('+RQ.pc+'%) '+'⭐'.repeat(RQ.st||0)+'. Sen ham sinab ko‘r!')},
  chest:e=>{if(e.classList.contains('open'))return;e.classList.add('open');e.innerHTML='<span aria-hidden="true">'+ic('coin')+'</span>+'+e.dataset.n+' coin';hap('ok')},
+ rxato:()=>{const o=RQ&&RQ.o;if(!o)return;const qs=o.qs.filter((_,i)=>RQ.res[i]!==true);closeOver('res');quiz({kind:'xato',qs,bank:o.bank,no:'XM',jk:false,title:'Xatolar ustida · '+String(o.title).split(' · ')[0]})},
  again:()=>{const o=RQ&&RQ.o;closeOver('res');if(!o)return;if(o.kind==='ug')return ugPlay(o.id);if(o.kind==='sx')return sxOyin(o.qid);if(o.kind==='sv')return startSinov(o.k);if(o.kind==='tq'&&o.ti!=null&&!o.mk){S.tab=1;render();topicSheet(o.ti)}else if(o.kind==='xk')startXk();else if(o.kind==='blitz')startBlitz();else if(o.kind==='duel')startDuel();else render()},
  home:()=>{closeOver();S.tab=0;render();SCR.scrollTop=0}
 };
