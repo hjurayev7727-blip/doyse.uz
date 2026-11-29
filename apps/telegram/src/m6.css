@@ -1329,7 +1329,7 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 .k-strk .dys i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--k-chip)}
 .k-strk .dys i img{width:18px;height:18px}
 .k-strk .dys i.on{background:var(--k-brand-l)}.k-strk .dys i.now{background:transparent;border:2.5px solid var(--k-grn-d)}
-.k-strk .cta{grid-column:1/-1;border:0;border-radius:16px;background:var(--k-brand);color:var(--k-brand-ink);font:inherit;font-weight:800;font-size:1rem;min-height:48px;box-shadow:0 4px 0 var(--k-brand-d)}
+.k-strk .cta{grid-column:1/-1;display:flex;align-items:center;justify-content:center;border:0;border-radius:16px;background:var(--k-brand);color:var(--k-brand-ink);font:inherit;font-weight:800;font-size:1rem;min-height:48px;box-shadow:0 4px 0 var(--k-brand-d)}
 .k-strk .cta:active{transform:translateY(2px);box-shadow:0 2px 0 var(--k-brand-d)}
 .k-car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-16px;padding:2px 16px 6px;scrollbar-width:none}
 .k-car::-webkit-scrollbar{display:none}
