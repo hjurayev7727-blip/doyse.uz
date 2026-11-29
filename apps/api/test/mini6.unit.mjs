@@ -6,6 +6,8 @@ import { Store } from '../src/store.mjs';
 import { sha } from '../src/util.mjs';
 import { PLAN_DEF, premiumOf } from '../src/premium.mjs';
 import { PUBLIC_M6, TQ, JK, tierOf, topicPool, shortName, ansOk, sudRemind } from '../src/mini6.mjs';
+import { CH_DAY } from '../src/center.mjs';
+import { dayTK } from '../src/util.mjs';
 import { PUBLIC_V33 } from '../src/v33.mjs';
 import { SQ } from '../src/sinov_data.mjs';
 import { cokOf } from '../src/hamyon.mjs';
@@ -548,7 +550,10 @@ const Sr = new Store(db, env, { waitUntil: p => p });
 ok((await sudRemind(Sr, open - 2 * 3600e3)) === 0, "eslatma: 2 soat oldin — yo'q");
 const nR = await sudRemind(Sr, open - 3600e3);
 await new Promise(r => setTimeout(r, 400));
+// 29.11 (DOY-0038): chempionat kuni cron e'lonlari ataylab o'chiq — o'sha kuni eslatma 0 ta bo'lishi to'g'ri
+const chKun = dayTK(open) === CH_DAY;
 ok(
+  chKun ? nR === 0 && sent.length === 0 :
   nR === 2 &&
     sent.length === 2 &&
     sent.every(x => /Sud zali/.test(x.p.text) && x.p.reply_markup.inline_keyboard[0][0].web_app),
