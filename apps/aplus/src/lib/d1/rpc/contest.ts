@@ -432,7 +432,7 @@ const weeklyCandidates = async (sql: Sql, week: unknown, limit: unknown) => (awa
   `SELECT p.id user_id, p.telegram_id, p.full_name FROM profiles p
    WHERE p.telegram_id IS NOT NULL AND p.bot_enabled = 1 AND p.blocked_at IS NULL
      AND NOT EXISTS (SELECT 1 FROM weekly_reports w WHERE w.user_id = p.id AND w.week_start = ?1)
-     AND (SELECT count(*) FROM attempt_answers aa JOIN attempts a ON a.id = aa.attempt_id WHERE a.user_id = p.id AND aa.answered_at >= ?2) >= 20
+     AND p.id IN (SELECT a.user_id FROM attempt_answers aa JOIN attempts a ON a.id = aa.attempt_id WHERE aa.answered_at >= ?2 GROUP BY a.user_id HAVING count(*) >= 20)
    LIMIT ?3`,
   [String(week).slice(0, 10), tashMidnight(String(week).slice(0, 10)), Math.max(1, limit == null ? 50 : Math.min(Number(limit), 50))],
 )).map((r) => ({ user_id: r.user_id, telegram_id: num(r.telegram_id), full_name: r.full_name }));

@@ -732,12 +732,13 @@ export const PUBLIC_M6 = {
     const [top, mine] = await Promise.all([
       S.db
         .prepare(
-          'SELECT substr(k, ?2) pk, CAST(v AS INTEGER) r FROM kv WHERE substr(k, 1, ?1) = ?3 ORDER BY r DESC LIMIT 20',
+          // 29.11: k oralig'i — kv indeksidan o'qiydi (substr butun kv ni skanerlardi)
+          'SELECT substr(k, ?1) pk, CAST(v AS INTEGER) r FROM kv WHERE k >= ?2 AND k < ?3 ORDER BY r DESC LIMIT 20',
         )
-        .bind(pre.length, pre.length + 1, pre)
+        .bind(pre.length + 1, pre, pre.slice(0, -1) + '`')
         .all(),
       S.db
-        .prepare("SELECT k, CAST(v AS INTEGER) r FROM kv WHERE k LIKE ?1 ESCAPE '!' AND substr(k, -?2) = ?3")
+        .prepare("SELECT k, CAST(v AS INTEGER) r FROM kv WHERE k >= 'elof_' AND k < 'elof`' AND k LIKE ?1 ESCAPE '!' AND substr(k, -?2) = ?3")
         .bind(like + '%', String(w.pk).length + 1, '_' + w.pk)
         .all(),
     ]);

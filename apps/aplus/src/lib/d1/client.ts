@@ -252,13 +252,16 @@ class Query<T = unknown> implements PromiseLike<Res<T>> {
       const r = this.rel(parent, e);
       const ca = `i${depth}_${e.as}`;
       const sub = `${path}${e.as}.`;
-      const conds = [
-        ...r.pc.map((c, i) => `${ca}.${qi(r.cc[i])} = ${pa}.${qi(c)}`),
+      const rest = [
         ...this.embedFilters(sub).map((f) => this.cond(e.rel, ca, { ...f, col: f.col.slice(sub.length) }, p)),
         ...this.innerSql(e.rel, ca, e.children, p, sub, depth + 1),
         ...this.pol(e.rel, "SELECT", "using", ca, p),
       ];
-      out.push(`EXISTS (SELECT 1 FROM ${qi(e.rel)} ${ca} WHERE ${conds.join(" AND ")})`);
+      // 29.11: bitta ustunli bog'lanish IN bilan — EXISTS ota jadvalni to'liq skanerlardi (attempt_answers: 170 ming qator → 1)
+      if (r.pc.length === 1)
+        out.push(`${pa}.${qi(r.pc[0])} IN (SELECT ${ca}.${qi(r.cc[0])} FROM ${qi(e.rel)} ${ca}${rest.length ? ` WHERE ${rest.join(" AND ")}` : ""})`);
+      else
+        out.push(`EXISTS (SELECT 1 FROM ${qi(e.rel)} ${ca} WHERE ${[...r.pc.map((c, i) => `${ca}.${qi(r.cc[i])} = ${pa}.${qi(c)}`), ...rest].join(" AND ")})`);
     }
     return out;
   }
@@ -314,7 +317,9 @@ class Query<T = unknown> implements PromiseLike<Res<T>> {
     } else w = this.whereSql(wp, sel);
     let count: number | null = null;
     if (this.selOpts.count) {
-      const r = await this.sql.all(`SELECT count(*) AS n FROM ${qi(this.table)} t${w}`, wp);
+      // 29.11: filtrsiz «estimated» — max(rowid) 1 qator o'qiydi (count(*) butun jadvalni: attempt_answers 85 ming)
+      const est = this.selOpts.count === "estimated" && !w;
+      const r = await this.sql.all(`SELECT ${est ? "coalesce(max(rowid), 0)" : "count(*)"} AS n FROM ${qi(this.table)} t${w}`, wp);
       count = Number(r[0]?.n ?? 0);
       if (this.selOpts.head) return { data: null, error: null, count, status: 200, statusText: "OK" };
     }
