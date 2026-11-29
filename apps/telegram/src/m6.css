@@ -1236,7 +1236,7 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .y8 .y8bar textarea.in{flex:1;resize:none}
 #m6 .y8 .y8bar .btn{width:auto;margin:0;padding:0 16px;min-height:46px}
 /* 29.11: rasm bo'lmasa yoki ochilmasa avatar o'rnida maskot */
-#m6 .v15p .av2{background-image:url(img/dz-salom.webp);background-size:82%;background-position:center;background-repeat:no-repeat}
+#m6 .v15p .av2{background-image:url(img/mk-salom.webp);background-size:cover;background-position:50% 18%;background-repeat:no-repeat}
 /* 29.11 (egasi 16-poll): Mashq tablari, oq test kartasi, ramka namunasi, bitta sovrin kartasi, o'yinli chat, coin hamyoni */
 #m6 .k-mtabs{display:flex;gap:4px;border-bottom:1.5px solid var(--k-line);flex:none}
 #m6 .k-mtabs button{flex:1;min-height:44px;text-align:center;font-weight:800;color:var(--k-mute);border-bottom:3px solid transparent}

@@ -17,7 +17,7 @@ npm test -w @doyse/telegram
 | `build.mjs` | `src/` + `apps/web/site` dagi umumiy fayllar + tokenlar → `dist/` |
 | `docs/*.png` | 14.11 dagi eski (v33) skrinshotlar 16.11 da `EKOTIZIM/ARXIV/dizayn-2026-11-16/telegram-docs/` ga ko'chirildi; yangisini `docs/shot-prep.sh` bilan olish mumkin |
 
-**Umumiy fayllar nusxalanmaydi.** `score.js`, `data.js`, `doyse.js`, `lang.js`, `doysecha.js`, shriftlar va h.k. build vaqtida `apps/web/site` dan olinadi (ro'yxat `index.html` dagi havolalardan avtomatik). Ular sayt bilan umumiy — manba bitta. **25.11 tozalash:** Mini App faqat m6; eski interfeys qatlamlari (`x.js`, `xt.js`, `v33.js`, `v30.js`, `center.js`, `modes.js`, `dhn.js`, `games.js`, `g31.js`, `oyin3core.js`, `glass.*`, `x.css`, `v33.css`, `arena.css`) Mini App'ga yuklanmaydi (saytda qoladi).
+**Umumiy fayllar nusxalanmaydi.** `score.js`, `data.js`, `doyse.js`, `lang.js`, shriftlar va h.k. build vaqtida `apps/web/site` dan olinadi (ro'yxat `index.html` dagi havolalardan avtomatik). Ular sayt bilan umumiy — manba bitta. **25.11 tozalash:** Mini App faqat m6; eski interfeys qatlamlari (`x.js`, `xt.js`, `v33.js`, `v30.js`, `center.js`, `modes.js`, `dhn.js`, `games.js`, `g31.js`, `oyin3core.js`, `glass.*`, `x.css`, `v33.css`, `arena.css`) Mini App'ga yuklanmaydi (saytda qoladi).
 
 **Ranglar.** `tokens.css` dan faqat 1-bo'lim (tokenlar) olinadi — qolgan bo'limlar sayt klasslariga (`.pill`, `.ghost`…) yozilgan va Mini App klasslari bilan to'qnashadi. Ilova faqat yorug' (`html.dk` olib tashlanadi), Telegram sarlavha/fon/pastki panel rangi — `--c-bg`. m6 ranglari faqat `m6.css` tokenlarida.
 

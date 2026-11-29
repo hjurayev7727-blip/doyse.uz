@@ -69,7 +69,7 @@ for (const [a, b] of PAIRS) {
   assert.ok(asked === 1 && bg, 'fonda yangilash boshlanmadi');
 }
 // 5. Mini App v6 (16.11): m6.js/m6.css ulangan; m6.css da qattiq rang faqat birinchi :root token blokida; asosiy juftlar AA
-assert.ok(refs.includes('m6.js') && refs.includes('m6.css') && refs.includes('doysecha.js'), 'index.html m6.js/m6.css/doysecha.js ga havola bermaydi');
+assert.ok(refs.includes('m6.js') && refs.includes('m6.css') && !refs.includes('doysecha.js'), 'index.html m6.js/m6.css ga havola beradi; eski papka-maskot (doysecha.js) yuklanmaydi (29.11)');
 const m6css = fs.readFileSync(path.join(DIST, 'm6.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
 const m6i = m6css.indexOf(':root{'), m6e = m6css.indexOf('}', m6i);
 assert.ok(m6i >= 0 && m6css.slice(0, m6i).match(COL) === null, 'm6.css: token bloki birinchi bo‘lishi kerak');
