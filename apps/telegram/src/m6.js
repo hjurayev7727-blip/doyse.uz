@@ -545,7 +545,7 @@ function vDars(){const g=S.grp,H=S.H||{},gr=E((me().sgr||me().gr||(g&&g.gid)||''
  if(S.live)h+=today({dk:1,live:1,at:'data-a="joinlive"',k:'JONLI · SEMINAR BOSHLANDI',t:gr?gr+'-guruh':'Seminar',s:'Xona kodi '+E(S.live)+(g&&g.teacher?' · Ustoz '+E(g.teacher):''),img:'img/mk-oylaydi.webp',btn:'Darsga kirish'});
  else if(H.lv&&H.lv.code)h+=today({dk:1,live:1,at:'data-a="lvj" data-c="'+E(H.lv.code)+'"',k:'JONLI O‘YIN',t:E(H.lv.title||'Jonli o‘yin'),s:'Ustozingiz jonli o‘yin ochdi',img:'img/mk-oylaydi.webp',btn:'Qo‘shilish'});
  else h+=today({dk:1,at:'data-a="qr"',k:g?'SEMINAR · '+E(g.gid)+'-GURUH':'SEMINARGA KIRISH',t:g&&g.next?E(g.next):g?'Keyingi seminar':'QR yoki kod',s:g?(g.teacher?'Ustoz '+E(g.teacher)+' · ':'')+'boshlanganda «JONLI» chiqadi':'Ustoz darsni boshlaganda ekranda QR va kod chiqadi',img:'img/mk-oylaydi.webp',btn:ic('cam')+' Skanerlash'});
- h+='<form class="n-kod" id="k-kodF" novalidate><label for="k-kodIn">Boshqa dars kodi</label><input id="k-kodIn" maxlength="6" placeholder="0000" autocomplete="off" autocapitalize="characters" spellcheck="false"><button type="submit" class="go2" aria-label="Kirish">→</button><span class="err" id="k-kodE" hidden></span></form>';
+ h+='<form class="n-kod" id="k-kodF" novalidate><label for="k-kodIn">Boshqa dars kodi</label><input id="k-kodIn" maxlength="6" placeholder="000000" autocomplete="off" autocapitalize="characters" spellcheck="false"><button type="submit" class="go2" aria-label="Kirish">→</button><span class="err" id="k-kodE" hidden></span></form>';
  const ai=(q,t,sm)=>'<button type="button" class="n-cell" data-a="y8ustoz" data-q="'+q+'"><span class="tx"><b>'+t+'</b><small>'+sm+'</small></span><span class="chev">›</span></button>';
  h+='<div class="n-aib dk"><div class="n-aih"><span class="ava"><img src="img/mk-oylaydi.webp" alt=""></span><span><b>AI yordamchi <span class="star">'+ic('spark')+'</span></b><small>'+E(fanName())+'</small></span></div><div class="n-aigrp">'+
   ai('Bugungi seminar mavzusini 5 daqiqada tushuntir','Mavzuni tushuntir','5 daqiqada asosiy tushunchalar')+ai('Esse uchun reja tuz','Essega reja','Kirish · asosiy qism · xulosa')+
@@ -870,6 +870,8 @@ function sxLazy(){const once=(k,f)=>{if(LZ[k])return;LZ[k]=1;f().then(e=>{if(e)N
 const sxWait=k=>NE[k]?netE(k):skel(2);
 /* 25.11 (sert-kreativ): «Milliy sertifikat» ekranlari «Yuridik fanlar» komponentlarida — hero yo‘li, rasmli kartalar, qonunlar xaritasi (rasmlar mavjud: muqova/, r17/, img/) */
 const SXC={1:'dhn',2:'kh',3:'fh'};   // bo‘lim muqovasi — saytdagi fan muqovalari
+// 29.11: haftalik rejada qonunning tanish nomi («O'zbekiston Respublikasining Konstitutsiyasi» → «Konstitutsiyasi»)
+const qShort=n=>String(n||'').replace(/[«»"]/g,'').replace(/^O[‘'ʻ’`]?zbekiston Respublikasi(ning)?\s*/i,'').trim().split(' ')[0];
 const sxQ=()=>{const H=SX.home;return H&&!H.err?(H.qonunlar||[]):[]};
 const sxP=q=>+q.best||0,sxSt=p=>p>=90?3:p>=75?2:p>=60?1:0;
 const sxCur=L=>Math.max(0,L.findIndex(q=>sxN(q)>=5&&sxP(q)<60));
@@ -883,7 +885,7 @@ function sxBosh(){return sxBosh0()+(W.m6yHome?'<div class="h2">Davom etish</div>
 // 28.11 (egasi 24-poll): imtihon kalendari — eng zaif qonunlardan 7 kunlik reja; kun o'tsa reja natijaga qarab o'zi qayta tuziladi
 function sxKal(L,left){const D2=['Ya','Du','Se','Ch','Pa','Ju','Sh'],weak=L.filter(q=>sxN(q)>=5).sort((a,b)=>sxP(a)-sxP(b));if(!weak.length)return '';
  let w=0;const days=[0,1,2,3,4,5,6].map(i=>{const d=new Date(Date.now()+i*864e5),rest=d.getDay()===0,q=rest?null:weak[w++%weak.length];
-  return '<button type="button" class="'+(i===0?'td':'')+'" '+(q?'data-a="sxq" data-q="'+E(q.id)+'"':'disabled')+'><small>'+D2[d.getDay()]+' '+d.getDate()+'</small><b>'+(q?q.n:'—')+'</b><span>'+(q?E(String(q.nom).split(' ')[0]):'Dam')+'</span></button>'});
+  return '<button type="button" class="'+(i===0?'td':'')+'" '+(q?'data-a="sxq" data-q="'+E(q.id)+'"':'disabled')+'><small>'+D2[d.getDay()]+' '+d.getDate()+'</small><b>'+(q?q.n:'—')+'</b><span>'+(q?E(qShort(q.nom)):'Dam')+'</span></button>'});
  return '<div class="h2">Haftalik reja'+(left?' <small>imtihongacha '+left+' kun</small>':'')+'</div><div class="k-kal">'+days.join('')+'</div>'}
 function sxBosh0(){const P=SX.ap,ok=P&&!P.err,pl=ok&&P.plan,st=pl?(pl.steps||[]):[],nx=st.find(x=>!x.done),dn=st.filter(x=>x.done).length,L=sxQ(),c=L[sxCur(L)];
  const hr=new Date().getHours(),tz=hr>=5&&hr<11?'Xayrli tong':hr<17?'Xayrli kun':hr<21?'Xayrli kech':'Xayrli tun';
