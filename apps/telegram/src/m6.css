@@ -998,9 +998,9 @@ html.m6dk #m6 .av{color:var(--k-black)!important}
 .lk-fr_jonli{outline:3px solid var(--k-fr-dia2);outline-offset:2px;animation:lkj 2.4s linear infinite}
 @keyframes lkj{0%{outline-color:var(--k-fr-dia2)}33%{outline-color:var(--k-fr-dia)}66%{outline-color:var(--k-brand)}100%{outline-color:var(--k-fr-dia2)}}
 .lk-fr_seriya{outline:3px solid var(--k-fr-fire);outline-offset:2px;box-shadow:0 0 10px var(--k-fr-fire)}
-[class*="lk-dk_"]{position:relative;overflow:visible!important}
-[class*="lk-dk_"]::after{position:absolute;top:-12px;right:-8px;font-size:1.0625rem;line-height:1;filter:drop-shadow(0 1px 1px var(--k-sh))}
-.lk-dk_kozoynak::after{content:"👓";content:"👓"/""}.lk-dk_bolga::after{content:"🔨";content:"🔨"/""}.lk-dk_mantiya::after{content:"🎓";content:"🎓"/""}.lk-dk_toj::after{content:"👑";content:"👑"/""}
+
+
+
 .lkn.lk-nc_qizil{color:var(--k-nc-red)}.lkn.lk-nc_kok{color:var(--k-nc-blue)}.lkn.lk-nc_tilla{color:var(--k-nc-gold)}
 .lkn.lk-nc_kamalak{background:linear-gradient(90deg,var(--k-nc-red),var(--k-brand),var(--k-g2b),var(--k-nc-blue),var(--k-g7b));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:lkk 4s linear infinite}
 @keyframes lkk{to{background-position:200% 0}}
@@ -1024,7 +1024,7 @@ html.th_oltin{--k-bg:var(--k-th-oltin)}html.th_konst{--k-bg:var(--k-th-konst)}
 #m6 .n-stk button{flex:none;min-height:40px;padding:0 14px;border-radius:12px;background:var(--k-chip);color:var(--k-ink);font-weight:800}
 #m6 .n-stk button[aria-pressed="true"]{background:var(--k-brand);color:var(--k-black);box-shadow:0 3px 0 var(--k-brand-d)}
 .n-sell{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--k-line)}.n-sell b{flex:1;min-width:0}#m6 .n-sell input{width:90px;height:40px;border-radius:10px;border:0;background:var(--k-chip);color:var(--k-ink);text-align:center;font-weight:800}
-.av2[class*="lk-dk_"]::after{font-size:1.875rem;top:-16px;right:-6px}
+.av2
 /* ===== 28.11 Apple HIG (egasi 10-poll, docs/HIG-2811.md): bosish maydoni 44 px, kontrast 4.5:1 ===== */
 #m6 :is(.n-chips button,.n-stk button,.y11s,.btn.sm2,.n-bell,.n-coin,.n-plus){min-height:44px}
 #m6 .n-bell{width:44px;height:44px}#m6 .n-coin,#m6 .n-plus{height:44px}#m6 .n-plus{width:40px}
@@ -1316,3 +1316,6 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 .au.big .tx b{font-size:1.625rem}
 .au.dy{border-color:var(--k-brand)}
 .au .au-n{font-size:.75rem;text-align:center;padding:4px}
+
+/* 29.11: yangi maskot bo'yi baland — doira ichida yuzi ko'rinsin, chetdan chiqmasin */
+#m6 .shpv{overflow:hidden}#m6 .shpv img,.shtry>.shpv img{object-position:50% 18%}
