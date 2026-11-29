@@ -1243,9 +1243,9 @@ const CH_T55 = Date.parse('2026-11-29T15:55:00Z'),
   CH_KANAL = '-1003824613070', // @huquq_juraev (v33 CHN) — username emas, raqamli id
   CH_L = s => 'https://t.me/doyse_uz_bot?startapp=hub_ch' + s;
 export const CH_TIME =
-  '⏰ <b>Diqqat: chempionat vaqti o‘zgardi!</b>\n\nBugungi yakshanba chempionati <b>20:00 da emas, 21:00 da</b> boshlanadi — Doyse platformasida.\n\nUch yo‘nalish: ⚖️ Jinoyat huquqi, 🏛 Davlat va huquq nazariyasi hamda 🎓 Huquq milliy sertifikati.\n\nKirish tugmalari <b>20:55 da</b> shu yerda e’lon qilinadi — kuzatib boring!\n\n📢 @huquq_jurayev · 🤖 @doyse_uz_bot';
+  '⏰ <b>Diqqat: chempionat vaqti o‘zgardi!</b>\n\nBugungi yakshanba chempionati <b>20:00 da emas, 21:00 da</b> boshlanadi — Doyse platformasida.\n\nUch yo‘nalish: ⚖️ Jinoyat huquqi, 🏛 Davlat va huquq nazariyasi hamda 🎓 Huquq milliy sertifikati.\n\nKirish tugmalari <b>20:55 da</b> shu yerda e’lon qilinadi — kuzatib boring!\n\n📢 @huquq_juraev · 🤖 @doyse_uz_bot';
 export const CH_ANN =
-  '🏆 <b>YAKSHANBA CHEMPIONATI — 5 DAQIQADAN KEYIN!</b>\n\nBugun soat <b>21:00</b> da Doyse platformasida uch yo‘nalishda bilim bellashuvi boshlanadi:\n\n⚖️ <b>Jinoyat huquqi</b> — 30 savol · 30 daqiqa\n🏛 <b>Davlat va huquq nazariyasi</b> — 30 savol · 30 daqiqa\n🎓 <b>Huquq milliy sertifikati</b> — 45 talik rasmiy format · 90 daqiqa\n\n✅ Savollar yangi — chempionat uchun maxsus tuzilgan\n🥇 Har yo‘nalishda TOP-3 g‘olibga coin\n⏱ Har kim bir marta ishlaydi, tezlik ham hisobga olinadi\n\n👇 <b>Yo‘nalishingizni tanlang va 21:00 da birinchilardan bo‘lib boshlang!</b>\n\n📢 @huquq_jurayev · 🤖 @doyse_uz_bot';
+  '🏆 <b>YAKSHANBA CHEMPIONATI — 5 DAQIQADAN KEYIN!</b>\n\nBugun soat <b>21:00</b> da Doyse platformasida uch yo‘nalishda bilim bellashuvi boshlanadi:\n\n⚖️ <b>Jinoyat huquqi</b> — 30 savol · 30 daqiqa\n🏛 <b>Davlat va huquq nazariyasi</b> — 30 savol · 30 daqiqa\n🎓 <b>Huquq milliy sertifikati</b> — 45 talik rasmiy format · 90 daqiqa\n\n✅ Savollar yangi — chempionat uchun maxsus tuzilgan\n🥇 Har yo‘nalishda TOP-3 g‘olibga coin\n⏱ Har kim bir marta ishlaydi, tezlik ham hisobga olinadi\n\n👇 <b>Yo‘nalishingizni tanlang va 21:00 da birinchilardan bo‘lib boshlang!</b>\n\n📢 @huquq_juraev · 🤖 @doyse_uz_bot';
 export const CH_KB = {
   inline_keyboard: [
     [{ text: '⚖️ Jinoyat huquqi — boshlash', url: CH_L('jh') }],
