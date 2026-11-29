@@ -7,7 +7,7 @@ const ERR={pro:'Bugungi bepul sinov ishlatilgan. Premium bilan kuniga 10 ta.',li
 const bad=r=>{if(r&&r.ok)return false;const e=r&&(r.e||r.err);if((e==='pro'||e==='limit')&&W.m6more)W.m6more('ai','',null);else if(e==='pro')paySheet(ERR.pro);else toast(ERR[e]||errT(r));return true};   // 28.11: AI limiti — coin bilan davom
 const q$=s=>K.R().querySelector(s);
 const open=(title,h)=>over(title,'<div class="y8">'+h+'</div>','y8');
-const set=h=>{const e=q$('#k-y8 .y8');if(!e)return;e.innerHTML=h;const t=q$('#k-y8 .top b');if(t&&e.querySelector('.k-shseg'))t.textContent='Doyse Shop'};
+const set=h=>{const e=q$('#k-y8 .y8');if(!e)return;e.innerHTML=h;const t=q$('#k-y8 .top b');if(t&&h.includes('k-shseg'))t.textContent='Doyse Shop'};
 const btn=(a,t,cls,data)=>'<button type="button" class="btn '+(cls||'yl')+'" data-a="'+a+'"'+(data||'')+'>'+t+'</button>';
 const card=h=>'<div class="cd">'+h+'</div>';
 const note=t=>'<span class="sm">'+t+'</span>';
