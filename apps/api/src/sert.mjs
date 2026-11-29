@@ -88,7 +88,7 @@ async function qonunOf(S, id) {
 export const CHS = {
   k: 'chemp2911',
   open: Date.parse('2026-11-29T16:00:00Z'),
-  close: Date.parse('2026-11-29T17:30:00Z'),
+  close: Date.parse('2026-11-29T18:00:00Z'), // 23:00 — havola 21:20 gacha ishlamagani uchun uzaytirildi
 };
 async function chempStart(S, b) {
   const who = await webWho(S, b),
