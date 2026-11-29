@@ -1446,3 +1446,6 @@ html.m6dk #m6 .n-apps .n-ico{background:var(--k-chip)}
 #m6 .v15p .av2:not(:has(img)){background-image:url(img/mk-salom.webp),radial-gradient(circle at 50% 45%,var(--k-pu-l),var(--k-bl-l));background-size:78%,cover;background-position:50% 30%,center;background-repeat:no-repeat}
 #m6 .v15p .nm{font-size:1.625rem}
 #m6 .v15pa>*{background:var(--k-card)}
+#m6 .k-chf.k-mtabs{gap:0;padding:4px;background:var(--k-card);border-radius:999px}
+#m6 .k-chf.k-mtabs button{background:none;box-shadow:none;border:0}
+#m6 .k-chf.k-mtabs button[aria-pressed="true"]{background:var(--k-brand);color:var(--k-brand-ink)}
