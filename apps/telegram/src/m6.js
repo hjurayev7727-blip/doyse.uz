@@ -631,7 +631,7 @@ const THM={auto:'Avto (Telegram)',light:'Yorug‘',dark:'Qora'};
 function vProfil(){const H=S.H;if(!H)return skel(4);const eb=NE.home?netE('home',NE.home):'';
  const rk=H.rank||{},lgI=Math.max(0,LG.findIndex(x=>x[0]===rk.k)),fr=H.fr==='fr_oltin',hb=S.hub&&S.hub.profile_no,T=topics().filter(t=>t.p>0),best=T.slice().sort((a,b)=>b.p-a.p)[0],worst=T.slice().sort((a,b)=>a.p-b.p)[0];
  const xp=+H.xp||0,nx=rk.next&&rk.next.at,pc=nx?Math.min(100,Math.round(xp/nx*100)):100,stt=H.stats||{};
-  const hk=+((H.streak&&H.streak.streak)||0);
+  
  // 28.11 (egasi 10-poll): Profil namunadek — qora guvohnoma (story'ga) + Faollik xaritasi
  const PT=S.ptab||'yutuq',pl=S.near&&S.near.place,tab=(k,t)=>'<button type="button" data-a="ptab" data-p="'+k+'" aria-pressed="'+(PT===k)+'">'+t+'</button>';
  let h=eb+pHead()+'<div class="k-p3"><div><b>'+fmt(stt.total||0)+'</b><span>javob</span></div><div><b>'+(pl?'#'+E(pl):'—')+'</b><span>ligada</span></div></div>'+'<button type="button" class="n-pass'+(H.gb?' '+E(H.gb):'')+'" data-a="pshare"><span class="k">Doyse · TALABA GUVOHNOMASI'+(vip()?' · VIP':pro()?' · PREMIUM':'')+'</span><span class="num">'+E(rk.name||LG[lgI][2])+' liga</span>'+(nx?'<span class="pb" aria-hidden="true"><i style="width:'+pc+'%"></i></span>':'')+'<span class="r"><span>'+(hb?'ID <span data-nl>'+E(hb)+'</span>':'')+'</span><span class="y">Story’ga ↗</span></span></button>';

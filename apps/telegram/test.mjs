@@ -51,7 +51,7 @@ for (const [a, b] of PAIRS) {
   const store = new Map(); let handler;
   const ctx = vm.createContext({ URL, Request, Response, Promise, setTimeout, location: { origin: 'https://mini.doyse.uz' },
     self: { addEventListener: (n, f) => { if (n === 'fetch') handler = f; } },
-    caches: { match: async k => store.get(k.url), keys: async () => [], open: async () => ({ put() {}, keys: async () => [] }) },
+    caches: { match: async k => store.get(k.url)?.clone(), keys: async () => [], open: async () => ({ put() {}, keys: async () => [] }) },
     fetch: () => Promise.reject(new TypeError('Failed to fetch')) });
   vm.runInContext(fs.readFileSync(path.join(DIST, 'sw.js'), 'utf8'), ctx);
   const go = (url, mode) => new Promise(res => handler({ request: { url, method: 'GET', mode }, respondWith: res }));
@@ -60,6 +60,13 @@ for (const [a, b] of PAIRS) {
   store.set('https://mini.doyse.uz/', new Response('bosh'));
   assert.equal(await (await go('https://mini.doyse.uz/yoq', 'navigate')).text(), 'bosh', 'keshdagi bosh sahifa qaytmadi');
   await assert.rejects(go('https://mini.doyse.uz/x.js', 'no-cors'), /Failed to fetch/);
+  // 29.11: mini.doyse.uz da keshdagi sahifa darhol qaytadi (tarmoq javob bermasa ham kutilmaydi), yangisi fonda olinadi
+  ctx.location.hostname = 'mini.doyse.uz';
+  let asked = 0, bg;
+  ctx.fetch = () => { asked++; return new Promise(() => {}); };
+  const hit = await new Promise(res => handler({ request: { url: 'https://mini.doyse.uz/', method: 'GET', mode: 'navigate' }, respondWith: res, waitUntil: p => { bg = p; } }));
+  assert.equal(await hit.text(), 'bosh');
+  assert.ok(asked === 1 && bg, 'fonda yangilash boshlanmadi');
 }
 // 5. Mini App v6 (16.11): m6.js/m6.css ulangan; m6.css da qattiq rang faqat birinchi :root token blokida; asosiy juftlar AA
 assert.ok(refs.includes('m6.js') && refs.includes('m6.css') && refs.includes('doysecha.js'), 'index.html m6.js/m6.css/doysecha.js ga havola bermaydi');

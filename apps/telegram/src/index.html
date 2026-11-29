@@ -7,6 +7,8 @@
 <script>/* Mini App = m6 (m6.js). 25.11 tozalash: eski interfeys («eski» havola zaxirasi, v33 qatlamlari) olib tashlandi — docs/ESKI-YOPISH.md. */
 window.M6=true;try{localStorage.removeItem("m6_old")}catch(e){}</script>
 <link rel="manifest" href="manifest.json">
+<!-- 29.11 tezlik: telegram-web-app.js skriptlar bilan parallel tortiladi (loadTgJs dagi manzil bilan bir xil bo'lishi shart) -->
+<link rel="preload" as="script" href="https://telegram.org/js/telegram-web-app.js?59">
 <!-- v6 X: shriftlar o‘zimizda (site/fonts, woff2, lotin + kirill) — Google Fonts so‘rovi yo‘q -->
 <link rel="preload" href="fonts/bricolage-latin.woff2?v=1" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/golos-latin.woff2?v=1" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/nunito-latin.woff2?v=1" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#FFFFFF">
@@ -94,10 +96,8 @@ h1,h2{letter-spacing:.5px}
 @keyframes fly{to{transform:translateY(-70px);opacity:0}}
 /* result */
 #res{padding:40px 22px;text-align:center}
-#res .stars3{font-size:44px;letter-spacing:8px;margin:18px 0}
 /* nav */
 #nav{position:fixed;bottom:0;left:0;right:0;z-index:30;display:flex;justify-content:center}
-#navIn{display:flex;gap:4px;width:100%;max-width:520px;background:color-mix(in srgb,var(--c-text) 46%,transparent);border-top:1px solid var(--line);backdrop-filter:blur(16px);padding:8px 6px calc(8px + env(safe-area-inset-bottom))}
 .badge{display:inline-block;min-width:18px;padding:1px 5px;border-radius:99px;background:var(--bad);color:var(--c-primary-ink);font-size:10px;font-weight:900;margin-left:3px}
 /* sections */
 .sec{padding:10px 18px}
@@ -171,7 +171,6 @@ body::before{background:radial-gradient(1080px 600px at 84% -12%,color-mix(in sr
 .opt.ok{background:linear-gradient(135deg,color-mix(in srgb,var(--c-ok) 24%,transparent),color-mix(in srgb,var(--c-ok) 8%,transparent))!important;box-shadow:0 10px 26px color-mix(in srgb,var(--c-ok) 24%,transparent)}
 .opt.ok::after{content:'✓';position:absolute;right:12px;top:50%;transform:translateY(-50%);width:27px;height:27px;line-height:27px;text-align:center;border-radius:50%;background:var(--ok);color:var(--c-brand-ink);font-weight:900;font-size:16px;box-shadow:0 0 14px color-mix(in srgb,var(--c-ok) 60%,transparent)}
 .opt.bad{background:linear-gradient(135deg,color-mix(in srgb,var(--c-danger) 22%,transparent),color-mix(in srgb,var(--c-danger) 7%,transparent))!important;box-shadow:0 10px 26px color-mix(in srgb,var(--c-danger) 20%,transparent)}
-#res .stars3{filter:drop-shadow(0 4px 14px color-mix(in srgb,var(--c-brand) 50%,transparent));animation:rise .5s}
 .doc{box-shadow:0 14px 36px color-mix(in srgb,var(--c-text) 20%,transparent)}
 .chip{background:linear-gradient(180deg,color-mix(in srgb,var(--c-text) 9%,transparent),color-mix(in srgb,var(--c-text) 5%,transparent))}
 button.pill{color:var(--txt);font-family:inherit}
@@ -206,7 +205,6 @@ h1,h2,h3{font-family:var(--hf);letter-spacing:.2px}
 #top{padding:12px 16px 6px;gap:6px}
 #top .logo{font-family:var(--hf);font-weight:800;font-size:17px;letter-spacing:2.5px;color:var(--txt)}
 .chip{background:var(--glass)!important;border:1px solid var(--line);border-radius:12px;font-family:var(--mf);font-weight:600;padding:6px 10px}
-#chMe{font-family:Inter;font-weight:600}
 /* kirish */
 #onb .big{font-family:var(--hf);font-weight:800;letter-spacing:6px;color:var(--txt);text-shadow:none}
 .pill{background:var(--glass);border-radius:12px}.pill.on{background:var(--gold);color:var(--c-brand-ink);box-shadow:0 3px 0 var(--c-brand-text)!important}/* mavzular yo'li */
@@ -222,7 +220,6 @@ h1,h2,h3{font-family:var(--hf);letter-spacing:.2px}
 .opt.bad{background:color-mix(in srgb,var(--c-danger) 11%,transparent)!important;border-color:var(--bad);box-shadow:0 3px 0 var(--c-surface-2)!important}
 #izoh,.izb{border-radius:18px}
 /* pastki menyu */
-#navIn{background:var(--c-surface-2);border-top:1px solid var(--line);backdrop-filter:none;-webkit-backdrop-filter:none}
 /* jonli seminar:Kahoot plitalari — rang/shakl joylashuvga bog'liq, variantlar har talabada aralash, harf yo'q */
 #lvQ .opts.kt .opt{color:var(--c-primary-ink);border:0!important;font-weight:700;padding-left:46px;min-height:62px}
 #lvQ .opts.kt .opt::before{position:absolute;left:15px;top:50%;transform:translateY(-50%);font-size:17px;opacity:.9}
@@ -251,8 +248,6 @@ h1,h2,h3{font-family:var(--hf);letter-spacing:.2px}
 /* v16 bosh sahifa (namuna A) */
 #center{display:flex;flex-direction:column;gap:12px}
 #center .card{margin:0;padding:14px}
-.hA{display:flex;justify-content:space-between;align-items:center;padding-top:6px}
-.hA .hi{font:800 24px var(--hf)}.hA .dim{font-size:12.5px}
 .ring{width:64px;height:64px;min-width:64px;border-radius:50%;display:grid;place-items:center}
 .ring b{width:50px;height:50px;border-radius:50%;background:var(--glass);display:grid;place-items:center;font:700 14px var(--mf)}
 .t2{font-weight:700;font-size:15.5px;line-height:1.3}
@@ -260,7 +255,7 @@ h1,h2,h3{font-family:var(--hf);letter-spacing:.2px}
 #center .btn.mt{margin-top:6px}/* v16 Mashq tabi */
 .evB{margin:6px 0 2px}
 #mashq #path{padding:0 0 20px}
-#chMe,#top .chip[title="Prestij"]{display:none!important}/* v16 yakka mashq:A–D chip (seminarda yo'q — u yerda plitalar), javob oynasi */
+#top .chip[title="Prestij"]{display:none!important}/* v16 yakka mashq:A–D chip (seminarda yo'q — u yerda plitalar), javob oynasi */
 .izb{border-top:3px solid var(--bad)!important;border-radius:18px!important}
 .izb.g{border-top-color:var(--ok)!important}
 .opt.bad.sel::after{content:'✕'!important;background:var(--bad)!important;color:var(--c-primary-ink)!important}
@@ -382,7 +377,6 @@ function vib(p){if(document.documentElement.classList.contains('lite'))return;tr
 /* ================= util ================= */
 const $=id=>document.getElementById(id);
 const VIEWS=['onb','home','mashq','play','res','mist','stat','jild','cls','doy'];
-const TABOF={home:'home',mashq:'mashq',mist:'mashq',cls:'cls',jild:'cls',stat:'stat',doy:'doy'};   // v30: markazda Doyse tabi   // v16: 4 ta tab — Xatolar Mashq ichida, Dalillar Seminar ichida
 function show(v){VIEWS.forEach(x=>{const e=$(x);if(e)e.classList.toggle('hide',x!==v)});   // 16.11: m6 da ba'zi eski ko'rinishlar (doy) yo'q — null bo'lsa o'tkazib yuboriladi
  }
 function go(v){if(ME&&window.m6Mount&&v!=='onb')return m6Mount(v);   // m6: hamma bo'lim m6 da; eski DOM faqat kirish (onb) uchun
@@ -590,7 +584,6 @@ async function evRefresh(){
 // v9: jamoa nomi o'zgargan bo'lsa yangisiga o'tish; o'chirilgan bo'lsa tanlash oynasi
 function syncCfg(){}   // m6 o'z ma'lumotini o'zi oladi (bank kerak emas)
 /* ================= yo'l (yakka mashq) ================= */
-let curM=null;
 function closeSheet(){const e=$('sheet');if(e)e.classList.remove('on','full')}   // eski #sheet olib tashlandi; m6 o'z oynasini yopadi
 let G=null,tick=null;
 function q(){return Q[G.ids[G.idx]]}
@@ -668,7 +661,6 @@ async function pollRun(){if(!RT.room)return;
  pollKick()}
 try{document.addEventListener('visibilitychange',()=>{if(!document.hidden&&RT.room){if(!RT.ws)rtConnect();pollKick(0)}})}catch(e){}
 /* ---- xona ---- */
-const EVB='<button class="btn ghost lg-b small evB" onclick="go(\'jild\')">🗂 Dalillar</button>';
 // Qo'shilish (idempotent): ism va jamoa tekshiriladi
 async function liveSync(){
  if(!CR||!ME)return;
@@ -768,10 +760,8 @@ function introNext(){if(introI<INTRO.length-1){introI++;introRender();vib(10)}el
 function introDone(){sv('intro6',1);$('introW').classList.add('hide');if(TG_REG===0&&ME&&typeof nextStep==='function')setTimeout(()=>{try{eval(nextStep()[3])}catch(e){}},300)}   // v21: darhol birinchi vazifa
 /* ================= v10: Premium (freemium) ================= */
 let PREM=Object.assign({on:1,free:1,until:0,stc:{}},ld('prem',{}));
-const PAIDP=(new URLSearchParams(location.search).get('paid')||'').replace(/[^A-Z0-9]/g,'').slice(0,12);
 // 11.10 (Premium birinchi o'rinda): premSheet — Premium sahifasi (v33.js yPrem: slayd → narx); premPlans — tariflar va to'lov (o'zgarmagan)
 function premSheet(){if(window.m6k)m6k.paySheet()}   // Premium oynasi — m6 (eski premPlans olib tashlandi)
-let PREM_K='m';   // tanlangan tarif: m — oylik, y — yillik
 const REC={due:x=>'🔁 '+x.n+' ta savol takrorga tayyor — «Xatolar» bo‘limini oching.',weak:x=>'📉 Qayta ishlang: '+mName(x.mid),finish:x=>'▶ Bosqichlarni yakunlang: '+mName(x.mid),attend:x=>'📅 Seminarlarda qatnashish: '+x.a+' / '+x.s,good:()=>'👏 Zo‘r! Shu tarzda davom eting.'};
 function mName(mid){const m=mById(mid);return m?Number(m.n)+'-mavzu. '+m.nom:mid}   // v15: o‘quv dasturi nomi
 /* ================= v10: Telegram Mini App ================= */

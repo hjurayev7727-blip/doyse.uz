@@ -73,6 +73,14 @@ self.addEventListener('fetch', e => {
         }
         return r;
       });
+      // 29.11 tezlik: Mini App sahifasi keshdan darhol ochiladi, yangisi fonda olinadi (keyingi ochilishda ko'rinadi)
+      if (nav && location.hostname === 'mini.doyse.uz') {
+        const hit = await caches.match(key);
+        if (hit) {
+          e.waitUntil(net.catch(() => {}));
+          return hit;
+        }
+      }
       try {
         return await withTimeout(net, nav ? 8000 : 3000); // 10.10 (poll #6): sekin tarmoqda eski sahifa yangi fayllar bilan aralashmasin
       } catch (err) {

@@ -12,6 +12,10 @@ routes = [
   { pattern = "mini.doyse.uz/api*", zone_name = "doyse.uz" },
 ]
 
+# 29.11 tezlik: bitta so'rov D1 ga ketma-ket 10+ murojaat qiladi — Worker bazaga (EEUR) yaqin ishlasin
+[placement]
+mode = "smart"
+
 [[d1_databases]]
 binding = "DB"
 database_name = "doyse"
