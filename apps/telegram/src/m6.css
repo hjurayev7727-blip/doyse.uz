@@ -1439,3 +1439,10 @@ html.m6dk #m6 .n-apps .n-ico{background:var(--k-chip)}
 .k-gc.mk .art{background:radial-gradient(circle at 50% 60%,var(--k-wh16),transparent 70%)}
 .k-gc.mk .art img{object-fit:contain;padding:14px 0 26px}
 .k-car{align-items:flex-start}
+/* 29.11 (namuna): Profil tepasi — sariq bannersiz, markazda katta avatar doirasi */
+#m6 .v15p{background:none;padding-top:8px}
+#m6 .v15p .cv{display:none}
+#m6 .v15p .av2{width:150px;height:150px;margin-top:0;border:0;background:radial-gradient(circle at 50% 45%,var(--k-pu-l),var(--k-bl-l));background-size:cover}
+#m6 .v15p .av2:not(:has(img)){background-image:url(img/mk-salom.webp),radial-gradient(circle at 50% 45%,var(--k-pu-l),var(--k-bl-l));background-size:78%,cover;background-position:50% 30%,center;background-repeat:no-repeat}
+#m6 .v15p .nm{font-size:1.625rem}
+#m6 .v15pa>*{background:var(--k-card)}
