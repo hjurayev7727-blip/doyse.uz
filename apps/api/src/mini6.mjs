@@ -738,7 +738,9 @@ export const PUBLIC_M6 = {
         .bind(pre.length + 1, pre, pre.slice(0, -1) + '`')
         .all(),
       S.db
-        .prepare("SELECT k, CAST(v AS INTEGER) r FROM kv WHERE k >= 'elof_' AND k < 'elof`' AND k LIKE ?1 ESCAPE '!' AND substr(k, -?2) = ?3")
+        .prepare(
+          "SELECT k, CAST(v AS INTEGER) r FROM kv WHERE k >= 'elof_' AND k < 'elof`' AND k LIKE ?1 ESCAPE '!' AND substr(k, -?2) = ?3",
+        )
         .bind(like + '%', String(w.pk).length + 1, '_' + w.pk)
         .all(),
     ]);
