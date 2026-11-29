@@ -69,7 +69,7 @@ for (const [a, b] of PAIRS) {
   assert.ok(asked === 1 && bg, 'fonda yangilash boshlanmadi');
 }
 // 5. Mini App v6 (16.11): m6.js/m6.css ulangan; m6.css da qattiq rang faqat birinchi :root token blokida; asosiy juftlar AA
-assert.ok(refs.includes('m6.js') && refs.includes('m6.css') && refs.includes('doysecha.js'), 'index.html m6.js/m6.css/doysecha.js ga havola bermaydi');
+assert.ok(refs.includes('m6.js') && refs.includes('m6.css') && !refs.includes('doysecha.js'), 'index.html m6.js/m6.css ga havola beradi; eski papka-maskot (doysecha.js) yuklanmaydi (29.11)');
 const m6css = fs.readFileSync(path.join(DIST, 'm6.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
 const m6i = m6css.indexOf(':root{'), m6e = m6css.indexOf('}', m6i);
 assert.ok(m6i >= 0 && m6css.slice(0, m6i).match(COL) === null, 'm6.css: token bloki birinchi bo‘lishi kerak');
@@ -192,7 +192,7 @@ for (const [a, b] of M6P) {
   assert.match(js, /if\(NE\.home\)return netE\('home',NE\.home\)/, 'v33.home yiqilsa Bosh da xato + Qayta urinish');
   assert.match(js, /const eb=NE\.home\?netE\('home',NE\.home\)/, 'Profilda ham');
   assert.match(js, /Keyingi musobaqa hali e’lon qilinmagan/, 'Sud zali: e’lon qilinmagan holat');
-  assert.match(js, /if\(SH\.length\)\{h\+='<div class="h2">Doyse Shop/, 'bo‘sh do‘kon yashirilsin');
+  assert.match(js, /if\(SH\.length\)\{h\+='<div class="h2">Garderob/, 'bo‘sh garderob yashirilsin');
   assert.match(js, /if\(!lv&&!bo\)return ''/, 'sinov natijasida bo‘sh karta yo‘q');
   assert.doesNotMatch(js, /#\/abituriyent/, 'A+ davom etish ilova ichida');
   assert.match(js, /shop:\[0,'y9shop'\]/, 'kanal «Do‘kon» tugmasi do‘konni ochadi');
@@ -218,7 +218,8 @@ assert.match(html, /window\.M6=true;/, 'M6 doim yoqiq');
   assert.equal(md('?hub=daily&sp=hub_daily', { ls: 'sert' }), 'sert', 'hub havolasi rejimni o‘zgartirmaydi');
   assert.equal(ctx.m6route('?sp=sert'), null, 'startapp=sert — bo‘lim havolasi emas');
   const js = fs.readFileSync(path.join(HERE, 'src/m6.js'), 'utf8');
-  assert.match(js, /\[sxBosh,\(\)=>sxMashq\(\)\+duelCard\(\)\+ligaCard\(\),vChat,sxDars,vProfil\]/, 'sertifikat rejimida menyu o‘sha 5 bo‘lim, Profil umumiy');
+  assert.match(js, /\[sxBosh,\(\)=>duelCard\(\)\+sxMashq\(\),vChat,sxDars,vProfil\]/, 'sertifikat rejimida menyu o‘sha 5 bo‘lim, Profil umumiy');
+  assert.doesNotMatch(js, /ligaCard|eloBlock|'bz\.(put|buy|off)'/, 'Duel/Liga takrorlari va Bozor UI olib tashlangan (29.11)');
   // telefon yo'naltirish (DOY-0022 2-qadam): #dyw=<token> → dy_web, URL tozalanadi; Profil'da «Kompyuter ko‘rinishi» faqat brauzerda
   {
     const src = html.match(/if\(!IN_TG\)\{const m=\/\(\?:\^#\|&\)dyw=[^\n]*/)[0];

@@ -80,7 +80,7 @@ async function build() {
   fs.writeFileSync(m6, fs.readFileSync(m6, 'utf8').replace('__UGV__', crypto.createHash('sha1').update(eng).digest('hex').slice(0, 8)));
   await minify();
   if (!missing.length) stamp();
-  if (missing.length) throw new Error('apps/web/site da yo\'q: ' + missing.join(', ') + ' (doysecha.js — avval @doyse/web build)');
+  if (missing.length) throw new Error('apps/web/site da yo\'q: ' + missing.join(', ') + ' (avval @doyse/web build)');
   console.log('dist:', fs.readdirSync(DIST).length, 'ta fayl/papka');
 }
 

@@ -35,7 +35,7 @@ const isKo = pk => String(pk || '').startsWith('ko_');
 export async function uidOf(S, w) {
   return String(w.tg || (await tgOf(S, w.pk)) || w.pk);
 }
-async function me(S, b) {
+export async function me(S, b) {
   const w = await whoAuth(S, b);
   if (!w || isKo(w.pk)) return null;
   const tg = w.tg || (await tgOf(S, w.pk));

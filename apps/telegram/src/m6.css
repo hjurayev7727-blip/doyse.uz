@@ -74,7 +74,6 @@ button.row{background:none;border:0;padding:10px 0;min-height:44px;color:inherit
 .chev{color:var(--k-mute);font-weight:800;font-size:1.125rem}
 .btn{display:block;width:100%;font-family:var(--f-d)!important;font-weight:800;font-size:1.0625rem;text-align:center!important;padding:12px;border-radius:15px;background:var(--k-brand)!important;color:var(--k-ink)!important;border-bottom:4px solid var(--k-brand-d)!important;min-height:48px}
 /* 24.11 (4-poll): asosiy tugma sariq; sariq kartalar ichida oq bo‘ladi */
-:is(.hero,.post.b,.pay .tmr) .btn:not(.wh){background:var(--k-card)!important;border-bottom-color:var(--k-edge)!important}
 .btn.yl{background:var(--k-brand)!important;color:var(--k-ink)!important;border-bottom-color:var(--k-brand-d)!important}
 .btn.wh{background:var(--k-card)!important;color:var(--k-ink)!important;border:1.5px solid var(--k-line)!important;border-bottom-width:4px!important}
 .btn.sm2{font-size:.9375rem;padding:9px;min-height:42px}
@@ -144,15 +143,6 @@ button.row{background:none;border:0;padding:10px 0;min-height:44px;color:inherit
 .redp{background:var(--k-live)!important;color:var(--k-white)!important;border-color:var(--k-live)!important}
 .gauge{position:relative;width:96px;height:56px;flex:none}
 .gauge svg{width:100%;height:100%}
-.post{position:relative;overflow:hidden;border-radius:var(--rad);padding:12px;color:var(--k-white);display:flex!important;flex-direction:column;gap:6px;text-align:left!important;min-height:178px;width:100%;border-bottom:4px solid var(--k-sh)}
-.post.b{background:var(--k-brand);color:var(--k-ink)}
-.post .vs{display:flex;align-items:center;justify-content:center;gap:6px;margin:4px 0}
-.post .vs i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:.9375rem;color:var(--k-ink);border:2.5px solid var(--k-white);background:var(--k-brand)}
-.post .vs i.w{background:var(--k-surf)}
-.post .vs em{font-style:normal;font-family:var(--f-d);font-weight:800;font-size:1.5rem}
-.post b.t{font-family:var(--f-d);font-weight:800;font-size:1.375rem;line-height:1}
-.post small{font-size:.8125rem;font-weight:800}
-.post .bolt{font-size:3.375rem;line-height:1;text-align:center}
 .shelfb{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 8px;padding:10px 8px 0;position:relative}
 .shelfb::after{content:"";grid-column:1/-1;height:10px;border-radius:4px;background:linear-gradient(var(--k-wood1),var(--k-wood2));box-shadow:0 4px 0 var(--k-sh2);margin-top:-6px}
 .book{display:flex!important;flex-direction:column;justify-content:space-between;gap:4px;height:118px;padding:8px 8px 8px 14px!important;border-radius:6px 10px 10px 6px;color:var(--k-white);text-align:left!important;position:relative;background:var(--cc);box-shadow:inset 6px 0 0 var(--k-sh),0 3px 0 var(--k-sh2)}
@@ -245,11 +235,7 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .cfm>span{flex:1}
 .cfm button{padding:7px 11px!important;border-radius:10px!important;font-weight:800;font-size:.9375rem;background:var(--k-surf)!important;color:var(--k-ink)!important;min-height:36px}
 .cfm button.r2{background:var(--k-live)!important;color:var(--k-white)!important}
-/* natija */
-.hukm{position:relative;width:100%;background:var(--k-hukm);border:3px double var(--k-hukm-bd);border-radius:8px;padding:16px 14px 18px;text-align:left;color:var(--k-ink)}
-.hukm h3{margin:0 0 2px;text-align:center;font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:.42em;font-size:1.375rem}
-.hukm p{margin:0 0 8px;font-family:Georgia,"Times New Roman",serif;font-size:.9375rem;line-height:1.5;padding-right:54px}
-.hukm .judge{position:absolute;right:6px;bottom:4px}0%{transform:rotate(-8deg) scale(2.4);opacity:0}70%{transform:rotate(-8deg) scale(.92);opacity:1}100%{transform:rotate(-8deg) scale(1)}
+/* natija */0%{transform:rotate(-8deg) scale(2.4);opacity:0}70%{transform:rotate(-8deg) scale(.92);opacity:1}100%{transform:rotate(-8deg) scale(1)}
 .qstrip{display:flex;flex-wrap:wrap;gap:6px;width:100%}
 .qstrip button{width:44px;height:44px;border-radius:10px;font-family:var(--f-d);font-weight:800;font-size:.9375rem;color:var(--k-white);text-align:center!important}
 .qstrip .k1{background:var(--k-grn-d)!important}.qstrip .k0{background:var(--k-red-d)!important}.qstrip .kn{background:var(--k-chip)!important;color:var(--k-mute)}
@@ -373,19 +359,11 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 /* Profil */
 /* do‘kon: «Guvohnoma foni» (bg) — old tomonga nozik naqsh, faqat tokenlar */
 /* do‘kon: «Doysecha shlyapasi» (hat) — maskot boshida kichik silindr */
-.dyh{position:relative;display:inline-block;line-height:0}
-.dyh .hat{position:absolute;left:52%;top:calc(var(--s) * -.2);width:calc(var(--s) * .44);transform:translateX(-50%) rotate(-9deg);pointer-events:none}
-.dyh .hat svg{display:block;width:100%;height:auto}
-.dyh .h1{fill:var(--k-ink)}.dyh .h2{fill:var(--k-brand)}.dyh .h3{fill:var(--k-dark3)}
 .bk{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:.9375rem;font-weight:700}
 .bk span{color:var(--k-mute);font-size:.8125rem;font-weight:800;display:block}
 .lg{display:flex;align-items:center;gap:3px;font-size:.8125rem;font-weight:800;color:var(--k-mute);justify-content:flex-end}
 .lg i{width:11px;height:11px;border-radius:3px;background:var(--k-chip)}
 .lg i.l1{background:var(--k-h1)}.lg i.l2{background:var(--k-h2)}.lg i.l3{background:var(--k-h3)}.lg i.l4{background:var(--k-h4)}
-.st4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
-.st4 div{background:var(--k-card);border:1.5px solid var(--k-line);border-radius:14px;padding:8px 2px;text-align:center}
-.st4 b{display:block;font-family:var(--f-d);font-weight:800;font-size:1.125rem;line-height:1.1}
-.st4 span{font-size:.8125rem;color:var(--k-mute);font-weight:800}
 .stairs{display:grid;grid-template-columns:repeat(4,1fr);align-items:end;gap:8px;height:170px;margin-top:6px}
 .stp{display:flex;flex-direction:column;align-items:center;gap:4px;position:relative}
 .stp>i{display:block;width:100%;border-radius:12px 12px 4px 4px;background:var(--k-chip)}
@@ -487,10 +465,8 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
 .tyc button span.e img{width:46px;height:46px;border-radius:13px;display:block}
 .tyc .mix span.e img{width:48px;height:48px}
 /* 17.11: Bosh — salom kartasi vaqtga mos sahna (img/g-*), Juft seriya va Haftalik o'rin kartalarida 3D rasm */
-.pt.pim{position:relative;overflow:hidden}
 .pt .pi{position:absolute;right:6px;top:6px;width:50px;height:50px;border-radius:14px;background:var(--im) center/cover no-repeat;opacity:.95;pointer-events:none}
 .pt .pi.md{border-radius:50%}
-.pt.pim>b,.pt.pim>span{position:relative;max-width:calc(100% - 8px)}
 /* 17.11 (6-poll): Sozlamalar — ixcham ro'yxat (szList), sarlavhada ⚡ oddiy rejim */
 .szl{padding:2px 12px!important;display:flex;flex-direction:column}
 .szr{display:flex!important;align-items:center;gap:10px;min-height:50px;width:100%;text-align:left!important;border-bottom:1px solid var(--k-line)}
@@ -505,17 +481,14 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
    oq kartalar, katta yumaloq burchak, ramka yo‘q — yumshoq soya; sariq faqat asosiy kartada, qizil faqat o‘yin/jonli belgida;
    rangni 3D rasm beradi. Katta qora karta faqat Premium. ===== */
 #m6{--rad:24px}
-.cd,.mk,.shc,.post,.ser,.dk2.sud{border:0!important;border-radius:var(--rad);box-shadow:0 1px 0 var(--k-sh-a2),0 12px 28px -14px var(--k-sh-a)}
-.cd,.mk,.post,.ser,.dk2.sud{background:var(--k-card)!important;color:var(--k-ink)}
+.cd,.mk,.shc,.ser,.dk2.sud{border:0!important;border-radius:var(--rad);box-shadow:0 1px 0 var(--k-sh-a2),0 12px 28px -14px var(--k-sh-a)}
+.cd,.mk,.ser,.dk2.sud{background:var(--k-card)!important;color:var(--k-ink)}
 .hero{border:0;border-radius:28px;background:linear-gradient(150deg,var(--k-hero2),var(--k-brand) 70%);box-shadow:0 18px 34px -16px var(--k-glow-a)}
 .btn{border-radius:18px}
 /* serial — oq karta, qizil «jonli» yorliq */
 .ser .k{color:var(--k-red-d)}
 .ser .eps i{background:var(--k-chip)}.ser .eps i.on{background:var(--k-red)}
 /* o‘yinlar — oq karta; Duel qizil belgi, Blits sariq chaqmoq */
-.post small{color:var(--k-mute)}
-.post.d small:first-child{color:var(--k-red-d)}.post.d .vs i{border-color:var(--k-red)}.post.d .vs i.w{background:var(--k-chip)}
-.post.b .bolt{color:var(--k-brand)}
 /* Sud zali — oq karta, rasm xira; yangiliklar — oq */
 .dk2.sud{background-image:linear-gradient(color-mix(in srgb,var(--k-card) 88%,transparent),color-mix(in srgb,var(--k-card) 70%,transparent)),url(r17/b-musobaqa.webp)!important;background-size:cover!important}
 .dk2.sud .sm{color:var(--k-mute)}
@@ -530,8 +503,6 @@ button.pill{min-height:44px;min-width:44px;justify-content:center}
    bo‘sh holat matni; sarlavhada fan tanlovi bo‘lsa — sarlavha yashiriladi (faol tab pastda ko‘rinadi); Dars qadamlari bir xil */
 .mn .node:not(.new):not(.cur){--cc:var(--k-grn-d);--tc:var(--k-white);box-shadow:0 6px 0 var(--k-ok)}
 .pt .pi{border-radius:50%}
-.pt b.n.e0{font-size:1.125rem;line-height:1.15;margin-top:18px}
-.k-hdr:has(.fanp) .tt{display:none}
 .stp3 span{background:var(--k-brand-l)!important}
 .dk2:not(.sud){padding:10px 13px}
 /* 24.11: jonli duel va sertifikat (eski interfeysdan ko‘chdi, docs/ESKI-YOPISH.md) — «A · Yumshoq 3D»: oq karta ramkasiz, qizil faqat «JONLI» belgida */
@@ -803,7 +774,7 @@ html:not(.m6on) body::before{display:none}
 
 /* 26.11 (egasi): qora kartalar yo'q — sariq va oq; bir xil qalin ramkalar o'rniga yengil soya (minimal) */
 #m6{--k-soft:0 1px 2px var(--k-sh-a2),0 8px 20px -14px var(--k-sh-a)}
-#m6 .cd,#m6 .btn.wh,#m6 .hero,#m6 .y4t,#m6 .y4o,#m6 .st4 div,#m6 .shop button,#m6 .shelf,#m6 .gch button,#m6 .op,#m6 .mk,#m6 .y11gen,#m6 .y11l{border:0!important;box-shadow:var(--k-soft)!important}
+#m6 .cd,#m6 .btn.wh,#m6 .hero,#m6 .y4t,#m6 .y4o,#m6 .shop button,#m6 .shelf,#m6 .gch button,#m6 .op,#m6 .mk,#m6 .y11gen,#m6 .y11l{border:0!important;box-shadow:var(--k-soft)!important}
 #m6 .y4day,#m6 .y4stage{box-shadow:var(--k-soft)!important}
 #m6 .btn{border-bottom:0!important;box-shadow:0 2px 0 var(--k-brand-d)!important}#m6 .btn.wh{box-shadow:var(--k-soft)!important}
 #m6 .y11gen{outline:2px solid var(--k-brand);outline-offset:-2px}
@@ -866,7 +837,7 @@ html.m6dk,html.m6dk body,html.m6dk #m6{color-scheme:dark}
 .v15t .btn{display:inline-flex;align-items:center;margin-top:16px;height:44px;padding:0 20px;border-radius:99px;background:var(--k-brand);color:var(--k-black);font-weight:800;box-shadow:0 4px 0 var(--k-brand-d)}
 .v15t.dk{background:var(--k-ink-bg);color:var(--k-white)}.v15t.dk .k{color:var(--k-brand)}.v15t.dk .s{color:var(--k-dark-tx)}
 .v15t .ld{width:8px;height:8px;border-radius:50%;background:var(--k-live);animation:v15p 1.1s infinite}
-.v15sh{display:flex;gap:12px;overflow-x:auto;margin:0 -14px;padding:2px 14px 6px;scrollbar-width:none}.v15sh::-webkit-scrollbar{display:none}
+.v15sh{display:flex;gap:12px;overflow-x:auto;margin:0 -14px;padding:2px 14px 6px;scrollbar-width:none}.v15sh::-webkit-scrollbar{display:none}.v15sh>.v15c:only-child{flex:1 1 auto}
 .v15c{position:relative;flex:0 0 220px;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;text-align:left;padding:14px;border-radius:20px;background:var(--k-card);color:var(--k-ink);overflow:hidden}
 .v15c img{position:absolute;right:-6px;top:-6px;width:96px;opacity:.95}
 .v15c .k{font-size:.8125rem;font-weight:900;letter-spacing:.05em;color:var(--k-brand-tx)}
@@ -897,7 +868,6 @@ html.m6dk .v15c .k{color:var(--k-brand)}
 .v15pa svg{width:22px;height:22px}
 
 /* v15: tungi temada sariq/tilla fonli elementlarda matn doim qora (matn tokeni oq bo'lib qolmasin) */
-html.m6dk :is(.k-logo,.k-tab button[aria-current="page"],.btn,.btn.yl,.prm,.bar i,.hero,.pt .duo i,.ser .eps i.on,.mn .node.cur,.wdots i.y,.post.b,.post .vs i,.rng,.qd i.cur,.op i,.cf2 i:nth-child(6n+1),.cf2 i:nth-child(6n+4),.cf2 i:nth-child(6n),.shc,.gold,.gl,.cd3 b,.avs i,.p1,.wk .sem i,.av,.tch button[aria-pressed="true"],#m6.pr .idc .sd,#m6.pr .idc.bgp .sd:not(.b),.heat i.l1,.heat i.l2,.heat i.l3,.heat i.l4,.lg i.l1,.lg i.l2,.lg i.l3,.lg i.l4,.stp.me>i,.fr2 .a2,.wlg i.y,.pay .tmr,.plan[aria-checked="true"] .rd,.pill.ltb[aria-checked="true"],.ser .go3,.post .gox,.k-cg .btn,.sxjg [aria-pressed="true"],.sxjo [aria-pressed="true"],.xt2,.xt3,.xg i,.xtb b,html.m6on #lvxOv button,#onb .pill.on,#obLang .pill.on,#m6 .y4day,#m6 .y4price,#m6 .y4o:active,.y4p>div,.k-mlogo,.stp4 .on i,#m6 .ser,#m6 .combo,.v15s .rg,.v15seg>i,.v15t .btn,.v15r .y,.v15c .pb i,.v15kod .go2,.v15p .cv,.v15p .cam){--k-ink:var(--k-black);--k-mute:var(--k-brand-ink)}
 .v15pb{display:block;height:8px;border-radius:4px;background:var(--k-chip);overflow:hidden;margin:6px 0 4px}.v15pb i{display:block;height:100%;border-radius:4px;background:var(--k-brand)}
 /* ===== v15 5-bosqich (27.11, egasi: «namunadek emas»): eski bloklar v15 tilida — funksiyalar o'zgarmaydi ===== */
 #m6 .h2{font-size:1.375rem;letter-spacing:-.01em;margin:18px 2px 2px}
@@ -909,7 +879,7 @@ html.m6dk :is(.k-logo,.k-tab button[aria-current="page"],.btn,.btn.yl,.prm,.bar 
 #m6 .dk2.sud .btn.dkb{background:var(--k-brand)!important;color:var(--k-black)!important}
 #m6 .dk2:not(.sud){background:var(--k-card);color:var(--k-ink);border-radius:20px;padding:14px 16px}
 /* umumiy kartalar: bir xil radius va yumshoq soya */
-#m6 .cd,#m6 .mk,#m6 .y8t,#m6 .st4 div,#m6 .shelf{border-radius:20px}
+#m6 .cd,#m6 .mk,#m6 .y8t,#m6 .shelf{border-radius:20px}
 #m6 .btn.wh{background:var(--k-surf);color:var(--k-ink)}
 html.m6dk #m6 .btn.wh{background:var(--k-chip);color:var(--kd-ink)!important;--k-ink:var(--kd-ink)!important;--k-mute:var(--kd-mute)!important}
 /* tungi tema: kontrast tekshiruvidan (27.11) */
@@ -917,8 +887,6 @@ html.m6dk #m6 .mn .node:not(.new){color:var(--k-black)}
 html.m6dk #m6 .dk2 .gold{color:var(--k-brand)!important;-webkit-text-fill-color:var(--k-brand)}
 html.m6dk #m6 .v15p .av2>span,html.m6dk #m6 .sxn{color:var(--k-brand)!important}
 html.m6dk #m6 .av{color:var(--k-black)!important}
-html.m6dk #m6 .post.b{--k-ink:var(--kd-ink)!important;--k-mute:var(--kd-mute)!important;color:var(--kd-ink)}
-html.m6dk #m6 .post .vs i.w{color:var(--kd-ink)}
 #m6 .szl .chev{color:var(--k-mute)}
 #m6 .dk2:not(.sud) .chev{color:var(--k-mute)}
 
@@ -935,7 +903,7 @@ html.m6dk #m6 .post .vs i.w{color:var(--kd-ink)}
 #m6 .n-plus{width:36px;margin-left:-8px;border-radius:0 99px 99px 0;background:var(--k-brand);color:var(--k-black);font-weight:900;font-size:1.25rem}
 /* storylar: Natijam «+», guruh, § */
 .v15s.add .rg{background:none;border:2px dashed var(--k-mute);padding:2px}.v15s.add .in{font-size:1.5rem;font-weight:800}
-.v15s .in.n-gid{background:var(--k-ink-bg);color:var(--k-brand);font-weight:900;font-size:1.0625rem}.v15s .in.n-par{font-weight:900}
+.v15s .in.n-gid{background:var(--k-ink-bg);color:var(--k-brand);font-weight:900;font-size:1.0625rem}
 
 /* AI qatori (qora) */
 .n-aib{background:var(--k-ink-bg);color:var(--k-white);border-radius:20px;padding:12px;margin-top:14px}
@@ -955,7 +923,7 @@ html.m6dk #m6 .post .vs i.w{color:var(--kd-ink)}
 .n-mc em{font-style:normal;font-size:.9375rem;font-weight:800;letter-spacing:.06em;color:var(--k-brand)}.n-mc em.r{color:var(--k-g3a)}
 .n-mc b{font-family:var(--f-d);font-size:1.375rem;font-weight:800;line-height:1.1;margin:6px 0}.n-mc small{font-size:.9375rem;opacity:.8}
 .n-mc .pb,.n-book .pb,.n-pass .pb{display:block;height:8px;border-radius:4px;background:var(--k-wh20);overflow:hidden;margin-top:10px}.n-mc .pb i,.n-book .pb i,.n-pass .pb i{display:block;height:100%;border-radius:4px;background:var(--k-brand)}
-.n-mc .lockd{position:absolute;inset:0;z-index:3;display:grid;place-items:center;background:var(--k-lock);font-weight:700}
+.n-mc .lockd{position:absolute;top:12px;left:12px;z-index:3;display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;background:var(--k-lock);font-weight:700;font-size:.8125rem}.n-mc:has(.lockd) .im{opacity:.45}
 #m6 .n-book{flex:0 0 120px;display:flex;flex-direction:column;align-self:flex-start;text-align:left;color:var(--k-ink)}
 .n-book .cv{flex:none;box-sizing:border-box;height:166px;border-radius:6px 14px 14px 6px;background:var(--k-ink-bg) center/cover;box-shadow:inset 5px 0 0 var(--k-sh),0 8px 18px var(--k-sh2);color:var(--k-white);padding:14px 10px 10px 16px;display:flex;flex-direction:column;justify-content:space-between}
 .n-book .cv.y{background:linear-gradient(160deg,var(--k-h2),var(--k-brand));color:var(--k-black)}.n-book .cv.k{background:linear-gradient(160deg,var(--k-g6a),var(--k-g6b))}
@@ -1030,9 +998,9 @@ html.m6dk #m6 .post .vs i.w{color:var(--kd-ink)}
 .lk-fr_jonli{outline:3px solid var(--k-fr-dia2);outline-offset:2px;animation:lkj 2.4s linear infinite}
 @keyframes lkj{0%{outline-color:var(--k-fr-dia2)}33%{outline-color:var(--k-fr-dia)}66%{outline-color:var(--k-brand)}100%{outline-color:var(--k-fr-dia2)}}
 .lk-fr_seriya{outline:3px solid var(--k-fr-fire);outline-offset:2px;box-shadow:0 0 10px var(--k-fr-fire)}
-[class*="lk-dk_"]{position:relative;overflow:visible!important}
-[class*="lk-dk_"]::after{position:absolute;top:-12px;right:-8px;font-size:1.0625rem;line-height:1;filter:drop-shadow(0 1px 1px var(--k-sh))}
-.lk-dk_kozoynak::after{content:"👓";content:"👓"/""}.lk-dk_bolga::after{content:"🔨";content:"🔨"/""}.lk-dk_mantiya::after{content:"🎓";content:"🎓"/""}.lk-dk_toj::after{content:"👑";content:"👑"/""}
+
+
+
 .lkn.lk-nc_qizil{color:var(--k-nc-red)}.lkn.lk-nc_kok{color:var(--k-nc-blue)}.lkn.lk-nc_tilla{color:var(--k-nc-gold)}
 .lkn.lk-nc_kamalak{background:linear-gradient(90deg,var(--k-nc-red),var(--k-brand),var(--k-g2b),var(--k-nc-blue),var(--k-g7b));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:lkk 4s linear infinite}
 @keyframes lkk{to{background-position:200% 0}}
@@ -1045,8 +1013,7 @@ html.m6dk #m6 .post .vs i.w{color:var(--kd-ink)}
 #m6 .shop button[aria-disabled="true"]{opacity:.55}
 .rar{position:absolute;top:6px;left:6px;font-style:normal;font-size:.8125rem;font-weight:800;color:var(--k-white);border-radius:8px;padding:1px 6px;background:var(--k-r-o)}
 .n-cell .rar{position:static}
-.rar.r-n,.r-n .rar{background:var(--k-r-n)}.rar.r-e,.r-e .rar{background:var(--k-r-e)}.rar.r-a,.r-a .rar{background:var(--k-r-a);color:var(--k-black)}
-#m6 .shop button.r-a{box-shadow:0 0 0 2px var(--k-r-a),0 6px 16px var(--k-glowy)!important}
+.rar.r-n,.r-n .rar{background:var(--k-r-n)}.rar.r-e,.r-e .rar{background:var(--k-r-e)}
 /* ilova mavzulari va guvohnoma */
 html.th_oltin{--k-bg:var(--k-th-oltin)}html.th_konst{--k-bg:var(--k-th-konst)}
 #m6 .n-pass.gb_konst{background:linear-gradient(140deg,var(--k-gb-konst1),var(--k-gb-konst2))}
@@ -1057,7 +1024,7 @@ html.th_oltin{--k-bg:var(--k-th-oltin)}html.th_konst{--k-bg:var(--k-th-konst)}
 #m6 .n-stk button{flex:none;min-height:40px;padding:0 14px;border-radius:12px;background:var(--k-chip);color:var(--k-ink);font-weight:800}
 #m6 .n-stk button[aria-pressed="true"]{background:var(--k-brand);color:var(--k-black);box-shadow:0 3px 0 var(--k-brand-d)}
 .n-sell{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--k-line)}.n-sell b{flex:1;min-width:0}#m6 .n-sell input{width:90px;height:40px;border-radius:10px;border:0;background:var(--k-chip);color:var(--k-ink);text-align:center;font-weight:800}
-.av2[class*="lk-dk_"]::after{font-size:1.875rem;top:-16px;right:-6px}
+.av2
 /* ===== 28.11 Apple HIG (egasi 10-poll, docs/HIG-2811.md): bosish maydoni 44 px, kontrast 4.5:1 ===== */
 #m6 :is(.n-chips button,.n-stk button,.y11s,.btn.sm2,.n-bell,.n-coin,.n-plus){min-height:44px}
 #m6 .n-bell{width:44px;height:44px}#m6 .n-coin,#m6 .n-plus{height:44px}#m6 .n-plus{width:40px}
@@ -1074,7 +1041,6 @@ html.m6dk .lkn.lk-nc_kamalak{background-image:linear-gradient(90deg,var(--k-g3a)
 html.th_tungi{--k-bg:var(--k-th-tungi)}
 html.th_tungi #m6 .n-pass:not([class*="gb_"]){background:linear-gradient(140deg,var(--k-th-tungi2),var(--k-th-tungi3))}
 /* audit: yordamchi matn 15 px (narx, holat, nishon, statistika), belgilar 13 px qoladi */
-#m6 :is(.shop small,.shelf small,.st4 span,.stairs b,.h2 small,.bx small){font-size:.9375rem}
 #m6 .n-plus{width:44px}
 .n-bell em,.n-chats .cav.r{background:var(--k-red-d)}
 html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color:var(--kd-mute)}
@@ -1145,7 +1111,7 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 img.ci{width:1.15em;height:1.15em;vertical-align:-.2em}
 
 /* 28.11: Profil — 3 raqam va tablar (Instagram uslubi, DOY-0034) */
-#m6 .k-p3{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:8px}
+#m6 .k-p3{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));text-align:center;gap:8px}
 #m6 .k-p3 div{background:var(--k-card);border-radius:18px;padding:10px 4px}
 #m6 .k-p3 b{display:block;font-family:var(--f-d);font-size:1.375rem}
 #m6 .k-p3 span{font-size:.8125rem;color:var(--k-mute)}
@@ -1270,7 +1236,7 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .y8 .y8bar textarea.in{flex:1;resize:none}
 #m6 .y8 .y8bar .btn{width:auto;margin:0;padding:0 16px;min-height:46px}
 /* 29.11: rasm bo'lmasa yoki ochilmasa avatar o'rnida maskot */
-#m6 .v15p .av2{background-image:url(img/dz-salom.webp);background-size:82%;background-position:center;background-repeat:no-repeat}
+#m6 .v15p .av2{background-image:url(img/mk-salom.webp);background-size:cover;background-position:50% 18%;background-repeat:no-repeat}
 /* 29.11 (egasi 16-poll): Mashq tablari, oq test kartasi, ramka namunasi, bitta sovrin kartasi, o'yinli chat, coin hamyoni */
 #m6 .k-mtabs{display:flex;gap:4px;border-bottom:1.5px solid var(--k-line);flex:none}
 #m6 .k-mtabs button{flex:1;min-height:44px;text-align:center;font-weight:800;color:var(--k-mute);border-bottom:3px solid transparent}
@@ -1313,7 +1279,6 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 #m6 .shpv img{width:100%;height:100%;border-radius:50%;object-fit:cover}
 #m6 .shop button.r-n{background:color-mix(in srgb,var(--k-r-n) 12%,var(--k-card))!important}
 #m6 .shop button.r-e{background:color-mix(in srgb,var(--k-r-e) 14%,var(--k-card))!important}
-#m6 .shop button.r-a{background:color-mix(in srgb,var(--k-r-a) 22%,var(--k-card))!important}
 #m6 .shhero{display:flex;align-items:center;gap:16px;width:100%;text-align:left;border:0;border-radius:24px;padding:20px;background:var(--k-ink-bg);color:var(--k-white);font:inherit;cursor:pointer}
 #m6 .shhero .shpv{flex:none;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--k-card);color:var(--k-ink);font-size:1.125rem;font-weight:900}
 #m6 .shhero .tx{display:flex;flex-direction:column;gap:4px}#m6 .shhero em{font-style:normal;font-weight:800;font-size:.8125rem;color:var(--k-brand)}#m6 .shhero b{font-size:1.25rem}
@@ -1338,3 +1303,19 @@ html.m6dk #m6 .shop small{color:var(--k-brand)}html.m6dk #m6 .shop small s{color
 .nt-m b{font-size:1.375rem;color:var(--k-ink)}
 .nt-d{display:block;text-align:left}.nt-d summary{padding:12px;text-align:center;font-weight:800;font-size:1rem;cursor:pointer}
 .nt-d>*+*{margin-top:8px}.nt-d>.btn{width:100%}
+/* 29.11 (DOY-0035): auksion lotlari — buyumning o'zi chapda, narx va qolgan vaqt, bitta stavka tugmasi */
+.au{display:flex;align-items:center;gap:12px;padding:12px;border-radius:20px;background:var(--k-card);border:1px solid var(--k-line);margin:0 0 10px}
+.au .pv{flex:0 0 64px;height:64px;display:grid;place-items:center;border-radius:16px;background:var(--k-chip);overflow:hidden}
+.au .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.au .tx small{font-size:.8125rem;color:var(--k-mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.au .tx b{font-family:var(--f-d);font-size:1.25rem;font-weight:800;display:flex;align-items:center;gap:6px}
+.au .tx em{font-style:normal;font-weight:700;color:var(--k-ink)}
+.au .pp{flex:none;border:0;border-radius:999px;padding:10px 16px;font:inherit;font-weight:800;background:var(--k-brand);color:var(--k-brand-ink);min-height:44px}
+.au.big{padding:18px;background:linear-gradient(135deg,var(--k-brand-l),var(--k-card))}
+.au.big .pv{flex-basis:84px;height:84px}
+.au.big .tx b{font-size:1.625rem}
+.au.dy{border-color:var(--k-brand)}
+.au .au-n{font-size:.75rem;text-align:center;padding:4px}
+
+/* 29.11: yangi maskot bo'yi baland — doira ichida yuzi ko'rinsin, chetdan chiqmasin */
+#m6 .shpv{overflow:hidden}#m6 .shpv img,.shtry>.shpv img{object-position:50% 18%}

@@ -36,7 +36,8 @@ import { PUBLIC_KAZUS } from './kazus.mjs';
 import { PUBLIC_Y10, kzPost } from './y10.mjs'; // 26.11: vazifalar, Mavsum yo'li, kazus posti
 import { PUBLIC_Y9, ADMIN_Y9, annWeekly, mediaPurge } from './y9.mjs';
 import { PUBLIC_TEAM } from './team.mjs';
-import { PUBLIC_BOZOR, ADMIN_BOZOR } from './bozor.mjs'; // 26.11: sovg'a do'koni, coin sovg'asi, chat
+import { PUBLIC_BOZOR, ADMIN_BOZOR } from './bozor.mjs';
+import { PUBLIC_AUK, ADMIN_AUK, aukSettle } from './auksion.mjs'; // 29.11: coin auksioni (au.*) // 26.11: sovg'a do'koni, coin sovg'asi, chat
 import { PUBLIC_Y8, ADMIN_Y8 } from './y8.mjs'; // 25.11: 8 ta yangi imkoniyat
 import { PUBLIC_ONBOARD } from './onboard.mjs';
 import { PUBLIC_ARIZA } from './ariza.mjs';
@@ -144,6 +145,7 @@ const PUBLIC = {
   ...PUBLIC_Y9,
   ...PUBLIC_TEAM,
   ...PUBLIC_BOZOR,
+  ...PUBLIC_AUK,
   ...PUBLIC_Y10,
   ...PUBLIC_AP,
   ...PUBLIC_SERT,
@@ -178,6 +180,7 @@ const ADMIN = {
   ...ADMIN_Y8, // 26.11: «Qonun o'zgardi» — admin.doyse.uz
   ...ADMIN_Y9, // 26.11: do'kon, mavsum, yopiq kazus, chat moderatsiyasi — admin.doyse.uz
   ...ADMIN_BOZOR,
+  ...ADMIN_AUK,
   ...ADMIN_FAN,
   ...ADMIN_S33,
   ...ADMIN_SAYT3,
@@ -661,6 +664,7 @@ const app = {
           ['arena', arenaAutoSetup],
           ['grpExp', grpExpire],
           ['apsync', apsyncRetry],
+          ['auk', aukSettle], // muddati o'tgan auksionlar (o'qish/stavkada ham yopiladi)
         ])
           await run(k, f);
       } else {

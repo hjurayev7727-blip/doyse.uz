@@ -7,7 +7,7 @@ const ERR={pro:'Bugungi bepul sinov ishlatilgan. Premium bilan kuniga 10 ta.',li
 const bad=r=>{if(r&&r.ok)return false;const e=r&&(r.e||r.err);if((e==='pro'||e==='limit')&&W.m6more)W.m6more('ai','',null);else if(e==='pro')paySheet(ERR.pro);else toast(ERR[e]||errT(r));return true};   // 28.11: AI limiti — coin bilan davom
 const q$=s=>K.R().querySelector(s);
 const open=(title,h)=>over(title,'<div class="y8">'+h+'</div>','y8');
-const set=h=>{const e=q$('#k-y8 .y8');if(e)e.innerHTML=h};
+const set=h=>{const e=q$('#k-y8 .y8');if(!e)return;e.innerHTML=h;const t=q$('#k-y8 .top b');if(t&&h.includes('k-shseg'))t.textContent='Doyse Shop'};
 const btn=(a,t,cls,data)=>'<button type="button" class="btn '+(cls||'yl')+'" data-a="'+a+'"'+(data||'')+'>'+t+'</button>';
 const card=h=>'<div class="cd">'+h+'</div>';
 const note=t=>'<span class="sm">'+t+'</span>';
@@ -26,7 +26,7 @@ const grid=L=>'<div class="y4grid">'+L.map(tile).join('')+'</div>';
 // bosh sovrin — faqat admin kiritgan bo'lsa; yo'q bo'lsa banner «Sovg'alar»
 let PZ=null,pzT=0;
 const stageIn=()=>{const g=PZ&&PZ.items.find(x=>x.grand),m=PZ&&PZ.season&&PZ.season.top.findIndex(x=>x.me);
- return pic('r17/b-musobaqa','bg')+'<span class="y4cap">'+(g?'<em>Bosh sovrin</em><b>'+E(g.n)+'</b>'+(m>=0?'<small>Siz '+(m+1)+'-o‘rindasiz</small>':''):'<b>Sovg‘alar</b><small>Mavsum poygasida qatnashing</small>')+'</span>'};
+ return pic('img/r17/b-musobaqa','bg')+'<span class="y4cap">'+(g?'<em>Bosh sovrin</em><b>'+E(g.n)+'</b>'+(m>=0?'<small>Siz '+(m+1)+'-o‘rindasiz</small>':''):'<b>Sovg‘alar</b><small>Mavsum poygasida qatnashing</small>')+'</span>'};
 // mavsum taymeri (namuna): kun · soat · daqiqa
 const countdown=t=>{const m=Math.max(0,Math.floor((t-Date.now())/6e4));return '<span class="pzt" role="timer">'+[[Math.floor(m/1440),'kun'],[Math.floor(m/60)%24,'soat'],[m%60,'daq']].map(x=>'<u><b>'+x[0]+'</b>'+x[1]+'</u>').join('')+'</span>'};
 // Bosh sahifada mavsum yo'li (Pass) kartasi — progress bosilsa Vazifalar
@@ -42,7 +42,7 @@ W.m6yPrizeName=()=>{const g=PZ&&PZ.items.find(x=>x.grand);return g?g.n:''};
 W.m6yPrize=()=>{if(K.R&&K.R())pzLoad();return '<div class="k-pzw">'+prizeIn()+'</div>'};
 async function pzLoad(){if(Date.now()-pzT<60e3)return;pzT=Date.now();const r=await call('y9.shop',{},12000);if(r&&r.ok){PZ=r;const e=K.R().querySelector('.y4stage');if(e)e.innerHTML=stageIn();const z=K.R().querySelector('.k-pzw');if(z)z.innerHTML=prizeIn()}}
 W.m6yHome=()=>{if(K.R&&K.R())pzLoad();return '<button type="button" class="y4stage" data-a="y9shop">'+stageIn()+'</button>'+
- '<button type="button" class="y4day" data-a="y8kz"><span><small>BUGUNGI KAZUS</small><b>60 soniya</b><i>▶ Yechish</i></span>'+pic('img/dz-yozadi','y4float')+'</button>'+W.m6yYaratRow()};
+ '<button type="button" class="y4day" data-a="y8kz"><span><small>BUGUNGI KAZUS</small><b>60 soniya</b><i>▶ Yechish</i></span>'+pic('img/mk-lupa','y4float')+'</button>'+W.m6yYaratRow()};
 W.m6yGrid=()=>'<div class="h2">Musobaqa</div>'+grid([['y9shop','r17/d-fr_oltin','Sovg‘alar'],['y10home','r17/n-q100','Vazifalar'],['y8liga','r17/n-top3','OTM ligasi'],['y9chat','img/sz-yor','Chat']]);
 W.m6yMashq=()=>'<div class="h2">AI mashg‘ulotlar</div>'+grid([['y8sud','img/ty-ev','Sud zali'],['y8huj','img/ty-multi','Hujjat'],['y8qonun','img/ty-mc','Qonun']]);
 W.m6yProfil=()=>grid([['y8pas','img/sz-ust','Pasport'],['y8prog','img/ty-sort','Prognoz'],['y9gift','r17/n-ref','Coin sovg‘a']]);
@@ -140,8 +140,8 @@ const SVP=x=>{const n=(x.n||'').toLowerCase();return /kitob|kodeks|book/.test(n)
 const fm=n=>Number(n||0).toLocaleString('ru-RU').replace(/,/g,' ');
 const pod=(x,n)=>x?'<div class="y4p q'+n+'"><span>'+E(x.name.slice(0,1))+'</span><b>'+E(x.name)+'</b><div><strong>'+n+'</strong><small>'+fm(x.yb)+' coin</small></div></div>':'<div class="y4p"></div>';
 /* 26.11 (egasi): yagona valyuta — coin. Paketlar (Payme) → do'kon → mavsum poygasi (bosh sovrin, 1-o'rin). Poyga — mavsumda TOPILGAN coin */
-// 28.11 (egasi 12-poll): bitta Doyse Shop — Coin · Bezaklar · Bozor
-const seg=k=>'<div class="k-shseg">'+[['coin','Coin','y9top'],['sov','Sovrinlar','y9shop'],['bez','Bezaklar','deco'],['bozor','Bozor','y9bz'],['mk','Konspektlar','y9mk']].map(x=>'<button type="button" data-a="'+x[2]+'" aria-pressed="'+(k===x[0])+'">'+x[1]+'</button>').join('')+'</div>';
+// 29.11 (DOY-0035, egasi): Doyse Shop — Coin · Sovrin · Bezak · Auksion; Konspektlar — Dars → Kutubxona
+const seg=k=>'<div class="k-shseg">'+[['coin','Coin','y9top'],['sov','Sovrin','y9shop'],['bez','Bezak','y9bez'],['au','Auksion','y9au']].map(x=>'<button type="button" data-a="'+x[2]+'" aria-pressed="'+(k===x[0])+'">'+x[1]+'</button>').join('')+'</div>';
 function shopDraw(r){SH=r;const S=r.season,grand=r.items.filter(x=>x.grand),items=r.items.filter(x=>!x.grand),top=S?S.top:[],mine=S?S.mine:0,gap=top.length&&S.place!==1?Math.max(1,top[0].yb-mine+1):0;
  set(seg('sov')+scene('r17/b-reyting','<span class="y4bal">'+ic('coin')+' '+fm(r.yb)+'</span>')+
  btn('y9top','+ Coin olish','wh')+
@@ -152,7 +152,9 @@ function shopDraw(r){SH=r;const S=r.season,grand=r.items.filter(x=>x.grand),item
  (r.orders.length?'<div class="h2">Buyurtmalar</div>'+r.orders.map(o=>card('<b>'+E(o.item)+'</b>'+note(ST[o.st]))).join(''):'')+
  btn('y8go','▶ Coin yig‘ish — bugungi kazus','yl y4cta',' data-k="kz"')+btn('y9gift','Do‘stga coin sovg‘a qilish','wh')+btn('y8go','Bezaklar — Doyse Shop','wh',' data-tab="4"'))}
 A.y9pack=e=>busy(e,async()=>{const r=await call('y9.coin.buy',{k:e.dataset.k},15000);if(!r||!r.url){const x=r&&(r.e||r.err);return toast(x==='method'?'Payme hozircha o‘chiq.':errT(r))}W.m6pay&&W.m6pay(r)});
-A.y9bz=()=>{closeOver('y8');A.deco();const h=[...K.R().querySelectorAll('.h2')].find(x=>x.textContent.startsWith('Bozor'));h&&W.m6Scroll(h)};
+A.y9bez=()=>{if(!q$('#k-y8'))open('Doyse Shop','');set(seg('bez')+(W.m6bez?W.m6bez():''));BZS=1};
+let BZS=0;   // Bezak ochiq — xarid/taqishdan keyin qayta chiziladi
+W.m6yBezRedraw=()=>{if(BZS&&q$('#k-y8 .k-shseg [data-a="y9bez"][aria-pressed="true"]'))set(seg('bez')+W.m6bez())};
 A.y9shop=async()=>{const r=await load('Doyse Shop','y9.shop');if(r)shopDraw(r)};
 // 28.11: «Afsonalar» — noyob, epik va afsonaviy xaridlar lentasi
 const RAR9={n:'Noyob',e:'Epik',a:'Afsonaviy'};
@@ -181,7 +183,7 @@ A.y9send=e=>busy(e,async()=>{const r=await call('y9.gift',{code:v('y9gc'),n:+v('
 /* 10. Chat (28.11, DOY-0034): pufakchalar, vaqt, javob, reaksiya, o'qilmagan; WebSocket faqat «yangi»/«yozmoqda» signali,
    matn y9.chat orqali. WS ulanmasa — 5 s so'rov. Qayta chizishda surish joyi saqlanadi (pastda tursa — pastga). */
 const RXS=['👏','🔥','❤️','😂','👍'];
-const STK={salom:'img/dz-salom.webp',yozadi:'img/dz-yozadi.webp',olov:'r17/n-streak7.webp',zor:'r17/n-top3.webp'};
+const STK={salom:'img/mk-salom.webp',yozadi:'img/mk-oylaydi.webp',olov:'r17/n-streak7.webp',zor:'r17/n-top3.webp'};
 const cardH=c=>c.k==='res'?'<span class="chk res"><small>🏆 NATIJA</small><b>'+E(c.t)+'</b><em>'+(+c.ok||0)+' / '+(+c.n||0)+'</em></span>':'<span class="chk"><small>❓ YORDAM KERAK</small><b data-nl>'+E(c.t)+'</b>'+(c.o||[]).map((x,i)=>'<i>'+'ABCDEF'[i]+') '+E(x)+'</i>').join('')+'</span>';
 const body=m=>m.card?cardH(m.card):/^\/api\/voice\/[a-z0-9]{20}\.(webm|mp4|ogg)$/.test(m.aud||'')?'<audio class="chau" controls preload="none" src="'+m.aud+'"></audio>':/^D[A-Za-z0-9]{4,15}$/.test(m.duel||'')?'<span class="cht">⚔️ Duel chaqiruvi · 10 savol</span>':m.stk&&STK[m.stk]?'<img class="chst" src="'+STK[m.stk]+'" alt="Stiker">':/^\/api\/story\/[a-z0-9]{20}\.jpg$/.test(m.img||'')?'<img class="chim" src="'+m.img+'" alt="Rasm" loading="lazy">':'<span class="cht" data-nl>'+E(m.t)+'</span>';
 let CR='',CL=[],RP=null,SEL='',WS=null,ct=0,tyT=0,tyS=0,RM=null,rmT=0;
@@ -264,13 +266,33 @@ const BZE={title:'Sarlavha 5–60 belgi bo‘lsin, havolasiz',text:'Matn kamida 
 const bzFail=r=>{if(r&&r.ok)return false;toast(BZE[r&&r.err]||'Ulanishda xato — qayta urining');return true};
 const WAIT={wait:'Tekshirilmoqda',no:'Rad etilgan',ok:'E’lon qilingan'};
 let BZL=null;
-function mkDraw(r){BZL=r;set(seg('mk')+note('Hisobingizda '+fm(r.coin)+' coin')+(r.items.length?r.items.map(x=>card('<b>'+E(x.title)+'</b>'+note(E(x.n)+(x.sold?' · '+(+x.sold)+' marta olingan':'')+(x.mine?' · '+WAIT[x.st]:''))+
+function mkDraw(r){BZL=r;set(note('Hisobingizda '+fm(r.coin)+' coin')+(r.items.length?r.items.map(x=>card('<b>'+E(x.title)+'</b>'+note(E(x.n)+(x.sold?' · '+(+x.sold)+' marta olingan':'')+(x.mine?' · '+WAIT[x.st]:''))+
   (x.mine||x.own?btn('mkread','O‘qish','wh',' data-id="'+E(x.id)+'"'):btn('mkbuy',ic('coin')+' '+fm(x.price)+' — sotib olish','yl',' data-id="'+E(x.id)+'"')))).join(''):card(note('Hali material yo‘q — birinchi bo‘ling.')))+btn('mkform','Konspekt sotish','wh'))}
-A.y9mk=async()=>{const r=await load('Konspektlar','mk.home');if(r&&!bzFail(r))mkDraw(r)};
-A.mkform=()=>set(seg('mk')+card('<label class="sm" for="k-mkt">Sarlavha</label><input class="in" id="k-mkt" maxlength="60"><label class="sm" for="k-mkx">Matn (100–4000 belgi)</label><textarea class="in" id="k-mkx" rows="8" maxlength="4000"></textarea><label class="sm" for="k-mkp">Narx (10–500 coin)</label><input class="in" id="k-mkp" type="number" inputmode="numeric" min="10" max="500" value="30">'+note('Material tekshiruvdan o‘tgach bozorga chiqadi. Sotuvdan 90 foizi sizga.')+btn('mksend','Tekshiruvga yuborish')));
+// 29.11 (DOY-0035, egasi): haqiqiy auksion (api au.*) — stavka, 24 soat, oxirgi 2 daqiqada uzayadi; o'tib ketilsa coin darhol qaytadi
+const AUE={coins:'Coin yetmaydi',low:'Stavka kam',own:'O‘z lotingizga stavka qo‘yib bo‘lmaydi',lead:'Siz allaqachon oldindasiz',ended:'Auksion tugagan',gone:'Lot topilmadi',bids:'Stavka bor — olib bo‘lmaydi',owned:'Bu bezak sizda bor',item:'Bu bezakni qo‘yib bo‘lmaydi',slow:'Biroz kuting'};
+const auErr=r=>toast(AUE[r&&(r.err||r.e)]||errT(r));
+const auLeft=t=>{const s=Math.max(0,Math.round((t-Date.now())/1e3)),h=s/3600|0,m=s/60%60|0;return h?h+' soat '+m+' daq':m?m+' daqiqa':s+' soniya'};
+const AUS={leading:'Siz oldindasiz',outbid:'O‘zib ketishdi',won:'Siz yutdingiz',lost:'Yutqazildi',seller:'Sizning lotingiz'};
+const lot=(x,big)=>{const pv=(K.prevById&&K.prevById(x.id))||'<b class="au-n">'+E(x.n)+'</b>',st=AUS[x.my_status]||'';
+ return '<div class="au'+(big?' big':'')+(x.doyse?' dy':'')+'"><span class="pv">'+pv+'</span><span class="tx"><small>'+(x.doyse?'DOYSE AUKSIONI · ':'')+E(x.n)+'</small><b>'+ic('coin')+' '+fm(x.p)+'</b><small>'+(x.st==='on'?auLeft(x.ends_at)+' · '+x.c+' stavka':x.st==='sold'?'Sotildi':'Stavkasiz tugadi')+(st?' · <em>'+st+'</em>':'')+'</small></span>'+
+  (x.st!=='on'?'':x.my_status==='seller'?(x.c?'':'<button type="button" class="pp" data-a="auoff" data-l="'+E(x.l)+'">Olish</button>'):x.my_status==='leading'?'':'<button type="button" class="pp" data-a="aubid" data-l="'+E(x.l)+'" data-m="'+(+x.min)+'">+'+fm(x.min-x.p)+'</button>')+'</div>'};
+function auDraw(r){const on=r.on||[],hero=on.find(x=>x.doyse)||on[0];
+ set(seg('au')+(hero?lot(hero,1):card(note('Hozir ochiq lot yo‘q — birinchi bo‘lib bezagingizni qo‘ying.')))+
+  (on.length>1?'<div class="h2">Ochiq lotlar</div>'+on.filter(x=>x!==hero).map(x=>lot(x)).join(''):'')+
+  ((r.mine||[]).length?'<div class="h2">Mening lotlarim</div>'+r.mine.map(x=>lot(x)).join(''):'')+
+  ((r.ended||[]).length?'<div class="h2">Yaqinda tugaganlar</div>'+r.ended.slice(0,5).map(x=>lot(x)).join(''):'')+
+  btn('auput0','Bezagimni auksionga qo‘yish','wh'))}
+A.y9au=async()=>{const r=await load('Doyse Shop','au.list');if(r)auDraw(r)};
+A.aubid=e=>busy(e,async()=>{const r=await call('au.bid',{l:e.dataset.l,amount:+e.dataset.m},12000);if(r&&r.ok){toast('Stavka qo‘yildi: '+fm(r.lot.p)+' coin');A.y9au()}else if((r&&(r.err||r.e))==='coins')A.coinplus();else auErr(r)});
+A.auoff=e=>busy(e,async()=>{const r=await call('au.off',{l:e.dataset.l},12000);if(r&&r.ok){toast('Lot olindi');A.y9au()}else auErr(r)});
+A.auput0=e=>busy(e,async()=>{const r=await call('au.mine',{},12000);if(!r||!r.ok)return auErr(r);const L=r.can||[];
+ K.sheet(K.shh('coin','y','Auksionga qo‘yish','24 soat')+(L.length?L.map(x=>'<div class="n-sell"><b>'+E(x.n)+'</b><input class="in" id="k-au-'+E(x.id)+'" inputmode="numeric" value="50" aria-label="Boshlang‘ich narx"><button type="button" class="btn yl sm2" data-a="auput" data-k="'+E(x.id)+'">Qo‘yish</button></div>').join(''):'<span class="sm">Qo‘yish uchun bezak yo‘q</span>'))});
+A.auput=e=>busy(e,async()=>{const k=e.dataset.k,st=+(K.R().querySelector('#k-au-'+k)||{}).value||0;if(st<10)return toast('Boshlang‘ich narx kamida 10 coin');const r=await call('au.put',{id:k,start:st},12000);if(r&&r.ok){K.closeSheet();toast('Lot ochildi — 24 soat');A.y9au()}else auErr(r)});
+A.y9mk=async()=>{const r=await load('Kutubxona','mk.home');if(r&&!bzFail(r))mkDraw(r)};
+A.mkform=()=>set(card('<label class="sm" for="k-mkt">Sarlavha</label><input class="in" id="k-mkt" maxlength="60"><label class="sm" for="k-mkx">Matn (100–4000 belgi)</label><textarea class="in" id="k-mkx" rows="8" maxlength="4000"></textarea><label class="sm" for="k-mkp">Narx (10–500 coin)</label><input class="in" id="k-mkp" type="number" inputmode="numeric" min="10" max="500" value="30">'+note('Material tekshiruvdan o‘tgach bozorga chiqadi. Sotuvdan 90 foizi sizga.')+btn('mksend','Tekshiruvga yuborish')));
 A.mksend=e=>busy(e,async()=>{const v=id=>(q$(id)||{}).value||'';const r=await call('mk.add',{title:v('#k-mkt'),text:v('#k-mkx'),price:+v('#k-mkp')},15000);if(!bzFail(r)){mkDraw(r);toast('Tekshiruvga yuborildi')}});
 A.mkbuy=e=>busy(e,async()=>{const id=e.dataset.id,r=await call('mk.buy',{id},12000);if(!bzFail(r)){mkDraw(r);toast('Sotib olindi')}});
-A.mkread=e=>busy(e,async()=>{const r=await call('mk.read',{id:e.dataset.id},12000);if(!bzFail(r))set(seg('mk')+card('<b>'+E(r.title)+'</b>'+note(E(r.n))+'<p style="white-space:pre-wrap">'+E(r.text)+'</p>')+btn('y9mk','‹ Ro‘yxatga','wh'))});
+A.mkread=e=>busy(e,async()=>{const r=await call('mk.read',{id:e.dataset.id},12000);if(!bzFail(r))set(card('<b>'+E(r.title)+'</b>'+note(E(r.n))+'<p style="white-space:pre-wrap">'+E(r.text)+'</p>')+btn('y9mk','‹ Ro‘yxatga','wh'))});
 function shDraw(r){const at=t=>new Date(t).toLocaleString('ru-RU',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
  set('<div class="h2">Ustoz efirlari</div>'+(r.events.length?r.events.map(x=>card('<b>'+E(x.title)+'</b>'+note(at(x.ts)+' · '+(+x.n)+' kishi qatnashadi')+btn('shgo',x.me?'✓ Qatnashaman':'Qatnashaman',x.me?'wh':'yl',' data-id="'+E(x.id)+'" aria-pressed="'+!!x.me+'"'))).join(''):card(note('Hozircha e’lon yo‘q.')))+
   '<div class="h2">Talabalar chiqishi</div>'+r.items.map(x=>card('<b>'+E(x.title)+'</b>'+note(E(x.n)+(x.mine?' · '+WAIT[x.st]:'')+(x.votes?' · ★ '+(+x.avg)+' ('+(+x.votes)+')':''))+(/^\/api\/sahna\/[a-z0-9]{20}\.(webm|mp4|ogg)$/.test(x.aud||'')?'<audio class="chau" controls preload="none" src="'+x.aud+'"></audio>':'')+
