@@ -1377,7 +1377,7 @@ export async function chGoAnnounce(S, t = now()) {
             ? v.top.map((x, i) => md[i] + ' ' + String(x[0]).replace(/[<>&]/g, '') + ' — ' + x[1]).join('\n')
             : 'natijalar hali yo‘q'),
       ).join('\n'),
-    photo = (env.MINI_URL || 'https://mini.doyse.uz') + '/img/chemp-go-2911.jpg',
+    photo = (env.MINI_URL || 'https://mini.doyse.uz') + '/img/chemp-go-2911.jpg?v=2',
     ph = (c, cap, ab) => ({
       m: 'sendPhoto',
       p: { chat_id: c, photo, caption: cap, parse_mode: 'HTML', reply_markup: CH_KB, ...(ab ? { _ab: 1 } : {}) },
