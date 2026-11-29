@@ -54,3 +54,22 @@ Ochiq: saytdagi (kompyuter) o'yinlar hozir tanga bermaydi — ular ham serverda 
 - Tanga 28.11 dan hisoblanadi: har kun akkaunt bo'yicha ⌊to'g'ri javob / 10⌋, kuniga ≤ 30 (`apps/api/src/hamyon.mjs` COIN_RULE). XP/unvon o'zgarmadi.
 - Eski qoldiq, bonus va sarflar nolga tushirildi (`scripts/tanga-qayta-2811.sql`); bezaklar egasida qoldi.
 - Do'kon narxlari ÷10, tanga paketlari ÷10 (so'm o'zgarmadi), AI o'yin 30 tanga, stavkalar 5–500. Bonuslar (kirish, seriya, duel) o'zgarmadi.
+
+## 29.11 — coin sekinlashtirildi (egasi 12-poll, DOY-0037, branch `coin-2911`)
+
+Sabab: bir kunda 600 dan ortiq bepul coin yig'ish mumkin edi, Premium esa 300 coin turardi.
+
+| # | Qaror |
+|---|---|
+| 1–2 | Umrbod topilgani 1000 dan keyin har mukofotning yarmi, 2000 (sof) dan keyin choragi |
+| 3 | Kuniga ko'pi bilan 100 bepul coin: mashq ≤ 30 + bonuslar ≤ 70 (`hamyon.mjs` EARN) |
+| 4–5 | Premium 1500 coin; do'konning qolgan narxlari, jokerlar, qo'shimcha urinish, AI o'yin — ×2 |
+| 6 | A+ coini ham shu kunlik tavanga kiradi |
+| 7 | Duel havolasi 10 coin, kuniga 5 kishi; do'st taklifi 100 coin, oyiga 10 do'st |
+| 8 | Kunlik topshiriq va serial bonusi — akkauntga kuniga bir marta (fan boshiga emas) |
+| 9–10 | Poyga va Mavsum yo'li — faqat topilgan coin (sarf, o'tkazma, qaytarish sanalmaydi) |
+| 11 | Mavjud balans va xaridlar tegilmaydi; bazaga qo'lda yozish yo'q |
+| 12 | Branchda turadi, egasi tasdig'idan keyin prod |
+
+Hamyon: `coin = netOf(cok − o0 + lb + eb) − lb + b − s`. `eb` — bonusdan topilgani, `lb` — eski qoidadagi `b`,
+`b` — xarid, o'tkazma, qaytarish. Tavandan oshgan bonus berilmaydi va keyinga o'tmaydi (bir martalik mukofotlar ham).

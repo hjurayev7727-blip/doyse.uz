@@ -4,7 +4,7 @@
 // kv: y10q_<hafta>_<uid> {id:1}; y10p_<mavsum until>_<uid> {f, p}; y10g_<hafta>_<uid>; y10kz_<kun> post belgisi.
 import { whoAuth } from './premium.mjs';
 import { weekList } from './mini6.mjs';
-import { giveCoins, ownGive } from './v33.mjs';
+import { earnCoins, ownGive } from './v33.mjs';
 import { uidOf, raceTop } from './y9.mjs';
 import { ligaRows, OTM } from './y8.mjs';
 import { weekStart, DAY, tkHour, msgOf, botName } from './engage.mjs';
@@ -138,8 +138,8 @@ export const PUBLIC_Y10 = {
       if (await once(S, 'y10g_' + wk + '_' + w.uid, 'g', 1)) coin = g.coin;
     } else return fail('bad');
     if (!coin) return fail('done');
-    await giveCoins(S, w.pk, coin, 'Vazifa mukofoti');
-    return { ...(await view(S, w)), got: coin };
+    const got = await earnCoins(S, w.pk, coin, 'Vazifa mukofoti');
+    return { ...(await view(S, w)), got };
   },
 };
 

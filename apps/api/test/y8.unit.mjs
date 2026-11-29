@@ -215,8 +215,8 @@ ok(
     bought.yb === b0 + 20 &&
     bought.items[0].q === 0 &&
     bought.orders[0].st === 'new' &&
-    bought.season.mine === 220,
-  'do‘kon: tangaga sotib olindi, poygada topilgan + sarflangan sanaladi (28.11) ' + JSON.stringify(bought),
+    bought.season.mine === 20,
+  'do‘kon: tangaga sotib olindi, poygada faqat topilgan sanaladi (29.11) ' + JSON.stringify(bought),
 );
 await a9('shop.order', { id: bought.orders[0].id, ok: '0' });
 await a9('shop.order', { id: bought.orders[0].id, ok: '0' });
@@ -249,6 +249,19 @@ ok(
   ['coins', undefined].includes((await c9('y9.gift', { stok: U4.stok, code, n: 100 })).err),
   'sovg‘a: balans tekshiriladi',
 );
+{
+  // 29.11: bir martalik mukofot ikki marta berilmaydi
+  const { contestCoins, coinBal } = await import('../src/v33.mjs');
+  const b = await coinBal(mkS(), U.pk),
+    c1 = await contestCoins(mkS(), U.pk, 10, 'c2026-12-06'),
+    c2 = await contestCoins(mkS(), U.pk, 10, 'c2026-12-06');
+  ok(c1 === 10 && c2 === 0 && (await coinBal(mkS(), U.pk)) === b + 10, `bir martalik mukofot: ${c1}, ${c2}`);
+  const { coinSpend } = await import('../src/v33.mjs');
+  // eski hamyondagi belgi — son (m7: 1): yangi kod ham qayta bermasin
+  D.prepare("UPDATE kv SET v = json_set(v, '$.ct_c20261213', 1) WHERE k IN ('w3t_9101', ?)").run('w3_' + U.pk);
+  ok((await contestCoins(mkS(), U.pk, 10, 'c2026-12-13')) === 0, 'eski belgi (son) — qayta berilmaydi');
+  await coinSpend(mkS(), U.pk, c1); // keyingi tekshiruvlar balansi o'zgarmasin
+}
 const { giveCoins } = await import('../src/v33.mjs');
 await giveCoins(mkS(), U.pk, 200);
 await new Promise(z => setTimeout(z, 10100));
@@ -389,7 +402,7 @@ ok((await c9('y9.say', { stok: U.stok, t: 'yana' })).err === 'ban', 'chat: blokl
   put('fu_' + d0 + '_' + V.pk, { b: 1 });
   const cb = await coinBal(mkS(), V.pk),
     m1 = await mo({ k: 'fu', m: 'b' });
-  ok(m1.ok && (await coinBal(mkS(), V.pk)) === cb - 60, 'more: 60 tanga — blits yana ochildi ' + JSON.stringify(m1));
+  ok(m1.ok && (await coinBal(mkS(), V.pk)) === cb - 120, 'more: 120 tanga — blits yana ochildi ' + JSON.stringify(m1));
   await PUBLIC_Y9['y9.shop'](mkS(), { stok: V.stok }); // poygaga qo'shiladi
   const tp = await PUBLIC_Y9['y9.tops'](mkS(), {});
   ok(
@@ -598,7 +611,7 @@ ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
   const s1 = await coinStat(mkS(), S1.pk),
     x1 = await coinStat(mkS(), X1.pk);
   ok(s1.bal - s0.bal === 90 && x0.bal - x1.bal === 100, 'bozor: 10% komissiya');
-  const race = c => c.earned + c.spent - c.mk;
+  const race = c => c.earned; // 29.11: poyga — faqat topilgan
   ok(race(s1) === race(s0) && race(x1) === race(x0), 'bozor: poyga balli o‘zgarmaydi');
   ok((await go('mk.read', { stok: X1.stok, id })).text.startsWith('Konstitutsiyaviy'), 'bozor: xaridor o‘qiydi');
   await AB['sh.event'](mkS(), { title: 'Ochiq efir', at: '2099-01-10 19:00' });

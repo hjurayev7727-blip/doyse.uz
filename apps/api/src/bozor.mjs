@@ -1,12 +1,12 @@
 // 28.11 (egasi 18-poll, 8 va 10): talabalar bozori (konspekt coin evaziga) va «Sahna» (ustoz efiri e'loni + talabalar chiqishi).
-// Hammasi moderatsiyadan o'tadi (admin.doyse.uz → Kontent). Bozor aylanmasi iPhone poygasiga sanalmaydi (hamyon $.mk).
+// Hammasi moderatsiyadan o'tadi (admin.doyse.uz → Kontent). Bozor aylanmasi poygaga sanalmaydi (u topilgan coin emas).
 // kv: mk_list [meta] · mkt_<id> matn · mkown_<uid> [id] · sh_ev [efir] · sh_list [chiqish]
 // shortcut: har ro'yxat bitta kv yozuvida (oxirgi 300); ko'paysa — alohida jadval.
 import { whoAuth } from './premium.mjs';
 import { isKo } from './panel.mjs';
 import { shortName } from './mini6.mjs';
 import { rl } from './sayt4.mjs';
-import { coinSpend, giveCoins, coinBal, coinBanned, mkFlow } from './v33.mjs';
+import { coinSpend, giveCoins, coinBal, coinBanned } from './v33.mjs';
 import { chatBad, uidOf, audioKind } from './y9.mjs';
 import { b64 } from './avatar.mjs';
 import { now, rnd, str, kvUpdate } from './util.mjs';
@@ -127,9 +127,7 @@ export const PUBLIC_BOZOR = {
     }
     if (!x.off) {
       const net = x.price - Math.ceil(x.price * MK.fee);
-      await mkFlow(S, w.pk, x.price); // xaridorning sarfi poygaga sanalmaydi
       await giveCoins(S, x.pk, net, 'Bozorda sotuv');
-      await mkFlow(S, x.pk, net); // sotuvchining daromadi ham
     }
     await patch(S, 'mk_list', x.id, v => {
       v.sold = (v.sold || 0) + 1;

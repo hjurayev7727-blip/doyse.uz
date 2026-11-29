@@ -2,7 +2,7 @@
 // Hamyon — akkauntniki (w3t_<tg>): fan profili bo'lsa walletEnsure (profillar qo'shiladi), bo'lmasa bo'sh akkaunt hamyoni ochiladi.
 // Maydonlar hamyondagi kbd, kbn (16.11: Mini App dagi eski kb.get / kb.olish olib tashlandi — hech kim chaqirmasdi).
 import { who } from './sayt.mjs';
-import { walletEnsure, COK_JSON_SQL } from './hamyon.mjs';
+import { walletEnsure, COK_JSON_SQL, balOf, earnSets } from './hamyon.mjs';
 import { scoreOf, DAY } from './engage.mjs';
 import { COIN } from './v33.mjs';
 import { KB, kbStep } from './kb.mjs';
@@ -25,7 +25,7 @@ async function accWallet(S, tg) {
 async function balance(S, W) {
   const pks = Object.keys(W?.pks || {});
   const ok = pks.length ? (await S.db.prepare(`SELECT ${COK_JSON_SQL} ok`).bind(JSON.stringify(pks)).first()).ok : 0;
-  return Math.max(0, Math.floor(ok - (W?.o0 || 0) + (W?.b || 0) - (W?.s || 0)));
+  return balOf(W || {}, ok);
 }
 
 export const PUBLIC_KBWEB = {
@@ -47,12 +47,13 @@ export const PUBLIC_KBWEB = {
     if (k.got) return { err: 'got', n: k.n };
     const key = 'w3t_' + s.tg,
       add = KB[k.n - 1];
-    const r = await S.db
-      .prepare(
-        "UPDATE kv SET v = json_set(v, '$.b', COALESCE(json_extract(v, '$.b'), 0) + ?, '$.kbd', ?, '$.kbn', ?) WHERE k = ? AND COALESCE(json_extract(v, '$.kbd'), '') <> ?",
-      )
-      .bind(add, day, k.n, key, day)
-      .run();
+    const sets = [...earnSets(add, day), ['$.kbd', `'${day}'`], ['$.kbn', Number(k.n)]],
+      r = await S.db
+        .prepare(
+          `UPDATE kv SET v = json_set(v, ${sets.map(([p, e]) => `'${p}', ${e}`).join(', ')}) WHERE k = ? AND COALESCE(json_extract(v, '$.kbd'), '') <> ?`,
+        )
+        .bind(key, day)
+        .run();
     S.cache.delete(key);
     return r.meta.changes > 0
       ? { ok: 1, n: k.n, add, bal: await balance(S, await S.get(key)) }

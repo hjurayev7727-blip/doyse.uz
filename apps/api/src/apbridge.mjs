@@ -2,13 +2,13 @@
 // Faqat server-server: A+ serveri so'rovni APLUS_SSO_SECRET bilan imzolaydi (x-ap-ts, x-ap-sig) yoki eskicha tanadagi `sec` ga qo'yadi; brauzer chaqira olmaydi.
 // Hamyon — Telegram akkauntga bitta (hamyon.mjs: w3t_<tg>). 26.11 (egasi): DOYSE profili (mem.tg) bo'lmasa ham hamyon ochiladi — pk = 'tg:<tg>'
 // (o'sha w3t_<tg>; keyin DOYSE profili ochilsa walletEnsure uni shu hamyonga qo'shadi). Oldin { err: 'nopk' } — faol A+ talabalarining 66/94 coinsi yozilmasdi.
-// Coin formulasi v33.mjs dagi bilan bir xil: to'g'ri javoblar − o0 + b − s. Berish/yechish/xarid — har kalit bir marta (kv apk_*, 30 kun), belgi va balans bitta batch'da.
+// Coin formulasi v33.mjs dagi bilan bir xil: to'g'ri javoblar − o0 + b − s (hamyon.balOf; berilgan coin kunlik tavan va sekinlashuvga kiradi). Berish/yechish/xarid — har kalit bir marta (kv apk_*, 30 kun), belgi va balans bitta batch'da.
 // node --import ./test/_cfstub.mjs test/apbridge.unit.mjs
-import { walletEnsure, wkOf } from './hamyon.mjs';
+import { walletEnsure, wkOf, balOf, balSql, earnSets } from './hamyon.mjs';
 import { scoreOf } from './engage.mjs';
 import { COIN, SHOP } from './v33.mjs';
 import { capTakeTg } from './xabarcap.mjs'; // 16.11 shartnoma: DOYSE + A+ bot xabarlari umumiy kunlik me'yori
-import { now, rnd, safeEq, hmacHex } from './util.mjs';
+import { now, rnd, safeEq, hmacHex, dayTK } from './util.mjs';
 
 export const AP = { giveMax: 40, spendMax: 2000, sigWin: 300e3, keyTtl: 30 * 864e5 };
 const AP_SHOP = new Set(['fz', 'hat', 'fr_oltin', 'bg']); // A+ do'konida ko'rinadiganlar (seminar yordamlari — DOYSE'ning o'zida)
@@ -33,7 +33,7 @@ async function pkOf(S, tg) {
 async function view(S, pk) {
   const ok = (await scoreOf(S, pk)).cok,
     w = await walletEnsure(S, pk, ok, COIN.welcome);
-  return { ok, w, coin: Math.max(0, Math.floor(ok - (w.o0 || 0) + (w.b || 0) - (w.s || 0))) };
+  return { ok, w, coin: balOf(w, ok) };
 }
 // Bir martalik amal (16.11 audit): kalit belgisi (kv apk_*, {t, x}) va hamyon o'zgarishi — bitta batch (tranzaksiya).
 // Belgi faqat shart (where) bajarilsa yoziladi; hamyon faqat belgida shu chaqiruvning x tokeni bo'lsa o'zgaradi.
@@ -71,7 +71,7 @@ async function who(S, b) {
   return Number.isSafeInteger(tg) && tg > 0 ? { pk: 'tg:' + tg } : { e: { err: 'nopk' } };
 }
 const out = v => ({ ok: 1, coin: v.coin, fz: v.w.fz || 0, own: Object.keys(v.w.own || {}) });
-const BAL = n => `? - ${J('$.o0')} + ${J('$.b')} - ${J('$.s')} >= ${n}`;
+
 
 export const PUBLIC_AP = {
   // Balans, inventar va A+ do'koni
@@ -107,7 +107,7 @@ export const PUBLIC_AP = {
       key = String(b.key || '');
     if (!Number.isInteger(n) || n < 1 || n > AP.giveMax || !KEY.test(key)) return { err: 'arg' };
     await view(S, u.pk); // hamyon bo'lsin
-    const r = await onceApply(S, u.pk, 'apk_' + key, [['$.b', J('$.b') + ' + ' + n]]);
+    const r = await onceApply(S, u.pk, 'apk_' + key, earnSets(n, dayTK()));
     if (r === 'dup') return { err: 'dup' };
     return r === 'ok' ? out(await view(S, u.pk)) : { err: 'retry' };
   },
@@ -119,7 +119,7 @@ export const PUBLIC_AP = {
       key = String(b.key || '');
     if (!Number.isInteger(n) || n < 1 || n > AP.spendMax || !KEY.test(key)) return { err: 'arg' };
     const v = await view(S, u.pk);
-    const r = await onceApply(S, u.pk, 'apk_s_' + key, [['$.s', J('$.s') + ' + ' + n]], BAL(n), [v.ok]);
+    const r = await onceApply(S, u.pk, 'apk_s_' + key, [['$.s', J('$.s') + ' + ' + n]], balSql(v.ok) + ' >= ' + n);
     if (r === 'dup') return { ...out(await view(S, u.pk)), dup: 1 };
     if (r === 'ok') return out(await view(S, u.pk));
     const again = await view(S, u.pk);
@@ -157,7 +157,7 @@ export const PUBLIC_AP = {
     if (!it.cos && (v.w[it.id] || 0) >= (it.max || 1)) return { err: 'max', max: it.max };
     if (v.coin < it.p) return { err: 'coins', need: it.p, have: v.coin };
     const sets = [['$.s', J('$.s') + ' + ' + it.p]];
-    let where = BAL(it.p);
+    let where = balSql(v.ok) + ' >= ' + it.p;
     if (it.cos) {
       sets.push(['$.own.' + it.id, '1']);
       where += ` AND json_extract(v, '$.own.${it.id}') IS NULL`;
@@ -171,7 +171,6 @@ export const PUBLIC_AP = {
       'apk_b_' + (key || u.pk.replace(/[^a-z0-9_-]/gi, '') + '_' + rnd(10)),
       sets,
       where,
-      [v.ok],
     );
     return r === 'ok'
       ? { ...out(await view(S, u.pk)), id: it.id }

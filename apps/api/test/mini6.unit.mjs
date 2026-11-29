@@ -448,7 +448,7 @@ ok(
 D.prepare("INSERT INTO act (pk, day, n, ok) VALUES (?, '2026-01-01', 100, 100)").run(F.pk);
 put('w3t_9001', {
   o0: Number(D.prepare(`SELECT ${cokOf('(?)')} c`).get(F.pk).c), // 28.11: hamyon offseti — tanga birligida (hamyon.mjs COIN_RULE)
-  b: 20,
+  b: 40,
   s: 0,
   xs: 0,
   fz: 0,
@@ -456,14 +456,14 @@ put('w3t_9001', {
   hn: 0,
   own: {},
   pks: { [F.pk]: 1 },
-}); // 20 tanga
+}); // 40 tanga
 r = await call('m6.jk', { stok: F.stok, kind: '50' });
-ok(r.ok && r.coin === 10, '50/50: 20 → 10 tanga — ' + JSON.stringify(r));
+ok(r.ok && r.coin === 20, '50/50: 40 → 20 tanga — ' + JSON.stringify(r));
 r = await call('m6.jk', { stok: F.stok, kind: 'mod' });
-ok(r.e === 'coin' && r.coin === 10 && r.need === JK.mod, 'mod 15 > 10 — coin');
+ok(r.e === 'coin' && r.coin === 20 && r.need === JK.mod, 'mod 30 > 20 — coin');
 ok((await call('m6.jk', { stok: F.stok, kind: 'x' })).e === 'kind', "noma'lum joker — kind");
 const par = await Promise.all([1, 2].map(() => call('m6.jk', { stok: F.stok, kind: '50' })));
-ok(par.filter(x => x.ok).length === 1, 'parallel ikki joker, 10 tanga — faqat bittasi: ' + JSON.stringify(par));
+ok(par.filter(x => x.ok).length === 1, 'parallel ikki joker, 20 tanga — faqat bittasi: ' + JSON.stringify(par));
 
 // --- yordamchilar ---
 ok(

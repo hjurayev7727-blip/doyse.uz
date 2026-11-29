@@ -4,8 +4,46 @@
 import { now } from './util.mjs';
 
 // 28.11 (egasi): coin 28.11 dan — har kun akkaunt bo'yicha ⌊to'g'ri/10⌋, kuniga ≤ 30; oldingi javoblar coin bermaydi.
-// Hamyon formulasi: coin = cok − o0 + b − s, cok — shu qoida bo'yicha son (XP dagi ok emas).
+// Hamyon formulasi: balOf (pastda, EARN); cok — shu qoida bo'yicha son (XP dagi ok emas).
 export const COIN_RULE = { from: '2026-11-28', per: 10, day: 30 };
+// 29.11 (egasi 12-poll, DOY-0037): bepul coin — mashq (≤ 30) + bonus (≤ day) = kuniga ≤ 100; umrbod topilgani s1 dan oshsa
+// har mukofotning yarmi, yana s2 sof coindan keyin choragi. Hamyon: eb — bonusdan topilgani (xom), lb — eski qoidadagi b (topilgan deb
+// sanaladi, faqat sekinlashuv uchun), b — topilmagan kirim (xarid, o'tkazma, qaytarish). coin = netOf(cok − o0 + lb + eb) − lb + b − s.
+export const EARN = { day: 70, s1: 1000, s2: 1000 };
+export const netOf = g =>
+  g <= EARN.s1
+    ? g
+    : EARN.s1 + Math.min(g - EARN.s1, 2 * EARN.s2) / 2 + Math.max(0, g - EARN.s1 - 2 * EARN.s2) / 4;
+const grossOf = (w, cok) => cok - (w.o0 || 0) + (w.lb ?? w.b ?? 0) + (w.eb || 0);
+export const earnedOf = (w, cok) => Math.max(0, Math.floor(netOf(grossOf(w, cok))));
+export const balOf = (w, cok) =>
+  Math.max(0, Math.floor(netOf(grossOf(w, cok)) - (w.lb ?? w.b ?? 0) + (w.b || 0) - (w.s || 0)));
+const J = p => `COALESCE(json_extract(v, '${p}'), 0)`;
+const LB = `COALESCE(json_extract(v, '$.lb'), json_extract(v, '$.b'), 0)`;
+// balOf ning SQL i (atomar yechish sharti uchun); cok — bazadan o'qilgan son
+export const balSql = cok => {
+  const g = `(${Number(cok) || 0} - ${J('$.o0')} + ${LB} + ${J('$.eb')})`,
+    { s1, s2 } = EARN;
+  return `(MIN(${g}, ${s1}) + MAX(MIN(${g} - ${s1}, ${2 * s2}), 0) / 2.0 + MAX(${g} - ${s1 + 2 * s2}, 0) / 4.0 - ${LB} + ${J('$.b')} - ${J('$.s')})`;
+};
+// topilmagan kirim (xarid, o'tkazma, qaytarish): lb muzlatiladi — keyin qo'shilgan b topilgan sanalmaydi
+export const giveSets = n => [
+  ['$.lb', LB],
+  ['$.b', `${J('$.b')} + ${Number(n)}`],
+];
+// topilgan bonus: bugungi qoldiqqa sig'gani eb ga qo'shiladi; gl — shu chaqiruvda berilgani. day — dayTK() satri
+export const earnSets = (n, day) => {
+  const used = `(CASE WHEN json_extract(v, '$.gd') = '${day}' THEN ${J('$.gn')} ELSE 0 END)`,
+    g = `MAX(0, MIN(${Number(n)}, ${EARN.day} - ${used}))`;
+  return [
+    ['$.lb', LB],
+    ['$.eb', `${J('$.eb')} + ${g}`],
+    ['$.gn', `${used} + ${g}`],
+    ['$.gd', `'${day}'`],
+    ['$.gl', g],
+  ];
+};
+
 // pks — profillar to'plami SQL i (masalan «(SELECT value FROM json_each(?))»), alias — act jadvali nomi
 export const cokOf = (pks, a = 'act') =>
   `(SELECT COALESCE(SUM(c), 0) FROM (SELECT MIN(SUM(${a}.ok) / ${COIN_RULE.per}, ${COIN_RULE.day}) c FROM act ${a === 'act' ? '' : a} WHERE ${a}.pk IN ${pks} AND ${a}.day >= '${COIN_RULE.from}' GROUP BY ${a}.day))`;
@@ -32,14 +70,16 @@ export async function pksOf(S, pk) {
     : [pk];
 }
 
-const SUM = ['b', 's', 'xs', 'fz', 'h5', 'hn'],
-  OWN = ['o0', 'own', 'pks', 'ts', ...SUM];
+const SUM = ['b', 'eb', 's', 'xs', 'fz', 'h5', 'hn'],
+  OWN = ['o0', 'lb', 'own', 'pks', 'ts', ...SUM];
 // Profil hamyonini (w, shu profilning to'g'ri javoblari ok) akkaunt hamyoniga qo'shadi: profilning coinsi (okAll − o0 + b − s) aynan o'tadi
 export function fold(W, w, ok) {
   w = w || { o0: ok }; // hamyonsiz profil: o'tgan javoblari coinga aylanmaydi (eski walletEnsure dagi o0 = okTotal kabi)
-  const c = Math.max(0, ok - (w.o0 || 0) + (w.b || 0) - (w.s || 0));
+  const c = Math.max(0, ok - (w.o0 || 0) + (w.b || 0) + (w.eb || 0) - (w.s || 0)),
+    lb = (W.lb ?? W.b ?? 0) + (w.lb ?? w.b ?? 0); // b yig'ilishidan oldin
   for (const f of SUM) W[f] = (W[f] || 0) + (w[f] || 0);
-  W.o0 = (W.o0 || 0) + ok - c + (w.b || 0) - (w.s || 0);
+  W.o0 = (W.o0 || 0) + ok - c + (w.b || 0) + (w.eb || 0) - (w.s || 0);
+  W.lb = lb;
   W.own = { ...w.own, ...W.own };
   // bir martalik belgilar (m7, ct_…), oxirgi xarid (pt), unvon (rk) — kattasi; taqilgan ramka/mavzu, sertifikat id — birinchisi
   for (const [k, v] of Object.entries(w))

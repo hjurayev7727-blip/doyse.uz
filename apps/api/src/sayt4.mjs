@@ -341,7 +341,7 @@ function toEditor(type, d) {
   return { pairs: it.map(x => [x.a, x.b]), pm: it.map(x => x.m || '') };
 }
 
-export const UG_COIN = 30; // 28.11 (egasi): ÷10 (coin sekinlashdi). 26.11: Mini App «Yarat» — Premium/ustoz bo'lmaganlar uchun AI o'yin narxi
+export const UG_COIN = 60; // 28.11 (egasi): ÷10 (coin sekinlashdi). 26.11: Mini App «Yarat» — Premium/ustoz bo'lmaganlar uchun AI o'yin narxi
 export const PUBLIC_SAYT4 = {
   // 129: admin — faqat admin Telegram akkaunti (tg_user r='t') bilan kirgan sayt sessiyasi
   // xavfsizlik: sayt sessiyasi yetarli emas — har kirishda botga 6 xonali kod (5 daqiqa, 5 urinish), token 12 soat (TOKEN_TTL)

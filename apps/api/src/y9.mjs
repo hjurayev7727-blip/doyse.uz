@@ -9,8 +9,8 @@ import { rl } from './sayt4.mjs';
 import {
   coinSpend,
   giveCoins,
+  earnCoins,
   coinHist,
-  mkFlow,
   startBonus,
   coinBal,
   looks,
@@ -110,22 +110,16 @@ async function raceJoin(S, w) {
   }
   if (!s || now() > s.until || s.rows[w.uid]) return;
   await walletEnsure(S, w.pk, (await scoreOf(S, w.pk)).cok); // hamyon (va xush kelibsiz coinsi) qo'shilishdan oldin — poygaga sanalmasin
-  const cs0 = await coinStat(S, w.pk),
-    e0 = cs0.earned,
-    a0 = cs0.earned + cs0.spent,
-    m0 = cs0.mk;
+  const e0 = (await coinStat(S, w.pk)).earned;
   await kvUpdate(S, 'y9season', null, x =>
     !x || x.rows[w.uid]
       ? undefined
-      : { ...x, rows: { ...x.rows, [w.uid]: { n: shortName(w.name).name, pk: w.pk, e0, a0, m0 } } },
+      : { ...x, rows: { ...x.rows, [w.uid]: { n: shortName(w.name).name, pk: w.pk, e0 } } },
   );
 }
 const TOPC = { t: 0, k: '', list: [] };
-const raceScore = async (S, r) => {
-  const c = await coinStat(S, r.pk);
-  const bozor = c.mk - (r.m0 || 0); // 28.11: talabalar bozori aylanmasi sanalmaydi
-  return Math.max(0, (r.a0 != null ? c.earned + c.spent - r.a0 : c.earned - r.e0) - bozor);
-};
+// 29.11 (egasi poll): poyga va Mavsum yo'li — faqat topilgan coin (sarf, o'tkazma, qaytarish sanalmaydi)
+const raceScore = async (S, r) => Math.max(0, (await coinStat(S, r.pk)).earned - (r.e0 || 0));
 export async function raceTop(S, s, n = 20, uid = '') {
   if (!s) return [];
   const key = s.until + ':' + Object.keys(s.rows).length;
@@ -498,8 +492,7 @@ export const PUBLIC_Y9 = {
     if (!w?.tg) return { err: 'auth' };
     const k = ['natija', 'bezak'].includes(b.k) ? b.k : 'natija';
     if (!(await rl(S, 'y9shr:' + k + ':' + w.uid, 1, 86400))) return { ok: 1, coin: 0 };
-    await giveCoins(S, w.pk, 10);
-    return { ok: 1, coin: 10 };
+    return { ok: 1, coin: await earnCoins(S, w.pk, 10) };
   },
   // ---------- 28.11 (egasi 20-poll): bozor — bezaklarni o'zaro coinga sotish, platforma 10% ----------
   // kv bzr: [{l, id, p, pk, n, ts}] — sotuvdagi bezaklar (oxirgi 300)
@@ -559,15 +552,11 @@ export const PUBLIC_Y9 = {
     });
     if (!x || !(await ownGive(S, w.pk, x.id))) {
       await giveCoins(S, w.pk, x0.p, 'Qaytarildi'); // sotilib ketgan yoki bezak allaqachon bor — coin qaytadi
-      await mkFlow(S, w.pk, 2 * x0.p); // yechish va qaytarish poygaga sanalmaydi
       if (x) await ownGive(S, x.pk, x.id);
       return fail(x ? 'owned' : 'sold');
     }
     const net = Math.floor(x.p * 0.9);
     await giveCoins(S, x.pk, net, 'Bozorda sotuv');
-    // 28.11 (egasi): bozor aylanmasi iPhone poygasiga sanalmaydi
-    await mkFlow(S, w.pk, x.p);
-    await mkFlow(S, x.pk, net);
     await coinLog(S, 'bozor', w.pk, x.p, x.pk, x.id);
     return { ok: 1, id: x.id };
   },
@@ -590,7 +579,7 @@ export const PUBLIC_Y9 = {
         .bind(mk, 2000, n)
         .first();
     if (!r) return fail('month');
-    await giveCoins(S, to.pk, n);
+    await earnCoins(S, to.pk, n);
     await coinLog(S, 'ustoz', to.pk, n, w.pk);
     return { ok: 1, n, to: shortName(to.name).name };
   },

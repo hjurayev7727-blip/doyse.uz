@@ -764,17 +764,17 @@ export const PUBLIC_HUB = {
       return { err: 'busy' };
     }
     if (stake) await coinLog(S, 'stavka', w.pk, stake, d.a, d.id);
-    // 28.11 (egasi 20-poll): havola orqali duelga kirgan har yangi odam uchun chaqiruvchiga coin (kuniga 10 tagacha kishi)
+    // 28.11 (egasi 20-poll): havola orqali duelga kirgan har yangi odam uchun chaqiruvchiga coin (kuniga 5 tagacha kishi)
     if (!(await S.get('dji_' + d.a + '_' + w.pk))) {
       await S.set('dji_' + d.a + '_' + w.pk, now());
-      const { giveCoins } = await import('./v33.mjs');
+      const { earnCoins } = await import('./v33.mjs');
       const c = await S.db
         .prepare(
-          "INSERT INTO kv (k, v) VALUES (?1, '1') ON CONFLICT(k) DO UPDATE SET v = CAST(v AS INTEGER) + 1 WHERE CAST(v AS INTEGER) < 10 RETURNING v",
+          "INSERT INTO kv (k, v) VALUES (?1, '1') ON CONFLICT(k) DO UPDATE SET v = CAST(v AS INTEGER) + 1 WHERE CAST(v AS INTEGER) < 5 RETURNING v",
         )
         .bind('djc_' + dayTK() + '_' + d.a)
         .first();
-      if (c) await giveCoins(S, d.a, 20);
+      if (c) await earnCoins(S, d.a, 10);
     }
     return { ok: 1, me: 'b' };
   },

@@ -28,7 +28,7 @@ import { addAct, scoreOf, topWeek, weekStart, msgOf, STREAK_N, HOUR, DAY } from 
 import { capTakeTg } from './xabarcap.mjs';
 import { enqueue } from './outbox.mjs';
 import { ltBump } from './learn.mjs';
-import { xkRecord, coinSpend, giveCoins, pairStreak, Q6, XK6, looks, examSeason } from './v33.mjs';
+import { xkRecord, coinSpend, earnCoins, pairStreak, Q6, XK6, looks, examSeason } from './v33.mjs';
 import { contestId, contestWin, ctFanSuf, duelQs, DUEL_PER } from './center.mjs';
 import { tgOf, wkOf } from './hamyon.mjs';
 import { groupCfg } from './group.mjs';
@@ -36,9 +36,9 @@ import { grMems } from './mem.mjs';
 import { SQ } from './sinov_data.mjs';
 
 // ---------- sozlamalar ----------
-export const MORE = { ai: 30, tq: 60, fu: 60 }; // 28.11: limitdan keyin yana bir marta — coin narxi
+export const MORE = { ai: 60, tq: 120, fu: 120 }; // 28.11: limitdan keyin yana bir marta — coin narxi
 export const TQ = { free: 10, pro: 20, min: 5, day: 3, extra: 3, bonus: 5, bday: 5 }; // mavzu testi: tarif chegarasi, eng kam savol, bepul kunlik soni, yakunlanmagan qo'shimcha boshlash, yakun bonusi (coin, ≥ 5 savol) va kunlik bonus soni
-export const JK = { 50: 10, mod: 15 }; // jokerlar narxi (coin)
+export const JK = { 50: 20, mod: 30 }; // jokerlar narxi (coin)
 export const DUEL6 = { win: 10, day: 5, ttl: 3600e3, pool: 60 }; // g'alaba coinsi, kuniga coinli g'alaba, sessiya muddati, havza hajmi
 const ML_MAX = 5,
   FR_TTL = 3600e3,
@@ -381,7 +381,7 @@ export function mlClean(b) {
 async function bonus(S, w, n, t) {
   if (n < TQ.min) return false;
   const id = w.tg || (await tgOf(S, w.pk)) || w.pk;
-  return !!(await tqTake(S, dayTK(t), id, 'm6bn_', TQ.bday)) && (await giveCoins(S, w.pk, TQ.bonus));
+  return !!(await tqTake(S, dayTK(t), id, 'm6bn_', TQ.bday)) && (await earnCoins(S, w.pk, TQ.bonus));
 }
 // kv JSON obyektiga bitta kalitni atomar yozish (v — qiymat; null — o'chirish). Obyekt ≤ 5000 kalit; to'lgan bo'lsa — false
 export async function jsonPut(S, k, key, v) {
@@ -826,7 +826,7 @@ export const PUBLIC_M6 = {
         )
         .bind('m6dw_' + dayTK(t) + '_' + id, DUEL6.day)
         .first();
-      if (r && (await giveCoins(S, w.pk, DUEL6.win, 'Duel g‘alabasi'))) coin = DUEL6.win;
+      if (r) coin = await earnCoins(S, w.pk, DUEL6.win, 'Duel g‘alabasi');
     }
     const sn = shortName(w.name); // havza: tirik odam natijasi (raqiblar uchun) — 16.11: atomar (parallel yakunlar bir-birini o'chirmaydi)
     await poolPut(S, 'm6dp_' + s.fan, {

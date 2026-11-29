@@ -13,7 +13,7 @@ import { getUser, checkInitData } from './tg.mjs';
 import { issueToken } from './auth.mjs';
 import { enrollments } from './fan.mjs';
 import { memsOfTg } from './mem.mjs';
-import { giveCoins, spendCoins } from './v33.mjs';
+import { earnCoins, spendCoins } from './v33.mjs';
 import { ugNotify, rl, siteAdmin } from './sayt4.mjs';
 import { now, rateOk, dayTK } from './util.mjs';
 import { GROUPS } from './game.mjs';
@@ -348,7 +348,7 @@ async function ugResult(S, g, tg, name, ok, n) {
       const uq = await bump(S, gk, 'uq', 1);
       if (uq > 0 && uq % 100 === 0) {
         const m = (await memsOfTg(S, g.tg))[0];
-        if (m) await giveCoins(S, m.pk, 50);
+        if (m) await earnCoins(S, m.pk, 50);
         await bump(S, gk, 'coins', 50);
       }
     }
