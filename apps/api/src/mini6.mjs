@@ -1072,7 +1072,11 @@ export async function sudRemind(S, t = now()) {
       items.push(
         msgOf(
           tg,
-          '⚖️ <b>Sud zali bugun 20:00 da</b> — 1 soatdan keyin boshlanadi.\nSiz eslatma so‘ragansiz: vaqtida kiring, 20 daqiqa davom etadi.',
+          '⚖️ <b>Sud zali bugun ' +
+            new Date(contestWin(cid).open + 5 * HOUR).toISOString().slice(11, 16) +
+            ' da</b> — 1 soatdan keyin boshlanadi.\nSiz eslatma so‘ragansiz: vaqtida kiring, ' +
+            Math.round((contestWin(cid).close - contestWin(cid).open) / 60e3) +
+            ' daqiqa davom etadi.',
           kb,
         ),
       );
