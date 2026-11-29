@@ -1408,7 +1408,7 @@ export async function chGoAnnounce(S, t = now()) {
 
 // 29.11 (egasi): sertifikat chempionati TOP-3 ga coin (100/90/80, contestCoins — bir marta), 23:03 dan keyin birinchi so'rovda yoki 23:30 cron
 export async function chSertAward(S, t = now()) {
-  if (t < Date.parse('2026-11-29T18:03:00Z') || dayTK(t) !== CH_DAY) return null;
+  if (t < Date.parse('2026-11-29T18:03:00Z') || t > Date.parse('2026-12-01T00:00:00Z')) return null;
   if (
     !(await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('ch_sert_pz', String(t)).run()).meta
       .changes
