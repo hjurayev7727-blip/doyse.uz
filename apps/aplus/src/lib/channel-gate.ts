@@ -42,9 +42,9 @@ export async function channelStatus(userId: string, telegramId: number | null, f
   return { member, bonus };
 }
 
-/** Darvoza kerakmi: Premium emas va a'zoligi aniq «yo'q». Premiumda ham tekshiriladi (6 soat kesh) —
- * kanaldan kelib A+ ni birinchi ochgan (sinov Premiumi bor) odamga +3 kun shu yerda qo'shiladi (28.10 poll) */
-export async function needsChannelGate(userId: string, telegramId: number | null, premium: boolean): Promise<boolean> {
+/** Darvoza kerakmi: a'zoligi aniq «yo'q». 30.11 (egasi, DOY-0039): Premium va VIP ham a'zo bo'lishi shart.
+ * Kanaldan kelib A+ ni birinchi ochgan odamga +3 kun shu yerda qo'shiladi (28.10 poll) */
+export async function needsChannelGate(userId: string, telegramId: number | null): Promise<boolean> {
   const s = await channelStatus(userId, telegramId);
-  return !premium && s ? !s.member : false;
+  return s ? !s.member : false;
 }

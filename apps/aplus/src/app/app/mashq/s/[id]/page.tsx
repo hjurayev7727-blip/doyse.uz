@@ -43,7 +43,7 @@ export default async function PracticeSession({ params }: PageProps<"/app/mashq/
 
   // v7: kanal darvozasi — mashq/takrorlash/kunlik (diagnostika va ustoz vazifasida yo'q)
   const channelGate = attempt.label !== "diagnostic" && attempt.mode !== "assignment"
-    ? await needsChannelGate(profile.id, profile.telegram_id, Boolean(premium)).catch(() => false)
+    ? await needsChannelGate(profile.id, profile.telegram_id).catch(() => false)
     : false;
   const byId = new Map((rows ?? []).map((q) => [Number(q.id), q]));
   const script = scriptOf(profile);

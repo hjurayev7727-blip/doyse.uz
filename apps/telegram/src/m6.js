@@ -756,10 +756,10 @@ function askAfterDaily(){const t=tgw();if(KOM()||LSG('ask1')||!t||t.web||!R.quer
  sheet(shh('bell','y','Bir qadam qoldi','birinchi vazifa bajarildi')+(wa?'<p style="font-weight:600">Seriya eslatmasi uchun bot sizga yozishi kerak: vazifa bajarilmagan kuni bitta eslatma keladi.</p><button type="button" class="btn yl" data-a="wa">Botga ruxsat berish</button>':'')+
   (ch?'<p style="font-weight:600">Ustoz kanalida yangiliklar va kunlik savollar chiqadi.</p><button type="button" class="btn '+(wa?'wh':'yl')+'" data-a="chn">Kanalga a’zo bo‘lish</button>':'')+'<button type="button" class="btn dkb sm2" data-a="close">Keyinroq</button>')}
 
-/* 29.11 (DOY-0039, egasi): @huquq_juraev ga majburiy a'zolik — Telegram'dagi bepul talabaga, birinchi faollikdan keyin.
+/* 29.11 (DOY-0039, egasi): @huquq_juraev ga majburiy a'zolik — Telegram'dagi har bir talabaga (30.11: Premium va VIP ham), birinchi faollikdan keyin.
    Yopilmaydi: Orqaga/Esc ishlamaydi, surib yopish o'chiq. Tasdiq 1 soat eslab qolinadi; bonusni olib chiqib ketganga — coinsiz matn. */
 const CG_TTL=36e5;
-function cgNeed(){const t=tgw();return !!(t&&!t.web&&t.initData&&!KOM()&&S.T&&!pro()&&(LSG('dt1')||+((S.H||{}).xp)>0)&&Date.now()-(+LSG('chnOk')||0)>CG_TTL)}
+function cgNeed(){const t=tgw();return !!(t&&!t.web&&t.initData&&!KOM()&&(LSG('dt1')||+((S.H||{}).xp)>0)&&Date.now()-(+LSG('chnOk')||0)>CG_TTL)}
 async function chnGate(){if(!cgNeed()||R.querySelector('#k-cg')||chnGate.b)return;chnGate.b=1;
  try{const r=await call('chn.sub',{});if(!r||!r.ok)return;   // tarmoq xatosi — to'smaymiz
   if(r.sub){LSS('chnOk',Date.now());if(r.bonus)toast('+'+r.bonus+' kun Premium — kanal a’zoligi uchun');return}

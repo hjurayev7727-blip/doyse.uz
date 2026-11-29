@@ -90,7 +90,7 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
   ]);
   const [disc, gate, exam, friends] = await Promise.all([
     activeDiscount(userId).catch(() => null),
-    needsChannelGate(userId, profile.telegram_id, Boolean(premium)).catch(() => false),
+    needsChannelGate(userId, profile.telegram_id).catch(() => false),
     examDate(),
     friendsOf(userId).catch(() => []),
   ]);
