@@ -1416,3 +1416,25 @@ html.m6dk #m6 .n-apps .n-ico{background:var(--k-chip)}
 .k-ai img{width:64px;height:auto;filter:drop-shadow(0 6px 10px var(--k-sh))}
 #m6 .k-t3{grid-template-columns:repeat(3,1fr)}
 .k-strk .tx{justify-content:center}
+.k-mini{flex:0 0 62%;scroll-snap-align:start;border:0;padding:0;text-align:left;font:inherit;color:var(--k-ink);background:var(--k-card);border-radius:22px;overflow:hidden}
+.k-mini .art{display:block;aspect-ratio:16/9}.k-mini .art img{width:100%;height:100%;object-fit:cover;display:block}
+.k-mini .row{display:flex;align-items:center;gap:10px;padding:10px 12px}
+.k-mini .row .ic{width:42px;height:42px;border-radius:12px;background:var(--k-chip);display:grid;place-items:center;flex:0 0 42px}.k-mini .row .ic img{width:34px;height:34px;object-fit:contain}
+.k-mini .row b{font-size:1rem;display:block}.k-mini .row small{color:var(--k-mute);font-weight:700;font-size:.8125rem}
+.k-list{background:var(--k-card);border-radius:24px;padding:4px 14px}
+.k-li{display:flex;align-items:center;gap:12px;width:100%;padding:10px 0;border:0;border-bottom:1px solid var(--k-line);background:none;font:inherit;color:var(--k-ink);text-align:left}
+.k-li:last-child{border-bottom:0}
+.k-li .ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;flex:0 0 56px;background:var(--k-chip)}
+.k-li .ic img{width:46px;height:46px;object-fit:contain}
+.k-li b{flex:1;font-size:1.0625rem}
+.k-li .pp{background:var(--k-pu-l);color:var(--k-tc0);font-weight:800;border-radius:999px;padding:8px 14px;font-size:.875rem}
+.k-li .ic.g1,.k-li .ic.g7{background:var(--k-pu-l)}.k-li .ic.g2{background:var(--k-grn-l)}.k-li .ic.g3{background:var(--k-or-l)}.k-li .ic.g4,.k-li .ic.g0{background:var(--k-brand-l)}.k-li .ic.g5{background:var(--k-bl-l)}.k-li .ic.g6{background:var(--k-red-l)}
+.k-gc .n-kod{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.k-gc .n-kod .ic{border:0}
+.k-gc .n-kod input{flex:1;min-width:0;height:46px;border:0;border-radius:14px;background:var(--k-white);color:var(--k-ink);font:inherit;font-weight:800;font-size:1.125rem;letter-spacing:.2em;text-align:center}
+.k-gc .n-kod .play{border:0;font:inherit}
+.k-gc .n-kod .err{flex-basis:100%;color:var(--k-white);font-weight:700}
+.k-gc[role="button"]{cursor:pointer}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.k-gc.mk .art{background:radial-gradient(circle at 50% 60%,var(--k-wh16),transparent 70%)}
+.k-gc.mk .art img{object-fit:contain;padding:14px 0 26px}
