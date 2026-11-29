@@ -133,7 +133,10 @@ export class TgOutbox extends DurableObject {
             Date.now(),
           );
       }
-      if (!(await this.ctx.storage.getAlarm())) await this.ctx.storage.setAlarm(Date.now() + 50);
+      // 29.11: vaqti belgilangan xabar (at) budilnikni kelajakka surgan bo'lsa ham, yangi xabar kutib qolmasin — eng yaqin vaqtga
+      const cur = await this.ctx.storage.getAlarm(),
+        next = Math.max(Date.now() + 50, Math.min(...all.slice(0, OB_MAX).map(it => Number(it.at) || 0)));
+      if (!cur || cur > next) await this.ctx.storage.setAlarm(next);
       return Response.json({ ok: 1 });
     }
     if (u.pathname === '/info') {
