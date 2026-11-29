@@ -194,7 +194,7 @@ const chList = cid => (isCh(cid) ? (/_dhn$/.test(cid) ? CH.dhn : cid.length === 
 const chSuf = (b, t) => (isCh(contestId(t)) ? ({ jh: '', dhn: '_dhn' }[b?.fan] ?? null) : null);
 export function contestWin(cid) {
   const d0 = Date.parse(cid.slice(1, 11) + (isCh(cid) ? 'T21:00:00Z' : 'T20:00:00Z')) - 5 * HOUR,
-    m = isCh(cid) ? 75 : 20; // 29.11: chempionat 22:15 gacha uzaytirildi (egasi 4-poll), shaxsiy vaqt 30 daqiqa (ctMin)
+    m = isCh(cid) ? 105 : 20; // 29.11: chempionat 22:15 gacha uzaytirildi (egasi 4-poll), shaxsiy vaqt 30 daqiqa (ctMin)
   return { open: d0, close: d0 + m * 60e3, grace: d0 + (m + 2) * 60e3 };
 }
 const contestQs = cid => pickSet([], 20, cid);
@@ -1328,7 +1328,7 @@ export async function chAnnounce(S, t = now()) {
 
 // 29.11 (egasi, 4-poll): «Chempionat boshlandi» — ikkala bot foydalanuvchilariga va kanalga oraliq natijalar (TOP-3 + qatnashchilar) bilan.
 // Deploydan keyingi birinchi so'rovda bir marta (kv belgisi), 22:15 dan keyin yuborilmaydi.
-const CH_T2215 = Date.parse('2026-11-29T17:15:00Z');
+const CH_T2215 = Date.parse('2026-11-29T17:45:00Z');
 export const CH_GO =
   '🔥 <b>CHEMPIONAT BOSHLANDI — HOZIROQ QO‘SHILING!</b>\n\nDoyse yakshanba chempionati jonli davom etmoqda:\n\n⚖️ <b>Jinoyat huquqi</b> — 22:15 gacha · 30 savol\n🏛 <b>Davlat va huquq nazariyasi</b> — 22:15 gacha · 30 savol\n🎓 <b>Huquq milliy sertifikati</b> — 23:00 gacha · 45 talik\n\n🥇 Har yo‘nalishda TOP-3 g‘olibga coin. Har kim bir marta ishlaydi.\n\n👇 Yo‘nalishni tanlang — test darhol ochiladi.\n\n📢 @huquq_juraev · 🤖 @doyse_uz_bot';
 async function chTop(S) {
