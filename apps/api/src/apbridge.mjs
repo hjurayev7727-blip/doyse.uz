@@ -72,7 +72,6 @@ async function who(S, b) {
 }
 const out = v => ({ ok: 1, coin: v.coin, fz: v.w.fz || 0, own: Object.keys(v.w.own || {}) });
 
-
 export const PUBLIC_AP = {
   // Balans, inventar va A+ do'koni
   async 'ap.w'(S, b) {

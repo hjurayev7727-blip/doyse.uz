@@ -96,7 +96,10 @@ ok((await call('ap.spend', { tg: 777, n: 1999, key: 'katta_s1' })).err === 'coin
 // 29.11: bonus kuniga ko'pi bilan EARN.day — keyingi xaridlar uchun hamyon topilmagan kirim bilan to'ldiriladi
 for (let i = 0; i < 3; i++) await call('ap.give', { tg: 777, n: 40, key: 'tld_' + i });
 ok((await call('ap.w', { tg: 777 })).coin === c0 + 70 - 10, 'A+ coini ham kunlik tavanga kiradi');
-const fill = () => D.prepare("UPDATE kv SET v = json_set(v, '$.lb', COALESCE(json_extract(v, '$.lb'), json_extract(v, '$.b')), '$.b', json_extract(v, '$.b') + 800) WHERE k = 'w3t_777'").run();
+const fill = () =>
+  D.prepare(
+    "UPDATE kv SET v = json_set(v, '$.lb', COALESCE(json_extract(v, '$.lb'), json_extract(v, '$.b')), '$.b', json_extract(v, '$.b') + 800) WHERE k = 'w3t_777'",
+  ).run();
 fill();
 const fz = await call('ap.buy', { tg: 777, id: 'fz' });
 ok(fz.ok === 1 && fz.fz === 1, 'muzlatgich sotib olindi');

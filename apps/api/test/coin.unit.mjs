@@ -7,8 +7,7 @@ const D = new DatabaseSync(':memory:');
 D.exec('CREATE TABLE kv (k TEXT PRIMARY KEY, v TEXT NOT NULL)');
 const put = w => D.prepare("INSERT OR REPLACE INTO kv VALUES ('w', ?)").run(JSON.stringify(w));
 const get = () => JSON.parse(D.prepare('SELECT v FROM kv').get().v);
-const run = sets =>
-  D.exec(`UPDATE kv SET v = json_set(v, ${sets.map(([p, e]) => `'${p}', ${e}`).join(', ')})`);
+const run = sets => D.exec(`UPDATE kv SET v = json_set(v, ${sets.map(([p, e]) => `'${p}', ${e}`).join(', ')})`);
 const sqlBal = cok => D.prepare(`SELECT ${balSql(cok)} b FROM kv`).get().b;
 
 assert.deepEqual([500, 1000, 3000, 3400].map(netOf), [500, 1000, 2000, 2100]);

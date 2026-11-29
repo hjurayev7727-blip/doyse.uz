@@ -11,9 +11,7 @@ export const COIN_RULE = { from: '2026-11-28', per: 10, day: 30 };
 // sanaladi, faqat sekinlashuv uchun), b — topilmagan kirim (xarid, o'tkazma, qaytarish). coin = netOf(cok − o0 + lb + eb) − lb + b − s.
 export const EARN = { day: 70, s1: 1000, s2: 1000 };
 export const netOf = g =>
-  g <= EARN.s1
-    ? g
-    : EARN.s1 + Math.min(g - EARN.s1, 2 * EARN.s2) / 2 + Math.max(0, g - EARN.s1 - 2 * EARN.s2) / 4;
+  g <= EARN.s1 ? g : EARN.s1 + Math.min(g - EARN.s1, 2 * EARN.s2) / 2 + Math.max(0, g - EARN.s1 - 2 * EARN.s2) / 4;
 const grossOf = (w, cok) => cok - (w.o0 || 0) + (w.lb ?? w.b ?? 0) + (w.eb || 0);
 export const earnedOf = (w, cok) => Math.max(0, Math.floor(netOf(grossOf(w, cok))));
 export const balOf = (w, cok) =>

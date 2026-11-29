@@ -41,7 +41,19 @@ import { openTopics } from './dhn.mjs';
 import { contestId, contestWin, contestFmt } from './center.mjs';
 import { SERIAL } from './serial_data.mjs';
 import { tgApi } from './outbox.mjs';
-import { walletEnsure as hamyon, wkOf, pksOf, tgOf, COIN_RULE, balOf, earnedOf, balSql, earnSets, giveSets, EARN } from './hamyon.mjs';
+import {
+  walletEnsure as hamyon,
+  wkOf,
+  pksOf,
+  tgOf,
+  COIN_RULE,
+  balOf,
+  earnedOf,
+  balSql,
+  earnSets,
+  giveSets,
+  EARN,
+} from './hamyon.mjs';
 
 // ---------- sozlamalar (docs/API-v33-S1.md da hujjatlangan) ----------
 export const RANKS33 = [
@@ -973,7 +985,8 @@ async function home(S, w, b) {
     )
       up = { from: RANKS33[wal.rk]?.[0] || 'bronza', to: rk.k, name: rk.name };
     const bonus = await streakBonus(S, w.pk, st.streak, wal);
-    const late = wal.q && (wal.gd !== dayTK() || wal.gn < EARN.day) ? await addCoins(S, w.pk, 0, undefined, PENDING) : 0;
+    const late =
+      wal.q && (wal.gd !== dayTK() || wal.gn < EARN.day) ? await addCoins(S, w.pk, 0, undefined, PENDING) : 0;
     if (bonus || late || up) wal = (await walGet(S, w.pk)) || wal;
   }
   // 28.11: bog'liq bo'lmagan o'qishlar parallel (Bosh sahifa tezligi)
@@ -1543,12 +1556,7 @@ export async function spendCoins(S, pk, n, why = 'Xarid') {
   if (isKo(pk)) return false;
   const ok = (await scoreOf(S, pk)).cok;
   await walletEnsure(S, pk, ok);
-  const done = await wAtomic(
-    S,
-    pk,
-    [['$.s', J('$.s') + ' + ' + n]],
-    `${balSql(ok)} >= ${n}`,
-  );
+  const done = await wAtomic(S, pk, [['$.s', J('$.s') + ' + ' + n]], `${balSql(ok)} >= ${n}`);
   if (done) await histAdd(S, pk, -n, why);
   return done;
 }
@@ -1557,12 +1565,7 @@ export async function coinSpend(S, pk, n, why = 'Xarid') {
   if (isKo(pk)) return { ok: false, coin: 0 };
   const ok = (await scoreOf(S, pk)).cok;
   await walletEnsure(S, pk, ok);
-  const done = await wAtomic(
-    S,
-    pk,
-    [['$.s', J('$.s') + ' + ' + n]],
-    `${balSql(ok)} >= ${n}`,
-  );
+  const done = await wAtomic(S, pk, [['$.s', J('$.s') + ' + ' + n]], `${balSql(ok)} >= ${n}`);
   if (done) await histAdd(S, pk, -n, why);
   return { ok: done, coin: coinsOf((await walGet(S, pk)) || {}, ok) };
 }
