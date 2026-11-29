@@ -406,6 +406,7 @@ function tick(){clearInterval(tmrI);const o=Z.o;if(!o.sec)return;
   if(s<=0){clearInterval(tmrI);if(per){if(Z.ans===null)answer(-1)}else{Z.timeUp=1;result()}}};
  f();if(per&&Z.ans!==null)return;tmrI=setInterval(f,500)}
 function answer(a){if(!Z||Z.ans!==null)return;const q=Z.qs[Z.i],g=a!==-1&&isOk(q,a);Z.ans=a;Z.res[Z.i]=g;Z.al[Z.i]=a;
+ if(Z.o.kind==='contest'){Z.res[Z.i]=null;hap('ok');return A.next()}   // 29.11: musobaqada to‘g‘ri javob mijozda yo‘q — «xato» ko‘rsatilmaydi, ball serverdan
  if(g){Z.ok++;Z.combo++}else{Z.combo=0;if(Z.hp!=null)Z.hp=Math.max(0,Z.hp-1)}
  if(Z.o.kind==='dt'&&!KOM())callR('dt.ans',{i:Z.o.idx[Z.i],j:typeof a==='number'?a:-1}).then(r=>{if(r&&r.res)Z&&(Z.dtRes=r.res),S.dtRes=r.res});
  hap(g?'ok':'no');qDraw();fx(g)}
@@ -442,6 +443,7 @@ async function result(){clearInterval(tmrI);if(!Z)return;const o=Z.o,tot=o.sec&&
  const X=await finish(o,res,ok,tot);Z=null;RQ.X=X;
  // m6.tq.done / m6.sinov.done: to‘g‘riligini server baholaydi — ekran va yulduzlar server javobidan (mijoz hisobi faqat zaxira)
  if(X.list){const by=new Map(X.list.map(x=>[String(x.id),!!x.ok]));RQ.res=RQ.qs.map((q,i)=>by.has(String(q.id))?by.get(String(q.id)):RQ.res[i])}
+ if(o.kind==='contest'&&X.score!=null){ok=+X.score;pc=Math.round(ok*100/Math.max(1,tot));RQ.ok=ok;RQ.pc=pc}
  if(X.right!=null){ok=+X.right;pc=Math.round(ok*100/Math.max(1,tot));RQ.ok=ok;RQ.pc=pc}
  if(o.kind==='dt'||o.kind==='ser'||o.kind==='tq'||o.kind==='sv'||o.kind==='diag'||o.kind==='duel'||o.kind==='blitz')refresh();
  const T=topics(),nextT=o.kind==='tq'&&o.ti!=null&&o.ti<T.length-1;
