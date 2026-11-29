@@ -20,7 +20,14 @@ const BATCH = 25,
   OB_MAX = 2000; // OB_MAX — bitta /add so'rovida qabul qilinadigan xabarlar
 
 export async function tgApi(env, method, params, file) {
-  if (!env.BOT_TOKEN) return { ok: false, description: 'no token' };
+  // 29.11 (DOY-0038): _ab — A+ boti nomidan (APLUS_BOT_TOKEN), _d — vaqti belgilangan xabar (navbatda boshqa xabarlarni ushlamaydi)
+  const tok = params?._ab ? env.APLUS_BOT_TOKEN : env.BOT_TOKEN;
+  if (params && (params._ab || params._d)) {
+    params = { ...params };
+    delete params._ab;
+    delete params._d;
+  }
+  if (!tok) return { ok: false, description: 'no token' };
   if (webTg(params?.chat_id)) return { ok: true, result: { message_id: 0 }, muted: true }; // 14.11: veb-hisobda Telegram yo'q — yuborilmaydi, navbat qatori yopiladi
   const internal = params && params._i;
   if (internal) {
@@ -35,7 +42,7 @@ export async function tgApi(env, method, params, file) {
     Number(params?.chat_id) !== DHN_CHAT_ID
   )
     return { ok: true, result: { message_id: 0 }, muted: true }; // navbat qatori ham «yuborildi» deb o'chadi
-  const url = (env.TG_API || 'https://api.telegram.org') + '/bot' + env.BOT_TOKEN + '/' + method;
+  const url = (env.TG_API || 'https://api.telegram.org') + '/bot' + tok + '/' + method;
   let init;
   if (file) {
     // sendDocument: {name, text} yoki {name, data: Uint8Array, type} (v14: gzip)
@@ -97,7 +104,7 @@ export class TgOutbox extends DurableObject {
           String(it.m),
           JSON.stringify(it.p),
           it.f ? JSON.stringify(it.f) : null,
-          Date.now(),
+          Number(it.at) || Date.now(),
         );
       }
       if (drop > 0) {
@@ -144,12 +151,13 @@ export class TgOutbox extends DurableObject {
     const held = new Map(); // chat_id -> {id, at} (eng birinchi kutayotgan xabar)
     for (const h of sql.exec('SELECT id, at, p FROM q WHERE at > ? ORDER BY id', now).toArray()) {
       let c;
+      let d;
       try {
-        c = JSON.parse(h.p).chat_id;
+        ({ chat_id: c, _d: d } = JSON.parse(h.p));
       } catch {
         continue;
       }
-      if (!held.has(c)) held.set(c, { id: h.id, at: h.at });
+      if (!d && !held.has(c)) held.set(c, { id: h.id, at: h.at });
     }
     let wait = 0;
     for (const r of rows) {
@@ -184,8 +192,9 @@ export class TgOutbox extends DurableObject {
         (code === 400 && /chat not found|user is deactivated|PEER_ID_INVALID/i.test(res.description || ''))
       ) {
         sql.exec('DELETE FROM q WHERE id = ?', r.id);
-        if (p.chat_id > 0) blocked.push([p.chat_id, blockVal(res)]);
-        else if (db) {
+        if (p.chat_id > 0) {
+          if (!p._ab) blocked.push([p.chat_id, blockVal(res)]);
+        } else if (db) {
           const st = chatFixStmt(db, p.chat_id, res);
           if (st) chatSt.push(st);
         } // guruhdan chiqarilgan — keyin qayta urinilmaydi
