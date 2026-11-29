@@ -253,6 +253,8 @@ const { giveCoins } = await import('../src/v33.mjs');
 await giveCoins(mkS(), U.pk, 200);
 await new Promise(z => setTimeout(z, 10100));
 const gf = await c9('y9.gift', { stok: U.stok, code, n: 90 });
+const h9 = await c9('y9.hist', { stok: U.stok });
+ok(h9.ok && h9.list.some(x => x.n === -90 && x.w === 'Sovg‘a yuborildi'), 'tarix: sovg‘a chiqimi yozildi');
 ok(gf.ok && gf.sent === 81, 'sovg‘a: 10% komissiya bilan yetdi ' + JSON.stringify(gf));
 await new Promise(z => setTimeout(z, 10100));
 ok((await c9('y9.gift', { stok: U.stok, code, n: 20 })).err === 'daymax', 'sovg‘a: kunlik chegara');
