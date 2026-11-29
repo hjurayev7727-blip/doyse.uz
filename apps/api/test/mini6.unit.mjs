@@ -10,6 +10,7 @@ import { CH_DAY } from '../src/center.mjs';
 import { dayTK } from '../src/util.mjs';
 import { PUBLIC_V33 } from '../src/v33.mjs';
 import { SQ } from '../src/sinov_data.mjs';
+import { contestWin } from '../src/center.mjs';
 import { cokOf } from '../src/hamyon.mjs';
 
 const D = new DatabaseSync(':memory:');
@@ -533,7 +534,7 @@ await Promise.all([V, F].map(u => call('m6.sud.join', { stok: u.stok, on: 1 })))
 ok((await call('m6.sud', { stok: V.stok })).n === 2, 'Sud zali: parallel yozilish — ikkalasi ham qoldi (atomar)');
 const sent = [],
   cid = sd.cid,
-  open = Date.parse(cid.slice(1, 11) + 'T15:00:00Z');
+  open = contestWin(cid).open; // 29.11 chempionati 21:00 da — vaqt contestWin dan
 const env = {
   BOT_TOKEN: 'x',
   OUTBOX: {
