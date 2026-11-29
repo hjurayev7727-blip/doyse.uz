@@ -1,4 +1,4 @@
-/* DOYSE v33 — sinfxona doskasi (C3). Faqat ko'rsatadi: hech qanday seminar amali yo'q (kalit ham «faqat ko'rish»).
+/* Doyse v33 — sinfxona doskasi (C3). Faqat ko'rsatadi: hech qanday seminar amali yo'q (kalit ham «faqat ko'rish»).
    Oqim: dk.qr (katta QR) → ustoz skanerlaydi (dk.pair {scan}) → dk.poll → kalit localStorage da (eslab qolinadi)
    → dk.live (cur) → WebSocket role=t + auth → {t:'bd'} holat / {t:'ba'} javoblar soni; uzilsa — oxirgi holat + dk.view so'rovi.
    Eski 4 raqamli kod (dk.new) — «Kod bilan ulash»; eski (seminar yurituvchi) kalit bilan — avvalgi iframe (shtab?dk=) yo'li.
@@ -221,12 +221,12 @@ function renderPair(r) {
       '</div><div style="margin-top:18px;font-size:22px;opacity:.6;font-weight:700" id="pt"></div></div>';
   const steps = code
     ? [
-        'Ustoz telefonida DOYSE → Seminar → «Doskani ulash»',
+        'Ustoz telefonida Doyse → Seminar → «Doskani ulash»',
         '«Kod bilan» → shu 4 raqamni kiriting',
         'Hammasi — savollar shu yerda ko‘rinadi',
       ]
     : [
-        'Ustoz telefonida DOYSE → Seminar → «Doskani ulash»',
+        'Ustoz telefonida Doyse → Seminar → «Doskani ulash»',
         'Shu QR kodni skanerlang',
         'Hammasi — savollar shu yerda ko‘rinadi',
       ];
@@ -322,7 +322,7 @@ function slidePaint() {
   else {
     const N = NEWS[i - t];
     h =
-      '<div class="blbl">📣 DOYSE yangiliklari</div><div style="font-size:120px;line-height:1;margin:40px 0 30px">' +
+      '<div class="blbl">📣 Doyse yangiliklari</div><div style="font-size:120px;line-height:1;margin:40px 0 30px">' +
       N[0] +
       '</div><div class="dsp" style="font-size:56px;font-weight:800;margin-bottom:22px">' +
       N[1] +

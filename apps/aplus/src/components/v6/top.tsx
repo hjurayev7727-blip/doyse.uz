@@ -7,7 +7,7 @@ import { DoyseFolder } from "@/components/logo";
 export function MobileTop({ script, framed = false, action = setScript, coins }: { script: "latin" | "cyrillic"; framed?: boolean; action?: (fd: FormData) => Promise<void>; coins?: number | null }) {
   return (
     <header className="v6-top lg-s lg:hidden" style={framed ? { borderTop: "4px solid var(--navy)" } : undefined}>
-      <Link href="/app" aria-label="DOYSE — bosh sahifa" className="flex items-center gap-2">
+      <Link href="/app" aria-label="Doyse — bosh sahifa" className="flex items-center gap-2">
         <DoyseFolder size={32} />
         <b className="hd-n">Doyse</b>
       </Link>

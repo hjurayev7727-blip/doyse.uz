@@ -1,4 +1,4 @@
-/* DOYSE v15 — shtab «📊 Faollik»: kim faol, kim yo'q (arxiv + jurnal + mustaqil ish), jamoa ligasini 100 ballik shkalada tiklash.
+/* Doyse v15 — shtab «📊 Faollik»: kim faol, kim yo'q (arxiv + jurnal + mustaqil ish), jamoa ligasini 100 ballik shkalada tiklash.
    shtab.html globallari: $, esc, adm, GROUPS (+ leads.js dagi xlsx bo'lsa — Excel, aks holda CSV).
    Server: act.report, act.inactive, liga.rebuild (src/activity.mjs). */
 const AV = {

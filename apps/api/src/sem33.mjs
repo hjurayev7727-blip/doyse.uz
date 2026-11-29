@@ -1,5 +1,5 @@
 import { contestNudge } from './center.mjs';
-// DOYSE v33 — S2: seminar serveri (docs/QARORLAR-v33.md «Qo'shimcha 8-poll», «Doska + yangi g'oyalar»; API — docs/API-v33-S2.md).
+// Doyse v33 — S2: seminar serveri (docs/QARORLAR-v33.md «Qo'shimcha 8-poll», «Doska + yangi g'oyalar»; API — docs/API-v33-S2.md).
 //   1) Seminar konstruktori: aniq reja [{k, n}] — bosqichlar tartibi va har bosqich savollar soni; 3 shablon (Klassik, O'yinli, Tezkor) + «Avto»;
 //      «Mening rejalarim» (kv spl_<egasi>, ≤ 20) va oxirgi reja (kv lp33_<egasi>_<fan> — «1 bosishda seminar»).
 //      Bosqich o'rinlari o'zgarmagan: a b c d z (ball, dalil chegarasi — o'rin bo'yicha, site/score.js). JH: ⚖️ Verdikt doim oxirgi (z), yana ≤ 4 bosqich.

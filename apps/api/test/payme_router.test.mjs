@@ -130,7 +130,7 @@ for (const [pre, url, sec] of [
     CALLS,
   });
 }
-// noto'g'ri format (8 belgi, kichik harf) — uzatilmaydi, DOYSE o'zi: -31050
+// noto'g'ri format (8 belgi, kichik harf) — uzatilmaydi, Doyse o'zi: -31050
 reset();
 BEH['https://a.test/pm'] = b => res(b.id, { allow: true });
 let j = await call({ method: 'CheckPerformTransaction', params: { amount: 100, account: { order_id: 'Aabc234xyz' } } });

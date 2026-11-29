@@ -88,7 +88,7 @@ const GTX = {
     monLine: '🗓 Oylik tarif: {p} so‘m / {d} kun — «🗓 Oylik» tugmasi.',
     semHead: '📅 Tanlangan tarif: <b>Yillik ({d} kun)</b>.',
     share: '👥 Jamoadoshlarni taklif qilish',
-    shareTx: 'DOYSE Premium: jamoamizdan 4 kishi olsa — hammaga −25%! Qo‘shil:',
+    shareTx: 'Doyse Premium: jamoamizdan 4 kishi olsa — hammaga −25%! Qo‘shil:',
     btnPayme: '⚡ Payme orqali to‘lash — {p} so‘m',
     pmLine:
       '⚡ <b>Tavsiya etiladi: Payme</b> — Uzcard/Humo kartasi bilan, chek kutilmaydi, Premium darhol ochiladi. «⚡ Payme» tugmasini bosing.',
@@ -109,7 +109,7 @@ const GTX = {
     monLine: '🗓 Месячный тариф: {p} сум / {d} дн. — кнопка «🗓 Месяц».',
     semHead: '📅 Выбран тариф: <b>Год ({d} дн.)</b>.',
     share: '👥 Пригласить команду',
-    shareTx: 'DOYSE Premium: если 4 человека из команды возьмут — всем −25%! Присоединяйся:',
+    shareTx: 'Doyse Premium: если 4 человека из команды возьмут — всем −25%! Присоединяйся:',
     btnPayme: '⚡ Оплатить через Payme — {p} сум',
     pmLine:
       '⚡ <b>Рекомендуем: Payme</b> — картой Uzcard/Humo, без чека, Премиум открывается сразу. Нажмите «⚡ Payme».',
@@ -130,7 +130,7 @@ const GTX = {
     monLine: '🗓 Monthly plan: {p} UZS / {d} days — «🗓 Monthly» button.',
     semHead: '📅 Selected plan: <b>Yearly ({d} days)</b>.',
     share: '👥 Invite teammates',
-    shareTx: 'DOYSE Premium: if 4 of our team join, everyone gets −25%! Join:',
+    shareTx: 'Doyse Premium: if 4 of our team join, everyone gets −25%! Join:',
     btnPayme: '⚡ Pay with Payme — {p} UZS',
     pmLine:
       '⚡ <b>Recommended: Payme</b> — Uzcard/Humo card, no receipt needed, Premium opens instantly. Tap «⚡ Payme».',
@@ -148,15 +148,15 @@ const renewKb = (env, L) => ({ inline_keyboard: [[{ text: GX(L, 'btnRenew'), web
 const RTX = {
   uz: {
     btnRenew: '⭐ Uzaytirish',
-    pe_d: '⏳ {n}, DOYSE Premium {d} da tugaydi.\n\nHozir uzaytirsangiz — <b>+{b} kun bonus</b>. Xatolar jildi, tahlil va barcha mashqlar uzilmay davom etadi.',
+    pe_d: '⏳ {n}, Doyse Premium {d} da tugaydi.\n\nHozir uzaytirsangiz — <b>+{b} kun bonus</b>. Xatolar jildi, tahlil va barcha mashqlar uzilmay davom etadi.',
   },
   ru: {
     btnRenew: '⭐ Продлить',
-    pe_d: '⏳ {n}, DOYSE Премиум заканчивается {d}.\n\nПродлите сейчас — <b>+{b} дня в подарок</b>. Папка ошибок, анализ и все тренировки — без перерыва.',
+    pe_d: '⏳ {n}, Doyse Премиум заканчивается {d}.\n\nПродлите сейчас — <b>+{b} дня в подарок</b>. Папка ошибок, анализ и все тренировки — без перерыва.',
   },
   en: {
     btnRenew: '⭐ Renew',
-    pe_d: '⏳ {n}, your DOYSE Premium ends on {d}.\n\nRenew now — <b>+{b} bonus days</b>. Mistakes folder, analysis and all practice continue without a break.',
+    pe_d: '⏳ {n}, your Doyse Premium ends on {d}.\n\nRenew now — <b>+{b} bonus days</b>. Mistakes folder, analysis and all practice continue without a break.',
   },
 };
 for (const L of Object.keys(RTX)) Object.assign(GTX[L], RTX[L]);

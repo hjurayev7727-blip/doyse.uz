@@ -72,7 +72,7 @@ export async function supportHistory(u: Pick<SupportUser, "userId" | "telegramId
 
 /** Bilim bazasi: faol Premium tariflari va Dars umumiy tariflari — har doim bazadan */
 export async function supportKnowledge(userId?: string | null): Promise<SupportKnowledge> {
-  // 16.11 (9-poll): A+ tariflari ko'rinmaydi — Premium/VIP DOYSE narxida (odatiy narx — list_price_uzs sifatida)
+  // 16.11 (9-poll): A+ tariflari ko'rinmaydi — Premium/VIP Doyse narxida (odatiy narx — list_price_uzs sifatida)
   const [n, course, { data: seats }, me] = await Promise.all([
     doyseNarx(),
     groupCourseSettings().catch(() => null),
@@ -80,7 +80,7 @@ export async function supportKnowledge(userId?: string | null): Promise<SupportK
     userId ? studentFacts(userId).catch(() => []) : Promise.resolve([] as string[]),
   ]);
   return {
-    plans: [{ title: "Premium (DOYSE, oylik)", months: 1, price_uzs: n.m, list_price_uzs: n.mw }, { title: "VIP (DOYSE, 30 kun)", months: 1, price_uzs: n.v, list_price_uzs: n.vw }] satisfies SupportPlan[], dars: (course?.options ?? []).map((o) => ({ title: o.title, price_uzs: o.price_uzs, months: o.months })),
+    plans: [{ title: "Premium (Doyse, oylik)", months: 1, price_uzs: n.m, list_price_uzs: n.mw }, { title: "VIP (Doyse, 30 kun)", months: 1, price_uzs: n.v, list_price_uzs: n.vw }] satisfies SupportPlan[], dars: (course?.options ?? []).map((o) => ({ title: o.title, price_uzs: o.price_uzs, months: o.months })),
     seats: (seats ?? []) as SupportSeat[], me,
   };
 }

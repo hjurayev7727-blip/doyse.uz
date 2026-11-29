@@ -1,5 +1,5 @@
 "use client";
-// DOYSE bot matnlari: qidiruv, til, har kalitda tahrir / asl holiga qaytarish (tasdiq oynasi — hozir/keyin, jurnal)
+// Doyse bot matnlari: qidiruv, til, har kalitda tahrir / asl holiga qaytarish (tasdiq oynasi — hozir/keyin, jurnal)
 import { useState } from "react";
 import { runAmal } from "../actions.ts";
 import { Confirm } from "./Confirm.tsx";

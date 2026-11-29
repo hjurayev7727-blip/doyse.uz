@@ -13,16 +13,16 @@ const LOGO = { telegram: ["5388916885293146429", "✈️"], instagram: ["5386384
 const link = (k: keyof typeof LOGO, text: string, url: string) => `<tg-emoji emoji-id="${LOGO[k][0]}">${LOGO[k][1]}</tg-emoji><a href="${url}"><b>${text}</b></a>`;
 export const CHANNEL_FOOTER =
   `${link("telegram", "Sulton Juraev", "https://t.me/huquq_jurayev")}   ${link("instagram", "Sulton Juraev", "https://instagram.com/huquq_juraev")}\n` +
-  `${link("aplus", "DOYSE · A+", "https://t.me/aplushuquq_bot?startapp=kanal")}   ${link("doyse", "DOYSE", "https://t.me/doyse_uz_bot?startapp=src_kanal")}   ` +
+  `${link("aplus", "Doyse · A+", "https://t.me/aplushuquq_bot?startapp=kanal")}   ${link("doyse", "Doyse", "https://t.me/doyse_uz_bot?startapp=src_kanal")}   ` +
   link("ilmiy", "Ilmiy agent", "https://t.me/ilmiyagentbot?startapp=kanal");
 
-/** Kanal postlari tagidagi tugmalar (MED-0016, 24.11): tepada keng ko'k SULTON JURAEV, pastda yashil DOYSE · DOYSE.UZ.
+/** Kanal postlari tagidagi tugmalar (MED-0016, 24.11): tepada keng ko'k SULTON JURAEV, pastda yashil Doyse · Doyse.uz.
  * shortcut: animatsiyali logo (icon_custom_emoji_id) kanalda faqat bot Fragment username olgach ishlaydi — olingach qo'shiladi */
 export const CHANNEL_BUTTONS = [
   [{ text: "SULTON JURAEV", url: "https://sultonjuraev.uz", style: "primary" }],
   [
-    { text: "DOYSE", url: "https://t.me/doyse_uz_bot?startapp=src_kanal", style: "success" },
-    { text: "DOYSE.UZ", url: "https://doyse.uz", style: "success" },
+    { text: "Doyse", url: "https://t.me/doyse_uz_bot?startapp=src_kanal", style: "success" },
+    { text: "Doyse.uz", url: "https://doyse.uz", style: "success" },
   ],
 ];
 

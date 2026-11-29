@@ -797,7 +797,7 @@ function semLobbyHtml() {
     semHead(P, ns ? ns + ' bosqich' : '') +
     '<div class="sem-lob"><div class="cd gl sem-qrc"><div class="qrb sem-qr" id="semqr"></div><div class="sem-code"><small>Xona kodi</small><b>' +
     esc(room) +
-    '</b><span class="sub2">Talabalar Telegram’dagi DOYSE ilovasida QR ni skanerlaydi yoki kodni kiritadi. Ro‘yxatdagilar o‘zi kiradi.</span><div class="acts2"><a class="ghost" href="/doska" target="_blank" rel="noopener">📺 Doskani ochish</a><button class="ghost" data-copy="' +
+    '</b><span class="sub2">Talabalar Telegram’dagi Doyse ilovasida QR ni skanerlaydi yoki kodni kiritadi. Ro‘yxatdagilar o‘zi kiradi.</span><div class="acts2"><a class="ghost" href="/doska" target="_blank" rel="noopener">📺 Doskani ochish</a><button class="ghost" data-copy="' +
     esc(semJoinUrl(room)) +
     '">Havolani nusxalash</button></div><span class="sub2 sem-mu">' +
     (P.bd

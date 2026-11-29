@@ -54,7 +54,7 @@ for (const [id, x] of Object.entries(SZ))
   }
 if (Object.keys(SZ).length) for (const id in Q) if (!SZ[id] && !Q[id].x) Q[id] = { ...Q[id], x: 1 }; // syujetsiz varianti yo'q (tekshiruvdan o'tmagan) — yangi seminar/mashqqa tushmaydi
 // v15: QA — asosiy savollar + o'yin bosqichlari elementlari (src/gameq.mjs). Yakka mashq banki (bankFor) faqat Q dan.
-// DHN (09.10 poll): 2-fan DOYSE jonli seminarida. DQ → QA formati (id 'dh_'+id, tn→tf, mc/kz→mc; kz — 'b' bosqichi «Vaziyat»).
+// DHN (09.10 poll): 2-fan Doyse jonli seminarida. DQ → QA formati (id 'dh_'+id, tn→tf, mc/kz→mc; kz — 'b' bosqichi «Vaziyat»).
 // DQ da to'g'ri javob doim o[0] — seminar uchun variantlar savolga bog'langan barqaror tartibda aralashtiriladi.
 // 09.10 kech: barcha arena fanlari (DHN d01, XOH x01, KH k01, FH f01; aralash — dmx/xmx/kmx/fmx), id — A.idp + id
 export const isDMission = m => !!arenaOfMid(m);

@@ -85,8 +85,8 @@ export async function ustOpen(S, tg) {
 }
 export const ugTeacher = (S, tg) => teacherOf(S, tg),
   ugPremium = (S, tg) => premiumTg(S, tg);
-// 24-poll (7-savol): bitta Premium — A+ obunasi saytdagi DOYSE Premium'ni ham ochadi. kv apr_<tg> = { until } — web.aplus 'home' javobidan yoziladi
-export const premiumOwn = (S, tg) => premiumTg(S, tg, true); // faqat DOYSE o'zi bergani (A+ ga shu yuboriladi — aylana bo'lmasin)
+// 24-poll (7-savol): bitta Premium — A+ obunasi saytdagi Doyse Premium'ni ham ochadi. kv apr_<tg> = { until } — web.aplus 'home' javobidan yoziladi
+export const premiumOwn = (S, tg) => premiumTg(S, tg, true); // faqat Doyse o'zi bergani (A+ ga shu yuboriladi — aylana bo'lmasin)
 // 12.11 28-poll: bitta qoida — sayt ham Mini App bilan bir xil hisoblaydi (premiumOf: obuna, imtiyozli kunlar, bepul guruh, sinov, VIP, A+); profilsiz akkaunt — VIP/A+
 async function premiumTg(S, tg, own = false) {
   for (const e of await enrollments(S, tg))

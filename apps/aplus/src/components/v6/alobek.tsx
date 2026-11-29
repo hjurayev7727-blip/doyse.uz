@@ -1,4 +1,4 @@
-// Doysecha — DOYSE maskoti (sariq papka). Chizma apps/web/site/doysecha.js (window.XD) dan o'zgarishsiz ko'chirilgan.
+// Doysecha — Doyse maskoti (sariq papka). Chizma apps/web/site/doysecha.js (window.XD) dan o'zgarishsiz ko'chirilgan.
 // 15.11 (egasi): A'lobek o'rniga. Komponent nomi va parametrlari eski — chaqiruvchi sahifalar o'zgarmaydi.
 // Kayfiyat mosligi: normal→salom, joy→togri, sad→hechqisi, wow→hayrat, proud→golib; wink uchun alohida poza yo'q — salom.
 export type Mood = "normal" | "joy" | "sad" | "wink" | "wow" | "proud";

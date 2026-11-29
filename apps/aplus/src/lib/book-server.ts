@@ -46,7 +46,7 @@ async function personalPdf(bytes: Uint8Array, mark: string): Promise<Uint8Array>
 export async function sendEbooks(chatId: number, files: ("qt" | "dha")[], name: string): Promise<boolean> {
   const token = botEnv()?.TELEGRAM_BOT_TOKEN;
   if (!token) return false;
-  const mark = `${watermarkName(name) || "DOYSE · A+"} · ID ${chatId}`;
+  const mark = `${watermarkName(name) || "Doyse · A+"} · ID ${chatId}`;
   let ok = true;
   for (const f of files) {
     const { data: file, error } = await db().storage.from(BUCKET).download(`${f}.pdf`);

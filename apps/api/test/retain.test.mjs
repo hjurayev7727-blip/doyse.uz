@@ -1,4 +1,4 @@
-// DOYSE v16: sotuv va ushlab qolish — semestr tarifi, jamoa chegirmasi (−25%), Payme selftest, haftalik sovg'a (3 kun Premium),
+// Doyse v16: sotuv va ushlab qolish — semestr tarifi, jamoa chegirmasi (−25%), Payme selftest, haftalik sovg'a (3 kun Premium),
 // guruh chatida jamoa mini-jangi, oylik diplomlar, taklif musobaqasi.
 // O'zining alohida wrangler dev nusxasi (8914, alohida D1 — os.tmpdir()/doyse_retain_d1) va soxta Telegram (9914) bilan ishlaydi —
 // umumiy 8787/9911 testlariga xalaqit bermaydi:  node test/retain.test.mjs

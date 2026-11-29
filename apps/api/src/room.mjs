@@ -891,7 +891,7 @@ export const ADMIN_ROOM = {
       kicked: [],
       void: [],
       res: {},
-      ttl: 'DOYSE · ' + room,
+      ttl: 'Doyse · ' + room,
       c: now(),
       t: now(),
       shown: {},

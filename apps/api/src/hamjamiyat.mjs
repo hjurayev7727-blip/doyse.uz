@@ -1,7 +1,7 @@
 // 08.10: «Sulton Juraev | Hamjamiyat · AI» — @huquq_klubi kanalining muhokama guruhi (4 bot to'liq admin, har biri HAMMA xabarni oladi).
 // Egasining qarori (2026-10-08):
-//   • qo'shilish so'rov orqali: 4 botdan birortasini boshlagan bo'lsa tasdiqlanadi (DOYSE: tg_user da bo'lsa);
-//   • har bot kuniga ≤1 o'z posti (DOYSE: 13:00 Toshkent — jinoyat huquqidan bitta quiz-savol);
+//   • qo'shilish so'rov orqali: 4 botdan birortasini boshlagan bo'lsa tasdiqlanadi (Doyse: tg_user da bo'lsa);
+//   • har bot kuniga ≤1 o'z posti (Doyse: 13:00 Toshkent — jinoyat huquqidan bitta quiz-savol);
 //   • bot faqat @eslatilganda yoki uning xabariga javob yozilganda gapiradi (5/foydalanuvchi, 40/chat kuniga, oshsa — jim).
 // Salomlashish, spam va «avval botni boshlang» xabari — A+ boti vazifasi (bu yerda YO'Q).
 // Muhim: guruhdagi oddiy xabarlar uchun D1 ga so'rov yo'q — tgWanted() (tg.mjs) ularni bazaga tegmasdan tashlaydi.
@@ -48,7 +48,7 @@ export function articleOf(text) {
 
 export function hamAnswer(env, text) {
   const k = articleOf(text);
-  const kb = { inline_keyboard: [[{ text: '⚖️ DOYSE botini ochish', url: hamLink(env) }]] };
+  const kb = { inline_keyboard: [[{ text: '⚖️ Doyse botini ochish', url: hamLink(env) }]] };
   if (k) {
     const [title, ex] = JK[k],
       card = CARDS.find(c => c.a === k);
@@ -60,12 +60,12 @@ export function hamAnswer(env, text) {
       '</b>\n\n' +
       escHtml(ex || '') +
       (card ? '\n\n💡 <i>' + escHtml(card.f) + '</i> — ' + escHtml(card.b.slice(0, 300)) : '') +
-      '\n\n📚 Keyslar, test va tahlil — DOYSE botida.';
+      '\n\n📚 Keyslar, test va tahlil — Doyse botida.';
     return { text: body, kb };
   }
   return {
     text:
-      '👋 Men <b>DOYSE</b> — jinoyat huquqi bo‘yicha seminar, test va keyslar boti.\n\n' +
+      '👋 Men <b>Doyse</b> — jinoyat huquqi bo‘yicha seminar, test va keyslar boti.\n\n' +
       '• Modda raqamini yozing — qisqacha ko‘rsataman: <code>@' +
       escHtml(bot(env)) +
       ' JK 97</code>\n' +
@@ -101,7 +101,7 @@ export async function hamMention(S, env, m) {
   });
 }
 
-// Qo'shilish so'rovi: tg_user da bo'lsa (DOYSE botini boshlagan) — tasdiqlanadi; yo'q bo'lsa — hech narsa (boshqa botlar/A+ hal qiladi)
+// Qo'shilish so'rovi: tg_user da bo'lsa (Doyse botini boshlagan) — tasdiqlanadi; yo'q bo'lsa — hech narsa (boshqa botlar/A+ hal qiladi)
 export async function hamJoin(S, env, jr) {
   const uid = jr.from?.id;
   if (!uid) return;
@@ -132,7 +132,7 @@ export async function hamDaily(S, { force = false, t = now() } = {}) {
   if (!q) return { skip: 'empty' };
   const idx = [0, 1, 2, 3].sort((a, b) => hash(day + a) - hash(day + b)),
     opts = idx.map(i => q.o[i]);
-  const pre = '⚖️ Kun savoli · DOYSE\n\n',
+  const pre = '⚖️ Kun savoli · Doyse\n\n',
     src = fmtSrc(q.s, 'uz');
   let question = (pre.length + q.q.length <= 300 ? pre : '') + q.q;
   if (src && question.length + src.length + 2 <= 300) question += '\n\n' + src;
@@ -144,7 +144,7 @@ export async function hamDaily(S, { force = false, t = now() } = {}) {
     correct_option_id: idx.indexOf(0),
     explanation: (q.e || '').slice(0, 200),
     is_anonymous: true,
-    reply_markup: { inline_keyboard: [[{ text: '🎯 Yana savollar — DOYSE', url: hamLink(env) }]] },
+    reply_markup: { inline_keyboard: [[{ text: '🎯 Yana savollar — Doyse', url: hamLink(env) }]] },
   });
   if (!r?.ok) {
     await S.db.prepare('DELETE FROM kv WHERE k = ?').bind(key).run();

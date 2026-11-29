@@ -75,7 +75,7 @@ export async function GET(request: NextRequest) {
     .eq("is_active", true).is("offer_until", null).order("sort")
     .returns<{ title: string; price_uzs: number; list_price_uzs: number | null; sale_until: string | null; ends_on: string | null }[]>();
   const live = (offers ?? []).filter((p) => !p.ends_on || Date.parse(p.ends_on) > Date.now());
-  // 16.11 (9-poll): xabarda A+ tariflari emas — DOYSE «bugungi narx», to'lov DOYSE oqimida (Mini App yoki doyse.uz)
+  // 16.11 (9-poll): xabarda A+ tariflari emas — Doyse «bugungi narx», to'lov Doyse oqimida (Mini App yoki doyse.uz)
   const offerLine = (trials ?? []).length ? `\n\n${narxQatorlar(await doyseNarx())}` : "";
   // Sinov tugaganlarga 24 soatlik shaxsiy taklif (tariflar admin yoqqanda faol)
   const { data: trialOffers } = await admin.from("plans").select("title, price_uzs, list_price_uzs")
@@ -99,7 +99,7 @@ export async function GET(request: NextRequest) {
     try {
       await api.sendMessage(t.telegram_id, html + trialProgressText(progress as TrialProgress | null) + offerLine, {
         reply_markup: {
-          inline_keyboard: [[{ text: "💎 DOYSE’da olish", url: DOYSE_PAY_TG }], [{ text: "🌐 doyse.uz orqali", url: DOYSE_PAY_WEB }]],
+          inline_keyboard: [[{ text: "💎 Doyse’da olish", url: DOYSE_PAY_TG }], [{ text: "🌐 doyse.uz orqali", url: DOYSE_PAY_WEB }]],
         },
       });
       await admin.from("profiles").update({ trial_notice: t.kind }).eq("id", t.user_id);

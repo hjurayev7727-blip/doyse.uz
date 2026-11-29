@@ -53,7 +53,7 @@ const TG = new WeakMap(); // so'rov ichida pk → tg (har Store uchun alohida)
 export async function tgOf(S, pk) {
   if (!TG.has(S)) TG.set(S, new Map());
   const m = TG.get(S);
-  const t = /^tg:(\d+)$/.exec(String(pk)); // 26.11: DOYSE profilisiz A+ talabasi (apbridge) — hamyon to'g'ridan-to'g'ri akkauntga
+  const t = /^tg:(\d+)$/.exec(String(pk)); // 26.11: Doyse profilisiz A+ talabasi (apbridge) — hamyon to'g'ridan-to'g'ri akkauntga
   if (t) return Number(t[1]);
   if (!m.has(pk))
     m.set(pk, (await S.db.prepare('SELECT tg FROM mem WHERE pk = ? AND tg IS NOT NULL').bind(pk).first())?.tg ?? null);

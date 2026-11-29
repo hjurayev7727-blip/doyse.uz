@@ -43,7 +43,7 @@ export async function akWaitList(S, tg) {
 export async function akTopSave(S, s, kod, pct) {
   const k = 'akt_' + kod + '_' + s.tg,
     old = await S.get(k);
-  if (!old || pct > old.pct) await S.set(k, { pct, ts: now(), name: pubName(s.name) || 'DOYSE talabasi' });
+  if (!old || pct > old.pct) await S.set(k, { pct, ts: now(), name: pubName(s.name) || 'Doyse talabasi' });
 }
 
 // ochiq katalog statistikasi (GET action=akst, edge keshi 5 daqiqa): kutayotganlar, baho, sharhlar, TOP 10
@@ -122,7 +122,7 @@ export const PUBLIC_AKEXTRA = {
     if (!ID.test(kod) || !Number.isInteger(ball) || ball < 1 || ball > 5) return { err: 'args' };
     if (!(await S.get('akf_' + s.tg + '_' + kod))) return { err: 'final' };
     if (!rateOk('akrv:' + s.tg, 5)) return { err: 'slow' };
-    const o = { b: ball, t: clean(b.t, 500), name: pubName(s.name) || 'DOYSE talabasi', ts: now() };
+    const o = { b: ball, t: clean(b.t, 500), name: pubName(s.name) || 'Doyse talabasi', ts: now() };
     await S.set('akrv_' + kod + '_' + s.tg, o);
     return { ok: 1, r: o };
   },

@@ -130,7 +130,7 @@ ok(
     h.premAt === 0 &&
     !h.nb &&
     !h.cert,
-  'home: 50 tanga (xush kelibsiz), DOYSE SHOP narxlari',
+  'home: 50 tanga (xush kelibsiz), Doyse Shop narxlari',
   [h.coins, h.inv],
 );
 ok(
@@ -258,7 +258,7 @@ ok(
 );
 ok((await api({ a: 'me.stats', stok: sa })).kd === 1, 'me.stats: kunlik ish belgisi');
 
-// 6) DOYSE SHOP (11.10, 8-poll: narxlar mehnat bilan yetiladigan; Premium 7 kun — tangaga, 30 kunda 1 marta)
+// 6) Doyse Shop (11.10, 8-poll: narxlar mehnat bilan yetiladigan; Premium 7 kun — tangaga, 30 kunda 1 marta)
 let bb = await api({ a: 'shop.buy', stok: sa, id: 'fz' });
 ok(bb.err === 'coins' && bb.need === 400 && bb.have === 83, 'tanga yetmaydi (muzlatish 400)', bb);
 const pkA = JSON.parse(sql(`SELECT pk FROM mem WHERE tg = ${base + 1}`))[0].results[0].pk;
@@ -433,7 +433,7 @@ const rm = CALLS.slice(c1).find(
 ok(
   rm &&
     /1-o‘rin: 20\/20/.test(rm.p.text) &&
-    rm.p.text.includes('🪙 +100 coin — DOYSE SHOP’da sarflang!') &&
+    rm.p.text.includes('🪙 +100 coin — Doyse Shop’da sarflang!') &&
     !/Premium/.test(rm.p.text),
   'bot xabari: o‘rin, ball, tanga',
   rm?.p?.text,

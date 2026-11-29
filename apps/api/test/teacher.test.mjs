@@ -1,4 +1,4 @@
-// DOYSE v16: o'qituvchi asboblari — kunlik hisobot, davomat jurnali, talaba kartasi, botdan seminar boshqarish.
+// Doyse v16: o'qituvchi asboblari — kunlik hisobot, davomat jurnali, talaba kartasi, botdan seminar boshqarish.
 // Ishga tushirish: node test/teacher.test.mjs
 // O'z muhiti: alohida wrangler dev (8794, inspector 9234) + alohida D1 nusxasi (.wrangler/teacher_test) + soxta Telegram (9913).
 // Boshqa testlar/agentlar ishlatadigan 8787 va umumiy .wrangler/state ga tegmaydi.
@@ -153,7 +153,7 @@ try {
   ok(
     /seminar/.test(to(T).pop()?.text || '') &&
       /\/panel$/.test(to(T).pop()?.reply_markup?.inline_keyboard?.[0]?.[0]?.web_app?.url || ''),
-    "o'qituvchi: klaviatura o‘rniga «📲 DOYSE» (09.10 sodda)",
+    "o'qituvchi: klaviatura o‘rniga «📲 Doyse» (09.10 sodda)",
     to(T).pop(),
   );
   ok(

@@ -40,7 +40,7 @@ async function resolveTeacher(form: FormData, actor: string): Promise<{ id: stri
   if (p.role === "student") {
     await admin.from("profiles").update({ role: "teacher" }).eq("id", id);
     await logAdmin(actor, "role", id, { role: "teacher" });
-    await notifyUser(id, "🎓 Sizga DOYSE · A+ platformasida <b>ustoz</b> vakolati berildi va guruh biriktirildi.", { text: "👥 Guruhlarim", path: "/ustoz" }, [], "group");
+    await notifyUser(id, "🎓 Sizga Doyse · A+ platformasida <b>ustoz</b> vakolati berildi va guruh biriktirildi.", { text: "👥 Guruhlarim", path: "/ustoz" }, [], "group");
   }
   return { id };
 }

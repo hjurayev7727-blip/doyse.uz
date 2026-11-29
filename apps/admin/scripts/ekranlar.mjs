@@ -43,7 +43,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const { all, bad } = scan();
   if (bad.length) { console.error("Ro'yxatda yo'q amal:\n" + bad.join("\n")); process.exit(1); }
   const onS = all.filter((x) => x.on.size), ust = all.filter((x) => !x.on.size && USTOZ.has(x.g)), rest = all.filter((x) => !x.on.size && !USTOZ.has(x.g));
-  const row = (x) => `| ${x.side === "aplus" ? "A+" : "DOYSE"} | \`${x.a}\` | ${x.t} | ${x.w ? "o'zgartiradi" : "ko'rish"} | ${[...x.on].join(", ") || "—"} |`;
+  const row = (x) => `| ${x.side === "aplus" ? "A+" : "Doyse"} | \`${x.a}\` | ${x.t} | ${x.w ? "o'zgartiradi" : "ko'rish"} | ${[...x.on].join(", ") || "—"} |`;
   const tbl = (L) => ["| Tomon | Amal | Nima | Turi | Ekran |", "|---|---|---|---|---|", ...L.sort((a, b) => a.side.localeCompare(b.side) || a.g.localeCompare(b.g) || a.a.localeCompare(b.a)).map(row)].join("\n");
   writeFileSync(new URL("docs/ADMIN-EKRANLAR.md", R), `# Admin v3: ekran → amal jadvali
 YASALGAN — \`node apps/admin/scripts/ekranlar.mjs\` (qo'lda tahrirlamang). Jami ${all.length} amal: ekranda ${onS.length}, ustoz dars vositasi (faqat zaxira) ${ust.length}, faqat zaxira ${rest.length}.

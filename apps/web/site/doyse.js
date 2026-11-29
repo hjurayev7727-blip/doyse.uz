@@ -1,4 +1,4 @@
-// DOYSE · ISH MA'LUMOTLARI (ochiq qism). Dalil matnlari serverda — faqat ochilganda yuklanadi.
+// Doyse · ISH MA'LUMOTLARI (ochiq qism). Dalil matnlari serverda — faqat ochilganda yuklanadi.
 const CASE = {
   nom: 'ISH № 26-0203 · «SOYA»',
   qisqa:
@@ -74,10 +74,10 @@ const CASE = {
       oldin: ['Bu — ishning birinchi kuni.', 'Siz tergov guruhiga biriktirildingiz.', 'Dalillarni o‘qing, shoshmang.'],
       vazifa: 'Ish qonuniy yo‘ldan ketyaptimi? Har bir talab va harakatni JK prinsiplari (1–10-m.) bilan tekshiring.',
       ev: [
-        { id: 'm01e1', n: 'DOYSE 01·1' },
-        { id: 'm01e2', n: 'DOYSE 01·2' },
-        { id: 'm01e3', n: 'DOYSE 01·3' },
-        { id: 'm01e4', n: 'DOYSE 01·4' },
+        { id: 'm01e1', n: 'Doyse 01·1' },
+        { id: 'm01e2', n: 'Doyse 01·2' },
+        { id: 'm01e3', n: 'Doyse 01·3' },
+        { id: 'm01e4', n: 'Doyse 01·4' },
       ],
     },
     m02: {
@@ -88,10 +88,10 @@ const CASE = {
       ],
       vazifa: 'Kim, qayerda va qachon jinoyat qilgan? Qaysi davlat qonuni, qaysi vaqtdagi qonun qo‘llanadi (11–13-m.)?',
       ev: [
-        { id: 'm02e1', n: 'DOYSE 02·1' },
-        { id: 'm02e2', n: 'DOYSE 02·2' },
-        { id: 'm02e3', n: 'DOYSE 02·3' },
-        { id: 'm02e4', n: 'DOYSE 02·4' },
+        { id: 'm02e1', n: 'Doyse 02·1' },
+        { id: 'm02e2', n: 'Doyse 02·2' },
+        { id: 'm02e3', n: 'Doyse 02·3' },
+        { id: 'm02e4', n: 'Doyse 02·4' },
       ],
     },
     m03: {
@@ -103,10 +103,10 @@ const CASE = {
       vazifa:
         'Har bir qilmish jinoyatmi? Qaysi toifaga kiradi (14–16-m.)? Toifa keyin muddat, jazo va ozod qilishni belgilaydi.',
       ev: [
-        { id: 'm03e1', n: 'DOYSE 03·1' },
-        { id: 'm03e2', n: 'DOYSE 03·2' },
-        { id: 'm03e3', n: 'DOYSE 03·3' },
-        { id: 'm03e4', n: 'DOYSE 03·4' },
+        { id: 'm03e1', n: 'Doyse 03·1' },
+        { id: 'm03e2', n: 'Doyse 03·2' },
+        { id: 'm03e3', n: 'Doyse 03·3' },
+        { id: 'm03e4', n: 'Doyse 03·4' },
       ],
     },
     m04: {
@@ -117,10 +117,10 @@ const CASE = {
       ],
       vazifa: 'Nimaga tajovuz qilingan va qanday usulda? Obyekt, predmet, oqibat va sababiy bog‘lanishni aniqlang.',
       ev: [
-        { id: 'm04e1', n: 'DOYSE 04·1' },
-        { id: 'm04e2', n: 'DOYSE 04·2' },
-        { id: 'm04e3', n: 'DOYSE 04·3' },
-        { id: 'm04e4', n: 'DOYSE 04·4' },
+        { id: 'm04e1', n: 'Doyse 04·1' },
+        { id: 'm04e2', n: 'Doyse 04·2' },
+        { id: 'm04e3', n: 'Doyse 04·3' },
+        { id: 'm04e4', n: 'Doyse 04·4' },
       ],
     },
     m05: {
@@ -132,10 +132,10 @@ const CASE = {
       vazifa:
         'Kim nimani anglagan va nimani istagan? Qasd turi, ehtiyotsizlik turi, murakkab ayb va aybsiz zararni ajrating (20–24-m.).',
       ev: [
-        { id: 'm05e1', n: 'DOYSE 05·1' },
-        { id: 'm05e2', n: 'DOYSE 05·2' },
-        { id: 'm05e3', n: 'DOYSE 05·3' },
-        { id: 'm05e4', n: 'DOYSE 05·4' },
+        { id: 'm05e1', n: 'Doyse 05·1' },
+        { id: 'm05e2', n: 'Doyse 05·2' },
+        { id: 'm05e3', n: 'Doyse 05·3' },
+        { id: 'm05e4', n: 'Doyse 05·4' },
       ],
     },
     m06: {
@@ -146,10 +146,10 @@ const CASE = {
       ],
       vazifa: 'Kim javobgar bo‘la oladi? Yosh, aqli rasolik, 18¹-holat va mastlikni tekshiring (17–19-m.).',
       ev: [
-        { id: 'm06e1', n: 'DOYSE 06·1' },
-        { id: 'm06e2', n: 'DOYSE 06·2' },
-        { id: 'm06e3', n: 'DOYSE 06·3' },
-        { id: 'm06e4', n: 'DOYSE 06·4' },
+        { id: 'm06e1', n: 'Doyse 06·1' },
+        { id: 'm06e2', n: 'Doyse 06·2' },
+        { id: 'm06e3', n: 'Doyse 06·3' },
+        { id: 'm06e4', n: 'Doyse 06·4' },
       ],
     },
     m07: {
@@ -161,10 +161,10 @@ const CASE = {
       vazifa:
         'Qaysi jinoyat tugagan, qaysi biri tayyorgarlik yoki suiqasd bosqichida qolgan, kim ixtiyoriy qaytgan (25–26-m.)?',
       ev: [
-        { id: 'm07e1', n: 'DOYSE 07·1' },
-        { id: 'm07e2', n: 'DOYSE 07·2' },
-        { id: 'm07e3', n: 'DOYSE 07·3' },
-        { id: 'm07e4', n: 'DOYSE 07·4' },
+        { id: 'm07e1', n: 'Doyse 07·1' },
+        { id: 'm07e2', n: 'Doyse 07·2' },
+        { id: 'm07e3', n: 'Doyse 07·3' },
+        { id: 'm07e4', n: 'Doyse 07·4' },
       ],
     },
     m08: {
@@ -175,10 +175,10 @@ const CASE = {
       ],
       vazifa: 'Kim kim? Bajaruvchi, tashkilotchi, dalolatchi, yordamchi — va guruh shakli (27–31-m.).',
       ev: [
-        { id: 'm08e1', n: 'DOYSE 08·1' },
-        { id: 'm08e2', n: 'DOYSE 08·2' },
-        { id: 'm08e3', n: 'DOYSE 08·3' },
-        { id: 'm08e4', n: 'DOYSE 08·4' },
+        { id: 'm08e1', n: 'Doyse 08·1' },
+        { id: 'm08e2', n: 'Doyse 08·2' },
+        { id: 'm08e3', n: 'Doyse 08·3' },
+        { id: 'm08e4', n: 'Doyse 08·4' },
       ],
     },
     m09: {
@@ -190,10 +190,10 @@ const CASE = {
       vazifa:
         'Qaysi zarar qonuniy? Zaruriy mudofaa, oxirgi zarurat, ushlash, buyruq, tavakkal va majburlashni farqlang (35–41¹-m.).',
       ev: [
-        { id: 'm09e1', n: 'DOYSE 09·1' },
-        { id: 'm09e2', n: 'DOYSE 09·2' },
-        { id: 'm09e3', n: 'DOYSE 09·3' },
-        { id: 'm09e4', n: 'DOYSE 09·4' },
+        { id: 'm09e1', n: 'Doyse 09·1' },
+        { id: 'm09e2', n: 'Doyse 09·2' },
+        { id: 'm09e3', n: 'Doyse 09·3' },
+        { id: 'm09e4', n: 'Doyse 09·4' },
       ],
     },
     m10: {
@@ -204,10 +204,10 @@ const CASE = {
       ],
       vazifa: 'Bir necha qilmish: takrorlik, majmui, retsidiv yoki bitta davomli jinoyat (32–34-m.)?',
       ev: [
-        { id: 'm10e1', n: 'DOYSE 10·1' },
-        { id: 'm10e2', n: 'DOYSE 10·2' },
-        { id: 'm10e3', n: 'DOYSE 10·3' },
-        { id: 'm10e4', n: 'DOYSE 10·4' },
+        { id: 'm10e1', n: 'Doyse 10·1' },
+        { id: 'm10e2', n: 'Doyse 10·2' },
+        { id: 'm10e3', n: 'Doyse 10·3' },
+        { id: 'm10e4', n: 'Doyse 10·4' },
       ],
     },
     m11: {
@@ -218,10 +218,10 @@ const CASE = {
       ],
       vazifa: 'Qaysi jazo kimga qo‘llanishi mumkin? Jazo turlari, asosiy va qo‘shimcha jazolar (42–52-m.).',
       ev: [
-        { id: 'm11e1', n: 'DOYSE 11·1' },
-        { id: 'm11e2', n: 'DOYSE 11·2' },
-        { id: 'm11e3', n: 'DOYSE 11·3' },
-        { id: 'm11e4', n: 'DOYSE 11·4' },
+        { id: 'm11e1', n: 'Doyse 11·1' },
+        { id: 'm11e2', n: 'Doyse 11·2' },
+        { id: 'm11e3', n: 'Doyse 11·3' },
+        { id: 'm11e4', n: 'Doyse 11·4' },
       ],
     },
     m12: {
@@ -233,10 +233,10 @@ const CASE = {
       vazifa:
         'Jazoni aniq tayinlang: yengillashtiruvchi va og‘irlashtiruvchi holatlar, 57, 58, 59, 61, 62-m. hisob-kitoblari.',
       ev: [
-        { id: 'm12e1', n: 'DOYSE 12·1' },
-        { id: 'm12e2', n: 'DOYSE 12·2' },
-        { id: 'm12e3', n: 'DOYSE 12·3' },
-        { id: 'm12e4', n: 'DOYSE 12·4' },
+        { id: 'm12e1', n: 'Doyse 12·1' },
+        { id: 'm12e2', n: 'Doyse 12·2' },
+        { id: 'm12e3', n: 'Doyse 12·3' },
+        { id: 'm12e4', n: 'Doyse 12·4' },
       ],
     },
     m13: {
@@ -248,10 +248,10 @@ const CASE = {
       vazifa:
         'Kim javobgarlikdan ozod bo‘lishi mumkin? Muddat, vaziyat o‘zgarishi, pushaymonlik, yarashuv, kasallik, amnistiya (64–68-m.).',
       ev: [
-        { id: 'm13e1', n: 'DOYSE 13·1' },
-        { id: 'm13e2', n: 'DOYSE 13·2' },
-        { id: 'm13e3', n: 'DOYSE 13·3' },
-        { id: 'm13e4', n: 'DOYSE 13·4' },
+        { id: 'm13e1', n: 'Doyse 13·1' },
+        { id: 'm13e2', n: 'Doyse 13·2' },
+        { id: 'm13e3', n: 'Doyse 13·3' },
+        { id: 'm13e4', n: 'Doyse 13·4' },
       ],
     },
     m14: {
@@ -263,10 +263,10 @@ const CASE = {
       vazifa:
         'Hukmdan keyin: shartli hukm, muddatidan ilgari ozod qilish, jazoni almashtirish, kasallik, amnistiya (69–76-m.).',
       ev: [
-        { id: 'm14e1', n: 'DOYSE 14·1' },
-        { id: 'm14e2', n: 'DOYSE 14·2' },
-        { id: 'm14e3', n: 'DOYSE 14·3' },
-        { id: 'm14e4', n: 'DOYSE 14·4' },
+        { id: 'm14e1', n: 'Doyse 14·1' },
+        { id: 'm14e2', n: 'Doyse 14·2' },
+        { id: 'm14e3', n: 'Doyse 14·3' },
+        { id: 'm14e4', n: 'Doyse 14·4' },
       ],
     },
     m15: {
@@ -277,10 +277,10 @@ const CASE = {
       ],
       vazifa: 'Sudlanganlik oqibatlari va voyaga yetmagan B.S. ning javobgarligi (77–90-m.). Oxirida — SOYA kim?',
       ev: [
-        { id: 'm15e1', n: 'DOYSE 15·1' },
-        { id: 'm15e2', n: 'DOYSE 15·2' },
-        { id: 'm15e3', n: 'DOYSE 15·3' },
-        { id: 'm15e4', n: 'DOYSE 15·4' },
+        { id: 'm15e1', n: 'Doyse 15·1' },
+        { id: 'm15e2', n: 'Doyse 15·2' },
+        { id: 'm15e3', n: 'Doyse 15·3' },
+        { id: 'm15e4', n: 'Doyse 15·4' },
       ],
     },
   },

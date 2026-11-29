@@ -57,7 +57,7 @@ const VER = {
 };
 
 const RULES = `QOIDALAR (o‘qituvchi qarori, 13.10.2026):
-- Bu — DOYSE «Kunlik serial»: «NurPay ishi» tergovi. Har kuni talaba BITTA qismni o‘qiydi (≈4 daqiqa): sarlavha (t, 2–4 so‘z), hikoya (s — 3–6 qisqa gap massivi), 3 savol (q), oxirida «davomi ertaga» qatori (cliff — 1 gap, qiziqtiruvchi, keyingi qismga ishora).
+- Bu — Doyse «Kunlik serial»: «NurPay ishi» tergovi. Har kuni talaba BITTA qismni o‘qiydi (≈4 daqiqa): sarlavha (t, 2–4 so‘z), hikoya (s — 3–6 qisqa gap massivi), 3 savol (q), oxirida «davomi ertaga» qatori (cliff — 1 gap, qiziqtiruvchi, keyingi qismga ishora).
 - Syujet MUKAMMAL va EMOTSIONAL bo‘lsin: tirik qahramonlar, ichki kechinmalar, kutilmagan burilishlar, har qism oxirida ilmoq. Sodda va tushunarli; «Kunning ishi» detektividan ham qiziqroq. Qahramonlar kodlari va ismlari — syujet rejasidagidek. Talaba — tergovchi K.H.ning yordamchisi (2-shaxs ishlatmang, voqea uchinchi shaxsda).
 - Shu mavzudagi ${NEP} qism ketma-ket davom etadi (1-qism mavzuning boshida, ${NEP}-qism — keyingi mavzuga o‘tish). Syujet rejasidagi shu bob voqeasiga sodiq.
 - Savollar: HAMMASI 4 variantli, o[0] — to‘g‘ri javob (server aralashtiradi), yagona to‘g‘ri javob. Savol hikoyadagi vaziyatga tayanadi, ammo javob FAQAT shu mavzuning huquqiy qoidasidan chiqadi (Umumiy qism; Maxsus qism moddasi kalitni hal qilmasin). Variantlar ≈ teng uzunlikda; javob savolda ko‘rinmasin; inkor oddiy harf; ko‘p bosqichli raqamli hisob yo‘q.

@@ -13,7 +13,7 @@ import { Svg } from "./_c/Ic.tsx";
 
 const ESKI = "Eski panel (2 hafta)";
 
-export const metadata: Metadata = { title: "DOYSE · Shtab", robots: { index: false, follow: false } };
+export const metadata: Metadata = { title: "Doyse · Shtab", robots: { index: false, follow: false } };
 
 // menyudagi raqam: tekshirilishi kutilayotgan cheklar (ikki tomon). Sahifani kutdirmaydi.
 async function PayBadge() {
@@ -56,7 +56,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         ) : (
           <main className="denied">
             <h1>Ruxsat yo&apos;q</h1>
-            <p className="sub">Bu sahifa faqat DOYSE adminlari uchun. Cloudflare Access orqali kiring.</p>
+            <p className="sub">Bu sahifa faqat Doyse adminlari uchun. Cloudflare Access orqali kiring.</p>
           </main>
         )}
       </body>

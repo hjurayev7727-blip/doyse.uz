@@ -111,7 +111,7 @@ const anns: AnnRow[] = [
   { id: 2, title: "Sinov variantlari yangilandi", tag: "yangilik", color: "blue", carousel: true, audience: "all", status: "active", starts_at: iso(-8), ends_at: null, views: 980, clicks: 59, updated_at: iso(-8) },
   { id: 3, title: "Do‘stingizni taklif qiling — −30%", tag: "aksiya", color: "green", carousel: false, audience: "free", status: "active", starts_at: iso(-30), ends_at: null, views: 610, clicks: 24, updated_at: iso(-30) },
   { id: 4, title: "Dars guruhlariga qabul", tag: "yangilik", color: "purple", carousel: false, audience: "free", status: "active", starts_at: iso(20), ends_at: null, views: 0, clicks: 0, updated_at: iso(-2) },
-  { id: 5, title: "DOYSE — seminar platformasi", tag: "hamkor", color: "navy", carousel: false, audience: "premium", status: "draft", starts_at: iso(-20), ends_at: null, views: 0, clicks: 0, updated_at: iso(-20) },
+  { id: 5, title: "Doyse — seminar platformasi", tag: "hamkor", color: "navy", carousel: false, audience: "premium", status: "draft", starts_at: iso(-20), ends_at: null, views: 0, clicks: 0, updated_at: iso(-20) },
 ];
 
 export const SCREENS: Record<string, Screen> = {

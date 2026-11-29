@@ -5,7 +5,7 @@ import type { Answer, ChoiceAnswer, MatchingAnswer, OrderingAnswer, Payload, Que
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 
 /**
- * doyse.uz «Abituriyent» o'yinlari (DOYSE 14.11 8-poll): A+ savollari DOYSE o'yin dvigatelida (jonli kanal, nusxasiz).
+ * doyse.uz «Abituriyent» o'yinlari (Doyse 14.11 8-poll): A+ savollari Doyse o'yin dvigatelida (jonli kanal, nusxasiz).
  *  game.set  — mashq urinishini A+ ning o'z RPC si bilan ochadi va uning savollarini JAVOBI bilan qaytaradi
  *              (faqat pool='practice' — o'yin brauzerda tekshiradi; variant savollari faqat o'sha variant yakunlangach).
  *  game.done — o'yindagi har javob record_answer orqali yoziladi: mavzu foizi, zaif mavzular, takrorlash navbati, bepul limit
@@ -18,7 +18,7 @@ const KINDS = new Set(["smart", "review", "daily", "blitz"]);
 const GAME_N = 30;   // bitta zanjir uchun savol (mashqdagi PRACTICE_SIZE dan ko'p — zanjirda bir nechta o'yin)
 const COLS = "id, type, stem, context, payload, answer, explanation, source_note, pool";
 
-// A+ savoli → DOYSE o'yin ma'lumoti: q {q,o,c,e,s,id}, p [chap, o'ng], o {title, items, years}. Kazus, ko'p javobli va ochiq savollar o'yinga kirmaydi (mini-imtihonda).
+// A+ savoli → Doyse o'yin ma'lumoti: q {q,o,c,e,s,id}, p [chap, o'ng], o {title, items, years}. Kazus, ko'p javobli va ochiq savollar o'yinga kirmaydi (mini-imtihonda).
 export function toGame(qs: Q[]) {
   const q: { id: number; q: string; o: string[]; c: number; e: string; s: string }[] = [], p: [string, string][] = [], o: { id: number; title: string; items: string[]; years: string[] }[] = [];
   for (const x of qs) {

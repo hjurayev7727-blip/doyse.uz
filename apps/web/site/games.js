@@ -1,4 +1,4 @@
-/* DOYSE fan o'yinlari va «dunyolari» (10.10, docs/QARORLAR-OYINLAR.md, namuna dizayn/fanlar/oyinlar.html). Server: src/games.mjs (fg.home / fg.start / fg.done / fg.top).
+/* Doyse fan o'yinlari va «dunyolari» (10.10, docs/QARORLAR-OYINLAR.md, namuna dizayn/fanlar/oyinlar.html). Server: src/games.mjs (fg.home / fg.start / fg.done / fg.top).
    Arena fanlari: fon va emblema (kasb dunyosi), Tayyorlov tepasida kasb unvoni kartasi + 3 o'yin (nomi bilan, Premium), Profil (v30 uslubida, fan nomi to'g'ri).
    O'yin ekrani — o'z oynasi (#fgOv), javoblar serverda baholanadi; natija: ⭐, XP, haftalik o'rin, nishon, keyin izoh va manbalar. */
 (() => {

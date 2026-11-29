@@ -623,7 +623,7 @@ ${
         ['zanjir', 'Oʻyin', NTUR + ' tur'],
         ['sorov', 'Soʻrov', 'Isitish yoki chiqish chiptasi'],
         ['nazorat', 'Nazorat', '10 savol, baholanadi'],
-        ['kazus', 'Kazus', 'Oʻzingizniki yoki DOYSE'],
+        ['kazus', 'Kazus', 'Oʻzingizniki yoki Doyse'],
         ['metod', 'Metodika', 'Qadamlar va taymer'],
         ['video', 'Video', 'Mavzu videosi yoki YouTube'],
         ['notes', 'Notes', 'Mavzu qoidalari'],

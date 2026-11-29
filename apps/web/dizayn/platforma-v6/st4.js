@@ -1,5 +1,5 @@
 /* ---------- 10.11 kech (24-poll): tozalash qatlami. Rol shishasi = bo'lim (ochiluvchi ro'yxat yo'q), «Kod bilan kirish» va qidiruv olib tashlandi,
-   Bosh — bitta «joriy doyse» kartasi (Mini App yo'li), profil — Mini App tuzilmasi, admin — faqat avatar menyusida, A+/DOYSE simulyatsiyasi ajratildi,
+   Bosh — bitta «joriy doyse» kartasi (Mini App yo'li), profil — Mini App tuzilmasi, admin — faqat avatar menyusida, A+/Doyse simulyatsiyasi ajratildi,
    footer — bir qator, cookie rozilik paneli. Oldingi qatlamlar o'zgarmaydi; bu fayl oxirida turadi. ---------- */
 
 /* ---------- 1. HEADER: 4 rol = 4 bo'lim ---------- */
@@ -199,7 +199,7 @@ function pf4() {
   return `<div class="v3 kz3 pp4">${h}<p class="nt3 lg4"><a href="/maxfiylik">Maxfiylik siyosati</a> · <a href="/shartlar">Foydalanish shartlari</a> · <button class="lk3b" data-ck4>Cookie sozlamalari</button></p></div>`;
 }
 
-/* ---------- 6. MEHMON BOSH: matnlar (ustoz ohangi, DOYSE — huquqiy ta'lim platformasi) ---------- */
+/* ---------- 6. MEHMON BOSH: matnlar (ustoz ohangi, Doyse — huquqiy ta'lim platformasi) ---------- */
 promo3 = () =>
   `<a class="pm3" href="#/abituriyent"><b>A+</b><span>Milliy sertifikat: guruhlarga qabul ochiq</span>${ic2(I3.go, 15)}</a>`;
 steps3 = () => {
@@ -235,7 +235,7 @@ cta3 = () =>
 
 /* ---------- 7. FOOTER: bitta qator — logo, ©, 5 havola va «Hujjatlar» ochiladigan ro'yxati (uslub: st11.css) ---------- */
 foot2 = () =>
-  `<footer class="ft4 f11"><a class="brand8" href="#/" aria-label="Doyse"><svg width="26" height="22" viewBox="0 0 58 50" aria-hidden="true"><path d="M2 8a6 6 0 0 1 6-6h14l6 6h22a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z" fill="#F5B400"/><path d="M2 18h54" stroke="#D99A00" stroke-width="3"/></svg><span class="wm18">Doyse</span></a><span class="cp11">© 2026 DOYSE · huquqiy ta’lim platformasi</span>` +
+  `<footer class="ft4 f11"><a class="brand8" href="#/" aria-label="Doyse"><svg width="26" height="22" viewBox="0 0 58 50" aria-hidden="true"><path d="M2 8a6 6 0 0 1 6-6h14l6 6h22a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z" fill="#F5B400"/><path d="M2 18h54" stroke="#D99A00" stroke-width="3"/></svg><span class="wm18">Doyse</span></a><span class="cp11">© 2026 Doyse · huquqiy ta’lim platformasi</span>` +
   `<nav aria-label="Pastki menyu">${[
     ['#/narx', 'Narxlar'],
     ['/ustozlar', 'Ustozlar uchun'],

@@ -1,5 +1,5 @@
 "use client";
-// «Bugungi narx · tugashiga HH:MM:SS» (Toshkent 23:59:59 gacha) va DOYSE to'lov tugmasi: Telegram ichida — DOYSE Mini App, brauzerda — doyse.uz/#/narx
+// «Bugungi narx · tugashiga HH:MM:SS» (Toshkent 23:59:59 gacha) va Doyse to'lov tugmasi: Telegram ichida — Doyse Mini App, brauzerda — doyse.uz/#/narx
 import { useEffect, useState } from "react";
 import { DOYSE_PAY_TG, DOYSE_PAY_WEB, hms, qolganSoniya } from "@/lib/bugungi-narx";
 

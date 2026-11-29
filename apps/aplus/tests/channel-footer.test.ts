@@ -24,10 +24,10 @@ describe("kanal pastki qatori", () => {
 });
 
 describe("kanal tugmalari (8-poll 24.11)", () => {
-  it("2 qator: tepada ko'k SULTON JURAEV, pastda yashil DOYSE va DOYSE.UZ", () => {
+  it("2 qator: tepada ko'k SULTON JURAEV, pastda yashil Doyse va Doyse.uz", () => {
     expect(CHANNEL_BUTTONS.map((row) => row.map((b) => [b.text, b.url, b.style]))).toEqual([
       [["SULTON JURAEV", "https://sultonjuraev.uz", "primary"]],
-      [["DOYSE", "https://t.me/doyse_uz_bot?startapp=src_kanal", "success"], ["DOYSE.UZ", "https://doyse.uz", "success"]],
+      [["Doyse", "https://t.me/doyse_uz_bot?startapp=src_kanal", "success"], ["Doyse.uz", "https://doyse.uz", "success"]],
     ]);
   });
   it("kanal matni: imzo olinadi, havola qatori qo'shilmaydi", () => {

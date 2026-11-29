@@ -1,5 +1,5 @@
 /* ---------- Huquq milliy sertifikati (24.11, APL-0010): #/milliy ----------
-   40 qonun → har biriga O'yin (DOYSE o'yin dvigateli, O3S.ext) va Test; Rasmiy sinov (45 topshiriq, 90 daqiqa).
+   40 qonun → har biriga O'yin (Doyse o'yin dvigateli, O3S.ext) va Test; Rasmiy sinov (45 topshiriq, 90 daqiqa).
    Server: apps/api/src/sert.mjs (sert.home, sert.set, sert.test, sert.finish). Hammaga bepul, mehmon ham yechadi.
    Ko'rinishlar: #/milliy — bosh, #/milliy/test — davom etayotgan test, #/milliy/natija — oxirgi natija.
    Bundle'da: V, api, SES, STOK, pg10, ld10, route, toast, esc — umumiy doiradan. */
@@ -78,7 +78,7 @@
     return pg10('sx', top, apKarta() + rasmiy + groups);
   }
 
-  /* ----- o'yin: DOYSE dvigateliga tashqi to'plam ----- */
+  /* ----- o'yin: Doyse dvigateliga tashqi to'plam ----- */
   async function oyin(id) {
     if (!window.O3S) return toast('O‘yinlar yuklanmadi — sahifani yangilang');
     const r = await sx({ a: 'sert.set', qonun: id });

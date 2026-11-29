@@ -1,4 +1,4 @@
-/* ---------- 11.11 (mn4): Mini App → sayt. DOYSE: uyga vazifa (hw.get/hw.ans), nazorat (nz.my), «SOYA» ish jildi (bank + /doyse.js dagi CASE);
+/* ---------- 11.11 (mn4): Mini App → sayt. Doyse: uyga vazifa (hw.get/hw.ans), nazorat (nz.my), «SOYA» ish jildi (bank + /doyse.js dagi CASE);
    A+: Premium klub, savollar banki, xabarlar, yordam — faqat web.aplus ko'prigidagi amallar bilan. A'lobek — window.XA (Doysecha uchun XD kabi). ---------- */
 window.XA = (m, s = 96) =>
   `<img class="xa4" src="/sayt/alobek/alobek${{ joy: '-joy', sad: '-sad' }[m] || ''}.svg" width="${s}" height="${s}" alt="A‘lobek" loading="lazy" decoding="async">`;
@@ -27,7 +27,7 @@ const err4 = r =>
   );
 const tg4 = (u, t) => `<a class="bn3 bg3 bs3" href="${u}" target="_blank" rel="noopener">${t}</a>`;
 
-// DOYSE bo'limlari: mehmon — tushuntirish + kirish; fanga yozilmagan — fan tanlash
+// Doyse bo'limlari: mehmon — tushuntirish + kirish; fanga yozilmagan — fan tanlash
 const dGate4 = (h, intro, body) =>
   page9(
     'mn4',
@@ -180,7 +180,7 @@ const nzMk4 = R => {
   if (!R.win) return R.items.length ? '<p class="nt3">Sinov imtihoni nazoratdan 7 kun oldin ochiladi.</p>' : '';
   return (
     `<div class="mk4 gs8"><div><b>Kunlik sinov imtihoni</b><small>${R.n} savol · ${R.min} daqiqa · ochilgan mavzulardan, zaif mavzularga urg‘u bilan. Kuniga 1 ta.${R.last ? ` Oxirgi natija: ${R.last.pct}% (baho ${esc(String(R.last.grade))}).` : ''}</small></div>` +
-    `${tg4('https://t.me/doyse_uz_bot?startapp=nz', R.mock === 2 ? 'Natijani ko‘ramiz' : R.mock === 1 ? 'Davom etamiz' : 'Sinovni boshlaymiz')}<p class="nt3">Sinov ko‘chirishdan himoyalangan, shuning uchun DOYSE ilovasida yechamiz.</p></div>`
+    `${tg4('https://t.me/doyse_uz_bot?startapp=nz', R.mock === 2 ? 'Natijani ko‘ramiz' : R.mock === 1 ? 'Davom etamiz' : 'Sinovni boshlaymiz')}<p class="nt3">Sinov ko‘chirishdan himoyalangan, shuning uchun Doyse ilovasida yechamiz.</p></div>`
   );
 };
 const wk4 = x =>
@@ -202,7 +202,7 @@ function nazorat4() {
   );
 }
 
-/* ----- 3. «SOYA» ish jildi: ishtirokchilar, gumondorlar, guruh ochgan dalillar (Mini App «DOYSE jildi» bilan bir manba) ----- */
+/* ----- 3. «SOYA» ish jildi: ishtirokchilar, gumondorlar, guruh ochgan dalillar (Mini App «Doyse jildi» bilan bir manba) ----- */
 let EV4 = {};
 const case4 = () =>
   ld4('case', () =>
@@ -226,7 +226,7 @@ function mis4(C) {
   if (!L.length) return em4(XD('salom', 96, null, 1), 'Hali birorta dalil ochilmagan. Birinchisini seminarda ochamiz.');
   return L.map(
     ([id, m], i) =>
-      `<details class="ms4 gs8"${i ? '' : ' open'}><summary><span class="k4">DOYSE ${id.slice(1)} · ${m.ev.filter(e => EV4[e.id]).length} / ${m.ev.length} dalil</span><b>${esc(m.vazifa)}</b></summary>` +
+      `<details class="ms4 gs8"${i ? '' : ' open'}><summary><span class="k4">Doyse ${id.slice(1)} · ${m.ev.filter(e => EV4[e.id]).length} / ${m.ev.length} dalil</span><b>${esc(m.vazifa)}</b></summary>` +
       `${m.oldin?.length ? `<ul class="ol4">${m.oldin.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}<div class="el4">${m.ev.map(evRow4).join('')}</div></details>`,
   ).join('');
 }
@@ -327,7 +327,7 @@ addEventListener('input', e => {
   for (const li of document.querySelectorAll('.qb4 li')) li.hidden = !!QB4 && !li.dataset.k.includes(QB4);
 }); // qayta chizmaymiz — fokus yo'qolmasin
 
-/* ----- 6. Xabarlar: muddatlar, natija, Premium, yangilik — A+ (home, dars.home) va DOYSE (learn.home) bitta ro'yxatda ----- */
+/* ----- 6. Xabarlar: muddatlar, natija, Premium, yangilik — A+ (home, dars.home) va Doyse (learn.home) bitta ro'yxatda ----- */
 function inboxItems4(A, D, L) {
   const it = [],
     add = (i, t, s, u) => it.push({ i, t, s, u });
@@ -378,11 +378,11 @@ function inbox4(A) {
 const FAQ4 = [
   [
     'Bepul nima bor?',
-    'A+ da: har kuni kunlik test (10 savol, hamma uchun bir xil), kuniga 10 ta mashq savoli va 1 ta Blits. DOYSE fanlarida: Aqlli mashq, Blits va Diagnostika kuniga 1 martadan (Blits barcha fanlarga umumiy, birinchi diagnostika doim bepul), Fan imtihoni haftasiga 1 marta, Telegram botda kuniga 3 ta test savoli.',
+    'A+ da: har kuni kunlik test (10 savol, hamma uchun bir xil), kuniga 10 ta mashq savoli va 1 ta Blits. Doyse fanlarida: Aqlli mashq, Blits va Diagnostika kuniga 1 martadan (Blits barcha fanlarga umumiy, birinchi diagnostika doim bepul), Fan imtihoni haftasiga 1 marta, Telegram botda kuniga 3 ta test savoli.',
   ],
   [
     'Premium nimani ochadi?',
-    'Milliy sertifikat formatidagi 10 ta sinov varianti (javob va izohlar bilan), cheksiz mashq, xatolar ustida ishlash, har xatoga ustoz izohi, haftalik shaxsiy tahlil va 7 kunlik reja, Premium klub. Bitta Premium — A+ va DOYSE fanlari birga.',
+    'Milliy sertifikat formatidagi 10 ta sinov varianti (javob va izohlar bilan), cheksiz mashq, xatolar ustida ishlash, har xatoga ustoz izohi, haftalik shaxsiy tahlil va 7 kunlik reja, Premium klub. Bitta Premium — A+ va Doyse fanlari birga.',
   ],
   [
     'Qanday to‘layman?',
@@ -424,7 +424,7 @@ const yordam4 = () =>
   sec9(
     'op',
     'Operator',
-    `<div class="op4c gs8"><p>Hisob, to‘lov yoki texnik muammo bo‘lsa, botga yozing. Operator o‘sha yerda javob beradi.</p><div class="ct3">${tg4('https://t.me/aplushuquq_bot', 'A+ boti')}${tg4('https://t.me/doyse_uz_bot', 'DOYSE boti')}</div></div>`,
+    `<div class="op4c gs8"><p>Hisob, to‘lov yoki texnik muammo bo‘lsa, botga yozing. Operator o‘sha yerda javob beradi.</p><div class="ct3">${tg4('https://t.me/aplushuquq_bot', 'A+ boti')}${tg4('https://t.me/doyse_uz_bot', 'Doyse boti')}</div></div>`,
   );
 
 /* ----- yo'nalishlar ----- */

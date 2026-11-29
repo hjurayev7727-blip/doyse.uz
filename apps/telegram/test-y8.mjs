@@ -99,7 +99,7 @@ await A.y11la(btn({ k: '1' }));
 assert.ok(html.includes('Javob qabul qilindi'), html.slice(0, 300));
 A.y11lx();
 console.log('✅ m6y: ekranlar ochildi, kazus oqimi va qonun yozuvi chizildi');
-// 26.11: yangi imkoniyatlar A+ («Milliy sertifikat») rejimida ham — Bosh, Mashq, DOYSE
+// 26.11: yangi imkoniyatlar A+ («Milliy sertifikat») rejimida ham — Bosh, Mashq, Doyse
 {
   const m6 = fs.readFileSync(new URL('./src/m6.js', import.meta.url), 'utf8');
   assert.ok(/function ligaOpen[\s\S]{0,600}vDoyse\(\)/.test(m6), 'Liga ekranida vDoyse');   // 28.11: liga alohida ekran, ikkala rejimda bitta

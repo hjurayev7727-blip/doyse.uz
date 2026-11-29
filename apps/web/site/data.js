@@ -1,8 +1,8 @@
-// ================== DOYSE · yadro (v9) ==================
+// ================== Doyse · yadro (v9) ==================
 // Backend: Cloudflare Worker + D1 + Durable Objects (doyse.uz/api, jonli seminar — doyse.uz/api/ws)
 // Ball va to'g'rilik faqat serverda hisoblanadi.
 const API = (/(^|\.)doyse\.uz$|^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? '' : 'https://doyse.uz') + '/api';
-const BRAND = 'DOYSE';
+const BRAND = 'Doyse';
 // v10: ilova tili — foydalanuvchi tanlovi (dy_lang) yoki 'uz'; Telegramdan kelganda bot tili (talaba.html)
 const LANG = (() => {
   try {

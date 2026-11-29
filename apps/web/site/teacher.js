@@ -1,4 +1,4 @@
-/* DOYSE v16 — shtab «🧑‍🏫 O‘qituvchi»: 📅 Davomat jurnali (Excel), 🪪 Talaba kartasi, 📋 Kunlik hisobot (ko‘rish / botga yuborish).
+/* Doyse v16 — shtab «🧑‍🏫 O‘qituvchi»: 📅 Davomat jurnali (Excel), 🪪 Talaba kartasi, 📋 Kunlik hisobot (ko‘rish / botga yuborish).
    shtab.html globallari: $, esc, adm, GROUPS (+ leads.js dagi window.xlsx bo‘lsa — .xlsx, aks holda CSV).
    Server: att.journal, stud.find, stud.card, teacher.daily (src/teacher.mjs).
    Ulash: <div id="tch"></div> + renderTeacher($('tch')) (yoki alohida: renderAttendance(el), renderStudCard(el), renderTReport(el)). */
@@ -255,7 +255,7 @@ function tvAttXlsx() {
   const d = TV.jr;
   if (!d || !d.ok) return;
   const rows = [
-    ['DOYSE · davomat jurnali · ' + d.gr + (d.from || d.to ? ' · ' + (d.from || '…') + ' — ' + (d.to || '…') : '')],
+    ['Doyse · davomat jurnali · ' + d.gr + (d.from || d.to ? ' · ' + (d.from || '…') + ' — ' + (d.to || '…') : '')],
     ['Raqam — qatnashdi (seminar balli, 100 ballik); ✓ — qatnashdi (ball yo‘q); — — kelmadi'],
     ['#', 'Ism', 'Jamoa'].concat(
       d.dates.map(x => x.d),

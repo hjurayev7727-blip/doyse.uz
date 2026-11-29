@@ -25,7 +25,7 @@ export const CHANNEL_DAILY_BONUS = 5;
 export const PRACTICE_SIZE = 10;
 /** Bepul tarifda kuniga duel urinishlari (duel bepul limitga kirmaydi — limitni chetlab o'tish yo'li bo'lmasin) */
 export const DUEL_FREE_DAY = 3;
-/** v8 (16.11): mavzu mashqida bir martada — Bepul 10, Premium 20 (VIP — cheklovsiz, narx DOYSE ichiga ulangach) */
+/** v8 (16.11): mavzu mashqida bir martada — Bepul 10, Premium 20 (VIP — cheklovsiz, narx Doyse ichiga ulangach) */
 export const practiceCap = (premium: boolean) => (premium ? 20 : 10);
 
 export const QUESTION_COLUMNS = "id, type, stem, context, payload, difficulty";

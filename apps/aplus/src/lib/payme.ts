@@ -3,8 +3,8 @@ import { z } from "zod";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 
 /**
- * Payme — DOYSE kassasi orqali (YURISTIM TEAM MCHJ). Payme Merchant API so'rovlari doyse.uz ga keladi,
- * DOYSE kalitni tekshiradi va A+ buyurtmalarini (kod "A…") bu yerga PAYME_FORWARD_SECRET bilan uzatadi.
+ * Payme — Doyse kassasi orqali (YURISTIM TEAM MCHJ). Payme Merchant API so'rovlari doyse.uz ga keladi,
+ * Doyse kalitni tekshiradi va A+ buyurtmalarini (kod "A…") bu yerga PAYME_FORWARD_SECRET bilan uzatadi.
  * Shuning uchun A+ da Payme kaliti yo'q — faqat kassa ID (ochiq) va uzatish kaliti.
  */
 export function paymeEnv() {

@@ -1,4 +1,4 @@
-/* DOYSE v11 — «Mashg'ulot markazi» (talaba ilovasi): bugungi reja, streak, unvon, kunlik ish, imtihon rejimi,
+/* Doyse v11 — «Mashg'ulot markazi» (talaba ilovasi): bugungi reja, streak, unvon, kunlik ish, imtihon rejimi,
    duel, musobaqa, reyting, nishonlar, JK kartochkalari, sertifikat, do'stni taklif, A+ Huquq banneri.
    talaba.html dagi umumiy yordamchilar ishlatiladi: $, esc, api, progId, ME, TGW, confetti, mName, closeSheet, premSheet. */
 let CST = null,
@@ -41,7 +41,7 @@ function cBusy(any) {
 }
 function needId() {
   if (cId()) return true;
-  alert('Avval profilingizga PIN o‘rnating («Natijam» → «Ism va PIN») yoki DOYSE boti orqali kiring.');
+  alert('Avval profilingizga PIN o‘rnating («Natijam» → «Ism va PIN») yoki Doyse boti orqali kiring.');
   return false;
 }
 
@@ -310,7 +310,7 @@ async function kiOpen(id) {
     );
   if (r.err === 'auth')
     return cSheet(
-      '<div class="dim">Profilingiz tasdiqlanmadi — DOYSE boti orqali qayta kiring yoki «Profil» → «Ism va PIN».</div>',
+      '<div class="dim">Profilingiz tasdiqlanmadi — Doyse boti orqali qayta kiring yoki «Profil» → «Ism va PIN».</div>',
     );
   if (!r.ok) return cSheet('<div class="dim">Hozircha ish yo‘q.</div>');
   KI = Object.assign(r, { shown: r.done ? r.nc : 0, cl: r.clues || [] });
@@ -837,13 +837,13 @@ const certDs = ts => {
 };
 function certHtml(r, id) {
   return (
-    '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DOYSE sertifikat ' +
+    '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Doyse sertifikat ' +
     esc(id) +
-    '</title><style>@page{size:A4 landscape;margin:0}body{margin:0;font-family:Georgia,serif;background:#fff}.c{width:297mm;height:210mm;box-sizing:border-box;padding:22mm;border:10px double #b8892c;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#1a1a1a}h1{font-size:42px;letter-spacing:8px;color:#b8892c;margin:0}h2{font-size:30px;margin:18px 0 6px}.s{font-size:18px;line-height:1.6;max-width:200mm}.f{margin-top:26px;font-size:13px;color:#555}</style></head><body><div class="c"><h1>DOYSE</h1><div class="s" style="margin-top:6px">JINOYAT HUQUQI · UMUMIY QISM</div><h2>SERTIFIKAT</h2><div class="s">Ushbu sertifikat <b>' +
+    '</title><style>@page{size:A4 landscape;margin:0}body{margin:0;font-family:Georgia,serif;background:#fff}.c{width:297mm;height:210mm;box-sizing:border-box;padding:22mm;border:10px double #b8892c;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#1a1a1a}h1{font-size:42px;letter-spacing:8px;color:#b8892c;margin:0}h2{font-size:30px;margin:18px 0 6px}.s{font-size:18px;line-height:1.6;max-width:200mm}.f{margin-top:26px;font-size:13px;color:#555}</style></head><body><div class="c"><h1>Doyse</h1><div class="s" style="margin-top:6px">JINOYAT HUQUQI · UMUMIY QISM</div><h2>SERTIFIKAT</h2><div class="s">Ushbu sertifikat <b>' +
     esc(r.name) +
     '</b>' +
     (r.gr && r.gr !== 'MEHMON' ? ' (' + esc(r.gr) + ')' : '') +
-    'ga DOYSE platformasida imtihon rejimini <b>' +
+    'ga Doyse platformasida imtihon rejimini <b>' +
     r.pct +
     '%</b> natija bilan «<b>' +
     r.grade +
@@ -989,7 +989,7 @@ function cardFlip() {
 }
 
 /* --- reyting, nishonlar, referal, detektiv --- */
-// v32 (audit B2): yagona reyting oynasi — Umumiy · Guruh · Liga (guruh va liga faqat seminar guruhida); DOYSE tabi va Profil shu yerga olib keladi
+// v32 (audit B2): yagona reyting oynasi — Umumiy · Guruh · Liga (guruh va liga faqat seminar guruhida); Doyse tabi va Profil shu yerga olib keladi
 async function topOpen(sc) {
   cLoad();
   const sg = ME && (ME.sgr || (ME.tg ? '' : ME.gr)),
@@ -1058,7 +1058,7 @@ function refOpen() {
   if (!l) {
     const b = 'https://t.me/' + BOT() + '?startapp';
     return cSheet(
-      '<h2 style="margin:0">🤝 Do‘stni taklif qiling</h2><div style="font-size:13.5px;line-height:1.55;margin:8px 0">Taklif havolasi DOYSE Telegram boti orqali beriladi. Botda shu guruh va ism bilan ro‘yxatdan o‘ting — keyin bu yerda shaxsiy havolangiz chiqadi.</div><a class="btn mt" style="display:block;text-decoration:none;text-align:center" href="' +
+      '<h2 style="margin:0">🤝 Do‘stni taklif qiling</h2><div style="font-size:13.5px;line-height:1.55;margin:8px 0">Taklif havolasi Doyse Telegram boti orqali beriladi. Botda shu guruh va ism bilan ro‘yxatdan o‘ting — keyin bu yerda shaxsiy havolangiz chiqadi.</div><a class="btn mt" style="display:block;text-decoration:none;text-align:center" href="' +
         b +
         '" target="_blank" rel="noopener">Botni ochish ▸</a>',
     );
@@ -1069,7 +1069,7 @@ function refOpen() {
       '</div>' +
       '<button class="btn mt" onclick="shareLink(\'' +
       l +
-      '\',\'DOYSE — jinoyat huquqini tergovchi kabi o‘rganamiz! Qo‘shil:\')">📤 Ulashish</button><div class="dim" style="font-size:12.5px;margin-top:8px">Taklif qilganlar: ' +
+      '\',\'Doyse — jinoyat huquqini tergovchi kabi o‘rganamiz! Qo‘shil:\')">📤 Ulashish</button><div class="dim" style="font-size:12.5px;margin-top:8px">Taklif qilganlar: ' +
       (CST.refs?.n || 0) +
       ' · faol bo‘lganlar: ' +
       (CST.refs?.done || 0) +
@@ -1530,7 +1530,7 @@ async function duelNew() {
   if (!r.ok) return alert('Xatolik: ' + r.err);
   duelStop();
   DU = { id: r.id };
-  shareLink(r.link, '⚔️ Seni DOYSE duelga chaqiraman! Jinoyat huquqi — 10 savol, 12 soniyadan:');
+  shareLink(r.link, '⚔️ Seni Doyse duelga chaqiraman! Jinoyat huquqi — 10 savol, 12 soniyadan:');
   duelKick();
 }
 async function duelJoin(id) {

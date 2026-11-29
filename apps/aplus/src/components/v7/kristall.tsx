@@ -1,5 +1,5 @@
 "use client";
-// «Kristall» Premium kartasi (v7c, DOYSE v33 premBosh dan ko'chirildi): aurora, kamalak qirra, yaltirash, uchqunlar (canvas ≤ 40), 3D egilish.
+// «Kristall» Premium kartasi (v7c, Doyse v33 premBosh dan ko'chirildi): aurora, kamalak qirra, yaltirash, uchqunlar (canvas ≤ 40), 3D egilish.
 // Ekrandan tashqarida / yashirin oynada / html.lite da uchqun chizilmaydi. Uslublar: src/app/kristall.css
 import Link from "next/link";
 import { useEffect, useRef, type ReactNode } from "react";

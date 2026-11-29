@@ -116,7 +116,7 @@ export async function attendance(tgId: number | null, chatIds: number[], limit =
 }
 
 /**
- * Duel urinishi tugaganda: natijani yozish; ikkalasi ham tugatgan bo'lsa — g'olibga tanga (bir marta, DOYSE hamyoni) va birinchi tugatganga xabar.
+ * Duel urinishi tugaganda: natijani yozish; ikkalasi ham tugatgan bo'lsa — g'olibga tanga (bir marta, Doyse hamyoni) va birinchi tugatganga xabar.
  * Vaqt — serverdan (urinish boshlangan va tugagan payt), mijoz yuborgan time_ms emas.
  * Poyga: `update … returning` qatorni qulflab, avval yozilgan raqib natijasini ham qaytaradi — oxirgi yozgan g'olibni aniqlaydi.
  */

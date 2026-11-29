@@ -1,4 +1,4 @@
-// v2 «Sozlamalar va matnlar»: tariflar (DOYSE va A+), to'lov usullari, promo-kodlar, imtihon sanasi, bot/webhook holati, matnlar.
+// v2 «Sozlamalar va matnlar»: tariflar (Doyse va A+), to'lov usullari, promo-kodlar, imtihon sanasi, bot/webhook holati, matnlar.
 // Har saqlashdan oldin «hozir / keyin», keyin jurnal.
 import Link from "next/link";
 import { kun, som } from "@/lib/fmt.ts";
@@ -42,7 +42,7 @@ async function Tariflar() {
   const man = (set.manual_payment as R | undefined) ?? {}, pm = (set.payme as R | undefined) ?? {}, bill = (set.billing as R | undefined) ?? {};
   return (
     <>
-      <h2><span className="tag">DOYSE</span> Premium tarifi</h2>
+      <h2><span className="tag">Doyse</span> Premium tarifi</h2>
       {plan.err ? <p className="warn">{plan.err}</p> : (
         <EditCard side="doyse" a="plan.set" title="Premium tarifi va to'lov usullari" wrap="plan" danger={XAVF.pul}
           fields={PLAN.map(([k, label, hint]) => ({ k, label, hint, value: s(p[k]), long: k === "manual" }))} />
@@ -73,8 +73,8 @@ async function Tariflar() {
           { side: "aplus", a: "setExamDate", label: "Imtihon sanasi", title: "Imtihon sanasi", danger: XAVF.yoz, fields: [{ k: "date", label: "Sana", type: "date", value: s(set.exam_date ?? "").slice(0, 10) }], before: { sana: s(set.exam_date ?? "—") }, after: { sana: "{date}" } },
         ]} />
       </div>
-      <ActCard title="Imtihon sanasi (DOYSE sayti)" side="doyse" text="Milliy sertifikat imtihoni kuni; saytdagi kunlar soni shundan. Bo'sh saqlansa — sana o'chiriladi va sayt o'z standart sanasini ko'rsatadi." acts={[
-        { side: "doyse", a: "exam.set", label: "Sanani o'zgartirish", title: "DOYSE saytidagi imtihon sanasini o'zgartirish", danger: XAVF.yoz,
+      <ActCard title="Imtihon sanasi (Doyse sayti)" side="doyse" text="Milliy sertifikat imtihoni kuni; saytdagi kunlar soni shundan. Bo'sh saqlansa — sana o'chiriladi va sayt o'z standart sanasini ko'rsatadi." acts={[
+        { side: "doyse", a: "exam.set", label: "Sanani o'zgartirish", title: "Doyse saytidagi imtihon sanasini o'zgartirish", danger: XAVF.yoz,
           fields: [{ k: "date", label: EXAM_DATE.label, type: "date", hint: "bo'sh — o'chiradi", opt: true }], after: { sana: "{date}" } },
       ]} />
     </>
@@ -107,7 +107,7 @@ async function Bot() {
   return (
     <>
       <div className="cols">
-        <KvCard title="DOYSE bot holati" side="doyse" err={st.err} data={st.err ? null : { token: st.token, wh: wh.url, pend: wh.pending, werr: wh.err, queue: st.queue, req: st.req, users: `${s(u.s)} talaba · ${s(u.t)} ustoz · ${s(u.b)} bloklagan` }}
+        <KvCard title="Doyse bot holati" side="doyse" err={st.err} data={st.err ? null : { token: st.token, wh: wh.url, pend: wh.pending, werr: wh.err, queue: st.queue, req: st.req, users: `${s(u.s)} talaba · ${s(u.t)} ustoz · ${s(u.b)} bloklagan` }}
           labels={[["token", "Bot tokeni", (v) => (v ? "bor" : "YO'Q")], ["wh", "Webhook"], ["pend", "Kutayotgan yangilanish"], ["werr", "Webhook xatosi"], ["queue", "Xabar navbati"], ["req", "Seminarga faqat bot orqali", (v) => (v ? "ha" : "yo'q")], ["users", "Foydalanuvchilar"]]} />
         <ActCard title="Bot amallari" side="doyse" text="Webhook va menyu sozlamasi Telegram'ga qayta yuboriladi; foydalanuvchilarga xabar ketmaydi." acts={[
           { side: "doyse", a: "tg.setup", label: "Webhook va menyuni qayta sozlash", title: "Telegram webhook va menyu", danger: XAVF.yoz, after: { webhook: "/api/tg", menyu: "Mini App tugmasi va tavsif (uz/ru/en)" } },
@@ -125,7 +125,7 @@ async function Matnlar() {
   const fl = rowsOf(fans), t = ((bot.texts as Record<string, string> | undefined) ?? {});
   return (
     <>
-      <h2><span className="tag">DOYSE</span> Fan nomlari</h2>
+      <h2><span className="tag">Doyse</span> Fan nomlari</h2>
       {fans.err ? <p className="warn">{fans.err}</p> : (
         <div className="grid2">
           {fl.map((f) => (
@@ -135,7 +135,7 @@ async function Matnlar() {
         </div>
       )}
       <p className="sub">Fanni ochish/yopish — <Link href="/kontent">Kontent → Fanlar</Link>.</p>
-      <Card title="DOYSE bot matnlari" side="doyse"><Link className="btn p" href="/matnlar/bot">Bot matnlarini tahrirlash (uz · ru · en)</Link></Card>
+      <Card title="Doyse bot matnlari" side="doyse"><Link className="btn p" href="/matnlar/bot">Bot matnlarini tahrirlash (uz · ru · en)</Link></Card>
       <h2 id="aplus-bot"><span className="tag ap">A+</span> Bot matnlari</h2>
       {bot.err ? <p className="warn">{bot.err}</p> : (
         <EditCard side="aplus" a="saveBotTexts" title="Bot xabarlari (bo'sh — standart matn)" danger={XAVF.yoz}
@@ -148,7 +148,7 @@ async function Matnlar() {
 async function PaymeReady() {
   const r = await read("doyse", "pay.selftest");
   const c = (r.cfg as R | undefined) ?? {};
-  return <KvCard title="Payme tayyorligi (DOYSE)" side="doyse" err={r.err} data={r.err ? null : { ready: r.ready, merchant: c.merchant, key: c.key, live: c.live, visible: c.visible, endpoint: c.endpoint }}
+  return <KvCard title="Payme tayyorligi (Doyse)" side="doyse" err={r.err} data={r.err ? null : { ready: r.ready, merchant: c.merchant, key: c.key, live: c.live, visible: c.visible, endpoint: c.endpoint }}
     labels={[["ready", "Tayyor", (v) => (v ? <span className="chip c-ok">ha</span> : <span className="chip c-bad">yo&apos;q</span>)], ["merchant", "Merchant ID", (v) => (v ? "bor" : "yo'q")], ["key", "Kalit", (v) => (v ? "bor" : "yo'q")],
       ["live", "Jonli rejim", (v) => (v ? "ha" : "sinov")], ["visible", "Tugma ko'rinadi", (v) => (v ? "ha" : "yo'q")], ["endpoint", "Manzil"]]} />;
 }

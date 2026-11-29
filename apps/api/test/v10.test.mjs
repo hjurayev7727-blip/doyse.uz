@@ -1,4 +1,4 @@
-// DOYSE v10 (1-bosqich) testlari: node test/v10.test.mjs [baseUrl]
+// Doyse v10 (1-bosqich) testlari: node test/v10.test.mjs [baseUrl]
 // Oldindan: toza D1 (sh test/reset.sh), wrangler dev --local --test-scheduled (8787).
 import { execSync } from 'node:child_process';
 import { createHash } from 'node:crypto';

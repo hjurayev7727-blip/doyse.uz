@@ -1,4 +1,4 @@
-// DOYSE → A+ Premium ko'prigi (src/apsync.mjs): imzo, holat (Premium/VIP/sinov), xatoda navbat, :30 cron qayta yuborishi,
+// Doyse → A+ Premium ko'prigi (src/apsync.mjs): imzo, holat (Premium/VIP/sinov), xatoda navbat, :30 cron qayta yuborishi,
 // to'lov/qaytarish/admin yo'llari chaqiradi, sozlama yo'q — jim, backfill. node --import ./test/_cfstub.mjs test/apsync.unit.mjs
 import { DatabaseSync } from 'node:sqlite';
 import { readFileSync } from 'node:fs';

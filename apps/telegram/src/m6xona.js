@@ -245,7 +245,7 @@ W.stageEndScreen=function(box){
  box.innerHTML=h};
 let VQ='';
 W.voteScreen=function(box,openId,my){const closed=META.ph==='ve';VQ=openId;
- box.innerHTML='<div class="cd xc">'+sbar()+'<span class="k">Gumon ovozi · DOYSE '+E(mById(META.mid).n)+'</span><b class="xh">Sizningcha, «SOYA» kim?</b><span class="sm">Bugungi dalillarga tayanib ovoz bering. To‘g‘ri javob faqat oxirgi seminarda konvert ochilganda ma’lum bo‘ladi.</span></div>'+
+ box.innerHTML='<div class="cd xc">'+sbar()+'<span class="k">Gumon ovozi · Doyse '+E(mById(META.mid).n)+'</span><b class="xh">Sizningcha, «SOYA» kim?</b><span class="sm">Bugungi dalillarga tayanib ovoz bering. To‘g‘ri javob faqat oxirgi seminarda konvert ochilganda ma’lum bo‘ladi.</span></div>'+
   CASE.gumon.map((id,i)=>{const p=person(id);return '<button type="button" class="op xsus'+(my!=null&&Number(my)===i?' on':'')+'" data-x="vote" data-v="'+i+'"'+(my!=null||closed?' disabled':'')+'><i>'+E(p.q)+'</i><span><b>'+E(p.ism)+'</b><span class="sm">'+E(p.rol)+'</span></span></button>'}).join('')+
   (my!=null?'<div class="ex ok"><b>Ovozingiz qabul qilindi.</b> Natija proyektorda.</div>':closed?'<div class="ex">Ovoz berish yopildi.</div>':'')+'<span class="err" id="k-voteE" role="alert" hidden></span>'};
 function pod(f){const t=((f&&f.t)||[]).slice(0,3);if(t.length<2)return '';const ord=t.length===3?[1,0,2]:[1,0];

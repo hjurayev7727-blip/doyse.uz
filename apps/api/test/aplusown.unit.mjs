@@ -1,4 +1,4 @@
-// 26.11 3-bosqich «bitta Premium»: A+ ning o'z obunasi shu bazadan DOYSE Premium'ni ochadi (premium.mjs aplusOwn/extPrem).
+// 26.11 3-bosqich «bitta Premium»: A+ ning o'z obunasi shu bazadan Doyse Premium'ni ochadi (premium.mjs aplusOwn/extPrem).
 // node --import ./test/_cfstub.mjs test/aplusown.unit.mjs
 import { DatabaseSync } from 'node:sqlite';
 import { Store } from '../src/store.mjs';
@@ -48,13 +48,13 @@ const sub = (u, src, from, to) =>
     src,
   );
 sub('a', 'payment', -DAY, 10 * DAY);
-sub('b', 'doyse', -DAY, 10 * DAY); // DOYSE dan kelgan — qaytib ochmasin (aylana)
+sub('b', 'doyse', -DAY, 10 * DAY); // Doyse dan kelgan — qaytib ochmasin (aylana)
 sub('c', 'payment', -20 * DAY, -DAY); // tugagan
 sub('d', 'payment', -DAY, 10 * DAY); // bloklangan profil
 D.exec("INSERT INTO groups VALUES (1, 1), (2, 0); INSERT INTO group_members VALUES (1, 'e'), (2, 'c')");
 
 const a = await extPrem(S, 101);
-ok(a > Date.now() + 9 * DAY, "A+ to'lovli obuna → DOYSE Premium (ends_at)");
+ok(a > Date.now() + 9 * DAY, "A+ to'lovli obuna → Doyse Premium (ends_at)");
 ok((await extPrem(S, 101, true)) === 0, 'own=true — A+ obunasi hisoblanmaydi (A+ ga qaytib ketmasin)');
 ok((await extPrem(S, 102)) === 0, "source='doyse' obuna ochmaydi");
 ok((await extPrem(S, 103)) === 0, 'tugagan obuna va grants_premium=0 guruh ochmaydi');
@@ -63,7 +63,7 @@ ok((await extPrem(S, 105)) > Date.now(), "grants_premium guruh a'zosi ochadi");
 ok((await extPrem(S, 999)) === 0, "A+ profili yo'q — 0");
 ok((await aplusOwn(mk(false).S, 101)) === 0, "A+ jadvallari yo'q baza — xatosiz 0");
 
-// 3d: A+ nishonlari — bir xil yutuq DOYSE kodiga (takrorsiz, eng erta sana), faqat A+ dagisi 'ap_<code>' nomi bilan
+// 3d: A+ nishonlari — bir xil yutuq Doyse kodiga (takrorsiz, eng erta sana), faqat A+ dagisi 'ap_<code>' nomi bilan
 D.exec(`CREATE TABLE badges (code TEXT PRIMARY KEY, title TEXT, icon TEXT); CREATE TABLE user_badges (user_id TEXT, badge_code TEXT, earned_at TEXT);
   INSERT INTO badges VALUES ('first_test', 'Birinchi qadam', '🎯'), ('week_star', 'Hafta yulduzi', '⭐');
   INSERT INTO user_badges VALUES ('a', 'first_test', '2026-10-01T00:00:00Z'), ('a', 'week_star', '2026-10-05T00:00:00Z')`);

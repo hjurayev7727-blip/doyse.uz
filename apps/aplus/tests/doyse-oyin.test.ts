@@ -4,7 +4,7 @@ import { forecast } from "@/lib/readiness";
 
 const Q = (o: Record<string, unknown>) => ({ id: 1, stem: "S", context: null, explanation: "izoh", source_note: "JK", ...o }) as Parameters<typeof toGame>[0][number];
 
-describe("toGame — A+ savoli → DOYSE o'yin ma'lumoti", () => {
+describe("toGame — A+ savoli → Doyse o'yin ma'lumoti", () => {
   it("bitta javobli va bo'sh joyli savol — viktorina; kazus, ko'p javobli va ochiq — o'yinga kirmaydi", () => {
     const g = toGame([
       Q({ id: 1, type: "single", payload: { options: ["a", "b", "c"] }, answer: { index: 2 } }),

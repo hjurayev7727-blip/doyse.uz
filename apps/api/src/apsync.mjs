@@ -1,4 +1,4 @@
-// DOYSE → A+ Premium ko'prigi (16.11, egasi: «ko'prik»): DOYSE Premium / VIP / sinov muddati o'zgarganda A+ ga shu Telegram akkaunt uchun
+// Doyse → A+ Premium ko'prigi (16.11, egasi: «ko'prik»): Doyse Premium / VIP / sinov muddati o'zgarganda A+ ga shu Telegram akkaunt uchun
 // akkauntning JORIY holati yuboriladi (A+ /api/doyse «premium.sync» → doyse_premium_set, A+ migratsiya 116).
 // Imzo: x-ap-ts + x-ap-sig = HMAC-SHA256(APLUS_SSO_SECRET, ts + '.' + tana) — apbridge.mjs dagi usul. APLUS_URL yoki sir yo'q (sinov) — jim.
 // Holat yuboriladi (o'zgarish emas): takror va kechikkan so'rov zararsiz (A+ kattasini oladi); cut — qaytarish/ayirish, A+ aniq qiymat yozadi.
@@ -7,7 +7,7 @@ import { now, hmacHex } from './util.mjs';
 
 export const APQ = { tries: 48, batch: 50, timeout: 5000 };
 
-// Akkauntning DOYSE o'zi bergan eng uzoq huquqi (A+ dan kelgan apr_<tg> hisobsiz — aylana bo'lmasin)
+// Akkauntning Doyse o'zi bergan eng uzoq huquqi (A+ dan kelgan apr_<tg> hisobsiz — aylana bo'lmasin)
 export async function apState(S, tg) {
   const r = await S.db
     .prepare(
@@ -114,7 +114,7 @@ export async function apsyncRetry(S) {
   return sent;
 }
 
-// Bir martalik to'ldirish (backfill): hozir faol DOYSE Premium/VIP/sinovli Telegram akkauntlar — sahifalab (after — oxirgi tg)
+// Bir martalik to'ldirish (backfill): hozir faol Doyse Premium/VIP/sinovli Telegram akkauntlar — sahifalab (after — oxirgi tg)
 export const ADMIN_APSYNC = {
   async 'apsync.all'(S, b) {
     if (!on(S.env)) return { err: 'off' };

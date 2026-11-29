@@ -37,7 +37,7 @@ export async function xatoTg(env, joy, amal, e, t = Date.now()) {
     await env.DB.prepare("DELETE FROM kv WHERE k >= 'xt_' AND k < 'xt_~' AND CAST(v AS INTEGER) < ?")
       .bind(t - 864e5)
       .run(); // 1 kundan eski belgilar
-    const text = `⚠️ DOYSE server xatosi\nQayerda: ${joy}\nAmal: ${a}\nXato: ${m}\n(bir xil xato 1 soatda 1 marta)`;
+    const text = `⚠️ Doyse server xatosi\nQayerda: ${joy}\nAmal: ${a}\nXato: ${m}\n(bir xil xato 1 soatda 1 marta)`;
     const res = await fetch((env.TG_API || 'https://api.telegram.org') + '/bot' + env.BOT_TOKEN + '/sendMessage', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },

@@ -1,6 +1,6 @@
 "use client";
 // Mavzu oynasi (v8): faqat savol soni slayderi + jonli hisob (vaqt, Doysecha kayfiyati). Chegara tarifga qarab:
-// Bepul 10 · Premium 20 · VIP cheklovsiz (VIP — narx DOYSE ichiga ulangach). Server ham shu chegarani tekshiradi (startPractice).
+// Bepul 10 · Premium 20 · VIP cheklovsiz (VIP — narx Doyse ichiga ulangach). Server ham shu chegarani tekshiradi (startPractice).
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { X } from "lucide-react";
 import { Alobek } from "@/components/v6/alobek";

@@ -29,7 +29,7 @@ beforeAll(async () => {
   await user({ tg: 1005, evening: false, today: 3 });    // kechkini o'chirgan
   await user({ tg: 1006, activeDaysAgo: 30 });           // uzoq vaqt kirmagan
   await user({});                                        // Telegram bog'lanmagan
-  await user({ tg: 1007, onboarded: false });            // DOYSE orqali yaratilgan profil (A+ tanishtiruvidan o'tmagan) — DOYSE boti eslatadi
+  await user({ tg: 1007, onboarded: false });            // Doyse orqali yaratilgan profil (A+ tanishtiruvidan o'tmagan) — Doyse boti eslatadi
 });
 
 describe("bot_recipients", () => {

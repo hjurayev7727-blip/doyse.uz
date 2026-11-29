@@ -109,7 +109,7 @@ route = (...a) => {
   _rt11(...a);
   prem11();
 };
-/* Bosh: sarlavha bitta serif jumla (katta «DOYSE» yozuvi logoda bor) */
+/* Bosh: sarlavha bitta serif jumla (katta «Doyse» yozuvi logoda bor) */
 /* Bosh hero: to'liq kenglikdagi fon video (abituriyent → talaba → ustoz → yurist, 15 s), ustida bitta jumla va bitta tugma. Hero doim qorong'i — matn videoda o'qilsin */
 /* Tejamkor rejim (Save-Data) yoki «harakatni kamaytirish»da video yuklanmaydi — faqat poster (1,7 MB tejaladi) */
 

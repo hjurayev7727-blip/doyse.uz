@@ -70,7 +70,7 @@ describe("bot: /premium — Payme birinchi", () => {
     return { d, sent, api };
   }
 
-  it("/premium xabari (16.11) — DOYSE to'lov oynasiga, A+ Payme emas", async () => {
+  it("/premium xabari (16.11) — Doyse to'lov oynasiga, A+ Payme emas", async () => {
     const { d, sent } = deps({ ...base, payme: true });
     await handleUpdate({ update_id: 1, message: { message_id: 1, from: { id: 42, first_name: "A" }, chat: { id: 42, type: "private" }, text: "/premium" } }, d);
     const kb = (sent[0].opts as { reply_markup: { inline_keyboard: Kb } }).reply_markup.inline_keyboard;

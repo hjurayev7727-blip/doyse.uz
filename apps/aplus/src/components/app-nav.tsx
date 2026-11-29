@@ -10,7 +10,7 @@ export type NavItem = { href: string; label: string; icon: LucideIcon; exact?: b
 export const MAIN_NAV: NavItem[] = [
   { href: "/app", label: "Bosh", icon: Home, exact: true },
   { href: "/app/mashq", label: "Tayyorlov", icon: FileText },
-  { href: "/app/aplus", label: "DOYSE", icon: Sparkles },
+  { href: "/app/aplus", label: "Doyse", icon: Sparkles },
   { href: "/app/dars", label: "Dars", icon: MessageSquare },
   { href: "/app/profil", label: "Profil", icon: UserRound },
 ];

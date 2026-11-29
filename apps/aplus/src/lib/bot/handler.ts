@@ -163,7 +163,7 @@ export type ReferralInfo =
 
 export type PremiumInfo =
   | { linked: false }
-  | { linked: true; plans: { code: string; title: string; price_uzs: number; list_price_uzs?: number | null; sale_until?: string | null }[]; card: string | null; holder: string | null; until: string | null; pending: boolean; viaGroup?: string | null; /** Payme yoqilgan — asosiy usul (Mini App'da) */ payme?: boolean; /** DOYSE tariflari (16.11) */ narx?: DoyseNarx };
+  | { linked: true; plans: { code: string; title: string; price_uzs: number; list_price_uzs?: number | null; sale_until?: string | null }[]; card: string | null; holder: string | null; until: string | null; pending: boolean; viaGroup?: string | null; /** Payme yoqilgan — asosiy usul (Mini App'da) */ payme?: boolean; /** Doyse tariflari (16.11) */ narx?: DoyseNarx };
 
 type TgUser = { id: number; first_name?: string; last_name?: string; username?: string; is_bot?: boolean };
 export type Update = {
@@ -257,7 +257,7 @@ async function bookCallback(q: NonNullable<Update["callback_query"]>, d: BotDeps
 }
 
 export const HELP = [
-  "<b>DOYSE · A+</b> — huquqdan milliy sertifikatga tayyorgarlik.",
+  "<b>Doyse · A+</b> — huquqdan milliy sertifikatga tayyorgarlik.",
   "",
   "/kunlik — bugungi 10 ta savol",
   "/premium — Premium olish (Payme orqali bir daqiqada yoki karta + chek)",
@@ -299,7 +299,7 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 export const LOGIN_ASK = [
   "🔐 <b>Saytga kirish</b>",
   "",
-  "DOYSE · A+ saytiga shu Telegram hisobi bilan kirishni tasdiqlaysizmi?",
+  "Doyse · A+ saytiga shu Telegram hisobi bilan kirishni tasdiqlaysizmi?",
   "",
   "⚠️ Agar hozir saytda o‘zingiz «Telegram orqali kirish» tugmasini bosmagan bo‘lsangiz — tasdiqlamang.",
 ].join("\n");
@@ -860,7 +860,7 @@ export async function handleUpdate(u: Update, d: BotDeps): Promise<void> {
       } else {
         await d.api.sendMessage(
           chat,
-          `${hello}\n\n<b>DOYSE · A+</b> — huquqdan milliy sertifikatga tayyorgarlik: 3 500+ savol, sinov imtihoni, izoh va qonun moddalari.\n\nBoshlash uchun pastdagi tugmani bosing — Telegram orqali bir bosishda kirasiz.`,
+          `${hello}\n\n<b>Doyse · A+</b> — huquqdan milliy sertifikatga tayyorgarlik: 3 500+ savol, sinov imtihoni, izoh va qonun moddalari.\n\nBoshlash uchun pastdagi tugmani bosing — Telegram orqali bir bosishda kirasiz.`,
           { reply_markup: { inline_keyboard: openApp(d.siteUrl, "🚀 Boshlash") } },
         );
         await sendSampleQuiz(chat, d);
@@ -886,7 +886,7 @@ export async function handleUpdate(u: Update, d: BotDeps): Promise<void> {
         });
         return;
       }
-      // 16.11 (9-poll): A+ tariflari ko'rinmaydi — DOYSE Premium/VIP. Eski karta+chek (pp:) tugmalari eski xabarlarda ishlayveradi
+      // 16.11 (9-poll): A+ tariflari ko'rinmaydi — Doyse Premium/VIP. Eski karta+chek (pp:) tugmalari eski xabarlarda ishlayveradi
       const offer = doyseOffer(info);
       await d.api.sendMessage(chat, offer.html, { reply_markup: { inline_keyboard: offer.kb } });
       return;
@@ -913,7 +913,7 @@ export async function handleUpdate(u: Update, d: BotDeps): Promise<void> {
       }
       const info = await d.referralInfo(tgId);
       if (!info.linked) return;
-      await d.api.sendMessage(chat, `✅ <b>Siz endi DOYSE · A+ elchisisiz!</b>\n\n${referralText(info, d.botUsername)}`, {
+      await d.api.sendMessage(chat, `✅ <b>Siz endi Doyse · A+ elchisisiz!</b>\n\n${referralText(info, d.botUsername)}`, {
         reply_markup: { inline_keyboard: referralButtons(info, d.botUsername) },
       });
       return;
@@ -1091,14 +1091,14 @@ export const receiptOkText = (title: string, amount: number) =>
 /** Payme — asosiy usul: Mini App'dagi Premium to'lov sahifasi (Payme birinchi) */
 export const paymeButton = (siteUrl: string, path = "/app/premium"): InlineButton[][] => openApp(siteUrl, "💳 Payme orqali to‘lash", path);
 
-/** /premium xabari (16.11): DOYSE tariflari «bugungi narx» bilan; to'lov — DOYSE Mini App yoki doyse.uz */
+/** /premium xabari (16.11): Doyse tariflari «bugungi narx» bilan; to'lov — Doyse Mini App yoki doyse.uz */
 export function doyseOffer(info: Extract<PremiumInfo, { linked: true }>): { html: string; kb: InlineButton[][] } {
   const head = info.until
-    ? `💎 <b>Premium faol</b> — ${esc(info.until)} gacha.\n\nUzaytirish — DOYSE tariflari bilan:`
+    ? `💎 <b>Premium faol</b> — ${esc(info.until)} gacha.\n\nUzaytirish — Doyse tariflari bilan:`
     : "💎 <b>Premium va VIP</b>\n\n✅ Cheksiz mashq va sinov variantlari\n✅ Javob, izoh va qonun moddasi\n✅ Mavzular tahlili";
   return {
     html: `${head}\n\n${narxQatorlar(info.narx ?? NARX_ZAXIRA)}`,
-    kb: [[{ text: "💎 DOYSE’da olish", url: DOYSE_PAY_TG }], [{ text: "🌐 doyse.uz orqali", url: DOYSE_PAY_WEB }]],
+    kb: [[{ text: "💎 Doyse’da olish", url: DOYSE_PAY_TG }], [{ text: "🌐 doyse.uz orqali", url: DOYSE_PAY_WEB }]],
   };
 }
 

@@ -1,4 +1,4 @@
-// v2 yagona odam kartasi: DOYSE + A+ holati, to'lovlar, faollik, jurnal va hamma amal tugmalari bitta joyda.
+// v2 yagona odam kartasi: Doyse + A+ holati, to'lovlar, faollik, jurnal va hamma amal tugmalari bitta joyda.
 // Har tugma mavjud amalni chaqiradi (tasdiq oynasi + jurnal); kod yoki ID yozdirilmaydi.
 import { TelegramId } from "@doyse/api";
 import Link from "next/link";
@@ -45,7 +45,7 @@ export default async function Karta({ params }: { params: Promise<{ tg: string }
             <span>Ro&apos;yxatdan o&apos;tgan: {kun(d?.created_at ?? a?.created_at)}</span>
           </div>
           <div className="split">
-            {d && <span className="chip c-d">DOYSE · {d.rol ?? "foydalanuvchi"}{d.tarif === "premium" ? " · Premium" : ""}</span>}
+            {d && <span className="chip c-d">Doyse · {d.rol ?? "foydalanuvchi"}{d.tarif === "premium" ? " · Premium" : ""}</span>}
             {a && <span className="chip c-a">A+ · {a.premium_until ? "Premium" : a.role === "student" ? "talaba" : a.role}</span>}
             {a?.blocked && <span className="chip c-bad">A+ da bloklangan</span>}
             {d?.last_seen && d.last_seen.slice(0, 10) === new Date().toISOString().slice(0, 10) && <span className="chip c-ok">Bugun faol</span>}
@@ -53,12 +53,12 @@ export default async function Karta({ params }: { params: Promise<{ tg: string }
         </div>
         <Acts list={headActs(tg, name, d, a)} />
       </section>
-      {(x.err.doyse || x.err.aplus) && <p className="warn">{[x.err.doyse && `DOYSE: ${x.err.doyse}`, x.err.aplus && `A+: ${x.err.aplus}`].filter(Boolean).join(" · ")}</p>}
+      {(x.err.doyse || x.err.aplus) && <p className="warn">{[x.err.doyse && `Doyse: ${x.err.doyse}`, x.err.aplus && `A+: ${x.err.aplus}`].filter(Boolean).join(" · ")}</p>}
 
       <div className="cols">
         <section className="card">
-          <div className="hd"><h2>DOYSE</h2><span className="chip c-d">doyse.uz</span></div>
-          {!d ? <p className="empty">DOYSE da ro&apos;yxatdan o&apos;tmagan.</p> : (
+          <div className="hd"><h2>Doyse</h2><span className="chip c-d">doyse.uz</span></div>
+          {!d ? <p className="empty">Doyse da ro&apos;yxatdan o&apos;tmagan.</p> : (
             <>
               <dl>
                 <dt>Guruh</dt><dd>{d.groups.map((g) => grName(g.name)).join(", ") || "—"}</dd>
@@ -106,7 +106,7 @@ export default async function Karta({ params }: { params: Promise<{ tg: string }
           )}
         </section>
         <section className="card">
-          <div className="hd"><h2>Faollik, 14 kun</h2><span className="sub">DOYSE javoblari</span></div>
+          <div className="hd"><h2>Faollik, 14 kun</h2><span className="sub">Doyse javoblari</span></div>
           {act.length ? (
             <>
               <div className="bars" aria-hidden="true">{act.map((y) => <i key={y.d} className={y.n ? "" : "z"} style={{ height: `${Math.max(4, (y.n / top) * 100)}%` }} title={`${y.d}: ${y.n}`} />)}</div>

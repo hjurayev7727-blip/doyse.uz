@@ -1,4 +1,4 @@
-// DOYSE v30 (10.10, docs/QARORLAR-FAN-ALMASHTIRISH.md, docs/REJA-KATTA-CHIQARISH.md) testlari: node test/v30.test.mjs
+// Doyse v30 (10.10, docs/QARORLAR-FAN-ALMASHTIRISH.md, docs/REJA-KATTA-CHIQARISH.md) testlari: node test/v30.test.mjs
 // Oldindan: sh test/reset.sh; wrangler dev --local --test-scheduled --port 8787 (.dev.vars: TG_API=http://127.0.0.1:9911).
 // Tekshiriladi: 6 yangi fan (100 savol, 30 karta, bo'sh mavzu yo'q), fan.reg / fan.intro / fan.guest / fan.bell (+ fan.open xabari),
 // yangiliklar (news.set → news.list: fan va Premium bo'yicha filtr), arena musobaqa (alohida cid) va duel (o'z fani savollari),

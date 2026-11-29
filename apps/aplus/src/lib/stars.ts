@@ -47,7 +47,7 @@ export async function createStarsInvoice(t: StarsTarget): Promise<string | null>
   const { markCheckout } = await import("@/lib/payment-nudges");
   await markCheckout(t.userId, t.kind === "group" ? "dars" : "premium", t.kind === "group" ? `${t.group}:${t.option}` : t.plan, "stars");
   const r = await api.call<string>("createInvoiceLink", {
-    title: `DOYSE · A+ — ${price.title}`.slice(0, 32),
+    title: `Doyse · A+ — ${price.title}`.slice(0, 32),
     description: `${price.title} · ${formatUzs(price.priceUzs)} o‘rniga ${stars}⭐`.slice(0, 255),
     payload: encodeStars(t),
     currency: "XTR",

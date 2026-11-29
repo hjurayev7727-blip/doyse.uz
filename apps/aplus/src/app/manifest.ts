@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "DOYSE — huquqdan milliy sertifikatga tayyorgarlik",
-    short_name: "DOYSE",
+    name: "Doyse — huquqdan milliy sertifikatga tayyorgarlik",
+    short_name: "Doyse",
     description: "Huquq fanidan milliy sertifikat: mashq, sinov imtihoni, izoh va qonun moddalari.",
     start_url: "/app",
     scope: "/",

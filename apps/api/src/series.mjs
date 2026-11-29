@@ -48,7 +48,7 @@ const T = {
     streakOn: '🔥 Streak: {s} kun — bugun saqlandi',
     streakLeft: '🔥 Streak uchun bugun yana {r} ta savol',
     stopped: '⏹ Test to‘xtatildi.',
-    shareTx: 'DOYSE testida {s}/{n} natija oldim ({t}). Sen-chi? ⚖️',
+    shareTx: 'Doyse testida {s}/{n} natija oldim ({t}). Sen-chi? ⚖️',
   },
   ru: {
     goFree: '🚀 Начали! Вопросов: {n} — бесплатный лимит на сегодня ({f} в день). С Premium — без ограничений.',
@@ -74,7 +74,7 @@ const T = {
     streakOn: '🔥 Серия: {s} дн. — сегодня сохранена',
     streakLeft: '🔥 Для серии сегодня ещё {r} вопр.',
     stopped: '⏹ Тест остановлен.',
-    shareTx: 'Мой результат в тесте DOYSE — {s}/{n} ({t}). А у тебя? ⚖️',
+    shareTx: 'Мой результат в тесте Doyse — {s}/{n} ({t}). А у тебя? ⚖️',
   },
   en: {
     goFree: '🚀 Let’s go! {n} questions — today’s free limit ({f} a day). Premium: unlimited tests.',
@@ -99,7 +99,7 @@ const T = {
     streakOn: '🔥 Streak: {s} days — kept today',
     streakLeft: '🔥 {r} more questions today for your streak',
     stopped: '⏹ Test stopped.',
-    shareTx: 'I scored {s}/{n} on the DOYSE test ({t}). Can you beat it? ⚖️',
+    shareTx: 'I scored {s}/{n} on the Doyse test ({t}). Can you beat it? ⚖️',
   },
 };
 const tt = (L, k, v = {}) => ((T[L] || T.uz)[k] ?? T.uz[k]).replace(/\{(\w+)\}/g, (_, x) => v[x] ?? '');

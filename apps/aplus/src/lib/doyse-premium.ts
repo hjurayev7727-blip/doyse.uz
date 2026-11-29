@@ -1,6 +1,6 @@
-// DOYSE → A+ Premium ko'prigi (16.11, egasi): DOYSE da berilgan Premium / VIP / sinov A+ da ham (migratsiya 116, doyse_premium_set).
-// Faqat server-server: DOYSE Worker (apps/api/src/apsync.mjs) tanani DOYSE_SSO_SECRET bilan imzolaydi —
-// x-ap-ts + x-ap-sig = hex(HMAC-SHA256(sir, ts + "." + tana)), ±5 daqiqa (A+ → DOYSE hamyon ko'prigi bilan bir xil usul).
+// Doyse → A+ Premium ko'prigi (16.11, egasi): Doyse da berilgan Premium / VIP / sinov A+ da ham (migratsiya 116, doyse_premium_set).
+// Faqat server-server: Doyse Worker (apps/api/src/apsync.mjs) tanani DOYSE_SSO_SECRET bilan imzolaydi —
+// x-ap-ts + x-ap-sig = hex(HMAC-SHA256(sir, ts + "." + tana)), ±5 daqiqa (A+ → Doyse hamyon ko'prigi bilan bir xil usul).
 import "server-only";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 

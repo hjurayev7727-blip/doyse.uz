@@ -12,7 +12,7 @@ import { md5 } from './md5.mjs';
 import { akPaid, isAkOrder } from './akkurs.mjs';
 import { isVipOrder, vipPaid, ulush } from './ustpul.mjs';
 import { VIP } from './ulush.mjs';
-import { apSyncPk } from './apsync.mjs'; // 16.11 ko'prik: DOYSE Premium/VIP/sinov → A+   // 16.11 Mini App v6: VIP tarifi PLAN_DEF da ham (ulush.mjs — sof, halqasiz)
+import { apSyncPk } from './apsync.mjs'; // 16.11 ko'prik: Doyse Premium/VIP/sinov → A+   // 16.11 Mini App v6: VIP tarifi PLAN_DEF da ham (ulush.mjs — sof, halqasiz)
 import { tgApi, enqueue } from './outbox.mjs';
 import { simKey } from './names.mjs';
 import { adminRows } from './auth.mjs';
@@ -105,7 +105,7 @@ export const GRACE_DAYS = 3,
   PAID_SRC = ['manual', 'click', 'payme', 'stars'],
   BONUS_SRC = ['shop', 'ref', 'contest', 'chn'];
 // 12.11 28-poll: bitta Premium qoidasi — akkauntga bog'langan huquqlar ham Premium: VIP (ust_<tg>.vip_until) va A+ obunasi (apr_<tg>).
-// own — faqat DOYSE o'zi sotgani (A+ ga «doyse_premium» sifatida shu yuboriladi; A+ obunasi qaytib kelib aylana bo'lmasin)
+// own — faqat Doyse o'zi sotgani (A+ ga «doyse_premium» sifatida shu yuboriladi; A+ obunasi qaytib kelib aylana bo'lmasin)
 export async function extPrem(S, tg, own = false) {
   if (!tg) return 0;
   const u = await S.get('ust_' + tg);
@@ -119,7 +119,7 @@ export async function extPrem(S, tg, own = false) {
 }
 // 26.11 (DOY-0027, 3-bosqich «bitta Premium»): A+ jadvallari shu D1 bazada — A+ ning O'Z obunasi (aplus_own_premium qoidasi:
 // source <> 'doyse' faol obuna yoki grants_premium guruh a'zoligi) to'g'ridan-to'g'ri o'qiladi. apr_ keshi faqat saytga kirganda yozilardi —
-// A+ dagi 32 faol obunadan 3 tasi DOYSE da ko'rinardi. Jadvallar yo'q baza (sinov/unit) — 0.
+// A+ dagi 32 faol obunadan 3 tasi Doyse da ko'rinardi. Jadvallar yo'q baza (sinov/unit) — 0.
 export async function aplusOwn(S, tg) {
   try {
     const r = await S.db
@@ -736,7 +736,7 @@ export async function onlineOrder(S, w, method, k, site = false) {
   });
   if (method === 'stars') {
     const r = await tgApi(env, 'createInvoiceLink', {
-      title: 'DOYSE Premium',
+      title: 'Doyse Premium',
       description: o.days + ' kun · yakka mashq va tahlil',
       payload: o.id,
       currency: 'XTR',
@@ -1176,9 +1176,9 @@ export async function paymeHandler(req, env, S) {
       .bind(String(p.id || ''))
       .first();
 
-  // Bitta kassa — bir nechta mahsulot (2026-09-30 / 2026-10-09 qarorlari). Payme kalitini faqat DOYSE tekshiradi, keyin:
+  // Bitta kassa — bir nechta mahsulot (2026-09-30 / 2026-10-09 qarorlari). Payme kalitini faqat Doyse tekshiradi, keyin:
   //   "A…" — A+ Huquq, "P…" — Ilmiy agent (prefiks + 9 belgi; "F…" Femida Edu 04.11 da olib tashlandi). Maqsad faqat url va secret ikkalasi bo'lsa faol.
-  // DOYSE'da topilmagan tranzaksiyalar faol maqsadlarga tartib bilan (A, P) so'raladi: birinchi -31003 bo'lmagan javob qaytadi.
+  // Doyse'da topilmagan tranzaksiyalar faol maqsadlarga tartib bilan (A, P) so'raladi: birinchi -31003 bo'lmagan javob qaytadi.
   const targets = payTargets(env);
   const targetOf = oid => targets.find(t => t.re.test(String(oid || '')));
   const forward = async t => {
@@ -1321,7 +1321,7 @@ export async function paymeHandler(req, env, S) {
       const t = await getTx();
       return t ? ok(txOut(t)) : Response.json(pmErr(id, -31003, 'Transaction not found'));
     }
-    // Payme fiskallashtirgandan keyin chek ma'lumotini yuboradi — DOYSE chekni saqlamaydi, faqat qabul qiladi
+    // Payme fiskallashtirgandan keyin chek ma'lumotini yuboradi — Doyse chekni saqlamaydi, faqat qabul qiladi
     case 'SetFiscalData': {
       const t = await getTx();
       return t ? ok({ success: true }) : Response.json(pmErr(id, -31003, 'Transaction not found'));
@@ -1646,7 +1646,7 @@ export const ADMIN_PREMIUM = {
       },
       orders30: { n: ord?.n || 0, paid: ord?.paid || 0, new: ord?.nw || 0, last: ord?.last || 0 },
       todo: [
-        'business.payme.uz → Kassa (DOYSE) → «Sozlamalar» → Endpoint URL: ' + cfg.endpoint,
+        'business.payme.uz → Kassa (Doyse) → «Sozlamalar» → Endpoint URL: ' + cfg.endpoint,
         'Hisob (account) maydoni: order_id (matn, majburiy) — boshqa maydon qo‘shmang',
         'Kassa kaliti: test kassada — test kaliti, faol kassada — asosiy kalit → `npx wrangler secret put PAYME_KEY` (kalit hech qayerga yozilmaydi)',
         'test.paycom.uz sandbox: barcha testlar (CheckPerform/Create/Perform/Cancel/CheckTransaction/GetStatement, noto‘g‘ri summa/kalit) — «yashil» bo‘lsin (sinov uchun vaqtincha PAYME_TEST=1)',
@@ -1685,7 +1685,7 @@ export const ADMIN_PREMIUM = {
 export async function freeEndRemind(S) {
   const env = S.env || {};
   if (!env.BOT_TOKEN) return [];
-  const { capTakeTg } = await import('./xabarcap.mjs'); // 16.11: DOYSE + A+ umumiy kunlik me'yori (3 ta, tunda jim)
+  const { capTakeTg } = await import('./xabarcap.mjs'); // 16.11: Doyse + A+ umumiy kunlik me'yori (3 ta, tunda jim)
   const plan = await planOf(S),
     y = plan.yr_on ? fmtSum(plan.yr_price) : ''; // narxlar — reja jadvalidan
   const out = [],

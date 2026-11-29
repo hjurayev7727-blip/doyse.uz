@@ -1,6 +1,6 @@
-// DHN Arena (09.10, 16-poll, docs/QARORLAR-DHN.md): DOYSE ichidagi 2-fan — «Davlat va huquq nazariyasi».
+// DHN Arena (09.10, 16-poll, docs/QARORLAR-DHN.md): Doyse ichidagi 2-fan — «Davlat va huquq nazariyasi».
 // Rejimlar: Blits (10 savol · 60 s, boshlanishda), Mavzu mashqi (15 mavzu × 10 savol), Diagnostika (har mavzudan 2), Xatolar, Kartochkalar.
-// Premium — DOYSE umumiy obunasi; bepul: har rejim kuniga 1 marta (birinchi diagnostika va kartochkalar — bepul).
+// Premium — Doyse umumiy obunasi; bepul: har rejim kuniga 1 marta (birinchi diagnostika va kartochkalar — bepul).
 // Blits: 10 savol, har savolga 20 s (09.10 poll). Natija serverda baholanadi (savollar tartibi sessiyada saqlanadi) → haftalik TOP-10, mavzu statistikasi, xatolar.
 // Sinf Blitsi (QR, Kahoot uslubi): ustoz doyse.uz/blits — savol proyektorda, hamma telefonda bir vaqtda; bitta QR — ko'p o'yin. dhc_<KOD>, dhcr_<KOD>_<pk>.
 // kv kalitlari: dhs_<pk> joriy sessiya · dhp_<pk> mavzu statistikasi {dNN:[n,ok]} · dhx_<pk> xato savollar · dhd_<pk> diagnostika · dhw_<hafta> Blits reytingi

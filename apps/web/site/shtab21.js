@@ -1,4 +1,4 @@
-/* DOYSE shtab v21 (08.10 poll #20): 📣 Xabar (o'zimga sinov → N kishiga, takrorsiz), 📜 Amallar jurnali, 🛠 Shikoyatlar, telefonda pastki menyu.
+/* Doyse shtab v21 (08.10 poll #20): 📣 Xabar (o'zimga sinov → N kishiga, takrorsiz), 📜 Amallar jurnali, 🛠 Shikoyatlar, telefonda pastki menyu.
    Server: src/shtab21.mjs (bc.*, al.list, qr.*). Faqat admin (seminarchi ustozga ko'rinmaydi). */
 const S21 = { h: '', n: 0 };
 const s21d = t => {
@@ -28,7 +28,7 @@ function renderXab(el) {
     GROUPS.map(g => '<option>' + s21e(g) + '</option>').join('') +
     '</select><span id="bcN" class="dim" style="align-self:center;font-size:13px"></span></div>' +
     '<textarea id="bcTx" rows="7" maxlength="3500" placeholder="Xabar matni…" style="width:100%;box-sizing:border-box;font:inherit;font-size:15px;line-height:1.5;padding:10px 12px;border-radius:12px;border:1px solid var(--line)" data-act-in="bcDirty()"></textarea>' +
-    '<label style="display:flex;gap:8px;align-items:center;margin:8px 0;font-size:13.5px"><input type="checkbox" id="bcBtn" checked data-act-ch="bcDirty()"> «📲 DOYSE ni ochish» tugmasi (Mini App)</label>' +
+    '<label style="display:flex;gap:8px;align-items:center;margin:8px 0;font-size:13.5px"><input type="checkbox" id="bcBtn" checked data-act-ch="bcDirty()"> «📲 Doyse ni ochish» tugmasi (Mini App)</label>' +
     '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ghost" data-act="bcTest()">🧪 O‘zimga sinov</button><button class="btn" id="bcSend" disabled data-act="bcSend()">Yuborish</button></div>' +
     '<div id="bcMsg" style="font-size:13px;margin-top:10px;min-height:18px"></div></div><div class="glass card" id="bcHist"><div class="dim">Yuklanmoqda…</div></div>';
   bcCount();
@@ -41,7 +41,7 @@ function bcBody() {
     aud,
     gr: aud === 'gr' ? $('bcGr').value : '',
     text: $('bcTx').value.trim(),
-    btn: $('bcBtn').checked ? '📲 DOYSE ni ochish' : '',
+    btn: $('bcBtn').checked ? '📲 Doyse ni ochish' : '',
   };
 }
 function bcDirty() {

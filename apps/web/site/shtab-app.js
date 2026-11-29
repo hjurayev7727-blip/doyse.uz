@@ -3283,7 +3283,7 @@ async function xlsxJournal(g, btn) {
   ];
   const ws1 = XLSX.utils.aoa_to_sheet(
     [
-      ['DOYSE — ' + g + ' semestr jurnali'],
+      ['Doyse — ' + g + ' semestr jurnali'],
       ['Yaratilgan: ' + new Date().toISOString().slice(0, 10) + ' · ' + A.length + ' ta sessiya'],
       [],
       head,
@@ -3302,7 +3302,7 @@ async function xlsxJournal(g, btn) {
   const r2 = L.map((st, i) =>
     [i + 1, st.name, st.team].concat(A.map(r => (came(st, r) ? '+' : '−'))).concat([A.filter(r => came(st, r)).length]),
   );
-  const ws2 = XLSX.utils.aoa_to_sheet([['DOYSE — ' + g + ' davomat'], [], h2].concat(r2));
+  const ws2 = XLSX.utils.aoa_to_sheet([['Doyse — ' + g + ' davomat'], [], h2].concat(r2));
   ws2['!cols'] = [{ wch: 4 }, { wch: 26 }, { wch: 11 }].concat(cols.map(() => ({ wch: 15 }))).concat([{ wch: 8 }]);
   XLSX.utils.book_append_sheet(wb, ws2, 'Davomat');
 
@@ -3315,7 +3315,7 @@ async function xlsxJournal(g, btn) {
       .concat(A.map(r => (st.p[r.id] != null ? st.ok[r.id] + ' / ' + st.n[r.id] : '')))
       .concat([c, q, q ? Math.round((c / q) * 100) : 0]);
   });
-  const ws3 = XLSX.utils.aoa_to_sheet([['DOYSE — ' + g + " to'g'ri javoblar"], [], h3].concat(r3));
+  const ws3 = XLSX.utils.aoa_to_sheet([['Doyse — ' + g + " to'g'ri javoblar"], [], h3].concat(r3));
   ws3['!cols'] = [{ wch: 4 }, { wch: 26 }]
     .concat(A.map(() => ({ wch: 12 })))
     .concat([{ wch: 13 }, { wch: 12 }, { wch: 11 }]);
@@ -3332,7 +3332,7 @@ async function xlsxJournal(g, btn) {
     ((r.teams || [])[0] || {}).name || '—',
     ((r.teams || [])[0] || {}).auto || 0,
   ]);
-  const ws4 = XLSX.utils.aoa_to_sheet([['DOYSE — ' + g + ' sessiyalar'], [], h4].concat(r4));
+  const ws4 = XLSX.utils.aoa_to_sheet([['Doyse — ' + g + ' sessiyalar'], [], h4].concat(r4));
   ws4['!cols'] = [{ wch: 12 }, { wch: 24 }, { wch: 9 }, { wch: 8 }, { wch: 9 }, { wch: 16 }, { wch: 8 }];
   XLSX.utils.book_append_sheet(wb, ws4, 'Sessiyalar');
 
@@ -3342,7 +3342,7 @@ async function xlsxJournal(g, btn) {
     .map(k => [k, G.cum[k]])
     .sort((a, b) => b[1] - a[1]);
   const ws5 = XLSX.utils.aoa_to_sheet(
-    [['DOYSE — ' + g + ' mavsum ligasi'], [], ['#', 'Jamoa', 'Umumiy ball']].concat(
+    [['Doyse — ' + g + ' mavsum ligasi'], [], ['#', 'Jamoa', 'Umumiy ball']].concat(
       lg.map((x, i) => [i + 1, x[0], x[1]]),
     ),
   );
@@ -3360,7 +3360,7 @@ function dipHTML(title, sub, items, foot) {
       const place = ["BIRINCHI O'RIN", "IKKINCHI O'RIN", "UCHINCHI O'RIN"][i] || i + 1 + "-O'RIN";
       return (
         '<div class="dip"><div class="brd">' +
-        '<div class="hd">DOYSE</div>' +
+        '<div class="hd">Doyse</div>' +
         '<div class="ttl">FAXRIY YORLIQ</div>' +
         '<div class="med">' +
         medal +
@@ -3429,7 +3429,7 @@ function archDiploma(i) {
     alert("Bu sessiyada jamoa natijasi yo'q.");
     return;
   }
-  openDip(dipHTML('DOYSE diplom · ' + r.gr, r.gr + ' guruhi · ' + mnomR(r) + ' · ' + r.d, top, r.d));
+  openDip(dipHTML('Doyse diplom · ' + r.gr, r.gr + ' guruhi · ' + mnomR(r) + ' · ' + r.d, top, r.d));
 }
 function ligaDiploma() {
   const G = GR[ligaG] || { cum: {} };
@@ -3443,7 +3443,7 @@ function ligaDiploma() {
   }
   openDip(
     dipHTML(
-      'DOYSE liga diplomi · ' + ligaG,
+      'Doyse liga diplomi · ' + ligaG,
       ligaG + " guruhi · mavsum ligasi g'oliblari",
       top,
       new Date().toISOString().slice(0, 10),
@@ -5108,7 +5108,7 @@ async function tgSetup(b) {
     uiInfo(
       r.ok ? '✅ Tayyor' : 'Xato',
       r.ok
-        ? 'Webhook, buyruqlar va «DOYSE» menyu tugmasi o‘rnatildi.'
+        ? 'Webhook, buyruqlar va «Doyse» menyu tugmasi o‘rnatildi.'
         : 'Telegram javobi: ' + esc(String(r.webhook || r.err || '')) + ' ' + esc(String(r.menu || '')),
     );
   } catch (e) {
@@ -5333,11 +5333,11 @@ async function bkUpload(inp) {
   try {
     d = JSON.parse(await f.text());
   } catch (e) {
-    uiInfo('Fayl o‘qilmadi', 'Bu DOYSE zaxira fayli emas.');
+    uiInfo('Fayl o‘qilmadi', 'Bu Doyse zaxira fayli emas.');
     return;
   }
   if (!d || d.app !== 'DOYSE' || !Array.isArray(d.arch)) {
-    uiInfo('Fayl mos emas', 'Bu DOYSE zaxira fayli emas.');
+    uiInfo('Fayl mos emas', 'Bu Doyse zaxira fayli emas.');
     return;
   }
   if (

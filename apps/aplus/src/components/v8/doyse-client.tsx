@@ -1,5 +1,5 @@
 "use client";
-// DOYSE tabi (v8): hikoyalar (5 s da o'zi o'tadi, chap/o'ng — varaqlash) va musobaqa hisoblagichi.
+// Doyse tabi (v8): hikoyalar (5 s da o'zi o'tadi, chap/o'ng — varaqlash) va musobaqa hisoblagichi.
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Ico } from "@/components/ico";

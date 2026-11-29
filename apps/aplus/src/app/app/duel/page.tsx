@@ -1,4 +1,4 @@
-// Duel (v8 2-bosqich, DOYSE kabi asinxron): bir xil 10 savol; do'stni havola bilan chaqirish yoki tasodifiy raqib (ochiq duel).
+// Duel (v8 2-bosqich, Doyse kabi asinxron): bir xil 10 savol; do'stni havola bilan chaqirish yoki tasodifiy raqib (ochiq duel).
 import type { Metadata } from "next";
 import Link from "next/link";
 import { requireUser } from "@/lib/auth";

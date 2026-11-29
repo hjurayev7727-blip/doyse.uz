@@ -83,7 +83,7 @@ async function migrate(S, tg, P) {
 
 async function issueCert(S, s, kod, c, d, res) {
   const id = rnd(10),
-    o = { id, kod, kurs: c.nom || kod, d, name: pubName(s.name) || 'DOYSE talabasi', pct: res.pct, ts: now() };
+    o = { id, kod, kurs: c.nom || kod, d, name: pubName(s.name) || 'Doyse talabasi', pct: res.pct, ts: now() };
   const r = await insIgnore(S, 'akcu_' + s.tg + '_' + kod, o).run();
   if (!r.meta?.changes) return S.get('akcu_' + s.tg + '_' + kod); // allaqachon berilgan — o'sha sertifikat
   await S.set('akc_' + id, { ...o, tg: s.tg });

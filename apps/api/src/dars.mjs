@@ -71,7 +71,7 @@ export function cleanSg(L) {
       };
       if (t === 'zanjir') o.k = ZK.includes(x.k) ? x.k : 'quiz';
       if (t === 'kazus' && x.txt) o.txt = str(x.txt, 1500);
-      if ((t === 'metod' || t === 'kazus') && x.ref) o.ref = str(x.ref, 24).replace(/[^\w-]/g, ''); // metodika yoki DOYSE kazusi
+      if ((t === 'metod' || t === 'kazus') && x.ref) o.ref = str(x.ref, 24).replace(/[^\w-]/g, ''); // metodika yoki Doyse kazusi
       if (t === 'video' && /^[A-Za-z0-9_-]{11}$/.test(String(x.yt || ''))) o.yt = String(x.yt);
       if (ANS_T.includes(t)) Object.assign(o, cleanAnsSg(t, x));
       return o;

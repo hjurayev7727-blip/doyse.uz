@@ -134,7 +134,7 @@ async function BozorSahna() {
   return (
     <>
       <ListCard title="Bozor: tasdiq kutayotganlar" side="doyse" a="mk.queue" empty="Navbat bo'sh."
-        top={[{ side: "doyse", a: "mk.official", label: "DOYSE materiali qo'shish", kind: "p", title: "DOYSE materiali", danger: XAVF.yoz,
+        top={[{ side: "doyse", a: "mk.official", label: "Doyse materiali qo'shish", kind: "p", title: "Doyse materiali", danger: XAVF.yoz,
           fields: [{ k: "title", label: "Sarlavha" }, { k: "text", label: "Matn", type: "long" }, { k: "price", label: "Narx (coin)" }], after: { sarlavha: "{title}", narx: "{price}" } }]}
         cols={[{ k: "n", t: "Muallif" }, { k: "title", t: "Sarlavha" }, { k: "price", t: "Coin", num: true }, { k: "text", t: "Matn", v: (r) => <span style={{ whiteSpace: "pre-wrap" }}>{s(r.text)}</span> }]}
         acts={(r) => decide("mk", r)} />

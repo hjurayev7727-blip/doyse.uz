@@ -41,7 +41,7 @@ export const V2D: Record<string, Mk> = {
   "arch.list": { list: [{ id: 1, gr: "104", d: "2026-11-14", mnom: "Jinoyat tarkibi", room: "R4" }] },
   "arch.orphans": { list: [] },
   "bk.snaps": { list: [{ day: "2026-11-15-auto-0300", k: 412, a: 380, p: 2210 }] },
-  "tg.status": { token: 1, wh: { url: "https://doyse.uz/api/tg", pending: 0 }, queue: 0, req: 1, users: { s: 1834, t: 6, b: 112 }, chats: [{ gr: "104", title: "DOYSE 104" }] },
+  "tg.status": { token: 1, wh: { url: "https://doyse.uz/api/tg", pending: 0 }, queue: 0, req: 1, users: { s: 1834, t: 6, b: 112 }, chats: [{ gr: "104", title: "Doyse 104" }] },
   "pay.selftest": { ready: 1, cfg: { merchant: true, key: true, live: true, visible: true, endpoint: "https://doyse.uz/api/pay/payme" } },
 };
 

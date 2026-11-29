@@ -14,7 +14,7 @@ export const COLORS: Record<NewsColor, string> = { gold: "#F5B400", blue: "#706C
 
 /** Hamkor Mini App'lar — faqat Telegram ichida (startapp), sayt havolasi emas */
 export const PARTNERS = [
-  { key: "doyse", logo: "D", bg: "#1C1B19", title: "DOYSE", text: "Seminar va quiz platformasi — guruh bilan o‘ynab o‘rganing", action: "tg:doyse_uz_bot?startapp=src_aplus" },
+  { key: "doyse", logo: "D", bg: "#1C1B19", title: "Doyse", text: "Seminar va quiz platformasi — guruh bilan o‘ynab o‘rganing", action: "tg:doyse_uz_bot?startapp=src_aplus" },
   { key: "ilmiy", logo: "IA", bg: "#3E3C36", title: "Ilmiy agent", text: "Ilmiy maqola yozish yordamchisi", action: "tg:ilmiyagentbot?startapp=src_aplus" },
 ] as const;
 

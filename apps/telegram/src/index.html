@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>DOYSE</title>
+<title>Doyse</title>
 <script>/* Mini App = m6 (m6.js). 25.11 tozalash: eski interfeys («eski» havola zaxirasi, v33 qatlamlari) olib tashlandi — docs/ESKI-YOPISH.md. */
 window.M6=true;try{localStorage.removeItem("m6_old")}catch(e){}</script>
 <link rel="manifest" href="manifest.json">
@@ -146,7 +146,7 @@ option{background:var(--c-surface-2)}
 .gauge{height:14px;border-radius:99px;background:var(--glass2);overflow:hidden;position:relative;margin:10px 0 4px}
 .gauge i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--bad),var(--gold),var(--ok));transition:1s}
 .gauge .mk{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--c-surface);opacity:.7}
-/* ===== DOYSE sayqal v6l — mavjud uslub ustidan (cascade override) ===== */
+/* ===== Doyse sayqal v6l — mavjud uslub ustidan (cascade override) ===== */
 :root{--gold:var(--c-brand-text);--gold2:var(--c-brand);--cyan:var(--c-brand-text);--ok:var(--c-ok);--bad:var(--c-danger);--txt:var(--c-text);--dim:var(--c-muted)}
 body{background:var(--c-surface-2)}
 body::before{background:radial-gradient(1080px 600px at 84% -12%,color-mix(in srgb,var(--c-brand) 16%,transparent),transparent 62%),
@@ -295,7 +295,7 @@ h1,h2,h3{font-family:var(--hf);letter-spacing:.2px}
 <div id="app">
  <!-- ONBOARDING -->
  <div id="onb">
-  <div class="big"><i class="k-logo" aria-hidden="true"></i>doyse</div>
+  <div class="big"><i class="k-logo" aria-hidden="true"></i>Doyse</div>
   <div id="obLang" style="text-align:center;margin:4px 0 8px"></div>
   <div class="sub" id="obSub">Guruh va jamoangizni tanlang</div>
   <!-- Guruh + jamoa tanlash (QR bilan kelganda) -->
@@ -382,7 +382,7 @@ function vib(p){if(document.documentElement.classList.contains('lite'))return;tr
 /* ================= util ================= */
 const $=id=>document.getElementById(id);
 const VIEWS=['onb','home','mashq','play','res','mist','stat','jild','cls','doy'];
-const TABOF={home:'home',mashq:'mashq',mist:'mashq',cls:'cls',jild:'cls',stat:'stat',doy:'doy'};   // v30: markazda DOYSE tabi   // v16: 4 ta tab — Xatolar Mashq ichida, Dalillar Seminar ichida
+const TABOF={home:'home',mashq:'mashq',mist:'mashq',cls:'cls',jild:'cls',stat:'stat',doy:'doy'};   // v30: markazda Doyse tabi   // v16: 4 ta tab — Xatolar Mashq ichida, Dalillar Seminar ichida
 function show(v){VIEWS.forEach(x=>{const e=$(x);if(e)e.classList.toggle('hide',x!==v)});   // 16.11: m6 da ba'zi eski ko'rinishlar (doy) yo'q — null bo'lsa o'tkazib yuboriladi
  }
 function go(v){if(ME&&window.m6Mount&&v!=='onb')return m6Mount(v);   // m6: hamma bo'lim m6 da; eski DOM faqat kirish (onb) uchun
@@ -605,7 +605,7 @@ function dueMist(){const now=Date.now();return Object.keys(MIST).filter(id=>MIST
 // v19 (06.10): unvon serverdagi umumiy balldan (yakka mashq prestiji + bot quiz + jonli seminar prestiji) — har qurilmada bir xil
 
 // v30 (10.10, QARORLAR-FAN-ALMASHTIRISH #10–12): Profil A+ uslubida — ism kartasi · Fanlarim (kartochkalar, v30.js) · Natijalar · Premium · Sozlamalar.
-// PIN bloki, mavzular kesimi (Tayyorlovda), «Fanni o'zgartirish», do'st/A+ (DOYSE tabida) — olib tashlandi.
+// PIN bloki, mavzular kesimi (Tayyorlovda), «Fanni o'zgartirish», do'st/A+ (Doyse tabida) — olib tashlandi.
 // v31 (poll #22): ism — bir marta talaba o'zi, keyin faqat admin
 async function renameMe(){const v=prompt('Familiya va ismingiz (faqat bir marta tuzatiladi):',(ME&&ME.name)||'');if(v==null)return;
  const name=v.replace(/[<>"`\\{}]/g,'').replace(/\s+/g,' ').trim().slice(0,40);if(!nameOk(name))return alert('Familiya va ismni to‘liq yozing (masalan: Karimov Aziz)');
@@ -683,9 +683,9 @@ async function liveSync(){
    if(r.err==='team'){if(lastKey!=='teamform')teamForm();return}   // 22.10: tanlov ochiq turganda qayta chizilmasin (bosish o'tmasdi)
    if(r.err==='name')return nameForm();
    if(r.err==='room'){clsMsg('🕵️','Seminar topilmadi','Kod: '+esc(CR)+'. Xona yopilgan bo‘lishi mumkin.','noroom');rtStop();return}
-   if(r.err==='tg'){TG.bot=r.bot||TG.bot;clsMsg('📲','Telegram orqali kiring','Bu seminarga faqat DOYSE boti orqali qo‘shiladi.'+(botLink(CR)?' <a href="'+botLink(CR)+'" style="color:var(--gold);font-weight:800">Botni ochish ▸</a>':''),'tg');rtStop();return}
+   if(r.err==='tg'){TG.bot=r.bot||TG.bot;clsMsg('📲','Telegram orqali kiring','Bu seminarga faqat Doyse boti orqali qo‘shiladi.'+(botLink(CR)?' <a href="'+botLink(CR)+'" style="color:var(--gold);font-weight:800">Botni ochish ▸</a>':''),'tg');rtStop();return}
    if(r.err==='kicked'){clsMsg('🚫','Seminardan chetlatildingiz','O‘qituvchiga murojaat qiling.','kick');rtStop();return}
-   if(r.err==='premium'){clsMsg('⭐','Bu seminar — Premium bilan',(r.need==='id'?'Avval profilingizga PIN o‘rnating («Natijam» → «Ism va PIN») yoki DOYSE boti orqali kiring. ':'Bu guruhda jonli seminarga faqat DOYSE Premium obunasi bilan qo‘shiladi. ')+'<button class="btn mt" onclick="premSheet()">⭐ Premium</button>','prem');rtStop();return}
+   if(r.err==='premium'){clsMsg('⭐','Bu seminar — Premium bilan',(r.need==='id'?'Avval profilingizga PIN o‘rnating («Natijam» → «Ism va PIN») yoki Doyse boti orqali kiring. ':'Bu guruhda jonli seminarga faqat Doyse Premium obunasi bilan qo‘shiladi. ')+'<button class="btn mt" onclick="premSheet()">⭐ Premium</button>','prem');rtStop();return}
    clsMsg('⚠','Qo‘shilib bo‘lmadi',esc(errTxt(r.err)),'jerr');pollKick(3000);return}
   if(lastKey==='pend'||lastKey==='rej'){lastKey='';try{vib(80)}catch(e){}}
   // 22.10: tmp — xonaga xos jamoa (ism / akademik guruh): profil jamoasi pteam da saqlanadi, oddiy seminarda tiklanadi
@@ -805,14 +805,14 @@ function tgGate(inTg){
  if(LEC)return;
  TG_GATED=1;const link=botLink(ROOMP);show('onb');$('obPick').style.display='none';$('obSub').textContent='';
  let g=$('tgGateBox');if(!g){g=document.createElement('div');g.id='tgGateBox';$('obPick').parentNode.insertBefore(g,$('obPick'))}
- g.innerHTML='<div class="glass" style="padding:20px;margin-top:10px;text-align:center"><div style="font-size:46px">📲</div><div style="font-weight:900;font-size:18px;margin:8px 0">'+(inTg?'DOYSE boti orqali kiring':'DOYSE ga kirish')+'</div><div class="dim" style="font-size:13.5px;line-height:1.5">'+(inTg?'Avval botda ro‘yxatdan o‘ting: til, telefon raqami, guruh va familiya-ism. Keyin ilovani qayta oching.':'Brauzerda davom etish uchun Telegram orqali kiring — natijalar, seriya va coin bitta profilda.')+'</div>'+
+ g.innerHTML='<div class="glass" style="padding:20px;margin-top:10px;text-align:center"><div style="font-size:46px">📲</div><div style="font-weight:900;font-size:18px;margin:8px 0">'+(inTg?'Doyse boti orqali kiring':'Doyse ga kirish')+'</div><div class="dim" style="font-size:13.5px;line-height:1.5">'+(inTg?'Avval botda ro‘yxatdan o‘ting: til, telefon raqami, guruh va familiya-ism. Keyin ilovani qayta oching.':'Brauzerda davom etish uchun Telegram orqali kiring — natijalar, seriya va coin bitta profilda.')+'</div>'+
   (inTg?'':'<a class="btn mt" id="wlBtn" style="display:block;text-decoration:none" href="#" onclick="event.preventDefault();webLogin()">Telegram orqali kirish ▸</a><div class="dim" id="wlSt" aria-live="polite" style="font-size:13.5px;line-height:1.5;margin-top:10px"></div>')+
   (link?'<a class="btn '+(inTg?'':'ghost ')+'mt" style="display:block;text-decoration:none" href="'+link+'"'+(inTg?' onclick="event.preventDefault();try{TGW.openTelegramLink(this.href);TGW.close()}catch(e){location.href=this.href}"':'')+'>'+(inTg?'Botni ochish ▸':'Telegram ilovasida ochish')+'</a>':'')+'</div>';
  if(!inTg){const w=ld('wlm',null);if(w&&Date.now()-w.t<5*60e3)webLogin(w)}}
 // 16.11 (P0): sekin tarmoqda yangi odam «botda ro'yxatdan o'ting» ekraniga tushardi — tarmoq xatosi alohida, «Qayta urinish» bilan
 function netGate(){show('onb');$('obPick').style.display='none';$('obSub').textContent='';
  let g=$('tgGateBox');if(!g){g=document.createElement('div');g.id='tgGateBox';$('obPick').parentNode.insertBefore(g,$('obPick'))}
- g.innerHTML='<div class="glass" role="alert" style="padding:20px;margin-top:10px;text-align:center"><div style="font-weight:900;font-size:1.125rem;margin:8px 0">Internet sekin</div><div class="dim" style="font-size:.9375rem;line-height:1.5">DOYSE serveriga ulanib bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.</div><button class="btn mt" id="netRetry" style="min-height:44px" onclick="netRetry()">Qayta urinish</button></div>'}
+ g.innerHTML='<div class="glass" role="alert" style="padding:20px;margin-top:10px;text-align:center"><div style="font-weight:900;font-size:1.125rem;margin:8px 0">Internet sekin</div><div class="dim" style="font-size:.9375rem;line-height:1.5">Doyse serveriga ulanib bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.</div><button class="btn mt" id="netRetry" style="min-height:44px" onclick="netRetry()">Qayta urinish</button></div>'}
 async function netRetry(){const b=$('netRetry');if(b){b.disabled=true;b.textContent='Ulanmoqda…'}NETK=Math.min(4,NETK+1);if(window._tgFlow)await window._tgFlow()}
 // Brauzer (Telegramsiz): sayt sessiyasi (dy_web — doyse.uz bilan bitta) initData o'rnida; Telegram'ga xos amallar oddiy havola yoki jim o'tadi
 function webTok(v){try{if(v===undefined){const t=localStorage.getItem('dy_web')||'';return /^[a-z0-9]{32}$/.test(t)?t:''}v?localStorage.setItem('dy_web',v):localStorage.removeItem('dy_web')}catch(e){}return ''}

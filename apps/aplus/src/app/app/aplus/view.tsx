@@ -1,4 +1,4 @@
-// DOYSE tabi (v8, 16.11 prototip — DOYSE Mini App markazidek): hikoyalar (e'lonlar), musobaqa zali, haftalik reyting shohsupasi,
+// Doyse tabi (v8, 16.11 prototip — Doyse Mini App markazidek): hikoyalar (e'lonlar), musobaqa zali, haftalik reyting shohsupasi,
 // ekotizim orbitasi, kanal va do'st taklifi. Sinov variantlari — Tayyorlovda (takror yo'q).
 import Link from "next/link";
 import { Alobek } from "@/components/v6/alobek";
@@ -27,7 +27,7 @@ const NEWS_EMOJI: Record<string, string> = { yangilik: "📰", musobaqa: "🏟�
 const NEWS_COLOR: Record<string, string> = { gold: "#C98F00", blue: "#3F3C36", green: "#4A4740", purple: "#5A564E", red: "#2B2925", navy: "#1F1D19" };
 const ORBIT = [
   { e: "🌐", l: "doyse.uz sayti", x: 50, y: 13, href: "https://doyse.uz", tg: null },
-  { e: "📂", l: "DOYSE Mini App", x: 86, y: 50, href: null, tg: "https://t.me/doyse_uz_bot?startapp=src_aplus" },
+  { e: "📂", l: "Doyse Mini App", x: 86, y: 50, href: null, tg: "https://t.me/doyse_uz_bot?startapp=src_aplus" },
   { e: "🔬", l: "Ilmiy agent", x: 50, y: 87, href: null, tg: "https://t.me/ilmiyagentbot?startapp=src_aplus" },
   { e: "🎥", l: "Studiya", x: 14, y: 50, href: "https://doyse.uz/#/studiya", tg: null },
 ];
@@ -96,7 +96,7 @@ export function APlusView({ d }: { d: APlusData }) {
 
       <div className="h2">Ekotizim <small>bir profil — hamma tizim</small></div>
       <div className="orbit">
-        <div className="cen"><span className="v8-folder" aria-hidden />DOYSE</div>
+        <div className="cen"><span className="v8-folder" aria-hidden />Doyse</div>
         {ORBIT.map((o) => o.href ? (
           <a key={o.l} className="sat" style={{ left: `${o.x}%`, top: `${o.y}%` }} href={o.href} target="_blank" rel="noopener"><span aria-hidden><Ico e={o.e} /></span>{o.l}</a>
         ) : (

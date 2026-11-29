@@ -1,4 +1,4 @@
-/* DHN Arena (09.10, 16-poll, docs/QARORLAR-DHN.md) — DOYSE ichida 2-fan «Davlat va huquq nazariyasi».
+/* DHN Arena (09.10, 16-poll, docs/QARORLAR-DHN.md) — Doyse ichida 2-fan «Davlat va huquq nazariyasi».
    Bosh sahifa tepasida fan almashtirgich (⚖ Jinoyat huquqi | 🏛 DHN, tanlov eslab qolinadi). DHN tanlanganda:
    Blits (10 savol · har biriga 20 s) — har kuni birinchi bo'lib taklif qilinadi; 15 mavzu yo'li; Diagnostika; Xatolar; Kartochkalar; haftalik Blits TOP-10.
    Javoblar act.add orqali umumiy XP/seriyaga qo'shiladi. Server: src/dhn.mjs. startapp: hub_dhn (Blits bilan ochiladi). */
@@ -369,7 +369,7 @@ async function kPoll() {
   if (r.err === 'auth') {
     kStop();
     dhFull(0);
-    return cSheet('<div class="dim">Profilingiz tasdiqlanmadi — DOYSE boti orqali qayta kiring.</div>');
+    return cSheet('<div class="dim">Profilingiz tasdiqlanmadi — Doyse boti orqali qayta kiring.</div>');
   }
   KG.off = r.now - Date.now();
   KG.st = r;
@@ -1158,7 +1158,7 @@ function dhInstall() {
   wrap('introShow', () => {});
   wrap('newsV21', () => {});
   wrap('newsV20', () => {});
-  // DHN jonli seminari (DOYSE dvigateli, META.fan==='dhn'): lobbi/bosqich/yakun ekranlari DHN ko'rinishida; dalil, SOYA, ovoz yo'q
+  // DHN jonli seminari (Doyse dvigateli, META.fan==='dhn'): lobbi/bosqich/yakun ekranlari DHN ko'rinishida; dalil, SOYA, ovoz yo'q
   const isSem = () => typeof META !== 'undefined' && META && META.fan && META.fan !== 'jh',
     W2 = (n, f) => {
       try {

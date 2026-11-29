@@ -97,7 +97,7 @@ export default async function PracticeResult({ params, searchParams }: PageProps
             ? `Diagnostika: ${total - correct} ta xato — imtihongacha shaxsiy reja Premium’da`
             : correct < total ? `${total - correct} ta xato — zaif mavzularni Premium bilan yoping` : "Zo‘r natija — Premium bilan cheksiz davom eting"}</p>
           <p className="mt-1 text-sm text-mute">Cheksiz aqlli mashq, barcha 10 variant va blits.</p>
-          <p className="mt-2 text-sm font-extrabold text-navy ">DOYSE Premium →</p>
+          <p className="mt-2 text-sm font-extrabold text-navy ">Doyse Premium →</p>
         </Link>
       )}
 

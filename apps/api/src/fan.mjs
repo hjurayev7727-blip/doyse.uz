@@ -1,4 +1,4 @@
-// DOYSE — ko'p fanli platforma (09.10, 20-poll, docs/QARORLAR-FANLAR.md).
+// Doyse — ko'p fanli platforma (09.10, 20-poll, docs/QARORLAR-FANLAR.md).
 // Fan reestri (rang, belgi, holat), guruh → fan, talabaning har fandagi yozilishi (bitta Telegram — ko'p fan, har fanda o'z guruhi va profili).
 // Seriya/XP/reyting — har fanda alohida (har yozilishning o'z pk si), Premium — bitta obuna barcha fanlarga (premium.mjs: aka-uka pk lar).
 // kv: fanlar (reestr ustidan yozish), en_<tg> [{fan, gr, pk, name, ts}], pkt_<pk> tg (pk → Telegram).
@@ -311,7 +311,7 @@ export const PUBLIC_FAN = {
     }
     return { ok: 1 };
   },
-  // v30 markaziy DOYSE tabi: yangiliklar (kv news — Claude qo'shadi, poll #5). Element: {id, tag, t, d, ic, c:[2 rang], b, go, fan?, free?, car?, until?, ts}
+  // v30 markaziy Doyse tabi: yangiliklar (kv news — Claude qo'shadi, poll #5). Element: {id, tag, t, d, ic, c:[2 rang], b, go, fan?, free?, car?, until?, ts}
   //   go: 'fan:xoh' | 'pl:aplus' | 'pl:ilmiy' | 'tab:mashq' | 'prem' | 'ref' | 'url:https://…' ; fan — faqat shu fan talabalariga; free — faqat bepul tarifdagilarga (poll #8)
   async 'news.list'(S, b) {
     const t = now(),
@@ -353,7 +353,7 @@ export const PUBLIC_FAN = {
 };
 
 // Admin panel → Profil → «📘 Fanlar»: holat, savol/kartochka soni, guruh; ochish/yopish — dhn.mjs «fan.open»
-// v30: DOYSE tabi yangiliklarini tozalash (faqat ruxsat etilgan maydonlar)
+// v30: Doyse tabi yangiliklarini tozalash (faqat ruxsat etilgan maydonlar)
 const newsClean = x => {
   const c = Array.isArray(x.c) ? x.c.slice(0, 2).map(v => String(v).slice(0, 9)) : undefined;
   return {
@@ -440,7 +440,7 @@ export async function fanBellSend(S, fan) {
           f.ic +
           ' <b>' +
           f.n +
-          '</b> ochildi!\n\nSiz xabar berishni so‘ragan edingiz — fan DOYSE da tayyor: Blits, mavzu mashqi, kartochkalar.',
+          '</b> ochildi!\n\nSiz xabar berishni so‘ragan edingiz — fan Doyse da tayyor: Blits, mavzu mashqi, kartochkalar.',
         reply_markup: {
           inline_keyboard: [[{ text: '🚀 Boshlash', web_app: { url: appUrl(S.env || {}, '?hub=fan_' + fan) } }]],
         },

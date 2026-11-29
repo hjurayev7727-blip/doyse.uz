@@ -36,7 +36,7 @@ function mkList() {
   const L = MK.metod.filter(x => !MKF || x.tur === MKF),
     tur = [...new Set(MK.metod.map(x => x.tur))];
   return (
-    `<div class="v3 kz3 mt3">${sh3('Ustoz uchun', 'Metodikalar', 'Interaktiv metodlar va tayyor dars ishlanmalari: maqsad, vaqt, bosqichlar va DOYSE bilan bog‘lanish. Har birini chop etish mumkin.')}` +
+    `<div class="v3 kz3 mt3">${sh3('Ustoz uchun', 'Metodikalar', 'Interaktiv metodlar va tayyor dars ishlanmalari: maqsad, vaqt, bosqichlar va Doyse bilan bog‘lanish. Har birini chop etish mumkin.')}` +
     `<section class="ks3"><div class="kt3"><h2>Dars ishlanmalari</h2><small>Bosqichma-bosqich, 100 ballik baholash bilan</small></div><div class="kl3">${MK.dars.map(d => `<a class="kc3" href="#/metodika/d/${d.id}"><small>${esc(d.fan)} · ${esc(d.kurs)} · ${esc(d.vaqt)}</small><b>${esc(d.nom)}</b><p>${esc(d.mavzu)}. ${esc(d.maqsad.slice(0, 150))}…</p><span>${d.metod.map(id => esc(mkM(id)?.nom.replace(/ —.*/, '') || id)).join(' · ')}</span></a>`).join('')}</div></section>` +
     `<section class="ks3"><div class="kt3"><h2>Metodlar kutubxonasi</h2><small>${MK.metod.length} ta metod</small></div><div class="fch3">${['', ...tur].map(t => `<button data-mkf="${t}" aria-pressed="${MKF === t}">${t ? MKT[t] || t : 'Hammasi'}</button>`).join('')}</div>` +
     `<div class="mg3x">${L.map(x => `<a class="mc3" href="#/metodika/m/${x.id}"><small>${esc(MKT[x.tur] || x.tur)}</small><b>${esc(x.nom)}</b><p>${esc(x.qisqa)}</p><span>${ic2(I3.tm, 14)}${esc(x.vaqt)} · ${esc(x.guruh)}</span></a>`).join('')}</div></section></div>`
@@ -54,7 +54,7 @@ function mkMethod(id) {
     `<section class="ks3"><div class="kt3"><h2>Tayyorlov</h2></div><p class="rd3">${esc(x.tayyorlov)}</p></section>` +
     `<section class="ks3"><div class="kt3"><h2>Bosqichlar</h2></div><ol class="kr3">${x.bosqich.map(s => `<li><p>${esc(s)}</p></li>`).join('')}</ol></section>` +
     `${x.maslahat.length ? `<section class="ks3"><div class="kt3"><h2>Maslahat</h2></div><ul class="ck3 mk3">${x.maslahat.map(s => `<li>${ic2(I3.ok, 15)}${esc(s)}</li>`).join('')}</ul></section>` : ''}` +
-    `${x.doyse ? `<div class="dyx3 np3"><span>${ic2(I3.bolt, 18)}</span><p><b>DOYSE bilan:</b> ${esc(x.doyse.t)}</p><a class="bn3 bp3 bs3" href="${x.doyse.u}">Ochish${ic2(I3.go, 14)}</a></div>` : ''}` +
+    `${x.doyse ? `<div class="dyx3 np3"><span>${ic2(I3.bolt, 18)}</span><p><b>Doyse bilan:</b> ${esc(x.doyse.t)}</p><a class="bn3 bp3 bs3" href="${x.doyse.u}">Ochish${ic2(I3.go, 14)}</a></div>` : ''}` +
     `<section class="ks3 np3"><div class="kt3"><h2>Qaysi ishlanmada qo‘llangan</h2></div><div class="wk3">${x.dars.map(d => `<a href="#/metodika/d/${d}">${esc(mkD(d)?.nom || d)}${ic2(I3.go, 15)}</a>`).join('')}</div></section></div>`
   );
 }

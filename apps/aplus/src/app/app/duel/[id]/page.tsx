@@ -45,7 +45,7 @@ export default async function DuelOne({ params, searchParams }: PageProps<"/app/
               <b>{nm(d.opponent)}: {d.o_correct ?? "—"}{sec(d.o_ms)}</b>
             </div>
           </div>
-          {w === userId && d.coin_paid && <span style={{ fontWeight: 700 }}><Ico e="🪙" /> +10 tanga DOYSE hamyoningizga tushdi.</span>}
+          {w === userId && d.coin_paid && <span style={{ fontWeight: 700 }}><Ico e="🪙" /> +10 tanga Doyse hamyoningizga tushdi.</span>}
         </div>
         {typeof sp.xato === "string" && <p className="notice err" role="alert">{sp.xato === "taken" ? "Bu duelda raqib allaqachon bor." : sp.xato === "limit" ? "Bugungi 3 ta bepul duel tugadi. Premium bilan — cheksiz." : "Duelni ochib bo‘lmadi."}</p>}
         {me && d.c_correct == null && d.c_attempt && <Link className="pbtn yl" href={`/app/mashq/s/${d.c_attempt}`}><Ico e="▶" /> Duelni davom ettirish</Link>}

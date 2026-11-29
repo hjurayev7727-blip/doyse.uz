@@ -22,7 +22,7 @@ async function renderDhn(el) {
     '<style>#dhn .dvHero{background:linear-gradient(135deg,#12A27A,#68635A)!important;border:0!important;color:#fff!important;box-shadow:0 5px 0 #59554D!important}#dhn .dvHero *{color:#fff}#dhn .dvHero .btn{background:#fff!important;color:#59554D!important;box-shadow:0 4px 0 rgba(0,0,0,.2)!important}</style>' +
     '<div class="glass card dvHero" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">' +
     '<div style="flex:1;min-width:240px"><div style="font-size:12px;letter-spacing:2px;font-weight:800;opacity:.85">DAVLAT VA HUQUQ NAZARIYASI</div><h2 style="margin:4px 0;color:#fff">🏛 DHN</h2>' +
-    '<div style="font-size:13.5px;opacity:.9">450 savol · 15 mavzu · 150 kartochka. Talabalar DOYSE ilovasida «🏛 DHN» ni tanlaydi.</div></div>' +
+    '<div style="font-size:13.5px;opacity:.9">450 savol · 15 mavzu · 150 kartochka. Talabalar Doyse ilovasida «🏛 DHN» ni tanlaydi.</div></div>' +
     '<button class="btn" style="font-weight:900" data-act="dvGoSes()">▶ DHN jonli seminarini ochish</button></div>' +
     '<div class="glass card"><h3 style="margin-top:0">📚 O‘tilgan mavzular</h3><div class="dim" style="font-size:13px;margin-bottom:8px">Blits, Sinf Blitsi va Diagnostika faqat belgilangan mavzulardan savol beradi. Yangi mavzu o‘tganda belgilang.</div><div id="dvTp" class="dim">Yuklanmoqda…</div></div>' +
     '<div class="glass card"><h3 style="margin-top:0">⚡ Eski Sinf Blitslari (QR o‘yinlari)</h3><div class="dim" style="font-size:12.5px;margin-bottom:6px">Endi sinfda «▶ DHN jonli seminarini ochish» ishlatiladi — natijalar Arxiv, Jurnal va Faollikka o‘zi tushadi.</div><div id="dvCls" class="dim">Yuklanmoqda…</div></div>' +
@@ -336,7 +336,7 @@ function dvRepPaint() {
           )
           .join('') +
         '</table></div>'
-      : '<div class="dim">Bu guruhda DOYSE botidan ro‘yxatdan o‘tgan talaba yo‘q.</div>');
+      : '<div class="dim">Bu guruhda Doyse botidan ro‘yxatdan o‘tgan talaba yo‘q.</div>');
 }
 function dvSort(k) {
   if (DV.sort === k) DV.dir *= -1;
@@ -405,7 +405,7 @@ function dvCsv(kind) {
   a.click();
 }
 
-/* ===== DHN — DOYSE jonli seminar dvigatelida (09.10 poll): «Sessiya» bo'limida DHN guruhi tanlansa — DHN mavzulari (bir nechtasi),
+/* ===== DHN — Doyse jonli seminar dvigatelida (09.10 poll): «Sessiya» bo'limida DHN guruhi tanlansa — DHN mavzulari (bir nechtasi),
    ⚡ BLITS + 📂 VAZIYAT bosqichlari; dalil, SOYA, «SOYA kim?» ovozi, ish hikoyasi va liga yo'q. Natija arxiv/jurnal/faollikka o'zi tushadi.
    shtab.html funksiyalari bu fayldan KEYIN e'lon qilinadi — sahifa yuklangach bir marta o'raladi (dvSemInstall). ===== */
 const isDhnSes = () =>
@@ -659,7 +659,7 @@ function dvSemInstall() {
     } catch (e) {}
     $('qr').style.cursor = 'zoom-in';
     $('qr').onclick = showQrBig;
-    $('urlHint').textContent = 'Telegram → DOYSE → seminar';
+    $('urlHint').textContent = 'Telegram → Doyse → seminar';
     pushState();
     pollStart();
     svSes();

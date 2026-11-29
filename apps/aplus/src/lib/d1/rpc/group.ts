@@ -259,7 +259,7 @@ async function botUserStats(sql: Sql, a: A) {
 
 const SUB_ACTIVE = `EXISTS (SELECT 1 FROM subscriptions s WHERE s.user_id = p.id AND s.starts_at <= ${NOW} AND s.ends_at > ${NOW})`;
 
-// 26.11 'doysesiz': DOYSE botida (talaba, faol, ro'yxatdan o'tgan) yo'qlar — DOYSE «Hammaga» xabarining A+ qismi.
+// 26.11 'doysesiz': Doyse botida (talaba, faol, ro'yxatdan o'tgan) yo'qlar — Doyse «Hammaga» xabarining A+ qismi.
 // Shart faqat shu segmentda qo'shiladi: tg_user jadvali yo'q bazada (sinov) boshqa segmentlar ishlayversin.
 const DOYSESIZ = `WHEN 'doysesiz' THEN NOT EXISTS (SELECT 1 FROM tg_user u WHERE u.tg = p.telegram_id AND u.r = 's' AND u.blocked = 0 AND u.st = 'ok')`;
 function broadcastTargets(sql: Sql, a: A) {

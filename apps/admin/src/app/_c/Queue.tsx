@@ -1,10 +1,10 @@
-// «Javob kutmoqda» qatorlari: tur, loyiha (DOYSE sariq / A+ ko'k), kim, holat belgilari va joyida tugmalar
+// «Javob kutmoqda» qatorlari: tur, loyiha (Doyse sariq / A+ ko'k), kim, holat belgilari va joyida tugmalar
 import Link from "next/link";
 import type { QItem } from "@/lib/home.ts";
 import { Acts } from "./Act.tsx";
 import { Chek } from "./Chek.tsx";
 
-export const SideChip = ({ side }: { side: "doyse" | "aplus" }) => <span className={side === "aplus" ? "chip c-a" : "chip c-d"}>{side === "aplus" ? "A+" : "DOYSE"}</span>;
+export const SideChip = ({ side }: { side: "doyse" | "aplus" }) => <span className={side === "aplus" ? "chip c-a" : "chip c-d"}>{side === "aplus" ? "A+" : "Doyse"}</span>;
 
 export function Queue({ items, empty = "Hammasi javob berilgan." }: { items: QItem[]; empty?: string }) {
   if (!items.length) return <p className="empty">{empty}</p>;

@@ -1,4 +1,4 @@
-/* DOYSE Doska rejimi (09.10, docs/QARORLAR-DOSKA.md): shtab?dk=XONA — doska.html ichidagi iframe.
+/* Doyse Doska rejimi (09.10, docs/QARORLAR-DOSKA.md): shtab?dk=XONA — doska.html ichidagi iframe.
    Seminar yurituvchisi (taymer, savollar, natija) noutbukda ishlaydi, lekin ekranda HECH QANDAY boshqaruv tugmasi yo'q:
    buyruqlar telefondan keladi (xona markazi → {t:'rc', c}) va shu yerda tegishli tugma bosiladi.
    Kalit — doska kaliti (localStorage dyD_tok), server faqat seminar amallariga ruxsat beradi (doska.mjs DK_A). */

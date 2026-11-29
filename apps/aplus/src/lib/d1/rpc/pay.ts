@@ -358,7 +358,7 @@ async function endExpiredSales(sql: Sql) {
   return r.changes;
 }
 
-// ---------------- DOYSE Premium ----------------
+// ---------------- Doyse Premium ----------------
 
 async function doysePremiumSet(sql: Sql, a: A): Promise<Row> {
   const tg = a.p_tg == null ? null : Number(a.p_tg);

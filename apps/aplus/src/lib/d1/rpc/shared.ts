@@ -33,9 +33,9 @@ export async function userIsPremium(sql: Sql, user: string | null): Promise<bool
   if (!user) return false;
   return bool((await one(sql, `SELECT ${PREMIUM_SQL} v`, [user, user]))?.v) || doysePremium(sql, user);
 }
-/** 26.11 (DOY-0027, 3-bosqich «bitta Premium»): DOYSE jadvallari shu D1 bazada — shu Telegram akkauntning DOYSE Premium / sinov (sub)
+/** 26.11 (DOY-0027, 3-bosqich «bitta Premium»): Doyse jadvallari shu D1 bazada — shu Telegram akkauntning Doyse Premium / sinov (sub)
  *  va VIP (kv ust_/vip_) huquqi to'g'ridan-to'g'ri. premium.sync ko'prigi faqat o'zgarishda yuborardi: 13 kishidan 2 tasi A+ da ko'rinardi.
- *  DOYSE jadvallari yo'q baza (sinov/test) — false. */
+ *  Doyse jadvallari yo'q baza (sinov/test) — false. */
 export async function doysePremium(sql: Sql, user: string): Promise<boolean> {
   try {
     const t = Date.now();
@@ -47,7 +47,7 @@ export async function doysePremium(sql: Sql, user: string): Promise<boolean> {
     return false;
   }
 }
-/** aplus_own_premium: DOYSE manbasidan kelmagan Premium */
+/** aplus_own_premium: Doyse manbasidan kelmagan Premium */
 export async function aplusOwnPremium(sql: Sql, user: string): Promise<boolean> {
   return bool((await one(sql, `SELECT (EXISTS (SELECT 1 FROM subscriptions s WHERE s.user_id = ? AND s.source <> 'doyse' AND ${NOW} BETWEEN s.starts_at AND s.ends_at)
     OR EXISTS (SELECT 1 FROM group_members gm JOIN groups g ON g.id = gm.group_id WHERE gm.user_id = ? AND g.grants_premium = 1)) v`, [user, user]))?.v);

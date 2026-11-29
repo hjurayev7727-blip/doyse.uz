@@ -1,4 +1,4 @@
-/* DOYSE v21 (08.10 poll, docs/QARORLAR-v21.md): «Tayyorlov» rejimlari — Diagnostika, Aqlli mashq, Blits (10 × 30 s), Imtihon variantlari;
+/* Doyse v21 (08.10 poll, docs/QARORLAR-v21.md): «Tayyorlov» rejimlari — Diagnostika, Aqlli mashq, Blits (10 × 30 s), Imtihon variantlari;
    bosh sahifa: «Keyingi qadam», Premium nishoni/muddati, imtiyoz (grace) va limit kartalari; test paytida ilova yopilishidan himoya.
    Server: src/modes.mjs (mode.home, blitz/diag/smart), src/center.mjs (var.start → imtihon mexanizmi). */
 let MH = null,
@@ -729,7 +729,7 @@ function newsV21() {
   sv('news21', 1);
   sv('news20', 1);
   I.innerHTML =
-    '<h3 style="margin:0 0 10px">🆕 DOYSE yangilandi!</h3><div style="font-size:14px;line-height:1.65">' +
+    '<h3 style="margin:0 0 10px">🆕 Doyse yangilandi!</h3><div style="font-size:14px;line-height:1.65">' +
     '🧭 <b>Diagnostika</b> — darajangiz va zaif mavzularingiz 10 daqiqada<br>' +
     '🎯 <b>Aqlli mashq</b> — xatolaringiz va zaif mavzular asosida<br>' +
     '⚡ <b>Blits</b> — 10 savol, har biriga 30 soniya<br>' +

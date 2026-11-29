@@ -1,5 +1,5 @@
 /* ---------- 10.11 kech (16-poll, 7–10): Abituriyent = A+ Mini App'ning hamma funksiyasi, bento-dashboard ko'rinishida.
-   Hamma amal web.aplus orqali (DOYSE Worker → A+ /api/doyse → play.ts). Urinishlar — aplus.js pleyeri (#/aplus/a/<id>). ---------- */
+   Hamma amal web.aplus orqali (Doyse Worker → A+ /api/doyse → play.ts). Urinishlar — aplus.js pleyeri (#/aplus/a/<id>). ---------- */
 function apx5(k, o) {
   if (APX[k] || APX[`_${k}`]) return APX[k];
   APX[`_${k}`] = 1;
@@ -275,7 +275,7 @@ function premium5() {
   const P = apx5('premium');
   if (!P) return '<p class="nt3">Yuklanmoqda…</p>';
   return (
-    `${P.premium ? `<div class="dyx3"><span>${ic2(I3.ok, 18)}</span><p><b>Premium faol${P.until ? ` · ${fmtD5(P.until)} gacha` : ''}.</b> A+ va DOYSE fanlari birga ochiq.</p></div>` : ''}` +
+    `${P.premium ? `<div class="dyx3"><span>${ic2(I3.ok, 18)}</span><p><b>Premium faol${P.until ? ` · ${fmtD5(P.until)} gacha` : ''}.</b> A+ va Doyse fanlari birga ochiq.</p></div>` : ''}` +
     `<div class="pr3 pl5">${(P.plans || []).map((x, i) => `<div class="pc3${i === 1 ? ' hot' : ''}">${i === 1 ? '<em>Foydali</em>' : ''}<b>${esc(x.title)}</b><strong>${fmt2(x.price_uzs)} so‘m</strong>${x.list_price_uzs && x.list_price_uzs > x.price_uzs ? `<small><s>${fmt2(x.list_price_uzs)}</s></small>` : '<small>&nbsp;</small>'}<button class="bn3 ${i === 1 ? 'bp3' : 'bg3'}" data-appay="${esc(x.code)}">Payme orqali olish</button></div>`).join('')}</div>` +
     `<div class="pm5"><input id="appc" class="in5" placeholder="Promokod" maxlength="64" autocomplete="off"><button class="bn3 bg3" data-appromo>Qo‘llash</button></div><p class="nt3">To‘lov Payme orqali shu yerda; <a href="${MINI_PREM}">Telegram ilovasida</a> ham to‘lash mumkin. 1 ta Premium obuna A+ va barcha fanlarni ochadi.</p>`
   );

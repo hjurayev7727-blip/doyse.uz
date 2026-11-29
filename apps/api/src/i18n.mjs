@@ -3,7 +3,7 @@ export const LANGS = ['uz', 'ru', 'en'];
 
 const T = {
   uz: {
-    hello: '📁 <b>DOYSE.UZ</b> — huquqiy ta’lim platformasi.\n\nTilni tanlang:',
+    hello: '📁 <b>Doyse.uz</b> — huquqiy ta’lim platformasi.\n\nTilni tanlang:',
     askPhone: '📱 Telefon raqamingizni ulashing (pastdagi tugma). Raqam faqat aloqa va akkauntni tiklash uchun kerak.',
     btnPhone: '📱 Raqamni ulashish',
     notMine: '⚠ Faqat o‘zingizning raqamingizni tugma orqali ulashing.',
@@ -23,16 +23,16 @@ const T = {
     done2: '✅ Tayyor, {n}! Ilovani pastdagi tugma bilan oching — mashqlar sizni kutmoqda.',
     done: '✅ Tayyor! {n} · {g} guruh.\n\nSeminar boshlanganda shu yerga xabar keladi. Ilovani pastdagi tugma bilan oching.',
     menu: 'Mashqlar, testlar va natijalaringiz — ilovada. Pastdagi tugmani bosing.',
-    btnApp: '📱 DOYSE ni ochish',
+    btnApp: '📱 Doyse ni ochish',
     pay10:
       '⏳ <b>{n}, faqat siz uchun — 24 soat:</b> Premium <s>{f}</s> → <b>{p} so‘m</b> (−10%).\nTo‘lov yarim yo‘lda qolgan edi — savol bo‘lsa, shu yerga yozing.',
     welcomeApp:
-      '<b>DOYSE — huquqiy ta’lim platformasi.</b>\nFanlar bo‘yicha mashq, testlar, kazuslar va jonli seminarlar.\n\nIlovada familiya va ismingizni yozasiz — 20 soniya.',
-    btnStart: '🚀 DOYSE ni ochish',
+      '<b>Doyse — huquqiy ta’lim platformasi.</b>\nFanlar bo‘yicha mashq, testlar, kazuslar va jonli seminarlar.\n\nIlovada familiya va ismingizni yozasiz — 20 soniya.',
+    btnStart: '🚀 Doyse ni ochish',
     btnMe: '📊 Natijam',
     btnSet: '⚙️ Sozlamalar',
     btnHelp: 'ℹ️ Yordam',
-    help: 'DOYSE ilovasida: fanlar bo‘yicha mashq va testlar, jonli seminar, natijalaringiz.\n\n/start — menyu\n/til — tilni o‘zgartirish\n/sozlama — xabarnomalar',
+    help: 'Doyse ilovasida: fanlar bo‘yicha mashq va testlar, jonli seminar, natijalaringiz.\n\n/start — menyu\n/til — tilni o‘zgartirish\n/sozlama — xabarnomalar',
     me: '📊 <b>{n}</b> · {g} guruh\n\nSeminarlar: {s}\nJami ball: {p}\nTo‘g‘ri javoblar: {k}%\nYakka mashq: {x} XP',
     noData: 'hali yo‘q',
     set: '⚙️ Xabarnomalar:',
@@ -62,14 +62,14 @@ const T = {
     tDaily:
       '🗓 <b>Kunlik holat</b> · {d}\n\nSo‘rovlar (kecha): {req}\nYangi talabalar (botda): {nu}\nJami botda: {tu}\nArxiv: {ar} seminar\nSnapshot: ✅',
     tErr: '⚠️ <b>Server xatosi</b>\n{w}: {m}',
-    tAlert: '🔔 <b>DOYSE · {w}</b>\n{m}',
+    tAlert: '🔔 <b>Doyse · {w}</b>\n{m}',
     tJreq:
       '🔗 <b>Guruhga qo‘shilish so‘rovi</b> · {g}-guruh\n{n} havola orqali kirdi, lekin jurnalda yo‘q. Guruhga qo‘shasizmi?',
     tPend:
       '🙋 <b>Kirish so‘rovi</b> · {g} guruh · xona {r}\n{n} (jamoa: {t}) jurnalda yo‘q. Bugungi seminarga kiritasizmi yoki guruhga qo‘shasizmi?',
     tStale: '⏰ Yopilmay qolgan xona avtomatik yopildi: {r} ({g} · {m}), {n} talaba. Natija arxiv va ligaga qo‘shildi.',
     tLinked:
-      '✅ Siz DOYSE shtabiga o‘qituvchi sifatida ulandingiz. Hisobotlar shu yerga keladi.\n\n/holat — server holati\n/zaxira — zaxira fayli',
+      '✅ Siz Doyse shtabiga o‘qituvchi sifatida ulandingiz. Hisobotlar shu yerga keladi.\n\n/holat — server holati\n/zaxira — zaxira fayli',
     tBadCode: '⛔ Kod noto‘g‘ri yoki muddati o‘tgan. Shtab → Server → Telegram bo‘limidan yangi kod oling.',
     chatBound: '✅ Bu chat {g} guruhiga bog‘landi.',
     chatNo: '⛔ Buni faqat o‘qituvchi qila oladi.',
@@ -105,7 +105,7 @@ const T = {
     btnPayCard: '💳 Karta orqali to‘lash — {p} so‘m',
     btnPremApp: '⭐ Premium imkoniyatlari',
     btnPaid: '✅ To‘lov qildim',
-    payCard: '💳 <b>DOYSE Premium · {d} kun</b>\n{pt}\n\n{m}',
+    payCard: '💳 <b>Doyse Premium · {d} kun</b>\n{pt}\n\n{m}',
     payOfferTill: '🔥 Taklif narxi 24 soat amal qiladi.',
     payWait: '⏳ So‘rovingiz o‘qituvchiga yuborildi. Tasdiqlangach Premium ochiladi va bot sizga xabar beradi.',
     payPend: '⏳ So‘rovingiz o‘qituvchida — tasdiqlanishini kuting.',
@@ -129,7 +129,7 @@ const T = {
     hubGo: '👇 Davom etish uchun ilovani oching:',
   },
   ru: {
-    hello: '📁 <b>DOYSE.UZ</b> — платформа юридического образования.\n\nВыберите язык:',
+    hello: '📁 <b>Doyse.uz</b> — платформа юридического образования.\n\nВыберите язык:',
     askPhone: '📱 Поделитесь номером телефона (кнопка внизу). Номер нужен только для связи и восстановления аккаунта.',
     btnPhone: '📱 Поделиться номером',
     notMine: '⚠ Поделитесь, пожалуйста, своим номером через кнопку.',
@@ -149,16 +149,16 @@ const T = {
     done2: '✅ Готово, {n}! Откройте приложение кнопкой ниже — задания ждут вас.',
     done: '✅ Готово! {n} · группа {g}.\n\nКогда начнётся семинар, сюда придёт сообщение. Откройте приложение кнопкой ниже.',
     menu: 'Практика, тесты и ваши результаты — в приложении. Нажмите кнопку ниже.',
-    btnApp: '📱 Открыть DOYSE',
+    btnApp: '📱 Открыть Doyse',
     pay10:
       '⏳ <b>{n}, только для вас — 24 часа:</b> Premium <s>{f}</s> → <b>{p} сум</b> (−10%).\nОплата осталась незавершённой — если есть вопросы, напишите сюда.',
     welcomeApp:
-      '<b>DOYSE — платформа юридического образования.</b>\nПрактика по предметам, тесты, казусы и живые семинары.\n\nВ приложении укажете фамилию и имя — 20 секунд.',
-    btnStart: '🚀 Открыть DOYSE',
+      '<b>Doyse — платформа юридического образования.</b>\nПрактика по предметам, тесты, казусы и живые семинары.\n\nВ приложении укажете фамилию и имя — 20 секунд.',
+    btnStart: '🚀 Открыть Doyse',
     btnMe: '📊 Мои результаты',
     btnSet: '⚙️ Настройки',
     btnHelp: 'ℹ️ Помощь',
-    help: 'В приложении DOYSE: практика и тесты по предметам, живой семинар, ваши результаты.\n\n/start — меню\n/til — сменить язык\n/sozlama — уведомления',
+    help: 'В приложении Doyse: практика и тесты по предметам, живой семинар, ваши результаты.\n\n/start — меню\n/til — сменить язык\n/sozlama — уведомления',
     me: '📊 <b>{n}</b> · группа {g}\n\nСеминары: {s}\nВсего баллов: {p}\nПравильные ответы: {k}%\nПрактика: {x} XP',
     noData: 'пока нет',
     set: '⚙️ Уведомления:',
@@ -188,14 +188,14 @@ const T = {
     tDaily:
       '🗓 <b>Ежедневный статус</b> · {d}\n\nЗапросы (вчера): {req}\nНовые студенты (в боте): {nu}\nВсего в боте: {tu}\nАрхив: {ar} семинаров\nСнимок: ✅',
     tErr: '⚠️ <b>Ошибка сервера</b>\n{w}: {m}',
-    tAlert: '🔔 <b>DOYSE · {w}</b>\n{m}',
+    tAlert: '🔔 <b>Doyse · {w}</b>\n{m}',
     tJreq: '🔗 <b>Запрос в группу</b> · {g}\n{n} перешёл по ссылке, но его нет в журнале. Добавить в группу?',
     tPend:
       '🙋 <b>Запрос на вход</b> · группа {g} · комната {r}\n{n} (команда: {t}) нет в списке — подтвердите или отклоните в штабе.',
     tStale:
       '⏰ Незакрытая комната закрыта автоматически: {r} ({g} · {m}), {n} студентов. Результат добавлен в архив и лигу.',
     tLinked:
-      '✅ Вы подключены к штабу DOYSE как преподаватель. Отчёты будут приходить сюда.\n\n/holat — статус сервера\n/zaxira — файл резервной копии',
+      '✅ Вы подключены к штабу Doyse как преподаватель. Отчёты будут приходить сюда.\n\n/holat — статус сервера\n/zaxira — файл резервной копии',
     tBadCode: '⛔ Код неверный или устарел. Получите новый: Штаб → Сервер → Telegram.',
     chatBound: '✅ Этот чат привязан к группе {g}.',
     chatNo: '⛔ Это может сделать только преподаватель.',
@@ -230,7 +230,7 @@ const T = {
     btnPayCard: '💳 Оплатить картой — {p} сум',
     btnPremApp: '⭐ Возможности Premium',
     btnPaid: '✅ Я оплатил(а)',
-    payCard: '💳 <b>DOYSE Premium · {d} дней</b>\n{pt}\n\n{m}',
+    payCard: '💳 <b>Doyse Premium · {d} дней</b>\n{pt}\n\n{m}',
     payOfferTill: '🔥 Цена предложения действует 24 часа.',
     payWait: '⏳ Запрос отправлен преподавателю. После подтверждения Premium откроется, бот сообщит вам.',
     payPend: '⏳ Ваш запрос у преподавателя — дождитесь подтверждения.',
@@ -253,7 +253,7 @@ const T = {
     hubGo: '👇 Откройте приложение, чтобы продолжить:',
   },
   en: {
-    hello: '📁 <b>DOYSE.UZ</b> — a legal education platform.\n\nChoose your language:',
+    hello: '📁 <b>Doyse.uz</b> — a legal education platform.\n\nChoose your language:',
     askPhone: '📱 Share your phone number (button below). It is used only for contact and account recovery.',
     btnPhone: '📱 Share my number',
     notMine: '⚠ Please share your own number using the button.',
@@ -273,15 +273,15 @@ const T = {
     done2: '✅ Done, {n}! Open the app with the button below — your practice is waiting.',
     done: '✅ Done! {n} · group {g}.\n\nYou will get a message here when a seminar starts. Open the app with the button below.',
     menu: 'Practice, tests and your results are in the app. Tap the button below.',
-    btnApp: '📱 Open DOYSE',
+    btnApp: '📱 Open Doyse',
     pay10: '⏳ <b>{n}, just for you — 24 hours:</b> Premium <s>{f}</s> → <b>{p} UZS</b> (−10%).',
     welcomeApp:
-      '<b>DOYSE — a legal education platform.</b>\nPractice by subject, tests, case studies and live seminars.\n\nEnter your surname and name in the app — 20 seconds.',
-    btnStart: '🚀 Open DOYSE',
+      '<b>Doyse — a legal education platform.</b>\nPractice by subject, tests, case studies and live seminars.\n\nEnter your surname and name in the app — 20 seconds.',
+    btnStart: '🚀 Open Doyse',
     btnMe: '📊 My results',
     btnSet: '⚙️ Settings',
     btnHelp: 'ℹ️ Help',
-    help: 'In the DOYSE app: practice and tests by subject, live seminars and your results.\n\n/start — menu\n/til — change language\n/sozlama — notifications',
+    help: 'In the Doyse app: practice and tests by subject, live seminars and your results.\n\n/start — menu\n/til — change language\n/sozlama — notifications',
     me: '📊 <b>{n}</b> · group {g}\n\nSeminars: {s}\nTotal points: {p}\nCorrect answers: {k}%\nPractice: {x} XP',
     noData: 'none yet',
     set: '⚙️ Notifications:',
@@ -317,7 +317,7 @@ const T = {
     tStale:
       '⏰ An unclosed room was closed automatically: {r} ({g} · {m}), {n} students. The result was added to the archive and league.',
     tLinked:
-      '✅ You are connected to the DOYSE HQ as the teacher. Reports will arrive here.\n\n/holat — server status\n/zaxira — backup file',
+      '✅ You are connected to the Doyse HQ as the teacher. Reports will arrive here.\n\n/holat — server status\n/zaxira — backup file',
     tBadCode: '⛔ Wrong or expired code. Get a new one: HQ → Server → Telegram.',
     chatBound: '✅ This chat is now linked to group {g}.',
     chatNo: '⛔ Only the teacher can do this.',
@@ -352,7 +352,7 @@ const T = {
     btnPayCard: '💳 Pay by card — {p} UZS',
     btnPremApp: '⭐ Premium features',
     btnPaid: '✅ I have paid',
-    payCard: '💳 <b>DOYSE Premium · {d} days</b>\n{pt}\n\n{m}',
+    payCard: '💳 <b>Doyse Premium · {d} days</b>\n{pt}\n\n{m}',
     payOfferTill: '🔥 The offer price is valid for 24 hours.',
     payWait: '⏳ Your request was sent to the teacher. Once confirmed, Premium opens and the bot will notify you.',
     payPend: '⏳ Your request is with the teacher — please wait for confirmation.',

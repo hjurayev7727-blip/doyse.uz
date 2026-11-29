@@ -1,4 +1,4 @@
-// DOYSE v8 API avtotestlari: node test/api.test.mjs [baseUrl]
+// Doyse v8 API avtotestlari: node test/api.test.mjs [baseUrl]
 // Oldindan: schema.sql + test/seed.sql (parol "testparol1") mahalliy D1 ga yuklangan bo'lishi kerak.
 const BASE = process.argv[2] || 'http://127.0.0.1:8787/api';
 let pass = 0;

@@ -6,7 +6,7 @@ import type { Side } from "@/lib/sections.ts";
 import { logExport } from "../actions.ts";
 import { Act, type ActSpec } from "./Act.tsx";
 
-export type PRowV = { id: string; side: Side; cells: string[]; href: string; many?: Record<string, string> };   // many — DOYSE ommaviy amali uchun shu odamning maydonlari
+export type PRowV = { id: string; side: Side; cells: string[]; href: string; many?: Record<string, string> };   // many — Doyse ommaviy amali uchun shu odamning maydonlari
 
 export function People({ cols, rows, cur, bulk, nima }: { cols: string[]; rows: PRowV[]; cur?: string; bulk: ActSpec[]; nima: string }) {
   const router = useRouter();
@@ -23,7 +23,7 @@ export function People({ cols, rows, cur, bulk, nima }: { cols: string[]; rows: 
     URL.revokeObjectURL(a.href);
     void logExport(L[0]?.side ?? "doyse", L.length, nima);
   }
-  // belgilanganlar: A+ — bitta chaqiruv (ids), DOYSE — har biriga alohida (many)
+  // belgilanganlar: A+ — bitta chaqiruv (ids), Doyse — har biriga alohida (many)
   const spec = (b: ActSpec): ActSpec => b.side === "aplus"
     ? { ...b, form: { ...b.form, ids: picked.map((r) => r.id).join("\n") }, after: { ...(b.after as object), kimga: `${picked.length} kishi` } }
     : { ...b, many: picked.map((r) => r.many ?? {}), after: { ...(b.after as object), kimga: `${picked.length} kishi` } };

@@ -1,4 +1,4 @@
-/* DOYSE v11 — shtab «👥 Lidlar»: botdagi barcha foydalanuvchilar, filtrlar, Excel (.xlsx) eksport.
+/* Doyse v11 — shtab «👥 Lidlar»: botdagi barcha foydalanuvchilar, filtrlar, Excel (.xlsx) eksport.
    shtab.html dagi $, esc, adm, uiInfo ishlatiladi. */
 let LEADS = [],
   LF = { q: '', gr: '', st: '' };

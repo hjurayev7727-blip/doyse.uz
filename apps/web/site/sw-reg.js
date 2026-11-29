@@ -1,5 +1,5 @@
 /* 17.11 CSP: shtab.html dagi inline skript shu faylga ko'chdi (script-src 'unsafe-inline'siz) */
-/* DOYSE avtomatik yangilanish: SW har sahifada ro'yxatdan o'tadi, yangi versiya
+/* Doyse avtomatik yangilanish: SW har sahifada ro'yxatdan o'tadi, yangi versiya
    chiqsa sahifa bir marta o'zi yangilanadi — hech kim eski versiyada qotib qolmaydi. */
 try {
   if ('serviceWorker' in navigator) {

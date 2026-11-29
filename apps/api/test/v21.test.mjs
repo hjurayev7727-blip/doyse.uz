@@ -1,4 +1,4 @@
-// DOYSE v21 (08.10, docs/QARORLAR-v21.md) testlari: node test/v21.test.mjs
+// Doyse v21 (08.10, docs/QARORLAR-v21.md) testlari: node test/v21.test.mjs
 // Oldindan: sh test/reset.sh; wrangler dev --local --test-scheduled --port 8787 (.dev.vars: TG_API=http://127.0.0.1:9911).
 // Tekshiriladi: ilova ichida ro'yxat (tg.reg), yangi rejimlar va bepul limit (+ −20% taklif), variantlar, chek ilovada (+24 soat Premium),
 // rad etilganda vaqtinchalik Premium o'chishi, muddat eslatmalari (−3/−1/0, grace), erta uzaytirish bonusi, ommaviy xabar (sinov → takrorsiz), shikoyat, jurnal.
@@ -324,7 +324,7 @@ ok(r.pe === 1 && /2\/3/.test(m?.text || ''), 'grace 2-kun eslatmasi', m?.text);
 // ===== 5. ommaviy xabar: sinov → yuborish → takrorsiz =====
 r = await A({ a: 'bc.count', aud: 'gr', gr: '105' });
 ok(r.ok && r.n === 2, 'auditoriya: 105 guruh', r);
-const B = { aud: 'gr', gr: '105', text: 'Ertaga seminar 14:00 da!', btn: '📲 DOYSE ni ochish' };
+const B = { aud: 'gr', gr: '105', text: 'Ertaga seminar 14:00 da!', btn: '📲 Doyse ni ochish' };
 r = await A({ a: 'bc.send', ...B });
 ok(r.err === 'notest', 'sinovsiz yuborilmaydi', r);
 g0 = CALLS.length;

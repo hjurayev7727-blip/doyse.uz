@@ -1,5 +1,5 @@
-// DOYSE hamyoni (16.11, egasi: «tanga DOYSE bilan umumiy»): A+ serveri → doyse.uz/api (apps/api/src/apbridge.mjs).
-// Faqat server: sir — DOYSE_SSO_SECRET (DOYSE tomonda APLUS_SSO_SECRET bilan bir xil), manzil — DOYSE_API_URL (standart: https://doyse.uz/api).
+// Doyse hamyoni (16.11, egasi: «tanga Doyse bilan umumiy»): A+ serveri → doyse.uz/api (apps/api/src/apbridge.mjs).
+// Faqat server: sir — DOYSE_SSO_SECRET (Doyse tomonda APLUS_SSO_SECRET bilan bir xil), manzil — DOYSE_API_URL (standart: https://doyse.uz/api).
 // Tarmoq yoki sir bo'lmasa — { err: "off" }: ilova ishlayveradi, faqat tanga qismi ko'rinmaydi.
 import "server-only";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
@@ -10,16 +10,16 @@ export type WalletErr = { err: "off" | "net" | "auth" | "nopk" | "coins" | "dup"
 export type WalletRes = Wallet | WalletErr;
 export const isWallet = (r: WalletRes | null | undefined): r is Wallet => Boolean(r && "ok" in r);
 
-/** Narxlar (tanga) — DOYSE mini6.mjs JK bilan bir xil; sinov varianti — 200 */
+/** Narxlar (tanga) — Doyse mini6.mjs JK bilan bir xil; sinov varianti — 200 */
 export const COIN_PRICE = { joker50: 10, jokerMod: 15, variant: 200, duelWin: 10 } as const;
 /** Bir kunda A+ dan ishlab olinadigan eng ko'p tanga (Premium cheksiz yechadi — iqtisod shishmasin). 16.11: egasi tasdig'i kutilmoqda */
 export const COIN_DAY_MAX = 200;
 /** A+ do'konida sotiladigan tovarlar: «hat» (qalpoq) va «bg» (guvohnoma foni) A+ da hali chizilmaydi — chizilguncha sotilmaydi */
 export const SHOP_IDS = ["fz", "fr_oltin"] as const;
-/** DOYSE boti (profil yo'q — «nopk» bo'lsa shu bot ochiladi) */
+/** Doyse boti (profil yo'q — «nopk» bo'lsa shu bot ochiladi) */
 export const DOYSE_BOT = "doyse_uz_bot";
 
-// Balans keshi (bitta server nusxasida): muvaffaqiyatli — 30 s; DOYSE profili yo'q («nopk») — 1 daqiqa (Profil sahifasida har safar so'ralmasin;
+// Balans keshi (bitta server nusxasida): muvaffaqiyatli — 30 s; Doyse profili yo'q («nopk») — 1 daqiqa (Profil sahifasida har safar so'ralmasin;
 // Do'kon esa har doim yangisini so'raydi — botni ochgandan keyin darhol ishlasin).
 const cache = new Map<number, { t: number; v: WalletRes }>();
 const TTL = { ok: 30_000, nopk: 60_000 };
@@ -53,7 +53,7 @@ async function call(a: string, tg: number | null | undefined, extra: Record<stri
   }
 }
 
-/** Balans va do'kon (faqat Profil va Do'kon sahifalarida so'raladi — DOYSE bazasi o'qishini tejash) */
+/** Balans va do'kon (faqat Profil va Do'kon sahifalarida so'raladi — Doyse bazasi o'qishini tejash) */
 export async function walletOf(tg: number | null | undefined, fresh = false): Promise<WalletRes> {
   const c = tg ? cache.get(tg) : null;
   if (c && !fresh && Date.now() - c.t < (isWallet(c.v) ? TTL.ok : TTL.nopk)) return c.v;
@@ -78,7 +78,7 @@ export async function earnCoins(userId: string, tg: number | null | undefined, n
 }
 /**
  * Tanga yechish. `key` — shu xarid uchun bir xil (masalan «var_<foydalanuvchi>_<raqam>»): javob kelmasa bir marta qayta so'raladi,
- * DOYSE o'sha kalitni ikkinchi marta yechmaydi ({ dup: 1 } — muvaffaqiyat).
+ * Doyse o'sha kalitni ikkinchi marta yechmaydi ({ dup: 1 } — muvaffaqiyat).
  */
 export async function spendCoins(tg: number | null | undefined, n: number, key: string): Promise<WalletRes> {
   const r = await call("ap.spend", tg, { n, key });
@@ -99,8 +99,8 @@ export async function capAllow(tg: number, kind: string): Promise<boolean | null
 
 export const WALLET_ERR: Record<string, string> = {
   off: "Tanga hozircha ishlamayapti.",
-  net: "DOYSE bilan aloqa yo‘q — birozdan keyin urinib ko‘ring.",
-  nopk: "Tanga DOYSE profilingizda: @doyse_uz_bot ni bir marta oching.",
+  net: "Doyse bilan aloqa yo‘q — birozdan keyin urinib ko‘ring.",
+  nopk: "Tanga Doyse profilingizda: @doyse_uz_bot ni bir marta oching.",
   coins: "Tanga yetmaydi.",
   owned: "Bu sizda allaqachon bor.",
   max: "Bundan ortiq olib bo‘lmaydi.",

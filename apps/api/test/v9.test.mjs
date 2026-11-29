@@ -1,4 +1,4 @@
-// DOYSE v9 yangi imkoniyatlari testlari: node test/v9.test.mjs [baseUrl]
+// Doyse v9 yangi imkoniyatlari testlari: node test/v9.test.mjs [baseUrl]
 // Oldindan: toza D1 (schema.sql + test/seed.sql, parol "testparol1").
 import { execSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';

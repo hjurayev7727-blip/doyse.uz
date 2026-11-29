@@ -115,7 +115,7 @@ await gmsg(8004, 'rahmat', { reply_to_message: { message_id: 9, from: { id: 1, i
 await sleep(200);
 s = callsTo(HAM, n0, 'sendMessage');
 ok(
-  s.length === 1 && /DOYSE/.test(s[0].p.text) && /@aplushuquq_bot/.test(s[0].p.text),
+  s.length === 1 && /Doyse/.test(s[0].p.text) && /@aplushuquq_bot/.test(s[0].p.text),
   'bot xabariga javob — umumiy yo‘naltirish',
   s[0]?.p.text,
 );

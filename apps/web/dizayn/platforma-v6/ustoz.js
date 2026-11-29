@@ -466,7 +466,7 @@ V.u = a => {
     n +
     ' element · ' +
     (g.cr ? '<span class="crb">Ustoz</span> ' : '') +
-    esc(g.by || 'DOYSE') +
+    esc(g.by || 'Doyse') +
     ' · ▶ ' +
     (g.p || 0) +
     (g.k ? ' · ★ ' + g.r : '') +

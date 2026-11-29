@@ -15,8 +15,8 @@ import { oyinAction } from "./oyin";
 import { playAction } from "./play";
 
 /**
- * doyse.uz platformasidagi «A+ Sertifikat» bo'limi (DOYSE QURISH-REJA 2-bosqich, 75/100-qarorlar).
- * Faqat server-server: DOYSE Worker telegram_id ni o'z sessiyasidan oladi va DOYSE_SSO_SECRET bilan chaqiradi.
+ * doyse.uz platformasidagi «A+ Sertifikat» bo'limi (Doyse QURISH-REJA 2-bosqich, 75/100-qarorlar).
+ * Faqat server-server: Doyse Worker telegram_id ni o'z sessiyasidan oladi va DOYSE_SSO_SECRET bilan chaqiradi.
  * Baholash va limitlar A+ ning o'z kodi bilan (mock-server.ts, practice.ts) — brauzer A+ ga to'g'ridan-to'g'ri ulanmaydi,
  * to'g'ri javob faqat javob yozilgandan keyin qaytadi (submitAnswer qoidasi).
  */
@@ -46,7 +46,7 @@ async function userOf(tg: number, name: string) {
   return data;
 }
 
-// A+ ning O'Z Premium'i (DOYSE dan kelgan source='doyse' hisobsiz, migratsiya 116); 116 qo'llanmagan bo'lsa — user_is_premium
+// A+ ning O'Z Premium'i (Doyse dan kelgan source='doyse' hisobsiz, migratsiya 116); 116 qo'llanmagan bo'lsa — user_is_premium
 async function ownPremium(db: ReturnType<typeof createSupabaseAdmin>, uid: string) {
   const r = await db.rpc("aplus_own_premium", { p_user: uid });
   return r.error ? Boolean((await db.rpc("user_is_premium", { p_user: uid })).data) : Boolean(r.data);
@@ -55,7 +55,7 @@ async function ownPremium(db: ReturnType<typeof createSupabaseAdmin>, uid: strin
 export async function POST(request: NextRequest) {
   const raw = await request.text();
   const b = (() => { try { return JSON.parse(raw) as Record<string, unknown> | null; } catch { return null; } })();
-  // DOYSE Premium/VIP/sinov → A+ (16.11 ko'prik): faqat imzoli so'rov (sir tanada ham, sarlavhada ham yuborilmaydi)
+  // Doyse Premium/VIP/sinov → A+ (16.11 ko'prik): faqat imzoli so'rov (sir tanada ham, sarlavhada ham yuborilmaydi)
   if (request.headers.get("x-ap-sig")) {
     if (!(await doyseSigOk(raw, request.headers.get("x-ap-ts"), request.headers.get("x-ap-sig")))) return bad("auth", 401);
     const s = b?.a === "premium.sync" ? parsePremiumSync(b) : null;
@@ -66,7 +66,7 @@ export async function POST(request: NextRequest) {
   if (!secretOk(request.headers.get("x-doyse-secret"))) return bad("auth", 401);
   const tg = Number(b?.tg);
   if (!b || !Number.isSafeInteger(tg) || tg <= 0) return bad("tg");
-  if (b.a === "exists") {   // DOYSE sayti: A+ da bormi — profil YARATMASDAN (userOf yaratadi)
+  if (b.a === "exists") {   // Doyse sayti: A+ da bormi — profil YARATMASDAN (userOf yaratadi)
     const db = createSupabaseAdmin();
     const { data: p } = await db.from("profiles").select("id, full_name").eq("telegram_id", tg).maybeSingle<{ id: string; full_name: string }>();
     if (!p) return NextResponse.json({ ok: 1, has: false });
@@ -74,14 +74,14 @@ export async function POST(request: NextRequest) {
     const { data: sub } = await db.from("subscriptions").select("ends_at").eq("user_id", p.id).neq("source", "doyse").order("ends_at", { ascending: false }).limit(1).maybeSingle<{ ends_at: string }>();
     return NextResponse.json({ ok: 1, has: true, name: p.full_name, own_premium: own, premium_until: sub?.ends_at ?? null });
   }
-  // so'rov shakli DOYSE bilan umumiy (packages/api): ro'yxatda yo'q amal — profil yaratilmasdan "action"
+  // so'rov shakli Doyse bilan umumiy (packages/api): ro'yxatda yo'q amal — profil yaratilmasdan "action"
   const req = AplusRequest.safeParse({ tg, name: String(b.name ?? "").slice(0, 80), a: b.a, doyse_premium: b.doyse_premium === true });
   if (!req.success) return bad(req.error.issues.some((i) => i.path[0] === "tg") ? "tg" : "action");
   const { a } = req.data;
   const me = await userOf(tg, req.data.name);
   if (!me) return bad("user", 500);
   const uid = me.id, admin = createSupabaseAdmin();
-  // bitta Premium (DOYSE 24-poll): DOYSE Worker sirli kalit bilan ishonchli; doyse_premium — faqat DOYSE ning o'z obunasi
+  // bitta Premium (Doyse 24-poll): Doyse Worker sirli kalit bilan ishonchli; doyse_premium — faqat Doyse ning o'z obunasi
   const premium = Boolean((await admin.rpc("user_is_premium", { p_user: uid })).data) || req.data.doyse_premium;
 
   switch (a) {
@@ -96,7 +96,7 @@ export async function POST(request: NextRequest) {
         admin.from("group_members").select("group_id, paid_until, groups(name)").eq("user_id", uid),
         admin.from("subscriptions").select("ends_at").eq("user_id", uid).neq("source", "doyse").order("ends_at", { ascending: false }).limit(1).maybeSingle<{ ends_at: string }>(),
         process.env.YAGONA_ID === "1" ? admin.rpc("person_projects", { p_person: uid }).then((r) => r.data as { profile_no?: number } | null, () => null) : Promise.resolve(null),
-        // DOYSE Abituriyent (14.11 8-poll): Mini App «Bugun» sahifasi (app/page.tsx) bilan bir xil reja, kunlar, seriya va prognoz
+        // Doyse Abituriyent (14.11 8-poll): Mini App «Bugun» sahifasi (app/page.tsx) bilan bir xil reja, kunlar, seriya va prognoz
         admin.from("profiles").select("diagnostic_at, streak_days, last_active_on").eq("id", uid).maybeSingle<{ diagnostic_at: string | null; streak_days: number; last_active_on: string | null }>(),
         admin.rpc("doyse_review_due", { p_user: uid }),
         admin.from("attempts").select("finished_at, started_at").eq("user_id", uid).eq("mode", "daily").order("started_at", { ascending: false }).limit(1).maybeSingle<{ finished_at: string | null; started_at: string }>(),

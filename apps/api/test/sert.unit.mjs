@@ -235,7 +235,7 @@ ok(
       init: dyInit,
     })
   ).token,
-  'DOYSE imzosi ham ishlaydi',
+  'Doyse imzosi ham ishlaydi',
 );
 ok(
   (

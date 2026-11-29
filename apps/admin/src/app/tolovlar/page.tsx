@@ -24,7 +24,7 @@ type R = Record<string, unknown>;
 async function tezPremium(q: string) {
   if (q.length < 2) return null;
   const [d, a] = await Promise.all([safe(() => doyse("stud.find", { q })), safe(() => aplus("r.users", { q, filter: "all" }))]);
-  return { d: ((d.list as R[] | undefined) ?? []).slice(0, 8), a: ((a.list as R[] | undefined) ?? []).slice(0, 8), err: [d.err && `DOYSE: ${d.err}`, a.err && `A+: ${a.err}`].filter(Boolean).join(" · ") };
+  return { d: ((d.list as R[] | undefined) ?? []).slice(0, 8), a: ((a.list as R[] | undefined) ?? []).slice(0, 8), err: [d.err && `Doyse: ${d.err}`, a.err && `A+: ${a.err}`].filter(Boolean).join(" · ") };
 }
 const KUN: [string, string][] = [["7", "7 kun"], ["30", "30 kun"], ["120", "120 kun"], ["365", "1 yil"]];
 
@@ -54,7 +54,7 @@ export default async function Tolovlar({ searchParams }: { searchParams: Promise
               <div className="list" style={{ marginTop: 6 }}>
                 {tp.d.map((u) => (
                   <div className="item" key={`d${u.gr}${u.name}`}><div className="t"><b>{String(u.name)}</b><span><SideChip side="doyse" /> {grName(String(u.gr))}</span></div>
-                    <Acts list={[{ side: "doyse", a: "sub.grant", label: "Premium berish", kind: "p", title: `${u.name}: DOYSE Premium`, form: { gr: String(u.gr), name: String(u.name), pk: u.pk ? String(u.pk) : undefined }, danger: XAVF.pul,
+                    <Acts list={[{ side: "doyse", a: "sub.grant", label: "Premium berish", kind: "p", title: `${u.name}: Doyse Premium`, form: { gr: String(u.gr), name: String(u.name), pk: u.pk ? String(u.pk) : undefined }, danger: XAVF.pul,
                       fields: [{ k: "days", label: "Muddat", type: "select", options: KUN }, { k: "note", label: "Izoh", hint: "masalan: musobaqa g'olibi", opt: true }], after: { premium: "+{days}", izoh: "{note}", talaba: "botda xabar oladi" } }]} /></div>
                 ))}
                 {tp.a.map((u) => (
@@ -73,7 +73,7 @@ export default async function Tolovlar({ searchParams }: { searchParams: Promise
         </div>
       </div>
       <h2>Cheklar va to&apos;lovlar ro&apos;yxati</h2>
-      {(d.err.doyse || d.err.aplus) && <p className="warn">{[d.err.doyse && `DOYSE: ${d.err.doyse}`, d.err.aplus && `A+: ${d.err.aplus}`].filter(Boolean).join(" · ")}</p>}
+      {(d.err.doyse || d.err.aplus) && <p className="warn">{[d.err.doyse && `Doyse: ${d.err.doyse}`, d.err.aplus && `A+: ${d.err.aplus}`].filter(Boolean).join(" · ")}</p>}
 
       <section className="card">
         {h === "kutilmoqda" ? (
@@ -108,18 +108,18 @@ export default async function Tolovlar({ searchParams }: { searchParams: Promise
 
       <div className="kpis">
         <div className="card kpi"><span className="l">Shu oy tushum</span><span className="v">{fmt((x.month.d ?? 0) + (x.month.a ?? 0))}</span><span className="d">{x.month.dn + x.month.an} ta to&apos;lov</span>
-          <div className="split"><span className="chip c-d">DOYSE {x.month.d == null ? "—" : fmt(x.month.d)}</span><span className="chip c-a">A+ {x.month.a == null ? "—" : fmt(x.month.a)}</span></div></div>
+          <div className="split"><span className="chip c-d">Doyse {x.month.d == null ? "—" : fmt(x.month.d)}</span><span className="chip c-a">A+ {x.month.a == null ? "—" : fmt(x.month.a)}</span></div></div>
         <div className="card kpi"><span className="l">Kutilayotgan cheklar</span><span className="v">{h === "kutilmoqda" ? d.items.length : "—"}</span><span className="d">ikki loyihada</span></div>
-        <div className="card kpi"><span className="l">Ustozlar ulushi (DOYSE)</span><span className="v">{fmt(x.ustoz.d.reduce((s, u) => s + u.bal, 0))}</span><span className={x.ustoz.d.length ? "d down" : "d"}>{x.ustoz.d.length ? `${x.ustoz.d.length} ustozga to'lanmagan` : "to'lanmagan yo'q"}</span></div>
+        <div className="card kpi"><span className="l">Ustozlar ulushi (Doyse)</span><span className="v">{fmt(x.ustoz.d.reduce((s, u) => s + u.bal, 0))}</span><span className={x.ustoz.d.length ? "d down" : "d"}>{x.ustoz.d.length ? `${x.ustoz.d.length} ustozga to'lanmagan` : "to'lanmagan yo'q"}</span></div>
         <div className="card kpi"><span className="l">A+ guruh to&apos;lovlari ({x.ustoz.aMonth || "shu oy"})</span><span className="v">{fmt(x.ustoz.aGroupSum)}</span><span className="d">ustoz ulushi shundan hisoblanadi</span></div>
       </div>
 
       <div className="cols">
         <section className="card">
-          <div className="hd"><h2>Tariflar</h2><Link className="btn" href="/matnlar">DOYSE tarifini tahrirlash</Link></div>
+          <div className="hd"><h2>Tariflar</h2><Link className="btn" href="/matnlar">Doyse tarifini tahrirlash</Link></div>
           <dl>
-            {x.dplan && <><dt><span className="chip c-d">DOYSE</span> Oylik</dt><dd>{som(Number(x.dplan.price) || 0)} · {String(x.dplan.days)} kun{Number(x.dplan.was) ? <> · odatiy <s>{som(Number(x.dplan.was))}</s></> : null}</dd>
-              {Number(x.dplan.yr_on) ? <><dt><span className="chip c-d">DOYSE</span> Yillik</dt><dd>{som(Number(x.dplan.yr_price) || 0)} · {String(x.dplan.yr_days)} kun</dd></> : null}
+            {x.dplan && <><dt><span className="chip c-d">Doyse</span> Oylik</dt><dd>{som(Number(x.dplan.price) || 0)} · {String(x.dplan.days)} kun{Number(x.dplan.was) ? <> · odatiy <s>{som(Number(x.dplan.was))}</s></> : null}</dd>
+              {Number(x.dplan.yr_on) ? <><dt><span className="chip c-d">Doyse</span> Yillik</dt><dd>{som(Number(x.dplan.yr_price) || 0)} · {String(x.dplan.yr_days)} kun</dd></> : null}
               {Number(x.dplan.sale_pct) ? <><dt>Chegirma</dt><dd>{String(x.dplan.sale_pct)}%</dd></> : null}</>}
           </dl>
           {x.aplans.length > 0 && (
@@ -149,7 +149,7 @@ export default async function Tolovlar({ searchParams }: { searchParams: Promise
 
       {x.ustoz.d.length > 0 && (
         <section className="card">
-          <div className="hd"><h2>Ustozlarga to&apos;lanadigan ulush</h2><span className="chip c-d">DOYSE</span></div>
+          <div className="hd"><h2>Ustozlarga to&apos;lanadigan ulush</h2><span className="chip c-d">Doyse</span></div>
           <div className="list">{x.ustoz.d.map((u) => (
             <div className="item" key={u.tg}>
               <div className="t"><b><Link href={`/odam/${u.tg}`}>{u.ism}</Link></b><span>to&apos;lanmagan: {som(u.bal)}</span></div>

@@ -221,7 +221,7 @@ describe("D1 pay: eslatmalar", () => {
   });
 });
 
-describe("D1 pay: DOYSE Premium", () => {
+describe("D1 pay: Doyse Premium", () => {
   it("doyse_premium_set: arg xato, noop, pending, foydalanuvchi, cut", async () => {
     const inDays = (d: number) => new Date(Date.now() + d * 86_400_000).toISOString();
     await same("doyse_premium_set", { p_tg: 0, p_until: inDays(5), p_plan: "premium", p_ref: null, p_cut: false });

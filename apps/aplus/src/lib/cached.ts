@@ -51,7 +51,7 @@ export const weekRanks = unstable_cache(
   { revalidate: 60 },
 );
 
-/** DOYSE tariflari (Premium/VIP + odatiy narxlar) — doyse.uz ommaviy statistikasidan, 10 daqiqa keshlanadi; kelmasa — zaxira */
+/** Doyse tariflari (Premium/VIP + odatiy narxlar) — doyse.uz ommaviy statistikasidan, 10 daqiqa keshlanadi; kelmasa — zaxira */
 export const doyseNarx = unstable_cache(
   async (): Promise<DoyseNarx> => {
     try {

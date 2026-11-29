@@ -234,7 +234,7 @@ const mn3DuelWait = () => {
     url = `${location.origin}/#/duel/${D.id}`;
   return `<div class="mn3hero gs8 mn3pulse">${XD('oylayapti', 110, null, 1)}<div><h2>Raqib kutilmoqda…</h2><p>Havola yoki kodni do‘stingizga yuboramiz. U kirgach, duel 5 soniyadan keyin boshlanadi.</p>
  <div class="mn3code"><small>Duel kodi</small><b>${esc(D.id)}</b></div>
- <div class="mn3row"><a class="bn3 bs3 bp3" target="_blank" rel="noopener" href="${mn3Share(D.link || url, '⚔️ Seni DOYSE duelga chaqiraman! 10 savol, 12 soniyadan.')}">Telegramda yuboramiz</a><button class="bn3 bs3 bg3" data-m3="copy" data-v="${esc(url)}">Havolani nusxalaymiz</button><button class="bn3 bs3 bg3" data-m3="dcan">Duelni bekor qilamiz</button></div></div></div>`;
+ <div class="mn3row"><a class="bn3 bs3 bp3" target="_blank" rel="noopener" href="${mn3Share(D.link || url, '⚔️ Seni Doyse duelga chaqiraman! 10 savol, 12 soniyadan.')}">Telegramda yuboramiz</a><button class="bn3 bs3 bg3" data-m3="copy" data-v="${esc(url)}">Havolani nusxalaymiz</button><button class="bn3 bs3 bg3" data-m3="dcan">Duelni bekor qilamiz</button></div></div></div>`;
 };
 const mn3DuelEnd = r => {
   const me = r.me,
@@ -579,7 +579,7 @@ const mn3Url = id => `${location.origin}/#/sertifikat/${id}`;
 const mn3AkCert = (
   id,
   r,
-) => `<article class="mn3pc gs8"><span class="k3">✓ Haqiqiy sertifikat</span><small>DOYSE Akademiya</small><h2>Sertifikat</h2><p>Ushbu sertifikat</p><h3>${esc(r.name || '')}</h3>
+) => `<article class="mn3pc gs8"><span class="k3">✓ Haqiqiy sertifikat</span><small>Doyse Akademiya</small><h2>Sertifikat</h2><p>Ushbu sertifikat</p><h3>${esc(r.name || '')}</h3>
  <p>«${esc(r.kurs || '')}» kursini muvaffaqiyatli tugatgani uchun berildi.</p><div class="mn3st"><div><b>${esc(r.daraja || '')}</b><small>daraja</small></div><div><b>${r.pct}%</b><small>yakuniy test</small></div><div><b>${mn3Dt(r.ts)}</b><small>sana</small></div></div>
  <p class="mn3pv">Raqami: <b>${esc(id)}</b> · Tekshirish: ${esc(mn3Url(id))}</p></article><div class="mn3row mn3np"><button class="bn3 bp3" data-m3="cprint">PDF saqlash</button><button class="bn3 bg3" data-m3="copy" data-v="${esc(mn3Url(id))}">Havolani nusxalaymiz</button></div>`;
 const mn3CertCheck = async id => {
@@ -589,7 +589,7 @@ const mn3CertCheck = async id => {
   const r = await api({ a: 'cert.get', id });
   mn3Put(
     r.ok
-      ? `<div class="mn3cert gs8"><span class="k3">✓ Haqiqiy sertifikat · ${esc(id)}</span><h3>${esc(r.name || '')}</h3><p>${mn3CK[r.kind] || 'DOYSE'}${r.gr ? ` · ${esc(r.gr)}` : ''}</p>
+      ? `<div class="mn3cert gs8"><span class="k3">✓ Haqiqiy sertifikat · ${esc(id)}</span><h3>${esc(r.name || '')}</h3><p>${mn3CK[r.kind] || 'Doyse'}${r.gr ? ` · ${esc(r.gr)}` : ''}</p>
  <div class="mn3st">${r.pct != null ? `<div><b>${r.pct}%</b><small>natija</small></div>` : ''}${r.grade ? `<div><b>${r.grade}</b><small>baho</small></div>` : ''}<div><b>${mn3Dt(r.ts)}</b><small>sana</small></div></div></div>`
       : `<p class="nt3">${r.err === 'none' ? 'Bunday raqamli sertifikat topilmadi.' : mn3Msg(r)}</p>`,
     'mn3cv',
@@ -622,7 +622,7 @@ const mn3Ref = async (a, g) => {
   mn3Put(`<div class="mn3hero gs8">${XD('salom', 104, null, 1)}<div><h2>Havolangizni yuboramiz</h2><p>Do‘stingiz havolangiz orqali kirib, mashqni boshlasa, ikkalangizga +3 kun Premium beriladi. Do‘stingiz 7 kunlik −30% chegirma ham oladi.</p>
  ${
    L
-     ? `<div class="mn3code"><small>Sizning havolangiz</small><b class="mn3url">${esc(L)}</b></div><div class="mn3row"><a class="bn3 bp3" target="_blank" rel="noopener" href="${mn3Share(L, 'DOYSE — huquqni o‘ynab o‘rganamiz. Qo‘shil!')}">Telegramda yuboramiz</a><button class="bn3 bg3" data-m3="copy" data-v="${esc(L)}">Havolani nusxalaymiz</button></div>`
+     ? `<div class="mn3code"><small>Sizning havolangiz</small><b class="mn3url">${esc(L)}</b></div><div class="mn3row"><a class="bn3 bp3" target="_blank" rel="noopener" href="${mn3Share(L, 'Doyse — huquqni o‘ynab o‘rganamiz. Qo‘shil!')}">Telegramda yuboramiz</a><button class="bn3 bg3" data-m3="copy" data-v="${esc(L)}">Havolani nusxalaymiz</button></div>`
      : '<p class="nt3">Taklif havolasi Telegram akkauntiga bog‘lanadi. Avval @doyse_uz_bot da ro‘yxatdan o‘tamiz.</p>'
  }</div></div>
  <div class="mn3st">${[

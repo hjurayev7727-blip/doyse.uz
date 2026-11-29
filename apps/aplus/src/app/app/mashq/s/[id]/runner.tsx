@@ -37,9 +37,9 @@ type Props = {
 
 const JOKER_ERR: Record<string, string> = {
   coins: "Tanga yetmaydi — to‘g‘ri javoblar tanga beradi.",
-  nopk: "Tanga DOYSE profilingizda: @doyse_uz_bot ni bir marta oching.",
+  nopk: "Tanga Doyse profilingizda: @doyse_uz_bot ni bir marta oching.",
   off: "Bu joker endi tanga bilan — tanga hozircha ishlamayapti.",
-  net: "DOYSE bilan aloqa yo‘q — birozdan keyin urinib ko‘ring.",
+  net: "Doyse bilan aloqa yo‘q — birozdan keyin urinib ko‘ring.",
   arg: "Bu savolga joker ishlamaydi.",
 };
 
@@ -327,7 +327,7 @@ function LimitCard({ onFinish }: { onFinish: () => void }) {
         <li><Ico e="✓" /> Har javobga izoh va qonun moddasi</li>
       </ul>
       <div className="mt-3 flex flex-wrap gap-2">
-        <Link href="/app/premium" className="btn gold flex-1" style={{ height: 50, fontSize: 15 }}>Premium — DOYSE obunasi</Link>
+        <Link href="/app/premium" className="btn gold flex-1" style={{ height: 50, fontSize: 15 }}>Premium — Doyse obunasi</Link>
         <button type="button" onClick={onFinish} className="btn-ghost lg-b">Natijani ko&apos;rish</button>
       </div>
       <p className="mt-2 text-xs text-mute">Yoki ertaga yana bepul savollar · kunlik test har kuni bepul</p>

@@ -6,7 +6,7 @@ import { loadLeague, TIER_NAMES } from "@/lib/league";
 import { loadNews } from "@/lib/news";
 import { APlusView } from "./view";
 
-export const metadata: Metadata = { title: { absolute: "DOYSE" } };
+export const metadata: Metadata = { title: { absolute: "Doyse" } };
 
 /** A+ (v6g) — sinov variantlari, musobaqa, haftalik liga va «Yangiliklar» */
 export default async function APlus() {

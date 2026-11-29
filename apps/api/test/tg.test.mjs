@@ -1,4 +1,4 @@
-// DOYSE v10 (2-bosqich) Telegram testlari: node test/tg.test.mjs
+// Doyse v10 (2-bosqich) Telegram testlari: node test/tg.test.mjs
 // Oldindan: sh test/reset.sh; wrangler dev --local --test-scheduled --port 8787 (.dev.vars bilan: TG_API=http://127.0.0.1:9911).
 // Soxta Telegram API (9911) barcha bot so'rovlarini yozib oladi.
 import http from 'node:http';
@@ -88,8 +88,8 @@ await say(U1, '/start');
 ok(/Tilni tanlang/.test(lastText(U1)), '/start -> til', lastText(U1));
 await tap(U1, 'l_ru');
 ok(
-  /DOYSE/.test(lastText(U1)) && !/номер/.test(lastText(U1)),
-  "v30: til ru -> «DOYSE ni ochish» (telefon so'ralmaydi)",
+  /Doyse/.test(lastText(U1)) && !/номер/.test(lastText(U1)),
+  "v30: til ru -> «Doyse ni ochish» (telefon so'ralmaydi)",
   lastText(U1),
 );
 await say(U1, 'salom');

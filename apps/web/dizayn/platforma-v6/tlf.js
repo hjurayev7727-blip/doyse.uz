@@ -1,4 +1,4 @@
-/* ---------- 15.11.2026: TELEFONSIZ DARS (12-poll + 2-bosqich 12-poll; namuna DOYSE/TELEFONSIZ-NAMUNA-1511.html).
+/* ---------- 15.11.2026: TELEFONSIZ DARS (12-poll + 2-bosqich 12-poll; namuna Doyse/TELEFONSIZ-NAMUNA-1511.html).
    Doskaning oʻzida ishlaydi — talabaga telefon, QR va internet kerak emas. Sahna — SUD ZALI: har jamoa oʻz minbarida (Doysecha),
    toʻgʻri javobda hakam bolgʻachasi uriladi va muhr bosiladi, ball — minbar ortidagi ustun koʻtariladi; yakunda hakam gʻolibni eʼlon qiladi.
    Savol turlari (ogʻzaki): Test · Ochiq javob (dalil kartochkalari + muhr) · Soʻrovnoma (tarozi/ustunlar) · Soʻz buluti (devordagi yozuvlar).

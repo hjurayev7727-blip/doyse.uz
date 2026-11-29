@@ -153,7 +153,7 @@ async function audience(S, aud, gr) {
   }
   return (await S.db.prepare(ok).all()).results; // all, hamma
 }
-// 26.11 (DOY-0027 3e, egasi «Hammaga»): A+ boti orqali — DOYSE botida (aud 'all') yo'q A+ foydalanuvchilari. Shu bazadagi A+ jadvallari;
+// 26.11 (DOY-0027 3e, egasi «Hammaga»): A+ boti orqali — Doyse botida (aud 'all') yo'q A+ foydalanuvchilari. Shu bazadagi A+ jadvallari;
 // yuborishni A+ cron o'zi qiladi (broadcasts status 'scheduled', segment 'doysesiz' — A+ group.ts broadcastTargets bilan bir xil shart).
 const AP_ONLY =
   "FROM profiles p WHERE p.telegram_id IS NOT NULL AND p.bot_enabled = 1 AND NOT EXISTS (SELECT 1 FROM tg_user u WHERE u.tg = p.telegram_id AND u.r = 's' AND u.blocked = 0 AND u.st = 'ok')";
@@ -165,7 +165,7 @@ async function apOnlyCount(S) {
   }
 }
 const AUD = {
-  hamma: 'Hammaga (DOYSE + A+)',
+  hamma: 'Hammaga (Doyse + A+)',
   all: 'Barcha talabalar',
   gr: 'Guruh',
   prem: 'Premium',
@@ -175,7 +175,7 @@ const AUD = {
 const bcText = b => strML(b.text, 3500).trim(); // v23: qator ko'chishlari saqlanadi
 const bcKb = (env, b) =>
   b.btn
-    ? { inline_keyboard: [[{ text: str(b.btn, 40) || '📲 DOYSE ni ochish', web_app: { url: appUrl(env) } }]] }
+    ? { inline_keyboard: [[{ text: str(b.btn, 40) || '📲 Doyse ni ochish', web_app: { url: appUrl(env) } }]] }
     : undefined;
 
 export const ADMIN_SHTAB21 = {
@@ -238,7 +238,7 @@ export const ADMIN_SHTAB21 = {
     prev.last = now();
     prev.rounds = (prev.rounds || 0) + 1;
     if (b.aud === 'hamma' && !prev.ap) {
-      // A+ qismi — bir marta (keyingi «Yuborish» faqat DOYSE botida hali olmaganlarga)
+      // A+ qismi — bir marta (keyingi «Yuborish» faqat Doyse botida hali olmaganlarga)
       try {
         const r = await S.db
           .prepare(

@@ -1,4 +1,4 @@
-// v3 Odamlar (Mini App darajasi + kompyuterga xos): Talabalar jadvali (DOYSE guruh filtri / A+ filtrlari), qatorni bossangiz o'ng yon panelda
+// v3 Odamlar (Mini App darajasi + kompyuterga xos): Talabalar jadvali (Doyse guruh filtri / A+ filtrlari), qatorni bossangiz o'ng yon panelda
 // karta va 7 amal; bir nechta odamni belgilab amal (Premium, xabar, guruhga qo'shish), eksport. Qidiruv ikki tomonda birga ishlaydi.
 import { UserQuery } from "@doyse/api";
 import Link from "next/link";
@@ -21,7 +21,7 @@ const KUN: [string, string][] = [["7", "7 kun"], ["30", "30 kun"], ["120", "120 
 const qs = (o: Record<string, string | undefined>) => { const s = new URLSearchParams(Object.entries(o).filter(([, v]) => v) as [string, string][]).toString(); return s ? `/odam?${s}` : "/odam"; };
 
 const DBULK: ActSpec[] = [
-  { side: "doyse", a: "sub.grant", label: "Premium berish", kind: "p", title: "Belgilanganlarga DOYSE Premium", danger: XAVF.pul,
+  { side: "doyse", a: "sub.grant", label: "Premium berish", kind: "p", title: "Belgilanganlarga Doyse Premium", danger: XAVF.pul,
     fields: [{ k: "days", label: "Muddat", type: "select", options: KUN }, { k: "note", label: "Izoh", hint: "masalan: musobaqa g'oliblari", opt: true }], after: { premium: "+{days}", izoh: "{note}" } },
   { side: "doyse", a: "stud.nudge", label: "Xabar yuborish", title: "Belgilanganlarga bot orqali xabar", form: { k: "r" }, danger: XAVF.xabar,
     fields: [{ k: "text", label: "Xabar matni", type: "long", hint: "har talabaga kuniga cheklangan" }], after: { matn: "{text}" } },
@@ -63,12 +63,12 @@ export default async function Odam({ searchParams }: { searchParams: Promise<{ q
         <div><h1>Odamlar</h1><p className="sub">Qatorni bossangiz — o&apos;ng tomonda kartasi va amallar. Bir nechtasini belgilab, hammasiga birdan amal qilish mumkin.</p></div>
         <OdamTabs cur="talabalar" />
       </div>
-      <form className="q" action="/odam"><input name="q" defaultValue={raw} placeholder="Ism yoki Telegram ID — DOYSE va A+ da birga qidiriladi" aria-label="Qidiruv" />
+      <form className="q" action="/odam"><input name="q" defaultValue={raw} placeholder="Ism yoki Telegram ID — Doyse va A+ da birga qidiriladi" aria-label="Qidiruv" />
         {side === "aplus" && <input type="hidden" name="s" value="aplus" />}<button className="p" type="submit">Qidirish</button>{raw && <Link className="btn" href={qs({ s: keep.s, gr: sp.gr, f: sp.f })}>Tozalash</Link>}</form>
       {raw && !q.success && <p className="err">Kamida 2 belgi kiriting.</p>}
       {!name && (
         <div className="flt">
-          <nav className="seg" aria-label="Loyiha"><Link href={qs({ gr: sp.gr })} aria-current={side === "doyse" ? "page" : undefined}>DOYSE</Link><Link href={qs({ s: "aplus", f: sp.f })} aria-current={side === "aplus" ? "page" : undefined}>A+</Link></nav>
+          <nav className="seg" aria-label="Loyiha"><Link href={qs({ gr: sp.gr })} aria-current={side === "doyse" ? "page" : undefined}>Doyse</Link><Link href={qs({ s: "aplus", f: sp.f })} aria-current={side === "aplus" ? "page" : undefined}>A+</Link></nav>
           <nav className="tabs" aria-label={side === "doyse" ? "Guruh" : "Filtr"}>
             {side === "doyse" ? groups.map((g) => <Link key={g} href={qs({ gr: g })} aria-current={g === gr ? "page" : undefined} scroll={false}>{grName(g)}</Link>)
               : FILTR.map(([k, t]) => <Link key={k} href={qs({ s: "aplus", f: k === "all" ? undefined : k })} aria-current={k === f ? "page" : undefined} scroll={false}>{t}</Link>)}
@@ -79,8 +79,8 @@ export default async function Odam({ searchParams }: { searchParams: Promise<{ q
         <div style={{ display: "grid", gap: "var(--gap)", minWidth: 0 }}>
           {needD && (
             <section className="card">
-              <div className="hd"><h2>{name ? "DOYSE da topildi" : `${grName(gr)} talabalari`}</h2><span className="chip c-d">{drows.length} ta</span></div>
-              {dr.err ? <p className="warn">DOYSE: {String(dr.err)}</p> : !drows.length ? <p className="empty">{name ? "DOYSE da hech kim topilmadi." : groups.length ? "Bu guruhda talaba yo'q." : "Guruh yo'q."}</p>
+              <div className="hd"><h2>{name ? "Doyse da topildi" : `${grName(gr)} talabalari`}</h2><span className="chip c-d">{drows.length} ta</span></div>
+              {dr.err ? <p className="warn">Doyse: {String(dr.err)}</p> : !drows.length ? <p className="empty">{name ? "Doyse da hech kim topilmadi." : groups.length ? "Bu guruhda talaba yo'q." : "Guruh yo'q."}</p>
                 : <People key={`d${gr}${name}`} cols={DC} rows={drows} cur={sp.n ? `${sp.gr || gr}:${sp.n}` : undefined} bulk={DBULK} nima={name ? `qidiruv: ${name}` : grName(gr)} />}
             </section>
           )}

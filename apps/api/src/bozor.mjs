@@ -29,7 +29,7 @@ const newId = () => rnd(10, 'abcdefghijkmnpqrstuvwxyz23456789');
 const meta = (x, uid, owned) => ({
   id: x.id,
   title: x.title,
-  n: x.off ? 'DOYSE' : x.n,
+  n: x.off ? 'Doyse' : x.n,
   price: x.price,
   sold: x.sold || 0,
   ...(x.off ? { off: 1 } : {}),
@@ -139,7 +139,7 @@ export const PUBLIC_BOZOR = {
     if (!w) return { err: 'auth' };
     const x = (await list(S, 'mk_list')).find(v => v.id === String(b.id));
     if (!x || (x.uid !== w.uid && !(await list(S, 'mkown_' + w.uid)).includes(x.id))) return fail('item');
-    return { ok: 1, title: x.title, n: x.off ? 'DOYSE' : x.n, text: (await S.get('mkt_' + x.id)) || '' };
+    return { ok: 1, title: x.title, n: x.off ? 'Doyse' : x.n, text: (await S.get('mkt_' + x.id)) || '' };
   },
   async 'sh.home'(S, b) {
     const w = await me(S, b);
@@ -223,7 +223,7 @@ export const ADMIN_BOZOR = {
     if (title.length < 5 || text.length < 20 || price < 1) return fail('bad');
     const id = newId();
     await S.set('mkt_' + id, text);
-    await add(S, 'mk_list', { id, uid: '', pk: '', n: 'DOYSE', title, price, off: 1, st: 'ok', ts: now() });
+    await add(S, 'mk_list', { id, uid: '', pk: '', n: 'Doyse', title, price, off: 1, st: 'ok', ts: now() });
     return { ok: 1 };
   },
   async 'sh.queue'(S) {

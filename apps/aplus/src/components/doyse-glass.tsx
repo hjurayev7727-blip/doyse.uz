@@ -1,5 +1,5 @@
 "use client";
-// 15.11 (egasi, iOS 27 — docs/IOS27-TIZIM.md): DOYSE ekotizimi bilan bitta shisha tizimi (packages/ui/glass.js).
+// 15.11 (egasi, iOS 27 — docs/IOS27-TIZIM.md): Doyse ekotizimi bilan bitta shisha tizimi (packages/ui/glass.js).
 // 16.11: glass.js endi DOM ni o'zi skanerlamaydi — shisha faqat .lg-s (sarlavha, tab-bar, oyna) va .lg-b (ikkinchi darajali tugma).
 // Mijoz navigatsiyasida yangi sahifa chizilgach LG.scan() — yangi .lg-s/.lg-b ga linza.
 import { usePathname } from "next/navigation";

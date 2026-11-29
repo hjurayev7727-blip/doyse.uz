@@ -1,4 +1,4 @@
-/* DOYSE v32 «O'yinlar» (docs/QARORLAR-v32.md #10–15, docs/API-v32.md, namuna dizayn/v32/namuna.html 6–8).
+/* Doyse v32 «O'yinlar» (docs/QARORLAR-v32.md #10–15, docs/API-v32.md, namuna dizayn/v32/namuna.html 6–8).
    Ro'yxat: g31.list — ochiq o'yinlar katta rangli kartalar, qolganlari «🔒 Tez kunda · sana» + «🔔 Xabar ber» (qurilmada eslab qolinadi). Faqat Premium.
    ☄️ Atamalar yomg'iri — 11.10: haqiqiy yomg'ir — atamalar yuqoridan tushadi, ta'rif pastda; 3 jon, tezlashadi, seriya ko'paytiruvchisi. Kartalar — talaba fanidan (server).
    🔗 Zanjir — 5 holat × 3 qadam (JH: Jinoyat · Bosqich · Modda; DHN «Tushuncha zanjiri»: Tushuncha · Turi · Manba — r.lb), har javobdan keyin izoh + manba; xato — shu holat zanjiri tugaydi.

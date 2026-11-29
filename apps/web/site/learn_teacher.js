@@ -1,4 +1,4 @@
-/* DOYSE v16 — shtab «📚 O‘quv»: uyga vazifalar (kim bajardi / kim yo‘q), nazorat sanalari, quiz savollari muharriri.
+/* Doyse v16 — shtab «📚 O‘quv»: uyga vazifalar (kim bajardi / kim yo‘q), nazorat sanalari, quiz savollari muharriri.
    shtab.html globallari: $, esc, adm, GROUPS. Server: src/learn.mjs (hw.list, hw.make, nz.get, nz.set, qz.list, qz.check, qz.save, qz.del, qz.reset).
    Kirish nuqtasi: renderLearn(el). */
 const LT = {
