@@ -194,7 +194,7 @@ const chList = cid => (isCh(cid) ? (/_dhn$/.test(cid) ? CH.dhn : cid.length === 
 const chSuf = (b, t) => (isCh(contestId(t)) ? ({ jh: '', dhn: '_dhn' }[b?.fan] ?? null) : null);
 export function contestWin(cid) {
   const d0 = Date.parse(cid.slice(1, 11) + (isCh(cid) ? 'T21:00:00Z' : 'T20:00:00Z')) - 5 * HOUR,
-    m = isCh(cid) ? 30 : 20;
+    m = isCh(cid) ? 75 : 20; // 29.11: chempionat 22:15 gacha uzaytirildi (egasi 4-poll), shaxsiy vaqt 30 daqiqa (ctMin)
   return { open: d0, close: d0 + m * 60e3, grace: d0 + (m + 2) * 60e3 };
 }
 const contestQs = cid => pickSet([], 20, cid);
@@ -1158,7 +1158,7 @@ export async function contestHourly(S, force = null) {
     out.go = n;
   }
   // yakshanba 21:00 — natijalar, sovrinlar
-  if (dow === 0 && h >= (chT ? 22 : 21) && h <= 23) {
+  if (dow === 0 && h >= (chT ? 23 : 21) && h <= 23) {
     out.fin = await contestFinish(S, contestId(t), force);
     for (const A of ARENAS)
       try {
@@ -1324,4 +1324,84 @@ export async function chAnnounce(S, t = now()) {
     out.ann = { chats: chats.length, st: st.length, ap: ap.length };
   }
   return out;
+}
+
+// 29.11 (egasi, 4-poll): «Chempionat boshlandi» — ikkala bot foydalanuvchilariga va kanalga oraliq natijalar (TOP-3 + qatnashchilar) bilan.
+// Deploydan keyingi birinchi so'rovda bir marta (kv belgisi), 22:15 dan keyin yuborilmaydi.
+const CH_T2215 = Date.parse('2026-11-29T17:15:00Z');
+export const CH_GO =
+  '🔥 <b>CHEMPIONAT BOSHLANDI — HOZIROQ QO‘SHILING!</b>\n\nDoyse yakshanba chempionati jonli davom etmoqda:\n\n⚖️ <b>Jinoyat huquqi</b> — 22:15 gacha · 30 savol\n🏛 <b>Davlat va huquq nazariyasi</b> — 22:15 gacha · 30 savol\n🎓 <b>Huquq milliy sertifikati</b> — 23:00 gacha · 45 talik\n\n🥇 Har yo‘nalishda TOP-3 g‘olibga coin. Har kim bir marta ishlaydi.\n\n👇 Yo‘nalishni tanlang — test darhol ochiladi.\n\n📢 @huquq_juraev · 🤖 @doyse_uz_bot';
+async function chTop(S) {
+  const row = async cid => {
+    const { results } = await S.db
+      .prepare('SELECT name, score FROM cres WHERE cid = ? AND done = 1 ORDER BY score DESC, ms ASC LIMIT 3')
+      .bind(cid)
+      .all();
+    const n = (await S.db.prepare('SELECT COUNT(*) n FROM cres WHERE cid = ?').bind(cid).first())?.n || 0;
+    return { top: results.map(r => [r.name, r.score + '/30']), n };
+  };
+  const sertTop = (
+    await S.db
+      .prepare(
+        "SELECT g.name, u.togri FROM sert_urinish u LEFT JOIN tg_user g ON g.tg = u.tg WHERE u.qonun = 'chemp2911' AND u.tugadi IS NOT NULL ORDER BY u.togri DESC, u.tugadi - u.ts ASC LIMIT 3",
+      )
+      .all()
+  ).results.map(r => [r.name || 'Talaba', r.togri + '/45']);
+  const sn = (await S.db.prepare("SELECT COUNT(*) n FROM sert_urinish WHERE qonun = 'chemp2911'").first())?.n || 0;
+  return [
+    ['⚖️ Jinoyat huquqi', await row('c' + CH_DAY)],
+    ['🏛 DHN', await row('c' + CH_DAY + '_dhn')],
+    ['🎓 Milliy sertifikat', { top: sertTop, n: sn }],
+  ];
+}
+export async function chGoAnnounce(S, t = now()) {
+  const env = S.env || {};
+  if (!env.OUTBOX || !env.BOT_TOKEN || t >= CH_T2215 || dayTK(t) !== CH_DAY) return null;
+  if (
+    !(await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('ch_go_2911', String(t)).run()).meta
+      .changes
+  )
+    return null;
+  const md = ['🥇', '🥈', '🥉'],
+    T = await chTop(S),
+    res =
+      '\n\n📊 <b>Oraliq natijalar</b>\n' +
+      T.map(
+        ([k, v]) =>
+          '\n<b>' +
+          k +
+          '</b> — ' +
+          v.n +
+          ' qatnashchi\n' +
+          (v.top.length
+            ? v.top.map((x, i) => md[i] + ' ' + String(x[0]).replace(/[<>&]/g, '') + ' — ' + x[1]).join('\n')
+            : 'natijalar hali yo‘q'),
+      ).join('\n'),
+    photo = (env.MINI_URL || 'https://mini.doyse.uz') + '/img/chemp-go-2911.jpg',
+    ph = (c, cap, ab) => ({
+      m: 'sendPhoto',
+      p: { chat_id: c, photo, caption: cap, parse_mode: 'HTML', reply_markup: CH_KB, ...(ab ? { _ab: 1 } : {}) },
+    });
+  const capK = (CH_GO + res).slice(0, 1024);
+  const st = (
+    await S.db.prepare("SELECT tg FROM tg_user WHERE r = 's' AND st = 'ok' AND blocked = 0").all()
+  ).results.map(r => Number(r.tg));
+  const seen = new Set(st);
+  let ap = [];
+  if (env.APLUS_BOT_TOKEN)
+    try {
+      ap = (
+        await S.db
+          .prepare('SELECT DISTINCT telegram_id t FROM profiles WHERE bot_enabled = 1 AND telegram_id IS NOT NULL')
+          .all()
+      ).results
+        .map(r => Number(r.t))
+        .filter(x => x > 0 && !seen.has(x));
+    } catch (e) {
+      console.error('chGo ap', e?.stack || e);
+    }
+  await enqueue(S, [ph(CH_KANAL, capK)]);
+  const all = [...st.map(c => ph(c, CH_GO)), ...ap.map(c => ph(c, CH_GO, 1))];
+  for (let i = 0; i < all.length; i += 1000) await enqueue(S, all.slice(i, i + 1000));
+  return { st: st.length, ap: ap.length };
 }

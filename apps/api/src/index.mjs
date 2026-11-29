@@ -57,7 +57,7 @@ import { Q, loadGroups, GROUPS, isMission } from './game.mjs';
 import { ADMIN_RESULTS, closeStale, semXpRebuild } from './results.mjs';
 import { growHourly, ADMIN_GROW } from './grow.mjs';
 import { engageHourly } from './engage.mjs';
-import { PUBLIC_HUB, contestHourly, chAnnounce } from './center.mjs';
+import { PUBLIC_HUB, contestHourly, chAnnounce, chGoAnnounce } from './center.mjs';
 import { ADMIN_LEADS } from './leads.mjs';
 import { PUBLIC_NAMES, ADMIN_NAMES } from './names.mjs';
 import { ADMIN_ROSTER, rosterApply, runV2 } from './roster.mjs';
@@ -398,6 +398,7 @@ const app = {
     if (!globalThis.__ch2911) {
       globalThis.__ch2911 = 1;
       ctx.waitUntil(chAnnounce(S).catch(e => console.error('chAnn', e?.stack || e)));
+      ctx.waitUntil(chGoAnnounce(S).catch(e => console.error('chGo', e?.stack || e)));
     }
     if (req.method === 'OPTIONS') return reply(req, null, 204);
     const u = new URL(req.url);
