@@ -311,11 +311,13 @@ let RF='all',RQ_='';
 const inF=x=>(RF==='all'||(RF==='dm'?x.room.startsWith('f:'):!x.room.startsWith('f:')&&x.room!==''))&&(!RQ_||String(x.title).toLowerCase().includes(RQ_));
 function roomsHtml(){if(!RM)return '<div class="skel" aria-hidden="true"></div>';
  const L=RM.filter(inF);
- return '<div class="k-chf">'+[['all','Hammasi'],['team','Jamoalar'],['dm','Shaxsiy']].map(x=>'<button type="button" data-a="y9flt" data-f="'+x[0]+'" aria-pressed="'+(RF===x[0])+'">'+x[1]+'</button>').join('')+'</div>'+(!L.length?'<div class="cd"><span class="sm">Bu bo‘limda suhbat yo‘q.</span></div>':'')+'<div class="n-grp n-chats">'+L.map(x=>{const g=x.room==='g',f=x.room.startsWith('f:');
+ return (!L.length?'<div class="cd"><span class="sm">Bu bo‘limda suhbat yo‘q.</span></div>':'')+'<div class="n-grp n-chats">'+L.map(x=>{const g=x.room==='g',f=x.room.startsWith('f:');
   return '<button type="button" class="n-cell" data-a="y9chat" data-room="'+E(x.room)+'" data-t="'+E(x.title)+'"><span class="cav '+(f?'r':g?'k':'y')+'">'+(x.room?ini1(x.title):'d')+'</span><span class="tx"><b>'+E(x.title)+'</b><small>'+(x.last?E(x.last.n)+': '+E(x.last.t):'Hali xabar yo‘q')+'</small></span><span class="chmeta"><small>'+(x.last?hm(x.last.ts):'')+'</small>'+(x.unread?'<em>'+(x.unread>99?'99+':x.unread)+'</em>':'')+'</span></button>'}).join('')+'</div>'}
 W.m6yRoomsLoad=async force=>{if(!force&&Date.now()-rmT<20e3)return;rmT=Date.now();const r=await call('y9.rooms',{seen:seen()},12000);if(!r||!r.ok)return;RM=r.rooms;const R=K.R&&K.R(),h=R&&R.querySelector('.k-rooms');if(h)h.innerHTML=roomsHtml();badge()};
 const roomsPaint=()=>{const R=K.R&&K.R(),h=R&&R.querySelector('.k-rooms');if(h)h.innerHTML=roomsHtml()};
-A.y9flt=e=>{RF=e.dataset.f;roomsPaint()};
+// namuna: segment Chat tepasida (maskot gapidan keyin)
+W.m6yChatSeg=()=>'<div class="k-chf k-mtabs">'+[['all','Hammasi'],['team','Jamoalar'],['dm','Shaxsiy']].map(x=>'<button type="button" data-a="y9flt" data-f="'+x[0]+'" aria-pressed="'+(RF===x[0])+'" aria-selected="'+(RF===x[0])+'">'+x[1]+'</button>').join('')+'</div>';
+A.y9flt=e=>{RF=e.dataset.f;K.R().querySelectorAll('.k-chf [data-f]').forEach(b=>{const on=b.dataset.f===RF;b.setAttribute('aria-pressed',on);b.setAttribute('aria-selected',on)});roomsPaint()};
 W.m6yRooms=()=>{W.m6yRoomsLoad();setTimeout(()=>{const q=K.R().querySelector('#k-chq');if(q&&!q.dataset.on){q.dataset.on=1;q.addEventListener('input',()=>{RQ_=q.value.trim().toLowerCase();roomsPaint()})}},0);
  return '<input class="in" id="k-chq" type="search" placeholder="Qidirish" aria-label="Suhbat qidirish" value="'+E(RQ_)+'"><div class="k-rooms">'+roomsHtml()+'</div>'};
 // namuna: yaqin 24 soatdagi ustoz efiri tepada
