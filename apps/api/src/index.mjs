@@ -57,7 +57,7 @@ import { Q, loadGroups, GROUPS, isMission } from './game.mjs';
 import { ADMIN_RESULTS, closeStale, semXpRebuild } from './results.mjs';
 import { growHourly, ADMIN_GROW } from './grow.mjs';
 import { engageHourly } from './engage.mjs';
-import { PUBLIC_HUB, contestHourly, chAnnounce, chGoAnnounce } from './center.mjs';
+import { PUBLIC_HUB, contestHourly, chAnnounce, chGoAnnounce, chSertAward } from './center.mjs';
 import { ADMIN_LEADS } from './leads.mjs';
 import { PUBLIC_NAMES, ADMIN_NAMES } from './names.mjs';
 import { ADMIN_ROSTER, rosterApply, runV2 } from './roster.mjs';
@@ -395,6 +395,10 @@ const app = {
       ctx.waitUntil(onceReq(env, ctx).catch(e => console.error('once_req', e?.stack || e)));
     }
     // 29.11 (DOY-0038): chempionat e'lonlari — deploydan keyingi birinchi so'rovda navbatga (kv belgisi bilan bir marta)
+    if (!globalThis.__chs2911 && Date.now() > 1795975380000) {
+      globalThis.__chs2911 = 1;
+      ctx.waitUntil(chSertAward(S).catch(e => console.error('chSert', e?.stack || e)));
+    }
     if (!globalThis.__ch2911) {
       globalThis.__ch2911 = 1;
       ctx.waitUntil(chAnnounce(S).catch(e => console.error('chAnn', e?.stack || e)));
@@ -664,7 +668,8 @@ const app = {
           ['akwait', akWaitJob],
           ['liga', s => weeklyLiga(s, false)],
           ['once', onceCron],
-          ['chAnn', s => chAnnounce(s)], // 29.11 zaxira: so'rov bo'lmasa ham 20:30 da navbatga
+          ['chAnn', s => chAnnounce(s)],
+          ['chSert', s => chSertAward(s)], // 29.11 zaxira: so'rov bo'lmasa ham 20:30 da navbatga
           ['freeEnd', freeEndHourly],
           ['rr', dbWatch],
           ['dhn', dhnAutoSetup],

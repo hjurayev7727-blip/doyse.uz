@@ -1405,3 +1405,45 @@ export async function chGoAnnounce(S, t = now()) {
   for (let i = 0; i < all.length; i += 1000) await enqueue(S, all.slice(i, i + 1000));
   return { st: st.length, ap: ap.length };
 }
+
+// 29.11 (egasi): sertifikat chempionati TOP-3 ga coin (100/90/80, contestCoins — bir marta), 23:03 dan keyin birinchi so'rovda yoki 23:30 cron
+export async function chSertAward(S, t = now()) {
+  if (t < Date.parse('2026-11-29T18:03:00Z') || dayTK(t) !== CH_DAY) return null;
+  if (
+    !(await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('ch_sert_pz', String(t)).run()).meta
+      .changes
+  )
+    return null;
+  const { results } = await S.db
+    .prepare(
+      "SELECT u.tg, g.pk, g.lang, g.name, u.togri FROM sert_urinish u JOIN tg_user g ON g.tg = u.tg WHERE u.qonun = 'chemp2911' AND u.tugadi IS NOT NULL AND u.tugadi <= ? AND g.pk IS NOT NULL ORDER BY u.togri DESC, u.tugadi - u.ts ASC LIMIT 3",
+    )
+    .bind(Date.parse('2026-11-29T18:02:00Z'))
+    .all();
+  const out = [];
+  for (let i = 0; i < results.length; i++) {
+    const r = results[i];
+    let n = 0;
+    try {
+      n = await contestCoins(S, r.pk, i + 1, 'c' + CH_DAY + '_sert');
+    } catch (e) {
+      console.error('chSert', e?.stack || e);
+    }
+    out.push([r.name, r.togri, n]);
+    if (n && r.tg)
+      enqueue(S, [
+        msgOf(
+          r.tg,
+          '🏆 <b>Tabriklaymiz!</b> Huquq milliy sertifikati chempionatida <b>' +
+            (i + 1) +
+            '-o‘rin</b> (' +
+            r.togri +
+            '/45). Hisobingizga <b>' +
+            n +
+            ' coin</b> qo‘shildi.',
+        ),
+      ]);
+  }
+  console.log('chSertAward', JSON.stringify(out));
+  return out;
+}
