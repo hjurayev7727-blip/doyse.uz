@@ -193,7 +193,7 @@ function themeSet(){const m=LSG('theme')||'auto',t=tgw(),dk=m==='dark'||(m==='au
  D.documentElement.classList.toggle('m6dk',!!dk);try{typeof miniTheme==='function'&&miniTheme()}catch(e){}}
 // v15 Telegram, 28.11 (DOY-0035): to'liq ekran va surib yopmaslik FAQAT test, jonli xona va storyda (Bot API 7.7 / 8.0)
 let fullOn=false;
-function tgFull(){const t=tgw();if(!t||t.web||!t.isVersionAtLeast)return;const on=!!R.querySelector('#k-quiz,.sv,.xn,.sxtm');if(on===fullOn)return;fullOn=on;
+function tgFull(){const t=tgw();if(!t||t.web||!t.isVersionAtLeast)return;const on=!!R.querySelector('#k-quiz,.sv,.xn,.sxtm,#k-cg');if(on===fullOn)return;fullOn=on;
  try{t.isVersionAtLeast('7.7')&&t[on?'disableVerticalSwipes':'enableVerticalSwipes']()}catch(e){}
  try{t.isVersionAtLeast('8.0')&&/android|ios/.test(String(t.platform))&&t[on?'requestFullscreen':'exitFullscreen']()}catch(e){}}
 function toast(t){R.querySelectorAll('.toast').forEach(x=>x.remove());const d=D.createElement('div');d.className='toast';d.setAttribute('role','status');d.textContent=t;R.append(d);setTimeout(()=>d.remove(),2600)}
@@ -210,7 +210,7 @@ function over(title,h,id){mainBtn(null);if(!R.querySelector('.ov'))ovF=D.activeE
 function closeOver(id,keep){mainBtn(null);R.querySelectorAll(id?'#k-'+id:'.ov').forEach(x=>x.remove());backBtn();if(!keep&&!R.querySelector('.ov'))ovBack()}
 function ovBack(){try{ovF&&ovF.isConnected&&ovF.focus({preventScroll:true})}catch(e){}ovF=null}
 function backBtn(){const t=tgw();if(!t||!t.BackButton)return;try{R.querySelector('.ov,.dim,.sv,#k-xn')?t.BackButton.show():t.BackButton.hide()}catch(e){}}
-function back(){if(R.querySelector('.sv'))return A.sclose();if(R.querySelector(':scope>.dim'))return closeSheet();if(R.querySelector('#k-xn'))return W.m6RoomBack();if(R.querySelector('#k-quiz'))return A.qexit();const o=[...R.querySelectorAll('.ov')].pop();if(o){o.remove();backBtn();render(1);if(!R.querySelector('.ov'))ovBack()}}
+function back(){if(R.querySelector('#k-cg'))return;if(R.querySelector('.sv'))return A.sclose();if(R.querySelector(':scope>.dim'))return closeSheet();if(R.querySelector('#k-xn'))return W.m6RoomBack();if(R.querySelector('#k-quiz'))return A.qexit();const o=[...R.querySelectorAll('.ov')].pop();if(o){o.remove();backBtn();render(1);if(!R.querySelector('.ov'))ovBack()}}
 const shh=(n,cls,t,s)=>'<div class="shh">'+(n?'<span class="ic '+cls+'" aria-hidden="true">'+(I[n]?ic(n):n)+'</span>':'')+'<div class="tx"><h3>'+t+'</h3>'+(s?'<span class="sm">'+s+'</span>':'')+'</div><button type="button" class="k-x" data-a="close" aria-label="Yopish">×</button></div>';
 
 /* ---------- Bosh ---------- */
@@ -460,7 +460,7 @@ async function result(){clearInterval(tmrI);if(!Z)return;const o=Z.o,tot=o.sec&&
   '<details class="nt-d"><summary>Tafsilot</summary><div class="qstrip">'+RQ.qs.map((_,k)=>'<button type="button" class="'+(RQ.res[k]===true?'k1':RQ.res[k]===false?'k0':'kn')+'" data-a="rq" data-k="'+k+'" aria-label="'+(k+1)+'-savol: '+(RQ.res[k]===true?'to‘g‘ri':RQ.res[k]===false?'xato':'javobsiz')+'">'+(k+1)+'</button>').join('')+'</div>'+
   btn('rstory',ic('share')+' Storyga joylash','wh')+btn('rchat','Chatga ulashish','wh',' data-t="'+E(title)+'" data-ok="'+ok+'" data-n="'+tot+'"')+btn('share','Do‘stga yuborish','wh')+
   (nextT?btn('again','Yana shu mavzu','wh'):'')+(next[0]!=='home'?btn('home','Bosh sahifa','wh'):'')+(W.m6yPrize?W.m6yPrize():'')+'</details></div>','res');render(1);
- if(o.kind==='dt')setTimeout(askAfterDaily,1200);
+ if(o.kind==='dt'){LSS('dt1',1);setTimeout(askAfterDaily,1200);setTimeout(chnGate,1600)}
  if(o.sample)setTimeout(()=>{if(R.querySelector('#k-res'))paySheet('Namuna tugadi: '+ok+' / '+tot+'. To‘liq test — 20, 30 yoki 50 savol, daraja va bo‘limlar bo‘yicha tahlil bilan.')},900)}
 
 /* ---------- boshlovchilar ---------- */
@@ -752,9 +752,33 @@ async function payCheck(){if(SX.pw){SX.pw=0;sxRe()}if(!payWatch||Date.now()-payW
 /* birinchi kunlik vazifa tugagach (16.11 qarori 2c, F1): bot yozish ruxsati — sababi bilan, natijasi tekshiriladi; ustoz kanali */
 const CHN='https://t.me/huquq_juraev';
 function askAfterDaily(){const t=tgw();if(KOM()||LSG('ask1')||!t||t.web||!R.querySelector('#k-res'))return;
- const wa=!LSG('wa')&&t.requestWriteAccess&&t.isVersionAtLeast&&t.isVersionAtLeast('6.9'),ch=!(typeof ld==='function'&&ld('chnSub',0));if(!wa&&!ch)return;LSS('ask1',1);
+ const wa=!LSG('wa')&&t.requestWriteAccess&&t.isVersionAtLeast&&t.isVersionAtLeast('6.9'),ch=false;if(!wa)return;LSS('ask1',1);   // 29.11: kanal — majburiy darvozada (chnGate)
  sheet(shh('bell','y','Bir qadam qoldi','birinchi vazifa bajarildi')+(wa?'<p style="font-weight:600">Seriya eslatmasi uchun bot sizga yozishi kerak: vazifa bajarilmagan kuni bitta eslatma keladi.</p><button type="button" class="btn yl" data-a="wa">Botga ruxsat berish</button>':'')+
   (ch?'<p style="font-weight:600">Ustoz kanalida yangiliklar va kunlik savollar chiqadi.</p><button type="button" class="btn '+(wa?'wh':'yl')+'" data-a="chn">Kanalga a’zo bo‘lish</button>':'')+'<button type="button" class="btn dkb sm2" data-a="close">Keyinroq</button>')}
+
+/* 29.11 (DOY-0039, egasi): @huquq_juraev ga majburiy a'zolik — Telegram'dagi bepul talabaga, birinchi faollikdan keyin.
+   Yopilmaydi: Orqaga/Esc ishlamaydi, surib yopish o'chiq. Tasdiq 1 soat eslab qolinadi; bonusni olib chiqib ketganga — coinsiz matn. */
+const CG_TTL=36e5;
+function cgNeed(){const t=tgw();return !!(t&&!t.web&&t.initData&&!KOM()&&S.T&&!pro()&&(LSG('dt1')||+((S.H||{}).xp)>0)&&Date.now()-(+LSG('chnOk')||0)>CG_TTL)}
+async function chnGate(){if(!cgNeed()||R.querySelector('#k-cg')||chnGate.b)return;chnGate.b=1;
+ try{const r=await call('chn.sub',{});if(!r||!r.ok)return;   // tarmoq xatosi — to'smaymiz
+  if(r.sub){LSS('chnOk',Date.now());if(r.bonus)toast('+'+r.bonus+' kun Premium — kanal a’zoligi uchun');return}
+  cgShow(r.left)}finally{chnGate.b=0}}
+function cgShow(left){const d=D.createElement('div');d.id='k-cg';d.className='cg';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-label','Kanalga a’zo bo‘lish');
+ d.innerHTML='<div class="cg-p"><img class="cg-i" src="img/i-megafon.webp" alt=""><h2>'+(left?'Kanaldan chiqib ketdingizmi?':'Kanalga qo‘shiling')+'</h2><p>'+
+  (left?'Biz har bir a’zomizni ko‘rib turamiz — bizni tark etmang. Arzimas bir bosish bilan kanalimiz rivojiga hissa qo‘shing.':'Yangi testlar va sovrinlar birinchi kanalda e’lon qilinadi')+'</p>'+
+  '<div class="cg-c"><span class="cg-a" aria-hidden="true">SJ</span><span class="cg-n"><b>Sulton Juraev | Huquq · AI</b><small>@huquq_juraev</small></span>'+(left?'':'<span class="cg-g"><img src="img/coin-3d.webp" alt="">+50</span>')+'</div>'+
+  '<button type="button" class="btn yl" data-a="cggo">'+(left?'Kanalga qaytish':'Kanalga o‘tish')+'</button><button type="button" class="btn wh" data-a="cgchk">A’zo bo‘ldim</button></div>';
+ R.append(d);tgFull();try{d.querySelector('button').focus({preventScroll:true})}catch(e){}}
+async function cgCheck(b){if(!b||b.dataset.busy)return;b.dataset.busy=1;const t0=b.textContent;b.textContent='Tekshirilmoqda…';
+ const r=await call('chn.sub',{});delete b.dataset.busy;if(b.isConnected)b.textContent=t0;
+ if(r&&r.ok&&r.sub){LSS('chnOk',Date.now());return cgDone(r.bonus)}
+ toast(r&&r.ok?'Hali a’zo emassiz — kanalda «Qo‘shilish» ni bosing':'Tarmoq xatosi — qayta urinib ko‘ring')}
+function cgEnd(){const d=R.querySelector('#k-cg');if(d)d.remove();tgFull();render(1)}
+function cgDone(bonus){const p=R.querySelector('#k-cg .cg-p');if(!p)return;if(!bonus){cgEnd();return toast('Rahmat — kanalga qaytdingiz')}
+ p.innerHTML='<img class="cg-i cg-m" src="img/mk-golib.webp" alt=""><h2>Rahmat, a’zo bo‘ldingiz!</h2><p>Premium hozir ochildi, coin 7-kuni tushadi</p>'+
+  '<div class="cg-r"><span>+'+(+bonus)+' kun Premium</span><span><img src="img/coin-3d.webp" alt="">+50 · 7-kuni</span></div><button type="button" class="btn yl" data-a="cgend">Davom etish</button>';
+ try{p.querySelector('button').focus({preventScroll:true})}catch(e){}refresh()}
 
 /* ---------- boshqalar ---------- */
 function fanSheet(q){q=q||'';const ql=q.toLowerCase(),F=S.fans||[];
@@ -1232,6 +1256,8 @@ const A={
  lite:()=>{liteSet(!S.lite);toast(S.lite?'Oddiy rejim yoqildi — tezroq ishlaydi':'Oddiy rejim o‘chirildi')},
  notif:()=>notifOpen(),ntall:()=>{LSS('ntr',new Date().toDateString());hdr();notifOpen()},
  wa:e=>{const t=tgw();try{t.requestWriteAccess(ok=>{LSS('wa',ok?1:2);e.remove();toast(ok?'Rahmat — eslatmalar botda keladi':'Ruxsat berilmadi — seriya eslatmasi kelmaydi')})}catch(x){toast('Telegram bu so‘rovni qo‘llamaydi — ilovani yangilang')}},
+ cggo:()=>{openL(CHN);const on=()=>{if(D.hidden)return;D.removeEventListener('visibilitychange',on);cgCheck(R.querySelector('[data-a="cgchk"]'))};D.addEventListener('visibilitychange',on)},
+ cgchk:e=>cgCheck(e),cgend:()=>cgEnd(),
  chn:e=>{openL(CHN);e.textContent='Tekshirilmoqda…';const on=async()=>{if(D.hidden)return;D.removeEventListener('visibilitychange',on);const r=await call('chn.sub',{});if(r&&r.ok&&r.sub){try{sv('chnSub',1)}catch(x){}e.remove();toast('Rahmat — kanalga a’zo bo‘ldingiz'+(r.bonus?' · +'+r.bonus+' kun Premium':''))}else{e.textContent='Kanalga a’zo bo‘lish';toast('Hali a’zo emassiz — kanalda «Join» ni bosing')}};D.addEventListener('visibilitychange',on)},
  more:e=>busy(e,async()=>{const r=await call('m6.more',{k:e.dataset.k,m:e.dataset.m});if(r&&r.ok){coinSet(Math.max(0,coins()-r.spent));closeSheet();const f=MOREF;MOREF=null;if(f)f();else toast('Ochildi — davom eting')}else if(ER(r)==='coins'){closeSheet();A.coinplus()}else toast(errT(r))}),
  pay:()=>paySheet(''),paygo:e=>busy(e,()=>payGo(e.dataset.k)),psel:e=>{PSEL=e.dataset.k;payDraw(1)},
@@ -1319,7 +1345,7 @@ async function refresh(){delete NE.home;delete NE.tl;
  if(S.mounted)render(1);
  const [T,nz,tl]=await rest;if(T&&T.ok)S.T=T;if(nz&&nz.ok)S.nz=nz;else if(!S.nz)S.nz={topics:[]};
  if(tl&&tl.ok){S.tl=tl.list||[];S.tlOld=0}else if(tl&&!S.tl){if(ER(tl)==='net')NE.tl=1;else S.tl=[]}
- cacheSave();if(S.mounted)render(1)}
+ cacheSave();if(S.mounted){render(1);chnGate()}}
 const LZ={},NE={};   // NE[k] — bo‘lim tarmoq xatosi bilan yuklanmadi («Qayta urinish» ko‘rsatiladi, bo‘sh holat emas)
 const bad=r=>!r||ER(r)==='net';
 function lazy(){const once=(k,f)=>{if(LZ[k])return;LZ[k]=1;f().then(e=>{if(e)NE[k]=1;else delete NE[k];if(S.mounted)render(1)},()=>{})};
