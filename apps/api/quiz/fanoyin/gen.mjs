@@ -76,7 +76,7 @@ const PN = { games: 'A) games', oyin: 'B) oyin', quiz: 'C) quiz', syujet: 'D) sy
 const VER = P => O(['ok', 'why', 'set'], { ok: { type: 'boolean' }, why: S(), set: PART[P] });
 
 const RULES =
-  f => `QOIDALAR (o‘qituvchi qarori, 19.10.2026): DOYSE platformasining «${FAN[f].n}» fani uchun Jinoyat huquqidagi o‘yinlar bilan AYNAN BIR XIL uslub va formatda yangi kontent. Hajm — JH ning yarmi. Faqat shu mavzudan.
+  f => `QOIDALAR (o‘qituvchi qarori, 19.10.2026): Doyse platformasining «${FAN[f].n}» fani uchun Jinoyat huquqidagi o‘yinlar bilan AYNAN BIR XIL uslub va formatda yangi kontent. Hajm — JH ning yarmi. Faqat shu mavzudan.
 A) games — 🗂🔗⚔ o‘yinlar:
 - games.tasnif: aniq 1 to‘plam × 6 karta. title — tasniflash sharti; cats — 3–4 toifa; cards.t — 1–2 gaplik vaziyat («A. …»), ≤ 160 belgi, toifa nomi yoki modda raqami kartada yozilmaydi; c — toifa indeksi; e ≤ 190 belgi izoh; har toifaga kamida 1 karta.
 - games.juft: aniq 2 to‘plam × 4 juft. chap ≤ 70, o‘ng ≤ 70 belgi; har chap faqat bitta o‘ngga mos; o‘ngdagilar bir turdan (moddalar, atamalar, sanalar, organlar); e — to‘plam bo‘yicha qisqa izoh.

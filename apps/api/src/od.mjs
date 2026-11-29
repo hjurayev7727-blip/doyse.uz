@@ -42,7 +42,7 @@ export const PUBLIC_OD = {
     const o = (await S.get(k)) || { s: 0 };
     return { ok: 1, s: o.s || 0, q: o.q || [], st: await S.get('ods_' + k.slice(3)) };
   },
-  // Blits natijasi (DOYSE seminari bilan bog'langan dars): har jamoa (akademik guruh) — a'zolar soni va 1-o'rindagi bosqichda to'g'ri javoblar
+  // Blits natijasi (Doyse seminari bilan bog'langan dars): har jamoa (akademik guruh) — a'zolar soni va 1-o'rindagi bosqichda to'g'ri javoblar
   async 'od.bl'(S, b) {
     const k = key(b.k);
     if (!k) return { err: 'k' };

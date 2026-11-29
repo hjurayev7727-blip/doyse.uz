@@ -1,4 +1,4 @@
-/* DOYSE v6 «X — Seminar markazi» — talaba ekranlari (dizayn/v6f/toplam.html, X-toplam.png). Oxirgi skript: mavjud funksiyalar ustiga yoziladi,
+/* Doyse v6 «X — Seminar markazi» — talaba ekranlari (dizayn/v6f/toplam.html, X-toplam.png). Oxirgi skript: mavjud funksiyalar ustiga yoziladi,
    API chaqiruvlari va ma'lumot oqimi o'zgarmaydi. Bosh: jonli seminar + haftalik musobaqa, fanlar dastasi, guvohnoma. Tayyorlov: dasta → missiyalar (5 bosqich belgisi).
    Profil: guvohnoma, 9 unvon, 11 nishon. Mashq javobi — Doysecha bilan pastki varaq. Kerakli yadro: x.js (IC, XL, XD, xToast, xSheet, xConfirm). */
 (() => {
@@ -641,7 +641,7 @@
         .trim()
         .split(/\s+/);
     const id =
-      '<div class="xidc"><div class="xidt"><span>DOYSE · GUVOHNOMA</span><span>№ ' +
+      '<div class="xidc"><div class="xidt"><span>Doyse · GUVOHNOMA</span><span>№ ' +
       gvNo() +
       '</span></div><div class="bd"><div class="xph">' +
       XD('salom', 92, (XFI[fanId()] || XF[0])[3], 1) +
@@ -768,7 +768,7 @@
     o._t = setTimeout(() => o.classList.remove('on'), 4500);
   };
 
-  /* ---------- DOYSE markaz tabi: X sarlavha ---------- */
+  /* ---------- Doyse markaz tabi: X sarlavha ---------- */
   const _doy = window.v3Doy;
   window.v3Doy = function () {
     _doy.apply(this, arguments);

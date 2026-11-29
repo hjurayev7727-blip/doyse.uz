@@ -81,7 +81,7 @@ describe("earnCoins", async () => {
     expect(rpc).toHaveBeenCalledWith("coin_quota", { p_user: "u", p_n: 7, p_max: COIN_DAY_MAX });
   });
 
-  it("DOYSE profili yo'q (nopk) — 0 va kvota qaytariladi; chegara tugagan — so'ralmaydi ham", async () => {
+  it("Doyse profili yo'q (nopk) — 0 va kvota qaytariladi; chegara tugagan — so'ralmaydi ham", async () => {
     bridge({ err: "nopk" });
     rpc.mockResolvedValueOnce({ data: 5, error: null });
     expect(await earnCoins("u", 99, 5, "att_2")).toBe(0);

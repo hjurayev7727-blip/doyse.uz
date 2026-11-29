@@ -1,4 +1,4 @@
-// A+ → DOYSE hamyon ko'prigi (src/apbridge.mjs): sir, profilsiz akkaunt, bir martalik berish, atomar yechish, do'kon.
+// A+ → Doyse hamyon ko'prigi (src/apbridge.mjs): sir, profilsiz akkaunt, bir martalik berish, atomar yechish, do'kon.
 // Haqiqiy SQL (node:sqlite, schema.sql) + asl Store: node --import ./test/_cfstub.mjs test/apbridge.unit.mjs
 import { DatabaseSync } from 'node:sqlite';
 import { readFileSync } from 'node:fs';
@@ -59,9 +59,9 @@ const ok = (c, m) => (c ? pass++ : bad.push(m));
 ok((await PUBLIC_AP['ap.w'](S(), { sec: 'x'.repeat(SEC.length), tg: 777 })).err === 'auth', 'noto‘g‘ri sir — auth');
 ok((await PUBLIC_AP['ap.w'](S(), { tg: 777 })).err === 'auth', 'sirsiz — auth');
 {
-  // 26.11: DOYSE profili yo'q — hamyon Telegram akkauntga (w3t_999) ochiladi; keyin DOYSE profili shu hamyonga qo'shiladi
+  // 26.11: Doyse profili yo'q — hamyon Telegram akkauntga (w3t_999) ochiladi; keyin Doyse profili shu hamyonga qo'shiladi
   const w0 = await call('ap.w', { tg: 999 });
-  ok(w0.ok === 1 && typeof w0.coin === 'number', 'DOYSE profili yo‘q — hamyon baribir ochiladi');
+  ok(w0.ok === 1 && typeof w0.coin === 'number', 'Doyse profili yo‘q — hamyon baribir ochiladi');
   const g = await call('ap.give', { tg: 999, n: 5, key: 'att_nopk1' });
   ok(g.ok === 1 && g.coin === w0.coin + 5, 'profilsiz talabaga tanga yoziladi');
   ok((await call('ap.w', { tg: 0 })).err === 'nopk', 'noto‘g‘ri tg — nopk');
@@ -74,7 +74,7 @@ ok((await PUBLIC_AP['ap.w'](S(), { tg: 777 })).err === 'auth', 'sirsiz — auth'
     Date.now(),
   );
   const w1 = await call('ap.w', { tg: 999 });
-  ok(w1.ok === 1 && w1.coin === g.coin, 'keyin DOYSE profili ochilsa — tangalar o‘sha hamyonda qoladi');
+  ok(w1.ok === 1 && w1.coin === g.coin, 'keyin Doyse profili ochilsa — tangalar o‘sha hamyonda qoladi');
 }
 const w0 = await call('ap.w', { tg: 777 });
 ok(

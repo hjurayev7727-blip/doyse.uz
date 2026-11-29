@@ -12,7 +12,7 @@ type Props = Record<string, unknown>;
 const PUBLIC_KEY = "phc_v4uPGDoQPrmjmVqFLNzBSGAwfqxQ2egtS3R7kgFT7YxQ";
 const phKey = () => process.env.POSTHOG_KEY?.trim() || (process.env.NODE_ENV === "production" ? PUBLIC_KEY : "");
 
-/** Telegram ID → 16 belgili HMAC (DOYSE bilan bir xil tuz — bitta talabani ikki loyihada solishtirish uchun) */
+/** Telegram ID → 16 belgili HMAC (Doyse bilan bir xil tuz — bitta talabani ikki loyihada solishtirish uchun) */
 export function tgHash(telegramId: number | string | null | undefined): string | undefined {
   const salt = process.env.ANALYTICS_SALT;
   if (!salt || telegramId == null) return undefined;

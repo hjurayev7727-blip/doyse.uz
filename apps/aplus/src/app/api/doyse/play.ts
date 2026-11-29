@@ -14,7 +14,7 @@ import { toOriginal } from "@/lib/shuffle";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 
 /**
- * doyse.uz «Abituriyent» (DOYSE 16-poll, 7–8): Mini App'ning mashq, takrorlash, musobaqa, reyting/liga, natijalar va Premium
+ * doyse.uz «Abituriyent» (Doyse 16-poll, 7–8): Mini App'ning mashq, takrorlash, musobaqa, reyting/liga, natijalar va Premium
  * bo'limlari server-server ko'rinishida. Mantiq — A+ ning o'z RPC lari; auth.uid() ga bog'liqlari doyse_* o'ramalari orqali (migratsiya 105).
  */
 type Body = Record<string, unknown>;
@@ -119,7 +119,7 @@ export async function playAction(a: AplusAction, b: Body, uid: string, premium: 
       ]);
       return { ok: 1, premium, until: until.data?.ends_at ?? null, plans: plans.data ?? [] };
     }
-    // ---- DOYSE 8-poll (11.11): Mini App'da bor, saytda yo'q edi ----
+    // ---- Doyse 8-poll (11.11): Mini App'da bor, saytda yo'q edi ----
     case "diag.start": return started(await admin.rpc("start_diagnostic", { p_user: uid }));
     case "mock.random": return startMock(uid, premium);
     case "contest.seen": {   // savol birinchi ko'rilgan vaqt — contest.save dagi 2 daqiqa qulfi shundan hisoblanadi

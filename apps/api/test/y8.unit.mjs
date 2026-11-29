@@ -480,7 +480,7 @@ ok(h10.quests[2].have === 1 && passLevel(29) === 0 && passLevel(10000) === 30, '
 ok((await c10('y10.claim', { stok: U.stok, id: 'prem' })).err === 'pro', 'yo‘l: premium qatori bepulga yopiq');
 // Sertifikat Pass: kassa ulanmagan sinovda buyurtma yaratilmaydi; mavsumsiz — 'season'
 ok(['method', 'season'].includes((await c10('y10.buy', { stok: U.stok })).err), 'pass: kassasiz sotilmaydi');
-// 29.11: kassa bitta — DOYSE buyurtma kodi boshqa mahsulot prefiksiga (A+, Ilmiy agent) tushsa, Payme so'rovi o'shalarga ketadi
+// 29.11: kassa bitta — Doyse buyurtma kodi boshqa mahsulot prefiksiga (A+, Ilmiy agent) tushsa, Payme so'rovi o'shalarga ketadi
 {
   const prefixes = PAY_TARGETS.map(t => t.prefix);
   for (const f of ['y10', 'y9', 'premium', 'akkurs', 'mini6', 'ustpul']) {

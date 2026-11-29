@@ -1,7 +1,7 @@
-// DOYSE v22 (09.10, docs/QARORLAR-v22-rollar.md) testlari: node test/v22.test.mjs
+// Doyse v22 (09.10, docs/QARORLAR-v22-rollar.md) testlari: node test/v22.test.mjs
 // Oldindan: sh test/reset.sh; wrangler dev --local --test-scheduled --port 8787 (.dev.vars: TG_API=http://127.0.0.1:9911).
 // Tekshiriladi: pn.today (admin / ustoz — o'z guruhi), «Talaba ko'zi» (natija yozilmaydi, Bepul/Premium), chek rasmi (pay.photo),
-// panelda rad etish → talabaga xabar, ustoz: o'z guruhiga xabar va Premium ro'yxati, bot: «📲 Panel» va «DOYSE» tugmasi.
+// panelda rad etish → talabaga xabar, ustoz: o'z guruhiga xabar va Premium ro'yxati, bot: «📲 Panel» va «Doyse» tugmasi.
 import http from 'node:http';
 import { createHmac } from 'node:crypto';
 import { execSync } from 'node:child_process';
@@ -221,7 +221,7 @@ ok(
 sql(
   `INSERT INTO tg_user (tg, r, lang, st, ts, seen, blocked, opt) VALUES (${ID0 + 9}, 'w', 'uz', 'ok', 1, 1, 0, '{"tid":"${TID}"}')`,
 );
-const B = { aud: 'gr', gr: '104', text: 'Ertaga seminar!\n\n2-qator', btn: '📲 DOYSE ni ochish' };
+const B = { aud: 'gr', gr: '104', text: 'Ertaga seminar!\n\n2-qator', btn: '📲 Doyse ni ochish' };
 r = await W({ a: 'bc.test', ...B, gr: '105' });
 ok(r.err === 'role', 'ustoz: boshqa guruhga xabar — yo‘q', r);
 r = await W({ a: 'bc.send', aud: 'all', text: 'x' });
@@ -261,14 +261,14 @@ ok(
   CALLS.some(
     c => c.method === 'setChatMenuButton' && c.p.chat_id === T && /\/panel$/.test(c.p.menu_button?.web_app?.url || ''),
   ) && CALLS.some(c => c.p.chat_id === T && c.p.reply_markup?.remove_keyboard),
-  'xodim: menyu tugmasi «DOYSE» → panel, eski klaviatura olib tashlandi',
+  'xodim: menyu tugmasi «Doyse» → panel, eski klaviatura olib tashlandi',
   CALLS.filter(c => c.p.chat_id === T).map(c => c.method),
 );
 ok(
   tm &&
-    /DOYSE/.test(tm.p.reply_markup.inline_keyboard[0][0].text) &&
+    /Doyse/.test(tm.p.reply_markup.inline_keyboard[0][0].text) &&
     /\/panel$/.test(tm.p.reply_markup.inline_keyboard[0][0].web_app.url),
-  'admin: klaviatura yo‘q, xabarda «📲 DOYSE» (09.10 sodda)',
+  'admin: klaviatura yo‘q, xabarda «📲 Doyse» (09.10 sodda)',
   tm?.p.reply_markup,
 );
 r = await api({ a: 'tg.auth', init: initData({ id: T }) });
@@ -367,9 +367,9 @@ ok(
 );
 ok(
   to(NT, 'sendMessage', g0).some(
-    m => /DOYSE ustozisiz/.test(m.text || '') && /\/panel/.test(JSON.stringify(m.reply_markup || {})),
+    m => /Doyse ustozisiz/.test(m.text || '') && /\/panel/.test(JSON.stringify(m.reply_markup || {})),
   ),
-  'v23: ustozga xush kelibsiz + DOYSE (panel)',
+  'v23: ustozga xush kelibsiz + Doyse (panel)',
   to(NT, 'sendMessage', g0).map(m => m.text),
 );
 r = await api({ a: 'tg.alogin', init: initData({ id: NT, first_name: 'Nodira' }) });

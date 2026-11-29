@@ -1,6 +1,6 @@
-/* DOYSE v33 (docs/QARORLAR-v33.md, docs/API-v33-S1.md, tasdiqlangan namuna dizayn/v33/namuna.html) — talaba ilovasining oxirgi qatlami.
+/* Doyse v33 (docs/QARORLAR-v33.md, docs/API-v33-S1.md, tasdiqlangan namuna dizayn/v33/namuna.html) — talaba ilovasining oxirgi qatlami.
    5 tab: Bosh (Bugungi vazifa, seriya, haftalik o'rin → reyting, seminar, Kunlik serial, juft seriya) · Mashq (O'yinlar karuseli, Xato kitobi,
-   Fan imtihoni, Kartochka, mavzular) · DOYSE (bitta lenta: haftalik reyting, Sud zali, yangiliklar) · Dars (QR bilan kirish / guruh) ·
+   Fan imtihoni, Kartochka, mavzular) · Doyse (bitta lenta: haftalik reyting, Sud zali, yangiliklar) · Dars (QR bilan kirish / guruh) ·
    Profil (unvon, fan, do'kon, sozlamalar). Savol ekrani: to'g'ri — nur + konfetti + haptik, xato — silkinish + izoh + manba + ovozli izoh.
    Ma'lumot: ochilishda bitta v33.home (keshdan darhol chiziladi). Eski qatlamlar (xt.js, v30.js, center.js, modes.js, dhn.js, g31.js) ishlashda davom etadi —
    bu fayl ularning ekranlarini almashtiradi, oynalari (mashq, duel, musobaqa, Premium…) o'zgarmaydi. Yordamchilar: api, cId, ME, CST, PREM, TGW, sv, ld, go, show. */
@@ -601,7 +601,7 @@
     return 0;
   }
   window.yGate = (cb, kind) => {
-    yGate.cb = cb; // kind: 'b' — DOYSE banneri, 's' — seminarga kirish, aks holda — test
+    yGate.cb = cb; // kind: 'b' — Doyse banneri, 's' — seminarga kirish, aks holda — test
     const L = $('yL'),
       host = L && L.classList.contains('open') ? L : document.body; // test qatlami ichida — test orqada ko'rinib turadi
     let g = $('yGate');
@@ -678,7 +678,7 @@
   const TABS = [
     ['home', 'Bosh', 'home'],
     ['mashq', 'Tayyorlov', 'mashq'],
-    ['doy', 'DOYSE', 'doyse'],
+    ['doy', 'Doyse', 'doyse'],
     ['cls', 'Dars', 'dars'],
     ['stat', 'Profil', 'user'],
   ];
@@ -1932,7 +1932,7 @@
         E(r.url) +
         '</div><button class="btn mt" onclick="shareLink(\'' +
         E(r.url) +
-        "','Keling, DOYSE da juft seriya qilamiz — har kuni 10 ta savol 🔥')\">📤 Do‘stga yuborish</button>",
+        "','Keling, Doyse da juft seriya qilamiz — har kuni 10 ta savol 🔥')\">📤 Do‘stga yuborish</button>",
     );
   };
   window.yPairLeave = async () => {
@@ -2540,7 +2540,7 @@
     afterQuiz();
   };
 
-  /* ---------- DOYSE: bitta lenta ---------- */
+  /* ---------- Doyse: bitta lenta ---------- */
   const CTF = {
     klassik: ['📝', 'Klassik', '20 ta test savoli'],
     tasnif: ['🗂', 'Tasnif marafoni', '20 ta holatni toifaga ajrating'],
@@ -2568,7 +2568,7 @@
       });
     }
     let x =
-      '<div class="yh2 dsp">DOYSE</div>' +
+      '<div class="yh2 dsp">Doyse</div>' +
       (yChnOk()
         ? ''
         : '<div class="ycard yrow ypr" style="gap:10px;padding:10px 12px;align-items:center" onclick="yGate(()=>yDoy(),\'b\')"><span class="ytile sm" style="--a:#A4A097;--b:#514E47"><span>📢</span></span><div class="ycol yt1" style="font-size:13.5px">Sulton Juraev | Huquq · AI</div><span class="ybtn s lg-b">A’zo bo‘lish</span></div>') +
@@ -2688,7 +2688,7 @@
         '<div class="ycard"><div class="yt1" style="margin-bottom:8px">Ustoz havolasi bo‘lsa</div>' +
         [
           ['1', 'Ustoz guruh chatiga maxsus havola yuboradi'],
-          ['2', 'Havolani bosing — DOYSE o‘zi ochiladi'],
+          ['2', 'Havolani bosing — Doyse o‘zi ochiladi'],
           ['3', 'Ustoz tasdiqlagach, guruh va jamoangiz shu yerda ko‘rinadi'],
         ]
           .map(
@@ -3092,10 +3092,10 @@
       x +=
         '<div class="ycard ypr" onclick="yCert()"><div class="yrow">' +
         tile('📜', 'gold', 'sm') +
-        '<div class="ycol"><div class="yt1" style="font-size:14.5px">DOYSE sertifikati</div><div class="yt2">Ismingiz, fan va ligangiz bilan</div></div><span class="ybtn s lg-b gold">Sertifikatni ochish</span></div></div>';
-    // DOYSE SHOP: narx + «yetishmaydi: N coin» (progress) — mehnat bilan yetiladi
+        '<div class="ycol"><div class="yt1" style="font-size:14.5px">Doyse sertifikati</div><div class="yt2">Ismingiz, fan va ligangiz bilan</div></div><span class="ybtn s lg-b gold">Sertifikatni ochish</span></div></div>';
+    // Doyse Shop: narx + «yetishmaydi: N coin» (progress) — mehnat bilan yetiladi
     x +=
-      '<div class="yh2 dsp">DOYSE SHOP <small style="color:var(--c-text)">🪙 <span class="ycnt" data-n="' +
+      '<div class="yh2 dsp">Doyse Shop <small style="color:var(--c-text)">🪙 <span class="ycnt" data-n="' +
       bal +
       '">0</span> coin</small></div><div class="yshop">' +
       (h.shop || [])
@@ -3312,7 +3312,7 @@
       }[r.err] || 'Xarid bo‘lmadi — keyinroq urining',
     );
   };
-  // «📜 DOYSE sertifikati»: server joriy ism/fan/unvon bilan yozadi, site/diploma.html ochiladi (chop etish / PDF)
+  // «📜 Doyse sertifikati»: server joriy ism/fan/unvon bilan yozadi, site/diploma.html ochiladi (chop etish / PDF)
   window.yCert = async () => {
     hap('light');
     let r;
@@ -3508,7 +3508,7 @@
     toast('Story tayyorlanmoqda…');
     try {
       const u = await v3Up(yStory.u);
-      TGW.shareToStory(u.url, { text: tr('DOYSE da o‘qiyapman 🔥 @doyse_uz_bot') });
+      TGW.shareToStory(u.url, { text: tr('Doyse da o‘qiyapman 🔥 @doyse_uz_bot') });
     } catch (e) {
       toast('Story ochilmadi — «Saqlash» ni bosing');
     }
@@ -3520,7 +3520,7 @@
       b => {
         const f = new File([b], 'doyse-story.jpg', { type: 'image/jpeg' });
         if (navigator.canShare && navigator.canShare({ files: [f] }))
-          return navigator.share({ files: [f], text: 'DOYSE — @doyse_uz_bot' }).catch(() => {});
+          return navigator.share({ files: [f], text: 'Doyse — @doyse_uz_bot' }).catch(() => {});
         if (TGW && TGW.downloadFile) {
           toast('Telegram fayl yuklashni so‘raydi');
           return;
@@ -3795,7 +3795,7 @@
         : pHero(
             '',
             'yPrem()',
-            head('DOYSE Premium', 'Imtihonga cheklovsiz tayyorlaning') +
+            head('Doyse Premium', 'Imtihonga cheklovsiz tayyorlaning') +
               bens +
               '<div class="ypgrow"></div><div class="ypacts"><button class="yppb">Premium olish</button></div>',
             28,
@@ -3858,7 +3858,7 @@
     return pHero(
       '',
       'yPrem()',
-      head('DOYSE Premium', 'Imtihonga cheklovsiz tayyorlaning') +
+      head('Doyse Premium', 'Imtihonga cheklovsiz tayyorlaning') +
         bens +
         '<div class="ypgrow"></div>' +
         pbx +
@@ -4231,7 +4231,7 @@
     el.innerHTML =
       '<div class="ypend">' +
       pEmb('big') +
-      '<div class="dsp ypt">DOYSE Premium</div><div class="ypx2">Bitta obuna — barcha fanlar</div>' +
+      '<div class="dsp ypt">Doyse Premium</div><div class="ypx2">Bitta obuna — barcha fanlar</div>' +
       '<ul class="ypchk">' +
       SL.map(s => '<li><span>' + pic('check') + '</span>' + s.t + '</li>').join('') +
       '</ul>' +
@@ -4275,7 +4275,7 @@
       el.id = 'yPm';
       el.setAttribute('role', 'dialog');
       el.setAttribute('aria-modal', 'true');
-      el.setAttribute('aria-label', 'DOYSE Premium');
+      el.setAttribute('aria-label', 'Doyse Premium');
       document.body.appendChild(el);
     }
     PMW = o.why || '';
@@ -4289,7 +4289,7 @@
       pic('x') +
       '</button><span class="br">' +
       pEmb('xs') +
-      'DOYSE Premium</span><button class="skip" onclick="yPmEnd()">O‘tkazib yuborish</button></div>' +
+      'Doyse Premium</span><button class="skip" onclick="yPmEnd()">O‘tkazib yuborish</button></div>' +
       (PMW === 'limit' ? '<div class="ypwhy">Bugungi bepul savollar tugadi. Premium bilan — cheksiz.</div>' : '') +
       '<div class="stage" id="yPmS"></div><div class="foot" id="yPmF"></div>';
     $('yPmS').onclick = e => {
@@ -4544,7 +4544,7 @@
     }, 5 * 60e3);
   }
   // bootMain dan keyin (dhn.js o'ramlari ustidan — bu qatlam eng tashqi bo'ladi)
-  // eski «DOYSE yangilandi» (v21) oynasi — v33 ekranlari o'rnida eskirgan
+  // eski «Doyse yangilandi» (v21) oynasi — v33 ekranlari o'rnida eskirgan
   window.newsV21 = () => {};
   const _bm = window.bootMain;
   window.bootMain = function () {

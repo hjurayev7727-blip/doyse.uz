@@ -1,11 +1,11 @@
-// 26.11 3-bosqich «bitta Premium»: DOYSE jadvallari shu D1 bazada — DOYSE Premium / sinov / VIP A+ da ham ochiladi (shared.ts doysePremium)
+// 26.11 3-bosqich «bitta Premium»: Doyse jadvallari shu D1 bazada — Doyse Premium / sinov / VIP A+ da ham ochiladi (shared.ts doysePremium)
 import { describe, expect, it } from "vitest";
 import { userIsPremium } from "@/lib/d1/rpc/shared";
 import { d1Sql } from "@/lib/d1/sql";
 import { createD1TestDb, d1Binding } from "./helpers/sqlite";
 
-describe("A+: DOYSE Premium shu bazadan", () => {
-  it("DOYSE jadvallari yo'q — false; sub/VIP faol — true; tugagan — false", async () => {
+describe("A+: Doyse Premium shu bazadan", () => {
+  it("Doyse jadvallari yo'q — false; sub/VIP faol — true; tugagan — false", async () => {
     const db = createD1TestDb(), sql = d1Sql(d1Binding(db));
     await sql.run("INSERT INTO profiles (id, full_name, telegram_id) VALUES ('u1', 'A', 777), ('u2', 'B', 778), ('u3', 'C', NULL)");
     expect(await userIsPremium(sql, "u1")).toBe(false); // sub/kv jadvali yo'q — xatosiz

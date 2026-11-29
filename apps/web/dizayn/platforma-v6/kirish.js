@@ -20,7 +20,7 @@ const glSet = c => {
 const ggAsk3 = () => {
   if (!glGet() || !SES || sget('dy_ggq')) return;
   mdl(
-    '<h3>Telegramda hisobingiz bormi?</h3><p class="sub2">DOYSE botida yoki A+ Huquqda o‘qigan bo‘lsangiz, natija, seriya va coin o‘sha hisobda saqlangan. Botda bir marta tasdiqlang — Google shu profilga ulanadi va keyingi safar to‘g‘ri o‘sha yerga kirasiz.</p><div class="gl14"><button class="pill" data-gl3="1">Ha, hisobimni ulash</button><button class="ghost9" data-gl3="0">Yo‘q, yangi boshlayman</button></div>',
+    '<h3>Telegramda hisobingiz bormi?</h3><p class="sub2">Doyse botida yoki A+ Huquqda o‘qigan bo‘lsangiz, natija, seriya va coin o‘sha hisobda saqlangan. Botda bir marta tasdiqlang — Google shu profilga ulanadi va keyingi safar to‘g‘ri o‘sha yerga kirasiz.</p><div class="gl14"><button class="pill" data-gl3="1">Ha, hisobimni ulash</button><button class="ghost9" data-gl3="0">Yo‘q, yangi boshlayman</button></div>',
   );
 };
 let GLW = 0; // 1 — Telegram tasdig'i kutilmoqda: yangi sessiya kelganda (boot) Google shu profilga ulanadi

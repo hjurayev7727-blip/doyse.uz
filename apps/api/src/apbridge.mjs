@@ -1,17 +1,17 @@
-// A+ → DOYSE hamyon ko'prigi (16.11, egasi: «coin DOYSE bilan umumiy — bitta profil, bitta hamyon»).
+// A+ → Doyse hamyon ko'prigi (16.11, egasi: «coin Doyse bilan umumiy — bitta profil, bitta hamyon»).
 // Faqat server-server: A+ serveri so'rovni APLUS_SSO_SECRET bilan imzolaydi (x-ap-ts, x-ap-sig) yoki eskicha tanadagi `sec` ga qo'yadi; brauzer chaqira olmaydi.
-// Hamyon — Telegram akkauntga bitta (hamyon.mjs: w3t_<tg>). 26.11 (egasi): DOYSE profili (mem.tg) bo'lmasa ham hamyon ochiladi — pk = 'tg:<tg>'
-// (o'sha w3t_<tg>; keyin DOYSE profili ochilsa walletEnsure uni shu hamyonga qo'shadi). Oldin { err: 'nopk' } — faol A+ talabalarining 66/94 coinsi yozilmasdi.
+// Hamyon — Telegram akkauntga bitta (hamyon.mjs: w3t_<tg>). 26.11 (egasi): Doyse profili (mem.tg) bo'lmasa ham hamyon ochiladi — pk = 'tg:<tg>'
+// (o'sha w3t_<tg>; keyin Doyse profili ochilsa walletEnsure uni shu hamyonga qo'shadi). Oldin { err: 'nopk' } — faol A+ talabalarining 66/94 coinsi yozilmasdi.
 // Coin formulasi v33.mjs dagi bilan bir xil: to'g'ri javoblar − o0 + b − s. Berish/yechish/xarid — har kalit bir marta (kv apk_*, 30 kun), belgi va balans bitta batch'da.
 // node --import ./test/_cfstub.mjs test/apbridge.unit.mjs
 import { walletEnsure, wkOf } from './hamyon.mjs';
 import { scoreOf } from './engage.mjs';
 import { COIN, SHOP } from './v33.mjs';
-import { capTakeTg } from './xabarcap.mjs'; // 16.11 shartnoma: DOYSE + A+ bot xabarlari umumiy kunlik me'yori
+import { capTakeTg } from './xabarcap.mjs'; // 16.11 shartnoma: Doyse + A+ bot xabarlari umumiy kunlik me'yori
 import { now, rnd, safeEq, hmacHex } from './util.mjs';
 
 export const AP = { giveMax: 40, spendMax: 2000, sigWin: 300e3, keyTtl: 30 * 864e5 };
-const AP_SHOP = new Set(['fz', 'hat', 'fr_oltin', 'bg']); // A+ do'konida ko'rinadiganlar (seminar yordamlari — DOYSE'ning o'zida)
+const AP_SHOP = new Set(['fz', 'hat', 'fr_oltin', 'bg']); // A+ do'konida ko'rinadiganlar (seminar yordamlari — Doyse'ning o'zida)
 const KEY = /^[a-z0-9_-]{4,80}$/i;
 const J = p => `COALESCE(json_extract(v, '${p}'), 0)`;
 
@@ -91,7 +91,7 @@ export const PUBLIC_AP = {
       })),
     };
   },
-  // 16.11 shartnoma: A+ bot xabaridan oldin — umumiy kunlik me'yor (3 ta; seminar/pay/group — istisno; 22:00–08:00 jim). DOYSE profili shart emas
+  // 16.11 shartnoma: A+ bot xabaridan oldin — umumiy kunlik me'yor (3 ta; seminar/pay/group — istisno; 22:00–08:00 jim). Doyse profili shart emas
   async 'ap.cap'(S, b) {
     if (!(await authOk(S, b))) return { err: 'auth' };
     const tg = Number(b.tg);

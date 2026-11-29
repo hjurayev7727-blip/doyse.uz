@@ -1,4 +1,4 @@
-// DOYSE → A+ Premium ko'prigi (migratsiya 116, lib/doyse-premium.ts): imzo, tana tekshiruvi, doyse_premium_set — upsert, kattasi,
+// Doyse → A+ Premium ko'prigi (migratsiya 116, lib/doyse-premium.ts): imzo, tana tekshiruvi, doyse_premium_set — upsert, kattasi,
 // qisqartirish, profil yo'q → kutish → Telegram bog'langanda qo'llanadi, sinov, aplus_own_premium (aylana yo'q).
 import { createHmac } from "node:crypto";
 import type { PGlite } from "@electric-sql/pglite";
@@ -85,7 +85,7 @@ describe("doyse_premium_set (SQL)", () => {
     expect(await prem(U2)).toBe(true);
     expect((await ends(U2))[0].plan).toBe("trial");
     expect((await db.query(`select 1 from public.doyse_premium_pending where telegram_id = 11602`)).rows).toHaveLength(0);
-    // DOYSE sinovi — A+ diagnostika sinovi qayta berilmaydi
+    // Doyse sinovi — A+ diagnostika sinovi qayta berilmaydi
     expect((await db.query<{ t: string | null }>(`select trial_used_at t from public.profiles where id = $1`, [U2])).rows[0].t).not.toBeNull();
   });
 

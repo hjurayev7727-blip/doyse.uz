@@ -51,7 +51,7 @@ export const RANKS33 = [
   ['olmos', 'Olmos', 12000],
 ]; // XP (engage.scoreOf: xp + 2×to'g'ri + seminar prestiji)
 export const COIN = { welcome: 50, dt: 10, ep: 5, m7: 50, m30: 200, m100: 500 }; // + har to'g'ri javob (act.ok) — 1 coin
-// 28.11 (egasi): coin sekinlashdi (10 javob = 1 coin, kuniga ≤ 30) — narxlar ÷10. 11.10 (egasi, 8-poll): DOYSE SHOP arzon bo'lmasin — mehnat bilan yetiladi (1 to'g'ri javob = 1 coin). Narx bo'yicha o'sish tartibida
+// 28.11 (egasi): coin sekinlashdi (10 javob = 1 coin, kuniga ≤ 30) — narxlar ÷10. 11.10 (egasi, 8-poll): Doyse Shop arzon bo'lmasin — mehnat bilan yetiladi (1 to'g'ri javob = 1 coin). Narx bo'yicha o'sish tartibida
 export const SHOP = [
   { id: 'bg', ic: '🪪', n: 'Guvohnoma foni', d: 'profil foni', p: 15, cur: 't', cos: 'm6', r: 'o' }, // 16.11 Mini App v6 kosmetikasi (cos 'm6' — egalik own{} da; taqish Mini App v6 mijozida)
   { id: 'hn', ic: '💡', n: 'Maslahat', d: 'seminarda 1 marta', p: 20, cur: 't', max: 9 },
@@ -191,7 +191,7 @@ export const SHOP = [
   },
   // 11.11 (xavfsizlik): «Premium 7 kun» (3000 coin) sotuvdan olindi — mashq natijasini mijoz yuboradi (act.add), server tekshira olmaydi: soxta ball coinga, coin Premiumga aylanardi
   // 13.10 (qaror 89): «Huquq bilimdoni» nishoni sotuvdan olindi; 12.11 (qaror 27): nishonlar sotilmaydi, mehnat bilan olinadi (engage.mjs BADGES, me.stats)
-  // 12.11 (qaror 26): «DOYSE sertifikati» (6000 coin) sotuvdan olindi — sertifikat Akademiya kursi yakunida beriladi (akprog.mjs); sotib olganlarga shop.cert ishlayveradi
+  // 12.11 (qaror 26): «Doyse sertifikati» (6000 coin) sotuvdan olindi — sertifikat Akademiya kursi yakunida beriladi (akprog.mjs); sotib olganlarga shop.cert ishlayveradi
 ];
 export const SHOP_BY = new Map(SHOP.map(x => [x.id, x]));
 export const SLOTS = ['fr', 'th', 'nc', 'un', 'dk', 'gb']; // taqiladigan joylar
@@ -1074,7 +1074,7 @@ async function home(S, w, b) {
     sim: { last: simr || null, left: await simLeft(S, w, t, prem) },
     stats: { total: sc.n, correct: sc.ok, acc: sc.n ? Math.round((sc.ok * 100) / sc.n) : 0 },
     nb: wal.own?.nb_bilim ? 1 : 0,
-    cert: wal.own?.cert ? 1 : 0, // «Huquq bilimdoni» nishoni, DOYSE sertifikati
+    cert: wal.own?.cert ? 1 : 0, // «Huquq bilimdoni» nishoni, Doyse sertifikati
     shop: await shopList(S),
     more: Object.fromEntries(
       Object.entries({ ai: 30, tq: 60, fu: 60 }).map(([k, v]) => [k, examSeason(t) ? Math.round(v / 2) : v]),
@@ -1179,7 +1179,7 @@ export const PUBLIC_V33 = {
     const nw = await walGet(S, w.pk);
     return { ok: 1, ...Object.fromEntries(SLOTS.map(f => [f, nw[f] || ''])) };
   },
-  // «📜 DOYSE sertifikati» (sotib olingan bo'lsa): site/diploma.html?d=<id> uchun yozuv (dip_<id>, retain.mjs dip.get) — har ochishda joriy ism, fan, unvon va sana
+  // «📜 Doyse sertifikati» (sotib olingan bo'lsa): site/diploma.html?d=<id> uchun yozuv (dip_<id>, retain.mjs dip.get) — har ochishda joriy ism, fan, unvon va sana
   async 'shop.cert'(S, b) {
     const w = await auth(S, b);
     if (!w) return { err: 'auth' };

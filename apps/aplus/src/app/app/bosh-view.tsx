@@ -109,7 +109,7 @@ function Today({ d }: { d: BoshData }) {
           <div className="gl" />
         </div>
       ) : (
-        <Link className="cd row" href="/app/premium"><span className="ic y" aria-hidden><Ico e="👑" /></span><span className="tx"><b>Premium bilan ko‘proq</b><span className="sm">Bugun {d.target} savol · bitta DOYSE obunasi</span></span><span className="chev">›</span></Link>
+        <Link className="cd row" href="/app/premium"><span className="ic y" aria-hidden><Ico e="👑" /></span><span className="tx"><b>Premium bilan ko‘proq</b><span className="sm">Bugun {d.target} savol · bitta Doyse obunasi</span></span><span className="chev">›</span></Link>
       )}
       {d.cal && (
         <div className="cd" style={{ padding: "9px 10px 6px" }}>

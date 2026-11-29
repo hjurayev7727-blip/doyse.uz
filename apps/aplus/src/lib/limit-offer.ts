@@ -7,7 +7,7 @@ import { narxQatorlar } from "@/lib/bugungi-narx";
 
 /**
  * Bepul limitga birinchi marta yetgan foydalanuvchiga bir martalik shaxsiy taklif:
- * 24 soatlik −20% (Premium) — boshqa faol chegirmasi bo'lmasa. 08.10 qarori. 16.11 dan xabar matnida DOYSE narxlari.
+ * 24 soatlik −20% (Premium) — boshqa faol chegirmasi bo'lmasa. 08.10 qarori. 16.11 dan xabar matnida Doyse narxlari.
  */
 export async function limitOffer(userId: string, usedToday: number): Promise<void> {
   const admin = createSupabaseAdmin();
@@ -19,7 +19,7 @@ export async function limitOffer(userId: string, usedToday: number): Promise<voi
   if (!hasDiscount) {
     await admin.from("profiles").update({ discount_code: "LIMIT20", discount_pct: 20, discount_scope: "premium", discount_until: until.toISOString() }).eq("id", userId);
   }
-  // 16.11 (9-poll): A+ tariflari ko'rinmaydi — xabarda DOYSE «bugungi narx» (LIMIT20 chegirmasi eski A+ to'lov oqimi uchun yoziladi)
+  // 16.11 (9-poll): A+ tariflari ko'rinmaydi — xabarda Doyse «bugungi narx» (LIMIT20 chegirmasi eski A+ to'lov oqimi uchun yoziladi)
   const name = esc(p.full_name.split(" ")[0] || "do‘st");
   await notifyUser(userId,
     `📚 ${name}, bugun <b>${usedToday} ta savol</b> yechdingiz — zo‘r sur’at!\nBugungi bepul savollar tugadi — ertaga yana ochiladi.\n\n` +

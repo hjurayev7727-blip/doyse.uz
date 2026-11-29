@@ -1,4 +1,4 @@
-/* DOYSE v6 «X — Seminar markazi» (10.10.2026, dizayn/v6f, QARORLAR-TEZLIK-v6 #17–23, 39, 45, 55–58) — umumiy yadro:
+/* Doyse v6 «X — Seminar markazi» (10.10.2026, dizayn/v6f, QARORLAR-TEZLIK-v6 #17–23, 39, 45, 55–58) — umumiy yadro:
    • bitta SVG ikonka to'plami (sprite #i-NOM, Lucide uslubi) + emoji → ikonka almashtirgich (DOM'ga qo'shilgan matn tugunlarida)
    • logo 4 «Jamoa o'yini» (XL.full / XL.small / XL.wm) va Doysecha A «Tergovchi» (XD: 6 kayfiyat, nafas + ko'z qisish)
    • pastdan sheet, tepada toast (2 s), xConfirm/xPrompt (alert/confirm/prompt o'rniga), haptika
@@ -1019,7 +1019,7 @@
     if (/\bx[ps]\b/.test(H.className))
       document.querySelectorAll('#hdr .logo,.hd .logo,#gate .logo').forEach(e => {
         e.innerHTML = XL.full(34) + XL.wm();
-        e.setAttribute('aria-label', 'DOYSE');
+        e.setAttribute('aria-label', 'Doyse');
       });
     scan(document.body);
     new MutationObserver(ms => {

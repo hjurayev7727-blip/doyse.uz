@@ -58,7 +58,7 @@
   }
   // havola, email, @nik, #teg va brend nomlari — oʻgirilmaydi
   const KEEP =
-    /(https?:\/\/\S+|www\.\S+|[\w.+-]+@[\w-]+\.[\w.]+|@\w+|#\w+|\b(?:Google|Telegram|YouTube|DOYSE|Doyse|Payme|Click|Premium|VIP|XP|PIN|QR|PDF|ID)\b)/g;
+    /(https?:\/\/\S+|www\.\S+|[\w.+-]+@[\w-]+\.[\w.]+|@\w+|#\w+|\b(?:Google|Telegram|YouTube|Doyse|Doyse|Payme|Click|Premium|VIP|XP|PIN|QR|PDF|ID)\b)/g;
   function toCyrSafe(t) {
     let out = '',
       last = 0;

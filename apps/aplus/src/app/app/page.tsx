@@ -121,7 +121,7 @@ export default async function Today({ searchParams }: PageProps<"/app">) {
     nextVariant,
   });
   const daysLeft = daysUntil(exam);
-  // v8: seriya muzlatgichi — kecha o'tkazilgan bo'lsa (oxirgi faol kun 2 kun oldin), DOYSE hamyonidagi muzlatgichdan bittasi ishlatiladi
+  // v8: seriya muzlatgichi — kecha o'tkazilgan bo'lsa (oxirgi faol kun 2 kun oldin), Doyse hamyonidagi muzlatgichdan bittasi ishlatiladi
   let lastActive = profile.last_active_on;
   let froze = false;
   if (profile.streak_days > 0 && lastActive && (Date.parse(today) - Date.parse(lastActive)) / 86_400_000 === 2) {

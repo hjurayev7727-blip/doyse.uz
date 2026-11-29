@@ -1,5 +1,5 @@
 /* ---------- 10.11 (28-poll): Studicata klon UI — 1-namuna. Mega-menyu, mehmon bosh sahifasi (13 blok), kazus o'quvchi (3 chuqurlik + Cold Call), narxlar.
-   Logika DOYSE'niki: caseHtml/CQ (v10), joinBox/fanTopics (v18), games19 (v19), fans2/foot2/dash2 (bosh2), XD (doysecha). ---------- */
+   Logika Doyse'niki: caseHtml/CQ (v10), joinBox/fanTopics (v18), games19 (v19), fans2/foot2/dash2 (bosh2), XD (doysecha). ---------- */
 const I3 = {
   ...I2,
   vid: '<rect x="3" y="5" width="14" height="14" rx="2"/><path d="m17 10 4-2v8l-4-2"/>',

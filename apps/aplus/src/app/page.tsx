@@ -26,7 +26,7 @@ const GRADES = [
   { grade: "C", min: "46", note: "Proporsional ball" },
 ];
 
-// raqamlar soatiga bir yangilanadi; narxlar (DOYSE) — 10 daqiqalik kesh, taymer mijozda (sahifa statik + qayta yig'ish)
+// raqamlar soatiga bir yangilanadi; narxlar (Doyse) — 10 daqiqalik kesh, taymer mijozda (sahifa statik + qayta yig'ish)
 export const revalidate = 600;
 
 const num = (n: number) => new Intl.NumberFormat("ru-RU").format(n).replace(/\s/g, " ");
@@ -147,7 +147,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 16.11 (9-poll): DOYSE tariflari — A+ ning o'z plans tariflari ko'rinmaydi */}
+      {/* 16.11 (9-poll): Doyse tariflari — A+ ning o'z plans tariflari ko'rinmaydi */}
       <section className="mx-auto max-w-6xl px-5 pt-20" aria-labelledby="narx">
         <p className="eyebrow">Narxlar</p>
         <h2 id="narx" className="mt-2 text-3xl font-bold text-navy sm:text-4xl">Bepul boshlang, kerak bo‘lsa Premium</h2>

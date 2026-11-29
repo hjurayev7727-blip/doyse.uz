@@ -1,4 +1,4 @@
-// DOYSE v33 — S2 seminar serveri: node test/sem33.test.mjs   (oldindan: sh test/reset.sh; wrangler dev --local --port 8787; .dev.vars: TG_API=http://127.0.0.1:9913)
+// Doyse v33 — S2 seminar serveri: node test/sem33.test.mjs   (oldindan: sh test/reset.sh; wrangler dev --local --port 8787; .dev.vars: TG_API=http://127.0.0.1:9913)
 // Tekshiriladi: konstruktor (shablonlar, aniq reja, JH Verdikt oxirida), «Mening rejalarim», arena bosqichlari (Y/J/T shakli),
 // server boshqaradigan seminar (pult buyruqlari, telefon uzilgan — taymer o'zi ochadi va keyingi savolga o'tadi, hamma javob berdi — erta ochiladi),
 // QR doska — faqat ko'rish kaliti (ses.push/ses.cmd yopiq, WebSocket 'v' roli, {t:'bd'}), «👀 Ustoz kuzatyapti», pult ma'lumoti,

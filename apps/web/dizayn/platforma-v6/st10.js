@@ -215,7 +215,7 @@ function pf10() {
           US7?.ust ? row10('button', 'data-stu="acc" data-v="prof"', 'Ustoz sahifam') : '',
           WHO?.admin ? row10('a', 'href="#/admin"', 'Admin panel ↗') : '',
           row10('a', 'href="https://t.me/doyse_uz_bot/app"', 'Telegram ilovasi'),
-          tlfKor10() ? row10('a', 'href="/?site=0"', 'Telefon ko‘rinishi', 'DOYSE ilovasi') : '',
+          tlfKor10() ? row10('a', 'href="/?site=0"', 'Telefon ko‘rinishi', 'Doyse ilovasi') : '',
           row10('button', 'data-logout', 'Chiqish'),
         ].join('')}</div>`,
       ) +
@@ -409,7 +409,7 @@ const muhr16 = id =>
   `<svg class="mh16" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><defs><path id="mh16${id}" d="M22,60a38,38 0 1,1 76,0a38,38 0 1,1 -76,0"/></defs>` +
   `<circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="60" cy="60" r="51" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="30" fill="none" stroke="currentColor" stroke-width="1.5"/>` +
   `<text font-size="10.5" font-weight="800" fill="currentColor"><textPath href="#mh16${id}" textLength="232" lengthAdjust="spacing">BUGUNGI NARX · BUGUNGI NARX ·</textPath></text>` +
-  `<path d="M60 39l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="currentColor"/><text x="60" y="71" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="1.5" fill="currentColor">DOYSE</text></svg>`;
+  `<path d="M60 39l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="currentColor"/><text x="60" y="71" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="1.5" fill="currentColor">Doyse</text></svg>`;
 const card16 = (x, i) => {
   const o = OFF3(x.p, x.w);
   return (
@@ -486,7 +486,7 @@ const PMERR = {
 // 16.11 audit: Telegram'ga ogohlantirishsiz chiqarilmaydi — avval oyna; Telegram'siz (Google) hisobga «Telegramni ulash»
 function tgPay10() {
   mdl(
-    `<h3>To‘lov Telegramda davom etadi</h3><p class="sub2">Premium DOYSE ilovasida (Telegram) rasmiylashtiriladi. To‘lovdan keyin Premium shu saytda ham ochiladi — hisob bitta.</p>${STOK ? '' : '<p class="sub2">Hisobingiz hali Telegram’ga ulanmagan. Avval ulang — natija va Premium bitta profilda bo‘ladi.</p>'}` +
+    `<h3>To‘lov Telegramda davom etadi</h3><p class="sub2">Premium Doyse ilovasida (Telegram) rasmiylashtiriladi. To‘lovdan keyin Premium shu saytda ham ochiladi — hisob bitta.</p>${STOK ? '' : '<p class="sub2">Hisobingiz hali Telegram’ga ulanmagan. Avval ulang — natija va Premium bitta profilda bo‘ladi.</p>'}` +
       `<div class="acts2" style="margin-top:14px"><button class="ghost" data-x>Bekor</button>${STOK ? '' : '<button class="ghost" data-gl3="1">Telegramni ulash</button>'}<a class="pill" href="${MINI_PREM}" target="_blank" rel="noopener" data-x>Telegramda davom etish</a></div>`,
   );
 }

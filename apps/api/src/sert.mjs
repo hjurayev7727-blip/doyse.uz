@@ -1,7 +1,7 @@
 // Huquq milliy sertifikati (APL-0010, 24.11.2026): 40 qonun bo'yicha testlar va o'yinlar, hammasi D1 da (migrate_sert.sql).
 // Hammaga ochiq: mehmon ham yechadi, natija faqat kirgan foydalanuvchiga saqlanadi.
 //   sert.home   — qonunlar ro'yxati, savollar soni, foydalanuvchining eng yaxshi natijasi
-//   sert.set    — bitta qonun bo'yicha o'yin to'plami (DOYSE o'yin dvigateli formatida: q, p, t, w)
+//   sert.set    — bitta qonun bo'yicha o'yin to'plami (Doyse o'yin dvigateli formatida: q, p, t, w)
 //   sert.test   — test boshlash: mavzu (bitta qonun) yoki rasmiy (32 Y-1 + 3 Y-2 + 10 ochiq, 90 daqiqa); javobsiz qaytadi
 //   sert.finish — javoblarni serverda tekshirish; ochiq javob: aniq moslik, bo'lmasa AI (Haiku) baholaydi
 //   sert.my     — foydalanuvchining oxirgi urinishlari

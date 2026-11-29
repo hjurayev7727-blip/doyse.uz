@@ -1,21 +1,21 @@
-// «Bugungi narx» (egasi 16.11, 9-poll): A+ to'lov sahifasi va landing DOYSE tariflarini ko'rsatadi — Premium va VIP.
+// «Bugungi narx» (egasi 16.11, 9-poll): A+ to'lov sahifasi va landing Doyse tariflarini ko'rsatadi — Premium va VIP.
 // A+ ning o'z `plans` tariflari ko'rinishdan yashirilgan (jadval va eski to'lov kodi turibdi). Sof modul: server ham, mijoz ham ishlatadi.
 
-/** DOYSE ommaviy statistikasidagi narxlar (`/api?action=stats` → p): m — Premium oylik, mw — uning odatiy narxi, v — VIP (30 kun), vw — VIP odatiy */
+/** Doyse ommaviy statistikasidagi narxlar (`/api?action=stats` → p): m — Premium oylik, mw — uning odatiy narxi, v — VIP (30 kun), vw — VIP odatiy */
 export type DoyseNarx = { m: number; mw: number; v: number; vw: number };
 
-// shortcut: DOYSE javob bermasa — 16.11 qaroridagi narxlar; admin narxni o'zgartirsa va DOYSE uzoq yiqilsa eski raqam ko'rinadi — kerak bo'lsa A+ sozlamasiga ko'chiriladi
+// shortcut: Doyse javob bermasa — 16.11 qaroridagi narxlar; admin narxni o'zgartirsa va Doyse uzoq yiqilsa eski raqam ko'rinadi — kerak bo'lsa A+ sozlamasiga ko'chiriladi
 export const NARX_ZAXIRA: DoyseNarx = { m: 19990, mw: 100000, v: 49990, vw: 300000 };
 
 export const DOYSE_BOT = "doyse_uz_bot";
-/** Telegram ichida: DOYSE Mini App to'lov oynasi (m6.js m6route: «prem» → paySheet; VIP uchun alohida param yo'q — oynada VIP sukut bo'yicha tanlangan) */
+/** Telegram ichida: Doyse Mini App to'lov oynasi (m6.js m6route: «prem» → paySheet; VIP uchun alohida param yo'q — oynada VIP sukut bo'yicha tanlangan) */
 export const DOYSE_PAY_TG = `https://t.me/${DOYSE_BOT}?startapp=prem`;
 /** Brauzerda: doyse.uz narxlar sahifasi */
 export const DOYSE_PAY_WEB = "https://doyse.uz/#/narx";
 
 const int = (x: unknown) => (Number.isFinite(Number(x)) && Number(x) > 0 ? Math.round(Number(x)) : 0);
 
-/** stats javobidan narxlar; Premium yoki VIP narxi kelmasa — butunlay zaxira (bir karta DOYSE dan, biri zaxiradan aralashmasin) */
+/** stats javobidan narxlar; Premium yoki VIP narxi kelmasa — butunlay zaxira (bir karta Doyse dan, biri zaxiradan aralashmasin) */
 export function parseNarx(j: unknown): DoyseNarx {
   const p = (j as { p?: Record<string, unknown> } | null)?.p;
   const r = { m: int(p?.m), mw: int(p?.mw), v: int(p?.v), vw: int(p?.vw) };

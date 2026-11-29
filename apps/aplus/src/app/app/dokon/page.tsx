@@ -1,4 +1,4 @@
-// Tanga do'koni (v8 2-bosqich): DOYSE hamyoni — balans, muzlatgich, ramka, qalpoq, fon; bepul tarifda yopiq sinov varianti (200 tanga).
+// Tanga do'koni (v8 2-bosqich): Doyse hamyoni — balans, muzlatgich, ramka, qalpoq, fon; bepul tarifda yopiq sinov varianti (200 tanga).
 import type { Metadata } from "next";
 import Link from "next/link";
 import { requireUser } from "@/lib/auth";
@@ -17,14 +17,14 @@ export default async function Dokon({ searchParams }: PageProps<"/app/dokon">) {
   const sp = await searchParams;
   const variant = Number(sp.variant) || null;
   const [w, { data: premium }] = await Promise.all([walletOf(profile.telegram_id, true), supabase.rpc("is_premium")]);
-  // bitta sahifa ko'rinishi — bitta xarid kaliti (ikki marta bosilsa DOYSE ikkinchisini yechmaydi)
+  // bitta sahifa ko'rinishi — bitta xarid kaliti (ikki marta bosilsa Doyse ikkinchisini yechmaydi)
   const buyKey = crypto.randomUUID().replace(/-/g, "").slice(0, 24);
   const err = typeof sp.xato === "string" ? WALLET_ERR[sp.xato] ?? "Bajarib bo‘lmadi." : null;
   return (
     <div className="mx-auto max-w-lg">
       <div className="P" data-lg="off">
         <div className="row"><b className="fd" style={{ fontSize: 22, flex: 1 }}>Tanga do‘koni</b>{isWallet(w) && <span className="pill"><Ico e="🪙" /> {w.coin}</span>}</div>
-        <p className="sm" style={{ margin: 0 }}>Tanga bitta — DOYSE va A+ uchun umumiy. Har to‘g‘ri javob, duel g‘alabasi va musobaqa tanga beradi.</p>
+        <p className="sm" style={{ margin: 0 }}>Tanga bitta — Doyse va A+ uchun umumiy. Har to‘g‘ri javob, duel g‘alabasi va musobaqa tanga beradi.</p>
         {typeof sp.ok === "string" && OK[sp.ok] && <p className="notice ok" role="status">{OK[sp.ok]}</p>}
         {err && <p className="notice err" role="alert">{err}</p>}
         {variant && !premium && (
@@ -38,7 +38,7 @@ export default async function Dokon({ searchParams }: PageProps<"/app/dokon">) {
         {!isWallet(w) ? (
           <>
             <div className="lk"><span aria-hidden><Ico e="🪙" /></span><span><b>Do‘kon hozir ochilmadi</b>{WALLET_ERR[w.err] ?? "Birozdan keyin urinib ko‘ring."}</span></div>
-            {w.err === "nopk" && <a className="pbtn yl" href={startAppLink(DOYSE_BOT)} target="_blank" rel="noreferrer">DOYSE botini ochish</a>}
+            {w.err === "nopk" && <a className="pbtn yl" href={startAppLink(DOYSE_BOT)} target="_blank" rel="noreferrer">Doyse botini ochish</a>}
           </>
         ) : (
           (w.shop ?? []).filter((it) => (SHOP_IDS as readonly string[]).includes(it.id)).map((it) => {

@@ -6,15 +6,15 @@ import { now, miniUrl } from './util.mjs';
 
 const TX = {
   uz: {
-    t: '🆕 <b>DOYSE yangilandi!</b>\n\nIlovaning yangi, qulay va rang-barang interfeysi tayyor:\n\n• 🏠 <b>Bosh sahifa</b> — kunlik maqsad, seriya va «Davom ettirish» bir qarashda\n• 🕵️ <b>Kunning ishi</b> — har kuni yangi detektiv ish, endi to‘g‘ridan-to‘g‘ri ilova ichida\n• ⚔️ <b>Jonli seminar</b> — har bosqich boshida ochilish va 3-2-1, jamoangiz o‘rni, shaxsiy bosqich bali\n• ⚡ <b>Prestij va unvon</b> — seminardagi har to‘g‘ri javob, «Eng yaxshi ishtirokchi» va g‘olib jamoa uchun ball; natijalar endi yo‘qolmaydi\n• 📊 <b>Profil</b> — barcha seminarlaringiz tarixi va o‘rningiz\n\nSinab ko‘ring 👇',
+    t: '🆕 <b>Doyse yangilandi!</b>\n\nIlovaning yangi, qulay va rang-barang interfeysi tayyor:\n\n• 🏠 <b>Bosh sahifa</b> — kunlik maqsad, seriya va «Davom ettirish» bir qarashda\n• 🕵️ <b>Kunning ishi</b> — har kuni yangi detektiv ish, endi to‘g‘ridan-to‘g‘ri ilova ichida\n• ⚔️ <b>Jonli seminar</b> — har bosqich boshida ochilish va 3-2-1, jamoangiz o‘rni, shaxsiy bosqich bali\n• ⚡ <b>Prestij va unvon</b> — seminardagi har to‘g‘ri javob, «Eng yaxshi ishtirokchi» va g‘olib jamoa uchun ball; natijalar endi yo‘qolmaydi\n• 📊 <b>Profil</b> — barcha seminarlaringiz tarixi va o‘rningiz\n\nSinab ko‘ring 👇',
     b: '🚀 Ilovani ochish',
   },
   ru: {
-    t: '🆕 <b>DOYSE обновился!</b>\n\nГотов новый, удобный и яркий интерфейс приложения:\n\n• 🏠 <b>Главная</b> — цель дня, серия и «Продолжить» с одного взгляда\n• 🕵️ <b>Дело дня</b> — каждый день новое детективное дело, теперь прямо в приложении\n• ⚔️ <b>Живой семинар</b> — заставка и 3-2-1 перед каждым этапом, место вашей команды, личный балл этапа\n• ⚡ <b>Престиж и звание</b> — баллы за каждый верный ответ, «Лучшего участника» и победу команды; результаты больше не теряются\n• 📊 <b>Профиль</b> — история всех ваших семинаров и ваше место\n\nПопробуйте 👇',
+    t: '🆕 <b>Doyse обновился!</b>\n\nГотов новый, удобный и яркий интерфейс приложения:\n\n• 🏠 <b>Главная</b> — цель дня, серия и «Продолжить» с одного взгляда\n• 🕵️ <b>Дело дня</b> — каждый день новое детективное дело, теперь прямо в приложении\n• ⚔️ <b>Живой семинар</b> — заставка и 3-2-1 перед каждым этапом, место вашей команды, личный балл этапа\n• ⚡ <b>Престиж и звание</b> — баллы за каждый верный ответ, «Лучшего участника» и победу команды; результаты больше не теряются\n• 📊 <b>Профиль</b> — история всех ваших семинаров и ваше место\n\nПопробуйте 👇',
     b: '🚀 Открыть приложение',
   },
   en: {
-    t: '🆕 <b>DOYSE has been updated!</b>\n\nThe app has a new, convenient and colourful interface:\n\n• 🏠 <b>Home</b> — daily goal, streak and «Continue» at a glance\n• 🕵️ <b>Case of the day</b> — a new detective case every day, now right inside the app\n• ⚔️ <b>Live seminar</b> — an intro and 3-2-1 before each stage, your team’s place, your personal stage score\n• ⚡ <b>Prestige and rank</b> — points for every correct answer, «Best participant» and the winning team; results are never lost now\n• 📊 <b>Profile</b> — the history of all your seminars and your place\n\nGive it a try 👇',
+    t: '🆕 <b>Doyse has been updated!</b>\n\nThe app has a new, convenient and colourful interface:\n\n• 🏠 <b>Home</b> — daily goal, streak and «Continue» at a glance\n• 🕵️ <b>Case of the day</b> — a new detective case every day, now right inside the app\n• ⚔️ <b>Live seminar</b> — an intro and 3-2-1 before each stage, your team’s place, your personal stage score\n• ⚡ <b>Prestige and rank</b> — points for every correct answer, «Best participant» and the winning team; results are never lost now\n• 📊 <b>Profile</b> — the history of all your seminars and your place\n\nGive it a try 👇',
     b: '🚀 Open the app',
   },
 };

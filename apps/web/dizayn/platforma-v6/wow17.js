@@ -289,7 +289,7 @@ const W17LOGO = (w, h) =>
 const W17CLIP =
   '<svg class="clip" viewBox="0 0 22 58" fill="none" stroke="#7d828a" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 14v28a5.5 5.5 0 0 0 11 0V11a7.5 7.5 0 0 0-15 0v33"/></svg>';
 const W17SEAL = (k, w, fs) =>
-  `<svg class="seal" viewBox="0 0 120 120"><g filter="url(#ink)" fill="#E0001B"><circle cx="60" cy="60" r="55" fill="none" stroke="#E0001B" stroke-width="3"/><circle cx="60" cy="60" r="37" fill="none" stroke="#E0001B" stroke-width="1.5"/><path id="sp${k}" d="M14 60a46 46 0 1 1 92 0a46 46 0 1 1-92 0" fill="none"/><text font-family="Times New Roman,serif" font-size="9.4" font-weight="700"><textPath href="#sp${k}" textLength="280" lengthAdjust="spacing">DOYSE.UZ ★ HUQUQIY TA’LIM PLATFORMASI ★</textPath></text><text x="60" y="58" text-anchor="middle" font-family="Times New Roman,serif" font-size="${fs}" font-weight="700">${w}</text><text x="60" y="72" text-anchor="middle" font-family="Times New Roman,serif" font-size="9">2026</text></g></svg>`;
+  `<svg class="seal" viewBox="0 0 120 120"><g filter="url(#ink)" fill="#E0001B"><circle cx="60" cy="60" r="55" fill="none" stroke="#E0001B" stroke-width="3"/><circle cx="60" cy="60" r="37" fill="none" stroke="#E0001B" stroke-width="1.5"/><path id="sp${k}" d="M14 60a46 46 0 1 1 92 0a46 46 0 1 1-92 0" fill="none"/><text font-family="Times New Roman,serif" font-size="9.4" font-weight="700"><textPath href="#sp${k}" textLength="280" lengthAdjust="spacing">Doyse.uz ★ HUQUQIY TA’LIM PLATFORMASI ★</textPath></text><text x="60" y="58" text-anchor="middle" font-family="Times New Roman,serif" font-size="${fs}" font-weight="700">${w}</text><text x="60" y="72" text-anchor="middle" font-family="Times New Roman,serif" font-size="9">2026</text></g></svg>`;
 // [kalit, rol, sahifa, ruh so'z, maqsad, qo'lyozma, muhr shrifti, rasm bezagi]
 const W17R = [
   [
@@ -448,7 +448,7 @@ const W17HTML = () => `<style>${W17CSS()}</style>
  <div class="crew" aria-hidden="true"><i class="d d1"></i><i class="d d2"></i><i class="d d3"></i><i class="d d4"></i></div>
 </div></section>
 <footer class="foot"><div class="wrap">
- <a class="brand" href="#/" aria-label="Doyse">${W17LOGO(26, 22)}Doyse</a><span>© 2026 DOYSE, huquqiy ta’lim platformasi</span>
+ <a class="brand" href="#/" aria-label="Doyse">${W17LOGO(26, 22)}Doyse</a><span>© 2026 Doyse, huquqiy ta’lim platformasi</span>
  <a href="#/ustoz">Ustozlar uchun</a><a href="#/yordam">Savollar</a><a href="https://t.me/doyse_uz_bot" target="_blank" rel="noopener">Telegram bot</a><a href="https://t.me/huquq_juraev" target="_blank" rel="noopener">Kanal</a><a href="/maxfiylik">Maxfiylik</a><a href="/shartlar">Shartlar</a>
 </div></footer>
 </div>`;

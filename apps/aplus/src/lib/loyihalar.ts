@@ -6,9 +6,9 @@ export type HubApp = { app: AppCode; premium: boolean; until: string | null };
 export type Projects = { profile_no: number | null; apps: HubApp[] };
 
 export const PROJECTS: { app: AppCode; title: string; sub: string; icon: string; bot: string }[] = [
-  { app: "aplus", title: "DOYSE · A+", sub: "Sertifikat testlari", icon: "A+", bot: "aplushuquq_bot" },
+  { app: "aplus", title: "Doyse · A+", sub: "Sertifikat testlari", icon: "A+", bot: "aplushuquq_bot" },
   { app: "ilmiy", title: "Ilmiy agent", sub: "Maqola · dissertatsiya", icon: "IA", bot: "ilmiyagentbot" },
-  { app: "doyse", title: "DOYSE", sub: "Jinoyat huquqi seminarlari", icon: "D", bot: "doyse_uz_bot" },
+  { app: "doyse", title: "Doyse", sub: "Jinoyat huquqi seminarlari", icon: "D", bot: "doyse_uz_bot" },
 ];
 
 /** Ilovalarda ko'rinadigan Profil ID: 1283 → HJ-001283 */

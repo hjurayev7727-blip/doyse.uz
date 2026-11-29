@@ -15,7 +15,7 @@ export default async function Amal({ params }: { params: Promise<{ side: string;
     <>
       <p className="crumb">Eski panel · <Link href={`/b/${x.s}`}>{b.t}</Link> · {x.g}</p>
       <h1>{x.t}</h1>
-      <p className="sub"><span className={x.side === "aplus" ? "tag ap" : "tag"}>{x.side === "aplus" ? "A+" : "DOYSE"}</span>{x.n && ` ${x.n.replace(/\*\*/g, "")}`}</p>
+      <p className="sub"><span className={x.side === "aplus" ? "tag ap" : "tag"}>{x.side === "aplus" ? "A+" : "Doyse"}</span>{x.n && ` ${x.n.replace(/\*\*/g, "")}`}</p>
       {x.side === "aplus" && aplusOff() && <div className="err">{APLUS_OFF_MSG}</div>}
       <AmalForm x={x} over={x.side === "doyse" ? AMAL_FIELD[x.a] : undefined} danger={XAVF[x.x]} confirm={needsConfirm(x)} />
     </>

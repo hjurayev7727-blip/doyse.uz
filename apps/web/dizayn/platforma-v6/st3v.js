@@ -92,7 +92,7 @@ function vOutline(k) {
     })
     .join('')}</ol></aside>`;
 }
-/* DOYSE video qatlami (ustoz.js): Creator qo'shgan YouTube videolari va video ichidagi savollar — shu sahifada ham */
+/* Doyse video qatlami (ustoz.js): Creator qo'shgan YouTube videolari va video ichidagi savollar — shu sahifada ham */
 // 15.11: Creator videosi (guruhiga) — umumiydan ustun
 const ytV = k => VIDM?.[k] || VID?.[k];
 const hasV = k => !!(VD3[k] || ytV(k));

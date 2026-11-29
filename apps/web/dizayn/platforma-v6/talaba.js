@@ -1,4 +1,4 @@
-/* ---------- 14.11.2026: TALABA «DOSYE STOLI» (24 + 20 + 20-poll; namuna DOYSE/TALABA-DOSYE-NAMUNA-v3-1411.html tasdiqlangan).
+/* ---------- 14.11.2026: TALABA «DOSYE STOLI» (24 + 20 + 20-poll; namuna Doyse/TALABA-DOSYE-NAMUNA-v3-1411.html tasdiqlangan).
    Stol: chapda karta (tizim tanlaydi: jonli dars → vazifa muddati → mavzu davomi → takror) + kod maydoni, o'ngda izometrik kabinet
    (unvonga qarab boyiydi). Ostida (20.11): Fanlar (4 + «Hamma fanlar»), Mashq maydoni, Dosyelarim.
    Dosye = ustoz darsi (o'tkazish, src/dosye.mjs) yoki fan mavzusi; ichi — ustoz tasmasi (o'qish rejimi), o'tilgan bosqichga muhr.
@@ -328,7 +328,7 @@
   let IMP = 0;
   const imp = (txt, cls = '') => {
     const id = 'dsyim' + ++IMP;
-    return `<svg class="dsy-imp ${cls}" viewBox="0 0 120 120" aria-label="${txt}"><defs><path id="${id}" d="M60 60m-41 0a41 41 0 1 1 82 0a41 41 0 1 1-82 0"/></defs><circle cx="60" cy="60" r="55" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="60" cy="60" r="30" fill="none" stroke="currentColor" stroke-width="2.5"/><text font-size="12" font-weight="900" fill="currentColor"><textPath href="#${id}" textLength="250" lengthAdjust="spacing">${txt} · DOYSE · ${txt} · DOYSE ·</textPath></text><path d="M46 61l10 10 19-22" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    return `<svg class="dsy-imp ${cls}" viewBox="0 0 120 120" aria-label="${txt}"><defs><path id="${id}" d="M60 60m-41 0a41 41 0 1 1 82 0a41 41 0 1 1-82 0"/></defs><circle cx="60" cy="60" r="55" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="60" cy="60" r="30" fill="none" stroke="currentColor" stroke-width="2.5"/><text font-size="12" font-weight="900" fill="currentColor"><textPath href="#${id}" textLength="250" lengthAdjust="spacing">${txt} · Doyse · ${txt} · Doyse ·</textPath></text><path d="M46 61l10 10 19-22" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   };
   const SEAL = `<svg class="dsy-tool" viewBox="0 0 100 110"><path d="M38 12h24v30l8 22H30l8-22z" fill="#B4231B" ${NV}/><rect x="20" y="64" width="60" height="16" rx="5" fill="#1D1C19" ${NV}/><rect x="12" y="86" width="76" height="14" rx="5" fill="#fff" ${NV}/></svg>`;
 

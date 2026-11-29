@@ -1,4 +1,4 @@
-// DOYSE — Doska (09.10 kech, docs/QARORLAR-DOSKA.md): o'qituvchi noutbukida oddiy Chrome → doyse.uz/doska → HDMI → interaktiv panel.
+// Doyse — Doska (09.10 kech, docs/QARORLAR-DOSKA.md): o'qituvchi noutbukida oddiy Chrome → doyse.uz/doska → HDMI → interaktiv panel.
 // Telegram ham, parol ham noutbukka yozilmaydi: doska 4 raqamli kod ko'rsatadi, ustoz telefonida (Panel → Profil → «Doskani ulash») kiritadi.
 // Doska kaliti (tk_, {e, t, dk:1}) — faqat seminar yurituvchi amallar (DK_A): o'z guruhlari xonalari, savollar banki, guruh sozlamasi.
 // Pul, odamlar, xabar, sozlamalar, arxiv — yopiq. Muddat — semestr oxiri; «Uzish» kalitni darhol o'chiradi.

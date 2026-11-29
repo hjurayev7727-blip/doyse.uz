@@ -1,8 +1,8 @@
-/* DOYSE v30 (10.10.2026, docs/QARORLAR-FAN-ALMASHTIRISH.md, namuna dizayn/fanlar/almashtirish.html) — talaba ilovasining oxirgi qatlami:
+/* Doyse v30 (10.10.2026, docs/QARORLAR-FAN-ALMASHTIRISH.md, namuna dizayn/fanlar/almashtirish.html) — talaba ilovasining oxirgi qatlami:
    • Bosh tepasida fan chipi «⚖ Jinoyat huquqi ▾» → pastdan fanlar ro'yxati, 1 bosishda o'tadi (#1); o'tishda fan rangidagi parda (#4)
    • Yozilmagan fan → A+ uslubidagi 2 sahifali tanishtiruv (#3, #14): emblema + raqamlar → bitta haqiqiy savol → «Fanga qo'shilish»
    • «Tez kunda» fan → «🔔 Ochilganda xabar ber» (#15); Talaba ko'zida hamma fan, sinovdagilari ham (#16)
-   • Markazda DOYSE imzo tugmasi (logo — sariq papka): yangiliklar karuseli, lenta + HAMKOR kartalari, TOP-10, do'st, Premium, kanal
+   • Markazda Doyse imzo tugmasi (logo — sariq papka): yangiliklar karuseli, lenta + HAMKOR kartalari, TOP-10, do'st, Premium, kanal
    • Profil → «Fanlarim» kartochkalari; «Mehmon» talabaga guruh tanlash kartasi; Telegram tepa/pastki paneli fan rangida
    talaba.html dagi umumiy yordamchilar: $, esc, api, ME, KO, TGW, sv, ld, go, show, vib, closeSheet, premSheet, refOpen, normName. */
 (() => {
@@ -64,13 +64,13 @@
     '.v3Id .nm{font-weight:900;font-size:22px}.v3Id .sb{font-size:13.5px;font-weight:700;opacity:.88;margin-top:2px}.v3Id .kp{display:flex;gap:8px;margin-top:14px}' +
     '.v3Id .kp div{flex:1;background:rgba(255,255,255,.3);border-radius:14px;padding:8px 4px;text-align:center}.v3Id .kp b{display:block;font-weight:900;font-size:15px}.v3Id .kp small{font-size:11px;font-weight:700}' +
     '.v3Bar{height:6px;border-radius:6px;background:rgba(255,255,255,.35);margin-top:12px;overflow:hidden}.v3Bar i{display:block;height:100%;background:rgba(0,0,0,.35)}.v3Nx{font-size:11.5px;font-weight:700;opacity:.8;margin-top:5px}' +
-    /* markaziy DOYSE tugmasi */
+    /* markaziy Doyse tugmasi */
     '#navIn .nbt.v3Dz{position:relative;overflow:visible}#navIn .v3Em{display:block;margin:-30px auto 2px;width:58px;height:58px;border-radius:50%;padding:3px;background:conic-gradient(var(--v3a),var(--v3d),var(--v3a));box-shadow:0 10px 22px -6px rgba(24,23,21,.55);position:relative}' +
     '#navIn .v3Em>span{width:100%;height:100%;border-radius:50%;background:#0B0B0A;display:grid;place-items:center}#navIn .v3Bd{position:absolute;top:-3px;right:-3px;min-width:20px;height:20px;border-radius:10px;background:#E5484D;color:#fff;font-weight:800;font-size:11px;display:grid;place-items:center;padding:0 5px;border:2px solid #fff}' +
     '#navIn .v3Em svg{width:34px!important;height:30px!important;stroke:none!important}#navIn .v3Em svg path{fill:#E8B84A!important;stroke:none!important}#navIn .v3Em svg rect{fill:#0B0B0A!important;stroke:none!important}' +
     /* eski tepa panel (logo + chiplar) — fan chipi va sahifa sarlavhalari uni almashtirdi */
     '#top{display:none!important}' +
-    /* DOYSE tabi */
+    /* Doyse tabi */
     '#doy .v3Lg{display:flex;align-items:center;justify-content:space-between;margin:8px 2px 14px}#doy .v3Lg b{font-weight:900;font-size:25px;letter-spacing:5px}#doy .v3Lg small{color:var(--dim);font-weight:700;font-size:12.5px}' +
     '.v3Car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -16px;padding:0 16px 4px;scroll-padding:0 16px;scrollbar-width:none}.v3Car::-webkit-scrollbar{display:none}' +
     '.v3Ns{flex:none;width:100%;min-height:190px;border-radius:24px;padding:18px;color:#fff;scroll-snap-align:start;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 6px 0 rgba(0,0,0,.18)}' +
@@ -522,7 +522,7 @@ async function v3Intro(fid) {
     '<div class="em"><div class="glow"></div><div class="rg b"></div><div class="rg"></div><div class="big">' +
     d.ic +
     '</div></div>' +
-    '<div><div class="kick">DOYSE · yangi fan</div><h1>' +
+    '<div><div class="kick">Doyse · yangi fan</div><h1>' +
     nm +
     '</h1><p class="lead">Kuniga 10 daqiqa — imtihonda ishonch. Har savol tagida qonun moddasi.</p>' +
     '<div class="stats"><div><b>' +
@@ -744,7 +744,7 @@ function v3HubCard() {
   const me = PREM && PREM.on;
   let h = row(
     'doyse',
-    'DOYSE',
+    'Doyse',
     me ? 'Premium' + (PREM.until ? ' ' + fmt(PREM.until) + 'gacha' : '') : 'Siz shu yerdasiz',
     V3LOGO.replace('width="34" height="30"', 'width="24" height="22"'),
     ['#24221f', '#0b0f14'],
@@ -795,7 +795,7 @@ function v3CopyId(el, code) {
   } catch (e) {}
 }
 
-/* ---------- markaziy DOYSE tabi ---------- */
+/* ---------- markaziy Doyse tabi ---------- */
 const V3PL = {
   aplus: {
     n: 'A+ Huquq',
@@ -813,7 +813,7 @@ const V3PL = {
   },
 };
 const V3LOGO =
-  '<svg viewBox="72 100 368 330" width="34" height="30" aria-label="DOYSE"><path fill="#E8B84A" d="M92 160a28 28 0 0 1 28-28h118a28 28 0 0 1 28 24v6h126a28 28 0 0 1 28 28v182a28 28 0 0 1-28 28H120a28 28 0 0 1-28-28z"/><rect x="117" y="225" width="279" height="31" rx="12" fill="#0B0B0A"/></svg>';
+  '<svg viewBox="72 100 368 330" width="34" height="30" aria-label="Doyse"><path fill="#E8B84A" d="M92 160a28 28 0 0 1 28-28h118a28 28 0 0 1 28 24v6h126a28 28 0 0 1 28 28v182a28 28 0 0 1-28 28H120a28 28 0 0 1-28-28z"/><rect x="117" y="225" width="279" height="31" rx="12" fill="#0B0B0A"/></svg>';
 let V3N = null;
 // Boshqa platforma — botning asosiy Mini App'i to'g'ridan (chat emas), bosh sahifasi (startapp=src_doyse — manba yoziladi)
 function v3Pl(k) {
@@ -892,7 +892,7 @@ function v3Doy() {
   let h =
     '<div class="v3Lg"><span style="display:flex;align-items:center;gap:10px">' +
     V3LOGO +
-    '<b>DOYSE</b></span><small>' +
+    '<b>Doyse</b></span><small>' +
     now.getUTCDate() +
     '-' +
     OY[now.getUTCMonth()] +
@@ -1041,7 +1041,7 @@ function v3CarAuto() {
 function v3Install() {
   if (v3Install.d) return;
   v3Install.d = 1;
-  // pastki menyu: Bosh · Tayyorlov · [DOYSE] · Dars · Profil
+  // pastki menyu: Bosh · Tayyorlov · [Doyse] · Dars · Profil
   const nav = v3$('navIn');
   if (nav && !v3$('v3Dz')) {
     const ms = nav.querySelector('[data-v="mashq"]'),
@@ -1065,7 +1065,7 @@ function v3Install() {
     d.innerHTML =
       '<span class="v3Em"><span>' +
       V3LOGO +
-      '</span><span class="v3Bd" id="v3Bd" style="display:none">0</span></span>DOYSE';
+      '</span><span class="v3Bd" id="v3Bd" style="display:none">0</span></span>Doyse';
     if (cl) nav.insertBefore(d, cl);
     else nav.appendChild(d);
   }
@@ -1095,7 +1095,7 @@ try {
 }
 
 /* ---------- natijani ulashish va Story (A+ dan, src/share.mjs) ---------- */
-// Kvadrat kartochka (chatga) va 9:16 (Story): fan rangida, katta natija, ism va fan; DOYSE logosi
+// Kvadrat kartochka (chatga) va 9:16 (Story): fan rangida, katta natija, ism va fan; Doyse logosi
 function v3Img(o, story) {
   const W = 1080,
     H = story ? 1920 : 1080,
@@ -1118,7 +1118,7 @@ function v3Img(o, story) {
   x.fill();
   const y0 = story ? 420 : 0;
   x.textAlign = 'center';
-  // logo (papka) + DOYSE
+  // logo (papka) + Doyse
   x.save();
   x.translate(W / 2 - 150, story ? 170 : 90);
   x.fillStyle = '#0B0B0A';
@@ -1135,7 +1135,7 @@ function v3Img(o, story) {
   x.fillStyle = '#fff';
   x.font = '900 64px system-ui,sans-serif';
   x.textAlign = 'left';
-  x.fillText('DOYSE', W / 2 - 40, story ? 232 : 152);
+  x.fillText('Doyse', W / 2 - 40, story ? 232 : 152);
   x.textAlign = 'center';
   x.fillStyle = 'rgba(255,255,255,.88)';
   x.font = '800 44px system-ui,sans-serif';

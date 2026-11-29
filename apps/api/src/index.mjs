@@ -1,5 +1,5 @@
 /**
- * DOYSE server v9 — Cloudflare Worker + D1 + Durable Objects.
+ * Doyse server v9 — Cloudflare Worker + D1 + Durable Objects.
  * POST https://doyse.uz/api, tanasi JSON: { a: "amal", ...parametrlar }. Admin amallari `tok` talab qiladi.
  * GET  /api?action=ping — holat. GET /api/ws?room=XXXXX[&role=t][&sid=...] — jonli seminar WebSocket'i.
  *
@@ -89,8 +89,8 @@ import { ADMIN_HAM, hamDaily } from './hamjamiyat.mjs';
 import { ADMIN_DHNGP, dhnGroupPosts } from './dhngp.mjs'; // 13.10: DHN guruhi jadvali (standart o'chiq)
 import { PUBLIC_PREMIUM, ADMIN_PREMIUM, paymeHandler, clickHandler, freeEndRemind } from './premium.mjs';
 import { PUBLIC_V33, v33Hourly } from './v33.mjs';
-import { PUBLIC_AP } from './apbridge.mjs'; // 16.11: A+ → DOYSE hamyon ko'prigi (server-server, APLUS_SSO_SECRET)
-import { ADMIN_APSYNC, apsyncRetry } from './apsync.mjs'; // 16.11: DOYSE Premium/VIP → A+ (navbat :30 da, backfill apsync.all)
+import { PUBLIC_AP } from './apbridge.mjs'; // 16.11: A+ → Doyse hamyon ko'prigi (server-server, APLUS_SSO_SECRET)
+import { ADMIN_APSYNC, apsyncRetry } from './apsync.mjs'; // 16.11: Doyse Premium/VIP → A+ (navbat :30 da, backfill apsync.all)
 import { PUBLIC_AV, avGet, cardGet, voiceGet } from './avatar.mjs'; // 27.11: Mini App profil rasmi (R2 av/)
 import { PUBLIC_M6, m6Hourly } from './mini6.mjs'; // 16.11: Mini App v6 (docs/MINI6-REJA.md) — tarif, mavzu testi, jokerlar, do'stlar, asinxron duel, taqvim, guruh kartasi, Sud zali   // v33 (docs/API-v33-S1.md): unvon, coin/do'kon, serial, Xato kitobi, Bugungi vazifa, juft seriya, simulyator
 export { RoomHub } from './hub.mjs';
@@ -589,7 +589,7 @@ const app = {
       b.init = s && env.BOT_TOKEN ? await signInitData(env.BOT_TOKEN, { id: s.tg, first_name: s.name }) : '';
     }
     // 25.11 (yagona Mini App, TELEFON-BITTA-ILOVA): @aplushuquq_bot ham mini.doyse.uz ni ochadi — uning imzosi (APLUS_BOT_TOKEN)
-    // shu yerda DOYSE bot imzosiga o'giriladi; tg.* amallari bitta bo'lib qoladi. Telegram ID ikkala botda bir xil.
+    // shu yerda Doyse bot imzosiga o'giriladi; tg.* amallari bitta bo'lib qoladi. Telegram ID ikkala botda bir xil.
     // _bot — mijozdan kelgani e'tiborga olinmaydi; tg.auth uni «ap:1» qilib qaytaradi (rejim tanlovi uchun).
     b._bot = '';
     if (
@@ -729,7 +729,7 @@ async function onceCron(S) {
     console.error('fix_v3', e?.stack || e);
     await logErr(S, 'fix_v3', e);
   }
-  // v32: bot menyusi — faqat «DOYSE»; 16.11 (bot_v6): umumiy menyu tugmasi — qayta: miniUrl (mini.doyse.uz)
+  // v32: bot menyusi — faqat «Doyse»; 16.11 (bot_v6): umumiy menyu tugmasi — qayta: miniUrl (mini.doyse.uz)
   try {
     if (env.BOT_TOKEN && env.TG_SECRET && !(await has('bot_v6'))) {
       const r = await ADMIN_TG['tg.setup'](S, {});
@@ -738,28 +738,28 @@ async function onceCron(S) {
   } catch (e) {
     console.error('bot_v6', e?.stack || e);
   }
-  // v22 (09.10): admin/ustoz chatlaridagi «SHTAB» chap tugmasi → hammaga «DOYSE» (rolga qarab panel yoki talaba ilovasi)
+  // v22 (09.10): admin/ustoz chatlaridagi «SHTAB» chap tugmasi → hammaga «Doyse» (rolga qarab panel yoki talaba ilovasi)
   try {
     if (env.BOT_TOKEN && !(await has('mb_v22'))) {
       const { results } = await S.db.prepare("SELECT tg FROM tg_user WHERE r IN ('t', 'w') AND blocked = 0").all();
       for (const u of results)
         await tgApi(env, 'setChatMenuButton', {
           chat_id: u.tg,
-          menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: miniUrl(env) } },
+          menu_button: { type: 'web_app', text: 'Doyse', web_app: { url: miniUrl(env) } },
         }).catch(() => {});
       await S.set('mb_v22', { t: Date.now(), n: results.length });
     }
   } catch (e) {
     console.error('mb_v22', e?.stack || e);
   }
-  // 16.11 kech (egasi): ustoz/admin chatlaridagi «DOYSE» menyusi panel edi (16.11 kunduzi) → qayta Mini App, talabadek
+  // 16.11 kech (egasi): ustoz/admin chatlaridagi «Doyse» menyusi panel edi (16.11 kunduzi) → qayta Mini App, talabadek
   try {
     if (env.BOT_TOKEN && !(await has('mb_v23'))) {
       const { results } = await S.db.prepare("SELECT tg FROM tg_user WHERE r IN ('t', 'w') AND blocked = 0").all();
       for (const u of results)
         await tgApi(env, 'setChatMenuButton', {
           chat_id: u.tg,
-          menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: miniUrl(env) } },
+          menu_button: { type: 'web_app', text: 'Doyse', web_app: { url: miniUrl(env) } },
         }).catch(() => {});
       await S.set('mb_v23', { t: Date.now(), n: results.length });
     }

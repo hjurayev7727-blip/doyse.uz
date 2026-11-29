@@ -130,6 +130,6 @@ describe("e'lonlar", () => {
 
   it("noto'g'ri amal (oddiy sayt havolasi) qabul qilinmaydi — faqat ilova yo'li yoki Mini App", async () => {
     await expect(db.query(`insert into public.announcements (title, action) values ('Havola', 'https://doyse.uz')`)).rejects.toThrow(/check/);
-    await db.query(`insert into public.announcements (title, action) values ('DOYSE', 'tg:doyse_uz_bot?startapp=src_aplus')`);
+    await db.query(`insert into public.announcements (title, action) values ('Doyse', 'tg:doyse_uz_bot?startapp=src_aplus')`);
   });
 });

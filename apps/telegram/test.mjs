@@ -87,7 +87,7 @@ for (const [a, b] of M6P) {
   const c = ctx.m6cyr;
   for (const [a, b] of [['O‘zbekiston', 'Ўзбекистон'], ['shahar choy', 'шаҳар чой'], ['yo‘l', 'йўл'], ['yoshlar yangi', 'ёшлар янги'], ['ma’lumot', 'маълумот'],
     ['ega emas', 'эга эмас'], ['konstitutsiya', 'конституция'], ['ketsa', 'кетса'], ['g‘alaba', 'ғалаба'], ['SHAHAR', 'ШАҲАР'], ['JK 4-m. 2-q.', 'ЖК 4-м. 2-қ.'],
-    ['https://doyse.uz/#/live', 'https://doyse.uz/#/live'], ['DOYSE Premium', 'DOYSE Премиум'], ['poeziya', 'поэзия'], ['Yangi ko‘rinish', 'Янги кўриниш'],
+    ['https://doyse.uz/#/live', 'https://doyse.uz/#/live'], ['Doyse Premium', 'Doyse Премиум'], ['poeziya', 'поэзия'], ['Yangi ko‘rinish', 'Янги кўриниш'],
     // 16.11: ts → ц istisnolari (bankdagi huquqiy atamalar) va -siz/-sin/-sa qo‘shimchalari
     ['retsidiv', 'рецидив'], ['retsidivist', 'рецидивист'], ['protsessual', 'процессуал'], ['protsess', 'процесс'], ['sotsial', 'социал'], ['sotsiologik', 'социологик'],
     ['litsenziya', 'лицензия'], ['genotsid', 'геноцид'], ['pretsedent', 'прецедент'], ['munitsipal', 'муниципал'], ['benefitsiar', 'бенефициар'], ['politsiya', 'полиция'],
@@ -168,7 +168,7 @@ for (const [a, b] of M6P) {
   assert.match(js, /hm\?!!x\.me:/, 'reytingda «Siz» — top.me');
   assert.doesNotMatch(js, /sudrem:e=>A\.join/, 'Eslatma Qatnashaman bilan bir xil');
   assert.doesNotMatch(js, /Millioner|Viktorina|Xotira'/, 'yolg‘on o‘yin tanlovi');
-  assert.doesNotMatch(js, /DOYSE Premium'\]|'DOYSE Premium<\/span>'\+\(why/, 'to‘lov sarlavhasi tarifga mos');
+  assert.doesNotMatch(js, /Doyse Premium'\]|'Doyse Premium<\/span>'\+\(why/, 'to‘lov sarlavhasi tarifga mos');
   assert.match(js, /Pul avtomatik yechilmaydi/, 'kafolat satri');
   assert.match(js, /Odatiy narx — kurs va material qiymati asosida belgilangan\. Bugungi narx Toshkent vaqti bilan 23:59 gacha amal qiladi\./, 'huquqiy izoh (NARX-SPEC 7)');
   assert.match(js, /if\(!e\)return clearInterval\(PT\)/, 'oyna yopilganda taymer to‘xtaydi');
@@ -185,7 +185,7 @@ for (const [a, b] of M6P) {
   assert.match(js, /if\(NE\.home\)return netE\('home',NE\.home\)/, 'v33.home yiqilsa Bosh da xato + Qayta urinish');
   assert.match(js, /const eb=NE\.home\?netE\('home',NE\.home\)/, 'Profilda ham');
   assert.match(js, /Keyingi musobaqa hali e’lon qilinmagan/, 'Sud zali: e’lon qilinmagan holat');
-  assert.match(js, /if\(SH\.length\)\{h\+='<div class="h2">DOYSE Shop/, 'bo‘sh do‘kon yashirilsin');
+  assert.match(js, /if\(SH\.length\)\{h\+='<div class="h2">Doyse Shop/, 'bo‘sh do‘kon yashirilsin');
   assert.match(js, /if\(!lv&&!bo\)return ''/, 'sinov natijasida bo‘sh karta yo‘q');
   assert.doesNotMatch(js, /#\/abituriyent/, 'A+ davom etish ilova ichida');
   assert.match(js, /shop:\[0,'y9shop'\]/, 'kanal «Do‘kon» tugmasi do‘konni ochadi');
@@ -199,13 +199,13 @@ assert.match(html, /window\.M6=true;/, 'M6 doim yoqiq');
   const ctx = vm.createContext({ URLSearchParams });
   vm.runInContext(fs.readFileSync(path.join(DIST, 'm6.js'), 'utf8'), ctx);
   const md = ctx.m6mode;
-  assert.equal(md('?rejim=sert', { tg: 1 }), 'sert', '?rejim=sert — DOYSE botda ham sertifikat');
+  assert.equal(md('?rejim=sert', { tg: 1 }), 'sert', '?rejim=sert — Doyse botda ham sertifikat');
   assert.equal(md('?rejim=fan', { tg: 1, ap: 1 }), 'fan', '?rejim=fan — A+ botda ham fanlar');
   assert.equal(md('?sp=sert', { tg: 1 }), 'sert', 'startapp=sert');
   assert.equal(md('?sp=aplus_x1', {}), 'sert', 'startapp=aplus_…');
   assert.equal(md('?sp=doyse', { tg: 1, ap: 1 }), 'fan', 'startapp=doyse');
   assert.equal(md('', { tg: 1, ap: 1 }), 'sert', 'A+ bot ochdi — Milliy sertifikat');
-  assert.equal(md('', { tg: 1, ls: 'sert' }), 'fan', 'DOYSE bot ochdi — Yuridik fanlar (saqlangan tanlovdan ustun)');
+  assert.equal(md('', { tg: 1, ls: 'sert' }), 'fan', 'Doyse bot ochdi — Yuridik fanlar (saqlangan tanlovdan ustun)');
   assert.equal(md('', { ls: 'sert' }), 'sert', 'brauzer: oxirgi tanlov eslab qolinadi');
   assert.equal(md('', { ls: 'xyz' }), 'fan', 'noto‘g‘ri saqlangan qiymat — fan');
   assert.equal(md('?hub=daily&sp=hub_daily', { ls: 'sert' }), 'sert', 'hub havolasi rejimni o‘zgartirmaydi');

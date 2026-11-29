@@ -317,7 +317,7 @@ async function afterAct(S, pk, before, after) {
 // 12.11 (qaror 27): nishonlar odamga — bir Telegram akkauntning hamma fan profillari yig'iladi (eng erta olingan sana)
 export const badgeSql = (S, pk) =>
   S.db.prepare(`SELECT b, MIN(ts) ts FROM badge WHERE pk IN ${PKS} GROUP BY b ORDER BY ts`).bind(pk);
-// 26.11 (DOY-0027, 3d): A+ nishonlari shu bazada (user_badges) — odamning nishonlariga qo'shiladi. Bir xil yutuq DOYSE kodiga
+// 26.11 (DOY-0027, 3d): A+ nishonlari shu bazada (user_badges) — odamning nishonlariga qo'shiladi. Bir xil yutuq Doyse kodiga
 // (takrorsiz, eng erta sana), faqat A+ dagisi — A+ nomi bilan 'ap_<code>'. A+ jadvallari yo'q baza — o'zgarishsiz.
 export const AP_BADGE = {
   first_test: 'first',
@@ -391,7 +391,7 @@ export const msgOf = (chat, text, kb) => ({
   m: 'sendMessage',
   p: { chat_id: chat, text, parse_mode: 'HTML', disable_web_page_preview: true, ...(kb ? { reply_markup: kb } : {}) },
 });
-// 16.11 (egasi qarori 6): hamma kind bitta umumiy me'yorda — xabarcap.capTakeTg (DOYSE + A+ birga kuniga 3, tunda jim).
+// 16.11 (egasi qarori 6): hamma kind bitta umumiy me'yorda — xabarcap.capTakeTg (Doyse + A+ birga kuniga 3, tunda jim).
 // 'must' — jonli tadbir (seminar hisoboti, musobaqa boshlanishi) → 'seminar' istisnosi; 'promo' — faqat bugun xabar olmaganga; qolgani ('norm', 'imp', 'core') — umumiy 3 ta
 export const capTake = (S, tg, kind = 'norm') => capTakeTg(S, tg, kind === 'must' ? 'seminar' : kind);
 export async function capSend(S, tg, items, kind = 'norm') {

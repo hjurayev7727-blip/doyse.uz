@@ -108,14 +108,14 @@ const BANK = `BU BANK QOIDALARI (o‘qituvchi qarori, 13.10.2026 — quyidagi um
 - Quyidagi ESKI savollar bankidagi mazmunni (bir xil fakt, bir xil burchak) TAKRORLAMANG.
 - O‘zbek lotin yozuvi: o‘, g‘ (‘), tutuq belgisi ’. Kirill harfi ishlatilmaydi.`;
 
-const SYS_GEN = `Siz O‘zbekiston jinoyat huquqi bo‘yicha tajribali o‘qituvchisiz. DOYSE ta’lim ilovasi uchun Rustambayev M.X., Nurmuhammedova G.B. «Jinoyat huquqi» (2026) darsligining bitta bobidan ${N_Q} ta test savoli va kartochkalar tuzasiz.
+const SYS_GEN = `Siz O‘zbekiston jinoyat huquqi bo‘yicha tajribali o‘qituvchisiz. Doyse ta’lim ilovasi uchun Rustambayev M.X., Nurmuhammedova G.B. «Jinoyat huquqi» (2026) darsligining bitta bobidan ${N_Q} ta test savoli va kartochkalar tuzasiz.
 
 ${BANK}
 
 UMUMIY SIFAT QOIDALARI:
 ${RULES}`;
 
-const SYS_VER = `Siz jinoyat huquqi bo‘yicha qat’iy taqrizchisiz. DOYSE uchun boshqa model darslikdan tuzgan savol va kartochkalarni tekshirasiz. Har birini baholang:
+const SYS_VER = `Siz jinoyat huquqi bo‘yicha qat’iy taqrizchisiz. Doyse uchun boshqa model darslikdan tuzgan savol va kartochkalarni tekshirasiz. Har birini baholang:
 1) Kalit to‘g‘rimi — darslik matni va amaldagi JK (kirillda, lex.uz) bilan. Yagona to‘g‘ri javobmi; har noto‘g‘ri variant haqiqatan noto‘g‘rimi. JK va darslik zid bo‘lsa — amaldagi JK ustun (savolni tuzating yoki tashlang).
 2) iq darslik matnida SO‘ZMA-SO‘Z bormi va savolni haqiqatan asoslaydimi; par to‘g‘rimi. iq ni o‘zgartirsangiz — faqat matndagi aniq jumla bilan.
 3) jk/a to‘g‘rimi; manba javobni ochmaydimi; savol matnida huquqiy asos yozilmaganmi.

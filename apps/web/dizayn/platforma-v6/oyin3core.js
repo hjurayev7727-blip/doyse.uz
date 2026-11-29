@@ -130,7 +130,7 @@ window.Oyin3 = env => {
     const on = O3.sel.has(s.id);
     return (
       `<div class="o3card${on ? ' on' : ''}"><button class="o3ck" data-o3ck="${s.id}" aria-pressed="${on}" aria-label="Aralashtirishga qo‘shish">${on ? '✓' : '+'}</button>` +
-      `<button class="o3cb" data-o3set="${s.id}">${cov3(s)}<span class="o3bd"><b>${h(s.title)}</b><small>${s.n || 10} savol · DOYSE</small></span></button></div>`
+      `<button class="o3cb" data-o3set="${s.id}">${cov3(s)}<span class="o3bd"><b>${h(s.title)}</b><small>${s.n || 10} savol · Doyse</small></span></button></div>`
     );
   }
   function page3() {

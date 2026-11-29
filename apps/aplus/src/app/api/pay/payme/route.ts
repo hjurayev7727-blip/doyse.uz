@@ -6,8 +6,8 @@ import { secretEquals } from "@/lib/secure-compare";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 
 /**
- * Payme Merchant API (JSON-RPC) — DOYSE uzatgan so'rovlar. Payme kalitini DOYSE tekshiradi,
- * bu yerda faqat DOYSE'ning uzatish kaliti (X-Payme-Forward) tekshiriladi.
+ * Payme Merchant API (JSON-RPC) — Doyse uzatgan so'rovlar. Payme kalitini Doyse tekshiradi,
+ * bu yerda faqat Doyse'ning uzatish kaliti (X-Payme-Forward) tekshiriladi.
  * Payme har doim HTTP 200 kutadi — xatolar JSON-RPC "error" ichida qaytadi.
  */
 export async function POST(request: NextRequest) {

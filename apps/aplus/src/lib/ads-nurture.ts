@@ -27,7 +27,7 @@ export async function sendAdsNurture(): Promise<number> {
   ]);
   const base = {
     proof: { mocks: mocks.count ?? 0, high: high.count ?? 0 }, seats: (seats.data ?? []) as NurtureCtx["seats"],
-    // 16.11 (9-poll): A+ tariflari ko'rinmaydi — ularga −20% promo (premium48) yuborilmaydi; Premium — DOYSE narxida
+    // 16.11 (9-poll): A+ tariflari ko'rinmaydi — ularga −20% promo (premium48) yuborilmaydi; Premium — Doyse narxida
     premiumPrices: [] as NurtureCtx["premiumPrices"],
   };
   const site = env().NEXT_PUBLIC_SITE_URL;

@@ -44,7 +44,7 @@ const TF = O(['title', 'cats', 'cards'], { title: S(), cats: A(S()), cards: A(TC
 const SET = O(['boron', 'juft', 'mos', 'tasnif'], { boron: A(BQ), juft: A(JF), mos: A(MP), tasnif: A(TF) });
 const VER = O(['ok', 'why', 'set'], { ok: { type: 'boolean' }, why: S(), set: SET });
 
-const RULES = `QOIDALAR (o‘qituvchi qarori, 13.10.2026): DOYSE o‘yinlari uchun YANGI kontent, shu mavzudan.
+const RULES = `QOIDALAR (o‘qituvchi qarori, 13.10.2026): Doyse o‘yinlari uchun YANGI kontent, shu mavzudan.
 - boron (⚡ Bo‘ron — tezkor savol poygasi, har savolga bir necha soniya): aniq 20 ta. Savol ≤ 110 belgi, bitta aniq fakt yoki qoida; 3–4 variant, har biri ≤ 40 belgi; o[0] — to‘g‘ri (server aralashtiradi). e ≤ 160 belgi izoh.
 - juft (🔗 Juftlash, bitta ekranga sig‘ishi kerak): aniq 7 to‘plam × 3 juft. title — «Qoida ↔ tushuncha» kabi; pairs — [chap, o‘ng]: chap — qisqa qoida/vaziyat (≤ 60 belgi), o‘ng — tushuncha/modda (≤ 30 belgi); bir to‘plamda o‘ng tomonlar takrorlanmasin.
 - mos (🧩 Moslashtirish): aniq 10 ta «atama ↔ ta’rif»: a — atama (≤ 40 belgi), b — darslik/JK bo‘yicha QISQA ta’rif (≤ 60 belgi, atama so‘zi ta’rifda takrorlanmasin). MAVJUD juftliklarni takrorlamang (ro‘yxat quyida).

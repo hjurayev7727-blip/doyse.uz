@@ -1,4 +1,4 @@
-// DOYSE v11: quiz-polllar, faollik/streak, nishonlar, kunlik ish, imtihon, kartochkalar, musobaqa, duel, detektiv, referal, eslatmalar, limit, Lidlar.
+// Doyse v11: quiz-polllar, faollik/streak, nishonlar, kunlik ish, imtihon, kartochkalar, musobaqa, duel, detektiv, referal, eslatmalar, limit, Lidlar.
 const { DK: DK_ } = await import('../src/darslik_data.mjs'),
   CARDS_N = 150 + DK_.length; // 13.10: darslik kartochkalari ham
 // Oldindan: sh test/reset.sh; wrangler dev --local --test-scheduled --port 8787 (.dev.vars bilan).
@@ -737,7 +737,7 @@ ok(r.reg === 1, "ro'yxat eslatmasi", r);
 await sleep(1500);
 ok(
   to(6500, 'sendMessage', n0).some(m => m.reply_markup?.inline_keyboard?.[0]?.[0]?.web_app),
-  'qadamdan davom (v30: telefon o‘rniga «DOYSE ni ochish» — ro‘yxat ilovada)',
+  'qadamdan davom (v30: telefon o‘rniga «Doyse ni ochish» — ro‘yxat ilovada)',
 );
 r = await A({ a: 'engage.run', h: 15 });
 ok(r.reg === 0, 'bir marta');

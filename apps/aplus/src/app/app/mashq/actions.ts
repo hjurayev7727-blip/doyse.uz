@@ -130,7 +130,7 @@ export async function finishPractice(attemptId: string) {
     }
   }
   await awardBadges(userId);
-  // v8: to'g'ri javob — 1 tanga (DOYSE hamyoni, urinishga bir marta); duel — natija va g'olibga tanga
+  // v8: to'g'ri javob — 1 tanga (Doyse hamyoni, urinishga bir marta); duel — natija va g'olibga tanga
   const tg = profile.telegram_id;
   const [coins] = await Promise.all([
     (fin?.correct_count ?? 0) > 0 ? earnCoins(userId, tg, fin?.correct_count ?? 0, `att_${attemptId.replace(/-/g, "")}`).catch(() => 0) : 0,
@@ -138,7 +138,7 @@ export async function finishPractice(attemptId: string) {
     fin?.label === "duel" ? settleDuel(attemptId, (t, n, key, u) => earnCoins(u, t, n, key), (u, html, path) => notifyUser(u, html, { text: "⚔️ Natija", path })).catch(() => null) : null,
   ]);
   revalidatePath("/app"); // Bosh reja yangilansin (mijoz keshi, staleTimes)
-  // «+N tanga» natijada faqat haqiqatan berilgan bo'lsa (DOYSE profili yo'q / ko'prik yiqilgan — ko'rsatilmaydi)
+  // «+N tanga» natijada faqat haqiqatan berilgan bo'lsa (Doyse profili yo'q / ko'prik yiqilgan — ko'rsatilmaydi)
   const q = [trial ? "sinov=1" : "", coins ? `tanga=${coins}` : ""].filter(Boolean).join("&");
   redirect(`/app/mashq/s/${attemptId}/natija${q ? `?${q}` : ""}`);
 }
@@ -230,7 +230,7 @@ export async function askAiExplain(attemptId: string, questionId: number, questi
 /**
  * v8 jokerlari (faqat mashq rejimlarida, javob berilmagan savolga): 50/50 — ikkita noto'g'ri variant; «Modda» — manba qatori.
  * Mashqda javob baribir darhol ochiladi — sinov/musobaqa sirini ochmaydi. Urinishda har turdan birinchisi bepul,
- * keyingisi tangaga (DOYSE hamyoni: 50/50 — 10, Modda — 15; mini6.mjs JK bilan bir xil).
+ * keyingisi tangaga (Doyse hamyoni: 50/50 — 10, Modda — 15; mini6.mjs JK bilan bir xil).
  */
 type JokerRes = { gone?: number[]; hint?: string | null; err?: string; coin?: number; next: number };
 async function jokerTarget(attemptId: string, questionId: number) {

@@ -15,7 +15,7 @@ export async function runAmal(side: Side, a: string, form: Record<string, string
   try {
     if (side === "doyse") return await doyse(a, p, j);
     const r = await aplus(a, p);
-    // A+ yozuv amali — umumiy jurnalga (DOYSE gateway: kim, qachon, nima, oldin/keyin). A+ o'zi ham admin_log ga yozadi.
+    // A+ yozuv amali — umumiy jurnalga (Doyse gateway: kim, qachon, nima, oldin/keyin). A+ o'zi ham admin_log ga yozadi.
     if (x.w && !aplusOff()) await doyse("adm.jlog", { a, p, ok: r.err ? 0 : 1, err: r.err }, j).catch((e) => console.error("[jurnal]", e));
     return r;
   } catch (e) {
@@ -23,7 +23,7 @@ export async function runAmal(side: Side, a: string, form: Record<string, string
   }
 }
 
-// Chek rasmi (o'qish): DOYSE pay.photo — base64; A+ r.receipt — imzolangan havola
+// Chek rasmi (o'qish): Doyse pay.photo — base64; A+ r.receipt — imzolangan havola
 export async function chekRasm(side: Side, id: string, i = 0): Promise<{ src?: string; pdf?: boolean; err?: string }> {
   try {
     if (side === "doyse") {

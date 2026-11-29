@@ -4,7 +4,7 @@ export default function GlobalError({ retry }: { error: unknown; retry: () => vo
   return (
     <html lang="uz" data-theme="light">
       <body style={{ margin: 0, minHeight: "100dvh", display: "grid", placeItems: "center", background: "#F6F5F2", color: "#111", fontFamily: "system-ui, sans-serif" }}>
-        <title>Xatolik · DOYSE</title>
+        <title>Xatolik · Doyse</title>
         <main style={{ maxWidth: "26rem", padding: "1rem", textAlign: "center" }}>
           <h1 style={{ fontSize: "1.25rem", margin: "0 0 .5rem" }}>Sahifani ochib bo‘lmadi</h1>
           <p style={{ fontSize: ".875rem", color: "#4A4740", margin: "0 0 1rem" }}>Bizda vaqtinchalik nosozlik. Qayta urinib ko‘ring.</p>

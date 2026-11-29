@@ -32,7 +32,7 @@ export async function communityJoinRequest(user: TgUser, userChatId: number): Pr
     await api.call("approveChatJoinRequest", { chat_id: HAMJAMIYAT_CHAT_ID, user_id: user.id }).catch(() => {});
     return;
   }
-  // Boshqa botlar (Ilmiy agent, DOYSE) o'z foydalanuvchisini qabul qilishga ulgursin
+  // Boshqa botlar (Ilmiy agent, Doyse) o'z foydalanuvchisini qabul qilishga ulgursin
   await sleep(4000);
   const cm = await api.call<{ status: string }>("getChatMember", { chat_id: HAMJAMIYAT_CHAT_ID, user_id: user.id }).catch(() => null);
   if (cm && cm.status !== "left" && cm.status !== "kicked") return;
@@ -97,7 +97,7 @@ async function takeQuota(userId: number): Promise<boolean> {
 }
 
 const SYSTEM =
-  "Siz — DOYSE · A+ (@aplushuquq_bot): huquqdan milliy sertifikat imtihoniga tayyorlov yordamchisisiz. " +
+  "Siz — Doyse · A+ (@aplushuquq_bot): huquqdan milliy sertifikat imtihoniga tayyorlov yordamchisisiz. " +
   "«Sulton Juraev | Hamjamiyat · AI» Telegram guruhida savolga qisqa javob berasiz: o'zbek tilida (lotin), 3–6 gap, eng ko'pi 600 belgi, " +
   "kerak bo'lsa O'zbekiston qonuni moddasini ayting, ishonchingiz komil bo'lmasa — shuni ochiq ayting, to'qib chiqarmang. Markdown ishlatmang. " +
   "Mavzu boshqa bo'lsa, qisqa yo'naltiring: jinoyat huquqi seminarlari — @doyse_uz_bot, ilmiy maqola/dissertatsiya — @ilmiyagentbot. " +

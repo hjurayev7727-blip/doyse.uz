@@ -1,4 +1,4 @@
-// v3 (Mini App darajasi): Bugun va Pul ekranlari ma'lumoti. Faqat mavjud amallar: pn.today, pay.list, news.drafts, tch.reqs (DOYSE), r.payments, r.reports (A+).
+// v3 (Mini App darajasi): Bugun va Pul ekranlari ma'lumoti. Faqat mavjud amallar: pn.today, pay.list, news.drafts, tch.reqs (Doyse), r.payments, r.reports (A+).
 // Har tomon alohida o'qiladi: biri xato bersa ikkinchisi baribir ko'rinadi.
 import { aplus } from "./aplus.ts";
 import { doyse } from "./doyse.ts";
@@ -26,7 +26,7 @@ export const DAVR = { bugun: ["Bugun", 1], hafta: ["Hafta", 7], oy: ["Oy", 30] }
 export type Davr = keyof typeof DAVR;
 export type Bar = { d: string; doyse: number; aplus: number };
 
-// Davr bo'yicha tushum: jami (DOYSE / A+ alohida), kunlik ustunlar, shu davrdagi to'lovlar
+// Davr bo'yicha tushum: jami (Doyse / A+ alohida), kunlik ustunlar, shu davrdagi to'lovlar
 export function pulOf(rows: PRow[], davr: Davr, now = Date.now()) {
   const days = DAVR[davr][1], nb = davr === "oy" ? 30 : 7;
   const from = Date.parse(dayOf(now - (days - 1) * 864e5) + "T00:00:00+05:00");
@@ -49,7 +49,7 @@ export async function todayData() {
   const A: Alert[] = [];
   const add = (cnt: number, a: Omit<Alert, "k">) => { if (cnt > 0) A.push({ ...a, k: a.t }); };
   add(live.length, { t: `${live.length} ta jonli seminar ketyapti`, sub: live.some((x) => x.pend?.length) ? "kirish so'rovi bor" : undefined, href: "/seminar", c: "warn", ic: "play" });
-  add(n(pn.qr), { t: `${n(pn.qr)} ta yangi savol shikoyati (DOYSE)`, href: "/kontent?t=shikoyatlar", c: "warn", ic: "flag" });
+  add(n(pn.qr), { t: `${n(pn.qr)} ta yangi savol shikoyati (Doyse)`, href: "/kontent?t=shikoyatlar", c: "warn", ic: "flag" });
   add(arr(rep).length, { t: `${arr(rep).length} ta ochiq shikoyat (A+)`, href: "/kontent?t=shikoyatlar", c: "warn", ic: "flag" });
   add(arr(dr).length, { t: `${arr(dr).length} ta yangilik qoralamasi kutmoqda`, sub: "e'lon qilish yoki o'chirish", href: "/kontent?t=yangiliklar", c: "", ic: "doc" });
   add(arr(tq).length, { t: `${arr(tq).length} ta ustoz arizasi`, href: "/guruhlar?t=ustozlar", c: "", ic: "user" });

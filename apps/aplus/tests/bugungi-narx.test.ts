@@ -1,4 +1,4 @@
-// «Bugungi narx» (16.11): Toshkent 23:59:59 gacha taymer, chegirma foizi, DOYSE stats javobi va bot qatorlari.
+// «Bugungi narx» (16.11): Toshkent 23:59:59 gacha taymer, chegirma foizi, Doyse stats javobi va bot qatorlari.
 import { describe, expect, it } from "vitest";
 import { chegirma, hms, NARX_ZAXIRA, narxQatorlar, parseNarx, qolganSoniya } from "@/lib/bugungi-narx";
 

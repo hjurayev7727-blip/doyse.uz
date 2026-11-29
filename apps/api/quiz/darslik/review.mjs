@@ -54,7 +54,7 @@ const SCHEMA = {
   properties: { bad: { type: 'array', items: ITEM }, calc: { type: 'array', items: { type: 'string' } } },
 };
 
-const SYS = `Siz jinoyat huquqi bo‘yicha qat’iy taqrizchisiz. DOYSE ilovasining Umumiy qism mavzusidagi test savollari va kartochkalarini darslik (Rustambayev M.X., Nurmuhammedova G.B. «Jinoyat huquqi», 2026) va amaldagi JK bilan tekshirasiz. O‘qituvchi qarorlari:
+const SYS = `Siz jinoyat huquqi bo‘yicha qat’iy taqrizchisiz. Doyse ilovasining Umumiy qism mavzusidagi test savollari va kartochkalarini darslik (Rustambayev M.X., Nurmuhammedova G.B. «Jinoyat huquqi», 2026) va amaldagi JK bilan tekshirasiz. O‘qituvchi qarorlari:
 1) ZID: savol yoki kartochka darslikka yoki amaldagi JKga zid bo‘lsa — tuzating (cat "zid"). Faqat zid joy tuzatiladi; uslub, manba formati va to‘g‘ri savollar O‘ZGARMAYDI. Darslik va JK zid bo‘lsa — amaldagi JK ustun.
 2) MAXSUS: bu Umumiy qism mavzusi. Kalitni Maxsus qism moddasi (97-moddadan boshlab: aniq jinoyat tarkibi, uning sanksiyasi, kvalifikatsiya belgisi) hal qilsa — savolni Umumiy qism qolipida qayta yozing: u faqat shu mavzuning umumiy institutini tekshirsin (ayb, subyekt, bosqich, ishtirok, jazo turi va h.k.), Maxsus qism moddasi kalitga ta’sir qilmasin (vaziyatda «o‘g‘irlik» kabi oddiy misol qolishi mumkin). Iloji bo‘lmasa — drop. cat "maxsus".
 3) HISOB: ko‘p bosqichli raqamli hisob (jazolarni qo‘shish + almashtirish + muddat hisoblash kabi bir nechta qoida) — bir qadamli qilib soddalashtiring: faqat bitta qoida qo‘llansin. cat "hisob". Bir qadamli raqamli hisob savollari (to‘g‘ri bo‘lsa ham) id larini calc ga yozing (ularga qo‘shimcha vaqt beriladi).

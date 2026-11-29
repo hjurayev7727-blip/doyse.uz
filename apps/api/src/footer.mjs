@@ -11,7 +11,7 @@ const link = (k, text, url) =>
   `<tg-emoji emoji-id="${LOGO[k][0]}">${LOGO[k][1]}</tg-emoji><a href="${url}"><b>${text}</b></a>`;
 export const FOOTER =
   `${link('telegram', 'Sulton Juraev', 'https://t.me/huquq_jurayev')}   ${link('instagram', 'Sulton Juraev', 'https://instagram.com/huquq_juraev')}\n` +
-  `${link('aplus', 'A+', 'https://t.me/aplushuquq_bot?startapp=kanal')}   ${link('doyse', 'DOYSE', 'https://t.me/doyse_uz_bot?startapp=src_kanal')}   ` +
+  `${link('aplus', 'A+', 'https://t.me/aplushuquq_bot?startapp=kanal')}   ${link('doyse', 'Doyse', 'https://t.me/doyse_uz_bot?startapp=src_kanal')}   ` +
   link('ilmiy', 'Ilmiy agent', 'https://t.me/ilmiyagentbot?startapp=kanal');
 
 // HTML matn oxiriga qator qo'shadi (4096 belgidan oshsa — qatorsiz)

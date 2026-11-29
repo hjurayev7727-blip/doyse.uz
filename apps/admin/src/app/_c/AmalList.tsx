@@ -24,7 +24,7 @@ export function AmalList({ rows }: { rows: Row[] }) {
           <div className="card list">
             {shown.filter((r) => r.g === g).map((r) => (
               <Link key={r.href} href={r.href} className="li">
-                <span className={r.side === "aplus" ? "tag ap" : "tag"}>{r.side === "aplus" ? "A+" : "DOYSE"}</span>
+                <span className={r.side === "aplus" ? "tag ap" : "tag"}>{r.side === "aplus" ? "A+" : "Doyse"}</span>
                 <span className="li-t">{r.t}</span>
                 <code>{r.a}</code>
                 {r.xv && <span className={`xv ${r.xv.c}`}>{r.xv.t}</span>}

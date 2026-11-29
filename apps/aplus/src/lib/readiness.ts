@@ -21,7 +21,7 @@ export function readiness(rows: SkillRow[]): { pct: number; score: number; grade
 }
 
 /**
- * DOYSE prognoz bali (14.11 8-poll): oxirgi 3 ta yakunlangan variant o'rtachasi 70% + mashq readiness bali 30%.
+ * Doyse prognoz bali (14.11 8-poll): oxirgi 3 ta yakunlangan variant o'rtachasi 70% + mashq readiness bali 30%.
  * Variant yo'q — faqat readiness; ikkalasi ham yo'q (20 javobdan kam) — null.
  */
 export function forecast(mockScores: number[], rows: SkillRow[]): number | null {

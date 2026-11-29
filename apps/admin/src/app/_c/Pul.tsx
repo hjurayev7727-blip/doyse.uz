@@ -1,4 +1,4 @@
-// v3 «Pul» bloki (Mini App'dagi kabi): oltin tushum kartasi — Bugun / Hafta / Oy, DOYSE va A+ alohida, ustunli grafik; yonida shu davr to'lovlari.
+// v3 «Pul» bloki (Mini App'dagi kabi): oltin tushum kartasi — Bugun / Hafta / Oy, Doyse va A+ alohida, ustunli grafik; yonida shu davr to'lovlari.
 import Link from "next/link";
 import { fmt, oldin, qisqaKun, som } from "@/lib/fmt.ts";
 import type { PRow } from "@/lib/home.ts";
@@ -14,7 +14,7 @@ export function Bars({ bars }: { bars: Bar[] }) {
   return (
     <div className="vbars" role="img" aria-label={`${bars.length} kunlik tushum ustunlari`}>
       {bars.map((b, i) => { const t = b.doyse + b.aplus; return (
-        <div key={b.d} title={`${qisqaKun(b.d)}: DOYSE ${fmt(b.doyse)}, A+ ${fmt(b.aplus)} so'm`}>
+        <div key={b.d} title={`${qisqaKun(b.d)}: Doyse ${fmt(b.doyse)}, A+ ${fmt(b.aplus)} so'm`}>
           {t ? <>{b.aplus > 0 && <i className="a" style={{ height: `${(b.aplus / top) * 100}%` }} />}{b.doyse > 0 && <i style={{ height: `${(b.doyse / top) * 100}%` }} />}</> : <i className="z" />}
           {(few || i % 5 === 4 || i === bars.length - 1) && <span>{qisqaKun(b.d)}</span>}
         </div>
@@ -34,11 +34,11 @@ export function PulCard({ rows, davr, base, q = "" }: { rows: PRow[]; davr: Davr
         </nav>
       </div>
       <div className="kpi"><div className="pr">
-        <div><b>{fmt(p.doyse)}</b><span>DOYSE, so&apos;m</span></div>
+        <div><b>{fmt(p.doyse)}</b><span>Doyse, so&apos;m</span></div>
         <div><b>{fmt(p.aplus)}</b><span>A+, so&apos;m</span></div>
       </div></div>
       <Bars bars={p.bars} />
-      <p className="sub">{p.n ? `${p.n} ta to'lov. Ustunda oq — DOYSE, qora — A+.` : "Bu davrda to'lov yo'q."}</p>
+      <p className="sub">{p.n ? `${p.n} ta to'lov. Ustunda oq — Doyse, qora — A+.` : "Bu davrda to'lov yo'q."}</p>
     </section>
   );
 }

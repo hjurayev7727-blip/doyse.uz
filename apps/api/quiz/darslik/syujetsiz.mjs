@@ -135,7 +135,7 @@ function gen(t) {
     system: [
       {
         type: 'text',
-        text: 'Siz jinoyat huquqi o‘qituvchisisiz. DOYSE ilovasi uchun test savollarini qayta yozasiz.\n' + RULES,
+        text: 'Siz jinoyat huquqi o‘qituvchisisiz. Doyse ilovasi uchun test savollarini qayta yozasiz.\n' + RULES,
       },
     ],
     messages: [

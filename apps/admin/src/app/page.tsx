@@ -1,4 +1,4 @@
-// v3 «Bugun» (Mini App darajasi): oltin tushum kartasi va ko'rsatkichlar (DOYSE / A+ alohida), «Diqqat talab» ogohlantirishlari,
+// v3 «Bugun» (Mini App darajasi): oltin tushum kartasi va ko'rsatkichlar (Doyse / A+ alohida), «Diqqat talab» ogohlantirishlari,
 // «Javob kutmoqda» navbati joyida tugmalar bilan, so'nggi to'lovlar lentasi, jonli seminarlarga kirish so'rovlari, 14 kunlik tushum.
 import Link from "next/link";
 import { chart, delta, fmt, grName, kun, qisqaKun } from "@/lib/fmt.ts";
@@ -19,7 +19,7 @@ export default async function Home() {
   return (
     <>
       <div><h1>Bugun, {kun(Date.now())}</h1><p className="sub">{q.items.length ? `${q.items.length} ta ish javobingizni kutyapti` : "Javob kutayotgan ish yo'q"}</p></div>
-      {(err.doyse || err.aplus) && <p className="warn">{[err.doyse && `DOYSE: ${err.doyse}`, err.aplus && `A+: ${err.aplus}`].filter(Boolean).join(" · ")}</p>}
+      {(err.doyse || err.aplus) && <p className="warn">{[err.doyse && `Doyse: ${err.doyse}`, err.aplus && `A+: ${err.aplus}`].filter(Boolean).join(" · ")}</p>}
       <div className="kpis">{kpis.map((k, i) => <KpiCard key={k.l} k={k} gold={i === 0} ic={IC[i]!} />)}</div>
 
       <div className="split2">
@@ -30,7 +30,7 @@ export default async function Home() {
         <div style={{ display: "grid", gap: "var(--gap)", alignContent: "start" }}>
           <section className="card">
             <div className="hd"><h2>Diqqat talab</h2><span className={td.alerts.length ? "chip c-warn" : "chip c-ok"}>{td.alerts.length} ta</span></div>
-            {td.err && <p className="warn">DOYSE: {td.err}</p>}
+            {td.err && <p className="warn">Doyse: {td.err}</p>}
             {!td.alerts.length ? <p className="empty">Hammasi joyida.</p> : (
               <div className="alerts">{td.alerts.map((a) => (
                 <Link key={a.k} href={a.href} className={`al ${a.c}`}><Ic n={a.ic} c={a.c === "bad" ? "r" : a.c === "warn" ? "" : "w"} />{a.t}{a.sub && <span>{a.sub}</span>}</Link>
@@ -86,7 +86,7 @@ function KpiCard({ k, gold, ic }: { k: Kpi; gold: boolean; ic: [string, "" | "k"
       <span className="v">{k.d == null && k.a == null ? "—" : fmt(tot)}</span>
       {dl ? <span className={dl.up ? "d up" : "d down"}>{dl.t}</span> : <span className="d">{k.money ? "so'm" : " "}</span>}
       <div className="pr">
-        <div><b>{k.d == null ? "—" : fmt(k.d)}</b><span>DOYSE</span></div>
+        <div><b>{k.d == null ? "—" : fmt(k.d)}</b><span>Doyse</span></div>
         <div><b>{k.a == null ? "—" : fmt(k.a)}</b><span>A+</span></div>
       </div>
     </div>

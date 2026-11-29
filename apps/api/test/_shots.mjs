@@ -96,14 +96,14 @@ const SH = [
   ['Talaba · Premium', '🗂 Tasnif — 360×800', T('tasnif'), 360, 800],
   ['Talaba · Premium', '📘 Darslik testi (to‘liq ekran, manba)', T('dtest'), 390, 844],
   ['Talaba · Premium', '📝 Kun testi (to‘liq ekran)', T('kun'), 390, 844],
-  ['Talaba · Premium', 'DOYSE tabi', T('doy'), 390, 844],
+  ['Talaba · Premium', 'Doyse tabi', T('doy'), 390, 844],
   ['Talaba · Premium', 'Dars tabi', T('cls'), 390, 844],
-  ['Talaba · Premium', 'Profil: liga, XP · bilim, DOYSE SHOP', T('stat'), 390, 1700],
+  ['Talaba · Premium', 'Profil: liga, XP · bilim, Doyse Shop', T('stat'), 390, 1700],
   ['Talaba · Premium', 'Profil — qorong‘i', T('stat', '&dark=1'), 390, 844],
   ['Talaba · bepul', 'Bosh', F('home'), 390, 844],
   ['Talaba · bepul', 'Tayyorlov: Premium qulflari', F('mashq'), 390, 844],
   ['Talaba · bepul', 'Tayyorlov — to‘liq sahifa (limit chiziqlari)', F('mashq'), 390, 1900],
-  ['Talaba · bepul', 'DOYSE: kanal banneri', F('doy', '&nochn=1'), 390, 844],
+  ['Talaba · bepul', 'Doyse: kanal banneri', F('doy', '&nochn=1'), 390, 844],
   ['Talaba · bepul', 'Test o‘rtasida kanal a’zoligi', F('gate'), 390, 844],
   ['Talaba · bepul', 'Premium o‘yin → Premium oynasi', F('prem'), 390, 844],
   ['Ustoz', 'Bugun', PN('pbugun'), 390, 844],
@@ -164,11 +164,11 @@ const img = f => {
 const groups = [...new Set(res.map(r => r.grp))];
 fs.writeFileSync(
   OUT + 'index.html',
-  `<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DOYSE — yakuniy namuna</title>
+  `<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Doyse — yakuniy namuna</title>
 <style>body{margin:0;background:#dfe7e4;font:600 14px system-ui;color:#13261f}h1{font-size:22px;margin:20px 20px 4px}h2{font-size:17px;margin:26px 20px 10px}p{margin:0 20px 10px;color:#4a5f58;font-weight:500;max-width:900px}
 .g{display:flex;flex-wrap:wrap;gap:20px;padding:0 20px}.c{display:flex;flex-direction:column;gap:8px}.c b{font-size:12.5px;max-width:280px}
 .c img{width:280px;height:auto;border-radius:30px;box-shadow:0 0 0 7px #10201c,0 20px 44px -22px rgba(0,0,0,.5);background:#fff}.c img.wide{width:640px;border-radius:12px}</style></head><body>
-<h1>DOYSE · yakuniy namuna — saytga chiqadigan ko‘rinish</h1><p>Toza nusxadagi haqiqiy kod (branch darslik-quiz-nurpay), lokal server, demo 103-guruh. Har rasm — ilovaning o‘zidan avtomatik olingan surat.</p>
+<h1>Doyse · yakuniy namuna — saytga chiqadigan ko‘rinish</h1><p>Toza nusxadagi haqiqiy kod (branch darslik-quiz-nurpay), lokal server, demo 103-guruh. Har rasm — ilovaning o‘zidan avtomatik olingan surat.</p>
 ${groups
   .map(
     g =>

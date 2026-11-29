@@ -1,4 +1,4 @@
-// DOYSE v10 (4-bosqich) freemium testlari: node test/premium.test.mjs
+// Doyse v10 (4-bosqich) freemium testlari: node test/premium.test.mjs
 // Oldindan: sh test/reset.sh; wrangler dev --local --test-scheduled --port 8787 (.dev.vars: PAYME_*, CLICK_*, TG_API=127.0.0.1:9911).
 import http from 'node:http';
 import { createHash, createHmac } from 'node:crypto';
@@ -263,10 +263,10 @@ r = await pm('Foo', {});
 ok(r.error?.code === -32601, "payme: metod yo'q");
 
 let nf0;
-// --- 6b. A+ Huquq shu kassadan: "A…" buyurtmalar va DOYSE'da topilmagan tranzaksiyalar uzatiladi ---
+// --- 6b. A+ Huquq shu kassadan: "A…" buyurtmalar va Doyse'da topilmagan tranzaksiyalar uzatiladi ---
 nf0 = FWD.length;
 r = await pm('CheckPerformTransaction', { amount: 4900000, account: { order_id: 'AABCDEFGH2' } }, 'wrong');
-ok(r.error?.code === -32504 && FWD.length === nf0, 'A+: kalit avval DOYSE da tekshiriladi', r);
+ok(r.error?.code === -32504 && FWD.length === nf0, 'A+: kalit avval Doyse da tekshiriladi', r);
 r = await pm('CheckPerformTransaction', { amount: 4900000, account: { order_id: 'AABCDEFGH2' } });
 const f0 = FWD.find(f => f.m === 'CheckPerformTransaction');
 ok(
@@ -274,7 +274,7 @@ ok(
     r.id === 1 &&
     f0.h === 'local-aplus-forward-secret-0123456789' &&
     !f0.auth,
-  'A+: Check uzatildi (id DOYSE niki, Payme kaliti uzatilmaydi)',
+  'A+: Check uzatildi (id Doyse niki, Payme kaliti uzatilmaydi)',
   { r, f0 },
 );
 r = await pm('CreateTransaction', {
@@ -285,7 +285,7 @@ r = await pm('CreateTransaction', {
 });
 ok(r.result?.fwd === 'CreateTransaction', 'A+: Create uzatildi', r);
 r = await pm('PerformTransaction', { id: 'ap-tx' });
-ok(r.result?.fwd === 'PerformTransaction', "A+: DOYSE da yo'q tranzaksiya — Perform uzatildi", r);
+ok(r.result?.fwd === 'PerformTransaction', "A+: Doyse da yo'q tranzaksiya — Perform uzatildi", r);
 r = await pm('CancelTransaction', { id: 'ap-tx', reason: 3 });
 ok(r.result?.fwd === 'CancelTransaction', 'A+: Cancel uzatildi', r);
 r = await pm('CheckTransaction', { id: 'ap-tx' });
@@ -294,20 +294,20 @@ r = await pm('CheckTransaction', { id: 'unknown-everywhere' });
 ok(r.error?.code === -31003, "A+: ikkalasida ham yo'q — -31003", r);
 let nf = FWD.length;
 r = await pm('CheckTransaction', { id: TX });
-ok(r.result?.state === -2 && FWD.length === nf, 'DOYSE tranzaksiyasi uzatilmaydi', r);
+ok(r.result?.state === -2 && FWD.length === nf, 'Doyse tranzaksiyasi uzatilmaydi', r);
 r = await pm('CheckPerformTransaction', { amount: 2000000, account: { order_id: 'NOPE' } });
-ok(r.error?.code === -31050 && FWD.length === nf, "boshqa buyurtma — DOYSE o'zi javob beradi", r);
+ok(r.error?.code === -31050 && FWD.length === nf, "boshqa buyurtma — Doyse o'zi javob beradi", r);
 r = await pm('GetStatement', { from: T0 - 1000, to: Date.now() + 1000 });
 ok(
   r.result?.transactions?.length === 2 &&
     r.result.transactions.some(t => t.id === 'ap-tx') &&
     r.result.transactions.some(t => t.id === TX),
-  'GetStatement: DOYSE + A+ birlashtirildi',
+  'GetStatement: Doyse + A+ birlashtirildi',
   r,
 );
 nf = FWD.length;
 r = await pm('ChangePassword', { password: 'test-payme-key' });
-ok(r.result?.success === true && FWD.length === nf, 'ChangePassword faqat DOYSE da', r);
+ok(r.result?.success === true && FWD.length === nf, 'ChangePassword faqat Doyse da', r);
 aplus.close();
 await new Promise(r => setTimeout(r, 50));
 r = await pm('CheckPerformTransaction', { amount: 4900000, account: { order_id: 'AABCDEFGH2' } });

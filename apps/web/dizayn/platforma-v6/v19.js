@@ -157,7 +157,7 @@ function lessonPage(k) {
     `<li class="${s}${on ? ' on' : ''}"><em>${s === 'ok' ? '✓' : n}</em><span>${l}</span></li>`;
   let h =
     `<div class="bc" style="margin-bottom:12px"><a href="#/fanlar">Doyselar</a> / ${esc(FANS[t.fan][0])}</div>` +
-    `<section class="lp19" style="--c:${c}"><img src="${cov(t.fan, t.t)}" alt=""><div class="lpx19"><small>DOYSE № ${String(ix + 1).padStart(2, '0')} · ${esc(FANS[t.fan][0])}</small><h1>${esc(t.title)}</h1>` +
+    `<section class="lp19" style="--c:${c}"><img src="${cov(t.fan, t.t)}" alt=""><div class="lpx19"><small>Doyse № ${String(ix + 1).padStart(2, '0')} · ${esc(FANS[t.fan][0])}</small><h1>${esc(t.title)}</h1>` +
     `<ol class="stp19">${st(1, 'Notes', 'ok')}${st(2, `Mashq · ${done.length}/${t.games.length}`, all ? 'ok' : '', !all)}${st(3, 'Natija', all ? 'ok' : '')}</ol><span class="lb19"><i style="width:${pc}%"></i></span></div>` +
     (t.games[0]
       ? `<button class="pill" data-play="${(t.games.find(g => !MYRES[g.id]) || t.games[0]).id}">${lu('play', 14)}${all ? 'Qayta mashq' : done.length ? 'Davom etish' : 'Mashqni boshlash'}</button>`
@@ -322,7 +322,7 @@ new MutationObserver(() => {
   }
   story19Tick();
 }).observe(document.body, { childList: true, subtree: true });
-/* ---------- 387: yagona tizim saytda — Profil ID (nusxalash) + «Mening loyihalarim» (DOYSE, A+ Huquq, Ilmiy agent) ---------- */
+/* ---------- 387: yagona tizim saytda — Profil ID (nusxalash) + «Mening loyihalarim» (Doyse, A+ Huquq, Ilmiy agent) ---------- */
 // huquqiy hujjatlar havolasi — Mini App'da footer yo'q, Profil oxiri yagona doimiy joy
 
 /* ---------- 20.11 (24-poll 13): avatar — bir bosishda Profil (menyu yo'q); Narxlar, Admin panel va Chiqish profil ro'yxatida ---------- */

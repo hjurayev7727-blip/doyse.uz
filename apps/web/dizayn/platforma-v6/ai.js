@@ -15,7 +15,7 @@ function aiModal() {
       '<div class="stabs" style="margin-top:10px">' +
       [
         ['text', 'Mening matnim'],
-        ['bank', 'DOYSE mavzusi'],
+        ['bank', 'Doyse mavzusi'],
         ['free', 'Erkin mavzu'],
       ]
         .map(t => '<button data-aisrc="' + t[0] + '" aria-selected="' + (AISRC == t[0]) + '">' + t[1] + '</button>')

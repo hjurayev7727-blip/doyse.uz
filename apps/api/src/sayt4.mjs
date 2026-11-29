@@ -158,7 +158,7 @@ function fileAtt(f) {
   if (!t || d.length < 100 || d.length > 1950000 || !/^[A-Za-z0-9+/=]+$/.test(d)) return null;
   return [{ type: t, source: { type: 'base64', media_type: f.mime, data: d } }];
 }
-// DOYSE bankidan o'yin: AI va coinsiz; faqat savol-javobli turlar (quiz kabi). Mavzu — kalit (fan-t) yoki nomidan qidiriladi
+// Doyse bankidan o'yin: AI va coinsiz; faqat savol-javobli turlar (quiz kabi). Mavzu — kalit (fan-t) yoki nomidan qidiriladi
 function bankGame(b) {
   if (KIND[String(b.type)] !== 'q') return { err: 'banktype' };
   const q = String(b.topic || '')
@@ -313,7 +313,7 @@ function ground(q) {
     .filter(a => a[0] >= 2)
     .sort((a, b) => b[0] - a[0])
     .slice(0, 4))
-    out.push('DOYSE BANKI: ' + x.t.slice(0, 500));
+    out.push('Doyse BANKI: ' + x.t.slice(0, 500));
   return out.join('\n\n');
 }
 function toEditor(type, d) {
@@ -463,7 +463,7 @@ export const PUBLIC_SAYT4 = {
     } // bir xil savol — keshdan, API sarflanmaydi
     const G = ground(q);
     const sys =
-      'Siz DOYSE platformasining huquq fanlari bo‘yicha o‘qituvchi-yordamchisisiz. Foydalanuvchi huquqdan bilim olmoqchi yoki bilimini tekshirmoqchi. O‘zbek tilida (lotin, o‘ g‘ ‘ belgilari bilan) oddiy, tushunarli tilda 3–5 gapda javob bering. ' +
+      'Siz Doyse platformasining huquq fanlari bo‘yicha o‘qituvchi-yordamchisisiz. Foydalanuvchi huquqdan bilim olmoqchi yoki bilimini tekshirmoqchi. O‘zbek tilida (lotin, o‘ g‘ ‘ belgilari bilan) oddiy, tushunarli tilda 3–5 gapda javob bering. ' +
       'ASOS: quyida «ASOS» bo‘limida lex.uz dan olingan modda matni va Doyse bazasidagi savol-javoblar berilgan. Qonun normasi, modda raqami, muddat va jazo haqida FAQAT shu asosga tayanib yozing; asosda yo‘q narsani taxmin qilmang va modda raqamini o‘ylab topmang. Asos yetarli bo‘lmasa, buni ochiq ayting («Bazamda bu bo‘yicha aniq modda topilmadi, lex.uz dan tekshiring») va faqat umumiy tushunchani qisqa tushuntiring. ' +
       'm maydoniga asosdagi modda nomini yozing (masalan "JK 37-modda"); asosda bo‘lmasa m = "". ' +
       'next maydoniga bitta qisqa ochiq savol yozing: foydalanuvchi shu javobdan nimani xohlagani yoki keyingi qadamni aniqlashtiradi (masalan: «Shu kerak edimi, yoki jazo qismini ham aytaymi?»). ' +
@@ -496,7 +496,7 @@ export const PUBLIC_SAYT4 = {
   async 'web.ug.ai'(S, b) {
     const s = await webWho(S, b); // 26.11: Mini App «Yarat» tabi ham (stok)
     if (!s) return { err: 'auth' };
-    if (b.src === 'bank') return bankGame(b); // 26.11 (egasi poll): DOYSE bazasidan — AI'siz va bepul
+    if (b.src === 'bank') return bankGame(b); // 26.11 (egasi poll): Doyse bazasidan — AI'siz va bepul
     const env = S.env || {};
     if (env.AI_ON !== '1' || (!env.ANTHROPIC_API_KEY && !(env.AI_MOCK === '1' && env.APP_URL !== 'https://doyse.uz')))
       return { err: 'off' };
@@ -528,7 +528,7 @@ export const PUBLIC_SAYT4 = {
           enqueue(S, [
             msg(
               r.tg,
-              '⚠️ DOYSE: AI bilan o‘yin yaratish uchun oylik byudjet ($' +
+              '⚠️ Doyse: AI bilan o‘yin yaratish uchun oylik byudjet ($' +
                 lim +
                 ') tugadi. Tugma keyingi oygacha o‘chiq.',
             ),
@@ -612,7 +612,7 @@ export async function ugNotify(S, g, ok, why) {
   const t = ok
     ? '✅ «' +
       esc(g.title) +
-      '» o‘yiningiz DOYSE Hamjamiyat katalogiga chiqdi.\n\nUlashing: https://t.me/' +
+      '» o‘yiningiz Doyse Hamjamiyat katalogiga chiqdi.\n\nUlashing: https://t.me/' +
       (S.env?.BOT_USERNAME || 'doyse_uz_bot') +
       '?startapp=u_' +
       g.id

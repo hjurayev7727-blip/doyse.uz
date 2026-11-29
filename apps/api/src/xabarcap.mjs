@@ -1,4 +1,4 @@
-// Bot xabarlari me'yori (16.11, egasi qarori 6): DOYSE + A+ birga bir odamga kuniga JAMI 3 ta (Toshkent kuni);
+// Bot xabarlari me'yori (16.11, egasi qarori 6): Doyse + A+ birga bir odamga kuniga JAMI 3 ta (Toshkent kuni);
 // seminar, to'lov va guruh ishi — chegaradan tashqari; 22:00–08:00 (Toshkent) qolganlari yuborilmaydi.
 // Hisob — mavjud `cap` jadvalida (tg, day = 'x:<kun>'): yangi jadval kerak emas. A+ bot ko'prik orqali (apbridge `ap.cap`) shu funksiyani chaqiradi.
 import { now, dayTK } from './util.mjs';

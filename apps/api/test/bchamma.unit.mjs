@@ -1,4 +1,4 @@
-// 26.11 (DOY-0027 3e): «Hammaga (DOYSE + A+)» — DOYSE botiga + A+ ga bitta rejalashtirilgan xabar (segment 'doysesiz'), bir marta.
+// 26.11 (DOY-0027 3e): «Hammaga (Doyse + A+)» — Doyse botiga + A+ ga bitta rejalashtirilgan xabar (segment 'doysesiz'), bir marta.
 // node --import ./test/_cfstub.mjs test/bchamma.unit.mjs
 import { DatabaseSync } from 'node:sqlite';
 import { readFileSync } from 'node:fs';
@@ -35,7 +35,7 @@ D.exec(
 );
 const B = { aud: 'hamma', text: 'Salom hammaga', _au: { admin: 1 } };
 let r = await ADMIN_SHTAB21['bc.count'](S(), B);
-ok(r.ok === 1 && r.n >= 2 && r.ap === 0, "A+ jadvallari yo'q — faqat DOYSE soni, xatosiz", r);
+ok(r.ok === 1 && r.n >= 2 && r.ap === 0, "A+ jadvallari yo'q — faqat Doyse soni, xatosiz", r);
 
 D.exec(`CREATE TABLE profiles (id TEXT PRIMARY KEY, telegram_id INTEGER, bot_enabled INTEGER);
   CREATE TABLE broadcasts (id INTEGER PRIMARY KEY AUTOINCREMENT, created_by TEXT, segment TEXT NOT NULL, body TEXT NOT NULL, button_text TEXT, button_path TEXT,
@@ -43,7 +43,7 @@ D.exec(`CREATE TABLE profiles (id TEXT PRIMARY KEY, telegram_id INTEGER, bot_ena
     created_at TEXT, tested_at TEXT, started_at TEXT, finished_at TEXT, scheduled_at TEXT, photo_file_id TEXT, lock_until TEXT, deleted_count INTEGER NOT NULL DEFAULT 0);
   INSERT INTO profiles VALUES ('a', 1, 1), ('b', 9, 1), ('c', 10, 0)`);
 r = await ADMIN_SHTAB21['bc.count'](S(), B);
-ok(r.ap === 1, 'A+ qismi: DOYSE botida yo‘q va bot yoqilganlar (1 kishi)', r);
+ok(r.ap === 1, 'A+ qismi: Doyse botida yo‘q va bot yoqilganlar (1 kishi)', r);
 const tested = async t => S().set('bct_' + (await sha(t + '|')), Date.now()); // bc.test belgisi (shtab admini bu yerda yo'q)
 await tested(B.text);
 await tested('Boshqa');

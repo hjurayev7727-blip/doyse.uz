@@ -21,7 +21,7 @@ export default async function Jurnal({ searchParams }: { searchParams: Promise<{
     <>
       <div><h1>Jurnal</h1><p className="sub">Panel orqali bajarilgan har o&apos;zgartirish: kim, qachon, nima, oldin/keyin. Bir sahifada 100 tadan.</p></div>
       <form className="flt" action="/jurnal">
-        <select name="side" defaultValue={f.side ?? ""} aria-label="Tomon"><option value="">DOYSE va A+</option><option value="doyse">DOYSE</option><option value="aplus">A+</option></select>
+        <select name="side" defaultValue={f.side ?? ""} aria-label="Tomon"><option value="">Doyse va A+</option><option value="doyse">Doyse</option><option value="aplus">A+</option></select>
         <input name="q" defaultValue={f.q} placeholder="Amal yoki odam (ism, ID)" aria-label="Amal" />
         <input name="d" type="date" defaultValue={f.d} aria-label="Sana" />
         <button className="p" type="submit">Filtrlash</button>

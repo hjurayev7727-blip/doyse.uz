@@ -6,7 +6,7 @@ export type DPay = { id: string; pk: string; amount: number; days?: number | nul
 export type DHist = { pk: string; status: string; n: number };
 export type DPlan = { price?: number; days?: number; yr_price?: number; yr_days?: number; sale_pct?: number; sale_until?: number };
 
-// DOYSE: narx — oylik yoki yillik (chegirma amalda bo'lsa chegirmali narx ham to'g'ri)
+// Doyse: narx — oylik yoki yillik (chegirma amalda bo'lsa chegirmali narx ham to'g'ri)
 export function doyseFlags(p: DPay, all: DPay[], hist: DHist[], plan: DPlan | null, now = Date.now()): Flag[] {
   const f: Flag[] = [];
   if (!p.photos) f.push({ t: "Chek rasmi yo'q", c: "c-bad" });

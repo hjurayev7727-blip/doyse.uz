@@ -1,5 +1,5 @@
-// monorepo testi (scripts/aplus-ustiga dan ko'chiriladi): DOYSE yuboradigan HAR amalga A+ route'i ishlov beradimi.
-// 14.11: DOYSE 8 ta amal yuborgan, A+ prod esa ularni bilmagan — javob {err:"action"} edi. Ro'yxat — packages/api (APLUS_ACTIONS).
+// monorepo testi (scripts/aplus-ustiga dan ko'chiriladi): Doyse yuboradigan HAR amalga A+ route'i ishlov beradimi.
+// 14.11: Doyse 8 ta amal yuborgan, A+ prod esa ularni bilmagan — javob {err:"action"} edi. Ro'yxat — packages/api (APLUS_ACTIONS).
 import { APLUS_ACTIONS } from "@doyse/api";
 import { NextRequest } from "next/server";
 import { beforeAll, describe, expect, it, vi } from "vitest";
@@ -38,7 +38,7 @@ async function call(a: string) {
   }
 }
 
-describe("/api/doyse — DOYSE amallari ro'yxati (packages/api)", () => {
+describe("/api/doyse — Doyse amallari ro'yxati (packages/api)", () => {
   it("nazorat: ro'yxatda yo'q amal — {err:'action'}; groups.open — ishlaydi", async () => {
     expect((await call("yoq.amal")).body).toEqual({ err: "action" });
     expect((await call("groups.open")).body).toEqual({ ok: 1, list: [] });

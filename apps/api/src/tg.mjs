@@ -82,7 +82,7 @@ const T_SEM = '🎓 Seminar',
   T_REP = '📋 Bugungi hisobot'; // v16: o'qituvchi tugmalari (faqat r = 't')
 const T_INV = '🔗 Taklif havolasi',
   T_HLP = '❓ Yo‘riqnoma'; // 06.10
-// 09.10 (QARORLAR-SODDA #8): xodimga klaviatura yo'q — faqat menyudagi «DOYSE» tugmasi va xabar ichidagi tugma; 16.11: ikkalasi ham Mini App (miniUrl)
+// 09.10 (QARORLAR-SODDA #8): xodimga klaviatura yo'q — faqat menyudagi «Doyse» tugmasi va xabar ichidagi tugma; 16.11: ikkalasi ham Mini App (miniUrl)
 // v30: ro'yxat ilova ichida — bitta web_app tugma (Mini App to'g'ridan)
 // 14.10: «🕵️ Detektiv» o'rniga — Kunlik serial «NurPay ishi» (Mini App, Bosh sahifadagi serial kartasi)
 const serGo = (env, chat, u) =>
@@ -93,7 +93,7 @@ const serGo = (env, chat, u) =>
     { inline_keyboard: [[{ text: '📺 Serialni ochish', web_app: { url: appUrl(env) } }]] },
   );
 const appKb = (env, L) => ({ inline_keyboard: [[{ text: t(L, 'btnStart'), web_app: { url: appUrl(env) } }]] });
-const teacherKb = env => ({ inline_keyboard: [[{ text: '📲 DOYSE', web_app: { url: appUrl(env) } }]] }); // 16.11: ustoz ham Mini App'da talabadek; panel — ilova Profil'ida va «📲 Panel» xabarlarida
+const teacherKb = env => ({ inline_keyboard: [[{ text: '📲 Doyse', web_app: { url: appUrl(env) } }]] }); // 16.11: ustoz ham Mini App'da talabadek; panel — ilova Profil'ida va «📲 Panel» xabarlarida
 // Bir martalik: eski pastki klaviaturani olib tashlash va chat menyusi tugmasini panelga ulash (kv mb2_<tg>)
 const KB_OLD = Date.parse('2026-10-10T00:00:00+05:00'); // 10.10 dan keyin kelganlarda eski pastki klaviatura yo'q — «menyu yangilandi» xabari kerak emas
 const oldUser = u => Number(u.ts) > 0 && Number(u.ts) < KB_OLD;
@@ -103,7 +103,7 @@ async function staffMenu(S, env, u, chat) {
   if (!(await S.get('kbrm_' + u.tg))) {
     await S.set('kbrm_' + u.tg, 1);
     if (oldUser(u))
-      await say(env, chat, '🧹 Eski menyu olib tashlandi — hammasi pastdagi <b>«DOYSE»</b> tugmasida.', {
+      await say(env, chat, '🧹 Eski menyu olib tashlandi — hammasi pastdagi <b>«Doyse»</b> tugmasida.', {
         remove_keyboard: true,
       });
   }
@@ -112,14 +112,14 @@ async function staffMenu(S, env, u, chat) {
   try {
     await tgApi(env, 'setChatMenuButton', {
       chat_id: chat,
-      menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: appUrl(env) } },
+      menu_button: { type: 'web_app', text: 'Doyse', web_app: { url: appUrl(env) } },
     });
   } catch {}
   if (oldUser(u))
     await say(
       env,
       chat,
-      '✨ <b>Menyu soddalashdi</b>\nEndi hamma narsa bitta joyda: pastdagi <b>«DOYSE»</b> tugmasi → Bugun · Seminar · ' +
+      '✨ <b>Menyu soddalashdi</b>\nEndi hamma narsa bitta joyda: pastdagi <b>«Doyse»</b> tugmasi → Bugun · Seminar · ' +
         (u.r === 't' ? 'Odamlar' : 'Guruhim') +
         ' · Profil.\nSeminar telefondan ochiladi va boshqariladi, ekran — kompyuterda doyse.uz/doska.',
       { remove_keyboard: true },
@@ -127,8 +127,8 @@ async function staffMenu(S, env, u, chat) {
 }
 // 06.10: ustoz uchun 1 daqiqalik yo'riqnoma
 const T_GUIDE =
-  '❓ <b>DOYSE — ustoz yo‘riqnomasi</b>\n\nHammasi pastdagi <b>«DOYSE»</b> tugmasida: Bugun · Seminar · Guruhim · Profil.\n\n' +
-  '<b>0. Doska (bir marta)</b>\nKompyuter (HDMI → panel) → Chrome → <b>doyse.uz/doska</b> → ekrandagi 4 raqamni DOYSE → Profil → «🖥 Doskani ulash» ga yozing. Parol ham, Telegram ham kompyuterga kerak emas.\n\n' +
+  '❓ <b>Doyse — ustoz yo‘riqnomasi</b>\n\nHammasi pastdagi <b>«Doyse»</b> tugmasida: Bugun · Seminar · Guruhim · Profil.\n\n' +
+  '<b>0. Doska (bir marta)</b>\nKompyuter (HDMI → panel) → Chrome → <b>doyse.uz/doska</b> → ekrandagi 4 raqamni Doyse → Profil → «🖥 Doskani ulash» ga yozing. Parol ham, Telegram ham kompyuterga kerak emas.\n\n' +
   '<b>1. Talabalarni qo‘shish</b>\n/taklif → havola va QR keladi. Guruh chatiga yuboring yoki sinfda ko‘rsating. Bosgan talaba uchun guruh avtomatik tanlanadi (faqat telefon va ism).\nGuruh chatiga botni qo‘shib <code>/bind 101</code> yozsangiz — taklif xabari o‘zi chiqadi.\n\n' +
   '<b>2. Seminar</b>\nDOYSE → Seminar → fan, guruh, mavzu → «▶ Lobbini ochish». Doskada QR o‘zi chiqadi — talabalar skanerlab qo‘shiladi.\nTelefondagi <b>📱 pult</b>: katta tugma — keyingi qadam (boshlash → javobni ochish → keyingi savol), yonida pauza, +15 s, QR. Oxirida «🏁 Yakunlash».\n\n' +
   '<b>3. Natijalar</b>\nSeminar yakunida natija arxivga va ligaga avtomatik yoziladi, talabalarga shaxsiy hisobot boradi. «📋 Bugungi hisobot» — kim keldi, kim kelmadi, faollik.\n\n' +
@@ -146,9 +146,9 @@ const T_CMDS = [
 const DHN_BTN = { blits: '⚡ DHN Blits', top: '🏆 DHN reyting' };
 const arB = gr => arenaOfGr(gr) || arenaOfGr('DHN'); // 09.10 kech: arena fanlari (DHN, XOH, KH, FH) — bir xil menyu, o'z nomi bilan
 // v30 (10.10, foydalanuvchi): A+ va Ilmiy agentdagidek — doimiy pastki klaviatura YO'Q; xabar ichida bitta Mini App tugmasi, qolgani «/» menyusida
-// (/quiz /detektiv /premium /natija /sozlama) va chap pastdagi «DOYSE» menyu tugmasida. Eski klaviatura — kbClean (bir marta remove_keyboard).
+// (/quiz /detektiv /premium /natija /sozlama) va chap pastdagi «Doyse» menyu tugmasida. Eski klaviatura — kbClean (bir marta remove_keyboard).
 const dhnKb = (env, L, gr = 'DHN') => ({
-  inline_keyboard: [[{ text: arB(gr).ic + ' DOYSE · ' + arB(gr).short, web_app: { url: appUrl(env) } }]],
+  inline_keyboard: [[{ text: arB(gr).ic + ' Doyse · ' + arB(gr).short, web_app: { url: appUrl(env) } }]],
 });
 const menuKb = (env, L, gr) =>
   isArenaGr(gr)
@@ -161,7 +161,7 @@ async function kbClean(S, env, u, chat) {
     await say(
       env,
       chat,
-      '🧹 Menyu yangilandi — hammasi chap pastdagi <b>«DOYSE»</b> tugmasida.\nBuyruqlar: /quiz · /natija · /premium · /sozlama',
+      '🧹 Menyu yangilandi — hammasi chap pastdagi <b>«Doyse»</b> tugmasida.\nBuyruqlar: /quiz · /natija · /premium · /sozlama',
       { remove_keyboard: true },
     );
 }
@@ -322,7 +322,7 @@ async function onPrivate(S, env, m) {
       return say(
         env,
         chat,
-        '🧑‍🏫 «DOYSE» — ilova, talabalar ko‘radigandek. Ustoz paneli: ilova → Profil → «Ustoz paneli».',
+        '🧑‍🏫 «Doyse» — ilova, talabalar ko‘radigandek. Ustoz paneli: ilova → Profil → «Ustoz paneli».',
         teacherKb(env, L),
       );
     if (pay.startsWith('r_'))
@@ -416,7 +416,7 @@ async function onPrivate(S, env, m) {
     return say(
       env,
       chat,
-      '🧑‍🏫 «DOYSE» — ilova, talabalar ko‘radigandek. Ustoz paneli: ilova → Profil → «Ustoz paneli». Buyruqlar: /seminar /hisobot /taklif /yoriqnoma',
+      '🧑‍🏫 «Doyse» — ilova, talabalar ko‘radigandek. Ustoz paneli: ilova → Profil → «Ustoz paneli». Buyruqlar: /seminar /hisobot /taklif /yoriqnoma',
       teacherKb(env, L),
     );
   }
@@ -1155,7 +1155,7 @@ async function teacherLink(S, env, u, chat, code) {
     await saveUser(S, u);
     await tgApi(env, 'setChatMenuButton', {
       chat_id: chat,
-      menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: appUrl(env) } },
+      menu_button: { type: 'web_app', text: 'Doyse', web_app: { url: appUrl(env) } },
     });
     return say(
       env,
@@ -1164,7 +1164,7 @@ async function teacherLink(S, env, u, chat, code) {
         escHtml(T.name) +
         ', bot ulandi. Guruhlaringiz: ' +
         escHtml((T.groups || []).join(', ')) +
-        '.\nHammasi pastdagi «DOYSE» tugmasida. Seminar hisobotlari, kirish so‘rovlari va halollik ogohlantirishlari shu yerga keladi.',
+        '.\nHammasi pastdagi «Doyse» tugmasida. Seminar hisobotlari, kirish so‘rovlari va halollik ogohlantirishlari shu yerga keladi.',
       teacherKb(env, L),
     );
   }
@@ -1180,7 +1180,7 @@ async function teacherLink(S, env, u, chat, code) {
   await saveUser(S, u);
   await tgApi(env, 'setChatMenuButton', {
     chat_id: chat,
-    menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: appUrl(env) } },
+    menu_button: { type: 'web_app', text: 'Doyse', web_app: { url: appUrl(env) } },
   });
   await tgApi(env, 'setMyCommands', {
     commands: T_CMDS.map(([command, description]) => ({ command, description })),
@@ -1290,7 +1290,7 @@ export async function tchAdd(S, env, tg, groups, name) {
   if (env.BOT_TOKEN)
     await tgApi(env, 'setChatMenuButton', {
       chat_id: tg,
-      menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: appUrl(env) } },
+      menu_button: { type: 'web_app', text: 'Doyse', web_app: { url: appUrl(env) } },
     }).catch(() => {}); // 16.11 kech (egasi): ustoz ham Mini App'da talabadek
   if (hasBot(S))
     enqueue(S, [
@@ -1298,9 +1298,9 @@ export async function tchAdd(S, env, tg, groups, name) {
         tg,
         '✅ ' +
           escHtml(T.name) +
-          ', siz DOYSE ustozisiz. Guruhlaringiz: ' +
+          ', siz Doyse ustozisiz. Guruhlaringiz: ' +
           escHtml(groups.join(', ')) +
-          '.\n\n«DOYSE» tugmasi — bugungi holat, seminar, guruhingiz, profil.',
+          '.\n\n«Doyse» tugmasi — bugungi holat, seminar, guruhingiz, profil.',
         teacherKb(env, u.lang),
       ),
       msg(tg, T_GUIDE),
@@ -1360,7 +1360,7 @@ async function statusText(S) {
     if (code) rooms.push(g + ': ' + code);
   }
   return (
-    '🖥 <b>DOYSE</b> · ' +
+    '🖥 <b>Doyse</b> · ' +
     dayTK() +
     '\n\nArxiv: ' +
     c.a +
@@ -1384,7 +1384,7 @@ async function backupJson(S) {
   const { results: sub } = await S.db.prepare('SELECT * FROM sub').all(),
     { results: pay } = await S.db.prepare('SELECT * FROM pay').all(); // v13: obuna va to'lovlar ham
   return (
-    '{"app":"DOYSE","v":14,"at":' +
+    '{"app":"Doyse","v":14,"at":' +
     now() +
     ',"kv":[' +
     kv.map(r => '[' + JSON.stringify(r.k) + ',' + r.v + ']').join(',') +
@@ -1444,7 +1444,7 @@ async function sendBackup(S, env, chat, cap, f) {
     {
       _i: 1,
       chat_id: chat,
-      caption: (cap || 'DOYSE zaxira · ' + dayTK()) + (f.gz ? '\n(gzip: oching — 7-Zip / «gunzip»)' : ''),
+      caption: (cap || 'Doyse zaxira · ' + dayTK()) + (f.gz ? '\n(gzip: oching — 7-Zip / «gunzip»)' : ''),
     },
     f,
   );
@@ -2039,7 +2039,7 @@ export async function dailyTg(S) {
   if (!list.length) return; // 10.11: to'liq zaxira faqat SAYT_ADMINS ga
   const f = await backupFile(S);
   for (const tc of list) {
-    const r = await sendBackup(S, S.env, tc.tg, 'DOYSE zaxira · ' + y, f);
+    const r = await sendBackup(S, S.env, tc.tg, 'Doyse zaxira · ' + y, f);
     if (!r.ok) console.error('backup', tc.tg, r.description);
   }
 }
@@ -2136,24 +2136,24 @@ export const ADMIN_TG = {
       allowed_updates: ['message', 'callback_query', 'pre_checkout_query', 'poll_answer', 'chat_join_request'],
       drop_pending_updates: false,
     });
-    // v32 (poll #17): talabaga faqat «DOYSE» menyu tugmasi — buyruqlar ro'yxati olib tashlanadi (ustozlarning chatga bog'langan buyruqlari qoladi)
+    // v32 (poll #17): talabaga faqat «Doyse» menyu tugmasi — buyruqlar ro'yxati olib tashlanadi (ustozlarning chatga bog'langan buyruqlari qoladi)
     for (const lc of ['', 'ru', 'en']) await tgApi(env, 'deleteMyCommands', lc ? { language_code: lc } : {});
     const r3 = await tgApi(env, 'setChatMenuButton', {
-      menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: appUrl(env) } },
+      menu_button: { type: 'web_app', text: 'Doyse', web_app: { url: appUrl(env) } },
     });
     // Bot profili (3 tilda): tavsif (botni ochganda) va qisqa matn (profil)
     const DESC = {
       // 16.11 rebrend (8-poll): huquqiy ta'lim platformasi, eski «seminar-tergov o'yini» matni o'rniga
       uz: [
-        'DOYSE.UZ — huquqiy ta’lim platformasi.\n\n• Huquqdan milliy sertifikat imtihoniga tayyorlov (A+)\n• Fanlar bo‘yicha mashq, test va kazuslar\n• Huquqiy o‘yinlar, liga va duel\n• Akademiya: zamonaviy huquqiy kurslar\n\nPastdagi «DOYSE» tugmasini bosing va o‘qishni boshlang.',
+        'Doyse.uz — huquqiy ta’lim platformasi.\n\n• Huquqdan milliy sertifikat imtihoniga tayyorlov (A+)\n• Fanlar bo‘yicha mashq, test va kazuslar\n• Huquqiy o‘yinlar, liga va duel\n• Akademiya: zamonaviy huquqiy kurslar\n\nPastdagi «Doyse» tugmasini bosing va o‘qishni boshlang.',
         'Huquqiy ta’lim platformasi: milliy sertifikatga tayyorlov, fanlar, o‘yinlar va kurslar.',
       ],
       ru: [
-        'DOYSE.UZ — платформа юридического образования.\n\n• Подготовка к национальному сертификату по праву (A+)\n• Практика, тесты и казусы по предметам\n• Правовые игры, лига и дуэли\n• Академия: современные юридические курсы\n\nНажмите кнопку «DOYSE» внизу и начните учиться.',
+        'Doyse.uz — платформа юридического образования.\n\n• Подготовка к национальному сертификату по праву (A+)\n• Практика, тесты и казусы по предметам\n• Правовые игры, лига и дуэли\n• Академия: современные юридические курсы\n\nНажмите кнопку «Doyse» внизу и начните учиться.',
         'Платформа юридического образования: национальный сертификат, предметы, игры и курсы.',
       ],
       en: [
-        'DOYSE.UZ — a legal education platform.\n\n• Preparation for the national certificate exam in law (A+)\n• Practice, tests and case studies by subject\n• Legal games, league and duels\n• Academy: modern legal courses\n\nTap the «DOYSE» button below and start learning.',
+        'Doyse.uz — a legal education platform.\n\n• Preparation for the national certificate exam in law (A+)\n• Practice, tests and case studies by subject\n• Legal games, league and duels\n• Academy: modern legal courses\n\nTap the «Doyse» button below and start learning.',
         'Legal education platform: national certificate prep, subjects, games and courses.',
       ],
     };
@@ -2319,7 +2319,7 @@ export const ADMIN_TG = {
       enqueue(S, [
         msg(
           u.tg,
-          'ℹ DOYSE shtabi bilan bog‘lanish bekor qilindi. / Доступ к штабу DOYSE отключён. / DOYSE HQ access removed.\n/start',
+          'ℹ Doyse shtabi bilan bog‘lanish bekor qilindi. / Доступ к штабу Doyse отключён. / Doyse HQ access removed.\n/start',
           { remove_keyboard: true },
         ),
       ]);
@@ -2328,7 +2328,7 @@ export const ADMIN_TG = {
 
   async 'tg.test'(S) {
     // o'qituvchilarga sinov xabari
-    await notifyAdmins(S, 'tErr', { w: 'test', m: 'DOYSE → Telegram aloqasi ishlayapti ✅' });
+    await notifyAdmins(S, 'tErr', { w: 'test', m: 'Doyse → Telegram aloqasi ishlayapti ✅' });
     return { ok: 1, n: (await adminRows(S)).length };
   },
 };

@@ -1,4 +1,4 @@
-// Ma'lumot qatlami: DOYSE — Worker gateway (/api/admin/call), A+ — ichki yo'l (/api/admin/*). Ikkalasi ham admin va Access JWT ni o'zi tekshiradi.
+// Ma'lumot qatlami: Doyse — Worker gateway (/api/admin/call), A+ — ichki yo'l (/api/admin/*). Ikkalasi ham admin va Access JWT ni o'zi tekshiradi.
 // Faqat o'qish. Javoblar zod bilan tekshiriladi; bir tomon xato bersa — ikkinchisi baribir ko'rinadi.
 import {
   AplusOverview, AplusUserHit, AplusUserStatus, DoyseOverview, DoyseUserHit, DoyseUserStatus, type Side, type UserQuery,
@@ -17,10 +17,10 @@ async function side<T>(f: () => Promise<T>): Promise<Side<T>> {
   }
 }
 
-// ── DOYSE: gateway (/api/admin/call) ──
+// ── Doyse: gateway (/api/admin/call) ──
 async function dy<T extends z.ZodType>(a: string, p: Record<string, unknown>, pick: (r: Record<string, unknown>) => unknown, schema: T): Promise<z.infer<T>> {
   const r = await doyse(a, p);
-  if (r.err) throw new Error(`DOYSE ${a}: ${r.err}`);
+  if (r.err) throw new Error(`Doyse ${a}: ${r.err}`);
   return schema.parse(pick(r));
 }
 

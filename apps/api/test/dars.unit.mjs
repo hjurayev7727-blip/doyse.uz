@@ -74,7 +74,7 @@ sg = cleanSg([
 ]);
 ok(
   sg[0].yt === 'dQw4w9WgXcQ' && !sg[1].yt && sg[2].n === 10 && sg[3].n === 3 && sg[4].ref === 'zm',
-  'yangi bosqichlar: video (faqat YouTube id), nazorat 10 savol, notes, DOYSE kazusi',
+  'yangi bosqichlar: video (faqat YouTube id), nazorat 10 savol, notes, Doyse kazusi',
   sg,
 );
 const M = mergeRows([

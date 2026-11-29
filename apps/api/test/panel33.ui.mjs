@@ -1,4 +1,4 @@
-// DOYSE v33 — C2 panel (ustoz/admin) UI sinovi va skrinshotlar: headless Chrome (CDP, kutubxonasiz).
+// Doyse v33 — C2 panel (ustoz/admin) UI sinovi va skrinshotlar: headless Chrome (CDP, kutubxonasiz).
 // node test/panel33.ui.mjs [port]   (oldindan: test/reset.sh; wrangler dev --local --port <port>; .dev.vars TG_API — soxta, xabar chiqmaydi)
 // To'liq seminar: konstruktor → «Lobbini ochish» → lobbi (QR, kirish so'rovi) → pult (Keyingi / Javobni ochish, javob bermaganlar, 👀) → yakun → dars hisoboti.
 // Skrinshotlar: dizayn/v33/c2/<rol>-<tab>-<390|1280>-<light|dark>.png. CHROME= — Chrome yo'li (standart: macOS).

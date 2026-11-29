@@ -34,7 +34,7 @@ export async function DoysePane({ gr, name, close }: { gr: string; name: string;
   const teams = ((ml.teams as { t: string }[] | undefined) ?? []).map((x) => x.t);
   const who = tg ? { tg: String(tg) } : pk ? { pk } : null;
   const acts: ActSpec[] = [
-    { side: "doyse", a: "sub.grant", label: "Premium berish", kind: "p", title: `${name}: DOYSE Premium`, form: { gr, name, pk: pk || undefined }, danger: XAVF.pul,
+    { side: "doyse", a: "sub.grant", label: "Premium berish", kind: "p", title: `${name}: Doyse Premium`, form: { gr, name, pk: pk || undefined }, danger: XAVF.pul,
       fields: [{ k: "days", label: "Muddat", type: "select", options: KUN }, { k: "note", label: "Izoh", hint: "masalan: musobaqa g'olibi", opt: true }],
       before: { premium: pr.on ? `${kun(n(pr.until))}gacha` : "yo'q" }, after: { premium: "+{days}", izoh: "{note}" } },
   ];

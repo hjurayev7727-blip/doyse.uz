@@ -46,12 +46,12 @@ const page = ({ path, title, desc, body, ld }) => `<!doctype html>
 </head>
 <body>
 <header class="nav"><div class="w">
- <a class="brand" href="/"><img src="/favicon.svg?v=1" alt="" width="26" height="26">DOYSE</a>
+ <a class="brand" href="/"><img src="/favicon.svg?v=1" alt="" width="26" height="26">Doyse</a>
  <ul><li><a href="/#/narx">Narxlar</a></li><li><a href="/ustozlar">Ustozlar</a></li><li><a href="/talabalar">Talabalar</a></li><li><a href="/fanlar">Fanlar</a></li><li><a href="/savollar">Savollar</a></li></ul>
  <a class="pill" href="/">Ochish</a>
 </div></header>
 <main>${body}</main>
-<footer><div class="w"><a href="/#/narx">Narxlar</a><a href="/ustozlar">Ustozlar</a><a href="/talabalar">Talabalar</a><a href="/fanlar">Fanlar</a><a href="/savollar">Savollar</a><a href="https://t.me/doyse_uz_bot">Bot</a><a href="https://t.me/huquq_juraev">Kanal</a><span>© 2026 DOYSE · huquqiy ta’lim platformasi</span></div></footer>
+<footer><div class="w"><a href="/#/narx">Narxlar</a><a href="/ustozlar">Ustozlar</a><a href="/talabalar">Talabalar</a><a href="/fanlar">Fanlar</a><a href="/savollar">Savollar</a><a href="https://t.me/doyse_uz_bot">Bot</a><a href="https://t.me/huquq_juraev">Kanal</a><span>© 2026 Doyse · huquqiy ta’lim platformasi</span></div></footer>
 <script src="/sayt.js?v=1" defer></script>
 </body>
 </html>
@@ -76,12 +76,12 @@ export function build() {
     if (!T.length) continue;
     mkdirSync(`${SITE}fan/${fan}`, { recursive: true });
     const fp = `/fan/${fan}`,
-      fd = `${F.n}: ${T.length} mavzu bo‘yicha asosiy tushunchalar, namuna test savollari va javoblar. DOYSE — yuristlar uchun ta’lim platformasi.`;
+      fd = `${F.n}: ${T.length} mavzu bo‘yicha asosiy tushunchalar, namuna test savollari va javoblar. Doyse — yuristlar uchun ta’lim platformasi.`;
     writeFileSync(
       `${SITE}fan/${fan}.html`,
       page({
         path: fp,
-        title: `${F.n} — mavzular va test savollari | DOYSE`,
+        title: `${F.n} — mavzular va test savollari | Doyse`,
         desc: cut(fd, 160),
         ld: {
           '@context': 'https://schema.org',
@@ -95,7 +95,7 @@ export function build() {
               name: F.n,
               description: fd,
               inLanguage: 'uz',
-              provider: { '@type': 'Organization', name: 'DOYSE', url: U },
+              provider: { '@type': 'Organization', name: 'Doyse', url: U },
             },
           ],
         },
@@ -121,7 +121,7 @@ export function build() {
         `${SITE}fan/${fan}/${t.t}.html`,
         page({
           path: p,
-          title: `${cut(t.name, 60)} — ${F.n} | DOYSE`,
+          title: `${cut(t.name, 60)} — ${F.n} | Doyse`,
           desc: d,
           ld: {
             '@context': 'https://schema.org',
@@ -139,7 +139,7 @@ export function build() {
                 about: F.n,
                 inLanguage: 'uz',
                 learningResourceType: 'Mavzu konspekti va test',
-                provider: { '@type': 'Organization', name: 'DOYSE', url: U },
+                provider: { '@type': 'Organization', name: 'Doyse', url: U },
               },
             ],
           },

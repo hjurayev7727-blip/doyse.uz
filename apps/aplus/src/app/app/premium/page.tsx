@@ -157,7 +157,7 @@ export default async function PremiumPage({ searchParams }: PageProps<"/app/prem
           ) : null}
         </section>
       )}
-      {/* 16.11 (9-poll): A+ ning o'z tariflari ko'rinmaydi — DOYSE Premium/VIP «Bugungi narx»; to'lov DOYSE oqimida. Eski PayForm va plans jadvali turibdi */}
+      {/* 16.11 (9-poll): A+ ning o'z tariflari ko'rinmaydi — Doyse Premium/VIP «Bugungi narx»; to'lov Doyse oqimida. Eski PayForm va plans jadvali turibdi */}
       {!viaGroup && (
         <section id="tolov" className="scroll-mt-20 space-y-4">
           <h2 className="text-lg font-bold">{premium ? "Muddatni uzaytirish" : "Tarifni tanlang"}</h2>

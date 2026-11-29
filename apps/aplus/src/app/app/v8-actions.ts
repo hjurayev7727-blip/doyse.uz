@@ -1,5 +1,5 @@
 "use server";
-// v8 2-bosqich amallari (16.11): do'kon (DOYSE hamyoni), tanga bilan sinov varianti, do'stlar va juft seriya, asinxron duel, ustozga savol.
+// v8 2-bosqich amallari (16.11): do'kon (Doyse hamyoni), tanga bilan sinov varianti, do'stlar va juft seriya, asinxron duel, ustozga savol.
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { z } from "zod";
@@ -35,7 +35,7 @@ export async function unlockVariant(form: FormData) {
   ]);
   if (!v || v.is_free || own || premium) redirect("/app/mashq");
   // Avval tanga, keyin ochish qatori: qator faqat yechilgandan keyin paydo bo'ladi (parallel startVariant bepul ochmasin).
-  // Ikki marta bosilsa — kalit bir xil, DOYSE ikkinchisini yechmaydi ({ dup: 1 }); qator ikkinchi marta yozilmaydi (birlamchi kalit).
+  // Ikki marta bosilsa — kalit bir xil, Doyse ikkinchisini yechmaydi ({ dup: 1 }); qator ikkinchi marta yozilmaydi (birlamchi kalit).
   const r = await spendCoins(profile.telegram_id, COIN_PRICE.variant, `var_${userId.replace(/-/g, "").slice(0, 24)}_${n.data}`);
   if (!isWallet(r)) redirect(`/app/dokon?variant=${n.data}&xato=${r.err}`);
   await admin.from("variant_unlocks").upsert({ user_id: userId, number: n.data }, { onConflict: "user_id,number", ignoreDuplicates: true });

@@ -20,18 +20,18 @@ const nunito = Nunito({ variable: "--font-nunito", subsets: ["latin", "cyrillic"
 const inter = Inter({ variable: "--font-inter", subsets: ["latin", "cyrillic"] });
 
 export const metadata: Metadata = {
-  applicationName: "DOYSE",
-  appleWebApp: { capable: true, title: "DOYSE", statusBarStyle: "default" },
-  title: { default: "DOYSE — huquqdan milliy sertifikatga tayyorgarlik", template: "%s · DOYSE" },
+  applicationName: "Doyse",
+  appleWebApp: { capable: true, title: "Doyse", statusBarStyle: "default" },
+  title: { default: "Doyse — huquqdan milliy sertifikatga tayyorgarlik", template: "%s · Doyse" },
   description:
     "Huquq fanidan milliy sertifikat imtihoniga tayyorgarlik: mavzu bo'yicha mashq, to'liq sinov imtihoni, xatolar ustida ishlash va qonun moddalari bilan izohlar.",
   // A+ domeni (612dc52): muhitda berilmasa — huquq.doyse.uz (env() standarti localhost — ulashilgan havola rasmi buzilmasin)
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://huquq.doyse.uz"),
   openGraph: {
-    siteName: "DOYSE",
+    siteName: "Doyse",
     locale: "uz_UZ",
     type: "website",
-    images: [{ url: "/doyse/og.jpg", width: 1600, height: 900, alt: "DOYSE — huquqdan milliy sertifikatga tayyorgarlik" }],
+    images: [{ url: "/doyse/og.jpg", width: 1600, height: 900, alt: "Doyse — huquqdan milliy sertifikatga tayyorgarlik" }],
   },
   twitter: { card: "summary_large_image", images: ["/doyse/og.jpg"] },
 };

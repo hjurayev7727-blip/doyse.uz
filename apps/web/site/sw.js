@@ -1,4 +1,4 @@
-// DOYSE SW v15 (17.11: sahifa bo'lmagan so'rovga kelgan HTML keshlanmaydi) · v14 (16.11: hashli platforma.<hash>.js|css — keshdan birinchi) · v13 (30.10: /od/ chetlab o'tiladi) · v12 (10.10) — versiyali fayllar (?v=) keshdan birinchi (o'zgarmas), qolganlari network-first (3 s kutish), oflaynda keshdan.
+// Doyse SW v15 (17.11: sahifa bo'lmagan so'rovga kelgan HTML keshlanmaydi) · v14 (16.11: hashli platforma.<hash>.js|css — keshdan birinchi) · v13 (30.10: /od/ chetlab o'tiladi) · v12 (10.10) — versiyali fayllar (?v=) keshdan birinchi (o'zgarmas), qolganlari network-first (3 s kutish), oflaynda keshdan.
 // v9: sahifa uchun 4 s tarmoq kutish (sekin Wi-Fi da keshdan tez ochiladi), ?room=... manzillari
 //     bitta kalitga keltiriladi (kesh cheksiz o'smaydi), API va WebSocket'ga tegilmaydi.
 const C = 'doyse-v12'; // 17.11: v11 da hashli JS o'rniga HTML (SPA fallback) keshlanib qolgan bo'lishi mumkin — tozalanadi   // tezlik-v6: eski keshlar activate da o'chiriladi
@@ -22,7 +22,7 @@ function keyOf(req, u) {
   return req;
 }
 const OFFLINE =
-  '<!doctype html><html lang="uz"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DOYSE</title>' +
+  '<!doctype html><html lang="uz"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Doyse</title>' +
   '<body style="font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;padding:24px">' +
   '<div><p>Internet aloqasi yo‘q yoki sahifa ochilmadi.</p><p><a href="">Qayta urinish</a></p></div></html>';
 function withTimeout(p, ms) {

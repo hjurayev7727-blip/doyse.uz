@@ -29,7 +29,7 @@ async function Jonli() {
   const pults = await Promise.all(live.map((l) => read("doyse", "ses.pult", { room: l.room })));
   return (
     <>
-      {pn.err && <p className="warn">DOYSE: {pn.err}</p>}
+      {pn.err && <p className="warn">Doyse: {pn.err}</p>}
       {!live.length && <section className="card"><p className="empty">Hozir jonli seminar yo&apos;q.</p></section>}
       {live.map((l, i) => { const p = pults[i]!, st = (p.st as R | undefined) ?? {}, cnt = (p.cnt as R | undefined) ?? {}, room = String(l.room), q = p.q as R | null | undefined;
         const pend = (l.pend as R[] | undefined) ?? [], miss = rowsOf(p, "miss"), out = rowsOf(p, "out");

@@ -274,7 +274,7 @@ describe("botda Premium", () => {
   const info = { linked: true as const, plans: [{ code: "oy1", title: "1 oy", price_uzs: 29000 }, { code: "oy3", title: "3 oy", price_uzs: 59000 }], card: "9860 0000 0000 0001", holder: "Ism", until: null, pending: false };
   const cb = (data: string, from = 42) => ({ update_id: 2, callback_query: { id: "q", from: { id: from, first_name: "A" }, data, message: { message_id: 5, chat: { id: from, type: "private" } } } });
 
-  it("/premium — DOYSE tariflari (16.11): bugungi narx va DOYSE havolalari; bog‘lanmagan bo‘lsa — kirish tugmasi", async () => {
+  it("/premium — Doyse tariflari (16.11): bugungi narx va Doyse havolalari; bog‘lanmagan bo‘lsa — kirish tugmasi", async () => {
     const { d, sent } = deps({ premiumInfo: async () => info });
     await handleUpdate(msg("/premium"), d);
     const kb = (sent[0].opts as { reply_markup: { inline_keyboard: { url?: string; text: string }[][] } }).reply_markup.inline_keyboard;

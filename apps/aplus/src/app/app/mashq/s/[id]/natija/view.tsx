@@ -20,7 +20,7 @@ export type NatijaData = {
   mode: string;
   /** v8: savollar lentasi — har savol natijasi (null — javobsiz) */
   lenta?: (boolean | null)[];
-  /** v8: shu urinish uchun DOYSE hamyoniga berilgan tanga (Telegram bog'langan bo'lsa) */
+  /** v8: shu urinish uchun Doyse hamyoniga berilgan tanga (Telegram bog'langan bo'lsa) */
   coins?: number;
 };
 
@@ -61,7 +61,7 @@ export function NatijaView({ d, children }: { d: NatijaData; children?: ReactNod
         )}
         {d.mode === "daily" && <p className="sm" style={{ textAlign: "center", margin: 0 }}>Keyingi kunlik test ertaga ochiladi.</p>}
         <div className="two">
-          <ShareLink className="pbtn wh lg-b sm2" url={`https://t.me/${process.env.NEXT_PUBLIC_TELEGRAM_BOT_USERNAME ?? "aplushuquq_bot"}?startapp`} text={`DOYSE · A+: ${d.title} — ${d.correct}/${d.total} (${d.pct}%). Sen ham sinab ko‘r!`} label="📤 Ulashish" />
+          <ShareLink className="pbtn wh lg-b sm2" url={`https://t.me/${process.env.NEXT_PUBLIC_TELEGRAM_BOT_USERNAME ?? "aplushuquq_bot"}?startapp`} text={`Doyse · A+: ${d.title} — ${d.correct}/${d.total} (${d.pct}%). Sen ham sinab ko‘r!`} label="📤 Ulashish" />
           <Link href="/app" className="pbtn wh lg-b sm2">Bosh sahifa</Link>
         </div>
         {d.topics.length > 0 && (

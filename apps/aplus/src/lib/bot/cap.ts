@@ -1,6 +1,6 @@
-// Bot xabarlari me'yori (egasi qarori 16.11): DOYSE + A+ botlari birga bir odamga kuniga JAMI 3 ta; 22:00–08:00 (Toshkent) jim.
+// Bot xabarlari me'yori (egasi qarori 16.11): Doyse + A+ botlari birga bir odamga kuniga JAMI 3 ta; 22:00–08:00 (Toshkent) jim.
 // Istisno (chegaraga kirmaydi, jim soatda ham boradi): seminar, to'lov (pay), guruh ishi (group); admin — ma'muriyat qo'lda yozgan xabar.
-// Hisob — DOYSE ko'prigida (ap.cap, apps/api xabarcap.mjs); ko'prik javob bermasa — A+ ning o'z kunlik hisobi (bot_notices «cap:» kalitlari).
+// Hisob — Doyse ko'prigida (ap.cap, apps/api xabarcap.mjs); ko'prik javob bermasa — A+ ning o'z kunlik hisobi (bot_notices «cap:» kalitlari).
 import "server-only";
 import { capAllow } from "@/lib/doyse-wallet";
 import { createSupabaseAdmin } from "@/lib/supabase/server";

@@ -3,15 +3,15 @@ import { test } from "node:test";
 import { aplusFlags, doyseFlags } from "./shubha.ts";
 
 const plan = { price: 99000, days: 30, yr_price: 690000 };
-test("DOYSE: mos chek — yashil", () => {
+test("Doyse: mos chek — yashil", () => {
   assert.deepEqual(doyseFlags({ id: "a", pk: "p", amount: 99000, photos: 1 }, [], [], plan).map((x) => x.t), ["Summa mos"]);
 });
-test("DOYSE: rasm yo'q, summa noto'g'ri, takror, oldin rad", () => {
+test("Doyse: rasm yo'q, summa noto'g'ri, takror, oldin rad", () => {
   const p = { id: "a", pk: "p", amount: 50000, photos: 0 };
   const t = doyseFlags(p, [p, { id: "b", pk: "p", amount: 1 }], [{ pk: "p", status: "cancel", n: 2 }], plan).map((x) => x.t);
   assert.deepEqual(t, ["Chek rasmi yo'q", "Summa tarifga mos emas", "Bir nechta chek kutmoqda", "Oldin 2 marta rad etilgan"]);
 });
-test("DOYSE: chegirmali narx ham to'g'ri, muddati o'tgan chegirma — yo'q", () => {
+test("Doyse: chegirmali narx ham to'g'ri, muddati o'tgan chegirma — yo'q", () => {
   const s = { ...plan, sale_pct: 20, sale_until: 2000 };
   assert.equal(doyseFlags({ id: "a", pk: "p", amount: 79200, photos: 1 }, [], [], s, 1000)[0]?.t, "Summa mos");
   assert.equal(doyseFlags({ id: "a", pk: "p", amount: 79200, photos: 1 }, [], [], s, 3000)[0]?.t, "Summa tarifga mos emas");

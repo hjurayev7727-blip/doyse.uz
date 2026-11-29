@@ -1,5 +1,5 @@
 /* ---------- 10.11 (28-poll, 17–19-savol): amaliyot. Imtihon simulyatsiyasi (#/sim), Avtopilot (dashboard tepasida), yozma kazus (#/yozma/<id>).
-   Savollar — DOYSE banki (/api?action=oyin), baho — server (web.kz.baho, AI). Brauzerda faqat qoralama va chala simulyatsiya saqlanadi. ---------- */
+   Savollar — Doyse banki (/api?action=oyin), baho — server (web.kz.baho, AI). Brauzerda faqat qoralama va chala simulyatsiya saqlanadi. ---------- */
 const lsGet = k => {
   try {
     return JSON.parse(localStorage.getItem(k) || 'null');

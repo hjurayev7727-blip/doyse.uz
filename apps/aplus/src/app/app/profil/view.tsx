@@ -22,7 +22,7 @@ export type ProfilData = {
   heat?: number[];
   tier?: number;
   idText?: string | null;
-  /** v8 2-bosqich: DOYSE do'konidan oltin ramka */
+  /** v8 2-bosqich: Doyse do'konidan oltin ramka */
   frame?: boolean;
 };
 
@@ -51,7 +51,7 @@ export function ProfilView({ d, hub, social, children }: { d: ProfilData; hub?: 
       <div className="P" data-lg="off" data-live>
         <IdCard premium={d.premium}
           front={<>
-            <span className="k">DOYSE · A+ talaba guvohnomasi</span>
+            <span className="k">Doyse · A+ talaba guvohnomasi</span>
             <span className="row">
               <span className={`av${d.premium || d.frame ? " gf" : ""}`}>{(d.name || "?").trim().charAt(0).toUpperCase()}</span>
               <span className="tx"><b className="fd" style={{ fontSize: 20 }}>{d.name || "Profil"}</b>
@@ -71,7 +71,7 @@ export function ProfilView({ d, hub, social, children }: { d: ProfilData; hub?: 
             </dl>
             <span style={{ opacity: 0.6 }}><Ico e="↻" /> old tomoni</span>
           </>} />
-        {!d.premium && <Link className="pbtn yl" href="/app/premium"><Ico e="👑" /> Premium — DOYSE obunasi</Link>}
+        {!d.premium && <Link className="pbtn yl" href="/app/premium"><Ico e="👑" /> Premium — Doyse obunasi</Link>}
         <div className="cd">
           <div className="row" style={{ justifyContent: "space-between" }}><b className="fd" style={{ fontSize: 16 }}>Faollik</b><span className="sm">so‘nggi 12 hafta</span></div>
           <div className="heat" style={{ marginTop: 8 }} aria-label="So‘nggi 12 haftadagi faollik">{Array.from({ length: 84 }, (_, i) => <i key={i} className={lvl(heat[i] ?? 0)} />)}</div>

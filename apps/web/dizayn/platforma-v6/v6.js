@@ -1,4 +1,4 @@
-/* DOYSE platforma v6 (08.11.2026): v5 ustiga qatlam. Egasi: «bosh sahifa to'lib qolgan, menyu chalkash, tugmalar ishlasin, ko'proq havo, kam rang, bir xil kartalar, katta matn».
+/* Doyse platforma v6 (08.11.2026): v5 ustiga qatlam. Egasi: «bosh sahifa to'lib qolgan, menyu chalkash, tugmalar ishlasin, ko'proq havo, kam rang, bir xil kartalar, katta matn».
    Menyu o'qish yo'li bo'yicha: O'rganish (darslar) → Mashq (o'yinlar) → Imtihon (A+) → Jonli (seminar). Namunadagi barcha tugmalar endi oyna/oqim ochadi. */
 NAV = [
   ['home', '#/', 'Bosh', 'home', '', ''],

@@ -1,4 +1,4 @@
-// Yagona ID (EKOTIZIM/docs/YAGONA-TIZIM-RUNBOOK.md): DOYSE foydalanuvchisini A+ bazasidagi public.people ga telegram_id
+// Yagona ID (EKOTIZIM/docs/YAGONA-TIZIM-RUNBOOK.md): Doyse foydalanuvchisini A+ bazasidagi public.people ga telegram_id
 // orqali bog'laydi (RPC hub_doyse_resolve). D1 ga tegmaydi, javobni kutmaydi (S.later), xato tashlamaydi.
 // O'chiq: HUB_URL / HUB_ANON_KEY / HUB_SECRET bo'lmasa hech narsa yuborilmaydi.
 const enc = new TextEncoder();

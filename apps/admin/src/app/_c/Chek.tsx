@@ -1,5 +1,5 @@
 "use client";
-// Chek rasmi: bosilganda yuklanadi (DOYSE — Telegram fayli, A+ — 10 daqiqalik havola). Ro'yxatda og'ir rasm oldindan olinmaydi.
+// Chek rasmi: bosilganda yuklanadi (Doyse — Telegram fayli, A+ — 10 daqiqalik havola). Ro'yxatda og'ir rasm oldindan olinmaydi.
 import { useRef, useState } from "react";
 import type { Side } from "@/lib/sections.ts";
 import { chekRasm } from "../actions.ts";

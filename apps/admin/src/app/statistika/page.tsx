@@ -36,7 +36,7 @@ async function Bugun() {
   const a7 = rowsOf(d, "a7"), top = Math.max(1, ...a7.map((x) => Number(x.n) || 0)), al = (d.alerts as R | undefined) ?? {};
   return (
     <>
-      {d.err ? <p className="warn">DOYSE: {d.err}</p> : (
+      {d.err ? <p className="warn">Doyse: {d.err}</p> : (
         <div className="kpis">
           <div className="card kpi"><span className="l">Bugun faol</span><span className="v">{fmt(Number(d.active) || 0)}</span><span className="d">yangi: {fmt(Number(d.newU) || 0)}</span></div>
           <div className="card kpi"><span className="l">Faol Premium</span><span className="v">{fmt(Number(d.prem) || 0)}</span><span className="d">&nbsp;</span></div>

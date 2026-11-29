@@ -1,4 +1,4 @@
-/* doyse.uz — A+ Sertifikat → Dars (146-qaror): Mini App «Dars» tabi saytda. Hamma ma'lumot: ap('dars.*') → DOYSE Worker → A+ /api/doyse.
+/* doyse.uz — A+ Sertifikat → Dars (146-qaror): Mini App «Dars» tabi saytda. Hamma ma'lumot: ap('dars.*') → Doyse Worker → A+ /api/doyse.
    #/aplus/dars — talaba (kun materiali, topshiriqlar, jonli quiz, reyting) yoki guruhsiz bo'lsa qo'shilish + chek; #/aplus/dars/ustoz[/<guruh>] — ustoz. */
 var APD = null,
   APDL = false,

@@ -1,4 +1,4 @@
-// v2 «Xabarlar»: DOYSE ommaviy xabar (soni → o'zimga sinov → yuborish, tarix), guruhga post, DHN e'lon/jadval,
+// v2 «Xabarlar»: Doyse ommaviy xabar (soni → o'zimga sinov → yuborish, tarix), guruhga post, DHN e'lon/jadval,
 // A+ ommaviy xabar (qoralama, namuna, reja, partiya), lidlar va yordam suhbatlari, bot matnlari.
 import Link from "next/link";
 import { fmt, grName, kun } from "@/lib/fmt.ts";
@@ -6,7 +6,7 @@ import { XAVF } from "@/lib/sections.ts";
 import type { ActSpec } from "../_c/Act.tsx";
 import { ActCard, Card, Head, KvCard, ListCard, read, rowsOf, Tabs, tab, type R } from "../_c/Kit.tsx";
 
-const T: [string, string][] = [["ommaviy", "DOYSE ommaviy"], ["guruh", "Guruh va DHN"], ["aplus", "A+ ommaviy"], ["lidlar", "Lidlar va yordam"], ["bot", "Bot matnlari"]];
+const T: [string, string][] = [["ommaviy", "Doyse ommaviy"], ["guruh", "Guruh va DHN"], ["aplus", "A+ ommaviy"], ["lidlar", "Lidlar va yordam"], ["bot", "Bot matnlari"]];
 const s = (v: unknown) => String(v ?? "");
 
 export default async function Xabarlar({ searchParams }: { searchParams: Promise<{ t?: string }> }) {
@@ -24,7 +24,7 @@ export default async function Xabarlar({ searchParams }: { searchParams: Promise
 }
 
 async function Ommaviy() {
-  const AUD = [["hamma", "Hammaga (DOYSE + A+)"], ["all", "DOYSE talabalari"], ["prem", "Premium"], ["free", "Bepul"], ["inc", "Kirmay qolganlar"]] as const;
+  const AUD = [["hamma", "Hammaga (Doyse + A+)"], ["all", "Doyse talabalari"], ["prem", "Premium"], ["free", "Bepul"], ["inc", "Kirmay qolganlar"]] as const;
   const n = await Promise.all(AUD.map(([a]) => read("doyse", "bc.count", { aud: a })));
   const opts: [string, string][] = AUD.map(([a, t], i) => [a, `${t} — ${n[i]!.err ? "?" : fmt(Number(n[i]!.n) || 0)} kishi`]);
   const fields = [{ k: "aud", label: "Kimga", type: "select" as const, options: opts }, { k: "text", label: "Matn", type: "long" as const, hint: "3500 belgigacha" }, { k: "btn", label: "Tugma matni (Mini App ochadi)", opt: true }];
@@ -75,7 +75,7 @@ async function Guruh() {
   );
 }
 
-const SEG: [string, string][] = [["all", "hammaga"], ["free", "bepul"], ["premium", "Premium"], ["inactive3", "3 kun kirmaganlar"], ["not_onboarded", "ro'yxatdan to'liq o'tmaganlar"], ["no_diagnostic", "diagnostika qilmaganlar"], ["doysesiz", "DOYSE botida yo'qlar"]];
+const SEG: [string, string][] = [["all", "hammaga"], ["free", "bepul"], ["premium", "Premium"], ["inactive3", "3 kun kirmaganlar"], ["not_onboarded", "ro'yxatdan to'liq o'tmaganlar"], ["no_diagnostic", "diagnostika qilmaganlar"], ["doysesiz", "Doyse botida yo'qlar"]];
 const BST: Record<string, string> = { draft: "qoralama", tested: "sinovdan o'tgan", scheduled: "rejalangan", sending: "yuborilmoqda", done: "yuborilgan" };
 async function AplusBc() {
   const f = (r: R | null) => [
@@ -128,7 +128,7 @@ async function Lidlar() {
 function Bot() {
   return (
     <div className="cols">
-      <Card title="DOYSE bot matnlari" side="doyse"><p className="sub" style={{ marginBottom: 12 }}>uz · ru · en, o&apos;rinbosar va HTML tekshiriladi, «asl holiga qaytarish» bor.</p><Link className="btn p" href="/matnlar/bot">Tahrirlash</Link></Card>
+      <Card title="Doyse bot matnlari" side="doyse"><p className="sub" style={{ marginBottom: 12 }}>uz · ru · en, o&apos;rinbosar va HTML tekshiriladi, «asl holiga qaytarish» bor.</p><Link className="btn p" href="/matnlar/bot">Tahrirlash</Link></Card>
       <Card title="A+ bot matnlari" side="aplus"><p className="sub" style={{ marginBottom: 12 }}>Salomlashish, ertalabki va kechki eslatma.</p><Link className="btn p" href="/matnlar#aplus-bot">Tahrirlash</Link></Card>
     </div>
   );

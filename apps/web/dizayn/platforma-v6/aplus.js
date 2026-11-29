@@ -1,4 +1,4 @@
-/* doyse.uz — A+ Sertifikat bo'limi (QURISH-REJA 2-bosqich, 75/100-qarorlar). Hamma amal: api web.aplus (DOYSE Worker → A+ /api/doyse).
+/* doyse.uz — A+ Sertifikat bo'limi (QURISH-REJA 2-bosqich, 75/100-qarorlar). Hamma amal: api web.aplus (Doyse Worker → A+ /api/doyse).
    Variant (sinov imtihoni: taymer, navigatsiya, saqlash, yakun, ball/75), Blits, kunlik test, natija tahlili (topic_skill), guruhlar, Profil ID. */
 var AP = null,
   APL = false,
@@ -530,7 +530,7 @@ document.addEventListener(
     }
     if (d.aplock != null) {
       mdl(
-        '<h3>Premium variant</h3><p class="sub2">Bu variant Premium bilan ochiladi. Bitta Premium — A+ va DOYSE fanlari birga.</p><div class="acts2" style="margin-top:16px"><button class="ghost" data-x>Yopish</button><a class="pill" href="#/aplus/premium" data-x>Premium</a></div>',
+        '<h3>Premium variant</h3><p class="sub2">Bu variant Premium bilan ochiladi. Bitta Premium — A+ va Doyse fanlari birga.</p><div class="acts2" style="margin-top:16px"><button class="ghost" data-x>Yopish</button><a class="pill" href="#/aplus/premium" data-x>Premium</a></div>',
       );
       return;
     }

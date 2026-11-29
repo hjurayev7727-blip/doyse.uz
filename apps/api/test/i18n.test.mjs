@@ -1,4 +1,4 @@
-// DOYSE v10 (3-bosqich): til (savol/dalil tarjimasi, jonli seminar tillar bo'yicha) va shtab Mini App kirishi.
+// Doyse v10 (3-bosqich): til (savol/dalil tarjimasi, jonli seminar tillar bo'yicha) va shtab Mini App kirishi.
 // Oldindan: sh test/reset.sh; node i18n/build.mjs; wrangler dev --local --test-scheduled --port 8787 (.dev.vars bilan).
 import http from 'node:http';
 import { createHmac } from 'node:crypto';

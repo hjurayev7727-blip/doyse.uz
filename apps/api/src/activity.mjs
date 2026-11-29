@@ -900,7 +900,7 @@ const TXT = {
     sMiss:
       '👋 {n}, oxirgi seminarlarda sizni ko‘rmadik. Keyingi seminarni o‘tkazib yubormang — jamoangiz va shaxsiy ligangiz ballari shunga bog‘liq!',
     sIdle:
-      '👋 {n}, DOYSE’da {d} kundan beri faollik yo‘q. Bugun 10 ta savol yeching — streak va ligadagi o‘rningizni qaytaring 💪',
+      '👋 {n}, Doyse’da {d} kundan beri faollik yo‘q. Bugun 10 ta savol yeching — streak va ligadagi o‘rningizni qaytaring 💪',
     sBoth:
       '👋 {n}, oxirgi seminarlarda ham, mustaqil mashqda ham sizni ko‘rmadik. Bugun 10 ta savoldan boshlang — seminarga tayyor bo‘lasiz 💪',
     btn: '🎯 Mashq qilish',
@@ -912,7 +912,7 @@ const TXT = {
     tFoot: '\n\nПолная таблица: штаб → «📊 Faollik».',
     sMiss:
       '👋 {n}, мы не видели вас на последних семинарах. Не пропустите следующий — от этого зависят баллы команды и ваша личная лига!',
-    sIdle: '👋 {n}, в DOYSE нет активности уже {d} дн. Решите сегодня 10 вопросов — верните серию и место в лиге 💪',
+    sIdle: '👋 {n}, в Doyse нет активности уже {d} дн. Решите сегодня 10 вопросов — верните серию и место в лиге 💪',
     sBoth:
       '👋 {n}, вас не было ни на последних семинарах, ни в самостоятельной практике. Начните сегодня с 10 вопросов 💪',
     btn: '🎯 Практика',
@@ -924,7 +924,7 @@ const TXT = {
     sMiss:
       '👋 {n}, we missed you at the last seminars. Don’t skip the next one — your team’s points and your personal league depend on it!',
     sIdle:
-      '👋 {n}, no DOYSE activity for {d} days. Solve 10 questions today to get your streak and league place back 💪',
+      '👋 {n}, no Doyse activity for {d} days. Solve 10 questions today to get your streak and league place back 💪',
     sBoth: '👋 {n}, we haven’t seen you at seminars or in practice lately. Start with 10 questions today 💪',
     btn: '🎯 Practice',
   },

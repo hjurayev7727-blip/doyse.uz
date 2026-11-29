@@ -1,4 +1,4 @@
-// v2 yagona odam kartasi: DOYSE (adm.user) + A+ (r.bytg → r.user) + umumiy jurnaldagi shu odamga oid yozuvlar + amallar uchun guruh ro'yxatlari
+// v2 yagona odam kartasi: Doyse (adm.user) + A+ (r.bytg → r.user) + umumiy jurnaldagi shu odamga oid yozuvlar + amallar uchun guruh ro'yxatlari
 import { aplus } from "./aplus.ts";
 import { doyse } from "./doyse.ts";
 import { safe } from "./home.ts";

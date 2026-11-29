@@ -371,7 +371,7 @@ export const PUBLIC_SAYT = {
     const e = (await enrollments(S, u.tg)).find(x => x.fan === String(b.fan || ''));
     return e ? useEnroll(S, u, e) : webJoin(S, s.tg, u.name, String(b.fan || '')); // 14.11: yozilmagan fan — ochilganda o'zi yoziladi
   },
-  // 2-bosqich (QURISH-REJA, 75/100-qarorlar): A+ Sertifikat saytda. Brauzer A+ ga to'g'ridan-to'g'ri ulanmaydi: DOYSE sessiyasidagi
+  // 2-bosqich (QURISH-REJA, 75/100-qarorlar): A+ Sertifikat saytda. Brauzer A+ ga to'g'ridan-to'g'ri ulanmaydi: Doyse sessiyasidagi
   // telegram_id bilan A+ serverining /api/doyse route'iga (APLUS_SSO_SECRET) proksi. Baholash/limit/Premium — A+ ning o'z kodi.
   async 'web.aplus'(S, b) {
     const s = await who(S, b.token);
@@ -381,7 +381,7 @@ export const PUBLIC_SAYT = {
     const a = String(b.x || '');
     if (!APLUS_ACTIONS.includes(a)) return { err: 'action' };
     if (env.APLUS_RO === '1' && !APLUS_RO_OK.includes(a)) return { err: 'ro' }; // sinov: A+ prod bazasiga yozuv yo'q
-    const body = { tg: s.tg, name: s.name, a, doyse_premium: !!(await premiumOwn(S, s.tg)) }; // bitta Premium: DOYSE obunasi A+ ni ham ochadi
+    const body = { tg: s.tg, name: s.name, a, doyse_premium: !!(await premiumOwn(S, s.tg)) }; // bitta Premium: Doyse obunasi A+ ni ham ochadi
     for (const k of APLUS_FORWARD_KEYS) if (b[k] !== undefined) body[k] = b[k];
     try {
       const r = await fetch(env.APLUS_URL.replace(/\/$/, '') + '/api/doyse', {
@@ -391,7 +391,7 @@ export const PUBLIC_SAYT = {
       });
       const j = await r.json().catch(() => null);
       if (a === 'home' && j?.ok) {
-        // A+ ning O'Z obunasi (own_premium) — DOYSE Premium'ni ochadi; maydon yo'q (eski A+) — ochmaydi (DOYSE dan kelgan huquq qaytib keshlanmasin)
+        // A+ ning O'Z obunasi (own_premium) — Doyse Premium'ni ochadi; maydon yo'q (eski A+) — ochmaydi (Doyse dan kelgan huquq qaytib keshlanmasin)
         const own = j.own_premium === true,
           until = Date.parse(j.premium_until || '') || now() + 864e5;
         if (own) await S.set('apr_' + s.tg, { until });

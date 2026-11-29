@@ -1,4 +1,4 @@
-/* DOYSE v33 — ustoz/admin paneli (C2). Dizayn: dizayn/v33/namuna.html (egasi tasdiqlagan). Qarorlar: docs/QARORLAR-v33.md. API: docs/API-v33-S2.md, API-v32.md.
+/* Doyse v33 — ustoz/admin paneli (C2). Dizayn: dizayn/v33/namuna.html (egasi tasdiqlagan). Qarorlar: docs/QARORLAR-v33.md. API: docs/API-v33-S2.md, API-v32.md.
    Rol almashtirgich «Talaba · Ustoz · Admin» (bir nechta roli borlarga); Ustoz: Bugun · Seminar · Guruhim · Jurnal · Vazifa; Admin: Bugun · Pul · Odamlar · Kontent · Yana.
    Seminar: konstruktor (ses.tpl, ses.plans) → lobbi → pult (ses.cmd, ses.pult, WebSocket; server boshqaradi — telefon uxlasa ham davom etadi) → dars hisoboti (ses.report).
    Globallar: data.js (api, esc, GROUPS, MISSIONS, TG, groupsSync, botLink), shtab21.js (renderXab, renderShk, renderAmal). */
@@ -438,7 +438,7 @@ async function boot() {
     $('gateT').innerHTML =
       (NOADM
         ? 'Bu akkaunt shtab admini emas. Admin paroli bilan kiring:'
-        : 'DOYSE boti orqali kiring yoki parol bilan:') +
+        : 'Doyse boti orqali kiring yoki parol bilan:') +
       '<input id="gPw" type="password" placeholder="Parol" style="margin-top:14px" data-act-enter="pwLogin()"><button class="btn w mt" data-act="pwLogin()">Kirish</button><div id="gErr" class="t2" style="color:var(--bad);margin-top:8px"></div>';
     return;
   }
@@ -2289,8 +2289,8 @@ function pqHtml(P) {
   return h;
 }
 /* 30.10 ochiq dars: doskada dars ekranlari ↔ o'yin; dars pulti (doyse.uz/od/pult.html) shu yerda; «+ O'yin» — rejalashtirilmagan o'yin */
-/* 30.10 ochiq dars: BITTA OQIM — bitta «Keyingi ▶»: dars ekranlari → blits ekranida DOYSE o'yinini boshlaydi → o'yin yakunida darsga qaytadi.
-   Dars rejimida xavfli DOYSE tugmalari (reyting, katta QR, qulf, musiqa) yo'q — server ham rad etadi. */
+/* 30.10 ochiq dars: BITTA OQIM — bitta «Keyingi ▶»: dars ekranlari → blits ekranida Doyse o'yinini boshlaydi → o'yin yakunida darsga qaytadi.
+   Dars rejimida xavfli Doyse tugmalari (reyting, katta QR, qulf, musiqa) yo'q — server ham rad etadi. */
 const OD = { t: '', tm: '', b: 0, gm: 0, busy: 0, z: 0 };
 function odLabel(P) {
   const s = P.st || {};
@@ -2372,7 +2372,7 @@ async function odNext() {
   if (odBusy || PULT.busy) return;
   const P0 = PULT.P;
   if (!P0) return;
-  if (!P0.ods) return pc('next'); // o'yinda: DOYSE'ning o'z himoyasi — ekranda ko'ringan holat (at) bilan; o'yin avtomatik o'tib ketgan bo'lsa server «stale» deb rad etadi
+  if (!P0.ods) return pc('next'); // o'yinda: Doyse'ning o'z himoyasi — ekranda ko'ringan holat (at) bilan; o'yin avtomatik o'tib ketgan bo'lsa server «stale» deb rad etadi
   odBusy = 1;
   vib('medium');
   const k = $('odk');
@@ -2469,7 +2469,7 @@ function odSheet(k) {
     w.id = 'odsh';
     w.style.cssText = 'position:fixed;inset:0;z-index:999;background:#16130f;display:flex;flex-direction:column';
     w.innerHTML =
-      '<button data-act="hideP(this)" style="height:50px;border:0;background:#2a241b;color:#f4ecd8;font:700 16px system-ui">✕ Yopish — DOYSE pultiga qaytish</button><iframe style="flex:1;border:0;width:100%" src="/od/pult?e=1#' +
+      '<button data-act="hideP(this)" style="height:50px;border:0;background:#2a241b;color:#f4ecd8;font:700 16px system-ui">✕ Yopish — Doyse pultiga qaytish</button><iframe style="flex:1;border:0;width:100%" src="/od/pult?e=1#' +
       k +
       '"></iframe>';
     document.body.appendChild(w);
@@ -4821,7 +4821,7 @@ async function aYana(g) {
           '</div>',
       ).join('') +
       '</div></div></div>' +
-      '<div class="t2" style="text-align:center;margin-top:6px;font-size:11.5px">DOYSE v33</div>',
+      '<div class="t2" style="text-align:center;margin-top:6px;font-size:11.5px">Doyse v33</div>',
     g,
   );
 }
@@ -4990,7 +4990,7 @@ function dkScan() {
             setTimeout(() => dkScanText(t), 50);
             return true;
           }
-          toast('Bu DOYSE doska QR kodi emas');
+          toast('Bu Doyse doska QR kodi emas');
           return false;
         },
       );
@@ -4999,7 +4999,7 @@ function dkScan() {
   }
   // Telegram'siz (kompyuter brauzeri): QR havolasini yoki eski 4 raqamli kodni kiritish
   sheet(
-    '<div class="t1" style="text-align:center">Doskani ulash</div><div class="t2" style="text-align:center;margin-top:4px">Telefonda DOYSE (Telegram) ichida «Doskani ulash» QR ni o‘zi skanerlaydi. Bu yerda — doskadagi havola yoki 4 raqamli kod:</div><div class="scan" id="scan"><b></b><b></b><b></b><b></b><div class="ln"></div></div>' +
+    '<div class="t1" style="text-align:center">Doskani ulash</div><div class="t2" style="text-align:center;margin-top:4px">Telefonda Doyse (Telegram) ichida «Doskani ulash» QR ni o‘zi skanerlaydi. Bu yerda — doskadagi havola yoki 4 raqamli kod:</div><div class="scan" id="scan"><b></b><b></b><b></b><b></b><div class="ln"></div></div>' +
       '<input id="dkC" placeholder="t.me/…?startapp=dk_… yoki 1234" autocomplete="off" data-act-enter="dkScanText(this.value)"><div class="row" style="gap:8px;margin-top:10px"><button class="btn gh" data-act="closeSh()">Bekor</button><button class="btn" style="flex:1" data-act="dkScanC()">Ulash</button></div>',
   );
 }

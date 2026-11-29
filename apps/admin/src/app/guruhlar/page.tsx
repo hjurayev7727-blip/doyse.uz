@@ -1,4 +1,4 @@
-// v2 «Guruhlar va ustozlar»: DOYSE guruhlari (a'zolar, jamoalar, so'rovlar, taklif havolasi, masofaviy rejim),
+// v2 «Guruhlar va ustozlar»: Doyse guruhlari (a'zolar, jamoalar, so'rovlar, taklif havolasi, masofaviy rejim),
 // A+ guruhlari (a'zo qo'shish/ko'chirish/chiqarish, muddat, arxiv), ustozlar (ariza, blok, VIP, ulush, xabar).
 import { OdamTabs } from "../_c/OdamTabs.tsx";
 import Link from "next/link";
@@ -8,7 +8,7 @@ import type { ActSpec } from "../_c/Act.tsx";
 import { ActCard, Head, KvCard, ListCard, read, rowsOf, Tabs, tab, type R } from "../_c/Kit.tsx";
 import { davomat, qarzdorlar } from "@/lib/qarz.ts";
 
-const T: [string, string][] = [["doyse", "DOYSE guruhlari"], ["aplus", "A+ guruhlari"], ["ustozlar", "Ustozlar"]];
+const T: [string, string][] = [["doyse", "Doyse guruhlari"], ["aplus", "A+ guruhlari"], ["ustozlar", "Ustozlar"]];
 const s = (v: unknown) => String(v ?? "");
 const yoq = (v: unknown) => (v ? "ha" : "yo'q");
 
@@ -18,14 +18,14 @@ export default async function Guruhlar({ searchParams }: { searchParams: Promise
     <>
       <div><OdamTabs cur={t === "ustozlar" ? "ustozlar" : "guruhlar"} /></div>
       <Head t="Guruhlar va ustozlar" sub="Guruh tanlang — a'zolar, jamoalar va so'rovlar shu yerda. Har o'zgarish tasdiq oynasi va jurnal bilan."><Tabs base="/guruhlar" cur={t} items={T} /></Head>
-      {t === "doyse" && <Doyse g={q.g} />}
+      {t === "doyse" && <DOYSE g={q.g} />}
       {t === "aplus" && <Aplus id={q.id} />}
       {t === "ustozlar" && <Ustozlar />}
     </>
   );
 }
 
-async function Doyse({ g }: { g?: string }) {
+async function DOYSE({ g }: { g?: string }) {
   const [cfg, rq] = await Promise.all([read("doyse", "cfg"), read("doyse", "grp.reqs")]);
   const groups = Object.entries((cfg.groups as Record<string, R> | undefined) ?? {}).filter(([k]) => k !== "MEHMON").map(([gr, c]) => ({ gr, ...c }) as R);
   const cur = g && groups.some((x) => x.gr === g) ? g : null;
@@ -206,7 +206,7 @@ async function Ustozlar() {
           { side: "doyse", a: "ust.block", label: r.holat === "blok" ? "Blokdan chiqar" : "Bloklash", kind: r.holat === "blok" ? "" : "d", title: `${s(r.ism)}: ${r.holat === "blok" ? "blokdan chiqarish" : "bloklash"}`, form: { tg: s(r.tg), blok: r.holat === "blok" ? "0" : "1" }, danger: XAVF.yoz, before: { holat: s(r.holat) }, after: { holat: r.holat === "blok" ? "ok" : "blok" } },
         ]} />
       <div className="cols">
-        <ListCard title="To'lanadigan ulush (DOYSE)" side="doyse" a="ust.pul" empty="To'lanmagan ulush yo'q."
+        <ListCard title="To'lanadigan ulush (Doyse)" side="doyse" a="ust.pul" empty="To'lanmagan ulush yo'q."
           cols={[{ k: "ism", t: "Ustoz" }, { k: "bal", t: "Summa", num: true, v: (r) => fmt(Number(r.bal)) }, { k: "n", t: "To'lov", num: true }]}
           acts={(r) => [{ side: "doyse", a: "ust.pul.pay", label: "To'landi", kind: "p", title: `${s(r.ism)}: ulush o'tkazildi`, form: { tg: s(r.tg) }, danger: XAVF.pul, before: { balans: som(Number(r.bal)) }, after: { balans: "0 so'm" } }]} />
         <ListCard title="Ustozlar ulushi (A+, shu oy)" side="aplus" a="r.shares" empty="Bu oy guruh to'lovi yo'q."

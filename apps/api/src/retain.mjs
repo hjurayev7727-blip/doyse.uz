@@ -702,7 +702,7 @@ export const PUBLIC_RETAIN = {
         fan: d.fan || '',
         rank: d.rank || '',
       },
-    }; // fan, rank — «DOYSE sertifikati» (v33.mjs shop.cert)
+    }; // fan, rank — «Doyse sertifikati» (v33.mjs shop.cert)
   },
   // Mini App: joriy oy taklif musobaqasi — top-10, o'z natijasi, havola (stok yoki PIN)
   async 'ref.contest'(S, b) {

@@ -43,7 +43,7 @@ const MN2P = {
   kunlik: ['Bugun', 'Bugungi vazifa'],
   detektiv: ['Tergov', 'Kunning ishi'],
   serial: ['Tergov', 'Kunlik serial'],
-  lenta: ['DOYSE', 'Lenta'],
+  lenta: ['Doyse', 'Lenta'],
 };
 const MN2G = {
   bugun: [
@@ -82,7 +82,7 @@ function mn2Gate(k) {
         ),
       ) + needIn9
     );
-  return `<div class="gi9 gs8"><p>Bu bo‘lim DOYSE botida fanga yozilgandan keyin ochiladi.</p><a class="bn3 bp3" href="https://t.me/doyse_uz_bot">Botni ochamiz</a></div>`;
+  return `<div class="gi9 gs8"><p>Bu bo‘lim Doyse botida fanga yozilgandan keyin ochiladi.</p><a class="bn3 bp3" href="https://t.me/doyse_uz_bot">Botni ochamiz</a></div>`;
 }
 function mn2Page(k) {
   const [kk, h] = MN2P[k],
@@ -604,7 +604,7 @@ async function mn2PairInv() {
 async function mn2PairShare() {
   const r = mn2S.inv;
   if (!r) return;
-  const txt = 'Keling, DOYSE da juft seriya qilamiz. Har kuni 10 ta savol 🔥';
+  const txt = 'Keling, Doyse da juft seriya qilamiz. Har kuni 10 ta savol 🔥';
   try {
     if (navigator.share) return await navigator.share({ text: txt, url: r.url });
     await navigator.clipboard.writeText(`${txt}\n${r.url}`);

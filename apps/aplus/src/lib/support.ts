@@ -29,11 +29,11 @@ const sum = (n: number) => `${new Intl.NumberFormat("ru-RU").format(n).replace(/
 
 /** Doimiy ma'lumotlar (narxlar bu yerda YO'Q — ular bazadan) */
 export const STATIC_FACTS = [
-  "DOYSE · A+ — huquqdan milliy sertifikatga tayyorgarlik platformasi: Telegram bot @aplushuquq_bot va Mini App (bot ichidagi ilova).",
+  "Doyse · A+ — huquqdan milliy sertifikatga tayyorgarlik platformasi: Telegram bot @aplushuquq_bot va Mini App (bot ichidagi ilova).",
   `Bepul: har kuni kunlik test (10 savol, hamma uchun bir xil) va kuniga ${FREE_DAILY_LIMIT} ta mashq savoli.`,
   "Premium: milliy sertifikat formatidagi 10 ta sinov varianti (javob va izohlar bilan), cheksiz mashq, xatolar ustida ishlash, har xatoga ustoz izohi, haftalik shaxsiy tahlil va 7 kunlik reja, Premium klub.",
   "Sinov: yangi foydalanuvchiga bir marta 3 kunlik bepul Premium — botdagi «🎁 3 kunlik Premium’ni yoqish» tugmasi yoki /start orqali.",
-  "Premium va VIP (16.11 dan) DOYSE orqali sotiladi: ilovadagi Premium sahifasida «Premium olish» yoki «VIP olish» — Telegram’da DOYSE Mini App to‘lov oynasi, brauzerda doyse.uz/#/narx. Narx — «bugungi narx», Toshkent vaqti bilan 23:59 gacha. Quyidagi A+ to‘lov usullari faqat avval boshlangan to‘lovlar va Dars uchun.",
+  "Premium va VIP (16.11 dan) Doyse orqali sotiladi: ilovadagi Premium sahifasida «Premium olish» yoki «VIP olish» — Telegram’da Doyse Mini App to‘lov oynasi, brauzerda doyse.uz/#/narx. Narx — «bugungi narx», Toshkent vaqti bilan 23:59 gacha. Quyidagi A+ to‘lov usullari faqat avval boshlangan to‘lovlar va Dars uchun.",
   "To‘lov usullari: (1) Payme — ASOSIY va eng tez usul, birinchi shuni tavsiya qiling: ilovadagi Premium (yoki Dars) sahifasida «Payme orqali to‘lash», Uzcard/Humo karta bilan bir daqiqada, chek shart emas, Premium darhol yoqiladi; (2) Telegram Stars — ilova ichida; (3) karta orqali o‘tkazma: botda /premium → tarifni tanlang → kartaga o‘tkazing → chek rasmini botga yuboring. Chekni admin tekshiradi (odatda bir necha soat ichida), tasdiqlangach Premium avtomatik yoqiladi.",
   "Chegirmalar: promo-kod (ilovadagi Premium sahifasida yoki t.me/aplushuquq_bot?start=KOD havolasi); do‘st taklifi /dost — taklif qilingan do‘stga va taklif qilganga chegirma; elchilar /elchi — do‘stlar to‘lovidan 20% ulush. Aniq foizni va muddatni ilova ko‘rsatadi.",
   "Mashq: Tayyorlov bo‘limida mavzu bo‘yicha savollar; xato javoblar «Xatolar ustida ishlash»ga tushadi.",
@@ -68,7 +68,7 @@ export function knowledgeText(k: SupportKnowledge, now = new Date()): string {
 }
 
 export const SUPPORT_SYSTEM = [
-  "Siz DOYSE · A+ platformasining yordam xizmati yordamchisisiz. Faqat o‘zbek tilida (lotin yozuvi) javob bering; foydalanuvchi ruscha yozsa — ruscha.",
+  "Siz Doyse · A+ platformasining yordam xizmati yordamchisisiz. Faqat o‘zbek tilida (lotin yozuvi) javob bering; foydalanuvchi ruscha yozsa — ruscha.",
   "Qoidalar:",
   "- Faqat BILIM BAZASI asosida javob bering. Narx, chegirma, muddat yoki qoidani o‘ylab topmang; narxni faqat bazadagidek ayting.",
   "- Qisqa va samimiy: 1–4 gap (90 so‘zgacha), kerak bo‘lsa keyingi qadamni (qaysi tugma/bo‘lim) ayting. Markdown ishlatmang.",

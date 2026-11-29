@@ -1,5 +1,5 @@
 // «Sud muhri va hujjat» narx kartalari (NARX-SPEC 5–7): bir xil tuzilishdagi hujjat varaqlari, chizilgan odatiy narx, «BUGUNGI NARX» muhri.
-// Narxlar DOYSE dan (cached.ts doyseNarx); sotib olish DOYSE to'lov oqimida (DoyseOlish).
+// Narxlar Doyse dan (cached.ts doyseNarx); sotib olish Doyse to'lov oqimida (DoyseOlish).
 import { chegirma, som, type DoyseNarx } from "@/lib/bugungi-narx";
 import Link from "next/link";
 import { DoyseOlish, NarxTaymer } from "./narx-taymer";

@@ -24,7 +24,7 @@ export async function setRole(form: FormData) {
   const { data } = await createSupabaseAdmin().rpc("admin_set_role", { p_admin: userId, p_user: user, p_role: role });
   if (!data) throw new Error("Rolni o‘zgartirib bo‘lmadi");
   await logAdmin(userId, "role", user, { role });
-  if (role !== "student") await notifyUser(user, `🎓 Sizga DOYSE · A+ platformasida <b>${ROLE_UZ[role]}</b> vakolati berildi. Boshqaruv paneli ilovaning yuqori qismida.`, { text: "🛡 Panel", path: "/admin" }, [], "admin");
+  if (role !== "student") await notifyUser(user, `🎓 Sizga Doyse · A+ platformasida <b>${ROLE_UZ[role]}</b> vakolati berildi. Boshqaruv paneli ilovaning yuqori qismida.`, { text: "🛡 Panel", path: "/admin" }, [], "admin");
   done(user);
 }
 
@@ -81,7 +81,7 @@ export async function messageUser(form: FormData): Promise<void> {
   if (!can(profile, "broadcast")) throw new Error("Ruxsat yo‘q");
   const user = uuid(form);
   const text = z.string().trim().min(1).max(3000).parse(form.get("text"));
-  await notifyUser(user, `✉️ <b>DOYSE · A+ ma’muriyati</b>\n\n${esc(text)}`, undefined, [], "admin");
+  await notifyUser(user, `✉️ <b>Doyse · A+ ma’muriyati</b>\n\n${esc(text)}`, undefined, [], "admin");
   await logAdmin(userId, "message", user, { text: text.slice(0, 80) });
   done(user);
 }
@@ -142,7 +142,7 @@ export async function bulkMessage(_p: BulkState, form: FormData): Promise<BulkSt
   const text = z.string().trim().min(1).max(3000).safeParse(form.get("text"));
   if (!text.success) return { ok: false, message: "Matn yozing" };
   for (let i = 0; i < ids.length; i++) {
-    await notifyUser(ids[i], `✉️ <b>DOYSE · A+ ma’muriyati</b>\n\n${esc(text.data)}`, undefined, [], "admin");
+    await notifyUser(ids[i], `✉️ <b>Doyse · A+ ma’muriyati</b>\n\n${esc(text.data)}`, undefined, [], "admin");
     if ((i + 1) % 25 === 0) await new Promise((r) => setTimeout(r, 1000));
   }
   await logAdmin(userId, "message", `${ids.length} kishi`, { text: text.data.slice(0, 80) });
