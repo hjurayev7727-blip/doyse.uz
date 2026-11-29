@@ -83,7 +83,75 @@ async function qonunOf(S, id) {
   return S.db.prepare('SELECT id, nom, bolim, mavzu FROM sert_qonun WHERE id = ?').bind(str(id, 40)).first();
 }
 
+// 29.11.2026 (egasi, DOY-0038): sertifikat chempionati — 45 talik rasmiy format, 21:00–22:30 (Toshkent), har kishiga bitta urinish.
+// Savollar sert_savol da manba='chemp2911', holat='yashirin' (oddiy testlarga tushmaydi); urinish sert_urinish.qonun='chemp2911'.
+export const CHS = {
+  k: 'chemp2911',
+  open: Date.parse('2026-11-29T16:00:00Z'),
+  close: Date.parse('2026-11-29T17:30:00Z'),
+};
+async function chempStart(S, b) {
+  const who = await webWho(S, b),
+    t = Date.now();
+  if (!who?.tg) return { err: 'auth' };
+  if (t < CHS.open) return { err: 'soon', open: CHS.open };
+  if (t > CHS.close) return { err: 'closed' };
+  const U = await S.db.prepare('SELECT * FROM sert_urinish WHERE qonun = ? AND tg = ?').bind(CHS.k, who.tg).first();
+  if (U?.tugadi) return { err: 'done' };
+  let L;
+  if (U) L = J(U.savollar, []);
+  else {
+    const R = await S.db.prepare('SELECT id, o FROM sert_savol WHERE manba = ? ORDER BY id').bind(CHS.k).all();
+    L = (R.results || []).map(r => {
+      const o = J(r.o, null);
+      return [r.id, o ? mix(o) : null];
+    });
+    if (!L.length) return { err: 'kam', bor: 0 };
+  }
+  const ids = L.map(x => x[0]),
+    R = await S.db
+      .prepare(`SELECT id, tur, q, o FROM sert_savol WHERE id IN (${ids.map(() => '?').join(',')})`)
+      .bind(...ids)
+      .all(),
+    by = new Map((R.results || []).map(r => [r.id, r]));
+  const id = U?.id || crypto.randomUUID(),
+    ts = U?.ts || t,
+    vaqt = Math.max(60, Math.floor((Math.min(CHS.close, ts + RASMIY.vaqt * 1000) - t) / 1000));
+  if (!U)
+    await S.db
+      .prepare(
+        'INSERT INTO sert_urinish (id, tg, tur, qonun, savollar, jami, vaqt, ts) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+      )
+      .bind(id, who.tg, 'rasmiy', CHS.k, JSON.stringify(L), L.length, vaqt, t)
+      .run();
+  return {
+    ok: 1,
+    id,
+    vaqt,
+    title: 'Sertifikat chempionati',
+    savollar: L.map(([sid, ix], i) => {
+      const r = by.get(sid) || {},
+        o = J(r.o, null);
+      return { i, tur: r.tur, q: r.q, o: o && ix ? ix.map(k => o[k]) : null };
+    }),
+  };
+}
 export const PUBLIC_SERT = {
+  // chempionat reytingi: to'g'ri javoblar, keyin sarflangan vaqt; yopilgandan keyin yuborilganlar sanalmaydi
+  async 'sert.top'(S) {
+    const { results } = await S.db
+      .prepare(
+        'SELECT g.name, u.togri, u.jami, u.tugadi - u.ts AS ms FROM sert_urinish u LEFT JOIN tg_user g ON g.tg = u.tg WHERE u.qonun = ? AND u.tugadi IS NOT NULL AND u.tugadi <= ? ORDER BY u.togri DESC, ms ASC LIMIT 10',
+      )
+      .bind(CHS.k, CHS.close + 120e3)
+      .all();
+    return {
+      ok: 1,
+      open: CHS.open,
+      close: CHS.close,
+      top: (results || []).map(r => ({ name: r.name || 'Talaba', s: r.togri, n: r.jami, ms: r.ms })),
+    };
+  },
   async 'sert.home'(S, b) {
     const [L, C] = await Promise.all([
       S.db.prepare('SELECT id, n, nom, bolim, mavzu, hajm, lex FROM sert_qonun ORDER BY n').all(),
@@ -152,6 +220,7 @@ export const PUBLIC_SERT = {
 
   async 'sert.test'(S, b) {
     if (b._ip && !(await rl(S, 'serttest:' + b._ip, 30, 3600))) return { err: 'slow' };
+    if (b.tur === 'chemp') return chempStart(S, b);
     const rasmiy = b.tur === 'rasmiy';
     const pick = (tur, k, qonun) =>
       S.db

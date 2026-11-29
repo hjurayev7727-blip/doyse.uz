@@ -44,6 +44,7 @@ import { getQZ } from './learn.mjs';
 import { seenOrder, seenAdd } from './gameq.mjs';
 import { ARENAS, ARENA, arenaOfGr, arenaOfW } from './arena.mjs'; // v30: Duel va Musobaqa arena fanlarida ham (o'z banki, 4 variantli savollar)
 import { contestCoins, ctNew, CT_MINSC, noCoinAct, coinSpend, giveCoins, coinLog, coinBanned } from './v33.mjs'; // musobaqa sovrini — coin (18.10 dan faqat coin)
+import { CH } from './chemp_data.mjs'; // 29.11 chempionati savollari (DOY-0038)
 
 const byId = new Map(QZ.map(q => [q.id, q]));
 // Eski (o'chirilgan/qayta raqamlangan) id — QZ[0] emas, id bo'yicha barqaror boshqa savol (duel ikkala tomonga bir xil)
@@ -183,9 +184,18 @@ export const ctFanSuf = w => {
   const A = arenaOfW(w);
   return A ? '_' + A.id : '';
 };
+// 29.11.2026 (egasi, DOY-0038): yakshanba chempionati 21:00 da, 30 daqiqa, sovrin TOP-3 ga coin
+export const CH_DAY = '2026-11-29';
+export const isCh = cid => cid.slice(1, 11) === CH_DAY;
+const ctMin = cid => (isCh(cid) ? 30 : CT_MIN);
+// chempionat savollari: CH.jh — asosiy cid, CH.dhn — cid_dhn; to'g'ri javob o[0] da (view shunday kutadi)
+const chList = cid => (isCh(cid) ? (/_dhn$/.test(cid) ? CH.dhn : cid.length === 11 ? CH.jh : null) : null);
+// havola ?hub=chjh|chdhn — talaba qaysi fanni tanlaganidan qat'i nazar o'sha chempionatga kiradi
+const chSuf = (b, t) => (isCh(contestId(t)) ? ({ jh: '', dhn: '_dhn' }[b?.fan] ?? null) : null);
 export function contestWin(cid) {
-  const d0 = Date.parse(cid.slice(1, 11) + 'T20:00:00Z') - 5 * HOUR;
-  return { open: d0, close: d0 + 20 * 60e3, grace: d0 + 22 * 60e3 };
+  const d0 = Date.parse(cid.slice(1, 11) + (isCh(cid) ? 'T21:00:00Z' : 'T20:00:00Z')) - 5 * HOUR,
+    m = isCh(cid) ? 30 : 20;
+  return { open: d0, close: d0 + m * 60e3, grace: d0 + (m + 2) * 60e3 };
 }
 const contestQs = cid => pickSet([], 20, cid);
 // v16: haftalik format almashadi (o'qituvchi qarori: bir xil bo'lmasin) — ISO hafta raqami w (musobaqa yakshanbasi bo'yicha):
@@ -246,6 +256,8 @@ const vJf = (x, r) => {
 };
 // Musobaqa elementlari: tanlov — cid bo'yicha hammaga bir xil; variantlar/toifalar/juftlar tartibi — talaba bo'yicha (r)
 export function contestItems(cid, r, fmt = contestFmt(cid)) {
+  const L = chList(cid);
+  if (L?.length) return shuffled(L, r).map(q => vMc(q, r));
   const R = rng(cid + ':' + fmt);
   const af = /_([a-z]+)$/.exec(cid);
   if (af) {
@@ -590,7 +602,7 @@ export const PUBLIC_HUB = {
   async 'contest.get'(S, b) {
     const w = await auth(S, b),
       t = tNow(S, b),
-      cid = contestId(t) + (w ? ctFanSuf(w) : ''),
+      cid = contestId(t) + (chSuf(b, t) ?? (w ? ctFanSuf(w) : '')),
       win = contestWin(cid),
       fmt = /_[a-z]+$/.test(cid) ? 'klassik' : contestFmt(cid);
     const st = t < win.open ? 'soon' : t <= win.close ? 'open' : 'closed';
@@ -601,8 +613,9 @@ export const PUBLIC_HUB = {
       open: win.open,
       close: win.close,
       now: t,
-      n: 20,
-      min: CT_MIN,
+      n: chList(cid)?.length || 20,
+      ...(chList(cid) ? { title: 'Yakshanba chempionati · ' + (/_dhn$/.test(cid) ? 'DHN' : 'Jinoyat huquqi') } : {}),
+      min: ctMin(cid),
       fmt,
       nfmt: /_[a-z]+$/.test(cid) ? 'klassik' : contestFmt(nextCid(t + (st === 'closed' ? DAY : 0))),
     }; // v30: arena fanlarida doim klassik (20 test)   // n — eng yuqori ball; nfmt — navbatdagi musobaqa formati   // now — telefon soati noto'g'ri bo'lsa ham taymer server vaqti bo'yicha
@@ -639,7 +652,7 @@ export const PUBLIC_HUB = {
     const w = await auth(S, b);
     if (!w) return { err: 'auth' };
     const t = tNow(S, b),
-      cid = contestId(t) + ctFanSuf(w),
+      cid = contestId(t) + (chSuf(b, t) ?? ctFanSuf(w)),
       win = contestWin(cid);
     if (t < win.open || t > win.grace) return { err: 'closed' };
     const r = await S.db.prepare('SELECT * FROM cres WHERE cid = ? AND pk = ?').bind(cid, w.pk).first();
@@ -650,10 +663,10 @@ export const PUBLIC_HUB = {
       ans = Array.isArray(b.ans) ? b.ans : [],
       prev = a.n;
     xMerge(a, b.xn, -1, b.x, c.length);
-    const late = t - r.ts > (CT_MIN + 2) * 60e3,
+    const late = t - r.ts > (ctMin(cid) + 2) * 60e3,
       xs = new Set(a.x); // v15: shaxsiy vaqt 16 daqiqa (+2 daqiqa tarmoq uchun)
     const score = late ? 0 : ctScore(c, ans, xs),
-      ms = Math.min(t - r.ts, CT_MIN * 60e3);
+      ms = Math.min(t - r.ts, ctMin(cid) * 60e3);
     const u = await S.db
       .prepare('UPDATE cres SET score = ?, ms = ?, done = 1, ans = ? WHERE cid = ? AND pk = ? AND done = 0')
       .bind(score, ms, JSON.stringify(a), cid, w.pk)
@@ -1107,7 +1120,8 @@ export async function contestHourly(S, force = null) {
   };
   const mark = async k =>
     (await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind(k, '1').run()).meta.changes > 0;
-  const ncid = nextCid(t);
+  const ncid = nextCid(t),
+    chT = dayTK(t) === CH_DAY; // chempionat kuni: cron e'lonlari yo'q (egasi o'zi e'lon qiladi), natijalar 22:00 dan
   out.fmt = contestFmt(ncid); // e'lon qilinayotgan yakshanba (shanba — ertangi, yakshanba — bugungi) — format va qoida shu bo'yicha
   // shanba 18:00 — e'lon (guruh chatlari + talabalar)
   if (dow === 6 && h === 18 && (force || (await mark('ct_ann_' + dayTK(t))))) {
@@ -1117,14 +1131,14 @@ export async function contestHourly(S, force = null) {
     out.ann = n;
   }
   // yakshanba 19:00 — 1 soat qoldi (talabalarga; guruh chatlariga ham)
-  if (dow === 0 && h === 19 && (force || (await mark('ct_rem_' + dayTK(t))))) {
+  if (dow === 0 && h === 19 && !chT && (force || (await mark('ct_rem_' + dayTK(t))))) {
     for (const c of await chats()) enqueue(S, [msgOf(c, ctf('uz', 'rem', ncid), gkb)]);
     let n = 0;
     for (const u of await studs()) if (await capSend(S, u.tg, [msgOf(u.tg, ctf(u.lang, 'rem', ncid))], 'imp')) n++;
     out.rem = n;
   }
   // yakshanba 20:00 — boshlandi
-  if (dow === 0 && h === 20 && (force || (await mark('ct_go_' + dayTK(t))))) {
+  if (dow === 0 && h === 20 && !chT && (force || (await mark('ct_go_' + dayTK(t))))) {
     for (const c of await chats()) enqueue(S, [msgOf(c, ctf('uz', 'go', ncid), gkb)]);
     let n = 0;
     for (const u of await studs())
@@ -1144,7 +1158,7 @@ export async function contestHourly(S, force = null) {
     out.go = n;
   }
   // yakshanba 21:00 — natijalar, sovrinlar
-  if (dow === 0 && h >= 21 && h <= 23) {
+  if (dow === 0 && h >= (chT ? 22 : 21) && h <= 23) {
     out.fin = await contestFinish(S, contestId(t), force);
     for (const A of ARENAS)
       try {
@@ -1179,7 +1193,7 @@ export async function contestFinish(S, cid, force, chats = true) {
       await award(S, r.pk, ['top3'], r.tg ? { tg: r.tg, lang: r.lang } : null);
     }
     let coins = 0;
-    if (okSc)
+    if (okSc && (!isCh(cid) || i < 3))
       try {
         coins = await contestCoins(S, r.pk, i + 1, cid);
       } catch (e) {
