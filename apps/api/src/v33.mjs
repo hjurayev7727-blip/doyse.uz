@@ -1120,8 +1120,29 @@ async function chnBonus(S, pk, tg) {
   if (await S.get(bk)) return 0;
   await S.set(bk, now());
   await grantDays(S, pk, CHN_BONUS_DAYS, 'chn');
-  await earnCoins(S, pk, 50, 'Kanal obunasi'); // 28.11: kanal obunasi — bir martalik coin ham
+  await S.set('chnc_' + pk, { t: now() }); // coin darhol emas — chnCoin (bir martalikni chnb_<tg> kafolatlaydi)
   return CHN_BONUS_DAYS;
+}
+// 29.11 (egasi): 50 coin 7 kun a'zo qolgandan keyin — yangi akkaunt ochib, kirib-chiqib coin yig'ishga qarshi.
+// Oraliqda kanaldan chiqsa — coin yo'qoladi (bonus bir marta, qayta kirsa ham qaytmaydi).
+export const CHN_COIN = 50,
+  CHN_COIN_WAIT = 7 * DAY,
+  CHN_TTL = 3600e3; // 29.11 (egasi): a'zolik keshi 1 soat — chiqib ketgan odamga darvoza ko'pi bilan 1 soatda qaytadi
+export const chnCoinDue = (p, t, sub) => (!p ? '' : !sub ? 'drop' : t - p.t >= CHN_COIN_WAIT ? 'pay' : 'wait');
+const chnMember = cm =>
+  ['member', 'administrator', 'creator'].includes(cm.result?.status) || (cm.result?.status === 'restricted' && cm.result.is_member) ? 1 : 0;
+async function chnCoin(S, pk, t, sub) {
+  const k = 'chnc_' + pk,
+    d = chnCoinDue(await S.get(k), t, sub);
+  if (d === 'drop' || d === 'pay') await S.del(k); // to'lashdan oldin o'chiriladi — ikki so'rov ikki marta to'lamaydi
+  return d === 'pay' && (await earnCoins(S, pk, CHN_COIN, 'Kanal obunasi')) ? CHN_COIN : 0;
+}
+// Bosh sahifa ochilganda: 7 kun to'lgan kutayotgan coin bo'lsa — a'zolikni qayta tekshirib to'laydi yoki bekor qiladi
+async function chnCoinTick(S, pk, t) {
+  if (chnCoinDue(await S.get('chnc_' + pk), t, 1) !== 'pay') return 0;
+  const u = await S.db.prepare('SELECT tg FROM tgu WHERE pk = ?').bind(pk).first();
+  const cm = u?.tg ? await tgApi(S.env, 'getChatMember', { chat_id: CHN, user_id: u.tg }).catch(() => null) : null;
+  return cm?.ok ? chnCoin(S, pk, t, chnMember(cm)) : 0; // tekshirib bo'lmasa — keyingi ochilishda
 }
 export const CHN = '-1003824613070'; // @huquq_juraev — raqamli id: username o'zgarsa ham ishlaydi
 const SERK = (F, pk) => (F.id === 'jh' ? 'ser4_' : 'ser3_') + pk; // 13.10 (QARORLAR-QUIZ-NURPAY 103): JH serial = NurPay — yangi kalit, eski progress ser3_ da   // markaziy kanal (13.10: huquq_klubi o'rniga)
@@ -1129,6 +1150,7 @@ export const PUBLIC_V33 = {
   async 'v33.home'(S, b) {
     const w = await auth(S, b);
     if (!w) return { err: 'auth' };
+    await chnCoinTick(S, w.pk, now()).catch(() => 0);
     return home(S, w, b);
   },
 
@@ -1324,14 +1346,17 @@ export const PUBLIC_V33 = {
       c = await S.get(k);
     const u = await S.db.prepare('SELECT tg FROM tgu WHERE pk = ?').bind(w.pk).first();
     if (!u?.tg) return { ok: 1, sub: 1 };
-    if (c && c.s && t - c.t < 30 * DAY) return { ok: 1, sub: 1, bonus: await chnBonus(S, w.pk, u.tg) };
+    if (c && c.s && t - c.t < CHN_TTL) return { ok: 1, sub: 1, bonus: await chnBonus(S, w.pk, u.tg) };
     if (!rateOk('chn:' + w.pk, 20)) return { ok: 1, sub: 0 };
     const cm = await tgApi(S.env, 'getChatMember', { chat_id: CHN, user_id: u.tg }).catch(() => null);
     if (!cm?.ok) return { ok: 1, sub: 1 };
-    const st = cm.result?.status,
-      sub = ['member', 'administrator', 'creator'].includes(st) || (st === 'restricted' && cm.result.is_member) ? 1 : 0;
+    const sub = chnMember(cm);
     if (sub) await S.set(k, { s: 1, t });
-    return { ok: 1, sub, bonus: sub ? await chnBonus(S, w.pk, u.tg) : 0 };
+    else if (c) await S.del(k);
+    const bonus = sub ? await chnBonus(S, w.pk, u.tg) : 0;
+    // left: bonusni olib chiqib ketgan — darvoza «qaytib keling» matni bilan, coinsiz (29.11 egasi)
+    const left = sub ? 0 : (await S.get('chnb_' + u.tg)) ? 1 : 0;
+    return { ok: 1, sub, bonus, left, coin: await chnCoin(S, w.pk, t, sub) };
   },
 
   // ---------- serial ----------

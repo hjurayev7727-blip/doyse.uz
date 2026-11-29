@@ -12,6 +12,7 @@ run() { printf '== %s: ' "$1"; shift; if "$@" > test/_gate_last.log 2>&1; then t
 
 # 18.11: GATE_SAYT=1 — serversiz testlar o'tkazib yuboriladi (vizual darvozani tez takrorlash uchun; deploy to'liq darvozani yurgizadi)
 if [ -z "$GATE_SAYT" ]; then
+run kanal.unit.mjs node --import ./test/_cfstub.mjs test/kanal.unit.mjs   # 29.11 (DOY-0039): kanal coini 7 kundan keyin, kesh 1 soat
 for t in payme_router.test.mjs ustpul.unit.mjs swiss.unit.mjs akextra.unit.mjs o3mini.unit.mjs shoh.unit.mjs jonli.unit.mjs zanjir.unit.mjs xato.unit.mjs qoida.unit.mjs mini.unit.mjs; do run "$t" node "test/$t"; done
 run kb.unit.mjs node --import ./test/_cfstub.mjs test/kb.unit.mjs
 run dars.unit.mjs node --import ./test/_cfstub.mjs test/dars.unit.mjs   # 14.11: Ustoz studiyasi — ssenariy tozalash, sinf xonasi, signallar

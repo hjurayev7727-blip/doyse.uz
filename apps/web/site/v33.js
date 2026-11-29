@@ -584,23 +584,26 @@
       });
     } catch (e) {}
   }, 4000); // modes.js va seminar lobbisi uchun
+  const CHN_LEFT = ['Kanaldan chiqib ketdingizmi?', 'Biz har bir a’zomizni ko‘rib turamiz — bizni tark etmang. Arzimas bir bosish bilan kanalimiz rivojiga hissa qo‘shing.'];
   function yChnOk() {
     const demo = typeof KO !== 'undefined' && KO && !KO.name;
-    return (!demo && !(typeof TGW !== 'undefined' && TGW && TGW.initData)) || ld('chnSub', 0);
-  } // Telegram'siz kirganlar to'xtatilmaydi; admin demo talaba — a'zo bo'lmagan talabadek
+    return (!demo && !(typeof TGW !== 'undefined' && TGW && TGW.initData)) || Date.now() - ld('chnSub', 0) < 36e5;
+  } // 29.11: tasdiq 1 soat eslab qolinadi — chiqib ketganga darvoza qaytadi. Telegram'siz kirganlar to'xtatilmaydi; admin demo talaba — a'zo bo'lmagan talabadek
   async function yChnCheck() {
     let r = null;
     try {
       r = await yApi({ a: 'chn.sub' }, 8000);
     } catch (e) {}
+    yChnCheck.left = r && r.left; // bonusni olib chiqib ketgan
     if (r && r.ok && r.sub) {
-      sv('chnSub', 1);
+      sv('chnSub', Date.now());
       if (r.bonus) toast('🎁 Kanal a’zoligi uchun +' + r.bonus + ' kun Premium qo‘shildi');
       return 1;
     }
     return 0;
   }
-  window.yGate = (cb, kind) => {
+  window.yGate = async (cb, kind) => {
+    if (await yChnCheck()) return cb(); // eslab qolish muddati o'tgan a'zo — jim tekshiruv, darvozasiz
     yGate.cb = cb; // kind: 'b' — Doyse banneri, 's' — seminarga kirish, aks holda — test
     const L = $('yL'),
       host = L && L.classList.contains('open') ? L : document.body; // test qatlami ichida — test orqada ko'rinib turadi
@@ -610,7 +613,7 @@
     g.id = 'yGate';
     g.className = 'ygate';
     g.innerHTML =
-      '<div class="ygs" onclick="yGateX()"></div><div class="ygp"><div class="yrow" style="gap:12px;align-items:center"><span class="ytile" style="--a:#A4A097;--b:#514E47"><span>📢</span></span><div class="ycol"><div class="yt1" style="font-size:16px">Bir qadam qoldi 🔥</div><div class="yt2" style="font-size:12.5px;line-height:1.4">Ustoz kanaliga qo‘shiling — ' +
+      '<div class="ygs" onclick="yGateX()"></div><div class="ygp"><div class="yrow" style="gap:12px;align-items:center"><span class="ytile" style="--a:#A4A097;--b:#514E47"><span>📢</span></span><div class="ycol"><div class="yt1" style="font-size:16px">' + (yChnCheck.left ? CHN_LEFT[0] : 'Bir qadam qoldi 🔥') + '</div><div class="yt2" style="font-size:12.5px;line-height:1.4">' + (yChnCheck.left ? CHN_LEFT[1] + '</div></div></div>' : 'Ustoz kanaliga qo‘shiling — ' +
       (kind === 'b'
         ? 'yangiliklar birinchi sizga'
         : kind === 's'
@@ -618,7 +621,7 @@
           : kind === 'w'
             ? 'keyingi savolgacha bir bosishda'
             : 'test shu joydan davom etadi') +
-      '.</div></div></div>' +
+      '.</div></div></div>') +
       '<button class="ybtn w" id="yGateB" style="margin-top:12px;height:50px" onclick="yGateGo()">📢 A’zo bo‘lish</button></div>';
     host.appendChild(g);
   };
