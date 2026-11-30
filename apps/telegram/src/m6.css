@@ -22,7 +22,7 @@
  --k-fr-brz:#B87333;--k-fr-sil:#C0C6CF;--k-fr-dia:#7FDBFF;--k-fr-dia2:#B388FF;--k-fr-fire:#FF6A00;--k-nc-red:#D7263D;--k-nc-blue:#1E6FD9;--k-nc-gold:#8F6200;--k-r-o:#636366;--k-r-n:#1E6FD9;--k-r-e:#8E44D6;--k-r-a:#E0A100;--k-th-oltin:#FFF4D1;--k-th-konst:#EAF3FF;--k-gb-konst1:#1E6FD9;--k-gb-konst2:#0A3D91;--k-gb-oltin1:#F2B63A;--k-gb-oltin2:#8A5A00;
  --k-th-tungi:#E8EBF4;--k-th-tungi2:#1B2440;--k-th-tungi3:#0B1020;
  --k-g1a:#5AC8FA;--k-g1b:#0A84FF;--k-g2a:#5EE07A;--k-g2b:#28B446;--k-g3a:#FF7A70;--k-g3b:#FF3B30;--k-g4a:#FFE066;--k-g4b:#FFC800;--k-g5a:#FFB340;--k-g5b:#FF8A00;--k-g6a:#4A4A52;--k-g6b:#1C1C1E;--k-g7a:#DA8FFF;--k-g7b:#A845E8;--k-shd1:#F4F6FA;--k-shd2:#9AA6B8;--k-shd-tx:#4A5568;--k-sil:#C7C7CC;--k-brz:#D08A4A;--k-ico-sh:rgba(0,0,0,.18);--k-ico-hl:rgba(255,255,255,.4);--k-mc-sh:rgba(0,0,0,.92);--k-lock:rgba(0,0,0,.55);--k-wh70:rgba(255,255,255,.7);--k-wh60:rgba(255,255,255,.6);--k-wh10:rgba(255,255,255,.1);--k-pass-hl:rgba(255,255,255,.22);
- --kd-bg:#14120E;--kd-card:#1F1C16;--kd-surf:#2A261D;--kd-ink:#FFFFFF;--kd-ink-bg:#2A261D;--kd-mute:#B3AA97;--kd-line:#332E24;--kd-edge:#48484A;--kd-chip:#2A261D;--kd-paper:#1F1C16;--kd-paper-ln:#38383A;--kd-paper-bd:#48484A;--kd-paper-tx:#C7C7CC;--kd-hukm:#1C1C1E;--kd-hukm-bd:#8E6A2E;--kd-brand-l:#3A2E00;--kd-red-l:#3A1512;--kd-grn-l:#0F2E1C;--kd-ok-l:#0F2E1C;--kd-no-l:#3A1512;--kd-ok:#30D158;--kd-no:#FF6961;--kd-glass:rgba(28,28,30,.88);--kd-glass2:rgba(28,28,30,.9);--kd-wash:rgba(28,28,30,.72);--kd-lg1:rgba(44,44,46,.84);--kd-lg2:rgba(44,44,46,.62);--kd-lg3:rgba(44,44,46,.72);--kd-lgr1:rgba(58,58,60,.95);--kd-lgln:rgba(255,255,255,.12);--kd-sh-a2:rgba(0,0,0,.4)}
+ --kd-bg:#1A1714;--kd-card:#25211B;--kd-surf:#2F2A22;--kd-ink:#FFFFFF;--kd-ink-bg:#2F2A22;--kd-mute:#B3AA97;--kd-line:#383126;--kd-edge:#4A4335;--kd-chip:#2F2A22;--kd-paper:#25211B;--kd-paper-ln:#3A342A;--kd-paper-bd:#4A4335;--kd-paper-tx:#D6CDB8;--kd-hukm:#211D17;--kd-hukm-bd:#8E6A2E;--kd-brand-l:#3A2E00;--kd-red-l:#3A1512;--kd-grn-l:#0F2E1C;--kd-ok-l:#0F2E1C;--kd-no-l:#3A1512;--kd-ok:#30D158;--kd-no:#FF6961;--kd-glass:rgba(31,28,22,.9);--kd-glass2:rgba(31,28,22,.92);--kd-wash:rgba(31,28,22,.72);--kd-lg1:rgba(47,42,34,.84);--kd-lg2:rgba(47,42,34,.62);--kd-lg3:rgba(47,42,34,.72);--kd-lgr1:rgba(74,67,53,.95);--kd-lgln:rgba(255,255,255,.12);--kd-sh-a2:rgba(0,0,0,.4)}
 
 /* ---- shriftlar (lokal: Baloo 2/Nunito yo‘q — eng yaqini Bricolage Grotesque + Golos Text; kirill sarlavhada Manrope) ---- */
 /* «Q» (U+0051) Bricolage da tagiga chizilgandek ko‘rinadi — u faqat zaxira shriftdan olinadi */
@@ -1476,3 +1476,28 @@ html.m6dk{--k-pu-l:var(--kd-pu-l);--k-or-l:var(--kd-or-l);--k-bl-l:var(--kd-bl-l
 .cg .btn.yl{color:var(--k-brand-ink)!important}
 .cg-r{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 .cg-r span{display:flex;align-items:center;gap:6px;background:var(--k-chip);border-radius:14px;padding:9px 14px;font-weight:800;color:var(--k-ink)}
+
+/* 30.11 (DOY-0035, 22 poll): aralash dizaynni yig'ish — bitta palitra, sariq aksent, emoji o'rniga 3D */
+.btn[hidden]{display:none!important}   /* .btn{display:block} [hidden] ni bosib ketardi → Telegram MainButton bilan ikkita tugma */
+.btn.yl,html.m6dk .btn:not(.wh):not(.dkb):not(.live .btn),.au .pp{color:var(--k-black)!important}   /* sariq fonda doim qora matn (qorong'ida --k-ink oq bo'lib qolardi) */
+.i3{width:1.25em;height:1.25em;object-fit:contain;vertical-align:-.28em;display:inline-block}
+/* test: neytral harflar, rang faqat natijada */
+.op i{background:var(--k-chip);color:var(--k-ink);border:0}
+.op.ok i{background:var(--k-grn-d);color:var(--k-white)}.op.no i{background:var(--k-red-d);color:var(--k-white)}
+.qd .bar{height:10px;border-radius:5px;background:var(--k-chip);overflow:hidden}.qd .bar i{display:block;max-width:none;flex:none;height:100%;background:var(--k-brand);border-radius:5px;transition:width .3s}
+#m6 .combo,.combo{background:var(--k-chip)!important;color:var(--k-ink)!important;border-color:var(--k-chip)!important}
+.ex1{position:relative;padding-left:64px;min-height:64px}
+.ex1 .dz3{position:absolute;left:8px;top:8px;width:48px;height:auto}
+.ex1 b span{font-weight:700;color:var(--k-ink)}
+/* pastki tablar: faol — doim brend sariq */
+#m6 .k-tab button[aria-current="page"]{color:var(--k-brand-tx)!important}
+html.m6dk #m6 .k-tab button[aria-current="page"]{color:var(--k-brand)!important}
+/* «O'ynash» — sariq chip */
+.k-li .pp{background:var(--k-brand);color:var(--k-black)}
+/* rasmsiz karta — ixcham qator */
+.k-mini.noart .art{display:none}.k-mini.noart{flex-basis:auto}
+/* Profil 3D tugmalar */
+.v15pa .i3{width:30px;height:30px}
+/* qorong'i: bitta iliq palitra (sovuq kulranglar olib tashlandi), kartalar to'qroq */
+html.m6dk .k-gc{background:color-mix(in srgb,var(--gc) 72%,var(--k-black))}
+html.m6dk .k-gc .play{color:color-mix(in srgb,var(--gc) 72%,var(--k-black))}

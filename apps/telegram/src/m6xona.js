@@ -23,7 +23,7 @@ function ask(t,ok,no){return new Promise(res=>{sheet('<p style="font-weight:700"
 
 /* ---------- kirish, qatlam, chiqish ---------- */
 async function m6Room(code){
- if(KO)return toast('👁 Talaba ko‘zi rejimida jonli seminarga qo‘shilmaysiz — proyektorda ko‘rinib qolmaslik uchun.');
+ if(KO)return toast('Talaba ko‘zi rejimida jonli seminarga qo‘shilmaysiz — proyektorda ko‘rinib qolmaslik uchun.');
  const c=String(code||'').trim().toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,6);
  if(c.length<4){toast('Xona kodi 5 ta belgidan iborat.');return roomUrl('')}
  if(CR===c&&xn())return;
