@@ -768,7 +768,7 @@ function mName(mid){const m=mById(mid);return m?Number(m.n)+'-mavzu. '+m.nom:mid
 // xt.js/v33.js o'z ranglarini (#F1F4F2, #EDF3F1…) chaqiradi — shuning uchun Telegram funksiyalarining o'zi bir marta o'raladi; «Tungi sud» (th-tungi) rangi o'zgarmaydi.
 function miniTheme(){if(!TGW)return;
  if(!TGW._mini){TGW._mini=1;['setHeaderColor','setBackgroundColor','setBottomBarColor'].forEach(k=>{const f=TGW[k];if(typeof f!=='function')return;
-  TGW[k]=function(c){const H=document.documentElement;return f.call(this,H.classList.contains('th-tungi')?c:(getComputedStyle(H).getPropertyValue(H.classList.contains('m6dk')?'--k-bg':'--c-bg').trim()||'#FFFFFF'))}})}
+  TGW[k]=function(c){const H=document.documentElement;return f.call(this,H.classList.contains('th-tungi')?c:(getComputedStyle(H).getPropertyValue('--k-bg').trim()||getComputedStyle(H).getPropertyValue('--c-bg').trim()||'#FFFFFF'))}})}
  try{TGW.setHeaderColor('bg_color');TGW.setBackgroundColor&&TGW.setBackgroundColor('bg_color');TGW.setBottomBarColor&&TGW.setBottomBarColor('bg_color')}catch(e){}}
 let TGP=null,TGW=null;
 // 29.11: to'liq ekran faqat test/storyda (m6.js tgFull). Havola uni to'liq ekranda ochsa chiqamiz — aks holda sarlavha holat qatori ostida qoladi

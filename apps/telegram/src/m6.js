@@ -182,7 +182,7 @@ function render(keep){R.classList.toggle('pr',pro());if(W.m6yRoomsLoad)W.m6yRoom
  R.classList.toggle('sx',S.mode==='sert');
  if(S.mode==='sert'){if(S.tab>4)S.tab=3;SCR.innerHTML=[sxBosh,()=>duelCard()+sxMashq(),vChat,sxDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;sxLazy();if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===2)orbInit();if(S.tab===1&&W.m6yYaratOn)W.m6yYaratOn();if(S.tab===0||S.tab===2||S.tab===4)lazy();return}
  if(S.tab>4)S.tab=3;SCR.innerHTML=[vBosh,vMashq,vChat,vDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;
- if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===2){sudTick();orbInit()}if(S.tab===3&&W.m6yYaratOn)W.m6yYaratOn();if(W.m6yBezRedraw)W.m6yBezRedraw();R.querySelectorAll('.k-car').forEach(c=>{const d=c.nextElementSibling;if(!d||!d.classList.contains('k-dots'))return;c.addEventListener('scroll',()=>{const k=Math.round(c.scrollLeft/Math.max(1,c.firstElementChild.offsetWidth+12));[...d.children].forEach((x,j)=>x.classList.toggle('on',j===k))},{passive:true})});lazy()}
+ if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===2){sudTick()}if(S.tab===3&&W.m6yYaratOn)W.m6yYaratOn();if(W.m6yBezRedraw)W.m6yBezRedraw();R.querySelectorAll('.k-car').forEach(c=>{const d=c.nextElementSibling;if(!d||!d.classList.contains('k-dots'))return;c.addEventListener('scroll',()=>{const k=Math.round(c.scrollLeft/Math.max(1,c.firstElementChild.offsetWidth+12));[...d.children].forEach((x,j)=>x.classList.toggle('on',j===k))},{passive:true})});lazy()}
 function liteSet(v){S.lite=v;LSS('lite',v?1:0);R.classList.toggle('lite',v);R.querySelectorAll('[data-a="lite"]').forEach(e=>e.setAttribute('aria-checked',String(v)))}
 // 17.11 o'lchov, 28.11 (DOY-0035): sekin telefonda oddiy rejim so'ramasdan yoqiladi; ⚡ bilan qaytariladi (tanlov saqlanadi).
 function liteProbe(){if(S.lite||LSG('lite')!==null||RM.matches)return;
@@ -246,7 +246,6 @@ W.m6lk={a:lkA,n:lkN};
 // 29.11 (DOY-0035): eski papka-maskotsiz muqovalar Mini App'ning o'zida (img/mq), qolganlari sayt muqovasi
 const MQ=['dhn','fh','ih','jh','kh','mh','mol','xoh'],mq=id=>{const k=String(id).toLowerCase();return MQ.includes(k)?'img/mq/'+k+'.webp':'muqova/'+E(k)+'.webp'};
 const cover=()=>mq(fanId());
-const mcCard=(a,img,k,t,sm,pb,lock,kc)=>'<button type="button" class="n-mc" '+a+'><span class="im" style="background-image:url('+img+')"></span><span class="b"><em'+(kc?' class="'+kc+'"':'')+'>'+k+'</em><b>'+t+'</b>'+(sm?'<small>'+sm+'</small>':'')+(pb!=null?'<span class="pb" aria-hidden="true"><i style="width:'+pb+'%"></i></span>':'')+'</span>'+(lock?'<span class="lockd">'+lock+'</span>':'')+'</button>';
 // «Hafta»: shu haftada (Du–bugun) faol bo'lgan kunlar / 7 — m6.cal dan (namuna 28.11)
 
 // 29.11 (DOY-0035, namuna): seriya kartasi — maskot + 7 kun + bitta sariq tugma (bugungi vazifa shu yerda)
@@ -532,13 +531,6 @@ function vDoyse(){const H=S.H;if(!H)return skel(3);const rk=H.rank||{},NR=S.near
  h+='<div class="h2">Ekotizim <small>bir profil — hamma tizim</small></div><div class="y4grid">'+ORB.map((p,i)=>'<button type="button" class="y4t" data-a="orbp" data-i="'+i+'"><img src="'+p[0]+'" alt="" loading="lazy"><b>'+p[1]+'</b></button>').join('')+'</div>';
  return h}
 const ORB=[['img/o-studiya.webp','Studiya','Video darslar va kontent yaratish','img/l-doyse.webp','https://doyse.uz/#/yarat'],['img/l-doyse.webp','doyse.uz sayti','Kompyuterda to‘liq platforma','','https://doyse.uz/'],['img/l-aplus.webp','A+ sertifikat','Milliy sertifikatga tayyorlov','','https://t.me/aplushuquq_bot?startapp=src_doyse'],['img/m-ilmbek.svg','Ilmiy agent','Ilmbek — dissertatsiya va maqola yordamchisi','','https://t.me/ilmiyagentbot?startapp=src_doyse']];
-// 3D orbita: ellips bo'ylab aylanadi (orqadagilar kichik/xira), suriladi (inersiya); RM/lite da to'xtaydi
-const OB={a:0,v:0,drag:null,moved:0};
-function orbInit(){const o=R.querySelector('#k-orb');if(!o)return;const els=[...o.querySelectorAll('.pl')],calm=RM.matches||S.lite,v0=calm?0:.0035;OB.v=v0;
- o.onpointerdown=e=>{OB.drag={x:e.clientX,t:performance.now()};OB.moved=0};
- const draw=()=>{const cx=o.clientWidth/2;els.forEach((e,i)=>{const t=OB.a+i*Math.PI/2,sn=Math.sin(t),z=(sn+1)/2;
-  e.style.transform='translate('+(cx+Math.cos(t)*125).toFixed(1)+'px,'+(180+sn*55).toFixed(1)+'px) scale('+(.62+.38*z).toFixed(3)+')';e.style.opacity=(.55+.45*z).toFixed(2);e.style.zIndex=sn>0?60:10})};
- (function loop(){if(!o.isConnected)return;if(!OB.drag){OB.a+=OB.v;OB.v+=(v0-OB.v)*.03}draw();requestAnimationFrame(loop)})()}
 function podium(t,u){t=t||S.near.top3;return '<div class="pod">'+[1,0,2].map(k=>{const x=t[k];if(!x)return '<div></div>';return '<div><span class="pa p'+(k+1)+(k===0?' g1':'')+'">'+E(ini(x.name))+'</span><b>'+E(x.name)+'</b>'+(u?'<small>'+fmt(x.xp)+' '+u+'</small>':'')+'<span class="blk p'+(k+1)+'" style="height:'+[62,46,34][k]+'px" aria-hidden="true">'+(k+1)+'</span></div>'}).join('')+'</div>'}
 function neigh(){const N=S.near;return (N.near||[]).map(n=>'<div class="nb'+(n.me?' me':'')+'"><u>'+n.place+'</u><span class="tx">'+(n.me?'Siz':E(n.name))+'</span>'+(n.me?' ◀':'')+'</div>').join('')+(N.place>50&&N.toTop50>0?'<div class="row sm" style="margin-top:4px"><span>TOP-50 gacha</span><div class="bar" style="flex:1"><i style="width:'+Math.max(4,Math.min(96,100-N.toTop50/10))+'%"></i></div></div>':'')}
 function sudLeft(t){if(!t||t<=Date.now())return null;let m=Math.floor((t-Date.now())/60000);const d=Math.floor(m/1440);m-=d*1440;const h=Math.floor(m/60);return [d,h,m-h*60].map(pad)}
@@ -936,7 +928,6 @@ function sxBosh0(){const P=SX.ap,ok=P&&!P.err,pl=ok&&P.plan,st=pl?(pl.steps||[])
  const hr=new Date().getHours(),tz=hr>=5&&hr<11?'Xayrli tong':hr<17?'Xayrli kun':hr<21?'Xayrli kech':'Xayrli tun';
  let h=say()+stories([stIt('data-a="y9shop"','img/sovrin-iphone2.webp','Sovrin')])+(W.m6yPrize?W.m6yPrize():'')+(W.m6yPass?W.m6yPass():'');
  const sxLeft=(sudLeft(sxEx(P))||[0])[0];
- const walk=(n,i,done)=>'<span class="stw"><i class="st'+(done?' on':'')+'"></i>'+(i?'<span class="walker">'+XH('salom',40)+'</span>':'')+'</span>';
  if(pl)h+=today({dk:1,at:'data-a="sxap"',k:'A+ · BUGUNGI REJA · '+dn+'/'+st.length,t:nx?E(nx.title||''):'Reja bajarildi ✓',s:(nx?E(nx.detail||''):'Ertaga yangi reja')+(sxLeft?' · imtihongacha '+sxLeft+' kun':''),img:'img/mk-oylaydi.webp',btn:nx?'▶ Davom etamiz':'Rejani ko‘rish'});
  else if(c){const LS=L.filter(q=>q.bolim===c.bolim);h+=today({dk:1,at:'data-a="sxq" data-q="'+E(c.id)+'"',k:'BUGUNGI QONUN · '+c.n+'-QADAM',t:E(c.nom),s:SXB[c.bolim]+' · '+sxN(c)+' ta savol · '+LS.filter(q=>sxP(q)>=60).length+'/'+LS.length,img:'img/mk-oylaydi.webp',btn:'▶ Boshlash'})}
  else if(!SX.home||P===undefined)h+=skel(2);
