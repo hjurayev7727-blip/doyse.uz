@@ -173,7 +173,7 @@ function hdr(){const unread=notes().filter(n=>n[2]).length,sk=S.H&&S.H.streak&&+
   '<button type="button" class="n-coin" data-a="wallet" aria-label="Coinlar: '+fmt(coins())+'"><i aria-hidden="true"></i><span data-coin>'+fmt(coins())+'</span></button>'}
 // 30.11 (egasi 15-poll): rol oynasi — 2 katta karta yonma-yon (muqova rasm), stiker va «Oddiy rejim» yo'q (u Sozlamalarda)
 function modeSheet(){const o=(m,img,t,d)=>'<button type="button" class="k-mo2'+(S.mode===m?' on':'')+'" data-a="mode" data-m="'+m+'" role="radio" aria-checked="'+(S.mode===m)+'"><span class="cv"><img src="'+img+'" alt="" loading="lazy"></span><b>'+t+'</b><small>'+d+'</small></button>';
- sheet('<b class="k-st">Rejimni tanlang</b><div class="k-mo2s" role="radiogroup" aria-label="Rejim">'+o('fan','img/mq/b-fanlar.webp','Yuridik fanlar','Universitet fanlari')+(SERT?o('sert','img/mq/b-aplus.webp','Milliy sertifikat','4 darslik · 40 qonun'):'')+'</div>')}
+ sheet('<b class="k-st">Rejimni tanlang</b><div class="k-mo2s" role="radiogroup" aria-label="Rejim">'+o('fan','img/mq/b-fanlar.webp','Yuridik fanlar','Universitet fanlari')+(SERT?o('sert','img/mq/b-tezkor.webp','Milliy sertifikat','4 darslik · 40 qonun'):'')+'</div>')}
 // 29.11 (DOY-0035, namuna): 3D ikonkali tablar — faol tab rangli, qolganlari kulrang
 const TBI=['i-tarozi','rn-kazus','i-megafon','i-kitob','i-medal'];
 function tabs(){R.querySelector('.k-tab').innerHTML=TN.map((n,i)=>'<button type="button" data-tab="'+i+'"'+(S.tab===i?' aria-current="page"':'')+'><img src="img/'+TBI[i]+'.webp" alt="" aria-hidden="true">'+n+(i===2?'<em class="k-unr" data-unread'+(W.m6unread?'':' hidden')+'>'+(W.m6unread||'')+'</em>':'')+'</button>').join('')}
@@ -937,7 +937,7 @@ function sxBosh(){const H=S.H;if(!H)return skel(4);
  const cta=(a,l)=>'<button type="button" class="cta" '+a+'>'+l+' ▶</button>';
  let h=vBosh()+strk(H,n,N,done,nx?cta('data-a="sxap"','Bugungi reja'):c?cta('data-a="sxq" data-q="'+E(c.id)+'"','Bugungi qonun'):cta('data-a="sxo" data-q=""','Tezkor o‘yin'))+mis(n,N);
  const DV=[];
- if(pl)DV.push(['sxap','img/mq/b-aplus.webp','#F5B800',nx?E(nx.title||''):'Reja bajarildi ✓','A+ reja · '+dn+'/'+st.length+(left?' · '+left+' kun':'')]);
+ if(pl)DV.push(['sxap','img/mq/b-tezkor.webp','#F5B800',nx?E(nx.title||''):'Reja bajarildi ✓','A+ reja · '+dn+'/'+st.length+(left?' · '+left+' kun':'')]);
  if(c)DV.push(['sxq',mq(SXC[c.bolim]),'#6C4BE8',c.n+'-qonun',E(qShort(c.nom))+' · '+sxN(c)+' savol']);
  if(X&&!X.err){const R_=X.rasmiy;DV.push(['sxr','img/mq/b-akademiya.webp','#2F7BF0','Rasmiy mock',R_.vaqt/60+' daqiqa · '+(R_.y1+R_.y2+R_.o)+' topshiriq'])}
  if(DV.length)h+='<div class="h2">Davom etish</div>'+gcar(DV).replace(/▶ O‘ynash/g,'Boshlash').replace('data-a="sxq"','data-a="sxq" data-q="'+E(c?c.id:'')+'"');
@@ -995,7 +995,7 @@ const sxErrBox=H=>'<div class="emp">'+XDs('oylayapti',110)+'<b>Ma’lumot yuklan
 function sxPlay(){const L=sxQ(),c=L[sxCur(L)],M=SX.ms,due=M&&!M.err?+M.review_due||0:0;
  let h=gcar([['sxo','img/mq/b-tezkor.webp','#F5B800','Tezkor o‘yin',c?c.n+'-qonun · 10 savol':'10 savol','O‘yin'],['sxr','img/mq/b-akademiya.webp','#6C4BE8','Rasmiy mock','90 daqiqa','Mock'],['apblitz','g/blits','#F0483C','Blits','A+ banki · tezkor','Blits']].map(x=>x[1].startsWith('g/')?[x[0],'img/'+x[1]+'.webp',x[2],x[3],x[4],x[5]]:x),0).replace('data-a="sxo"','data-a="sxo" data-q="'+E(c?c.id:'')+'"');
  const LI=(a,img,t,b)=>'<button type="button" class="k-li" '+a+'><span class="ic g0"><img src="img/'+img+'.webp" alt="" loading="lazy"></span><b>'+t+'</b><span class="pp">'+(b||'O‘ynash')+'</span></button>';
- h+='<div class="h2">Eng ko‘p o‘ynalgan</div><div class="k-car">'+MN('data-a="sxmap"','g-qonun','Qonunlar xaritasi','40 qonun · 3 bo‘lim','i-kitob')+MN('data-a="apsmart"','../mq/b-aplus','Aqlli mashq','A+ banki','rn-kazus')+MN('data-a="apdiag"','dars','Diagnostika','Darajangiz','rn-imtihon')+'</div>';
+ h+='<div class="h2">Eng ko‘p o‘ynalgan</div><div class="k-car">'+MN('data-a="sxmap"','g-qonun','Qonunlar xaritasi','40 qonun · 3 bo‘lim','i-kitob')+MN('data-a="apsmart"','kimhaq','Aqlli mashq','A+ banki','rn-kazus')+MN('data-a="apdiag"','dars','Diagnostika','Darajangiz','rn-imtihon')+'</div>';
  h+='<div class="h2">Barcha o‘yinlar <small>'+(c?4:3)+'</small></div><div class="k-list">'+(c?LI('data-a="sxt" data-q="'+E(c.id)+'"','t2-mc','Vaqtli test · '+c.n+'-qonun'):'')+LI('data-a="aprev"','t2-sort','Takrorlash'+(due?' · '+due:''))+LI('data-a="apmock"','i-kalendar','A+ mock')+LI('data-a="reyting"','rn-liga','Rekordlar','Ko‘rish')+'</div>';   // 30.11: «Eng ko‘p o‘ynalgan» dagilar takrorlanmaydi
  return h+sxContests()}
 function sxContests(){const C=SX.ct;if(!C||!C.length)return '';const now=Date.now();
