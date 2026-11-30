@@ -1366,8 +1366,14 @@ html.m6dk #m6 .n-apps .n-ico{background:var(--k-chip)}
 /* ===== 29.11 (DOY-0035): namuna qobig'i — sarlavha, 3D tablar, maskot gapi, doiralar, missiyalar, ikki karta ===== */
 #m6 .k-hdr{background:var(--k-bg);border:0;box-shadow:none}
 #m6 .k-hdr .n-tt{font-family:var(--f-d);font-size:1.75rem;font-weight:800;flex:1;min-width:0}
-.k-mpill{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 16px 0 10px;border:0;border-radius:999px;background:var(--k-brand);color:var(--k-brand-ink);font:inherit;font-weight:800;font-size:1.0625rem}
-.k-mpill img{width:30px;height:30px;object-fit:contain}
+.k-mpill{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0;border:0;background:none;color:var(--k-ink);font:inherit;font-family:var(--f-d);font-weight:800;font-size:1.375rem;letter-spacing:-.01em}
+.k-mpill span{font-size:1rem;color:var(--k-mute);transform:translateY(-2px)}
+#m6 .k-mo2s{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+#m6 .k-mo2{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:8px 8px 12px;border-radius:20px;border:2px solid var(--k-line);background:var(--k-card);color:var(--k-ink);font:inherit;text-align:left}
+#m6 .k-mo2 .cv{display:block;width:100%;aspect-ratio:4/3;border-radius:14px;overflow:hidden;margin-bottom:6px;background:var(--k-chip)}
+#m6 .k-mo2 .cv img{width:100%;height:100%;object-fit:cover}
+#m6 .k-mo2 b{font-size:1.0625rem;padding:0 4px}#m6 .k-mo2 small{font-size:.9375rem;color:var(--k-mute);font-weight:600;padding:0 4px}
+#m6 .k-mo2.on{border-color:var(--k-brand);box-shadow:0 0 0 3px var(--k-brand-l)}
 #m6 .k-hdr .n-bell img{width:26px;height:26px;object-fit:contain}
 #m6 .k-hdr .n-fire{gap:4px;font-weight:800}#m6 .k-hdr .n-fire img{width:22px;height:22px}
 #m6 .k-tab{background:var(--k-card);border-radius:0;left:0;right:0;bottom:0;padding:6px 8px calc(8px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--k-line);box-shadow:none}
@@ -1508,3 +1514,30 @@ html.m6dk .k-gc .play{color:color-mix(in srgb,var(--gc) 72%,var(--k-black))}
 #k-quiz .top{gap:6px}#k-quiz .top .pill{padding-inline:7px;gap:3px}#k-quiz .top .pill .i{width:16px;height:16px}
 #k-quiz .qd .bar{min-width:40px!important}   /* 320px: taymer + jon + combo bir qatorga sig'sin */
 @supports (-webkit-touch-callout:none){#m6 input,#m6 textarea,#m6 select{font-size:max(16px,1em)}}   /* iOS: 16px dan kichik maydonda fokusda ekran kattalashib surilardi */
+
+/* 30.11: o'yin oynasi — mavzu chiplari (gorizontal) */
+#m6 .k-tch{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:4px -4px 0;padding:2px 4px 6px}
+#m6 .k-tch button{flex:none;max-width:220px;display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px 6px 6px;border-radius:999px;border:2px solid var(--k-line);background:var(--k-card);color:var(--k-ink);font:inherit;font-weight:700;font-size:.9375rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#m6 .k-tch button b{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--k-chip);font-size:.875rem}
+#m6 .k-tch button[aria-checked=true]{border-color:var(--k-brand);background:var(--k-brand-l)}#m6 .k-tch button[aria-checked=true] b{background:var(--k-brand);color:var(--k-brand-ink)}
+
+/* 30.11: sertifikat qonun oynasi — normalar */
+#m6 .k-sxh{display:block;font-size:1rem;margin:6px 0 -2px}
+#m6 .k-nrm{display:flex;flex-direction:column;gap:6px}
+#m6 .k-nrm div{display:flex;gap:10px;align-items:baseline;padding:10px 12px;border-radius:14px;background:var(--k-chip)}
+#m6 .k-nrm b{flex:none;min-width:58px;font-family:var(--f-d);color:var(--k-brand-d,var(--k-ink))}#m6 .k-nrm span{font-weight:600;font-size:.9375rem}
+#m6 .n-book.on .cv{box-shadow:0 0 0 3px var(--k-brand)}
+
+/* 30.11: Dars — A+ guruh kartalari va Premium tariflari */
+#m6 .k-grps{display:flex;flex-direction:column;gap:10px}
+#m6 .k-grp{display:flex;flex-direction:column;gap:8px}
+#m6 .k-grp .row{display:flex;align-items:center;gap:8px}#m6 .k-grp .nm{flex:1;font-family:var(--f-d);font-size:1.125rem}
+#m6 .k-grp em{font-style:normal;font-weight:800;font-size:.8125rem;padding:4px 10px;border-radius:999px;background:var(--k-chip);color:var(--k-mute)}
+#m6 .k-grp em.ok{background:var(--k-brand);color:var(--k-brand-ink)}
+#m6 .k-grp.off{opacity:.85}
+#m6 .k-gpr{display:flex;gap:8px}#m6 .k-gpr span{flex:1;display:flex;flex-direction:column;padding:8px 10px;border-radius:12px;background:var(--k-chip)}
+#m6 .k-gpr small{color:var(--k-mute);font-weight:700}#m6 .k-gpr b{font-size:1rem}
+#m6 .k-prem{display:flex;flex-direction:column;gap:8px}
+#m6 .k-pl{display:flex;align-items:center;gap:8px;min-height:52px;padding:8px 14px;border-radius:14px;border:2px solid var(--k-line);background:var(--k-card);color:var(--k-ink);font:inherit;text-align:left}
+#m6 .k-pl b{flex:1}#m6 .k-pl span{font-weight:700}#m6 .k-pl em{font-style:normal;font-weight:800;color:var(--k-grn)}
+#m6 .k-pl.rec{border-color:var(--k-brand)}

@@ -78,6 +78,21 @@ export async function darsAction(a: AplusAction, b: Body, me: Me, tg: number) {
       if (!hw?.group_id || !(await darsGroupIds(uid)).includes(hw.group_id)) return { err: "not_found" };
       return { ok: 1, id: hw.id, label: dayLabel(hw.day), topic: hw.topic, files: await materialLinks(hw.materials ?? []), key_numbers: hw.key_numbers ?? [] };
     }
+    case "dars.notes": {
+      // 30.11 (Doyse 15-poll): Mini App sertifikat roli — qonun (№N) bo'yicha A+ dars materiallari: tayanch moddalar hammaga, konspekt PDF faqat guruh a'zosiga
+      const doc = int(b.doc); if (!doc || doc > 99) return { err: "doc" };
+      const { data } = await admin.from("group_homeworks").select("id, day, topic, materials, key_numbers").ilike("topic", `%${doc}%`).order("day", { ascending: false }).limit(30)
+        .returns<{ id: number; day: string; topic: string | null; materials: { title: string; path: string }[] | null; key_numbers: { n: string; l: string }[] | null }[]>();
+      const re = new RegExp(`№\\s*${doc}(?!\\d)`);
+      const hit = (data ?? []).filter((h) => re.test(h.topic ?? ""));
+      const member = (await darsGroupIds(uid)).length > 0;
+      const seen = new Set<string>(), norms: { n: string; l: string }[] = [], files: { title: string; path: string }[] = [];
+      for (const h of hit) {
+        for (const k of h.key_numbers ?? []) if (k?.n && !seen.has(k.n)) { seen.add(k.n); norms.push({ n: String(k.n), l: String(k.l ?? "") }); }
+        for (const m of h.materials ?? []) if (m?.path && !files.some((f) => f.path === m.path)) files.push(m);
+      }
+      return { ok: 1, doc, norms: norms.slice(0, 40), files: member ? await materialLinks(files.slice(0, 6)) : files.slice(0, 6).map((f) => ({ title: f.title, url: null })), member };
+    }
     case "dars.read": {
       // actions.ts markRead bilan bir xil
       const id = int(b.id); if (!id) return { err: "id" };

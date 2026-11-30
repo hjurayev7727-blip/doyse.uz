@@ -218,7 +218,7 @@ assert.match(html, /window\.M6=true;/, 'M6 doim yoqiq');
   assert.equal(md('?hub=daily&sp=hub_daily', { ls: 'sert' }), 'sert', 'hub havolasi rejimni o‘zgartirmaydi');
   assert.equal(ctx.m6route('?sp=sert'), null, 'startapp=sert — bo‘lim havolasi emas');
   const js = fs.readFileSync(path.join(HERE, 'src/m6.js'), 'utf8');
-  assert.match(js, /\[sxBosh,\(\)=>duelCard\(\)\+sxMashq\(\),vChat,sxDars,vProfil\]/, 'sertifikat rejimida menyu o‘sha 5 bo‘lim, Profil umumiy');
+  assert.match(js, /\[sxBosh,sxMashq,vChat,sxDars,vProfil\]/, 'sertifikat rejimida menyu o‘sha 5 bo‘lim, Profil umumiy');
   assert.doesNotMatch(js, /ligaCard|eloBlock|'bz\.(put|buy|off)'/, 'Duel/Liga takrorlari va Bozor UI olib tashlangan (29.11)');
   // telefon yo'naltirish (DOY-0022 2-qadam): #dyw=<token> → dy_web, URL tozalanadi; Profil'da «Kompyuter ko‘rinishi» faqat brauzerda
   {
@@ -230,7 +230,7 @@ assert.match(html, /window\.M6=true;/, 'M6 doim yoqiq');
   assert.match(js, /tgw\(\)&&tgw\(\)\.web\?ln\('site'/, 'Kompyuter ko‘rinishi — faqat brauzerda');
   // 26.11 (egasi, v8): rejim sarlavhadagi «▾» tugmasi orqali pastdan oynada
   assert.match(js, /data-a="modesheet"/, 'sarlavhada rejim tugmasi');
-  assert.match(js, /o\('sert','img\/l-aplus\.webp','Milliy sertifikat'/, 'rejim oynasida Milliy sertifikat');
+  assert.match(js, /o\('sert','img\/mq\/b-aplus\.webp','Milliy sertifikat'/, 'rejim oynasida Milliy sertifikat');
 }
 // 12. Jonli seminar xonasi m6 da (25.11, docs/ESKI-YOPISH.md): dvigatel index.html da, ko‘rinish m6xona.js da; eski zaxira 25.11 da olib tashlandi
 {

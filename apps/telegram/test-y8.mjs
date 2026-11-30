@@ -103,8 +103,9 @@ console.log('✅ m6y: ekranlar ochildi, kazus oqimi va qonun yozuvi chizildi');
 {
   const m6 = fs.readFileSync(new URL('./src/m6.js', import.meta.url), 'utf8');
   assert.ok(/function ligaOpen[\s\S]{0,600}vDoyse\(\)/.test(m6), 'Liga ekranida vDoyse');   // 28.11: liga alohida ekran, ikkala rejimda bitta
-  for (const [f, w] of [['sxBosh', 'm6yHome'], ['sxMashq', 'm6yMashq']])
-    assert.ok(new RegExp('function ' + f + '\\(\\)\\{[^\\n]*' + w).test(m6), f + ' da ' + w + ' yo‘q');
+  assert.ok(/function sxBosh\(\)\{[^\n]*m6yHome/.test(m6), 'sxBosh da m6yHome yo‘q');
+  // 30.11 (egasi 11-poll): sertifikat Mashq'ida faqat sert kontenti — fan o'yinlari (m6yMashq) yo'q
+  assert.ok(!/function sxPlay\(\)\{[\s\S]{0,1500}m6yMashq/.test(m6), 'sert O‘yinlarda fan o‘yinlari yo‘q');
   assert.ok(m6.includes("call('m6.near',{fan:''})") && !m6.includes("apCall('rating')"), 'reyting ikkala rejimda bitta (umumiy)');
 }
 // 26.11: A+ rejimi Mashq'ida 4 ta sertifikat mashqi (blits, duel, aqlli, diag) — sertifikat banki bilan
