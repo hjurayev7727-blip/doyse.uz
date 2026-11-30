@@ -180,7 +180,7 @@ function tabs(){R.querySelector('.k-tab').innerHTML=TN.map((n,i)=>'<button type=
 function coinSet(v){if(S.H)S.H.coins=v;R.querySelectorAll('[data-coin]').forEach(e=>e.textContent=fmt(v))}
 function render(keep){R.classList.toggle('pr',pro());if(W.m6yRoomsLoad)W.m6yRoomsLoad();['th_tungi','th_konst','th_oltin'].forEach(t=>D.documentElement.classList.toggle(t,!!S.H&&S.H.th===t));R.classList.toggle('lite',S.lite);hdr();tabs();const y=SCR.scrollTop;
  R.classList.toggle('sx',S.mode==='sert');
- if(S.mode==='sert'){if(S.tab>4)S.tab=3;SCR.innerHTML=[sxBosh,sxMashq,vChat,sxDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;sxLazy();if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===2)orbInit();if(S.tab===1&&W.m6yYaratOn)W.m6yYaratOn();if(S.tab===0||S.tab===2||S.tab===4)lazy();return}
+ if(S.mode==='sert'){if(S.tab>4)S.tab=3;SCR.innerHTML=[sxBosh,sxMashq,vChat,sxDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;sxLazy();if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===1&&W.m6yYaratOn)W.m6yYaratOn();if(S.tab===0||S.tab===2||S.tab===4)lazy();return}
  if(S.tab>4)S.tab=3;SCR.innerHTML=[vBosh,vMashq,vChat,vDars,vProfil][S.tab]();if(keep)SCR.scrollTop=y;
  if(S.tab===1)requestAnimationFrame(drawMap);if(S.tab===2){sudTick()}if(S.tab===3&&W.m6yYaratOn)W.m6yYaratOn();if(W.m6yBezRedraw)W.m6yBezRedraw();R.querySelectorAll('.k-car').forEach(c=>{const d=c.nextElementSibling;if(!d||!d.classList.contains('k-dots'))return;c.addEventListener('scroll',()=>{const k=Math.round(c.scrollLeft/Math.max(1,c.firstElementChild.offsetWidth+12));[...d.children].forEach((x,j)=>x.classList.toggle('on',j===k))},{passive:true})});lazy()}
 function liteSet(v){S.lite=v;LSS('lite',v?1:0);R.classList.toggle('lite',v);R.querySelectorAll('[data-a="lite"]').forEach(e=>e.setAttribute('aria-checked',String(v)))}
@@ -1235,7 +1235,7 @@ const A={
  v15st:()=>streakSheet(),
  stshare:()=>{const s=((S.H||{}).streak||{}).streak||0;return tgStory({k:'seriya',kicker:'Seriya',big:s+' kun',sub:'Har kuni mashq'},s+' kunlik seriya — Doyse')},
  homeadd:()=>{closeSheet();try{tgw().addToHomeScreen()}catch(e){}},
- orbp:e=>{if(OB.moved>6)return;const p=ORB[+e.dataset.i];if(!p)return;hap();sheet('<img class="orbfly" src="'+p[0]+'" alt=""><b style="font-family:var(--f-d);font-size:1.5rem">'+p[1]+'</b><span class="sm">'+p[2]+'</span><button type="button" class="btn yl" data-a="link" data-u="'+p[4]+'">Ochish</button>')},
+ orbp:e=>{const p=ORB[+e.dataset.i];if(!p)return;hap();sheet('<img class="orbfly" src="'+p[0]+'" alt=""><b style="font-family:var(--f-d);font-size:1.5rem">'+p[1]+'</b><span class="sm">'+p[2]+'</span><button type="button" class="btn yl" data-a="link" data-u="'+p[4]+'">Ochish</button>')},
  tab:e=>{S.tab=+e.dataset.tab;closeOver();closeSheet();render();SCR.scrollTop=0},
  daily:e=>busy(e,startDaily),
  retry:e=>{const k=e.dataset.k;delete NE[k];if(k==='home'||k==='tl')return refresh();delete LZ[k];render(1)},
@@ -1413,9 +1413,9 @@ function events(){R.addEventListener('change',e=>{if(e.target&&e.target.id==='k-
  // orbita: sudrash (inersiya bilan); tilt + parallax: [data-tilt] ichidagi [data-d] qatlamlar chuqurligiga qarab
  const tilt=(c,x,y)=>{c.style.transform=x||y?'perspective(800px) rotateX('+(-y*7).toFixed(2)+'deg) rotateY('+(x*9).toFixed(2)+'deg)':'';c.style.setProperty('--sx',(50+x*50)+'%');c.style.setProperty('--sy',(50+y*50)+'%');
   c.querySelectorAll('[data-d]').forEach(l=>{const d=+l.dataset.d;l.style.transform=x||y?'translate3d('+(-x*d).toFixed(1)+'px,'+(-y*d*.6).toFixed(1)+'px,0)':''})};
- W.addEventListener('pointermove',e=>{const g=OB.drag;if(g){const dx=e.clientX-g.x,now=performance.now();OB.moved+=Math.abs(dx);OB.a+=dx/125;OB.v=dx/125/Math.max(1,(now-g.t)/16);g.x=e.clientX;g.t=now;return}
+ W.addEventListener('pointermove',e=>{
   if(RM.matches||S.lite||e.pointerType==='touch'&&!e.isPrimary)return;const c=e.target.closest?.('[data-tilt]');if(!c||!R.contains(c))return;const r=c.getBoundingClientRect();c.classList.add('drag');tilt(c,(e.clientX-r.left)/r.width*2-1,(e.clientY-r.top)/r.height*2-1)},{passive:true});
- const untilt=e=>{if(e.type!=='pointerout')OB.drag=null;const c=e.target.closest?.('[data-tilt]');if(c&&(e.type!=='pointerout'||!c.contains(e.relatedTarget))){c.classList.remove('drag');tilt(c,0,0)}};
+ const untilt=e=>{const c=e.target.closest?.('[data-tilt]');if(c&&(e.type!=='pointerout'||!c.contains(e.relatedTarget))){c.classList.remove('drag');tilt(c,0,0)}};
  for(const t of ['pointerup','pointercancel','pointerout'])W.addEventListener(t,untilt,{passive:true});
  R.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&R.contains(b)){if(b.getAttribute('aria-disabled')==='true')return;const f=A[b.dataset.a];if(f){e.preventDefault();f(b)}return}const t=e.target.closest('[data-tab]');if(t)A.tab(t)});
  R.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='k-kodF')busy(e.target.querySelector('button'),()=>joinCode(R.querySelector('#k-kodIn').value));
