@@ -1541,3 +1541,24 @@ html.m6dk .k-gc .play{color:color-mix(in srgb,var(--gc) 72%,var(--k-black))}
 #m6 .k-pl{display:flex;align-items:center;gap:8px;min-height:52px;padding:8px 14px;border-radius:14px;border:2px solid var(--k-line);background:var(--k-card);color:var(--k-ink);font:inherit;text-align:left}
 #m6 .k-pl b{flex:1}#m6 .k-pl span{font-weight:700}#m6 .k-pl em{font-style:normal;font-weight:800;color:var(--k-grn)}
 #m6 .k-pl.rec{border-color:var(--k-brand)}
+/* 30.11 (egasi 12-poll): «Barcha o'yinlar» — ikkala rolda kartali panjara, kichik «O'ynash» chip */
+.k-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;background:none;padding:0;border-radius:0}
+.k-li{flex-direction:column;justify-content:space-between;gap:8px;padding:14px 10px;border:0;border-radius:20px;background:var(--k-card);text-align:center;min-height:150px}
+.k-li:last-child:nth-child(odd){grid-column:1/-1}
+.k-li b{flex:0 0 auto;font-size:1rem;line-height:1.2}
+.k-li .pp{padding:6px 14px;font-size:.8125rem}
+/* 30.11 (egasi 12-poll): bezaklar jonli namunada */
+#m6 .shop button span.shpv.col,#m6 .shhero .shpv.col{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;height:96px;padding:6px;background:var(--k-chip)}
+#m6 .shpv .shav{display:block;width:36px;height:36px;border-radius:50%;overflow:hidden;flex:none}
+#m6 .shpv.col .lkn{font-size:1rem;line-height:1.1}#m6 .shpv.col .unv{margin:0;font-size:.75rem}
+#m6 .shop button span.shpv.mpass{height:72px;padding:10px;border-radius:14px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;color:var(--k-white);text-align:left}
+#m6 .shpv.mpass small{font-size:.75rem;letter-spacing:.04em;opacity:.85}#m6 .shpv.mpass b{font-size:1rem}
+#m6 .shpv.mpass.gb_konst{background:linear-gradient(140deg,var(--k-gb-konst1),var(--k-gb-konst2))}#m6 .shpv.mpass.gb_oltin{background:linear-gradient(140deg,var(--k-gb-oltin1),var(--k-gb-oltin2))}
+#m6 .shop button span.shpv.mscr{width:64px;height:96px;border-radius:12px;padding:10px 8px;display:flex;flex-direction:column;gap:6px;border:2px solid var(--k-line)}
+#m6 .shpv.mscr i{display:block;height:12px;border-radius:4px;background:var(--k-card)}#m6 .shpv.mscr i.y{margin-top:auto;height:16px;background:var(--k-brand)}
+#m6 .shpv.mscr.th_oltin{background:var(--k-th-oltin)}#m6 .shpv.mscr.th_konst{background:var(--k-th-konst)}#m6 .shpv.mscr.th_tungi{background:var(--k-th-tungi2)}
+/* rasm kelguncha — rang gradient (bo'sh qora joy yo'q) */
+.k-gc .art{background:linear-gradient(160deg,var(--gc),var(--k-card))}
+.n-ico,.k-ci i{background-image:linear-gradient(160deg,var(--k-chip),var(--k-card))}
+.k-gc .gbar .t{min-width:0}.k-gc .gbar .t b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#m6 .shop button span.shpv.mscr{align-items:stretch;place-items:stretch}
