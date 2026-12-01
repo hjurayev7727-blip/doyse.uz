@@ -1037,9 +1037,11 @@ async function kunJav(e){const K=SX.kun;if(!K||K.javob)return;const j=+e.dataset
 let GPK;
 function sxGiper(){if(GPK===undefined){GPK=null;fetch('giper/kunlar.json').then(r=>r.json()).then(j=>{GPK=j;render(1)},()=>{GPK=[]})}
  if(!GPK||!GPK.length)return '';
- return '<div class="h2">O‘qish materiallari</div><button type="button" class="cd row sxl" data-a="giperl"><span class="ic y" aria-hidden="true">'+ic('book')+'</span><div class="tx"><b>GIPER dasturi</b><span class="sm">'+GPK.length+' kunlik material</span></div><span class="chev" aria-hidden="true">›</span></button>'}
+ return '<div class="h2">O‘qish materiallari</div><button type="button" class="cd row sxl" data-a="giperl"><span class="ic y" aria-hidden="true">'+ic('book')+'</span><div class="tx"><b>GIPER dasturi</b><span class="sm">'+GPK.length+' kunlik material · Premium</span></div><span class="chev" aria-hidden="true">›</span></button>'}
 const giperL=()=>over('GIPER dasturi','<div class="qz"><div class="n-grp">'+(GPK||[]).map(k=>'<button type="button" class="n-cell" data-a="giper" data-n="'+(+k.n)+'"><span class="si ln"><b>'+(+k.n)+'</b></span><span class="tx"><b>'+E(k.t)+'</b><small>'+(+k.n)+'-kun</small></span><span class="chev">›</span></button>').join('')+'</div></div>','gpl');
-const giperO=n=>over('GIPER · '+n+'-kun','<iframe src="giper/'+pad(n)+'/" title="GIPER '+n+'-kun materiali" style="flex:1;width:100%;min-height:80vh;border:0;background:#fff"></iframe>','gpr');
+// 01.12 (egasi): Premium bilan yopiq — material serverdan (sert.giper, R2), statik fayl yo'q
+async function giperO(n){const r=await call('sert.giper',{n},15000);if(!r||!r.ok){const x=ER(r);return x==='premium'?paySheet('GIPER dasturi — Premium’da'):toast(x==='auth'?'Telegram orqali kiring':errT(r))}
+ const d=over('GIPER · '+n+'-kun','<iframe title="GIPER '+n+'-kun materiali" sandbox style="flex:1;width:100%;min-height:80vh;border:0;background:#fff"></iframe>','gpr');d.querySelector('iframe').srcdoc=r.html}
 // natija tahlili (variant va mock): xatolar to'g'ri javobi va izohi bilan + zaif mavzular («shu mavzuni mashq qil»)
 async function sxTahlil(id,list){const [a,x]=await Promise.all([apCall('attempt',{id}),call('sert.apxato',{attempt:id},12000)]),box=R.querySelector('#k-apz');if(!box)return;
  const ok={},key={};((a&&a.answers)||[]).forEach(r=>{ok[r.question_id]=r.is_correct});((x&&x.list)||[]).forEach(r=>{key[r.id]=r});
@@ -1405,7 +1407,7 @@ Object.assign(A,{   // 25.11: rejim almashtirgich va «Milliy sertifikat» amall
  sxr:()=>{const R_=SX.home&&SX.home.rasmiy;over('Rasmiy sinov','<div style="flex:1;padding:16px;display:flex;flex-direction:column;gap:12px"><b style="font-size:1.5rem">'+(R_?(R_.y1+R_.y2+R_.o)+' topshiriq · '+R_.vaqt/60+' daqiqa':'')+'</b><p style="font-size:1.125rem">Sinov rasmiy imtihon tartibida o‘tadi: vaqt ketadi, oxirida natija va xatolar tahlili chiqadi.</p><button type="button" class="btn yl" style="margin-top:auto" data-a="sxrgo">▶ Boshlash</button></div>','sxr')},
  sxrgo:e=>busy(e,()=>sxStart({tur:'rasmiy'})),
  sxq:e=>sxSheet(e.dataset.q),
- sxpl:e=>sxPlGo(e),kun:()=>kunOpen(),kunj:e=>busy(e,()=>kunJav(e)),giperl:()=>giperL(),giper:e=>giperO(+e.dataset.n),
+ sxpl:e=>sxPlGo(e),kun:()=>kunOpen(),kunj:e=>busy(e,()=>kunJav(e)),giperl:()=>giperL(),giper:e=>busy(e,()=>giperO(+e.dataset.n)),
  apvar:e=>{const n=+e.dataset.n,v=sxVars().find(x=>x.number===n);if(!v)return;if(!sxFree(v))return paySheet('Bu variant — Premium’da');if(!PLANK||PLANK[0]!=='v')PLANK='v:'+n;
   over('Imtihon simulyatsiyasi','<div style="flex:1;padding:16px;display:flex;flex-direction:column;gap:12px"><b style="font-size:1.5rem">'+E(v.title)+'</b><p style="font-size:1.125rem">45 topshiriq · rasmiy imtihon shartlarida.</p><button type="button" class="btn yl" style="margin-top:auto" data-a="apvargo" data-n="'+n+'">▶ Boshlash</button></div>','sxr')},
  apvargo:e=>busy(e,()=>{closeOver('sxr');return apRun('mock.start',{variant:+e.dataset.n})}),

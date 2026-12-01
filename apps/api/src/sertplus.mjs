@@ -3,9 +3,11 @@
 //   sert.kun     — bugungi savol (hammaga bir xil) va foydalanuvchi seriyasi
 //   sert.kunjav  — javob: kuniga bir marta; to'g'ri — tanga, 7 kunlik seriyada bonus
 //   sert.apxato  — yakunlangan A+ urinishining to'g'ri javoblari va izohlari (tugamaganda berilmaydi)
+//   sert.giper   — GIPER dasturi kunlik materiali (faqat Premium; R2 «giper/NN.html», scripts/giper-r2.py)
 import { webWho } from './sayt.mjs';
 import { earnCoins } from './v33.mjs';
 import { dayTK } from './util.mjs';
+import { ugPremium } from './sayt3.mjs';
 
 const KUN_COIN = 5,
   SERIYA_BONUS = 20;
@@ -101,5 +103,14 @@ export const PUBLIC_SERTPLUS = {
       .bind(...ids)
       .all();
     return { ok: 1, list: (R.results || []).map(r => ({ ...r, answer: J(r.answer, {}) })) };
+  },
+  async 'sert.giper'(S, b) {
+    const n = Number(b.n);
+    if (!Number.isInteger(n) || n < 1 || n > 28) return { err: 'args' };
+    const who = await webWho(S, b);
+    if (!who?.tg) return { err: 'auth' };
+    if (!(await ugPremium(S, who.tg))) return { err: 'premium' };
+    const o = await S.env.VID?.get('giper/' + String(n).padStart(2, '0') + '.html');
+    return o ? { ok: 1, html: await o.text() } : { err: 'none' };
   },
 };

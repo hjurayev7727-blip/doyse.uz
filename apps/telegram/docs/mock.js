@@ -50,6 +50,7 @@
     'sert.finish': { ok: 1, togri: 3, jami: 4, tur: { y1: { togri: 3, jami: 3 }, o: { togri: 0, jami: 1 } }, res: [{ i: 3, ok: 0, tur: 'o', sizniki: '1991', javob: '1992', e: '1992-yil 8-dekabrda qabul qilingan.', s: 'Konstitutsiya' }] },
     'sert.kun': { ok: 1, day: '2026-12-01', seriya: 3, q: { id: 10, stem: 'Konstitutsiyaga ko‘ra Oliy Majlis qanday palatalardan iborat?', options: ['Qonunchilik palatasi va Senat', 'Faqat Senat', 'Vazirlar Mahkamasi', 'Prezident devoni'], tm: 'Konstitutsiya' } },
     'sert.kunjav': b => ({ ok: 1, togri: b.i === 0, c: 0, iz: 'Konstitutsiyaning 92-moddasi.', seriya: 4, coin: b.i === 0 ? 5 : 0 }),
+    'sert.giper': b => (window.__PREM ? { ok: 1, html: '<h1>' + b.n + '-KUN</h1><p>Material matni.</p>' } : { err: 'premium' }),
     'sert.apxato': { ok: 1, list: [{ id: 1, answer: { index: 1 }, explanation: '1992-yil 8-dekabrda qabul qilingan.', source_note: 'Konstitutsiya', slug: 'hujjat-1', title: 'Konstitutsiya' }] },
     'sub.status': { ok: 1, plans: [{ k: 'm', price: 49000, days: 30 }, { k: 'q', price: 119000, days: 90 }, { k: 'y', price: 390000, days: 365 }] }, // 30.11
     'web.login.init': { ok: 1, token: 'w'.repeat(32), name: ME.name }, 'web.login.start': { ok: 1, code: 'abc123', k: 'k1', num: 37, bot: 'doyse_uz_bot' }, 'web.login.poll': { ok: 1, wait: 1 },
