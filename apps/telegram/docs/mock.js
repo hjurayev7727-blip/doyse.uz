@@ -52,7 +52,7 @@
     'sert.kunjav': b => ({ ok: 1, togri: b.i === 0, c: 0, iz: 'Konstitutsiyaning 92-moddasi.', seriya: 4, coin: b.i === 0 ? 5 : 0 }),
     'sert.chl': { ok: 1, week: '2026-11-30', group: 'GIPER', sovrin: 50, mine: null, top: [{ name: 'Rahimova Malika', ok: 24 }], qs: [{ id: 1, stem: 'Davlat tili qaysi?', options: ['Rus tili', 'O‘zbek tili'] }, { id: 2, stem: 'Saylov huquqi necha yoshdan?', options: ['16', '18'] }] },
     'sert.chljav': { ok: 1, togri: 1, n: 2 },
-    'sert.note': b => ({ ok: 1, html: '<h2>' + b.m + '</h2>' }),
+    'sert.note': b => (b.m === 'konst' ? { ok: 1, html: '<h2>' + b.m + '</h2>' } : { ok: 1, locked: 1, html: '<h2>' + b.m + '</h2><p>Boshlanishi</p>' }),
     'sert.giper': b => (window.__PREM ? { ok: 1, html: '<h1>' + b.n + '-KUN</h1><p>Material matni.</p>' } : { err: 'premium' }),
     'sert.apxato': { ok: 1, list: [{ id: 1, answer: { index: 1 }, explanation: '1992-yil 8-dekabrda qabul qilingan.', source_note: 'Konstitutsiya', slug: 'hujjat-1', title: 'Konstitutsiya' }] },
     'sub.status': { ok: 1, plans: [{ k: 'm', price: 49000, days: 30 }, { k: 'q', price: 119000, days: 90 }, { k: 'y', price: 390000, days: 365 }] }, // 30.11

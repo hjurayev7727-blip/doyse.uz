@@ -81,6 +81,18 @@ export function manbaSlug(s, darslar = []) {
   const q = QONUN_RE.find(([, re]) => re.test(t));
   return q ? `hujjat-${q[0]}` : null;
 }
+// namuna: kirish bo'limi, ikkinchi bo'lim ham chorakdan oshmasa — u ham; qolgani serverdan chiqmaydi
+export function qism(html) {
+  const end = from => {
+    const k = html.indexOf('</section>', from);
+    return k < 0 ? 0 : k + 10;
+  };
+  const bir = end(0);
+  if (!bir) return '';
+  const ikki = end(bir);
+  const kes = ikki && ikki - html.indexOf('<body>') <= (html.length - html.indexOf('<body>')) / 4 ? ikki : bir;
+  return `${html.slice(0, kes)}</body></html>`;
+}
 const J = (s, d = null) => {
   try {
     return s == null ? d : JSON.parse(s);
@@ -251,16 +263,19 @@ export const PUBLIC_SERTPLUS = {
     const o = await S.env.VID?.get('giper/' + String(n).padStart(2, '0') + '.html');
     return o ? { ok: 1, html: await o.text() } : { err: 'none' };
   },
+  // egasi 01.12: yopiq materialda boshidan bir qism ko'rinadi (konversiya), qolgani Premium
   async 'sert.note'(S, b) {
     const m = String(b.m || '');
     if (!/^[a-z0-9-]{2,40}$/.test(m)) return { err: 'args' };
-    if (!NAMUNA.includes(m)) {
+    let full = NAMUNA.includes(m);
+    if (!full) {
       const who = await webWho(S, b);
-      if (!who?.tg) return { err: 'auth' };
-      if (!(await ugPremium(S, who.tg))) return { err: 'premium' };
+      full = !!(who?.tg && (await ugPremium(S, who.tg)));
     }
     const o = await S.env.VID?.get(`notes/${m}.html`);
-    return o ? { ok: 1, html: await o.text() } : { err: 'none' };
+    if (!o) return { err: 'none' };
+    const html = await o.text();
+    return full ? { ok: 1, html } : { ok: 1, locked: 1, html: qism(html) };
   },
   async 'sert.chl'(S, b) {
     const c = await chlCtx(S, b);

@@ -2,7 +2,7 @@
 // node --import ./test/_cfstub.mjs test/sertplus.unit.mjs
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
-import { PUBLIC_SERTPLUS as P, seriya, dushanba, NAMUNA, manbaSlug } from '../src/sertplus.mjs';
+import { PUBLIC_SERTPLUS as P, seriya, dushanba, NAMUNA, manbaSlug, qism } from '../src/sertplus.mjs';
 
 const D = new DatabaseSync(':memory:');
 D.exec(`CREATE TABLE topics (id INTEGER PRIMARY KEY, slug TEXT, title TEXT);
@@ -55,7 +55,16 @@ ok(
 );
 ok(dushanba('2026-12-06') === '2026-11-30' && dushanba('2026-11-30') === '2026-11-30', 'hafta dushanbadan');
 ok(NAMUNA.length === 5 && (await P['sert.note'](S, { m: '../x' })).err === 'args', 'Notes: noto‘g‘ri nom rad');
-ok((await P['sert.note'](S, { m: 'darslik-9-2' })).err === 'auth', 'Notes: namuna bo‘lmagan material kirmaganga yopiq');
+const HTML = `<html><body><section>A</section><section>B</section><section>MAXFIY${'x'.repeat(900)}</section></body></html>`;
+const lk = await P['sert.note'](
+  { ...S, env: { VID: { get: async () => ({ text: async () => HTML }) } } },
+  { m: 'darslik-9-2' },
+);
+ok(
+  lk.locked === 1 && lk.html.includes('B') && !lk.html.includes('MAXFIY'),
+  'Notes: kirmaganga faqat boshlanishi, davomi chiqmaydi',
+);
+ok(qism('bo‘limsiz matn') === '', 'bo‘limsiz material ochilib ketmaydi');
 ok((await P['sert.chl'](S, {})).err === 'auth', 'chellenj: kirmaganga yopiq');
 const D8 = ['sert-darslik-8-4-5', 'sert-darslik-9-4'];
 ok(manbaSlug('«Prokuratura to‘g‘risida»gi qonun, 5-modda') === 'hujjat-23', 'manba: qonun nomi');
