@@ -32,6 +32,7 @@ import { xatoTg } from './xato.mjs'; // 14.11: ushlanmagan xato → egasiga Tele
 import { PUBLIC_SAYT4, ADMIN_SAYT4, rl } from './sayt4.mjs';
 import { PUBLIC_OYIN3 } from './oyin3.mjs';
 import { PUBLIC_SERT, ADMIN_SERT } from './sert.mjs'; // 24.11 APL-0010: huquq milliy sertifikati — 40 qonun testlari va o'yinlari (D1)
+import { PUBLIC_SERTPLUS } from './sertplus.mjs'; // DOY-0041: kun savoli, variant xatolari
 import { PUBLIC_KAZUS } from './kazus.mjs';
 import { PUBLIC_Y10, kzPost } from './y10.mjs'; // 26.11: vazifalar, Mavsum yo'li, kazus posti
 import { PUBLIC_Y9, ADMIN_Y9, annWeekly, mediaPurge } from './y9.mjs';
@@ -149,6 +150,7 @@ const PUBLIC = {
   ...PUBLIC_Y10,
   ...PUBLIC_AP,
   ...PUBLIC_SERT,
+  ...PUBLIC_SERTPLUS,
 };
 const ADMIN = {
   ...ADMIN_SINF,

@@ -15,6 +15,7 @@ if [ -z "$GATE_SAYT" ]; then
 run kanal.unit.mjs node --import ./test/_cfstub.mjs test/kanal.unit.mjs   # 29.11 (DOY-0039): kanal coini 7 kundan keyin, kesh 1 soat
 for t in payme_router.test.mjs ustpul.unit.mjs swiss.unit.mjs akextra.unit.mjs o3mini.unit.mjs shoh.unit.mjs jonli.unit.mjs zanjir.unit.mjs xato.unit.mjs qoida.unit.mjs mini.unit.mjs; do run "$t" node "test/$t"; done
 run kb.unit.mjs node --import ./test/_cfstub.mjs test/kb.unit.mjs
+run sertplus.unit.mjs node --import ./test/_cfstub.mjs test/sertplus.unit.mjs   # 01.12 (DOY-0041): kun savoli, seriya, variant xatolari
 run dars.unit.mjs node --import ./test/_cfstub.mjs test/dars.unit.mjs   # 14.11: Ustoz studiyasi — ssenariy tozalash, sinf xonasi, signallar
 run taqdim.unit.mjs node --import ./test/_cfstub.mjs test/taqdim.unit.mjs   # 15.11: interaktiv taqdimot va yangi javob turlari
 run jamoa.unit.mjs node --import ./test/_cfstub.mjs test/jamoa.unit.mjs

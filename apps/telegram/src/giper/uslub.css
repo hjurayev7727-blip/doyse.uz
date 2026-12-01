@@ -1,0 +1,20 @@
+/* GIPER materiali — telefon uchun (manba: GIPER-2511 PDF uslubi, tools/material2.py) */
+body{margin:0;padding:16px 16px 48px;font:17px/1.55 -apple-system,system-ui,"Segoe UI",sans-serif;color:#1d1d1f;background:#fffdf7;word-wrap:break-word}
+p{margin:0 0 10px;text-align:left}
+h1{font-size:26px;line-height:1.15;margin:0 0 8px}
+h2{font-size:21px;margin:28px 0 8px;line-height:1.25}
+h3{font-size:18px;margin:20px 0 6px}
+mark{background:#ffe680;color:inherit;border-radius:4px;padding:0 2px}mark.g{background:#c8f0da}
+.cover{border:2px solid #111;border-radius:16px;padding:16px;margin:0 0 18px;background:#fff}
+.cover .kicker{font-weight:700;font-size:13px;letter-spacing:.5px;color:#666}
+.cover .r{color:#E63946;font-weight:800}.cover .sub{font-style:italic;color:#555}
+.lbl{font-weight:700;margin:0 0 6px}
+.ms,.yodda,.qonun,.fakt,.belgi{border-radius:14px;padding:12px 14px;margin:10px 0 14px;background:#fff}
+.ms{border:1px solid #bbb}.yodda,.belgi{border:1.5px solid #D9A600;background:#fff9e0}.qonun{border:1.5px solid #2B59FF;background:#f2f5ff}.fakt{border:1.5px solid #14B86A;background:#effbf4}
+table{border-collapse:collapse;width:100%;margin:8px 0 14px;display:block;overflow-x:auto;font-size:15px}
+th,td{border:1px solid #ccc;padding:6px 8px;vertical-align:top;text-align:left}th{background:#f4f1e8}
+table.plan td,table.stat td{border:0}
+blockquote{margin:8px 0 12px;padding-left:12px;border-left:3px solid #D9A600;font-style:italic}
+.src{font-style:italic;color:#555;font-size:15px}.key,.bob{font-weight:700;margin:12px 0 8px}
+img{max-width:100%;height:auto}
+ul{padding-left:20px}li{margin:0 0 4px}
