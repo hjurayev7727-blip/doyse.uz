@@ -38,8 +38,14 @@ ok(seriya({ d: '2026-12-01', n: 4 }, '2026-12-02') === 4, 'kecha javob — seriy
 ok(seriya({ d: '2026-11-29', n: 4 }, '2026-12-02') === 0, 'kun o‘tkazildi — seriya uziladi');
 ok(seriya(null, '2026-12-02') === 0, 'birinchi kun');
 
-ok((await P['sert.apxato'](S, { attempt: '11111111-1111-4111-8111-111111111111' })).err === 'not_finished', 'tugamagan urinishda javob yo‘q');
+ok(
+  (await P['sert.apxato'](S, { attempt: '11111111-1111-4111-8111-111111111111' })).err === 'not_finished',
+  'tugamagan urinishda javob yo‘q',
+);
 const x = await P['sert.apxato'](S, { attempt: '22222222-2222-4222-8222-222222222222' });
-ok(x.ok && x.list.length === 2 && x.list.find(r => r.id === 10).answer.index === 1, 'yakunlangan urinish — javob va izoh');
+ok(
+  x.ok && x.list.length === 2 && x.list.find(r => r.id === 10).answer.index === 1,
+  'yakunlangan urinish — javob va izoh',
+);
 ok((await P['sert.apxato'](S, { attempt: "x' OR 1" })).err === 'args', 'noto‘g‘ri id');
 console.log('sertplus.unit:', n, 'ta tekshiruv o‘tdi');

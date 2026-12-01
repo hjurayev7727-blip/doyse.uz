@@ -25,12 +25,18 @@ async function kunSavol(S, day) {
   const n = (await S.db.prepare('SELECT COUNT(*) n ' + BAZA).first())?.n || 0;
   if (!n) return null;
   return S.db
-    .prepare('SELECT q.id, q.stem, q.context, q.payload, q.answer, q.explanation, t.title tm ' + BAZA + ' ORDER BY q.id LIMIT 1 OFFSET ?')
+    .prepare(
+      'SELECT q.id, q.stem, q.context, q.payload, q.answer, q.explanation, t.title tm ' +
+        BAZA +
+        ' ORDER BY q.id LIMIT 1 OFFSET ?',
+    )
     .bind(hash('kun' + day) % n)
     .first();
 }
 async function pkOf(S, who) {
-  return who?.pk || (who?.tg ? (await S.db.prepare('SELECT pk FROM tg_user WHERE tg = ?').bind(who.tg).first())?.pk : null);
+  return (
+    who?.pk || (who?.tg ? (await S.db.prepare('SELECT pk FROM tg_user WHERE tg = ?').bind(who.tg).first())?.pk : null)
+  );
 }
 const yesterday = day => new Date(Date.parse(day) - 864e5).toISOString().slice(0, 10);
 // seriya: bugun yoki kecha javob berilgan bo'lsa davom etadi
@@ -48,7 +54,14 @@ export const PUBLIC_SERTPLUS = {
     return {
       ok: 1,
       day,
-      q: { id: q.id, stem: q.stem, context: q.context, options: P.options || [], statements: P.statements || null, tm: q.tm },
+      q: {
+        id: q.id,
+        stem: q.stem,
+        context: q.context,
+        options: P.options || [],
+        statements: P.statements || null,
+        tm: q.tm,
+      },
       seriya: seriya(st, day),
       ...(done ? { javob: done, c: J(q.answer, {}).index, iz: q.explanation } : {}),
     };
