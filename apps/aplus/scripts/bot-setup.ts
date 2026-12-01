@@ -2,7 +2,7 @@
 //   npm run bot:setup            — .env.local dagi NEXT_PUBLIC_SITE_URL ga ulaydi
 //   npm run bot:setup -- info    — joriy webhook holati
 import { createBotApi } from "../src/lib/bot/api";
-import { BOT_COMMANDS, BOT_DESCRIPTION, BOT_SHORT_DESCRIPTION, GROUP_COMMANDS } from "../src/lib/bot/commands";
+import { ALLOWED_UPDATES, BOT_COMMANDS, BOT_DESCRIPTION, BOT_SHORT_DESCRIPTION, GROUP_COMMANDS } from "../src/lib/bot/commands";
 
 try {
   process.loadEnvFile(".env.local");
@@ -28,7 +28,7 @@ async function main() {
   await api.call("setWebhook", {
     url: `${site}/api/bot`,
     secret_token: secret,
-    allowed_updates: ["message", "edited_message", "my_chat_member", "callback_query", "inline_query", "pre_checkout_query", "poll_answer", "chat_member", "chat_join_request"],
+    allowed_updates: ALLOWED_UPDATES,
     drop_pending_updates: true,
   });
   await api.call("setMyCommands", { commands: BOT_COMMANDS });

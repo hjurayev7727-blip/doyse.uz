@@ -1,4 +1,7 @@
 // Bot menyusidagi buyruqlar — bot:setup va ertalabki cron (avtomatik yangilanadi) ishlatadi.
+// Webhook qabul qiladigan yangilanishlar — bot:setup va ertalabki cron (syncWebhookUpdates) bir xil ro'yxatdan
+export const ALLOWED_UPDATES = ["message", "edited_message", "my_chat_member", "callback_query", "inline_query", "pre_checkout_query", "poll_answer", "chat_member", "chat_join_request"];
+
 export const BOT_COMMANDS = [
   { command: "kunlik", description: "Bugungi 10 ta savol" },
   { command: "natija", description: "Seriya va natijalarim" },

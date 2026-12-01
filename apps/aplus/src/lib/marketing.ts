@@ -2,12 +2,12 @@ import "server-only";
 import { adsReportLine } from "@/lib/ads-nurture";
 import type { BotApi } from "@/lib/bot/api";
 import { broadcast } from "@/lib/bot/broadcast";
-import { BOT_COMMANDS, GROUP_COMMANDS } from "@/lib/bot/commands";
+import { ALLOWED_UPDATES, BOT_COMMANDS, GROUP_COMMANDS } from "@/lib/bot/commands";
 import { openApp } from "@/lib/bot/handler";
 import { botApi, notifyUser } from "@/lib/bot/server";
 import { markBotBlocked } from "@/lib/bot-blocked";
 import { esc } from "@/lib/bot/api";
-import { env } from "@/lib/env";
+import { botEnv, env } from "@/lib/env";
 import { finalizeIfEnded } from "@/lib/contest-server";
 import { CHANNEL } from "@/lib/channel";
 import { contestResultsText, contestTodayText, dailyReportText, type ContestSummary, type DailyReport } from "@/lib/marketing-text";
@@ -104,6 +104,22 @@ export async function syncBotCommands(api: BotApi): Promise<void> {
     await api.call("setMyCommands", { commands: GROUP_COMMANDS, scope: { type: "all_group_chats" } });
   } catch (e) {
     console.error("setMyCommands", (e as Error).message);
+  }
+}
+
+/**
+ * Webhook allowed_updates ro'yxati eskirgan bo'lsa, serverning o'z siri bilan yangilaydi. Manzil o'zgarmaydi
+ * (Telegram'dagi joriy url qayta beriladi), kutilayotgan yangilanishlar o'chirilmaydi. Hech qachon xato tashlamaydi.
+ */
+export async function syncWebhookUpdates(api: BotApi): Promise<void> {
+  try {
+    const secret = botEnv()?.TELEGRAM_WEBHOOK_SECRET;
+    const info = await api.call<{ url?: string; allowed_updates?: string[] }>("getWebhookInfo", {});
+    if (!secret || !info.url?.endsWith("/api/bot")) return;
+    if (ALLOWED_UPDATES.every((u) => info.allowed_updates?.includes(u))) return;
+    await api.call("setWebhook", { url: info.url, secret_token: secret, allowed_updates: ALLOWED_UPDATES });
+  } catch (e) {
+    console.error("setWebhook", (e as Error).message);
   }
 }
 

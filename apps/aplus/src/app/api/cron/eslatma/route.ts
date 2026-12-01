@@ -9,7 +9,7 @@ import { DOYSE_PAY_TG, DOYSE_PAY_WEB, narxQatorlar } from "@/lib/bugungi-narx";
 import { botApi, flushReferralNotices, notifyUser } from "@/lib/bot/server";
 import { sendDueChannelPosts } from "@/lib/channel";
 import { trialProgressText, type TrialProgress } from "@/lib/marketing-text";
-import { broadcastTodaysContests, ensureWeeklyContest, queueContestResults, sendDailyReport, syncBotCommands } from "@/lib/marketing";
+import { broadcastTodaysContests, ensureWeeklyContest, queueContestResults, sendDailyReport, syncBotCommands, syncWebhookUpdates } from "@/lib/marketing";
 import { finishMock } from "@/lib/mock-server";
 import { cronSecret, env } from "@/lib/env";
 import { secretEquals } from "@/lib/secure-compare";
@@ -39,6 +39,7 @@ export async function GET(request: NextRequest) {
   await admin.rpc("end_expired_sales");
   if (slot === "morning") {
     await syncBotCommands(api);
+    await syncWebhookUpdates(api);
     await ensureWeeklyContest();
     if (!(await paused("contest"))) await broadcastTodaysContests(api);
   }
