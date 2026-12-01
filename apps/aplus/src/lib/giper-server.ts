@@ -38,7 +38,12 @@ export async function giperAnswer(user: User, text: string, now = Date.now()): P
     .select("variant");
   if (!added?.length) {
     const { data: old } = await admin.from("giper_results").select("correct").eq("variant", variant).eq("tg_user_id", user.id).maybeSingle<{ correct: number }>();
-    return `ℹ️ <b>${variant}</b> javobingiz avval qabul qilingan: <b>${old?.correct ?? "?"}/45</b>. Birinchi yuborilgani hisoblanadi.`;
+    const msg = `ℹ️ <b>${variant}</b> javobingiz avval qabul qilingan: <b>${old?.correct ?? "?"}/45</b>. Birinchi yuborilgani hisoblanadi.`;
+    // 01.12: talaba kechagi sarlavhani (G-06) nusxalab bugungi javobni yubordi — bugungi variantni ko'rsatamiz
+    const today = variantOnDate(new Date(now + 5 * 3600_000).toISOString().slice(0, 10));
+    if (today && today !== variant && now >= at(variantDate(today)!, "21:00"))
+      return `${msg}\n\n❗️ Bugungi test — <b>${today}</b>. Javobingiz bugungi bo'lsa, xabarni «${today}» deb tahrirlang yoki qayta yuboring.`;
+    return msg;
   }
   return natijaMatn(r, late);
 }

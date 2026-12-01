@@ -633,3 +633,17 @@ describe("guruh buyruqlari", () => {
     expect(vi.mocked(d.api.call).mock.calls.some(([m]) => m === "sendMessage")).toBe(false);
   });
 });
+
+describe("edited_message (GIPER)", () => {
+  const edit = (text: string, type = "private") => ({ update_id: 2, edited_message: { from: { id: 42, first_name: "Ali" }, chat: { id: 42, type }, text } });
+  it("tahrirlangan javob faqat GIPER baholashga boradi", async () => {
+    const giper = vi.fn(async (_u: unknown, t: string) => (t.startsWith("G-07") ? "📝 G-07 natijangiz" : null));
+    const { d, sent } = deps({ giper });
+    await handleUpdate(edit("G-07\n1B 2C") as never, d);
+    expect(sent.map((s) => s.html)).toEqual(["📝 G-07 natijangiz"]);
+    await handleUpdate(edit("salom") as never, d);
+    await handleUpdate(edit("G-07\n1B", "supergroup") as never, d);
+    expect(sent).toHaveLength(1);
+    expect(giper).toHaveBeenCalledTimes(2);
+  });
+});

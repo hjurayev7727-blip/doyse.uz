@@ -28,7 +28,7 @@ async function main() {
   await api.call("setWebhook", {
     url: `${site}/api/bot`,
     secret_token: secret,
-    allowed_updates: ["message", "my_chat_member", "callback_query", "inline_query", "pre_checkout_query", "poll_answer", "chat_member", "chat_join_request"],
+    allowed_updates: ["message", "edited_message", "my_chat_member", "callback_query", "inline_query", "pre_checkout_query", "poll_answer", "chat_member", "chat_join_request"],
     drop_pending_updates: true,
   });
   await api.call("setMyCommands", { commands: BOT_COMMANDS });

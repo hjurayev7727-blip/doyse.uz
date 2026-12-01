@@ -168,6 +168,8 @@ export type PremiumInfo =
 type TgUser = { id: number; first_name?: string; last_name?: string; username?: string; is_bot?: boolean };
 export type Update = {
   update_id: number;
+  // faqat GIPER test javobi uchun: talaba sarlavhani (G-06 → G-07) tahrirlab tuzatadi
+  edited_message?: { from?: TgUser; chat: { id: number; type: string }; text?: string };
   message?: {
     message_id: number;
     from?: TgUser;
@@ -546,6 +548,15 @@ async function groupCommand(gm: NonNullable<Update["message"]>, d: BotDeps): Pro
 }
 
 export async function handleUpdate(u: Update, d: BotDeps): Promise<void> {
+  // 01.12: talaba javobni tahrirlab G-07 qildi — bot tahrirni ko'rmadi. Tahrir faqat GIPER javobi sifatida o'qiladi.
+  if (u.edited_message) {
+    const e = u.edited_message;
+    if (e.chat.type === "private" && e.from && e.text && d.giper) {
+      const g = await d.giper(e.from, e.text);
+      if (g) await d.api.sendMessage(e.chat.id, g);
+    }
+    return;
+  }
   // Guruh/kanal: bot qo'shildi, admin qilindi yoki chiqarildi
   if (u.my_chat_member && u.my_chat_member.chat.type !== "private") {
     const c = u.my_chat_member.chat;
