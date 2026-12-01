@@ -49,5 +49,8 @@ ok(
 );
 ok((await P['sert.apxato'](S, { attempt: "x' OR 1" })).err === 'args', 'noto‘g‘ri id');
 ok((await P['sert.giper'](S, { n: 99 })).err === 'args', 'GIPER: noto‘g‘ri kun');
-ok((await P['sert.giper'](S, { n: 7 })).err === 'auth', 'GIPER: kirmagan — material yo‘q (Premium tekshiruvidan oldin)');
+ok(
+  (await P['sert.giper'](S, { n: 7 })).err === 'auth',
+  'GIPER: kirmagan — material yo‘q (Premium tekshiruvidan oldin)',
+);
 console.log('sertplus.unit:', n, 'ta tekshiruv o‘tdi');
