@@ -1,0 +1,20 @@
+/* Notes materiali — telefon (SERT-BAZA-0112/PROMPT-NOTES.txt klasslari) */
+body{margin:0;padding:14px 14px 56px;font:16.5px/1.55 -apple-system,system-ui,"Segoe UI",sans-serif;color:#1d1d1f;background:#fffdf7;overflow-wrap:anywhere}
+h2{font-size:20px;line-height:1.25;margin:0 0 10px}h3{font-size:16.5px;margin:0 0 6px}p{margin:0 0 10px}ul,ol{margin:0 0 10px;padding-left:20px}li{margin:0 0 4px}
+mark{background:#ffe680;color:inherit;border-radius:4px;padding:0 3px}
+.blok{margin:0 0 22px}.kirish{background:#1c1a17;color:#fff;border-radius:18px;padding:16px}.kirish h2{color:#f5c945}
+.karta{border-radius:16px;padding:12px 14px;margin:0 0 10px;border:1.5px solid}
+.sariq{background:#fff6d6;border-color:#e0ac00}.kok{background:#eef3ff;border-color:#3b6cf6}.yashil{background:#ecfaf2;border-color:#16a865}.qizil{background:#fff0ef;border-color:#e5484d}.binafsha{background:#f4efff;border-color:#7a52e8}
+table.jadval{border-collapse:separate;border-spacing:0;width:100%;margin:6px 0 14px;font-size:14.5px;border:1px solid #e5dfd0;border-radius:14px;overflow:hidden;display:block;overflow-x:auto}
+.jadval th{background:#1c1a17;color:#fff;text-align:left;padding:8px 10px}.jadval td{padding:8px 10px;border-top:1px solid #eee7d8;vertical-align:top}.jadval tr:nth-child(even) td{background:#faf6ea}
+.sxema{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:8px 0 14px}.tugun{background:#fff;border:2px solid #1c1a17;border-radius:12px;padding:8px 12px;font-weight:700;font-size:14.5px;text-align:center}.strelka{font-weight:800;color:#e0ac00;font-size:20px}
+ul.daraxt,ul.daraxt ul{list-style:none;padding-left:0}ul.daraxt ul{margin:6px 0 0 10px;padding-left:14px;border-left:3px solid #f5c945}ul.daraxt li{margin:0 0 6px}ul.daraxt>li>b{display:inline-block;background:#f5c945;border-radius:10px;padding:4px 10px}
+.raqamlar{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:6px 0 14px}.raqamlar div{background:#1c1a17;color:#fff;border-radius:14px;padding:12px}.raqamlar b{display:block;font-size:28px;color:#f5c945;line-height:1.1}.raqamlar span{font-size:13.5px}
+.solishtir{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 14px}.ustun{border:1.5px solid #ddd5c0;border-radius:14px;padding:10px;background:#fff;font-size:15px}.ustun ul{padding-left:16px}
+ol.qadamlar{list-style:none;padding-left:0;counter-reset:q}ol.qadamlar li{counter-increment:q;position:relative;padding:8px 10px 8px 46px;margin:0 0 8px;background:#fff;border:1px solid #e5dfd0;border-radius:12px}ol.qadamlar li:before{content:counter(q);position:absolute;left:10px;top:8px;width:26px;height:26px;border-radius:8px;background:#f5c945;font-weight:800;display:grid;place-items:center}
+.atama{background:#fff;border-left:4px solid #3b6cf6;border-radius:8px;padding:8px 12px}
+.muhim{background:#fff0ef;border-radius:12px;padding:10px 12px;font-weight:600}.yodla{background:#f4efff;border-radius:12px;padding:10px 12px}
+blockquote.iqtibos{margin:6px 0 14px;padding:10px 14px;border-left:4px solid #e0ac00;background:#fbf7ea;border-radius:0 12px 12px 0;font-style:italic}.iqtibos cite{display:block;font-style:normal;font-size:13.5px;color:#7a6a45;margin-top:4px}
+.imtihon{background:#1c1a17;color:#fff;border-radius:18px;padding:14px 16px;margin:0 0 18px}.imtihon h3{color:#f5c945}
+.xulosa{background:#fff6d6;border-radius:18px;padding:14px 16px}
+@media (max-width:360px){.solishtir{grid-template-columns:1fr}}

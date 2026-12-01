@@ -2,7 +2,7 @@
 // node --import ./test/_cfstub.mjs test/sertplus.unit.mjs
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
-import { PUBLIC_SERTPLUS as P, seriya } from '../src/sertplus.mjs';
+import { PUBLIC_SERTPLUS as P, seriya, dushanba, NAMUNA } from '../src/sertplus.mjs';
 
 const D = new DatabaseSync(':memory:');
 D.exec(`CREATE TABLE topics (id INTEGER PRIMARY KEY, slug TEXT, title TEXT);
@@ -53,4 +53,8 @@ ok(
   (await P['sert.giper'](S, { n: 7 })).err === 'auth',
   'GIPER: kirmagan — material yo‘q (Premium tekshiruvidan oldin)',
 );
+ok(dushanba('2026-12-06') === '2026-11-30' && dushanba('2026-11-30') === '2026-11-30', 'hafta dushanbadan');
+ok(NAMUNA.length === 5 && (await P['sert.note'](S, { m: '../x' })).err === 'args', 'Notes: noto‘g‘ri nom rad');
+ok((await P['sert.note'](S, { m: 'darslik-9-2' })).err === 'auth', 'Notes: namuna bo‘lmagan material kirmaganga yopiq');
+ok((await P['sert.chl'](S, {})).err === 'auth', 'chellenj: kirmaganga yopiq');
 console.log('sertplus.unit:', n, 'ta tekshiruv o‘tdi');

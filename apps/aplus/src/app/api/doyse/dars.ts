@@ -12,6 +12,7 @@ import type { ManualPaymentSettings } from "@/lib/payments";
 import { paymeActive } from "@/lib/payme";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { loadTeacherPanel } from "@/lib/ustoz-panel";
+import { darsExtra } from "./dars-azo";
 
 /**
  * doyse.uz «A+ Sertifikat → Dars» (146-qaror): Mini App «Dars» tabining server-server ko'rinishi.
@@ -66,7 +67,7 @@ export async function darsAction(a: AplusAction, b: Body, me: Me, tg: number) {
           live: q ? { ...q, top } : null,
           rating: rating.slice(0, 10).map((r, i) => ({ place: i + 1, name: r.name, total: r.total, me: r.userId === uid })),
           my_place: rating.findIndex((r) => r.userId === uid) + 1 || null,
-          past: d.pastDays.slice(0, 6).map((p) => ({ day: p.day, label: dayLabel(p.day), topic: p.material?.topic ?? null, files: p.material?.materials.length ?? 0, material_id: p.material?.id ?? null, steps: p.tasks.map((t, i) => taskStep(t, i + 1)) })),
+          past: d.pastDays.slice(0, 18).map((p) => ({ day: p.day, label: dayLabel(p.day), topic: p.material?.topic ?? null, files: p.material?.materials.length ?? 0, material_id: p.material?.id ?? null, steps: p.tasks.map((t, i) => taskStep(t, i + 1)) })),
         },
       };
     }
@@ -179,7 +180,7 @@ export async function darsAction(a: AplusAction, b: Body, me: Me, tg: number) {
       };
     }
   }
-  return null;
+  return darsExtra(a, b, me, tg);
 }
 
 /** Guruhsiz foydalanuvchi: ochiq guruhlar, tariflar (chegirma + Premium qoldig'i), karta, oxirgi so'rov holati — app/dars/page.tsx bilan bir xil */

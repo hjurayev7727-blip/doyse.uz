@@ -103,8 +103,9 @@ console.log('✅ m6y: ekranlar ochildi, kazus oqimi va qonun yozuvi chizildi');
 {
   const m6 = fs.readFileSync(new URL('./src/m6.js', import.meta.url), 'utf8');
   assert.ok(/function ligaOpen[\s\S]{0,600}vDoyse\(\)/.test(m6), 'Liga ekranida vDoyse');   // 28.11: liga alohida ekran, ikkala rejimda bitta
-  // 30.11 (egasi 12-poll): sert Bosh = fanlar skeleti (vBosh doiralari) + sovrin kartasi pastda
-  assert.ok(/function sxBosh\(\)\{[\s\S]{0,400}vBosh\(\)[\s\S]{0,2500}m6yPrize/.test(m6), 'sxBosh fanlar skeletida emas');
+  // 01.12 (egasi 20-poll): sert Bosh qisqa — reja, kun savoli, dastur xaritasi; sovrin va garderob Profil → sertifikatda
+  assert.ok(/function sxBosh\(\)\{[\s\S]{0,1500}sxPlanCard\(\)\+sxKun\(\)\+sxMsCard\(\)/.test(m6), 'sxBosh qisqa emas');
+  assert.ok(/PT==='sert'\)[^\n]*m6yPrize/.test(m6), 'sovrin Profil → sertifikatda yo‘q');
   // 30.11 (egasi 11-poll): sertifikat Mashq'ida faqat sert kontenti — fan o'yinlari (m6yMashq) yo'q
   assert.ok(!/function sxPlay\(\)\{[\s\S]{0,1500}m6yMashq/.test(m6), 'sert O‘yinlarda fan o‘yinlari yo‘q');
   assert.ok(m6.includes("call('m6.near',{fan:''})") && !m6.includes("apCall('rating')"), 'reyting ikkala rejimda bitta (umumiy)');

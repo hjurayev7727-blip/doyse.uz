@@ -3,14 +3,22 @@
 //   sert.kun     — bugungi savol (hammaga bir xil) va foydalanuvchi seriyasi
 //   sert.kunjav  — javob: kuniga bir marta; to'g'ri — tanga, 7 kunlik seriyada bonus
 //   sert.apxato  — yakunlangan A+ urinishining to'g'ri javoblari va izohlari (tugamaganda berilmaydi)
-//   sert.giper   — GIPER dasturi kunlik materiali (faqat Premium; R2 «giper/NN.html», scripts/giper-r2.py)
+//   sert.giper   — GIPER dasturi kunlik materiali (faqat Premium; 1-kun bepul namuna; R2 «giper/NN.html», scripts/giper-r2.py)
+//   sert.note    — Notes: dars/qonun materiali (Premium yoki guruh a'zosi; har bo'limning 1-materiali bepul; R2 «notes/<mavzu>.html»)
+//   sert.chl     — Guruh chellenji: haftada bir xil 30 savol, guruh reytingi, o'tgan hafta g'olibiga coin
+//   sert.chljav  — chellenj javoblari (haftada bir marta)
 import { webWho } from './sayt.mjs';
-import { earnCoins } from './v33.mjs';
-import { dayTK } from './util.mjs';
+import { earnCoins, giveCoins } from './v33.mjs';
+import { dayTK, kvUpdate } from './util.mjs';
 import { ugPremium } from './sayt3.mjs';
 
 const KUN_COIN = 5,
-  SERIYA_BONUS = 20;
+  SERIYA_BONUS = 20,
+  CHL_N = 30,
+  CHL_SOVRIN = 50;
+// har bo'limning birinchi materiali bepul namuna (Notes)
+export const NAMUNA = ['darslik-8-1-2', 'darslik-9-1', 'darslik-10-1-2', 'darslik-11-1', 'konst'];
+const str = v => String(v || 'Talaba').slice(0, 60);
 const J = (s, d = null) => {
   try {
     return s == null ? d : JSON.parse(s);
@@ -39,6 +47,63 @@ async function pkOf(S, who) {
   return (
     who?.pk || (who?.tg ? (await S.db.prepare('SELECT pk FROM tg_user WHERE tg = ?').bind(who.tg).first())?.pk : null)
   );
+}
+// haftaning dushanbasi (Toshkent kuni asosida)
+export const dushanba = day => {
+  const d = new Date(day + 'T00:00:00Z');
+  return new Date(d.getTime() - ((d.getUTCDay() + 6) % 7) * 864e5).toISOString().slice(0, 10);
+};
+async function myGroup(S, tg) {
+  return S.db
+    .prepare(
+      'SELECT g.id, g.name, p.full_name fn FROM group_members m JOIN groups g ON g.id = m.group_id JOIN profiles p ON p.id = m.user_id WHERE p.telegram_id = ? LIMIT 1',
+    )
+    .bind(Number(tg))
+    .first();
+}
+async function chlSavollar(S, key) {
+  const ids = ((await S.db.prepare('SELECT q.id ' + BAZA).all()).results || []).map(r => r.id);
+  const pick = ids
+    .map(id => [hash(key + ':' + id), id])
+    .sort((a, b) => a[0] - b[0] || a[1] - b[1])
+    .slice(0, CHL_N)
+    .map(x => x[1]);
+  if (!pick.length) return [];
+  const R = await S.db
+    .prepare(
+      `SELECT id, stem, context, payload, answer, explanation FROM questions WHERE id IN (${pick.map(() => '?').join(',')})`,
+    )
+    .bind(...pick)
+    .all();
+  const by = new Map((R.results || []).map(r => [r.id, r]));
+  return pick.map(id => by.get(id)).filter(Boolean);
+}
+const reyting = (board, pk) =>
+  Object.entries(board || {})
+    .filter(([k]) => k !== '_paid')
+    .map(([k, v]) => ({ name: v.name, ok: v.ok, t: v.t, me: k === pk, pk: k }))
+    .sort((a, b) => b.ok - a.ok || a.t - b.t);
+// o'tgan hafta g'olibiga bir marta coin (kim birinchi ochsa, shu paytda beriladi)
+async function sovrin(S, gid, week) {
+  const key = `chl:${week}:${gid}`;
+  const old = await S.get(key);
+  if (!old || old._paid) return;
+  let win = null;
+  await kvUpdate(S, key, {}, v => {
+    if (v._paid) return undefined;
+    win = reyting(v)[0] || null;
+    return { ...v, _paid: 1 };
+  });
+  if (win?.ok) await giveCoins(S, win.pk, CHL_SOVRIN, 'Guruh chellenji g‘olibi');
+}
+async function chlCtx(S, b) {
+  const who = await webWho(S, b);
+  if (!who?.tg) return { err: 'auth' };
+  const pk = await pkOf(S, who),
+    g = pk ? await myGroup(S, who.tg) : null;
+  if (!g) return { err: 'no_group' };
+  const week = dushanba(dayTK());
+  return { pk, g, week, key: `chl:${week}:${g.id}` };
 }
 const yesterday = day => new Date(Date.parse(day) - 864e5).toISOString().slice(0, 10);
 // seriya: bugun yoki kecha javob berilgan bo'lsa davom etadi
@@ -109,8 +174,70 @@ export const PUBLIC_SERTPLUS = {
     if (!Number.isInteger(n) || n < 1 || n > 28) return { err: 'args' };
     const who = await webWho(S, b);
     if (!who?.tg) return { err: 'auth' };
-    if (!(await ugPremium(S, who.tg))) return { err: 'premium' };
+    if (n !== 1 && !(await ugPremium(S, who.tg))) return { err: 'premium' };
     const o = await S.env.VID?.get('giper/' + String(n).padStart(2, '0') + '.html');
     return o ? { ok: 1, html: await o.text() } : { err: 'none' };
+  },
+  async 'sert.note'(S, b) {
+    const m = String(b.m || '');
+    if (!/^[a-z0-9-]{2,40}$/.test(m)) return { err: 'args' };
+    if (!NAMUNA.includes(m)) {
+      const who = await webWho(S, b);
+      if (!who?.tg) return { err: 'auth' };
+      if (!(await ugPremium(S, who.tg))) return { err: 'premium' };
+    }
+    const o = await S.env.VID?.get(`notes/${m}.html`);
+    return o ? { ok: 1, html: await o.text() } : { err: 'none' };
+  },
+  async 'sert.chl'(S, b) {
+    const c = await chlCtx(S, b);
+    if (c.err) return { err: c.err };
+    await sovrin(S, c.g.id, new Date(Date.parse(c.week) - 7 * 864e5).toISOString().slice(0, 10));
+    const board = (await S.get(c.key)) || {},
+      mine = board[c.pk] || null;
+    const qs = await chlSavollar(S, c.key);
+    return {
+      ok: 1,
+      week: c.week,
+      group: c.g.name,
+      sovrin: CHL_SOVRIN,
+      top: reyting(board, c.pk)
+        .slice(0, 15)
+        .map(({ pk, ...x }) => x),
+      mine: mine ? { ok: mine.ok, n: qs.length } : null,
+      qs: qs.map(q => {
+        const P = J(q.payload, {});
+        return {
+          id: q.id,
+          stem: q.stem,
+          context: q.context,
+          options: P.options || [],
+          statements: P.statements || null,
+          ...(mine ? { c: J(q.answer, {}).index, my: mine.a?.[q.id] ?? null, iz: q.explanation } : {}),
+        };
+      }),
+    };
+  },
+  async 'sert.chljav'(S, b) {
+    const c = await chlCtx(S, b);
+    if (c.err) return { err: c.err };
+    const A = b.a && typeof b.a === 'object' ? b.a : {};
+    const qs = await chlSavollar(S, c.key);
+    let ok = 0;
+    const a = {};
+    for (const q of qs) {
+      const i = Number.isInteger(A[q.id]) ? A[q.id] : null;
+      a[q.id] = i;
+      if (i !== null && i === J(q.answer, {}).index) ok++;
+    }
+    let takror = false;
+    await kvUpdate(S, c.key, {}, v => {
+      if (v[c.pk]) {
+        takror = true;
+        return undefined;
+      }
+      return { ...v, [c.pk]: { name: str(c.g.fn), ok, t: Date.now(), a } };
+    });
+    return takror ? { err: 'takror' } : { ok: 1, togri: ok, n: qs.length };
   },
 };
