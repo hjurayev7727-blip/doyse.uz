@@ -997,7 +997,7 @@ const sxBar=(p,l)=>'<span class="v15pb" role="img" aria-label="'+l+': '+p+'%"><i
 function sxBosh(){const H=S.H;if(!H)return skel(4);
  const P=SX.ap,left=(sudLeft(sxEx(P))||[0])[0],dt=H.dt||{},N=dt.n||10,n=dt.done?N:Math.min(N,dt.answered||0),pn=sxPlan().find(x=>!x.done);
  const cta=(a,l)=>'<button type="button" class="cta" '+a+'>'+l+' ▶</button>';
- let h=strk(H,n,N,!!dt.done,pn?cta('data-a="sxpl" data-k="'+E(pn.k)+'"','Boshlash'):cta('data-a="tab" data-tab="1"','Mashq'))+
+ let h=strk(H,n,N,!!dt.done,pn?'<span></span>':cta('data-a="tab" data-tab="1"','Mashq'))+
   (left?'<div class="cd row"><span class="ic y" aria-hidden="true">'+ic('clock')+'</span><div class="tx"><b>Imtihongacha '+left+' kun</b></div></div>':'')+sxPlanCard()+sxKun()+sxMsCard();
  const B=(a,img,t)=>'<button type="button" class="n-app" '+a+'><span class="n-ico g5"><img src="img/'+img+'.webp" alt=""></span>'+t+'</button>';
  h+='<div class="n-apps" style="grid-template-columns:repeat(4,1fr)">'+B('data-a="sxsim"','i-kubok','Simulyatsiya')+B('data-a="notes"','i-kitob','Notes')+B('data-a="liga" data-t="w"','rn-liga','Liga')+B('data-a="chl"','rn-kazus','Chellenj')+'</div>';
@@ -1029,6 +1029,7 @@ function sxQonunlar(){const L=sxQ();if(!SX.home)return sxWait('sxh');if(SX.home.
  [1,2,3].forEach(b=>{const LS=L.filter(q=>q.bolim===b);if(!LS.length)return;
   h+='<div class="h2">'+SXB[b]+' <small>'+LS.filter(q=>sxP(q)>=60).length+'/'+LS.length+'</small></div><div class="n-grp">'+LS.map(q=>{const t=qT(q),p=sxP(q),nm=sxLawName(q);
    return sxF(sxRow('data-a="sxq" data-q="'+E(q.id)+'"',q.n,nm,(t?t.n:sxN(q))+' savol'+(p?' · '+p+'%':''),p>=60?ic('check'):'›'),nm+' '+q.nom)}).join('')+'</div>'});
+ const pf=apT('hujjat-57');if(pf)h+='<div class="n-grp">'+sxF(sxRow('data-a="sxm41"',41,'Huquqbuzarliklar profilaktikasi',sxStat(pf),sxDone(pf)?ic('check'):'›'),'Huquqbuzarliklar profilaktikasi')+'</div>';
  return h}
 const sxLawName=q=>{const N=SXF.notes,x=N&&N[4]&&N[4].l.find(l=>l.m===q.id);return x?x.t:qShort(q.nom)};
 // O'yinlar: simulyatsiya, blits, xatolar, diagnostika, aqlli, musobaqalar
@@ -1084,7 +1085,7 @@ function sxGuest(D_){if(SXJ.form||(D_.join&&(D_.join.status==='pending'||D_.join
   '<div class="h2">Guruhlar'+(ex?' <small>imtihongacha '+ex+' kun</small>':'')+'</div>'+aGroups(D_.join||{status:'closed'})+
   '<button type="button" class="k-kaf" data-a="kafolat"><b>'+ic('check')+' Natija kafolati</b><span aria-hidden="true">›</span></button>'+premCard()}
 function sxBugun(D_,s,g){const sp=s.steps||[],sd=sp.filter(x=>x.state==='done').length,X=SX.dx&&SX.dx.ok?SX.dx:null;
- let h=today({dk:1,at:'data-a="dtab" data-k="reyting"',k:'A+ · '+E(g.name||'guruh'),t:E(s.current?s.topic||'Dars':'Keyingi dars'),s:(s.current?(s.is_today?'Bugungi dars':'Oxirgi dars')+(s.current_label?' · '+E(s.current_label):''):s.next_label?E(s.next_label):'Topshiriqlar dars kuni 06:00 da ochiladi')+(s.my_place?' · guruhda '+s.my_place+'-o‘rin':''),img:'img/mk-oylaydi.webp',btn:D_.exam_days!=null?D_.exam_days+' kun imtihongacha':'Reyting'})+sxPaid(g,s.renew);
+ let h=today({dk:1,at:'data-a="dtab" data-k="reyting"',k:'A+ · '+E(g.name||'guruh'),t:E(s.current?s.topic||'Dars':'Keyingi dars'),s:(s.current?(s.is_today?'Bugungi dars':'Oxirgi dars')+(s.current_label?' · '+E(s.current_label):''):s.next_label?E(s.next_label):'Topshiriqlar dars kuni 06:00 da ochiladi')+(s.my_place?' · guruhda '+s.my_place+'-o‘rin':'')+(D_.exam_days!=null?' · imtihongacha '+D_.exam_days+' kun':''),img:'img/mk-oylaydi.webp',btn:'Reyting'})+sxPaid(g,s.renew);
  if(s.current&&sp.length)h+='<div class="cd sxd"><span class="sm">'+sd+' / '+sp.length+' qadam bajarildi</span>'+sxBar(Math.round(sd/sp.length*100),'Dars qadamlari')+
   sp.map((x,k)=>'<div class="row sxs'+(x.state==='done'?' ok':'')+'"><span class="sxn" aria-hidden="true">'+(SXS[x.state]||k+1)+'</span><div class="tx"><b>'+E(x.title||'')+'</b>'+(x.sub||x.score?'<span class="sm">'+E(x.sub||'')+(x.score?' · '+E(x.score):'')+'</span>':'')+'</div>'+apStepBtn(x,s)+'</div>').join('')+'</div>';
  if(X&&(X.tasks||[]).length)h+='<div class="h2">Ustoz topshiriqlari</div><div class="n-grp">'+X.tasks.map(t=>sxRow(t.done?'disabled':'data-a="apgo" data-id="'+(+t.id)+'"',t.done?ic('check'):i3('i-kalendar'),t.title,(+t.question_count)+' savol'+(t.due_at?' · '+new Date(t.due_at).toLocaleDateString('ru-RU')+' gacha':'')+(t.done?' · bajarildi':''))).join('')+'</div>';
@@ -1449,7 +1450,7 @@ Object.assign(A,{   // 25.11: rejim almashtirgich va «Milliy sertifikat» amall
  sxr:()=>{const R_=SX.home&&SX.home.rasmiy;over('Rasmiy sinov','<div style="flex:1;padding:16px;display:flex;flex-direction:column;gap:12px"><b style="font-size:1.5rem">'+(R_?(R_.y1+R_.y2+R_.o)+' topshiriq · '+R_.vaqt/60+' daqiqa':'')+'</b><p style="font-size:1.125rem">Sinov rasmiy imtihon tartibida o‘tadi: vaqt ketadi, oxirida natija va xatolar tahlili chiqadi.</p><button type="button" class="btn yl" style="margin-top:auto" data-a="sxrgo">▶ Boshlash</button></div>','sxr')},
  sxrgo:e=>busy(e,()=>sxStart({tur:'rasmiy'})),
  sxq:e=>sxSheet(e.dataset.q),
- sxpl:e=>sxPlGo(e),msmap:()=>msOpen(),notes:e=>notesOpen(e.dataset.k),note:e=>busy(e,()=>noteView(e.dataset.m)),sxm:e=>sxDarsSheet(e.dataset.m),sxg:e=>{S.sxg=+e.dataset.g;S.sxq='';render()},sxsim:()=>simOpen(),
+ sxpl:e=>sxPlGo(e),msmap:()=>msOpen(),notes:e=>notesOpen(e.dataset.k),note:e=>busy(e,()=>noteView(e.dataset.m)),sxm:e=>sxDarsSheet(e.dataset.m),sxm41:()=>{const t=apT('hujjat-57');if(t)sheet(shh('book','y','Huquqbuzarliklar profilaktikasi',sxStat(t))+sxBar(sxPct(t),'Natija')+'<button type="button" class="btn yl" data-a="sxdk" data-k="hujjat-57">Mashq · 10 savol ▶</button><button type="button" class="btn wh" data-a="note" data-m="profilaktika">Notes</button>')},sxg:e=>{S.sxg=+e.dataset.g;S.sxq='';render()},sxsim:()=>simOpen(),
  dtab:e=>{S.dt=e.dataset.k;render();SCR.scrollTop=0},dquiz:e=>busy(e,()=>dQuiz(+e.dataset.id)),dtg:e=>busy(e,dTg),dext:e=>busy(e,dExt),dask:e=>busy(e,dAsk),dvote:e=>busy(e,()=>dVote(+e.dataset.id)),chl:e=>busy(e,chlOpen),chla:e=>chlPick(e),chlsend:e=>busy(e,chlSend),kun:()=>kunOpen(),kunj:e=>busy(e,()=>kunJav(e)),giperl:()=>giperL(),giper:e=>busy(e,()=>giperO(+e.dataset.n)),
  apvar:e=>{const n=+e.dataset.n,v=sxVars().find(x=>x.number===n);if(!v)return;if(!sxFree(v))return paySheet('Bu variant — Premium’da');if(!PLANK||PLANK[0]!=='v')PLANK='v:'+n;
   over('Imtihon simulyatsiyasi','<div style="flex:1;padding:16px;display:flex;flex-direction:column;gap:12px"><b style="font-size:1.5rem">'+E(v.title)+'</b><p style="font-size:1.125rem">45 topshiriq · rasmiy imtihon shartlarida.</p><button type="button" class="btn yl" style="margin-top:auto" data-a="apvargo" data-n="'+n+'">▶ Boshlash</button></div>','sxr')},

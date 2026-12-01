@@ -2,7 +2,7 @@
 // node --import ./test/_cfstub.mjs test/sertplus.unit.mjs
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
-import { PUBLIC_SERTPLUS as P, seriya, dushanba, NAMUNA } from '../src/sertplus.mjs';
+import { PUBLIC_SERTPLUS as P, seriya, dushanba, NAMUNA, manbaSlug } from '../src/sertplus.mjs';
 
 const D = new DatabaseSync(':memory:');
 D.exec(`CREATE TABLE topics (id INTEGER PRIMARY KEY, slug TEXT, title TEXT);
@@ -57,4 +57,15 @@ ok(dushanba('2026-12-06') === '2026-11-30' && dushanba('2026-11-30') === '2026-1
 ok(NAMUNA.length === 5 && (await P['sert.note'](S, { m: '../x' })).err === 'args', 'Notes: noto‘g‘ri nom rad');
 ok((await P['sert.note'](S, { m: 'darslik-9-2' })).err === 'auth', 'Notes: namuna bo‘lmagan material kirmaganga yopiq');
 ok((await P['sert.chl'](S, {})).err === 'auth', 'chellenj: kirmaganga yopiq');
+const D8 = ['sert-darslik-8-4-5', 'sert-darslik-9-4'];
+ok(manbaSlug('«Prokuratura to‘g‘risida»gi qonun, 5-modda') === 'hujjat-23', 'manba: qonun nomi');
+ok(
+  manbaSlug('O‘zbekiston Respublikasi Konstitutsiyaviy sudi to‘g‘risida, 3-modda') === 'hujjat-36',
+  'manba: Konstitutsiyaviy sud ≠ Konstitutsiya',
+);
+ok(
+  manbaSlug('«Davlat va huquq asoslari», 8-sinf darsligi, 5-dars', D8) === 'sert-darslik-8-4-5',
+  'manba: darslik darsi',
+);
+ok(manbaSlug('noma’lum') === null, 'manba: topilmasa null');
 console.log('sertplus.unit:', n, 'ta tekshiruv o‘tdi');

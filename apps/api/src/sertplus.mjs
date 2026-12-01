@@ -19,6 +19,68 @@ const KUN_COIN = 5,
 // har bo'limning birinchi materiali bepul namuna (Notes)
 export const NAMUNA = ['darslik-8-1-2', 'darslik-9-1', 'darslik-10-1-2', 'darslik-11-1', 'konst'];
 const str = v => String(v || 'Talaba').slice(0, 60);
+// Variant savollarida topic_id yo'q: zaif mavzu manba yozuvidan aniqlanadi (qonun nomi → hujjat-N, darslik «N-sinf … M-dars» → sert-darslik)
+const QONUN_RE = [
+  [57, /profilaktika/],
+  [53, /davlat xavfsizlik/],
+  [51, /sudyalar oliy kengash/],
+  [36, /konstitutsiyaviy sud/],
+  [43, /ma.muriy sud ishlari/],
+  [14, /jinoyat-protsessual/],
+  [13, /jinoyat kodeks/],
+  [15, /ma.muriy javobgarlik/],
+  [16, /mehnat kodeks/],
+  [21, /oila kodeks/],
+  [25, /saylov kodeks/],
+  [10, /fuqarolik kodeks/],
+  [11, /fuqaroligi|fuqarolik to|fuqarolik qonuni/],
+  [54, /chet[ -]el[ -]fuqaro/],
+  [12, /iste.molchi/],
+  [18, /mualliflik/],
+  [56, /zararli axborot|axborotdan himoya/],
+  [2, /bayrog/],
+  [3, /gerbi/],
+  [4, /madhiya/],
+  [6, /siyosiy partiya/],
+  [7, /vazirlar mahkamasi/],
+  [8, /advokat/],
+  [17, /milliy markaz/],
+  [19, /normativ-huquqiy/],
+  [20, /notariat/],
+  [22, /ombudsman|vakili/],
+  [23, /prokuratura/],
+  [24, /referendum/],
+  [27, /sudlar to/],
+  [28, /adliya/],
+  [29, /xalqaro[ -]shartnoma/],
+  [30, /tabiatni/],
+  [32, /murojaat/],
+  [33, /jamoat birlashma/],
+  [35, /mahalliy davlat/],
+  [37, /qonunchilik palatasi/],
+  [38, /senati/],
+  [50, /mudofaa/],
+  [55, /bandligi/],
+  [1, /konstitutsiya/],
+];
+export function manbaSlug(s, darslar = []) {
+  const t = String(s || '')
+    .toLowerCase()
+    .replaceAll('-qonuni', ' qonuni')
+    .replaceAll('-kodeksi', ' kodeksi');
+  const d = t.match(/(8|9|10|11)-sinf[\s\S]{0,60}?[\s,](\d{1,2})(?:[–-](\d{1,2}))?-dars/);
+  if (d) {
+    const n = Number(d[2]);
+    return (
+      darslar.find(x => {
+        const m = x.match(/^sert-darslik-(\d+)-(\d+)(?:-(\d+))?$/);
+        return m && m[1] === d[1] && n >= Number(m[2]) && n <= Number(m[3] || m[2]);
+      }) || null
+    );
+  }
+  const q = QONUN_RE.find(([, re]) => re.test(t));
+  return q ? `hujjat-${q[0]}` : null;
+}
 const J = (s, d = null) => {
   try {
     return s == null ? d : JSON.parse(s);
@@ -167,7 +229,18 @@ export const PUBLIC_SERTPLUS = {
       )
       .bind(...ids)
       .all();
-    return { ok: 1, list: (R.results || []).map(r => ({ ...r, answer: J(r.answer, {}) })) };
+    const T =
+      (await S.db.prepare("SELECT slug, title FROM topics WHERE slug LIKE 'hujjat-%' OR slug LIKE 'sert-%'").all())
+        .results || [];
+    const title = new Map(T.map(x => [x.slug, x.title])),
+      darslar = T.map(x => x.slug).filter(x => x.startsWith('sert-'));
+    return {
+      ok: 1,
+      list: (R.results || []).map(r => {
+        const slug = r.slug || manbaSlug(r.source_note, darslar);
+        return { ...r, slug, title: r.title || title.get(slug) || null, answer: J(r.answer, {}) };
+      }),
+    };
   },
   async 'sert.giper'(S, b) {
     const n = Number(b.n);
