@@ -985,7 +985,7 @@ async function sxTahlil(id,list){const [a,x]=await Promise.all([apCall('attempt'
  if(bad.length&&x&&x.ok)h+='<div class="h2">Xatolar ustida ishlash <small>'+bad.length+'</small></div><ol class="sxts">'+bad.map(q=>{const k=key[q.id]||{};return '<li class="paper sxtq">'+(q.context?'<div class="sm apctx">'+E(q.context)+'</div>':'')+'<div class="qt">'+E(q.stem||'')+'</div><div class="ex ok"><b>To‘g‘ri javob: '+E(apShow(q,k.answer))+'</b>'+(k.explanation?'<div>'+E(k.explanation)+'</div>':'')+'</div>'+(k.source_note?'<span class="mnb">'+ic('book')+' Manba: '+E(k.source_note)+'</span>':'')+'</li>'}).join('')+'</ol>';
  box.innerHTML=h||'<span class="sm">Barcha javoblar to‘g‘ri.</span>'}
 /* ---------- 01.12 (egasi 20-poll, DOY-0041): toza Sertifikat roli — Bosh qisqa, Mashq 3 tab (Darsliklar · Qonunlar · O'yinlar), Notes, Dars tablari, chellenj, dastur xaritasi ---------- */
-// statik ro'yxatlar: Notes bo'limlari (94 dars + 41 hujjat) va MS dastur bandlari → mavzular
+// statik ro'yxatlar: Notes bo'limlari (94 dars + 40 hujjat) va MS dastur bandlari → mavzular
 const SXF={};
 function sxFile(n){if(SXF[n]===undefined){SXF[n]=null;fetch('sert/'+n+'.json').then(r=>r.json()).then(j=>{SXF[n]=j;render(1);const o=R.querySelector('#k-nts');if(o)notesOpen(o.dataset.k)},()=>{delete SXF[n]})}return SXF[n]}
 const sxRow=(a,no,t,sm,end)=>'<button type="button" class="n-cell" '+a+'><span class="si ln">'+no+'</span><span class="tx"><b>'+E(t)+'</b>'+(sm?'<small>'+sm+'</small>':'')+'</span><span class="chev">'+(end||'›')+'</span></button>';
@@ -1029,7 +1029,6 @@ function sxQonunlar(){const L=sxQ();if(!SX.home)return sxWait('sxh');if(SX.home.
  [1,2,3].forEach(b=>{const LS=L.filter(q=>q.bolim===b);if(!LS.length)return;
   h+='<div class="h2">'+SXB[b]+' <small>'+LS.filter(q=>sxP(q)>=60).length+'/'+LS.length+'</small></div><div class="n-grp">'+LS.map(q=>{const t=qT(q),p=sxP(q),nm=sxLawName(q);
    return sxF(sxRow('data-a="sxq" data-q="'+E(q.id)+'"',q.n,nm,(t?t.n:sxN(q))+' savol'+(p?' · '+p+'%':''),p>=60?ic('check'):'›'),nm+' '+q.nom)}).join('')+'</div>'});
- const pf=apT('hujjat-57');if(pf)h+='<div class="n-grp">'+sxF(sxRow('data-a="sxm41"',41,'Huquqbuzarliklar profilaktikasi',sxStat(pf),sxDone(pf)?ic('check'):'›'),'Huquqbuzarliklar profilaktikasi')+'</div>';
  return h}
 const sxLawName=q=>{const N=SXF.notes,x=N&&N[4]&&N[4].l.find(l=>l.m===q.id);return x?x.t:qShort(q.nom)};
 // O'yinlar: simulyatsiya, blits, xatolar, diagnostika, aqlli, musobaqalar
@@ -1453,7 +1452,7 @@ Object.assign(A,{   // 25.11: rejim almashtirgich va «Milliy sertifikat» amall
  sxr:()=>{const R_=SX.home&&SX.home.rasmiy;over('Rasmiy sinov','<div style="flex:1;padding:16px;display:flex;flex-direction:column;gap:12px"><b style="font-size:1.5rem">'+(R_?(R_.y1+R_.y2+R_.o)+' topshiriq · '+R_.vaqt/60+' daqiqa':'')+'</b><p style="font-size:1.125rem">Sinov rasmiy imtihon tartibida o‘tadi: vaqt ketadi, oxirida natija va xatolar tahlili chiqadi.</p><button type="button" class="btn yl" style="margin-top:auto" data-a="sxrgo">▶ Boshlash</button></div>','sxr')},
  sxrgo:e=>busy(e,()=>sxStart({tur:'rasmiy'})),
  sxq:e=>sxSheet(e.dataset.q),
- sxpl:e=>sxPlGo(e),msmap:()=>msOpen(),notes:e=>notesOpen(e.dataset.k),note:e=>busy(e,()=>noteView(e.dataset.m)),sxm:e=>sxDarsSheet(e.dataset.m),sxprem:()=>paySheet(PREM_T),sxm41:()=>{const t=apT('hujjat-57');if(t)sheet(shh('book','y','Huquqbuzarliklar profilaktikasi',sxStat(t))+sxBar(sxPct(t),'Natija')+'<button type="button" class="btn yl" data-a="sxdk" data-k="hujjat-57">Mashq · 10 savol ▶</button><button type="button" class="btn wh" data-a="note" data-m="profilaktika">Notes</button>')},sxg:e=>{S.sxg=+e.dataset.g;S.sxq='';render()},sxsim:()=>simOpen(),
+ sxpl:e=>sxPlGo(e),msmap:()=>msOpen(),notes:e=>notesOpen(e.dataset.k),note:e=>busy(e,()=>noteView(e.dataset.m)),sxm:e=>sxDarsSheet(e.dataset.m),sxprem:()=>paySheet(PREM_T),sxg:e=>{S.sxg=+e.dataset.g;S.sxq='';render()},sxsim:()=>simOpen(),
  dtab:e=>{S.dt=e.dataset.k;render();SCR.scrollTop=0},dquiz:e=>busy(e,()=>dQuiz(+e.dataset.id)),dtg:e=>busy(e,dTg),dext:e=>busy(e,dExt),dask:e=>busy(e,dAsk),dvote:e=>busy(e,()=>dVote(+e.dataset.id)),chl:e=>busy(e,chlOpen),chla:e=>chlPick(e),chlsend:e=>busy(e,chlSend),kun:()=>kunOpen(),kunj:e=>busy(e,()=>kunJav(e)),giperl:()=>giperL(),giper:e=>busy(e,()=>giperO(+e.dataset.n)),
  apvar:e=>{const n=+e.dataset.n,v=sxVars().find(x=>x.number===n);if(!v)return;if(!sxFree(v))return paySheet(PREM_T);if(!PLANK||PLANK[0]!=='v')PLANK='v:'+n;
   over('Imtihon simulyatsiyasi','<div style="flex:1;padding:16px;display:flex;flex-direction:column;gap:12px"><b style="font-size:1.5rem">'+E(v.title)+'</b><p style="font-size:1.125rem">45 topshiriq · rasmiy imtihon shartlarida.</p><button type="button" class="btn yl" style="margin-top:auto" data-a="apvargo" data-n="'+n+'">▶ Boshlash</button></div>','sxr')},
