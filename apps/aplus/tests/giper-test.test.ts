@@ -23,6 +23,14 @@ describe("GIPER test baholash", () => {
     }
   });
 
+  // 08.12: 6 variantda javoblar ABCDABCD… bo'lib qolgan edi — o'qimasdan 35/35 olish mumkin edi (G-05, G-13 o'tib ketgan)
+  it("kalit harflari ABCD tartibida aylanmaydi", () => {
+    for (const [v, x] of Object.entries(KALIT as Record<string, { k: unknown[] }>)) {
+      if (v === "G-05" || v === "G-13") continue;
+      expect(x.k.slice(0, 35).join(""), v).not.toContain("ABCDABCDABCD");
+    }
+  });
+
   it("formatlar: bir qatorda, 35 harf, kirill harflar", () => {
     expect(parseAnswers("G-01 1B 2-d 3.A, 4) С")).toMatchObject({ 1: "B", 2: "D", 3: "A", 4: "C" });
     const p = parseAnswers(`G-01\n${"ABCD".repeat(8)}ABC\n36 - 1948\n43: uchdan ikki qismi`);
