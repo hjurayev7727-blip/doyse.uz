@@ -5,7 +5,7 @@
 import { whoAuth } from './premium.mjs';
 import { weekList } from './mini6.mjs';
 import { earnCoins, ownGive } from './v33.mjs';
-import { uidOf, raceTop } from './y9.mjs';
+import { uidOf, raceScore } from './y9.mjs';
 import { ligaRows, OTM } from './y8.mjs';
 import { weekStart, DAY, tkHour, msgOf, botName } from './engage.mjs';
 import { enqueue } from './outbox.mjs';
@@ -49,7 +49,7 @@ async function view(S, w) {
     got = (await S.get('y10q_' + wk + '_' + w.uid)) || {},
     season = await S.get('y9season'),
     open = season && now() <= season.until,
-    yb = open ? (await raceTop(S, season, 10000, w.uid)).find(x => x.uid === w.uid)?.yb || 0 : 0,
+    yb = open && season.rows[w.uid] ? await raceScore(S, season.rows[w.uid]) : 0,
     claimed = open ? (await S.get('y10p_' + season.until + '_' + w.uid)) || { f: 0, p: 0 } : { f: 0, p: 0 },
     owned = open ? !!(await S.get('y10own_' + season.until + '_' + w.uid)) : false,
     uni = (await S.get('y8uni')) || {},

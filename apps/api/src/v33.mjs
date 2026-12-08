@@ -470,8 +470,37 @@ export async function ownGive(S, pk, id) {
 }
 // 28.11 (egasi 20-poll): mavsum poygasi — topilgan + sarflangan (ishlatilgan) coin; boylar — balans; kolleksiya — bezaklar darajasi bo'yicha
 export async function coinStat(S, pk) {
-  const ok = (await scoreOf(S, pk)).cok,
-    w = (await S.get(await wkOf(S, pk))) || { o0: ok };
+  const ok = (await scoreOf(S, pk)).cok;
+  return statOf((await S.get(await wkOf(S, pk))) || { o0: ok }, ok);
+}
+// 09.12 (DOY-0043): ko'p odam uchun bitta batch — har biriga 4 so'rovdan ketma-ket (170 kishi ≈ 700 so'rov) do'kon va Boshni 11–20 s ochardi
+export async function coinStats(S, pks) {
+  const J = JSON.stringify(pks),
+    [T, C] = await S.db.batch([
+      S.db
+        .prepare('SELECT pk, tg FROM mem WHERE tg IS NOT NULL AND pk IN (SELECT value FROM json_each(?))')
+        .bind(J),
+      S.db
+        .prepare(
+          `WITH g AS (SELECT p.value root, COALESCE(m2.pk, p.value) pk FROM json_each(?) p LEFT JOIN mem m1 ON m1.pk = p.value LEFT JOIN mem m2 ON m2.tg = m1.tg)
+           SELECT root, SUM(c) cok FROM (SELECT g.root, MIN(SUM(a.ok) / ${COIN_RULE.per}, ${COIN_RULE.day}) c FROM g JOIN act a ON a.pk = g.pk WHERE a.day >= '${COIN_RULE.from}' GROUP BY g.root, a.day) GROUP BY root`,
+        )
+        .bind(J),
+    ]),
+    tg = new Map(T.results.map(r => [r.pk, r.tg])),
+    cok = new Map(C.results.map(r => [r.root, r.cok])),
+    key = pk => (tg.has(pk) ? 'w3t_' + tg.get(pk) : 'w3_' + pk);
+  await S.load(pks.map(key));
+  return new Map(
+    await Promise.all(
+      pks.map(async pk => {
+        const ok = cok.get(pk) || 0;
+        return [pk, statOf((await S.get(key(pk))) || { o0: ok }, ok)];
+      }),
+    ),
+  );
+}
+function statOf(w, ok) {
   const own = Object.keys(w.own || {})
     .map(id => SHOP_BY.get(id))
     .filter(x => x?.cos);

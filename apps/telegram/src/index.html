@@ -777,6 +777,11 @@ const IN_TG=/tgWebAppData=/.test(location.hash);
 // 25.11 (DOY-0022 2-qadam, apps/web/docs/TELEFON-YONALTIRISH.md): doyse.uz telefonda → mini.doyse.uz/#dyw=<sayt sessiyasi>. localStorage domenga bog'liq —
 // token shu yerda dy_web ga yoziladi va URL dan darhol olib tashlanadi (tarix/ulashishda qolmasin). Faqat Telegram'dan tashqarida, initData o'qilishidan oldin.
 if(!IN_TG){const m=/(?:^#|&)dyw=([a-z0-9]{32})(?:&|$)/.exec(location.hash);if(m){webTok(m[1]);history.replaceState(null,'',location.pathname+location.search)}}
+// 09.12 (DOY-0043): botdagi «Brauzerda davom etish» — bir martalik havola (#wo=), qaysi brauzerda ochilsa shu yerda kiradi
+let WO='';if(!IN_TG){const m=/^#wo=([a-z0-9]{32})$/.exec(location.hash);if(m){WO=m[1];history.replaceState(null,'',location.pathname+location.search)}}
+async function woLogin(){const t=WO;let x;try{x=await api({a:'web.login.once',t},10000,0,true)}catch(e){return 'net'}
+ WO='';if(!x||!x.token)return '';
+ sv('wlm',null);sv('me',null);webTok(x.token);location.reload();return 'stop'}
 // tezlik-v6: telegram-web-app.js 3 s ichida yuklanmasa — ilova usiz davom etadi
 let NETK=1;   // «Qayta urinish» bosilganda kutish vaqtlari oshadi (sekin tarmoq)
 function loadTgJs(){return new Promise(r=>{if(window.Telegram&&Telegram.WebApp)return r(true);setTimeout(()=>r(!!(window.Telegram&&Telegram.WebApp)),3000*NETK);const s=document.createElement('script');s.src='https://telegram.org/js/telegram-web-app.js?59';s.onload=()=>r(!!(window.Telegram&&Telegram.WebApp));s.onerror=()=>r(false);document.head.appendChild(s)})}
@@ -794,7 +799,7 @@ function tgGate(inTg){
  if(LEC)return;
  TG_GATED=1;const link=botLink(ROOMP);show('onb');$('obPick').style.display='none';$('obSub').textContent='';
  let g=$('tgGateBox');if(!g){g=document.createElement('div');g.id='tgGateBox';$('obPick').parentNode.insertBefore(g,$('obPick'))}
- g.innerHTML='<div class="glass" style="padding:20px;margin-top:10px;text-align:center"><div style="font-size:46px">📲</div><div style="font-weight:900;font-size:18px;margin:8px 0">'+(inTg?'Doyse boti orqali kiring':'Doyse ga kirish')+'</div><div class="dim" style="font-size:13.5px;line-height:1.5">'+(inTg?'Avval botda ro‘yxatdan o‘ting: til, telefon raqami, guruh va familiya-ism. Keyin ilovani qayta oching.':'Brauzerda davom etish uchun Telegram orqali kiring — natijalar, seriya va coin bitta profilda.')+'</div>'+
+ g.innerHTML='<div class="glass" style="padding:20px;margin-top:10px;text-align:center"><div style="font-size:46px">📲</div><div style="font-weight:900;font-size:18px;margin:8px 0">'+(inTg?'Doyse boti orqali kiring':'Doyse ga kirish')+'</div><div class="dim" style="font-size:13.5px;line-height:1.5">'+(inTg?'Botni oching va «Boshlash» ni bosing.':'Bir marta kirasiz, keyin ilova sizni eslab qoladi.')+'</div>'+
   (inTg?'':'<a class="btn mt" id="wlBtn" style="display:block;text-decoration:none" href="#" onclick="event.preventDefault();webLogin()">Telegram orqali kirish ▸</a><div class="dim" id="wlSt" aria-live="polite" style="font-size:13.5px;line-height:1.5;margin-top:10px"></div>')+
   (link?'<a class="btn '+(inTg?'':'ghost ')+'mt" style="display:block;text-decoration:none" href="'+link+'"'+(inTg?' onclick="event.preventDefault();try{TGW.openTelegramLink(this.href);TGW.close()}catch(e){location.href=this.href}"':'')+'>'+(inTg?'Botni ochish ▸':'Telegram ilovasida ochish')+'</a>':'')+'</div>';
  if(!inTg){const w=ld('wlm',null);if(w&&Date.now()-w.t<5*60e3)webLogin(w)}}
@@ -819,7 +824,7 @@ async function webLogin(r){
   if(!x||!x.ok){st.textContent=x&&x.err==='slow'?'Juda ko‘p urinish — birozdan keyin qayta bosing.':'Ulanib bo‘lmadi — qayta bosing.';return}
   r={code:x.code,k:x.k,num:x.num,bot:x.bot,t:Date.now()};sv('wlm',r)}
  bt.textContent='Telegramni ochish ▸';bt.onclick=null;bt.target='_blank';bt.rel='noopener';bt.href='https://t.me/'+r.bot+'?start=wl_'+r.code;
- st.innerHTML='Botda shu raqamni tanlang: <b style="font-size:22px">'+Number(r.num)+'</b><br>Tasdiqlagach shu sahifaga qayting — ilova o‘zi ochiladi.';
+ st.innerHTML='Kod: <b style="font-size:22px">'+Number(r.num)+'</b><br>Botda «Tasdiqlash» ni bosing.';
  const end=m=>{clearInterval(WL_T);sv('wlm',null);bt.textContent='Telegram orqali kirish ▸';bt.removeAttribute('target');bt.href='#';bt.onclick=e=>{e.preventDefault();webLogin()};st.textContent=m};
  let busy=0;
  const pk=async()=>{if(busy)return;if(Date.now()-r.t>5*60e3)return end('Vaqt tugadi — qayta bosing.');
@@ -829,6 +834,7 @@ async function webLogin(r){
  WL_T=setInterval(pk,2000);pk()}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!webTok()){const w=ld('wlm',null);if(w&&$('wlBtn'))webLogin(w)}});   // Telegramdan qaytganda darhol tekshiradi
 async function tgBoot(){
+ if(WO){const r=await woLogin();if(r)return r}
  if(!IN_TG){const w=webTok();if(!w)return false;TGW=webTGW(w)}
  else{if(!await loadTgJs())return 'net';   // Telegram ichida skript yuklanmadi — tarmoq, ro'yxat emas
  TGW=Telegram.WebApp;try{TGW.ready();TGW.expand();tgFs();miniTheme()}catch(e){}}

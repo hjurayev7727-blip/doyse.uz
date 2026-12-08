@@ -172,7 +172,7 @@ export async function daily(S) {
     ), // xavfsizlik: cheklov hisoblagichlari va admin kodlari kunlik tozalanadi
     S.db
       .prepare(
-        "DELETE FROM kv WHERE ((k >= 'wl_' AND k < 'wl_\uffff') AND json_extract(v, '$.t') < ?) OR ((k >= 'ws_' AND k < 'ws_\uffff') AND json_extract(v, '$.exp') < ?)",
+        "DELETE FROM kv WHERE ((k >= 'wl_' AND k < 'wl_\uffff') AND json_extract(v, '$.t') < ?) OR ((k >= 'ws_' AND k < 'ws_\uffff' OR k >= 'wo_' AND k < 'wo_\uffff') AND json_extract(v, '$.exp') < ?)",
       )
       .bind(now() - 864e5, now()), // sayt: eskirgan kirish so'rovlari va sessiyalar
     S.db.prepare('DELETE FROM cap WHERE substr(day, -10) < ?').bind(dayTK(now() - 30 * 864e5)), // 16.11 audit: xabar me'yori hisoblari ('<kun>', 'x:<kun>', 'hm:<kun>') — 30 kun

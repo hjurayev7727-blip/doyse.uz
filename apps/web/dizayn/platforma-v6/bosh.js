@@ -540,6 +540,18 @@ route = function () {
   document.documentElement.dataset.r = location.hash.replace(/^#\/?/, '').split('/')[0] || 'home';
   return _rt9.apply(this, arguments);
 };
+/* 09.12 (DOY-0043): botdagi «Brauzerda davom etish» — bir martalik havola (#wo=), qaysi brauzerda ochilsa shu yerda kiradi */
+(() => {
+  const m = /^#wo=([a-z0-9]{32})$/.exec(location.hash);
+  if (!m) return;
+  history.replaceState(null, '', location.pathname + '#/');
+  api({ a: 'web.login.once', t: m[1] }).then(x => {
+    if (!x.token) return toast('Havola eskirgan. «Kirish» tugmasini qayta bosing.');
+    sset('dy_wl', null);
+    sset('dy_web', x.token);
+    location.reload();
+  });
+})();
 /* 09.11 (218): kirishni boshqa tabda/qayta yuklangan sahifada ham yakunlash. iPhone «Telegramda ochish» ni yangi tabda ochadi —
    qaytganda sahifa yangidan yuklanadi va kod yo'qolardi. Kod localStorage da (10 daqiqa) yoki botdagi «Saytga qaytish» havolasida (?wl=). */
 (() => {

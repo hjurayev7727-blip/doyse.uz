@@ -15,6 +15,7 @@ import {
   coinBal,
   looks,
   coinStat,
+  coinStats,
   coinLog,
   coinBanned,
   ownTake,
@@ -119,7 +120,7 @@ async function raceJoin(S, w) {
 }
 const TOPC = { t: 0, k: '', list: [] };
 // 29.11 (egasi poll): poyga va Mavsum yo'li — faqat topilgan coin (sarf, o'tkazma, qaytarish sanalmaydi)
-const raceScore = async (S, r) => Math.max(0, (await coinStat(S, r.pk)).earned - (r.e0 || 0));
+export const raceScore = async (S, r) => Math.max(0, (await coinStat(S, r.pk)).earned - (r.e0 || 0));
 export async function raceTop(S, s, n = 20, uid = '') {
   if (!s) return [];
   const key = s.until + ':' + Object.keys(s.rows).length;
@@ -134,9 +135,12 @@ export async function raceTop(S, s, n = 20, uid = '') {
     }
     return L.slice(0, n);
   }
-  // shortcut: har qatnashuvchi uchun hisob (5 daqiqa kesh); qatnashuvchilar minglab bo'lsa — jadvalga o'tkazish
-  const L = [];
-  for (const [uid, r] of Object.entries(s.rows)) L.push({ uid, name: r.n, yb: await raceScore(S, r) });
+  const R = Object.entries(s.rows),
+    C = await coinStats(
+      S,
+      R.map(([, r]) => r.pk),
+    ),
+    L = R.map(([uid, r]) => ({ uid, name: r.n, yb: Math.max(0, C.get(r.pk).earned - (r.e0 || 0)) }));
   L.sort((a, b) => b.yb - a.yb);
   Object.assign(TOPC, { t: now(), k: key, list: L });
   return L.slice(0, n);
@@ -465,8 +469,11 @@ export const PUBLIC_Y9 = {
       c = await S.get('y9tops');
     if (c && now() - c.t < 300e3) return { ok: 1, ...c.v };
     const R = Object.values(s?.rows || {}).slice(0, 500),
-      L = [];
-    for (const r of R) L.push({ pk: r.pk, name: r.n, ...(await coinStat(S, r.pk)) });
+      C = await coinStats(
+        S,
+        R.map(r => r.pk),
+      ),
+      L = R.map(r => ({ pk: r.pk, name: r.n, ...C.get(r.pk) }));
     const lk = await looks(
         S,
         L.map(x => x.pk),

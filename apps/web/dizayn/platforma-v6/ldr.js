@@ -15,7 +15,7 @@
       !/tgWebAppData=/.test(location.hash) &&
       !q.get('tgi') &&
       !sessionStorage.getItem('tg_init') &&
-      !/bot|crawl|spider|slurp|lighthouse|headless|preview|facebookexternalhit|whatsapp|telegram/i.test(
+      !/bot|crawl|spider|slurp|lighthouse|headless|preview|facebookexternalhit|whatsapp/i.test(
         navigator.userAgent,
       ) &&
       !/^#\/ustoz/.test(location.hash) &&
@@ -24,9 +24,10 @@
     ) {
       var b = (/^#\/([a-z0-9]+)/.exec(location.hash) || [])[1] || (q.get('go') || '').replace(/[^a-z0-9]/g, ''),
         r = b === 'milliy' ? 'sert' : b ? 'fan' : '',
-        w = localStorage.getItem('dy_web') || '';
+        w = localStorage.getItem('dy_web') || '',
+        o = (/^#wo=([a-z0-9]{32})$/.exec(location.hash) || [])[1]; // botdagi bir martalik kirish havolasi (DOY-0043)
       location.replace(
-        'https://mini.doyse.uz/' + (r ? '?rejim=' + r : '') + (/^[a-z0-9]{32}$/.test(w) ? '#dyw=' + w : ''),
+        'https://mini.doyse.uz/' + (r ? '?rejim=' + r : '') + (o ? '#wo=' + o : /^[a-z0-9]{32}$/.test(w) ? '#dyw=' + w : ''),
       );
       return;
     }

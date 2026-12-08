@@ -150,7 +150,7 @@ export function oyinGet(id, n = 10) {
 // 16.11 audit: sessiya bazada tokenning xeshi bilan (ws_<sha256>) — baza nusxasi sizsa ham sessiyani o'g'irlab bo'lmaydi.
 // Eski ochiq kalitlar (ws_<token>, 30 kunda o'zi tugaydi) hamon o'qiladi.
 const wsKey = async tok => 'ws_' + (await sha('ws:' + tok));
-const SESS = 90 * DAY; // 28.11 (egasi, DOY-0030 poll): 1 yil o'rniga 90 kun; faol foydalanuvchida har kuni uzayadi
+const SESS = 365 * DAY; // 09.12 (egasi, DOY-0043 poll): kirgan odam eslab qolinadi — 1 yil, faol foydalanuvchida har kuni uzayadi
 export async function session(S, tg, name) {
   const tok = rnd(32);
   await S.set(await wsKey(tok), { tg, name: String(name || '').slice(0, 60), exp: now() + SESS });
@@ -166,7 +166,7 @@ export async function who(S, tok) {
     old = !!s;
   }
   if (!s || s.exp <= now()) return null;
-  // faol sessiya muddati sutkada bir marta SESS ga uzayadi (1 yillik eski sessiyalar ham 90 kunga tushadi); eski ochiq kalit xeshli kalitga ko'chadi
+  // faol sessiya muddati sutkada bir marta SESS ga uzayadi; eski ochiq kalit xeshli kalitga ko'chadi
   if (old || s.exp - now() < SESS - DAY || s.exp - now() > SESS) {
     const n = { ...s, exp: now() + SESS };
     S.later(S.set(k, n));
@@ -267,6 +267,17 @@ export async function webLoginConfirm(S, code, tg, name, n) {
   await S.set('wl_' + code, { ...r, st: 'ok', tg, name: String(name || '').slice(0, 60) });
   return true;
 }
+// 09.12 (DOY-0043): tasdiqdan keyin bot «Brauzerda davom etish» havolasini beradi — Telegram uni boshqa brauzerda ochadi, u yerda sir k yo'q.
+// Havola faqat tasdiqlagan odamning shaxsiy chatiga boradi: 5 daqiqa, bir marta. Admin domeniga berilmaydi.
+const ONCE_O = ['https://doyse.uz', 'https://www.doyse.uz', 'https://mini.doyse.uz'];
+const onceKey = async t => 'wo_' + (await sha('wo:' + t));
+export async function webLoginOnce(S, code, tg, name) {
+  const r = await S.get('wl_' + code);
+  if (!r || r.st !== 'ok' || r.tg !== tg || !ONCE_O.includes(r.o)) return '';
+  const t = rnd(32);
+  await S.set(await onceKey(t), { tg, name: String(name || '').slice(0, 60), exp: now() + 5 * MIN });
+  return r.o + '/#wo=' + t;
+}
 // Telegram Login Widget imzosi: HMAC-SHA256(data_check_string, SHA256(BOT_TOKEN))
 async function tgWidgetOk(env, d) {
   if (!env.BOT_TOKEN || !d || typeof d !== 'object' || !d.hash || !d.id) return false;
@@ -324,6 +335,17 @@ export const PUBLIC_SAYT = {
     if (r.st !== 'ok') return { ok: 1, wait: 1 };
     await L.del('wl_' + code);
     return session(S, r.tg, r.name);
+  },
+  async 'web.login.once'(S, b) {
+    if (b?._ip && !(await rl(S, 'wo:' + b._ip, 30, 600))) return { err: 'slow' };
+    if (!/^[a-z0-9]{32}$/.test(String(b.t || ''))) return { err: 'expired' };
+    // o'qish va o'chirish bitta so'rovda — ikki marta ishlatib bo'lmaydi
+    const r = await S.db
+        .prepare('DELETE FROM kv WHERE k = ? RETURNING v')
+        .bind(await onceKey(b.t))
+        .first(),
+      x = r && JSON.parse(r.v);
+    return x && x.exp > now() ? session(S, x.tg, x.name) : { err: 'expired' };
   },
   async 'web.login.tg'(S, b) {
     if (!(await tgWidgetOk(S.env, b.data))) return { err: 'sign' };

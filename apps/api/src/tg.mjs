@@ -15,10 +15,11 @@ import { progState, pinCheck, progCreate, groupCfg } from './group.mjs';
 import { t, LANGS, escHtml } from './i18n.mjs';
 import { tgApi, enqueue, REPLY } from './outbox.mjs';
 import { stokDropFor } from './stok.mjs';
-import { webLoginConfirm, webLoginInfo } from './sayt.mjs';
-import { enrollments, enrollForRoom, fanOf, memEnsure, fanEnsure, useEnroll, FAN_DEF, fanList } from './fan.mjs';
+import { webLoginConfirm, webLoginInfo, webLoginOnce } from './sayt.mjs';
+import { aplusAdopt } from './apbor.mjs';
+import { enrollments, enrollForRoom, fanOf, memEnsure, fanEnsure, useEnroll, FAN_DEF, fanList, webJoin } from './fan.mjs';
 import { memSet, memPatch, contentGr, isHome, homeFan, newPk, legacyGr } from './mem.mjs';
-import { fioReg } from './fio.mjs';
+import { fioReg, nameOfTg } from './fio.mjs';
 import { issueToken, pwGen, siteAdmin, isAdminTg, adminRows } from './auth.mjs';
 import { mnomOf } from './game.mjs';
 import { starsPreCheckout, starsPaid, premiumOf } from './premium.mjs';
@@ -858,43 +859,27 @@ async function onCallback(S, env, q) {
   if (d.startsWith('wl:')) {
     const [code, n] = d.slice(3).split(':');
     const okk = await webLoginConfirm(S, code, tg, [q.from.first_name, q.from.last_name].filter(Boolean).join(' '), n); // sayt platformasi (08.11)
-    if (okk === true)
-      return say(env, chat, '✅ Tayyor. Brauzerga qayting — sayt o‘zi kiradi. Agar kirmasa, pastdagi tugmani bosing.', {
-        inline_keyboard: [
-          [
-            {
-              text: '↩️ Saytga qaytish',
-              url:
-                (
-                  (
-                    await S.get(
-                      'wl_' +
-                        String(code)
-                          .replace(/[^a-z0-9]/g, '')
-                          .slice(0, 12),
-                    )
-                  )?.o ||
-                  env.APP_URL ||
-                  'https://doyse.uz'
-                ).replace(/\/$/, '') +
-                '/?wl=' +
-                String(code)
-                  .replace(/[^a-z0-9]/g, '')
-                  .slice(0, 12),
-            },
-          ],
-        ],
-      }); // 09.11: iPhone yangi tab ochadi — kod bilan qaytish
+    if (okk === true) {
+      const c = code.replace(/[^a-z0-9]/g, '').slice(0, 12),
+        o = (await S.get('wl_' + c))?.o || env.APP_URL || 'https://doyse.uz',
+        once = await webLoginOnce(S, c, tg, [q.from.first_name, q.from.last_name].filter(Boolean).join(' '));
+      return say(env, chat, '✅ Kirdingiz. Qayerda davom etasiz?', {
+        inline_keyboard: once
+          ? [
+              [{ text: '📱 Doyse’ni ochish', web_app: { url: appUrl(env) } }],
+              [{ text: '🌐 Brauzerda davom etish', url: once }],
+            ]
+          : [[{ text: '↩️ Saytga qaytish', url: o.replace(/\/$/, '') + '/?wl=' + c }]],
+      });
+    }
     return say(
       env,
       chat,
-      okk === true
-        ? ''
-        : okk === 'no'
-          ? '❌ Kirish bekor qilindi.'
-          : okk === 'num'
-            ? '⛔ Raqam mos kelmadi — kirish bekor qilindi. Saytda «Kirish» ni qaytadan bosing.'
-            : '⌛ Bu havola eskirgan. Saytda «Kirish» ni qaytadan bosing.',
+      okk === 'no'
+        ? '❌ Kirish bekor qilindi.'
+        : okk === 'num'
+          ? '⛔ Raqam mos kelmadi — kirish bekor qilindi. Saytda «Kirish» ni qaytadan bosing.'
+          : '⌛ Bu havola eskirgan. Saytda «Kirish» ni qaytadan bosing.',
     );
   }
   if (!rateOk('cb:' + tg, 20)) return; // eski tugmalarni ketma-ket bosib faollik yig'ish
@@ -1538,6 +1523,22 @@ export async function signInitData(token, user, start) {
   return new URLSearchParams({ ...p, hash: hex(await hmac(await hmac('WebAppData', token), dcs)) }).toString();
 }
 
+// 09.12 (egasi, DOY-0043): botni boshlagan yoki A+ da bor odamdan ism qayta so'ralmaydi — fanga o'zi yoziladi (saytdagi web.fans kabi).
+// Seminar/sinf QR i — istisno: jurnalga to'liq familiya-ism kerak (tg.reg).
+async function knownJoin(S, d, u, cls) {
+  if (cls || d.start.startsWith('hub_dhnc_') || (u && u.r !== 's')) return u;
+  const tg = d.user.id,
+    ap = await aplusAdopt(S, tg);
+  if (!u && !ap && !(await S.get('apx_' + tg))?.has) return u;
+  const ref = d.start.startsWith('ref_') ? d.start.slice(4, 16) : u && tmpOf(u).ref,
+    tgName = cleanName([d.user.first_name, d.user.last_name].filter(Boolean).join(' ')).slice(0, 40),
+    fan = (await fanList(S)).find(f => f.st === 'open')?.id || '';
+  await webJoin(S, tg, (await nameOfTg(S, tg, u?.name)) || tgName, fan);
+  const n = await getUser(S, tg);
+  if (ref && n?.pk) await refRegister(S, n.pk, ref);
+  return n;
+}
+
 export const PUBLIC_TG = {
   // Shtab Telegram ichida, parolsiz (imzolangan initData, 24 soat): seminarchi ustoz ('w') — o'z guruhlari tokeni;
   // to'liq admin tokeni — faqat SAYT_ADMINS dagi r='t' akkaunt (10.11, egasi qarori: «faqat menga»).
@@ -1574,7 +1575,7 @@ export const PUBLIC_TG = {
   async 'tg.auth'(S, b) {
     const d = await checkInitData(b.init, S.env?.BOT_TOKEN);
     if (!d) return { err: 'init' };
-    const u = await getUser(S, d.user.id);
+    let u = await getUser(S, d.user.id);
     const room = d.start.startsWith('r_')
       ? d.start
           .slice(2)
@@ -1582,6 +1583,7 @@ export const PUBLIC_TG = {
           .replace(/[^A-Z0-9]/g, '')
           .slice(0, 6)
       : '';
+    if (!u || u.st !== 'ok') u = await knownJoin(S, d, u, room || b.room || b.cls);
     if (!u || u.st !== 'ok') return { err: 'noreg', bot: S.env?.BOT_USERNAME || '' };
     // Mini App ochilishi (tgBoot — har ochilishda bir marta); tg.reg dan ichki chaqiruv (_reg) — sanalmaydi
     if (!b._reg) hubLater(S, u.tg, u.name, d.start); // yagona ID: A+ / Ilmiy bilan bitta odam (fon, D1 ga tegmaydi)

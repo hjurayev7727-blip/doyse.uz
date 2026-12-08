@@ -107,6 +107,16 @@ t('Googlebot smartfon → sayt', () =>
     null,
   ),
 );
+t('Telegram ichki brauzeri (Telegram-Android) → mini', () =>
+  assert.equal(
+    run('https://doyse.uz/', { ...PHONE, ua: 'Mozilla/5.0 (Linux; Android 15) Chrome/131 Mobile Telegram-Android/12.1' })
+      .redirect,
+    MINI,
+  ),
+);
+t('botdagi bir martalik havola telefonda mini ga o‘tadi', () =>
+  assert.equal(run('https://doyse.uz/#wo=' + TOK, PHONE, { ls: { dy_web: 'b'.repeat(32) } }).redirect, MINI + '#wo=' + TOK),
+);
 t('TelegramBot preview → sayt', () =>
   assert.equal(run('https://doyse.uz/', { ...PHONE, ua: 'TelegramBot (like TwitterBot)' }).redirect, null),
 );
