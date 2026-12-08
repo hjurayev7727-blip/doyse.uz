@@ -589,8 +589,8 @@ ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
 {
   const { PUBLIC_BOZOR: B, ADMIN_BOZOR: AB } = await import('../src/bozor.mjs');
   const { coinStat, giveCoins: gc } = await import('../src/v33.mjs');
-  const S1 = await user(9391, 'Sotuvchi Talaba'),
-    X1 = await user(9392, 'Xaridor Talaba');
+  const S1 = await user(9301, 'Sotuvchi Talaba'),
+    X1 = await user(9302, 'Xaridor Talaba');
   const go = (a, b) => B[a](mkS(), b);
   const text = 'Konstitutsiyaviy huquq bo‘yicha qisqa konspekt. '.repeat(4);
   ok(
@@ -664,18 +664,18 @@ ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
 // 09.12 (DOY-0043): to'plam hisobi yakka hisob bilan bir xil (2 fanli akkaunt, hamyonli va hamyonsiz)
 {
   const { coinStat, coinStats } = await import('../src/v33.mjs');
-  const a = await user(9391, 'Ko‘p Fanli'),
-    b = await user(9392, 'Hamyonsiz Odam');
-  D.prepare("INSERT INTO mem (pk, tg, fan, name, ts) VALUES ('u:9391:dhn', 9391, 'dhn', 'Ko‘p Fanli', 1)").run();
+  const a = await user(9791, 'Ko‘p Fanli'),
+    b = await user(9792, 'Hamyonsiz Odam');
+  D.prepare("INSERT INTO mem (pk, tg, fan, name, ts) VALUES ('u:9791:dhn', 9791, 'dhn', 'Ko‘p Fanli', 1)").run();
   for (const [pk, d, n] of [
     [a.pk, '2026-12-01', 205],
-    ['u:9391:dhn', '2026-12-01', 400],
-    ['u:9391:dhn', '2026-12-02', 37],
+    ['u:9791:dhn', '2026-12-01', 400],
+    ['u:9791:dhn', '2026-12-02', 37],
     [a.pk, '2026-11-01', 90],
     [b.pk, '2026-12-03', 55],
   ])
     D.prepare('INSERT INTO act (pk, day, n, ok) VALUES (?, ?, ?, ?)').run(pk, d, n, n);
-  put('w3t_9391', { o0: 2, b: 5, s: 1, own: {}, pks: {} });
+  put('w3t_9791', { o0: 2, b: 5, s: 1, own: {}, pks: {} });
   const L = [a.pk, b.pk, 'a:JH:telegramsiz'],
     M = await coinStats(mkS(), L);
   for (const pk of L)
