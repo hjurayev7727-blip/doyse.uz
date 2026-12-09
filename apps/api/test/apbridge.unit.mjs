@@ -177,6 +177,8 @@ ok((await fcall('ap.credit', { tg: 777, n: AP.creditMax + 1, key: 'fm-c2' })).er
 const pk = await fcall('ap.packs', {});
 ok(pk.ok && pk.packs.length >= 3 && pk.packs.every(x => x.p > 0 && x.p <= x.old), 'ap.packs: narxlar');
 ok((await fcall('ap.order', { tg: 777, k: 'yoq' })).err === 'arg', 'ap.order: noma’lum paket — arg');
+ok((await fcall('ap.spend', { tg: 777, n: 5000, key: 'fm-s1' })).err === 'coins', 'ap.spend: Femida 5000 — chegaradan o‘tadi (balans yetmaydi)');
+ok((await call('ap.spend', { tg: 777, n: 5000, key: 'ap-s1' })).err === 'arg', 'ap.spend: A+ uchun 2000 chegara qoladi');
 
 if (bad.length) {
   console.error('XATO:', bad);

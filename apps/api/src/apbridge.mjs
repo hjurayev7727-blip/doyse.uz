@@ -11,7 +11,7 @@ import { COIN, SHOP } from './v33.mjs';
 import { capTakeTg } from './xabarcap.mjs'; // 16.11 shartnoma: Doyse + A+ bot xabarlari umumiy kunlik me'yori
 import { now, rnd, safeEq, hmacHex, dayTK } from './util.mjs';
 
-export const AP = { giveMax: 40, spendMax: 2000, creditMax: 20000, sigWin: 300e3, keyTtl: 30 * 864e5 };
+export const AP = { giveMax: 40, spendMax: 2000, creditMax: 20000, femidaSpendMax: 10000, sigWin: 300e3, keyTtl: 30 * 864e5 };
 // 10.12 (egasi, DOY-0042): Femida Edu ham shu hamyonga ulanadi — o'z kaliti FEMIDA_SSO_SECRET; 31.12 gacha Femida'dan olingan coin paketi yarim narxda
 export const FEMIDA_AKSIYA = '2026-12-31';
 const AP_SHOP = new Set(['fz', 'hat', 'fr_oltin', 'bg']); // A+ do'konida ko'rinadiganlar (seminar yordamlari — Doyse'ning o'zida)
@@ -130,7 +130,8 @@ export const PUBLIC_AP = {
     if (u.e) return u.e;
     const n = Number(b.n),
       key = String(b.key || '');
-    if (!Number.isInteger(n) || n < 1 || n > AP.spendMax || !KEY.test(key)) return { err: 'arg' };
+    const max = (await appOf(S, b)) === 'femida' ? AP.femidaSpendMax : AP.spendMax; // Femida libosi 5000 coingacha
+    if (!Number.isInteger(n) || n < 1 || n > max || !KEY.test(key)) return { err: 'arg' };
     const v = await view(S, u.pk);
     const r = await onceApply(S, u.pk, 'apk_s_' + key, [['$.s', J('$.s') + ' + ' + n]], balSql(v.ok) + ' >= ' + n);
     if (r === 'dup') return { ...out(await view(S, u.pk)), dup: 1 };
