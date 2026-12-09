@@ -20,7 +20,8 @@
   addEventListener(
     'error',
     e => {
-      if (/platforma\.(?:[0-9a-f]+\.)?js/.test(e?.filename || e?.target?.src || '')) {
+      // 09.12: fayl yuklanmasa yoki kesh HTML bersa (MIME rad) — bad emas: load'da heal ?r= bilan qayta yuklaydi
+      if (/platforma\.(?:[0-9a-f]+\.)?js/.test(e?.filename || '')) {
         bad = true;
         setTimeout(show, 1500);
       }
