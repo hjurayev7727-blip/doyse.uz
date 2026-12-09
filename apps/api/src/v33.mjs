@@ -477,9 +477,7 @@ export async function coinStat(S, pk) {
 export async function coinStats(S, pks) {
   const J = JSON.stringify(pks),
     [T, C] = await S.db.batch([
-      S.db
-        .prepare('SELECT pk, tg FROM mem WHERE tg IS NOT NULL AND pk IN (SELECT value FROM json_each(?))')
-        .bind(J),
+      S.db.prepare('SELECT pk, tg FROM mem WHERE tg IS NOT NULL AND pk IN (SELECT value FROM json_each(?))').bind(J),
       S.db
         .prepare(
           `WITH g AS (SELECT p.value root, COALESCE(m2.pk, p.value) pk FROM json_each(?) p LEFT JOIN mem m1 ON m1.pk = p.value LEFT JOIN mem m2 ON m2.tg = m1.tg)

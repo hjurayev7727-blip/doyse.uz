@@ -17,7 +17,17 @@ import { tgApi, enqueue, REPLY } from './outbox.mjs';
 import { stokDropFor } from './stok.mjs';
 import { webLoginConfirm, webLoginInfo, webLoginOnce } from './sayt.mjs';
 import { aplusAdopt } from './apbor.mjs';
-import { enrollments, enrollForRoom, fanOf, memEnsure, fanEnsure, useEnroll, FAN_DEF, fanList, webJoin } from './fan.mjs';
+import {
+  enrollments,
+  enrollForRoom,
+  fanOf,
+  memEnsure,
+  fanEnsure,
+  useEnroll,
+  FAN_DEF,
+  fanList,
+  webJoin,
+} from './fan.mjs';
 import { memSet, memPatch, contentGr, isHome, homeFan, newPk, legacyGr } from './mem.mjs';
 import { fioReg, nameOfTg } from './fio.mjs';
 import { issueToken, pwGen, siteAdmin, isAdminTg, adminRows } from './auth.mjs';
