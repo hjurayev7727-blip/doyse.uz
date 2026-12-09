@@ -155,6 +155,9 @@ t("?site=0 → tanlov o'chadi, yana mini", () => {
   assert.equal(ls.dy_site, undefined);
 });
 t('#/ustoz → sayt (ustoz studiyasi)', () => assert.equal(run('https://doyse.uz/#/ustoz').redirect, null));
+t('#/live/<kod> → sayt (jonli dars QR, zanjir bosqichlari)', () =>
+  assert.equal(run('https://doyse.uz/#/live/169595').redirect, null),
+);
 t('sinov xosti → sayt', () => assert.equal(run('https://sinov.doyse.uz/').redirect, null));
 t('localStorage xato bersa → sayt (mehmon)', () => {
   const src = SRC;

@@ -1173,3 +1173,354 @@ html:root:root:root:root body #vw .xn-d .stu-mu {
     grid-auto-columns: 158px;
   }
 }
+
+/* ---------- 09.12 doska 12-poll: dars doskasi — qora aqlli ekran, katta slayd, pastda bosqich yo'li; eng kichik o'qiladigan matn 28 px ---------- */
+html:root:root:root body #vw .stu-ef {
+  grid-template-rows: auto 1fr auto auto;
+  gap: 18px;
+  padding: 22px 36px 26px;
+  background: radial-gradient(1200px 600px at 50% -10%, rgba(255, 210, 63, 0.1), transparent 60%), #0d0e10;
+  color: #fff;
+}
+html:root:root:root body #vw .stu-ef > header {
+  order: 0;
+}
+html:root:root:root body #vw .stu-ef > main {
+  order: 1;
+  overflow: auto;
+  place-items: safe center;
+}
+html:root:root:root body #vw .stu-ef > .stu-rail {
+  order: 2;
+}
+html:root:root:root body #vw .stu-ef > footer {
+  order: 3;
+}
+html:root:root:root body #vw .stu-ef header h1 {
+  font-size: clamp(1.75rem, 2.6vw, 2.5rem) !important;
+  color: #fff;
+}
+html:root:root:root body #vw .stu-ef header small {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 1.125rem;
+}
+/* boshqaruv tugmalari (o'qiladigan matn emas) — sokin shisha */
+html:root:root:root body #vw .stu-ef .stu-b.stu-wh {
+  --c: rgba(255, 255, 255, 0.08);
+  --d: transparent;
+  --t: #fff;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #fff !important;
+  box-shadow: none !important;
+}
+html:root:root:root body #vw .stu-ef .stu-big {
+  width: min(1240px, 100%);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 30px 80px -40px rgba(0, 0, 0, 0.8);
+  color: #fff;
+}
+html:root:root:root body #vw .stu-ef .stu-big h2 {
+  color: #fff;
+  font-size: clamp(2.5rem, 5vw, 4.5rem) !important;
+  line-height: 1.05 !important;
+  margin: 0 0 12px;
+}
+html:root:root:root body #vw .stu-ef .stu-big p,
+html:root:root:root body #vw .stu-ef .stu-steps {
+  font-size: max(28px, 1.9vw);
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.35;
+}
+html:root:root:root body #vw .stu-ef .stu-txt {
+  font-size: max(28px, 2vw);
+  color: #fff;
+  max-height: 46vh;
+}
+html:root:root:root body #vw .stu-ef .stu-steps small,
+html:root:root:root body #vw .stu-ef .stu-txt b {
+  color: #ffd23f;
+}
+html:root:root:root body #vw .stu-ef .stu-code {
+  color: #ffd23f;
+  font-size: clamp(4rem, 8vw, 7rem);
+}
+/* slayd: rasm + matn */
+html:root:root:root body #vw .stu-ef .stu-sl {
+  text-align: left;
+}
+html:root:root:root body #vw .stu-ef .stu-ey {
+  display: block;
+  font-size: max(28px, 1.7vw);
+  font-weight: 800;
+  color: #ffd23f;
+  margin-bottom: 18px;
+}
+html:root:root:root body #vw .stu-ef .stu-slb {
+  display: flex;
+  gap: clamp(20px, 3vw, 44px);
+  align-items: center;
+  margin-bottom: 24px;
+}
+html:root:root:root body #vw .stu-ef .stu-slim {
+  flex: none;
+  width: clamp(180px, 24vw, 340px);
+  aspect-ratio: 4 / 3;
+  border-radius: 24px;
+  background: var(--im) center / cover;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+html:root:root:root body #vw .stu-ef .stu-slb p {
+  margin: 0 0 10px;
+}
+html:root:root:root body #vw .stu-ef .stu-mt {
+  color: #fff !important;
+  font-weight: 800;
+}
+html:root:root:root body #vw .stu-ef .stu-nx {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-top: 16px;
+}
+html:root:root:root body #vw .stu-ef .stu-sl .stu-code {
+  margin-top: 0;
+}
+/* pastda bosqich yo'li: nuqtalar chiziq ustida, hozirgisi sariq va nomi yozilgan */
+html:root:root:root body #vw .stu-ef .stu-rail {
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+  overflow: visible;
+  padding: 6px 0;
+}
+html:root:root:root body #vw .stu-ef .stu-rail button {
+  position: relative;
+  gap: 10px;
+  border: 0;
+  background: none;
+  color: #fff;
+  opacity: 1;
+  padding: 8px 0;
+  font-size: 28px;
+  font-weight: 800;
+  box-shadow: none;
+}
+html:root:root:root body #vw .stu-ef .stu-rail button + button::before {
+  content: '';
+  width: clamp(18px, 4vw, 70px);
+  height: 3px;
+  margin: 0 10px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.18);
+}
+html:root:root:root body #vw .stu-ef .stu-rail button.stu-done + button::before {
+  background: #2fbf71;
+}
+html:root:root:root body #vw .stu-ef .stu-rail svg {
+  box-sizing: content-box;
+  width: 16px;
+  height: 16px;
+  padding: 7px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.7);
+}
+html:root:root:root body #vw .stu-ef .stu-rail .stu-done svg {
+  background: #2fbf71;
+  color: #fff;
+}
+html:root:root:root body #vw .stu-ef .stu-rail .stu-on svg {
+  background: #ffd23f;
+  color: #1d1c19;
+  padding: 10px;
+}
+html:root:root:root body #vw .stu-ef .stu-rail button:not(.stu-on) span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+html:root:root:root body #vw .stu-ef .stu-rail .stu-on span {
+  color: #ffd23f;
+}
+@media (max-width: 760px) {
+  html:root:root:root body #vw .stu-ef {
+    padding: 14px;
+  }
+  html:root:root:root body #vw .stu-ef .stu-slb {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  html:root:root:root body #vw .stu-ef .stu-slim {
+    width: 100%;
+  }
+  html:root:root:root body #vw .stu-ef .stu-rail button {
+    font-size: 20px;
+  }
+}
+/* dars tuzish: o'yinni bir bosishda almashtirish */
+html:root body #vw .stu-vl .stu-swap {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--tn-chip, rgba(0, 0, 0, 0.12));
+  background: #fff;
+  font-size: 20px;
+  font-weight: 800;
+  cursor: pointer;
+}
+html:root body #vw .stu-vl .stu-swap:hover {
+  background: #ffd23f;
+}
+.stum .stu-oyn {
+  margin: 6px 0 14px;
+}
+html:root:root:root body #vw .stu-ef .stu-slf {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-top: 20px;
+}
+html:root:root:root body #vw .stu-ef .stu-slf .stu-nx {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+html:root:root:root body #vw .stu-ef .stu-slf .stu-code {
+  margin: 0;
+  font-size: clamp(3rem, 6vw, 5.5rem);
+}
+html:root:root:root body #vw .stu-ef .stu-slf .stu-b {
+  flex: none;
+}
+html:root:root:root body #vw .stu-ef .stu-slb {
+  margin-bottom: 20px;
+}
+
+/* ---------- 09.12 doska 12-poll: jonli o'yin doskasi — proyektorda o'qiladigan (eng kichik matn 28 px), reyting top-5 faqat o'yinlar orasida ---------- */
+html:root:root body .zj .zjh small {
+  font-size: 28px;
+  opacity: 0.85;
+}
+html:root:root body .zj .zjh h1 {
+  font-size: clamp(2.5rem, 4.4vw, 4rem);
+  line-height: 1.05;
+  flex-wrap: wrap;
+}
+html:root:root body .zj .zjh .zjds {
+  flex-basis: 100%;
+  font-size: 28px;
+  font-weight: 700;
+  opacity: 0.85;
+  margin-top: 6px;
+}
+html:root:root body .zj .zjh > div {
+  max-width: 62%;
+}
+/* o'yin paytida: yon reyting yo'q, poyga butun eni */
+html:root:root body .zj .zjm:has(.zjs) .zjrk {
+  display: none;
+}
+html:root:root body .zj .zjm:has(.zjs) .zjs {
+  flex: 1;
+  width: auto;
+}
+html:root:root body .zj .zjnm {
+  font-size: 24px;
+  font-weight: 800;
+}
+html:root:root body .zj .zjfin {
+  font-size: 22px;
+}
+html:root:root body .zj .zjfm {
+  font-size: 28px;
+  font-weight: 800;
+}
+html:root:root body .zj .zjfm .zjgb {
+  height: 18px;
+  border-radius: 9px;
+}
+html:root:root body .zj .zjqr small {
+  font-size: 20px;
+}
+html:root:root body .zj .zjqr b,
+html:root:root body .zj .zjqr .zjcd {
+  font-size: 34px;
+}
+/* o'yinlar orasida: top-5 yirik */
+html:root:root body .zj .zjm:has(.zjstg) .zjr:nth-child(n + 6) {
+  display: none;
+}
+html:root:root body .zj .zjrk h3 {
+  font-size: 28px;
+}
+html:root:root body .zj .zjr {
+  font-size: 28px;
+  min-height: 64px;
+}
+html:root:root body .zj .zjr .o3per {
+  width: 44px;
+  height: 44px;
+}
+html:root:root body .zj .zjnx small {
+  font-size: 22px;
+}
+html:root:root body .zj .zjnx b {
+  font-size: 40px;
+}
+/* kutish: QR katta, qadamlar o'qiladigan */
+html:root:root body .zj .lob .zjcard {
+  width: min(980px, 76vw);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto 1fr auto;
+  column-gap: 32px;
+  align-items: center;
+  text-align: left;
+}
+html:root:root body .zj .lob .zjcard .zjqq {
+  grid-row: 1 / 4;
+  width: min(300px, 26vw);
+}
+html:root:root body .zj .lob .zjcard .zjqq :is(img, canvas) {
+  width: 100% !important;
+  height: auto !important;
+}
+html:root:root body .zj .lob .zjcard .zjcd {
+  font-size: clamp(3rem, 5vw, 4.5rem);
+  margin: 0;
+}
+html:root:root body .zj .lob .zjst {
+  font-size: 28px;
+  line-height: 1.3;
+}
+html:root:root body .zj .lob .zjst li {
+  margin-bottom: 10px;
+}
+html:root:root body .zj .zjcnt,
+html:root:root body .zj .zjpc {
+  font-size: 28px;
+}
+html:root:root body .zj .zjpod b {
+  font-size: 28px;
+  padding: 4px 14px;
+}
+html:root:root body .zj .zjpod small {
+  font-size: 24px;
+  padding: 2px 12px;
+}
+html:root:root body .zj .zjm:has(.zjs) .zjfin {
+  width: 100%;
+}
+html:root:root body .zj .zjplz h2 {
+  font-size: 32px !important;
+  padding: 8px 22px;
+}
+html:root:root body .zj .lob .zjst li::marker,
+html:root:root body .zj .lob .zjst li > :first-child {
+  font-size: 28px;
+}

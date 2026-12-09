@@ -16,7 +16,7 @@
       !q.get('tgi') &&
       !sessionStorage.getItem('tg_init') &&
       !/bot|crawl|spider|slurp|lighthouse|headless|preview|facebookexternalhit|whatsapp/i.test(navigator.userAgent) &&
-      !/^#\/ustoz/.test(location.hash) &&
+      !/^#\/(ustoz|live\/)/.test(location.hash) && // jonli dars QR: zanjir bosqichlari faqat saytda (Mini App faqat oddiy savolni biladi)
       Math.min(screen.width, screen.height) < 768 &&
       matchMedia('(pointer:coarse)').matches
     ) {

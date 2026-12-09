@@ -138,7 +138,7 @@ function zjPlay(e, s, code) {
   e.className = 'zj w-' + O3Art.world[c.k];
   e.style.setProperty('--a', O3Art.col[c.k]);
   e.innerHTML =
-    `<div class="o3bg">${O3Art.bg(c.k)}</div>${zjHead(zjSub(s, `${s.st + 1} / ${s.chain.length} · ${c.n} savol`), `<span class="zjgi">${O3Art.ic[c.k]}</span>${zjNm(c.k)}`, `<button class="o3b" data-lnext>${s.st + 1 < s.chain.length ? 'Keyingi oʻyin' : 'Yakunlash'}</button>`)}` +
+    `<div class="o3bg">${O3Art.bg(c.k)}</div>${zjHead(zjSub(s, `${s.st + 1} / ${s.chain.length} · ${c.n} savol`), `<span class="zjgi">${O3Art.ic[c.k]}</span>${zjNm(c.k)}<small class="zjds">${esc(window.O3S?.kinds?.().find(t => t[0] === c.k)?.[3] || '')}</small>`, `<button class="o3b" data-lnext>${s.st + 1 < s.chain.length ? 'Keyingi oʻyin' : 'Yakunlash'}</button>`)}` +
     `<div class="zjm"><div class="zjs"><i class="zjfin">MARRA</i>${sky ? `<div class="zjtrn">${O3Art.loco}${[0, 1, 2].map(k => `<div class="o3cart" style="--c:${O3Art.pal[k]}"></div>`).join('')}</div>` : ''}<div id="zjsc" style="display:contents"></div><div class="zjfeed" id="zjfeed"></div></div>${zjPanel('Reyting · umumiy', '<div id="zjtm"></div><div class="zjrl" id="zjrl"></div>')}</div>` +
     zjFoot(code, '<span id="zjgt"></span><div class="zjgb"><i id="zjgi" style="width:0"></i></div>');
   ZJ.rk = {};

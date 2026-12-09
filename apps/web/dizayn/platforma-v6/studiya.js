@@ -130,6 +130,39 @@
     nazorat: () => [sg('sorov', 'Isitish', 3), sg('nazorat', 'Nazorat testi', 10), sg('kazus', 'Kazus', 12)],
     klassik: () => [sg('sem', 'Klassik seminar', 1), sg('uy', 'Seminar vazifasi', 10)],
   };
+  // 09.12 (12-poll): O'yinli dars o'yinlari mavzu bazasidan tuziladi (AI yo'q): avto — har safar boshqa; to'plam; ustoz 3/5/7 tanlaydi
+  const PRE = {
+    Avto: 0,
+    Klassik: ['quiz', 'mill', 'court', 'byuro', 'dalil', 'kodeks', 'norma'],
+    Qiziqarli: ['race', 'bal', 'fish', 'gold', 'tower', 'plane', 'mole'],
+    Tezkor: ['quiz', 'mole', 'plane', 'race', 'surv', 'bal', 'gold'],
+  };
+  const shuf = a =>
+    a
+      .map(x => [Math.random(), x])
+      .sort((p, q) => p[0] - q[0])
+      .map(x => x[1]);
+  const games = (set, n, pre = 'Avto') => {
+    const ok = kinds()
+        .filter(t => t[4] === 'q' && (!set || kindOk(set, t[0])))
+        .map(t => t[0]),
+      own = (PRE[pre] || []).filter(k => ok.includes(k)),
+      // avto: birinchisi Viktorina (tanish boshlanish), qolgani aralash, takrorsiz
+      L = own.length
+        ? [...own, ...shuf(ok.filter(k => !own.includes(k)))]
+        : ['quiz', ...shuf(ok.filter(k => k !== 'quiz'))];
+    return L.slice(0, n).map(k => sg('zanjir', GN(k)?.[2] || k, k === 'quiz' ? 10 : 8, { k }));
+  };
+  const toliqN = (set, n, pre, G = games(set, n, pre)) => {
+    return [
+      sg('sorov', 'Isitish', 3),
+      ...G.slice(0, 2),
+      sg('kazus', 'Kazus muhokamasi', 12),
+      ...G.slice(2),
+      sg('sorov', 'Chiqish chiptasi', 3),
+      sg('uy', 'Uyga vazifa', 10),
+    ];
+  };
   const minOf = s =>
     ['zanjir', 'sorov', 'nazorat'].includes(s.t) ? Math.ceil(s.n * 0.8) : s.t === 'uy' ? 0 : s.t === 'sem' ? 80 : s.n;
   const total = l => l.sg.reduce((a, s) => a + minOf(s), 0);
@@ -294,10 +327,10 @@
         (s.t !== 'notes' || knRules(q.items || []).length),
     );
   }
-  async function mk(set, tpl = 'toliq') {
+  async function mk(set, tpl = 'toliq', n, pre, G) {
     if (MKB) return;
     MKB = 1;
-    const sgs = await real(set, fit(set, TPL[tpl]()));
+    const sgs = await real(set, n ? toliqN(set, +n, pre, G) : fit(set, TPL[tpl]()));
     MKB = 0;
     const l = {
       nm: setN(set).slice(0, 80) || 'Dars',
@@ -367,7 +400,7 @@
   // 09.12 (9-poll): bosqichlar iOS ro'yxati kabi, pastga qarab
   function film(l) {
     const card = (s, i) =>
-      `<li class="stu-sg" draggable="true" data-i="${i}"><span class="stu-no">${i + 1}</span><button class="stu-nm" ${act('sgedit', i)}><b>${esc(s.name)}</b><small>${TUR[s.t][0]}</small></button>${
+      `<li class="stu-sg" draggable="true" data-i="${i}"><span class="stu-no">${i + 1}</span><button class="stu-nm" ${act('sgedit', i)}><b>${esc(s.name)}</b><small>${TUR[s.t][0]}</small></button>${s.t === 'zanjir' ? `<button class="stu-swap" ${act('kswap', i)} aria-label="Boshqa oʻyin" title="Boshqa oʻyin">↻</button>` : ''}${
         s.t === 'sem' || s.t === 'nazorat'
           ? `<small class="stu-fx">${s.t === 'sem' ? '100 ball' : '10 savol'}</small>`
           : `<div class="stu-cnt"><button ${act('n', `${i}|-1`)} aria-label="Kamaytirish">−</button><b>${s.n}</b><button ${act('n', `${i}|1`)} aria-label="Koʻpaytirish">+</button><span>${TUR[s.t][1]}</span></div>`
@@ -479,7 +512,7 @@
       return `<div class="stu-grid">${(MK?.metod || []).map(m => card('metod', 'metod', esc(m.nom), esc(m.vaqt || ''), add(`metod|${m.id}|${m.nom}|15`) + `<a class="stu-b stu-sm stu-wh" href="#/metodika/m/${esc(m.id)}">Batafsil</a>`)).join('') || '<p class="stu-mu">Yuklanmoqda…</p>'}</div>`;
     }
     return `<div class="stu-grid">${[
-      ['toliq', 'zanjir', 'Oʻyinli dars', '7 bosqich · 50 daqiqa'],
+      ['toliq', 'zanjir', 'Oʻyinli dars', '3, 5 yoki 7 oʻyin'],
       ['maruza', 'notes', 'Tushuntirish darsi', 'Notes, video, kazus'],
       ['nazorat', 'nazorat', 'Nazorat darsi', 'Isitish, nazorat, kazus'],
       ['klassik', 'kazus', 'Klassik seminar', 'Quiz · Duel · Verdikt'],
@@ -747,10 +780,28 @@ ${
   }
   const mTpl = (a = 'tplset', h = 'Tayyor ssenariy', v = '') =>
     M(
-      `<h3>${h}</h3>${way(a, `${v}toliq`, 'zanjir', 'tpl', 'Oʻyinli dars', '7 bosqich · 50 daqiqa')}${way(a, `${v}maruza`, 'metod', 'notes', 'Tushuntirish darsi', 'Notes, video, kazus')}${way(a, `${v}nazorat`, 'sorov', 'nazorat', 'Nazorat darsi', 'Isitish, nazorat testi, kazus')}${way(a, `${v}klassik`, 'kazus', 'sem', 'Klassik seminar', '100 ballik baho')}`,
+      `<h3>${h}</h3>${way('oyn', `${a}|${v}`, 'zanjir', 'tpl', 'Oʻyinli dars', '3, 5 yoki 7 oʻyin — oʻzingiz tanlaysiz')}${way(a, `${v}maruza`, 'metod', 'notes', 'Tushuntirish darsi', 'Notes, video, kazus')}${way(a, `${v}nazorat`, 'sorov', 'nazorat', 'Nazorat darsi', 'Isitish, nazorat testi, kazus')}${way(a, `${v}klassik`, 'kazus', 'sem', 'Klassik seminar', '100 ballik baho')}`,
     );
   // 11-poll: dars turi har safar tanlanadi
   const mTur = set => mTpl('mkgo', esc(setN(set)), `${set}|`);
+  // 09.12 (12-poll): o'yin soni va to'plam; ustoz keyin har o'yinni ↻ bilan almashtiradi yoki ro'yxatdan tanlaydi
+  let OYN = 5,
+    OYG = {}; // oynada ko'rsatilgan o'yinlar — bosilganda aynan shular tushadi
+  const mOyn = v => {
+    const set = v.split('|')[1] || cur()?.set || '';
+    M(
+      `<h3>Oʻyinli dars</h3><p class="stu-mu">Nechta oʻyin?</p><div class="stu-tabs stu-oyn">${[3, 5, 7].map(n => tab(`${n} ta`, OYN === n, act('oynn', `${n}|${v}`))).join('')}</div><div class="stu-kg">${Object.keys(
+        PRE,
+      )
+        .map(k => {
+          const G = (OYG[k] = games(set, OYN, k));
+          return `<button class="stu-card stu-hv" ${act('oyngo', `${k}|${v}`)}><b>${k === 'Avto' ? 'Avto — har safar boshqa' : k}</b><small>${G.map(g => esc(g.name)).join(' · ')}</small></button>`;
+        })
+        .join(
+          '',
+        )}</div><p class="stu-mu">Darsda har oʻyin yonidagi ↻ uni boshqasiga almashtiradi, nomi bosilsa — 23 oʻyindan tanlaysiz.</p>`,
+    );
+  };
   // tezkor o'yin: bir bosqichli dars — mavzu va o'yin tanlanadi, doska va xona darhol ochiladi (natija Natijalarga tushadi)
   function mQuick(tag) {
     const F = fans7();
@@ -980,10 +1031,13 @@ ${
       V = [EF.v[0] + sv[0], EF.v[1] + sv[1]];
     return `<div class="stu-vote"><div class="stu-side"><b>Ayblov</b><div><button ${act('vote', '0|-1')} aria-label="Kamaytirish">−</button><strong>${V[0]}</strong><button ${act('vote', '0|1')} aria-label="Qoʻshish">+</button></div></div><div class="stu-sc" style="--tilt:${Math.max(-14, Math.min(14, (V[1] - V[0]) * 3))}deg">${A.prop.scales()}</div><div class="stu-side"><b>Himoya</b><div><button ${act('vote', '1|-1')} aria-label="Kamaytirish">−</button><strong>${V[1]}</strong><button ${act('vote', '1|1')} aria-label="Qoʻshish">+</button></div></div></div>`;
   }; // talabalar telefondan bergan ovozlar (web.dosye.vote) + doskadagi qo'lda +/−
+  // 09.12 (doska 12-poll): katta slayd — mavzu, yirik bosqich nomi, «nima qilamiz» bir qator, o'yin rasmi, savol soni
   const EB = {
-    zanjir: l => {
-      const G = l.sg.slice(EF.i, grp(l, EF.i));
-      return efRoom(G.map(x => esc(x.name)).join(' → '), `${G.reduce((a, x) => a + x.n, 0)} savol`, 'efroom');
+    zanjir: (l, s) => {
+      const G = l.sg.slice(EF.i, grp(l, EF.i)),
+        im = s.t === 'zanjir' && OYIM.has(s.k);
+      const ey = setN(l.set) && setN(l.set) !== l.nm ? setN(l.set) : '';
+      return `<div class="stu-big stu-sl">${ey ? `<span class="stu-ey">${esc(ey)}</span>` : ''}<div class="stu-slb">${im ? `<span class="stu-slim" style="--im:url(/sayt/oyin/${s.k}.webp?v=${IMH})"></span>` : ''}<div><h2>${esc(s.name)}</h2><p>${esc(s.t === 'zanjir' ? GN(s.k)?.[3] || '' : 'Har kim oʻz telefonida javob beradi')}</p><p class="stu-mt">${s.n} savol · ${minOf(s)} daqiqa</p></div></div><div class="stu-slf">${G.length > 1 ? `<p class="stu-nx">Bitta xonada: ${G.map(x => esc(x.name)).join(' → ')}</p>` : '<span></span>'}${EF.code ? `<div class="stu-code">${EF.code}</div><a class="stu-b stu-lg" href="#/live/${EF.code}" ${act('back')}>Xonaga qaytish</a>` : B('lg', act('efroom'), `${I(IC.play)}Xonani ochish`)}</div></div>`;
     },
     nazorat: (l, s) => efRoom(esc(s.name), '10 savol · har kim oʻz telefonida', 'efnaz'),
     kazus: (l, s) => {
@@ -1103,7 +1157,7 @@ ${
       mTopic();
     },
     tset: v => {
-      if (QK.newL || !cur()) return QK.tpl ? mk(v, QK.tpl) : mTur(v);
+      if (QK.newL || !cur()) return QK.tpl === 'toliq' ? mOyn(`mkgo|${v}|`) : QK.tpl ? mk(v, QK.tpl) : mTur(v);
       closeAll();
       ed(x => {
         x.set = v;
@@ -1193,6 +1247,32 @@ ${
     // mavzu bosildi: dars turi tanlanadi
     sset: v => mTur(v),
     mkgo: v => mk(...v.split('|')),
+    oyn: v => mOyn(v),
+    oynn: v => {
+      const [n, ...r] = v.split('|');
+      OYN = +n;
+      mOyn(r.join('|'));
+    },
+    oyngo: v => {
+      const [pre, a, set] = v.split('|');
+      closeAll();
+      if (a === 'mkgo') return mk(set, 'toliq', OYN, pre, OYG[pre]);
+      const l = cur();
+      if (!l) return;
+      real(l.set, toliqN(l.set, OYN, pre, OYG[pre])).then(L => {
+        l.sg = L;
+        touch(l);
+        redraw();
+      });
+    },
+    kswap: v => {
+      const l = cur(),
+        s = l?.sg[+v];
+      if (!s) return;
+      const have = l.sg.map(x => x.k),
+        nx = games(l.set, 30).find(g => !have.includes(g.k));
+      if (nx) ed(x => Object.assign(x.sg[+v], { k: nx.k, name: nx.name }));
+    },
     addt: v => {
       const l = cur(),
         i = l.sg.length;

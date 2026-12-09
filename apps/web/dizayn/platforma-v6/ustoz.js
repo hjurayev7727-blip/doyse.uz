@@ -1804,7 +1804,7 @@ function liveTick() {
     token: L.host ? SES : undefined,
   }).then(s => {
     var w = $('lvw');
-    if (!w) return;
+    if (!w || L !== LV) return; // 09.12: qo'shilishdan oldingi kechikkan javob yangi siklni (lvJoin) to'xtatib qo'ymasin
     if (!s.ok && s.err != 'code') return;
     if (s.mode === 'chain' && (L.host || L.pid)) return zjTick(s, w, L);
     if (!s.ok) {
