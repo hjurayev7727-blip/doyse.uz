@@ -49,7 +49,7 @@ V.ustoz = a => {
     return ld;
   }
   if (!guest && isUst8()) return _usK(a);
-  return `<div class="stu bo14"><p class="sub2">Seminar o‘tkazing, sinf oching, o‘yin va nazorat yarating, jurnal yuriting. ${guest ? 'Avval saytga kiring.' : ME.premium ? 'Sizda Premium bor — sinf bir bosishda ochiladi.' : 'Ustoz arizasi bepul ko‘rib chiqiladi; Premium bilan sinf darhol ochiladi.'}</p><div class="gl14">${dmBtn14()}</div></div>`;
+  return `<div class="stu bo14"><h1>Studiya</h1><p class="sub2">Mavzudan tayyor dars, jonli oʻyin, guruh jurnali.</p><div class="gl14">${dmBtn14()}</div></div>`;
 };
 document.addEventListener('click', e => {
   if (!e.target.closest('[data-up14]')) return;

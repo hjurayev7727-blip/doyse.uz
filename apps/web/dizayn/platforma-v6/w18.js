@@ -6,16 +6,14 @@ const w18i = n => `/sayt/wow/${n}.webp?v=${IMH}`;
 const w18rol = () =>
   ME.staff ? 'ustoz' : ME.ob && ME.ob.b === 'abt' ? 'abituriyent' : ME.ob && ME.ob.b === 'eks' ? 'ekspert' : 'talaba';
 const W18H = {
-  // sahifa sarlavhasi: [sarlavha (em — sariq marker), Doysecha rasmi]
-  talaba: () => ['<em>Fanlar</em>', 'd-talaba'], // 20.11 (24-poll 12)
-  abituriyent: () => ['Milliy sertifikatga <em>kunlik reja</em>', 'd-abituriyent'],
-  ekspert: () => ['Amaliyot uchun <em>kurslar</em>', 'd-ekspert'],
-  ustoz: () => ['Darsingiz <em>sehrli</em> bo‘lsin', 'd-ustoz'],
-  profil: () => ['<em>Profil</em>', 'd-' + w18rol()], // 20.11: ism oq kartada — sarlavhada takrorlanmaydi
-  reyting: () => ['<em>Profil</em>', 'd-' + w18rol()], // 20.11 (egasi polli): Reyting — Profil ichida tab
+  // 09.12 (2-, 4-poll): oddiy iOS sarlavhasi, shior va qahramonsiz
+  talaba: () => ['Fanlar'], // 20.11 (24-poll 12)
+  abituriyent: () => ['Sertifikat'],
+  ekspert: () => ['Kurslar'], // Studiya sarlavhasi — o'z ish maydonida (studiya.js)
+  profil: () => ['Profil'], // 20.11: ism oq kartada — sarlavhada takrorlanmaydi
+  reyting: () => ['Profil'], // 20.11 (egasi polli): Reyting — Profil ichida tab
 };
-const w18hd = (h, img) =>
-  `<section class="w18h" data-w18><div class="w18t"><h1>${h}</h1></div><img class="w18dc" src="${img.startsWith('r17:') ? '/sayt/r17/' + img.slice(4) + '.webp?v=' + IMH : w18i(img)}" alt="" width="220" height="220" decoding="async"></section>`;
+const w18hd = h => `<section class="w18h" data-w18><div class="w18t"><h1>${h}</h1></div></section>`;
 
 /* 17.11 kech (egasi: «Mini App'ni chiroyli qildik — stildan o'rgansak»): Bosh Mini App tilida — vaqtga mos salom sahnasi,
    sariq «Bugungi vazifa» kartasi (bekatlar yo'li, yuruvchi Doysecha, sandiq), Juft seriya + Haftalik o'rin, Kunning ishi.
@@ -43,9 +41,9 @@ const w18hd = (h, img) =>
     const root = vw.firstElementChild;
     if (!root) return;
     if (!vw.querySelector('[data-w18]')) {
-      const [h, img] = W18H[r](),
+      const [h] = W18H[r](),
         w = root.children.length > 2 && !root.matches('.stabs') ? root : vw;
-      w.insertAdjacentHTML('afterbegin', w18hd(h, img));
+      w.insertAdjacentHTML('afterbegin', w18hd(h));
     } // reytingda #vw ning o'zi — o'ramsiz
     if (r === 'profil' && !vw.querySelector('.stabs'))
       vw.querySelector('.w18h')?.insertAdjacentHTML(

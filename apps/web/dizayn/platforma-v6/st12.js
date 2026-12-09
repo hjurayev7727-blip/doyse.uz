@@ -199,7 +199,7 @@ top2 = (...a) => {
   coin12();
   if (SES && !guest && !kbAsked12) {
     kbAsked12 = 1;
-    kbLoad12(false, /^#?\/?$/.test(location.hash));
+    kbLoad12(false, false); // 09.12 (16-poll): oyna o'zi chiqmaydi, Boshda qator bor (bugun.js)
   }
 };
 document.addEventListener('click', e => {
@@ -222,6 +222,8 @@ document.addEventListener('click', e => {
       top2();
       toast(`+${r.add} coin`);
       kbClose12();
+      document.querySelector('.kmp-o [data-kb12]')?.remove();
+      document.dispatchEvent(new Event('kb12ol')); // bugun.js: qayta chizilganda tugma qaytmasin
       return;
     }
     b.disabled = false;

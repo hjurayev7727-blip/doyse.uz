@@ -82,7 +82,7 @@ function count9(el) {
     t0 = performance.now(),
     d = 900;
   (function f(t) {
-    var p = Math.min(1, (t - t0) / d);
+    var p = Math.max(0, Math.min(1, (t - t0) / d)); // birinchi kadr vaqti t0 dan oldin bo'lishi mumkin
     el.firstChild.nodeValue = Math.round(to * (1 - (1 - p) ** 3))
       .toLocaleString('ru')
       .replace(/,/g, ' ');
@@ -98,7 +98,7 @@ function fx9() {
       else IO9.observe(n);
     }
   });
-  [].forEach.call(document.querySelectorAll('#vw .kp .cd>b, #tbr .chp'), b => {
+  [].forEach.call(document.querySelectorAll('#vw .kp .cd>b'), b => {
     var tn = [].filter.call(b.childNodes, c => c.nodeType === 3 && /\d/.test(c.nodeValue)).pop();
     if (!tn || b.dataset.cnt != null) return;
     var v = parseInt(tn.nodeValue.replace(/\D/g, ''), 10);

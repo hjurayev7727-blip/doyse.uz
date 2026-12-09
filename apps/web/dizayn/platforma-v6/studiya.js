@@ -104,7 +104,10 @@
     RTAG = '',
     VIDS = null,
     VIDL = 0,
-    DRAWN = 0;
+    DRAWN = 0,
+    MKB = 0,
+    SQ = '',
+    SF = '';
 
   const sg = (t, name, n, x) => ({ t, name, n, ...x });
   const TPL = {
@@ -171,9 +174,13 @@
     L.map(s => (s.t === 'zanjir' && set && !kindOk(set, s.k) ? { ...s, k: 'quiz', name: 'Viktorina' } : s));
   const quizOf = set => (TPK[set]?.games || []).find(g => g.type === 'quiz')?.id || '';
   const redraw = () => {
-    const y = scrollY;
+    const y = scrollY,
+      d = document.querySelector('.xn-d'),
+      z = d?.scrollTop;
     route();
     scrollTo(0, y);
+    const n = document.querySelector('.xn-d');
+    if (d && n?.dataset.k === d.dataset.k) n.scrollTop = z;
   };
   const on = re => re.test(location.hash);
   const setN = set => TPK[set]?.title || '';
@@ -182,10 +189,11 @@
     return `${d.toLocaleDateString('ru-RU', { day: '2-digit', month: '2-digit' })} ${d.toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' })}`;
   };
 
-  function drLoad() {
-    if (DRL || guest || !SES) return;
+  function drLoad(n = 0) {
+    if ((DRL && !n) || guest || !SES) return;
     DRL = 1;
     api({ a: 'web.dars.list', token: SES }).then(r => {
+      if (r.err === 'net' && n < 2) return setTimeout(drLoad, 1200, n + 1);
       DR = r.ok ? r : { les: [], err: r.err };
       DRL = 0;
       if (on(/^#\/ustoz/)) route();
@@ -258,13 +266,45 @@
     SVT = setTimeout(() => save(l), 500);
   };
   // yangi dars: mavzu → tayyor tasma (tpl — Kutubxonadagi ssenariy), keyin muharrir ochiladi
-  function mk(set, tpl = 'toliq') {
+  // 09.12: bo'sh bosqich bo'lmasin — kazus matni Doyse kazusidan yoki mavzu savollaridan; videosi/qoidasi yo'q mavzuda o'sha bosqich tushib qoladi
+  async function real(set, L) {
+    const gid = quizOf(set),
+      get = u =>
+        fetch(u)
+          .then(r => r.json())
+          .catch(() => ({}));
+    const [q, v] = await Promise.all([
+      gid ? get(`/api?action=oyin&id=${encodeURIComponent(gid)}`) : {},
+      VIDS || !L.some(s => s.t === 'video') ? { v: VIDS || {} } : get('/api?action=video'),
+    ]);
+    const kz = Object.entries(KZ3).find(([, k]) => `${k.fan}-${k.t}` === set),
+      txt = yqKazus(q.items);
+    return L.map(s =>
+      s.t !== 'kazus' || s.ref || s.txt
+        ? s
+        : kz
+          ? { ...s, ref: kz[0], name: kz[1].title.slice(0, 60) }
+          : txt
+            ? { ...s, txt }
+            : null,
+    ).filter(
+      s =>
+        s &&
+        (s.t !== 'video' || s.yt || v.v?.[set]?.yt || VD3[set]) &&
+        (s.t !== 'notes' || knRules(q.items || []).length),
+    );
+  }
+  async function mk(set, tpl = 'toliq') {
+    if (MKB) return;
+    MKB = 1;
+    const sgs = await real(set, fit(set, TPL[tpl]()));
+    MKB = 0;
     const l = {
       nm: setN(set).slice(0, 80) || 'Dars',
       set,
       fanN: fans7().find(f => f.id === TPK[set]?.fan)?.n || '',
       tags: [],
-      sg: fit(set, TPL[tpl]()),
+      sg: sgs,
     };
     DR.les.unshift(l);
     pick(l);
@@ -324,14 +364,15 @@
   const tagsOf = l => (l.tags || []).map(t => chip(esc(t), 'sm uni')).join('');
   const lastRun = l => (RUNS || []).find(r => r.les === l.id); // RUNS — yangisi birinchi
   const back = `<a class="bk10" href="#/ustoz">${I(IC.back, 16)}Studiya</a>`;
+  // 09.12 (9-poll): bosqichlar iOS ro'yxati kabi, pastga qarab
   function film(l) {
-    const card = (
-      s,
-      i,
-    ) => `<div class="stu-sg" draggable="true" data-i="${i}"><div class="stu-hd" style="--c:var(--stu-${s.t})">${I(IC[s.t], 17)}${TUR[s.t][0]}<button class="stu-x" ${act('del', i)} aria-label="Olib tashlash">×</button></div>
-  <div class="stu-bd"><button class="stu-nm" ${act('sgedit', i)}>${esc(s.name)}</button>${s.t === 'sem' ? '<small>Quiz · Duel · Verdikt · 100 ball</small>' : s.t === 'nazorat' ? '<small>10 savol · baholanadi</small>' : `<div class="stu-cnt"><button ${act('n', `${i}|-1`)} aria-label="Kamaytirish">−</button><b>${s.n}</b><button ${act('n', `${i}|1`)} aria-label="Koʻpaytirish">+</button><span>${TUR[s.t][1]}</span></div>`}
-  <div class="stu-mv"><button ${act('mv', `${i}|-1`)} aria-label="Chapga">‹</button><button ${act('mv', `${i}|1`)} aria-label="Oʻngga">›</button></div></div></div>`;
-    return `<div class="stu-film"><div class="stu-track">${l.sg.map(card).join('')}<button class="stu-add" ${act('addm')}>${I(IC.plus, 30)}Bosqich qoʻshish</button></div></div>`;
+    const card = (s, i) =>
+      `<li class="stu-sg" draggable="true" data-i="${i}"><span class="stu-no">${i + 1}</span><button class="stu-nm" ${act('sgedit', i)}><b>${esc(s.name)}</b><small>${TUR[s.t][0]}</small></button>${
+        s.t === 'sem' || s.t === 'nazorat'
+          ? `<small class="stu-fx">${s.t === 'sem' ? '100 ball' : '10 savol'}</small>`
+          : `<div class="stu-cnt"><button ${act('n', `${i}|-1`)} aria-label="Kamaytirish">−</button><b>${s.n}</b><button ${act('n', `${i}|1`)} aria-label="Koʻpaytirish">+</button><span>${TUR[s.t][1]}</span></div>`
+      }<div class="stu-mv"><button ${act('mv', `${i}|-1`)} aria-label="Yuqoriga"${i ? '' : ' disabled'}>↑</button><button ${act('mv', `${i}|1`)} aria-label="Pastga"${i < l.sg.length - 1 ? '' : ' disabled'}>↓</button><button ${act('del', i)} aria-label="Olib tashlash">×</button></div></li>`;
+    return `<ol class="stu-vl">${l.sg.map(card).join('')}</ol>${B('wh', act('addm'), `${I(IC.plus)}Bosqich qoʻshish`)}`;
   }
 
   /* ----- natijalar: o'tkazilgan darslar va talabalar ----- */
@@ -448,22 +489,6 @@
   }
 
   /* ----- BOSH SAHIFA (namuna v2, 14.11): oqim → dars va doska → Darslarim → Kutubxona → Natijalar → Guruhlar ----- */
-  const tile = (l, s) =>
-    s.t === 'zanjir'
-      ? `<a class="stu-st" href="#/ustoz/dars/${l.id || ''}">${wt(s.k, 1).replace('<div class="stu-wi">', `<span class="stu-gi" style="--c:${A.col[s.k]}">${A.ic[s.k]}</span><div class="stu-wi">`)}<span class="stu-gp"><b>${esc(s.name)}</b><small>${s.n} savol</small></span></a>`
-      : `<a class="stu-st stu-tx" href="#/ustoz/dars/${l.id || ''}"><span class="stu-ph" style="--c:var(--stu-${s.t})">${I(IC[s.t], 30)}</span><span class="stu-gp"><b>${esc(s.name)}</b><small>${s.t === 'nazorat' ? '10 savol · baho' : s.t === 'uy' ? 'qatnashganlarga' : s.t === 'sem' ? '100 ball' : `${s.n} daqiqa`}</small></span></a>`;
-  function board(l) {
-    // doskaning jonli ko'rinishi: birinchi o'yin sahnasi, kod va oxirgi reyting
-    const k = k0(l) || 'quiz',
-      lv = DR.live?.id === l?.id ? DR.live : null,
-      r = (l && lastRun(l)) || RUNS?.[0];
-    if (lv?.code) setTimeout(() => qrIn('stu-dq', `https://doyse.uz/#/live/${lv.code}`), 0);
-    const top = (r?.rows || []).slice(0, 4);
-    return (
-      `<div class="stu-dk">${l ? wt(k) : wtTown()}<span class="stu-lbl">${l ? `Doskada: ${esc(GN(k)?.[2] || 'Viktorina')}` : 'Doska'}</span><div class="stu-dr"><div class="stu-qrb">${lv?.code ? `<div id="stu-dq"></div><b>${lv.code}</b>` : `${I('<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM18 18h3v3h-3z"/>', 70)}<small>Kod — boshlanganda</small>`}</div>` +
-      `<div class="stu-lb">${top.length ? `<small>${esc(r.nm)} · ${dt(r.ts)}</small>${top.map((p, i) => `<div class="stu-lr">${A.per(p.n, i ? 'salom' : 'golib', 30)}<span>${esc(String(p.n).split(' ')[0])}</span><span>${p.b}</span><span class="stu-ab"><i style="width:${p.b}%"></i></span></div>`).join('')}` : `<div class="stu-lr0">${XD('salom', 46)}<span>Reyting dars davomida shu yerda koʻrinadi</span></div>`}</div></div></div>`
-    );
-  }
   function podium() {
     const r = RUNS?.find(x => x.rows.length);
     if (!r) return '';
@@ -475,6 +500,43 @@
       ].filter(([i]) => T[i]);
     return `<div class="stu-card stu-pod">${wtTown()}<b class="stu-lbl">${esc(r.nm)} · shohsupa</b><div class="stu-p3">${ord.map(([i, c]) => `<div class="stu-${c}">${A.per(T[i].n, i ? 'togri' : 'golib', 68, !i)}<small>${esc(String(T[i].n).split(' ')[0])} · ${T[i].b}%</small><span>${i + 1}</span></div>`).join('')}</div></div>`;
   }
+  // 09.12 (9–10-poll): chap menyu va ish maydoni; birinchi ekranda mavzu maydoni, oxirgi dars, fan va mavzular
+  const MENU = [
+    ['Dars', 'play'],
+    ['Darslarim', 'notes'],
+    ['Oʻyinlar', 'bolt'],
+    ['Natijalar', 'nazorat'],
+    ['Guruhlar', 'metod'],
+  ];
+  function darsTab(t, live) {
+    const F = fans7(),
+      f = SF || TPK[t?.set]?.fan || F[0]?.id,
+      N = SQ
+        ? yaqin3(
+            SQ,
+            TP.filter(x => F.some(y => y.id === x.fan)),
+          )
+        : [],
+      row = (x, sub) =>
+        `<button ${act('sset', x.k)}><span>${esc(x.title)}</span>${sub ? `<small>${esc(F.find(y => y.id === x.fan)?.n || '')}</small>` : ''}</button>`;
+    return `<h1>Bugun nima oʻtamiz?</h1>
+<div class="stu-ask"><input id="stu-q" maxlength="200" value="${esc(SQ)}" placeholder="Masalan: zaruriy mudofaa" aria-label="Dars mavzusi">${B('', act('izla'), 'Dars tuzish')}</div>
+${SQ ? `<div class="stu-near" role="status"><b>${N.length ? 'Eng yaqin mavzular' : 'Bunday mavzu topilmadi. Pastdan tanlang'}</b><div class="stu-tl">${N.map(x => row(x, 1)).join('')}</div></div>` : ''}
+${t ? `<div class="stu-card stu-last"><span><small>${live ? 'Davom etmoqda' : 'Oxirgi dars'}</small><b>${esc(t.nm)}</b></span>${t.id ? `<a class="stu-b stu-wh" href="#/ustoz/dars/${t.id}">Ochish</a>` : ''}${B('nv', act('air'), `${I(IC.play, 16)}${live ? 'Davom etish' : 'Boshlash'}`)}</div>` : ''}
+<div class="stu-tabs">${F.map(x => tab(esc(x.n), x.id === f, act('sfan', x.id))).join('')}</div><div class="stu-tl stu-all">${TP.filter(
+      x => x.fan === f,
+    )
+      .map(x => row(x))
+      .join('')}</div>`;
+  }
+  // 09.12 (DOY-0043): auditoriya — hamma band katta doskada, chapda shisha menyu. k: shu band qayta chizilsa, doska siljigan joyida qoladi
+  const auditoriya = (k, ich) =>
+    `<div class="stu stu-app${DRAWN++ ? ' stu-still' : ''}">${xona(
+      'auditoriya',
+      '',
+      `<div class="xn-d stu-main" data-k="${k}">${ich}</div>`,
+      `<nav class="stu-nav" data-shisha="xira" aria-label="Studiya">${MENU.map(([h, ic], i) => `<button class="${i === STAB ? 'stu-on' : ''}"${i === STAB ? ' aria-current="page"' : ''} ${act('stab', i)}>${I(IC[ic], 20)}<span>${h}</span></button>`).join('')}</nav>`,
+    )}</div>`;
   function home() {
     mkWait(/^#\/ustoz\/?$/);
     ruLoad();
@@ -483,10 +545,6 @@
       t = cur(),
       live = !!t?.id && DR.live?.id === t.id,
       lv = DR.live && lesOf(DR.live.id);
-    const card = t
-      ? `<div class="stu-meta">${setN(t.set) ? tab(esc(setN(t.set)), 0, act('topic')) : tab('Mavzuni tanlash', 0, act('topic'))}${chip(`${total(t)} daqiqa`)}${tagsOf(t)}</div><h1>${esc(t.nm)}</h1><div class="stu-strip">${t.sg.map(s => tile(t, s)).join('')}</div>` +
-        `<div class="stu-cta">${B('lg', act('air'), `${I(IC.play)}${live ? 'Davom etish' : 'Boshlash'}`)}${t.id ? `<a class="stu-b stu-wh" href="#/ustoz/dars/${t.id}">Tasmani ochish</a>` : ''}${B('nv', act('quick'), `${I(IC.bolt)}Tezkor oʻyin`)}</div>`
-      : `<h1>Birinchi darsni tuzamiz</h1><p class="stu-mu">Mavzuni tanlang — oʻyinlar, kazus va vazifadan iborat tasma oʻzi tuziladi.</p><div class="stu-cta">${B('lg', act('new'), `${I(IC.plus)}Yangi dars`)}${B('nv', act('quick'), `${I(IC.bolt)}Tezkor oʻyin`)}</div>`;
     const les = l => {
       const r = lastRun(l),
         k = k0(l);
@@ -498,22 +556,20 @@
         '</span></button>'
       );
     };
-    return `<div class="stu${DRAWN++ ? ' stu-still' : ''}">${lv && lv !== t ? `<div class="stu-onair">${chip('Davom etmoqda', 'live')}<b>${esc(lv.nm)}</b><a class="stu-b stu-sm" href="#/ustoz/efir/${lv.id}">Doskaga qaytish</a></div>` : ''}
-<div class="stu-tabs stu-top">${['Dars', 'Natijalar', 'Guruhlar'].map((x, i) => tab(x, i === STAB, act('stab', i))).join('')}</div>
-${
-  STAB === 0
-    ? `<section class="stu-first"><div class="stu-s3">
-<div class="stu-card stu-s3c"><span class="stu-n">1</span><b>Mavzuni yozing</b><input id="stu-aiq" maxlength="400" placeholder="Masalan: zaruriy mudofaa chegarasi">${DR.ai ? `<small>Oylik limit: ${DR.ai.used} / ${DR.ai.lim}</small>` : ''}</div>
-<div class="stu-card stu-s3c"><span class="stu-n">2</span><b>AI dars tuzadi</b><small>Oʻyin, kazus va vazifadan tasma tayyorlanadi</small>${B('nv', act('aigo'), `${I(IC.ai)}AI tuzsin`)}</div>
-<div class="stu-card stu-s3c"><span class="stu-n">3</span><b>${t ? esc(t.nm) : 'Boshlang'}</b><small>${t ? `${total(t)} daqiqa · ${t.sg.length} bosqich` : 'Tayyor dars yoki tezkor oʻyin'}</small>${t ? B('lg', act('air'), `${I(IC.play)}${live ? 'Davom etish' : 'Boshlash'}`) : B('lg', act('new'), `${I(IC.plus)}Yangi dars`)}${B('wh sm', act('quick'), `${I(IC.bolt, 16)}Tezkor oʻyin`)}</div></div>
-</section>
-<section><div class="stu-sh"><h2>Sahna</h2></div><div class="stu-hero"><div class="stu-card stu-les0">${card}</div>${board(t)}</div></section>
-${L.length ? `<section><div class="stu-sh"><h2>Darslarim</h2></div><div class="stu-row">${L.map(les).join('')}<button class="stu-card stu-lc stu-new" ${act('new')}><span class="stu-plus">${I(IC.plus, 32)}</span><b>Yangi dars</b><small>Mavzu → tayyor tasma</small></button></div></section>` : ''}
-<details class="stu-more"><summary>Boshqa vositalar: oʻyinlar va telefonsiz dars</summary><section><div class="stu-tabs">${SH.map((x, i) => tab(x, i === SHELF, act('shelf', i))).join('')}</div>${shelf()}</section><section>${window.TLF.tiles()}</section></details>`
-    : STAB === 1
-      ? `<section class="stu-first"><div class="stu-res"><div>${natList()}</div>${podium()}</div></section>`
-      : `<section class="stu-first"><div class="stu-sh"><h2>Guruhlar</h2>${US7?.ust ? B('wh', act('newcls'), `${I(IC.plus)}Yangi sinf`) : ''}</div><div class="stu-grid">${C.map(c => `<a class="stu-card stu-cls stu-hv" href="#/ustoz/xona/${urlC(c.id)}"><span class="stu-heads">${[0, 1, 2, 3, 4, 5, 6].map(i => A.per(c.nom + i, 'salom', 54)).join('')}</span><b>${esc(c.nom)}</b><small>${c.uni ? 'Universitet guruhi' : fanOf8(c.fan)}</small><span class="stu-b stu-sm stu-nv">${I(IC.door, 16)}Guruh xonasi</span></a>`).join('') || `<p class="stu-mu">Hali sinf yoʻq — sinf oching, talabalar havola yoki QR bilan qoʻshiladi.</p>${B('sm', act('newcls'), 'Sinf ochish')}`}</div></section>`
-}</div>`;
+    return auditoriya(
+      STAB,
+      `${lv && (STAB || lv !== t) ? `<div class="stu-onair">${chip('Davom etmoqda', 'live')}<b>${esc(lv.nm)}</b><a class="stu-b stu-sm" href="#/ustoz/efir/${lv.id}">Doskaga qaytish</a></div>` : ''}${[
+        () => darsTab(t, live),
+        () =>
+          `<div class="stu-sh"><h1>Darslarim</h1>${B('', act('new'), `${I(IC.plus)}Yangi dars`)}</div>${L.length ? `<div class="stu-row">${L.map(les).join('')}</div>` : '<p class="stu-mu">Hali dars yoʻq. Mavzuni tanlang, dars tayyor boʻladi.</p>'}`,
+        () =>
+          `<div class="stu-sh"><h1>Oʻyinlar</h1>${B('', act('quick'), `${I(IC.bolt)}Tezkor oʻyin`)}</div><div class="stu-tabs">${[...SH, 'Telefonsiz dars'].map((x, i) => tab(x, i === SHELF, act('shelf', i))).join('')}</div>${SHELF === 4 ? window.TLF.tiles() : shelf()}`,
+        () =>
+          `<div class="stu-sh"><h1>Natijalar</h1></div><div class="stu-res"><div>${natList()}</div>${podium()}</div>`,
+        () =>
+          `<div class="stu-sh"><h1>Guruhlar</h1>${US7?.ust ? B('', act('newcls'), `${I(IC.plus)}Yangi sinf`) : ''}</div><div class="stu-grid">${C.map(c => `<a class="stu-card stu-cls stu-hv" href="#/ustoz/xona/${urlC(c.id)}"><span class="stu-heads">${[0, 1, 2, 3, 4].map(i => A.per(c.nom + i, 'salom', 44)).join('')}</span><b>${esc(c.nom)}</b><small>${c.uni ? 'Universitet guruhi' : fanOf8(c.fan)}</small></a>`).join('') || `<p class="stu-mu">Hali sinf yoʻq. Sinf oching, talabalar havola yoki QR bilan qoʻshiladi.</p>`}</div>`,
+      ][STAB]()}`,
+    );
   }
 
   /* ----- TASMA MUHARRIRI ----- */
@@ -523,11 +579,14 @@ ${L.length ? `<section><div class="stu-sh"><h2>Darslarim</h2></div><div class="s
     pick(l);
     const G = clsAll(),
       live = DR.live?.id === l.id;
-    return `<div class="stu stu-ed${DRAWN++ ? ' stu-still' : ''}">${back}<div class="stu-edh"><h1 contenteditable="true" spellcheck="false" data-stu-nm>${esc(l.nm)}</h1></div>
+    return auditoriya(
+      id,
+      `${back}<div class="stu-edh"><h1 contenteditable="true" spellcheck="false" data-stu-nm>${esc(l.nm)}</h1>${B('lg', act('air'), `${I(IC.play)}${live ? 'Davom etish' : 'Boshlash'}`)}</div>
 <div class="stu-pick"><b>Mavzu</b>${tab(setN(l.set) ? esc(setN(l.set)) : 'Mavzuni tanlash', !!l.set, act('topic'))}</div>
 ${G.length ? `<div class="stu-pick"><b>Belgi</b>${G.map(c => tab(esc(c.tag), (l.tags || []).includes(c.tag), act('tag', c.tag))).join('')}</div>` : ''}${film(l)}
-<div class="stu-sum">${chip(`${l.sg.length} bosqich`)}${chip(`${total(l)} daqiqa`)}<span class="stu-sp"></span>${B('wh sm', act('rm'), `${I(IC.bin, 16)}Oʻchirish`)}${B('wh', act('tpl'), `${I(IC.tpl)}Tayyor ssenariy`)}${B('lg', act('air'), `${I(IC.play)}${live ? 'Davom etish' : 'Boshlash'}`)}</div>
-<div class="stu-ai"><input id="stu-aiq" maxlength="400" placeholder="Dars maqsadi: masalan, zaruriy mudofaa chegarasini oʻyin va kazus bilan mustahkamlash">${B('nv', act('aigo'), `${I(IC.ai)}AI yigʻsin`)}${DR.ai ? `<small>Oylik limit: ${DR.ai.used} / ${DR.ai.lim}</small>` : ''}</div></div>`;
+<div class="stu-sum">${chip(`${l.sg.length} bosqich`)}${chip(`${total(l)} daqiqa`)}<span class="stu-sp"></span>${B('wh sm', act('rm'), `${I(IC.bin, 16)}Oʻchirish`)}${B('wh sm', act('tpl'), `${I(IC.tpl, 16)}Dars turi`)}</div>
+<div class="stu-ai"><input id="stu-aiq" maxlength="400" placeholder="Dars maqsadi" aria-label="Dars maqsadi">${B('wh', act('aigo'), `${I(IC.ai)}AI bilan boyitish`)}</div>`,
+    );
   }
 
   /* ----- GURUH XONASI: partalar, jurnal, vositalar — darsdan mustaqil ----- */
@@ -686,10 +745,12 @@ ${
       `<h3>${TUR[s.t][0]}</h3><form class="stu-f" data-stu-f="${i}">${nm}<button class="stu-b" type="submit">Saqlash</button></form>`,
     );
   }
-  const mTpl = () =>
+  const mTpl = (a = 'tplset', h = 'Tayyor ssenariy', v = '') =>
     M(
-      `<h3>Tayyor ssenariy</h3>${way('tplset', 'toliq', 'zanjir', 'tpl', 'Oʻyinli dars', '7 bosqich · 50 daqiqa')}${way('tplset', 'maruza', 'metod', 'notes', 'Tushuntirish darsi', 'Notes, video, kazus')}${way('tplset', 'nazorat', 'sorov', 'nazorat', 'Nazorat darsi', 'Isitish, nazorat testi, kazus')}${way('tplset', 'klassik', 'kazus', 'sem', 'Klassik seminar', '100 ballik baho')}`,
+      `<h3>${h}</h3>${way(a, `${v}toliq`, 'zanjir', 'tpl', 'Oʻyinli dars', '7 bosqich · 50 daqiqa')}${way(a, `${v}maruza`, 'metod', 'notes', 'Tushuntirish darsi', 'Notes, video, kazus')}${way(a, `${v}nazorat`, 'sorov', 'nazorat', 'Nazorat darsi', 'Isitish, nazorat testi, kazus')}${way(a, `${v}klassik`, 'kazus', 'sem', 'Klassik seminar', '100 ballik baho')}`,
     );
+  // 11-poll: dars turi har safar tanlanadi
+  const mTur = set => mTpl('mkgo', esc(setN(set)), `${set}|`);
   // tezkor o'yin: bir bosqichli dars — mavzu va o'yin tanlanadi, doska va xona darhol ochiladi (natija Natijalarga tushadi)
   function mQuick(tag) {
     const F = fans7();
@@ -1042,13 +1103,19 @@ ${
       mTopic();
     },
     tset: v => {
-      if (QK.newL || !cur()) return mk(v, QK.tpl);
+      if (QK.newL || !cur()) return QK.tpl ? mk(v, QK.tpl) : mTur(v);
       closeAll();
       ed(x => {
         x.set = v;
         x.fanN = fans7().find(f => f.id === TPK[v]?.fan)?.n || '';
         x.nm = setN(v).slice(0, 80);
-        x.sg = fit(v, x.sg);
+        x.sg = fit(v, x.sg).map(s => (s.t === 'kazus' ? sg('kazus', 'Kazus muhokamasi', s.n) : s)); // eski mavzu kazusi qolmasin
+      });
+      const l = cur();
+      real(v, l.sg).then(L => {
+        l.sg = L;
+        touch(l);
+        redraw();
       });
     },
     tag: v =>
@@ -1076,38 +1143,56 @@ ${
     },
     air: () => efStart(),
     addm: () => mAdd(),
+    // 8-poll: AI faqat shu tugmada; o'chiq yoki xato bo'lsa dars tayyor bazadagi holicha qoladi
     aigo: () => {
-      const goal = document.getElementById('stu-aiq')?.value.trim() || '';
+      const l = cur(),
+        goal = document.getElementById('stu-aiq')?.value.trim() || `${l?.nm || ''}: mavzuni mustahkamlash`;
+      if (!l) return;
       if (goal.length < 10) return toast(ERR.goal);
       if (AIBUSY) return toast('AI ishlayapti, 10–30 soniya kuting…');
       AIBUSY = 1;
-      toast('AI ssenariy tuzmoqda… 10–30 soniya');
-      // 20.11: darsi yo'q ustoz uchun tugma jim turardi — avval bo'sh dars ochiladi
-      const l0 = cur();
-      (l0 ? Promise.resolve(l0) : mk(null))
-        .then(l => {
-          if (!l) {
-            AIBUSY = 0;
-            return toast('Dars ochilmadi.');
-          }
-          return api({ a: 'web.dars.ai', token: SES, goal, title: setN(l.set) });
-        })
-        .then(r => {
-          if (!r) return;
-          AIBUSY = 0;
-          if (!r.ok) return toast(ERR[r.err] || 'AI javob bermadi.');
+      toast('AI darsni boyitmoqda… 10–30 soniya');
+      const fail = e => toast(`${ERR[e] || 'AI javob bermadi.'} Dars tayyor, oʻtkazavering.`);
+      mkLoad();
+      api({ a: 'web.dars.ai', token: SES, goal, title: setN(l.set) })
+        .then(async r => {
+          if (!r?.ok) return fail(r?.err);
           if (DR.ai) DR.ai.used = r.used;
-          ed(x => {
-            x.sg = fit(x.set, r.sg.length ? r.sg : TPL.toliq());
-          });
-          scrollTo({ top: 0, behavior: 'smooth' });
-          toast('Ssenariy tayyor: ' + (r.sg.length || 'tayyor') + ' bosqich. Tepada ko‘ring.');
+          const key = s => (s.t === 'zanjir' ? s.k : s.t),
+            bor = new Set(l.sg.map(key)),
+            N = r.sg
+              .map(s =>
+                s.t === 'metod'
+                  ? { ...s, ref: (MK?.metod || []).find(m => yqSoz(m.nom).some(w => yqSoz(s.name).includes(w)))?.id }
+                  : s,
+              )
+              .filter(s => !bor.has(key(s)) && (s.t !== 'metod' || s.ref)),
+            T = await real(l.set, fit(l.set, N));
+          if (!T.length) return toast('AI yangi bosqich topmadi. Dars tayyor, oʻtkazavering.');
+          const i = l.sg.findIndex(s => s.t === 'uy');
+          l.sg.splice(i < 0 ? l.sg.length : i, 0, ...T);
+          touch(l);
+          if (on(/^#\/ustoz/)) redraw();
+          toast(`AI ${T.length} ta bosqich qoʻshdi`);
         })
-        .catch(() => {
+        .catch(() => fail())
+        .finally(() => {
           AIBUSY = 0;
-          toast('AI javob bermadi. Qayta urinib ko‘ring.');
         });
     },
+    izla: () => {
+      SQ = document.getElementById('stu-q')?.value.trim() || '';
+      if (SQ.length < 3) return toast('Mavzuni yozing.');
+      redraw();
+    },
+    sfan: v => {
+      SF = v;
+      SQ = '';
+      redraw();
+    },
+    // mavzu bosildi: dars turi tanlanadi
+    sset: v => mTur(v),
+    mkgo: v => mk(...v.split('|')),
     addt: v => {
       const l = cur(),
         i = l.sg.length;
@@ -1132,8 +1217,11 @@ ${
     tplset: v => {
       if (!cur()) return;
       closeAll();
-      ed(l => {
-        l.sg = fit(l.set, TPL[v]());
+      const l = cur();
+      real(l.set, fit(l.set, TPL[v]())).then(L => {
+        l.sg = L;
+        touch(l);
+        redraw();
       });
     },
     sgedit: v => mStage(cur(), +v),
@@ -1238,7 +1326,8 @@ ${
     },
     stab: v => {
       STAB = +v;
-      redraw();
+      if (/^#\/ustoz\/?$/.test(location.hash)) redraw();
+      else location.hash = '#/ustoz'; // dars ichidan menyu
     },
     shall: () => {
       SHALL = SHALL ? 0 : 1;
@@ -1380,7 +1469,7 @@ ${
     const f = ACT[el.dataset.stu];
     if (!f) return;
     if (el.tagName !== 'A') e.preventDefault();
-    if (guest && !['stab', 'shelf'].includes(el.dataset.stu)) {
+    if (guest && !['stab', 'shelf', 'shall', 'izla', 'sfan'].includes(el.dataset.stu)) {
       login(true);
       return;
     }
@@ -1448,6 +1537,7 @@ ${
     }
   });
   document.addEventListener('keydown', e => {
+    if (e.key === 'Enter' && e.target.id === 'stu-q') ACT.izla();
     if (e.key === 'Enter' && e.target.dataset?.stuNm != null) {
       e.preventDefault();
       e.target.blur();

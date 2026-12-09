@@ -127,31 +127,21 @@
   }
 
   /* ---------- sahifa bloklari ---------- */
-  // sahna = bugungi reja: yo'lda 3 bekat va sandiq, Doysecha navbatdagi bekatda (bajarilsa keyingisiga yurib o'tadi)
-  const eve = () => {
-    const h = Number(new Date().toLocaleString('en-GB', { timeZone: 'Asia/Tashkent', hour: '2-digit', hour12: false }));
-    return h >= 18 || h < 6;
-  };
-  function hero(S, dn) {
+  // 09.12 (DOY-0043): imtihon zali — partalardagi uch varaq = bugungi uch qadam, devordagi taxtada kun va ball
+  const varaq = (i, k, cur, ic, t, m, at) =>
+    `<button class="xn-v${k === 'dn' ? ' dn' : ''}${cur ? ' cur' : ''}" style="--i:${i}" data-i="${i}" ${at}><i>${ic}</i><b>${t.replace(/\d-/g, '$&\u2060')}</b><small>${m}</small></button>`;
+  function hero(S) {
     const nx = S.findIndex(s => !s.done),
-      all = S.length > 0 && nx < 0,
-      op = all && ls('ab_ch') === new Date().toDateString(),
-      at = nx < 0 ? S.length : nx;
-    const from = AB.pos ?? at;
-    AB.pos = at;
-    if (from !== at)
-      setTimeout(() => {
-        const d = document.querySelector('.ab-walk');
-        if (!d) return;
-        d.style.setProperty('--at', at);
-        setTimeout(() => d.classList.add('arr'), 1250);
-      }, 350);
-    return `<section class="ab-hero w-town${eve() ? ' ab-eve' : ''}"><div class="o3bg">${A.town()}</div>
-   <div class="ab-hk"><span class="ab-hd">Bugun</span><span class="ab-fl">${IC.flame}<b>${AP.streak || 0}</b></span></div>
-   <div class="ab-way" style="--n:${S.length + 1}"><i class="ab-rd"></i><span class="ab-walk" style="--at:${from}">${XD(all ? 'golib' : 'salom', 78)}</span>
-    ${S.map((s, k) => `<button class="ab-wn${s.done ? ' dn' : ''}${k === nx ? ' cur' : ''}" style="--c:${COL[k % 5]}" data-i="${k}" ${act(s)}><span class="ab-wd">${s.done ? IC.ok : IC[s.ic]}</span><b>${esc(s.t)}</b><small>${esc(s.m || '')}</small></button>`).join('')}
-    <button class="ab-wn ab-ch${all ? ' rdy' : ''}${op ? ' op' : ''}" data-ab="chest"${all && !op ? '' : ' disabled'} aria-label="Sandiq: ${dn}/${S.length}"><span class="ab-cb"><i></i></span><span class="ab-lk">${S.map((s, k) => `<i class="${k < dn ? 'on' : ''}"></i>`).join('')}</span><b>Sandiq</b></button></div>
-   ${nx >= 0 ? `<button class="ab-go" ${act(S[nx])}>${IC.play}Boshlash</button>` : ''}</section>`;
+      op = nx < 0 && ls('ab_ch') === new Date().toDateString(),
+      st = (n, l) => `<span><b>${n}</b><small>${l}</small></span>`;
+    return xona(
+      'imtihon',
+      'Sertifikat',
+      `<div class="xn-t">${st(AP.days_left ?? '—', 'kun qoldi')}<button data-ab="goal" aria-label="Maqsad ballni oʻzgartirish"><b>${score() ?? '—'} → ${goal()}</b><small>ball → maqsad</small></button>${st(AP.streak || 0, 'kun ketma-ket')}</div>${S.map((s, i) => varaq(i, s.done ? 'dn' : '', i === nx, s.done ? IC.ok : IC[s.ic], esc(s.t), esc(s.m || ''), act(s))).join('')}`,
+      nx >= 0
+        ? `<button class="xn-go" ${act(S[nx])}>${IC.play}Boshlash</button>`
+        : `<button class="xn-go" data-ab="chest"${op ? ' disabled' : ''}>${op ? 'Bugungi reja bajarildi' : 'Sandiqni ochish'}</button>`,
+    );
   }
   // mavzular — o'yin kartalari (Talaba katalogi kabi): modul tugmalari, rangli muqova, foiz, yulduz, toj
   const PALAB = [
@@ -210,7 +200,6 @@
       tl('href="#/aplus/natijalar"', 'chart', 'Natija', 'zaif mavzular, tarix'),
     ];
     return `<section class="ab-sec"><div class="ab-sh"><h2>Tayyorlik</h2></div><div class="ab-bz">
-   <div class="ab-sts2">${st(AP.days_left ?? '—', 'kun qoldi')}<button class="ab-st2 gl" data-ab="goal" aria-label="Maqsad ballni oʻzgartirish"><b>${score() ?? '—'} → ${goal()}</b><small>ball → maqsad</small></button>${st(an ? Math.round((ok * 100) / an) + '%' : '—', 'toʻgʻri')}</div>
    ${meter()}${weak()}
    <div class="ab-tls">${L.join('')}</div></div></section>`;
   }
@@ -318,7 +307,7 @@
         },
         go: () =>
           (AB.rf || Promise.resolve()).then(() =>
-            setTimeout(() => document.querySelector(`.ab-wn[data-i="${nextStep()}"]`)?.click(), 300),
+            setTimeout(() => document.querySelector(`.xn-v[data-i="${nextStep()}"]`)?.click(), 300),
           ), // sahifa yangilangandan keyin — eski tugma DOM dan chiqib ketgan bo'ladi
         ai: q => {
           if (q)
@@ -375,35 +364,6 @@
     });
   }
 
-  /* ---------- birinchi kirish: 3 ekranli tanishtiruv ---------- */
-  function intro() {
-    if (ls('ab_intro') || document.querySelector('.ab-ov')) return;
-    ls('ab_intro', '1'); // 17.11 (egasi): tanishtiruv faqat bir marta — yopilmasa ham qayta chiqmaydi
-    const SL = [
-      ['salom', 'Bugun', 'Har kuni 3 qadam. Qaysi biridan boshlash — oʻzingiz tanlaysiz.'],
-      ['oylayapti', 'Yoʻl', 'Bekatni bosing, oʻyinlarni tanlang. Foiz oʻssa — yulduz va toj.'],
-      ['golib', 'Imtihon', 'Variantlar haqiqiy imtihon formatida. Tayyor boʻlganda yeching.'],
-    ];
-    let n = 0;
-    const ov = document.createElement('div');
-    ov.className = 'ab-ov';
-    document.body.appendChild(ov);
-    const draw = () => {
-      const [m, t, b] = SL[n];
-      ov.innerHTML = `<div class="ab-ls ab-in" role="dialog" aria-label="Tanishtiruv">${XD(m, 120)}<div class="ab-lp">${SL.map((_, k) => `<i class="${k === n ? 'on' : ''}"></i>`).join('')}</div><h3>${t}</h3><p>${b}</p><div class="ab-lr"><button class="ab-b" data-l="1">${n === 2 ? 'Boshladik' : 'Keyingi'}</button></div></div>`;
-    };
-    ov.onclick = e => {
-      if (!e.target.closest('[data-l]')) return;
-      if (n === 2) {
-        ls('ab_intro', '1');
-        return ov.remove();
-      }
-      n++;
-      draw();
-    };
-    draw();
-  }
-
   /* ---------- bosishlar ---------- */
   const ACT = {
     go: b => {
@@ -419,7 +379,7 @@
     },
     up: b => {
       scrollTo({ top: 0, behavior: 'smooth' });
-      const n = document.querySelector(`.ab-wn[data-i="${b.dataset.i}"]`);
+      const n = document.querySelector(`.xn-v[data-i="${b.dataset.i}"]`);
       if (n) {
         n.classList.add('ab-flash');
         setTimeout(() => n.classList.remove('ab-flash'), 1600);
@@ -479,8 +439,10 @@
     _rtAb(...a);
     if (same && y) scrollTo(0, y);
   };
-  addEventListener('hashchange', () => {
-    if (location.hash.indexOf('#/abituriyent') && !document.querySelector('#o3play.on')) light(0);
+  addEventListener('hashchange', e => {
+    if (!location.hash.indexOf('#/abituriyent') || document.querySelector('#o3play.on')) return;
+    light(0);
+    if (e.oldURL.includes('#/abituriyent')) document.querySelector('#o3ov.on [data-o3close]')?.click(); // «Orqaga» — o'yin tanlash oynasi ham yopiladi
   });
 
   /* ---------- mehmon (16.11, egasi: «oddiy bo'lib qolgan — jonlantir»): kirgan foydalanuvchining sahnasi namunaviy kun bilan.
@@ -490,59 +452,21 @@
     ['exam', 'Kunlik test', '10 savol'],
     ['bolt', 'Blits', 'tezkor'],
   ];
-  let GT = 0;
-  function gWalk() {
-    clearInterval(GT);
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    let at = 0;
-    GT = setInterval(() => {
-      const d = document.querySelector('.ab-g .ab-walk');
-      if (!d) return clearInterval(GT);
-      const W = d.parentNode.querySelectorAll('.ab-wn'),
-        ch = W[GS.length];
-      if (at >= GS.length) {
-        // sandiqdan keyin — jim qaytish, kun qaytadan
-        at = 0;
-        d.style.transition = 'none';
-        W.forEach(w => {
-          w.classList.remove('dn', 'cur', 'rdy', 'op');
-        });
-        d.style.setProperty('--at', 0);
-        W[0].classList.add('cur');
-        d.offsetWidth;
-        d.style.transition = '';
-        return;
-      }
-      W[at].classList.remove('cur');
-      W[at].classList.add('dn');
-      at++;
-      d.style.setProperty('--at', at);
-      d.classList.remove('arr');
-      setTimeout(() => d.classList.add('arr'), 1250);
-      if (at < GS.length) W[at].classList.add('cur');
-      else {
-        ch.classList.add('rdy');
-        setTimeout(() => ch.classList.add('op'), 1300);
-      }
-    }, 2400);
-  }
   function guestPage() {
-    setTimeout(gWalk, 600);
     const L = 'data-login',
       lk = typeof lock9 === 'function' ? lock9() : '';
     const tl = (ic, l, m, paid) =>
       `<button class="ab-tl${paid ? ' ab-pd' : ''}" ${L}><span class="ab-ti">${IC[ic]}</span><b>${l}</b><small>${m}</small>${paid ? lk : ''}</button>`;
-    const hero = `<section class="ab-hero ab-g w-town${eve() ? ' ab-eve' : ''}"><div class="o3bg">${A.town()}</div>
-   <div class="ab-hk"><span class="ab-hd">A+ dasturi</span><span class="ab-fl">${IC.flag}<b>75</b> ball</span></div>
-   <div class="ab-gt"><h1>Milliy sertifikatga tayyorlanamiz</h1><p>Rasmiy format, 75 ball. Har kuni 3 qadam — Doysecha yoʻlni koʻrsatadi.</p></div>
-   <div class="ab-way" style="--n:${GS.length + 1}"><i class="ab-rd"></i><span class="ab-walk" style="--at:0">${XD('salom', 78)}</span>
-    ${GS.map(([ic, t, m], k) => `<button class="ab-wn${k ? '' : ' cur'}" style="--c:${COL[k % 5]}" ${L}><span class="ab-wd">${IC[ic]}</span><b>${t}</b><small>${m}</small></button>`).join('')}
-    <button class="ab-wn ab-ch" ${L} aria-label="Sandiq"><span class="ab-cb"><i></i></span><b>Sandiq</b></button></div>
-   <div class="ab-gcta"><button class="ab-go" ${L}>${IC.play}Diagnostikadan boshlaymiz</button></div></section>`;
+    const hero = xona(
+      'imtihon',
+      '',
+      `<div class="xn-t xn-tg"><h1>Milliy sertifikatga tayyorlanamiz</h1><p>Rasmiy format, 75 ball, har kuni 3 qadam.</p></div>${GS.map(([ic, t, m], i) => varaq(i, '', !i, IC[ic], t, m, L)).join('')}`,
+      `<button class="xn-go" ${L}>${IC.play}Diagnostikadan boshlaymiz</button>`,
+    );
     const pc = (img, t, m, paid) =>
       `<button class="ab-pc" ${L}><span class="ab-pi"><img src="sayt/wow/${img}.webp" alt="" loading="lazy" width="320" height="180">${paid ? `<span class="ab-pl">${lk}</span>` : ''}</span><b>${t}</b><small>${m}</small></button>`;
     const baza = `<section class="ab-sec"><div class="ab-pcs">${pc('g-quiz', 'Kunlik test', 'har kuni bepul')}${pc('g-plane', 'Blits', 'tezkor savollar')}${pc('g-maze', 'Mavzular', 'qonun va darsliklar')}${pc('g-xot', 'Takrorlash', 'xato savollar')}${pc('g-mill', '10 ta variant', 'rasmiy format', 1)}${pc('g-bal', 'Natija', 'zaif mavzular')}</div></section>`;
-    return pg10('abx abg', '', hero + baza);
+    return pg10('xn-w', '', `${hero}<div class="abx abg xn-p">${baza}</div>`);
   }
 
   V.abituriyent = a => {
@@ -557,19 +481,15 @@
       abLoad();
       return ld10('Abituriyent');
     }
-    const S = steps(),
-      dn = S.filter(s => s.done).length;
-    setTimeout(intro, 400);
+    const S = steps();
     light(1);
     const gr = guruh(),
       TB = [['Reja', baza(S) + yana()], ['Mavzular', yol()], ['Imtihon', zal()], ...(gr ? [['Guruh', gr]] : [])],
       ti = Math.min(AB.tab | 0, TB.length - 1);
     return pg10(
-      'abx',
+      'xn-w',
       '',
-      hero(S, dn) +
-        `<div class="ab-tabs ab-top">${TB.map(([n], i) => `<button data-ab="tab" data-i="${i}" aria-pressed="${i === ti}">${n}</button>`).join('')}</div>` +
-        TB[ti][1],
+      `${hero(S)}<div class="abx xn-p"><div class="ab-tabs ab-top">${TB.map(([n], i) => `<button data-ab="tab" data-i="${i}" aria-pressed="${i === ti}">${n}</button>`).join('')}</div>${TB[ti][1]}</div>`,
     );
   };
 }

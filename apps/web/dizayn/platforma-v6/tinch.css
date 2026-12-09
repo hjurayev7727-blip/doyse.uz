@@ -1,0 +1,618 @@
+/* 09.12.2026 (DOY-0043, 20+20 poll): bitta sokin ko'rinish — iPadOS ro'yxati mantig'i, Mini App ranglari (m6.css --k-*) va sarlavha shrifti.
+   Krem fon, hoshiyasiz oq karta, sariq faqat asosiy tugma va tanlangan bo'limda. Oxirgi qatlam; kreativ.css o'rniga keldi. */
+html:root,
+html[data-theme] {
+  --c-bg: #fcf6f1;
+  --c-brand: #ffc800;
+  --c-primary: #ffc800;
+  --c-muted: #615c52;
+  --c-subtle: #615c52;
+  --tn-chip: #f1ecdf;
+  --tn-r: 18px;
+  --tn-h: Dg17, -apple-system, system-ui, sans-serif;
+}
+html:root body {
+  background: var(--c-bg) !important;
+}
+html:root:root:root:root:root body #vw :is(h1, h2, h3),
+html:root body :is(.stum, .mdl) h3 {
+  --f-sys: var(--tn-h) !important; /* glass.css @layer lg shriftni faqat shu o'zgaruvchidan oladi */
+  font-family: var(--tn-h) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.01em !important;
+  text-transform: none !important;
+}
+
+/* ---------- sahifa sarlavhasi ---------- */
+html:root body #vw .w18h {
+  display: block;
+  min-height: 0;
+  margin: 0 0 16px;
+  padding: 0;
+}
+html:root body #vw :is(.w18h h1, .hd12 h1, .stu-app h1, .stu-edh h1) {
+  margin: 0;
+  font-size: 2.125rem !important;
+  line-height: 1.2 !important;
+}
+html:root body #vw h2 {
+  font-size: 1.375rem !important;
+  line-height: 1.3 !important;
+}
+html:root body #vw :is(.dsy-sh, .stu-sh, .ab-sh)::before,
+html:root body #vw :is(.dsy-sh, .stu-sh, .ab-sh) h2::before {
+  display: none !important;
+}
+html:root body #vw :is(.abx, .dsy-w, .stu:not(.stu-ef), .h12 .sc3, .ak2-grid, .ak2-hd, .ak2-soon, .w18h) {
+  max-width: 1120px;
+  margin-inline: auto;
+  box-sizing: border-box;
+}
+
+html:root body #vw :is(.abx, .ak2, .w18h:first-child:not(:has(+ .dsy-w))) {
+  padding-top: 22px;
+}
+html:root body #vw :is(.abx, .ak2) .w18h {
+  padding-top: 20px;
+}
+html:root body #vw .dsy-w {
+  padding-top: 0;
+}
+@media (min-width: 1160px) {
+  html:root body #vw :is(.dsy-w, .stu:not(.stu-ef)) {
+    padding-inline: 0;
+  }
+}
+/* menyu va «AI ustoz»: bitta sariq, soyasiz */
+html:root body header.tb .rb4.cur4,
+html:root body .mm3 a.rl,
+html:root body .gai .gai-fab {
+  background: var(--c-brand) !important;
+}
+html:root body .gai .gai-fab {
+  border: 0;
+  box-shadow: 0 2px 10px rgba(60, 40, 0, 0.14);
+}
+
+/* ---------- karta: oq, hoshiyasiz ---------- */
+html:root
+  body
+  #vw
+  :is(
+    .dsy-card,
+    .dsy-scr,
+    .ab-hero,
+    .ab-bz,
+    .ab-tl,
+    .ab-pc,
+    .ab-card,
+    .stu-card,
+    .ak2-c,
+    .ak2-s,
+    .fk12,
+    .gs8,
+    .ob3 button
+  ) {
+  background-color: #fff !important;
+  border: 0 !important;
+  border-radius: var(--tn-r) !important;
+  box-shadow: 0 1px 3px rgba(60, 40, 0, 0.05) !important;
+  rotate: none !important;
+  transition: background-color 0.2s !important;
+}
+html:root body #vw :is(a, button):is(.dsy-card, .ab-tl, .ab-pc, .stu-card, .fk12):hover {
+  background-color: #fffaf0 !important;
+  transform: none !important;
+}
+html:root body #vw :is(a, button, input, textarea, select):focus-visible {
+  outline: 3px solid #111 !important;
+  outline-offset: 2px !important;
+}
+/* qisqa harakat faqat sahifalarda; o'yin, doska va yuklanish belgisi o'z harakatini saqlaydi */
+html:root body #vw :is(.abx, .dsy-w, .ak2, .stu:not(.stu-ef)) *:not(.sk11, .sk11 *, .zj *, .o3 *) {
+  animation-duration: 0.2s !important;
+  animation-iteration-count: 1 !important;
+  animation-delay: 0s !important;
+}
+/* blok ko'rinishi uchun aylantirish yoki kutish shart emas */
+html:root body #vw :is(.rv2, .rv8) {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+/* ---------- tugma ---------- */
+html:root body #vw :is(.dsy-b, .ab-go, .ab-b, .stu-b, .ak2-go) {
+  border: 0 !important;
+  border-radius: 14px !important;
+  box-shadow: none !important;
+  font-weight: 800;
+  min-height: 44px;
+}
+html:root body #vw :is(.ab-go, .ab-b:not(.wh), .ak2-go:not(.on)) {
+  background: var(--c-brand) !important;
+  color: #111 !important;
+}
+html:root body #vw :is(.stu-b.stu-wh, .dsy-b.dsy-wh) {
+  background: var(--tn-chip) !important;
+}
+html:root body #vw :is(.stu-tab, .dsy-tab, .ab-tabs button) {
+  border: 0 !important;
+  box-shadow: none !important;
+  background: var(--tn-chip) !important;
+  color: #111 !important;
+  border-radius: 99px !important;
+  min-height: 40px;
+}
+html:root body #vw :is(.stu-tab.stu-on, .dsy-tab.dsy-on, .ab-tabs button[aria-pressed='true']) {
+  background: #111 !important;
+  color: #fff !important;
+}
+
+/* ---------- Fanlar ---------- */
+html:root body #vw .dsy-scr {
+  padding: 20px 24px !important;
+}
+html:root body #vw .dsy-scr::before,
+html:root body #vw .dsy-scr::after {
+  display: none !important;
+}
+html:root body #vw .dsy-scr h1 {
+  font-size: 1.5rem !important;
+  line-height: 1.25 !important;
+}
+html:root body #vw .dsy-code {
+  border: 0 !important;
+}
+html:root body #vw .dsy-code input {
+  border: 0 !important;
+  background: var(--tn-chip) !important;
+  box-shadow: none !important;
+}
+html:root body #vw .dsy-g5 {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
+html:root body #vw .dsy-g5 .dsy-fan {
+  color: #111;
+  text-decoration: none;
+  padding: 0 0 16px !important;
+  overflow: hidden;
+}
+html:root body #vw .dsy-g5 .dsy-fan > :not(.dsy-fcv) {
+  margin-inline: 16px;
+}
+html:root body #vw .dsy-fcv,
+html:root body #vw .dsy-fcv * {
+  border: 0 !important;
+  border-radius: 0 !important;
+}
+html:root body #vw .h12 .fb12b {
+  height: 120px;
+  overflow: hidden;
+  border-radius: var(--tn-r);
+}
+html:root body #vw .h12 .fb12b :is(.cv12, picture, img) {
+  width: 100%;
+  height: 120px !important;
+  min-height: 0 !important;
+  aspect-ratio: auto !important;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
+/* ---------- Sertifikat: bugungi qadamlar ---------- */
+html:root body #vw .tn-day {
+  display: block;
+  min-height: 0;
+  height: auto;
+  padding: 20px 24px 24px;
+}
+html:root body #vw .tn-day .ab-hk {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0;
+}
+html:root:root body #vw .tn-day .ab-hk > * {
+  padding: 0;
+  background: none;
+  color: #111 !important;
+}
+html:root body #vw .tn-day .ab-way {
+  position: static;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  margin: 8px 0 18px;
+  padding: 0;
+  height: auto;
+  width: 100%;
+  max-width: none;
+  justify-self: stretch;
+}
+html:root body #vw .tn-day .ab-wn {
+  position: static;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  max-width: none;
+  min-height: 64px;
+  padding: 8px 0;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--tn-chip);
+  border-radius: 0;
+  text-align: left;
+  transform: none;
+}
+html:root body #vw .tn-day .ab-wn:last-child {
+  border-bottom: 0;
+}
+html:root body #vw .tn-day .ab-wn > span:last-child {
+  display: grid;
+}
+html:root body #vw .tn-day .ab-wn :is(b, small) {
+  display: block;
+  margin: 0;
+  padding: 0;
+  background: none;
+  text-align: left;
+  font-size: 1.0625rem;
+}
+html:root body #vw .tn-day .ab-wn small {
+  font-size: 0.9375rem;
+  color: var(--c-muted);
+}
+html:root:root body #vw .tn-day .ab-wn .ab-wd {
+  flex: none;
+  animation: none;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: none;
+  background: var(--tn-chip);
+  color: #111;
+}
+html:root:root body #vw .tn-day .ab-wn.cur .ab-wd {
+  box-shadow: none;
+  background: #fff1c2;
+}
+html:root:root body #vw .tn-day .ab-wn.dn .ab-wd {
+  background: #ddf5e6;
+  color: #17703a;
+}
+html:root body #vw .tn-day .ab-go {
+  position: static;
+  width: auto;
+  margin: 0;
+  padding: 0 28px;
+  min-height: 52px;
+  transform: none;
+}
+
+/* ---------- Kurslar: kutilayotganlar bitta qatorda ---------- */
+html:root body #vw .ak2-sl {
+  display: flex !important;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 4px 0 12px;
+  scroll-snap-type: x proximity;
+}
+html:root body #vw .ak2-sl .ak2-s {
+  flex: 0 0 240px;
+  scroll-snap-align: start;
+}
+
+/* ---------- Studiya: chap menyu va ish maydoni ---------- */
+html:root body #vw .stu-app {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 32px;
+  padding-top: 28px;
+}
+.stu-nav {
+  display: grid;
+  gap: 4px;
+  align-content: start;
+  position: sticky;
+  top: 90px;
+  align-self: start;
+}
+.stu-nav button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 14px;
+  background: none;
+  color: #111;
+  font: inherit;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.stu-nav button:hover {
+  background: var(--tn-chip);
+}
+.stu-nav button.stu-on {
+  background: var(--c-brand);
+}
+.stu-main {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+  min-width: 0;
+}
+.stu-main .stu-sh {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0;
+}
+.stu-ask {
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: #fff;
+  border-radius: var(--tn-r);
+}
+.stu-ask input {
+  flex: 1;
+  min-width: 0;
+  height: 48px;
+  padding: 0 14px;
+  border: 0 !important;
+  border-radius: 12px;
+  box-shadow: none !important;
+  background: none !important;
+  font: inherit;
+  font-size: 1.125rem;
+}
+html:root body #vw .stu-last {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+}
+.stu-last > span {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+.stu-last small {
+  color: var(--c-muted);
+}
+.stu-main .stu-tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  overflow-x: auto;
+  margin: 0;
+  padding: 2px;
+}
+.stu-main .stu-tabs > * {
+  flex: none;
+}
+html:root body #vw .stu-main .stu-tl {
+  display: block;
+  max-height: none;
+  margin: 0;
+  background: #fff;
+  border-radius: var(--tn-r);
+  overflow: hidden;
+}
+html:root body #vw .stu-main .stu-all {
+  max-height: max(260px, calc(100vh - 470px));
+  overflow-y: auto;
+}
+html:root body #vw .stu-main .stu-tl button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  min-height: 52px;
+  margin: 0;
+  padding: 8px 18px;
+  border: 0;
+  border-bottom: 1px solid var(--tn-chip);
+  border-radius: 0;
+  box-shadow: none;
+  background: none;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  text-align: left;
+}
+html:root body #vw .stu-main .stu-tl button:hover {
+  background: #fffaf0;
+}
+.stu-near {
+  display: grid;
+  gap: 8px;
+}
+.stu-vl {
+  display: block;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+  background: #fff;
+  border-radius: var(--tn-r);
+  overflow: hidden;
+}
+html:root body #vw .stu-vl .stu-sg {
+  display: flex;
+  flex-direction: row;
+  text-align: left;
+  align-items: center;
+  gap: 14px;
+  width: auto;
+  min-height: 64px;
+  padding: 6px 18px;
+  border: 0;
+  border-bottom: 1px solid var(--tn-chip);
+  border-radius: 0;
+  box-shadow: none;
+  background: none;
+  cursor: grab;
+}
+.stu-vl .stu-no {
+  width: 1.5em;
+  color: var(--c-muted);
+  font-weight: 800;
+}
+html:root body #vw .stu-vl .stu-nm {
+  display: grid;
+  justify-items: start;
+  text-decoration: none;
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  align-content: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  font: inherit;
+  font-size: 1.0625rem;
+  cursor: pointer;
+}
+.stu-vl small,
+.stu-vl .stu-cnt span {
+  color: var(--c-muted);
+  font-size: 0.9375rem;
+}
+html:root body #vw .stu-vl :is(.stu-cnt, .stu-mv) {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+.stu-vl .stu-cnt span {
+  min-width: 3.4em;
+}
+html:root body #vw .stu-vl :is(.stu-cnt, .stu-mv) button {
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 10px;
+  box-shadow: none;
+  background: var(--tn-chip);
+  color: #111;
+  font-size: 1.125rem;
+  cursor: pointer;
+}
+.stu-vl button[disabled] {
+  opacity: 0.35;
+}
+html:root body #vw .stu-edh {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+html:root body #vw .stu-vl .stu-nm * {
+  border: 0;
+  text-decoration: none;
+}
+html:root body #vw .ak2-c :is(img, picture, .ak2-cv) {
+  border: 0 !important;
+}
+/* oyna: shisha emas, krem varaq */
+html:root body .ov:has(> .md) {
+  background: rgba(17, 17, 17, 0.4) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+html:root body .ov > .md {
+  --lg-rgb: 252, 246, 241 !important;
+  --lg-a: 1 !important;
+  --lg-spec: transparent !important;
+}
+html:root body .md.lgn .lgbig {
+  border: 0 !important;
+  box-shadow: none !important;
+}
+html:root body #vw .stu .bk10 svg {
+  transform: none;
+}
+
+html:root body #vw .stu.bo14 {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  padding-block: 72px;
+  text-align: center;
+}
+
+/* ---------- cookie: bitta qator ---------- */
+html:root body .ck4 {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: max-content;
+  max-width: calc(100vw - 24px);
+  padding: 8px 8px 8px 18px;
+  border: 0;
+  border-radius: var(--tn-r);
+  box-sizing: border-box;
+}
+html:root body .ck4 p {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+html:root body .ck4 > div {
+  display: flex;
+  flex: none;
+  gap: 6px;
+  margin: 0;
+}
+
+@media (max-width: 800px) {
+  html:root body #vw .stu-app {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    padding-top: 14px;
+  }
+  .stu-nav {
+    display: flex;
+    position: static;
+    overflow-x: auto;
+  }
+  .stu-nav button {
+    flex: none;
+    min-height: 44px;
+  }
+  html:root body #vw .dsy-g5 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  html:root:root:root body #vw .stu-edh h1 {
+    font-size: 1.625rem !important;
+  }
+  html:root body #vw :is(.stu-edh, .stu-last, .stu-vl .stu-sg) {
+    flex-wrap: wrap;
+  }
+  .stu-last > span {
+    flex-basis: 100%;
+  }
+  html:root body #vw .stu-vl .stu-nm {
+    flex-basis: calc(100% - 3em);
+  }
+}
+/* doska butun ekranda */
+html:root body #vw .stu-ef {
+  max-width: none !important;
+}
+html:root body #vw .lp19 {
+  border: 0 !important;
+  border-radius: var(--tn-r) !important;
+  box-shadow: none !important;
+}

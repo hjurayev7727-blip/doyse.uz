@@ -654,9 +654,9 @@ html.w18on #vw .sb4x,
 html.w18on #vw .stu-card,
 html.w18on #vw .ak2-grid > *,
 html.w18on #vw .cd.gl {
-  border: 2px solid var(--m18i) !important;
-  border-radius: 20px !important;
-  box-shadow: 0 4px 0 var(--m18i) !important;
+  border: 0 !important;
+  border-radius: 18px !important;
+  box-shadow: 0 1px 3px rgba(60, 40, 0, 0.05) !important;
   background: var(--m18w) !important;
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
@@ -856,15 +856,15 @@ html[data-w18='talaba'] #vw .dsy-stage {
   width: clamp(130px, 19vw, 260px);
 }
 
-/* 20.11 (egasi polli): kartochka uslubi yagona — Narx tariflari va Reyting podiumi ham qora qalin hoshiyali (qog'oz fon va muhr saqlanadi) */
+/* 09.12.2026 (DOY-0043): Narx tariflari va Reyting podiumi ham hoshiyasiz karta */
 html.w18on #vw .nk16 {
-  border: 2px solid #1d1c19 !important;
-  border-radius: 20px !important;
-  box-shadow: 0 4px 0 #1d1c19 !important;
+  border: 0 !important;
+  border-radius: 18px !important;
+  box-shadow: 0 1px 3px rgba(60, 40, 0, 0.05) !important;
 }
 html.w18on #vw .pod .pd {
-  border: 2px solid #1d1c19 !important;
-  border-radius: 20px !important;
-  box-shadow: 0 4px 0 #1d1c19 !important;
+  border: 0 !important;
+  border-radius: 18px !important;
+  box-shadow: 0 1px 3px rgba(60, 40, 0, 0.05) !important;
   background: #fff !important;
 }

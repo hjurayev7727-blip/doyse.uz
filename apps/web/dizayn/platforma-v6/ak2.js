@@ -83,44 +83,6 @@ function ak2Btn(c, P) {
     '</button>'
   );
 }
-function ak2Card(c, P, S, i) {
-  const bd = c.tayyor
-    ? ak2Free(c)
-      ? '<em class="ak2-bd fr">Bepul</em>'
-      : '<em class="ak2-bd">VIP</em>'
-    : '<em class="ak2-bd off">Tayyorlanmoqda</em>';
-  const n = (c.nom + ' ' + (c.nom_ru || '') + ' ' + c.yonalish).toLowerCase();
-  return (
-    '<article class="ak2-c" style="--i:' +
-    (i % 12) +
-    '" data-ak2n="' +
-    esc(n) +
-    '"' +
-    (AK2Q && !n.includes(AK2Q) ? ' hidden' : '') +
-    '>' +
-    '<a href="#/akademiya/' +
-    c.kod +
-    '" class="ak2-cl" aria-label="' +
-    esc(c.nom) +
-    '">' +
-    ak2Cover(c) +
-    '</a>' +
-    '<div class="ak2-cb"><div class="ak2-row">' +
-    bd +
-    ak2Proof(c, S) +
-    '</div><a href="#/akademiya/' +
-    c.kod +
-    '" class="ak2-cn">' +
-    esc(c.nom) +
-    '</a>' +
-    '<small>' +
-    (c.modul ? c.modul + ' modul · ' : '') +
-    esc(c.davomiylik || '') +
-    '</small>' +
-    ak2Btn(c, P) +
-    '</div></article>'
-  );
-}
 function ak2List() {
   const x = akGet();
   if (!x || x.err === 'net') return akWait(x);
@@ -138,57 +100,21 @@ function ak2List() {
   // 20.11 (24-poll 23): «Hozir ochiq» banner va «Davom ettiramiz» olib tashlandi — boshlangan kurs gridda birinchi («Davom ettirish» tugmasi bilan)
   const st = c => (c.tayyor && Object.keys(P[c.kod] || {}).length ? 2 : c.tayyor ? 1 : 0),
     F = [...L].sort((a, z) => st(z) - st(a));
-  const head =
-    '<header class="ak2-hd"><h1>Barcha kurslar</h1><label class="ak2-q">' +
-    ic2('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>', 18) +
-    '<input type="search" data-ak2q placeholder="Qidirish" value="' +
-    esc(AK2Q) +
-    '" aria-label="Kurslarni qidirish"></label></header>';
-  // 20.11 (egasi polli): ochiq kurslar — katta kartada; «tayyorlanmoqda» lar bitta «Tez orada» ostida ixcham ro'yxat, xabar tugmasi bitta
-  const open = F.filter(c => c.tayyor),
-    soon = F.filter(c => !c.tayyor),
+  // 09.12 (DOY-0043): kinozal — ekranda ochiq kurs, ostida hamma kurs afishasi
+  const soon = F.filter(c => !c.tayyor),
     wl = ak2Wl(),
-    all = soon.length && soon.every(c => wl.includes(c.kod));
-  const row = c => {
-    const n = (c.nom + ' ' + (c.nom_ru || '') + ' ' + c.yonalish).toLowerCase();
-    return (
-      '<li class="ak2-s" data-ak2n="' +
-      esc(n) +
-      '"' +
-      (AK2Q && !n.includes(AK2Q) ? ' hidden' : '') +
-      '><a href="#/akademiya/' +
-      c.kod +
-      '">' +
-      esc(c.nom) +
-      '</a><small>' +
-      (wl.includes(c.kod) ? AK2OK + ' ' : '') +
-      (c.modul ? c.modul + ' modul · ' : '') +
-      esc(c.davomiylik || '') +
-      '</small></li>'
-    );
-  };
-  return (
-    head +
-    '<div class="ak2-grid' +
-    (AK2Q ? ' q' : '') +
-    '">' +
-    open.map((c, i) => ak2Card(c, P, S, i)).join('') +
-    '</div>' +
-    (soon.length
-      ? '<details class="ak2-soon" open><summary>Tez orada <b>' +
-        soon.length +
-        '</b></summary><ul class="ak2-sl">' +
-        soon.map(row).join('') +
-        '</ul><button class="ak2-go' +
-        (all ? ' on' : '') +
-        '" data-ak2all="1" aria-pressed="' +
-        !!all +
-        '">' +
-        (all ? AK2OK + ' Kutyapsiz' : 'Yangi kurslar ochilganda xabar bering') +
-        '</button></details>'
-      : '') +
-    '<p class="ak2-none" hidden>Bunday kurs topilmadi.</p>'
-  );
+    all = soon.length && soon.every(c => wl.includes(c.kod)),
+    [e] = F,
+    mt = c => (c.modul ? `${c.modul} modul · ` : '') + esc(c.davomiylik || ''),
+    afisha = c => {
+      const n = esc(`${c.nom} ${c.nom_ru || ''} ${c.yonalish}`.toLowerCase());
+      return `<li data-ak2n="${n}"${AK2Q && !n.includes(AK2Q) ? ' hidden' : ''}><a href="#/akademiya/${c.kod}">${ak2Cover(c)}<b>${esc(c.nom)}</b><small>${c.tayyor ? (ak2Free(c) ? 'Bepul · ' : 'VIP · ') : wl.includes(c.kod) ? `${AK2OK} ` : ''}${mt(c)}</small>${ak2Proof(c, S)}</a></li>`;
+    };
+  return `${xona(
+    'kinozal',
+    'Kurslar',
+    `<a class="xn-e" href="#/akademiya/${e.kod}"><img src="/sayt/muqova/k-${esc(e.kod)}.jpg" alt=""><span><small>${mt(e)}</small><b>${esc(e.nom)}</b><em>${e.tayyor ? (Object.keys(P[e.kod] || {}).length ? 'Davom ettirish' : 'Kursni boshlash') : 'Batafsil'}</em></span></a>`,
+  )}<div class="xn-p"><div class="xn-ph"><h2>Hamma kurslar</h2><label class="ak2-q">${ic2('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>', 18)}<input type="search" data-ak2q placeholder="Qidirish" value="${esc(AK2Q)}" aria-label="Kurslarni qidirish"></label>${soon.length ? `<button class="ak2-go${all ? ' on' : ''}" data-ak2all="1" aria-pressed="${!!all}">${all ? `${AK2OK} Kutyapsiz` : 'Yangi kurs ochilsa, xabar bering'}</button>` : ''}</div><ul class="xn-a">${F.map(afisha).join('')}</ul><p class="ak2-none" hidden>Bunday kurs topilmadi.</p></div>`;
 }
 const ak2Min = all => all.reduce((a, d) => a + (+d.daqiqa || 0), 0);
 const ak2Hm = m => (m >= 60 ? Math.floor(m / 60) + ' soat ' : '') + (m % 60 ? (m % 60) + ' daqiqa' : '');
@@ -525,7 +451,7 @@ V.akademiya = a => {
       : ds
         ? ak2Lesson(kod, ds)
         : ak2Course(kod);
-  return pg10('ak2', '', body);
+  return pg10(body.includes('id="xn"') ? 'xn-w' : 'ak2', '', body);
 };
 V.kurs = a => V.akademiya(a);
 V.ekspert = () => {
@@ -538,13 +464,11 @@ document.addEventListener('input', e => {
   if (!t) return;
   AK2Q = t.value.trim().toLowerCase();
   let n = 0;
-  for (const c of document.querySelectorAll('.ak2-c, .ak2-s')) {
+  for (const c of document.querySelectorAll('[data-ak2n]')) {
     const on = !AK2Q || c.dataset.ak2n.includes(AK2Q);
     c.hidden = !on;
     n += on;
   }
-  document.querySelector('.ak2-grid')?.classList.toggle('q', !!AK2Q);
-  document.querySelector('.ak2-soon')?.toggleAttribute('open', true || !!AK2Q);
   const z = document.querySelector('.ak2-none');
   if (z) z.hidden = n > 0;
 });

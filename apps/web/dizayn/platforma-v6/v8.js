@@ -19,7 +19,7 @@ shell = () => {
   if (!tb || tb.querySelector('.nav8')) return;
   tb.insertAdjacentHTML(
     'afterbegin',
-    '<a class="brand8" href="#/" aria-label="Doyse"><svg class="lg18" width="30" height="26" viewBox="0 0 58 50" aria-hidden="true"><path d="M2 8a6 6 0 0 1 6-6h14l6 6h22a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z" fill="#F5B400"/><path d="M2 18h54" stroke="#D99A00" stroke-width="3"/></svg><span class="wm18">Doyse AI</span></a><nav class="nav8" aria-label="Asosiy menyu">' +
+    '<a class="brand8" href="#/" aria-label="Doyse"><svg class="lg18" width="30" height="26" viewBox="0 0 58 50" aria-hidden="true"><path d="M2 8a6 6 0 0 1 6-6h14l6 6h22a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z" fill="#F5B400"/><path d="M2 18h54" stroke="#D99A00" stroke-width="3"/></svg><span class="wm18">Doyse</span></a><nav class="nav8" aria-label="Asosiy menyu">' +
       NAV8.filter(n => n[0] !== 'profil')
         .map(n => '<a data-nav="' + n[0] + '" href="' + n[1] + '">' + n[2] + '</a>')
         .join('') +

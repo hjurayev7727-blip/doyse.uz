@@ -1,0 +1,801 @@
+/* 09.12.2026 (DOY-0043): bo'lim xonalari — kutubxona (Fanlar), imtihon zali, kinozal, auditoriya. Sahna va shisha: kampus.css. */
+.xn-h {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.xn .kmp-st {
+  --r: 16 / 9;
+  --yy: 50%;
+  top: var(--yy);
+  right: 50%;
+  translate: 50% calc(var(--yy) * -1);
+  container-type: inline-size;
+}
+/* sahna ostidagi oq qog'oz */
+html:root:root body #vw .xn-p {
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 36px max(20px, 50vw - 580px) 48px !important;
+  background: #fff;
+}
+
+html:root body #vw .xn-p .kmp-b {
+  padding: 0;
+}
+html:root body #vw .xn-p .dsy-sh {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+html:root body #vw .xn-p .dsy-sh .dsy-tab {
+  display: grid;
+  place-items: center;
+  padding: 0 20px;
+  text-decoration: none;
+}
+
+/* ---------- pastki shisha tasma ---------- */
+.xn-bar {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  translate: -50%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-sizing: border-box;
+  width: min(1000px, 100% - 80px);
+  padding: 10px 10px 10px 28px;
+  border-radius: 38px;
+  color: #111;
+}
+.xn-bar > span {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+.xn-bar small {
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+.xn-bar b {
+  overflow: hidden;
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+html:root body #vw .xn-bar :is(a, button, input) {
+  box-sizing: border-box;
+  height: 54px;
+  margin: 0;
+  border-radius: 27px !important;
+  font-size: 1.0625rem;
+}
+html:root body #vw .xn-bar .dsy-code {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  background: none;
+  box-shadow: none;
+}
+html:root body #vw .xn-bar input {
+  width: 104px;
+  padding: 0 12px;
+  background: rgba(255, 255, 255, 0.85) !important;
+  text-align: center;
+}
+
+/* ---------- kutubxona: suratdagi sakkiz muqova ---------- */
+.xn-kutubxona .kmp-st {
+  --yy: 60%; /* keng ekranda kitoblar menyu va tasma orasida qoladi */
+}
+.xn-k {
+  --w: 13.1;
+  position: absolute;
+  left: calc(var(--x) * 1%);
+  top: calc(var(--y) * 1%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  width: calc(var(--w) * 1%);
+  height: calc(var(--h) * 1%);
+  padding: 2cqw 0.9cqw 1.7cqw 1.7cqw;
+  background:
+    url(/sayt/kampus/kutubxona.webp) calc(var(--x) * 100% / (100 - var(--w))) calc(var(--y) * 100% / (100 - var(--h))) /
+    calc(10000% / var(--w)) calc(10000% / var(--h));
+  color: #fff;
+  text-decoration: none;
+  transition:
+    scale 0.25s,
+    box-shadow 0.25s;
+}
+.xn-k:is(:nth-of-type(3), :nth-of-type(4), :nth-of-type(8)) {
+  color: #111;
+}
+.xn-k:is(:hover, :focus-visible) {
+  z-index: 1;
+  scale: 1.07;
+  box-shadow: 0 1.2cqw 2.4cqw rgba(50, 25, 0, 0.45);
+}
+.xn-k b {
+  font-size: 1.24cqw;
+  font-weight: 800;
+  line-height: 1.12;
+}
+.xn-k span {
+  font-size: 1.05cqw;
+  font-weight: 700;
+}
+html.kmpon body :is(.xn-k b, .xn-bar b, .xn-bar .dsy-b) {
+  --f-sys: Dg17, system-ui, sans-serif !important;
+  font-family: Dg17, system-ui, sans-serif !important;
+}
+
+@media (orientation: portrait) {
+  /* kitoblar ikki qator javonga sig'maydi: shu suratdan qirqilib, ikki ustunga teriladi */
+  html:root body #vw .xn-kutubxona {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 24px;
+    height: auto;
+    padding: 96px 20px 32px;
+    background: linear-gradient(#f3e6d2, #e2bd88);
+  }
+  .xn-kutubxona .kmp-st {
+    position: static;
+    display: grid;
+    --n: 4;
+    grid-template-columns: repeat(var(--n), 1fr);
+    gap: 24px 16px;
+    width: auto;
+    height: auto;
+    translate: none;
+  }
+  .xn-kutubxona .kmp-st img {
+    display: none;
+  }
+  .xn-k {
+    position: relative;
+    inset: auto;
+    width: auto;
+    height: auto;
+    aspect-ratio: 218 / 285;
+    padding: calc(15cqw / var(--n)) calc(5cqw / var(--n)) calc(13cqw / var(--n)) calc(13cqw / var(--n));
+    box-shadow: 0 10px 18px rgba(70, 40, 0, 0.3);
+  }
+  .xn-k b {
+    font-size: calc(8.8cqw / var(--n));
+  }
+  .xn-k span {
+    font-size: calc(7.6cqw / var(--n));
+  }
+  .xn-kutubxona .xn-bar {
+    position: relative;
+    inset: auto;
+    translate: none;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 18px;
+    border-radius: 30px;
+  }
+  .xn-kutubxona .xn-bar > span {
+    flex-basis: 100%;
+  }
+  .xn-kutubxona .xn-bar b {
+    white-space: normal;
+  }
+  html:root body #vw .xn-kutubxona .xn-bar > a {
+    flex: 1;
+  }
+}
+@media (orientation: portrait) and (max-width: 600px) {
+  .xn-kutubxona .kmp-st {
+    --n: 2;
+  }
+}
+
+/* ---------- sahna ustidagi katta tugma ---------- */
+html:root body #vw .xn-w {
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.xn-go {
+  position: absolute;
+  left: 50%;
+  bottom: 26px;
+  translate: -50%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 68px;
+  padding: 0 44px;
+  border: 0;
+  border-radius: 34px;
+  background: #ffc800;
+  color: #111;
+  font-size: 1.375rem;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 10px 28px rgba(60, 35, 0, 0.35);
+  cursor: pointer;
+}
+.xn-go:hover {
+  background: #ffd42e;
+}
+.xn-go svg {
+  width: 26px;
+  height: 26px;
+}
+
+/* juda keng ekranda doska menyu ostida qolmaydi */
+.xn-imtihon .kmp-st {
+  --yy: 42%;
+}
+.xn-kinozal .kmp-st {
+  --yy: 30%;
+}
+.xn-auditoriya .kmp-st {
+  --yy: 15%;
+}
+
+/* ---------- imtihon zali ---------- */
+.xn-t,
+.xn-v {
+  position: absolute;
+  box-sizing: border-box;
+  color: #111;
+}
+.xn-t {
+  left: 25.5%;
+  top: 15%;
+  width: 49%;
+  height: 23.5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  text-align: center;
+}
+.xn-t :is(span, button) {
+  display: grid;
+  padding: 0.5cqw 1cqw;
+  border: 0;
+  border-radius: 1.2cqw;
+  background: none;
+  color: inherit;
+  cursor: inherit;
+}
+.xn-t button {
+  cursor: pointer;
+}
+.xn-t button:hover {
+  background: rgba(255, 200, 0, 0.35);
+}
+.xn-t b {
+  font-size: 3cqw;
+  line-height: 1;
+}
+.xn-t :is(small, p) {
+  margin: 0.4cqw 0 0;
+  font-size: 1.15cqw;
+  font-weight: 700;
+}
+.xn-tg {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+}
+html:root:root:root:root:root:root body #vw .xn-tg h1 {
+  margin: 0;
+  font-size: 2.4cqw !important;
+  font-weight: 800 !important;
+  line-height: 1.1 !important;
+}
+.xn-v {
+  left: calc(10.7% + 28.9% * var(--i));
+  top: 54.6%;
+  width: 20.8%;
+  height: 25.6%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.6cqw;
+  border: 0;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+.xn-v {
+  --c: max(1.6cqw, 39.3cqw - 50vw + 24px); /* 4:3 ekranda chetki varaq qirqiladi, yozuvi ichkarida qoladi */
+}
+.xn-v[data-i='0'] {
+  padding-left: var(--c);
+}
+.xn-v[data-i='2'] {
+  padding-right: var(--c);
+}
+.xn-v i {
+  display: grid;
+  place-items: center;
+  width: 3.4cqw;
+  height: 3.4cqw;
+  margin-bottom: auto;
+  border-radius: 50%;
+  background: #f1ede4;
+}
+.xn-v i svg {
+  width: 55%;
+  height: 55%;
+}
+.xn-v.cur i {
+  background: #ffc800;
+}
+.xn-v.dn i {
+  background: #1f9d55;
+  color: #fff;
+}
+.xn-v b {
+  font-size: 1.75cqw;
+  line-height: 1.1;
+}
+.xn-v small {
+  margin-top: 0.5cqw;
+  font-size: 1.15cqw;
+  font-weight: 600;
+}
+.xn-v:is(:hover, .ab-flash) b {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+}
+
+/* ---------- kinozal ---------- */
+.xn-e {
+  position: absolute;
+  left: 20.9%;
+  top: 13.4%;
+  width: 58.2%;
+  height: 58.2%;
+  overflow: hidden;
+  color: #fff;
+  text-decoration: none;
+}
+.xn-e img {
+  object-fit: cover !important;
+  object-position: 50% 25%;
+  transition: scale 0.6s;
+}
+.xn-e:hover img {
+  scale: 1.04;
+}
+.xn-e span {
+  position: absolute;
+  inset: auto 0 0;
+  display: grid;
+  justify-items: start;
+  gap: 0.6cqw;
+  padding: 8cqw 2.4cqw 2.2cqw;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.82));
+}
+.xn-e small {
+  font-size: 1.25cqw;
+  font-weight: 700;
+}
+.xn-e b {
+  font-size: 3.4cqw;
+  line-height: 1.05;
+}
+.xn-e em {
+  display: grid;
+  place-items: center;
+  min-height: max(48px, 3.8cqw);
+  margin-top: 0.6cqw;
+  padding: 0 2.4cqw;
+  border-radius: 99px;
+  background: #ffc800;
+  color: #111;
+  font-size: max(1rem, 1.3cqw);
+  font-style: normal;
+  font-weight: 800;
+}
+.xn-ph {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+html:root body #vw .xn-ph h2 {
+  flex: 1;
+  margin: 0;
+  font-size: 1.75rem !important;
+}
+html:root body #vw .xn-ph .ak2-go {
+  width: auto;
+  margin: 0;
+  padding: 0 22px;
+}
+.xn-a {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 30px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.xn-a a {
+  display: grid;
+  gap: 4px;
+  color: #111;
+  text-decoration: none;
+}
+html:root body #vw .xn-a .ak2-cv {
+  margin-bottom: 8px;
+  border: 0;
+  border-radius: 22px;
+}
+.xn-a b {
+  font-size: 1.125rem;
+  line-height: 1.2;
+}
+.xn-a a > small {
+  font-size: 0.9375rem;
+}
+
+/* ---------- auditoriya: hamma band doskada ---------- */
+html:root body #vw .stu-app:has(.xn) {
+  display: block;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.xn-d {
+  position: absolute;
+  /* tor ekranda sahna chetlari qirqiladi: matn menyu tagiga kirmaydi */
+  left: max(15.5%, 50% - 50vw + 228px);
+  right: max(13%, 50% - 50vw + 24px);
+  top: 13%;
+  height: 65%;
+  overflow: auto;
+  color: #fff;
+  scrollbar-color: rgba(255, 255, 255, 0.4) transparent;
+}
+.xn .stu-nav {
+  position: absolute;
+  left: max(24px, 5.5vw - 90px);
+  top: 50%;
+  translate: 0 -50%;
+  padding: 12px;
+  border-radius: 30px;
+}
+.xn .stu-nav button {
+  min-height: 52px;
+  border-radius: 20px;
+}
+html.kmpon
+  body
+  :is(.xn-go, .xn-t :is(b, h1), .xn-v b, .xn-e :is(b, em), .xn-a b, .xn-ph h2, .xn-d h1, .stu-nav button) {
+  --f-sys: Dg17, system-ui, sans-serif !important;
+  font-family: Dg17, system-ui, sans-serif !important;
+}
+
+/* doskadagi yozuv bo'r bilan yozilgandek: oq qog'ozsiz */
+html:root:root body #vw .xn-d h1 {
+  color: #fff !important;
+  font-size: 2.75rem !important;
+  font-weight: 800 !important;
+}
+html:root:root body #vw .xn-d :is(.stu-ask, .stu-last) {
+  border-radius: 22px !important;
+  background: rgba(255, 255, 255, 0.13) !important;
+  box-shadow: none !important;
+  color: #fff;
+}
+html:root:root body #vw .xn-d .stu-ask input {
+  color: #fff !important;
+  font-size: 1.375rem;
+  font-weight: 600;
+}
+html:root:root body #vw .xn-d .stu-ask input::placeholder {
+  color: rgba(255, 255, 255, 0.75);
+}
+html:root:root body #vw .xn-d .stu-last :is(b, small) {
+  color: #fff;
+}
+html:root:root body #vw .xn-d .stu-last b {
+  font-size: 1.1875rem;
+}
+html:root:root body #vw .xn-d .stu-b.stu-nv {
+  background: #ffc800 !important;
+  color: #111 !important;
+}
+html:root:root body #vw .xn-d .stu-tab {
+  background: rgba(255, 255, 255, 0.13) !important;
+  color: #fff !important;
+  font-size: 1rem;
+}
+html:root:root body #vw .xn-d .stu-tab.stu-on {
+  background: #fff !important;
+  color: #111 !important;
+}
+html:root:root body #vw .xn-d .stu-tl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 28px;
+  max-height: none;
+  border-radius: 0;
+  background: none;
+}
+html:root:root body #vw .xn-d .stu-tl button {
+  padding: 10px 4px;
+  border-color: rgba(255, 255, 255, 0.22);
+  color: #fff;
+  font-size: 1.125rem;
+}
+html:root:root body #vw .xn-d .stu-tl button:hover {
+  background: none;
+  color: #ffd84a;
+}
+html:root:root body #vw .xn-d .stu-tl small {
+  color: rgba(255, 255, 255, 0.8);
+}
+html:root:root body #vw .xn-d > :is(.stu-mu, .stu-near, .stu-sum, .stu-pick) {
+  color: #fff;
+}
+html:root:root body #vw .xn-d {
+  grid-auto-rows: max-content;
+  grid-template-columns: minmax(0, 1fr);
+}
+html:root:root body #vw .xn-d :is(.stu-mu, .stu-pick > b) {
+  color: #fff;
+  font-size: 1.125rem;
+}
+html:root:root body #vw .xn-d :is(.stu-onair, .stu-ai) {
+  border: 0;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.13) !important;
+  box-shadow: none !important;
+  color: #fff;
+}
+html:root:root body #vw .xn-d .stu-sum .stu-chip {
+  background: rgba(255, 255, 255, 0.13);
+  color: #fff;
+}
+html:root:root body #vw .xn-d .bk10 {
+  position: static;
+  justify-self: start;
+}
+html:root:root body #vw .xn-d .stu-edh {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+html:root:root body #vw .xn-d .stu-edh h1 {
+  font-size: 2.125rem !important;
+}
+/* afishada suratning o'zi yetadi, nomi ostida */
+.xn-a :is(.ak2-cvn, .ak2-cvt) {
+  display: none;
+}
+html:root body #vw .xn-a .ak2-cv::after {
+  display: none;
+}
+
+@media (orientation: portrait) {
+  /* kinozal: ekran eniga sig'adi */
+  .xn-kinozal {
+    height: calc(156vw * 9 / 16 + 40px);
+    min-height: 0;
+    background: linear-gradient(90deg, #c8bfb4, #b4a99c); /* shift rangi */
+  }
+  .xn-kinozal .kmp-st {
+    --w: 156vw;
+    --yy: 100%;
+  }
+  .xn-e b {
+    font-size: 4cqw;
+  }
+  .xn-e small {
+    font-size: 2cqw;
+  }
+  /* imtihon varaqlari va doska: suratsiz, ustma-ust */
+  html:root body #vw :is(.xn-imtihon, .xn-auditoriya) {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    height: auto;
+    min-height: 0;
+    padding: 96px 20px 28px;
+    background: linear-gradient(#f3e6d2, #e2bd88);
+  }
+  :is(.xn-imtihon, .xn-auditoriya) .kmp-st {
+    position: static;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    width: auto;
+    height: auto;
+    translate: none;
+    container-type: normal;
+  }
+  :is(.xn-imtihon, .xn-auditoriya) .kmp-st > img {
+    display: none;
+  }
+  :is(.xn-t, .xn-v, .xn-d, .xn .stu-nav, .xn-go) {
+    position: relative;
+    inset: auto;
+    width: auto;
+    height: auto;
+    translate: none;
+  }
+  .xn-go {
+    justify-content: center;
+  }
+  .xn-t b {
+    font-size: 2rem;
+  }
+  .xn-t :is(small, p) {
+    margin-top: 4px;
+    font-size: 1rem;
+  }
+  html:root:root:root:root:root:root body #vw .xn-tg h1 {
+    font-size: 2rem !important;
+  }
+  .xn-v {
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    column-gap: 16px;
+    --c: 20px;
+    padding: 18px 20px;
+    border-radius: 6px;
+    background: #fff;
+    box-shadow: 0 8px 18px rgba(70, 40, 0, 0.18);
+  }
+  .xn-v i {
+    grid-row: span 2;
+    width: 48px;
+    height: 48px;
+    margin: 0;
+  }
+  .xn-v b {
+    font-size: 1.25rem;
+  }
+  .xn-v small {
+    margin: 2px 0 0;
+    font-size: 1rem;
+  }
+  .xn-auditoriya .stu-nav {
+    order: -1;
+    box-sizing: border-box;
+    max-width: 100%;
+  }
+  .xn-d {
+    padding: 24px 20px;
+    border: 10px solid #c08a4c;
+    border-radius: 14px;
+    background: #23533f;
+  }
+}
+@media (orientation: portrait) and (min-width: 601px) {
+  html:root body #vw .xn-auditoriya .stu-nav {
+    display: flex;
+    flex-direction: row;
+  }
+  html:root body #vw .xn-auditoriya .stu-nav button {
+    flex: 1;
+    justify-content: center;
+  }
+}
+@media (max-width: 800px) {
+  html:root:root body #vw .xn-d .stu-tl {
+    grid-template-columns: 1fr;
+  }
+  html:root:root body #vw .xn-d h1 {
+    font-size: 2rem !important;
+  }
+}
+@media (max-width: 600px) {
+  html:root:root body #vw .xn-d .stu-ask {
+    flex-wrap: wrap;
+  }
+  html:root:root body #vw .xn-d .stu-ask > * {
+    flex: 1 0 100%;
+  }
+  html:root:root body #vw .xn-d .stu-pick .stu-tab {
+    white-space: normal;
+  }
+}
+html:root:root body #vw .xn-d .stu-near button {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: start;
+  gap: 2px;
+}
+
+/* ---------- Sertifikat: zal ostidagi qog'oz ---------- */
+html:root:root body #vw .xn-p.abx {
+  min-height: 100vh; /* yorliq almashganda sahifa sakramaydi */
+}
+html:root:root body #vw .xn-p .ab-tabs button {
+  min-height: 48px;
+  padding: 0 24px;
+  font-size: 1.0625rem;
+}
+/* yorliq nomi yetarli, sarlavha takrorlanmaydi */
+html:root:root body #vw .xn-p .ab-tabs ~ .ab-sec > .ab-sh {
+  display: none;
+}
+html:root:root body #vw .xn-p .ab-bz {
+  padding: 0;
+  box-shadow: none !important;
+}
+html:root:root body #vw .xn-p .ab-wk h3 {
+  margin: 26px 0 12px;
+  font-size: 1.375rem;
+}
+html:root:root body #vw .xn-p .ab-wr {
+  padding: 16px 20px;
+  border: 0;
+  border-radius: 22px;
+  background: #f6f3ec;
+}
+html:root:root body #vw .xn-p :is(.ab-wr, .ab-tl, .ab-pc, .ab-tk) b {
+  font-size: 1.1875rem;
+}
+html:root:root body #vw .xn-p :is(.ab-wr, .ab-tl, .ab-pc, .ab-mh2) small {
+  font-size: 1rem;
+}
+html:root:root body #vw .xn-p .ab-tls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+  margin-top: 26px;
+}
+html:root:root body #vw .xn-p .ab-tl {
+  padding: 20px;
+  border-radius: 22px !important;
+  background-color: #f6f3ec !important;
+  box-shadow: none !important;
+}
+html:root:root body #vw .xn-p .ab-yana {
+  margin-top: 26px;
+}
+html:root:root body #vw .xn-p .ab-yana .ab-b {
+  padding: 0 20px;
+  background: #f6f3ec !important;
+  font-size: 1.0625rem;
+}
+html:root:root body #vw .xn-p .ab-tk {
+  min-height: 96px;
+  border: 0;
+  border-radius: 22px;
+  background: #f6f3ec;
+  box-shadow: none;
+}
+html:root:root body #vw .xn-p .ab-tk::before {
+  display: none;
+}
+html:root:root body #vw .xn-p .ab-tk {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+html:root:root body #vw .xn-p .ab-tk > * {
+  position: static;
+}
+
+/* telefondagi pastki menyu: yashil doska va suratlar ustida ham o'qiladi */
+html:root body .bb14 {
+  --lg-a-s: 0.92;
+  --lg-a-b: 0.92;
+  --lg-a-c: 0.92;
+}

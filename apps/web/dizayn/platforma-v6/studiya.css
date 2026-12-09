@@ -1126,7 +1126,7 @@
 }
 .stu-ef .stu-rail button.stu-on {
   opacity: 1;
-  background: var(--c);
+  background: var(--c, #1d1c19);
   color: #fff;
   box-shadow:
     0 1px 2px rgba(0, 0, 0, 0.06),

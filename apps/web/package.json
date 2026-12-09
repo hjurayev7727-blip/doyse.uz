@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "build": "python3 dizayn/platforma-v6/build_site.py",
-    "test": "node test/ldr-telefon.mjs"
+    "test": "node test/ldr-telefon.mjs && node test/yaqin.mjs"
   },
   "dependencies": {
     "@doyse/ui": "*"

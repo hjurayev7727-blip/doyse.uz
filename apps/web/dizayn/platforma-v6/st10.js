@@ -309,7 +309,8 @@ function back10() {
     !e ||
     !k ||
     FS10.test(location.hash) ||
-    e.querySelector('.bk10,.bc3') ||
+    e.querySelector('.bk10,.bc3,.stu-ef') || // doska: o'z «Chiqish»i bor, qo'shimcha qator to'rni surib yuboradi
+    e.matches?.('.stu-ef') ||
     ((S.length === 1 || k === 'talaba') && /^(abituriyent|talaba|ustoz|ekspert|profil|reyting|akademiya|kurs)$/.test(k))
   )
     return; // talaba tablari — orqaga tugmasiz

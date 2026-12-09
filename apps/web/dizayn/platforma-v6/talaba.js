@@ -64,7 +64,6 @@
     XUL = {},
     EFT = 0,
     EFS = null;
-  const rkI = () => Math.max(0, Math.min(3, RANKS.indexOf(rankOf(ME.xp || 0))));
   const fanN = id => esc((FANS[id] || [id])[0]);
   const tpOf = k => TPK[k];
   const tpSg = t => [
@@ -107,224 +106,7 @@
     });
   }
 
-  /* ----- izometrik kabinet (namuna v3): xona unvonga qarab boyiydi ----- */
   const NV = 'stroke="#1D1C19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"';
-  const pt = (x, y, z = 0) => [260 + (x - y) * 0.866, 210 + (x + y) * 0.5 - z];
-  const pts = a =>
-    a
-      .map(p =>
-        pt(...p)
-          .map(v => v.toFixed(1))
-          .join(','),
-      )
-      .join(' ');
-  const pg = (a, f, o = '') => `<polygon points="${pts(a)}" fill="${f}" ${NV} ${o}/>`;
-  const ln = (a, b, o = '') => {
-    const p = pt(...a),
-      q = pt(...b);
-    return `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" ${NV} ${o}/>`;
-  };
-  const bx = (x, y, z, w, d, h, t, l, r) =>
-    pg(
-      [
-        [x, y + d, z],
-        [x + w, y + d, z],
-        [x + w, y + d, z + h],
-        [x, y + d, z + h],
-      ],
-      l,
-    ) +
-    pg(
-      [
-        [x + w, y, z],
-        [x + w, y + d, z],
-        [x + w, y + d, z + h],
-        [x + w, y, z + h],
-      ],
-      r,
-    ) +
-    pg(
-      [
-        [x, y, z + h],
-        [x + w, y, z + h],
-        [x + w, y + d, z + h],
-        [x, y + d, z + h],
-      ],
-      t,
-    );
-  const at = (x, y, z) => {
-    const p = pt(x, y, z);
-    return `left:${(p[0] / 5.2).toFixed(2)}%;top:${(p[1] / 5.2).toFixed(2)}%`;
-  };
-  const CUP = `<path d="M26 14h48v26a24 24 0 0 1-48 0z" fill="#F5B400" ${NV} stroke-width="8"/><path d="M26 22H10c0 16 8 24 18 24M74 22h16c0 16-8 24-18 24" fill="none" ${NV} stroke-width="8"/><path d="M50 64v16M32 100h36l-5-20H37z" fill="#C98F00" ${NV} stroke-width="8"/>`;
-  function room(rk, live, ust) {
-    const BC = ['#F5B400', '#B4231B', '#625D55', '#12A27A', '#F97316', '#1E9E57', '#D9D4CB', '#E5484D'],
-      nb = [4, 6, 8, 8][rk];
-    const books = [4, 62, 120]
-      .map((z0, r) =>
-        Array.from({ length: nb }, (_, k) => {
-          const y = 24 + k * 14,
-            h = 36 + ((k + r) % 3) * 6;
-          return pg(
-            [
-              [33, y, z0],
-              [33, y + 11, z0],
-              [33, y + 11, z0 + h],
-              [33, y, z0 + h],
-            ],
-            BC[(k + r * 3) % 8],
-            'stroke-width="2"',
-          );
-        }).join(''),
-      )
-      .join('');
-    const lamp = pt(232, 152, 138),
-      sc = pt(150, 140, 82),
-      cup = pt(268, 258, 62),
-      kn = pt(260, 0, 72),
-      ck = pt(170, 0, 158),
-      dp = pt(100, 0, 132),
-      pl = pt(274, 30, 30);
-    const back = `<svg class="dsy-rs" viewBox="0 0 520 520" aria-hidden="true">${pg(
-      [
-        [0, 0],
-        [300, 0],
-        [300, 300],
-        [0, 300],
-      ],
-      '#EBD3A0',
-    )}${[60, 120, 180, 240].map(v => ln([v, 0], [v, 300], 'stroke="#D9BC80" stroke-width="2"')).join('')}
-   ${pg(
-     [
-       [0, 0, 0],
-       [0, 300, 0],
-       [0, 300, 200],
-       [0, 0, 200],
-     ],
-     '#FFF7E1',
-   )}${pg(
-     [
-       [0, 0, 0],
-       [300, 0, 0],
-       [300, 0, 200],
-       [0, 0, 200],
-     ],
-     '#FFEBBD',
-   )}
-   ${pg(
-     [
-       [0, 160, 78],
-       [0, 262, 78],
-       [0, 262, 168],
-       [0, 160, 168],
-     ],
-     '#E7E5E3',
-   )}${ln([0, 211, 78], [0, 211, 168])}${ln([0, 160, 123], [0, 262, 123])}
-   ${pg(
-     [
-       [205, 0, 0],
-       [272, 0, 0],
-       [272, 0, 152],
-       [205, 0, 152],
-     ],
-     live ? '#FFF1C9' : '#C98F00',
-   )}${
-     live
-       ? ''
-       : pg(
-           [
-             [214, 0, 12],
-             [263, 0, 12],
-             [263, 0, 140],
-             [214, 0, 140],
-           ],
-           '#D9A441',
-           'stroke-width="2"',
-         ) + `<circle cx="${kn[0]}" cy="${kn[1]}" r="4" fill="#1D1C19"/>`
-   }
-   <circle cx="${ck[0]}" cy="${ck[1]}" r="15" fill="#fff" ${NV}/><path d="M${ck[0]} ${ck[1] - 8}v8l6 4" fill="none" ${NV} stroke-width="2.5"/>
-   ${
-     rk >= 1
-       ? pg(
-           [
-             [68, 0, 104],
-             [132, 0, 104],
-             [132, 0, 162],
-             [68, 0, 162],
-           ],
-           '#C98F00',
-         ) +
-         pg(
-           [
-             [75, 0, 111],
-             [125, 0, 111],
-             [125, 0, 155],
-             [75, 0, 155],
-           ],
-           '#fff',
-           'stroke-width="2"',
-         ) +
-         `<circle cx="${dp[0]}" cy="${dp[1] + 6}" r="6" fill="#B4231B"/>` +
-         pg(
-           [
-             [70, 96],
-             [278, 96],
-             [278, 282],
-             [70, 282],
-           ],
-           '#F5B400',
-           'opacity=".9"',
-         ) +
-         pg(
-           [
-             [84, 110],
-             [264, 110],
-             [264, 268],
-             [84, 268],
-           ],
-           'none',
-           'stroke="#fff" stroke-width="3" stroke-dasharray="8 8"',
-         )
-       : ''
-   }
-   ${bx(3, 20, 0, 30, 124, 178, '#E7B95A', '#B9822B', '#FFF7E1')}${books}${ln([33, 20, 58], [33, 144, 58])}${ln([33, 20, 116], [33, 144, 116])}
-   ${bx(262, 18, 0, 24, 24, 28, '#F09458', '#B95C28', '#E07A3F')}<g ${NV} fill="#3FA85A"><ellipse cx="${pl[0]}" cy="${pl[1] - 22}" rx="9" ry="22"/><ellipse cx="${pl[0] - 14}" cy="${pl[1] - 12}" rx="8" ry="18" transform="rotate(-32 ${pl[0] - 14} ${pl[1] - 12})"/><ellipse cx="${pl[0] + 14}" cy="${pl[1] - 12}" rx="8" ry="18" transform="rotate(32 ${pl[0] + 14} ${pl[1] - 12})"/></g>
-   ${bx(168, 78, 0, 54, 36, 42, '#7A756A', '#504D46', '#625D55')}${bx(168, 72, 42, 54, 8, 66, '#7A756A', '#504D46', '#625D55')}</svg>`;
-    const front = `<svg class="dsy-rs dsy-fr" viewBox="0 0 520 520" aria-hidden="true">${bx(110, 124, 0, 8, 84, 74, '#C98F00', '#9A6A1E', '#B9822B')}${bx(262, 124, 0, 8, 84, 74, '#C98F00', '#9A6A1E', '#B9822B')}${pg(
-      [
-        [118, 208, 22],
-        [262, 208, 22],
-        [262, 208, 74],
-        [118, 208, 74],
-      ],
-      '#C98F00',
-    )}
-   ${bx(104, 118, 74, 172, 96, 9, '#F0C56B', '#B9822B', '#C98F00')}${bx(122, 160, 83, 52, 38, 5, '#F5B400', '#C98F00', '#D9A300')}${bx(127, 163, 88, 52, 38, 5, '#1D1C19', '#000', '#32302c')}${pg(
-     [
-       [136, 168, 93.5],
-       [170, 168, 93.5],
-       [170, 193, 93.5],
-       [136, 193, 93.5],
-     ],
-     '#fff',
-     'stroke-width="2"',
-   )}
-   ${pg(
-     [
-       [244, 134, 83],
-       [262, 134, 83],
-       [262, 152, 83],
-       [244, 152, 83],
-     ],
-     '#1D1C19',
-   )}${ln([253, 143, 84], [253, 143, 128])}${ln([253, 143, 128], [236, 150, 140])}
-   <polygon class="dsy-glow" points="${lamp[0] - 14},${lamp[1] + 6} ${lamp[0] + 14},${lamp[1] + 6} ${lamp[0] + 44},${lamp[1] + 62} ${lamp[0] - 44},${lamp[1] + 62}" fill="#FFE08A" opacity=".7"/><path d="M${lamp[0] - 16} ${lamp[1] + 8}l8-18h16l8 18z" fill="#F5B400" ${NV}/>
-   ${bx(222, 186, 83, 11, 11, 13, '#fff', '#D9D9D9', '#EEE')}${rk >= 1 ? bx(176, 182, 83, 28, 11, 9, '#A8703A', '#6E4416', '#8A5A1E') : ''}
-   ${rk >= 2 ? `<g transform="translate(${sc[0]} ${sc[1]})" ${NV} fill="#F5B400"><path d="M0 0v-52M-26 -46h52" fill="none" stroke-width="4"/><circle cx="0" cy="-52" r="4"/><path d="M-26 -46l-9 20h18zM26 -46l-9 20h18z" fill="none" stroke-width="2"/><path d="M-37 -26h22a11 7 0 0 1-22 0zM15 -26h22a11 7 0 0 1-22 0z"/><path d="M-10 0h20l-3 -6h-14z"/></g>` : ''}
-   ${rk >= 3 ? bx(250, 236, 0, 36, 48, 62, '#E7B95A', '#B9822B', '#D9A441') + `<g transform="translate(${cup[0] - 16} ${cup[1] - 38}) scale(.32)">${CUP}</g>` : ''}</svg>`;
-    return `<div class="dsy-rm">${back}${live && ust ? `<div class="dsy-pp dsy-tc" style="${at(238, 6, -22)}"><b>${esc(ust)}</b>${A.per(ust, 'togri', 80, 1)}</div><svg class="dsy-bell" style="${at(196, 0, 176)}" viewBox="0 0 40 46"><path d="M8 32V20a12 12 0 0 1 24 0v12l4 5H4z" fill="#F5B400" ${NV}/><circle cx="20" cy="41" r="4" fill="#1D1C19"/></svg>` : ''}
-   <div class="dsy-pp dsy-me" style="${at(196, 96, 72)}">${A.per(ME.name || 'Doysecha', live ? 'togri' : 'salom', 120, 1)}</div>${front}</div>`;
-  }
   let IMP = 0;
   const imp = (txt, cls = '') => {
     const id = 'dsyim' + ++IMP;
@@ -342,7 +124,6 @@
         h: esc(L.nm),
         chips: `<span class="dsy-chip dsy-live">Efirda</span><span class="dsy-chip">${L.i + 1} / ${L.n} bosqich</span>`,
         cta: `<a class="dsy-b dsy-lg dsy-rd" href="#/live/${L.code}">${ic('play')} Darsga kirish</a>`,
-        live: 1,
       };
     const T0 = DY.runs
       .flatMap(r => (r.tasks || []).filter(t => t.open && t.best == null).map(t => ({ ...t, r })))
@@ -353,7 +134,6 @@
         h: esc(T0.r.nm),
         chips: `<span class="dsy-chip dsy-due">${ic('bell', 15)} ${until(T0.until)}</span>${T0.r.ust ? `<span class="dsy-chip">${esc(T0.r.ust)}</span>` : ''}`,
         cta: `<a class="dsy-b dsy-lg" href="${tsk(T0)}">${ic('play')} Vazifani bajarish</a><a class="dsy-b dsy-wh" href="#/talaba/dosye/r${T0.r.id}">Dosyeni koʻrish</a>`,
-        ust: T0.r.ust,
       };
     const p = autoPick(),
       t = p?.[0] || nextTopic();
@@ -374,21 +154,12 @@
       };
     const d = tpProg(t);
     return {
-      tab: d[0] ? 'Davom etish' : 'Boshlaymiz',
+      tab: fanN(t.fan),
       h: esc(t.title),
       chips: `<span class="dsy-chip">${fanN(t.fan)}</span>${d[1] ? `<span class="dsy-chip dsy-ok">${Math.round((d[0] / d[1]) * 100)}%</span>` : ''}`,
       cta: `<a class="dsy-b dsy-lg" href="#/talaba/dosye/t${t.k}">${ic('play')} ${d[0] ? 'Davom etamiz' : 'Boshlaymiz'}</a>`,
     };
   }
-  // 18.11: «Mashq maydoni» kartalariga mavjud 3D bannerlar (sayt/r17/b-*.webp)
-  const PLIM = {
-    '#/mashq-blits': 'b-mashq-blits',
-    '#/mashq-aqlli': 'b-mashq-aqlli',
-    '#/duel': 'b-duel',
-    '#/imtihon': 'b-imtihon',
-    '#/kunlik': 'b-vazifa',
-    '#/kashf': 'b-kashf',
-  };
   const mini = L =>
     `<div class="dsy-mini">${L.map(s => `<i class="${s.done ? 'dsy-d' : ''}" style="--c:var(--dsy-${s.t})"></i>`).join('')}</div>`;
   function folders(cl) {
@@ -433,20 +204,18 @@
       return `<p class="dsy-mu">${cl ? 'Hali yopilgan dosye yoʻq.' : 'Ochiq dosye yoʻq — fanlardan mavzu tanlang.'}</p>`;
     return `<div class="dsy-row">${L.map(f => `<a class="dsy-card dsy-hv dsy-fol${cl ? ' dsy-cl' : ''}" href="${f.h}" data-tab="${esc(f.tab)}"${f.dark ? ' style="--c:#1D1C19;--tc:#fff"' : ''}><div class="dsy-cv${f.fid ? ' dsy-im' : ''}" style="--fc:${f.c}${f.fid ? `;--im:url(/sayt/muqova/${f.fid}.webp?v=${IMH})` : ''}">${ic(f.ic, 92)}<span>${esc(f.fan)}</span></div>${cl ? imp('YOPILDI', 'dsy-ink') : ''}<h3>${f.nm}</h3>${mini(f.L)}<div class="dsy-ft">${f.foot}<span class="dsy-b dsy-sm${cl ? ' dsy-wh' : ''}">Ochish</span></div></a>`).join('')}</div>`;
   }
-  // 20.11 (24-poll 1–12): Sahna → 4 fan + «Hamma fanlar» → Mashq maydoni → Dosyelarim (bo'sh bo'lsa yashirin). Raqamlar, Natijalarim va «Yana» qatori — profilda/olib tashlandi
+  // 09.12 (DOY-0043): kutubxona javoni — har fan bitta kitob (suratdagi 8 muqova), pastda davom etish va kod; ostida Mashq maydoni va Dosyelarim
   function stol(anc) {
     if (!DY) dyLoad();
     const g = stage(),
       O = (STATS.fans || []).filter(f => f.st === 'open');
-    const F = [...O].sort((x, y) => fanPct(y.id) - fanPct(x.id) || (x.kurs || 1) - (y.kurs || 1)).slice(0, 4),
-      f = F.find(x => x.id === DY?.fan); // faollik bo'yicha, keyin 1-kurs
+    const F = [...O].sort((x, y) => fanPct(y.id) - fanPct(x.id) || (x.kurs || 1) - (y.kurs || 1)).slice(0, 7); // faollik bo'yicha, keyin 1-kurs
     const PL = [
-      ['#F97316', 'blits', 'Blits', '#/mashq-blits'],
-      ['#625D55', 'brain', 'Aqlli mashq', '#/mashq-aqlli'],
-      ['#B4231B', 'duel', 'Duel', '#/duel'],
-      ['#12A27A', 'nazorat', 'Fan imtihoni', '#/imtihon'],
-      ['#F5B400', 'fire', 'Kun testi', '#/kunlik'],
-      ['#1D1C19', 'all', 'Hamma oʻyinlar', '#/kashf'],
+      ['mashq-blits', 'Blits'],
+      ['mashq-aqlli', 'Aqlli mashq'],
+      ['duel', 'Duel'],
+      ['imtihon', 'Fan imtihoni'],
+      ['kunlik', 'Kun testi', 'vazifa'],
     ];
     const dos = DY?.wait
       ? ''
@@ -461,28 +230,24 @@
             )
             .join('')}</div></div>${folders(!!DY.cl)}</section>`
         : '';
-    if (anc) setTimeout(() => document.getElementById('dsy-' + anc)?.scrollIntoView(), 60);
-    return `<div class="dsy">
-  <div class="dsy-w"><section id="dsy-sahna" class="dsy-sec0"><div class="dsy-stage">
-    <div class="dsy-scr" data-tab="${g.tab}"><h1>${g.h}</h1><div class="dsy-meta">${g.chips}</div><div class="dsy-cta">${g.cta}</div>
-     <form class="dsy-code" data-dsy="kod"><input name="kod" maxlength="6" autocomplete="off" autocapitalize="characters" placeholder="KOD" aria-label="Dars, seminar yoki sinf kodi"><button class="dsy-b dsy-nv">Kirish</button></form></div>
-    ${room(rkI(), !!g.live, g.ust || '')}</div></section>
-  <section id="dsy-fanlar"><div class="dsy-sh"><h2>Fanlar</h2></div><div class="dsy-grid dsy-g5">${F.map(x => {
-    const pc = fanPct(x.id);
-    return `<button class="dsy-card dsy-hv dsy-fan${f === x ? ' dsy-on' : ''}" data-dsy="fan" data-k="${x.id}"><div class="dsy-fcv" style="--c:${fanColor(x.id)}">${cov12(x.id, fanColor(x.id), fanIcon(x.id, 40))}</div><h3>${fanN(x.id)}</h3><div class="dsy-bar"><i style="width:${pc}%"></i></div><span class="dsy-mu">${fanTopics(x.id).length} mavzu · ${pc}%</span></button>`;
-  }).join('')}
-    <a class="dsy-card dsy-hv dsy-pl dsy-all" href="#/fanlar"><i style="--c:#1D1C19">${ic('all', 34)}</i><b>Hamma fanlar</b><span class="dsy-mu">${O.length} fan</span></a></div>
-   ${
-     f
-       ? `<div class="dsy-card dsy-fpan">${fanTopics(f.id)
-           .map((t, i) => {
-             const d = tpProg(t);
-             return `<a class="dsy-li" href="#/talaba/dosye/t${t.k}">${COV[t.fan + '-' + t.t] ? `<img class="dsy-tim" src="${COV[t.fan + '-' + t.t]}" alt="" width="64" height="40" loading="lazy" decoding="async">` : ''}<span class="dsy-num${d[1] && d[0] === d[1] ? ' dsy-d' : ''}">${i + 1}</span><b>${esc(t.title)}</b><span class="dsy-mu">${d[1] ? Math.round((d[0] / d[1]) * 100) : 0}%</span><span class="dsy-b dsy-sm${d[0] ? ' dsy-wh' : ''}">${d[0] ? 'Ochish' : 'Dosye ochish'}</span></a>`;
-           })
-           .join('')}</div>`
-       : ''
-   }</section>
-  <section id="dsy-mashq"><div class="dsy-sh"><h2>Mashq maydoni</h2></div><div class="dsy-play">${PL.map(p => `<a class="dsy-card dsy-hv dsy-pl${PLIM[p[3]] ? ' dsy-im' : ''}" href="${p[3]}"${PLIM[p[3]] ? ` style="--im:url(/sayt/r17/${PLIM[p[3]]}.webp?v=${IMH})"` : ''}><i style="--c:${p[0]}">${ic(p[1], 34)}</i><b>${p[2]}</b></a>`).join('')}</div></section>
+    if (anc)
+      setTimeout(
+        () => document.getElementById(anc === 'fanlar' ? 'xn' : 'dsy-' + anc)?.scrollIntoView({ behavior: 'instant' }),
+        60,
+      );
+    const kitob = (h, n, m, i) =>
+      `<a class="xn-k" href="${h}" style="--x:${[20.9, 36.1, 51.3, 66.4][i % 4]};--y:${i < 4 ? 19.4 : 53.3};--h:${i < 4 ? 29.7 : 31.2}"><b>${n}</b><span>${m}</span></a>`;
+    return `<div class="dsy">${xona(
+      'kutubxona',
+      'Fanlar',
+      F.map((x, i) => {
+        const pc = fanPct(x.id);
+        return kitob(`#/fanlar/${x.id}`, fanN(x.id), `${fanTopics(x.id).length} mavzu${pc ? ` · ${pc}%` : ''}`, i);
+      }).join('') + kitob('#/fanlar', 'Hamma fanlar', `${O.length} fan`, 7),
+      `<div class="xn-bar" data-shisha="xira"><span><small>${g.tab}</small><b>${g.h}</b></span>${g.cta}<form class="dsy-code" data-dsy="kod"><input name="kod" maxlength="6" autocomplete="off" autocapitalize="characters" placeholder="KOD" aria-label="Dars, seminar yoki sinf kodi"><button class="dsy-b dsy-nv">Kirish</button></form></div>`,
+    )}
+  <div class="dsy-w xn-p">
+  <section id="dsy-mashq"><div class="dsy-sh"><h2>Mashq maydoni</h2><a class="dsy-tab" href="#/kashf">Hamma oʻyinlar</a></div><div class="kmp-b">${PL.map(([h, n, i]) => `<a href="#/${h}"><img src="/sayt/r17/b-${i || h}.webp?v=${IMH}" alt="" loading="lazy"><span><b>${n}</b></span></a>`).join('')}</div></section>
   ${dos}</div></div>`;
   }
 
@@ -704,9 +469,6 @@
     const k = el.dataset.dsy;
     if (k === 'cl') {
       DY.cl = !!el.dataset.v;
-      route();
-    } else if (k === 'fan') {
-      DY.fan = DY.fan === el.dataset.k ? null : el.dataset.k;
       route();
     } else if (k === 'vote') {
       const L = LV;

@@ -32,22 +32,19 @@
   }
   let isOpen = 0,
     busy = 0,
-    left = null,
     gate = 0,
     root = null;
-  const EX = [
-    'Zaruriy mudofaa chegarasi qayerda tugaydi?',
-    'Mehnat shartnomasini bekor qilish tartibi qanday?',
-    'Jinoyat va maʼmuriy huquqbuzarlik farqi nima?',
-  ];
+  // AI o'chiq bo'lsa ham bazadan javobi bor savollar (bazaJavob, sayt4.mjs)
+  const EX = ['Zaruriy mudofaa chegarasi qayerda tugaydi?', 'Oxirgi zarurat nima?', 'JK 97-modda nima haqida?'];
   const ERRS = {
     slow: 'Birozdan keyin yozing — AI oldingi savolni tugatayapti.',
     q: 'Savolni toʻliqroq yozing.',
     refusal: 'Bu savolga javob bera olmayman.',
     limit: 'Bugungi savollar tugadi. Ertaga davom ettiramiz.',
-    off: 'AI ustoz tez orada ishga tushadi.',
+    off: 'Bu savolga bazada aniq javob topilmadi. Mavzu nomini yoki modda raqamini yozing, masalan: JK 37-modda.',
   }; // off — 21.11 egasi polli: o'chiq holat «band» emas
-  const AIERR = 'AI hozir band. Birozdan keyin urinib koʻring.';
+  const AIERR =
+    'Bu savolga bazada aniq javob topilmadi. Mavzu nomini yoki modda raqamini yozing, masalan: JK 37-modda.';
   const save = () => lsS(KEY, JSON.stringify(C.slice(-20)));
   const bub = m =>
     `<div class="gai-m ${m.r === 'a' ? 'gai-a' : 'gai-u'}${m.err ? ' gai-e' : ''}">${esc(m.t)}${m.m ? `<small>Manba: ${esc(m.m)}</small>` : ''}${m.x ? `<em class="gai-nx">${esc(m.x)}</em>` : ''}</div>`;
@@ -72,14 +69,6 @@
       msgs.innerHTML = body();
       msgs.scrollTop = msgs.scrollHeight;
     }
-    const ft = root.querySelector('.gai-ft');
-    if (ft)
-      ft.textContent =
-        left == null
-          ? guest
-            ? 'Mehmon: 5 ta bepul savol'
-            : 'Kuniga 10 ta savol'
-          : (guest ? 'Qolgan bepul savol: ' : 'Bugun qolgan: ') + left;
     const inp = root.querySelector('input'),
       bt = root.querySelector('.gai-go');
     if (inp) inp.disabled = !!(busy || gate);
@@ -104,12 +93,10 @@
         busy = 0;
         if (r.ok) {
           C.push({ r: 'a', t: r.answer, m: r.m || '', x: r.next || '' });
-          if (r.left != null) left = r.left;
           if (guest && r.left === 0) gate = 1;
         } else if (r.err === 'limit' && guest) {
           C.pop();
           gate = 1;
-          left = 0;
         } else {
           C.push({ r: 'a', t: ERRS[r.err] || AIERR, err: 1 });
         }
@@ -129,7 +116,7 @@
     root.className = 'gai';
     root.hidden = true;
     root.innerHTML =
-      '<div class="gai-p" role="dialog" aria-label="AI ustoz"><div class="gai-h"><b>AI ustoz</b><button type="button" class="gai-x" data-gaix aria-label="Yopish">✕</button></div><div class="gai-ms" aria-live="polite"></div><form class="gai-f"><input maxlength="500" placeholder="Savolingizni yozing…" aria-label="Savol" autocomplete="off"><button class="gai-go" aria-label="Yuborish">➤</button></form><small class="gai-ft"></small></div><button type="button" class="gai-fab" data-gaifab aria-expanded="false"><span aria-hidden="true">✨</span> AI ustoz</button>';
+      '<div class="gai-p" role="dialog" aria-label="AI ustoz"><div class="gai-h"><b>AI ustoz</b><button type="button" class="gai-x" data-gaix aria-label="Yopish">✕</button></div><div class="gai-ms" aria-live="polite"></div><form class="gai-f"><input maxlength="500" placeholder="Savolingizni yozing…" aria-label="Savol" autocomplete="off"><button class="gai-go" aria-label="Yuborish">➤</button></form></div><button type="button" class="gai-fab" data-gaifab aria-expanded="false"><span aria-hidden="true">✨</span> AI ustoz</button>';
     document.body.appendChild(root);
     root.addEventListener('click', e => {
       if (e.target.closest('[data-gaifab]')) {
@@ -183,7 +170,7 @@
       draw();
       setTimeout(() => root.querySelector('input')?.focus(), 60);
     },
-  }; // 21.11: mehmon Boshidagi «Doyse AI» savol qatori shu orqali suhbatni ochadi
+  }; // 21.11: mehmon Boshidagi savol qatori shu orqali suhbatni ochadi
   const hsub = e => {
     const f = e.target.closest && e.target.closest('.hsrch');
     if (!f) return;

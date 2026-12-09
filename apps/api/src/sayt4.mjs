@@ -289,6 +289,7 @@ function gindex() {
       for (const q of T.mc || []) {
         const a = q.o?.[fan === 'jh' ? 0 : q.c] || '';
         GIDX.push({
+          qw: new Set(words(q.q)),
           w: new Set(words(q.q + ' ' + a + ' ' + (q.e || '') + ' ' + T.name)),
           t: q.q + ' → ' + a + (q.e ? '. ' + q.e : '') + (fan !== 'jh' && q.s ? ' [' + q.s + ']' : ''),
         });
@@ -315,6 +316,37 @@ function ground(q) {
     .slice(0, 4))
     out.push('Doyse BANKI: ' + x.t.slice(0, 500));
   return out.join('\n\n');
+}
+// 09.12 (DOY-0043): AI o'chiq yoki javob bermasa — taxminsiz, faqat bazadagi matn: savolda nomi to'liq kelgan JK moddasi yoki juda yaqin bank savoli
+const SAVOL = new Set(words('nima qanday qayerda qachon nega kimlar haqida tartibi tushuntiring farqi mumkin bormi'));
+const kes = (t, n) => (t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n)) + '…');
+export function bazaJavob(q) {
+  const W = words(q).filter(w => !SAVOL.has(w)),
+    nom = /(\d{1,3})\s*-?\s*modda/i.exec(q)?.[1],
+    boshqa = /\b(FK|MK|MJtK|OK|SK|fuqarolik|mehnat|oila|soliq|konstitutsiya|ma.?muriy)/i.test(q),
+    modda = n => {
+      const t = !boshqa && jkText(n);
+      return t
+        ? {
+            ok: 1,
+            baza: 1,
+            answer: kes(t, 900).replace(/(…|\.\.\.)$/, '…\nTo‘liq matni: lex.uz/docs/-111453'),
+            m: 'JK ' + n + '-modda',
+            next: '',
+          }
+        : null;
+    };
+  if (nom) return modda(nom);
+  const j = Object.entries(JK)
+    .map(([n, a]) => [n, words(a[0])])
+    .filter(([, t]) => t.length >= 2 && t.every(w => W.includes(w)))
+    .sort((a, b) => b[1].length - a[1].length)[0];
+  if (j && modda(j[0])) return modda(j[0]);
+  // bank savoli faqat yozilgan so'zlarning hammasi savolning o'zida bo'lsa: chala moslik boshqa mavzuning javobini chiqarardi
+  const x = W.length >= 2 && gindex().find(y => W.every(w => y.qw.has(w)));
+  return x
+    ? { ok: 1, baza: 1, answer: kes('Bazadagi yaqin savol: ' + x.t.replace(' → ', '\nJavob: '), 900), m: '', next: '' }
+    : null;
 }
 function toEditor(type, d) {
   // AI javobi → muharrir (ugValid) formati
@@ -407,9 +439,10 @@ export const PUBLIC_SAYT4 = {
   // 20.11 (egasi polli): mehmon va kirganlar uchun huquq bo'yicha qisqa AI suhbat. Mehmon — 5 savol (qurilma + IP), kirgan — kuniga 30; hisob umumiy oylik byudjetga (aib_) yoziladi
   async 'web.ai.ask'(S, b) {
     const env = S.env || {};
-    if (env.AI_ON !== '1' || !env.ANTHROPIC_API_KEY) return { err: 'off' };
     const q = str(b.q, 500);
     if (q.length < 3) return { err: 'q' };
+    const bazadan = err => (rateOk('gaib:' + (b._ip || 'x'), 30) && bazaJavob(q)) || { err };
+    if (env.AI_ON !== '1' || !env.ANTHROPIC_API_KEY) return bazadan('off');
     let s = b.token ? await who(S, b.token) : null;
     // 26.11: Mini App ham shu AI ustozni ishlatadi (stok); hisob va limit saytniki bilan bitta (tg bo'yicha)
     if (!s && b.stok) {
@@ -436,7 +469,7 @@ export const PUBLIC_SAYT4 = {
     if (used >= max) return { err: 'limit', max };
     const mk = 'aib_' + month(),
       B = (await S.get(mk)) || { usd: 0, n: 0 };
-    if (B.usd >= (Number(env.AI_BUDGET_USD) || 10)) return { err: 'budget' };
+    if (B.usd >= (Number(env.AI_BUDGET_USD) || 10)) return bazadan('budget');
     if (!(await rl(S, 'gaif:' + (s ? s.tg : b._ip || 'x'), 1, 4))) return { err: 'slow' }; // 4 s da 1 ta
     const H = (Array.isArray(b.h) ? b.h : [])
       .slice(-4)
@@ -481,9 +514,9 @@ export const PUBLIC_SAYT4 = {
         { model: CHAT_MODEL, max: 700 },
       );
     } catch (e) {
-      return { err: String(e.message) === 'refusal' ? 'refusal' : 'ai' };
+      return String(e.message) === 'refusal' ? { err: 'refusal' } : bazadan('ai');
     }
-    if (!r.data?.answer) return { err: 'ai' };
+    if (!r.data?.answer) return bazadan('ai');
     await S.set(key, used + 1);
     B.usd = Math.round((B.usd + cost(r.usage, 1)) * 1e4) / 1e4;
     B.n++;

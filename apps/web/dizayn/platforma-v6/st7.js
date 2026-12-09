@@ -4,10 +4,12 @@ let US7 = null,
   US7L = 0,
   MB7 = {},
   INF7 = {};
-function us7Load(force) {
+function us7Load(force, n = 0) {
   if ((US7L && !force) || guest || !SES) return;
   US7L = 1;
   api({ a: 'web.ust.me', token: SES }).then(r => {
+    // aloqa uzilsa, ustozga «Sinf ochish» chiqib qolmasin: yana ikki marta so'raladi
+    if (r.err === 'net' && n < 2) return setTimeout(us7Load, 1200, 1, n + 1);
     US7 = r.ok ? r : {};
     US7L = 0;
     if (/^#\/(ustoz|profil)/.test(location.hash)) route();

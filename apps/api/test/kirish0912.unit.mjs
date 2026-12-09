@@ -58,13 +58,32 @@ const auth = async (id, b = {}, st = '') =>
     init: await signInitData(ENV.BOT_TOKEN, { id, first_name: 'Vali', last_name: 'Aliyev' }, st),
     ...b,
   });
-D.exec("INSERT INTO tg_user (tg, r, lang, st, tmp, ts) VALUES (601, 's', 'uz', 'app', '{}', 1), (602, 's', 'uz', 'app', '{}', 1)");
+D.exec(
+  "INSERT INTO tg_user (tg, r, lang, st, tmp, ts) VALUES (601, 's', 'uz', 'app', '{}', 1), (602, 's', 'uz', 'app', '{}', 1)",
+);
 const k = await auth(601);
 ok(k.ok && k.name, 'botni boshlagan odam formasiz kiradi', k);
 ok(D.prepare('SELECT st, pk FROM tg_user WHERE tg = 601').get().st === 'ok', 'holat ok');
 ok((await auth(601)).ok, 'ikkinchi kirish');
 ok((await auth(602, { room: 'ABC123' })).err === 'noreg', 'seminar QR — ism so‘raladi');
 ok((await auth(603)).err === 'noreg', 'notanish odam — ro‘yxat');
+
+// kirish oynasi 10 daqiqa kutadi (300 ta poll) — IP chegarasi uni to'smasin
+const { default: W } = await import('../src/index.mjs');
+const call = b =>
+  W.fetch(
+    new Request('https://doyse.uz/api', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Origin: 'https://doyse.uz', 'CF-Connecting-IP': '10.0.0.9' },
+      body: JSON.stringify(b),
+    }),
+    { ...ENV, DB: db },
+    { waitUntil() {} },
+  ).then(r => r.json());
+const st = await call({ a: 'web.login.start' });
+let wait = 0;
+for (let i = 0; i < 300; i++) wait += (await call({ a: 'web.login.poll', code: st.code, k: st.k })).wait || 0;
+ok(wait === 300, '300 ta poll to‘silmaydi', { st, wait });
 
 console.log(bad.length ? 'YIQILDI:\n - ' + bad.join('\n - ') : `kirish0912.unit: ${pass}/${pass} OK`);
 process.exit(bad.length ? 1 : 0);

@@ -261,7 +261,7 @@ function ck4(on) {
   if (!on) return;
   document.body.insertAdjacentHTML(
     'beforeend',
-    `<div class="ck4" role="dialog" aria-live="polite" aria-label="Cookie roziligi"><p><b>Cookie va brauzer xotirasi.</b> <span class="ckl4">Kirish, tema va tanlovlaringizni eslab qolish uchun zarur fayllardan foydalanamiz. Statistika uchun cookie faqat roziligingiz bilan yoqiladi.</span> <a href="/maxfiylik#cookie">Batafsil</a></p>` +
+    `<div class="ck4" role="dialog" aria-live="polite" aria-label="Cookie roziligi"><p>Statistika uchun cookie ishlatsak bo‘ladimi? <a href="/maxfiylik#cookie">Batafsil</a></p>` +
       `<div><button class="bn3 bg3 bs3" data-ckv="min">Faqat zarurlari</button><button class="bn3 bp3 bs3" data-ckv="all">Roziman</button></div></div>`,
   );
 }

@@ -287,9 +287,13 @@ const KO_BLOCK = new Set([
   'team.leave',
   'y10.claim',
 ]);
+// 09.12 (DOY-0043): kirish oynasi har 2 s da poll yuboradi (10 daqiqada 300 ta), umumiy 60 lik chegara esa 2 daqiqada tugab, tasdiqdan keyin
+// ham sayt kirmasdi; bir Wi-Fi yoki mobil NAT ortidagilar bir-birini to'sardi. Kod, k, havola va Telegram imzosi taxmin qilinmaydi — keng chegara
+const OCHIQ_KIRISH = new Set(['web.login.start', 'web.login.poll', 'web.login.once', 'web.login.init']);
 // 16-poll (11): sayt amallariga IP bo'yicha limit — izolyat xotirasida (D1 ga yozuvsiz); kirish/token amallari qattiqroq
 function ipSlow(a, ip) {
   if (!ip || !/^(web\.|tg\.alogin|pay\.)/.test(a)) return false;
+  if (OCHIQ_KIRISH.has(a)) return !rateOk('ipK:' + ip, 600);
   const strict = /^(web\.login\.|tg\.alogin|web\.tok|web\.admtok)/.test(a);
   return !rateOk((strict ? 'ipL:' : 'ip:') + ip, strict ? 10 : 60);
 }
@@ -308,7 +312,8 @@ const RL_D1 = {
 // 28.11 audit (DOY-0030): kirish/token va ochiq dars pulti — faqat IP bo'yicha (tanadagi token har so'rovda almashtirilishi mumkin)
 const RL_IP = { 'od.cmd': [900, 600], 'od.sv': [300, 600], 'od.st': [600, 600] },
   LOGIN_RL = [60, 600]; // sinf bitta NAT ortida kirsa ham yetadi
-const ipRl = a => RL_IP[a] || (/^(web\.login\.|tg\.alogin|web\.tok|web\.admtok)/.test(a) ? LOGIN_RL : null);
+const ipRl = a =>
+  RL_IP[a] || (!OCHIQ_KIRISH.has(a) && /^(web\.login\.|tg\.alogin|web\.tok|web\.admtok)/.test(a) ? LOGIN_RL : null);
 async function d1Slow(S, a, b) {
   const I = ipRl(a);
   if (I) return !!b._ip && !(await rl(S, 'i' + a + ':' + (await sha(String(b._ip))).slice(0, 20), I[0], I[1]));

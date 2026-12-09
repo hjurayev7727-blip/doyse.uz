@@ -304,7 +304,7 @@ async function tgWidgetOk(env, d) {
 export const PUBLIC_SAYT = {
   // 15.11: `o` — kirish boshlangan domen; botdagi «Saytga qaytish» o'sha yerga (admin.doyse.uz dan kirganda doyse.uz ga otib yuborardi)
   async 'web.login.start'(S, b) {
-    if (b?._ip && !(await rl(S, 'wl:' + b._ip, 30, 600))) return { err: 'slow' };
+    if (b?._ip && !(await rl(S, 'wl:' + b._ip, 600, 600))) return { err: 'slow' };
     const code = rnd(10),
       k = rnd(24),
       num = 100000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 900000);
@@ -337,7 +337,7 @@ export const PUBLIC_SAYT = {
     return session(S, r.tg, r.name);
   },
   async 'web.login.once'(S, b) {
-    if (b?._ip && !(await rl(S, 'wo:' + b._ip, 30, 600))) return { err: 'slow' };
+    if (b?._ip && !(await rl(S, 'wo:' + b._ip, 600, 600))) return { err: 'slow' };
     if (!/^[a-z0-9]{32}$/.test(String(b.t || ''))) return { err: 'expired' };
     // o'qish va o'chirish bitta so'rovda — ikki marta ishlatib bo'lmaydi
     const r = await S.db
