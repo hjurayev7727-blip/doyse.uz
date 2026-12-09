@@ -4,13 +4,16 @@
 // (o'sha w3t_<tg>; keyin Doyse profili ochilsa walletEnsure uni shu hamyonga qo'shadi). Oldin { err: 'nopk' } — faol A+ talabalarining 66/94 coinsi yozilmasdi.
 // Coin formulasi v33.mjs dagi bilan bir xil: to'g'ri javoblar − o0 + b − s (hamyon.balOf; berilgan coin kunlik tavan va sekinlashuvga kiradi). Berish/yechish/xarid — har kalit bir marta (kv apk_*, 30 kun), belgi va balans bitta batch'da.
 // node --import ./test/_cfstub.mjs test/apbridge.unit.mjs
-import { walletEnsure, wkOf, balOf, balSql, earnSets } from './hamyon.mjs';
+import { walletEnsure, wkOf, balOf, balSql, earnSets, giveSets } from './hamyon.mjs';
+import { COIN_PACKS, paymeSiteOrder } from './premium.mjs';
 import { scoreOf } from './engage.mjs';
 import { COIN, SHOP } from './v33.mjs';
 import { capTakeTg } from './xabarcap.mjs'; // 16.11 shartnoma: Doyse + A+ bot xabarlari umumiy kunlik me'yori
 import { now, rnd, safeEq, hmacHex, dayTK } from './util.mjs';
 
-export const AP = { giveMax: 40, spendMax: 2000, sigWin: 300e3, keyTtl: 30 * 864e5 };
+export const AP = { giveMax: 40, spendMax: 2000, creditMax: 20000, sigWin: 300e3, keyTtl: 30 * 864e5 };
+// 10.12 (egasi, DOY-0042): Femida Edu ham shu hamyonga ulanadi — o'z kaliti FEMIDA_SSO_SECRET; 31.12 gacha Femida'dan olingan coin paketi yarim narxda
+export const FEMIDA_AKSIYA = '2026-12-31';
 const AP_SHOP = new Set(['fz', 'hat', 'fr_oltin', 'bg']); // A+ do'konida ko'rinadiganlar (seminar yordamlari — Doyse'ning o'zida)
 const KEY = /^[a-z0-9_-]{4,80}$/i;
 const J = p => `COALESCE(json_extract(v, '${p}'), 0)`;
@@ -18,12 +21,17 @@ const J = p => `COALESCE(json_extract(v, '${p}'), 0)`;
 // Autentifikatsiya: (1) yangi — sarlavha x-ap-ts + x-ap-sig = HMAC-SHA256(APLUS_SSO_SECRET, ts + '.' + tana), ±5 daqiqa
 // (index.mjs b._apsig ga qo'yadi; mijoz yuborgan _apsig ustidan yoziladi); (2) eski — tanadagi `sec` (A+ yangilanguncha orqaga moslik)
 async function authOk(S, b) {
-  const k = S.env?.APLUS_SSO_SECRET;
-  if (!k || k.length < 32) return false;
-  const g = b._apsig;
-  if (g?.sig && Math.abs(now() - Number(g.ts)) <= AP.sigWin)
-    return safeEq(await hmacHex(k, g.ts + '.' + g.raw), String(g.sig).toLowerCase());
-  return safeEq(b.sec, k);
+  return (await appOf(S, b)) !== '';
+}
+// Qaysi ilova imzolagan: 'aplus' | 'femida' | ''. Femida faqat sarlavha imzosi bilan (eski `sec` yo'li yo'q)
+async function appOf(S, b) {
+  const g = b._apsig,
+    fresh = g?.sig && Math.abs(now() - Number(g.ts)) <= AP.sigWin,
+    sigOk = async k => !!k && k.length >= 32 && fresh && safeEq(await hmacHex(k, g.ts + '.' + g.raw), String(g.sig).toLowerCase());
+  const ka = S.env?.APLUS_SSO_SECRET;
+  if (await sigOk(ka)) return 'aplus';
+  if (await sigOk(S.env?.FEMIDA_SSO_SECRET)) return 'femida';
+  return ka && ka.length >= 32 && safeEq(b.sec, ka) ? 'aplus' : '';
 }
 async function pkOf(S, tg) {
   if (!Number.isSafeInteger(tg) || tg <= 0) return null;
@@ -71,6 +79,12 @@ async function who(S, b) {
   return Number.isSafeInteger(tg) && tg > 0 ? { pk: 'tg:' + tg } : { e: { err: 'nopk' } };
 }
 const out = v => ({ ok: 1, coin: v.coin, fz: v.w.fz || 0, own: Object.keys(v.w.own || {}) });
+// Femida uchun: faqat FEMIDA_SSO_SECRET bilan imzolangan so'rov
+async function femida(S, b) {
+  if ((await appOf(S, b)) !== 'femida') return { e: { err: 'auth' } };
+  return who(S, b);
+}
+const packPrice = (P, day) => (day <= FEMIDA_AKSIYA ? Math.round(P[1] / 2) : P[1]);
 
 export const PUBLIC_AP = {
   // Balans, inventar va A+ do'koni
@@ -123,6 +137,31 @@ export const PUBLIC_AP = {
     if (r === 'ok') return out(await view(S, u.pk));
     const again = await view(S, u.pk);
     return again.coin < n ? { err: 'coins', need: n, have: again.coin } : { err: 'retry' };
+  },
+  // Femida: to'langan (Telegram Stars), qaytarilgan yoki sovg'a qilingan coin — kunlik tavanga kirmaydi; kalit bir martalik
+  async 'ap.credit'(S, b) {
+    const u = await femida(S, b);
+    if (u.e) return u.e;
+    const n = Number(b.n),
+      key = String(b.key || '');
+    if (!Number.isInteger(n) || n < 1 || n > AP.creditMax || !KEY.test(key)) return { err: 'arg' };
+    await view(S, u.pk);
+    const r = await onceApply(S, u.pk, 'apk_c_' + key, giveSets(n));
+    if (r === 'dup') return { ...out(await view(S, u.pk)), dup: 1 };
+    return r === 'ok' ? out(await view(S, u.pk)) : { err: 'retry' };
+  },
+  // Femida Shop: Doyse coin paketlari (narx — Doyse'niki, 31.12 gacha yarmi) va Payme buyurtmasi («T…», to'langach coinPaid qo'shadi)
+  async 'ap.packs'(S, b) {
+    if ((await appOf(S, b)) !== 'femida') return { err: 'auth' };
+    const day = dayTK();
+    return { ok: 1, aksiya: day <= FEMIDA_AKSIYA ? FEMIDA_AKSIYA : '', packs: Object.entries(COIN_PACKS).map(([k, P]) => ({ k, n: P[0], p: packPrice(P, day), old: P[1], ...(P[2] ? { b: P[2] } : {}) })) };
+  },
+  async 'ap.order'(S, b) {
+    const u = await femida(S, b);
+    if (u.e) return u.e;
+    const P = COIN_PACKS[String(b.k || '')];
+    if (!P) return { err: 'arg' };
+    return paymeSiteOrder(S, { id: 'T' + rnd(9), pk: u.pk, gr: 'coin', name: String(b.name || 'Femida').slice(0, 80), amount: packPrice(P, dayTK()), note: 'coin:' + P[0] }); // to'lovdan keyin Doyse sahifasiga qaytadi
   },
   // Seriya muzlatgichi: A+ seriyasi bir kun uzilganda bittasi ishlatiladi (kalit bir martalik — o'sha kun uchun)
   async 'ap.fz'(S, b) {
