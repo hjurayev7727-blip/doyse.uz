@@ -61,6 +61,16 @@ describe("D1 sessiya (Telegram ID)", () => {
     expect(j.m.has(SESSION_COOKIE)).toBe(false);
   });
 
+  it("YANGI Telegram foydalanuvchisi prod bayroqlari bilan (YAGONA_ID=1, DB=d1) ro'yxatdan o'tadi — D1 da people jadvali yo'q", async () => {
+    vi.stubEnv("YAGONA_ID", "1");
+    vi.stubEnv("DB", "d1");
+    const { signInTelegramUser } = await import("../src/lib/auth-telegram");
+    const j = jar();
+    const r = await signInTelegramUser((await user(j)) as unknown as SupabaseClient, admin() as unknown as SupabaseClient, { id: 7003, first_name: "Yangi" });
+    expect(r).toMatchObject({ ok: true, created: true });
+    expect(lite.prepare(`SELECT telegram_id FROM profiles WHERE telegram_id = 7003`).get()).toMatchObject({ telegram_id: 7003 });
+  });
+
   it("kod bir marta ishlaydi; soxta/eskirgan cookie rad etiladi", async () => {
     const g = await adminAuth(sql).admin.generateLink({ type: "magiclink", email: "b@x.uz" });
     const tok = (g.data as { properties: { hashed_token: string } }).properties.hashed_token;

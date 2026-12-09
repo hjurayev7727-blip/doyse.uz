@@ -1,5 +1,6 @@
 import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { dbMode } from "@/lib/d1/mode";
 import { displayName, type TelegramUser } from "@/lib/telegram";
 
 /**
@@ -39,7 +40,8 @@ export async function resolveTelegramUser(admin: SupabaseClient, tg: TelegramUse
   }
 
   // Yagona ID (YAGONA_ID=1, public.people bor): odam boshqa ilovada (Ilmiy) bo'lsa — o'sha auth hisobi, A+ profili qo'shiladi
-  if (process.env.YAGONA_ID === "1") {
+  // D1 da people jadvali yo'q: bu yo'l faqat Supabase rejimida (25.11 dan yangi foydalanuvchi shu yerda yiqilardi)
+  if (process.env.YAGONA_ID === "1" && dbMode() !== "d1") {
     const person = await admin.from("people").select("id").eq("telegram_id", tg.id).maybeSingle();
     if (person.error) return { ok: false, reason: "error", message: person.error.message };
     if (person.data) {
