@@ -108,13 +108,23 @@ function ak2List() {
     mt = c => (c.modul ? `${c.modul} modul · ` : '') + esc(c.davomiylik || ''),
     afisha = c => {
       const n = esc(`${c.nom} ${c.nom_ru || ''} ${c.yonalish}`.toLowerCase());
-      return `<li data-ak2n="${n}"${AK2Q && !n.includes(AK2Q) ? ' hidden' : ''}><a href="#/akademiya/${c.kod}">${ak2Cover(c)}<b>${esc(c.nom)}</b><small>${c.tayyor ? (ak2Free(c) ? 'Bepul · ' : 'VIP · ') : wl.includes(c.kod) ? `${AK2OK} ` : ''}${mt(c)}</small>${ak2Proof(c, S)}</a></li>`;
-    };
+      return `<li data-ak2n="${n}"${AK2Q && !n.includes(AK2Q) ? ' hidden' : ''}><a href="#/akademiya/${c.kod}">${ak2Cover(c)}<span><b>${esc(c.nom)}</b><small>${!c.tayyor && wl.includes(c.kod) ? `${AK2OK} ` : ''}${mt(c)}</small></span></a></li>`;
+    },
+    // 09.12 (4-poll): kino afishalari qator-qator — Ochiq, VIP, Tez kunda
+    qator = (h, C) =>
+      C.length ? `<section class="xn-r"><h3>${h}</h3><ul class="xn-a">${C.map(afisha).join('')}</ul></section>` : '',
+    dn = Object.keys(P[e.kod] || {}).length;
   return `${xona(
     'kinozal',
     'Kurslar',
-    `<a class="xn-e" href="#/akademiya/${e.kod}"><img src="/sayt/muqova/k-${esc(e.kod)}.jpg" alt=""><span><small>${mt(e)}</small><b>${esc(e.nom)}</b><em>${e.tayyor ? (Object.keys(P[e.kod] || {}).length ? 'Davom ettirish' : 'Kursni boshlash') : 'Batafsil'}</em></span></a>`,
-  )}<div class="xn-p"><div class="xn-ph"><h2>Hamma kurslar</h2><label class="ak2-q">${ic2('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>', 18)}<input type="search" data-ak2q placeholder="Qidirish" value="${esc(AK2Q)}" aria-label="Kurslarni qidirish"></label>${soon.length ? `<button class="ak2-go${all ? ' on' : ''}" data-ak2all="1" aria-pressed="${!!all}">${all ? `${AK2OK} Kutyapsiz` : 'Yangi kurs ochilsa, xabar bering'}</button>` : ''}</div><ul class="xn-a">${F.map(afisha).join('')}</ul><p class="ak2-none" hidden>Bunday kurs topilmadi.</p></div>`;
+    `<a class="xn-e" href="#/akademiya/${e.kod}"><img src="/sayt/muqova/k-${esc(e.kod)}.jpg" alt=""><span><small>${dn ? `${dn} ta dars oʻtildi · ` : ''}${mt(e)}</small><b>${esc(e.nom)}</b><em>${e.tayyor ? (dn ? 'Davom ettirish' : 'Kursni boshlash') : 'Batafsil'}</em></span></a>`,
+  )}<div class="xn-p"><div class="xn-ph"><h2>Hamma kurslar</h2><label class="ak2-q">${ic2('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>', 18)}<input type="search" data-ak2q placeholder="Qidirish" value="${esc(AK2Q)}" aria-label="Kurslarni qidirish"></label>${soon.length ? `<button class="ak2-go${all ? ' on' : ''}" data-ak2all="1" aria-pressed="${!!all}">${all ? `${AK2OK} Kutyapsiz` : 'Yangi kurs ochilsa, xabar bering'}</button>` : ''}</div>${qator(
+    'Ochiq',
+    F.filter(c => c.tayyor && ak2Free(c)),
+  )}${qator(
+    'VIP',
+    F.filter(c => c.tayyor && !ak2Free(c)),
+  )}${qator('Tez kunda', soon)}<p class="ak2-none" hidden>Bunday kurs topilmadi.</p></div>`;
 }
 const ak2Min = all => all.reduce((a, d) => a + (+d.daqiqa || 0), 0);
 const ak2Hm = m => (m >= 60 ? Math.floor(m / 60) + ' soat ' : '') + (m % 60 ? (m % 60) + ' daqiqa' : '');

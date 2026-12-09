@@ -129,7 +129,7 @@
   /* ---------- sahifa bloklari ---------- */
   // 09.12 (DOY-0043): imtihon zali — partalardagi uch varaq = bugungi uch qadam, devordagi taxtada kun va ball
   const varaq = (i, k, cur, ic, t, m, at) =>
-    `<button class="xn-v${k === 'dn' ? ' dn' : ''}${cur ? ' cur' : ''}" style="--i:${i}" data-i="${i}" ${at}><i>${ic}</i><b>${t.replace(/\d-/g, '$&\u2060')}</b><small>${m}</small></button>`;
+    `<button class="xn-v${k === 'dn' ? ' dn' : ''}${cur ? ' cur' : ''}" style="--i:${i}" data-i="${i}" ${at}><em>${i + 1}-qadam</em><i>${ic}</i><b>${t.replace(/\d-/g, '$&\u2060')}</b><small>${m}</small><u aria-hidden="true">${'<s></s>'.repeat(5)}</u></button>`; // blanka doirachalari: bajarilsa to'ladi, \u00abQabul\u00bb shtampi bosiladi
   function hero(S) {
     const nx = S.findIndex(s => !s.done),
       op = nx < 0 && ls('ab_ch') === new Date().toDateString(),
@@ -214,7 +214,7 @@
       const n = document.querySelector('.ab-mt b[data-n]');
       if (n) count(n, 0, sc, 900);
     }, 60);
-    return `<div class="ab-mt" aria-label="Prognoz ${sc} ball, maqsad ${g}"><div class="ab-mh2"><span><b data-n>${sc}</b> / 75 ball</span><small>${sc >= g ? 'Maqsadga yetdingiz' : `maqsadgacha ${g - sc} ball`}</small></div><span class="ab-mb"><i></i><u style="left:${(g / 75) * 100}%"></u></span></div>`;
+    return `<div class="ab-mt" aria-label="Prognoz ${sc} ball, maqsad ${g}"><span class="ab-rg" style="--p:${Math.min(100, (sc / 75) * 100)}"></span><div class="ab-mh2"><span><b data-n>${sc}</b> / 75 ball</span><small>${sc >= g ? 'Maqsadga yetdingiz' : `maqsadgacha ${g - sc} ball`}</small></div><span class="ab-mb"><i></i><u style="left:${(g / 75) * 100}%"></u></span></div>`;
   }
   // eng zaif 2 joy (A+ skills): bitta tugma bilan shu mavzudan o'yin, bo'lmasa — Aqlli mashq
   function weak() {
