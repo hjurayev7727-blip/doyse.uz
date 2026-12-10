@@ -11,7 +11,14 @@ import { COIN, SHOP } from './v33.mjs';
 import { capTakeTg } from './xabarcap.mjs'; // 16.11 shartnoma: Doyse + A+ bot xabarlari umumiy kunlik me'yori
 import { now, rnd, safeEq, hmacHex, dayTK } from './util.mjs';
 
-export const AP = { giveMax: 40, spendMax: 2000, creditMax: 20000, femidaSpendMax: 10000, sigWin: 300e3, keyTtl: 30 * 864e5 };
+export const AP = {
+  giveMax: 40,
+  spendMax: 2000,
+  creditMax: 20000,
+  femidaSpendMax: 10000,
+  sigWin: 300e3,
+  keyTtl: 30 * 864e5,
+};
 // 10.12 (egasi, DOY-0042): Femida Edu ham shu hamyonga ulanadi — o'z kaliti FEMIDA_SSO_SECRET; 31.12 gacha Femida'dan olingan coin paketi yarim narxda
 export const FEMIDA_AKSIYA = '2026-12-31';
 const AP_SHOP = new Set(['fz', 'hat', 'fr_oltin', 'bg']); // A+ do'konida ko'rinadiganlar (seminar yordamlari — Doyse'ning o'zida)
@@ -27,7 +34,8 @@ async function authOk(S, b) {
 async function appOf(S, b) {
   const g = b._apsig,
     fresh = g?.sig && Math.abs(now() - Number(g.ts)) <= AP.sigWin,
-    sigOk = async k => !!k && k.length >= 32 && fresh && safeEq(await hmacHex(k, g.ts + '.' + g.raw), String(g.sig).toLowerCase());
+    sigOk = async k =>
+      !!k && k.length >= 32 && fresh && safeEq(await hmacHex(k, g.ts + '.' + g.raw), String(g.sig).toLowerCase());
   const ka = S.env?.APLUS_SSO_SECRET;
   if (await sigOk(ka)) return 'aplus';
   if (await sigOk(S.env?.FEMIDA_SSO_SECRET)) return 'femida';
@@ -161,14 +169,31 @@ export const PUBLIC_AP = {
   async 'ap.packs'(S, b) {
     if ((await appOf(S, b)) !== 'femida') return { err: 'auth' };
     const day = dayTK();
-    return { ok: 1, aksiya: day <= FEMIDA_AKSIYA ? FEMIDA_AKSIYA : '', packs: Object.entries(COIN_PACKS).map(([k, P]) => ({ k, n: P[0], p: packPrice(P, day), old: P[1], ...(P[2] ? { b: P[2] } : {}) })) };
+    return {
+      ok: 1,
+      aksiya: day <= FEMIDA_AKSIYA ? FEMIDA_AKSIYA : '',
+      packs: Object.entries(COIN_PACKS).map(([k, P]) => ({
+        k,
+        n: P[0],
+        p: packPrice(P, day),
+        old: P[1],
+        ...(P[2] ? { b: P[2] } : {}),
+      })),
+    };
   },
   async 'ap.order'(S, b) {
     const u = await femida(S, b);
     if (u.e) return u.e;
     const P = COIN_PACKS[String(b.k || '')];
     if (!P) return { err: 'arg' };
-    return paymeSiteOrder(S, { id: 'T' + rnd(9), pk: u.pk, gr: 'coin', name: String(b.name || 'Femida').slice(0, 80), amount: packPrice(P, dayTK()), note: 'coin:' + P[0] }); // to'lovdan keyin Doyse sahifasiga qaytadi
+    return paymeSiteOrder(S, {
+      id: 'T' + rnd(9),
+      pk: u.pk,
+      gr: 'coin',
+      name: String(b.name || 'Femida').slice(0, 80),
+      amount: packPrice(P, dayTK()),
+      note: 'coin:' + P[0],
+    }); // to'lovdan keyin Doyse sahifasiga qaytadi
   },
   // Seriya muzlatgichi: A+ seriyasi bir kun uzilganda bittasi ishlatiladi (kalit bir martalik — o'sha kun uchun)
   async 'ap.fz'(S, b) {

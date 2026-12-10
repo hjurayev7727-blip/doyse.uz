@@ -166,14 +166,25 @@ ok(
 // 10.12 Femida: o'z kaliti, faqat sarlavha imzosi; A+ kaliti Femida amallarini ocholmaydi
 const FSEC = 'femida-sinov-kaliti-0123456789abcdef01';
 const SF = () => new Store(db, { APLUS_SSO_SECRET: SEC, FEMIDA_SSO_SECRET: FSEC });
-const fcall = async (a, b, k = FSEC) => { const raw = JSON.stringify({ a, ...b }), ts = String(Date.now()); return PUBLIC_AP[a](SF(), { ...b, _apsig: { ts, sig: await hmacHex(k, ts + '.' + raw), raw } }); };
+const fcall = async (a, b, k = FSEC) => {
+  const raw = JSON.stringify({ a, ...b }),
+    ts = String(Date.now());
+  return PUBLIC_AP[a](SF(), { ...b, _apsig: { ts, sig: await hmacHex(k, ts + '.' + raw), raw } });
+};
 ok((await fcall('ap.credit', { tg: 777, n: 5, key: 'fm-c1' }, SEC)).err === 'auth', 'ap.credit: A+ kaliti — auth');
-ok((await PUBLIC_AP['ap.credit'](SF(), { sec: FSEC, tg: 777, n: 5, key: 'fm-c1' })).err === 'auth', 'ap.credit: tanadagi sec — auth');
-const f0 = (await fcall('ap.w', { tg: 777 })).coin, c1 = await fcall('ap.credit', { tg: 777, n: 248, key: 'fm-c1' });
+ok(
+  (await PUBLIC_AP['ap.credit'](SF(), { sec: FSEC, tg: 777, n: 5, key: 'fm-c1' })).err === 'auth',
+  'ap.credit: tanadagi sec — auth',
+);
+const f0 = (await fcall('ap.w', { tg: 777 })).coin,
+  c1 = await fcall('ap.credit', { tg: 777, n: 248, key: 'fm-c1' });
 ok(c1.ok && c1.coin === f0 + 248, 'ap.credit: +248 (tavansiz) ' + f0 + '→' + c1.coin);
 const c2 = await fcall('ap.credit', { tg: 777, n: 248, key: 'fm-c1' });
 ok(c2.dup === 1 && c2.coin === c1.coin, 'ap.credit: takror kalit — ikki marta qo‘shilmaydi');
-ok((await fcall('ap.credit', { tg: 777, n: AP.creditMax + 1, key: 'fm-c2' })).err === 'arg', 'ap.credit: chegaradan katta — arg');
+ok(
+  (await fcall('ap.credit', { tg: 777, n: AP.creditMax + 1, key: 'fm-c2' })).err === 'arg',
+  'ap.credit: chegaradan katta — arg',
+);
 const pk = await fcall('ap.packs', {});
 ok(pk.ok && pk.packs.length >= 3 && pk.packs.every(x => x.p > 0 && x.p <= x.old), 'ap.packs: narxlar');
 ok((await fcall('ap.order', { tg: 777, k: 'yoq' })).err === 'arg', 'ap.order: noma’lum paket — arg');
@@ -181,8 +192,14 @@ ok((await fcall('ap.w', { tg: 777 })).prem === 0, 'ap.w: Femida uchun prem 0');
 D.prepare('INSERT INTO sub (pk, until, src) VALUES (?, ?, ?)').run('u:777:jh', Date.now() + 864e5, 'payme');
 ok((await fcall('ap.w', { tg: 777 })).prem === 1, 'ap.w: obuna bor — prem 1');
 ok(!('prem' in (await call('ap.w', { tg: 777 }))), 'ap.w: A+ javobida prem yo‘q');
-ok((await fcall('ap.spend', { tg: 777, n: 5000, key: 'fm-s1' })).err === 'coins', 'ap.spend: Femida 5000 — chegaradan o‘tadi (balans yetmaydi)');
-ok((await call('ap.spend', { tg: 777, n: 5000, key: 'ap-s1' })).err === 'arg', 'ap.spend: A+ uchun 2000 chegara qoladi');
+ok(
+  (await fcall('ap.spend', { tg: 777, n: 5000, key: 'fm-s1' })).err === 'coins',
+  'ap.spend: Femida 5000 — chegaradan o‘tadi (balans yetmaydi)',
+);
+ok(
+  (await call('ap.spend', { tg: 777, n: 5000, key: 'ap-s1' })).err === 'arg',
+  'ap.spend: A+ uchun 2000 chegara qoladi',
+);
 
 if (bad.length) {
   console.error('XATO:', bad);
