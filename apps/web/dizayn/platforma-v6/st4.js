@@ -242,6 +242,7 @@ foot2 = () =>
     ['/savollar', 'Savollar'],
     ['https://t.me/doyse_uz_bot', 'Telegram bot'],
     ['https://t.me/huquq_juraev', 'Kanal'],
+    ['https://femidaedu.uz/', 'Femida — huquq platformasi'], // SEO: Femida ga havola (DOY-0042, 10.12.2026)
   ]
     .map(([u, n]) => `<a href="${u}"${/^https/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${n}</a>`)
     .join(

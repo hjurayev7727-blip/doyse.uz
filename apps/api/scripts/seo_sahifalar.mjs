@@ -51,7 +51,7 @@ const page = ({ path, title, desc, body, ld }) => `<!doctype html>
  <a class="pill" href="/">Ochish</a>
 </div></header>
 <main>${body}</main>
-<footer><div class="w"><a href="/#/narx">Narxlar</a><a href="/ustozlar">Ustozlar</a><a href="/talabalar">Talabalar</a><a href="/fanlar">Fanlar</a><a href="/savollar">Savollar</a><a href="https://t.me/doyse_uz_bot">Bot</a><a href="https://t.me/huquq_juraev">Kanal</a><span>© 2026 Doyse · huquqiy ta’lim platformasi</span></div></footer>
+<footer><div class="w"><a href="/#/narx">Narxlar</a><a href="/ustozlar">Ustozlar</a><a href="/talabalar">Talabalar</a><a href="/fanlar">Fanlar</a><a href="/savollar">Savollar</a><a href="https://t.me/doyse_uz_bot">Bot</a><a href="https://t.me/huquq_juraev">Kanal</a><a href="https://femidaedu.uz/">Femida — huquq platformasi</a><span>© 2026 Doyse · huquqiy ta’lim platformasi</span></div></footer>
 <script src="/sayt.js?v=1" defer></script>
 </body>
 </html>
