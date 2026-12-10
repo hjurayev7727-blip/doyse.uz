@@ -5,7 +5,7 @@
 // Coin formulasi v33.mjs dagi bilan bir xil: to'g'ri javoblar − o0 + b − s (hamyon.balOf; berilgan coin kunlik tavan va sekinlashuvga kiradi). Berish/yechish/xarid — har kalit bir marta (kv apk_*, 30 kun), belgi va balans bitta batch'da.
 // node --import ./test/_cfstub.mjs test/apbridge.unit.mjs
 import { walletEnsure, wkOf, balOf, balSql, earnSets, giveSets } from './hamyon.mjs';
-import { COIN_PACKS, paymeSiteOrder } from './premium.mjs';
+import { COIN_PACKS, paymeSiteOrder, premiumOf, extPrem } from './premium.mjs';
 import { scoreOf } from './engage.mjs';
 import { COIN, SHOP } from './v33.mjs';
 import { capTakeTg } from './xabarcap.mjs'; // 16.11 shartnoma: Doyse + A+ bot xabarlari umumiy kunlik me'yori
@@ -84,6 +84,11 @@ async function femida(S, b) {
   if ((await appOf(S, b)) !== 'femida') return { e: { err: 'auth' } };
   return who(S, b);
 }
+// Femida: Doyse Premium bormi (obuna, VIP, A+ obunasi) — Femida'da cheksiz AI, bepul fayl, arzon tezkor javob, belgi
+async function premOn(S, pk, tg) {
+  const gr = (await S.db.prepare('SELECT gr FROM mem WHERE pk = ?').bind(pk).first())?.gr;
+  return (await premiumOf(S, gr, pk)).on || (await extPrem(S, tg)) ? 1 : 0;
+}
 const packPrice = (P, day) => (day <= FEMIDA_AKSIYA ? Math.round(P[1] / 2) : P[1]);
 
 export const PUBLIC_AP = {
@@ -93,6 +98,7 @@ export const PUBLIC_AP = {
     if (u.e) return u.e;
     return {
       ...out(await view(S, u.pk)),
+      ...((await appOf(S, b)) === 'femida' ? { prem: await premOn(S, u.pk, Number(b.tg)) } : {}),
       shop: SHOP.filter(x => AP_SHOP.has(x.id)).map(({ id, ic, n, d, p, max, cos }) => ({
         id,
         ic,
