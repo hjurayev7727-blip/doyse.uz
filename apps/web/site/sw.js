@@ -1,4 +1,4 @@
-// Doyse SW v15 (17.11: sahifa bo'lmagan so'rovga kelgan HTML keshlanmaydi) · v14 (16.11: hashli platforma.<hash>.js|css — keshdan birinchi) · v13 (30.10: /od/ chetlab o'tiladi) · v12 (10.10) — versiyali fayllar (?v=) keshdan birinchi (o'zgarmas), qolganlari network-first (3 s kutish), oflaynda keshdan.
+// Doyse SW v16 (11.12: /y, /jazo, /norma chetlab o'tiladi) · v15 (17.11: sahifa bo'lmagan so'rovga kelgan HTML keshlanmaydi) · v14 (16.11: hashli platforma.<hash>.js|css — keshdan birinchi) · v13 (30.10: /od/ chetlab o'tiladi) · v12 (10.10) — versiyali fayllar (?v=) keshdan birinchi (o'zgarmas), qolganlari network-first (3 s kutish), oflaynda keshdan.
 // v9: sahifa uchun 4 s tarmoq kutish (sekin Wi-Fi da keshdan tez ochiladi), ?room=... manzillari
 //     bitta kalitga keltiriladi (kesh cheksiz o'smaydi), API va WebSocket'ga tegilmaydi.
 const C = 'doyse-v13'; // 29.11 (DOY-0035): Mini App qayta dizayni — eski versiya keshlari tozalanadi // 17.11: v11 da hashli JS o'rniga HTML (SPA fallback) keshlanib qolgan bo'lishi mumkin — tozalanadi   // tezlik-v6: eski keshlar activate da o'chiriladi
@@ -41,6 +41,7 @@ self.addEventListener('fetch', e => {
   if (u.origin !== location.origin) return;
   if (u.pathname.indexOf('/api') === 0) return;
   if (u.pathname.indexOf('/od/') === 0) return; // 30.10: ochiq dars (1,3 MB) — brauzerning o'zi yuklaydi, SW taymeri iframe'ni yiqitmasin
+  if (/^\/(y|jazo|norma)(\/|$)/.test(u.pathname)) return; // 11.12: alohida Worker'lar (yo'qlama, jazo, norma) — SW tegmaydi, sekin Wi-Fi'da sahifa uzilmasin
 
   e.respondWith(
     (async () => {
