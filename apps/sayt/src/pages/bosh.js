@@ -24,7 +24,7 @@ export default async function bosh() {
     h(
       'div.hero__ichi',
       h('h1.hero__nom#hero-nom', kirgan ? ['Xush kelibsiz, ', h('span.hero__ism', ism(S.ism) || "do'stim")] : ['Yuristlar uchun ', h('span.hero__ism', "ta'lim platformasi")]),
-      !kirgan && h('p.hero__izoh', "Milliy sertifikatga tayyorlaning, 29 ta yuridik fanni o'rganing, kurslar va o'yinlar bilan bilimingizni mustahkamlang."),
+      !kirgan && h('p.hero__izoh', `Milliy sertifikatga tayyorlaning, ${(st.fans || []).length || 29} ta yuridik fanni o'rganing, kurslar va o'yinlar bilan bilimingizni mustahkamlang.`),
       h(
         'form.hero__qidiruv',
         { role: 'search', action: '/qidiruv', onsubmit: e => e.target.q.value.trim() || e.preventDefault() },

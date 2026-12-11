@@ -67,7 +67,7 @@ export default async function profil({ p = {} }) {
     const maqsad = 20;
     ichi = h(
       'div.blok-tor',
-      h('section.karta', h('h2.h3', 'Bugungi maqsad'), progress(Math.min(S.uy?.streak?.today || 0, maqsad), maqsad, { nom: 'Kunlik maqsad' }), h('p.kichik', `${S.uy?.streak?.today || 0} / ${maqsad} savol`)),
+      h('section.karta.blok', h('h2.h3', 'Bugungi maqsad'), progress(Math.min(S.uy?.streak?.today || 0, maqsad), maqsad, { nom: 'Kunlik maqsad' }), h('p.kichik', `${S.uy?.streak?.today || 0} / ${maqsad} savol`)),
       blok(
         'Mening…',
         { id: 'p-men' },
