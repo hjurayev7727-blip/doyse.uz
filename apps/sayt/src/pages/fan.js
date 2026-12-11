@@ -90,7 +90,7 @@ export default async function fanSahifa({ p }) {
     ichi = h(
       'div.sahifa',
       mavzular.length
-        ? h('div.ruyxat', ...mavzular.map((m, i) => h('div.oyin-mavzu', h('span.mavzu__raqam', String(i + 1)), h('div.oyin-mavzu__matn', h('strong', m.nom), h('div.oyin-mavzu__tur', ...m.oyinlar.map(g => tugma(OYIN_TUR[g.type] || "O'yin", { tur: 'oq', kichik: true, href: '/oyna/oyin/' + g.id }))))))) 
+        ? h('div.ruyxat', ...mavzular.map((m, i) => h('div.oyin-mavzu', h('span.mavzu__raqam', String(i + 1)), h('div.oyin-mavzu__matn', h('strong', m.nom), h('div.oyin-mavzu__tur', ...m.oyinlar.map(g => tugma(OYIN_TUR[g.type] || "O'yin", { tur: 'oq', kichik: true, href: '/oyin/' + g.id }))))))) 
         : bosh({ ikonka: 'oyinlar', nom: "O'yinlar tayyorlanmoqda", matn: "Bu fan bo'yicha o'yinlar tez orada qo'shiladi." }),
       h('div.karta.qator-amal', h('p', "Boshqa o'yin turlari (Millioner, Poyga, Sud zali va boshqalar) istalgan mavzu bilan o'ynaladi."), tugma("Barcha o'yinlar", { tur: 'oq', href: '/oyinlar' })),
     );

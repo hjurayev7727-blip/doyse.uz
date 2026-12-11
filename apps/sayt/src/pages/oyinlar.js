@@ -89,7 +89,7 @@ function mavzuBoyicha(fans, list, query) {
           h(
             'div.oyin-mavzu',
             h('span.mavzu__raqam', String(i + 1)),
-            h('div.oyin-mavzu__matn', h('a.mavzu__havola', { href: `/fanlar/${fan}/mavzu/${t}` }, h('strong', m.nom)), h('div.oyin-mavzu__tur', ...m.oyinlar.map(g => tugma(OYIN_TUR[g.type] || "O'yin", { tur: 'oq', kichik: true, href: '/oyna/oyin/' + g.id })))),
+            h('div.oyin-mavzu__matn', h('a.mavzu__havola', { href: `/fanlar/${fan}/mavzu/${t}` }, h('strong', m.nom)), h('div.oyin-mavzu__tur', ...m.oyinlar.map(g => tugma(OYIN_TUR[g.type] || "O'yin", { tur: 'oq', kichik: true, href: '/oyin/' + g.id })))),
           ),
         ),
       ),
@@ -126,7 +126,7 @@ function oyinXizmat(id) {
       rasm: o.rasm,
       ikonka: o.ikonka || 'oyinlar',
       vaqt: o.tur === 'sinf' ? '10–15 daqiqa' : '5 daqiqa',
-      boshlash: '/oyna/oyin/' + id,
+      boshlash: MEXANIKA.some(x => x.id === id) ? '/oyin/' + id : '/oyna/oyin/' + id,
       bloklar: [
         { nom: 'Qanday o‘ynaladi', ichi: o.tavsif + '. Avval fan va mavzuni tanlaysiz, keyin savollar shu mexanikada beriladi.' },
         { nom: 'Kim uchun', ichi: o.tur === 'sinf' ? "Ustoz sinf bilan jonli o'tkazadi: o'quvchilar kod bilan qo'shiladi." : "Yakka o'zingiz yoki do'stingiz bilan." },

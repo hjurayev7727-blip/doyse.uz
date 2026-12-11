@@ -55,7 +55,13 @@ export function eskiManzil(tur, id, query = new URLSearchParams()) {
 /** Yangi dizaynda qayta yozilgan ekranlar (11.12.2026): eski oyna o'rniga shu manzilga o'tiladi. */
 export function nativManzil(tur, id, query = new URLSearchParams()) {
   const i = String(id || '');
-  if (tur === 'oyin') return { blits: '/mashq/blits', aqlli: '/mashq/aqlli', diagnostika: '/mashq/diagnostika', kun: '/mashq/bugun' }[i] || null;
+  if (tur === 'oyin') {
+    const m = { blits: '/mashq/blits', aqlli: '/mashq/aqlli', diagnostika: '/mashq/diagnostika', kun: '/mashq/bugun' }[i];
+    if (m) return m;
+    if (/^[a-z]+-[a-z0-9_]+-(quiz|tasnif|xotira)$/.test(i)) return '/oyin/' + i; // katalog to'plami
+    if (/^[a-z]{3,6}$/.test(i) && !['duel', 'kazus', 'kartochka', 'imtihon'].includes(i)) return '/oyin/' + i; // mexanika
+    return null;
+  }
   if (tur === 'sert') {
     if (i === 'qonun') return '/imtihon/qonun?id=' + encodeURIComponent(query.get('id') || '');
     return { sinov: '/imtihon/sinov', chempionat: '/imtihon/chempionat', kunlik: '/mashq/bugun', aqlli: '/mashq/aqlli?bank=sert', natijalar: '/sertifikat/tarix' }[i] || '/sertifikat/tarix';
