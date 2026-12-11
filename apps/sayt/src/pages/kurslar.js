@@ -1,9 +1,14 @@
-// Kurslar (S9, P15, E13): katalog + kurs sahifasi. Kasb/ko'nikma filtrlari — taxmin (E13 javobsiz).
+// Kurslar (M16): Akademiya katalogi (yo'nalish chiplari, muqovali kartalar) + kurs sahifasi: modullar, darslar, progress, yakuniy test.
+// Dars va test eski Akademiya dvigatelida to'liq ekranda ochiladi (/oyna/kurs/<kod>[--<dars>|--test]).
 import '../styles/bolimlar.css';
-import { h } from '../core/dom.js';
+import './fan.css';
+import { h, son } from '../core/dom.js';
+import { api } from '../core/api.js';
+import { S, kirganmi } from '../core/sessiya.js';
+import { songgiQosh } from '../core/malumot.js';
+import { ikon } from '../ui/ikon.js';
 import { apiGet } from '../core/api.js';
-import { sarlavha, blok, chiplar, bosh, tugma, xabarnoma } from '../ui/komponent.js';
-import { xizmatSahifa } from '../ui/xizmat.js';
+import { sarlavha, blok, chiplar, bosh, tugma, xabarnoma, progress } from '../ui/komponent.js';
 
 // Manba: GET /api?action=ak → { kurslar: [{ kod, nom, turi, yonalish, tayyor, davomiylik, hidden }] } (eski Akademiya).
 async function royxat() {
@@ -31,26 +36,7 @@ function kursKarta(k) {
 
 export default async function kurslar({ p = {} }) {
   const L = await royxat();
-  if (p.id) {
-    const k = L.find(x => x.id === p.id);
-    if (!k) return import('./topilmadi.js').then(m => m.default());
-    const tez = k.holat === 'tez';
-    if (!L.length) return { title: 'Kurslar', node: bosh({ ikonka: 'kurslar', nom: 'Kurslar yuklanmadi' }) };
-    return {
-      title: k.nom,
-      node: xizmatSahifa({
-        yol: [{ nom: 'Kurslar', url: '/kurslar' }],
-        nom: k.nom,
-        tavsif: k.tavsif || `${k.ustoz}. Yuristlar uchun kasbiy rivojlanish kursi.`,
-        rasm: k.rasm,
-        ikonka: 'kurslar',
-        kirishShart: !tez,
-        boshlash: tez ? () => xabarnoma('Kurs ochilganda Telegram orqali xabar beramiz') : '/oyna/kurs/' + k.id,
-        vaqt: k.davom,
-        bloklar: [{ nom: 'Holati', ichi: tez ? 'Tez kunda ochiladi. «Boshlash» bosilsa, ochilganda xabar beramiz.' : 'Ochiq' }],
-      }),
-    };
-  }
+  if (p.id) return kursSahifa(L, p.id);
   const KASB = [{ id: 'hammasi', nom: 'Hammasi' }, ...[...new Set(L.map(k => k.yonalish))].map(y => ({ id: y, nom: y }))];
   let kasb = 'hammasi';
   const tor = h('div.kurs-tor');
@@ -68,6 +54,98 @@ export default async function kurslar({ p = {} }) {
       KASB.length > 2 && chiplar(KASB, kasb, v => ((kasb = v), chiz()), { nom: "Yo'nalish" }),
       blok('Barcha kurslar', { id: 'k-all' }, tor),
       blok('Seminar va jonli darslar', { id: 'k-sem' }, h('div.karta.qator-amal', h('p', "Seminar va guruh darslari «Dars» bo'limida."), tugma("Dars bo'limiga", { href: '/dars', tur: 'oq' }))),
+    ),
+  };
+}
+
+/** M16: kurs sahifasi. Tarkib: GET ak&kod (modullar → darslar), progress: web.ak.prog (kirgan bo'lsa). */
+async function kursSahifa(L, kod) {
+  const k = L.find(x => x.id === kod);
+  if (!k) return import('./topilmadi.js').then(m => m.default());
+  const tez = k.holat === 'tez';
+  const [t, pr] = await Promise.all([
+    tez ? null : apiGet('ak', { kod }, { ttl: 600_000 }).catch(() => null),
+    kirganmi() && !tez ? api('web.ak.prog', { token: S.token }).catch(() => null) : null,
+  ]);
+  const kurs = t?.kurs || {};
+  const modullar = (kurs.modullar || []).map((m, i) => ({ nom: m.nom || i + 1 + '-modul', darslar: m.darslar || [] }));
+  const jami = modullar.reduce((a, m) => a + m.darslar.length, 0);
+  const bitgan = pr?.p?.[kod] || {};
+  const tayyor = modullar.reduce((a, m) => a + m.darslar.filter(d => bitgan[d.id] != null).length, 0);
+  const keyingi = modullar.flatMap(m => m.darslar).find(d => bitgan[d.id] == null);
+  const yakuniy = pr?.f?.[kod];
+  const testSoni = kurs.test_yopiq || (Array.isArray(kurs.yakuniy_test) ? kurs.yakuniy_test.length : kurs.yakuniy_test?.savollar?.length) || 0;
+  const url = d => '/oyna/kurs/' + kod + (d ? '--' + d : '');
+  songgiQosh({ nom: k.nom, url: '/kurslar/' + kod, ikonka: 'kurslar' });
+
+  const bosh_ = h(
+    'section.kurs-bosh',
+    h('img.kurs-bosh__rasm', { src: k.rasm, alt: '', width: 480, height: 270, decoding: 'async', onerror: e => e.target.remove() }),
+    h(
+      'div.kurs-bosh__matn',
+      h('span.kichik', k.yonalish + ' · ' + k.ustoz),
+      h(
+        'ul.fan-bosh__meta',
+        modullar.length > 0 && h('li', ikon('kurslar', { o: 16 }), modullar.length + ' modul'),
+        jami > 0 && h('li', ikon('dars', { o: 16 }), jami + ' dars'),
+        k.davom && h('li', ikon('soat', { o: 16 }), k.davom),
+        testSoni > 0 && h('li', ikon('vazifa', { o: 16 }), 'yakuniy test'),
+      ),
+      !tez && kirganmi() && jami > 0 && h('div.kurs-bosh__prog', h('span.kichik', `${tayyor}/${jami} dars tugatilgan`), progress(tayyor, jami, { nom: 'Kurs progressi' })),
+      h(
+        'div.qator-amal',
+        tez
+          ? tugma('Ochilganda xabar bering', { ikonka: 'qongiroq', onclick: () => xabarnoma('Kurs ochilganda Telegram orqali xabar beramiz') })
+          : !kirganmi()
+            ? tugma('Kirish va boshlash', { href: '/kirish?qayt=' + encodeURIComponent('/kurslar/' + kod), ikonka: 'strelka' })
+            : tugma(tayyor ? 'Davom ettirish' : 'Kursni boshlash', { href: url(keyingi?.id), ikonka: 'strelka' }),
+      ),
+    ),
+  );
+
+  const tarkib = modullar.length
+    ? modullar.map((m, i) =>
+        blok(
+          m.nom,
+          { id: 'km' + i, izoh: m.darslar.length + ' dars' },
+          h(
+            'ol.ruyxat.kurs-darslar',
+            ...m.darslar.map(d =>
+              h(
+                'li',
+                h(
+                  'a.qator',
+                  { href: url(d.id) },
+                  h('span.qator__ikon', ikon(bitgan[d.id] != null ? 'tasdiq' : 'dars', { o: 20 })),
+                  h('span.qator__matn', h('span.qator__nom', d.nom), h('span.qator__meta', d.daqiqa && h('span', ikon('soat', { o: 14 }), d.daqiqa + ' daqiqa'), bitgan[d.id] != null && h('span', 'tugatilgan'))),
+                  ikon('ong', { o: 18, sinf: 'qator__strelka' }),
+                ),
+              ),
+            ),
+          ),
+        ),
+      )
+    : [bosh({ ikonka: 'kurslar', nom: tez ? 'Kurs tayyorlanmoqda' : 'Kurs tarkibi yuklanmadi', matn: tez ? 'Ochilganda Telegram orqali xabar beramiz.' : "Birozdan keyin qayta urinib ko'ring." })];
+
+  return {
+    title: k.nom,
+    desc: `${k.nom} — ${k.yonalish} yo'nalishidagi kurs: modullar, darslar va yakuniy test.`,
+    node: h(
+      'div.sahifa',
+      sarlavha({ yol: [{ nom: 'Kurslar', url: '/kurslar' }], nom: k.nom }),
+      bosh_,
+      ...tarkib,
+      !tez &&
+        testSoni > 0 &&
+        blok(
+          'Yakuniy test',
+          { id: 'kt' },
+          h(
+            'div.karta.qator-amal',
+            h('p', `${son(testSoni)} ta savol. ${yakuniy?.pct != null ? 'Natijangiz: ' + yakuniy.pct + '%.' : "Barcha darslardan keyin topshiring — o'tsangiz sertifikat beriladi."}`),
+            tugma(yakuniy ? 'Qayta topshirish' : 'Testni boshlash', { tur: 'oq', href: url('test') }),
+          ),
+        ),
     ),
   };
 }

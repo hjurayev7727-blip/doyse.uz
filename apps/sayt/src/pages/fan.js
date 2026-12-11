@@ -1,13 +1,13 @@
 // Fan sahifasi (S5, F8): sarlavha + holat, ichki tablar Mavzular · Mashq · O'yinlar · Notes · Dosye.
-// Mavzu qatorida 3 amal (P11): O'qish, Mashq, O'yin.
+// Mavzular: ro'yxat va o'quv yo'li (M10); har mavzuda 3 amal (M11): O'qish, Mashq, O'yin — hammasi mavzu sahifasining o'sha qismiga.
 import '../styles/bolimlar.css';
-import { h, son } from '../core/dom.js';
+import { h, son, mount } from '../core/dom.js';
 import { apiGet } from '../core/api.js';
 import { kirganmi } from '../core/sessiya.js';
 import { fanlar, songgiQosh } from '../core/malumot.js';
-import { sarlavha, blok, qator, xato, bosh, kirishKerak, tugma } from '../ui/komponent.js';
+import { sarlavha, blok, qator, xato, bosh, kirishKerak, tugma, chiplar } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
-import { MASHQLAR, MEXANIKA } from '../data/katalog.js';
+import { MASHQLAR } from '../data/katalog.js';
 import { muqova } from './fanlar.js';
 import './fan.css';
 
@@ -63,39 +63,36 @@ export default async function fanSahifa({ p }) {
 
   let ichi;
   if (bolim === '') {
-    ichi = mavzular.length
-      ? h(
-          'ol.mavzular',
-          ...mavzular.map((m, i) =>
-            h(
-              'li.mavzu',
-              h('span.mavzu__raqam', String(i + 1)),
-              h('div.mavzu__matn', h('h3.mavzu__nom', m.nom), h('span.kichik', m.oyinlar.length + " ta o'yin turi")),
-              h(
-                'div.mavzu__amal',
-                tugma("O'qish", { tur: 'oq', kichik: true, href: `/fanlar/${f.id}/mavzu/${m.t}` }),
-                tugma('Mashq', { tur: 'oq', kichik: true, href: `/fanlar/${f.id}/mavzu/${m.t}?mashq=1` }),
-                tugma("O'yin", { kichik: true, href: `/fanlar/${f.id}/oyinlar?mavzu=${encodeURIComponent(m.t)}` }),
-              ),
-            ),
-          ),
-        )
-      : bosh({ ikonka: 'fanlar', nom: 'Mavzular tayyorlanmoqda', matn: "Bu fan bo'yicha mavzular tez orada qo'shiladi. «Xabar bering» — ochilganda Telegramga xabar keladi." });
+    // M10: yo'l va ro'yxat ko'rinishi (tanlov eslab qolinadi)
+    let kor = localStorage.getItem('dy_mavzu_kor') === 'yol' ? 'yol' : 'royxat';
+    const joy = h('div');
+    const chiz = () => {
+      if (!mavzular.length)
+        return mount(joy, bosh({ ikonka: 'fanlar', nom: 'Mavzular tayyorlanmoqda', matn: "Bu fan bo'yicha mavzular tez orada qo'shiladi." }));
+      mount(joy, kor === 'yol' ? yolKor(f, mavzular) : royxatKor(f, mavzular));
+    };
+    const almash = chiplar(
+      [{ id: 'royxat', nom: "Ro'yxat" }, { id: 'yol', nom: "O'quv yo'li" }],
+      kor,
+      v => {
+        kor = v;
+        localStorage.setItem('dy_mavzu_kor', v);
+        chiz();
+      },
+      { nom: "Ko'rinish" },
+    );
+    chiz();
+    ichi = h('div.mavzu-bolim', mavzular.length > 0 && h('div.mavzu-bolim__bosh', h('p.kichik', mavzular.length + ' ta mavzu · har birida O‘qish, Mashq, O‘yin'), almash), joy);
   } else if (bolim === 'mashq') {
     ichi = h('div.ruyxat', ...MASHQLAR.map(m => qator({ url: `/oyinlar/${m.id}?fan=${f.id}`, nom: m.nom, izoh: m.tavsif, ikonka: m.ikonka, rang: '#1F4FB8' })));
   } else if (bolim === 'oyinlar') {
+    // E12: shu fan mavzulari bo'yicha tayyor o'yinlar; umumiy mexanikalar — O'yinlar bo'limida
     ichi = h(
-      'div.panjara',
-      { style: { '--min': '200px' } },
-      ...MEXANIKA.map(m =>
-        h(
-          'a.oyin-karta',
-          { href: `/oyinlar/${m.id}?fan=${f.id}` },
-          h('img', { src: m.rasm, alt: '', loading: 'lazy', decoding: 'async', width: 240, height: 160 }),
-          h('span.oyin-karta__nom', m.nom),
-          h('span.kichik', m.tavsif),
-        ),
-      ),
+      'div.sahifa',
+      mavzular.length
+        ? h('div.ruyxat', ...mavzular.map((m, i) => h('div.oyin-mavzu', h('span.mavzu__raqam', String(i + 1)), h('div.oyin-mavzu__matn', h('strong', m.nom), h('div.oyin-mavzu__tur', ...m.oyinlar.map(g => tugma(OYIN_TUR[g.type] || "O'yin", { tur: 'oq', kichik: true, href: '/oyna/oyin/' + g.id }))))))) 
+        : bosh({ ikonka: 'oyinlar', nom: "O'yinlar tayyorlanmoqda", matn: "Bu fan bo'yicha o'yinlar tez orada qo'shiladi." }),
+      h('div.karta.qator-amal', h('p', "Boshqa o'yin turlari (Millioner, Poyga, Sud zali va boshqalar) istalgan mavzu bilan o'ynaladi."), tugma("Barcha o'yinlar", { tur: 'oq', href: '/oyinlar' })),
     );
   } else if (bolim === 'notes' || bolim === 'dosye') {
     const nom = bolim === 'notes' ? 'Notes — konspektlaringiz' : 'Dosyelarim';
@@ -109,4 +106,41 @@ export default async function fanSahifa({ p }) {
     desc: `${f.n}: mavzular, mashqlar, testlar va o'yinlar — Doyse.`,
     node: h('div.sahifa', bosh_, tab, ichi),
   };
+}
+
+const OYIN_TUR = { quiz: 'Viktorina', tasnif: 'Tasnif', xotira: 'Xotira juftlari' };
+const mUrl = (f, m, qism) => `/fanlar/${f.id}/mavzu/${m.t}${qism ? '#' + qism : ''}`;
+
+function royxatKor(f, mavzular) {
+  return h(
+    'ol.mavzular',
+    ...mavzular.map((m, i) =>
+      h(
+        'li.mavzu',
+        h('span.mavzu__raqam', String(i + 1)),
+        h('div.mavzu__matn', h('h3.mavzu__nom', h('a.mavzu__havola', { href: mUrl(f, m) }, m.nom)), h('span.kichik', m.oyinlar.length + " ta o'yin")),
+        h(
+          'div.mavzu__amal',
+          tugma("O'qish", { tur: 'oq', kichik: true, href: mUrl(f, m, 'm-oq') }),
+          tugma('Mashq', { tur: 'oq', kichik: true, href: mUrl(f, m, 'm-mashq') }),
+          tugma("O'yin", { kichik: true, href: mUrl(f, m, 'm-oy') }),
+        ),
+      ),
+    ),
+  );
+}
+
+/** M10: o'quv yo'li — mavzular ketma-ket tugunlar; tugun bosilsa mavzu sahifasi. */
+function yolKor(f, mavzular) {
+  return h(
+    'ol.yol',
+    ...mavzular.map((m, i) =>
+      h(
+        'li.yol__qadam',
+        { class: i % 2 ? 'yol__qadam--ong' : '' },
+        h('a.yol__tugun', { href: mUrl(f, m), 'aria-label': `${i + 1}-mavzu: ${m.nom}` }, String(i + 1)),
+        h('a.yol__nom', { href: mUrl(f, m) }, m.nom),
+      ),
+    ),
+  );
 }

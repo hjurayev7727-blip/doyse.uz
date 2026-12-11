@@ -1,28 +1,31 @@
 // Sinov uchun soxta API (127.0.0.1:8787): server/bazasiz ko'rinish va avtotestlar (K26). Raqamlar — namunaviy.
-// Yurgizish: node test/soxta-api.mjs   ·   rol: SOXTA_ROL=mehmon|talaba|ustoz
+// Yurgizish: npm run soxta-api (node --import ../api/test/_cfstub.mjs test/soxta-api.mjs)   ·   rol: SOXTA_ROL=mehmon|talaba|ustoz
 import { createServer } from 'node:http';
 
 const ROL = process.env.SOXTA_ROL || 'talaba';
 const PORT = Number(process.env.PORT || 8787);
-const FANLAR = [
-  ['jh', 'Jinoyat huquqi', 2], ['fh', 'Fuqarolik huquqi', 2], ['kh', 'Konstitutsiyaviy huquq', 1], ['mh', "Ma'muriy huquq", 2],
-  ['xoh', 'Xalqaro ommaviy huquq', 3], ['jph', 'Jinoyat-protsessual huquqi', 3], ['fph', 'Fuqarolik protsessual huquqi', 3], ['dht', 'Davlat va huquq nazariyasi', 1],
-  ['mah', 'Mehnat huquqi', 3], ['ekh', 'Ekologiya huquqi', 4], ['xkr', 'Xalqaro kriminalistika', 4], ['iph', "Iqtisodiy protsessual huquq", 4],
-].map(([id, n, kurs]) => ({ id, n, kurs, q: 400 + id.length * 37, m: 18 }));
-const OYINLAR = FANLAR.flatMap(f => Array.from({ length: 6 }, (_, i) => { const t = 'm0' + (i + 1); return { id: `${f.id}-${t}-quiz`, fan: f.id, t, type: 'quiz', title: `${f.n}: ${i + 1}-mavzu`, n: 20 }; }));
+// Katalog — haqiqiy manbadan (apps/api/src): 29 fan, mavzu nomlari, 422 o'yin to'plami. Yurgizish: npm run soxta-api (cfstub bilan)
+const { FAN_DEF } = await import('../../api/src/fan.mjs');
+const { oyinList, oyinGet, topics } = await import('../../api/src/sayt.mjs');
+const OYINLAR = oyinList();
+const FANLAR = Object.entries(FAN_DEF).map(([id, f]) => {
+  const T = topics(id);
+  return { id, n: f.n, c: f.c?.[0], st: f.st, kurs: f.k, m: T.length, q: T.reduce((a, t) => a + (t.mc?.length || 0) + (t.tn?.length || 0), 0) };
+});
 const AK = [['ai-yurist', 'Yurist uchun sun’iy intellekt', 'Texnologiya'], ['shartnoma', 'Shartnoma', 'Biznes'], ['soliq', 'Soliq', 'Biznes'], ['sud-yuristi', 'Sud yuristi', 'Amaliyot'], ['kelajak-yuristi', 'Kelajak yuristi', 'Karyera']].map(([kod, nom, yonalish]) => ({ kod, nom, yonalish, turi: 'Doyse Akademiya', tayyor: kod !== 'soliq' }));
 const stats = { n: { talaba: 18240, ustoz: 312, dars: 1460, javob: 2_140_000 }, p: { m: 49000, y: 390000, v: 149000 }, exam: '2027-03-15', fans: FANLAR };
 
 const POST = {
+  'web.ak.prog': () => ({ ok: 1, p: { 'ai-yurist': { m1d1: 90, m1d2: 80 } }, f: {}, c: {}, r: [] }),
   'web.fans': () => (ROL === 'mehmon' ? { err: 'auth' } : { ok: 1, name: 'Sardor Aliyev', prem: 1, my: [{ fan: 'jh' }, { fan: 'fh' }], last: 'jh', staff: ROL === 'ustoz' }),
   'web.use': () => ({ ok: 1, stok: 'S' }),
   'web.who': () => ({ ok: 1, name: 'Sardor Aliyev', creator: ROL === 'ustoz', staff: false, admin: false, groups: [{ id: 'g1', n: 'A+ 3-guruh' }] }),
   'v33.home': () => ({ ok: 1, xp: 4820, coins: 315, streak: { streak: 12, today: 8 }, dt: { n: 20, answered: 8 } }),
   'me.stats': () => ({ ok: 1, place: 87, gplace: 2, total: 1840, correct: 1422, best: 21, wk: 640, rank: { name: 'Kumush', next: { name: 'Oltin', at: 6000 } }, badges: [{ b: 'f', name: 'Birinchi qadam' }] }),
-  'sert.home': () => ({ ok: 1, bestRasmiy: 128, kirgan: 1, qonunlar: [{ id: 'kons', n: 1, nom: 'Konstitutsiya', bolim: 'Asosiy', soni: { y1: 40, y2: 30, o: 70 }, best: 82 }, { id: 'jk', n: 2, nom: 'Jinoyat kodeksi', bolim: 'Asosiy', soni: { y1: 60, y2: 40, o: 100 }, best: 64 }] }),
+  'sert.home': () => ({ ok: 1, bestRasmiy: 72, kirgan: 1, qonunlar: [{ id: 'kons', n: 1, nom: 'Konstitutsiya', bolim: 'Asosiy', soni: { y1: 40, y2: 30, o: 70 }, best: 82 }, { id: 'jk', n: 2, nom: 'Jinoyat kodeksi', bolim: 'Asosiy', soni: { y1: 60, y2: 40, o: 100 }, best: 64 }] }),
   'dars.home': () => ({ ok: 1, tasks: [{ title: 'Jinoyat tarkibi', n: 20, deadline: Date.now() + 86400e3 }] }),
   'ses.liga': () => ({ ok: 1, list: [{ name: 'Madina', xp: 1200 }, { name: 'Sardor', xp: 980 }, { name: 'Jasur', xp: 870 }] }),
-  'web.gt.my': () => ({ ok: 1, list: [{ id: 1, cls: '3-guruh', gid: 'jh-2-quiz', title: 'Jinoyat tarkibi', n: 20, until: Date.now() + 2 * 864e5 }] }),
+  'web.gt.my': () => ({ ok: 1, list: [{ id: 1, cls: '3-guruh', gid: 'jh-m01-quiz', title: 'Jinoyat tarkibi', n: 20, until: Date.now() + 2 * 864e5 }] }),
   'web.cls.my': () => ({ ok: 1, list: ROL === 'mehmon' ? [] : [{ id: 'c1', nom: '3-guruh', fan: 'jh', ustoz: 'Aziz Karimov' }] }),
   'web.cls.view': () => ({ ok: 1, nom: '3-guruh', rating: [{ o: 1, name: 'Madina', ball: 320 }, { o: 2, name: 'Sardor', ball: 290, me: 1 }] }),
   'web.aplus': j =>
@@ -40,7 +43,13 @@ createServer((q, s) => {
     const a = u.searchParams.get('action');
     if (a === 'stats') return yoz(stats);
     if (a === 'oyinlar') return yoz({ ok: 1, list: OYINLAR });
-    if (a === 'ak') return yoz({ ok: 1, kurslar: AK });
+    if (a === 'ak') {
+      const kod = u.searchParams.get('kod');
+      if (!kod) return yoz({ ok: 1, kurslar: AK });
+      const k = AK.find(x => x.kod === kod);
+      return yoz(k ? { ok: 1, kurs: { kod, nom: k.nom, modullar: [1, 2, 3].map(m => ({ nom: `${m}-modul: ${['Asoslar', 'Amaliyot', 'Murakkab holatlar'][m - 1]}`, darslar: [1, 2, 3].map(d => ({ id: `m${m}d${d}`, nom: `${m}.${d}. Dars mavzusi`, daqiqa: 12 + d * 3 })) })), test_yopiq: 20 } } : { err: 'nf' });
+    }
+    if (a === 'oyin') { const g = oyinGet(u.searchParams.get('id')); return yoz(g || { err: 'id' }); }
     return yoz({ err: 'unknown' });
   }
   let b = '';

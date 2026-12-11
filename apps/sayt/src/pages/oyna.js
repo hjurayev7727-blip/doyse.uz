@@ -36,9 +36,10 @@ export function eskiManzil(tur, id, query = new URLSearchParams()) {
   }
   if (tur === 'jonli') return { h: 'live/' + i.replace(/\D/g, '') };
   if (tur === 'studiya') return { h: STUDIYA[i] || 'yarat' };
-  if (tur === 'kurs') return { h: 'akademiya/' + i };
+  if (tur === 'kurs') return { h: 'akademiya/' + i.split('--').filter(Boolean).slice(0, 2).join('/') }; // kod[--dars|--test]
   if (tur === 'notes') return { h: 'konspekt' };
   if (tur === 'dosye') return { h: 'talaba/dosye' };
+  if (tur === 'dars' && i === 'aplus') return { h: 'aplus/a' }; // A+ bepul tarif: kunlik test, Blits
   if (tur === 'dars') return { h: 'aplus/dars', bos: /^\d{1,12}$/.test(i) ? 'apd:' + i : i === 'oqish' ? 'mat' : '' }; // A+ topshiriq / material
   return null;
 }

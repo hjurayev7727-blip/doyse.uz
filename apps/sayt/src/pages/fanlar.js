@@ -1,4 +1,5 @@
-// Fanlar (J11, F6, E14): 29 ta fan 1–4 kurs bo'yicha; tepada «Mening fanlarim». Qator: muqova, mavzular soni, holat.
+// Fanlar (M8): muqovali kartalar 1–4 kurs bo'yicha guruhlangan; tepada «Mening fanlarim». Karta: muqova, nom, mavzular soni, holat.
+import '../styles/bolimlar.css';
 import { h, mount, son } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
@@ -6,8 +7,24 @@ import { sarlavha, blok, qator, chiplar, xato, bosh } from '../ui/komponent.js';
 
 export const muqova = id => `/rasm/muqova/${id}.webp`;
 
+/** M8: muqovali fan kartasi (butun karta — fan sahifasi). */
+export function fanKarta(f, { mening = false } = {}) {
+  const ochiq = f.st !== 'soon';
+  return h(
+    'a.fan-karta',
+    { href: '/fanlar/' + f.id },
+    h('span.fan-karta__rasm', { style: { '--r': f.c || 'var(--sariq)' } }, h('img', { src: muqova(f.id), alt: '', loading: 'lazy', decoding: 'async', width: 320, height: 200, onerror: e => e.target.remove() })),
+    h(
+      'span.fan-karta__matn',
+      h('strong.fan-karta__nom', f.n),
+      h('span.kichik', [f.kurs + '-kurs', f.m ? son(f.m) + ' ta mavzu' : null, f.q ? son(f.q) + ' ta savol' : null].filter(Boolean).join(' · ')),
+      (mening || !ochiq) && h('span.fan-karta__belgilar', mening && h('span.belgi.belgi--sariq', 'Mening fanim'), !ochiq && h('span.belgi', 'Tez kunda')),
+    ),
+  );
+}
+
 export function fanQator(f) {
-  const ochiq = f.st === 'open';
+  const ochiq = f.st !== 'soon';
   return qator({
     url: '/fanlar/' + f.id,
     nom: f.n,
@@ -33,13 +50,14 @@ export default async function fanlarSahifa({ query }) {
     mount(
       ruyxat,
       ...guruh.map(k => {
-        const G = L.filter(f => f.kurs === k).sort((a, b) => (a.st === 'open' ? 0 : 1) - (b.st === 'open' ? 0 : 1));
-        return G.length ? blok(k + '-kurs', { id: 'k' + k, izoh: G.length + ' ta fan' }, h('div.ruyxat', ...G.map(fanQator))) : null;
+        const G = L.filter(f => f.kurs === k).sort((a, b) => (a.st === 'soon' ? 1 : 0) - (b.st === 'soon' ? 1 : 0));
+        return G.length ? blok(k + '-kurs', { id: 'k' + k, izoh: G.length + ' ta fan' }, h('div.fan-tor', ...G.map(f => fanKarta(f, { mening: meningId.has(f.id) })))) : null;
       }),
     );
   };
 
   const mening = kirganmi() ? S.fanlarim.map(m => F.find(f => f.id === m.fan)).filter(Boolean) : [];
+  const meningId = new Set(mening.map(f => f.id));
   const kursSoni = k => F.filter(f => String(f.kurs) === k).length;
 
   const filtr = h(
@@ -77,7 +95,7 @@ export default async function fanlarSahifa({ query }) {
     node: h(
       'div.sahifa',
       sarlavha({ yol: [{ nom: 'Fanlar' }], nom: 'Yuridik fanlar', izoh: `${F.length} ta fan, 1–4 kurs. Har fanda mavzular, mashqlar, o'yinlar, konspekt va dosye.` }),
-      mening.length > 0 && blok('Mening fanlarim', { id: 'mening' }, h('div.ruyxat', ...mening.map(fanQator))),
+      mening.length > 0 && blok('Mening fanlarim', { id: 'mening' }, h('div.fan-tor', ...mening.map(f => fanKarta(f)))),
       filtr,
       ruyxat,
     ),

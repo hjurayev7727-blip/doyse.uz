@@ -1,5 +1,5 @@
 // Dars (L1–L25, J14): kod bilan kirish tepada; guruh a'zosiga ichki tablar Bugun · Notes · Reyting · Guruh (L8),
-// bir nechta guruh bo'lsa almashtirgich chiplar (L14); guruhsizga — ochiq guruhlar, bepul namuna dars, natija kafolati (L12).
+// bir nechta guruh bo'lsa almashtirgich chiplar (L14); guruhsizga — qanday ishlaydi, ochiq guruhlar, bepul sinab ko'rish (M17).
 import { h } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { songgiQosh } from '../core/malumot.js';
@@ -63,34 +63,37 @@ export default async function dars({ p }) {
   };
 }
 
+/** M17: guruhsiz yoki mehmon — qanday ishlaydi (3 qadam), ochiq guruhlar, bepul sinab ko'rish. Yozilish eski A+ oqimida (to'lov cheki). */
 function guruhsiz(join) {
   const ochiq = join?.status === 'open' ? join.groups || [] : [];
+  const yozil = '/oyna/dars/bugun';
   return [
-    ochiq.length > 0 &&
-      blok(
-        'Ochiq guruhlar',
-        { id: 'd-och', izoh: join.status === 'pending' ? 'Arizangiz ko‘rib chiqilmoqda' : 'Yozilish ochiq' },
-        h('div.ruyxat', ...ochiq.map(g => qator({ url: '/dars/yozilish?g=' + g.id, nom: g.name, izoh: [g.teacher_name, g.members && g.members + ' a’zo'].filter(Boolean).join(' · '), ikonka: 'odamlar', rang: '#0E7C66' }))),
-      ),
     blok(
-      'Guruhga qo‘shilish',
-      { id: 'd-g', izoh: "Ustoz havola yuboradi → siz bosasiz → ustoz tasdiqlaydi." },
+      'Qanday ishlaydi',
+      { id: 'd-q' },
       h(
-        'div.ruyxat',
-        qator({ url: '/dars/ochiq', nom: 'Ochiq guruhlar', izoh: "Yozilish ochiq bo'lgan A+ va repetitor guruhlari", ikonka: 'odamlar', rang: '#0E7C66' }),
-        qator({ url: '/dars/namuna', nom: 'Bepul namuna dars', izoh: 'GIPER 1-kun: dars + namuna test', ikonka: 'kurslar', rang: '#0E7C66', vaqt: '40 daqiqa' }),
-        qator({ url: '/dars/kafolat', nom: 'Natija kafolati', izoh: "Shartlar va A+ natijalari", ikonka: 'sertifikat', rang: '#0E7C66' }),
+        'ol.dars-qadam',
+        h('li', h('strong', 'Guruhni tanlang'), h('span.kichik', 'A+ sertifikat guruhi, repetitor yoki seminar.')),
+        h('li', h('strong', "Yoziling — ustoz tasdiqlaydi"), h('span.kichik', "Ariza va to'lov cheki yuboriladi, ustoz qabul qiladi.")),
+        h('li', h('strong', 'Har kuni dars va topshiriq'), h('span.kichik', 'Material, test, kazus va reyting — shu bo‘limda.')),
       ),
+    ),
+    blok(
+      'Ochiq guruhlar',
+      { id: 'd-och', izoh: join?.status === 'pending' ? 'Arizangiz ko‘rib chiqilmoqda' : 'Yozilish ochiq bo‘lgan guruhlar' },
+      ochiq.length
+        ? h('div.ruyxat', ...ochiq.map(g => qator({ url: yozil, nom: g.name, izoh: [g.teacher_name, g.members && g.members + ' a’zo'].filter(Boolean).join(' · '), ikonka: 'odamlar', rang: '#0E7C66' })))
+        : h('div.karta.qator-amal', h('p', "Guruhlar ro'yxati va yozilish shartlari."), tugma("Guruhlarni ko'rish", { href: yozil, ikonka: 'odamlar' })),
+    ),
+    blok(
+      "Bepul sinab ko'rish",
+      { id: 'd-sin' },
+      h('div.karta.qator-amal', h('p', 'Guruhga yozilmasdan: kunlik test va Blits — bepul tarifda har kuni.'), tugma("Sinab ko'rish", { tur: 'oq', href: '/oyna/dars/aplus' })),
     ),
     blok(
       "O'zingiz uchun dars",
       { id: 'd-oz' },
-      bosh({
-        ikonka: 'studiya',
-        nom: 'Studiyada dars tuzing',
-        matn: "Mavzular, savol turi va sonini tanlang — Doyse siz uchun dars yig'adi.",
-        amal: tugma('Studiyaga o‘tish', { href: '/studiya?tur=dars' }),
-      }),
+      h('div.karta.qator-amal', h('p', "Mavzular, savol turi va sonini tanlang — Studiya siz uchun dars yig'adi."), tugma('Studiyada dars tuzish', { tur: 'oq', href: '/studiya?tur=dars' })),
     ),
   ];
 }

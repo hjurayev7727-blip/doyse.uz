@@ -1,4 +1,5 @@
-// Sertifikat xizmatlari sahifasi (H14). «Boshlash» — mavjud A+ test dvigateli (K7: dvigatel o'zgarmaydi, yangi qobiqda ochiladi).
+// Sertifikat testi oldidan qisqa tanishtiruv (M7, N9). «Boshlash» — mavjud A+ test dvigateli, to'liq ekranda (K7, N4).
+import { sertUy } from '../core/malumot.js';
 import { xizmatSahifa } from '../ui/xizmat.js';
 import { SERT_XIZMAT } from './sertifikat.js';
 
@@ -11,19 +12,29 @@ const MATN = {
   qonun: "Tanlangan qonun bo'yicha test: 30 ta savol, har biriga izoh va qonun moddasi.",
 };
 
-export default function sertXizmat({ id }) {
-  const x = SERT_XIZMAT.find(s => s.id === id) || { id, nom: id === 'qonun' ? "Qonun bo'yicha test" : 'Xizmat', ikonka: 'sertifikat' };
+const SAVOL = { kunlik: 10, sinov: null, aqlli: 15, chempionat: 20, qonun: 30 };
+
+export default async function sertXizmat({ id }) {
+  const x = SERT_XIZMAT.find(s => s.id === id);
+  const qid = new URLSearchParams(location.search).get('id');
+  const r = id === 'qonun' || id === 'sinov' ? await sertUy().catch(() => ({})) : {};
+  const qonun = id === 'qonun' ? (r.qonunlar || []).find(q => q.id === qid) : null;
+  if (!x && !qonun) return (await import('./topilmadi.js')).default();
+  const nom = qonun ? qonun.nom + ': test' : x.nom;
+  const natija = id === 'sinov' ? r.bestRasmiy : qonun?.best;
   return {
-    title: x.nom,
+    title: nom,
     node: xizmatSahifa({
-      yol: [{ nom: 'Sertifikat', url: '/sertifikat' }, { nom: x.nom }],
-      nom: x.nom,
-      tavsif: MATN[id] || x.izoh,
-      ikonka: x.ikonka,
-      vaqt: x.vaqt,
+      yol: [{ nom: 'Sertifikat', url: '/sertifikat' }, { nom }],
+      nom,
+      tavsif: MATN[id] || x?.izoh,
+      ikonka: x?.ikonka || 'sertifikat',
+      vaqt: x?.vaqt || '30 daqiqa',
+      savollar: SAVOL[id],
+      natija: natija != null ? natija + '%' : null,
       boshlash: '/oyna/sert/' + id + location.search,
       bloklar: [
-        { nom: 'Qanday ishlaydi', ichi: MATN[id] || x.izoh },
+        { nom: 'Qanday ishlaydi', ichi: MATN[id] || x?.izoh },
         { nom: 'Kimlar uchun', ichi: "Huquq milliy sertifikatiga tayyorlanayotgan abituriyentlar va talabalar uchun. Bepul tarifda kuniga cheklangan urinish, Premium va VIP'da cheklovsiz." },
       ],
     }),

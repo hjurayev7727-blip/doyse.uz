@@ -282,3 +282,107 @@
     border-top: 1px solid var(--chiziq);
   }
 }
+/* Fanlar (M8): muqovali kartalar */
+.fan-tor {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--s4);
+}
+.fan-karta {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  border-radius: var(--r);
+  background: var(--yuza);
+  box-shadow: var(--soya);
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  transition: transform var(--tez) var(--ease), box-shadow var(--tez) var(--ease);
+}
+.fan-karta:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--soya-kotar);
+}
+.fan-karta:focus-visible {
+  outline: 3px solid var(--sariq);
+  outline-offset: 2px;
+}
+.fan-karta__rasm {
+  display: block;
+  aspect-ratio: 16 / 10;
+  background: color-mix(in srgb, var(--r) 22%, var(--yuza));
+}
+.fan-karta__rasm img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.fan-karta__matn {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  padding: var(--s3) var(--s4) var(--s4);
+}
+.fan-karta__nom {
+  font-size: 16px;
+  line-height: 1.3;
+}
+.fan-karta__belgilar {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+@media (max-width: 719px) {
+  .fan-tor {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--s3);
+  }
+  .fan-karta__matn {
+    padding: var(--s2) var(--s3) var(--s3);
+  }
+  .fan-karta__nom {
+    font-size: 14px;
+  }
+}
+/* Kurs sahifasi (M16) */
+.kurs-bosh {
+  display: grid;
+  grid-template-columns: minmax(0, 420px) 1fr;
+  gap: var(--s5);
+  align-items: center;
+  padding: var(--s4);
+  border-radius: var(--r);
+  background: var(--yuza);
+  box-shadow: var(--soya);
+}
+.kurs-bosh__rasm {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--r-sm);
+  background: var(--fon);
+}
+.kurs-bosh__matn {
+  display: grid;
+  gap: var(--s3);
+}
+.kurs-bosh__prog {
+  display: grid;
+  gap: 6px;
+  max-width: 360px;
+}
+.kurs-darslar {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.kurs-darslar > li + li {
+  border-top: 1px solid var(--chiziq);
+}
+@media (max-width: 719px) {
+  .kurs-bosh {
+    grid-template-columns: 1fr;
+  }
+}

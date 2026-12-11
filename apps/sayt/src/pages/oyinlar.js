@@ -1,7 +1,11 @@
-// O'yinlar katalogi (S6, F9, P12): qidiruv + Yakka/Sinf bilan chiplari, bir xil kartalar to'ri.
-// /oyinlar/:id — o'yin yoki mashq xizmat sahifasi (H14).
+// O'yinlar (M12): ikki tab — «Mavzu bo'yicha» (fan → mavzu → tayyor o'yinlar) | «O'yin turi bo'yicha» (mexanikalar).
+// /oyinlar/:id — o'yin turi yoki mashq tanishtiruvi (M7).
 import '../styles/bolimlar.css';
-import { h } from '../core/dom.js';
+import './fan.css';
+import { h, mount } from '../core/dom.js';
+import { apiGet } from '../core/api.js';
+import { S } from '../core/sessiya.js';
+import { fanlar } from '../core/malumot.js';
 import { sarlavha, blok, chiplar, bosh, tugma } from '../ui/komponent.js';
 import { xizmatSahifa } from '../ui/xizmat.js';
 import { MEXANIKA, MASHQLAR } from '../data/katalog.js';
@@ -18,31 +22,91 @@ function oyinKarta(o) {
   );
 }
 
-export default function oyinlar({ p = {}, query }) {
+const OYIN_TUR = { quiz: 'Viktorina', tasnif: 'Tasnif', xotira: 'Xotira juftlari' };
+
+export default async function oyinlar({ p = {}, query }) {
   if (p.id) return oyinXizmat(p.id);
+  let tab = query?.get('tab') === 'tur' ? 'tur' : 'mavzu';
+  const joy = h('div');
+  const yangila = (k, v) => {
+    const u = new URL(location.href);
+    v ? u.searchParams.set(k, v) : u.searchParams.delete(k);
+    history.replaceState(history.state, '', u);
+  };
+  const [r, o] = await Promise.all([fanlar(), apiGet('oyinlar', {}, { ttl: 3600_000 })]);
+  const tabNav = chiplar(
+    [{ id: 'mavzu', nom: "Mavzu bo'yicha" }, { id: 'tur', nom: "O'yin turi bo'yicha" }],
+    tab,
+    v => ((tab = v), yangila('tab', v === 'tur' ? 'tur' : ''), chiz()),
+    { nom: "Ko'rinish" },
+  );
+  const chiz = () => mount(joy, tab === 'tur' ? turBoyicha(query) : mavzuBoyicha(r.fans || [], o.list || [], query, yangila));
+  chiz();
+  const node = h(
+    'div.sahifa',
+    sarlavha({ yol: [], nom: "O'yinlar", izoh: "Fan mavzularini o'yin orqali mustahkamlang: yakka yoki butun sinf bilan jonli.", amal: tugma("O'yin yaratish", { href: '/studiya', ikonka: 'studiya' }) }),
+    h('div.oyin-tab', tabNav),
+    joy,
+    blok('Jonli o‘yinga kirish', { id: 'o-kod' }, h('div.karta.qator-amal', h('p', "Ustoz bergan 6 xonali kod bilan sinf o'yiniga qo'shiling."), tugma('Kod bilan kirish', { href: '/kod', ikonka: 'qr' }))),
+  );
+  return { title: "O'yinlar", desc: "Huquq fanlari bo'yicha 30 dan ortiq o'yin: mavzu bo'yicha tayyor o'yinlar va o'yin turlari.", node };
+}
+
+/** M12 «Mavzu bo'yicha»: fan tanlanadi → mavzular → shu mavzuning tayyor o'yinlari. */
+function mavzuBoyicha(fans, list, query, yangila) {
+  const borFan = new Set(list.map(g => g.fan));
+  const mening = (S.fanlarim || []).map(m => m.fan).filter(id => borFan.has(id));
+  const F = fans.filter(f => borFan.has(f.id)).sort((a, b) => (mening.includes(b.id) ? 1 : 0) - (mening.includes(a.id) ? 1 : 0));
+  if (!F.length) return bosh({ ikonka: 'oyinlar', nom: "O'yinlar yuklanmadi", matn: "Birozdan keyin qayta urinib ko'ring." });
+  let fan = F.some(f => f.id === query?.get('fan')) ? query.get('fan') : F[0].id;
+  const ruyxat = h('div');
+  const chizF = () => {
+    const by = new Map();
+    for (const g of list) {
+      if (g.fan !== fan) continue;
+      if (!by.has(g.t)) by.set(g.t, { nom: g.title, oyinlar: [] });
+      by.get(g.t).oyinlar.push(g);
+    }
+    mount(
+      ruyxat,
+      h(
+        'div.ruyxat',
+        ...[...by].map(([t, m], i) =>
+          h(
+            'div.oyin-mavzu',
+            h('span.mavzu__raqam', String(i + 1)),
+            h('div.oyin-mavzu__matn', h('a.mavzu__havola', { href: `/fanlar/${fan}/mavzu/${t}` }, h('strong', m.nom)), h('div.oyin-mavzu__tur', ...m.oyinlar.map(g => tugma(OYIN_TUR[g.type] || "O'yin", { tur: 'oq', kichik: true, href: '/oyna/oyin/' + g.id })))),
+          ),
+        ),
+      ),
+    );
+  };
+  chizF();
+  return h(
+    'div.sahifa',
+    h('div.fanlar__filtr', chiplar(F.map(f => ({ id: f.id, nom: f.n })), fan, v => ((fan = v), yangila('fan', v), chizF()), { nom: 'Fan' })),
+    ruyxat,
+  );
+}
+
+/** M12 «O'yin turi bo'yicha»: mexanikalar (qidiruv + Yakka/Sinf). Mashq turlari — fan ichidagi Mashq tabida (M13). */
+function turBoyicha(query) {
   let filtr = query?.get('tur') || 'hammasi';
   let soz = query?.get('q') || '';
   const tor = h('div.oyin-tor');
-  const mashqTor = h('div.oyin-tor');
   const mos = o => (filtr === 'hammasi' || o.tur === filtr || (o.tur === 'ikkalasi' && filtr !== 'dost')) && (!soz || (o.nom + ' ' + o.tavsif).toLowerCase().includes(soz.toLowerCase()));
   const chiz = () => {
     const A = MEXANIKA.filter(mos);
-    const B = MASHQLAR.filter(mos);
-    tor.replaceChildren(...(A.length ? A.map(oyinKarta) : [bosh({ ikonka: 'qidiruv', nom: "Hech narsa topilmadi", matn: "Boshqa so'z yoki filtrni sinab ko'ring." })]));
-    mashqTor.replaceChildren(...B.map(oyinKarta));
-    mashqTor.closest('section')?.toggleAttribute('hidden', !B.length);
+    tor.replaceChildren(...(A.length ? A.map(oyinKarta) : [bosh({ ikonka: 'qidiruv', nom: 'Hech narsa topilmadi', matn: "Boshqa so'z yoki filtrni sinab ko'ring." })]));
   };
   const qidir = h('input.kiritma', { type: 'search', placeholder: "O'yin nomi…", value: soz, 'aria-label': "O'yinlarni qidirish", oninput: e => ((soz = e.target.value), chiz()) });
-  const node = h(
-    'div.sahifa',
-    sarlavha({ yol: [], nom: "O'yinlar", izoh: "Fan mavzularini o'yin orqali mustahkamlang: yakka, do'st bilan yoki butun sinf bilan jonli.", amal: tugma("O'yin yaratish", { href: '/studiya', ikonka: 'studiya' }) }),
-    h('div.fanlar__filtr', qidir, chiplar([{ id: 'hammasi', nom: 'Hammasi' }, { id: 'yakka', nom: 'Yakka' }, { id: 'sinf', nom: 'Sinf bilan' }, { id: 'dost', nom: "Do'st bilan" }], filtr, v => ((filtr = v), chiz()), { nom: "O'yin turi" })),
-    blok('Mashqlar', { id: 'o-mashq', izoh: "Tez natija beradigan mashq turlari" }, mashqTor),
-    blok("O'yin mexanikalari", { id: 'o-mex', izoh: "Istalgan fan yoki mavzu savollari bilan ishlaydi" }, tor),
-    blok('Jonli o‘yinga kirish', { id: 'o-kod' }, h('div.karta.qator-amal', h('p', "Ustoz bergan 6 xonali kod bilan sinf o'yiniga qo'shiling."), tugma('Kod bilan kirish', { href: '/kod', ikonka: 'qr' }))),
-  );
   chiz();
-  return { title: "O'yinlar", desc: "Huquq fanlari bo'yicha 30 dan ortiq o'yin va mashq: yakka, do'st bilan va sinf bilan jonli.", node };
+  return h(
+    'div.sahifa',
+    h('div.fanlar__filtr', qidir, chiplar([{ id: 'hammasi', nom: 'Hammasi' }, { id: 'yakka', nom: 'Yakka' }, { id: 'sinf', nom: 'Sinf bilan' }], filtr, v => ((filtr = v), chiz()), { nom: "O'yin turi" })),
+    h('p.kichik', "Har bir tur istalgan fan mavzusi savollari bilan o'ynaladi: avval mavzuni, keyin turni tanlaysiz."),
+    tor,
+  );
 }
 
 function oyinXizmat(id) {

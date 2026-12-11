@@ -77,7 +77,9 @@ async function chiz(r) {
     asosiy.classList.remove('kirdi');
     void asosiy.offsetWidth;
     asosiy.classList.add('kirdi');
-    if (!history.state?.saqla) scrollTo({ top: 0 });
+    const nishon = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (nishon) nishon.closest('section')?.scrollIntoView({ block: 'start' }) ?? nishon.scrollIntoView();
+    else if (!history.state?.saqla) scrollTo({ top: 0 });
   } catch (e) {
     console.error(e);
     if (meniki === navbat) mount(asosiy, xato(navigator.onLine ? 'srv' : 'net', () => chiz(r)));
