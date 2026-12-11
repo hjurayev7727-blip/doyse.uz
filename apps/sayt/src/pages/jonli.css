@@ -363,3 +363,53 @@
     margin-left: auto;
   }
 }
+/* dars bosqichi talaba telefonida */
+.jl-bosqich {
+  display: grid;
+  gap: var(--s3);
+  max-width: 640px;
+  width: 100%;
+  margin: 0 auto;
+  padding: var(--s4);
+  text-align: left;
+}
+.jl-bosqich__matn {
+  background: var(--yuza);
+  color: var(--matn);
+  border-radius: 12px;
+  padding: var(--s4);
+  line-height: 1.5;
+}
+.jl-ovoz {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s3);
+}
+.jl-gaplar,
+.jl-jad {
+  display: grid;
+  gap: var(--s2);
+}
+.jl-gap {
+  text-align: left;
+  min-height: 44px;
+  padding: var(--s2) var(--s3);
+  border: 1px solid var(--chiziq);
+  border-radius: 10px;
+  background: var(--yuza);
+  color: var(--matn);
+  font: inherit;
+}
+.jl-gap[aria-pressed='true'] {
+  border-color: var(--sariq-bos);
+  background: var(--sariq-och);
+}
+.jl-jad__q {
+  display: grid;
+  gap: var(--s2);
+}
+.jl-jad__q > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: var(--s2);
+}

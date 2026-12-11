@@ -5,6 +5,7 @@
 import './imtihon.css';
 import './oyin.css';
 import './jonli.css';
+import './efir.css';
 import { h, mount } from '../core/dom.js';
 import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
@@ -142,6 +143,7 @@ async function oyinchi(kod) {
     }
     if (s.err) return;
     st = s;
+    if (dars.faol) return; // dars bosqichi (kazus, taqdimot, javob) ekranda — o'yin chizilmaydi
     nomEl.textContent = s.title || 'Jonli o‘yin';
     ballEl.textContent = s.me ? s.me.s + ' ball' : '';
     s.mode === 'chain' ? zanjir(s) : savolXona(s);
@@ -319,12 +321,99 @@ async function oyinchi(kod) {
     );
   }
 
+  // Dars efiri (efir.js): shu kod darsga tegishli bo'lsa — bosqich telefonda (talaba tomoni, eski talaba.js efDraw o'rniga)
+  const dars = { faol: false, bor: false, kalit: '' };
+  async function darsSoro() {
+    if (!ildiz.isConnected) return;
+    const r = await api('web.dosye.live', { code: kod, pid });
+    if (!r.ok) return;
+    if (r.off) {
+      if (dars.bor) {
+        stop();
+        clearInterval(darsT);
+        sessionStorage.removeItem(kalit);
+        document.documentElement.classList.remove('toliq-ekran');
+        mount(maydon, h('div.jl-xabar', h('h1', 'Dars yakunlandi'), h('p', 'Natija va uyga vazifa — Dosyelarim bo‘limida.'), h('button.o-katta', { type: 'button', onclick: () => bor('/dosye') }, 'Dosyelarim')));
+      }
+      return;
+    }
+    dars.bor = true;
+    const g = r.sg || {};
+    if (['zanjir', 'sorov', 'nazorat', 'sem'].includes(g.t)) {
+      if (r.code && r.code !== kod) {
+        stop();
+        clearInterval(darsT);
+        return bor('/jonli/' + r.code, { almashtir: true });
+      }
+      if (dars.faol) ((dars.faol = false), (kalitChiz = ''), yangila());
+      return;
+    }
+    dars.faol = true;
+    nomEl.textContent = r.nm;
+    const k = [r.i, r.j, r.ans, r.voted].join('|');
+    if (k === dars.kalit) return;
+    dars.kalit = k;
+    mount(maydon, await bosqichEkran(r, kod, pid, () => ((dars.kalit = ''), darsSoro())));
+  }
+  const darsT = setInterval(darsSoro, 2000);
+  setTimeout(darsSoro, 400);
+
   const chiqdi = () => document.hidden && st?.ph === 'q' && api('live.exit', { code: kod, pid });
   document.addEventListener('visibilitychange', chiqdi);
   mount(maydon, h('div.o-yuklash', h('div.imt-kutish__aylana'), h('p', 'Xonaga ulanmoqda…')));
   await yangila();
   soroq = setInterval(() => (ildiz.isConnected ? yangila() : (stop(), document.removeEventListener('visibilitychange', chiqdi))), 1500);
   return { title: 'Jonli o‘yin', node: ildiz };
+}
+
+/* ---- dars bosqichi talaba telefonida ---- */
+const RANG6 = ['#e21b3c', '#1368ce', '#d89e00', '#26890c', '#7b3fbf', '#0e8f8f'];
+const gaplar = t => String(t || '').split(/(?<=[.!?;])\s+/).filter(Boolean);
+let KZJ = null;
+async function bosqichEkran(r, kod, pid, keyin) {
+  const g = r.sg || {};
+  const ogoh = h('p.imt-ogoh');
+  const yubor = async (x, btn) => {
+    if (btn) btn.disabled = true;
+    const a = await api('web.dosye.ans', { code: kod, pid, x });
+    if (btn) btn.disabled = false;
+    if (!a.ok) return (ogoh.textContent = { pid: 'Avval xonaga kiring.', stage: 'Bosqich almashdi.', arg: 'Javobni to‘ldiring.', slow: 'Juda tez. Birozdan keyin.' }[a.err] || 'Qabul qilinmadi.');
+    keyin();
+  };
+  const tayyor = m => h('div.jl-xabar', h('div', ikon('tasdiq', { o: 48 })), h('h1', m), h('p', 'Doskaga qarang — ustoz natijani ko‘rsatadi.'));
+  const sar = h('p.jl-izoh', r.i + 1 + ' / ' + r.n + ' · ' + (g.name || ''));
+  const variant = (o, fn) => h('div.o-javoblar', o.map((t, j) => h('button.o-jav', { type: 'button', class: 'o-k' + (j % 4), onclick: e => fn(j, e.currentTarget) }, shakl(j), h('span', t))));
+  let ichi;
+  if (g.t === 'kazus') {
+    KZJ ||= fetch('/data/kazus.json').then(x => x.json()).catch(() => []);
+    const K = g.ref && (await KZJ).find(x => x.id === g.ref);
+    const matn = K ? K.snap.filter(x => !/^(Yechim|Qoida)/.test(x[0])).map(x => h('p', h('b', x[0] + '. '), x[1])) : String(g.txt || '').split('\n').map(x => h('p', x));
+    ichi = [h('h1.jl-bosqich__nom', K?.title || g.name), h('div.jl-bosqich__matn', matn), r.voted ? h('p.jl-izoh', 'Ovozingiz qabul qilindi.') : h('div.jl-ovoz', ['Ayblov', 'Himoya'].map((t, v) => h('button.o-katta', { type: 'button', onclick: async e => { e.currentTarget.disabled = true; const a = await api('web.dosye.vote', { code: kod, pid, v }); a.ok ? keyin() : (ogoh.textContent = 'Ovoz qabul qilinmadi.'); } }, t)))];
+  } else if (g.t === 'taqdim') {
+    const sl = g.sl?.[r.j || 0];
+    ichi = !sl
+      ? [h('h1', 'Doskaga qarang')]
+      : sl.k === 'q'
+        ? r.ans ? [tayyor('Javobingiz qabul qilindi')] : [h('p.o-savol__matn', sl.q), variant(sl.o || [], (j, b) => yubor(j, b))]
+        : [h('div.jl-bosqich__matn', sl.h ? h('h2', sl.h) : null, sl.txt ? h('p', sl.txt) : null, sl.k === 'p' ? h('p', 'PDF — doskada') : null), h('p.jl-izoh', 'Slayd ' + ((r.j || 0) + 1) + ' / ' + g.sl.length + ' · doskaga qarang')];
+  } else if (r.ans && !['ochiq', 'bulut'].includes(g.t) && ['ovoz', 'belgi', 'jadval'].includes(g.t)) ichi = [tayyor('Javobingiz doskaga tushdi')];
+  else if (g.t === 'ovoz') ichi = [h('p.o-savol__matn', g.q || g.name), variant(g.o || [], (j, b) => yubor(j, b))];
+  else if (g.t === 'ochiq' || g.t === 'bulut') {
+    const inp = g.t === 'ochiq' ? h('textarea.kiritma', { rows: 5, maxlength: 300, placeholder: 'Fikringiz va asosingiz', 'aria-label': 'Javob' }) : h('input.kiritma', { maxlength: 90, placeholder: '1–3 so‘z, vergul bilan', 'aria-label': 'So‘zlar' });
+    ichi = [h('p.o-savol__matn', g.q || g.name), r.ans ? h('p.jl-izoh', g.t === 'ochiq' ? 'Dalilingiz stolda. Qayta yozsangiz — almashtiriladi.' : 'So‘zingiz devorda. Yana yozsangiz — almashtiriladi.') : null, inp, h('button.o-katta', { type: 'button', onclick: e => { const v = inp.value.trim(); if (!v) return (ogoh.textContent = 'Javob yozing.'); yubor(g.t === 'bulut' ? v.split(/[,،]/).map(w => w.trim()).filter(Boolean) : v, e.currentTarget); } }, g.t === 'ochiq' ? 'Dalilni topshirish' : 'Devorga yozish')];
+  } else if (g.t === 'belgi') {
+    const tanl = new Set();
+    ichi = [h('p.o-savol__matn', g.q || g.name), h('div.jl-gaplar', gaplar(g.txt).map((t, i) => h('button.jl-gap', { type: 'button', 'aria-pressed': 'false', onclick: e => { tanl.has(i) ? tanl.delete(i) : tanl.add(i); e.currentTarget.setAttribute('aria-pressed', String(tanl.has(i))); } }, t))), h('button.o-katta', { type: 'button', onclick: e => (tanl.size ? yubor([...tanl], e.currentTarget) : (ogoh.textContent = 'Kamida bitta gapni belgilang.')) }, 'Yuborish')];
+  } else if (g.t === 'jadval') {
+    const sel = {};
+    ichi = [
+      h('p.o-savol__matn', g.q || g.name),
+      h('div.jl-jad', (g.it || []).map((x, i) => h('div.jl-jad__q', h('b', x), h('div', (g.cats || []).map((t, j) => h('button.jl-gap', { type: 'button', 'aria-pressed': 'false', onclick: e => { sel[i] = j; for (const b of e.currentTarget.parentNode.children) b.setAttribute('aria-pressed', String(b === e.currentTarget)); } }, t)))))),
+      h('button.o-katta', { type: 'button', onclick: e => { const x = (g.it || []).map((_, i) => sel[i]); if (x.some(y => y == null)) return (ogoh.textContent = 'Hamma bandni belgilang.'); yubor(x, e.currentTarget); } }, 'Jadvalni topshirish'),
+    ];
+  } else if (g.t === 'video' && g.yt) ichi = [h('h1', g.name), h('div.ef-video', h('iframe', { src: 'https://www.youtube-nocookie.com/embed/' + g.yt + '?rel=0', title: g.name, allow: 'fullscreen; picture-in-picture', allowfullscreen: true }))];
+  else ichi = [h('h1', g.name || 'Dars'), h('p', 'Doskaga qarang — ustoz tushuntirmoqda.')];
+  return h('div.jl-bosqich', sar, ...ichi, ogoh);
 }
 
 function kutish(matn, ismlar = [], chain) {
@@ -354,6 +443,8 @@ async function doskaSahifa(kod) {
   let soroq = null;
   const stop = () => clearInterval(soroq);
   const havola = location.origin + '/jonli/' + kod;
+  const dars = (new URLSearchParams(location.search).get('dars') || '').replace(/[^a-z0-9]/g, ''); // dars doskasidan ochilgan xona
+  const qayt = dars ? '/studiya/dars/' + dars + '/efir' : '/studiya';
 
   async function keyingi(e) {
     const b = e?.currentTarget;
@@ -381,10 +472,10 @@ async function doskaSahifa(kod) {
     const matn = s.ph === 'lobby' ? 'Boshlash' : s.ph === 'end' ? null : zan ? (s.ph === 'play' ? 'Bosqichni yopish' : 'Keyingi o‘yin') : s.ph === 'q' ? 'Javobni ochish' : s.i + 1 < s.n ? 'Keyingi savol' : 'Yakunlash';
     return h(
       'div.jl-boshqaruv',
-      h('button.jl-chiq', { type: 'button', onclick: () => (stop(), bor('/studiya')), 'aria-label': 'Doskadan chiqish' }, ikon('yop', { o: 20 })),
+      h('button.jl-chiq', { type: 'button', onclick: () => (stop(), bor(qayt)), 'aria-label': dars ? 'Darsga qaytish' : 'Doskadan chiqish' }, ikon('yop', { o: 20 })),
       h('div.jl-kod', h('span', 'Kod'), h('strong', kod.slice(0, 3) + ' ' + kod.slice(3))),
       h('span.jl-boshqaruv__nom', s.title),
-      matn ? tugma(matn, { onclick: keyingi, ikonka: 'strelka' }) : tugma('Yangi o‘yin', { href: '/jonli/yangi' }),
+      matn ? tugma(matn, { onclick: keyingi, ikonka: 'strelka' }) : dars ? tugma('Darsga qaytish', { href: qayt, ikonka: 'strelka' }) : tugma('Yangi o‘yin', { href: '/jonli/yangi' }),
     );
   }
 

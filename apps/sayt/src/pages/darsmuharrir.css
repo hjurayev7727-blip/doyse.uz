@@ -241,3 +241,54 @@
     width: 100%;
   }
 }
+/* bosqich mazmuni */
+.dm-mazmun {
+  margin-top: var(--s2);
+}
+.dm-mazmun summary {
+  cursor: pointer;
+  color: var(--havola);
+  min-height: 32px;
+}
+.dm-mazmun__ichi {
+  display: grid;
+  gap: var(--s3);
+  margin-top: var(--s2);
+}
+.dm-mazmun__ichi .maydon {
+  display: grid;
+  gap: 4px;
+}
+.dm-mazmun__ichi .maydon > span {
+  font-size: 14px;
+  color: var(--matn-2);
+}
+.dm-ok {
+  border: 1px solid var(--chiziq);
+  border-radius: 12px;
+  padding: var(--s3);
+  display: grid;
+  gap: var(--s2);
+}
+.dm-slaydlar {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--s3);
+}
+.dm-slayd {
+  display: grid;
+  gap: var(--s2);
+  padding: var(--s3);
+  border: 1px solid var(--chiziq);
+  border-radius: 12px;
+}
+.dm-slayd__bosh {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+}
+.dm-slayd__bosh select {
+  flex: 1;
+}

@@ -1045,3 +1045,159 @@ i.imt-n {
   background: var(--sariq);
   color: var(--kok);
 }
+
+/* ---- O'yin yaratish (yarat.js) va foydalanuvchi o'yini (ugoyin.js) ---- */
+.yr-ruyxat {
+  list-style: none;
+  margin: 0 0 var(--s3);
+  padding: 0;
+  display: grid;
+  gap: var(--s3);
+}
+.yr-el {
+  display: grid;
+  grid-template-columns: 28px 1fr auto;
+  gap: var(--s2);
+  align-items: start;
+  padding: var(--s3);
+  border: 1px solid var(--chiziq);
+  border-radius: 12px;
+  background: var(--yuza);
+}
+.yr-el__n {
+  font-weight: 600;
+  color: var(--matn-2);
+  padding-top: 10px;
+  text-align: center;
+}
+.yr-el__ichi {
+  display: grid;
+  gap: var(--s2);
+  min-width: 0;
+}
+.yr-var {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--s2);
+}
+.yr-v {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+}
+.yr-v input[type='radio'] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--sariq-bos);
+  flex: none;
+}
+.yr-toifa {
+  border: 0;
+  padding: 0;
+  margin: 0 0 var(--s3);
+  display: grid;
+  gap: var(--s2);
+}
+.yr-pub {
+  display: flex;
+  gap: var(--s2);
+  align-items: center;
+  margin-top: var(--s3);
+}
+.yr-tayyor {
+  display: grid;
+  gap: var(--s3);
+  margin: var(--s4) 0;
+}
+.yr-tayyor h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+}
+.imt-ogoh--xato {
+  color: var(--xato);
+}
+.ug-bosh {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--s3);
+  flex-wrap: wrap;
+  margin-bottom: var(--s4);
+}
+.ug-top {
+  margin: var(--s2) 0 0;
+  padding-left: var(--s5);
+  display: grid;
+  gap: var(--s1);
+}
+.ug-top li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s3);
+}
+.ug-baho {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  flex-wrap: wrap;
+}
+.ug-omad {
+  display: grid;
+  justify-items: center;
+  gap: var(--s4);
+  padding: var(--s6) var(--s4);
+  margin-bottom: var(--s4);
+}
+.ug-omad__natija {
+  font-size: 32px;
+  font-weight: 600;
+  text-align: center;
+  min-height: 48px;
+}
+.ug-omad__tanlandi {
+  color: var(--matn);
+  background: var(--sariq);
+  padding: var(--s2) var(--s4);
+  border-radius: 12px;
+}
+/* oddiy jadval (natijalar) */
+.jd {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: var(--s2);
+  font-variant-numeric: tabular-nums;
+}
+.jd th,
+.jd td {
+  text-align: left;
+  padding: 10px var(--s2);
+  border-top: 1px solid var(--chiziq);
+}
+.jd th {
+  font-weight: 500;
+  color: var(--matn-3);
+  border-top: 0;
+}
+.jl-kp {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: var(--s3);
+  margin-bottom: var(--s4);
+}
+.jl-kp .karta {
+  display: grid;
+  gap: 2px;
+  padding: var(--s4);
+}
+.jl-kp strong {
+  font-size: 28px;
+  font-weight: 600;
+}
+.jl-kp span {
+  color: var(--matn-3);
+}
+.sahifa > .karta + .karta,
+.sahifa > section.karta {
+  margin-bottom: var(--s4);
+}

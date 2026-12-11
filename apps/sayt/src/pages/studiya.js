@@ -1,7 +1,7 @@
 // Studiya (11.12.2026, J5–J9 + «professional generator»): 4 tab — Yaratish · Mening ishlarim · Kutubxona · Natijalar.
 // Yaratish: «Nima yaratamiz?» (6 tur) → Dars generatori (3 qadam: mavzu → format → to'ldirish) → qoliplar (Jazo tayinlash darsi — bitta namuna)
 // → interaktiv elementlar → jonli ma'ruza (doskada slayd, telefonda pult). Hamma yarata oladi (bepul limit); AI va katta hajm — Premium.
-// Yaratish dvigateli eski Studiya/ustoz konstruktori: tanlovlar /oyna/studiya/<tur>?… orqali uzatiladi.
+// Yaratish: dars generatori (/studiya/dars), o'yin/test (/studiya/yarat), jonli o'yin (/jonli/yangi) — hammasi yangi dizaynda.
 import '../styles/bolimlar.css';
 import './studiya.css';
 import { h, son } from '../core/dom.js';
@@ -10,6 +10,7 @@ import { fanlar } from '../core/malumot.js';
 import { bolimBosh, sekSarlavha, sohaKartaV, ommabopQator, kirishKerak, bosh } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { apiGet } from '../core/api.js';
+import { oyinlarim } from './yarat.js';
 
 const TURLAR = [
   { id: 'dars', nom: 'Dars', tavsif: '10 formatdan biri: ma’ruza, seminar, kazus, mini sud…', rasm: '/rasm/oyin/byuro.webp' },
@@ -62,8 +63,19 @@ const TABLAR = [
   { id: 'natijalar', nom: 'Natijalar' },
 ];
 
+/** Studiya turi → yangi sahifa (11.12.2026: eski /oyna/studiya/* o'rniga). */
+const MANZIL = {
+  viktorina: '/studiya/yarat?tur=quiz',
+  kartochka: '/studiya/yarat?tur=xotira',
+  kazus: '/studiya/yarat?tur=bahs',
+  jonli: '/jonli/yangi',
+  dars: '/studiya?format=oyinli#st-gen',
+  maruza: '/studiya?format=maruza#st-gen',
+  mening: '/studiya?tab=mening',
+  natijalar: '/studiya?tab=natijalar',
+};
 const oyna = (tur, q = {}) => {
-  const u = '/oyna/studiya/' + tur + (Object.keys(q).length ? '?' + new URLSearchParams(q) : '');
+  const u = tur === 'maruza' && q.fan ? '/studiya?format=maruza&fan=' + q.fan + '#st-gen' : MANZIL[tur] || '/studiya';
   return kirganmi() ? u : '/kirish?qayt=' + encodeURIComponent(u);
 };
 
@@ -78,7 +90,7 @@ export default async function studiya({ query }) {
     ...TABLAR.map(t => h('a', { href: '/studiya' + (t.id ? '?tab=' + t.id : ''), class: t.id === tab ? 'faol' : '', 'aria-current': t.id === tab ? 'page' : null }, t.nom)),
   );
 
-  const ichi = tab === 'mening' ? mening() : tab === 'kutubxona' ? kutubxona(F) : tab === 'natijalar' ? natijalar() : yaratish(F, query?.get('tur'), query?.get('format'));
+  const ichi = tab === 'mening' ? mening() : tab === 'kutubxona' ? kutubxona(F) : tab === 'natijalar' ? natijalar() : yaratish(F, query?.get('tur'), query?.get('format'), query?.get('fan'));
 
   const node = h(
     'div.sahifa',
@@ -96,7 +108,7 @@ export default async function studiya({ query }) {
   return { title: 'Studiya', desc: "Dars generatori: 10 format, tayyor qoliplar, jonli o'yin va jonli ma'ruza. Bepul limit bilan hamma uchun.", node };
 }
 
-function yaratish(F, tanlangan, format) {
+function yaratish(F, tanlangan, format, fanId) {
   return [
     h(
       'section',
@@ -113,7 +125,7 @@ function yaratish(F, tanlangan, format) {
         ),
       ),
     ),
-    generator(F, format),
+    generator(F, format, fanId),
     h(
       'section',
       sekSarlavha('Tayyor qoliplar', { id: 'st-qol' }),
@@ -157,8 +169,8 @@ const qolipUrl = q =>
       : '/studiya?format=' + (QOLIP_FORMAT[q.id] || 'maruza') + '#st-gen';
 
 /** Dars generatori: 3 qadam (my.gov forma kabi — raqamlangan bloklar, bitta asosiy tugma).
- *  Tanlov eski Studiya konstruktoriga uzatiladi: /oyna/studiya/dars?set=<fan-mavzu>&tpl=…&n=…&pre=… → STU15.yarat. */
-function generator(F, boshFormat) {
+ *  Tanlov /studiya/dars/yangi?set=<fan-mavzu>&tpl=…&n=…&pre=… ga uzatiladi (darsYasash). */
+function generator(F, boshFormat, boshFan) {
   const mavzu = h('select.kiritma#g-mavzu', { name: 'set', required: true, disabled: true }, h('option', { value: '' }, 'Avval fanni tanlang'));
   let ROY = null;
   const toldir = async fanId => {
@@ -233,6 +245,10 @@ function generator(F, boshFormat) {
     ),
     h('button.btn.btn--sariq.g-tugma', { type: 'submit' }, ikon('uchqun', { o: 18 }), h('span', "Darsni yig'ish")),
   );
+  if (boshFan && F.some(f => f.id === boshFan)) {
+    fan.value = boshFan;
+    toldir(boshFan);
+  }
   if (boshFormat) queueMicrotask(() => document.getElementById('st-gen')?.scrollIntoView());
   return h('section#st-gen', sekSarlavha('Dars generatori', { id: 'st-gen-n' }), forma);
 }
@@ -244,10 +260,12 @@ function mening() {
     h(
       'div.omq-tor',
       h('div', ommabopQator({ url: '/studiya/darslar', nom: 'Darslarim', izoh: 'Yig‘ilgan darslar: tahrirlash, doskada boshlash', ikonka: 'dars' })),
-      h('div', ommabopQator({ url: oyna('mening'), nom: 'Barcha yaratganlarim', izoh: "Darslar, o'yinlar, testlar va kartochkalar", ikonka: 'studiya' })),
+      h('div', ommabopQator({ url: '/studiya/yarat', nom: "Yangi o'yin yoki test", izoh: '18 tur: viktorina, kartochka, kazus…', ikonka: 'plus' })),
       h('div', ommabopQator({ url: '/studiya#st-gen', nom: 'Yangi dars', izoh: 'Generator yoki qolipdan', ikonka: 'plus' })),
       h('div', ommabopQator({ url: oyna('jonli'), nom: "Yangi jonli o'yin", izoh: 'PIN bilan sinf o‘yini', ikonka: 'oyinlar' })),
     ),
+    sekSarlavha("Mening o'yinlarim", { id: 'st-men-o' }),
+    oyinlarim(),
   ];
 }
 
@@ -269,7 +287,8 @@ function natijalar() {
     sekSarlavha('Natijalar', { id: 'st-nat' }),
     h(
       'div.omq-tor',
-      h('div', ommabopQator({ url: oyna('natijalar'), nom: "O'tkazilgan darslar va o'yinlar", izoh: 'Kim qatnashdi, ballar, eng qiyin savollar', ikonka: 'grafik' })),
+      h('div', ommabopQator({ url: '/studiya/natija', nom: "O'tkazilgan darslar", izoh: 'Kim qatnashdi, ballar, eng qiyin savollar, vazifalar', ikonka: 'grafik' })),
+      h('div', ommabopQator({ url: '/studiya?tab=mening#st-men-o', nom: "O'yinlarim natijalari", izoh: 'Havola orqali kim o‘ynadi', ikonka: 'oyinlar' })),
       h('div', ommabopQator({ url: '/dars/reyting', nom: 'Guruh reytingi', izoh: '«Dars» bo‘limida', ikonka: 'kubok' })),
     ),
   ];

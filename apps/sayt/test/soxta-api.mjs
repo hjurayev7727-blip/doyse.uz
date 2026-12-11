@@ -8,7 +8,12 @@ const PORT = Number(process.env.PORT || 8787);
 const { FAN_DEF } = await import('../../api/src/fan.mjs');
 const { oyinList, oyinGet, topics } = await import('../../api/src/sayt.mjs');
 const OYINLAR = oyinList();
-const DARSLAR = [];
+const DARSLAR = [
+  { id: 'namuna01', nm: 'Zaruriy mudofaa', set: 'jh-m03', fanN: 'Jinoyat huquqi', tags: ['3-guruh'], ts: Date.now() - 864e5, sg: [
+    { t: 'sorov', name: 'Isitish', n: 3 }, { t: 'zanjir', name: 'Viktorina', n: 10, k: 'quiz' }, { t: 'kazus', name: 'Kazus muhokamasi', n: 12, txt: 'A. kechasi uyiga bostirib kirgan B.ga pichoq bilan hujum qildi. B. o‘zini himoya qilib, A.ga og‘ir tan jarohati yetkazdi.\nSavol: B.ning harakati zaruriy mudofaa chegarasidami?' },
+    { t: 'taqdim', name: 'Taqdimot', n: 10, sl: [{ k: 't', h: 'Zaruriy mudofaa belgilari', txt: 'Tajovuz real, hozir sodir bo‘layotgan va ijtimoiy xavfli bo‘lishi kerak.' }, { k: 'q', q: 'Zaruriy mudofaa JKning qaysi moddasida?', o: ['37-modda', '38-modda', '39-modda'], c: 0 }] },
+    { t: 'ovoz', name: 'Ovoz berish', n: 2, q: 'B. aybdormi?', o: ['Ha', 'Yo‘q'] }, { t: 'ochiq', name: 'Ochiq savol', n: 3, q: 'Mudofaa chegarasidan chiqish nima?' }, { t: 'uy', name: 'Uyga vazifa', n: 10 } ] },
+];
 const FANLAR = Object.entries(FAN_DEF).map(([id, f]) => {
   const T = topics(id);
   return { id, n: f.n, c: f.c?.[0], st: f.st, kurs: f.k, m: T.length, q: T.reduce((a, t) => a + (t.mc?.length || 0) + (t.tn?.length || 0), 0) };
@@ -122,6 +127,26 @@ const POST = {
     i < 0 ? DARSLAR.unshift(l) : (DARSLAR[i] = l);
     return { ok: 1, les: l };
   },
+  'web.dars.live': j => (j.end ? { ok: 1, run: { id: 'run00001', nm: 'Zaruriy mudofaa', acc: 72, n: 3, sg: 7, hard: ['Oxirgi zarurat chegarasi'], rows: [{ tg: 1, n: 'Madina', ok: 9, tot: 10, b: 95 }] } } : { ok: 1, live: { id: j.id, i: j.i, j: j.j, code: j.code, codes: j.codes, v: j.v, t0: j.t0 } }),
+  'web.dars.ans': j => (j.i === 3 ? { ok: 1, N: 12, c: [8, 3, 1] } : j.i === 4 ? { ok: 1, N: 20, c: [13, 7] } : { ok: 1, N: 3, L: [{ p: 'p1', t: 'Tajovuz xavfiga nomutanosib zarar yetkazish', n: 'Madina', st: 1 }, { p: 'p2', t: 'Himoya vositasi tajovuzdan kuchli bo‘lsa', n: 'Sardor' }] }),
+  'web.dars.votes': () => ({ ok: 1, v: [4, 9] }),
+  'web.dars.muhr': () => ({ ok: 1 }),
+  'web.dars.hw': () => ({ ok: 1, n: 1 }),
+  'web.dars.runs': j => (j.id ? { ok: 1, run: { id: j.id, nm: 'Zaruriy mudofaa', ts: Date.now() - 3600e3, tags: ['3-guruh'], acc: 72, n: 3, hard: ['Oxirgi zarurat chegarasi', 'Jinoyat tarkibi elementlari'], rows: [{ n: 'Madina', ok: 9, tot: 10, b: 95 }, { n: 'Sardor', ok: 7, tot: 10, b: 80 }, { n: 'Jasur', ok: 5, tot: 10, b: 60 }] }, tasks: [{ id: 't1', title: 'Zaruriy mudofaa — uyga', until: Date.now() + 2 * 864e5, done: [{ n: 'Madina', b: 90 }] }] } : { ok: 1, runs: [{ id: 'run00001', nm: 'Zaruriy mudofaa', ts: Date.now() - 3600e3, tags: ['3-guruh'], acc: 72, n: 3 }] }),
+  'web.dars.run.del': () => ({ ok: 1 }),
+  'web.dosye.live': j => (j.code === '222222' ? { ok: 1, nm: 'Zaruriy mudofaa', i: 4, j: 0, n: 7, sg: { t: 'ovoz', name: 'Ovoz berish', n: 2, q: 'B. aybdormi?', o: ['Ha', 'Yo‘q'] }, code: '222222', v: [0, 0], voted: false, ans: null } : j.code === '333333' ? { ok: 1, nm: 'Zaruriy mudofaa', i: 2, j: 0, n: 7, sg: { t: 'kazus', name: 'Kazus muhokamasi', n: 12, txt: 'A. kechasi uyiga bostirib kirgan B.ga pichoq bilan hujum qildi.\nSavol: B.ning harakati zaruriy mudofaa chegarasidami?' }, code: '333333', v: [2, 3], voted: false } : { ok: 1, off: 1 }),
+  'web.dosye.ans': () => ({ ok: 1 }),
+  'web.dosye.vote': () => ({ ok: 1 }),
+  'web.dosye.my': () => ({ ok: 1, runs: [{ id: 'run00001', nm: 'Zaruriy mudofaa', set: 'jh-m03', fanN: 'Jinoyat huquqi', tags: ['3-guruh'], ts: Date.now() - 3600e3, ust: 'Aziz Karimov', sgL: [{ t: 'sorov', name: 'Isitish' }, { t: 'zanjir', name: 'Viktorina' }, { t: 'kazus', name: 'Kazus muhokamasi' }, { t: 'uy', name: 'Uyga vazifa' }], b: 80, place: 2, n: 3, acc: 72, top: [{ n: 'Madina', b: 95 }, { n: 'Sardor', b: 80 }, { n: 'Jasur', b: 60 }], tasks: [{ id: 't1', gid: 'jh-m03-quiz', title: 'Zaruriy mudofaa — uyga', until: Date.now() + 2 * 864e5, open: 1, best: null, n: 0 }] }, { id: 'run00002', nm: 'Jinoyat tarkibi', fanN: 'Jinoyat huquqi', tags: [], ts: Date.now() - 9 * 864e5, ust: 'Aziz Karimov', sgL: [{ t: 'zanjir', name: 'Viktorina' }], b: 70, place: 4, n: 12, acc: 64, top: [], tasks: [{ id: 't0', gid: 'jh-m01-quiz', title: 'Tarkib — uyga', until: Date.now() - 864e5, open: 0, best: 8, n: 10 }] }] }),
+  'web.dosye.run': j => ({ ok: 1, run: { id: j.id, nm: 'Zaruriy mudofaa', b: 80, place: 2, n: 3, acc: 72, top: [{ n: 'Madina', b: 95 }, { n: 'Sardor', b: 80 }, { n: 'Jasur', b: 60 }], hard: ['Oxirgi zarurat chegarasi'] } }),
+  'ug.get': j => ({ ok: 1, id: 'u-' + j.id, gid: j.id, type: j.id === 'omad1' ? 'omad' : 'quiz', title: 'Mening testim', by: 'Sardor', set: { tm: 0, sh: 1 }, items: j.id === 'omad1' ? [{ t: 'Madina' }, { t: 'Sardor' }, { t: 'Jasur' }] : [{ q: 'Zaruriy mudofaa qaysi moddada?', o: ['37', '38', '39', '40'], c: 0, e: 'JK 37' }, { q: 'Oxirgi zarurat qaysi moddada?', o: ['37', '38', '39'], c: 1 }, { q: 'Jinoyat tarkibi nechta elementdan iborat?', o: ['2', '3', '4'], c: 2 }], top: [{ n: 'Madina', ok: 3, nn: 3 }], r: 4.5, k: 2 }),
+  'ug.res': () => ({ ok: 1 }),
+  'web.rate': () => ({ ok: 1, r: 4.6, k: 3, my: 5 }),
+  'web.ug.mine': () => ({ ok: 1, list: [{ id: 'abc123defg', title: 'Mening testim', type: 'quiz', n: 3, p: 14, r: 4.5, k: 2, st: 'wait', ts: Date.now() - 864e5 }, { id: 'xyz987kart', title: 'Atamalar', type: 'xotira', n: 8, p: 3, r: 0, k: 0, st: '', ts: Date.now() - 5 * 864e5 }] }),
+  'web.ug.stats': j => ({ ok: 1, game: { id: j.id, title: 'Mening testim', type: 'quiz', n: 3, p: 14, r: 4.5, k: 2, st: 'wait' }, rows: [{ n: 'Madina', ok: 3, nn: 3, t: Date.now() - 3600e3 }, { n: 'Jasur', ok: 2, nn: 3, t: Date.now() - 7200e3 }] }),
+  'web.ug.save': j => (String(j.g?.title || '').length < 3 ? { err: 'title' } : { ok: 1, id: j.g.id || 'new1234567', st: j.g.pub ? 'wait' : '' }),
+  'web.ug.ai': j => (j.src === 'bank' ? { ok: 1, title: 'Bazadan test', items: [{ q: 'Zaruriy mudofaa qaysi moddada?', o: ['37', '38', '39', '40'], c: 0, e: 'JK 37' }, { q: 'Oxirgi zarurat qaysi moddada?', o: ['37', '38', '39', '40'], c: 1, e: '' }, { q: 'Aqli noraso shaxs?', o: ['17', '18', '19', '20'], c: 1, e: '' }], bank: 1 } : { err: 'off' }),
+  'web.ug.del': () => ({ ok: 1 }),
   'web.dars.del': j => (DARSLAR.splice(DARSLAR.findIndex(x => x.id === j.id) >>> 0, 1), { ok: 1 }),
   'web.ai.ask': j => ({ ok: 1, answer: 'Namuna javob: ' + j.q, m: 'JK 14-modda', next: 'Jinoyat tarkibi elementlari qaysilar?', left: 9 }),
 };

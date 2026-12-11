@@ -35,11 +35,13 @@ export default async function oyin({ p, query }) {
   const fanN = new Map((F.fans || []).map(f => [f.id, f.n || f.nom || f.id]));
   let zanjir = (query.get('k') || '').split(',').filter(k => MEX[k]);
   let setId = query.get('set') || '';
+  let gid = ''; // katalog to'plami (ustoz topshirig'i): natija shu id bilan yoziladi
   if (MEX[id]) zanjir = zanjir.length ? zanjir : [id];
   else if (id) {
     const m = /^([a-z]+-[a-z0-9_]+?)(?:-(quiz|tasnif|xotira))?$/.exec(id);
     if (m && MAV.has(m[1])) {
       setId = m[1];
+      if (m[2]) gid = id;
       if (!zanjir.length) zanjir = m[2] === 'xotira' ? ['xot'] : m[2] === 'tasnif' ? ['tas'] : ['quiz'];
     } else return (await import('./topilmadi.js')).default();
   }
@@ -47,11 +49,12 @@ export default async function oyin({ p, query }) {
   const nom = zanjir.length === 1 ? mex(zanjir[0])?.nom || "O'yin" : "O'yinlar zanjiri";
   if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), kirishKerak("O'ynash")) };
   if (!setId) setId = [...MAV.keys()].find(k => k.startsWith((S.joriyFan || 'jh') + '-')) || [...MAV.keys()][0] || '';
-  return { title: nom, node: sozlash({ MAV, fanN, zanjir, setId }) };
+  return { title: nom, node: sozlash({ MAV, fanN, zanjir, setId, gid }) };
 }
 
 /* ---------- 1. Sozlash: mavzu + o'yinlar zanjiri ---------- */
-function sozlash({ MAV, fanN, zanjir, setId }) {
+function sozlash({ MAV, fanN, zanjir, setId, gid }) {
+  const asl = setId;
   let fan = MAV.get(setId)?.fan || 'jh';
   let tanlangan = [...zanjir];
   const fanlarRoy = [...new Set([...MAV.values()].map(m => m.fan))];
@@ -145,7 +148,7 @@ function sozlash({ MAV, fanN, zanjir, setId }) {
             const r = await api('web.play', { token: S.token });
             if (r?.err === 'limit') return mount(xabar, h('div.oy-limit', xabarnoma('Bugungi bepul o‘yinlar tugadi. Ertaga yana 3 ta, Premium bilan cheksiz.', 'xato'), tugma('Premium olish', { href: '/tariflar' })));
             if (r?.err) return mount(xabar, xabarnoma(xatoMatni(r.err), 'xato'));
-            const m = MAV.get(setId);
+            const m = { ...MAV.get(setId), gid: setId === asl ? gid : '' };
             history.replaceState(history.state, '', `/oyin/${tanlangan[0]}?k=${tanlangan.join(',')}&set=${setId}`);
             const ildiz = document.querySelector('.oy-sozlash');
             o_ynat(ildiz, { m, MAV, zanjir: tanlangan });
@@ -182,7 +185,7 @@ export async function yukla(m, MAV, zanjir) {
 }
 
 /* ---------- 3. O'ynash: to'liq ekran, zanjir ketma-ket ---------- */
-async function o_ynat(ildiz, { m, MAV, zanjir }) {
+export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada, chiqish = '/oyinlar' }) {
   document.documentElement.classList.add('toliq-ekran');
   const taymerlar = new Set();
   const tozala = () => {
@@ -194,13 +197,13 @@ async function o_ynat(ildiz, { m, MAV, zanjir }) {
   const nomEl = h('strong');
   const ekran = h(
     'div.o-ekran',
-    h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': "O'yindan chiqish", onclick: () => (tozala(), bor('/oyinlar')) }, ikon('yop', { o: 20 })), h('div.o-yuqori__nom', nomEl, h('span', m.nom)), nuqtalar),
+    h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': "O'yindan chiqish", onclick: () => (tozala(), bor(chiqish)) }, ikon('yop', { o: 20 })), h('div.o-yuqori__nom', nomEl, h('span', m.nom)), nuqtalar),
     maydon,
   );
   mount(ildiz.parentNode, ekran);
   scrollTo({ top: 0 });
   mount(maydon, h('div.o-yuklash', h('div.imt-kutish__aylana'), h('p', 'Savollar tayyorlanmoqda…')));
-  const D = await yukla(m, MAV, zanjir);
+  const D = tayyorD || (await yukla(m, MAV, zanjir));
   const take = (k, n) => {
     const a = D[k];
     const out = [];
@@ -221,7 +224,8 @@ async function o_ynat(ildiz, { m, MAV, zanjir }) {
     const o = mex(key);
     nomEl.textContent = o.nom;
     nuqtaChiz();
-    const [tur, n] = TALAB[key];
+    const tur = TALAB[key][0];
+    const n = son?.[key] || TALAB[key][1];
     const yetarli = { q: D.q.length >= 3, p: D.p.length >= 3, t: D.t.length > 0, w: D.w.length > 0, o: D.o.length > 0 }[tur];
     if (!yetarli) {
       natija.push({ key, yoq: 1 });
@@ -269,7 +273,7 @@ async function o_ynat(ildiz, { m, MAV, zanjir }) {
           const nn = Math.max(1, Math.min(30, son || n));
           const ok = Math.round(p * nn);
           natija.push({ key, n: nn, ok });
-          api('web.result', { token: S.token, id: 'mix-' + key, fan: m.fan, n: nn, ok });
+          if (!tayyorD) api('web.result', { token: S.token, id: 'mix-' + key, fan: m.fan, n: nn, ok });
           k++;
           keyingi();
         },
@@ -284,6 +288,8 @@ async function o_ynat(ildiz, { m, MAV, zanjir }) {
     const jami = ishlangan.reduce((a, x) => a + x.n, 0);
     const ok = ishlangan.reduce((a, x) => a + x.ok, 0);
     const foiz = jami ? Math.round((ok / jami) * 100) : 0;
+    if (natijada) natijada(jami, ok);
+    else if (m.gid && jami) api('web.result', { token: S.token, id: m.gid, fan: m.fan, n: jami, ok }); // ustoz topshirig'i (gtRecord) va mavzu progressi
     mount(
       ekran.parentNode,
       h(
@@ -302,8 +308,8 @@ async function o_ynat(ildiz, { m, MAV, zanjir }) {
             h(
               'div.imt-ball__amal',
               tugma('Yana o‘ynash', { ikonka: 'strelka', onclick: () => bor(location.pathname + location.search, { qayta: true }) }),
-              tugma('Mavzuni o‘qish', { tur: 'oq', href: `/fanlar/${m.fan}/mavzu/${m.t}` }),
-              tugma("O'yinlar", { tur: 'oq', href: '/oyinlar' }),
+              m.t ? tugma('Mavzuni o‘qish', { tur: 'oq', href: `/fanlar/${m.fan}/mavzu/${m.t}` }) : null,
+              tugma(chiqish === '/oyinlar' ? "O'yinlar" : 'Orqaga', { tur: 'oq', href: chiqish }),
             ),
           ),
         ),
