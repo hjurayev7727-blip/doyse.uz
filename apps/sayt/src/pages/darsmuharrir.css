@@ -1,0 +1,243 @@
+/* Darslarim va dars muharriri (11.12) — my.gov forma uslubi: oq kartalar, sariq urg'u */
+.dm-royxat,
+.dm-karta,
+.dm-bosh {
+  background: var(--yuza);
+  border-radius: var(--r);
+  padding: var(--s4);
+}
+.dm-royxat {
+  display: grid;
+  padding: var(--s2);
+}
+.dm-qator {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  min-height: 64px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  color: inherit;
+  text-decoration: none;
+}
+.dm-qator + .dm-qator {
+  border-top: 1px solid var(--chiziq);
+}
+.dm-qator:hover {
+  background: var(--fon);
+}
+.dm-qator__ikon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  border-radius: 12px;
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+}
+.dm-qator__matn {
+  display: grid;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+.dm-qator__matn strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dm-qator__matn small,
+.dm-qator__sana,
+.dm-meta,
+.dm-izoh {
+  color: var(--matn-2);
+  font-size: 14px;
+}
+.dm-bosh {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--s4);
+  margin-bottom: var(--s4);
+}
+.dm-bosh__chap {
+  flex: 1 1 320px;
+  display: grid;
+  gap: 6px;
+}
+.dm-nom {
+  font-size: 20px;
+  font-weight: 700;
+}
+.dm-meta {
+  margin: 0;
+}
+.dm-holat {
+  font-size: 13px;
+  color: var(--matn-2);
+}
+.dm-holat--xato {
+  color: var(--xato);
+}
+.dm-bosh__amal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+}
+.dm-sar {
+  margin: 0 0 var(--s3);
+  font-size: 18px;
+}
+.dm-bosqichlar {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s2);
+}
+.dm-bosqich {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: var(--s3);
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--fon);
+}
+.dm-raqam {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+  font-weight: 700;
+}
+.dm-bosqich__asos {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.dm-bosqich__nom {
+  font-weight: 600;
+}
+.dm-bosqich__tur {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.dm-teg {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--sariq-och);
+  font-size: 13px;
+  font-weight: 600;
+}
+.dm-oyin {
+  width: auto;
+  min-height: 36px;
+  padding: 4px 10px;
+}
+.dm-kazus {
+  flex-basis: 100%;
+  color: var(--matn-2);
+}
+.dm-son {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.dm-son b {
+  font-size: 17px;
+}
+.dm-amallar {
+  display: flex;
+  gap: 4px;
+}
+.dm-kichik {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 12px;
+  background: var(--yuza);
+  color: var(--matn);
+  cursor: pointer;
+}
+.dm-kichik:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.dm-yuq .ikon {
+  transform: rotate(-90deg);
+}
+.dm-kichik b {
+  font-size: 20px;
+  line-height: 1;
+}
+.dm-past .ikon {
+  transform: rotate(90deg);
+}
+.dm-qosh {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  margin-top: var(--s3);
+}
+.dm-qosh select {
+  width: auto;
+  min-width: 200px;
+}
+.dm-yuk {
+  display: grid;
+  justify-items: center;
+  gap: var(--s3);
+  padding: var(--s6) 0;
+  color: var(--matn-2);
+}
+.dm-aylana {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 4px solid var(--sariq-och);
+  border-top-color: var(--sariq);
+  animation: dm-ayl 0.9s linear infinite;
+}
+@keyframes dm-ayl {
+  to {
+    transform: rotate(1turn);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dm-aylana {
+    animation: none;
+  }
+}
+@media (max-width: 719px) {
+  .dm-bosqich {
+    grid-template-columns: 32px auto minmax(0, 1fr);
+  }
+  .dm-bosqich__asos {
+    grid-column: 2 / -1;
+  }
+  .dm-son {
+    grid-column: 1 / 3;
+  }
+  .dm-amallar {
+    grid-column: 3;
+    justify-self: end;
+  }
+  .dm-kichik {
+    width: 40px;
+    height: 44px;
+  }
+  .dm-bosh__amal {
+    width: 100%;
+  }
+}

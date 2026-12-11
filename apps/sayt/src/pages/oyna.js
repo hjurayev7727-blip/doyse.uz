@@ -40,6 +40,8 @@ export function eskiManzil(tur, id, query = new URLSearchParams()) {
     const set = query.get('set') || '';
     if (i === 'dars' && /^[a-z0-9_]{1,20}-[a-z0-9_-]{1,40}$/.test(set))
       return { h: 'ustoz', yarat: [set, query.get('tpl') || 'toliq', query.get('n') || '', query.get('pre') || 'Avto'].join('|') };
+    const lid = query.get('id') || '';
+    if ((i === 'efir' || i === 'tahrir') && /^[a-z0-9]{4,16}$/.test(lid)) return { h: (i === 'efir' ? 'ustoz/efir/' : 'ustoz/dars/') + lid }; // doska (o'yin dvigateli) / to'liq muharrir
     return { h: STUDIYA[i] || 'yarat' };
   }
   if (tur === 'kurs') return { h: 'akademiya/' + i.split('--').filter(Boolean).slice(0, 2).join('/') }; // kod[--dars|--test]

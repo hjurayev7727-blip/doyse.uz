@@ -8,6 +8,7 @@ const PORT = Number(process.env.PORT || 8787);
 const { FAN_DEF } = await import('../../api/src/fan.mjs');
 const { oyinList, oyinGet, topics } = await import('../../api/src/sayt.mjs');
 const OYINLAR = oyinList();
+const DARSLAR = [];
 const FANLAR = Object.entries(FAN_DEF).map(([id, f]) => {
   const T = topics(id);
   return { id, n: f.n, c: f.c?.[0], st: f.st, kurs: f.k, m: T.length, q: T.reduce((a, t) => a + (t.mc?.length || 0) + (t.tn?.length || 0), 0) };
@@ -47,8 +48,14 @@ const POST = {
       : { ok: 1, tasks: [{ id: 3, title: 'Haftalik test', question_count: 30, due_at: new Date(Date.now() + 3 * 864e5).toISOString(), done: false }], attendance: [{ day: '09.12', ok: true }, { day: '10.12', ok: false }], questions: [], paid_until: new Date(Date.now() + 7 * 864e5).toISOString() },
   'sub.status': () => ({ ok: 1, until: Date.now() + 20 * 864e5, plans: [{ k: 'm', price: 49000, days: 30 }, { k: 'y', price: 390000, perMonth: 32500, days: 365 }], methods: { click: 1, payme: 1, stars: 1, manual: 1 } }),
   'web.ust.me': () => (ROL === 'ustoz' ? { ok: 1, ust: { holat: 'ok' }, cls: [] } : { ok: 1 }),
-  'web.dars.list': () => ({ ok: 1, les: [] }),
-  'web.dars.save': j => ({ ok: 1, les: { id: j.les?.id || 'd' + Date.now().toString(36) } }),
+  'web.dars.list': () => ({ ok: 1, les: DARSLAR }),
+  'web.dars.save': j => {
+    const l = { ...j.les, id: j.les?.id || 'd' + Date.now().toString(36), ts: Date.now() };
+    const i = DARSLAR.findIndex(x => x.id === l.id);
+    i < 0 ? DARSLAR.unshift(l) : (DARSLAR[i] = l);
+    return { ok: 1, les: l };
+  },
+  'web.dars.del': j => (DARSLAR.splice(DARSLAR.findIndex(x => x.id === j.id) >>> 0, 1), { ok: 1 }),
   'web.ai.ask': j => ({ ok: 1, answer: 'Namuna javob: ' + j.q, m: 'JK 14-modda', next: 'Jinoyat tarkibi elementlari qaysilar?', left: 9 }),
 };
 

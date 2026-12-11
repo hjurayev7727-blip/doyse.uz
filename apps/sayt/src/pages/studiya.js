@@ -88,7 +88,7 @@ export default async function studiya({ query }) {
       rasm: '/rasm/kampus/kinozal.webp',
       qidiruv: 'Qolip, format yoki mavzu',
       vidjet: { nom: 'Tarif', qiymat: S.premium || S.vip ? 'Premium' : 'Bepul' },
-      kartalar: TURLAR.map(t => ({ nom: t.nom, url: oyna(t.id), rasm: t.rasm })),
+      kartalar: TURLAR.map(t => ({ nom: t.nom, url: t.id === 'dars' ? '/studiya#st-gen' : oyna(t.id), rasm: t.rasm })),
     }),
     ichkiTab,
     ...[ichi].flat(),
@@ -151,7 +151,7 @@ const FORMAT_QOLIP = { maruza: 'maruza', teskari: 'maruza', seminar: 'klassik', 
 const QOLIP_FORMAT = { tergov: 'tergov', 'maruza-savol': 'maruza', oyinli: 'oyinli', kazus: 'kazus', 'mini-sud': 'sud', nazorat: 'nazorat' };
 const qolipUrl = q =>
   q.id === 'jazo'
-    ? oyna('dars', { set: 'jh-m12', tpl: 'toliq' })
+    ? (kirganmi() ? '/studiya/dars/yangi?set=jh-m12&tpl=toliq' : '/kirish?qayt=' + encodeURIComponent('/studiya'))
     : q.id === 'telefonsiz'
       ? oyna('dars')
       : '/studiya?format=' + (QOLIP_FORMAT[q.id] || 'maruza') + '#st-gen';
@@ -216,7 +216,7 @@ function generator(F, boshFormat) {
         if (!d.set) return mavzu.focus();
         const q = { set: d.set, tpl: FORMAT_QOLIP[d.format] || 'toliq' };
         if (d.format === 'oyinli') Object.assign(q, { n: d.n || '5', pre: d.pre || 'Avto' });
-        location.assign(oyna('dars', q));
+        location.assign(kirganmi() ? '/studiya/dars/yangi?' + new URLSearchParams(q) : '/kirish?qayt=' + encodeURIComponent('/studiya#st-gen'));
       },
     },
     h('fieldset.g-qadam', h('legend', h('span', '1'), 'Mavzu'), h('div.g-ikki', h('label', h('span', 'Fan'), fan), h('label', h('span', 'Mavzu'), mavzu))),
@@ -243,8 +243,9 @@ function mening() {
     sekSarlavha('Mening ishlarim', { id: 'st-men' }),
     h(
       'div.omq-tor',
+      h('div', ommabopQator({ url: '/studiya/darslar', nom: 'Darslarim', izoh: 'Yig‘ilgan darslar: tahrirlash, doskada boshlash', ikonka: 'dars' })),
       h('div', ommabopQator({ url: oyna('mening'), nom: 'Barcha yaratganlarim', izoh: "Darslar, o'yinlar, testlar va kartochkalar", ikonka: 'studiya' })),
-      h('div', ommabopQator({ url: oyna('dars'), nom: 'Yangi dars', izoh: 'Generator yoki qolipdan', ikonka: 'plus' })),
+      h('div', ommabopQator({ url: '/studiya#st-gen', nom: 'Yangi dars', izoh: 'Generator yoki qolipdan', ikonka: 'plus' })),
       h('div', ommabopQator({ url: oyna('jonli'), nom: "Yangi jonli o'yin", izoh: 'PIN bilan sinf o‘yini', ikonka: 'oyinlar' })),
     ),
   ];

@@ -44,6 +44,8 @@ yol('/oyna/:tur/:id', () => import('./pages/oyna.js'), { ichki: true, toliq: tru
 yol('/jonli/:kod', () => import('./pages/oyna.js').then(m => ({ default: c => m.default({ ...c, p: { tur: 'jonli', id: c.p.kod } }) })), { ichki: true, toliq: true });
 yol('/kurslar/:id?', P.kurslar);
 yol('/studiya', P.studiya);
+yol('/studiya/darslar', () => import('./pages/darsmuharrir.js'));
+yol('/studiya/dars/:id', () => import('./pages/darsmuharrir.js'), { ichki: true });
 yol('/chat/:room?', () => import('./pages/chat.js'));
 yol('/hammasi', () => import('./pages/hammasi.js'));
 yol('/profil/:bolim?', P.profil);
