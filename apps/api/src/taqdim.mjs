@@ -99,7 +99,9 @@ export function agg(g, j, A, st = []) {
 async function teacher(S, b) {
   const s = await who(S, b.token);
   if (!s) return { err: 'auth' };
-  return (await ugTeacher(S, s.tg)) || (await ustOpen(S, s.tg)) ? { s } : { err: 'noust' };
+  if ((await ugTeacher(S, s.tg)) || (await ustOpen(S, s.tg))) return { s };
+  // 11.12: dars konstruktori hammaga ochiq (dars.mjs me() bilan bir qoida) — faqat bloklangan ustoz yopiq
+  return (await S.get('ust_' + s.tg))?.holat === 'blok' ? { err: 'noust' } : { s };
 }
 const lesOf = async (S, tg, id) => ((await S.get('drs_' + tg)) || []).find(x => x.id === id);
 

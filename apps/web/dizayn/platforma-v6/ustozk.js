@@ -48,7 +48,7 @@ V.ustoz = a => {
     us7Load();
     return ld;
   }
-  if (!guest && isUst8()) return _usK(a);
+  if (!guest && (isUst8() || US7.ust?.holat !== 'blok')) return _usK(a); // 11.12: konstruktor hammaga ochiq (bloklangan ustozdan tashqari)
   return `<div class="stu bo14"><h1>Studiya</h1><p class="sub2">Mavzudan tayyor dars, jonli oʻyin, guruh jurnali.</p><div class="gl14">${dmBtn14()}</div></div>`;
 };
 document.addEventListener('click', e => {

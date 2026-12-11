@@ -235,8 +235,11 @@ async function me(S, b) {
   if (!s) return { err: 'auth' };
   const T = await ugTeacher(S, s.tg),
     O = T ? null : await ustOpen(S, s.tg);
-  if (!T && !O) return { err: 'noust' };
-  return { s, T, O };
+  if (T || O) return { s, T, O };
+  // 11.12 (Sultan: «hammaga och»): dars konstruktori har bir foydalanuvchiga — bepul limitlar bilan (O.vip=0); faqat bloklangan ustoz yopiq
+  const u = await S.get('ust_' + s.tg);
+  if (u?.holat === 'blok') return { err: 'noust' };
+  return { s, T: null, O: { vip: Number(u?.vip_until) > now() ? 1 : 0, oddiy: 1 } };
 }
 // sinf ustozniki ekanini tekshiradi: g:<guruh> — biriktirilgan guruh, c:<id> — o'z ochiq sinfi
 async function clsOf(S, r, c) {
