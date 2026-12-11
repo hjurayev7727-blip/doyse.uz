@@ -59,34 +59,36 @@ export const BOLIMLAR = [
   },
 ];
 
-/** Telefon va mini app pastki tablari (M15: Yana o'rniga Profil). */
+/** Telefon va mini app pastki tablari (C1, 11.12): Bosh · Sertifikat · Fanlar · Dars · Chat. Profil — yuqoridagi avatar orqali. */
 export const TABLAR = [
-  { nom: 'Bosh', ikon: 'bosh', url: '/', mos: p => p === '/' },
+  { nom: 'Bosh', ikon: 'bosh', url: '/', mos: p => p === '/' || p === '/hammasi' },
   { nom: 'Sertifikat', ikon: 'sertifikat', url: '/sertifikat', mos: p => p.startsWith('/sertifikat') },
   { nom: 'Fanlar', ikon: 'fanlar', url: '/fanlar', mos: p => p.startsWith('/fanlar') },
   { nom: 'Dars', ikon: 'dars', url: '/dars', mos: p => p.startsWith('/dars') },
-  {
-    nom: 'Profil',
-    ikon: 'profil',
-    url: '/profil',
-    mos: p => /^\/(profil|yana|oyinlar|kurslar|studiya|sozlamalar|tolovlar|vazifalar|bildirishnomalar|yordam|ustoz|tariflar|maqolalar)/.test(p),
-  },
+  { nom: 'Chat', ikon: 'chat', url: '/chat', mos: p => p.startsWith('/chat') },
 ];
 
-/** Kompyuter chap paneli (H16, G7): guruhlangan. ruxsat — kimga ochiq (J19: yo'q bo'lsa kulrang + qulf). */
+/** Kompyuter chap paneli (v21-A, my.gov anatomiyasi): tepada avatar + shaxsiy guruh (to'q quti), ostida bo'limlar, pastda yordam.
+ *  ruxsat — kimga ochiq (L21: yo'q bo'lsa kulrang + qulf). */
 export const PANEL = [
-  { guruh: null, bandlar: [{ nom: 'Bosh sahifa', ikon: 'bosh', url: '/' }] },
-  {
-    guruh: "Bo'limlar",
-    bandlar: BOLIMLAR.map(b => ({ nom: b.nom, ikon: b.ikon, url: b.url })),
-  },
   {
     guruh: 'Shaxsiy',
+    quti: true,
     bandlar: [
       { nom: 'Profilim', ikon: 'profil', url: '/profil', kirish: true },
       { nom: 'Vazifalar', ikon: 'vazifa', url: '/vazifalar', kirish: true },
       { nom: 'Bildirishnomalar', ikon: 'qongiroq', url: '/bildirishnomalar', kirish: true },
-      { nom: "To'lovlar", ikon: 'hamyon', url: '/tolovlar', kirish: true },
+      { nom: 'Sozlamalar', ikon: 'sozlama', url: '/sozlamalar' },
+    ],
+  },
+  {
+    guruh: "Bo'limlar",
+    bandlar: [
+      { nom: 'Bosh sahifa', ikon: 'bosh', url: '/' },
+      { nom: 'Hammasi', ikon: 'hammasi', url: '/hammasi' },
+      ...BOLIMLAR.filter(b => ['sertifikat', 'fanlar', 'dars'].includes(b.id)).map(b => ({ nom: b.nom, ikon: b.ikon, url: b.url })),
+      { nom: 'Chat', ikon: 'chat', url: '/chat' },
+      ...BOLIMLAR.filter(b => ['oyinlar', 'kurslar', 'studiya'].includes(b.id)).map(b => ({ nom: b.nom, ikon: b.ikon, url: b.url })),
     ],
   },
   {
@@ -94,7 +96,6 @@ export const PANEL = [
     pastda: true,
     bandlar: [
       { nom: 'Ustoz kabineti', ikon: 'ustoz', url: '/ustoz', ruxsat: 'ustoz' },
-      { nom: 'Sozlamalar', ikon: 'sozlama', url: '/sozlamalar' },
       { nom: 'Yordam', ikon: 'yordam', url: '/yordam' },
     ],
   },

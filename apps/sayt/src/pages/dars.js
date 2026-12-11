@@ -4,7 +4,7 @@ import { h } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { songgiQosh } from '../core/malumot.js';
 import { api } from '../core/api.js';
-import { sarlavha, blok, qator, kirishKerak, bosh, tugma } from '../ui/komponent.js';
+import { blok, qator, kirishKerak, bosh, tugma, bolimBosh } from '../ui/komponent.js';
 import { kodForma } from './kod.js';
 import './dars.css';
 
@@ -13,6 +13,16 @@ const TABLAR = [
   { id: 'notes', nom: 'Notes' },
   { id: 'reyting', nom: 'Reyting' },
   { id: 'guruh', nom: 'Guruh' },
+];
+
+const DARS_KARTA = [
+  { nom: 'Bugungi dars', url: '/dars', rasm: '/rasm/oyin/quiz.webp' },
+  { nom: 'Notes', url: '/dars/notes', rasm: '/rasm/muqova/fh.webp' },
+  { nom: 'Reyting', url: '/dars/reyting', rasm: '/rasm/oyin/race.webp' },
+  { nom: 'Guruh va davomat', url: '/dars/guruh', rasm: '/rasm/kampus/auditoriya.webp' },
+  { nom: 'Seminarga kirish', url: '/kod', rasm: '/rasm/oyin/court.webp' },
+  { nom: 'Sinov imtihoni', url: '/sertifikat/sinov', rasm: '/rasm/muqova/b-aplus.webp' },
+  { nom: "O'z darsingiz", url: '/studiya?tur=dars', rasm: '/rasm/oyin/byuro.webp' },
 ];
 
 export default async function dars({ p }) {
@@ -45,7 +55,8 @@ export default async function dars({ p }) {
     const mod = await import('./dars-azo.js');
     const nomlar = [aplus && aplus.student.group?.name, ...sinflar.map(c => c.nom)].filter(Boolean);
     ichi = [
-      nomlar.length > 1 && h('div.chiplar', ...nomlar.map((n, i) => h('span.chip', { class: i === 0 ? 'faol' : '' }, n))),
+      // L14: bir nechta guruh — chip qatori o'rniga ro'yxatdan tanlash (my.gov tartibi)
+      nomlar.length > 1 && h('label.oyin-fan-l', h('span', 'Guruh:'), h('select.kiritma.oyin-fan', { 'aria-label': 'Guruh' }, ...nomlar.map(n => h('option', n)))),
       ichkiTab,
       await mod.default({ bolim, aplus, sinflar }),
     ];
@@ -56,7 +67,14 @@ export default async function dars({ p }) {
     desc: "Guruh darslari, ustoz topshiriqlari, seminar va jonli o'yinlar.",
     node: h(
       'div.sahifa',
-      sarlavha({ yol: [{ nom: 'Dars' }], nom: 'Dars', izoh: "Repetitor, seminar va A+ guruh darslari — bitta joyda." }),
+      bolimBosh({
+        nom: 'Dars',
+        izoh: 'A+ guruh, repetitor va seminar darslari',
+        rasm: '/rasm/kampus/auditoriya.webp',
+        qidiruv: 'Mavzu yoki topshiriq qidiring',
+        vidjet: aplus?.student?.group?.name ? { nom: 'Guruhim', qiymat: aplus.student.group.name } : sinflar.length ? { nom: 'Guruhlarim', qiymat: sinflar.length + ' ta' } : null,
+        kartalar: DARS_KARTA,
+      }),
       kod,
       ...[ichi].flat(),
     ),

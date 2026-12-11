@@ -8,7 +8,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { songgiQosh } from '../core/malumot.js';
 import { ikon } from '../ui/ikon.js';
 import { apiGet } from '../core/api.js';
-import { sarlavha, blok, chiplar, bosh, tugma, xabarnoma, progress } from '../ui/komponent.js';
+import { sarlavha, blok, bosh, tugma, xabarnoma, progress, bolimBosh, sekSarlavha } from '../ui/komponent.js';
 
 // Manba: GET /api?action=ak → { kurslar: [{ kod, nom, turi, yonalish, tayyor, davomiylik, hidden }] } (eski Akademiya).
 async function royxat() {
@@ -37,12 +37,18 @@ function kursKarta(k) {
 export default async function kurslar({ p = {} }) {
   const L = await royxat();
   if (p.id) return kursSahifa(L, p.id);
-  const KASB = [{ id: 'hammasi', nom: 'Hammasi' }, ...[...new Set(L.map(k => k.yonalish))].map(y => ({ id: y, nom: y }))];
-  let kasb = 'hammasi';
-  const tor = h('div.kurs-tor');
+  // my.gov tartibi: yo'nalish chiplari o'rniga — har yo'nalish alohida guruh
+  const Y = [...new Set(L.map(k => k.yonalish))];
+  let soz = '';
+  const joy = h('div');
   const chiz = () => {
-    const A = L.filter(k => kasb === 'hammasi' || k.yonalish === kasb);
-    tor.replaceChildren(...(A.length ? A.map(kursKarta) : [bosh({ ikonka: 'kurslar', nom: "Bu yo'nalishda hali kurs yo'q", matn: 'Boshqa kasbni tanlang.' })]));
+    const q = soz.toLowerCase();
+    const G = Y.map(y => [y, L.filter(k => k.yonalish === y && (!q || k.nom.toLowerCase().includes(q)))]).filter(([, A]) => A.length);
+    joy.replaceChildren(
+      ...(G.length
+        ? G.map(([y, A]) => h('section', sekSarlavha(y + ' · ' + A.length + ' ta kurs', { id: 'k-' + y }), h('div.kurs-tor', ...A.map(kursKarta))))
+        : [bosh({ ikonka: 'kurslar', nom: 'Kurs topilmadi', matn: "Boshqa so'z bilan qidirib ko'ring." })]),
+    );
   };
   chiz();
   return {
@@ -50,10 +56,21 @@ export default async function kurslar({ p = {} }) {
     desc: "Yuristlar uchun kasbiy rivojlanish kurslari: advokatlik, shartnoma, notariat, sud nutqi.",
     node: h(
       'div.sahifa',
-      sarlavha({ yol: [], nom: 'Kurslar', izoh: "Kasbiy rivojlanish: amaliyotchi yuristlardan kurslar.", amal: tugma('Dars yaratish', { tur: 'oq', href: '/studiya?tur=dars', ikonka: 'studiya' }) }),
-      KASB.length > 2 && chiplar(KASB, kasb, v => ((kasb = v), chiz()), { nom: "Yo'nalish" }),
-      blok('Barcha kurslar', { id: 'k-all' }, tor),
-      blok('Seminar va jonli darslar', { id: 'k-sem' }, h('div.karta.qator-amal', h('p', "Seminar va guruh darslari «Dars» bo'limida."), tugma("Dars bo'limiga", { href: '/dars', tur: 'oq' }))),
+      bolimBosh({
+        nom: 'Kurslar',
+        izoh: 'Kasbiy rivojlanish — amaliyotchi yuristlardan',
+        rasm: '/rasm/kampus/auditoriya.webp',
+        qidiruv: 'Kurs nomini yozing',
+        izla: v => ((soz = v), chiz()),
+        vidjet: { nom: 'Kurslar', qiymat: L.length + ' ta' },
+        kartalar: L.filter(k => k.holat !== 'tez').slice(0, 10).map(k => ({ nom: k.nom, url: '/kurslar/' + k.id, rasm: k.rasm })),
+      }),
+      joy,
+      h(
+        'div.oyin-amal',
+        h('a.omq.karta', { href: '/dars' }, h('span.omq__ikon', ikon('dars', { o: 22 })), h('span.omq__matn', h('span.omq__nom', 'Seminar va jonli darslar'), h('span.omq__meta', h('span', "«Dars» bo'limida"))), ikon('ong', { o: 18, sinf: 'omq__strelka' })),
+        h('a.omq.karta', { href: '/studiya?tur=dars' }, h('span.omq__ikon', ikon('studiya', { o: 22 })), h('span.omq__matn', h('span.omq__nom', 'O‘z kursingiz yoki darsingizni yarating'), h('span.omq__meta', h('span', 'Studiya — dars generatori'))), ikon('ong', { o: 18, sinf: 'omq__strelka' })),
+      ),
     ),
   };
 }

@@ -15,7 +15,20 @@ const FANLAR = Object.entries(FAN_DEF).map(([id, f]) => {
 const AK = [['ai-yurist', 'Yurist uchun sun’iy intellekt', 'Texnologiya'], ['shartnoma', 'Shartnoma', 'Biznes'], ['soliq', 'Soliq', 'Biznes'], ['sud-yuristi', 'Sud yuristi', 'Amaliyot'], ['kelajak-yuristi', 'Kelajak yuristi', 'Karyera']].map(([kod, nom, yonalish]) => ({ kod, nom, yonalish, turi: 'Doyse Akademiya', tayyor: kod !== 'soliq' }));
 const stats = { n: { talaba: 18240, ustoz: 312, dars: 1460, javob: 2_140_000 }, p: { m: 49000, y: 390000, v: 149000 }, exam: '2027-03-15', fans: FANLAR };
 
+const CHAT = [
+  { id: 'm1', n: 'Malika', t: 'Salom! Ertangi sinov imtihoniga kim tayyor?', ts: Date.now() - 3600e3, me: 0 },
+  { id: 'm2', n: 'Jasur', t: 'Men 54–62-moddalarni takrorlayapman 🙂', ts: Date.now() - 3000e3, me: 0 },
+  { id: 'm3', n: 'Sardor', t: 'Men ham. Kechqurun blits o‘ynaymizmi?', ts: Date.now() - 1200e3, me: 1 },
+];
 const POST = {
+  'y9.rooms': () => ({ ok: 1, rooms: [
+    { room: '', title: 'Umumiy chat', last: { n: 'Sardor', t: CHAT.at(-1).t, ts: CHAT.at(-1).ts }, unread: 2 },
+    { room: 'g', title: '7-guruh', last: { n: 'Ustoz', t: 'Ertaga 21:00 da dars', ts: Date.now() - 7200e3 }, unread: 1 },
+    { room: 't', title: 'Adolat jamoasi', last: null, unread: 0 },
+    { room: 'f:a1', title: 'Malika R.', last: { n: 'Malika', t: 'Rahmat!', ts: Date.now() - 86400e3 * 2 }, unread: 0 },
+  ] }),
+  'y9.chat': () => ({ ok: 1, list: CHAT }),
+  'y9.say': b => (CHAT.push({ id: 'm' + (CHAT.length + 1), n: 'Sardor', t: String(b.t || ''), ts: Date.now(), me: 1 }), { ok: 1, list: CHAT }),
   'web.ak.prog': () => ({ ok: 1, p: { 'ai-yurist': { m1d1: 90, m1d2: 80 } }, f: {}, c: {}, r: [] }),
   'web.fans': () => (ROL === 'mehmon' ? { err: 'auth' } : { ok: 1, name: 'Sardor Aliyev', prem: 1, my: [{ fan: 'jh' }, { fan: 'fh' }], last: 'jh', staff: ROL === 'ustoz' }),
   'web.use': () => ({ ok: 1, stok: 'S' }),

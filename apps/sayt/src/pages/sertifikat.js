@@ -3,7 +3,7 @@
 import { h, son } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { statistika, sertUy, imtihongacha, songgiQosh } from '../core/malumot.js';
-import { sarlavha, blok, qator, xato, kirishKerak, progress, tugma, bosh } from '../ui/komponent.js';
+import { sarlavha, blok, qator, xato, kirishKerak, progress, tugma, bosh, bolimBosh } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import './sertifikat.css';
 
@@ -15,6 +15,18 @@ export const SERT_XIZMAT = [
   { id: 'aqlli', nom: 'Xatolar ustida ishlash', izoh: 'Zaif qonunlaringiz bo‘yicha savollar', ikonka: 'ai', vaqt: '15 daqiqa' },
   { id: 'chempionat', nom: 'Yakshanba chempionati', izoh: 'Haftalik musobaqa, g‘oliblarga coin', ikonka: 'kubok', vaqt: '30 daqiqa' },
   { id: 'natijalar', nom: 'Natijalarim', izoh: 'Urinishlar tarixi va o‘sish', ikonka: 'grafik' },
+];
+
+/** my.gov soha sahifasi: tepadagi rasmli kartalar. */
+const SERT_KARTA = [
+  { nom: 'Kunlik test', url: '/sertifikat/kunlik', rasm: '/rasm/oyin/quiz.webp' },
+  { nom: 'Sinov imtihoni', url: '/sertifikat/sinov', rasm: '/rasm/muqova/b-aplus.webp' },
+  { nom: 'Xatolar ustida ishlash', url: '/sertifikat/aqlli', rasm: '/rasm/oyin/dalil.webp' },
+  { nom: 'Yakshanba chempionati', url: '/sertifikat/chempionat', rasm: '/rasm/oyin/gold.webp' },
+  { nom: 'Qonunlar bo‘yicha testlar', url: '/sertifikat/qonunlar', rasm: '/rasm/muqova/kh.webp' },
+  { nom: 'Natijalarim', url: '/sertifikat/natija', rasm: '/rasm/kampus/imtihon.webp' },
+  { nom: 'Kodekslar minorasi', url: '/oyinlar/kodeks', rasm: '/rasm/oyin/kodeks.webp' },
+  { nom: "Normani to'ldir", url: '/oyinlar/norma', rasm: '/rasm/oyin/norma.webp' },
 ];
 
 const TABLAR = [
@@ -98,7 +110,14 @@ export default async function sertifikat({ p }) {
     desc: "Huquq milliy sertifikati imtihoniga tayyorlov: kunlik yo'l, 40 ta qonun bo'yicha testlar, sinov imtihoni va natijalar.",
     node: h(
       'div.sahifa',
-      sarlavha({ yol: [{ nom: 'Sertifikat' }], nom: 'Huquq milliy sertifikati', izoh: "Imtihongacha kunlik yo'l: har kuni bitta qadam." }),
+      bolimBosh({
+        nom: 'Sertifikat',
+        izoh: 'Huquq milliy sertifikatiga tayyorlov',
+        rasm: '/rasm/kampus/imtihon.webp',
+        qidiruv: 'Qonun yoki modda qidiring',
+        vidjet: kun != null ? { nom: 'Imtihongacha', qiymat: son(kun) + ' kun' } : null,
+        kartalar: SERT_KARTA,
+      }),
       yol,
       !kirganmi() && kirishKerak('Natijalarni saqlash va testlarni ishlash'),
       tabNav,

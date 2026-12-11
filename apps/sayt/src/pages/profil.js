@@ -69,12 +69,13 @@ export default async function profil({ p = {} }) {
       'div.blok-tor',
       h('section.karta.blok', h('h2.h3', 'Bugungi maqsad'), progress(Math.min(S.uy?.streak?.today || 0, maqsad), maqsad, { nom: 'Kunlik maqsad' }), h('p.kichik', `${S.uy?.streak?.today || 0} / ${maqsad} savol`)),
       blok(
-        'Mening…',
+        'Mening',
         { id: 'p-men' },
         h(
           'div.ruyxat',
           qator({ url: '/fanlar', nom: 'Mening fanlarim', ikonka: 'fanlar' }),
           qator({ url: '/dars', nom: 'Mening guruhlarim', ikonka: 'dars' }),
+          qator({ url: '/chat', nom: 'Do‘stlar va chat', ikonka: 'chat' }),
           qator({ url: '/oyna/studiya/mening', nom: 'Yaratganlarim', ikonka: 'studiya' }),
           qator({ url: '/vazifalar', nom: 'Vazifalar', ikonka: 'vazifa' }),
           qator({ url: '/tolovlar', nom: "To'lovlar va hamyon", ikonka: 'hamyon' }),
@@ -93,7 +94,7 @@ export default async function profil({ p = {} }) {
 /** M15: telefonda O'yinlar, Kurslar, Studiya tabda yo'q — Profil ichida ham turadi. */
 function boshqaBolimlar() {
   const B = BOLIMLAR.filter(b => ['oyinlar', 'kurslar', 'studiya'].includes(b.id));
-  return blok("Bo'limlar", { id: 'p-bol' }, h('div.ruyxat', ...B.map(b => qator({ url: b.url, nom: b.toliq, izoh: b.tavsif, ikonka: b.ikon, rang: b.rang }))));
+  return blok("Bo'limlar", { id: 'p-bol', barchasi: '/hammasi' }, h('div.ruyxat', ...B.map(b => qator({ url: b.url, nom: b.toliq, izoh: b.tavsif, ikonka: b.ikon }))));
 }
 
 function yordamRoyxat() {

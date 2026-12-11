@@ -5,7 +5,7 @@
   align-items: center;
   padding: var(--s5);
   border-radius: var(--r);
-  background: var(--kok) url(/rasm/kampus/imtihon.webp) center / cover;
+  background: var(--kok);
   position: relative;
   isolation: isolate;
   overflow: hidden;
@@ -16,7 +16,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: rgba(14, 26, 51, 0.86);
+  background: rgba(14, 12, 8, 0.62);
 }
 .sert-holat__band {
   display: grid;
@@ -97,7 +97,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: rgba(14, 26, 51, 0.88);
+  background: rgba(14, 12, 8, 0.62);
 }
 .sert-yol__chap {
   display: grid;

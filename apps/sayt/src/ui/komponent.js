@@ -184,3 +184,90 @@ export function xabarnoma(matn, tur = '') {
   clearTimeout(toastT);
   toastT = setTimeout(() => t.classList.remove('korinadi'), 3200);
 }
+
+// ---------------- v21-A (my.gov anatomiyasi) umumiy bo'laklari ----------------
+
+/** Rasmli kartalar qatori (my.gov «ommabop» kartalari): rasm butun kartani qoplaydi, nom pastda, rasm ustida soya.
+ *  L: [{ nom, url, rasm }]. kichik — telefon bosh sahifasi (76×104, oq yarim shaffof yorliq). */
+export function rasmKartalar(L, { kichik = false, nom = 'Tezkor kirish' } = {}) {
+  return h(
+    'ul.rk-qator',
+    { class: kichik ? 'rk-qator--kichik' : '', 'aria-label': nom },
+    ...L.filter(Boolean).map(x =>
+      h(
+        'li',
+        h(
+          'a.rk',
+          { href: x.url },
+          h('img.rk__rasm', { src: x.rasm, alt: '', loading: 'lazy', decoding: 'async', width: 144, height: 206 }),
+          h('span.rk__nom', x.nom),
+        ),
+      ),
+    ),
+  );
+}
+
+/** Bo'lim sarlavhasi my.gov kabi: chapda ko'k sarlavha, o'ngda «Barchasi ›». */
+export function sekSarlavha(nom, { barchasi, id, matn = 'Barchasi' } = {}) {
+  return h('div.sek', h('h2.sek__nom', { id }, nom), barchasi && h('a.sek__bar', { href: barchasi }, matn, ikon('ong', { o: 16 })));
+}
+
+/** Soha kartasi (v21 «Bo'limlar» 3×2): nom, 2–3 ta ko'k havola, «› Barchasi», burchakda xira doira belgisi. */
+export function sohaKartaV(b, misollar = []) {
+  return h(
+    'article.sz',
+    h('h3.sz__nom', h('a', { href: b.url }, b.nom)),
+    misollar.length > 0 && h('ul.sz__ruy', ...misollar.slice(0, 3).map(m => h('li', h('a', { href: m.url }, m.nom)))),
+    h('a.sz__bar', { href: b.url, tabindex: '-1', 'aria-hidden': 'true' }, '› Barchasi'),
+    h('span.sz__belgi', { 'aria-hidden': 'true' }, ikon(b.ikon, { o: 28 })),
+  );
+}
+
+/** Ommabop qatori (v21 telefon): sariq kvadrat belgi · nom · ⏱ vaqt · ✓ foydalanish. */
+export function ommabopQator({ url, nom, ikonka, vaqt, soni, izoh }) {
+  return h(
+    'a.omq',
+    { href: url },
+    h('span.omq__ikon', ikon(ikonka || 'yana', { o: 22 })),
+    h(
+      'span.omq__matn',
+      h('span.omq__nom', nom),
+      (vaqt || soni || izoh) &&
+        h(
+          'span.omq__meta',
+          izoh && h('span', izoh),
+          vaqt && h('span', ikon('soat', { o: 14 }), vaqt),
+          soni > 0 && h('span', ikon('tasdiq', { o: 14 }), son(soni, true)),
+        ),
+    ),
+    ikon('ong', { o: 18, sinf: 'omq__strelka' }),
+  );
+}
+
+/** Bo'lim sahifasi boshi (my.gov soha sahifasi): rasm fonida sarlavha + qidiruv + o'ngda vidjet, ostida rasmli kartalar.
+ *  rasm — fon (faqat matn ostida yarim shaffof qoplama, gradient yo'q). */
+export function bolimBosh({ nom, izoh, rasm = '/rasm/kampus/bosh.webp', qidiruv = "Qidiring", izla, vidjet, kartalar, yol = [] }) {
+  yol = yol.filter(y => y.url && y.url !== '/');
+  return h(
+    'section.bb',
+    { style: { '--bb-rasm': `url(${rasm})` } },
+    h(
+      'nav.bb__yol',
+      { 'aria-label': "Sahifa yo'li" },
+      h('ol', h('li', h('a', { href: '/' }, 'Bosh sahifa')), ...yol.map(y => h('li', h('a', { href: y.url }, y.nom))), h('li', h('span', { 'aria-current': 'page' }, nom))),
+    ),
+    h(
+      'div.bb__ust',
+      h('div.bb__nom', h('h1', nom), izoh && h('p', izoh)),
+      qidiruv &&
+        h(
+          'form.bb__qid',
+          { role: 'search', action: '/qidiruv', onsubmit: e => (izla ? e.preventDefault() : e.target.q.value.trim() || e.preventDefault()) },
+          ikon('qidiruv', { o: 22 }),
+          h('input', { name: 'q', type: 'search', placeholder: qidiruv, 'aria-label': qidiruv, autocomplete: 'off', enterkeyhint: 'search', oninput: izla ? e => izla(e.target.value.trim()) : null }),
+        ),
+      vidjet ? h('div.bb__vid', h('span.bb__vid-nom', vidjet.nom), h('strong', vidjet.qiymat)) : h('span'),
+    ),
+    kartalar && kartalar.length > 0 && rasmKartalar(kartalar, { nom: nom + ': tezkor kirish' }),
+  );
+}

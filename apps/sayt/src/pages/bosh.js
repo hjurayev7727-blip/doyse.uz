@@ -1,180 +1,176 @@
-// Bosh sahifa (M2–M6, M19, M3).
-// Kirgan: qidiruv markazda + so'nggi ochilganlar (hero) → 3 vidjet (seriya, kunlik maqsad, imtihongacha) → Fanlarim davomi → Sertifikat holati → Bo'limlar.
-// Mehmon: platforma taqdimoti — nima o'rganasiz, qanday ishlaydi, raqamlar, Boshlash.
-// Kompyuterda o'ng ustun: Kod bilan kirish + «Telegramda oching» (J18).
+// Bosh sahifa (v21-A, 11.12.2026 — Sultan tasdiqlagan my.gov anatomiyasi, Doyse sariq):
+//  kompyuter: rasm fonida hero (salom · qidiruv · «Imtihongacha N kun») + rasmli kartalar qatori → Ommabop → reyting banneri → Bo'limlar 3×2;
+//  telefon: rasm fonida salom + kichik rasmli kartalar → Vidjetlar → pill qidiruv → Ommabop → banner → Bo'limlar.
+// Raqamlar faqat bazadan (statistika); yo'q bo'lsa blok ko'rsatilmaydi — soxta raqam yo'q.
 import { h, son, ism } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
-import { statistika, imtihongacha, songgilar, sertUy } from '../core/malumot.js';
-import { telegramdami } from '../core/tg.js';
+import { statistika, imtihongacha, sertUy } from '../core/malumot.js';
 import { ikon } from '../ui/ikon.js';
 import { BOLIMLAR } from '../ui/nav.js';
-import { blok, tugma, qator, progress } from '../ui/komponent.js';
+import { rasmKartalar, sekSarlavha, sohaKartaV, ommabopQator, progress } from '../ui/komponent.js';
+import { logo } from '../ui/qobiq.js';
 import { muqova } from './fanlar.js';
-import { kodForma } from './kod.js';
 import './bosh.css';
+
+const R = id => `/rasm/oyin/${id}.webp`;
 
 export default async function bosh() {
   const kirgan = kirganmi();
-  const [st, sert] = await Promise.all([statistika(), kirgan ? sertUy() : null]);
+  const [st, sert] = await Promise.all([statistika(), kirgan ? sertUy().catch(() => null) : null]);
   const kun = imtihongacha(st.exam);
+  const fanSoni = (st.fans || []).length || 29;
+  const F = new Map((st.fans || []).map(f => [f.id, f]));
+  const fanlarim = (S.fanlarim || []).map(m => F.get(m.fan)).filter(Boolean);
+
+  const kartalar = kirgan
+    ? [
+        { nom: 'Bugungi vazifa', url: '/sertifikat/kunlik', rasm: R('quiz') },
+        { nom: 'Sinov imtihoni', url: '/sertifikat/sinov', rasm: '/rasm/muqova/b-aplus.webp' },
+        ...fanlarim.slice(0, 2).map(f => ({ nom: f.n, url: '/fanlar/' + f.id, rasm: muqova(f.id) })),
+        { nom: 'Sud zali', url: '/oyinlar/court', rasm: R('court') },
+        { nom: 'Poyga', url: '/oyinlar/race', rasm: R('race') },
+        { nom: 'Millioner', url: '/oyinlar/mill', rasm: R('mill') },
+        { nom: 'Konstitutsiya', url: '/fanlar/kh', rasm: muqova('kh') },
+        { nom: 'Yashirin dalil', url: '/oyinlar/dalil', rasm: R('dalil') },
+        { nom: 'AI yurist kursi', url: '/kurslar/ai-yurist', rasm: '/rasm/muqova/k-ai-yurist.webp' },
+        { nom: 'Oltin qidiruv', url: '/oyinlar/gold', rasm: R('gold') },
+      ]
+    : [
+        { nom: 'Milliy sertifikat', url: '/sertifikat', rasm: '/rasm/muqova/b-aplus.webp' },
+        { nom: `${fanSoni} ta fan`, url: '/fanlar', rasm: muqova('jh') },
+        { nom: 'Kunlik test', url: '/sertifikat/kunlik', rasm: R('quiz') },
+        { nom: 'Sud zali', url: '/oyinlar/court', rasm: R('court') },
+        { nom: 'Konstitutsiya', url: '/fanlar/kh', rasm: muqova('kh') },
+        { nom: 'Poyga', url: '/oyinlar/race', rasm: R('race') },
+        { nom: 'AI yurist kursi', url: '/kurslar/ai-yurist', rasm: '/rasm/muqova/k-ai-yurist.webp' },
+        { nom: 'Millioner', url: '/oyinlar/mill', rasm: R('mill') },
+        { nom: 'Yashirin dalil', url: '/oyinlar/dalil', rasm: R('dalil') },
+        { nom: 'Oltin qidiruv', url: '/oyinlar/gold', rasm: R('gold') },
+      ];
+
+  const salom = kirgan ? ism(S.ism) || "Do'stim" : 'Yuristlar uchun';
+  const qidiruv = h(
+    'form.uy-qid',
+    { role: 'search', action: '/qidiruv', onsubmit: e => e.target.q.value.trim() || e.preventDefault() },
+    ikon('qidiruv', { o: 22 }),
+    h('input', { name: 'q', type: 'search', placeholder: 'Qidiring, masalan — «JK 56-modda»', 'aria-label': 'Qidiruv', autocomplete: 'off', enterkeyhint: 'search' }),
+  );
 
   const hero = h(
-    'section.hero',
-    { 'aria-labelledby': 'hero-nom' },
+    'section.uy-hero',
+    { 'aria-labelledby': 'uy-nom' },
     h(
-      'div.hero__ichi',
-      h('h1.hero__nom#hero-nom', kirgan ? ['Xush kelibsiz, ', h('span.hero__ism', ism(S.ism) || "do'stim")] : ['Yuristlar uchun ', h('span.hero__ism', "ta'lim platformasi")]),
-      !kirgan && h('p.hero__izoh', `Milliy sertifikatga tayyorlaning, ${(st.fans || []).length || 29} ta yuridik fanni o'rganing, kurslar va o'yinlar bilan bilimingizni mustahkamlang.`),
-      h(
-        'form.hero__qidiruv',
-        { role: 'search', action: '/qidiruv', onsubmit: e => e.target.q.value.trim() || e.preventDefault() },
-        h('label.yashir', { for: 'hq' }, 'Qidiruv'),
-        ikon('qidiruv', { o: 20 }),
-        h('input#hq', { name: 'q', type: 'search', placeholder: 'Fan, mavzu yoki qonun moddasi', autocomplete: 'off', enterkeyhint: 'search' }),
-        h('button.btn.btn--sariq.btn--kichik', { type: 'submit' }, 'Qidirish'),
-      ),
-      kirgan ? songgiBlok() : h('div.hero__amal', tugma('Bepul boshlash', { href: '/kirish' }), tugma("Nima o'rganaman?", { tur: 'shisha', href: '#b-nima' })),
+      'div.uy-hero__ust',
+      h('div.uy-hero__salom', h('small', kirgan ? 'Xush kelibsiz' : 'Doyse — ta’lim platformasi'), h('h1#uy-nom', kirgan ? salom : 'Xush kelibsiz!')),
+      qidiruv,
+      kun != null ? h('a.uy-hero__vid', { href: '/sertifikat' }, h('span', 'Imtihongacha'), h('strong', son(kun) + ' kun')) : h('span'),
     ),
+    h('div.uy-hero__kartalar', rasmKartalar(kartalar, { nom: 'Tezkor kirish' })),
+    h('div.uy-hero__kichik', rasmKartalar(kartalar.slice(0, 8), { kichik: true, nom: 'Tezkor kirish' })),
   );
 
-  const ong = h(
-    'aside.bosh__ong',
-    { 'aria-label': 'Tezkor kirish' },
-    h('div.karta', h('h2.h3', 'Kod bilan kirish'), h('p.kichik', "Ustoz bergan seminar yoki jonli o'yin kodi."), kodForma({ ixcham: true })),
-    !telegramdami() &&
-      h(
-        'a.tg-banner',
-        { href: 'https://t.me/doyse_uz_bot', 'data-tashqi': '', target: '_blank', rel: 'noopener' },
-        ikon('telegram', { o: 28 }),
-        h('span', h('strong', 'Telegramda oching'), h('span', 'Doyse mini ilovasi — telefoningizda doim yoningizda')),
-        ikon('oyna', { o: 18 }),
-      ),
-  );
-
-  const chap = kirgan ? [vidjetlar(kun), fanlarimDavomi(st), sertKarta(kun, sert), bolimlar()] : mehmon(st);
   return {
     title: '',
     desc: "Huquq milliy sertifikatiga tayyorlov, 29 ta yuridik fan, kurslar, darslar va o'yinlar — Doyse.",
-    node: h('div.sahifa.bosh', hero, h('div.bosh__panjara', h('div.bosh__chap', ...chap), ong)),
+    node: h(
+      'div.sahifa.uy',
+      hero,
+      vidjetlar({ kirgan, kun, sert }),
+      h('a.uy-pill', { href: '/qidiruv' }, ikon('qidiruv', { o: 20 }), 'Qidiring'),
+      !kirgan && mehmonTaklif(fanSoni),
+      sekSarlavha('Ommabop', { barchasi: '/hammasi', id: 'uy-omm' }),
+      h('div.omq-tor', { role: 'list', 'aria-labelledby': 'uy-omm' }, ...OMMABOP.map(x => h('div', { role: 'listitem' }, ommabopQator(x)))),
+      reytingBanner(st),
+      sekSarlavha("Bo'limlar", { barchasi: '/hammasi', matn: 'Hammasi', id: 'uy-bol' }),
+      h('div.sz-tor', ...BOLIMLAR.map(b => sohaKartaV(b, MISOL[b.id] || []))),
+    ),
   };
 }
 
-function songgiBlok() {
-  const L = songgilar();
-  if (!L.length) return null;
-  return h(
-    'div.songgi',
-    h('span.songgi__nom', "So'nggi ochilganlar"),
-    h('div.songgi__qator', ...L.slice(0, 6).map(x => h('a.songgi__band', { href: x.url }, ikon(x.ikonka || 'ong', { o: 16 }), x.nom))),
-  );
-}
+/** Ommabop amallar (my.gov «Ommabop xizmatlar»): eng ko'p ishlatiladigan 6 ta. Foydalanish soni — server bersa ko'rsatiladi. */
+const OMMABOP = [
+  { nom: 'Bugungi vazifa — 10 savol', url: '/sertifikat/kunlik', ikonka: 'sertifikat', vaqt: '10 daq' },
+  { nom: 'Xatolar ustida ishlash', url: '/sertifikat/aqlli', ikonka: 'xato', vaqt: '15 daq' },
+  { nom: 'Sinov imtihoni', url: '/sertifikat/sinov', ikonka: 'vazifa', vaqt: '3 soat' },
+  { nom: "Jonli o'yinga kirish (kod)", url: '/kod', ikonka: 'qr', vaqt: '1 daq' },
+  { nom: 'AI ustozga savol', url: '/yordam', ikonka: 'uchqun', vaqt: '1 daq' },
+  { nom: 'Dars yaratish (Studiya)', url: '/studiya', ikonka: 'studiya', vaqt: '5 daq' },
+];
 
-/** M6: faqat o'qishga undaydigan 3 ko'rsatkich. */
-function vidjetlar(kun) {
+/** Bo'limlar kartalaridagi 2–3 ta misol havola. */
+const MISOL = {
+  sertifikat: [
+    { nom: 'Bugungi vazifa — 10 savol', url: '/sertifikat/kunlik' },
+    { nom: 'Sinov imtihoni', url: '/sertifikat/sinov' },
+  ],
+  fanlar: [
+    { nom: 'Jinoyat huquqi', url: '/fanlar/jh' },
+    { nom: 'Konstitutsiyaviy huquq', url: '/fanlar/kh' },
+  ],
+  dars: [
+    { nom: 'Bugungi dars va vazifalar', url: '/dars' },
+    { nom: 'Guruh va reyting', url: '/dars/guruh' },
+  ],
+  oyinlar: [
+    { nom: 'Sud zali — sinf bilan jonli', url: '/oyinlar/court' },
+    { nom: 'Millioner — yakka', url: '/oyinlar/mill' },
+  ],
+  kurslar: [
+    { nom: 'Yurist uchun sun’iy intellekt', url: '/kurslar/ai-yurist' },
+    { nom: 'Shartnoma', url: '/kurslar/shartnoma' },
+  ],
+  studiya: [
+    { nom: 'Dars generatori', url: '/studiya?tur=dars' },
+    { nom: "Jonli o'yin yaratish", url: '/studiya?tur=jonli' },
+  ],
+};
+
+/** Telefon: «Vidjetlar» — Sertifikat kunlari, seriya, bugungi maqsad. Kompyuterda yashirin (hero o'ng tomonida bor). */
+function vidjetlar({ kirgan, kun, sert }) {
+  if (!kirgan) return null;
   const dt = S.uy?.dt || {};
   const maqsad = dt.n || 0;
   const qildi = Math.min(dt.answered || 0, maqsad || Infinity);
+  const V = [
+    kun != null && { nom: 'Sertifikat', ikonka: 'sertifikat', url: '/sertifikat', matn: son(kun) + ' kun qoldi' },
+    { nom: 'Bugun', ikonka: 'tasdiq', url: '/sertifikat/kunlik', matn: maqsad ? `${qildi}/${maqsad} savol` : 'Kunlik test', bar: maqsad ? progress(qildi, maqsad, { nom: 'Kunlik maqsad' }) : null },
+    { nom: 'Seriya', ikonka: 'olov', url: '/profil', matn: son(S.seriya || 0) + ' kun' },
+    sert?.bestRasmiy != null && { nom: 'Eng yaxshi sinov', ikonka: 'grafik', url: '/sertifikat/natija', matn: son(sert.bestRasmiy) + ' ball' },
+  ].filter(Boolean);
   return h(
-    'section',
-    { 'aria-label': 'Bugungi holat' },
+    'section.uy-vid',
+    { 'aria-labelledby': 'uy-vid' },
+    h('div.uy-vid__bosh', h('h2#uy-vid', 'Vidjetlar'), h('a.ibtn.ibtn--shisha', { href: '/sozlamalar', 'aria-label': 'Vidjetlarni sozlash' }, ikon('sozlama', { o: 18 }))),
     h(
-      'div.vidjetlar.vidjetlar--3',
-      h('a.vidjet', { href: '/profil' }, h('span.vidjet__nom', ikon('olov', { o: 16 }), 'Seriya'), h('span.vidjet__qiymat', son(S.seriya)), h('span.vidjet__izoh', 'kun')),
-      h(
-        'a.vidjet',
-        { href: S.joriyFan ? '/fanlar/' + S.joriyFan + '/mashq' : '/fanlar' },
-        h('span.vidjet__nom', ikon('tasdiq', { o: 16 }), 'Bugun'),
-        h('span.vidjet__qiymat', maqsad ? `${qildi}/${maqsad}` : '—'),
-        maqsad ? progress(qildi, maqsad, { nom: 'Kunlik maqsad' }) : h('span.vidjet__izoh', 'fan tanlang'),
+      'div.uy-vid__qator',
+      ...V.map(v =>
+        h('a.uy-vid__k', { href: v.url }, h('span.uy-vid__nom', h('em', ikon(v.ikonka, { o: 16 })), v.nom), h('span.uy-vid__matn', v.matn, ikon('ong', { o: 14 })), v.bar),
       ),
-      kun != null && h('a.vidjet', { href: '/sertifikat' }, h('span.vidjet__nom', ikon('sertifikat', { o: 16 }), 'Imtihon'), h('span.vidjet__qiymat', son(kun)), h('span.vidjet__izoh', 'kun qoldi')),
     ),
   );
 }
 
-/** M4: o'qiyotgan fanlar — keyingi mavzuga bitta bosish. */
-function fanlarimDavomi(st) {
-  const F = new Map((st.fans || []).map(f => [f.id, f]));
-  const L = (S.fanlarim || []).map(m => F.get(m.fan)).filter(Boolean);
-  const songgi = songgilar();
-  if (!L.length)
-    return blok('Fanlarim', { id: 'b-fan' }, h('div.karta.qator-amal', h('p', "Hali fan tanlanmagan. O'qiyotgan fanlaringizni tanlang — shu yerda davom ettirasiz."), tugma('Fan tanlash', { href: '/fanlar' })));
-  return blok(
-    'Fanlarim',
-    { id: 'b-fan', barchasi: '/fanlar' },
-    h(
-      'div.davom-tor',
-      ...L.slice(0, 4).map(f => {
-        const oxirgi = songgi.find(x => x.url.startsWith('/fanlar/' + f.id + '/mavzu/'));
-        // N3: karta (rasm va nom) — fan sahifasi; «Davom ettirish» — oxirgi mavzu
-        return h(
-          'div.davom',
-          h('a.davom__rasm-havola', { href: '/fanlar/' + f.id, tabindex: -1, 'aria-hidden': 'true' }, h('img.davom__rasm', { src: muqova(f.id), alt: '', loading: 'lazy', width: 96, height: 96 })),
-          h('span.davom__matn', h('a.davom__nom', { href: '/fanlar/' + f.id }, h('strong', f.n)), h('span.kichik', oxirgi ? 'Oxirgi mavzu: ' + oxirgi.nom : (f.m || 0) + ' ta mavzu')),
-          h('a.davom__tugma', { href: oxirgi?.url || '/fanlar/' + f.id }, oxirgi ? 'Davom ettirish' : 'Mavzular', ikon('ong', { o: 16 })),
-        );
-      }),
-    ),
-  );
-}
-
-/** M5: Sertifikat holati — kun, eng yaxshi sinov natijasi, bugungi qadam. */
-function sertKarta(kun, sert) {
-  const ball = sert?.bestRasmiy;
+/** Mehmon: qisqa taklif — kirish tugmasi. */
+function mehmonTaklif(fanSoni) {
   return h(
-    'section.sert-karta',
-    { 'aria-labelledby': 'b-sert' },
+    'section.uy-taklif',
+    h('div', h('strong', 'Huquqni tartib bilan o‘rganing'), h('span', `Milliy sertifikat, ${fanSoni} ta fan, kurslar va o‘yinlar — bitta hisobda.`)),
+    h('a.btn.btn--sariq', { href: '/kirish' }, 'Bepul boshlash'),
+  );
+}
+
+/** my.gov reyting banneri: chapda logo, o'ngda to'q fon + katta raqam (faqat bazadagi haqiqiy son). */
+function reytingBanner(st) {
+  const n = st.n?.talaba;
+  if (!n) return null;
+  return h(
+    'a.uy-rk',
+    { href: '/sertifikat' },
+    h('span.uy-rk__chap', logo(56), h('span', 'doyse', h('span.logo__uz', '.uz'))),
     h(
-      'div.sert-karta__matn',
-      h('span.belgi.belgi--kok', 'Milliy sertifikat'),
-      h('h2.h2#b-sert', kun != null ? `Imtihongacha ${son(kun)} kun` : 'Sertifikatga tayyorgarlik'),
-      h(
-        'ul.sert-karta__son',
-        h('li', h('span.kichik', 'Eng yaxshi sinov'), h('strong', ball != null ? son(ball) + ' ball' : 'hali yo‘q')),
-        h('li', h('span.kichik', 'Bugungi qadam'), h('strong', 'Kunlik test')),
-      ),
-      h('div.qator-amal', tugma('Kunlik testni boshlash', { href: '/sertifikat/kunlik', ikonka: 'strelka' }), tugma('Sinov imtihoni', { tur: 'oq', href: '/sertifikat/sinov' })),
+      'span.uy-rk__ong',
+      h('span.uy-rk__matn', h('small', 'MILLIY SERTIFIKAT / ' + new Date().getFullYear()), h('strong', 'Doyse bilan tayyorlanayotganlar'), h('span', 'Siz ham qo‘shiling — kunlik reja bepul')),
+      h('span.uy-rk__son', son(n), h('em', 'kishi')),
     ),
-    h('img.sert-karta__rasm', { src: '/rasm/kampus/imtihon.webp', alt: '', loading: 'lazy', decoding: 'async', width: 520, height: 320 }),
   );
 }
-
-/** Telefonda O'yinlar, Kurslar, Studiya tabda yo'q (M15) — shu yerda ixcham qator. */
-function bolimlar() {
-  return blok(
-    "Bo'limlar",
-    { id: 'b-bol' },
-    h('div.bolim-qator', ...BOLIMLAR.map(b => h('a.bolim-band', { href: b.url, style: { '--r': b.rang } }, h('span.bolim-band__ikon', ikon(b.ikon, { o: 22 })), h('span', b.nom)))),
-  );
-}
-
-/** M3: mehmon uchun platforma taqdimoti. */
-function mehmon(st) {
-  const nima = [
-    { nom: 'Milliy sertifikat', matn: 'Kunlik reja, qonunlar bo‘yicha testlar va haqiqiy formatdagi sinov imtihoni.', rasm: '/rasm/muqova/b-aplus.webp', url: '/sertifikat' },
-    { nom: `${(st.fans || []).length || 29} ta yuridik fan`, matn: '1–4 kurs fanlari: mavzular, mashqlar, konspekt va dosye.', rasm: '/rasm/muqova/b-fanlar.webp', url: '/fanlar' },
-    { nom: 'Kasbiy kurslar', matn: 'Amaliyotchi yuristlar uchun Akademiya kurslari.', rasm: '/rasm/muqova/b-akademiya.webp', url: '/kurslar' },
-    { nom: "O'yinlar va duel", matn: "Mavzularni o'yin orqali mustahkamlang: yakka, do'st yoki sinf bilan.", rasm: '/rasm/muqova/b-duel.webp', url: '/oyinlar' },
-  ];
-  const qadam = [
-    ['Kiring', 'Telegram yoki Google orqali, parolsiz.'],
-    ['Maqsad tanlang', 'Sertifikat, fanlar yoki kurs — Doyse reja tuzadi.'],
-    ["Har kuni o'qing", 'Qisqa mavzu, mashq va o‘yin. Seriya va natija saqlanadi.'],
-  ];
-  return [
-    blok("Nima o'rganasiz", { id: 'b-nima' }, h('div.nima-tor', ...nima.map(x => h('a.nima', { href: x.url }, h('img.nima__rasm', { src: x.rasm, alt: '', loading: 'lazy' }), h('span.nima__matn', h('strong.h3', x.nom), h('span.kichik', x.matn)))))),
-    blok('Qanday ishlaydi', { id: 'b-qanday' }, h('ol.qadamlar', ...qadam.map(([n, m], i) => h('li.karta', h('span.qadam__son', i + 1), h('strong', n), h('span.kichik', m))))),
-    st.n &&
-      h(
-        'section.natija',
-        { 'aria-label': 'Doyse raqamlarda' },
-        h('div', h('span.raqam.natija__son', son(st.n.talaba)), h('span', "talaba o'qiyapti")),
-        h('div', h('span.raqam.natija__son', son(st.n.javob, true)), h('span', 'savolga javob berilgan')),
-        h('div', h('span.raqam.natija__son', son(st.n.dars)), h('span', "jonli dars o'tkazilgan")),
-        h('div', h('span.raqam.natija__son', son((st.fans || []).length)), h('span', 'yuridik fan')),
-      ),
-    h('section.karta.boshlash', h('h2.h2', 'Bugun boshlang'), h('p', "Bepul. Kartasiz. 1 daqiqada."), tugma('Bepul boshlash', { href: '/kirish', ikonka: 'strelka' })),
-  ];
-}
-
-export { qator };

@@ -19,7 +19,7 @@ const SERT = {
   natijalar: { h: 'milliy' },
   qonun: { h: 'milliy', bos: q => (/^[a-z0-9_-]{1,40}$/.test(q.get('id') || '') ? 'qonun:' + q.get('id') : '') },
 };
-const STUDIYA = { viktorina: 'yarat', kartochka: 'yarat', jonli: 'ustoz', dars: 'ustoz', mening: 'creator' };
+const STUDIYA = { viktorina: 'yarat', kartochka: 'yarat', kazus: 'yarat', jonli: 'ustoz', dars: 'ustoz', maruza: 'ustoz', mening: 'creator', natijalar: 'creator' };
 
 /** Yangi sayt manzili → eski ilova hash'i (null — noma'lum). */
 export function eskiManzil(tur, id, query = new URLSearchParams()) {
