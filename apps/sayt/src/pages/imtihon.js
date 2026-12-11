@@ -29,9 +29,10 @@ const vaqtMatn = s => {
 
 export default async function imtihon({ p, query }) {
   const tur = p.tur;
-  if (!['sinov', 'qonun', 'chempionat'].includes(tur)) return (await import('./topilmadi.js')).default();
-  const nom = { sinov: 'Rasmiy formatdagi sinov', qonun: 'Qonun bo‘yicha test', chempionat: 'Sertifikat chempionati' }[tur];
+  if (!['sinov', 'qonun', 'chempionat', 'fan'].includes(tur)) return (await import('./topilmadi.js')).default();
+  const nom = { sinov: 'Rasmiy formatdagi sinov', qonun: 'Qonun bo‘yicha test', chempionat: 'Sertifikat chempionati', fan: 'Fan imtihoni' }[tur];
   if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), kirishKerak('Testni boshlash')) };
+  if (tur === 'fan') return fanImtihon(nom);
   const body = { token: S.token };
   if (tur === 'sinov') body.tur = 'rasmiy';
   else if (tur === 'chempionat') body.tur = 'chemp';
@@ -47,6 +48,35 @@ export default async function imtihon({ p, query }) {
       ),
     };
   return { title: r.title, node: testEkran(r, tur) };
+}
+
+// Fan imtihoni (sim.start / sim.finish, haftasiga 1 bepul): savollar bir xil ekranda, natija baho (2–5) va sertifikat bilan.
+async function fanImtihon(nom) {
+  const r = await api('sim.start', { stok: S.stok });
+  if (r.err || !r.qs?.length) {
+    const matn = r.err === 'limit' ? 'Bepul tarifda Fan imtihoni haftasiga 1 marta. Premium bilan cheksiz.' : xm(r.err || 'kam');
+    return {
+      title: nom,
+      node: h(
+        'div.sahifa',
+        sarlavha({ yol: [{ nom: 'Fanlar', url: '/fanlar' }], nom }),
+        bosh({ ikonka: 'fanlar', nom: 'Imtihonni boshlab bo‘lmadi', matn, amal: r.err === 'limit' ? tugma('Premium', { href: '/tariflar' }) : tugma('Fanlarga qaytish', { href: '/fanlar', tur: 'oq' }) }),
+      ),
+    };
+  }
+  const t = {
+    id: 'sim',
+    title: nom,
+    vaqt: (r.min || 60) * 60,
+    savollar: r.qs.map(q => ({ tur: 'y1', q: q.q, o: q.o, s: q.s })),
+    fan: 1,
+    yubor: async A => {
+      const x = await api('sim.finish', { stok: S.stok, ans: A.map(a => (Number.isInteger(a) && a >= 0 ? a : null)) });
+      if (x.err) return x;
+      return { togri: x.right, jami: x.n, kech: x.late, baho: x.grade, bahoNom: x.gname, cert: x.cert, res: (x.rev || []).map((v, i) => ({ i, ok: v.a === v.c, c: v.c, e: v.e, s: v.s })) };
+    },
+  };
+  return { title: nom, node: testEkran(t, 'fan') };
 }
 
 function testEkran(t, tur) {
@@ -241,7 +271,7 @@ function testEkran(t, tur) {
     const A = javob.map((a, i) => (t.savollar[i].o ? (Number.isInteger(a) ? a : -1) : String(a ?? '').trim()));
     let r;
     for (let urinish = 0; urinish < 3; urinish++) {
-      r = await api('sert.finish', { token: S.token, id: t.id, javoblar: A });
+      r = t.yubor ? await t.yubor(A) : await api('sert.finish', { token: S.token, id: t.id, javoblar: A });
       if (r.err !== 'net' && r.err !== 'srv') break;
       await new Promise(ok => setTimeout(ok, 1500 * (urinish + 1)));
     }
@@ -309,19 +339,21 @@ function natijaEkran(t, A, r, tur) {
   chiz();
   const turlar = Object.entries(r.tur || {});
   const qayta = tur === 'qonun' ? '/imtihon/qonun' + location.search : tur === 'sinov' ? '/imtihon/sinov' : null;
+  const fan = tur === 'fan';
   return h(
     'div.sahifa.imt-natija',
-    sarlavha({ yol: YOL, nom: 'Natija: ' + t.title }),
+    sarlavha({ yol: tur === 'fan' ? [{ nom: 'Fanlar', url: '/fanlar' }] : YOL, nom: 'Natija: ' + t.title }),
     h(
       'section.karta.imt-ball',
       h('div.imt-ball__halqa', { style: { '--f': foiz } }, h('strong', foiz + '%'), h('span', r.togri + ' / ' + r.jami)),
       h(
         'div.imt-ball__matn',
-        h('h2.h2', daraja),
+        h('h2.h2', fan && r.baho ? 'Baho: ' + r.baho + ' (' + r.bahoNom + ')' : daraja),
+        fan && r.cert ? h('p.imt-ball__mukofot', ikon('tasdiq', { o: 16 }), 'Sertifikat raqami: ', h('strong', r.cert)) : null,
         r.kech ? h('p.imt-ogoh', 'Javoblar vaqt tugagandan keyin yuborildi.') : null,
         turlar.length > 1 && h('ul.imt-ball__tur', turlar.map(([k, v]) => h('li', h('span', TUR_NOM[k] || k), h('strong', v.togri + ' / ' + v.jami)))),
         (r.xp || r.coin) && h('p.imt-ball__mukofot', ikon('yulduz', { o: 16 }), '+' + (r.xp || 0) + ' XP · +' + (r.coin || 0) + ' coin'),
-        h('div.imt-ball__amal', qayta && tugma('Qayta topshirish', { onclick: () => bor(qayta, { qayta: true }), ikonka: 'strelka' }), tugma('Xatolar ustida ishlash', { href: '/sertifikat/aqlli', tur: 'oq' }), tugma('Sertifikatga qaytish', { href: '/sertifikat', tur: 'oq' })),
+        h('div.imt-ball__amal', qayta && tugma('Qayta topshirish', { onclick: () => bor(qayta, { qayta: true }), ikonka: 'strelka' }), tugma('Xatolar ustida ishlash', { href: fan ? '/mashq/xatolar' : '/sertifikat/aqlli', tur: 'oq' }), fan ? tugma('Fanlarga qaytish', { href: '/fanlar', tur: 'oq' }) : tugma('Sertifikatga qaytish', { href: '/sertifikat', tur: 'oq' })),
       ),
     ),
     h('section.karta.imt-tahlil-blok', h('div.imt-tahlil-bosh', h('h2.h3', 'Savollar tahlili'), h('label.imt-filtr', faqatXato, 'Faqat xatolar')), royxat),

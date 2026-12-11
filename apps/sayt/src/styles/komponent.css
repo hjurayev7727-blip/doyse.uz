@@ -611,7 +611,8 @@
   color: var(--matn);
 }
 .ichki-tab .faol,
-.ichki-tab [aria-current='page'] {
+.ichki-tab [aria-current='page'],
+.ichki-tab [aria-selected='true'] {
   background: var(--yuza);
   color: var(--matn);
   box-shadow: var(--soya);

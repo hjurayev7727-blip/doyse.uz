@@ -658,3 +658,313 @@ i.imt-n {
 .imt-v--sokin:hover {
   border-color: var(--chiziq);
 }
+
+/* ---------- Kartochkalar ---------- */
+.kart-boshqa {
+  display: grid;
+  gap: var(--s3);
+  margin-bottom: var(--s4);
+}
+.kart-tanlov {
+  display: grid;
+  gap: 6px;
+  max-width: 480px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.kart-karta {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: var(--s3);
+  width: 100%;
+  min-height: 280px;
+  padding: var(--s6) var(--s5);
+  border-radius: var(--r);
+  border: 1px solid var(--chiziq);
+  background: var(--yuza);
+  text-align: center;
+  cursor: pointer;
+  transition: background var(--tez), border-color var(--tez);
+}
+.kart-karta:hover {
+  border-color: var(--sariq);
+}
+.kart-karta--orqa {
+  background: var(--sariq-och);
+  border-color: var(--sariq);
+}
+.kart-karta__mavzu {
+  color: var(--matn-3);
+  font-size: 13px;
+  font-weight: 600;
+}
+.kart-karta__matn {
+  font-size: 22px;
+  line-height: 1.35;
+  font-weight: 600;
+  max-width: 640px;
+}
+.kart-karta--orqa .kart-karta__matn {
+  font-size: 17px;
+  font-weight: 500;
+}
+.kart-karta__manba {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  color: var(--matn-2);
+  font-size: 13px;
+}
+.kart-karta__ishora {
+  color: var(--matn-3);
+  font-size: 13px;
+}
+.kart .imt-pastki {
+  margin-top: var(--s4);
+}
+
+/* ---------- Duel ---------- */
+.duel-tanlov {
+  display: grid;
+  gap: var(--s5);
+  padding: var(--s5);
+}
+@media (min-width: 720px) {
+  .duel-tanlov {
+    grid-template-columns: 1fr 1fr;
+  }
+  .duel-tanlov > :last-child {
+    grid-column: 1 / -1;
+  }
+}
+.duel-tanlov__qism {
+  display: grid;
+  gap: var(--s2);
+  align-content: start;
+}
+.duel-tanlov__qism p {
+  color: var(--matn-2);
+  margin: 0;
+}
+.duel-tablo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s4);
+  padding: var(--s4);
+  border-radius: var(--r);
+  background: var(--yuza);
+  border: 1px solid var(--chiziq);
+}
+.duel-tablo__o {
+  display: grid;
+  justify-items: center;
+  min-width: 96px;
+}
+.duel-tablo__o span {
+  color: var(--matn-2);
+  font-size: 13px;
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.duel-tablo__o strong {
+  font-size: 32px;
+  line-height: 1.1;
+}
+.duel-tablo__o small {
+  color: var(--matn-3);
+}
+.duel-tablo__vs {
+  font-weight: 700;
+  color: var(--sariq-bos);
+}
+.duel-bosh {
+  display: grid;
+  gap: var(--s3);
+  justify-items: center;
+  margin-bottom: var(--s4);
+}
+.duel-sanoq {
+  display: grid;
+  justify-items: center;
+  margin-top: var(--s6);
+}
+.duel-sanoq strong {
+  font-size: 72px;
+  line-height: 1;
+}
+.duel-kut {
+  display: grid;
+  gap: var(--s3);
+  padding: var(--s5);
+}
+.duel-kut__matn {
+  text-align: center;
+  color: var(--matn-2);
+  margin-top: var(--s5);
+}
+
+/* ---------- Kazuslar ---------- */
+.kz-izoh {
+  color: var(--matn-2);
+  font-size: 14px;
+}
+.kz-amal {
+  margin-bottom: var(--s4);
+}
+.kz .ichki-tab {
+  margin-bottom: var(--s4);
+}
+.kz-tana {
+  display: grid;
+  gap: var(--s4);
+}
+.kz-snap {
+  display: grid;
+  gap: var(--s3);
+}
+@media (min-width: 720px) {
+  .kz-snap {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.kz-snap__q {
+  padding: var(--s4);
+  border-radius: var(--r);
+  background: var(--yuza);
+  border: 1px solid var(--chiziq);
+}
+.kz-snap__q strong {
+  color: var(--sariq-bos);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.kz-snap__q p {
+  margin: 6px 0 0;
+}
+.kz-och {
+  display: grid;
+  gap: var(--s2);
+  justify-items: start;
+  padding: var(--s4);
+  border-radius: var(--r);
+  background: var(--sariq-och);
+}
+.kz-och p {
+  margin: 0;
+}
+.kz-bolim {
+  padding: var(--s5);
+}
+.kz-bolim--oqildi {
+  opacity: 0.75;
+}
+.kz-bolim__bosh {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s2);
+  margin-bottom: var(--s3);
+}
+.kz-bolim__bosh small {
+  color: var(--matn-3);
+}
+.kz-alt {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+  font-size: 13px;
+  color: var(--matn-2);
+}
+.kiritma--kichik {
+  height: 40px;
+  padding: 0 10px;
+  font-size: 14px;
+}
+.kz-matn {
+  margin: 0;
+  line-height: 1.65;
+  white-space: pre-line;
+}
+.kz-namuna__h {
+  margin: var(--s4) 0 var(--s2);
+  font-size: 15px;
+}
+.kz-qulf {
+  display: grid;
+  gap: var(--s2);
+  justify-items: start;
+  padding: var(--s5);
+}
+.kz-qulf__r {
+  display: grid;
+  gap: 4px;
+  padding-left: 18px;
+  color: var(--matn-2);
+}
+.kz-qulf__r small {
+  margin-left: 8px;
+  color: var(--matn-3);
+}
+.kz-progress {
+  display: grid;
+  gap: 6px;
+  color: var(--matn-2);
+  font-size: 14px;
+}
+.kz-seminar {
+  padding: var(--s5);
+}
+.kz-savollar {
+  display: grid;
+  gap: var(--s3);
+  padding-left: 20px;
+}
+.kz-savollar p {
+  margin: 0 0 6px;
+}
+.kz-javob {
+  display: flex;
+  gap: 8px;
+  color: var(--ok);
+}
+.kz-maydon {
+  margin-top: var(--s4);
+}
+.kz-maydon__nom {
+  font-weight: 600;
+}
+.kz-maydon small {
+  color: var(--matn-3);
+}
+.kz-yoz {
+  height: auto;
+  padding: 12px 16px;
+  line-height: 1.5;
+  resize: vertical;
+}
+.kz .imt-ball__amal {
+  margin-top: var(--s4);
+}
+.kz-qism {
+  display: grid;
+  gap: var(--s3);
+  padding: 0;
+  list-style: none;
+}
+.kz-qism__bosh {
+  display: flex;
+  justify-content: space-between;
+}
+.kz-qism p {
+  margin: 4px 0 0;
+  color: var(--matn-2);
+}
+.duel-tanlov .imt-ball__amal {
+  justify-content: flex-start;
+}

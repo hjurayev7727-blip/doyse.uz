@@ -24,6 +24,8 @@ function oyinKarta(o) {
 
 const OYIN_TUR = { quiz: 'Viktorina', tasnif: 'Tasnif', xotira: 'Xotira juftlari' };
 
+const NATIV = { blits: '/mashq/blits', aqlli: '/mashq/aqlli', diagnostika: '/mashq/diagnostika', kun: '/mashq/bugun', imtihon: '/imtihon/fan', kartochka: '/kartochka', duel: '/duel', kazus: '/kazus' };
+
 export default async function oyinlar({ p = {}, query }) {
   if (p.id) return oyinXizmat(p.id);
   const [r, o] = await Promise.all([fanlar(), apiGet('oyinlar', {}, { ttl: 3600_000 })]);
@@ -126,7 +128,7 @@ function oyinXizmat(id) {
       rasm: o.rasm,
       ikonka: o.ikonka || 'oyinlar',
       vaqt: o.tur === 'sinf' ? '10–15 daqiqa' : '5 daqiqa',
-      boshlash: MEXANIKA.some(x => x.id === id) ? '/oyin/' + id : '/oyna/oyin/' + id,
+      boshlash: MEXANIKA.some(x => x.id === id) ? '/oyin/' + id : NATIV[id] || '/oyna/oyin/' + id,
       bloklar: [
         { nom: 'Qanday o‘ynaladi', ichi: o.tavsif + '. Avval fan va mavzuni tanlaysiz, keyin savollar shu mexanikada beriladi.' },
         { nom: 'Kim uchun', ichi: o.tur === 'sinf' ? "Ustoz sinf bilan jonli o'tkazadi: o'quvchilar kod bilan qo'shiladi." : "Yakka o'zingiz yoki do'stingiz bilan." },

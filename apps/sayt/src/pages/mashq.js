@@ -21,6 +21,7 @@ export const REJIM = {
     const r = await apiGet('oyin', { id: set + '-quiz' }, { ttl: 0 });
     return r.err ? r : { ok: 1, title: r.title, qs: (r.items || []).map((x, i) => ({ id: set + ':' + i, ...x })) };
   } },
+  duel: { nom: 'Duel: tasodifiy raqib', izoh: '10 savol, har biriga 12 soniya. Raqibingiz natijasidan ko‘p to‘plang.', start: q => ['m6.duel.rand', sert(q) ? { bank: 'sert' } : {}], blits: 1 },
   xatolar: { nom: 'Xato kitobi', izoh: 'Adashgan savollaringiz 1, 3 va 7 kundan keyin qaytadi.', start: () => ['xk.due', { n: 10 }] },
 };
 const XATO = {
@@ -32,12 +33,13 @@ const XATO = {
 };
 const xm = e => XATO[e] || xatoMatni(e);
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
+const YOL_DUEL = [{ nom: 'Duel', url: '/duel' }];
 
 export default async function mashq({ p, query }) {
   const R = REJIM[p.rejim];
   if (!R) return (await import('./topilmadi.js')).default();
   const nom = (sert(query) ? 'Sertifikat: ' : '') + R.nom;
-  const yol = sert(query) ? [{ nom: 'Sertifikat', url: '/sertifikat' }] : YOL;
+  const yol = sert(query) ? [{ nom: 'Sertifikat', url: '/sertifikat' }] : p.rejim === 'duel' ? YOL_DUEL : YOL;
   if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), kirishKerak(nom)) };
   let r;
   if (R.yukla) r = await R.yukla(query);
@@ -69,6 +71,7 @@ export default async function mashq({ p, query }) {
       ),
     };
   }
+  if (p.rejim === 'duel') r.sec = r.per || 12;
   const nom2 = p.rejim === 'mavzu' && r.title ? r.title : nom;
   const yol2 = p.rejim === 'mavzu' ? [{ nom: 'Mavzu', url: '/fanlar/' + (query.get('set') || '').replace('-', '/mavzu/') }] : yol;
   return { title: nom2, node: ijro({ R, rejim: p.rejim, nom: nom2, yol: yol2, r, qs, query }) };
@@ -202,8 +205,9 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     const sertBank = sert(query);
     if (rejim === 'diagnostika') sorov.push(api('diag.finish', { stok: S.stok, res, ...(sertBank ? { bank: 'sert' } : {}) }));
     else if ((R.blits || R.sprint) && r.sid) sorov.push(api('blitz.done', { stok: S.stok, sid: r.sid, ans: qs.map((_, k) => res[k]?.a ?? null) }));
+    else if (rejim === 'duel') sorov.push(api('m6.duel.rand.done', { stok: S.stok, id: r.id, ans: qs.map((_, k) => res[k]?.a ?? null) }));
     else if (rejim === 'mavzu') sorov.push(api('web.result', { token: S.token, id: query.get('set') + '-quiz', n, ok }));
-    else if (rejim !== 'bugun') sorov.push(api('act.add', { stok: S.stok, n, ok }));
+    else if (rejim !== 'bugun' && rejim !== 'duel') sorov.push(api('act.add', { stok: S.stok, n, ok }));
     if (!sertBank && rejim !== 'bugun' && rejim !== 'mavzu') sorov.push(api('xk.ans', { stok: S.stok, res }));
     if (rejim === 'bugun' && !fin) {
       const x = await api('dt.ans', { stok: S.stok, ans: qs.map((_, k) => res[k]?.a ?? -1) });
@@ -211,7 +215,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     }
     const [d] = await Promise.all(sorov);
     document.documentElement.classList.remove('toliq-ekran');
-    mount(ildiz, natija({ nom, yol, n, ok, dg: rejim === 'diagnostika' && d?.ok ? d : null, fin, rejim, query }));
+    mount(ildiz, natija({ nom, yol, n, ok, dg: rejim === 'diagnostika' && d?.ok ? d : null, fin, rejim, query, dl: rejim === 'duel' ? { ...(d || {}), raqib: r.opp } : null }));
     scrollTo({ top: 0 });
   }
 
@@ -220,7 +224,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     h(
       'header.imt-yuqori',
       h('button.imt-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => (clearInterval(taymer), bor(yol[0].url)) }, ikon('yop', { o: 20 })),
-      h('div.imt-yuqori__nom', h('strong', nom), h('span', R.izoh)),
+      h('div.imt-yuqori__nom', h('strong', nom), h('span', rejim === 'duel' && r.opp ? 'Raqib: ' + (r.opp.name || 'o‘yinchi') : R.izoh)),
       soatQuti,
       h('span.imt-yuqori__hisob', hisob),
     ),
@@ -231,7 +235,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
   return ildiz;
 }
 
-function natija({ nom, yol, n, ok, dg, fin, rejim, query }) {
+function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl }) {
   const foiz = n ? Math.round((ok / n) * 100) : 0;
   return h(
     'div.sahifa.imt-natija',
@@ -241,7 +245,9 @@ function natija({ nom, yol, n, ok, dg, fin, rejim, query }) {
       h('div.imt-ball__halqa', { style: { '--f': foiz } }, h('strong', foiz + '%'), h('span', ok + ' / ' + n)),
       h(
         'div.imt-ball__matn',
-        h('h2.h2', foiz >= 80 ? 'A’lo natija' : foiz >= 50 ? 'Yaxshi natija' : 'Ko‘proq mashq kerak'),
+        h('h2.h2', dl ? (dl.err ? 'Natija saqlanmadi' : dl.win ? 'G‘alaba!' : 'Bu safar raqib yutdi') : foiz >= 80 ? 'A’lo natija' : foiz >= 50 ? 'Yaxshi natija' : 'Ko‘proq mashq kerak'),
+        dl && dl.raqib && h('p', 'Siz: ', h('strong', String(dl.me ?? ok)), ' · ', dl.raqib.name || 'Raqib', ': ', h('strong', String(dl.opp ?? dl.raqib.ok ?? 0))),
+        dl && dl.coin ? h('p.imt-ball__mukofot', ikon('tanga', { o: 16 }), '+' + dl.coin + ' coin') : null,
         dg && h('p', 'Darajangiz: ', h('strong', dg.level), dg.weak?.length ? ' · Zaif: ' + dg.weak.map(x => x.name).join(', ') : ''),
         fin && (fin.coins || fin.streak) && h('p.imt-ball__mukofot', ikon('olov', { o: 16 }), [fin.streak && fin.streak + ' kunlik seriya', fin.coins && '+' + fin.coins + ' coin'].filter(Boolean).join(' · ')),
         h('p.imt-ogoh', "Xato qilgan savollaringiz Xato kitobiga tushdi: 1, 3 va 7 kundan keyin qaytadi."),
@@ -249,7 +255,7 @@ function natija({ nom, yol, n, ok, dg, fin, rejim, query }) {
           'div.imt-ball__amal',
           rejim !== 'bugun' && tugma('Yana mashq', { onclick: () => bor(location.pathname + location.search, { qayta: true }), ikonka: 'strelka' }),
           rejim !== 'xatolar' && tugma('Xato kitobi', { href: '/mashq/xatolar', tur: 'oq' }),
-          tugma('Orqaga', { href: yol[0].url, tur: 'oq' }),
+          tugma('Orqaga', { href: rejim === 'duel' ? '/duel' : yol[0].url, tur: 'oq' }),
         ),
       ),
     ),
