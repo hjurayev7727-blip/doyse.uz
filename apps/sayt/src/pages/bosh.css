@@ -503,3 +503,23 @@
     gap: var(--s2);
   }
 }
+.davom__rasm-havola {
+  grid-row: span 2;
+}
+.davom__nom {
+  color: var(--matn);
+}
+.davom__nom::after {
+  /* butun karta bosiladigan bo'lsin — fan sahifasiga (N3) */
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.davom {
+  position: relative;
+}
+.davom__tugma {
+  position: relative;
+  z-index: 1;
+  justify-self: start;
+}

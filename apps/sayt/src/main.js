@@ -40,8 +40,8 @@ yol('/fanlar/:id/:bolim?', P.fan, { ichki: true });
 yol('/dars/:bolim?', P.dars);
 yol('/yana', () => Promise.resolve({ default: () => (bor('/profil', { almashtir: true }), { node: h('div') }) }));
 yol('/oyinlar/:id?', P.oyinlar);
-yol('/oyna/:tur/:id', () => import('./pages/oyna.js'), { ichki: true });
-yol('/jonli/:kod', () => import('./pages/oyna.js').then(m => ({ default: c => m.default({ ...c, p: { tur: 'jonli', id: c.p.kod } }) })), { ichki: true });
+yol('/oyna/:tur/:id', () => import('./pages/oyna.js'), { ichki: true, toliq: true });
+yol('/jonli/:kod', () => import('./pages/oyna.js').then(m => ({ default: c => m.default({ ...c, p: { tur: 'jonli', id: c.p.kod } }) })), { ichki: true, toliq: true });
 yol('/kurslar/:id?', P.kurslar);
 yol('/studiya', P.studiya);
 yol('/profil/:bolim?', P.profil);
@@ -58,6 +58,7 @@ let navbat = 0;
 async function chiz(r) {
   const meniki = ++navbat;
   qobiqYangila(r.path);
+  document.documentElement.classList.toggle('toliq-ekran', !!r.y?.toliq); // N4: test/o'yin — menyusiz
   orqagaTugma(!!r.y?.ichki, () => history.back());
   const yukla = r.y ? r.y.yukla : P.topilmadi;
   asosiy.setAttribute('aria-busy', 'true');

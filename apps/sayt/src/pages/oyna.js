@@ -1,39 +1,63 @@
-// O'yin/mashq oynasi (K7): eski dvigatellar o'zgarmaydi — yangi qobiq ichida /eski/ ostidan ochiladi.
-// tur: oyin | sert | mashq | jonli. Dvigatel ulanmagan bo'lsa (lokal ko'rinish) — tushunarli holat.
+// O'yin/test oynasi (K7, N2, N4): eski dvigatellar o'zgarmaydi — yangi qobiq ichida to'liq ekranda ochiladi.
+// Manba: /ilova.html (eski yig'ilgan ilova, scripts/eski.mjs) ichki rejimda — eski menyu yashirin, sessiya o'sha (dy_web).
+// Yuqorida bitta «Orqaga» tugmasi: oldingi sahifaga qaytadi (N6).
 import '../styles/bolimlar.css';
 import { h } from '../core/dom.js';
-import { S, kirganmi } from '../core/sessiya.js';
-import { sarlavha, kirishKerak, tugma } from '../ui/komponent.js';
+import { kirganmi } from '../core/sessiya.js';
+import { sarlavha, kirishKerak } from '../ui/komponent.js';
+import { ikon } from '../ui/ikon.js';
+import { orqaga } from '../core/router.js';
 
-const ESKI = {
-  oyin: id => `/eski/oyin.html#${id}`,
-  sert: id => `/eski/sert.html#${id}`,
-  mashq: id => `/eski/mashq.html#${id}`,
-  jonli: id => `/eski/live.html#${id}`,
-  studiya: id => `/eski/studiya.html#${id}`,
-  kurs: id => `/eski/kurs.html#${id}`,
-  notes: id => `/eski/notes.html#${id}`,
-  dosye: id => `/eski/dosye.html#${id}`,
+// O'yinlar katalogidagi mashq turlari → eski sahifalar
+const MASHQ = { blits: 'mashq-blits', aqlli: 'mashq-aqlli', diagnostika: 'mashq-diag', kartochka: 'kartochka', imtihon: 'mashq-imtihon', duel: 'duel', kazus: 'kazus', kun: 'kunlik' };
+// Sertifikat bo'limi → eski A+ test dvigateli (#/milliy). bos: tayyor bo'lganda bosiladigan tugma (ilova-ichki.js oq ro'yxati)
+const SERT = {
+  kunlik: { h: 'kunlik' },
+  sinov: { h: 'milliy', bos: 'rasmiy' },
+  aqlli: { h: 'mashq-aqlli' },
+  chempionat: { h: 'musobaqa' },
+  natijalar: { h: 'milliy' },
+  qonun: { h: 'milliy', bos: q => (/^[a-z0-9_-]{1,40}$/.test(q.get('id') || '') ? 'qonun:' + q.get('id') : '') },
 };
-const NOM = { studiya: 'Studiya', kurs: 'Kurs', notes: 'Notes', dosye: 'Dosye', oyin: "O'yin", sert: 'Sertifikat', mashq: 'Mashq', jonli: "Jonli o'yin" };
+const STUDIYA = { viktorina: 'yarat', kartochka: 'yarat', jonli: 'ustoz', dars: 'ustoz', mening: 'creator' };
 
-export default function oyna({ p }) {
+/** Yangi sayt manzili → eski ilova hash'i (null — noma'lum). */
+export function eskiManzil(tur, id, query = new URLSearchParams()) {
+  const i = String(id || '');
+  if (tur === 'oyin') {
+    if (MASHQ[i]) return { h: MASHQ[i] };
+    if (/^[\w]+-[\w-]+$/.test(i)) return { h: 'o/' + i }; // aniq to'plam: jh-2-quiz
+    return { h: 'kashf' }; // o'yin mexanikasi: avval mavzu, keyin mexanika (eski oqim)
+  }
+  if (tur === 'mashq') return { h: 'darslar/m/' + i }; // jh-m01
+  if (tur === 'sert') {
+    const s = SERT[i] || SERT.natijalar;
+    return { h: s.h, bos: typeof s.bos === 'function' ? s.bos(query) : s.bos };
+  }
+  if (tur === 'jonli') return { h: 'live/' + i.replace(/\D/g, '') };
+  if (tur === 'studiya') return { h: STUDIYA[i] || 'yarat' };
+  if (tur === 'kurs') return { h: 'akademiya/' + i };
+  if (tur === 'notes') return { h: 'konspekt' };
+  if (tur === 'dosye') return { h: 'talaba/dosye' };
+  if (tur === 'dars') return { h: 'aplus/dars', bos: /^\d{1,12}$/.test(i) ? 'apd:' + i : i === 'oqish' ? 'mat' : '' }; // A+ topshiriq / material
+  return null;
+}
+
+const NOM = { studiya: 'Studiya', kurs: 'Kurs', notes: 'Notes', dosye: 'Dosye', oyin: "O'yin", sert: 'Sertifikat', mashq: 'Mashq', jonli: "Jonli o'yin", dars: 'Dars' };
+
+export default function oyna({ p, query }) {
   const { tur, id } = p;
   const nom = NOM[tur] || "O'yin";
   if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol: [{ nom: 'Bosh', url: '/' }], nom }), kirishKerak(nom)) };
-  const src = (ESKI[tur] || ESKI.oyin)(encodeURIComponent(id)) + '&t=' + encodeURIComponent(S.token || '');
-  const kadr = h('iframe.oyna', { src, title: nom, allow: 'fullscreen; camera; clipboard-write', loading: 'eager' });
-  const zaxira = h(
-    'div.karta.bosh-holat',
-    { hidden: true },
-    h('strong.h3', "O'yin dvigateli shu ko'rinishda ulanmagan"),
-    h('p.kichik', "Lokal ko'rinishda eski dvigatellar hali ulanmagan. sinov.doyse.uz da to'liq ishlaydi."),
-    tugma('Orqaga', { tur: 'oq', onclick: () => history.back() }),
+  const m = eskiManzil(tur, id, query || new URLSearchParams(location.search));
+  if (!m) return import('./topilmadi.js').then(x => x.default());
+  const q = new URLSearchParams({ site: '1', ichki: '1' });
+  if (m.bos) q.set('bos', m.bos);
+  const kadr = h('iframe.oyna', { src: `/ilova.html?${q}#/${m.h}`, title: nom, allow: 'fullscreen; camera; microphone; clipboard-write; autoplay', loading: 'eager' });
+  const node = h(
+    'div.oyna-ramka',
+    h('div.oyna-tepa', h('button.btn.btn--oq.btn--kichik.oyna-orqa', { type: 'button', onclick: orqaga }, ikon('chap', { o: 18 }), h('span', 'Orqaga')), h('strong.oyna-nom', nom)),
+    kadr,
   );
-  kadr.addEventListener('load', () => {
-    try {
-      if (kadr.contentDocument?.querySelector('#app')) zaxira.hidden = false;
-    } catch {}
-  });
-  return { title: nom, node: h('div.oyna-ramka', kadr, zaxira) };
+  return { title: nom, node };
 }

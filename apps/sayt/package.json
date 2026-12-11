@@ -6,12 +6,13 @@
   "description": "doyse.uz va mini.doyse.uz — yagona yangi frontend (11.12.2026, K1-K27)",
   "scripts": {
     "dev": "vite --host",
-    "build": "vite build && node scripts/hajm.mjs",
+    "build": "vite build && node --import ../api/test/_cfstub.mjs scripts/eski.mjs dist && node scripts/hajm.mjs",
     "preview": "vite preview --host",
     "test": "node --test test/*.test.mjs",
     "soxta-api": "node test/soxta-api.mjs",
     "skrinshot": "node test/skrinshot.mjs",
-    "korish": "vite --host --open /korish.html"
+    "korish": "vite --host --open /korish.html",
+    "eski:dev": "node --import ../api/test/_cfstub.mjs scripts/eski.mjs .eski"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.2.5",

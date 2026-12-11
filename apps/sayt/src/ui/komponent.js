@@ -51,11 +51,11 @@ export function tugma(matn, { tur = 'sariq', href, onclick, ikonka, kichik, keng
 }
 
 /** Xizmat qatori (G8, H14): ikonka/rasm · nom · vaqt · foydalanish · reyting · o'ng strelka. */
-export function qator({ url, nom, izoh, rasm, ikonka, rang, vaqt, soni, reyting, belgi, qulf, onclick }) {
+export function qator({ url, nom, izoh, rasm, ikonka, rang, vaqt, soni, reyting, belgi, qulf, onclick, yangiOyna }) {
   const teg = url ? 'a.qator' : 'button.qator';
   return h(
     teg,
-    { href: url, type: url ? undefined : 'button', onclick, class: qulf ? 'qator--qulf' : '' },
+    { href: url, type: url ? undefined : 'button', onclick, class: qulf ? 'qator--qulf' : '', ...(yangiOyna ? { target: '_blank', rel: 'noopener' } : {}) },
     rasm
       ? h('img.qator__rasm', { src: rasm, alt: '', loading: 'lazy', decoding: 'async', width: 48, height: 48 })
       : h('span.qator__ikon', { style: rang ? { '--r': rang } : null }, ikon(ikonka || 'fanlar', { o: 22 })),
@@ -71,7 +71,7 @@ export function qator({ url, nom, izoh, rasm, ikonka, rang, vaqt, soni, reyting,
           reyting && h('span', ikon('yulduz', { o: 14, sinf: 'ikon--yulduz' }), String(reyting).replace('.', ',')),
         ),
     ),
-    qulf ? ikon('qulf', { o: 18, sinf: 'qator__strelka' }) : ikon('ong', { o: 18, sinf: 'qator__strelka' }),
+    qulf ? ikon('qulf', { o: 18, sinf: 'qator__strelka' }) : ikon(yangiOyna ? 'oyna' : 'ong', { o: 18, sinf: 'qator__strelka' }),
   );
 }
 

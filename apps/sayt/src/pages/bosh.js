@@ -106,12 +106,12 @@ function fanlarimDavomi(st) {
       'div.davom-tor',
       ...L.slice(0, 4).map(f => {
         const oxirgi = songgi.find(x => x.url.startsWith('/fanlar/' + f.id + '/mavzu/'));
+        // N3: karta (rasm va nom) — fan sahifasi; «Davom ettirish» — oxirgi mavzu
         return h(
-          'a.davom',
-          { href: oxirgi?.url || '/fanlar/' + f.id },
-          h('img.davom__rasm', { src: muqova(f.id), alt: '', loading: 'lazy', width: 96, height: 96 }),
-          h('span.davom__matn', h('strong', f.n), h('span.kichik', oxirgi ? 'Davom: ' + oxirgi.nom : (f.m || 0) + ' ta mavzu')),
-          h('span.davom__tugma', oxirgi ? 'Davom ettirish' : 'Boshlash', ikon('ong', { o: 16 })),
+          'div.davom',
+          h('a.davom__rasm-havola', { href: '/fanlar/' + f.id, tabindex: -1, 'aria-hidden': 'true' }, h('img.davom__rasm', { src: muqova(f.id), alt: '', loading: 'lazy', width: 96, height: 96 })),
+          h('span.davom__matn', h('a.davom__nom', { href: '/fanlar/' + f.id }, h('strong', f.n)), h('span.kichik', oxirgi ? 'Oxirgi mavzu: ' + oxirgi.nom : (f.m || 0) + ' ta mavzu')),
+          h('a.davom__tugma', { href: oxirgi?.url || '/fanlar/' + f.id }, oxirgi ? 'Davom ettirish' : 'Mavzular', ikon('ong', { o: 16 })),
         );
       }),
     ),

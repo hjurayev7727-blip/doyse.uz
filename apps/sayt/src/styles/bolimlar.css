@@ -184,28 +184,43 @@
   color: var(--matn-2);
 }
 .oyna-ramka {
-  position: relative;
-  min-height: calc(100dvh - var(--top-h) - 24px);
+  display: grid;
+  grid-template-rows: auto 1fr;
+  height: 100dvh;
+}
+.oyna-tepa {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  padding: var(--s2) var(--s4);
+  padding-top: max(var(--s2), env(safe-area-inset-top));
+  border-bottom: 1px solid var(--chiziq);
+  background: var(--yuza);
+}
+.oyna-nom {
+  font-size: 15px;
 }
 .oyna {
   width: 100%;
-  height: calc(100dvh - var(--top-h) - 24px);
+  height: 100%;
   border: 0;
-  border-radius: var(--r);
-  background: var(--yuza);
+  background: var(--fon);
 }
-.oyna-ramka .bosh-holat {
-  position: absolute;
-  inset: 24px;
-  margin: auto;
-  height: max-content;
+/* N4: to'liq ekran — qobiq (yuqori panel, chap menyu, pastki tablar) yashirinadi */
+.toliq-ekran .yuqori,
+.toliq-ekran .panel,
+.toliq-ekran .tablar {
+  display: none !important;
 }
-@media (max-width: 1023px) {
-  .oyna,
-  .oyna-ramka {
-    height: calc(100dvh - var(--top-h) - var(--tab-h) - 16px);
-    min-height: 0;
-  }
+.toliq-ekran .sahna,
+.toliq-ekran .asosiy {
+  margin: 0 !important;
+  padding: 0 !important;
+  max-width: none !important;
+  grid-column: 1 / -1;
+}
+.toliq-ekran body {
+  padding: 0 !important;
 }
 .matn-blok p {
   max-width: 70ch;
@@ -227,4 +242,43 @@
 }
 .bugun-karta > .belgi {
   justify-self: start;
+}
+/* Mavzu: asosiy tushunchalar (M11 «O'qish») */
+.tushuncha {
+  display: grid;
+  grid-template-columns: minmax(140px, 240px) 1fr;
+  margin: 0;
+  border-radius: var(--r);
+  background: var(--yuza);
+  box-shadow: var(--soya);
+  overflow: hidden;
+}
+.tushuncha dt,
+.tushuncha dd {
+  margin: 0;
+  padding: var(--s3) var(--s4);
+  border-top: 1px solid var(--chiziq);
+}
+.tushuncha dt {
+  font-weight: 600;
+}
+.tushuncha dd {
+  color: var(--matn-2);
+  line-height: 1.55;
+}
+.tushuncha > :nth-child(1),
+.tushuncha > :nth-child(2) {
+  border-top: 0;
+}
+@media (max-width: 719px) {
+  .tushuncha {
+    grid-template-columns: 1fr;
+  }
+  .tushuncha dd {
+    border-top: 0;
+    padding-top: 0;
+  }
+  .tushuncha dt:not(:first-child) {
+    border-top: 1px solid var(--chiziq);
+  }
 }
