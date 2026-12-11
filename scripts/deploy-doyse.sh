@@ -7,8 +7,9 @@
 set -e
 cd "$(dirname "$0")/.."
 ROOT="$PWD"; API="$ROOT/apps/api"; WEB="$ROOT/apps/web"; SITE="$ROOT/apps/sayt/dist"; M="${1:-}"   # 11.12.2026 (X3/X4): doyse.uz = yangi sayt (apps/sayt/dist); eski apps/web/site chiqarilmaydi
+# 11.12: build oldidan dist hali yo'q bo'lishi mumkin — '[ -d ] &&' set -e bilan skriptni jim to'xtatardi
 # 28.11 xavfsizlik (DOY-0030): apps/web/site butunlay Pages ga yuklanadi — sir/xom fayl tushib qolsa, deploy to'xtaydi
-BAD=$([ -d "$SITE" ] && find "$SITE" -type f \( -name '.env*' -o -name '.dev.vars' -o -name '*.md' -o -name '*.bak' -o -name '*.sql' -o -name '*.map' -o -name '*.pem' -o -name '*.key' \) | head -5)
+BAD=$([ ! -d "$SITE" ] || find "$SITE" -type f \( -name '.env*' -o -name '.dev.vars' -o -name '*.md' -o -name '*.bak' -o -name '*.sql' -o -name '*.map' -o -name '*.pem' -o -name '*.key' \) | head -5)
 [ -z "$BAD" ] || { echo "❌ apps/web/site da ommaga chiqmasligi kerak bo'lgan fayl: $BAD"; exit 1; }
 case "$M" in sinov|prod) ;; *) echo "foydalanish: sh scripts/deploy-doyse.sh sinov|prod"; exit 2 ;; esac
 export PATH="$HOME/.local/node/bin:$ROOT/node_modules/.bin:$PATH"
