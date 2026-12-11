@@ -44,16 +44,12 @@ function temaQo() {
 
 export const initData = () => WA?.initData || '';
 
-/** Telegram'ning tepadagi «Orqaga» tugmasi: ichki sahifalarda ko'rinadi. */
-export function orqagaTugma(korinsin, bosilganda) {
-  const B = WA?.BackButton;
-  if (!B) return;
-  B.offClick?.(orqagaTugma._f || (() => {}));
-  if (korinsin) {
-    orqagaTugma._f = bosilganda;
-    B.onClick(bosilganda);
-    B.show();
-  } else B.hide();
+/** X9 (11.12.2026): Telegram ichida ham faqat saytning o'z tugmalari — Telegram «Orqaga» (BackButton) va MainButton ishlatilmaydi. */
+export function orqagaTugma() {
+  try {
+    WA?.BackButton?.hide();
+    WA?.MainButton?.hide();
+  } catch {}
 }
 
 export function tebranish(tur = 'light') {

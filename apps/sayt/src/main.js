@@ -50,7 +50,9 @@ yol('/duel/:id?', () => import('./pages/duel.js'), { ichki: true });
 yol('/musobaqa', () => import('./pages/musobaqa.js'), { ichki: true });
 yol('/kartochka', () => import('./pages/kartochka.js'), { ichki: true });
 yol('/kazus/:id?/:bolim?', () => import('./pages/kazus.js'), { ichki: true });
-yol('/oyna/:tur/:id', () => import('./pages/oyna.js'), { ichki: true, toliq: true });
+// eski /oyna/* (eski dvigatel oynasi) va /talaba?room= (eski seminar telefoni) — yangi sahifalarga
+yol('/oyna/:tur/:id', () => Promise.resolve({ default: () => (bor('/', { almashtir: true }), { node: h('div') }) }));
+yol('/talaba', () => Promise.resolve({ default: c => (bor(c.query?.get('room') ? '/seminar/' + c.query.get('room') : '/kod', { almashtir: true }), { node: h('div') }) }));
 yol('/seminar/:kod', () => import('./pages/seminar.js'), { ichki: true, toliq: true });
 yol('/r/:kod', () => Promise.resolve({ default: c => (bor('/seminar/' + c.p.kod, { almashtir: true }), { node: h('div') }) }));
 yol('/jonli/:kod', () => import('./pages/jonli.js'), { ichki: true });
@@ -78,6 +80,8 @@ for (const y of ['/ustoz', '/ustoz/guruh/:id/:bolim?', '/sinf/:kod']) yol(y, () 
 for (const s of ['vazifalar', 'bildirishnomalar', 'tolovlar', 'sozlamalar', 'tariflar', 'maqolalar'])
   yol('/' + s, () => P.shaxsiy().then(m => ({ default: c => m.default({ ...c, sahifa: s }) })));
 yol('/yordam', P.yordam);
+yol('/diplom', () => import('./pages/diplom.js'), { ichki: true, toliq: true });
+for (const y of ['/maxfiylik', '/shartlar']) yol(y, () => import('./pages/huquqiy.js'));
 
 let asosiy;
 let navbat = 0;

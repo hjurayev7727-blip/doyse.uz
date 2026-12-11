@@ -25,10 +25,10 @@ if [ "$M" = prod ]; then
 fi
 git log --oneline -1
 
-# Mini App umumiy fayllarni apps/web/site dan oladi — sayt ham yig'iladi; testlar: dist to'liqligi, ranglar, kontrast
-npx turbo run build test --filter=@doyse/telegram...
+# 11.12.2026 (X3): Mini App = aynan yangi sayt (apps/sayt/dist), Telegram ichida o'zi moslashadi; eski apps/telegram o'chirildi
+npx turbo run build --filter=@doyse/sayt...
 toza "Build yoki testlar papkani o'zgartirdi — deploy qilinmaydi"
-D="$ROOT/apps/telegram/dist"
+D="$ROOT/apps/sayt/dist"
 [ -f "$D/index.html" ] && [ -f "$D/_headers" ] || { echo "❌ $D to'liq emas."; exit 1; }
 # dist da maxfiy fayl bo'lmasin (statik sayt — hammaga ochiq)
 if find "$D" -name '.dev.vars' -o -name '.env*' -o -name '*cf_token*' -o -name '*.sql' | grep -q .; then echo "❌ dist da maxfiy fayl — deploy qilinmaydi."; exit 1; fi

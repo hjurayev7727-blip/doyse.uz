@@ -144,6 +144,7 @@ const POST = {
       : { ok: 1, tasks: [{ id: 3, title: 'Haftalik test', question_count: 30, due_at: new Date(Date.now() + 3 * 864e5).toISOString(), done: false }], attendance: [{ day: '09.12', ok: true }, { day: '10.12', ok: false }], questions: [], paid_until: new Date(Date.now() + 7 * 864e5).toISOString() },
   'sub.status': () => ({ ok: 1, until: Date.now() + 20 * 864e5, plans: [{ k: 'm', price: 49000, days: 30 }, { k: 'y', price: 390000, perMonth: 32500, days: 365 }], methods: { click: 1, payme: 1, stars: 1, manual: 1 } }),
   'web.ust.me': () => (ROL === 'ustoz' ? { ok: 1, ust: { holat: 'ok', ism: 'Aziz Karimov', ish: 'TDYU' }, vip: 0, lim: { cls: 3, stud: 60 }, cls: USTCLS } : { ok: 1, ust: null }),
+  'dip.get': j => (j.d === 'ABC123' ? { ok: 1, dip: { kind: 'stud', name: 'Rahimova Madina', gr: 'JH-3', mon: '2026-11', monName: { uz: 'noyabr', ru: 'ноябрь', en: 'November' }, score: 412, team: 'Adolat', ts: Date.now() } } : { err: 'nf' }),
   room: j => (j.room === 'AB123' ? { ok: 1, gr: 'JH-3', teams: ['Qalqon', 'Adolat', 'Lex'], ren: {}, lobby: 0 } : { err: 'room' }),
   join: j => (!j.name ? { err: 'name' } : { ok: 1, name: j.name, team: j.team || 'Qalqon' }),
   ans: () => ({ ok: 1 }),

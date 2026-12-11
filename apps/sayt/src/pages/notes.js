@@ -18,7 +18,8 @@ export default async function notes({ p }) {
   }
   if (!G.length) return { title: 'Konspekt', node: h('div.sahifa', sarlavha({ yol, nom: 'Konspekt topilmadi' }), bosh({ ikonka: 'maqola', nom: 'Mavzu topilmadi', matn: 'Havola eskirgan bo‘lishi mumkin.', amal: tugma('Fanlar', { href: '/fanlar' }) })) };
   const quiz = G.find(g => g.type === 'quiz');
-  const q = quiz ? await apiGet('oyin', { id: quiz.id }, { ttl: 3600_000 }).catch(() => ({})) : {};
+  const [q, slIdx] = await Promise.all([quiz ? apiGet('oyin', { id: quiz.id }, { ttl: 3600_000 }).catch(() => ({})) : {}, fetch('/slides/index.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}))]);
+  const slN = Number(slIdx[set]) || 0;
   const it = q.items || [];
   const qoida = it.filter(y => y.e && y.e.length > 40 && !/^(Bu|U|Ular|Ushbu|Shu)\s/.test(y.e)).sort((a, b) => (b.s ? 1 : 0) - (a.s ? 1 : 0)).slice(0, 10);
   const savol = it.filter(y => y.o && y.o.length >= 2 && y.o.length <= 4 && y.q.length <= 220).slice(0, 3);
@@ -29,6 +30,7 @@ export default async function notes({ p }) {
     node: h(
       'div.sahifa',
       sarlavha({ yol, nom, izoh: 'Qisqa konspekt: asosiy qoidalar, manba va 3 ta tekshiruv savoli.' }),
+      slN > 0 && slaydlar(set, slN),
       h(
         'section.karta.imt-tahlil-blok',
         h('h2.h3', 'Asosiy qoidalar'),
@@ -50,4 +52,15 @@ export default async function notes({ p }) {
       h('div.imt-ball__amal', tugma('Mavzuni o‘qish', { href: `/fanlar/${fan}/mavzu/${t}` }), tugma('Mashq qilish', { tur: 'oq', href: '/mashq/mavzu?set=' + set }), tugma("O'ynash", { tur: 'oq', href: '/oyin/quiz?set=' + set })),
     ),
   };
+}
+
+// Ma'ruza slaydlari (eski #/konspekt dagi /slides/<set>/NN.webp): gorizontal suriladigan lenta, Oldingi/Keyingi va strelka tugmalari
+function slaydlar(set, n) {
+  const lenta = h(
+    'div.nt-lenta',
+    { tabindex: 0, 'aria-label': 'Slaydlar', onkeydown: e => (e.key === 'ArrowRight' ? sur(1) : e.key === 'ArrowLeft' ? sur(-1) : null) },
+    Array.from({ length: n }, (_, i) => h('figure', h('img', { src: `/slides/${set}/${String(i + 1).padStart(2, '0')}.webp`, alt: 'Slayd ' + (i + 1), loading: i < 2 ? 'eager' : 'lazy', decoding: 'async' }), h('figcaption.kichik', i + 1 + ' / ' + n))),
+  );
+  const sur = d => lenta.scrollBy({ left: d * lenta.clientWidth, behavior: 'smooth' });
+  return h('section.karta.imt-tahlil-blok', h('div.nt-lenta__bosh', h('h2.h3', 'Ma’ruza slaydlari · ' + n + ' ta'), h('span.qator-amal', tugma('Oldingi', { tur: 'oq', kichik: true, onclick: () => sur(-1) }), tugma('Keyingi', { tur: 'oq', kichik: true, onclick: () => sur(1) }))), lenta);
 }

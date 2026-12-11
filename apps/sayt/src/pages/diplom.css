@@ -1,0 +1,135 @@
+/* Diplom (diplom.js): ekranda markazda varaq, chop etishda A4 albom */
+.dip-sahifa {
+  min-height: 100dvh;
+  padding: var(--s4);
+  display: grid;
+  gap: var(--s4);
+  align-content: start;
+  justify-items: center;
+}
+.dip-panel {
+  display: flex;
+  gap: var(--s3);
+  align-items: center;
+  width: min(1000px, 100%);
+}
+.dip-bosh {
+  flex: 1;
+}
+.dip {
+  width: min(1000px, 100%);
+  aspect-ratio: 297 / 210;
+  background: #fff;
+  color: #14110f;
+  border-radius: var(--r);
+  border: 1px solid #e7e5e4;
+  padding: clamp(12px, 3vw, 32px);
+}
+.dip-ichi {
+  height: 100%;
+  border: 3px solid #ffc800;
+  border-radius: calc(var(--r) - 8px);
+  padding: clamp(16px, 4vw, 48px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  gap: var(--s3);
+}
+.dip-brend {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  font-size: clamp(12px, 1.6vw, 16px);
+  color: #57534e;
+}
+.dip-brend strong {
+  color: #14110f;
+}
+.dip-papka {
+  width: 22px;
+  height: 16px;
+  background: #ffc800;
+  border-radius: 3px;
+}
+.dip-sarlavha {
+  font-size: clamp(28px, 6vw, 64px);
+  letter-spacing: 0.12em;
+  margin: 0;
+  line-height: 1;
+}
+.dip-tur {
+  margin: var(--s2) 0 0;
+  color: #b45309;
+  font-weight: 600;
+  font-size: clamp(12px, 1.8vw, 18px);
+}
+.dip-markaz {
+  width: 100%;
+}
+.dip-lead {
+  margin: 0;
+  color: #57534e;
+  font-size: clamp(12px, 1.6vw, 16px);
+}
+.dip-ism {
+  font-size: clamp(22px, 4.4vw, 44px);
+  font-weight: 600;
+  margin: var(--s2) 0;
+}
+.dip hr {
+  width: 60%;
+  border: 0;
+  border-top: 2px solid #ffc800;
+  margin: var(--s2) auto var(--s3);
+}
+.dip-nima,
+.dip-azo {
+  margin: 0 auto;
+  max-width: 60ch;
+  font-size: clamp(11px, 1.6vw, 16px);
+}
+.dip-azo {
+  margin-top: var(--s2);
+  color: #57534e;
+}
+.dip-oyoq {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: clamp(10px, 1.4vw, 14px);
+  color: #57534e;
+}
+.dip-muhr {
+  width: clamp(48px, 8vw, 84px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #ffc800;
+  color: #14110f;
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+}
+.dip-yoq {
+  text-align: center;
+  padding: var(--s8) 0;
+}
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 0;
+  }
+  .dip-panel {
+    display: none;
+  }
+  .dip-sahifa {
+    padding: 0;
+  }
+  .dip {
+    width: 297mm;
+    border: 0;
+    border-radius: 0;
+  }
+}

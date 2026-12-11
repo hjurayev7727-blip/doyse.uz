@@ -70,7 +70,7 @@ export default function kirish({ query }) {
         holat,
         h('div.kirish__yoki', h('span', 'yoki')),
         google,
-        h('p.kichik', 'Kirish orqali siz ', h('a', { href: '/shartlar.html' }, 'foydalanish shartlari'), ' va ', h('a', { href: '/maxfiylik.html' }, 'maxfiylik siyosati'), 'ga rozilik bildirasiz.'),
+        h('p.kichik', 'Kirish orqali siz ', h('a', { href: '/shartlar' }, 'foydalanish shartlari'), ' va ', h('a', { href: '/maxfiylik' }, 'maxfiylik siyosati'), 'ga rozilik bildirasiz.'),
       ),
     ),
   };
