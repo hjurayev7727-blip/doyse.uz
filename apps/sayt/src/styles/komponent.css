@@ -1197,3 +1197,62 @@
     display: none;
   }
 }
+
+/* Kitoblar bloki (12.12): Bosh sahifa va Sertifikat — 3 ta muqova */
+.kitoblar {
+  display: grid;
+  gap: var(--s3);
+}
+.kitoblar__bosh p {
+  margin: 2px 0 0;
+}
+.kitoblar__qator {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s4);
+}
+.kitob {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  padding: var(--s3);
+  border-radius: var(--r-sm);
+  background: var(--yuza);
+  border: 1px solid var(--chiziq);
+  box-shadow: var(--soya);
+  color: inherit;
+  text-decoration: none;
+}
+a.kitob:hover {
+  box-shadow: var(--soya-kotar);
+}
+.kitob__muqova {
+  flex: none;
+  width: 56px;
+  height: 74px;
+  border-radius: calc(var(--r-sm) - var(--s3));
+  background: var(--kok);
+  color: var(--sariq);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.kitob__muqova img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.kitob__matn {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.kitob--kutish .kichik {
+  color: var(--diqqat);
+}
+@media (max-width: 767px) {
+  .kitoblar__qator {
+    grid-template-columns: 1fr;
+    gap: var(--s2);
+  }
+}

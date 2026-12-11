@@ -10,6 +10,7 @@ import { BOLIMLAR } from '../ui/nav.js';
 import { rasmKartalar, sekSarlavha, sohaKartaV, ommabopQator, progress } from '../ui/komponent.js';
 import { logo } from '../ui/qobiq.js';
 import { muqova } from './fanlar.js';
+import { kitoblarBlok } from '../ui/kitoblar.js';
 import './bosh.css';
 
 const R = id => `/rasm/oyin/${id}.webp`;
@@ -78,6 +79,7 @@ export default async function bosh() {
       vidjetlar({ kirgan, kun, sert }),
       h('a.uy-pill', { href: '/qidiruv' }, ikon('qidiruv', { o: 20 }), 'Qidiring'),
       !kirgan && mehmonTaklif(fanSoni),
+      kitoblarBlok({ id: 'uy-kitob', izoh: 'Sertifikatga tayyorlov: 2 ta qonunchilik kitobi va DHA qo‘llanmasi' }),
       sekSarlavha('Ommabop', { barchasi: '/hammasi', id: 'uy-omm' }),
       h('div.omq-tor', { role: 'list', 'aria-labelledby': 'uy-omm' }, ...OMMABOP.map(x => h('div', { role: 'listitem' }, ommabopQator(x)))),
       reytingBanner(st),
