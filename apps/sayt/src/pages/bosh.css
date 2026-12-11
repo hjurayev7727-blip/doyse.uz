@@ -1,0 +1,362 @@
+/* Bosh sahifa (v21-A). Kompyuter va telefon bir xil tartib; farq — hero o'lchami va vidjetlar. */
+
+.uy {
+  display: block;
+}
+
+/* ---------- hero: rasm fonida ---------- */
+.uy-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 32px 32px 24px;
+  border-radius: 22px;
+  background: var(--kok) url(/rasm/kampus/bosh.webp) center 40% / cover no-repeat;
+  color: #fff;
+}
+.uy-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(10, 8, 4, 0.5);
+}
+.uy-hero__ust {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr) auto;
+  gap: 32px;
+  align-items: center;
+}
+.uy-hero__salom small {
+  display: block;
+  font-size: 19px;
+  line-height: 1.3;
+  opacity: 0.88;
+}
+.uy-hero__salom h1 {
+  margin-top: 4px;
+  color: #fff;
+  font: 800 clamp(30px, 3.2vw, 44px) / 1.1 var(--f-sarlavha);
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+.uy-qid {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 60px;
+  padding: 0 20px;
+  border-radius: 14px;
+  background: #fff;
+  border: 2px solid var(--sariq);
+  color: var(--havola);
+}
+.uy-qid input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  background: transparent;
+  color: #0f172a;
+  font-size: 18px;
+}
+.uy-qid input::placeholder {
+  color: #94a3b8;
+}
+.uy-qid input:focus-visible {
+  outline: none;
+}
+.uy-hero__vid {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  color: #fff;
+  min-width: 200px;
+}
+.uy-hero__vid:hover {
+  text-decoration: none;
+}
+.uy-hero__vid span {
+  padding: 4px 12px;
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
+  border-radius: var(--r-pill);
+  font-size: 14px;
+}
+.uy-hero__vid strong {
+  font: 800 34px/1.1 var(--f-sarlavha);
+}
+.uy-hero__kartalar {
+  margin-top: 32px;
+}
+.uy-hero__kichik {
+  display: none;
+}
+
+/* ---------- telefon: pill qidiruv va vidjetlar ---------- */
+.uy-pill,
+.uy-vid {
+  display: none;
+}
+
+/* ---------- mehmon taklifi ---------- */
+.uy-taklif {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s4);
+  margin-top: var(--s5);
+  padding: var(--s4) var(--s5);
+  border-radius: 18px;
+  background: var(--yuza);
+  box-shadow: var(--soya);
+}
+.uy-taklif > div {
+  display: grid;
+  gap: 2px;
+}
+.uy-taklif strong {
+  font: 700 18px/1.3 var(--f-sarlavha);
+}
+.uy-taklif span {
+  color: var(--matn-2);
+}
+
+/* ---------- reyting banneri ---------- */
+.uy-rk {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  margin-top: var(--s6);
+  min-height: 220px;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--soya);
+  color: var(--matn);
+}
+.uy-rk:hover {
+  text-decoration: none;
+}
+.uy-rk__chap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: var(--yuza);
+  font: 800 32px/1 var(--f-sarlavha);
+  letter-spacing: -0.02em;
+}
+.uy-rk__ong {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s5);
+  padding: var(--s5) 48px;
+  background: var(--kok);
+  color: #fff;
+}
+.uy-rk__matn {
+  display: grid;
+  gap: 8px;
+}
+.uy-rk__matn small {
+  color: var(--sariq);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.uy-rk__matn strong {
+  font: 800 clamp(24px, 2.4vw, 34px) / 1.15 var(--f-sarlavha);
+}
+.uy-rk__matn span {
+  font-size: 18px;
+  opacity: 0.82;
+}
+.uy-rk__son {
+  white-space: nowrap;
+  font: 800 clamp(48px, 5.6vw, 84px) / 1 var(--f-sarlavha);
+  letter-spacing: -0.04em;
+}
+.uy-rk__son em {
+  margin-left: 8px;
+  font-style: normal;
+  font-size: 0.45em;
+  letter-spacing: 0;
+}
+
+/* ---------- planshet ---------- */
+@media (max-width: 1279px) {
+  .uy-hero__ust {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .uy-qid {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+  .uy-rk {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+  .uy-rk__ong {
+    padding: var(--s5) var(--s6);
+  }
+}
+
+/* ---------- telefon (v21 telefon anatomiyasi) ---------- */
+@media (max-width: 1023px) {
+  .uy-hero {
+    margin: 0 -16px;
+    padding: calc(var(--top-h) + env(safe-area-inset-top) + 16px) 16px 76px;
+    border-radius: 0 0 28px 28px;
+    background-image: url(/rasm/kampus/bosh-tik.webp);
+    background-position: center 30%;
+  }
+  .uy-hero::before {
+    background: rgba(10, 8, 4, 0.32);
+  }
+  .uy-hero__ust {
+    display: block;
+  }
+  .uy-hero__salom small {
+    font-size: 14px;
+  }
+  .uy-hero__salom h1 {
+    font-size: 26px;
+    font-weight: 700;
+  }
+  .uy-hero .uy-qid,
+  .uy-hero__vid,
+  .uy-hero__kartalar {
+    display: none;
+  }
+  .uy-hero__kichik {
+    display: block;
+    margin-top: 16px;
+  }
+  .uy-vid {
+    display: block;
+    position: relative;
+    z-index: 2;
+    margin-top: -56px;
+  }
+  .uy-vid__bosh {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .uy-vid__bosh h2 {
+    padding: 8px 16px;
+    border-radius: var(--r-pill);
+    background: rgba(255, 255, 255, 0.86);
+    -webkit-backdrop-filter: var(--blur);
+    backdrop-filter: var(--blur);
+    font: 600 17px/1.2 var(--f-sarlavha);
+    color: #0f172a;
+  }
+  .uy-vid__bosh .ibtn {
+    width: 38px;
+    height: 38px;
+    background: rgba(255, 255, 255, 0.86);
+    color: #0f172a;
+  }
+  .uy-vid__qator {
+    display: flex;
+    gap: 12px;
+    margin: 12px -16px 0;
+    padding: 0 16px 4px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .uy-vid__k {
+    flex: none;
+    width: 176px;
+    display: grid;
+    gap: 12px;
+    align-content: start;
+    padding: 12px 16px;
+    border-radius: 16px;
+    background: var(--yuza);
+    box-shadow: var(--soya);
+    color: var(--matn);
+    scroll-snap-align: start;
+  }
+  .uy-vid__k:hover {
+    text-decoration: none;
+  }
+  .uy-vid__nom {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14.5px;
+    font-weight: 600;
+  }
+  .uy-vid__nom em {
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    background: var(--sariq-och);
+    color: #a87800;
+  }
+  .uy-vid__matn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: var(--matn-2);
+  }
+  .uy-pill {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    height: 50px;
+    margin-top: var(--s4);
+    border-radius: var(--r-pill);
+    background: var(--yuza);
+    box-shadow: var(--soya);
+    color: var(--matn);
+    font-size: 16px;
+  }
+  .uy-pill:hover {
+    text-decoration: none;
+  }
+  .uy-hero + .uy-pill {
+    margin-top: -24px;
+    position: relative;
+    z-index: 2;
+  }
+  .uy .sek {
+    margin: var(--s5) 0 var(--s2);
+  }
+  .uy .sek__nom {
+    font-size: 19px;
+    color: var(--matn);
+  }
+  .uy-taklif {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .uy-rk {
+    grid-template-columns: 1fr;
+    min-height: 0;
+    margin-top: var(--s5);
+  }
+  .uy-rk__chap {
+    display: none;
+  }
+  .uy-rk__ong {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: var(--s5);
+    gap: var(--s3);
+  }
+  .uy-rk__matn small {
+    font-size: 13px;
+  }
+  .uy-rk__matn span {
+    font-size: 14px;
+  }
+  .uy-rk__son {
+    font-size: 48px;
+  }
+}

@@ -1,0 +1,302 @@
+/* Mikro-harakatlar va asoslar (11.12.2026, Sultan yuborgan reel darslari). Dizayn v21-A — o'zgarmaydi, faqat harakat va tartib.
+   Reel "5 design rules": konsentrik radius, 4 pt oraliq (tokens), uch qatlam chuqurlik, yuza balandligi, 60:30:10 rang.
+   Reel "typography": balans sarlavha, o'qiladigan satr uzunligi, jadval raqamlar, sarlavha harf oralig'i. */
+:root {
+  --prujina: cubic-bezier(0.34, 1.4, 0.64, 1); /* springs */
+  --sekin: 260ms;
+  /* konsentrik radius: ichki radius = tashqi radius − ichki chekka (min 8px) */
+  --r-ichki: max(8px, calc(var(--r) - var(--s4)));
+}
+
+/* --- uch qatlam chuqurlik / yuza balandligi: fon → karta (oq, soya) → kotarilgan (popover, soya-kotar).
+   Karta ichidagi karta — ko'tarilmaydi, "botiq" (yuza-2, soyasiz), radiusi konsentrik. */
+.karta .karta {
+  background: var(--yuza-2);
+  box-shadow: none;
+  border-radius: var(--r-ichki);
+}
+.karta .karta .karta {
+  background: var(--yuza);
+}
+.karta .kiritma,
+.karta .imt-v {
+  border-radius: max(8px, calc(var(--r-ichki) - 4px));
+}
+
+/* --- tipografika --- */
+p,
+li {
+  text-wrap: pretty;
+}
+.h1,
+h1 {
+  letter-spacing: -0.02em;
+}
+.kd-maqola p,
+.kd-vaziyat p,
+.nt-qoida p,
+.sarlavha p {
+  max-width: 68ch;
+}
+.jl-kp strong,
+.imt-ball__halqa strong,
+.taymer,
+[data-sanoq] {
+  font-variant-numeric: tabular-nums;
+}
+
+/* --- sahifa kirishi: skeletdan kontentga — bloklar navbat bilan (stagger) --- */
+.asosiy.kirdi > * > * {
+  animation: kirish var(--sekin) var(--ease) both;
+}
+.asosiy.kirdi > * > :nth-child(2) { animation-delay: 30ms; }
+.asosiy.kirdi > * > :nth-child(3) { animation-delay: 60ms; }
+.asosiy.kirdi > * > :nth-child(4) { animation-delay: 90ms; }
+.asosiy.kirdi > * > :nth-child(n + 5) { animation-delay: 120ms; }
+
+/* --- prujina: bosilganda kichrayadi, qo'yib yuborilganda joyiga sakraydi; kartalar o'z joyidan o'sadi --- */
+.btn,
+.imt-v,
+.qator,
+a.karta,
+.tab {
+  transition:
+    transform var(--sekin) var(--prujina),
+    background var(--tez),
+    color var(--tez),
+    box-shadow var(--tez);
+}
+.btn:active:not(:disabled),
+.imt-v:active:not(:disabled),
+.tab:active {
+  transform: scale(0.96);
+  transition-duration: 80ms;
+}
+a.karta:hover {
+  transform: translateY(-2px);
+}
+a.karta:active,
+.qator:active {
+  transform: scale(0.985);
+  transition-duration: 80ms;
+}
+
+/* --- sirpanuvchi tab belgisi --- */
+.sirpanli {
+  isolation: isolate;
+}
+.sirpanli:not(.tablar) {
+  position: relative;
+}
+.sirpan {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: -1;
+  border-radius: var(--r-pill);
+  background: var(--yuza);
+  box-shadow: var(--soya);
+  transition:
+    transform 340ms var(--prujina),
+    width 340ms var(--prujina),
+    height 340ms var(--prujina);
+  pointer-events: none;
+}
+.tablar > .sirpan {
+  background: var(--sariq-och);
+  box-shadow: none;
+}
+.sirpanli .faol,
+.sirpanli [aria-current='page'],
+.sirpanli [aria-selected='true'] {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* --- bo'sh holat: ikonka yumshoq paydo bo'ladi --- */
+.bosh-holat {
+  animation: kirish var(--sekin) var(--ease) both;
+}
+.bosh-holat > :first-child {
+  animation: bosh-ikon 520ms var(--prujina) both 80ms;
+}
+@keyframes bosh-ikon {
+  from {
+    opacity: 0;
+    transform: scale(0.6) rotate(-8deg);
+  }
+}
+
+/* --- to'g'ri javobda uchqun --- */
+.uchqun {
+  position: fixed;
+  z-index: 200;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+.uchqun i {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  margin: -3.5px;
+  border-radius: 2px;
+  animation: uchqun 640ms cubic-bezier(0.2, 0.7, 0.3, 1) forwards;
+}
+@keyframes uchqun {
+  to {
+    transform: translate(var(--x), var(--y)) rotate(160deg) scale(0.3);
+    opacity: 0;
+  }
+}
+
+/* --- bosib turib tasdiqlash: tugma ichida to'lib boruvchi chiziq --- */
+.ushla {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.ushla::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: color-mix(in srgb, var(--xato) 22%, transparent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 160ms var(--ease);
+}
+.ushla--bos::after {
+  transform: scaleX(1);
+  transition: transform 900ms linear;
+}
+.ushla[data-eslat]::before {
+  content: attr(data-eslat);
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 0;
+  font-size: 12px;
+  white-space: nowrap;
+  color: var(--matn-2);
+}
+
+/* --- jonli kiritish tekshiruvi: kod maydoni holati --- */
+.kiritma[data-holat='ok'] {
+  border-color: var(--ok);
+  box-shadow: 0 0 0 3px var(--ok-och);
+}
+.kiritma[data-holat='xato'] {
+  border-color: var(--xato);
+}
+.kiritma-izoh {
+  min-height: 18px;
+  font-size: 13px;
+  color: var(--matn-3);
+  transition: color var(--tez);
+}
+.kiritma-izoh[data-holat='ok'] {
+  color: var(--ok);
+}
+
+/* --- bog'langan progress (qadamlar orasida chiziq to'ladi) --- */
+.qadamlar {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  counter-reset: q;
+}
+.qadamlar > * {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--matn-3);
+}
+.qadamlar > *::before {
+  counter-increment: q;
+  content: counter(q);
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--yuza-2);
+  font-weight: 600;
+  transition:
+    background var(--sekin) var(--ease),
+    transform var(--sekin) var(--prujina);
+}
+.qadamlar > :last-child {
+  flex: none;
+}
+.qadamlar > *:not(:last-child)::after {
+  content: '';
+  flex: 1;
+  height: 3px;
+  margin-right: 8px;
+  border-radius: 3px;
+  background: linear-gradient(var(--sariq), var(--sariq)) left / var(--q, 0%) 100% no-repeat var(--chiziq);
+  transition: background-size 420ms var(--ease);
+}
+.qadamlar > .bitdi::after {
+  --q: 100%;
+}
+.qadamlar > .bitdi::before {
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+}
+.qadamlar > .joriy::before {
+  background: var(--matn);
+  color: var(--yuza);
+  transform: scale(1.08);
+}
+.qadamlar > .joriy {
+  color: var(--matn);
+  font-weight: 600;
+}
+
+/* --- tema almashishi: doira bo'lib yoyiladi --- */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+.tema-otish::view-transition-new(root) {
+  animation: tema-doira 520ms var(--ease);
+}
+@keyframes tema-doira {
+  from {
+    clip-path: circle(0 at 100% 0);
+  }
+  to {
+    clip-path: circle(150% at 100% 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .asosiy.kirdi > * > *,
+  .bosh-holat,
+  .bosh-holat > :first-child,
+  .uchqun i {
+    animation: none !important;
+  }
+  .sirpan,
+  .btn,
+  .imt-v,
+  .qator,
+  a.karta,
+  .tab {
+    transition: none !important;
+  }
+  .ushla--bos::after {
+    transition: none;
+  }
+}
+.kd-qadam {
+  margin-top: 4px;
+}
+.kd-qadam a:hover {
+  text-decoration: none;
+}

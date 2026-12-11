@@ -1,0 +1,128 @@
+/* Doyse dizayn tokenlari (v21-A, 11.12.2026): my.gov.uz anatomiyasi, Doyse ranglari — to'q (qora-jigarrang) panel + sariq urg'u,
+   oq kartalar, kulrang-oq fon, gradient yo'q (faqat rasm ustidagi matn soyasi). Montserrat + Inter.
+   Shriftlar main.js da @fontsource-variable orqali (faqat kerakli unicode qismi yuklanadi).
+   Hamma rang shu yerda; komponentlar faqat o'zgaruvchilarni ishlatadi — tungi rejim (K24) shu fayldan boshqariladi. */
+
+:root {
+  color-scheme: light;
+  /* brend */
+  --sariq: #ffc800;
+  --sariq-bos: #e6b400;
+  --sariq-och: #fff5d6;
+  --kok: #1a1712; /* to'q: chap panel, banner (v21-A) */
+  --kok-2: #2a251c;
+  --kok-3: #3a3326;
+  --havola: #1f4ea8;
+
+  /* yuzalar */
+  --fon: #f4f5f8;
+  --yuza: #ffffff;
+  --yuza-2: #f1f3f6;
+  --chiziq: #e2e5ea;
+  --matn: #0f172a;
+  --matn-2: #475569;
+  --matn-3: #64748b;
+  --ustida-sariq: #16140f; /* sariq tugmadagi matn */
+  --ustida-kok: #ffffff;
+
+  /* ma'no */
+  --ok: #17803d;
+  --ok-och: #e6f4ea;
+  --xato: #c62828;
+  --xato-och: #fdeaea;
+  --diqqat: #8a5a00;
+  --diqqat-och: #fff4d1;
+
+  /* shisha (H1, J2): faqat panel va menyularda */
+  --shisha: rgba(255, 255, 255, 0.72);
+  --shisha-kok: rgba(26, 23, 18, 0.9);
+  --shisha-chiziq: rgba(255, 255, 255, 0.55);
+  --blur: saturate(160%) blur(16px);
+
+  /* shakl */
+  --r: 20px; /* v21: katta bloklar */
+  --r-sm: 16px;
+  --r-xs: 12px;
+  --r-pill: 999px;
+  /* yumshoq, yoyilgan soya (qora dog' emas) */
+  --soya: 0 1px 2px rgba(16, 24, 40, 0.03), 0 4px 16px rgba(16, 24, 40, 0.05);
+  --soya-kotar: 0 2px 4px rgba(16, 24, 40, 0.04), 0 12px 32px rgba(16, 24, 40, 0.08);
+
+  /* shrift */
+  --f-sarlavha: 'Montserrat Variable', 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --f-matn: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* oraliq: 8 lik shkala */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --s8: 64px;
+
+  /* o'lcham */
+  --tab-h: 64px;
+  --top-h: 60px;
+  --rail-w: 94px;
+  --rail-w-ochiq: 248px;
+  --max: 1200px;
+  --tez: 160ms; /* J20: yengil harakat */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* K24: tungi rejim — qurilma yoki Telegram temasi bo'yicha avtomatik.
+   data-tema="tun" — Telegram tun temasi (tg.js qo'yadi); data-tema="kun" — majburan yorug'. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema='kun']) {
+    color-scheme: dark;
+    --fon: #12100c;
+    --yuza: #1d1a14;
+    --yuza-2: #26221a;
+    --chiziq: #353025;
+    --matn: #eef1f7;
+    --matn-2: #a9b2c4;
+    --matn-3: #8790a3;
+    --havola: #8fb3ff;
+    --sariq-och: #3a2f0d;
+    --ok: #4cc27a;
+    --ok-och: #11301f;
+    --xato: #ff7b7b;
+    --xato-och: #3a1517;
+    --diqqat: #ffcf5c;
+    --diqqat-och: #3a2f0d;
+    --shisha: rgba(29, 26, 20, 0.78);
+    --shisha-chiziq: rgba(255, 255, 255, 0.08);
+    --soya: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
+    --soya-kotar: 0 2px 4px rgba(0, 0, 0, 0.35), 0 16px 40px rgba(0, 0, 0, 0.35);
+  }
+}
+:root[data-tema='tun'] {
+  color-scheme: dark;
+  --fon: #12100c;
+  --yuza: #1d1a14;
+  --yuza-2: #26221a;
+  --chiziq: #353025;
+  --matn: #eef1f7;
+  --matn-2: #a9b2c4;
+  --matn-3: #8790a3;
+  --havola: #8fb3ff;
+  --sariq-och: #3a2f0d;
+  --ok: #4cc27a;
+  --ok-och: #11301f;
+  --xato: #ff7b7b;
+  --xato-och: #3a1517;
+  --diqqat: #ffcf5c;
+  --diqqat-och: #3a2f0d;
+  --shisha: rgba(29, 26, 20, 0.78);
+  --shisha-chiziq: rgba(255, 255, 255, 0.08);
+  --soya: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
+  --soya-kotar: 0 2px 4px rgba(0, 0, 0, 0.35), 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --tez: 0ms;
+  }
+}

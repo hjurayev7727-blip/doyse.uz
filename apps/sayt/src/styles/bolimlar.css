@@ -1,0 +1,425 @@
+/* O'yinlar, Kurslar, Studiya, Profil, Tariflar, O'yin oynasi — umumiy bo'lim uslublari */
+.oyin-karta {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border-radius: var(--r);
+  background: var(--yuza);
+  box-shadow: var(--soya);
+  color: var(--matn);
+  transition: transform var(--tez), box-shadow var(--tez);
+}
+.oyin-karta:hover {
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: var(--soya-kotar);
+}
+.oyin-karta img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: calc(var(--r) - 12px); /* ichki burchak = tashqi − padding */
+  background: var(--yuza-2);
+}
+.oyin-karta__nom {
+  font: 700 16px/1.3 var(--f-sarlavha);
+  padding: 4px 4px 0;
+}
+.oyin-karta .kichik {
+  padding: 0 4px 4px;
+}
+.oyin-karta__rasm {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 3 / 2;
+  border-radius: calc(var(--r) - 12px);
+  background: var(--yuza-2);
+  overflow: hidden;
+  color: var(--matn-2);
+}
+.oyin-karta__rasm img {
+  aspect-ratio: auto;
+  height: 100%;
+}
+.oyin-karta__matn {
+  display: grid;
+  gap: 4px;
+  padding: 4px;
+  align-content: start;
+}
+.oyin-karta__matn strong {
+  font: 700 16px/1.3 var(--f-sarlavha);
+}
+.oyin-karta__matn .belgi {
+  justify-self: start;
+}
+.oyin-tor,
+.kurs-tor,
+.studiya-turlar {
+  display: grid;
+  gap: var(--s4);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+}
+.kurs-tor {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}
+.kurs-karta {
+  position: relative;
+  display: block;
+  border-radius: var(--r);
+  overflow: hidden;
+  color: #fff;
+  box-shadow: var(--soya);
+}
+.kurs-karta:hover {
+  text-decoration: none;
+  box-shadow: var(--soya-kotar);
+}
+.kurs-karta__muqova {
+  position: relative;
+  display: grid;
+  align-content: end;
+  gap: 4px;
+  min-height: 200px;
+  padding: var(--s5);
+  background: var(--kok);
+}
+.kurs-karta__muqova img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+.kurs-karta__muqova > span {
+  position: relative;
+  z-index: 1;
+}
+.kurs-karta__muqova .kichik {
+  color: rgba(255, 255, 255, 0.8);
+}
+.kurs-karta__nom {
+  font: 700 20px/1.25 var(--f-sarlavha);
+}
+.kurs-karta > .belgi {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--sariq);
+  color: var(--kok);
+}
+.studiya-tur {
+  display: grid;
+  gap: 8px;
+  color: var(--matn);
+  transition: transform var(--tez), box-shadow var(--tez);
+}
+.studiya-tur:hover {
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: var(--soya-kotar);
+}
+.studiya-tur[aria-current] {
+  outline: 2px solid var(--sariq);
+}
+.studiya-tur__ikon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: var(--r-sm);
+  background: var(--sariq-och, #fff4cc);
+  color: var(--kok);
+}
+.talaba-karta {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--s4);
+  align-items: center;
+}
+.talaba-karta__son {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--s3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.talaba-karta__son li {
+  display: grid;
+  justify-items: start;
+  gap: 2px;
+  padding: var(--s3);
+  border-radius: var(--r-sm);
+  background: var(--yuza-2);
+}
+.reyting {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.reyting__orin {
+  width: 28px;
+  font-weight: 600;
+  color: var(--matn-2);
+}
+.tariflar {
+  display: grid;
+  gap: var(--s4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+.tarif {
+  display: grid;
+  gap: var(--s2);
+  align-content: start;
+}
+.tarif[data-asosiy] {
+  outline: 2px solid var(--sariq);
+}
+.tarif ul {
+  margin: var(--s2) 0 var(--s4);
+  padding-left: 16px;
+  color: var(--matn-2);
+}
+.oyna-ramka {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  height: 100dvh;
+}
+.oyna-tepa {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  padding: var(--s2) var(--s4);
+  padding-top: max(var(--s2), env(safe-area-inset-top));
+  border-bottom: 1px solid var(--chiziq);
+  background: var(--yuza);
+}
+.oyna-nom {
+  font-size: 15px;
+}
+.oyna {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: var(--fon);
+}
+.matn-blok p {
+  max-width: 70ch;
+  line-height: 1.65;
+}
+.ai-javob {
+  margin-top: var(--s4);
+}
+.kurs-karta__muqova::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  /* D3: gradient faqat rasm ustidagi matn ostida */
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.66) 0%, rgba(0, 0, 0, 0.35) 40%, rgba(0, 0, 0, 0) 70%);
+}
+.kurs-karta > .belgi {
+  z-index: 2;
+}
+.bugun-karta > .belgi {
+  justify-self: start;
+}
+/* Mavzu: asosiy tushunchalar (M11 «O'qish») */
+.tushuncha {
+  display: grid;
+  grid-template-columns: minmax(140px, 240px) 1fr;
+  margin: 0;
+  border-radius: var(--r);
+  background: var(--yuza);
+  box-shadow: var(--soya);
+  overflow: hidden;
+}
+.tushuncha dt,
+.tushuncha dd {
+  margin: 0;
+  padding: var(--s3) var(--s4);
+  border-top: 1px solid var(--chiziq);
+}
+.tushuncha dt {
+  font-weight: 600;
+}
+.tushuncha dd {
+  color: var(--matn-2);
+  line-height: 1.55;
+}
+.tushuncha > :nth-child(1),
+.tushuncha > :nth-child(2) {
+  border-top: 0;
+}
+@media (max-width: 719px) {
+  .tushuncha {
+    grid-template-columns: 1fr;
+  }
+  .tushuncha dd {
+    border-top: 0;
+    padding-top: 0;
+  }
+  .tushuncha dt:not(:first-child) {
+    border-top: 1px solid var(--chiziq);
+  }
+}
+/* Fanlar (M8): muqovali kartalar */
+.fan-tor {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--s4);
+}
+.fan-karta {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  border-radius: var(--r);
+  background: var(--yuza);
+  box-shadow: var(--soya);
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  transition: transform var(--tez) var(--ease), box-shadow var(--tez) var(--ease);
+}
+.fan-karta:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--soya-kotar);
+}
+.fan-karta:focus-visible {
+  outline: 3px solid var(--sariq);
+  outline-offset: 2px;
+}
+.fan-karta__rasm {
+  display: block;
+  aspect-ratio: 16 / 10;
+  background: color-mix(in srgb, var(--r) 22%, var(--yuza));
+}
+.fan-karta__rasm img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.fan-karta__matn {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  padding: var(--s3) var(--s4) var(--s4);
+}
+.fan-karta__nom {
+  font-size: 16px;
+  line-height: 1.3;
+}
+.fan-karta__belgilar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+@media (max-width: 719px) {
+  .fan-tor {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--s3);
+  }
+  .fan-karta__matn {
+    padding: var(--s2) var(--s3) var(--s3);
+  }
+  .fan-karta__nom {
+    font-size: 14px;
+  }
+}
+/* Kurs sahifasi (M16) */
+.kurs-bosh {
+  display: grid;
+  grid-template-columns: minmax(0, 420px) 1fr;
+  gap: var(--s5);
+  align-items: center;
+  padding: var(--s4);
+  border-radius: var(--r);
+  background: var(--yuza);
+  box-shadow: var(--soya);
+}
+.kurs-bosh__rasm {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--r-sm);
+  background: var(--fon);
+}
+.kurs-bosh__matn {
+  display: grid;
+  gap: var(--s3);
+}
+.kurs-bosh__prog {
+  display: grid;
+  gap: 8px;
+  max-width: 360px;
+}
+.kurs-darslar {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.kurs-darslar > li + li {
+  border-top: 1px solid var(--chiziq);
+}
+@media (max-width: 719px) {
+  .kurs-bosh {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* O'yinlar katalogi (v21-A) */
+.oyin-amal {
+  display: grid;
+  gap: var(--s3);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  margin-top: var(--s5);
+}
+.oyin-amal .omq {
+  padding: 12px 16px;
+}
+.oyin-fan-l {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  margin-bottom: var(--s3);
+  font-weight: 600;
+}
+.oyin-fan {
+  max-width: 420px;
+}
+
+@media (max-width: 479px) {
+  .talaba-karta__son {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Huquqiy hujjatlar (huquqiy.js) */
+.hujjat {
+  padding: var(--s6);
+  max-width: 76ch;
+  line-height: 1.65;
+}
+.hujjat h2 {
+  font-size: 1.125rem;
+  margin: var(--s6) 0 var(--s2);
+}
+.hujjat > p:first-child {
+  color: var(--matn-2, #57534e);
+  margin-top: 0;
+}
+.hujjat ul {
+  padding-left: var(--s6);
+}
+.hujjat li {
+  margin: var(--s1) 0;
+}
+@media (max-width: 600px) {
+  .hujjat {
+    padding: var(--s4);
+  }
+}

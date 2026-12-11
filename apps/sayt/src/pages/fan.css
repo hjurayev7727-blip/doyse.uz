@@ -1,0 +1,189 @@
+.fan-bosh {
+  display: flex;
+  gap: var(--s5);
+  align-items: center;
+}
+.fan-bosh__rasm {
+  width: 120px;
+  height: 120px;
+  flex: none;
+  border-radius: var(--r);
+  object-fit: cover;
+  box-shadow: var(--soya);
+}
+.fan-bosh__matn {
+  display: grid;
+  gap: var(--s3);
+  min-width: 0;
+}
+.fan-bosh__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  color: var(--matn-2);
+  font-size: 14px;
+}
+.fan-bosh__meta li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+@media (max-width: 559px) {
+  .fan-bosh__rasm {
+    width: 76px;
+    height: 76px;
+    border-radius: var(--r-sm);
+  }
+  .fan-bosh {
+    gap: var(--s4);
+  }
+}
+.mavzular {
+  display: grid;
+  background: var(--yuza);
+  border-radius: var(--r);
+  box-shadow: var(--soya);
+  overflow: hidden;
+}
+.mavzu {
+  display: flex;
+  align-items: center;
+  gap: var(--s4);
+  padding: 16px var(--s5);
+}
+.mavzu + .mavzu {
+  border-top: 1px solid var(--chiziq);
+}
+.mavzu__raqam {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: var(--sariq-och);
+  color: var(--diqqat);
+  font: 700 15px/1 var(--f-sarlavha);
+}
+.mavzu__matn {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+.mavzu__nom {
+  font: 600 16px/1.35 var(--f-matn);
+}
+.mavzu__amal {
+  display: flex;
+  gap: 8px;
+  flex: none;
+}
+@media (max-width: 719px) {
+  .mavzu {
+    flex-wrap: wrap;
+  }
+  .mavzu__amal {
+    width: 100%;
+    padding-left: 56px;
+  }
+  .mavzu__amal .btn {
+    flex: 1;
+  }
+}
+
+/* M10: ro'yxat / o'quv yo'li almashtirgichi */
+.mavzu-bolim__bosh {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s3);
+  flex-wrap: wrap;
+  margin-bottom: var(--s4);
+}
+.mavzu__havola {
+  color: inherit;
+  text-decoration: none;
+}
+.mavzu__havola:hover {
+  text-decoration: underline;
+}
+.yol {
+  list-style: none;
+  margin: 0 auto;
+  padding: var(--s4) 0;
+  max-width: 560px;
+  display: grid;
+  gap: var(--s2);
+  position: relative;
+}
+.yol::before {
+  content: '';
+  position: absolute;
+  top: 24px;
+  bottom: 24px;
+  left: 50%;
+  width: 4px;
+  margin-left: -2px;
+  border-radius: 2px;
+  background: var(--chiziq);
+}
+.yol__qadam {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 64px 1fr;
+  align-items: center;
+  gap: var(--s3);
+}
+.yol__tugun {
+  grid-column: 2;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+  font: 700 20px var(--f-sarlavha);
+  text-decoration: none;
+  box-shadow: 0 4px 0 var(--sariq-bos);
+  transition: transform var(--tez) var(--ease);
+}
+.yol__tugun:hover {
+  transform: translateY(-2px);
+}
+.yol__nom {
+  grid-column: 3;
+  grid-row: 1;
+  color: inherit;
+  text-decoration: none;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.yol__qadam--ong .yol__nom {
+  grid-column: 1;
+  text-align: right;
+}
+.yol__nom:hover {
+  text-decoration: underline;
+}
+/* fan ichidagi O'yinlar: mavzu bo'yicha tayyor o'yinlar */
+.oyin-mavzu {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--s3);
+  align-items: start;
+  padding: var(--s3) var(--s4);
+}
+.oyin-mavzu + .oyin-mavzu {
+  border-top: 1px solid var(--chiziq);
+}
+.oyin-mavzu__matn {
+  display: grid;
+  gap: var(--s2);
+}
+.oyin-mavzu__tur {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+}

@@ -6,9 +6,9 @@
 # Eski qoidalar saqlangan (DOYSE/CLAUDE.md 3-bo'lim): faqat main, toza papka, test darvozasi, oxirgi prodni o'z ichiga olgan commit.
 set -e
 cd "$(dirname "$0")/.."
-ROOT="$PWD"; API="$ROOT/apps/api"; WEB="$ROOT/apps/web"; M="${1:-}"
+ROOT="$PWD"; API="$ROOT/apps/api"; WEB="$ROOT/apps/web"; SITE="$ROOT/apps/sayt/dist"; M="${1:-}"   # 11.12.2026 (X3/X4): doyse.uz = yangi sayt (apps/sayt/dist); eski apps/web/site chiqarilmaydi
 # 28.11 xavfsizlik (DOY-0030): apps/web/site butunlay Pages ga yuklanadi — sir/xom fayl tushib qolsa, deploy to'xtaydi
-BAD=$(find "$WEB/site" -type f \( -name '.env*' -o -name '.dev.vars' -o -name '*.md' -o -name '*.bak' -o -name '*.sql' -o -name '*.map' -o -name '*.pem' -o -name '*.key' \) | head -5)
+BAD=$([ -d "$SITE" ] && find "$SITE" -type f \( -name '.env*' -o -name '.dev.vars' -o -name '*.md' -o -name '*.bak' -o -name '*.sql' -o -name '*.map' -o -name '*.pem' -o -name '*.key' \) | head -5)
 [ -z "$BAD" ] || { echo "❌ apps/web/site da ommaga chiqmasligi kerak bo'lgan fayl: $BAD"; exit 1; }
 case "$M" in sinov|prod) ;; *) echo "foydalanish: sh scripts/deploy-doyse.sh sinov|prod"; exit 2 ;; esac
 export PATH="$HOME/.local/node/bin:$ROOT/node_modules/.bin:$PATH"
@@ -46,6 +46,9 @@ fi
 npx turbo run build
 [ -n "$TESTSIZ" ] || (cd "$API" && GATE_UNIT=1 sh test/gate.sh) || { echo "❌ Unit testlar yiqildi — deploy qilinmaydi."; exit 1; }
 toza "Build yoki testlar papkani o'zgartirdi — deploy qilinmaydi"
+[ -f "$SITE/index.html" ] && [ -f "$SITE/_headers" ] || { echo "❌ $SITE to'liq emas (index.html, _headers)."; exit 1; }
+BAD=$(find "$SITE" -type f \( -name '.env*' -o -name '.dev.vars' -o -name '*.md' -o -name '*.bak' -o -name '*.sql' -o -name '*.map' -o -name '*.pem' -o -name '*.key' \) | head -5)
+[ -z "$BAD" ] || { echo "❌ $SITE da ommaga chiqmasligi kerak bo'lgan fayl: $BAD"; exit 1; }
 # 16.11 audit: Worker hajmi darvozasi — bepul chegara 3 MiB (gzip, wrangler hisobi); 2,8 MiB (2867 KiB) dan oshsa to'xtaydi
 WOUT=$(mktemp -d "${TMPDIR:-/tmp}/doyse-wout.XXXXXX")   # 21.11: shablonsiz mktemp macOS da tizim papkasini oladi (sandbox rad etadi)
 (cd "$API" && wrangler deploy --dry-run --outdir "$WOUT" > "$WOUT/log.txt" 2>&1) || { cat "$WOUT/log.txt"; echo "❌ wrangler deploy --dry-run yiqildi — deploy qilinmaydi."; exit 1; }
@@ -70,7 +73,7 @@ if [ "$M" = sinov ]; then
   [ -n "$MALUMOTSIZ" ] || sh "$ROOT/scripts/sinov-malumot.sh"
   FOK=$(sed -n "s/.*FO_KEY = '\(.*\)'.*/\1/p" src/fo_key.mjs); wrangler r2 object put "doyse-video-sinov/data/$FOK" --file data/fanoyin.json --remote > /dev/null || { echo "❌ FO R2 ga (sinov) yuklanmadi"; exit 1; }   # 19.11: src/fo.mjs
   wrangler deploy -c .wrangler.sinov.toml
-  wrangler pages deploy "$WEB/site" --project-name dosye --branch sinov --commit-dirty=true
+  wrangler pages deploy "$SITE" --project-name dosye --branch sinov --commit-dirty=true
   git tag -f sinov HEAD
   echo "✅ Sinov tayyor: https://sinov.doyse.uz — bosib ko'ring, keyin: sh scripts/deploy-doyse.sh prod"
   exit 0
@@ -90,7 +93,7 @@ FOK=$(sed -n "s/.*FO_KEY = '\(.*\)'.*/\1/p" src/fo_key.mjs); wrangler r2 object 
 if [ -n "$ACC" ]; then wrangler deploy --var "CF_ACCESS_TEAM_DOMAIN:$ACCESS_TEAM_DOMAIN" --var "CF_ACCESS_AUD_ADMIN:$PROD_ACCESS_AUD" --var "ADMIN_EMAILS:$PROD_ADMIN_EMAILS"
 else echo "⚠️  scripts/sinov.env da PROD_ACCESS_AUD / PROD_ADMIN_EMAILS yo'q — admin gateway yopiq chiqadi (sayt va bot ishlaydi)."; wrangler deploy; fi
 if [ -z "$API_FAQAT" ]; then
-  wrangler pages deploy "$WEB/site" --project-name dosye --branch main --commit-dirty=true
+  wrangler pages deploy "$SITE" --project-name dosye --branch main --commit-dirty=true
   git tag -f prod HEAD
   [ -z "$RELIZ" ] || rm -f "$BQ"
 else echo "ℹ️  API_FAQAT: faqat Worker chiqdi — sayt (oynacha) va prod tegi o'zgarmadi."; fi

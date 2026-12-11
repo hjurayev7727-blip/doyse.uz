@@ -1,0 +1,25 @@
+{
+  "name": "@doyse/sayt",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "doyse.uz va mini.doyse.uz — yagona yangi frontend (11.12.2026, K1-K27)",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build && node --import ../api/test/_cfstub.mjs scripts/eski.mjs dist && node scripts/hajm.mjs",
+    "preview": "vite preview --host",
+    "test": "node --test test/*.test.mjs",
+    "soxta-api": "node --import ../api/test/_cfstub.mjs test/soxta-api.mjs",
+    "skrinshot": "node test/skrinshot.mjs",
+    "korish": "vite --host --open /korish.html",
+    "eski:dev": "rm -rf .eski && node --import ../api/test/_cfstub.mjs scripts/eski.mjs .eski"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.5",
+    "@fontsource-variable/montserrat": "^5.2.5"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0",
+    "playwright-core": "^1.50.0"
+  }
+}

@@ -1,0 +1,684 @@
+// 23 ta o'yin mexanikasi — yangi dvigatel (11.12.2026, X2/X6): sahifa v21-A, o'yin maydoni yorqin (Kahoot 4 rang, harakat).
+// Qoida eski oyin3core/oyin4g_* bilan bir xil: fn(X, n) → X.fin(ulush 0..1, savollar soni). Ma'lumot X.take('q'|'p'|'t'|'w'|'o', n).
+// X: el (sahna), later(fn, ms), tick(fn, ms), take, hit(ok), shakl(j) — Kahoot shakli. Barcha taymerlar X orqali (chiqishda tozalanadi).
+import { h, mount } from '../core/dom.js';
+
+const shuf = a => {
+  const b = a.slice();
+  for (let i = b.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [b[i], b[j]] = [b[j], b[i]];
+  }
+  return b;
+};
+const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+const NS = 'http://www.w3.org/2000/svg';
+/** Kahoot shakllari: uchburchak, romb, doira, kvadrat. */
+export function shakl(j) {
+  const s = document.createElementNS(NS, 'svg');
+  s.setAttribute('viewBox', '0 0 24 24');
+  s.setAttribute('aria-hidden', 'true');
+  s.classList.add('o-shakl');
+  const p = document.createElementNS(NS, j % 4 === 2 ? 'circle' : j % 4 === 3 ? 'rect' : 'path');
+  if (j % 4 === 0) p.setAttribute('d', 'M12 3 22 20H2z');
+  if (j % 4 === 1) p.setAttribute('d', 'M12 2 22 12 12 22 2 12z');
+  if (j % 4 === 2) (p.setAttribute('cx', 12), p.setAttribute('cy', 12), p.setAttribute('r', 9));
+  if (j % 4 === 3) (p.setAttribute('x', 4), p.setAttribute('y', 4), p.setAttribute('width', 16), p.setAttribute('height', 16));
+  p.setAttribute('fill', 'currentColor');
+  s.append(p);
+  return s;
+}
+
+/** Savol + 4 rangli javob tugmasi + taymer chizig'i. pick(j, g) — bir marta. sek=0 — taymersiz. */
+function savol(X, q, { sek = 20, pick, kichik = false, olib = [] } = {}) {
+  let tamom = false;
+  const tugmalar = q.o.map((o, j) =>
+    h('button.o-jav', { type: 'button', class: 'o-k' + (j % 4), disabled: olib.includes(j), onclick: () => tanla(j) }, shakl(j), h('span', o)),
+  );
+  const chiziq = h('i');
+  const node = h(
+    'div.o-savol',
+    { class: kichik ? 'o-savol--kichik' : '' },
+    h('p.o-savol__matn', q.q),
+    sek > 0 && h('div.o-taymer', chiziq),
+    h('div.o-javoblar', tugmalar),
+  );
+  let qoldi = sek;
+  if (sek > 0)
+    X.tick(() => {
+      if (tamom) return;
+      qoldi -= 0.25;
+      chiziq.style.width = Math.max(0, (qoldi / sek) * 100) + '%';
+      if (qoldi <= 0) tanla(-1);
+    }, 250);
+  function tanla(j) {
+    if (tamom) return;
+    tamom = true;
+    const g = j === q.c;
+    tugmalar.forEach((b, k) => {
+      b.disabled = true;
+      b.classList.add(k === q.c ? 'o-jav--togri' : k === j ? 'o-jav--xato' : 'o-jav--sokin');
+    });
+    X.hit(g);
+    pick(j, g, qoldi / (sek || 1));
+  }
+  node.tanla = tanla;
+  node.tugmalar = tugmalar;
+  return node;
+}
+
+/** Savol zanjiri: har savolda sahna(i, holat) yangilanadi. qadam(g, ulush) → davom etadimi. */
+function zanjir(X, n, { sahna, sek = 20, qadam, yakun, kechikish = 1000, kichik = false }) {
+  const qs = X.take('q', n);
+  let i = 0;
+  let ok = 0;
+  const korsat = () => {
+    const q = qs[i];
+    const s = sahna?.(i, qs.length);
+    mount(
+      X.el,
+      s,
+      savol(X, q, {
+        sek,
+        kichik,
+        pick: (j, g, tez) => {
+          if (g) ok++;
+          const davom = qadam ? qadam(g, tez, i) : true;
+          X.later(() => {
+            i++;
+            if (davom === false || i >= qs.length) (yakun ? yakun(ok, qs.length) : X.fin(ok / qs.length, qs.length));
+            else korsat();
+          }, kechikish);
+        },
+      }),
+    );
+  };
+  korsat();
+}
+
+const bar = (nom, qiymat, maks, sinf = '') => h('div.o-bar', { class: sinf }, h('span', nom), h('div.o-bar__iz', h('i', { style: { width: Math.max(0, Math.min(100, (qiymat / maks) * 100)) + '%' } })), h('strong', String(Math.round(qiymat))));
+const chip = (...ichi) => h('span.o-chip', ...ichi);
+const BOTLAR = ['Malika', 'Javohir', 'Dilnoza'];
+
+export const MEX = {
+  // Viktorina: tez javob — ko'proq ball (1000 gacha)
+  quiz(X, n) {
+    let ball = 0;
+    zanjir(X, n, {
+      sahna: (i, N) => h('div.o-sahna.o-sahna--qator', chip('Savol ', i + 1, ' / ', N), chip('Ball: ', ball)),
+      qadam: (g, tez) => {
+        if (g) ball += Math.round(500 + 500 * tez);
+      },
+    });
+  },
+  // Millioner: narvon, 50/50 bir marta, xato — o'yin tugaydi (yetgan pog'ona saqlanadi)
+  mill(X, n) {
+    const qs = X.take('q', n);
+    const NARVON = [500, 1000, 5000, 25000, 100000, 500000, 1000000].slice(-qs.length);
+    let i = 0;
+    let yarim = true;
+    const korsat = (olib = []) => {
+      const q = qs[i];
+      const s = savol(X, q, {
+        sek: 30,
+        olib,
+        pick: (j, g) => X.later(() => (g ? (++i >= qs.length ? X.fin(1, qs.length) : korsat()) : X.fin(i / qs.length, qs.length)), g ? 900 : 1800),
+      });
+      mount(
+        X.el,
+        h(
+          'div.o-sahna.o-mill',
+          h('ol.o-narvon', NARVON.map((s2, k) => h('li', { class: k === i ? 'faol' : k < i ? 'otdi' : '' }, s2.toLocaleString('ru-RU'))).reverse()),
+          h(
+            'button.o-yordam',
+            {
+              type: 'button',
+              disabled: !yarim,
+              onclick: () => {
+                yarim = false;
+                const xato = shuf(q.o.map((_, k) => k).filter(k => k !== q.c)).slice(0, 2);
+                xato.forEach(k => {
+                  s.tugmalar[k].disabled = true;
+                  s.tugmalar[k].classList.add('o-jav--sokin');
+                });
+              },
+            },
+            '50 / 50',
+          ),
+        ),
+        s,
+      );
+    };
+    korsat();
+  },
+  // Ur-ur: javoblar teshiklardan navbat bilan chiqadi — to'g'risi chiqqanda uring
+  mole(X, n) {
+    const qs = X.take('q', n);
+    let i = 0;
+    let ok = 0;
+    const korsat = () => {
+      const q = qs[i];
+      let tamom = false;
+      const teshik = Array.from({ length: 6 }, (_, k) => h('button.o-teshik', { type: 'button', 'aria-label': 'Teshik ' + (k + 1) }));
+      mount(X.el, h('div.o-sahna.o-sahna--qator', chip('Savol ', i + 1, ' / ', qs.length), chip("To'g'ri: ", ok)), h('p.o-savol__matn', q.q), h('div.o-teshiklar', teshik));
+      let navbat = shuf(q.o.map((_, k) => k));
+      let qadam = 0;
+      const chiq = () => {
+        if (tamom) return;
+        teshik.forEach(t => (t.textContent = '', t.classList.remove('chiqdi'), (t.onclick = null)));
+        const j = navbat[qadam++ % navbat.length];
+        if (qadam % navbat.length === 0) navbat = shuf(navbat);
+        const t = teshik[rnd(0, 5)];
+        t.textContent = q.o[j];
+        t.classList.add('chiqdi', 'o-k' + (j % 4));
+        t.onclick = () => {
+          if (tamom) return;
+          tamom = true;
+          const g = j === q.c;
+          if (g) ok++;
+          t.classList.add(g ? 'o-jav--togri' : 'o-jav--xato');
+          X.hit(g);
+          X.later(() => (++i >= qs.length ? X.fin(ok / qs.length, qs.length) : korsat()), 900);
+        };
+        X.later(() => t.classList.remove('o-k0', 'o-k1', 'o-k2', 'o-k3'), 1500);
+      };
+      chiq();
+      X.tick(chiq, 1600);
+      X.later(() => {
+        if (!tamom) {
+          tamom = true;
+          X.hit(false);
+          X.later(() => (++i >= qs.length ? X.fin(ok / qs.length, qs.length) : korsat()), 600);
+        }
+      }, 20000);
+    };
+    korsat();
+  },
+  // Sharlar: vagonlar o'tadi — to'g'ri vagon belgi ostiga kelganda «Tashlash»
+  bal(X, n) {
+    const qs = X.take('q', n);
+    let i = 0;
+    let ok = 0;
+    const korsat = () => {
+      const q = qs[i];
+      const tartib = shuf(q.o.map((_, k) => k));
+      let poz = 0;
+      let tamom = false;
+      const vagonlar = tartib.map((j, m) => h('div.o-vagon', { class: 'o-k' + (j % 4) }, h('span', q.o[j])));
+      const poyezd = h('div.o-poyezd', vagonlar);
+      const tashla = () => {
+        if (tamom) return;
+        tamom = true;
+        const j = tartib[poz % tartib.length];
+        const g = j === q.c;
+        if (g) ok++;
+        vagonlar[poz % tartib.length].classList.add(g ? 'o-jav--togri' : 'o-jav--xato');
+        X.hit(g);
+        X.later(() => (++i >= qs.length ? X.fin(ok / qs.length, qs.length) : korsat()), g ? 900 : 1600);
+      };
+      mount(
+        X.el,
+        h('div.o-sahna.o-sahna--qator', chip('Savol ', i + 1, ' / ', qs.length), chip("To'g'ri: ", ok)),
+        h('p.o-savol__matn', q.q),
+        h('div.o-temiryol', h('i.o-nishon'), poyezd),
+        h('button.o-katta', { type: 'button', onclick: tashla }, 'Yukni tashlash'),
+      );
+      const siljit = () => {
+        if (tamom) return;
+        poz++;
+        poyezd.style.setProperty('--p', poz % tartib.length);
+      };
+      X.tick(siljit, 1300);
+      X.later(() => !tamom && ((tamom = true), X.hit(false), X.later(() => (++i >= qs.length ? X.fin(ok / qs.length, qs.length) : korsat()), 600)), 30000);
+    };
+    korsat();
+  },
+  // Samolyot: 4 yo'lak, bulutlar yaqinlashadi — yo'lakni tanlang
+  plane(X, n) {
+    let ok = 0;
+    zanjir(X, n, {
+      sek: 15,
+      sahna: (i, N) => h('div.o-sahna.o-osmon', h('div.o-samolyot', { style: { '--y': ok % 4 } }, '✈'), chip('Bulut ', i + 1, ' / ', N), chip('Tegdi: ', ok)),
+      qadam: g => g && ok++,
+    });
+  },
+  // Labirint: har to'g'ri javob — bir qadam oldinga, xato — quvg'inchi yaqinlashadi
+  maze(X, n) {
+    let siz = 0;
+    let quv = -2;
+    const N = n;
+    zanjir(X, n, {
+      sahna: () => h('div.o-sahna.o-labirint', Array.from({ length: N + 1 }, (_, k) => h('i.o-katak', { class: [k === siz && 'siz', k === quv && 'quv', k === N && 'chiqish'].filter(Boolean).join(' ') }))),
+      qadam: g => {
+        if (g) siz++;
+        else quv++;
+        quv++;
+        return quv < siz;
+      },
+      yakun: ok => X.fin(ok / N, N),
+    });
+  },
+  // Normani to'ldir: savol ichidagi bo'sh joy (____) — tanlangan so'z qo'yiladi
+  norma(X, n) {
+    zanjir(X, n, { sahna: (i, N) => h('div.o-sahna.o-sahna--qator', chip('Norma ', i + 1, ' / ', N), chip('Bo‘sh joyni to‘ldiring')) });
+  },
+  // Oltin qidiruv: to'g'ri javob — 3 sandiqdan birini ochasiz (oltin, ×2, o'g'irlash)
+  gold(X, n) {
+    const qs = X.take('q', n);
+    let i = 0;
+    let ok = 0;
+    let oltin = 0;
+    const bot = BOTLAR.map(nom => ({ nom, o: rnd(0, 30) }));
+    const hisob = () => h('div.o-sahna.o-reyting', [{ nom: 'Siz', o: oltin, siz: 1 }, ...bot].sort((a, b) => b.o - a.o).map(x => bar(x.nom, x.o, Math.max(100, oltin, ...bot.map(b => b.o)), x.siz ? 'siz' : '')));
+    const korsat = () => {
+      mount(
+        X.el,
+        hisob(),
+        savol(X, qs[i], {
+          pick: (j, g) => {
+            if (g) ok++;
+            bot.forEach(b => (b.o += rnd(0, 25)));
+            if (!g) return X.later(keyingi, 1400);
+            X.later(() => sandiq(), 900);
+          },
+        }),
+      );
+    };
+    const sandiq = () => {
+      const tur = shuf(['oltin', 'x2', 'ogirla']);
+      const sandiqlar = tur.map((t, k) =>
+        h(
+          'button.o-sandiq',
+          {
+            type: 'button',
+            onclick: () => {
+              sandiqlar.forEach(s => (s.disabled = true));
+              let matn;
+              if (t === 'oltin') {
+                const q = rnd(10, 40);
+                oltin += q;
+                matn = '+' + q + ' oltin';
+              } else if (t === 'x2') {
+                oltin *= 2;
+                matn = 'Oltin ×2';
+              } else {
+                const b = bot.sort((a, c) => c.o - a.o)[0];
+                const q = Math.round(b.o * 0.25);
+                b.o -= q;
+                oltin += q;
+                matn = b.nom + 'dan ' + q + ' oltin';
+              }
+              sandiqlar[k].classList.add('ochildi');
+              sandiqlar[k].textContent = matn;
+              X.later(keyingi, 1300);
+            },
+          },
+          'Sandiq ' + (k + 1),
+        ),
+      );
+      mount(X.el, hisob(), h('h2.o-sarlavha', 'Sandiqni tanlang'), h('div.o-sandiqlar', sandiqlar));
+    };
+    const keyingi = () => (++i >= qs.length ? X.fin(ok / qs.length, qs.length) : korsat());
+    korsat();
+  },
+  // Poyga: to'g'ri javob — mashinangiz oldinga; botlar ham yuradi
+  race(X, n) {
+    const yol = n;
+    let siz = 0;
+    const bot = BOTLAR.map(nom => ({ nom, o: 0 }));
+    zanjir(X, n, {
+      sek: 15,
+      sahna: () => h('div.o-sahna.o-poyga', [{ nom: 'Siz', o: siz, siz: 1 }, ...bot].map((x, k) => h('div.o-yolak', { class: x.siz ? 'siz' : '' }, h('span', x.nom), h('div.o-yolak__iz', h('i.o-mashina', { class: 'o-k' + k, style: { left: `calc(${Math.min(100, (x.o / yol) * 100)}% - ${Math.min(100, (x.o / yol) * 100) * 0.36}px)` } }))))),
+      qadam: (g, tez) => {
+        if (g) siz += 1 + (tez > 0.6 ? 0.3 : 0);
+        bot.forEach(b => (b.o += Math.random() < 0.7 ? 1 : 0.4));
+      },
+    });
+  },
+  // Yuridik byuro: mijoz sabri — har savolga vaqt kamayib boradi, 3 mijoz ketsa tugaydi
+  byuro(X, n) {
+    let ketdi = 0;
+    let mamnun = 0;
+    zanjir(X, n, {
+      sek: 18,
+      sahna: (i, N) => h('div.o-sahna.o-sahna--qator', chip('Mijoz ', i + 1, ' / ', N), chip('Mamnun: ', mamnun), chip('Ketdi: ', ketdi, ' / 3')),
+      qadam: g => {
+        if (g) mamnun++;
+        else ketdi++;
+        return ketdi < 3;
+      },
+      yakun: (ok, N) => X.fin(ok / n, Math.max(N, n)),
+    });
+  },
+  // Qal'a himoyasi: to'g'ri javob — coin; har 2 coin — qo'riqchi; xato — devor shikastlanadi
+  tower(X, n) {
+    let coin = 0;
+    let qoriqchi = 0;
+    let devor = 100;
+    zanjir(X, n, {
+      sahna: () => h('div.o-sahna', bar('Devor', devor, 100, devor < 40 ? 'xavf' : ''), h('div.o-sahna--qator.o-ichki', chip('Coin: ', coin), chip("Qo'riqchi: ", qoriqchi))),
+      qadam: g => {
+        if (g) {
+          coin++;
+          if (coin % 2 === 0) qoriqchi++;
+        }
+        devor -= Math.max(0, rnd(10, 25) - qoriqchi * 6) + (g ? 0 : 10);
+        return devor > 0;
+      },
+      yakun: ok => X.fin(ok / n, n),
+    });
+  },
+  // Baliq ovi: to'g'ri javob — qarmoq; tez javob — og'irroq baliq
+  fish(X, n) {
+    const tutilgan = [];
+    zanjir(X, n, {
+      sahna: () => h('div.o-sahna.o-sahna--qator.o-dengiz', chip('Tutilgan: ', tutilgan.length), chip("Eng og'iri: ", tutilgan.length ? Math.max(...tutilgan).toFixed(1) + ' kg' : '—')),
+      qadam: (g, tez) => g && tutilgan.push(1 + tez * 9 + Math.random() * 2),
+    });
+  },
+  // Sud zali: to'g'ri — Himoya foydasiga, xato — Ayblov; tarozi og'adi
+  court(X, n) {
+    let t = 0;
+    zanjir(X, n, {
+      sahna: () => h('div.o-sahna.o-tarozi', h('span', 'Ayblov'), h('div.o-tarozi__ush', h('i', { style: { transform: `rotate(${Math.max(-25, Math.min(25, t * 6))}deg)` } })), h('span', 'Himoya')),
+      qadam: g => (t += g ? 1 : -1),
+    });
+  },
+  // Omon qolish: 3 jon
+  surv(X, n) {
+    let jon = 3;
+    zanjir(X, n, {
+      sahna: (i, N) => h('div.o-sahna.o-sahna--qator', chip('Jon: ', h('span.o-jonlar', Array.from({ length: 3 }, (_, k) => h('i', { class: k < jon ? 'bor' : '' })))), chip('Savol ', i + 1, ' / ', N)),
+      qadam: g => {
+        if (!g) jon--;
+        return jon > 0;
+      },
+      yakun: ok => X.fin(ok / n, n),
+    });
+  },
+  // Ish yo'li: arizadan hukmgacha — har to'g'ri javob bir bosqichni ulaydi
+  yol(X, n) {
+    const B = ['Ariza', 'Tergov', 'Ayblov', 'Sud', 'Dalillar', 'Munozara', 'Hukm', 'Apellyatsiya'];
+    let ulandi = 0;
+    zanjir(X, n, {
+      sahna: () => h('div.o-sahna.o-ishyol', B.slice(0, n).map((b, k) => h('span', { class: k < ulandi ? 'ulandi' : '' }, b))),
+      qadam: g => g && ulandi++,
+    });
+  },
+  // Yashirin dalil: rasm plitkalar ostida — har savolda bitta plitka ochiladi; erta topish — ko'p ball
+  dalil(X, n) {
+    let ochiq = 0;
+    zanjir(X, n, {
+      sahna: () => h('div.o-sahna.o-plitkalar', Array.from({ length: 9 }, (_, k) => h('i', { class: k < ochiq ? 'ochiq' : '' }))),
+      qadam: g => (ochiq += g ? 2 : 1),
+    });
+  },
+  // Kodekslar minorasi: to'g'ri javob — kitob qo'shiladi, sekin javob — minora og'adi
+  kodeks(X, n) {
+    let kitob = 0;
+    let ogish = 0;
+    zanjir(X, n, {
+      sahna: () => h('div.o-sahna.o-minora', h('div.o-minora__ust', { style: { transform: `rotate(${ogish}deg)` } }, Array.from({ length: kitob }, (_, k) => h('i', { class: 'o-k' + (k % 4) })))),
+      qadam: (g, tez) => {
+        if (g) kitob++;
+        ogish += g ? (tez < 0.4 ? 4 : 0) : 7;
+        return Math.abs(ogish) < 20;
+      },
+      yakun: ok => X.fin(ok / n, n),
+    });
+  },
+  // Juftlash: chapdagi atamani o'ngdagi ta'rif bilan
+  juft(X, n) {
+    const P = X.take('p', n);
+    const chap = shuf(P.map((_, k) => k));
+    const ong = shuf(P.map((_, k) => k));
+    let tanlangan = null;
+    let ok = 0;
+    let urinish = 0;
+    const tugmaC = chap.map(k => h('button.o-karta', { type: 'button', onclick: () => tanla(k, tugmaC[chap.indexOf(k)]) }, P[k][0]));
+    const tugmaO = ong.map(k =>
+      h(
+        'button.o-karta.o-karta--tarif',
+        {
+          type: 'button',
+          onclick: e => {
+            if (tanlangan == null) return;
+            urinish++;
+            const b = e.currentTarget;
+            if (k === tanlangan.k) {
+              ok++;
+              b.disabled = tanlangan.b.disabled = true;
+              b.classList.add('o-jav--togri');
+              tanlangan.b.classList.add('o-jav--togri');
+              X.hit(true);
+              if (ok === P.length) X.later(() => X.fin(P.length / Math.max(urinish, P.length), P.length), 700);
+            } else {
+              b.classList.add('o-jav--xato');
+              X.hit(false);
+              X.later(() => b.classList.remove('o-jav--xato'), 500);
+            }
+            tanlangan.b.classList.remove('tanlangan');
+            tanlangan = null;
+          },
+        },
+        P[k][1],
+      ),
+    );
+    const tanla = (k, b) => {
+      tanlangan?.b.classList.remove('tanlangan');
+      tanlangan = { k, b };
+      b.classList.add('tanlangan');
+    };
+    mount(X.el, h('h2.o-sarlavha', "Atamani ta'rifi bilan juftlang"), h('div.o-juft', h('div', tugmaC), h('div', tugmaO)));
+  },
+  // Xotira: kartalarni ochib juftini toping
+  xot(X, n) {
+    const P = X.take('p', n);
+    const kartalar = shuf(P.flatMap((p, k) => [{ k, t: p[0] }, { k, t: p[1] }]));
+    let ochiq = [];
+    let topildi = 0;
+    let urinish = 0;
+    const tugmalar = kartalar.map((c, m) =>
+      h(
+        'button.o-xot',
+        {
+          type: 'button',
+          onclick: () => {
+            const b = tugmalar[m];
+            if (ochiq.length === 2 || b.classList.contains('ochiq')) return;
+            b.classList.add('ochiq');
+            b.textContent = c.t;
+            ochiq.push(m);
+            if (ochiq.length === 2) {
+              urinish++;
+              const [a, d] = ochiq;
+              if (kartalar[a].k === kartalar[d].k) {
+                topildi++;
+                tugmalar[a].classList.add('o-jav--togri');
+                tugmalar[d].classList.add('o-jav--togri');
+                tugmalar[a].disabled = tugmalar[d].disabled = true;
+                ochiq = [];
+                X.hit(true);
+                if (topildi === P.length) X.later(() => X.fin(Math.min(1, (P.length * 1.5) / urinish), P.length), 700);
+              } else
+                X.later(() => {
+                  for (const x of [a, d]) {
+                    tugmalar[x].classList.remove('ochiq');
+                    tugmalar[x].textContent = '';
+                  }
+                  ochiq = [];
+                }, 900);
+            }
+          },
+        },
+        '',
+      ),
+    );
+    mount(X.el, h('h2.o-sarlavha', 'Juftini toping'), h('div.o-xotira', tugmalar));
+  },
+  // Tasnif: kartani to'g'ri guruhga
+  tas(X, n) {
+    const T = X.take('t', 1)[0];
+    const items = T.items.slice(0, n);
+    let i = 0;
+    let ok = 0;
+    const korsat = () => {
+      const it = items[i];
+      const tug = T.cats.map((c, k) =>
+        h(
+          'button.o-jav',
+          {
+            type: 'button',
+            class: 'o-k' + (k % 4),
+            onclick: () => {
+              tug.forEach(b => (b.disabled = true));
+              const g = k === it.c;
+              if (g) ok++;
+              tug[k].classList.add(g ? 'o-jav--togri' : 'o-jav--xato');
+              if (!g) tug[it.c]?.classList.add('o-jav--togri');
+              X.hit(g);
+              X.later(() => (++i >= items.length ? X.fin(ok / items.length, items.length) : korsat()), g ? 800 : 1600);
+            },
+          },
+          shakl(k),
+          h('span', c),
+        ),
+      );
+      mount(X.el, h('div.o-sahna.o-sahna--qator', chip(T.title || 'Tasnif'), chip(i + 1, ' / ', items.length)), h('div.o-tas-karta', it.t), h('div.o-javoblar', tug), it.e && null);
+    };
+    korsat();
+  },
+  // Anagramma: aralash harflardan atama
+  ana(X, n) {
+    const W = X.take('w', n);
+    let i = 0;
+    let ok = 0;
+    const korsat = () => {
+      const w = String(W[i].w).toLowerCase();
+      let harf = shuf([...w]);
+      while (harf.join('') === w && w.length > 2) harf = shuf(harf);
+      const yigil = [];
+      const javob = h('div.o-ana__javob');
+      const tug = harf.map((c, k) =>
+        h(
+          'button.o-harf',
+          {
+            type: 'button',
+            onclick: () => {
+              tug[k].disabled = true;
+              yigil.push(k);
+              javob.append(h('span', c));
+              if (yigil.length === w.length) {
+                const g = yigil.map(x => harf[x]).join('') === w;
+                if (g) ok++;
+                javob.classList.add(g ? 'o-jav--togri' : 'o-jav--xato');
+                if (!g) javob.after(h('p.o-izoh', "To'g'ri: ", h('strong', w)));
+                X.hit(g);
+                X.later(() => (++i >= W.length ? X.fin(ok / W.length, W.length) : korsat()), g ? 900 : 1800);
+              }
+            },
+          },
+          c,
+        ),
+      );
+      mount(
+        X.el,
+        h('div.o-sahna.o-sahna--qator', chip(i + 1, ' / ', W.length), h('button.o-chip.o-chip--btn', { type: 'button', onclick: korsat }, 'Qaytadan')),
+        h('p.o-savol__matn', W[i].h),
+        javob,
+        h('div.o-harflar', tug),
+      );
+    };
+    korsat();
+  },
+  // So'z top: 6 ta jon
+  hang(X, n) {
+    const W = X.take('w', n);
+    let i = 0;
+    let ok = 0;
+    const ALIF = [..."abdefghijklmnopqrstuvxyzʻ"];
+    const korsat = () => {
+      const w = String(W[i].w).toLowerCase().replace(/[‘’']/g, 'ʻ');
+      const topildi = new Set();
+      let jon = 6;
+      const soz = h('div.o-soz');
+      const jonlar = h('span.o-jonlar');
+      const chiz = () => {
+        mount(soz, [...w].map(c => h('span', topildi.has(c) ? c : '')));
+        mount(jonlar, Array.from({ length: 6 }, (_, k) => h('i', { class: k < jon ? 'bor' : '' })));
+      };
+      const tug = ALIF.map(c =>
+        h(
+          'button.o-harf',
+          {
+            type: 'button',
+            onclick: e => {
+              e.currentTarget.disabled = true;
+              if (w.includes(c)) topildi.add(c);
+              else jon--;
+              chiz();
+              const butun = [...w].every(x => topildi.has(x));
+              if (butun || jon <= 0) {
+                tug.forEach(b => (b.disabled = true));
+                if (butun) ok++;
+                else mount(soz, [...w].map(x => h('span', x)));
+                X.hit(butun);
+                X.later(() => (++i >= W.length ? X.fin(ok / W.length, W.length) : korsat()), butun ? 900 : 1800);
+              }
+            },
+          },
+          c,
+        ),
+      );
+      chiz();
+      mount(X.el, h('div.o-sahna.o-sahna--qator', chip(i + 1, ' / ', W.length), chip('Jon: ', jonlar)), h('p.o-savol__matn', W[i].h), soz, h('div.o-harflar.o-harflar--alifbo', tug));
+    };
+    korsat();
+  },
+  // Tartibla: voqealarni to'g'ri tartibga (yuqoriga/pastga)
+  ord(X) {
+    const O = X.take('o', 1)[0];
+    let tartib = shuf(O.items.map((_, k) => k));
+    const royxat = h('ol.o-tartib');
+    const chiz = () =>
+      mount(
+        royxat,
+        tartib.map((k, m) =>
+          h(
+            'li',
+            h('span', O.items[k]),
+            h('button.o-chip.o-chip--btn', { type: 'button', 'aria-label': 'Yuqoriga', disabled: m === 0, onclick: () => ((tartib = tartib.slice()), ([tartib[m - 1], tartib[m]] = [tartib[m], tartib[m - 1]]), chiz()) }, '↑'),
+            h('button.o-chip.o-chip--btn', { type: 'button', 'aria-label': 'Pastga', disabled: m === tartib.length - 1, onclick: () => ((tartib = tartib.slice()), ([tartib[m + 1], tartib[m]] = [tartib[m], tartib[m + 1]]), chiz()) }, '↓'),
+          ),
+        ),
+      );
+    chiz();
+    mount(
+      X.el,
+      h('h2.o-sarlavha', O.title || "Voqealarni to'g'ri tartibga keltiring"),
+      royxat,
+      h(
+        'button.o-katta',
+        {
+          type: 'button',
+          onclick: e => {
+            e.currentTarget.disabled = true;
+            const ok = tartib.filter((k, m) => k === m).length;
+            [...royxat.children].forEach((li, m) => li.classList.add(tartib[m] === m ? 'o-jav--togri' : 'o-jav--xato'));
+            X.hit(ok === tartib.length);
+            X.later(() => X.fin(ok / tartib.length, tartib.length), 1600);
+          },
+        },
+        'Tekshirish',
+      ),
+    );
+  },
+};
+
+/** Mexanika qaysi ma'lumotni talab qiladi va standart savol soni (eski T3 bilan bir xil). */
+export const TALAB = {
+  quiz: ['q', 6], juft: ['p', 4], xot: ['p', 4], tas: ['t', 6], ana: ['w', 3], mill: ['q', 5], mole: ['q', 3], bal: ['q', 4], plane: ['q', 4], maze: ['q', 3],
+  hang: ['w', 2], ord: ['o', 1], norma: ['q', 2], gold: ['q', 5], race: ['q', 8], byuro: ['q', 4], tower: ['q', 8], fish: ['q', 6], court: ['q', 6], surv: ['q', 8],
+  yol: ['q', 8], dalil: ['q', 6], kodeks: ['q', 8],
+};
+export const TAYYOR = { Avto: ['quiz', 'mole', 'gold'], Klassik: ['quiz', 'juft', 'mill'], Qiziqarli: ['race', 'bal', 'fish'], Tezkor: ['quiz', 'plane', 'juft'] };

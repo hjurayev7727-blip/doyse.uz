@@ -1,0 +1,43 @@
+.kirish {
+  justify-items: center;
+}
+.kirish__karta {
+  width: min(100%, 460px);
+  display: grid;
+  gap: var(--s4);
+  padding: clamp(24px, 4vw, 40px);
+}
+.kirish__holat {
+  min-height: 1.5em;
+  color: var(--matn-2);
+  font-size: 14px;
+  text-align: center;
+}
+.kirish__raqam {
+  text-align: center;
+  font-size: 15px;
+}
+.kirish__raqam b {
+  font: 800 22px/1 var(--f-sarlavha);
+  letter-spacing: 0.1em;
+  margin-left: 4px;
+}
+.kirish__yoki {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  color: var(--matn-3);
+  font-size: 13px;
+}
+.kirish__yoki::before,
+.kirish__yoki::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--chiziq);
+}
+.kirish__google {
+  display: flex;
+  justify-content: center;
+  min-height: 44px;
+}

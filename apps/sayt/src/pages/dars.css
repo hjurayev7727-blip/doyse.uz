@@ -1,0 +1,65 @@
+.dars-kod {
+  display: grid;
+  grid-template-columns: 1fr minmax(260px, 380px);
+  gap: var(--s4);
+  align-items: center;
+}
+@media (max-width: 719px) {
+  .dars-kod {
+    grid-template-columns: 1fr;
+  }
+}
+.bugun-karta {
+  display: grid;
+  gap: var(--s3);
+  padding: var(--s5);
+  border-radius: var(--r);
+  background: var(--kok);
+  color: #fff;
+}
+.bugun-karta .h2 {
+  color: #fff;
+}
+.bugun-karta p {
+  color: rgba(255, 255, 255, 0.8);
+}
+.bugun-karta .progress {
+  background: rgba(255, 255, 255, 0.16);
+}
+/* M17: qanday ishlaydi */
+.dars-qadam {
+  counter-reset: q;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--s3);
+}
+.dars-qadam li {
+  counter-increment: q;
+  display: grid;
+  gap: 4px;
+  align-content: start;
+  padding: var(--s4);
+  border-radius: var(--r);
+  background: var(--yuza);
+  box-shadow: var(--soya);
+}
+.dars-qadam li::before {
+  content: counter(q);
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin-bottom: var(--s2);
+  border-radius: 50%;
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+  font-weight: 700;
+}
+@media (max-width: 719px) {
+  .dars-qadam {
+    grid-template-columns: 1fr;
+  }
+}

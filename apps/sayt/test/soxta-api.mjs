@@ -1,0 +1,228 @@
+// Sinov uchun soxta API (127.0.0.1:8787): server/bazasiz ko'rinish va avtotestlar (K26). Raqamlar — namunaviy.
+// Yurgizish: npm run soxta-api (node --import ../api/test/_cfstub.mjs test/soxta-api.mjs)   ·   rol: SOXTA_ROL=mehmon|talaba|ustoz
+const USTCLS = [{ id: 'c1aaaaaa', nom: '3-guruh JH', fan: 'jh', ochiq: 0, kod: 'abc123', on: 1, n: 3, t: 1, avg: 66 }, { id: 'c2bbbbbb', nom: 'Seminar: Konstitutsiya', fan: 'kh', ochiq: 1, kod: 'def456', on: 1, n: 0, t: 0, avg: null }, { id: 'c3cccccc', nom: 'Eski guruh', fan: 'fh', ochiq: 0, kod: 'ghi789', on: 0, n: 7 }];
+import { createServer } from 'node:http';
+
+const ROL = process.env.SOXTA_ROL || 'talaba';
+const PORT = Number(process.env.PORT || 8787);
+// Katalog — haqiqiy manbadan (apps/api/src): 29 fan, mavzu nomlari, 422 o'yin to'plami. Yurgizish: npm run soxta-api (cfstub bilan)
+const { FAN_DEF } = await import('../../api/src/fan.mjs');
+const { oyinList, oyinGet, topics } = await import('../../api/src/sayt.mjs');
+const OYINLAR = oyinList();
+const DARSLAR = [
+  { id: 'namuna01', nm: 'Zaruriy mudofaa', set: 'jh-m03', fanN: 'Jinoyat huquqi', tags: ['3-guruh'], ts: Date.now() - 864e5, sg: [
+    { t: 'sorov', name: 'Isitish', n: 3 }, { t: 'zanjir', name: 'Viktorina', n: 10, k: 'quiz' }, { t: 'kazus', name: 'Kazus muhokamasi', n: 12, txt: 'A. kechasi uyiga bostirib kirgan B.ga pichoq bilan hujum qildi. B. o‘zini himoya qilib, A.ga og‘ir tan jarohati yetkazdi.\nSavol: B.ning harakati zaruriy mudofaa chegarasidami?' },
+    { t: 'taqdim', name: 'Taqdimot', n: 10, sl: [{ k: 't', h: 'Zaruriy mudofaa belgilari', txt: 'Tajovuz real, hozir sodir bo‘layotgan va ijtimoiy xavfli bo‘lishi kerak.' }, { k: 'q', q: 'Zaruriy mudofaa JKning qaysi moddasida?', o: ['37-modda', '38-modda', '39-modda'], c: 0 }] },
+    { t: 'ovoz', name: 'Ovoz berish', n: 2, q: 'B. aybdormi?', o: ['Ha', 'Yo‘q'] }, { t: 'ochiq', name: 'Ochiq savol', n: 3, q: 'Mudofaa chegarasidan chiqish nima?' }, { t: 'uy', name: 'Uyga vazifa', n: 10 } ] },
+];
+const FANLAR = Object.entries(FAN_DEF).map(([id, f]) => {
+  const T = topics(id);
+  return { id, n: f.n, c: f.c?.[0], st: f.st, kurs: f.k, m: T.length, q: T.reduce((a, t) => a + (t.mc?.length || 0) + (t.tn?.length || 0), 0) };
+});
+const AK = [['ai-yurist', 'Yurist uchun sun’iy intellekt', 'Texnologiya'], ['shartnoma', 'Shartnoma', 'Biznes'], ['soliq', 'Soliq', 'Biznes'], ['sud-yuristi', 'Sud yuristi', 'Amaliyot'], ['kelajak-yuristi', 'Kelajak yuristi', 'Karyera']].map(([kod, nom, yonalish]) => ({ kod, nom, yonalish, turi: 'Doyse Akademiya', tayyor: kod !== 'soliq' }));
+const stats = { n: { talaba: 18240, ustoz: 312, dars: 1460, javob: 2_140_000 }, p: { m: 49000, y: 390000, v: 149000 }, exam: '2027-03-15', fans: FANLAR };
+
+const MQ = n =>
+  Array.from({ length: n }, (_, i) => ({
+    id: 'q' + i,
+    t: 'm03',
+    q: ['Jinoyat tarkibining majburiy belgilari qaysilar?', "Qasd qilish necha turga bo'linadi?", 'Jinoiy javobgarlik qaysi yoshdan boshlanadi (umumiy qoida)?', "Ishtirokchilik shakllariga nima kirmaydi?"][i % 4],
+    o: [["Obyekt, obyektiv tomon, subyekt, subyektiv tomon", 'Faqat obyekt va subyekt', "Motiv va maqsad", 'Oqibat va sabab'], ["Ikki: to'g'ri va egri", 'Uch', "To'rt", 'Bitta'], ['16 yosh', '14 yosh', '18 yosh', '13 yosh'], ['Tashkilotchilik', 'Dalolatchilik', 'Yordamchilik', 'Yashirish (oldindan va\'da qilinmagan)']][i % 4],
+    c: 0,
+    e: "Jinoyat kodeksining tegishli moddasi bo'yicha to'g'ri javob birinchi variant.",
+    s: 'JK, 20-modda',
+  }));
+let SERT_T = null;
+const CHAT = [
+  { id: 'm1', n: 'Malika', t: 'Salom! Ertangi sinov imtihoniga kim tayyor?', ts: Date.now() - 3600e3, me: 0 },
+  { id: 'm2', n: 'Jasur', t: 'Men 54–62-moddalarni takrorlayapman 🙂', ts: Date.now() - 3000e3, me: 0 },
+  { id: 'm3', n: 'Sardor', t: 'Men ham. Kechqurun blits o‘ynaymizmi?', ts: Date.now() - 1200e3, me: 1 },
+];
+const AQ = [
+  { id: 1, type: 'single', stem: 'Jinoyat tarkibining nechta elementi bor?', payload: { options: ['2', '3', '4', '5'] } },
+  { id: 2, type: 'multi', stem: 'Qaysilari subyektiv tomon belgilari?', payload: { options: ['Ayb', 'Motiv', 'Joy', 'Maqsad'] } },
+  { id: 3, type: 'ordering', stem: 'Tartiblang', payload: { items: ['Tayyorgarlik', 'Suiqasd', 'Tamom bo‘lgan jinoyat'] } },
+  { id: 4, type: 'matching', stem: 'Moslang', payload: { left: ['Obyekt', 'Subyekt'], right: ['Ijtimoiy munosabat', 'Shaxs'] } },
+];
+const APLUS = {
+  'dars.read': () => ({ ok: 1 }),
+  'dars.start': j => (j.id === 102 ? { ok: 0, reason: 'template' } : { ok: 1, id: j.id === 3 ? 902 : 901 }),
+  'dars.join': () => ({ ok: 1, message: 'Chek admin tekshiruviga yuborildi.' }),
+  'dars.payme': () => ({ ok: 1, url: 'https://checkout.paycom.uz/test' }),
+  attempt: j => ({ ok: 1, attempt: { id: +j.id, mode: +j.id === 902 ? 'mock' : 'practice', question_ids: AQ.map(q => q.id), deadline_at: new Date(Date.now() + 5400e3).toISOString(), finished_at: +j.id === 903 ? 1 : null, correct_count: 3, scaled_score: 61, grade: 'B', breakdown: { byDoc: [{ title: 'Jinoyat kodeksi', earned: 8, max: 10 }, { title: 'JPK', earned: 4, max: 10 }] } }, questions: AQ, answers: [] }),
+  answer: j => ({ ok: 1, correct: j.q === 1 ? (j.response.index === 2) : true, answer: j.q === 1 ? { index: 2 } : j.response, explanation: 'JK 16-modda: obyekt, obyektiv tomon, subyekt, subyektiv tomon.', sourceNote: 'JK 16-m.' }),
+  finish: () => ({ ok: 1 }),
+  'mock.save': () => ({ ok: 1 }),
+  'mock.finish': () => ({ ok: 1 }),
+};
+const POST = {
+  'y9.rooms': () => ({ ok: 1, rooms: [
+    { room: '', title: 'Umumiy chat', last: { n: 'Sardor', t: CHAT.at(-1).t, ts: CHAT.at(-1).ts }, unread: 2 },
+    { room: 'g', title: '7-guruh', last: { n: 'Ustoz', t: 'Ertaga 21:00 da dars', ts: Date.now() - 7200e3 }, unread: 1 },
+    { room: 't', title: 'Adolat jamoasi', last: null, unread: 0 },
+    { room: 'f:a1', title: 'Malika R.', last: { n: 'Malika', t: 'Rahmat!', ts: Date.now() - 86400e3 * 2 }, unread: 0 },
+  ] }),
+  'y9.chat': () => ({ ok: 1, list: CHAT }),
+  'y9.say': b => (CHAT.push({ id: 'm' + (CHAT.length + 1), n: 'Sardor', t: String(b.t || ''), ts: Date.now(), me: 1 }), { ok: 1, list: CHAT }),
+  'web.ak.save': () => ({ ok: 1 }),
+  'web.ak.final': () => ({ ok: 1, ball: 85 }),
+  'web.ak.dars': () => ({ err: 'lock' }),
+  'web.ak.me': () => ({ ok: 1, daraja: { asosiy: { n: 'Asosiy', narx: 149000, t: 'Barcha darslar, testlar va sertifikat' }, optimal: { n: 'Optimal', narx: 249000, t: 'Asosiy + amaliy topshiriqlarni ustoz tekshiradi' }, ekspert: { n: 'Ekspert', narx: 449000, t: 'Optimal + ustoz bilan shaxsiy sessiya' } } }),
+  'web.ak.buy': () => ({ ok: 1, url: 'https://checkout.paycom.uz/test' }),
+  'web.ak.prog': () => ({ ok: 1, p: { 'ai-yurist': { m1d1: 90, m1d2: 80 } }, f: {}, c: {}, r: [] }),
+  'web.fans': () => (ROL === 'mehmon' ? { err: 'auth' } : { ok: 1, name: 'Sardor Aliyev', prem: 1, my: [{ fan: 'jh' }, { fan: 'fh' }], last: 'jh', staff: ROL === 'ustoz' }),
+  'web.use': () => ({ ok: 1, stok: 'S' }),
+  'web.who': () => ({ ok: 1, name: 'Sardor Aliyev', creator: ROL === 'ustoz', staff: false, admin: false, groups: [{ id: 'g1', n: 'A+ 3-guruh' }] }),
+  'v33.home': () => ({ ok: 1, xp: 4820, coins: 315, streak: { streak: 12, today: 8 }, dt: { n: 20, answered: 8 } }),
+  'me.stats': () => ({ ok: 1, place: 87, gplace: 2, total: 1840, correct: 1422, best: 21, wk: 640, rank: { name: 'Kumush', next: { name: 'Oltin', at: 6000 } }, badges: [{ b: 'f', name: 'Birinchi qadam' }] }),
+  'sert.home': () => ({ ok: 1, bestRasmiy: 72, kirgan: 1, qonunlar: [{ id: 'kons', n: 1, nom: 'Konstitutsiya', bolim: 'Asosiy', soni: { y1: 40, y2: 30, o: 70 }, best: 82 }, { id: 'jk', n: 2, nom: 'Jinoyat kodeksi', bolim: 'Asosiy', soni: { y1: 60, y2: 40, o: 100 }, best: 64 }] }),
+  'sert.test': b => {
+    const n = b.tur === 'rasmiy' ? 45 : 18;
+    const sv = Array.from({ length: n }, (_, i) => {
+      const o = i % 9 === 8;
+      return { i, tur: o ? 'o' : i % 7 === 3 ? 'y2' : 'y1', q: o ? `${i + 1}. Konstitutsiyaning qaysi moddasi so'z erkinligini kafolatlaydi? (raqam bilan)` : `${i + 1}. O'zbekiston Respublikasi Konstitutsiyasiga ko'ra, quyidagilardan qaysi biri Oliy Majlis palatalarining birgalikdagi vakolatiga kiradi?`, o: o ? null : ["Konstitutsiyaga o'zgartish kiritish", 'Hukumatni tuzish', "Sudyalarni lavozimga tayinlash", 'Prokurorni saylash'] };
+    });
+    SERT_T = sv;
+    return { ok: 1, id: 'u1', vaqt: b.tur === 'rasmiy' ? 5400 : n * 60, title: b.tur === 'rasmiy' ? 'Rasmiy formatdagi sinov' : 'Konstitutsiya', savollar: sv };
+  },
+  'sert.finish': b => {
+    const res = (SERT_T || []).map((s, i) => {
+      const a = b.javoblar?.[i];
+      if (s.tur === 'o') { const ok = String(a || '').trim() === '33'; return { i, tur: 'o', ok: ok ? 1 : 0, javob: '33-modda', sizniki: a || '', e: "Har kim fikrlash, so'z va e'tiqod erkinligi huquqiga ega.", s: 'Konstitutsiya, 33-modda' }; }
+      return { i, tur: s.tur, ok: a === 0 ? 1 : 0, c: 0, javob: s.o[0], e: "Konstitutsiyaga o'zgartish kiritish palatalarning birgalikdagi vakolatidir.", s: 'Konstitutsiya, 93-modda' };
+    });
+    const tur = {};
+    for (const x of res) { const t = (tur[x.tur] ||= { togri: 0, jami: 0 }); t.jami++; if (x.ok) t.togri++; }
+    const togri = res.filter(x => x.ok).length;
+    return { ok: 1, togri, jami: res.length, tur, res, kech: 0, xp: 2 * togri, coin: togri };
+  },
+  'dt.get': () => ({ ok: 1, d: '2026-12-11', qs: MQ(5), a: [null, null, null, null, null], done: 0 }),
+  'dt.ans': b => ({ ok: 1, a: [], right: 3, ...(b.ans ? { done: 1, res: { coins: 15, streak: 13 } } : {}) }),
+  'blitz.start': b => ({ ok: 1, sec: b.sprint ? 180 : 25, qs: MQ(b.sprint ? 20 : 10), sid: 'bz1' }),
+  'blitz.done': () => ({ ok: 1, n: 10, right: 7 }),
+  'diag.start': () => ({ ok: 1, qs: MQ(12) }),
+  'diag.finish': () => ({ ok: 1, n: 12, ok_: 8, pct: 67, level: 'B', weak: [{ t: 'm03', name: 'Jinoyat tarkibi' }, { t: 'm07', name: 'Ishtirokchilik' }] }),
+  'smart.start': () => ({ ok: 1, qs: MQ(10).map((q, i) => ({ ...q, why: i < 2 ? 'x' : i < 5 ? 'w' : undefined })) }),
+  'sert.xk': () => ({ ok: 1, qs: MQ(10) }),
+  'xk.due': () => ({ ok: 1, qs: MQ(6) }),
+  'xk.ans': () => ({ ok: 1, n: 2 }),
+  'act.add': () => ({ ok: 1 }),
+  'weak.ans': () => ({ ok: 1 }),
+  'sim.start': () => ({ ok: 1, n: 12, min: 60, qs: MQ(12).map(({ c, e, ...q }) => q) }),
+  'sim.finish': b => { const a = b.ans || []; const rev = MQ(12).map((q, i) => ({ id: q.id, c: 0, a: a[i] ?? null, e: q.e, s: q.s })); const right = rev.filter(x => x.a === 0).length; const pct = Math.round((right * 100) / 12); return { ok: 1, n: 12, right, pct, grade: pct >= 86 ? 5 : pct >= 71 ? 4 : pct >= 56 ? 3 : 2, gname: pct >= 86 ? 'a’lo' : pct >= 71 ? 'yaxshi' : pct >= 56 ? 'qoniqarli' : 'qoniqarsiz', late: 0, cert: pct >= 71 ? 'XAB12CD34' : undefined, rev }; },
+  cards: () => ({ ok: 1, fan: 'jh', cards: [{ t: 'm01', f: 'Jinoyat qonuni', b: 'Jinoyat kodeksi — jinoiy javobgarlik asoslari va jazolarni belgilovchi yagona qonun.', a: '1' }, { t: 'm01', f: 'Qonunning orqaga qaytish kuchi', b: 'Qilmishning jinoiyligini bekor qiluvchi yoki jazoni yengillashtiruvchi qonun orqaga qaytish kuchiga ega.', a: '13' }, { t: 'm03', f: 'Jinoyat tarkibi', b: 'Obyekt, obyektiv tomon, subyekt va subyektiv tomon.', s: 'Darslik, 3-mavzu' }, { t: 'm09', f: 'Zaruriy mudofaa', b: 'Tajovuzdan himoyalanishda tajovuzchiga zarar yetkazish, agar chegaradan chetga chiqilmagan bo‘lsa — jinoyat emas.', a: '37' }] }),
+  'm6.duel.rand': () => ({ ok: 1, id: 'R1', fan: 'jh', opp: { name: 'Dilnoza A.', ini: 'DA', xp: 1200, ok: 6 }, qs: MQ(10), per: 12 }),
+  'm6.duel.rand.done': b => { const me = (b.ans || []).filter(x => x === 0).length; return { ok: 1, win: me > 6 ? 1 : 0, coin: me > 6 ? 5 : 0, me, opp: 6 }; },
+  'duel.mine': () => ({ ok: 1, list: [{ id: 'D1', vs: 'Jasur T.', st: 'end', ts: Date.now() - 864e5 }, { id: 'D2', vs: '', st: 'wait', ts: Date.now() - 3600e3 }] }),
+  'duel.new': () => ({ ok: 1, id: 'D2', link: 'https://t.me/doyse_uz_bot?startapp=duel_D2' }),
+  'duel.state': b => b.id === 'D2' ? { ok: 1, me: 'a', st: 'wait', a: { name: 'Siz', n: 0, s: 0 }, b: null, now: Date.now(), per: 12, n: 10 } : b.id === 'D1' ? { ok: 1, me: 'a', st: 'end', a: { name: 'Siz', n: 10, s: 7 }, b: { name: 'Jasur T.', n: 10, s: 5 }, now: Date.now(), per: 12, n: 10, res: { a: 7, b: 5, win: 'a' }, elo: 1024 } : { ok: 1, me: 'a', st: 'run', a: { name: 'Siz', n: 0, s: 0 }, b: { name: 'Jasur T.', n: 2, s: 1 }, t0: (globalThis.T0 ||= Date.now() + 3000), now: Date.now(), per: 12, n: 10, qs: MQ(10).map(({ c, e, ...q }) => q) },
+  'duel.ans': () => ({ ok: 1, right: 1, c: 0 }),
+  'duel.cancel': () => ({ ok: 1 }),
+  'web.kz.baho': () => ({ ok: 1, jami: 72, umumiy: 'Masala to‘g‘ri qo‘yilgan, qoida aniq. Qo‘llashda ikkinchi zarbani alohida tahlil qiling.', parts: [{ k: 'masala', ball: 22, izoh: 'Aniq.' }, { k: 'qoida', ball: 20, izoh: 'JK 37-modda to‘g‘ri.' }, { k: 'qollash', ball: 14, izoh: 'Ikkinchi zarba tahlili yetarli emas.' }, { k: 'xulosa', ball: 16, izoh: 'Malaka to‘g‘ri, asos qisqa.' }] }),
+  'contest.get': () => ({ ok: 1, cid: 'C1', st: 'open', open: Date.now() - 3600e3, close: Date.now() + 7200e3, now: Date.now(), n: 22, min: 16, fmt: 'aralash', nfmt: 'klassik', my: null, t0: Date.now(), qs: [{ k: 'mc', q: 'Jinoiy javobgarlik qaysi yoshdan boshlanadi (umumiy qoida)?', o: ['16 yosh', '14 yosh', '18 yosh', '13 yosh'] }, { k: 'ts', ttl: 'Jinoyat turlari', q: 'Qasddan odam o‘ldirish', o: ['Ijtimoiy xavfi katta bo‘lmagan', 'Og‘ir', 'O‘ta og‘ir', 'Unchalik og‘ir bo‘lmagan'] }, { k: 'jf', ttl: 'Modda va mazmun', L: ['JK 37', 'JK 38', 'JK 97', 'JK 104'], R: ['Qasddan odam o‘ldirish', 'Zaruriy mudofaa', 'Badanga og‘ir shikast', 'Oxirgi zarurat'] }] }),
+  'contest.submit': () => ({ ok: 1, score: 2.5, n: 4, ms: 312000, ex: 0 }),
+  'web.live.new': () => ({ ok: 1, code: '482913' }),
+  'live.join': () => ({ ok: 1, pid: 'p1', title: 'Zaruriy mudofaa' }),
+  'live.state': b => { globalThis.LV ||= { t: Date.now() }; const e = (Date.now() - LV.t) / 1000; const ph = b.code === '111111' ? 'end' : e < 4 ? 'lobby' : 'q'; const board = [{ n: 'Siz', s: 640, ok: 1, no: 0 }, { n: 'Jasur T.', s: 820, ok: 1, no: 0 }, { n: 'Malika R.', s: 400, ok: 0, no: 1 }, { n: 'Bekzod', s: 300, ok: 0, no: 1 }]; return { ok: 1, title: 'Zaruriy mudofaa', ph, i: 0, n: 10, ends: LV.t + 24000, q: ph === 'lobby' ? null : { q: 'Zaruriy mudofaa qaysi moddada?', o: ['JK 37', 'JK 38', 'JK 39', 'JK 40'], ...(ph !== 'q' ? { c: 0, e: 'JK 37-modda.' } : {}) }, me: { s: 640, a: null, pu: { ff: 1, x2: 0, sh: 1 }, st: 1, narx: 15 }, board: board.sort((a, c) => c.s - a.s), ...(ph === 'end' ? { mine: [{ q: 'Zaruriy mudofaa qaysi moddada?', o: ['JK 37', 'JK 38'], c: 0, e: 'JK 37' }], rep: { n: 10, rows: [{ n: 'Malika R.', s: 400, f: 1, a: [] }], hard: [{ i: 3, q: 'Oxirgi zarurat chegarasi', p: 25 }] } } : {}) }; },
+  'live.ans': () => ({ ok: 1 }),
+  'live.pu': () => ({ ok: 1, cut: [2, 3] }),
+  'web.live.next': () => ({ ok: 1 }),
+  'sert.my': () => ({ ok: 1, list: [{ id: 'a', tur: 'rasmiy', qonun: null, togri: 31, jami: 45, ts: Date.now() - 864e5 }, { id: 'b', tur: 'mavzu', qonun: 'kons', nom: 'Konstitutsiya', togri: 15, jami: 18, ts: Date.now() - 3 * 864e5 }, { id: 'c', tur: 'rasmiy', qonun: 'chemp2911', togri: 28, jami: 45, ts: Date.now() - 12 * 864e5 }] }),
+  'web.play.home': () => ({ ok: 1, prem: 0, left: 2, max: 3 }),
+  'web.play': () => ({ ok: 1, left: 1, max: 3 }),
+  'web.result': () => ({ ok: 1, act: 1 }),
+  'oyin3.ord': () => ({ ok: 1, sets: [{ title: 'Voqealarni yil bo‘yicha tartiblang', items: ['BMT tashkil topdi', 'Inson huquqlari deklaratsiyasi', 'Venа konvensiyasi', 'Rim statuti'], years: [1945, 1948, 1969, 1998] }] }),
+  'dars.home': () => ({ ok: 1, tasks: [{ title: 'Jinoyat tarkibi', n: 20, deadline: Date.now() + 86400e3 }] }),
+  'ses.liga': () => ({ ok: 1, list: [{ name: 'Madina', xp: 1200 }, { name: 'Sardor', xp: 980 }, { name: 'Jasur', xp: 870 }] }),
+  'web.gt.my': () => ({ ok: 1, list: [{ id: 1, cls: '3-guruh', gid: 'jh-m01-quiz', title: 'Jinoyat tarkibi', n: 20, until: Date.now() + 2 * 864e5 }] }),
+  'web.cls.my': () => ({ ok: 1, list: ROL === 'mehmon' ? [] : [{ id: 'c1', nom: '3-guruh', fan: 'jh', ustoz: 'Aziz Karimov' }] }),
+  'web.cls.view': () => ({ ok: 1, nom: '3-guruh', rating: [{ o: 1, name: 'Madina', ball: 320 }, { o: 2, name: 'Sardor', ball: 290, me: 1 }] }),
+  'web.aplus': j =>
+    APLUS[j.x] ? APLUS[j.x](j) : j.x === 'dars.home' && ROL === 'guruhsiz' ? { ok: 1, join: { status: 'open', name: 'Sardor Aliyev', has_phone: 0, payme: 1, card: { number: '8600 1234 5678 9012', holder: 'A. Karimov', note: '' }, groups: [{ id: 7, name: 'A+ 4-guruh', teacher_name: 'Aziz Karimov', members: 18, options: [{ code: 'm1', title: '1 oy', price_uzs: 290000 }, { code: 'm3', title: '3 oy', price_uzs: 690000, list_price_uzs: 870000 }] }] } } :
+    j.x === 'dars.home'
+      ? { ok: 1, student: { group: { id: 1, name: 'A+ 3-guruh', paid_until: new Date(Date.now() + 7 * 864e5).toISOString() }, is_today: 1, topic: 'Jinoyat tarkibi', steps: [{ key: 'read', n: 1, title: 'Material o‘qish', state: 'done' }, { key: 'quiz', n: 2, title: 'Test 20 savol', state: 'todo', assignmentId: 101, chip: 'Boshlash' }, { key: 'kazus', n: 3, title: 'Kazus', state: 'todo', assignmentId: 102 }], debts: [{ id: 9, title: 'Kazus: o‘g‘irlik', sub: '2 kun kechikdi' }], rating: [{ place: 1, name: 'Madina', total: 410 }, { place: 2, name: 'Sardor', total: 380, me: 1 }], my_place: 2, past: [], material: { id: 55, topic: 'Jinoyat tarkibi', label: '11-dekabr materiali', read: 0, files: [{ title: 'Jinoyat tarkibi — konspekt', url: 'https://example.com/a.pdf' }, { title: 'Sud amaliyoti', url: '' }], key_numbers: [{ n: 'JK 14', l: 'jinoyat tushunchasi' }, { n: 'JK 16', l: 'tarkib' }] }, live: { title: 'Jonli quiz: tarkib', mine: 8, total: 10, place: 3 } } }
+      : { ok: 1, tasks: [{ id: 3, title: 'Haftalik test', question_count: 30, due_at: new Date(Date.now() + 3 * 864e5).toISOString(), done: false }], attendance: [{ day: '09.12', ok: true }, { day: '10.12', ok: false }], questions: [], paid_until: new Date(Date.now() + 7 * 864e5).toISOString() },
+  'sub.status': () => ({ ok: 1, until: Date.now() + 20 * 864e5, plans: [{ k: 'm', price: 49000, days: 30 }, { k: 'y', price: 390000, perMonth: 32500, days: 365 }], methods: { click: 1, payme: 1, stars: 1, manual: 1 } }),
+  'web.ust.me': () => (ROL === 'ustoz' ? { ok: 1, ust: { holat: 'ok', ism: 'Aziz Karimov', ish: 'TDYU' }, vip: 0, lim: { cls: 3, stud: 60 }, cls: USTCLS } : { ok: 1, ust: null }),
+  'dip.get': j => (j.d === 'ABC123' ? { ok: 1, dip: { kind: 'stud', name: 'Rahimova Madina', gr: 'JH-3', mon: '2026-11', monName: { uz: 'noyabr', ru: 'ноябрь', en: 'November' }, score: 412, team: 'Adolat', ts: Date.now() } } : { err: 'nf' }),
+  room: j => (j.room === 'AB123' ? { ok: 1, gr: 'JH-3', teams: ['Qalqon', 'Adolat', 'Lex'], ren: {}, lobby: 0 } : { err: 'room' }),
+  join: j => (!j.name ? { err: 'name' } : { ok: 1, name: j.name, team: j.team || 'Qalqon' }),
+  ans: () => ({ ok: 1 }),
+  exit: () => ({ ok: 1, n: 1 }),
+  soya: () => ({ ok: 1, o: 2 }),
+  st: () => {
+    const f = process.env.SEM_PH || 'q';
+    const base = { ok: 1, gr: 'JH-3', mid: 'm03', ph: f, stg: 'b', qi: 2, qn: 8, n: 23, teams: ['Qalqon', 'Adolat', 'Lex'], ren: {}, plan: { a: 'T', b: 'J', c: 'D', d: 'T', z: 'T' }, open: 'q17', cap: { Qalqon: 'Aliyev Sardor' }, soyaU: [], hide: {}, sv: Date.now() };
+    if (f === 'q') return { ...base, q: { id: 'q17', typ: 'mc', t: 'Zaruriy mudofaa holatida yetkazilgan zarar qachon jinoyat hisoblanmaydi?', s: 'JK 37-modda', o: ['Tajovuzga mutanosib bo‘lsa', 'Har qanday holatda', 'Faqat sudda isbotlansa', 'Politsiya ruxsat bersa'], sec: 45, left: 31000 } };
+    if (f === 'se') return { ...base, pct: 68, res: { pct: 68, t: { Qalqon: { p: 74, pts: 41, o: 1 }, Adolat: { p: 66, pts: 35, o: 1 }, Lex: { p: 51, pts: 22, o: 0 } }, mvp: { n: 'Rahimova Madina', tm: 'Adolat', pts: 12 }, pp: { 'Aliyev Sardor': [9, 3, 4, 4] } } };
+    if (f === 'vote') return base;
+    if (f === 'end') return { ...base, ended: 1, fin: { t: [{ n: 'Qalqon', p: 128 }, { n: 'Adolat', p: 117 }, { n: 'Lex', p: 90 }], mv: [{ n: 'Rahimova Madina', t: 'Adolat', k: 2 }], ps: { 'Aliyev Sardor': [14, 18, 42, 60] } } };
+    return base;
+  },
+  'web.ust.set': j => ({ ok: 1, ust: { holat: 'ok', ism: j.ism, ish: j.ish } }),
+  'web.cls.new': j => (String(j.nom || '').length < 3 ? { err: 'nom' } : !j.fan ? { err: 'fan' } : { ok: 1, cls: { id: 'newcls01', nom: j.nom, fan: j.fan, ochiq: 0, kod: 'abc777', on: 1, n: 0 } }),
+  'web.cls.set': j => ({ ok: 1, cls: { ...USTCLS.find(c => c.id === j.id), ...(j.nom ? { nom: j.nom } : {}), ...(j.on != null ? { on: j.on } : {}), ...(j.ochiq != null ? { ochiq: j.ochiq ? 1 : 0 } : {}) } }),
+  'web.cls.members': () => ({ ok: 1, list: [{ n: 1, ts: Date.now() - 9 * 864e5, name: 'Madina Rahimova' }, { n: 2, ts: Date.now() - 6 * 864e5, name: 'Sardor Aliyev' }, { n: 3, ts: Date.now() - 2 * 864e5, name: 'Jasur Tursunov' }] }),
+  'web.cls.kick': () => ({ ok: 1 }),
+  'web.cls.task.new': j => (!j.gid ? { err: 'gid' } : { ok: 1, id: 't9' }),
+  'web.cls.task.del': () => ({ ok: 1 }),
+  'web.cls.journal': () => ({ ok: 1, tasks: [{ id: 't1', title: 'Zaruriy mudofaa', gid: 'jh-m03-quiz', until: Date.now() + 2 * 864e5 }, { id: 't2', title: 'Jinoyat tarkibi', gid: 'jh-m02-quiz', until: Date.now() - 864e5 }], lives: [{ title: 'Seminar 1', ts: Date.now() - 4 * 864e5 }], rows: [{ n: 1, name: 'Madina Rahimova', t: [90, 85], l: [100], ball: 275, avg: 92 }, { n: 2, name: 'Sardor Aliyev', t: [60, null], l: [70], ball: 130, avg: 65 }, { n: 3, name: 'Jasur Tursunov', t: [null, 40], l: [null], ball: 40, avg: 40 }] }),
+  'web.cls.info': j => (j.kod === 'abc123' ? { ok: 1, nom: '3-guruh JH', fan: 'jh', ustoz: 'Aziz Karimov', n: 12 } : { err: 'kod' }),
+  'web.cls.join': j => (!j.name ? { err: 'fio', name: 'Sardor' } : { ok: 1, id: 'c1', nom: '3-guruh JH' }),
+  'web.dars.list': () => ({ ok: 1, les: DARSLAR }),
+  'web.dars.save': j => {
+    const l = { ...j.les, id: j.les?.id || 'd' + Date.now().toString(36), ts: Date.now() };
+    const i = DARSLAR.findIndex(x => x.id === l.id);
+    i < 0 ? DARSLAR.unshift(l) : (DARSLAR[i] = l);
+    return { ok: 1, les: l };
+  },
+  'web.dars.live': j => (j.end ? { ok: 1, run: { id: 'run00001', nm: 'Zaruriy mudofaa', acc: 72, n: 3, sg: 7, hard: ['Oxirgi zarurat chegarasi'], rows: [{ tg: 1, n: 'Madina', ok: 9, tot: 10, b: 95 }] } } : { ok: 1, live: { id: j.id, i: j.i, j: j.j, code: j.code, codes: j.codes, v: j.v, t0: j.t0 } }),
+  'web.dars.ans': j => (j.i === 3 ? { ok: 1, N: 12, c: [8, 3, 1] } : j.i === 4 ? { ok: 1, N: 20, c: [13, 7] } : { ok: 1, N: 3, L: [{ p: 'p1', t: 'Tajovuz xavfiga nomutanosib zarar yetkazish', n: 'Madina', st: 1 }, { p: 'p2', t: 'Himoya vositasi tajovuzdan kuchli bo‘lsa', n: 'Sardor' }] }),
+  'web.dars.votes': () => ({ ok: 1, v: [4, 9] }),
+  'web.dars.muhr': () => ({ ok: 1 }),
+  'web.dars.hw': () => ({ ok: 1, n: 1 }),
+  'web.dars.runs': j => (j.id ? { ok: 1, run: { id: j.id, nm: 'Zaruriy mudofaa', ts: Date.now() - 3600e3, tags: ['3-guruh'], acc: 72, n: 3, hard: ['Oxirgi zarurat chegarasi', 'Jinoyat tarkibi elementlari'], rows: [{ n: 'Madina', ok: 9, tot: 10, b: 95 }, { n: 'Sardor', ok: 7, tot: 10, b: 80 }, { n: 'Jasur', ok: 5, tot: 10, b: 60 }] }, tasks: [{ id: 't1', title: 'Zaruriy mudofaa — uyga', until: Date.now() + 2 * 864e5, done: [{ n: 'Madina', b: 90 }] }] } : { ok: 1, runs: [{ id: 'run00001', nm: 'Zaruriy mudofaa', ts: Date.now() - 3600e3, tags: ['3-guruh'], acc: 72, n: 3 }] }),
+  'web.dars.run.del': () => ({ ok: 1 }),
+  'web.dosye.live': j => (j.code === '222222' ? { ok: 1, nm: 'Zaruriy mudofaa', i: 4, j: 0, n: 7, sg: { t: 'ovoz', name: 'Ovoz berish', n: 2, q: 'B. aybdormi?', o: ['Ha', 'Yo‘q'] }, code: '222222', v: [0, 0], voted: false, ans: null } : j.code === '333333' ? { ok: 1, nm: 'Zaruriy mudofaa', i: 2, j: 0, n: 7, sg: { t: 'kazus', name: 'Kazus muhokamasi', n: 12, txt: 'A. kechasi uyiga bostirib kirgan B.ga pichoq bilan hujum qildi.\nSavol: B.ning harakati zaruriy mudofaa chegarasidami?' }, code: '333333', v: [2, 3], voted: false } : { ok: 1, off: 1 }),
+  'web.dosye.ans': () => ({ ok: 1 }),
+  'web.dosye.vote': () => ({ ok: 1 }),
+  'web.dosye.my': () => ({ ok: 1, runs: [{ id: 'run00001', nm: 'Zaruriy mudofaa', set: 'jh-m03', fanN: 'Jinoyat huquqi', tags: ['3-guruh'], ts: Date.now() - 3600e3, ust: 'Aziz Karimov', sgL: [{ t: 'sorov', name: 'Isitish' }, { t: 'zanjir', name: 'Viktorina' }, { t: 'kazus', name: 'Kazus muhokamasi' }, { t: 'uy', name: 'Uyga vazifa' }], b: 80, place: 2, n: 3, acc: 72, top: [{ n: 'Madina', b: 95 }, { n: 'Sardor', b: 80 }, { n: 'Jasur', b: 60 }], tasks: [{ id: 't1', gid: 'jh-m03-quiz', title: 'Zaruriy mudofaa — uyga', until: Date.now() + 2 * 864e5, open: 1, best: null, n: 0 }] }, { id: 'run00002', nm: 'Jinoyat tarkibi', fanN: 'Jinoyat huquqi', tags: [], ts: Date.now() - 9 * 864e5, ust: 'Aziz Karimov', sgL: [{ t: 'zanjir', name: 'Viktorina' }], b: 70, place: 4, n: 12, acc: 64, top: [], tasks: [{ id: 't0', gid: 'jh-m01-quiz', title: 'Tarkib — uyga', until: Date.now() - 864e5, open: 0, best: 8, n: 10 }] }] }),
+  'web.dosye.run': j => ({ ok: 1, run: { id: j.id, nm: 'Zaruriy mudofaa', b: 80, place: 2, n: 3, acc: 72, top: [{ n: 'Madina', b: 95 }, { n: 'Sardor', b: 80 }, { n: 'Jasur', b: 60 }], hard: ['Oxirgi zarurat chegarasi'] } }),
+  'ug.get': j => ({ ok: 1, id: 'u-' + j.id, gid: j.id, type: j.id === 'omad1' ? 'omad' : 'quiz', title: 'Mening testim', by: 'Sardor', set: { tm: 0, sh: 1 }, items: j.id === 'omad1' ? [{ t: 'Madina' }, { t: 'Sardor' }, { t: 'Jasur' }] : [{ q: 'Zaruriy mudofaa qaysi moddada?', o: ['37', '38', '39', '40'], c: 0, e: 'JK 37' }, { q: 'Oxirgi zarurat qaysi moddada?', o: ['37', '38', '39'], c: 1 }, { q: 'Jinoyat tarkibi nechta elementdan iborat?', o: ['2', '3', '4'], c: 2 }], top: [{ n: 'Madina', ok: 3, nn: 3 }], r: 4.5, k: 2 }),
+  'ug.res': () => ({ ok: 1 }),
+  'web.rate': () => ({ ok: 1, r: 4.6, k: 3, my: 5 }),
+  'web.ug.mine': () => ({ ok: 1, list: [{ id: 'abc123defg', title: 'Mening testim', type: 'quiz', n: 3, p: 14, r: 4.5, k: 2, st: 'wait', ts: Date.now() - 864e5 }, { id: 'xyz987kart', title: 'Atamalar', type: 'xotira', n: 8, p: 3, r: 0, k: 0, st: '', ts: Date.now() - 5 * 864e5 }] }),
+  'web.ug.stats': j => ({ ok: 1, game: { id: j.id, title: 'Mening testim', type: 'quiz', n: 3, p: 14, r: 4.5, k: 2, st: 'wait' }, rows: [{ n: 'Madina', ok: 3, nn: 3, t: Date.now() - 3600e3 }, { n: 'Jasur', ok: 2, nn: 3, t: Date.now() - 7200e3 }] }),
+  'web.ug.save': j => (String(j.g?.title || '').length < 3 ? { err: 'title' } : { ok: 1, id: j.g.id || 'new1234567', st: j.g.pub ? 'wait' : '' }),
+  'web.ug.ai': j => (j.src === 'bank' ? { ok: 1, title: 'Bazadan test', items: [{ q: 'Zaruriy mudofaa qaysi moddada?', o: ['37', '38', '39', '40'], c: 0, e: 'JK 37' }, { q: 'Oxirgi zarurat qaysi moddada?', o: ['37', '38', '39', '40'], c: 1, e: '' }, { q: 'Aqli noraso shaxs?', o: ['17', '18', '19', '20'], c: 1, e: '' }], bank: 1 } : { err: 'off' }),
+  'web.ug.del': () => ({ ok: 1 }),
+  'web.dars.del': j => (DARSLAR.splice(DARSLAR.findIndex(x => x.id === j.id) >>> 0, 1), { ok: 1 }),
+  'web.ai.ask': j => ({ ok: 1, answer: 'Namuna javob: ' + j.q, m: 'JK 14-modda', next: 'Jinoyat tarkibi elementlari qaysilar?', left: 9 }),
+};
+
+createServer((q, s) => {
+  const u = new URL(q.url, 'http://x');
+  const yoz = o => (s.writeHead(200, { 'content-type': 'application/json' }), s.end(JSON.stringify(o)));
+  if (q.method === 'GET') {
+    const a = u.searchParams.get('action');
+    if (a === 'stats') return yoz(stats);
+    if (a === 'oyinlar') return yoz({ ok: 1, list: OYINLAR });
+    if (a === 'ak') {
+      const kod = u.searchParams.get('kod');
+      if (!kod) return yoz({ ok: 1, kurslar: AK });
+      const k = AK.find(x => x.kod === kod);
+      const did = u.searchParams.get('dars');
+      if (did) return yoz(did === 'm1d1' || did === 'm1d2' ? { ok: 1, dars: { id: did, nom: did === 'm1d1' ? '1.1. Sun\'iy intellekt va huquq' : '1.2. Shartnoma tuzishda AI', daqiqa: 15, kirish: 'Bu darsda sun\'iy intellekt vositalarini yuridik amaliyotda qanday qo\'llash mumkinligini ko\'rib chiqamiz.\n\nAsosiy e\'tibor — xavfsizlik va mas\'uliyat.', bolimlar: [{ sarlavha: 'Asosiy tushuncha', matn: 'AI vositasi hujjat loyihasini tayyorlaydi, yakuniy qarorni esa yurist qabul qiladi.' }, { sarlavha: 'Amaliy qadamlar', matn: '1) Topshiriqni aniq yozing.\n2) Natijani qonun matni bilan solishtiring.\n3) Maxfiy ma\'lumotni yubormang.' }], namuna: { sarlavha: 'AI ga topshiriq', oldin: 'Shartnoma yozib ber.', keyin: 'Toshkentdagi 2 xonali kvartira uchun 1 yillik ijara shartnomasi loyihasini tuz. FK 535-moddasiga tayan, ijara haqi va kafolat pulini alohida band qil.', izoh: 'Aniq topshiriq — aniq natija.' }, tuzoq: 'AI keltirgan modda raqamlarini har doim Lex.uz da tekshiring.', eslab_qol: ['AI — yordamchi, qaror yuristda', 'Maxfiylikni saqlang'], test: [{ q: 'Yakuniy javobgarlik kimda?', o: ['Yuristda', 'AI dasturida', 'Mijozda', 'Hech kimda'] }, { q: 'AI keltirgan moddani nima qilish kerak?', o: ['Rasmiy manbada tekshirish', 'Darhol ishlatish', 'O\'chirish', 'E\'tibor bermaslik'] }] } } : { err: 'lock' });
+      return yoz(k ? { ok: 1, kurs: { kod, nom: k.nom, modullar: [1, 2, 3].map(m => ({ nom: `${m}-modul: ${['Asoslar', 'Amaliyot', 'Murakkab holatlar'][m - 1]}`, darslar: [1, 2, 3].map(d => ({ id: `m${m}d${d}`, nom: `${m}.${d}. Dars mavzusi`, daqiqa: 12 + d * 3 })) })), test_yopiq: 20 } } : { err: 'nf' });
+    }
+    if (a === 'oyin') { const g = oyinGet(u.searchParams.get('id')); return yoz(g || { err: 'id' }); }
+    return yoz({ err: 'unknown' });
+  }
+  let b = '';
+  q.on('data', c => (b += c)).on('end', () => {
+    let j = {};
+    try { j = JSON.parse(b || '{}'); } catch {}
+    const f = POST[j.a];
+    yoz(f ? f(j) : { err: 'unknown' });
+  });
+}).listen(PORT, '127.0.0.1', () => console.log(`soxta API: http://127.0.0.1:${PORT}  rol=${ROL}  (Vite: DOYSE_API=http://127.0.0.1:${PORT})`));

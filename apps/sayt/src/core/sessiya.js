@@ -1,0 +1,135 @@
+// Kim kirgan: sessiya tokeni, profil, rollar. K22 — eski sayt bilan bir xil kalit (localStorage «dy_web»), hech kim qayta kirmaydi.
+// Oqim (eski real.js bilan bir xil): token → web.fans (fanlar, Premium/VIP) → web.use(fan) → stok → v33.home (XP, tanga, seriya).
+import { api } from './api.js';
+import { initData, telegramdami } from './tg.js';
+
+const K_TOKEN = 'dy_web';
+const K_FAN = 'dy_fan';
+
+const ol = k => {
+  try {
+    return localStorage.getItem(k);
+  } catch {
+    return null;
+  }
+};
+const yoz = (k, v) => {
+  try {
+    v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v);
+  } catch {}
+};
+
+/** Hamma sahifalar o'qiydigan holat. */
+export const S = {
+  token: ol(K_TOKEN),
+  tayyor: false, // birinchi yuklash tugadimi
+  ism: '',
+  rol: 'mehmon', // mehmon | talaba | ustoz | admin
+  premium: false,
+  vip: false,
+  fanlarim: [], // [{ fan, gr, sgr }]
+  joriyFan: ol(K_FAN) || '',
+  stok: null,
+  ustoz: false, // Creator / seminar ustozi (web.who)
+  guruhlar: [], // ustoz guruhlari
+  xp: 0,
+  tanga: 0,
+  seriya: 0,
+  orin: 0,
+  uy: null, // v33.home javobi (Bugungi vazifa va boshqalar)
+};
+
+let tayyorOk;
+const tayyorP = new Promise(ok => (tayyorOk = ok));
+/** Birinchi yuklash tugashini kutadi (sahifalar kim kirganini bilib chizilsin). */
+export const tayyorKut = () => tayyorP;
+
+const tinglovchi = new Set();
+export const kuzat = f => (tinglovchi.add(f), () => tinglovchi.delete(f));
+const xabar = () => tinglovchi.forEach(f => f(S));
+
+export const kirganmi = () => !!S.token && S.rol !== 'mehmon';
+
+export async function yuklash() {
+  // Telegram ichida, kirilmagan bo'lsa: initData orqali kirish (qayta so'ramasdan)
+  if (!S.token && telegramdami() && initData()) {
+    const r = await api('web.login.init', { init: initData() });
+    if (r.token) tokenQoy(r.token);
+  }
+  if (!S.token) return tugat();
+  const f = await api('web.fans', { token: S.token });
+  if (f.err === 'auth') {
+    tokenQoy(null);
+    return tugat();
+  }
+  if (f.err) return tugat(); // tarmoq: mehmon ko'rinishida, keyin qayta urinish (visibilitychange)
+  S.ism = f.name || '';
+  S.premium = !!f.prem;
+  S.vip = !!f.vip;
+  S.fanlarim = f.my || [];
+  S.rol = f.staff ? (f.r === 'a' ? 'admin' : 'ustoz') : 'talaba';
+  const fan = (S.fanlarim.find(m => m.fan === S.joriyFan) || S.fanlarim.find(m => m.fan === f.last) || S.fanlarim[0])?.fan;
+  const [w, u] = await Promise.all([
+    api('web.who', { token: S.token }),
+    fan ? api('web.use', { token: S.token, fan }) : Promise.resolve({}),
+  ]);
+  if (w.ok) {
+    S.ustoz = !!(w.creator || w.staff);
+    S.guruhlar = w.groups || [];
+    if (w.admin) S.rol = 'admin';
+    else if (S.ustoz && S.rol === 'talaba') S.rol = 'ustoz';
+  }
+  if (u.stok) {
+    S.stok = u.stok;
+    S.joriyFan = fan;
+    const [uy, st] = await Promise.all([api('v33.home', { stok: S.stok }), api('me.stats', { stok: S.stok })]);
+    if (uy.ok) {
+      S.uy = uy;
+      S.xp = uy.xp || 0;
+      S.tanga = uy.coins || 0;
+      S.seriya = (uy.streak && (uy.streak.cur ?? uy.streak.streak)) || 0;
+    }
+    if (st.ok) S.orin = st.place || 0;
+  }
+  return tugat();
+}
+
+function tugat() {
+  S.tayyor = true;
+  tayyorOk();
+  xabar();
+  return S;
+}
+
+export function tokenQoy(t) {
+  S.token = t || null;
+  yoz(K_TOKEN, t || null);
+  if (!t) Object.assign(S, { rol: 'mehmon', ism: '', stok: null, uy: null, fanlarim: [], premium: false, vip: false });
+}
+
+export async function fanTanla(fan) {
+  S.joriyFan = fan;
+  yoz(K_FAN, fan);
+  await yuklash();
+}
+
+export async function chiqish() {
+  if (S.token) await api('web.logout', { token: S.token });
+  tokenQoy(null);
+  xabar();
+}
+
+// Boshqa oynada kirish/chiqish yoki sahifaga qaytish — holat yangilanadi (eski saytdagi 18.11 tuzatish saqlandi)
+addEventListener('storage', e => {
+  if (e.key !== K_TOKEN) return;
+  S.token = e.newValue;
+  yuklash();
+});
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState !== 'visible') return;
+  const t = ol(K_TOKEN);
+  if (t !== S.token) {
+    S.token = t;
+    yuklash();
+  }
+});

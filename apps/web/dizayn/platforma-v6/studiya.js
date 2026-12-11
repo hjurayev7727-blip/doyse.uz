@@ -1667,8 +1667,8 @@ ${
       return home();
     }
     if (DR?.g) DR = RUNS = null; // kirgach mehmon namunasi o'rniga o'zining darslari yuklanadi
-    if (guest || k === 'ariza' || !US7 || !isUst8() || (US7.ust && US7.ust.holat !== 'ok' && !WHO?.creator))
-      return _usS(a);
+    // 11.12 (Sultan: «hammaga och»): ustoz bo'lmagan foydalanuvchi ham dars tuzadi (bepul limit); faqat bloklangan ustoz yopiq
+    if (guest || k === 'ariza' || !US7 || (US7.ust?.holat === 'blok' && !WHO?.creator)) return _usS(a);
     if (WHO?.creator || WHO?.staff) tkWait8();
     if (!DR) {
       drLoad();
@@ -1720,6 +1720,9 @@ ${
     M,
     liveSet,
     route: () => route(),
+    // 11.12: yangi sayt Studiya generatori (?yarat=set|tpl|n|pre) — eski konstruktorda darsni shu tanlov bilan quradi
+    tayyor: set => !!(SES && DR?.les && TPK[set] && kinds().length && on(/^#\/ustoz/)),
+    yarat: (set, tpl, n, pre) => mk(set, TPL[tpl] ? tpl : 'toliq', n, pre),
     pult: l =>
       api({ a: 'web.live.new', token: SES, teams: 0, sets: [l.set], chain: [{ k: 'quiz', n: 1 }] }).then(r => {
         if (!r.ok) return toast(ERR[r.err] || 'Kod ochilmadi.');
