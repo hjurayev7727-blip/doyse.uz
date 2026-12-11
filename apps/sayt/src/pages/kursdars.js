@@ -35,6 +35,7 @@ export default async function kursDars({ p, path }) {
   const node = h(
     'div.sahifa.kd',
     sarlavha({ yol, nom: D.nom || darslar[i]?.nom || 'Dars', izoh: [i >= 0 && i + 1 + ' / ' + darslar.length + ' dars', D.daqiqa && D.daqiqa + ' daqiqa', tugadi && 'tugatilgan'].filter(Boolean).join(' · ') }),
+    modulQadam(kurs, did, pr?.p?.[kod] || {}, kod),
     rasmSrc ? h('figure.kd-rasm', h('img', { src: rasmSrc, alt: D.rasm.alt || '', loading: 'lazy' })) : null,
     D.kirish ? h('section.karta.kd-vaziyat', h('span.kd-teg', 'Vaziyat'), ...paragraflar(D.kirish)) : null,
     h('article.kd-maqola', ...(D.bolimlar || []).flatMap(b => [h('h2', b.sarlavha), ...paragraflar(b.matn)])),
@@ -160,4 +161,17 @@ function yopiq(kod, kurs) {
     );
   });
   return joy;
+}
+
+/** Bog'langan progress: joriy modul darslari — o'tilganlar orasidagi chiziq sariq bilan to'ladi. */
+function modulQadam(kurs, did, bitgan, kod) {
+  const m = (kurs.modullar || []).find(x => (x.darslar || []).some(d => d.id === did));
+  if (!m || m.darslar.length < 2) return null;
+  return h(
+    'nav.qadamlar.kd-qadam',
+    { 'aria-label': m.nom || 'Modul' },
+    m.darslar.map(d =>
+      h('a', { href: '/kurslar/' + kod + '/dars/' + d.id, class: d.id === did ? 'joriy' : bitgan[d.id] != null ? 'bitdi' : '', 'aria-current': d.id === did ? 'step' : null, title: d.nom }, h('span.yashir', d.nom)),
+    ),
+  );
 }

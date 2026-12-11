@@ -1,6 +1,7 @@
 // O'yin/test yaratish (/studiya/yarat, 11.12.2026): eski #/yarat va Creator «Mening o'yinlarim» o'rniga — v21-A forma uslubida.
 // 18 tur (server UTYPES), qo'lda yoki AI / Doyse bazasidan to'ldirish; saqlangach havola /u/<id>. Natijalar: /studiya/oyin/:id.
 // Server o'zgarmaydi: web.ug.save · web.ug.ai · web.ug.mine · web.ug.stats · web.ug.del · ug.get.
+import { ushlab } from '../core/harakat.js';
 import './studiya.css';
 import './imtihon.css';
 import './darsmuharrir.css';
@@ -226,18 +227,10 @@ async function natija(id) {
   const g = r.game;
   const url = location.origin + '/u/' + g.id;
   const ochir = async () => {
-    if (!confirm2()) return;
     const x = await api('web.ug.del', { token: S.token, id: g.id });
     if (x.ok) bor('/studiya?tab=mening', { almashtir: true });
   };
-  let tasdiq = false;
-  const confirm2 = () => {
-    if (tasdiq) return true;
-    tasdiq = true;
-    ochirBtn.querySelector('span').textContent = 'Rostdan o‘chirilsinmi? Yana bosing';
-    return false;
-  };
-  const ochirBtn = tugma("O'chirish", { tur: 'oq', kichik: true, onclick: ochir });
+  const ochirBtn = ushlab(tugma("Bosib turib o'chirish", { tur: 'oq', kichik: true }), ochir);
   const node = h(
     'div.sahifa',
     sarlavha({ yol, nom: g.title, izoh: [turi(g.type)[1], g.n + ' ta element', g.p + ' marta o‘ynaldi', g.k ? 'baho ' + g.r + ' (' + g.k + ')' : ''].filter(Boolean).join(' · ') }),

@@ -7,7 +7,7 @@
   justify-content: center;
   gap: 8px;
   min-height: 48px;
-  padding: 0 22px;
+  padding: 0 24px;
   border-radius: var(--r-pill);
   font-weight: 650;
   font-size: 15px;
@@ -90,20 +90,20 @@
   flex-wrap: wrap;
 }
 .sarlavha__izoh {
-  margin-top: 6px;
+  margin-top: 8px;
   color: var(--matn-2);
   max-width: 62ch;
 }
 .nonyol ol {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 8px;
   font-size: 14px;
   color: var(--matn-2);
 }
 .nonyol li + li::before {
   content: '›';
-  margin-right: 6px;
+  margin-right: 8px;
   color: var(--matn-3);
 }
 .nonyol a {
@@ -271,7 +271,7 @@
   flex: 1;
   min-width: 0;
   display: grid;
-  gap: 3px;
+  gap: 4px;
 }
 .qator__nom {
   font-weight: 600;
@@ -283,7 +283,7 @@
 .qator__meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 14px;
+  gap: 4px 16px;
   font-size: 13px;
   color: var(--matn-2);
 }
@@ -339,7 +339,7 @@
 .chip {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   flex: none;
   min-height: 40px;
   padding: 0 16px;
@@ -397,7 +397,7 @@
 }
 .vidjet {
   display: grid;
-  gap: 6px;
+  gap: 8px;
   align-content: start;
   padding: var(--s4);
   border-radius: var(--r-sm);
@@ -414,7 +414,7 @@
 .vidjet__nom {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   font-size: 13px;
   font-weight: 600;
   color: var(--matn-2);
@@ -476,7 +476,7 @@
 }
 .skelet-karta {
   display: grid;
-  gap: 10px;
+  gap: 12px;
 }
 @keyframes skelet {
   to {
@@ -553,7 +553,7 @@
 /* maydonlar */
 .maydon {
   display: grid;
-  gap: 6px;
+  gap: 8px;
 }
 .maydon label {
   font-weight: 600;
@@ -597,9 +597,9 @@
 .ichki-tab button {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   min-height: 40px;
-  padding: 0 18px;
+  padding: 0 16px;
   border-radius: var(--r-pill);
   color: var(--matn-2);
   font-weight: 600;
@@ -629,7 +629,7 @@
   .ichki-tab a,
   .ichki-tab button {
     justify-content: center;
-    padding: 0 6px;
+    padding: 0 8px;
     font-size: 13px;
     white-space: normal;
     text-align: center;
@@ -647,7 +647,7 @@
   opacity: 0;
   pointer-events: none;
   max-width: min(92vw, 420px);
-  padding: 14px 20px;
+  padding: 16px 20px;
   border-radius: var(--r-sm);
   background: var(--kok);
   color: #fff;
@@ -766,14 +766,14 @@
 .xizmat__meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 18px;
+  gap: 8px 16px;
   font-size: 14px;
   color: var(--matn-2);
 }
 .xizmat__meta li {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
 }
 .xizmat__amal {
   display: flex;
@@ -837,7 +837,7 @@
 /* rasmli kartalar qatori */
 .rk-qator {
   display: flex;
-  gap: 14px;
+  gap: 16px;
   margin: 0;
   padding: 0 0 4px;
   list-style: none;
@@ -896,7 +896,7 @@
   line-height: 1.25;
 }
 .rk-qator--kichik {
-  gap: 9px;
+  gap: 8px;
 }
 .rk-qator--kichik .rk {
   width: 76px;
@@ -945,13 +945,13 @@
 /* soha kartalari 3×2 */
 .sz-tor {
   display: grid;
-  gap: 22px;
+  gap: 24px;
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 .sz {
   position: relative;
   min-height: 220px;
-  padding: 22px 22px 18px;
+  padding: 24px 24px 16px;
   border-radius: 18px;
   background: var(--yuza);
   box-shadow: var(--soya);
@@ -967,7 +967,7 @@
   padding: 0;
   list-style: none;
   display: grid;
-  gap: 10px;
+  gap: 12px;
 }
 .sz__ruy li {
   position: relative;
@@ -1029,10 +1029,10 @@
 .omq {
   display: grid;
   grid-template-columns: 46px minmax(0, 1fr) auto;
-  gap: 14px;
+  gap: 16px;
   align-items: center;
   min-height: 64px;
-  padding: 9px 4px;
+  padding: 8px 4px;
   border-radius: 14px;
   color: var(--matn);
 }
@@ -1062,7 +1062,7 @@
 .omq__meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 14px;
+  gap: 4px 16px;
   font-size: 12.5px;
   color: var(--matn-3);
 }
@@ -1082,7 +1082,7 @@
   overflow: hidden;
   display: grid;
   gap: var(--s5);
-  padding: 26px 34px 26px;
+  padding: 24px 32px 24px;
   border-radius: 22px;
   background: var(--kok) var(--bb-rasm) center 40% / cover no-repeat;
   color: #fff;
@@ -1097,7 +1097,7 @@
 .bb__yol ol {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 8px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -1106,7 +1106,7 @@
 }
 .bb__yol li + li::before {
   content: '›';
-  margin-right: 6px;
+  margin-right: 8px;
 }
 .bb__yol a {
   color: rgba(255, 255, 255, 0.85);
@@ -1114,7 +1114,7 @@
 .bb__ust {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) auto;
-  gap: 30px;
+  gap: 32px;
   align-items: center;
 }
 .bb__nom h1 {
@@ -1123,7 +1123,7 @@
   letter-spacing: -0.02em;
 }
 .bb__nom p {
-  margin-top: 6px;
+  margin-top: 8px;
   color: rgba(255, 255, 255, 0.85);
   font-size: 16px;
 }
@@ -1152,7 +1152,7 @@
 }
 .bb__vid {
   display: grid;
-  gap: 6px;
+  gap: 8px;
   justify-items: start;
   min-width: 170px;
 }
@@ -1167,7 +1167,7 @@
 }
 @media (max-width: 1023px) {
   .bb {
-    padding: 18px 16px 16px;
+    padding: 16px 16px 16px;
     border-radius: 18px;
     gap: var(--s4);
   }

@@ -35,7 +35,7 @@
 }
 .jl-sovga {
   display: inline-flex;
-  gap: 6px;
+  gap: 8px;
   align-items: center;
   color: var(--sariq-bos) !important;
   font-weight: 600;
@@ -54,7 +54,7 @@
   list-style: none;
 }
 .jl-ismlar li {
-  padding: 6px 14px;
+  padding: 8px 16px;
   border-radius: var(--r-pill);
   background: var(--sariq-och);
   font-weight: 600;
@@ -62,7 +62,7 @@
 }
 .jl-ismlar--katta li {
   font-size: 20px;
-  padding: 10px 20px;
+  padding: 12px 20px;
 }
 .jl-pu {
   display: grid;
@@ -128,7 +128,7 @@
   grid-template-columns: 32px 1fr auto auto;
   gap: var(--s3);
   align-items: center;
-  padding: 10px var(--s4);
+  padding: 12px var(--s4);
   border-top: 1px solid var(--chiziq);
 }
 .jl-jadval li:first-child {
@@ -166,7 +166,7 @@
   gap: var(--s2);
   align-items: center;
   min-height: 48px;
-  padding: 6px 12px;
+  padding: 8px 12px;
   cursor: pointer;
 }
 .jl-mavzu:hover {

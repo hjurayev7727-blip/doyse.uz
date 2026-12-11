@@ -1,7 +1,7 @@
 /* O'yinlar, Kurslar, Studiya, Profil, Tariflar, O'yin oynasi — umumiy bo'lim uslublari */
 .oyin-karta {
   display: grid;
-  gap: 6px;
+  gap: 8px;
   padding: 12px;
   border-radius: var(--r);
   background: var(--yuza);
@@ -111,7 +111,7 @@
 }
 .studiya-tur {
   display: grid;
-  gap: 6px;
+  gap: 8px;
   color: var(--matn);
   transition: transform var(--tez), box-shadow var(--tez);
 }
@@ -180,7 +180,7 @@
 }
 .tarif ul {
   margin: var(--s2) 0 var(--s4);
-  padding-left: 18px;
+  padding-left: 16px;
   color: var(--matn-2);
 }
 .oyna-ramka {
@@ -314,7 +314,7 @@
 }
 .fan-karta__belgilar {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   flex-wrap: wrap;
   margin-top: 4px;
 }
@@ -354,7 +354,7 @@
 }
 .kurs-bosh__prog {
   display: grid;
-  gap: 6px;
+  gap: 8px;
   max-width: 360px;
 }
 .kurs-darslar {

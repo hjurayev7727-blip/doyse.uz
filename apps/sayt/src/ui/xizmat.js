@@ -13,7 +13,7 @@ export function xizmatSahifa({ yol, nom, tavsif, rasm, ikonka = 'yana', vaqt, sa
     sarlavha({ yol, nom }),
     h(
       'section.xizmat__bosh.karta',
-      rasm ? h('img.xizmat__rasm', { src: rasm, alt: '', width: 220, height: 150, decoding: 'async' }) : h('span.xizmat__ikon', ikon(ikonka, { o: 34 })),
+      rasm ? h('img.xizmat__rasm', { src: rasm, alt: '', width: 220, height: 150, decoding: 'async', loading: 'eager' }) : h('span.xizmat__ikon', ikon(ikonka, { o: 34 })),
       h(
         'div.xizmat__matn',
         tavsif && h('p', tavsif),

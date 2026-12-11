@@ -52,9 +52,9 @@
 .imt-soat {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   height: 40px;
-  padding: 0 14px;
+  padding: 0 16px;
   border-radius: var(--r-pill);
   background: var(--sariq-och);
   color: var(--ustida-sariq);
@@ -69,7 +69,7 @@
 .imt-xarita-tugma {
   display: none;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   height: 40px;
   padding: 0 12px;
   border: 1px solid var(--chiziq);
@@ -132,7 +132,7 @@
 .imt-teg {
   font-size: 12px;
   font-weight: 600;
-  padding: 4px 10px;
+  padding: 4px 12px;
   border-radius: var(--r-pill);
   background: var(--yuza-2);
   color: var(--matn-2);
@@ -141,7 +141,7 @@
   margin-left: auto;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   min-height: 36px;
   padding: 0 12px;
   border: 1px solid var(--chiziq);
@@ -174,7 +174,7 @@
   gap: var(--s3);
   width: 100%;
   min-height: 52px;
-  padding: 12px 14px;
+  padding: 12px 16px;
   border: 1.5px solid var(--chiziq);
   border-radius: var(--r-sm);
   background: var(--yuza);
@@ -219,7 +219,7 @@
 }
 .imt-ochiq {
   width: 100%;
-  padding: 12px 14px;
+  padding: 12px 16px;
   border: 1.5px solid var(--chiziq);
   border-radius: var(--r-sm);
   font: inherit;
@@ -266,7 +266,7 @@
 .imt-xarita__panjara {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
-  gap: 6px;
+  gap: 8px;
 }
 .imt-n {
   display: inline-grid;
@@ -307,7 +307,7 @@ i.imt-n {
   margin: var(--s4) 0 0;
   padding: 0;
   display: grid;
-  gap: 6px;
+  gap: 8px;
   font-size: 13px;
   color: var(--matn-2);
 }
@@ -416,7 +416,7 @@ i.imt-n {
   display: flex;
   justify-content: space-between;
   gap: var(--s2);
-  padding: 10px 12px;
+  padding: 12px 12px;
   border-radius: var(--r-xs);
   background: var(--yuza-2);
   font-size: 14px;
@@ -424,7 +424,7 @@ i.imt-n {
 .imt-ball__mukofot {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   font-weight: 600;
   color: var(--diqqat);
   margin: 0;
@@ -491,7 +491,7 @@ i.imt-n {
   color: var(--xato);
 }
 .imt-tahlil__ichi p {
-  margin: 0 0 6px;
+  margin: 0 0 8px;
   line-height: 1.5;
 }
 .imt-tahlil__savol {
@@ -511,7 +511,7 @@ i.imt-n {
 .imt-tahlil__modda {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   font-size: 13px;
   color: var(--havola);
 }
@@ -611,12 +611,12 @@ i.imt-n {
   padding: var(--s4);
   border-radius: var(--r-sm);
   display: grid;
-  gap: 6px;
+  gap: 8px;
 }
 .imt-fikr strong {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
 }
 .imt-fikr p {
   margin: 0;
@@ -667,7 +667,7 @@ i.imt-n {
 }
 .kart-tanlov {
   display: grid;
-  gap: 6px;
+  gap: 8px;
   max-width: 480px;
   font-weight: 600;
   font-size: 14px;
@@ -711,7 +711,7 @@ i.imt-n {
 }
 .kart-karta__manba {
   display: inline-flex;
-  gap: 6px;
+  gap: 8px;
   align-items: center;
   color: var(--matn-2);
   font-size: 13px;
@@ -844,7 +844,7 @@ i.imt-n {
   letter-spacing: 0.04em;
 }
 .kz-snap__q p {
-  margin: 6px 0 0;
+  margin: 8px 0 0;
 }
 .kz-och {
   display: grid;
@@ -883,7 +883,7 @@ i.imt-n {
 }
 .kiritma--kichik {
   height: 40px;
-  padding: 0 10px;
+  padding: 0 12px;
   font-size: 14px;
 }
 .kz-matn {
@@ -904,7 +904,7 @@ i.imt-n {
 .kz-qulf__r {
   display: grid;
   gap: 4px;
-  padding-left: 18px;
+  padding-left: 16px;
   color: var(--matn-2);
 }
 .kz-qulf__r small {
@@ -913,7 +913,7 @@ i.imt-n {
 }
 .kz-progress {
   display: grid;
-  gap: 6px;
+  gap: 8px;
   color: var(--matn-2);
   font-size: 14px;
 }
@@ -926,7 +926,7 @@ i.imt-n {
   padding-left: 20px;
 }
 .kz-savollar p {
-  margin: 0 0 6px;
+  margin: 0 0 8px;
 }
 .kz-javob {
   display: flex;
@@ -1067,7 +1067,7 @@ i.imt-n {
 .yr-el__n {
   font-weight: 600;
   color: var(--matn-2);
-  padding-top: 10px;
+  padding-top: 12px;
   text-align: center;
 }
 .yr-el__ichi {
@@ -1171,7 +1171,7 @@ i.imt-n {
 .jd th,
 .jd td {
   text-align: left;
-  padding: 10px var(--s2);
+  padding: 12px var(--s2);
   border-top: 1px solid var(--chiziq);
 }
 .jd th {
@@ -1225,13 +1225,13 @@ i.imt-n {
 
 /* Kurs darsi (kursdars.js) */
 .kd { max-width: 820px; }
-.kd > section, .kd > article, .kd > figure, .kd > nav { margin-top: 16px; }
 .kd-rasm { margin: 16px 0 0; border-radius: 12px; overflow: hidden; background: var(--yuza-2); }
 .kd-rasm img { display: block; width: 100%; height: auto; }
 .kd-teg { display: inline-block; font-size: 12px; font-weight: 600; color: var(--sariq-bos); background: var(--sariq-och); border-radius: 6px; padding: 2px 8px; margin-bottom: 8px; }
-.kd-vaziyat p, .kd-tuzoq p { margin: 6px 0 0; }
+.kd-vaziyat p, .kd-tuzoq p { margin: 8px 0 0; }
 .kd-maqola h2 { font-size: 20px; margin: 24px 0 8px; }
-.kd-maqola p { margin: 0 0 10px; line-height: 1.65; color: var(--matn); }
+.kd-maqola h2:first-child { margin-top: 0; }
+.kd-maqola p { margin: 0 0 12px; line-height: 1.65; color: var(--matn); }
 .kd-ikki { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .kd-ikki .karta { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
 .kd-ikki small { font-size: 12px; font-weight: 600; color: var(--matn-3); text-transform: uppercase; letter-spacing: .04em; }
@@ -1240,10 +1240,10 @@ i.imt-n {
 .kd-tuzoq { border-left: 4px solid var(--xato); }
 .kd-tuzoq strong { color: var(--xato); }
 .kd-savollar { display: flex; flex-direction: column; gap: 12px; }
-.kd-savol p { margin: 0 0 10px; }
+.kd-savol p { margin: 0 0 12px; }
 .kd-nav { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-bottom: 24px; }
-.kd-yopiq h2 { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; }
-.kd-darajalar { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 14px 0 6px; }
-.kd-darajalar .karta { border: 1px solid var(--chiziq); display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.kd-yopiq h2 { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; }
+.kd-darajalar { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 16px 0 8px; }
+.kd-darajalar .karta { border: 1px solid var(--chiziq); display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
 .kd-darajalar p { margin: 0; }
 @media (max-width: 720px) { .kd-ikki { grid-template-columns: 1fr; } .kd-maqola h2 { font-size: 18px; } }

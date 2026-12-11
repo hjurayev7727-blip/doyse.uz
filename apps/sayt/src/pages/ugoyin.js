@@ -2,7 +2,7 @@
 // Server o'zgarmaydi: ug.get (o'yin), ug.res (natija → muallif jadvali, ustoz topshirig'i), web.rate (baho).
 import './imtihon.css';
 import { h, mount } from '../core/dom.js';
-import { api } from '../core/api.js';
+import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { sarlavha, bosh, tugma, kirishKerak } from '../ui/komponent.js';
 import { o_ynat } from './oyin.js';
@@ -85,10 +85,13 @@ function baho(g) {
   const qator = h('div.ug-baho', h('span', 'Baholang:'));
   for (let v = 1; v <= 5; v++)
     qator.append(
-      h('button.imt-v.kiritma--kichik', { type: 'button', 'aria-label': v + ' ball', onclick: async e => {
+      h('button.imt-v.kiritma--kichik', { type: 'button', 'aria-label': v + ' ball', onclick: async () => {
+        // optimistic UI: rahmat darhol, o'rtacha baho server javobidan keyin qo'shiladi
+        const izoh = h('span', 'Rahmat! Bahoingiz: ' + v);
+        mount(qator, izoh);
         const r = await api('web.rate', { token: S.token, id: g.id, v });
-        if (r.ok) mount(qator, h('span', 'Rahmat! O‘rtacha baho: ' + r.r));
-        else e.target.disabled = true;
+        if (r.ok) izoh.textContent = 'Rahmat! O‘rtacha baho: ' + r.r;
+        else mount(qator, h('span.kichik', 'Baho saqlanmadi: ' + xatoMatni(r.err)));
       } }, String(v)),
     );
   joy.append(qator);

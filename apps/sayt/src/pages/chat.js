@@ -118,12 +118,22 @@ function suhbat(xona) {
     if (!t || band) return;
     band = true;
     holat.textContent = '';
+    // optimistic UI: xabar server javobidan oldin ko'rinadi; xato bo'lsa — qaytariladi
+    matn.value = '';
+    ro.querySelector('.chat-bosh')?.remove();
+    const vaqtli = h('div.xab.xab--men.xab--ketmoqda', h('span.xab__matn', t), h('small.xab__vaqt', 'yuborilmoqda…'));
+    ro.append(vaqtli);
+    ro.scrollTop = ro.scrollHeight;
     const r = await api('y9.say', { stok: S.stok, room: xona.room, t });
     band = false;
     if (r.ok) {
-      matn.value = '';
+      oxirgi = '';
       chiz(r.list || [], true);
-    } else holat.textContent = ERR[r.err || r.e] || xatoMatni(r.err || r.e);
+    } else {
+      vaqtli.remove();
+      if (!matn.value) matn.value = t;
+      holat.textContent = ERR[r.err || r.e] || xatoMatni(r.err || r.e);
+    }
   }
   const bolim = h(
     'section.chat-ong',

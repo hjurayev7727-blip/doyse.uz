@@ -31,7 +31,7 @@
 .sert-holat__nom {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   font-size: 13px;
   font-weight: 600;
   color: rgba(255, 255, 255, 0.78);
@@ -75,7 +75,7 @@
   font: 700 14px/1 var(--f-sarlavha);
 }
 .qonun .progress {
-  margin-top: 6px;
+  margin-top: 8px;
   max-width: 320px;
   height: 6px;
 }

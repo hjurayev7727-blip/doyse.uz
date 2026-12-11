@@ -97,7 +97,7 @@ async function kursSahifa(L, kod) {
 
   const bosh_ = h(
     'section.kurs-bosh',
-    h('img.kurs-bosh__rasm', { src: k.rasm, alt: '', width: 480, height: 270, decoding: 'async', onerror: e => e.target.remove() }),
+    h('img.kurs-bosh__rasm', { src: k.rasm, alt: '', width: 480, height: 270, decoding: 'async', loading: 'eager', onerror: e => e.target.remove() }),
     h(
       'div.kurs-bosh__matn',
       h('span.kichik', k.yonalish + ' · ' + k.ustoz),

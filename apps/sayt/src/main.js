@@ -5,6 +5,8 @@ import './styles/tokens.css';
 import './styles/asos.css';
 import './styles/qobiq.css';
 import './styles/komponent.css';
+import './styles/harakat.css';
+import { harakatlar } from './core/harakat.js';
 
 import { h, mount } from './core/dom.js';
 import { yol, boshla, bor } from './core/router.js';
@@ -114,6 +116,7 @@ async function ishga() {
   if (tema === 'kun' || tema === 'tun') document.documentElement.dataset.tema = tema;
   await tgBoshlash();
   asosiy = qobiqYasash(document.getElementById('app'));
+  harakatlar(asosiy);
   await kirishgaQaytish(); // Telegram/Google kirishdan qaytgan bo'lsa — tokenni oladi
   let birinchi = true;
   kuzat(() => {

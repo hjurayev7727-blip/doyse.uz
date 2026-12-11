@@ -19,14 +19,14 @@
 .fan-bosh__meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 18px;
+  gap: 8px 16px;
   color: var(--matn-2);
   font-size: 14px;
 }
 .fan-bosh__meta li {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
 }
 @media (max-width: 559px) {
   .fan-bosh__rasm {
@@ -49,7 +49,7 @@
   display: flex;
   align-items: center;
   gap: var(--s4);
-  padding: 14px var(--s5);
+  padding: 16px var(--s5);
 }
 .mavzu + .mavzu {
   border-top: 1px solid var(--chiziq);
@@ -76,7 +76,7 @@
 }
 .mavzu__amal {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   flex: none;
 }
 @media (max-width: 719px) {

@@ -27,6 +27,11 @@ export function h(sel, attrs, ...kids) {
     else if (k === 'html') throw new Error('h(): html ruxsat etilmagan — matnni bola sifatida bering');
     else el.setAttribute(k, v === true ? '' : String(v));
   }
+  // ekran pastidagi rasmlar kechikib yuklanadi (lazy-load); birinchi ekrandagilar uchun loading:'eager' bering
+  if (tag === 'img') {
+    if (!el.hasAttribute('loading')) el.setAttribute('loading', 'lazy');
+    if (!el.hasAttribute('decoding')) el.setAttribute('decoding', 'async');
+  }
   append(el, kids);
   return el;
 }

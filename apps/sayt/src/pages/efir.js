@@ -2,6 +2,7 @@
 // Bosqichlar ketma-ket: o'yin/so'rov — zanjir xonasi (/doska/:kod?dars=), nazorat va seminar — savol-javob xonasi,
 // kazus (ovoz: Ayblov/Himoya), metodika, video, qoidalar, taqdimot (slayd + savol), javob turlari (ochiq, ovoz, bulut, belgi, jadval).
 // Talabalar bitta kod bilan telefonda ulanadi (/jonli/:kod). Server o'zgarmaydi: web.dars.list/live/ans/muhr/votes/hw/del, web.live.new, live.state.
+import { ushlab } from '../core/harakat.js';
 import './darsmuharrir.css';
 import './imtihon.css';
 import './jonli.css';
@@ -289,7 +290,7 @@ function doska(l, EF) {
       h('div.ef-sar__nom', h('small', EF.i + 1 + ' / ' + l.sg.length + ' · ' + (TURLAR[x.t]?.[0] || x.t)), h('strong', l.nm)),
       timed() ? h('div.ef-soat-q', soat, tugma(EF.run ? 'Pauza' : 'Taymer', { tur: 'oq', kichik: true, onclick: () => ((EF.run = !EF.run), EF.run && (EF.t0 = Date.now()), chiz()) })) : null,
       tugma('To‘liq ekran', { tur: 'oq', kichik: true, onclick: () => (document.fullscreenElement ? document.exitFullscreen() : ildiz.requestFullscreen?.()) }),
-      oxirgi ? null : tugma('Yakunlash', { tur: 'oq', kichik: true, onclick: () => yakunla(false) }),
+      oxirgi ? null : ushlab(tugma('Yakunlash', { tur: 'oq', kichik: true }), () => yakunla(true), { matn: 'Qolgan bosqichlar o‘tkazib yuboriladi — bosib turing' }),
     );
     soat.textContent = qoldi();
     mount(rels, l.sg.map((y, i) => h('button.ef-rel' + (i === EF.i ? '.ef-rel--faol' : i < EF.i ? '.ef-rel--otdi' : ''), { type: 'button', 'aria-current': i === EF.i ? 'step' : null, onclick: () => go(i) }, h('span', String(i + 1)), h('b', y.name))));

@@ -31,7 +31,18 @@ export function kodForma({ ixcham = false, qiymat = '' } = {}) {
     placeholder: ixcham ? 'Masalan: 482913' : '······',
     'aria-label': "Seminar yoki jonli o'yin kodi",
     value: qiymat,
+    oninput: () => jonli(),
   });
+  // jonli tekshiruv (real-time input feedback): yozayotganda turi va qolgan belgilar ko'rinadi
+  const izoh = h('p.kiritma-izoh', { 'aria-live': 'polite' });
+  const jonli = () => {
+    const v = inp.value.replace(/\s/g, '');
+    const k = kodTur(v);
+    const holat = k.tur ? 'ok' : '';
+    inp.dataset.holat = holat;
+    izoh.dataset.holat = holat;
+    izoh.textContent = !v ? '' : k.tur === 'jonli' ? "✓ Jonli o'yin kodi" : k.tur ? '✓ Seminar kodi' : /^\d+$/.test(v) ? 'Jonli o‘yin: yana ' + Math.max(0, 6 - v.length) + ' ta raqam' : 'Seminar: 5 ta belgi';
+  };
   return h(
     'form.kod-forma',
     {
@@ -52,6 +63,7 @@ export function kodForma({ ixcham = false, qiymat = '' } = {}) {
     },
     inp,
     h('button.btn.btn--sariq', { type: 'submit', class: ixcham ? 'btn--kichik' : '' }, 'Kirish'),
+    ixcham ? null : izoh,
   );
 }
 

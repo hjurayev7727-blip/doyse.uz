@@ -9,7 +9,7 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  padding: 34px 34px 26px;
+  padding: 32px 32px 24px;
   border-radius: 22px;
   background: var(--kok) url(/rasm/kampus/bosh.webp) center 40% / cover no-repeat;
   color: #fff;
@@ -24,7 +24,7 @@
 .uy-hero__ust {
   display: grid;
   grid-template-columns: minmax(0, 300px) minmax(0, 1fr) auto;
-  gap: 30px;
+  gap: 32px;
   align-items: center;
 }
 .uy-hero__salom small {
@@ -68,7 +68,7 @@
 }
 .uy-hero__vid {
   display: grid;
-  gap: 6px;
+  gap: 8px;
   justify-items: start;
   color: #fff;
   min-width: 200px;
@@ -86,7 +86,7 @@
   font: 800 34px/1.1 var(--f-sarlavha);
 }
 .uy-hero__kartalar {
-  margin-top: 34px;
+  margin-top: 32px;
 }
 .uy-hero__kichik {
   display: none;
@@ -155,7 +155,7 @@
 }
 .uy-rk__matn {
   display: grid;
-  gap: 6px;
+  gap: 8px;
 }
 .uy-rk__matn small {
   color: var(--sariq);
@@ -203,7 +203,7 @@
 @media (max-width: 1023px) {
   .uy-hero {
     margin: 0 -16px;
-    padding: calc(var(--top-h) + env(safe-area-inset-top) + 18px) 16px 76px;
+    padding: calc(var(--top-h) + env(safe-area-inset-top) + 16px) 16px 76px;
     border-radius: 0 0 28px 28px;
     background-image: url(/rasm/kampus/bosh-tik.webp);
     background-position: center 30%;
@@ -228,13 +228,13 @@
   }
   .uy-hero__kichik {
     display: block;
-    margin-top: 14px;
+    margin-top: 16px;
   }
   .uy-vid {
     display: block;
     position: relative;
     z-index: 2;
-    margin-top: -58px;
+    margin-top: -56px;
   }
   .uy-vid__bosh {
     display: flex;
@@ -242,7 +242,7 @@
     align-items: center;
   }
   .uy-vid__bosh h2 {
-    padding: 8px 14px;
+    padding: 8px 16px;
     border-radius: var(--r-pill);
     background: rgba(255, 255, 255, 0.86);
     -webkit-backdrop-filter: var(--blur);
@@ -258,7 +258,7 @@
   }
   .uy-vid__qator {
     display: flex;
-    gap: 10px;
+    gap: 12px;
     margin: 12px -16px 0;
     padding: 0 16px 4px;
     overflow-x: auto;
@@ -271,7 +271,7 @@
     display: grid;
     gap: 12px;
     align-content: start;
-    padding: 12px 14px;
+    padding: 12px 16px;
     border-radius: 16px;
     background: var(--yuza);
     box-shadow: var(--soya);
@@ -308,7 +308,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
+    gap: 12px;
     height: 50px;
     margin-top: var(--s4);
     border-radius: var(--r-pill);
@@ -321,7 +321,7 @@
     text-decoration: none;
   }
   .uy-hero + .uy-pill {
-    margin-top: -26px;
+    margin-top: -24px;
     position: relative;
     z-index: 2;
   }

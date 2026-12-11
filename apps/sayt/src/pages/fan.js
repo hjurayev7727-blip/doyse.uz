@@ -41,7 +41,7 @@ export default async function fanSahifa({ p }) {
 
   const bosh_ = h(
     'header.fan-bosh',
-    h('img.fan-bosh__rasm', { src: muqova(f.id), alt: '', width: 160, height: 160, decoding: 'async' }),
+    h('img.fan-bosh__rasm', { src: muqova(f.id), alt: '', width: 160, height: 160, decoding: 'async', loading: 'eager' }),
     h(
       'div.fan-bosh__matn',
       sarlavha({ yol: [{ nom: 'Fanlar', url: '/fanlar' }, { nom: f.n }], nom: f.n }),

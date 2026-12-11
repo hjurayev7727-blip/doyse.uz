@@ -1,5 +1,6 @@
 // O'tkazilgan darslar natijasi (/studiya/natija[/:id], 11.12.2026): eski Creator «Natijalar» va doskadagi yakun oynasi o'rniga.
 // Server o'zgarmaydi: web.dars.runs (ro'yxat / bitta), web.dars.run.del.
+import { ushlab } from '../core/harakat.js';
 import './darsmuharrir.css';
 import './imtihon.css';
 import './jonli.css';
@@ -55,15 +56,9 @@ async function bitta(id) {
   const yol = [...YOL, { nom: 'Natijalar', url: '/studiya/natija' }];
   if (r.err) return { title: 'Natija', node: h('div.sahifa', sarlavha({ yol, nom: 'Natija topilmadi' }), xato(r.err)) };
   const run = r.run;
-  let tasdiq = false;
-  const ochir = tugma("O'chirish", {
-    tur: 'oq',
-    kichik: true,
-    onclick: async () => {
-      if (!tasdiq) return ((tasdiq = true), (ochir.querySelector('span').textContent = 'Rostdan o‘chirilsinmi? Yana bosing'));
-      const x = await api('web.dars.run.del', { token: S.token, id });
-      if (x.ok) bor('/studiya/natija', { almashtir: true });
-    },
+  const ochir = ushlab(tugma("Bosib turib o'chirish", { tur: 'oq', kichik: true }), async () => {
+    const x = await api('web.dars.run.del', { token: S.token, id });
+    if (x.ok) bor('/studiya/natija', { almashtir: true });
   });
   const rows = run.rows || [];
   const node = h(
