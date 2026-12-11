@@ -321,7 +321,7 @@ function natijaEkran(t, A, r, tur) {
         r.kech ? h('p.imt-ogoh', 'Javoblar vaqt tugagandan keyin yuborildi.') : null,
         turlar.length > 1 && h('ul.imt-ball__tur', turlar.map(([k, v]) => h('li', h('span', TUR_NOM[k] || k), h('strong', v.togri + ' / ' + v.jami)))),
         (r.xp || r.coin) && h('p.imt-ball__mukofot', ikon('yulduz', { o: 16 }), '+' + (r.xp || 0) + ' XP · +' + (r.coin || 0) + ' coin'),
-        h('div.imt-ball__amal', qayta && tugma('Qayta topshirish', { href: qayta, ikonka: 'strelka' }), tugma('Xatolar ustida ishlash', { href: '/sertifikat/aqlli', tur: 'oq' }), tugma('Sertifikatga qaytish', { href: '/sertifikat', tur: 'oq' })),
+        h('div.imt-ball__amal', qayta && tugma('Qayta topshirish', { onclick: () => bor(qayta, { qayta: true }), ikonka: 'strelka' }), tugma('Xatolar ustida ishlash', { href: '/sertifikat/aqlli', tur: 'oq' }), tugma('Sertifikatga qaytish', { href: '/sertifikat', tur: 'oq' })),
       ),
     ),
     h('section.karta.imt-tahlil-blok', h('div.imt-tahlil-bosh', h('h2.h3', 'Savollar tahlili'), h('label.imt-filtr', faqatXato, 'Faqat xatolar')), royxat),

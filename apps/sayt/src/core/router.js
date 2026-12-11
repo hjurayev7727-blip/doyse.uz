@@ -49,8 +49,8 @@ export function boshla(fn) {
 const STATIK = /^\/(panel|doska|shtab|od|r|diploma|maxfiylik|shartlar|talaba|legacy|api)(\/|\.html|$)/;
 const ichki = p => !STATIK.test(p) && !/\.[a-z0-9]{2,5}$/i.test(p);
 
-export function bor(url, { almashtir = false, jim = false } = {}) {
-  if (url === location.pathname + location.search + location.hash) return;
+export function bor(url, { almashtir = false, jim = false, qayta = false } = {}) {
+  if (!qayta && url === location.pathname + location.search + location.hash) return;
   history[almashtir ? 'replaceState' : 'pushState'](null, '', url);
   if (!jim) ishla(); // jim: faqat manzil satri yangilanadi (masalan, qidiruv so'zi)
 }

@@ -6,7 +6,7 @@ import { h } from '../core/dom.js';
 import { kirganmi } from '../core/sessiya.js';
 import { sarlavha, kirishKerak } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
-import { orqaga } from '../core/router.js';
+import { orqaga, bor } from '../core/router.js';
 
 // O'yinlar katalogidagi mashq turlari → eski sahifalar
 const MASHQ = { blits: 'mashq-blits', aqlli: 'mashq-aqlli', diagnostika: 'mashq-diag', kartochka: 'kartochka', imtihon: 'mashq-imtihon', duel: 'duel', kazus: 'kazus', kun: 'kunlik' };
@@ -52,12 +52,28 @@ export function eskiManzil(tur, id, query = new URLSearchParams()) {
   return null;
 }
 
+/** Yangi dizaynda qayta yozilgan ekranlar (11.12.2026): eski oyna o'rniga shu manzilga o'tiladi. */
+export function nativManzil(tur, id, query = new URLSearchParams()) {
+  const i = String(id || '');
+  if (tur === 'oyin') return { blits: '/mashq/blits', aqlli: '/mashq/aqlli', diagnostika: '/mashq/diagnostika', kun: '/mashq/bugun' }[i] || null;
+  if (tur === 'sert') {
+    if (i === 'qonun') return '/imtihon/qonun?id=' + encodeURIComponent(query.get('id') || '');
+    return { sinov: '/imtihon/sinov', chempionat: '/imtihon/chempionat', kunlik: '/mashq/bugun', aqlli: '/mashq/aqlli?bank=sert', natijalar: '/sertifikat/tarix' }[i] || '/sertifikat/tarix';
+  }
+  return null;
+}
+
 const NOM = { studiya: 'Studiya', kurs: 'Kurs', notes: 'Notes', dosye: 'Dosye', oyin: "O'yin", sert: 'Sertifikat', mashq: 'Mashq', jonli: "Jonli o'yin", dars: 'Dars' };
 
 export default function oyna({ p, query }) {
   const { tur, id } = p;
   const nom = NOM[tur] || "O'yin";
   if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol: [{ nom: 'Bosh', url: '/' }], nom }), kirishKerak(nom)) };
+  const yangi = nativManzil(tur, id, query || new URLSearchParams(location.search));
+  if (yangi) {
+    queueMicrotask(() => bor(yangi, { almashtir: true }));
+    return { title: nom, node: h('div') };
+  }
   const m = eskiManzil(tur, id, query || new URLSearchParams(location.search));
   if (!m) return import('./topilmadi.js').then(x => x.default());
   const q = new URLSearchParams({ site: '1', ichki: '1' });

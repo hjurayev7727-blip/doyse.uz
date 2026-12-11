@@ -574,3 +574,87 @@ i.imt-n {
     padding-bottom: max(var(--s5), env(safe-area-inset-bottom));
   }
 }
+
+/* Mashq rejimlari: darhol javob */
+.imt-tana--yakka {
+  grid-template-columns: minmax(0, 760px);
+  justify-content: center;
+}
+.imt-yuqori__hisob {
+  font-weight: 600;
+  flex: none;
+}
+.imt-v:disabled {
+  cursor: default;
+}
+.imt-v--togri {
+  border-color: var(--ok);
+  background: var(--ok-och);
+}
+.imt-v--togri .imt-v__harf {
+  background: var(--ok);
+  color: #fff;
+}
+.imt-v--xato {
+  border-color: var(--xato);
+  background: var(--xato-och);
+}
+.imt-v--xato .imt-v__harf {
+  background: var(--xato);
+  color: #fff;
+}
+.imt-v--sokin {
+  opacity: 0.6;
+}
+.imt-fikr {
+  margin-top: var(--s4);
+  padding: var(--s4);
+  border-radius: var(--r-sm);
+  display: grid;
+  gap: 6px;
+}
+.imt-fikr strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.imt-fikr p {
+  margin: 0;
+  line-height: 1.5;
+}
+.imt-fikr--ok {
+  background: var(--ok-och);
+  color: var(--ok);
+}
+.imt-fikr--xato {
+  background: var(--xato-och);
+  color: var(--xato);
+}
+.imt-fikr p:not(.imt-tahlil__modda) {
+  color: var(--matn);
+}
+.imt-pastki .imt-hisob {
+  align-self: center;
+}
+@media (max-width: 900px) {
+  .imt-yuqori__hisob {
+    font-size: 14px;
+  }
+}
+.natija-stat {
+  margin-bottom: var(--s4);
+}
+.imt-soat[hidden] {
+  display: none;
+}
+.imt-v--togri,
+.imt-v--togri:hover {
+  border-color: var(--ok);
+}
+.imt-v--xato,
+.imt-v--xato:hover {
+  border-color: var(--xato);
+}
+.imt-v--sokin:hover {
+  border-color: var(--chiziq);
+}

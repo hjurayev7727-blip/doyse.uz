@@ -40,6 +40,7 @@ yol('/fanlar/:id/:bolim?', P.fan, { ichki: true });
 yol('/dars/:bolim?', P.dars);
 yol('/yana', () => Promise.resolve({ default: () => (bor('/profil', { almashtir: true }), { node: h('div') }) }));
 yol('/oyinlar/:id?', P.oyinlar);
+yol('/mashq/:rejim', () => import('./pages/mashq.js'), { ichki: true, toliq: true });
 yol('/imtihon/:tur', () => import('./pages/imtihon.js'), { ichki: true, toliq: true });
 yol('/oyna/:tur/:id', () => import('./pages/oyna.js'), { ichki: true, toliq: true });
 yol('/jonli/:kod', () => import('./pages/oyna.js').then(m => ({ default: c => m.default({ ...c, p: { tur: 'jonli', id: c.p.kod } }) })), { ichki: true, toliq: true });

@@ -1,0 +1,246 @@
+// Mashq rejimlari — yangi dizaynda, to'liq ekran (11.12.2026, eski #/mashq-* va #/kunlik o'rniga).
+// /mashq/bugun — Bugungi vazifa (dt.get / dt.ans), /mashq/blits, /mashq/sprint, /mashq/diagnostika, /mashq/aqlli, /mashq/xatolar.
+// ?bank=sert — Milliy sertifikat banki (blits, diagnostika, aqlli = sert.xk). Server o'zgarmaydi; javob darhol, izoh va manba bilan.
+import './imtihon.css';
+import { h, mount } from '../core/dom.js';
+import { api, xatoMatni } from '../core/api.js';
+import { S, kirganmi } from '../core/sessiya.js';
+import { bor } from '../core/router.js';
+import { sarlavha, kirishKerak, bosh, tugma } from '../ui/komponent.js';
+import { ikon } from '../ui/ikon.js';
+
+const sert = q => q.get('bank') === 'sert';
+export const REJIM = {
+  bugun: { nom: 'Bugungi vazifa', izoh: 'Har kuni yangi savollar. Xatolar Xato kitobiga tushadi.', start: () => ['dt.get', {}] },
+  blits: { nom: 'Blits', izoh: 'Har savolga cheklangan vaqt. Tez va aniq javob bering.', start: q => ['blitz.start', sert(q) ? { bank: 'sert' } : {}], blits: 1 },
+  sprint: { nom: 'Kazus sprint', izoh: '3 daqiqa. 3 ta xatoda tugaydi.', start: () => ['blitz.start', { sprint: 1 }], sprint: 1 },
+  diagnostika: { nom: 'Diagnostika', izoh: 'Har mavzudan savollar: darajangiz va zaif mavzularingiz aniqlanadi.', start: q => ['diag.start', sert(q) ? { bank: 'sert' } : {}] },
+  aqlli: { nom: 'Aqlli mashq', izoh: 'Zaif mavzularingiz va oldingi xatolaringiz asosida.', start: q => (sert(q) ? ['sert.xk', { token: S.token }] : ['smart.start', {}]) },
+  xatolar: { nom: 'Xato kitobi', izoh: 'Adashgan savollaringiz 1, 3 va 7 kundan keyin qaytadi.', start: () => ['xk.due', { n: 10 }] },
+};
+const XATO = {
+  limit: "Bugungi bepul urinish ishlatildi. Ertaga yoki Premium bilan cheksiz davom eting.",
+  fan: "Bu rejim Jinoyat huquqi savollari bo'yicha. Faningiz mashqlari Fanlar bo'limida.",
+  kam: "Savollar hali yetarli emas.",
+  nosess: 'Sessiya topilmadi. Qaytadan boshlang.',
+  ko: "«Talaba ko'zi» rejimida bajarilmaydi.",
+};
+const xm = e => XATO[e] || xatoMatni(e);
+const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
+
+export default async function mashq({ p, query }) {
+  const R = REJIM[p.rejim];
+  if (!R) return (await import('./topilmadi.js')).default();
+  const nom = (sert(query) ? 'Sertifikat: ' : '') + R.nom;
+  const yol = sert(query) ? [{ nom: 'Sertifikat', url: '/sertifikat' }] : YOL;
+  if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), kirishKerak(nom)) };
+  const [a, body] = R.start(query);
+  const r = await api(a, { stok: S.stok, ...body });
+  const qs = r.qs || [];
+  const bajarilgan = p.rejim === 'bugun' && r.ok && r.a && r.a.every(x => x !== null);
+  if (r.err || !qs.length || bajarilgan) {
+    const matn = bajarilgan
+      ? 'Bugungi vazifa bajarilgan. Ertaga yangi savollar bo‘ladi.'
+      : r.err
+        ? xm(r.err)
+        : p.rejim === 'xatolar'
+          ? "Hozircha takrorlanadigan xato yo'q. Mashq qiling — adashgan savollar shu yerga tushadi."
+          : 'Savollar topilmadi.';
+    return {
+      title: nom,
+      node: h(
+        'div.sahifa',
+        sarlavha({ yol, nom }),
+        bosh({
+          ikonka: bajarilgan ? 'tasdiq' : 'vazifa',
+          nom: bajarilgan ? 'Barakalla!' : r.err === 'limit' ? 'Bugungi limit tugadi' : 'Boshlab bo‘lmadi',
+          matn,
+          amal: h('div.imt-ball__amal', r.err === 'limit' && tugma('Premium olish', { href: '/tariflar' }), tugma('Orqaga', { tur: 'oq', href: yol[0].url })),
+        }),
+      ),
+    };
+  }
+  return { title: nom, node: ijro({ R, rejim: p.rejim, nom, yol, r, qs, query }) };
+}
+
+function ijro({ R, rejim, nom, yol, r, qs, query }) {
+  const N = qs.length;
+  const res = []; // { id, ok, a }
+  let i = 0;
+  let tanlov = null;
+  let xatolar = 0;
+  let tugadi = false;
+  let fin = null; // dt.ans yakuni
+  if (rejim === 'bugun' && Array.isArray(r.a)) {
+    // qisman bajarilgan bugungi vazifa — oldingi javoblar hisobga olinadi
+    r.a.forEach((x, k) => x !== null && res.push({ id: qs[k].id, ok: x === qs[k].c ? 1 : 0, a: x }));
+    i = r.a.indexOf(null);
+  }
+  const ildiz = h('div.imt');
+  const karta = h('section.imt-savol', { tabIndex: -1, 'aria-live': 'polite' });
+  const chiziq = h('i');
+  const hisob = h('span.imt-hisob');
+  const soat = h('span.imt-soat__son');
+  const soatQuti = h('div.imt-soat', { role: 'timer', hidden: !(R.blits || R.sprint) }, ikon('soat', { o: 18 }), soat);
+  const pastki = h('nav.imt-pastki');
+  let taymer = null;
+  let qoldi = 0;
+  const sprintTugash = R.sprint ? Date.now() + (r.sec || 180) * 1000 : 0;
+
+  function vaqtBoshla() {
+    clearInterval(taymer);
+    if (!R.blits && !R.sprint) return;
+    qoldi = R.blits ? r.sec || 30 : 0;
+    const qadam = () => {
+      if (!ildiz.isConnected) return clearInterval(taymer);
+      const s = R.sprint ? Math.ceil((sprintTugash - Date.now()) / 1000) : qoldi--;
+      soat.textContent = s > 59 ? Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0') : String(Math.max(0, s));
+      soatQuti.classList.toggle('imt-soat--kam', s <= 5);
+      if (s <= 0) {
+        clearInterval(taymer);
+        if (R.sprint) yakun();
+        else javob(-1);
+      }
+    };
+    qadam();
+    taymer = setInterval(qadam, 1000);
+  }
+
+  function chiz() {
+    const q = qs[i];
+    const k = res.length;
+    hisob.textContent = Math.min(i + 1, N) + ' / ' + N;
+    chiziq.style.width = (k / N) * 100 + '%';
+    const javobBor = tanlov !== null;
+    const tog = javobBor && tanlov === q.c;
+    mount(
+      karta,
+      h('div.imt-savol__bosh', h('span.imt-savol__n', i + 1 + '-savol'), q.why === 'x' && h('span.imt-teg', 'Oldingi xato'), q.why === 'w' && h('span.imt-teg', 'Zaif mavzu')),
+      h('p.imt-savol__matn', q.q),
+      h(
+        'div.imt-variant',
+        { role: 'radiogroup', 'aria-label': 'Javob variantlari' },
+        (q.o || []).map((v, j) =>
+          h(
+            'button.imt-v',
+            {
+              type: 'button',
+              role: 'radio',
+              disabled: javobBor,
+              'aria-checked': tanlov === j ? 'true' : 'false',
+              class: javobBor ? (j === q.c ? 'imt-v--togri' : j === tanlov ? 'imt-v--xato' : 'imt-v--sokin') : '',
+              onclick: () => javob(j),
+            },
+            h('span.imt-v__harf', 'ABCDEFGH'[j]),
+            h('span.imt-v__matn', v),
+          ),
+        ),
+      ),
+      javobBor &&
+        !R.blits &&
+        h(
+          'div.imt-fikr',
+          { class: tog ? 'imt-fikr--ok' : 'imt-fikr--xato' },
+          h('strong', ikon(tog ? 'tasdiq' : 'yop', { o: 18 }), tanlov < 0 ? 'Vaqt tugadi' : tog ? "To'g'ri!" : "Noto'g'ri"),
+          q.e && h('p', q.e),
+          q.s && h('p.imt-tahlil__modda', ikon('maqola', { o: 14 }), q.s),
+        ),
+    );
+    mount(
+      pastki,
+      h('span.imt-hisob', res.filter(x => x.ok).length + " ta to'g'ri"),
+      javobBor && !R.blits && tugma(i + 1 >= N || (R.sprint && xatolar >= 3) ? 'Natijani ko‘rish' : 'Keyingi', { onclick: keyingi, ikonka: 'strelka' }),
+    );
+  }
+
+  function javob(j) {
+    const q = qs[i];
+    if (tanlov !== null || tugadi) return;
+    clearInterval(taymer);
+    tanlov = j;
+    const ok = j === q.c ? 1 : 0;
+    if (!ok) xatolar++;
+    res.push({ id: q.id, ok, a: j });
+    if (rejim === 'bugun')
+      api('dt.ans', { stok: S.stok, i, j }).then(x => {
+        if (x?.done) fin = x.res || {};
+      });
+    if (!R.blits && !R.sprint && rejim !== 'bugun' && rejim !== 'diagnostika' && !(sert(query) && rejim === 'aqlli')) api('weak.ans', { stok: S.stok, id: q.id, ok });
+    chiz();
+    if (R.blits) setTimeout(keyingi, ok ? 700 : 1600);
+  }
+
+  function keyingi() {
+    if (tugadi) return;
+    if (i + 1 >= N || (R.sprint && xatolar >= 3)) return yakun();
+    i++;
+    tanlov = null;
+    chiz();
+    vaqtBoshla();
+    scrollTo({ top: 0 });
+  }
+
+  async function yakun() {
+    if (tugadi) return;
+    tugadi = true;
+    clearInterval(taymer);
+    mount(ildiz, h('div.imt-kutish', h('div.imt-kutish__aylana'), h('p', 'Natija hisoblanmoqda…')));
+    const n = res.length;
+    const ok = res.filter(x => x.ok).length;
+    const sorov = [];
+    const sertBank = sert(query);
+    if (rejim === 'diagnostika') sorov.push(api('diag.finish', { stok: S.stok, res, ...(sertBank ? { bank: 'sert' } : {}) }));
+    else if ((R.blits || R.sprint) && r.sid) sorov.push(api('blitz.done', { stok: S.stok, sid: r.sid, ans: qs.map((_, k) => res[k]?.a ?? null) }));
+    else if (rejim !== 'bugun') sorov.push(api('act.add', { stok: S.stok, n, ok }));
+    if (!sertBank && rejim !== 'bugun') sorov.push(api('xk.ans', { stok: S.stok, res }));
+    if (rejim === 'bugun' && !fin) {
+      const x = await api('dt.ans', { stok: S.stok, ans: qs.map((_, k) => res[k]?.a ?? -1) });
+      if (x?.done) fin = x.res || {};
+    }
+    const [d] = await Promise.all(sorov);
+    document.documentElement.classList.remove('toliq-ekran');
+    mount(ildiz, natija({ nom, yol, n, ok, dg: rejim === 'diagnostika' && d?.ok ? d : null, fin, rejim, query }));
+    scrollTo({ top: 0 });
+  }
+
+  mount(
+    ildiz,
+    h(
+      'header.imt-yuqori',
+      h('button.imt-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => (clearInterval(taymer), bor(yol[0].url)) }, ikon('yop', { o: 20 })),
+      h('div.imt-yuqori__nom', h('strong', nom), h('span', R.izoh)),
+      soatQuti,
+      h('span.imt-yuqori__hisob', hisob),
+    ),
+    h('div.imt-tana.imt-tana--yakka', h('div.imt-asosiy', h('div.imt-progress', { 'aria-hidden': 'true' }, chiziq), karta, pastki)),
+  );
+  chiz();
+  vaqtBoshla();
+  return ildiz;
+}
+
+function natija({ nom, yol, n, ok, dg, fin, rejim, query }) {
+  const foiz = n ? Math.round((ok / n) * 100) : 0;
+  return h(
+    'div.sahifa.imt-natija',
+    sarlavha({ yol, nom: 'Natija: ' + nom }),
+    h(
+      'section.karta.imt-ball',
+      h('div.imt-ball__halqa', { style: { '--f': foiz } }, h('strong', foiz + '%'), h('span', ok + ' / ' + n)),
+      h(
+        'div.imt-ball__matn',
+        h('h2.h2', foiz >= 80 ? 'A’lo natija' : foiz >= 50 ? 'Yaxshi natija' : 'Ko‘proq mashq kerak'),
+        dg && h('p', 'Darajangiz: ', h('strong', dg.level), dg.weak?.length ? ' · Zaif: ' + dg.weak.map(x => x.name).join(', ') : ''),
+        fin && (fin.coins || fin.streak) && h('p.imt-ball__mukofot', ikon('olov', { o: 16 }), [fin.streak && fin.streak + ' kunlik seriya', fin.coins && '+' + fin.coins + ' coin'].filter(Boolean).join(' · ')),
+        h('p.imt-ogoh', "Xato qilgan savollaringiz Xato kitobiga tushdi: 1, 3 va 7 kundan keyin qaytadi."),
+        h(
+          'div.imt-ball__amal',
+          rejim !== 'bugun' && tugma('Yana mashq', { onclick: () => bor(location.pathname + location.search, { qayta: true }), ikonka: 'strelka' }),
+          rejim !== 'xatolar' && tugma('Xato kitobi', { href: '/mashq/xatolar', tur: 'oq' }),
+          tugma('Orqaga', { href: yol[0].url, tur: 'oq' }),
+        ),
+      ),
+    ),
+    query && null,
+  );
+}

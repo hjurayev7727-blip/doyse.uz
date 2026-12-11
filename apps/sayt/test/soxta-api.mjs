@@ -16,6 +16,16 @@ const FANLAR = Object.entries(FAN_DEF).map(([id, f]) => {
 const AK = [['ai-yurist', 'Yurist uchun sun’iy intellekt', 'Texnologiya'], ['shartnoma', 'Shartnoma', 'Biznes'], ['soliq', 'Soliq', 'Biznes'], ['sud-yuristi', 'Sud yuristi', 'Amaliyot'], ['kelajak-yuristi', 'Kelajak yuristi', 'Karyera']].map(([kod, nom, yonalish]) => ({ kod, nom, yonalish, turi: 'Doyse Akademiya', tayyor: kod !== 'soliq' }));
 const stats = { n: { talaba: 18240, ustoz: 312, dars: 1460, javob: 2_140_000 }, p: { m: 49000, y: 390000, v: 149000 }, exam: '2027-03-15', fans: FANLAR };
 
+const MQ = n =>
+  Array.from({ length: n }, (_, i) => ({
+    id: 'q' + i,
+    t: 'm03',
+    q: ['Jinoyat tarkibining majburiy belgilari qaysilar?', "Qasd qilish necha turga bo'linadi?", 'Jinoiy javobgarlik qaysi yoshdan boshlanadi (umumiy qoida)?', "Ishtirokchilik shakllariga nima kirmaydi?"][i % 4],
+    o: [["Obyekt, obyektiv tomon, subyekt, subyektiv tomon", 'Faqat obyekt va subyekt', "Motiv va maqsad", 'Oqibat va sabab'], ["Ikki: to'g'ri va egri", 'Uch', "To'rt", 'Bitta'], ['16 yosh', '14 yosh', '18 yosh', '13 yosh'], ['Tashkilotchilik', 'Dalolatchilik', 'Yordamchilik', 'Yashirish (oldindan va\'da qilinmagan)']][i % 4],
+    c: 0,
+    e: "Jinoyat kodeksining tegishli moddasi bo'yicha to'g'ri javob birinchi variant.",
+    s: 'JK, 20-modda',
+  }));
 let SERT_T = null;
 const CHAT = [
   { id: 'm1', n: 'Malika', t: 'Salom! Ertangi sinov imtihoniga kim tayyor?', ts: Date.now() - 3600e3, me: 0 },
@@ -58,6 +68,19 @@ const POST = {
     const togri = res.filter(x => x.ok).length;
     return { ok: 1, togri, jami: res.length, tur, res, kech: 0, xp: 2 * togri, coin: togri };
   },
+  'dt.get': () => ({ ok: 1, d: '2026-12-11', qs: MQ(5), a: [null, null, null, null, null], done: 0 }),
+  'dt.ans': b => ({ ok: 1, a: [], right: 3, ...(b.ans ? { done: 1, res: { coins: 15, streak: 13 } } : {}) }),
+  'blitz.start': b => ({ ok: 1, sec: b.sprint ? 180 : 25, qs: MQ(b.sprint ? 20 : 10), sid: 'bz1' }),
+  'blitz.done': () => ({ ok: 1, n: 10, right: 7 }),
+  'diag.start': () => ({ ok: 1, qs: MQ(12) }),
+  'diag.finish': () => ({ ok: 1, n: 12, ok_: 8, pct: 67, level: 'B', weak: [{ t: 'm03', name: 'Jinoyat tarkibi' }, { t: 'm07', name: 'Ishtirokchilik' }] }),
+  'smart.start': () => ({ ok: 1, qs: MQ(10).map((q, i) => ({ ...q, why: i < 2 ? 'x' : i < 5 ? 'w' : undefined })) }),
+  'sert.xk': () => ({ ok: 1, qs: MQ(10) }),
+  'xk.due': () => ({ ok: 1, qs: MQ(6) }),
+  'xk.ans': () => ({ ok: 1, n: 2 }),
+  'act.add': () => ({ ok: 1 }),
+  'weak.ans': () => ({ ok: 1 }),
+  'sert.my': () => ({ ok: 1, list: [{ id: 'a', tur: 'rasmiy', qonun: null, togri: 31, jami: 45, ts: Date.now() - 864e5 }, { id: 'b', tur: 'mavzu', qonun: 'kons', nom: 'Konstitutsiya', togri: 15, jami: 18, ts: Date.now() - 3 * 864e5 }, { id: 'c', tur: 'rasmiy', qonun: 'chemp2911', togri: 28, jami: 45, ts: Date.now() - 12 * 864e5 }] }),
   'dars.home': () => ({ ok: 1, tasks: [{ title: 'Jinoyat tarkibi', n: 20, deadline: Date.now() + 86400e3 }] }),
   'ses.liga': () => ({ ok: 1, list: [{ name: 'Madina', xp: 1200 }, { name: 'Sardor', xp: 980 }, { name: 'Jasur', xp: 870 }] }),
   'web.gt.my': () => ({ ok: 1, list: [{ id: 1, cls: '3-guruh', gid: 'jh-m01-quiz', title: 'Jinoyat tarkibi', n: 20, until: Date.now() + 2 * 864e5 }] }),

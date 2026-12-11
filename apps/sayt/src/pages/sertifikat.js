@@ -101,7 +101,7 @@ export default async function sertifikat({ p }) {
       tartib.length
         ? blok('Qonunlar bo‘yicha', { id: 's-n', izoh: 'Eng zaifidan boshlab — shu tartibda takrorlang' }, h('div.ruyxat', ...tartib.map(qonunQator)))
         : bosh({ ikonka: 'grafik', nom: 'Hali natija yo‘q', matn: 'Birinchi testni ishlang — natijalar shu yerda chiqadi.', amal: tugma('Kunlik testni boshlash', { href: '/sertifikat/kunlik' }) }),
-      tugma('Barcha urinishlar tarixi', { tur: 'oq', href: '/oyna/sert/natijalar' }),
+      tugma('Barcha urinishlar tarixi', { tur: 'oq', href: '/sertifikat/tarix' }),
     );
   }
 
