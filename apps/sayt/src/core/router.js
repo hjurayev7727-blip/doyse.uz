@@ -105,9 +105,11 @@ export function eskiHash(hash) {
     premium: '/tariflar',
     yordam: '/yordam',
     talaba: '/fanlar',
+    s: '/dars',
   };
   const yangi = xarita[bosh];
   if (yangi == null) return '/';
+  if (bosh === 's' && /^[a-z0-9]{6}$/i.test(qolgan[0] || '')) return '/sinf/' + qolgan[0].toLowerCase();
   if ((bosh === 'fan' || bosh === 'fanlar') && qolgan[0]) return '/fanlar/' + encodeURIComponent(qolgan[0]);
   return yangi + (m[2] || '');
 }

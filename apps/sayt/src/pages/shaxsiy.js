@@ -13,7 +13,6 @@ const NOM = {
   bildirishnomalar: 'Bildirishnomalar',
   tolovlar: "To'lovlar va hamyon",
   sozlamalar: 'Sozlamalar',
-  ustoz: 'Ustoz kabineti',
   tariflar: 'Tariflar',
   maqolalar: 'Foydali maqolalar',
 };
@@ -95,18 +94,6 @@ const QURUVCHI = {
       ),
       blok('Hisob', { id: 's-his' }, h('div.ruyxat', qator({ url: '/profil', nom: 'Profilim', ikonka: 'profil' }), qator({ url: '/maxfiylik', nom: 'Maxfiylik siyosati', ikonka: 'maqola' }), qator({ url: '/shartlar', nom: 'Foydalanish shartlari', ikonka: 'maqola' }))),
       tugma('Chiqish', { tur: 'oq', ikonka: 'chiqish', onclick: () => chiqish() }),
-    );
-  },
-  ustoz() {
-    if (!S.ustoz && S.rol !== 'admin')
-      return bosh({ ikonka: 'ustoz', nom: 'Faqat ustozlar uchun', matn: 'Ustoz bo‘lish uchun administratorga murojaat qiling: guruh ochiladi va kabinet yoqiladi.', amal: tugma('Yordam', { href: '/yordam', tur: 'oq' }) });
-    return h(
-      'div.ruyxat',
-      qator({ url: '/panel', nom: 'Boshqaruv paneli', izoh: 'Guruhlar, topshiriqlar, natijalar', ikonka: 'ustoz', yangiOyna: true }),
-      qator({ url: '/doska', nom: 'Doska', izoh: 'Darsni ekranda olib borish', ikonka: 'oyna', yangiOyna: true }),
-      qator({ url: '/shtab', nom: 'Shtab', izoh: "Jonli o'yin pulti", ikonka: 'oyinlar', yangiOyna: true }),
-      qator({ url: '/od/', nom: 'Ochiq dars', ikonka: 'dars', yangiOyna: true }),
-      qator({ url: '/studiya?tur=dars', nom: 'Dars yaratish', ikonka: 'studiya' }),
     );
   },
   async tariflar() {

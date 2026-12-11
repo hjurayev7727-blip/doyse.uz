@@ -116,7 +116,7 @@ export function xato(err, qayta) {
 }
 
 /** K21: mehmon faqat ko'radi — ishlatish uchun kirish. Bosilganda shu oyna chiqadi. */
-export function kirishKerak(nima = 'Bu xizmatdan foydalanish') {
+export function kirishKerak(nima = 'Bu sahifadan foydalanish') {
   return h(
     'div.kirish-kerak',
     h('span.kirish-kerak__ikon', ikon('qulf', { o: 22 })),

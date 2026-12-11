@@ -1,5 +1,6 @@
 // Sinov uchun soxta API (127.0.0.1:8787): server/bazasiz ko'rinish va avtotestlar (K26). Raqamlar — namunaviy.
 // Yurgizish: npm run soxta-api (node --import ../api/test/_cfstub.mjs test/soxta-api.mjs)   ·   rol: SOXTA_ROL=mehmon|talaba|ustoz
+const USTCLS = [{ id: 'c1aaaaaa', nom: '3-guruh JH', fan: 'jh', ochiq: 0, kod: 'abc123', on: 1, n: 3, t: 1, avg: 66 }, { id: 'c2bbbbbb', nom: 'Seminar: Konstitutsiya', fan: 'kh', ochiq: 1, kod: 'def456', on: 1, n: 0, t: 0, avg: null }, { id: 'c3cccccc', nom: 'Eski guruh', fan: 'fh', ochiq: 0, kod: 'ghi789', on: 0, n: 7 }];
 import { createServer } from 'node:http';
 
 const ROL = process.env.SOXTA_ROL || 'talaba';
@@ -142,7 +143,17 @@ const POST = {
       ? { ok: 1, student: { group: { id: 1, name: 'A+ 3-guruh', paid_until: new Date(Date.now() + 7 * 864e5).toISOString() }, is_today: 1, topic: 'Jinoyat tarkibi', steps: [{ key: 'read', n: 1, title: 'Material o‘qish', state: 'done' }, { key: 'quiz', n: 2, title: 'Test 20 savol', state: 'todo', assignmentId: 101, chip: 'Boshlash' }, { key: 'kazus', n: 3, title: 'Kazus', state: 'todo', assignmentId: 102 }], debts: [{ id: 9, title: 'Kazus: o‘g‘irlik', sub: '2 kun kechikdi' }], rating: [{ place: 1, name: 'Madina', total: 410 }, { place: 2, name: 'Sardor', total: 380, me: 1 }], my_place: 2, past: [], material: { id: 55, topic: 'Jinoyat tarkibi', label: '11-dekabr materiali', read: 0, files: [{ title: 'Jinoyat tarkibi — konspekt', url: 'https://example.com/a.pdf' }, { title: 'Sud amaliyoti', url: '' }], key_numbers: [{ n: 'JK 14', l: 'jinoyat tushunchasi' }, { n: 'JK 16', l: 'tarkib' }] }, live: { title: 'Jonli quiz: tarkib', mine: 8, total: 10, place: 3 } } }
       : { ok: 1, tasks: [{ id: 3, title: 'Haftalik test', question_count: 30, due_at: new Date(Date.now() + 3 * 864e5).toISOString(), done: false }], attendance: [{ day: '09.12', ok: true }, { day: '10.12', ok: false }], questions: [], paid_until: new Date(Date.now() + 7 * 864e5).toISOString() },
   'sub.status': () => ({ ok: 1, until: Date.now() + 20 * 864e5, plans: [{ k: 'm', price: 49000, days: 30 }, { k: 'y', price: 390000, perMonth: 32500, days: 365 }], methods: { click: 1, payme: 1, stars: 1, manual: 1 } }),
-  'web.ust.me': () => (ROL === 'ustoz' ? { ok: 1, ust: { holat: 'ok' }, cls: [] } : { ok: 1 }),
+  'web.ust.me': () => (ROL === 'ustoz' ? { ok: 1, ust: { holat: 'ok', ism: 'Aziz Karimov', ish: 'TDYU' }, vip: 0, lim: { cls: 3, stud: 60 }, cls: USTCLS } : { ok: 1, ust: null }),
+  'web.ust.set': j => ({ ok: 1, ust: { holat: 'ok', ism: j.ism, ish: j.ish } }),
+  'web.cls.new': j => (String(j.nom || '').length < 3 ? { err: 'nom' } : !j.fan ? { err: 'fan' } : { ok: 1, cls: { id: 'newcls01', nom: j.nom, fan: j.fan, ochiq: 0, kod: 'abc777', on: 1, n: 0 } }),
+  'web.cls.set': j => ({ ok: 1, cls: { ...USTCLS.find(c => c.id === j.id), ...(j.nom ? { nom: j.nom } : {}), ...(j.on != null ? { on: j.on } : {}), ...(j.ochiq != null ? { ochiq: j.ochiq ? 1 : 0 } : {}) } }),
+  'web.cls.members': () => ({ ok: 1, list: [{ n: 1, ts: Date.now() - 9 * 864e5, name: 'Madina Rahimova' }, { n: 2, ts: Date.now() - 6 * 864e5, name: 'Sardor Aliyev' }, { n: 3, ts: Date.now() - 2 * 864e5, name: 'Jasur Tursunov' }] }),
+  'web.cls.kick': () => ({ ok: 1 }),
+  'web.cls.task.new': j => (!j.gid ? { err: 'gid' } : { ok: 1, id: 't9' }),
+  'web.cls.task.del': () => ({ ok: 1 }),
+  'web.cls.journal': () => ({ ok: 1, tasks: [{ id: 't1', title: 'Zaruriy mudofaa', gid: 'jh-m03-quiz', until: Date.now() + 2 * 864e5 }, { id: 't2', title: 'Jinoyat tarkibi', gid: 'jh-m02-quiz', until: Date.now() - 864e5 }], lives: [{ title: 'Seminar 1', ts: Date.now() - 4 * 864e5 }], rows: [{ n: 1, name: 'Madina Rahimova', t: [90, 85], l: [100], ball: 275, avg: 92 }, { n: 2, name: 'Sardor Aliyev', t: [60, null], l: [70], ball: 130, avg: 65 }, { n: 3, name: 'Jasur Tursunov', t: [null, 40], l: [null], ball: 40, avg: 40 }] }),
+  'web.cls.info': j => (j.kod === 'abc123' ? { ok: 1, nom: '3-guruh JH', fan: 'jh', ustoz: 'Aziz Karimov', n: 12 } : { err: 'kod' }),
+  'web.cls.join': j => (!j.name ? { err: 'fio', name: 'Sardor' } : { ok: 1, id: 'c1', nom: '3-guruh JH' }),
   'web.dars.list': () => ({ ok: 1, les: DARSLAR }),
   'web.dars.save': j => {
     const l = { ...j.les, id: j.les?.id || 'd' + Date.now().toString(36), ts: Date.now() };

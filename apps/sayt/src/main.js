@@ -72,7 +72,8 @@ yol('/profil/:bolim?', P.profil);
 yol('/qidiruv', P.qidiruv, { ichki: true });
 yol('/kod', P.kod, { ichki: true });
 yol('/kirish', P.kirish, { ichki: true });
-for (const s of ['vazifalar', 'bildirishnomalar', 'tolovlar', 'sozlamalar', 'ustoz', 'tariflar', 'maqolalar'])
+for (const y of ['/ustoz', '/ustoz/guruh/:id/:bolim?', '/sinf/:kod']) yol(y, () => import('./pages/ustoz.js'), { ichki: y !== '/ustoz' });
+for (const s of ['vazifalar', 'bildirishnomalar', 'tolovlar', 'sozlamalar', 'tariflar', 'maqolalar'])
   yol('/' + s, () => P.shaxsiy().then(m => ({ default: c => m.default({ ...c, sahifa: s }) })));
 yol('/yordam', P.yordam);
 

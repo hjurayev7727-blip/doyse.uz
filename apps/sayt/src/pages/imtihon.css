@@ -1284,3 +1284,67 @@ i.imt-n {
 .ap-chek { display: grid; gap: 4px; justify-items: center; padding: 16px; border: 2px dashed var(--chiziq); border-radius: var(--r-ichki); cursor: pointer; text-align: center; }
 .ap-chek img { max-height: 180px; border-radius: 8px; }
 .ap-savol .kd-teg { justify-self: start; }
+
+/* Ustoz kabineti (ustoz.js) */
+.u-forma {
+  display: grid;
+  gap: var(--s4);
+  padding: var(--s4);
+}
+.u-ikki {
+  display: grid;
+  gap: var(--s4);
+  grid-template-columns: 1fr;
+}
+@media (min-width: 720px) {
+  .u-ikki {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+.u-bolim {
+  display: grid;
+  gap: var(--s6);
+}
+.u-havola {
+  display: grid;
+  gap: var(--s3);
+  padding: var(--s4);
+}
+.u-kod {
+  font: 500 0.9375rem/1.4 ui-monospace, monospace;
+  padding: var(--s3);
+  border-radius: var(--r-ichki, 12px);
+  background: var(--yuza-2, #f5f5f4);
+  overflow-wrap: anywhere;
+}
+.u-qator {
+  cursor: default;
+}
+.u-qator .btn {
+  flex: none;
+}
+.u-belgi {
+  display: flex;
+  gap: var(--s3);
+  align-items: center;
+  min-height: 44px;
+}
+.u-belgi input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--sariq, #ffc800);
+}
+.u-jadval {
+  overflow-x: auto;
+}
+.u-jadval .jd td.u-yax {
+  color: var(--yashil, #15803d);
+  font-weight: 600;
+}
+.u-jadval .jd td.u-past {
+  color: var(--qizil, #b91c1c);
+  font-weight: 600;
+}
+.u-jadval .jd td.u-bosh {
+  color: var(--matn-3, #78716c);
+}
