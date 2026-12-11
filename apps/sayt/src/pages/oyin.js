@@ -159,7 +159,7 @@ function sozlash({ MAV, fanN, zanjir, setId }) {
 }
 
 /* ---------- 2. Ma'lumot yuklash (eski load3 bilan bir xil) ---------- */
-async function yukla(m, MAV, zanjir) {
+export async function yukla(m, MAV, zanjir) {
   const kerak = new Set(zanjir.map(k => TALAB[k][0]));
   const D = { q: [], p: [], t: [], w: [], o: [], i: {} };
   const ish = [];
