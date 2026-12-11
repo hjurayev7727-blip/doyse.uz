@@ -35,7 +35,13 @@ export function eskiManzil(tur, id, query = new URLSearchParams()) {
     return { h: s.h, bos: typeof s.bos === 'function' ? s.bos(query) : s.bos };
   }
   if (tur === 'jonli') return { h: 'live/' + i.replace(/\D/g, '') };
-  if (tur === 'studiya') return { h: STUDIYA[i] || 'yarat' };
+  if (tur === 'studiya') {
+    // Studiya generatori → eski konstruktor: to'plam|qolip|o'yinlar soni|to'plam turi (ilova-ichki.js tekshiradi va STU15.yarat chaqiradi)
+    const set = query.get('set') || '';
+    if (i === 'dars' && /^[a-z0-9_]{1,20}-[a-z0-9_-]{1,40}$/.test(set))
+      return { h: 'ustoz', yarat: [set, query.get('tpl') || 'toliq', query.get('n') || '', query.get('pre') || 'Avto'].join('|') };
+    return { h: STUDIYA[i] || 'yarat' };
+  }
   if (tur === 'kurs') return { h: 'akademiya/' + i.split('--').filter(Boolean).slice(0, 2).join('/') }; // kod[--dars|--test]
   if (tur === 'notes') return { h: 'konspekt' };
   if (tur === 'dosye') return { h: 'talaba/dosye' };
@@ -54,6 +60,7 @@ export default function oyna({ p, query }) {
   if (!m) return import('./topilmadi.js').then(x => x.default());
   const q = new URLSearchParams({ site: '1', ichki: '1' });
   if (m.bos) q.set('bos', m.bos);
+  if (m.yarat) q.set('yarat', m.yarat);
   const kadr = h('iframe.oyna', { src: `/ilova.html?${q}#/${m.h}`, title: nom, allow: 'fullscreen; camera; microphone; clipboard-write; autoplay', loading: 'eager' });
   const node = h(
     'div.oyna-ramka',

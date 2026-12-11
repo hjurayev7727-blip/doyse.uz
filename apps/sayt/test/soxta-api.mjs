@@ -46,6 +46,9 @@ const POST = {
       ? { ok: 1, student: { group: { id: 1, name: 'A+ 3-guruh', paid_until: new Date(Date.now() + 7 * 864e5).toISOString() }, is_today: 1, topic: 'Jinoyat tarkibi', steps: [{ key: 'read', n: 1, title: 'Material o‘qish', state: 'done' }, { key: 'quiz', n: 2, title: 'Test 20 savol', state: 'todo', assignmentId: 101, chip: 'Boshlash' }, { key: 'kazus', n: 3, title: 'Kazus', state: 'todo', assignmentId: 102 }], debts: [{ id: 9, title: 'Kazus: o‘g‘irlik', sub: '2 kun kechikdi' }], rating: [{ place: 1, name: 'Madina', total: 410 }, { place: 2, name: 'Sardor', total: 380, me: 1 }], my_place: 2, past: [] } }
       : { ok: 1, tasks: [{ id: 3, title: 'Haftalik test', question_count: 30, due_at: new Date(Date.now() + 3 * 864e5).toISOString(), done: false }], attendance: [{ day: '09.12', ok: true }, { day: '10.12', ok: false }], questions: [], paid_until: new Date(Date.now() + 7 * 864e5).toISOString() },
   'sub.status': () => ({ ok: 1, until: Date.now() + 20 * 864e5, plans: [{ k: 'm', price: 49000, days: 30 }, { k: 'y', price: 390000, perMonth: 32500, days: 365 }], methods: { click: 1, payme: 1, stars: 1, manual: 1 } }),
+  'web.ust.me': () => (ROL === 'ustoz' ? { ok: 1, ust: { holat: 'ok' }, cls: [] } : { ok: 1 }),
+  'web.dars.list': () => ({ ok: 1, les: [] }),
+  'web.dars.save': j => ({ ok: 1, les: { id: j.les?.id || 'd' + Date.now().toString(36) } }),
   'web.ai.ask': j => ({ ok: 1, answer: 'Namuna javob: ' + j.q, m: 'JK 14-modda', next: 'Jinoyat tarkibi elementlari qaysilar?', left: 9 }),
 };
 

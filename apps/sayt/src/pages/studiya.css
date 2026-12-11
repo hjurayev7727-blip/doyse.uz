@@ -83,18 +83,29 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .g-ikki label,
-.g-vaqt {
+.g-zanjir label {
   display: grid;
   gap: 6px;
   font-size: 14px;
   font-weight: 600;
   color: var(--matn-2);
 }
-.g-vaqt {
-  max-width: 260px;
+.g-zanjir {
+  display: grid;
+  gap: var(--s3);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: var(--s3);
 }
-.g-format,
-.g-usul {
+.g-zanjir[hidden] {
+  display: none;
+}
+.g-izoh {
+  margin: 0;
+  color: var(--matn-2);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.g-format {
   display: grid;
   gap: var(--s2);
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
@@ -165,7 +176,8 @@
   .st-turlar {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .g-ikki {
+  .g-ikki,
+  .g-zanjir {
     grid-template-columns: 1fr;
   }
   .st-maruza {

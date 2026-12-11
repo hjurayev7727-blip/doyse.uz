@@ -1720,6 +1720,9 @@ ${
     M,
     liveSet,
     route: () => route(),
+    // 11.12: yangi sayt Studiya generatori (?yarat=set|tpl|n|pre) — eski konstruktorda darsni shu tanlov bilan quradi
+    tayyor: set => !!(SES && DR?.les && TPK[set] && kinds().length),
+    yarat: (set, tpl, n, pre) => mk(set, TPL[tpl] ? tpl : 'toliq', n, pre),
     pult: l =>
       api({ a: 'web.live.new', token: SES, teams: 0, sets: [l.set], chain: [{ k: 'quiz', n: 1 }] }).then(r => {
         if (!r.ok) return toast(ERR[r.err] || 'Kod ochilmadi.');

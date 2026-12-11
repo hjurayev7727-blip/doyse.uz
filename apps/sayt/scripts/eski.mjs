@@ -40,6 +40,10 @@ writeFileSync(
 (function(){var q=new URLSearchParams(location.search);if(q.get('ichki')==='1'||window.top!==window){document.documentElement.classList.add('ichki')}
 var v=q.get('bos')||'',m=/^qonun:([a-z0-9_-]{1,40})$/.exec(v),a=/^apd:(\d{1,12})$/.exec(v),s=v==='rasmiy'?'[data-sx="rasmiy"]':m?'[data-sx="test"][data-q="'+m[1]+'"]':a?'[data-apdstart="'+a[1]+'"]':v==='mat'?'[data-apdmat]':'';if(!s)return;var n=0,t=setInterval(function(){var b;try{b=document.querySelector(s)}catch(e){clearInterval(t);return}
 if(b){clearInterval(t);b.click()}else if(++n>40)clearInterval(t)},250)})();
+/* ?yarat=<to'plam>|<qolip>|<o'yinlar soni>|<to'plam turi> — yangi sayt Studiya generatori: eski konstruktor (STU15.yarat) darsni bir marta quradi */
+(function(){var v=new URLSearchParams(location.search).get('yarat')||'',p=v.split('|'),set=p[0]||'',tpl=p[1]||'toliq',k=p[2]||'',pre=p[3]||'Avto';
+if(!/^[a-z0-9_]{1,20}-[a-z0-9_-]{1,40}$/.test(set)||!/^(toliq|maruza|nazorat|klassik)$/.test(tpl)||!/^(|3|5|7)$/.test(k)||!/^(Avto|Klassik|Qiziqarli|Tezkor)$/.test(pre))return;
+var n=0,t=setInterval(function(){var S=window.STU15;if(S&&S.tayyor&&S.tayyor(set)){clearInterval(t);var u=new URLSearchParams(location.search);u.delete('yarat');history.replaceState(history.state,'',location.pathname+'?'+u+location.hash);S.yarat(set,tpl,k?+k:0,pre)}else if(++n>120)clearInterval(t)},250)})();
 `,
 );
 writeFileSync(

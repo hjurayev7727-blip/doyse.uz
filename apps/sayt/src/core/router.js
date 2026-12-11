@@ -68,7 +68,7 @@ export const hozir = () => joriy;
 
 /** Eski sayt havolalari: #/fanlar, #/aplus, #/sinf … → yangi manzil. */
 export function eskiHash(hash) {
-  const m = /^#\/?([^?]*)(\?.*)?$/.exec(hash || '');
+  const m = /^#\/([^?]*)(\?.*)?$/.exec(hash || '');
   if (!m || !m[1]) return null;
   const [bosh, ...qolgan] = m[1].split('/');
   const xarita = {

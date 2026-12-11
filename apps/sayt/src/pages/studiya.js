@@ -9,6 +9,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
 import { bolimBosh, sekSarlavha, sohaKartaV, ommabopQator, kirishKerak, bosh } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { apiGet } from '../core/api.js';
 
 const TURLAR = [
   { id: 'dars', nom: 'Dars', tavsif: '10 formatdan biri: ma’ruza, seminar, kazus, mini sud…', rasm: '/rasm/oyin/byuro.webp' },
@@ -77,7 +78,7 @@ export default async function studiya({ query }) {
     ...TABLAR.map(t => h('a', { href: '/studiya' + (t.id ? '?tab=' + t.id : ''), class: t.id === tab ? 'faol' : '', 'aria-current': t.id === tab ? 'page' : null }, t.nom)),
   );
 
-  const ichi = tab === 'mening' ? mening() : tab === 'kutubxona' ? kutubxona(F) : tab === 'natijalar' ? natijalar() : yaratish(F, query?.get('tur'));
+  const ichi = tab === 'mening' ? mening() : tab === 'kutubxona' ? kutubxona(F) : tab === 'natijalar' ? natijalar() : yaratish(F, query?.get('tur'), query?.get('format'));
 
   const node = h(
     'div.sahifa',
@@ -95,7 +96,7 @@ export default async function studiya({ query }) {
   return { title: 'Studiya', desc: "Dars generatori: 10 format, tayyor qoliplar, jonli o'yin va jonli ma'ruza. Bepul limit bilan hamma uchun.", node };
 }
 
-function yaratish(F, tanlangan) {
+function yaratish(F, tanlangan, format) {
   return [
     h(
       'section',
@@ -112,7 +113,7 @@ function yaratish(F, tanlangan) {
         ),
       ),
     ),
-    generator(F),
+    generator(F, format),
     h(
       'section',
       sekSarlavha('Tayyor qoliplar', { id: 'st-qol' }),
@@ -120,7 +121,7 @@ function yaratish(F, tanlangan) {
       h(
         'div.omq-tor',
         ...QOLIPLAR.map(q =>
-          h('div', ommabopQator({ url: oyna('dars', { qolip: q.id }), nom: q.nom + (q.namuna ? ' · namuna' : ''), izoh: q.izoh, ikonka: q.namuna ? 'tarozi' : 'dars' })),
+          h('div', ommabopQator({ url: qolipUrl(q), nom: q.nom + (q.namuna ? ' · namuna' : ''), izoh: q.izoh, ikonka: q.namuna ? 'tarozi' : 'dars' })),
         ),
       ),
     ),
@@ -144,23 +145,67 @@ function yaratish(F, tanlangan) {
   ];
 }
 
-/** Dars generatori: 3 qadam (my.gov forma kabi — raqamlangan bloklar, bitta asosiy tugma). */
-function generator(F) {
-  const fan = h('select.kiritma#g-fan', { name: 'fan' }, h('option', { value: '' }, 'Fanni tanlang'), ...F.map(f => h('option', { value: f.id }, f.n)));
-  const mavzu = h('input.kiritma#g-mavzu', { name: 'mavzu', placeholder: 'Masalan: Jazo tayinlash (12-mavzu)', autocomplete: 'off' });
-  const format = h(
-    'div.g-format',
-    { role: 'radiogroup', 'aria-label': 'Dars formati' },
-    ...FORMATLAR.map(([id, nom, izoh], i) =>
-      h('label.g-variant', h('input', { type: 'radio', name: 'format', value: id, checked: i === 0 }), h('span', h('strong', nom), h('small', izoh))),
+/** Format → eski konstruktor qolipi (TPL: toliq · maruza · nazorat · klassik; o'yinli — 3/5/7 o'yin zanjiri). */
+const FORMAT_QOLIP = { maruza: 'maruza', teskari: 'maruza', seminar: 'klassik', nazorat: 'nazorat', oyinli: 'toliq' };
+/** Qolip → generator formati (jazo — tayyor mavzu bilan to'g'ridan-to'g'ri yig'iladi). */
+const QOLIP_FORMAT = { tergov: 'tergov', 'maruza-savol': 'maruza', oyinli: 'oyinli', kazus: 'kazus', 'mini-sud': 'sud', nazorat: 'nazorat' };
+const qolipUrl = q =>
+  q.id === 'jazo'
+    ? oyna('dars', { set: 'jh-m12', tpl: 'toliq' })
+    : q.id === 'telefonsiz'
+      ? oyna('dars')
+      : '/studiya?format=' + (QOLIP_FORMAT[q.id] || 'maruza') + '#st-gen';
+
+/** Dars generatori: 3 qadam (my.gov forma kabi — raqamlangan bloklar, bitta asosiy tugma).
+ *  Tanlov eski Studiya konstruktoriga uzatiladi: /oyna/studiya/dars?set=<fan-mavzu>&tpl=…&n=…&pre=… → STU15.yarat. */
+function generator(F, boshFormat) {
+  const mavzu = h('select.kiritma#g-mavzu', { name: 'set', required: true, disabled: true }, h('option', { value: '' }, 'Avval fanni tanlang'));
+  let ROY = null;
+  const toldir = async fanId => {
+    mavzu.replaceChildren(h('option', { value: '' }, fanId ? 'Yuklanmoqda…' : 'Avval fanni tanlang'));
+    mavzu.disabled = true;
+    if (!fanId) return;
+    ROY ||= await apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}));
+    const kor = new Set();
+    const L = (ROY.list || []).filter(g => g.fan === fanId && !kor.has(g.t) && kor.add(g.t));
+    mavzu.replaceChildren(
+      h('option', { value: '' }, L.length ? 'Mavzuni tanlang' : 'Bu fanda mavzular hali yo‘q'),
+      ...L.map(g => h('option', { value: g.fan + '-' + g.t }, g.title)),
+    );
+    mavzu.disabled = !L.length;
+  };
+  const fan = h(
+    'select.kiritma#g-fan',
+    { name: 'fan', required: true, onchange: e => toldir(e.target.value) },
+    h('option', { value: '' }, 'Fanni tanlang'),
+    ...F.map(f => h('option', { value: f.id }, f.n)),
+  );
+  const fmt = FORMATLAR.some(f => f[0] === boshFormat) ? boshFormat : 'maruza';
+  const zanjir = h(
+    'div.g-zanjir',
+    { hidden: fmt !== 'oyinli' },
+    h('label', h('span', "O'yinlar soni"), h('select.kiritma', { name: 'n' }, ...['3', '5', '7'].map(v => h('option', { value: v, selected: v === '5' }, v + " ta o'yin")))),
+    h(
+      'label',
+      h('span', "O'yinlar to'plami"),
+      h(
+        'select.kiritma',
+        { name: 'pre' },
+        ...[
+          ['Avto', 'Avto (har safar boshqacha)'],
+          ['Klassik', 'Klassik: Viktorina, Millioner, Sud zali…'],
+          ['Qiziqarli', 'Qiziqarli: Poyga, Sharlar, Baliq…'],
+          ['Tezkor', 'Tezkor: qisqa o‘yinlar'],
+        ].map(([v, n]) => h('option', { value: v }, n)),
+      ),
     ),
   );
-  const vaqt = h('select.kiritma#g-vaqt', { name: 'vaqt' }, ...['45', '80', '90'].map(v => h('option', { value: v, selected: v === '80' }, v + ' daqiqa')));
-  const usul = h(
-    'div.g-usul',
-    { role: 'radiogroup', 'aria-label': 'Kim to‘ldiradi' },
-    h('label.g-variant', h('input', { type: 'radio', name: 'usul', value: 'qol', checked: true }), h('span', h('strong', 'O‘zim to‘ldiraman'), h('small', 'Forma: kazus, savollar, slaydlar — bepul'))),
-    h('label.g-variant', h('input', { type: 'radio', name: 'usul', value: 'ai' }), h('span', h('strong', 'AI to‘ldiradi'), h('small', 'Mavzu bo‘yicha slayd, savol va kazuslar — Premium'))),
+  const format = h(
+    'div.g-format',
+    { role: 'radiogroup', 'aria-label': 'Dars formati', onchange: e => (zanjir.hidden = e.target.value !== 'oyinli') },
+    ...FORMATLAR.map(([id, nom, izoh]) =>
+      h('label.g-variant', h('input', { type: 'radio', name: 'format', value: id, checked: id === fmt }), h('span', h('strong', nom), h('small', izoh))),
+    ),
   );
   const forma = h(
     'form.g-forma',
@@ -168,14 +213,27 @@ function generator(F) {
       onsubmit: e => {
         e.preventDefault();
         const d = Object.fromEntries(new FormData(e.target));
-        location.assign(oyna('dars', Object.fromEntries(Object.entries(d).filter(([, v]) => v))));
+        if (!d.set) return mavzu.focus();
+        const q = { set: d.set, tpl: FORMAT_QOLIP[d.format] || 'toliq' };
+        if (d.format === 'oyinli') Object.assign(q, { n: d.n || '5', pre: d.pre || 'Avto' });
+        location.assign(oyna('dars', q));
       },
     },
     h('fieldset.g-qadam', h('legend', h('span', '1'), 'Mavzu'), h('div.g-ikki', h('label', h('span', 'Fan'), fan), h('label', h('span', 'Mavzu'), mavzu))),
-    h('fieldset.g-qadam', h('legend', h('span', '2'), 'Format va vaqt'), format, h('label.g-vaqt', h('span', 'Davomiyligi'), vaqt)),
-    h('fieldset.g-qadam', h('legend', h('span', '3'), 'To‘ldirish'), usul),
+    h('fieldset.g-qadam', h('legend', h('span', '2'), 'Format'), format, zanjir),
+    h(
+      'fieldset.g-qadam',
+      h('legend', h('span', '3'), 'To‘ldirish'),
+      h(
+        'p.g-izoh',
+        'Dars mavzu bazasidan avtomatik yig‘iladi: savollar, kazus, o‘yinlar. Keyin muharrirda har bo‘limni o‘zgartirasiz. ',
+        h('strong', 'AI to‘ldirish'),
+        ' muharrirda ochiladi (Premium).',
+      ),
+    ),
     h('button.btn.btn--sariq.g-tugma', { type: 'submit' }, ikon('uchqun', { o: 18 }), h('span', "Darsni yig'ish")),
   );
+  if (boshFormat) queueMicrotask(() => document.getElementById('st-gen')?.scrollIntoView());
   return h('section#st-gen', sekSarlavha('Dars generatori', { id: 'st-gen-n' }), forma);
 }
 
@@ -200,7 +258,7 @@ function kutubxona(F) {
       ? h('div.omq-tor', ...F.map(f => h('div', ommabopQator({ url: oyna('maruza', { fan: f.id }), nom: f.n, izoh: son(f.m || 0) + " ta mavzu · ma'ruza va savollar", ikonka: 'fanlar' }))))
       : bosh({ ikonka: 'fanlar', nom: 'Kutubxona yuklanmadi', matn: "Birozdan keyin qayta urinib ko'ring." }),
     sekSarlavha('Dars qoliplari', { id: 'st-kut-q' }),
-    h('div.omq-tor', ...QOLIPLAR.map(q => h('div', ommabopQator({ url: oyna('dars', { qolip: q.id }), nom: q.nom, izoh: q.izoh, ikonka: 'dars' })))),
+    h('div.omq-tor', ...QOLIPLAR.map(q => h('div', ommabopQator({ url: qolipUrl(q), nom: q.nom, izoh: q.izoh, ikonka: 'dars' })))),
   ];
 }
 
