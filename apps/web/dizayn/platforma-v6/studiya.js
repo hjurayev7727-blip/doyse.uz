@@ -1668,8 +1668,7 @@ ${
     }
     if (DR?.g) DR = RUNS = null; // kirgach mehmon namunasi o'rniga o'zining darslari yuklanadi
     // 11.12 (Sultan: «hammaga och»): ustoz bo'lmagan foydalanuvchi ham dars tuzadi (bepul limit); faqat bloklangan ustoz yopiq
-    if (guest || k === 'ariza' || !US7 || (US7.ust?.holat === 'blok' && !WHO?.creator))
-      return _usS(a);
+    if (guest || k === 'ariza' || !US7 || (US7.ust?.holat === 'blok' && !WHO?.creator)) return _usS(a);
     if (WHO?.creator || WHO?.staff) tkWait8();
     if (!DR) {
       drLoad();
