@@ -366,3 +366,20 @@
     display: none;
   }
 }
+
+/* N4: to'liq ekran — qobiq (yuqori panel, chap menyu, pastki tablar) yashirinadi */
+.toliq-ekran .yuqori,
+.toliq-ekran .panel,
+.toliq-ekran .tablar {
+  display: none !important;
+}
+.toliq-ekran .sahna,
+.toliq-ekran .asosiy {
+  margin: 0 !important;
+  padding: 0 !important;
+  max-width: none !important;
+  grid-column: 1 / -1;
+}
+.toliq-ekran body {
+  padding: 0 !important;
+}

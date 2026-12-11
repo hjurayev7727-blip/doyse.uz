@@ -16,6 +16,7 @@ const FANLAR = Object.entries(FAN_DEF).map(([id, f]) => {
 const AK = [['ai-yurist', 'Yurist uchun sun’iy intellekt', 'Texnologiya'], ['shartnoma', 'Shartnoma', 'Biznes'], ['soliq', 'Soliq', 'Biznes'], ['sud-yuristi', 'Sud yuristi', 'Amaliyot'], ['kelajak-yuristi', 'Kelajak yuristi', 'Karyera']].map(([kod, nom, yonalish]) => ({ kod, nom, yonalish, turi: 'Doyse Akademiya', tayyor: kod !== 'soliq' }));
 const stats = { n: { talaba: 18240, ustoz: 312, dars: 1460, javob: 2_140_000 }, p: { m: 49000, y: 390000, v: 149000 }, exam: '2027-03-15', fans: FANLAR };
 
+let SERT_T = null;
 const CHAT = [
   { id: 'm1', n: 'Malika', t: 'Salom! Ertangi sinov imtihoniga kim tayyor?', ts: Date.now() - 3600e3, me: 0 },
   { id: 'm2', n: 'Jasur', t: 'Men 54–62-moddalarni takrorlayapman 🙂', ts: Date.now() - 3000e3, me: 0 },
@@ -37,6 +38,26 @@ const POST = {
   'v33.home': () => ({ ok: 1, xp: 4820, coins: 315, streak: { streak: 12, today: 8 }, dt: { n: 20, answered: 8 } }),
   'me.stats': () => ({ ok: 1, place: 87, gplace: 2, total: 1840, correct: 1422, best: 21, wk: 640, rank: { name: 'Kumush', next: { name: 'Oltin', at: 6000 } }, badges: [{ b: 'f', name: 'Birinchi qadam' }] }),
   'sert.home': () => ({ ok: 1, bestRasmiy: 72, kirgan: 1, qonunlar: [{ id: 'kons', n: 1, nom: 'Konstitutsiya', bolim: 'Asosiy', soni: { y1: 40, y2: 30, o: 70 }, best: 82 }, { id: 'jk', n: 2, nom: 'Jinoyat kodeksi', bolim: 'Asosiy', soni: { y1: 60, y2: 40, o: 100 }, best: 64 }] }),
+  'sert.test': b => {
+    const n = b.tur === 'rasmiy' ? 45 : 18;
+    const sv = Array.from({ length: n }, (_, i) => {
+      const o = i % 9 === 8;
+      return { i, tur: o ? 'o' : i % 7 === 3 ? 'y2' : 'y1', q: o ? `${i + 1}. Konstitutsiyaning qaysi moddasi so'z erkinligini kafolatlaydi? (raqam bilan)` : `${i + 1}. O'zbekiston Respublikasi Konstitutsiyasiga ko'ra, quyidagilardan qaysi biri Oliy Majlis palatalarining birgalikdagi vakolatiga kiradi?`, o: o ? null : ["Konstitutsiyaga o'zgartish kiritish", 'Hukumatni tuzish', "Sudyalarni lavozimga tayinlash", 'Prokurorni saylash'] };
+    });
+    SERT_T = sv;
+    return { ok: 1, id: 'u1', vaqt: b.tur === 'rasmiy' ? 5400 : n * 60, title: b.tur === 'rasmiy' ? 'Rasmiy formatdagi sinov' : 'Konstitutsiya', savollar: sv };
+  },
+  'sert.finish': b => {
+    const res = (SERT_T || []).map((s, i) => {
+      const a = b.javoblar?.[i];
+      if (s.tur === 'o') { const ok = String(a || '').trim() === '33'; return { i, tur: 'o', ok: ok ? 1 : 0, javob: '33-modda', sizniki: a || '', e: "Har kim fikrlash, so'z va e'tiqod erkinligi huquqiga ega.", s: 'Konstitutsiya, 33-modda' }; }
+      return { i, tur: s.tur, ok: a === 0 ? 1 : 0, c: 0, javob: s.o[0], e: "Konstitutsiyaga o'zgartish kiritish palatalarning birgalikdagi vakolatidir.", s: 'Konstitutsiya, 93-modda' };
+    });
+    const tur = {};
+    for (const x of res) { const t = (tur[x.tur] ||= { togri: 0, jami: 0 }); t.jami++; if (x.ok) t.togri++; }
+    const togri = res.filter(x => x.ok).length;
+    return { ok: 1, togri, jami: res.length, tur, res, kech: 0, xp: 2 * togri, coin: togri };
+  },
   'dars.home': () => ({ ok: 1, tasks: [{ title: 'Jinoyat tarkibi', n: 20, deadline: Date.now() + 86400e3 }] }),
   'ses.liga': () => ({ ok: 1, list: [{ name: 'Madina', xp: 1200 }, { name: 'Sardor', xp: 980 }, { name: 'Jasur', xp: 870 }] }),
   'web.gt.my': () => ({ ok: 1, list: [{ id: 1, cls: '3-guruh', gid: 'jh-m01-quiz', title: 'Jinoyat tarkibi', n: 20, until: Date.now() + 2 * 864e5 }] }),

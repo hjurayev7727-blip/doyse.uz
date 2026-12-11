@@ -32,7 +32,7 @@ export default async function sertXizmat({ id }) {
       vaqt: x?.vaqt || '30 daqiqa',
       savollar: SAVOL[id],
       natija: natija != null ? natija + '%' : null,
-      boshlash: '/oyna/sert/' + id + location.search,
+      boshlash: ['sinov', 'qonun', 'chempionat'].includes(id) ? '/imtihon/' + id + location.search : '/oyna/sert/' + id + location.search,
       bloklar: [
         { nom: 'Qanday ishlaydi', ichi: MATN[id] || x?.izoh },
         { nom: 'Kimlar uchun', ichi: "Huquq milliy sertifikatiga tayyorlanayotgan abituriyentlar va talabalar uchun. Bepul tarifda kuniga cheklangan urinish, Premium va VIP'da cheklovsiz." },
