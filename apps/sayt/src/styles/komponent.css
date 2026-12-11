@@ -801,3 +801,11 @@
 :not(.sahifa):not(.bosh__chap):not(.blok) > * + .blok {
   margin-top: var(--s6);
 }
+.blok-tor {
+  display: grid;
+  gap: var(--s6);
+  justify-items: stretch;
+}
+.blok-tor > .btn {
+  justify-self: start;
+}

@@ -4,6 +4,7 @@ import { h, son } from '../core/dom.js';
 import { S, kirganmi, chiqish } from '../core/sessiya.js';
 import { BOLIMLAR } from '../ui/nav.js';
 import { api } from '../core/api.js';
+import { fanlar } from '../core/malumot.js';
 import { sarlavha, blok, qator, kirishKerak, progress, skelet, xato, bosh, tugma } from '../ui/komponent.js';
 import { harflar } from '../ui/qobiq.js';
 import { ikon } from '../ui/ikon.js';
@@ -18,6 +19,7 @@ export default async function profil({ p = {} }) {
   const yol = [{ nom: 'Bosh', url: '/' }];
   if (!kirganmi()) return { title: 'Profilim', node: h('div.sahifa', sarlavha({ nom: 'Profilim' }), kirishKerak('Profilim'), boshqaBolimlar(), yordamRoyxat()) };
   const bolim = p.bolim || '';
+  const fanNom = new Map(((await fanlar()).fans || []).map(f => [f.id, f.n]));
   const tablar = h(
     'nav.ichki-tab',
     { 'aria-label': "Profil bo'limlari" },
@@ -26,7 +28,7 @@ export default async function profil({ p = {} }) {
   const karta = h(
     'section.karta.talaba-karta',
     h('span.avatar.avatar--katta', harflar(S.ism)),
-    h('div', h('strong.h2', S.ism), h('p.kichik', S.premium ? 'Premium' : S.vip ? 'VIP' : 'Bepul tarif', S.joriyFan ? ' · ' + S.joriyFan : '')),
+    h('div', h('strong.h2', S.ism), h('p.kichik', S.premium ? 'Premium' : S.vip ? 'VIP' : 'Bepul tarif', S.joriyFan ? ' · ' + (fanNom.get(S.joriyFan) || '') : '')),
     h(
       'ul.talaba-karta__son',
       h('li', ikon('olov', { o: 18 }), h('strong', son(S.seriya || 0)), h('span.kichik', 'kun seriya')),
@@ -64,7 +66,7 @@ export default async function profil({ p = {} }) {
   } else {
     const maqsad = 20;
     ichi = h(
-      'div',
+      'div.blok-tor',
       h('section.karta', h('h2.h3', 'Bugungi maqsad'), progress(Math.min(S.uy?.streak?.today || 0, maqsad), maqsad, { nom: 'Kunlik maqsad' }), h('p.kichik', `${S.uy?.streak?.today || 0} / ${maqsad} savol`)),
       blok(
         'Mening…',
