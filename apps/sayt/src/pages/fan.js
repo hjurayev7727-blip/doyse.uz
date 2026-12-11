@@ -123,7 +123,7 @@ function royxatKor(f, mavzular) {
           'div.mavzu__amal',
           tugma("O'qish", { tur: 'oq', kichik: true, href: mUrl(f, m, 'm-oq') }),
           tugma('Mashq', { tur: 'oq', kichik: true, href: mUrl(f, m, 'm-mashq') }),
-          tugma("O'yin", { kichik: true, href: mUrl(f, m, 'm-oy') }),
+          tugma("O'yin", { tur: 'oq', kichik: true, href: mUrl(f, m, 'm-oy') }),
         ),
       ),
     ),
