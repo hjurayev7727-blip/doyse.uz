@@ -7,9 +7,9 @@ import { ikon } from './ikon.js';
 /** Sahifa sarlavhasi: non yo'li (J17, faqat kompyuterda ko'rinadi) + sarlavha + izoh + o'ng tomonda amal. */
 export function sarlavha({ yol = [], nom, izoh, amal } = {}) {
   // yol: ota sahifalar; «Bosh sahifa» va joriy sahifa nomi o'zi qo'shiladi
-  yol = yol.filter(y => y.url !== '/');
-  if (yol.length || nom) if (yol.at(-1)?.nom !== nom) yol = [...yol, { nom }];
-  if (location.pathname === '/') yol = [];
+  // M20: faqat ichki sahifalarda (kamida bitta ota bo'lim bo'lsa)
+  yol = yol.filter(y => y.url && y.url !== '/' && y.nom !== nom);
+  yol = yol.length ? [...yol, { nom }] : [];
   return h(
     'div.sarlavha',
     yol.length > 0 &&

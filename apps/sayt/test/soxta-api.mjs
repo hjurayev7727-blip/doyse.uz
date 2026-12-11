@@ -17,7 +17,7 @@ const POST = {
   'web.fans': () => (ROL === 'mehmon' ? { err: 'auth' } : { ok: 1, name: 'Sardor Aliyev', prem: 1, my: [{ fan: 'jh' }, { fan: 'fh' }], last: 'jh', staff: ROL === 'ustoz' }),
   'web.use': () => ({ ok: 1, stok: 'S' }),
   'web.who': () => ({ ok: 1, name: 'Sardor Aliyev', creator: ROL === 'ustoz', staff: false, admin: false, groups: [{ id: 'g1', n: 'A+ 3-guruh' }] }),
-  'v33.home': () => ({ ok: 1, xp: 4820, coins: 315, streak: { cur: 12 } }),
+  'v33.home': () => ({ ok: 1, xp: 4820, coins: 315, streak: { streak: 12, today: 8 }, dt: { n: 20, answered: 8 } }),
   'me.stats': () => ({ ok: 1, place: 87, gplace: 2, total: 1840, correct: 1422, best: 21, wk: 640, rank: { name: 'Kumush', next: { name: 'Oltin', at: 6000 } }, badges: [{ b: 'f', name: 'Birinchi qadam' }] }),
   'sert.home': () => ({ ok: 1, bestRasmiy: 128, kirgan: 1, qonunlar: [{ id: 'kons', n: 1, nom: 'Konstitutsiya', bolim: 'Asosiy', soni: { y1: 40, y2: 30, o: 70 }, best: 82 }, { id: 'jk', n: 2, nom: 'Jinoyat kodeksi', bolim: 'Asosiy', soni: { y1: 60, y2: 40, o: 100 }, best: 64 }] }),
   'dars.home': () => ({ ok: 1, tasks: [{ title: 'Jinoyat tarkibi', n: 20, deadline: Date.now() + 86400e3 }] }),

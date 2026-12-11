@@ -21,7 +21,6 @@ const P = {
   fanlar: () => import('./pages/fanlar.js'),
   fan: () => import('./pages/fan.js'),
   dars: () => import('./pages/dars.js'),
-  yana: () => import('./pages/yana.js'),
   oyinlar: () => import('./pages/oyinlar.js'),
   kurslar: () => import('./pages/kurslar.js'),
   studiya: () => import('./pages/studiya.js'),
@@ -39,7 +38,7 @@ yol('/fanlar', P.fanlar);
 yol('/fanlar/:id/mavzu/:t', () => import('./pages/mavzu.js'), { ichki: true });
 yol('/fanlar/:id/:bolim?', P.fan, { ichki: true });
 yol('/dars/:bolim?', P.dars);
-yol('/yana', P.yana);
+yol('/yana', () => Promise.resolve({ default: () => (bor('/profil', { almashtir: true }), { node: h('div') }) }));
 yol('/oyinlar/:id?', P.oyinlar);
 yol('/oyna/:tur/:id', () => import('./pages/oyna.js'), { ichki: true });
 yol('/jonli/:kod', () => import('./pages/oyna.js').then(m => ({ default: c => m.default({ ...c, p: { tur: 'jonli', id: c.p.kod } }) })), { ichki: true });

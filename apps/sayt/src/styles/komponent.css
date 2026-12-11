@@ -798,6 +798,6 @@
   }
 }
 /* Grid bo'lmagan ota ichida ketma-ket bloklar yopishmasin */
-:not(.sahifa) > * + .blok {
+:not(.sahifa):not(.bosh__chap):not(.blok) > * + .blok {
   margin-top: var(--s6);
 }

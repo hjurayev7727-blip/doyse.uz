@@ -1,7 +1,8 @@
 // Profilim (S10, D13, P16, P17, P22): talaba kartasi + Yutuqlar / Statistika / Reyting.
 import '../styles/bolimlar.css';
 import { h, son } from '../core/dom.js';
-import { S, kirganmi } from '../core/sessiya.js';
+import { S, kirganmi, chiqish } from '../core/sessiya.js';
+import { BOLIMLAR } from '../ui/nav.js';
 import { api } from '../core/api.js';
 import { sarlavha, blok, qator, kirishKerak, progress, skelet, xato, bosh, tugma } from '../ui/komponent.js';
 import { harflar } from '../ui/qobiq.js';
@@ -15,7 +16,7 @@ const TAB = [
 
 export default async function profil({ p = {} }) {
   const yol = [{ nom: 'Bosh', url: '/' }];
-  if (!kirganmi()) return { title: 'Profilim', node: h('div.sahifa', sarlavha({ yol, nom: 'Profilim' }), kirishKerak('Profilim')) };
+  if (!kirganmi()) return { title: 'Profilim', node: h('div.sahifa', sarlavha({ nom: 'Profilim' }), kirishKerak('Profilim'), boshqaBolimlar(), yordamRoyxat()) };
   const bolim = p.bolim || '';
   const tablar = h(
     'nav.ichki-tab',
@@ -75,10 +76,36 @@ export default async function profil({ p = {} }) {
           qator({ url: '/oyna/studiya/mening', nom: 'Yaratganlarim', ikonka: 'studiya' }),
           qator({ url: '/vazifalar', nom: 'Vazifalar', ikonka: 'vazifa' }),
           qator({ url: '/tolovlar', nom: "To'lovlar va hamyon", ikonka: 'hamyon' }),
-          qator({ url: '/sozlamalar', nom: 'Sozlamalar', ikonka: 'sozlama' }),
+          qator({ url: '/bildirishnomalar', nom: 'Bildirishnomalar', ikonka: 'qongiroq' }),
+          qator({ url: '/profil/reyting', nom: 'Reyting va liga', ikonka: 'kubok' }),
         ),
       ),
+      boshqaBolimlar(),
+      yordamRoyxat(),
+      tugma('Chiqish', { tur: 'oq', ikonka: 'chiqish', onclick: () => chiqish() }),
     );
   }
   return { title: 'Profilim', node: h('div.sahifa', sarlavha({ yol, nom: 'Profilim' }), karta, tablar, ichi || skelet()) };
+}
+
+/** M15: telefonda O'yinlar, Kurslar, Studiya tabda yo'q — Profil ichida ham turadi. */
+function boshqaBolimlar() {
+  const B = BOLIMLAR.filter(b => ['oyinlar', 'kurslar', 'studiya'].includes(b.id));
+  return blok("Bo'limlar", { id: 'p-bol' }, h('div.ruyxat', ...B.map(b => qator({ url: b.url, nom: b.toliq, izoh: b.tavsif, ikonka: b.ikon, rang: b.rang }))));
+}
+
+function yordamRoyxat() {
+  const yopiq = !S.ustoz && S.rol !== 'admin';
+  return blok(
+    'Boshqa',
+    { id: 'p-bq' },
+    h(
+      'div.ruyxat',
+      qator({ url: '/ustoz', nom: 'Ustoz kabineti', ikonka: 'ustoz', izoh: yopiq ? 'Faqat ustozlar uchun' : 'Guruhlar, topshiriqlar, jonli dars', qulf: yopiq }),
+      qator({ url: '/tariflar', nom: 'Tariflar', ikonka: 'yulduz', izoh: 'Bepul, Premium va VIP' }),
+      qator({ url: '/maqolalar', nom: 'Foydali maqolalar', ikonka: 'maqola' }),
+      qator({ url: '/sozlamalar', nom: 'Sozlamalar', ikonka: 'sozlama' }),
+      qator({ url: '/yordam', nom: 'Yordam', ikonka: 'yordam', izoh: 'AI ustoz va mutaxassis' }),
+    ),
+  );
 }

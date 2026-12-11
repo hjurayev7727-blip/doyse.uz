@@ -59,17 +59,17 @@ export const BOLIMLAR = [
   },
 ];
 
-/** Telefon va mini app pastki tablari (K20). */
+/** Telefon va mini app pastki tablari (M15: Yana o'rniga Profil). */
 export const TABLAR = [
   { nom: 'Bosh', ikon: 'bosh', url: '/', mos: p => p === '/' },
   { nom: 'Sertifikat', ikon: 'sertifikat', url: '/sertifikat', mos: p => p.startsWith('/sertifikat') },
   { nom: 'Fanlar', ikon: 'fanlar', url: '/fanlar', mos: p => p.startsWith('/fanlar') },
   { nom: 'Dars', ikon: 'dars', url: '/dars', mos: p => p.startsWith('/dars') },
   {
-    nom: 'Yana',
-    ikon: 'yana',
-    url: '/yana',
-    mos: p => /^\/(yana|oyinlar|kurslar|studiya|profil|sozlamalar|tolovlar|vazifalar|bildirishnomalar|yordam|ustoz|tariflar|maqolalar)/.test(p),
+    nom: 'Profil',
+    ikon: 'profil',
+    url: '/profil',
+    mos: p => /^\/(profil|yana|oyinlar|kurslar|studiya|sozlamalar|tolovlar|vazifalar|bildirishnomalar|yordam|ustoz|tariflar|maqolalar)/.test(p),
   },
 ];
 
