@@ -1201,3 +1201,49 @@ i.imt-n {
 .sahifa > section.karta {
   margin-bottom: var(--s4);
 }
+.nt-qoida,
+.nt-savol {
+  display: grid;
+  gap: var(--s4);
+  padding-left: var(--s5);
+  margin: 0;
+}
+.nt-qoida p,
+.nt-savol p {
+  margin: 0 0 4px;
+}
+.nt-qoida cite {
+  color: var(--matn-3);
+  font-style: normal;
+  font-size: 14px;
+}
+.nt-savol li {
+  display: grid;
+  gap: var(--s2);
+  justify-items: start;
+}
+
+/* Kurs darsi (kursdars.js) */
+.kd { max-width: 820px; }
+.kd > section, .kd > article, .kd > figure, .kd > nav { margin-top: 16px; }
+.kd-rasm { margin: 16px 0 0; border-radius: 12px; overflow: hidden; background: var(--yuza-2); }
+.kd-rasm img { display: block; width: 100%; height: auto; }
+.kd-teg { display: inline-block; font-size: 12px; font-weight: 600; color: var(--sariq-bos); background: var(--sariq-och); border-radius: 6px; padding: 2px 8px; margin-bottom: 8px; }
+.kd-vaziyat p, .kd-tuzoq p { margin: 6px 0 0; }
+.kd-maqola h2 { font-size: 20px; margin: 24px 0 8px; }
+.kd-maqola p { margin: 0 0 10px; line-height: 1.65; color: var(--matn); }
+.kd-ikki { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.kd-ikki .karta { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.kd-ikki small { font-size: 12px; font-weight: 600; color: var(--matn-3); text-transform: uppercase; letter-spacing: .04em; }
+.kd-ikki .karta:last-child small { color: var(--ok); }
+.kd-ikki pre { margin: 0; white-space: pre-wrap; font: inherit; line-height: 1.55; }
+.kd-tuzoq { border-left: 4px solid var(--xato); }
+.kd-tuzoq strong { color: var(--xato); }
+.kd-savollar { display: flex; flex-direction: column; gap: 12px; }
+.kd-savol p { margin: 0 0 10px; }
+.kd-nav { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-bottom: 24px; }
+.kd-yopiq h2 { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; }
+.kd-darajalar { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 14px 0 6px; }
+.kd-darajalar .karta { border: 1px solid var(--chiziq); display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.kd-darajalar p { margin: 0; }
+@media (max-width: 720px) { .kd-ikki { grid-template-columns: 1fr; } .kd-maqola h2 { font-size: 18px; } }

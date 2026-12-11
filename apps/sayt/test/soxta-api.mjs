@@ -46,6 +46,11 @@ const POST = {
   ] }),
   'y9.chat': () => ({ ok: 1, list: CHAT }),
   'y9.say': b => (CHAT.push({ id: 'm' + (CHAT.length + 1), n: 'Sardor', t: String(b.t || ''), ts: Date.now(), me: 1 }), { ok: 1, list: CHAT }),
+  'web.ak.save': () => ({ ok: 1 }),
+  'web.ak.final': () => ({ ok: 1, ball: 85 }),
+  'web.ak.dars': () => ({ err: 'lock' }),
+  'web.ak.me': () => ({ ok: 1, daraja: { asosiy: { n: 'Asosiy', narx: 149000, t: 'Barcha darslar, testlar va sertifikat' }, optimal: { n: 'Optimal', narx: 249000, t: 'Asosiy + amaliy topshiriqlarni ustoz tekshiradi' }, ekspert: { n: 'Ekspert', narx: 449000, t: 'Optimal + ustoz bilan shaxsiy sessiya' } } }),
+  'web.ak.buy': () => ({ ok: 1, url: 'https://checkout.paycom.uz/test' }),
   'web.ak.prog': () => ({ ok: 1, p: { 'ai-yurist': { m1d1: 90, m1d2: 80 } }, f: {}, c: {}, r: [] }),
   'web.fans': () => (ROL === 'mehmon' ? { err: 'auth' } : { ok: 1, name: 'Sardor Aliyev', prem: 1, my: [{ fan: 'jh' }, { fan: 'fh' }], last: 'jh', staff: ROL === 'ustoz' }),
   'web.use': () => ({ ok: 1, stok: 'S' }),
@@ -162,6 +167,8 @@ createServer((q, s) => {
       const kod = u.searchParams.get('kod');
       if (!kod) return yoz({ ok: 1, kurslar: AK });
       const k = AK.find(x => x.kod === kod);
+      const did = u.searchParams.get('dars');
+      if (did) return yoz(did === 'm1d1' || did === 'm1d2' ? { ok: 1, dars: { id: did, nom: did === 'm1d1' ? '1.1. Sun\'iy intellekt va huquq' : '1.2. Shartnoma tuzishda AI', daqiqa: 15, kirish: 'Bu darsda sun\'iy intellekt vositalarini yuridik amaliyotda qanday qo\'llash mumkinligini ko\'rib chiqamiz.\n\nAsosiy e\'tibor — xavfsizlik va mas\'uliyat.', bolimlar: [{ sarlavha: 'Asosiy tushuncha', matn: 'AI vositasi hujjat loyihasini tayyorlaydi, yakuniy qarorni esa yurist qabul qiladi.' }, { sarlavha: 'Amaliy qadamlar', matn: '1) Topshiriqni aniq yozing.\n2) Natijani qonun matni bilan solishtiring.\n3) Maxfiy ma\'lumotni yubormang.' }], namuna: { sarlavha: 'AI ga topshiriq', oldin: 'Shartnoma yozib ber.', keyin: 'Toshkentdagi 2 xonali kvartira uchun 1 yillik ijara shartnomasi loyihasini tuz. FK 535-moddasiga tayan, ijara haqi va kafolat pulini alohida band qil.', izoh: 'Aniq topshiriq — aniq natija.' }, tuzoq: 'AI keltirgan modda raqamlarini har doim Lex.uz da tekshiring.', eslab_qol: ['AI — yordamchi, qaror yuristda', 'Maxfiylikni saqlang'], test: [{ q: 'Yakuniy javobgarlik kimda?', o: ['Yuristda', 'AI dasturida', 'Mijozda', 'Hech kimda'] }, { q: 'AI keltirgan moddani nima qilish kerak?', o: ['Rasmiy manbada tekshirish', 'Darhol ishlatish', 'O\'chirish', 'E\'tibor bermaslik'] }] } } : { err: 'lock' });
       return yoz(k ? { ok: 1, kurs: { kod, nom: k.nom, modullar: [1, 2, 3].map(m => ({ nom: `${m}-modul: ${['Asoslar', 'Amaliyot', 'Murakkab holatlar'][m - 1]}`, darslar: [1, 2, 3].map(d => ({ id: `m${m}d${d}`, nom: `${m}.${d}. Dars mavzusi`, daqiqa: 12 + d * 3 })) })), test_yopiq: 20 } } : { err: 'nf' });
     }
     if (a === 'oyin') { const g = oyinGet(u.searchParams.get('id')); return yoz(g || { err: 'id' }); }

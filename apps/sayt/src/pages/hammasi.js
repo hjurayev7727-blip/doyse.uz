@@ -22,8 +22,8 @@ const G = [
       ['Jinoyat huquqi', '/fanlar/jh', 'fanlar'],
       ['Konstitutsiyaviy huquq', '/fanlar/kh', 'fanlar'],
       ['Fuqarolik huquqi', '/fanlar/fh', 'fanlar'],
-      ['Notes (konspekt)', '/oyna/notes/x', 'maqola'],
-      ['Dosye', '/oyna/dosye/x', 'vazifa'],
+      ['Notes (konspekt)', '/notes', 'maqola'],
+      ['Dosye', '/dosye', 'vazifa'],
     ],
   },
   {
@@ -70,7 +70,7 @@ const G = [
     L: [
       ['Dars generatori (10 format)', '/studiya#st-gen', 'uchqun'],
       ['Jonli o‘yin yaratish', '/studiya?tur=jonli', 'oyinlar'],
-      ['Jonli ma’ruza', '/oyna/studiya/maruza', 'kurslar'],
+      ['Jonli ma’ruza', '/studiya?format=maruza#st-gen', 'kurslar'],
       ['Tayyor qoliplar', '/studiya#st-qol', 'dars'],
       ['Mening ishlarim', '/studiya?tab=mening', 'studiya'],
       ['Kutubxona', '/studiya?tab=kutubxona', 'fanlar'],

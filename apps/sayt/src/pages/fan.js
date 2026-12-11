@@ -97,7 +97,7 @@ export default async function fanSahifa({ p }) {
   } else if (bolim === 'notes' || bolim === 'dosye') {
     const nom = bolim === 'notes' ? 'Notes — konspektlaringiz' : 'Dosyelarim';
     ichi = kirganmi()
-      ? (await import('./fan-shaxsiy.js')).default({ fan: f, bolim })
+      ? (await import('./fan-shaxsiy.js')).default({ fan: f, bolim, mavzular })
       : blok(nom, { id: 'fs' }, kirishKerak(bolim === 'notes' ? 'Konspekt yozish' : 'Dosyelarni ko‘rish'));
   }
 

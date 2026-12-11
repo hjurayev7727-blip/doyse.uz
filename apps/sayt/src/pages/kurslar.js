@@ -1,5 +1,5 @@
 // Kurslar (M16): Akademiya katalogi (yo'nalish chiplari, muqovali kartalar) + kurs sahifasi: modullar, darslar, progress, yakuniy test.
-// Dars va test eski Akademiya dvigatelida to'liq ekranda ochiladi (/oyna/kurs/<kod>[--<dars>|--test]).
+// Dars va test yangi pleyerda ochiladi: /kurslar/<kod>/dars/<dars>, /kurslar/<kod>/test (kursdars.js).
 import '../styles/bolimlar.css';
 import './fan.css';
 import { h, son } from '../core/dom.js';
@@ -92,7 +92,7 @@ async function kursSahifa(L, kod) {
   const keyingi = modullar.flatMap(m => m.darslar).find(d => bitgan[d.id] == null);
   const yakuniy = pr?.f?.[kod];
   const testSoni = kurs.test_yopiq || (Array.isArray(kurs.yakuniy_test) ? kurs.yakuniy_test.length : kurs.yakuniy_test?.savollar?.length) || 0;
-  const url = d => '/oyna/kurs/' + kod + (d ? '--' + d : '');
+  const url = d => '/kurslar/' + kod + (d ? '/dars/' + d : '/test');
   songgiQosh({ nom: k.nom, url: '/kurslar/' + kod, ikonka: 'kurslar' });
 
   const bosh_ = h(
