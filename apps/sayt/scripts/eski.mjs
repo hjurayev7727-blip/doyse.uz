@@ -32,7 +32,8 @@ for (const f of readdirSync(ESKI)) {
 
 // /ilova.html — eski ilova, ichki (oyna) rejimi uchun alohida JS/CSS (CSP inline skriptni taqiqlaydi)
 const ilova = readFileSync(join(ESKI, 'index.html'), 'utf8')
-  .replace('<head>', '<head>\n<meta name="robots" content="noindex">\n<script src="/ilova-ichki.js"></script>\n<link rel="stylesheet" href="/ilova-ichki.css">');
+  .replace('<head>', '<head>\n<meta name="robots" content="noindex">\n<script src="/ilova-ichki.js"></script>')
+  .replace('</head>', '<link rel="stylesheet" href="/ilova-ichki.css">\n</head>'); // oxirida — eski uslublardan keyin (yangi dizayn qatlami ustun)
 writeFileSync(join(OUT, 'ilova.html'), ilova);
 writeFileSync(
   join(OUT, 'ilova-ichki.js'),
@@ -53,8 +54,12 @@ html.ichki .sb,html.ichki header.tb,html.ichki .bt,html.ichki .bt3x,html.ichki .
 html.ichki .ap{display:block!important;grid-template-columns:1fr!important}
 html.ichki .mn{margin:0!important;padding:0!important;max-width:none!important}
 html.ichki .vw{padding:12px max(16px,env(safe-area-inset-right)) 24px max(16px,env(safe-area-inset-left))!important;max-width:1200px;margin:0 auto}
-`,
+` + readFileSync(join(SAYT, 'scripts/ilova-qayta.css'), 'utf8'),
 );
+// yangi dizayn shriftlari eski ekranlar uchun ham (ilova-qayta.css)
+mkdirSync(join(OUT, 'ilova-shrift'), { recursive: true });
+for (const [pk, f] of [['montserrat', 'montserrat-latin-wght-normal'], ['montserrat', 'montserrat-latin-ext-wght-normal'], ['inter', 'inter-latin-wght-normal'], ['inter', 'inter-latin-ext-wght-normal']])
+  cpSync(join(SAYT, '../../node_modules/@fontsource-variable', pk, 'files', f + '.woff2'), join(OUT, 'ilova-shrift', f + '.woff2'));
 
 // Mavzu matnlari: /fan/<fan>/<t>.json
 try {
