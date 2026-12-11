@@ -36,7 +36,7 @@ export default async function mavzu({ p }) {
       blok(
         '2. Mashq',
         { id: 'm-mashq', izoh: 'Mavzu savollari, har biriga izoh bilan' },
-        h('div.karta.qator-amal', h('p', matn?.savollar ? `${matn.savollar} ta savoldan mashq: xato qilganingiz qayta chiqadi.` : 'Mavzu savollaridan mashq.'), tugma('Mashqni boshlash', { href: '/oyna/mashq/' + p.id + '-' + p.t, ikonka: 'vazifa' })),
+        h('div.karta.qator-amal', h('p', matn?.savollar ? `${matn.savollar} ta savoldan mashq: xato qilganingiz qayta chiqadi.` : 'Mavzu savollaridan mashq.'), tugma('Mashqni boshlash', { href: '/mashq/mavzu?set=' + p.id + '-' + p.t, ikonka: 'vazifa' })),
       ),
       blok("3. O'yin", { id: 'm-oy', izoh: "Shu mavzu savollari o'yin shaklida" }, h('div.ruyxat', ...oy.map(g => qator({ url: '/oyin/' + g.id, nom: OYIN_TUR[g.type] || "O'yin", izoh: g.n ? g.n + ' savol' : '', ikonka: 'oyinlar' })))),
     ),

@@ -62,6 +62,7 @@ export function nativManzil(tur, id, query = new URLSearchParams()) {
     if (/^[a-z]{3,6}$/.test(i) && !['duel', 'kazus', 'kartochka', 'imtihon'].includes(i)) return '/oyin/' + i; // mexanika
     return null;
   }
+  if (tur === 'mashq' && /^[a-z]+-[a-z0-9_]+$/.test(i)) return '/mashq/mavzu?set=' + i;
   if (tur === 'sert') {
     if (i === 'qonun') return '/imtihon/qonun?id=' + encodeURIComponent(query.get('id') || '');
     return { sinov: '/imtihon/sinov', chempionat: '/imtihon/chempionat', kunlik: '/mashq/bugun', aqlli: '/mashq/aqlli?bank=sert', natijalar: '/sertifikat/tarix' }[i] || '/sertifikat/tarix';

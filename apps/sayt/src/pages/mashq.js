@@ -3,7 +3,7 @@
 // ?bank=sert — Milliy sertifikat banki (blits, diagnostika, aqlli = sert.xk). Server o'zgarmaydi; javob darhol, izoh va manba bilan.
 import './imtihon.css';
 import { h, mount } from '../core/dom.js';
-import { api, xatoMatni } from '../core/api.js';
+import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, tugma } from '../ui/komponent.js';
@@ -16,6 +16,11 @@ export const REJIM = {
   sprint: { nom: 'Kazus sprint', izoh: '3 daqiqa. 3 ta xatoda tugaydi.', start: () => ['blitz.start', { sprint: 1 }], sprint: 1 },
   diagnostika: { nom: 'Diagnostika', izoh: 'Har mavzudan savollar: darajangiz va zaif mavzularingiz aniqlanadi.', start: q => ['diag.start', sert(q) ? { bank: 'sert' } : {}] },
   aqlli: { nom: 'Aqlli mashq', izoh: 'Zaif mavzularingiz va oldingi xatolaringiz asosida.', start: q => (sert(q) ? ['sert.xk', { token: S.token }] : ['smart.start', {}]) },
+  mavzu: { nom: 'Mavzu mashqi', izoh: 'Mavzu savollari: javob darhol, izoh va manba bilan.', yukla: async q => {
+    const set = q.get('set') || '';
+    const r = await apiGet('oyin', { id: set + '-quiz' }, { ttl: 0 });
+    return r.err ? r : { ok: 1, title: r.title, qs: (r.items || []).map((x, i) => ({ id: set + ':' + i, ...x })) };
+  } },
   xatolar: { nom: 'Xato kitobi', izoh: 'Adashgan savollaringiz 1, 3 va 7 kundan keyin qaytadi.', start: () => ['xk.due', { n: 10 }] },
 };
 const XATO = {
@@ -34,8 +39,12 @@ export default async function mashq({ p, query }) {
   const nom = (sert(query) ? 'Sertifikat: ' : '') + R.nom;
   const yol = sert(query) ? [{ nom: 'Sertifikat', url: '/sertifikat' }] : YOL;
   if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), kirishKerak(nom)) };
-  const [a, body] = R.start(query);
-  const r = await api(a, { stok: S.stok, ...body });
+  let r;
+  if (R.yukla) r = await R.yukla(query);
+  else {
+    const [a, body] = R.start(query);
+    r = await api(a, { stok: S.stok, ...body });
+  }
   const qs = r.qs || [];
   const bajarilgan = p.rejim === 'bugun' && r.ok && r.a && r.a.every(x => x !== null);
   if (r.err || !qs.length || bajarilgan) {
@@ -60,7 +69,9 @@ export default async function mashq({ p, query }) {
       ),
     };
   }
-  return { title: nom, node: ijro({ R, rejim: p.rejim, nom, yol, r, qs, query }) };
+  const nom2 = p.rejim === 'mavzu' && r.title ? r.title : nom;
+  const yol2 = p.rejim === 'mavzu' ? [{ nom: 'Mavzu', url: '/fanlar/' + (query.get('set') || '').replace('-', '/mavzu/') }] : yol;
+  return { title: nom2, node: ijro({ R, rejim: p.rejim, nom: nom2, yol: yol2, r, qs, query }) };
 }
 
 function ijro({ R, rejim, nom, yol, r, qs, query }) {
@@ -165,7 +176,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
       api('dt.ans', { stok: S.stok, i, j }).then(x => {
         if (x?.done) fin = x.res || {};
       });
-    if (!R.blits && !R.sprint && rejim !== 'bugun' && rejim !== 'diagnostika' && !(sert(query) && rejim === 'aqlli')) api('weak.ans', { stok: S.stok, id: q.id, ok });
+    if (!R.blits && !R.sprint && rejim !== 'bugun' && rejim !== 'diagnostika' && rejim !== 'mavzu' && !(sert(query) && rejim === 'aqlli')) api('weak.ans', { stok: S.stok, id: q.id, ok });
     chiz();
     if (R.blits) setTimeout(keyingi, ok ? 700 : 1600);
   }
@@ -191,8 +202,9 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     const sertBank = sert(query);
     if (rejim === 'diagnostika') sorov.push(api('diag.finish', { stok: S.stok, res, ...(sertBank ? { bank: 'sert' } : {}) }));
     else if ((R.blits || R.sprint) && r.sid) sorov.push(api('blitz.done', { stok: S.stok, sid: r.sid, ans: qs.map((_, k) => res[k]?.a ?? null) }));
+    else if (rejim === 'mavzu') sorov.push(api('web.result', { token: S.token, id: query.get('set') + '-quiz', n, ok }));
     else if (rejim !== 'bugun') sorov.push(api('act.add', { stok: S.stok, n, ok }));
-    if (!sertBank && rejim !== 'bugun') sorov.push(api('xk.ans', { stok: S.stok, res }));
+    if (!sertBank && rejim !== 'bugun' && rejim !== 'mavzu') sorov.push(api('xk.ans', { stok: S.stok, res }));
     if (rejim === 'bugun' && !fin) {
       const x = await api('dt.ans', { stok: S.stok, ans: qs.map((_, k) => res[k]?.a ?? -1) });
       if (x?.done) fin = x.res || {};
