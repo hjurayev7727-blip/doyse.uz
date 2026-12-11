@@ -125,7 +125,7 @@ function profilForma(u) {
       onsubmit: async e => {
         e.preventDefault();
         const r = await api('web.ust.set', { token: S.token, ism: ism.value.trim(), ish: ish.value.trim() });
-        mount(izoh, r.err ? ozgarish(xm(r.err), 'xato') : ozgarish('✓ Saqlandi'));
+        mount(izoh, r.err ? ozgarish(xm(r.err), 'xato') : ozgarish('Saqlandi'));
       },
     },
     h('div.maydon', h('label', { for: 'u-ism' }, 'Ism-familiya'), ism),
@@ -172,7 +172,7 @@ const BOLIM = {
           onclick: async () => {
             try {
               await navigator.clipboard.writeText(havola(c.kod));
-              mount(nusxa, ozgarish('✓ Nusxa olindi'));
+              mount(nusxa, ozgarish('Nusxa olindi'));
             } catch {
               mount(nusxa, ozgarish('Nusxa olinmadi: havolani qo‘lda belgilang', 'xato'));
             }
@@ -297,7 +297,7 @@ const BOLIM = {
       const r = await api('web.cls.set', { token: S.token, id: c.id, ...o });
       if (r.err) return mount(izoh, ozgarish(xm(r.err), 'xato'));
       Object.assign(c, r.cls);
-      mount(izoh, ozgarish('✓ Saqlandi'));
+      mount(izoh, ozgarish('Saqlandi'));
       return r;
     };
     return h(

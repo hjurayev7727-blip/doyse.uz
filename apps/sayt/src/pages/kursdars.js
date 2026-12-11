@@ -3,7 +3,7 @@
 import '../styles/bolimlar.css';
 import './fan.css';
 import './imtihon.css';
-import { h, mount } from '../core/dom.js';
+import { h, mount, son } from '../core/dom.js';
 import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { sarlavha, bosh, tugma, xato, kirishKerak } from '../ui/komponent.js';
@@ -143,7 +143,7 @@ function yopiq(kod, kurs) {
             'div.karta',
             h('strong', d.n),
             h('p.kichik', d.t),
-            h('p', h('b', new Intl.NumberFormat('uz').format(d.narx) + ' so‘m')),
+            h('p', h('b', son(d.narx) + ' so‘m')),
             tugma('Payme orqali olish', {
               kichik: true,
               onclick: async e => {

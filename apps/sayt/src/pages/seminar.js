@@ -276,7 +276,7 @@ function xona(ildiz, kod, info, men) {
       maydon_ = h(
         'form.ap-juft',
         { onsubmit: e => (e.preventDefault(), tan.every(x => x.value !== '') && new Set(tan.map(x => x.value)).size === n ? yubor(tan.map(x => x.value).join(',')) : null) },
-        q.l.map((l, i) => h('label.ap-juft__q', h('span', l), tan[i], ochiq && h('small', '✓ ' + q.o[q.c[i]]))),
+        q.l.map((l, i) => h('label.ap-juft__q', h('span', l), tan[i], ochiq && h('small', ikon('tasdiq', { o: 14 }), ' ', q.o[q.c[i]]))),
         my == null && !ochiq && tugma('Yuborish', { type: 'submit' }),
       );
     } else if (q.typ === 'err') {
@@ -307,7 +307,7 @@ function xona(ildiz, kod, info, men) {
     const izoh = ochiq
       ? h('div.karta.ap-fb', { class: s.my?.ok ? 'ap-fb--ok' : my != null ? 'ap-fb--xato' : '' }, h('strong', my == null ? 'Javob bermadingiz' : s.my?.ok ? 'To‘g‘ri!' + (s.bonus ? ' Bonus savol' : '') : 'Noto‘g‘ri'), q.iz && h('p', q.iz))
       : my != null
-        ? h('p.kiritma-izoh', { 'data-holat': 'ok' }, '✓ Javobingiz qabul qilindi. Natija proyektorda ochiladi.')
+        ? h('p.kiritma-izoh', { 'data-holat': 'ok' }, ikon('tasdiq', { o: 16 }), ' Javobingiz qabul qilindi. Natija proyektorda ochiladi.')
         : null;
     return h(
       'div.sem-oyin',
@@ -365,7 +365,7 @@ function xona(ildiz, kod, info, men) {
           ),
         ),
       ),
-      my != null ? h('p.kiritma-izoh', { 'data-holat': 'ok' }, '✓ Ovozingiz qabul qilindi.') : yopiq ? h('p.kichik', 'Ovoz berish yopildi.') : null,
+      my != null ? h('p.kiritma-izoh', { 'data-holat': 'ok' }, ikon('tasdiq', { o: 16 }), ' Ovozingiz qabul qilindi.') : yopiq ? h('p.kichik', 'Ovoz berish yopildi.') : null,
     );
   }
 

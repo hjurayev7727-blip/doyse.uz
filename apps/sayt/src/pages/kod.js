@@ -41,7 +41,7 @@ export function kodForma({ ixcham = false, qiymat = '' } = {}) {
     const holat = k.tur ? 'ok' : '';
     inp.dataset.holat = holat;
     izoh.dataset.holat = holat;
-    izoh.textContent = !v ? '' : k.tur === 'jonli' ? "✓ Jonli o'yin kodi" : k.tur ? '✓ Seminar kodi' : /^\d+$/.test(v) ? 'Jonli o‘yin: yana ' + Math.max(0, 6 - v.length) + ' ta raqam' : 'Seminar: 5 ta belgi';
+    izoh.textContent = !v ? '' : k.tur === 'jonli' ? "Jonli o'yin kodi" : k.tur ? 'Seminar kodi' : /^\d+$/.test(v) ? 'Jonli o‘yin: yana ' + Math.max(0, 6 - v.length) + ' ta raqam' : 'Seminar: 5 ta belgi';
   };
   return h(
     'form.kod-forma',

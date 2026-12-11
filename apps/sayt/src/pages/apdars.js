@@ -4,7 +4,7 @@
 // API o'zgarmaydi: web.aplus x = dars.home | dars.read | dars.start | attempt | answer | finish | mock.save | mock.finish | contest.*.
 import '../styles/bolimlar.css';
 import './imtihon.css';
-import { h, mount } from '../core/dom.js';
+import { h, mount, son } from '../core/dom.js';
 import { api } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
@@ -177,7 +177,7 @@ async function urinish(id) {
           (p.options || []).map((o, j) => {
             let sinf = tanlangan.includes(j) ? '.imt-v--tanlangan' : '';
             if (fb) sinf = ansIdx(fb.answer).includes(j) ? '.imt-v--togri' : tanlangan.includes(j) ? '.imt-v--xato' : '';
-            return h('button.imt-v' + sinf, { type: 'button', disabled: qulf, onclick: () => qoy(q, kop ? { indexes: tanlangan.includes(j) ? tanlangan.filter(x => x !== j) : [...tanlangan, j].sort() } : { index: j }) }, h('i.imt-v__h', kop ? (tanlangan.includes(j) ? '✓' : '') : 'ABCDEFGH'[j]), o);
+            return h('button.imt-v' + sinf, { type: 'button', disabled: qulf, onclick: () => qoy(q, kop ? { indexes: tanlangan.includes(j) ? tanlangan.filter(x => x !== j) : [...tanlangan, j].sort() } : { index: j }) }, h('i.imt-v__h', kop ? (tanlangan.includes(j) ? ikon('tasdiq', { o: 14 }) : '') : 'ABCDEFGH'[j]), o);
           }),
         ),
         kop ? h('p.kichik', 'Bir nechta javob tanlanadi.') : null,
@@ -363,7 +363,7 @@ function ansMatn(q, a) {
 }
 
 /* ---------- guruhga yozilish (Payme yoki karta + chek) ---------- */
-const som = n => new Intl.NumberFormat('ru-RU').format(n || 0) + ' so‘m';
+const som = n => son(n) + ' so‘m';
 async function yozilish() {
   const r = await ap('dars.home');
   const J = r.join || {};

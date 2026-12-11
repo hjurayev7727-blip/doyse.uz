@@ -2,7 +2,7 @@
 // /imtihon/sinov — rasmiy format (45 savol, 90 daqiqa); /imtihon/qonun?id=<qonun> — mavzu testi; /imtihon/chempionat — haftalik musobaqa.
 // Server o'zgarmaydi: sert.test → savollar (javobsiz), sert.finish → serverda tekshirish va izohlar.
 import './imtihon.css';
-import { h, mount } from '../core/dom.js';
+import { h, mount, son } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
@@ -352,7 +352,7 @@ function natijaEkran(t, A, r, tur) {
         fan && r.cert ? h('p.imt-ball__mukofot', ikon('tasdiq', { o: 16 }), 'Sertifikat raqami: ', h('strong', r.cert)) : null,
         r.kech ? h('p.imt-ogoh', 'Javoblar vaqt tugagandan keyin yuborildi.') : null,
         turlar.length > 1 && h('ul.imt-ball__tur', turlar.map(([k, v]) => h('li', h('span', TUR_NOM[k] || k), h('strong', v.togri + ' / ' + v.jami)))),
-        (r.xp || r.coin) && h('p.imt-ball__mukofot', ikon('yulduz', { o: 16 }), '+' + (r.xp || 0) + ' XP · +' + (r.coin || 0) + ' coin'),
+        (r.xp || r.coin) && h('p.imt-ball__mukofot', ikon('yulduz', { o: 16 }), '+' + son(r.xp) + ' XP · +' + son(r.coin) + ' coin'),
         h('div.imt-ball__amal', qayta && tugma('Qayta topshirish', { onclick: () => bor(qayta, { qayta: true }), ikonka: 'strelka' }), tugma('Xatolar ustida ishlash', { href: fan ? '/mashq/xatolar' : '/sertifikat/aqlli', tur: 'oq' }), fan ? tugma('Fanlarga qaytish', { href: '/fanlar', tur: 'oq' }) : tugma('Sertifikatga qaytish', { href: '/sertifikat', tur: 'oq' })),
       ),
     ),

@@ -18,7 +18,7 @@
   width: 100%;
   aspect-ratio: 3 / 2;
   object-fit: cover;
-  border-radius: var(--r-sm);
+  border-radius: calc(var(--r) - 12px); /* ichki burchak = tashqi − padding */
   background: var(--yuza-2);
 }
 .oyin-karta__nom {
@@ -32,7 +32,7 @@
   display: grid;
   place-items: center;
   aspect-ratio: 3 / 2;
-  border-radius: var(--r-sm);
+  border-radius: calc(var(--r) - 12px);
   background: var(--yuza-2);
   overflow: hidden;
   color: var(--matn-2);

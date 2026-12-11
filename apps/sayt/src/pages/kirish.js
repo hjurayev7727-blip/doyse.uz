@@ -109,7 +109,7 @@ async function telegramBilan({ tgTugma, holat, raqam, manzil }) {
     band = false;
     if (x.token) {
       clearInterval(soroq);
-      holat.textContent = 'Tayyor ✓';
+      holat.textContent = 'Tayyor';
       muvaffaqiyat(x.token, manzil);
     } else if (x.err && x.err !== 'slow' && x.err !== 'net') {
       clearInterval(soroq);
