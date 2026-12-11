@@ -1,5 +1,6 @@
 // Guruh a'zosi ko'rinishi (L4, L8–L10, L15–L17).
 // Manba: A+ ko'prigi web.aplus (x: dars.home / dars.extra) va Doyse sinflari (web.cls.view).
+import { vazifaUrl } from './dosye.js';
 import { sana, h } from '../core/dom.js';
 import { api } from '../core/api.js';
 import { S } from '../core/sessiya.js';
@@ -51,19 +52,19 @@ export default async function darsAzo({ bolim, aplus, sinflar }) {
         steps.length > 0 && h('div.ruyxat', ...steps.map(x => qator({ url: qadamUrl(x), nom: x.title, izoh: x.sub, ikonka: x.state === 'done' ? 'tasdiq' : 'vazifa', belgi: x.state === 'late' ? 'Kechikkan' : x.chip }))),
       ),
     );
-    if (st.debts?.length) qism.push(blok(`Qarzlar (${st.debts.length})`, { id: 'dq' }, h('div.ruyxat', ...st.debts.map(d => qator({ url: d.id ? '/oyna/dars/' + d.id : '/oyna/dars/bugun', nom: d.title, izoh: d.sub, ikonka: 'vazifa', belgi: 'Qarz' })))));
+    if (st.debts?.length) qism.push(blok(`Qarzlar (${st.debts.length})`, { id: 'dq' }, h('div.ruyxat', ...st.debts.map(d => qator({ url: d.id ? '/dars/topshiriq/' + d.id : '/dars', nom: d.title, izoh: d.sub, ikonka: 'vazifa', belgi: 'Qarz' })))));
     if (!st.is_today && st.next_label) qism.push(h('p.kichik', 'Keyingi dars: ' + st.next_label));
   }
   const gt = await api('web.gt.my', { token: S.token });
   const L = (gt.list || []).filter(t => t.open !== 0).sort((a, b) => (a.until || 9e15) - (b.until || 9e15));
-  if (L.length) qism.push(blok('Ustoz topshiriqlari', { id: 'dt', barchasi: '/vazifalar' }, h('div.ruyxat', ...L.slice(0, 6).map(t => qator({ url: '/oyna/oyin/' + t.gid, nom: t.title, izoh: [t.n && t.n + ' savol', t.until && 'muddat: ' + sana(t.until)].filter(Boolean).join(' · '), ikonka: 'vazifa', belgi: t.best != null ? t.best + '%' : null })))));
+  if (L.length) qism.push(blok('Ustoz topshiriqlari', { id: 'dt', barchasi: '/vazifalar' }, h('div.ruyxat', ...L.slice(0, 6).map(t => qator({ url: vazifaUrl(t.gid), nom: t.title, izoh: [t.n && t.n + ' savol', t.until && 'muddat: ' + sana(t.until)].filter(Boolean).join(' · '), ikonka: 'vazifa', belgi: t.best != null ? t.best + '%' : null })))));
   return qism.length ? qism : bosh({ ikonka: 'dars', nom: 'Bugun dars yo‘q', matn: "Ustoz topshiriq bersa, shu yerda ko'rinadi." });
 }
 
 // A+ dars qadami → aniq amal (N1): o'qish — material, topshiriq — o'sha test, jonli — guruh/natija
 function qadamUrl(x) {
-  if (x.key === 'read') return '/oyna/dars/oqish';
-  if (x.assignmentId) return '/oyna/dars/' + x.assignmentId;
-  if (x.key === 'live') return x.href ? '/oyna/dars/bugun' : 'https://t.me/aplushuquq_bot?startapp=dars';
-  return '/oyna/dars/bugun';
+  if (x.key === 'read') return '/dars/material';
+  if (x.assignmentId) return '/dars/topshiriq/' + x.assignmentId;
+  if (x.key === 'live') return x.href ? '/dars/jonli' : 'https://t.me/aplushuquq_bot?startapp=dars';
+  return '/dars';
 }

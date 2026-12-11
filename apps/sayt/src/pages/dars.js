@@ -81,10 +81,10 @@ export default async function dars({ p }) {
   };
 }
 
-/** M17: guruhsiz yoki mehmon — qanday ishlaydi (3 qadam), ochiq guruhlar, bepul sinab ko'rish. Yozilish eski A+ oqimida (to'lov cheki). */
+/** M17: guruhsiz yoki mehmon — qanday ishlaydi (3 qadam), ochiq guruhlar, bepul sinab ko'rish. Yozilish — /dars/yozilish (Payme yoki chek). */
 function guruhsiz(join) {
   const ochiq = join?.status === 'open' ? join.groups || [] : [];
-  const yozil = '/oyna/dars/bugun';
+  const yozil = '/dars/yozilish';
   return [
     blok(
       'Qanday ishlaydi',
@@ -106,7 +106,7 @@ function guruhsiz(join) {
     blok(
       "Bepul sinab ko'rish",
       { id: 'd-sin' },
-      h('div.karta.qator-amal', h('p', 'Guruhga yozilmasdan: kunlik test va Blits — bepul tarifda har kuni.'), tugma("Sinab ko'rish", { tur: 'oq', href: '/oyna/dars/aplus' })),
+      h('div.karta.qator-amal', h('p', 'Guruhga yozilmasdan: kunlik test va Blits — bepul tarifda har kuni.'), tugma("Sinab ko'rish", { tur: 'oq', href: '/mashq/bugun' })),
     ),
     blok(
       "O'zingiz uchun dars",

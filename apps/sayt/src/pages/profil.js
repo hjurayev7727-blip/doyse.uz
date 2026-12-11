@@ -76,7 +76,7 @@ export default async function profil({ p = {} }) {
           qator({ url: '/fanlar', nom: 'Mening fanlarim', ikonka: 'fanlar' }),
           qator({ url: '/dars', nom: 'Mening guruhlarim', ikonka: 'dars' }),
           qator({ url: '/chat', nom: 'Do‘stlar va chat', ikonka: 'chat' }),
-          qator({ url: '/oyna/studiya/mening', nom: 'Yaratganlarim', ikonka: 'studiya' }),
+          qator({ url: '/studiya?tab=mening', nom: 'Yaratganlarim', ikonka: 'studiya' }),
           qator({ url: '/vazifalar', nom: 'Vazifalar', ikonka: 'vazifa' }),
           qator({ url: '/tolovlar', nom: "To'lovlar va hamyon", ikonka: 'hamyon' }),
           qator({ url: '/bildirishnomalar', nom: 'Bildirishnomalar', ikonka: 'qongiroq' }),

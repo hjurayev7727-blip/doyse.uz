@@ -1,4 +1,5 @@
 // Shaxsiy sahifalar: vazifalar, bildirishnomalar, to'lovlar, sozlamalar, ustoz, tariflar, maqolalar.
+import { vazifaUrl } from './dosye.js';
 import { temaQoy } from '../core/harakat.js';
 import '../styles/bolimlar.css';
 import { sana, h, son } from '../core/dom.js';
@@ -31,7 +32,7 @@ const QURUVCHI = {
     // Doyse sinf topshiriqlari (web.gt.my) + A+ guruh topshiriqlari (web.aplus → dars.extra). Muddati yaqinlari birinchi, bajarilgani oxirida.
     const [gt, ap] = await Promise.all([api('web.gt.my', { token: S.token }), api('web.aplus', { token: S.token, x: 'dars.extra' })]);
     const L = [
-      ...(gt.list || []).map(t => ({ nom: t.title, url: '/oyna/oyin/' + t.gid, n: t.n, muddat: t.until, tayyor: t.best != null, guruh: t.cls })),
+      ...(gt.list || []).map(t => ({ nom: t.title, url: vazifaUrl(t.gid), n: t.n, muddat: t.until, tayyor: t.best != null, guruh: t.cls })),
       ...(ap.tasks || []).map(t => ({ nom: t.title, url: '/dars', n: t.question_count, muddat: t.due_at && Date.parse(t.due_at), tayyor: !!t.done, guruh: 'A+' })),
     ].sort((a, b) => a.tayyor - b.tayyor || (a.muddat || 9e15) - (b.muddat || 9e15));
     if (!L.length) return bosh({ ikonka: 'vazifa', nom: "Vazifa yo'q", matn: "Ustoz topshiriq bersa, shu yerda ko'rinadi.", amal: tugma("Dars bo'limi", { href: '/dars', tur: 'oq' }) });

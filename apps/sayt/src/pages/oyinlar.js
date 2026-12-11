@@ -128,7 +128,7 @@ function oyinXizmat(id) {
       rasm: o.rasm,
       ikonka: o.ikonka || 'oyinlar',
       vaqt: o.tur === 'sinf' ? '10–15 daqiqa' : '5 daqiqa',
-      boshlash: MEXANIKA.some(x => x.id === id) ? '/oyin/' + id : NATIV[id] || '/oyna/oyin/' + id,
+      boshlash: MEXANIKA.some(x => x.id === id) ? '/oyin/' + id : NATIV[id] || '/oyinlar',
       bloklar: [
         { nom: 'Qanday o‘ynaladi', ichi: o.tavsif + '. Avval fan va mavzuni tanlaysiz, keyin savollar shu mexanikada beriladi.' },
         { nom: 'Kim uchun', ichi: o.tur === 'sinf' ? "Ustoz sinf bilan jonli o'tkazadi: o'quvchilar kod bilan qo'shiladi." : "Yakka o'zingiz yoki do'stingiz bilan." },

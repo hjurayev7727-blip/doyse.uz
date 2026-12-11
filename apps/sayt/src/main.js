@@ -39,6 +39,7 @@ yol('/sertifikat/:bolim?', P.sertifikat, { ichki: false });
 yol('/fanlar', P.fanlar);
 yol('/fanlar/:id/mavzu/:t', () => import('./pages/mavzu.js'), { ichki: true });
 yol('/fanlar/:id/:bolim?', P.fan, { ichki: true });
+for (const y of ['/dars/material', '/dars/jonli', '/dars/yozilish', '/dars/topshiriq/:id', '/dars/urinish/:id']) yol(y, () => import('./pages/apdars.js'), { ichki: y.includes('urinish') });
 yol('/dars/:bolim?', P.dars);
 yol('/yana', () => Promise.resolve({ default: () => (bor('/profil', { almashtir: true }), { node: h('div') }) }));
 yol('/oyinlar/:id?', P.oyinlar);

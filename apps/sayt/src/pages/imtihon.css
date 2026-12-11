@@ -1247,3 +1247,40 @@ i.imt-n {
 .kd-darajalar .karta { border: 1px solid var(--chiziq); display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
 .kd-darajalar p { margin: 0; }
 @media (max-width: 720px) { .kd-ikki { grid-template-columns: 1fr; } .kd-maqola h2 { font-size: 18px; } }
+
+/* A+ guruh darsi (apdars.js) */
+.ap-ustun { display: grid; gap: 16px; align-items: start; }
+@media (min-width: 960px) { .ap-ustun { grid-template-columns: minmax(0, 1fr) 280px; } .ap-xarita { position: sticky; top: 16px; } }
+.ap-savol { display: grid; gap: 12px; }
+.ap-kontekst { white-space: pre-line; margin: 0; }
+.ap-band { margin: 0 0 0 20px; padding: 0; display: grid; gap: 8px; }
+.ap-band li { list-style: decimal; }
+.imt-v__h { flex: none; display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 12px; border-radius: 8px; background: var(--yuza-2); font-style: normal; font-weight: 600; font-size: 13px; }
+.ap-juft { display: grid; gap: 8px; }
+.ap-juft__q { display: grid; grid-template-columns: 1fr minmax(140px, 260px); gap: 12px; align-items: center; }
+.ap-tartib { margin: 0; padding: 0; display: grid; gap: 8px; }
+.ap-tartib li { display: grid; grid-template-columns: 32px 1fr auto; gap: 12px; align-items: center; padding: 12px 16px; }
+.ap-tartib__n { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--sariq-och); font-weight: 600; font-size: 13px; }
+.ap-tartib__t { display: flex; gap: 4px; }
+.ap-xarita { display: grid; gap: 12px; }
+.ap-taymer { display: flex; justify-content: space-between; align-items: baseline; }
+.ap-taymer b { font-size: 22px; }
+.imt-n.ap-joriy { outline: 2px solid var(--sariq); outline-offset: 1px; }
+.ap-kn { display: flex; flex-wrap: wrap; gap: 8px; }
+.ap-kn span { padding: 8px 12px; border-radius: 12px; background: var(--yuza-2); font-size: 14px; }
+.ap-kirish { display: grid; gap: 12px; }
+.ap-kirish p { margin: 0; }
+.ap-bd { display: grid; gap: 12px; }
+.ap-bd > div { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; }
+.ap-bd i { grid-column: 1 / -1; height: 8px; border-radius: 4px; background: var(--yuza-2); overflow: hidden; }
+.ap-bd i b { display: block; height: 100%; }
+@media (max-width: 600px) { .ap-juft__q { grid-template-columns: 1fr; } }
+.ap-yoz { display: grid; gap: 16px; max-width: 760px; }
+.ap-tarif { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-top: 12px; }
+.ap-tarif button { display: grid; gap: 4px; text-align: left; border: 2px solid transparent; cursor: pointer; font: inherit; color: inherit; }
+.ap-tarif button[aria-pressed='true'] { border-color: var(--sariq); }
+.ap-tarif strong { font-size: 20px; }
+.qator.ap-tanlangan { box-shadow: inset 0 0 0 2px var(--sariq); }
+.ap-chek { display: grid; gap: 4px; justify-items: center; padding: 16px; border: 2px dashed var(--chiziq); border-radius: var(--r-ichki); cursor: pointer; text-align: center; }
+.ap-chek img { max-height: 180px; border-radius: 8px; }
+.ap-savol .kd-teg { justify-self: start; }
