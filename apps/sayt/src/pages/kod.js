@@ -16,7 +16,7 @@ export function kodTur(v) {
 }
 
 export function kodManzil({ tur, kod }) {
-  return tur === 'jonli' ? '/jonli/' + kod : '/r/' + kod;
+  return tur === 'jonli' ? '/jonli/' + kod : '/seminar/' + kod;
 }
 
 export function kodForma({ ixcham = false, qiymat = '' } = {}) {

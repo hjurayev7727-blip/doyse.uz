@@ -413,3 +413,90 @@
   grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
   gap: var(--s2);
 }
+
+/* Seminar xonasi (seminar.js) */
+.sem {
+  --q0: #e21b3c;
+  --q1: #1368ce;
+  --q2: #d89e00;
+  --q3: #26890c;
+  display: grid;
+  gap: var(--s4);
+  max-width: 720px;
+  margin: 0 auto;
+  padding: var(--s4) max(var(--s4), env(safe-area-inset-right)) var(--s8) max(var(--s4), env(safe-area-inset-left));
+}
+.sem-tepa {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--s3);
+}
+.sem-jamoa {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s1);
+  padding: var(--s1) var(--s3);
+  border-radius: 999px;
+  background: var(--sariq, #ffc800);
+  color: #14110f;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+.sem-qadam {
+  margin-top: var(--s3);
+}
+.sem-maydon,
+.sem-oyin {
+  display: grid;
+  gap: var(--s4);
+}
+.sem-savol {
+  padding: var(--s4);
+}
+.sem-matn {
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.45;
+  margin: var(--s2) 0 0;
+}
+.sem-vaqt {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--yuza-2, #ecebe8);
+  overflow: hidden;
+}
+.sem-vaqt i {
+  display: block;
+  height: 100%;
+  background: var(--sariq, #ffc800);
+  transition: width 0.25s linear;
+}
+.sem-tanlangan {
+  outline: 3px solid var(--matn, #14110f);
+  outline-offset: 2px;
+}
+.sem-bolak {
+  font: inherit;
+  padding: 0 var(--s1);
+  margin: 0 2px;
+  border-radius: 6px;
+  border: 1px dashed currentColor;
+  background: var(--yuza-2, #f5f5f4);
+  min-height: 32px;
+  cursor: pointer;
+}
+.sem-yordam {
+  display: block;
+  margin-top: var(--s2);
+}
+.sem-son {
+  display: grid;
+  gap: var(--s3);
+}
+.sem-mvp {
+  display: flex;
+  gap: var(--s3);
+  align-items: center;
+  padding: var(--s4);
+}

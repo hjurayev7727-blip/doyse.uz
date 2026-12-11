@@ -51,6 +51,8 @@ yol('/musobaqa', () => import('./pages/musobaqa.js'), { ichki: true });
 yol('/kartochka', () => import('./pages/kartochka.js'), { ichki: true });
 yol('/kazus/:id?/:bolim?', () => import('./pages/kazus.js'), { ichki: true });
 yol('/oyna/:tur/:id', () => import('./pages/oyna.js'), { ichki: true, toliq: true });
+yol('/seminar/:kod', () => import('./pages/seminar.js'), { ichki: true, toliq: true });
+yol('/r/:kod', () => Promise.resolve({ default: c => (bor('/seminar/' + c.p.kod, { almashtir: true }), { node: h('div') }) }));
 yol('/jonli/:kod', () => import('./pages/jonli.js'), { ichki: true });
 yol('/doska/:kod', () => import('./pages/jonli.js'), { ichki: true });
 yol('/kurslar/:kod/dars/:did', () => import('./pages/kursdars.js'), { ichki: true });

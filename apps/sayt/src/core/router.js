@@ -46,7 +46,7 @@ export function boshla(fn) {
 }
 
 // Eski sayt sahifalari (statik, yangi qobiqdan tashqarida) — SPA ularni ushlamaydi
-const STATIK = /^\/(panel|doska|shtab|od|r|diploma|maxfiylik|shartlar|talaba|legacy|api)(\/|\.html|$)/;
+const STATIK = /^\/(panel|doska|shtab|od|diploma|maxfiylik|shartlar|talaba|legacy|api)(\/|\.html|$)/;
 const ichki = p => !STATIK.test(p) && !/\.[a-z0-9]{2,5}$/i.test(p);
 
 export function bor(url, { almashtir = false, jim = false, qayta = false } = {}) {

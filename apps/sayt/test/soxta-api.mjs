@@ -144,6 +144,20 @@ const POST = {
       : { ok: 1, tasks: [{ id: 3, title: 'Haftalik test', question_count: 30, due_at: new Date(Date.now() + 3 * 864e5).toISOString(), done: false }], attendance: [{ day: '09.12', ok: true }, { day: '10.12', ok: false }], questions: [], paid_until: new Date(Date.now() + 7 * 864e5).toISOString() },
   'sub.status': () => ({ ok: 1, until: Date.now() + 20 * 864e5, plans: [{ k: 'm', price: 49000, days: 30 }, { k: 'y', price: 390000, perMonth: 32500, days: 365 }], methods: { click: 1, payme: 1, stars: 1, manual: 1 } }),
   'web.ust.me': () => (ROL === 'ustoz' ? { ok: 1, ust: { holat: 'ok', ism: 'Aziz Karimov', ish: 'TDYU' }, vip: 0, lim: { cls: 3, stud: 60 }, cls: USTCLS } : { ok: 1, ust: null }),
+  room: j => (j.room === 'AB123' ? { ok: 1, gr: 'JH-3', teams: ['Qalqon', 'Adolat', 'Lex'], ren: {}, lobby: 0 } : { err: 'room' }),
+  join: j => (!j.name ? { err: 'name' } : { ok: 1, name: j.name, team: j.team || 'Qalqon' }),
+  ans: () => ({ ok: 1 }),
+  exit: () => ({ ok: 1, n: 1 }),
+  soya: () => ({ ok: 1, o: 2 }),
+  st: () => {
+    const f = process.env.SEM_PH || 'q';
+    const base = { ok: 1, gr: 'JH-3', mid: 'm03', ph: f, stg: 'b', qi: 2, qn: 8, n: 23, teams: ['Qalqon', 'Adolat', 'Lex'], ren: {}, plan: { a: 'T', b: 'J', c: 'D', d: 'T', z: 'T' }, open: 'q17', cap: { Qalqon: 'Aliyev Sardor' }, soyaU: [], hide: {}, sv: Date.now() };
+    if (f === 'q') return { ...base, q: { id: 'q17', typ: 'mc', t: 'Zaruriy mudofaa holatida yetkazilgan zarar qachon jinoyat hisoblanmaydi?', s: 'JK 37-modda', o: ['Tajovuzga mutanosib bo‘lsa', 'Har qanday holatda', 'Faqat sudda isbotlansa', 'Politsiya ruxsat bersa'], sec: 45, left: 31000 } };
+    if (f === 'se') return { ...base, pct: 68, res: { pct: 68, t: { Qalqon: { p: 74, pts: 41, o: 1 }, Adolat: { p: 66, pts: 35, o: 1 }, Lex: { p: 51, pts: 22, o: 0 } }, mvp: { n: 'Rahimova Madina', tm: 'Adolat', pts: 12 }, pp: { 'Aliyev Sardor': [9, 3, 4, 4] } } };
+    if (f === 'vote') return base;
+    if (f === 'end') return { ...base, ended: 1, fin: { t: [{ n: 'Qalqon', p: 128 }, { n: 'Adolat', p: 117 }, { n: 'Lex', p: 90 }], mv: [{ n: 'Rahimova Madina', t: 'Adolat', k: 2 }], ps: { 'Aliyev Sardor': [14, 18, 42, 60] } } };
+    return base;
+  },
   'web.ust.set': j => ({ ok: 1, ust: { holat: 'ok', ism: j.ism, ish: j.ish } }),
   'web.cls.new': j => (String(j.nom || '').length < 3 ? { err: 'nom' } : !j.fan ? { err: 'fan' } : { ok: 1, cls: { id: 'newcls01', nom: j.nom, fan: j.fan, ochiq: 0, kod: 'abc777', on: 1, n: 0 } }),
   'web.cls.set': j => ({ ok: 1, cls: { ...USTCLS.find(c => c.id === j.id), ...(j.nom ? { nom: j.nom } : {}), ...(j.on != null ? { on: j.on } : {}), ...(j.ochiq != null ? { ochiq: j.ochiq ? 1 : 0 } : {}) } }),
