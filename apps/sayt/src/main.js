@@ -44,6 +44,7 @@ yol('/oyin/:id?', () => import('./pages/oyin.js'), { ichki: true });
 yol('/mashq/:rejim', () => import('./pages/mashq.js'), { ichki: true, toliq: true });
 yol('/imtihon/:tur', () => import('./pages/imtihon.js'), { ichki: true, toliq: true });
 yol('/duel/:id?', () => import('./pages/duel.js'), { ichki: true });
+yol('/musobaqa', () => import('./pages/musobaqa.js'), { ichki: true });
 yol('/kartochka', () => import('./pages/kartochka.js'), { ichki: true });
 yol('/kazus/:id?/:bolim?', () => import('./pages/kazus.js'), { ichki: true });
 yol('/oyna/:tur/:id', () => import('./pages/oyna.js'), { ichki: true, toliq: true });

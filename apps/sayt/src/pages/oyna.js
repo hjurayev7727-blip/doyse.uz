@@ -56,7 +56,7 @@ export function eskiManzil(tur, id, query = new URLSearchParams()) {
 export function nativManzil(tur, id, query = new URLSearchParams()) {
   const i = String(id || '');
   if (tur === 'oyin') {
-    const m = { blits: '/mashq/blits', aqlli: '/mashq/aqlli', diagnostika: '/mashq/diagnostika', kun: '/mashq/bugun', imtihon: '/imtihon/fan', kartochka: '/kartochka', duel: '/duel', kazus: '/kazus' }[i];
+    const m = { blits: '/mashq/blits', aqlli: '/mashq/aqlli', diagnostika: '/mashq/diagnostika', kun: '/mashq/bugun', imtihon: '/imtihon/fan', kartochka: '/kartochka', duel: '/duel', kazus: '/kazus', musobaqa: '/musobaqa' }[i];
     if (m) return m;
     if (/^[a-z]+-[a-z0-9_]+-(quiz|tasnif|xotira)$/.test(i)) return '/oyin/' + i; // katalog to'plami
     if (/^[a-z]{3,6}$/.test(i) && !['duel', 'kazus', 'kartochka', 'imtihon'].includes(i)) return '/oyin/' + i; // mexanika

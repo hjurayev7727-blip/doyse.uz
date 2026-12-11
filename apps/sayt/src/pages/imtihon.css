@@ -968,3 +968,80 @@ i.imt-n {
 .duel-tanlov .imt-ball__amal {
   justify-content: flex-start;
 }
+
+/* ---------- Haftalik musobaqa ---------- */
+.mus-holat {
+  display: grid;
+  gap: var(--s4);
+  padding: var(--s5);
+}
+@media (min-width: 720px) {
+  .mus-holat {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+}
+.mus-holat p {
+  color: var(--matn-2);
+  margin: 4px 0 0;
+}
+.mus-holat__s {
+  display: grid;
+  gap: 2px;
+}
+.mus-holat__s span {
+  color: var(--matn-2);
+  font-size: 13px;
+}
+.mus-sanoq {
+  font-size: 28px;
+  line-height: 1.1;
+}
+.mus-top {
+  display: grid;
+  padding: 0;
+  list-style: none;
+  background: var(--yuza);
+  border-radius: var(--r);
+  border: 1px solid var(--chiziq);
+}
+.mus-top li {
+  display: grid;
+  grid-template-columns: 32px 1fr auto auto;
+  gap: var(--s3);
+  align-items: center;
+  padding: 12px var(--s4);
+  border-top: 1px solid var(--chiziq);
+}
+.mus-top li:first-child {
+  border-top: 0;
+}
+.mus-top__o {
+  font-weight: 700;
+  color: var(--sariq-bos);
+}
+.mus-top__n small {
+  display: block;
+  color: var(--matn-3);
+}
+.mus-top li > small {
+  color: var(--matn-3);
+}
+.mus-juft {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s3);
+}
+.mus-juft__u {
+  display: grid;
+  gap: var(--s2);
+  align-content: start;
+}
+.imt-v[aria-pressed='true'] {
+  border-color: var(--sariq);
+  background: var(--sariq-och);
+}
+.imt-v--tanlangan .imt-v__harf {
+  background: var(--sariq);
+  color: var(--kok);
+}

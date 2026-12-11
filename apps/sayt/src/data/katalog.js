@@ -37,6 +37,7 @@ export const MASHQLAR = [
   { id: 'kun', nom: 'Kun testi', tavsif: 'Har kuni yangi 10 ta savol', tur: 'yakka', ikonka: 'kalendar' },
   { id: 'kazus', nom: 'Kazuslar', tavsif: 'Real holatlar bo‘yicha yechim yozish', tur: 'yakka', ikonka: 'tarozi' },
   { id: 'kartochka', nom: 'Kartochkalar', tavsif: 'Atama va tushunchalarni yodlash', tur: 'yakka', ikonka: 'fanlar' },
+  { id: 'musobaqa', nom: 'Haftalik musobaqa', tavsif: 'Har yakshanba: bir xil savollar, bir xil vaqt, reyting', tur: 'yakka', ikonka: 'kubok' },
   { id: 'diagnostika', nom: 'Diagnostika', tavsif: 'Darajangizni 10 daqiqada aniqlang', tur: 'yakka', ikonka: 'grafik' },
 ];
 
