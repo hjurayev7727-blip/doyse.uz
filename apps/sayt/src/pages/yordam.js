@@ -5,6 +5,7 @@ import { api } from '../core/api.js';
 import { sarlavha, blok, tugma, kirishKerak, qator } from '../ui/komponent.js';
 
 export default function yordam() {
+  const tarix = [];
   const javob = h('div.ai-javob', { 'aria-live': 'polite' });
   const savol = h('textarea.kiritma', { rows: 3, placeholder: 'Savolingizni yozing: masalan, «Jinoyat tarkibi nima?»', 'aria-label': 'AI ustozga savol' });
   const yubor = async e => {
@@ -12,8 +13,14 @@ export default function yordam() {
     const q = savol.value.trim();
     if (q.length < 3) return;
     javob.replaceChildren(h('p.kichik', 'AI ustoz javob yozmoqda…'));
-    const r = await api('ai.explain', { token: S.token, q });
-    javob.replaceChildren(r.err ? h('p.xato-matn', "Javob olinmadi. Qayta urinib ko'ring.") : h('div.karta', ...(String(r.text || r.answer || r.javob || '').split(/\n{2,}/).map(x => h('p', x)))));
+    const r = await api('web.ai.ask', { token: S.token, q, h: tarix.slice(-8) });
+    if (r.err) return javob.replaceChildren(h('p.xato-matn', r.err === 'limit' ? `Bugungi limit tugadi (${r.max || 10} ta savol). Ertaga yana so'rang yoki Premium oling.` : "Javob olinmadi. Qayta urinib ko'ring."));
+    tarix.push({ r: 'u', t: q }, { r: 'a', t: r.answer || '' });
+    savol.value = '';
+    javob.replaceChildren(
+      h('div.karta', ...String(r.answer || '').split(/\n{2,}/).map(x => h('p', x)), r.m && h('p.kichik', 'Manba: ' + r.m), r.left != null && h('p.kichik', `Bugun yana ${r.left} ta savol`)),
+      r.next && tugma(r.next, { tur: 'oq', kichik: true, onclick: () => ((savol.value = r.next), savol.form.requestSubmit()) }),
+    );
   };
   return {
     title: 'Yordam',

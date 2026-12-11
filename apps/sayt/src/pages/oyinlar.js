@@ -35,7 +35,7 @@ export default function oyinlar({ p = {}, query }) {
   const qidir = h('input.kiritma', { type: 'search', placeholder: "O'yin nomi…", value: soz, 'aria-label': "O'yinlarni qidirish", oninput: e => ((soz = e.target.value), chiz()) });
   const node = h(
     'div.sahifa',
-    sarlavha({ yol: [{ nom: 'Bosh', url: '/' }], nom: "O'yinlar", izoh: "Fan mavzularini o'yin orqali mustahkamlang: yakka, do'st bilan yoki butun sinf bilan jonli.", amal: tugma("O'yin yaratish", { href: '/studiya', ikonka: 'studiya' }) }),
+    sarlavha({ yol: [], nom: "O'yinlar", izoh: "Fan mavzularini o'yin orqali mustahkamlang: yakka, do'st bilan yoki butun sinf bilan jonli.", amal: tugma("O'yin yaratish", { href: '/studiya', ikonka: 'studiya' }) }),
     h('div.fanlar__filtr', qidir, chiplar([{ id: 'hammasi', nom: 'Hammasi' }, { id: 'yakka', nom: 'Yakka' }, { id: 'sinf', nom: 'Sinf bilan' }, { id: 'dost', nom: "Do'st bilan" }], filtr, v => ((filtr = v), chiz()), { nom: "O'yin turi" })),
     blok('Mashqlar', { id: 'o-mashq', izoh: "Tez natija beradigan mashq turlari" }, mashqTor),
     blok("O'yin mexanikalari", { id: 'o-mex', izoh: "Istalgan fan yoki mavzu savollari bilan ishlaydi" }, tor),
@@ -52,7 +52,7 @@ function oyinXizmat(id) {
     title: o.nom,
     desc: o.tavsif,
     node: xizmatSahifa({
-      yol: [{ nom: 'Bosh', url: '/' }, { nom: "O'yinlar", url: '/oyinlar' }],
+      yol: [{ nom: "O'yinlar", url: '/oyinlar' }],
       nom: o.nom,
       tavsif: o.tavsif,
       rasm: o.rasm,

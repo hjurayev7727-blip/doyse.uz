@@ -14,7 +14,7 @@ export default async function qidiruv({ query }) {
   const [F, O] = await Promise.all([fanlar().catch(() => []), apiGet('oyinlar', {}, { ttl: 600_000 }).catch(() => null)]);
   const OL = [O?.list, O?.oyinlar, O].find(Array.isArray) || [];
   const natija = h('div');
-  const kiritma = h('input.kiritma.kiritma--katta', { type: 'search', name: 'q', value: q, placeholder: 'Fan, mavzu, o‘yin, xizmat…', 'aria-label': 'Qidirish', autofocus: true });
+  const kiritma = h('input.kiritma', { type: 'search', name: 'q', value: q, placeholder: 'Fan, mavzu, o‘yin, xizmat…', 'aria-label': 'Qidirish', autofocus: true });
   const chiz = v => {
     const n = norm(v).trim();
     if (n.length < 2) return natija.replaceChildren(bosh({ ikonka: 'qidiruv', nom: 'Nimani qidiramiz?', matn: 'Kamida 2 harf yozing.' }));

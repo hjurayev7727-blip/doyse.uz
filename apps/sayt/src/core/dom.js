@@ -58,3 +58,12 @@ export function son(n, qisqa = false) {
 
 /** "Sultan Jurayev" → "Sultan" */
 export const ism = s => String(s || '').trim().split(/\s+/)[0] || '';
+
+const OY = ['yan', 'fev', 'mar', 'apr', 'may', 'iyn', 'iyl', 'avg', 'sen', 'okt', 'noy', 'dek'];
+/** Sana: «13 dek» (yil boshqa bo'lsa «13 dek 2027»). Brauzer uz lokalini to'g'ri bilmaydi — o'zimiz yozamiz. */
+export function sana(v) {
+  if (!v) return '';
+  const d = new Date(v);
+  if (isNaN(d)) return '';
+  return `${d.getDate()} ${OY[d.getMonth()]}` + (d.getFullYear() !== new Date().getFullYear() ? ' ' + d.getFullYear() : '');
+}

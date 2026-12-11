@@ -214,3 +214,17 @@
 .ai-javob {
   margin-top: var(--s4);
 }
+.kurs-karta__muqova::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  /* D3: gradient faqat rasm ustidagi matn ostida */
+  background: linear-gradient(to top, rgba(14, 26, 51, 0.92) 0%, rgba(14, 26, 51, 0.55) 40%, rgba(14, 26, 51, 0) 70%);
+}
+.kurs-karta > .belgi {
+  z-index: 2;
+}
+.bugun-karta > .belgi {
+  justify-self: start;
+}

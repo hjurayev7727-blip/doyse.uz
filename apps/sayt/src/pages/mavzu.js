@@ -22,7 +22,7 @@ export default async function mavzu({ p }) {
     desc: `${f.n}: ${nom} — mavzu matni, mashq va o'yinlar.`,
     node: h(
       'div.sahifa',
-      sarlavha({ yol: [{ nom: 'Bosh', url: '/' }, { nom: 'Fanlar', url: '/fanlar' }, { nom: f.n, url: fanUrl }], nom }),
+      sarlavha({ yol: [{ nom: 'Fanlar', url: '/fanlar' }, { nom: f.n, url: fanUrl }], nom }),
       h('div.qator-amal', tugma('Mashq', { href: '/oyna/mashq/' + p.id + '-' + p.t, ikonka: 'vazifa' }), tugma("O'yin", { tur: 'oq', href: '/oyna/oyin/' + oy[0].id, ikonka: 'oyinlar' })),
       blok(
         "O'qish",

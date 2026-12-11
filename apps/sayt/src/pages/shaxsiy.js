@@ -1,10 +1,10 @@
 // Shaxsiy sahifalar: vazifalar, bildirishnomalar, to'lovlar, sozlamalar, ustoz, tariflar, maqolalar.
 import '../styles/bolimlar.css';
-import { h, son } from '../core/dom.js';
+import { sana, h, son } from '../core/dom.js';
 import { S, kirganmi, chiqish } from '../core/sessiya.js';
 import { api, apiGet } from '../core/api.js';
 import { statistika } from '../core/malumot.js';
-import { sarlavha, blok, qator, kirishKerak, bosh, tugma, xato, chiplar } from '../ui/komponent.js';
+import { sarlavha, blok, qator, kirishKerak, bosh, tugma, xato, chiplar, xabarnoma } from '../ui/komponent.js';
 
 const NOM = {
   vazifalar: 'Vazifalar',
@@ -27,26 +27,56 @@ export default async function shaxsiy({ sahifa }) {
 
 const QURUVCHI = {
   async vazifalar() {
-    const r = await api('dars.home', { token: S.token });
-    if (r.err) return xato(r.err);
-    const L = (r.tasks || r.vazifalar || []).slice().sort((a, b) => (a.done - b.done) || (a.deadline || 0) - (b.deadline || 0));
+    // Doyse sinf topshiriqlari (web.gt.my) + A+ guruh topshiriqlari (web.aplus → dars.extra). Muddati yaqinlari birinchi, bajarilgani oxirida.
+    const [gt, ap] = await Promise.all([api('web.gt.my', { token: S.token }), api('web.aplus', { token: S.token, x: 'dars.extra' })]);
+    const L = [
+      ...(gt.list || []).map(t => ({ nom: t.title, url: '/oyna/oyin/' + t.gid, n: t.n, muddat: t.until, tayyor: t.best != null, guruh: t.cls })),
+      ...(ap.tasks || []).map(t => ({ nom: t.title, url: '/dars', n: t.question_count, muddat: t.due_at && Date.parse(t.due_at), tayyor: !!t.done, guruh: 'A+' })),
+    ].sort((a, b) => a.tayyor - b.tayyor || (a.muddat || 9e15) - (b.muddat || 9e15));
     if (!L.length) return bosh({ ikonka: 'vazifa', nom: "Vazifa yo'q", matn: "Ustoz topshiriq bersa, shu yerda ko'rinadi.", amal: tugma("Dars bo'limi", { href: '/dars', tur: 'oq' }) });
-    return h('div.ruyxat', ...L.map(v => qator({ url: v.url || '/dars', nom: v.title || v.nom, izoh: [v.n && v.n + ' savol', v.deadline && 'muddat: ' + new Date(v.deadline).toLocaleDateString('uz')].filter(Boolean).join(' · '), ikonka: 'vazifa', belgi: v.done ? 'Bajarildi' : v.late ? 'Qarz' : null })));
+    const kech = v => v.muddat && v.muddat < Date.now() && !v.tayyor;
+    return h('div.ruyxat', ...L.map(v => qator({ url: v.url, nom: v.nom, izoh: [v.guruh, v.n && v.n + ' savol', v.muddat && 'muddat: ' + sana(v.muddat)].filter(Boolean).join(' · '), ikonka: 'vazifa', belgi: v.tayyor ? 'Bajarildi' : kech(v) ? 'Qarz' : null })));
   },
   bildirishnomalar() {
     return bosh({ ikonka: 'qongiroq', nom: "Yangi xabar yo'q", matn: 'Dars, vazifa va natijalar haqidagi xabarlar shu yerda va Telegram botda.' });
   },
   async tolovlar() {
-    const r = await api('pay.list', { token: S.token });
+    // Talaba uchun: sub.status (tarif holati va rejalar) + pay.new (to'lov havolasi). pay.list — faqat admin.
+    const st = S.stok ? await api('sub.status', { stok: S.stok }) : { err: 'nofan' };
+    const reja = st.plans || [];
+    const tolov = async (plan, method) => {
+      const r = await api('pay.new', { stok: S.stok, plan, method, site: 1 });
+      if (r.url) location.assign(r.url);
+      else xabarnoma(r.err === 'tgonly' ? 'Bu usul faqat Telegram ilovasida' : "To'lov ochilmadi, qayta urinib ko'ring", 'xato');
+    };
+    const usullar = Object.entries(st.methods || {}).filter(([k, v]) => v && k !== 'manual' && k !== 'stars').map(([k]) => k);
     return h(
       'div',
-      h('div.vidjetlar', h('div.vidjet', h('span.kichik', 'Tanga'), h('strong.h2', son(S.tanga || 0))), h('div.vidjet', h('span.kichik', 'Tarif'), h('strong.h2', S.vip ? 'VIP' : S.premium ? 'Premium' : 'Bepul'))),
-      blok(
-        "To'lovlar tarixi",
-        { id: 't-tar' },
-        r.err ? xato(r.err) : (r.list || []).length ? h('div.ruyxat', ...r.list.map(p => qator({ nom: p.title || p.tarif || "To'lov", izoh: [p.sum && son(p.sum) + " so'm", p.date && new Date(p.date).toLocaleDateString('uz')].filter(Boolean).join(' · '), ikonka: 'hamyon', belgi: p.status }))) : bosh({ ikonka: 'hamyon', nom: "To'lovlar yo'q" }),
+      h(
+        'div.vidjetlar',
+        h('div.vidjet', h('span.kichik', 'Tanga'), h('strong.h2', son(S.tanga || 0))),
+        h('div.vidjet', h('span.kichik', 'Tarif'), h('strong.h2', S.vip ? 'VIP' : S.premium ? 'Premium' : 'Bepul'), st.until && h('span.kichik', 'gacha: ' + sana(st.until))),
       ),
-      tugma('Tarifni tanlash', { href: '/tariflar' }),
+      st.err === 'nofan'
+        ? bosh({ ikonka: 'hamyon', nom: 'Avval fan tanlang', amal: tugma('Fanlar', { href: '/fanlar' }) })
+        : st.err
+          ? xato(st.err)
+          : blok(
+              'Premium olish',
+              { id: 't-reja' },
+              h(
+                'div.tariflar',
+                ...reja.map(p =>
+                  h(
+                    'section.karta.tarif',
+                    h('h3.h3', p.k === 'y' ? 'Yillik' : p.k === 'q' ? '3 oylik' : 'Oylik'),
+                    h('strong.h2', son(p.price) + " so'm"),
+                    p.perMonth && h('span.kichik', 'oyiga ' + son(p.perMonth) + " so'm"),
+                    h('div.qator-amal', ...usullar.map(m => tugma(m === 'payme' ? 'Payme' : m === 'click' ? 'Click' : m, { tur: 'oq', kichik: true, onclick: () => tolov(p.k, m) }))),
+                  ),
+                ),
+              ),
+            ),
     );
   },
   sozlamalar() {
@@ -79,18 +109,27 @@ const QURUVCHI = {
     );
   },
   async tariflar() {
+    // stats.p: { m (oylik Premium), y (yillik), v (VIP oylik), trial } — so'mda
     const s = await statistika();
     const pr = s.p || {};
-    const narx = v => (v ? son(v) + " so'm" : '—');
     const T = [
-      ['Bepul', 0, ['Barcha fanlar va mavzular', "O'yinlar va mashqlar", 'Kunlik test']],
-      ['Premium', pr.premium ?? pr.prem, ['AI ustoz va AI generator', 'Cheksiz sinov imtihonlari', 'Batafsil statistika']],
-      ['VIP', pr.vip, ['Premium hammasi', 'Ustoz bilan guruh darslari', 'Natija kafolati']],
+      { nom: 'Bepul', narx: null, L: ['Barcha fanlar va mavzular', "O'yinlar va mashqlar", 'Kunlik test'] },
+      { nom: 'Premium', narx: pr.m, yil: pr.y, L: ['AI ustoz va AI generator', 'Cheksiz sinov imtihonlari', 'Batafsil statistika'] },
+      { nom: 'VIP', narx: pr.v, L: ['Premiumdagi hammasi', 'Ustoz bilan guruh darslari', 'Natija kafolati'] },
     ];
     return h(
       'div.tariflar',
-      ...T.map(([n, v, L], i) =>
-        h('section.karta.tarif', { 'data-asosiy': i === 1 ? '' : null }, h('h2.h3', n), h('strong.h2', i ? narx(v) : 'Bepul'), i && h('span.kichik', 'oyiga'), h('ul', ...L.map(x => h('li', x))), i ? tugma('Tanlash', { href: kirganmi() ? '/oyna/tolov/' + n.toLowerCase() : '/kirish?qayt=/tariflar', tur: i === 1 ? 'sariq' : 'oq', keng: true }) : null),
+      ...T.map((t, i) =>
+        h(
+          'section.karta.tarif',
+          { 'data-asosiy': i === 1 ? '' : null },
+          h('h2.h3', t.nom),
+          h('strong.h2', t.narx ? son(t.narx) + " so'm" : i ? '—' : "0 so'm"),
+          h('span.kichik', i ? 'oyiga' : 'doim bepul'),
+          t.yil > 0 && h('span.kichik', 'Yillik: ' + son(t.yil) + " so'm"),
+          h('ul', ...t.L.map(x => h('li', x))),
+          i > 0 && tugma('Tanlash', { href: kirganmi() ? '/tolovlar?tarif=' + t.nom.toLowerCase() : '/kirish?qayt=/tariflar', tur: i === 1 ? 'sariq' : 'oq', keng: true }),
+        ),
       ),
     );
   },

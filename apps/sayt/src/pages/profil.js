@@ -3,7 +3,7 @@ import '../styles/bolimlar.css';
 import { h, son } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { api } from '../core/api.js';
-import { sarlavha, blok, qator, kirishKerak, progress, skelet, xato } from '../ui/komponent.js';
+import { sarlavha, blok, qator, kirishKerak, progress, skelet, xato, bosh, tugma } from '../ui/komponent.js';
 import { harflar } from '../ui/qobiq.js';
 import { ikon } from '../ui/ikon.js';
 
@@ -35,34 +35,36 @@ export default async function profil({ p = {} }) {
     ),
   );
   let ichi;
-  if (bolim === 'reyting') {
-    const r = await api('ses.liga', { token: S.token });
-    ichi = r.err
-      ? xato(r.err)
-      : h(
-          'ol.ruyxat.reyting',
-          ...(r.list || r.top || []).slice(0, 30).map((x, i) => h('li.qator', h('span.reyting__orin', i + 1), h('span.qator__nom', x.name || x.n || '—'), h('strong', son(x.xp ?? x.ball ?? 0)))),
-        );
+  const st = bolim && S.stok ? await api('me.stats', { stok: S.stok }) : null;
+  if (bolim && !S.stok) ichi = bosh({ ikonka: 'grafik', nom: 'Avval fan tanlang', matn: 'Statistika va reyting tanlangan fan bo‘yicha yuritiladi.', amal: tugma('Fanlar', { href: '/fanlar' }) });
+  else if (st?.err) ichi = xato(st.err);
+  else if (bolim === 'reyting') {
+    const r = st.rank || {};
+    ichi = h(
+      'div.vidjetlar',
+      h('div.vidjet', h('span.kichik', 'Liga'), h('strong.h2', r.name || '—'), r.next && h('span.kichik', `Keyingi: ${r.next.name} (${son(r.next.at)} XP)`)),
+      st.place > 0 && h('div.vidjet', h('span.kichik', "Fan bo'yicha o'rin"), h('strong.h2', st.place + '-o‘rin')),
+      st.gplace > 0 && h('div.vidjet', h('span.kichik', "Guruhdagi o'rin"), h('strong.h2', st.gplace + '-o‘rin')),
+      h('div.vidjet', h('span.kichik', 'Haftalik XP'), h('strong.h2', son(st.wk || 0))),
+    );
   } else if (bolim === 'statistika') {
-    const st = await api('me.stats', { token: S.token });
-    ichi = st.err
-      ? xato(st.err)
-      : h(
-          'div.vidjetlar',
-          ...[
-            ['Javoblar', st.javob ?? st.total],
-            ["To'g'ri", st.togri ?? st.ok],
-            ['Aniqlik', st.aniq != null ? st.aniq + '%' : null],
-            ["O'yinlar", st.oyin ?? st.games],
-          ]
-            .filter(([, v]) => v != null)
-            .map(([n, v]) => h('div.vidjet', h('span.kichik', n), h('strong.h2', typeof v === 'number' ? son(v) : v))),
-        );
+    const aniq = st.total ? Math.round((st.correct / st.total) * 100) : null;
+    ichi = h(
+      'div',
+      h(
+        'div.vidjetlar',
+        h('div.vidjet', h('span.kichik', 'Javoblar'), h('strong.h2', son(st.total || 0))),
+        h('div.vidjet', h('span.kichik', "To'g'ri"), h('strong.h2', son(st.correct || 0))),
+        aniq != null && h('div.vidjet', h('span.kichik', 'Aniqlik'), h('strong.h2', aniq + '%')),
+        h('div.vidjet', h('span.kichik', 'Eng uzun seriya'), h('strong.h2', son(st.best || 0) + ' kun')),
+      ),
+      (st.badges || []).length > 0 && blok('Nishonlar', { id: 'p-nish' }, h('div.chiplar', ...st.badges.map(x => h('span.chip', x.name)))),
+    );
   } else {
     const maqsad = 20;
     ichi = h(
       'div',
-      h('section.karta', h('h2.h3', 'Bugungi maqsad'), progress(Math.min(S.bugun || 0, maqsad), maqsad, { nom: 'Kunlik maqsad' }), h('p.kichik', `${S.bugun || 0} / ${maqsad} savol`)),
+      h('section.karta', h('h2.h3', 'Bugungi maqsad'), progress(Math.min(S.uy?.streak?.today || 0, maqsad), maqsad, { nom: 'Kunlik maqsad' }), h('p.kichik', `${S.uy?.streak?.today || 0} / ${maqsad} savol`)),
       blok(
         'Mening…',
         { id: 'p-men' },

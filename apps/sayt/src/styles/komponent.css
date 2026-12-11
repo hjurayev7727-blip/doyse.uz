@@ -590,6 +590,7 @@
   scrollbar-width: none;
   width: max-content;
   max-width: 100%;
+  max-width: 100%;
 }
 .ichki-tab a,
 .ichki-tab button {
@@ -795,4 +796,8 @@
   .xizmat__rasm {
     width: 100%;
   }
+}
+/* Grid bo'lmagan ota ichida ketma-ket bloklar yopishmasin */
+:not(.sahifa) > * + .blok {
+  margin-top: var(--s6);
 }
