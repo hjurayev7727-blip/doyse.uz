@@ -1,0 +1,116 @@
+// doyse.uz / mini.doyse.uz — kirish nuqtasi. Bitta kod, ikkala manzil (K4).
+import '@fontsource-variable/montserrat/wght.css';
+import '@fontsource-variable/inter/wght.css';
+import './styles/tokens.css';
+import './styles/asos.css';
+import './styles/qobiq.css';
+import './styles/komponent.css';
+
+import { h, mount } from './core/dom.js';
+import { yol, boshla, bor } from './core/router.js';
+import { S, kuzat, yuklash, tayyorKut } from './core/sessiya.js';
+import { tgBoshlash, orqagaTugma } from './core/tg.js';
+import { qobiqYasash, qobiqYangila, foydalanuvchi } from './ui/qobiq.js';
+import { xato, skelet } from './ui/komponent.js';
+import { kirishgaQaytish } from './pages/kirish.js';
+
+// ---- Yo'llar (K5: haqiqiy manzillar). Har sahifa alohida bo'lak — kerak bo'lganda yuklanadi (K27). ----
+const P = {
+  bosh: () => import('./pages/bosh.js'),
+  sertifikat: () => import('./pages/sertifikat.js'),
+  fanlar: () => import('./pages/fanlar.js'),
+  fan: () => import('./pages/fan.js'),
+  dars: () => import('./pages/dars.js'),
+  yana: () => import('./pages/yana.js'),
+  oyinlar: () => import('./pages/oyinlar.js'),
+  kurslar: () => import('./pages/kurslar.js'),
+  studiya: () => import('./pages/studiya.js'),
+  profil: () => import('./pages/profil.js'),
+  qidiruv: () => import('./pages/qidiruv.js'),
+  kod: () => import('./pages/kod.js'),
+  kirish: () => import('./pages/kirish.js'),
+  shaxsiy: () => import('./pages/shaxsiy.js'),
+  yordam: () => import('./pages/yordam.js'),
+  topilmadi: () => import('./pages/topilmadi.js'),
+};
+yol('/', P.bosh);
+yol('/sertifikat/:bolim?', P.sertifikat, { ichki: false });
+yol('/fanlar', P.fanlar);
+yol('/fanlar/:id/mavzu/:t', () => import('./pages/mavzu.js'), { ichki: true });
+yol('/fanlar/:id/:bolim?', P.fan, { ichki: true });
+yol('/dars/:bolim?', P.dars);
+yol('/yana', P.yana);
+yol('/oyinlar/:id?', P.oyinlar);
+yol('/oyna/:tur/:id', () => import('./pages/oyna.js'), { ichki: true });
+yol('/jonli/:kod', () => import('./pages/oyna.js').then(m => ({ default: c => m.default({ ...c, p: { tur: 'jonli', id: c.p.kod } }) })), { ichki: true });
+yol('/kurslar/:id?', P.kurslar);
+yol('/studiya', P.studiya);
+yol('/profil/:bolim?', P.profil);
+yol('/qidiruv', P.qidiruv, { ichki: true });
+yol('/kod', P.kod, { ichki: true });
+yol('/kirish', P.kirish, { ichki: true });
+for (const s of ['vazifalar', 'bildirishnomalar', 'tolovlar', 'sozlamalar', 'ustoz', 'tariflar', 'maqolalar'])
+  yol('/' + s, () => P.shaxsiy().then(m => ({ default: c => m.default({ ...c, sahifa: s }) })));
+yol('/yordam', P.yordam);
+
+let asosiy;
+let navbat = 0;
+
+async function chiz(r) {
+  const meniki = ++navbat;
+  qobiqYangila(r.path);
+  orqagaTugma(!!r.y?.ichki, () => history.back());
+  const yukla = r.y ? r.y.yukla : P.topilmadi;
+  asosiy.setAttribute('aria-busy', 'true');
+  if (!asosiy.firstChild || asosiy.dataset.yol !== r.path) mount(asosiy, h('div.sahifa', skelet('karta', 3)));
+  asosiy.dataset.yol = r.path;
+  try {
+    const [mod] = await Promise.all([yukla(), tayyorKut()]);
+    if (meniki !== navbat) return;
+    const natija = await mod.default({ p: r.p, query: r.query, path: r.path });
+    if (meniki !== navbat) return;
+    const { title, node, desc } = natija instanceof Node ? { node: natija } : natija;
+    document.title = title ? title + ' — Doyse' : "Doyse — yuristlar uchun ta'lim platformasi";
+    if (desc) document.querySelector('meta[name=description]')?.setAttribute('content', desc);
+    document.querySelector('link[rel=canonical]')?.setAttribute('href', 'https://doyse.uz' + r.path);
+    mount(asosiy, node);
+    asosiy.classList.remove('kirdi');
+    void asosiy.offsetWidth;
+    asosiy.classList.add('kirdi');
+    if (!history.state?.saqla) scrollTo({ top: 0 });
+  } catch (e) {
+    console.error(e);
+    if (meniki === navbat) mount(asosiy, xato(navigator.onLine ? 'srv' : 'net', () => chiz(r)));
+  } finally {
+    if (meniki === navbat) asosiy.removeAttribute('aria-busy');
+  }
+}
+
+async function ishga() {
+  const tema = localStorage.getItem('dy_tema');
+  if (tema === 'kun' || tema === 'tun') document.documentElement.dataset.tema = tema;
+  await tgBoshlash();
+  asosiy = qobiqYasash(document.getElementById('app'));
+  await kirishgaQaytish(); // Telegram/Google kirishdan qaytgan bo'lsa — tokenni oladi
+  let birinchi = true;
+  kuzat(() => {
+    foydalanuvchi();
+    if (!birinchi) chiz(window.__joriy); // kirish holati o'zgardi — sahifa yangi ma'lumot bilan
+    birinchi = false;
+  });
+  boshla(r => {
+    window.__joriy = r;
+    chiz(r);
+  });
+  yuklash();
+  // Eski service worker va keshlar (K9) — sw-tozalash.js ni sw.js o'rniga ro'yxatdan o'tkazamiz
+  // Eski service worker (K9): faqat oldingi saytdan qolgan bo'lsa — tozalovchi sw.js eski keshlarni o'chirib, o'zini o'chiradi
+  navigator.serviceWorker
+    ?.getRegistrations()
+    .then(r => r.length && navigator.serviceWorker.register('/sw.js'))
+    .catch(() => {});
+}
+
+ishga();
+
+export { bor, S, h };

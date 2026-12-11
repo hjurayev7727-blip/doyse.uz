@@ -1,0 +1,182 @@
+// Umumiy komponentlar. Har biri oddiy funksiya → DOM element. Sahifalar faqat shulardan yig'iladi — bir xil ko'rinish kafolati.
+import { h, son } from '../core/dom.js';
+import { xatoMatni } from '../core/api.js';
+import { kirganmi } from '../core/sessiya.js';
+import { ikon } from './ikon.js';
+
+/** Sahifa sarlavhasi: non yo'li (J17, faqat kompyuterda ko'rinadi) + sarlavha + izoh + o'ng tomonda amal. */
+export function sarlavha({ yol = [], nom, izoh, amal } = {}) {
+  return h(
+    'div.sarlavha',
+    yol.length > 0 &&
+      h(
+        'nav.nonyol',
+        { 'aria-label': "Sahifa yo'li" },
+        h(
+          'ol',
+          h('li', h('a', { href: '/' }, 'Bosh sahifa')),
+          ...yol.map((y, i) =>
+            h('li', i === yol.length - 1 || !y.url ? h('span', { 'aria-current': 'page' }, y.nom) : h('a', { href: y.url }, y.nom)),
+          ),
+        ),
+      ),
+    h('div.sarlavha__qator', h('div', h('h1.h1', nom), izoh && h('p.sarlavha__izoh', izoh)), amal),
+  );
+}
+
+/** Bo'lim (sahifa ichidagi blok) sarlavhasi + «Barchasi» havolasi. */
+export function blok(nom, { barchasi, izoh, id } = {}, ...ichi) {
+  return h(
+    'section.blok',
+    { 'aria-labelledby': id },
+    h(
+      'div.blok__bosh',
+      h('div', h('h2.h2', { id }, nom), izoh && h('p.blok__izoh', izoh)),
+      barchasi && h('a.havola-strelka', { href: barchasi }, 'Barchasi', ikon('ong', { o: 16 })),
+    ),
+    ...ichi,
+  );
+}
+
+export function tugma(matn, { tur = 'sariq', href, onclick, ikonka, kichik, keng, type = 'button', disabled, ariaLabel } = {}) {
+  const sinf = ['btn', 'btn--' + tur, kichik && 'btn--kichik', keng && 'btn--keng'].filter(Boolean).join('.');
+  const ichi = [ikonka && ikon(ikonka, { o: 18 }), matn && h('span', matn)];
+  return href
+    ? h('a.' + sinf, { href, 'aria-label': ariaLabel }, ...ichi)
+    : h('button.' + sinf, { type, onclick, disabled, 'aria-label': ariaLabel }, ...ichi);
+}
+
+/** Xizmat qatori (G8, H14): ikonka/rasm · nom · vaqt · foydalanish · reyting · o'ng strelka. */
+export function qator({ url, nom, izoh, rasm, ikonka, rang, vaqt, soni, reyting, belgi, qulf, onclick }) {
+  const teg = url ? 'a.qator' : 'button.qator';
+  return h(
+    teg,
+    { href: url, type: url ? undefined : 'button', onclick, class: qulf ? 'qator--qulf' : '' },
+    rasm
+      ? h('img.qator__rasm', { src: rasm, alt: '', loading: 'lazy', decoding: 'async', width: 48, height: 48 })
+      : h('span.qator__ikon', { style: rang ? { '--r': rang } : null }, ikon(ikonka || 'fanlar', { o: 22 })),
+    h(
+      'span.qator__matn',
+      h('span.qator__nom', nom, belgi && h('span.belgi', belgi)),
+      (izoh || vaqt || soni || reyting) &&
+        h(
+          'span.qator__meta',
+          izoh && h('span', izoh),
+          vaqt && h('span', ikon('soat', { o: 14 }), vaqt),
+          soni != null && soni > 0 && h('span', ikon('odamlar', { o: 14 }), son(soni, true)),
+          reyting && h('span', ikon('yulduz', { o: 14, sinf: 'ikon--yulduz' }), String(reyting).replace('.', ',')),
+        ),
+    ),
+    qulf ? ikon('qulf', { o: 18, sinf: 'qator__strelka' }) : ikon('ong', { o: 18, sinf: 'qator__strelka' }),
+  );
+}
+
+/** Soha (bo'lim) kartasi (G5): nom + 2 ta misol havola + «Barchasi» + burchakda ikonka. */
+export function sohaKarta(b, misollar = []) {
+  return h(
+    'article.soha',
+    { style: { '--r': b.rang } },
+    h('span.soha__ikon', ikon(b.ikon, { o: 26 })),
+    h('h3.soha__nom', h('a.soha__havola', { href: b.url }, b.toliq || b.nom)),
+    h('p.soha__tavsif', b.tavsif),
+    misollar.length > 0 && h('ul.soha__misol', ...misollar.slice(0, 2).map(m => h('li', h('a', { href: m.url }, m.nom)))),
+    h('a.havola-strelka.soha__barchasi', { href: b.url, tabindex: '-1', 'aria-hidden': 'true' }, 'Barchasi', ikon('ong', { o: 16 })),
+  );
+}
+
+/** Kontent shaklidagi skelet (D12). */
+export function skelet(tur = 'qator', n = 3) {
+  const bir = {
+    qator: () => h('div.skelet-qator', h('span.skelet.skelet--kv'), h('span.skelet-ustun', h('span.skelet'), h('span.skelet.skelet--qisqa'))),
+    karta: () => h('div.karta.skelet-karta', h('span.skelet.skelet--rasm'), h('span.skelet'), h('span.skelet.skelet--qisqa')),
+    vidjet: () => h('div.vidjet.skelet-karta', h('span.skelet.skelet--qisqa'), h('span.skelet.skelet--katta')),
+  }[tur];
+  return h('div.skeletlar', { 'aria-busy': 'true', 'aria-label': 'Yuklanmoqda' }, ...Array.from({ length: n }, bir));
+}
+
+/** Bo'sh holat. */
+export function bosh({ ikonka = 'yana', nom, matn, amal }) {
+  return h('div.bosh-holat', h('span.bosh-holat__ikon', ikon(ikonka, { o: 28 })), h('h3.h3', nom), matn && h('p', matn), amal);
+}
+
+/** Xato holati — qayta urinish tugmasi bilan. */
+export function xato(err, qayta) {
+  return h(
+    'div.bosh-holat.bosh-holat--xato',
+    { role: 'alert' },
+    h('span.bosh-holat__ikon', ikon('yordam', { o: 28 })),
+    h('h3.h3', 'Yuklab bo‘lmadi'),
+    h('p', xatoMatni(err)),
+    qayta && tugma('Qayta urinish', { tur: 'oq', onclick: qayta }),
+  );
+}
+
+/** K21: mehmon faqat ko'radi — ishlatish uchun kirish. Bosilganda shu oyna chiqadi. */
+export function kirishKerak(nima = 'Bu xizmatdan foydalanish') {
+  return h(
+    'div.kirish-kerak',
+    h('span.kirish-kerak__ikon', ikon('qulf', { o: 22 })),
+    h('div', h('strong', nima + ' uchun hisobingizga kiring'), h('p', 'Telegram yoki Google orqali, parolsiz — 10 soniya.')),
+    tugma('Kirish', { href: '/kirish?qayt=' + encodeURIComponent(location.pathname) }),
+  );
+}
+
+/** Mehmon bosganda kirishga yo'naltiradi, kirgan bo'lsa amalni bajaradi. */
+export function kirganda(fn) {
+  return e => {
+    if (kirganmi()) return fn(e);
+    e?.preventDefault?.();
+    location.assign('/kirish?qayt=' + encodeURIComponent(location.pathname));
+  };
+}
+
+export function chiplar(variantlar, tanlangan, ozgarganda, { nom = 'Saralash' } = {}) {
+  const g = h('div.chiplar', { role: 'radiogroup', 'aria-label': nom });
+  const chiz = v => {
+    for (const b of g.children) {
+      const t = b.dataset.v === v;
+      b.classList.toggle('faol', t);
+      b.setAttribute('aria-checked', t ? 'true' : 'false');
+    }
+  };
+  for (const v of variantlar) {
+    g.append(
+      h(
+        'button.chip',
+        {
+          type: 'button',
+          role: 'radio',
+          dataset: { v: v.id },
+          onclick: () => {
+            chiz(v.id);
+            ozgarganda(v.id);
+          },
+        },
+        v.nom,
+        v.soni != null && h('span.chip__son', son(v.soni)),
+      ),
+    );
+  }
+  chiz(tanlangan);
+  return g;
+}
+
+/** Progress chizig'i. */
+export function progress(qiymat, maks = 100, { nom } = {}) {
+  const p = Math.max(0, Math.min(100, maks ? (qiymat / maks) * 100 : 0));
+  return h(
+    'div.progress',
+    { role: 'progressbar', 'aria-valuenow': Math.round(p), 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-label': nom },
+    h('span', { style: { width: p + '%' } }),
+  );
+}
+
+let toastT;
+export function xabarnoma(matn, tur = '') {
+  let t = document.querySelector('.toast');
+  if (!t) document.body.append((t = h('div.toast', { role: 'status' })));
+  t.textContent = matn;
+  t.className = 'toast korinadi ' + (tur ? 'toast--' + tur : '');
+  clearTimeout(toastT);
+  toastT = setTimeout(() => t.classList.remove('korinadi'), 3200);
+}

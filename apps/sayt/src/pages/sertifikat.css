@@ -1,0 +1,81 @@
+.sert-holat {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  gap: var(--s4);
+  align-items: center;
+  padding: var(--s5);
+  border-radius: var(--r);
+  background: var(--kok) url(/rasm/kampus/imtihon.webp) center / cover;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #fff;
+}
+.sert-holat::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(14, 26, 51, 0.86);
+}
+.sert-holat__band {
+  display: grid;
+  gap: 4px;
+  padding: var(--s4);
+  border-radius: var(--r-sm);
+  background: rgba(255, 255, 255, 0.1);
+  -webkit-backdrop-filter: var(--blur);
+  backdrop-filter: var(--blur);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+.sert-holat__nom {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.78);
+}
+.sert-holat__son {
+  font: 800 30px/1.1 var(--f-sarlavha);
+  color: var(--sariq);
+  font-variant-numeric: tabular-nums;
+}
+.sert-holat__izoh {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.78);
+}
+@media (max-width: 1023px) {
+  .sert-holat {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .sert-holat .btn {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 559px) {
+  .sert-holat {
+    grid-template-columns: 1fr 1fr;
+    padding: var(--s4);
+    gap: var(--s3);
+  }
+  .sert-holat__band:first-child {
+    grid-column: 1 / -1;
+  }
+}
+.qonun__n {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: var(--sariq-och);
+  color: var(--diqqat);
+  font: 700 14px/1 var(--f-sarlavha);
+}
+.qonun .progress {
+  margin-top: 6px;
+  max-width: 320px;
+  height: 6px;
+}

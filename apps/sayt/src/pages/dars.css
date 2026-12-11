@@ -1,0 +1,28 @@
+.dars-kod {
+  display: grid;
+  grid-template-columns: 1fr minmax(260px, 380px);
+  gap: var(--s4);
+  align-items: center;
+}
+@media (max-width: 719px) {
+  .dars-kod {
+    grid-template-columns: 1fr;
+  }
+}
+.bugun-karta {
+  display: grid;
+  gap: var(--s3);
+  padding: var(--s5);
+  border-radius: var(--r);
+  background: var(--kok);
+  color: #fff;
+}
+.bugun-karta .h2 {
+  color: #fff;
+}
+.bugun-karta p {
+  color: rgba(255, 255, 255, 0.8);
+}
+.bugun-karta .progress {
+  background: rgba(255, 255, 255, 0.16);
+}

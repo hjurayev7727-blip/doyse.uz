@@ -1,0 +1,94 @@
+.fan-bosh {
+  display: flex;
+  gap: var(--s5);
+  align-items: center;
+}
+.fan-bosh__rasm {
+  width: 120px;
+  height: 120px;
+  flex: none;
+  border-radius: var(--r);
+  object-fit: cover;
+  box-shadow: var(--soya);
+}
+.fan-bosh__matn {
+  display: grid;
+  gap: var(--s3);
+  min-width: 0;
+}
+.fan-bosh__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  color: var(--matn-2);
+  font-size: 14px;
+}
+.fan-bosh__meta li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+@media (max-width: 559px) {
+  .fan-bosh__rasm {
+    width: 76px;
+    height: 76px;
+    border-radius: var(--r-sm);
+  }
+  .fan-bosh {
+    gap: var(--s4);
+  }
+}
+.mavzular {
+  display: grid;
+  background: var(--yuza);
+  border-radius: var(--r);
+  box-shadow: var(--soya);
+  overflow: hidden;
+}
+.mavzu {
+  display: flex;
+  align-items: center;
+  gap: var(--s4);
+  padding: 14px var(--s5);
+}
+.mavzu + .mavzu {
+  border-top: 1px solid var(--chiziq);
+}
+.mavzu__raqam {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: var(--sariq-och);
+  color: var(--diqqat);
+  font: 700 15px/1 var(--f-sarlavha);
+}
+.mavzu__matn {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+.mavzu__nom {
+  font: 600 16px/1.35 var(--f-matn);
+}
+.mavzu__amal {
+  display: flex;
+  gap: 6px;
+  flex: none;
+}
+@media (max-width: 719px) {
+  .mavzu {
+    flex-wrap: wrap;
+  }
+  .mavzu__amal {
+    width: 100%;
+    padding-left: 56px;
+  }
+  .mavzu__amal .btn {
+    flex: 1;
+  }
+}
+
