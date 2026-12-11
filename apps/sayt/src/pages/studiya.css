@@ -197,3 +197,133 @@
     padding: var(--s4);
   }
 }
+/* 12.12: o'yin generatori — 3 qadam */
+.yr-qadamlar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.yr-qadamlar button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--fon);
+  color: var(--matn-3);
+  font: 600 14px/1.2 var(--f-matn);
+  text-align: left;
+  cursor: pointer;
+}
+.yr-qadamlar button:disabled {
+  cursor: default;
+}
+.yr-qadamlar span {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--yuza-2);
+  font-weight: 700;
+}
+.yr-qadamlar .faol button {
+  background: var(--sariq-och);
+  color: var(--matn);
+}
+.yr-qadamlar .faol span,
+.yr-qadamlar .tayyor span {
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+}
+.yr-qadamlar .tayyor button {
+  color: var(--matn-2);
+}
+.g-qadam[hidden] {
+  display: none;
+}
+.yr-turlar {
+  display: grid;
+  gap: var(--s4);
+}
+.yr-guruh {
+  display: grid;
+  gap: var(--s2);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.yr-guruh legend {
+  margin-bottom: var(--s2);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--matn-2);
+}
+.yr-nom {
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--matn-2);
+}
+.yr-toldir {
+  display: grid;
+  gap: var(--s3);
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: var(--fon);
+}
+.yr-toldir summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+.yr-toldir summary::-webkit-details-marker {
+  display: none;
+}
+.yr-toldir summary::after {
+  content: '+';
+  margin-left: auto;
+  font-size: 20px;
+  color: var(--matn-3);
+}
+.yr-toldir[open] summary::after {
+  content: '−';
+}
+.yr-toldir[open] > :not(summary) {
+  margin-top: var(--s3);
+}
+.yr-almash {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--havola, #1f4fb8);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.yr-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  justify-content: space-between;
+  align-items: center;
+}
+@media (max-width: 560px) {
+  .yr-qadamlar button {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 12px;
+    text-align: center;
+  }
+}

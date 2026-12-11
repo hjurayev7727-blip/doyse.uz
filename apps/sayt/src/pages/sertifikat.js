@@ -103,11 +103,33 @@ export default async function sertifikat({ p }) {
         ? bosh({ ikonka: 'sertifikat', nom: 'Qonunlar yuklanmadi', matn: "Birozdan keyin qayta urinib ko'ring." })
         : kirishKerak("Qonunlar bo'yicha testlar");
   } else if (tab === 'testlar') {
-    ichi = blok(
-      'Testlar',
-      { id: 's-t', izoh: 'Har biri avval qisqa tanishtiruv, keyin test' },
-      h('div.ruyxat', ...SERT_XIZMAT.filter(x => ['kunlik', 'aqlli', 'sinov'].includes(x.id)).map(x => qator({ url: '/sertifikat/' + x.id, nom: x.nom, izoh: x.izoh, ikonka: x.ikonka, rang: '#C99400', vaqt: x.vaqt }))),
-      h('p.kichik', { style: { marginTop: 'var(--s3)' } }, "Bitta qonun yoki dars bo'yicha test — «Qonunlar» va «Darsliklar» tablarida, o'sha qonun yoki dars ichida."),
+    // 12.12 (Sultan: «Hamma testlar: Darslik, qonunchilik, imtihon formati») — barcha testlar shu tabda, 3 guruh
+    const qRuyxat = h('div.ruyxat');
+    const qChiz = soz => {
+      const L = Q.filter(q => !soz || q.nom.toLowerCase().includes(soz.toLowerCase()));
+      qRuyxat.replaceChildren(...(L.length ? L.map(q => qonunQator(q, 0, true)) : [h('p.kichik', 'Bunday qonun topilmadi.')]));
+    };
+    qChiz('');
+    ichi = h(
+      'div.sahifa',
+      blok(
+        'Imtihon formatidagi testlar',
+        { id: 's-t', izoh: 'Rasmiy format, kunlik test va xatolar ustida ishlash' },
+        h('div.ruyxat', ...['sinov', 'kunlik', 'aqlli'].map(id => SERT_XIZMAT.find(x => x.id === id)).map(x => qator({ url: '/sertifikat/' + x.id, nom: x.nom, izoh: x.izoh, ikonka: x.ikonka, rang: '#C99400', vaqt: x.vaqt }))),
+      ),
+      blok(
+        'Darslik testlari',
+        { id: 's-td', izoh: '8–11-sinf darsliklari: har dars bo‘yicha 10 savollik mashq' },
+        h('div.ruyxat', ...DARSLIKLAR.map(d => qator({ url: '/sertifikat/darslik/' + d.sinf, nom: d.sinf + '-sinf darsligi testlari', izoh: son(d.darslar.length) + ' ta dars, har birida mashq', ikonka: 'fanlar', rang: '#C99400' }))),
+      ),
+      Q.length
+        ? blok(
+            'Qonunchilik testlari',
+            { id: 's-tq', izoh: Q.length + ' ta qonun: har biri bo‘yicha test' },
+            h('label.sert-izla', ikon('qidiruv', { o: 20 }), h('input', { type: 'search', placeholder: 'Qonun nomini yozing', 'aria-label': 'Qonun testini qidirish', oninput: e => qChiz(e.target.value.trim()) })),
+            qRuyxat,
+          )
+        : blok('Qonunchilik testlari', { id: 's-tq' }, kirganmi() ? bosh({ ikonka: 'sertifikat', nom: 'Qonunlar yuklanmadi', matn: "Birozdan keyin qayta urinib ko'ring." }) : kirishKerak("Qonunlar bo'yicha testlar")),
     );
   } else {
     const tartib = [...urinilgan].sort((a, b) => a.best - b.best);
@@ -181,10 +203,10 @@ function natijaBand(nom, qiymat, izoh) {
   return h('div.sert-natija__band', h('span.kichik', nom), h('strong.sert-natija__son', qiymat), h('span.kichik', izoh));
 }
 
-function qonunQator(q) {
+function qonunQator(q, _i, test = false) {
   return h(
     'a.qator.qonun',
-    { href: '/sertifikat/qonun?id=' + encodeURIComponent(q.id) },
+    { href: (test === true ? '/imtihon/qonun?id=' : '/sertifikat/qonun?id=') + encodeURIComponent(q.id) },
     h('span.qonun__n', String(q.n)),
     h(
       'span.qator__matn',

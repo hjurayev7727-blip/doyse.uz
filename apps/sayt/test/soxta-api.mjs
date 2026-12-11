@@ -57,6 +57,7 @@ const APLUS = {
   'mock.finish': () => ({ ok: 1 }),
 };
 const POST = {
+  'm6.fr': () => ({ ok: 1, list: [{ id: 7, name: 'Dilnoza Aliyeva', ini: 'DA', streak: 5, today: 1, xp: 1200, pair: 1 }, { id: 9, name: 'Jasur Karimov', ini: 'JK', streak: 0, today: 0, xp: 640 }] }),
   'y9.rooms': () => ({ ok: 1, rooms: [
     { room: '', title: 'Umumiy chat', last: { n: 'Sardor', t: CHAT.at(-1).t, ts: CHAT.at(-1).ts }, unread: 2 },
     { room: 'g', title: '7-guruh', last: { n: 'Ustoz', t: 'Ertaga 21:00 da dars', ts: Date.now() - 7200e3 }, unread: 1 },

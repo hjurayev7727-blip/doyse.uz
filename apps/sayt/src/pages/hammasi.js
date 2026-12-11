@@ -41,7 +41,7 @@ const G = [
     L: [
       ['Umumiy chat', '/chat/umumiy', 'chat'],
       ['Guruh va jamoa chatlari', '/chat', 'odamlar'],
-      ['Do‘stlar', '/profil', 'profil'],
+      ['Do‘stlar', '/chat?k=dostlar', 'odamlar'],
     ],
   },
   {

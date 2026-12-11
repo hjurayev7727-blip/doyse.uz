@@ -262,3 +262,33 @@
 .xab--ketmoqda {
   opacity: 0.65;
 }
+/* 12.12: Chatlar · Do'stlar tablari */
+.chat-tab {
+  margin: 0 0 4px;
+}
+.chat-tab a {
+  flex: 1;
+  justify-content: center;
+}
+.chat-dost {
+  grid-template-columns: 48px minmax(0, 1fr) auto;
+}
+.chat-dost:hover {
+  background: transparent;
+}
+.chat-dost .belgi {
+  margin-left: 6px;
+  font-size: 12px;
+}
+.chat-dost__amal {
+  display: flex;
+  gap: 6px;
+}
+@media (max-width: 520px) {
+  .chat-dost {
+    grid-template-columns: 40px minmax(0, 1fr);
+  }
+  .chat-dost__amal {
+    grid-column: 2;
+  }
+}
