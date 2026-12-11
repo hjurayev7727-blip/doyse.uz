@@ -14,6 +14,7 @@ import { runWeeklyReports } from "@/lib/weekly";
 import { runReengage } from "@/lib/reengage";
 import { paused } from "@/lib/bot-pause";
 import { processScheduled } from "@/lib/broadcast-server";
+import { giperTick } from "@/lib/giper-yubor";
 
 export const maxDuration = 60;
 
@@ -45,5 +46,7 @@ export async function POST(request: NextRequest) {
   const weekly = await runWeeklyReports().catch((e) => recordFailure("weekly", e));
   // v7 AI sotuvchi: 11:00–11:20 — sovigan talabalarga 1/3/7-kun qaytarish (1-kun avtomatik, 3/7 — qoralama, operator tasdiqlaydi)
   const reengage = (await paused("reengage")) ? null : await runReengage().catch((e) => recordFailure("reengage", e));
-  return NextResponse.json({ ...(typeof tick === "object" && tick ? tick : { tick }), diag, diag0, ads, ...(nudge ? { nudge } : {}), ops, league, weekly, reengage, broadcasts });
+  // 11.12 (APL-0008): GIPER material, quiz, test, kalit va natija. Oxirida: quiz to'lqini ~30 s oladi, boshqa ishlar kutmasin
+  const giper = await giperTick(api).catch((e) => recordFailure("giper", e));
+  return NextResponse.json({ ...(typeof tick === "object" && tick ? tick : { tick }), diag, diag0, ads, ...(nudge ? { nudge } : {}), ops, league, weekly, reengage, broadcasts, giper });
 }
