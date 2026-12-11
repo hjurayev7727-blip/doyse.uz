@@ -7,6 +7,8 @@ import { sarlavha, blok, qator, xato, kirishKerak, progress, tugma } from '../ui
 import { ikon } from '../ui/ikon.js';
 import './sertifikat.css';
 
+const BOLIM = { 1: 'Davlat va huquq nazariyasi', 2: 'Konstitutsiyaviy huquq asoslari', 3: 'Huquq sohalari' };
+
 export const SERT_XIZMAT = [
   { id: 'kunlik', nom: 'Kunlik test', izoh: "Har kuni 10 ta savol — seriyangiz o'sadi", ikonka: 'kalendar', vaqt: '10 daqiqa' },
   { id: 'sinov', nom: 'Sinov imtihoni', izoh: 'Rasmiy formatda, vaqt bilan', ikonka: 'sertifikat', vaqt: '3 soat' },
@@ -53,7 +55,7 @@ export default async function sertifikat({ p }) {
 
   const bolimlar = new Map();
   for (const q of Q) {
-    const k = q.bolim || 'Boshqa';
+    const k = BOLIM[q.bolim] || q.bolim || 'Boshqa';
     if (!bolimlar.has(k)) bolimlar.set(k, []);
     bolimlar.get(k).push(q);
   }

@@ -9,7 +9,7 @@ const FANLAR = [
   ['xoh', 'Xalqaro ommaviy huquq', 3], ['jph', 'Jinoyat-protsessual huquqi', 3], ['fph', 'Fuqarolik protsessual huquqi', 3], ['dht', 'Davlat va huquq nazariyasi', 1],
   ['mah', 'Mehnat huquqi', 3], ['ekh', 'Ekologiya huquqi', 4], ['xkr', 'Xalqaro kriminalistika', 4], ['iph', "Iqtisodiy protsessual huquq", 4],
 ].map(([id, n, kurs]) => ({ id, n, kurs, q: 400 + id.length * 37, m: 18 }));
-const OYINLAR = FANLAR.flatMap(f => Array.from({ length: 6 }, (_, t) => ({ id: `${f.id}-${t + 1}-quiz`, fan: f.id, t: t + 1, type: 'quiz', title: `${f.n}: ${t + 1}-mavzu`, n: 20 })));
+const OYINLAR = FANLAR.flatMap(f => Array.from({ length: 6 }, (_, i) => { const t = 'm0' + (i + 1); return { id: `${f.id}-${t}-quiz`, fan: f.id, t, type: 'quiz', title: `${f.n}: ${i + 1}-mavzu`, n: 20 }; }));
 const AK = [['ai-yurist', 'Yurist uchun sun’iy intellekt', 'Texnologiya'], ['shartnoma', 'Shartnoma', 'Biznes'], ['soliq', 'Soliq', 'Biznes'], ['sud-yuristi', 'Sud yuristi', 'Amaliyot'], ['kelajak-yuristi', 'Kelajak yuristi', 'Karyera']].map(([kod, nom, yonalish]) => ({ kod, nom, yonalish, turi: 'Doyse Akademiya', tayyor: kod !== 'soliq' }));
 const stats = { n: { talaba: 18240, ustoz: 312, dars: 1460, javob: 2_140_000 }, p: { m: 49000, y: 390000, v: 149000 }, exam: '2027-03-15', fans: FANLAR };
 

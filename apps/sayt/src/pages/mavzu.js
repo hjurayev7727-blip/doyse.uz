@@ -4,6 +4,8 @@ import { apiGet } from '../core/api.js';
 import { fanlar, songgiQosh } from '../core/malumot.js';
 import { sarlavha, tugma, bosh, blok, qator } from '../ui/komponent.js';
 
+const OYIN_TUR = { quiz: 'Viktorina', tasnif: 'Tasnif', xotira: 'Xotira juftlari' };
+
 export default async function mavzu({ p }) {
   const [r, o] = await Promise.all([fanlar(), apiGet('oyinlar', {}, { ttl: 3600_000 })]);
   const f = (r.fans || []).find(x => x.id === p.id);
@@ -13,7 +15,7 @@ export default async function mavzu({ p }) {
   songgiQosh({ nom, url: location.pathname, ikonka: 'maqola' });
   let matn = null;
   try {
-    const j = await fetch(`/fan/${p.id}/${p.t}.json`).then(x => (x.ok ? x.json() : null));
+    const j = await fetch(`/fan/${p.id}/${p.t}.json`).then(x => (x.ok && /json/.test(x.headers.get('content-type') || '') ? x.json() : null));
     matn = j?.matn || j?.text || null;
   } catch {}
   const fanUrl = '/fanlar/' + f.id;
@@ -31,7 +33,7 @@ export default async function mavzu({ p }) {
           ? h('article.matn-blok', ...String(matn).split(/\n{2,}/).map(x => h('p', x)))
           : bosh({ ikonka: 'maqola', nom: 'Mavzu matni tayyorlanmoqda', matn: "Hozircha mashq va o'yinlar orqali o'rganing." }),
       ),
-      blok("Shu mavzu o'yinlari", { id: 'm-oy' }, h('div.ruyxat', ...oy.map(g => qator({ url: '/oyna/oyin/' + g.id, nom: g.type || "O'yin", izoh: g.n ? g.n + ' savol' : '', ikonka: 'oyinlar' })))),
+      blok("Shu mavzu o'yinlari", { id: 'm-oy' }, h('div.ruyxat', ...oy.map(g => qator({ url: '/oyna/oyin/' + g.id, nom: OYIN_TUR[g.type] || "O'yin", izoh: g.n ? g.n + ' savol' : '', ikonka: 'oyinlar' })))),
     ),
   };
 }
