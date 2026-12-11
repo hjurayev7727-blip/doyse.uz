@@ -42,7 +42,11 @@ for (const f of ['doska.html', 'shtab.html', 'panel.html']) {
 }
 
 // Xavfsizlik sarlavhalari — eski saytdagi siyosat o'zgarmaydi
-if (existsSync(join(ESKI, '_headers'))) cpSync(join(ESKI, '_headers'), join(OUT, '_headers'));
+if (existsSync(join(ESKI, '_headers'))) {
+  // Yangi sayt (/ va /index.html ham) Telegram ichida telegram-web-app.js ni yuklaydi (core/tg.js) — CSP da telegram.org bo'lmasa mini appda Telegram kirishi ishlamaydi.
+  const hd = readFileSync(join(ESKI, '_headers'), 'utf8').replace(/script-src 'self'(?! https:\/\/telegram\.org)/g, "script-src 'self' https://telegram.org");
+  writeFileSync(join(OUT, '_headers'), hd);
+}
 
 // Eski manzillar → yangi sahifalar (K11: 301). So'rov qatori (?room=, ?d=) Cloudflare tomonidan saqlanadi; SPA uni o'qiydi.
 const R = [
