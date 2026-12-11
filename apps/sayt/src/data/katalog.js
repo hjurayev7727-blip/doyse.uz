@@ -19,7 +19,7 @@ export const MEXANIKA = [
   ['gold', 'Oltin qidiruv', "Javob → sandiq: oltin, ×2 yoki o'g'irlash", 'sinf'],
   ['race', 'Poyga', "Har to'g'ri javob — mashinangiz oldinga", 'sinf'],
   ['byuro', 'Yuridik byuro', "Mijozga to'g'ri javob bering, sabri tugamasin", 'yakka'],
-  ['tower', "Qal'a himoyasi", "Javob = tanga, qo'riqchi qo'yib hujumni to'xtating", 'sinf'],
+  ['tower', "Qal'a himoyasi", "Javob = coin, qo'riqchi qo'yib hujumni to'xtating", 'sinf'],
   ['fish', 'Baliq ovi', "Javob = qarmoq; eng og'ir baliqni tuting", 'sinf'],
   ['court', 'Sud zali', 'Ayblov va Himoya — tarozi kimga og‘adi', 'sinf'],
   ['surv', 'Omon qolish', 'Uchta jon — xato javob bittasini oladi', 'yakka'],

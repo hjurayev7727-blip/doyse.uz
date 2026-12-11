@@ -32,7 +32,7 @@ export default async function profil({ p = {} }) {
     h(
       'ul.talaba-karta__son',
       h('li', ikon('olov', { o: 18 }), h('strong', son(S.seriya || 0)), h('span.kichik', 'kun seriya')),
-      h('li', ikon('tanga', { o: 18 }), h('strong', son(S.tanga || 0)), h('span.kichik', 'tanga')),
+      h('li', ikon('tanga', { o: 18 }), h('strong', son(S.tanga || 0)), h('span.kichik', 'coin')),
       h('li', ikon('yulduz', { o: 18 }), h('strong', son(S.xp || 0)), h('span.kichik', 'tajriba')),
       S.orin && h('li', ikon('kubok', { o: 18 }), h('strong', '#' + S.orin), h('span.kichik', "o'rin")),
     ),

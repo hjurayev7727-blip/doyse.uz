@@ -126,7 +126,7 @@ function oyinXizmat(id) {
       bloklar: [
         { nom: 'Qanday o‘ynaladi', ichi: o.tavsif + '. Avval fan va mavzuni tanlaysiz, keyin savollar shu mexanikada beriladi.' },
         { nom: 'Kim uchun', ichi: o.tur === 'sinf' ? "Ustoz sinf bilan jonli o'tkazadi: o'quvchilar kod bilan qo'shiladi." : "Yakka o'zingiz yoki do'stingiz bilan." },
-        { nom: 'Natija', ichi: "Ballar reyting, seriya va tangalaringizga qo'shiladi." },
+        { nom: 'Natija', ichi: "Ballar reyting, seriya va coinlaringizga qo'shiladi." },
       ],
     }),
   };

@@ -54,7 +54,7 @@ const QURUVCHI = {
       'div',
       h(
         'div.vidjetlar',
-        h('div.vidjet', h('span.kichik', 'Tanga'), h('strong.h2', son(S.tanga || 0))),
+        h('div.vidjet', h('span.kichik', 'Coin'), h('strong.h2', son(S.tanga || 0))),
         h('div.vidjet', h('span.kichik', 'Tarif'), h('strong.h2', S.vip ? 'VIP' : S.premium ? 'Premium' : 'Bepul'), st.until && h('span.kichik', 'gacha: ' + sana(st.until))),
       ),
       st.err === 'nofan'
