@@ -43,7 +43,7 @@ for (const s of BOSH) {
         const ich = fr ? await fr.evaluate(() => { const k = (location.hash.replace(/^#\/?/, '').split('/')[0]) || 'home'; return { k, bor: typeof V === 'object' ? !!V[k] || k === 'o' : null, t: (document.querySelector('#vw')?.innerText || '').trim().slice(0, 60) }; }).catch(e => ({ xato: e.message })) : null;
         natija = (natija || '') + ' ⟶ ' + (ich ? (ich.xato || ich.k + ': ' + ich.t.replace(/\s+/g, ' ')) : 'iframe yo‘q');
         if (!ich || ich.xato || ich.bor === false) holat = 'dvigatel yo‘li yo‘q';
-      } else if (new URL(BAZA + h).pathname === new URL(BAZA + s).pathname && !/^\/(dars|sertifikat|fanlar\/\w+|profil|oyinlar)(\/|$)/.test(h)) holat = 'o‘ziga qaytadi';
+      } else if (new URL(BAZA + h).pathname === new URL(BAZA + s).pathname && !/^\/(dars|sertifikat|fanlar|kurslar|studiya|ustoz|qidiruv|yordam|profil|oyinlar)?(\/|$)/.test(h)) holat = 'o‘ziga qaytadi'; // menyu bandi o'z sahifasida — normal
       if (/topilmadi/i.test(natija)) holat = '404';
       else if (!natija) holat = 'bo‘sh';
       else if (xatoMatn.length) holat = 'JS: ' + xatoMatn[0];
