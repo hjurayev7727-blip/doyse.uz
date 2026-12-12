@@ -17,7 +17,9 @@ const BEPUL = 10;
 // Hujjat № → kitobdagi boshlanish sahifasi (PDF sahifa raqami, «Dastur № N» banneri; pdftotext bilan aniqlangan).
 const QONUN_BET = {
   'qonunchilik-1': [5, 34, 40, 44, 47, 54, 69, 81, 121, 136, 151, 197, 222, 252, 306, 317, 335],
-  'qonunchilik-2': [5, 22, 53, 66, 82, 96, 117, 133, 139, 152, 168, 180, 189, 203, 211, 218, 227, 237, 248, 264, 274, 294, 307],
+  'qonunchilik-2': [
+    5, 22, 53, 66, 82, 96, 117, 133, 139, 152, 168, 180, 189, 203, 211, 218, 227, 237, 248, 264, 274, 294, 307,
+  ],
 };
 /** Hujjat № (1–40) → { id, a, m }: kitob qismi, birinchi va oxirgi sahifa. */
 export function qonunBet(n) {
@@ -68,7 +70,7 @@ export const PUBLIC_VIDEO = {
       const q = qonunBet(b.qonun);
       if (!q || q.id !== id) return { err: 'k' };
       if (!(await ugPremium(S, s.tg)) && !isAdminTg(S, s.tg)) return { err: 'premium' };
-      ((a = q.a), (m = q.m));
+      (a = q.a), (m = q.m);
     }
     return {
       ok: 1,

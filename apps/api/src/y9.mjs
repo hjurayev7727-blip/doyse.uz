@@ -38,7 +38,12 @@ const fail = e => ({ err: e, e });
 // P16 (12.12): admin chatda «Shtab» emas — haqiqiy ismi (boshqa fan profilidagi) + «Admin» belgisi
 async function haqiqiyIsm(S, tg, nom) {
   if (nom && nom !== 'Shtab') return nom;
-  const r = tg ? await S.db.prepare("SELECT name FROM mem WHERE tg = ? AND name <> 'Shtab' AND name <> '' LIMIT 1").bind(tg).first() : null;
+  const r = tg
+    ? await S.db
+        .prepare("SELECT name FROM mem WHERE tg = ? AND name <> 'Shtab' AND name <> '' LIMIT 1")
+        .bind(tg)
+        .first()
+    : null;
   return r?.name || 'Doyse admin';
 }
 const isKo = pk => String(pk || '').startsWith('ko_');
@@ -283,7 +288,13 @@ async function chatView(S, w, key = 'y9chat') {
     canPin: 1,
     ...((await modFree(S, w, key)) ? {} : { modCost: MOD_COIN }),
     ...(w.staff ? { staff: 1 } : {}),
-    list: (await Promise.all(L.slice(-50).map(async m => (m.n === 'Shtab' ? { ...m, n: shortName(await haqiqiyIsm(S, m.u, '')).name, adm: 1 } : m)))).map(m => {
+    list: (
+      await Promise.all(
+        L.slice(-50).map(async m =>
+          m.n === 'Shtab' ? { ...m, n: shortName(await haqiqiyIsm(S, m.u, '')).name, adm: 1 } : m,
+        ),
+      )
+    ).map(m => {
       const q = m.rp && byId.get(m.rp),
         rx = Object.entries(m.x || {}).map(([e, u]) => [e, u.length, u.includes(w.uid) ? 1 : 0]);
       return {
@@ -326,9 +337,17 @@ async function chatRooms(S, w, seenC) {
   let ozg = false;
   for (const [k, v] of Object.entries(seenC && typeof seenC === 'object' ? seenC : {})) {
     const n = Number(v) || 0;
-    if (String(k).length <= 40 && n > (Number(seen[k]) || 0) && n <= now() + 60e3) ((seen[k] = n), (ozg = true));
+    if (String(k).length <= 40 && n > (Number(seen[k]) || 0) && n <= now() + 60e3) (seen[k] = n), (ozg = true);
   }
-  if (ozg) await S.set(sk, Object.fromEntries(Object.entries(seen).sort((a, c) => c[1] - a[1]).slice(0, 200)));
+  if (ozg)
+    await S.set(
+      sk,
+      Object.fromEntries(
+        Object.entries(seen)
+          .sort((a, c) => c[1] - a[1])
+          .slice(0, 200),
+      ),
+    );
   const rooms = [{ room: '', title: 'Umumiy chat' }];
   const g = String(w.sgr || '');
   if (g) rooms.push({ room: 'g', title: g + '-guruh' });

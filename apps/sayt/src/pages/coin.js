@@ -54,7 +54,9 @@ export default async function coin({ p = {} }) {
   const bolim = BOLIM.find(b => b.id === (p.bolim || '')) || BOLIM[0];
   const yol = [{ nom: 'Bosh', url: '/' }, { nom: 'Shaxsiy kabinet', url: '/kabinet' }];
   if (!kirganmi()) return { title: 'Doyse coin', node: h('div.sahifa', sarlavha({ yol, nom: 'Doyse coin' }), kirishKerak('Coin markazi')) };
-  if (!S.stok) return { title: 'Doyse coin', node: h('div.sahifa', sarlavha({ yol, nom: 'Doyse coin' }), bosh({ ikonka: 'tanga', nom: 'Avval fan tanlang', matn: 'Coin hamyoni tanlangan fan profili bilan bog‘langan.', amal: tugma('Fanlar', { href: '/fanlar' }) })) };
+  // P65 (12.12): «fan tanlang» darvozasi yo'q — profil topilmasa sessiya qayta yuklanadi
+  if (!S.stok) await (await import('../core/sessiya.js')).yuklash().catch(() => {});
+  if (!S.stok) return { title: 'Doyse coin', node: h('div.sahifa', sarlavha({ yol, nom: 'Doyse coin' }), bosh({ ikonka: 'tanga', nom: 'Hamyon yuklanmadi', matn: 'Birozdan keyin qayta urinib ko‘ring.', amal: tugma('Qayta urinish', { onclick: () => location.reload() }) })) };
   const [shop, uy] = await Promise.all([api('y9.shop', { stok: S.stok }), api('v33.home', { stok: S.stok })]);
   if (shop.err && uy.err) return { title: 'Doyse coin', node: h('div.sahifa', sarlavha({ yol, nom: 'Doyse coin' }), xato(shop.err)) };
   if (uy.ok) S.uy = uy;

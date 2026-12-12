@@ -59,7 +59,7 @@ export const QURUVCHI = {
         h('div.vidjet', h('span.kichik', 'Tarif'), h('strong.h2', S.vip ? 'VIP' : S.premium ? 'Premium' : 'Bepul'), st.until && h('span.kichik', 'gacha: ' + sana(st.until))),
       ),
       st.err === 'nofan'
-        ? bosh({ ikonka: 'hamyon', nom: 'Avval fan tanlang', amal: tugma('Fanlar', { href: '/fanlar' }) })
+        ? bosh({ ikonka: 'hamyon', nom: 'Ma’lumot yuklanmadi', matn: 'Birozdan keyin qayta urinib ko‘ring.', amal: tugma('Qayta urinish', { onclick: () => location.reload() }) })
         : st.err
           ? xato(st.err)
           : blok(

@@ -137,13 +137,22 @@ ok(f3.togri === 0 && f3.res.every(r => r.javob), 'xato javoblar va to‘g‘ri j
   const m = await P['sert.test'](S(), { qonun: 'konst', mashq: 1 });
   ok(m.ok && m.vaqt === 0 && m.savollar.every(x => x.o), 'mashq: taymersiz, ochiq savolsiz');
   const c0 = await P['sert.check'](S(), { id: m.id, i: 0, a: m.savollar[0].o.indexOf(asl[m.savollar[0].q]) });
-  ok(c0.ok === 1 && c0.c === m.savollar[0].o.indexOf(asl[m.savollar[0].q]), 'check: to‘g‘ri javob darhol ' + JSON.stringify(c0));
+  ok(
+    c0.ok === 1 && c0.c === m.savollar[0].o.indexOf(asl[m.savollar[0].q]),
+    'check: to‘g‘ri javob darhol ' + JSON.stringify(c0),
+  );
   const c1 = await P['sert.check'](S(), { id: m.id, i: 1, a: 99 });
   ok(c1.ok === 0 && Number.isInteger(c1.c), 'check: xato javob va to‘g‘risi');
   const rs = await P['sert.resume'](S(), { id: m.id });
-  ok(rs.ok && rs.savollar.length === m.savollar.length && rs.javoblar[1] === 99 && rs.savollar[0].q === m.savollar[0].q, 'resume: savollar va javoblar saqlangan');
+  ok(
+    rs.ok && rs.savollar.length === m.savollar.length && rs.javoblar[1] === 99 && rs.savollar[0].q === m.savollar[0].q,
+    'resume: savollar va javoblar saqlangan',
+  );
   const fq = await P['sert.finish'](S(), { id: m.id, qism: 1, javoblar: [] });
-  ok(fq.ok && fq.jami === 2 && fq.togri === 1 && !fq.kech, 'qism: faqat javob berilganlar ' + JSON.stringify([fq.jami, fq.togri, fq.kech]));
+  ok(
+    fq.ok && fq.jami === 2 && fq.togri === 1 && !fq.kech,
+    'qism: faqat javob berilganlar ' + JSON.stringify([fq.jami, fq.togri, fq.kech]),
+  );
   ok((await P['sert.check'](S(), { id: m.id, i: 2, a: 0 })).err === 'done', 'check: yakunlangandan keyin yo‘q');
 }
 

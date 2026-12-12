@@ -171,7 +171,8 @@ export const PUBLIC_SERT = {
         .all();
       for (const r of R.results || []) best[r.tur === 'rasmiy' ? '_rasmiy' : r.qonun] = r.p;
       // P62 (12.12): haftalik o'sish — oxirgi 7 kun (Toshkent vaqti), har kun: ishlangan savol va o'rtacha %
-      const kun = 86400000, tz = 5 * 3600000;
+      const kun = 86400000,
+        tz = 5 * 3600000;
       const bugun = Math.floor((Date.now() + tz) / kun);
       const W = await S.db
         .prepare('SELECT togri, jami, tugadi FROM sert_urinish WHERE tg = ? AND tugadi >= ?')
@@ -252,7 +253,9 @@ export const PUBLIC_SERT = {
       Q = await qonunOf(S, b.qonun);
       if (!Q) return { err: 'qonun' };
       // P49/P50 (12.12): mashq rejimi — faqat variantli savollar, taymersiz, javob darhol (sert.check)
-      parts = b.mashq ? [await pick('y', MAVZU.y, Q.id)] : await Promise.all([pick('y', MAVZU.y, Q.id), pick('o', MAVZU.o, Q.id)]);
+      parts = b.mashq
+        ? [await pick('y', MAVZU.y, Q.id)]
+        : await Promise.all([pick('y', MAVZU.y, Q.id), pick('o', MAVZU.o, Q.id)]);
     }
     const L = parts.flat();
     if (rasmiy ? parts.some((p, i) => p.length < [RASMIY.y1, RASMIY.y2, RASMIY.o][i]) : L.length < 5)
@@ -306,7 +309,10 @@ export const PUBLIC_SERT = {
       c = ix ? ix.indexOf(r.c) : r.c;
     const A = J(U.javoblar, []) || [];
     A[i] = j;
-    await S.db.prepare('UPDATE sert_urinish SET javoblar = ? WHERE id = ? AND tugadi IS NULL').bind(JSON.stringify(A), U.id).run();
+    await S.db
+      .prepare('UPDATE sert_urinish SET javoblar = ? WHERE id = ? AND tugadi IS NULL')
+      .bind(JSON.stringify(A), U.id)
+      .run();
     return { ok: j === c ? 1 : 0, c, javob: o[r.c] || '', e: r.e || '', s: r.modda || '' };
   },
 
@@ -403,7 +409,13 @@ export const PUBLIC_SERT = {
       t.jami++;
       if (x.ok) t.togri++;
     }
-    const natija = { togri, jami: L.length, tur, res, kech: U.vaqt && Date.now() - U.ts > (U.vaqt + 60) * 1000 ? 1 : 0 };
+    const natija = {
+      togri,
+      jami: L.length,
+      tur,
+      res,
+      kech: U.vaqt && Date.now() - U.ts > (U.vaqt + 60) * 1000 ? 1 : 0,
+    };
     const up = await S.db
       .prepare(
         'UPDATE sert_urinish SET javoblar = ?, natija = ?, togri = ?, tugadi = ? WHERE id = ? AND tugadi IS NULL',
