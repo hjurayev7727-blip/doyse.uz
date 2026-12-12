@@ -35,6 +35,12 @@ import { FAN_DEF } from './fan.mjs';
 import { dmPk, dmContact, dmContacts } from './ijtimoiy.mjs';
 
 const fail = e => ({ err: e, e });
+// P16 (12.12): admin chatda «Shtab» emas — haqiqiy ismi (boshqa fan profilidagi) + «Admin» belgisi
+async function haqiqiyIsm(S, tg, nom) {
+  if (nom && nom !== 'Shtab') return nom;
+  const r = tg ? await S.db.prepare("SELECT name FROM mem WHERE tg = ? AND name <> 'Shtab' AND name <> '' LIMIT 1").bind(tg).first() : null;
+  return r?.name || 'Doyse admin';
+}
 const isKo = pk => String(pk || '').startsWith('ko_');
 export async function uidOf(S, w) {
   return String(w.tg || (await tgOf(S, w.pk)) || w.pk);
@@ -277,7 +283,7 @@ async function chatView(S, w, key = 'y9chat') {
     canPin: 1,
     ...((await modFree(S, w, key)) ? {} : { modCost: MOD_COIN }),
     ...(w.staff ? { staff: 1 } : {}),
-    list: L.slice(-50).map(m => {
+    list: (await Promise.all(L.slice(-50).map(async m => (m.n === 'Shtab' ? { ...m, n: shortName(await haqiqiyIsm(S, m.u, '')).name, adm: 1 } : m)))).map(m => {
       const q = m.rp && byId.get(m.rp),
         rx = Object.entries(m.x || {}).map(([e, u]) => [e, u.length, u.includes(w.uid) ? 1 : 0]);
       return {
@@ -291,6 +297,7 @@ async function chatView(S, w, key = 'y9chat') {
         ...(m.duel ? { duel: m.duel } : {}),
         ...(m.card ? { card: m.card } : {}),
         ...(m.sys ? { sys: 1 } : {}),
+        ...(m.adm || isAdminTg(S, m.u) ? { adm: 1 } : {}),
         ts: m.ts,
         me: m.u === w.uid ? 1 : 0,
         ...(m.u === w.uid ? { o: rd.filter(t => t >= m.ts).length } : {}),
@@ -311,7 +318,17 @@ async function poke(S, key) {
   }
 }
 // ro'yxat: har xonaning oxirgi xabari va o'qilmaganlar soni (oxirgi ko'rilgan vaqtni mijoz yuboradi — serverda holat yo'q)
-async function chatRooms(S, w, seen) {
+async function chatRooms(S, w, seenC) {
+  // P2 (12.12): o'qilgan holat serverda (kv cseen_<pk>) — telefon, kompyuter va mini app'da bir xil o'qilmagan son.
+  // Qurilma yuborgan «ko'rildi» vaqtlari bilan birlashtiriladi (har xona bo'yicha eng kechi).
+  const sk = 'cseen_' + w.pk,
+    seen = { ...((await S.get(sk)) || {}) };
+  let ozg = false;
+  for (const [k, v] of Object.entries(seenC && typeof seenC === 'object' ? seenC : {})) {
+    const n = Number(v) || 0;
+    if (String(k).length <= 40 && n > (Number(seen[k]) || 0) && n <= now() + 60e3) ((seen[k] = n), (ozg = true));
+  }
+  if (ozg) await S.set(sk, Object.fromEntries(Object.entries(seen).sort((a, c) => c[1] - a[1]).slice(0, 200)));
   const rooms = [{ room: '', title: 'Umumiy chat' }];
   const g = String(w.sgr || '');
   if (g) rooms.push({ room: 'g', title: g + '-guruh' });
@@ -341,9 +358,9 @@ async function chatRooms(S, w, seen) {
       m = L.at(-1),
       since = Number(seen?.[x.room || 'all']) || 0;
     x.last = m ? { n: m.u === w.uid ? 'Siz' : m.n, t: brief(m).slice(0, 80), ts: m.ts } : null;
-    x.unread = L.filter(v => v.ts > since && v.u !== w.uid).length;
+    x.unread = L.filter(v => v.ts > since && v.u !== w.uid && !v.sys).length;
   }
-  return { ok: 1, rooms: rooms.sort((a, b) => (b.last?.ts || 0) - (a.last?.ts || 0)) };
+  return { ok: 1, rooms: rooms.sort((a, b) => (b.last?.ts || 0) - (a.last?.ts || 0)), seen };
 }
 // shaxsiy xabar → qabul qiluvchiga bot xabari: bir suhbatdan 10 daqiqada ko'pi bilan 1 ta, 23:00–08:00 (Toshkent) jim
 export const quietHour = (t = Date.now()) => {
@@ -447,6 +464,11 @@ export async function annWeekly(S) {
 
 // 12.12 (Sultan, J13): noyob/epik/afsonaviy xarid — umumiy chatga tizim xabari (v33 annPush chaqiradi)
 export async function annChat(S, name, item, r) {
+  // P15 (12.12, Sultan): umumiy chatga faqat Afsonaviy bezak e'loni va soatiga ko'pi bilan 1 ta (chat e'londan to'lmasin)
+  if (r !== 'a') return;
+  const oxirgi = Number(await S.get('y9ann_t')) || 0;
+  if (now() - oxirgi < 3600e3) return;
+  await S.set('y9ann_t', now());
   const t =
     '✨ ' +
     String(name || '').slice(0, 40) +
@@ -849,13 +871,15 @@ export const PUBLIC_Y9 = {
     }
     const aud = voice ? await chatAudio(S, w, voice) : '';
     if (voice && !aud) return fail('bad');
+    const yozuvchi = shortName(await haqiqiyIsm(S, w.tg, w.name)).name;
     await kvUpdate(S, key, [], L =>
       [
         ...L,
         {
           id: rnd(8),
           u: w.uid,
-          n: shortName(w.name).name,
+          n: yozuvchi,
+          ...(w.admin ? { adm: 1 } : {}),
           t,
           ts: now(),
           r: [],

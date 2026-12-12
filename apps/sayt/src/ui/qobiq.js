@@ -86,15 +86,9 @@ export function qobiqYasash(ildiz) {
     { 'aria-label': 'Bo‘limlar' },
     ...TABLAR.map(t => h('a.tab', { href: t.url, dataset: { url: t.url } }, h('span.tab__ik', ikon(t.ikon, { o: 22 }), t.url === '/chat' && h('span.nishon', { hidden: true })), h('span', t.nom))),
   );
-  const murojaat = h(
-    'button.murojaat',
-    { type: 'button', 'aria-label': 'Murojaat: AI yordamchi yoki mutaxassis', onclick: () => import('./murojaat.js').then(m => m.murojaatOch()) },
-    ikon('naushnik', { o: 22 }), // 12.12 (Sultan): Chat ikonkasidan farq qilsin — yordam markazi (naushnik)
-    h('span.murojaat__nuqta', { 'aria-hidden': 'true' }),
-    h('span.murojaat__matn', 'Murojaat'),
-  );
-  el = { ...el, asosiy, panel, tablar, yuqori, murojaat };
-  mount(ildiz, panel, yuqori, h('div.sahna', asosiy), tablar, murojaat);
+  el = { ...el, asosiy, panel, tablar, yuqori };
+  // P27 (12.12): suzuvchi «Murojaat» tugmasi yo'q — Murojaat va AI ustoz Chat ichida
+  mount(ildiz, panel, yuqori, h('div.sahna', asosiy), tablar);
   menyuHolat();
   addEventListener('resize', menyuHolat, { passive: true });
   // shisha: sahifa aylantirilganda panel va tablar shaffof oyna bo'ladi (H4)
@@ -168,7 +162,6 @@ export function qobiqYangila(path) {
     a.classList.toggle('faol', faol);
     faol ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
   }
-  el.murojaat.hidden = path.startsWith('/chat'); // chat ichida yozish maydonini to'smasin (chatning o'zi muloqot joyi)
   foydalanuvchi();
 }
 

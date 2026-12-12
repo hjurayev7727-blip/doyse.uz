@@ -1329,3 +1329,108 @@
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
+/* ---------- P27 / P33 (12.12): AI ustoz, Murojaat, Bildirishnomalar — chat ichida ---------- */
+.chat-av--ai {
+  background: #ede3ff;
+  color: #5b34b8;
+}
+.chat-av--yordam {
+  background: #dff3e8;
+  color: #1d7a48;
+}
+.chat-av--bild {
+  background: #fff1cc;
+  color: #8a5a00;
+}
+.chat-q--maxsus .chat-q__matn span {
+  color: var(--matn-3);
+}
+.chat-q--maxsus:nth-child(3) {
+  border-bottom: 1px solid var(--chiziq, #eee3c8);
+  margin-bottom: 4px;
+}
+.chat-maxsus {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.chat-maxsus__ichi {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 12px 16px 24px;
+}
+.chat-maxsus__ichi .mur {
+  position: static;
+  width: auto;
+  max-width: 760px;
+  margin: 0 auto;
+  box-shadow: none;
+  background: transparent;
+}
+
+/* P16: admin nishoni */
+.xab__admin {
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+  vertical-align: 1px;
+}
+
+/* P18: ovozli xabar pleyeri (Telegram kabi) */
+.ovoz {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 200px;
+  max-width: 260px;
+  padding: 2px 0;
+}
+.ovoz__tug {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+  cursor: pointer;
+}
+.ovoz__tug .ikon {
+  transform: rotate(0deg);
+}
+.ovoz[data-holat='ijro'] .ovoz__tug {
+  background: var(--matn, #222);
+  color: #fff;
+}
+.ovoz__tolqin {
+  flex: 1;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  cursor: pointer;
+}
+.ovoz__tolqin i {
+  flex: 1;
+  min-width: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  opacity: 0.3;
+}
+.ovoz__tolqin i.on {
+  opacity: 1;
+}
+.ovoz__vaqt {
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  color: var(--matn-3);
+  min-width: 30px;
+}

@@ -84,12 +84,12 @@ export default async function bosh() {
       'div.sahifa.uy',
       hero, // 12.12 13:09 (Sultan): kampus foni + rasmli kartalar qatori va Vidjetlar bosh sahifada qoladi (my.gov kabi)
       vidjetlar({ kirgan, kun, sert }),
-      kirgan && bugunKarta(ish, kun),
+      kirgan && bugunKarta(ish, kun), // P35 (B): telefonda yashirin — «Bugun 10/10» vidjeti qoladi (CSS)
       !kirgan && mehmonTaklif(fanSoni),
       kitoblarBlok({ id: 'uy-kitob', izoh: 'Sertifikatga tayyorlov: 2 ta qonunchilik kitobi va DHA qo‘llanmasi' }),
       poygaBanner(shop?.season),
-      sekSarlavha("Bo'limlar", { id: 'uy-bol' }),
-      h('div.bk-tor', ...BOLIMLAR.map(bolimKarta)),
+      // P37 + P37b (12.12): «Bo'limlar» bloki olib tashlandi (tablarda bor) — o'rnida jonli faollik lentasi
+      kirgan ? faollikLenta() : [sekSarlavha("Bo'limlar", { id: 'uy-bol' }), h('div.bk-tor', ...BOLIMLAR.map(bolimKarta))],
       sekSarlavha('Ommabop', { barchasi: '/qidiruv', id: 'uy-omm' }),
       h('div.omq-tor', { role: 'list', 'aria-labelledby': 'uy-omm' }, ...ommabop.map(x => h('div', { role: 'listitem' }, ommabopQator(x)))),
       !kirgan && reytingBanner(st),
@@ -99,12 +99,13 @@ export default async function bosh() {
 
 /** Ommabop amallar (my.gov «Ommabop xizmatlar»): eng ko'p ishlatiladigan 6 ta. Foydalanish soni — server bersa ko'rsatiladi. */
 const OMMABOP = [
-  { nom: 'Bugungi vazifa — 10 savol', url: '/sertifikat/kunlik', ikonka: 'sertifikat', vaqt: '10 daq' },
-  { nom: 'Xatolar ustida ishlash', url: '/sertifikat/aqlli', ikonka: 'xato', vaqt: '15 daq' },
-  { nom: 'Sinov imtihoni', url: '/sertifikat/sinov', ikonka: 'vazifa', vaqt: '3 soat' },
-  { nom: "Jonli o'yinga kirish (kod)", url: '/kod', ikonka: 'qr', vaqt: '1 daq' },
-  { nom: 'AI ustozga savol', url: '/yordam', ikonka: 'uchqun', vaqt: '1 daq' },
-  { nom: 'Dars yaratish (Studiya)', url: '/studiya', ikonka: 'studiya', vaqt: '5 daq' },
+  // P40 (12.12): belgilar bo'lim rangida
+  { nom: 'Kunlik test — 10 savol', url: '/sertifikat/kunlik', ikonka: 'sertifikat', vaqt: '10 daq', rang: '#C99400' },
+  { nom: 'Xatolar ustida ishlash', url: '/sertifikat/aqlli', ikonka: 'xato', vaqt: '15 daq', rang: '#C99400' },
+  { nom: 'Sinov imtihoni', url: '/sertifikat/sinov', ikonka: 'vazifa', vaqt: '3 soat', rang: '#C99400' },
+  { nom: "Jonli o'yinga kirish (kod)", url: '/kod', ikonka: 'qr', vaqt: '1 daq', rang: '#0E7C66' },
+  { nom: 'AI ustozga savol', url: '/chat/ai', ikonka: 'uchqun', vaqt: '1 daq', rang: '#D53F8C' },
+  { nom: 'Dars yaratish (Studiya)', url: '/studiya', ikonka: 'studiya', vaqt: '5 daq', rang: '#C62828' },
 ];
 
 /** Telefon: «Vidjetlar» — Sertifikat kunlari, seriya, bugungi maqsad. Kompyuterda yashirin (hero o'ng tomonida bor). */
@@ -221,4 +222,37 @@ function poygaBanner(s) {
     h('span.poyga-banner__mt', h('strong', s.name), h('span', s.place ? `Siz ${s.place}-o‘rinda · ${son(s.mine)} coin topdingiz` : 'Coin toping va sovg‘a yutib oling')),
     h('span.poyga-banner__ok', 'Sovg‘alar', ikon('ong', { o: 16 })),
   );
+}
+
+/** P37b (12.12, Sultan C): do'stlar va guruhdoshlar faolligi — kim test ishladi, kim o'ynayapti; bir bosishda qo'shilish. */
+const harf = n => String(n || '?').trim().split(/\s+/).slice(0, 2).map(x => x[0] || '').join('').toUpperCase();
+const vaqtOldin = ts => {
+  const d = Math.max(0, Date.now() - ts) / 60000;
+  return d < 1 ? 'hozir' : d < 60 ? Math.round(d) + ' daq oldin' : d < 1440 ? Math.round(d / 60) + ' soat oldin' : sana(ts);
+};
+function faollikLenta() {
+  const joy = h('div.uy-lenta', { role: 'list', 'aria-labelledby': 'uy-len' }, ...[0, 1, 2].map(() => h('div.uy-lenta__q.skelet', { 'aria-hidden': 'true' })));
+  api('ij.people', { stok: S.stok })
+    .then(r => {
+      const L = (r.ok ? r.lenta || [] : []).slice(0, 6);
+      if (!L.length)
+        return joy.replaceChildren(
+          h('div.uy-lenta__bosh', h('p', 'Guruhdoshlaringiz test ishlasa yoki o‘ynasa — shu yerda ko‘rinadi.'), h('a.btn.btn--oq.btn--kichik', { href: '/chat?k=odamlar' }, 'Odam topish')),
+        );
+      joy.replaceChildren(
+        ...L.map(x =>
+          h(
+            'div.uy-lenta__q',
+            { role: 'listitem' },
+            h('span.chat-av', { class: x.onl ? 'chat-av--onl' : '' }, harf(x.n)),
+            h('span.uy-lenta__m', h('span', h('b', x.n), ' ', x.m), h('small', vaqtOldin(x.ts) + (x.onl ? ' · onlayn' : ''))),
+            x.akt
+              ? h('a.btn.btn--sariq.btn--kichik', { href: '/duel' }, 'Duel')
+              : h('a.btn.btn--oq.btn--kichik', { href: '/chat/' + encodeURIComponent('f:' + x.id) }, 'Qo‘shilish'),
+          ),
+        ),
+      );
+    })
+    .catch(() => joy.replaceChildren());
+  return [sekSarlavha('Do‘stlar faolligi', { barchasi: '/chat?k=lenta', id: 'uy-len' }), joy];
 }

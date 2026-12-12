@@ -41,9 +41,23 @@ export default async function chat({ p = {}, query }) {
   const R = r.rooms || [];
   let O = od.ok ? od : { onlayn: [], tavsiya: [], dostlar: [], lenta: [], men: null, jami: 0 };
 
+  // P27 + P33 (12.12): AI ustoz, Murojaat (yordam) va Bildirishnomalar — chat ichida, ro'yxat tepasida
+  const MAXSUS_Q = [
+    { room: 'ai', title: 'AI ustoz', izoh: 'Fan, qonun yoki sayt haqida darhol javob', ik: 'ai', cls: 'chat-av--ai' },
+    { room: 'yordam', title: 'Murojaat · Doyse yordam', izoh: 'Mutaxassis Telegram orqali javob beradi', ik: 'naushnik', cls: 'chat-av--yordam' },
+    { room: 'bildirishnomalar', title: 'Bildirishnomalar', izoh: 'Tizim e’lonlari va eslatmalar', ik: 'qongiroq', cls: 'chat-av--bild' },
+  ];
   const royxat = h(
     'div.chat-royxat',
     { role: 'list' },
+    ...MAXSUS_Q.map(x =>
+      h(
+        'a.chat-q.chat-q--maxsus',
+        { href: '/chat/' + x.room, role: 'listitem', class: x.room === tanlangan ? 'faol' : '', 'aria-current': x.room === tanlangan ? 'page' : null },
+        h('span.chat-av.' + x.cls, ikon(x.ik, { o: 22 })),
+        h('span.chat-q__matn', h('strong', x.title), h('span', x.izoh)),
+      ),
+    ),
     ...R.map(x =>
       h(
         'a.chat-q',
@@ -86,6 +100,11 @@ export default async function chat({ p = {}, query }) {
     h('button.chat-qalam', { type: 'button', 'aria-label': 'Yangi suhbat', title: 'Yangi suhbat', onclick: async () => yangiSuhbat(O.men ? O : await odP.then(x => (x.ok ? (O = x) : O))) }, ikon('qalam', { o: 24 })),
   );
 
+  const maxsus = MAXSUS_Q.find(x => x.room === tanlangan);
+  if (maxsus) {
+    const ongM = await maxsusXona(maxsus);
+    return { title: maxsus.title + ' — Chat', node: h('div.chat.chat--ochiq', chap, ongM) };
+  }
   let xona = tanlangan != null ? R.find(x => x.room === tanlangan) : null;
   if (tanlangan != null && !xona) {
     // QR, tavsiya yoki qidiruvdan kelgan yangi suhbat — kimligini so'raymiz
@@ -509,12 +528,12 @@ function suhbat(xona) {
 
   const ism = m => {
     const lk = m.lk || {};
-    return h('b.xab__kim', { style: NC[lk.nc] ? { color: NC[lk.nc] } : null }, m.n, UN[lk.un] && h('small.xab__unvon', UN[lk.un]));
+    return h('b.xab__kim', { style: NC[lk.nc] ? { color: NC[lk.nc] } : null }, m.n, m.adm ? h('small.xab__admin', 'Admin') : null, UN[lk.un] && h('small.xab__unvon', UN[lk.un]));
   };
   const tana = m => {
     if (m.card?.k === 'res') return h('span.xab-karta.xab-karta--res', h('small', 'NATIJA'), h('b', m.card.t), h('em', `${m.card.ok} / ${m.card.n}`));
     if (m.card?.k === 'q') return h('span.xab-karta', h('small', 'YORDAM KERAK'), h('b', m.card.t), ...(m.card.o || []).map((x, i) => h('i', 'ABCDEF'[i] + ') ' + x)));
-    if (/^\/api\/voice\/[a-z0-9]{20}\.(webm|mp4|ogg)$/.test(m.aud || '')) return h('audio.xab__ovoz', { controls: true, preload: 'none', src: m.aud });
+    if (/^\/api\/voice\/[a-z0-9]{20}\.(webm|mp4|ogg)$/.test(m.aud || '')) return ovozPleyer(m.aud, m.id);
     if (/^D[A-Za-z0-9]{4,15}$/.test(m.duel || ''))
       return h('span.xab-duel', h('img', { src: '/rasm/stiker/duel.webp', alt: '', width: 40, height: 40 }), h('span', h('b', 'Duel chaqiruvi'), h('small', '10 savol · kim ko‘p topadi')), !m.me && h('a.btn.btn--sariq.btn--kichik', { href: '/duel/' + m.duel, onclick: e => e.stopPropagation() }, 'Qabul qilish'));
     if (m.stk && STK[m.stk]) return h('img.xab__stiker', { src: STK[m.stk], alt: 'Stiker', width: 120, height: 120 });
@@ -839,4 +858,67 @@ function suhbat(xona) {
     if (document.visibilityState === 'visible' && (!(ws?.readyState === 1) || n % 6 === 0)) ol(false);
   }, 5000);
   return bolim;
+}
+
+/* ---------- P18 (12.12): ovozli xabar — Telegram kabi to'lqin + haqiqiy davomiylik ---------- */
+const mmss = t => (isFinite(t) && t > 0 ? Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0') : '0:00');
+function ovozPleyer(src, id = '') {
+  const a = new Audio();
+  a.preload = 'metadata';
+  a.src = src;
+  // to'lqin — xabar id sidan barqaror balandliklar (har safar bir xil)
+  let x = [...String(id || src)].reduce((s, c) => (s * 31 + c.charCodeAt(0)) >>> 0, 7);
+  const bar = Array.from({ length: 28 }, () => ((x = (x * 1103515245 + 12345) >>> 0), 25 + (x % 75)));
+  const tolqin = h('span.ovoz__tolqin', ...bar.map(v => h('i', { style: 'height:' + v + '%' })));
+  const vaqt = h('small.ovoz__vaqt', '0:00');
+  const tugma = h('button.ovoz__tug', { type: 'button', 'aria-label': 'Ovozli xabarni tinglash' }, ikon('strelka', { o: 18 }));
+  const davom = () => {
+    // webm da duration ba'zan Infinity — oxiriga surib aniqlanadi
+    if (a.duration === Infinity) {
+      a.currentTime = 1e7;
+      a.addEventListener('timeupdate', function f() { a.removeEventListener('timeupdate', f); a.currentTime = 0; vaqt.textContent = mmss(a.duration); }, { once: true });
+    } else vaqt.textContent = mmss(a.duration);
+  };
+  a.addEventListener('loadedmetadata', davom);
+  a.addEventListener('timeupdate', () => {
+    const p = a.duration && isFinite(a.duration) ? a.currentTime / a.duration : 0;
+    const n = Math.round(p * bar.length);
+    tolqin.querySelectorAll('i').forEach((el, i) => el.classList.toggle('on', i < n));
+    if (!a.paused) vaqt.textContent = mmss(a.currentTime);
+  });
+  a.addEventListener('ended', () => ((el.dataset.holat = ''), (vaqt.textContent = mmss(a.duration))));
+  a.addEventListener('pause', () => (el.dataset.holat = ''));
+  a.addEventListener('play', () => (el.dataset.holat = 'ijro'));
+  tugma.onclick = e => {
+    e.stopPropagation();
+    document.querySelectorAll('.ovoz[data-holat=ijro]').forEach(o => o !== el && o.querySelector('button')?.click());
+    a.paused ? a.play() : a.pause();
+  };
+  tolqin.onclick = e => {
+    e.stopPropagation();
+    const r = tolqin.getBoundingClientRect();
+    if (a.duration && isFinite(a.duration)) a.currentTime = ((e.clientX - r.left) / r.width) * a.duration;
+  };
+  const el = h('span.ovoz', tugma, tolqin, vaqt);
+  return el;
+}
+
+/* ---------- P27 / P33 / P96 (12.12): AI ustoz, Murojaat va Bildirishnomalar — chat ichida ---------- */
+async function maxsusXona(x) {
+  const mur = await import('../ui/murojaat.js');
+  let ichi;
+  if (x.room === 'ai') ichi = mur.aiQism(() => bor('/chat/yordam'));
+  else if (x.room === 'yordam') ichi = mur.odamQism();
+  else ichi = await (await import('./shaxsiy.js')).QURUVCHI.bildirishnomalar();
+  korildi(x.room);
+  return h(
+    'section.chat-ong.chat-maxsus',
+    h(
+      'header.chat-ong__bosh',
+      h('a.ibtn.chat-orqaga', { href: '/chat', 'aria-label': 'Chatlar' }, ikon('chap')),
+      h('span.chat-av.' + x.cls, ikon(x.ik, { o: 20 })),
+      h('div.chat-ong__nom', h('strong', x.title), h('small', x.izoh)),
+    ),
+    h('div.chat-maxsus__ichi', ichi),
+  );
 }

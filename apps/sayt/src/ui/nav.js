@@ -104,7 +104,6 @@ export const KABINET = [
   { id: 'natijalar', nom: 'Natijalar', ikon: 'kubok' },
   { id: 'vazifalar', nom: 'Vazifalar', ikon: 'vazifa' },
   { id: 'tolovlar', nom: "To'lovlar va tarif", ikon: 'hamyon' },
-  { id: 'bildirishnomalar', nom: 'Bildirishnomalar', ikon: 'qongiroq' },
   { id: 'sozlamalar', nom: 'Sozlamalar', ikon: 'sozlama' },
 ];
 export const kabUrl = k => k.url || '/kabinet' + (k.id ? '/' + k.id : '');

@@ -224,10 +224,10 @@ export function sohaKartaV(b, misollar = []) {
 }
 
 /** Ommabop qatori (v21 telefon): sariq kvadrat belgi · nom · ⏱ vaqt · ✓ foydalanish. */
-export function ommabopQator({ url, nom, ikonka, vaqt, soni, izoh }) {
+export function ommabopQator({ url, nom, ikonka, vaqt, soni, izoh, rang }) {
   return h(
     'a.omq',
-    { href: url },
+    { href: url, style: rang ? '--r:' + rang : null },
     h('span.omq__ikon', ikon(ikonka || 'yana', { o: 22 })),
     h(
       'span.omq__matn',
