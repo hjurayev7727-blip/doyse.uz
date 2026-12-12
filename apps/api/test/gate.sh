@@ -26,6 +26,7 @@ run narx16.unit.mjs node test/narx16.unit.mjs   # 16.11: «Bugungi narx» taymer
 run pay.unit.mjs node --import ./test/_cfstub.mjs test/pay.unit.mjs   # 16.11 audit: to'lov — Payme/Click/Stars/qo'lda, atomarlik, grace, taklif, VIP
 run kitobsot.unit.mjs node --import ./test/_cfstub.mjs test/kitobsot.unit.mjs   # 12.12: kitob sotuvi (elektron to'lov -> ochiladi, bosma forma)
 run ijtimoiy.unit.mjs node --import ./test/_cfstub.mjs test/ijtimoiy.unit.mjs   # 12.12 (Z12–Z16): onlayn holat, lenta, tavsiya, hammaga yozish, blok
+run aplusko.unit.mjs node --import ./test/_cfstub.mjs test/aplusko.unit.mjs   # 12.12: A+ → Doyse 2-bosqich ko'prigi
 run audit.unit.mjs node --import ./test/_cfstub.mjs test/audit.unit.mjs   # 16.11 audit: safeEq, kvUpdate poygasi, kv muddatlari, sessiya xeshi, snapshot
 run xavf2811.unit.mjs node --import ./test/_cfstub.mjs test/xavf2811.unit.mjs   # 28.11 audit (DOY-0030): PBKDF2 parol xeshi, eski xeshdan yangilanish
 run apbridge.unit.mjs node --import ./test/_cfstub.mjs test/apbridge.unit.mjs   # 16.11: A+ → DOYSE hamyon ko'prigi

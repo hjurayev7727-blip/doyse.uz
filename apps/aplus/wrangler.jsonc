@@ -13,6 +13,8 @@
   // 12.12 19:02 Sultan "prod" tanladi: "1" = hamma uchun yopiq.
   // "1" = hammaga (bot faqat Doyse'ga yo'naltiradi, A+ xabarlari to'xtaydi, huquq.doyse.uz → doyse.uz 301). Qaytarish: "" (src/lib/doyse-ulash.ts)
   "vars": { "DB": "d1", "DOYSE_ULASH": "1" },
+  // 12.12 (2-bosqich): guruh/kanal ishlari Doyse boti nomidan — Doyse API workeri orqali (src/lib/doyse-guruh.ts). Kalit: app_settings.doyse_guruh
+  "services": [{ "binding": "DOYSE_API", "service": "doyse-api" }],
   // 16.11: huquq.doyse.uz — Custom Domain (DNS va sertifikatni Cloudflare o'zi yaratadi). workers_dev ANIQ true: routes bo'lsa
   // wrangler uni sukut bo'yicha o'chiradi, eski hostdagi webhook/Payme/DOYSE ko'prigi esa shu hostda ishlashda davom etadi.
   "workers_dev": true,

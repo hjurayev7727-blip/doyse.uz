@@ -6,6 +6,7 @@ import { botApi, botDeps } from "@/lib/bot/server";
 import { botEnv } from "@/lib/env";
 import { secretEquals } from "@/lib/secure-compare";
 import { recordFailure } from "@/lib/ops-log";
+import { guruhYoqilgan, ichkiKalit, togridanGuruh, viaDoyse } from "@/lib/doyse-guruh";
 
 export const maxDuration = 60;
 
@@ -14,7 +15,10 @@ export async function POST(request: NextRequest) {
   const cfg = botEnv();
   const api = botApi();
   if (!cfg || !api) return new NextResponse("bot sozlanmagan", { status: 503 });
-  if (!secretEquals(request.headers.get("x-telegram-bot-api-secret-token"), cfg.TELEGRAM_WEBHOOK_SECRET)) {
+  // 12.12 (2-bosqich): Doyse webhookidan uzatilgan A+ guruh yangilanishi — x-ichki kaliti (lib/doyse-guruh.ts, api/src/aplusko.mjs)
+  const ichki = request.headers.get("x-ichki");
+  const uzatilgan = !!ichki && secretEquals(ichki, await ichkiKalit(cfg.TELEGRAM_BOT_TOKEN));
+  if (!uzatilgan && !secretEquals(request.headers.get("x-telegram-bot-api-secret-token"), cfg.TELEGRAM_WEBHOOK_SECRET)) {
     return new NextResponse("forbidden", { status: 403 });
   }
 
@@ -25,8 +29,12 @@ export async function POST(request: NextRequest) {
     return new NextResponse("bad request", { status: 400 });
   }
 
+  // Kalit yoqilgan: guruh xabarlari endi Doyse boti orqali keladi — A+ ga to'g'ridan kelgan nusxasi e'tiborsiz (ikki marta javob bo'lmasin)
+  if (!uzatilgan && togridanGuruh(update) && (await guruhYoqilgan())) return NextResponse.json({ ok: true });
+  const ishApi = uzatilgan ? viaDoyse(api, true) : api;
+
   try {
-    await handleUpdate(update, botDeps(api));
+    await handleUpdate(update, botDeps(ishApi));
   } catch (e) {
     // Telegram 200 olmasa bir xil yangilanishni qayta-qayta yuboradi — xatoni loglab, 200 qaytaramiz
     // Foydalanuvchi botni bloklagani — ops xatosi emas

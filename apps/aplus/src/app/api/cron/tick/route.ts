@@ -17,6 +17,7 @@ import { processScheduled } from "@/lib/broadcast-server";
 import { giperTick } from "@/lib/giper-yubor";
 import { ulashYoqilgan } from "@/lib/doyse-ulash";
 import { doyseKochish, menyuSinx } from "@/lib/doyse-kochish";
+import { doyseAdminTekshir, doyseWebhookYangila } from "@/lib/doyse-guruh";
 
 export const maxDuration = 60;
 
@@ -51,7 +52,16 @@ export async function POST(request: NextRequest) {
   // 12.12 (Sultan): A+ foydalanuvchilariga bir martalik «endi Doyse'damiz» xabari — app_settings.doyse_kochish.on bo'lsa (src/lib/doyse-kochish.ts)
   const menyu = await menyuSinx(api).catch((e) => recordFailure("doyse_menyu", e));
   const kochish = await doyseKochish(api).catch((e) => recordFailure("doyse_kochish", e));
+  // 12.12 (2-bosqich): Doyse boti A+ chatlarida adminmi (soatiga 1 marta) + Doyse webhookiga edited_message (bir marta)
+  const doyseAdmin = await doyseAdminTekshir().catch((e) => recordFailure("doyse_admin", e));
+  const webhook = await (async () => {
+    const db = createSupabaseAdmin();
+    if ((await db.from("bot_notices").insert({ key: "doyse_webhook:edited" })).error) return null; // allaqachon
+    const r = (await doyseWebhookYangila().catch(() => null)) as { ok?: boolean } | null;
+    if (!r?.ok) await db.from("bot_notices").delete().eq("key", "doyse_webhook:edited"); // keyingi tick qayta urinadi
+    return r;
+  })().catch(() => null);
   // 11.12 (APL-0008): GIPER material, quiz, test, kalit va natija. Oxirida: quiz to'lqini ~30 s oladi, boshqa ishlar kutmasin
   const giper = await giperTick(api).catch((e) => recordFailure("giper", e));
-  return NextResponse.json({ ...(typeof tick === "object" && tick ? tick : { tick }), diag, diag0, ads, ...(nudge ? { nudge } : {}), ops, league, weekly, reengage, broadcasts, giper, kochish, menyu });
+  return NextResponse.json({ ...(typeof tick === "object" && tick ? tick : { tick }), diag, diag0, ads, ...(nudge ? { nudge } : {}), ops, league, weekly, reengage, broadcasts, giper, kochish, menyu, doyseAdmin, webhook });
 }
