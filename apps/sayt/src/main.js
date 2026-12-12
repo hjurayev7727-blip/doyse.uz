@@ -119,7 +119,7 @@ async function chiz(r) {
     document.querySelector('link[rel=canonical]')?.setAttribute('href', 'https://doyse.uz' + r.path);
     nomEsla(r.path + location.search, title);
     // K6: sahifada o'z non yo'li bo'lmasa — umumiy non yo'li (faqat kompyuterda ko'rinadi, CSS)
-    const z = ota(r.path) && !node.querySelector?.('.nonyol, .bb__yol') ? zanjir(r.path) : [];
+    const z = ota(r.path) && !r.y?.toliq && !document.documentElement.classList.contains('toliq-ekran') && !node.querySelector?.('.nonyol, .bb__yol') ? zanjir(r.path) : [];
     if (z.length && node.prepend)
       node.prepend(h('nav.nonyol.nonyol--umumiy', { 'aria-label': "Sahifa yo'li" }, h('ol', ...z.map(y => h('li', h('a', { href: y.url }, y.nom))), title && h('li', h('span', { 'aria-current': 'page' }, title)))));
     // K13 (12.12, Sultan): faol tab nomi ko'rinib turibdi — tab ichidagi bir xil sarlavha takrorlanmaydi

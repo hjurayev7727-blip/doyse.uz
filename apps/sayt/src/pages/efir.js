@@ -97,8 +97,11 @@ function doska(l, EF) {
   const doskagaOt = async c => {
     EF.ichki = c;
     const { doskaSahifa } = await import('./jonli.js');
+    const G = l.sg.slice(EF.i, grp(l, EF.i));
     const r = await doskaSahifa(c, {
       ichki: true,
+      nomlar: G.map(x => x.name), // doskada o'yin turi emas, dars bosqichining nomi (masalan «Kirish so'rovi»)
+      turlar: G.map(x => (x.t === 'sorov' ? 'Savol-javob' : '')),
       qayt: () => ((EF.ichki = ''), chiz()),
       keyingi: () => {
         EF.ichki = '';

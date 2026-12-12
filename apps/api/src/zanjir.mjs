@@ -59,6 +59,7 @@ export function sync(p, st) {
     p.ss = 0;
     p.d = 0;
     p.h = 0;
+    p.so = 0;
     p.x2 = 0;
   }
   return p;
@@ -75,6 +76,7 @@ export function zhit(p, right, q, rnd = Math.random) {
     return { d: 0 };
   }
   p.ok++;
+  p.so = (p.so || 0) + 1;
   p.st++;
   let d = 100 + 10 * Math.min(p.st - 1, 5);
   if (p.x2) {
@@ -131,5 +133,7 @@ export const row = (p, st) => ({
   no: p.no,
   st: p.st,
   d: p.cs === st && p.d ? 1 : 0,
+  h: p.cs === st ? p.h || 0 : 0, // shu o'yindagi javoblar soni (doskada jonli progress)
+  so: p.cs === st ? p.so || 0 : 0, // shu o'yindagi to'g'ri javoblar
   ...(p.t != null ? { t: p.t } : {}),
 });

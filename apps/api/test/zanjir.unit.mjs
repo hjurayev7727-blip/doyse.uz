@@ -107,6 +107,19 @@ assert.deepEqual(row({ n: 'A', s: 9, ss: 4, ok: 1, no: 2, st: 1, cs: 0, d: 1, t:
   no: 2,
   st: 1,
   d: 0,
+  h: 0,
+  so: 0,
   t: 1,
 });
+// doska jonli progressi: shu o'yindagi javoblar va to'g'rilar
+{
+  const p = zfresh(0);
+  zhit(p, true, '', () => 0);
+  zhit(p, false, 'q');
+  const r = row(p, 0);
+  assert.equal(r.h, 2);
+  assert.equal(r.so, 1);
+  sync(p, 1);
+  assert.equal(row(p, 1).h, 0);
+}
 console.log('zanjir.unit ✓');
