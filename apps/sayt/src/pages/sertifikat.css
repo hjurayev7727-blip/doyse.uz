@@ -398,3 +398,28 @@
 .qv__plitka * {
   text-decoration: none !important;
 }
+
+/* Z9: darsliklar — oq plitkalar 2×2 (telefon), 4 ustun (kompyuter) */
+.sert-dt-tor {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: var(--s3);
+}
+@media (min-width: 900px) {
+  .sert-dt-tor {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.sert-dt__sinf {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 2px;
+  padding: 6px 12px;
+  border-radius: 12px;
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+  font: 800 26px/1 var(--f-sarlavha);
+}
+.sert-dt__sinf small {
+  font-size: 13px;
+  font-weight: 700;
+}

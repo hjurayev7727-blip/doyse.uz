@@ -35,6 +35,7 @@ const TABLAR = [
   { id: 'qonunlar', nom: 'Qonunlar' },
   { id: 'testlar', nom: 'Testlar' },
   { id: 'natija', nom: 'Natija' },
+  { id: 'kitoblar', nom: 'Kitoblar' },
 ];
 const TAB_ID = new Set(TABLAR.map(t => t.id).filter(Boolean));
 const HAFTA = ['Du', 'Se', 'Ch', 'Pa', 'Ju', 'Sh', 'Ya'];
@@ -70,15 +71,15 @@ export default async function sertifikat({ p }) {
   let ichi;
   if (tab === '') {
     // Darsliklar (12.12, Sultan: qora katta muqovalar emas — my.gov kabi ixcham ro'yxat) — 8–11-sinf, har darsda test
+    // Z9 (aralash): 4 darslik — oq plitkalar (telefonda 2×2; qora katta muqova emas, 12:38), GIPER — qator
     ichi = blok(
       'Maktab darsliklari',
       { id: 's-d' },
-      h(
-        'div.ruyxat',
-        ...DARSLIKLAR.map(d => qator({ url: '/sertifikat/darslik/' + d.sinf, nom: d.nom, izoh: son(d.darslar.length) + ' ta dars', ikonka: 'fanlar', rang: '#C99400' })),
-        qator({ url: '/sertifikat/giper', nom: 'GIPER dasturi', izoh: GIPER.length + ' kun', ikonka: 'kalendar', rang: '#C99400' }),
-      ),
+      h('div.plitka-tor.sert-dt-tor', ...DARSLIKLAR.map(d => h('a.plitka.sert-dt', { href: '/sertifikat/darslik/' + d.sinf, style: '--r:#C99400' }, h('span.sert-dt__sinf', String(d.sinf), h('small', '-sinf')), h('span.plitka__nom', 'Davlat va huquq asoslari'), h('span.kichik', son(d.darslar.length) + ' ta dars · test')))),
+      h('div.ruyxat', qator({ url: '/sertifikat/giper', nom: 'GIPER dasturi', izoh: GIPER.length + ' kunlik tayyorlov', ikonka: 'kalendar', rang: '#C99400' })),
     );
+  } else if (tab === 'kitoblar') {
+    ichi = kitoblarBlok({ izoh: null });
   } else if (tab === 'qonunlar') {
     // 40 qonun — bitta ro'yxat, 1 dan 40 gacha, tepada qidiruv (12.12, Sultan)
     const ruyxat = h('div.ruyxat');
@@ -148,7 +149,8 @@ export default async function sertifikat({ p }) {
       'div.sahifa',
       sarlavha({ nom: 'Sertifikat' }),
       !kirganmi() && kirishKerak('Natijalarni saqlash va testlarni ishlash'),
-      kitoblarBlok({ izoh: null }),
+      // Z17 (12.12): tepada imtihongacha kun + bugungi qadam + taxminiy natija; kitoblar — «Kitoblar» tabida
+      kunlikYol({ kun, oraliq, zaif }),
       tabNav,
       ichi,
     ),
