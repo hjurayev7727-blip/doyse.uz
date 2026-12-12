@@ -10,8 +10,9 @@
   "d1_databases": [{ "binding": "APLUS_DB", "database_name": "doyse", "database_id": "1cb51e9b-a4e8-4358-8167-6652aed49ad8" }],
   "r2_buckets": [{ "binding": "APLUS_FILES", "bucket_name": "aplus-files" }],
   // 12.12 (Sultan, «A+ botini yopilgan deb tasavvur qil»): DOYSE_ULASH — "1912830573" = sinov (faqat Sultan hisobida bot yopiq, menyu Doyse'ga);
+  // 12.12 19:02 Sultan "prod" tanladi: "1" = hamma uchun yopiq.
   // "1" = hammaga (bot faqat Doyse'ga yo'naltiradi, A+ xabarlari to'xtaydi, huquq.doyse.uz → doyse.uz 301). Qaytarish: "" (src/lib/doyse-ulash.ts)
-  "vars": { "DB": "d1", "DOYSE_ULASH": "1912830573" },
+  "vars": { "DB": "d1", "DOYSE_ULASH": "1" },
   // 16.11: huquq.doyse.uz — Custom Domain (DNS va sertifikatni Cloudflare o'zi yaratadi). workers_dev ANIQ true: routes bo'lsa
   // wrangler uni sukut bo'yicha o'chiradi, eski hostdagi webhook/Payme/DOYSE ko'prigi esa shu hostda ishlashda davom etadi.
   "workers_dev": true,
