@@ -8,7 +8,9 @@ const KEYS = new Set(['jh-m08']); // R2 da to'liq videosi bor mavzular
 // 12.12 (Sultan): Sertifikat kitoblari — R2 «kitob/<id>.pdf», faqat ro'yxatdan o'tganlarga, xuddi shu imzoli havola bilan.
 // Fayllar: apps/api/kitob/*.pdf, deploy.yml ular o'zgarganda R2 ga yuklaydi.
 const KITOB = new Set(['qonunchilik-1', 'qonunchilik-2', 'dha']);
-const kitobmi = k => k.startsWith('kitob/') && KITOB.has(k.slice(6));
+// 12.12 12:00 (Sultan): PDF yuklab olinmasin — saytda o'quvchi oyna tayyor bo'lguncha to'g'ridan-to'g'ri PDF berilmaydi.
+const KITOB_OCHIQ = false;
+const kitobmi = k => KITOB_OCHIQ && k.startsWith('kitob/') && KITOB.has(k.slice(6));
 const TTL = 3 * 3600e3,
   enc = new TextEncoder();
 async function sig(env, k, e) {

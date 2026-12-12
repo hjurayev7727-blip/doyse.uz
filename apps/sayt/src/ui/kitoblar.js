@@ -7,6 +7,9 @@ import { bor } from '../core/router.js';
 import { tashqiOch, initData } from '../core/tg.js';
 import { KITOBLAR } from '../data/kitoblar.js';
 
+// 12.12 (Sultan): yuklab olish yopiq — saytdagi o'quvchi oyna tayyor bo'lguncha «Tez orada»
+const OCHIQ = false;
+
 export function kitoblarBlok({ id = 'kitoblar', izoh = 'Sertifikatga tayyorlov uchun asosiy kitoblar' } = {}) {
   return h(
     'section.kitoblar',
@@ -17,6 +20,7 @@ export function kitoblarBlok({ id = 'kitoblar', izoh = 'Sertifikatga tayyorlov u
 }
 
 async function och(k, el) {
+  if (!OCHIQ) return;
   if (!kirganmi()) return bor('/kirish?qayt=' + encodeURIComponent(location.pathname));
   const holat = el.querySelector('.kitob__holat');
   holat.textContent = 'Ochilmoqda…';
@@ -32,7 +36,7 @@ function kitob(k) {
     'button.kitob',
     { type: 'button', onclick: () => och(k, el), 'aria-label': k.nom + (kirganmi() ? ' — o‘qish' : ' — kirib o‘qing') },
     h('span.kitob__muqova', h('img', { src: k.muqova, alt: '', loading: 'lazy', width: 150, height: 212 })),
-    h('span.kitob__matn', h('strong', k.nom), h('span.kichik', k.izoh), h('span.kitob__holat', kirganmi() ? 'O‘qish' : 'Kirib o‘qing')),
+    h('span.kitob__matn', h('strong', k.nom), h('span.kichik', k.izoh), h('span.kitob__holat', !OCHIQ ? 'Tez orada saytda' : kirganmi() ? 'O‘qish' : 'Kirib o‘qing')),
   );
   return el;
 }
