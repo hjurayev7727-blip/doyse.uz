@@ -282,14 +282,9 @@ export function coinYangila(yangi, { qayerdan } = {}) {
   el.coin.animate?.([{ transform: 'scale(1)' }, { transform: 'scale(1.08)' }, { transform: 'scale(1)' }], { duration: 400, delay: 500 });
 }
 
+// 12.12 15:08 (Sultan 4-band): Doyse coin — eski mini app'dagi asl «D» tanga (img/coin3.svg) o'zgarmas reference
 export function tangaBelgi(o = 20) {
-  return h(
-    'svg',
-    { class: 'tanga-belgi', width: o, height: o, viewBox: '0 0 24 24', 'aria-hidden': 'true' },
-    h('circle', { __svg: 1, cx: 12, cy: 12, r: 11, fill: '#FFC800' }),
-    h('circle', { __svg: 1, cx: 12, cy: 12, r: 8, fill: 'none', stroke: '#E6B400', 'stroke-width': 1.6 }),
-    h('path', { __svg: 1, d: 'M9.5 8.5h3.2a2.3 2.3 0 0 1 0 4.6H9.5zM9.5 13.1v2.4M9.5 8.5V7', fill: 'none', stroke: '#7a5a00', 'stroke-width': 1.8, 'stroke-linecap': 'round' }),
-  );
+  return h('img.tanga-belgi', { src: '/rasm/coin.svg', width: o, height: o, alt: '', 'aria-hidden': 'true', draggable: 'false' });
 }
 
 export const harflar = s =>

@@ -39,7 +39,7 @@ const TABLAR = [
 const TAB_ID = new Set(TABLAR.map(t => t.id).filter(Boolean));
 const HAFTA = ['Du', 'Se', 'Ch', 'Pa', 'Ju', 'Sh', 'Ya'];
 /** 4 darslik (eski mini app Notes katalogi: 8-sinf 19, 9-sinf 25, 10-sinf 26, 11-sinf 24 dars). */
-export const DARSLIKLAR = NOTES.slice(0, 4).map(g => ({ sinf: parseInt(g.t, 10), nom: g.t + ' «Huquq» darsligi', darslar: g.l }));
+export const DARSLIKLAR = NOTES.slice(0, 4).map(g => ({ sinf: parseInt(g.t, 10), nom: 'Davlat va huquq asoslari. ' + parseInt(g.t, 10) + '-sinf', darslar: g.l }));
 export const QONUN_NOTES = NOTES[4]?.l || [];
 export { GIPER };
 
@@ -75,7 +75,7 @@ export default async function sertifikat({ p }) {
       { id: 's-d' },
       h(
         'div.ruyxat',
-        ...DARSLIKLAR.map(d => qator({ url: '/sertifikat/darslik/' + d.sinf, nom: d.sinf + '-sinf «Huquq» darsligi', izoh: son(d.darslar.length) + ' ta dars', ikonka: 'fanlar', rang: '#C99400' })),
+        ...DARSLIKLAR.map(d => qator({ url: '/sertifikat/darslik/' + d.sinf, nom: d.nom, izoh: son(d.darslar.length) + ' ta dars', ikonka: 'fanlar', rang: '#C99400' })),
         qator({ url: '/sertifikat/giper', nom: 'GIPER dasturi', izoh: GIPER.length + ' kun', ikonka: 'kalendar', rang: '#C99400' }),
       ),
     );
@@ -115,7 +115,7 @@ export default async function sertifikat({ p }) {
       blok(
         'Darslik testlari',
         { id: 's-td' },
-        h('div.ruyxat', ...DARSLIKLAR.map(d => qator({ url: '/sertifikat/darslik/' + d.sinf, nom: d.sinf + '-sinf darsligi', izoh: son(d.darslar.length) + ' ta dars', ikonka: 'fanlar', rang: '#C99400' }))),
+        h('div.ruyxat', ...DARSLIKLAR.map(d => qator({ url: '/sertifikat/darslik/' + d.sinf, nom: d.nom, izoh: son(d.darslar.length) + ' ta dars', ikonka: 'fanlar', rang: '#C99400' }))),
       ),
       Q.length
         ? blok(
@@ -213,7 +213,7 @@ function darslikMuqova(d) {
   return h(
     'a.sert-muqova',
     { href: '/sertifikat/darslik/' + d.sinf, 'aria-label': d.nom },
-    h('span.sert-muqova__kitob', h('span.sert-muqova__sinf', String(d.sinf)), h('span.sert-muqova__yozuv', '-sinf'), h('span.sert-muqova__fan', 'Huquq')),
-    h('span.sert-muqova__matn', h('strong', d.sinf + '-sinf darsligi'), h('span.kichik', son(d.darslar.length) + ' ta dars')),
+    h('span.sert-muqova__kitob', h('span.sert-muqova__sinf', String(d.sinf)), h('span.sert-muqova__yozuv', '-sinf'), h('span.sert-muqova__fan', 'DHA')),
+    h('span.sert-muqova__matn', h('strong', d.sinf + '-sinf'), h('span.kichik', 'Davlat va huquq asoslari'), h('span.kichik', son(d.darslar.length) + ' ta dars')),
   );
 }

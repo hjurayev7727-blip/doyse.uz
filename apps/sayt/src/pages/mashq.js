@@ -1,6 +1,7 @@
 // Mashq rejimlari — yangi dizaynda, to'liq ekran (11.12.2026, eski #/mashq-* va #/kunlik o'rniga).
 // /mashq/bugun — Bugungi vazifa (dt.get / dt.ans), /mashq/blits, /mashq/sprint, /mashq/diagnostika, /mashq/aqlli, /mashq/xatolar.
 // ?bank=sert — Milliy sertifikat banki (blits, diagnostika, aqlli = sert.xk). Server o'zgarmaydi; javob darhol, izoh va manba bilan.
+import { tangaBelgi } from '../ui/qobiq.js';
 import './imtihon.css';
 import { h, mount, son } from '../core/dom.js';
 import { api, apiGet, xatoMatni } from '../core/api.js';
@@ -250,7 +251,7 @@ function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl }) {
         'div.imt-ball__matn',
         h('h2.h2', dl ? (dl.err ? 'Natija saqlanmadi' : dl.win ? 'G‘alaba!' : 'Bu safar raqib yutdi') : foiz >= 80 ? 'A’lo natija' : foiz >= 50 ? 'Yaxshi natija' : 'Ko‘proq mashq kerak'),
         dl && dl.raqib && h('p', 'Siz: ', h('strong', String(dl.me ?? ok)), ' · ', dl.raqib.name || 'Raqib', ': ', h('strong', String(dl.opp ?? dl.raqib.ok ?? 0))),
-        dl && dl.coin ? h('p.imt-ball__mukofot', ikon('tanga', { o: 16 }), '+' + son(dl.coin) + ' coin') : null,
+        dl && dl.coin ? h('p.imt-ball__mukofot', tangaBelgi(16), '+' + son(dl.coin) + ' coin') : null,
         dg && h('p', 'Darajangiz: ', h('strong', dg.level), dg.weak?.length ? ' · Zaif: ' + dg.weak.map(x => x.name).join(', ') : ''),
         fin && (fin.coins || fin.streak) && h('p.imt-ball__mukofot', ikon('olov', { o: 16 }), [fin.streak && fin.streak + ' kunlik seriya', fin.coins && '+' + son(fin.coins) + ' coin'].filter(Boolean).join(' · ')),
         h('p.imt-ogoh', "Xato qilgan savollaringiz Xato kitobiga tushdi: 1, 3 va 7 kundan keyin qaytadi."),

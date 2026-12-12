@@ -127,7 +127,7 @@ h4 {
 
 /* sahifa kirishi (J20: yumshoq fade) */
 .asosiy.kirdi > * {
-  animation: kirish var(--tez) var(--ease) both;
+  animation: kirish var(--tez) var(--ease) backwards;
 }
 @keyframes kirish {
   from {

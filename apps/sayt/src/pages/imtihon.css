@@ -1378,3 +1378,26 @@ i.imt-n {
   background: var(--yuza-2, #f5f5f4);
   border-radius: var(--r-ichki, 12px);
 }
+
+/* 12.12 15:08 (Sultan 1-band): test ekrani — pastki tugma ekran tagida, D variant ko'rinadi, Murojaat yopmaydi */
+@media (max-width: 900px) {
+  body:has(.imt-pastki) .murojaat {
+    display: none !important;
+  }
+  .sahna:has(.imt-pastki) {
+    padding-bottom: calc(110px + env(safe-area-inset-bottom)) !important;
+  }
+}
+/* tanlangan variant boshqalardan aniq ajralib tursin: to'liq sariq + qalin chegara */
+.imt-v--tanlangan,
+.imt-v--tanlangan:hover {
+  border: 2.5px solid var(--sariq-bos, #e0a800);
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgb(255 196 0 / 0.35);
+}
+.imt-v--tanlangan .imt-v__harf {
+  background: var(--yuza);
+  color: var(--matn);
+}

@@ -6,6 +6,7 @@ import '../styles/coin.css';
 import { h, mount, son, sana } from '../core/dom.js';
 import { api } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
+import { bor } from '../core/router.js';
 import { telegramdami } from '../core/tg.js';
 import { sarlavha, kirishKerak, bosh, xato, xabarnoma, skelet, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
@@ -38,6 +39,12 @@ const ERR = {
   method: 'Bu to‘lov usuli hozir yoqilmagan',
   month: 'Bu xaridni oyiga bir marta qilish mumkin',
   item: 'Topilmadi',
+  bad: 'Narx yoki tanlov noto‘g‘ri (bozorda kamida 10 coin)',
+  retry: 'Qayta urinib ko‘ring',
+  max: 'Bu narsadan ko‘proq olib bo‘lmaydi',
+  ach: 'Bu bezak faqat yutuq bilan beriladi',
+  ko: 'Bu hisobda coin amallari yo‘q',
+  tg: 'Telegram to‘lovi ochilmadi — qayta urining',
   auth: 'Telegram orqali kirgan hisob kerak',
 };
 const xatoAyt = r => xabarnoma(ERR[r.err] || 'Amal bajarilmadi', 'xato');
@@ -114,7 +121,7 @@ const QISM = {
     ];
     return h(
       'div',
-      h('section.blok', h('h2.h2', 'Bepul topish'), h('div.ruyxat', ...EARN.map(([n, i, v, url]) => h('a.qator', { href: url }, h('span.qator__ikon', ikon('tanga', { o: 22 })), h('span.qator__matn', h('span.qator__nom', n), h('span.qator__meta', h('span', i))), h('strong.ortiq', v))))),
+      h('section.blok', h('h2.h2', 'Bepul topish'), h('div.ruyxat', ...EARN.map(([n, i, v, url]) => h('a.qator', { href: url }, h('span.qator__ikon', tangaBelgi(24)), h('span.qator__matn', h('span.qator__nom', n), h('span.qator__meta', h('span', i))), h('strong.ortiq', v))))),
       h(
         'section.blok#tarix',
         h('h2.h2', 'Tarix'),
@@ -137,11 +144,16 @@ const QISM = {
     const stars = telegramdami();
     const ol = async (k, e) => {
       e.currentTarget.disabled = true;
-      const r = await api('y9.coin.buy', { stok: S.stok, k, ...(stars ? { m: 'stars' } : {}) });
-      e.currentTarget.disabled = false;
+      const btn = e.currentTarget;
+      // 12.12 15:08 (Sultan 3-band): Telegram ichida avval Stars; Stars yoqilmagan bo'lsa — Payme (Telegram'da tashqi oynada ochiladi)
+      let r = await api('y9.coin.buy', { stok: S.stok, k, ...(stars ? { m: 'stars' } : {}) });
+      if (stars && (r.err === 'method' || r.err === 'tg')) r = await api('y9.coin.buy', { stok: S.stok, k });
+      btn.disabled = false;
       if (r.err) return xatoAyt(r);
       if (r.invoice && tg()?.openInvoice) return tg().openInvoice(r.invoice, st => st === 'paid' && (xabarnoma('To‘lov qabul qilindi — coin qo‘shildi', 'ok'), setTimeout(() => location.reload(), 1500)));
-      if (r.url) location.assign(r.url);
+      if (!r.url) return xabarnoma('To‘lov havolasi kelmadi — qayta urining', 'xato');
+      if (tg()?.openLink) return tg().openLink(r.url);
+      location.assign(r.url);
     };
     if (!P.length) return bosh({ ikonka: 'tanga', nom: 'Paketlar hozircha yo‘q' });
     return h(
@@ -208,6 +220,11 @@ const QISM = {
     ].sort((a, b) => a.narx - b.narx);
     const ol = async (x, e) => {
       const btn = e.currentTarget;
+      // coin yetmasa tugma o'chirilmaydi (o'chiq tugma «ishlamayapti» bo'lib ko'rinardi) — sababini aytib, Coin olishga olib boradi
+      if (D.bal < x.narx) {
+        xabarnoma('Coin yetarli emas: yana ' + son(x.narx - D.bal) + ' coin kerak', 'xato');
+        return bor('/coin/olish');
+      }
       btn.disabled = true;
       const r = x.tur === 'sovga' ? await api('y9.buy', { stok: S.stok, id: x.id }) : await api('shop.buy', { stok: S.stok, id: x.id });
       btn.disabled = false;
@@ -225,10 +242,10 @@ const QISM = {
       mount(e.target.closest('.coin-ichi'), await QISM.shop(D, qayta));
     };
     const amal = x => {
-      if (x.tur === 'sovga') return tugma('Buyurtma', { kichik: true, onclick: e => ol(x, e), disabled: D.bal < x.narx });
+      if (x.tur === 'sovga') return tugma('Buyurtma', { kichik: true, onclick: e => ol(x, e) });
       if (ega.has(x.id) && x.cos) return taqilgan.has(x.id) ? tugma('Yechish', { kichik: true, tur: 'oq', onclick: e => taq(x, true, e) }) : tugma('Taqish', { kichik: true, tur: 'oq', onclick: e => taq(x, false, e) });
       if (x.left === 0) return h('span.belgi', 'Sotilgan');
-      return tugma('Olish', { kichik: true, onclick: e => ol(x, e), disabled: D.bal < x.narx });
+      return tugma('Olish', { kichik: true, onclick: e => ol(x, e) });
     };
     return h(
       'div',
@@ -286,7 +303,7 @@ const QISM = {
       'div',
       h('p.kichik.coin-qoida', 'Sotuvchiga narxning 90% i tushadi, 10% — platforma ulushi. Taqilgan bezak sotuvga qo‘yilsa yechiladi.'),
       (r.list || []).length
-        ? h('div.ruyxat', ...r.list.map(x => h('div.qator.shop-q', belgi(x.ic), h('span.qator__matn', h('span.qator__nom', x.n, x.r && x.r !== 'o' && h('span.rar', { class: RAR[x.r][1] }, RAR[x.r][0])), h('span.qator__meta', h('span', 'Sotuvchi: ' + x.who))), narx(x.p), x.me ? tugma('Qaytarish', { kichik: true, tur: 'oq', onclick: e => ol_(x, e) }) : tugma('Sotib olish', { kichik: true, onclick: e => ol(x, e), disabled: D.bal < x.p }))))
+        ? h('div.ruyxat', ...r.list.map(x => h('div.qator.shop-q', belgi(x.ic), h('span.qator__matn', h('span.qator__nom', x.n, x.r && x.r !== 'o' && h('span.rar', { class: RAR[x.r][1] }, RAR[x.r][0])), h('span.qator__meta', h('span', 'Sotuvchi: ' + x.who))), narx(x.p), x.me ? tugma('Qaytarish', { kichik: true, tur: 'oq', onclick: e => ol_(x, e) }) : tugma('Sotib olish', { kichik: true, onclick: e => ol(x, e) }))))
         : bosh({ ikonka: 'ulash', nom: 'Bozor hozircha bo‘sh', matn: 'Birinchi bo‘lib bezagingizni sotuvga qo‘ying.' }),
       sotiladigan.length > 0 && h('section.blok', h('h2.h2', 'Sotuvga qo‘yish'), h('form.karta.forma-qator', { onsubmit: qoy }, tanla, narxI, tugma('Qo‘yish', { type: 'submit' }))),
     );
