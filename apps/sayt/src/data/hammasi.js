@@ -65,7 +65,7 @@ export const KATALOG = [
       ['Jonli o‘yin yaratish', '/studiya?tur=jonli', 'oyinlar'],
       ['Jonli ma’ruza', '/studiya?format=maruza#st-gen', 'kurslar'],
       ['Tayyor qoliplar', '/studiya#st-qol', 'dars'],
-      ['Mening ishlarim', '/studiya?tab=mening', 'studiya'],
+      ['Ishlarim', '/studiya?tab=mening', 'studiya'],
       ['Kutubxona', '/studiya?tab=kutubxona', 'fanlar'],
     ],
   },

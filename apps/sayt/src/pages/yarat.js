@@ -175,7 +175,7 @@ function forma(G) {
           tugma('Nusxalash', { tur: 'oq', kichik: true, onclick: () => navigator.clipboard?.writeText(url) }),
           tugma('Telegramda ulashish', { tur: 'oq', kichik: true, href: 'https://t.me/share/url?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(G.title) }),
           tugma("O'ynab ko'rish", { kichik: true, href: '/u/' + r.id }),
-          tugma('Mening ishlarim', { tur: 'oq', kichik: true, href: '/studiya?tab=mening' }),
+          tugma('Ishlarim', { tur: 'oq', kichik: true, href: '/studiya?tab=mening' }),
         ),
       ),
     );
@@ -246,7 +246,7 @@ function forma(G) {
   );
 }
 
-/** Mening o'yinlarim (Studiya → Mening ishlarim ichida). */
+/** Mening o'yinlarim (Studiya → Ishlarim ichida). */
 export function oyinlarim() {
   const joy = h('div.dm-royxat', h('p.kichik', 'Yuklanmoqda…'));
   api('web.ug.mine', tok()).then(r => {
@@ -272,7 +272,7 @@ export function oyinlarim() {
 /** Bitta o'yin natijalari (muallif uchun). */
 async function natija(id) {
   const r = await api('web.ug.stats', { ...tok(), id });
-  const yol = [...YOL, { nom: 'Mening ishlarim', url: '/studiya?tab=mening' }];
+  const yol = [...YOL, { nom: 'Ishlarim', url: '/studiya?tab=mening' }];
   if (r.err) return { title: 'Natijalar', node: h('div.sahifa', sarlavha({ yol, nom: 'Natijalar' }), xato(r.err)) };
   const g = r.game;
   const url = location.origin + '/u/' + g.id;
