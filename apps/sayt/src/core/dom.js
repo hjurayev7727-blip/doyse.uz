@@ -39,10 +39,13 @@ export function h(sel, attrs, ...kids) {
 export function append(el, kids) {
   for (const k of kids.flat(Infinity)) {
     if (k == null || k === false || k === true) continue;
-    el.append(k instanceof Node ? k : document.createTextNode(String(k)));
+    el.append(k instanceof Node ? k : document.createTextNode(qtozala(String(k))));
   }
   return el;
 }
+
+// P17 (12.12): bazadagi nomlar «"…"» bo'lib qo'sh qo'shtirnoq chiqmasin
+const qtozala = s => (s.includes('«') ? s.replace(/«\s*["“„]+/g, '«').replace(/["”“]+\s*»/g, '»') : s);
 
 export const $ = (s, r = document) => r.querySelector(s);
 export const $$ = (s, r = document) => [...r.querySelectorAll(s)];

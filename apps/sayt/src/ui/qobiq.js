@@ -88,7 +88,40 @@ export function qobiqYasash(ildiz) {
   );
   el = { ...el, asosiy, panel, tablar, yuqori };
   // P27 (12.12): suzuvchi «Murojaat» tugmasi yo'q — Murojaat va AI ustoz Chat ichida
-  mount(ildiz, panel, yuqori, h('div.sahna', asosiy), tablar);
+  // P39 (12.12): kompyuter footeri — aloqa, oferta, maxfiylik, ijtimoiy tarmoqlar (telefonda yashirin)
+  const footer = h(
+    'footer.futer',
+    h(
+      'div.futer__ichi',
+      h('div.futer__brend', h('strong', 'Doyse'), h('span', 'Huquqshunoslar uchun ta’lim platformasi')),
+      h(
+        'nav.futer__ustun',
+        { 'aria-label': 'Platforma' },
+        h('b', 'Platforma'),
+        h('a', { href: '/sertifikat' }, 'Sertifikat'),
+        h('a', { href: '/fanlar' }, 'Fanlar'),
+        h('a', { href: '/kurslar' }, 'Kurslar'),
+        h('a', { href: '/tariflar' }, 'Tariflar'),
+      ),
+      h(
+        'nav.futer__ustun',
+        { 'aria-label': 'Hujjatlar' },
+        h('b', 'Hujjatlar'),
+        h('a', { href: '/shartlar' }, 'Foydalanish shartlari (oferta)'),
+        h('a', { href: '/maxfiylik' }, 'Maxfiylik siyosati'),
+        h('a', { href: '/chat/yordam' }, 'Murojaat'),
+      ),
+      h(
+        'nav.futer__ustun',
+        { 'aria-label': 'Aloqa' },
+        h('b', 'Aloqa'),
+        h('a', { href: 'https://t.me/doyse_uz_bot', target: '_blank', rel: 'noopener' }, 'Telegram bot · @doyse_uz_bot'),
+        h('a', { href: 'https://t.me/huquq_juraev', target: '_blank', rel: 'noopener' }, 'Telegram kanal · @huquq_juraev'),
+      ),
+    ),
+    h('p.futer__pastki', '© ' + new Date().getFullYear() + ' Doyse. Barcha huquqlar himoyalangan.'),
+  );
+  mount(ildiz, panel, yuqori, h('div.sahna', asosiy, footer), tablar);
   menyuHolat();
   addEventListener('resize', menyuHolat, { passive: true });
   // shisha: sahifa aylantirilganda panel va tablar shaffof oyna bo'ladi (H4)
@@ -133,6 +166,7 @@ function guruh(g) {
 
 /** Sahifa almashganda: faol band, menyu qulflari, bosh sahifa rejimi. */
 export function qobiqYangila(path) {
+  document.body.classList.toggle('chat-sahifa', path === '/chat' || path.startsWith('/chat/')); // P39: chatda footer yo'q
   document.body.classList.toggle('uy-sahifa', path === '/');
   const o = ota(path);
   el.orqaga.hidden = !o;

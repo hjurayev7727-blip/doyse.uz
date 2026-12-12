@@ -207,16 +207,25 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
   const take = (k, n) => {
     const a = D[k];
     const out = [];
-    for (let j = 0; a.length && j < n; j++) {
+    const kalit = x => JSON.stringify(Array.isArray(x) ? x[0] : x && (x.w || x.q || x[0]) || x);
+    const bor_ = new Set();
+    // P17 (12.12): savol/atama kam bo'lsa ham bitta raundda takrorlanmasin (glossariyda bir atama 2 marta chiqardi)
+    const yagona = k === 'p' || k === 'w';
+    for (let j = 0; a.length && j < n && (!yagona || j < a.length); j++) {
       const c = D.i[k] || 0;
-      out.push(a[c % a.length]);
+      const x = a[c % a.length];
       D.i[k] = c + 1;
+      const kk = kalit(x);
+      if (yagona && bor_.has(kk)) continue;
+      bor_.add(kk);
+      out.push(x);
     }
     return out;
   };
   const natija = [];
   let k = 0;
-  const nuqtaChiz = () => mount(nuqtalar, zanjir.map((x, j) => h('i', { class: j < k ? 'otdi' : j === k ? 'faol' : '', title: mex(x)?.nom })));
+  // P17: bitta o'yinda yolg'iz sariq nuqta chiqmasin — nuqtalar faqat zanjirda (2+ o'yin)
+  const nuqtaChiz = () => mount(nuqtalar, zanjir.length < 2 ? [] : zanjir.map((x, j) => h('i', { class: j < k ? 'otdi' : j === k ? 'faol' : '', title: mex(x)?.nom })));
   const keyingi = () => {
     tozala();
     if (k >= zanjir.length) return yakun();
