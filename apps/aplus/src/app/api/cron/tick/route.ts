@@ -15,6 +15,8 @@ import { runReengage } from "@/lib/reengage";
 import { paused } from "@/lib/bot-pause";
 import { processScheduled } from "@/lib/broadcast-server";
 import { giperTick } from "@/lib/giper-yubor";
+import { ulashYoqilgan } from "@/lib/doyse-ulash";
+import { doyseKochish, menyuSinx } from "@/lib/doyse-kochish";
 
 export const maxDuration = 60;
 
@@ -29,7 +31,7 @@ export async function POST(request: NextRequest) {
   // 11.10: rejalashtirilgan kanal postlari daqiqasida chiqsin (kanal cron’i faqat 12:00/13:00 da edi)
   const api = botApi(); if (api) await sendDueChannelPosts(api).catch((e) => recordFailure("kanal", e));
   // 11.11: rejalashtirilgan ommaviy xabar bot trafigini kutmasin (22:30 dagi eslatma shu sabab ketmagan)
-  const broadcasts = await processScheduled(20_000).catch((e) => recordFailure("cron broadcast", e));
+  const broadcasts = ulashYoqilgan() ? null : await processScheduled(20_000).catch((e) => recordFailure("cron broadcast", e));
   // Har 10 daqiqada: diagnostikani tashlab ketganlarga bir martalik eslatma
   const diag = new Date().getMinutes() % 10 === 0 && !(await paused("diag")) ? await remindUnfinishedDiagnostics().catch(() => 0) : 0;
   // 09.10: diagnostikani umuman boshlamaganlarga — ro'yxatdan 24 soat o'tgach bir marta (har 10 daqiqada ko'pi bilan 30 kishi)
@@ -43,10 +45,13 @@ export async function POST(request: NextRequest) {
   // Har soatda: o'tgan haftalik liga yakunlanadi (takroriy chaqiruv xavfsiz; my_league() ham dangasa yakunlaydi). Migratsiya 098 bo'lmasa — jim.
   const league = new Date().getMinutes() === 7 ? (await createSupabaseAdmin().rpc("league_rollover", { p_week: null })).data ?? null : null;
   // v7: yakshanba 20:00–22:00 — haftalik shaxsiy tahlil (har daqiqada ≤ 6 talaba)
-  const weekly = await runWeeklyReports().catch((e) => recordFailure("weekly", e));
+  const weekly = ulashYoqilgan() ? null : await runWeeklyReports().catch((e) => recordFailure("weekly", e));
   // v7 AI sotuvchi: 11:00–11:20 — sovigan talabalarga 1/3/7-kun qaytarish (1-kun avtomatik, 3/7 — qoralama, operator tasdiqlaydi)
   const reengage = (await paused("reengage")) ? null : await runReengage().catch((e) => recordFailure("reengage", e));
+  // 12.12 (Sultan): A+ foydalanuvchilariga bir martalik «endi Doyse'damiz» xabari — app_settings.doyse_kochish.on bo'lsa (src/lib/doyse-kochish.ts)
+  const menyu = await menyuSinx(api).catch((e) => recordFailure("doyse_menyu", e));
+  const kochish = await doyseKochish(api).catch((e) => recordFailure("doyse_kochish", e));
   // 11.12 (APL-0008): GIPER material, quiz, test, kalit va natija. Oxirida: quiz to'lqini ~30 s oladi, boshqa ishlar kutmasin
   const giper = await giperTick(api).catch((e) => recordFailure("giper", e));
-  return NextResponse.json({ ...(typeof tick === "object" && tick ? tick : { tick }), diag, diag0, ads, ...(nudge ? { nudge } : {}), ops, league, weekly, reengage, broadcasts, giper });
+  return NextResponse.json({ ...(typeof tick === "object" && tick ? tick : { tick }), diag, diag0, ads, ...(nudge ? { nudge } : {}), ops, league, weekly, reengage, broadcasts, giper, kochish, menyu });
 }

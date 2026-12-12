@@ -3,7 +3,7 @@
 import { bor, moslash } from './router.js';
 
 /** Bo'lim boshlari: bu yerda orqaga strelka chiqmaydi. */
-const ILDIZ = new Set(['/', '/sertifikat', '/fanlar', '/dars', '/chat', '/oyinlar', '/kurslar', '/studiya', '/kabinet', '/coin', '/hammasi', '/ustoz']);
+const ILDIZ = new Set(['/', '/sertifikat', '/fanlar', '/dars', '/chat', '/oyinlar', '/kurslar', '/studiya', '/kabinet', '/coin', '/hammasi', '/ustoz', '/aplus']);
 /** K4: bo'lim ichidagi yonma-yon tablar — bir daraja, strelka yo'q. */
 const YONMA = /^\/(sertifikat\/(qonunlar|testlar|natija)|dars\/(notes|reyting|guruh))\/?$/;
 

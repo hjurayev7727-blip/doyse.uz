@@ -1,6 +1,7 @@
 "use client";
 import Script from "next/script";
 import { useEffect, useState } from "react";
+import { DOYSE_MINI, doyseYoli } from "@/lib/doyse-ulash";
 
 type TelegramWebApp = { initData: string; ready(): void; expand(): void };
 declare global {
@@ -25,7 +26,8 @@ function hashInitData(): string {
   }
 }
 
-export function MiniAppLogin({ next }: { next: string }) {
+/** doyse — 12.12: A+ bot yopilgan (DOYSE_ULASH=1): Doyse'da bor sahifa mini.doyse.uz da ochiladi (eski xabarlardagi tugmalar uchun) */
+export function MiniAppLogin({ next, doyse = false }: { next: string; doyse?: boolean }) {
   const [error, setError] = useState<string | null>(null);
   const [stage, setStage] = useState<"login" | "open">("login");
   const [target, setTarget] = useState(next);
@@ -65,6 +67,11 @@ export function MiniAppLogin({ next }: { next: string }) {
           if (cancelled) return;
           setTarget(body.next);
           setStage("open");
+          if (doyse && doyseYoli(body.next) != null) {
+            const hash = `#tgWebAppData=${encodeURIComponent(initData)}&tgWebAppVersion=8.0&tgWebAppPlatform=unknown`;
+            window.location.replace(`${DOYSE_MINI}/aplus?keyin=${encodeURIComponent(body.next)}${hash}`);
+            return;
+          }
           window.location.replace(body.next);
         } else fail(body.error === "signature" ? "signature" : "server");
       } catch (e) {
@@ -78,7 +85,7 @@ export function MiniAppLogin({ next }: { next: string }) {
       ctrl.abort();
       window.clearTimeout(abort);
     };
-  }, [next, sdk, attempt]);
+  }, [next, sdk, attempt, doyse]);
 
   // Sahifa ochilishi ham 15 s dan oshsa — qayta urinish tugmasi
   useEffect(() => {

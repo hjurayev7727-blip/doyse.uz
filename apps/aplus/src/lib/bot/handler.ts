@@ -1,4 +1,5 @@
 // Bot yangilanishlarini (webhook) qayta ishlash. Baza va Bot API tashqaridan beriladi — test qilish oson.
+import { DOYSE_MINI, YOPIQ_MATN, doyseMiniUrl, ulashTg, yopiqKb } from "@/lib/doyse-ulash";
 import { FREE_DAILY_LIMIT } from "@/lib/practice";
 import { esc, type BotApi, type InlineButton } from "@/lib/bot/api";
 import type { CardInfo } from "@/lib/contest-card";
@@ -29,6 +30,10 @@ export type BotDeps = {
   checkStarsPayload?(telegramId: number, payload: string, stars: number): Promise<boolean>;
   /** Admin bloklagan foydalanuvchi — bot javob bermaydi */
   isBlocked?(telegramId: number): Promise<boolean>;
+  /** 12.12: xodim (admin/ustoz/reviewer) — A+ bot yopilgandan keyin ham eskicha ishlaydi (to'lov tasdiqlash, operator javobi) */
+  isStaff?(telegramId: number): Promise<boolean>;
+  /** 12.12: DOYSE_ULASH=1 — A+ bot yopilgan, shaxsiy chatda faqat Doyse'ga yo'naltiradi (testda aniq qiymat beriladi) */
+  closed?: boolean;
   /** Dars to'lovi: o'quvchi so'rovi (xr) va ustoz qarori (xd) tugmalari */
   billingCallback?(telegramId: number, data: string): Promise<string>;
   /** Admin o'zgartirgan salom matni (bo'sh — standart) */
@@ -201,7 +206,8 @@ export type InviteLink = { invite_link: string; name?: string };
 
 /** Mini App kirish nuqtasi: foydalanuvchini tizimga kiritib, kerakli sahifaga olib boradi */
 export function appUrl(siteUrl: string, path = "/app") {
-  return `${siteUrl}/tg?keyin=${encodeURIComponent(path)}`;
+  // 12.12: DOYSE_ULASH=1 — Doyse'da bor sahifalar mini.doyse.uz da ochiladi (src/lib/doyse-ulash.ts)
+  return doyseMiniUrl(path) ?? `${siteUrl}/tg?keyin=${encodeURIComponent(path)}`;
 }
 
 export const openApp = (siteUrl: string, text: string, path = "/app"): InlineButton[][] => [[{ text, web_app: { url: appUrl(siteUrl, path) } }]];
@@ -626,6 +632,21 @@ export async function handleUpdate(u: Update, d: BotDeps): Promise<void> {
   }
   const fromId = (u.message?.from ?? u.callback_query?.from ?? u.inline_query?.from ?? u.pre_checkout_query?.from)?.id;
   if (fromId && d.isBlocked && (await d.isBlocked(fromId).catch(() => false))) return;
+
+  // 12.12 (Sultan): «A+ Huquq botini yopilgan deb tasavvur qil» — shaxsiy chatda har qanday xabar/tugmaga bitta javob: Doyse botiga o'ting.
+  // Tegilmaydi: Stars to'lovi (boshlangan to'lov tugashi kerak), bot bloklanishi holati, xodimlar (to'lov tasdiqlash, operator javoblari).
+  if (fromId && (d.closed ?? ulashTg(fromId)) && !u.pre_checkout_query && !u.message?.successful_payment && !u.my_chat_member) {
+    const priv = u.message ? u.message.chat.type === "private" : u.callback_query ? (u.callback_query.message?.chat.type ?? "private") === "private" : Boolean(u.inline_query);
+    if (priv && !(await d.isStaff?.(fromId).catch(() => false))) {
+      if (u.inline_query) {
+        await d.api.call("answerInlineQuery", { inline_query_id: u.inline_query.id, results: [], cache_time: 300, button: { text: "A+ endi Doyse’da — ochish", web_app: { url: `${DOYSE_MINI}/aplus` } } }).catch(() => {});
+        return;
+      }
+      if (u.callback_query) await d.api.call("answerCallbackQuery", { callback_query_id: u.callback_query.id, text: "A+ endi Doyse’da 👇" }).catch(() => {});
+      await d.api.sendMessage(fromId, YOPIQ_MATN, { reply_markup: { inline_keyboard: yopiqKb() } }).catch(() => {});
+      return;
+    }
+  }
 
   // Telegram Stars to'lovi: tekshiruv (10 soniya ichida javob kerak) va yakun
   if (u.pre_checkout_query) {
