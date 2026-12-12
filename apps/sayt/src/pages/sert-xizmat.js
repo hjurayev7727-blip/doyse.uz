@@ -39,8 +39,9 @@ export default async function sertXizmat({ id }) {
       savollar: SAVOL[id],
       natija: natija != null ? natija + '%' : null,
       boshlash: { kunlik: '/mashq/bugun', aqlli: '/mashq/aqlli?bank=sert' }[id] || '/imtihon/' + id + location.search,
+      bajarildi: id === 'kunlik' && S.uy?.dt?.n > 0 && S.uy.dt.answered >= S.uy.dt.n ? { izoh: S.uy.dt.answered + ' / ' + S.uy.dt.n + ' savol', korish: '/mashq/bugun' } : null,
+      // P60 (12.12): «Qanday ishlaydi» tepadagi tavsifni takrorlardi — olib tashlandi
       bloklar: [
-        { nom: 'Qanday ishlaydi', ichi: MATN[id] || x?.izoh },
         { nom: 'Kimlar uchun', ichi: "Huquq milliy sertifikatiga tayyorlanayotgan abituriyentlar va talabalar uchun. Bepul tarifda kuniga cheklangan urinish, Premium va VIP'da cheklovsiz." },
       ],
     }),

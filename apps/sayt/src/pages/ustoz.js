@@ -23,8 +23,12 @@ const ozgarish = (matn, tur = 'ok') => h('p.kiritma-izoh', { 'data-holat': tur, 
 export default async function ustoz({ p, path }) {
   if (path.startsWith('/sinf/')) return qoshilish(p.kod);
   if (!kirganmi()) return sahifa('Ustoz kabineti', null, kirishKerak('Ustoz kabineti'));
-  const me = await api('web.ust.me', { token: S.token });
+  // P11 (12.12): A+ guruhlari (MAGIC, GIPER...) ham shu bitta Ustoz kabinetida
+  if (p.ag) return aplusGuruh(p.ag);
+  const [me, ap] = await Promise.all([api('web.ust.me', { token: S.token }), api('web.aplus', { token: S.token, x: 'dars.home' }).catch(() => ({}))]);
+  const apG = ap?.ok ? ap.teacher || [] : [];
   if (me.err) return sahifa('Ustoz kabineti', null, xato(me.err, () => bor(path, { qayta: true })));
+  if (!me.ust && apG.length) return aplusKabinet(apG);
   if (!me.ust) return sahifa('Ustoz kabineti', null, bosh({ ikonka: 'ustoz', nom: 'Ustoz kabineti yopiq', matn: 'Guruh ochish uchun ustoz maqomi kerak. Administrator tasdiqlagach kabinet shu yerda ochiladi.', amal: tugma('Yordam', { href: '/yordam', tur: 'oq' }) }));
   if (me.ust.holat === 'blok') return sahifa('Ustoz kabineti', null, bosh({ ikonka: 'qulf', nom: 'Kabinet to‘xtatilgan', matn: 'Batafsil ma’lumot uchun administratorga yozing.', amal: tugma('Yordam', { href: '/yordam', tur: 'oq' }) }));
   if (p.id) {
@@ -32,11 +36,11 @@ export default async function ustoz({ p, path }) {
     if (!c) return sahifa('Guruh topilmadi', null, bosh({ ikonka: 'odamlar', nom: 'Guruh topilmadi', matn: 'Guruh o‘chirilgan yoki sizga tegishli emas.', amal: tugma('Kabinetga qaytish', { href: '/ustoz', tur: 'oq' }) }));
     return guruh(c, p.bolim || 'azolar', me);
   }
-  return kabinet(me);
+  return kabinet(me, apG);
 }
 
 /* ---------- kabinet ---------- */
-async function kabinet(me) {
+async function kabinet(me, apG = []) {
   const L = me.cls || [];
   const faol = L.filter(c => c.on);
   const azo = faol.reduce((a, c) => a + (c.n || 0), 0);
@@ -57,10 +61,11 @@ async function kabinet(me) {
     node: h(
       'div.sahifa',
       sarlavha({ nom: 'Ustoz kabineti', izoh: me.ust.ism + (me.vip ? ' · VIP' : ''), amal: yangiGuruh }),
-      h('div.jl-kp', h('div.karta', h('strong', faol.length), h('span', 'faol guruh')), h('div.karta', h('strong', azo), h('span', 'talaba')), h('div.karta', h('strong', vaz), h('span', 'faol topshiriq')), h('div.karta', h('strong', avg == null ? '—' : avg + '%'), h('span', 'o‘rtacha ball'))),
+      h('div.jl-kp', h('div.karta', h('strong', faol.length + apG.length), h('span', 'faol guruh')), h('div.karta', h('strong', azo), h('span', 'talaba')), h('div.karta', h('strong', vaz), h('span', 'faol topshiriq')), h('div.karta', h('strong', avg == null ? '—' : avg + '%'), h('span', 'o‘rtacha ball'))),
       me.lim && h('p.kichik', `Bepul chegara: ${me.lim.cls} ta guruh, jami ${me.lim.stud} ta talaba.`),
       forma,
       navbat.length > 0 && blok('Ko‘rib chiqish', { id: 'u-nav', izoh: navbat.length + ' ta ish diqqat talab qiladi' }, h('div.ruyxat', navbat.map(x => qator(x)))),
+      apG.length > 0 && aplusBlok(apG),
       blok(
         'Guruhlarim',
         { id: 'u-gur' },
@@ -361,6 +366,42 @@ async function qoshilish(kod) {
         izoh,
         yubor,
       ),
+    ),
+  };
+}
+
+/* ---------- A+ guruhlari (P11/P84, 12.12): bitta Ustoz kabineti ---------- */
+const aplusBlok = G => blok('A+ guruhlarim', { id: 'u-ap', izoh: G.length + ' ta guruh' }, h('div.ruyxat', G.map(g => qator({ url: '/ustoz/aplus/' + g.id, nom: g.name, izoh: 'A+ Huquq guruhi', ikonka: 'odamlar', rang: '#0E7C66' }))));
+
+function aplusKabinet(G) {
+  return sahifa(
+    'Ustoz kabineti',
+    null,
+    aplusBlok(G),
+    blok(
+      'Darsda ishlatish',
+      { id: 'u-asb' },
+      h('div.ruyxat', qator({ url: '/studiya/darslar', nom: 'Darslarim va doska', ikonka: 'oyna' }), qator({ url: '/jonli/yangi', nom: 'Jonli o‘yin', ikonka: 'oyinlar' }), qator({ url: '/studiya', nom: 'Studiya', ikonka: 'studiya' })),
+    ),
+  );
+}
+
+async function aplusGuruh(id) {
+  const r = await api('web.aplus', { token: S.token, x: 'dars.teacher', group: Number(id) });
+  if (r.err) return sahifa('A+ guruh', null, r.err === 'not_teacher' ? bosh({ ikonka: 'odamlar', nom: 'Guruh topilmadi', matn: 'Bu guruh sizga biriktirilmagan.', amal: tugma('Kabinetga qaytish', { href: '/ustoz', tur: 'oq' }) }) : xato(r.err));
+  const g = r.group || {};
+  const R = r.report || {};
+  return {
+    title: g.name || 'A+ guruh',
+    node: h(
+      'div.sahifa',
+      sarlavha({ yol: YOL, nom: g.name || 'A+ guruh', izoh: 'A+ Huquq guruhi · ' + (r.today_label || '') }),
+      h('div.jl-kp', h('div.karta', h('strong', (r.members || []).length), h('span', 'a’zo')), h('div.karta', h('strong', R.active7 ?? '—'), h('span', '7 kunda faol')), h('div.karta', h('strong', R.done7 ?? '—'), h('span', 'bajarilgan')), h('div.karta', h('strong', R.avg != null ? R.avg + '%' : '—'), h('span', 'o‘rtacha ball'))),
+      (r.debts || []).length > 0 && blok('Qarzdorlar', { id: 'ap-q', izoh: r.debts.length + ' ta topshiriq bajarilmagan' }, h('div.ruyxat', r.debts.slice(0, 20).map(d => qator({ nom: d.name, izoh: d.title, ikonka: 'soat' })))),
+      blok('Talabalar', { id: 'ap-t' }, (r.members || []).length ? h('div.ruyxat', r.members.map(m => qator({ nom: m.name, izoh: [m.done != null ? m.done + ' bajardi' : '', m.avg != null ? 'o‘rtacha ' + m.avg + '%' : '', m.paid_until ? 'to‘lov ' + m.paid_until.slice(0, 10) + ' gacha' : ''].filter(Boolean).join(' · '), ikonka: 'profil' }))) : bosh({ ikonka: 'odamlar', nom: 'Hali a’zo yo‘q' })),
+      (r.rating || []).length > 0 && blok('Haftalik reyting', { id: 'ap-r' }, h('div.ruyxat', r.rating.slice(0, 10).map(x => qator({ nom: x.place + '. ' + x.name, izoh: x.total + ' ball', ikonka: 'kubok' })))),
+      (r.materials || []).length > 0 && blok('Materiallar', { id: 'ap-m' }, h('div.ruyxat', r.materials.map(m => qator({ nom: m.topic || m.label, izoh: m.label, ikonka: 'maqola' })))),
+      (r.requests || []).length > 0 && blok('Arizalar', { id: 'ap-a' }, h('div.ruyxat', r.requests.map(x => qator({ nom: x.full_name, izoh: x.status === 'pending' ? 'Kutmoqda' : x.status === 'approved' ? 'Qabul qilingan' : x.status, ikonka: 'odamlar' })))),
     ),
   };
 }

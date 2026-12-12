@@ -1,4 +1,4 @@
-// Studiya (11.12.2026, J5–J9 + «professional generator»): 4 tab — Yaratish · Mening ishlarim · Kutubxona · Natijalar.
+// Studiya (11.12.2026, J5–J9 + «professional generator»): 4 tab — Yaratish · Ishlarim · Kutubxona · Natijalar.
 // Yaratish: «Nima yaratamiz?» (6 tur) → Dars generatori (3 qadam: mavzu → format → to'ldirish) → qoliplar (Jazo tayinlash darsi — bitta namuna)
 // → interaktiv elementlar → jonli ma'ruza (doskada slayd, telefonda pult). Hamma yarata oladi (bepul limit); AI va katta hajm — Premium.
 // Yaratish: dars generatori (/studiya/dars), o'yin/test (/studiya/yarat), jonli o'yin (/jonli/yangi) — hammasi yangi dizaynda.
@@ -58,7 +58,7 @@ const ELEMENTLAR = [
 
 const TABLAR = [
   { id: '', nom: 'Yaratish' },
-  { id: 'mening', nom: 'Mening ishlarim' },
+  { id: 'mening', nom: 'Ishlarim' }, // P83
   { id: 'kutubxona', nom: 'Kutubxona' },
   { id: 'natijalar', nom: 'Natijalar' },
 ];
@@ -309,13 +309,30 @@ function yangiDars(F, format, fanId) {
     !tekin && h('p.kichik', 'Premium va ustozlarga bepul. AI xato bersa, coin qaytariladi.'),
   );
   const shablon = h('div.g-yol', h('div.g-yol__bosh', h('span.g-yol__ik', ikon('dars', { o: 22 })), h('div', h('h3', 'Shablondan'), h('p.kichik', 'Mavzu va shablonni tanlang — dars bazadan bir bosishda yig‘iladi.'))), generator(F, format, fanId));
-  return h('section#st-gen', sekSarlavha('Yangi dars', { id: 'st-gen-n' }), h('div.g-ikki-yol', ai, shablon));
+  // P82 (12.12): bitta ustunli 3 qadamli usta — 1) usulni tanlang (katta tugmalar) 2) mavzu va maqsad 3) yaratish
+  const yollar = { ai, shablon };
+  const joy = h('div.g-usta__joy');
+  const tanlov = h('div.g-usta__tanlov', { role: 'radiogroup', 'aria-label': 'Qanday yaratasiz' });
+  const tanla = k => {
+    localStorage.setItem('dy_st_yol', k);
+    for (const b of tanlov.children) b.setAttribute('aria-checked', String(b.dataset.k === k));
+    joy.replaceChildren(yollar[k]);
+  };
+  tanlov.append(
+    ...[
+      ['ai', 'uchqun', 'AI bilan', 'Maqsadni yozasiz — AI dars rejasini tuzadi'],
+      ['shablon', 'dars', 'Shablondan', 'Mavzu va formatni tanlaysiz — bir bosishda'],
+    ].map(([k, ik, nom, izoh]) => h('button.g-usta__k', { type: 'button', role: 'radio', 'data-k': k, onclick: () => tanla(k) }, h('span.g-yol__ik', ikon(ik, { o: 24 })), h('span', h('strong', nom), h('small', izoh)))),
+  );
+  for (const y of [ai, shablon]) y.querySelector('.g-yol__bosh')?.remove();
+  tanla(localStorage.getItem('dy_st_yol') === 'shablon' ? 'shablon' : 'ai');
+  return h('section#st-gen.g-usta', sekSarlavha('Yangi dars', { id: 'st-gen-n' }), h('p.g-usta__q', h('span', '1'), 'Qanday yaratasiz?'), tanlov, h('p.g-usta__q', h('span', '2'), 'Mavzu va tafsilotlar'), joy);
 }
 
 function mening() {
   if (!kirganmi()) return kirishKerak('Yaratgan ishlaringiz');
   return [
-    sekSarlavha('Mening ishlarim', { id: 'st-men' }),
+    sekSarlavha('Ishlarim', { id: 'st-men' }),
     h(
       'div.omq-tor',
       h('div', ommabopQator({ url: '/studiya/darslar', nom: 'Darslarim', izoh: 'Yig‘ilgan darslar: tahrirlash, doskada boshlash', ikonka: 'dars' })),

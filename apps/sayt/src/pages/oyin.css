@@ -921,3 +921,8 @@
     animation: none !important;
   }
 }
+
+/* P81: darhol boshlash — quruvchi ko'rinmaydi, faqat yuklanish */
+.oy-sozlash--jim > * {
+  visibility: hidden;
+}

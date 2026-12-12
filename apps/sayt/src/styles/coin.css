@@ -330,9 +330,18 @@
   gap: var(--s4);
 }
 .lot {
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: var(--s3);
   padding: var(--s4);
+  height: 100%;
+}
+/* P95: tugma doim kartaning pastida — kartalar bir xil balandlikda */
+.lot__past {
+  margin-top: auto;
+}
+.tarix-filtr {
+  margin-bottom: var(--s3);
 }
 .lot--doyse {
   box-shadow:
@@ -469,5 +478,27 @@
 @media (min-width: 1024px) {
   .coin-tablar {
     display: none;
+  }
+}
+/* P86 */
+.maqsad-ok {
+  color: var(--yashil, #15803d);
+  font-weight: 600;
+}
+/* P93: sovg'a yetkazish manzili oynasi */
+.adr-oyna form {
+  display: grid;
+  gap: 14px;
+}
+.adr-oyna textarea.kiritma {
+  height: auto;
+  padding: 12px 16px;
+  resize: vertical;
+}
+@media (min-width: 1024px) {
+  .adr-oyna {
+    margin: auto;
+    width: min(92vw, 480px);
+    border-radius: 20px;
   }
 }

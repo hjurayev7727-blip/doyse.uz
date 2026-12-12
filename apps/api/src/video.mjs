@@ -3,6 +3,7 @@
 import { who, webWho } from './sayt.mjs';
 import { ugPremium, ugTeacher } from './sayt3.mjs';
 import { now } from './util.mjs';
+import { isAdminTg } from './auth.mjs';
 import { kitobOlinganmi, KITOB_NARX } from './kitobsot.mjs';
 
 const KEYS = new Set(['jh-m08']); // R2 da to'liq videosi bor mavzular
@@ -12,6 +13,24 @@ const KEYS = new Set(['jh-m08']); // R2 da to'liq videosi bor mavzular
 const KITOB = { 'qonunchilik-1': 349, 'qonunchilik-2': 315, dha: 170 };
 // 12.12 (Sultan): kirgan har kim boshidagi BEPUL betni o'qiydi, to'liq kitob — sotib olganga (D1 kv: «kb_<id>_<tg>»).
 const BEPUL = 10;
+// P47 (12.12, Sultan): qonun varag'idagi «O'qish» — Qonunchilik to'plamida o'sha hujjat sahifalari (Premium uchun).
+// Hujjat № → kitobdagi boshlanish sahifasi (PDF sahifa raqami, «Dastur № N» banneri; pdftotext bilan aniqlangan).
+const QONUN_BET = {
+  'qonunchilik-1': [5, 34, 40, 44, 47, 54, 69, 81, 121, 136, 151, 197, 222, 252, 306, 317, 335],
+  'qonunchilik-2': [
+    5, 22, 53, 66, 82, 96, 117, 133, 139, 152, 168, 180, 189, 203, 211, 218, 227, 237, 248, 264, 274, 294, 307,
+  ],
+};
+/** Hujjat № (1–40) → { id, a, m }: kitob qismi, birinchi va oxirgi sahifa. */
+export function qonunBet(n) {
+  n = Number(n);
+  if (!(n >= 1 && n <= 40)) return null;
+  const id = n <= 17 ? 'qonunchilik-1' : 'qonunchilik-2';
+  const L = QONUN_BET[id],
+    i = n <= 17 ? n - 1 : n - 18;
+  return { id, a: L[i], m: (L[i + 1] || KITOB[id] + 1) - 1 };
+}
+const kbKalit = (id, m, a) => 'kb:' + id + ':' + m + (a > 1 ? ':' + a : '');
 const ruxsat = async (S, tg, id) => ((await kitobOlinganmi(S, tg, id)) ? KITOB[id] : Math.min(BEPUL, KITOB[id]));
 const TTL = 3 * 3600e3,
   enc = new TextEncoder();
@@ -44,16 +63,26 @@ export const PUBLIC_VIDEO = {
     const id = String(b.id || '');
     if (!Object.hasOwn(KITOB, id)) return { err: 'k' };
     if (!S.env?.VID || !S.env?.TG_SECRET) return { err: 'off' };
-    const m = await ruxsat(S, s.tg, id),
-      e = now() + TTL;
+    let m = await ruxsat(S, s.tg, id),
+      a = 1;
+    const e = now() + TTL;
+    if (b.qonun != null && m < KITOB[id]) {
+      const q = qonunBet(b.qonun);
+      if (!q || q.id !== id) return { err: 'k' };
+      if (!(await ugPremium(S, s.tg)) && !isAdminTg(S, s.tg)) return { err: 'premium' };
+      (a = q.a), (m = q.m);
+    }
     return {
       ok: 1,
       n: KITOB[id],
       m,
+      a,
       e,
-      s: await sig(S.env, 'kb:' + id + ':' + m, e),
+      s: await sig(S.env, kbKalit(id, m, a), e),
       belgi: String(s.tg).slice(-4),
       narx: KITOB_NARX[id],
+      // P63 (12.12): mundarija — Qonunchilik to'plamida hujjat № → boshlanish sahifasi
+      toc: QONUN_BET[id] ? QONUN_BET[id].map((p, i) => ({ n: (id === 'qonunchilik-1' ? 1 : 18) + i, p })) : undefined,
     };
   },
 };
@@ -90,20 +119,21 @@ export async function kbServe(req, env, u) {
   const id = u.searchParams.get('id') || '',
     p = Number(u.searchParams.get('p')) || 0,
     m = Number(u.searchParams.get('m')) || 0,
+    a = Number(u.searchParams.get('a')) || 1,
     e = Number(u.searchParams.get('e')) || 0,
     s = u.searchParams.get('s') || '';
   if (
     !Object.hasOwn(KITOB, id) ||
     !env.VID ||
     !env.TG_SECRET ||
-    p < 1 ||
+    p < a ||
     p > m ||
     m > KITOB[id] ||
     e < now() ||
     e > now() + TTL + 6e4
   )
     return new Response('forbidden', { status: 403 });
-  if (s !== (await sig(env, 'kb:' + id + ':' + m, e))) return new Response('forbidden', { status: 403 });
+  if (s !== (await sig(env, kbKalit(id, m, a), e))) return new Response('forbidden', { status: 403 });
   const o = await env.VID.get('kitob/' + id + '/' + p + '.jpg');
   if (!o) return new Response('not found', { status: 404 });
   return new Response(o.body, {

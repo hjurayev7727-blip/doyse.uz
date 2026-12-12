@@ -17,9 +17,14 @@ for (const [nom, vp] of Object.entries(OLCHAM)) {
   p.on('console', m => m.type() === 'error' && !/Failed to load resource/.test(m.text()) && (xatolar++, console.log(`✗ [${nom}] ${p.url()} console: ${m.text()}`)));
   for (const y of YOLLAR) {
     await p.goto(BAZA + y, { waitUntil: 'networkidle' });
-    await p.waitForTimeout(250);
+    await p.waitForTimeout(900); // panel o'tishi (220ms) tugashini kutadi
     const f = `${CHIQ}/${nom}-${(y.replace(/[/?=]+/g, '_').replace(/^_|_$/g, '') || 'bosh')}.png`;
-    await p.screenshot({ path: f, fullPage: true });
+    // fullPage o'rniga oyna balandligini sahifaga moslaymiz: fullPage ekran emulyatsiyasi kenglikni o'zgartirib, chap menyuni «tor» holatga o'tkazardi
+    const bo = Math.min(8000, await p.evaluate(() => document.documentElement.scrollHeight));
+    await p.setViewportSize({ width: vp.width, height: Math.max(vp.height, bo) });
+    await p.waitForTimeout(400);
+    await p.screenshot({ path: f });
+    await p.setViewportSize(vp);
   }
   await ctx.close();
 }

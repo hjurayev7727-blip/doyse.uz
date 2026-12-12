@@ -19,7 +19,7 @@ const vaqt = ms => {
 };
 
 export default async function musobaqa() {
-  const nom = 'Haftalik musobaqa';
+  const nom = 'Yakshanba chempionati: fanlar'; // P80 (12.12): bitta «Yakshanba chempionati»
   if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), kirishKerak(nom)) };
   const r = await api('contest.get', { stok: S.stok });
   if (r.err) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), bosh({ ikonka: 'kubok', nom: 'Musobaqa ochilmadi', matn: xatoMatni(r.err) })) };

@@ -145,7 +145,12 @@ export const rankOf = sc => {
   RANKS.forEach((r, k) => {
     if (sc >= r[0]) i = k;
   });
-  return { i, name: RANKS[i][1], next: RANKS[i + 1] ? { at: RANKS[i + 1][0], name: RANKS[i + 1][1] } : null };
+  return {
+    i,
+    at: RANKS[i][0],
+    name: RANKS[i][1],
+    next: RANKS[i + 1] ? { at: RANKS[i + 1][0], name: RANKS[i + 1][1] } : null,
+  };
 };
 export const BADGES = {
   first: '🎯 Birinchi javob',

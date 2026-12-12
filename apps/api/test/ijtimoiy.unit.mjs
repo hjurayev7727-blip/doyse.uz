@@ -103,6 +103,90 @@ await ij('ij.ping', { stok: A.stok, d: 'oyin', h: 0 });
 const pB2 = await ij('ij.people', { stok: B.stok });
 ok(!pB2.onlayn.some(x => x.id === a1?.id), 'yashirgan onlayn ko‘rinmaydi');
 
+// Y6: guruh (103 — doimiy bo'lmasa ham) va fan chati
+const rB = await y9('y9.rooms', { stok: B.stok });
+ok(
+  rB.rooms.some(r => r.room === 'g') && rB.rooms.some(r => r.room === 'fan' && r.title.includes('fan chati')),
+  'Y6 guruh va fan chati: ' + JSON.stringify(rB.rooms.map(r => r.room + ':' + r.title)),
+);
+const C2 = await user(9304, 'Davron Guruh', '777');
+ok(
+  (await y9('y9.rooms', { stok: C2.stok })).rooms.some(r => r.room === 'g' && r.title === '777-guruh'),
+  'Y6 istalgan guruh',
+);
+// Y9: o'qildi belgisi
+await y9('y9.say', { stok: A.stok, room: 'g', t: 'Guruhga salom' });
+let vA = await y9('y9.chat', { stok: A.stok, room: 'g' });
+ok(vA.list.at(-1).me === 1 && vA.list.at(-1).o === 0, 'Y9 hali o‘qilmagan');
+await y9('y9.chat', { stok: B.stok, room: 'g' });
+vA = await y9('y9.chat', { stok: A.stok, room: 'g' });
+ok(vA.list.at(-1).o === 1, 'Y9 B o‘qidi: ' + JSON.stringify(vA.list.at(-1)));
+// Y10: soatlik jamlama
+await y9('y9.say', { stok: A.stok, room: 'g', t: 'Yana bir xabar' });
+ok(kv('y9dg')['y9chat_g_103'] === 1, 'Y10 belgilandi');
+const { chatDigest } = await import('../src/y9.mjs');
+const kun = new Date('2026-12-12T09:00:00Z').getTime(); // Toshkent 14:00
+globalThis.__tgSent = [];
+const n = await chatDigest(mkS(), kun);
+ok(n >= 1, 'Y10 yuborildi: ' + n);
+ok(Object.keys(kv('y9dg')).length === 0, 'Y10 tozalandi');
+
+// 17:18: ochiq chat — hamma foydalanuvchilar ro'yxati va guruh raqami bo'yicha qidiruv
+const { dayTK } = await import('../src/util.mjs');
+for (const [pk, n] of [
+  [A.pk, 5],
+  [B.pk, 3],
+  [C.pk, 1],
+])
+  D.prepare('INSERT OR REPLACE INTO act (pk, day, n, ok) VALUES (?, ?, ?, 0)').run(pk, dayTK(Date.now()), n);
+const all = await ij('ij.all', { stok: C.stok });
+ok(all.ok && all.list.length === 2 && all.keyingi === null, 'ij.all hamma: ' + JSON.stringify(all).slice(0, 200));
+ok(!JSON.stringify(all).includes(A.pk), 'ij.all pk oshkor qilmaydi');
+ok((await ij('ij.find', { stok: C.stok, q: '103' })).list.length === 2, 'guruh raqami bo‘yicha qidiruv');
+
+// Instagram funksiyalari (I1–I8)
+ok((await ij('ij.note', { stok: A.stok, m: 'Ertaga sinovga kim tayyor?' })).ok, 'I1 note');
+ok((await ij('ij.note', { stok: A.stok, m: 'qarang t.me/xyz' })).err === 'link', 'I1 note havola rad');
+const pC = await ij('ij.people', { stok: C.stok });
+ok(
+  pC.notes.some(x => x.nt === 'Ertaga sinovga kim tayyor?'),
+  'I1 notes ro‘yxatda: ' + JSON.stringify(pC.notes),
+);
+ok((await ij('ij.people', { stok: A.stok })).men.nt === 'Ertaga sinovga kim tayyor?', 'I1 o‘z yozuvi');
+const aId = f.list[0]?.id;
+let pr = await ij('ij.profil', { stok: C.stok, id: aId });
+ok(pr.ok && pr.p.nt && pr.p.kz === 0 && pr.p.akt.n === 5, 'I3 profil: ' + JSON.stringify(pr));
+ok(!JSON.stringify(pr).includes(A.pk), 'I3 pk oshkor emas');
+ok((await y9('y9.rooms', { stok: C.stok })).rooms.find(r => r.room === room)?.yangi === 1, 'I8 yangi tanish');
+ok((await ij('ij.follow', { stok: C.stok, id: aId, on: 1 })).on === 1, 'I4 kuzatish');
+await ij('ij.follow', { stok: C.stok, id: aId, on: 1 });
+pr = await ij('ij.profil', { stok: C.stok, id: aId });
+ok(pr.p.kz === 1 && pr.p.kuz === 1, 'I4 kuzatuvchi 1 (takror sanalmaydi): ' + JSON.stringify(pr.p));
+ok(!(await y9('y9.rooms', { stok: C.stok })).rooms.find(r => r.room === room)?.yangi, 'I8 kuzatgach yangi emas');
+await ij('ij.follow', { stok: C.stok, id: aId, on: 0 });
+ok((await ij('ij.profil', { stok: C.stok, id: aId })).p.kuz === 0, 'I4 kuzatishdan chiqish');
+await y9('y9.say', { stok: C.stok, room, t: 'Ko‘rdingizmi?' });
+const aRoom = (await y9('y9.rooms', { stok: A.stok })).rooms.find(r => r.room.startsWith('f:'))?.room;
+await y9('y9.chat', { stok: A.stok, room: aRoom });
+const vC = await y9('y9.chat', { stok: C.stok, room });
+ok(vC.seen >= vC.list.at(-1).ts, 'I6 Ko‘rildi vaqti: ' + vC.seen);
+ok(!(await y9('y9.react', { stok: C.stok, room, id: vC.list.at(-1).id, e: '😮' })).err, 'I10 yangi emoji');
+
+// I9: rasmli story (soxta R2)
+const R2 = new Map();
+const mkS2 = () => new Store(db, { VID: { put: async (k, v) => R2.set(k, v) } });
+const jpg = 'data:image/jpeg;base64,' + Buffer.from([0xff, 0xd8, 0xff, 0xe0, 1, 2, 3, 4]).toString('base64');
+const st = await PUBLIC_IJ['ij.story'](mkS2(), { stok: A.stok, img: jpg, t: 'Bugungi konspekt' });
+ok(st.ok && st.st.length === 1 && /^\/api\/story\//.test(st.st[0].u), 'I9 story: ' + JSON.stringify(st));
+const pS = await ij('ij.people', { stok: C.stok });
+ok(
+  pS.stories.some(x => x.st[0]?.t === 'Bugungi konspekt'),
+  'I9 story ro‘yxatda',
+);
+for (const U of [B, C, await user(9305, 'Eshmat Toshev')])
+  await ij('ij.story.rep', { stok: U.stok, id: aId, u: st.st[0].u });
+ok(!(await ij('ij.people', { stok: C.stok })).stories.some(x => x.id === aId), 'I9 3 shikoyat — yashirildi');
+
 if (bad.length) {
   console.log('YIQILDI:\n' + bad.join('\n'));
   process.exit(1);

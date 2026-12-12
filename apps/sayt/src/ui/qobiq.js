@@ -10,6 +10,7 @@ import { S, kirganmi, chiqish, kuzat } from '../core/sessiya.js';
 import { ikon } from './ikon.js';
 import { PANEL, TABLAR, KABINET, kabUrl, faolmi } from './nav.js';
 import { ota, otaNomi, orqagaQayt } from '../core/orqaga.js';
+import { bor } from '../core/router.js';
 
 let el = {};
 const tabJoy = {}; // K5: tab → oxirgi sahifa
@@ -27,13 +28,29 @@ const yoz = (k, v) => {
   } catch {}
 };
 
+let qidT;
 export function qobiqYasash(ildiz) {
   const asosiy = h('main#main.asosiy', { tabindex: '-1' });
   const qidiruv = h(
     'form.qidir',
-    { role: 'search', action: '/qidiruv', onsubmit: e => (e.preventDefault(), (location.href = '/qidiruv?q=' + encodeURIComponent(e.target.q.value.trim()))) },
+    { role: 'search', action: '/qidiruv', onsubmit: e => (e.preventDefault(), bor('/qidiruv?q=' + encodeURIComponent(e.target.q.value.trim()))) },
     ikon('qidiruv', { o: 20 }),
-    h('input', { name: 'q', type: 'search', placeholder: 'Fan, mavzu, o‘yin, qonun moddasi…', 'aria-label': 'Butun sayt bo‘yicha qidirish', autocomplete: 'off' }),
+    h('input', {
+      name: 'q',
+      type: 'search',
+      placeholder: 'Fan, mavzu, o‘yin, qonun moddasi…',
+      'aria-label': 'Butun sayt bo‘yicha qidirish',
+      autocomplete: 'off',
+      // P31/P32 (12.12): bitta qidiruv maydoni — yozayotganda natijalar jonli chiqadi (/qidiruv sahifasida)
+      oninput: e => {
+        clearTimeout(qidT);
+        const v = e.target.value;
+        qidT = setTimeout(() => {
+          if (location.pathname === '/qidiruv') dispatchEvent(new CustomEvent('dy-qidir', { detail: v }));
+          else if (v.trim().length >= 2) bor('/qidiruv?q=' + encodeURIComponent(v.trim()));
+        }, 180);
+      },
+    }),
   );
   const yuqori = h(
     'header.yuqori.shisha',
@@ -46,7 +63,7 @@ export function qobiqYasash(ildiz) {
     h(
       'nav.yuqori__ong',
       { 'aria-label': 'Tezkor amallar' },
-      h('a.htug.yuqori__kod', { href: '/kod', 'aria-label': "Kod bilan kirish: seminar yoki jonli o'yin" }, h('span.htug__doira', ikon('qr', { o: 16 })), h('span', 'Kod')),
+      h('a.htug.yuqori__kod', { href: '/kod', 'aria-label': "Kod bilan kirish: seminar yoki jonli o'yin", onclick: e => (e.preventDefault(), import('../pages/kod.js').then(m => m.kodOyna())) }, h('span.htug__doira', ikon('qr', { o: 16 })), h('span', 'Kod')),
       h('a.ibtn.yuqori__qidtel', { href: '/qidiruv', 'aria-label': 'Qidiruv' }, ikon('qidiruv')),
       (el.chat = h('a.ibtn.yuqori__chat', { href: '/chat', 'aria-label': 'Chat' }, ikon('chat'), h('span.nishon', { hidden: true }))),
       (el.qongiroq = h('a.ibtn', { href: '/kabinet/bildirishnomalar', 'aria-label': 'Bildirishnomalar' }, ikon('qongiroq'))),
@@ -69,15 +86,42 @@ export function qobiqYasash(ildiz) {
     { 'aria-label': 'Bo‘limlar' },
     ...TABLAR.map(t => h('a.tab', { href: t.url, dataset: { url: t.url } }, h('span.tab__ik', ikon(t.ikon, { o: 22 }), t.url === '/chat' && h('span.nishon', { hidden: true })), h('span', t.nom))),
   );
-  const murojaat = h(
-    'button.murojaat',
-    { type: 'button', 'aria-label': 'Murojaat: AI yordamchi yoki mutaxassis', onclick: () => import('./murojaat.js').then(m => m.murojaatOch()) },
-    ikon('naushnik', { o: 22 }), // 12.12 (Sultan): Chat ikonkasidan farq qilsin — yordam markazi (naushnik)
-    h('span.murojaat__nuqta', { 'aria-hidden': 'true' }),
-    h('span.murojaat__matn', 'Murojaat'),
+  el = { ...el, asosiy, panel, tablar, yuqori };
+  // P27 (12.12): suzuvchi «Murojaat» tugmasi yo'q — Murojaat va AI ustoz Chat ichida
+  // P39 (12.12): kompyuter footeri — aloqa, oferta, maxfiylik, ijtimoiy tarmoqlar (telefonda yashirin)
+  const footer = h(
+    'footer.futer',
+    h(
+      'div.futer__ichi',
+      h('div.futer__brend', h('strong', 'Doyse'), h('span', 'Huquqshunoslar uchun ta’lim platformasi')),
+      h(
+        'nav.futer__ustun',
+        { 'aria-label': 'Platforma' },
+        h('b', 'Platforma'),
+        h('a', { href: '/sertifikat' }, 'Sertifikat'),
+        h('a', { href: '/fanlar' }, 'Fanlar'),
+        h('a', { href: '/kurslar' }, 'Kurslar'),
+        h('a', { href: '/tariflar' }, 'Tariflar'),
+      ),
+      h(
+        'nav.futer__ustun',
+        { 'aria-label': 'Hujjatlar' },
+        h('b', 'Hujjatlar'),
+        h('a', { href: '/shartlar' }, 'Foydalanish shartlari (oferta)'),
+        h('a', { href: '/maxfiylik' }, 'Maxfiylik siyosati'),
+        h('a', { href: '/chat/yordam' }, 'Murojaat'),
+      ),
+      h(
+        'nav.futer__ustun',
+        { 'aria-label': 'Aloqa' },
+        h('b', 'Aloqa'),
+        h('a', { href: 'https://t.me/doyse_uz_bot', target: '_blank', rel: 'noopener' }, 'Telegram bot · @doyse_uz_bot'),
+        h('a', { href: 'https://t.me/huquq_juraev', target: '_blank', rel: 'noopener' }, 'Telegram kanal · @huquq_juraev'),
+      ),
+    ),
+    h('p.futer__pastki', '© ' + new Date().getFullYear() + ' Doyse. Barcha huquqlar himoyalangan.'),
   );
-  el = { ...el, asosiy, panel, tablar, yuqori, murojaat };
-  mount(ildiz, panel, yuqori, h('div.sahna', asosiy), tablar, murojaat);
+  mount(ildiz, panel, yuqori, h('div.sahna', asosiy, footer), tablar);
   menyuHolat();
   addEventListener('resize', menyuHolat, { passive: true });
   // shisha: sahifa aylantirilganda panel va tablar shaffof oyna bo'ladi (H4)
@@ -122,10 +166,13 @@ function guruh(g) {
 
 /** Sahifa almashganda: faol band, menyu qulflari, bosh sahifa rejimi. */
 export function qobiqYangila(path) {
+  document.body.classList.toggle('chat-sahifa', path === '/chat' || path.startsWith('/chat/')); // P39: chatda footer yo'q
   document.body.classList.toggle('uy-sahifa', path === '/');
   const o = ota(path);
   el.orqaga.hidden = !o;
   document.body.classList.toggle('ichkarida', !!o);
+  // P23 (12.12): Kabinet ichida kompyuterda strelka yo'q — yon menyu + non yo'li yetarli
+  document.body.classList.toggle('kabinet-ichi', /^\/(kabinet|profil)(\/|$)/.test(path));
   if (o) {
     el.orqaga.href = o;
     el.orqaga.lastChild.textContent = otaNomi(o);
@@ -149,14 +196,38 @@ export function qobiqYangila(path) {
     a.classList.toggle('faol', faol);
     faol ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
   }
-  el.murojaat.hidden = path.startsWith('/chat'); // chat ichida yozish maydonini to'smasin (chatning o'zi muloqot joyi)
   foydalanuvchi();
+}
+
+/* P92 (12.12): telefonda coin bosilsa — to'liq sahifa emas, pastdan varaq (J22) */
+function coinVaraq(e) {
+  if (matchMedia('(min-width: 1024px)').matches) return;
+  e.preventDefault();
+  const d = h(
+    'dialog.coin-varaq',
+    { 'aria-label': 'Doyse coin' },
+    h('div.coin-varaq__bosh', tangaBelgi(40), h('div', h('span.kichik', 'Balansingiz'), h('strong.h2', son(S.tanga) + ' coin')), h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop'))),
+    h(
+      'div.coin-varaq__amal',
+      ...[
+        ['/coin/olish', 'plus', 'Olish'],
+        ['/coin/shop', 'hamyon', "Do'kon"],
+        ['/coin/bozor', 'tarozi', 'Bozor'],
+        ['/coin/auksion', 'soat', 'Auksion'],
+      ].map(([url, ik, nom]) => h('a.coin-varaq__k', { href: url }, h('span', ikon(ik, { o: 22 })), nom)),
+    ),
+    h('a.btn.btn--oq.btn--keng', { href: '/coin#tarix' }, 'Hamyon va tarix'),
+  );
+  d.addEventListener('click', x => (x.target === d || x.target.closest('a')) && d.close());
+  d.addEventListener('close', () => d.remove());
+  document.body.append(d);
+  d.showModal();
 }
 
 /* ---------- foydalanuvchi: coin, avatar, avatar menyusi ---------- */
 export function foydalanuvchi() {
   if (!el.foyd) return;
-  if (!S.tayyor) {
+  if (!S.tayyor || (S.token && S.tarmoqXato && !kirganmi())) {
     el.coin.hidden = true;
     return mount(el.foyd, h('span.skelet.skelet--doira'));
   }
@@ -167,11 +238,11 @@ export function foydalanuvchi() {
     return mount(el.foyd, h('a.btn.btn--sariq.yuqori__kirish', { href: '/kirish' }, 'Kirish'));
   }
   el.chat.hidden = false;
-  el.qongiroq.hidden = false;
+  el.qongiroq.hidden = true; // P33 (12.12): qo'ng'iroqcha yo'q — bildirishnomalar Chat ichida
   el.coin.hidden = false;
   mount(
     el.coin,
-    h('a.coin__asos', { href: '/coin', 'aria-label': son(S.tanga) + ' coin — Doyse coin markazi', dataset: { coin: '' } }, tangaBelgi(20), h('strong', son(S.tanga))),
+    h('a.coin__asos', { href: '/coin', 'aria-label': son(S.tanga) + ' coin — Doyse coin markazi', title: son(S.tanga) + ' coin', dataset: { coin: '' }, onclick: coinVaraq }, tangaBelgi(20), h('strong', qisqaSon(S.tanga))),
     h('a.coin__plus', { href: '/coin/olish', 'aria-label': 'Coin olish' }, ikon('plus', { o: 14 })),
   );
   const tugma = h(
@@ -196,6 +267,20 @@ function avatarAlmashtir(e) {
       h('span.avatar', { dataset: { fr: S.uy?.fr || '' } }, harflar(S.ism)),
       h('span', h('strong', S.ism), h('small', tarif + ' · ' + son(S.tanga) + ' coin')),
     ),
+    // P28 + P25 (12.12): tepada Shaxsiy kabinet va Ustoz kabineti; telefonda O'yinlar, Kurslar, Studiya ham
+    ...[
+      { nom: 'Shaxsiy kabinet', ikon: 'profil', url: '/kabinet' },
+      { nom: 'Ustoz kabineti', ikon: 'ustoz', url: '/ustoz' },
+      ...(matchMedia('(max-width: 1023px)').matches
+        ? [
+            { nom: "O'yinlar", ikon: 'oyinlar', url: '/oyinlar' },
+            { nom: 'Kurslar', ikon: 'kurslar', url: '/kurslar' },
+            { nom: 'Studiya', ikon: 'studiya', url: '/studiya' },
+            { nom: 'Doyse coin', ikon: 'tanga', url: '/coin' },
+          ]
+        : []),
+    ].map(k => h('a.band', { href: k.url, role: 'menuitem' }, h('span.band__ik', ikon(k.ikon, { o: 20 })), h('span.band__nom', k.nom))),
+    h('hr.ochma__chiziq'),
     ...KABINET.filter(k => k.id !== '').map(k => h('a.band', { href: kabUrl(k), role: 'menuitem' }, h('span.band__ik', ikon(k.ikon, { o: 20 })), h('span.band__nom', k.nom))),
     h(
       'button.band.ochma__chiq',
@@ -263,7 +348,7 @@ export function coinYangila(yangi, { qayerdan } = {}) {
   const nishon = el.coin?.querySelector('strong');
   if (!nishon) return;
   const kam = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (kam || S.tanga === eski) return (nishon.textContent = son(S.tanga));
+  if (kam || S.tanga === eski) return (nishon.textContent = qisqaSon(S.tanga));
   if (S.tanga > eski && qayerdan) {
     const a = qayerdan.getBoundingClientRect(),
       b = nishon.getBoundingClientRect();
@@ -275,7 +360,7 @@ export function coinYangila(yangi, { qayerdan } = {}) {
   const t0 = performance.now();
   const qadam = t => {
     const p = Math.min(1, (t - t0) / 600);
-    nishon.textContent = son(Math.round(eski + (S.tanga - eski) * (1 - (1 - p) ** 3)));
+    nishon.textContent = qisqaSon(Math.round(eski + (S.tanga - eski) * (1 - (1 - p) ** 3)));
     if (p < 1) requestAnimationFrame(qadam);
   };
   requestAnimationFrame(qadam);
@@ -307,3 +392,13 @@ export function logo(o = 36) {
 }
 
 export { ism };
+
+/** P19 (12.12): yuqoridagi tanga — qisqa: 99,9 mln · 12,3 ming · 950 (bir qatorda sig'adi). */
+export function qisqaSon(n) {
+  n = Number(n) || 0;
+  const k = (x, d) => (Math.floor((x / d) * 10) / 10).toFixed(1).replace(/\.0$/, '').replace('.', ',');
+  if (n >= 1e9) return k(n, 1e9) + ' mlrd';
+  if (n >= 1e6) return k(n, 1e6) + ' mln';
+  if (n >= 1e4) return k(n, 1e3) + ' ming';
+  return son(n);
+}

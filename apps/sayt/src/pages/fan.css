@@ -201,3 +201,125 @@
     flex: 1 1 40%;
   }
 }
+
+/* P66–P70 (12.12): mavzu o'yin tanlash oynasi va o'zlashtirish */
+.mavzu__raqam--tayyor {
+  background: #1d7a48 !important;
+  color: #fff !important;
+}
+.mavzu__chiziq {
+  display: block;
+  height: 4px;
+  margin-top: 6px;
+  border-radius: 4px;
+  background: var(--fon-3, #ece6d6);
+  overflow: hidden;
+  max-width: 240px;
+}
+.mavzu__chiziq i {
+  display: block;
+  height: 100%;
+  background: var(--sariq);
+}
+.mt {
+  display: grid;
+  gap: 14px;
+}
+.mt-mashq {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border-radius: var(--r, 16px);
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+  text-decoration: none;
+}
+.mt-mashq__ik {
+  width: 48px;
+  height: 48px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.5);
+}
+.mt-mashq__matn {
+  flex: 1;
+  display: grid;
+  gap: 2px;
+}
+.mt-foiz {
+  font: 800 18px/1 var(--f-sarlavha);
+}
+.mt-sar {
+  margin: 4px 0 0;
+  font: 700 15px/1.3 var(--f-sarlavha);
+}
+.mt-tor {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+.mt-oyin {
+  display: grid;
+  gap: 4px;
+  padding: 10px;
+  border-radius: 12px;
+  background: var(--yuza, #fff);
+  border: 1px solid var(--chiziq, #eee3c8);
+  color: inherit;
+  text-decoration: none;
+}
+.mt-oyin:hover {
+  border-color: var(--sariq);
+}
+.mt-oyin img {
+  width: 100%;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.mt-oyin .kichik {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.mt-oyna {
+  width: min(96vw, 720px);
+  max-height: 88vh;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  overflow: auto;
+}
+.mt-oyna::backdrop {
+  background: rgba(0, 0, 0, 0.45);
+}
+.mt-oyna__bosh {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--yuza, #fff);
+  border-bottom: 1px solid var(--chiziq, #eee3c8);
+}
+.mt-oyna .mt {
+  padding: 16px;
+}
+@media (max-width: 720px) {
+  .mt-oyna {
+    margin: auto 0 0;
+    width: 100vw;
+    max-width: 100vw;
+    border-radius: 20px 20px 0 0;
+  }
+  .mt-tor {
+    grid-template-columns: 1fr 1fr;
+  }
+}

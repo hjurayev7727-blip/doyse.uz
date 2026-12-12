@@ -416,3 +416,44 @@
 .uy .bugun {
   grid-template-columns: minmax(0, 1fr);
 }
+
+/* ---------- 12.12 100 poll: Bosh sahifa ---------- */
+/* P34: story kartalarida nom rasm ostida, oq fonda (rasm ichidagi matn ustiga tushmaydi) */
+.rk-qator--kichik .rk { height: auto; overflow: visible; border: 0; background: none; }
+.rk-qator--kichik .rk__rasm { height: 84px; border-radius: 14px; border: 2px solid var(--sariq); display: block; }
+.rk-qator--kichik .rk__nom {
+  position: static;
+  display: block;
+  margin-top: 6px;
+  padding: 0;
+  background: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+}
+/* P36: bosh sahifa sarlavhalari — hammasi qora, bir o'lchamda */
+.uy .sek__nom, .uy .uy-vid__bosh h2, .uy h2.h2 { color: var(--matn); font: 700 22px/1.25 var(--f-sarlavha); }
+/* P40: Ommabop belgilari bo'lim rangida */
+.omq[style*='--r'] .omq__ikon { background: color-mix(in srgb, var(--r) 14%, var(--yuza)); color: var(--r); }
+/* P37b: do'stlar faolligi lentasi */
+.uy-lenta { display: grid; gap: 8px; }
+.uy-lenta__q { display: flex; align-items: center; gap: 12px; padding: 10px 12px; background: var(--yuza); border: 1px solid var(--chiziq); border-radius: 16px; min-height: 60px; }
+.uy-lenta__q.skelet { border: 0; }
+.uy-lenta__m { flex: 1; min-width: 0; display: grid; gap: 2px; font-size: 14px; }
+.uy-lenta__m small { color: var(--matn-3); font-size: 12px; }
+.uy-lenta__bosh { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px; background: var(--yuza); border: 1px dashed var(--chiziq); border-radius: 16px; }
+.uy-lenta__bosh p { margin: 0; color: var(--matn-2); font-size: 14px; }
+.uy-lenta .chat-av { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--yuza-2); font-weight: 700; flex: none; position: relative; }
+.uy-lenta .chat-av--onl::after { content: ''; position: absolute; right: 0; bottom: 0; width: 11px; height: 11px; border-radius: 50%; background: #2f9e5a; border: 2px solid var(--yuza); }
+@media (max-width: 1023px) {
+  /* P35 (B): telefonda «Bugungi ishingiz» kartasi yo'q — «Bugun 10/10» vidjeti yetarli */
+  .uy .bugun { display: none; }
+  /* P38: telefonda hero ekranning ~30% idan oshmaydi */
+  .uy-hero { padding-top: calc(var(--top-h) + env(safe-area-inset-top) + 8px); padding-bottom: 64px; max-height: 34vh; overflow: hidden; }
+  .uy-hero__salom h1 { font-size: 22px; }
+  .uy-hero__kichik { margin-top: 10px; }
+}

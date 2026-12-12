@@ -5,7 +5,8 @@ import { bor, moslash } from './router.js';
 /** Bo'lim boshlari: bu yerda orqaga strelka chiqmaydi. */
 const ILDIZ = new Set(['/', '/sertifikat', '/fanlar', '/dars', '/chat', '/oyinlar', '/kurslar', '/studiya', '/kabinet', '/coin', '/hammasi', '/ustoz', '/aplus']);
 /** K4: bo'lim ichidagi yonma-yon tablar — bir daraja, strelka yo'q. */
-const YONMA = /^\/(sertifikat\/(qonunlar|testlar|natija)|dars\/(notes|reyting|guruh))\/?$/;
+// P6 (12.12): Sertifikat tablari (Kitoblar ham) va Hamyon tablari (Do'kon, Bozor, Auksion...) — yonma-yon, strelka yo'q.
+const YONMA = /^\/(sertifikat\/(qonunlar|testlar|natija|kitoblar|darsliklar)|dars\/(notes|reyting|guruh)|coin\/(olish|yuborish|shop|bozor|auksion|sovgalar|afsonalar))\/?$/;
 
 /** Ota bo'limni topish: avval maxsus qoidalar, keyin manzildan bitta bo'g'inni olib tashlash. */
 const idli = (yol, q) => yol + (q.get('id') ? '?id=' + encodeURIComponent(q.get('id')) : '');
@@ -17,6 +18,8 @@ const MAXSUS = [
   [/^\/sertifikat\/(qonun)\/?$/, () => '/sertifikat/qonunlar'],
   [/^\/sertifikat\//, () => '/sertifikat'],
   [/^\/kitob\//, () => '/sertifikat'],
+  // P55: darslik testi — orqaga o'sha darslikka
+  [/^\/dars\/urinish\//, (m, q) => (/^darslik-(\d+)-/.test(q.get('d') || '') ? '/sertifikat/darslik/' + /^darslik-(\d+)-/.exec(q.get('d'))[1] : '/dars')],
   [/^\/dars\//, () => '/dars'],
   [/^\/kurslar\/([^/]+)\/(dars|test)/, m => '/kurslar/' + m[1]],
   [/^\/studiya\/(dars|natija)\//, () => '/studiya/darslar'],
@@ -44,7 +47,7 @@ export function ota(path, q = new URLSearchParams(location.search)) {
   return '/';
 }
 
-const NOM = { '/sertifikat/qonun': 'Qonun', '/sertifikat/oyin-tanla': "O'yin tanlash", '/': 'Bosh sahifa', '/sertifikat': 'Sertifikat', '/sertifikat/qonunlar': 'Qonunlar', '/fanlar': 'Fanlar', '/dars': 'Dars', '/chat': 'Chat', '/oyinlar': "O'yinlar", '/kurslar': 'Kurslar', '/studiya': 'Studiya', '/studiya/darslar': 'Darslarim', '/kabinet': 'Kabinet', '/coin': 'Doyse coin', '/ustoz': 'Ustoz kabineti' };
+const NOM = { '/sertifikat/darslik/8': '8-sinf darsligi', '/sertifikat/darslik/9': '9-sinf darsligi', '/sertifikat/darslik/10': '10-sinf darsligi', '/sertifikat/darslik/11': '11-sinf darsligi', '/sertifikat/qonun': 'Qonun', '/sertifikat/oyin-tanla': "O'yin tanlash", '/': 'Bosh sahifa', '/sertifikat': 'Sertifikat', '/sertifikat/qonunlar': 'Qonunlar', '/fanlar': 'Fanlar', '/dars': 'Dars', '/chat': 'Chat', '/oyinlar': "O'yinlar", '/kurslar': 'Kurslar', '/studiya': 'Studiya', '/studiya/darslar': 'Darslarim', '/kabinet': 'Kabinet', '/coin': 'Doyse coin', '/ustoz': 'Ustoz kabineti' };
 /** Ko'rilgan sahifalar nomi (non yo'li va strelka yozuvi uchun): manzil → sarlavha. */
 const NOMLAR = {};
 export const nomEsla = (url, nom) => nom && (NOMLAR[url] = nom);
@@ -75,10 +78,31 @@ export function orqagaQayt() {
   bor(o || '/', { almashtir: true });
 }
 
-/** K8: test yoki o'yin o'rtasida chiqishdan oldin so'rash (Telegram ichida — Telegram oynasi). */
-export function chiqishSora(ok) {
-  const WA = window.Telegram?.WebApp;
-  const matn = 'Chiqasizmi? Shu urinish yakunlanmaydi.';
-  if (WA?.showConfirm && WA.initData) return WA.showConfirm(matn, h => h && ok());
-  if (window.confirm(matn)) ok();
+/** K8 + P52 (12.12): test yoki o'yin o'rtasida chiqishdan oldin so'rash — bitta oyna: «Davom etish» (asosiy, sariq), «Chiqish» (kulrang). */
+export function chiqishSora(ok, { sarlavha = 'Testdan chiqasizmi?', matn = 'Shu urinish yakunlanmaydi.' } = {}) {
+  document.querySelector('dialog.chiqish-oyna')?.remove();
+  const d = document.createElement('dialog');
+  d.className = 'chiqish-oyna imt-tasdiq';
+  d.setAttribute('aria-label', sarlavha);
+  const t = (cls, txt, f) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'btn ' + cls;
+    b.textContent = txt;
+    b.onclick = f;
+    return b;
+  };
+  const h2 = document.createElement('h2');
+  h2.className = 'h3';
+  h2.textContent = sarlavha;
+  const p = document.createElement('p');
+  p.textContent = matn;
+  const amal = document.createElement('div');
+  amal.className = 'imt-tasdiq__amal';
+  amal.append(t('btn--kulrang', 'Chiqish', () => (d.close(), d.remove(), ok())), t('btn--sariq', 'Davom etish', () => (d.close(), d.remove())));
+  d.append(h2, p, amal);
+  d.addEventListener('cancel', () => d.remove());
+  document.body.append(d);
+  d.showModal();
+  amal.lastChild.focus();
 }

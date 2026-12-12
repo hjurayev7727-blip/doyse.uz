@@ -61,7 +61,8 @@ export const BOLIMLAR = [
 
 /** Telefon va mini app pastki tablari (C1, 11.12): Bosh · Sertifikat · Fanlar · Dars · Chat. Profil — yuqoridagi avatar orqali. */
 export const TABLAR = [
-  { nom: 'Bosh', ikon: 'bosh', url: '/', mos: p => p === '/' || p === '/hammasi' },
+  // P26 (12.12): O'yinlar, Kurslar, Studiya (va qidiruv, kod) ochiqligida «Bosh» tab yonadi
+  { nom: 'Bosh', ikon: 'bosh', url: '/', mos: p => p === '/' || /^\/(hammasi|qidiruv|oyinlar|oyin|kurslar|studiya|kod|duel|musobaqa|yana)(\/|$)/.test(p) },
   { nom: 'Sertifikat', ikon: 'sertifikat', url: '/sertifikat', mos: p => p.startsWith('/sertifikat') },
   { nom: 'Fanlar', ikon: 'fanlar', url: '/fanlar', mos: p => p.startsWith('/fanlar') },
   { nom: 'Dars', ikon: 'dars', url: '/dars', mos: p => p.startsWith('/dars') },
@@ -92,7 +93,6 @@ export const PANEL = [
     guruh: null,
     pastda: true,
     bandlar: [
-      { nom: 'Hammasi', ikon: 'hammasi', url: '/qidiruv' },
       { nom: 'Ustoz kabineti', ikon: 'ustoz', url: '/ustoz', ruxsat: 'ustoz' },
     ],
   },
@@ -104,8 +104,6 @@ export const KABINET = [
   { id: 'natijalar', nom: 'Natijalar', ikon: 'kubok' },
   { id: 'vazifalar', nom: 'Vazifalar', ikon: 'vazifa' },
   { id: 'tolovlar', nom: "To'lovlar va tarif", ikon: 'hamyon' },
-  { id: 'coin', nom: 'Coin va Shop', ikon: 'tanga', url: '/coin' },
-  { id: 'bildirishnomalar', nom: 'Bildirishnomalar', ikon: 'qongiroq' },
   { id: 'sozlamalar', nom: 'Sozlamalar', ikon: 'sozlama' },
 ];
 export const kabUrl = k => k.url || '/kabinet' + (k.id ? '/' + k.id : '');
