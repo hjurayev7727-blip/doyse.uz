@@ -3,6 +3,7 @@
 //   -> (o'xshash ism bo'lsa tanlash) -> PIN (mavjud profil PIN bilan himoyalangan bo'lsa — tekshiriladi, yo'q bo'lsa — yangi).
 // O'qituvchi: shtabda olingan bir martalik kod (t.me/<bot>?start=t_<KOD>) bilan ulanadi (r = 't').
 // Muhit: BOT_TOKEN, TG_SECRET (secret), BOT_USERNAME, APP_URL (vars), TG_API (faqat test uchun).
+import { murReply } from './murojaat.mjs';
 import { DHN_CHAT_ID, isTechMsg, logDhnMsg, sendDhn } from './tgmsg.mjs';
 import { hubLater, hubResolve } from './people.mjs';
 import { arenaOfGr, isArenaGr } from './arena.mjs';
@@ -276,6 +277,7 @@ async function onUpdate(S, env, up) {
 }
 
 async function onPrivate(S, env, m) {
+  if (m.reply_to_message && (await murReply(S, env, m))) return; // 12.12: sayt «Murojaat»iga admin javobi
   const tg = m.from.id,
     chat = m.chat.id,
     text = String(m.text || '').trim();

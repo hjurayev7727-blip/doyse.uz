@@ -390,7 +390,7 @@ function xona(ildiz, kod, info, men) {
       meniki && h('div.jl-kp', h('div.karta', h('strong', meniki[0] + '/' + meniki[1]), h('span', 'to‘g‘ri javob')), h('div.karta', h('strong', meniki[2]), h('span', 'ball')), h('div.karta', h('strong', '+' + meniki[3]), h('span', 'XP'))),
       (f.t || []).length > 0 && blokJadval('Jamoalar', f.t.map(x => [x.n, x.p])),
       (f.mv || []).length > 0 && h('div.karta.sem-mvp', ikon('kubok', { o: 22 }), h('span', 'MVP: ', f.mv.map(x => x.n + (x.k > 1 ? ' ×' + x.k : '')).join(', '))),
-      h('div.qator-amal', tugma('Darsga qaytish', { href: '/dars' }), tugma('Profilim', { href: '/profil', tur: 'oq' })),
+      h('div.qator-amal', tugma('Darsga qaytish', { href: '/dars' }), tugma('Profilim', { href: '/kabinet', tur: 'oq' })),
     );
   }
   const blokJadval = (nom, L) => h('section', h('h2.h3', nom), h('ol.jl-jadval', L.map(([n, p], i) => h('li', { class: n === men.team ? 'jl-jadval--men' : '' }, h('span.jl-jadval__o', i + 1), h('span', n), h('strong', p)))));

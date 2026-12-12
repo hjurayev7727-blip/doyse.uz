@@ -13,7 +13,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, tugma, xato } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
-import { TURLAR, oyinNomi, daqiqa } from '../core/darsQurish.js';
+import { TURLAR, oyinNomi, daqiqa, nomYangila } from '../core/darsQurish.js';
 
 const QA = ['zanjir', 'sorov'];
 const JAVOB = ['ochiq', 'ovoz', 'bulut', 'belgi', 'jadval'];
@@ -34,7 +34,7 @@ export default async function efir({ p }) {
   if (!kirganmi()) return { title: 'Dars doskasi', node: h('div.sahifa', sarlavha({ yol, nom: 'Dars doskasi' }), kirishKerak('Darsni o‘tkazish')) };
   const r = await api('web.dars.list', { token: S.token });
   if (r.err) return { title: 'Dars doskasi', node: h('div.sahifa', sarlavha({ yol, nom: 'Dars doskasi' }), xato(r.err)) };
-  const l = (r.les || []).find(x => x.id === p.id);
+  const l = nomYangila((r.les || []).find(x => x.id === p.id));
   if (!l) return (await import('./topilmadi.js')).default();
   if (!l.sg.length) return { title: l.nm, node: h('div.sahifa', sarlavha({ yol, nom: l.nm }), h('p.imt-ogoh', 'Darsda bosqich yo‘q. Avval muharrirda bosqich qo‘shing.'), tugma('Muharrir', { href: '/studiya/dars/' + l.id })) };
   const k = r.live?.id === l.id ? r.live : null; // sahifa yangilangan yoki xonadan qaytilgan — o'sha bosqichdan
@@ -73,6 +73,7 @@ function doska(l, EF) {
   };
 
   function go(i) {
+    EF.ichki = '';
     EF.i = Math.max(0, Math.min(l.sg.length - 1, i));
     EF.j = 0;
     EF.code = QA.includes(l.sg[EF.i].t) || ['nazorat', 'sem'].includes(l.sg[EF.i].t) ? '' : EF.code; // o'yin bosqichi — yangi xona; qolganlarida pult kodi saqlanadi
@@ -92,7 +93,23 @@ function doska(l, EF) {
     await liveSet(EF);
     return r.code;
   }
-  const doskagaOt = c => (tozala(), bor('/doska/' + c + '?dars=' + l.id));
+  // G20: o'yin doskasi shu ekranning o'rtasida ochiladi (chapda bosqichlar qoladi) — /doska ga o'tib-qaytish yo'q
+  const doskagaOt = async c => {
+    EF.ichki = c;
+    const { doskaSahifa } = await import('./jonli.js');
+    const r = await doskaSahifa(c, {
+      ichki: true,
+      qayt: () => ((EF.ichki = ''), chiz()),
+      keyingi: () => {
+        EF.ichki = '';
+        const j = QA.includes(s().t) ? grp(l, EF.i) : EF.i + 1;
+        EF.code = '';
+        if (j >= l.sg.length) yakunla(true);
+        else go(j);
+      },
+    });
+    if (EF.ichki === c) mount(asosiy, r.node);
+  };
   async function oyinXona() {
     if (!l.set) return ayt('Darsda mavzu tanlanmagan.');
     const G = l.sg.slice(EF.i, grp(l, EF.i));
@@ -111,6 +128,7 @@ function doska(l, EF) {
   }
   // xonadan qaytilganda: xona tugagan bo'lsa keyingi bosqich
   async function tekshir() {
+    if (EF.ichki) return; // doska ochiq — tugaganda «Keyingi bosqich» tugmasi bor
     if (!EF.code || !(QA.includes(s().t) || ['nazorat', 'sem'].includes(s().t))) return;
     const r = await api('live.state', { code: EF.code, host: 1, token: S.token, stok: S.stok });
     if (!r.ok || r.ph !== 'end') return;
@@ -294,7 +312,7 @@ function doska(l, EF) {
     );
     soat.textContent = qoldi();
     mount(rels, l.sg.map((y, i) => h('button.ef-rel' + (i === EF.i ? '.ef-rel--faol' : i < EF.i ? '.ef-rel--otdi' : ''), { type: 'button', 'aria-current': i === EF.i ? 'step' : null, onclick: () => go(i) }, h('span', String(i + 1)), h('b', y.name))));
-    mount(asosiy, (KORINISH[x.t] || (() => katta(x.name, '')))());
+    if (!EF.ichki) mount(asosiy, (KORINISH[x.t] || (() => katta(x.name, '')))());
     mount(oyoq, tugma('Oldingi', { tur: 'oq', onclick: () => go(EF.i - 1), disabled: EF.i === 0 }), h('span.ef-bo'), oxirgi ? (x.t === 'uy' ? null : tugma('Darsni yakunlash', { ikonka: 'tasdiq', onclick: () => yakunla(true) })) : tugma('Keyingi', { ikonka: 'strelka', onclick: () => go(EF.i + 1) }));
   }
 

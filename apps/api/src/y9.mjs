@@ -3,9 +3,10 @@
 // Hisob Telegram ID bo'yicha (fan almashtirib ikki marta yig'ib bo'lmaydi). Tasodifiy yutuq yo'q; bosh sovrin — mavsum reytingi, admin tasdiqlaydi.
 // Premium/VIP yutuq balliga hech qanday ustunlik bermaydi.
 // kv: y9season {name, until, rows:{uid:{n,pk,e0}}} (e0 — qo'shilgandagi «topilgan coin»); y9shop {items, orders}; y9chat [xabar]; y9ban {uid:1}; y9g_<kun>_<uid> {out,in}.
-import { whoAuth, paymeSiteOrder, COIN_PACKS } from './premium.mjs';
+import { whoAuth, paymeSiteOrder, COIN_PACKS, COIN_STARS, starsCoinOrder } from './premium.mjs';
 import { shortName, PERM_GRS, friendPk, friendMap, friendId } from './mini6.mjs';
 import { rl } from './sayt4.mjs';
+import { ugPremium } from './sayt3.mjs';
 import {
   coinSpend,
   giveCoins,
@@ -231,6 +232,14 @@ const visible = L => L.filter(m => m.r.length < CHAT_HIDE);
 // signal xonasi nomi: kalitning o'zi (DM da pk lar bor) tashqariga chiqmaydi
 export const chatTicket = async key => (await sha('chws|' + key)).slice(0, 24);
 const canPin = (w, key) => key.startsWith('y9dm_') || !!w.staff;
+// 12.12 (Sultan, J17): pin va o'chirish — shaxsiy chatda va admin/ustozga bepul; Premiumga bepul; qolganlarga 1 coin
+export const MOD_COIN = 1;
+const modFree = async (S, w, key) => key.startsWith('y9dm_') || !!w.staff || !!(w.tg && (await ugPremium(S, w.tg)));
+async function modPay(S, w, key, what) {
+  if (await modFree(S, w, key)) return true;
+  const { coinSpend } = await import('./v33.mjs');
+  return (await coinSpend(S, w.pk, MOD_COIN, what)).ok;
+}
 async function chatView(S, w, key = 'y9chat') {
   const L = visible((await S.get(key)) || []),
     byId = new Map(L.map(m => [m.id, m])),
@@ -239,7 +248,9 @@ async function chatView(S, w, key = 'y9chat') {
     ok: 1,
     ws: await chatTicket(key),
     ...(pin ? { pin: { id: pin.id, n: pin.n, t: brief(pin).slice(0, 80) } } : {}),
-    ...(canPin(w, key) ? { canPin: 1 } : {}),
+    canPin: 1,
+    ...((await modFree(S, w, key)) ? {} : { modCost: MOD_COIN }),
+    ...(w.staff ? { staff: 1 } : {}),
     list: L.slice(-50).map(m => {
       const q = m.rp && byId.get(m.rp),
         rx = Object.entries(m.x || {}).map(([e, u]) => [e, u.length, u.includes(w.uid) ? 1 : 0]);
@@ -253,6 +264,7 @@ async function chatView(S, w, key = 'y9chat') {
           : { ...(m.img ? { img: m.img } : {}), ...(m.aud ? { aud: m.aud } : {}) }),
         ...(m.duel ? { duel: m.duel } : {}),
         ...(m.card ? { card: m.card } : {}),
+        ...(m.sys ? { sys: 1 } : {}),
         ts: m.ts,
         me: m.u === w.uid ? 1 : 0,
         ...(m.lk ? { lk: m.lk } : {}),
@@ -316,6 +328,7 @@ async function notify(S, w, tg, key, text) {
   if (!tg || !(await rl(S, 'y9ntf:' + tg + ':' + (await chatTicket(key)), 1, 600))) return;
   const u = await S.db.prepare('SELECT blocked FROM tg_user WHERE tg = ?').bind(tg).first();
   if (u?.blocked) return;
+  if ((await S.get('y9nf_' + tg)) === 0) return; // 12.12 J5: Sozlamalarda o'chirilgan
   await tgApi(S.env, 'sendMessage', {
     chat_id: tg,
     text: '💬 ' + shortName(w.name).name + ': ' + text.slice(0, 120),
@@ -351,6 +364,21 @@ export async function annWeekly(S) {
   return L.length;
 }
 
+// 12.12 (Sultan, J13): noyob/epik/afsonaviy xarid — umumiy chatga tizim xabari (v33 annPush chaqiradi)
+export async function annChat(S, name, item, r) {
+  const t =
+    '✨ ' +
+    String(name || '').slice(0, 40) +
+    ' «' +
+    String(item || '').slice(0, 60) +
+    '» (' +
+    (RAR_T[r] || 'Noyob') +
+    ') bezagini oldi';
+  await kvUpdate(S, 'y9chat', [], L =>
+    [...L, { id: rnd(8), u: 'doyse', n: 'Doyse', t, ts: now(), r: [], sys: 1 }].slice(-100),
+  );
+  await poke(S, 'y9chat');
+}
 export const GIFT = { fee: 0.1, out: 100, in: 200, min: 10 };
 
 export const PUBLIC_Y9 = {
@@ -412,6 +440,14 @@ export const PUBLIC_Y9 = {
     const P = COIN_PACKS[String(b.k || '')];
     if (!P) return fail('bad');
     if (!(await rl(S, 'y9cb:' + w.uid, 3, 60))) return fail('slow');
+    // 12.12 (Sultan, J8): Telegram ichida — Stars hisob-fakturasi; saytda — Payme
+    if (b.m === 'stars')
+      return starsCoinOrder(S, {
+        pk: w.pk,
+        name: String(w.name || 'Foydalanuvchi').slice(0, 80),
+        n: P[0],
+        stars: COIN_STARS[String(b.k)],
+      });
     return paymeSiteOrder(S, {
       id: 'T' + rnd(9),
       pk: w.pk,
@@ -431,7 +467,13 @@ export const PUBLIC_Y9 = {
         .trim()
         .replace(/^.*pas_/, '');
     if (n < GIFT.min || n > GIFT.out) return fail('sum');
-    const to = /^[a-f0-9]{20}$/.test(code) ? await S.get('y8ps_' + code) : null;
+    // 12.12 (Sultan, J9): do'stlar ro'yxatidan yoki shaxsiy chatdan — do'st id (m6.fr / xona f:<id>) bo'yicha ham
+    let to = /^[a-f0-9]{20}$/.test(code) ? await S.get('y8ps_' + code) : null;
+    if (!to && b.fid) {
+      const fpk = await friendPk(S, w, String(b.fid).replace(/^f:/, '').slice(0, 10));
+      const r = fpk ? await S.db.prepare('SELECT pk, name FROM mem WHERE pk = ?').bind(fpk).first() : null;
+      if (r) to = { pk: r.pk, name: r.name };
+    }
     if (!to) return fail('code');
     const tuid = await uidOf(S, { pk: to.pk });
     if (tuid === w.uid) return fail('self');
@@ -630,6 +672,13 @@ export const PUBLIC_Y9 = {
     const key = await roomKey(S, w, b.room);
     return key ? chatView(S, w, key) : fail('room');
   },
+  // 12.12 J5: chat xabarlari uchun Telegram bot bildirishnomasi (yoqish/o'chirish)
+  async 'y9.ntf'(S, b) {
+    const w = await me(S, b);
+    if (!w?.tg) return { err: 'auth' };
+    if (b.on != null) await S.set('y9nf_' + w.tg, b.on ? 1 : 0);
+    return { ok: 1, on: (await S.get('y9nf_' + w.tg)) !== 0 };
+  },
   async 'y9.rooms'(S, b) {
     const w = await me(S, b);
     return w ? chatRooms(S, w, b.seen) : { err: 'auth' };
@@ -638,10 +687,27 @@ export const PUBLIC_Y9 = {
     const w = await me(S, b);
     if (!w?.tg) return { err: 'auth' };
     const key = await roomKey(S, w, b.room);
-    if (!key || !canPin(w, key)) return fail('room');
+    if (!key) return fail('room');
     const id = String(b.id || ''),
       has = ((await S.get(key)) || []).some(m => m.id === id);
+    if (has && !(await modPay(S, w, key, 'Xabarni qadash'))) return { ...fail('coins'), need: MOD_COIN };
     await S.set('pin_' + key, has ? id : null); // bo'sh yoki noma'lum id — pin olib tashlanadi
+    await poke(S, key);
+    return chatView(S, w, key);
+  },
+  // 12.12 (Sultan, J17): o'z xabarini o'chirish (admin/ustoz — istalganini); Premium va shaxsiy chatda bepul, qolganlarga 1 coin
+  async 'y9.del'(S, b) {
+    const w = await me(S, b);
+    if (!w?.tg) return { err: 'auth' };
+    const key = await roomKey(S, w, b.room),
+      id = String(b.id || '');
+    if (!key) return fail('room');
+    const m = ((await S.get(key)) || []).find(x => x.id === id);
+    if (!m) return fail('item');
+    if (m.u !== w.uid && !w.staff) return fail('own');
+    if (!(await modPay(S, w, key, "Xabarni o'chirish"))) return { ...fail('coins'), need: MOD_COIN };
+    await kvUpdate(S, key, [], L => (L.some(x => x.id === id) ? L.filter(x => x.id !== id) : undefined));
+    if ((await S.get('pin_' + key)) === id) await S.set('pin_' + key, null);
     await poke(S, key);
     return chatView(S, w, key);
   },

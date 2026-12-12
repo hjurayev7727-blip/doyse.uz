@@ -167,18 +167,19 @@
   flex-direction: column;
   gap: 8px;
   padding: 16px;
-  background: var(--fon);
+  background: color-mix(in srgb, var(--yuza-2) 70%, var(--yuza));
 }
 .xab {
   position: relative;
   display: grid;
   gap: 2px;
-  max-width: min(75%, 520px);
+  max-width: 100%;
   padding: 8px 12px 8px;
   border-radius: 16px 16px 16px 4px;
   background: var(--yuza);
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06);
   align-self: flex-start;
+  cursor: pointer;
 }
 .xab--men {
   align-self: flex-end;
@@ -291,4 +292,277 @@
   .chat-dost__amal {
     grid-column: 2;
   }
+}
+
+/* 12.12 (J3): to'liq chat — avatar, reaksiya, amallar, pin, stiker, karta, duel, tizim xabari */
+.chat-av--kichik {
+  width: 32px !important;
+  height: 32px !important;
+  font-size: 12px !important;
+  flex: none;
+  align-self: flex-end;
+}
+.xab-q {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  max-width: min(78%, 560px);
+  align-self: flex-start;
+}
+.xab-q--men {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+.xab-ust {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+.xab-q--men .xab-ust {
+  justify-items: end;
+}
+.xab--tanl {
+  box-shadow: 0 0 0 2px var(--sariq);
+}
+.xab--media {
+  background: transparent !important;
+  box-shadow: none;
+  padding: 0;
+}
+.xab__unvon {
+  margin-left: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--matn-3);
+}
+.xab__stiker {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+.xab__rasm {
+  max-width: min(320px, 100%);
+  max-height: 360px;
+  border-radius: 14px;
+  display: block;
+}
+.xab__ovoz {
+  width: 240px;
+  max-width: 100%;
+  height: 40px;
+}
+.xab-karta {
+  display: grid;
+  gap: 4px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--sariq) 14%, var(--yuza));
+  min-width: 200px;
+}
+.xab-karta small {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #7a5a00;
+}
+.xab-karta i {
+  font-style: normal;
+  font-size: 14px;
+  color: var(--matn-2);
+}
+.xab-karta--res em {
+  font: 800 22px/1 var(--f-sarlavha);
+  font-style: normal;
+}
+.xab-duel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.xab-duel > span {
+  display: grid;
+}
+.xab-duel small {
+  color: var(--matn-3);
+  font-size: 12px;
+}
+.xab-rx {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.xab-rx button {
+  height: 26px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 99px;
+  background: var(--yuza);
+  box-shadow: 0 0 0 1px var(--chiziq);
+  font-size: 13px;
+  cursor: pointer;
+}
+.xab-rx button.men {
+  background: var(--sariq-och);
+  box-shadow: 0 0 0 1px var(--sariq);
+}
+.xab-amal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 6px;
+  border-radius: 14px;
+  background: var(--yuza);
+  box-shadow: var(--soya-kotar);
+  animation: ochil 160ms var(--ease);
+}
+.xab-amal button {
+  min-width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+.xab-amal button:hover {
+  background: var(--yuza-2);
+}
+.xab-amal__soz {
+  padding: 0 10px;
+  font: 600 13px/1 var(--f-matn) !important;
+  color: var(--matn);
+}
+.xab-tizim {
+  align-self: center;
+  max-width: 90%;
+  padding: 6px 12px;
+  border-radius: 99px;
+  background: var(--sariq-och);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
+.chat-kun {
+  align-self: center;
+  padding: 4px 12px;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--yuza) 80%, transparent);
+  font-size: 12px;
+  color: var(--matn-3);
+}
+.chat-ong__nom {
+  flex: 1;
+  display: grid;
+  min-width: 0;
+}
+.chat-onlayn {
+  font-size: 12px;
+  color: var(--ok);
+}
+.chat-pin,
+.chat-javob {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px 6px 16px;
+  border-bottom: 1px solid var(--chiziq);
+  font-size: 13.5px;
+}
+.chat-pin[hidden],
+.chat-javob[hidden],
+.chat-qosh[hidden],
+.chat-yozmoqda[hidden] {
+  display: none;
+}
+.chat-pin > span,
+.chat-javob > span {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.chat-javob {
+  border: 0;
+  border-left: 3px solid var(--sariq);
+  margin: 0 16px;
+  border-radius: 8px;
+  background: var(--yuza-2);
+}
+.chat-pin .ibtn,
+.chat-javob .ibtn {
+  width: 32px;
+  height: 32px;
+  box-shadow: none;
+  background: none;
+}
+.chat-yozmoqda {
+  padding: 0 16px;
+  font-size: 12.5px;
+  color: var(--matn-3);
+  font-style: italic;
+}
+.chat-qosh {
+  display: grid;
+  gap: 8px;
+  padding: 8px 16px;
+  border-top: 1px solid var(--chiziq);
+}
+.chat-stikerlar {
+  display: flex;
+  gap: 8px;
+}
+.chat-stikerlar button {
+  border: 0;
+  border-radius: 12px;
+  background: var(--yuza-2);
+  padding: 4px;
+  cursor: pointer;
+  transition: transform var(--tez) var(--ease);
+}
+.chat-stikerlar button:hover {
+  transform: scale(1.06);
+}
+.chat-qosh__tug {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chat-qosh__tug .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.chat-qosh__tug .yozmoqda {
+  background: var(--xato-och);
+  color: var(--xato);
+}
+.chat-coin {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: var(--sariq-och);
+  font-weight: 600;
+}
+.chat-plus {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--yuza-2);
+  color: var(--matn);
+  cursor: pointer;
+}
+.chat-plus[aria-expanded='true'] {
+  background: var(--sariq);
 }

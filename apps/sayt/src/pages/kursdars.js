@@ -93,7 +93,7 @@ function testBlok(Q, saqlash) {
           h('h2.h3', ok === Q.length ? 'A’lo! Hammasi to‘g‘ri.' : ok >= Q.length / 2 ? 'Yaxshi. Xatolar izohini qayta o‘qing.' : 'Darsni yana bir ko‘rib chiqing.'),
           r?.err ? h('p.imt-ogoh', r.err === 'darslar' ? 'Avval barcha darslarni o‘ting.' : 'Natija saqlanmadi: ' + xatoMatni(r.err)) : r?.mehmon ? h('p.kichik', 'Natija saqlanishi uchun tizimga kiring.') : h('p.kichik', 'Natija hisobingizda saqlandi.'),
           r?.best != null ? h('p', 'Eng yaxshi natija: ' + r.best + '%', r.best >= 70 ? ' — sertifikat beriladi.' : ' — sertifikat uchun 70% kerak.') : null,
-          r?.cert ? tugma('Sertifikatni ochish', { href: '/profil/sertifikatlar', kichik: true }) : null,
+          r?.cert ? tugma('Sertifikatni ochish', { href: '/kabinet/natijalar', kichik: true }) : null,
           tugma('Qayta yechish', { tur: 'oq', kichik: true, onclick: () => ((st = {}), mount(natija), chiz()) }),
         ),
       ),

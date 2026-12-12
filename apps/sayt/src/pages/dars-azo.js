@@ -31,7 +31,7 @@ export default async function darsAzo({ bolim, aplus, sinflar }) {
     if (ex.err) return xato(ex.err);
     const tolov = ex.paid_until || st.group?.paid_until;
     return [
-      tolov && h('section.karta', { class: qolgan(tolov) < 10 ? 'ogoh' : '' }, h('h2.h3', "To'lov muddati"), h('p', sana(tolov), ' · ', qolgan(tolov) > 0 ? qolgan(tolov) + ' kun qoldi' : 'muddat o‘tgan'), qolgan(tolov) < 10 && tugma('Uzaytirish', { href: '/tolovlar', kichik: true })),
+      tolov && h('section.karta', { class: qolgan(tolov) < 10 ? 'ogoh' : '' }, h('h2.h3', "To'lov muddati"), h('p', sana(tolov), ' · ', qolgan(tolov) > 0 ? qolgan(tolov) + ' kun qoldi' : 'muddat o‘tgan'), qolgan(tolov) < 10 && tugma('Uzaytirish', { href: '/kabinet/tolovlar', kichik: true })),
       blok('Davomat', { id: 'dd' }, (ex.attendance || []).length ? h('div.davomat', ...ex.attendance.map(d => h('span.belgi', { class: d.ok ? 'belgi--ok' : 'belgi--xato', title: d.day }, d.day))) : bosh({ ikonka: 'kalendar', nom: "Davomat yo'q" })),
       blok('Ustozga savollar', { id: 'ds', izoh: 'Anonim, ovoz berish bilan' }, (ex.questions || []).length ? h('div.ruyxat', ...ex.questions.map(q => qator({ nom: q.body, izoh: `${q.votes || 0} ovoz${q.answered ? ' · javob berilgan' : ''}`, ikonka: 'yordam' }))) : bosh({ ikonka: 'yordam', nom: "Savol yo'q", matn: 'Savolingizni ustozga anonim yuboring.' })),
       ex.telegram && qator({ url: ex.telegram, nom: 'Telegram guruh', ikonka: 'telegram' }),
@@ -42,23 +42,26 @@ export default async function darsAzo({ bolim, aplus, sinflar }) {
   if (st) {
     const steps = st.steps || [];
     const tayyor = steps.filter(x => x.state === 'done').length;
+    const yoq = !st.is_today && !steps.some(x => x.state !== 'done');
     qism.push(
       h(
-        'section.bugun-karta',
-        h('span.belgi', st.is_today ? 'Bugungi dars' : st.current_label || 'Dars'),
-        h('h2.h2', st.topic || st.current_label || 'Dars'),
+        'section.bugun-karta#d-bugun',
+        h('span.belgi', st.is_today ? 'Bugungi dars' : yoq ? 'Bugun dars yo‘q' : st.current_label || 'Dars'),
+        h('h2.h2', yoq && st.next_label ? 'Keyingi dars: ' + st.next_label : st.topic || st.current_label || 'Dars'),
+        yoq && h('p.kichik', st.debts?.length ? `Bajarilmagan vazifalar: ${st.debts.length} ta — pastda.` : 'Hamma vazifa bajarilgan. Bo‘sh vaqtda mashq qiling.'),
+        yoq && h('div.qator-amal', tugma('Mashq qilish', { href: '/sertifikat/kunlik', kichik: true }), tugma('Notes', { href: '/dars/notes', tur: 'oq', kichik: true })),
         steps.length > 0 && progress(tayyor, steps.length, { nom: 'Dars qadamlari' }),
         steps.length > 0 && h('p.kichik', `${tayyor} / ${steps.length} qadam`),
         steps.length > 0 && h('div.ruyxat', ...steps.map(x => qator({ url: qadamUrl(x), nom: x.title, izoh: x.sub, ikonka: x.state === 'done' ? 'tasdiq' : 'vazifa', belgi: x.state === 'late' ? 'Kechikkan' : x.chip }))),
       ),
     );
     if (st.debts?.length) qism.push(blok(`Qarzlar (${st.debts.length})`, { id: 'dq' }, h('div.ruyxat', ...st.debts.map(d => qator({ url: d.id ? '/dars/topshiriq/' + d.id : '/dars', nom: d.title, izoh: d.sub, ikonka: 'vazifa', belgi: 'Qarz' })))));
-    if (!st.is_today && st.next_label) qism.push(h('p.kichik', 'Keyingi dars: ' + st.next_label));
+    if (!st.is_today && st.next_label && !yoq) qism.push(h('p.kichik', 'Keyingi dars: ' + st.next_label));
   }
   const gt = await api('web.gt.my', { token: S.token });
   const L = (gt.list || []).filter(t => t.open !== 0).sort((a, b) => (a.until || 9e15) - (b.until || 9e15));
-  if (L.length) qism.push(blok('Ustoz topshiriqlari', { id: 'dt', barchasi: '/vazifalar' }, h('div.ruyxat', ...L.slice(0, 6).map(t => qator({ url: vazifaUrl(t.gid), nom: t.title, izoh: [t.n && t.n + ' savol', t.until && 'muddat: ' + sana(t.until)].filter(Boolean).join(' · '), ikonka: 'vazifa', belgi: t.best != null ? t.best + '%' : null })))));
-  return qism.length ? qism : bosh({ ikonka: 'dars', nom: 'Bugun dars yo‘q', matn: "Ustoz topshiriq bersa, shu yerda ko'rinadi." });
+  if (L.length) qism.push(blok('Ustoz topshiriqlari', { id: 'dt', barchasi: '/kabinet/vazifalar' }, h('div.ruyxat', ...L.slice(0, 6).map(t => qator({ url: vazifaUrl(t.gid), nom: t.title, izoh: [t.n && t.n + ' savol', t.until && 'muddat: ' + sana(t.until)].filter(Boolean).join(' · '), ikonka: 'vazifa', belgi: t.best != null ? t.best + '%' : null })))));
+  return qism.length ? qism : bosh({ ikonka: 'dars', nom: 'Bugun dars yo‘q', matn: "Ustoz topshiriq bersa, shu yerda ko'rinadi.", amal: tugma('Mashq qilish', { href: '/sertifikat/kunlik' }) });
 }
 
 // A+ dars qadami → aniq amal (N1): o'qish — material, topshiriq — o'sha test, jonli — guruh/natija

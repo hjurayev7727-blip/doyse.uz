@@ -15,7 +15,7 @@
   --havola: #1f4ea8;
 
   /* yuzalar */
-  --fon: #f4f5f8;
+  --fon: #ffffff; /* 12.12 (J1): toza oq fon, kartalar faqat soya bilan ajraladi */
   --yuza: #ffffff;
   --yuza-2: #f1f3f6;
   --chiziq: #e2e5ea;
@@ -34,10 +34,12 @@
   --diqqat-och: #fff4d1;
 
   /* shisha (H1, J2): faqat panel va menyularda */
-  --shisha: rgba(255, 255, 255, 0.72);
+  /* 12.12 (G1, H4): suzuvchi qismlar — menyu, yuqori panel, tablar, avatar menyusi, Murojaat oynasi */
+  --shisha: rgba(255, 255, 255, 0.66);
   --shisha-kok: rgba(26, 23, 18, 0.9);
-  --shisha-chiziq: rgba(255, 255, 255, 0.55);
-  --blur: saturate(160%) blur(16px);
+  --shisha-chiziq: rgba(16, 24, 40, 0.07);
+  --soya-shisha: 0 1px 0 rgba(255, 255, 255, 0.8) inset, 0 10px 30px rgba(16, 24, 40, 0.08), 0 1px 3px rgba(16, 24, 40, 0.06);
+  --blur: saturate(180%) blur(20px);
 
   /* shakl */
   --r: 20px; /* v21: katta bloklar */
@@ -65,7 +67,7 @@
   /* o'lcham */
   --tab-h: 64px;
   --top-h: 60px;
-  --rail-w: 94px;
+  --rail-w: 84px;
   --rail-w-ochiq: 248px;
   --max: 1200px;
   --tez: 160ms; /* J20: yengil harakat */
@@ -92,8 +94,9 @@
     --xato-och: #3a1517;
     --diqqat: #ffcf5c;
     --diqqat-och: #3a2f0d;
-    --shisha: rgba(29, 26, 20, 0.78);
+    --shisha: rgba(29, 26, 20, 0.7);
     --shisha-chiziq: rgba(255, 255, 255, 0.08);
+    --soya-shisha: 0 10px 30px rgba(0, 0, 0, 0.35);
     --soya: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
     --soya-kotar: 0 2px 4px rgba(0, 0, 0, 0.35), 0 16px 40px rgba(0, 0, 0, 0.35);
   }
@@ -115,8 +118,9 @@
   --xato-och: #3a1517;
   --diqqat: #ffcf5c;
   --diqqat-och: #3a2f0d;
-  --shisha: rgba(29, 26, 20, 0.78);
+  --shisha: rgba(29, 26, 20, 0.7);
   --shisha-chiziq: rgba(255, 255, 255, 0.08);
+  --soya-shisha: 0 10px 30px rgba(0, 0, 0, 0.35);
   --soya: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
   --soya-kotar: 0 2px 4px rgba(0, 0, 0, 0.35), 0 16px 40px rgba(0, 0, 0, 0.35);
 }
