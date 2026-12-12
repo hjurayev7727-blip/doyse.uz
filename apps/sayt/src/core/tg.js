@@ -43,6 +43,8 @@ function temaQo() {
 }
 
 export const initData = () => WA?.initData || '';
+/** t.me/<bot>?startapp=<param> bilan ochilganda — param (A+ bot kirishi uchun) */
+export const startParam = () => WA?.initDataUnsafe?.start_param || new URLSearchParams(location.search).get('tgWebAppStartParam') || '';
 
 /** K3 (12.12, X9 o'rniga): Telegram «Orqaga» tugmasi ichki sahifalarda ko'rinadi va saytdagi strelka bilan bir xil ishlaydi.
  *  K8: test/o'yin ekranida (toliq) avval «Chiqasizmi?» so'raladi. MainButton ishlatilmaydi. */

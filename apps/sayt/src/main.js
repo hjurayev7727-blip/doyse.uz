@@ -95,6 +95,7 @@ for (const s of ['vazifalar', 'bildirishnomalar', 'tolovlar', 'sozlamalar']) yol
 for (const s of ['tariflar', 'maqolalar'])
   yol('/' + s, () => P.shaxsiy().then(m => ({ default: c => m.default({ ...c, sahifa: s }) })));
 yol('/yordam', P.yordam);
+yol('/aplus', () => import('./pages/aplus.js')); // 12.12: @aplushuquq_bot kirish nuqtasi (tanishuv → o'z joyi)
 yol('/diplom', () => import('./pages/diplom.js'), { ichki: true, toliq: true });
 for (const y of ['/maxfiylik', '/shartlar']) yol(y, () => import('./pages/huquqiy.js'));
 

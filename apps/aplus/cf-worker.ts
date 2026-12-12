@@ -3,11 +3,13 @@
 import handler from "./.open-next/worker.js";
 import { CRONS } from "./cf-crons";
 import { oldHostRedirect } from "./cf-redirect";
+import { huquqRedirect } from "./src/lib/doyse-ulash";
 
-type Env = { CRON_SECRET?: string; NEXT_PUBLIC_SITE_URL?: string; DB?: string; MAINT?: string };
+type Env = { CRON_SECRET?: string; NEXT_PUBLIC_SITE_URL?: string; DB?: string; MAINT?: string; DOYSE_ULASH?: string };
 
 const worker = {
-  fetch: ((req, env, ctx) => oldHostRedirect(req) ?? handler.fetch(req, env, ctx)) as typeof handler.fetch,
+  // 12.12 (B2): DOYSE_ULASH=1 — huquq.doyse.uz ochiq sahifalari doyse.uz ga 301 (/api, /tg, /admin va Doyse'da hali yo'q sahifalar qoladi)
+  fetch: ((req, env, ctx) => oldHostRedirect(req) ?? huquqRedirect(req, (env as Env).DOYSE_ULASH === "1") ?? handler.fetch(req, env, ctx)) as typeof handler.fetch,
   async scheduled(event: { cron: string }, env: Env, ctx: { waitUntil(p: Promise<unknown>): void }) {
     if (env.MAINT === "1") return; // baza ko'chirish: cron yozuvsiz yarim ishlab, xabarni ikki marta yubormasin
     const path = CRONS[event.cron];

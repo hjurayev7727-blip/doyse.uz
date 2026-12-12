@@ -118,6 +118,11 @@ export function botDeps(api: BotApi): BotDeps {
       if (error) throw new Error(`bot_user_stats: ${error.message}`);
       return data as BotStats;
     },
+    async isStaff(telegramId) {
+      // 12.12: A+ bot yopilgandan keyin ham xodimlar uchun eskicha (to'lov tasdiqlash, operator javobi)
+      const { data } = await admin.from("profiles").select("role").eq("telegram_id", telegramId).maybeSingle<{ role: string }>();
+      return ["admin", "reviewer", "teacher"].includes(data?.role ?? "");
+    },
     async isBlocked(telegramId) {
       const hit = blockedCache.get(telegramId);
       if (hit && Date.now() - hit.at < 60_000) return hit.blocked;

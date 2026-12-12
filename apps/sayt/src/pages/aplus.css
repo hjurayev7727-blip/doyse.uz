@@ -1,0 +1,23 @@
+/* A+ botidan birinchi kirish — bitta tanishuv ekrani (B3) */
+.aptan { display: grid; place-items: center; min-height: 70vh; }
+.aptan__karta {
+  width: min(440px, 100%);
+  background: var(--fon);
+  border: 1px solid var(--chiziq);
+  border-radius: 24px;
+  box-shadow: var(--soya-kotar);
+  padding: 28px 22px 22px;
+  text-align: center;
+}
+.aptan__logo { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 auto 16px; font-weight: 800; }
+.aptan__logo span:first-child { width: 56px; height: 56px; border-radius: var(--r-sm); background: #111; color: var(--sariq); display: grid; place-items: center; font-size: 1.4rem; }
+.aptan__strelka { color: var(--matn-3); font-size: 1.3rem; }
+.aptan__d { height: 56px; padding: 0 16px; border-radius: var(--r-sm); background: var(--sariq); color: #111; display: grid; place-items: center; font-size: 1.2rem; }
+.aptan h1 { font-size: 1.35rem; line-height: 1.25; margin: 0 0 6px; }
+.aptan__izoh { color: var(--matn-2); margin: 0 0 16px; }
+.aptan__ro { list-style: none; padding: 0; margin: 0 0 20px; display: grid; gap: 10px; text-align: left; }
+.aptan__band { display: flex; gap: 12px; align-items: flex-start; padding: 12px; border-radius: var(--r-sm); background: var(--sariq-och); }
+.aptan__band b { display: block; font-size: 0.95rem; }
+.aptan__band span:not(.aptan__ik) { color: var(--matn-2); font-size: 0.88rem; }
+.aptan__ik { flex: none; width: 36px; height: 36px; border-radius: var(--r-xs); background: var(--sariq); display: grid; place-items: center; color: #111; }
+.aptan__ik svg { width: 20px; height: 20px; }

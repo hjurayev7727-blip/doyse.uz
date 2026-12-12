@@ -60,6 +60,12 @@ const tmpOf = u => {
 };
 const appUrl = (env, room) => miniUrl(env, room ? '?room=' + room : '');
 const mname = (mid, L = 'uz') => mnomOf(mid, L);
+// 12.12: A+ Huquq botidan o'tganlarga salom (start=aplus)
+export const APLUS_SALOM =
+  '👋 <b>Xush kelibsiz! A+ Huquq endi Doyse’da.</b>\n\n' +
+  'Natijalaringiz, Premium, coin va A+ guruhingiz joyida — hammasi shu yerda davom etadi.\n' +
+  'Eslatmalar, kunlik vazifa va yangiliklar endi shu botdan keladi.\n\n' +
+  'Pastdagi tugmani bosing 👇';
 
 // 10.11 (poll): ustoz/admin ham o'quvchi — mashq, seriya, Premium; rol o'zgarmaydi ('w' — kiritilmaydi)
 export const learner = u => !!u && u.st === 'ok' && ['s', 't', 'w'].includes(u.r); // 14.11 (8-poll): hamma rol fanlarda mashq qiladi (Creator ham)
@@ -331,6 +337,12 @@ async function onPrivate(S, env, m) {
     }
     if (pay.startsWith('t_')) return teacherLink(S, env, u, chat, pay.slice(2));
     if (pay === 'ustoz') return tchRequest(S, env, u, chat, m.from); // v23: ustoz kodsiz — admin tasdiqlaydi
+    // 12.12 (Sultan): @aplushuquq_bot yopildi — hamma xabar va ish Doyse botida. Undan kelgan odam (start=aplus) shu yerda kutib olinadi;
+    // ilova /aplus ochadi: bitta tanishuv ekrani, keyin A+ guruh a'zosi → Dars, qolganlar → Sertifikat (apps/sayt/src/pages/aplus.js)
+    if (pay === 'aplus') {
+      ev(S, { tg }, 'aplus.moved', { known: u.st === 'ok' ? 1 : 0 });
+      return say(env, chat, APLUS_SALOM, { inline_keyboard: [[{ text: '🚀 Doyse’ni ochish', web_app: { url: miniUrl(env, '').replace(/\/talaba$/, '') + '/aplus' } }]] });
+    }
     if (u.r === 'w')
       return say(
         env,
