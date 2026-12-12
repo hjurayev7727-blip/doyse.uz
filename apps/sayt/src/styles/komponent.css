@@ -1300,9 +1300,27 @@
   gap: 12px;
   padding-right: 8px;
 }
+.kitob-qator__amal {
+  display: flex;
+  flex: none;
+  gap: 6px;
+  margin-right: 12px;
+}
+.kitob-qator__oqish {
+  padding: 6px 12px;
+  border: 1px solid var(--chiziq);
+  border-radius: var(--r-pill, 999px);
+  background: var(--oq, #fff);
+  color: inherit;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+.kitob-qator__oqish:hover {
+  background: var(--fon, #f4f4f4);
+}
 .kitob-qator__sotib {
   flex: none;
-  margin-right: 12px;
   padding: 7px 12px;
   border-radius: var(--r-pill, 999px);
   background: var(--sariq);
@@ -1314,4 +1332,14 @@
 }
 .kitob-qator__sotib:hover {
   filter: brightness(0.95);
+}
+.kitob-qator__oqish {
+  white-space: nowrap;
+}
+@media (max-width: 480px) {
+  .kitob-qator__amal {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
 }
