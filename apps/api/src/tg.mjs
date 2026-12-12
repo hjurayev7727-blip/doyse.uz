@@ -341,7 +341,11 @@ async function onPrivate(S, env, m) {
     // ilova /aplus ochadi: bitta tanishuv ekrani, keyin A+ guruh a'zosi → Dars, qolganlar → Sertifikat (apps/sayt/src/pages/aplus.js)
     if (pay === 'aplus') {
       ev(S, { tg }, 'aplus.moved', { known: u.st === 'ok' ? 1 : 0 });
-      return say(env, chat, APLUS_SALOM, { inline_keyboard: [[{ text: '🚀 Doyse’ni ochish', web_app: { url: miniUrl(env, '').replace(/\/talaba$/, '') + '/aplus' } }]] });
+      return say(env, chat, APLUS_SALOM, {
+        inline_keyboard: [
+          [{ text: '🚀 Doyse’ni ochish', web_app: { url: miniUrl(env, '').replace(/\/talaba$/, '') + '/aplus' } }],
+        ],
+      });
     }
     if (u.r === 'w')
       return say(
