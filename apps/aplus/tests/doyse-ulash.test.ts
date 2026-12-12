@@ -7,7 +7,7 @@ import { DOYSE_XARITA, doyseMiniUrl, doyseYoli, huquqRedirect, ulashTg, ulashYoq
 // 12.12: A+ Huquq boti yopildi — Doyse'ga yo'naltirish
 function deps(over: Partial<BotDeps> = {}) {
   const sent: { chat: number; html: string; opts?: unknown }[] = [];
-  const api: BotApi = { call: vi.fn(async () => ({})), sendMessage: vi.fn(async (chat: number, html: string, opts?: unknown) => void sent.push({ chat, html, opts })) };
+  const api = { call: vi.fn(async () => ({})), sendMessage: vi.fn(async (chat: number, html: string, opts?: unknown) => void sent.push({ chat, html, opts })) } as unknown as BotApi;
   const d = {
     api, siteUrl: "https://huquq.doyse.uz", stats: async () => ({ found: false }), setBotEnabled: async () => true,
     loginRequest: async () => null, confirmLogin: async () => false, premiumInfo: async () => ({ linked: false }), setPayPlan: async () => true,
