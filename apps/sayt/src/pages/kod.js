@@ -29,7 +29,7 @@ export function kodForma({ ixcham = false, qiymat = '' } = {}) {
     autocomplete: 'off',
     autocapitalize: 'characters',
     spellcheck: 'false',
-    placeholder: ixcham ? 'Masalan: 482913' : '······',
+    placeholder: ixcham ? 'Kodni yozing' : '······',
     'aria-label': "Seminar yoki jonli o'yin kodi",
     value: qiymat,
     oninput: () => jonli(),
@@ -44,7 +44,7 @@ export function kodForma({ ixcham = false, qiymat = '' } = {}) {
     const holat = k.tur ? 'ok' : '';
     inp.dataset.holat = holat;
     izoh.dataset.holat = holat;
-    izoh.textContent = !v ? '' : k.tur === 'jonli' ? "Jonli o'yin kodi" : k.tur ? 'Seminar kodi' : /^\d+$/.test(v) ? 'Jonli o‘yin: yana ' + Math.max(0, 6 - v.length) + ' ta raqam' : 'Seminar: 5 ta belgi';
+    izoh.textContent = !v ? '' : k.tur === 'jonli' ? "Jonli o'yin kodi ✓" : k.tur ? 'Seminar kodi ✓' : '';
   };
   return h(
     'form.kod-forma',
@@ -88,7 +88,7 @@ export default function kod({ query }) {
       sarlavha({
         yol: [{ nom: 'Kod bilan kirish' }],
         nom: 'Kod bilan kirish',
-        izoh: "Ustoz doskada ko'rsatgan kodni yozing: 6 ta raqam — jonli o'yin, 5 ta belgi — seminar. Turi o'zi aniqlanadi.",
+        izoh: "Ustoz doskada ko'rsatgan kodni yozing.",
       }),
       h('div.karta.kod-karta', kodForma({ qiymat: query.get('k') || '' }), qrTugma()),
       !kirganmi() && h('p.kichik', "Eslatma: darsga qo'shilish uchun avval hisobingizga kirasiz — natijangiz profilingizga yoziladi."),
@@ -136,3 +136,25 @@ function qrTugma() {
     h('span', 'QR kodni skanerlash'),
   );
 }
+
+/** P72 (12.12): header «Kod» va Dars'dagi kod maydoni — bitta oyna (pastdan chiqadi). */
+export function kodOyna() {
+  document.querySelector('dialog.kod-oyna')?.remove();
+  const d = h(
+    'dialog.kod-oyna',
+    { 'aria-label': 'Kod bilan kirish' },
+    h('div.kod-oyna__bosh', h('strong.h3', 'Kod bilan kirish'), h('button.imt-yop', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop', { o: 20 }))),
+    h('p.kichik', 'Ustoz doskada ko‘rsatgan kodni yozing.'),
+    kodForma(),
+    qrTugma(),
+  );
+  d.addEventListener('close', () => d.remove());
+  d.addEventListener('click', e => e.target === d && d.close());
+  document.body.append(d);
+  d.showModal();
+  setTimeout(() => d.querySelector('input')?.focus(), 50);
+}
+
+/** Dars bo'limidagi maydon ko'rinishidagi tugma — bosilsa o'sha oyna. */
+export const kodTugma = () =>
+  h('button.kiritma.kod-tugma', { type: 'button', onclick: kodOyna }, ikon('qr', { o: 18 }), h('span', 'Kodni yozing'));

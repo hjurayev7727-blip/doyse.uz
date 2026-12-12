@@ -5,7 +5,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { songgiQosh } from '../core/malumot.js';
 import { api } from '../core/api.js';
 import { blok, qator, kirishKerak, bosh, tugma, bolimBosh } from '../ui/komponent.js';
-import { kodForma } from './kod.js';
+import { kodTugma } from './kod.js';
 import './dars.css';
 
 const TABLAR = [
@@ -38,8 +38,9 @@ export default async function dars({ p }) {
 
   const kod = h(
     'section.karta.dars-kod',
-    h('div', h('h2.h3', 'Darsga qo‘shilish'), h('p.kichik', "Ustoz doskada ko'rsatgan kod: 6 raqam — jonli o'yin, 5 belgi — seminar.")),
-    kodForma({ ixcham: true }),
+    // P72/P73 (12.12): header «Kod» bilan bir xil oyna; texnik izoh yo'q — tur o'zi aniqlanadi
+    h('div', h('h2.h3', 'Darsga qo‘shilish'), h('p.kichik', 'Ustoz bergan kod bilan.')),
+    kodTugma(),
   );
 
   let ichi;

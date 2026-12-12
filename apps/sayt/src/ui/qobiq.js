@@ -46,7 +46,7 @@ export function qobiqYasash(ildiz) {
     h(
       'nav.yuqori__ong',
       { 'aria-label': 'Tezkor amallar' },
-      h('a.htug.yuqori__kod', { href: '/kod', 'aria-label': "Kod bilan kirish: seminar yoki jonli o'yin" }, h('span.htug__doira', ikon('qr', { o: 16 })), h('span', 'Kod')),
+      h('a.htug.yuqori__kod', { href: '/kod', 'aria-label': "Kod bilan kirish: seminar yoki jonli o'yin", onclick: e => (e.preventDefault(), import('../pages/kod.js').then(m => m.kodOyna())) }, h('span.htug__doira', ikon('qr', { o: 16 })), h('span', 'Kod')),
       h('a.ibtn.yuqori__qidtel', { href: '/qidiruv', 'aria-label': 'Qidiruv' }, ikon('qidiruv')),
       (el.chat = h('a.ibtn.yuqori__chat', { href: '/chat', 'aria-label': 'Chat' }, ikon('chat'), h('span.nishon', { hidden: true }))),
       (el.qongiroq = h('a.ibtn', { href: '/kabinet/bildirishnomalar', 'aria-label': 'Bildirishnomalar' }, ikon('qongiroq'))),
@@ -126,6 +126,8 @@ export function qobiqYangila(path) {
   const o = ota(path);
   el.orqaga.hidden = !o;
   document.body.classList.toggle('ichkarida', !!o);
+  // P23 (12.12): Kabinet ichida kompyuterda strelka yo'q — yon menyu + non yo'li yetarli
+  document.body.classList.toggle('kabinet-ichi', /^\/(kabinet|profil)(\/|$)/.test(path));
   if (o) {
     el.orqaga.href = o;
     el.orqaga.lastChild.textContent = otaNomi(o);
@@ -167,11 +169,11 @@ export function foydalanuvchi() {
     return mount(el.foyd, h('a.btn.btn--sariq.yuqori__kirish', { href: '/kirish' }, 'Kirish'));
   }
   el.chat.hidden = false;
-  el.qongiroq.hidden = false;
+  el.qongiroq.hidden = true; // P33 (12.12): qo'ng'iroqcha yo'q — bildirishnomalar Chat ichida
   el.coin.hidden = false;
   mount(
     el.coin,
-    h('a.coin__asos', { href: '/coin', 'aria-label': son(S.tanga) + ' coin — Doyse coin markazi', dataset: { coin: '' } }, tangaBelgi(20), h('strong', son(S.tanga))),
+    h('a.coin__asos', { href: '/coin', 'aria-label': son(S.tanga) + ' coin — Doyse coin markazi', title: son(S.tanga) + ' coin', dataset: { coin: '' } }, tangaBelgi(20), h('strong', qisqaSon(S.tanga))),
     h('a.coin__plus', { href: '/coin/olish', 'aria-label': 'Coin olish' }, ikon('plus', { o: 14 })),
   );
   const tugma = h(
@@ -196,6 +198,20 @@ function avatarAlmashtir(e) {
       h('span.avatar', { dataset: { fr: S.uy?.fr || '' } }, harflar(S.ism)),
       h('span', h('strong', S.ism), h('small', tarif + ' · ' + son(S.tanga) + ' coin')),
     ),
+    // P28 + P25 (12.12): tepada Shaxsiy kabinet va Ustoz kabineti; telefonda O'yinlar, Kurslar, Studiya ham
+    ...[
+      { nom: 'Shaxsiy kabinet', ikon: 'profil', url: '/kabinet' },
+      { nom: 'Ustoz kabineti', ikon: 'ustoz', url: '/ustoz' },
+      ...(matchMedia('(max-width: 1023px)').matches
+        ? [
+            { nom: "O'yinlar", ikon: 'oyinlar', url: '/oyinlar' },
+            { nom: 'Kurslar', ikon: 'kurslar', url: '/kurslar' },
+            { nom: 'Studiya', ikon: 'studiya', url: '/studiya' },
+            { nom: 'Doyse coin', ikon: 'tanga', url: '/coin' },
+          ]
+        : []),
+    ].map(k => h('a.band', { href: k.url, role: 'menuitem' }, h('span.band__ik', ikon(k.ikon, { o: 20 })), h('span.band__nom', k.nom))),
+    h('hr.ochma__chiziq'),
     ...KABINET.filter(k => k.id !== '').map(k => h('a.band', { href: kabUrl(k), role: 'menuitem' }, h('span.band__ik', ikon(k.ikon, { o: 20 })), h('span.band__nom', k.nom))),
     h(
       'button.band.ochma__chiq',
@@ -263,7 +279,7 @@ export function coinYangila(yangi, { qayerdan } = {}) {
   const nishon = el.coin?.querySelector('strong');
   if (!nishon) return;
   const kam = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (kam || S.tanga === eski) return (nishon.textContent = son(S.tanga));
+  if (kam || S.tanga === eski) return (nishon.textContent = qisqaSon(S.tanga));
   if (S.tanga > eski && qayerdan) {
     const a = qayerdan.getBoundingClientRect(),
       b = nishon.getBoundingClientRect();
@@ -275,7 +291,7 @@ export function coinYangila(yangi, { qayerdan } = {}) {
   const t0 = performance.now();
   const qadam = t => {
     const p = Math.min(1, (t - t0) / 600);
-    nishon.textContent = son(Math.round(eski + (S.tanga - eski) * (1 - (1 - p) ** 3)));
+    nishon.textContent = qisqaSon(Math.round(eski + (S.tanga - eski) * (1 - (1 - p) ** 3)));
     if (p < 1) requestAnimationFrame(qadam);
   };
   requestAnimationFrame(qadam);
@@ -307,3 +323,13 @@ export function logo(o = 36) {
 }
 
 export { ism };
+
+/** P19 (12.12): yuqoridagi tanga — qisqa: 99,9 mln · 12,3 ming · 950 (bir qatorda sig'adi). */
+export function qisqaSon(n) {
+  n = Number(n) || 0;
+  const k = (x, d) => (Math.floor((x / d) * 10) / 10).toFixed(1).replace(/\.0$/, '').replace('.', ',');
+  if (n >= 1e9) return k(n, 1e9) + ' mlrd';
+  if (n >= 1e6) return k(n, 1e6) + ' mln';
+  if (n >= 1e4) return k(n, 1e3) + ' ming';
+  return son(n);
+}

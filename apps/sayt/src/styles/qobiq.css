@@ -753,3 +753,30 @@
     display: none !important;
   }
 }
+
+/* P20 (12.12): kompyuterda header tepaga yopishadi — ustida kontent ko'rinib qolmaydi */
+@media (min-width: 1024px) {
+  .yuqori {
+    margin: 0 0 0 var(--chap);
+    top: 0;
+    border-radius: 0;
+    border-width: 0 0 1px;
+    background: color-mix(in srgb, var(--fon) 94%, transparent);
+    box-shadow: none;
+  }
+  .aylangan .yuqori {
+    box-shadow: 0 6px 20px rgba(16, 24, 40, 0.06);
+  }
+}
+/* P19: coin bir qatorda */
+.coin__asos strong { white-space: nowrap; }
+.ochma__chiziq { border: 0; border-top: 1px solid var(--chiziq); margin: 4px 0; }
+/* P23: Kabinet ichida kompyuterda orqaga strelka yo'q */
+@media (min-width: 1024px) {
+  .kabinet-ichi .yuqori__orqaga { display: none; }
+}
+/* P24 (12.12): telefonda ichki sahifada qo'ng'iroq yashiriladi — orqaga yozuvi kesilmaydi */
+@media (max-width: 1023px) {
+  .ichkarida .yuqori a[href='/kabinet/bildirishnomalar'] { display: none; }
+  .yuqori__orqaga { max-width: 62vw; }
+}
