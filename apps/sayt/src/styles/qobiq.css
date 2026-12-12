@@ -746,3 +746,10 @@
     display: none;
   }
 }
+
+/* Z11 (12.12): telefonda bitta lupa — chap tepadagi tugma (Qidiruv + barcha bo'limlar); ikkinchi lupa yo'q */
+@media (max-width: 1023px) {
+  .yuqori__qidtel {
+    display: none !important;
+  }
+}

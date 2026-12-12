@@ -70,7 +70,7 @@ export default async function chat({ p = {}, query }) {
     ),
     ...(dostlarTab
       ? [dostlar]
-      : [h('label.chat-qid', ikon('qidiruv', { o: 18 }), h('input', { type: 'search', placeholder: 'Qidiring', 'aria-label': 'Suhbatlarni qidirish', oninput: e => ((soz = e.target.value.trim().toLowerCase()), chizR()) })), royxat]),
+      : [royxat]),
   );
 
   const xona = tanlangan != null ? R.find(x => x.room === tanlangan) || { room: tanlangan, title: 'Suhbat' } : null;

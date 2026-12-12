@@ -1,5 +1,6 @@
 // Duel — yangi dizaynda (11.12.2026, eski #/duel o'rniga). /duel — tanlov va tarix, /duel/:id — do'st bilan jonli duel.
 // Server o'zgarmaydi: m6.duel.rand (tasodifiy raqib → /mashq/duel), duel.new / duel.join / duel.state / duel.ans / duel.cancel / duel.mine.
+import { tangaBelgi } from '../ui/qobiq.js';
 import './imtihon.css';
 import { h, mount, sana, son } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
@@ -176,7 +177,7 @@ async function jonli(id) {
           'div.imt-ball__matn',
           h('h2.h2', durang ? 'Durang' : g ? 'G‘alaba!' : 'Bu safar raqib yutdi'),
           s.elo && h('p', 'Duel reytingingiz: ', h('strong', String(s.elo))),
-          s.stake ? h('p.imt-ball__mukofot', ikon('tanga', { o: 16 }), 'Garov: ' + son(s.stake) + ' coin') : null,
+          s.stake ? h('p.imt-ball__mukofot', tangaBelgi(16), 'Garov: ' + son(s.stake) + ' coin') : null,
           h('div.imt-ball__amal', tugma('Yangi duel', { href: '/duel', ikonka: 'odamlar' }), tugma('Tasodifiy raqib', { href: '/mashq/duel', tur: 'oq' })),
         ),
       ),

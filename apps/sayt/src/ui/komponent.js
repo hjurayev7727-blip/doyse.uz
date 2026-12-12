@@ -259,7 +259,9 @@ export function bolimBosh({ nom, izoh, rasm = '/rasm/kampus/bosh.webp', qidiruv 
     h(
       'div.bb__ust',
       h('div.bb__nom', h('h1', nom), izoh && h('p', izoh)),
-      qidiruv &&
+      // 12.12 (Sultan, Z11): qidiruv faqat tepadagi lupada — bo'lim boshida qidiruv maydoni yo'q
+      false &&
+        qidiruv &&
         h(
           'form.bb__qid',
           { role: 'search', action: '/qidiruv', onsubmit: e => (izla ? e.preventDefault() : e.target.q.value.trim() || e.preventDefault()) },

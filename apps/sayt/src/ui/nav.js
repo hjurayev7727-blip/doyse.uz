@@ -92,7 +92,7 @@ export const PANEL = [
     guruh: null,
     pastda: true,
     bandlar: [
-      { nom: 'Barcha xizmatlar', ikon: 'hammasi', url: '/hammasi' },
+      { nom: 'Hammasi', ikon: 'hammasi', url: '/qidiruv' },
       { nom: 'Ustoz kabineti', ikon: 'ustoz', url: '/ustoz', ruxsat: 'ustoz' },
     ],
   },

@@ -84,7 +84,7 @@ function konspekt(m, { nom = 'Konspekt' } = {}) {
 function darslik(sinf) {
   const d = DARSLIKLAR.find(x => x.sinf === sinf);
   if (!d) return import('./topilmadi.js').then(m => m.default());
-  const nom = d.sinf + '-sinf «Huquq» darsligi';
+  const nom = d.nom;
   return sahifa(
     nom,
     YOL,
@@ -98,7 +98,7 @@ function darslik(sinf) {
   );
 }
 
-function dars(m) {
+async function dars(m) {
   const d = DARSLIKLAR.find(x => x.darslar.some(y => y.m === m));
   if (!d) return import('./topilmadi.js').then(mm => mm.default());
   const i = d.darslar.findIndex(y => y.m === m);
@@ -114,10 +114,16 @@ function dars(m) {
     e.currentTarget.disabled = false;
     xabar.textContent = r?.reason === 'no_questions' ? 'Bu dars bo‘yicha savollar hali yo‘q.' : r?.reason === 'limit' ? 'Bugungi bepul urinish tugadi.' : xatoMatni(r?.err || r?.reason);
   };
+  // 12.12 15:08 (Sultan 2-band): darsni bosish = darhol test; oraliq sahifa faqat xato bo'lsa ko'rinadi
+  if (kirganmi()) {
+    const r = await api('web.aplus', { token: S.token, x: 'mashq.start', slug: x.s }).catch(() => null);
+    if (r?.ok && r.id) return bor('/dars/urinish/' + r.id, { almashtir: true });
+    xabar.textContent = r?.reason === 'no_questions' ? 'Bu dars bo‘yicha savollar hali yo‘q.' : r?.reason === 'limit' ? 'Bugungi bepul urinish tugadi.' : xatoMatni(r?.err || r?.reason);
+  }
   return sahifa(
     x.t,
-    [...YOL, { nom: d.sinf + '-sinf darsligi', url: '/sertifikat/darslik/' + d.sinf }],
-    h('p.kichik', d.sinf + '-sinf darsligi · 10 ta savol'),
+    [...YOL, { nom: d.nom, url: '/sertifikat/darslik/' + d.sinf }],
+    h('p.kichik', d.nom + ' · 10 ta savol'),
     h('div.qator-amal', tugma('Testni boshlash', { ikonka: 'strelka', onclick: mashq }), xabar),
     h(
       'div.qator-amal',

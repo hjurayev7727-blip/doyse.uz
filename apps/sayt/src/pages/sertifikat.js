@@ -35,11 +35,12 @@ const TABLAR = [
   { id: 'qonunlar', nom: 'Qonunlar' },
   { id: 'testlar', nom: 'Testlar' },
   { id: 'natija', nom: 'Natija' },
+  { id: 'kitoblar', nom: 'Kitoblar' },
 ];
 const TAB_ID = new Set(TABLAR.map(t => t.id).filter(Boolean));
 const HAFTA = ['Du', 'Se', 'Ch', 'Pa', 'Ju', 'Sh', 'Ya'];
 /** 4 darslik (eski mini app Notes katalogi: 8-sinf 19, 9-sinf 25, 10-sinf 26, 11-sinf 24 dars). */
-export const DARSLIKLAR = NOTES.slice(0, 4).map(g => ({ sinf: parseInt(g.t, 10), nom: g.t + ' «Huquq» darsligi', darslar: g.l }));
+export const DARSLIKLAR = NOTES.slice(0, 4).map(g => ({ sinf: parseInt(g.t, 10), nom: 'Davlat va huquq asoslari. ' + parseInt(g.t, 10) + '-sinf', darslar: g.l }));
 export const QONUN_NOTES = NOTES[4]?.l || [];
 export { GIPER };
 
@@ -70,15 +71,15 @@ export default async function sertifikat({ p }) {
   let ichi;
   if (tab === '') {
     // Darsliklar (12.12, Sultan: qora katta muqovalar emas — my.gov kabi ixcham ro'yxat) — 8–11-sinf, har darsda test
+    // Z9 (aralash): 4 darslik — oq plitkalar (telefonda 2×2; qora katta muqova emas, 12:38), GIPER — qator
     ichi = blok(
       'Maktab darsliklari',
       { id: 's-d' },
-      h(
-        'div.ruyxat',
-        ...DARSLIKLAR.map(d => qator({ url: '/sertifikat/darslik/' + d.sinf, nom: d.sinf + '-sinf «Huquq» darsligi', izoh: son(d.darslar.length) + ' ta dars', ikonka: 'fanlar', rang: '#C99400' })),
-        qator({ url: '/sertifikat/giper', nom: 'GIPER dasturi', izoh: GIPER.length + ' kun', ikonka: 'kalendar', rang: '#C99400' }),
-      ),
+      h('div.plitka-tor.sert-dt-tor', ...DARSLIKLAR.map(d => h('a.plitka.sert-dt', { href: '/sertifikat/darslik/' + d.sinf, style: '--r:#C99400' }, h('span.sert-dt__sinf', String(d.sinf), h('small', '-sinf')), h('span.plitka__nom', 'Davlat va huquq asoslari'), h('span.kichik', son(d.darslar.length) + ' ta dars · test')))),
+      h('div.ruyxat', qator({ url: '/sertifikat/giper', nom: 'GIPER dasturi', izoh: GIPER.length + ' kunlik tayyorlov', ikonka: 'kalendar', rang: '#C99400' })),
     );
+  } else if (tab === 'kitoblar') {
+    ichi = kitoblarBlok({ izoh: null });
   } else if (tab === 'qonunlar') {
     // 40 qonun — bitta ro'yxat, 1 dan 40 gacha, tepada qidiruv (12.12, Sultan)
     const ruyxat = h('div.ruyxat');
@@ -91,7 +92,6 @@ export default async function sertifikat({ p }) {
       ? blok(
           Q.length + ' ta qonun',
           { id: 's-q' },
-          h('label.sert-izla', ikon('qidiruv', { o: 20 }), h('input', { type: 'search', placeholder: 'Qonun nomini yozing', 'aria-label': 'Qonun qidirish', oninput: e => chiz(e.target.value.trim()) })),
           ruyxat,
         )
       : kirganmi()
@@ -115,13 +115,12 @@ export default async function sertifikat({ p }) {
       blok(
         'Darslik testlari',
         { id: 's-td' },
-        h('div.ruyxat', ...DARSLIKLAR.map(d => qator({ url: '/sertifikat/darslik/' + d.sinf, nom: d.sinf + '-sinf darsligi', izoh: son(d.darslar.length) + ' ta dars', ikonka: 'fanlar', rang: '#C99400' }))),
+        h('div.ruyxat', ...DARSLIKLAR.map(d => qator({ url: '/sertifikat/darslik/' + d.sinf, nom: d.nom, izoh: son(d.darslar.length) + ' ta dars', ikonka: 'fanlar', rang: '#C99400' }))),
       ),
       Q.length
         ? blok(
             'Qonunchilik testlari',
             { id: 's-tq' },
-            h('label.sert-izla', ikon('qidiruv', { o: 20 }), h('input', { type: 'search', placeholder: 'Qonun nomini yozing', 'aria-label': 'Qonun testini qidirish', oninput: e => qChiz(e.target.value.trim()) })),
             qRuyxat,
           )
         : blok('Qonunchilik testlari', { id: 's-tq' }, kirganmi() ? bosh({ ikonka: 'sertifikat', nom: 'Qonunlar yuklanmadi', matn: "Birozdan keyin qayta urinib ko'ring." }) : kirishKerak("Qonunlar bo'yicha testlar")),
@@ -150,7 +149,8 @@ export default async function sertifikat({ p }) {
       'div.sahifa',
       sarlavha({ nom: 'Sertifikat' }),
       !kirganmi() && kirishKerak('Natijalarni saqlash va testlarni ishlash'),
-      kitoblarBlok({ izoh: null }),
+      // Z17 (12.12): tepada imtihongacha kun + bugungi qadam + taxminiy natija; kitoblar — «Kitoblar» tabida
+      kunlikYol({ kun, oraliq, zaif }),
       tabNav,
       ichi,
     ),
@@ -190,6 +190,29 @@ function natijaBand(nom, qiymat, izoh) {
   return h('div.sert-natija__band', h('span.kichik', nom), h('strong.sert-natija__son', qiymat), h('span.kichik', izoh));
 }
 
+// 12.12 15:34 (Sultan, Z4): qonunni bosganda kichik oyna — Test, O'yin, Lex.uz (sahifaga o'tmasdan)
+function qonunVaraq(q, n) {
+  const id = encodeURIComponent(q.id);
+  const plitka = (href, ik, nom, izoh, rang, tashqi) =>
+    h('a.qv__plitka', { href, style: '--r:' + rang, ...(tashqi ? { target: '_blank', rel: 'noopener' } : {}), onclick: () => d.close() }, h('span.qv__ik', ikon(ik, { o: 26 })), h('strong', nom), h('span.kichik', izoh));
+  const d = h(
+    'dialog.qv',
+    { 'aria-label': q.nom },
+    h('div.qv__bosh', h('span.qonun__n', String(q.n)), h('strong.qv__nom', q.nom), h('button.imt-yop', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop', { o: 20 }))),
+    h('p.kichik', son(n) + ' ta savol' + (q.best != null ? ' · eng yaxshi natija ' + q.best + '%' : '')),
+    h(
+      'div.qv__plitkalar',
+      plitka('/imtihon/qonun?id=' + id, 'vazifa', 'Test', son(n) + ' savol', '#C99400'),
+      plitka('/sertifikat/oyin-tanla?id=' + id, 'oyinlar', "O'yin", '6 xil o‘yin', '#6A3FB5'),
+      q.lex && plitka(q.lex, 'oyna', 'Lex.uz', 'rasmiy matn', '#2B6CB0', true),
+    ),
+  );
+  d.addEventListener('close', () => d.remove());
+  d.addEventListener('click', e => e.target === d && d.close());
+  document.body.append(d);
+  d.showModal();
+}
+
 // 12.12 (Sultan): qator avval qonun sahifasiga (qisqa oyna: savollar soni, natija, Boshlash); savoli yo'q qonun — «Tez orada», bosilmaydi
 const savolSoni = q => (q.soni?.y1 || 0) + (q.soni?.y2 || 0) + (q.soni?.o || 0);
 function qonunQator(q) {
@@ -197,7 +220,7 @@ function qonunQator(q) {
     bor = n >= 5;
   return h(
     bor ? 'a.qator.qonun' : 'div.qator.qonun.qonun--yoq',
-    bor ? { href: '/sertifikat/qonun?id=' + encodeURIComponent(q.id) } : { 'aria-disabled': 'true' },
+    bor ? { href: '/sertifikat/qonun?id=' + encodeURIComponent(q.id), onclick: e => (e.preventDefault(), qonunVaraq(q, n)) } : { 'aria-disabled': 'true' },
     h('span.qonun__n', String(q.n)),
     h(
       'span.qator__matn',
@@ -213,7 +236,7 @@ function darslikMuqova(d) {
   return h(
     'a.sert-muqova',
     { href: '/sertifikat/darslik/' + d.sinf, 'aria-label': d.nom },
-    h('span.sert-muqova__kitob', h('span.sert-muqova__sinf', String(d.sinf)), h('span.sert-muqova__yozuv', '-sinf'), h('span.sert-muqova__fan', 'Huquq')),
-    h('span.sert-muqova__matn', h('strong', d.sinf + '-sinf darsligi'), h('span.kichik', son(d.darslar.length) + ' ta dars')),
+    h('span.sert-muqova__kitob', h('span.sert-muqova__sinf', String(d.sinf)), h('span.sert-muqova__yozuv', '-sinf'), h('span.sert-muqova__fan', 'DHA')),
+    h('span.sert-muqova__matn', h('strong', d.sinf + '-sinf'), h('span.kichik', 'Davlat va huquq asoslari'), h('span.kichik', son(d.darslar.length) + ' ta dars')),
   );
 }
