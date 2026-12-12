@@ -1,6 +1,7 @@
 // Guruh a'zosi ko'rinishi (L4, L8–L10, L15–L17).
 // Manba: A+ ko'prigi web.aplus (x: dars.home / dars.extra) va Doyse sinflari (web.cls.view).
 import { vazifaUrl } from './dosye.js';
+import { vazifaKarta } from './dars.js';
 import { sana, h } from '../core/dom.js';
 import { api } from '../core/api.js';
 import { S } from '../core/sessiya.js';
@@ -8,7 +9,7 @@ import { blok, qator, bosh, progress, tugma, xato } from '../ui/komponent.js';
 
 const qolgan = v => Math.ceil((new Date(v) - Date.now()) / 864e5);
 
-export default async function darsAzo({ bolim, aplus, sinflar }) {
+export default async function darsAzo({ bolim, aplus, sinflar, vazifalar }) {
   const st = aplus?.student;
   if (bolim === 'notes') {
     const L = (st?.past || []).filter(d => d.material_id || (d.files || []).length);
@@ -58,9 +59,9 @@ export default async function darsAzo({ bolim, aplus, sinflar }) {
     if (st.debts?.length) qism.push(blok(`Qarzlar (${st.debts.length})`, { id: 'dq' }, h('div.ruyxat', ...st.debts.map(d => qator({ url: d.id ? '/dars/topshiriq/' + d.id : '/dars', nom: d.title, izoh: d.sub, ikonka: 'vazifa', belgi: 'Qarz' })))));
     if (!st.is_today && st.next_label && !yoq) qism.push(h('p.kichik', 'Keyingi dars: ' + st.next_label));
   }
-  const gt = await api('web.gt.my', { token: S.token });
-  const L = (gt.list || []).filter(t => t.open !== 0).sort((a, b) => (a.until || 9e15) - (b.until || 9e15));
-  if (L.length) qism.push(blok('Ustoz topshiriqlari', { id: 'dt', barchasi: '/kabinet/vazifalar' }, h('div.ruyxat', ...L.slice(0, 6).map(t => qator({ url: vazifaUrl(t.gid), nom: t.title, izoh: [t.n && t.n + ' savol', t.until && 'muddat: ' + sana(t.until)].filter(Boolean).join(' · '), ikonka: 'vazifa', belgi: t.best != null ? t.best + '%' : null })))));
+  // S42/S52 (12.12): o'quvchi vazifalari Dars'da — karta: ustoz, savollar soni, muddat
+  const L = [...(vazifalar || [])].sort((a, b) => (a.until || 9e15) - (b.until || 9e15));
+  if (L.length) qism.push(blok('Vazifalarim', { id: 'dt', izoh: L.length + ' ta ochiq' }, h('div.vz-tor', ...L.map(t => vazifaKarta(t, vazifaUrl(t.gid))))));
   return qism.length ? qism : bosh({ ikonka: 'dars', nom: 'Bugun dars yo‘q', matn: "Ustoz topshiriq bersa, shu yerda ko'rinadi.", amal: tugma('Mashq qilish', { href: '/sertifikat/kunlik' }) });
 }
 

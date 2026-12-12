@@ -12,6 +12,7 @@ import type { ManualPaymentSettings } from "@/lib/payments";
 import { paymeActive } from "@/lib/payme";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { loadTeacherPanel } from "@/lib/ustoz-panel";
+import { notifyUser } from "@/lib/bot/server";
 import { darsExtra } from "./dars-azo";
 
 /**
@@ -150,6 +151,26 @@ export async function darsAction(a: AplusAction, b: Body, me: Me, tg: number) {
       await markCheckout(uid, "dars", `${group}:${option}`, "payme");
       const { env } = await import("@/lib/env");
       return { url: paymeCheckoutUrl(cfg, { code: r.code, amountUzs: r.amount_uzs }, `${env().NEXT_PUBLIC_SITE_URL}/app/dars?payme=${r.code}`) };
+    }
+    case "dars.remind": {
+      // S46/S47 (12.12): ustoz qarzdorga (full_name) yoki barcha qarzdorlarga bot orqali eslatma; har o'quvchiga kuniga bir marta
+      const taught = await teacherGroups(uid);
+      const g = taught.find((x) => x.id === int(b.group));
+      if (!g) return { err: "not_teacher" };
+      const { data } = await admin.rpc("group_debts", { p_group: g.id });
+      const rows = ((data ?? []) as { user_id: string; full_name: string; title: string }[]).filter((r) => !b.full_name || r.full_name === String(b.full_name));
+      const by = new Map<string, string[]>();
+      for (const r of rows) by.set(r.user_id, [...(by.get(r.user_id) ?? []), r.title]);
+      const day = uzDate();
+      let sent = 0;
+      for (const [u, titles] of by) {
+        const { error } = await admin.from("bot_notices").insert({ key: `remind:${day}:${g.id}:${u}` });
+        if (error) continue;
+        const esc = (x: string) => x.replace(/[<>&]/g, (c) => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;" })[c] as string);
+        await notifyUser(u, [`🔔 <b>Ustoz eslatmasi · ${esc(g.name)}</b>`, "", `Bajarilmagan topshiriqlar: ${titles.length} ta`, ...titles.slice(0, 5).map((t) => "• " + esc(t))].join("\n"), { text: "📚 Vazifani bajarish", path: "/app/dars" }, [], "group").catch(() => {});
+        sent++;
+      }
+      return { ok: 1, sent, skipped: by.size - sent };
     }
     case "dars.teacher": {
       // Ustoz rejimi (/ustoz, /ustoz/guruh, /ustoz/natija, /ustoz/vazifa) — faqat o'qish; faqat o'z guruhlari

@@ -626,6 +626,18 @@ export const PUBLIC_HUB = {
         .first();
       out.my = r ? { score: r.score, ms: r.ms, done: r.done, t0: r.ts, ex: cAns(r.ans).n } : null;
     }
+    // S40 (12.12): O'yinlar > Musobaqa kartasi uchun — qatnashishni boshlamasdan holat, ishtirokchilar soni, o'tgan hafta g'oliblari
+    if (b.peek) {
+      const c = await S.db.prepare('SELECT COUNT(*) AS n FROM cres WHERE cid = ?').bind(cid).first();
+      out.cnt = c?.n || 0;
+      const oc = contestId(t - 7 * DAY) + (cid.match(/_[a-z]+$/)?.[0] || '');
+      const { results } = await S.db
+        .prepare('SELECT name, score FROM cres WHERE cid = ? AND done = 1 ORDER BY score DESC, ms ASC LIMIT 3')
+        .bind(oc)
+        .all();
+      out.oldin = results || [];
+      return out;
+    }
     if (st === 'open' && w && !out.my?.done) {
       const r = rng(cid + w.pk);
       const v = contestItems(cid, r, fmt);

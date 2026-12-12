@@ -1431,3 +1431,63 @@ i.imt-n {
   box-shadow: none;
   cursor: not-allowed;
 }
+
+/* Q12 (12.12): Duel sahifasi — faqat 2 ta katta tugma */
+.duel-ikki {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s3);
+  margin-bottom: var(--s5, 24px);
+}
+.duel-katta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 20px;
+  min-height: 140px;
+  border: 1px solid var(--chiziq);
+  border-radius: var(--r);
+  background: var(--yuza);
+  box-shadow: var(--soya);
+  color: var(--matn);
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+.duel-katta:first-child {
+  background: var(--sariq);
+  border-color: var(--sariq);
+  color: var(--ustida-sariq);
+}
+.duel-katta strong {
+  font-family: var(--f-sarlavha);
+  font-size: 18px;
+}
+.duel-katta small {
+  opacity: 0.75;
+}
+.duel-katta__ik {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.6);
+  margin-bottom: auto;
+}
+
+/* Q29 (12.12): bayram ekrani + keyingi qadam */
+.imt-bayram { display: grid; gap: 14px; justify-items: center; text-align: center; padding: 20px; animation: imt-kir .4s ease-out; }
+.imt-bayram__yulduz { font-size: 44px; display: flex; gap: 6px; color: var(--chiziq, #e5e5e5); }
+.imt-bayram__yulduz .bor { color: #f5b301; animation: imt-yulduz .5s ease-out both; }
+.imt-bayram__yulduz .bor:nth-child(2) { animation-delay: .15s; }
+.imt-bayram__yulduz .bor:nth-child(3) { animation-delay: .3s; }
+.imt-bayram__keyingi { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: center; text-align: left; width: min(100%, 420px); padding: 14px 16px; border-radius: 14px; background: var(--sariq, #ffd60a); color: #1a1a1a; text-decoration: none; }
+.imt-bayram__keyingi .kichik { grid-column: 1; color: #3a3a3a; }
+.imt-bayram__keyingi strong { grid-column: 1; font-size: 17px; }
+.imt-bayram__keyingi svg { grid-column: 2; grid-row: 1 / span 3; }
+@keyframes imt-yulduz { from { transform: scale(0) rotate(-30deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes imt-kir { from { transform: translateY(10px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .imt-bayram, .imt-bayram__yulduz .bor { animation: none; } }

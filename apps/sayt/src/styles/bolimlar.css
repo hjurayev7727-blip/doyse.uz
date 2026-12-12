@@ -450,3 +450,12 @@
   margin-top: 12px;
   opacity: 0.8;
 }
+
+/* S46–S50 (12.12): ustoz guruh sahifasi */
+.ug-amal { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 4px; }
+.ug-qarz { display: flex; gap: 10px; align-items: center; }
+.ug-qarz .qator__matn { flex: 1; min-width: 0; }
+.ug-kalendar { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; }
+.ug-kun { display: grid; gap: 6px; padding: 12px; }
+.ug-kun.bugun { outline: 2px solid var(--sariq, #ffd60a); grid-column: 1 / -1; }
+.ug-qarz .oy-xato__bor { flex: none; border: 1px solid var(--chiziq, #ddd); background: none; border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 13px; cursor: pointer; }

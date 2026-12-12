@@ -27,6 +27,7 @@ const MAXSUS = [
   [/^\/studiya\//, () => '/studiya'],
   [/^\/(oyin|duel|musobaqa|kartochka|kazus|u)(\/|$)/, () => '/oyinlar'],
   [/^\/(notes|dosye)(\/|$)/, () => '/fanlar'],
+  [/^\/ustoz\/aplus\//, () => '/dars'], // S45 (12.12): guruh sahifasi Dars ichida
   [/^\/(ustoz\/|sinf\/)/, () => '/ustoz'],
   [/^\/chat\/.+/, () => '/chat'],
   [/^\/(kabinet|coin)\/.+/, m => '/' + m[1]],
@@ -47,7 +48,7 @@ export function ota(path, q = new URLSearchParams(location.search)) {
   return '/';
 }
 
-const NOM = { '/sertifikat/darslik/8': '8-sinf darsligi', '/sertifikat/darslik/9': '9-sinf darsligi', '/sertifikat/darslik/10': '10-sinf darsligi', '/sertifikat/darslik/11': '11-sinf darsligi', '/sertifikat/qonun': 'Qonun', '/sertifikat/oyin-tanla': "O'yin tanlash", '/': 'Bosh sahifa', '/sertifikat': 'Sertifikat', '/sertifikat/qonunlar': 'Qonunlar', '/fanlar': 'Fanlar', '/dars': 'Dars', '/chat': 'Chat', '/oyinlar': "O'yinlar", '/kurslar': 'Kurslar', '/studiya': 'Studiya', '/studiya/darslar': 'Darslarim', '/kabinet': 'Kabinet', '/coin': 'Doyse coin', '/ustoz': 'Ustoz kabineti' };
+const NOM = { '/sertifikat/darslik/8': '8-sinf darsligi', '/sertifikat/darslik/9': '9-sinf darsligi', '/sertifikat/darslik/10': '10-sinf darsligi', '/sertifikat/darslik/11': '11-sinf darsligi', '/sertifikat/qonun': 'Qonun', '/sertifikat/oyin-tanla': "O'yin tanlash", '/': 'Bosh sahifa', '/sertifikat': 'Sertifikat', '/sertifikat/qonunlar': 'Qonunlar', '/fanlar': 'Fanlar', '/dars': 'Dars', '/chat': 'Chat', '/oyinlar': "O'yinlar", '/kurslar': 'Kurslar', '/studiya': 'Studiya', '/studiya/darslar': 'Darslarim', '/kabinet': 'Kabinet', '/coin': 'Doyse coin', '/ustoz': 'Ustoz kabineti', '/duel': 'Duel', '/kod': 'Kod', '/qidiruv': 'Qidiruv', '/yordam': 'Yordam', '/tariflar': 'Tariflar', '/notes': 'Konspektlar', '/dosye': 'Dosye', '/kazus': 'Kazuslar', '/musobaqa': 'Musobaqa', '/kartochka': 'Kartochkalar', '/studiya/yarat': 'Yaratish', '/studiya/natija': 'Natijalar', '/kabinet/natijalar': 'Natijalar', '/kabinet/vazifalar': 'Vazifalar', '/sertifikat/giper': 'GIPER', '/coin/yuborish': 'Yuborish' };
 /** Ko'rilgan sahifalar nomi (non yo'li va strelka yozuvi uchun): manzil → sarlavha. */
 const NOMLAR = {};
 export const nomEsla = (url, nom) => nom && (NOMLAR[url] = nom);
@@ -66,7 +67,11 @@ export function zanjir(path) {
 }
 
 /** Strelka yonidagi yozuv: ota bo'lim nomi (fan sahifasi uchun — ochiq sahifa sarlavhasidan olinadi). */
-export const otaNomi = p => NOM[p.split('?')[0]] || NOMLAR[p] || 'Orqaga';
+// Q24 (12.12): yozuv hech qachon umumiy «Orqaga» emas — qaytiladigan sahifa nomi (topilmasa — bo'limi nomi)
+export const otaNomi = p => {
+  const y = p.split('?')[0];
+  return NOM[y] || NOMLAR[p] || NOMLAR[y] || NOM['/' + (y.split('/')[1] || '')] || 'Bosh sahifa';
+};
 
 /** Ilova ichida nechta qadam yurilgan (history.state.dy) — 0 bo'lsa tashqi havoladan kirilgan. */
 export const ichkiQadam = () => history.state?.dy || 0;

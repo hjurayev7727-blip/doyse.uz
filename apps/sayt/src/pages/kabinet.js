@@ -106,7 +106,7 @@ const QISM = {
               },
             }),
       ),
-      blok('Yaqin vazifalar', { id: 'k-vaz', barchasi: '/kabinet/vazifalar' }, vaz || bosh({ ikonka: 'vazifa', nom: "Vazifa yo'q" })),
+      blok('Yaqin vazifalar', { id: 'k-vaz', barchasi: '/dars' }, vaz || bosh({ ikonka: 'vazifa', nom: "Vazifa yo'q" })),
       blok(
         'Mening',
         { id: 'k-men' },
@@ -165,7 +165,8 @@ const QISM = {
     }
     return h('div', tablar, ichi);
   },
-  vazifalar: () => QURUVCHI.vazifalar(),
+  // S42 (12.12): o'quvchi vazifalari Dars bo'limida yashaydi — Kabinetda faqat havola
+  vazifalar: () => bosh({ ikonka: 'vazifa', nom: 'Vazifalar Dars bo‘limida', matn: 'Ustoz topshiriqlari, muddatlar va hafta tasmasi — bir joyda.', amal: tugma('Darsga o‘tish', { href: '/dars' }) }),
   tolovlar: () => QURUVCHI.tolovlar(),
   bildirishnomalar: () => QURUVCHI.bildirishnomalar(),
   // Sozlamalar (G14, J5, G13): bitta sahifa

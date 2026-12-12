@@ -891,3 +891,11 @@
 .coin[hidden] {
   display: none !important;
 }
+
+/* Q28 (12.12): telefonda header — logo + coin + avatar; lupa va qo'ng'iroq chiqdi (qidiruv Bosh sahifada va /qidiruv, bildirishnomalar Chatda) */
+@media (max-width: 1023px) {
+  .yuqori__menyu,
+  .yuqori__qong {
+    display: none !important;
+  }
+}

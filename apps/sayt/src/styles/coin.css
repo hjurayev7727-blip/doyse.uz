@@ -502,3 +502,28 @@
     border-radius: 20px;
   }
 }
+
+/* Q1–Q3 (12.12): coin yuborish — odam tanlash + son */
+.coin-yubor {
+  display: grid;
+  gap: var(--s3);
+  margin-bottom: var(--s4, 16px);
+}
+.qator--tanl {
+  outline: 2px solid var(--sariq);
+  outline-offset: -2px;
+}
+button.qator {
+  width: 100%;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.odam-varaq .ruyxat {
+  max-height: 50vh;
+  overflow: auto;
+  margin-top: var(--s3);
+}

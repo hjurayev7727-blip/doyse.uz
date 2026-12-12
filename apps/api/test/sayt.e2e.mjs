@@ -155,6 +155,11 @@ ok((await A({ a: 'web.me', token: S1 })).ok, 'web.me');
 ok((await A({ a: 'web.me', token: 'x'.repeat(32) })).err === 'auth', 'soxta sessiya rad');
 const fans = await A({ a: 'web.fans', token: S1 });
 ok(fans.ok && fans.my?.some(m => m.fan === 'jh'), 'web.fans', fans);
+// Q7 (12.12): bitta so'zli ism — bir marta so'raladi; noto'g'ri ism rad, ikkinchi marta 'once'
+{
+  ok(['name', 'once'].includes((await A({ a: 'web.fio', token: S1, name: 'Ali' })).err), 'web.fio bitta so‘z rad');
+  ok((await A({ a: 'web.fio', token: 'x'.repeat(32), name: 'Ali Valiyev' })).err === 'auth', 'web.fio sessiyasiz rad');
+}
 // 14.11 (8-poll): katalog — malaka talabi fanlari saytda (kurs bilan, bankisizlari «Tez kunda»); Mini App reestri o'zgarmaydi; «ochilganda xabar ber» sayt sessiyasi bilan
 {
   const st = await G('action=stats'),
@@ -670,6 +675,63 @@ const s1 = await A({ a: 'live.state', code: lv.code, pid: p1.pid });
 ok(s1.ph === 'rev' && s1.q.c === 1 && s1.me.s > 0 && s1.board[0].n === 'Ali Valiyev', 'ochish + reyting', s1);
 for (let i = 0; i < 6; i++) await A({ a: 'web.live.next', token: ST, code: lv.code });
 ok((await A({ a: 'live.state', code: lv.code })).ph === 'end', 'yakun');
+// S1/S3/S4 (12.12): bitta dars — bitta PIN (kod qayta ishlatiladi, o'yinchi qoladi); avto rejim; javobdan keyin to'g'ri/xato darhol
+{
+  const r = await A({ a: 'web.live.new', token: ST, gid: 'u-' + ids.quiz }),
+    a = await A({ a: 'live.join', code: r.code, name: 'Bir Pin' });
+  const r2 = await A({ a: 'web.live.new', token: ST, gid: 'u-' + ids.quiz, code: r.code });
+  ok(r2.ok && r2.code === r.code && r2.qayta === 1, 'S1: kod qayta ishlatildi', r2);
+  const s = await A({ a: 'live.state', code: r.code, pid: a.pid });
+  ok(s.ph === 'q' && s.auto === 1 && s.me, 'S1: o‘yinchi xonada qoldi, birinchi savol darhol', s);
+  const j = await A({ a: 'live.ans', code: r.code, pid: a.pid, j: 1 });
+  ok(j.ok && j.right === 1 && j.s > 0, 'S4: to‘g‘ri javob darhol', j);
+  const h = await A({ a: 'live.state', code: r.code, host: 1, token: ST });
+  ok(h.ph === 'rev' && h.revEnds > 0, 'S3: hamma javob berdi — avtomatik ochildi', h.ph);
+  ok(
+    (await A({ a: 'web.live.new', token: S1, gid: 'u-' + ids.quiz, code: r.code })).code !== r.code,
+    'S1: begona ustoz kodni ololmaydi',
+  );
+}
+// S59 (12.12): robot ustoz + 3 soxta talaba butun darsni o'ynaydi (har relizda): 2 qadam, bitta PIN, ballar yig'iladi
+{
+  const r = await A({ a: 'web.live.new', token: ST, gid: 'u-' + ids.quiz });
+  const T = [];
+  for (const n of ['Robot Bir', 'Robot Ikki', 'Robot Uch']) T.push(await A({ a: 'live.join', code: r.code, name: n }));
+  ok(
+    T.every(x => x.pid),
+    'S59: 3 talaba qo‘shildi',
+    T,
+  );
+  const oyna = async () => {
+    for (let i = 0; i < 40; i++) {
+      const h = await A({ a: 'live.state', code: r.code, host: 1, token: ST });
+      if (h.ph === 'end') return h;
+      if (h.ph === 'lobby' || h.ph === 'rev') {
+        await A({ a: 'web.live.next', token: ST, code: r.code });
+        continue;
+      }
+      // har talaba javob beradi: birinchisi doim to'g'ri (1), qolganlari 0/2
+      for (const [k, t] of T.entries()) await A({ a: 'live.ans', code: r.code, pid: t.pid, j: k === 0 ? 1 : k + 1 });
+      const h2 = await A({ a: 'live.state', code: r.code, host: 1, token: ST });
+      if (h2.ph === 'q') await A({ a: 'web.live.next', token: ST, code: r.code });
+    }
+    return A({ a: 'live.state', code: r.code, host: 1, token: ST });
+  };
+  const e1 = await oyna();
+  ok(e1.ph === 'end' && (e1.board || []).length === 3, 'S59: 1-qadam oxirigacha o‘ynaldi', {
+    ph: e1.ph,
+    n: e1.board?.length,
+  });
+  const r2 = await A({ a: 'web.live.new', token: ST, gid: 'u-' + ids.quiz, code: r.code });
+  ok(r2.code === r.code && r2.qayta === 1, 'S59: 2-qadam o‘sha PIN bilan', r2);
+  const e2 = await oyna();
+  const b0 = (e2.board || []).find(x => /Bir/.test(x.n || x.name || ''));
+  ok(
+    e2.ph === 'end' && (e2.board || []).length === 3 && (b0?.s ?? b0?.pts ?? b0?.ok ?? 0) > 0,
+    'S59: 2-qadam ham tugadi, 3 talaba joyida, ball bor',
+    e2.board,
+  );
+}
 // 13.11 4-poll: kuchaytirgich, aniqlik, ilovadan chiqish, yakuniy hisobot
 {
   const r = await A({ a: 'web.live.new', token: ST, gid: 'u-' + ids.quiz }),
@@ -994,7 +1056,8 @@ ok(
 {
   const dec = u => {
     try {
-      return atob(String(u).split('/').pop());
+      // base64 ichida «/» bo'lishi mumkin — domendan keyingi hammasi olinadi (ilgari tasodifan yiqilardi)
+      return atob(String(u).replace(/^https?:\/\/[^/]+\//, ''));
     } catch {
       return '';
     }

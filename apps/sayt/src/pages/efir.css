@@ -378,3 +378,14 @@
     display: none;
   }
 }
+
+.ef-jamoa {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+.ef-jamoa .kiritma {
+  height: 36px;
+  width: auto;
+}

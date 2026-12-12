@@ -100,7 +100,7 @@ export default async function mashq({ p, query }) {
           ikonka: bajarilgan ? 'tasdiq' : 'vazifa',
           nom: bajarilgan ? 'Barakalla!' : r.err === 'limit' ? 'Bugungi limit tugadi' : 'Boshlab bo‘lmadi',
           matn,
-          amal: h('div.imt-ball__amal', r.err === 'limit' && tugma('Premium olish', { href: '/tariflar' }), tugma('Orqaga', { tur: 'oq', href: yol[0].url })),
+          amal: h('div.imt-ball__amal', r.err === 'limit' && tugma('Premium olish', { href: '/tariflar' }), tugma(yol[0].nom, { tur: 'oq', href: yol[0].url })),
         }),
       ),
     };
@@ -314,11 +314,30 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
 export { manbaAjrat };
 const xabarnomaYoz = m => xabarnoma(m, 'xato');
 
+/** Q29 (12.12): natija — bayram ekrani (yulduzlar) va bitta «Keyingi qadam». */
+function bayram(foiz, rejim) {
+  const yulduz = foiz >= 90 ? 3 : foiz >= 70 ? 2 : foiz >= 40 ? 1 : 0;
+  const kq =
+    foiz < 50
+      ? { nom: 'Xatolar ustida ishlash', izoh: 'Xato qilgan savollarni qayta ishlang', url: '/sertifikat/aqlli' }
+      : rejim === 'bugun'
+        ? { nom: 'Darslik darsi', izoh: 'Bugungi yo‘lning keyingi bekati', url: '/sertifikat/darsliklar' }
+        : foiz >= 80
+          ? { nom: 'Sinov imtihoni', izoh: 'Tayyorligingizni to‘liq variantda tekshiring', url: '/sertifikat/sinov' }
+          : { nom: 'Kunlik test', izoh: 'Har kuni 10 savol — seriyani uzmang', url: '/sertifikat/kunlik' };
+  return h(
+    'section.karta.imt-bayram',
+    h('div.imt-bayram__yulduz', { 'aria-label': yulduz + ' ta yulduz' }, [0, 1, 2].map(i => h('span', { class: i < yulduz ? 'bor' : '' }, '★'))),
+    h('a.imt-bayram__keyingi', { href: kq.url }, h('span.kichik', 'Keyingi qadam'), h('strong', kq.nom), h('span.kichik', kq.izoh), ikon('ong', { o: 18 })),
+  );
+}
+
 function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl }) {
   const foiz = n ? Math.round((ok / n) * 100) : 0;
   return h(
     'div.sahifa.imt-natija',
     sarlavha({ yol, nom: 'Natija: ' + nom }),
+    bayram(foiz, rejim),
     h(
       'section.karta.imt-ball',
       h('div.imt-ball__halqa', { style: { '--f': foiz } }, h('strong', foiz + '%'), h('span', ok + ' / ' + n)),
@@ -336,7 +355,7 @@ function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl }) {
           rejim !== 'bugun' && tugma(rejim === 'mavzu' ? 'Keyingi raund' : 'Yana mashq', { onclick: () => bor(location.pathname + location.search, { qayta: true }), ikonka: 'strelka' }),
           rejim !== 'xatolar' && tugma('Xato kitobi', { href: '/mashq/xatolar', tur: 'oq' }),
           n > 0 && S.stok && tugma('Chatga yuborish', { tur: 'oq', ikonka: 'chat', onclick: () => import('./chat.js').then(m => m.yuborishOyna({ k: 'res', t: String(nom).slice(0, 60), ok, n })) }),
-          tugma('Orqaga', { href: rejim === 'duel' ? '/duel' : yol[0].url, tur: 'oq' }),
+          tugma(rejim === 'duel' ? 'Duel' : yol[0].nom, { href: rejim === 'duel' ? '/duel' : yol[0].url, tur: 'oq' }),
         ),
       ),
     ),

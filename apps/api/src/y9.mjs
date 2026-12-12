@@ -234,19 +234,21 @@ export const cardOf = c => {
 };
 const cardText = c => (c ? [c.t, ...(c.o || [])].join(' ') : '');
 const brief = m =>
-  m.card
-    ? m.card.k === 'res'
-      ? '🏆 Natija'
-      : '❓ Savol'
-    : m.img
-      ? '📷 Rasm'
-      : m.aud
-        ? '🎤 Ovozli xabar'
-        : m.duel
-          ? '⚔️ Duel chaqiruvi'
-          : m.stk
-            ? 'Stiker'
-            : m.t;
+  m.coin
+    ? '🪙 ' + m.coin + ' coin sovg‘a'
+    : m.card
+      ? m.card.k === 'res'
+        ? '🏆 Natija'
+        : '❓ Savol'
+      : m.img
+        ? '📷 Rasm'
+        : m.aud
+          ? '🎤 Ovozli xabar'
+          : m.duel
+            ? '⚔️ Duel chaqiruvi'
+            : m.stk
+              ? 'Stiker'
+              : m.t;
 const visible = L => L.filter(m => m.r.length < CHAT_HIDE);
 // signal xonasi nomi: kalitning o'zi (DM da pk lar bor) tashqariga chiqmaydi
 export const chatTicket = async key => (await sha('chws|' + key)).slice(0, 24);
@@ -306,6 +308,7 @@ async function chatView(S, w, key = 'y9chat') {
           ? { t: 'Fayl muddati tugagan (30 kun)' }
           : { ...(m.img ? { img: m.img } : {}), ...(m.aud ? { aud: m.aud } : {}) }),
         ...(m.duel ? { duel: m.duel } : {}),
+        ...(m.coin ? { coin: m.coin } : {}),
         ...(m.card ? { card: m.card } : {}),
         ...(m.sys ? { sys: 1 } : {}),
         ...(m.adm || isAdminTg(S, m.u) ? { adm: 1 } : {}),
@@ -603,7 +606,9 @@ export const PUBLIC_Y9 = {
     // 12.12 (Sultan, J9): do'stlar ro'yxatidan yoki shaxsiy chatdan — do'st id (m6.fr / xona f:<id>) bo'yicha ham
     let to = /^[a-f0-9]{20}$/.test(code) ? await S.get('y8ps_' + code) : null;
     if (!to && b.fid) {
-      const fpk = await friendPk(S, w, String(b.fid).replace(/^f:/, '').slice(0, 10));
+      // Q1 (12.12): chatdagi har qanday odamga (do'st bo'lmasa ham) — shaxsiy chat id si bo'yicha
+      const fid = String(b.fid).replace(/^f:/, '').slice(0, 10);
+      const fpk = (await friendPk(S, w, fid)) || (await dmPk(S, w, fid));
       const r = fpk ? await S.db.prepare('SELECT pk, name FROM mem WHERE pk = ?').bind(fpk).first() : null;
       if (r) to = { pk: r.pk, name: r.name };
     }
@@ -634,6 +639,19 @@ export const PUBLIC_Y9 = {
       return fail('coins');
     }
     await giveCoins(S, to.pk, net, 'Do‘stdan sovg‘a');
+    // Q38 (12.12): sovg'a shaxsiy chatda karta bo'lib ko'rinadi va oluvchiga bot xabari boradi
+    try {
+      const key = 'y9dm_' + [String(w.pk), String(to.pk)].sort().join('_');
+      const yozuvchi = shortName(await haqiqiyIsm(S, w.tg, w.name)).name;
+      await kvUpdate(S, key, [], L =>
+        [...L, { id: rnd(8), u: w.uid, n: yozuvchi, t: '', coin: net, ts: now(), r: [] }].slice(-100),
+      );
+      await poke(S, key);
+      await dmContact(S, String(w.pk), String(to.pk));
+      await notify(S, w, await tgOf(S, String(to.pk)), key, brief({ coin: net }));
+    } catch (e) {
+      console.error('gift card', e?.message || e);
+    }
     return { ok: 1, sent: net, coin: sp.coin, to: shortName(to.name).name };
   },
 

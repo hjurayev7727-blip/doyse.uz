@@ -295,3 +295,45 @@
 .dm-mavzu { display: grid; gap: 6px; margin-top: 10px; padding: 12px; border-radius: 14px; background: #fff7d6; }
 .dm-mavzu__q { display: grid; grid-template-columns: 1fr 1.4fr; gap: 8px; }
 @media (max-width: 599px) { .dm-mavzu__q { grid-template-columns: 1fr; } }
+
+/* S17 (12.12): AI qadamlari */
+.dm-qadamlar {
+  list-style: none;
+  padding: 0;
+  margin: 16px auto 0;
+  display: grid;
+  gap: 10px;
+  text-align: left;
+  max-width: 320px;
+}
+.dm-qadamlar li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--matn-3);
+}
+.dm-qadamlar__b {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid var(--chiziq);
+  flex: none;
+}
+.dm-qadamlar .faol {
+  color: var(--matn);
+  font-weight: 600;
+}
+.dm-qadamlar .faol .dm-qadamlar__b {
+  border-color: var(--sariq);
+  border-top-color: transparent;
+  animation: dm-ayl 0.8s linear infinite;
+}
+.dm-qadamlar .tayyor .dm-qadamlar__b {
+  background: var(--ok);
+  border-color: var(--ok);
+}
+@keyframes dm-ayl {
+  to {
+    transform: rotate(360deg);
+  }
+}

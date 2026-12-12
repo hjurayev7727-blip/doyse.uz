@@ -71,7 +71,7 @@ export default async function fanSahifa({ p }) {
   let ichi;
   if (bolim === '') {
     // M10: yo'l va ro'yxat ko'rinishi (tanlov eslab qolinadi)
-    let kor = localStorage.getItem('dy_mavzu_kor') === 'yol' ? 'yol' : 'royxat';
+    let kor = localStorage.getItem('dy_mavzu_kor2') === 'royxat' ? 'royxat' : 'yol'; // Q30 (12.12): yo'l xaritasi — asosiy ko'rinish
     const joy = h('div');
     const chiz = () => {
       if (!mavzular.length)
@@ -79,11 +79,11 @@ export default async function fanSahifa({ p }) {
       mount(joy, kor === 'yol' ? yolKor(f, mavzular) : royxatKor(f, mavzular));
     };
     const almash = chiplar(
-      [{ id: 'royxat', nom: "Ro'yxat" }, { id: 'yol', nom: "O'quv yo'li" }],
+      [{ id: 'yol', nom: "O'quv yo'li" }, { id: 'royxat', nom: "Ro'yxat" }],
       kor,
       v => {
         kor = v;
-        localStorage.setItem('dy_mavzu_kor', v);
+        localStorage.setItem('dy_mavzu_kor2', v);
         chiz();
       },
       { nom: "Ko'rinish" },
@@ -119,12 +119,15 @@ const mOch = (f, m) => e => {
 
 /** P69: mavzu ostida savollar soni va natijam (o'zlashtirilgan %); bosilganda o'yin tanlash oynasi (P70). */
 function royxatKor(f, mavzular) {
+  // Q31 (12.12): faqat keyingi (birinchi o'zlashtirilmagan) mavzuda tugma; qolganlarida butun karta bosiladi
+  const keyingi = mavzular.findIndex(m => !(ozlashFoiz(f.id + '-' + m.t, m.savol) >= 80));
   return h(
     'ol.mavzular',
     ...mavzular.map((m, i) => {
       const foiz = ozlashFoiz(f.id + '-' + m.t, m.savol);
       return h(
         'li.mavzu',
+        { class: i === keyingi ? 'mavzu--keyingi' : 'mavzu--bosiladi', onclick: i === keyingi ? null : e => !e.target.closest('a') && mOch(f, m)(e) },
         h('span.mavzu__raqam', { class: foiz >= 80 ? 'mavzu__raqam--tayyor' : '' }, foiz >= 80 ? ikon('tasdiq', { o: 16 }) : String(i + 1)),
         h(
           'div.mavzu__matn',
@@ -132,7 +135,7 @@ function royxatKor(f, mavzular) {
           h('span.kichik', [m.savol ? m.savol + ' ta savol' : null, foiz != null && foiz > 0 ? 'o‘zlashtirildi ' + foiz + '%' : 'hali boshlanmagan'].filter(Boolean).join(' · ')),
           foiz > 0 && h('span.mavzu__chiziq', h('i', { style: { width: foiz + '%' } })),
         ),
-        h('div.mavzu__amal', tugma('Boshlash', { kichik: true, href: mUrl(f, m), onclick: mOch(f, m), ikonka: 'strelka' })),
+        i === keyingi ? h('div.mavzu__amal', tugma(foiz > 0 ? 'Davom etish' : 'Boshlash', { kichik: true, href: mUrl(f, m), onclick: mOch(f, m), ikonka: 'strelka' })) : null,
       );
     }),
   );

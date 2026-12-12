@@ -20,6 +20,16 @@ const getJ = u =>
     .then(r => r.json())
     .catch(() => null);
 const SOZ_FAN = { jh: 1, dhn: 1 };
+const aralash = a => {
+  const b = a.slice();
+  for (let i = b.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [b[i], b[j]] = [b[j], b[i]];
+  }
+  return b;
+};
+/** S34 (12.12): yakka o'yin rekordi (shu qurilmada). */
+export const rekord = k => Number(localStorage.getItem('dy_rek_' + k) || 0);
 
 export default async function oyin({ p, query }) {
   const id = String(p.id || '');
@@ -187,7 +197,9 @@ export async function yukla(m, MAV, zanjir) {
     if (r?.items) D.q.push(...r.items);
   }
   const korilgan = new Set();
-  D.q = D.q.filter(x => !korilgan.has(x.q) && korilgan.add(x.q));
+  // S35 (12.12): har raund yangi aralashma
+  D.q = aralash(D.q.filter(x => !korilgan.has(x.q) && korilgan.add(x.q)));
+  D.p = aralash(D.p);
   return D;
 }
 
@@ -202,9 +214,16 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
   const maydon = h('div.o-maydon');
   const nuqtalar = h('div.o-nuqtalar');
   const nomEl = h('strong');
+  // S34 (12.12): yakka o'yinda 3 ta jon + seriya bonusi + ball; S36: xatolar natijada ko'rsatiladi
+  const yakka = !tayyorD && !natijada;
+  const H = { jon: 3, seriya: 0, ball: 0, javob: 0, togri: 0, xatolar: [] };
+  const hud = h('div.o-hud');
+  const hudChiz = () =>
+    yakka && mount(hud, h('span.o-hud__jon', { 'aria-label': H.jon + ' ta jon' }, '❤'.repeat(H.jon) + '♡'.repeat(3 - H.jon)), H.seriya > 1 ? h('span.o-hud__seriya', '🔥 ' + H.seriya) : null, h('span.o-hud__ball', H.ball + ' ball'));
+  hudChiz();
   const ekran = h(
     'div.o-ekran',
-    h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': "O'yindan chiqish", onclick: () => (tozala(), bor(chiqish)) }, ikon('yop', { o: 20 })), h('div.o-yuqori__nom', nomEl, h('span', m.nom)), nuqtalar),
+    h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': "O'yindan chiqish", onclick: () => (tozala(), bor(chiqish)) }, ikon('yop', { o: 20 })), h('div.o-yuqori__nom', nomEl, h('span', m.nom)), hud, nuqtalar),
     maydon,
   );
   mount(ildiz.parentNode, ekran);
@@ -241,7 +260,7 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
     nomEl.textContent = o.nom;
     nuqtaChiz();
     const tur = TALAB[key][0];
-    const n = son?.[key] || TALAB[key][1];
+    const n = son?.[key] || (yakka && zanjir.length === 1 && TALAB[key][0] === 'q' ? 10 : TALAB[key][1]);
     const yetarli = { q: D.q.length >= 3, p: D.p.length >= 3, t: D.t.length > 0, w: D.w.length > 0, o: D.o.length > 0 }[tur];
     if (!yetarli) {
       natija.push({ key, yoq: 1 });
@@ -259,14 +278,17 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
         h('button.o-katta', { type: 'button', onclick: boshla }, 'Boshlash'),
       ),
     );
+    let boshlandi = false;
+    // S33 (12.12): bitta o'yin — tanishtiruv ekrani va ikkinchi «Boshlash»siz darhol
+    if (zanjir.length === 1) return boshla();
     const t = setTimeout(boshla, 3000);
     taymerlar.add(t);
-    let boshlandi = false;
     function boshla() {
       if (boshlandi) return;
       boshlandi = true;
       tozala();
       const sahna = h('div.o-sahna-ichi');
+      let tugadi = false;
       mount(maydon, sahna);
       const X = {
         el: sahna,
@@ -279,18 +301,34 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
           taymerlar.add(t2);
         },
         take,
-        hit: g => {
+        hit: (g, q) => {
           maydon.classList.remove('o-hit--ok', 'o-hit--xato');
           void maydon.offsetWidth;
           maydon.classList.add(g ? 'o-hit--ok' : 'o-hit--xato');
+          if (!yakka || tugadi) return;
+          H.javob++;
+          if (g) {
+            H.togri++;
+            H.seriya++;
+            H.ball += 100 + 10 * Math.min(H.seriya - 1, 10);
+          } else {
+            H.seriya = 0;
+            H.jon--;
+            if (q?.q && H.xatolar.length < 30) H.xatolar.push(q);
+          }
+          hudChiz();
+          // 3 ta jon tugadi — o'yin shu yerda tugaydi
+          if (H.jon <= 0) X.later(() => X.fin(H.togri / Math.max(1, H.javob), H.javob), 900);
         },
         fin: (ulush, son) => {
+          if (tugadi) return;
+          tugadi = true;
           const p = Math.max(0, Math.min(1, ulush || 0));
           const nn = Math.max(1, Math.min(30, son || n));
           const ok = Math.round(p * nn);
           natija.push({ key, n: nn, ok });
           if (!tayyorD) api('web.result', { token: S.token, id: 'mix-' + key, fan: m.fan, n: nn, ok });
-          k++;
+          k = yakka && H.jon <= 0 ? zanjir.length : k + 1;
           keyingi();
         },
       };
@@ -306,36 +344,57 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
     const foiz = jami ? Math.round((ok / jami) * 100) : 0;
     if (natijada) natijada(jami, ok);
     else if (m.gid && jami) api('web.result', { token: S.token, id: m.gid, fan: m.fan, n: jami, ok }); // ustoz topshirig'i (gtRecord) va mavzu progressi
+    // S36 (12.12): ball, yulduzlar, rekord, xatolar + Yana / Boshqa o'yin / Duel; S37: har xatoda «Xato bor»
+    const yulduz = foiz >= 90 ? 3 : foiz >= 70 ? 2 : foiz >= 40 ? 1 : 0;
+    const bitta = zanjir.length === 1 ? zanjir[0] : '';
+    const ball = yakka ? H.ball : ok * 100;
+    const eski = bitta ? rekord(bitta) : 0;
+    const yangiRek = yakka && bitta && ball > eski;
+    if (yangiRek) localStorage.setItem('dy_rek_' + bitta, String(ball));
+    const xatoQator = q =>
+      h(
+        'li.oy-xato',
+        h('div', h('p', q.q), h('p.kichik', 'To‘g‘ri javob: ', h('strong', q.o?.[q.c] ?? ''))),
+        h(
+          'button.oy-xato__bor',
+          {
+            type: 'button',
+            onclick: async e => {
+              const b = e.currentTarget;
+              b.disabled = true;
+              const r = await api('q.report', { stok: S.stok, token: S.token, id: m.id, q: q.q, txt: 'Savolda xato bor (o‘yin: ' + (mex(bitta)?.nom || m.nom) + ')', mode: 'oyin' });
+              b.textContent = r?.ok ? 'Yuborildi ✓' : r?.err === 'limit' ? 'Bugun limit tugadi' : 'Yuborilmadi';
+            },
+          },
+          'Xato bor',
+        ),
+      );
     mount(
       ekran.parentNode,
       h(
-        'div.sahifa.imt-natija',
-        sarlavha({ yol: YOL, nom: 'Natija: ' + m.nom }),
+        'div.sahifa.imt-natija.oy-natija',
         h(
-          'section.karta.imt-ball',
-          h('div.imt-ball__halqa', { style: { '--f': foiz } }, h('strong', foiz + '%'), h('span', ok + ' / ' + jami)),
+          'section.karta.oy-bayram',
+          h('div.oy-bayram__yulduz', { 'aria-label': yulduz + ' ta yulduz' }, [0, 1, 2].map(i => h('span', { class: i < yulduz ? 'bor' : '' }, '★'))),
+          h('h1.h1', yangiRek ? 'Yangi rekord!' : foiz >= 80 ? 'A’lo natija!' : foiz >= 50 ? 'Yaxshi natija' : 'Yana urinib ko‘ring'),
+          h('p.oy-bayram__ball', h('strong', ball), ' ball'),
+          h('p.kichik', [ok + ' / ' + jami + ' to‘g‘ri', bitta && eski ? 'Rekord: ' + Math.max(eski, ball) : null, yakka && H.jon <= 0 ? 'Jonlar tugadi' : null].filter(Boolean).join(' · ')),
+          zanjir.length > 1 ? h('ul.imt-ball__tur', natija.map(x => h('li', h('span', mex(x.key)?.nom), h('strong', x.yoq ? "ma'lumot yo'q" : x.ok + ' / ' + x.n)))) : null,
           h(
-            'div.imt-ball__matn',
-            h('h2.h2', foiz >= 80 ? 'A’lo natija' : foiz >= 50 ? 'Yaxshi natija' : 'Ko‘proq mashq kerak'),
-            h(
-              'ul.imt-ball__tur',
-              natija.map(x => h('li', h('span', mex(x.key)?.nom), h('strong', x.yoq ? "ma'lumot yo'q" : x.ok + ' / ' + x.n))),
-            ),
-            h(
-              'div.imt-ball__amal',
-              tugma('Yana o‘ynash', { ikonka: 'strelka', onclick: () => bor(location.pathname + location.search, { qayta: true }) }),
-              m.t ? tugma('Mavzuni o‘qish', { tur: 'oq', href: `/fanlar/${m.fan}/mavzu/${m.t}` }) : null,
-              tugma(chiqish === '/oyinlar' ? "O'yinlar" : 'Orqaga', { tur: 'oq', href: chiqish }),
-            ),
+            'div.oy-bayram__amal',
+            tugma('Yana', { ikonka: 'strelka', keng: true, onclick: () => bor(location.pathname + location.search, { qayta: true }) }),
+            tugma("Boshqa o'yin", { tur: 'oq', href: chiqish === '/oyinlar' ? '/oyinlar?t=yakka' : chiqish }),
+            tugma('Duel', { tur: 'oq', href: '/duel' }),
           ),
         ),
+        H.xatolar.length ? h('section.karta.oy-xatolar', h('h2.h3', 'Xatolar (' + H.xatolar.length + ')'), h('ul', H.xatolar.map(xatoQator))) : null,
       ),
     );
     scrollTo({ top: 0 });
   };
   if (!D.q.length && !D.p.length && !D.t.length && !D.w.length && !D.o.length) {
     document.documentElement.classList.remove('toliq-ekran');
-    return mount(ekran.parentNode, h('div.sahifa', sarlavha({ yol: YOL, nom: m.nom }), bosh({ ikonka: 'oyinlar', nom: 'Savollar topilmadi', matn: "Bu mavzuda o'yin uchun ma'lumot yo'q. Boshqa mavzuni tanlang.", amal: tugma('Orqaga', { tur: 'oq', onclick: () => bor(location.pathname + location.search, { qayta: true }) }) })));
+    return mount(ekran.parentNode, h('div.sahifa', sarlavha({ yol: YOL, nom: m.nom }), bosh({ ikonka: 'oyinlar', nom: 'Savollar topilmadi', matn: "Bu mavzuda o'yin uchun ma'lumot yo'q. Boshqa mavzuni tanlang.", amal: tugma('Boshqa mavzu', { tur: 'oq', onclick: () => bor(location.pathname + location.search, { qayta: true }) }) })));
   }
   keyingi();
 }

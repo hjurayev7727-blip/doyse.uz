@@ -13,7 +13,7 @@ import { onPlay, ugPremium, premiumOwn } from './sayt3.mjs';
 import { extPrem } from './premium.mjs'; // 14.11 kirish qoidasi: web.fans da VIP holati (sayt «harakat» yordamchisi uchun)
 import { rl } from './sayt4.mjs';
 import { obGet } from './onboard.mjs';
-import { fioUsed, nameOfTg } from './fio.mjs';
+import { fioClean, fioDone, fioSet, fioUsed, nameOfTg } from './fio.mjs';
 import { aplusAdopt } from './apbor.mjs';
 import { stokGet } from './stok.mjs';
 import { APLUS_ACTIONS, APLUS_FORWARD_KEYS, APLUS_RO_OK } from '@doyse/api/actions';
@@ -361,7 +361,15 @@ export const PUBLIC_SAYT = {
       vip: (await extPrem(S, s.tg, true)) ? 1 : 0,
       ob: (await obGet(S, s.tg)) || null,
       fio: (await fioUsed(S, s.tg)) ? 1 : 0,
-    }; // 10.11 (28-poll): saytda Premium holati va onboarding; 12.11: fio — «Ism-familiyani o'zgartirish» ishlatilgan
+    };
+    // Q7 (12.12): ism bitta so'zdan iborat (Telegramda familiya yo'q) va hali tasdiqlanmagan — sayt bir marta so'raydi
+    const ism1 = async n =>
+      String(n || '')
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean).length < 2 && !(await fioDone(S, s.tg))
+        ? 1
+        : 0; // 10.11 (28-poll): saytda Premium holati va onboarding; 12.11: fio — «Ism-familiyani o'zgartirish» ishlatilgan
     // 14.11 (8-poll): fan tanlash YO'Q — kirgan har kim (talaba, ustoz, Creator, admin, Google veb-hisobi) fanga o'zi yoziladi; birinchi ochiq fandan boshlanadi
     const fan0 = async () => (await fanList(S)).find(f => f.st === 'open')?.id || '';
     if (!u || (u.r === 's' && u.st !== 'ok')) {
@@ -374,10 +382,22 @@ export const PUBLIC_SAYT = {
     let E = learner(u) ? await enrollments(S, u.tg) : [];
     if (learner(u) && !E.length && !(await webJoin(S, u.tg, u.name, await fan0())).err) E = await enrollments(S, u.tg);
     const my = E.map(e => ({ fan: e.fan, gr: e.gr, sgr: e.sgr || '' }));
-    if (u.r !== 's') return { ok: 1, staff: 1, ...pro, r: u.r, name: (u.name !== 'Shtab' && u.name) || s.name, my }; // 10.11: ustoz ham o'quvchi   // 09.11: st tekshirilmaydi — ustoz/admin qayta ro'yxatga yuborilmaydi
+    if (u.r !== 's') {
+      const name = (u.name !== 'Shtab' && u.name) || s.name;
+      return { ok: 1, staff: 1, ...pro, r: u.r, name, ism1: await ism1(name), my };
+    } // 10.11: ustoz ham o'quvchi   // 09.11: st tekshirilmaydi — ustoz/admin qayta ro'yxatga yuborilmaydi
     const last = (await S.get('enl_' + u.tg)) || '';
     // 09.11: Mini App'dagi har qanday fan (saytda hali «tez kunda» bo'lsa ham) — profil va seriya bitta
-    return { ok: 1, ...pro, name: u.name || s.name, last, my };
+    return { ok: 1, ...pro, name: u.name || s.name, ism1: await ism1(u.name || s.name), last, my };
+  },
+  // Q7 (12.12): «Ism Familiya»ni bir marta so'rash — tasdiqlangan ism hamma joyga (fan profillari, tg_user, to'lovlar)
+  async 'web.fio'(S, b) {
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    if (await fioDone(S, s.tg)) return { err: 'once' };
+    const name = fioClean(b.name);
+    if (!name) return { err: 'name' };
+    return (await fioSet(S, s.tg, name)) ? { ok: 1, name } : { err: 'once' };
   },
   async 'web.join'(S, b) {
     // 09.11 (251): ro'yxatsiz — Telegram sessiyasi + fan tanlovi yetadi

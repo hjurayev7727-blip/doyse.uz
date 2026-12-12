@@ -44,8 +44,20 @@ export function append(el, kids) {
   return el;
 }
 
-// P17 (12.12): bazadagi nomlar «"…"» bo'lib qo'sh qo'shtirnoq chiqmasin
-const qtozala = s => (s.includes('«') ? s.replace(/«\s*["“„]+/g, '«').replace(/["”“]+\s*»/g, '»') : s);
+// P17 + Q22 (12.12): qo'shtirnoq hamma joyda bir xil — «"…"», ««…»», ""…"" → «…»; juft "…" → «…» (harf bilan boshlansa)
+export const tirnoq = s =>
+  /["“”„«»]/.test(s)
+    ? s
+        .replace(/«\s*["“„]+/g, '«')
+        .replace(/["”“]+\s*»/g, '»')
+        .replace(/«{2,}/g, '«')
+        .replace(/»{2,}/g, '»')
+        .replace(/["“„]{2,}/g, '"')
+        .replace(/["”]{2,}/g, '"')
+        .replace(/«([^«»]*)»/g, (_, x) => '«' + x.replace(/["“”„]/g, '') + '»')
+        .replace(/(^|[\s(\[—–-])["“„]([^"“”„\n]{1,200}?)["”“](?=$|[\s.,;:!?)\]—–-])/g, '$1«$2»')
+    : s;
+const qtozala = tirnoq;
 
 export const $ = (s, r = document) => r.querySelector(s);
 export const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -64,8 +76,8 @@ export function son(n, qisqa = false) {
   return n.toLocaleString('ru-RU').replace(/ /g, ' ');
 }
 
-/** "Sultan Jurayev" → "Sultan" */
-export const ism = s => String(s || '').trim().split(/\s+/)[0] || '';
+/** Q8 (12.12): ism hamma joyda to'liq — "Sultan Jurayev Akmalovich" → "Sultan Jurayev" (otasining ismi tushadi) */
+export const ism = s => String(s || '').trim().split(/\s+/).slice(0, 2).join(' ');
 
 const OY = ['yan', 'fev', 'mar', 'apr', 'may', 'iyn', 'iyl', 'avg', 'sen', 'okt', 'noy', 'dek'];
 /** Sana: «13 dek» (yil boshqa bo'lsa «13 dek 2027»). Brauzer uz lokalini to'g'ri bilmaydi — o'zimiz yozamiz. */

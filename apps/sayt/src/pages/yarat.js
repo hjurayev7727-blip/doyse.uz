@@ -203,14 +203,14 @@ function forma(G) {
       h('p.kichik', 'AI — Premium yoki 60 coin. Bazadan — bepul (test turlari uchun).'),
     ),
     ishlar,
-    h('div.yr-nav', tugma('Orqaga', { tur: 'oq', onclick: () => korsat(1) }), tugma('Keyingi: sozlama', { onclick: () => korsat(3) })),
+    h('div.yr-nav', tugma('1-qadam', { tur: 'oq', onclick: () => korsat(1) }), tugma('Keyingi: sozlama', { onclick: () => korsat(3) })),
   );
   const q3 = h(
     'fieldset.g-qadam',
     h('legend', h('span', '3'), 'Sozlama va saqlash'),
     sozlama,
     h('label.yr-pub', h('input', { type: 'checkbox', checked: !!G.pub, onchange: e => (G.pub = e.target.checked ? 1 : 0) }), h('span', 'Ommaviy katalogga taklif qilish (admin tasdig‘idan keyin)')),
-    h('div.yr-nav', tugma('Orqaga', { tur: 'oq', onclick: () => korsat(2) }), h('button.btn.btn--sariq.g-tugma', { type: 'button', onclick: saqla }, ikon('tasdiq', { o: 18 }), h('span', G.id ? 'Saqlash' : 'Saqlash va havola olish'))),
+    h('div.yr-nav', tugma('2-qadam', { tur: 'oq', onclick: () => korsat(2) }), h('button.btn.btn--sariq.g-tugma', { type: 'button', onclick: saqla }, ikon('tasdiq', { o: 18 }), h('span', G.id ? 'Saqlash' : 'Saqlash va havola olish'))),
   );
   const QN = ['Tur', 'Mavzu va savollar', 'Sozlama'];
   const qadamlar = h('ol.yr-qadamlar', { 'aria-label': 'Qadamlar' });

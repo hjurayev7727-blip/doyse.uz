@@ -15,6 +15,7 @@
  *   game.mjs   — savollar banki va javobni tekshirish
  *   store.mjs  — D1 kalit-qiymat ombori
  */
+import { kanalPostlar } from './kanalpost.mjs';
 import { foReady } from './fo.mjs';
 import { PURGE_CRON, purgeDhn, dhnPostOnce, warnOnce, deleteOnce, annOnce } from './tgmsg.mjs';
 import { Store } from './store.mjs';
@@ -488,6 +489,7 @@ const app = {
       ['video', videos, 60],
       ['hamjamiyat', hamjamiyat, 60],
       ['akst', akStats, 300],
+      ['kanal', kanalPostlar, 1800], // Q35 (12.12): Bosh sahifada kanalning oxirgi 3 posti
     ])
       if (req.method === 'GET' && u.searchParams.get('action') === act) {
         // 3-bosqich: lenta/hisoblagichlar, mavzu videolari — edge keshi

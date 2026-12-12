@@ -66,7 +66,7 @@ export function qobiqYasash(ildiz) {
       h('a.htug.yuqori__kod', { href: '/kod', 'aria-label': "Kod bilan kirish: seminar yoki jonli o'yin", onclick: e => (e.preventDefault(), import('../pages/kod.js').then(m => m.kodOyna())) }, h('span.htug__doira', ikon('qr', { o: 16 })), h('span', 'Kod')),
       h('a.ibtn.yuqori__qidtel', { href: '/qidiruv', 'aria-label': 'Qidiruv' }, ikon('qidiruv')),
       (el.chat = h('a.ibtn.yuqori__chat', { href: '/chat', 'aria-label': 'Chat' }, ikon('chat'), h('span.nishon', { hidden: true }))),
-      (el.qongiroq = h('a.ibtn', { href: '/kabinet/bildirishnomalar', 'aria-label': 'Bildirishnomalar' }, ikon('qongiroq'))),
+      (el.qongiroq = h('a.ibtn.yuqori__qong', { href: '/kabinet/bildirishnomalar', 'aria-label': 'Bildirishnomalar' }, ikon('qongiroq'))),
       (el.coin = h('span.coin', { hidden: true })),
       (el.foyd = h('div.foyd')),
     ),

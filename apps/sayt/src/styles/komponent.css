@@ -1571,3 +1571,56 @@ dialog.kod-oyna::backdrop { background: rgba(16, 24, 40, 0.45); }
 .tolov-q {
   align-items: center;
 }
+
+/* Q4 (12.12): kanal darvozasi */
+.darvoza {
+  display: grid;
+  place-items: center;
+  min-height: 60vh;
+}
+.darvoza__k {
+  display: grid;
+  gap: var(--s3);
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  padding: 28px;
+}
+.darvoza__ik {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto;
+  border-radius: 22px;
+  background: #e8f4fd;
+  color: #229ed9;
+}
+
+/* S13 (12.12): PIN — 6 ta alohida katak, markazda */
+.kod-kataklar {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 56px));
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+.kod-katak {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border: 2px solid var(--chiziq);
+  border-radius: var(--r-xs);
+  background: var(--yuza);
+  color: var(--matn);
+  font: 700 28px/1 var(--f-sarlavha);
+  text-align: center;
+  padding: 0;
+}
+.kod-katak:focus {
+  outline: none;
+  border-color: var(--sariq);
+  box-shadow: 0 0 0 3px var(--sariq-och);
+}
+.kod-kataklar:nth-child(n) + .btn {
+  width: 100%;
+}

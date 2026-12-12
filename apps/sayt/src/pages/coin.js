@@ -10,12 +10,12 @@ import { bor } from '../core/router.js';
 import { telegramdami } from '../core/tg.js';
 import { sarlavha, kirishKerak, bosh, xato, xabarnoma, skelet, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
-import { coinYangila, tangaBelgi } from '../ui/qobiq.js';
+import { coinYangila, tangaBelgi, harflar } from '../ui/qobiq.js';
 
 export const BOLIM = [
   { id: '', nom: 'Hamyon', ikon: 'hamyon', izoh: 'Balans, tarix va bepul topish' },
   { id: 'olish', nom: 'Coin olish', ikon: 'plus', izoh: 'Paketlar: Payme yoki Telegram Stars' },
-  { id: 'yuborish', nom: 'Yuborish', ikon: 'yuborish', izoh: 'Do‘stga yoki kod bo‘yicha' },
+  { id: 'yuborish', nom: 'Yuborish', ikon: 'yuborish', izoh: 'Chatdagi istalgan odamga' },
   { id: 'shop', nom: 'Do‘kon', ikon: 'yulduz', izoh: 'Bezaklar, sovg‘alar, paketlar' },
   { id: 'bozor', nom: 'Bozor', ikon: 'ulash', izoh: 'Bezaklarni o‘zaro sotish' },
   { id: 'auksion', nom: 'Auksion', ikon: 'soat', izoh: '24 soatlik lotlar, haftalik Doyse auksioni' },
@@ -289,36 +289,58 @@ const QISM = {
     );
   },
 
-  // Yuborish (J9): do'stlar ro'yxati yoki kod; 10–100 coin, 10% komissiya, kuniga 100 tagacha
+  // Yuborish (Q1–Q3, 12.12): chatdagi har qanday odamga — suhbatlar ro'yxati + ism bo'yicha qidiruv. Kod bilan yuborish olib tashlandi.
+  // Chegaralar (Q2): 10–100 coin, 10% komissiya. Yuborilgach shaxsiy chatda karta va bot xabari (Q38).
   async yuborish(D, qayta) {
-    const [pas, fr] = await Promise.all([api('y8.pas', { stok: S.stok }), api('m6.fr', { stok: S.stok })]);
-    const yubor = async (arg, son_, holat) => {
-      const n = Number(son_);
+    const r0 = await api('y9.rooms', { stok: S.stok });
+    const dm = (r0.rooms || r0.list || []).filter(x => String(x.room || '').startsWith('f:')).map(x => ({ id: x.room.slice(2), n: x.title || x.n || 'Suhbatdosh', fr: x.lk?.fr || x.fr || '' }));
+    const tanlov = { id: new URLSearchParams(location.search).get('f') || '', n: '' };
+    if (tanlov.id) tanlov.n = dm.find(x => x.id === tanlov.id)?.n || '';
+    const soni = h('input.kiritma', { type: 'number', min: 10, max: 100, value: 20, inputmode: 'numeric', 'aria-label': 'Coin soni' });
+    const kimga = h('strong');
+    const holat = h('p.kichik', { role: 'status' });
+    const ruyxat = h('div.ruyxat');
+    const yubor = async () => {
+      const n = Number(soni.value);
+      if (!tanlov.id) return (holat.textContent = 'Kimga yuborishni tanlang');
       if (!(n >= 10 && n <= 100)) return (holat.textContent = ERR.sum);
-      const r = await api('y9.gift', { stok: S.stok, n, ...arg });
+      const r = await api('y9.gift', { stok: S.stok, n, fid: tanlov.id });
       if (r.err) return (holat.textContent = ERR[r.err] || 'Yuborilmadi');
-      holat.textContent = `${r.to} ga ${r.sent} coin yuborildi`;
+      xabarnoma(`${r.to} ga ${r.sent} coin yuborildi`, 'ok');
+      if (r.coin != null) coinYangila(r.coin);
       await qayta();
     };
-    const dostQator = d => {
-      const holat = h('small.kichik');
-      const inp = h('input.kiritma.kiritma--kichik', { type: 'number', min: 10, max: 100, value: 20, 'aria-label': d.name + ' ga coin soni' });
-      return h('div.qator.qator--forma', h('span.avatar', d.ini || '?'), h('span.qator__matn', h('span.qator__nom', d.name), holat), inp, tugma('Yuborish', { kichik: true, onclick: () => yubor({ fid: d.id }, inp.value, holat) }));
-    };
-    const kodHolat = h('p.kichik');
-    const kod = h('input.kiritma', { placeholder: 'Do‘stingizning kodi', 'aria-label': 'Do‘st kodi' });
-    const kodSon = h('input.kiritma', { type: 'number', min: 10, max: 100, value: 20, 'aria-label': 'Coin soni' });
+    const qatorOdam = x =>
+      h(
+        'button.qator',
+        { type: 'button', class: tanlov.id === x.id ? 'qator--tanl' : '', 'aria-pressed': String(tanlov.id === x.id), onclick: () => ((tanlov.id = x.id), (tanlov.n = x.n), (kimga.textContent = x.n), chiz(oxirgi)) },
+        h('span.avatar', { dataset: { fr: x.fr || '' } }, harflar(x.n)),
+        h('span.qator__matn', h('span.qator__nom', x.n)),
+        tanlov.id === x.id ? ikon('tasdiq') : null,
+      );
+    let oxirgi = dm;
+    const chiz = L => ((oxirgi = L), mount(ruyxat, ...(L.length ? L.map(qatorOdam) : [h('p.kichik', 'Hech kim topilmadi')])));
+    let t;
+    const izla = h('input.kiritma', {
+      type: 'search',
+      placeholder: 'Ism yoki guruh raqami',
+      'aria-label': 'Odam qidirish',
+      oninput: e => {
+        clearTimeout(t);
+        const q = e.target.value.trim();
+        if (q.length < 2) return chiz(dm);
+        t = setTimeout(async () => {
+          const r = await api('ij.find', { stok: S.stok, q });
+          chiz((r.list || []).map(x => ({ id: x.id, n: x.n, fr: x.lk?.fr || '' })));
+        }, 250);
+      },
+    });
+    kimga.textContent = tanlov.n || 'tanlanmagan';
+    chiz(dm);
     return h(
       'div',
-      h('p.kichik.coin-qoida', 'Bir martada 10–100 coin. 10% komissiya (yo‘qoladi). Kuniga 100 coin yuborish, 200 coin qabul qilish mumkin.'),
-      h('section.blok', h('h2.h2', 'Do‘stlarga'), (fr.list || []).length ? h('div.ruyxat', ...fr.list.map(dostQator)) : bosh({ ikonka: 'odamlar', nom: 'Do‘stlar ro‘yxati bo‘sh', matn: 'Duel o‘ynagan yoki juft seriya qilgan odamlaringiz shu yerda chiqadi.', amal: tugma('Chatdagi do‘stlar', { href: '/chat?k=dostlar', tur: 'oq' }) })),
-      h(
-        'section.blok',
-        h('h2.h2', 'Kod bo‘yicha'),
-        h('form.karta.forma-qator', { onsubmit: e => (e.preventDefault(), yubor({ code: kod.value.trim() }, kodSon.value, kodHolat)) }, kod, kodSon, tugma('Yuborish', { type: 'submit' })),
-        kodHolat,
-        pas.id && h('div.karta.kodim', h('span.kichik', 'Sizning kodingiz (do‘stingizga bering)'), h('code', pas.id), tugma('Nusxa olish', { tur: 'oq', kichik: true, onclick: () => navigator.clipboard?.writeText(pas.id).then(() => xabarnoma('Kod nusxalandi', 'ok')) })),
-      ),
+      h('section.karta.coin-yubor', h('p', 'Kimga: ', kimga), h('label.maydon', { for: 'coin-son' }, h('span', 'Nechta coin (10–100)'), Object.assign(soni, { id: 'coin-son' })), tugma('Yuborish', { keng: true, onclick: yubor }), holat, h('p.kichik', '10% komissiya ushlanadi.')),
+      h('section.blok', h('h2.h2', 'Kimga'), izla, ruyxat),
     );
   },
 

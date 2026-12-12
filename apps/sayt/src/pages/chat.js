@@ -12,6 +12,7 @@ import { harflar, korildi, korilganlar, chatSoni, coinYangila } from '../ui/qobi
 import { xabarnoma } from '../ui/komponent.js';
 import { holatPing, holatYashirin } from '../core/holat.js';
 import { bor } from '../core/router.js';
+import { duelChaqir } from '../ui/odamtanla.js';
 import './chat.css';
 
 const KOD = r => (r === '' ? 'umumiy' : encodeURIComponent(r));
@@ -23,6 +24,16 @@ const soat = ts => {
   return d.toDateString() === b.toDateString() ? d.toLocaleTimeString('uz', { hour: '2-digit', minute: '2-digit' }) : d.toLocaleDateString('uz', { day: '2-digit', month: '2-digit' });
 };
 const ERR = { slow: 'Juda tez yozyapsiz — biroz kuting.', ban: 'Chatda yozish cheklangan.', short: 'Xabar bo‘sh.', room: 'Bu suhbat yopiq.', auth: 'Qayta kiring.' };
+
+/** Q33 (12.12): chat ro'yxatida guruh nomi qisqa — «|», «·», «—» dan keyingi qism va bezak belgilari tushadi, 26 belgigacha. */
+export const qisqaNom = n => {
+  const t = String(n || '')
+    .split(/\s[|·—–-]\s/)[0]
+    .replace(/[\p{Extended_Pictographic}\ufe0f\u200d]/gu, '')
+    .replace(/\s+/g, ' ')
+    .trim() || String(n || '');
+  return t.length > 26 ? t.slice(0, 25).trimEnd() + '…' : t;
+};
 
 export default async function chat({ p = {}, query }) {
   const k = query?.get('k');
@@ -63,7 +74,7 @@ export default async function chat({ p = {}, query }) {
         'a.chat-q',
         { href: '/chat/' + KOD(x.room), role: 'listitem', class: x.room === tanlangan ? 'faol' : '', 'aria-current': x.room === tanlangan ? 'page' : null },
         h('span.chat-av', { class: [x.room === '' ? 'chat-av--u' : x.room.startsWith('f:') ? 'chat-av--d' : 'chat-av--g', x.onl && 'chat-av--onl'].filter(Boolean).join(' ') }, x.room === '' ? ikon('odamlar', { o: 22 }) : harflar(x.title)),
-        h('span.chat-q__matn', h('strong', x.title, x.yangi ? h('em.chat-yangi-tag', 'Yangi tanish') : null), h('span', x.last ? x.last.n + ': ' + x.last.t : x.onl ? 'onlayn' : 'Hali xabar yo‘q')),
+        h('span.chat-q__matn', h('strong', { title: x.title }, x.room.startsWith('f:') ? x.title : qisqaNom(x.title), x.yangi ? h('em.chat-yangi-tag', 'Yangi tanish') : null), h('span', x.last ? x.last.n + ': ' + x.last.t : x.onl ? 'onlayn' : 'Hali xabar yo‘q')),
         h('span.chat-q__meta', h('small', x.last ? soat(x.last.ts) : ''), x.unread > 0 && h('em', x.unread > 99 ? '99+' : String(x.unread))),
       ),
     ),
@@ -312,7 +323,7 @@ async function profilOyna(x) {
     h('div.chat-profil__bosh', h('span.chat-profil__av', p.nt && h('span.chat-note', h('span', p.nt)), avatar(p, '.chat-av--katta')), h('div', h('strong', p.n), h('span', { class: p.onl ? 'chat-odam__onl' : '' }, [holatMatn(p), p.gr && p.gr + '-guruh', p.dost && 'Do‘stingiz'].filter(Boolean).join(' · ') || 'Doyse talabasi'))),
     h('div.chat-profil__son', h('span', kuzN, h('small', 'kuzatuvchi')), h('span', h('b', son(p.kzn)), h('small', 'kuzatadi')), h('span', h('b', son(p.akt.n)), h('small', '30 kunda javob')), h('span', h('b', foiz + '%'), h('small', 'to‘g‘ri'))),
     javob && h('div.chat-odam-tepa', javob, h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: javobYubor }, 'Yuborish')),
-    h('div.chat-profil__amal', h('a.btn.btn--sariq.btn--kichik', { href: yozish(p) }, ikon('chat', { o: 16 }), 'Yozish'), kuzT, h('a.btn.btn--oq.btn--kichik', { href: '/duel' }, ikon('oyinlar', { o: 16 }), 'Duel')),
+    h('div.chat-profil__amal', h('a.btn.btn--sariq.btn--kichik', { href: yozish(p) }, ikon('chat', { o: 16 }), 'Yozish'), kuzT, h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => (d.close(), duelChaqir({ id: p.id, n: p.n })) }, ikon('oyinlar', { o: 16 }), 'Duel')),
   );
 }
 
@@ -324,7 +335,7 @@ function odamKarta(x, izoh) {
     { href: yozish(x), role: 'listitem' },
     h('span.chat-odam__av', { role: 'button', tabindex: 0, 'aria-label': x.n + ' profili', onclick: e => (e.preventDefault(), e.stopPropagation(), profilOyna(x)) }, avatar(x)),
     h('span.chat-q__matn', h('strong', x.n), h('span', { class: x.onl ? 'chat-odam__onl' : '' }, matn)),
-    h('span.chat-odam__duel', { role: 'link', tabindex: 0, title: 'Duelga chaqirish', 'aria-label': 'Duelga chaqirish', onclick: e => (e.preventDefault(), e.stopPropagation(), bor('/duel')) }, ikon('oyinlar', { o: 20 })),
+    h('span.chat-odam__duel', { role: 'link', tabindex: 0, title: 'Duelga chaqirish', 'aria-label': 'Duelga chaqirish', onclick: e => (e.preventDefault(), e.stopPropagation(), duelChaqir({ id: x.id, n: x.n })) }, ikon('oyinlar', { o: 20 })),
   );
 }
 
@@ -407,7 +418,7 @@ function lenta(O) {
         { role: 'listitem' },
         avatar(x),
         h('div.chat-lenta__m', h('p', h('b', x.n), h('span', x.m)), h('small', soat(x.ts) + (x.onl ? ' · onlayn' : ''))),
-        h('span.chat-lenta__amal', h('a.btn.btn--oq.btn--kichik', { href: yozish(x) }, 'Yozish'), x.akt ? null : h('a.btn.btn--oq.btn--kichik', { href: '/duel' }, 'Duel')),
+        h('span.chat-lenta__amal', h('a.btn.btn--oq.btn--kichik', { href: yozish(x) }, 'Yozish'), x.akt ? null : h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => duelChaqir({ id: x.id, n: x.n }) }, 'Duel')),
       ),
     ),
   );
@@ -531,6 +542,7 @@ function suhbat(xona) {
     return h('b.xab__kim', { style: NC[lk.nc] ? { color: NC[lk.nc] } : null }, m.n, m.adm ? h('small.xab__admin', 'Admin') : null, UN[lk.un] && h('small.xab__unvon', UN[lk.un]));
   };
   const tana = m => {
+    if (m.coin) return h('span.xab-karta.xab-karta--coin', h('small', 'COIN SOVG‘A'), h('b', '🪙 ' + m.coin + ' coin'), h('em', m.me ? 'Siz yubordingiz' : 'Hisobingizga tushdi'));
     if (m.card?.k === 'res') return h('span.xab-karta.xab-karta--res', h('small', 'NATIJA'), h('b', m.card.t), h('em', `${m.card.ok} / ${m.card.n}`));
     if (m.card?.k === 'q') return h('span.xab-karta', h('small', 'YORDAM KERAK'), h('b', m.card.t), ...(m.card.o || []).map((x, i) => h('i', 'ABCDEF'[i] + ') ' + x)));
     if (/^\/api\/voice\/[a-z0-9]{20}\.(webm|mp4|ogg)$/.test(m.aud || '')) return ovozPleyer(m.aud, m.id);
@@ -789,7 +801,7 @@ function suhbat(xona) {
           if (r.err) return (holat.textContent = { sum: '10–100 coin', coins: 'Coin yetarli emas', daymax: 'Bugungi chegara tugadi', tomax: 'Do‘stingiz bugun ko‘p oldi' }[r.err] || 'Yuborilmadi');
           coinYangila(r.coin, { qayerdan: e.target });
           qosh.hidden = true;
-          await ish('y9.say', { t: `🪙 ${r.sent} coin yubordim` });
+          await ol(true); // Q38: karta va bot xabarini server o'zi qo'shadi
         },
       },
       h('span', 'Coin yuborish'),
@@ -831,7 +843,7 @@ function suhbat(xona) {
       h('a.ibtn.chat-orqa', { href: '/chat', 'aria-label': 'Suhbatlar ro‘yxati' }, ikon('chap')),
       h('span.chat-av', { class: xona.room === '' ? 'chat-av--u' : dm ? 'chat-av--d chat-av--bos' : 'chat-av--g', ...(dm ? { role: 'button', tabindex: 0, 'aria-label': 'Profil', onclick: () => profilOyna({ id: xona.room.slice(2), n: xona.title }) } : {}) }, xona.room === '' ? ikon('odamlar', { o: 20 }) : harflar(xona.title)),
       h('div.chat-ong__nom', h('strong', xona.title), onlayn),
-      dm && h('a.ibtn', { href: '/duel', 'aria-label': 'Duelga chaqirish', title: 'Duelga chaqirish' }, ikon('oyinlar')),
+      dm && h('button.ibtn', { type: 'button', 'aria-label': 'Duelga chaqirish', title: 'Duelga chaqirish', onclick: () => duelChaqir({ id: xona.room.slice(2), n: xona.title }) }, ikon('oyinlar')),
       dm && h('button.ibtn', { type: 'button', 'aria-label': 'Bloklash', title: 'Bloklash', onclick: () => bloklash(xona) }, ikon('qulf')),
       dm && h('button.ibtn', { type: 'button', 'aria-label': 'Coin yuborish', title: 'Coin yuborish', onclick: () => ((qosh.hidden = false), qosh.querySelector('.chat-coin') || qosh.append(coinForma())) }, ikon('tanga')),
     ),
