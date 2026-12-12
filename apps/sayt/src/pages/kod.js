@@ -4,6 +4,7 @@ import { h } from '../core/dom.js';
 import { kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, xabarnoma } from '../ui/komponent.js';
+import { api } from '../core/api.js';
 import { ikon } from '../ui/ikon.js';
 
 export function kodTur(v) {
@@ -35,7 +36,9 @@ export function kodForma({ ixcham = false, qiymat = '' } = {}) {
   });
   // jonli tekshiruv (real-time input feedback): yozayotganda turi va qolgan belgilar ko'rinadi
   const izoh = h('p.kiritma-izoh', { 'aria-live': 'polite' });
+  const xatoEl = h('p.maydon-xato', { role: 'alert', hidden: true });
   const jonli = () => {
+    xatoEl.hidden = true;
     const v = inp.value.replace(/\s/g, '');
     const k = kodTur(v);
     const holat = k.tur ? 'ok' : '';
@@ -47,14 +50,23 @@ export function kodForma({ ixcham = false, qiymat = '' } = {}) {
     'form.kod-forma',
     {
       class: ixcham ? 'kod-forma--ixcham' : '',
-      onsubmit: e => {
+      // P8 (12.12): noto'g'ri kod — xato shu maydon ostida (alohida sahifa emas); kod serverda oldindan tekshiriladi
+      onsubmit: async e => {
         e.preventDefault();
-        const k = kodTur(inp.value);
-        if (!k.tur) {
-          xabarnoma("Kod noto'g'ri: 6 ta raqam (jonli o'yin) yoki 5 ta belgi (seminar) bo'lishi kerak.", 'xato');
+        const xatoKor = m => {
+          inp.dataset.holat = 'xato';
+          xatoEl.textContent = m;
+          xatoEl.hidden = false;
           inp.focus();
-          return;
-        }
+        };
+        const k = kodTur(inp.value);
+        if (!k.tur) return xatoKor(/^\d+$/.test(k.kod) ? "Jonli o'yin kodi 6 ta raqamdan iborat." : 'Seminar kodi 5 ta belgidan iborat.');
+        const btn = e.currentTarget.querySelector('button[type=submit]');
+        btn.disabled = true;
+        const r = await (k.tur === 'jonli' ? api('live.state', { code: k.kod }) : api('room', { room: k.kod })).catch(() => ({}));
+        btn.disabled = false;
+        if (r.err === 'code' || r.err === 'room' || r.err === 'yoq') return xatoKor(k.tur === 'jonli' ? "Bunday jonli o'yin topilmadi yoki tugagan. Kodni tekshiring." : 'Seminar topilmadi yoki tugagan. Kodni tekshiring.');
+        if (r.err === 'slow') return xatoKor("Juda ko'p urinish. Bir daqiqadan keyin qayta yozing.");
         const url = kodManzil(k);
         if (!kirganmi()) return bor('/kirish?qayt=' + encodeURIComponent(url));
         if (url.startsWith('/r/')) location.assign(url); // seminar sahifasi — alohida (eski r.html, K10)
@@ -64,6 +76,7 @@ export function kodForma({ ixcham = false, qiymat = '' } = {}) {
     inp,
     h('button.btn.btn--sariq', { type: 'submit', class: ixcham ? 'btn--kichik' : '' }, 'Kirish'),
     ixcham ? null : izoh,
+    xatoEl,
   );
 }
 
