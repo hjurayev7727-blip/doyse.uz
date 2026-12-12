@@ -26,7 +26,7 @@ export default async function shaxsiy({ sahifa }) {
   return ramka(await (QURUVCHI[sahifa] || (() => bosh({ nom })))());
 }
 
-const QURUVCHI = {
+export const QURUVCHI = {
   async vazifalar() {
     // Doyse sinf topshiriqlari (web.gt.my) + A+ guruh topshiriqlari (web.aplus → dars.extra). Muddati yaqinlari birinchi, bajarilgani oxirida.
     const [gt, ap] = await Promise.all([api('web.gt.my', { token: S.token }), api('web.aplus', { token: S.token, x: 'dars.extra' })]);

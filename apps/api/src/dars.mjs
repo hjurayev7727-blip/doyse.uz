@@ -7,7 +7,7 @@
 //     drsj_<tg>_<sinf> Guruhlar paneli: sinf xonasi keshi (10 daqiqa)
 import { who } from './sayt.mjs';
 import { now, rnd, dayTK } from './util.mjs';
-import { ugTeacher, ustOpen, kvRange, parse, liveOk, gameMeta } from './sayt3.mjs';
+import { ugTeacher, ugPremium, ustOpen, kvRange, parse, liveOk, gameMeta } from './sayt3.mjs';
 import { ask, cost, month, rl } from './sayt4.mjs';
 import { journal as clsJournal, LIM } from './sinf.mjs';
 import { grJournal } from './teacher.mjs';
@@ -229,6 +229,7 @@ export function roomOfGr(g, J) {
   };
 }
 
+export const DARS_AI_COIN = 100;
 async function me(S, b) {
   // sessiya + ustoz (universitet yoki ochiq platforma)
   const s = await who(S, b.token);
@@ -473,13 +474,21 @@ export const PUBLIC_DARS = {
       return { err: 'off' };
     const goal = str(b.goal, 400);
     if (goal.length < 10) return { err: 'goal' };
+    // 12.12 (Sultan, J20): oddiy foydalanuvchi uchun AI dars — 100 coin; Premium va ustozlarga bepul; AI xato bersa coin qaytadi
+    const payPk = r.O?.oddiy && !(await ugPremium(S, r.s.tg)) ? r.s.pk || null : null;
     const uk = 'aiu_' + month() + '_' + r.s.tg,
-      lim1 = r.O && !r.O.vip;
+      lim1 = r.O && !r.O.vip && !payPk;
     if (lim1 && ((await S.get(uk)) || 0) >= LIM.ai) return { err: 'month', lim: LIM.ai };
     const mk = 'aib_' + month(),
       B = (await S.get(mk)) || { usd: 0, n: 0 };
     if (B.usd >= (Number(env.AI_BUDGET_USD) || 10)) return { err: 'budget' };
-    if (!(await rl(S, 'aib:' + r.s.tg, 1, 20)) || !(await rl(S, 'aid:' + r.s.tg, 10, 86400))) return { err: 'limit' };
+    const { coinSpend, giveCoins } = payPk ? await import('./v33.mjs') : {};
+    if (payPk && !(await coinSpend(S, payPk, DARS_AI_COIN, 'AI dars')).ok) return { err: 'coins', need: DARS_AI_COIN };
+    const back = async e => {
+      if (payPk) await giveCoins(S, payPk, DARS_AI_COIN, 'Qaytarildi');
+      return { err: e };
+    };
+    if (!(await rl(S, 'aib:' + r.s.tg, 1, 20)) || !(await rl(S, 'aid:' + r.s.tg, 10, 86400))) return back('limit');
     const STR = { type: 'string' },
       schema = {
         type: 'object',
@@ -510,13 +519,14 @@ export const PUBLIC_DARS = {
     try {
       gen = await ask(env, sys, user, schema);
     } catch {
-      return { err: 'ai' };
+      return back('ai');
     }
     const sg = cleanSg(gen.data?.sg);
+    if (!sg.length) return back('ai');
     if (lim1) await S.set(uk, ((await S.get(uk)) || 0) + 1);
     B.usd = Math.round((B.usd + cost(gen.usage)) * 1e4) / 1e4;
     B.n++;
     await S.set(mk, B);
-    return { ok: 1, title: str(gen.data?.title, 80), sg, used: lim1 ? (await S.get(uk)) || 0 : 0 };
+    return { ok: 1, title: str(gen.data?.title, 80), sg, used: lim1 ? (await S.get(uk)) || 0 : 0, ...(payPk ? { paid: DARS_AI_COIN } : {}) };
   },
 };

@@ -1,74 +1,131 @@
-// Ilova qobig'i (v21-A, my.gov.uz anatomiyasi + Doyse ranglari):
-//  · kompyuter — chap tomonda to'q yumaloq panel: avatar, shaxsiy guruh (to'q quti), bo'limlar, pastda yordam; yuqorida logo + yumaloq amal tugmalari;
-//  · telefon va mini app — yuqorida menyu/logo/qo'ng'iroq/avatar, pastda suzuvchi pill tablar (Bosh · Sertifikat · Fanlar · Dars · Chat).
+// Ilova qobig'i (12.12.2026, v26 — Sultan tasdiqladi):
+//  · kompyuter — chap tomonda suzuvchi shisha menyu: tepada burger + logo, nomlari bilan ochiq (G3); burger uni belgilarga yig'adi,
+//    tanlov eslab qolinadi; 1280 px dan tor ekranda o'zi yig'iladi (G5). Yuqorida shisha panel: qidiruv, Kod, Chat, qo'ng'iroq,
+//    coin (+), avatar menyusi (G11–G13, H5, J2, J15). Pastki o'ng burchakda «Murojaat» (H1, H21).
+//  · telefon va mini app — yuqorida menyu/logo/coin/qo'ng'iroq/avatar, pastda suzuvchi shisha tablar (Bosh · Sertifikat · Fanlar · Dars · Chat).
 // Bir marta chiziladi, sahifa almashganda faqat faol band va foydalanuvchi qismi yangilanadi.
 import { h, mount, son, ism } from '../core/dom.js';
-import { S, kirganmi, chiqish } from '../core/sessiya.js';
+import { api } from '../core/api.js';
+import { S, kirganmi, chiqish, kuzat } from '../core/sessiya.js';
 import { ikon } from './ikon.js';
-import { PANEL, TABLAR, faolmi } from './nav.js';
+import { PANEL, TABLAR, KABINET, kabUrl, faolmi } from './nav.js';
 
 let el = {};
+const K_MENYU = 'dy_menyu'; // 'yigiq' | 'ochiq' (kompyuterda foydalanuvchi tanlovi)
+const ol = k => {
+  try {
+    return localStorage.getItem(k);
+  } catch {
+    return null;
+  }
+};
+const yoz = (k, v) => {
+  try {
+    localStorage.setItem(k, v);
+  } catch {}
+};
 
 export function qobiqYasash(ildiz) {
   const asosiy = h('main#main.asosiy', { tabindex: '-1' });
+  const qidiruv = h(
+    'form.qidir',
+    { role: 'search', action: '/qidiruv', onsubmit: e => (e.preventDefault(), (location.href = '/qidiruv?q=' + encodeURIComponent(e.target.q.value.trim()))) },
+    ikon('qidiruv', { o: 20 }),
+    h('input', { name: 'q', type: 'search', placeholder: 'Fan, mavzu, o‘yin, qonun moddasi…', 'aria-label': 'Butun sayt bo‘yicha qidirish', autocomplete: 'off' }),
+  );
   const yuqori = h(
-    'header.yuqori',
-    h('a.ibtn.ibtn--shisha.yuqori__menyu', { href: '/hammasi', 'aria-label': "Barcha bo'limlar" }, ikon('menyu')),
-    h('a.logo', { href: '/', 'aria-label': 'Doyse — bosh sahifa' }, logo(), h('span.logo__soz', 'doyse', h('span.logo__uz', '.uz'))),
+    'header.yuqori.shisha',
+    h('a.ibtn.yuqori__menyu', { href: '/hammasi', 'aria-label': 'Barcha xizmatlar' }, ikon('menyu')),
+    h('a.logo.yuqori__logo', { href: '/', 'aria-label': 'Doyse — bosh sahifa' }, logo(32), h('span.logo__soz', 'doyse', h('span.logo__uz', '.uz'))),
+    qidiruv,
     h('span.yuqori__bosh'),
     h(
       'nav.yuqori__ong',
       { 'aria-label': 'Tezkor amallar' },
-      h('a.amal', { href: '/kod', 'aria-label': "Kod bilan kirish: seminar yoki jonli o'yin" }, h('span.amal__doira', ikon('qr', { o: 22 })), h('span.amal__matn', h('strong', 'Kod'), 'bilan kirish')),
-      h('a.amal', { href: '/yordam', 'aria-label': 'AI ustoz' }, h('span.amal__doira', ikon('uchqun', { o: 22 })), h('span.amal__matn', h('strong', 'AI ustoz'), 'yordam')),
-      (el.coin = h('a.amal.amal--coin', { href: '/profil', hidden: true })),
-      h('a.ibtn.ibtn--shisha.yuqori__tel', { href: '/qidiruv', 'aria-label': 'Qidiruv' }, ikon('qidiruv')),
-      (el.qongiroq = h('a.ibtn.ibtn--shisha.yuqori__tel', { href: '/bildirishnomalar', 'aria-label': 'Bildirishnomalar' }, ikon('qongiroq'))),
+      h('a.htug.yuqori__kod', { href: '/kod', 'aria-label': "Kod bilan kirish: seminar yoki jonli o'yin" }, h('span.htug__doira', ikon('qr', { o: 16 })), h('span', 'Kod')),
+      h('a.ibtn.yuqori__qidtel', { href: '/qidiruv', 'aria-label': 'Qidiruv' }, ikon('qidiruv')),
+      (el.chat = h('a.ibtn.yuqori__chat', { href: '/chat', 'aria-label': 'Chat' }, ikon('chat'), h('span.nishon', { hidden: true }))),
+      (el.qongiroq = h('a.ibtn', { href: '/kabinet/bildirishnomalar', 'aria-label': 'Bildirishnomalar' }, ikon('qongiroq'))),
+      (el.coin = h('span.coin', { hidden: true })),
       (el.foyd = h('div.foyd')),
     ),
   );
   const panel = h(
-    'nav.panel',
+    'nav.panel.shisha',
     { 'aria-label': 'Asosiy menyu' },
-    (el.avatar = h('a.panel__avatar', { href: '/profil' })),
+    h(
+      'div.panel__bosh',
+      h('button.burger', { type: 'button', 'aria-label': 'Menyuni yig‘ish yoki ochish', 'aria-expanded': 'true', onclick: menyuAlmashtir }, ikon('menyu')),
+      h('a.logo.panel__logo', { href: '/', 'aria-label': 'Doyse — bosh sahifa' }, logo(30), h('span.logo__soz', 'doyse', h('span.logo__uz', '.uz'))),
+    ),
     ...PANEL.map(guruh),
   );
   const tablar = h(
-    'nav.tablar',
+    'nav.tablar.shisha',
     { 'aria-label': 'Bo‘limlar' },
-    ...TABLAR.map(t => h('a.tab', { href: t.url, dataset: { url: t.url } }, ikon(t.ikon, { o: 22 }), h('span', t.nom))),
+    ...TABLAR.map(t => h('a.tab', { href: t.url, dataset: { url: t.url } }, h('span.tab__ik', ikon(t.ikon, { o: 22 }), t.url === '/chat' && h('span.nishon', { hidden: true })), h('span', t.nom))),
   );
-  el = { ...el, asosiy, panel, tablar };
-  mount(ildiz, yuqori, panel, h('div.sahna', asosiy), tablar);
+  const murojaat = h(
+    'button.murojaat',
+    { type: 'button', 'aria-label': 'Murojaat: AI yordamchi yoki mutaxassis', onclick: () => import('./murojaat.js').then(m => m.murojaatOch()) },
+    ikon('chat', { o: 22 }),
+    h('span.murojaat__nuqta', { 'aria-hidden': 'true' }),
+    h('span.murojaat__matn', 'Murojaat'),
+  );
+  el = { ...el, asosiy, panel, tablar, yuqori, murojaat };
+  mount(ildiz, panel, yuqori, h('div.sahna', asosiy), tablar, murojaat);
+  menyuHolat();
+  addEventListener('resize', menyuHolat, { passive: true });
+  // shisha: sahifa aylantirilganda panel va tablar shaffof oyna bo'ladi (H4)
+  const aylan = () => document.documentElement.classList.toggle('aylangan', scrollY > 8);
+  addEventListener('scroll', aylan, { passive: true });
+  aylan();
   foydalanuvchi();
+  chatKuzat();
   return asosiy;
+}
+
+/* ---------- chap menyu: ochiq / yig'iq ---------- */
+let vaqtinchaOchiq = false;
+function menyuHolat() {
+  const tor = innerWidth < 1280;
+  const yigiq = tor ? !vaqtinchaOchiq : ol(K_MENYU) === 'yigiq';
+  document.documentElement.classList.toggle('menyu-yigiq', yigiq);
+  document.documentElement.classList.toggle('menyu-ustida', tor && vaqtinchaOchiq);
+  el.panel?.querySelector('.burger')?.setAttribute('aria-expanded', String(!yigiq));
+}
+function menyuAlmashtir() {
+  if (innerWidth < 1280) vaqtinchaOchiq = !vaqtinchaOchiq;
+  else yoz(K_MENYU, ol(K_MENYU) === 'yigiq' ? 'ochiq' : 'yigiq');
+  menyuHolat();
 }
 
 function guruh(g) {
   return h(
     'div.panel__guruh',
-    { class: [g.quti && 'panel__guruh--quti', g.pastda && 'panel__guruh--past'].filter(Boolean).join(' '), role: 'group', 'aria-label': g.guruh || 'Boshqa' },
+    { class: [g.chiziq && 'panel__guruh--chiziq', g.pastda && 'panel__guruh--past'].filter(Boolean).join(' '), role: 'group', 'aria-label': g.guruh || 'Boshqa' },
     ...g.bandlar.map(b =>
       h(
-        'a.panel__band',
-        { href: b.url, 'aria-label': b.nom, dataset: { url: b.url, ruxsat: b.ruxsat || '', kirish: b.kirish ? '1' : '' } },
-        ikon(b.ikon, { o: 24 }),
-        h('span.panel__nom', { 'aria-hidden': 'true' }, b.nom),
-        b.ruxsat && h('span.panel__qulf', { 'aria-hidden': 'true' }, ikon('qulf', { o: 12 })),
+        'a.band',
+        { href: b.url, title: b.nom, dataset: { url: b.url, ruxsat: b.ruxsat || '', kirish: b.kirish ? '1' : '' } },
+        h('span.band__ik', ikon(b.ikon, { o: 22 }), b.nishon && h('span.nishon', { hidden: true })),
+        h('span.band__nom', b.nom),
+        b.ruxsat && h('span.band__qulf', { 'aria-hidden': 'true' }, ikon('qulf', { o: 12 })),
       ),
     ),
   );
 }
 
-/** Sahifa almashganda: faol band, panel qulflari, bosh sahifa rejimi (telefonda shaffof yuqori panel rasm ustida). */
+/** Sahifa almashganda: faol band, menyu qulflari, bosh sahifa rejimi. */
 export function qobiqYangila(path) {
   document.body.classList.toggle('uy-sahifa', path === '/');
-  for (const a of el.panel.querySelectorAll('.panel__band')) {
+  avatarYop();
+  if (vaqtinchaOchiq) ((vaqtinchaOchiq = false), menyuHolat());
+  for (const a of el.panel.querySelectorAll('.band')) {
     const faol = faolmi(a.dataset.url, path);
     a.classList.toggle('faol', faol);
     faol ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
-    const yopiq = a.dataset.ruxsat === 'ustoz' && !S.ustoz && S.rol !== 'admin';
-    a.classList.toggle('qulfli', yopiq);
+    a.classList.toggle('qulfli', a.dataset.ruxsat === 'ustoz' && !S.ustoz && S.rol !== 'admin');
   }
   for (const a of el.tablar.querySelectorAll('.tab')) {
     const t = TABLAR.find(x => x.url === a.dataset.url);
@@ -76,34 +133,146 @@ export function qobiqYangila(path) {
     a.classList.toggle('faol', faol);
     faol ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
   }
+  el.murojaat.hidden = path.startsWith('/chat/') && innerWidth < 1024; // telefonda suhbat ichida yozish maydonini to'smasin
   foydalanuvchi();
 }
 
+/* ---------- foydalanuvchi: coin, avatar, avatar menyusi ---------- */
 export function foydalanuvchi() {
   if (!el.foyd) return;
   if (!S.tayyor) {
     el.coin.hidden = true;
-    mount(el.avatar, h('span.skelet.skelet--doira'));
     return mount(el.foyd, h('span.skelet.skelet--doira'));
   }
   if (!kirganmi()) {
     el.coin.hidden = true;
-    el.avatar.href = '/kirish';
-    el.avatar.setAttribute('aria-label', 'Kirish');
-    mount(el.avatar, ikon('profil', { o: 26 }));
+    el.chat.hidden = true;
+    el.qongiroq.hidden = true;
     return mount(el.foyd, h('a.btn.btn--sariq.yuqori__kirish', { href: '/kirish' }, 'Kirish'));
   }
+  el.chat.hidden = false;
+  el.qongiroq.hidden = false;
   el.coin.hidden = false;
-  el.coin.setAttribute('aria-label', son(S.tanga) + ' coin');
-  mount(el.coin, h('span.amal__matn', h('strong', son(S.tanga)), 'coin'));
-  el.avatar.href = '/profil';
-  el.avatar.setAttribute('aria-label', 'Profilim: ' + S.ism);
-  el.avatar.title = S.ism;
-  mount(el.avatar, harflar(S.ism));
   mount(
-    el.foyd,
-    h('a.avatar.yuqori__tel', { href: '/profil', 'aria-label': 'Profilim: ' + S.ism, title: S.ism }, harflar(S.ism)),
-    h('button.btn.btn--sariq.yuqori__chiqish', { type: 'button', onclick: async () => (await chiqish(), location.assign('/')) }, 'Chiqish'),
+    el.coin,
+    h('a.coin__asos', { href: '/coin', 'aria-label': son(S.tanga) + ' coin — Doyse coin markazi', dataset: { coin: '' } }, tangaBelgi(20), h('strong', son(S.tanga))),
+    h('a.coin__plus', { href: '/coin/olish', 'aria-label': 'Coin olish' }, ikon('plus', { o: 14 })),
+  );
+  const tugma = h(
+    'button.avatar.avatar--tugma',
+    { type: 'button', 'aria-label': 'Shaxsiy kabinet menyusi: ' + S.ism, 'aria-haspopup': 'menu', 'aria-expanded': 'false', title: S.ism, onclick: avatarAlmashtir, dataset: { fr: S.uy?.fr || '' } },
+    harflar(S.ism),
+  );
+  el.avatarTugma = tugma;
+  mount(el.foyd, tugma);
+}
+
+function avatarAlmashtir(e) {
+  e?.stopPropagation();
+  if (el.ochma) return avatarYop();
+  const tarif = S.vip ? 'VIP' : S.premium ? 'Premium' : 'Bepul tarif';
+  el.ochma = h(
+    'div.ochma.shisha',
+    { role: 'menu', 'aria-label': 'Shaxsiy kabinet' },
+    h(
+      'a.ochma__bosh',
+      { href: '/kabinet', role: 'menuitem' },
+      h('span.avatar', { dataset: { fr: S.uy?.fr || '' } }, harflar(S.ism)),
+      h('span', h('strong', S.ism), h('small', tarif + ' · ' + son(S.tanga) + ' coin')),
+    ),
+    ...KABINET.filter(k => k.id !== '').map(k => h('a.band', { href: kabUrl(k), role: 'menuitem' }, h('span.band__ik', ikon(k.ikon, { o: 20 })), h('span.band__nom', k.nom))),
+    h(
+      'button.band.ochma__chiq',
+      { type: 'button', role: 'menuitem', onclick: async () => (await chiqish(), location.assign('/')) },
+      h('span.band__ik', ikon('chiqish', { o: 20 })),
+      h('span.band__nom', 'Chiqish'),
+    ),
+  );
+  document.body.append(el.ochma);
+  el.avatarTugma?.setAttribute('aria-expanded', 'true');
+  el.ochma.querySelector('a')?.focus({ preventScroll: true });
+  setTimeout(() => {
+    document.addEventListener('click', tashqariBosildi);
+    document.addEventListener('keydown', escBosildi);
+  });
+}
+const tashqariBosildi = e => !el.ochma?.contains(e.target) && avatarYop();
+const escBosildi = e => e.key === 'Escape' && (avatarYop(), el.avatarTugma?.focus());
+function avatarYop() {
+  el.ochma?.remove();
+  el.ochma = null;
+  el.avatarTugma?.setAttribute('aria-expanded', 'false');
+  document.removeEventListener('click', tashqariBosildi);
+  document.removeEventListener('keydown', escBosildi);
+}
+
+/* ---------- o'qilmagan chat xabarlari (J2, J5): yuqori panel, chap menyu va pastki tabda son ---------- */
+export const K_KORILGAN = 'dy_chat_korildi'; // { xona: oxirgi ko'rilgan vaqt }
+export const korilganlar = () => {
+  try {
+    return JSON.parse(ol(K_KORILGAN) || '{}') || {};
+  } catch {
+    return {};
+  }
+};
+export function korildi(xona, ts = Date.now()) {
+  const k = korilganlar();
+  k[xona || 'all'] = Math.max(Number(k[xona || 'all']) || 0, ts);
+  yoz(K_KORILGAN, JSON.stringify(k));
+}
+let chatVaqt = null;
+export async function chatSoni() {
+  if (!kirganmi() || !S.stok) return nishonQoy(0);
+  const r = await api('y9.rooms', { stok: S.stok, seen: korilganlar() });
+  if (r.ok) nishonQoy((r.rooms || []).reduce((s, x) => s + (x.unread || 0), 0));
+}
+function nishonQoy(n) {
+  for (const b of document.querySelectorAll('.yuqori__chat .nishon, .tab .nishon, .band .nishon')) {
+    b.hidden = !n;
+    b.textContent = n > 99 ? '99+' : String(n || '');
+  }
+  el.chat?.setAttribute('aria-label', n ? `Chat: ${n} ta o‘qilmagan xabar` : 'Chat');
+}
+function chatKuzat() {
+  kuzat(() => chatSoni());
+  clearInterval(chatVaqt);
+  chatVaqt = setInterval(() => document.visibilityState === 'visible' && chatSoni(), 45_000);
+  document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && chatSoni());
+}
+
+/** Coin o'zgardi (J14): yangi son yuqoridagi tangada sanab chiqadi; topilganda kichik tanga uchib keladi. */
+export function coinYangila(yangi, { qayerdan } = {}) {
+  const eski = Number(S.tanga) || 0;
+  S.tanga = Number(yangi) || 0;
+  const nishon = el.coin?.querySelector('strong');
+  if (!nishon) return;
+  const kam = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (kam || S.tanga === eski) return (nishon.textContent = son(S.tanga));
+  if (S.tanga > eski && qayerdan) {
+    const a = qayerdan.getBoundingClientRect(),
+      b = nishon.getBoundingClientRect();
+    const t = h('span.uchar-tanga', { 'aria-hidden': 'true' }, tangaBelgi(22));
+    Object.assign(t.style, { left: a.left + a.width / 2 - 11 + 'px', top: a.top + a.height / 2 - 11 + 'px' });
+    document.body.append(t);
+    t.animate([{ transform: 'translate(0,0) scale(1)', opacity: 1 }, { transform: `translate(${b.left - a.left - a.width / 2}px, ${b.top - a.top - a.height / 2}px) scale(.6)`, opacity: 0.9 }], { duration: 700, easing: 'cubic-bezier(.5,0,.2,1)' }).onfinish = () => t.remove();
+  }
+  const t0 = performance.now();
+  const qadam = t => {
+    const p = Math.min(1, (t - t0) / 600);
+    nishon.textContent = son(Math.round(eski + (S.tanga - eski) * (1 - (1 - p) ** 3)));
+    if (p < 1) requestAnimationFrame(qadam);
+  };
+  requestAnimationFrame(qadam);
+  el.coin.animate?.([{ transform: 'scale(1)' }, { transform: 'scale(1.08)' }, { transform: 'scale(1)' }], { duration: 400, delay: 500 });
+}
+
+export function tangaBelgi(o = 20) {
+  return h(
+    'svg',
+    { class: 'tanga-belgi', width: o, height: o, viewBox: '0 0 24 24', 'aria-hidden': 'true' },
+    h('circle', { __svg: 1, cx: 12, cy: 12, r: 11, fill: '#FFC800' }),
+    h('circle', { __svg: 1, cx: 12, cy: 12, r: 8, fill: 'none', stroke: '#E6B400', 'stroke-width': 1.6 }),
+    h('path', { __svg: 1, d: 'M9.5 8.5h3.2a2.3 2.3 0 0 1 0 4.6H9.5zM9.5 13.1v2.4M9.5 8.5V7', fill: 'none', stroke: '#7a5a00', 'stroke-width': 1.8, 'stroke-linecap': 'round' }),
   );
 }
 
