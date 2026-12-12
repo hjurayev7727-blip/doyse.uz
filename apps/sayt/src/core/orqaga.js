@@ -45,8 +45,25 @@ export function ota(path, q = new URLSearchParams(location.search)) {
 }
 
 const NOM = { '/sertifikat/qonun': 'Qonun', '/sertifikat/oyin-tanla': "O'yin tanlash", '/': 'Bosh sahifa', '/sertifikat': 'Sertifikat', '/sertifikat/qonunlar': 'Qonunlar', '/fanlar': 'Fanlar', '/dars': 'Dars', '/chat': 'Chat', '/oyinlar': "O'yinlar", '/kurslar': 'Kurslar', '/studiya': 'Studiya', '/studiya/darslar': 'Darslarim', '/kabinet': 'Kabinet', '/coin': 'Doyse coin', '/ustoz': 'Ustoz kabineti' };
+/** Ko'rilgan sahifalar nomi (non yo'li va strelka yozuvi uchun): manzil → sarlavha. */
+const NOMLAR = {};
+export const nomEsla = (url, nom) => nom && (NOMLAR[url] = nom);
+
+/** K6: kompyuterda non yo'li — ota zanjiri (Bosh › Fanlar › Jinoyat huquqi). */
+export function zanjir(path) {
+  const L = [];
+  let o = ota(path);
+  for (let i = 0; o && i < 6; i++) {
+    L.unshift({ url: o, nom: NOM[o.split('?')[0]] || NOMLAR[o] });
+    if (o === '/') break;
+    const [pp, qq] = o.split('?');
+    o = ota(pp, new URLSearchParams(qq || ''));
+  }
+  return L.filter(x => x.nom);
+}
+
 /** Strelka yonidagi yozuv: ota bo'lim nomi (fan sahifasi uchun — ochiq sahifa sarlavhasidan olinadi). */
-export const otaNomi = p => NOM[p.split('?')[0]] || (p.startsWith('/fanlar/') || p.startsWith('/kurslar/') ? 'Orqaga' : 'Orqaga');
+export const otaNomi = p => NOM[p.split('?')[0]] || NOMLAR[p] || 'Orqaga';
 
 /** Ilova ichida nechta qadam yurilgan (history.state.dy) — 0 bo'lsa tashqi havoladan kirilgan. */
 export const ichkiQadam = () => history.state?.dy || 0;
@@ -56,4 +73,12 @@ export function orqagaQayt() {
   if (ichkiQadam() > 0) return history.back();
   const o = ota(location.pathname);
   bor(o || '/', { almashtir: true });
+}
+
+/** K8: test yoki o'yin o'rtasida chiqishdan oldin so'rash (Telegram ichida — Telegram oynasi). */
+export function chiqishSora(ok) {
+  const WA = window.Telegram?.WebApp;
+  const matn = 'Chiqasizmi? Shu urinish yakunlanmaydi.';
+  if (WA?.showConfirm && WA.initData) return WA.showConfirm(matn, h => h && ok());
+  if (window.confirm(matn)) ok();
 }

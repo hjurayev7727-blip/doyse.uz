@@ -1273,3 +1273,43 @@
     display: none;
   }
 }
+
+/* K9 (12.12, Sultan): bo'lim boshi — my.gov kabi kichik sarlavha + qidiruv; fon rasmi yo'q, rasm faqat kartalarda */
+.bb {
+  background: none;
+  color: var(--matn);
+  padding: 8px 0 0;
+  border-radius: 0;
+  gap: var(--s4);
+}
+.bb::before {
+  display: none;
+}
+.bb__nom h1 {
+  color: var(--matn);
+  font-size: clamp(26px, 2.6vw, 34px);
+}
+.bb__nom p,
+.bb__yol a,
+.bb__yol ol {
+  color: var(--matn-2);
+}
+.bb__vid-nom {
+  border-color: var(--chiziq);
+  color: var(--matn-2);
+}
+.bb__vid strong {
+  color: var(--matn);
+  font-size: 26px;
+}
+.bb__qid {
+  box-shadow: var(--soya-1, 0 1px 3px rgba(0, 0, 0, 0.08));
+}
+@media (max-width: 1023px) {
+  .bb {
+    padding: 4px 0 0;
+  }
+  .bb__nom p {
+    font-size: 14px;
+  }
+}

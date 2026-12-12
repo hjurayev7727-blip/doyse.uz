@@ -6,6 +6,7 @@ import { h, mount, son } from '../core/dom.js';
 import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
+import { chiqishSora } from '../core/orqaga.js';
 import { sarlavha, kirishKerak, bosh, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 
@@ -225,7 +226,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     ildiz,
     h(
       'header.imt-yuqori',
-      h('button.imt-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => (clearInterval(taymer), bor(yol[0].url)) }, ikon('yop', { o: 20 })),
+      h('button.imt-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => chiqishSora(() => (clearInterval(taymer), bor(yol[0].url))) }, ikon('yop', { o: 20 })),
       h('div.imt-yuqori__nom', h('strong', nom), h('span', rejim === 'duel' && r.opp ? 'Raqib: ' + (r.opp.name || 'o‘yinchi') : R.izoh)),
       soatQuti,
       h('span.imt-yuqori__hisob', hisob),

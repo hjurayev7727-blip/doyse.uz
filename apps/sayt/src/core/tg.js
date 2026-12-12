@@ -55,10 +55,7 @@ export function orqagaTugma(otaYol, toliq) {
     if (bosildi) B.offClick(bosildi);
     bosildi = null;
     if (!otaYol && !toliq) return B.hide();
-    bosildi = () =>
-      toliq
-        ? (WA.showConfirm ? WA.showConfirm("Chiqasizmi? Javoblaringiz saqlanadi.", ok => ok && import('./orqaga.js').then(m => m.orqagaQayt())) : import('./orqaga.js').then(m => m.orqagaQayt()))
-        : import('./orqaga.js').then(m => m.orqagaQayt());
+    bosildi = () => import('./orqaga.js').then(m => (toliq ? m.chiqishSora(m.orqagaQayt) : m.orqagaQayt()));
     B.onClick(bosildi);
     B.show();
   } catch {}
