@@ -692,6 +692,35 @@ ok((await A({ a: 'live.state', code: lv.code })).ph === 'end', 'yakun');
     'S1: begona ustoz kodni ololmaydi',
   );
 }
+// S59 (12.12): robot ustoz + 3 soxta talaba butun darsni o'ynaydi (har relizda): 2 qadam, bitta PIN, ballar yig'iladi
+{
+  const r = await A({ a: 'web.live.new', token: ST, gid: 'u-' + ids.quiz });
+  const T = [];
+  for (const n of ['Robot Bir', 'Robot Ikki', 'Robot Uch']) T.push(await A({ a: 'live.join', code: r.code, name: n }));
+  ok(T.every(x => x.pid), 'S59: 3 talaba qo‘shildi', T);
+  const oyna = async () => {
+    for (let i = 0; i < 40; i++) {
+      const h = await A({ a: 'live.state', code: r.code, host: 1, token: ST });
+      if (h.ph === 'end') return h;
+      if (h.ph === 'lobby' || h.ph === 'rev') {
+        await A({ a: 'web.live.next', token: ST, code: r.code });
+        continue;
+      }
+      // har talaba javob beradi: birinchisi doim to'g'ri (1), qolganlari 0/2
+      for (const [k, t] of T.entries()) await A({ a: 'live.ans', code: r.code, pid: t.pid, j: k === 0 ? 1 : k + 1 });
+      const h2 = await A({ a: 'live.state', code: r.code, host: 1, token: ST });
+      if (h2.ph === 'q') await A({ a: 'web.live.next', token: ST, code: r.code });
+    }
+    return A({ a: 'live.state', code: r.code, host: 1, token: ST });
+  };
+  const e1 = await oyna();
+  ok(e1.ph === 'end' && (e1.board || []).length === 3, 'S59: 1-qadam oxirigacha o‘ynaldi', { ph: e1.ph, n: e1.board?.length });
+  const r2 = await A({ a: 'web.live.new', token: ST, gid: 'u-' + ids.quiz, code: r.code });
+  ok(r2.code === r.code && r2.qayta === 1, 'S59: 2-qadam o‘sha PIN bilan', r2);
+  const e2 = await oyna();
+  const b0 = (e2.board || []).find(x => /Bir/.test(x.n || x.name || ''));
+  ok(e2.ph === 'end' && (e2.board || []).length === 3 && (b0?.s ?? b0?.pts ?? b0?.ok ?? 0) > 0, 'S59: 2-qadam ham tugadi, 3 talaba joyida, ball bor', e2.board);
+}
 // 13.11 4-poll: kuchaytirgich, aniqlik, ilovadan chiqish, yakuniy hisobot
 {
   const r = await A({ a: 'web.live.new', token: ST, gid: 'u-' + ids.quiz }),
