@@ -1313,3 +1313,42 @@
     font-size: 14px;
   }
 }
+
+/* K10 (12.12, Sultan: «faqat sarlavhalar»): izoh matnlari ko'rsatilmaydi — nom, raqamlar va tugmalar qoladi.
+   Bo'sh holat jumlasi (H18), qoidalar (coin-qoida) va progress (n / m) saqlanadi. */
+.bb__nom p,
+.sarlavha__izoh,
+.blok__izoh,
+.st-izoh,
+.g-izoh,
+.st-maruza > p,
+.kitoblar__bosh .kichik,
+.mavzu-bolim__bosh .kichik,
+main .rk small,
+main a > span > strong + small,
+main button > span > strong + small {
+  display: none !important;
+}
+
+/* K12 (12.12): rasmli kartalar gorizontal surilmaydi — to'r: telefonda 2 ustun, kompyuterda keng ustunlar */
+.rk-qator:not(.rk-qator--kichik) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  overflow: visible;
+  scroll-snap-type: none;
+}
+.rk-qator:not(.rk-qator--kichik) .rk {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+}
+@media (max-width: 1023px) {
+  .rk-qator:not(.rk-qator--kichik) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .bb .rk-qator:not(.rk-qator--kichik) .rk {
+    width: 100%;
+    height: auto;
+  }
+}

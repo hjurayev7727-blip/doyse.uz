@@ -1,5 +1,5 @@
 // Fan sahifasi (S5, F8): sarlavha + holat, ichki tablar Mavzular · Notes · Dosye.
-// 12.12 (Sultan: o'yinlar faqat O'yinlar bo'limida): Mashq va O'yinlar tablari olib tashlandi; eski havolalar /oyinlar?fan=<id> ga.
+// K11 (12.12 13:05, Sultan): Mashq va O'yin bitta «Mashq» tabida (mavzu → test yoki o'yin turi); /oyinlar tab manzili shu yerga.
 // Mavzular: ro'yxat va o'quv yo'li (M10); har mavzuda 3 amal (M11): O'qish, Mashq, O'yin — hammasi mavzu sahifasining o'sha qismiga.
 import '../styles/bolimlar.css';
 import { h, son, mount } from '../core/dom.js';
@@ -14,6 +14,7 @@ import './fan.css';
 
 const TABLAR = [
   { id: '', nom: 'Mavzular' },
+  { id: 'mashq', nom: 'Mashq' }, // K11 (12.12): mashq va o'yin bitta tabda — mavzu, keyin rejim
   { id: 'notes', nom: 'Notes' },
   { id: 'dosye', nom: 'Dosye' },
 ];
@@ -36,9 +37,9 @@ export default async function fanSahifa({ p }) {
     by.get(g.t).oyinlar.push(g);
   }
   const bolim = p.bolim || '';
-  if (bolim === 'mashq' || bolim === 'oyinlar') {
-    bor('/oyinlar?fan=' + f.id + '#o-mavzu', { almashtir: true });
-    return { title: "O'yinlar", node: h('div') };
+  if (bolim === 'oyinlar') {
+    bor('/fanlar/' + f.id + '/mashq', { almashtir: true });
+    return { title: 'Mashq', node: h('div') };
   }
   const url = b => '/fanlar/' + f.id + (b ? '/' + b : '');
 
@@ -89,8 +90,12 @@ export default async function fanSahifa({ p }) {
       'div.mavzu-bolim',
       mavzular.length > 0 && h('div.mavzu-bolim__bosh', h('p.kichik', mavzular.length + ' ta mavzu · har birida O‘qish, Mashq, O‘yin'), almash),
       joy,
-      h('div.ruyxat', qator({ url: '/oyinlar?fan=' + f.id + '#o-mavzu', nom: 'Shu fan bo‘yicha barcha o‘yin va mashqlar', izoh: 'O‘yinlar bo‘limida, fan tanlangan holda', ikonka: 'oyinlar' })),
+
     );
+  } else if (bolim === 'mashq') {
+    ichi = mavzular.length
+      ? mashqKor(f, mavzular)
+      : bosh({ ikonka: 'oyinlar', nom: 'Mashqlar hali yo‘q', matn: 'Bu fan bo‘yicha savollar tayyorlanmoqda.', amal: tugma('Studiyada AI bilan tuzish', { href: '/studiya/yarat?tur=quiz&mavzu=' + f.id }) });
   } else if (bolim === 'notes' || bolim === 'dosye') {
     const nom = bolim === 'notes' ? 'Notes — konspektlaringiz' : 'Dosyelarim';
     ichi = kirganmi()
@@ -120,6 +125,26 @@ function royxatKor(f, mavzular) {
           tugma("O'qish", { tur: 'oq', kichik: true, href: mUrl(f, m, 'm-oq') }),
           tugma('Mashq', { tur: 'oq', kichik: true, href: mUrl(f, m, 'm-mashq') }),
           tugma("O'yin", { tur: 'oq', kichik: true, href: mUrl(f, m, 'm-oy') }),
+        ),
+      ),
+    ),
+  );
+}
+
+const OYIN_TUR = { quiz: 'Viktorina', tasnif: 'Tasnif', xotira: 'Xotira juftlari' };
+/** K11: Mashq tabi — har mavzuda rejim tanlanadi: test yoki o'yin turi. */
+function mashqKor(f, mavzular) {
+  return h(
+    'ol.mavzular',
+    ...mavzular.map((m, i) =>
+      h(
+        'li.mavzu',
+        h('span.mavzu__raqam', String(i + 1)),
+        h('div.mavzu__matn', h('h3.mavzu__nom', h('a.mavzu__havola', { href: mUrl(f, m) }, m.nom))),
+        h(
+          'div.mavzu__amal',
+          tugma('Test', { kichik: true, href: mUrl(f, m, 'm-mashq') }),
+          ...m.oyinlar.map(g => tugma(OYIN_TUR[g.type] || "O'yin", { tur: 'oq', kichik: true, href: '/oyin/' + g.id })),
         ),
       ),
     ),
