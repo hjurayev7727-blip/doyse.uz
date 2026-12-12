@@ -1536,3 +1536,5 @@ dialog.kod-oyna::backdrop { background: rgba(16, 24, 40, 0.45); }
   height: 76px;
   background-image: repeating-linear-gradient(90deg, transparent 0 calc(16.66% - 2px), var(--chiziq) calc(16.66% - 2px) 16.66%);
 }
+/* P31: kompyuterda qidiruv sahifasida faqat yuqoridagi maydon */
+@media (min-width: 1024px) { .qid-sahifa-maydon { display: none; } }

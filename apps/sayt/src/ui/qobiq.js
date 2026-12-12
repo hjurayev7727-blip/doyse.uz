@@ -10,6 +10,7 @@ import { S, kirganmi, chiqish, kuzat } from '../core/sessiya.js';
 import { ikon } from './ikon.js';
 import { PANEL, TABLAR, KABINET, kabUrl, faolmi } from './nav.js';
 import { ota, otaNomi, orqagaQayt } from '../core/orqaga.js';
+import { bor } from '../core/router.js';
 
 let el = {};
 const tabJoy = {}; // K5: tab → oxirgi sahifa
@@ -27,13 +28,29 @@ const yoz = (k, v) => {
   } catch {}
 };
 
+let qidT;
 export function qobiqYasash(ildiz) {
   const asosiy = h('main#main.asosiy', { tabindex: '-1' });
   const qidiruv = h(
     'form.qidir',
-    { role: 'search', action: '/qidiruv', onsubmit: e => (e.preventDefault(), (location.href = '/qidiruv?q=' + encodeURIComponent(e.target.q.value.trim()))) },
+    { role: 'search', action: '/qidiruv', onsubmit: e => (e.preventDefault(), bor('/qidiruv?q=' + encodeURIComponent(e.target.q.value.trim()))) },
     ikon('qidiruv', { o: 20 }),
-    h('input', { name: 'q', type: 'search', placeholder: 'Fan, mavzu, o‘yin, qonun moddasi…', 'aria-label': 'Butun sayt bo‘yicha qidirish', autocomplete: 'off' }),
+    h('input', {
+      name: 'q',
+      type: 'search',
+      placeholder: 'Fan, mavzu, o‘yin, qonun moddasi…',
+      'aria-label': 'Butun sayt bo‘yicha qidirish',
+      autocomplete: 'off',
+      // P31/P32 (12.12): bitta qidiruv maydoni — yozayotganda natijalar jonli chiqadi (/qidiruv sahifasida)
+      oninput: e => {
+        clearTimeout(qidT);
+        const v = e.target.value;
+        qidT = setTimeout(() => {
+          if (location.pathname === '/qidiruv') dispatchEvent(new CustomEvent('dy-qidir', { detail: v }));
+          else if (v.trim().length >= 2) bor('/qidiruv?q=' + encodeURIComponent(v.trim()));
+        }, 180);
+      },
+    }),
   );
   const yuqori = h(
     'header.yuqori.shisha',
