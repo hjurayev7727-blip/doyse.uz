@@ -30,9 +30,10 @@ for (const [nom, vp] of [['tel', { width: 390, height: 844 }], ['komp', { width:
   await p.waitForTimeout(700);
   if (new URL(p.url()).pathname !== '/fanlar/jh') yomon(nom, 'tashqi kirish: ota bo‘lim o‘rniga', p.url());
   // K2 + K17: ichkaridan kirilgan — oldingi sahifaga, surilgan joyiga
-  await p.goto(BAZA + '/sertifikat/qonunlar');
+  // Z4 (12.12): qonun qatori endi oyna ochadi — ichki o'tish GIPER kunlari ro'yxatidan tekshiriladi
+  await p.goto(BAZA + '/sertifikat/giper');
   await p.waitForTimeout(800);
-  const hav = p.locator('main a[href*="qonun?id"]').nth(2);
+  const hav = p.locator('main a[href*="/sertifikat/giper/"]').nth(8);
   await hav.scrollIntoViewIfNeeded();
   const href = await hav.getAttribute('href');
   const y0 = (await hav.boundingBox()).y; // ekrandagi o'rni (rasm yuklanib siljisa ham ko'rinadigan joy muhim)
@@ -42,7 +43,7 @@ for (const [nom, vp] of [['tel', { width: 390, height: 844 }], ['komp', { width:
   await p.waitForTimeout(900);
   await p.waitForTimeout(600);
   const y1 = (await p.locator(`main a[href="${href}"]`).first().boundingBox())?.y ?? -999;
-  if (new URL(p.url()).pathname !== '/sertifikat/qonunlar') yomon(nom, 'ichki qaytish', p.url());
+  if (new URL(p.url()).pathname !== '/sertifikat/giper') yomon(nom, 'ichki qaytish', p.url());
   if (Math.abs(y1 - y0) > 40) yomon(nom, 'surilgan joy saqlanmadi', y0, '→', y1);
   // K5: tab oxirgi joyni eslaydi (telefon tablari)
   if (nom === 'tel') {
