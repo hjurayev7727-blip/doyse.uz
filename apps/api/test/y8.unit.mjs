@@ -177,7 +177,12 @@ const item9 = (await a9('shop.view', {})).items[0].id;
 }
 const bal9 = async u => (await c9('y9.shop', { stok: u.stok })).yb;
 const b0 = await bal9(U);
-ok(b0 < 100 && (await c9('y9.buy', { stok: U.stok, id: item9 })).err === 'coins', 'do‘kon: tanga yetmaydi');
+ok(
+  b0 < 100 &&
+    (await c9('y9.buy', { stok: U.stok, id: item9, tel: '+998901234567', manzil: 'Toshkent, Chilonzor 5' })).err ===
+      'coins',
+  'do‘kon: tanga yetmaydi',
+);
 ENV.AI_ON = '1';
 await call('y8.kz.start', { stok: U.stok });
 const kzq = JSON.parse(D.prepare('SELECT v FROM kv WHERE k = ?').get('y8kzq_' + day).v);
@@ -209,7 +214,11 @@ ok(
 const { giveCoins: gc9 } = await import('../src/v33.mjs');
 await gc9(mkS(), U.pk, 100);
 await new Promise(z => setTimeout(z, 5100));
-const bought = await c9('y9.buy', { stok: U.stok, id: item9 });
+ok(
+  (await c9('y9.buy', { stok: U.stok, id: item9 })).err === 'adr',
+  'do‘kon: sovg‘a manzilsiz buyurtma qilinmaydi (P93)',
+);
+const bought = await c9('y9.buy', { stok: U.stok, id: item9, tel: '+998901234567', manzil: 'Toshkent, Chilonzor 5' });
 ok(
   bought.ok &&
     bought.yb === b0 + 20 &&

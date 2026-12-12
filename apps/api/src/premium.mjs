@@ -957,7 +957,9 @@ export const PUBLIC_PREMIUM = {
       // P88 (12.12): talabaning o'z to'lovlar tarixi (chek o'rnida: id, usul, summa, kun, holat, vaqt)
       hist: (
         await S.db
-          .prepare("SELECT id, method, amount, days, status, ts, done FROM pay WHERE pk = ? AND status IN ('paid', 'pending', 'cancel', 'refund') ORDER BY ts DESC LIMIT 20")
+          .prepare(
+            "SELECT id, method, amount, days, status, ts, done FROM pay WHERE pk = ? AND status IN ('paid', 'pending', 'cancel', 'refund') ORDER BY ts DESC LIMIT 20",
+          )
           .bind(w.pk)
           .all()
           .catch(() => ({ results: [] }))

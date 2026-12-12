@@ -42,7 +42,8 @@ export default async function kabinet({ p = {}, query }) {
   );
   return {
     title: nom,
-    node: h('div.sahifa.kabinet', sarlavha({ yol, nom }), b.id ? null : await karta(), h('div.coin-joy', menyu, h('div.coin-ichi', ichi))),
+    // P87: kabinet menyusi har bo'limda (Umumiy ham) yuqori-chapda; profil kartasi o'ng ustunga
+    node: h('div.sahifa.kabinet', sarlavha({ yol, nom }), h('div.coin-joy', menyu, h('div.coin-ichi', b.id ? null : await karta(), ichi))),
   };
 }
 
@@ -58,15 +59,25 @@ async function karta() {
       h('li', ikon('olov', { o: 18 }), h('strong', son(S.seriya || 0)), h('span.kichik', 'kun seriya')),
       h('li', h('a', { href: '/coin', style: 'display:contents' }, tangaBelgi(18), h('strong', son(S.tanga || 0)), h('span.kichik', 'coin'))),
       h('li', ikon('yulduz', { o: 18 }), h('strong', son(S.xp || 0)), h('span.kichik', 'tajriba')),
-      S.orin && h('li', ikon('kubok', { o: 18 }), h('strong', '#' + S.orin), h('span.kichik', "o'rin")),
+      // P85: adashgan "0" o'rniga doim 4-karta — reyting o'rni
+      h('li', h('a', { href: '/kabinet/natijalar?t=reyting', style: 'display:contents' }, ikon('kubok', { o: 18 }), h('strong', S.orin ? '#' + son(S.orin) : '—'), h('span.kichik', "Reyting o'rni"))),
     ),
   );
+}
+
+// P94: liga belgisi ostida keyingi ligagacha progress
+function ligaYol(r, st) {
+  if (!r.next) return r.name ? h('span.kichik', 'Eng yuqori liga') : null;
+  const xp = +(st.score ?? st.xp ?? 0),
+    past = +(r.at || 0),
+    yuqori = +r.next.at || 1;
+  return h('div.liga-yol', progress(Math.max(0, Math.min(xp, yuqori) - past), Math.max(1, yuqori - past), { nom: 'Keyingi ligagacha' }), h('span.kichik', `${r.next.name} ligasigacha ${son(Math.max(0, yuqori - xp))} ball`));
 }
 
 const QISM = {
   // Umumiy (G10): bugungi maqsad + yaqin vazifalar; telefonda kabinet bo'limlari ro'yxati (H19)
   async ''() {
-    const maqsad = 20,
+    const maqsad = Math.max(5, +localStorage.getItem('dy_maqsad') || 20),
       bugun = S.uy?.streak?.today || 0;
     let vaz = null;
     try {
@@ -82,8 +93,18 @@ const QISM = {
         'section.karta.blok',
         h('h2.h3', 'Bugungi maqsad'),
         progress(Math.min(bugun, maqsad), maqsad, { nom: 'Kunlik maqsad' }),
-        h('p.kichik', `${bugun} / ${maqsad} savol`),
-        bugun < maqsad && tugma('Mashqni davom ettirish', { href: '/sertifikat', kichik: true }),
+        // P86: maqsaddan oshsa — "bajarildi" + maqsadni oshirish
+        bugun >= maqsad ? h('p.kichik.maqsad-ok', `Maqsad bajarildi ✓ · ${bugun} / ${maqsad} savol`) : h('p.kichik', `${bugun} / ${maqsad} savol`),
+        bugun < maqsad
+          ? tugma('Mashqni davom ettirish', { href: '/sertifikat', kichik: true })
+          : tugma(`Maqsadni ${maqsad + 10} ga oshirish`, {
+              tur: 'oq',
+              kichik: true,
+              onclick: () => {
+                localStorage.setItem('dy_maqsad', String(maqsad + 10));
+                location.reload();
+              },
+            }),
       ),
       blok('Yaqin vazifalar', { id: 'k-vaz', barchasi: '/kabinet/vazifalar' }, vaz || bosh({ ikonka: 'vazifa', nom: "Vazifa yo'q" })),
       blok(
@@ -114,7 +135,7 @@ const QISM = {
       const r = st.rank || {};
       ichi = h(
         'div.vidjetlar',
-        h('div.vidjet', h('span.kichik', 'Liga'), h('strong.h2', r.name || '—'), r.next && h('span.kichik', `Keyingi: ${r.next.name} (${son(r.next.at)} XP)`)),
+        h('div.vidjet', h('span.kichik', 'Liga'), h('strong.h2', r.name || '—'), ligaYol(r, st)),
         st.place > 0 && h('div.vidjet', h('span.kichik', "Fan bo'yicha o'rin"), h('strong.h2', { 'data-sanoq': '' }, st.place + '-o‘rin')),
         st.gplace > 0 && h('div.vidjet', h('span.kichik', "Guruhdagi o'rin"), h('strong.h2', st.gplace + '-o‘rin')),
         h('div.vidjet', h('span.kichik', 'Haftalik XP'), h('strong.h2', { 'data-sanoq': '' }, son(st.wk || 0))),
@@ -135,7 +156,7 @@ const QISM = {
           'div.vidjetlar',
           h('div.vidjet', h('span.kichik', 'Seriya'), h('strong.h2', son(S.seriya || 0) + ' kun')),
           h('div.vidjet', h('span.kichik', 'Tajriba'), h('strong.h2', { 'data-sanoq': '' }, son(S.xp || 0))),
-          h('div.vidjet', h('span.kichik', 'Liga'), h('strong.h2', st.rank?.name || '—')),
+          h('div.vidjet', h('span.kichik', 'Liga'), h('strong.h2', st.rank?.name || '—'), ligaYol(st.rank || {}, st)),
         ),
         (st.badges || []).length
           ? blok('Nishonlar', { id: 'k-nish' }, h('div.chiplar', ...st.badges.map(x => h('span.chip', x.name))))

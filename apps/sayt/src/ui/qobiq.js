@@ -199,6 +199,31 @@ export function qobiqYangila(path) {
   foydalanuvchi();
 }
 
+/* P92 (12.12): telefonda coin bosilsa — to'liq sahifa emas, pastdan varaq (J22) */
+function coinVaraq(e) {
+  if (matchMedia('(min-width: 1024px)').matches) return;
+  e.preventDefault();
+  const d = h(
+    'dialog.coin-varaq',
+    { 'aria-label': 'Doyse coin' },
+    h('div.coin-varaq__bosh', tangaBelgi(40), h('div', h('span.kichik', 'Balansingiz'), h('strong.h2', son(S.tanga) + ' coin')), h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop'))),
+    h(
+      'div.coin-varaq__amal',
+      ...[
+        ['/coin/olish', 'plus', 'Olish'],
+        ['/coin/shop', 'hamyon', "Do'kon"],
+        ['/coin/bozor', 'tarozi', 'Bozor'],
+        ['/coin/auksion', 'soat', 'Auksion'],
+      ].map(([url, ik, nom]) => h('a.coin-varaq__k', { href: url }, h('span', ikon(ik, { o: 22 })), nom)),
+    ),
+    h('a.btn.btn--oq.btn--keng', { href: '/coin#tarix' }, 'Hamyon va tarix'),
+  );
+  d.addEventListener('click', x => (x.target === d || x.target.closest('a')) && d.close());
+  d.addEventListener('close', () => d.remove());
+  document.body.append(d);
+  d.showModal();
+}
+
 /* ---------- foydalanuvchi: coin, avatar, avatar menyusi ---------- */
 export function foydalanuvchi() {
   if (!el.foyd) return;
@@ -217,7 +242,7 @@ export function foydalanuvchi() {
   el.coin.hidden = false;
   mount(
     el.coin,
-    h('a.coin__asos', { href: '/coin', 'aria-label': son(S.tanga) + ' coin — Doyse coin markazi', title: son(S.tanga) + ' coin', dataset: { coin: '' } }, tangaBelgi(20), h('strong', qisqaSon(S.tanga))),
+    h('a.coin__asos', { href: '/coin', 'aria-label': son(S.tanga) + ' coin — Doyse coin markazi', title: son(S.tanga) + ' coin', dataset: { coin: '' }, onclick: coinVaraq }, tangaBelgi(20), h('strong', qisqaSon(S.tanga))),
     h('a.coin__plus', { href: '/coin/olish', 'aria-label': 'Coin olish' }, ikon('plus', { o: 14 })),
   );
   const tugma = h(

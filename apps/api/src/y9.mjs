@@ -174,7 +174,7 @@ async function shopView(S, w) {
     orders: shop.orders
       .filter(o => o.uid === w.uid)
       .slice(0, 50)
-      .map(o => ({ id: o.id, item: o.item, st: o.st })),
+      .map(o => ({ id: o.id, item: o.item, st: o.st, ts: o.ts, ...(o.adr ? { m: o.adr.m } : {}) })),
     season: season
       ? {
           name: season.name,
@@ -523,6 +523,16 @@ export const PUBLIC_Y9 = {
   async 'y9.buy'(S, b) {
     const w = await me(S, b);
     if (!w?.tg) return { err: 'auth' }; // sovg'a topshirish uchun Telegram akkaunt shart
+    // P93 (12.12): jismoniy sovg'a — yetkazish manzili va telefon shart
+    const adr = {
+      tel: String(b.tel || '')
+        .replace(/[^\d+]/g, '')
+        .slice(0, 16),
+      m: String(b.manzil || '')
+        .trim()
+        .slice(0, 300),
+    };
+    if (adr.tel.replace(/\D/g, '').length < 9 || adr.m.length < 8) return fail('adr');
     if (!(await rl(S, 'y9buy:' + w.uid, 1, 5))) return fail('slow');
     const id = String(b.id || ''),
       it = ((await S.get('y9shop'))?.items || []).find(x => x.id === id);
@@ -542,6 +552,7 @@ export const PUBLIC_Y9 = {
         item: x.n,
         iid: id,
         p: it.p,
+        adr,
         st: 'new',
         ts: now(),
       });
