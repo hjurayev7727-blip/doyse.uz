@@ -4,7 +4,7 @@
 // Premium/VIP yutuq balliga hech qanday ustunlik bermaydi.
 // kv: y9season {name, until, rows:{uid:{n,pk,e0}}} (e0 — qo'shilgandagi «topilgan coin»); y9shop {items, orders}; y9chat [xabar]; y9ban {uid:1}; y9g_<kun>_<uid> {out,in}.
 import { whoAuth, paymeSiteOrder, COIN_PACKS, COIN_STARS, starsCoinOrder } from './premium.mjs';
-import { shortName, PERM_GRS, friendPk, friendMap, friendId } from './mini6.mjs';
+import { shortName, friendPk, friendMap, friendId } from './mini6.mjs';
 import { rl } from './sayt4.mjs';
 import { ugPremium } from './sayt3.mjs';
 import {
@@ -31,6 +31,7 @@ import { b64 } from './avatar.mjs';
 import { INLINE_SRC } from './modes.mjs';
 import { fileKind } from './taqdim.mjs';
 import { tgApi } from './outbox.mjs';
+import { FAN_DEF } from './fan.mjs';
 import { dmPk, dmContact, dmContacts } from './ijtimoiy.mjs';
 
 const fail = e => ({ err: e, e });
@@ -186,9 +187,14 @@ export const chatBad = t => (BAD.test(t) ? 'link' : SOK.test(t) ? 'word' : '');
 async function roomKey(S, w, room) {
   room = String(room || '');
   if (!room) return 'y9chat';
+  // 12.12 (Y6, Sultan): har bir guruh va fanga o'z chati (oldin faqat 103–105 guruhlar)
   if (room === 'g') {
-    const g = String(w.sgr || '');
-    return PERM_GRS.has(g) ? 'y9chat_g_' + g : null;
+    const g = String(w.sgr || '').replace(/[^\w-]/g, '');
+    return g ? 'y9chat_g_' + g : null;
+  }
+  if (room === 'fan') {
+    const f = String(w.fan || '').replace(/[^\w-]/g, '');
+    return f ? 'y9chat_f_' + f : null;
   }
   if (room === 't') {
     const id = await S.get('tmof_' + w.pk);
@@ -242,7 +248,24 @@ async function modPay(S, w, key, what) {
   const { coinSpend } = await import('./v33.mjs');
   return (await coinSpend(S, w.pk, MOD_COIN, what)).ok;
 }
+// 12.12 (Y9): o'qildi belgisi — rd_<xona> = {uid: oxirgi ko'rgan vaqt}; faqat yangi xabar bo'lsa yoziladi
+async function readMark(S, w, key) {
+  const L = (await S.get(key)) || [],
+    last = L.filter(m => m.u !== w.uid).at(-1)?.ts || 0,
+    rd = (await S.get('rd_' + key)) || {};
+  if (!last || (rd[w.uid] || 0) >= last) return;
+  await kvUpdate(S, 'rd_' + key, {}, M => {
+    M[w.uid] = now();
+    const ks = Object.keys(M);
+    if (ks.length > 400) for (const k of ks.sort((a, b) => M[a] - M[b]).slice(0, ks.length - 400)) delete M[k];
+    return M;
+  });
+  S.cache?.delete?.('rd_' + key);
+}
 async function chatView(S, w, key = 'y9chat') {
+  const rd = Object.entries((await S.get('rd_' + key)) || {})
+    .filter(([u]) => u !== w.uid)
+    .map(([, t]) => t);
   const L = visible((await S.get(key)) || []),
     byId = new Map(L.map(m => [m.id, m])),
     pin = byId.get(await S.get('pin_' + key));
@@ -269,6 +292,7 @@ async function chatView(S, w, key = 'y9chat') {
         ...(m.sys ? { sys: 1 } : {}),
         ts: m.ts,
         me: m.u === w.uid ? 1 : 0,
+        ...(m.u === w.uid ? { o: rd.filter(t => t >= m.ts).length } : {}),
         ...(m.lk ? { lk: m.lk } : {}),
         ...(q ? { q: { n: q.n, t: brief(q).slice(0, 80) } } : {}),
         ...(rx.length ? { rx } : {}),
@@ -289,7 +313,8 @@ async function poke(S, key) {
 async function chatRooms(S, w, seen) {
   const rooms = [{ room: '', title: 'Umumiy chat' }];
   const g = String(w.sgr || '');
-  if (PERM_GRS.has(g)) rooms.push({ room: 'g', title: g + '-guruh' });
+  if (g) rooms.push({ room: 'g', title: g + '-guruh' });
+  if (w.fan) rooms.push({ room: 'fan', title: (FAN_DEF[w.fan]?.n || String(w.fan).toUpperCase()) + ' · fan chati' });
   const tid = await S.get('tmof_' + w.pk),
     team = tid ? await S.get('tm_' + tid) : null;
   if (team) rooms.push({ room: 't', title: team.name });
@@ -348,6 +373,47 @@ async function notify(S, w, tg, key, text) {
       ],
     },
   });
+}
+
+// 12.12 (Y10, Sultan «soatiga 1 marta jamlab»): guruh chatlaridagi o'qilmagan xabarlar — shu chatni oldin ochganlarga bitta bot xabari.
+// Tunda (23–08) jim, Sozlamalarda o'chiriladi (y9nf_), bir odamga soatiga ko'pi bilan 1 ta.
+const DG_NOM = k =>
+  k.startsWith('y9chat_g_') ? k.slice(9) + '-guruh chati' : k.startsWith('y9chat_f_') ? 'Fan chati' : 'Jamoa chati';
+export async function chatDigest(S, t = now()) {
+  if (quietHour(t)) return 0;
+  const M = (await S.get('y9dg')) || {};
+  const keys = Object.keys(M);
+  if (!keys.length) return 0;
+  await S.set('y9dg', {});
+  const per = new Map();
+  for (const key of keys) {
+    const L = visible((await S.get(key)) || []),
+      rd = (await S.get('rd_' + key)) || {};
+    for (const [uid, seen] of Object.entries(rd)) {
+      if (!/^\d+$/.test(uid)) continue;
+      const n = L.filter(m => m.ts > seen && m.u !== uid && !m.sys).length;
+      if (n) (per.get(uid) || per.set(uid, []).get(uid)).push([DG_NOM(key), n]);
+    }
+  }
+  let sent = 0;
+  for (const [uid, L] of per) {
+    if (sent >= 300) break;
+    if ((await S.get('y9nf_' + uid)) === 0) continue;
+    if (!(await rl(S, 'y9dg:' + uid, 1, 3600))) continue;
+    const u = await S.db.prepare('SELECT blocked FROM tg_user WHERE tg = ?').bind(Number(uid)).first();
+    if (!u || u.blocked) continue;
+    await tgApi(S.env, 'sendMessage', {
+      chat_id: Number(uid),
+      text: '💬 Yangi xabarlar:\n' + L.map(([nom, n]) => '• ' + nom + ' — ' + n + ' ta').join('\n'),
+      reply_markup: {
+        inline_keyboard: [
+          [{ text: 'Chatni ochish', url: 'https://t.me/' + botName(S.env || {}) + '?startapp=hub_chat' }],
+        ],
+      },
+    });
+    sent++;
+  }
+  return sent;
 }
 
 // 28.11 (egasi 20-poll): haftalik «Yangi afsonalar» — kanalga (dushanba cron). Faqat ism-familiya, bezak nomi; imzosiz.
@@ -680,6 +746,7 @@ export const PUBLIC_Y9 = {
     const w = await me(S, b);
     if (!w) return { err: 'auth' };
     const key = await roomKey(S, w, b.room);
+    if (key) await readMark(S, w, key);
     return key ? chatView(S, w, key) : fail('room');
   },
   // 12.12 J5: chat xabarlari uchun Telegram bot bildirishnomasi (yoqish/o'chirish)
@@ -759,8 +826,7 @@ export const PUBLIC_Y9 = {
     if (bad) return fail(bad);
     const lk = (await looks(S, [w.pk])).get(w.pk); // 28.11: xabar egasining bezagi (yozilgan paytdagi)
     if (!key) return fail('room');
-    // egasi 28.11 (13-savol): rasm faqat o'zaro do'stlar o'rtasida (shaxsiy chat); duel kartasi 29.11 dan hamma xonada
-    if ((pic || voice) && !key.startsWith('y9dm_')) return fail('room');
+    // 12.12 (Y7, Sultan «Hamma chatda»): rasm va ovoz hamma xonada (oldin faqat shaxsiy chatda); shikoyat qilingani yashiriladi
     // duel kartasini faqat chaqiruvni o'zi yaratgan odam yuboradi
     if (
       duel &&
@@ -799,6 +865,8 @@ export const PUBLIC_Y9 = {
       ].slice(-100),
     );
     await poke(S, key);
+    // 12.12 (Y10): guruh/fan/jamoa chatidagi yangi xabarlar — soatlik jamlangan bot xabari uchun belgilanadi
+    if (/^y9chat_[gft]_/.test(key)) await kvUpdate(S, 'y9dg', {}, M => (M[key] ? undefined : { ...M, [key]: 1 }));
     // egasi 28.11: bot xabari faqat shaxsiy xabar va @eslatma uchun (10 daq 1 ta, 23–08 jim)
     if (key.startsWith('y9dm_'))
       await dmContact(

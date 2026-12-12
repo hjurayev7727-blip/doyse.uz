@@ -223,16 +223,41 @@ export const PUBLIC_IJ = {
     const q = str(b.q, 40).trim().replace(/[%_]/g, '');
     if (q.length < 2) return { ok: 1, list: [] };
     if (!(await rl(S, 'ijf:' + w.pk, 30, 60))) return { err: 'slow' };
+    // ism yoki guruh raqami (masalan «103») bo'yicha
     const { results } = await S.db
       .prepare(
-        "SELECT MIN(pk) pk FROM mem WHERE name LIKE ? AND pk NOT LIKE 'ko\\_%' ESCAPE '\\' GROUP BY COALESCE(tg, pk) LIMIT 25",
+        "SELECT MIN(pk) pk FROM mem WHERE (name LIKE ?1 OR gr = ?2) AND pk NOT LIKE 'ko\\_%' ESCAPE '\\' GROUP BY COALESCE(tg, pk) LIMIT 30",
       )
-      .bind('%' + q + '%')
+      .bind('%' + q + '%', q)
       .all();
     const blk = new Set(await blokList(S, w.pk));
     const pks = results.map(r => r.pk).filter(pk => pk !== w.pk && !blk.has(pk));
     const onl = await onlMap(S);
     return { ok: 1, list: await karta(S, pks, w, new Map(), onl, now()) };
+  },
+  // 12.12 (Sultan 17:18): chat to'liq ochiq — hamma foydalanuvchilar ro'yxati (kontaktlar kabi), oxirgi faollik bo'yicha, 30 tadan
+  async 'ij.all'(S, b) {
+    const w = await me(S, b);
+    if (!w) return { err: 'auth' };
+    const o = Math.max(0, Math.min(3000, Number(b.o) || 0));
+    if (!(await rl(S, 'ija:' + w.pk, 60, 60))) return { err: 'slow' };
+    const t = now();
+    const { results } = await S.db
+      .prepare(
+        `SELECT MIN(a.pk) pk FROM act a JOIN mem m ON m.pk = a.pk WHERE a.day >= ? AND a.pk NOT LIKE 'ko\\_%' ESCAPE '\\'
+         GROUP BY COALESCE(m.tg, a.pk) ORDER BY MAX(a.day) DESC, SUM(a.n) DESC LIMIT 31 OFFSET ?`,
+      )
+      .bind(dayTK(t - 60 * 864e5), o)
+      .all();
+    const blk = new Set(await blokList(S, w.pk));
+    const pks = results
+      .slice(0, 30)
+      .map(r => r.pk)
+      .filter(pk => pk !== w.pk && !blk.has(pk));
+    const onl = await onlMap(S);
+    const list = await karta(S, pks, w, new Map(), onl, t);
+    list.sort((a, c) => Number(c.onl) - Number(a.onl));
+    return { ok: 1, list, keyingi: results.length > 30 ? o + 30 : null };
   },
   // QR/havola orqali kelgan id → kim ekanini ko'rsatish (xonani ochishdan oldin)
   async 'ij.kim'(S, b) {

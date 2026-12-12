@@ -36,7 +36,7 @@ import { PUBLIC_SERTPLUS } from './sertplus.mjs'; // DOY-0041: kun savoli, varia
 import { PUBLIC_KAZUS } from './kazus.mjs';
 import { PUBLIC_Y10, kzPost } from './y10.mjs'; // 26.11: vazifalar, Mavsum yo'li, kazus posti
 import { PUBLIC_IJ, IJ_YOZISH } from './ijtimoiy.mjs';
-import { PUBLIC_Y9, ADMIN_Y9, annWeekly, mediaPurge } from './y9.mjs';
+import { PUBLIC_Y9, ADMIN_Y9, annWeekly, mediaPurge, chatDigest } from './y9.mjs';
 import { PUBLIC_TEAM } from './team.mjs';
 import { PUBLIC_BOZOR, ADMIN_BOZOR } from './bozor.mjs';
 import { PUBLIC_AUK, ADMIN_AUK, aukSettle } from './auksion.mjs';
@@ -710,6 +710,7 @@ const app = {
           ['dhngp', dhnGroupPosts],
           ['v33', v33Hourly],
           ['m6', m6Hourly],
+          ['chatdg', chatDigest],
           ['kz', kzPost],
         ])
           await run(k, f);

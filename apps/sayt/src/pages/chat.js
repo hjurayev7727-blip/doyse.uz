@@ -33,10 +33,13 @@ export default async function chat({ p = {}, query }) {
       node: h('div.sahifa', h('h1.h1.chat-sar', 'Chat'), h('p.kichik', 'Umumiy chat, guruh, jamoa va do‘stlar bilan yozishmalar.'), kirishKerak('Chatdan foydalanish')),
     };
   const tanlangan = p.room != null ? XONA(p.room) : null;
-  const [r, od] = await Promise.all([api('y9.rooms', { stok: S.stok, seen: korilganlar() }), api('ij.people', { stok: S.stok })]);
+  // Y1: suhbatlar ro'yxati kutmasdan chiziladi; odamlar (onlayn doiralar) orqadan keladi
+  const odP = api('ij.people', { stok: S.stok });
+  const r = await api('y9.rooms', { stok: S.stok, seen: korilganlar() });
+  const od = tab === 'chatlar' && p.room == null ? { ok: 0 } : await odP;
   if (!r.ok) return { title: 'Chat', node: h('div.sahifa', h('h1.h1.chat-sar', 'Chat'), bosh({ ikonka: 'chat', nom: 'Chat yuklanmadi', matn: xatoMatni(r.err) })) };
   const R = r.rooms || [];
-  const O = od.ok ? od : { onlayn: [], tavsiya: [], dostlar: [], lenta: [], men: null, jami: 0 };
+  let O = od.ok ? od : { onlayn: [], tavsiya: [], dostlar: [], lenta: [], men: null, jami: 0 };
 
   const royxat = h(
     'div.chat-royxat',
@@ -52,10 +55,23 @@ export default async function chat({ p = {}, query }) {
     ),
   );
 
+  const jamiJoy = h('span.chat-jami-joy');
+  const doiraJoy = h('div.chat-doira-joy');
+  const odChiz = () => {
+    mount(jamiJoy, O.jami > 0 && h('small.chat-jami', h('i'), O.jami + ' onlayn'));
+    mount(doiraJoy, doiralar(O.onlayn));
+  };
+  if (od.ok) odChiz();
+  else
+    odP.then(x => {
+      if (!x.ok) return;
+      O = x;
+      odChiz();
+    });
   const chap = h(
     'aside.chat-chap',
-    h('div.chat-chap__bosh', h('h1', 'Chat'), O.jami > 0 && h('small.chat-jami', h('i'), O.jami + ' onlayn'), h('button.ibtn.ibtn--shisha', { type: 'button', 'aria-label': 'Mening QR kodim', title: 'Mening QR kodim', onclick: () => qrOyna(O.men) }, ikon('qr'))),
-    doiralar(O.onlayn),
+    h('div.chat-chap__bosh', h('h1', 'Chat'), jamiJoy, h('button.ibtn.ibtn--shisha', { type: 'button', 'aria-label': 'Mening QR kodim', title: 'Mening QR kodim', onclick: () => qrOyna(O.men) }, ikon('qr'))),
+    doiraJoy,
     h(
       'nav.ichki-tab.chat-tab',
       { 'aria-label': 'Chat bo‘limlari' },
@@ -66,6 +82,8 @@ export default async function chat({ p = {}, query }) {
       ].map(([id, url, nom]) => h('a', { href: url, class: tab === id ? 'faol' : '', 'aria-current': tab === id ? 'page' : null }, nom)),
     ),
     tab === 'odamlar' ? odamlar(O) : tab === 'lenta' ? lenta(O) : royxat,
+    // Y4 (Sultan): Telegram kabi pastda o'ngda qalam — yangi suhbat: odam qidirish, guruhdoshlar, QR bitta oynada
+    h('button.chat-qalam', { type: 'button', 'aria-label': 'Yangi suhbat', title: 'Yangi suhbat', onclick: async () => yangiSuhbat(O.men ? O : await odP.then(x => (x.ok ? (O = x) : O))) }, ikon('qalam', { o: 24 })),
   );
 
   let xona = tanlangan != null ? R.find(x => x.room === tanlangan) : null;
@@ -99,12 +117,14 @@ function doiralar(L) {
 }
 
 function odamKarta(x, izoh) {
+  const matn = izoh || [holatMatn(x), x.sabab !== 'Hozir onlayn' || !x.onl ? x.sabab : ''].filter(Boolean).join(' · ') || 'Doyse talabasi';
+  // Telegram kabi: butun qator bosiladi — suhbat ochiladi; o'ngda kichik Duel tugmasi
   return h(
-    'div.chat-q.chat-dost.chat-odam',
-    { role: 'listitem' },
+    'a.chat-q.chat-odam',
+    { href: yozish(x), role: 'listitem' },
     avatar(x),
-    h('span.chat-q__matn', h('strong', x.n), h('span', { class: x.onl ? 'chat-odam__onl' : '' }, izoh || [holatMatn(x), x.sabab].filter(Boolean).join(' · ') || 'Doyse talabasi')),
-    h('span.chat-dost__amal', h('a.btn.btn--sariq.btn--kichik', { href: yozish(x) }, 'Yozish'), h('a.btn.btn--oq.btn--kichik', { href: '/duel' }, 'Duel')),
+    h('span.chat-q__matn', h('strong', x.n), h('span', { class: x.onl ? 'chat-odam__onl' : '' }, matn)),
+    h('span.chat-odam__duel', { role: 'link', tabindex: 0, title: 'Duelga chaqirish', 'aria-label': 'Duelga chaqirish', onclick: e => (e.preventDefault(), e.stopPropagation(), bor('/duel')) }, ikon('oyinlar', { o: 20 })),
   );
 }
 
@@ -123,8 +143,8 @@ function odamlar(O) {
   let tm = 0;
   const kirit = h('input.chat-odam-qid', {
     type: 'search',
-    placeholder: 'Ism bo‘yicha odam topish',
-    'aria-label': 'Ism bo‘yicha odam topish',
+    placeholder: 'Ism yoki guruh raqami',
+    'aria-label': 'Ism yoki guruh raqami bo‘yicha odam topish',
     oninput: () => {
       clearTimeout(tm);
       const q = kirit.value.trim();
@@ -146,9 +166,33 @@ function odamlar(O) {
     guruh('Hozir onlayn', O.onlayn),
     guruh('Sizga tavsiya', O.tavsiya),
     guruh('Do‘stlar', O.dostlar),
+    hammasi(),
     hech && bosh({ ikonka: 'odamlar', nom: 'Hali tanish yo‘q', matn: 'Guruhdoshingizni ismi bilan qidiring yoki QR kodingizni ko‘rsating.', amal: h('a.btn.btn--sariq', { href: '/duel' }, 'Duel boshlash') }),
     h('label.chat-yashir', yashir, h('span', h('b', 'Holatimni ko‘rsatish'), h('small', 'Boshqalar onlayn ekaningizni va qaysi bo‘limdaligingizni ko‘radi'))),
   );
+}
+
+// 17:18 Sultan: chat to'liq ochiq — barcha foydalanuvchilar kontakt kabi, tanish-notanish hammaga yozish mumkin
+function hammasi() {
+  const royxat = h('div.chat-royxat', { role: 'list' });
+  const soni = h('small', '');
+  const tugma = h('button.btn.btn--oq.btn--kichik.chat-kop', { type: 'button', hidden: true }, 'Ko‘proq ko‘rsatish');
+  let o = 0,
+    jami = 0;
+  const yukla = async () => {
+    tugma.disabled = true;
+    const r = await api('ij.all', { stok: S.stok, o });
+    tugma.disabled = false;
+    if (!r.ok) return royxat.childElementCount || royxat.append(h('p.kichik.chat-bosh', xatoMatni(r.err)));
+    royxat.append(...r.list.map(x => odamKarta(x)));
+    jami += r.list.length;
+    soni.textContent = String(jami) + (r.keyingi != null ? '+' : '');
+    o = r.keyingi ?? o;
+    tugma.hidden = r.keyingi == null;
+  };
+  tugma.onclick = yukla;
+  yukla();
+  return h('section.chat-odam-g', h('h3', 'Barcha foydalanuvchilar', soni), royxat, tugma);
 }
 
 // Lenta (Threads/X kabi): tanishlar va guruhdoshlar hozir nima qilyapti, bugungi natijalar
@@ -167,6 +211,14 @@ function lenta(O) {
       ),
     ),
   );
+}
+
+function yangiSuhbat(O) {
+  const d = h('dialog.qv-qr.chat-yangi', { 'aria-label': 'Yangi suhbat', onclose: () => d.remove(), onclick: e => e.target === d && d.close() }, h('div.chat-yangi__bosh', h('h2', 'Yangi suhbat'), h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop'))), odamlar(O));
+  d.addEventListener('click', e => e.target.closest('a[href]') && d.close());
+  document.body.append(d);
+  d.showModal();
+  d.querySelector('.chat-odam-qid')?.focus();
 }
 
 // Mening QR kodim — skaner qilgan odam to'g'ridan-to'g'ri menga yozadi
@@ -261,6 +313,55 @@ function suhbat(xona) {
       !m.me && h('button.xab-amal__soz', { type: 'button', onclick: () => ((matn.value = '@' + String(m.n).split(' ')[0] + ' ' + matn.value), (tanl = ''), chiz(L), matn.focus()) }, '@'),
       !m.me && h('button.xab-amal__soz', { type: 'button', onclick: () => ish('y9.report', { id: m.id }).then(() => xabarnoma('Shikoyat yuborildi', 'ok')) }, 'Shikoyat'),
     );
+  // Y8 (Sultan): Telegram kabi — chapga surish = javob, bosib turish = reaksiya va amallar
+  let bosildi = 0;
+  const ishora = m => {
+    let x0 = 0,
+      y0 = 0,
+      dx = 0,
+      tm = 0,
+      el = null;
+    const tozala = () => {
+      clearTimeout(tm);
+      if (el) (el.style.transform = ''), (el.style.transition = 'transform 160ms');
+    };
+    return {
+      ontouchstart: e => {
+        const t = e.touches[0];
+        x0 = t.clientX;
+        y0 = t.clientY;
+        dx = 0;
+        el = e.currentTarget;
+        el.style.transition = '';
+        tm = setTimeout(() => {
+          bosildi = Date.now();
+          navigator.vibrate?.(15);
+          tanl = m.id;
+          chiz(L);
+        }, 450);
+      },
+      ontouchmove: e => {
+        const t = e.touches[0];
+        dx = t.clientX - x0;
+        if (Math.abs(dx) > 8 || Math.abs(t.clientY - y0) > 8) clearTimeout(tm);
+        if (dx < 0 && Math.abs(dx) > Math.abs(t.clientY - y0)) el.style.transform = `translateX(${Math.max(dx, -80)}px)`;
+      },
+      ontouchend: () => {
+        tozala();
+        if (dx < -60) {
+          bosildi = Date.now();
+          navigator.vibrate?.(10);
+          javobga = m;
+          tanl = '';
+          javobChiz();
+          chiz(L);
+          matn.focus();
+        }
+      },
+      ontouchcancel: tozala,
+      oncontextmenu: e => e.preventDefault(),
+    };
+  };
   const pufak = (m, i) => {
     const kun = !i || kunK(L[i - 1].ts) !== kunK(m.ts);
     const sana = kun && h('div.chat-kun', kunK(m.ts) === kunK(Date.now()) ? 'Bugun' : new Date(m.ts).toLocaleDateString('uz', { day: 'numeric', month: 'long' }));
@@ -275,11 +376,11 @@ function suhbat(xona) {
           'div.xab-ust',
           h(
             'div.xab',
-            { class: [m.me && 'xab--men', (m.stk || m.img) && 'xab--media', tanl === m.id && 'xab--tanl'].filter(Boolean).join(' '), role: 'button', tabindex: 0, 'aria-label': 'Xabar amallari', onclick: () => ((tanl = tanl === m.id ? '' : m.id), chiz(L)), onkeydown: e => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), e.currentTarget.click()) },
+            { class: [m.me && 'xab--men', (m.stk || m.img) && 'xab--media', tanl === m.id && 'xab--tanl'].filter(Boolean).join(' '), role: 'button', tabindex: 0, 'aria-label': 'Xabar amallari', ...ishora(m), onclick: () => (Date.now() - bosildi < 600 ? null : ((tanl = tanl === m.id ? '' : m.id), chiz(L))), onkeydown: e => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), e.currentTarget.click()) },
             !m.me && ism(m),
             m.q && h('span.xab__iqtibos', h('b', m.q.n), ' ', m.q.t),
             tana(m),
-            h('small.xab__vaqt', soat(m.ts)),
+            h('small.xab__vaqt', soat(m.ts), m.me ? h('span.xab__ptichka', { class: m.o ? 'oqildi' : '', title: m.o ? (dm ? 'O‘qildi' : m.o + ' kishi o‘qidi') : 'Yuborildi' }, m.o ? '✓✓' + (dm || m.o < 2 ? '' : ' ' + m.o) : '✓') : null),
           ),
           m.rx && h('div.xab-rx', ...m.rx.map(([e, n, men]) => h('button', { type: 'button', class: men ? 'men' : '', onclick: () => ish('y9.react', { id: m.id, e }) }, e + ' ' + n))),
           tanl === m.id && amallar(m),
@@ -449,8 +550,8 @@ function suhbat(xona) {
     h('div.chat-stikerlar', ...Object.entries(STK).map(([k, src]) => h('button', { type: 'button', 'aria-label': 'Stiker', onclick: () => ((qosh.hidden = true), ish('y9.say', { stk: k })) }, h('img', { src, alt: '', width: 56, height: 56 })))),
     h(
       'div.chat-qosh__tug',
-      dm && h('button.chip', { type: 'button', onclick: () => rasmTanla.click() }, ikon('maqola', { o: 16 }), 'Rasm'),
-      dm && typeof MediaRecorder === 'function' && h('button.chip', { type: 'button', onclick: e => ovoz(e.currentTarget) }, ikon('olov', { o: 16 }), 'Ovozli xabar'),
+      h('button.chip', { type: 'button', onclick: () => rasmTanla.click() }, ikon('maqola', { o: 16 }), 'Rasm'),
+      typeof MediaRecorder === 'function' && h('button.chip', { type: 'button', onclick: e => ovoz(e.currentTarget) }, ikon('olov', { o: 16 }), 'Ovozli xabar'),
       h(
         'button.chip',
         {

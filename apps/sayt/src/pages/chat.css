@@ -797,3 +797,135 @@
 .chat > .nonyol {
   display: none;
 }
+.chat-jami-joy,.chat-doira-joy{display:contents}
+/* 12.12 (Y3, Sultan): telefonda chat butun ekran — Telegram kabi, atrofida karta va bo'sh joy yo'q */
+@media (max-width: 1023px) {
+  .sahna:has(.chat) {
+    padding: 0 0 calc(var(--tab-h) + env(safe-area-inset-bottom)) !important;
+  }
+  .ichkarida .sahna:has(.chat) {
+    padding-bottom: env(safe-area-inset-bottom) !important;
+  }
+  .chat {
+    gap: 0;
+    min-height: 0;
+    height: calc(100dvh - var(--top-h) - var(--tab-h) - env(safe-area-inset-bottom));
+  }
+  .ichkarida .chat {
+    height: calc(100dvh - var(--top-h) - env(safe-area-inset-bottom));
+  }
+  .chat-chap,
+  .chat-ong {
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .chat-chap__bosh {
+    padding: 10px 16px 4px;
+  }
+  .chat-chap__bosh h1 {
+    font-size: 22px;
+  }
+  body:has(.chat) .murojaat {
+    display: none;
+  }
+}
+/* Y4: yangi suhbat — qalam tugmasi va oyna */
+.chat-chap {
+  position: relative;
+}
+.chat-qalam {
+  position: absolute;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.18);
+  cursor: pointer;
+  transition: transform var(--tez) var(--ease);
+}
+.chat-qalam:active {
+  transform: scale(0.92);
+}
+.chat-yangi {
+  text-align: left;
+  width: min(480px, calc(100vw - 24px));
+  max-height: 85dvh;
+  padding: var(--s4);
+}
+.chat-yangi__bosh {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8px 4px;
+}
+.chat-yangi .chat-odamlar {
+  padding: 0;
+}
+@media (max-width: 900px) {
+  .chat-yangi {
+    width: 100vw;
+    height: 85dvh;
+  }
+}
+/* Y5: ixcham tablar */
+.chat-tab {
+  margin: 0 12px 6px !important;
+  padding: 3px !important;
+}
+.chat-tab a {
+  min-height: 34px !important;
+  padding: 4px 8px !important;
+  font-size: 14px !important;
+}
+.chat-doira {
+  padding-bottom: 8px;
+}
+.chat-doira__h .chat-av {
+  width: 50px;
+  height: 50px;
+}
+.chat-tab {
+  width: calc(100% - 24px) !important;
+  display: flex !important;
+}
+.xab {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.chat-odam {
+  grid-template-columns: 48px minmax(0, 1fr) auto;
+}
+.chat-odam__duel {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--fon);
+  color: var(--matn-2);
+}
+.chat-kop{display:block;margin:8px auto 4px}
+.chat-kop[hidden]{display:none}
+/* telefonda tepadagi «‹ Chat» o'qi bor — suhbat ichidagi ikkinchi o'q kerak emas; holat bir qatorda */
+@media (max-width: 1023px) {
+  .chat .chat-orqa {
+    display: none;
+  }
+}
+.chat-ong__nom {
+  min-width: 0;
+  flex: 1;
+}
+.chat-ong__nom > * {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

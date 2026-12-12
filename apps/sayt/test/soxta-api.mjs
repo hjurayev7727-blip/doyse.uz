@@ -37,7 +37,7 @@ let SERT_T = null;
 const CHAT = [
   { id: 'm1', n: 'Malika', t: 'Salom! Ertangi sinov imtihoniga kim tayyor?', ts: Date.now() - 3600e3, me: 0 },
   { id: 'm2', n: 'Jasur', t: 'Men 54–62-moddalarni takrorlayapman 🙂', ts: Date.now() - 3000e3, me: 0 },
-  { id: 'm3', n: 'Sardor', t: 'Men ham. Kechqurun blits o‘ynaymizmi?', ts: Date.now() - 1200e3, me: 1, rx: [['👍', 2, 1]] },
+  { id: 'm3', n: 'Sardor', t: 'Men ham. Kechqurun blits o‘ynaymizmi?', ts: Date.now() - 1200e3, me: 1, o: 3, rx: [['👍', 2, 1]] },
   { id: 'm4', n: 'Malika', t: '', stk: 'olov', ts: Date.now() - 1100e3, me: 0, lk: { fr: 'fr_oltin', nc: '#c99400', un: 'Bilimdon' } },
   { id: 'm5', n: 'Jasur', t: 'Kim yordam beradi?', card: { k: 'q', t: 'Zaruriy mudofaa chegarasidan chiqish qaysi moddada?', o: ['JK 37', 'JK 38', 'JK 40', 'JK 41'] }, ts: Date.now() - 900e3, me: 0, q: { n: 'Sardor', t: 'Kechqurun blits o‘ynaymizmi?' } },
   { id: 'm6', n: 'Doyse', t: 'Malika «Oltin ramka» (Afsonaviy) bezagini oldi!', sys: 1, ts: Date.now() - 600e3, me: 0 },
@@ -74,6 +74,7 @@ const POST = {
   'm6.fr': () => ({ ok: 1, list: [{ id: 7, name: 'Dilnoza Aliyeva', ini: 'DA', streak: 5, today: 1, xp: 1200, pair: 1 }, { id: 9, name: 'Jasur Karimov', ini: 'JK', streak: 0, today: 0, xp: 640 }] }),
   'y9.rooms': () => ({ ok: 1, rooms: [
     { room: '', title: 'Umumiy chat', last: { n: 'Sardor', t: CHAT.at(-1).t, ts: CHAT.at(-1).ts }, unread: 2 },
+    { room: 'fan', title: 'Jinoyat huquqi · fan chati', last: { n: 'Aziz', t: '«Qasd» tushunchasini kim tushuntiradi?', ts: Date.now() - 900e3 }, unread: 4 },
     { room: 'g', title: '7-guruh', last: { n: 'Ustoz', t: 'Ertaga 21:00 da dars', ts: Date.now() - 7200e3 }, unread: 1 },
     { room: 't', title: 'Adolat jamoasi', last: null, unread: 0 },
     { room: 'f:a1', title: 'Malika R.', onl: 1, last: { n: 'Malika', t: 'Rahmat!', ts: Date.now() - 86400e3 * 2 }, unread: 0 },
@@ -108,6 +109,7 @@ const POST = {
       ],
     };
   },
+  'ij.all': b => ({ ok: 1, list: Array.from({ length: 6 }, (_, i) => ({ id: 'a' + i, n: ['Madina Karimova', 'Jasur Toshev', 'Nodira Aliyeva', 'Bekzod Rahimov', 'Sevara Qodirova', 'Otabek Yusupov'][i], gr: '10' + (i % 5), sabab: '', onl: i < 2, t: Date.now() - i * 36e5, d: '' })), keyingi: b.o ? null : 30 }),
   'ij.find': b => ({ ok: 1, list: String(b.q).length > 1 ? [{ id: 'c1', n: 'Aziza ' + b.q, gr: '104', sabab: '', onl: false, t: Date.now() - 86400e3, d: '' }] : [] }),
   'ij.kim': () => ({ ok: 1, kim: { id: 'c1', n: 'Aziza Q.', onl: true, d: 'Darsda' } }),
   'ij.block': () => ({ ok: 1, on: 1 }),

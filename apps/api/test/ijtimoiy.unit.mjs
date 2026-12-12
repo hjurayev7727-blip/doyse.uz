@@ -103,6 +103,47 @@ await ij('ij.ping', { stok: A.stok, d: 'oyin', h: 0 });
 const pB2 = await ij('ij.people', { stok: B.stok });
 ok(!pB2.onlayn.some(x => x.id === a1?.id), 'yashirgan onlayn ko‘rinmaydi');
 
+// Y6: guruh (103 — doimiy bo'lmasa ham) va fan chati
+const rB = await y9('y9.rooms', { stok: B.stok });
+ok(
+  rB.rooms.some(r => r.room === 'g') && rB.rooms.some(r => r.room === 'fan' && r.title.includes('fan chati')),
+  'Y6 guruh va fan chati: ' + JSON.stringify(rB.rooms.map(r => r.room + ':' + r.title)),
+);
+const C2 = await user(9304, 'Davron Guruh', '777');
+ok(
+  (await y9('y9.rooms', { stok: C2.stok })).rooms.some(r => r.room === 'g' && r.title === '777-guruh'),
+  'Y6 istalgan guruh',
+);
+// Y9: o'qildi belgisi
+await y9('y9.say', { stok: A.stok, room: 'g', t: 'Guruhga salom' });
+let vA = await y9('y9.chat', { stok: A.stok, room: 'g' });
+ok(vA.list.at(-1).me === 1 && vA.list.at(-1).o === 0, 'Y9 hali o‘qilmagan');
+await y9('y9.chat', { stok: B.stok, room: 'g' });
+vA = await y9('y9.chat', { stok: A.stok, room: 'g' });
+ok(vA.list.at(-1).o === 1, 'Y9 B o‘qidi: ' + JSON.stringify(vA.list.at(-1)));
+// Y10: soatlik jamlama
+await y9('y9.say', { stok: A.stok, room: 'g', t: 'Yana bir xabar' });
+ok(kv('y9dg')['y9chat_g_103'] === 1, 'Y10 belgilandi');
+const { chatDigest } = await import('../src/y9.mjs');
+const kun = new Date('2026-12-12T09:00:00Z').getTime(); // Toshkent 14:00
+globalThis.__tgSent = [];
+const n = await chatDigest(mkS(), kun);
+ok(n >= 1, 'Y10 yuborildi: ' + n);
+ok(Object.keys(kv('y9dg')).length === 0, 'Y10 tozalandi');
+
+// 17:18: ochiq chat — hamma foydalanuvchilar ro'yxati va guruh raqami bo'yicha qidiruv
+const { dayTK } = await import('../src/util.mjs');
+for (const [pk, n] of [
+  [A.pk, 5],
+  [B.pk, 3],
+  [C.pk, 1],
+])
+  D.prepare('INSERT OR REPLACE INTO act (pk, day, n, ok) VALUES (?, ?, ?, 0)').run(pk, dayTK(Date.now()), n);
+const all = await ij('ij.all', { stok: C.stok });
+ok(all.ok && all.list.length === 2 && all.keyingi === null, 'ij.all hamma: ' + JSON.stringify(all).slice(0, 200));
+ok(!JSON.stringify(all).includes(A.pk), 'ij.all pk oshkor qilmaydi');
+ok((await ij('ij.find', { stok: C.stok, q: '103' })).list.length === 2, 'guruh raqami bo‘yicha qidiruv');
+
 if (bad.length) {
   console.log('YIQILDI:\n' + bad.join('\n'));
   process.exit(1);
