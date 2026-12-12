@@ -141,13 +141,36 @@ const QISM = {
   // Coin olish (J8): saytda Payme, Telegram ichida Stars
   async olish(D) {
     const P = D.shop.packs || [];
-    const stars = telegramdami();
+    // 12.12 15:34 (Sultan, Z5): mini appda tanlov — Payme yoki Telegram Stars; saytda faqat Payme
+    const tgda = telegramdami();
+    let stars = false;
+    const izoh = h('p.kichik', 'Payme orqali to‘lanadi. Birinchi xaridga +50% bonus.');
+    const usul = tgda
+      ? h(
+          'div.tolov-usul',
+          { role: 'radiogroup', 'aria-label': 'To‘lov usuli' },
+          ...[
+            [false, 'Payme', 'karta orqali'],
+            [true, 'Telegram Stars', 'yulduzlar bilan'],
+          ].map(([v, nom, iz]) => {
+            const b = h('button.tolov-usul__b', { type: 'button', role: 'radio', 'aria-checked': String(v === stars), onclick: () => {
+              stars = v;
+              for (const x of usul.children) x.setAttribute('aria-checked', String(x === b));
+              izoh.textContent = (v ? 'Telegram Stars' : 'Payme') + ' orqali to‘lanadi. Birinchi xaridga +50% bonus.';
+            } }, h('strong', nom), h('span.kichik', iz));
+            return b;
+          }),
+        )
+      : null;
     const ol = async (k, e) => {
       e.currentTarget.disabled = true;
       const btn = e.currentTarget;
-      // 12.12 15:08 (Sultan 3-band): Telegram ichida avval Stars; Stars yoqilmagan bo'lsa — Payme (Telegram'da tashqi oynada ochiladi)
+      // Stars yoqilmagan bo'lsa — Payme (Telegram'da openLink bilan tashqi oynada ochiladi)
       let r = await api('y9.coin.buy', { stok: S.stok, k, ...(stars ? { m: 'stars' } : {}) });
-      if (stars && (r.err === 'method' || r.err === 'tg')) r = await api('y9.coin.buy', { stok: S.stok, k });
+      if (stars && (r.err === 'method' || r.err === 'tg')) {
+        xabarnoma('Stars hozir yoqilmagan — Payme ochilmoqda');
+        r = await api('y9.coin.buy', { stok: S.stok, k });
+      }
       btn.disabled = false;
       if (r.err) return xatoAyt(r);
       if (r.invoice && tg()?.openInvoice) return tg().openInvoice(r.invoice, st => st === 'paid' && (xabarnoma('To‘lov qabul qilindi — coin qo‘shildi', 'ok'), setTimeout(() => location.reload(), 1500)));
@@ -158,7 +181,8 @@ const QISM = {
     if (!P.length) return bosh({ ikonka: 'tanga', nom: 'Paketlar hozircha yo‘q' });
     return h(
       'section.blok',
-      h('p.kichik', stars ? 'Telegram Stars bilan to‘lanadi. Birinchi xaridga +50% bonus.' : 'Payme orqali to‘lanadi. Birinchi xaridga +50% bonus.'),
+      usul,
+      izoh,
       h(
         'div.paketlar',
         ...P.map(p =>

@@ -440,3 +440,28 @@
 .qator.kalit input[role='switch']:checked { background: var(--sariq); }
 .qator.kalit input[role='switch']:checked::after { transform: translateX(18px); }
 .qator.kalit input[role='switch']:focus-visible { outline: 2px solid var(--matn); outline-offset: 2px; }
+
+/* Z5: mini appda to'lov usuli tanlovi */
+.tolov-usul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s2);
+  margin-bottom: var(--s2);
+}
+.tolov-usul__b {
+  display: grid;
+  gap: 2px;
+  padding: 12px 14px;
+  border: 1.5px solid var(--chiziq);
+  border-radius: 16px;
+  background: var(--yuza);
+  color: var(--matn);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.tolov-usul__b[aria-checked='true'] {
+  border: 2.5px solid #e0a800;
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+}

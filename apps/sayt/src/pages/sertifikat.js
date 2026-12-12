@@ -190,6 +190,29 @@ function natijaBand(nom, qiymat, izoh) {
   return h('div.sert-natija__band', h('span.kichik', nom), h('strong.sert-natija__son', qiymat), h('span.kichik', izoh));
 }
 
+// 12.12 15:34 (Sultan, Z4): qonunni bosganda kichik oyna — Test, O'yin, Lex.uz (sahifaga o'tmasdan)
+function qonunVaraq(q, n) {
+  const id = encodeURIComponent(q.id);
+  const plitka = (href, ik, nom, izoh, rang, tashqi) =>
+    h('a.qv__plitka', { href, style: '--r:' + rang, ...(tashqi ? { target: '_blank', rel: 'noopener' } : {}), onclick: () => d.close() }, h('span.qv__ik', ikon(ik, { o: 26 })), h('strong', nom), h('span.kichik', izoh));
+  const d = h(
+    'dialog.qv',
+    { 'aria-label': q.nom },
+    h('div.qv__bosh', h('span.qonun__n', String(q.n)), h('strong.qv__nom', q.nom), h('button.imt-yop', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop', { o: 20 }))),
+    h('p.kichik', son(n) + ' ta savol' + (q.best != null ? ' · eng yaxshi natija ' + q.best + '%' : '')),
+    h(
+      'div.qv__plitkalar',
+      plitka('/imtihon/qonun?id=' + id, 'vazifa', 'Test', son(n) + ' savol', '#C99400'),
+      plitka('/sertifikat/oyin-tanla?id=' + id, 'oyinlar', "O'yin", '6 xil o‘yin', '#6A3FB5'),
+      q.lex && plitka(q.lex, 'oyna', 'Lex.uz', 'rasmiy matn', '#2B6CB0', true),
+    ),
+  );
+  d.addEventListener('close', () => d.remove());
+  d.addEventListener('click', e => e.target === d && d.close());
+  document.body.append(d);
+  d.showModal();
+}
+
 // 12.12 (Sultan): qator avval qonun sahifasiga (qisqa oyna: savollar soni, natija, Boshlash); savoli yo'q qonun — «Tez orada», bosilmaydi
 const savolSoni = q => (q.soni?.y1 || 0) + (q.soni?.y2 || 0) + (q.soni?.o || 0);
 function qonunQator(q) {
@@ -197,7 +220,7 @@ function qonunQator(q) {
     bor = n >= 5;
   return h(
     bor ? 'a.qator.qonun' : 'div.qator.qonun.qonun--yoq',
-    bor ? { href: '/sertifikat/qonun?id=' + encodeURIComponent(q.id) } : { 'aria-disabled': 'true' },
+    bor ? { href: '/sertifikat/qonun?id=' + encodeURIComponent(q.id), onclick: e => (e.preventDefault(), qonunVaraq(q, n)) } : { 'aria-disabled': 'true' },
     h('span.qonun__n', String(q.n)),
     h(
       'span.qator__matn',
