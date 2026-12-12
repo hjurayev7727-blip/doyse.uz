@@ -16,13 +16,12 @@ const TABLAR = [
 ];
 
 const DARS_KARTA = [
-  { nom: 'Bugungi dars', url: '/dars', rasm: '/rasm/oyin/quiz.webp' },
-  { nom: 'Notes', url: '/dars/notes', rasm: '/rasm/muqova/fh.webp' },
-  { nom: 'Reyting', url: '/dars/reyting', rasm: '/rasm/oyin/race.webp' },
-  { nom: 'Guruh va davomat', url: '/dars/guruh', rasm: '/rasm/kampus/auditoriya.webp' },
+  { nom: 'Vazifalarim', url: '/kabinet/vazifalar', rasm: '/rasm/oyin/quiz.webp' },
+  { nom: 'Notes', url: '/dars/notes#dars-tab', rasm: '/rasm/muqova/fh.webp' },
+  { nom: 'Reyting', url: '/dars/reyting#dars-tab', rasm: '/rasm/oyin/race.webp' },
+  { nom: 'Guruh va davomat', url: '/dars/guruh#dars-tab', rasm: '/rasm/kampus/auditoriya.webp' },
   { nom: 'Seminarga kirish', url: '/kod', rasm: '/rasm/oyin/court.webp' },
   { nom: 'Sinov imtihoni', url: '/sertifikat/sinov', rasm: '/rasm/muqova/b-aplus.webp' },
-  { nom: "O'z darsingiz", url: '/studiya?tur=dars', rasm: '/rasm/oyin/byuro.webp' },
 ];
 
 export default async function dars({ p }) {
@@ -49,7 +48,7 @@ export default async function dars({ p }) {
   } else {
     const ichkiTab = h(
       'nav.ichki-tab',
-      { 'aria-label': 'Dars bo‘limlari' },
+      { id: 'dars-tab', 'aria-label': 'Dars bo‘limlari' },
       ...TABLAR.map(t => h('a', { href: '/dars' + (t.id ? '/' + t.id : ''), class: t.id === bolim ? 'faol' : '', 'aria-current': t.id === bolim ? 'page' : null }, t.nom)),
     );
     const mod = await import('./dars-azo.js');
@@ -107,11 +106,6 @@ function guruhsiz(join) {
       "Bepul sinab ko'rish",
       { id: 'd-sin' },
       h('div.karta.qator-amal', h('p', 'Guruhga yozilmasdan: kunlik test va Blits — bepul tarifda har kuni.'), tugma("Sinab ko'rish", { tur: 'oq', href: '/mashq/bugun' })),
-    ),
-    blok(
-      "O'zingiz uchun dars",
-      { id: 'd-oz' },
-      h('div.karta.qator-amal', h('p', "Mavzular, savol turi va sonini tanlang — Studiya siz uchun dars yig'adi."), tugma('Studiyada dars tuzish', { tur: 'oq', href: '/studiya?tur=dars' })),
     ),
   ];
 }

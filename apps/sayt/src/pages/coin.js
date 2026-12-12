@@ -382,7 +382,7 @@ const QISM = {
         'section.blok',
         h('h2.h2', 'Buyurtmalarim'),
         (D.shop.orders || []).length
-          ? h('div.ruyxat', ...D.shop.orders.map(o => h('div.qator', h('span.qator__ikon', ikon('kubok', { o: 20 })), h('span.qator__matn', h('span.qator__nom', o.item), h('span.qator__meta', h('span', ST[o.st] || o.st)))))))
+          ? h('div.ruyxat', ...D.shop.orders.map(o => h('div.qator', h('span.qator__ikon', ikon('kubok', { o: 20 })), h('span.qator__matn', h('span.qator__nom', o.item), h('span.qator__meta', h('span', ST[o.st] || o.st))))))
           : bosh({ ikonka: 'kubok', nom: 'Buyurtma yo‘q', matn: 'Sovg‘alarni Shop ro‘yxatida coin evaziga buyurtma qilasiz.', amal: tugma('Shop', { href: '/coin/shop' }) }),
       ),
     );

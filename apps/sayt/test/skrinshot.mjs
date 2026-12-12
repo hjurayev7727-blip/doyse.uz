@@ -4,7 +4,7 @@ import { chromium } from 'playwright-core';
 import { mkdirSync } from 'node:fs';
 
 const [BAZA = 'http://localhost:5173', CHIQ = 'skrinshot', KIRGAN = '1'] = process.argv.slice(2);
-const YOLLAR = ['/', '/sertifikat', '/fanlar', '/fanlar/jh', '/fanlar/jh/mavzu/m01', '/dars', '/oyinlar', '/oyinlar/quiz', '/kurslar', '/studiya', '/studiya?tab=kutubxona', '/chat', '/chat/umumiy', '/hammasi', '/profil', '/profil/statistika', '/qidiruv?q=jinoyat', '/kod', '/kirish', '/tariflar', '/sozlamalar', '/yordam', '/yoq-sahifa'];
+const YOLLAR = ['/', '/sertifikat', '/fanlar', '/fanlar/jh', '/dars', '/oyinlar', '/kurslar', '/studiya', '/chat', '/chat/umumiy', '/hammasi', '/kabinet', '/kabinet/natijalar', '/kabinet/vazifalar', '/kabinet/tolovlar', '/kabinet/sozlamalar', '/coin', '/coin/olish', '/coin/yuborish', '/coin/shop', '/coin/bozor', '/coin/auksion', '/coin/sovgalar', '/coin/afsonalar', '/doska/000000', '/doska/222222', '/qidiruv?q=jinoyat', '/kod', '/tariflar', '/yordam', '/yoq-sahifa'];
 const OLCHAM = { telefon: { width: 390, height: 844 }, kompyuter: { width: 1440, height: 900 } };
 mkdirSync(CHIQ, { recursive: true });
 const b = await chromium.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome' });

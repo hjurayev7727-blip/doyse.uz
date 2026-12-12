@@ -133,7 +133,7 @@ export function qobiqYangila(path) {
     a.classList.toggle('faol', faol);
     faol ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
   }
-  el.murojaat.hidden = path.startsWith('/chat/') && innerWidth < 1024; // telefonda suhbat ichida yozish maydonini to'smasin
+  el.murojaat.hidden = path.startsWith('/chat'); // chat ichida yozish maydonini to'smasin (chatning o'zi muloqot joyi)
   foydalanuvchi();
 }
 

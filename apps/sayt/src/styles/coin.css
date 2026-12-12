@@ -425,3 +425,18 @@
 .poyga__top li:nth-child(-n + 3) .poyga__o {
   background: var(--sariq);
 }
+/* Kabinet (12.12 G8, H19) */
+.kabinet .faqat-tel { display: grid; gap: var(--s3); }
+@media (min-width: 1024px) { .kabinet .faqat-tel { display: none; } }
+.qator.kalit { cursor: pointer; }
+.qator.kalit input[role='switch'] {
+  appearance: none; width: 44px; height: 26px; border-radius: 99px; background: var(--chiziq, #d9dce3);
+  position: relative; flex: none; cursor: pointer; transition: background .2s;
+}
+.qator.kalit input[role='switch']::after {
+  content: ''; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff;
+  box-shadow: 0 1px 3px rgb(0 0 0 / .25); transition: transform .2s cubic-bezier(.3, 1.4, .5, 1);
+}
+.qator.kalit input[role='switch']:checked { background: var(--sariq); }
+.qator.kalit input[role='switch']:checked::after { transform: translateX(18px); }
+.qator.kalit input[role='switch']:focus-visible { outline: 2px solid var(--matn); outline-offset: 2px; }

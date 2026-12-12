@@ -158,6 +158,8 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
           h('strong', ikon(tog ? 'tasdiq' : 'yop', { o: 18 }), tanlov < 0 ? 'Vaqt tugadi' : tog ? "To'g'ri!" : "Noto'g'ri"),
           q.e && h('p', q.e),
           q.s && h('p.imt-tahlil__modda', ikon('maqola', { o: 14 }), q.s),
+          // J21: qiyin savolni umumiy chatga — «Do'stdan so'rash»
+          !tog && S.stok && tugma('Do‘stdan so‘rash', { tur: 'oq', kichik: true, ikonka: 'chat', onclick: e => ((e.currentTarget.disabled = true), import('./chat.js').then(m => m.chatgaKarta({ k: 'q', t: q.q, o: q.o || [] }))) }),
         ),
     );
     mount(

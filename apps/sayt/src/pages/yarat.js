@@ -134,7 +134,7 @@ function forma(G) {
   };
 
   // AI yoki Doyse bazasidan to'ldirish
-  const mavzu = h('input.kiritma#yr-mavzu', { placeholder: 'Mavzu: masalan, «Zaruriy mudofaa»', maxlength: 200 });
+  const mavzu = h('input.kiritma#yr-mavzu', { placeholder: 'Mavzu: masalan, «Zaruriy mudofaa»', maxlength: 200, value: query.get('mavzu') || '' });
   const matn = h('textarea.kiritma#yr-matn', { rows: 4, placeholder: 'Yoki o‘z matningizni qo‘ying (ma’ruza, modda matni) — savollar shundan tuziladi', maxlength: 12000 });
   const son = h('select.kiritma#yr-son', { 'aria-label': 'Nechta element' }, [5, 8, 10, 15].map(n => h('option', { value: n, selected: n === 8 }, n + ' ta')));
   const toldir = async src => {
@@ -199,7 +199,7 @@ function forma(G) {
       h('summary', ikon('uchqun', { o: 16 }), h('span', 'Tez to‘ldirish: AI yoki Doyse bazasidan (ixtiyoriy)')),
       h('div.g-ikki', h('label', h('span', 'Mavzu'), mavzu), h('label', h('span', 'Soni'), son)),
       h('label', h('span', 'Matn'), matn),
-      h('div.imt-ball__amal', tugma('AI bilan to‘ldirish', { ikonka: 'uchqun', kichik: true, onclick: () => toldir('ai') }), tugma('Doyse bazasidan', { tur: 'oq', kichik: true, onclick: () => toldir('bank') })),
+      h('div.imt-ball__amal', tugma(S.premium || S.vip || S.ustoz ? 'AI bilan to‘ldirish' : 'AI bilan to‘ldirish · 60 coin', { ikonka: 'uchqun', kichik: true, onclick: () => toldir('ai') }), tugma('Doyse bazasidan', { tur: 'oq', kichik: true, onclick: () => toldir('bank') })),
       h('p.kichik', 'AI — Premium yoki 60 coin. Bazadan — bepul (test turlari uchun).'),
     ),
     ishlar,

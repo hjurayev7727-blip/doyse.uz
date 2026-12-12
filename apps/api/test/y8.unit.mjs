@@ -318,8 +318,13 @@ ok(
     (await c9('y9.say', { stok: U2.stok, img: 'data:image/jpeg;base64,/9j/4AAQ' })).err === 'room',
     'chat: umumiy xonaga rasm yo‘q',
   );
-  ok((await c9('y9.pin', { stok: U2.stok, id })).err === 'room', 'chat: oddiy talaba umumiy xonada pin qilolmaydi');
-  ok(!(await c9('y9.chat', { stok: U2.stok })).canPin, 'chat: canPin yo‘q');
+  // 12.12 (Sultan, J17): qadash/o'chirish — Premium va shaxsiy chatda bepul, qolganlarga 1 coin
+  const pn = await c9('y9.pin', { stok: U2.stok, id });
+  ok(pn.err === 'coins' || pn.ok, 'chat: oddiy talaba pin — faqat coin evaziga ' + JSON.stringify(pn.err));
+  const cv = await c9('y9.chat', { stok: U2.stok });
+  ok(cv.canPin && (cv.modCost === 1 || cv.modCost == null), 'chat: canPin + narx ' + cv.modCost);
+  const dl = await c9('y9.del', { stok: U2.stok, id });
+  ok(dl.err === 'own', 'chat: begona xabarni o‘chira olmaydi');
   const { quietHour, mentions } = await import('../src/y9.mjs');
   const L = [
     { n: 'Vali A.', u: '9101' },

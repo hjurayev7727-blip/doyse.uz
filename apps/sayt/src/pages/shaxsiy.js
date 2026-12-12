@@ -92,7 +92,7 @@ export const QURUVCHI = {
           temaQoy(() => (v === 'avto' ? delete document.documentElement.dataset.tema : (document.documentElement.dataset.tema = v)));
         }, { nom: 'Mavzu' }),
       ),
-      blok('Hisob', { id: 's-his' }, h('div.ruyxat', qator({ url: '/profil', nom: 'Profilim', ikonka: 'profil' }), qator({ url: '/maxfiylik', nom: 'Maxfiylik siyosati', ikonka: 'maqola' }), qator({ url: '/shartlar', nom: 'Foydalanish shartlari', ikonka: 'maqola' }))),
+      blok('Hisob', { id: 's-his' }, h('div.ruyxat', qator({ url: '/kabinet', nom: 'Profilim', ikonka: 'profil' }), qator({ url: '/maxfiylik', nom: 'Maxfiylik siyosati', ikonka: 'maqola' }), qator({ url: '/shartlar', nom: 'Foydalanish shartlari', ikonka: 'maqola' }))),
       tugma('Chiqish', { tur: 'oq', ikonka: 'chiqish', onclick: () => chiqish() }),
     );
   },
@@ -116,7 +116,7 @@ export const QURUVCHI = {
           h('span.kichik', i ? 'oyiga' : 'doim bepul'),
           t.yil > 0 && h('span.kichik', 'Yillik: ' + son(t.yil) + " so'm"),
           h('ul', ...t.L.map(x => h('li', x))),
-          i > 0 && tugma('Tanlash', { href: kirganmi() ? '/tolovlar?tarif=' + t.nom.toLowerCase() : '/kirish?qayt=/tariflar', tur: i === 1 ? 'sariq' : 'oq', keng: true }),
+          i > 0 && tugma('Tanlash', { href: kirganmi() ? '/kabinet/tolovlar?tarif=' + t.nom.toLowerCase() : '/kirish?qayt=/tariflar', tur: i === 1 ? 'sariq' : 'oq', keng: true }),
         ),
       ),
     );

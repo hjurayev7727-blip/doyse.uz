@@ -327,3 +327,16 @@
     text-align: center;
   }
 }
+/* 12.12 H9, H13: Yangi dars — ikki yo'l */
+.g-ikki-yol { display: grid; grid-template-columns: 1fr 1.4fr; gap: 16px; align-items: start; }
+@media (max-width: 1023px) { .g-ikki-yol { grid-template-columns: 1fr; } }
+.g-yol { display: grid; gap: 12px; padding: 18px; border-radius: 20px; background: var(--yuza); box-shadow: var(--soya); min-width: 0; }
+.g-yol .g-forma { box-shadow: none; padding: 0; background: none; }
+.g-yol__bosh { display: flex; gap: 12px; align-items: flex-start; }
+.g-yol__bosh h3 { margin: 0; font-size: 18px; }
+.g-yol__bosh p { margin: 2px 0 0; }
+.g-yol__ik { width: 44px; height: 44px; flex: none; border-radius: 14px; background: #fff1c7; color: #8a6400; display: grid; place-items: center; }
+.g-yol .g-ikki { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+@media (max-width: 599px) { .g-yol .g-ikki { grid-template-columns: 1fr; } }
+.g-bo-sh { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px; border-radius: 14px; background: var(--yuza-2); color: var(--matn-3); font-size: 14px; }
+.g-bo-sh .btn { display: inline-flex; align-items: center; gap: 6px; }

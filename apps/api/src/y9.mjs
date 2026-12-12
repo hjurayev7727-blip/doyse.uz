@@ -328,6 +328,7 @@ async function notify(S, w, tg, key, text) {
   if (!tg || !(await rl(S, 'y9ntf:' + tg + ':' + (await chatTicket(key)), 1, 600))) return;
   const u = await S.db.prepare('SELECT blocked FROM tg_user WHERE tg = ?').bind(tg).first();
   if (u?.blocked) return;
+  if ((await S.get('y9nf_' + tg)) === 0) return; // 12.12 J5: Sozlamalarda o'chirilgan
   await tgApi(S.env, 'sendMessage', {
     chat_id: tg,
     text: '💬 ' + shortName(w.name).name + ': ' + text.slice(0, 120),
@@ -656,6 +657,13 @@ export const PUBLIC_Y9 = {
     if (!w) return { err: 'auth' };
     const key = await roomKey(S, w, b.room);
     return key ? chatView(S, w, key) : fail('room');
+  },
+  // 12.12 J5: chat xabarlari uchun Telegram bot bildirishnomasi (yoqish/o'chirish)
+  async 'y9.ntf'(S, b) {
+    const w = await me(S, b);
+    if (!w?.tg) return { err: 'auth' };
+    if (b.on != null) await S.set('y9nf_' + w.tg, b.on ? 1 : 0);
+    return { ok: 1, on: (await S.get('y9nf_' + w.tg)) !== 0 };
   },
   async 'y9.rooms'(S, b) {
     const w = await me(S, b);

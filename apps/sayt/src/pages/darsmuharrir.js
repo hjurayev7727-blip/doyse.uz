@@ -3,13 +3,14 @@
 // Server o'zgarmaydi: web.dars.list / save / del. Har bosqich mazmuni shu yerda (kazus, metodika, video, taqdimot, javob turlari); doska — /studiya/dars/:id/efir.
 import './darsmuharrir.css';
 import { h, sana, mount } from '../core/dom.js';
-import { api, xatoMatni } from '../core/api.js';
+import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, xato, tugma, xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
-import { TURLAR, OYINLAR, oyinNomi, daqiqa, jamiDaqiqa, darsYasash } from '../core/darsQurish.js';
+import { TURLAR, OYINLAR, oyinNomi, daqiqa, jamiDaqiqa, darsYasash, nomYangila } from '../core/darsQurish.js';
+import { coinYangila } from '../ui/qobiq.js';
 
 const YOL = [
   { nom: 'Bosh', url: '/' },
@@ -24,26 +25,70 @@ export default async function darsMuharrir({ p, query }) {
   const r = await api('web.dars.list', { token: S.token });
   if (r.err) return { title: 'Darslarim', node: h('div.sahifa', sarlavha({ yol: YOL, nom: 'Darslarim' }), xato(r.err, () => location.reload())) };
   if (!p.id) return royxat(r.les || []);
-  const l = (r.les || []).find(x => x.id === p.id);
+  const l = nomYangila((r.les || []).find(x => x.id === p.id));
   if (!l) return (await import('./topilmadi.js')).default();
   const F = await fanlar().catch(() => ({ fans: [] }));
   return muharrir(l, F.fans || []);
 }
 
+/** H12: Studiya «interaktiv» kartasi → shu element qo'shilgan yangi dars. */
+const ELEMENT = {
+  sorov: () => ({ t: 'sorov', name: "Kirish so'rovi", n: 3 }),
+  tekshir: () => ({ t: 'sorov', name: 'Tekshiruv savoli', n: 3 }),
+  yakuniy: () => ({ t: 'sorov', name: 'Yakuniy savol', n: 3 }),
+  kazus: () => ({ t: 'kazus', name: 'Kazus', n: 12 }),
+  notes: () => ({ t: 'notes', name: 'Qoidalar', n: 10 }),
+  video: () => ({ t: 'video', name: 'Video', n: 10 }),
+  taqdim: () => ({ t: 'taqdim', name: 'Taqdimot', n: 15 }),
+  metod: () => ({ t: 'metod', name: 'Metodika', n: 15 }),
+  bulut: () => ({ t: 'bulut', name: "So'z buluti", n: 3, q: '' }),
+  ovoz: () => ({ t: 'ovoz', name: 'Ovoz berish', n: 2, q: '', o: ['Ha', 'Yo‘q'] }),
+  zanjir: () => ({ t: 'zanjir', name: 'Viktorina', n: 10, k: 'quiz' }),
+  blits: () => ({ t: 'zanjir', name: 'Blits turnir', n: 10, k: 'race' }),
+  nazorat: () => ({ t: 'nazorat', name: 'Nazorat testi', n: 10 }),
+  uy: () => ({ t: 'uy', name: 'Uyga vazifa', n: 10 }),
+  sem: () => ({ t: 'sem', name: 'Klassik seminar', n: 1 }),
+};
+const AI_XATO = {
+  coins: 'Coin yetmaydi: AI dars — 100 coin (Premium va ustozlarga bepul).',
+  off: 'AI hozir o‘chiq. Shablondan yig‘ib ko‘ring.',
+  goal: 'Dars maqsadini batafsilroq yozing (kamida 10 belgi).',
+  month: 'Bu oylik AI limiti tugadi.',
+  budget: 'Bu oy AI byudjeti tugadi. Shablondan yig‘ing.',
+  limit: 'Biroz kuting va qayta urining.',
+  ai: 'AI javob bermadi, coin qaytarildi. Qayta urinib ko‘ring.',
+};
+
 async function yangi(q) {
   const set = q.get('set') || '';
-  const kut = h('div.sahifa', sarlavha({ yol: YOL, nom: "Dars yig'ilmoqda" }), h('div.dm-yuk', h('span.dm-aylana'), h('p', 'Mavzu bazasidan savollar, kazus va o‘yinlar olinmoqda…')));
+  const goal = q.get('ai') || '';
+  const el = q.get('el') || '';
+  const kut = h('div.sahifa', sarlavha({ yol: YOL, nom: "Dars yig'ilmoqda" }), h('div.dm-yuk', h('span.dm-aylana'), h('p', goal ? 'AI dars rejasini tuzmoqda, 10–30 soniya…' : 'Mavzu bazasidan savollar, kazus va o‘yinlar olinmoqda…')));
+  const qayt = (nom, matn, ...t) => kut.replaceChildren(sarlavha({ yol: YOL, nom }), xabarnoma(matn, 'xato'), h('div.qator-amal', ...t, tugma('Studiyaga qaytish', { href: '/studiya#st-gen', tur: 'oq' })));
   (async () => {
-    const l = await darsYasash({ set, tpl: q.get('tpl') || 'toliq', n: q.get('n') || '', pre: q.get('pre') || 'Avto' });
-    if (l.err) return kut.replaceChildren(sarlavha({ yol: YOL, nom: "Dars yig'ilmadi" }), xabarnoma(xm(l.err), 'xato'), tugma('Generatorga qaytish', { href: '/studiya#st-gen', tur: 'oq' }));
+    let l;
+    if (el && ELEMENT[el]) l = { nm: 'Yangi dars', set: SET_RE.test(set) ? set : '', fanN: '', tags: [], sg: [ELEMENT[el]()] };
+    else {
+      let sgAI, nom;
+      if (goal) {
+        const a = await api('web.dars.ai', { token: S.token, goal, title: q.get('mavzu') || '' });
+        if (a.err) return qayt('AI dars tuzilmadi', AI_XATO[a.err] || xm(a.err), a.err === 'coins' ? tugma('Coin olish', { href: '/coin/olish' }) : tugma('Shablondan yig‘ish', { href: '/studiya/dars/yangi?set=' + encodeURIComponent(set) + '&tpl=toliq' }));
+        if (a.paid) coinYangila(Math.max(0, (S.tanga || 0) - a.paid));
+        sgAI = a.sg;
+        nom = a.title;
+      }
+      l = await darsYasash({ set, tpl: q.get('tpl') || 'toliq', n: q.get('n') || '', pre: q.get('pre') || 'Avto', sgAI, nom });
+      if (l.err) return qayt("Dars yig'ilmadi", xm(l.err));
+    }
     const F = await fanlar().catch(() => ({ fans: [] }));
-    l.fanN = (F.fans || []).find(f => f.id === set.split('-')[0])?.n || '';
+    l.fanN = (F.fans || []).find(f => f.id === l.set.split('-')[0])?.n || '';
     const r = await api('web.dars.save', { token: S.token, les: l });
-    if (!r.ok) return kut.replaceChildren(sarlavha({ yol: YOL, nom: "Dars saqlanmadi" }), xabarnoma(xm(r.err), 'xato'), tugma('Generatorga qaytish', { href: '/studiya#st-gen', tur: 'oq' }));
+    if (!r.ok) return qayt('Dars saqlanmadi', xm(r.err));
     bor('/studiya/dars/' + r.les.id, { almashtir: true });
   })();
   return { title: "Dars yig'ilmoqda", node: kut };
 }
+const SET_RE = /^[a-z0-9]{1,8}-[a-z0-9_]{1,24}$/;
 
 function royxat(L) {
   const qatorlar = L.map(l =>
@@ -154,7 +199,7 @@ function muharrir(l, fans) {
     sarlavha({ yol: [...YOL, { nom: 'Darslarim', url: '/studiya/darslar' }], nom: l.nm }),
     h(
       'section.dm-bosh',
-      h('div.dm-bosh__chap', nom, meta, holat),
+      h('div.dm-bosh__chap', nom, meta, holat, !l.set && mavzuTanla(l, fans, () => (metaYangila(), saqla()))),
       h(
         'div.dm-bosh__amal',
         tugma('Doskada boshlash', { href: '/studiya/dars/' + encodeURIComponent(l.id) + '/efir', ikonka: 'oyinlar' }),
@@ -273,3 +318,25 @@ const MAZMUN = {
     return [ro, h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => (s.sl.length < 40 ? (s.sl.push({ k: 't', h: '', txt: '' }), saqla(), qayta()) : null) }, ikon('plus', { o: 16 }), h('span', 'Slayd qo‘shish'))];
   },
 };
+
+/** Mavzusiz dars (masalan, interaktiv kartadan): o'yin va savollar olinadigan mavzuni tanlash. */
+function mavzuTanla(l, fans, ozgar) {
+  const mavzu = h('select.kiritma', { 'aria-label': 'Mavzu', disabled: true, onchange: e => ((l.set = e.target.value), (l.fanN = fans.find(f => f.id === l.set.split('-')[0])?.n || ''), ozgar(), (quti.hidden = !!l.set)) }, h('option', { value: '' }, 'Avval fanni tanlang'));
+  const fan = h(
+    'select.kiritma',
+    {
+      'aria-label': 'Fan',
+      onchange: async e => {
+        const R = await apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}));
+        const kor = new Set();
+        const L = (R.list || []).filter(g => g.fan === e.target.value && !kor.has(g.t) && kor.add(g.t));
+        mavzu.replaceChildren(h('option', { value: '' }, L.length ? 'Mavzuni tanlang' : 'Bu fanda mavzu yo‘q'), ...L.map(g => h('option', { value: g.fan + '-' + g.t }, g.title)));
+        mavzu.disabled = !L.length;
+      },
+    },
+    h('option', { value: '' }, 'Fan'),
+    ...fans.filter(f => f.st !== 'soon').map(f => h('option', { value: f.id }, f.n)),
+  );
+  const quti = h('div.dm-mavzu', h('span.kichik', 'Savollar qaysi mavzudan olinsin?'), h('div.dm-mavzu__q', fan, mavzu));
+  return quti;
+}

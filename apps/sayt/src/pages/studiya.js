@@ -49,11 +49,11 @@ const QOLIPLAR = [
 
 /** Interaktiv elementlar (dars ichiga qo'shiladi) — 5 bosqich bo'yicha. */
 const ELEMENTLAR = [
-  { id: 'ochish', nom: 'Ochish', ikon: 'kalendar', L: ['Yo‘qlama QR', 'Isitish so‘rovi', 'Epigraf + kazus'] },
-  { id: 'tush', nom: 'Tushuntirish', ikon: 'fanlar', L: ['Slaydlar (PPTX/PDF)', 'Video-savol', 'Modda popover', 'Algoritm qadamlari'] },
-  { id: 'faol', nom: 'Faollashtirish', ikon: 'tarozi', L: ['Adolat tarozisi', 'Jonli kalkulyator', 'Siz sudyasiz', 'So‘z buluti', 'Rollar', 'Dalillar kartotekasi'] },
-  { id: 'tekshir', nom: 'Tekshirish', ikon: 'vazifa', L: ['Tekshiruv savoli', 'Blits turnir', 'Istalgan o‘yin (23 tur)', 'G‘oliblar + sertifikat'] },
-  { id: 'yakun', nom: 'Yakun', ikon: 'tasdiq', L: ['Xulosa kartochkalari', 'Uyga vazifa', 'Telegram guruhga natija'] },
+  { id: 'ochish', nom: 'Ochish', ikon: 'kalendar', L: [['Kirish so‘rovi', 'sorov'], ['Ovoz berish', 'ovoz'], ['Kazus', 'kazus']] },
+  { id: 'tush', nom: 'Tushuntirish', ikon: 'fanlar', L: [['Slaydlar (taqdimot)', 'taqdim'], ['Video', 'video'], ['Qoidalar doskada', 'notes']] },
+  { id: 'faol', nom: 'Faollashtirish', ikon: 'tarozi', L: [['Metodika: sud, debat, jigsaw', 'metod'], ['So‘z buluti', 'bulut'], ['Klassik seminar', 'sem']] },
+  { id: 'tekshir', nom: 'Tekshirish', ikon: 'vazifa', L: [['Tekshiruv savoli', 'tekshir'], ['Blits turnir', 'blits'], ['Istalgan o‘yin', 'zanjir'], ['Nazorat testi', 'nazorat']] },
+  { id: 'yakun', nom: 'Yakun', ikon: 'tasdiq', L: [['Yakuniy savol', 'yakuniy'], ['Uyga vazifa', 'uy']] },
 ];
 
 const TABLAR = [
@@ -74,6 +74,8 @@ const MANZIL = {
   mening: '/studiya?tab=mening',
   natijalar: '/studiya?tab=natijalar',
 };
+const kir = u => (kirganmi() ? u : '/kirish?qayt=' + encodeURIComponent(u));
+const elUrl = k => kir('/studiya/dars/yangi?el=' + k);
 const oyna = (tur, q = {}) => {
   const u = tur === 'maruza' && q.fan ? '/studiya?format=maruza&fan=' + q.fan + '#st-gen' : MANZIL[tur] || '/studiya';
   return kirganmi() ? u : '/kirish?qayt=' + encodeURIComponent(u);
@@ -110,22 +112,22 @@ export default async function studiya({ query }) {
 
 function yaratish(F, tanlangan, format, fanId) {
   return [
+    yangiDars(F, format, fanId),
     h(
       'section',
-      sekSarlavha('Nima yaratamiz?', { id: 'st-tur' }),
+      sekSarlavha('Yana nima yaratamiz?', { id: 'st-tur' }),
       h(
         'div.st-turlar',
-        ...TURLAR.map(t =>
+        ...TURLAR.filter(t => t.id !== 'dars').map(t =>
           h(
             'a.st-tur',
-            { href: t.id === 'dars' ? '#st-gen' : oyna(t.id), 'aria-current': tanlangan === t.id ? 'true' : null },
+            { href: oyna(t.id), 'aria-current': tanlangan === t.id ? 'true' : null },
             h('img', { src: t.rasm, alt: '', loading: 'lazy', width: 320, height: 180 }),
             h('span.st-tur__matn', h('strong', t.nom), h('span', t.tavsif)),
           ),
         ),
       ),
     ),
-    generator(F, format, fanId),
     h(
       'section',
       sekSarlavha('Tayyor qoliplar', { id: 'st-qol' }),
@@ -140,7 +142,8 @@ function yaratish(F, tanlangan, format, fanId) {
     h(
       'section',
       sekSarlavha('Dars ichidagi interaktivlar', { id: 'st-el' }),
-      h('div.sz-tor', ...ELEMENTLAR.map(e => sohaKartaV({ nom: e.nom, url: '#st-gen', ikon: e.ikon }, e.L.map(n => ({ nom: n, url: '#st-gen' }))))),
+      h('p.st-izoh', 'Elementni bosing — u qo‘shilgan yangi dars muharrirda ochiladi.'),
+      h('div.sz-tor', ...ELEMENTLAR.map(e => sohaKartaV({ nom: e.nom, url: elUrl(e.L[0][1]), ikon: e.ikon }, e.L.map(([n, k]) => ({ nom: n, url: elUrl(k) }))))),
     ),
     h(
       'section.st-maruza',
@@ -185,7 +188,9 @@ function generator(F, boshFormat, boshFan) {
       ...L.map(g => h('option', { value: g.fan + '-' + g.t }, g.title)),
     );
     mavzu.disabled = !L.length;
+    bosh0.replaceChildren(...(L.length ? [] : [aiBosh(F.find(f => f.id === fanId)?.n || '')]));
   };
+  const bosh0 = h('div.g-bosh');
   const fan = h(
     'select.kiritma#g-fan',
     { name: 'fan', required: true, onchange: e => toldir(e.target.value) },
@@ -228,11 +233,11 @@ function generator(F, boshFormat, boshFan) {
         if (!d.set) return mavzu.focus();
         const q = { set: d.set, tpl: FORMAT_QOLIP[d.format] || 'toliq' };
         if (d.format === 'oyinli') Object.assign(q, { n: d.n || '5', pre: d.pre || 'Avto' });
-        location.assign(kirganmi() ? '/studiya/dars/yangi?' + new URLSearchParams(q) : '/kirish?qayt=' + encodeURIComponent('/studiya#st-gen'));
+        location.assign(kir('/studiya/dars/yangi?' + new URLSearchParams(q)));
       },
     },
-    h('fieldset.g-qadam', h('legend', h('span', '1'), 'Mavzu'), h('div.g-ikki', h('label', h('span', 'Fan'), fan), h('label', h('span', 'Mavzu'), mavzu))),
-    h('fieldset.g-qadam', h('legend', h('span', '2'), 'Format'), format, zanjir),
+    h('fieldset.g-qadam', h('legend', h('span', '1'), 'Mavzu'), h('div.g-ikki', h('label', h('span', 'Fan'), fan), h('label', h('span', 'Mavzu'), mavzu)), bosh0),
+    h('fieldset.g-qadam', h('legend', h('span', '2'), 'Shablon'), format, zanjir),
     h(
       'fieldset.g-qadam',
       h('legend', h('span', '3'), 'To‘ldirish'),
@@ -250,7 +255,61 @@ function generator(F, boshFormat, boshFan) {
     toldir(boshFan);
   }
   if (boshFormat) queueMicrotask(() => document.getElementById('st-gen')?.scrollIntoView());
-  return h('section#st-gen', sekSarlavha('Dars generatori', { id: 'st-gen-n' }), forma);
+  return forma;
+}
+
+/** H9: mavzusi yo'q fan — kulrang holat + «AI bilan tuzish» (60 coin, Premium/ustozga bepul). */
+function aiBosh(fanNom) {
+  const tekin = S.premium || S.vip || S.ustoz;
+  return h(
+    'div.g-bo-sh',
+    h('span', 'Bu fanda hali tayyor savol yo‘q. AI mavzu bo‘yicha savollar tuzib beradi.'),
+    h('a.btn.btn--sariq.btn--kichik', { href: kir('/studiya/yarat?tur=quiz&mavzu=' + encodeURIComponent(fanNom)) }, ikon('uchqun', { o: 16 }), tekin ? 'AI bilan tuzish' : 'AI bilan tuzish · 60 coin'),
+  );
+}
+
+/** H13: «Yangi dars» — ikki yo'l yonma-yon: AI bilan (maqsad → web.dars.ai) va Shablondan (generator). Ikkalasi muharrirga olib boradi. */
+function yangiDars(F, format, fanId) {
+  const tekin = S.premium || S.vip || S.ustoz;
+  const mavzu = h('select.kiritma', { name: 'set', disabled: true, 'aria-label': 'Mavzu' }, h('option', { value: '' }, 'Avval fanni tanlang'));
+  const bosh1 = h('div.g-bosh');
+  const fan = h(
+    'select.kiritma',
+    {
+      name: 'fan',
+      'aria-label': 'Fan',
+      onchange: async e => {
+        const R = await apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}));
+        const kor = new Set();
+        const L = (R.list || []).filter(g => g.fan === e.target.value && !kor.has(g.t) && kor.add(g.t));
+        mavzu.replaceChildren(h('option', { value: '' }, L.length ? 'Mavzuni tanlang' : 'Bu fanda mavzu yo‘q'), ...L.map(g => h('option', { value: g.fan + '-' + g.t, 'data-n': g.title }, g.title)));
+        mavzu.disabled = !L.length;
+        bosh1.replaceChildren(...(L.length || !e.target.value ? [] : [aiBosh(F.find(f => f.id === e.target.value)?.n || '')]));
+      },
+    },
+    h('option', { value: '' }, 'Fanni tanlang'),
+    ...F.map(f => h('option', { value: f.id }, f.n)),
+  );
+  const maqsad = h('textarea.kiritma', { name: 'goal', rows: 3, maxlength: 400, required: true, minlength: 10, placeholder: 'Dars maqsadi: masalan, «talabalar zaruriy mudofaa chegaralarini kazusda qo‘llay olsin»', 'aria-label': 'Dars maqsadi' });
+  const ai = h(
+    'form.g-forma.g-yol',
+    {
+      onsubmit: e => {
+        e.preventDefault();
+        if (!mavzu.value) return (mavzu.disabled ? fan : mavzu).focus();
+        const q = { set: mavzu.value, ai: maqsad.value.trim(), mavzu: mavzu.selectedOptions[0]?.dataset.n || '' };
+        location.assign(kir('/studiya/dars/yangi?' + new URLSearchParams(q)));
+      },
+    },
+    h('div.g-yol__bosh', h('span.g-yol__ik', ikon('uchqun', { o: 22 })), h('div', h('h3', 'AI bilan'), h('p.kichik', 'Maqsadni yozing — AI 80 daqiqalik dars rejasini tuzadi, savollar mavzu bazasidan olinadi.'))),
+    h('div.g-ikki', fan, mavzu),
+    bosh1,
+    maqsad,
+    h('button.btn.btn--sariq.g-tugma', { type: 'submit' }, ikon('uchqun', { o: 18 }), h('span', tekin ? 'AI bilan tuzish' : 'AI bilan tuzish · 100 coin')),
+    !tekin && h('p.kichik', 'Premium va ustozlarga bepul. AI xato bersa, coin qaytariladi.'),
+  );
+  const shablon = h('div.g-yol', h('div.g-yol__bosh', h('span.g-yol__ik', ikon('dars', { o: 22 })), h('div', h('h3', 'Shablondan'), h('p.kichik', 'Mavzu va shablonni tanlang — dars bazadan bir bosishda yig‘iladi.'))), generator(F, format, fanId));
+  return h('section#st-gen', sekSarlavha('Yangi dars', { id: 'st-gen-n' }), h('div.g-ikki-yol', ai, shablon));
 }
 
 function mening() {
