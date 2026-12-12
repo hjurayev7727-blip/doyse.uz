@@ -2,6 +2,7 @@
 // Yurgizish: npm run soxta-api (node --import ../api/test/_cfstub.mjs test/soxta-api.mjs)   ·   rol: SOXTA_ROL=mehmon|talaba|ustoz
 const USTCLS = [{ id: 'c1aaaaaa', nom: '3-guruh JH', fan: 'jh', ochiq: 0, kod: 'abc123', on: 1, n: 3, t: 1, avg: 66 }, { id: 'c2bbbbbb', nom: 'Seminar: Konstitutsiya', fan: 'kh', ochiq: 1, kod: 'def456', on: 1, n: 0, t: 0, avg: null }, { id: 'c3cccccc', nom: 'Eski guruh', fan: 'fh', ochiq: 0, kod: 'ghi789', on: 0, n: 7 }];
 import { createServer } from 'node:http';
+import { readFileSync } from 'node:fs';
 
 const ROL = process.env.SOXTA_ROL || 'talaba';
 const PORT = Number(process.env.PORT || 8787);
@@ -67,7 +68,9 @@ const APLUS = {
   'mock.finish': () => ({ ok: 1 }),
 };
 const POST = {
-  'web.kitob.url': b => ({ ok: 1, url: '/api?action=vid&k=kitob/' + b.id + '&e=1&s=x' }),
+  'web.kitob.och': b => ({ ok: 1, n: 170, m: 12, e: 1, s: 'x', belgi: '1234', id: b.id, narx: { nom: 'Davlat va huquq asoslari', pdf: 5000, rangli: 35000, 'oq-qora': 25000 } }),
+  'web.kitob.buy': () => ({ ok: 1, id: 'B123456789', pending: 1, amount: 5000, karta: 'Karta: 8600 0000 0000 0001' }),
+  'web.kitob.bosma': () => ({ ok: 1, id: 'P12345678', jami: 35000 }),
   'm6.fr': () => ({ ok: 1, list: [{ id: 7, name: 'Dilnoza Aliyeva', ini: 'DA', streak: 5, today: 1, xp: 1200, pair: 1 }, { id: 9, name: 'Jasur Karimov', ini: 'JK', streak: 0, today: 0, xp: 640 }] }),
   'y9.rooms': () => ({ ok: 1, rooms: [
     { room: '', title: 'Umumiy chat', last: { n: 'Sardor', t: CHAT.at(-1).t, ts: CHAT.at(-1).ts }, unread: 2 },
@@ -254,6 +257,9 @@ createServer((q, s) => {
       const did = u.searchParams.get('dars');
       if (did) return yoz(did === 'm1d1' || did === 'm1d2' ? { ok: 1, dars: { id: did, nom: did === 'm1d1' ? '1.1. Sun\'iy intellekt va huquq' : '1.2. Shartnoma tuzishda AI', daqiqa: 15, kirish: 'Bu darsda sun\'iy intellekt vositalarini yuridik amaliyotda qanday qo\'llash mumkinligini ko\'rib chiqamiz.\n\nAsosiy e\'tibor — xavfsizlik va mas\'uliyat.', bolimlar: [{ sarlavha: 'Asosiy tushuncha', matn: 'AI vositasi hujjat loyihasini tayyorlaydi, yakuniy qarorni esa yurist qabul qiladi.' }, { sarlavha: 'Amaliy qadamlar', matn: '1) Topshiriqni aniq yozing.\n2) Natijani qonun matni bilan solishtiring.\n3) Maxfiy ma\'lumotni yubormang.' }], namuna: { sarlavha: 'AI ga topshiriq', oldin: 'Shartnoma yozib ber.', keyin: 'Toshkentdagi 2 xonali kvartira uchun 1 yillik ijara shartnomasi loyihasini tuz. FK 535-moddasiga tayan, ijara haqi va kafolat pulini alohida band qil.', izoh: 'Aniq topshiriq — aniq natija.' }, tuzoq: 'AI keltirgan modda raqamlarini har doim Lex.uz da tekshiring.', eslab_qol: ['AI — yordamchi, qaror yuristda', 'Maxfiylikni saqlang'], test: [{ q: 'Yakuniy javobgarlik kimda?', o: ['Yuristda', 'AI dasturida', 'Mijozda', 'Hech kimda'] }, { q: 'AI keltirgan moddani nima qilish kerak?', o: ['Rasmiy manbada tekshirish', 'Darhol ishlatish', 'O\'chirish', 'E\'tibor bermaslik'] }] } } : { err: 'lock' });
       return yoz(k ? { ok: 1, kurs: { kod, nom: k.nom, modullar: [1, 2, 3].map(m => ({ nom: `${m}-modul: ${['Asoslar', 'Amaliyot', 'Murakkab holatlar'][m - 1]}`, darslar: [1, 2, 3].map(d => ({ id: `m${m}d${d}`, nom: `${m}.${d}. Dars mavzusi`, daqiqa: 12 + d * 3 })) })), test_yopiq: 20 } } : { err: 'nf' });
+    }
+    if (a === 'kb') { // kitob sahifasi: sinovda /tmp/tk2/<id>/<p>.jpg bo'lsa o'sha, bo'lmasa 404
+      try { const f = readFileSync('/tmp/tk2/' + u.searchParams.get('id').replace(/[^a-z0-9-]/g, '') + '/' + (+u.searchParams.get('p')) + '.jpg'); s.writeHead(200, { 'content-type': 'image/jpeg' }); return s.end(f); } catch { s.writeHead(404); return s.end(); }
     }
     if (a === 'oyin') { const g = oyinGet(u.searchParams.get('id')); return yoz(g || { err: 'id' }); }
     return yoz({ err: 'unknown' });

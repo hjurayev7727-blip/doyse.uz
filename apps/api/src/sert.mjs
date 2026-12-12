@@ -11,7 +11,7 @@ import { rl, ask } from './sayt4.mjs';
 import { addAct } from './engage.mjs';
 
 export const RASMIY = { y1: 32, y2: 3, o: 10, vaqt: 90 * 60 };
-export const MAVZU = { y: 15, o: 3, soniya: 60 }; // har savolga 1 daqiqa
+export const MAVZU = { y: 400, o: 100, soniya: 60 }; // 12.12 (Sultan): qonun testida bazadagi hamma savol; har savolga 1 daqiqa
 const AI_KUN = 60; // bitta foydalanuvchi (yoki IP) uchun kunlik AI baholash
 const TURLAR = ['y1', 'y2', 'o'];
 const J = (s, d = null) => {

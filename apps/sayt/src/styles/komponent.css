@@ -1362,4 +1362,73 @@ main button > span > strong + small {
   width: 144px;
   height: 206px;
   aspect-ratio: auto;
+
+/* 12.12: kitoblar — my.gov kabi ixcham ro'yxat (kichik muqova + narx + «Sotib olish») */
+.kitob-qator {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--chiziq);
+}
+.kitob-qator:last-child {
+  border-bottom: 0;
+}
+.kitob-qator > .qator {
+  flex: 1;
+  min-width: 0;
+  border-bottom: 0;
+}
+.kitob-qator__muqova {
+  width: 40px;
+  height: 56px;
+  flex: none;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.15);
+}
+.kitob-qator > .qator {
+  gap: 12px;
+  padding-right: 8px;
+}
+.kitob-qator__amal {
+  display: flex;
+  flex: none;
+  gap: 6px;
+  margin-right: 12px;
+}
+.kitob-qator__oqish {
+  padding: 6px 12px;
+  border: 1px solid var(--chiziq);
+  border-radius: var(--r-pill, 999px);
+  background: var(--oq, #fff);
+  color: inherit;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+.kitob-qator__oqish:hover {
+  background: var(--fon, #f4f4f4);
+}
+.kitob-qator__sotib {
+  flex: none;
+  padding: 7px 12px;
+  border-radius: var(--r-pill, 999px);
+  background: var(--sariq);
+  color: #1a1a1a;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.kitob-qator__sotib:hover {
+  filter: brightness(0.95);
+}
+.kitob-qator__oqish {
+  white-space: nowrap;
+}
+@media (max-width: 480px) {
+  .kitob-qator__amal {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
 }

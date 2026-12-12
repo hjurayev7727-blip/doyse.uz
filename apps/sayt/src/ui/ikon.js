@@ -11,7 +11,8 @@ const P = {
   video: 'M4 6h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Zm14 4 4-2.5v9L18 14',
   plus: 'M12 5v14M5 12h14',
   bosh: 'M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z',
-  sertifikat: 'M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12Zm-3.5 4.5L7 22l5-2 5 2-1.5-6.5M12 6.5l1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3z',
+  // 12.12 Sultan: Sertifikat ikonkasi — «A+» belgisi
+  sertifikat: 'M2 20 7.5 4.5 13 20M4.2 14.5h6.6M19 8.5v7M15.5 12h7',
   fanlar: 'M4 19.5V5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2Zm0 0A2 2 0 0 0 6 22h13v-4M8 7h7M8 11h5',
   dars: 'M3 5h18v11H3zM8 21l4-5 4 5M7 9h6M7 12h4',
   yana: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',

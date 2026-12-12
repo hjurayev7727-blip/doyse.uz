@@ -49,11 +49,12 @@ import { PUBLIC_TAQDIM, tqUp, tqGet } from './taqdim.mjs'; // 15.11: interaktiv 
 import { PUBLIC_YENGIL } from './yengil.mjs'; // 15.11: yengilliklar va video savollar   // 14.11 24-poll: Ustoz studiyasi — dars ssenariylari
 import { PUBLIC_DOSYE } from './dosye.mjs'; // 14.11: Talaba «Dosye stoli» — ustoz darsi talaba tomonidan
 import { PUBLIC_AKKURS } from './akkurs.mjs';
+import { PUBLIC_KITOBSOT } from './kitobsot.mjs';
 import { PUBLIC_AKPROG, ADMIN_AKPROG } from './akprog.mjs'; // 12.11 (qaror 26): kurs progressi, yakuniy test, sertifikat, so'rovlar
 import { PUBLIC_AKEXTRA, akStats, akWaitJob } from './akextra.mjs';
 import { PUBLIC_KBWEB } from './kbweb.mjs'; // 13.11: kunlik mukofot — saytga kirgan har kimga   // 13.11 12-poll: kutish ro'yxati, baho, kurs TOP 10
 import { PUBLIC_USTPUL } from './ustpul.mjs';
-import { PUBLIC_VIDEO, vidServe } from './video.mjs';
+import { PUBLIC_VIDEO, vidServe, kbServe } from './video.mjs';
 import { akademiya } from './akademiya.mjs';
 import { Q, loadGroups, GROUPS, isMission } from './game.mjs';
 import { ADMIN_RESULTS, closeStale, semXpRebuild } from './results.mjs';
@@ -141,6 +142,7 @@ const PUBLIC = {
   ...PUBLIC_AKKURS,
   ...PUBLIC_USTPUL,
   ...PUBLIC_VIDEO,
+  ...PUBLIC_KITOBSOT,
   ...PUBLIC_M6,
   ...PUBLIC_AV,
   ...PUBLIC_Y8,
@@ -499,6 +501,7 @@ const app = {
       }
     if ((req.method === 'GET' || req.method === 'HEAD') && u.searchParams.get('action') === 'vid')
       return vidServe(req, env, u); // to'liq video (R2), imzoli havola
+    if (req.method === 'GET' && u.searchParams.get('action') === 'kb') return kbServe(req, env, u); // kitob sahifasi (rasm), imzoli
     if (req.method === 'GET' && u.searchParams.get('action') === 'ak') {
       // Akademiya: kurs/dars matni kv dan, edge keshi 10 daqiqa
       const kod = u.searchParams.get('kod') || '',

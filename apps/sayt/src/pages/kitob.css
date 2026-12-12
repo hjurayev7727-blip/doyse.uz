@@ -1,0 +1,163 @@
+/* Kitob o'qish oynasi (12.12): sahifa rasmlari ketma-ket, ustida xira belgi; yuklab olish yo'q */
+.kb {
+  min-height: 100dvh;
+  background: #ece7da;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.kb-bosh {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px max(16px, env(safe-area-inset-left));
+  background: var(--yuza);
+  box-shadow: var(--soya);
+}
+.kb-nom {
+  flex: 1;
+  display: grid;
+  min-width: 0;
+}
+.kb-nom strong {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.kb-kirit {
+  width: 84px;
+  height: 40px;
+}
+.kb-sahifalar {
+  display: grid;
+  gap: 14px;
+  justify-items: center;
+  padding: 16px 8px 80px;
+}
+.kb-sahifa {
+  position: relative;
+  width: min(100%, 860px);
+  aspect-ratio: 1100 / 1556;
+  margin: 0;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(40, 30, 10, 0.12);
+}
+.kb-sahifa img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+.kb-qatlam {
+  position: absolute;
+  inset: 0;
+  background-image: var(--belgi);
+  background-repeat: repeat;
+}
+.kb-davomi {
+  width: min(100%, 860px);
+  text-align: center;
+}
+@media print {
+  .kb {
+    display: none;
+  }
+}
+/* 12.12: sotib olish — elektron (sayt to'lovi) va bosma buyurtma */
+.kb-davomi {
+  display: grid;
+  gap: 10px;
+}
+.kbs-elektron {
+  display: grid;
+  gap: 6px;
+  margin-top: 4px;
+}
+.kbs-xabar:empty {
+  display: none;
+}
+.kbs-bosma {
+  width: min(100%, 860px);
+  user-select: text;
+}
+.kbs-bosma > summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 4px 0;
+}
+.kbs-bosma > summary::-webkit-details-marker {
+  display: none;
+}
+.kbs-bosma > summary::after {
+  content: '▾';
+  float: right;
+  color: var(--matn-2);
+}
+.kbs-bosma[open] > summary::after {
+  content: '▴';
+}
+.kbs-forma {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+.kbs-turlar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.kbs-tur {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--chiziq);
+  border-radius: 12px;
+  cursor: pointer;
+}
+.kbs-tur span {
+  flex: 1;
+}
+.kbs-tur b {
+  white-space: nowrap;
+}
+.kbs-tur input {
+  accent-color: var(--matn);
+}
+@media (max-width: 560px) {
+  .kbs-tur {
+    flex-wrap: wrap;
+  }
+  .kbs-tur b {
+    flex-basis: 100%;
+    padding-left: 26px;
+  }
+}
+.kbs-bosma > summary .kichik {
+  white-space: nowrap;
+}
+.kbs-tur:has(input:checked) {
+  border-color: var(--sariq);
+  background: var(--sariq-och);
+}
+.kbs-jami {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.1rem;
+}
+.kb-sotib {
+  width: min(100%, 860px);
+}
+.kb-sotib-tugma {
+  flex: none;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--sariq);
+  color: #1a1a1a;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}

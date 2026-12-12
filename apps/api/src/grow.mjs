@@ -9,6 +9,7 @@ import { t } from './i18n.mjs';
 import { learner } from './tg.mjs';
 import { enqueue } from './outbox.mjs';
 import { akRejectNote } from './akkurs.mjs';
+import { kbRejectNote } from './kitobsot.mjs';
 import { vipRejectNote } from './ustpul.mjs';
 import { tgApi } from './outbox.mjs';
 import {
@@ -654,6 +655,7 @@ export async function teacherDecide(S, env, q, ok, id) {
   }
   if (!(await orderCancel(S, o, 'rad etildi (bot)'))) return done('ℹ Allaqachon ko‘rib chiqilgan: ' + o.name);
   if (o.gr === 'ak') akRejectNote(S, o); // Akademiya: sayt foydalanuvchisi tgu da yo'q
+  if (o.gr === 'kb' || o.gr === 'kbb') kbRejectNote(S, o);
   if (o.gr === 'vip') vipRejectNote(S, o);
   const u = await S.db.prepare('SELECT tg, lang FROM tgu WHERE pk = ? AND blocked = 0').bind(o.pk).first();
   if (u) enqueue(S, [msg(u.tg, t(u.lang, 'payRejected'))]);
