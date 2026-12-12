@@ -268,6 +268,7 @@ export function bolimBosh({ nom, izoh, rasm = '/rasm/kampus/bosh.webp', qidiruv 
         ),
       vidjet ? h('div.bb__vid', h('span.bb__vid-nom', vidjet.nom), h('strong', vidjet.qiymat)) : h('span'),
     ),
-    kartalar && kartalar.length > 0 && rasmKartalar(kartalar, { nom: nom + ': tezkor kirish' }),
+    // K9/K12: bo'lim boshida ko'pi bilan 4 ta rasmli karta (telefonda 2×2); qolganlari pastdagi ro'yxatda bor
+    kartalar && kartalar.length > 0 && rasmKartalar(kartalar.slice(0, 4), { nom: nom + ': tezkor kirish' }),
   );
 }

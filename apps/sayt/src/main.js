@@ -12,6 +12,7 @@ import { h, mount } from './core/dom.js';
 import { yol, boshla, bor } from './core/router.js';
 import { S, kuzat, yuklash, tayyorKut } from './core/sessiya.js';
 import { tgBoshlash, orqagaTugma } from './core/tg.js';
+import { ota, zanjir, nomEsla } from './core/orqaga.js';
 import { qobiqYasash, qobiqYangila, foydalanuvchi } from './ui/qobiq.js';
 import { xato, skelet } from './ui/komponent.js';
 import { kirishgaQaytish } from './pages/kirish.js';
@@ -102,7 +103,7 @@ async function chiz(r) {
   const meniki = ++navbat;
   qobiqYangila(r.path);
   document.documentElement.classList.toggle('toliq-ekran', !!r.y?.toliq); // N4: test/o'yin — menyusiz
-  orqagaTugma(!!r.y?.ichki, () => history.back());
+  orqagaTugma(ota(r.path), !!r.y?.toliq); // K3: Telegram «Orqaga» ham saytdagi strelka bilan bir xil ishlaydi
   const yukla = r.y ? r.y.yukla : P.topilmadi;
   asosiy.setAttribute('aria-busy', 'true');
   if (!asosiy.firstChild || asosiy.dataset.yol !== r.path) mount(asosiy, h('div.sahifa', skelet('karta', 3)));
@@ -116,13 +117,33 @@ async function chiz(r) {
     document.title = title ? title + ' — Doyse' : "Doyse — yuristlar uchun ta'lim platformasi";
     if (desc) document.querySelector('meta[name=description]')?.setAttribute('content', desc);
     document.querySelector('link[rel=canonical]')?.setAttribute('href', 'https://doyse.uz' + r.path);
+    nomEsla(r.path + location.search, title);
+    // K6: sahifada o'z non yo'li bo'lmasa — umumiy non yo'li (faqat kompyuterda ko'rinadi, CSS)
+    const z = ota(r.path) && !node.querySelector?.('.nonyol, .bb__yol') ? zanjir(r.path) : [];
+    if (z.length && node.prepend)
+      node.prepend(h('nav.nonyol.nonyol--umumiy', { 'aria-label': "Sahifa yo'li" }, h('ol', ...z.map(y => h('li', h('a', { href: y.url }, y.nom))), title && h('li', h('span', { 'aria-current': 'page' }, title)))));
+    // K13 (12.12, Sultan): faol tab nomi ko'rinib turibdi — tab ichidagi bir xil sarlavha takrorlanmaydi
+    const faolTab = node.querySelector?.('.ichki-tab a.faol')?.textContent.trim().toLowerCase();
+    if (faolTab) for (const s of node.querySelectorAll('h2')) { const t = s.textContent.trim().toLowerCase(); if (t === faolTab || t.startsWith(faolTab + ' ')) s.hidden = true; }
     mount(asosiy, node);
     asosiy.classList.remove('kirdi');
     void asosiy.offsetWidth;
     asosiy.classList.add('kirdi');
     const nishon = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (nishon) nishon.closest('section')?.scrollIntoView({ block: 'start' }) ?? nishon.scrollIntoView();
-    else if (!history.state?.saqla) scrollTo({ top: 0 });
+    else if (r.pop && history.state?.y != null) {
+      // K17: qaytganda o'sha joy; kech yuklanadigan bloklar (kitob muqovalari) joyni siljitmasin — foydalanuvchi o'zi surmaguncha qayta qo'yiladi
+      const y = history.state.y;
+      let tegdi = false;
+      const t = () => (tegdi = true);
+      addEventListener('wheel', t, { once: true, passive: true });
+      addEventListener('touchstart', t, { once: true, passive: true });
+      const qoy = () => meniki === navbat && !tegdi && scrollTo({ top: y });
+      requestAnimationFrame(qoy);
+      setTimeout(qoy, 300);
+      setTimeout(qoy, 800);
+    }
+    else scrollTo({ top: 0 });
   } catch (e) {
     console.error(e);
     if (meniki === navbat) mount(asosiy, xato(navigator.onLine ? 'srv' : 'net', () => chiz(r)));

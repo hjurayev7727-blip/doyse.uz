@@ -1343,3 +1343,94 @@
     text-align: center;
   }
 }
+
+
+/* K9 (12.12, Sultan): bo'lim boshi — my.gov kabi kichik sarlavha + qidiruv; fon rasmi yo'q, rasm faqat kartalarda */
+.bb {
+  background: none;
+  color: var(--matn);
+  padding: 8px 0 0;
+  border-radius: 0;
+  gap: var(--s4);
+}
+.bb::before {
+  display: none;
+}
+.bb__nom h1 {
+  color: var(--matn);
+  font-size: clamp(26px, 2.6vw, 34px);
+}
+.bb__nom p,
+.bb__yol a,
+.bb__yol ol {
+  color: var(--matn-2);
+}
+.bb__vid-nom {
+  border-color: var(--chiziq);
+  color: var(--matn-2);
+}
+.bb__vid strong {
+  color: var(--matn);
+  font-size: 26px;
+}
+.bb__qid {
+  box-shadow: var(--soya-1, 0 1px 3px rgba(0, 0, 0, 0.08));
+}
+@media (max-width: 1023px) {
+  .bb {
+    padding: 4px 0 0;
+  }
+  .bb__nom p {
+    font-size: 14px;
+  }
+}
+
+/* K10 (12.12, Sultan: «faqat sarlavhalar»): izoh matnlari ko'rsatilmaydi — nom, raqamlar va tugmalar qoladi.
+   Bo'sh holat jumlasi (H18), qoidalar (coin-qoida) va progress (n / m) saqlanadi. */
+.bb__nom p,
+.sarlavha__izoh,
+.blok__izoh,
+.st-izoh,
+.g-izoh,
+.st-maruza > p,
+.kitoblar__bosh .kichik,
+.mavzu-bolim__bosh .kichik,
+main .rk small,
+main a > span > strong + small,
+main button > span > strong + small {
+  display: none !important;
+}
+
+/* K12 (12.12): rasmli kartalar gorizontal surilmaydi — to'r: telefonda 2 ustun, kompyuterda keng ustunlar */
+.rk-qator:not(.rk-qator--kichik) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  overflow: visible;
+  scroll-snap-type: none;
+}
+.rk-qator:not(.rk-qator--kichik) .rk {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+}
+@media (max-width: 1023px) {
+  .rk-qator:not(.rk-qator--kichik) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .bb .rk-qator:not(.rk-qator--kichik) .rk {
+    width: 100%;
+    height: auto;
+  }
+}
+/* Bosh sahifa hero'sidagi rasmli kartalar (story qatori) to'rga aylanmaydi — gorizontal qator qoladi (Sultan 12.12 13:09) */
+.uy-hero .rk-qator:not(.rk-qator--kichik) {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+.uy-hero .rk-qator:not(.rk-qator--kichik) .rk {
+  width: 144px;
+  height: 206px;
+  aspect-ratio: auto;
+}

@@ -30,7 +30,8 @@ export function moslash(path) {
 
 export function boshla(fn) {
   ishlovchi = fn;
-  addEventListener('popstate', () => ishla());
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  addEventListener('popstate', () => ishla(true));
   document.addEventListener('click', e => {
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     const a = e.target.closest('a[href]');
@@ -51,16 +52,19 @@ const ichki = p => !STATIK.test(p) && !/\.[a-z0-9]{2,5}$/i.test(p);
 
 export function bor(url, { almashtir = false, jim = false, qayta = false } = {}) {
   if (!qayta && url === location.pathname + location.search + location.hash) return;
-  history[almashtir ? 'replaceState' : 'pushState'](null, '', url);
+  // K17: joriy sahifaning surilgan joyi saqlanadi; dy — ilova ichida yurilgan qadamlar (orqaga tugmasi uchun)
+  const st = history.state || {};
+  if (!almashtir) history.replaceState({ ...st, y: scrollY }, '');
+  history[almashtir ? 'replaceState' : 'pushState']({ dy: (st.dy || 0) + (almashtir ? 0 : 1) }, '', url);
   if (!jim) ishla(); // jim: faqat manzil satri yangilanadi (masalan, qidiruv so'zi)
 }
 
 export const orqaga = () => (history.length > 1 ? history.back() : bor('/'));
 
-function ishla() {
+function ishla(pop = false) {
   const path = location.pathname;
   const m = moslash(path);
-  joriy = { path, query: new URLSearchParams(location.search), ...(m || { y: null, p: {} }) };
+  joriy = { path, pop, query: new URLSearchParams(location.search), ...(m || { y: null, p: {} }) };
   ishlovchi?.(joriy);
 }
 

@@ -187,3 +187,17 @@
   flex-wrap: wrap;
   gap: var(--s2);
 }
+/* K11: Mashq tabida rejim tugmalari ko'p — qatorga sig'masa keyingi qatorga o'tadi */
+.mavzu__matn {
+  flex: 1;
+  min-width: 0;
+}
+.mavzu__amal {
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+@media (max-width: 719px) {
+  .mavzu__amal .btn {
+    flex: 1 1 40%;
+  }
+}

@@ -406,3 +406,13 @@
 .uy > .kitoblar .kitob__matn { display: grid; gap: 2px; }
 @media (max-width: 767px) { .uy > .kitoblar .kitoblar__qator { grid-template-columns: 1fr; gap: 8px; } }
 @media (max-width: 1023px) { .bugun + .uy-vid { margin-top: 0; } }
+/* 12.12 13:09: hero qaytdi — «Bugungi ishingiz» uning ostida ixcham (rasm va kun hero'da bor, takrorlanmaydi) */
+.uy .bugun {
+  margin-top: var(--s4);
+}
+.uy .bugun__ong {
+  display: none;
+}
+.uy .bugun {
+  grid-template-columns: minmax(0, 1fr);
+}

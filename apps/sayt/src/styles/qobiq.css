@@ -667,3 +667,82 @@
 .toliq-ekran body {
   padding: 0 !important;
 }
+
+/* K1/K6 (12.12): orqaga strelkasi — ichki sahifalarda tepada chapda, ota bo'lim nomi bilan */
+.yuqori__orqaga {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  padding: 0 12px 0 6px;
+  border-radius: 14px;
+  color: var(--matn);
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  white-space: nowrap;
+  max-width: 50vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.yuqori__orqaga[hidden] {
+  display: none;
+}
+.yuqori__orqaga:hover {
+  background: color-mix(in srgb, var(--matn) 6%, transparent);
+}
+.yuqori__orqaga span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (max-width: 1023px) {
+  .ichkarida .yuqori__menyu,
+  .ichkarida .yuqori__logo {
+    display: none !important;
+  }
+  .ichkarida .yuqori__orqaga {
+    margin-right: auto;
+  }
+}
+@media (min-width: 1024px) {
+  .yuqori__orqaga {
+    border: 1px solid var(--chiziq);
+    background: color-mix(in srgb, var(--yuza) 88%, transparent);
+    height: 46px;
+  }
+}
+
+/* K16 (12.12): ichki sahifada (strelka chiqqan joyda) pastki tablar yashiriladi — joy ko'payadi, qaytish strelka orqali */
+@media (max-width: 1023px) {
+  .ichkarida .tablar {
+    display: none;
+  }
+  .ichkarida .murojaat {
+    bottom: calc(20px + env(safe-area-inset-bottom));
+  }
+  .ichkarida .sahna {
+    padding-bottom: calc(96px + env(safe-area-inset-bottom));
+  }
+}
+
+/* 12.12 13:16 (Sultan: «Chat bilan Murojaat bir xil»): telefonda ham yozuvli — naushnik + «Murojaat», surilganda faqat belgi */
+@media (max-width: 1023px) {
+  .murojaat {
+    width: auto;
+    padding: 0 16px 0 14px;
+    gap: 8px;
+    justify-content: flex-start;
+  }
+  .murojaat__matn {
+    display: inline;
+    font-size: 14px;
+  }
+  .aylangan .murojaat {
+    padding: 0;
+    width: 48px;
+    justify-content: center;
+  }
+  .aylangan .murojaat__matn {
+    display: none;
+  }
+}

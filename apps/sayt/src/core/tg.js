@@ -44,11 +44,20 @@ function temaQo() {
 
 export const initData = () => WA?.initData || '';
 
-/** X9 (11.12.2026): Telegram ichida ham faqat saytning o'z tugmalari — Telegram «Orqaga» (BackButton) va MainButton ishlatilmaydi. */
-export function orqagaTugma() {
+/** K3 (12.12, X9 o'rniga): Telegram «Orqaga» tugmasi ichki sahifalarda ko'rinadi va saytdagi strelka bilan bir xil ishlaydi.
+ *  K8: test/o'yin ekranida (toliq) avval «Chiqasizmi?» so'raladi. MainButton ishlatilmaydi. */
+let bosildi = null;
+export function orqagaTugma(otaYol, toliq) {
   try {
-    WA?.BackButton?.hide();
     WA?.MainButton?.hide();
+    const B = WA?.BackButton;
+    if (!B) return;
+    if (bosildi) B.offClick(bosildi);
+    bosildi = null;
+    if (!otaYol && !toliq) return B.hide();
+    bosildi = () => import('./orqaga.js').then(m => (toliq ? m.chiqishSora(m.orqagaQayt) : m.orqagaQayt()));
+    B.onClick(bosildi);
+    B.show();
   } catch {}
 }
 
