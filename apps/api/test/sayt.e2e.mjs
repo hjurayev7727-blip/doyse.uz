@@ -1016,7 +1016,8 @@ ok(
 {
   const dec = u => {
     try {
-      return atob(String(u).split('/').pop());
+      // base64 ichida «/» bo'lishi mumkin — domendan keyingi hammasi olinadi (ilgari tasodifan yiqilardi)
+      return atob(String(u).replace(/^https?:\/\/[^/]+\//, ''));
     } catch {
       return '';
     }

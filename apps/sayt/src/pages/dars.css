@@ -63,3 +63,26 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* S43 (12.12): hafta tasmasi */
+.dars-hafta { padding: 12px; }
+.dars-hafta ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
+.dars-hafta li { display: grid; gap: 2px; padding: 8px 0; border-radius: 12px; font-size: 13px; }
+.dars-hafta li strong { font-size: 17px; }
+.dars-hafta li.bugun { background: var(--sariq, #ffd60a); color: #1a1a1a; }
+.dars-hafta li.otgan { opacity: .5; }
+.dars-hafta__nuqta { display: flex; justify-content: center; gap: 3px; min-height: 8px; }
+.dars-hafta i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; }
+.dars-hafta i.dars { background: #0e7c66; }
+.dars-hafta i.vaz { background: #e5484d; }
+.dars-hafta p { margin: 8px 0 0; text-align: center; }
+/* S52: vazifa kartasi */
+.vz-tor { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.vz-karta { display: grid; gap: 6px; padding: 14px; color: inherit; text-decoration: none; border-left: 4px solid var(--sariq, #ffd60a); }
+.vz-karta__bosh { display: flex; gap: 8px; justify-content: space-between; align-items: flex-start; }
+.vz-karta__muddat { font-size: 13px; font-weight: 600; }
+.vz-karta.yaqin { border-left-color: #e5484d; }
+.vz-karta.yaqin .vz-karta__muddat { color: #e5484d; }
+.dl-qator { display: flex; gap: 10px; align-items: center; }
+.dl-qator .qator__matn { flex: 1; min-width: 0; }
+.dars-rol { margin-bottom: 12px; }

@@ -359,10 +359,11 @@ async function ugResult(S, g, tg, name, ok, n) {
 export async function gameMeta(S, gid) {
   if (gid.startsWith('u-')) {
     const g = await S.get('ug_' + uid(gid));
-    return g ? { gid, title: g.title, type: g.type } : null;
+    // S52 (12.12): vazifa kartasida savollar soni
+    return g ? { gid, title: g.title, type: g.type, nq: (g.items || g.pairs || g.q || []).length || 0 } : null;
   }
   const g = oyinList().find(x => x.id === gid);
-  return g ? { gid, title: g.title, type: g.type } : null;
+  return g ? { gid, title: g.title, type: g.type, nq: g.n || 0 } : null;
 }
 // 14-poll 3-bosqich: topshiriq kaliti — universitet guruhi (gr) yoki ustoz sinfi ('c' + sinf id, src/sinf.mjs)
 // 14.11: 'r' + dars o'tkazilishi (dars.mjs) — vazifa shu darsda qatnashganlarga beriladi (drj_<tg>)
@@ -959,6 +960,7 @@ export const PUBLIC_SAYT3 = {
           type: t.type,
           until: t.until,
           by: t.by,
+          nq: t.nq || 0,
           open: t.until > now() ? 1 : 0,
           best: p ? p.best : null,
           n: p?.n || 0,

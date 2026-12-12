@@ -386,22 +386,62 @@ function aplusKabinet(G) {
   );
 }
 
+/** S51 (12.12): ustoz ro'yxatlarida ismdan emoji va bezak belgilari olinadi (chatda o'zgarmaydi). */
+const toza = n =>
+  String(n || '')
+    .replace(/[\p{Extended_Pictographic}\p{So}\u200d\ufe0f★☆✓✔✨|•·_~*=+#@^<>[\]{}()]/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim() || String(n || '');
+
 async function aplusGuruh(id) {
   const r = await api('web.aplus', { token: S.token, x: 'dars.teacher', group: Number(id) });
-  if (r.err) return sahifa('A+ guruh', null, r.err === 'not_teacher' ? bosh({ ikonka: 'odamlar', nom: 'Guruh topilmadi', matn: 'Bu guruh sizga biriktirilmagan.', amal: tugma('Kabinetga qaytish', { href: '/ustoz', tur: 'oq' }) }) : xato(r.err));
+  const YD = [{ nom: 'Dars', url: '/dars' }]; // S45: guruh sahifasi Dars ichida
+  if (r.err) return sahifa('A+ guruh', null, r.err === 'not_teacher' ? bosh({ ikonka: 'odamlar', nom: 'Guruh topilmadi', matn: 'Bu guruh sizga biriktirilmagan.', amal: tugma('Darsga qaytish', { href: '/dars', tur: 'oq' }) }) : xato(r.err));
   const g = r.group || {};
   const R = r.report || {};
+  const a = (r.members || []).length;
+  // S46: qarzdorlar — bitta o'quvchi bitta qator «N ta qarz» + Eslatish
+  const qarz = new Map();
+  for (const d of r.debts || []) qarz.set(d.name, [...(qarz.get(d.name) || []), d.title]);
+  const eslat = async (e, full_name) => {
+    const b = e.currentTarget;
+    b.disabled = true;
+    const x = await api('web.aplus', { token: S.token, x: 'dars.remind', group: Number(id), full_name });
+    b.textContent = x?.ok ? (x.sent ? 'Yuborildi ✓' : 'Bugun yuborilgan') : 'Yuborilmadi';
+  };
+  // S48: 4 ta aniq ko'rsatkich, bitta manba (A+ hisoboti)
+  const vazFoiz = R.assignments7 && a ? Math.min(100, Math.round((R.done7 / (R.assignments7 * a)) * 100)) : null;
+  const kp = (q, n, izoh) => h('div.karta', h('strong', q), h('span', n), izoh ? h('small.kichik', izoh) : null);
+  // S50: materiallar — hafta kalendari, bugungi tepada
+  const bugun = r.today || '';
+  const mat = [...(r.materials || [])].sort((x, y) => (x.day === bugun ? -1 : y.day === bugun ? 1 : x.day >= bugun && y.day < bugun ? -1 : y.day >= bugun && x.day < bugun ? 1 : x.day.localeCompare(y.day)));
+  const kutil = (r.requests || []).filter(x => x.status === 'pending');
   return {
     title: g.name || 'A+ guruh',
     node: h(
       'div.sahifa',
-      sarlavha({ yol: YOL, nom: g.name || 'A+ guruh', izoh: 'A+ Huquq guruhi · ' + (r.today_label || '') }),
-      h('div.jl-kp', h('div.karta', h('strong', (r.members || []).length), h('span', 'a’zo')), h('div.karta', h('strong', R.active7 ?? '—'), h('span', '7 kunda faol')), h('div.karta', h('strong', R.done7 ?? '—'), h('span', 'bajarilgan')), h('div.karta', h('strong', R.avg != null ? R.avg + '%' : '—'), h('span', 'o‘rtacha ball'))),
-      (r.debts || []).length > 0 && blok('Qarzdorlar', { id: 'ap-q', izoh: r.debts.length + ' ta topshiriq bajarilmagan' }, h('div.ruyxat', r.debts.slice(0, 20).map(d => qator({ nom: d.name, izoh: d.title, ikonka: 'soat' })))),
-      blok('Talabalar', { id: 'ap-t' }, (r.members || []).length ? h('div.ruyxat', r.members.map(m => qator({ nom: m.name, izoh: [m.done != null ? m.done + ' bajardi' : '', m.avg != null ? 'o‘rtacha ' + m.avg + '%' : '', m.paid_until ? 'to‘lov ' + m.paid_until.slice(0, 10) + ' gacha' : ''].filter(Boolean).join(' · '), ikonka: 'profil' }))) : bosh({ ikonka: 'odamlar', nom: 'Hali a’zo yo‘q' })),
-      (r.rating || []).length > 0 && blok('Haftalik reyting', { id: 'ap-r' }, h('div.ruyxat', r.rating.slice(0, 10).map(x => qator({ nom: x.place + '. ' + x.name, izoh: x.total + ' ball', ikonka: 'kubok' })))),
-      (r.materials || []).length > 0 && blok('Materiallar', { id: 'ap-m' }, h('div.ruyxat', r.materials.map(m => qator({ nom: m.topic || m.label, izoh: m.label, ikonka: 'maqola' })))),
-      (r.requests || []).length > 0 && blok('Arizalar', { id: 'ap-a' }, h('div.ruyxat', r.requests.map(x => qator({ nom: x.full_name, izoh: x.status === 'pending' ? 'Kutmoqda' : x.status === 'approved' ? 'Qabul qilingan' : x.status, ikonka: 'odamlar' })))),
+      sarlavha({ yol: YD, nom: g.name || 'A+ guruh', izoh: 'A+ Huquq guruhi · ' + (r.today_label || '') }),
+      h('div.jl-kp', kp(R.active7 != null ? R.active7 + ' / ' + a : '—', 'faol a’zo', '7 kunda'), kp(vazFoiz != null ? vazFoiz + '%' : '—', 'vazifa bajarilishi', 'shu hafta'), kp(R.avg != null ? R.avg + '%' : '—', 'o‘rtacha ball'), kp(R.expiring ?? 0, 'to‘lovi tugayapti', '7 kun ichida')),
+      // S47: guruh amallari
+      h(
+        'div.ug-amal',
+        tugma('Vazifa berish', { ikonka: 'vazifa', href: '/studiya?guruh=ap' + id }),
+        tugma('Eslatish', { ikonka: 'soat', tur: 'oq', onclick: e => eslat(e) }),
+        tugma('Yozish', { ikonka: 'chat', tur: 'oq', href: '/chat' }),
+      ),
+      qarz.size > 0 &&
+        blok(
+          'Qarzdorlar',
+          { id: 'ap-q', izoh: qarz.size + ' o‘quvchi' },
+          h(
+            'div.ruyxat',
+            [...qarz].map(([n, L]) => h('div.qator.ug-qarz', h('span.qator__matn', h('strong', toza(n)), h('small', L.slice(0, 2).join(' · ') + (L.length > 2 ? ' …' : ''))), h('span.belgi.belgi--xato', L.length + ' ta qarz'), h('button.oy-xato__bor', { type: 'button', onclick: e => eslat(e, n) }, 'Eslatish'))),
+          ),
+        ),
+      kutil.length > 0 && blok('Arizalar', { id: 'ap-a', izoh: kutil.length + ' ta kutmoqda' }, h('div.ruyxat', kutil.map(x => qator({ url: 'https://huquq.doyse.uz/admin/sorovlar', nom: toza(x.full_name), izoh: 'Kutmoqda · ' + sana(x.created_at) + ' · to‘lov tekshiriladi', ikonka: 'odamlar', belgi: 'Ko‘rib chiqish' })))),
+      blok('Talabalar', { id: 'ap-t' }, a ? h('div.ruyxat', r.members.map(m => qator({ nom: toza(m.name), izoh: [m.done != null ? m.done + ' bajardi' : '', m.avg != null ? 'o‘rtacha ' + m.avg + '%' : '', m.paid_until ? 'to‘lov ' + m.paid_until.slice(0, 10) + ' gacha' : ''].filter(Boolean).join(' · '), ikonka: 'profil' }))) : bosh({ ikonka: 'odamlar', nom: 'Hali a’zo yo‘q' })),
+      (r.rating || []).length > 0 && blok('Haftalik reyting', { id: 'ap-r' }, h('div.ruyxat', r.rating.slice(0, 10).map(x => qator({ nom: x.place + '. ' + toza(x.name), izoh: x.total + ' ball', ikonka: 'kubok' })))),
+      mat.length > 0 && blok('Materiallar', { id: 'ap-m', izoh: 'Hafta kalendari' }, h('div.ug-kalendar', mat.map(m => h('div.karta.ug-kun', { class: m.day === bugun ? 'bugun' : '' }, h('span.belgi', m.day === bugun ? 'Bugun' : m.label), h('strong', m.topic || 'Mavzu'), (m.files || []).length ? h('small.kichik', m.files.length + ' ta fayl') : null)))),
     ),
   };
 }

@@ -27,6 +27,7 @@ const MAXSUS = [
   [/^\/studiya\//, () => '/studiya'],
   [/^\/(oyin|duel|musobaqa|kartochka|kazus|u)(\/|$)/, () => '/oyinlar'],
   [/^\/(notes|dosye)(\/|$)/, () => '/fanlar'],
+  [/^\/ustoz\/aplus\//, () => '/dars'], // S45 (12.12): guruh sahifasi Dars ichida
   [/^\/(ustoz\/|sinf\/)/, () => '/ustoz'],
   [/^\/chat\/.+/, () => '/chat'],
   [/^\/(kabinet|coin)\/.+/, m => '/' + m[1]],
