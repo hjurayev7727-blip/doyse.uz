@@ -2,7 +2,6 @@
 // Bosqichlar ketma-ket: o'yin/so'rov — zanjir xonasi (/doska/:kod?dars=), nazorat va seminar — savol-javob xonasi,
 // kazus (ovoz: Ayblov/Himoya), metodika, video, qoidalar, taqdimot (slayd + savol), javob turlari (ochiq, ovoz, bulut, belgi, jadval).
 // Talabalar bitta kod bilan telefonda ulanadi (/jonli/:kod). Server o'zgarmaydi: web.dars.list/live/ans/muhr/votes/hw/del, web.live.new, live.state.
-import { ushlab } from '../core/harakat.js';
 import './darsmuharrir.css';
 import './imtihon.css';
 import './jonli.css';
@@ -86,10 +85,11 @@ function doska(l, EF) {
   }
 
   async function xona(o) {
-    const r = await api('web.live.new', { token: S.token, stok: S.stok, teams: 0, ...o });
+    // S1 (12.12): butun dars — bitta PIN: oldingi xona kodi qayta ishlatiladi, talabalar chiqib ketmaydi
+    const r = await api('web.live.new', { token: S.token, stok: S.stok, teams: EF.jamoa || 0, code: EF.codes.at(-1) || '', ...o });
     if (!r.ok) return (ayt(xatoMatni(r.err) || 'Xona ochilmadi.'), null);
     EF.code = r.code;
-    EF.codes = [...EF.codes, r.code];
+    if (!EF.codes.includes(r.code)) EF.codes = [...EF.codes, r.code];
     await liveSet(EF);
     return r.code;
   }
@@ -142,10 +142,8 @@ function doska(l, EF) {
   }
 
   async function yakunla(tasdiqlangan) {
-    if (!tasdiqlangan && EF.i < l.sg.length - 1 && !EF.tasdiq) {
-      EF.tasdiq = 1;
-      return ayt('Qolgan bosqichlar o‘tkazib yuboriladi. Yakunlash uchun yana bosing.');
-    }
+    // S11 (12.12): Yakunlash — tasdiq oynasi, keyin natijalar sahifasi
+    if (!tasdiqlangan && !confirm(EF.i < l.sg.length - 1 ? 'Darsni yakunlaysizmi? Qolgan ' + (l.sg.length - 1 - EF.i) + ' ta bosqich o‘tkazib yuboriladi.' : 'Darsni yakunlaysizmi?')) return;
     const r = await api('web.dars.live', { token: S.token, id: EF.id, end: 1, codes: EF.codes });
     if (!r.ok) return ayt('Yakunlanmadi: ' + xatoMatni(r.err));
     const run = r.run;
@@ -158,7 +156,8 @@ function doska(l, EF) {
   }
 
   /* ---- bosqich ko'rinishlari ---- */
-  const kodQuti = () => (EF.code ? h('div.ef-kod', h('span', 'Telefonda: ', h('strong', location.host + '/kod')), h('b', EF.code.slice(0, 3) + ' ' + EF.code.slice(3))) : tugma('Telefonlarni ulash', { tur: 'oq', kichik: true, ikonka: 'qr', onclick: pult }));
+  // S1: dars PIN i bitta — bosqichlar orasida ham ko'rinib turadi
+  const kodQuti = (c = EF.code || EF.codes.at(-1)) => (c ? h('div.ef-kod', h('span', 'Telefonda: ', h('strong', location.host + '/kod')), h('b', c.slice(0, 3) + ' ' + c.slice(3))) : tugma('Telefonlarni ulash', { tur: 'oq', kichik: true, ikonka: 'qr', onclick: pult }));
   const katta = (nom, izoh, ...q) => h('section.ef-katta', h('h1', nom), izoh ? h('p.ef-izoh', izoh) : null, ...q);
 
   const KORINISH = {
@@ -311,7 +310,9 @@ function doska(l, EF) {
       h('div.ef-sar__nom', h('small', EF.i + 1 + ' / ' + l.sg.length + ' · ' + (TURLAR[x.t]?.[0] || x.t)), h('strong', l.nm)),
       timed() ? h('div.ef-soat-q', soat, tugma(EF.run ? 'Pauza' : 'Taymer', { tur: 'oq', kichik: true, onclick: () => ((EF.run = !EF.run), EF.run && (EF.t0 = Date.now()), chiz()) })) : null,
       tugma('To‘liq ekran', { tur: 'oq', kichik: true, onclick: () => (document.fullscreenElement ? document.exitFullscreen() : ildiz.requestFullscreen?.()) }),
-      oxirgi ? null : ushlab(tugma('Yakunlash', { tur: 'oq', kichik: true }), () => yakunla(true), { matn: 'Qolgan bosqichlar o‘tkazib yuboriladi — bosib turing' }),
+      // S15 (12.12): jamoa rejimi — ustoz tanlasa (keyingi o'yin xonasidan)
+      h('label.ef-jamoa', h('span', 'Jamoa'), h('select.kiritma.kiritma--kichik', { 'aria-label': 'Jamoa rejimi', onchange: e => (EF.jamoa = Number(e.target.value)) }, [0, 2, 3, 4].map(n => h('option', { value: n, selected: (EF.jamoa || 0) === n }, n ? n + ' jamoa' : 'Yo‘q')))),
+      oxirgi ? null : tugma('Yakunlash', { tur: 'oq', kichik: true, onclick: () => yakunla(false) }),
     );
     soat.textContent = qoldi();
     mount(rels, l.sg.map((y, i) => h('button.ef-rel' + (i === EF.i ? '.ef-rel--faol' : i < EF.i ? '.ef-rel--otdi' : ''), { type: 'button', 'aria-current': i === EF.i ? 'step' : null, onclick: () => go(i) }, h('span', String(i + 1)), h('b', y.name))));

@@ -1596,3 +1596,31 @@ dialog.kod-oyna::backdrop { background: rgba(16, 24, 40, 0.45); }
   background: #e8f4fd;
   color: #229ed9;
 }
+
+/* S13 (12.12): PIN — 6 ta alohida katak, markazda */
+.kod-kataklar {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 56px));
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+.kod-katak {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border: 2px solid var(--chiziq);
+  border-radius: var(--r-xs);
+  background: var(--yuza);
+  color: var(--matn);
+  font: 700 28px/1 var(--f-sarlavha);
+  text-align: center;
+  padding: 0;
+}
+.kod-katak:focus {
+  outline: none;
+  border-color: var(--sariq);
+  box-shadow: 0 0 0 3px var(--sariq-och);
+}
+.kod-kataklar:nth-child(n) + .btn {
+  width: 100%;
+}

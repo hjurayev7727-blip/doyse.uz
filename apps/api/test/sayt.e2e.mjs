@@ -675,6 +675,23 @@ const s1 = await A({ a: 'live.state', code: lv.code, pid: p1.pid });
 ok(s1.ph === 'rev' && s1.q.c === 1 && s1.me.s > 0 && s1.board[0].n === 'Ali Valiyev', 'ochish + reyting', s1);
 for (let i = 0; i < 6; i++) await A({ a: 'web.live.next', token: ST, code: lv.code });
 ok((await A({ a: 'live.state', code: lv.code })).ph === 'end', 'yakun');
+// S1/S3/S4 (12.12): bitta dars — bitta PIN (kod qayta ishlatiladi, o'yinchi qoladi); avto rejim; javobdan keyin to'g'ri/xato darhol
+{
+  const r = await A({ a: 'web.live.new', token: ST, gid: 'u-' + ids.quiz }),
+    a = await A({ a: 'live.join', code: r.code, name: 'Bir Pin' });
+  const r2 = await A({ a: 'web.live.new', token: ST, gid: 'u-' + ids.quiz, code: r.code });
+  ok(r2.ok && r2.code === r.code && r2.qayta === 1, 'S1: kod qayta ishlatildi', r2);
+  const s = await A({ a: 'live.state', code: r.code, pid: a.pid });
+  ok(s.ph === 'q' && s.auto === 1 && s.me, 'S1: o‘yinchi xonada qoldi, birinchi savol darhol', s);
+  const j = await A({ a: 'live.ans', code: r.code, pid: a.pid, j: 1 });
+  ok(j.ok && j.right === 1 && j.s > 0, 'S4: to‘g‘ri javob darhol', j);
+  const h = await A({ a: 'live.state', code: r.code, host: 1, token: ST });
+  ok(h.ph === 'rev' && h.revEnds > 0, 'S3: hamma javob berdi — avtomatik ochildi', h.ph);
+  ok(
+    (await A({ a: 'web.live.new', token: S1, gid: 'u-' + ids.quiz, code: r.code })).code !== r.code,
+    'S1: begona ustoz kodni ololmaydi',
+  );
+}
 // 13.11 4-poll: kuchaytirgich, aniqlik, ilovadan chiqish, yakuniy hisobot
 {
   const r = await A({ a: 'web.live.new', token: ST, gid: 'u-' + ids.quiz }),

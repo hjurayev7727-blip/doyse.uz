@@ -46,7 +46,43 @@ export function kodForma({ ixcham = false, qiymat = '' } = {}) {
     izoh.dataset.holat = holat;
     izoh.textContent = !v ? '' : k.tur === 'jonli' ? "Jonli o'yin kodi ✓" : k.tur ? 'Seminar kodi ✓' : '';
   };
-  return h(
+  // S13 (12.12): 6 ta alohida katak — yozganda keyingisiga o'tadi, o'chirganda orqaga, nusxa (paste) hammasiga tarqaladi
+  let kataklar = null;
+  if (!ixcham) {
+    const yoz = () => {
+      inp.value = kataklar.map(k => k.value).join('');
+      jonli();
+      if (/^\d{6}$/.test(inp.value)) forma.requestSubmit();
+    };
+    const tarqat = (v, dan = 0) => {
+      const c = String(v).toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6 - dan);
+      [...c].forEach((x, i) => (kataklar[dan + i].value = x));
+      kataklar[Math.min(5, dan + c.length)].focus();
+      yoz();
+    };
+    kataklar = Array.from({ length: 6 }, (_, i) =>
+      h('input.kod-katak', {
+        inputmode: 'numeric',
+        maxlength: 1,
+        autocomplete: i ? 'off' : 'one-time-code',
+        'aria-label': i + 1 + '-belgi',
+        oninput: e => {
+          const v = e.target.value;
+          if (v.length > 1) return tarqat(v, i);
+          e.target.value = v.toUpperCase().replace(/[^A-Z0-9]/g, '');
+          if (e.target.value && i < 5) kataklar[i + 1].focus();
+          yoz();
+        },
+        onkeydown: e => {
+          if (e.key === 'Backspace' && !e.target.value && i > 0) (kataklar[i - 1].focus(), (kataklar[i - 1].value = ''), yoz());
+        },
+        onpaste: e => (e.preventDefault(), tarqat(e.clipboardData.getData('text'), i)),
+      }),
+    );
+    if (qiymat) setTimeout(() => tarqat(qiymat, 0));
+    inp.hidden = true;
+  }
+  const forma = h(
     'form.kod-forma',
     {
       class: ixcham ? 'kod-forma--ixcham' : '',
@@ -57,7 +93,7 @@ export function kodForma({ ixcham = false, qiymat = '' } = {}) {
           inp.dataset.holat = 'xato';
           xatoEl.textContent = m;
           xatoEl.hidden = false;
-          inp.focus();
+          (kataklar?.[0] || inp).focus();
         };
         const k = kodTur(inp.value);
         if (!k.tur) return xatoKor(/^\d+$/.test(k.kod) ? "Jonli o'yin kodi 6 ta raqamdan iborat." : 'Seminar kodi 5 ta belgidan iborat.');
@@ -74,10 +110,12 @@ export function kodForma({ ixcham = false, qiymat = '' } = {}) {
       },
     },
     inp,
+    kataklar && h('div.kod-kataklar', kataklar),
     h('button.btn.btn--sariq', { type: 'submit', class: ixcham ? 'btn--kichik' : '' }, 'Kirish'),
     ixcham ? null : izoh,
     xatoEl,
   );
+  return forma;
 }
 
 export default function kod({ query }) {

@@ -2,6 +2,8 @@
 // /jonli/yangi — xona ochish (ustoz yoki istalgan foydalanuvchi), /jonli/:kod — o'yinchi (telefon), /doska/:kod — oq doska + boshqaruv (proyektor va telefon pulti).
 // Server o'zgarmaydi: web.live.new, live.join, live.state, live.ans, live.pu, live.exit, web.live.next; zanjir xonasi — live.hit, live.fin.
 // Sahifalar v21-A; o'yin maydoni — Kahoot 4 rangi (mexanika.js shakllari) va harakat.
+import { chal, ovozYoqmi, ovozAlmashtir } from '../core/ovoz.js';
+import { harflar } from '../ui/qobiq.js';
 import './imtihon.css';
 import './oyin.css';
 import './jonli.css';
@@ -144,6 +146,7 @@ async function oyinchi(kod) {
       return mount(maydon, h('div.jl-xabar', h('h1', 'O‘yin tugadi'), h('p', 'Bu xona yopilgan.'), h('button.o-katta', { type: 'button', onclick: () => bor('/') }, 'Bosh sahifa')));
     }
     if (s.err) return;
+    if (kalitChiz === 'end' && s.ph !== 'end') ((kalitChiz = ''), (oyinBosqich = -1), (D = null), tozala()); // S1: xona yangi o'yin bilan qayta ochildi
     st = s;
     if (dars.faol) return; // dars bosqichi (kazus, taqdimot, javob) ekranda — o'yin chizilmaydi
     nomEl.textContent = s.title || 'Jonli o‘yin';
@@ -155,6 +158,7 @@ async function oyinchi(kod) {
   let tanlov = null;
   let kesilgan = [];
   function savolXona(s) {
+    if (kalitChiz === 'javob' + s.i && s.ph === 'q') return; // S4: to'g'ri/xato ekrani 1,5 s turadi
     const me = s.me || {};
     const k = [s.ph, s.i, me.a, JSON.stringify(me.u || {}), JSON.stringify(me.pu || {}), s.ph === 'lobby' ? (s.board || []).length : ''].join('|');
     if (k === kalitChiz) return;
@@ -214,6 +218,13 @@ async function oyinchi(kod) {
       kalitChiz = '';
       st.me = { ...st.me, u: { ...(st.me.u || {}), cut: r.cut } };
       return savolXona(st);
+    }
+    // S4 (12.12): to'g'ri/xato va ball darhol, 1,5 soniya
+    if (r.right != null) {
+      kalitChiz = 'javob' + st.i;
+      if (r.s != null) ballEl.textContent = r.s + ' ball';
+      mount(maydon, h('div.jl-xabar.jl-xabar--tez', { class: r.right ? 'jl-xabar--ok' : 'jl-xabar--xato' }, h('div.jl-belgi', ikon(r.right ? 'tasdiq' : 'yop', { o: 56 })), h('h1', r.right ? 'To‘g‘ri!' : 'Noto‘g‘ri'), r.right ? h('p.jl-orin', '+' + r.d + ' ball') : null));
+      return setTimeout(() => ((kalitChiz = ''), yangila()), 1500);
     }
     kalitChiz = '';
     yangila();
@@ -305,6 +316,11 @@ async function oyinchi(kod) {
   function yakun(s) {
     if (kalitChiz === 'end') return;
     kalitChiz = 'end';
+    // S1 (12.12): dars ichida xona yopilmaydi — bosqich natijasi ko'rsatiladi, ustoz keyingi o'yinni ochsa shu kod bilan davom etadi
+    if (dars.bor) {
+      const urin = (s.board || []).findIndex(x => x.n === S.ism);
+      return mount(maydon, h('div.jl-xabar', h('h1', urin >= 0 ? urin + 1 + '-o‘rin' : 'Bosqich tugadi'), h('p.jl-orin', (s.me?.s || 0) + ' ball'), jadval(s.board, S.ism), h('p.jl-izoh', 'Keyingi bosqichni kuting — kod o‘zgarmaydi')));
+    }
     stop();
     sessionStorage.removeItem(kalit);
     document.documentElement.classList.remove('toliq-ekran');
@@ -419,9 +435,11 @@ async function bosqichEkran(r, kod, pid, keyin) {
 }
 
 function kutish(matn, ismlar = [], chain) {
+  // S8 (12.12): kutish ekranida o'z avatari va to'liq ismi + qo'shilganlar ro'yxati
   return h(
     'div.jl-xabar',
-    h('div.imt-kutish__aylana'),
+    h('span.avatar.avatar--katta.jl-men', harflar(S.ism)),
+    h('strong.jl-men__ism', S.ism),
     h('h1', 'Siz o‘yindasiz!'),
     h('p', matn),
     chain && h('p.jl-izoh', chain.map(x => mex(x.k)?.nom || x.k).join(' → ')),
@@ -483,6 +501,8 @@ export async function doskaSahifa(kod, o = {}) {
       'div.jl-boshqaruv',
       h('button.jl-chiq', { type: 'button', onclick: () => (stop(), o.qayt ? o.qayt() : bor(qayt)), 'aria-label': dars || o.qayt ? 'Darsga qaytish' : 'Doskadan chiqish' }, ikon('yop', { o: 20 })),
       h('div.jl-kod', h('span', 'Kod'), h('strong', kod.slice(0, 3) + ' ' + kod.slice(3))),
+      h('button.jl-chiq', { type: 'button', 'aria-label': ovozYoqmi() ? 'Ovozni o‘chirish' : 'Ovozni yoqish', title: 'Ovoz', onclick: e => ((e.currentTarget.textContent = ovozAlmashtir() ? '🔊' : '🔇'), chal('qoshildi')) }, ovozYoqmi() ? '🔊' : '🔇'),
+      s.auto && s.ph !== 'lobby' && s.ph !== 'end' ? h('span.o-chip', 'Avto') : null,
       h('span.jl-boshqaruv__nom', s.title),
       s.ph !== 'lobby' && s.ph !== 'end' && h('div.jl-qr-kichik', { title: 'Skaner qiling — o‘yinga kiradi' }, qrSvg(havola)),
       matn
@@ -590,7 +610,10 @@ export async function doskaSahifa(kod, o = {}) {
     const k = [s.ph, s.i, s.st, s.mode === 'chain' && s.ph === 'play' ? '' : (s.board || []).length, s.ph === 'gap' ? Math.ceil(s.left / 1000) : '', s.ph === 'q' ? (s.board || []).filter(x => x.ok + x.no > s.i).length : ''].join('|');
     if (s.mode === 'chain' && s.ph === 'play') jonli.yangila(s); // o'yin paytida doska joyida yangilanadi (chiziqlar silliq siljiydi)
     if (k === kalitChiz) return;
+    const oldPh = kalitChiz.split('|')[0];
     kalitChiz = k;
+    if (s.ph !== oldPh) chal(s.ph === 'q' || s.ph === 'play' ? 'savol' : s.ph === 'rev' || s.ph === 'gap' ? 'ochish' : s.ph === 'end' ? 'goliblar' : '');
+    else if (s.ph === 'lobby') chal('qoshildi');
     const pl = s.board || [];
     let tana;
     if (s.ph === 'lobby')
