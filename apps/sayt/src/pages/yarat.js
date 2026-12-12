@@ -38,6 +38,13 @@ export const UTUR = [
   ['omad', "Omad g'ildiragi", 'Ro‘yxatdan tasodifiy tanlash', 'ord'],
 ];
 const turi = t => UTUR.find(x => x[0] === t) || UTUR[0];
+/** Tur tanlash qadamidagi guruhlar (muharrir turi bo'yicha). */
+const GURUH = [
+  [['q', 'tf'], 'Savol-javob'],
+  [['cat', 'pair'], 'Toifalash va juftlash'],
+  [['word', 'nrm'], 'So‘z va matn'],
+  [['ord'], 'Tartib va tanlash'],
+];
 const XATO = {
   title: 'Nomini yozing (kamida 3 harf).',
   limit: 'Bepul tarifda 1 ta o‘yin saqlanadi. Premium oling yoki eskisini o‘chiring.',
@@ -60,7 +67,8 @@ export default async function yarat({ p, query }) {
   if (!kirganmi()) return { title: 'Yaratish', node: h('div.sahifa', sarlavha({ yol: YOL, nom: 'Yaratish' }), kirishKerak('O‘yin yaratish')) };
   if (p.id) return natija(p.id);
   const id = query.get('id') || '';
-  let G = { type: UTUR.some(x => x[0] === query.get('tur')) ? query.get('tur') : 'quiz', title: '', set: { tm: 0, sh: 1 }, items: [], cats: ['', ''], pairs: [], pub: 0 };
+  const urlTur = UTUR.some(x => x[0] === query.get('tur'));
+  let G = { tayyorTur: urlTur, type: urlTur ? query.get('tur') : 'quiz', title: '', set: { tm: 0, sh: 1 }, items: [], cats: ['', ''], pairs: [], pub: 0 };
   if (id) {
     const g = await api('ug.get', { id });
     if (g.err) return { title: 'Yaratish', node: h('div.sahifa', sarlavha({ yol: YOL, nom: "O'yin topilmadi" }), xato(g.err)) };
@@ -74,10 +82,21 @@ const bosh0 = k => (k === 'q' ? { q: '', o: ['', '', '', ''], c: 0, e: '' } : k 
 function forma(G) {
   const xabar = h('div');
   const ishlar = h('div.yr-ishlar');
-  const turSel = h(
-    'select.kiritma#yr-tur',
-    { disabled: !!G.id, onchange: e => ((G.type = e.target.value), (G.items = []), (G.pairs = []), chiz()) },
-    UTUR.map(t => h('option', { value: t[0], selected: t[0] === G.type }, t[1] + ' — ' + t[2])),
+  // 12.12 (Sultan): 3 qadam — 1) Tur  2) Mavzu va savollar  3) Sozlama. Bir vaqtda bitta qadam ko'rinadi.
+  const turlar = h(
+    'div.yr-turlar',
+    ...GURUH.map(([kodlar, gnom]) =>
+      h(
+        'fieldset.yr-guruh',
+        h('legend', gnom),
+        h(
+          'div.g-format',
+          ...UTUR.filter(t => kodlar.includes(t[3])).map(t =>
+            h('label.g-variant', h('input', { type: 'radio', name: 'yr-tur', value: t[0], checked: t[0] === G.type, disabled: !!G.id, onchange: () => ((G.type = t[0]), (G.items = []), (G.pairs = []), chiz(), korsat(2)) }), h('span', h('strong', t[1]), h('small', t[2]))),
+          ),
+        ),
+      ),
+    ),
   );
   const nom = h('input.kiritma#yr-nom', { value: G.title, maxlength: 80, placeholder: 'Masalan: Jinoyat tarkibi elementlari', oninput: e => (G.title = e.target.value) });
   const ro = () => (turi(G.type)[3] === 'pair' ? G.pairs : G.items);
@@ -163,36 +182,67 @@ function forma(G) {
     xabar.scrollIntoView({ block: 'center' });
   };
 
+  const sozlama = h(
+    'div.g-ikki',
+    h('label', h('span', 'Har savolga vaqt'), h('select.kiritma', { onchange: e => (G.set.tm = +e.target.value) }, [0, 10, 20, 30, 60].map(v => h('option', { value: v, selected: G.set.tm === v }, v ? v + ' soniya' : 'Cheklanmagan')))),
+    h('label', h('span', 'Tartib'), h('select.kiritma', { onchange: e => (G.set.sh = +e.target.value) }, h('option', { value: 1, selected: G.set.sh !== 0 }, 'Aralashtirilsin'), h('option', { value: 0, selected: G.set.sh === 0 }, 'Yozilgan tartibda'))),
+  );
+  const turNomi = h('strong');
+  const q1 = h('fieldset.g-qadam', h('legend', h('span', '1'), 'O‘yin turini tanlang'), turlar);
+  const q2 = h(
+    'fieldset.g-qadam',
+    h('legend', h('span', '2'), 'Mavzu va savollar'),
+    h('p.g-izoh', 'Tur: ', turNomi, ' · ', h('button.yr-almash', { type: 'button', onclick: () => korsat(1) }, 'o‘zgartirish')),
+    h('label.yr-nom', h('span', 'Nomi'), nom),
+    h(
+      'details.yr-toldir',
+      h('summary', ikon('uchqun', { o: 16 }), h('span', 'Tez to‘ldirish: AI yoki Doyse bazasidan (ixtiyoriy)')),
+      h('div.g-ikki', h('label', h('span', 'Mavzu'), mavzu), h('label', h('span', 'Soni'), son)),
+      h('label', h('span', 'Matn'), matn),
+      h('div.imt-ball__amal', tugma('AI bilan to‘ldirish', { ikonka: 'uchqun', kichik: true, onclick: () => toldir('ai') }), tugma('Doyse bazasidan', { tur: 'oq', kichik: true, onclick: () => toldir('bank') })),
+      h('p.kichik', 'AI — Premium yoki 60 coin. Bazadan — bepul (test turlari uchun).'),
+    ),
+    ishlar,
+    h('div.yr-nav', tugma('Orqaga', { tur: 'oq', onclick: () => korsat(1) }), tugma('Keyingi: sozlama', { onclick: () => korsat(3) })),
+  );
+  const q3 = h(
+    'fieldset.g-qadam',
+    h('legend', h('span', '3'), 'Sozlama va saqlash'),
+    sozlama,
+    h('label.yr-pub', h('input', { type: 'checkbox', checked: !!G.pub, onchange: e => (G.pub = e.target.checked ? 1 : 0) }), h('span', 'Ommaviy katalogga taklif qilish (admin tasdig‘idan keyin)')),
+    h('div.yr-nav', tugma('Orqaga', { tur: 'oq', onclick: () => korsat(2) }), h('button.btn.btn--sariq.g-tugma', { type: 'button', onclick: saqla }, ikon('tasdiq', { o: 18 }), h('span', G.id ? 'Saqlash' : 'Saqlash va havola olish'))),
+  );
+  const QN = ['Tur', 'Mavzu va savollar', 'Sozlama'];
+  const qadamlar = h('ol.yr-qadamlar', { 'aria-label': 'Qadamlar' });
+  const korsat = n => {
+    if (n === 3 && G.title.trim().length < 3) {
+      mount(xabar, h('p.imt-ogoh.imt-ogoh--xato', XATO.title));
+      nom.focus();
+      return;
+    }
+    if (n !== 3) mount(xabar);
+    [q1, q2, q3].forEach((q, i) => (q.hidden = i + 1 !== n));
+    turNomi.textContent = turi(G.type)[1];
+    mount(
+      qadamlar,
+      ...QN.map((t, i) =>
+        h(
+          'li',
+          { class: i + 1 === n ? 'faol' : i + 1 < n ? 'tayyor' : '', 'aria-current': i + 1 === n ? 'step' : null },
+          h('button', { type: 'button', disabled: i + 1 > n || (i === 0 && !!G.id), onclick: () => korsat(i + 1) }, h('span', String(i + 1)), t),
+        ),
+      ),
+    );
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   chiz();
+  // tur URL'da berilgan (?tur=) yoki tahrirlash bo'lsa — darhol 2-qadam
+  korsat(G.id || G.tayyorTur ? 2 : 1);
   return h(
     'div.sahifa',
-    sarlavha({ yol: YOL, nom: G.id ? 'O‘yinni tahrirlash' : 'O‘yin yaratish', izoh: 'Test, kartochka, kazus va yana 15 tur. Havola bilan ulashiladi, natijalar sizga keladi.' }),
-    h(
-      'form.g-forma',
-      { onsubmit: e => e.preventDefault() },
-      h('fieldset.g-qadam', h('legend', h('span', '1'), 'Tur va nom'), h('div.g-ikki', h('label', h('span', 'Tur'), turSel), h('label', h('span', 'Nomi'), nom))),
-      h(
-        'fieldset.g-qadam',
-        h('legend', h('span', '2'), 'Tez to‘ldirish (ixtiyoriy)'),
-        h('div.g-ikki', h('label', h('span', 'Mavzu'), mavzu), h('label', h('span', 'Soni'), son)),
-        h('label', h('span', 'Matn'), matn),
-        h('div.imt-ball__amal', tugma('AI bilan to‘ldirish', { ikonka: 'uchqun', kichik: true, onclick: () => toldir('ai') }), tugma('Doyse bazasidan', { tur: 'oq', kichik: true, onclick: () => toldir('bank') })),
-        h('p.kichik', 'AI — Premium yoki 60 coin. Bazadan — bepul (test turlari uchun).'),
-      ),
-      h('fieldset.g-qadam', h('legend', h('span', '3'), 'Savollar'), ishlar),
-      h(
-        'fieldset.g-qadam',
-        h('legend', h('span', '4'), 'Sozlash'),
-        h(
-          'div.g-ikki',
-          h('label', h('span', 'Har savolga vaqt'), h('select.kiritma', { onchange: e => (G.set.tm = +e.target.value) }, [0, 10, 20, 30, 60].map(v => h('option', { value: v, selected: G.set.tm === v }, v ? v + ' soniya' : 'Cheklanmagan')))),
-          h('label', h('span', 'Tartib'), h('select.kiritma', { onchange: e => (G.set.sh = +e.target.value) }, h('option', { value: 1, selected: G.set.sh !== 0 }, 'Aralashtirilsin'), h('option', { value: 0, selected: G.set.sh === 0 }, 'Yozilgan tartibda'))),
-        ),
-        h('label.yr-pub', h('input', { type: 'checkbox', checked: !!G.pub, onchange: e => (G.pub = e.target.checked ? 1 : 0) }), h('span', 'Ommaviy katalogga taklif qilish (admin tasdig‘idan keyin)')),
-      ),
-      xabar,
-      h('button.btn.btn--sariq.g-tugma', { type: 'button', onclick: saqla }, ikon('tasdiq', { o: 18 }), h('span', G.id ? 'Saqlash' : 'Saqlash va havola olish')),
-    ),
+    sarlavha({ yol: YOL, nom: G.id ? 'O‘yinni tahrirlash' : 'O‘yin yaratish', izoh: '3 qadam: tur, mavzu va savollar, sozlama. Havola bilan ulashiladi, natijalar sizga keladi.' }),
+    h('form.g-forma', { onsubmit: e => e.preventDefault() }, qadamlar, q1, q2, q3, xabar),
   );
 }
 

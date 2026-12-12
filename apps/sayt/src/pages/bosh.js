@@ -10,6 +10,7 @@ import { BOLIMLAR } from '../ui/nav.js';
 import { rasmKartalar, sekSarlavha, sohaKartaV, ommabopQator, progress } from '../ui/komponent.js';
 import { logo } from '../ui/qobiq.js';
 import { muqova } from './fanlar.js';
+import { kitoblarBlok } from '../ui/kitoblar.js';
 import './bosh.css';
 
 const R = id => `/rasm/oyin/${id}.webp`;
@@ -48,6 +49,14 @@ export default async function bosh() {
         { nom: 'Oltin qidiruv', url: '/oyinlar/gold', rasm: R('gold') },
       ];
 
+  // 12.12 (Sultan: «bloklar qoladi, takrorlar o'chadi»): har havola bosh sahifada bir marta — tepadagi kartalarda bor narsa
+  // Ommabopda, Ommabopdagisi Bo'limlar misollarida qaytmaydi (Kunlik test avval 4, Sinov 3 marta chiqardi).
+  const korildi = new Set();
+  const yangi = x => !korildi.has(x.url) && korildi.add(x.url);
+  const kartalarT = kartalar.filter(yangi);
+  kartalar.splice(0, kartalar.length, ...kartalarT);
+  const ommabop = OMMABOP.filter(yangi);
+  const misol = id => (MISOL[id] || []).filter(yangi).slice(0, 2);
   const salom = kirgan ? ism(S.ism) || "Do'stim" : 'Yuristlar uchun';
   const qidiruv = h(
     'form.uy-qid',
@@ -78,11 +87,12 @@ export default async function bosh() {
       vidjetlar({ kirgan, kun, sert }),
       h('a.uy-pill', { href: '/qidiruv' }, ikon('qidiruv', { o: 20 }), 'Qidiring'),
       !kirgan && mehmonTaklif(fanSoni),
+      kitoblarBlok({ id: 'uy-kitob', izoh: 'Sertifikatga tayyorlov: 2 ta qonunchilik kitobi va DHA qo‘llanmasi' }),
       sekSarlavha('Ommabop', { barchasi: '/hammasi', id: 'uy-omm' }),
-      h('div.omq-tor', { role: 'list', 'aria-labelledby': 'uy-omm' }, ...OMMABOP.map(x => h('div', { role: 'listitem' }, ommabopQator(x)))),
+      h('div.omq-tor', { role: 'list', 'aria-labelledby': 'uy-omm' }, ...ommabop.map(x => h('div', { role: 'listitem' }, ommabopQator(x)))),
       reytingBanner(st),
       sekSarlavha("Bo'limlar", { barchasi: '/hammasi', matn: 'Hammasi', id: 'uy-bol' }),
-      h('div.sz-tor', ...BOLIMLAR.map(b => sohaKartaV(b, MISOL[b.id] || []))),
+      h('div.sz-tor', ...BOLIMLAR.map(b => sohaKartaV(b, misol(b.id)))),
     ),
   };
 }
@@ -100,12 +110,17 @@ const OMMABOP = [
 /** Bo'limlar kartalaridagi 2–3 ta misol havola. */
 const MISOL = {
   sertifikat: [
-    { nom: 'Bugungi vazifa — 10 savol', url: '/sertifikat/kunlik' },
+    { nom: 'Maktab darsliklari (8–11-sinf)', url: '/sertifikat#s-d' },
+    { nom: '40 ta qonun', url: '/sertifikat/qonunlar' },
     { nom: 'Sinov imtihoni', url: '/sertifikat/sinov' },
   ],
   fanlar: [
     { nom: 'Jinoyat huquqi', url: '/fanlar/jh' },
     { nom: 'Konstitutsiyaviy huquq', url: '/fanlar/kh' },
+    { nom: 'Fuqarolik huquqi', url: '/fanlar/fh' },
+    { nom: 'Davlat va huquq nazariyasi', url: '/fanlar/dhn' },
+    { nom: 'Xalqaro ommaviy huquq', url: '/fanlar/xoh' },
+    { nom: 'Mehnat huquqi', url: '/fanlar/mh' },
   ],
   dars: [
     { nom: 'Bugungi dars va vazifalar', url: '/dars' },
@@ -114,14 +129,18 @@ const MISOL = {
   oyinlar: [
     { nom: 'Sud zali — sinf bilan jonli', url: '/oyinlar/court' },
     { nom: 'Millioner — yakka', url: '/oyinlar/mill' },
+    { nom: 'Duel', url: '/oyinlar/duel' },
+    { nom: 'Haftalik musobaqa', url: '/oyinlar/musobaqa' },
   ],
   kurslar: [
     { nom: 'Yurist uchun sun’iy intellekt', url: '/kurslar/ai-yurist' },
     { nom: 'Shartnoma', url: '/kurslar/shartnoma' },
+    { nom: 'Sud yuristi', url: '/kurslar/sud-yuristi' },
   ],
   studiya: [
     { nom: 'Dars generatori', url: '/studiya?tur=dars' },
     { nom: "Jonli o'yin yaratish", url: '/studiya?tur=jonli' },
+    { nom: 'Yaratganlarim', url: '/studiya?tab=mening' },
   ],
 };
 

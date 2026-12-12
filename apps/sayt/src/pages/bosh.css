@@ -360,3 +360,7 @@
     font-size: 48px;
   }
 }
+/* 12.12: Kitoblar bloki hero'dan keyin */
+.uy > .kitoblar {
+  margin-top: var(--s3);
+}

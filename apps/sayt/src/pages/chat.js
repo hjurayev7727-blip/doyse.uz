@@ -19,7 +19,8 @@ const soat = ts => {
 };
 const ERR = { slow: 'Juda tez yozyapsiz — biroz kuting.', ban: 'Chatda yozish cheklangan.', short: 'Xabar bo‘sh.', room: 'Bu suhbat yopiq.', auth: 'Qayta kiring.' };
 
-export default async function chat({ p = {} }) {
+export default async function chat({ p = {}, query }) {
+  const dostlarTab = query?.get('k') === 'dostlar';
   if (!kirganmi())
     return {
       title: 'Chat',
@@ -51,12 +52,22 @@ export default async function chat({ p = {} }) {
   };
   chizR();
 
+  // 12.12 (Sultan): 2 tab — Chatlar · Do'stlar. Do'stlar shu yerda (Profildan olib tashlandi): m6.fr — juft seriya sherigi
+  // va oxirgi duel sheriklari; har birida «Yozish» (shaxsiy chat) va «Duel».
+  const dostlar = h('div.chat-royxat', { role: 'list' });
+  if (dostlarTab) dostlarChiz(dostlar);
   const chap = h(
     'aside.chat-chap',
-    h('div.chat-chap__bosh', h('h1', 'Chat'), h('a.ibtn.ibtn--shisha', { href: '/profil', 'aria-label': 'Do‘st taklif qilish' }, ikon('plus'))),
-    h('label.chat-qid', ikon('qidiruv', { o: 18 }), h('input', { type: 'search', placeholder: 'Qidiring', 'aria-label': 'Suhbatlarni qidirish', oninput: e => ((soz = e.target.value.trim().toLowerCase()), chizR()) })),
-    royxat,
-    h('p.chat-izoh', 'Do‘stlar — Profil › Do‘stlar orqali qo‘shiladi. Shaxsiy chat o‘zaro do‘stlar uchun.'),
+    h('div.chat-chap__bosh', h('h1', 'Chat'), h('a.ibtn.ibtn--shisha', { href: '/chat?k=dostlar', 'aria-label': 'Do‘stlar' }, ikon('odamlar'))),
+    h(
+      'nav.ichki-tab.chat-tab',
+      { 'aria-label': 'Chat bo‘limlari' },
+      h('a', { href: '/chat', class: dostlarTab ? '' : 'faol', 'aria-current': dostlarTab ? null : 'page' }, 'Chatlar'),
+      h('a', { href: '/chat?k=dostlar', class: dostlarTab ? 'faol' : '', 'aria-current': dostlarTab ? 'page' : null }, 'Do‘stlar'),
+    ),
+    ...(dostlarTab
+      ? [dostlar]
+      : [h('label.chat-qid', ikon('qidiruv', { o: 18 }), h('input', { type: 'search', placeholder: 'Qidiring', 'aria-label': 'Suhbatlarni qidirish', oninput: e => ((soz = e.target.value.trim().toLowerCase()), chizR()) })), royxat]),
   );
 
   const xona = tanlangan != null ? R.find(x => x.room === tanlangan) || { room: tanlangan, title: 'Suhbat' } : null;
@@ -67,6 +78,30 @@ export default async function chat({ p = {} }) {
     desc: 'Doyse chat: umumiy, guruh, jamoa va do‘stlar bilan yozishma.',
     node: h('div.chat', { class: xona ? 'chat--ochiq' : '' }, chap, ong),
   };
+}
+
+async function dostlarChiz(joy) {
+  mount(joy, skelet('qator', 3));
+  const r = await api('m6.fr', { stok: S.stok });
+  if (!r.ok) return mount(joy, bosh({ ikonka: 'odamlar', nom: 'Do‘stlar yuklanmadi', matn: xatoMatni(r.err) }));
+  const L = r.list || [];
+  if (!L.length)
+    return mount(
+      joy,
+      bosh({ ikonka: 'odamlar', nom: 'Hali do‘st yo‘q', matn: 'Kim bilan duel o‘ynasangiz yoki juft seriya boshlasangiz, u shu yerda chiqadi va unga shaxsiy yoza olasiz.', amal: h('a.btn.btn--sariq', { href: '/duel' }, 'Duel boshlash') }),
+    );
+  mount(
+    joy,
+    ...L.map(d =>
+      h(
+        'div.chat-q.chat-dost',
+        { role: 'listitem' },
+        h('span.chat-av.chat-av--d', d.ini || harflar(d.name)),
+        h('span.chat-q__matn', h('strong', d.name, d.pair ? h('span.belgi', 'juft') : null), h('span', [d.streak ? d.streak + ' kunlik seriya' : null, d.today ? 'bugun faol' : null].filter(Boolean).join(' · ') || 'Duel sherigi')),
+        h('span.chat-dost__amal', h('a.btn.btn--sariq.btn--kichik', { href: '/chat/' + encodeURIComponent('f:' + d.id) }, 'Yozish'), h('a.btn.btn--oq.btn--kichik', { href: '/duel' }, 'Duel')),
+      ),
+    ),
+  );
 }
 
 function suhbat(xona) {

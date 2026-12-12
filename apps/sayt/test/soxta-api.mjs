@@ -45,6 +45,7 @@ const AQ = [
   { id: 4, type: 'matching', stem: 'Moslang', payload: { left: ['Obyekt', 'Subyekt'], right: ['Ijtimoiy munosabat', 'Shaxs'] } },
 ];
 const APLUS = {
+  'mashq.start': () => ({ ok: true, id: 901 }),
   'dars.read': () => ({ ok: 1 }),
   'dars.start': j => (j.id === 102 ? { ok: 0, reason: 'template' } : { ok: 1, id: j.id === 3 ? 902 : 901 }),
   'dars.join': () => ({ ok: 1, message: 'Chek admin tekshiruviga yuborildi.' }),
@@ -56,6 +57,7 @@ const APLUS = {
   'mock.finish': () => ({ ok: 1 }),
 };
 const POST = {
+  'm6.fr': () => ({ ok: 1, list: [{ id: 7, name: 'Dilnoza Aliyeva', ini: 'DA', streak: 5, today: 1, xp: 1200, pair: 1 }, { id: 9, name: 'Jasur Karimov', ini: 'JK', streak: 0, today: 0, xp: 640 }] }),
   'y9.rooms': () => ({ ok: 1, rooms: [
     { room: '', title: 'Umumiy chat', last: { n: 'Sardor', t: CHAT.at(-1).t, ts: CHAT.at(-1).ts }, unread: 2 },
     { room: 'g', title: '7-guruh', last: { n: 'Ustoz', t: 'Ertaga 21:00 da dars', ts: Date.now() - 7200e3 }, unread: 1 },
@@ -75,7 +77,11 @@ const POST = {
   'web.who': () => ({ ok: 1, name: 'Sardor Aliyev', creator: ROL === 'ustoz', staff: false, admin: false, groups: [{ id: 'g1', n: 'A+ 3-guruh' }] }),
   'v33.home': () => ({ ok: 1, xp: 4820, coins: 315, streak: { streak: 12, today: 8 }, dt: { n: 20, answered: 8 } }),
   'me.stats': () => ({ ok: 1, place: 87, gplace: 2, total: 1840, correct: 1422, best: 21, wk: 640, rank: { name: 'Kumush', next: { name: 'Oltin', at: 6000 } }, badges: [{ b: 'f', name: 'Birinchi qadam' }] }),
-  'sert.home': () => ({ ok: 1, bestRasmiy: 72, kirgan: 1, qonunlar: [{ id: 'kons', n: 1, nom: 'Konstitutsiya', bolim: 'Asosiy', soni: { y1: 40, y2: 30, o: 70 }, best: 82 }, { id: 'jk', n: 2, nom: 'Jinoyat kodeksi', bolim: 'Asosiy', soni: { y1: 60, y2: 40, o: 100 }, best: 64 }] }),
+  // 12.12: Notes / GIPER / qonun o'yini (namunaviy — haqiqiy matn R2 va D1 da)
+  'sert.note': b => (['konst', 'darslik-8-1-2', 'darslik-9-1'].includes(b.m) ? { ok: 1, html: '<h2>' + b.m + ' — konspekt (namuna)</h2><p>Haqiqiy konspekt R2 «notes/' + b.m + '.html» dan keladi.</p>' } : { ok: 1, locked: 1, html: '<h2>' + b.m + '</h2><p>Boshlanishi…</p>' }),
+  'sert.giper': b => (Number(b.n) === 1 ? { ok: 1, html: '<h2>1-kun (namuna)</h2><p>GIPER materiali R2 dan keladi.</p>' } : { err: 'premium' }),
+  'sert.set': () => ({ ok: 1, title: 'Konstitutsiya', q: MQ(8).map(x => ({ q: x.q, o: x.o, c: 0, e: x.e, s: x.s })), p: [['Prezident', 'Davlat rahbari'], ['Senat', 'Yuqori palata'], ['Oliy Majlis', 'Parlament']], t: [], w: [] }),
+  'sert.home': () => ({ ok: 1, bestRasmiy: 72, kirgan: 1, qonunlar: [{ id: 'kons', n: 1, nom: 'Konstitutsiya', bolim: 2, lex: 'https://lex.uz/docs/6445145', soni: { y1: 40, y2: 30, o: 70 }, best: 82 }, { id: 'bayroq', n: 2, nom: 'Davlat bayrog‘i to‘g‘risida', bolim: 2, soni: { y1: 20, y2: 5, o: 10 }, best: null }, { id: 'jk', n: 13, nom: 'Jinoyat kodeksi', bolim: 3, lex: 'https://lex.uz/docs/111453', soni: { y1: 60, y2: 40, o: 100 }, best: 64 }] }),
   'sert.test': b => {
     const n = b.tur === 'rasmiy' ? 45 : 18;
     const sv = Array.from({ length: n }, (_, i) => {

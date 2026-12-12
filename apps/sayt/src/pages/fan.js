@@ -1,4 +1,5 @@
-// Fan sahifasi (S5, F8): sarlavha + holat, ichki tablar Mavzular · Mashq · O'yinlar · Notes · Dosye.
+// Fan sahifasi (S5, F8): sarlavha + holat, ichki tablar Mavzular · Notes · Dosye.
+// 12.12 (Sultan: o'yinlar faqat O'yinlar bo'limida): Mashq va O'yinlar tablari olib tashlandi; eski havolalar /oyinlar?fan=<id> ga.
 // Mavzular: ro'yxat va o'quv yo'li (M10); har mavzuda 3 amal (M11): O'qish, Mashq, O'yin — hammasi mavzu sahifasining o'sha qismiga.
 import '../styles/bolimlar.css';
 import { h, son, mount } from '../core/dom.js';
@@ -7,14 +8,12 @@ import { kirganmi } from '../core/sessiya.js';
 import { fanlar, songgiQosh } from '../core/malumot.js';
 import { sarlavha, blok, qator, xato, bosh, kirishKerak, tugma, chiplar } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
-import { MASHQLAR } from '../data/katalog.js';
+import { bor } from '../core/router.js';
 import { muqova } from './fanlar.js';
 import './fan.css';
 
 const TABLAR = [
   { id: '', nom: 'Mavzular' },
-  { id: 'mashq', nom: 'Mashq' },
-  { id: 'oyinlar', nom: "O'yinlar" },
   { id: 'notes', nom: 'Notes' },
   { id: 'dosye', nom: 'Dosye' },
 ];
@@ -37,6 +36,10 @@ export default async function fanSahifa({ p }) {
     by.get(g.t).oyinlar.push(g);
   }
   const bolim = p.bolim || '';
+  if (bolim === 'mashq' || bolim === 'oyinlar') {
+    bor('/oyinlar?fan=' + f.id + '#o-mavzu', { almashtir: true });
+    return { title: "O'yinlar", node: h('div') };
+  }
   const url = b => '/fanlar/' + f.id + (b ? '/' + b : '');
 
   const bosh_ = h(
@@ -82,17 +85,11 @@ export default async function fanSahifa({ p }) {
       { nom: "Ko'rinish" },
     );
     chiz();
-    ichi = h('div.mavzu-bolim', mavzular.length > 0 && h('div.mavzu-bolim__bosh', h('p.kichik', mavzular.length + ' ta mavzu · har birida O‘qish, Mashq, O‘yin'), almash), joy);
-  } else if (bolim === 'mashq') {
-    ichi = h('div.ruyxat', ...MASHQLAR.map(m => qator({ url: `/oyinlar/${m.id}?fan=${f.id}`, nom: m.nom, izoh: m.tavsif, ikonka: m.ikonka, rang: '#1F4FB8' })));
-  } else if (bolim === 'oyinlar') {
-    // E12: shu fan mavzulari bo'yicha tayyor o'yinlar; umumiy mexanikalar — O'yinlar bo'limida
     ichi = h(
-      'div.sahifa',
-      mavzular.length
-        ? h('div.ruyxat', ...mavzular.map((m, i) => h('div.oyin-mavzu', h('span.mavzu__raqam', String(i + 1)), h('div.oyin-mavzu__matn', h('strong', m.nom), h('div.oyin-mavzu__tur', ...m.oyinlar.map(g => tugma(OYIN_TUR[g.type] || "O'yin", { tur: 'oq', kichik: true, href: '/oyin/' + g.id }))))))) 
-        : bosh({ ikonka: 'oyinlar', nom: "O'yinlar tayyorlanmoqda", matn: "Bu fan bo'yicha o'yinlar tez orada qo'shiladi." }),
-      h('div.karta.qator-amal', h('p', "Boshqa o'yin turlari (Millioner, Poyga, Sud zali va boshqalar) istalgan mavzu bilan o'ynaladi."), tugma("Barcha o'yinlar", { tur: 'oq', href: '/oyinlar' })),
+      'div.mavzu-bolim',
+      mavzular.length > 0 && h('div.mavzu-bolim__bosh', h('p.kichik', mavzular.length + ' ta mavzu · har birida O‘qish, Mashq, O‘yin'), almash),
+      joy,
+      h('div.ruyxat', qator({ url: '/oyinlar?fan=' + f.id + '#o-mavzu', nom: 'Shu fan bo‘yicha barcha o‘yin va mashqlar', izoh: 'O‘yinlar bo‘limida, fan tanlangan holda', ikonka: 'oyinlar' })),
     );
   } else if (bolim === 'notes' || bolim === 'dosye') {
     const nom = bolim === 'notes' ? 'Notes — konspektlaringiz' : 'Dosyelarim';
@@ -108,7 +105,6 @@ export default async function fanSahifa({ p }) {
   };
 }
 
-const OYIN_TUR = { quiz: 'Viktorina', tasnif: 'Tasnif', xotira: 'Xotira juftlari' };
 const mUrl = (f, m, qism) => `/fanlar/${f.id}/mavzu/${m.t}${qism ? '#' + qism : ''}`;
 
 function royxatKor(f, mavzular) {
