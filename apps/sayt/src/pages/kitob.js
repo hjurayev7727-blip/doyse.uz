@@ -74,6 +74,47 @@ export default async function kitobSahifa({ p, query }) {
     const t = sahifalar.querySelector(`[data-n="${Math.min(Math.max(A, n), r.m)}"]`);
     t?.scrollIntoView({ block: 'start' });
   };
+  // P63 (12.12): bet strelkalari, kattalashtirish, mundarija
+  const joriy = () => +hozir.textContent || A;
+  let zoom = Number(localStorage.getItem('kb_zoom')) || 1;
+  const zoomQoy = z => {
+    zoom = Math.min(2, Math.max(0.6, Math.round(z * 10) / 10));
+    sahifalar.style.setProperty('--kb-z', zoom);
+    try {
+      localStorage.setItem('kb_zoom', zoom);
+    } catch {}
+  };
+  zoomQoy(zoom);
+  const mundarijaOch = async () => {
+    const { sertUy } = await import('../core/malumot.js');
+    const Q = (await sertUy().catch(() => ({}))).qonunlar || [];
+    const nomi = n => Q.find(q => +q.n === n)?.nom || n + '-hujjat';
+    const d = h(
+      'dialog.kb-toc',
+      h('div.kb-toc__bosh', h('strong', 'Mundarija'), h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop'))),
+      h(
+        'ol.kb-toc__r',
+        r.toc.filter(t => t.p >= A && t.p <= r.m).map(t => h('li', h('button', { type: 'button', onclick: () => (d.close(), otish(t.p)) }, h('span', nomi(t.n)), h('small', t.p + '-bet')))),
+      ),
+    );
+    d.addEventListener('close', () => d.remove());
+    document.body.append(d);
+    d.showModal();
+  };
+  const boshqaruv = h(
+    'div.kb-boshqaruv',
+    h('button.ibtn', { type: 'button', 'aria-label': 'Oldingi bet', onclick: () => otish(joriy() - 1) }, ikon('chap')),
+    h('button.ibtn', { type: 'button', 'aria-label': 'Keyingi bet', onclick: () => otish(joriy() + 1) }, ikon('ong')),
+    h('button.ibtn.kb-z', { type: 'button', 'aria-label': 'Kichiklashtirish', onclick: () => zoomQoy(zoom - 0.2) }, '−'),
+    h('button.ibtn.kb-z', { type: 'button', 'aria-label': 'Kattalashtirish', onclick: () => zoomQoy(zoom + 0.2) }, '+'),
+    r.toc?.length ? h('button.ibtn', { type: 'button', 'aria-label': 'Mundarija', onclick: mundarijaOch }, ikon('menyu')) : null,
+  );
+  addEventListener('keydown', function kl(e) {
+    if (!node.isConnected) return removeEventListener('keydown', kl);
+    if (e.target.closest?.('input, textarea')) return;
+    if (e.key === 'ArrowRight' || e.key === 'PageDown') (e.preventDefault(), otish(joriy() + 1));
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') (e.preventDefault(), otish(joriy() - 1));
+  });
   const sahifaKirit = h('input.kiritma.kb-kirit', { type: 'number', min: 1, max: r.m, inputmode: 'numeric', 'aria-label': 'Sahifaga o‘tish', placeholder: 'Bet', onchange: e => otish(+e.target.value) });
   const node = h(
     'div.kb',
@@ -84,6 +125,7 @@ export default async function kitobSahifa({ p, query }) {
       h('div.kb-nom', h('strong', k.nom), h('span.kichik', hozir, ' / ', String(r.n), ' bet')),
       r.narx ? h('a.kb-sotib-tugma', { href: '#sotib', onclick: e => (e.preventDefault(), (sahifalar.querySelector('.kb-davomi .kbs-elektron') || sahifalar.querySelector('#sotib'))?.scrollIntoView({ block: 'center', behavior: 'smooth' })) }, 'Sotib olish') : null,
       sahifaKirit,
+      boshqaruv,
     ),
     sahifalar,
   );

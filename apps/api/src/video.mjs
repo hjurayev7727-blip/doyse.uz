@@ -79,6 +79,8 @@ export const PUBLIC_VIDEO = {
       s: await sig(S.env, kbKalit(id, m, a), e),
       belgi: String(s.tg).slice(-4),
       narx: KITOB_NARX[id],
+      // P63 (12.12): mundarija — Qonunchilik to'plamida hujjat № → boshlanish sahifasi
+      toc: QONUN_BET[id] ? QONUN_BET[id].map((p, i) => ({ n: (id === 'qonunchilik-1' ? 1 : 18) + i, p })) : undefined,
     };
   },
 };
