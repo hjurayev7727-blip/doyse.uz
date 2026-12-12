@@ -34,12 +34,14 @@ for (const [nom, vp] of [['tel', { width: 390, height: 844 }], ['komp', { width:
   await p.waitForTimeout(800);
   const hav = p.locator('main a[href*="qonun?id"]').nth(2);
   await hav.scrollIntoViewIfNeeded();
-  const y0 = await p.evaluate(() => scrollY);
-  await hav.click();
+  const href = await hav.getAttribute('href');
+  const y0 = (await hav.boundingBox()).y; // ekrandagi o'rni (rasm yuklanib siljisa ham ko'rinadigan joy muhim)
+  await hav.evaluate(e => e.click()); // Playwright o'zi surmasin (pastki panel to'sganda u sahifani suradi)
   await p.waitForTimeout(800);
   await strelka().click();
   await p.waitForTimeout(900);
-  const y1 = await p.evaluate(() => scrollY);
+  await p.waitForTimeout(600);
+  const y1 = (await p.locator(`main a[href="${href}"]`).first().boundingBox())?.y ?? -999;
   if (new URL(p.url()).pathname !== '/sertifikat/qonunlar') yomon(nom, 'ichki qaytish', p.url());
   if (Math.abs(y1 - y0) > 40) yomon(nom, 'surilgan joy saqlanmadi', y0, '→', y1);
   // K5: tab oxirgi joyni eslaydi (telefon tablari)

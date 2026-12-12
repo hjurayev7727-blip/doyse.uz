@@ -724,3 +724,25 @@
     padding-bottom: calc(96px + env(safe-area-inset-bottom));
   }
 }
+
+/* 12.12 13:16 (Sultan: «Chat bilan Murojaat bir xil»): telefonda ham yozuvli — naushnik + «Murojaat», surilganda faqat belgi */
+@media (max-width: 1023px) {
+  .murojaat {
+    width: auto;
+    padding: 0 16px 0 14px;
+    gap: 8px;
+    justify-content: flex-start;
+  }
+  .murojaat__matn {
+    display: inline;
+    font-size: 14px;
+  }
+  .aylangan .murojaat {
+    padding: 0;
+    width: 48px;
+    justify-content: center;
+  }
+  .aylangan .murojaat__matn {
+    display: none;
+  }
+}

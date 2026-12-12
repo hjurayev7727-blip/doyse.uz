@@ -72,7 +72,7 @@ export function qobiqYasash(ildiz) {
   const murojaat = h(
     'button.murojaat',
     { type: 'button', 'aria-label': 'Murojaat: AI yordamchi yoki mutaxassis', onclick: () => import('./murojaat.js').then(m => m.murojaatOch()) },
-    ikon('chat', { o: 22 }),
+    ikon('naushnik', { o: 22 }), // 12.12 (Sultan): Chat ikonkasidan farq qilsin — yordam markazi (naushnik)
     h('span.murojaat__nuqta', { 'aria-hidden': 'true' }),
     h('span.murojaat__matn', 'Murojaat'),
   );

@@ -131,7 +131,18 @@ async function chiz(r) {
     asosiy.classList.add('kirdi');
     const nishon = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (nishon) nishon.closest('section')?.scrollIntoView({ block: 'start' }) ?? nishon.scrollIntoView();
-    else if (r.pop && history.state?.y != null) requestAnimationFrame(() => scrollTo({ top: history.state.y })); // K17
+    else if (r.pop && history.state?.y != null) {
+      // K17: qaytganda o'sha joy; kech yuklanadigan bloklar (kitob muqovalari) joyni siljitmasin — foydalanuvchi o'zi surmaguncha qayta qo'yiladi
+      const y = history.state.y;
+      let tegdi = false;
+      const t = () => (tegdi = true);
+      addEventListener('wheel', t, { once: true, passive: true });
+      addEventListener('touchstart', t, { once: true, passive: true });
+      const qoy = () => meniki === navbat && !tegdi && scrollTo({ top: y });
+      requestAnimationFrame(qoy);
+      setTimeout(qoy, 300);
+      setTimeout(qoy, 800);
+    }
     else scrollTo({ top: 0 });
   } catch (e) {
     console.error(e);
