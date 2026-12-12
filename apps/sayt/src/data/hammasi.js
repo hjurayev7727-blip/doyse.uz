@@ -44,7 +44,7 @@ export const KATALOG = [
       ['Yakka o‘yinlar', '/oyinlar#o-yakka', 'oyinlar'],
       ['Blits', '/oyinlar/blits', 'olov'],
       ['Duel', '/oyinlar/duel', 'odamlar'],
-      ['Aqlli mashq', '/oyinlar/aqlli', 'ai'],
+      ['Xatolar ustida ishlash', '/oyinlar/aqlli', 'ai'],
       ['Kazuslar', '/oyinlar/kazus', 'tarozi'],
       ['Kartochkalar', '/oyinlar/kartochka', 'fanlar'],
       ['Diagnostika', '/oyinlar/diagnostika', 'grafik'],

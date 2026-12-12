@@ -31,7 +31,7 @@ const vaqtMatn = s => {
 export default async function imtihon({ p, query }) {
   const tur = p.tur;
   if (!['sinov', 'qonun', 'chempionat', 'fan'].includes(tur)) return (await import('./topilmadi.js')).default();
-  const nom = { sinov: 'Rasmiy formatdagi sinov', qonun: 'Qonun bo‘yicha test', chempionat: 'Sertifikat chempionati', fan: 'Fan imtihoni' }[tur];
+  const nom = { sinov: 'Rasmiy formatdagi sinov', qonun: 'Qonun bo‘yicha test', chempionat: 'Yakshanba chempionati', fan: 'Sinov imtihoni: fan' }[tur];
   if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), kirishKerak('Testni boshlash')) };
   if (tur === 'fan') return fanImtihon(nom);
   // P48–P54 (12.12): qonun testi — mashq ekrani (taymersiz, javob darhol, 20 talik bloklar, davom ettirish)
@@ -57,7 +57,7 @@ export default async function imtihon({ p, query }) {
 async function fanImtihon(nom) {
   const r = await api('sim.start', { stok: S.stok });
   if (r.err || !r.qs?.length) {
-    const matn = r.err === 'limit' ? 'Bepul tarifda Fan imtihoni haftasiga 1 marta. Premium bilan cheksiz.' : xm(r.err || 'kam');
+    const matn = r.err === 'limit' ? 'Bepul tarifda fan bo‘yicha Sinov imtihoni haftasiga 1 marta. Premium bilan cheksiz.' : xm(r.err || 'kam');
     return {
       title: nom,
       node: h(

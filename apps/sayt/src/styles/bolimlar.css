@@ -423,3 +423,30 @@
     padding: var(--s4);
   }
 }
+
+/* P76: «Tez kunda» kurslari yig'ilgan */
+.kurs-tez {
+  margin-top: 24px;
+  border-top: 1px solid var(--chiziq, #eee3c8);
+  padding-top: 12px;
+}
+.kurs-tez > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  list-style: none;
+  font: 700 16px/1.3 var(--f-sarlavha);
+  color: var(--matn-2, #555);
+  padding: 8px 0;
+}
+.kurs-tez > summary::-webkit-details-marker {
+  display: none;
+}
+.kurs-tez[open] > summary .ikon {
+  transform: rotate(90deg);
+}
+.kurs-tez .kurs-tor {
+  margin-top: 12px;
+  opacity: 0.8;
+}

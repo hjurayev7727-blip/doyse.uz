@@ -34,14 +34,13 @@ export const MEX_TALAB = { quiz: 'q', juft: 'p', xot: 'p', tas: 't', ana: 'w', m
 /** Mashq maydoni (fanlar bo'yicha mashq turlari). */
 export const MASHQLAR = [
   { id: 'blits', nom: 'Blits', tavsif: "60 soniyada iloji boricha ko'p to'g'ri javob", tur: 'yakka', ikonka: 'olov' },
-  { id: 'aqlli', nom: 'Aqlli mashq', tavsif: 'Xatolaringiz va zaif mavzularingiz ustida ishlash', tur: 'yakka', ikonka: 'ai' },
+  { id: 'aqlli', nom: 'Xatolar ustida ishlash', tavsif: 'Xatolaringiz va zaif mavzularingiz ustida ishlash', tur: 'yakka', ikonka: 'ai' },
   { id: 'duel', nom: 'Duel', tavsif: "Do'stingiz yoki tasodifiy raqib bilan bellashuv", tur: 'dost', ikonka: 'odamlar' },
-  { id: 'imtihon', nom: 'Fan imtihoni', tavsif: 'Butun fan bo‘yicha imtihon varianti', tur: 'yakka', ikonka: 'vazifa' },
-  { id: 'kun', nom: 'Kun testi', tavsif: 'Har kuni yangi 10 ta savol', tur: 'yakka', ikonka: 'kalendar' },
+  { id: 'imtihon', nom: 'Sinov imtihoni', tavsif: 'Butun fan bo‘yicha imtihon varianti, vaqt bilan', tur: 'yakka', ikonka: 'vazifa' },
+  { id: 'kun', nom: 'Kunlik test', tavsif: 'Har kuni yangi 10 ta savol', tur: 'yakka', ikonka: 'kalendar' },
   { id: 'kazus', nom: 'Kazuslar', tavsif: 'Real holatlar bo‘yicha yechim yozish', tur: 'yakka', ikonka: 'tarozi' },
   { id: 'kartochka', nom: 'Kartochkalar', tavsif: 'Atama va tushunchalarni yodlash', tur: 'yakka', ikonka: 'fanlar' },
-  { id: 'musobaqa', nom: 'Haftalik musobaqa', tavsif: 'Har yakshanba: bir xil savollar, bir xil vaqt, reyting', tur: 'yakka', ikonka: 'kubok' },
-  { id: 'chempionat', nom: 'Yakshanba chempionati', tavsif: 'Sertifikat formatida haftalik musobaqa, g‘oliblarga coin', tur: 'yakka', ikonka: 'kubok' },
+  { id: 'chempionat', nom: 'Yakshanba chempionati', tavsif: 'Har yakshanba: sertifikat yoki fan bo‘yicha bir xil savollar, reyting, g‘oliblarga coin', tur: 'yakka', ikonka: 'kubok' },
   { id: 'diagnostika', nom: 'Diagnostika', tavsif: 'Darajangizni 10 daqiqada aniqlang', tur: 'yakka', ikonka: 'grafik' },
 ];
 
@@ -50,7 +49,7 @@ export const OMMABOP = [
   { nom: 'Kunlik test', url: '/sertifikat/kunlik', ikonka: 'kalendar', rang: '#C99400', vaqt: '10 daqiqa' },
   { nom: 'Sertifikat sinov imtihoni', url: '/sertifikat/sinov', ikonka: 'sertifikat', rang: '#C99400', vaqt: '3 soat' },
   { nom: "Jonli o'yinga kirish", url: '/kod', ikonka: 'qr', rang: '#6A3FB5', vaqt: '1 daqiqa' },
-  { nom: 'Aqlli mashq', url: '/oyinlar/aqlli', ikonka: 'ai', rang: '#1F4FB8', vaqt: '15 daqiqa' },
+  { nom: 'Xatolar ustida ishlash', url: '/oyinlar/aqlli', ikonka: 'ai', rang: '#1F4FB8', vaqt: '15 daqiqa' },
   { nom: 'Duel', url: '/oyinlar/duel', ikonka: 'odamlar', rang: '#6A3FB5', vaqt: '5 daqiqa' },
   { nom: 'AI ustozga savol', url: '/yordam', ikonka: 'ai', rang: '#0E7C66', vaqt: '1 daqiqa' },
   { nom: "O'yin yaratish", url: '/studiya', ikonka: 'studiya', rang: '#C62828', vaqt: '5 daqiqa' },

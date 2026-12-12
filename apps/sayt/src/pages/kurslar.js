@@ -43,10 +43,17 @@ export default async function kurslar({ p = {} }) {
   const joy = h('div');
   const chiz = () => {
     const q = soz.toLowerCase();
-    const G = Y.map(y => [y, L.filter(k => k.yonalish === y && (!q || k.nom.toLowerCase().includes(q)))]).filter(([, A]) => A.length);
+    // P76 (12.12): ochiq kurslar tepada; «Tez kunda» kurslari pastda yig'ilgan holda
+    const mos = k => !q || k.nom.toLowerCase().includes(q);
+    const ochiq = L.filter(k => k.holat !== 'tez' && mos(k));
+    const tez = L.filter(k => k.holat === 'tez' && mos(k));
+    const G = Y.map(y => [y, ochiq.filter(k => k.yonalish === y)]).filter(([, A]) => A.length);
     joy.replaceChildren(
-      ...(G.length
-        ? G.map(([y, A]) => h('section', sekSarlavha(y + ' · ' + A.length + ' ta kurs', { id: 'k-' + y }), h('div.kurs-tor', ...A.map(kursKarta))))
+      ...(G.length || tez.length
+        ? [
+            ...G.map(([y, A]) => h('section', sekSarlavha(y + ' · ' + A.length + ' ta kurs', { id: 'k-' + y }), h('div.kurs-tor', ...A.map(kursKarta)))),
+            tez.length > 0 && h('details.kurs-tez', { open: !!q }, h('summary', 'Tez kunda · ' + tez.length + ' ta kurs', ikon('ong', { o: 18 })), h('div.kurs-tor', ...tez.map(kursKarta))),
+          ]
         : [bosh({ ikonka: 'kurslar', nom: 'Kurs topilmadi', matn: "Boshqa so'z bilan qidirib ko'ring." })]),
     );
   };
