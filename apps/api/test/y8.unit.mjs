@@ -315,8 +315,9 @@ ok(
   ok(st.list.at(-1).stk === 'salom' && st.list.at(-1).t === '', 'chat: stiker');
   ok((await c9('y9.say', { stok: U2.stok, stk: '../x' })).err === 'short', 'chat: noma’lum stiker yo‘q');
   ok(
-    (await c9('y9.say', { stok: U2.stok, img: 'data:image/jpeg;base64,/9j/4AAQ' })).err === 'room',
-    'chat: umumiy xonaga rasm yo‘q',
+    // 12.12 (Y7, Sultan «Hamma chatda»): rasm umumiy chatda ham — xona yopiq emas (soxta rasm R2siz saqlanmaydi)
+    (await c9('y9.say', { stok: U2.stok, img: 'data:image/jpeg;base64,/9j/4AAQ' })).err !== 'room',
+    'chat: umumiy xonaga ham rasm (Y7)',
   );
   // 12.12 (Sultan, J17): qadash/o'chirish — Premium va shaxsiy chatda bepul, qolganlarga 1 coin
   const pn = await c9('y9.pin', { stok: U2.stok, id });

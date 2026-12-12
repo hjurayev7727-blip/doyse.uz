@@ -196,7 +196,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
           q.e && h('p', q.e),
           q.s && h('p.imt-tahlil__modda', ikon('maqola', { o: 14 }), q.s),
           // J21: qiyin savolni umumiy chatga — «Do'stdan so'rash»
-          !tog && S.stok && tugma('Do‘stdan so‘rash', { tur: 'oq', kichik: true, ikonka: 'chat', onclick: e => ((e.currentTarget.disabled = true), import('./chat.js').then(m => m.chatgaKarta({ k: 'q', t: q.q, o: q.o || [] }))) }),
+          !tog && S.stok && tugma('Do‘stdan so‘rash', { tur: 'oq', kichik: true, ikonka: 'chat', onclick: () => import('./chat.js').then(m => m.yuborishOyna({ k: 'q', t: q.q, o: q.o || [] })) }),
         ),
     );
     mount(
@@ -332,6 +332,7 @@ function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl }) {
           'div.imt-ball__amal',
           rejim !== 'bugun' && tugma('Yana mashq', { onclick: () => bor(location.pathname + location.search, { qayta: true }), ikonka: 'strelka' }),
           rejim !== 'xatolar' && tugma('Xato kitobi', { href: '/mashq/xatolar', tur: 'oq' }),
+          n > 0 && S.stok && tugma('Chatga yuborish', { tur: 'oq', ikonka: 'chat', onclick: () => import('./chat.js').then(m => m.yuborishOyna({ k: 'res', t: String(nom).slice(0, 60), ok, n })) }),
           tugma('Orqaga', { href: rejim === 'duel' ? '/duel' : yol[0].url, tur: 'oq' }),
         ),
       ),

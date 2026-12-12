@@ -47,6 +47,29 @@ export const tayyorKut = () => tayyorP;
 const tinglovchi = new Set();
 export const kuzat = f => (tinglovchi.add(f), () => tinglovchi.delete(f));
 const xabar = () => tinglovchi.forEach(f => f(S));
+// 12.12 (Y1): mini app tezligi — oxirgi holat (ism, fan, stok, coin…) saqlanadi; keyingi ochilishda sahifa darhol chiziladi,
+// server javobi orqadan keladi. Muhim narsa o'zgarsa (rol, fan, stok, Premium) — sahifa qayta chiziladi, aks holda faqat tepa panel.
+const K_SNAP = 'dy_s';
+const SNAP = ['ism', 'premium', 'vip', 'fanlarim', 'rol', 'ustoz', 'guruhlar', 'stok', 'joriyFan', 'xp', 'tanga', 'seriya', 'orin', 'uy'];
+const MUHIM = ['rol', 'stok', 'joriyFan', 'premium', 'vip', 'ism'];
+const jimTinglovchi = new Set();
+/** Faqat tepa panel uchun: sahifani qayta chizmasdan coin, seriya kabi raqamlarni yangilash. */
+export const jimKuzat = f => (jimTinglovchi.add(f), () => jimTinglovchi.delete(f));
+function snapOl() {
+  try {
+    const o = JSON.parse(ol(K_SNAP) || 'null');
+    return o && o.token === S.token && o.stok ? o : null;
+  } catch {
+    return null;
+  }
+}
+function snapYoz() {
+  const o = { token: S.token };
+  for (const k of SNAP) o[k] = S[k];
+  try {
+    yoz(K_SNAP, JSON.stringify(o));
+  } catch {}
+}
 
 export const kirganmi = () => !!S.token && S.rol !== 'mehmon';
 
@@ -57,6 +80,13 @@ export async function yuklash() {
     if (r.token) tokenQoy(r.token);
   }
   if (!S.token) return tugat();
+  const snap = snapOl();
+  let oldin = null;
+  if (snap) {
+    for (const k of SNAP) S[k] = snap[k];
+    oldin = Object.fromEntries(MUHIM.map(k => [k, JSON.stringify(S[k])]));
+    tugat();
+  }
   // P3 (12.12): token bor — tarmoq xatosida darhol «mehmon» ko'rsatilmaydi: 3 marta qayta urinadi, shu payt skelet turadi
   let f = await api('web.fans', { token: S.token });
   for (const ms of [600, 1500, 3000]) {
@@ -98,6 +128,12 @@ export async function yuklash() {
     }
     if (st.ok) S.orin = st.place || 0;
   }
+  if (S.stok) snapYoz();
+  else yoz(K_SNAP, null);
+  if (oldin && MUHIM.every(k => oldin[k] === JSON.stringify(S[k]))) {
+    jimTinglovchi.forEach(fn => fn(S));
+    return S;
+  }
   return tugat();
 }
 
@@ -111,6 +147,7 @@ function tugat() {
 export function tokenQoy(t) {
   S.token = t || null;
   yoz(K_TOKEN, t || null);
+  if (!t) yoz(K_SNAP, null);
   if (!t) Object.assign(S, { rol: 'mehmon', ism: '', stok: null, uy: null, fanlarim: [], premium: false, vip: false });
 }
 

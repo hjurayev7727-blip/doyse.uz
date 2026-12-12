@@ -1,7 +1,7 @@
 // 12.12 (Sultan, Z12–Z16): ijtimoiy chat — kim onlayn va nima qilyapti, faollik lentasi, guruhdosh/fandosh tavsiyasi,
 // odam qidirish va QR, hammaga yozish (bloklash + shikoyat bilan). Holat bitta kv kalitida (ij_onl), lenta — ij_lenta.
 // Begona odam uchun shaxsiy xona id si — friendId(pk); id → pk bog'lanishi fid_<id> kalitida (faqat server biladi).
-import { me } from './y9.mjs';
+import { me, chatBad, chatImg } from './y9.mjs';
 import { shortName, friendMap, friendId, weekList } from './mini6.mjs';
 import { grMems } from './mem.mjs';
 import { looks } from './v33.mjs';
@@ -12,7 +12,11 @@ const ONL_MS = 5 * 60e3, // shuncha vaqt ichida ping bergan — onlayn
   KEEP_MS = 24 * 3600e3, // «oxirgi marta» ko'rinishi uchun saqlanadi
   PING_MS = 60e3,
   ONL_MAX = 1500,
-  LENTA_MAX = 80;
+  LENTA_MAX = 80,
+  NOTE_MS = 24 * 3600e3, // I1: Instagram «Notes» — 24 soat
+  NOTE_MAX = 800,
+  KZ_MAX = 500,
+  STY_MAX = 5; // I9: bir odamda bir vaqtda ko'pi bilan 5 ta story
 const isKo = pk => String(pk || '').startsWith('ko_');
 // mijoz yuboradigan holat kodlari → matn (erkin matn qabul qilinmaydi)
 export const HOLAT = {
@@ -101,6 +105,18 @@ async function karta(S, pks, w, sabab, onl, t) {
     });
 }
 
+// I9: story xaritasi ij_sty = {pk: [{u, t, ts, r}]}; 24 soatdan eskisi va 3+ shikoyat olgani ko'rsatilmaydi
+async function styMap(S, t) {
+  const M = (await S.get('ij_sty')) || {},
+    out = {};
+  for (const [pk, L] of Object.entries(M)) {
+    const ok = (L || []).filter(x => t - x.ts < NOTE_MS && (x.r || 0) < 3);
+    if (ok.length) out[pk] = ok;
+  }
+  return out;
+}
+const styOut = L => L.map(x => ({ u: x.u, t: x.t || '', ts: x.ts }));
+
 export const PUBLIC_IJ = {
   // holat: har ~90 s da (ochiq oynada); d — HOLAT kodi, h=0 — «holatimni yashir»
   async 'ij.ping'(S, b) {
@@ -141,6 +157,9 @@ export const PUBLIC_IJ = {
     const fm = await friendMap(S, w),
       dostlar = [...fm.keys()].filter(pk => !blk.has(pk));
     for (const pk of dostlar) add(pk, fm.get(pk)?.pair ? 'Juftingiz' : "Do'stingiz");
+    const kz = (await S.get('kz_' + w.pk)) || [],
+      kzSet = new Set(kz);
+    for (const pk of kz) add(pk, 'Kuzatyapsiz');
     for (const pk of await dmContacts(S, w.pk)) add(pk, 'Yozishgansiz');
     if (w.sgr)
       for (const m of (await grMems(S, w.sgr)).slice(0, 60))
@@ -179,36 +198,53 @@ export const PUBLIC_IJ = {
           .bind(day, ...kpk)
           .all()
       ).results;
-    const kart = await karta(
-      S,
-      [...new Set([...onlPk, ...tavsiyaPk, ...dostlar, ...L.map(x => x.pk), ...akt.map(r => r.pk)])],
-      w,
-      sabab,
-      onl,
-      t,
-    );
+    // I1: Notes — 24 soatlik qisqa yozuvlar; tanishlarniki oldin, keyin boshqalar (chat ochiq)
+    const NT = (await S.get('ij_note')) || {},
+      ntPk = Object.keys(NT)
+        .filter(pk => pk !== w.pk && !blk.has(pk) && !isKo(pk) && t - NT[pk].ts < NOTE_MS)
+        .sort((a, c) => Number(sabab.has(c)) - Number(sabab.has(a)) || NT[c].ts - NT[a].ts)
+        .slice(0, 30);
+    // I9: 24 soatlik rasmli story'lar — tanishlarniki oldin
+    const ST = await styMap(S, t),
+      stPk = Object.keys(ST)
+        .filter(pk => pk !== w.pk && !blk.has(pk) && !isKo(pk))
+        .sort((a, c) => Number(sabab.has(c)) - Number(sabab.has(a)) || ST[c].at(-1).ts - ST[a].at(-1).ts)
+        .slice(0, 30);
+    const barcha = [
+      ...new Set([...onlPk, ...tavsiyaPk, ...dostlar, ...L.map(x => x.pk), ...akt.map(r => r.pk), ...ntPk, ...stPk]),
+    ];
+    const kart = await karta(S, barcha, w, sabab, onl, t);
     const K = new Map(kart.map(k => [k.id, k]));
     const idOf = new Map();
-    for (const pk of new Set([...onlPk, ...tavsiyaPk, ...dostlar, ...L.map(x => x.pk), ...akt.map(r => r.pk)]))
-      idOf.set(pk, await friendId(pk));
+    for (const pk of barcha) idOf.set(pk, await friendId(pk));
+    const pkOf = new Map([...idOf].map(([pk, id]) => [id, pk]));
     const pick = pks => pks.map(pk => K.get(idOf.get(pk))).filter(Boolean);
     const lenta = [
-      ...L.map(x => ({ id: idOf.get(x.pk), m: HOLAT[x.d] || '', ts: x.ts })),
+      ...L.map(x => ({ id: idOf.get(x.pk), m: HOLAT[x.d] || '', ts: x.ts, ...(kzSet.has(x.pk) ? { kz: 1 } : {}) })),
       ...akt.map(r => ({
         id: idOf.get(r.pk),
         m: `Bugun ${r.n} ta savol ishladi · ${Math.round((100 * (r.ok || 0)) / Math.max(1, r.n))}% to‘g‘ri`,
         ts: onl[r.pk]?.t || t - 3600e3,
         akt: 1,
+        ...(kzSet.has(r.pk) ? { kz: 1 } : {}),
       })),
     ]
       .filter(x => K.has(x.id))
-      .sort((a, c) => c.ts - a.ts)
+      .sort((a, c) => (c.kz || 0) - (a.kz || 0) || c.ts - a.ts)
       .slice(0, 40)
       .map(x => ({ ...x, n: K.get(x.id).n, onl: K.get(x.id).onl, ...(K.get(x.id).lk ? { lk: K.get(x.id).lk } : {}) }));
     const [meId] = (await fidSave(S, [w.pk])).values();
     return {
       ok: 1,
-      men: { id: meId, n: shortName(w.name).name, h: onl[w.pk]?.h === 0 ? 0 : 1 },
+      men: {
+        id: meId,
+        n: shortName(w.name).name,
+        h: onl[w.pk]?.h === 0 ? 0 : 1,
+        ...(NT[w.pk] && t - NT[w.pk].ts < NOTE_MS ? { nt: NT[w.pk].m } : {}),
+        ...(ST[w.pk] ? { st: styOut(ST[w.pk]) } : {}),
+      },
+      notes: pick(ntPk).map(k => ({ ...k, nt: NT[pkOf.get(k.id)]?.m || '' })),
+      stories: pick(stPk).map(k => ({ ...k, st: styOut(ST[pkOf.get(k.id)]) })),
       onlayn: pick(onlPk).slice(0, 30),
       tavsiya: pick(tavsiyaPk).slice(0, 20),
       dostlar: pick(dostlar),
@@ -223,16 +259,156 @@ export const PUBLIC_IJ = {
     const q = str(b.q, 40).trim().replace(/[%_]/g, '');
     if (q.length < 2) return { ok: 1, list: [] };
     if (!(await rl(S, 'ijf:' + w.pk, 30, 60))) return { err: 'slow' };
+    // ism yoki guruh raqami (masalan «103») bo'yicha
     const { results } = await S.db
       .prepare(
-        "SELECT MIN(pk) pk FROM mem WHERE name LIKE ? AND pk NOT LIKE 'ko\\_%' ESCAPE '\\' GROUP BY COALESCE(tg, pk) LIMIT 25",
+        "SELECT MIN(pk) pk FROM mem WHERE (name LIKE ?1 OR gr = ?2) AND pk NOT LIKE 'ko\\_%' ESCAPE '\\' GROUP BY COALESCE(tg, pk) LIMIT 30",
       )
-      .bind('%' + q + '%')
+      .bind('%' + q + '%', q)
       .all();
     const blk = new Set(await blokList(S, w.pk));
     const pks = results.map(r => r.pk).filter(pk => pk !== w.pk && !blk.has(pk));
     const onl = await onlMap(S);
     return { ok: 1, list: await karta(S, pks, w, new Map(), onl, now()) };
+  },
+  // 12.12 (Sultan 17:18): chat to'liq ochiq — hamma foydalanuvchilar ro'yxati (kontaktlar kabi), oxirgi faollik bo'yicha, 30 tadan
+  async 'ij.all'(S, b) {
+    const w = await me(S, b);
+    if (!w) return { err: 'auth' };
+    const o = Math.max(0, Math.min(3000, Number(b.o) || 0));
+    if (!(await rl(S, 'ija:' + w.pk, 60, 60))) return { err: 'slow' };
+    const t = now();
+    const { results } = await S.db
+      .prepare(
+        `SELECT MIN(a.pk) pk FROM act a JOIN mem m ON m.pk = a.pk WHERE a.day >= ? AND a.pk NOT LIKE 'ko\\_%' ESCAPE '\\'
+         GROUP BY COALESCE(m.tg, a.pk) ORDER BY MAX(a.day) DESC, SUM(a.n) DESC LIMIT 31 OFFSET ?`,
+      )
+      .bind(dayTK(t - 60 * 864e5), o)
+      .all();
+    const blk = new Set(await blokList(S, w.pk));
+    const pks = results
+      .slice(0, 30)
+      .map(r => r.pk)
+      .filter(pk => pk !== w.pk && !blk.has(pk));
+    const onl = await onlMap(S);
+    const list = await karta(S, pks, w, new Map(), onl, t);
+    list.sort((a, c) => Number(c.onl) - Number(a.onl));
+    return { ok: 1, list, keyingi: results.length > 30 ? o + 30 : null };
+  },
+  // I1 (Sultan): Instagram «Notes» — doira ustida 60 harfli yozuv, 24 soat; bo'sh matn — o'chirish
+  async 'ij.note'(S, b) {
+    const w = await me(S, b);
+    if (!w) return { err: 'auth' };
+    const m = str(b.m, 60).replace(/\s+/g, ' ').trim();
+    if (m && chatBad(m)) return { err: chatBad(m) };
+    if (!(await rl(S, 'ijn:' + w.pk, 20, 3600))) return { err: 'slow' };
+    const t = now();
+    await kvUpdate(S, 'ij_note', {}, M => {
+      for (const [k, v] of Object.entries(M)) if (t - v.ts > NOTE_MS) delete M[k];
+      if (m) M[w.pk] = { m, ts: t };
+      else delete M[w.pk];
+      const ks = Object.keys(M);
+      if (ks.length > NOTE_MAX)
+        for (const k of ks.sort((a, c) => M[a].ts - M[c].ts).slice(0, ks.length - NOTE_MAX)) delete M[k];
+      return M;
+    });
+    S.cache?.delete?.('ij_note');
+    return { ok: 1, nt: m };
+  },
+  // I4 (Sultan): bir tomonlama kuzatish — kz_<pk> men kuzatadiganlar, kzc_<pk> kuzatuvchilar soni
+  async 'ij.follow'(S, b) {
+    const w = await me(S, b);
+    if (!w) return { err: 'auth' };
+    const pk = await dmPk(S, w, b.id);
+    if (!pk) return { err: 'bad' };
+    if (!(await rl(S, 'ijk:' + w.pk, 60, 3600))) return { err: 'slow' };
+    let ozgardi = 0;
+    await kvUpdate(S, 'kz_' + w.pk, [], L => {
+      const has = L.includes(pk);
+      if (b.on ? has : !has) return undefined;
+      ozgardi = 1;
+      return b.on ? [pk, ...L].slice(0, KZ_MAX) : L.filter(x => x !== pk);
+    });
+    if (ozgardi) await kvUpdate(S, 'kzc_' + pk, 0, n => Math.max(0, (Number(n) || 0) + (b.on ? 1 : -1)));
+    return { ok: 1, on: b.on ? 1 : 0 };
+  },
+  // I3 (Sultan): profil kartasi — ism, guruh, holat, yozuv, kuzatuvchilar, 30 kunlik faollik
+  async 'ij.profil'(S, b) {
+    const w = await me(S, b);
+    if (!w) return { err: 'auth' };
+    const pk = await dmPk(S, w, b.id);
+    if (!pk) return { err: 'room' };
+    const t = now(),
+      [k] = await karta(S, [pk], w, new Map(), await onlMap(S), t);
+    if (!k) return { err: 'room' };
+    const nt = ((await S.get('ij_note')) || {})[pk],
+      r = await S.db
+        .prepare(
+          'SELECT COALESCE(SUM(n), 0) n, COALESCE(SUM(ok), 0) ok, COUNT(*) kun FROM act WHERE pk = ? AND day >= ?',
+        )
+        .bind(pk, dayTK(t - 30 * 864e5))
+        .first();
+    const fm = await friendMap(S, w);
+    return {
+      ok: 1,
+      p: {
+        ...k,
+        ...(nt && t - nt.ts < NOTE_MS ? { nt: nt.m } : {}),
+        kz: ((await S.get('kz_' + w.pk)) || []).includes(pk) ? 1 : 0,
+        kuz: Number(await S.get('kzc_' + pk)) || 0,
+        kzn: ((await S.get('kz_' + pk)) || []).length,
+        dost: fm.has(pk) ? 1 : 0,
+        akt: { n: r?.n || 0, ok: r?.ok || 0, kun: r?.kun || 0 },
+      },
+    };
+  },
+  // I9 (Sultan «rasmli story ham»): 24 soatlik rasm + 80 harfli izoh; chat rasmi kabi R2 «story/» yo'lida
+  async 'ij.story'(S, b) {
+    const w = await me(S, b);
+    if (!w) return { err: 'auth' };
+    const t = now(),
+      izoh = str(b.t, 80).replace(/\s+/g, ' ').trim();
+    if (izoh && chatBad(izoh)) return { err: chatBad(izoh) };
+    if (!(await rl(S, 'ijs:' + w.pk, 10, 86400))) return { err: 'slow' };
+    const u = await chatImg(S, w, String(b.img || ''));
+    if (!u) return { err: 'bad' };
+    await kvUpdate(S, 'ij_sty', {}, M => {
+      for (const [k, L] of Object.entries(M)) {
+        M[k] = (L || []).filter(x => t - x.ts < NOTE_MS);
+        if (!M[k].length) delete M[k];
+      }
+      M[w.pk] = [...(M[w.pk] || []), { u, t: izoh, ts: t }].slice(-STY_MAX);
+      return M;
+    });
+    return { ok: 1, st: styOut((await styMap(S, t))[w.pk] || []) };
+  },
+  // o'z story'sini o'chirish (u — rasm manzili)
+  async 'ij.story.del'(S, b) {
+    const w = await me(S, b);
+    if (!w) return { err: 'auth' };
+    await kvUpdate(S, 'ij_sty', {}, M => {
+      const L = M[w.pk] || [];
+      if (!L.some(x => x.u === b.u)) return undefined;
+      M[w.pk] = L.filter(x => x.u !== b.u);
+      if (!M[w.pk].length) delete M[w.pk];
+      return M;
+    });
+    return { ok: 1 };
+  },
+  // shikoyat: 3 ta turli odam shikoyat qilsa story yashiriladi
+  async 'ij.story.rep'(S, b) {
+    const w = await me(S, b);
+    if (!w) return { err: 'auth' };
+    const pk = await dmPk(S, w, b.id);
+    if (!pk || !(await rl(S, 'ijsr:' + w.pk, 20, 86400))) return { err: 'bad' };
+    await kvUpdate(S, 'ij_sty', {}, M => {
+      const x = (M[pk] || []).find(v => v.u === b.u);
+      if (!x || (x.rb || []).includes(w.uid)) return undefined;
+      x.rb = [...(x.rb || []), w.uid];
+      x.r = x.rb.length;
+      return M;
+    });
+    return { ok: 1 };
   },
   // QR/havola orqali kelgan id → kim ekanini ko'rsatish (xonani ochishdan oldin)
   async 'ij.kim'(S, b) {
@@ -256,4 +432,4 @@ export const PUBLIC_IJ = {
     return { ok: 1, on: b.on ? 1 : 0 };
   },
 };
-export const IJ_YOZISH = ['ij.block'];
+export const IJ_YOZISH = ['ij.block', 'ij.note', 'ij.follow', 'ij.story', 'ij.story.rep'];
