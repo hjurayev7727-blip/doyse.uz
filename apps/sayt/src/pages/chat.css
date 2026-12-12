@@ -566,3 +566,234 @@
 .chat-plus[aria-expanded='true'] {
   background: var(--sariq);
 }
+
+/* 12.12 (Z12–Z16): ijtimoiy chat — onlayn doiralar, holat, Odamlar, Lenta, QR */
+.chat-chap__bosh {
+  gap: 8px;
+}
+.chat-chap__bosh h1 {
+  margin-right: auto;
+}
+.chat-jami {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #12804a;
+}
+.chat-jami i,
+.chat-av--onl::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #22b45a;
+}
+.chat-av {
+  position: relative;
+}
+.chat-av--onl::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 13px;
+  height: 13px;
+  border: 2.5px solid var(--yuza);
+}
+.chat-doira {
+  display: flex;
+  gap: 12px;
+  padding: 4px 16px 12px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.chat-doira::-webkit-scrollbar {
+  display: none;
+}
+.chat-doira__b {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  width: 64px;
+  flex: none;
+  color: var(--matn);
+  text-decoration: none !important;
+}
+.chat-doira__h {
+  padding: 2.5px;
+  border-radius: 50%;
+  background: var(--sariq);
+}
+.chat-doira__h .chat-av {
+  width: 54px;
+  height: 54px;
+  border: 2.5px solid var(--yuza);
+}
+.chat-doira__b small {
+  max-width: 64px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 12px;
+}
+.chat-doira__b:active .chat-doira__h {
+  transform: scale(0.94);
+}
+.chat-odamlar,
+.chat-lenta {
+  display: grid;
+  gap: 4px;
+  padding: 0 8px 16px;
+  overflow-y: auto;
+}
+.chat-odam-tepa {
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+}
+.chat-odam-qid {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  padding: 0 14px;
+  border: 1.5px solid var(--chiziq);
+  border-radius: 14px;
+  background: var(--yuza);
+  color: var(--matn);
+  font: inherit;
+}
+.chat-odam-tepa .btn {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+.chat-odam-g h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 8px 4px;
+  font-size: 15px;
+}
+.chat-odam-g h3 small {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--fon);
+  font-size: 12px;
+  color: var(--matn-2);
+}
+.chat-odam__onl {
+  color: #12804a !important;
+  font-weight: 600;
+}
+.chat-yashir {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin: 12px 8px 0;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--fon);
+  cursor: pointer;
+}
+.chat-yashir input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--sariq);
+}
+.chat-yashir span {
+  display: grid;
+  gap: 2px;
+}
+.chat-yashir small {
+  color: var(--matn-2);
+}
+.chat-lenta__q {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 4px 12px;
+  padding: 12px 8px;
+  border-bottom: 1px solid var(--chiziq);
+}
+.chat-lenta__m p {
+  margin: 2px 0;
+  line-height: 1.4;
+}
+.chat-lenta__m small {
+  color: var(--matn-2);
+}
+.chat-lenta__amal {
+  grid-column: 2;
+  display: flex;
+  gap: 6px;
+}
+.chat-onlayn--ha {
+  color: #12804a !important;
+}
+.chat-ong--bosh .btn {
+  margin-top: 8px;
+}
+/* QR oynasi */
+.qv-qr {
+  border: 0;
+  padding: var(--s5);
+  border-radius: 24px;
+  width: min(380px, calc(100vw - 24px));
+  background: var(--yuza);
+  color: var(--matn);
+  box-shadow: 0 20px 60px rgb(0 0 0 / 0.25);
+  text-align: center;
+}
+.qv-qr::backdrop {
+  background: rgb(15 20 30 / 0.45);
+}
+.qv-qr h2 {
+  font: 800 20px/1.3 var(--f-sarlavha);
+}
+.qv-qr__rasm {
+  width: min(240px, 70vw);
+  margin: 16px auto;
+  padding: 12px;
+  border-radius: 18px;
+  background: #fff;
+}
+.qv-qr__rasm svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.qv-qr__amal {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+.qv-qr__amal .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+@media (max-width: 900px) {
+  .qv-qr {
+    margin: auto 0 0;
+    width: 100vw;
+    max-width: 100vw;
+    border-radius: 24px 24px 0 0;
+    padding-bottom: max(var(--s5), env(safe-area-inset-bottom));
+  }
+}
+.chat-chap > * {
+  flex-shrink: 0;
+}
+.chat-chap > .chat-royxat,
+.chat-chap > .chat-odamlar,
+.chat-chap > .chat-lenta {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.chat-lenta__m p span {
+  display: block;
+}
+/* suhbat ochiq: umumiy non yo'li grid ustunini buzmasin (tepada «< Chat» tugmasi bor) */
+.chat > .nonyol {
+  display: none;
+}

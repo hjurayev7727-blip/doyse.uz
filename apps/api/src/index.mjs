@@ -35,6 +35,7 @@ import { PUBLIC_SERT, ADMIN_SERT } from './sert.mjs'; // 24.11 APL-0010: huquq m
 import { PUBLIC_SERTPLUS } from './sertplus.mjs'; // DOY-0041: kun savoli, variant xatolari
 import { PUBLIC_KAZUS } from './kazus.mjs';
 import { PUBLIC_Y10, kzPost } from './y10.mjs'; // 26.11: vazifalar, Mavsum yo'li, kazus posti
+import { PUBLIC_IJ, IJ_YOZISH } from './ijtimoiy.mjs';
 import { PUBLIC_Y9, ADMIN_Y9, annWeekly, mediaPurge } from './y9.mjs';
 import { PUBLIC_TEAM } from './team.mjs';
 import { PUBLIC_BOZOR, ADMIN_BOZOR } from './bozor.mjs';
@@ -147,6 +148,7 @@ const PUBLIC = {
   ...PUBLIC_AV,
   ...PUBLIC_Y8,
   ...PUBLIC_Y9,
+  ...PUBLIC_IJ,
   ...PUBLIC_TEAM,
   ...PUBLIC_BOZOR,
   ...PUBLIC_AUK,
@@ -288,6 +290,7 @@ const KO_BLOCK = new Set([
   'y9.report',
   'y9.del',
   'y9.pin',
+  ...IJ_YOZISH,
   'team.new',
   'team.join',
   'team.leave',

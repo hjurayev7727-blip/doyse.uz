@@ -76,8 +76,41 @@ const POST = {
     { room: '', title: 'Umumiy chat', last: { n: 'Sardor', t: CHAT.at(-1).t, ts: CHAT.at(-1).ts }, unread: 2 },
     { room: 'g', title: '7-guruh', last: { n: 'Ustoz', t: 'Ertaga 21:00 da dars', ts: Date.now() - 7200e3 }, unread: 1 },
     { room: 't', title: 'Adolat jamoasi', last: null, unread: 0 },
-    { room: 'f:a1', title: 'Malika R.', last: { n: 'Malika', t: 'Rahmat!', ts: Date.now() - 86400e3 * 2 }, unread: 0 },
+    { room: 'f:a1', title: 'Malika R.', onl: 1, last: { n: 'Malika', t: 'Rahmat!', ts: Date.now() - 86400e3 * 2 }, unread: 0 },
   ] }),
+  'ij.ping': () => ({ ok: 1 }),
+  'ij.people': () => {
+    const t = Date.now();
+    const P = (id, n, o = {}) => ({ id, n, gr: '103', sabab: '', onl: false, t: 0, d: '', ...o });
+    return {
+      ok: 1,
+      men: { id: 'me00000001', n: 'Sulton J.', h: 1 },
+      jami: 37,
+      onlayn: [
+        P('a1', 'Malika R.', { onl: true, t, d: 'Sertifikat testini ishlayapti', sabab: '103-guruhdoshingiz' }),
+        P('a2', 'Jasur K.', { onl: true, t, d: "O'yin o'ynayapti", sabab: "Do'stingiz" }),
+        P('a3', 'Dilnoza A.', { onl: true, t, d: 'Darsda', sabab: '103-guruhdoshingiz' }),
+        P('a4', 'Bekzod T.', { onl: true, t, d: '', sabab: 'Hozir onlayn' }),
+        P('a5', 'Shahzoda M.', { onl: true, t, d: "Kitob o'qiyapti", sabab: 'Bu hafta faol · 420 ball' }),
+      ],
+      tavsiya: [
+        P('a1', 'Malika R.', { onl: true, t, d: 'Sertifikat testini ishlayapti', sabab: '103-guruhdoshingiz' }),
+        P('a3', 'Dilnoza A.', { onl: true, t, d: 'Darsda', sabab: '103-guruhdoshingiz' }),
+        P('b1', 'Otabek N.', { t: t - 3600e3, sabab: '103-guruhdoshingiz' }),
+        P('b2', 'Nilufar S.', { t: t - 7200e3, sabab: 'Bu hafta faol · 380 ball' }),
+      ],
+      dostlar: [P('a2', 'Jasur K.', { onl: true, t, d: "O'yin o'ynayapti", sabab: "Do'stingiz" })],
+      lenta: [
+        { id: 'a1', n: 'Malika R.', m: 'Sertifikat testini ishlayapti', ts: t - 120e3, onl: true },
+        { id: 'a2', n: 'Jasur K.', m: "O'yin o'ynayapti", ts: t - 600e3, onl: true },
+        { id: 'b1', n: 'Otabek N.', m: 'Bugun 48 ta savol ishladi · 81% to‘g‘ri', ts: t - 3600e3, akt: 1 },
+        { id: 'a3', n: 'Dilnoza A.', m: 'Darsda', ts: t - 5400e3, onl: true },
+      ],
+    };
+  },
+  'ij.find': b => ({ ok: 1, list: String(b.q).length > 1 ? [{ id: 'c1', n: 'Aziza ' + b.q, gr: '104', sabab: '', onl: false, t: Date.now() - 86400e3, d: '' }] : [] }),
+  'ij.kim': () => ({ ok: 1, kim: { id: 'c1', n: 'Aziza Q.', onl: true, d: 'Darsda' } }),
+  'ij.block': () => ({ ok: 1, on: 1 }),
   'y9.chat': () => ({ ok: 1, list: CHAT, pin: CHAT[0], canPin: 1, modCost: 1 }),
   'y9.react': () => ({ ok: 1, list: CHAT }),
   'y9.pin': () => ({ ok: 1, list: CHAT }),

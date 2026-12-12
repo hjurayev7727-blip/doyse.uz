@@ -10,6 +10,8 @@ import { kirishKerak, bosh, skelet } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { harflar, korildi, korilganlar, chatSoni, coinYangila } from '../ui/qobiq.js';
 import { xabarnoma } from '../ui/komponent.js';
+import { holatPing, holatYashirin } from '../core/holat.js';
+import { bor } from '../core/router.js';
 import './chat.css';
 
 const KOD = r => (r === '' ? 'umumiy' : encodeURIComponent(r));
@@ -23,58 +25,57 @@ const soat = ts => {
 const ERR = { slow: 'Juda tez yozyapsiz — biroz kuting.', ban: 'Chatda yozish cheklangan.', short: 'Xabar bo‘sh.', room: 'Bu suhbat yopiq.', auth: 'Qayta kiring.' };
 
 export default async function chat({ p = {}, query }) {
-  const dostlarTab = query?.get('k') === 'dostlar';
+  const k = query?.get('k');
+  const tab = k === 'odamlar' || k === 'dostlar' ? 'odamlar' : k === 'lenta' ? 'lenta' : 'chatlar';
   if (!kirganmi())
     return {
       title: 'Chat',
       node: h('div.sahifa', h('h1.h1.chat-sar', 'Chat'), h('p.kichik', 'Umumiy chat, guruh, jamoa va do‘stlar bilan yozishmalar.'), kirishKerak('Chatdan foydalanish')),
     };
   const tanlangan = p.room != null ? XONA(p.room) : null;
-  const r = await api('y9.rooms', { stok: S.stok, seen: korilganlar() });
+  const [r, od] = await Promise.all([api('y9.rooms', { stok: S.stok, seen: korilganlar() }), api('ij.people', { stok: S.stok })]);
   if (!r.ok) return { title: 'Chat', node: h('div.sahifa', h('h1.h1.chat-sar', 'Chat'), bosh({ ikonka: 'chat', nom: 'Chat yuklanmadi', matn: xatoMatni(r.err) })) };
   const R = r.rooms || [];
+  const O = od.ok ? od : { onlayn: [], tavsiya: [], dostlar: [], lenta: [], men: null, jami: 0 };
 
-  let soz = '';
-  const royxat = h('div.chat-royxat', { role: 'list' });
-  const chizR = () => {
-    const L = R.filter(x => !soz || String(x.title).toLowerCase().includes(soz));
-    mount(
-      royxat,
-      ...(L.length
-        ? L.map(x =>
-            h(
-              'a.chat-q',
-              { href: '/chat/' + KOD(x.room), role: 'listitem', class: x.room === tanlangan ? 'faol' : '', 'aria-current': x.room === tanlangan ? 'page' : null },
-              h('span.chat-av', { class: x.room === '' ? 'chat-av--u' : x.room.startsWith('f:') ? 'chat-av--d' : 'chat-av--g' }, x.room === '' ? ikon('odamlar', { o: 22 }) : harflar(x.title)),
-              h('span.chat-q__matn', h('strong', x.title), h('span', x.last ? x.last.n + ': ' + x.last.t : 'Hali xabar yo‘q')),
-              h('span.chat-q__meta', h('small', x.last ? soat(x.last.ts) : ''), x.unread > 0 && h('em', x.unread > 99 ? '99+' : String(x.unread))),
-            ),
-          )
-        : [h('p.kichik.chat-bosh', 'Suhbat topilmadi.')]),
-    );
-  };
-  chizR();
+  const royxat = h(
+    'div.chat-royxat',
+    { role: 'list' },
+    ...R.map(x =>
+      h(
+        'a.chat-q',
+        { href: '/chat/' + KOD(x.room), role: 'listitem', class: x.room === tanlangan ? 'faol' : '', 'aria-current': x.room === tanlangan ? 'page' : null },
+        h('span.chat-av', { class: [x.room === '' ? 'chat-av--u' : x.room.startsWith('f:') ? 'chat-av--d' : 'chat-av--g', x.onl && 'chat-av--onl'].filter(Boolean).join(' ') }, x.room === '' ? ikon('odamlar', { o: 22 }) : harflar(x.title)),
+        h('span.chat-q__matn', h('strong', x.title), h('span', x.last ? x.last.n + ': ' + x.last.t : x.onl ? 'onlayn' : 'Hali xabar yo‘q')),
+        h('span.chat-q__meta', h('small', x.last ? soat(x.last.ts) : ''), x.unread > 0 && h('em', x.unread > 99 ? '99+' : String(x.unread))),
+      ),
+    ),
+  );
 
-  // 12.12 (Sultan): 2 tab — Chatlar · Do'stlar. Do'stlar shu yerda (Profildan olib tashlandi): m6.fr — juft seriya sherigi
-  // va oxirgi duel sheriklari; har birida «Yozish» (shaxsiy chat) va «Duel».
-  const dostlar = h('div.chat-royxat', { role: 'list' });
-  if (dostlarTab) dostlarChiz(dostlar);
   const chap = h(
     'aside.chat-chap',
-    h('div.chat-chap__bosh', h('h1', 'Chat'), h('a.ibtn.ibtn--shisha', { href: '/chat?k=dostlar', 'aria-label': 'Do‘stlar' }, ikon('odamlar'))),
+    h('div.chat-chap__bosh', h('h1', 'Chat'), O.jami > 0 && h('small.chat-jami', h('i'), O.jami + ' onlayn'), h('button.ibtn.ibtn--shisha', { type: 'button', 'aria-label': 'Mening QR kodim', title: 'Mening QR kodim', onclick: () => qrOyna(O.men) }, ikon('qr'))),
+    doiralar(O.onlayn),
     h(
       'nav.ichki-tab.chat-tab',
       { 'aria-label': 'Chat bo‘limlari' },
-      h('a', { href: '/chat', class: dostlarTab ? '' : 'faol', 'aria-current': dostlarTab ? null : 'page' }, 'Chatlar'),
-      h('a', { href: '/chat?k=dostlar', class: dostlarTab ? 'faol' : '', 'aria-current': dostlarTab ? 'page' : null }, 'Do‘stlar'),
+      ...[
+        ['chatlar', '/chat', 'Chatlar'],
+        ['odamlar', '/chat?k=odamlar', 'Odamlar'],
+        ['lenta', '/chat?k=lenta', 'Lenta'],
+      ].map(([id, url, nom]) => h('a', { href: url, class: tab === id ? 'faol' : '', 'aria-current': tab === id ? 'page' : null }, nom)),
     ),
-    ...(dostlarTab
-      ? [dostlar]
-      : [royxat]),
+    tab === 'odamlar' ? odamlar(O) : tab === 'lenta' ? lenta(O) : royxat,
   );
 
-  const xona = tanlangan != null ? R.find(x => x.room === tanlangan) || { room: tanlangan, title: 'Suhbat' } : null;
-  const ong = xona ? suhbat(xona) : h('section.chat-ong.chat-ong--bosh', h('span.chat-ong__belgi', ikon('chat', { o: 40 })), h('p', 'Suhbatni tanlang'));
+  let xona = tanlangan != null ? R.find(x => x.room === tanlangan) : null;
+  if (tanlangan != null && !xona) {
+    // QR, tavsiya yoki qidiruvdan kelgan yangi suhbat — kimligini so'raymiz
+    const kim = tanlangan.startsWith('f:') ? await api('ij.kim', { stok: S.stok, id: tanlangan.slice(2) }) : null;
+    xona = { room: tanlangan, title: kim?.kim?.n || 'Suhbat', ...(kim?.kim?.onl ? { onl: 1 } : {}), d: kim?.kim?.d || '' };
+  }
+  if (xona?.room.startsWith('f:') && !xona.d) xona.d = [...O.onlayn, ...O.tavsiya, ...O.dostlar].find(x => 'f:' + x.id === xona.room)?.d || '';
+  const ong = xona ? suhbat(xona) : h('section.chat-ong.chat-ong--bosh', h('span.chat-ong__belgi', ikon('chat', { o: 40 })), h('p', 'Suhbatni tanlang'), h('a.btn.btn--oq.btn--kichik', { href: '/chat?k=odamlar' }, 'Yangi odam topish'));
 
   return {
     title: xona ? xona.title + ' — Chat' : 'Chat',
@@ -83,28 +84,105 @@ export default async function chat({ p = {}, query }) {
   };
 }
 
-async function dostlarChiz(joy) {
-  mount(joy, skelet('qator', 3));
-  const r = await api('m6.fr', { stok: S.stok });
-  if (!r.ok) return mount(joy, bosh({ ikonka: 'odamlar', nom: 'Do‘stlar yuklanmadi', matn: xatoMatni(r.err) }));
-  const L = r.list || [];
-  if (!L.length)
-    return mount(
-      joy,
-      bosh({ ikonka: 'odamlar', nom: 'Hali do‘st yo‘q', matn: 'Kim bilan duel o‘ynasangiz yoki juft seriya boshlasangiz, u shu yerda chiqadi va unga shaxsiy yoza olasiz.', amal: h('a.btn.btn--sariq', { href: '/duel' }, 'Duel boshlash') }),
-    );
-  mount(
-    joy,
-    ...L.map(d =>
+const holatMatn = x => (x.onl ? (x.d ? x.d : 'onlayn') : x.t ? 'oxirgi marta ' + soat(x.t) : '');
+const avatar = (x, cls = '') => h('span.chat-av.chat-av--d' + cls, { class: x.onl ? 'chat-av--onl' : '', dataset: { fr: x.lk?.fr || '' } }, harflar(x.n));
+const yozish = x => '/chat/' + encodeURIComponent('f:' + x.id);
+
+// Telegram/Instagram kabi: tepada hozir onlayn tanishlar doiralari (bosilsa — suhbat)
+function doiralar(L) {
+  if (!L?.length) return null;
+  return h(
+    'div.chat-doira',
+    { role: 'list', 'aria-label': 'Hozir onlayn' },
+    ...L.slice(0, 20).map(x => h('a.chat-doira__b', { href: yozish(x), role: 'listitem', title: x.n + (x.d ? ' — ' + x.d : '') }, h('span.chat-doira__h', avatar(x)), h('small', String(x.n).split(' ')[0]))),
+  );
+}
+
+function odamKarta(x, izoh) {
+  return h(
+    'div.chat-q.chat-dost.chat-odam',
+    { role: 'listitem' },
+    avatar(x),
+    h('span.chat-q__matn', h('strong', x.n), h('span', { class: x.onl ? 'chat-odam__onl' : '' }, izoh || [holatMatn(x), x.sabab].filter(Boolean).join(' · ') || 'Doyse talabasi')),
+    h('span.chat-dost__amal', h('a.btn.btn--sariq.btn--kichik', { href: yozish(x) }, 'Yozish'), h('a.btn.btn--oq.btn--kichik', { href: '/duel' }, 'Duel')),
+  );
+}
+
+// Z15: hamma hammaga yozadi — lekin bloklash va shikoyat bor
+async function bloklash(xona) {
+  if (!confirm(xona.title + ' bloklansinmi? U sizga yoza olmaydi va tavsiyada chiqmaydi.')) return;
+  const r = await api('ij.block', { stok: S.stok, id: xona.room.slice(2), on: 1 });
+  if (!r.ok) return xabarnoma(xatoMatni(r.err), 'xato');
+  xabarnoma('Bloklandi', 'ok');
+  bor('/chat', { almashtir: true });
+}
+
+// Odamlar: qidirish, QR, hozir onlayn, tavsiya (guruhdosh, fandosh, faol), do'stlar (duel bilan)
+function odamlar(O) {
+  const natija = h('div.chat-royxat', { role: 'list', 'aria-live': 'polite' });
+  let tm = 0;
+  const kirit = h('input.chat-odam-qid', {
+    type: 'search',
+    placeholder: 'Ism bo‘yicha odam topish',
+    'aria-label': 'Ism bo‘yicha odam topish',
+    oninput: () => {
+      clearTimeout(tm);
+      const q = kirit.value.trim();
+      if (q.length < 2) return mount(natija);
+      tm = setTimeout(async () => {
+        const r = await api('ij.find', { stok: S.stok, q });
+        if (kirit.value.trim() !== q) return;
+        mount(natija, ...(r.list?.length ? r.list.map(x => odamKarta(x)) : [h('p.kichik.chat-bosh', r.ok ? 'Hech kim topilmadi.' : xatoMatni(r.err))]));
+      }, 300);
+    },
+  });
+  const yashir = h('input', { type: 'checkbox', checked: !holatYashirin(), onchange: e => (localStorage.setItem('dy_holat', e.target.checked ? '1' : '0'), holatPing(location.pathname, true), xabarnoma(e.target.checked ? 'Holatingiz boshqalarga ko‘rinadi' : 'Holatingiz yashirildi', 'ok')) });
+  const guruh = (nom, L, izoh) => L?.length && h('section.chat-odam-g', h('h3', nom, h('small', String(L.length))), h('div.chat-royxat', { role: 'list' }, ...L.map(x => odamKarta(x, izoh?.(x)))));
+  const hech = !O.onlayn.length && !O.tavsiya.length && !O.dostlar.length;
+  return h(
+    'div.chat-odamlar',
+    h('div.chat-odam-tepa', kirit, h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => qrOyna(O.men) }, ikon('qr', { o: 16 }), 'QR')),
+    natija,
+    guruh('Hozir onlayn', O.onlayn),
+    guruh('Sizga tavsiya', O.tavsiya),
+    guruh('Do‘stlar', O.dostlar),
+    hech && bosh({ ikonka: 'odamlar', nom: 'Hali tanish yo‘q', matn: 'Guruhdoshingizni ismi bilan qidiring yoki QR kodingizni ko‘rsating.', amal: h('a.btn.btn--sariq', { href: '/duel' }, 'Duel boshlash') }),
+    h('label.chat-yashir', yashir, h('span', h('b', 'Holatimni ko‘rsatish'), h('small', 'Boshqalar onlayn ekaningizni va qaysi bo‘limdaligingizni ko‘radi'))),
+  );
+}
+
+// Lenta (Threads/X kabi): tanishlar va guruhdoshlar hozir nima qilyapti, bugungi natijalar
+function lenta(O) {
+  if (!O.lenta?.length) return bosh({ ikonka: 'odamlar', nom: 'Lenta hozircha bo‘sh', matn: 'Guruhdoshlaringiz test ishlasa, o‘yin o‘ynasa yoki darsga kirsa — shu yerda ko‘rinadi.', amal: h('a.btn.btn--sariq', { href: '/chat?k=odamlar' }, 'Odam topish') });
+  return h(
+    'div.chat-lenta',
+    { role: 'list' },
+    ...O.lenta.map(x =>
       h(
-        'div.chat-q.chat-dost',
+        'article.chat-lenta__q',
         { role: 'listitem' },
-        h('span.chat-av.chat-av--d', d.ini || harflar(d.name)),
-        h('span.chat-q__matn', h('strong', d.name, d.pair ? h('span.belgi', 'juft') : null), h('span', [d.streak ? d.streak + ' kunlik seriya' : null, d.today ? 'bugun faol' : null].filter(Boolean).join(' · ') || 'Duel sherigi')),
-        h('span.chat-dost__amal', h('a.btn.btn--sariq.btn--kichik', { href: '/chat/' + encodeURIComponent('f:' + d.id) }, 'Yozish'), h('a.btn.btn--oq.btn--kichik', { href: '/duel' }, 'Duel')),
+        avatar(x),
+        h('div.chat-lenta__m', h('p', h('b', x.n), h('span', x.m)), h('small', soat(x.ts) + (x.onl ? ' · onlayn' : ''))),
+        h('span.chat-lenta__amal', h('a.btn.btn--oq.btn--kichik', { href: yozish(x) }, 'Yozish'), x.akt ? null : h('a.btn.btn--oq.btn--kichik', { href: '/duel' }, 'Duel')),
       ),
     ),
   );
+}
+
+// Mening QR kodim — skaner qilgan odam to'g'ridan-to'g'ri menga yozadi
+async function qrOyna(men) {
+  if (!men?.id) return xabarnoma('QR hozircha tayyor emas, birozdan keyin urinib ko‘ring', 'xato');
+  const url = location.origin + '/chat/' + encodeURIComponent('f:' + men.id);
+  const { renderSVG } = await import('uqr');
+  const rasm = h('div.qv-qr__rasm', { 'aria-label': 'QR kod' });
+  rasm.innerHTML = renderSVG(url, { border: 1 });
+  const d = h(
+    'dialog.qv.qv-qr',
+    { 'aria-label': 'Mening QR kodim', onclose: () => d.remove(), onclick: e => e.target === d && d.close() },
+    h('div.qv__ich', h('h2', men.n), h('p.kichik', 'Guruhdoshingiz shu kodni skaner qilsa, sizga darhol yoza oladi.'), rasm, h('div.qv-qr__amal', h('button.btn.btn--sariq', { type: 'button', onclick: () => (navigator.share ? navigator.share({ title: 'Doyse chat', url }).catch(() => {}) : navigator.clipboard?.writeText(url).then(() => xabarnoma('Havola nusxalandi', 'ok'))) }, ikon('ulash', { o: 16 }), 'Ulashish'), h('button.btn.btn--oq', { type: 'button', onclick: () => d.close() }, 'Yopish'))),
+  );
+  document.body.append(d);
+  d.showModal();
 }
 
 const RX = ['👏', '🔥', '❤️', '😂', '👍'];
@@ -133,7 +211,8 @@ function suhbat(xona) {
     oxirgi = '';
   const ro = h('div.chat-xab', { 'aria-live': 'polite' }, skelet('qator', 4));
   const holat = h('p.chat-holat', { role: 'status' });
-  const onlayn = h('small.chat-onlayn');
+  const dmHolat = dm ? (xona.onl ? xona.d || 'onlayn' : xona.seen ? 'oxirgi marta ' + soat(xona.seen) : '') : '';
+  const onlayn = h('small.chat-onlayn', { class: xona.onl ? 'chat-onlayn--ha' : '' }, dmHolat);
   const yozmoqda = h('p.chat-yozmoqda', { hidden: true }, 'yozmoqda…');
   const pinJoy = h('div.chat-pin', { hidden: true });
   const javobJoy = h('div.chat-javob', { hidden: true });
@@ -257,7 +336,8 @@ function suhbat(xona) {
         if (!bolim.isConnected) return w.close();
         if (/^on:\d+$/.test(e.data)) {
           const n = +e.data.slice(3);
-          onlayn.textContent = n > 1 ? n + ' kishi shu yerda' : '';
+          if (dm) onlayn.textContent = n > 1 ? 'onlayn · shu suhbatda' : dmHolat;
+          else onlayn.textContent = n > 1 ? n + ' kishi shu yerda' : '';
         } else if (e.data === 'new') ol(false);
         else if (e.data === 'typing') {
           yozmoqda.hidden = false;
@@ -397,6 +477,8 @@ function suhbat(xona) {
       h('a.ibtn.chat-orqa', { href: '/chat', 'aria-label': 'Suhbatlar ro‘yxati' }, ikon('chap')),
       h('span.chat-av', { class: xona.room === '' ? 'chat-av--u' : dm ? 'chat-av--d' : 'chat-av--g' }, xona.room === '' ? ikon('odamlar', { o: 20 }) : harflar(xona.title)),
       h('div.chat-ong__nom', h('strong', xona.title), onlayn),
+      dm && h('a.ibtn', { href: '/duel', 'aria-label': 'Duelga chaqirish', title: 'Duelga chaqirish' }, ikon('oyinlar')),
+      dm && h('button.ibtn', { type: 'button', 'aria-label': 'Bloklash', title: 'Bloklash', onclick: () => bloklash(xona) }, ikon('qulf')),
       dm && h('button.ibtn', { type: 'button', 'aria-label': 'Coin yuborish', title: 'Coin yuborish', onclick: () => ((qosh.hidden = false), qosh.querySelector('.chat-coin') || qosh.append(coinForma())) }, ikon('tanga')),
     ),
     pinJoy,
