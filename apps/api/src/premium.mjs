@@ -10,6 +10,7 @@ import { stokGet } from './stok.mjs';
 import { ev } from './ph.mjs'; // 14.10: PostHog (serverdan)
 import { md5 } from './md5.mjs';
 import { akPaid, isAkOrder } from './akkurs.mjs';
+import { kbPaid, isKbOrder } from './kitobsot.mjs';
 import { isVipOrder, vipPaid, ulush } from './ustpul.mjs';
 import { VIP } from './ulush.mjs';
 import { apSyncPk } from './apsync.mjs'; // 16.11 ko'prik: Doyse Premium/VIP/sinov → A+   // 16.11 Mini App v6: VIP tarifi PLAN_DEF da ham (ulush.mjs — sof, halqasiz)
@@ -550,6 +551,7 @@ export async function orderPaid(S, o, ext) {
   if (o.status === 'paid') return o;
   if (isCoinOrder(o)) return coinPaid(S, o, ext); // 26.11: coin paketi
   if (o.gr === 'pass' && /^pass:/.test(o.note || '')) return passPaid(S, o, ext);
+  if (isKbOrder(o)) return kbPaid(S, o, ext); // 12.12: elektron kitob
   if (isAkOrder(o)) return akPaid(S, o, ext); // 10.11: Akademiya kursi — Premium kunlari emas; kurs avval ochiladi, keyin buyurtma yopiladi
   if (isVipOrder(o)) {
     const v = await vipPaid(S, o, ext);
@@ -1404,7 +1406,7 @@ export const ADMIN_PREMIUM = {
       { results: gr } = await S.db.prepare("SELECT k, v FROM kv WHERE (k >= 'cfg_' AND k < 'cfg_\uffff')").all();
     const c = await S.db
       .prepare(
-        "SELECT (SELECT COUNT(*) FROM sub WHERE until > ?1) act, (SELECT COUNT(*) FROM sub WHERE until > ?1 AND trial = 1 AND src = 'trial') tri, (SELECT COALESCE(SUM(amount),0) FROM pay WHERE status = 'paid' AND method <> 'stars' AND COALESCE(gr, '') <> 'ak' AND method <> 'admin') sum, (SELECT COALESCE(SUM(amount),0) FROM pay WHERE status = 'paid' AND method = 'stars') stars",
+        "SELECT (SELECT COUNT(*) FROM sub WHERE until > ?1) act, (SELECT COUNT(*) FROM sub WHERE until > ?1 AND trial = 1 AND src = 'trial') tri, (SELECT COALESCE(SUM(amount),0) FROM pay WHERE status = 'paid' AND method <> 'stars' AND COALESCE(gr, '') NOT IN ('ak', 'kb') AND method <> 'admin') sum, (SELECT COALESCE(SUM(amount),0) FROM pay WHERE status = 'paid' AND method = 'stars') stars",
       )
       .bind(now())
       .first();

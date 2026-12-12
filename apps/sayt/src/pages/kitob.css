@@ -66,3 +66,85 @@
     display: none;
   }
 }
+/* 12.12: sotib olish — elektron (sayt to'lovi) va bosma buyurtma */
+.kb-davomi {
+  display: grid;
+  gap: 10px;
+}
+.kbs-elektron {
+  display: grid;
+  gap: 6px;
+  margin-top: 4px;
+}
+.kbs-xabar:empty {
+  display: none;
+}
+.kbs-bosma {
+  width: min(100%, 860px);
+  user-select: text;
+}
+.kbs-bosma > summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 4px 0;
+}
+.kbs-bosma > summary::-webkit-details-marker {
+  display: none;
+}
+.kbs-bosma > summary::after {
+  content: '▾';
+  float: right;
+  color: var(--matn-2);
+}
+.kbs-bosma[open] > summary::after {
+  content: '▴';
+}
+.kbs-forma {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+.kbs-turlar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.kbs-tur {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--chiziq);
+  border-radius: 12px;
+  cursor: pointer;
+}
+.kbs-tur span {
+  flex: 1;
+}
+.kbs-tur b {
+  white-space: nowrap;
+}
+.kbs-tur input {
+  accent-color: var(--matn);
+}
+@media (max-width: 560px) {
+  .kbs-tur {
+    flex-wrap: wrap;
+  }
+  .kbs-tur b {
+    flex-basis: 100%;
+    padding-left: 26px;
+  }
+}
+.kbs-bosma > summary .kichik {
+  white-space: nowrap;
+}
+.kbs-tur:has(input:checked) {
+  border-color: var(--sariq);
+  background: var(--sariq-och);
+}
+.kbs-jami {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.1rem;
+}

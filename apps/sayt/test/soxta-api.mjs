@@ -58,7 +58,9 @@ const APLUS = {
   'mock.finish': () => ({ ok: 1 }),
 };
 const POST = {
-  'web.kitob.och': b => ({ ok: 1, n: 170, m: 12, e: 1, s: 'x', belgi: '1234', id: b.id }),
+  'web.kitob.och': b => ({ ok: 1, n: 170, m: 12, e: 1, s: 'x', belgi: '1234', id: b.id, narx: { nom: 'Davlat va huquq asoslari', pdf: 5000, rangli: 35000, 'oq-qora': 25000 } }),
+  'web.kitob.buy': () => ({ ok: 1, id: 'B123456789', pending: 1, amount: 5000, karta: 'Karta: 8600 0000 0000 0001' }),
+  'web.kitob.bosma': () => ({ ok: 1, id: 'P12345678', jami: 35000 }),
   'm6.fr': () => ({ ok: 1, list: [{ id: 7, name: 'Dilnoza Aliyeva', ini: 'DA', streak: 5, today: 1, xp: 1200, pair: 1 }, { id: 9, name: 'Jasur Karimov', ini: 'JK', streak: 0, today: 0, xp: 640 }] }),
   'y9.rooms': () => ({ ok: 1, rooms: [
     { room: '', title: 'Umumiy chat', last: { n: 'Sardor', t: CHAT.at(-1).t, ts: CHAT.at(-1).ts }, unread: 2 },

@@ -8,6 +8,7 @@ import { bor } from '../core/router.js';
 import { ikon } from '../ui/ikon.js';
 import { bosh, kirishKerak } from '../ui/komponent.js';
 import { KITOBLAR } from '../data/kitoblar.js';
+import { elektronOlish, bosmaBuyurtma } from '../ui/kitobsot.js';
 import './kitob.css';
 
 const belgiFon = matn => {
@@ -49,8 +50,18 @@ export default async function kitobSahifa({ p }) {
     kuz.observe(s);
     sahifalar.append(s);
   }
+  const tolandi = new URLSearchParams(location.search).has('paid');
   if (r.m < r.n)
-    sahifalar.append(h('div.karta.kb-davomi', h('strong', 'Davomi yopiq'), h('p', 'To‘liq kitob sotib olingandan keyin ochiladi.')));
+    sahifalar.append(
+      h(
+        'div.karta.kb-davomi',
+        h('strong', 'Davomi yopiq'),
+        h('p', `Siz ${r.m} betni o‘qidingiz. Qolgan ${r.n - r.m} bet to‘liq nusxani olganlar uchun ochiq.`),
+        tolandi ? h('p.kichik', 'To‘lov tekshirilmoqda. Bir-ikki daqiqadan keyin sahifani yangilang.') : null,
+        r.narx ? elektronOlish(k.id, r.narx) : null,
+      ),
+    );
+  if (r.narx) sahifalar.append(bosmaBuyurtma(k.id, r.narx));
 
   const otish = n => {
     const t = sahifalar.querySelector(`[data-n="${Math.min(Math.max(1, n), r.m)}"]`);

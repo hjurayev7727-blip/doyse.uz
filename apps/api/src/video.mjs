@@ -3,6 +3,7 @@
 import { who, webWho } from './sayt.mjs';
 import { ugPremium, ugTeacher } from './sayt3.mjs';
 import { now } from './util.mjs';
+import { kitobOlinganmi, KITOB_NARX } from './kitobsot.mjs';
 
 const KEYS = new Set(['jh-m08']); // R2 da to'liq videosi bor mavzular
 // 12.12 (Sultan): Sertifikat kitoblari faqat saytda o'qiladi, PDF berilmaydi (yuklab olinmasin). Har sahifa — rasm:
@@ -11,11 +12,6 @@ const KEYS = new Set(['jh-m08']); // R2 da to'liq videosi bor mavzular
 const KITOB = { 'qonunchilik-1': 349, 'qonunchilik-2': 315, dha: 170 };
 // 12.12 (Sultan): kirgan har kim boshidagi BEPUL betni o'qiydi, to'liq kitob — sotib olganga (D1 kv: «kb_<id>_<tg>»).
 const BEPUL = 10;
-export const kitobOlinganmi = async (S, tg, id) =>
-  !!(await S.db
-    ?.prepare('SELECT 1 FROM kv WHERE k = ?')
-    .bind('kb_' + id + '_' + tg)
-    .first());
 const ruxsat = async (S, tg, id) => ((await kitobOlinganmi(S, tg, id)) ? KITOB[id] : Math.min(BEPUL, KITOB[id]));
 const TTL = 3 * 3600e3,
   enc = new TextEncoder();
@@ -50,7 +46,15 @@ export const PUBLIC_VIDEO = {
     if (!S.env?.VID || !S.env?.TG_SECRET) return { err: 'off' };
     const m = await ruxsat(S, s.tg, id),
       e = now() + TTL;
-    return { ok: 1, n: KITOB[id], m, e, s: await sig(S.env, 'kb:' + id + ':' + m, e), belgi: String(s.tg).slice(-4) };
+    return {
+      ok: 1,
+      n: KITOB[id],
+      m,
+      e,
+      s: await sig(S.env, 'kb:' + id + ':' + m, e),
+      belgi: String(s.tg).slice(-4),
+      narx: KITOB_NARX[id],
+    };
   },
 };
 

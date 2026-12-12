@@ -48,6 +48,7 @@ import { PUBLIC_TAQDIM, tqUp, tqGet } from './taqdim.mjs'; // 15.11: interaktiv 
 import { PUBLIC_YENGIL } from './yengil.mjs'; // 15.11: yengilliklar va video savollar   // 14.11 24-poll: Ustoz studiyasi — dars ssenariylari
 import { PUBLIC_DOSYE } from './dosye.mjs'; // 14.11: Talaba «Dosye stoli» — ustoz darsi talaba tomonidan
 import { PUBLIC_AKKURS } from './akkurs.mjs';
+import { PUBLIC_KITOBSOT } from './kitobsot.mjs';
 import { PUBLIC_AKPROG, ADMIN_AKPROG } from './akprog.mjs'; // 12.11 (qaror 26): kurs progressi, yakuniy test, sertifikat, so'rovlar
 import { PUBLIC_AKEXTRA, akStats, akWaitJob } from './akextra.mjs';
 import { PUBLIC_KBWEB } from './kbweb.mjs'; // 13.11: kunlik mukofot — saytga kirgan har kimga   // 13.11 12-poll: kutish ro'yxati, baho, kurs TOP 10
@@ -140,6 +141,7 @@ const PUBLIC = {
   ...PUBLIC_AKKURS,
   ...PUBLIC_USTPUL,
   ...PUBLIC_VIDEO,
+  ...PUBLIC_KITOBSOT,
   ...PUBLIC_M6,
   ...PUBLIC_AV,
   ...PUBLIC_Y8,
