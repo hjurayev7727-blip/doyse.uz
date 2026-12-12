@@ -17,7 +17,7 @@ export async function POST(request: NextRequest) {
   if (!cfg || !api) return new NextResponse("bot sozlanmagan", { status: 503 });
   // 12.12 (2-bosqich): Doyse webhookidan uzatilgan A+ guruh yangilanishi — x-ichki kaliti (lib/doyse-guruh.ts, api/src/aplusko.mjs)
   const ichki = request.headers.get("x-ichki");
-  const uzatilgan = !!ichki && secretEquals(ichki, await ichkiKalit(cfg.TELEGRAM_BOT_TOKEN));
+  const uzatilgan = !!ichki && ichki.length >= 32 && secretEquals(ichki, await ichkiKalit());
   if (!uzatilgan && !secretEquals(request.headers.get("x-telegram-bot-api-secret-token"), cfg.TELEGRAM_WEBHOOK_SECRET)) {
     return new NextResponse("forbidden", { status: 403 });
   }

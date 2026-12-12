@@ -2,17 +2,33 @@
 // A+ worker (huquq.doyse.uz) guruh/kanal ishlarini Doyse boti nomidan bajaradi:
 //   1) A+ → Doyse: service binding orqali https://ichki/tg/<metod> — so'rov Doyse tokeni (BOT_TOKEN) bilan Telegramga ketadi;
 //   2) Doyse → A+: Doyse webhookiga A+ guruhlaridan kelgan yangilanishlar A+ /api/bot ga uzatiladi (env.APLUS service binding).
-// Kalit: ikkala workerda ham bor A+ bot tokenidan hosila (sha256) — yangi sir kerak emas. Kalit: app_settings.doyse_guruh = '1' (bazadan, deploysiz).
+// Yoqish: app_settings.doyse_guruh = '1' (bazadan, deploysiz).
 // Hamjamiyat guruhi bu ko'prikdan tashqarida (uni Doyse 08.10 dan beri o'zi boshqaradi).
 
-const enc = new TextEncoder();
-export async function ichkiKalit(token) {
-  token = String(token || '')
-    .trim()
-    .replace(/^["']|["']$/g, ''); // 12.12: sir qiymatidagi bo'shliq/qo'shtirnoq kalitni buzmasin
-  if (!token) return '';
-  const h = await crypto.subtle.digest('SHA-256', enc.encode('doyse-ichki:' + token));
-  return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, '0')).join('');
+// Kalit: app_settings.ichki_kalit (tasodifiy 64 belgi, JSON satr) — ikkala worker ham shu bazani o'qiydi; yo'q bo'lsa birinchi so'rovda yaratiladi.
+// 12.12: avval A+ tokenidan hosila edi — prod Doyse API'da APLUS_BOT_TOKEN yo'qligi sabab 403 berdi.
+let kalitKesh = '';
+export async function ichkiKalit(env) {
+  if (kalitKesh) return kalitKesh;
+  const oqi = async () => {
+    const r = await env.DB.prepare("SELECT value FROM app_settings WHERE key = 'ichki_kalit'").first();
+    try {
+      return r?.value ? String(JSON.parse(r.value)) : '';
+    } catch {
+      return '';
+    }
+  };
+  let k = await oqi();
+  if (!k) {
+    const b = crypto.getRandomValues(new Uint8Array(32));
+    const yangi = [...b].map(x => x.toString(16).padStart(2, '0')).join('');
+    await env.DB.prepare("INSERT OR IGNORE INTO app_settings (key, value, updated_at) VALUES ('ichki_kalit', ?, ?)")
+      .bind(JSON.stringify(yangi), new Date().toISOString())
+      .run();
+    k = await oqi();
+  }
+  if (k.length >= 32) kalitKesh = k;
+  return k;
 }
 
 // Bot sozlamalarini o'zgartiradigan metodlar ko'prikdan o'tmaydi
@@ -22,8 +38,8 @@ const json = (o, status = 200) =>
   new Response(JSON.stringify(o), { status, headers: { 'Content-Type': 'application/json; charset=utf-8' } });
 
 export async function ichki(req, env) {
-  const kalit = await ichkiKalit(env.APLUS_BOT_TOKEN);
-  if (!kalit || !env.BOT_TOKEN) return json({ ok: false, description: 'token yo‘q' }, 403);
+  const kalit = await ichkiKalit(env).catch(() => '');
+  if (!kalit || !env.BOT_TOKEN) return json({ ok: false, description: 'kalit yoki token yo‘q' }, 403);
   if (req.headers.get('x-ichki') !== kalit) return json({ ok: false, description: 'kalit mos emas' }, 403);
   const p = new URL(req.url).pathname;
   if (p === '/ichki/webhook') return webhookYangila(env);
@@ -99,7 +115,7 @@ export async function aplusgaUzat(up, env, ctx, ham) {
       .first()
       .catch(() => null));
   if (!biz) return false;
-  const kalit = await ichkiKalit(env.APLUS_BOT_TOKEN);
+  const kalit = await ichkiKalit(env);
   ctx.waitUntil(
     env.APLUS.fetch('https://huquq.doyse.uz/api/bot', {
       method: 'POST',

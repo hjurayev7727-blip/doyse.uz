@@ -9,11 +9,21 @@ import { createSupabaseAdmin } from "@/lib/supabase/server";
 
 type Fetcher = { fetch(input: string, init?: RequestInit): Promise<Response> };
 
-export async function ichkiKalit(token = process.env.TELEGRAM_BOT_TOKEN): Promise<string> {
-  token = String(token ?? "").trim().replace(/^["']|["']$/g, "");
-  if (!token) return "";
-  const h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("doyse-ichki:" + token));
-  return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, "0")).join("");
+/** Ichki kalit: app_settings.ichki_kalit (Doyse API birinchi so'rovda yaratadi) — ikkala worker bir bazani o'qiydi */
+let kalitKesh = "";
+export async function ichkiKalit(): Promise<string> {
+  if (kalitKesh) return kalitKesh;
+  try {
+    const { data } = await createSupabaseAdmin().from("app_settings").select("value").eq("key", "ichki_kalit").maybeSingle<{ value: unknown }>();
+    const k = typeof data?.value === "string" ? data.value : "";
+    if (k.length >= 32) kalitKesh = k;
+    return k;
+  } catch {
+    return "";
+  }
+}
+export function _kalitQoy(k: string) {
+  kalitKesh = k;
 }
 
 function doyseApi(): Fetcher | null {
