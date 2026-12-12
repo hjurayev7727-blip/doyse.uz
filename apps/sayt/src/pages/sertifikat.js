@@ -75,7 +75,7 @@ export default async function sertifikat({ p }) {
     ichi = blok(
       'Maktab darsliklari',
       { id: 's-d' },
-      h('div.plitka-tor.sert-dt-tor', ...DARSLIKLAR.map(d => h('a.plitka.sert-dt', { href: '/sertifikat/darslik/' + d.sinf, style: '--r:#C99400' }, h('span.sert-dt__sinf', String(d.sinf), h('small', '-sinf')), h('span.plitka__nom', 'Davlat va huquq asoslari'), h('span.kichik', son(d.darslar.length) + ' ta dars · test')))),
+      h('div.plitka-tor.sert-dt-tor', ...DARSLIKLAR.map(d => h('a.plitka.sert-dt', { href: '/sertifikat/darslik/' + d.sinf, style: '--r:#C99400' }, h('span.sert-dt__muq', h('img', { src: '/rasm/darslik/dha-' + d.sinf + '.webp', alt: d.nom + ' darsligi muqovasi', loading: 'lazy', width: 120, height: 170 }), h('span.sert-dt__sinf', String(d.sinf), h('small', '-sinf'))), h('span.plitka__nom', 'Davlat va huquq asoslari'), h('span.kichik', son(d.darslar.length) + ' ta dars · test')))),
       h('div.ruyxat', qator({ url: '/sertifikat/giper', nom: 'GIPER dasturi', izoh: GIPER.length + ' kunlik tayyorlov', ikonka: 'kalendar', rang: '#C99400' })),
     );
   } else if (tab === 'kitoblar') {
