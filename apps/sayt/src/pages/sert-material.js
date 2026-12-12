@@ -110,14 +110,14 @@ async function dars(m) {
     if (!kirganmi()) return bor('/kirish?qayt=' + encodeURIComponent(location.pathname));
     e.currentTarget.disabled = true;
     const r = await api('web.aplus', { token: S.token, x: 'mashq.start', slug: x.s });
-    if (r?.ok && r.id) return bor('/dars/urinish/' + r.id);
+    if (r?.ok && r.id) return bor('/dars/urinish/' + r.id + '?d=' + encodeURIComponent(m));
     e.currentTarget.disabled = false;
     xabar.textContent = r?.reason === 'no_questions' ? 'Bu dars bo‘yicha savollar hali yo‘q.' : r?.reason === 'limit' ? 'Bugungi bepul urinish tugadi.' : xatoMatni(r?.err || r?.reason);
   };
   // 12.12 15:08 (Sultan 2-band): darsni bosish = darhol test; oraliq sahifa faqat xato bo'lsa ko'rinadi
   if (kirganmi()) {
     const r = await api('web.aplus', { token: S.token, x: 'mashq.start', slug: x.s }).catch(() => null);
-    if (r?.ok && r.id) return bor('/dars/urinish/' + r.id, { almashtir: true });
+    if (r?.ok && r.id) return bor('/dars/urinish/' + r.id + '?d=' + encodeURIComponent(m), { almashtir: true });
     xabar.textContent = r?.reason === 'no_questions' ? 'Bu dars bo‘yicha savollar hali yo‘q.' : r?.reason === 'limit' ? 'Bugungi bepul urinish tugadi.' : xatoMatni(r?.err || r?.reason);
   }
   return sahifa(

@@ -10,6 +10,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, bosh, tugma, xato, kirishKerak } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { manbaAjrat } from '../core/manba.js';
 import { ushlab } from '../core/harakat.js';
 import { statistika } from '../core/malumot.js';
 
@@ -35,7 +36,7 @@ export default async function apDars({ p, path, query }) {
   if (path === '/dars/jonli') return jonli();
   if (path === '/dars/yozilish') return yozilish(query || new URLSearchParams());
   if (path.startsWith('/dars/topshiriq/')) return topshiriq(p.id);
-  return urinish(p.id);
+  return urinish(p.id, query || new URLSearchParams());
 }
 
 /* ---------- kun materiali ---------- */
@@ -134,7 +135,7 @@ async function topshiriq(id) {
 }
 
 /* ---------- test pleyeri ---------- */
-async function urinish(id) {
+async function urinish(id, query = new URLSearchParams()) {
   const r = await ap('attempt', { id });
   if (!r.ok) return sahifa('Test', bosh({ ikonka: 'vazifa', nom: 'Urinish topilmadi', amal: tugma('Darsga qaytish', { href: '/dars', tur: 'oq' }) }));
   const at = r.attempt;
@@ -143,14 +144,19 @@ async function urinish(id) {
   const L = ids.map(i => qi[i]).filter(Boolean);
   const A = Object.fromEntries((r.answers || []).map(x => [x.question_id, x]));
   const sinov = at.mode === 'mock' || at.mode === 'contest';
-  const nom = at.mode === 'contest' ? 'Musobaqa' : sinov ? 'Sinov imtihoni' : at.label === 'blitz' ? 'Blits' : at.mode === 'daily' ? 'Kunlik test' : 'Topshiriq';
+  // P55 (12.12): darslik testi — sarlavha dars nomi, yo'l Sertifikat › darslik
+  const { DARSLIKLAR } = query.get('d') ? await import('./sertifikat.js') : {};
+  const dk = DARSLIKLAR?.find(x => x.darslar.some(y => y.m === query.get('d')));
+  const dl = dk?.darslar.find(y => y.m === query.get('d'));
+  const yolU = dk ? [{ nom: 'Sertifikat', url: '/sertifikat' }, { nom: dk.nom, url: '/sertifikat/darslik/' + dk.sinf }] : YOL;
+  const nom = dl ? dl.t : at.mode === 'contest' ? 'Musobaqa' : sinov ? 'Sinov imtihoni' : at.label === 'blitz' ? 'Blits' : at.mode === 'daily' ? 'Kunlik test' : 'Topshiriq';
   let i = 0;
   if (!at.finished_at && !sinov) {
     const k = L.findIndex(q => !A[q.id]);
     i = k < 0 ? L.length - 1 : k;
   }
   const joy = h('div.ap-test');
-  const node = h('div.sahifa.ap', sarlavha({ yol: YOL, nom, izoh: sinov ? 'Javoblar oxirida tekshiriladi.' : 'Javobdan keyin izoh va manba ko‘rinadi.' }), joy);
+  const node = h('div.sahifa.ap', sarlavha({ yol: yolU, nom, izoh: sinov ? 'Javoblar oxirida tekshiriladi.' : 'Javobdan keyin izoh va manba ko‘rinadi.' }), joy);
   let taymer = 0;
 
   const javob = q => A[q.id]?.response;
@@ -249,7 +255,7 @@ async function urinish(id) {
       ? h('div.imt-pastki', tugma('Oldingi', { tur: 'oq', disabled: !i, onclick: () => ((i -= 1), chiz()) }), i + 1 < L.length ? tugma('Keyingi', { onclick: () => ((i += 1), chiz()), ikonka: 'strelka' }) : tugma('Ko‘rib chiqish', { onclick: korib }))
       : fb
         ? h('div.imt-pastki', h('span'), tugma(i + 1 < L.length ? 'Keyingi' : 'Natija', { ikonka: 'strelka', onclick: () => (i + 1 < L.length ? ((i += 1), chiz(), scrollTo({ top: 0 })) : yakunla()) }))
-        : h('div.imt-pastki', h('span'), tugma('Javob berish', { onclick: yubor }));
+        : h('div.imt-pastki', h('span'), tugma('Javob berish', { onclick: yubor, disabled: !javob(q) && !['open', 'ordering'].includes(q.type) }));
     const xarita = sinov
       ? h(
           'aside.karta.ap-xarita',
@@ -267,9 +273,10 @@ async function urinish(id) {
           'section.karta.ap-savol',
           h('span.kd-teg', i + 1 + ' / ' + L.length),
           q.context ? h('p.kichik.ap-kontekst', q.context) : null,
-          h('p.imt-savol', q.stem),
+          h('p.imt-savol', manbaAjrat(q.stem)[0]),
+          manbaAjrat(q.stem)[1] ? h('p.imt-savol__manba', ikon('kitob', { o: 14 }), manbaAjrat(q.stem)[1]) : null,
           ...savolTana(q, qulf),
-          fb ? h('div.imt-fikr' + (fb.correct ? '.imt-fikr--ok' : ''), h('strong', fb.correct ? 'To‘g‘ri!' : 'Noto‘g‘ri.'), fb.correct ? null : h('p', 'To‘g‘ri javob: ' + ansMatn(q, fb.answer)), fb.explanation ? h('p', fb.explanation) : null, fb.sourceNote ? h('p.kichik', 'Manba: ' + fb.sourceNote) : null) : null,
+          fb ? h('div.imt-fikr' + (fb.correct ? '.imt-fikr--ok' : ''), h('strong', fb.correct ? 'To‘g‘ri!' : 'Noto‘g‘ri.'), fb.correct ? null : h('p', 'To‘g‘ri javob: ' + ansMatn(q, fb.answer)), fb.explanation ? h('p', fb.explanation) : !fb.correct ? h('p', 'To‘g‘ri javobni darslikdan qayta o‘qing.') : null, fb.sourceNote || manbaAjrat(q.stem)[1] ? h('p.kichik', ikon('kitob', { o: 14 }), ' Manba: ' + (fb.sourceNote || manbaAjrat(q.stem)[1])) : null) : null,
           ogohJoy,
           pastki,
         ),

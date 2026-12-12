@@ -1,6 +1,7 @@
 // Mashq rejimlari — yangi dizaynda, to'liq ekran (11.12.2026, eski #/mashq-* va #/kunlik o'rniga).
 // /mashq/bugun — Bugungi vazifa (dt.get / dt.ans), /mashq/blits, /mashq/sprint, /mashq/diagnostika, /mashq/aqlli, /mashq/xatolar.
 // ?bank=sert — Milliy sertifikat banki (blits, diagnostika, aqlli = sert.xk). Server o'zgarmaydi; javob darhol, izoh va manba bilan.
+import { manbaAjrat } from '../core/manba.js';
 import { tangaBelgi } from '../ui/qobiq.js';
 import './imtihon.css';
 import { h, mount, son } from '../core/dom.js';
@@ -305,11 +306,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
 }
 
 // P56 (12.12): savol oxiridagi «('DHA' 8-sinf darsligi, 3-dars)» kabi manba matndan ajratiladi va savol ostida kichik qatorda ko'rinadi
-export function manbaAjrat(t) {
-  const m = /\s*\(\s*([^()]*(darslig|dars\b|-dars|modda|kodeks|qonun)[^()]*)\)\s*\??\s*$/i.exec(String(t || ''));
-  if (!m || m.index < 10) return [t, ''];
-  return [t.slice(0, m.index).trim() + (/\?\s*$/.test(t) && !/\?$/.test(t.slice(0, m.index).trim()) ? '?' : ''), m[1].replace(/['‘’"«»]/g, '').trim()];
-}
+export { manbaAjrat };
 const xabarnomaYoz = m => xabarnoma(m, 'xato');
 
 function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl }) {

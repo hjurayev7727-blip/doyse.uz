@@ -18,6 +18,8 @@ const MAXSUS = [
   [/^\/sertifikat\/(qonun)\/?$/, () => '/sertifikat/qonunlar'],
   [/^\/sertifikat\//, () => '/sertifikat'],
   [/^\/kitob\//, () => '/sertifikat'],
+  // P55: darslik testi — orqaga o'sha darslikka
+  [/^\/dars\/urinish\//, (m, q) => (/^darslik-(\d+)-/.test(q.get('d') || '') ? '/sertifikat/darslik/' + /^darslik-(\d+)-/.exec(q.get('d'))[1] : '/dars')],
   [/^\/dars\//, () => '/dars'],
   [/^\/kurslar\/([^/]+)\/(dars|test)/, m => '/kurslar/' + m[1]],
   [/^\/studiya\/(dars|natija)\//, () => '/studiya/darslar'],
@@ -45,7 +47,7 @@ export function ota(path, q = new URLSearchParams(location.search)) {
   return '/';
 }
 
-const NOM = { '/sertifikat/qonun': 'Qonun', '/sertifikat/oyin-tanla': "O'yin tanlash", '/': 'Bosh sahifa', '/sertifikat': 'Sertifikat', '/sertifikat/qonunlar': 'Qonunlar', '/fanlar': 'Fanlar', '/dars': 'Dars', '/chat': 'Chat', '/oyinlar': "O'yinlar", '/kurslar': 'Kurslar', '/studiya': 'Studiya', '/studiya/darslar': 'Darslarim', '/kabinet': 'Kabinet', '/coin': 'Doyse coin', '/ustoz': 'Ustoz kabineti' };
+const NOM = { '/sertifikat/darslik/8': '8-sinf darsligi', '/sertifikat/darslik/9': '9-sinf darsligi', '/sertifikat/darslik/10': '10-sinf darsligi', '/sertifikat/darslik/11': '11-sinf darsligi', '/sertifikat/qonun': 'Qonun', '/sertifikat/oyin-tanla': "O'yin tanlash", '/': 'Bosh sahifa', '/sertifikat': 'Sertifikat', '/sertifikat/qonunlar': 'Qonunlar', '/fanlar': 'Fanlar', '/dars': 'Dars', '/chat': 'Chat', '/oyinlar': "O'yinlar", '/kurslar': 'Kurslar', '/studiya': 'Studiya', '/studiya/darslar': 'Darslarim', '/kabinet': 'Kabinet', '/coin': 'Doyse coin', '/ustoz': 'Ustoz kabineti' };
 /** Ko'rilgan sahifalar nomi (non yo'li va strelka yozuvi uchun): manzil → sarlavha. */
 const NOMLAR = {};
 export const nomEsla = (url, nom) => nom && (NOMLAR[url] = nom);

@@ -1414,3 +1414,20 @@ i.imt-n {
   .ap-yoz > * { grid-column: 1; }
   .ap-yoz > .ap-xulosa { grid-column: 2; grid-row: 1 / span 6; position: sticky; top: 88px; }
 }
+
+/* P56 (12.12): savol manbasi — savol ostida kichik qator */
+.imt-savol__manba {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: -4px 0 12px;
+  font-size: 12px;
+  color: var(--matn-3, #888);
+}
+/* P58: variant tanlanmaguncha «Javob berish» kulrang */
+.imt-pastki .btn:disabled {
+  background: var(--fon-3, #e9e4d6);
+  color: var(--matn-3, #888);
+  box-shadow: none;
+  cursor: not-allowed;
+}

@@ -1538,3 +1538,15 @@ dialog.kod-oyna::backdrop { background: rgba(16, 24, 40, 0.45); }
 }
 /* P31: kompyuterda qidiruv sahifasida faqat yuqoridagi maydon */
 @media (min-width: 1024px) { .qid-sahifa-maydon { display: none; } }
+
+/* P61: bajarilgan test */
+.xizmat__bajarildi {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: #e3f5ea;
+  color: #1d7a48;
+  font-weight: 700;
+}

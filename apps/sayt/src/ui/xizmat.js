@@ -6,7 +6,7 @@ import { songgiQosh } from '../core/malumot.js';
 import { sarlavha, tugma } from './komponent.js';
 import { ikon } from './ikon.js';
 
-export function xizmatSahifa({ yol, nom, tavsif, rasm, ikonka = 'yana', vaqt, savollar, natija, soni, reyting, boshlash, bloklar = [], url = location.pathname, kirishShart = true }) {
+export function xizmatSahifa({ yol, nom, tavsif, rasm, ikonka = 'yana', vaqt, savollar, natija, soni, reyting, boshlash, bajarildi, bloklar = [], url = location.pathname, kirishShart = true }) {
   songgiQosh({ nom, url, ikonka });
   return h(
     'div.sahifa.xizmat',
@@ -27,7 +27,10 @@ export function xizmatSahifa({ yol, nom, tavsif, rasm, ikonka = 'yana', vaqt, sa
         ),
         h(
           'div.xizmat__amal',
-          kirishShart && !kirganmi()
+          // P61 (12.12): bugun bajarilgan bo'lsa — «Bajarildi ✓» + natija + ko'rib chiqish
+          bajarildi && kirganmi()
+            ? [h('span.xizmat__bajarildi', ikon('tasdiq', { o: 18 }), 'Bajarildi' + (bajarildi.izoh ? ' · ' + bajarildi.izoh : '')), bajarildi.korish && tugma('Ko‘rib chiqish', { href: bajarildi.korish, tur: 'oq' })]
+            : kirishShart && !kirganmi()
             ? tugma('Kirish va boshlash', { href: '/kirish?qayt=' + encodeURIComponent(url), ikonka: 'strelka' })
             : typeof boshlash === 'string'
               ? tugma('Boshlash', { href: boshlash, ikonka: 'strelka' })
