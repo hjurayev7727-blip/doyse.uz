@@ -161,6 +161,7 @@ export const PUBLIC_SERT = {
     for (const r of C.results || []) (cnt[r.qonun] ||= { y1: 0, y2: 0, o: 0 })[r.tur] = r.k;
     const who = await webWho(S, b);
     const best = {};
+    let hafta = null;
     if (who?.tg) {
       const R = await S.db
         .prepare(
@@ -169,6 +170,19 @@ export const PUBLIC_SERT = {
         .bind(who.tg)
         .all();
       for (const r of R.results || []) best[r.tur === 'rasmiy' ? '_rasmiy' : r.qonun] = r.p;
+      // P62 (12.12): haftalik o'sish — oxirgi 7 kun (Toshkent vaqti), har kun: ishlangan savol va o'rtacha %
+      const kun = 86400000, tz = 5 * 3600000;
+      const bugun = Math.floor((Date.now() + tz) / kun);
+      const W = await S.db
+        .prepare('SELECT togri, jami, tugadi FROM sert_urinish WHERE tg = ? AND tugadi >= ?')
+        .bind(who.tg, (bugun - 6) * kun - tz)
+        .all();
+      hafta = Array.from({ length: 7 }, (_, i) => ({ k: bugun - 6 + i, s: 0, t: 0 }));
+      for (const r of W.results || []) {
+        const d = hafta[Math.floor((r.tugadi + tz) / kun) - (bugun - 6)];
+        if (d) (d.s += r.jami || 0), (d.t += r.togri || 0);
+      }
+      hafta = hafta.map(d => ({ s: d.s, p: d.s ? Math.round((d.t * 100) / d.s) : null }));
     }
     return {
       ok: 1,
@@ -180,6 +194,7 @@ export const PUBLIC_SERT = {
         best: best[q.id] ?? null,
       })),
       bestRasmiy: best._rasmiy ?? null,
+      hafta,
     };
   },
 

@@ -117,7 +117,7 @@ function vidjetlar({ kirgan, kun, sert }) {
     kun != null && { nom: 'Sertifikat', ikonka: 'sertifikat', url: '/sertifikat', matn: son(kun) + ' kun qoldi' },
     { nom: 'Bugun', ikonka: 'tasdiq', url: '/sertifikat/kunlik', matn: maqsad ? `${qildi}/${maqsad} savol` : 'Kunlik test', bar: maqsad ? progress(qildi, maqsad, { nom: 'Kunlik maqsad' }) : null },
     { nom: 'Seriya', ikonka: 'olov', url: '/kabinet', matn: son(S.seriya || 0) + ' kun' },
-    sert?.bestRasmiy != null && { nom: 'Eng yaxshi sinov', ikonka: 'grafik', url: '/sertifikat/natija', matn: son(sert.bestRasmiy) + ' ball' },
+    sert?.bestRasmiy != null && { nom: 'Eng yaxshi sinov', ikonka: 'grafik', url: '/kabinet/natijalar?t=sertifikat', matn: son(sert.bestRasmiy) + ' ball' },
   ].filter(Boolean);
   return h(
     'section.uy-vid',

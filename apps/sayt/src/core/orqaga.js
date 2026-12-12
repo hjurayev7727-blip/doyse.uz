@@ -5,7 +5,8 @@ import { bor, moslash } from './router.js';
 /** Bo'lim boshlari: bu yerda orqaga strelka chiqmaydi. */
 const ILDIZ = new Set(['/', '/sertifikat', '/fanlar', '/dars', '/chat', '/oyinlar', '/kurslar', '/studiya', '/kabinet', '/coin', '/hammasi', '/ustoz', '/aplus']);
 /** K4: bo'lim ichidagi yonma-yon tablar — bir daraja, strelka yo'q. */
-const YONMA = /^\/(sertifikat\/(qonunlar|testlar|natija)|dars\/(notes|reyting|guruh))\/?$/;
+// P6 (12.12): Sertifikat tablari (Kitoblar ham) va Hamyon tablari (Do'kon, Bozor, Auksion...) — yonma-yon, strelka yo'q.
+const YONMA = /^\/(sertifikat\/(qonunlar|testlar|natija|kitoblar|darsliklar)|dars\/(notes|reyting|guruh)|coin\/(olish|yuborish|shop|bozor|auksion|sovgalar|afsonalar))\/?$/;
 
 /** Ota bo'limni topish: avval maxsus qoidalar, keyin manzildan bitta bo'g'inni olib tashlash. */
 const idli = (yol, q) => yol + (q.get('id') ? '?id=' + encodeURIComponent(q.get('id')) : '');

@@ -448,3 +448,22 @@
   font-size: 20px;
   padding: 4px 10px;
 }
+
+/* P62 (12.12): haftalik o'sish grafigi (Kabinet › Natijalar › Sertifikat) */
+.sert-grafik {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  align-items: end;
+  height: 150px;
+  padding: 12px;
+  background: var(--yuza);
+  border: 1px solid var(--chiziq);
+  border-radius: 16px;
+}
+.sert-grafik__ust { display: flex; flex-direction: column; align-items: center; gap: 4px; height: 100%; justify-content: flex-end; }
+.sert-grafik__foiz { font-size: 11px; font-weight: 600; color: var(--matn-2, var(--matn)); min-height: 14px; }
+.sert-grafik__bar { width: 100%; max-width: 28px; height: max(4px, calc(var(--b) * 0.9)); border-radius: 6px 6px 2px 2px; background: var(--chiziq); }
+.sert-grafik__bar.yaxshi { background: #2f9e5a; }
+.sert-grafik__bar.orta { background: var(--sariq); }
+.sert-grafik__bar.past { background: #d9534f; }

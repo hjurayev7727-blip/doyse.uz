@@ -16,6 +16,7 @@ import { QURUVCHI } from './shaxsiy.js';
 
 const NAT_TAB = [
   ['', 'Yutuqlar'],
+  ['sertifikat', 'Sertifikat'],
   ['statistika', 'Statistika'],
   ['reyting', 'Reyting'],
 ];
@@ -102,7 +103,10 @@ const QISM = {
   async natijalar(query) {
     const t = query?.get('t') || '';
     const tablar = h('nav.ichki-tab', { 'aria-label': 'Natijalar' }, ...NAT_TAB.map(([id, n]) => h('a', { href: '/kabinet/natijalar' + (id ? '?t=' + id : ''), 'aria-current': t === id ? 'page' : null }, n)));
-    if (!S.stok) return h('div', tablar, bosh({ ikonka: 'grafik', nom: 'Avval fan tanlang', matn: 'Natijalar tanlangan fan bo‘yicha yuritiladi.', amal: tugma('Fanlar', { href: '/fanlar' }) }));
+    // P42/P62: Sertifikat natijalari shu yerda (haftalik grafik + zaif qonunlar)
+    if (t === 'sertifikat') return h('div', tablar, await (await import('./sertifikat.js')).sertNatijaBlok());
+    // P65: «fan tanlash» shart emas — fan bo'yicha natija hali bo'lmasa, oddiy bo'sh holat
+    if (!S.stok) return h('div', tablar, bosh({ ikonka: 'grafik', nom: 'Hali fan bo‘yicha natija yo‘q', matn: 'Istalgan fandan mashq qiling — natijalar shu yerda chiqadi.', amal: tugma('Fanlar', { href: '/fanlar' }) }));
     const st = await api('me.stats', { stok: S.stok });
     if (st.err) return h('div', tablar, xato(st.err));
     let ichi;
