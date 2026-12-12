@@ -1434,3 +1434,11 @@
   color: var(--matn-3);
   min-width: 30px;
 }
+
+/* Q38 (12.12): coin sovg'asi kartasi */
+.xab-karta--coin {
+  background: var(--sariq-och);
+}
+.xab-karta--coin b {
+  font-size: 18px;
+}

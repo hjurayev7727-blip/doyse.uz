@@ -54,19 +54,21 @@ const isKo = pk => String(pk || '').startsWith('ko_');
 const fail = e => ({ err: e, e });
 const tNow = (S, b) => (b?.tt && /^http:\/\/127\.0\.0\.1[:/]/.test(S.env?.TG_API || '') ? Number(b.tt) : now()); // faqat lokal test (v33.mjs dagi kabi)
 
-// Ism: «Ism F.» va initsiallar — boshqa talabaning ismi faqat shu ko'rinishda chiqadi
+// Ism: to'liq «Ism Familiya» va initsiallar (Q8, 12.12)
 export function shortName(name) {
   const p = String(name || '')
     .trim()
     .split(/\s+/)
     .filter(Boolean);
   if (!p.length) return { name: 'Talaba', ini: 'T' };
-  const first = p.length > 1 ? p[p.length - 1] : p[0],
-    other = p.length > 1 ? p[0] : '';
-  return {
-    name: other ? first + ' ' + other[0].toUpperCase() + '.' : first,
-    ini: (first[0] + (other[0] || '')).toUpperCase(),
-  };
+  // Q7/Q8 (12.12 Sultan): hamma joyda to'liq ism-familiya. «Familiya Ism [Otasining ismi]» → «Ism Familiya»;
+  // «Ism Familiya» (Telegram tartibi) o'zgarishsiz; otasining ismi tashlanadi.
+  const fam = /(ov|ev|yev|ova|eva|yeva|iy|ий|ая|ин|ина|ов|ев|ова|ева)$/i;
+  let ism = p[0],
+    familiya = p[1] || '';
+  if (p.length > 1 && fam.test(p[0]) && !fam.test(p[1])) [ism, familiya] = [p[1], p[0]];
+  const toliq = (familiya ? ism + ' ' + familiya : ism).slice(0, 40);
+  return { name: toliq, ini: (ism[0] + (familiya[0] || '')).toUpperCase() };
 }
 const iniOf = name => shortName(name).ini;
 // Fan: so'ralgani (jh yoki arena fani) yoki talabaning joriy fani

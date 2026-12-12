@@ -1431,3 +1431,49 @@ i.imt-n {
   box-shadow: none;
   cursor: not-allowed;
 }
+
+/* Q12 (12.12): Duel sahifasi — faqat 2 ta katta tugma */
+.duel-ikki {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s3);
+  margin-bottom: var(--s5, 24px);
+}
+.duel-katta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 20px;
+  min-height: 140px;
+  border: 1px solid var(--chiziq);
+  border-radius: var(--r);
+  background: var(--yuza);
+  box-shadow: var(--soya);
+  color: var(--matn);
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+.duel-katta:first-child {
+  background: var(--sariq);
+  border-color: var(--sariq);
+  color: var(--ustida-sariq);
+}
+.duel-katta strong {
+  font-family: var(--f-sarlavha);
+  font-size: 18px;
+}
+.duel-katta small {
+  opacity: 0.75;
+}
+.duel-katta__ik {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.6);
+  margin-bottom: auto;
+}

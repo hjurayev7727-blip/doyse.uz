@@ -1,6 +1,7 @@
 // O'yin o'ynash — yangi dvigatel (11.12.2026; eski #/o/<id> va #/kashf o'rniga). Sahifa v21-A, o'yin maydoni yorqin (X2).
 // /oyin/<mexanika> yoki /oyin/<fan-mavzu[-tur]>; ?k=quiz,race — zanjir, ?set=jh-m03 — mavzu. Server o'zgarmaydi:
 // ma'lumot GET /api?action=oyin (quiz/xotira/tasnif), /soz/<fan>.json (atamalar), oyin3.ord; kunlik limit web.play; natija web.result.
+import { otaNomi } from '../core/orqaga.js';
 import './imtihon.css';
 import './oyin.css';
 import { h, mount } from '../core/dom.js';
@@ -325,7 +326,7 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
               'div.imt-ball__amal',
               tugma('Yana o‘ynash', { ikonka: 'strelka', onclick: () => bor(location.pathname + location.search, { qayta: true }) }),
               m.t ? tugma('Mavzuni o‘qish', { tur: 'oq', href: `/fanlar/${m.fan}/mavzu/${m.t}` }) : null,
-              tugma(chiqish === '/oyinlar' ? "O'yinlar" : 'Orqaga', { tur: 'oq', href: chiqish }),
+              tugma(chiqish === '/oyinlar' ? "O'yinlar" : otaNomi(chiqish), { tur: 'oq', href: chiqish }),
             ),
           ),
         ),
@@ -335,7 +336,7 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
   };
   if (!D.q.length && !D.p.length && !D.t.length && !D.w.length && !D.o.length) {
     document.documentElement.classList.remove('toliq-ekran');
-    return mount(ekran.parentNode, h('div.sahifa', sarlavha({ yol: YOL, nom: m.nom }), bosh({ ikonka: 'oyinlar', nom: 'Savollar topilmadi', matn: "Bu mavzuda o'yin uchun ma'lumot yo'q. Boshqa mavzuni tanlang.", amal: tugma('Orqaga', { tur: 'oq', onclick: () => bor(location.pathname + location.search, { qayta: true }) }) })));
+    return mount(ekran.parentNode, h('div.sahifa', sarlavha({ yol: YOL, nom: m.nom }), bosh({ ikonka: 'oyinlar', nom: 'Savollar topilmadi', matn: "Bu mavzuda o'yin uchun ma'lumot yo'q. Boshqa mavzuni tanlang.", amal: tugma('Boshqa mavzu', { tur: 'oq', onclick: () => bor(location.pathname + location.search, { qayta: true }) }) })));
   }
   keyingi();
 }

@@ -1571,3 +1571,28 @@ dialog.kod-oyna::backdrop { background: rgba(16, 24, 40, 0.45); }
 .tolov-q {
   align-items: center;
 }
+
+/* Q4 (12.12): kanal darvozasi */
+.darvoza {
+  display: grid;
+  place-items: center;
+  min-height: 60vh;
+}
+.darvoza__k {
+  display: grid;
+  gap: var(--s3);
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  padding: 28px;
+}
+.darvoza__ik {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto;
+  border-radius: 22px;
+  background: #e8f4fd;
+  color: #229ed9;
+}

@@ -101,6 +101,7 @@ export async function yuklash() {
   }
   if (f.err) return tugat(); // tarmoq: mehmon ko'rinishida, keyin qayta urinish (visibilitychange)
   S.ism = f.name || '';
+  S.ism1 = !!f.ism1; // Q7: familiya yo'q — bir marta so'raladi
   S.premium = !!f.prem;
   S.vip = !!f.vip;
   S.fanlarim = f.my || [];

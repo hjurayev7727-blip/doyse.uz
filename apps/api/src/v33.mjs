@@ -1389,7 +1389,8 @@ export const PUBLIC_V33 = {
       t = now(),
       c = await S.get(k);
     const u = await S.db.prepare('SELECT tg FROM tgu WHERE pk = ?').bind(w.pk).first();
-    if (!u?.tg) return { ok: 1, sub: 1 };
+    // Q5 (12.12): yangi sayt (hammaga=1) — Telegram'siz hisob ham to'xtatiladi: avval Telegram ulanadi, keyin a'zolik tekshiriladi
+    if (!u?.tg) return b.hammaga ? { ok: 1, sub: 0, notg: 1 } : { ok: 1, sub: 1 };
     if (c && c.s && t - c.t < CHN_TTL) return { ok: 1, sub: 1, bonus: await chnBonus(S, w.pk, u.tg) };
     if (!rateOk('chn:' + w.pk, 20)) return { ok: 1, sub: 0 };
     const cm = await tgApi(S.env, 'getChatMember', { chat_id: CHN, user_id: u.tg }).catch(() => null);

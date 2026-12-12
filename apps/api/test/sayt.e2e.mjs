@@ -155,6 +155,11 @@ ok((await A({ a: 'web.me', token: S1 })).ok, 'web.me');
 ok((await A({ a: 'web.me', token: 'x'.repeat(32) })).err === 'auth', 'soxta sessiya rad');
 const fans = await A({ a: 'web.fans', token: S1 });
 ok(fans.ok && fans.my?.some(m => m.fan === 'jh'), 'web.fans', fans);
+// Q7 (12.12): bitta so'zli ism — bir marta so'raladi; noto'g'ri ism rad, ikkinchi marta 'once'
+{
+  ok(['name', 'once'].includes((await A({ a: 'web.fio', token: S1, name: 'Ali' })).err), 'web.fio bitta so‘z rad');
+  ok((await A({ a: 'web.fio', token: 'x'.repeat(32), name: 'Ali Valiyev' })).err === 'auth', 'web.fio sessiyasiz rad');
+}
 // 14.11 (8-poll): katalog — malaka talabi fanlari saytda (kurs bilan, bankisizlari «Tez kunda»); Mini App reestri o'zgarmaydi; «ochilganda xabar ber» sayt sessiyasi bilan
 {
   const st = await G('action=stats'),

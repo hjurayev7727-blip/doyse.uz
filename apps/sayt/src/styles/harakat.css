@@ -300,3 +300,23 @@ a.karta:active,
 .kd-qadam a:hover {
   text-decoration: none;
 }
+
+/* Q9 (12.12): telefonda (sichqonchasiz) barmoq tekkanda kartalar «sakramaydi» — ko'tarilish faqat sichqoncha bilan */
+@media (hover: none) {
+  .bk:hover,
+  .fan-karta:hover,
+  .paket:hover,
+  a.karta:hover,
+  .plitka:hover,
+  .murojaat:hover,
+  .oy-karta:hover,
+  .o-jav:not(:disabled):hover,
+  .sert-muqova:hover,
+  .yol__tugun:hover,
+  .uy-rk:hover,
+  .uy-hero__vid:hover,
+  .coin-amal:hover span,
+  .chat-stikerlar button:hover {
+    transform: none !important;
+  }
+}

@@ -100,7 +100,7 @@ export default async function mashq({ p, query }) {
           ikonka: bajarilgan ? 'tasdiq' : 'vazifa',
           nom: bajarilgan ? 'Barakalla!' : r.err === 'limit' ? 'Bugungi limit tugadi' : 'Boshlab bo‘lmadi',
           matn,
-          amal: h('div.imt-ball__amal', r.err === 'limit' && tugma('Premium olish', { href: '/tariflar' }), tugma('Orqaga', { tur: 'oq', href: yol[0].url })),
+          amal: h('div.imt-ball__amal', r.err === 'limit' && tugma('Premium olish', { href: '/tariflar' }), tugma(yol[0].nom, { tur: 'oq', href: yol[0].url })),
         }),
       ),
     };
@@ -336,7 +336,7 @@ function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl }) {
           rejim !== 'bugun' && tugma(rejim === 'mavzu' ? 'Keyingi raund' : 'Yana mashq', { onclick: () => bor(location.pathname + location.search, { qayta: true }), ikonka: 'strelka' }),
           rejim !== 'xatolar' && tugma('Xato kitobi', { href: '/mashq/xatolar', tur: 'oq' }),
           n > 0 && S.stok && tugma('Chatga yuborish', { tur: 'oq', ikonka: 'chat', onclick: () => import('./chat.js').then(m => m.yuborishOyna({ k: 'res', t: String(nom).slice(0, 60), ok, n })) }),
-          tugma('Orqaga', { href: rejim === 'duel' ? '/duel' : yol[0].url, tur: 'oq' }),
+          tugma(rejim === 'duel' ? 'Duel' : yol[0].nom, { href: rejim === 'duel' ? '/duel' : yol[0].url, tur: 'oq' }),
         ),
       ),
     ),

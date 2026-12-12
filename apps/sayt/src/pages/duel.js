@@ -8,6 +8,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, tugma, blok, qator } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { duelChaqir } from '../ui/odamtanla.js';
 
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
 const XATO = {
@@ -27,33 +28,24 @@ export default async function duel({ p }) {
   if (!kirganmi()) return { title: 'Duel', node: h('div.sahifa', sarlavha({ yol: YOL, nom: 'Duel' }), kirishKerak('Duel')) };
   if (p.id) return { title: 'Duel', node: await jonli(p.id) };
   const mine = await api('duel.mine', { stok: S.stok });
-  const xabar = h('div');
-  const chaqir = async tugmaEl => {
-    tugmaEl.disabled = true;
-    const r = await api('duel.new', { stok: S.stok });
-    tugmaEl.disabled = false;
-    if (r.err) return mount(xabar, h('p.imt-ogoh', xm(r.err)));
-    bor('/duel/' + r.id);
-  };
-  const chaqirBtn = tugma('Do‘stni chaqirish', { tur: 'oq', ikonka: 'ulash', onclick: e => chaqir(e.currentTarget) });
+  // Q12 (12.12): faqat 2 ta katta tugma. Q13: kutilayotganlar alohida guruh, 24 soatdan eskisi ko'rsatilmaydi.
+  const KUN = 864e5;
+  const L = mine.list || [];
+  const kutish = L.filter(d => (d.st === 'wait' || d.st === 'run') && Date.now() - d.ts < KUN);
+  const tugagan = L.filter(d => d.st === 'end').slice(0, 10);
+  const katta = (nom, izoh, ik, opts) => h(opts.href ? 'a.duel-katta' : 'button.duel-katta', { type: opts.href ? undefined : 'button', ...opts }, h('span.duel-katta__ik', ikon(ik, { o: 28 })), h('strong', nom), h('small', izoh));
   return {
     title: 'Duel',
     node: h(
       'div.sahifa',
-      sarlavha({ yol: YOL, nom: 'Duel', izoh: '10 savol, har biriga 12 soniya. Ko‘p to‘g‘ri javob bergan — va teng bo‘lsa tezroq — yutadi.' }),
+      sarlavha({ yol: YOL, nom: 'Duel', izoh: '10 savol, kim ko‘p va tez topadi' }),
       h(
-        'section.karta.duel-tanlov',
-        h('div.duel-tanlov__qism', h('h2.h3', 'Tasodifiy raqib'), h('p', 'Darajangizga yaqin o‘yinchi natijasi bilan bellashing. Bepul.'), h('div.imt-ball__amal', tugma('Boshlash', { href: '/mashq/duel', ikonka: 'olov' }), tugma('Sertifikat banki', { href: '/mashq/duel?bank=sert', tur: 'oq' }))),
-        h('div.duel-tanlov__qism', h('h2.h3', 'Do‘st bilan'), h('p', 'Havola yarating va do‘stingizga yuboring. U kirgach duel birga boshlanadi.' + (S.premium ? '' : ' Premium.')), h('div.imt-ball__amal', chaqirBtn)),
-        xabar,
+        'section.duel-ikki',
+        katta('Tasodifiy raqib', 'Bepul, hoziroq', 'olov', { href: '/mashq/duel' }),
+        katta('Do‘stni chaqirish', S.premium ? 'Ismini tanlang' : 'Premium', 'odamlar', { onclick: () => duelChaqir() }),
       ),
-      blok(
-        'Oxirgi duellarim',
-        {},
-        mine.list?.length
-          ? h('div.ruyxat', ...mine.list.map(d => qator({ url: '/duel/' + d.id, nom: d.vs ? 'Raqib: ' + d.vs : 'Raqib kutilmoqda', izoh: HOLAT[d.st] || d.st, vaqt: sana(d.ts), ikonka: 'odamlar' })))
-          : bosh({ ikonka: 'odamlar', nom: 'Hali duel yo‘q', matn: 'Birinchi duelingizni boshlang.' }),
-      ),
+      kutish.length ? blok('Kutilmoqda', {}, h('div.ruyxat', ...kutish.map(d => qator({ url: '/duel/' + d.id, nom: d.vs || 'Raqib kutilmoqda', izoh: HOLAT[d.st], vaqt: sana(d.ts), ikonka: 'soat' })))) : null,
+      tugagan.length ? blok('Oxirgi duellar', {}, h('div.ruyxat', ...tugagan.map(d => qator({ url: '/duel/' + d.id, nom: d.vs ? 'Raqib: ' + d.vs : 'Duel', izoh: HOLAT[d.st], vaqt: sana(d.ts), ikonka: 'kubok' })))) : null,
     ),
   };
 }

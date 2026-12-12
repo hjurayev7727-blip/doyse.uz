@@ -16,7 +16,7 @@ export default async function kartochka({ query }) {
   const demo = r.err === 'premium';
   const L = demo ? r.sample || [] : r.cards || [];
   if ((r.err && !demo) || !L.length)
-    return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), bosh({ ikonka: 'fanlar', nom: 'Kartochkalar ochilmadi', matn: xatoMatni(r.err || 'kam'), amal: tugma('Orqaga', { href: '/oyinlar', tur: 'oq' }) })) };
+    return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), bosh({ ikonka: 'fanlar', nom: 'Kartochkalar ochilmadi', matn: xatoMatni(r.err || 'kam'), amal: tugma("O'yinlar", { href: '/oyinlar', tur: 'oq' }) })) };
   const fan = r.fan || 'jh';
   const nomlar = new Map((o.list || []).filter(g => g.fan === fan).map(g => [g.t, g.title]));
   const mNom = t => nomlar.get(t) || (/^m\d\d$/.test(t) ? Number(t.slice(1)) + '-mavzu' : t);

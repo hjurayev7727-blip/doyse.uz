@@ -184,7 +184,7 @@ async function oyin(id) {
   const nom = "Qonun bo'yicha o'yin";
   if (!kirganmi()) return sahifa(nom, YOL, kirishKerak("O'ynash"));
   const r = await api('sert.set', { qonun: id, token: S.token, stok: S.stok });
-  if (!r?.ok) return sahifa(nom, YOL, bosh({ ikonka: 'oyinlar', nom: "O'yin yuklanmadi", matn: r?.err === 'slow' ? 'Juda ko‘p so‘rov — birozdan keyin urinib ko‘ring.' : xatoMatni(r?.err), amal: tugma('Orqaga', { tur: 'oq', href: '/sertifikat/qonunlar' }) }));
+  if (!r?.ok) return sahifa(nom, YOL, bosh({ ikonka: 'oyinlar', nom: "O'yin yuklanmadi", matn: r?.err === 'slow' ? 'Juda ko‘p so‘rov — birozdan keyin urinib ko‘ring.' : xatoMatni(r?.err), amal: tugma('Qonunlar', { tur: 'oq', href: '/sertifikat/qonunlar' }) }));
   if ((r.q || []).length < 3) return sahifa(r.title, YOL, bosh({ ikonka: 'oyinlar', nom: 'Savollar hali yetarli emas', matn: 'Bu qonun bo‘yicha test ishlang.', amal: tugma('Test', { href: '/imtihon/qonun?id=' + encodeURIComponent(id) }) }));
   const k = new URLSearchParams(location.search).get('k');
   if (!QONUN_OYIN.includes(k)) {

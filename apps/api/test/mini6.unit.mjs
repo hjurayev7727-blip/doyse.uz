@@ -468,7 +468,7 @@ ok(par.filter(x => x.ok).length === 1, 'parallel ikki joker, 20 tanga — faqat 
 
 // --- yordamchilar ---
 ok(
-  JSON.stringify(shortName('Karimov Ali Valiyevich')) === JSON.stringify({ name: 'Valiyevich K.', ini: 'VK' }) &&
+  JSON.stringify(shortName('Karimov Ali Valiyevich')) === JSON.stringify({ name: 'Ali Karimov', ini: 'AK' }) &&
     shortName('Ali').name === 'Ali',
   'shortName',
 );
@@ -501,7 +501,7 @@ ok(
 ok((await call('m6.duel.rand.done', { stok: P.stok, id: d1.id, ok: 10 })).e === 'nosess', 'duel: qayta yakun — nosess');
 const d2 = await call('m6.duel.rand', { stok: V.stok });
 ok(
-  d2.opp.name === 'Bek V.' && d2.opp.ok === 10 && !d2.opp.bot,
+  d2.opp.name === 'Bek Valiyev' && d2.opp.ok === 10 && !d2.opp.bot,
   'duel: havzadan real raqib («Ism F.»): ' + JSON.stringify(d2.opp),
 );
 const dF = await call('m6.duel.rand', { stok: F.stok }),
@@ -516,7 +516,7 @@ ok((await call('m6.fr', { stok: P.stok })).list.length === 0, "do'stlar: yo'q �
 D.prepare("INSERT INTO duel (id, a, b, qids, ts) VALUES ('dz1', ?, ?, '[]', ?)").run(V.pk, F.pk, Date.now());
 const fr = await call('m6.fr', { stok: V.stok });
 ok(
-  fr.list.length === 1 && fr.list[0].name === 'Ali K.' && !('pk' in fr.list[0]),
+  fr.list.length === 1 && fr.list[0].name === 'Ali Karimov' && !('pk' in fr.list[0]),
   "do'stlar: faqat «Ism F.» — " + JSON.stringify(fr.list),
 );
 const nr = await call('m6.near', { stok: P.stok });

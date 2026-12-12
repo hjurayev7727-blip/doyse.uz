@@ -19,6 +19,7 @@ import { ota, zanjir, nomEsla } from './core/orqaga.js';
 import { qobiqYasash, qobiqYangila, foydalanuvchi } from './ui/qobiq.js';
 import { xato, skelet } from './ui/komponent.js';
 import { kirishgaQaytish } from './pages/kirish.js';
+import { darvozali } from './core/darvoza.js';
 import { yozuvBoshla } from './core/yozuv.js';
 
 // ---- Yo'llar (K5: haqiqiy manzillar). Har sahifa alohida bo'lak — kerak bo'lganda yuklanadi (K27). ----
@@ -44,7 +45,7 @@ const SM = tur => () => import('./pages/sert-material.js').then(m => ({ default:
 yol('/sertifikat/darslik/:sinf', SM('darslik'), { ichki: true });
 yol('/sertifikat/dars/:m', SM('dars'), { ichki: true });
 yol('/sertifikat/giper/:n?', SM('giper'), { ichki: true });
-yol('/sertifikat/oyin', SM('oyin'), { ichki: true, toliq: true });
+yol('/sertifikat/oyin', darvozali(SM('oyin')), { ichki: true, toliq: true });
 yol('/sertifikat/oyin-tanla', SM('oyin-tanla'), { ichki: true });
 yol('/kitob/:id', () => import('./pages/kitob.js'), { ichki: true, toliq: true });
 yol('/sertifikat/:bolim?', P.sertifikat, { ichki: false });
@@ -55,29 +56,29 @@ for (const y of ['/dars/material', '/dars/jonli', '/dars/yozilish', '/dars/topsh
 yol('/dars/:bolim?', P.dars);
 yol('/yana', () => Promise.resolve({ default: () => (bor('/kabinet', { almashtir: true }), { node: h('div') }) }));
 yol('/oyinlar/:id?', P.oyinlar);
-yol('/oyin/:id?', () => import('./pages/oyin.js'), { ichki: true });
-yol('/mashq/:rejim', () => import('./pages/mashq.js'), { ichki: true, toliq: true });
-yol('/imtihon/:tur', () => import('./pages/imtihon.js'), { ichki: true, toliq: true });
+yol('/oyin/:id?', darvozali(() => import('./pages/oyin.js')), { ichki: true });
+yol('/mashq/:rejim', darvozali(() => import('./pages/mashq.js')), { ichki: true, toliq: true });
+yol('/imtihon/:tur', darvozali(() => import('./pages/imtihon.js')), { ichki: true, toliq: true });
 yol('/duel/:id?', () => import('./pages/duel.js'), { ichki: true });
 yol('/musobaqa', () => import('./pages/musobaqa.js'), { ichki: true });
-yol('/kartochka', () => import('./pages/kartochka.js'), { ichki: true });
+yol('/kartochka', darvozali(() => import('./pages/kartochka.js')), { ichki: true });
 yol('/kazus/:id?/:bolim?', () => import('./pages/kazus.js'), { ichki: true });
 // eski /oyna/* (eski dvigatel oynasi) va /talaba?room= (eski seminar telefoni) — yangi sahifalarga
 yol('/oyna/:tur/:id', () => Promise.resolve({ default: () => (bor('/', { almashtir: true }), { node: h('div') }) }));
 yol('/talaba', () => Promise.resolve({ default: c => (bor(c.query?.get('room') ? '/seminar/' + c.query.get('room') : '/kod', { almashtir: true }), { node: h('div') }) }));
 yol('/seminar/:kod', () => import('./pages/seminar.js'), { ichki: true, toliq: true });
 yol('/r/:kod', () => Promise.resolve({ default: c => (bor('/seminar/' + c.p.kod, { almashtir: true }), { node: h('div') }) }));
-yol('/jonli/:kod', () => import('./pages/jonli.js'), { ichki: true });
+yol('/jonli/:kod', darvozali(() => import('./pages/jonli.js')), { ichki: true });
 yol('/doska/:kod', () => import('./pages/jonli.js'), { ichki: true });
 yol('/kurslar/:kod/dars/:did', () => import('./pages/kursdars.js'), { ichki: true });
-yol('/kurslar/:kod/test', () => import('./pages/kursdars.js'), { ichki: true, toliq: true });
+yol('/kurslar/:kod/test', darvozali(() => import('./pages/kursdars.js')), { ichki: true, toliq: true });
 yol('/kurslar/:id?', P.kurslar);
 yol('/studiya', P.studiya);
 yol('/studiya/darslar', () => import('./pages/darsmuharrir.js'));
 yol('/studiya/yarat', () => import('./pages/yarat.js'));
 yol('/studiya/oyin/:id', () => import('./pages/yarat.js'));
 yol('/studiya/natija/:id?', () => import('./pages/darsnatija.js'));
-yol('/u/:id', () => import('./pages/ugoyin.js'), { ichki: true });
+yol('/u/:id', darvozali(() => import('./pages/ugoyin.js')), { ichki: true });
 yol('/studiya/dars/:id', () => import('./pages/darsmuharrir.js'), { ichki: true });
 yol('/studiya/dars/:id/efir', () => import('./pages/efir.js'), { ichki: true, toliq: true });
 yol('/notes/:set?', () => import('./pages/notes.js'));
@@ -210,7 +211,7 @@ async function ishga() {
     window.__joriy = r;
     chiz(r);
   });
-  yuklash();
+  yuklash().then(() => S.ism1 && setTimeout(() => import('./ui/ismsor.js').then(m => m.ismSora()), 1500));
   yangilikKuzat();
   // Eski service worker va keshlar (K9) — sw-tozalash.js ni sw.js o'rniga ro'yxatdan o'tkazamiz
   // Eski service worker (K9): faqat oldingi saytdan qolgan bo'lsa — tozalovchi sw.js eski keshlarni o'chirib, o'zini o'chiradi
