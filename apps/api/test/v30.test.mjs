@@ -127,11 +127,7 @@ if (r.ok) {
   const B = ID0 + 2;
   let x = await api({ a: 'tg.reg', init: I(B), gr: '104', name: 'Toshev Bobur' });
   x = await api({ a: 'duel.join', stok: x.stok, id: r.id });
-  ok(x.err === 'fan' && x.fan === 'mh', '11.10: boshqa fan talabasi MH dueliga kira olmaydi', x);
-  x = await api({ a: 'fan.join', init: I(B), gr: 'MH' });
-  const BST = x.stok;
-  x = await api({ a: 'duel.join', stok: BST, id: r.id });
-  ok(x.ok && x.me === 'b', 'duel join (MH ga yozilgach)', x);
+  ok(x.ok && x.me === 'b', 'P65: boshqa fan talabasi ham MH dueliga kiradi (fan tanlash shart emas)', x);
   await sleep(5300);
   x = await api({ a: 'duel.state', stok: MHST, id: r.id });
   ok(x.ok && x.qs && x.qs.length === 10, 'duel savollari', x);

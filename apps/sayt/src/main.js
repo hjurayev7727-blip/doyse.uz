@@ -9,10 +9,11 @@ import './styles/qobiq.css';
 import './styles/komponent.css';
 import './styles/harakat.css';
 import { harakatlar } from './core/harakat.js';
+import { tekshiruvUrnat } from './core/tekshiruv.js';
 
 import { h, mount } from './core/dom.js';
 import { yol, boshla, bor } from './core/router.js';
-import { S, kuzat, yuklash, tayyorKut } from './core/sessiya.js';
+import { S, kuzat, jimKuzat, yuklash, tayyorKut } from './core/sessiya.js';
 import { tgBoshlash, orqagaTugma } from './core/tg.js';
 import { ota, zanjir, nomEsla } from './core/orqaga.js';
 import { qobiqYasash, qobiqYangila, foydalanuvchi } from './ui/qobiq.js';
@@ -90,7 +91,7 @@ yol('/coin/:bolim?', () => import('./pages/coin.js'));
 yol('/qidiruv', P.qidiruv, { ichki: true });
 yol('/kod', P.kod, { ichki: true });
 yol('/kirish', P.kirish, { ichki: true });
-for (const y of ['/ustoz', '/ustoz/guruh/:id/:bolim?', '/sinf/:kod']) yol(y, () => import('./pages/ustoz.js'), { ichki: y !== '/ustoz' });
+for (const y of ['/ustoz', '/ustoz/guruh/:id/:bolim?', '/ustoz/aplus/:ag', '/sinf/:kod']) yol(y, () => import('./pages/ustoz.js'), { ichki: y !== '/ustoz' });
 for (const s of ['vazifalar', 'bildirishnomalar', 'tolovlar', 'sozlamalar']) yol('/' + s, qayt('/kabinet/' + s)); // G8: kabinet ichiga ko'chdi
 for (const s of ['tariflar', 'maqolalar'])
   yol('/' + s, () => P.shaxsiy().then(m => ({ default: c => m.default({ ...c, sahifa: s }) })));
@@ -101,6 +102,11 @@ for (const y of ['/maxfiylik', '/shartlar']) yol(y, () => import('./pages/huquqi
 
 let asosiy;
 let navbat = 0;
+// 12.12 (Y2, Sultan): tablar orasida o'tganda sahifa eslab qolinadi — darhol ko'rsatiladi, yangi ma'lumot orqadan kelib jim almashtiriladi.
+// Test/o'yin (toliq) sahifalari keshlanmaydi. Foydalanuvchi yozayotgan bo'lsa — almashtirilmaydi.
+const ESDA = new Map();
+const esdaKalit = r => r.path + location.search;
+let tegdiEsda = false;
 
 async function chiz(r) {
   const meniki = ++navbat;
@@ -109,7 +115,20 @@ async function chiz(r) {
   orqagaTugma(ota(r.path), !!r.y?.toliq); // K3: Telegram «Orqaga» ham saytdagi strelka bilan bir xil ishlaydi
   const yukla = r.y ? r.y.yukla : P.topilmadi;
   asosiy.setAttribute('aria-busy', 'true');
-  if (!asosiy.firstChild || asosiy.dataset.yol !== r.path) mount(asosiy, h('div.sahifa', skelet('karta', 3)));
+  const kalit = esdaKalit(r),
+    esda = !r.y?.toliq && ESDA.get(kalit);
+  let esdadan = false;
+  if (esda && asosiy.dataset.yol !== r.path) {
+    mount(asosiy, esda.node);
+    document.title = esda.title;
+    esdadan = true;
+    tegdiEsda = false;
+    addEventListener('touchstart', () => (tegdiEsda = true), { once: true, passive: true });
+    addEventListener('wheel', () => (tegdiEsda = true), { once: true, passive: true });
+    asosiy.removeAttribute('aria-busy');
+    if (r.pop && history.state?.y != null) requestAnimationFrame(() => scrollTo({ top: history.state.y }));
+    else if (!tabJoyQayt(true)) scrollTo({ top: 0 });
+  } else if (!asosiy.firstChild || asosiy.dataset.yol !== r.path) mount(asosiy, h('div.sahifa', skelet('karta', 3)));
   asosiy.dataset.yol = r.path;
   try {
     const [mod] = await Promise.all([yukla(), tayyorKut()]);
@@ -117,6 +136,11 @@ async function chiz(r) {
     const natija = await mod.default({ p: r.p, query: r.query, path: r.path });
     if (meniki !== navbat) return;
     const { title, node, desc } = natija instanceof Node ? { node: natija } : natija;
+    if (!r.y?.toliq) {
+      ESDA.delete(kalit);
+      ESDA.set(kalit, { node, title: title ? title + ' — Doyse' : document.title });
+      if (ESDA.size > 12) ESDA.delete(ESDA.keys().next().value);
+    }
     document.title = title ? title + ' — Doyse' : "Doyse — yuristlar uchun ta'lim platformasi";
     if (desc) document.querySelector('meta[name=description]')?.setAttribute('content', desc);
     document.querySelector('link[rel=canonical]')?.setAttribute('href', 'https://doyse.uz' + r.path);
@@ -128,6 +152,16 @@ async function chiz(r) {
     // K13 (12.12, Sultan): faol tab nomi ko'rinib turibdi — tab ichidagi bir xil sarlavha takrorlanmaydi
     const faolTab = node.querySelector?.('.ichki-tab a.faol')?.textContent.trim().toLowerCase();
     if (faolTab) for (const s of node.querySelectorAll('h2')) { const t = s.textContent.trim().toLowerCase(); if (t === faolTab || t.startsWith(faolTab + ' ')) s.hidden = true; }
+    if (esdadan) {
+      // eslab qolingan sahifa ko'rsatilgan: yozayotgan bo'lsa — tegmaymiz, aks holda o'sha joyda jim almashtiramiz
+      const f = document.activeElement;
+      if (f && asosiy.contains(f) && /^(INPUT|TEXTAREA|SELECT)$/.test(f.tagName)) return;
+      const y = r.pop && history.state?.y != null && !tegdiEsda ? history.state.y : scrollY;
+      mount(asosiy, node);
+      holatPing(r.path);
+      if (!tabJoyQayt()) requestAnimationFrame(() => scrollTo({ top: y }));
+      return;
+    }
     mount(asosiy, node);
     holatPing(r.path);
     asosiy.classList.remove('kirdi');
@@ -147,7 +181,7 @@ async function chiz(r) {
       setTimeout(qoy, 300);
       setTimeout(qoy, 800);
     }
-    else scrollTo({ top: 0 });
+    else if (!tabJoyQayt()) scrollTo({ top: 0 });
   } catch (e) {
     console.error(e);
     if (meniki === navbat) mount(asosiy, xato(navigator.onLine ? 'srv' : 'net', () => chiz(r)));
@@ -162,9 +196,11 @@ async function ishga() {
   await tgBoshlash();
   asosiy = qobiqYasash(document.getElementById('app'));
   harakatlar(asosiy);
+  tekshiruvUrnat();
   yozuvBoshla();
   await kirishgaQaytish(); // Telegram/Google kirishdan qaytgan bo'lsa — tokenni oladi
   let birinchi = true;
+  jimKuzat(() => foydalanuvchi());
   kuzat(() => {
     foydalanuvchi();
     if (!birinchi) chiz(window.__joriy); // kirish holati o'zgardi — sahifa yangi ma'lumot bilan
@@ -187,3 +223,25 @@ async function ishga() {
 ishga();
 
 export { bor, S, h };
+
+// P46 (12.12): ichki tab bosilganda sahifa tepaga sakramaydi — tablar ekranda o'sha joyda qoladi
+let tabJoy = null;
+addEventListener(
+  'click',
+  e => {
+    const a = e.target.closest?.('.ichki-tab a[href]');
+    if (a && !e.ctrlKey && !e.metaKey) tabJoy = { top: a.closest('.ichki-tab').getBoundingClientRect().top, t: Date.now() };
+  },
+  true,
+);
+function tabJoyQayt(saqla = false) {
+  if (!tabJoy || Date.now() - tabJoy.t > 4000) return false;
+  const el = document.querySelector('#main .ichki-tab');
+  if (!el) return false;
+  const top = tabJoy.top;
+  if (!saqla) tabJoy = null;
+  const qoy = () => scrollTo({ top: Math.max(0, scrollY + el.getBoundingClientRect().top - top) });
+  qoy();
+  requestAnimationFrame(qoy);
+  return true;
+}

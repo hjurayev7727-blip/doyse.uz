@@ -32,6 +32,8 @@ function kitob(k) {
       'div.kitob-qator__amal',
       h('a.kitob-qator__oqish', { href: manzil(k.id), onclick: e => (e.preventDefault(), bor(manzil(k.id))) }, "O'qish"),
       h('a.kitob-qator__sotib', { href: manzil(k.id, true), onclick: e => (e.preventDefault(), bor(manzil(k.id, true))) }, 'Sotib olish'),
+      // P98 (12.12): telefonda bitta «Ochish» — sotib olish kitob ichida
+      h('a.kitob-qator__ochish', { href: manzil(k.id), onclick: e => (e.preventDefault(), bor(manzil(k.id))) }, 'Ochish'),
     ),
   );
 }

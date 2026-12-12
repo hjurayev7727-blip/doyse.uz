@@ -43,10 +43,17 @@ export default async function kurslar({ p = {} }) {
   const joy = h('div');
   const chiz = () => {
     const q = soz.toLowerCase();
-    const G = Y.map(y => [y, L.filter(k => k.yonalish === y && (!q || k.nom.toLowerCase().includes(q)))]).filter(([, A]) => A.length);
+    // P76 (12.12): ochiq kurslar tepada; «Tez kunda» kurslari pastda yig'ilgan holda
+    const mos = k => !q || k.nom.toLowerCase().includes(q);
+    const ochiq = L.filter(k => k.holat !== 'tez' && mos(k));
+    const tez = L.filter(k => k.holat === 'tez' && mos(k));
+    const G = Y.map(y => [y, ochiq.filter(k => k.yonalish === y)]).filter(([, A]) => A.length);
     joy.replaceChildren(
-      ...(G.length
-        ? G.map(([y, A]) => h('section', sekSarlavha(y + ' · ' + A.length + ' ta kurs', { id: 'k-' + y }), h('div.kurs-tor', ...A.map(kursKarta))))
+      ...(G.length || tez.length
+        ? [
+            ...G.map(([y, A]) => h('section', sekSarlavha(y + ' · ' + A.length + ' ta kurs', { id: 'k-' + y }), h('div.kurs-tor', ...A.map(kursKarta)))),
+            tez.length > 0 && h('details.kurs-tez', { open: !!q }, h('summary', 'Tez kunda · ' + tez.length + ' ta kurs', ikon('ong', { o: 18 })), h('div.kurs-tor', ...tez.map(kursKarta))),
+          ]
         : [bosh({ ikonka: 'kurslar', nom: 'Kurs topilmadi', matn: "Boshqa so'z bilan qidirib ko'ring." })]),
     );
   };
@@ -80,9 +87,10 @@ async function kursSahifa(L, kod) {
   const k = L.find(x => x.id === kod);
   if (!k) return import('./topilmadi.js').then(m => m.default());
   const tez = k.holat === 'tez';
-  const [t, pr] = await Promise.all([
+  const [t, pr, me] = await Promise.all([
     tez ? null : apiGet('ak', { kod }, { ttl: 600_000 }).catch(() => null),
     kirganmi() && !tez ? api('web.ak.prog', { token: S.token }).catch(() => null) : null,
+    kirganmi() && !tez ? api('web.ak.me', { token: S.token }).catch(() => null) : null,
   ]);
   const kurs = t?.kurs || {};
   const modullar = (kurs.modullar || []).map((m, i) => ({ nom: m.nom || i + 1 + '-modul', darslar: m.darslar || [] }));
@@ -93,6 +101,8 @@ async function kursSahifa(L, kod) {
   const yakuniy = pr?.f?.[kod];
   const testSoni = kurs.test_yopiq || (Array.isArray(kurs.yakuniy_test) ? kurs.yakuniy_test.length : kurs.yakuniy_test?.savollar?.length) || 0;
   const url = d => '/kurslar/' + kod + (d ? '/dars/' + d : '/test');
+  const egasi = !!(me?.kurslar?.[kod] || me?.vip);
+  const bepulKeyingi = !!keyingi && (modullar[0]?.darslar || []).some(d => d.id === keyingi.id);
   songgiQosh({ nom: k.nom, url: '/kurslar/' + kod, ikonka: 'kurslar' });
 
   const bosh_ = h(
@@ -115,7 +125,8 @@ async function kursSahifa(L, kod) {
           ? tugma('Ochilganda xabar bering', { ikonka: 'qongiroq', onclick: () => xabarnoma('Kurs ochilganda Telegram orqali xabar beramiz') })
           : !kirganmi()
             ? tugma('Kirish va boshlash', { href: '/kirish?qayt=' + encodeURIComponent('/kurslar/' + kod), ikonka: 'strelka' })
-            : tugma(tayyor ? 'Davom ettirish' : 'Kursni boshlash', { href: url(keyingi?.id), ikonka: 'strelka' }),
+            : // P9 (12.12): tugma yozuvi holatga mos — olingan kursda «Boshlash/Davom ettirish», olinmaganda bepul modul tugagach «Sotib olish»
+              tugma(egasi || bepulKeyingi ? (tayyor ? 'Davom ettirish' : 'Kursni boshlash') : 'Sotib olish', { href: url(keyingi?.id), ikonka: egasi || bepulKeyingi ? 'strelka' : 'hamyon' }),
       ),
     ),
   );

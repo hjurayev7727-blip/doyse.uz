@@ -9,6 +9,7 @@ import { enqueue } from './outbox.mjs';
 import { now, rnd } from './util.mjs';
 import { akademiya } from './akademiya.mjs';
 import { akWaitList } from './akextra.mjs';
+import { isAdminTg } from './auth.mjs';
 
 export const AK_DARAJA = {
   asosiy: { n: 'Asosiy', narx: 149000, t: 'Barcha darslar, testlar va sertifikat' },
@@ -48,6 +49,7 @@ const NOTE = /^ak:([a-z0-9-]+):(asosiy|optimal|ekspert)(?:\s|$)/;
 export async function akAccess(S, tg, kod) {
   const own = await S.get(akKey(tg, kod));
   if (own) return own;
+  if (isAdminTg(S, tg)) return { d: 'asosiy', admin: 1 }; // P9 (12.12): admin barcha kurslarni ochiq ko'radi
   return (await extPrem(S, tg, true)) ? { d: 'asosiy', vip: 1 } : null;
 }
 
@@ -66,7 +68,7 @@ export const PUBLIC_AKKURS = {
         .bind('tg:' + s.tg)
         .all();
     const kurslar = await akOwned(S, s.tg),
-      vip = (await extPrem(S, s.tg, true)) ? 1 : 0;
+      vip = (await extPrem(S, s.tg, true)) || isAdminTg(S, s.tg) ? 1 : 0;
     if (vip)
       for (const c of (await S.get('ak_list')) || [])
         if (c.tayyor && !FREE_KURS.has(c.kod) && !kurslar[c.kod]) kurslar[c.kod] = { d: 'asosiy', vip: 1 };

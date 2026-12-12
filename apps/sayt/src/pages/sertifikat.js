@@ -6,6 +6,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { statistika, sertUy, imtihongacha, songgiQosh } from '../core/malumot.js';
 import { sarlavha, blok, qator, xato, kirishKerak, progress, tugma, bosh, bolimBosh } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { bor } from '../core/router.js';
 import { kitoblarBlok } from '../ui/kitoblar.js';
 import './sertifikat.css';
 import NOTES from '../data/sert-notes.json';
@@ -34,7 +35,6 @@ const TABLAR = [
   { id: '', nom: 'Darsliklar' },
   { id: 'qonunlar', nom: 'Qonunlar' },
   { id: 'testlar', nom: 'Testlar' },
-  { id: 'natija', nom: 'Natija' },
   { id: 'kitoblar', nom: 'Kitoblar' },
 ];
 const TAB_ID = new Set(TABLAR.map(t => t.id).filter(Boolean));
@@ -47,8 +47,10 @@ export { GIPER };
 export default async function sertifikat({ p }) {
   songgiQosh({ nom: 'Sertifikat', url: '/sertifikat', ikonka: 'sertifikat' });
   if (p.bolim === 'qonun') return (await import('./sert-material.js')).default({ tur: 'qonun' });
-  if (p.bolim && !TAB_ID.has(p.bolim) && p.bolim !== 'natijalar') return (await import('./sert-xizmat.js')).default({ id: p.bolim });
-  const tab = p.bolim === 'natijalar' ? 'natija' : p.bolim || '';
+  // P42 (12.12): Natija tabi olib tashlandi — natijalar Kabinet › Natijalar › Sertifikat'da
+  if (p.bolim === 'natija' || p.bolim === 'natijalar') return (bor('/kabinet/natijalar?t=sertifikat', { almashtir: true }), { node: h('div') });
+  if (p.bolim && !TAB_ID.has(p.bolim)) return (await import('./sert-xizmat.js')).default({ id: p.bolim });
+  const tab = p.bolim || '';
 
   const [st, r] = await Promise.all([statistika(), sertUy()]);
   if (r.err && r.err !== 'auth') return xato(r.err, () => location.reload());
@@ -75,7 +77,8 @@ export default async function sertifikat({ p }) {
     ichi = blok(
       'Maktab darsliklari',
       { id: 's-d' },
-      h('div.plitka-tor.sert-dt-tor', ...DARSLIKLAR.map(d => h('a.plitka.sert-dt', { href: '/sertifikat/darslik/' + d.sinf, style: '--r:#C99400' }, h('span.sert-dt__muq', h('img', { src: '/rasm/darslik/dha-' + d.sinf + '.webp', alt: d.nom + ' darsligi muqovasi', loading: 'lazy', width: 120, height: 170 }), h('span.sert-dt__sinf', String(d.sinf), h('small', '-sinf'))), h('span.plitka__nom', 'Davlat va huquq asoslari'), h('span.kichik', son(d.darslar.length) + ' ta dars · test')))),
+      // P44 (12.12): ixcham qatorlar, kichik muqova
+      h('div.ruyxat.sert-dq', ...DARSLIKLAR.map(d => h('a.sert-dq__q', { href: '/sertifikat/darslik/' + d.sinf }, h('img.sert-dq__muq', { src: '/rasm/darslik/dha-' + d.sinf + '.webp', alt: '', loading: 'lazy', width: 36, height: 50 }), h('span.sert-dq__matn', h('strong', d.nom), h('span.kichik', son(d.darslar.length) + ' ta dars · har darsda test')), ikon('ong', { o: 18 })))),
       h('div.ruyxat', qator({ url: '/sertifikat/giper', nom: 'GIPER dasturi', izoh: GIPER.length + ' kunlik tayyorlov', ikonka: 'kalendar', rang: '#C99400' })),
     );
   } else if (tab === 'kitoblar') {
@@ -125,21 +128,6 @@ export default async function sertifikat({ p }) {
           )
         : blok('Qonunchilik testlari', { id: 's-tq' }, kirganmi() ? bosh({ ikonka: 'sertifikat', nom: 'Qonunlar yuklanmadi', matn: "Birozdan keyin qayta urinib ko'ring." }) : kirishKerak("Qonunlar bo'yicha testlar")),
     );
-  } else {
-    const tartib = [...urinilgan].sort((a, b) => a.best - b.best);
-    ichi = h(
-      'div.sahifa',
-      h(
-        'div.vidjetlar.vidjetlar--3',
-        natijaBand('Sinov imtihoni', r.bestRasmiy != null ? r.bestRasmiy + '%' : '—', 'eng yaxshi natija'),
-        natijaBand("Qonunlar o'rtachasi", ortacha != null ? ortacha + '%' : '—', son(urinilgan.length) + ' ta qonun ishlangan'),
-        natijaBand('Taxminiy natija', oraliq ? oraliq.join('–') + '%' : '—', 'imtihonda kutilgan oraliq'),
-      ),
-      tartib.length
-        ? blok('Qonunlar bo‘yicha', { id: 's-n' }, h('div.ruyxat', ...tartib.map(qonunQator)))
-        : bosh({ ikonka: 'grafik', nom: 'Hali natija yo‘q', matn: 'Birinchi testni ishlang — natijalar shu yerda chiqadi.', amal: tugma('Kunlik testni boshlash', { href: '/sertifikat/kunlik' }) }),
-      tugma('Barcha urinishlar tarixi', { tur: 'oq', href: '/sertifikat/tarix' }),
-    );
   }
 
   return {
@@ -180,6 +168,8 @@ function kunlikYol({ kun, oraliq, zaif }) {
     ),
     h(
       'div.sert-yol__ong',
+      // P43: hafta nuqtalari izohli
+      h('span.hafta__izoh', 'Bu hafta: ' + kunlar.filter(k => k.classList.contains('hafta__kun--tayyor')).length + '/7 kun'),
       h('ol.hafta', { 'aria-label': 'Shu hafta' }, ...kunlar),
       h('div.sert-yol__taxmin', h('span.kichik', 'Taxminiy natija'), h('strong', oraliq ? oraliq.join('–') + '%' : '—'), h('span.kichik', oraliq ? 'testlaringiz asosida' : 'birinchi testdan keyin chiqadi')),
     ),
@@ -199,12 +189,17 @@ function qonunVaraq(q, n) {
     'dialog.qv',
     { 'aria-label': q.nom },
     h('div.qv__bosh', h('span.qonun__n', String(q.n)), h('strong.qv__nom', q.nom), h('button.imt-yop', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop', { o: 20 }))),
-    h('p.kichik', son(n) + ' ta savol' + (q.best != null ? ' · eng yaxshi natija ' + q.best + '%' : '')),
+    h('p.kichik', n >= 5 ? son(n) + ' ta savol' + (q.best != null ? ' · eng yaxshi natija ' + q.best + '%' : '') : 'Testlar tez orada qo‘shiladi.'),
+    // P13 (12.12): testi yo'q qonun — «Tez orada» + tayyor bo'lganda xabar
+    n < 5 && h('button.btn.btn--oq.btn--keng', { type: 'button', onclick: e => ((e.currentTarget.disabled = true), (e.currentTarget.textContent = 'Tayyor bo‘lganda xabar beramiz ✓'), localStorage.setItem('dy_qx_' + q.id, '1')) }, 'Tayyor bo‘lganda xabar bering'),
     h(
       'div.qv__plitkalar',
-      plitka('/imtihon/qonun?id=' + id, 'vazifa', 'Test', son(n) + ' savol', '#C99400'),
-      plitka('/sertifikat/oyin-tanla?id=' + id, 'oyinlar', "O'yin", '6 xil o‘yin', '#6A3FB5'),
-      q.lex && plitka(q.lex, 'oyna', 'Lex.uz', 'rasmiy matn', '#2B6CB0', true),
+      n >= 5 && plitka('/imtihon/qonun?id=' + id, 'vazifa', 'Test', son(n) + ' savol', '#C99400'),
+      n >= 5 && plitka('/sertifikat/oyin-tanla?id=' + id, 'oyinlar', "O'yin", '6 xil o‘yin', '#6A3FB5'),
+      // P47: Lex.uz o'rniga — Qonunchilik to'plamida shu hujjat (Premium; boshqalarga qulf)
+      S.premium || S.rol === 'admin'
+        ? plitka('/kitob/' + (q.n <= 17 ? 'qonunchilik-1' : 'qonunchilik-2') + '?q=' + q.n, 'maqola', "O'qish", 'Qonunchilik to‘plami', '#0E7C66')
+        : plitka('/tariflar', 'qulf', "O'qish", 'Premium', '#8A8A8A'),
     ),
   );
   d.addEventListener('close', () => d.remove());
@@ -219,13 +214,13 @@ function qonunQator(q) {
   const n = savolSoni(q),
     bor = n >= 5;
   return h(
-    bor ? 'a.qator.qonun' : 'div.qator.qonun.qonun--yoq',
-    bor ? { href: '/sertifikat/qonun?id=' + encodeURIComponent(q.id), onclick: e => (e.preventDefault(), qonunVaraq(q, n)) } : { 'aria-disabled': 'true' },
+    bor ? 'a.qator.qonun' : 'button.qator.qonun.qonun--yoq',
+    bor ? { href: '/sertifikat/qonun?id=' + encodeURIComponent(q.id), onclick: e => (e.preventDefault(), qonunVaraq(q, n)) } : { type: 'button', onclick: () => qonunVaraq(q, n) },
     h('span.qonun__n', String(q.n)),
     h(
       'span.qator__matn',
       h('span.qator__nom', q.nom),
-      h('span.qator__meta', bor ? [h('span', son(n) + ' ta savol'), q.best != null ? h('span', 'eng yaxshi: ' + q.best + '%') : h('span', 'hali ishlanmagan')] : h('span', 'Tez orada')),
+      h('span.qator__meta', bor ? [h('span', son(n) + ' ta savol'), q.best != null ? h('span.bajarildi', '✓ eng yaxshi: ' + q.best + '%') : h('span', 'hali ishlanmagan')] : h('span', 'Tez orada')),
       bor && q.best != null && progress(q.best, 100, { nom: q.nom + ' natijasi' }),
     ),
     bor ? ikon('ong', { o: 18, sinf: 'qator__strelka' }) : null,
@@ -238,5 +233,48 @@ function darslikMuqova(d) {
     { href: '/sertifikat/darslik/' + d.sinf, 'aria-label': d.nom },
     h('span.sert-muqova__kitob', h('span.sert-muqova__sinf', String(d.sinf)), h('span.sert-muqova__yozuv', '-sinf'), h('span.sert-muqova__fan', 'DHA')),
     h('span.sert-muqova__matn', h('strong', d.sinf + '-sinf'), h('span.kichik', 'Davlat va huquq asoslari'), h('span.kichik', son(d.darslar.length) + ' ta dars')),
+  );
+}
+
+/** P42 + P62 (12.12): Kabinet › Natijalar › Sertifikat — natija bandlari, haftalik o'sish grafigi, zaif qonunlar. */
+export async function sertNatijaBlok() {
+  const r = await sertUy();
+  if (r.err && r.err !== 'auth') return xato(r.err);
+  const Q = r.qonunlar || [];
+  const urinilgan = Q.filter(q => q.best != null);
+  const ortacha = urinilgan.length ? Math.round(urinilgan.reduce((a, q) => a + q.best, 0) / urinilgan.length) : null;
+  const asos = r.bestRasmiy != null && ortacha != null ? Math.round((r.bestRasmiy + ortacha) / 2) : (r.bestRasmiy ?? ortacha);
+  const oraliq = asos != null ? [Math.max(0, asos - 5), Math.min(100, asos + 5)] : null;
+  const zaif = [...urinilgan].sort((a, b) => a.best - b.best).slice(0, 5);
+  const W = r.hafta || [];
+  const bugunI = (new Date().getDay() + 6) % 7;
+  const kunNom = i => HAFTA[(bugunI - 6 + i + 14) % 7];
+  const grafik = W.length
+    ? h(
+        'div.sert-grafik',
+        { role: 'img', 'aria-label': 'Oxirgi 7 kun natijalari' },
+        ...W.map((d, i) =>
+          h(
+            'div.sert-grafik__ust',
+            h('span.sert-grafik__foiz', d.p != null ? d.p + '%' : ''),
+            h('span.sert-grafik__bar', { style: '--b:' + (d.p ?? 0) + '%', class: d.p == null ? 'bosh' : d.p >= 70 ? 'yaxshi' : d.p >= 50 ? 'orta' : 'past' }),
+            h('span.kichik', kunNom(i)),
+          ),
+        ),
+      )
+    : null;
+  return h(
+    'div.sahifa',
+    h(
+      'div.vidjetlar.vidjetlar--3',
+      natijaBand('Sinov imtihoni', r.bestRasmiy != null ? r.bestRasmiy + '%' : '—', 'eng yaxshi natija'),
+      natijaBand("Qonunlar o'rtachasi", ortacha != null ? ortacha + '%' : '—', son(urinilgan.length) + ' ta qonun ishlangan'),
+      natijaBand('Taxminiy natija', oraliq ? oraliq.join('–') + '%' : '—', 'imtihonda kutilgan oraliq'),
+    ),
+    grafik && blok('Bu hafta', { id: 'k-sh' }, grafik),
+    zaif.length
+      ? blok('Zaif qonunlar', { id: 'k-sz' }, h('div.ruyxat', ...zaif.map(qonunQator)))
+      : bosh({ ikonka: 'grafik', nom: 'Hali natija yo‘q', matn: 'Birinchi testni ishlang — natijalar shu yerda chiqadi.', amal: tugma('Kunlik testni boshlash', { href: '/sertifikat/kunlik' }) }),
+    tugma('Barcha urinishlar tarixi', { tur: 'oq', href: '/sertifikat/tarix' }),
   );
 }

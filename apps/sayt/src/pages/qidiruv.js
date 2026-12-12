@@ -22,7 +22,7 @@ export default async function qidiruv({ query }) {
   const QON = SU?.qonunlar || [];
   const OL = [O?.list, O?.oyinlar, O].find(Array.isArray) || [];
   const natija = h('div');
-  const kiritma = h('input.kiritma', { type: 'search', name: 'q', value: q, placeholder: 'Fan, mavzu, o‘yin, bo‘lim…', 'aria-label': 'Qidirish', autofocus: true });
+  const kiritma = h('input.kiritma', { type: 'search', name: 'q', value: q, placeholder: 'Fan, mavzu, o‘yin, bo‘lim…', 'aria-label': 'Qidirish', autofocus: matchMedia('(max-width: 1023px)').matches });
   const chiz = v => {
     const n = norm(v).trim();
     if (n.length < 2) return natija.replaceChildren(...katalog());
@@ -48,9 +48,19 @@ export default async function qidiruv({ query }) {
     }, 200);
   });
   chiz(q);
+  // P31/P32: kompyuterda yuqoridagi bitta maydon ishlaydi (sahifadagisi yashirin), yozganda jonli
+  const hq = document.querySelector('.qidir input');
+  if (hq && hq.value !== q) hq.value = q;
+  const tinglov = e => {
+    if (!natija.isConnected) return removeEventListener('dy-qidir', tinglov);
+    kiritma.value = e.detail;
+    chiz(e.detail);
+    bor('/qidiruv?q=' + encodeURIComponent(e.detail), { almashtir: true, jim: true });
+  };
+  addEventListener('dy-qidir', tinglov);
   return {
     title: q ? q + ' — qidiruv' : 'Qidiruv',
     desc: "Doyse'ning barcha imkoniyatlari va qidiruv: sertifikat, fanlar, dars, chat, o'yinlar, kurslar, Studiya.",
-    node: h('div.sahifa', sarlavha({ yol: [{ nom: 'Bosh', url: '/' }], nom: 'Qidiruv va hammasi' }), h('form', { role: 'search', onsubmit: e => e.preventDefault() }, kiritma), natija),
+    node: h('div.sahifa', sarlavha({ yol: [{ nom: 'Bosh', url: '/' }], nom: 'Qidiruv va hammasi' }), h('form.qid-sahifa-maydon', { role: 'search', onsubmit: e => e.preventDefault() }, kiritma), natija),
   };
 }

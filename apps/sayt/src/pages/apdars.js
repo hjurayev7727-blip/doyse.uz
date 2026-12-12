@@ -10,7 +10,19 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, bosh, tugma, xato, kirishKerak } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { manbaAjrat } from '../core/manba.js';
 import { ushlab } from '../core/harakat.js';
+import { statistika } from '../core/malumot.js';
+
+// P4 (12.12): imtihon sanasi bitta joyda (admin «exam.set» → STATS.exam); tarif nomidagi «(23-dekabrgacha)» shu sanadan yoziladi
+const OY = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
+let EXAM = '';
+statistika().then(s => (EXAM = s?.exam || '')).catch(() => {});
+const tarifNom = t => {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(EXAM);
+  const yangi = m ? `(${+m[3]}-${OY[+m[2] - 1]}gacha)` : '';
+  return String(t || '').replace(/\s*\(\d{1,2}-[a-z‘’']+gacha\)/i, yangi ? ' ' + yangi : '');
+};
 
 const ap = (x, o = {}) => api('web.aplus', { token: S.token, x, ...o });
 const YOL = [{ nom: 'Dars', url: '/dars' }];
@@ -18,13 +30,13 @@ const SABAB = { overdue: 'Muddat butunlay o‘tgan', not_found: 'Topshiriq topil
 const sabab = r => SABAB[r?.reason] || SABAB[r?.err] || 'Amal bajarilmadi. Qayta urinib ko‘ring.';
 const sahifa = (nom, ...ichi) => ({ title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), ...ichi) });
 
-export default async function apDars({ p, path }) {
+export default async function apDars({ p, path, query }) {
   if (!kirganmi()) return sahifa('Dars', kirishKerak('A+ guruh darsi'));
   if (path === '/dars/material') return material();
   if (path === '/dars/jonli') return jonli();
-  if (path === '/dars/yozilish') return yozilish();
+  if (path === '/dars/yozilish') return yozilish(query || new URLSearchParams());
   if (path.startsWith('/dars/topshiriq/')) return topshiriq(p.id);
-  return urinish(p.id);
+  return urinish(p.id, query || new URLSearchParams());
 }
 
 /* ---------- kun materiali ---------- */
@@ -123,7 +135,7 @@ async function topshiriq(id) {
 }
 
 /* ---------- test pleyeri ---------- */
-async function urinish(id) {
+async function urinish(id, query = new URLSearchParams()) {
   const r = await ap('attempt', { id });
   if (!r.ok) return sahifa('Test', bosh({ ikonka: 'vazifa', nom: 'Urinish topilmadi', amal: tugma('Darsga qaytish', { href: '/dars', tur: 'oq' }) }));
   const at = r.attempt;
@@ -132,14 +144,19 @@ async function urinish(id) {
   const L = ids.map(i => qi[i]).filter(Boolean);
   const A = Object.fromEntries((r.answers || []).map(x => [x.question_id, x]));
   const sinov = at.mode === 'mock' || at.mode === 'contest';
-  const nom = at.mode === 'contest' ? 'Musobaqa' : sinov ? 'Sinov imtihoni' : at.label === 'blitz' ? 'Blits' : at.mode === 'daily' ? 'Kunlik test' : 'Topshiriq';
+  // P55 (12.12): darslik testi — sarlavha dars nomi, yo'l Sertifikat › darslik
+  const { DARSLIKLAR } = query.get('d') ? await import('./sertifikat.js') : {};
+  const dk = DARSLIKLAR?.find(x => x.darslar.some(y => y.m === query.get('d')));
+  const dl = dk?.darslar.find(y => y.m === query.get('d'));
+  const yolU = dk ? [{ nom: 'Sertifikat', url: '/sertifikat' }, { nom: dk.nom, url: '/sertifikat/darslik/' + dk.sinf }] : YOL;
+  const nom = dl ? dl.t : at.mode === 'contest' ? 'Musobaqa' : sinov ? 'Sinov imtihoni' : at.label === 'blitz' ? 'Blits' : at.mode === 'daily' ? 'Kunlik test' : 'Topshiriq';
   let i = 0;
   if (!at.finished_at && !sinov) {
     const k = L.findIndex(q => !A[q.id]);
     i = k < 0 ? L.length - 1 : k;
   }
   const joy = h('div.ap-test');
-  const node = h('div.sahifa.ap', sarlavha({ yol: YOL, nom, izoh: sinov ? 'Javoblar oxirida tekshiriladi.' : 'Javobdan keyin izoh va manba ko‘rinadi.' }), joy);
+  const node = h('div.sahifa.ap', sarlavha({ yol: yolU, nom, izoh: sinov ? 'Javoblar oxirida tekshiriladi.' : 'Javobdan keyin izoh va manba ko‘rinadi.' }), joy);
   let taymer = 0;
 
   const javob = q => A[q.id]?.response;
@@ -238,7 +255,7 @@ async function urinish(id) {
       ? h('div.imt-pastki', tugma('Oldingi', { tur: 'oq', disabled: !i, onclick: () => ((i -= 1), chiz()) }), i + 1 < L.length ? tugma('Keyingi', { onclick: () => ((i += 1), chiz()), ikonka: 'strelka' }) : tugma('Ko‘rib chiqish', { onclick: korib }))
       : fb
         ? h('div.imt-pastki', h('span'), tugma(i + 1 < L.length ? 'Keyingi' : 'Natija', { ikonka: 'strelka', onclick: () => (i + 1 < L.length ? ((i += 1), chiz(), scrollTo({ top: 0 })) : yakunla()) }))
-        : h('div.imt-pastki', h('span'), tugma('Javob berish', { onclick: yubor }));
+        : h('div.imt-pastki', h('span'), tugma('Javob berish', { onclick: yubor, disabled: !javob(q) && !['open', 'ordering'].includes(q.type) }));
     const xarita = sinov
       ? h(
           'aside.karta.ap-xarita',
@@ -256,9 +273,10 @@ async function urinish(id) {
           'section.karta.ap-savol',
           h('span.kd-teg', i + 1 + ' / ' + L.length),
           q.context ? h('p.kichik.ap-kontekst', q.context) : null,
-          h('p.imt-savol', q.stem),
+          h('p.imt-savol', manbaAjrat(q.stem)[0]),
+          manbaAjrat(q.stem)[1] ? h('p.imt-savol__manba', ikon('kitob', { o: 14 }), manbaAjrat(q.stem)[1]) : null,
           ...savolTana(q, qulf),
-          fb ? h('div.imt-fikr' + (fb.correct ? '.imt-fikr--ok' : ''), h('strong', fb.correct ? 'To‘g‘ri!' : 'Noto‘g‘ri.'), fb.correct ? null : h('p', 'To‘g‘ri javob: ' + ansMatn(q, fb.answer)), fb.explanation ? h('p', fb.explanation) : null, fb.sourceNote ? h('p.kichik', 'Manba: ' + fb.sourceNote) : null) : null,
+          fb ? h('div.imt-fikr' + (fb.correct ? '.imt-fikr--ok' : ''), h('strong', fb.correct ? 'To‘g‘ri!' : 'Noto‘g‘ri.'), fb.correct ? null : h('p', 'To‘g‘ri javob: ' + ansMatn(q, fb.answer)), fb.explanation ? h('p', fb.explanation) : !fb.correct ? h('p', 'To‘g‘ri javobni darslikdan qayta o‘qing.') : null, fb.sourceNote || manbaAjrat(q.stem)[1] ? h('p.kichik', ikon('kitob', { o: 14 }), ' Manba: ' + (fb.sourceNote || manbaAjrat(q.stem)[1])) : null) : null,
           ogohJoy,
           pastki,
         ),
@@ -364,7 +382,7 @@ function ansMatn(q, a) {
 
 /* ---------- guruhga yozilish (Payme yoki karta + chek) ---------- */
 const som = n => son(n) + ' so‘m';
-async function yozilish() {
+async function yozilish(query) {
   const r = await ap('dars.home');
   const J = r.join || {};
   const nom = 'Guruhga yozilish';
@@ -373,7 +391,14 @@ async function yozilish() {
     return sahifa(nom, bosh({ ikonka: 'soat', nom: 'So‘rovingiz ko‘rib chiqilmoqda', matn: (J.last_group ? J.last_group + ' guruhi · ' : '') + 'To‘lov cheki tekshiruvda. Tasdiqlangach guruhga avtomatik qo‘shilasiz — A+ botda xabar keladi.', amal: tugma('Yangilash', { tur: 'oq', onclick: () => bor('/dars/yozilish', { almashtir: true }) }) }));
   const G = J.groups || [];
   if (J.status === 'closed' || !G.length) return sahifa(nom, bosh({ ikonka: 'odamlar', nom: 'Hozir yozilish yopiq', matn: 'Yangi guruh ochilganda A+ botda xabar beramiz.', amal: tugma('Darsga qaytish', { href: '/dars', tur: 'oq' }) }));
-  const st = { g: G[0].id, o: null, img: null };
+  // P12 (12.12): guruh bosilganda avval guruh haqida sahifa, keyin «Yozilish» — to'lov formasi
+  const gq = Number(query.get('g')) || null;
+  const tanlangan = G.find(x => x.id === gq);
+  if (!query.get('f')) {
+    if (tanlangan) return guruhHaqida(tanlangan);
+    return sahifa(nom, h('div.ruyxat', G.map(x => h('a.qator', { href: '/dars/yozilish?g=' + x.id }, h('span.qator__ikon', ikon('odamlar')), h('span.qator__matn', h('strong', x.name), h('small', [x.teacher_name, x.members && x.members + ' a’zo', narxDan(x)].filter(Boolean).join(' · '))), ikon('ong', { o: 18, sinf: 'qator__strelka' })))));
+  }
+  const st = { g: tanlangan?.id || G[0].id, o: null, img: null };
   const joy = h('div.ap-yoz');
   const xabar = h('div');
   const ism = h('input.kiritma', { maxlength: 120, autocomplete: 'name', value: J.name || '', 'aria-label': 'Ism-familiya' });
@@ -436,7 +461,7 @@ async function yozilish() {
           'div.ap-tarif',
           O.map(x => {
             const off = Math.round(chegirma(x) * 100);
-            return h('button.karta', { type: 'button', 'aria-pressed': String(x.code === o?.code), onclick: () => ((st.o = x.code), chiz()) }, h('small', x.title + (eng && x.code === eng.code && off ? ' · eng foydali' : '')), h('strong', som(x.price_uzs)), x.list_price_uzs ? h('span.kichik', h('s', som(x.list_price_uzs)), ' −' + off + '%') : null);
+            return h('button.karta', { type: 'button', 'aria-pressed': String(x.code === o?.code), onclick: () => ((st.o = x.code), chiz()) }, h('small', tarifNom(x.title) + (eng && x.code === eng.code && off ? ' · eng foydali' : '')), h('strong', som(x.price_uzs)), x.list_price_uzs ? h('span.kichik', h('s', som(x.list_price_uzs)), ' −' + off + '%') : null);
           }),
         ),
         J.credit ? h('p.kichik', 'Premium qoldig‘ingiz (' + som(J.credit) + ') narxdan ayirilgan.') : null,
@@ -471,8 +496,38 @@ async function yozilish() {
           )
         : null,
       xabar,
+      // P74 (12.12): kompyuterda o'ngda buyurtma xulosasi
+      h('aside.karta.ap-xulosa', h('h2.h3', 'Buyurtma'), h('dl', h('dt', 'Guruh'), h('dd', g.name), h('dt', 'Tarif'), h('dd', o ? tarifNom(o.title) : '—'), h('dt', 'Jami'), h('dd', h('strong', o ? som(o.price_uzs) : '—'))), o?.list_price_uzs ? h('p.kichik', 'Tejaysiz: ' + som(o.list_price_uzs - o.price_uzs)) : null),
     );
   }
   chiz();
   return sahifa(nom, joy);
+}
+
+const narxDan = g => {
+  const P = (g.options || []).map(o => o.price_uzs).filter(Boolean);
+  return P.length ? Math.min(...P).toLocaleString('ru-RU').replace(/,/g, ' ') + ' so‘mdan' : '';
+};
+
+function guruhHaqida(g) {
+  return {
+    title: g.name,
+    node: h(
+      'div.sahifa',
+      sarlavha({ yol: [...YOL, { nom: 'Guruhga yozilish', url: '/dars/yozilish' }], nom: g.name, izoh: [g.teacher_name, g.members && g.members + ' a’zo'].filter(Boolean).join(' · ') }),
+      h(
+        'section.karta.ap-haqida',
+        g.description ? h('p', g.description) : null,
+        h(
+          'ul.ap-haqida__ruyxat',
+          h('li', ikon('kalendar', { o: 18 }), 'Har kuni dars, material va uyga vazifa'),
+          h('li', ikon('vazifa', { o: 18 }), 'Testlar, kazuslar va haftalik reyting'),
+          h('li', ikon('ustoz', { o: 18 }), (g.teacher_name || 'Ustoz') + ' — savollaringizga javob beradi'),
+          h('li', ikon('telegram', { o: 18 }), 'Telegram guruh va Doyse «Dars» bo‘limi'),
+        ),
+        (g.options || []).length > 0 && h('div.ap-tarif', ...g.options.map(o => h('div.karta', h('small', tarifNom(o.title)), h('strong', som(o.price_uzs)), o.list_price_uzs ? h('span.kichik', h('s', som(o.list_price_uzs))) : null))),
+      ),
+      h('div.qator-amal', tugma('Yozilish', { href: '/dars/yozilish?g=' + g.id + '&f=1', ikonka: 'strelka' }), tugma('Boshqa guruhlar', { tur: 'oq', href: '/dars/yozilish' })),
+    ),
+  };
 }

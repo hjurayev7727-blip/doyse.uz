@@ -132,6 +132,30 @@ const f3 = await P['sert.finish'](S(), {
 });
 ok(f3.togri === 0 && f3.res.every(r => r.javob), 'xato javoblar va to‘g‘ri javob ko‘rsatiladi');
 
+// P49–P51 (12.12): mashq rejimi — taymersiz, faqat variantli savollar, darhol tekshirish, davom ettirish, qisman yakun
+{
+  const m = await P['sert.test'](S(), { qonun: 'konst', mashq: 1 });
+  ok(m.ok && m.vaqt === 0 && m.savollar.every(x => x.o), 'mashq: taymersiz, ochiq savolsiz');
+  const c0 = await P['sert.check'](S(), { id: m.id, i: 0, a: m.savollar[0].o.indexOf(asl[m.savollar[0].q]) });
+  ok(
+    c0.ok === 1 && c0.c === m.savollar[0].o.indexOf(asl[m.savollar[0].q]),
+    'check: to‘g‘ri javob darhol ' + JSON.stringify(c0),
+  );
+  const c1 = await P['sert.check'](S(), { id: m.id, i: 1, a: 99 });
+  ok(c1.ok === 0 && Number.isInteger(c1.c), 'check: xato javob va to‘g‘risi');
+  const rs = await P['sert.resume'](S(), { id: m.id });
+  ok(
+    rs.ok && rs.savollar.length === m.savollar.length && rs.javoblar[1] === 99 && rs.savollar[0].q === m.savollar[0].q,
+    'resume: savollar va javoblar saqlangan',
+  );
+  const fq = await P['sert.finish'](S(), { id: m.id, qism: 1, javoblar: [] });
+  ok(
+    fq.ok && fq.jami === 2 && fq.togri === 1 && !fq.kech,
+    'qism: faqat javob berilganlar ' + JSON.stringify([fq.jami, fq.togri, fq.kech]),
+  );
+  ok((await P['sert.check'](S(), { id: m.id, i: 2, a: 0 })).err === 'done', 'check: yakunlangandan keyin yo‘q');
+}
+
 // 26.11 (4-poll): kirgan foydalanuvchining sertifikat testi umumiy tizimga yoziladi — faollik (act), XP, tanga
 {
   const { sha } = await import('../src/util.mjs');
@@ -214,7 +238,7 @@ const sid = D.prepare("SELECT id FROM sert_savol WHERE tur = 'y2'").get().id;
 ok((await A['sert.holat'](S(), { id: sid, holat: 'yashirin' })).ok, 'yashirish');
 ok((await P['sert.home'](S(), {})).qonunlar[0].soni.y2 === 0, 'yashirin savol ko‘rinmaydi');
 const ss = await A['sert.stat'](S(), {});
-ok(ss.ok && ss.urinish.find(u => u.tur === 'mavzu').k === 3, 'stat');
+ok(ss.ok && ss.urinish.find(u => u.tur === 'mavzu').k === 4, 'stat');
 
 // yagona platforma (24.11): @aplushuquq_bot Mini App imzosi bilan saytga kirish — APLUS_BOT_TOKEN bo'lsa qabul qilinadi
 const U = { id: 777001, first_name: 'Sinov' };

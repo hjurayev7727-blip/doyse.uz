@@ -50,7 +50,7 @@ export default async function fanlarSahifa() {
       ruyxat,
       ...[1, 2, 3, 4].map(k => {
         const G = L.filter(f => f.kurs === k).sort((a, b) => (a.st === 'soon' ? 1 : 0) - (b.st === 'soon' ? 1 : 0));
-        return G.length ? h('section', { 'aria-labelledby': 'k' + k }, sekSarlavha(k + '-kurs · ' + G.length + ' ta fan', { id: 'k' + k }), h('div.fan-tor', ...G.map(f => fanKarta(f, { mening: meningId.has(f.id) })))) : null;
+        return G.length ? h('section', { 'aria-labelledby': 'k' + k }, sekSarlavha(k + '-kurs · ' + G.length + ' ta fan', { id: 'k' + k }), h('div.ruyxat', ...G.map(f => fanQator(f)))) : null;
       }),
     );
   };
@@ -59,7 +59,6 @@ export default async function fanlarSahifa() {
   const meningId = new Set(mening.map(f => f.id));
   chiz();
 
-  const tepa = [...mening, ...F.filter(f => !meningId.has(f.id) && f.st !== 'soon')].slice(0, 10).map(f => ({ nom: f.n, url: '/fanlar/' + f.id, rasm: muqova(f.id) }));
   return {
     title: 'Yuridik fanlar',
     desc: "29 ta yuridik fan 1–4 kurs bo'yicha: mavzular, mashqlar, testlar va o'yinlar.",
@@ -71,10 +70,9 @@ export default async function fanlarSahifa() {
         rasm: '/rasm/kampus/kutubxona.webp',
         qidiruv: 'Fan nomini yozing',
         izla: v => ((soz = v), chiz()),
-        vidjet: mening.length ? { nom: 'Mening fanlarim', qiymat: mening.length + ' ta' } : { nom: 'Mavzular', qiymat: son(F.reduce((a, f) => a + (f.m || 0), 0)) },
-        kartalar: tepa,
       }),
-      mening.length > 0 && h('section', sekSarlavha('Mening fanlarim', { id: 'mening' }), h('div.fan-tor', ...mening.map(f => fanKarta(f)))),
+      // P64 + P65 (12.12): bitta «Mening fanlarim» (o'qilganlar), hammasi ixcham my.gov qatorlari; fan tanlash shart emas
+      mening.length > 0 && h('section', sekSarlavha('Mening fanlarim', { id: 'mening' }), h('div.ruyxat', ...mening.map(f => fanQator(f)))),
       ruyxat,
     ),
   };

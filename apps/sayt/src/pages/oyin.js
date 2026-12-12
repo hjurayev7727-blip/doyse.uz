@@ -49,7 +49,14 @@ export default async function oyin({ p, query }) {
   const nom = zanjir.length === 1 ? mex(zanjir[0])?.nom || "O'yin" : "O'yinlar zanjiri";
   if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), kirishKerak("O'ynash")) };
   if (!setId) setId = [...MAV.keys()].find(k => k.startsWith((S.joriyFan || 'jh') + '-')) || [...MAV.keys()][0] || '';
-  return { title: nom, node: sozlash({ MAV, fanN, zanjir, setId, gid }) };
+  const node = sozlash({ MAV, fanN, zanjir, setId, gid });
+  // P81 (12.12): mavzu oynasidan yoki yakka o'yindan — zanjir quruvchisiz darhol boshlanadi
+  if (query.get('go') === '1' && MAV.has(setId)) {
+    node.classList.add('oy-sozlash--jim');
+    requestAnimationFrame(() => node.querySelector('.oy-boshlash .btn')?.click());
+    setTimeout(() => node.classList.remove('oy-sozlash--jim'), 2500);
+  }
+  return { title: nom, node };
 }
 
 /* ---------- 1. Sozlash: mavzu + o'yinlar zanjiri ---------- */
@@ -207,16 +214,25 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
   const take = (k, n) => {
     const a = D[k];
     const out = [];
-    for (let j = 0; a.length && j < n; j++) {
+    const kalit = x => JSON.stringify(Array.isArray(x) ? x[0] : x && (x.w || x.q || x[0]) || x);
+    const bor_ = new Set();
+    // P17 (12.12): savol/atama kam bo'lsa ham bitta raundda takrorlanmasin (glossariyda bir atama 2 marta chiqardi)
+    const yagona = k === 'p' || k === 'w';
+    for (let j = 0; a.length && j < n && (!yagona || j < a.length); j++) {
       const c = D.i[k] || 0;
-      out.push(a[c % a.length]);
+      const x = a[c % a.length];
       D.i[k] = c + 1;
+      const kk = kalit(x);
+      if (yagona && bor_.has(kk)) continue;
+      bor_.add(kk);
+      out.push(x);
     }
     return out;
   };
   const natija = [];
   let k = 0;
-  const nuqtaChiz = () => mount(nuqtalar, zanjir.map((x, j) => h('i', { class: j < k ? 'otdi' : j === k ? 'faol' : '', title: mex(x)?.nom })));
+  // P17: bitta o'yinda yolg'iz sariq nuqta chiqmasin — nuqtalar faqat zanjirda (2+ o'yin)
+  const nuqtaChiz = () => mount(nuqtalar, zanjir.length < 2 ? [] : zanjir.map((x, j) => h('i', { class: j < k ? 'otdi' : j === k ? 'faol' : '', title: mex(x)?.nom })));
   const keyingi = () => {
     tozala();
     if (k >= zanjir.length) return yakun();

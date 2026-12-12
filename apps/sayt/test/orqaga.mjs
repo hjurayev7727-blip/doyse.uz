@@ -3,8 +3,10 @@
 import { chromium } from 'playwright-core';
 
 const BAZA = process.argv[2] || 'http://localhost:5173';
-const ICHKI = ['/sertifikat/qonun?id=kons', '/sertifikat/sinov', '/sertifikat/kunlik', '/fanlar/jh', '/fanlar/jh/mavzu/m01', '/dars/material', '/oyinlar/blits', '/kurslar/ai-yurist', '/studiya/yarat?tur=quiz', '/studiya/darslar', '/kabinet/natijalar', '/kabinet/sozlamalar', '/kabinet/vazifalar', '/coin/shop', '/coin/auksion', '/qidiruv?q=jinoyat', '/kod', '/tariflar'];
-const ILDIZ = ['/', '/sertifikat', '/sertifikat/qonunlar', '/fanlar', '/dars', '/dars/guruh', '/chat', '/oyinlar', '/studiya', '/kabinet', '/coin'];
+const ICHKI = ['/sertifikat/qonun?id=kons', '/sertifikat/sinov', '/sertifikat/kunlik', '/fanlar/jh', '/fanlar/jh/mavzu/m01', '/dars/material', '/oyinlar/blits', '/kurslar/ai-yurist', '/studiya/yarat?tur=quiz', '/studiya/darslar', '/qidiruv?q=jinoyat', '/kod', '/tariflar'];
+// P6 (12.12): yonma-yon tablar (Hamyon · Do'kon · Bozor · Auksion) — strelka yo'q. P23: kompyuterda kabinet = yon menyu + yo'l, strelka yo'q
+const KAB = ['/kabinet/natijalar', '/kabinet/sozlamalar', '/kabinet/vazifalar'];
+const ILDIZ = ['/coin/shop', '/coin/auksion', '/', '/sertifikat', '/sertifikat/qonunlar', '/fanlar', '/dars', '/dars/guruh', '/chat', '/oyinlar', '/studiya', '/kabinet', '/coin'];
 const b = await chromium.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome' });
 let xato = 0;
 const yomon = (...m) => (xato++, console.log('✗', ...m));
@@ -17,6 +19,11 @@ for (const [nom, vp] of [['tel', { width: 390, height: 844 }], ['komp', { width:
     await p.goto(BAZA + u);
     await p.waitForTimeout(700);
     if (!(await strelka().count())) yomon(nom, u, 'strelka yo‘q');
+  }
+  for (const u of KAB) {
+    await p.goto(BAZA + u);
+    await p.waitForTimeout(700);
+    if (nom === 'tel' ? !(await strelka().count()) : await strelka().count()) yomon(nom, u, nom === 'tel' ? 'strelka yo‘q' : 'kompyuterda kabinetda strelka bo‘lmasligi kerak');
   }
   for (const u of ILDIZ) {
     await p.goto(BAZA + u);

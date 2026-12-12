@@ -455,7 +455,8 @@ export const PUBLIC_SAYT4 = {
     let key, max;
     if (s) {
       key = 'gaiu_' + day + '_' + s.tg;
-      max = 10;
+      // P97 (12.12): Premium — kuniga 100 ta savol, bepul — 10 ta
+      max = (await ugPremium(S, s.tg)) ? 100 : 10;
     } else {
       const gid = String(b.gid || '')
         .replace(/[^a-zA-Z0-9]/g, '')

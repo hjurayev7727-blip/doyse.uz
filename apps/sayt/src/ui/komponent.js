@@ -224,10 +224,10 @@ export function sohaKartaV(b, misollar = []) {
 }
 
 /** Ommabop qatori (v21 telefon): sariq kvadrat belgi · nom · ⏱ vaqt · ✓ foydalanish. */
-export function ommabopQator({ url, nom, ikonka, vaqt, soni, izoh }) {
+export function ommabopQator({ url, nom, ikonka, vaqt, soni, izoh, rang }) {
   return h(
     'a.omq',
-    { href: url },
+    { href: url, style: rang ? '--r:' + rang : null },
     h('span.omq__ikon', ikon(ikonka || 'yana', { o: 22 })),
     h(
       'span.omq__matn',
@@ -251,11 +251,13 @@ export function bolimBosh({ nom, izoh, rasm = '/rasm/kampus/bosh.webp', qidiruv 
   return h(
     'section.bb',
     { style: { '--bb-rasm': `url(${rasm})` } },
-    h(
-      'nav.bb__yol',
-      { 'aria-label': "Sahifa yo'li" },
-      h('ol', h('li', h('a', { href: '/' }, 'Bosh sahifa')), ...yol.map(y => h('li', h('a', { href: y.url }, y.nom))), h('li', h('span', { 'aria-current': 'page' }, nom))),
-    ),
+    // P22 (12.12): non yo'li faqat ichki sahifalarda — bo'lim boshida (Fanlar, Dars, Kurslar…) yo'q
+    yol.length > 0 &&
+      h(
+        'nav.bb__yol',
+        { 'aria-label': "Sahifa yo'li" },
+        h('ol', h('li', h('a', { href: '/' }, 'Bosh sahifa')), ...yol.map(y => h('li', h('a', { href: y.url }, y.nom))), h('li', h('span', { 'aria-current': 'page' }, nom))),
+      ),
     h(
       'div.bb__ust',
       h('div.bb__nom', h('h1', nom), izoh && h('p', izoh)),
@@ -268,7 +270,8 @@ export function bolimBosh({ nom, izoh, rasm = '/rasm/kampus/bosh.webp', qidiruv 
           ikon('qidiruv', { o: 22 }),
           h('input', { name: 'q', type: 'search', placeholder: qidiruv, 'aria-label': qidiruv, autocomplete: 'off', enterkeyhint: 'search', oninput: izla ? e => izla(e.target.value.trim()) : null }),
         ),
-      vidjet ? h('div.bb__vid', h('span.bb__vid-nom', vidjet.nom), h('strong', vidjet.qiymat)) : h('span'),
+      // P21 (12.12, Sultan B): sarlavha yonidagi «33 ta / Premium / 4 ta» bloki olib tashlandi
+      void vidjet,
     ),
     // K9/K12: bo'lim boshida ko'pi bilan 4 ta rasmli karta (telefonda 2×2); qolganlari pastdagi ro'yxatda bor
     kartalar && kartalar.length > 0 && rasmKartalar(kartalar.slice(0, 4), { nom: nom + ': tezkor kirish' }),

@@ -954,6 +954,16 @@ export const PUBLIC_PREMIUM = {
       plans,
       team,
       pick: await planChoice(S, w.pk),
+      // P88 (12.12): talabaning o'z to'lovlar tarixi (chek o'rnida: id, usul, summa, kun, holat, vaqt)
+      hist: (
+        await S.db
+          .prepare(
+            "SELECT id, method, amount, days, status, ts, done FROM pay WHERE pk = ? AND status IN ('paid', 'pending', 'cancel', 'refund') ORDER BY ts DESC LIMIT 20",
+          )
+          .bind(w.pk)
+          .all()
+          .catch(() => ({ results: [] }))
+      ).results,
       needPhone:
         w.tg && !(await S.db.prepare('SELECT phone FROM tg_user WHERE tg = ?').bind(w.tg).first())?.phone ? 1 : 0,
       methods: {

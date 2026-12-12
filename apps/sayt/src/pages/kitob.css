@@ -32,14 +32,16 @@
   height: 40px;
 }
 .kb-sahifalar {
+  overflow-x: auto;
   display: grid;
   gap: 14px;
-  justify-items: center;
+  justify-items: safe center;
   padding: 16px 8px 80px;
 }
 .kb-sahifa {
   position: relative;
-  width: min(100%, 860px);
+  width: calc(min(100%, 860px) * var(--kb-z, 1));
+  max-width: none;
   aspect-ratio: 1100 / 1556;
   margin: 0;
   background: #fff;
@@ -160,4 +162,66 @@
   font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
+}
+
+/* P63 (12.12): bet strelkalari, zoom, mundarija */
+.kb-boshqaruv {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+.kb-z {
+  font: 700 20px/1 var(--f-sarlavha);
+}
+.kb-toc {
+  width: min(92vw, 520px);
+  max-height: 80vh;
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.kb-toc::backdrop {
+  background: rgba(0, 0, 0, 0.4);
+}
+.kb-toc__bosh {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--chiziq, #eee3c8);
+}
+.kb-toc__r {
+  list-style: none;
+  margin: 0;
+  padding: 4px 0;
+  max-height: calc(80vh - 56px);
+  overflow: auto;
+}
+.kb-toc__r button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  border: 0;
+  background: none;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+.kb-toc__r button:hover {
+  background: var(--fon-2, #faf5e8);
+}
+.kb-toc__r small {
+  flex: none;
+  color: var(--matn-3, #888);
+}
+@media (max-width: 720px) {
+  .kb-bosh {
+    flex-wrap: wrap;
+  }
+  .kb-z {
+    display: none;
+  }
 }

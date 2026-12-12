@@ -756,7 +756,7 @@ export const PUBLIC_HUB = {
     } // do'stga atalgan chaqiruv
     const ids0 = JSON.parse(d.qids || '[]'),
       DA = ids0.length ? qFan(ids0[0]) : null;
-    if ((DA ? DA.id : 'jh') !== (arenaOfW(w)?.id || 'jh')) return { err: 'fan', fan: DA ? DA.id : 'jh' }; // 11.10: boshqa fan dueli — natija boshqa fan reytingiga tushmasin
+    // P65 (12.12, Sultan): «fan tanlash» darvozasi yo'q — istalgan fan dueliga hamma kira oladi
     // Kecha yaratilgan duel: savollar bazasi yangilangan bo'lsa (id yo'q) — savollar qayta tanlanadi
     const ids = JSON.parse(d.qids || '[]'),
       qids =
