@@ -14,6 +14,7 @@ import * as hamjamiyat from "@/lib/hamjamiyat";
 import { CHANNEL } from "@/lib/channel";
 import { htmlToCyrillic, latinToCyrillicSafe } from "@/lib/translit";
 import { uzDate } from "@/lib/uz-date";
+import { viaDoyse } from "@/lib/doyse-guruh";
 
 let cached: { token: string; api: BotApi } | null = null;
 const blockedCache = new Map<number, { blocked: boolean; at: number }>();
@@ -23,7 +24,7 @@ let samplePool: { at: number; items: SampleQuestion[] } = { at: Date.now(), item
 export function botApi(): BotApi | null {
   const cfg = botEnv();
   if (!cfg) return null;
-  if (cached?.token !== cfg.TELEGRAM_BOT_TOKEN) cached = { token: cfg.TELEGRAM_BOT_TOKEN, api: withUserScript(createBotApi(cfg.TELEGRAM_BOT_TOKEN)) };
+  if (cached?.token !== cfg.TELEGRAM_BOT_TOKEN) cached = { token: cfg.TELEGRAM_BOT_TOKEN, api: viaDoyse(withUserScript(createBotApi(cfg.TELEGRAM_BOT_TOKEN))) }; // 12.12: guruh/kanal — Doyse boti (lib/doyse-guruh.ts)
   return cached.api;
 }
 

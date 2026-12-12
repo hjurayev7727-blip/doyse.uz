@@ -100,3 +100,8 @@ crons = ["0 * * * *", "30 * * * *", "0 19 * * *", "0 4 * * MON", "0 18 * * *"]
 [[r2_buckets]]
 binding = "VID"
 bucket_name = "doyse-video"
+
+# 12.12: A+ → Doyse 2-bosqich — A+ guruh yangilanishlari A+ workeriga uzatiladi (src/aplusko.mjs)
+[[services]]
+binding = "APLUS"
+service = "aplus"

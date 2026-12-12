@@ -11,6 +11,7 @@ import { now, sha, rnd, str, strML, studentName, cleanName, rateOk, dayTK, miniU
 import { ustAdd } from './sinf.mjs';
 import { GROUPS, isGroup, loadGroups } from './game.mjs';
 import { hamId, forMe, hamMention, hamJoin } from './hamjamiyat.mjs'; // 08.10: Hamjamiyat guruhi
+import { aplusgaUzat } from './aplusko.mjs'; // 12.12: A+ → Doyse 2-bosqich
 import { canonName, translit, similarInGroup, simKey } from './names.mjs';
 import { progState, pinCheck, progCreate, groupCfg } from './group.mjs';
 import { t, LANGS, escHtml } from './i18n.mjs';
@@ -240,6 +241,7 @@ export async function tgWebhook(req, env, ctx, S) {
         console.error('dhn_log', e?.stack || e),
       ),
     ); // v34: DHN xabar ID si (tozalash uchun)
+  if (await aplusgaUzat(u, env, ctx, hamId(env))) return new Response('ok'); // 12.12: A+ guruh/kanal yangilanishi — A+ ga (aplusko.mjs)
   if (!tgWanted(u, env)) return new Response('ok'); // 08.10: guruhlardagi oddiy xabarlar — bazaga tegmasdan (D1 so'rovi yo'q)
   try {
     await REPLY.run(1, async () => {
@@ -2163,7 +2165,14 @@ export const ADMIN_TG = {
     const r1 = await tgApi(env, 'setWebhook', {
       url: base + '/api/tg',
       secret_token: env.TG_SECRET,
-      allowed_updates: ['message', 'callback_query', 'pre_checkout_query', 'poll_answer', 'chat_join_request'],
+      allowed_updates: [
+        'message',
+        'edited_message',
+        'callback_query',
+        'pre_checkout_query',
+        'poll_answer',
+        'chat_join_request',
+      ],
       drop_pending_updates: false,
     });
     // v32 (poll #17): talabaga faqat «Doyse» menyu tugmasi — buyruqlar ro'yxati olib tashlanadi (ustozlarning chatga bog'langan buyruqlari qoladi)

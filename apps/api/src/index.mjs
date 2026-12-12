@@ -89,6 +89,7 @@ import { PUBLIC_OD } from './od.mjs'; // 30.10: ochiq dars — doyse.uz/od + tel
 import { tgApi } from './outbox.mjs';
 import { devHost } from './ph.mjs'; // 14.10: PostHog — localhost so'rovlari yuborilmaydi
 import { stokGet } from './stok.mjs';
+import { ichki } from './aplusko.mjs';
 import { PUBLIC_TG, ADMIN_TG, tgWebhook, weeklyLiga, notifyTeachers, signInitData, checkInitData } from './tg.mjs';
 import { ADMIN_HAM, hamDaily } from './hamjamiyat.mjs';
 import { ADMIN_DHNGP, dhnGroupPosts } from './dhngp.mjs'; // 13.10: DHN guruhi jadvali (standart o'chiq)
@@ -958,6 +959,7 @@ async function dbWatch(S) {
 // 14.11: hech qayerda ushlanmagan xato — javob 500, egasiga Telegram (src/xato.mjs; 1 soatda 1 marta, MUTE/BOT_TOKENsiz jim)
 export default {
   async fetch(req, env, ctx) {
+    if (new URL(req.url).hostname === 'ichki') return ichki(req, env); // 12.12: faqat service binding (A+ worker) — aplusko.mjs
     await foReady(env); // 19.11: XOH/KH/FH o'yin kontenti R2 dan (fo.mjs), izolyatsiyada bir marta
     try {
       return await app.fetch(req, env, ctx);

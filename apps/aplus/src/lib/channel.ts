@@ -1,6 +1,7 @@
 import "server-only";
 import { toMiniAppLink } from "@/lib/telegram";
 import { createBotApi, type BotApi } from "@/lib/bot/api";
+import { viaDoyse } from "@/lib/doyse-guruh";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 
 /** Asosiy kanal @huquq_juraev (marketing postlari). Raqamli id — username o'zgarsa ham ishlaydi */
@@ -45,7 +46,7 @@ type Post = {
 /** Kanal postlari @sultonjuraev_bot dan (egasi 24.11, MED-0016): CHANNEL_BOT_TOKEN bo'lsa shu bot, bo'lmasa asosiy bot.
  * Diqqat: Telegram file_id har bot uchun alohida — kanal posti rasmini shu bot orqali yuklang (yoki https URL bering). */
 export async function sendDueChannelPosts(mainApi: BotApi): Promise<{ sent: number; due: number }> {
-  const channelApi = process.env.CHANNEL_BOT_TOKEN ? createBotApi(process.env.CHANNEL_BOT_TOKEN) : mainApi;
+  const channelApi = process.env.CHANNEL_BOT_TOKEN ? viaDoyse(createBotApi(process.env.CHANNEL_BOT_TOKEN)) : mainApi; // 12.12: kanal — Doyse boti
   const admin = createSupabaseAdmin();
   const { data } = await admin.from("channel_posts").select("id, chat, photo_file_id, photo_file_ids, video_file_id, text, buttons, poll")
     .is("sent_at", null).lte("send_at", new Date().toISOString()).order("send_at").limit(10).returns<Post[]>();
