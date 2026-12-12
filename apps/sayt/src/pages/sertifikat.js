@@ -111,7 +111,7 @@ export default async function sertifikat({ p, query }) {
         natijaBand('Taxminiy natija', oraliq ? oraliq.join('–') + '%' : '—', 'imtihonda kutilgan oraliq'),
       ),
       tartib.length
-        ? blok('Qonunlar bo‘yicha', { id: 's-n', izoh: 'Eng zaifidan boshlab — shu tartibda takrorlang' }, h('div.ruyxat', ...tartib.map(q => qonunQator({ m: q.id, t: q.nom }, q, null)))))
+        ? blok('Qonunlar bo‘yicha', { id: 's-n', izoh: 'Eng zaifidan boshlab — shu tartibda takrorlang' }, h('div.ruyxat', ...tartib.map(q => qonunQator({ m: q.id, t: q.nom }, q, null))))
         : bosh({ ikonka: 'grafik', nom: 'Hali natija yo‘q', matn: 'Birinchi testni ishlang — natijalar shu yerda chiqadi.', amal: tugma('Kunlik testni boshlash', { href: '/sertifikat/kunlik' }) }),
       tugma('Barcha urinishlar tarixi', { tur: 'oq', href: '/sertifikat/tarix' }),
     );
