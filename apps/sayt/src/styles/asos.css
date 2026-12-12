@@ -149,3 +149,17 @@ h4 {
     gap: var(--s5);
   }
 }
+
+/* Q36 (12.12): qat'iy 5 ta shrift o'lchami — sarlavha 1/2/3, matn, kichik */
+:root {
+  --fs-1: clamp(26px, 3vw, 32px);
+  --fs-2: 22px;
+  --fs-3: 17px;
+  --fs-4: 15px;
+  --fs-5: 13px;
+}
+body { font-size: var(--fs-4); }
+.h1, h1 { font-size: var(--fs-1); }
+.h2, h2 { font-size: var(--fs-2); }
+.h3, h3, h4 { font-size: var(--fs-3); }
+.kichik, small { font-size: var(--fs-5); }

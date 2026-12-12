@@ -156,22 +156,24 @@ function kunlikYol({ kun, oraliq, zaif }) {
     const holat = i === bugun ? (bugunTayyor ? 'tayyor' : 'bugun') : farq > 0 && farq <= seriya - (bugunTayyor ? 1 : 0) ? 'tayyor' : farq > 0 ? 'otgan' : 'kelgusi';
     return h('li.hafta__kun', { class: 'hafta__kun--' + holat, 'aria-label': `${nom}: ${{ tayyor: 'bajarildi', bugun: 'bugun', otgan: "o'tkazib yuborilgan", kelgusi: 'kelgusi' }[holat]}` }, h('span.hafta__nuqta', holat === 'tayyor' ? ikon('tasdiq', { o: 16 }) : ''), h('span', nom));
   });
+  // Q19 (12.12): oq karta, 3 qism, rasmsiz; Q20: sana e'lon qilinmagan bo'lsa sanoq bloki ko'rinmaydi
+  const tayyorKun = kunlar.filter(k => k.classList.contains('hafta__kun--tayyor')).length;
   return h(
-    'section.sert-yol',
+    'section.sert-yol.sert-yol--3',
     { 'aria-labelledby': 's-yol' },
+    kun != null ? h('div.sert-yol__q', h('span.kichik', 'Imtihongacha'), h('span.sert-yol__kun', son(kun), h('small', ' kun'))) : null,
     h(
-      'div.sert-yol__chap',
-      h('span.sert-yol__kun', kun != null ? son(kun) : '—', h('small', kun != null ? ' kun qoldi' : ' sana e‘lon qilinmagan')),
-      h('h2.h3', { id: 's-yol' }, bugunTayyor ? 'Bugungi qadam bajarildi' : 'Bugungi qadam'),
-      h('p.sert-yol__qadam', bugunTayyor ? 'Ertaga yangi savollar. Xohlasangiz, zaif qonun bo‘yicha mashq qiling.' : zaif ? `Kunlik test, keyin «${zaif.nom}» bo'yicha mashq` : 'Kunlik testni ishlang'),
-      h('div.qator-amal', tugma(bugunTayyor ? 'Yana mashq' : 'Kunlik testni boshlash', { href: bugunTayyor && zaif ? '/sertifikat/qonun?id=' + encodeURIComponent(zaif.id) : '/sertifikat/kunlik', ikonka: 'strelka' })),
+      'div.sert-yol__q',
+      h('h2.h3', { id: 's-yol' }, bugunTayyor ? 'Bugungi qadam bajarildi ✓' : 'Bugungi qadam'),
+      h('p.sert-yol__qadam', bugunTayyor ? 'Ertaga yangi savollar.' : zaif ? `Kunlik test, keyin «${zaif.nom}»` : 'Kunlik testni ishlang'),
+      tugma(bugunTayyor ? 'Yana mashq' : 'Boshlash', { href: bugunTayyor && zaif ? '/sertifikat/qonun?id=' + encodeURIComponent(zaif.id) : '/sertifikat/kunlik', ikonka: 'strelka', kichik: true }),
     ),
     h(
-      'div.sert-yol__ong',
-      // P43: hafta nuqtalari izohli
-      h('span.hafta__izoh', 'Bu hafta: ' + kunlar.filter(k => k.classList.contains('hafta__kun--tayyor')).length + '/7 kun'),
-      h('ol.hafta', { 'aria-label': 'Shu hafta' }, ...kunlar),
-      h('div.sert-yol__taxmin', h('span.kichik', 'Taxminiy natija'), h('strong', oraliq ? oraliq.join('–') + '%' : '—'), h('span.kichik', oraliq ? 'testlaringiz asosida' : 'birinchi testdan keyin chiqadi')),
+      'div.sert-yol__q',
+      h('span.kichik', 'Taxminiy natija'),
+      h('strong.sert-yol__taxmin-son', oraliq ? oraliq.join('–') + '%' : '—'),
+      h('ol.hafta', { 'aria-label': 'Bu hafta: ' + tayyorKun + '/7 kun' }, ...kunlar),
+      h('span.hafta__izoh', 'Bu hafta: ' + tayyorKun + '/7 kun'),
     ),
   );
 }

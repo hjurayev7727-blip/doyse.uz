@@ -25,6 +25,16 @@ const soat = ts => {
 };
 const ERR = { slow: 'Juda tez yozyapsiz — biroz kuting.', ban: 'Chatda yozish cheklangan.', short: 'Xabar bo‘sh.', room: 'Bu suhbat yopiq.', auth: 'Qayta kiring.' };
 
+/** Q33 (12.12): chat ro'yxatida guruh nomi qisqa — «|», «·», «—» dan keyingi qism va bezak belgilari tushadi, 26 belgigacha. */
+export const qisqaNom = n => {
+  const t = String(n || '')
+    .split(/\s[|·—–-]\s/)[0]
+    .replace(/[\p{Extended_Pictographic}\ufe0f\u200d]/gu, '')
+    .replace(/\s+/g, ' ')
+    .trim() || String(n || '');
+  return t.length > 26 ? t.slice(0, 25).trimEnd() + '…' : t;
+};
+
 export default async function chat({ p = {}, query }) {
   const k = query?.get('k');
   const tab = k === 'odamlar' || k === 'dostlar' ? 'odamlar' : k === 'lenta' ? 'lenta' : 'chatlar';
@@ -64,7 +74,7 @@ export default async function chat({ p = {}, query }) {
         'a.chat-q',
         { href: '/chat/' + KOD(x.room), role: 'listitem', class: x.room === tanlangan ? 'faol' : '', 'aria-current': x.room === tanlangan ? 'page' : null },
         h('span.chat-av', { class: [x.room === '' ? 'chat-av--u' : x.room.startsWith('f:') ? 'chat-av--d' : 'chat-av--g', x.onl && 'chat-av--onl'].filter(Boolean).join(' ') }, x.room === '' ? ikon('odamlar', { o: 22 }) : harflar(x.title)),
-        h('span.chat-q__matn', h('strong', x.title, x.yangi ? h('em.chat-yangi-tag', 'Yangi tanish') : null), h('span', x.last ? x.last.n + ': ' + x.last.t : x.onl ? 'onlayn' : 'Hali xabar yo‘q')),
+        h('span.chat-q__matn', h('strong', { title: x.title }, x.room.startsWith('f:') ? x.title : qisqaNom(x.title), x.yangi ? h('em.chat-yangi-tag', 'Yangi tanish') : null), h('span', x.last ? x.last.n + ': ' + x.last.t : x.onl ? 'onlayn' : 'Hali xabar yo‘q')),
         h('span.chat-q__meta', h('small', x.last ? soat(x.last.ts) : ''), x.unread > 0 && h('em', x.unread > 99 ? '99+' : String(x.unread))),
       ),
     ),

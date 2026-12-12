@@ -37,3 +37,15 @@ function kitob(k) {
     ),
   );
 }
+
+/** Q26 (12.12): Bosh sahifada kitoblar — faqat muqovalar qatori, matnsiz (bosilsa kitob ochiladi). */
+export function kitobMuqovalar() {
+  return h(
+    'section.kitob-muq',
+    { 'aria-label': 'Kitoblar' },
+    h('h2.h3', 'Kitoblar'),
+    h(
+      'div.kitob-muq__qator',
+      ...KITOBLAR.map(k => h('a.kitob-muq__k', { href: manzil(k.id), title: k.nom, 'aria-label': k.nom, onclick: e => (e.preventDefault(), bor(manzil(k.id))) }, h('img', { src: k.muqova, alt: k.nom, loading: 'lazy', decoding: 'async', width: 120, height: 170 })))),
+  );
+}

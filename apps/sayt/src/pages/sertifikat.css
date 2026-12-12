@@ -547,3 +547,17 @@ button.qator.qonun--yoq { width: 100%; text-align: left; font: inherit; color: i
   gap: 2px;
   min-width: 0;
 }
+
+/* Q19 (12.12): oq karta, 3 qism, rasmsiz */
+.sert-yol.sert-yol--3 { background: var(--oq, #fff); color: var(--matn, #1a1a1a); border: 1px solid var(--chiziq, #eee); display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0; padding: 0; box-shadow: none; }
+.sert-yol.sert-yol--3::before { display: none; }
+.sert-yol--3 .sert-yol__q { display: grid; gap: 6px; align-content: start; padding: 18px 20px; }
+.sert-yol--3 .sert-yol__q + .sert-yol__q { border-left: 1px solid var(--chiziq, #eee); }
+.sert-yol--3 h2, .sert-yol--3 .sert-yol__qadam { margin: 0; color: inherit; }
+.sert-yol--3 .sert-yol__kun { font-size: 40px; font-weight: 800; line-height: 1; color: inherit; }
+.sert-yol--3 .sert-yol__taxmin-son { font-size: 28px; }
+.sert-yol--3 .btn { justify-self: start; }
+@media (max-width: 720px) {
+  .sert-yol--3 .sert-yol__q + .sert-yol__q { border-left: 0; border-top: 1px solid var(--chiziq, #eee); }
+  .sert-yol--3 .sert-yol__q { padding: 14px 16px; }
+}

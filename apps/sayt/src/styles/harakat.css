@@ -320,3 +320,17 @@ a.karta:active,
     transform: none !important;
   }
 }
+
+/* Q37 (12.12): kichik mikro-animatsiyalar — bosilganda siqilish, sahifa yumshoq kirishi, karta ko'tarilishi (faqat sichqoncha) */
+.btn, .ibtn, .htug, .o-jav, .oy-xato__bor { transition: transform 120ms var(--ease, ease), box-shadow 160ms ease, background-color 160ms ease; }
+.btn:active, .ibtn:active, .htug:active, .o-jav:active { transform: scale(0.96); }
+.asosiy > .sahifa { animation: dy-kir 220ms var(--ease, ease) both; }
+@keyframes dy-kir { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (hover: hover) {
+  a.karta, .vz-karta, .uy-kanal__post, .oyin-karta { transition: transform 160ms ease, box-shadow 160ms ease; }
+  a.karta:hover, .vz-karta:hover, .uy-kanal__post:hover, .oyin-karta:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(0, 0, 0, .08); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .asosiy > .sahifa { animation: none; }
+  .btn:active, .ibtn:active, .htug:active, .o-jav:active { transform: none; }
+}

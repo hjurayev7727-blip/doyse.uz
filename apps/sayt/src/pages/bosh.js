@@ -2,8 +2,8 @@
 //  kompyuter: rasm fonida hero (salom · qidiruv · «Imtihongacha N kun») + rasmli kartalar qatori → Ommabop → reyting banneri → Bo'limlar 3×2;
 //  telefon: rasm fonida salom + kichik rasmli kartalar → Vidjetlar → pill qidiruv → Ommabop → banner → Bo'limlar.
 // Raqamlar faqat bazadan (statistika); yo'q bo'lsa blok ko'rsatilmaydi — soxta raqam yo'q.
-import { h, son, ism, sana } from '../core/dom.js';
-import { api } from '../core/api.js';
+import { h, mount, son, ism, sana } from '../core/dom.js';
+import { api, apiGet } from '../core/api.js';
 import { vazifaUrl } from './dosye.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { statistika, imtihongacha, sertUy } from '../core/malumot.js';
@@ -12,7 +12,7 @@ import { BOLIMLAR } from '../ui/nav.js';
 import { rasmKartalar, sekSarlavha, ommabopQator, progress } from '../ui/komponent.js';
 import { logo } from '../ui/qobiq.js';
 import { muqova } from './fanlar.js';
-import { kitoblarBlok } from '../ui/kitoblar.js';
+import { kitobMuqovalar } from '../ui/kitoblar.js';
 import './bosh.css';
 
 const R = id => `/rasm/oyin/${id}.webp`;
@@ -66,12 +66,14 @@ export default async function bosh() {
   const salom = kirgan ? ism(S.ism) || "Do'stim" : 'Yuristlar uchun';
 
   const hero = h(
-    'section.uy-hero',
+    'section.uy-hero.uy-hero--oq',
     { 'aria-labelledby': 'uy-nom' },
     h(
       'div.uy-hero__ust',
-      h('div.uy-hero__salom', h('small', kirgan ? 'Xush kelibsiz' : 'Doyse — ta’lim platformasi'), h('h1#uy-nom', kirgan ? salom : 'Xush kelibsiz!')),
-      kun != null ? h('a.uy-hero__vid', { href: '/sertifikat' }, h('span', 'Imtihongacha'), h('strong', son(kun) + ' kun')) : h('span'),
+      h('div.uy-hero__salom', h('small', kirgan ? 'Xush kelibsiz' : 'Doyse — huquq ta’lim platformasi'), h('h1#uy-nom', kirgan ? salom : 'Xush kelibsiz!'), h('p.uy-hero__iz', kirgan ? 'Bugungi o‘quv yo‘lingiz tayyor' : 'Milliy sertifikat, 29 fan, kurslar va o‘yinlar')),
+      kun != null ? h('a.uy-hero__vid', { href: '/sertifikat' }, h('span', 'Imtihongacha'), h('strong', son(kun) + ' kun')) : null,
+      // Q10 (12.12): rasm kichik, ustida matn yo'q
+      h('img.uy-hero__rasm', { src: '/rasm/kampus/auditoriya.webp', alt: '', width: 160, height: 110, decoding: 'async' }),
     ),
     h('div.uy-hero__kartalar', rasmKartalar(kartalar, { nom: 'Tezkor kirish' })),
     h('div.uy-hero__kichik', rasmKartalar(kartalar.slice(0, 8), { kichik: true, nom: 'Tezkor kirish' })),
@@ -83,10 +85,19 @@ export default async function bosh() {
     node: h(
       'div.sahifa.uy',
       hero, // 12.12 13:09 (Sultan): kampus foni + rasmli kartalar qatori va Vidjetlar bosh sahifada qoladi (my.gov kabi)
-      vidjetlar({ kirgan, kun, sert }),
-      kirgan && bugunKarta(ish, kun), // P35 (B): telefonda yashirin — «Bugun 10/10» vidjeti qoladi (CSS)
+      // Q28 (12.12): telefonda header — faqat logo, coin, avatar; qidiruv shu yerda (lupa headerdan chiqdi)
+      h(
+        'form.uy-qid.uy-qid--tel',
+        { role: 'search', action: '/qidiruv', onsubmit: e => (e.preventDefault(), (location.href = '/qidiruv?q=' + encodeURIComponent(e.target.q.value.trim()))) },
+        ikon('qidiruv', { o: 20 }),
+        h('input', { name: 'q', type: 'search', placeholder: 'Fan, qonun, o‘yin qidiring', 'aria-label': 'Qidiruv', enterkeyhint: 'search' }),
+      ),
+      kirgan && oquvYoli(), // Q15 (12.12): o'quv yo'li — Bosh sahifa markazida
+      kirgan && progressKarta(), // Q27: 4 ta halqa — Bugun · Seriya · Coin · Reyting (vidjetlar o'rniga)
+      kirgan && bugunKarta(ish, kun), // P35 (B): telefonda yashirin
       !kirgan && mehmonTaklif(fanSoni),
-      kitoblarBlok({ id: 'uy-kitob', izoh: 'Sertifikatga tayyorlov: 2 ta qonunchilik kitobi va DHA qo‘llanmasi' }),
+      kitobMuqovalar(), // Q26: kitoblar — muqovalar qatori, matnsiz
+      kanalBlok(), // Q34 + Q35: ustoz yuzi va kanalning oxirgi 3 posti
       poygaBanner(shop?.season),
       // P37 + P37b (12.12): «Bo'limlar» bloki olib tashlandi (tablarda bor) — o'rnida jonli faollik lentasi
       kirgan ? faollikLenta() : [sekSarlavha("Bo'limlar", { id: 'uy-bol' }), h('div.bk-tor', ...BOLIMLAR.map(bolimKarta))],
@@ -107,31 +118,6 @@ const OMMABOP = [
   { nom: 'AI ustozga savol', url: '/chat/ai', ikonka: 'uchqun', vaqt: '1 daq', rang: '#D53F8C' },
   { nom: 'Dars yaratish (Studiya)', url: '/studiya', ikonka: 'studiya', vaqt: '5 daq', rang: '#C62828' },
 ];
-
-/** Telefon: «Vidjetlar» — Sertifikat kunlari, seriya, bugungi maqsad. Kompyuterda yashirin (hero o'ng tomonida bor). */
-function vidjetlar({ kirgan, kun, sert }) {
-  if (!kirgan) return null;
-  const dt = S.uy?.dt || {};
-  const maqsad = dt.n || 0;
-  const qildi = Math.min(dt.answered || 0, maqsad || Infinity);
-  const V = [
-    kun != null && { nom: 'Sertifikat', ikonka: 'sertifikat', url: '/sertifikat', matn: son(kun) + ' kun qoldi' },
-    { nom: 'Bugun', ikonka: 'tasdiq', url: '/sertifikat/kunlik', matn: maqsad ? `${qildi}/${maqsad} savol` : 'Kunlik test', bar: maqsad ? progress(qildi, maqsad, { nom: 'Kunlik maqsad' }) : null },
-    { nom: 'Seriya', ikonka: 'olov', url: '/kabinet', matn: son(S.seriya || 0) + ' kun' },
-    sert?.bestRasmiy != null && { nom: 'Eng yaxshi sinov', ikonka: 'grafik', url: '/kabinet/natijalar?t=sertifikat', matn: son(sert.bestRasmiy) + ' ball' },
-  ].filter(Boolean);
-  return h(
-    'section.uy-vid',
-    { 'aria-labelledby': 'uy-vid' },
-    h('div.uy-vid__bosh', h('h2#uy-vid', 'Vidjetlar'), h('a.ibtn.ibtn--shisha', { href: '/kabinet/sozlamalar', 'aria-label': 'Vidjetlarni sozlash' }, ikon('sozlama', { o: 18 }))),
-    h(
-      'div.uy-vid__qator',
-      ...V.map(v =>
-        h('a.uy-vid__k', { href: v.url }, h('span.uy-vid__nom', h('em', ikon(v.ikonka, { o: 16 })), v.nom), h('span.uy-vid__matn', v.matn, ikon('ong', { o: 14 })), v.bar),
-      ),
-    ),
-  );
-}
 
 /** Mehmon: qisqa taklif — kirish tugmasi. */
 function mehmonTaklif(fanSoni) {
@@ -255,4 +241,91 @@ function faollikLenta() {
     })
     .catch(() => joy.replaceChildren());
   return [sekSarlavha('Do‘stlar faolligi', { barchasi: '/chat?k=lenta', id: 'uy-len' }), joy];
+}
+
+/** Q15 (12.12): bugungi o'quv yo'li — 5 bekat; bajarilgani ✓, keyingisi sariq va «Boshlash» tugmali. */
+const YOL = [
+  { id: 'kun', nom: 'Kunlik test', url: '/sertifikat/kunlik', ikonka: 'tasdiq' },
+  { id: 'darslik', nom: 'Darslik darsi', url: '/sertifikat/darsliklar', ikonka: 'maqola' },
+  { id: 'qonun', nom: 'Qonun testi', url: '/sertifikat/qonunlar', ikonka: 'tarozi' },
+  { id: 'xato', nom: 'Xatolar ustida', url: '/sertifikat/aqlli', ikonka: 'xato' },
+  { id: 'sinov', nom: 'Sinov imtihoni', url: '/sertifikat/sinov', ikonka: 'vazifa' },
+];
+function oquvYoli() {
+  const kunK = 'dy_yol_' + new Date().toISOString().slice(0, 10);
+  let bel = {};
+  try {
+    bel = JSON.parse(localStorage.getItem(kunK) || '{}');
+  } catch {}
+  const dt = S.uy?.dt || {};
+  if (dt.n && (dt.answered || 0) >= dt.n) bel.kun = 1;
+  const keyingi = YOL.findIndex(x => !bel[x.id]);
+  const belgila = id => {
+    bel[id] = 1;
+    localStorage.setItem(kunK, JSON.stringify(bel));
+  };
+  const tayyor = YOL.filter(x => bel[x.id]).length;
+  return h(
+    'section.karta.uy-yol',
+    { 'aria-labelledby': 'uy-yol' },
+    h('div.uy-yol__bosh', h('h2.h3#uy-yol', 'Bugungi o‘quv yo‘lim'), h('span.kichik', tayyor + ' / ' + YOL.length)),
+    h(
+      'ol.uy-yol__ip',
+      YOL.map((x, i) =>
+        h(
+          'li',
+          { class: bel[x.id] ? 'otdi' : i === keyingi ? 'joriy' : '' },
+          h('a', { href: x.url, onclick: () => belgila(x.id) }, h('span.uy-yol__nuqta', bel[x.id] ? ikon('tasdiq', { o: 18 }) : ikon(x.ikonka, { o: 18 })), h('span.uy-yol__nom', x.nom)),
+        ),
+      ),
+    ),
+    keyingi >= 0 ? h('a.btn.btn--sariq.uy-yol__tug', { href: YOL[keyingi].url, onclick: () => belgila(YOL[keyingi].id) }, ikon('strelka', { o: 18 }), YOL[keyingi].nom + ' — boshlash') : h('p.uy-yol__tamom', 'Bugungi yo‘l tugadi. Zo‘r!'),
+  );
+}
+
+/** Q27 (12.12): bitta progress kartasi — 4 halqa. */
+function halqa(nom, qiymat, ulush, url, rang) {
+  const f = Math.max(0, Math.min(1, ulush || 0));
+  return h('a.uy-halqa', { href: url, style: { '--f': Math.round(f * 100), '--r': rang } }, h('span.uy-halqa__d', h('strong', qiymat)), h('span.uy-halqa__nom', nom));
+}
+function progressKarta() {
+  const dt = S.uy?.dt || {};
+  const n = dt.n || 10;
+  const qildi = Math.min(dt.answered || 0, n);
+  const t = S.tanga || 0;
+  const tq = t >= 1e6 ? (Math.floor(t / 1e5) / 10 + ' mln').replace('.', ',') : t >= 1e4 ? Math.floor(t / 1e3) + ' ming' : son(t);
+  return h(
+    'section.karta.uy-progress',
+    { 'aria-label': 'Mening progressim' },
+    halqa('Bugun', qildi + '/' + n, qildi / n, '/sertifikat/kunlik', '#0E7C66'),
+    halqa('Seriya', son(S.seriya || 0) + ' kun', (S.seriya || 0) / 7, '/kabinet', '#F97316'),
+    halqa('Coin', tq, 1, '/coin', '#C99400'),
+    halqa('Reyting', S.orin ? S.orin + '-o‘rin' : '—', S.orin ? Math.max(0.1, 1 - Math.min(S.orin, 100) / 100) : 0, '/kabinet/natijalar', '#6B3FA0'),
+  );
+}
+
+/** Q34 + Q35 (12.12): ustoz yuzi (kanal rasmi) va kanalning oxirgi 3 ta posti. */
+function kanalBlok() {
+  const joy = h('div.uy-kanal__ichi', ...[0, 1, 2].map(() => h('div.uy-kanal__post.skelet', { 'aria-hidden': 'true' })));
+  const bosh = h('div.uy-kanal__ustoz');
+  const blok = h('section.uy-kanal', { 'aria-labelledby': 'uy-kan' }, sekSarlavha('Ustoz kanalidan', { id: 'uy-kan', barchasi: 'https://t.me/huquq_juraev' }), bosh, joy);
+  apiGet('kanal', {}, { ttl: 900_000 })
+    .then(r => {
+      const L = r?.list || [];
+      if (!L.length) return blok.remove();
+      mount(bosh, r.foto ? h('img.uy-kanal__foto', { src: r.foto, alt: '', width: 48, height: 48, loading: 'lazy' }) : h('span.chat-av', 'SJ'), h('span', h('strong', r.nom || 'Sulton Juraev | Huquq'), h('small', 'Ustoz · har kuni yangi dars va maslahat')), h('a.btn.btn--oq.btn--kichik', { href: 'https://t.me/' + r.kanal, target: '_blank', rel: 'noopener' }, ikon('telegram', { o: 16 }), 'Obuna'));
+      joy.replaceChildren(
+        ...L.map(p =>
+          h(
+            'a.uy-kanal__post.karta',
+            { href: p.url, target: '_blank', rel: 'noopener' },
+            p.rasm ? h('img', { src: p.rasm, alt: '', loading: 'lazy' }) : null,
+            h('span.uy-kanal__matn', p.matn || 'Rasmli post'),
+            h('small', p.ts ? sana(p.ts) : ''),
+          ),
+        ),
+      );
+    })
+    .catch(() => blok.remove());
+  return blok;
 }

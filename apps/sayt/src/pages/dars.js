@@ -86,6 +86,7 @@ export default async function dars({ p, query }) {
   ];
 
   let ichi;
+  let kodJoyda = false;
   if (!kirganmi()) {
     ichi = [kirishKerak('Guruh darslari va topshiriqlar'), guruhsiz(ap.join)];
   } else if (rol === 'ustoz') {
@@ -109,7 +110,11 @@ export default async function dars({ p, query }) {
       ...TABLAR.map(t => h('a', { href: '/dars' + (t.id ? '/' + t.id : ''), class: t.id === bolim ? 'faol' : '', 'aria-current': t.id === bolim ? 'page' : null }, t.nom)),
     );
     const mod = await import('./dars-azo.js');
-    ichi = [haftaTasma(vazifalar, aplus?.student?.is_today), ichkiTab, await mod.default({ bolim, aplus, sinflar, vazifalar })];
+    const mazmun = [await mod.default({ bolim, aplus, sinflar, vazifalar })].flat().filter(Boolean);
+    // Q25 (12.12): tepada bitta «Bugun» kartasi, kod maydoni darhol uning ostida
+    const bugunK = mazmun[0]?.classList?.contains('bugun-karta') ? mazmun.shift() : null;
+    ichi = [bugunK, bugunK ? kod : null, haftaTasma(vazifalar, aplus?.student?.is_today), ichkiTab, ...mazmun];
+    kodJoyda = !!bugunK;
   }
 
   return {
@@ -123,7 +128,7 @@ export default async function dars({ p, query }) {
         qidiruv: 'Mavzu yoki topshiriq qidiring',
       }),
       rolTanla,
-      kod,
+      kodJoyda ? null : kod,
       ...[ichi].flat(),
       kirganmi() && guruhlarim.length ? blok('Guruhlarim', { id: 'd-gl', izoh: guruhlarim.length + ' ta guruh' }, h('div.ruyxat', ...guruhlarim)) : null,
     ),
