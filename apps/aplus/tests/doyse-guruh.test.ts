@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from "vitest";
 vi.mock("@opennextjs/cloudflare", () => ({ getCloudflareContext: () => ({ env: {} }) }));
 vi.mock("@/lib/supabase/server", () => ({ createSupabaseAdmin: () => ({}) }));
 import type { BotApi } from "@/lib/bot/api";
-import { _keshTozala, guruhChat, ichkiKalit, togridanGuruh, viaDoyse } from "@/lib/doyse-guruh";
+import { _kalitQoy, _keshTozala, guruhChat, togridanGuruh, viaDoyse } from "@/lib/doyse-guruh";
 
 // 12.12: A+ guruh/kanal ishlari Doyse boti orqali (2-bosqich)
 const HAM = -1003651189754;
@@ -40,7 +40,7 @@ describe("doyse-guruh", () => {
   });
   it("kalit yoqiq — guruh Doyse orqali, shaxsiy chat va Hamjamiyat A+ da", async () => {
     _keshTozala(true);
-    process.env.TELEGRAM_BOT_TOKEN = "1:abc";
+    _kalitQoy("k".repeat(64));
     const b = base(), f = fetcher();
     const api = viaDoyse(b, false, f);
     expect(await api.call("banChatMember", { chat_id: -1004487824847, user_id: 5 })).toBe("doyse");
@@ -49,7 +49,7 @@ describe("doyse-guruh", () => {
     await api.call("approveChatJoinRequest", { chat_id: HAM, user_id: 5 });
     expect(f.calls.map((c) => c.url)).toEqual(["https://ichki/ichki/tg/banChatMember", "https://ichki/ichki/tg/sendMessage"]);
     expect(f.calls[1].body).toMatchObject({ chat_id: -1003824613070, text: "post", parse_mode: "HTML" });
-    expect(f.calls[0].kalit).toBe(await ichkiKalit("1:abc"));
+    expect(f.calls[0].kalit).toBe("k".repeat(64));
     expect(b.call).toHaveBeenCalledTimes(2);
   });
   it("uzatilgan yangilanish — callback javobi ham Doyse orqali", async () => {

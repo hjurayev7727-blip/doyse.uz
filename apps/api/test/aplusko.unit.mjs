@@ -6,8 +6,40 @@ let pass = 0;
 const bad = [];
 const ok = (c, m) => (c ? pass++ : bad.push(m));
 
-const env = { APLUS_BOT_TOKEN: '1:ap', BOT_TOKEN: '2:doyse', TG_SECRET: 's' };
-const kalit = await ichkiKalit(env.APLUS_BOT_TOKEN);
+// Doyse → A+ uzatish
+const HAM = -1003651189754;
+let guruh = '1';
+let saqlangan = null;
+const uzatildi = [];
+const db = {
+  prepare(q) {
+    let a = [];
+    const o = {
+      bind(...x) {
+        a = x;
+        return o;
+      },
+      async run() {
+        if (q.includes('INSERT OR IGNORE') && !saqlangan) saqlangan = a[0];
+        return {};
+      },
+      async first() {
+        if (q.includes('ichki_kalit')) return saqlangan ? { value: saqlangan } : null;
+        if (q.includes('doyse_guruh')) return guruh ? { value: guruh } : null;
+        if (q.includes('group_quiz_polls')) return a[0] === 'aplus-poll' ? { 1: 1 } : null;
+        return null;
+      },
+      async all() {
+        return { results: [{ chat_id: -1004487824847 }, { chat_id: HAM }, { chat_id: -1003824613070 }] };
+      },
+    };
+    return o;
+  },
+};
+const env = { BOT_TOKEN: '2:doyse', TG_SECRET: 's', DB: db };
+const kalit = await ichkiKalit(env);
+ok(kalit.length === 64 && JSON.parse(saqlangan) === kalit, 'kalit bazada yaratildi');
+ok((await ichkiKalit(env)) === kalit, 'kalit barqaror');
 const tgSorov = [];
 globalThis.fetch = async (url, init) => {
   tgSorov.push({ url: String(url), body: init?.body });
@@ -30,35 +62,10 @@ ok(aplusChat({ callback_query: { message: { chat: { id: -6 } } } }) === -6, 'cal
 ok(aplusChat({ chat_join_request: { chat: { id: -7 } } }) === -7, 'join chat');
 ok(aplusChat({ poll_answer: { poll_id: 'p' } }) === 0, 'poll — chatsiz');
 
-// Doyse → A+ uzatish
-const HAM = -1003651189754;
-let guruh = '1';
-const uzatildi = [];
-const db = {
-  prepare(q) {
-    let a = [];
-    const o = {
-      bind(...x) {
-        a = x;
-        return o;
-      },
-      async first() {
-        if (q.includes('doyse_guruh')) return guruh ? { value: guruh } : null;
-        if (q.includes('group_quiz_polls')) return a[0] === 'aplus-poll' ? { 1: 1 } : null;
-        return null;
-      },
-      async all() {
-        return { results: [{ chat_id: -1004487824847 }, { chat_id: HAM }, { chat_id: -1003824613070 }] };
-      },
-    };
-    return o;
-  },
-};
 const waits = [];
 const ctx = { waitUntil: p => waits.push(p) };
 const env2 = {
   ...env,
-  DB: db,
   APLUS: {
     fetch: async (url, init) => {
       uzatildi.push({ url, kalit: init.headers['x-ichki'], body: JSON.parse(init.body) });
