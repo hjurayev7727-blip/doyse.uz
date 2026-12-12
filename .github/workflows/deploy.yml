@@ -41,6 +41,16 @@ jobs:
           cache: npm
       - run: npm ci
       - run: mkdir -p ../ZAXIRA   # deploy-doyse.sh D1 zaxirasini shu yerga yozadi
+      # 12.12: Sertifikat kitoblari (apps/api/kitob/*.pdf) — o'zgarganda (yoki birinchi marta) R2 «doyse-video/kitob/» ga
+      - name: Kitoblar R2 ga
+        env:
+          B: ${{ github.event.before }}
+        run: |
+          if [ -z "$B" ] || ! git cat-file -e "$B^{commit}" 2>/dev/null || ! git diff --quiet "$B" HEAD -- apps/api/kitob; then
+            for f in apps/api/kitob/*.pdf; do
+              (cd apps/api && npx wrangler r2 object put "doyse-video/kitob/$(basename "$f")" --file "../../$f" --content-type application/pdf --remote > /dev/null) && echo "✅ $f"
+            done
+          else echo "kitoblar o'zgarmagan"; fi
       - name: doyse.uz — Worker va sayt
         run: sh scripts/deploy-doyse.sh prod
       - run: cp ../ZAXIRA/*.sql "$RUNNER_TEMP/" 2>/dev/null || true   # upload-artifact «..» li yo'lni qabul qilmaydi

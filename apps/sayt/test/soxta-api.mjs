@@ -57,6 +57,7 @@ const APLUS = {
   'mock.finish': () => ({ ok: 1 }),
 };
 const POST = {
+  'web.kitob.url': b => ({ ok: 1, url: '/api?action=vid&k=kitob/' + b.id + '&e=1&s=x' }),
   'm6.fr': () => ({ ok: 1, list: [{ id: 7, name: 'Dilnoza Aliyeva', ini: 'DA', streak: 5, today: 1, xp: 1200, pair: 1 }, { id: 9, name: 'Jasur Karimov', ini: 'JK', streak: 0, today: 0, xp: 640 }] }),
   'y9.rooms': () => ({ ok: 1, rooms: [
     { room: '', title: 'Umumiy chat', last: { n: 'Sardor', t: CHAT.at(-1).t, ts: CHAT.at(-1).ts }, unread: 2 },
