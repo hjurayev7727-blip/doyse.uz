@@ -43,6 +43,8 @@ const CHAT = [
   { id: 'm6', n: 'Doyse', t: 'Malika «Oltin ramka» (Afsonaviy) bezagini oldi!', sys: 1, ts: Date.now() - 600e3, me: 0 },
   { id: 'm7', n: 'Jasur', t: '', duel: 'Dab12cd', ts: Date.now() - 300e3, me: 0 },
 ];
+const DMX = [...CHAT.slice(0, 3), { id: 'm9', n: 'Sardor', t: 'Ertaga 9:00 da kutubxonada 👍', ts: Date.now() - 200e3, me: 1, o: 1 }];
+const chatMock = b => (String(b.room).startsWith('f:') ? { ok: 1, list: DMX, seen: Date.now() - 100e3, canPin: 1 } : { ok: 1, list: CHAT, pin: CHAT[0], canPin: 1, modCost: 1 });
 const SHOP = [
   { id: 'fr_oltin', n: 'Oltin ramka', p: 500, r: 'a', ic: '🖼️', cos: 'fr', cur: 't' },
   { id: 'nc_kok', n: 'Ko‘k ism', p: 120, r: 'n', ic: '🎨', cos: 'nc', cur: 't' },
@@ -78,6 +80,7 @@ const POST = {
     { room: 'g', title: '7-guruh', last: { n: 'Ustoz', t: 'Ertaga 21:00 da dars', ts: Date.now() - 7200e3 }, unread: 1 },
     { room: 't', title: 'Adolat jamoasi', last: null, unread: 0 },
     { room: 'f:a1', title: 'Malika R.', onl: 1, last: { n: 'Malika', t: 'Rahmat!', ts: Date.now() - 86400e3 * 2 }, unread: 0 },
+    { room: 'f:c7', title: 'Aziza Q.', yangi: 1, last: { n: 'Aziza', t: 'Salom, 104-guruhdanman. Birga tayyorlanamizmi?', ts: Date.now() - 1800e3 }, unread: 1 },
   ] }),
   'ij.ping': () => ({ ok: 1 }),
   'ij.people': () => {
@@ -85,7 +88,9 @@ const POST = {
     const P = (id, n, o = {}) => ({ id, n, gr: '103', sabab: '', onl: false, t: 0, d: '', ...o });
     return {
       ok: 1,
-      men: { id: 'me00000001', n: 'Sulton J.', h: 1 },
+      men: { id: 'me00000001', n: 'Sulton J.', h: 1, nt: 'Bugun JK 37–41 takror 📚' },
+      notes: [P('a3', 'Dilnoza A.', { onl: true, t, d: 'Darsda', nt: 'Ertaga sinovga kim tayyor? 🙋‍♀️' }), P('b1', 'Otabek N.', { t: t - 3600e3, nt: 'Konstitutsiya 100% ✅' })],
+      stories: [P('a1', 'Malika R.', { onl: true, t, d: 'Sertifikat testini ishlayapti', st: [{ u: '/rasm/kampus/imtihon.webp', t: 'Bugungi natijam 92% 🎉', ts: t - 3600e3 }] }), P('a5', 'Shahzoda M.', { onl: true, t, st: [{ u: '/rasm/kampus/kutubxona.webp', t: '', ts: t - 7200e3 }] })],
       jami: 37,
       onlayn: [
         P('a1', 'Malika R.', { onl: true, t, d: 'Sertifikat testini ishlayapti', sabab: '103-guruhdoshingiz' }),
@@ -113,8 +118,14 @@ const POST = {
   'ij.find': b => ({ ok: 1, list: String(b.q).length > 1 ? [{ id: 'c1', n: 'Aziza ' + b.q, gr: '104', sabab: '', onl: false, t: Date.now() - 86400e3, d: '' }] : [] }),
   'ij.kim': () => ({ ok: 1, kim: { id: 'c1', n: 'Aziza Q.', onl: true, d: 'Darsda' } }),
   'ij.block': () => ({ ok: 1, on: 1 }),
-  'y9.chat': () => ({ ok: 1, list: CHAT, pin: CHAT[0], canPin: 1, modCost: 1 }),
-  'y9.react': () => ({ ok: 1, list: CHAT }),
+  'ij.note': b => ({ ok: 1, nt: b.m || '' }),
+  'ij.follow': b => ({ ok: 1, on: b.on ? 1 : 0 }),
+  'ij.story': () => ({ ok: 1, st: [{ u: '/rasm/kampus/imtihon.webp', t: '', ts: Date.now() }] }),
+  'ij.story.del': () => ({ ok: 1 }),
+  'ij.story.rep': () => ({ ok: 1 }),
+  'ij.profil': b => ({ ok: 1, p: { id: b.id, n: 'Dilnoza A.', gr: '103', onl: true, t: Date.now(), d: 'Darsda', nt: 'Ertaga sinovga kim tayyor? 🙋‍♀️', kz: 0, kuz: 48, kzn: 31, dost: 0, akt: { n: 612, ok: 498, kun: 21 } } }),
+  'y9.chat': b => chatMock(b),
+  'y9.react': b => chatMock(b),
   'y9.pin': () => ({ ok: 1, list: CHAT }),
   'y9.del': () => ({ ok: 1, list: CHAT }),
   'y9.report': () => ({ ok: 1 }),

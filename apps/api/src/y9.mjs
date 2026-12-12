@@ -57,7 +57,7 @@ export async function me(S, b) {
 // Mavsum poygasi: qatnashuvchi mavsumda TOPGAN coin (sarflagani ayirilmaydi) bo'yicha; 1-o'rin — bosh sovrin. 1 000 000 — orzu chizig'i.
 export const RACE_GOAL = 1000000;
 // chat rasmi: mijoz ≤ 1280 px JPEG qilib yuboradi; R2 «story/» yo'li bilan bir xil ochiq, taxmin qilib bo'lmas manzil
-async function chatImg(S, w, data) {
+export async function chatImg(S, w, data) {
   const R2 = S.env?.VID,
     u8 = data.length < 700000 ? b64(data) : null;
   if (!R2 || !u8 || fileKind(u8) !== 'jpg' || !(await rl(S, 'y9img:' + w.uid, 20, 86400))) return '';
@@ -207,7 +207,7 @@ async function roomKey(S, w, room) {
   }
   return null;
 }
-export const RX = ['👏', '🔥', '❤️', '😂', '👍'];
+export const RX = ['👏', '🔥', '❤️', '😂', '👍', '😮'];
 export const STICKERS = ['salom', 'yozadi', 'olov', 'zor'];
 // xabar matni yo'q bo'lsa — ro'yxat va bildirishnomada ko'rsatiladigan yozuv
 // 29.11 (egasi poll): o'yinli chat — natija kartasi va savolni ulashish; matn oddiy xabar kabi tekshiriladi
@@ -272,6 +272,7 @@ async function chatView(S, w, key = 'y9chat') {
   return {
     ok: 1,
     ws: await chatTicket(key),
+    ...(key.startsWith('y9dm_') && rd.length ? { seen: Math.max(...rd) } : {}),
     ...(pin ? { pin: { id: pin.id, n: pin.n, t: brief(pin).slice(0, 80) } } : {}),
     canPin: 1,
     ...((await modFree(S, w, key)) ? {} : { modCost: MOD_COIN }),
@@ -319,7 +320,9 @@ async function chatRooms(S, w, seen) {
     team = tid ? await S.get('tm_' + tid) : null;
   if (team) rooms.push({ room: 't', title: team.name });
   const onl = (await S.get('ij_onl')) || {},
-    dpk = [...new Set([...[...(await friendMap(S, w))].slice(0, 10).map(x => x[0]), ...(await dmContacts(S, w.pk))])];
+    fm = await friendMap(S, w),
+    kz = new Set((await S.get('kz_' + w.pk)) || []),
+    dpk = [...new Set([...[...fm].slice(0, 10).map(x => x[0]), ...(await dmContacts(S, w.pk))])];
   for (const pk of dpk) {
     const r = await S.db.prepare('SELECT name FROM mem WHERE pk = ?').bind(pk).first();
     const o = onl[pk],
@@ -328,6 +331,8 @@ async function chatRooms(S, w, seen) {
       room: 'f:' + (await friendId(pk)),
       title: r?.name ? shortName(r.name).name : 'Talaba',
       ...(on ? { onl: 1 } : o && o.h !== 0 ? { seen: o.t } : {}),
+      // I8: notanish (do'st ham emas, kuzatmaysiz ham) — ro'yxatda «Yangi tanish» belgisi
+      ...(fm.has(pk) || kz.has(pk) ? {} : { yangi: 1 }),
     });
   }
   for (const x of rooms) {

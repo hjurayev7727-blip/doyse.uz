@@ -3,7 +3,7 @@
 // Kompyuterda ikki ustun (ro'yxat | suhbat — Telegram Desktop kabi, J4), telefonda alohida: /chat — ro'yxat, /chat/<xona> — suhbat.
 // 12.12 (J3, J16, J17): eski mini app funksiyalari to'liq — reaksiya, javob, pin, o'chirish, shikoyat, @eslatma, stiker, rasm va ovoz
 // (shaxsiy chatda), duel chaqiruvi «Qabul qilish» bilan, natija/savol kartasi, «yozmoqda…» va onlayn soni (WebSocket /api/chatws), coin yuborish.
-import { h, mount } from '../core/dom.js';
+import { h, mount, son } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { kirishKerak, bosh, skelet } from '../ui/komponent.js';
@@ -49,7 +49,7 @@ export default async function chat({ p = {}, query }) {
         'a.chat-q',
         { href: '/chat/' + KOD(x.room), role: 'listitem', class: x.room === tanlangan ? 'faol' : '', 'aria-current': x.room === tanlangan ? 'page' : null },
         h('span.chat-av', { class: [x.room === '' ? 'chat-av--u' : x.room.startsWith('f:') ? 'chat-av--d' : 'chat-av--g', x.onl && 'chat-av--onl'].filter(Boolean).join(' ') }, x.room === '' ? ikon('odamlar', { o: 22 }) : harflar(x.title)),
-        h('span.chat-q__matn', h('strong', x.title), h('span', x.last ? x.last.n + ': ' + x.last.t : x.onl ? 'onlayn' : 'Hali xabar yo‘q')),
+        h('span.chat-q__matn', h('strong', x.title, x.yangi ? h('em.chat-yangi-tag', 'Yangi tanish') : null), h('span', x.last ? x.last.n + ': ' + x.last.t : x.onl ? 'onlayn' : 'Hali xabar yo‘q')),
         h('span.chat-q__meta', h('small', x.last ? soat(x.last.ts) : ''), x.unread > 0 && h('em', x.unread > 99 ? '99+' : String(x.unread))),
       ),
     ),
@@ -59,7 +59,7 @@ export default async function chat({ p = {}, query }) {
   const doiraJoy = h('div.chat-doira-joy');
   const odChiz = () => {
     mount(jamiJoy, O.jami > 0 && h('small.chat-jami', h('i'), O.jami + ' onlayn'));
-    mount(doiraJoy, doiralar(O.onlayn));
+    mount(doiraJoy, doiralar(O, () => odChiz()));
   };
   if (od.ok) odChiz();
   else
@@ -106,13 +106,194 @@ const holatMatn = x => (x.onl ? (x.d ? x.d : 'onlayn') : x.t ? 'oxirgi marta ' +
 const avatar = (x, cls = '') => h('span.chat-av.chat-av--d' + cls, { class: x.onl ? 'chat-av--onl' : '', dataset: { fr: x.lk?.fr || '' } }, harflar(x.n));
 const yozish = x => '/chat/' + encodeURIComponent('f:' + x.id);
 
-// Telegram/Instagram kabi: tepada hozir onlayn tanishlar doiralari (bosilsa — suhbat)
-function doiralar(L) {
-  if (!L?.length) return null;
+// Instagram kabi: tepada doiralar — avval o'z yozuvim (Notes), keyin yozuv qoldirganlar, keyin onlayn tanishlar.
+// Doira bosilsa — profil kartasi (u yerdan Yozish, Kuzatish, Duel, yozuvga javob)
+function doiralar(O, yangila) {
+  // story'lilar oldin, keyin yozuvlilar, keyin onlaynlar — bir odam bitta doira (maydonlar birlashadi)
+  const M = new Map();
+  for (const x of [...(O.stories || []), ...(O.notes || []), ...(O.onlayn || [])]) M.set(x.id, { ...x, ...M.get(x.id) });
+  const L = [...M.values()].slice(0, 24);
+  if (!L.length && !O.men) return null;
+  const pufakcha = nt => nt && h('span.chat-note', h('span', nt));
+  const men =
+    O.men &&
+    h(
+      'button.chat-doira__b.chat-doira__b--men',
+      { type: 'button', role: 'listitem', title: 'Yozuv va story (24 soat)', onclick: () => yozuvOyna(O.men, yangila) },
+      O.men.nt ? pufakcha(O.men.nt) : h('span.chat-note.chat-note--bosh', 'Yozuv…'),
+      h('span.chat-doira__h.chat-doira__h--men', { class: O.men.st?.length ? '' : 'chat-doira__h--oq' }, h('span.chat-av.chat-av--d', harflar(O.men.n)), h('i.chat-doira__plus', '+')),
+      h('small', 'Siz'),
+    );
   return h(
     'div.chat-doira',
-    { role: 'list', 'aria-label': 'Hozir onlayn' },
-    ...L.slice(0, 20).map(x => h('a.chat-doira__b', { href: yozish(x), role: 'listitem', title: x.n + (x.d ? ' — ' + x.d : '') }, h('span.chat-doira__h', avatar(x)), h('small', String(x.n).split(' ')[0]))),
+    { role: 'list', 'aria-label': 'Yozuvlar va onlayn odamlar', class: L.some(x => x.nt) || O.men?.nt ? 'chat-doira--note' : '' },
+    men,
+    ...L.map(x => h('button.chat-doira__b', { type: 'button', role: 'listitem', title: x.n + (x.d ? ' — ' + x.d : ''), onclick: () => (x.st?.length ? storyKor(x, x.st) : profilOyna(x)) }, pufakcha(x.nt), h('span.chat-doira__h', { class: x.st?.length ? '' : 'chat-doira__h--oq' }, avatar(x)), h('small', String(x.n).split(' ')[0]))),
+  );
+}
+
+// I1: o'z yozuvini qo'yish / o'chirish (60 harf, 24 soat)
+function yozuvOyna(men, yangila) {
+  const storyTanla = h('input', {
+    type: 'file',
+    accept: 'image/*',
+    hidden: true,
+    onchange: async () => {
+      const f = storyTanla.files?.[0];
+      storyTanla.value = '';
+      const img = f && (await jpegQil(f));
+      if (!img) return xabarnoma('Rasmni ochib bo‘lmadi', 'xato');
+      const t = prompt('Story uchun qisqa izoh (ixtiyoriy, 80 harf)') || '';
+      const r = await api('ij.story', { stok: S.stok, img, t: t.slice(0, 80) });
+      if (!r.ok) return xabarnoma(ERR2[r.err] || xatoMatni(r.err), 'xato');
+      men.st = r.st;
+      xabarnoma('Story 24 soatga joylandi', 'ok');
+      d.close();
+      yangila?.();
+    },
+  });
+  const kirit = h('input.chat-odam-qid', { maxlength: 60, value: men.nt || '', placeholder: 'Bugun nima o‘qiyapsiz? Masalan: JK 37-modda', 'aria-label': 'Yozuv' });
+  const soni = h('small.kichik', (men.nt || '').length + ' / 60');
+  kirit.oninput = () => (soni.textContent = kirit.value.length + ' / 60');
+  const saqla = async m => {
+    const r = await api('ij.note', { stok: S.stok, m });
+    if (!r.ok) return xabarnoma(ERR2[r.err] || xatoMatni(r.err), 'xato');
+    men.nt = r.nt || '';
+    xabarnoma(m ? 'Yozuv 24 soatga qo‘yildi' : 'Yozuv o‘chirildi', 'ok');
+    d.close();
+    yangila?.();
+  };
+  const d = h(
+    'dialog.qv-qr.chat-yangi',
+    { 'aria-label': 'Yozuv', onclose: () => d.remove(), onclick: e => e.target === d && d.close() },
+    h('div.chat-yangi__bosh', h('h2', 'Yozuv'), h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop'))),
+    h('div.chat-yozuv', h('p.kichik', 'Doirangiz ustida 24 soat turadi. Har kim ko‘radi va javob yozishi mumkin.'), kirit, soni),
+    h('div.qv-qr__amal', h('button.btn.btn--sariq', { type: 'button', onclick: () => kirit.value.trim() && saqla(kirit.value.trim()) }, 'Ulashish'), men.nt && h('button.btn.btn--oq', { type: 'button', onclick: () => saqla('') }, 'O‘chirish')),
+    h('h3.chat-yangi__h3', 'Story (rasm, 24 soat)'),
+    h('div.qv-qr__amal', h('button.btn.btn--oq', { type: 'button', onclick: () => storyTanla.click() }, ikon('plus', { o: 16 }), 'Rasm qo‘shish'), men.st?.length ? h('button.btn.btn--oq', { type: 'button', onclick: () => (d.close(), storyKor(men, men.st, 0, true, yangila)) }, 'Story’larim (' + men.st.length + ')') : null),
+    storyTanla,
+  );
+  document.body.append(d);
+  d.showModal();
+  kirit.focus();
+}
+
+// rasm → ≤1280 px JPEG (chat rasmi va story uchun)
+async function jpegQil(fayl) {
+  if (!/^image\//.test(fayl.type)) return '';
+  const u = URL.createObjectURL(fayl);
+  try {
+    const im = new Image();
+    im.src = u;
+    await im.decode();
+    const k = Math.min(1, 1280 / Math.max(im.naturalWidth, im.naturalHeight));
+    const c = document.createElement('canvas');
+    c.width = Math.round(im.naturalWidth * k);
+    c.height = Math.round(im.naturalHeight * k);
+    c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
+    return c.toDataURL('image/jpeg', 0.82);
+  } catch {
+    return '';
+  } finally {
+    URL.revokeObjectURL(u);
+  }
+}
+
+// I9: story ko'rish — Instagram kabi: tepada chiziqchalar, 5 s dan keyin keyingisi, o'ng/chap bosish, pastda javob
+function storyKor(x, L, i = 0, oziniki = false, yangila) {
+  let tm = 0;
+  const chiziq = h('div.story__chiziq', ...L.map(() => h('i', h('b'))));
+  const rasm = h('img.story__rasm', { alt: '' });
+  const izoh = h('p.story__izoh');
+  const vaqt = h('small');
+  const javob = !oziniki && h('input.story__javob', { maxlength: 200, placeholder: x.n.split(' ')[0] + 'ga javob…', 'aria-label': 'Story’ga javob', onfocus: () => clearTimeout(tm), onkeydown: e => e.key === 'Enter' && (e.preventDefault(), yubor()) });
+  const d = h(
+    'dialog.story',
+    { 'aria-label': x.n + ' story', onclose: () => (clearTimeout(tm), d.remove()) },
+    chiziq,
+    h('div.story__bosh', avatar(x), h('b', x.n), vaqt, h('span.story__bos'), oziniki ? h('button.ibtn', { type: 'button', 'aria-label': 'O‘chirish', onclick: ochir }, ikon('yop', { o: 18 })) : h('button.story__shik', { type: 'button', onclick: shikoyat }, 'Shikoyat'), h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop'))),
+    h('div.story__tana', { onclick: e => (e.clientX < innerWidth / 3 ? kor(i - 1) : kor(i + 1)) }, rasm, izoh),
+    javob && h('div.story__past', javob, h('button.btn.btn--sariq.btn--kichik', { type: 'button', onclick: () => yubor() }, 'Yuborish'), h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => (d.close(), profilOyna(x)) }, 'Profil')),
+  );
+  function kor(j) {
+    clearTimeout(tm);
+    if (j < 0) j = 0;
+    if (j >= L.length) return d.close();
+    i = j;
+    const s = L[i];
+    rasm.src = s.u;
+    izoh.textContent = s.t || '';
+    izoh.hidden = !s.t;
+    vaqt.textContent = soat(s.ts);
+    [...chiziq.children].forEach((c, k) => (c.className = k < i ? 'tugadi' : k === i ? 'hozir' : ''));
+    tm = setTimeout(() => kor(i + 1), 5000);
+  }
+  async function yubor() {
+    const t = javob.value.trim();
+    if (!t) return;
+    const r = await api('y9.say', { stok: S.stok, room: 'f:' + x.id, t: '📷 Story’ga javob: ' + t });
+    if (!r.ok) return xabarnoma(ERR2[r.err || r.e] || xatoMatni(r.err), 'xato');
+    d.close();
+    bor(yozish(x));
+  }
+  async function shikoyat() {
+    if (!confirm('Bu story’dan shikoyat qilasizmi?')) return;
+    await api('ij.story.rep', { stok: S.stok, id: x.id, u: L[i].u });
+    xabarnoma('Shikoyat yuborildi', 'ok');
+    d.close();
+  }
+  async function ochir() {
+    if (!confirm('Story o‘chirilsinmi?')) return;
+    await api('ij.story.del', { stok: S.stok, u: L[i].u });
+    L.splice(i, 1);
+    xabarnoma('O‘chirildi', 'ok');
+    yangila?.();
+    d.close();
+  }
+  document.body.append(d);
+  d.showModal();
+  kor(i);
+}
+
+// I3 + I4: Instagram kabi profil kartasi
+async function profilOyna(x) {
+  const ich = h('div.chat-profil', skelet('qator', 3));
+  const d = h('dialog.qv-qr.chat-yangi', { 'aria-label': x.n, onclose: () => d.remove(), onclick: e => e.target === d && d.close() }, h('div.chat-yangi__bosh', h('h2', x.n), h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop'))), ich);
+  d.addEventListener('click', e => e.target.closest('a[href]') && d.close());
+  document.body.append(d);
+  d.showModal();
+  const r = await api('ij.profil', { stok: S.stok, id: x.id });
+  if (!r.ok) return mount(ich, h('p.kichik', xatoMatni(r.err)));
+  const p = r.p;
+  const foiz = p.akt.n ? Math.round((100 * p.akt.ok) / p.akt.n) : 0;
+  const kuzN = h('b', son(p.kuz));
+  const kuzT = h('button.btn.btn--kichik', { type: 'button', class: p.kz ? 'btn--oq' : 'btn--sariq' }, p.kz ? 'Kuzatyapsiz' : 'Kuzatish');
+  kuzT.onclick = async () => {
+    const on = p.kz ? 0 : 1;
+    const q = await api('ij.follow', { stok: S.stok, id: p.id, on });
+    if (!q.ok) return xabarnoma(xatoMatni(q.err), 'xato');
+    p.kz = on;
+    p.kuz = Math.max(0, p.kuz + (on ? 1 : -1));
+    kuzN.textContent = son(p.kuz);
+    kuzT.textContent = on ? 'Kuzatyapsiz' : 'Kuzatish';
+    kuzT.className = 'btn btn--kichik ' + (on ? 'btn--oq' : 'btn--sariq');
+  };
+  const javob = p.nt && h('input.chat-odam-qid', { maxlength: 200, placeholder: 'Yozuvga javob…', 'aria-label': 'Yozuvga javob' });
+  const javobYubor = async () => {
+    const t = javob.value.trim();
+    if (!t) return;
+    const q = await api('y9.say', { stok: S.stok, room: 'f:' + p.id, t: '«' + p.nt + '» — ' + t });
+    if (!q.ok) return xabarnoma(ERR2[q.err || q.e] || xatoMatni(q.err), 'xato');
+    d.close();
+    bor(yozish(p));
+  };
+  if (javob) javob.onkeydown = e => e.key === 'Enter' && (e.preventDefault(), javobYubor());
+  mount(
+    ich,
+    h('div.chat-profil__bosh', h('span.chat-profil__av', p.nt && h('span.chat-note', h('span', p.nt)), avatar(p, '.chat-av--katta')), h('div', h('strong', p.n), h('span', { class: p.onl ? 'chat-odam__onl' : '' }, [holatMatn(p), p.gr && p.gr + '-guruh', p.dost && 'Do‘stingiz'].filter(Boolean).join(' · ') || 'Doyse talabasi'))),
+    h('div.chat-profil__son', h('span', kuzN, h('small', 'kuzatuvchi')), h('span', h('b', son(p.kzn)), h('small', 'kuzatadi')), h('span', h('b', son(p.akt.n)), h('small', '30 kunda javob')), h('span', h('b', foiz + '%'), h('small', 'to‘g‘ri'))),
+    javob && h('div.chat-odam-tepa', javob, h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: javobYubor }, 'Yuborish')),
+    h('div.chat-profil__amal', h('a.btn.btn--sariq.btn--kichik', { href: yozish(p) }, ikon('chat', { o: 16 }), 'Yozish'), kuzT, h('a.btn.btn--oq.btn--kichik', { href: '/duel' }, ikon('oyinlar', { o: 16 }), 'Duel')),
   );
 }
 
@@ -122,7 +303,7 @@ function odamKarta(x, izoh) {
   return h(
     'a.chat-q.chat-odam',
     { href: yozish(x), role: 'listitem' },
-    avatar(x),
+    h('span.chat-odam__av', { role: 'button', tabindex: 0, 'aria-label': x.n + ' profili', onclick: e => (e.preventDefault(), e.stopPropagation(), profilOyna(x)) }, avatar(x)),
     h('span.chat-q__matn', h('strong', x.n), h('span', { class: x.onl ? 'chat-odam__onl' : '' }, matn)),
     h('span.chat-odam__duel', { role: 'link', tabindex: 0, title: 'Duelga chaqirish', 'aria-label': 'Duelga chaqirish', onclick: e => (e.preventDefault(), e.stopPropagation(), bor('/duel')) }, ikon('oyinlar', { o: 20 })),
   );
@@ -237,7 +418,7 @@ async function qrOyna(men) {
   d.showModal();
 }
 
-const RX = ['👏', '🔥', '❤️', '😂', '👍'];
+const RX = ['❤️', '😂', '😮', '🔥', '👏', '👍'];
 const STK = { salom: '/rasm/stiker/salom.webp', yozadi: '/rasm/stiker/yozadi.webp', olov: '/rasm/stiker/olov.webp', zor: '/rasm/stiker/zor.webp' };
 const NC = { nc_qizil: '#d92d20', nc_kok: '#1f4fb8', nc_tilla: '#b88400' };
 const UN = { un_tergovchi: 'Tergovchi', un_advokat: 'Advokat', un_prokuror: 'Prokuror', un_sudya: 'Sudya', un_raisi: 'Sud raisi' };
@@ -251,6 +432,43 @@ export async function chatgaKarta(card, room = '') {
   return !!r.ok;
 }
 
+// I5 (Sultan): Instagram kabi ulashish oynasi — natija yoki savolni istalgan suhbatga (guruh, fan, odam) yuborish
+export async function yuborishOyna(card) {
+  const royxat = h('div.chat-royxat', { role: 'list' }, skelet('qator', 3));
+  const qator = (x, room) => {
+    const tg = h('button.btn.btn--sariq.btn--kichik', { type: 'button' }, 'Yuborish');
+    tg.onclick = async () => {
+      tg.disabled = true;
+      const r = await api('y9.say', { stok: S.stok, room, card });
+      if (!r.ok) return ((tg.disabled = false), xabarnoma(ERR2[r.err || r.e] || xatoMatni(r.err), 'xato'));
+      tg.textContent = 'Yuborildi ✓';
+      tg.className = 'btn btn--oq btn--kichik';
+    };
+    return h('div.chat-q.chat-ulash', { role: 'listitem' }, x.room === '' ? h('span.chat-av.chat-av--u', ikon('odamlar', { o: 20 })) : avatar({ n: x.title || x.n, onl: x.onl }), h('span.chat-q__matn', h('strong', x.title || x.n), h('span', x.sabab || (room.startsWith('f:') ? 'Shaxsiy' : 'Guruh chati'))), tg);
+  };
+  let tm = 0;
+  const kirit = h('input.chat-odam-qid', {
+    type: 'search',
+    placeholder: 'Ism yoki guruh raqami',
+    'aria-label': 'Kimga yuborish',
+    oninput: () => {
+      clearTimeout(tm);
+      const q = kirit.value.trim();
+      if (q.length < 2) return mount(royxat, ...asos);
+      tm = setTimeout(async () => {
+        const r = await api('ij.find', { stok: S.stok, q });
+        if (kirit.value.trim() === q) mount(royxat, ...(r.list?.length ? r.list.map(x => qator(x, 'f:' + x.id)) : [h('p.kichik.chat-bosh', 'Hech kim topilmadi.')]));
+      }, 300);
+    },
+  });
+  const d = h('dialog.qv-qr.chat-yangi', { 'aria-label': 'Chatga yuborish', onclose: () => d.remove(), onclick: e => e.target === d && d.close() }, h('div.chat-yangi__bosh', h('h2', 'Yuborish'), h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop'))), card.k === 'res' ? h('p.xab-karta.xab-karta--res', h('small', 'NATIJA'), h('b', card.t), h('em', card.ok + ' / ' + card.n)) : h('p.kichik', card.t), kirit, royxat);
+  document.body.append(d);
+  d.showModal();
+  const r = await api('y9.rooms', { stok: S.stok, seen: korilganlar() });
+  const asos = r.ok ? r.rooms.map(x => qator(x, x.room)) : [h('p.kichik', xatoMatni(r.err))];
+  mount(royxat, ...asos);
+}
+
 function suhbat(xona) {
   const dm = xona.room.startsWith('f:');
   let L = [],
@@ -259,6 +477,7 @@ function suhbat(xona) {
     pinBor = null,
     narx = 0,
     staff = 0,
+    korildiT = 0,
     ws = null,
     oxirgi = '';
   const ro = h('div.chat-xab', { 'aria-live': 'polite' }, skelet('qator', 4));
@@ -306,13 +525,38 @@ function suhbat(xona) {
     h(
       'div.xab-amal',
       { onclick: e => e.stopPropagation() },
-      ...RX.map(e => h('button', { type: 'button', 'aria-label': 'Reaksiya ' + e, onclick: () => ish('y9.react', { id: m.id, e }) }, e)),
       h('button.xab-amal__soz', { type: 'button', onclick: () => ((javobga = m), (tanl = ''), javobChiz(), chiz(L), matn.focus()) }, 'Javob'),
       h('button.xab-amal__soz', { type: 'button', onclick: () => ish('y9.pin', { id: m.id }) }, 'Qadash' + (narx ? ' · 1 coin' : '')),
-      (m.me || staff) && h('button.xab-amal__soz', { type: 'button', onclick: () => confirm('Xabar o‘chirilsinmi?' + (narx && m.me ? ' (1 coin)' : '')) && ish('y9.del', { id: m.id }) }, 'O‘chirish'),
+      m.me || staff ? h('button.xab-amal__soz', { type: 'button', onclick: () => confirm('Xabar o‘chirilsinmi?' + (narx && m.me ? ' (1 coin)' : '')) && ish('y9.del', { id: m.id }) }, 'O‘chirish') : null,
       !m.me && h('button.xab-amal__soz', { type: 'button', onclick: () => ((matn.value = '@' + String(m.n).split(' ')[0] + ' ' + matn.value), (tanl = ''), chiz(L), matn.focus()) }, '@'),
       !m.me && h('button.xab-amal__soz', { type: 'button', onclick: () => ish('y9.report', { id: m.id }).then(() => xabarnoma('Shikoyat yuborildi', 'ok')) }, 'Shikoyat'),
     );
+  // I10: bosib turganda xabar ustida Instagram kabi emoji qatori
+  const emojiQator = m => h('div.xab-emoji', { onclick: e => e.stopPropagation() }, ...RX.map(e => h('button', { type: 'button', 'aria-label': 'Reaksiya ' + e, class: m.rx?.some(([x, , men]) => x === e && men) ? 'men' : '', onclick: () => ish('y9.react', { id: m.id, e }) }, e)));
+  // I2: ikki marta bosish — ❤️ (yana ikki marta — olib tashlash); bir marta — amallar
+  let bosTm = 0,
+    bosId = '';
+  const bosish = (m, el) => {
+    if (Date.now() - bosildi < 600) return;
+    if (bosTm && bosId === m.id) {
+      clearTimeout(bosTm);
+      bosTm = 0;
+      // ro'yxat qayta chizilsa ham ko'rinsin — sahifa ustida, xabar joyida
+      const q = el.getBoundingClientRect(),
+        y = h('span.xab-yurak', { 'aria-hidden': 'true', style: { position: 'fixed', left: q.left + 'px', top: q.top + 'px', width: q.width + 'px', height: q.height + 'px', zIndex: 50 } }, '❤️');
+      document.body.append(y);
+      setTimeout(() => y.remove(), 800);
+      navigator.vibrate?.(10);
+      return ish('y9.react', { id: m.id, e: '❤️' });
+    }
+    clearTimeout(bosTm);
+    bosId = m.id;
+    bosTm = setTimeout(() => {
+      bosTm = 0;
+      tanl = tanl === m.id ? '' : m.id;
+      chiz(L);
+    }, 260);
+  };
   // Y8 (Sultan): Telegram kabi — chapga surish = javob, bosib turish = reaksiya va amallar
   let bosildi = 0;
   const ishora = m => {
@@ -374,9 +618,10 @@ function suhbat(xona) {
         !m.me && h('span.chat-av.chat-av--kichik', { dataset: { fr: m.lk?.fr || '' } }, harflar(m.n)),
         h(
           'div.xab-ust',
+          tanl === m.id && emojiQator(m),
           h(
             'div.xab',
-            { class: [m.me && 'xab--men', (m.stk || m.img) && 'xab--media', tanl === m.id && 'xab--tanl'].filter(Boolean).join(' '), role: 'button', tabindex: 0, 'aria-label': 'Xabar amallari', ...ishora(m), onclick: () => (Date.now() - bosildi < 600 ? null : ((tanl = tanl === m.id ? '' : m.id), chiz(L))), onkeydown: e => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), e.currentTarget.click()) },
+            { class: [m.me && 'xab--men', (m.stk || m.img) && 'xab--media', tanl === m.id && 'xab--tanl'].filter(Boolean).join(' '), role: 'button', tabindex: 0, 'aria-label': 'Xabar amallari', ...ishora(m), onclick: e => bosish(m, e.currentTarget), onkeydown: e => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), e.currentTarget.click()) },
             !m.me && ism(m),
             m.q && h('span.xab__iqtibos', h('b', m.q.n), ' ', m.q.t),
             tana(m),
@@ -392,7 +637,8 @@ function suhbat(xona) {
     L = L_;
     const pastda = ro.scrollHeight - ro.scrollTop - ro.clientHeight < 80;
     const top = ro.scrollTop;
-    mount(ro, ...(L.length ? L.flatMap(pufak) : [h('p.kichik.chat-bosh', 'Hali xabar yo‘q. Birinchi bo‘lib yozing!')]));
+    const oxir = L.at(-1);
+    mount(ro, ...(L.length ? L.flatMap(pufak) : [h('p.kichik.chat-bosh', 'Hali xabar yo‘q. Birinchi bo‘lib yozing!')]), dm && oxir?.me && korildiT >= oxir.ts ? h('small.chat-korildi', 'Ko‘rildi ' + soat(korildiT)) : null);
     ro.scrollTop = pastga || pastda ? ro.scrollHeight : top;
   }
   const javobChiz = () => {
@@ -405,7 +651,8 @@ function suhbat(xona) {
     pinBor = r.pin || null;
     pinJoy.hidden = !pinBor;
     mount(pinJoy, pinBor && h('span', ikon('qulf', { o: 14 }), h('b', pinBor.n), ' ', pinBor.t), pinBor && h('button.ibtn', { type: 'button', 'aria-label': 'Pinni olib tashlash', onclick: () => ish('y9.pin', { id: '' }) }, ikon('yop', { o: 16 })));
-    const kalit = (r.list || []).map(m => m.id + (m.rx || []).join()).join();
+    korildiT = r.seen || 0;
+    const kalit = (r.list || []).map(m => m.id + (m.rx || []).join()).join() + korildiT;
     if (kalit !== oxirgi || pastga) {
       oxirgi = kalit;
       chiz(r.list || [], pastga);
@@ -478,24 +725,11 @@ function suhbat(xona) {
   async function rasmYubor(f) {
     const fayl = f.files?.[0];
     f.value = '';
-    if (!fayl || !/^image\//.test(fayl.type)) return;
-    const u = URL.createObjectURL(fayl);
-    try {
-      const im = new Image();
-      im.src = u;
-      await im.decode();
-      const k = Math.min(1, 1280 / Math.max(im.naturalWidth, im.naturalHeight));
-      const c = document.createElement('canvas');
-      c.width = Math.round(im.naturalWidth * k);
-      c.height = Math.round(im.naturalHeight * k);
-      c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
-      holat.textContent = 'Rasm yuborilmoqda…';
-      await ish('y9.say', { img: c.toDataURL('image/jpeg', 0.82) });
-    } catch {
-      holat.textContent = 'Rasmni ochib bo‘lmadi';
-    } finally {
-      URL.revokeObjectURL(u);
-    }
+    if (!fayl) return;
+    const img = await jpegQil(fayl);
+    if (!img) return (holat.textContent = 'Rasmni ochib bo‘lmadi');
+    holat.textContent = 'Rasm yuborilmoqda…';
+    await ish('y9.say', { img });
   }
   let yozuv = null;
   async function ovoz(btn) {
@@ -576,7 +810,7 @@ function suhbat(xona) {
     h(
       'header.chat-ong__bosh',
       h('a.ibtn.chat-orqa', { href: '/chat', 'aria-label': 'Suhbatlar ro‘yxati' }, ikon('chap')),
-      h('span.chat-av', { class: xona.room === '' ? 'chat-av--u' : dm ? 'chat-av--d' : 'chat-av--g' }, xona.room === '' ? ikon('odamlar', { o: 20 }) : harflar(xona.title)),
+      h('span.chat-av', { class: xona.room === '' ? 'chat-av--u' : dm ? 'chat-av--d chat-av--bos' : 'chat-av--g', ...(dm ? { role: 'button', tabindex: 0, 'aria-label': 'Profil', onclick: () => profilOyna({ id: xona.room.slice(2), n: xona.title }) } : {}) }, xona.room === '' ? ikon('odamlar', { o: 20 }) : harflar(xona.title)),
       h('div.chat-ong__nom', h('strong', xona.title), onlayn),
       dm && h('a.ibtn', { href: '/duel', 'aria-label': 'Duelga chaqirish', title: 'Duelga chaqirish' }, ikon('oyinlar')),
       dm && h('button.ibtn', { type: 'button', 'aria-label': 'Bloklash', title: 'Bloklash', onclick: () => bloklash(xona) }, ikon('qulf')),
