@@ -51,3 +51,24 @@ export function songgilar() {
     return [];
   }
 }
+
+/** Sertifikat kutubxonasi (eski mini app sert/notes.json): 4 ta maktab darsligi (8–11-sinf) + 40 ta qonun.
+ * Har yozuv: { m (konspekt id, sert.note), t (nom), s (A+ mashq slugi) }. */
+export const sertKutubxona = () =>
+  bitta('sert.kutubxona', () => fetch('/sert/notes.json').then(r => (r.ok ? r.json() : { err: 'net' })).then(L => (Array.isArray(L) ? { ok: 1, darslik: L.slice(0, 4), qonun: L[4]?.l || [] } : L)).catch(() => ({ err: 'net' })), 3600_000);
+
+/** Imtihon dasturi (ms.json): [{ kod '1.1', nom, s: [slug] }] */
+export const sertDastur = () => bitta('sert.dastur', () => fetch('/sert/ms.json').then(r => (r.ok ? r.json() : [])).catch(() => []), 3600_000);
+
+/** A+ mashq mavzulari bo'yicha natijalar: slug → { n, answered, correct } (faqat kirganlar). */
+export const sertMashq = () =>
+  S.token
+    ? bitta('mashq.home:' + S.token, () => api('web.aplus', { token: S.token, x: 'mashq.home' }).then(r => ({ ok: 1, map: new Map((r?.topics || []).map(t => [t.slug, t])) })).catch(() => ({ ok: 1, map: new Map() })))
+    : Promise.resolve({ ok: 1, map: new Map() });
+
+/** Mavzu foizi va «o'zlashtirildi» holati (eski mini app qoidasi: kamida 5 javob va 60%+). */
+export function mashqHolat(t) {
+  if (!t?.answered) return { foiz: null, tayyor: false };
+  const foiz = Math.round((t.correct * 100) / t.answered);
+  return { foiz, tayyor: t.answered >= 5 && foiz >= 60 };
+}

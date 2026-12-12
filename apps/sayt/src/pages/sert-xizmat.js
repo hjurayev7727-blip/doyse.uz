@@ -17,11 +17,14 @@ const MATN = {
   qonun: "Tanlangan qonun bo'yicha test: 30 ta savol, har biriga izoh va qonun moddasi.",
 };
 
+const CHEMPIONAT = { id: 'chempionat', nom: 'Yakshanba chempionati', izoh: 'Haftalik musobaqa, g‘oliblarga coin', ikonka: 'kubok', vaqt: '30 daqiqa' };
+
 const SAVOL = { kunlik: 10, sinov: null, aqlli: 15, chempionat: 20, qonun: 30 };
 
 export default async function sertXizmat({ id }) {
   if (id === 'tarix' || id === 'natijalar') return natijalar();
-  const x = SERT_XIZMAT.find(s => s.id === id);
+  // Yakshanba chempionati Sertifikat ro'yxatidan olindi (T8, 11.12) — manzili ishlaydi, ro'yxati O'yinlar → Musobaqa'da
+  const x = [...SERT_XIZMAT, CHEMPIONAT].find(s => s.id === id);
   const qid = new URLSearchParams(location.search).get('id');
   const r = id === 'qonun' || id === 'sinov' ? await sertUy().catch(() => ({})) : {};
   const qonun = id === 'qonun' ? (r.qonunlar || []).find(q => q.id === qid) : null;

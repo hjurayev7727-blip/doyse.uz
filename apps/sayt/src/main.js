@@ -35,6 +35,8 @@ const P = {
   topilmadi: () => import('./pages/topilmadi.js'),
 };
 yol('/', P.bosh);
+yol('/sertifikat/material/:m', () => import('./pages/material.js'), { ichki: true });
+yol('/sertifikat/giper/:n?', () => import('./pages/material.js'), { ichki: true });
 yol('/sertifikat/:bolim?', P.sertifikat, { ichki: false });
 yol('/fanlar', P.fanlar);
 yol('/fanlar/:id/mavzu/:t', () => import('./pages/mavzu.js'), { ichki: true });

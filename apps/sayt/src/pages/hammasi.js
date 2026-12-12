@@ -7,11 +7,12 @@ const G = [
   {
     nom: 'Sertifikat',
     L: [
-      ['Bugungi vazifa — 10 savol', '/sertifikat/kunlik', 'sertifikat'],
-      ['Sinov imtihoni', '/sertifikat/sinov', 'vazifa'],
+      ['8–11-sinf darsliklari', '/sertifikat', 'maqola'],
+      ['40 ta qonun: konspekt va test', '/sertifikat/qonunlar', 'tarozi'],
+      ['Kunlik test — 10 savol', '/sertifikat/kunlik', 'sertifikat'],
       ['Xatolar ustida ishlash', '/sertifikat/aqlli', 'xato'],
-      ['Yakshanba chempionati', '/sertifikat/chempionat', 'kubok'],
-      ['Qonunlar bo‘yicha testlar', '/sertifikat/qonunlar', 'tarozi'],
+      ['Sinov imtihoni', '/sertifikat/sinov', 'vazifa'],
+      ['GIPER dasturi (28 kun)', '/sertifikat/giper', 'kalendar'],
       ['Natijalarim', '/sertifikat/natija', 'grafik'],
     ],
   },
@@ -55,6 +56,7 @@ const G = [
       ['Kazuslar', '/oyinlar/kazus', 'tarozi'],
       ['Kartochkalar', '/oyinlar/kartochka', 'fanlar'],
       ['Diagnostika', '/oyinlar/diagnostika', 'grafik'],
+      ['Yakshanba chempionati', '/sertifikat/chempionat', 'kubok'],
     ],
   },
   {

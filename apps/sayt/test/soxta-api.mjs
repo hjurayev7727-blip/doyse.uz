@@ -45,6 +45,8 @@ const AQ = [
   { id: 4, type: 'matching', stem: 'Moslang', payload: { left: ['Obyekt', 'Subyekt'], right: ['Ijtimoiy munosabat', 'Shaxs'] } },
 ];
 const APLUS = {
+  'mashq.home': () => ({ ok: 1, topics: [{ slug: 'sert-darslik-8-1-2', n: 40, answered: 12, correct: 9 }, { slug: 'sert-darslik-8-3', n: 30, answered: 6, correct: 2 }, { slug: 'hujjat-1', n: 501, answered: 20, correct: 15 }, { slug: 'hujjat-13', n: 300, answered: 8, correct: 4 }] }),
+  'mashq.start': () => ({ ok: 1, id: 901 }),
   'dars.read': () => ({ ok: 1 }),
   'dars.start': j => (j.id === 102 ? { ok: 0, reason: 'template' } : { ok: 1, id: j.id === 3 ? 902 : 901 }),
   'dars.join': () => ({ ok: 1, message: 'Chek admin tekshiruviga yuborildi.' }),
@@ -75,7 +77,7 @@ const POST = {
   'web.who': () => ({ ok: 1, name: 'Sardor Aliyev', creator: ROL === 'ustoz', staff: false, admin: false, groups: [{ id: 'g1', n: 'A+ 3-guruh' }] }),
   'v33.home': () => ({ ok: 1, xp: 4820, coins: 315, streak: { streak: 12, today: 8 }, dt: { n: 20, answered: 8 } }),
   'me.stats': () => ({ ok: 1, place: 87, gplace: 2, total: 1840, correct: 1422, best: 21, wk: 640, rank: { name: 'Kumush', next: { name: 'Oltin', at: 6000 } }, badges: [{ b: 'f', name: 'Birinchi qadam' }] }),
-  'sert.home': () => ({ ok: 1, bestRasmiy: 72, kirgan: 1, qonunlar: [{ id: 'kons', n: 1, nom: 'Konstitutsiya', bolim: 'Asosiy', soni: { y1: 40, y2: 30, o: 70 }, best: 82 }, { id: 'jk', n: 2, nom: 'Jinoyat kodeksi', bolim: 'Asosiy', soni: { y1: 60, y2: 40, o: 100 }, best: 64 }] }),
+  'sert.home': () => ({ ok: 1, bestRasmiy: 72, kirgan: 1, qonunlar: [{ id: 'konst', n: 1, nom: 'Konstitutsiya', bolim: 'Asosiy', soni: { y1: 40, y2: 30, o: 70 }, best: 82, lex: 'https://lex.uz/docs/6445145' }, { id: 'jk', n: 13, nom: 'Jinoyat kodeksi', bolim: 'Asosiy', soni: { y1: 60, y2: 40, o: 100 }, best: 64, lex: 'https://lex.uz/docs/111457' }] }),
   'sert.test': b => {
     const n = b.tur === 'rasmiy' ? 45 : 18;
     const sv = Array.from({ length: n }, (_, i) => {
@@ -103,6 +105,8 @@ const POST = {
   'diag.start': () => ({ ok: 1, qs: MQ(12) }),
   'diag.finish': () => ({ ok: 1, n: 12, ok_: 8, pct: 67, level: 'B', weak: [{ t: 'm03', name: 'Jinoyat tarkibi' }, { t: 'm07', name: 'Ishtirokchilik' }] }),
   'smart.start': () => ({ ok: 1, qs: MQ(10).map((q, i) => ({ ...q, why: i < 2 ? 'x' : i < 5 ? 'w' : undefined })) }),
+  'sert.note': b => (['darslik-8-1-2', 'konst'].includes(b.m) ? { ok: 1, html: '<h2>' + b.m + '</h2><p>Shaxs — huquq subyekti sifatida jamiyatning a’zosi.</p><h3>Asosiy tushunchalar</h3><ul><li>Huquq layoqati</li><li>Muomala layoqati</li></ul><p>' + 'Matn davomi. '.repeat(60) + '</p>' } : b.m === 'darslik-8-6' ? { err: 'none' } : { ok: 1, locked: 1, html: '<h2>' + b.m + '</h2><p>Boshlanishi: davlat funksiyalari ichki va tashqi bo‘ladi…</p>' }),
+  'sert.giper': b => (b.n === 1 ? { ok: 1, html: '<h2>1-kun</h2><p>Konstitutsiya: asosiy tamoyillar.</p>' } : { err: 'premium' }),
   'sert.xk': () => ({ ok: 1, qs: MQ(10) }),
   'xk.due': () => ({ ok: 1, qs: MQ(6) }),
   'xk.ans': () => ({ ok: 1, n: 2 }),
