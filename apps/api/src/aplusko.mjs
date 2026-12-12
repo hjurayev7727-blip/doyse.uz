@@ -7,6 +7,9 @@
 
 const enc = new TextEncoder();
 export async function ichkiKalit(token) {
+  token = String(token || '')
+    .trim()
+    .replace(/^["']|["']$/g, ''); // 12.12: sir qiymatidagi bo'shliq/qo'shtirnoq kalitni buzmasin
   if (!token) return '';
   const h = await crypto.subtle.digest('SHA-256', enc.encode('doyse-ichki:' + token));
   return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, '0')).join('');
@@ -20,7 +23,8 @@ const json = (o, status = 200) =>
 
 export async function ichki(req, env) {
   const kalit = await ichkiKalit(env.APLUS_BOT_TOKEN);
-  if (!kalit || req.headers.get('x-ichki') !== kalit || !env.BOT_TOKEN) return json({ ok: false }, 403);
+  if (!kalit || !env.BOT_TOKEN) return json({ ok: false, description: 'token yo‘q' }, 403);
+  if (req.headers.get('x-ichki') !== kalit) return json({ ok: false, description: 'kalit mos emas' }, 403);
   const p = new URL(req.url).pathname;
   if (p === '/ichki/webhook') return webhookYangila(env);
   const m = p.startsWith('/ichki/tg/') ? p.slice(10) : '';

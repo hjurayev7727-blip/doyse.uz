@@ -10,6 +10,7 @@ import { createSupabaseAdmin } from "@/lib/supabase/server";
 type Fetcher = { fetch(input: string, init?: RequestInit): Promise<Response> };
 
 export async function ichkiKalit(token = process.env.TELEGRAM_BOT_TOKEN): Promise<string> {
+  token = String(token ?? "").trim().replace(/^["']|["']$/g, "");
   if (!token) return "";
   const h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("doyse-ichki:" + token));
   return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, "0")).join("");
