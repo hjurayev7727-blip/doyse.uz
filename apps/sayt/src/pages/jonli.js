@@ -6,7 +6,7 @@ import './imtihon.css';
 import './oyin.css';
 import './jonli.css';
 import './efir.css';
-import { h, mount } from '../core/dom.js';
+import { h, mount, son } from '../core/dom.js';
 import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
@@ -19,6 +19,7 @@ import { renderSVG } from 'uqr';
 
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
 const mex = k => MEXANIKA.find(x => x.id === k);
+const savolSoni = b => b.n || TALAB[b.k]?.[1] || 6;
 const XATO = {
   code: 'Bunday kod topilmadi yoki o‘yin tugagan.',
   member: 'Bu xona guruh a’zolari uchun.',
@@ -435,25 +436,6 @@ function jadval(board = [], men) {
   );
 }
 
-/* G19: o'yin paytida har o'yinchining shu bosqichdagi bali — jonli chiziq (animatsiya CSS transition bilan). */
-function poyga(pl) {
-  const maks = Math.max(1, ...pl.map(x => x.ss || 0));
-  return h(
-    'ol.jl-poyga',
-    pl.slice(0, 20).map((x, i) =>
-      h(
-        'li',
-        { class: x.d ? 'jl-poyga--tayyor' : '' },
-        h('span.jl-jadval__o', String(i + 1)),
-        h('span.jl-poyga__n', x.n),
-        h('span.jl-poyga__yol', h('span.jl-poyga__bar', { style: { width: Math.round(((x.ss || 0) / maks) * 100) + '%' } })),
-        h('strong', String(x.s)),
-        x.d ? ikon('tasdiq', { o: 18 }) : h('span'),
-      ),
-    ),
-  );
-}
-
 /** G21: QR — skaner qilinsa o'yin to'g'ridan-to'g'ri ochiladi (uqr kutubxonasi, faqat doskada yuklanadi). */
 function qrSvg(url) {
   const el = h('span.jl-qr__rasm', { 'aria-label': 'QR kod: ' + url });
@@ -511,8 +493,102 @@ export async function doskaSahifa(kod, o = {}) {
     );
   }
 
+  /* G19: o'yin paytida doska jonli — har o'yinchi: nechta savolga javob berdi (yashil to'g'ri, qizil xato), ball, tugatdi belgisi;
+     o'ngda so'nggi javoblar lentasi; tepada umumiy hisob. Elementlar qayta chizilmaydi — chiziqlar va o'rinlar silliq siljiydi. */
+  const jonli = (() => {
+    let st = -1;
+    let node = null;
+    let jam = null;
+    let ol = null;
+    let lenta = null;
+    let oldin = new Map();
+    const qator = new Map();
+    const sana = (el, q) => {
+      const a = Number(el.dataset.v || 0);
+      el.dataset.v = q;
+      if (a === q || matchMedia('(prefers-reduced-motion: reduce)').matches) return void (el.textContent = son(q));
+      const t0 = performance.now();
+      const qadam = t => {
+        const f = Math.min(1, (t - t0) / 600);
+        el.textContent = son(Math.round(a + (q - a) * f));
+        if (f < 1 && el.isConnected) requestAnimationFrame(qadam);
+      };
+      requestAnimationFrame(qadam);
+    };
+    function tugun(s) {
+      if (node && st === s.st) return node;
+      st = s.st;
+      oldin = new Map();
+      qator.clear();
+      jam = h('div.jl-jonli__jam');
+      ol = h('ol.jl-poyga');
+      lenta = h('ol.jl-lenta', h('li.jl-lenta__bosh', 'Javoblar shu yerda chiqadi'));
+      node = h('div.jl-jonli', jam, h('div.jl-jonli__ikki', ol, h('aside.jl-lenta-q', h('h2', 'Jonli'), lenta)));
+      yangila(s);
+      return node;
+    }
+    function yangila(s) {
+      if (!node || st !== s.st) return;
+      const pl = s.board || [];
+      const N = savolSoni(s.chain[s.st] || {});
+      const javob = pl.reduce((a, x) => a + (x.h || 0), 0);
+      const togri = pl.reduce((a, x) => a + (x.so || 0), 0);
+      mount(
+        jam,
+        h('span', h('strong', pl.filter(x => x.d).length + ' / ' + pl.length), ' tugatdi'),
+        h('span', h('strong', son(javob)), ' javob'),
+        h('span', h('strong', javob ? Math.round((togri / javob) * 100) + '%' : '—'), ' to‘g‘ri'),
+      );
+      // lenta: oldingi so'rovdan beri kim javob berdi
+      for (const x of pl) {
+        const a = oldin.get(x.n);
+        const h0 = a?.h || 0;
+        const so0 = a?.so || 0;
+        const yangi = (x.h || 0) - h0;
+        if (a && yangi > 0) {
+          const ok = (x.so || 0) - so0;
+          const li = h('li', { class: ok ? 'jl-lenta--ok' : 'jl-lenta--xato' }, h('b', x.n), h('span', ok ? (yangi > 1 ? ok + ' ta to‘g‘ri' : 'to‘g‘ri') + ' · +' + son(Math.max(0, x.s - (a.s || 0))) : 'xato'));
+          lenta.querySelector('.jl-lenta__bosh')?.remove();
+          lenta.prepend(li);
+          while (lenta.children.length > 8) lenta.lastChild.remove();
+        }
+        if (a && !a.d && x.d) lenta.prepend(h('li.jl-lenta--tayyor', h('b', x.n), h('span', 'tugatdi')));
+        oldin.set(x.n, { h: x.h || 0, so: x.so || 0, s: x.s, d: x.d });
+      }
+      // qatorlar: ball bo'yicha tartib, mavjud element qayta ishlatiladi (FLIP — o'rin almashsa silliq siljiydi)
+      const eski = new Map([...qator].map(([n, q]) => [n, q.li.getBoundingClientRect().top]));
+      pl.slice(0, 30).forEach((x, i) => {
+        let q = qator.get(x.n);
+        if (!q) {
+          q = { o: h('span.jl-jadval__o'), yashil: h('span.jl-poyga__bar'), qizil: h('span.jl-poyga__bar.jl-poyga__bar--xato'), soni: h('small.jl-poyga__soni'), ball: h('strong'), belgi: h('span.jl-poyga__belgi') };
+          q.li = h('li', q.o, h('span.jl-poyga__n', x.n), h('span.jl-poyga__yol', q.yashil, q.qizil), q.soni, q.ball, q.belgi);
+          qator.set(x.n, q);
+        }
+        q.o.textContent = String(i + 1);
+        const hh = Math.min(N, x.h || 0);
+        const so = Math.min(hh, x.so || 0);
+        q.yashil.style.width = (so / N) * 100 + '%';
+        q.qizil.style.width = ((hh - so) / N) * 100 + '%';
+        q.soni.textContent = x.d ? 'tugatdi' : hh + ' / ' + N;
+        sana(q.ball, x.s || 0);
+        q.li.classList.toggle('jl-poyga--tayyor', !!x.d);
+        if (x.d && !q.belgi.firstChild) mount(q.belgi, ikon('tasdiq', { o: 18 }));
+        if (ol.children[i] !== q.li) ol.insertBefore(q.li, ol.children[i] || null);
+      });
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches)
+        for (const [n, q] of qator) {
+          const t = eski.get(n);
+          if (t == null || !q.li.isConnected) continue;
+          const d = t - q.li.getBoundingClientRect().top;
+          if (d) q.li.animate([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: 450, easing: 'cubic-bezier(.3,1.2,.5,1)' });
+        }
+    }
+    return { tugun, yangila };
+  })();
+
   function chiz(s) {
-    const k = [s.ph, s.i, s.st, (s.board || []).length, s.ph === 'gap' ? Math.ceil(s.left / 1000) : '', s.mode === 'chain' && s.ph === 'play' ? JSON.stringify(s.board.map(x => x.ss + ':' + x.d)) : '', s.ph === 'q' ? (s.board || []).filter(x => x.ok + x.no > s.i).length : ''].join('|');
+    const k = [s.ph, s.i, s.st, s.mode === 'chain' && s.ph === 'play' ? '' : (s.board || []).length, s.ph === 'gap' ? Math.ceil(s.left / 1000) : '', s.ph === 'q' ? (s.board || []).filter(x => x.ok + x.no > s.i).length : ''].join('|');
+    if (s.mode === 'chain' && s.ph === 'play') jonli.yangila(s); // o'yin paytida doska joyida yangilanadi (chiziqlar silliq siljiydi)
     if (k === kalitChiz) return;
     kalitChiz = k;
     const pl = s.board || [];
@@ -533,9 +609,13 @@ export async function doskaSahifa(kod, o = {}) {
           ? podium(s, pl)
           : h(
               'div.jl-zanjir',
-              h('div.jl-zanjir__bosh', h('span.o-chip', (s.chain.length > 1 ? 'Bosqich ' : "O'yin ") + (s.st + 1) + ' / ' + s.chain.length), h('h1', s.ph === 'gap' ? 'Oraliq reyting' : mex(bos.k)?.nom || bos.k), s.ph === 'gap' && h('p', 'Keyingi o‘yin ' + Math.ceil(s.left / 1000) + ' soniyadan keyin')),
-              s.ph === 'play' && h('p.jl-lobby__s', pl.filter(x => x.d).length + ' / ' + pl.length + ' tugatdi'),
-              s.ph === 'play' ? poyga(pl) : jadval(pl),
+              h(
+                'div.jl-zanjir__bosh',
+                h('span.o-chip', (s.chain.length > 1 ? "O'yin " + (s.st + 1) + ' / ' + s.chain.length + ' · ' : '') + (o.turlar?.[s.st] || mex(bos.k)?.nom || bos.k) + ' · ' + savolSoni(bos) + ' savol'),
+                h('h1', s.ph === 'gap' ? 'Oraliq reyting' : o.nomlar?.[s.st] || mex(bos.k)?.nom || bos.k),
+                s.ph === 'gap' && h('p', 'Keyingi o‘yin ' + Math.ceil(s.left / 1000) + ' soniyadan keyin'),
+              ),
+              s.ph === 'play' ? jonli.tugun(s) : jadval(pl),
             );
     } else if (s.ph === 'q' || s.ph === 'rev') {
       const q = s.q || {};

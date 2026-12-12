@@ -520,3 +520,31 @@
 .ef-asosiy:has(.jl-doska--ichki) { padding: 0; }
 .jl-doska--ichki { min-height: 100%; border-radius: 0; }
 .jl-doska--ichki .jl-katta-kod { font-size: clamp(48px, 7vw, 96px); }
+
+/* G19 jonli doska: umumiy hisob, javob soni chizig'i (yashil/qizil), lenta */
+.jl-jonli { width: min(1180px, 100%); margin: 8px auto 0; display: grid; gap: 16px; }
+.jl-jonli__jam { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; color: var(--matn-2); font-size: 18px; }
+.jl-jonli__jam strong { color: var(--matn); font-size: 28px; font-variant-numeric: tabular-nums; margin-right: 4px; }
+.jl-jonli__ikki { display: grid; grid-template-columns: 1fr 300px; gap: 20px; align-items: start; }
+.jl-jonli .jl-poyga { margin: 0; width: 100%; }
+.jl-jonli .jl-poyga li { grid-template-columns: 32px minmax(90px, 200px) 1fr 70px 64px 22px; }
+.jl-poyga__yol { display: flex; }
+.jl-poyga__bar--xato { background: #e5484d; border-radius: 0 99px 99px 0; }
+.jl-poyga__bar:not(.jl-poyga__bar--xato) { background: #22a06b; }
+.jl-poyga__soni { color: var(--matn-2); text-align: right; font-variant-numeric: tabular-nums; }
+.jl-poyga li > strong { text-align: right; font-variant-numeric: tabular-nums; font-size: 18px; }
+.jl-poyga__belgi { color: #22a06b; display: grid; place-items: center; }
+.jl-lenta-q { background: var(--yuza); border-radius: 16px; box-shadow: var(--soya); padding: 14px 16px; }
+.jl-lenta-q h2 { font-size: 15px; margin: 0 0 10px; display: flex; align-items: center; gap: 8px; }
+.jl-lenta-q h2::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: #e5484d; animation: jl-puls 1.4s infinite; }
+.jl-lenta { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.jl-lenta li { display: flex; justify-content: space-between; gap: 8px; padding: 8px 10px; border-radius: 10px; background: var(--yuza-2); font-size: 14px; animation: jl-kir .35s ease-out; }
+.jl-lenta li b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.jl-lenta--ok span { color: #1a7f52; font-weight: 600; }
+.jl-lenta--xato span { color: #c93135; font-weight: 600; }
+.jl-lenta--tayyor { background: #e7f6ee !important; }
+.jl-lenta__bosh { color: var(--matn-2); background: none !important; padding: 0 !important; }
+@keyframes jl-kir { from { opacity: 0; transform: translateY(-8px); } }
+@keyframes jl-puls { 50% { opacity: .3; } }
+@media (max-width: 900px) { .jl-jonli__ikki { grid-template-columns: 1fr; } .jl-jonli .jl-poyga li { grid-template-columns: 28px minmax(70px, 1fr) 1.2fr 56px 52px 18px; gap: 8px; } }
+@media (prefers-reduced-motion: reduce) { .jl-lenta li, .jl-lenta-q h2::before { animation: none; } }
