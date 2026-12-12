@@ -321,3 +321,11 @@
   margin-top: var(--s3);
   padding: var(--s4);
 }
+/* 12.12: savoli hali yo'q qonun — xira, bosilmaydi */
+.qonun--yoq {
+  opacity: 0.55;
+  cursor: default;
+}
+.qonun--yoq:hover {
+  background: none;
+}

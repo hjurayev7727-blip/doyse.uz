@@ -41,15 +41,25 @@ jobs:
           cache: npm
       - run: npm ci
       - run: mkdir -p ../ZAXIRA   # deploy-doyse.sh D1 zaxirasini shu yerga yozadi
-      # 12.12: Sertifikat kitoblari (apps/api/kitob/*.pdf) — o'zgarganda (yoki birinchi marta) R2 «doyse-video/kitob/» ga
-      - name: Kitoblar R2 ga
+      # 12.12: Sertifikat kitoblari faqat saytda o'qiladi — PDF R2 ga qo'yilmaydi, har sahifa rasm (kitob/<id>/<n>.jpg).
+      # apps/api/kitob o'zgarganda (PDF yoki VERSIYA) qayta yasaladi va yuklanadi; eski to'liq PDF R2 dan o'chiriladi.
+      - name: Kitob sahifalari R2 ga
         env:
           B: ${{ github.event.before }}
         run: |
           if [ -z "$B" ] || ! git cat-file -e "$B^{commit}" 2>/dev/null || ! git diff --quiet "$B" HEAD -- apps/api/kitob; then
+            command -v pdftoppm > /dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils > /dev/null; }
+            W="$RUNNER_TEMP/kitob"; rm -rf "$W"; mkdir -p "$W"
             for f in apps/api/kitob/*.pdf; do
-              (cd apps/api && npx wrangler r2 object put "doyse-video/kitob/$(basename "$f")" --file "../../$f" --content-type application/pdf --remote > /dev/null) && echo "✅ $f"
+              id=$(basename "$f" .pdf); mkdir -p "$W/$id"
+              pdftoppm -scale-to-x 1100 -scale-to-y -1 -jpeg -jpegopt quality=72 "$f" "$W/$id/s"
+              for x in "$W/$id"/s-*.jpg; do n=${x##*-}; n=${n%.jpg}; mv "$x" "$W/$id/$((10#$n)).jpg"; done
+              echo "$id: $(ls "$W/$id" | wc -l) sahifa"
             done
+            cd apps/api
+            (cd "$W" && find . -name '*.jpg' | sed 's|^\./||') | xargs -P 8 -I{} sh -c 'npx wrangler r2 object put "doyse-video/kitob/{}" --file "$0/{}" --content-type image/jpeg --remote > /dev/null || { echo "❌ {}"; exit 255; }' "$W"
+            for f in ../../apps/api/kitob/*.pdf; do npx wrangler r2 object delete "doyse-video/kitob/$(basename "$f")" --remote > /dev/null 2>&1 || true; done
+            echo "✅ kitob sahifalari yuklandi"
           else echo "kitoblar o'zgarmagan"; fi
       - name: doyse.uz — Worker va sayt
         run: sh scripts/deploy-doyse.sh prod

@@ -41,6 +41,8 @@ yol('/sertifikat/darslik/:sinf', SM('darslik'), { ichki: true });
 yol('/sertifikat/dars/:m', SM('dars'), { ichki: true });
 yol('/sertifikat/giper/:n?', SM('giper'), { ichki: true });
 yol('/sertifikat/oyin', SM('oyin'), { ichki: true, toliq: true });
+yol('/sertifikat/oyin-tanla', SM('oyin-tanla'), { ichki: true });
+yol('/kitob/:id', () => import('./pages/kitob.js'), { ichki: true, toliq: true });
 yol('/sertifikat/:bolim?', P.sertifikat, { ichki: false });
 yol('/fanlar', P.fanlar);
 yol('/fanlar/:id/mavzu/:t', () => import('./pages/mavzu.js'), { ichki: true });

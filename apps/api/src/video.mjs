@@ -3,12 +3,16 @@
 import { who, webWho } from './sayt.mjs';
 import { ugPremium, ugTeacher } from './sayt3.mjs';
 import { now } from './util.mjs';
+import { kitobOlinganmi, KITOB_NARX } from './kitobsot.mjs';
 
 const KEYS = new Set(['jh-m08']); // R2 da to'liq videosi bor mavzular
-// 12.12 (Sultan): Sertifikat kitoblari — R2 «kitob/<id>.pdf», faqat ro'yxatdan o'tganlarga, xuddi shu imzoli havola bilan.
-// Fayllar: apps/api/kitob/*.pdf, deploy.yml ular o'zgarganda R2 ga yuklaydi.
-const KITOB = new Set(['qonunchilik-1', 'qonunchilik-2', 'dha']);
-const kitobmi = k => k.startsWith('kitob/') && KITOB.has(k.slice(6));
+// 12.12 (Sultan): Sertifikat kitoblari faqat saytda o'qiladi, PDF berilmaydi (yuklab olinmasin). Har sahifa — rasm:
+// R2 «kitob/<id>/<n>.jpg» (deploy.yml apps/api/kitob/*.pdf dan pdftoppm bilan yasaydi). web.kitob.och imzo beradi,
+// GET /api?action=kb&id=&p=&m=&e=&s= bitta sahifani beradi (p ≤ m — ruxsat etilgan oxirgi sahifa).
+const KITOB = { 'qonunchilik-1': 349, 'qonunchilik-2': 315, dha: 170 };
+// 12.12 (Sultan): kirgan har kim boshidagi BEPUL betni o'qiydi, to'liq kitob — sotib olganga (D1 kv: «kb_<id>_<tg>»).
+const BEPUL = 10;
+const ruxsat = async (S, tg, id) => ((await kitobOlinganmi(S, tg, id)) ? KITOB[id] : Math.min(BEPUL, KITOB[id]));
 const TTL = 3 * 3600e3,
   enc = new TextEncoder();
 async function sig(env, k, e) {
@@ -34,14 +38,23 @@ export const PUBLIC_VIDEO = {
     const e = now() + TTL;
     return { ok: 1, url: '/api?action=vid&k=' + k + '&e=' + e + '&s=' + (await sig(S.env, k, e)) };
   },
-  async 'web.kitob.url'(S, b) {
+  async 'web.kitob.och'(S, b) {
     const s = await webWho(S, b);
     if (!s?.tg) return { err: 'auth' };
-    const k = 'kitob/' + String(b.id || '');
-    if (!kitobmi(k)) return { err: 'k' };
+    const id = String(b.id || '');
+    if (!Object.hasOwn(KITOB, id)) return { err: 'k' };
     if (!S.env?.VID || !S.env?.TG_SECRET) return { err: 'off' };
-    const e = now() + TTL;
-    return { ok: 1, url: '/api?action=vid&k=' + encodeURIComponent(k) + '&e=' + e + '&s=' + (await sig(S.env, k, e)) };
+    const m = await ruxsat(S, s.tg, id),
+      e = now() + TTL;
+    return {
+      ok: 1,
+      n: KITOB[id],
+      m,
+      e,
+      s: await sig(S.env, 'kb:' + id + ':' + m, e),
+      belgi: String(s.tg).slice(-4),
+      narx: KITOB_NARX[id],
+    };
   },
 };
 
@@ -49,26 +62,17 @@ export async function vidServe(req, env, u) {
   const k = u.searchParams.get('k') || '',
     e = Number(u.searchParams.get('e')) || 0,
     s = u.searchParams.get('s') || '';
-  const pdf = kitobmi(k);
-  if (
-    (!KEYS.has(k) && !pdf) ||
-    !env.VID ||
-    !env.TG_SECRET ||
-    e < now() ||
-    e > now() + TTL + 6e4 ||
-    s !== (await sig(env, k, e))
-  )
+  if (!KEYS.has(k) || !env.VID || !env.TG_SECRET || e < now() || e > now() + TTL + 6e4 || s !== (await sig(env, k, e)))
     return new Response('forbidden', { status: 403 });
-  const o = await env.VID.get(k + (pdf ? '.pdf' : '.mp4'), { range: req.headers });
+  const o = await env.VID.get(k + '.mp4', { range: req.headers });
   if (!o) return new Response('not found', { status: 404 });
   const h = new Headers({
-    'Content-Type': pdf ? 'application/pdf' : 'video/mp4',
+    'Content-Type': 'video/mp4',
     'Accept-Ranges': 'bytes',
     'Cache-Control': 'private, max-age=3600',
     'X-Content-Type-Options': 'nosniff',
   });
   h.set('etag', o.httpEtag);
-  if (pdf) h.set('Content-Disposition', 'inline; filename="' + k.slice(6) + '.pdf"');
   const r = req.headers.has('range') ? o.range : null;
   if (!r) {
     h.set('Content-Length', String(o.size));
@@ -79,4 +83,35 @@ export async function vidServe(req, env, u) {
   h.set('Content-Range', 'bytes ' + off + '-' + (off + len - 1) + '/' + o.size);
   h.set('Content-Length', String(len));
   return new Response(o.body, { status: 206, headers: h });
+}
+
+/** Kitob sahifasi (rasm) — imzoli; yuklab olish uchun PDF yo'q, faqat bitta sahifa rasmi. */
+export async function kbServe(req, env, u) {
+  const id = u.searchParams.get('id') || '',
+    p = Number(u.searchParams.get('p')) || 0,
+    m = Number(u.searchParams.get('m')) || 0,
+    e = Number(u.searchParams.get('e')) || 0,
+    s = u.searchParams.get('s') || '';
+  if (
+    !Object.hasOwn(KITOB, id) ||
+    !env.VID ||
+    !env.TG_SECRET ||
+    p < 1 ||
+    p > m ||
+    m > KITOB[id] ||
+    e < now() ||
+    e > now() + TTL + 6e4
+  )
+    return new Response('forbidden', { status: 403 });
+  if (s !== (await sig(env, 'kb:' + id + ':' + m, e))) return new Response('forbidden', { status: 403 });
+  const o = await env.VID.get('kitob/' + id + '/' + p + '.jpg');
+  if (!o) return new Response('not found', { status: 404 });
+  return new Response(o.body, {
+    headers: {
+      'Content-Type': 'image/jpeg',
+      'Cache-Control': 'private, max-age=3600',
+      'X-Content-Type-Options': 'nosniff',
+      'Content-Disposition': 'inline',
+    },
+  });
 }

@@ -1,38 +1,37 @@
-// Kitoblar bloki (Bosh sahifa + Sertifikat): 3 ta muqova qatori. O'qish faqat ro'yxatdan o'tganlarga (11.12 qarori).
-// Bosilganda API imzoli havola beradi (web.kitob.url, 3 soat): saytda shu oynada, Telegram ichida tashqi brauzerda ochiladi.
-import { h } from '../core/dom.js';
-import { api, xatoMatni } from '../core/api.js';
-import { S, kirganmi } from '../core/sessiya.js';
+// Kitoblar bloki (Bosh sahifa va Sertifikat). 12.12 (Sultan): katta muqovalar emas — my.gov kabi ixcham ro'yxat:
+// kichik muqova + nom + narx; 12.12 13:49: «O'qish» va «Sotib olish» ikkalasi ko'rinsin; qatorni bosish — saytda o'qish, «Sotib olish» — o'qish oynasidagi to'lov qismiga (telefon va mini ilovada ham).
+import { h, son } from '../core/dom.js';
+import { kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
-import { tashqiOch, initData } from '../core/tg.js';
 import { KITOBLAR } from '../data/kitoblar.js';
 
-export function kitoblarBlok({ id = 'kitoblar', izoh = 'Sertifikatga tayyorlov uchun asosiy kitoblar' } = {}) {
+const manzil = (id, sotib) => {
+  const u = '/kitob/' + id + (sotib ? '#sotib' : '');
+  return kirganmi() ? u : '/kirish?qayt=' + encodeURIComponent(u);
+};
+
+export function kitoblarBlok({ id = 'kitoblar', izoh = null } = {}) {
   return h(
     'section.kitoblar',
     { id, 'aria-labelledby': id + '-s' },
-    h('div.kitoblar__bosh', h('h2.h3', { id: id + '-s' }, 'Kitoblar'), h('p.kichik', izoh)),
-    h('div.kitoblar__qator', ...KITOBLAR.map(kitob)),
+    h('div.kitoblar__bosh', h('h2.h3', { id: id + '-s' }, 'Kitoblar'), izoh ? h('p.kichik', izoh) : null),
+    h('div.ruyxat.kitob-ruyxat', ...KITOBLAR.map(kitob)),
   );
-}
-
-async function och(k, el) {
-  if (!kirganmi()) return bor('/kirish?qayt=' + encodeURIComponent(location.pathname));
-  const holat = el.querySelector('.kitob__holat');
-  holat.textContent = 'Ochilmoqda…';
-  const r = await api('web.kitob.url', { token: S.token, stok: S.stok || undefined, id: k.id });
-  if (!r.ok) return void (holat.textContent = r.err === 'auth' ? 'Qayta kiring' : xatoMatni(r.err));
-  holat.textContent = 'O‘qish';
-  if (initData()) tashqiOch(location.origin + r.url);
-  else location.assign(r.url);
 }
 
 function kitob(k) {
-  const el = h(
-    'button.kitob',
-    { type: 'button', onclick: () => och(k, el), 'aria-label': k.nom + (kirganmi() ? ' — o‘qish' : ' — kirib o‘qing') },
-    h('span.kitob__muqova', h('img', { src: k.muqova, alt: '', loading: 'lazy', width: 150, height: 212 })),
-    h('span.kitob__matn', h('strong', k.nom), h('span.kichik', k.izoh), h('span.kitob__holat', kirganmi() ? 'O‘qish' : 'Kirib o‘qing')),
+  return h(
+    'div.kitob-qator',
+    h(
+      'a.qator',
+      { href: manzil(k.id), onclick: e => (e.preventDefault(), bor(manzil(k.id))) },
+      h('img.kitob-qator__muqova', { src: k.muqova, alt: '', loading: 'lazy', decoding: 'async', width: 40, height: 56 }),
+      h('span.qator__matn', h('span.qator__nom', k.nom), h('span.qator__meta', h('span', k.izoh), h('span', son(k.pdf) + ' so‘mdan'))),
+    ),
+    h(
+      'div.kitob-qator__amal',
+      h('a.kitob-qator__oqish', { href: manzil(k.id), onclick: e => (e.preventDefault(), bor(manzil(k.id))) }, "O'qish"),
+      h('a.kitob-qator__sotib', { href: manzil(k.id, true), onclick: e => (e.preventDefault(), bor(manzil(k.id, true))) }, 'Sotib olish'),
+    ),
   );
-  return el;
 }
