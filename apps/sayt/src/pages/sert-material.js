@@ -150,11 +150,19 @@ async function qonun(id) {
       h(
         'div.ruyxat',
         n < 5
-          ? h('p.kichik', 'Bu qonun bo‘yicha test tez orada qo‘shiladi.')
+          ? h('p.kichik', 'Bu qonun bo‘yicha testlar tayyorlanmoqda — tayyor bo‘lishi bilan shu yerda chiqadi.')
           : qator({ url: '/imtihon/qonun?id=' + encodeURIComponent(q.id), nom: 'Test · ' + son(n) + ' savol', ikonka: 'vazifa', rang: '#C99400', vaqt: son(n) + ' daqiqa' }),
         n >= 5 &&
           qator({ url: '/sertifikat/oyin-tanla?id=' + encodeURIComponent(q.id), nom: "O'yin", ikonka: 'oyinlar', rang: '#6A3FB5', vaqt: '5 daqiqa' }),
-        q.lex && qator({ url: q.lex, nom: 'Rasmiy matn · lex.uz', ikonka: 'oyna', yangiOyna: true }),
+        // P47 (12.12): «O'qish» — Qonunchilik to'plamida shu hujjat (Premium; boshqalarga qulf)
+        qator({
+          url: S.premium || S.rol === 'admin' ? '/kitob/' + (q.n <= 17 ? 'qonunchilik-1' : 'qonunchilik-2') + '?q=' + q.n : '/tariflar',
+          nom: "O'qish",
+          izoh: 'Qonunchilik to‘plami, ' + (q.n <= 17 ? '1' : '2') + '-qism',
+          ikonka: 'maqola',
+          rang: '#0E7C66',
+          qulf: !(S.premium || S.rol === 'admin'),
+        }),
       ),
     ),
     !kirganmi() && kirishKerak('Natijani saqlash'),

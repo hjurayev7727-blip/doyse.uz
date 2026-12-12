@@ -186,12 +186,17 @@ function qonunVaraq(q, n) {
     'dialog.qv',
     { 'aria-label': q.nom },
     h('div.qv__bosh', h('span.qonun__n', String(q.n)), h('strong.qv__nom', q.nom), h('button.imt-yop', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop', { o: 20 }))),
-    h('p.kichik', son(n) + ' ta savol' + (q.best != null ? ' · eng yaxshi natija ' + q.best + '%' : '')),
+    h('p.kichik', n >= 5 ? son(n) + ' ta savol' + (q.best != null ? ' · eng yaxshi natija ' + q.best + '%' : '') : 'Testlar tez orada qo‘shiladi.'),
+    // P13 (12.12): testi yo'q qonun — «Tez orada» + tayyor bo'lganda xabar
+    n < 5 && h('button.btn.btn--oq.btn--keng', { type: 'button', onclick: e => ((e.currentTarget.disabled = true), (e.currentTarget.textContent = 'Tayyor bo‘lganda xabar beramiz ✓'), localStorage.setItem('dy_qx_' + q.id, '1')) }, 'Tayyor bo‘lganda xabar bering'),
     h(
       'div.qv__plitkalar',
-      plitka('/imtihon/qonun?id=' + id, 'vazifa', 'Test', son(n) + ' savol', '#C99400'),
-      plitka('/sertifikat/oyin-tanla?id=' + id, 'oyinlar', "O'yin", '6 xil o‘yin', '#6A3FB5'),
-      q.lex && plitka(q.lex, 'oyna', 'Lex.uz', 'rasmiy matn', '#2B6CB0', true),
+      n >= 5 && plitka('/imtihon/qonun?id=' + id, 'vazifa', 'Test', son(n) + ' savol', '#C99400'),
+      n >= 5 && plitka('/sertifikat/oyin-tanla?id=' + id, 'oyinlar', "O'yin", '6 xil o‘yin', '#6A3FB5'),
+      // P47: Lex.uz o'rniga — Qonunchilik to'plamida shu hujjat (Premium; boshqalarga qulf)
+      S.premium || S.rol === 'admin'
+        ? plitka('/kitob/' + (q.n <= 17 ? 'qonunchilik-1' : 'qonunchilik-2') + '?q=' + q.n, 'maqola', "O'qish", 'Qonunchilik to‘plami', '#0E7C66')
+        : plitka('/tariflar', 'qulf', "O'qish", 'Premium', '#8A8A8A'),
     ),
   );
   d.addEventListener('close', () => d.remove());
@@ -206,13 +211,13 @@ function qonunQator(q) {
   const n = savolSoni(q),
     bor = n >= 5;
   return h(
-    bor ? 'a.qator.qonun' : 'div.qator.qonun.qonun--yoq',
-    bor ? { href: '/sertifikat/qonun?id=' + encodeURIComponent(q.id), onclick: e => (e.preventDefault(), qonunVaraq(q, n)) } : { 'aria-disabled': 'true' },
+    bor ? 'a.qator.qonun' : 'button.qator.qonun.qonun--yoq',
+    bor ? { href: '/sertifikat/qonun?id=' + encodeURIComponent(q.id), onclick: e => (e.preventDefault(), qonunVaraq(q, n)) } : { type: 'button', onclick: () => qonunVaraq(q, n) },
     h('span.qonun__n', String(q.n)),
     h(
       'span.qator__matn',
       h('span.qator__nom', q.nom),
-      h('span.qator__meta', bor ? [h('span', son(n) + ' ta savol'), q.best != null ? h('span', 'eng yaxshi: ' + q.best + '%') : h('span', 'hali ishlanmagan')] : h('span', 'Tez orada')),
+      h('span.qator__meta', bor ? [h('span', son(n) + ' ta savol'), q.best != null ? h('span.bajarildi', '✓ eng yaxshi: ' + q.best + '%') : h('span', 'hali ishlanmagan')] : h('span', 'Tez orada')),
       bor && q.best != null && progress(q.best, 100, { nom: q.nom + ' natijasi' }),
     ),
     bor ? ikon('ong', { o: 18, sinf: 'qator__strelka' }) : null,

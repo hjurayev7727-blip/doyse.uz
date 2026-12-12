@@ -467,3 +467,5 @@
 .sert-grafik__bar.yaxshi { background: #2f9e5a; }
 .sert-grafik__bar.orta { background: var(--sariq); }
 .sert-grafik__bar.past { background: #d9534f; }
+.qator__meta .bajarildi { color: #2f9e5a; font-weight: 600; }
+button.qator.qonun--yoq { width: 100%; text-align: left; font: inherit; color: inherit; background: none; cursor: pointer; }

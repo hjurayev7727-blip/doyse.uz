@@ -17,16 +17,21 @@ const belgiFon = matn => {
   return `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
 };
 
-export default async function kitobSahifa({ p }) {
+export default async function kitobSahifa({ p, query }) {
   const k = KITOBLAR.find(x => x.id === p.id);
   if (!k) return (await import('./topilmadi.js')).default();
   if (!kirganmi()) return { title: k.nom, node: h('div.sahifa', kirishKerak('Kitobni o‘qish')) };
-  const r = await api('web.kitob.och', { token: S.token, stok: S.stok || undefined, id: k.id });
+  // P47 (12.12): ?q=N — qonun varag'idagi «O'qish»: shu hujjat sahifalari (Premium)
+  const qn = Number(query?.get('q')) || undefined;
+  const r = await api('web.kitob.och', { token: S.token, stok: S.stok || undefined, id: k.id, qonun: qn });
+  if (r.err === 'premium')
+    return { title: k.nom, node: h('div.sahifa', bosh({ ikonka: 'qulf', nom: 'Premium uchun', matn: 'Qonun matnini Qonunchilik to‘plamida o‘qish — Premium obunachilar uchun.', amal: h('a.btn.btn--sariq', { href: '/tariflar' }, 'Premium olish') })) };
   if (!r.ok) return { title: k.nom, node: h('div.sahifa', bosh({ ikonka: 'fanlar', nom: 'Kitob ochilmadi', matn: xatoMatni(r.err) })) };
 
-  const url = n => `/api?action=kb&id=${encodeURIComponent(k.id)}&p=${n}&m=${r.m}&e=${r.e}&s=${r.s}`;
+  const A = r.a || 1;
+  const url = n => `/api?action=kb&id=${encodeURIComponent(k.id)}&p=${n}&m=${r.m}${A > 1 ? '&a=' + A : ''}&e=${r.e}&s=${r.s}`;
   const belgi = [S.ism || 'Doyse', 'ID …' + (r.belgi || ''), 'doyse.uz'].join(' · ');
-  const hozir = h('span.kb-hozir', '1');
+  const hozir = h('span.kb-hozir', String(r.a || 1));
   const sahifalar = h('div.kb-sahifalar', { style: { '--belgi': belgiFon(belgi) } });
   const kuz = new IntersectionObserver(
     L => {
@@ -40,7 +45,7 @@ export default async function kitobSahifa({ p }) {
     },
     { rootMargin: '800px 0px', threshold: [0, 0.3] },
   );
-  for (let n = 1; n <= r.m; n++) {
+  for (let n = A; n <= r.m; n++) {
     const s = h(
       'figure.kb-sahifa',
       { 'data-n': n, 'aria-label': n + '-bet' },
@@ -51,7 +56,7 @@ export default async function kitobSahifa({ p }) {
     sahifalar.append(s);
   }
   const tolandi = new URLSearchParams(location.search).has('paid');
-  if (r.m < r.n)
+  if (r.m < r.n && A === 1)
     sahifalar.append(
       h(
         'div.karta.kb-davomi',
@@ -66,7 +71,7 @@ export default async function kitobSahifa({ p }) {
     sahifalar.prepend(h('div.karta.kb-davomi', h('strong', 'Bosma buyurtma qabul qilindi'), h('p', 'To‘lov tasdiqlangach buyurtma sizning manzilingizga yuboriladi. Telegramga ham xabar keladi.')));
 
   const otish = n => {
-    const t = sahifalar.querySelector(`[data-n="${Math.min(Math.max(1, n), r.m)}"]`);
+    const t = sahifalar.querySelector(`[data-n="${Math.min(Math.max(A, n), r.m)}"]`);
     t?.scrollIntoView({ block: 'start' });
   };
   const sahifaKirit = h('input.kiritma.kb-kirit', { type: 'number', min: 1, max: r.m, inputmode: 'numeric', 'aria-label': 'Sahifaga o‘tish', placeholder: 'Bet', onchange: e => otish(+e.target.value) });
