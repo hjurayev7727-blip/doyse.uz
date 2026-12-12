@@ -516,3 +516,9 @@
   .sahifa.uy > .uy-progress { grid-template-columns: repeat(2, 1fr); row-gap: 16px; }
   .sahifa.uy > .uy-kanal .uy-kanal__ichi { grid-template-columns: 1fr; }
 }
+@media (max-width: 1023px) {
+  .uy-hero.uy-hero--oq { background: var(--oq, #fff); padding-top: 16px; padding-bottom: 18px; max-height: none; border: 0; border-bottom: 1px solid var(--chiziq, #eee); }
+  .uy-hero--oq .uy-hero__ust { display: flex; align-items: center; gap: 12px; }
+  .uy-hero--oq .uy-hero__salom { flex: 1; min-width: 0; }
+  .uy-hero--oq .uy-hero__kichik { display: none; }
+}
