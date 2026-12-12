@@ -12,6 +12,7 @@ import { h, mount } from './core/dom.js';
 import { yol, boshla, bor } from './core/router.js';
 import { S, kuzat, yuklash, tayyorKut } from './core/sessiya.js';
 import { tgBoshlash, orqagaTugma } from './core/tg.js';
+import { ota } from './core/orqaga.js';
 import { qobiqYasash, qobiqYangila, foydalanuvchi } from './ui/qobiq.js';
 import { xato, skelet } from './ui/komponent.js';
 import { kirishgaQaytish } from './pages/kirish.js';
@@ -100,7 +101,7 @@ async function chiz(r) {
   const meniki = ++navbat;
   qobiqYangila(r.path);
   document.documentElement.classList.toggle('toliq-ekran', !!r.y?.toliq); // N4: test/o'yin — menyusiz
-  orqagaTugma(!!r.y?.ichki, () => history.back());
+  orqagaTugma(ota(r.path), !!r.y?.toliq); // K3: Telegram «Orqaga» ham saytdagi strelka bilan bir xil ishlaydi
   const yukla = r.y ? r.y.yukla : P.topilmadi;
   asosiy.setAttribute('aria-busy', 'true');
   if (!asosiy.firstChild || asosiy.dataset.yol !== r.path) mount(asosiy, h('div.sahifa', skelet('karta', 3)));
@@ -120,7 +121,8 @@ async function chiz(r) {
     asosiy.classList.add('kirdi');
     const nishon = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (nishon) nishon.closest('section')?.scrollIntoView({ block: 'start' }) ?? nishon.scrollIntoView();
-    else if (!history.state?.saqla) scrollTo({ top: 0 });
+    else if (r.pop && history.state?.y != null) requestAnimationFrame(() => scrollTo({ top: history.state.y })); // K17
+    else scrollTo({ top: 0 });
   } catch (e) {
     console.error(e);
     if (meniki === navbat) mount(asosiy, xato(navigator.onLine ? 'srv' : 'net', () => chiz(r)));

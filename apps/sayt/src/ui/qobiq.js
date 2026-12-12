@@ -9,8 +9,10 @@ import { api } from '../core/api.js';
 import { S, kirganmi, chiqish, kuzat } from '../core/sessiya.js';
 import { ikon } from './ikon.js';
 import { PANEL, TABLAR, KABINET, kabUrl, faolmi } from './nav.js';
+import { ota, otaNomi, orqagaQayt } from '../core/orqaga.js';
 
 let el = {};
+const tabJoy = {}; // K5: tab → oxirgi sahifa
 const K_MENYU = 'dy_menyu'; // 'yigiq' | 'ochiq' (kompyuterda foydalanuvchi tanlovi)
 const ol = k => {
   try {
@@ -36,6 +38,8 @@ export function qobiqYasash(ildiz) {
   const yuqori = h(
     'header.yuqori.shisha',
     h('a.ibtn.yuqori__menyu', { href: '/hammasi', 'aria-label': 'Barcha xizmatlar' }, ikon('menyu')),
+    // K1/K6: ichki sahifada tepada chapda «← Ota bo'lim» (telefonda logotip o'rnida)
+    (el.orqaga = h('a.yuqori__orqaga', { href: '/', hidden: true, onclick: e => (e.preventDefault(), orqagaQayt()) }, ikon('chap', { o: 22 }), h('span'))),
     h('a.logo.yuqori__logo', { href: '/', 'aria-label': 'Doyse — bosh sahifa' }, logo(32), h('span.logo__soz', 'doyse', h('span.logo__uz', '.uz'))),
     qidiruv,
     h('span.yuqori__bosh'),
@@ -119,6 +123,14 @@ function guruh(g) {
 /** Sahifa almashganda: faol band, menyu qulflari, bosh sahifa rejimi. */
 export function qobiqYangila(path) {
   document.body.classList.toggle('uy-sahifa', path === '/');
+  const o = ota(path);
+  el.orqaga.hidden = !o;
+  document.body.classList.toggle('ichkarida', !!o);
+  if (o) {
+    el.orqaga.href = o;
+    el.orqaga.lastChild.textContent = otaNomi(o);
+    el.orqaga.setAttribute('aria-label', 'Orqaga: ' + otaNomi(o));
+  }
   avatarYop();
   if (vaqtinchaOchiq) ((vaqtinchaOchiq = false), menyuHolat());
   for (const a of el.panel.querySelectorAll('.band')) {
@@ -127,9 +139,13 @@ export function qobiqYangila(path) {
     faol ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
     a.classList.toggle('qulfli', a.dataset.ruxsat === 'ustoz' && !S.ustoz && S.rol !== 'admin');
   }
+  // K5: har tab oxirgi ochilgan joyini eslaydi; faol tabni yana bosish — bo'lim boshiga
+  const joy = TABLAR.find(x => x.mos(path));
+  if (joy) tabJoy[joy.url] = path + location.search;
   for (const a of el.tablar.querySelectorAll('.tab')) {
     const t = TABLAR.find(x => x.url === a.dataset.url);
     const faol = t.mos(path);
+    a.href = faol ? t.url : tabJoy[t.url] || t.url;
     a.classList.toggle('faol', faol);
     faol ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
   }
