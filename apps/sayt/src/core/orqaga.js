@@ -75,10 +75,31 @@ export function orqagaQayt() {
   bor(o || '/', { almashtir: true });
 }
 
-/** K8: test yoki o'yin o'rtasida chiqishdan oldin so'rash (Telegram ichida — Telegram oynasi). */
-export function chiqishSora(ok) {
-  const WA = window.Telegram?.WebApp;
-  const matn = 'Chiqasizmi? Shu urinish yakunlanmaydi.';
-  if (WA?.showConfirm && WA.initData) return WA.showConfirm(matn, h => h && ok());
-  if (window.confirm(matn)) ok();
+/** K8 + P52 (12.12): test yoki o'yin o'rtasida chiqishdan oldin so'rash — bitta oyna: «Davom etish» (asosiy, sariq), «Chiqish» (kulrang). */
+export function chiqishSora(ok, { sarlavha = 'Testdan chiqasizmi?', matn = 'Shu urinish yakunlanmaydi.' } = {}) {
+  document.querySelector('dialog.chiqish-oyna')?.remove();
+  const d = document.createElement('dialog');
+  d.className = 'chiqish-oyna imt-tasdiq';
+  d.setAttribute('aria-label', sarlavha);
+  const t = (cls, txt, f) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'btn ' + cls;
+    b.textContent = txt;
+    b.onclick = f;
+    return b;
+  };
+  const h2 = document.createElement('h2');
+  h2.className = 'h3';
+  h2.textContent = sarlavha;
+  const p = document.createElement('p');
+  p.textContent = matn;
+  const amal = document.createElement('div');
+  amal.className = 'imt-tasdiq__amal';
+  amal.append(t('btn--kulrang', 'Chiqish', () => (d.close(), d.remove(), ok())), t('btn--sariq', 'Davom etish', () => (d.close(), d.remove())));
+  d.append(h2, p, amal);
+  d.addEventListener('cancel', () => d.remove());
+  document.body.append(d);
+  d.showModal();
+  amal.lastChild.focus();
 }

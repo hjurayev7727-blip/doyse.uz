@@ -57,7 +57,14 @@ export async function yuklash() {
     if (r.token) tokenQoy(r.token);
   }
   if (!S.token) return tugat();
-  const f = await api('web.fans', { token: S.token });
+  // P3 (12.12): token bor — tarmoq xatosida darhol «mehmon» ko'rsatilmaydi: 3 marta qayta urinadi, shu payt skelet turadi
+  let f = await api('web.fans', { token: S.token });
+  for (const ms of [600, 1500, 3000]) {
+    if (!f.err || f.err === 'auth') break;
+    await new Promise(r => setTimeout(r, ms));
+    f = await api('web.fans', { token: S.token });
+  }
+  S.tarmoqXato = !!f.err && f.err !== 'auth';
   if (f.err === 'auth') {
     tokenQoy(null);
     return tugat();

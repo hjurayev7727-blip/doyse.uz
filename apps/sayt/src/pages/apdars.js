@@ -11,6 +11,17 @@ import { bor } from '../core/router.js';
 import { sarlavha, bosh, tugma, xato, kirishKerak } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { ushlab } from '../core/harakat.js';
+import { statistika } from '../core/malumot.js';
+
+// P4 (12.12): imtihon sanasi bitta joyda (admin «exam.set» → STATS.exam); tarif nomidagi «(23-dekabrgacha)» shu sanadan yoziladi
+const OY = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
+let EXAM = '';
+statistika().then(s => (EXAM = s?.exam || '')).catch(() => {});
+const tarifNom = t => {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(EXAM);
+  const yangi = m ? `(${+m[3]}-${OY[+m[2] - 1]}gacha)` : '';
+  return String(t || '').replace(/\s*\(\d{1,2}-[a-z‘’']+gacha\)/i, yangi ? ' ' + yangi : '');
+};
 
 const ap = (x, o = {}) => api('web.aplus', { token: S.token, x, ...o });
 const YOL = [{ nom: 'Dars', url: '/dars' }];
@@ -436,7 +447,7 @@ async function yozilish() {
           'div.ap-tarif',
           O.map(x => {
             const off = Math.round(chegirma(x) * 100);
-            return h('button.karta', { type: 'button', 'aria-pressed': String(x.code === o?.code), onclick: () => ((st.o = x.code), chiz()) }, h('small', x.title + (eng && x.code === eng.code && off ? ' · eng foydali' : '')), h('strong', som(x.price_uzs)), x.list_price_uzs ? h('span.kichik', h('s', som(x.list_price_uzs)), ' −' + off + '%') : null);
+            return h('button.karta', { type: 'button', 'aria-pressed': String(x.code === o?.code), onclick: () => ((st.o = x.code), chiz()) }, h('small', tarifNom(x.title) + (eng && x.code === eng.code && off ? ' · eng foydali' : '')), h('strong', som(x.price_uzs)), x.list_price_uzs ? h('span.kichik', h('s', som(x.list_price_uzs)), ' −' + off + '%') : null);
           }),
         ),
         J.credit ? h('p.kichik', 'Premium qoldig‘ingiz (' + som(J.credit) + ') narxdan ayirilgan.') : null,

@@ -51,6 +51,13 @@
 .btn--oq:hover {
   background: var(--yuza-2);
 }
+.btn--kulrang {
+  background: var(--yuza-2);
+  color: var(--matn-2, var(--matn));
+}
+.btn--kulrang:hover {
+  background: var(--chiziq);
+}
 .btn--shaffof {
   background: transparent;
   color: var(--matn);

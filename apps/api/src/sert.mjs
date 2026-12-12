@@ -236,7 +236,8 @@ export const PUBLIC_SERT = {
     else {
       Q = await qonunOf(S, b.qonun);
       if (!Q) return { err: 'qonun' };
-      parts = await Promise.all([pick('y', MAVZU.y, Q.id), pick('o', MAVZU.o, Q.id)]);
+      // P49/P50 (12.12): mashq rejimi — faqat variantli savollar, taymersiz, javob darhol (sert.check)
+      parts = b.mashq ? [await pick('y', MAVZU.y, Q.id)] : await Promise.all([pick('y', MAVZU.y, Q.id), pick('o', MAVZU.o, Q.id)]);
     }
     const L = parts.flat();
     if (rasmiy ? parts.some((p, i) => p.length < [RASMIY.y1, RASMIY.y2, RASMIY.o][i]) : L.length < 5)
@@ -247,7 +248,7 @@ export const PUBLIC_SERT = {
     });
     const id = crypto.randomUUID(),
       who = await webWho(S, b),
-      vaqt = rasmiy ? RASMIY.vaqt : L.length * MAVZU.soniya;
+      vaqt = rasmiy ? RASMIY.vaqt : b.mashq ? 0 : L.length * MAVZU.soniya;
     await S.db
       .prepare(
         'INSERT INTO sert_urinish (id, tg, tur, qonun, savollar, jami, vaqt, ts) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
@@ -272,14 +273,80 @@ export const PUBLIC_SERT = {
     };
   },
 
+  // P50/P51 (12.12): mashqda bitta savolni darhol tekshirish; javob urinishga yoziladi (chiqib ketsa ham saqlanadi)
+  async 'sert.check'(S, b) {
+    const U = await S.db.prepare('SELECT * FROM sert_urinish WHERE id = ?').bind(str(b.id, 40)).first();
+    if (!U) return { err: 'id' };
+    if (U.tugadi) return { err: 'done' };
+    const who = await webWho(S, b);
+    if (U.tg && U.tg !== who?.tg) return { err: 'auth' };
+    const L = J(U.savollar, []),
+      i = Number(b.i);
+    if (!Number.isInteger(i) || i < 0 || i >= L.length) return { err: 'i' };
+    const [sid, ix] = L[i];
+    const r = await S.db.prepare('SELECT id, tur, o, c, e, modda FROM sert_savol WHERE id = ?').bind(sid).first();
+    if (!r || r.tur === 'o') return { err: 'i' };
+    const o = J(r.o, []),
+      j = Number.isInteger(b.a) ? b.a : -1,
+      c = ix ? ix.indexOf(r.c) : r.c;
+    const A = J(U.javoblar, []) || [];
+    A[i] = j;
+    await S.db.prepare('UPDATE sert_urinish SET javoblar = ? WHERE id = ? AND tugadi IS NULL').bind(JSON.stringify(A), U.id).run();
+    return { ok: j === c ? 1 : 0, c, javob: o[r.c] || '', e: r.e || '', s: r.modda || '' };
+  },
+
+  // P51: tugallanmagan mashqni davom ettirish — savollar (o'sha tartibda) va berilgan javoblar
+  async 'sert.resume'(S, b) {
+    const U = await S.db.prepare('SELECT * FROM sert_urinish WHERE id = ?').bind(str(b.id, 40)).first();
+    if (!U || U.tugadi) return { err: 'id' };
+    const who = await webWho(S, b);
+    if (U.tg && U.tg !== who?.tg) return { err: 'auth' };
+    const L = J(U.savollar, []);
+    const ids = L.map(x => x[0]);
+    if (!ids.length) return { err: 'id' };
+    const R = await S.db
+      .prepare(`SELECT id, tur, q, o, c FROM sert_savol WHERE id IN (${ids.map(() => '?').join(',')})`)
+      .bind(...ids)
+      .all();
+    const by = new Map((R.results || []).map(r => [r.id, r]));
+    const Q = U.qonun ? await qonunOf(S, U.qonun) : null;
+    const A0 = J(U.javoblar, []) || [];
+    // javob berilganlar uchun faqat to'g'ri/xato belgisi (javob berilmaganlarning to'g'ri javobi oshkor qilinmaydi)
+    const oklar = L.map(([sid, ix], i) => {
+      const r = by.get(sid);
+      return A0[i] == null || !r ? null : (ix ? ix.indexOf(r.c) : r.c) === A0[i] ? 1 : 0;
+    });
+    return {
+      ok: 1,
+      id: U.id,
+      vaqt: U.vaqt,
+      title: Q?.nom || 'Test',
+      javoblar: A0,
+      oklar,
+      savollar: L.map(([sid, ix], i) => {
+        const r = by.get(sid) || { tur: 'y1', q: '', o: null },
+          o = J(r.o, null);
+        return { i, tur: r.tur, q: r.q, o: o ? (ix ? ix.map(k => o[k]) : o) : null };
+      }),
+    };
+  },
+
   async 'sert.finish'(S, b) {
     const U = await S.db.prepare('SELECT * FROM sert_urinish WHERE id = ?').bind(str(b.id, 40)).first();
     if (!U) return { err: 'id' };
     if (U.tugadi) return { ok: 1, ...J(U.natija, {}), takror: 1 };
     const who = await webWho(S, b);
     if (U.tg && U.tg !== who?.tg) return { err: 'auth' };
-    const L = J(U.savollar, []),
+    let L = J(U.savollar, []),
       A = Array.isArray(b.javoblar) ? b.javoblar.slice(0, L.length) : [];
+    // P49 (12.12): mashq bloklari — faqat javob berilgan savollar hisoblanadi (serverda saqlangan javoblar ham olinadi)
+    if (b.qism) {
+      const saqlangan = J(U.javoblar, []) || [];
+      const M = L.map((x, i) => [x, A[i] ?? saqlangan[i]]).filter(([, a]) => a != null && a !== -2);
+      L = M.map(x => x[0]);
+      A = M.map(x => x[1]);
+      if (!L.length) return { err: 'bosh' };
+    }
     const ids = L.map(x => x[0]);
     const R = await S.db
       .prepare(`SELECT id, tur, q, o, c, javob, e, modda FROM sert_savol WHERE id IN (${ids.map(() => '?').join(',')})`)
@@ -321,7 +388,7 @@ export const PUBLIC_SERT = {
       t.jami++;
       if (x.ok) t.togri++;
     }
-    const natija = { togri, jami: L.length, tur, res, kech: Date.now() - U.ts > (U.vaqt + 60) * 1000 ? 1 : 0 };
+    const natija = { togri, jami: L.length, tur, res, kech: U.vaqt && Date.now() - U.ts > (U.vaqt + 60) * 1000 ? 1 : 0 };
     const up = await S.db
       .prepare(
         'UPDATE sert_urinish SET javoblar = ?, natija = ?, togri = ?, tugadi = ? WHERE id = ? AND tugadi IS NULL',

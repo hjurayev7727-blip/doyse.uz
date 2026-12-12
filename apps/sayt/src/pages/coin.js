@@ -58,15 +58,17 @@ export default async function coin({ p = {} }) {
   const [shop, uy] = await Promise.all([api('y9.shop', { stok: S.stok }), api('v33.home', { stok: S.stok })]);
   if (shop.err && uy.err) return { title: 'Doyse coin', node: h('div.sahifa', sarlavha({ yol, nom: 'Doyse coin' }), xato(shop.err)) };
   if (uy.ok) S.uy = uy;
-  const D = { shop, uy: uy.ok ? uy : S.uy || {}, bal: shop.yb ?? uy.coins ?? S.tanga };
+  // P1 (12.12): bitta server balansi — hamma joyda v33.home coins (sarlavha bilan bir xil manba)
+  const D = { shop, uy: uy.ok ? uy : S.uy || {}, bal: uy.coins ?? shop.yb ?? S.tanga };
   if (D.bal !== S.tanga) coinYangila(D.bal);
   const ichi = h('div.coin-ichi');
   const qayta = async () => {
     const [a, b] = await Promise.all([api('y9.shop', { stok: S.stok }), api('v33.home', { stok: S.stok })]);
     if (a.ok) D.shop = a;
     if (b.ok) D.uy = S.uy = b;
-    D.bal = a.yb ?? b.coins ?? D.bal;
+    D.bal = b.coins ?? a.yb ?? D.bal;
     balansEl.textContent = son(D.bal);
+    if (D.bal !== S.tanga) coinYangila(D.bal);
     return D;
   };
   const balansEl = h('strong.coin-hero__son', { 'data-sanoq': '' }, son(D.bal));
@@ -220,8 +222,7 @@ const QISM = {
       const r = await api('y9.gift', { stok: S.stok, n, ...arg });
       if (r.err) return (holat.textContent = ERR[r.err] || 'Yuborilmadi');
       holat.textContent = `${r.to} ga ${r.sent} coin yuborildi`;
-      coinYangila(r.coin);
-      qayta();
+      await qayta();
     };
     const dostQator = d => {
       const holat = h('small.kichik');
@@ -264,7 +265,6 @@ const QISM = {
       const r = x.tur === 'sovga' ? await api('y9.buy', { stok: S.stok, id: x.id }) : await api('shop.buy', { stok: S.stok, id: x.id });
       btn.disabled = false;
       if (r.err) return xatoAyt(r);
-      coinYangila(r.coins ?? r.yb ?? D.bal - x.narx);
       xabarnoma(x.tur === 'sovga' ? 'Buyurtma qabul qilindi — Sovg‘alar bo‘limida kuzating' : x.n + ' — sizniki!', 'ok');
       await qayta();
       mount(btn.closest('.coin-ichi'), await QISM.shop(D, qayta));
@@ -316,7 +316,6 @@ const QISM = {
       if (q.err) return xatoAyt(q);
       xabarnoma(x.n + ' — sizniki!', 'ok');
       await qayta();
-      coinYangila(D.bal);
       chiz(e.target);
     };
     const ol_ = async (x, e) => {
@@ -375,7 +374,6 @@ const QISM = {
                 if (q.err) return xabarnoma(q.err === 'low' ? `Kamida ${son(q.min)} coin` : ERR[q.err] || 'Stavka qabul qilinmadi', 'xato');
                 xabarnoma('Stavka qabul qilindi', 'ok');
                 await qayta();
-                coinYangila(D.bal);
                 chiz(e.target);
               },
             },

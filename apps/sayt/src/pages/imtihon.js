@@ -8,6 +8,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { orqagaQayt } from '../core/orqaga.js';
 
 const TUR_NOM = { y1: 'Bir javobli', y2: 'Murakkab', o: 'Ochiq javob' };
 const XATO = {
@@ -33,6 +34,8 @@ export default async function imtihon({ p, query }) {
   const nom = { sinov: 'Rasmiy formatdagi sinov', qonun: 'Qonun bo‘yicha test', chempionat: 'Sertifikat chempionati', fan: 'Fan imtihoni' }[tur];
   if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), kirishKerak('Testni boshlash')) };
   if (tur === 'fan') return fanImtihon(nom);
+  // P48–P54 (12.12): qonun testi — mashq ekrani (taymersiz, javob darhol, 20 talik bloklar, davom ettirish)
+  if (tur === 'qonun') return (await import('./mashq.js')).default({ p: { rejim: 'qonun' }, query });
   const body = { token: S.token };
   if (tur === 'sinov') body.tur = 'rasmiy';
   else if (tur === 'chempionat') body.tur = 'chemp';
@@ -247,16 +250,17 @@ function testEkran(t, tur) {
       h('p', 'Javoblaringiz saqlanmaydi va natija hisoblanmaydi.'),
       h(
         'div.imt-tasdiq__amal',
-        tugma('Qolish', { tur: 'oq', onclick: () => tasdiq.close() }),
         tugma('Chiqish', {
+          tur: 'kulrang',
           onclick: () => {
             tasdiq.close();
             yuborildi = true;
             clearInterval(taymer);
             removeEventListener('beforeunload', chiqish);
-            bor('/sertifikat');
+            orqagaQayt();
           },
         }),
+        tugma('Davom etish', { onclick: () => tasdiq.close() }),
       ),
     );
     tasdiq.showModal();

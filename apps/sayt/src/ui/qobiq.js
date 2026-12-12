@@ -156,7 +156,7 @@ export function qobiqYangila(path) {
 /* ---------- foydalanuvchi: coin, avatar, avatar menyusi ---------- */
 export function foydalanuvchi() {
   if (!el.foyd) return;
-  if (!S.tayyor) {
+  if (!S.tayyor || (S.token && S.tarmoqXato && !kirganmi())) {
     el.coin.hidden = true;
     return mount(el.foyd, h('span.skelet.skelet--doira'));
   }
