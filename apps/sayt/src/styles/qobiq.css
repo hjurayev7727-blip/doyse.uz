@@ -886,3 +886,8 @@
   font-weight: 600;
   text-decoration: none;
 }
+/* P33: yashirilgan sarlavha tugmalari (qo'ng'iroqcha va h.k.) haqiqatan yashirinsin — .ibtn display'i [hidden] ni bosib ketardi */
+.ibtn[hidden],
+.coin[hidden] {
+  display: none !important;
+}
