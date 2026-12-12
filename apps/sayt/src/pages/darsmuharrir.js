@@ -63,7 +63,17 @@ async function yangi(q) {
   const set = q.get('set') || '';
   const goal = q.get('ai') || '';
   const el = q.get('el') || '';
-  const kut = h('div.sahifa', sarlavha({ yol: YOL, nom: "Dars yig'ilmoqda" }), h('div.dm-yuk', h('span.dm-aylana'), h('p', goal ? 'AI dars rejasini tuzmoqda, 10–30 soniya…' : 'Mavzu bazasidan savollar, kazus va o‘yinlar olinmoqda…')));
+  // S17 (12.12): AI ishlayotganda qadamlar ko'rinadi (bo'sh aylana o'rniga)
+  const QADAM = goal ? ['Mavzu o‘rganilmoqda', 'Dars maqsadi yozilmoqda', 'Bosqichlar tuzilmoqda', 'Savollar bazadan tanlanmoqda', 'O‘yinlar joylanmoqda', 'Dars saqlanmoqda'] : ['Savollar olinmoqda', 'Kazus va o‘yinlar tanlanmoqda', 'Dars saqlanmoqda'];
+  const qadamlar = h('ol.dm-qadamlar', ...QADAM.map((t, i) => h('li', { class: i ? '' : 'faol' }, h('span.dm-qadamlar__b'), t)));
+  let qi = 0;
+  const qt = setInterval(() => {
+    if (!qadamlar.isConnected && qi) return clearInterval(qt);
+    if (qi >= QADAM.length - 2) return;
+    qadamlar.children[qi].className = 'tayyor';
+    qadamlar.children[++qi].className = 'faol';
+  }, goal ? 3500 : 900);
+  const kut = h('div.sahifa', sarlavha({ yol: YOL, nom: "Dars yig'ilmoqda" }), h('div.dm-yuk', h('span.dm-aylana'), qadamlar));
   const qayt = (nom, matn, ...t) => kut.replaceChildren(sarlavha({ yol: YOL, nom }), xabarnoma(matn, 'xato'), h('div.qator-amal', ...t, tugma('Studiyaga qaytish', { href: '/studiya#st-gen', tur: 'oq' })));
   (async () => {
     let l;
@@ -71,7 +81,7 @@ async function yangi(q) {
     else {
       let sgAI, nom;
       if (goal) {
-        const a = await api('web.dars.ai', { token: S.token, goal, title: q.get('mavzu') || '' });
+        const a = await api('web.dars.ai', { token: S.token, goal: goal === '-' ? '' : goal, title: q.get('mavzu') || '', dur: Number(q.get('dur')) || 80 });
         if (a.err) return qayt('AI dars tuzilmadi', AI_XATO[a.err] || xm(a.err), a.err === 'coins' ? tugma('Coin olish', { href: '/coin/olish' }) : tugma('Shablondan yig‘ish', { href: '/studiya/dars/yangi?set=' + encodeURIComponent(set) + '&tpl=toliq' }));
         if (a.paid) coinYangila(Math.max(0, (S.tanga || 0) - a.paid));
         sgAI = a.sg;
@@ -255,6 +265,9 @@ const MAZMUN = {
       }),
     ),
   ],
+  // S19 (12.12): qoidalar bosqichi — o'z matnini yozish mumkin (bo'sh bo'lsa mavzu bazasidan)
+  notes: (s, saqla) => [maydon('O‘z qoidalaringiz (har qatorda bittasi, ixtiyoriy)', h('textarea.kiritma', { rows: 5, maxlength: 2000, value: s.txt || '', placeholder: 'Bo‘sh qolsa — mavzu bazasidan 10 ta qoida', oninput: e => ((s.txt = e.target.value.trim() || undefined), saqla()) }))],
+  uy: (s, saqla) => [maydon('Topshiriq izohi (ixtiyoriy)', h('textarea.kiritma', { rows: 3, maxlength: 600, value: s.txt || '', placeholder: 'Masalan: 2-kazusni yeching va javobni yozma topshiring', oninput: e => ((s.txt = e.target.value.trim() || undefined), saqla()) }))],
   ochiq: (s, saqla) => [maydon('Savol', kir(s, 'q', saqla, { ph: 'Masalan: Sudlanuvchining harakatida qasd bormi? Asoslang.' }))],
   bulut: (s, saqla) => [maydon('Savol', kir(s, 'q', saqla, { ph: 'Masalan: «Adolat» so‘zini bir so‘z bilan izohlang' }))],
   ovoz: (s, saqla) => [

@@ -397,3 +397,59 @@
 .g-usta .g-variant {
   min-height: 56px;
 }
+
+.g-dur {
+  display: flex;
+  gap: 8px;
+}
+.g-dur .chip[aria-checked='true'] {
+  background: var(--sariq);
+  border-color: var(--sariq);
+  color: var(--ustida-sariq);
+}
+
+/* S24/S25 (12.12): Ishlarim — bitta ro'yxat */
+.ish-bosh {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.ish-filtr {
+  display: flex;
+  gap: 8px;
+}
+.ish-filtr .chip[aria-checked='true'] {
+  background: var(--sariq);
+  border-color: var(--sariq);
+  color: var(--ustida-sariq);
+}
+.ish-teg {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--sariq-och);
+  color: var(--diqqat);
+}
+.ish-teg[data-tur='oyin'] {
+  background: #e7f0ff;
+  color: #1f4ea8;
+}
+.ish-amal {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+@media (max-width: 599px) {
+  .ish-qator {
+    flex-wrap: wrap;
+  }
+  .ish-amal {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}

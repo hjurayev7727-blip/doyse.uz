@@ -472,8 +472,11 @@ export const PUBLIC_DARS = {
     const env = S.env || {};
     if (env.AI_ON !== '1' || (!env.ANTHROPIC_API_KEY && !(env.AI_MOCK === '1' && env.APP_URL !== 'https://doyse.uz')))
       return { err: 'off' };
-    const goal = str(b.goal, 400);
-    if (goal.length < 10) return { err: 'goal' };
+    // S16 (12.12): maqsad ixtiyoriy — yozilmasa mavzudan o'zi tuziladi. S18: davomiylik 45 yoki 80 daqiqa
+    const dur = Number(b.dur) === 45 ? 45 : 80;
+    let goal = str(b.goal, 400).trim();
+    if (goal.length < 10)
+      goal = `${str(b.title, 120) || 'Mavzu'} bo‘yicha asosiy tushunchalarni o‘zlashtirish va kazusda qo‘llay olish`;
     // 12.12 (Sultan, J20): oddiy foydalanuvchi uchun AI dars — 100 coin; Premium va ustozlarga bepul; AI xato bersa coin qaytadi
     const payPk = r.O?.oddiy && !(await ugPremium(S, r.s.tg)) ? r.s.pk || null : null;
     const uk = 'aiu_' + month() + '_' + r.s.tg,
@@ -512,9 +515,8 @@ export const PUBLIC_DARS = {
           },
         },
       };
-    const sys =
-      'Siz O‘zbekistonda huquq fanidan dars beradigan tajribali metodistsiz. 80 daqiqalik amaliy dars ssenariysini bosqichlar ketma-ketligi sifatida tuzasiz. O‘zbek tilida, lotin yozuvida yozing. Har bosqich nomi (name) 50 belgidan oshmasin: qisqa, to‘liq so‘zlarda.';
-    const user = `Mavzu: ${str(b.title, 120) || 'ko‘rsatilmagan'}\nDars maqsadi: ${goal}\n\nBosqich turlari: zanjir — o‘quv o‘yini (k: quiz Viktorina, juft Juftlash, xot Xotira, tas Tasnif, mill Millioner, bal Sharlar, race Poyga, gold Oltin qidiruv, court Sud zali, surv Omon qolish; n — savol soni 5–15); sorov — tezkor so‘rov yoki chiqish chiptasi (n — 3 savol); nazorat — baholanadigan test (n — 10); notes — mavzu qoidalari doskada (n — daqiqa); kazus — kazus va muhokama (n — daqiqa); metod — metodika: jigsaw, debat, sud o‘yini, dalil devori (n — daqiqa); uy — uyga vazifa (n — 10). k faqat zanjirda to‘ldiriladi, qolganlarida "". 5–8 bosqich, jami 80 daqiqadan oshmasin, oxirida chiqish chiptasi va uyga vazifa bo‘lsin.`;
+    const sys = `Siz O‘zbekistonda huquq fanidan dars beradigan tajribali metodistsiz. ${dur} daqiqalik amaliy dars ssenariysini bosqichlar ketma-ketligi sifatida tuzasiz. O‘zbek tilida, lotin yozuvida yozing. Har bosqich nomi (name) 50 belgidan oshmasin: qisqa, to‘liq so‘zlarda.`;
+    const user = `Mavzu: ${str(b.title, 120) || 'ko‘rsatilmagan'}\nDars maqsadi: ${goal}\n\nBosqich turlari: zanjir — o‘quv o‘yini (k: quiz Viktorina, juft Juftlash, xot Xotira, tas Tasnif, mill Millioner, bal Sharlar, race Poyga, gold Oltin qidiruv, court Sud zali, surv Omon qolish; n — savol soni 5–15); sorov — tezkor so‘rov yoki chiqish chiptasi (n — 3 savol); nazorat — baholanadigan test (n — 10); notes — mavzu qoidalari doskada (n — daqiqa); kazus — kazus va muhokama (n — daqiqa); metod — metodika: jigsaw, debat, sud o‘yini, dalil devori (n — daqiqa); uy — uyga vazifa (n — 10). k faqat zanjirda to‘ldiriladi, qolganlarida "". ${dur === 45 ? '4–6' : '5–8'} bosqich, jami ${dur} daqiqaga yaqin (oshmasin), oxirida chiqish chiptasi va uyga vazifa bo‘lsin.`;
     let gen;
     try {
       gen = await ask(env, sys, user, schema);

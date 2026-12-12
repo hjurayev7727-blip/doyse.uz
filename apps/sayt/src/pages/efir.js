@@ -194,8 +194,9 @@ function doska(l, EF) {
     metod: () => {
       const joy = h('div', h('p.kichik', 'Yuklanmoqda…'));
       bir('mk', () => getJ('/data/metodika.json')).then(MK => {
-        const m = (MK?.metod || []).find(x => x.id === s().ref);
-        mount(joy, m ? [m.maqsad ? h('p.ef-izoh', m.maqsad) : null, h('ol.ef-qadam', (m.bosqich || []).map(x => h('li', typeof x === 'string' ? x : x.nom || x.t || JSON.stringify(x))))] : h('p.ef-izoh', 'Metodika tanlanmagan.'));
+        // S20 (12.12): metodika tanlanmagan bo'lsa ham bo'sh qolmaydi — birinchi tayyor ssenariy (bosqichlari va taymeri bilan)
+        const m = (MK?.metod || []).find(x => x.id === s().ref) || (MK?.metod || [])[0];
+        mount(joy, m ? [h('p.ef-meta', [m.nom, m.vaqt, m.guruh].filter(Boolean).join(' · ')), m.maqsad ? h('p.ef-izoh', m.maqsad) : null, h('ol.ef-qadam', (m.bosqich || []).map(x => h('li', typeof x === 'string' ? x : x.nom || x.t || JSON.stringify(x))))] : h('p.ef-izoh', 'Metodika tanlanmagan.'));
       });
       return h('section.ef-katta.ef-katta--chap', h('h1', s().name), joy);
     },
@@ -207,6 +208,7 @@ function doska(l, EF) {
       return h('section.ef-katta', h('h1', s().name), joy);
     },
     notes: () => {
+      if (s().txt) return h('section.ef-katta.ef-katta--chap', h('h1', s().name), h('ol.ef-qadam', s().txt.split('\n').filter(Boolean).map(t => h('li', t))));
       const joy = h('ol.ef-qadam', h('li', 'Yuklanmoqda…'));
       quizOf(l.set)
         .then(gid => (gid ? bir('q' + gid, () => apiGet('oyin', { id: gid }, { ttl: 3600_000 })) : {}))
