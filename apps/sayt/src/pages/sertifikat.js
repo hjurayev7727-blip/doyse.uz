@@ -69,18 +69,14 @@ export default async function sertifikat({ p }) {
 
   let ichi;
   if (tab === '') {
-    // Darsliklar (12.12, Sultan: «4 muqova, keyin darslar ro'yxati») — 8–11-sinf, har darsda konspekt va 10 savollik mashq
-    ichi = h(
-      'div.sahifa',
-      blok(
-        'Maktab darsliklari',
-        { id: 's-d' },
-        h('div.sert-darslik', ...DARSLIKLAR.map(darslikMuqova)),
-      ),
-      blok(
-        'GIPER dasturi',
-        { id: 's-g' },
-        h('div.ruyxat', qator({ url: '/sertifikat/giper', nom: 'GIPER dasturi · ' + GIPER.length + ' kun', izoh: '1-kun bepul namuna', ikonka: 'kalendar', rang: '#C99400' })),
+    // Darsliklar (12.12, Sultan: qora katta muqovalar emas — my.gov kabi ixcham ro'yxat) — 8–11-sinf, har darsda test
+    ichi = blok(
+      'Maktab darsliklari',
+      { id: 's-d' },
+      h(
+        'div.ruyxat',
+        ...DARSLIKLAR.map(d => qator({ url: '/sertifikat/darslik/' + d.sinf, nom: d.sinf + '-sinf «Huquq» darsligi', izoh: son(d.darslar.length) + ' ta dars', ikonka: 'fanlar', rang: '#C99400' })),
+        qator({ url: '/sertifikat/giper', nom: 'GIPER dasturi', izoh: GIPER.length + ' kun', ikonka: 'kalendar', rang: '#C99400' }),
       ),
     );
   } else if (tab === 'qonunlar') {
@@ -114,12 +110,12 @@ export default async function sertifikat({ p }) {
       blok(
         'Imtihon formatidagi testlar',
         { id: 's-t' },
-        h('div.ruyxat', ...['sinov', 'kunlik', 'aqlli'].map(id => SERT_XIZMAT.find(x => x.id === id)).map(x => qator({ url: '/sertifikat/' + x.id, nom: x.nom, izoh: x.izoh, ikonka: x.ikonka, rang: '#C99400', vaqt: x.vaqt }))),
+        h('div.ruyxat', ...['sinov', 'kunlik', 'aqlli'].map(id => SERT_XIZMAT.find(x => x.id === id)).map(x => qator({ url: '/sertifikat/' + x.id, nom: x.nom, ikonka: x.ikonka, rang: '#C99400', vaqt: x.vaqt }))),
       ),
       blok(
         'Darslik testlari',
         { id: 's-td' },
-        h('div.ruyxat', ...DARSLIKLAR.map(d => qator({ url: '/sertifikat/darslik/' + d.sinf, nom: d.sinf + '-sinf darsligi testlari', izoh: son(d.darslar.length) + ' ta dars, har birida mashq', ikonka: 'fanlar', rang: '#C99400' }))),
+        h('div.ruyxat', ...DARSLIKLAR.map(d => qator({ url: '/sertifikat/darslik/' + d.sinf, nom: d.sinf + '-sinf darsligi', izoh: son(d.darslar.length) + ' ta dars', ikonka: 'fanlar', rang: '#C99400' }))),
       ),
       Q.length
         ? blok(

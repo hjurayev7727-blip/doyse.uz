@@ -113,7 +113,7 @@ function dars(m) {
   return sahifa(
     x.t,
     [...YOL, { nom: d.sinf + '-sinf darsligi', url: '/sertifikat/darslik/' + d.sinf }],
-    h('p.kichik', d.sinf + '-sinf darsligi · 10 ta savol · javobdan keyin izoh va manba'),
+    h('p.kichik', d.sinf + '-sinf darsligi · 10 ta savol'),
     h('div.qator-amal', tugma('Testni boshlash', { ikonka: 'strelka', onclick: mashq }), xabar),
     h(
       'div.qator-amal',
@@ -141,10 +141,10 @@ async function qonun(id) {
         'div.ruyxat',
         n < 5
           ? h('p.kichik', 'Bu qonun bo‘yicha test tez orada qo‘shiladi.')
-          : qator({ url: '/imtihon/qonun?id=' + encodeURIComponent(q.id), nom: 'Test · ' + son(n) + ' savol', izoh: 'Bazadagi hamma savol, har biriga izoh va qonun moddasi', ikonka: 'vazifa', rang: '#C99400', vaqt: son(n) + ' daqiqa' }),
+          : qator({ url: '/imtihon/qonun?id=' + encodeURIComponent(q.id), nom: 'Test · ' + son(n) + ' savol', ikonka: 'vazifa', rang: '#C99400', vaqt: son(n) + ' daqiqa' }),
         n >= 5 &&
-          qator({ url: '/sertifikat/oyin?id=' + encodeURIComponent(q.id), nom: "O'yin", izoh: 'Viktorina, xotira juftlari va tasnif — shu qonun savollari bilan', ikonka: 'oyinlar', rang: '#6A3FB5', vaqt: '5 daqiqa' }),
-        q.lex && qator({ url: q.lex, nom: 'Rasmiy matn (lex.uz)', izoh: 'Qonunning amaldagi tahriri', ikonka: 'oyna', yangiOyna: true }),
+          qator({ url: '/sertifikat/oyin?id=' + encodeURIComponent(q.id), nom: "O'yin", ikonka: 'oyinlar', rang: '#6A3FB5', vaqt: '5 daqiqa' }),
+        q.lex && qator({ url: q.lex, nom: 'Rasmiy matn · lex.uz', ikonka: 'oyna', yangiOyna: true }),
       ),
     ),
     !kirganmi() && kirishKerak('Natijani saqlash'),
@@ -159,7 +159,9 @@ async function oyin(id) {
   if ((r.q || []).length < 3) return sahifa(r.title, YOL, bosh({ ikonka: 'oyinlar', nom: 'Savollar hali yetarli emas', matn: 'Bu qonun bo‘yicha test ishlang.', amal: tugma('Test', { href: '/imtihon/qonun?id=' + encodeURIComponent(id) }) }));
   const zanjir = ['quiz', ...(r.p?.length >= 3 ? ['xot'] : []), ...(r.t?.length ? ['tas'] : [])];
   const { o_ynat } = await import('./oyin.js');
+  // 12.12 tuzatish: o_ynat ildiz.parentNode ga chizadi — ildiz o'ramda bo'lishi kerak (aks holda null va oq ekran)
   const ildiz = h('div.sahifa');
+  const orama = h('div', ildiz);
   queueMicrotask(() =>
     o_ynat(ildiz, {
       m: { nom: r.title, fan: 'sert', id: 'sert-' + id },
@@ -169,7 +171,7 @@ async function oyin(id) {
       chiqish: '/sertifikat/qonun?id=' + encodeURIComponent(id),
     }),
   );
-  return { title: r.title, node: ildiz };
+  return { title: r.title, node: orama };
 }
 
 /* ---------- GIPER dasturi ---------- */

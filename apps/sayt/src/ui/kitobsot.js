@@ -5,6 +5,10 @@ import { h, mount, son } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
 import { S } from '../core/sessiya.js';
 import { tugma } from './komponent.js';
+import { telegramdami, tashqiOch } from '../core/tg.js';
+
+// Telegram mini ilovasida Payme Telegram brauzerida ochiladi (WebView ichida to'lov sahifasi ishlamasligi mumkin)
+const tolovga = url => (telegramdami() ? tashqiOch(url) : location.assign(url));
 
 const so = n => son(n) + ' so‘m';
 const sess = () => ({ token: S.token, stok: S.stok || undefined });
@@ -19,7 +23,7 @@ export function elektronOlish(id, narx) {
       b.disabled = true;
       const r = await api('web.kitob.buy', { ...sess(), id, method: 'payme' });
       b.disabled = false;
-      if (r.url) return location.assign(r.url);
+      if (r.url) return tolovga(r.url);
       if (r.err === 'owned') return location.reload();
       if (r.pending)
         return mount(
@@ -30,7 +34,7 @@ export function elektronOlish(id, narx) {
       mount(xabar, h('p.imt-ogoh', r.err === 'method' ? 'Onlayn to‘lov hozir ishlamayapti. Birozdan keyin urinib ko‘ring.' : xatoMatni(r.err)));
     },
   });
-  return h('div.kbs-elektron', btn, h('p.kichik', 'To‘lovdan so‘ng kitob shu sahifada darhol to‘liq ochiladi. Fayl yuklab berilmaydi.'), xabar);
+  return h('div.kbs-elektron', btn, xabar);
 }
 
 /** Bosma nusxaga buyurtma: ochiladigan forma. */
@@ -61,7 +65,7 @@ export function bosmaBuyurtma(id, narx) {
     h('div.kbs-jami', h('span', 'Jami'), jami),
     xato,
     tugma('Payme orqali to‘lash', { type: 'submit', keng: true }),
-    h('p.kichik', 'Yetkazish narx ichida. To‘lovdan so‘ng kitob ko‘rsatilgan manzilga yuboriladi.'),
+    h('p.kichik', 'Yetkazish narx ichida.'),
   );
   const hisob = () => {
     const f = forma.elements;
@@ -86,7 +90,7 @@ export function bosmaBuyurtma(id, narx) {
       xato.hidden = false;
       return;
     }
-    if (r.url) return location.assign(r.url);
+    if (r.url) return tolovga(r.url);
     mount(
       forma.parentNode,
       h('p', h('strong', 'Buyurtma №' + r.id + ' qabul qilindi.')),
