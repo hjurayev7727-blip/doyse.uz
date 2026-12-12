@@ -1,3 +1,4 @@
+import { yangiVersiyaBormi } from './yangilik.js';
 // Haqiqiy manzillar (K5): /fanlar, /fanlar/jh … History API; har sahifa alohida modul (dinamik import — K27, birinchi ochilish yengil).
 // Eski #/ havolalar (K11) bu yerda yangi manzilga o'tkaziladi — server hash qismini ko'rmaydi.
 
@@ -38,6 +39,7 @@ export function boshla(fn) {
     if (!a || a.target === '_blank' || a.hasAttribute('download') || a.dataset.tashqi != null) return;
     const u = new URL(a.href, location.href);
     if (u.origin !== location.origin || !ichki(u.pathname)) return;
+    if (yangiVersiyaBormi(u.href)) return e.preventDefault();
     e.preventDefault();
     bor(u.pathname + u.search + u.hash);
   });

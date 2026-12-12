@@ -1,5 +1,6 @@
 // doyse.uz / mini.doyse.uz — kirish nuqtasi. Bitta kod, ikkala manzil (K4).
 import { holatPing } from './core/holat.js';
+import { yangilikKuzat } from './core/yangilik.js';
 import '@fontsource-variable/montserrat/wght.css';
 import '@fontsource-variable/inter/wght.css';
 import './styles/tokens.css';
@@ -173,6 +174,7 @@ async function ishga() {
     chiz(r);
   });
   yuklash();
+  yangilikKuzat();
   // Eski service worker va keshlar (K9) — sw-tozalash.js ni sw.js o'rniga ro'yxatdan o'tkazamiz
   // Eski service worker (K9): faqat oldingi saytdan qolgan bo'lsa — tozalovchi sw.js eski keshlarni o'chirib, o'zini o'chiradi
   navigator.serviceWorker
