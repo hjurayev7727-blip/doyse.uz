@@ -80,9 +80,10 @@ async function kursSahifa(L, kod) {
   const k = L.find(x => x.id === kod);
   if (!k) return import('./topilmadi.js').then(m => m.default());
   const tez = k.holat === 'tez';
-  const [t, pr] = await Promise.all([
+  const [t, pr, me] = await Promise.all([
     tez ? null : apiGet('ak', { kod }, { ttl: 600_000 }).catch(() => null),
     kirganmi() && !tez ? api('web.ak.prog', { token: S.token }).catch(() => null) : null,
+    kirganmi() && !tez ? api('web.ak.me', { token: S.token }).catch(() => null) : null,
   ]);
   const kurs = t?.kurs || {};
   const modullar = (kurs.modullar || []).map((m, i) => ({ nom: m.nom || i + 1 + '-modul', darslar: m.darslar || [] }));
@@ -93,6 +94,8 @@ async function kursSahifa(L, kod) {
   const yakuniy = pr?.f?.[kod];
   const testSoni = kurs.test_yopiq || (Array.isArray(kurs.yakuniy_test) ? kurs.yakuniy_test.length : kurs.yakuniy_test?.savollar?.length) || 0;
   const url = d => '/kurslar/' + kod + (d ? '/dars/' + d : '/test');
+  const egasi = !!(me?.kurslar?.[kod] || me?.vip);
+  const bepulKeyingi = !!keyingi && (modullar[0]?.darslar || []).some(d => d.id === keyingi.id);
   songgiQosh({ nom: k.nom, url: '/kurslar/' + kod, ikonka: 'kurslar' });
 
   const bosh_ = h(
@@ -115,7 +118,8 @@ async function kursSahifa(L, kod) {
           ? tugma('Ochilganda xabar bering', { ikonka: 'qongiroq', onclick: () => xabarnoma('Kurs ochilganda Telegram orqali xabar beramiz') })
           : !kirganmi()
             ? tugma('Kirish va boshlash', { href: '/kirish?qayt=' + encodeURIComponent('/kurslar/' + kod), ikonka: 'strelka' })
-            : tugma(tayyor ? 'Davom ettirish' : 'Kursni boshlash', { href: url(keyingi?.id), ikonka: 'strelka' }),
+            : // P9 (12.12): tugma yozuvi holatga mos — olingan kursda «Boshlash/Davom ettirish», olinmaganda bepul modul tugagach «Sotib olish»
+              tugma(egasi || bepulKeyingi ? (tayyor ? 'Davom ettirish' : 'Kursni boshlash') : 'Sotib olish', { href: url(keyingi?.id), ikonka: egasi || bepulKeyingi ? 'strelka' : 'hamyon' }),
       ),
     ),
   );

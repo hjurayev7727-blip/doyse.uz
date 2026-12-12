@@ -1495,3 +1495,15 @@ main button > span > strong + small {
   font-weight: 600;
   line-height: 1.3;
 }
+
+/* P7/P8 (12.12): maydon ostidagi o'zbekcha xato */
+.maydon-xato {
+  margin: 6px 0 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #c0392b;
+}
+[aria-invalid='true'],
+.kiritma[data-holat='xato'] {
+  border-color: #c0392b !important;
+}

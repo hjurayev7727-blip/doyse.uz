@@ -29,11 +29,11 @@ const SABAB = { overdue: 'Muddat butunlay o‘tgan', not_found: 'Topshiriq topil
 const sabab = r => SABAB[r?.reason] || SABAB[r?.err] || 'Amal bajarilmadi. Qayta urinib ko‘ring.';
 const sahifa = (nom, ...ichi) => ({ title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), ...ichi) });
 
-export default async function apDars({ p, path }) {
+export default async function apDars({ p, path, query }) {
   if (!kirganmi()) return sahifa('Dars', kirishKerak('A+ guruh darsi'));
   if (path === '/dars/material') return material();
   if (path === '/dars/jonli') return jonli();
-  if (path === '/dars/yozilish') return yozilish();
+  if (path === '/dars/yozilish') return yozilish(query || new URLSearchParams());
   if (path.startsWith('/dars/topshiriq/')) return topshiriq(p.id);
   return urinish(p.id);
 }
@@ -375,7 +375,7 @@ function ansMatn(q, a) {
 
 /* ---------- guruhga yozilish (Payme yoki karta + chek) ---------- */
 const som = n => son(n) + ' so‘m';
-async function yozilish() {
+async function yozilish(query) {
   const r = await ap('dars.home');
   const J = r.join || {};
   const nom = 'Guruhga yozilish';
@@ -384,7 +384,14 @@ async function yozilish() {
     return sahifa(nom, bosh({ ikonka: 'soat', nom: 'So‘rovingiz ko‘rib chiqilmoqda', matn: (J.last_group ? J.last_group + ' guruhi · ' : '') + 'To‘lov cheki tekshiruvda. Tasdiqlangach guruhga avtomatik qo‘shilasiz — A+ botda xabar keladi.', amal: tugma('Yangilash', { tur: 'oq', onclick: () => bor('/dars/yozilish', { almashtir: true }) }) }));
   const G = J.groups || [];
   if (J.status === 'closed' || !G.length) return sahifa(nom, bosh({ ikonka: 'odamlar', nom: 'Hozir yozilish yopiq', matn: 'Yangi guruh ochilganda A+ botda xabar beramiz.', amal: tugma('Darsga qaytish', { href: '/dars', tur: 'oq' }) }));
-  const st = { g: G[0].id, o: null, img: null };
+  // P12 (12.12): guruh bosilganda avval guruh haqida sahifa, keyin «Yozilish» — to'lov formasi
+  const gq = Number(query.get('g')) || null;
+  const tanlangan = G.find(x => x.id === gq);
+  if (!query.get('f')) {
+    if (tanlangan) return guruhHaqida(tanlangan);
+    return sahifa(nom, h('div.ruyxat', G.map(x => h('a.qator', { href: '/dars/yozilish?g=' + x.id }, h('span.qator__ikon', ikon('odamlar')), h('span.qator__matn', h('strong', x.name), h('small', [x.teacher_name, x.members && x.members + ' a’zo', narxDan(x)].filter(Boolean).join(' · '))), ikon('ong', { o: 18, sinf: 'qator__strelka' })))));
+  }
+  const st = { g: tanlangan?.id || G[0].id, o: null, img: null };
   const joy = h('div.ap-yoz');
   const xabar = h('div');
   const ism = h('input.kiritma', { maxlength: 120, autocomplete: 'name', value: J.name || '', 'aria-label': 'Ism-familiya' });
@@ -482,8 +489,38 @@ async function yozilish() {
           )
         : null,
       xabar,
+      // P74 (12.12): kompyuterda o'ngda buyurtma xulosasi
+      h('aside.karta.ap-xulosa', h('h2.h3', 'Buyurtma'), h('dl', h('dt', 'Guruh'), h('dd', g.name), h('dt', 'Tarif'), h('dd', o ? tarifNom(o.title) : '—'), h('dt', 'Jami'), h('dd', h('strong', o ? som(o.price_uzs) : '—'))), o?.list_price_uzs ? h('p.kichik', 'Tejaysiz: ' + som(o.list_price_uzs - o.price_uzs)) : null),
     );
   }
   chiz();
   return sahifa(nom, joy);
+}
+
+const narxDan = g => {
+  const P = (g.options || []).map(o => o.price_uzs).filter(Boolean);
+  return P.length ? Math.min(...P).toLocaleString('ru-RU').replace(/,/g, ' ') + ' so‘mdan' : '';
+};
+
+function guruhHaqida(g) {
+  return {
+    title: g.name,
+    node: h(
+      'div.sahifa',
+      sarlavha({ yol: [...YOL, { nom: 'Guruhga yozilish', url: '/dars/yozilish' }], nom: g.name, izoh: [g.teacher_name, g.members && g.members + ' a’zo'].filter(Boolean).join(' · ') }),
+      h(
+        'section.karta.ap-haqida',
+        g.description ? h('p', g.description) : null,
+        h(
+          'ul.ap-haqida__ruyxat',
+          h('li', ikon('kalendar', { o: 18 }), 'Har kuni dars, material va uyga vazifa'),
+          h('li', ikon('vazifa', { o: 18 }), 'Testlar, kazuslar va haftalik reyting'),
+          h('li', ikon('ustoz', { o: 18 }), (g.teacher_name || 'Ustoz') + ' — savollaringizga javob beradi'),
+          h('li', ikon('telegram', { o: 18 }), 'Telegram guruh va Doyse «Dars» bo‘limi'),
+        ),
+        (g.options || []).length > 0 && h('div.ap-tarif', ...g.options.map(o => h('div.karta', h('small', tarifNom(o.title)), h('strong', som(o.price_uzs)), o.list_price_uzs ? h('span.kichik', h('s', som(o.list_price_uzs))) : null))),
+      ),
+      h('div.qator-amal', tugma('Yozilish', { href: '/dars/yozilish?g=' + g.id + '&f=1', ikonka: 'strelka' }), tugma('Boshqa guruhlar', { tur: 'oq', href: '/dars/yozilish' })),
+    ),
+  };
 }

@@ -9,6 +9,7 @@ import './styles/qobiq.css';
 import './styles/komponent.css';
 import './styles/harakat.css';
 import { harakatlar } from './core/harakat.js';
+import { tekshiruvUrnat } from './core/tekshiruv.js';
 
 import { h, mount } from './core/dom.js';
 import { yol, boshla, bor } from './core/router.js';
@@ -90,7 +91,7 @@ yol('/coin/:bolim?', () => import('./pages/coin.js'));
 yol('/qidiruv', P.qidiruv, { ichki: true });
 yol('/kod', P.kod, { ichki: true });
 yol('/kirish', P.kirish, { ichki: true });
-for (const y of ['/ustoz', '/ustoz/guruh/:id/:bolim?', '/sinf/:kod']) yol(y, () => import('./pages/ustoz.js'), { ichki: y !== '/ustoz' });
+for (const y of ['/ustoz', '/ustoz/guruh/:id/:bolim?', '/ustoz/aplus/:ag', '/sinf/:kod']) yol(y, () => import('./pages/ustoz.js'), { ichki: y !== '/ustoz' });
 for (const s of ['vazifalar', 'bildirishnomalar', 'tolovlar', 'sozlamalar']) yol('/' + s, qayt('/kabinet/' + s)); // G8: kabinet ichiga ko'chdi
 for (const s of ['tariflar', 'maqolalar'])
   yol('/' + s, () => P.shaxsiy().then(m => ({ default: c => m.default({ ...c, sahifa: s }) })));
@@ -195,6 +196,7 @@ async function ishga() {
   await tgBoshlash();
   asosiy = qobiqYasash(document.getElementById('app'));
   harakatlar(asosiy);
+  tekshiruvUrnat();
   yozuvBoshla();
   await kirishgaQaytish(); // Telegram/Google kirishdan qaytgan bo'lsa — tokenni oladi
   let birinchi = true;

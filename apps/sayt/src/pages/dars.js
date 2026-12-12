@@ -18,7 +18,7 @@ const TABLAR = [
 const DARS_KARTA = [
   { nom: 'Vazifalarim', url: '/kabinet/vazifalar', rasm: '/rasm/oyin/quiz.webp' },
   { nom: 'Seminarga kirish', url: '/kod', rasm: '/rasm/oyin/court.webp' },
-  { nom: 'Sinov imtihoni', url: '/sertifikat/sinov', rasm: '/rasm/muqova/b-aplus.webp' },
+  { nom: 'Bugungi dars', url: '/dars#bugun', rasm: '/rasm/muqova/b-aplus.webp' }, // P71: «Sinov imtihoni» o'rniga
 ];
 
 export default async function dars({ p }) {
@@ -30,6 +30,11 @@ export default async function dars({ p }) {
     : [{}, {}];
   const aplus = ap.ok && ap.student ? ap : null;
   const sinflar = cls.ok ? cls.list || [] : [];
+  // P10 (12.12): guruh egasi (ustoz) — tepada «Mening guruhlarim», mehmon/yangi kelgan tushuntirishi emas
+  const ustozG = ap.ok ? ap.teacher || [] : [];
+  const meningGuruhlarim = ustozG.length
+    ? blok('Mening guruhlarim', { id: 'd-mg', izoh: 'Siz olib boradigan guruhlar' }, h('div.ruyxat', ...ustozG.map(g => qator({ url: '/ustoz/aplus/' + g.id, nom: g.name, izoh: 'A+ Huquq · ustoz', ikonka: 'ustoz', rang: '#0E7C66' }))))
+    : null;
 
   const kod = h(
     'section.karta.dars-kod',
@@ -41,7 +46,7 @@ export default async function dars({ p }) {
   if (!kirganmi()) {
     ichi = [kirishKerak('Guruh darslari va topshiriqlar'), guruhsiz(ap.join)];
   } else if (!aplus && !sinflar.length) {
-    ichi = [guruhsiz(ap.join)];
+    ichi = ustozG.length ? [meningGuruhlarim] : [guruhsiz(ap.join)];
   } else {
     const ichkiTab = h(
       'nav.ichki-tab',
@@ -51,6 +56,7 @@ export default async function dars({ p }) {
     const mod = await import('./dars-azo.js');
     const nomlar = [aplus && aplus.student.group?.name, ...sinflar.map(c => c.nom)].filter(Boolean);
     ichi = [
+      meningGuruhlarim,
       // L14: bir nechta guruh — chip qatori o'rniga ro'yxatdan tanlash (my.gov tartibi)
       nomlar.length > 1 && h('label.oyin-fan-l', h('span', 'Guruh:'), h('select.kiritma.oyin-fan', { 'aria-label': 'Guruh' }, ...nomlar.map(n => h('option', n)))),
       ichkiTab,
@@ -68,7 +74,7 @@ export default async function dars({ p }) {
         izoh: 'A+ guruh, repetitor va seminar darslari',
         rasm: '/rasm/kampus/auditoriya.webp',
         qidiruv: 'Mavzu yoki topshiriq qidiring',
-        vidjet: aplus?.student?.group?.name ? { nom: 'Guruhim', qiymat: aplus.student.group.name } : sinflar.length ? { nom: 'Guruhlarim', qiymat: sinflar.length + ' ta' } : null,
+        vidjet: ustozG.length ? { nom: 'Guruhlarim', qiymat: ustozG.length + ' ta' } : aplus?.student?.group?.name ? { nom: 'Guruhim', qiymat: aplus.student.group.name } : sinflar.length ? { nom: 'Guruhlarim', qiymat: sinflar.length + ' ta' } : null,
         kartalar: DARS_KARTA,
       }),
       kod,
@@ -96,7 +102,7 @@ function guruhsiz(join) {
       'Ochiq guruhlar',
       { id: 'd-och', izoh: join?.status === 'pending' ? 'Arizangiz ko‘rib chiqilmoqda' : 'Yozilish ochiq bo‘lgan guruhlar' },
       ochiq.length
-        ? h('div.ruyxat', ...ochiq.map(g => qator({ url: yozil, nom: g.name, izoh: [g.teacher_name, g.members && g.members + ' a’zo'].filter(Boolean).join(' · '), ikonka: 'odamlar', rang: '#0E7C66' })))
+        ? h('div.ruyxat', ...ochiq.map(g => qator({ url: yozil + '?g=' + g.id, nom: g.name, izoh: [g.teacher_name, g.members && g.members + ' a’zo'].filter(Boolean).join(' · '), ikonka: 'odamlar', rang: '#0E7C66' })))
         : h('div.karta.qator-amal', h('p', "Guruhlar ro'yxati va yozilish shartlari."), tugma("Guruhlarni ko'rish", { href: yozil, ikonka: 'odamlar' })),
     ),
     blok(
