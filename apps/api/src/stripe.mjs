@@ -91,7 +91,14 @@ export const PUBLIC_STRIPE = {
     if (!(narx > 0)) return { err: 'plan' };
     const sinov = !(await S.get(sinovKey(w)));
     const base = env.APP_URL || 'https://doyse.uz';
-    const meta = { pk, tarif, k, gr: tarif === 'vip' ? 'vip' : String(w.gr || ''), tg: String(w.tg || ''), name: String(w.name || '').slice(0, 80) };
+    const meta = {
+      pk,
+      tarif,
+      k,
+      gr: tarif === 'vip' ? 'vip' : String(w.gr || ''),
+      tg: String(w.tg || ''),
+      name: String(w.name || '').slice(0, 80),
+    };
     const s = await stripeApi(env, 'POST', 'checkout/sessions', {
       mode: 'subscription',
       client_reference_id: pk,
@@ -120,10 +127,17 @@ export const PUBLIC_STRIPE = {
   async 'stripe.holat'(S, b) {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };
-    const out = { ok: 1, on: stripeOn(S.env) ? 1 : 0, narx: narxlar(await planOf(S)), trial: (await S.get(sinovKey(w))) ? 0 : TRIAL_DAYS, subs: [] };
+    const out = {
+      ok: 1,
+      on: stripeOn(S.env) ? 1 : 0,
+      narx: narxlar(await planOf(S)),
+      trial: (await S.get(sinovKey(w))) ? 0 : TRIAL_DAYS,
+      subs: [],
+    };
     for (const pk of [w.pk, w.tg && 'tg:' + w.tg].filter(Boolean)) {
       const h = await S.get(holatKey(pk));
-      if (h && FAOL.includes(h.st)) out.subs.push({ tarif: h.tarif, k: h.k, st: h.st, end: h.end || 0, cancel: h.cancel ? 1 : 0 });
+      if (h && FAOL.includes(h.st))
+        out.subs.push({ tarif: h.tarif, k: h.k, st: h.st, end: h.end || 0, cancel: h.cancel ? 1 : 0 });
     }
     return out;
   },
@@ -179,7 +193,8 @@ async function holatYoz(S, sub) {
   });
 }
 const subIdOf = inv =>
-  inv?.parent?.subscription_details?.subscription || (typeof inv?.subscription === 'string' ? inv.subscription : inv?.subscription?.id);
+  inv?.parent?.subscription_details?.subscription ||
+  (typeof inv?.subscription === 'string' ? inv.subscription : inv?.subscription?.id);
 
 // invoice.paid → `pay` buyurtmasi → orderPaid (Premium kunlari yoki VIP). Kunlar — hisob-faktura davri (sinovda 7 kun).
 export async function invoicePaid(S, inv, sub) {
@@ -194,7 +209,16 @@ export async function invoicePaid(S, inv, sub) {
     .prepare(
       "INSERT OR IGNORE INTO pay (id, pk, gr, name, method, amount, days, status, note, ts) VALUES (?, ?, ?, ?, 'stripe', ?, ?, 'new', ?, ?)",
     )
-    .bind(id, m.pk, vip ? 'vip' : m.gr || null, m.name || null, amount, vip ? 0 : days, vip ? 'vip:' + days : 'stripe:' + m.k, now())
+    .bind(
+      id,
+      m.pk,
+      vip ? 'vip' : m.gr || null,
+      m.name || null,
+      amount,
+      vip ? 0 : days,
+      vip ? 'vip:' + days : 'stripe:' + m.k,
+      now(),
+    )
     .run();
   const o = await orderGet(S, id);
   if (!o || o.status === 'paid') return { dup: 1 };
@@ -242,9 +266,12 @@ const HODISA = {
     if (!sub || sub.err || o.billing_reason !== 'subscription_cycle' || sub.status === 'canceled') return;
     const c = await stripeApi(env, 'DELETE', 'subscriptions/' + sub.id);
     await holatYoz(S, c.err ? sub : c);
-    await tgXabar(S, sub.metadata?.tg, "❗️ Doyse obunasi uchun to'lov kartadan o'tmadi, obuna to'xtatildi. Qayta ulash: doyse.uz/kabinet/tolovlar");
+    await tgXabar(
+      S,
+      sub.metadata?.tg,
+      "❗️ Doyse obunasi uchun to'lov kartadan o'tmadi, obuna to'xtatildi. Qayta ulash: doyse.uz/kabinet/tolovlar",
+    );
   },
   'customer.subscription.updated': (S, env, o) => holatYoz(S, o).then(() => undefined),
   'customer.subscription.deleted': (S, env, o) => holatYoz(S, o).then(() => undefined),
 };
-

@@ -110,7 +110,8 @@ globalThis.fetch = async (url, init = {}) => {
   const path = String(url).replace('https://api.stripe.com/v1/', '');
   const q = Object.fromEntries(new URLSearchParams(init.body || ''));
   calls.push({ path, method: init.method, q });
-  const J = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json' } });
+  const J = (o, s = 200) =>
+    new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json' } });
   if (path === 'checkout/sessions') return J({ id: 'cs_1', url: 'https://checkout.stripe.com/c/pay/cs_1' });
   const m = /^subscriptions\/(\w+)$/.exec(path);
   if (m) {
@@ -126,7 +127,11 @@ const sec = () => Math.floor(T / 1000);
 async function hook(ev, secret = 'whsec_test', t = sec()) {
   const body = JSON.stringify(ev);
   const sig = 't=' + t + ',v1=' + (await hmacHex(secret, t + '.' + body));
-  const req = new Request('https://doyse.uz/api/pay/stripe', { method: 'POST', body, headers: { 'stripe-signature': sig } });
+  const req = new Request('https://doyse.uz/api/pay/stripe', {
+    method: 'POST',
+    body,
+    headers: { 'stripe-signature': sig },
+  });
   return stripeWebhook(req, ENV, mkS());
 }
 const inv = (id, sub, start, days, amount, reason = 'subscription_cycle') => ({
@@ -140,7 +145,14 @@ const inv = (id, sub, start, days, amount, reason = 'subscription_cycle') => ({
 // 1. formEnc va imzo
 ok(formEnc({ a: { b: { 0: { c: 1 } } }, d: 'x y' }) === 'a%5Bb%5D%5B0%5D%5Bc%5D=1&d=x%20y', 'formEnc ichma-ich');
 ok(!(await imzoOk('whsec_test', 't=' + sec() + ',v1=00', '{}')), 'noto‘g‘ri imzo — rad');
-ok(!(await imzoOk('whsec_test', 't=' + (sec() - 900) + ',v1=' + (await hmacHex('whsec_test', sec() - 900 + '.{}')), '{}')), 'eski imzo — rad');
+ok(
+  !(await imzoOk(
+    'whsec_test',
+    't=' + (sec() - 900) + ',v1=' + (await hmacHex('whsec_test', sec() - 900 + '.{}')),
+    '{}',
+  )),
+  'eski imzo — rad',
+);
 ok((await hook({ type: 'x' }, 'boshqa')).status === 400, 'webhook: begona kalit — 400');
 
 // 2. Checkout: Premium oylik, 7 kun sinov, so'm (tiyin)
@@ -150,22 +162,55 @@ ok(r.ok && r.on === 1 && r.trial === 7 && r.narx.premium.m === 19990 && !r.subs.
 r = await pub('stripe.new', { stok: A.stok, tarif: 'premium', plan: 'm' });
 ok(r.ok && r.url.startsWith('https://checkout.stripe.com') && r.trial === 7, 'stripe.new — Checkout URL', r);
 const c = calls.at(-1).q;
-ok(c.mode === 'subscription' && c['line_items[0][price_data][currency]'] === 'uzs' && c['line_items[0][price_data][unit_amount]'] === '1999000', 'narx so‘mda (tiyin)', c);
-ok(c['line_items[0][price_data][recurring][interval]'] === 'month' && c['subscription_data[trial_period_days]'] === '7', 'oylik + 7 kun sinov', c);
+ok(
+  c.mode === 'subscription' &&
+    c['line_items[0][price_data][currency]'] === 'uzs' &&
+    c['line_items[0][price_data][unit_amount]'] === '1999000',
+  'narx so‘mda (tiyin)',
+  c,
+);
+ok(
+  c['line_items[0][price_data][recurring][interval]'] === 'month' && c['subscription_data[trial_period_days]'] === '7',
+  'oylik + 7 kun sinov',
+  c,
+);
 ok(c['subscription_data[metadata][pk]'] === A.pk && c['metadata[tarif]'] === 'premium', 'metadata pk/tarif', c);
 r = await pub('stripe.new', { stok: A.stok, tarif: 'premium', plan: 'y' });
-ok(calls.at(-1).q['line_items[0][price_data][recurring][interval]'] === 'year' && calls.at(-1).q['line_items[0][price_data][unit_amount]'] === '9900000', 'yillik 99 000', calls.at(-1).q);
+ok(
+  calls.at(-1).q['line_items[0][price_data][recurring][interval]'] === 'year' &&
+    calls.at(-1).q['line_items[0][price_data][unit_amount]'] === '9900000',
+  'yillik 99 000',
+  calls.at(-1).q,
+);
 r = await pub('stripe.new', { stok: A.stok, tarif: 'premium', plan: 'q' });
 ok(calls.at(-1).q['line_items[0][price_data][recurring][interval_count]'] === '3', '3 oylik', calls.at(-1).q);
 ok((await pub('stripe.new', { tarif: 'premium' })).err === 'auth', 'kirmagan — auth');
 
 // 3. checkout yakuni (sinov) → invoice.paid 0 so'm → 7 kun Premium
 const meta = { pk: A.pk, tarif: 'premium', k: 'm', gr: 'MEHMON', tg: '9001', name: 'Stripe Ali' };
-SUBS.sub_A = { id: 'sub_A', status: 'trialing', customer: 'cus_A', metadata: meta, items: { data: [{ current_period_end: sec() + 7 * 86400 }] } };
-ok((await hook({ type: 'checkout.session.completed', data: { object: { mode: 'subscription', subscription: 'sub_A' } } })).status === 200, 'checkout.session.completed');
+SUBS.sub_A = {
+  id: 'sub_A',
+  status: 'trialing',
+  customer: 'cus_A',
+  metadata: meta,
+  items: { data: [{ current_period_end: sec() + 7 * 86400 }] },
+};
+ok(
+  (
+    await hook({
+      type: 'checkout.session.completed',
+      data: { object: { mode: 'subscription', subscription: 'sub_A' } },
+    })
+  ).status === 200,
+  'checkout.session.completed',
+);
 r = await pub('stripe.new', { stok: A.stok, tarif: 'premium', plan: 'm' });
 ok(r.err === 'bor', 'ikkinchi obuna — bor', r);
-ok((await hook({ type: 'invoice.paid', data: { object: inv('in_1', 'sub_A', sec(), 7, 0, 'subscription_create') } })).status === 200, 'invoice.paid (sinov)');
+ok(
+  (await hook({ type: 'invoice.paid', data: { object: inv('in_1', 'sub_A', sec(), 7, 0, 'subscription_create') } }))
+    .status === 200,
+  'invoice.paid (sinov)',
+);
 ok(subOf(A.pk)?.until === T + 7 * DAY && subOf(A.pk).src === 'stripe', 'sinov: 7 kun Premium', subOf(A.pk));
 await hook({ type: 'invoice.paid', data: { object: inv('in_1', 'sub_A', sec(), 7, 0, 'subscription_create') } });
 ok(subOf(A.pk).until === T + 7 * DAY, 'takror webhook — bir marta');
@@ -177,7 +222,10 @@ T += 7 * DAY;
 SUBS.sub_A.status = 'active';
 await hook({ type: 'invoice.paid', data: { object: inv('in_2', 'sub_A', sec(), 30, 19990) } });
 ok(subOf(A.pk).until === T + 30 * DAY, 'yangilanish: +30 kun (EARLY_BONUS yo‘q)', [subOf(A.pk).until - T, 30 * DAY]);
-ok(D.prepare("SELECT status, amount, method FROM pay WHERE id = 'S2'").get()?.status === 'paid', 'pay buyurtma S… paid');
+ok(
+  D.prepare("SELECT status, amount, method FROM pay WHERE id = 'S2'").get()?.status === 'paid',
+  'pay buyurtma S… paid',
+);
 
 // 5. S7 bekor qilish — muddat oxirigacha
 r = await pub('stripe.bekor', { stok: A.stok, tarif: 'premium' });
@@ -194,14 +242,30 @@ const p = await premiumOf(mkS(), 'MEHMON', A.pk);
 ok(p.on === 0, 'Premium darhol o‘chdi (grace yo‘q)', p);
 D.exec("UPDATE kv SET v = json_set(v, '$.exp', " + (T + 30 * DAY) + ") WHERE k LIKE 'sk_%'"); // sessiya muddati (soxta vaqt o'tdi)
 r = await pub('stripe.new', { stok: A.stok, tarif: 'premium', plan: 'm' });
-ok(r.ok && r.trial === 0 && calls.at(-1).q['subscription_data[trial_period_days]'] === undefined, 'qayta obuna — sinovsiz', r);
+ok(
+  r.ok && r.trial === 0 && calls.at(-1).q['subscription_data[trial_period_days]'] === undefined,
+  'qayta obuna — sinovsiz',
+  r,
+);
 
 // 7. VIP (Telegram akkaunt) — invoice.paid → vipPaid
 const B = await user(9002, 'Stripe Vali');
 r = await pub('stripe.new', { stok: B.stok, tarif: 'vip', plan: 'm' });
-ok(r.ok && calls.at(-1).q['line_items[0][price_data][unit_amount]'] === '4999000' && calls.at(-1).q['metadata[pk]'] === 'tg:9002', 'VIP Checkout', calls.at(-1).q);
+ok(
+  r.ok &&
+    calls.at(-1).q['line_items[0][price_data][unit_amount]'] === '4999000' &&
+    calls.at(-1).q['metadata[pk]'] === 'tg:9002',
+  'VIP Checkout',
+  calls.at(-1).q,
+);
 const vm = { pk: 'tg:9002', tarif: 'vip', k: 'm', gr: 'vip', tg: '9002', name: 'Stripe Vali' };
-SUBS.sub_B = { id: 'sub_B', status: 'active', customer: 'cus_B', metadata: vm, items: { data: [{ current_period_end: sec() + 30 * 86400 }] } };
+SUBS.sub_B = {
+  id: 'sub_B',
+  status: 'active',
+  customer: 'cus_B',
+  metadata: vm,
+  items: { data: [{ current_period_end: sec() + 30 * 86400 }] },
+};
 await hook({ type: 'invoice.paid', data: { object: inv('in_4', 'sub_B', sec(), 30, 49990, 'subscription_create') } });
 const vo = D.prepare("SELECT status, gr, note FROM pay WHERE id = 'S4'").get();
 ok(vo?.status === 'paid' && vo.gr === 'vip' && vo.note === 'vip:30', 'VIP buyurtma yopildi', vo);
