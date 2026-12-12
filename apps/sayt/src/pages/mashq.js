@@ -2,6 +2,7 @@
 // /mashq/bugun — Bugungi vazifa (dt.get / dt.ans), /mashq/blits, /mashq/sprint, /mashq/diagnostika, /mashq/aqlli, /mashq/xatolar.
 // ?bank=sert — Milliy sertifikat banki (blits, diagnostika, aqlli = sert.xk). Server o'zgarmaydi; javob darhol, izoh va manba bilan.
 import { manbaAjrat } from '../core/manba.js';
+import { raund, ozlashYoz, ozlashFoiz } from '../core/ozlash.js';
 import { tangaBelgi } from '../ui/qobiq.js';
 import './imtihon.css';
 import { h, mount, son } from '../core/dom.js';
@@ -22,7 +23,10 @@ export const REJIM = {
   mavzu: { nom: 'Mavzu mashqi', izoh: 'Mavzu savollari: javob darhol, izoh va manba bilan.', yukla: async q => {
     const set = q.get('set') || '';
     const r = await apiGet('oyin', { id: set + '-quiz' }, { ttl: 0 });
-    return r.err ? r : { ok: 1, title: r.title, qs: (r.items || []).map((x, i) => ({ id: set + ':' + i, ...x })) };
+    if (r.err) return r;
+    // P66b: mavzuning barcha savollari, har raund 10 ta yangi aralash (xatolar qaytadi)
+    const hammasi = (r.items || []).map((x, i) => ({ id: set + ':' + i, ...x }));
+    return { ok: 1, title: r.title, qs: raund(set, hammasi), jami: hammasi.length };
   } },
   duel: { nom: 'Duel: tasodifiy raqib', izoh: '10 savol, har biriga 12 soniya. Raqibingiz natijasidan ko‘p to‘plang.', start: q => ['m6.duel.rand', sert(q) ? { bank: 'sert' } : {}], blits: 1 },
   // P48–P51, P54 (12.12): qonun testi — bitta test ekrani: taymersiz, javob darhol (serverda), izoh + modda, 20 talik bloklar, chiqsa davom etadi
@@ -225,6 +229,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     const ok = j === q.c ? 1 : 0;
     if (!ok) xatolar++;
     res.push({ id: q.id, ok, a: j });
+    if (rejim === 'mavzu') ozlashYoz(query.get('set') || '', q.id, ok, r.jami);
     if (rejim === 'bugun')
       api('dt.ans', { stok: S.stok, i, j }).then(x => {
         if (x?.done) fin = x.res || {};
@@ -324,10 +329,11 @@ function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl }) {
         dl && dl.coin ? h('p.imt-ball__mukofot', tangaBelgi(16), '+' + son(dl.coin) + ' coin') : null,
         dg && h('p', 'Darajangiz: ', h('strong', dg.level), dg.weak?.length ? ' · Zaif: ' + dg.weak.map(x => x.name).join(', ') : ''),
         fin && (fin.coins || fin.streak) && h('p.imt-ball__mukofot', ikon('olov', { o: 16 }), [fin.streak && fin.streak + ' kunlik seriya', fin.coins && '+' + son(fin.coins) + ' coin'].filter(Boolean).join(' · ')),
-        rejim !== 'qonun' && h('p.imt-ogoh', "Xato qilgan savollaringiz Xato kitobiga tushdi: 1, 3 va 7 kundan keyin qaytadi."),
+        rejim === 'mavzu' && ozlashFoiz(query.get('set') || '') != null && h('p.imt-ball__mukofot', ikon('tasdiq', { o: 16 }), 'Mavzu o‘zlashtirildi: ' + ozlashFoiz(query.get('set') || '') + '%'),
+        rejim !== 'qonun' && rejim !== 'mavzu' && h('p.imt-ogoh', "Xato qilgan savollaringiz Xato kitobiga tushdi: 1, 3 va 7 kundan keyin qaytadi."),
         h(
           'div.imt-ball__amal',
-          rejim !== 'bugun' && tugma('Yana mashq', { onclick: () => bor(location.pathname + location.search, { qayta: true }), ikonka: 'strelka' }),
+          rejim !== 'bugun' && tugma(rejim === 'mavzu' ? 'Keyingi raund' : 'Yana mashq', { onclick: () => bor(location.pathname + location.search, { qayta: true }), ikonka: 'strelka' }),
           rejim !== 'xatolar' && tugma('Xato kitobi', { href: '/mashq/xatolar', tur: 'oq' }),
           n > 0 && S.stok && tugma('Chatga yuborish', { tur: 'oq', ikonka: 'chat', onclick: () => import('./chat.js').then(m => m.yuborishOyna({ k: 'res', t: String(nom).slice(0, 60), ok, n })) }),
           tugma('Orqaga', { href: rejim === 'duel' ? '/duel' : yol[0].url, tur: 'oq' }),

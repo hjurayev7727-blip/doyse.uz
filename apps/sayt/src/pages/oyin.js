@@ -49,7 +49,14 @@ export default async function oyin({ p, query }) {
   const nom = zanjir.length === 1 ? mex(zanjir[0])?.nom || "O'yin" : "O'yinlar zanjiri";
   if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), kirishKerak("O'ynash")) };
   if (!setId) setId = [...MAV.keys()].find(k => k.startsWith((S.joriyFan || 'jh') + '-')) || [...MAV.keys()][0] || '';
-  return { title: nom, node: sozlash({ MAV, fanN, zanjir, setId, gid }) };
+  const node = sozlash({ MAV, fanN, zanjir, setId, gid });
+  // P81 (12.12): mavzu oynasidan yoki yakka o'yindan — zanjir quruvchisiz darhol boshlanadi
+  if (query.get('go') === '1' && MAV.has(setId)) {
+    node.classList.add('oy-sozlash--jim');
+    requestAnimationFrame(() => node.querySelector('.oy-boshlash .btn')?.click());
+    setTimeout(() => node.classList.remove('oy-sozlash--jim'), 2500);
+  }
+  return { title: nom, node };
 }
 
 /* ---------- 1. Sozlash: mavzu + o'yinlar zanjiri ---------- */

@@ -28,6 +28,9 @@ export const MEXANIKA = [
   ['kodeks', 'Kodekslar minorasi', 'Javob — kitob: minorani qulatmang', 'yakka'],
 ].map(([id, nom, tavsif, tur]) => ({ id, nom, tavsif, tur, rasm: `/rasm/oyin/${id === 'quiz' ? 'quiz' : id}.webp` }));
 
+/** P70 (12.12): o'yin qaysi ma'lumotni talab qiladi (mexanika.js TALAB bilan bir xil): q savol, p juftlik, t tasnif, w so'z, o tartib. */
+export const MEX_TALAB = { quiz: 'q', juft: 'p', xot: 'p', tas: 't', ana: 'w', mill: 'q', mole: 'q', bal: 'q', plane: 'q', maze: 'q', hang: 'w', ord: 'o', norma: 'q', gold: 'q', race: 'q', byuro: 'q', tower: 'q', fish: 'q', court: 'q', surv: 'q', yol: 'q', dalil: 'q', kodeks: 'q' };
+
 /** Mashq maydoni (fanlar bo'yicha mashq turlari). */
 export const MASHQLAR = [
   { id: 'blits', nom: 'Blits', tavsif: "60 soniyada iloji boricha ko'p to'g'ri javob", tur: 'yakka', ikonka: 'olov' },
