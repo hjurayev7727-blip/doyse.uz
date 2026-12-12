@@ -655,7 +655,7 @@ export async function teacherDecide(S, env, q, ok, id) {
   }
   if (!(await orderCancel(S, o, 'rad etildi (bot)'))) return done('ℹ Allaqachon ko‘rib chiqilgan: ' + o.name);
   if (o.gr === 'ak') akRejectNote(S, o); // Akademiya: sayt foydalanuvchisi tgu da yo'q
-  if (o.gr === 'kb') kbRejectNote(S, o);
+  if (o.gr === 'kb' || o.gr === 'kbb') kbRejectNote(S, o);
   if (o.gr === 'vip') vipRejectNote(S, o);
   const u = await S.db.prepare('SELECT tg, lang FROM tgu WHERE pk = ? AND blocked = 0').bind(o.pk).first();
   if (u) enqueue(S, [msg(u.tg, t(u.lang, 'payRejected'))]);

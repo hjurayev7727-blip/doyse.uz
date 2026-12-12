@@ -1,8 +1,8 @@
 // Sertifikat materiallari (12.12.2026, Sultan): yangi matn yozilmaydi — mavjud Notes (sert.note), GIPER (sert.giper),
 // qonun o'yinlari (sert.set) va A+ dars mashqi (web.aplus mashq.start) ko'rsatiladi.
 //   /sertifikat/darslik/:sinf   — darslik darslari ro'yxati
-//   /sertifikat/dars/:m         — dars: konspekt + shu dars bo'yicha 10 savollik mashq
-//   /sertifikat/qonun?id=       — qonun: konspekt, test, o'yin, rasmiy matn (lex.uz)
+//   /sertifikat/dars/:m         — dars: shu dars bo'yicha 10 savollik test (12.12: konspekt olib tashlandi)
+//   /sertifikat/qonun?id=       — qonun: test, o'yin, rasmiy matn (lex.uz)
 //   /sertifikat/oyin?id=        — qonun bo'yicha o'yin (Doyse o'yin dvigateli)
 //   /sertifikat/giper/:n?       — GIPER dasturi (28 kun)
 // Qulf (01.12 qoidasi, 12.12 tasdiqlandi): har darslikning 1-darsi va Konstitutsiya bepul; qolganining boshi ko'rinadi, davomi Premium.
@@ -84,7 +84,7 @@ function darslik(sinf) {
   return sahifa(
     nom,
     YOL,
-    h('p.kichik', son(d.darslar.length) + ' ta dars. Har darsda konspekt va shu dars bo‘yicha 10 savollik mashq.'),
+    h('p.kichik', son(d.darslar.length) + ' ta dars. Darsni bosing — shu dars bo‘yicha 10 savollik test.'),
     h(
       'div.ruyxat',
       ...d.darslar.map((x, i) =>
@@ -113,8 +113,8 @@ function dars(m) {
   return sahifa(
     x.t,
     [...YOL, { nom: d.sinf + '-sinf darsligi', url: '/sertifikat/darslik/' + d.sinf }],
-    h('div.qator-amal', tugma('Mashq · 10 savol', { ikonka: 'strelka', onclick: mashq }), xabar),
-    konspekt(x.m, { nom: 'Konspekt' }),
+    h('p.kichik', d.sinf + '-sinf darsligi · 10 ta savol · javobdan keyin izoh va manba'),
+    h('div.qator-amal', tugma('Testni boshlash', { ikonka: 'strelka', onclick: mashq }), xabar),
     h(
       'div.qator-amal',
       oldin && tugma('Oldingi dars', { tur: 'oq', href: '/sertifikat/dars/' + oldin.m }),
@@ -123,26 +123,27 @@ function dars(m) {
   );
 }
 
-/* ---------- qonun: konspekt, test, o'yin, lex.uz ---------- */
+/* ---------- qonun: test, o'yin, lex.uz (12.12: konspekt olib tashlandi) ---------- */
 async function qonun(id) {
   const r = await sertUy().catch(() => ({}));
   if (r.err && r.err !== 'auth') return sahifa('Qonun', YOL, xato(r.err, () => location.reload()));
   const q = (r.qonunlar || []).find(x => x.id === id);
   if (!q) return (await import('./topilmadi.js')).default();
-  const n = (q.soni?.y1 || 0) + (q.soni?.y2 || 0);
-  const note = qonunNote(q.nom);
+  const n = (q.soni?.y1 || 0) + (q.soni?.y2 || 0) + (q.soni?.o || 0);
   return sahifa(
     q.nom,
     [...YOL, { nom: 'Qonunlar', url: '/sertifikat/qonunlar' }],
     h('p.kichik', [q.n + '-hujjat', son(n) + ' ta savol', q.best != null ? 'eng yaxshi natijangiz: ' + q.best + '%' : 'hali ishlanmagan'].join(' · ')),
-    note ? konspekt(note.m, { nom: 'Konspekt' }) : null,
     blok(
       'Mashq qilish',
       { id: 'sm-t' },
       h(
         'div.ruyxat',
-        qator({ url: '/imtihon/qonun?id=' + encodeURIComponent(q.id), nom: 'Test · 30 savol', izoh: 'Har savolga izoh va qonun moddasi', ikonka: 'vazifa', rang: '#C99400', vaqt: '30 daqiqa' }),
-        qator({ url: '/sertifikat/oyin?id=' + encodeURIComponent(q.id), nom: "O'yin", izoh: 'Viktorina, xotira juftlari va tasnif — shu qonun savollari bilan', ikonka: 'oyinlar', rang: '#6A3FB5', vaqt: '5 daqiqa' }),
+        n < 5
+          ? h('p.kichik', 'Bu qonun bo‘yicha test tez orada qo‘shiladi.')
+          : qator({ url: '/imtihon/qonun?id=' + encodeURIComponent(q.id), nom: 'Test · ' + son(n) + ' savol', izoh: 'Bazadagi hamma savol, har biriga izoh va qonun moddasi', ikonka: 'vazifa', rang: '#C99400', vaqt: son(n) + ' daqiqa' }),
+        n >= 5 &&
+          qator({ url: '/sertifikat/oyin?id=' + encodeURIComponent(q.id), nom: "O'yin", izoh: 'Viktorina, xotira juftlari va tasnif — shu qonun savollari bilan', ikonka: 'oyinlar', rang: '#6A3FB5', vaqt: '5 daqiqa' }),
         q.lex && qator({ url: q.lex, nom: 'Rasmiy matn (lex.uz)', izoh: 'Qonunning amaldagi tahriri', ikonka: 'oyna', yangiOyna: true }),
       ),
     ),

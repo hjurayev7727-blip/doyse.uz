@@ -141,6 +141,12 @@ r = await K.PUBLIC_KITOBSOT['web.kitob.bosma'](mkS(), {
   soni: 2,
 });
 ok(r.ok && r.jami === 110000, 'bosma buyurtma', r);
+ok(r.url, 'bosma Payme havolasi', r);
+const prow = D.prepare('SELECT * FROM pay WHERE id = ?').get(r.id);
+ok(prow && prow.gr === 'kbb' && prow.amount === 110000 && prow.status === 'new', 'bosma pay qatori', prow);
+const pp = await orderPaid(mkS(), await P.orderGet(mkS(), r.id), 'ext2');
+ok(pp.status === 'paid', 'bosma to‘landi', pp);
+ok(!(await K.kitobOlinganmi(mkS(), 501, 'qonunchilik-1')), 'bosma elektronni ochmaydi');
 r = await K.PUBLIC_KITOBSOT['web.kitob.bosma'](mkS(), {
   stok: tok,
   id: 'dha',

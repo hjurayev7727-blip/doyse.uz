@@ -9,7 +9,7 @@ export function kitoblarBlok({ id = 'kitoblar', izoh = 'Sertifikatga tayyorlov u
   return h(
     'section.kitoblar',
     { id, 'aria-labelledby': id + '-s' },
-    h('div.kitoblar__bosh', h('h2.h3', { id: id + '-s' }, 'Kitoblar'), h('p.kichik', izoh)),
+    h('div.kitoblar__bosh', h('h2.h3', { id: id + '-s' }, 'Kitoblar'), izoh ? h('p.kichik', izoh) : null),
     h('div.kitoblar__qator', ...KITOBLAR.map(kitob)),
   );
 }

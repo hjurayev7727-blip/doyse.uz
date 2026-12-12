@@ -1,6 +1,6 @@
 // Kitob sotib olish (12.12.2026, Sultan: «sayt to'lovi + bosmaga buyurtma», narxlar sultonjuraev.uz dagi bilan bir xil).
 // Elektron nusxa: sayt to'lovi (Payme) → to'lovdan so'ng shu o'quvchida to'liq kitob ochiladi; fayl berilmaydi.
-// Bosma: rangli yoki oq-qora, ism, telefon, manzil, soni → buyurtma Telegramga boradi, siz bilan bog'lanishadi.
+// Bosma: rangli yoki oq-qora, ism, telefon, manzil, soni → Payme (yetkazish narx ichida) → to'langach buyurtma adminga Telegramda.
 import { h, mount, son } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
 import { S } from '../core/sessiya.js';
@@ -60,7 +60,8 @@ export function bosmaBuyurtma(id, narx) {
     kirit('Soni', { name: 'soni', type: 'number', min: 1, max: 50, value: 1, inputmode: 'numeric' }),
     h('div.kbs-jami', h('span', 'Jami'), jami),
     xato,
-    tugma('Buyurtma berish', { type: 'submit', keng: true }),
+    tugma('Payme orqali to‘lash', { type: 'submit', keng: true }),
+    h('p.kichik', 'Yetkazish narx ichida. To‘lovdan so‘ng kitob ko‘rsatilgan manzilga yuboriladi.'),
   );
   const hisob = () => {
     const f = forma.elements;
@@ -85,10 +86,11 @@ export function bosmaBuyurtma(id, narx) {
       xato.hidden = false;
       return;
     }
+    if (r.url) return location.assign(r.url);
     mount(
       forma.parentNode,
       h('p', h('strong', 'Buyurtma №' + r.id + ' qabul qilindi.')),
-      h('p', 'Jami: ' + so(r.jami) + '. Tez orada siz bilan telefon orqali bog‘lanib, to‘lov va yetkazishni kelishamiz.'),
+      h('p', 'Jami: ' + so(r.jami) + '. Onlayn to‘lov hozir ishlamayapti, siz bilan telefon orqali bog‘lanib, to‘lovni kelishamiz.'),
     );
   });
   hisob();

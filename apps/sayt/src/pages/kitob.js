@@ -62,6 +62,8 @@ export default async function kitobSahifa({ p }) {
       ),
     );
   if (r.narx) sahifalar.append(bosmaBuyurtma(k.id, r.narx));
+  if (new URLSearchParams(location.search).has('bosma'))
+    sahifalar.prepend(h('div.karta.kb-davomi', h('strong', 'Bosma buyurtma qabul qilindi'), h('p', 'To‘lov tasdiqlangach buyurtma sizning manzilingizga yuboriladi. Telegramga ham xabar keladi.')));
 
   const otish = n => {
     const t = sahifalar.querySelector(`[data-n="${Math.min(Math.max(1, n), r.m)}"]`);

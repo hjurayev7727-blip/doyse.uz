@@ -83,39 +83,76 @@ export const PUBLIC_KITOBSOT = {
       manzil = str(b.manzil, 200).trim(),
       soni = Math.max(1, Math.min(50, Math.floor(Number(b.soni)) || 1));
     if (!ism || !manzil || !/^[+\d][\d\s()-]{6,}$/.test(tel)) return { err: 'forma' };
-    if (!(await rl(S, 'kbo:' + s.tg, 3, 3600))) return { err: 'slow' };
-    const k = KITOB_NARX[id],
-      jami = k[tur] * soni,
-      oid = 'P' + rnd(8);
-    await S.set('kbo_' + oid, { id, tur, soni, jami, ism, tel, manzil, tg: s.tg, t: now() });
-    if (S.env?.OUTBOX) {
-      const text =
-        '📦 Bosma kitob buyurtmasi #' +
-        oid +
-        '\n' +
-        k.nom +
-        ' · ' +
-        (tur === 'rangli' ? 'rangli' : 'oq-qora') +
-        ' · ' +
-        soni +
-        ' dona · ' +
-        so(jami) +
-        '\nIsm: ' +
-        ism +
-        '\nTelefon: ' +
-        tel +
-        '\nManzil: ' +
-        manzil +
-        '\nTelegram ID: ' +
-        s.tg;
-      enqueue(
-        S,
-        (await adminRows(S)).map(a => ({ m: 'sendMessage', p: { chat_id: a.tg, text } })),
-      );
-    }
-    return { ok: 1, id: oid, jami };
+    if (!(await rl(S, 'kbo:' + s.tg, 4, 3600))) return { err: 'slow' };
+    const jami = KITOB_NARX[id][tur] * soni, // 12.12: yetkazish narx ichida
+      oid = 'P' + rnd(9),
+      d = { id, tur, soni, jami, ism, tel, manzil, tg: s.tg, t: now() };
+    await S.set('kbo_' + oid, d);
+    // 12.12 (Sultan): bosma ham Payme orqali — bitta oynada manzil, keyin to'lov; buyurtma adminga to'langandan keyin boradi
+    const r = await paymeSiteOrder(
+      S,
+      { id: oid, pk: 'tg:' + s.tg, gr: 'kbb', name: str(s.name, 80) || ism, amount: jami, note: 'kbb:' + id },
+      '/kitob/' + id + '?bosma=',
+    );
+    if (r.url) return { ok: 1, id: oid, jami, url: r.url };
+    // Payme o'chiq bo'lsa — buyurtma to'lanmagan holda adminga boradi, telefon orqali kelishiladi
+    adminBosma(S, oid, d, false);
+    return { ok: 1, id: oid, jami, tolanmagan: 1 };
   },
 };
+
+async function adminBosma(S, oid, d, tolandi) {
+  if (!S.env?.OUTBOX) return;
+  const text =
+    (tolandi ? '✅ TO‘LANGAN bosma kitob buyurtmasi #' : '📦 Bosma kitob buyurtmasi (to‘lanmagan) #') +
+    oid +
+    '\n' +
+    KITOB_NARX[d.id].nom +
+    ' · ' +
+    d.tur +
+    ' · ' +
+    d.soni +
+    ' dona · ' +
+    so(d.jami) +
+    '\nIsm: ' +
+    d.ism +
+    '\nTelefon: ' +
+    d.tel +
+    '\nManzil: ' +
+    d.manzil +
+    '\nTelegram ID: ' +
+    d.tg;
+  enqueue(
+    S,
+    (await adminRows(S)).map(a => ({ m: 'sendMessage', p: { chat_id: a.tg, text } })),
+  );
+}
+
+export const isKbbOrder = o => o?.gr === 'kbb' && /^kbb:/.test(o.note || '');
+// Bosma buyurtma to'landi (orderPaid): buyurtma yopiladi, adminga manzil bilan xabar, o'quvchiga tasdiq.
+export async function kbbPaid(S, o, ext) {
+  const r = await S.db
+    .prepare(
+      "UPDATE pay SET status = 'paid', ext = COALESCE(?, ext), done = ? WHERE id = ? AND status IN ('new', 'pending')",
+    )
+    .bind(ext || null, now(), o.id)
+    .run();
+  if (!r.meta?.changes) return { ...o, dup: 1 };
+  const d = await S.get('kbo_' + o.id);
+  if (d) await adminBosma(S, o.id, d, true);
+  const tg = Number(String(o.pk).replace(/^tg:/, ''));
+  if (tg && S.env?.OUTBOX)
+    enqueue(S, [
+      {
+        m: 'sendMessage',
+        p: {
+          chat_id: tg,
+          text: '✅ Bosma kitob buyurtmasi #' + o.id + ' to‘landi. Kitob ko‘rsatilgan manzilga yuboriladi.',
+        },
+      },
+    ]);
+  return { ...o, status: 'paid', kurs: 'Bosma kitob' };
+}
 
 export const isKbOrder = o => o?.gr === 'kb' && NOTE.test(o.note || '');
 // orderPaid (premium.mjs) dan: avval kitob ochiladi (takror chaqiruvda ham xavfsiz), so'ng buyurtma yopiladi.

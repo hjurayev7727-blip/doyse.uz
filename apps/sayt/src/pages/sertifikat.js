@@ -1,4 +1,4 @@
-// Sertifikat (M14; 12.12 Sultan): tepada imtihongacha kunlik yo'l, ostida tablar: Darsliklar · Qonunlar · Testlar · Natija.
+// Sertifikat (12.12 Sultan): tepada faqat kitoblar, ostida tablar: Darsliklar · Qonunlar · Testlar · Natija. Ortiqcha matn va kartalar yo'q.
 // Reja (Testlar takrori), chempionat va reyting olib tashlandi. Darsliklar (94 dars) va 40 qonun — mavjud Notes (sert.note) va
 // eski mini app katalogi (data/sert-notes.json); yangi matn yozilmaydi.
 import { h, son } from '../core/dom.js';
@@ -61,7 +61,6 @@ export default async function sertifikat({ p }) {
   // Bugungi qadam: hali ishlanmagan yoki eng past natijali qonun
   const zaif = [...Q].sort((a, b) => (a.best ?? -1) - (b.best ?? -1))[0];
 
-  const yol = kunlikYol({ kun, oraliq, zaif });
   const tabNav = h(
     'nav.ichki-tab',
     { 'aria-label': 'Sertifikat bo‘limlari' },
@@ -75,12 +74,12 @@ export default async function sertifikat({ p }) {
       'div.sahifa',
       blok(
         'Maktab darsliklari',
-        { id: 's-d', izoh: '8–11-sinf «Huquq» darsliklari: har darsda konspekt va shu dars bo‘yicha mashq' },
+        { id: 's-d' },
         h('div.sert-darslik', ...DARSLIKLAR.map(darslikMuqova)),
       ),
       blok(
         'GIPER dasturi',
-        { id: 's-g', izoh: 'Imtihonga ' + GIPER.length + ' kunlik tayyorlov: har kuni bitta material' },
+        { id: 's-g' },
         h('div.ruyxat', qator({ url: '/sertifikat/giper', nom: 'GIPER dasturi · ' + GIPER.length + ' kun', izoh: '1-kun bepul namuna', ikonka: 'kalendar', rang: '#C99400' })),
       ),
     );
@@ -95,7 +94,7 @@ export default async function sertifikat({ p }) {
     ichi = Q.length
       ? blok(
           Q.length + ' ta qonun',
-          { id: 's-q', izoh: 'Har qonunda: konspekt, test, o‘yin va rasmiy matn (lex.uz)' },
+          { id: 's-q' },
           h('label.sert-izla', ikon('qidiruv', { o: 20 }), h('input', { type: 'search', placeholder: 'Qonun nomini yozing', 'aria-label': 'Qonun qidirish', oninput: e => chiz(e.target.value.trim()) })),
           ruyxat,
         )
@@ -107,25 +106,25 @@ export default async function sertifikat({ p }) {
     const qRuyxat = h('div.ruyxat');
     const qChiz = soz => {
       const L = Q.filter(q => !soz || q.nom.toLowerCase().includes(soz.toLowerCase()));
-      qRuyxat.replaceChildren(...(L.length ? L.map(q => qonunQator(q, 0, true)) : [h('p.kichik', 'Bunday qonun topilmadi.')]));
+      qRuyxat.replaceChildren(...(L.length ? L.map(q => qonunQator(q)) : [h('p.kichik', 'Bunday qonun topilmadi.')]));
     };
     qChiz('');
     ichi = h(
       'div.sahifa',
       blok(
         'Imtihon formatidagi testlar',
-        { id: 's-t', izoh: 'Rasmiy format, kunlik test va xatolar ustida ishlash' },
+        { id: 's-t' },
         h('div.ruyxat', ...['sinov', 'kunlik', 'aqlli'].map(id => SERT_XIZMAT.find(x => x.id === id)).map(x => qator({ url: '/sertifikat/' + x.id, nom: x.nom, izoh: x.izoh, ikonka: x.ikonka, rang: '#C99400', vaqt: x.vaqt }))),
       ),
       blok(
         'Darslik testlari',
-        { id: 's-td', izoh: '8–11-sinf darsliklari: har dars bo‘yicha 10 savollik mashq' },
+        { id: 's-td' },
         h('div.ruyxat', ...DARSLIKLAR.map(d => qator({ url: '/sertifikat/darslik/' + d.sinf, nom: d.sinf + '-sinf darsligi testlari', izoh: son(d.darslar.length) + ' ta dars, har birida mashq', ikonka: 'fanlar', rang: '#C99400' }))),
       ),
       Q.length
         ? blok(
             'Qonunchilik testlari',
-            { id: 's-tq', izoh: Q.length + ' ta qonun: har biri bo‘yicha test' },
+            { id: 's-tq' },
             h('label.sert-izla', ikon('qidiruv', { o: 20 }), h('input', { type: 'search', placeholder: 'Qonun nomini yozing', 'aria-label': 'Qonun testini qidirish', oninput: e => qChiz(e.target.value.trim()) })),
             qRuyxat,
           )
@@ -142,7 +141,7 @@ export default async function sertifikat({ p }) {
         natijaBand('Taxminiy natija', oraliq ? oraliq.join('–') + '%' : '—', 'imtihonda kutilgan oraliq'),
       ),
       tartib.length
-        ? blok('Qonunlar bo‘yicha', { id: 's-n', izoh: 'Eng zaifidan boshlab — shu tartibda takrorlang' }, h('div.ruyxat', ...tartib.map(qonunQator)))
+        ? blok('Qonunlar bo‘yicha', { id: 's-n' }, h('div.ruyxat', ...tartib.map(qonunQator)))
         : bosh({ ikonka: 'grafik', nom: 'Hali natija yo‘q', matn: 'Birinchi testni ishlang — natijalar shu yerda chiqadi.', amal: tugma('Kunlik testni boshlash', { href: '/sertifikat/kunlik' }) }),
       tugma('Barcha urinishlar tarixi', { tur: 'oq', href: '/sertifikat/tarix' }),
     );
@@ -153,17 +152,9 @@ export default async function sertifikat({ p }) {
     desc: "Huquq milliy sertifikati imtihoniga tayyorlov: kunlik yo'l, 40 ta qonun bo'yicha testlar, sinov imtihoni va natijalar.",
     node: h(
       'div.sahifa',
-      bolimBosh({
-        nom: 'Sertifikat',
-        izoh: 'Huquq milliy sertifikatiga tayyorlov',
-        rasm: '/rasm/kampus/imtihon.webp',
-        qidiruv: 'Qonun yoki modda qidiring',
-        vidjet: kun != null ? { nom: 'Imtihongacha', qiymat: son(kun) + ' kun' } : null,
-        kartalar: SERT_KARTA,
-      }),
-      yol,
+      sarlavha({ nom: 'Sertifikat' }),
       !kirganmi() && kirishKerak('Natijalarni saqlash va testlarni ishlash'),
-      kitoblarBlok({ izoh: '2 ta qonunchilik kitobi va DHA qo‘llanmasi' }),
+      kitoblarBlok({ izoh: null }),
       tabNav,
       ichi,
     ),
@@ -203,18 +194,22 @@ function natijaBand(nom, qiymat, izoh) {
   return h('div.sert-natija__band', h('span.kichik', nom), h('strong.sert-natija__son', qiymat), h('span.kichik', izoh));
 }
 
-function qonunQator(q, _i, test = false) {
+// 12.12 (Sultan): qator avval qonun sahifasiga (qisqa oyna: savollar soni, natija, Boshlash); savoli yo'q qonun — «Tez orada», bosilmaydi
+const savolSoni = q => (q.soni?.y1 || 0) + (q.soni?.y2 || 0) + (q.soni?.o || 0);
+function qonunQator(q) {
+  const n = savolSoni(q),
+    bor = n >= 5;
   return h(
-    'a.qator.qonun',
-    { href: (test === true ? '/imtihon/qonun?id=' : '/sertifikat/qonun?id=') + encodeURIComponent(q.id) },
+    bor ? 'a.qator.qonun' : 'div.qator.qonun.qonun--yoq',
+    bor ? { href: '/sertifikat/qonun?id=' + encodeURIComponent(q.id) } : { 'aria-disabled': 'true' },
     h('span.qonun__n', String(q.n)),
     h(
       'span.qator__matn',
       h('span.qator__nom', q.nom),
-      h('span.qator__meta', h('span', son((q.soni?.y1 || 0) + (q.soni?.y2 || 0)) + ' ta savol'), q.best != null ? h('span', 'eng yaxshi: ' + q.best + '%') : h('span', 'hali ishlanmagan')),
-      q.best != null && progress(q.best, 100, { nom: q.nom + ' natijasi' }),
+      h('span.qator__meta', bor ? [h('span', son(n) + ' ta savol'), q.best != null ? h('span', 'eng yaxshi: ' + q.best + '%') : h('span', 'hali ishlanmagan')] : h('span', 'Tez orada')),
+      bor && q.best != null && progress(q.best, 100, { nom: q.nom + ' natijasi' }),
     ),
-    ikon('ong', { o: 18, sinf: 'qator__strelka' }),
+    bor ? ikon('ong', { o: 18, sinf: 'qator__strelka' }) : null,
   );
 }
 
