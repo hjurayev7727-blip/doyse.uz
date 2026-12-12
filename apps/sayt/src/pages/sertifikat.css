@@ -423,3 +423,28 @@
   font-size: 13px;
   font-weight: 700;
 }
+/* Z19: rasmiy darslik muqovasi (titul sahifa) plitka ichida */
+.sert-dt__muq {
+  position: relative;
+  justify-self: stretch;
+  display: block;
+  aspect-ratio: 3 / 4;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 0 0 1px var(--chiziq);
+}
+.sert-dt__muq img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+.sert-dt__muq .sert-dt__sinf {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  font-size: 20px;
+  padding: 4px 10px;
+}

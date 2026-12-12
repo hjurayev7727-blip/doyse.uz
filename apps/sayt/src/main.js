@@ -1,4 +1,5 @@
 // doyse.uz / mini.doyse.uz — kirish nuqtasi. Bitta kod, ikkala manzil (K4).
+import { holatPing } from './core/holat.js';
 import '@fontsource-variable/montserrat/wght.css';
 import '@fontsource-variable/inter/wght.css';
 import './styles/tokens.css';
@@ -126,6 +127,7 @@ async function chiz(r) {
     const faolTab = node.querySelector?.('.ichki-tab a.faol')?.textContent.trim().toLowerCase();
     if (faolTab) for (const s of node.querySelectorAll('h2')) { const t = s.textContent.trim().toLowerCase(); if (t === faolTab || t.startsWith(faolTab + ' ')) s.hidden = true; }
     mount(asosiy, node);
+    holatPing(r.path);
     asosiy.classList.remove('kirdi');
     void asosiy.offsetWidth;
     asosiy.classList.add('kirdi');

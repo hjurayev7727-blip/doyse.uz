@@ -31,6 +31,7 @@ import { b64 } from './avatar.mjs';
 import { INLINE_SRC } from './modes.mjs';
 import { fileKind } from './taqdim.mjs';
 import { tgApi } from './outbox.mjs';
+import { dmPk, dmContact, dmContacts } from './ijtimoiy.mjs';
 
 const fail = e => ({ err: e, e });
 const isKo = pk => String(pk || '').startsWith('ko_');
@@ -194,7 +195,8 @@ async function roomKey(S, w, room) {
     return id ? 'y9chat_t_' + id : null;
   }
   if (room.startsWith('f:')) {
-    const pk = await friendPk(S, w, room.slice(2, 12));
+    // 12.12 Z15: hamma hammaga — do'st bo'lmasa ham tavsiya/qidiruv/QR orqali chiqqan id bilan (bloklanmagan bo'lsa)
+    const pk = (await friendPk(S, w, room.slice(2, 12))) || (await dmPk(S, w, room.slice(2, 12)));
     return pk ? 'y9dm_' + [String(w.pk), String(pk)].sort().join('_') : null;
   }
   return null;
@@ -291,9 +293,17 @@ async function chatRooms(S, w, seen) {
   const tid = await S.get('tmof_' + w.pk),
     team = tid ? await S.get('tm_' + tid) : null;
   if (team) rooms.push({ room: 't', title: team.name });
-  for (const [pk] of [...(await friendMap(S, w))].slice(0, 10)) {
+  const onl = (await S.get('ij_onl')) || {},
+    dpk = [...new Set([...[...(await friendMap(S, w))].slice(0, 10).map(x => x[0]), ...(await dmContacts(S, w.pk))])];
+  for (const pk of dpk) {
     const r = await S.db.prepare('SELECT name FROM mem WHERE pk = ?').bind(pk).first();
-    rooms.push({ room: 'f:' + (await friendId(pk)), title: r?.name ? shortName(r.name).name : 'Talaba' });
+    const o = onl[pk],
+      on = o && o.h !== 0 && now() - o.t < 5 * 60e3;
+    rooms.push({
+      room: 'f:' + (await friendId(pk)),
+      title: r?.name ? shortName(r.name).name : 'Talaba',
+      ...(on ? { onl: 1 } : o && o.h !== 0 ? { seen: o.t } : {}),
+    });
   }
   for (const x of rooms) {
     const key = await roomKey(S, w, x.room),
@@ -790,6 +800,15 @@ export const PUBLIC_Y9 = {
     );
     await poke(S, key);
     // egasi 28.11: bot xabari faqat shaxsiy xabar va @eslatma uchun (10 daq 1 ta, 23–08 jim)
+    if (key.startsWith('y9dm_'))
+      await dmContact(
+        S,
+        String(w.pk),
+        key
+          .slice(5)
+          .split('_')
+          .find(p => p !== String(w.pk)),
+      );
     if (key.startsWith('y9dm_'))
       await notify(
         S,
