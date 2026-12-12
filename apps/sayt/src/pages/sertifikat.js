@@ -77,7 +77,8 @@ export default async function sertifikat({ p }) {
     ichi = blok(
       'Maktab darsliklari',
       { id: 's-d' },
-      h('div.plitka-tor.sert-dt-tor', ...DARSLIKLAR.map(d => h('a.plitka.sert-dt', { href: '/sertifikat/darslik/' + d.sinf, style: '--r:#C99400' }, h('span.sert-dt__muq', h('img', { src: '/rasm/darslik/dha-' + d.sinf + '.webp', alt: d.nom + ' darsligi muqovasi', loading: 'lazy', width: 120, height: 170 }), h('span.sert-dt__sinf', String(d.sinf), h('small', '-sinf'))), h('span.plitka__nom', 'Davlat va huquq asoslari'), h('span.kichik', son(d.darslar.length) + ' ta dars · test')))),
+      // P44 (12.12): ixcham qatorlar, kichik muqova
+      h('div.ruyxat.sert-dq', ...DARSLIKLAR.map(d => h('a.sert-dq__q', { href: '/sertifikat/darslik/' + d.sinf }, h('img.sert-dq__muq', { src: '/rasm/darslik/dha-' + d.sinf + '.webp', alt: '', loading: 'lazy', width: 36, height: 50 }), h('span.sert-dq__matn', h('strong', d.nom), h('span.kichik', son(d.darslar.length) + ' ta dars · har darsda test')), ikon('ong', { o: 18 })))),
       h('div.ruyxat', qator({ url: '/sertifikat/giper', nom: 'GIPER dasturi', izoh: GIPER.length + ' kunlik tayyorlov', ikonka: 'kalendar', rang: '#C99400' })),
     );
   } else if (tab === 'kitoblar') {
@@ -167,6 +168,8 @@ function kunlikYol({ kun, oraliq, zaif }) {
     ),
     h(
       'div.sert-yol__ong',
+      // P43: hafta nuqtalari izohli
+      h('span.hafta__izoh', 'Bu hafta: ' + kunlar.filter(k => k.classList.contains('hafta__kun--tayyor')).length + '/7 kun'),
       h('ol.hafta', { 'aria-label': 'Shu hafta' }, ...kunlar),
       h('div.sert-yol__taxmin', h('span.kichik', 'Taxminiy natija'), h('strong', oraliq ? oraliq.join('–') + '%' : '—'), h('span.kichik', oraliq ? 'testlaringiz asosida' : 'birinchi testdan keyin chiqadi')),
     ),

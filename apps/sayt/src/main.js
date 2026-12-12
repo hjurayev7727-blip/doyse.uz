@@ -127,7 +127,7 @@ async function chiz(r) {
     addEventListener('wheel', () => (tegdiEsda = true), { once: true, passive: true });
     asosiy.removeAttribute('aria-busy');
     if (r.pop && history.state?.y != null) requestAnimationFrame(() => scrollTo({ top: history.state.y }));
-    else scrollTo({ top: 0 });
+    else if (!tabJoyQayt(true)) scrollTo({ top: 0 });
   } else if (!asosiy.firstChild || asosiy.dataset.yol !== r.path) mount(asosiy, h('div.sahifa', skelet('karta', 3)));
   asosiy.dataset.yol = r.path;
   try {
@@ -159,7 +159,7 @@ async function chiz(r) {
       const y = r.pop && history.state?.y != null && !tegdiEsda ? history.state.y : scrollY;
       mount(asosiy, node);
       holatPing(r.path);
-      requestAnimationFrame(() => scrollTo({ top: y }));
+      if (!tabJoyQayt()) requestAnimationFrame(() => scrollTo({ top: y }));
       return;
     }
     mount(asosiy, node);
@@ -181,7 +181,7 @@ async function chiz(r) {
       setTimeout(qoy, 300);
       setTimeout(qoy, 800);
     }
-    else scrollTo({ top: 0 });
+    else if (!tabJoyQayt()) scrollTo({ top: 0 });
   } catch (e) {
     console.error(e);
     if (meniki === navbat) mount(asosiy, xato(navigator.onLine ? 'srv' : 'net', () => chiz(r)));
@@ -223,3 +223,25 @@ async function ishga() {
 ishga();
 
 export { bor, S, h };
+
+// P46 (12.12): ichki tab bosilganda sahifa tepaga sakramaydi — tablar ekranda o'sha joyda qoladi
+let tabJoy = null;
+addEventListener(
+  'click',
+  e => {
+    const a = e.target.closest?.('.ichki-tab a[href]');
+    if (a && !e.ctrlKey && !e.metaKey) tabJoy = { top: a.closest('.ichki-tab').getBoundingClientRect().top, t: Date.now() };
+  },
+  true,
+);
+function tabJoyQayt(saqla = false) {
+  if (!tabJoy || Date.now() - tabJoy.t > 4000) return false;
+  const el = document.querySelector('#main .ichki-tab');
+  if (!el) return false;
+  const top = tabJoy.top;
+  if (!saqla) tabJoy = null;
+  const qoy = () => scrollTo({ top: Math.max(0, scrollY + el.getBoundingClientRect().top - top) });
+  qoy();
+  requestAnimationFrame(qoy);
+  return true;
+}
