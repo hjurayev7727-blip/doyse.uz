@@ -16,7 +16,7 @@ export const BOLIM = [
   { id: '', nom: 'Hamyon', ikon: 'hamyon', izoh: 'Balans, tarix va bepul topish' },
   { id: 'olish', nom: 'Coin olish', ikon: 'plus', izoh: 'Paketlar: Payme yoki Telegram Stars' },
   { id: 'yuborish', nom: 'Yuborish', ikon: 'yuborish', izoh: 'Do‘stga yoki kod bo‘yicha' },
-  { id: 'shop', nom: 'Shop', ikon: 'yulduz', izoh: 'Bezaklar, sovg‘alar, paketlar' },
+  { id: 'shop', nom: 'Do‘kon', ikon: 'yulduz', izoh: 'Bezaklar, sovg‘alar, paketlar' },
   { id: 'bozor', nom: 'Bozor', ikon: 'ulash', izoh: 'Bezaklarni o‘zaro sotish' },
   { id: 'auksion', nom: 'Auksion', ikon: 'soat', izoh: '24 soatlik lotlar, haftalik Doyse auksioni' },
   { id: 'sovgalar', nom: 'Sovg‘alar', ikon: 'kubok', izoh: 'Mavsum poygasi va buyurtmalarim' },
@@ -79,7 +79,7 @@ export default async function coin({ p = {} }) {
       ...[
         ['olish', 'Olish', 'plus'],
         ['yuborish', 'Yuborish', 'yuborish'],
-        ['shop', 'Sarflash', 'yulduz'],
+        ['sovgalar', 'Sovg‘alar', 'kubok'],
         ['', 'Tarix', 'soat'],
       ].map(([id, nom, ik]) => h('a.coin-amal', { href: '/coin' + (id ? '/' + id : '') + (nom === 'Tarix' ? '#tarix' : ''), class: id === bolim.id && nom !== 'Tarix' ? 'faol' : '' }, h('span', ikon(ik, { o: 20 })), nom)),
     ),
@@ -91,10 +91,21 @@ export default async function coin({ p = {} }) {
       h('a.band', { href: '/coin' + (b.id ? '/' + b.id : ''), class: b.id === bolim.id ? 'faol' : '', 'aria-current': b.id === bolim.id ? 'page' : null }, h('span.band__ik', ikon(b.ikon, { o: 20 })), h('span.band__nom', b.nom)),
     ),
   );
+  // 12.12 15:36 (Sultan, Z7): bitta Hamyon sahifasi — telefonda ham tablar: Hamyon · Do'kon · Bozor · Auksion
+  const tabId = ['', 'shop', 'bozor', 'auksion'];
+  const tablar = h(
+    'nav.ichki-tab.coin-tablar',
+    { 'aria-label': 'Hamyon bo‘limlari' },
+    ...tabId.map(id => {
+      const b = BOLIM.find(x => x.id === id);
+      const faol = id === bolim.id || (!id && !tabId.includes(bolim.id));
+      return h('a', { href: '/coin' + (id ? '/' + id : ''), class: faol ? 'faol' : '', 'aria-current': faol ? 'page' : null }, b.nom);
+    }),
+  );
   mount(ichi, await (QISM[bolim.id] || QISM[''])(D, qayta));
   return {
-    title: bolim.id ? bolim.nom + ' — Doyse coin' : 'Doyse coin',
-    node: h('div.sahifa', sarlavha({ yol, nom: bolim.id ? bolim.nom : 'Doyse coin', izoh: bolim.id ? bolim.izoh : 'Coin topish, sotib olish, sarflash va yuborish — hammasi shu yerda.' }), hero, h('div.coin-joy', menyu, ichi)),
+    title: bolim.id ? bolim.nom + ' — Hamyon' : 'Hamyon — Doyse coin',
+    node: h('div.sahifa', sarlavha({ yol, nom: 'Hamyon' }), hero, tablar, h('div.coin-joy', menyu, ichi)),
   };
 }
 

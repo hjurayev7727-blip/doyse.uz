@@ -465,3 +465,9 @@
   background: var(--sariq);
   color: var(--ustida-sariq);
 }
+/* Z7: Hamyon tablari — telefonda; kompyuterda chap menyu bor */
+@media (min-width: 1024px) {
+  .coin-tablar {
+    display: none;
+  }
+}
