@@ -1212,47 +1212,64 @@
   gap: var(--s4);
 }
 .kitob {
-  display: flex;
-  align-items: center;
-  gap: var(--s3);
-  padding: var(--s3);
-  border-radius: var(--r-sm);
-  background: var(--yuza);
-  border: 1px solid var(--chiziq);
-  box-shadow: var(--soya);
+  display: grid;
+  align-content: start;
+  gap: var(--s2);
+  padding: 0;
+  border: 0;
+  background: none;
   color: inherit;
-  text-decoration: none;
-}
-a.kitob:hover {
-  box-shadow: var(--soya-kotar);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
 }
 .kitob__muqova {
-  flex: none;
-  width: 56px;
-  height: 74px;
-  border-radius: calc(var(--r-sm) - var(--s3));
-  background: var(--kok);
-  color: var(--sariq);
-  display: grid;
-  place-items: center;
+  display: block;
+  aspect-ratio: 2480 / 3508;
+  border-radius: var(--r-sm);
   overflow: hidden;
+  background: var(--yuza-2);
+  box-shadow: var(--soya);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.kitob:hover .kitob__muqova,
+.kitob:focus-visible .kitob__muqova {
+  transform: translateY(-3px);
+  box-shadow: var(--soya-kotar);
 }
 .kitob__muqova img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
 }
 .kitob__matn {
   display: grid;
   gap: 2px;
   min-width: 0;
 }
-.kitob--kutish .kichik {
-  color: var(--diqqat);
+.kitob__holat {
+  font-size: 14px;
+  font-weight: 700;
+  color: #a87800;
+}
+.kitoblar__qator {
+  max-width: 720px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .kitob__muqova {
+    transition: none;
+  }
 }
 @media (max-width: 767px) {
   .kitoblar__qator {
-    grid-template-columns: 1fr;
     gap: var(--s2);
+  }
+  .kitob__matn strong {
+    font-size: 13px;
+    line-height: 1.25;
+  }
+  .kitob__matn .kichik {
+    display: none;
   }
 }
