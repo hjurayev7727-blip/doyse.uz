@@ -59,7 +59,7 @@ function savol(X, q, { sek = 20, pick, kichik = false, olib = [] } = {}) {
       b.disabled = true;
       b.classList.add(k === q.c ? 'o-jav--togri' : k === j ? 'o-jav--xato' : 'o-jav--sokin');
     });
-    X.hit(g);
+    X.hit(g, q);
     pick(j, g, qoldi / (sek || 1));
   }
   node.tanla = tanla;
