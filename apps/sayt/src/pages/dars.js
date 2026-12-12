@@ -17,9 +17,6 @@ const TABLAR = [
 
 const DARS_KARTA = [
   { nom: 'Vazifalarim', url: '/kabinet/vazifalar', rasm: '/rasm/oyin/quiz.webp' },
-  { nom: 'Notes', url: '/dars/notes#dars-tab', rasm: '/rasm/muqova/fh.webp' },
-  { nom: 'Reyting', url: '/dars/reyting#dars-tab', rasm: '/rasm/oyin/race.webp' },
-  { nom: 'Guruh va davomat', url: '/dars/guruh#dars-tab', rasm: '/rasm/kampus/auditoriya.webp' },
   { nom: 'Seminarga kirish', url: '/kod', rasm: '/rasm/oyin/court.webp' },
   { nom: 'Sinov imtihoni', url: '/sertifikat/sinov', rasm: '/rasm/muqova/b-aplus.webp' },
 ];

@@ -1352,3 +1352,14 @@ main button > span > strong + small {
     height: auto;
   }
 }
+/* Bosh sahifa hero'sidagi rasmli kartalar (story qatori) to'rga aylanmaydi — gorizontal qator qoladi (Sultan 12.12 13:09) */
+.uy-hero .rk-qator:not(.rk-qator--kichik) {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+.uy-hero .rk-qator:not(.rk-qator--kichik) .rk {
+  width: 144px;
+  height: 206px;
+  aspect-ratio: auto;
+}

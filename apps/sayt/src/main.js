@@ -120,6 +120,9 @@ async function chiz(r) {
     const z = ota(r.path) && !node.querySelector?.('.nonyol, .bb__yol') ? zanjir(r.path) : [];
     if (z.length && node.prepend)
       node.prepend(h('nav.nonyol.nonyol--umumiy', { 'aria-label': "Sahifa yo'li" }, h('ol', ...z.map(y => h('li', h('a', { href: y.url }, y.nom))), title && h('li', h('span', { 'aria-current': 'page' }, title)))));
+    // K13 (12.12, Sultan): faol tab nomi ko'rinib turibdi — tab ichidagi bir xil sarlavha takrorlanmaydi
+    const faolTab = node.querySelector?.('.ichki-tab a.faol')?.textContent.trim().toLowerCase();
+    if (faolTab) for (const s of node.querySelectorAll('h2')) { const t = s.textContent.trim().toLowerCase(); if (t === faolTab || t.startsWith(faolTab + ' ')) s.hidden = true; }
     mount(asosiy, node);
     asosiy.classList.remove('kirdi');
     void asosiy.offsetWidth;

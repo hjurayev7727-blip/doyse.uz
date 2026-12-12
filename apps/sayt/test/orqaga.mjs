@@ -44,13 +44,20 @@ for (const [nom, vp] of [['tel', { width: 390, height: 844 }], ['komp', { width:
   if (Math.abs(y1 - y0) > 40) yomon(nom, 'surilgan joy saqlanmadi', y0, '→', y1);
   // K5: tab oxirgi joyni eslaydi (telefon tablari)
   if (nom === 'tel') {
+    // K16: ichki sahifada tablar yashirin
     await p.goto(BAZA + '/sertifikat/qonun?id=kons');
+    await p.waitForTimeout(700);
+    if (await p.locator('.tablar:visible').count()) yomon(nom, 'ichki sahifada tablar ko‘rinyapti');
+    // K5: tab oxirgi joyni eslaydi — bo'lim ichidagi yonma-yon tab (tablar ko'rinadi)
+    await p.goto(BAZA + '/sertifikat');
+    await p.waitForTimeout(500);
+    await p.locator('main nav a[href="/sertifikat/qonunlar"]').first().click();
     await p.waitForTimeout(700);
     await p.locator('.tab[data-url="/fanlar"]').click();
     await p.waitForTimeout(700);
     await p.locator('.tab[data-url="/sertifikat"]').click();
     await p.waitForTimeout(700);
-    if (!p.url().includes('/sertifikat/qonun?id=kons')) yomon(nom, 'tab joyni eslamadi', p.url());
+    if (!p.url().includes('/sertifikat/qonunlar')) yomon(nom, 'tab joyni eslamadi', p.url());
     await p.locator('.tab[data-url="/sertifikat"]').click();
     await p.waitForTimeout(700);
     if (new URL(p.url()).pathname !== '/sertifikat') yomon(nom, 'faol tab boshiga qaytarmadi', p.url());

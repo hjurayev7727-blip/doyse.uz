@@ -89,8 +89,9 @@ export default async function bosh() {
     desc: "Huquq milliy sertifikatiga tayyorlov, 29 ta yuridik fan, kurslar, darslar va o'yinlar — Doyse.",
     node: h(
       'div.sahifa.uy',
-      kirgan ? bugunKarta(ish, kun) : hero,
+      hero, // 12.12 13:09 (Sultan): kampus foni + rasmli kartalar qatori va Vidjetlar bosh sahifada qoladi (my.gov kabi)
       vidjetlar({ kirgan, kun, sert }),
+      kirgan && bugunKarta(ish, kun),
       !kirgan && h('a.uy-pill', { href: '/qidiruv' }, ikon('qidiruv', { o: 20 }), 'Qidiring'),
       !kirgan && mehmonTaklif(fanSoni),
       kitoblarBlok({ id: 'uy-kitob', izoh: 'Sertifikatga tayyorlov: 2 ta qonunchilik kitobi va DHA qo‘llanmasi' }),

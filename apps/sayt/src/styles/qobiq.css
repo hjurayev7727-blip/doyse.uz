@@ -711,3 +711,16 @@
     height: 46px;
   }
 }
+
+/* K16 (12.12): ichki sahifada (strelka chiqqan joyda) pastki tablar yashiriladi — joy ko'payadi, qaytish strelka orqali */
+@media (max-width: 1023px) {
+  .ichkarida .tablar {
+    display: none;
+  }
+  .ichkarida .murojaat {
+    bottom: calc(20px + env(safe-area-inset-bottom));
+  }
+  .ichkarida .sahna {
+    padding-bottom: calc(96px + env(safe-area-inset-bottom));
+  }
+}
