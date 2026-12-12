@@ -63,7 +63,8 @@ export const QURUVCHI = {
         : st.err
           ? xato(st.err)
           : blok(
-              'Premium olish',
+              // P89 (12.12): faol Premium — «Uzaytirish · N kun qoldi»
+              st.on && st.until ? 'Uzaytirish · ' + Math.max(0, Math.ceil((st.until - Date.now()) / 864e5)) + ' kun qoldi' : 'Premium olish',
               { id: 't-reja' },
               h(
                 'div.tariflar',
@@ -73,11 +74,30 @@ export const QURUVCHI = {
                     h('h3.h3', p.k === 'y' ? 'Yillik' : p.k === 'q' ? '3 oylik' : 'Oylik'),
                     h('strong.h2', son(p.price) + " so'm"),
                     p.perMonth && h('span.kichik', 'oyiga ' + son(p.perMonth) + " so'm"),
-                    h('div.qator-amal', ...usullar.map(m => tugma(m === 'payme' ? 'Payme' : m === 'click' ? 'Click' : m, { tur: 'oq', kichik: true, onclick: () => tolov(p.k, m) }))),
+                    // P90: to'lov tugmalari — sariq asosiy
+                    h('div.qator-amal', ...usullar.map((m, j) => tugma(m === 'payme' ? 'Payme' : m === 'click' ? 'Click' : m, { tur: j === 0 ? 'sariq' : 'oq', kichik: true, onclick: () => tolov(p.k, m) }))),
                   ),
                 ),
               ),
             ),
+      // P88 (12.12): to'lovlar tarixi (chek)
+      !st.err &&
+        blok(
+          'To‘lovlar tarixi',
+          { id: 't-tarix' },
+          st.hist?.length
+            ? h(
+                'div.ruyxat',
+                ...st.hist.map(x =>
+                  h(
+                    'div.qator.tolov-q',
+                    h('span.qator__matn', h('strong', son(x.amount) + ' so‘m · ' + (x.days ? x.days + ' kun' : 'Premium')), h('small', [sana(x.done || x.ts), String(x.method || '').replace(/^./, c => c.toUpperCase()), 'Chek №' + x.id].join(' · '))),
+                    h('span.belgi' + (x.status === 'paid' ? '.belgi--yashil' : ''), { paid: 'To‘langan', pending: 'Tekshiruvda', cancel: 'Bekor qilingan', refund: 'Qaytarilgan' }[x.status] || x.status),
+                  ),
+                ),
+              )
+            : h('p.kichik', 'Hali to‘lov yo‘q.'),
+        ),
     );
   },
   sozlamalar() {
@@ -105,7 +125,17 @@ export const QURUVCHI = {
       { nom: 'Premium', narx: pr.m, yil: pr.y, L: ['AI ustoz va AI generator', 'Cheksiz sinov imtihonlari', 'Batafsil statistika'] },
       { nom: 'VIP', narx: pr.v, L: ['Premiumdagi hammasi', 'Ustoz bilan guruh darslari', 'Natija kafolati'] },
     ];
-    return h(
+    // P75 (12.12): bitta «Tariflar» sahifasi — Premium, A+ guruh darslari va kurslar narxlari yonma-yon
+    const [gr, ak] = await Promise.all([
+      kirganmi() ? api('web.aplus', { token: S.token, x: 'dars.home' }).catch(() => null) : null,
+      apiGet('ak', {}, { ttl: 600_000 }).catch(() => null),
+    ]);
+    const G = gr?.join?.groups || [];
+    const gNarx = G.flatMap(g => (g.options || []).map(o => o.price_uzs)).filter(Boolean);
+    const K = (Array.isArray(ak?.kurslar) ? ak.kurslar : Object.values(ak?.kurslar || {})).filter(k => k && !k.hidden && k.tayyor !== false && k.tayyor !== 0);
+    const st = S.premium && kirganmi() ? await api('sub.status', { stok: S.stok }).catch(() => null) : null;
+    const qoldi = st?.until ? Math.max(0, Math.ceil((st.until - Date.now()) / 864e5)) : null;
+    const kartalar = h(
       'div.tariflar',
       ...T.map((t, i) =>
         h(
@@ -116,8 +146,32 @@ export const QURUVCHI = {
           h('span.kichik', i ? 'oyiga' : 'doim bepul'),
           t.yil > 0 && h('span.kichik', 'Yillik: ' + son(t.yil) + " so'm"),
           h('ul', ...t.L.map(x => h('li', x))),
-          i > 0 && tugma('Tanlash', { href: kirganmi() ? '/kabinet/tolovlar?tarif=' + t.nom.toLowerCase() : '/kirish?qayt=/tariflar', tur: i === 1 ? 'sariq' : 'oq', keng: true }),
+          i > 0 &&
+            tugma(i === 1 && S.premium ? 'Uzaytirish' + (qoldi != null ? ' · ' + qoldi + ' kun qoldi' : '') : 'Tanlash', {
+              href: kirganmi() ? '/kabinet/tolovlar?tarif=' + t.nom.toLowerCase() : '/kirish?qayt=/tariflar',
+              tur: i === 1 ? 'sariq' : 'oq',
+              keng: true,
+            }),
         ),
+      ),
+    );
+    return h(
+      'div',
+      blok('Obuna', { id: 'tr-o' }, kartalar),
+      blok(
+        'A+ guruh darslari',
+        { id: 'tr-g', izoh: 'Ustoz bilan jonli guruh, vazifalar va sertifikat formatidagi testlar. To‘lov alohida.' },
+        h(
+          'div.ruyxat',
+          G.length
+            ? G.map(g => qator({ url: '/dars/yozilish?g=' + g.id, nom: g.name, izoh: [g.teacher_name, (g.options || []).map(o => o.price_uzs).filter(Boolean).length ? son(Math.min(...g.options.map(o => o.price_uzs).filter(Boolean))) + ' so‘mdan' : null].filter(Boolean).join(' · '), ikonka: 'odamlar' }))
+            : qator({ url: '/dars/yozilish', nom: 'Guruhlar ro‘yxati', izoh: gNarx.length ? son(Math.min(...gNarx)) + ' so‘mdan' : 'ochiq guruhlar va narxlar', ikonka: 'odamlar' }),
+        ),
+      ),
+      blok(
+        'Kurslar',
+        { id: 'tr-k', izoh: 'Har kurs alohida sotib olinadi (Payme). Narx kurs sahifasida.' },
+        h('div.ruyxat', ...(K.length ? K.slice(0, 8).map(k => qator({ url: '/kurslar/' + k.kod, nom: k.nom, izoh: k.davomiylik || '', ikonka: 'fanlar' })) : [qator({ url: '/kurslar', nom: 'Barcha kurslar', ikonka: 'fanlar' })])),
       ),
     );
   },
