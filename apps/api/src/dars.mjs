@@ -527,6 +527,12 @@ export const PUBLIC_DARS = {
     B.usd = Math.round((B.usd + cost(gen.usage)) * 1e4) / 1e4;
     B.n++;
     await S.set(mk, B);
-    return { ok: 1, title: str(gen.data?.title, 80), sg, used: lim1 ? (await S.get(uk)) || 0 : 0, ...(payPk ? { paid: DARS_AI_COIN } : {}) };
+    return {
+      ok: 1,
+      title: str(gen.data?.title, 80),
+      sg,
+      used: lim1 ? (await S.get(uk)) || 0 : 0,
+      ...(payPk ? { paid: DARS_AI_COIN } : {}),
+    };
   },
 };

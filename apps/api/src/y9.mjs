@@ -366,8 +366,17 @@ export async function annWeekly(S) {
 
 // 12.12 (Sultan, J13): noyob/epik/afsonaviy xarid — umumiy chatga tizim xabari (v33 annPush chaqiradi)
 export async function annChat(S, name, item, r) {
-  const t = '✨ ' + String(name || '').slice(0, 40) + ' «' + String(item || '').slice(0, 60) + '» (' + (RAR_T[r] || 'Noyob') + ') bezagini oldi';
-  await kvUpdate(S, 'y9chat', [], L => [...L, { id: rnd(8), u: 'doyse', n: 'Doyse', t, ts: now(), r: [], sys: 1 }].slice(-100));
+  const t =
+    '✨ ' +
+    String(name || '').slice(0, 40) +
+    ' «' +
+    String(item || '').slice(0, 60) +
+    '» (' +
+    (RAR_T[r] || 'Noyob') +
+    ') bezagini oldi';
+  await kvUpdate(S, 'y9chat', [], L =>
+    [...L, { id: rnd(8), u: 'doyse', n: 'Doyse', t, ts: now(), r: [], sys: 1 }].slice(-100),
+  );
   await poke(S, 'y9chat');
 }
 export const GIFT = { fee: 0.1, out: 100, in: 200, min: 10 };
@@ -433,7 +442,12 @@ export const PUBLIC_Y9 = {
     if (!(await rl(S, 'y9cb:' + w.uid, 3, 60))) return fail('slow');
     // 12.12 (Sultan, J8): Telegram ichida — Stars hisob-fakturasi; saytda — Payme
     if (b.m === 'stars')
-      return starsCoinOrder(S, { pk: w.pk, name: String(w.name || 'Foydalanuvchi').slice(0, 80), n: P[0], stars: COIN_STARS[String(b.k)] });
+      return starsCoinOrder(S, {
+        pk: w.pk,
+        name: String(w.name || 'Foydalanuvchi').slice(0, 80),
+        n: P[0],
+        stars: COIN_STARS[String(b.k)],
+      });
     return paymeSiteOrder(S, {
       id: 'T' + rnd(9),
       pk: w.pk,

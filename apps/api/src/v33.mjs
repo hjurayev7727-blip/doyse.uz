@@ -1226,7 +1226,18 @@ export const PUBLIC_V33 = {
     await histAdd(S, w.pk, -P, it.n);
     if (it.cos && it.r && it.r !== 'o') {
       await annPush(S, w, it);
-      await (await import('./y9.mjs')).annChat(S, String(w.name || '').trim().split(/\s+/).slice(0, 2).join(' '), it.n, it.r).catch(() => 0);
+      await (await import('./y9.mjs'))
+        .annChat(
+          S,
+          String(w.name || '')
+            .trim()
+            .split(/\s+/)
+            .slice(0, 2)
+            .join(' '),
+          it.n,
+          it.r,
+        )
+        .catch(() => 0);
     }
     const nw = await walGet(S, w.pk);
     if (it.days)

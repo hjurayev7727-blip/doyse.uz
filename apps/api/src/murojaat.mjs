@@ -27,7 +27,13 @@ export const PUBLIC_MUR = {
     await kvUpdate(S, KEY(s.tg), [], L => [...L, m].slice(-60));
     const name = String(s.name || 'Foydalanuvchi').slice(0, 60),
       text =
-        '📨 Saytdan murojaat #u' + s.tg + '\n' + name + (b.yol ? ' · ' + str(b.yol, 80) : '') + '\n\n' + t +
+        '📨 Saytdan murojaat #u' +
+        s.tg +
+        '\n' +
+        name +
+        (b.yol ? ' · ' + str(b.yol, 80) : '') +
+        '\n\n' +
+        t +
         '\n\n↩️ Javob berish uchun shu xabarga «Reply» qiling.';
     let sent = 0;
     for (const a of adminIds(S).slice(0, 5)) {
