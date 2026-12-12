@@ -3,7 +3,8 @@
 //   /sertifikat/darslik/:sinf   — darslik darslari ro'yxati
 //   /sertifikat/dars/:m         — dars: shu dars bo'yicha 10 savollik test (12.12: konspekt olib tashlandi)
 //   /sertifikat/qonun?id=       — qonun: test, o'yin, rasmiy matn (lex.uz)
-//   /sertifikat/oyin?id=        — qonun bo'yicha o'yin (Doyse o'yin dvigateli)
+//   /sertifikat/oyin-tanla?id=  — qonun bo'yicha o'yin turini tanlash
+//   /sertifikat/oyin?id=&k=     — tanlangan o'yin (to'liq ekran)
 //   /sertifikat/giper/:n?       — GIPER dasturi (28 kun)
 // Qulf (01.12 qoidasi, 12.12 tasdiqlandi): har darslikning 1-darsi va Konstitutsiya bepul; qolganining boshi ko'rinadi, davomi Premium.
 import './sertifikat.css';
@@ -16,6 +17,8 @@ import { sarlavha, blok, qator, bosh, tugma, kirishKerak, xato } from '../ui/kom
 import { DARSLIKLAR, QONUN_NOTES, GIPER } from './sertifikat.js';
 
 const YOL = [{ nom: 'Sertifikat', url: '/sertifikat' }];
+// Qonun o'yinlari: test savollari (q) bilan ishlaydigan mavjud o'yinlar; Viktorina yo'q (test bilan bir xil)
+const QONUN_OYIN = ['race', 'mill', 'mole', 'fish', 'court', 'surv'];
 const BEPUL = ['darslik-8-1-2', 'darslik-9-1', 'darslik-10-1-2', 'darslik-11-1', 'konst'];
 // Notes/GIPER HTML: skriptsiz (sandbox), balandligi mazmuniga moslanadi; viewport bo'lmasa telefonda ham o'qiladigan qilib o'raladi
 const OQ = '<meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font:16px/1.6 system-ui,-apple-system,sans-serif;margin:0;padding:16px;color:#0f172a;background:#fffdf7}img{max-width:100%;height:auto}table{max-width:100%;display:block;overflow-x:auto}</style>';
@@ -52,6 +55,7 @@ export default async function sertMaterial({ tur, p = {} }) {
   if (tur === 'dars') return dars(String(p.m || ''));
   if (tur === 'qonun') return qonun(new URLSearchParams(location.search).get('id'));
   if (tur === 'oyin') return oyin(new URLSearchParams(location.search).get('id'));
+  if (tur === 'oyin-tanla') return oyinTanla(new URLSearchParams(location.search).get('id'));
   if (tur === 'giper') return giper(p.n);
   return (await import('./topilmadi.js')).default();
 }
@@ -143,12 +147,23 @@ async function qonun(id) {
           ? h('p.kichik', 'Bu qonun bo‘yicha test tez orada qo‘shiladi.')
           : qator({ url: '/imtihon/qonun?id=' + encodeURIComponent(q.id), nom: 'Test · ' + son(n) + ' savol', ikonka: 'vazifa', rang: '#C99400', vaqt: son(n) + ' daqiqa' }),
         n >= 5 &&
-          qator({ url: '/sertifikat/oyin?id=' + encodeURIComponent(q.id), nom: "O'yin", ikonka: 'oyinlar', rang: '#6A3FB5', vaqt: '5 daqiqa' }),
+          qator({ url: '/sertifikat/oyin-tanla?id=' + encodeURIComponent(q.id), nom: "O'yin", ikonka: 'oyinlar', rang: '#6A3FB5', vaqt: '5 daqiqa' }),
         q.lex && qator({ url: q.lex, nom: 'Rasmiy matn · lex.uz', ikonka: 'oyna', yangiOyna: true }),
       ),
     ),
     !kirganmi() && kirishKerak('Natijani saqlash'),
   );
+}
+
+// 12.12 13:49 Sultan: faqat Viktorina chiqsa testdan farqi yo'q — avval o'yin turini tanlash (shu qonun savollari bilan)
+async function oyinTanla(id) {
+  const { MEXANIKA } = await import('../data/katalog.js');
+  const r = await sertUy();
+  const q = (r?.qonunlar || []).find(x => x.id === id);
+  const nom = q?.nom || 'Qonun';
+  const yol = [...YOL, { nom: 'Qonunlar', url: '/sertifikat/qonunlar' }, { nom, url: '/sertifikat/qonun?id=' + encodeURIComponent(id) }];
+  const tanlov = QONUN_OYIN.map(x => MEXANIKA.find(o => o.id === x)).filter(Boolean);
+  return sahifa("O'yin tanlang", yol, h('div.ruyxat', ...tanlov.map(o => qator({ url: '/sertifikat/oyin?id=' + encodeURIComponent(id) + '&k=' + o.id, nom: o.nom, rasm: o.rasm }))));
 }
 
 async function oyin(id) {
@@ -157,7 +172,12 @@ async function oyin(id) {
   const r = await api('sert.set', { qonun: id, token: S.token, stok: S.stok });
   if (!r?.ok) return sahifa(nom, YOL, bosh({ ikonka: 'oyinlar', nom: "O'yin yuklanmadi", matn: r?.err === 'slow' ? 'Juda ko‘p so‘rov — birozdan keyin urinib ko‘ring.' : xatoMatni(r?.err), amal: tugma('Orqaga', { tur: 'oq', href: '/sertifikat/qonunlar' }) }));
   if ((r.q || []).length < 3) return sahifa(r.title, YOL, bosh({ ikonka: 'oyinlar', nom: 'Savollar hali yetarli emas', matn: 'Bu qonun bo‘yicha test ishlang.', amal: tugma('Test', { href: '/imtihon/qonun?id=' + encodeURIComponent(id) }) }));
-  const zanjir = ['quiz', ...(r.p?.length >= 3 ? ['xot'] : []), ...(r.t?.length ? ['tas'] : [])];
+  const k = new URLSearchParams(location.search).get('k');
+  if (!QONUN_OYIN.includes(k)) {
+    queueMicrotask(() => bor('/sertifikat/oyin-tanla?id=' + encodeURIComponent(id)));
+    return { title: nom, node: h('div') };
+  }
+  const zanjir = [k];
   const { o_ynat } = await import('./oyin.js');
   // 12.12 tuzatish: o_ynat ildiz.parentNode ga chizadi — ildiz o'ramda bo'lishi kerak (aks holda null va oq ekran)
   const ildiz = h('div.sahifa');
