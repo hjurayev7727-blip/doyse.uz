@@ -94,6 +94,7 @@ import { PUBLIC_TG, ADMIN_TG, tgWebhook, weeklyLiga, notifyTeachers, signInitDat
 import { ADMIN_HAM, hamDaily } from './hamjamiyat.mjs';
 import { ADMIN_DHNGP, dhnGroupPosts } from './dhngp.mjs'; // 13.10: DHN guruhi jadvali (standart o'chiq)
 import { PUBLIC_PREMIUM, ADMIN_PREMIUM, paymeHandler, clickHandler, freeEndRemind } from './premium.mjs';
+import { PUBLIC_STRIPE, stripeWebhook } from './stripe.mjs'; // 12.12: Stripe obunasi (S1–S11)
 import { PUBLIC_V33, v33Hourly } from './v33.mjs';
 import { PUBLIC_AP } from './apbridge.mjs'; // 16.11: A+ → Doyse hamyon ko'prigi (server-server, APLUS_SSO_SECRET)
 import { ADMIN_APSYNC, apsyncRetry } from './apsync.mjs'; // 16.11: Doyse Premium/VIP → A+ (navbat :30 da, backfill apsync.all)
@@ -119,6 +120,7 @@ const PUBLIC = {
   ...PUBLIC_NAMES,
   ...PUBLIC_TG,
   ...PUBLIC_PREMIUM,
+  ...PUBLIC_STRIPE,
   ...PUBLIC_HUB,
   ...PUBLIC_LEARN,
   ...PUBLIC_RETAIN,
@@ -247,6 +249,9 @@ const KO_BLOCK = new Set([
   'duel.ans',
   'pay.new',
   'pay.receipt',
+  'stripe.new',
+  'stripe.bekor',
+  'stripe.davom',
   'sub.trial',
   'q.report',
   'hw.ans',
@@ -302,7 +307,7 @@ const KO_BLOCK = new Set([
 const OCHIQ_KIRISH = new Set(['web.login.start', 'web.login.poll', 'web.login.once', 'web.login.init']);
 // 16-poll (11): sayt amallariga IP bo'yicha limit — izolyat xotirasida (D1 ga yozuvsiz); kirish/token amallari qattiqroq
 function ipSlow(a, ip) {
-  if (!ip || !/^(web\.|tg\.alogin|pay\.)/.test(a)) return false;
+  if (!ip || !/^(web\.|tg\.alogin|pay\.|stripe\.)/.test(a)) return false;
   if (OCHIQ_KIRISH.has(a)) return !rateOk('ipK:' + ip, 600);
   const strict = /^(web\.login\.|tg\.alogin|web\.tok|web\.admtok)/.test(a);
   return !rateOk((strict ? 'ipL:' : 'ip:') + ip, strict ? 10 : 60);
@@ -315,6 +320,7 @@ const RL_D1 = {
   'm6.more': [30, 3600],
   'pay.receipt': [6, 3600],
   'pay.new': [20, 3600],
+  'stripe.new': [20, 3600],
   'shr.put': [20, 3600],
   top: [120, 600],
   'sub.trial': [10, 3600],
@@ -431,6 +437,10 @@ const app = {
       if (u.pathname === '/api/pay/payme' && req.method === 'POST') {
         await loadGroups(S);
         return await paymeHandler(req, env, S);
+      }
+      if (u.pathname === '/api/pay/stripe' && req.method === 'POST') {
+        await loadGroups(S);
+        return await stripeWebhook(req, env, S);
       }
       if (u.pathname === '/api/pay/click' && req.method === 'POST') {
         await loadGroups(S);

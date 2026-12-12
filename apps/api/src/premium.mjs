@@ -587,7 +587,7 @@ export async function orderPaid(S, o, ext) {
   } // 5-bosqich: VIP ustoz
   const cur = o.days > 0 ? await S.db.prepare('SELECT until, src FROM sub WHERE pk = ?').bind(o.pk).first() : null;
   const early =
-    cur && cur.until > now() && cur.src !== 'trial' && o.amount > 0 && o.method !== 'admin' ? EARLY_BONUS : 0; // v21: muddatidan oldin uzaytirdi
+    cur && cur.until > now() && cur.src !== 'trial' && o.amount > 0 && o.method !== 'admin' && o.method !== 'stripe' ? EARLY_BONUS : 0; // 12.12: Stripe avtoyangilanishi — bonus kunsiz // v21: muddatidan oldin uzaytirdi
   // atomar (16.11 audit): holat «paid» + obuna + pg_<id> belgisi — bitta db.batch (bitta tranzaksiya). Oradagi xatoda hech biri yozilmaydi,
   // Payme/Click qayta so'raydi. Faqat bitta chaqiruv o'tadi (ikki marta ✅, ✅ + ❌ bir vaqtda, Click qayta so'rovi).
   const t = now();

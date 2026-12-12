@@ -7,6 +7,7 @@ import { S, kirganmi, chiqish } from '../core/sessiya.js';
 import { api, apiGet } from '../core/api.js';
 import { statistika } from '../core/malumot.js';
 import { sarlavha, blok, qator, kirishKerak, bosh, tugma, xato, chiplar, xabarnoma } from '../ui/komponent.js';
+import { tashqiOch, telegramdami } from '../core/tg.js';
 
 const NOM = {
   vazifalar: 'Vazifalar',
@@ -24,6 +25,60 @@ export default async function shaxsiy({ sahifa }) {
   const ramka = (...k) => ({ title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), ...k) });
   if (!OCHIQ.has(sahifa) && !kirganmi()) return ramka(kirishKerak(nom));
   return ramka(await (QURUVCHI[sahifa] || (() => bosh({ nom })))());
+}
+
+// 12.12 (Sultan, S1–S11): Stripe — Visa/Mastercard bilan avtomatik yangilanadigan obuna (Payme/Click yonida).
+// Checkout Stripe sahifasida ochiladi (mini appda — tashqi brauzerda); bekor qilish shu yerda, muddat oxirigacha ishlaydi.
+const MUD = { m: 'Oylik', q: '3 oylik', y: 'Yillik' };
+async function stripeBlok() {
+  const st = await api('stripe.holat', { stok: S.stok });
+  if (!st.ok || !st.on) return null;
+  const q = new URLSearchParams(location.search).get('stripe');
+  if (q === 'ok') xabarnoma("Obuna ulandi. Premium bir necha soniyada ochiladi", 'ok');
+  if (q === 'bekor') xabarnoma("To'lov bekor qilindi");
+  const ol = async (tarif, plan) => {
+    const r = await api('stripe.new', { stok: S.stok, tarif, plan, site: 1 });
+    if (r.url) return telegramdami() ? tashqiOch(r.url) : location.assign(r.url);
+    xabarnoma(r.err === 'bor' ? 'Sizda bu obuna allaqachon bor' : r.err === 'tgonly' ? 'VIP uchun Telegram bilan kiring' : "To'lov ochilmadi, qayta urinib ko'ring", 'xato');
+  };
+  const amal = (a, tarif) => async () => {
+    if (a === 'stripe.bekor' && !confirm('Obunani bekor qilasizmi? To‘langan muddat oxirigacha ishlaydi.')) return;
+    const r = await api(a, { stok: S.stok, tarif });
+    if (r.ok) location.reload();
+    else xabarnoma("Bajarilmadi, qayta urinib ko'ring", 'xato');
+  };
+  const bor = new Set(st.subs.map(x => x.tarif));
+  const NOMT = t => (t === 'vip' ? 'VIP' : 'Premium');
+  const HAR = { m: 'har oy', q: 'har 3 oyda', y: 'har yili' };
+  return blok(
+    'Kartadan avtomatik obuna',
+    { id: 't-stripe' },
+    h('p.kichik', 'Visa yoki Mastercard. To‘lov har davr oxirida o‘zi yechiladi, istalgan payt bekor qilasiz.' + (st.trial ? ' Birinchi ' + st.trial + ' kun bepul.' : '')),
+    ...st.subs.map(x =>
+      h(
+        'div.ruyxat',
+        qator({
+          nom: NOMT(x.tarif) + ' · ' + MUD[x.k],
+          ikonka: 'hamyon',
+          belgi: x.cancel ? 'Bekor qilingan' : x.st === 'trialing' ? 'Bepul sinov' : 'Faol',
+          izoh: x.cancel ? sana(x.end) + ' gacha ishlaydi' : 'Keyingi to‘lov: ' + sana(x.end),
+        }),
+        x.cancel
+          ? tugma('Qayta yoqish', { tur: 'oq', kichik: true, onclick: amal('stripe.davom', x.tarif) })
+          : tugma('Obunani bekor qilish', { tur: 'oq', kichik: true, onclick: amal('stripe.bekor', x.tarif) }),
+      ),
+    ),
+    ...['premium', 'vip']
+      .filter(t => !bor.has(t))
+      .map(t =>
+        h(
+          'div.ruyxat',
+          ...['m', 'q', 'y'].map(k =>
+            qator({ nom: NOMT(t) + ' · ' + MUD[k], izoh: son(st.narx[t][k]) + " so'm, " + HAR[k], ikonka: t === 'vip' ? 'kubok' : 'yulduz', onclick: () => ol(t, k) }),
+          ),
+        ),
+      ),
+  );
 }
 
 export const QURUVCHI = {
@@ -50,6 +105,7 @@ export const QURUVCHI = {
       if (r.url) location.assign(r.url);
       else xabarnoma(r.err === 'tgonly' ? 'Bu usul faqat Telegram ilovasida' : "To'lov ochilmadi, qayta urinib ko'ring", 'xato');
     };
+    const kartaBlok = S.stok ? await stripeBlok() : null;
     const usullar = Object.entries(st.methods || {}).filter(([k, v]) => v && k !== 'manual' && k !== 'stars').map(([k]) => k);
     return h(
       'div',
@@ -78,6 +134,7 @@ export const QURUVCHI = {
                 ),
               ),
             ),
+      kartaBlok,
     );
   },
   sozlamalar() {
