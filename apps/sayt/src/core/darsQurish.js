@@ -47,9 +47,9 @@ export const oyinNomi = k => OYINLAR.find(o => o[0] === k)?.[1] || k;
 
 const sg = (t, name, n, x) => ({ t, name, n, ...x });
 export const QOLIPLAR = {
-  toliq: () => [sg('sorov', 'Isitish', 3), sg('zanjir', 'Viktorina', 10, { k: 'quiz' }), sg('zanjir', 'Sharlar', 8, { k: 'bal' }), sg('kazus', 'Kazus muhokamasi', 12), sg('zanjir', 'Sud zali', 8, { k: 'court' }), sg('sorov', 'Chiqish chiptasi', 3), sg('uy', 'Uyga vazifa', 10)],
-  maruza: () => [sg('notes', 'Qoidalar', 10), sg('video', 'Video', 15), sg('sorov', 'Tekshiruv', 3), sg('kazus', 'Kazus', 12), sg('sorov', 'Chiqish chiptasi', 3)],
-  nazorat: () => [sg('sorov', 'Isitish', 3), sg('nazorat', 'Nazorat testi', 10), sg('kazus', 'Kazus', 12)],
+  toliq: () => [sg('sorov', "Kirish so'rovi", 3), sg('zanjir', 'Viktorina', 10, { k: 'quiz' }), sg('zanjir', 'Sharlar', 8, { k: 'bal' }), sg('kazus', 'Kazus muhokamasi', 12), sg('zanjir', 'Sud zali', 8, { k: 'court' }), sg('sorov', "Yakuniy savol", 3), sg('uy', 'Uyga vazifa', 10)],
+  maruza: () => [sg('notes', 'Qoidalar', 10), sg('video', 'Video', 15), sg('sorov', 'Tekshiruv', 3), sg('kazus', 'Kazus', 12), sg('sorov', "Yakuniy savol", 3)],
+  nazorat: () => [sg('sorov', "Kirish so'rovi", 3), sg('nazorat', 'Nazorat testi', 10), sg('kazus', 'Kazus', 12)],
   klassik: () => [sg('sem', 'Klassik seminar', 1), sg('uy', 'Seminar vazifasi', 10)],
 };
 const TOPLAM = {
@@ -66,7 +66,7 @@ function oyinZanjiri(n, pre = 'Avto') {
 }
 function oyinliDars(n, pre) {
   const G = oyinZanjiri(n, pre);
-  return [sg('sorov', 'Isitish', 3), ...G.slice(0, 2), sg('kazus', 'Kazus muhokamasi', 12), ...G.slice(2), sg('sorov', 'Chiqish chiptasi', 3), sg('uy', 'Uyga vazifa', 10)];
+  return [sg('sorov', "Kirish so'rovi", 3), ...G.slice(0, 2), sg('kazus', 'Kazus muhokamasi', 12), ...G.slice(2), sg('sorov', "Yakuniy savol", 3), sg('uy', 'Uyga vazifa', 10)];
 }
 /** Bosqich davomiyligi (daqiqa) — eski minOf. */
 export const daqiqa = s => (['zanjir', 'sorov', 'nazorat'].includes(s.t) ? Math.ceil(s.n * 0.8) : s.t === 'uy' ? 0 : s.t === 'sem' ? 80 : s.n);
@@ -82,12 +82,12 @@ function kazusMatni(items) {
 }
 
 /** Mavzu (set = fan-t) + qolip → saqlashga tayyor dars obyekti. */
-export async function darsYasash({ set, tpl = 'toliq', n, pre }) {
+export async function darsYasash({ set, tpl = 'toliq', n, pre, sgAI, nom }) {
   const r = await apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}));
   const G = (r.list || []).filter(g => g.fan + '-' + g.t === set);
   if (!G.length) return { err: 'mavzu' };
   const quiz = G.find(g => g.type === 'quiz');
-  const L = n ? oyinliDars(+n, pre) : (QOLIPLAR[tpl] || QOLIPLAR.toliq)();
+  const L = sgAI?.length ? sgAI.map(s => ({ ...s })) : n ? oyinliDars(+n, pre) : (QOLIPLAR[tpl] || QOLIPLAR.toliq)();
   const [q, v] = await Promise.all([
     quiz ? apiGet('oyin', { id: quiz.id }, { ttl: 3600_000 }).catch(() => ({})) : {},
     L.some(s => s.t === 'video') ? apiGet('video', {}, { ttl: 3600_000 }).catch(() => ({})) : {},
@@ -95,5 +95,9 @@ export async function darsYasash({ set, tpl = 'toliq', n, pre }) {
   const matn = kazusMatni(q.items);
   const yt = v?.v?.[set]?.yt;
   const sg2 = L.map(s => (s.t === 'kazus' ? (matn ? { ...s, txt: matn } : null) : s.t === 'video' ? (yt ? { ...s, yt } : null) : s.t === 'notes' && !(q.items || []).length ? null : s)).filter(Boolean);
-  return { nm: String(G[0].title || 'Dars').slice(0, 80), set, fanN: '', tags: [], sg: sg2 };
+  return { nm: String(nom || G[0].title || 'Dars').slice(0, 80), set, fanN: '', tags: [], sg: sg2 };
 }
+
+/** G23 (12.12): eski bosqich nomlari yangi nomlarda ko'rinadi (saqlangan darslar ham). */
+const ESKI_NOM = { Isitish: "Kirish so'rovi", 'Chiqish chiptasi': 'Yakuniy savol', 'Isitish so‘rovi': "Kirish so'rovi" };
+export const nomYangila = l => (l?.sg?.forEach(s => (s.name = ESKI_NOM[s.name] || s.name)), l);

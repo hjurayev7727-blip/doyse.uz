@@ -292,3 +292,6 @@
 .dm-slayd__bosh select {
   flex: 1;
 }
+.dm-mavzu { display: grid; gap: 6px; margin-top: 10px; padding: 12px; border-radius: 14px; background: #fff7d6; }
+.dm-mavzu__q { display: grid; grid-template-columns: 1fr 1.4fr; gap: 8px; }
+@media (max-width: 599px) { .dm-mavzu__q { grid-template-columns: 1fr; } }

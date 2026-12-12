@@ -15,6 +15,7 @@ import { ikon } from '../ui/ikon.js';
 import { MEX, TALAB, TAYYOR, shakl } from '../oyin/mexanika.js';
 import { MEXANIKA } from '../data/katalog.js';
 import { yukla } from './oyin.js';
+import { renderSVG } from 'uqr';
 
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
 const mex = k => MEXANIKA.find(x => x.id === k);
@@ -134,7 +135,7 @@ async function oyinchi(kod) {
   const stop = () => (clearInterval(soroq), tozala());
 
   async function yangila() {
-    if (!ildiz.isConnected) return stop();
+    if (!ildiz.isConnected && st) return stop(); // birinchi chizish — sahifa ulanmasdan oldin
     const s = await api('live.state', { code: kod, pid });
     if (s.err === 'code') {
       sessionStorage.removeItem(kalit);
@@ -434,8 +435,34 @@ function jadval(board = [], men) {
   );
 }
 
+/* G19: o'yin paytida har o'yinchining shu bosqichdagi bali — jonli chiziq (animatsiya CSS transition bilan). */
+function poyga(pl) {
+  const maks = Math.max(1, ...pl.map(x => x.ss || 0));
+  return h(
+    'ol.jl-poyga',
+    pl.slice(0, 20).map((x, i) =>
+      h(
+        'li',
+        { class: x.d ? 'jl-poyga--tayyor' : '' },
+        h('span.jl-jadval__o', String(i + 1)),
+        h('span.jl-poyga__n', x.n),
+        h('span.jl-poyga__yol', h('span.jl-poyga__bar', { style: { width: Math.round(((x.ss || 0) / maks) * 100) + '%' } })),
+        h('strong', String(x.s)),
+        x.d ? ikon('tasdiq', { o: 18 }) : h('span'),
+      ),
+    ),
+  );
+}
+
+/** G21: QR — skaner qilinsa o'yin to'g'ridan-to'g'ri ochiladi (uqr kutubxonasi, faqat doskada yuklanadi). */
+function qrSvg(url) {
+  const el = h('span.jl-qr__rasm', { 'aria-label': 'QR kod: ' + url });
+  el.innerHTML = renderSVG(url, { border: 1 });
+  return el;
+}
+
 /* ================= 3. Oq doska (X8) + boshqaruv ================= */
-async function doskaSahifa(kod) {
+export async function doskaSahifa(kod, o = {}) {
   const ildiz = h('div.jl-doska');
   document.documentElement.classList.add('toliq-ekran');
   let st = null;
@@ -457,7 +484,7 @@ async function doskaSahifa(kod) {
   }
 
   async function yangila() {
-    if (!ildiz.isConnected) return stop();
+    if (!ildiz.isConnected && st) return stop(); // birinchi chizish — sahifa ulanmasdan oldin
     const s = await api('live.state', { code: kod, host: 1, ...auth() });
     if (s.err) {
       stop();
@@ -469,13 +496,18 @@ async function doskaSahifa(kod) {
 
   function boshqaruv(s) {
     const zan = s.mode === 'chain';
-    const matn = s.ph === 'lobby' ? 'Boshlash' : s.ph === 'end' ? null : zan ? (s.ph === 'play' ? 'Bosqichni yopish' : 'Keyingi o‘yin') : s.ph === 'q' ? 'Javobni ochish' : s.i + 1 < s.n ? 'Keyingi savol' : 'Yakunlash';
+    const matn = s.ph === 'lobby' ? 'Boshlash' : s.ph === 'end' ? null : zan ? (s.ph === 'play' ? 'Keyingi o‘yinga o‘tish' : 'Keyingi o‘yin') : s.ph === 'q' ? 'Javobni ochish' : s.i + 1 < s.n ? 'Keyingi savol' : 'Yakunlash';
     return h(
       'div.jl-boshqaruv',
-      h('button.jl-chiq', { type: 'button', onclick: () => (stop(), bor(qayt)), 'aria-label': dars ? 'Darsga qaytish' : 'Doskadan chiqish' }, ikon('yop', { o: 20 })),
+      h('button.jl-chiq', { type: 'button', onclick: () => (stop(), o.qayt ? o.qayt() : bor(qayt)), 'aria-label': dars || o.qayt ? 'Darsga qaytish' : 'Doskadan chiqish' }, ikon('yop', { o: 20 })),
       h('div.jl-kod', h('span', 'Kod'), h('strong', kod.slice(0, 3) + ' ' + kod.slice(3))),
       h('span.jl-boshqaruv__nom', s.title),
-      matn ? tugma(matn, { onclick: keyingi, ikonka: 'strelka' }) : dars ? tugma('Darsga qaytish', { href: qayt, ikonka: 'strelka' }) : tugma('Yangi o‘yin', { href: '/jonli/yangi' }),
+      s.ph !== 'lobby' && s.ph !== 'end' && h('div.jl-qr-kichik', { title: 'Skaner qiling — o‘yinga kiradi' }, qrSvg(havola)),
+      matn
+        ? s.ph === 'lobby' && !(s.board || []).length
+          ? h('span.jl-kut', tugma(matn, { ikonka: 'strelka', disabled: true }), h('small', 'Kamida 1 o‘yinchi qo‘shilsin'))
+          : tugma(matn, { onclick: keyingi, ikonka: 'strelka' })
+        : o.keyingi ? tugma('Keyingi bosqich', { onclick: () => (stop(), o.keyingi()), ikonka: 'strelka' }) : dars ? tugma('Darsga qaytish', { href: qayt, ikonka: 'strelka' }) : tugma('Yangi o‘yin', { href: '/jonli/yangi' }),
     );
   }
 
@@ -489,8 +521,8 @@ async function doskaSahifa(kod) {
       tana = h(
         'div.jl-lobby',
         h('p.jl-lobby__u', 'Telefoningizda oching: ', h('strong', location.host + '/kod'), ' va kodni yozing'),
-        h('div.jl-katta-kod', kod.slice(0, 3) + ' ' + kod.slice(3)),
-        h('p.jl-lobby__s', pl.length + ' ta o‘yinchi'),
+        h('div.jl-lobby__kod', h('div.jl-katta-kod', kod.slice(0, 3) + ' ' + kod.slice(3)), h('div.jl-qr', qrSvg(havola), h('small', 'yoki skaner qiling'))),
+        h('p.jl-lobby__s', pl.length ? pl.length + ' ta o‘yinchi' : 'O‘yinchilar kutilmoqda…'),
         h('ul.jl-ismlar.jl-ismlar--katta', pl.map(x => h('li', x.n))),
         h('p.kz-izoh', havola),
       );
@@ -501,9 +533,9 @@ async function doskaSahifa(kod) {
           ? podium(s, pl)
           : h(
               'div.jl-zanjir',
-              h('div.jl-zanjir__bosh', h('span.o-chip', "O'yin " + (s.st + 1) + ' / ' + s.chain.length), h('h1', s.ph === 'gap' ? 'Oraliq reyting' : mex(bos.k)?.nom || bos.k), s.ph === 'gap' && h('p', 'Keyingi o‘yin ' + Math.ceil(s.left / 1000) + ' soniyadan keyin')),
+              h('div.jl-zanjir__bosh', h('span.o-chip', (s.chain.length > 1 ? 'Bosqich ' : "O'yin ") + (s.st + 1) + ' / ' + s.chain.length), h('h1', s.ph === 'gap' ? 'Oraliq reyting' : mex(bos.k)?.nom || bos.k), s.ph === 'gap' && h('p', 'Keyingi o‘yin ' + Math.ceil(s.left / 1000) + ' soniyadan keyin')),
               s.ph === 'play' && h('p.jl-lobby__s', pl.filter(x => x.d).length + ' / ' + pl.length + ' tugatdi'),
-              jadval(pl),
+              s.ph === 'play' ? poyga(pl) : jadval(pl),
             );
     } else if (s.ph === 'q' || s.ph === 'rev') {
       const q = s.q || {};
@@ -543,5 +575,6 @@ async function doskaSahifa(kod) {
 
   await yangila();
   soroq = setInterval(yangila, 1500);
+  if (o.ichki) ildiz.classList.add('jl-doska--ichki');
   return { title: 'Jonli o‘yin doskasi', node: ildiz };
 }

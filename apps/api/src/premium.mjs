@@ -509,6 +509,32 @@ export const COIN_PACKS = {
   '5k': [550, 69900, 10],
   '12k': [1440, 159900, 20],
 };
+// 12.12 (Sultan, J8): coin paketlari Telegram Stars bilan (Mini App ichida) — taxminan 1 ⭐ ≈ 200 so'm
+export const COIN_STARS = { 300: 25, '1k': 75, '5k': 350, '12k': 800 };
+export async function starsCoinOrder(S, o) {
+  const env = S.env || {},
+    plan = await planOf(S);
+  if (!starsOn(plan, env) || !o.stars) return { err: 'method' };
+  const id = 'T' + rnd(9);
+  await S.db
+    .prepare(
+      "INSERT INTO pay (id, pk, gr, name, method, amount, days, status, note, ts) VALUES (?, ?, 'coin', ?, 'stars', ?, 0, 'new', ?, ?)",
+    )
+    .bind(id, o.pk, o.name, o.stars, 'coin:' + o.n, now())
+    .run();
+  const r = await tgApi(env, 'createInvoiceLink', {
+    title: o.n + ' Doyse coin',
+    description: 'Doyse coin paketi',
+    payload: id,
+    currency: 'XTR',
+    prices: [{ label: o.n + ' coin', amount: o.stars }],
+  });
+  if (!r.ok) {
+    await orderCancel(S, { id }, 'invoice: ' + (r.description || ''));
+    return { err: 'tg' };
+  }
+  return { ok: 1, id, invoice: r.result };
+}
 export const FIRST_BONUS = 0.5; // birinchi coin xaridi +50%
 export const isCoinOrder = o => o?.gr === 'coin' && /^coin:\d+$/.test(o.note || '');
 async function coinPaid(S, o, ext) {

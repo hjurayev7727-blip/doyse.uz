@@ -364,3 +364,45 @@
 .uy > .kitoblar {
   margin-top: var(--s3);
 }
+
+/* ---- v26 (12.12 H6–H8, J11) ---- */
+.bugun { display: grid; grid-template-columns: 1.25fr 1fr; padding: 0; overflow: hidden; min-height: 228px; }
+.bugun__chap { padding: 24px 26px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.bugun__chap small { font-size: 12px; font-weight: 800; letter-spacing: .06em; color: #8a6400; }
+.bugun__chap h2 { font-size: 26px; line-height: 1.2; margin: 0; }
+.bugun__iz { color: var(--matn-3, var(--matn-2)); font-size: 14px; margin: 0; }
+.bugun__tug { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 14px; }
+.bugun__tug .btn { display: inline-flex; align-items: center; gap: 8px; }
+.bugun__ong { background: url(/rasm/kampus/bosh.webp) center/cover; padding: 18px; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-end; gap: 10px; }
+.bugun__st { display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 16px; font-weight: 600; font-size: 13px; color: var(--matn-2, var(--matn)); text-decoration: none; }
+.bugun__st b { font-family: var(--f-sarlavha, inherit); font-size: 22px; color: var(--matn); }
+@media (max-width: 767px) {
+  .bugun { grid-template-columns: 1fr; min-height: 0; }
+  .bugun__chap { padding: 16px; }
+  .bugun__chap h2 { font-size: 20px; }
+  .bugun__ong { display: none; }
+}
+.bk-tor { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 1279px) { .bk-tor { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 599px) { .bk-tor { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } }
+.bk { position: relative; display: block; background: var(--yuza, #fff); border-radius: 20px; box-shadow: var(--soya); overflow: hidden; color: var(--matn); text-decoration: none; transition: transform .2s cubic-bezier(.3, 1.4, .5, 1), box-shadow .2s; }
+.bk:hover { transform: translateY(-6px); box-shadow: 0 2px 4px rgb(16 24 40 / .06), 0 18px 36px rgb(16 24 40 / .14); }
+.bk:active { transform: scale(.98); }
+.bk__rasm { display: block; width: 100%; height: 112px; object-fit: cover; }
+.bk__bel { position: absolute; left: 14px; top: 90px; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; border: 3px solid var(--yuza, #fff); color: var(--r); background: color-mix(in srgb, var(--r) 14%, #fff); }
+.bk__mt { display: block; padding: 24px 14px 14px; }
+.bk__mt strong { display: block; font-size: 15.5px; }
+.bk__mt span { display: block; font-size: 13px; color: var(--matn-3, var(--matn-2)); margin-top: 3px; line-height: 1.35; }
+.poyga-banner { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 16px; background: #fff7d6; color: var(--matn); text-decoration: none; box-shadow: var(--soya); }
+.poyga-banner__ik { width: 40px; height: 40px; border-radius: 12px; background: var(--sariq); display: grid; place-items: center; flex: none; }
+.poyga-banner__mt { display: grid; min-width: 0; }
+.poyga-banner__mt span { font-size: 13px; color: var(--matn-2); }
+.poyga-banner__ok { margin-left: auto; display: flex; align-items: center; gap: 4px; font-weight: 600; font-size: 14px; white-space: nowrap; }
+[data-tema='tun'] .poyga-banner { background: #3a3110; }
+@media (prefers-reduced-motion: reduce) { .bk, .bk:hover { transition: none; transform: none; } }
+/* G24: Bosh sahifada kitoblar — ixcham qator (kichik muqova + nom) */
+.uy > .kitoblar .kitob { grid-template-columns: 56px 1fr; align-items: center; column-gap: 12px; padding: 10px; border-radius: 16px; background: var(--yuza); box-shadow: var(--soya); }
+.uy > .kitoblar .kitob__muqova { box-shadow: none; border-radius: 8px; }
+.uy > .kitoblar .kitob__matn { display: grid; gap: 2px; }
+@media (max-width: 767px) { .uy > .kitoblar .kitoblar__qator { grid-template-columns: 1fr; gap: 8px; } }
+@media (max-width: 1023px) { .bugun + .uy-vid { margin-top: 0; } }

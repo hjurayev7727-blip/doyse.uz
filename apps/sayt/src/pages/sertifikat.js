@@ -24,8 +24,8 @@ export const SERT_XIZMAT = [
 /** my.gov soha sahifasi: tepadagi rasmli kartalar. */
 const SERT_KARTA = [
   // 12.12 (Sultan): tepada 4 ta karta — asosiy fishka, tablarni takrorlamaydi
-  { nom: 'Maktab darsliklari', url: '/sertifikat', rasm: '/rasm/kampus/auditoriya.webp' },
-  { nom: '40 ta qonun', url: '/sertifikat/qonunlar', rasm: '/rasm/muqova/kh.webp' },
+  { nom: 'Maktab darsliklari', url: '/sertifikat#sert-tab', rasm: '/rasm/kampus/auditoriya.webp' },
+  { nom: '40 ta qonun', url: '/sertifikat/qonunlar#sert-tab', rasm: '/rasm/muqova/kh.webp' },
   { nom: 'Kitoblar', url: '/sertifikat#kitoblar', rasm: '/rasm/kampus/kutubxona.webp' },
   { nom: 'Sinov imtihoni', url: '/sertifikat/sinov', rasm: '/rasm/muqova/b-aplus.webp' },
 ];
@@ -63,7 +63,7 @@ export default async function sertifikat({ p }) {
 
   const tabNav = h(
     'nav.ichki-tab',
-    { 'aria-label': 'Sertifikat bo‘limlari' },
+    { id: 'sert-tab', 'aria-label': 'Sertifikat bo‘limlari' },
     ...TABLAR.map(t => h('a', { href: '/sertifikat' + (t.id ? '/' + t.id : ''), class: t.id === tab ? 'faol' : '', 'aria-current': t.id === tab ? 'page' : null }, t.nom)),
   );
 

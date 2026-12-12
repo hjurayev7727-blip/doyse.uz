@@ -15,6 +15,7 @@ import { tgBoshlash, orqagaTugma } from './core/tg.js';
 import { qobiqYasash, qobiqYangila, foydalanuvchi } from './ui/qobiq.js';
 import { xato, skelet } from './ui/komponent.js';
 import { kirishgaQaytish } from './pages/kirish.js';
+import { yozuvBoshla } from './core/yozuv.js';
 
 // ---- Yo'llar (K5: haqiqiy manzillar). Har sahifa alohida bo'lak — kerak bo'lganda yuklanadi (K27). ----
 const P = {
@@ -26,7 +27,6 @@ const P = {
   oyinlar: () => import('./pages/oyinlar.js'),
   kurslar: () => import('./pages/kurslar.js'),
   studiya: () => import('./pages/studiya.js'),
-  profil: () => import('./pages/profil.js'),
   qidiruv: () => import('./pages/qidiruv.js'),
   kod: () => import('./pages/kod.js'),
   kirish: () => import('./pages/kirish.js'),
@@ -49,7 +49,7 @@ yol('/fanlar/:id/mavzu/:t', () => import('./pages/mavzu.js'), { ichki: true });
 yol('/fanlar/:id/:bolim?', P.fan, { ichki: true });
 for (const y of ['/dars/material', '/dars/jonli', '/dars/yozilish', '/dars/topshiriq/:id', '/dars/urinish/:id']) yol(y, () => import('./pages/apdars.js'), { ichki: y.includes('urinish') });
 yol('/dars/:bolim?', P.dars);
-yol('/yana', () => Promise.resolve({ default: () => (bor('/profil', { almashtir: true }), { node: h('div') }) }));
+yol('/yana', () => Promise.resolve({ default: () => (bor('/kabinet', { almashtir: true }), { node: h('div') }) }));
 yol('/oyinlar/:id?', P.oyinlar);
 yol('/oyin/:id?', () => import('./pages/oyin.js'), { ichki: true });
 yol('/mashq/:rejim', () => import('./pages/mashq.js'), { ichki: true, toliq: true });
@@ -80,12 +80,16 @@ yol('/notes/:set?', () => import('./pages/notes.js'));
 yol('/dosye/:id?/:bolim?', () => import('./pages/dosye.js'));
 yol('/chat/:room?', () => import('./pages/chat.js'));
 yol('/hammasi', () => import('./pages/hammasi.js'));
-yol('/profil/:bolim?', P.profil);
+const qayt = url => () => Promise.resolve({ default: c => (bor(typeof url === 'function' ? url(c) : url, { almashtir: true }), { node: h('div') }) });
+yol('/profil/:bolim?', qayt(c => (c.p.bolim ? '/kabinet/natijalar?t=' + c.p.bolim : '/kabinet')));
+yol('/kabinet/:bolim?', () => import('./pages/kabinet.js'));
+yol('/coin/:bolim?', () => import('./pages/coin.js'));
 yol('/qidiruv', P.qidiruv, { ichki: true });
 yol('/kod', P.kod, { ichki: true });
 yol('/kirish', P.kirish, { ichki: true });
 for (const y of ['/ustoz', '/ustoz/guruh/:id/:bolim?', '/sinf/:kod']) yol(y, () => import('./pages/ustoz.js'), { ichki: y !== '/ustoz' });
-for (const s of ['vazifalar', 'bildirishnomalar', 'tolovlar', 'sozlamalar', 'tariflar', 'maqolalar'])
+for (const s of ['vazifalar', 'bildirishnomalar', 'tolovlar', 'sozlamalar']) yol('/' + s, qayt('/kabinet/' + s)); // G8: kabinet ichiga ko'chdi
+for (const s of ['tariflar', 'maqolalar'])
   yol('/' + s, () => P.shaxsiy().then(m => ({ default: c => m.default({ ...c, sahifa: s }) })));
 yol('/yordam', P.yordam);
 yol('/diplom', () => import('./pages/diplom.js'), { ichki: true, toliq: true });
@@ -133,6 +137,7 @@ async function ishga() {
   await tgBoshlash();
   asosiy = qobiqYasash(document.getElementById('app'));
   harakatlar(asosiy);
+  yozuvBoshla();
   await kirishgaQaytish(); // Telegram/Google kirishdan qaytgan bo'lsa — tokenni oladi
   let birinchi = true;
   kuzat(() => {

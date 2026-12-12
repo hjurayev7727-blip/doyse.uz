@@ -68,37 +68,51 @@ export const TABLAR = [
   { nom: 'Chat', ikon: 'chat', url: '/chat', mos: p => p.startsWith('/chat') },
 ];
 
-/** Kompyuter chap paneli (v21-A, my.gov anatomiyasi): tepada avatar + shaxsiy guruh (to'q quti), ostida bo'limlar, pastda yordam.
- *  ruxsat — kimga ochiq (L21: yo'q bo'lsa kulrang + qulf). */
+/** Kompyuter chap menyusi (12.12, G3–G7): ochiq holatda nomlari bilan, tepada burger + logo; tartib telefon tablari bilan bir xil,
+ *  keyin bitta «Shaxsiy kabinet», pastda «Barcha xizmatlar» va ustoz kabineti. ruxsat — kimga ochiq (L21: kulrang + qulf). */
 export const PANEL = [
-  {
-    guruh: 'Shaxsiy',
-    quti: true,
-    bandlar: [
-      { nom: 'Profilim', ikon: 'profil', url: '/profil', kirish: true },
-      { nom: 'Vazifalar', ikon: 'vazifa', url: '/vazifalar', kirish: true },
-      { nom: 'Bildirishnomalar', ikon: 'qongiroq', url: '/bildirishnomalar', kirish: true },
-      { nom: 'Sozlamalar', ikon: 'sozlama', url: '/sozlamalar' },
-    ],
-  },
   {
     guruh: "Bo'limlar",
     bandlar: [
       { nom: 'Bosh sahifa', ikon: 'bosh', url: '/' },
-      { nom: 'Hammasi', ikon: 'hammasi', url: '/hammasi' },
       ...BOLIMLAR.filter(b => ['sertifikat', 'fanlar', 'dars'].includes(b.id)).map(b => ({ nom: b.nom, ikon: b.ikon, url: b.url })),
-      { nom: 'Chat', ikon: 'chat', url: '/chat' },
+      { nom: 'Chat', ikon: 'chat', url: '/chat', nishon: 'chat' },
       ...BOLIMLAR.filter(b => ['oyinlar', 'kurslar', 'studiya'].includes(b.id)).map(b => ({ nom: b.nom, ikon: b.ikon, url: b.url })),
+    ],
+  },
+  {
+    guruh: 'Shaxsiy',
+    chiziq: true,
+    bandlar: [
+      { nom: 'Shaxsiy kabinet', ikon: 'profil', url: '/kabinet', kirish: true },
+      { nom: 'Doyse coin', ikon: 'tanga', url: '/coin', kirish: true },
     ],
   },
   {
     guruh: null,
     pastda: true,
     bandlar: [
+      { nom: 'Barcha xizmatlar', ikon: 'hammasi', url: '/hammasi' },
       { nom: 'Ustoz kabineti', ikon: 'ustoz', url: '/ustoz', ruxsat: 'ustoz' },
-      { nom: 'Yordam', ikon: 'yordam', url: '/yordam' },
     ],
   },
 ];
 
-export const faolmi = (url, path) => (url === '/' ? path === '/' : path === url || path.startsWith(url + '/'));
+/** Shaxsiy kabinet ichki menyusi (G8): bitta joyda profil, natijalar, vazifalar, to'lov, coin, xabarlar, sozlamalar. */
+export const KABINET = [
+  { id: '', nom: 'Umumiy', ikon: 'profil' },
+  { id: 'natijalar', nom: 'Natijalar', ikon: 'kubok' },
+  { id: 'vazifalar', nom: 'Vazifalar', ikon: 'vazifa' },
+  { id: 'tolovlar', nom: "To'lovlar va tarif", ikon: 'hamyon' },
+  { id: 'coin', nom: 'Coin va Shop', ikon: 'tanga', url: '/coin' },
+  { id: 'bildirishnomalar', nom: 'Bildirishnomalar', ikon: 'qongiroq' },
+  { id: 'sozlamalar', nom: 'Sozlamalar', ikon: 'sozlama' },
+];
+export const kabUrl = k => k.url || '/kabinet' + (k.id ? '/' + k.id : '');
+
+export const faolmi = (url, path) =>
+  url === '/'
+    ? path === '/'
+    : url === '/kabinet'
+      ? path.startsWith('/kabinet') || path.startsWith('/profil')
+      : path === url || path.startsWith(url + '/');

@@ -38,7 +38,8 @@ import { PUBLIC_Y10, kzPost } from './y10.mjs'; // 26.11: vazifalar, Mavsum yo'l
 import { PUBLIC_Y9, ADMIN_Y9, annWeekly, mediaPurge } from './y9.mjs';
 import { PUBLIC_TEAM } from './team.mjs';
 import { PUBLIC_BOZOR, ADMIN_BOZOR } from './bozor.mjs';
-import { PUBLIC_AUK, ADMIN_AUK, aukSettle } from './auksion.mjs'; // 29.11: coin auksioni (au.*) // 26.11: sovg'a do'koni, coin sovg'asi, chat
+import { PUBLIC_AUK, ADMIN_AUK, aukSettle } from './auksion.mjs';
+import { PUBLIC_MUR } from './murojaat.mjs'; // 12.12: sayt «Murojaat» (AI + odam) // 29.11: coin auksioni (au.*) // 26.11: sovg'a do'koni, coin sovg'asi, chat
 import { PUBLIC_Y8, ADMIN_Y8 } from './y8.mjs'; // 25.11: 8 ta yangi imkoniyat
 import { PUBLIC_ONBOARD } from './onboard.mjs';
 import { PUBLIC_ARIZA } from './ariza.mjs';
@@ -149,6 +150,7 @@ const PUBLIC = {
   ...PUBLIC_TEAM,
   ...PUBLIC_BOZOR,
   ...PUBLIC_AUK,
+  ...PUBLIC_MUR,
   ...PUBLIC_Y10,
   ...PUBLIC_AP,
   ...PUBLIC_SERT,
@@ -284,6 +286,8 @@ const KO_BLOCK = new Set([
   'sh.rate',
   'y9.say',
   'y9.report',
+  'y9.del',
+  'y9.pin',
   'team.new',
   'team.join',
   'team.leave',

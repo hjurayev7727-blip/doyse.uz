@@ -26,7 +26,7 @@ export default async function shaxsiy({ sahifa }) {
   return ramka(await (QURUVCHI[sahifa] || (() => bosh({ nom })))());
 }
 
-const QURUVCHI = {
+export const QURUVCHI = {
   async vazifalar() {
     // Doyse sinf topshiriqlari (web.gt.my) + A+ guruh topshiriqlari (web.aplus → dars.extra). Muddati yaqinlari birinchi, bajarilgani oxirida.
     const [gt, ap] = await Promise.all([api('web.gt.my', { token: S.token }), api('web.aplus', { token: S.token, x: 'dars.extra' })]);
@@ -92,7 +92,7 @@ const QURUVCHI = {
           temaQoy(() => (v === 'avto' ? delete document.documentElement.dataset.tema : (document.documentElement.dataset.tema = v)));
         }, { nom: 'Mavzu' }),
       ),
-      blok('Hisob', { id: 's-his' }, h('div.ruyxat', qator({ url: '/profil', nom: 'Profilim', ikonka: 'profil' }), qator({ url: '/maxfiylik', nom: 'Maxfiylik siyosati', ikonka: 'maqola' }), qator({ url: '/shartlar', nom: 'Foydalanish shartlari', ikonka: 'maqola' }))),
+      blok('Hisob', { id: 's-his' }, h('div.ruyxat', qator({ url: '/kabinet', nom: 'Profilim', ikonka: 'profil' }), qator({ url: '/maxfiylik', nom: 'Maxfiylik siyosati', ikonka: 'maqola' }), qator({ url: '/shartlar', nom: 'Foydalanish shartlari', ikonka: 'maqola' }))),
       tugma('Chiqish', { tur: 'oq', ikonka: 'chiqish', onclick: () => chiqish() }),
     );
   },
@@ -116,7 +116,7 @@ const QURUVCHI = {
           h('span.kichik', i ? 'oyiga' : 'doim bepul'),
           t.yil > 0 && h('span.kichik', 'Yillik: ' + son(t.yil) + " so'm"),
           h('ul', ...t.L.map(x => h('li', x))),
-          i > 0 && tugma('Tanlash', { href: kirganmi() ? '/tolovlar?tarif=' + t.nom.toLowerCase() : '/kirish?qayt=/tariflar', tur: i === 1 ? 'sariq' : 'oq', keng: true }),
+          i > 0 && tugma('Tanlash', { href: kirganmi() ? '/kabinet/tolovlar?tarif=' + t.nom.toLowerCase() : '/kirish?qayt=/tariflar', tur: i === 1 ? 'sariq' : 'oq', keng: true }),
         ),
       ),
     );

@@ -2,12 +2,14 @@
 //  kompyuter: rasm fonida hero (salom · qidiruv · «Imtihongacha N kun») + rasmli kartalar qatori → Ommabop → reyting banneri → Bo'limlar 3×2;
 //  telefon: rasm fonida salom + kichik rasmli kartalar → Vidjetlar → pill qidiruv → Ommabop → banner → Bo'limlar.
 // Raqamlar faqat bazadan (statistika); yo'q bo'lsa blok ko'rsatilmaydi — soxta raqam yo'q.
-import { h, son, ism } from '../core/dom.js';
+import { h, son, ism, sana } from '../core/dom.js';
+import { api } from '../core/api.js';
+import { vazifaUrl } from './dosye.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { statistika, imtihongacha, sertUy } from '../core/malumot.js';
 import { ikon } from '../ui/ikon.js';
 import { BOLIMLAR } from '../ui/nav.js';
-import { rasmKartalar, sekSarlavha, sohaKartaV, ommabopQator, progress } from '../ui/komponent.js';
+import { rasmKartalar, sekSarlavha, ommabopQator, progress } from '../ui/komponent.js';
 import { logo } from '../ui/qobiq.js';
 import { muqova } from './fanlar.js';
 import { kitoblarBlok } from '../ui/kitoblar.js';
@@ -17,7 +19,12 @@ const R = id => `/rasm/oyin/${id}.webp`;
 
 export default async function bosh() {
   const kirgan = kirganmi();
-  const [st, sert] = await Promise.all([statistika(), kirgan ? sertUy().catch(() => null) : null]);
+  const [st, sert, ish, shop] = await Promise.all([
+    statistika(),
+    kirgan ? sertUy().catch(() => null) : null,
+    kirgan ? bugungiIsh().catch(() => null) : null,
+    kirgan && S.stok ? api('y9.shop', { stok: S.stok }).catch(() => ({})) : null,
+  ]);
   const kun = imtihongacha(st.exam);
   const fanSoni = (st.fans || []).length || 29;
   const F = new Map((st.fans || []).map(f => [f.id, f]));
@@ -56,7 +63,6 @@ export default async function bosh() {
   const kartalarT = kartalar.filter(yangi);
   kartalar.splice(0, kartalar.length, ...kartalarT);
   const ommabop = OMMABOP.filter(yangi);
-  const misol = id => (MISOL[id] || []).filter(yangi).slice(0, 2);
   const salom = kirgan ? ism(S.ism) || "Do'stim" : 'Yuristlar uchun';
   const qidiruv = h(
     'form.uy-qid',
@@ -83,16 +89,17 @@ export default async function bosh() {
     desc: "Huquq milliy sertifikatiga tayyorlov, 29 ta yuridik fan, kurslar, darslar va o'yinlar — Doyse.",
     node: h(
       'div.sahifa.uy',
-      hero,
+      kirgan ? bugunKarta(ish, kun) : hero,
       vidjetlar({ kirgan, kun, sert }),
-      h('a.uy-pill', { href: '/qidiruv' }, ikon('qidiruv', { o: 20 }), 'Qidiring'),
+      !kirgan && h('a.uy-pill', { href: '/qidiruv' }, ikon('qidiruv', { o: 20 }), 'Qidiring'),
       !kirgan && mehmonTaklif(fanSoni),
       kitoblarBlok({ id: 'uy-kitob', izoh: 'Sertifikatga tayyorlov: 2 ta qonunchilik kitobi va DHA qo‘llanmasi' }),
+      poygaBanner(shop?.season),
+      sekSarlavha("Bo'limlar", { id: 'uy-bol' }),
+      h('div.bk-tor', ...BOLIMLAR.map(bolimKarta)),
       sekSarlavha('Ommabop', { barchasi: '/hammasi', id: 'uy-omm' }),
       h('div.omq-tor', { role: 'list', 'aria-labelledby': 'uy-omm' }, ...ommabop.map(x => h('div', { role: 'listitem' }, ommabopQator(x)))),
-      reytingBanner(st),
-      sekSarlavha("Bo'limlar", { barchasi: '/hammasi', matn: 'Hammasi', id: 'uy-bol' }),
-      h('div.sz-tor', ...BOLIMLAR.map(b => sohaKartaV(b, misol(b.id)))),
+      !kirgan && reytingBanner(st),
     ),
   };
 }
@@ -107,43 +114,6 @@ const OMMABOP = [
   { nom: 'Dars yaratish (Studiya)', url: '/studiya', ikonka: 'studiya', vaqt: '5 daq' },
 ];
 
-/** Bo'limlar kartalaridagi 2–3 ta misol havola. */
-const MISOL = {
-  sertifikat: [
-    { nom: 'Maktab darsliklari (8–11-sinf)', url: '/sertifikat#s-d' },
-    { nom: '40 ta qonun', url: '/sertifikat/qonunlar' },
-    { nom: 'Sinov imtihoni', url: '/sertifikat/sinov' },
-  ],
-  fanlar: [
-    { nom: 'Jinoyat huquqi', url: '/fanlar/jh' },
-    { nom: 'Konstitutsiyaviy huquq', url: '/fanlar/kh' },
-    { nom: 'Fuqarolik huquqi', url: '/fanlar/fh' },
-    { nom: 'Davlat va huquq nazariyasi', url: '/fanlar/dhn' },
-    { nom: 'Xalqaro ommaviy huquq', url: '/fanlar/xoh' },
-    { nom: 'Mehnat huquqi', url: '/fanlar/mh' },
-  ],
-  dars: [
-    { nom: 'Bugungi dars va vazifalar', url: '/dars' },
-    { nom: 'Guruh va reyting', url: '/dars/guruh' },
-  ],
-  oyinlar: [
-    { nom: 'Sud zali — sinf bilan jonli', url: '/oyinlar/court' },
-    { nom: 'Millioner — yakka', url: '/oyinlar/mill' },
-    { nom: 'Duel', url: '/oyinlar/duel' },
-    { nom: 'Haftalik musobaqa', url: '/oyinlar/musobaqa' },
-  ],
-  kurslar: [
-    { nom: 'Yurist uchun sun’iy intellekt', url: '/kurslar/ai-yurist' },
-    { nom: 'Shartnoma', url: '/kurslar/shartnoma' },
-    { nom: 'Sud yuristi', url: '/kurslar/sud-yuristi' },
-  ],
-  studiya: [
-    { nom: 'Dars generatori', url: '/studiya?tur=dars' },
-    { nom: "Jonli o'yin yaratish", url: '/studiya?tur=jonli' },
-    { nom: 'Yaratganlarim', url: '/studiya?tab=mening' },
-  ],
-};
-
 /** Telefon: «Vidjetlar» — Sertifikat kunlari, seriya, bugungi maqsad. Kompyuterda yashirin (hero o'ng tomonida bor). */
 function vidjetlar({ kirgan, kun, sert }) {
   if (!kirgan) return null;
@@ -153,13 +123,13 @@ function vidjetlar({ kirgan, kun, sert }) {
   const V = [
     kun != null && { nom: 'Sertifikat', ikonka: 'sertifikat', url: '/sertifikat', matn: son(kun) + ' kun qoldi' },
     { nom: 'Bugun', ikonka: 'tasdiq', url: '/sertifikat/kunlik', matn: maqsad ? `${qildi}/${maqsad} savol` : 'Kunlik test', bar: maqsad ? progress(qildi, maqsad, { nom: 'Kunlik maqsad' }) : null },
-    { nom: 'Seriya', ikonka: 'olov', url: '/profil', matn: son(S.seriya || 0) + ' kun' },
+    { nom: 'Seriya', ikonka: 'olov', url: '/kabinet', matn: son(S.seriya || 0) + ' kun' },
     sert?.bestRasmiy != null && { nom: 'Eng yaxshi sinov', ikonka: 'grafik', url: '/sertifikat/natija', matn: son(sert.bestRasmiy) + ' ball' },
   ].filter(Boolean);
   return h(
     'section.uy-vid',
     { 'aria-labelledby': 'uy-vid' },
-    h('div.uy-vid__bosh', h('h2#uy-vid', 'Vidjetlar'), h('a.ibtn.ibtn--shisha', { href: '/sozlamalar', 'aria-label': 'Vidjetlarni sozlash' }, ikon('sozlama', { o: 18 }))),
+    h('div.uy-vid__bosh', h('h2#uy-vid', 'Vidjetlar'), h('a.ibtn.ibtn--shisha', { href: '/kabinet/sozlamalar', 'aria-label': 'Vidjetlarni sozlash' }, ikon('sozlama', { o: 18 }))),
     h(
       'div.uy-vid__qator',
       ...V.map(v =>
@@ -191,5 +161,71 @@ function reytingBanner(st) {
       h('span.uy-rk__matn', h('small', 'MILLIY SERTIFIKAT / ' + new Date().getFullYear()), h('strong', 'Doyse bilan tayyorlanayotganlar'), h('span', 'Siz ham qo‘shiling — kunlik reja bepul')),
       h('span.uy-rk__son', son(n), h('em', 'kishi')),
     ),
+  );
+}
+
+/** H6: bo'lim kartasi — rasm + nom + bir qator; butun karta bosiladi. Bo'lim rangi faqat belgida (P4). */
+const BK_RASM = { sertifikat: 'b-aplus', fanlar: 'b-fanlar', dars: 'b-seminar', kurslar: 'k-ai-yurist', oyinlar: 'b-duel', studiya: 'b-akademiya' };
+const BK_IZOH = { sertifikat: 'Darsliklar, 40 qonun, sinov', fanlar: '29 ta huquq fani', dars: 'Guruh darslari va vazifalar', kurslar: 'Kasbiy rivojlanish', oyinlar: 'Yakka va sinf bilan jonli', studiya: "O'yin va dars yaratish" };
+function bolimKarta(b) {
+  return h(
+    'a.bk',
+    { href: b.url, style: { '--r': b.rang } },
+    h('img.bk__rasm', { src: `/rasm/muqova/${BK_RASM[b.id] || 'b-fanlar'}.webp`, alt: '', loading: 'lazy', decoding: 'async', width: 320, height: 180 }),
+    h('span.bk__bel', ikon(b.ikon, { o: 20 })),
+    h('span.bk__mt', h('strong', b.nom), h('span', BK_IZOH[b.id] || b.tavsif)),
+  );
+}
+
+/** H8/H16: «Bugungi ishingiz» — eng yaqin bajarilmagan ustoz vazifasi, bo'lmasa kunlik test. */
+async function bugungiIsh() {
+  const [gt, ap] = await Promise.all([api('web.gt.my', { token: S.token }), api('web.aplus', { token: S.token, x: 'dars.extra' })]);
+  const L = [
+    ...(gt.list || []).filter(t => t.best == null).map(t => ({ nom: t.title, url: vazifaUrl(t.gid), n: t.n, muddat: t.until, guruh: t.cls })),
+    ...(ap.tasks || []).filter(t => !t.done).map(t => ({ nom: t.title, url: '/dars', n: t.question_count, muddat: t.due_at && Date.parse(t.due_at), guruh: 'A+ guruh' })),
+  ].sort((a, b) => (a.muddat || 9e15) - (b.muddat || 9e15));
+  return { vazifa: L[0] || null, qolgan: Math.max(0, L.length - 1) };
+}
+
+function bugunKarta(ish, kun) {
+  const v = ish?.vazifa;
+  const dt = S.uy?.dt || {};
+  const n = dt.n || 10,
+    qildi = Math.min(dt.answered || 0, n);
+  const chap = v
+    ? [
+        h('small', 'BUGUNGI ISHINGIZ'),
+        h('h2', v.nom),
+        h('p.bugun__iz', [v.guruh, v.n && v.n + ' savol', v.muddat && sana(v.muddat) + ' gacha'].filter(Boolean).join(' · ')),
+        h('div.bugun__tug', h('a.btn.btn--sariq', { href: v.url }, ikon('strelka', { o: 18 }), 'Davom ettirish'), ish.qolgan > 0 && h('a.btn.btn--oq', { href: '/kabinet/vazifalar' }, `Yana ${ish.qolgan} ta vazifa`)),
+      ]
+    : [
+        h('small', 'BUGUNGI ISHINGIZ'),
+        h('h2', qildi >= n ? 'Bugungi test bajarildi' : `Bugungi vazifa — ${n} savol`),
+        progress(qildi, n, { nom: 'Bugungi vazifa' }),
+        h('p.bugun__iz', `${qildi} / ${n} savol bajarildi`),
+        h('div.bugun__tug', h('a.btn.btn--sariq', { href: qildi >= n ? '/sertifikat/aqlli' : '/sertifikat/kunlik' }, ikon('strelka', { o: 18 }), qildi >= n ? 'Xatolar ustida ishlash' : 'Boshlash'), h('a.btn.btn--oq', { href: '/dars' }, 'Darslarim')),
+      ];
+  return h(
+    'section.karta.bugun',
+    { 'aria-label': 'Bugungi ishingiz' },
+    h('div.bugun__chap', ...chap),
+    h(
+      'div.bugun__ong',
+      kun != null && h('a.bugun__st.shisha', { href: '/sertifikat' }, 'Imtihongacha', h('b', { 'data-sanoq': '' }, son(kun)), 'kun'),
+      h('a.bugun__st.shisha', { href: '/kabinet/natijalar' }, ikon('olov', { o: 16 }), 'Seriya', h('b', son(S.seriya || 0)), 'kun'),
+    ),
+  );
+}
+
+/** J11: mavsum poygasi — kichik banner, coin markazidagi Sovg'alarga olib boradi. */
+function poygaBanner(s) {
+  if (!s || s.staff) return null;
+  return h(
+    'a.poyga-banner',
+    { href: '/coin/sovgalar' },
+    h('span.poyga-banner__ik', ikon('kubok', { o: 22 })),
+    h('span.poyga-banner__mt', h('strong', s.name), h('span', s.place ? `Siz ${s.place}-o‘rinda · ${son(s.mine)} coin topdingiz` : 'Coin toping va sovg‘a yutib oling')),
+    h('span.poyga-banner__ok', 'Sovg‘alar', ikon('ong', { o: 16 })),
   );
 }

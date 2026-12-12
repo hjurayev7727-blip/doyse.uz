@@ -1,8 +1,15 @@
-/* Qobiq (v21-A, my.gov.uz anatomiyasi): kompyuterda to'q yumaloq chap panel + yuqorida yumaloq amal tugmalari;
-   telefonda yuqori panel + suzuvchi pill tablar. Gradient yo'q. Shisha faqat rasm ustidagi tugmalarda. */
+/* Qobiq (12.12.2026, v26): toza oq fon (J1); shisha faqat suzuvchi qismlarda — chap menyu, yuqori panel, pastki tablar,
+   avatar menyusi, Murojaat oynasi (G1, H4). Kartalar oq, soya bilan ajraladi. Gradient yo'q. */
 
 #app {
   min-height: 100dvh;
+}
+.shisha {
+  background: var(--shisha);
+  -webkit-backdrop-filter: var(--blur);
+  backdrop-filter: var(--blur);
+  border: 1px solid var(--shisha-chiziq);
+  box-shadow: var(--soya-shisha);
 }
 
 /* ---------- yuqori panel ---------- */
@@ -11,29 +18,38 @@
   top: 0;
   z-index: 40;
   height: calc(var(--top-h) + env(safe-area-inset-top));
-  padding: env(safe-area-inset-top) max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left));
+  padding: env(safe-area-inset-top) max(12px, env(safe-area-inset-right)) 0 max(12px, env(safe-area-inset-left));
   display: flex;
   align-items: center;
-  gap: var(--s3);
-  background: color-mix(in srgb, var(--fon) 92%, transparent);
-  -webkit-backdrop-filter: var(--blur);
-  backdrop-filter: var(--blur);
+  gap: var(--s2);
+  border-width: 0 0 1px;
+  border-radius: 0;
+  box-shadow: none;
+  background: color-mix(in srgb, var(--fon) 86%, transparent);
+  transition:
+    background var(--tez),
+    box-shadow var(--tez);
+}
+.aylangan .yuqori {
+  background: var(--shisha);
+  box-shadow: 0 6px 20px rgba(16, 24, 40, 0.06);
 }
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   color: var(--matn);
-  font: 800 24px/1 var(--f-sarlavha);
+  font: 800 22px/1 var(--f-sarlavha);
   letter-spacing: -0.02em;
   min-height: 44px;
+  white-space: nowrap;
 }
 .logo:hover {
   text-decoration: none;
 }
 .logo__uz {
-  color: var(--matn-3);
-  font-weight: 700;
+  color: var(--sariq-bos);
+  font-weight: 800;
 }
 .yuqori__bosh {
   flex: 1;
@@ -41,59 +57,123 @@
 .yuqori__ong {
   display: flex;
   align-items: center;
-  gap: var(--s3);
+  gap: var(--s2);
 }
-.amal {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  padding-right: 16px;
-  border-right: 1px solid var(--chiziq);
-  color: var(--matn-2);
-  font-size: 13px;
-  line-height: 1.25;
-}
-.amal:hover {
-  text-decoration: none;
-}
-.amal:hover .amal__doira {
-  background: var(--sariq-bos);
-}
-.amal__doira {
-  width: 48px;
-  height: 48px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--sariq);
-  color: var(--ustida-sariq);
-  transition: background var(--tez);
-}
-.amal__matn {
-  display: grid;
-}
-.amal__matn strong {
-  font-size: 17px;
-  color: var(--matn);
-}
-.amal--coin strong {
-  font-family: var(--f-sarlavha);
+.qidir {
+  display: none;
 }
 .ibtn {
+  position: relative;
   width: 44px;
   height: 44px;
+  flex: none;
   display: grid;
   place-items: center;
-  border-radius: var(--r-pill);
+  border-radius: 14px;
   color: var(--matn);
-  transition: background var(--tez);
+  background: color-mix(in srgb, var(--yuza) 70%, transparent);
+  box-shadow: 0 0 0 1px var(--chiziq);
+  transition:
+    background var(--tez),
+    transform var(--tez) var(--ease);
 }
 .ibtn:hover {
-  background: var(--yuza-2);
+  background: var(--yuza);
+  text-decoration: none;
+}
+.ibtn:active {
+  transform: scale(0.94);
 }
 .ibtn--shisha {
   background: var(--yuza);
   box-shadow: var(--soya);
+}
+.nishon {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  display: grid;
+  place-items: center;
+  border-radius: 99px;
+  background: #e5484d;
+  color: #fff;
+  font: 700 11px/1 var(--f-matn);
+  border: 2px solid var(--yuza);
+}
+.nishon[hidden] {
+  display: none;
+}
+.htug {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 14px 0 8px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--yuza) 70%, transparent);
+  box-shadow: 0 0 0 1px var(--chiziq);
+  color: var(--matn);
+  font-weight: 650;
+  font-size: 14px;
+}
+.htug:hover {
+  text-decoration: none;
+  background: var(--yuza);
+}
+.htug__doira {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+}
+/* coin (J6, J15): bosilsa — coin markazi; «+» — coin olish */
+.coin {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  border-radius: 14px;
+  background: var(--sariq-och);
+  box-shadow: 0 0 0 1px rgba(230, 180, 0, 0.3);
+  overflow: hidden;
+}
+.coin[hidden] {
+  display: none;
+}
+.coin__asos {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 100%;
+  padding: 0 8px 0 10px;
+  color: var(--matn);
+  font: 800 15px/1 var(--f-sarlavha);
+}
+.coin__plus {
+  width: 30px;
+  height: 30px;
+  margin-right: 7px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+}
+.coin a:hover {
+  text-decoration: none;
+}
+.coin__plus:hover {
+  background: var(--sariq-bos);
+}
+.uchar-tanga {
+  position: fixed;
+  z-index: 200;
+  pointer-events: none;
 }
 .foyd {
   display: flex;
@@ -101,27 +181,161 @@
   gap: var(--s2);
   min-width: 44px;
 }
-.yuqori__chiqish,
 .yuqori__kirish {
-  height: 48px;
-  padding: 0 24px;
-  border-radius: 12px;
+  height: 44px;
+  padding: 0 20px;
+  border-radius: 14px;
   font-weight: 700;
 }
 .avatar {
   width: 44px;
   height: 44px;
+  flex: none;
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: #e8d9b5;
+  background: #efe1bb;
   color: #5b4a20;
   font: 800 15px/1 var(--f-sarlavha);
-  border: 3px solid var(--yuza);
-  box-shadow: var(--soya);
+  border: 2px solid var(--yuza);
+  box-shadow: 0 2px 8px rgba(16, 24, 40, 0.15);
 }
 .avatar:hover {
   text-decoration: none;
+}
+.avatar--tugma {
+  cursor: pointer;
+  transition: transform var(--tez) var(--ease);
+}
+.avatar--tugma:active {
+  transform: scale(0.94);
+}
+/* taqilgan ramka (J12): fr_* bezagi avatar atrofida */
+[data-fr^='fr_bronza'] {
+  box-shadow: 0 0 0 3px #b0773f;
+}
+[data-fr^='fr_kumush'] {
+  box-shadow: 0 0 0 3px #b9c2cc;
+}
+[data-fr^='fr_oltin'] {
+  box-shadow: 0 0 0 3px #e6b400;
+}
+[data-fr^='fr_olmos'] {
+  box-shadow:
+    0 0 0 3px #7fd6ff,
+    0 0 12px rgba(127, 214, 255, 0.7);
+}
+[data-fr^='fr_'][data-fr]:not([data-fr^='fr_bronza']):not([data-fr^='fr_kumush']):not([data-fr^='fr_oltin']):not([data-fr^='fr_olmos']) {
+  box-shadow: 0 0 0 3px var(--sariq);
+}
+
+/* ---------- avatar menyusi (G12) ---------- */
+.ochma {
+  position: fixed;
+  z-index: 60;
+  right: max(12px, env(safe-area-inset-right));
+  top: calc(var(--top-h) + env(safe-area-inset-top) + 8px);
+  width: min(320px, calc(100vw - 24px));
+  padding: 8px;
+  border-radius: 22px;
+  display: flex;
+  flex-direction: column;
+  animation: ochil 180ms var(--ease);
+}
+@keyframes ochil {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.98);
+  }
+}
+.ochma__bosh {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 10px 14px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid var(--chiziq);
+  color: var(--matn);
+}
+.ochma__bosh:hover {
+  text-decoration: none;
+}
+.ochma__bosh strong {
+  display: block;
+  font-size: 15px;
+}
+.ochma__bosh small {
+  color: var(--matn-3);
+  font-size: 13px;
+}
+.ochma .band {
+  height: 44px;
+  color: var(--matn);
+}
+.ochma__chiq {
+  margin-top: 4px;
+  border-top: 1px solid var(--chiziq);
+  border-radius: 0 0 14px 14px !important;
+  color: var(--matn-2) !important;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* ---------- menyu bandi (chap menyu va avatar menyusi) ---------- */
+.band {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 46px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 14px;
+  color: var(--matn-2);
+  font-weight: 560;
+  font-size: 15px;
+  white-space: nowrap;
+  transition:
+    background var(--tez),
+    color var(--tez);
+}
+.band:hover {
+  text-decoration: none;
+  background: color-mix(in srgb, var(--sariq) 16%, transparent);
+  color: var(--matn);
+}
+.band__ik {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.band__ik .nishon {
+  top: -8px;
+  right: -12px;
+}
+.band__nom {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.band__qulf {
+  display: none;
+  margin-left: auto;
+}
+.band.faol {
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+  font-weight: 650;
+  box-shadow: 0 4px 12px rgba(230, 180, 0, 0.32);
+}
+.band.qulfli {
+  color: var(--matn-3);
+  opacity: 0.7;
+}
+.band.qulfli .band__qulf {
+  display: block;
 }
 
 /* ---------- joylashuv ---------- */
@@ -133,142 +347,154 @@
   margin: 0 auto;
 }
 
-/* ---------- chap panel (kompyuter): my.gov kabi to'q, yumaloq, faqat belgilar; nom — sichqoncha ustida ---------- */
+/* ---------- chap menyu (kompyuter, G3–G7) ---------- */
 .panel {
   display: none;
 }
 @media (min-width: 1024px) {
   :root {
-    --chap: calc(18px + var(--rail-w) + 32px);
+    --chap: calc(16px + var(--rail-w-ochiq) + 24px);
+  }
+  :root.menyu-yigiq {
+    --chap: calc(16px + var(--rail-w) + 24px);
   }
   .panel {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
     position: fixed;
     z-index: 45;
-    left: 18px;
-    top: 18px;
-    bottom: 18px;
+    left: 16px;
+    top: 16px;
+    bottom: 16px;
+    width: var(--rail-w-ochiq);
+    padding: 12px 10px;
+    border-radius: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    overflow: hidden auto;
+    scrollbar-width: none;
+    transition: width 220ms var(--ease);
+  }
+  .menyu-yigiq .panel {
     width: var(--rail-w);
-    padding: 16px 0 12px;
-    border-radius: 20px;
-    background: var(--kok);
-    color: #fff;
-    overflow: visible;
+  }
+  .menyu-yigiq .panel .band {
+    justify-content: center;
+    padding: 0;
+  }
+  .menyu-yigiq .panel .band__nom,
+  .menyu-yigiq .panel .band__qulf,
+  .menyu-yigiq .panel__logo {
+    display: none;
+  }
+  .menyu-yigiq .panel__bosh {
+    justify-content: center;
+  }
+  .menyu-ustida .panel {
+    width: var(--rail-w-ochiq);
+    box-shadow: 0 24px 64px rgba(16, 24, 40, 0.22);
+  }
+  .menyu-ustida .panel .band {
+    justify-content: flex-start;
+    padding: 0 12px;
+  }
+  .menyu-ustida .panel .band__nom,
+  .menyu-ustida .panel__logo {
+    display: block;
+  }
+  .menyu-ustida .panel .panel__logo {
+    display: inline-flex;
+  }
+  .menyu-ustida .panel__bosh {
+    justify-content: flex-start;
   }
   .yuqori {
-    padding-left: var(--chap);
-    padding-right: 40px;
-    height: 84px;
+    margin: 16px 16px 0 var(--chap);
+    top: 16px;
+    height: 72px;
+    padding: 0 12px 0 14px;
+    border-radius: 22px;
+    border-width: 1px;
+    gap: 10px;
+    background: var(--shisha);
+    box-shadow: var(--soya-shisha);
+    transition: margin 220ms var(--ease);
+  }
+  .yuqori__menyu,
+  .yuqori__logo,
+  .yuqori__qidtel {
+    display: none !important;
+  }
+  .qidir {
+    flex: 1;
+    max-width: 560px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 46px;
+    padding: 0 14px;
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--yuza) 88%, transparent);
+    box-shadow: 0 0 0 1px var(--chiziq);
+    color: var(--matn-3);
+  }
+  .qidir:focus-within {
+    box-shadow: 0 0 0 2px var(--sariq);
+  }
+  .qidir input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: none;
+    font: inherit;
+    font-size: 15px;
+    color: var(--matn);
   }
   .sahna {
     padding-left: var(--chap);
     padding-right: 40px;
-  }
-  .yuqori__menyu,
-  .yuqori__tel {
-    display: none !important;
+    transition: padding 220ms var(--ease);
   }
 }
-.panel__avatar {
+.panel__bosh {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 2px 4px 14px;
+}
+.burger {
+  width: 44px;
+  height: 44px;
   flex: none;
-  width: 64px;
-  height: 64px;
-  margin-bottom: 12px;
   display: grid;
   place-items: center;
-  border-radius: 50%;
-  border: 4px solid rgba(255, 255, 255, 0.25);
-  background: #e8d9b5;
-  color: #5b4a20;
-  font: 800 20px/1 var(--f-sarlavha);
+  border: 0;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--yuza) 75%, transparent);
+  box-shadow: 0 0 0 1px var(--chiziq);
+  color: var(--matn);
+  cursor: pointer;
+  transition: background var(--tez);
 }
-.panel__avatar:hover {
-  text-decoration: none;
-  border-color: var(--sariq);
+.burger:hover {
+  background: var(--yuza);
 }
 .panel__guruh {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  gap: 2px;
 }
-.panel__guruh--quti {
-  width: 70px;
-  padding: 4px 0;
-  margin-bottom: 24px;
-  border-radius: 14px;
-  background: var(--kok-2);
+.panel__guruh--chiziq {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--chiziq);
 }
 .panel__guruh--past {
   margin-top: auto;
-}
-.panel__band {
-  position: relative;
-  width: 60px;
-  height: 52px;
-  display: grid;
-  place-items: center;
-  color: rgba(255, 255, 255, 0.86);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  transition: color var(--tez);
-}
-.panel__guruh > .panel__band:last-child {
-  border-bottom: 0;
-}
-.panel__band:hover,
-.panel__band:focus-visible {
-  text-decoration: none;
-  color: var(--sariq);
-}
-.panel__band.faol {
-  color: var(--sariq);
-}
-.panel__band.faol::before {
-  content: '';
-  position: absolute;
-  left: -17px;
-  top: 12px;
-  bottom: 12px;
-  width: 4px;
-  border-radius: 0 4px 4px 0;
-  background: var(--sariq);
-}
-.panel__nom {
-  position: absolute;
-  left: calc(100% + 22px);
-  top: 50%;
-  translate: 0 -50%;
-  padding: 8px 12px;
-  border-radius: 10px;
-  background: var(--kok);
-  color: #fff;
-  font-size: 14px;
-  font-weight: 600;
-  white-space: nowrap;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity var(--tez);
-}
-.panel__band:hover .panel__nom,
-.panel__band:focus-visible .panel__nom {
-  opacity: 1;
-}
-.panel__qulf {
-  display: none;
-  position: absolute;
-  right: 8px;
-  top: 8px;
-}
-.panel__band.qulfli {
-  color: rgba(255, 255, 255, 0.4);
-}
-.panel__band.qulfli .panel__qulf {
-  display: block;
+  padding-top: 10px;
 }
 
-/* ---------- pastki tablar (telefon va mini app): suzuvchi oq pill ---------- */
+/* ---------- pastki tablar (telefon va mini app): suzuvchi shisha pill ---------- */
 .tablar {
   position: fixed;
   z-index: 40;
@@ -281,9 +507,6 @@
   align-items: center;
   padding: 0 8px;
   border-radius: var(--r-pill);
-  background: color-mix(in srgb, var(--yuza) 94%, transparent);
-  -webkit-backdrop-filter: var(--blur);
-  backdrop-filter: var(--blur);
   box-shadow: var(--soya-kotar);
 }
 .tab {
@@ -308,69 +531,130 @@
   background: var(--sariq-och);
   color: var(--ustida-sariq);
 }
+.tab__ik {
+  position: relative;
+  display: grid;
+}
+.tab__ik .nishon {
+  top: -6px;
+  right: -12px;
+}
 @media (min-width: 1024px) {
   .tablar {
     display: none;
   }
 }
+
+/* ---------- Murojaat (H1, H21): pastki o'ng burchak; telefonda tablar ustida, aylantirilganda kichrayadi ---------- */
+.murojaat {
+  position: fixed;
+  z-index: 44;
+  right: max(24px, env(safe-area-inset-right));
+  bottom: calc(24px + env(safe-area-inset-bottom));
+  height: 56px;
+  padding: 0 22px 0 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 0;
+  border-radius: 99px;
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+  font: 700 15px/1 var(--f-matn);
+  box-shadow:
+    0 8px 24px rgba(230, 180, 0, 0.42),
+    0 2px 6px rgba(16, 24, 40, 0.12);
+  cursor: pointer;
+  transition:
+    transform var(--tez) var(--ease),
+    padding 200ms var(--ease),
+    width 200ms var(--ease);
+}
+.murojaat[hidden] {
+  display: none;
+}
+.murojaat:hover {
+  transform: translateY(-2px);
+}
+.murojaat:active {
+  transform: scale(0.96);
+}
+.murojaat__nuqta {
+  position: absolute;
+  top: 10px;
+  left: 34px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--ok);
+  border: 2px solid var(--sariq);
+}
+@media (max-width: 1023px) {
+  .murojaat {
+    right: max(16px, env(safe-area-inset-right));
+    bottom: calc(var(--tab-h) + 24px + env(safe-area-inset-bottom));
+    width: 56px;
+    padding: 0;
+    justify-content: center;
+  }
+  .murojaat__matn {
+    display: none;
+  }
+  .aylangan .murojaat {
+    width: 48px;
+    height: 48px;
+  }
+  .murojaat__nuqta {
+    left: 32px;
+  }
+}
+
 @media (max-width: 1023px) {
   .sahna {
     padding: var(--s4) max(16px, env(safe-area-inset-right)) calc(var(--tab-h) + 40px + env(safe-area-inset-bottom))
       max(16px, env(safe-area-inset-left));
   }
-  .yuqori .amal,
-  .yuqori .yuqori__chiqish {
-    display: none;
+  .yuqori__kod,
+  .yuqori__chat {
+    display: none !important;
   }
   .logo {
     font-size: 20px;
   }
   .logo__belgi {
-    width: 30px;
-    height: 30px;
+    width: 28px;
+    height: 28px;
   }
-  .yuqori__ong {
-    gap: var(--s2);
+  .yuqori__logo {
+    margin-right: auto;
   }
-  .yuqori__kirish {
-    height: 44px;
-    padding: 0 16px;
+  .yuqori__bosh {
+    display: none;
   }
-  /* Bosh sahifa: yuqori panel shaffof, rasm ustida (v21 telefon) */
-  .uy-sahifa .yuqori {
-    position: absolute;
-    left: 0;
-    right: 0;
-    background: transparent;
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
+  .coin__asos {
+    padding: 0 6px 0 8px;
+    font-size: 14px;
   }
-  .uy-sahifa .yuqori .logo {
-    color: #fff;
-  }
-  .uy-sahifa .yuqori .logo__uz {
-    color: rgba(255, 255, 255, 0.7);
-  }
-  .uy-sahifa .ibtn--shisha {
-    background: rgba(255, 255, 255, 0.78);
-    -webkit-backdrop-filter: var(--blur);
-    backdrop-filter: var(--blur);
-    box-shadow: none;
-  }
-  .uy-sahifa .sahna {
-    padding-top: 0;
+  .coin__plus {
+    width: 26px;
+    height: 26px;
+    margin-right: 6px;
   }
 }
 @media (max-width: 400px) {
   .logo__uz {
     display: none;
   }
+  .yuqori__qidtel {
+    display: none;
+  }
 }
 
-/* N4: to'liq ekran — qobiq (yuqori panel, chap menyu, pastki tablar) yashirinadi */
+/* N4: to'liq ekran — qobiq (yuqori panel, chap menyu, pastki tablar, Murojaat) yashirinadi */
 .toliq-ekran .yuqori,
 .toliq-ekran .panel,
-.toliq-ekran .tablar {
+.toliq-ekran .tablar,
+.toliq-ekran .murojaat {
   display: none !important;
 }
 .toliq-ekran .sahna,
