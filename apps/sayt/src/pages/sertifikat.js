@@ -91,7 +91,6 @@ export default async function sertifikat({ p }) {
       ? blok(
           Q.length + ' ta qonun',
           { id: 's-q' },
-          h('label.sert-izla', ikon('qidiruv', { o: 20 }), h('input', { type: 'search', placeholder: 'Qonun nomini yozing', 'aria-label': 'Qonun qidirish', oninput: e => chiz(e.target.value.trim()) })),
           ruyxat,
         )
       : kirganmi()
@@ -121,7 +120,6 @@ export default async function sertifikat({ p }) {
         ? blok(
             'Qonunchilik testlari',
             { id: 's-tq' },
-            h('label.sert-izla', ikon('qidiruv', { o: 20 }), h('input', { type: 'search', placeholder: 'Qonun nomini yozing', 'aria-label': 'Qonun testini qidirish', oninput: e => qChiz(e.target.value.trim()) })),
             qRuyxat,
           )
         : blok('Qonunchilik testlari', { id: 's-tq' }, kirganmi() ? bosh({ ikonka: 'sertifikat', nom: 'Qonunlar yuklanmadi', matn: "Birozdan keyin qayta urinib ko'ring." }) : kirishKerak("Qonunlar bo'yicha testlar")),

@@ -37,7 +37,7 @@ export function qobiqYasash(ildiz) {
   );
   const yuqori = h(
     'header.yuqori.shisha',
-    h('a.ibtn.yuqori__menyu', { href: '/hammasi', 'aria-label': 'Barcha xizmatlar' }, ikon('menyu')),
+    h('a.ibtn.yuqori__menyu', { href: '/qidiruv', 'aria-label': 'Qidiruv va barcha bo‘limlar' }, ikon('qidiruv')),
     // K1/K6: ichki sahifada tepada chapda «← Ota bo'lim» (telefonda logotip o'rnida)
     (el.orqaga = h('a.yuqori__orqaga', { href: '/', hidden: true, onclick: e => (e.preventDefault(), orqagaQayt()) }, ikon('chap', { o: 22 }), h('span'))),
     h('a.logo.yuqori__logo', { href: '/', 'aria-label': 'Doyse — bosh sahifa' }, logo(32), h('span.logo__soz', 'doyse', h('span.logo__uz', '.uz'))),

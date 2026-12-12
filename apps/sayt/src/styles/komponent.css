@@ -1434,3 +1434,57 @@ main button > span > strong + small {
   height: 206px;
   aspect-ratio: auto;
 }
+
+/* Z9/Z10 (12.12): aralash ko'rinish — plitkalar (rangli belgi + nom), qidiruv ichidagi «Hammasi» katalogi */
+.plitka-guruh {
+  display: grid;
+  gap: var(--s3);
+  margin-top: var(--s5);
+}
+.plitka-tor {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s3);
+}
+@media (min-width: 700px) {
+  .plitka-tor {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+}
+.plitka {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 10px;
+  min-height: 112px;
+  padding: 14px 12px;
+  border-radius: 20px;
+  background: var(--yuza);
+  box-shadow: 0 1px 2px rgb(16 24 40 / 0.06), 0 4px 14px rgb(16 24 40 / 0.06);
+  color: var(--matn);
+  text-decoration: none;
+  transition: transform var(--tez) var(--ease), box-shadow var(--tez) var(--ease);
+}
+.plitka:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgb(16 24 40 / 0.1);
+}
+.plitka:active {
+  transform: scale(0.97);
+}
+.plitka__ik {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  background: color-mix(in srgb, var(--r) 14%, transparent);
+  color: var(--r);
+}
+.plitka__nom {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+}

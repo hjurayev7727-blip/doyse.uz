@@ -64,12 +64,6 @@ export default async function bosh() {
   kartalar.splice(0, kartalar.length, ...kartalarT);
   const ommabop = OMMABOP.filter(yangi);
   const salom = kirgan ? ism(S.ism) || "Do'stim" : 'Yuristlar uchun';
-  const qidiruv = h(
-    'form.uy-qid',
-    { role: 'search', action: '/qidiruv', onsubmit: e => e.target.q.value.trim() || e.preventDefault() },
-    ikon('qidiruv', { o: 22 }),
-    h('input', { name: 'q', type: 'search', placeholder: 'Qidiring, masalan — «JK 56-modda»', 'aria-label': 'Qidiruv', autocomplete: 'off', enterkeyhint: 'search' }),
-  );
 
   const hero = h(
     'section.uy-hero',
@@ -77,7 +71,6 @@ export default async function bosh() {
     h(
       'div.uy-hero__ust',
       h('div.uy-hero__salom', h('small', kirgan ? 'Xush kelibsiz' : 'Doyse — ta’lim platformasi'), h('h1#uy-nom', kirgan ? salom : 'Xush kelibsiz!')),
-      qidiruv,
       kun != null ? h('a.uy-hero__vid', { href: '/sertifikat' }, h('span', 'Imtihongacha'), h('strong', son(kun) + ' kun')) : h('span'),
     ),
     h('div.uy-hero__kartalar', rasmKartalar(kartalar, { nom: 'Tezkor kirish' })),
@@ -92,13 +85,12 @@ export default async function bosh() {
       hero, // 12.12 13:09 (Sultan): kampus foni + rasmli kartalar qatori va Vidjetlar bosh sahifada qoladi (my.gov kabi)
       vidjetlar({ kirgan, kun, sert }),
       kirgan && bugunKarta(ish, kun),
-      !kirgan && h('a.uy-pill', { href: '/qidiruv' }, ikon('qidiruv', { o: 20 }), 'Qidiring'),
       !kirgan && mehmonTaklif(fanSoni),
       kitoblarBlok({ id: 'uy-kitob', izoh: 'Sertifikatga tayyorlov: 2 ta qonunchilik kitobi va DHA qo‘llanmasi' }),
       poygaBanner(shop?.season),
       sekSarlavha("Bo'limlar", { id: 'uy-bol' }),
       h('div.bk-tor', ...BOLIMLAR.map(bolimKarta)),
-      sekSarlavha('Ommabop', { barchasi: '/hammasi', id: 'uy-omm' }),
+      sekSarlavha('Ommabop', { barchasi: '/qidiruv', id: 'uy-omm' }),
       h('div.omq-tor', { role: 'list', 'aria-labelledby': 'uy-omm' }, ...ommabop.map(x => h('div', { role: 'listitem' }, ommabopQator(x)))),
       !kirgan && reytingBanner(st),
     ),
