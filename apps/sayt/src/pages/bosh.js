@@ -79,8 +79,6 @@ export default async function bosh() {
         !kirgan && h('a.btn.btn--sariq.uy-hero__tug', { href: '/kirish' }, 'Bepul boshlash'),
       ),
       kun != null ? h('a.uy-hero__vid', { href: '/sertifikat' }, h('span', 'Imtihongacha'), h('strong', son(kun) + ' kun')) : null,
-      // Q10 (12.12): rasm kichik, ustida matn yo'q; U9 (13.12): ma'noli rasm — talabalar test ishlayapti
-      h('img.uy-hero__rasm', { src: '/rasm/muqova/b-aplus.webp', alt: '', width: 160, height: 110, decoding: 'async' }),
     ),
     h('div.uy-hero__kartalar', rasmKartalar(kartalar, { nom: 'Tezkor kirish' })),
     h('div.uy-hero__kichik', rasmKartalar(kartalar.slice(0, 8), { kichik: true, nom: 'Tezkor kirish' })),
@@ -277,11 +275,11 @@ function faollikLenta() {
 
 /** Q15 (12.12): bugungi o'quv yo'li — 5 bekat; bajarilgani ✓, keyingisi sariq va «Boshlash» tugmali. */
 const YOL = [
-  { id: 'kun', nom: 'Kunlik test', url: '/sertifikat/kunlik', ikonka: 'tasdiq' },
-  { id: 'darslik', nom: 'Darslik darsi', url: '/sertifikat/darsliklar', ikonka: 'maqola' },
-  { id: 'qonun', nom: 'Qonun testi', url: '/sertifikat/qonunlar', ikonka: 'tarozi' },
-  { id: 'xato', nom: 'Xatolar ustida', url: '/sertifikat/aqlli', ikonka: 'xato' },
-  { id: 'sinov', nom: 'Sinov imtihoni', url: '/sertifikat/sinov', ikonka: 'vazifa' },
+  { id: 'kun', nom: 'Kunlik test', url: '/sertifikat/kunlik', ikonka: 'tasdiq', izoh: '10 ta yangi savol' },
+  { id: 'darslik', nom: 'Darslik darsi', url: '/sertifikat', ikonka: 'maqola', izoh: 'bitta dars va mini-test' },
+  { id: 'qonun', nom: 'Qonun testi', url: '/sertifikat/qonunlar', ikonka: 'tarozi', izoh: 'bitta qonun bo‘yicha' },
+  { id: 'xato', nom: 'Xatolar ustida', url: '/sertifikat/aqlli', ikonka: 'xato', izoh: 'zaif joylarni mustahkamlang' },
+  { id: 'sinov', nom: 'Sinov imtihoni', url: '/sertifikat/sinov', ikonka: 'vazifa', izoh: 'tayyorligingizni tekshiring' },
 ];
 function oquvYoli() {
   const kunK = 'dy_yol_' + new Date().toISOString().slice(0, 10);
@@ -300,14 +298,15 @@ function oquvYoli() {
   return h(
     'section.karta.uy-yol',
     { 'aria-labelledby': 'uy-yol' },
-    h('div.uy-yol__bosh', h('h2.h3#uy-yol', 'Bugungi o‘quv yo‘lim'), h('span.kichik', tayyor + ' / ' + YOL.length)),
+    h('div.uy-yol__bosh', h('h2.h3#uy-yol', keyingi >= 0 ? 'Keyingi qadam' : 'Bugungi yo‘l'), h('span.kichik', tayyor + ' / ' + YOL.length)),
+    keyingi >= 0 ? h('p.uy-yol__keyingi', h('b', YOL[keyingi].nom), ' — ', YOL[keyingi].izoh || 'bugungi yo‘lingizdagi qadam') : null,
     h(
-      'ol.uy-yol__ip',
+      'ol.uy-yol__ip.uy-yol__ip--nuqta',
       YOL.map((x, i) =>
         h(
           'li',
           { class: bel[x.id] ? 'otdi' : i === keyingi ? 'joriy' : '' },
-          h('a', { href: x.url, onclick: () => belgila(x.id) }, h('span.uy-yol__nuqta', bel[x.id] ? ikon('tasdiq', { o: 18 }) : ikon(x.ikonka, { o: 18 })), h('span.uy-yol__nom', x.nom)),
+          h('a', { href: x.url, title: x.nom, 'aria-label': x.nom, onclick: () => belgila(x.id) }, h('span.uy-yol__nuqta', bel[x.id] ? ikon('tasdiq', { o: 18 }) : ikon(x.ikonka, { o: 18 }))),
         ),
       ),
     ),
@@ -327,10 +326,10 @@ function progressKarta() {
   return h(
     'section.karta.uy-progress',
     { 'aria-label': 'Mening progressim' },
-    halqa('Bugun', qildi + '/' + n, qildi / n, '/sertifikat/kunlik', '#0E7C66'),
-    halqa('Seriya', son(S.seriya || 0) + ' kun', (S.seriya || 0) / 7, '/kabinet', '#F97316'),
-    halqa('To‘g‘ri', S.aniq == null ? '—' : S.aniq + '%', (S.aniq || 0) / 100, '/kabinet/natijalar', '#C99400'),
-    halqa('Reyting', S.orin ? S.orin + '-o‘rin' : 'Test ishlang', S.orin ? Math.max(0.1, 1 - Math.min(S.orin, 100) / 100) : 0, '/kabinet/natijalar', '#6B3FA0'),
+    halqa('savol bugun', qildi + '/' + n, qildi / n, '/sertifikat/kunlik', '#0E7C66'),
+    halqa('kun seriya', son(S.seriya || 0), (S.seriya || 0) / 7, '/kabinet', '#F97316'),
+    halqa('to‘g‘ri javob', S.aniq == null ? '—' : S.aniq + '%', (S.aniq || 0) / 100, '/kabinet/natijalar', '#C99400'),
+    S.orin ? halqa('haftalik reyting', S.orin + '-o‘rin', Math.max(0.1, 1 - Math.min(S.orin, 100) / 100), '/kabinet/natijalar', '#6B3FA0') : null,
   );
 }
 

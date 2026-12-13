@@ -47,7 +47,7 @@ export default async function sertifikat({ p }) {
   if (p.bolim === 'qonun') return (await import('./sert-material.js')).default({ tur: 'qonun' });
   // P42 (12.12): Natija tabi olib tashlandi — natijalar Kabinet › Natijalar › Sertifikat'da
   if (p.bolim === 'natija' || p.bolim === 'natijalar') return (bor('/kabinet/natijalar?t=sertifikat', { almashtir: true }), { node: h('div') });
-  if (p.bolim === 'testlar' || p.bolim === 'kitoblar') return (bor('/sertifikat', { almashtir: true }), { node: h('div') });
+  if (p.bolim === 'testlar' || p.bolim === 'kitoblar' || p.bolim === 'darsliklar') return (bor('/sertifikat', { almashtir: true }), { node: h('div') });
   if (p.bolim && !TAB_ID.has(p.bolim)) return (await import('./sert-xizmat.js')).default({ id: p.bolim });
   const tab = p.bolim || '';
 

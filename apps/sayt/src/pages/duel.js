@@ -168,7 +168,7 @@ async function jonli(id) {
         h(
           'div.imt-ball__matn',
           h('h2.h2', durang ? 'Durang' : g ? 'G‘alaba!' : 'Bu safar raqib yutdi'),
-          s.elo && h('p', 'Duel reytingingiz: ', h('strong', String(s.elo))),
+          s.elo ? h('p', 'Duel reytingingiz: ', h('strong', String(s.elo))) : null,
           s.stake ? h('p.imt-ball__mukofot', tangaBelgi(16), 'Garov: ' + son(s.stake) + ' coin') : null,
           h('div.imt-ball__amal', tugma('Yangi duel', { href: '/duel', ikonka: 'odamlar' }), tugma('Tasodifiy raqib', { href: '/mashq/duel', tur: 'oq' })),
         ),

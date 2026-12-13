@@ -1442,3 +1442,41 @@
 .xab-karta--coin b {
   font-size: 18px;
 }
+
+/* 13.12 (Sultan skrinshoti): Odamlar tabida story doiralari tab ostida yumilib qolardi — flex ustunda qisilmasin */
+.chat-chap > .chat-doira,
+.chat-chap > .chat-tab,
+.chat-chap > .chat-chap__bosh,
+.chat-doira-joy > .chat-doira {
+  flex: none;
+}
+.chat-doira {
+  flex: none;
+  align-items: flex-start;
+  min-height: 92px;
+  padding-bottom: 12px !important;
+}
+.chat-doira__b small {
+  display: block;
+  min-height: 16px;
+}
+
+/* 13.12 (V13, V14): "Yozuv…" pufakchasi doiradan ajralib tursin; yozish tugmasi ro'yxat oxirini yopmasin */
+.chat-doira:has(.chat-note) {
+  padding-top: 44px !important;
+}
+.chat-note {
+  top: -38px;
+}
+.chat-royxat,
+.chat-odamlar,
+.chat-lenta {
+  padding-bottom: 88px;
+}
+.chat-bosh {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 32px 16px;
+  color: var(--matn-2, #4b5563);
+}

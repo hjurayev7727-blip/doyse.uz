@@ -111,6 +111,8 @@ export default async function mashq({ p, query }) {
   return { title: nom2, node: ijro({ R, rejim: p.rejim, nom: nom2, yol: yol2, r, qs, query }) };
 }
 
+const MAQTOV = ['Barakalla!', 'Zo‘r!', 'Aynan shunday!', 'Ajoyib!', 'Mana bu javob!'];
+
 function ijro({ R, rejim, nom, yol, r, qs, query }) {
   const N = qs.length;
   const res = []; // { id, ok, a }
@@ -161,6 +163,13 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     taymer = setInterval(qadam, 1000);
   }
 
+  // oxirgi ketma-ket to'g'ri javoblar soni (jonlilik)
+  const ketma = () => {
+    let n = 0;
+    for (let k = res.length - 1; k >= 0 && res[k].ok; k--) n++;
+    return n;
+  };
+
   function chiz() {
     const q = qs[i];
     const k = res.length;
@@ -197,7 +206,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
         h(
           'div.imt-fikr',
           { class: tog ? 'imt-fikr--ok' : 'imt-fikr--xato' },
-          h('strong', ikon(tog ? 'tasdiq' : 'yop', { o: 18 }), tanlov < 0 ? 'Vaqt tugadi' : tog ? "To'g'ri!" : "Noto'g'ri"),
+          h('strong', ikon(tog ? 'tasdiq' : 'yop', { o: 18 }), tanlov < 0 ? 'Vaqt tugadi' : tog ? MAQTOV[(i + res.length) % MAQTOV.length] : "Noto'g'ri — keyingisida topasiz!"),
           q.e && h('p', q.e),
           q.s && h('p.imt-tahlil__modda', ikon('maqola', { o: 14 }), q.s),
           // J21: qiyin savolni umumiy chatga — «Do'stdan so'rash»
@@ -206,7 +215,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     );
     mount(
       pastki,
-      h('span.imt-hisob', res.filter(x => x.ok).length + " ta to'g'ri"),
+      h('span.imt-hisob', ketma() >= 2 ? h('b.imt-seriya', '🔥 ' + ketma() + ' ketma-ket') : res.filter(x => x.ok).length + " ta to'g'ri"),
       javobBor && !R.blits && tugma(i + 1 >= N || (R.sprint && xatolar >= 3) ? 'Natijani ko‘rish' : 'Keyingi', { onclick: keyingi, ikonka: 'strelka' }),
     );
   }
@@ -237,6 +246,11 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     if (!R.blits && !R.sprint && rejim !== 'bugun' && rejim !== 'diagnostika' && rejim !== 'mavzu' && rejim !== 'qonun' && !(sert(query) && rejim === 'aqlli')) api('weak.ans', { stok: S.stok, id: q.id, ok });
     chiz();
     if (R.blits) setTimeout(keyingi, ok ? 700 : 1600);
+    // V19 (13.12, Sultan): to'g'ri javobda 1.4 soniyadan keyin o'zi o'tadi; noto'g'rida izoh o'qiladi, «Keyingi» bosiladi
+    else if (ok && i + 1 < N && !R.blok) {
+      const k = i;
+      setTimeout(() => i === k && !tugadi && tanlov !== null && keyingi(), 1400);
+    }
   }
 
   function keyingi() {
@@ -321,7 +335,7 @@ function bayram(foiz, rejim) {
     foiz < 50
       ? { nom: 'Xatolar ustida ishlash', izoh: 'Xato qilgan savollarni qayta ishlang', url: '/sertifikat/aqlli' }
       : rejim === 'bugun'
-        ? { nom: 'Darslik darsi', izoh: 'Bugungi yo‘lning keyingi bekati', url: '/sertifikat/darsliklar' }
+        ? { nom: 'Darslik darsi', izoh: 'Bugungi yo‘lning keyingi bekati', url: '/sertifikat' }
         : foiz >= 80
           ? { nom: 'Sinov imtihoni', izoh: 'Tayyorligingizni to‘liq variantda tekshiring', url: '/sertifikat/sinov' }
           : { nom: 'Kunlik test', izoh: 'Har kuni 10 savol — seriyani uzmang', url: '/sertifikat/kunlik' };

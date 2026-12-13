@@ -454,3 +454,10 @@
 @media (max-width: 599px) { .uy-rk { flex-direction: column; align-items: flex-start; } }
 .uy-hero--oq .uy-hero__ust { display: flex; }
 .uy-hero--oq .uy-hero__salom { flex: 1; min-width: 0; }
+
+/* 13.12 (V2-V4): rasmsiz salom, "Keyingi qadam" kartasi, matnli progress chiplari */
+.uy-yol__keyingi { margin: 0 0 12px; font-size: 16px; line-height: 1.4; color: var(--matn-2, #4b5563); }
+.uy-yol__keyingi b { color: var(--matn, #111); }
+.uy-yol__ip--nuqta { margin-bottom: 4px; }
+.uy-progress { grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); }
+.uy-halqa__nom { font-size: 12px; line-height: 1.2; text-align: center; }

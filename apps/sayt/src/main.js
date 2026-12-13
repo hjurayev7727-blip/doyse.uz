@@ -212,7 +212,7 @@ async function ishga() {
     window.__joriy = r;
     chiz(r);
   });
-  yuklash().then(() => S.ism1 && setTimeout(() => import('./ui/ismsor.js').then(m => m.ismSora()), 1500));
+  yuklash(); // V1 (13.12, Sultan): ism so'ralmaydi — Telegram ismi ishlatiladi, Profilda o'zgartiriladi
   yangilikKuzat();
   // Eski service worker va keshlar (K9) — sw-tozalash.js ni sw.js o'rniga ro'yxatdan o'tkazamiz
   // Eski service worker (K9): faqat oldingi saytdan qolgan bo'lsa — tozalovchi sw.js eski keshlarni o'chirib, o'zini o'chiradi
