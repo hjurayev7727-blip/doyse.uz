@@ -709,11 +709,13 @@ async function chainAdvance(S, R, code, P) {
 export const PUBLIC_SAYT3 = {
   // Mini App ichidan sayt sahifasi ochilganda (startapp=u_…, 126): imzolangan initData → sayt sessiyasi, qayta kirishsiz
   async 'web.login.init'(S, b) {
+    // 13.12: prod API'da APLUS_BOT_TOKEN yo'q — A+ imzosini A+ workerning o'zi tekshiradi (service binding, APLUS_SSO_SECRET, apps/aplus api/ichki/init)
     // 24.11 (APL-0010, yagona platforma): @aplushuquq_bot Mini App'i ham doyse.uz ni ochadi — uning imzosi APLUS_BOT_TOKEN bilan tekshiriladi.
     // Telegram ID ikkala botda bir xil, shuning uchun hisob bitta.
     const d =
       (await checkInitData(b.init, S.env?.BOT_TOKEN, DAY)) ||
-      (S.env?.APLUS_BOT_TOKEN ? await checkInitData(b.init, S.env.APLUS_BOT_TOKEN, DAY) : null);
+      (S.env?.APLUS_BOT_TOKEN ? await checkInitData(b.init, S.env.APLUS_BOT_TOKEN, DAY) : null) ||
+      (await aplusInit(S, b.init));
     if (!d) return { err: 'init' };
     const u = await getUser(S, d.user.id);
     return session(S, d.user.id, u?.name || [d.user.first_name, d.user.last_name].filter(Boolean).join(' '));
@@ -1417,4 +1419,21 @@ export async function ugImg(S, id) {
   return new Response(bin, {
     headers: { 'Content-Type': m[1], 'Cache-Control': 'public, max-age=86400', 'X-Content-Type-Options': 'nosniff' },
   });
+}
+
+// 13.12: A+ bot Mini App initData — A+ worker tekshiradi (token faqat unda). Natija checkInitData bilan bir xil shaklda: { user }.
+export async function aplusInit(S, init) {
+  if (!S.env?.APLUS || !S.env.APLUS_SSO_SECRET || !init || typeof init !== 'string' || init.length > 4096) return null;
+  try {
+    const r = await S.env.APLUS.fetch('https://huquq.doyse.uz/api/ichki/init', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-doyse-secret': S.env.APLUS_SSO_SECRET },
+      body: JSON.stringify({ init }),
+    });
+    if (!r.ok) return null;
+    const j = await r.json();
+    return j?.ok && Number.isSafeInteger(j.user?.id) && j.user.id > 0 ? { user: j.user } : null;
+  } catch {
+    return null;
+  }
 }

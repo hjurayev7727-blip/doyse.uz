@@ -29,6 +29,7 @@ run narx16.unit.mjs node test/narx16.unit.mjs   # 16.11: «Bugungi narx» taymer
 run pay.unit.mjs node --import ./test/_cfstub.mjs test/pay.unit.mjs   # 16.11 audit: to'lov — Payme/Click/Stars/qo'lda, atomarlik, grace, taklif, VIP
 run stripe.unit.mjs node --import ./test/_cfstub.mjs test/stripe.unit.mjs   # 12.12 (S1-S11): Stripe obunasi — Checkout, imzo, sinov, yangilanish, bekor, VIP
 run kitobsot.unit.mjs node --import ./test/_cfstub.mjs test/kitobsot.unit.mjs   # 12.12: kitob sotuvi (elektron to'lov -> ochiladi, bosma forma)
+run aplusinit.unit.mjs node --import ./test/_cfstub.mjs test/aplusinit.unit.mjs   # 13.12: A+ bot Mini App kirishi A+ worker orqali
 run ijtimoiy.unit.mjs node --import ./test/_cfstub.mjs test/ijtimoiy.unit.mjs   # 12.12 (Z12–Z16): onlayn holat, lenta, tavsiya, hammaga yozish, blok
 run aplusko.unit.mjs node --import ./test/_cfstub.mjs test/aplusko.unit.mjs   # 12.12: A+ → Doyse 2-bosqich ko'prigi
 run audit.unit.mjs node --import ./test/_cfstub.mjs test/audit.unit.mjs   # 16.11 audit: safeEq, kvUpdate poygasi, kv muddatlari, sessiya xeshi, snapshot
