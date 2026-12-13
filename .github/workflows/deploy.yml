@@ -63,6 +63,17 @@ jobs:
           else echo "kitoblar o'zgarmagan"; fi
       - name: doyse.uz — Worker va sayt
         run: sh scripts/deploy-doyse.sh prod
+      # 13.12: A+ bot (@aplushuquq_bot) Mini App'i doyse.uz ni ochadi — web.login.init uning imzosini APLUS_BOT_TOKEN bilan tekshiradi.
+      # Prod API'da bu sir yo'q edi -> A+ botdan ochganda avtomatik kirish o'rniga kirish sahifasi chiqardi. Token ENV_APLUS dan olinadi, logga chiqmaydi.
+      - name: doyse-api — A+ bot tokeni (Mini App kirishi)
+        env:
+          ENV_APLUS: ${{ secrets.ENV_APLUS }}
+        working-directory: apps/api
+        run: |
+          T=$(printf '%s\n' "$ENV_APLUS" | sed -n 's/^TELEGRAM_BOT_TOKEN=//p' | head -1 | tr -d '\r"'"'"' ')
+          [ -n "$T" ] || { echo "⚠️ ENV_APLUS da TELEGRAM_BOT_TOKEN yo'q — o'tkazib yuborildi"; exit 0; }
+          echo "::add-mask::$T"
+          printf '%s' "$T" | npx wrangler secret put APLUS_BOT_TOKEN
       - run: cp ../ZAXIRA/*.sql "$RUNNER_TEMP/" 2>/dev/null || true   # upload-artifact «..» li yo'lni qabul qilmaydi
         if: always()
       - name: D1 zaxirasi (30 kun)

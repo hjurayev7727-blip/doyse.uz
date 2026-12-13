@@ -142,7 +142,7 @@ async function googleTayyorla(joy, manzil) {
       else xabarnoma("Google bilan kirib bo'lmadi. Qayta urinib ko'ring.", 'xato');
     },
   });
-  window.google.accounts.id.renderButton(joy, { theme: 'outline', size: 'large', shape: 'pill', text: 'continue_with', locale: 'uz', width: 320 });
+  window.google.accounts.id.renderButton(joy, { theme: 'outline', size: 'large', shape: 'pill', text: 'continue_with', locale: 'uz', width: Math.max(200, Math.min(320, Math.floor(joy.clientWidth || 320))) }); // 13.12: tor telefonda karta chetidan chiqmasin
 }
 
 export { ikon };
