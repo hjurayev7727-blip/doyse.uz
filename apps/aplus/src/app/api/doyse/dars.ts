@@ -6,7 +6,7 @@ import { BILIM_TITLE, ensureBilimAttempt } from "@/lib/care";
 import { dayLabel, daysToExam, lateNote, loadDars, quizRanking, signMaterials, uzDate, weekRating, weekStart } from "@/lib/dars";
 import { darsGroupIds, teacherGroups } from "@/lib/dars-roles";
 import { activeDiscount, darsPrices, premiumCredit } from "@/lib/discount";
-import { groupCourseSettings, normalizePhone, submitGroupRequest, type GroupOption } from "@/lib/group-request";
+import { afterGroupPaymentApproved, groupCourseSettings, normalizePhone, submitGroupRequest, type GroupOption } from "@/lib/group-request";
 import { startCourseMock } from "@/lib/mock-server";
 import type { ManualPaymentSettings } from "@/lib/payments";
 import { paymeActive } from "@/lib/payme";
@@ -171,6 +171,28 @@ export async function darsAction(a: AplusAction, b: Body, me: Me, tg: number) {
         sent++;
       }
       return { ok: 1, sent, skipped: by.size - sent };
+    }
+    case "dars.request": {
+      // S49 (13.12): ustoz Dars ichida arizani qabul qiladi yoki rad etadi (huquq approve_payment/reject_payment ichida ham tekshiriladi)
+      const taught = await teacherGroups(uid);
+      const id = int(b.id);
+      if (!id) return { err: "id" };
+      const { data: r } = await admin.from("group_requests").select("id, group_id, user_id, status, payment_id").eq("id", id).maybeSingle<{ id: number; group_id: number; user_id: string; status: string; payment_id: number | null }>();
+      if (!r || !taught.some((x) => x.id === r.group_id)) return { err: "not_teacher" };
+      if (r.status !== "pending" || !r.payment_id) return { err: "done" };
+      if (b.ok) {
+        const { data, error } = await admin.rpc("approve_payment", { p_admin: uid, p_payment: r.payment_id });
+        const x = data as { ok: boolean; already?: boolean } | null;
+        if (error || !x?.ok) return { err: "fail" };
+        if (!x.already) await afterGroupPaymentApproved(r.payment_id).catch(() => false);
+        return { ok: 1, status: "approved" };
+      }
+      const reason = String(b.reason ?? "").trim().slice(0, 500) || "Chek tasdiqlanmadi";
+      const { data, error } = await admin.rpc("reject_payment", { p_admin: uid, p_payment: r.payment_id, p_reason: reason });
+      if (error || !(data as { ok: boolean } | null)?.ok) return { err: "fail" };
+      const esc = (x: string) => x.replace(/[<>&]/g, (c) => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;" })[c] as string);
+      await notifyUser(r.user_id, `Guruhga yozilish arizangiz tasdiqlanmadi.\nSabab: ${esc(reason)}`, { text: "📚 Dars", path: "/app/dars" }, [], "group").catch(() => {});
+      return { ok: 1, status: "rejected" };
     }
     case "dars.teacher": {
       // Ustoz rejimi (/ustoz, /ustoz/guruh, /ustoz/natija, /ustoz/vazifa) — faqat o'qish; faqat o'z guruhlari

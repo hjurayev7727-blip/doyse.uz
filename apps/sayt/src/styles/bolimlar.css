@@ -459,3 +459,7 @@
 .ug-kun { display: grid; gap: 6px; padding: 12px; }
 .ug-kun.bugun { outline: 2px solid var(--sariq, #ffd60a); grid-column: 1 / -1; }
 .ug-qarz .oy-xato__bor { flex: none; border: 1px solid var(--chiziq, #ddd); background: none; border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+/* S49: arizalar — Qabul / Rad shu yerda */
+.ug-ariza { flex-wrap: wrap; gap: 8px; }
+.ug-ariza__amal { display: flex; gap: 8px; align-items: center; margin-left: auto; flex-wrap: wrap; }
+.ug-ariza__sabab { min-width: 0; flex: 1 1 180px; padding: 8px 10px; border: 1px solid var(--chiziq, #ddd); border-radius: 10px; font: inherit; }

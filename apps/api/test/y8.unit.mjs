@@ -564,6 +564,10 @@ ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
   const j = await P3['live.join'](mkS(), { stok: F.stok, code: lv.code });
   ok(j.ok && j.pid, 'jonli: talaba qo‘shildi ' + JSON.stringify(j));
   ok(
+    (await P3['live.join'](mkS(), { code: lv.code, name: 'Mehmon Odam' })).err === 'auth',
+    'S10: mehmon (akkauntsiz) kira olmaydi',
+  );
+  ok(
     (await P3['web.live.next'](mkS(), { stok: F.stok, code: lv.code })).err === 'own',
     'jonli: talaba boshqara olmaydi',
   );

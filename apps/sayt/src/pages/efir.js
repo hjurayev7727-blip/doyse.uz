@@ -19,6 +19,10 @@ const JAVOB = ['ochiq', 'ovoz', 'bulut', 'belgi', 'jadval'];
 const TAVSIF = { quiz: 'Tez javob — ko‘proq ball', mill: 'Narvon bo‘ylab, 50/50 yordam', court: 'Ayblov va Himoya', race: 'Har to‘g‘ri javob — oldinga' };
 const RANG = ['#e21b3c', '#1368ce', '#d89e00', '#26890c', '#7b3fbf', '#0e8f8f'];
 const DAY = 864e5;
+const qisqaGap = t => {
+  const g = String(t || '').split(/(?<=[.!?])\s+/)[0] || '';
+  return g.length > 140 ? g.slice(0, 139).replace(/\s+\S*$/, '') + '…' : g;
+};
 const sents = t => String(t || '').split(/(?<=[.!?;])\s+/).filter(Boolean);
 const pct = (v, N) => (N ? Math.round((v / N) * 100) : 0);
 const getJ = u =>
@@ -31,18 +35,43 @@ const bir = (k, f) => (kesh[k] ||= f());
 export default async function efir({ p }) {
   const yol = [{ nom: 'Studiya', url: '/studiya' }, { nom: 'Darslarim', url: '/studiya/darslar' }];
   if (!kirganmi()) return { title: 'Dars doskasi', node: h('div.sahifa', sarlavha({ yol, nom: 'Dars doskasi' }), kirishKerak('Darsni o‘tkazish')) };
-  const r = await api('web.dars.list', { token: S.token });
+  const r = await api('web.dars.list', { token: S.token, guruhlar: 1 });
   if (r.err) return { title: 'Dars doskasi', node: h('div.sahifa', sarlavha({ yol, nom: 'Dars doskasi' }), xato(r.err)) };
   const l = nomYangila((r.les || []).find(x => x.id === p.id));
   if (!l) return (await import('./topilmadi.js')).default();
   if (!l.sg.length) return { title: l.nm, node: h('div.sahifa', sarlavha({ yol, nom: l.nm }), h('p.imt-ogoh', 'Darsda bosqich yo‘q. Avval muharrirda bosqich qo‘shing.'), tugma('Muharrir', { href: '/studiya/dars/' + l.id })) };
   const k = r.live?.id === l.id ? r.live : null; // sahifa yangilangan yoki xonadan qaytilgan — o'sha bosqichdan
-  const EF = { id: l.id, i: k?.i || 0, j: k?.j || 0, code: k?.code || '', codes: k?.codes || [], v: k?.v || [0, 0], t0: k?.t0 || Date.now(), sv: [0, 0], run: 0, rv: {}, d: {} };
+  const EF = { id: l.id, i: k?.i || 0, j: k?.j || 0, code: k?.code || '', codes: k?.codes || [], v: k?.v || [0, 0], t0: k?.t0 || Date.now(), sv: [0, 0], run: 0, rv: {}, d: {}, cls: k?.cls || '', pl: k?.pl?.n || 0 };
+  const G = r.guruhlar || [];
+  EF.clsNom = G.find(g => g.c === EF.cls)?.nom || '';
+  // S55 (13.12): dars boshida ustoz guruhni tanlaydi (yoki «Ochiq seminar»); guruhi yo'q ustozda tanlov chiqmaydi
+  if (!k && G.length) return { title: 'Doska: ' + l.nm, node: guruhTanla(l, EF, G) };
   if (!k) liveSet(EF);
   return { title: 'Doska: ' + l.nm, node: doska(l, EF) };
 }
 
-const liveSet = EF => api('web.dars.live', { token: S.token, id: EF.id, i: EF.i, j: EF.j || 0, code: EF.code || '', codes: EF.codes, v: EF.v, t0: EF.t0 });
+function guruhTanla(l, EF, G) {
+  const ildiz = h('div.sahifa.ef-guruh');
+  const tanla = (c, nom) => {
+    EF.cls = c;
+    EF.clsNom = nom;
+    liveSet(EF);
+    ildiz.replaceWith(doska(l, EF));
+  };
+  mount(
+    ildiz,
+    sarlavha({ yol: [{ nom: 'Darslarim', url: '/studiya/darslar' }], nom: l.nm }),
+    h('p.ef-guruh__savol', 'Dars qaysi guruh bilan o‘tadi? Uyga vazifa butun guruhga boradi, kelmaganlar «qatnashmadi» deb belgilanadi.'),
+    h(
+      'div.ef-guruh__ruyxat',
+      G.map(g => h('button.karta.ef-guruh__k', { type: 'button', onclick: () => tanla(g.c, g.nom) }, ikon('odamlar', { o: 22 }), h('strong', g.nom), h('small', g.n != null ? g.n + ' a’zo · vazifa butun guruhga' : 'Vazifa butun guruhga'))),
+      h('button.karta.ef-guruh__k.ef-guruh__k--ochiq', { type: 'button', onclick: () => tanla('', '') }, ikon('qr', { o: 22 }), h('strong', 'Ochiq seminar'), h('small', 'Kod bilan kim kirsa — o‘sha qatnashadi')),
+    ),
+  );
+  return ildiz;
+}
+
+const liveSet = EF => api('web.dars.live', { token: S.token, id: EF.id, i: EF.i, j: EF.j || 0, code: EF.code || '', codes: EF.codes, v: EF.v, t0: EF.t0, cls: EF.cls || '' });
 const grp = (l, i) => {
   let j = i;
   while (j < l.sg.length && QA.includes(l.sg[j].t)) j++;
@@ -144,11 +173,11 @@ function doska(l, EF) {
   async function yakunla(tasdiqlangan) {
     // S11 (12.12): Yakunlash — tasdiq oynasi, keyin natijalar sahifasi
     if (!tasdiqlangan && !confirm(EF.i < l.sg.length - 1 ? 'Darsni yakunlaysizmi? Qolgan ' + (l.sg.length - 1 - EF.i) + ' ta bosqich o‘tkazib yuboriladi.' : 'Darsni yakunlaysizmi?')) return;
-    const r = await api('web.dars.live', { token: S.token, id: EF.id, end: 1, codes: EF.codes });
+    const r = await api('web.dars.live', { token: S.token, id: EF.id, end: 1, codes: EF.codes, cls: EF.cls || '', clsNom: EF.clsNom || '' });
     if (!r.ok) return ayt('Yakunlanmadi: ' + xatoMatni(r.err));
     const run = r.run;
     const gid = l.sg.some(x => x.t === 'uy') && (await quizOf(l.set));
-    if (gid && run.rows.some(x => x.tg)) await api('web.dars.hw', { token: S.token, run: run.id, gid, until: Date.now() + 3 * DAY });
+    if (gid && (run.cls || run.rows.some(x => x.tg))) await api('web.dars.hw', { token: S.token, run: run.id, gid, until: Date.now() + 3 * DAY });
     if (l.tez) await api('web.dars.del', { token: S.token, id: l.id });
     tozala();
     document.documentElement.classList.remove('toliq-ekran');
@@ -207,14 +236,15 @@ function doska(l, EF) {
       );
       return h('section.ef-katta', h('h1', s().name), joy);
     },
+    // S26 (13.12): qoidalar — bitta slayd, ko'pi bilan 5 qator, har biri bitta qisqa gap
     notes: () => {
-      if (s().txt) return h('section.ef-katta.ef-katta--chap', h('h1', s().name), h('ol.ef-qadam', s().txt.split('\n').filter(Boolean).map(t => h('li', t))));
-      const joy = h('ol.ef-qadam', h('li', 'Yuklanmoqda…'));
+      if (s().txt) return h('section.ef-katta.ef-katta--chap', h('h1', s().name), h('ol.ef-qadam.ef-qoida', s().txt.split('\n').filter(Boolean).slice(0, 5).map(t => h('li', qisqaGap(t)))));
+      const joy = h('ol.ef-qadam.ef-qoida', h('li', 'Yuklanmoqda…'));
       quizOf(l.set)
         .then(gid => (gid ? bir('q' + gid, () => apiGet('oyin', { id: gid }, { ttl: 3600_000 })) : {}))
         .then(q => {
-          const R = (q?.items || []).filter(y => y.e && y.e.length > 40 && !/^(Bu|U|Ular|Ushbu|Shu)\s/.test(y.e)).sort((a, b) => (b.s ? 1 : 0) - (a.s ? 1 : 0)).slice(0, 10);
-          mount(joy, R.length ? R.map(y => h('li', y.e, y.s ? h('small', ' ' + y.s) : null)) : h('li', 'Bu mavzuda qoidalar topilmadi.'));
+          const R = (q?.items || []).filter(y => y.e && y.e.length > 40 && !/^(Bu|U|Ular|Ushbu|Shu)\s/.test(y.e)).sort((a, b) => (b.s ? 1 : 0) - (a.s ? 1 : 0)).slice(0, 5);
+          mount(joy, R.length ? R.map(y => h('li', qisqaGap(y.e), y.s ? h('small', ' ' + y.s) : null)) : h('li', 'Bu mavzuda qoidalar topilmadi.'));
         });
       return h('section.ef-katta.ef-katta--chap', h('h1', s().name), joy);
     },
@@ -311,6 +341,8 @@ function doska(l, EF) {
       h('button.jl-chiq', { type: 'button', 'aria-label': 'Doskadan chiqish', onclick: () => (tozala(), document.documentElement.classList.remove('toliq-ekran'), bor('/studiya/dars/' + l.id)) }, ikon('yop', { o: 20 })),
       h('div.ef-sar__nom', h('small', EF.i + 1 + ' / ' + l.sg.length + ' · ' + (TURLAR[x.t]?.[0] || x.t)), h('strong', l.nm)),
       timed() ? h('div.ef-soat-q', soat, tugma(EF.run ? 'Pauza' : 'Taymer', { tur: 'oq', kichik: true, onclick: () => ((EF.run = !EF.run), EF.run && (EF.t0 = Date.now()), chiz()) })) : null,
+      EF.clsNom ? h('span.belgi.ef-guruh__belgi', EF.clsNom) : null,
+      tugma('Telefon pult', { tur: 'oq', kichik: true, ikonka: 'qr', onclick: pultQr }),
       tugma('To‘liq ekran', { tur: 'oq', kichik: true, onclick: () => (document.fullscreenElement ? document.exitFullscreen() : ildiz.requestFullscreen?.()) }),
       // S15 (12.12): jamoa rejimi — ustoz tanlasa (keyingi o'yin xonasidan)
       h('label.ef-jamoa', h('span', 'Jamoa'), h('select.kiritma.kiritma--kichik', { 'aria-label': 'Jamoa rejimi', onchange: e => (EF.jamoa = Number(e.target.value)) }, [0, 2, 3, 4].map(n => h('option', { value: n, selected: (EF.jamoa || 0) === n }, n ? n + ' jamoa' : 'Yo‘q')))),
@@ -322,6 +354,29 @@ function doska(l, EF) {
     mount(oyoq, tugma('Oldingi', { tur: 'oq', onclick: () => go(EF.i - 1), disabled: EF.i === 0 }), h('span.ef-bo'), oxirgi ? (x.t === 'uy' ? null : tugma('Darsni yakunlash', { ikonka: 'tasdiq', onclick: () => yakunla(true) })) : tugma('Keyingi', { ikonka: 'strelka', onclick: () => go(EF.i + 1) }));
   }
 
+  // S12 (13.12): ustoz telefoni pult — doskadagi QR → /studiya/pult; buyruqlar har 2 soniyada o'qiladi
+  async function pultQr() {
+    const { renderSVG } = await import('uqr');
+    const url = location.origin + '/studiya/pult';
+    const rasm = h('span.jl-qr__rasm');
+    rasm.innerHTML = renderSVG(url, { border: 1 });
+    const oyna = h('div.ef-pult-oyna', { role: 'dialog', 'aria-label': 'Telefon pult', onclick: e => e.target === oyna && oyna.remove() }, h('div.karta', h('strong', 'Telefoningizdan boshqaring'), rasm, h('small', 'Shu akkaunt bilan kiring: ' + location.host + '/studiya/pult'), tugma('Yopish', { tur: 'oq', onclick: () => oyna.remove() })));
+    ildiz.append(oyna);
+  }
+  async function pultOqi() {
+    if (EF.pultBand) return;
+    EF.pultBand = 1;
+    const r = await api('web.dars.pult', { token: S.token }).finally(() => (EF.pultBand = 0));
+    const p = r?.live?.id === l.id ? r.live.pl : null;
+    if (!p || p.n <= EF.pl) return;
+    EF.pl = p.n;
+    if (Date.now() - p.ts > 30_000) return; // eski buyruq (sahifa yangilangan) — bajarilmaydi
+    if (p.cmd === 'next') EF.i >= l.sg.length - 1 ? yakunla(true) : go(EF.i + 1);
+    else if (p.cmd === 'prev') go(EF.i - 1);
+    else if (p.cmd === 'go') go(p.i);
+    else if (p.cmd === 'end') yakunla(true);
+  }
+
   let n = 0;
   taymer.push(
     setInterval(() => {
@@ -330,6 +385,7 @@ function doska(l, EF) {
       n++;
       if (n % 2 === 0) (soro(), ovozlar());
       if (n % 4 === 0) tekshir();
+      if (n % 2 === 1) pultOqi();
     }, 1000),
   );
   mount(ildiz, h('header.ef-sarlavha', sarl), xabar, h('div.ef-tana', rels, asosiy), oyoq);

@@ -337,3 +337,9 @@
     transform: rotate(360deg);
   }
 }
+/* S30: talaba × savol jurnali */
+.dn-jadval__o { overflow-x: auto; }
+.dn-jadval .dn-savol { min-width: 240px; max-width: 420px; }
+.dn-jadval .dn-ism { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; font-weight: 500; }
+.dn-jadval .dn-k { text-align: center; color: var(--xato, #c62828); font-weight: 700; }
+@media (max-width: 600px) { .dn-jadval .dn-savol { min-width: 170px; } }

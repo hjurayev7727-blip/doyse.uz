@@ -453,3 +453,15 @@
     justify-content: flex-start;
   }
 }
+/* S22 (13.12): o'yin turi — rasmli karta */
+.g-variant--rasm { flex-direction: column; gap: 8px; padding: 10px; position: relative; }
+.g-variant--rasm input { position: absolute; top: 14px; left: 14px; margin: 0; }
+.g-variant--rasm img { width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; border-radius: 10px; background: var(--yuza-2, #f3f3f3); }
+/* S21: bitta «Nima yaratamiz?» tanlovi */
+.st-tanla { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 170px), 1fr)); }
+.st-tanla__k { display: flex; flex-direction: column; gap: 6px; padding: 8px; border-radius: 14px; border: 2px solid transparent; background: var(--oq, #fff); cursor: pointer; font: inherit; text-align: left; box-shadow: 0 1px 0 var(--chiziq, #eee); }
+.st-tanla__k[aria-checked='true'] { border-color: var(--sariq); background: var(--sariq-och); }
+.st-tanla__k img { width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; border-radius: 10px; }
+.st-tanla__k strong { font-size: 15px; }
+.st-tanla__k small { color: var(--matn-2); font-size: 13px; line-height: 1.35; }
+.st-boshqa { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 16px; }

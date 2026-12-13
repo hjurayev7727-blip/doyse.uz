@@ -389,3 +389,30 @@
   height: 36px;
   width: auto;
 }
+/* S55: dars boshida guruh tanlash */
+.ef-guruh__ruyxat { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin-top: 16px; }
+.ef-guruh__k { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 18px; text-align: left; cursor: pointer; border: 1px solid var(--chiziq, #eee); font: inherit; }
+.ef-guruh__k:hover { border-color: var(--sariq, #f5c400); }
+.ef-guruh__k small { color: var(--sust, #666); }
+.ef-guruh__k--ochiq { background: var(--sariq-och, #fff6cc); }
+.ef-guruh__belgi { white-space: nowrap; }
+/* S12: telefon pult */
+.ef-pult-oyna { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.45); display: grid; place-items: center; z-index: 50; }
+.ef-pult-oyna .karta { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 24px; max-width: 340px; text-align: center; }
+.ef-pult-oyna .jl-qr__rasm { width: 220px; height: 220px; display: block; }
+.ef-pult-oyna .jl-qr__rasm svg { width: 100%; height: 100%; }
+.pult__tana { display: flex; flex-direction: column; gap: 14px; }
+.pult__joriy { display: flex; flex-direction: column; gap: 6px; padding: 18px; }
+.pult__joriy strong { font-size: var(--fs-4, 22px); }
+.pult__tugmalar { display: grid; grid-template-columns: 1fr 2fr; gap: 10px; }
+.pult__tugmalar .tugma { min-height: 64px; font-size: 18px; justify-content: center; }
+.pult__royxat { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.pult__royxat button { width: 100%; display: flex; gap: 10px; align-items: center; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--chiziq, #eee); background: var(--oq, #fff); font: inherit; text-align: left; }
+.pult__royxat button span { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--yuza-2, #f3f3f3); font-size: 13px; flex: none; }
+.pult__royxat button.faol { border-color: var(--sariq, #f5c400); background: var(--sariq-och, #fff6cc); font-weight: 600; }
+.pult__royxat button.otdi { color: var(--sust, #888); }
+.pult__xabar { min-height: 1.2em; }
+/* S26: qoidalar slaydi — 5 qator, katta shrift */
+.ef-qoida li { font-size: clamp(20px, 2.2vw, 30px); line-height: 1.35; margin-bottom: 14px; }
+.ef-guruh { max-width: 960px; margin: 0 auto; padding: 32px 20px 48px; }
+.ef-guruh__savol { font-size: 17px; color: var(--matn-2, #555); margin: 4px 0 0; }

@@ -5,6 +5,13 @@ import { kirganmi } from '../core/sessiya.js';
 import { ikon } from './ikon.js';
 
 /** Sahifa sarlavhasi: non yo'li (J17, faqat kompyuterda ko'rinadi) + sarlavha + izoh + o'ng tomonda amal. */
+/** Q14 (12.12): tavsif — 1 qator, ko'pi bilan 8 so'z; to'liq matn sichqoncha ostida (title). */
+export function qisqa(s, n = 8) {
+  if (typeof s !== 'string') return s;
+  const w = s.trim().split(/\s+/);
+  return w.length > n ? h('span', { title: s }, `${w.slice(0, n).join(' ').replace(/[,.;:—-]+$/, '')}…`) : s;
+}
+
 export function sarlavha({ yol = [], nom, izoh, amal } = {}) {
   // yol: ota sahifalar; «Bosh sahifa» va joriy sahifa nomi o'zi qo'shiladi
   // M20: faqat ichki sahifalarda (kamida bitta ota bo'lim bo'lsa)
@@ -24,7 +31,7 @@ export function sarlavha({ yol = [], nom, izoh, amal } = {}) {
           ),
         ),
       ),
-    h('div.sarlavha__qator', h('div', h('h1.h1', nom), izoh && h('p.sarlavha__izoh', izoh)), amal),
+    h('div.sarlavha__qator', h('div', h('h1.h1', nom), izoh && h('p.sarlavha__izoh', qisqa(izoh))), amal),
   );
 }
 
@@ -35,7 +42,7 @@ export function blok(nom, { barchasi, izoh, id } = {}, ...ichi) {
     { 'aria-labelledby': id },
     h(
       'div.blok__bosh',
-      h('div', h('h2.h2', { id }, nom), izoh && h('p.blok__izoh', izoh)),
+      h('div', h('h2.h2', { id }, nom), izoh && h('p.blok__izoh', qisqa(izoh))),
       barchasi && h('a.havola-strelka', { href: barchasi }, 'Barchasi', ikon('ong', { o: 16 })),
     ),
     ...ichi,
@@ -65,7 +72,7 @@ export function qator({ url, nom, izoh, rasm, ikonka, rang, vaqt, soni, reyting,
       (izoh || vaqt || soni || reyting) &&
         h(
           'span.qator__meta',
-          izoh && h('span', izoh),
+          izoh && h('span', qisqa(izoh)),
           vaqt && h('span', ikon('soat', { o: 14 }), vaqt),
           soni != null && soni > 0 && h('span', ikon('odamlar', { o: 14 }), son(soni, true)),
           reyting && h('span', ikon('yulduz', { o: 14, sinf: 'ikon--yulduz' }), String(reyting).replace('.', ',')),

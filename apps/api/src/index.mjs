@@ -70,6 +70,7 @@ import { ADMIN_ACTIVITY, inactiveWeekly } from './activity.mjs';
 import { ADMIN_FIXV3, fixV3 } from './fixv3.mjs';
 import { PUBLIC_LEARN, ADMIN_LEARN, learnHourly } from './learn.mjs';
 import { ADMIN_TEACHER, teacherDaily, ustozWeekly } from './teacher.mjs';
+import { vazifaEslatma } from './eslatma.mjs';
 import { PUBLIC_RETAIN, ADMIN_RETAIN, retainHourly } from './retain.mjs';
 import { PLAN105 } from './roster105.mjs';
 import { PUBLIC_MODES } from './modes.mjs';
@@ -725,6 +726,7 @@ const app = {
           ['m6', m6Hourly],
           ['chatdg', chatDigest],
           ['kz', kzPost],
+          ['vazEsl', vazifaEslatma], // S53: vazifa muddatidan 1 kun va 2 soat oldin, tunda jim
         ])
           await run(k, f);
       }

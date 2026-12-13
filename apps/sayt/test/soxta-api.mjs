@@ -260,7 +260,9 @@ const POST = {
   'web.cls.journal': () => ({ ok: 1, tasks: [{ id: 't1', title: 'Zaruriy mudofaa', gid: 'jh-m03-quiz', until: Date.now() + 2 * 864e5 }, { id: 't2', title: 'Jinoyat tarkibi', gid: 'jh-m02-quiz', until: Date.now() - 864e5 }], lives: [{ title: 'Seminar 1', ts: Date.now() - 4 * 864e5 }], rows: [{ n: 1, name: 'Madina Rahimova', t: [90, 85], l: [100], ball: 275, avg: 92 }, { n: 2, name: 'Sardor Aliyev', t: [60, null], l: [70], ball: 130, avg: 65 }, { n: 3, name: 'Jasur Tursunov', t: [null, 40], l: [null], ball: 40, avg: 40 }] }),
   'web.cls.info': j => (j.kod === 'abc123' ? { ok: 1, nom: '3-guruh JH', fan: 'jh', ustoz: 'Aziz Karimov', n: 12 } : { err: 'kod' }),
   'web.cls.join': j => (!j.name ? { err: 'fio', name: 'Sardor' } : { ok: 1, id: 'c1', nom: '3-guruh JH' }),
-  'web.dars.list': () => ({ ok: 1, les: DARSLAR }),
+  'web.dars.list': j => ({ ok: 1, les: DARSLAR, ...(j.guruhlar ? { guruhlar: [{ c: 'c:cls00001', nom: '3-guruh JH', n: 24 }, { c: 'g:105', nom: '105-guruh' }] } : {}) }),
+  'web.dars.pult': j => ({ ok: 1, live: { id: 'namuna01', i: j.cmd === 'next' ? 2 : 1, code: '482913', pl: j.cmd ? { n: 1, cmd: j.cmd } : null }, dars: { nm: 'Zaruriy mudofaa', sg: DARSLAR[0].sg.map(x => ({ t: x.t, name: x.name })) } }),
+  'duel.fanlar': () => ({ ok: 1, list: [{ id: 'jh', n: 'Jinoyat huquqi' }, { id: 'kh', n: 'Konstitutsiyaviy huquq' }, { id: 'fh', n: 'Fuqarolik huquqi' }] }),
   'web.dars.save': j => {
     const l = { ...j.les, id: j.les?.id || 'd' + Date.now().toString(36), ts: Date.now() };
     const i = DARSLAR.findIndex(x => x.id === l.id);
@@ -272,7 +274,7 @@ const POST = {
   'web.dars.votes': () => ({ ok: 1, v: [4, 9] }),
   'web.dars.muhr': () => ({ ok: 1 }),
   'web.dars.hw': () => ({ ok: 1, n: 1 }),
-  'web.dars.runs': j => (j.id ? { ok: 1, run: { id: j.id, nm: 'Zaruriy mudofaa', ts: Date.now() - 3600e3, tags: ['3-guruh'], acc: 72, n: 3, hard: ['Oxirgi zarurat chegarasi', 'Jinoyat tarkibi elementlari'], rows: [{ n: 'Madina', ok: 9, tot: 10, b: 95 }, { n: 'Sardor', ok: 7, tot: 10, b: 80 }, { n: 'Jasur', ok: 5, tot: 10, b: 60 }] }, tasks: [{ id: 't1', title: 'Zaruriy mudofaa — uyga', until: Date.now() + 2 * 864e5, done: [{ n: 'Madina', b: 90 }] }] } : { ok: 1, runs: [{ id: 'run00001', nm: 'Zaruriy mudofaa', ts: Date.now() - 3600e3, tags: ['3-guruh'], acc: 72, n: 3 }] }),
+  'web.dars.runs': j => (j.id ? { ok: 1, run: { id: j.id, nm: 'Zaruriy mudofaa', ts: Date.now() - 3600e3, tags: ['3-guruh'], acc: 72, n: 3, hard: ['Oxirgi zarurat chegarasi', 'Jinoyat tarkibi elementlari'], rows: [{ n: 'Madina', ok: 9, tot: 10, b: 95 }, { n: 'Sardor', ok: 7, tot: 10, b: 80 }, { n: 'Jasur', ok: 5, tot: 10, b: 60 }], cls: 'c:cls00001', xato: [{ q: 'Oxirgi zarurat chegarasidan chiqish qachon jinoyat bo‘ladi?', k: ['Sardor', 'Jasur'] }, { q: 'Jinoyat tarkibi elementlari qaysilar?', k: ['Jasur'] }, { q: 'Zaruriy mudofaa JKning qaysi moddasida?', k: ['Sardor'] }] }, kelmadi: ['Aziz Tursunov', 'Dilnoza Karimova'], tasks: [{ id: 't1', title: 'Zaruriy mudofaa — uyga', until: Date.now() + 2 * 864e5, done: [{ n: 'Madina', b: 90 }] }] } : { ok: 1, runs: [{ id: 'run00001', nm: 'Zaruriy mudofaa', ts: Date.now() - 3600e3, tags: ['3-guruh'], acc: 72, n: 3 }] }),
   'web.dars.run.del': () => ({ ok: 1 }),
   'web.dosye.live': j => (j.code === '222222' ? { ok: 1, nm: 'Zaruriy mudofaa', i: 4, j: 0, n: 7, sg: { t: 'ovoz', name: 'Ovoz berish', n: 2, q: 'B. aybdormi?', o: ['Ha', 'Yo‘q'] }, code: '222222', v: [0, 0], voted: false, ans: null } : j.code === '333333' ? { ok: 1, nm: 'Zaruriy mudofaa', i: 2, j: 0, n: 7, sg: { t: 'kazus', name: 'Kazus muhokamasi', n: 12, txt: 'A. kechasi uyiga bostirib kirgan B.ga pichoq bilan hujum qildi.\nSavol: B.ning harakati zaruriy mudofaa chegarasidami?' }, code: '333333', v: [2, 3], voted: false } : { ok: 1, off: 1 }),
   'web.dosye.ans': () => ({ ok: 1 }),
@@ -309,6 +311,7 @@ createServer((q, s) => {
     if (a === 'kb') { // kitob sahifasi: sinovda /tmp/tk2/<id>/<p>.jpg bo'lsa o'sha, bo'lmasa 404
       try { const f = readFileSync('/tmp/tk2/' + u.searchParams.get('id').replace(/[^a-z0-9-]/g, '') + '/' + (+u.searchParams.get('p')) + '.jpg'); s.writeHead(200, { 'content-type': 'image/jpeg' }); return s.end(f); } catch { s.writeHead(404); return s.end(); }
     }
+    if (a === 'hamjamiyat') return yoz({ ok: 1, list: [{ id: 'kut00001', title: 'Zaruriy mudofaa: 10 savol', type: 'quiz', n: 10, p: 128, by: 'Aziz Karimov', st: 'ok' }, { id: 'kut00002', title: 'Jinoyat tarkibi atamalari', type: 'xotira', n: 12, p: 64, by: 'Madina Rahimova', st: 'ok' }], creators: [] });
     if (a === 'oyin') { const g = oyinGet(u.searchParams.get('id')); return yoz(g || { err: 'id' }); }
     return yoz({ err: 'unknown' });
   }
