@@ -11,7 +11,7 @@ import { SERT_XIZMAT } from './sertifikat.js';
 const MATN = {
   kunlik: "Har kuni platforma siz uchun 10 ta savol tanlaydi: avval zaif qonunlaringizdan, keyin takrorlash uchun. Ketma-ket kunlar seriyangizni o'stiradi.",
   sinov: "Haqiqiy imtihon formatidagi variant: savollar soni, vaqt va baholash imtihondagidek. Yakunida ball, foiz va har savol bo'yicha izoh.",
-  aqlli: "Oldingi testlarda xato qilgan savollaringiz va zaif qonunlaringiz asosida mashq. Xato qilganingiz yana chiqadi — to'g'ri topguningizcha.",
+  aqlli: "Xato qilgan savollaringiz qayta chiqadi — to'g'ri topguningizcha.",
   chempionat: "Har yakshanba umumiy musobaqa: bir xil savollar, bir xil vaqt. Eng yaxshi natijalarga coin va nishon beriladi.",
   natijalar: "Barcha urinishlaringiz: sana, ball, foiz va qaysi qonunda qancha xato qilganingiz.",
   qonun: "Tanlangan qonun bo'yicha test: 30 ta savol, har biriga izoh va qonun moddasi.",
@@ -23,9 +23,10 @@ export default async function sertXizmat({ id }) {
   if (id === 'tarix' || id === 'natijalar') return natijalar();
   const x = SERT_XIZMAT.find(s => s.id === id);
   const qid = new URLSearchParams(location.search).get('id');
-  const r = id === 'qonun' || id === 'sinov' ? await sertUy().catch(() => ({})) : {};
+  const r = id === 'qonun' || id === 'sinov' || id === 'aqlli' ? await sertUy().catch(() => ({})) : {};
   const qonun = id === 'qonun' ? (r.qonunlar || []).find(q => q.id === qid) : null;
   if (!x && !qonun) return (await import('./topilmadi.js')).default();
+  const zaif = id === 'aqlli' && r.qonunlar ? r.qonunlar.filter(q => q.best != null && q.best < 70).length : null;
   const nom = qonun ? qonun.nom + ': test' : x.nom;
   const natija = id === 'sinov' ? r.bestRasmiy : qonun?.best;
   return {
@@ -33,7 +34,7 @@ export default async function sertXizmat({ id }) {
     node: xizmatSahifa({
       yol: [{ nom: 'Sertifikat', url: '/sertifikat' }, { nom }],
       nom,
-      tavsif: MATN[id] || x?.izoh,
+      tavsif: id === 'aqlli' && zaif != null ? (zaif ? '🎯 ' + zaif + ' ta zaif qonun topildi. ' : '🎉 Zaif qonun yo‘q — ') + MATN[id] : MATN[id] || x?.izoh,
       ikonka: x?.ikonka || 'sertifikat',
       vaqt: x?.vaqt || '30 daqiqa',
       savollar: SAVOL[id],
@@ -41,9 +42,7 @@ export default async function sertXizmat({ id }) {
       boshlash: { kunlik: '/mashq/bugun', aqlli: '/mashq/aqlli?bank=sert' }[id] || '/imtihon/' + id + location.search,
       bajarildi: id === 'kunlik' && S.uy?.dt?.n > 0 && S.uy.dt.answered >= S.uy.dt.n ? { izoh: S.uy.dt.answered + ' / ' + S.uy.dt.n + ' savol', korish: '/mashq/bugun' } : null,
       // P60 (12.12): «Qanday ishlaydi» tepadagi tavsifni takrorlardi — olib tashlandi
-      bloklar: [
-        { nom: 'Kimlar uchun', ichi: "Huquq milliy sertifikatiga tayyorlanayotgan abituriyentlar va talabalar uchun. Bepul tarifda kuniga cheklangan urinish, Premium va VIP'da cheklovsiz." },
-      ],
+      bloklar: [],
     }),
   };
 }

@@ -92,7 +92,7 @@ async function kabinet(me, apG = []) {
 async function guruhForma(joy, me) {
   const f = await fanlar();
   const nom = h('input.kiritma', { id: 'g-nom', maxlength: 60, placeholder: 'Masalan, 3-kurs JH guruhi', autocomplete: 'off' });
-  const fan = h('select.kiritma', { id: 'g-fan' }, h('option', { value: '' }, 'Fanni tanlang'), (f.fans || []).map(x => h('option', { value: x.id }, x.nom || x.name)));
+  const fan = h('select.kiritma', { id: 'g-fan' }, h('option', { value: '' }, 'Fanni tanlang'), (f.fans || []).map(x => h('option', { value: x.id }, x.n || x.nom || x.name)));
   const izoh = h('div');
   const yubor = tugma('Guruh ochish', {
     type: 'submit',
@@ -222,7 +222,7 @@ const BOLIM = {
     if (j.err) return xato(j.err);
     const oz = (mine.list || []).map(g => ({ id: 'u-' + g.id, nom: g.title + ' (mening o‘yinim)' }));
     const fan = (kat.list || []).filter(g => g.fan === c.fan).map(g => ({ id: g.id, nom: g.title + ' · ' + ({ quiz: 'test', tasnif: 'tasnif', xotira: 'xotira' }[g.type] || g.type) }));
-    const tanla = h('select.kiritma', { id: 't-gid' }, h('option', { value: '' }, 'O‘yinni tanlang'), oz.length && h('optgroup', { label: 'Mening o‘yinlarim' }, oz.map(o => h('option', { value: o.id }, o.nom))), fan.length && h('optgroup', { label: 'Fan mavzulari' }, fan.map(o => h('option', { value: o.id }, o.nom))));
+    const tanla = h('select.kiritma', { id: 't-gid' }, h('option', { value: '' }, 'O‘yinni tanlang'), oz.length ? h('optgroup', { label: 'Mening o‘yinlarim' }, oz.map(o => h('option', { value: o.id }, o.nom))) : null, fan.length ? h('optgroup', { label: 'Fan mavzulari' }, fan.map(o => h('option', { value: o.id }, o.nom))) : null);
     const kun = h('select.kiritma', { id: 't-kun' }, [1, 2, 3, 5, 7, 14, 30].map(d => h('option', { value: d, selected: d === 3 }, d + ' kun')));
     const izoh = h('div');
     const T = (j.tasks || []).slice().sort((a, b) => a.until - b.until);
