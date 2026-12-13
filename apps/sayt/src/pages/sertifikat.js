@@ -74,11 +74,10 @@ export default async function sertifikat({ p }) {
       'Maktab darsliklari',
       { id: 's-d' },
       // P44 (12.12): ixcham qatorlar, kichik muqova
-      // M12 (13.12): GIPER — alohida kulrang karta emas, shu ro'yxatning oddiy oq qatori
+      // 13.12: GIPER — Dars tabiga ko'chirildi
       h(
         'div.ruyxat.sert-dq',
         ...DARSLIKLAR.map(d => h('a.sert-dq__q', { href: '/sertifikat/darslik/' + d.sinf }, h('img.sert-dq__muq', { src: '/rasm/darslik/dha-' + d.sinf + '.webp', alt: '', loading: 'lazy', width: 36, height: 50 }), h('span.sert-dq__matn', h('strong', d.nom), h('span.kichik', son(d.darslar.length) + ' ta dars · har darsda test')), ikon('ong', { o: 18 }))),
-        h('a.sert-dq__q', { href: '/sertifikat/giper' }, h('span.sert-dq__muq.sert-dq__ik', ikon('kalendar', { o: 20 })), h('span.sert-dq__matn', h('strong', 'GIPER dasturi'), h('span.kichik', GIPER.length + ' kunlik tayyorlov')), ikon('ong', { o: 18 })),
       ),
     );
   } else if (tab === 'qonunlar') {
