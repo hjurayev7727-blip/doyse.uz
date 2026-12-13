@@ -5,10 +5,7 @@ import { h, mount, son } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
 import { S } from '../core/sessiya.js';
 import { tugma } from './komponent.js';
-import { telegramdami, tashqiOch } from '../core/tg.js';
-
-// Telegram mini ilovasida Payme Telegram brauzerida ochiladi (WebView ichida to'lov sahifasi ishlamasligi mumkin)
-const tolovga = url => (telegramdami() ? tashqiOch(url) : location.assign(url));
+import { tolovgaOt } from '../core/tolov.js'; // 13.12: mini ilovada Payme havolasi bot chatiga keladi
 
 const so = n => son(n) + ' so‘m';
 const sess = () => ({ token: S.token, stok: S.stok || undefined });
@@ -23,7 +20,7 @@ export function elektronOlish(id, narx) {
       b.disabled = true;
       const r = await api('web.kitob.buy', { ...sess(), id, method: 'payme' });
       b.disabled = false;
-      if (r.url) return tolovga(r.url);
+      if (r.url) return tolovgaOt(r);
       if (r.err === 'owned') return location.reload();
       if (r.pending)
         return mount(
@@ -90,7 +87,7 @@ export function bosmaBuyurtma(id, narx) {
       xato.hidden = false;
       return;
     }
-    if (r.url) return tolovga(r.url);
+    if (r.url) return tolovgaOt(r);
     mount(
       forma.parentNode,
       h('p', h('strong', 'Buyurtma №' + r.id + ' qabul qilindi.')),

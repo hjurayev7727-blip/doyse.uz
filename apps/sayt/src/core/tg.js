@@ -75,3 +75,6 @@ export function tashqiOch(url) {
   if (WA) return WA.openLink(url);
   window.open(url, '_blank', 'noopener');
 }
+
+/** Mini ilovani yopish (13.12: to'lov havolasi botga yuborilgach). */
+export const ilovaniYop = () => WA?.close?.();

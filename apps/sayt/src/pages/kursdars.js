@@ -7,6 +7,7 @@ import { h, mount, son } from '../core/dom.js';
 import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { sarlavha, bosh, tugma, xato, kirishKerak } from '../ui/komponent.js';
+import { tolovgaOt } from '../core/tolov.js';
 import { ikon } from '../ui/ikon.js';
 
 const xesh = s => [...String(s)].reduce((a, c) => (a * 31 + c.charCodeAt(0)) | 0, 7);
@@ -150,7 +151,7 @@ function yopiq(kod, kurs) {
                 e.currentTarget.disabled = true;
                 const r = await api('web.ak.buy', { token: S.token, kod, daraja: k, method: 'payme' });
                 e.currentTarget.disabled = false;
-                if (r.url) return location.assign(r.url);
+                if (r.url) return tolovgaOt(r);
                 mount(xabar, h('p.imt-ogoh', r.err === 'owned' ? 'Bu daraja sizda bor.' : r.err === 'method' ? 'Payme hozir ishlamayapti.' + (me.manual ? ' ' + me.manual : '') : xatoMatni(r.err)));
               },
             }),

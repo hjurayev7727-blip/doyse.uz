@@ -6,7 +6,7 @@ import { planOf, teachersReceipt, paymeSiteOrder, manualText } from './premium.m
 import { adminRows } from './auth.mjs';
 import { rl } from './sayt4.mjs';
 import { enqueue } from './outbox.mjs';
-import { now, rnd, str } from './util.mjs';
+import { now, rnd, str, miniUrl } from './util.mjs';
 
 export const KITOB_NARX = {
   'qonunchilik-1': { nom: 'Qonunchilik to‘plami, 1-qism', pdf: 5000, rangli: 55000, 'oq-qora': 45000 },
@@ -85,7 +85,7 @@ export const PUBLIC_KITOBSOT = {
     if (!ism || !manzil || !/^[+\d][\d\s()-]{6,}$/.test(tel)) return { err: 'forma' };
     if (!(await rl(S, 'kbo:' + s.tg, 4, 3600))) return { err: 'slow' };
     const jami = KITOB_NARX[id][tur] * soni, // 12.12: yetkazish narx ichida
-      oid = 'P' + rnd(9),
+      oid = 'Q' + rnd(9), // 13.12: 'P' — Ilmiy agent Payme prefiksi edi, bosma buyurtma to'lanmasdi
       d = { id, tur, soni, jami, ism, tel, manzil, tg: s.tg, t: now() };
     await S.set('kbo_' + oid, d);
     // 12.12 (Sultan): bosma ham Payme orqali — bitta oynada manzil, keyin to'lov; buyurtma adminga to'langandan keyin boradi
@@ -175,7 +175,11 @@ export async function kbPaid(S, o, ext) {
     enqueue(S, [
       {
         m: 'sendMessage',
-        p: { chat_id: tg, text: '✅ «' + nom + '» to‘liq ochildi. Saytda o‘qing: doyse.uz/kitob/' + m[1] },
+        p: {
+          chat_id: tg,
+          text: '✅ «' + nom + '» to‘liq ochildi. Saytda ham o‘qish mumkin: doyse.uz/kitob/' + m[1],
+          reply_markup: { inline_keyboard: [[{ text: 'Kitobni ochish', web_app: { url: miniUrl(S.env, '/kitob/' + m[1]) } }]] }, // 13.12
+        },
       },
     ]);
   return { ...o, status: 'paid', kurs: 'Kitob: ' + nom };

@@ -17,6 +17,7 @@ import { apSyncPk } from './apsync.mjs'; // 16.11 ko'prik: Doyse Premium/VIP/sin
 import { tgApi, enqueue } from './outbox.mjs';
 import { simKey } from './names.mjs';
 import { adminRows } from './auth.mjs';
+import { webWho } from './sayt.mjs'; // 13.12: pay.bot — sayt sessiyasi (token) ham
 import { memCache, pkOfName, memOf, memLoad, grOfPk, legacyGr, legacyName, grSql, contentGr } from './mem.mjs';
 
 const DAY = 864e5;
@@ -639,7 +640,15 @@ export async function orderPaid(S, o, ext) {
   const d = new Date(until + 5 * 3600e3).toISOString().slice(0, 10);
   if (u && S.env?.OUTBOX)
     enqueue(S, [
-      { m: 'sendMessage', p: { chat_id: u.tg, text: (msg[u.lang] || msg.uz) + d + (u.lang === 'uz' ? ' gacha' : '') } },
+      {
+        m: 'sendMessage',
+        p: {
+          chat_id: u.tg,
+          text: (msg[u.lang] || msg.uz) + d + (u.lang === 'uz' ? ' gacha' : ''),
+          // 13.12 (Sultan poll): to'lovdan keyin «Ochish» tugmasi
+          reply_markup: { inline_keyboard: [[{ text: 'Doyse’ni ochish', web_app: { url: miniUrl(S.env) } }]] },
+        },
+      },
     ]);
   // v30: do'st taklifi — taklif qilinган do'st birinchi marta to'lasa, taklif qilganga 7 kun −30% (bir marta, kv rf30_<pk>)
   try {
@@ -779,7 +788,7 @@ export async function onlineOrder(S, w, method, k, site = false) {
     }
     return { ok: 1, id: o.id, invoice: r.result };
   }
-  const urls = payUrls(env, o, plan, site ? '/#/profil?paid=' : null);
+  const urls = payUrls(env, o, plan, site ? '/kabinet/tolovlar?paid=' : null); // 13.12: eski /#/profil o'rniga
   if (!urls[method]) {
     await orderCancel(S, o, 'method off');
     return { err: 'method' };
@@ -977,6 +986,54 @@ export const PUBLIC_PREMIUM = {
     };
   },
 
+  // 13.12 (Sultan poll): mini ilovada «Sotib olish» — Payme tashqi brauzerda emas, bot chatiga tugmali xabar bo'lib keladi.
+  // Faqat o'z buyurtmasi (pk tg ga tegishli), holati 'new', usuli payme. Havola qaytishda botga (startapp=paid_<id>) qaytadi.
+  async 'pay.bot'(S, b) {
+    let tg = 0,
+      pk = '';
+    const s = b.token ? await webWho(S, b).catch(() => null) : null;
+    if (s?.tg) tg = Number(s.tg);
+    if (b.stok) {
+      const w = await whoAuth(S, b).catch(() => null);
+      pk = w?.pk || '';
+      if (!tg) tg = Number(w?.tg) || 0;
+    }
+    if (!tg) return { err: 'auth' };
+    if (!rateOk('pb:' + tg, 10)) return { err: 'slow' };
+    const o = await orderGet(S, b.id);
+    const own = o && ((pk && o.pk === pk) || o.pk === 'tg:' + tg || String(o.pk).startsWith('u:' + tg + ':'));
+    if (!own || o.status !== 'new' || o.method !== 'payme' || now() - o.ts > ORDER_TTL) return { err: 'order' };
+    const env = S.env || {},
+      url = payUrls(env, o, await planOf(S)).payme;
+    if (!url) return { err: 'method' };
+    const nom =
+      o.gr === 'kb'
+        ? 'Elektron kitob'
+        : o.gr === 'kbb'
+          ? 'Bosma kitob'
+          : o.gr === 'coin'
+            ? 'Doyse coin'
+            : o.gr === 'vip'
+              ? 'VIP'
+              : o.days > 0
+                ? 'Premium · ' + o.days + ' kun'
+                : 'Buyurtma';
+    const r = await tgApi(env, 'sendMessage', {
+      chat_id: tg,
+      parse_mode: 'HTML',
+      text:
+        '💳 <b>' +
+        nom +
+        '</b>\nSumma: <b>' +
+        fmtSum(o.amount) +
+        ' so‘m</b> · buyurtma №' +
+        o.id +
+        '\n\nPastdagi tugmani bosing, Payme sahifasi ochiladi. To‘lov o‘tgach hammasi o‘zi ochiladi va shu yerga xabar keladi.',
+      reply_markup: { inline_keyboard: [[{ text: '💳 Payme orqali to‘lash', url }]] },
+    });
+    return r?.ok ? { ok: 1 } : { err: 'tg' };
+  },
+
   async 'sub.trial'(S, b) {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };
@@ -1118,6 +1175,18 @@ export async function starsPaid(S, env, chat, sp) {
     return;
   }
   await orderPaid(S, o, sp.telegram_payment_charge_id);
+}
+
+// 13.12: onlayn to'lov o'tdi — adminlarga qisqa xabar (kim, nima, qancha)
+async function payAdmin(S, o) {
+  try {
+    if (!S.env?.OUTBOX) return;
+    const nima = o.gr === 'kb' ? 'Elektron kitob' : o.gr === 'kbb' ? 'Bosma kitob' : o.gr === 'coin' ? 'Coin' : o.gr === 'vip' ? 'VIP' : o.days > 0 ? 'Premium ' + o.days + ' kun' : o.gr;
+    const text = '💰 Payme to‘lovi: ' + fmtSum(o.amount) + ' so‘m\n' + nima + (o.note ? ' (' + o.note + ')' : '') + '\n' + (o.name || '') + ' · №' + o.id;
+    enqueue(S, (await adminRows(S)).map(a => ({ m: 'sendMessage', p: { chat_id: a.tg, text } })));
+  } catch (e) {
+    console.error('payAdmin', e?.stack || e);
+  }
 }
 
 // ---------- Payme (Paycom Merchant API, JSON-RPC) — POST /api/pay/payme ----------
@@ -1319,6 +1388,7 @@ export async function paymeHandler(req, env, S) {
       // Payme Perform'ni qayta yuboradi va Premium berilmay qolmaydi (avval ptx = 2 bo'lsa, qayta so'rov «bajarilgan» deb qaytardi)
       const o = await orderGet(S, t.oid);
       if (o) await orderPaid(S, o, t.id);
+      if (o && o.status === 'new' && o.gr !== 'kbb') payAdmin(S, o); // 13.12 (Sultan poll): har onlayn to'lov haqida adminga xabar
       await S.db.prepare('UPDATE ptx SET state = 2, ptime = ? WHERE id = ? AND state = 1').bind(now(), t.id).run();
       const t2 = await getTx();
       return ok({ transaction: t.id, perform_time: t2.ptime, state: 2 });
