@@ -4,8 +4,9 @@
 .kirish__karta {
   width: min(100%, 460px);
   display: grid;
+  grid-template-columns: minmax(0, 1fr); /* 13.12: Google tugmasi (iframe) kartani kengaytirib yubormasin */
   gap: var(--s4);
-  padding: clamp(24px, 4vw, 40px);
+  padding: clamp(20px, 4vw, 40px);
 }
 .kirish__holat {
   min-height: 1.5em;
@@ -38,6 +39,8 @@
 }
 .kirish__google {
   display: flex;
+  min-width: 0;
+  overflow: hidden;
   justify-content: center;
   min-height: 44px;
 }
