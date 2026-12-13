@@ -35,7 +35,16 @@ import { fioReg, nameOfTg } from './fio.mjs';
 import { issueToken, pwGen, siteAdmin, isAdminTg, adminRows } from './auth.mjs';
 import { mnomOf } from './game.mjs';
 import { starsPreCheckout, starsPaid, premiumOf } from './premium.mjs';
-import { soddaOn, soddaMatn, soddaKb, buyruqlarQoy, kitobMsg, kitobTolov, yordamMsg, yordamJavob } from './botmenyu.mjs'; // 13.12: sodda bot
+import {
+  soddaOn,
+  soddaMatn,
+  soddaKb,
+  buyruqlarQoy,
+  kitobMsg,
+  kitobTolov,
+  yordamMsg,
+  yordamJavob,
+} from './botmenyu.mjs'; // 13.12: sodda bot
 import { payCardMsg, payPaymeMsg, payStarsMsg, payReceipt, teacherDecide } from './grow.mjs';
 import { onPollAnswer, quizMore, refRegister, setResume, topWeek } from './engage.mjs';
 import { detStart, detList, detClue, detAccuse } from './detective.mjs';

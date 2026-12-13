@@ -52,7 +52,16 @@ export async function kitobMsg(S, tg) {
   const kb = [];
   for (const [id, k] of Object.entries(KITOB_NARX)) {
     const bor = await kitobOlinganmi(S, tg, id);
-    L.push('📘 <b>' + k.nom + '</b>\nElektron: ' + so(k.pdf) + (bor ? ' · ✅ sizda bor' : '') + ' · bosma: ' + so(k['oq-qora']) + 'dan');
+    L.push(
+      '📘 <b>' +
+        k.nom +
+        '</b>\nElektron: ' +
+        so(k.pdf) +
+        (bor ? ' · ✅ sizda bor' : '') +
+        ' · bosma: ' +
+        so(k['oq-qora']) +
+        'dan',
+    );
     kb.push([
       { text: '📖 O‘qish', web_app: { url: miniUrl(S.env, '/kitob/' + id) } },
       bor
@@ -75,7 +84,8 @@ export async function kitobTolov(S, tg, name, id) {
   const open = { inline_keyboard: [[{ text: '📖 Kitobni ochish', web_app: { url: miniUrl(S.env, '/kitob/' + id) } }]] };
   if (await kitobOlinganmi(S, tg, id)) return { text: '✅ Bu kitob sizda bor.', kb: open };
   const plan = await planOf(S);
-  if (!paymeOn(plan, S.env || {})) return { text: 'Onlayn to‘lov hozir ishlamayapti. ❓ Yordam orqali adminga yozing.' };
+  if (!paymeOn(plan, S.env || {}))
+    return { text: 'Onlayn to‘lov hozir ishlamayapti. ❓ Yordam orqali adminga yozing.' };
   const k = KITOB_NARX[id];
   const r = await paymeSiteOrder(
     S,
@@ -109,11 +119,9 @@ export const yordamMsg = () => ({
 });
 
 const JAVOB = {
-  pay:
-    '💳 <b>Qanday to‘layman?</b>\n\n1) «⭐ Premium» yoki «📚 Kitoblar» tugmasini bosing.\n2) «Payme orqali to‘lash» tugmasi chiqadi, bosing.\n3) Payme sahifasida karta raqami va SMS kodni kiriting (Uzcard, Humo, Visa).\n\nTo‘lov o‘tgach hammasi o‘zi ochiladi va botga xabar keladi. Kartaga o‘tkazma ham mumkin: Premium xabaridagi karta raqamiga o‘tkazib, chek rasmini shu botga yuboring.',
+  pay: '💳 <b>Qanday to‘layman?</b>\n\n1) «⭐ Premium» yoki «📚 Kitoblar» tugmasini bosing.\n2) «Payme orqali to‘lash» tugmasi chiqadi, bosing.\n3) Payme sahifasida karta raqami va SMS kodni kiriting (Uzcard, Humo, Visa).\n\nTo‘lov o‘tgach hammasi o‘zi ochiladi va botga xabar keladi. Kartaga o‘tkazma ham mumkin: Premium xabaridagi karta raqamiga o‘tkazib, chek rasmini shu botga yuboring.',
   kb: '📚 <b>Kitob qanday olinadi?</b>\n\n/kitob buyrug‘ini yuboring yoki «📚 Kitoblar» tugmasini bosing. Har kitob yonida «💳 Elektron» tugmasi bor: Payme orqali to‘lang, kitob Doyse’da to‘liq ochiladi. Fayl yuborilmaydi, kitob ilova va saytda o‘qiladi. Bosma nusxa — kitob sahifasida «Sotib olish» bo‘limida, yetkazib berish narx ichida.',
-  prem:
-    '⭐ <b>Premium nima beradi?</b>\n\nAI ustoz va AI generator, cheksiz sinov imtihonlari, barcha konspekt va variantlar, batafsil statistika. Narx va to‘lov — «⭐ Premium» tugmasida.',
+  prem: '⭐ <b>Premium nima beradi?</b>\n\nAI ustoz va AI generator, cheksiz sinov imtihonlari, barcha konspekt va variantlar, batafsil statistika. Narx va to‘lov — «⭐ Premium» tugmasida.',
 };
 export const yordamJavob = k => ({
   text: JAVOB[k] || JAVOB.pay,
