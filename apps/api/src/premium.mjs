@@ -779,7 +779,7 @@ export async function onlineOrder(S, w, method, k, site = false) {
     }
     return { ok: 1, id: o.id, invoice: r.result };
   }
-  const urls = payUrls(env, o, plan, site ? '/#/profil?paid=' : null);
+  const urls = payUrls(env, o, plan, site ? '/kabinet/tolovlar?paid=' : null); // 13.12: eski /#/profil o'rniga
   if (!urls[method]) {
     await orderCancel(S, o, 'method off');
     return { err: 'method' };

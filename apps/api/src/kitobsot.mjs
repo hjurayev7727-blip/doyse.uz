@@ -85,7 +85,7 @@ export const PUBLIC_KITOBSOT = {
     if (!ism || !manzil || !/^[+\d][\d\s()-]{6,}$/.test(tel)) return { err: 'forma' };
     if (!(await rl(S, 'kbo:' + s.tg, 4, 3600))) return { err: 'slow' };
     const jami = KITOB_NARX[id][tur] * soni, // 12.12: yetkazish narx ichida
-      oid = 'P' + rnd(9),
+      oid = 'Q' + rnd(9), // 13.12: 'P' — Ilmiy agent Payme prefiksi edi, bosma buyurtma to'lanmasdi
       d = { id, tur, soni, jami, ism, tel, manzil, tg: s.tg, t: now() };
     await S.set('kbo_' + oid, d);
     // 12.12 (Sultan): bosma ham Payme orqali — bitta oynada manzil, keyin to'lov; buyurtma adminga to'langandan keyin boradi

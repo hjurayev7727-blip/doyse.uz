@@ -66,7 +66,9 @@ export default async function kitobSahifa({ p, query }) {
         r.narx ? elektronOlish(k.id, r.narx) : null,
       ),
     );
-  if (r.narx) sahifalar.append(h('div#sotib.kb-sotib', bosmaBuyurtma(k.id, r.narx)));
+  // 13.12: «Sotib olish» har doim elektron nusxaga olib borsin (avval 1-betdan o'qimaganlarda bosma formaga tushardi)
+  const davomiBor = r.m < r.n && A === 1;
+  if (r.narx) sahifalar.append(h('div#sotib.kb-sotib', r.m < r.n && !davomiBor ? elektronOlish(k.id, r.narx) : null, bosmaBuyurtma(k.id, r.narx)));
   if (new URLSearchParams(location.search).has('bosma'))
     sahifalar.prepend(h('div.karta.kb-davomi', h('strong', 'Bosma buyurtma qabul qilindi'), h('p', 'To‘lov tasdiqlangach buyurtma sizning manzilingizga yuboriladi. Telegramga ham xabar keladi.')));
 
@@ -123,12 +125,12 @@ export default async function kitobSahifa({ p, query }) {
       'header.kb-bosh',
       h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => (history.length > 1 ? history.back() : bor('/')) }, ikon('yop')),
       h('div.kb-nom', h('strong', k.nom), h('span.kichik', hozir, ' / ', String(r.n), ' bet')),
-      r.narx ? h('a.kb-sotib-tugma', { href: '#sotib', onclick: e => (e.preventDefault(), (sahifalar.querySelector('.kb-davomi .kbs-elektron') || sahifalar.querySelector('#sotib'))?.scrollIntoView({ block: 'center', behavior: 'smooth' })) }, 'Sotib olish') : null,
+      r.narx ? h('a.kb-sotib-tugma', { href: '#sotib', onclick: e => (e.preventDefault(), (sahifalar.querySelector('.kbs-elektron') || sahifalar.querySelector('#sotib'))?.scrollIntoView({ block: 'center', behavior: 'smooth' })) }, 'Sotib olish') : null,
       sahifaKirit,
       boshqaruv,
     ),
     sahifalar,
   );
-  if (location.hash === '#sotib') setTimeout(() => (sahifalar.querySelector('.kb-davomi .kbs-elektron') || sahifalar.querySelector('#sotib'))?.scrollIntoView({ block: 'center' }), 300);
+  if (location.hash === '#sotib') setTimeout(() => (sahifalar.querySelector('.kbs-elektron') || sahifalar.querySelector('#sotib'))?.scrollIntoView({ block: 'center' }), 300);
   return { title: k.nom, node, yopish: () => kuz.disconnect() };
 }
