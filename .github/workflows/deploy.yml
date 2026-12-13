@@ -79,7 +79,7 @@ jobs:
           sxema=0
           if [ -z "$B" ] || ! git cat-file -e "$B^{commit}" 2>/dev/null || ! git diff --quiet "$B" HEAD -- 'apps/api/*.sql' apps/api/scripts; then sxema=1; fi
           if [ "$oxirgi_tk" = "$bugun" ] && [ "$sxema" = 0 ]; then echo "bugun ($bugun) zaxira bor — o'tkazildi"; echo "zaxirasiz=1" >> "$GITHUB_OUTPUT"
-          else echo "zaxira olinadi (oxirgisi: ${oxirgi_tk:-yo'q}, sxema o'zgardi: $sxema)"; fi
+          else echo "zaxira olinadi (oxirgisi: ${oxirgi_tk:-hali yoq}, sxema o'zgardi: $sxema)"; fi
       - name: doyse.uz — Worker va sayt
         env:
           ZAXIRASIZ: ${{ steps.zx.outputs.zaxirasiz }}
