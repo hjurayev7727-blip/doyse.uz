@@ -121,7 +121,7 @@ export default async function kitobSahifa({ p, query }) {
     { oncontextmenu: e => e.preventDefault(), ondragstart: e => e.preventDefault() },
     h(
       'header.kb-bosh',
-      h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => (history.length > 1 ? history.back() : bor('/sertifikat#kitoblar')) }, ikon('yop')),
+      h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => (history.length > 1 ? history.back() : bor('/')) }, ikon('yop')),
       h('div.kb-nom', h('strong', k.nom), h('span.kichik', hozir, ' / ', String(r.n), ' bet')),
       r.narx ? h('a.kb-sotib-tugma', { href: '#sotib', onclick: e => (e.preventDefault(), (sahifalar.querySelector('.kb-davomi .kbs-elektron') || sahifalar.querySelector('#sotib'))?.scrollIntoView({ block: 'center', behavior: 'smooth' })) }, 'Sotib olish') : null,
       sahifaKirit,

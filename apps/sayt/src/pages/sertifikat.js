@@ -4,10 +4,9 @@
 import { h, son } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { statistika, sertUy, imtihongacha, songgiQosh } from '../core/malumot.js';
-import { sarlavha, blok, qator, xato, kirishKerak, progress, tugma, bosh, bolimBosh } from '../ui/komponent.js';
+import { sarlavha, blok, xato, kirishKerak, progress, tugma, bosh, bolimBosh } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { bor } from '../core/router.js';
-import { kitoblarBlok } from '../ui/kitoblar.js';
 import './sertifikat.css';
 import NOTES from '../data/sert-notes.json';
 import GIPER from '../data/sert-giper.json';
@@ -34,9 +33,8 @@ const SERT_KARTA = [
 const TABLAR = [
   { id: '', nom: 'Darsliklar' },
   { id: 'qonunlar', nom: 'Qonunlar' },
-  { id: 'testlar', nom: 'Testlar' },
-  { id: 'kitoblar', nom: 'Kitoblar' },
 ];
+// 13.12 (Sultan: «Darslik va qonunchilik tablari qolsin, qolgani takror») — Testlar va Kitoblar tablari olib tashlandi
 const TAB_ID = new Set(TABLAR.map(t => t.id).filter(Boolean));
 const HAFTA = ['Du', 'Se', 'Ch', 'Pa', 'Ju', 'Sh', 'Ya'];
 /** 4 darslik (eski mini app Notes katalogi: 8-sinf 19, 9-sinf 25, 10-sinf 26, 11-sinf 24 dars). */
@@ -49,6 +47,7 @@ export default async function sertifikat({ p }) {
   if (p.bolim === 'qonun') return (await import('./sert-material.js')).default({ tur: 'qonun' });
   // P42 (12.12): Natija tabi olib tashlandi — natijalar Kabinet › Natijalar › Sertifikat'da
   if (p.bolim === 'natija' || p.bolim === 'natijalar') return (bor('/kabinet/natijalar?t=sertifikat', { almashtir: true }), { node: h('div') });
+  if (p.bolim === 'testlar' || p.bolim === 'kitoblar') return (bor('/sertifikat', { almashtir: true }), { node: h('div') });
   if (p.bolim && !TAB_ID.has(p.bolim)) return (await import('./sert-xizmat.js')).default({ id: p.bolim });
   const tab = p.bolim || '';
 
@@ -82,8 +81,6 @@ export default async function sertifikat({ p }) {
         h('a.sert-dq__q', { href: '/sertifikat/giper' }, h('span.sert-dq__muq.sert-dq__ik', ikon('kalendar', { o: 20 })), h('span.sert-dq__matn', h('strong', 'GIPER dasturi'), h('span.kichik', GIPER.length + ' kunlik tayyorlov')), ikon('ong', { o: 18 })),
       ),
     );
-  } else if (tab === 'kitoblar') {
-    ichi = kitoblarBlok({ izoh: null });
   } else if (tab === 'qonunlar') {
     // 40 qonun — bitta ro'yxat, 1 dan 40 gacha, tepada qidiruv (12.12, Sultan)
     const ruyxat = h('div.ruyxat');
@@ -101,34 +98,6 @@ export default async function sertifikat({ p }) {
       : kirganmi()
         ? bosh({ ikonka: 'sertifikat', nom: 'Qonunlar yuklanmadi', matn: "Birozdan keyin qayta urinib ko'ring." })
         : kirishKerak("Qonunlar bo'yicha testlar");
-  } else if (tab === 'testlar') {
-    // 12.12 (Sultan: «Hamma testlar: Darslik, qonunchilik, imtihon formati») — barcha testlar shu tabda, 3 guruh
-    const qRuyxat = h('div.ruyxat');
-    const qChiz = soz => {
-      const L = Q.filter(q => !soz || q.nom.toLowerCase().includes(soz.toLowerCase()));
-      qRuyxat.replaceChildren(...(L.length ? L.map(q => qonunQator(q)) : [h('p.kichik', 'Bunday qonun topilmadi.')]));
-    };
-    qChiz('');
-    ichi = h(
-      'div.sahifa',
-      blok(
-        'Imtihon formatidagi testlar',
-        { id: 's-t' },
-        h('div.ruyxat', ...['sinov', 'kunlik', 'aqlli'].map(id => SERT_XIZMAT.find(x => x.id === id)).map(x => qator({ url: '/sertifikat/' + x.id, nom: x.nom, ikonka: x.ikonka, rang: '#C99400', vaqt: x.vaqt }))),
-      ),
-      blok(
-        'Darslik testlari',
-        { id: 's-td' },
-        h('div.ruyxat', ...DARSLIKLAR.map(d => qator({ url: '/sertifikat/darslik/' + d.sinf, nom: d.nom, izoh: son(d.darslar.length) + ' ta dars', ikonka: 'fanlar', rang: '#C99400' }))),
-      ),
-      Q.length
-        ? blok(
-            'Qonunchilik testlari',
-            { id: 's-tq' },
-            qRuyxat,
-          )
-        : blok('Qonunchilik testlari', { id: 's-tq' }, kirganmi() ? bosh({ ikonka: 'sertifikat', nom: 'Qonunlar yuklanmadi', matn: "Birozdan keyin qayta urinib ko'ring." }) : kirishKerak("Qonunlar bo'yicha testlar")),
-    );
   }
 
   return {
