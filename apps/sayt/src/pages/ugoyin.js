@@ -57,7 +57,7 @@ export default async function ugOyin({ p }) {
   mount(
     ildiz,
     sarlavha({ yol: YOL, nom: g.title, izoh: [g.by && 'Muallif: ' + g.by, (g.items || g.pairs || []).length + ' ta savol'].filter(Boolean).join(' · ') }),
-    h('section.karta.ug-bosh', h('p', "Do'stingiz yaratgan o'yin. Tayyor bo'lsangiz boshlang."), tugma('Boshlash', { ikonka: 'strelka', onclick: () => boshla(ildiz, g) })),
+    h('section.karta.ug-bosh', h('p', "Do'stingiz yaratgan o'yin. Tayyor bo'lsangiz boshlang."), h('div.imt-ball__amal', tugma('Boshlash', { ikonka: 'strelka', onclick: () => boshla(ildiz, g) }), g.st === 'ok' ? tugma('Nusxa olib tahrirlash', { tur: 'oq', ikonka: 'qalam', href: '/studiya/yarat?nusxa=' + g.gid }) : null)),
     top,
   );
   return { title: g.title, node: ildiz };

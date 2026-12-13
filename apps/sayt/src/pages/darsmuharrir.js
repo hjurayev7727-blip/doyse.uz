@@ -266,7 +266,7 @@ const MAZMUN = {
     ),
   ],
   // S19 (12.12): qoidalar bosqichi — o'z matnini yozish mumkin (bo'sh bo'lsa mavzu bazasidan)
-  notes: (s, saqla) => [maydon('O‘z qoidalaringiz (har qatorda bittasi, ixtiyoriy)', h('textarea.kiritma', { rows: 5, maxlength: 2000, value: s.txt || '', placeholder: 'Bo‘sh qolsa — mavzu bazasidan 10 ta qoida', oninput: e => ((s.txt = e.target.value.trim() || undefined), saqla()) }))],
+  notes: (s, saqla) => [maydon('O‘z qoidalaringiz (har qatorda bittasi, ko‘pi bilan 5 ta)', h('textarea.kiritma', { rows: 5, maxlength: 2000, value: s.txt || '', placeholder: 'Bo‘sh qolsa — mavzu bazasidan 5 ta qoida', oninput: e => ((s.txt = e.target.value.trim() || undefined), saqla()) }))],
   uy: (s, saqla) => [maydon('Topshiriq izohi (ixtiyoriy)', h('textarea.kiritma', { rows: 3, maxlength: 600, value: s.txt || '', placeholder: 'Masalan: 2-kazusni yeching va javobni yozma topshiring', oninput: e => ((s.txt = e.target.value.trim() || undefined), saqla()) }))],
   ochiq: (s, saqla) => [maydon('Savol', kir(s, 'q', saqla, { ph: 'Masalan: Sudlanuvchining harakatida qasd bormi? Asoslang.' }))],
   bulut: (s, saqla) => [maydon('Savol', kir(s, 'q', saqla, { ph: 'Masalan: «Adolat» so‘zini bir so‘z bilan izohlang' }))],

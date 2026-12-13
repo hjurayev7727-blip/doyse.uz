@@ -5,7 +5,7 @@ import { S } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { ikon } from './ikon.js';
 import { harflar } from './qobiq.js';
-import { xabarnoma } from './komponent.js';
+import { xabarnoma, tugma } from './komponent.js';
 
 export function odamTanla(nom = 'Kimni tanlaysiz?') {
   return new Promise(async ok => {
@@ -47,9 +47,31 @@ const DXATO = { premium: 'Do‘stni duelga chaqirish — Premium. Tasodifiy raqi
 export async function duelChaqir(odam) {
   if (!odam) odam = await odamTanla('Kimni duelga chaqirasiz?');
   if (!odam) return;
-  const r = await api('duel.new', { stok: S.stok });
+  const tanlov = await duelSozla(odam);
+  if (!tanlov) return;
+  const r = await api('duel.new', { stok: S.stok, ...(tanlov.fan ? { fan: tanlov.fan } : {}) });
   if (r.err) return xabarnoma(DXATO[r.err] || xatoMatni(r.err), 'xato');
   const s = await api('y9.say', { stok: S.stok, room: 'f:' + odam.id, duel: r.id });
   xabarnoma(s.ok ? odam.n + ' ga chaqiruv yuborildi' : 'Chaqiruv yaratildi, havolani yuboring', s.ok ? 'ok' : '');
   bor('/duel/' + r.id);
+}
+
+/** S39 (13.12): chaqiruvchi fanni tanlaydi (ixtiyoriy) — bir bosishda «Chaqirish» (Q11). Duel turi: Viktorina. */
+function duelSozla(odam) {
+  return new Promise(async ok => {
+    let natija = null;
+    const fanSel = h('select.kiritma', { 'aria-label': 'Fan' }, h('option', { value: '' }, 'Joriy fanim'));
+    api('duel.fanlar', {}).then(r => (r.list || []).forEach(f => fanSel.append(h('option', { value: f.id }, f.n))));
+    const d = h(
+      'dialog.coin-varaq.odam-varaq',
+      { 'aria-label': 'Duel' },
+      h('div.coin-varaq__bosh', h('strong.h3', odam.n + ' bilan duel'), h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop'))),
+      h('label.kart-tanlov', h('span', 'Fan'), fanSel),
+      h('p.kichik', 'O‘yin turi: Viktorina — 10 savol, kim ko‘p va tez topadi'),
+      tugma('Chaqirish', { ikonka: 'oyinlar', onclick: () => ((natija = { fan: fanSel.value }), d.close()) }),
+    );
+    d.addEventListener('close', () => (d.remove(), ok(natija)));
+    document.body.append(d);
+    d.showModal();
+  });
 }

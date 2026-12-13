@@ -101,7 +101,6 @@ export default async function studiya({ query }) {
       rasm: '/rasm/kampus/kinozal.webp',
       qidiruv: 'Qolip, format yoki mavzu',
       vidjet: { nom: 'Tarif', qiymat: S.premium || S.vip ? 'Premium' : 'Bepul' },
-      kartalar: TURLAR.map(t => ({ nom: t.nom, url: t.id === 'dars' ? '/studiya#st-gen' : oyna(t.id), rasm: t.rasm })),
     }),
     ichkiTab,
     ...[ichi].flat(),
@@ -110,23 +109,25 @@ export default async function studiya({ query }) {
 }
 
 function yaratish(F, tanlangan, format, fanId) {
+  // S21/S22 (13.12): bitta yaratish formasi — avval rasmli tur tanlovi (eslab qolinadi), so'ng shu turning formasi shu yerda
+  const boshTur = TURLAR.some(t => t.id === tanlangan) ? tanlangan : format ? 'dars' : TURLAR.some(t => t.id === localStorage.getItem('dy_st_tur')) ? localStorage.getItem('dy_st_tur') : 'dars';
+  const joy = h('div.st-joy');
+  const dars = yangiDars(F, format, fanId);
+  const tanla = id => {
+    localStorage.setItem('dy_st_tur', id);
+    for (const b of tanlov.children) b.setAttribute('aria-checked', String(b.dataset.id === id));
+    const t = TURLAR.find(x => x.id === id);
+    joy.replaceChildren(id === 'dars' ? dars : h('section.karta.st-boshqa', h('div', h('strong.h3', t.nom), h('p.kichik', t.tavsif)), tugma('Davom etish', { href: oyna(id), ikonka: 'strelka' })));
+  };
+  const tanlov = h(
+    'div.st-tanla',
+    { role: 'radiogroup', 'aria-label': 'Nima yaratamiz' },
+    ...TURLAR.map(t => h('button.st-tanla__k', { type: 'button', role: 'radio', 'data-id': t.id, onclick: () => tanla(t.id) }, h('img', { src: t.rasm, alt: '', loading: 'lazy', width: 320, height: 180 }), h('strong', t.nom), h('small', t.tavsif))),
+  );
+  tanla(boshTur);
   return [
-    yangiDars(F, format, fanId),
-    h(
-      'section',
-      sekSarlavha('Yana nima yaratamiz?', { id: 'st-tur' }),
-      h(
-        'div.st-turlar',
-        ...TURLAR.filter(t => t.id !== 'dars').map(t =>
-          h(
-            'a.st-tur',
-            { href: oyna(t.id), 'aria-current': tanlangan === t.id ? 'true' : null },
-            h('img', { src: t.rasm, alt: '', loading: 'lazy', width: 320, height: 180 }),
-            h('span.st-tur__matn', h('strong', t.nom), h('span', t.tavsif)),
-          ),
-        ),
-      ),
-    ),
+    h('section#st-tur', sekSarlavha('Nima yaratamiz?', { id: 'st-tur-n' }), tanlov),
+    joy,
     h(
       'section',
       sekSarlavha('Tayyor qoliplar', { id: 'st-qol' }),
@@ -373,7 +374,30 @@ function mening() {
 }
 
 function kutubxona(F) {
+  // S27 (13.12): ustozlar kutubxonasi — tasdiqlangan ommaviy o'yinlar; muallif ko'rinadi, nusxa olib o'zingizga moslaysiz
+  const ustoz = h('div.dm-royxat', h('p.kichik', 'Yuklanmoqda…'));
+  apiGet('hamjamiyat', {}, { ttl: 600_000 })
+    .then(r => {
+      const L = (r.list || []).slice(0, 30);
+      mount(
+        ustoz,
+        ...(L.length
+          ? L.map(g =>
+              h(
+                'div.dm-qator.ish-qator',
+                h('span.dm-qator__ikon', ikon('oyinlar', { o: 22 })),
+                h('a.dm-qator__matn', { href: '/u/' + g.id }, h('strong', g.title), h('small', [g.by ? 'Muallif: ' + g.by : '', g.n + ' ta savol', g.p ? g.p + ' marta o‘ynaldi' : ''].filter(Boolean).join(' · '))),
+                h('span.ish-amal', tugma('Nusxa olish', { kichik: true, tur: 'oq', href: kir('/studiya/yarat?nusxa=' + g.id) }), tugma('O‘ynash', { kichik: true, href: '/u/' + g.id })),
+              ),
+            )
+          : [bosh({ ikonka: 'studiya', nom: 'Hali ulashilgan ish yo‘q', matn: 'O‘yin yaratishda «Kutubxonaga qo‘shish» belgisini qo‘ying.', amal: tugma('Yaratish', { href: '/studiya/yarat' }) })]),
+      );
+    })
+    .catch(() => mount(ustoz, h('p.kichik', 'Yuklanmadi')));
   return [
+    sekSarlavha('Ustozlar kutubxonasi', { id: 'st-kut-u' }),
+    h('p.st-izoh', 'Boshqa ustozlar ulashgan o‘yin va testlar. Nusxa oling — o‘zingizniki bo‘lib saqlanadi, asl muallif ko‘rsatiladi.'),
+    ustoz,
     sekSarlavha("Tayyor ma'ruzalar va qoliplar", { id: 'st-kut' }),
     h('p.st-izoh', 'Har fan mavzulari bo‘yicha tayyor ma’ruza: slaydlar va ichidagi savollar bilan. Oching, o‘zgartiring, jonli o‘tkazing.'),
     F.length

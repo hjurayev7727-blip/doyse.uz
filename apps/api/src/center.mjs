@@ -39,7 +39,6 @@ import {
 } from './engage.mjs';
 import { detApp } from './detective.mjs';
 import { freeUse } from './modes.mjs';
-import { memByTg } from './mem.mjs';
 import { getQZ } from './learn.mjs';
 import { seenOrder, seenAdd } from './gameq.mjs';
 import { ARENAS, ARENA, arenaOfGr, arenaOfW } from './arena.mjs'; // v30: Duel va Musobaqa arena fanlarida ham (o'z banki, 4 variantli savollar)
@@ -691,6 +690,10 @@ export const PUBLIC_HUB = {
   },
 
   // ---------- jonli duel (Premium chaqiradi, taklif qilingan do'st — bepul) ----------
+  // S39 (13.12): duel chaqiruvida fan tanlash ro'yxati (standart — Jinoyat huquqi)
+  async 'duel.fanlar'() {
+    return { ok: 1, list: [{ id: 'jh', n: 'Jinoyat huquqi' }, ...ARENAS.map(a => ({ id: a.id, n: a.n }))] };
+  },
   async 'duel.new'(S, b) {
     const w = await auth(S, b);
     if (!w) return { err: 'auth' };
@@ -700,7 +703,7 @@ export const PUBLIC_HUB = {
     const bf = String(b.fan || ''),
       cur = arenaOfW(w),
       A =
-        bf && bf !== (cur ? cur.id : 'jh') && w.tg && (bf === 'jh' || ARENA[bf]) && (await memByTg(S, w.tg, bf))
+        bf && bf !== (cur ? cur.id : 'jh') && (bf === 'jh' || ARENA[bf]) // P65/S39 (13.12): istalgan fan, yozilish shart emas
           ? ARENA[bf] || null
           : cur;
     // Mini App v6: {to: m6.fr dagi do'st id} — faqat o'z do'stiga to'g'ridan-to'g'ri chaqiruv (boshqa odam qo'shila olmaydi: kv dto_<id>)

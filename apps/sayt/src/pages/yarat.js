@@ -38,6 +38,8 @@ export const UTUR = [
   ['omad', "Omad g'ildiragi", 'Ro‘yxatdan tasodifiy tanlash', 'ord'],
 ];
 const turi = t => UTUR.find(x => x[0] === t) || UTUR[0];
+/** S22 (13.12): o'yin turi rasm bilan tanlanadi; tanlov eslab qolinadi (dy_yr_tur) */
+const RASM = { quiz: 'quiz', millioner: 'mill', bahs: 'court', bosh: 'norma', gildirak: 'bal', katak: 'tower', quti: 'gold', tf: 'surv', norma: 'kodeks', tasnif: 'tas', guruh: 'byuro', xotira: 'xot', juft: 'juft', tartib: 'ord', anagram: 'ana', kross: 'hang', soz: 'maze', omad: 'race' };
 /** Tur tanlash qadamidagi guruhlar (muharrir turi bo'yicha). */
 const GURUH = [
   [['q', 'tf'], 'Savol-javob'],
@@ -67,13 +69,20 @@ export default async function yarat({ p, query }) {
   if (!kirganmi()) return { title: 'Yaratish', node: h('div.sahifa', sarlavha({ yol: YOL, nom: 'Yaratish' }), kirishKerak('O‘yin yaratish')) };
   if (p.id) return natija(p.id);
   const id = query.get('id') || '';
+  const nusxa = query.get('nusxa') || '';
   const urlTur = UTUR.some(x => x[0] === query.get('tur'));
-  let G = { tayyorTur: urlTur, type: urlTur ? query.get('tur') : 'quiz', title: '', set: { tm: 0, sh: 1 }, items: [], cats: ['', ''], pairs: [], pub: 0 };
+  const eslangan = UTUR.some(x => x[0] === localStorage.getItem('dy_yr_tur')) ? localStorage.getItem('dy_yr_tur') : 'quiz';
+  let G = { tayyorTur: urlTur, type: urlTur ? query.get('tur') : eslangan, title: '', set: { tm: 0, sh: 1 }, items: [], cats: ['', ''], pairs: [], pub: 0 };
   if (id) {
     const g = await api('ug.get', { id });
     if (g.err) return { title: 'Yaratish', node: h('div.sahifa', sarlavha({ yol: YOL, nom: "O'yin topilmadi" }), xato(g.err)) };
     G = { id: g.gid, type: g.type, title: g.title, set: g.set || { tm: 0, sh: 1 }, items: g.items || [], cats: g.cats || ['', ''], pairs: g.pairs || [], pub: g.st ? 1 : 0 };
+  } else if (nusxa) {
+    // S27 (13.12): kutubxonadagi o'yindan nusxa — o'zingizniki bo'lib saqlanadi, muallif nomi sarlavhada
+    const g = await api('ug.get', { id: nusxa });
+    if (!g.err) G = { type: g.type, tayyorTur: true, title: (g.title + ' (nusxa)').slice(0, 80), set: g.set || { tm: 0, sh: 1 }, items: g.items || [], cats: g.cats || ['', ''], pairs: g.pairs || [], pub: 0, manba: g.by || '' };
   }
+  G.mavzu = query.get('mavzu') || ''; // 13.12: forma ichida query yo'q edi — /studiya/yarat butunlay ochilmasdi
   return { title: id ? 'Tahrirlash: ' + G.title : 'Yaratish', node: forma(G) };
 }
 
@@ -92,7 +101,7 @@ function forma(G) {
         h(
           'div.g-format',
           ...UTUR.filter(t => kodlar.includes(t[3])).map(t =>
-            h('label.g-variant', h('input', { type: 'radio', name: 'yr-tur', value: t[0], checked: t[0] === G.type, disabled: !!G.id, onchange: () => ((G.type = t[0]), (G.items = []), (G.pairs = []), chiz(), korsat(2)) }), h('span', h('strong', t[1]), h('small', t[2]))),
+            h('label.g-variant.g-variant--rasm', h('input', { type: 'radio', name: 'yr-tur', value: t[0], checked: t[0] === G.type, disabled: !!G.id, onchange: () => ((G.type = t[0]), localStorage.setItem('dy_yr_tur', t[0]), (G.items = []), (G.pairs = []), chiz(), korsat(2)) }), h('img', { src: '/rasm/oyin/' + (RASM[t[0]] || 'quiz') + '.webp', alt: '', loading: 'lazy', width: 160, height: 90 }), h('span', h('strong', t[1]), h('small', t[2]))),
           ),
         ),
       ),
@@ -134,12 +143,40 @@ function forma(G) {
   };
 
   // AI yoki Doyse bazasidan to'ldirish
-  const mavzu = h('input.kiritma#yr-mavzu', { placeholder: 'Mavzu: masalan, «Zaruriy mudofaa»', maxlength: 200, value: query.get('mavzu') || '' });
+  const mavzu = h('input.kiritma#yr-mavzu', { placeholder: 'Mavzu: masalan, «Zaruriy mudofaa»', maxlength: 200, value: G.mavzu || '' });
   const matn = h('textarea.kiritma#yr-matn', { rows: 4, placeholder: 'Yoki o‘z matningizni qo‘ying (ma’ruza, modda matni) — savollar shundan tuziladi', maxlength: 12000 });
   const son = h('select.kiritma#yr-son', { 'aria-label': 'Nechta element' }, [5, 8, 10, 15].map(n => h('option', { value: n, selected: n === 8 }, n + ' ta')));
+  // S23 (13.12): fayldan — PDF va rasm AI ga to'g'ridan-to'g'ri; Word (.docx) matni brauzerda o'qiladi
+  let fayl = null;
+  const faylIzoh = h('small.kichik');
+  const faylInp = h('input.kiritma', {
+    type: 'file',
+    accept: '.pdf,.docx,.jpg,.jpeg,.png,.webp,application/pdf,image/*',
+    'aria-label': 'Fayl (PDF, Word yoki rasm)',
+    onchange: async e => {
+      const f = e.target.files?.[0];
+      fayl = null;
+      if (!f) return (faylIzoh.textContent = '');
+      if (f.size > 1.4e6) return ((faylIzoh.textContent = 'Fayl 1,4 MB dan katta — kichikroq fayl tanlang.'), (e.target.value = ''));
+      if (/\.docx$/i.test(f.name)) {
+        const t = await docxMatn(f).catch(() => '');
+        if (!t) return (faylIzoh.textContent = 'Word faylini o‘qib bo‘lmadi.');
+        matn.value = t.slice(0, 12000);
+        return (faylIzoh.textContent = 'Word matni qo‘yildi (' + t.length + ' belgi).');
+      }
+      const b64 = await new Promise(ok => {
+        const r = new FileReader();
+        r.onload = () => ok(String(r.result).split(',')[1] || '');
+        r.readAsDataURL(f);
+      });
+      fayl = { mime: f.type === 'image/jpg' ? 'image/jpeg' : f.type, b64 };
+      faylIzoh.textContent = f.name + ' tayyor — «AI bilan to‘ldirish» ni bosing.';
+    },
+  });
   const toldir = async src => {
     mount(xabar, h('p.imt-ogoh', src === 'bank' ? 'Bazadan olinmoqda…' : 'AI tuzmoqda, 10–30 soniya…'));
-    const r = await api('web.ug.ai', { ...tok(), type: G.type, src: src === 'bank' ? 'bank' : matn.value.trim().length > 40 ? 'text' : 'free', topic: mavzu.value.trim(), text: matn.value.trim(), n: +son.value });
+    const manba = src === 'bank' ? 'bank' : fayl ? 'file' : matn.value.trim().length > 40 ? 'text' : 'free';
+    const r = await api('web.ug.ai', { ...tok(), type: G.type, src: manba, topic: mavzu.value.trim(), text: matn.value.trim(), n: +son.value, ...(manba === 'file' ? { file: fayl } : {}) });
     if (r.err) return mount(xabar, h('p.imt-ogoh.imt-ogoh--xato', xm(r.err)));
     if (!G.title && r.title) nom.value = G.title = r.title;
     if (r.cats) G.cats = r.cats;
@@ -199,8 +236,9 @@ function forma(G) {
       h('summary', ikon('uchqun', { o: 16 }), h('span', 'Tez to‘ldirish: AI yoki Doyse bazasidan (ixtiyoriy)')),
       h('div.g-ikki', h('label', h('span', 'Mavzu'), mavzu), h('label', h('span', 'Soni'), son)),
       h('label', h('span', 'Matn'), matn),
+      h('label', h('span', 'Yoki fayl: PDF, Word yoki rasm'), faylInp, faylIzoh),
       h('div.imt-ball__amal', tugma(S.premium || S.vip || S.ustoz ? 'AI bilan to‘ldirish' : 'AI bilan to‘ldirish · 60 coin', { ikonka: 'uchqun', kichik: true, onclick: () => toldir('ai') }), tugma('Doyse bazasidan', { tur: 'oq', kichik: true, onclick: () => toldir('bank') })),
-      h('p.kichik', 'AI — Premium yoki 60 coin. Bazadan — bepul (test turlari uchun).'),
+      h('p.kichik', 'AI — Premium yoki 60 coin. Bazadan — bepul (test turlari uchun): mavzu nomini yozing.'),
     ),
     ishlar,
     h('div.yr-nav', tugma('1-qadam', { tur: 'oq', onclick: () => korsat(1) }), tugma('Keyingi: sozlama', { onclick: () => korsat(3) })),
@@ -209,7 +247,7 @@ function forma(G) {
     'fieldset.g-qadam',
     h('legend', h('span', '3'), 'Sozlama va saqlash'),
     sozlama,
-    h('label.yr-pub', h('input', { type: 'checkbox', checked: !!G.pub, onchange: e => (G.pub = e.target.checked ? 1 : 0) }), h('span', 'Ommaviy katalogga taklif qilish (admin tasdig‘idan keyin)')),
+    h('label.yr-pub', h('input', { type: 'checkbox', checked: !!G.pub, onchange: e => (G.pub = e.target.checked ? 1 : 0) }), h('span', 'Kutubxonaga qo‘shish — boshqa ustozlar nusxa olib ishlata oladi, muallif sifatida siz ko‘rsatilasiz (admin tasdig‘idan keyin)')),
     h('div.yr-nav', tugma('2-qadam', { tur: 'oq', onclick: () => korsat(2) }), h('button.btn.btn--sariq.g-tugma', { type: 'button', onclick: saqla }, ikon('tasdiq', { o: 18 }), h('span', G.id ? 'Saqlash' : 'Saqlash va havola olish'))),
   );
   const QN = ['Tur', 'Mavzu va savollar', 'Sozlama'];
@@ -241,7 +279,7 @@ function forma(G) {
   korsat(G.id || G.tayyorTur ? 2 : 1);
   return h(
     'div.sahifa',
-    sarlavha({ yol: YOL, nom: G.id ? 'O‘yinni tahrirlash' : 'O‘yin yaratish', izoh: '3 qadam: tur, mavzu va savollar, sozlama. Havola bilan ulashiladi, natijalar sizga keladi.' }),
+    sarlavha({ yol: YOL, nom: G.id ? 'O‘yinni tahrirlash' : 'O‘yin yaratish', izoh: G.manba ? 'Nusxa · asl muallif: ' + G.manba : '3 qadam: tur, mavzu va savollar, sozlama. Havola bilan ulashiladi, natijalar sizga keladi.' }),
     h('form.g-forma', { onsubmit: e => e.preventDefault() }, qadamlar, q1, q2, q3, xabar),
   );
 }
@@ -295,4 +333,40 @@ async function natija(id) {
     ),
   );
   return { title: 'Natijalar: ' + g.title, node };
+}
+
+/** S23: .docx → oddiy matn (word/document.xml). ZIP brauzerning DecompressionStream bilan ochiladi — kutubxonasiz. */
+async function docxMatn(f) {
+  const b = new Uint8Array(await f.arrayBuffer());
+  const dv = new DataView(b.buffer);
+  let e = b.length - 22;
+  while (e > 0 && dv.getUint32(e, true) !== 0x06054b50) e--;
+  let p = dv.getUint32(e + 16, true);
+  const n = dv.getUint16(e + 10, true);
+  for (let i = 0; i < n; i++) {
+    const usul = dv.getUint16(p + 10, true),
+      hajm = dv.getUint32(p + 20, true),
+      nl = dv.getUint16(p + 28, true),
+      xl = dv.getUint16(p + 30, true),
+      kl = dv.getUint16(p + 32, true),
+      lo = dv.getUint32(p + 42, true);
+    const nom = new TextDecoder().decode(b.subarray(p + 46, p + 46 + nl));
+    if (nom === 'word/document.xml') {
+      const s = lo + 30 + dv.getUint16(lo + 26, true) + dv.getUint16(lo + 28, true);
+      const xom = b.subarray(s, s + hajm);
+      const xml = usul === 0 ? new TextDecoder().decode(xom) : await new Response(new Blob([xom]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text();
+      return xml
+        .replace(/<\/w:p>/g, '\n')
+        .replace(/<[^>]+>/g, '')
+        .replace(/&lt;/g, '<')
+        .replace(/&gt;/g, '>')
+        .replace(/&quot;/g, '"')
+        .replace(/&apos;/g, "'")
+        .replace(/&amp;/g, '&')
+        .replace(/\n{3,}/g, '\n\n')
+        .trim();
+    }
+    p += 46 + nl + xl + kl;
+  }
+  return '';
 }

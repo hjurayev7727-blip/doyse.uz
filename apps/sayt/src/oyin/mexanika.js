@@ -12,6 +12,40 @@ const shuf = a => {
   return b;
 };
 const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+/** S32 (13.12): barmoq/sichqoncha bilan sudrash (pointer events). harakat(x, y, ustidagi) va qoydi(ustidagi) — elementFromPoint bo'yicha. */
+function sudra(el, { boshla, harakat, qoydi }) {
+  el.style.touchAction = 'none';
+  el.addEventListener('pointerdown', e => {
+    if (e.button > 0) return;
+    const x0 = e.clientX,
+      y0 = e.clientY;
+    let yurdi = false;
+    el.setPointerCapture?.(e.pointerId);
+    const ostida = ev => {
+      el.style.visibility = 'hidden';
+      const t = document.elementFromPoint(ev.clientX, ev.clientY);
+      el.style.visibility = '';
+      return t;
+    };
+    const mv = ev => {
+      if (!yurdi && Math.hypot(ev.clientX - x0, ev.clientY - y0) < 6) return;
+      if (!yurdi) ((yurdi = true), boshla?.(), el.classList.add('o-sudra'));
+      el.style.transform = 'translate(' + (ev.clientX - x0) + 'px,' + (ev.clientY - y0) + 'px)';
+      harakat?.(ev.clientX, ev.clientY, ostida(ev));
+    };
+    const up = ev => {
+      el.removeEventListener('pointermove', mv);
+      el.removeEventListener('pointerup', up);
+      el.removeEventListener('pointercancel', up);
+      el.classList.remove('o-sudra');
+      el.style.transform = '';
+      if (yurdi) qoydi?.(ostida(ev));
+    };
+    el.addEventListener('pointermove', mv);
+    el.addEventListener('pointerup', up);
+    el.addEventListener('pointercancel', up);
+  });
+}
 const NS = 'http://www.w3.org/2000/svg';
 /** Kahoot shakllari: uchburchak, romb, doira, kvadrat. */
 export function shakl(j) {
@@ -427,7 +461,7 @@ export const MEX = {
       yakun: ok => X.fin(ok / n, n),
     });
   },
-  // Juftlash: chapdagi atamani o'ngdagi ta'rif bilan
+  // Juftlash (S32): chapdagi atamani o'ngdagi ta'rifga chiziq bilan ulang — sudrab yoki ikkalasini bosib
   juft(X, n) {
     const P = X.take('p', n);
     const chap = shuf(P.map((_, k) => k));
@@ -435,41 +469,73 @@ export const MEX = {
     let tanlangan = null;
     let ok = 0;
     let urinish = 0;
-    const tugmaC = chap.map(k => h('button.o-karta', { type: 'button', onclick: () => tanla(k, tugmaC[chap.indexOf(k)]) }, P[k][0]));
-    const tugmaO = ong.map(k =>
-      h(
-        'button.o-karta.o-karta--tarif',
-        {
-          type: 'button',
-          onclick: e => {
-            if (tanlangan == null) return;
-            urinish++;
-            const b = e.currentTarget;
-            if (k === tanlangan.k) {
-              ok++;
-              b.disabled = tanlangan.b.disabled = true;
-              b.classList.add('o-jav--togri');
-              tanlangan.b.classList.add('o-jav--togri');
-              X.hit(true);
-              if (ok === P.length) X.later(() => X.fin(P.length / Math.max(urinish, P.length), P.length), 700);
-            } else {
-              b.classList.add('o-jav--xato');
-              X.hit(false);
-              X.later(() => b.classList.remove('o-jav--xato'), 500);
-            }
-            tanlangan.b.classList.remove('tanlangan');
-            tanlangan = null;
-          },
+    const svg = document.createElementNS(NS, 'svg');
+    svg.classList.add('o-juft__chiziq');
+    const jonli = document.createElementNS(NS, 'line');
+    jonli.classList.add('o-juft__jonli');
+    svg.append(jonli);
+    const maydon = h('div.o-juft');
+    const markaz = (b, chapmi) => {
+      const r = b.getBoundingClientRect(),
+        m = maydon.getBoundingClientRect();
+      return [chapmi ? r.right - m.left : r.left - m.left, r.top - m.top + r.height / 2];
+    };
+    const chiz = (a, b, cls) => {
+      const [x1, y1] = markaz(a, true),
+        [x2, y2] = markaz(b, false);
+      const l = document.createElementNS(NS, 'line');
+      for (const [k, v] of Object.entries({ x1, y1, x2, y2 })) l.setAttribute(k, v);
+      l.classList.add(cls);
+      svg.append(l);
+      return l;
+    };
+    const ula = (kc, bc, ko, bo) => {
+      urinish++;
+      if (kc === ko) {
+        ok++;
+        bo.disabled = bc.disabled = true;
+        bo.classList.add('o-jav--togri');
+        bc.classList.add('o-jav--togri');
+        chiz(bc, bo, 'o-juft__togri');
+        X.hit(true);
+        if (ok === P.length) X.later(() => X.fin(P.length / Math.max(urinish, P.length), P.length), 900);
+      } else {
+        const l = chiz(bc, bo, 'o-juft__xato');
+        bo.classList.add('o-jav--xato');
+        X.hit(false);
+        X.later(() => (bo.classList.remove('o-jav--xato'), l.remove()), 600);
+      }
+      bc.classList.remove('tanlangan');
+      tanlangan = null;
+    };
+    const tugmaO = ong.map(k => h('button.o-karta.o-karta--tarif', { type: 'button', dataset: { k }, onclick: e => tanlangan && ula(tanlangan.k, tanlangan.b, k, e.currentTarget) }, P[k][1]));
+    const tugmaC = chap.map(k => {
+      const b = h('button.o-karta', { type: 'button', onclick: () => tanla(k, b) }, P[k][0]);
+      sudra(b, {
+        boshla: () => tanla(k, b),
+        harakat: (x, y) => {
+          const [x1, y1] = markaz(b, true),
+            m = maydon.getBoundingClientRect();
+          for (const [a, v] of Object.entries({ x1, y1, x2: x - m.left, y2: y - m.top })) jonli.setAttribute(a, v);
+          jonli.style.display = '';
         },
-        P[k][1],
-      ),
-    );
+        qoydi: t => {
+          jonli.style.display = 'none';
+          const o = t?.closest?.('.o-karta--tarif');
+          if (o && !o.disabled) ula(k, b, Number(o.dataset.k), o);
+        },
+      });
+      return b;
+    });
+    jonli.style.display = 'none';
     const tanla = (k, b) => {
+      if (b.disabled) return;
       tanlangan?.b.classList.remove('tanlangan');
       tanlangan = { k, b };
       b.classList.add('tanlangan');
     };
-    mount(X.el, h('h2.o-sarlavha', "Atamani ta'rifi bilan juftlang"), h('div.o-juft', h('div', tugmaC), h('div', tugmaO)));
+    mount(maydon, h('div', tugmaC), h('div', tugmaO), svg);
+    mount(X.el, h('h2.o-sarlavha', 'Atamadan ta’rifga chiziq torting'), maydon);
   },
   // Xotira: kartalarni ochib juftini toping
   xot(X, n) {
@@ -544,7 +610,17 @@ export const MEX = {
           h('span', c),
         ),
       );
-      mount(X.el, h('div.o-sahna.o-sahna--qator', chip(T.title || 'Tasnif'), chip(i + 1, ' / ', items.length)), h('div.o-tas-karta', it.t), h('div.o-javoblar', tug), it.e && null);
+      // S32 (13.12): kartani savatga sudrab tashlang (savatni bosish ham ishlaydi)
+      const karta = h('div.o-tas-karta.o-tas-karta--sudra', it.t);
+      sudra(karta, {
+        harakat: (x, y, t) => tug.forEach(b => b.classList.toggle('o-savat--ustida', b.contains(t))),
+        qoydi: t => {
+          tug.forEach(b => b.classList.remove('o-savat--ustida'));
+          const b = t?.closest?.('.o-jav');
+          if (b && tug.includes(b) && !b.disabled) b.click();
+        },
+      });
+      mount(X.el, h('div.o-sahna.o-sahna--qator', chip(T.title || 'Tasnif'), chip(i + 1, ' / ', items.length)), karta, h('p.o-sudra-izoh', 'Kartani to‘g‘ri savatga sudrang'), h('div.o-javoblar.o-savatlar', tug));
     };
     korsat();
   },
@@ -646,6 +722,8 @@ export const MEX = {
         tartib.map((k, m) =>
           h(
             'li',
+            { dataset: { m } },
+            h('span.o-tartib__tutqich', { 'aria-hidden': 'true' }, '⋮⋮'),
             h('span', O.items[k]),
             h('button.o-chip.o-chip--btn', { type: 'button', 'aria-label': 'Yuqoriga', disabled: m === 0, onclick: () => ((tartib = tartib.slice()), ([tartib[m - 1], tartib[m]] = [tartib[m], tartib[m - 1]]), chiz()) }, '↑'),
             h('button.o-chip.o-chip--btn', { type: 'button', 'aria-label': 'Pastga', disabled: m === tartib.length - 1, onclick: () => ((tartib = tartib.slice()), ([tartib[m + 1], tartib[m]] = [tartib[m], tartib[m + 1]]), chiz()) }, '↓'),
@@ -653,6 +731,27 @@ export const MEX = {
         ),
       );
     chiz();
+    // S32 (13.12): qatorni sudrab joyini almashtiring (↑↓ tugmalari ham qoladi)
+    const ulash = () =>
+      [...royxat.children].forEach(li =>
+        sudra(li, {
+          harakat: (x, y, t) => [...royxat.children].forEach(b => b.classList.toggle('o-tartib--ustida', b !== li && b.contains(t))),
+          qoydi: t => {
+            const nish = t?.closest?.('.o-tartib li');
+            [...royxat.children].forEach(b => b.classList.remove('o-tartib--ustida'));
+            if (!nish || nish === li) return;
+            const a = Number(li.dataset.m),
+              b = Number(nish.dataset.m);
+            tartib = tartib.slice();
+            const [x] = tartib.splice(a, 1);
+            tartib.splice(b, 0, x);
+            chiz();
+            ulash();
+          },
+        }),
+      );
+    ulash();
+    royxat.addEventListener('click', e => e.target.closest('.o-chip--btn') && queueMicrotask(ulash));
     mount(
       X.el,
       h('h2.o-sarlavha', O.title || "Voqealarni to'g'ri tartibga keltiring"),

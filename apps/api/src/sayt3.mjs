@@ -1014,6 +1014,8 @@ export const PUBLIC_SAYT3 = {
     if (!rateOk('lj:' + code, 200) || !(await rl(S, 'lj:' + code, 300, 3600))) return { err: 'slow' };
     const { n, tg, m, pk } = await liveWho(S, b, R);
     if (R.gr && !m) return { err: 'member' }; // guruh xonasiga faqat guruh a'zolari
+    // S10 (13.12): mehmon (akkauntsiz) kira olmaydi — Telegram yoki kirish shart; lokal sinov muhitida JONLI_MEHMON=1
+    if (!tg && S.env?.JONLI_MEHMON !== '1') return { err: 'auth' };
     if (n.length < 2) return { err: 'name' };
     const pre = 'la_' + code + '_',
       was = tg ? (await kvRange(S, pre)).find(x => parse(x.v)?.tg === tg) : null;

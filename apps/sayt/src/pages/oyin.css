@@ -895,7 +895,12 @@
     gap: var(--s2);
   }
   .o-juft {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1.3fr;
+    gap: var(--s4);
+  }
+  .o-juft .o-karta {
+    padding: 10px;
+    font-size: 13px;
   }
   .o-xotira {
     grid-template-columns: repeat(3, 1fr);
@@ -948,3 +953,61 @@
 @keyframes oy-yulduz { from { transform: scale(0) rotate(-30deg); opacity: 0; } to { transform: none; opacity: 1; } }
 @keyframes oy-kir { from { transform: translateY(12px); opacity: 0; } to { transform: none; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .oy-bayram, .oy-bayram__yulduz .bor { animation: none; } }
+
+/* S32: o'yinning o'z mexanikasi (chiziq bilan juftlash, savatga sudrash, tartibni sudrash) */
+.o-juft {
+  position: relative;
+}
+.o-juft__chiziq {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: visible;
+  z-index: 2;
+}
+.o-juft__chiziq line {
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+.o-juft__togri {
+  stroke: #26890c;
+}
+.o-juft__xato {
+  stroke: #e21b3c;
+}
+.o-juft__jonli {
+  stroke: #d89e00;
+  stroke-dasharray: 6 6;
+}
+.o-sudra {
+  position: relative;
+  z-index: 5;
+  box-shadow: 0 10px 24px rgb(0 0 0 / 0.18);
+  cursor: grabbing;
+  touch-action: none;
+}
+.o-tas-karta--sudra {
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+.o-savat--ustida,
+.o-tartib--ustida {
+  outline: 3px solid var(--sariq, #ffc800);
+  outline-offset: 2px;
+}
+.o-tartib__tutqich {
+  cursor: grab;
+  color: #999;
+  padding: 0 6px;
+  touch-action: none;
+  user-select: none;
+}
+.o-sudra-izoh {
+  text-align: center;
+  font-size: 13px;
+  color: var(--matn-2, #666);
+  margin: 6px 0;
+}

@@ -113,6 +113,8 @@ async function oyinchi(kod) {
   let title = '';
   if (!pid) {
     const j = await api('live.join', { code: kod, ...auth(), name: S.ism });
+    // S10: mehmon kira olmaydi — kirish sahifasiga, qaytib shu kodga
+    if (j.err === 'auth') return { title: 'Jonli o‘yin', node: h('div.sahifa', sarlavha({ yol: YOL, nom: 'Jonli o‘yin' }), kirishKerak('O‘yinga qo‘shilish')) };
     if (j.err) return { title: 'Jonli o‘yin', node: h('div.sahifa', sarlavha({ yol: YOL, nom: 'Jonli o‘yin' }), bosh({ ikonka: 'qr', nom: 'Qo‘shilib bo‘lmadi', matn: xm(j.err), amal: tugma('Boshqa kod', { href: '/kod', tur: 'oq' }) })) };
     pid = j.pid;
     title = j.title;

@@ -81,8 +81,43 @@ async function bitta(id) {
         ? h('table.jd', h('thead', h('tr', h('th', '#'), h('th', 'Ism'), h('th', 'To‘g‘ri'), h('th', 'Ball'))), h('tbody', rows.map((x, i) => h('tr', h('td', i + 1), h('td', x.n), h('td', x.ok + ' / ' + x.tot), h('td', h('strong', x.b ?? '—'))))))
         : h('p.kichik', 'Bu darsda javob bergan talaba yo‘q.'),
     ),
+    // S54 (13.12): guruh darsi — kelmaganlar «qatnashmadi», vazifa ularga ham boradi
+    (r.kelmadi || []).length ? h('section.karta', h('h2.h3', 'Qatnashmadi (' + r.kelmadi.length + ')'), h('p.kichik', 'Uyga vazifa ularga ham yuborildi.'), h('ul.ug-top', r.kelmadi.map(n => h('li', h('span', n), h('span.belgi.belgi--xato', 'qatnashmadi'))))) : null,
+    // S30 (13.12): talaba × savol jadvali — eng qiyin savol tepada; Excel (CSV) yuklab olish
+    (run.xato || []).length && rows.length ? jurnalJadval(run, rows) : null,
     ...(r.tasks || []).map(t => h('section.karta', h('h2.h3', 'Vazifa: ' + t.title), h('p.kichik', 'Muddat: ' + sana(t.until) + ' · bajardi: ' + t.done.length), t.done.length ? h('ul.ug-top', t.done.map(d => h('li', h('span', d.n), h('strong', d.b + '%')))) : null)),
-    h('div.imt-ball__amal', tugma('Darslarim', { href: '/studiya/darslar', kichik: true }), ochir),
+    h('div.imt-ball__amal', tugma('Darslarim', { href: '/studiya/darslar', kichik: true }), tugma('Excelga yuklash', { tur: 'oq', kichik: true, ikonka: 'grafik', onclick: () => excel(run, rows, r.kelmadi || []) }), ochir),
   );
   return { title: 'Natija: ' + run.nm, node };
+}
+
+/** S30: savollar (eng ko'p xato tepada) × talabalar; ✗ — shu savolda xato qilgan */
+function jurnalJadval(run, rows) {
+  const Q = run.xato.slice(0, 15);
+  return h(
+    'section.karta.dn-jadval',
+    h('h2.h3', 'Savollar bo‘yicha jurnal'),
+    h('p.kichik', 'Eng ko‘p xato qilingan savol tepada. ✗ — talaba shu savolda xato qildi.'),
+    h(
+      'div.dn-jadval__o',
+      h(
+        'table.jd',
+        h('thead', h('tr', h('th', 'Savol'), h('th', 'Xato'), rows.map(x => h('th.dn-ism', { title: x.n }, x.n.split(' ')[0])))),
+        h('tbody', Q.map(q => h('tr', h('td.dn-savol', q.q), h('td', h('strong', q.k.length + ' / ' + rows.length)), rows.map(x => h('td.dn-k', q.k.includes(x.n) ? '✗' : ''))))),
+      ),
+    ),
+  );
+}
+
+function excel(run, rows, kelmadi) {
+  const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+  const Q = run.xato || [];
+  const satr = [['#', 'Ism', 'To‘g‘ri', 'Jami', 'Ball', ...Q.map(x => x.q)].map(q).join(';')];
+  rows.forEach((x, i) => satr.push([i + 1, x.n, x.ok, x.tot, x.b ?? '', ...Q.map(y => (y.k.includes(x.n) ? 'xato' : ''))].map(q).join(';')));
+  for (const n of kelmadi) satr.push(['', n, '', '', 'qatnashmadi'].map(q).join(';'));
+  const blob = new Blob(['\ufeff' + satr.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+  const a = h('a', { href: URL.createObjectURL(blob), download: (run.nm || 'dars').replace(/[^\p{L}\p{N}]+/gu, '-').slice(0, 40) + '-natija.csv' });
+  document.body.append(a);
+  a.click();
+  setTimeout(() => (URL.revokeObjectURL(a.href), a.remove()), 1000);
 }
