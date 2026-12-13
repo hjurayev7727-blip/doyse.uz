@@ -74,5 +74,5 @@ function gate(request: NextRequest, path: string, isProtected: boolean, signedIn
 export const config = {
   // api/klog — mijoz diagnostikasi: sessiya yangilash shart emas (user_id eskirgan tokenda null bo'lishi mumkin)
   // api/bot, api/cron, api/pay — serverdan-serverga (Telegram, pg_cron, Payme): cookie yo'q, proxy har chaqiruvni 2 marta hisoblatardi
-  matcher: ["/((?!_next/static|_next/image|favicon.ico|icons/|manifest.webmanifest|api/klog|api/bot|api/cron|api/pay|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico)$).*)"],
+  matcher: ["/((?!_next/static|_next/image|favicon.ico|icons/|manifest.webmanifest|api/klog|api/bot|api/ichki|api/cron|api/pay|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico)$).*)"],
 };
