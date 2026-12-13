@@ -8,6 +8,7 @@ import { api, apiGet } from '../core/api.js';
 import { statistika } from '../core/malumot.js';
 import { sarlavha, blok, qator, kirishKerak, bosh, tugma, xato, chiplar, xabarnoma } from '../ui/komponent.js';
 import { tashqiOch, telegramdami } from '../core/tg.js';
+import { tolovgaOt } from '../core/tolov.js';
 
 const NOM = {
   vazifalar: 'Vazifalar',
@@ -102,10 +103,29 @@ export const QURUVCHI = {
     const reja = st.plans || [];
     const tolov = async (plan, method) => {
       const r = await api('pay.new', { stok: S.stok, plan, method, site: 1 });
-      if (r.url) location.assign(r.url);
+      if (r.url) return tolovgaOt(r);
       else xabarnoma(r.err === 'tgonly' ? 'Bu usul faqat Telegram ilovasida' : "To'lov ochilmadi, qayta urinib ko'ring", 'xato');
     };
     const kartaBlok = S.stok ? await stripeBlok() : null;
+    // 13.12 (Sultan poll): Payme + kartaga o'tkazma — karta raqami va chek rasmi (pay.receipt), ustoz/admin tasdiqlaydi
+    const kartaJoy = h('div');
+    const kartaOch = p => {
+      const xb = h('p.kichik', { role: 'status' });
+      const fayl = h('input', { type: 'file', accept: 'image/*', hidden: true });
+      fayl.onchange = async () => {
+        const f = fayl.files?.[0];
+        if (!f) return;
+        if (f.size > 1.3e6) return (xb.textContent = 'Rasm juda katta (1,3 MB gacha). Skrinshot yuboring.');
+        xb.textContent = 'Yuborilmoqda…';
+        const img = await new Promise(ok => { const fr = new FileReader(); fr.onload = () => ok(fr.result); fr.readAsDataURL(f); });
+        const r = await api('pay.receipt', { stok: S.stok, plan: p.k, img });
+        xb.textContent = r.ok ? 'Chek qabul qilindi. Tasdiqlangach Premium ochiladi va botga xabar keladi.' : r.err === 'img' ? 'Rasm o‘qilmadi, boshqa rasm yuboring.' : r.err === 'big' ? 'Rasm juda katta.' : "Yuborilmadi, qayta urinib ko'ring";
+      };
+      kartaJoy.replaceChildren(
+        h('section.karta', h('h3.h3', 'Karta orqali to‘lov'), h('p', String(p.manual).replace(/\s*So[‘'’`]ng shu yerda[\s\S]*$/, '')), tugma('Chek rasmini yuborish', { onclick: () => fayl.click() }), fayl, xb),
+      );
+      kartaJoy.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    };
     const usullar = Object.entries(st.methods || {}).filter(([k, v]) => v && k !== 'manual' && k !== 'stars').map(([k]) => k);
     return h(
       'div',
@@ -131,11 +151,12 @@ export const QURUVCHI = {
                     h('strong.h2', son(p.price) + " so'm"),
                     p.perMonth && h('span.kichik', 'oyiga ' + son(p.perMonth) + " so'm"),
                     // P90: to'lov tugmalari — sariq asosiy
-                    h('div.qator-amal', ...usullar.map((m, j) => tugma(m === 'payme' ? 'Payme' : m === 'click' ? 'Click' : m, { tur: j === 0 ? 'sariq' : 'oq', kichik: true, onclick: () => tolov(p.k, m) }))),
+                    h('div.qator-amal', ...usullar.map((m, j) => tugma(m === 'payme' ? 'Payme' : m === 'click' ? 'Click' : m, { tur: j === 0 ? 'sariq' : 'oq', kichik: true, onclick: () => tolov(p.k, m) })), st.methods?.manual && p.manual ? tugma('Karta orqali', { tur: 'oq', kichik: true, onclick: () => kartaOch(p) }) : null),
                   ),
                 ),
               ),
             ),
+      kartaJoy,
       kartaBlok,
       // P88 (12.12): to'lovlar tarixi (chek)
       !st.err &&

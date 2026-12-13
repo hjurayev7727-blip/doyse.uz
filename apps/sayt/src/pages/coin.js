@@ -8,6 +8,7 @@ import { api } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { telegramdami } from '../core/tg.js';
+import { tolovgaOt } from '../core/tolov.js';
 import { sarlavha, kirishKerak, bosh, xato, xabarnoma, skelet, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { coinYangila, tangaBelgi, harflar } from '../ui/qobiq.js';
@@ -264,8 +265,7 @@ const QISM = {
       if (r.err) return xatoAyt(r);
       if (r.invoice && tg()?.openInvoice) return tg().openInvoice(r.invoice, st => st === 'paid' && (xabarnoma('To‘lov qabul qilindi — coin qo‘shildi', 'ok'), setTimeout(() => location.reload(), 1500)));
       if (!r.url) return xabarnoma('To‘lov havolasi kelmadi — qayta urining', 'xato');
-      if (tg()?.openLink) return tg().openLink(r.url);
-      location.assign(r.url);
+      return tolovgaOt(r); // 13.12: mini ilovada — bot chatiga Payme tugmasi
     };
     if (!P.length) return bosh({ ikonka: 'tanga', nom: 'Paketlar hozircha yo‘q' });
     return h(
