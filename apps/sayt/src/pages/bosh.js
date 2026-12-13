@@ -219,6 +219,7 @@ const vaqtOldin = ts => {
 };
 /** 13.12 (M7): 10 daqiqadan eski holat — o'tgan zamonda («O'yin o'ynayapti» -> «O'yin o'ynadi»). */
 const YANGI_MS = 10 * 60e3;
+const KORINISH_MS = 60 * 60e3;
 const OTGAN = [
   [/Duelda o'ynayapti$/, "Duelda o'ynadi"],
   [/o'ynayapti$/, "o'ynadi"],
@@ -239,7 +240,8 @@ export const lentaTozala = (L, hozir = Date.now()) => {
   const kor = new Set();
   return [...L]
     .sort((a, b) => (b.ts || 0) - (a.ts || 0))
-    .filter(x => x && !kor.has(x.id) && kor.add(x.id))
+    // M7 (Sultan 13.12: «faqat hozirgi faollik») — 1 soatdan eskisi chiqmaydi
+    .filter(x => x && hozir - (x.ts || 0) <= KORINISH_MS && !kor.has(x.id) && kor.add(x.id))
     .slice(0, 5)
     .map(x => (hozir - (x.ts || 0) > YANGI_MS && !x.akt ? { ...x, m: otganZamon(x.m), eski: 1 } : x));
 };
