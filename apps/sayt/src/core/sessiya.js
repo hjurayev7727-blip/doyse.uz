@@ -36,6 +36,7 @@ export const S = {
   tanga: 0,
   seriya: 0,
   orin: 0,
+  aniq: null,
   uy: null, // v33.home javobi (Bugungi vazifa va boshqalar)
 };
 
@@ -50,7 +51,7 @@ const xabar = () => tinglovchi.forEach(f => f(S));
 // 12.12 (Y1): mini app tezligi — oxirgi holat (ism, fan, stok, coin…) saqlanadi; keyingi ochilishda sahifa darhol chiziladi,
 // server javobi orqadan keladi. Muhim narsa o'zgarsa (rol, fan, stok, Premium) — sahifa qayta chiziladi, aks holda faqat tepa panel.
 const K_SNAP = 'dy_s';
-const SNAP = ['ism', 'premium', 'vip', 'fanlarim', 'rol', 'ustoz', 'guruhlar', 'stok', 'joriyFan', 'xp', 'tanga', 'seriya', 'orin', 'uy'];
+const SNAP = ['ism', 'premium', 'vip', 'fanlarim', 'rol', 'ustoz', 'guruhlar', 'stok', 'joriyFan', 'xp', 'tanga', 'seriya', 'orin', 'aniq', 'uy'];
 const MUHIM = ['rol', 'stok', 'joriyFan', 'premium', 'vip', 'ism'];
 const jimTinglovchi = new Set();
 /** Faqat tepa panel uchun: sahifani qayta chizmasdan coin, seriya kabi raqamlarni yangilash. */
@@ -127,7 +128,7 @@ export async function yuklash() {
       S.tanga = uy.coins || 0;
       S.seriya = (uy.streak && (uy.streak.cur ?? uy.streak.streak)) || 0;
     }
-    if (st.ok) S.orin = st.place || 0;
+    if (st.ok) ((S.orin = st.place || 0), (S.aniq = st.total ? Math.round((100 * (st.correct || 0)) / st.total) : null)); // U12/U33: to'g'ri javob %
   }
   if (S.stok) snapYoz();
   else yoz(K_SNAP, null);

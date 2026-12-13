@@ -463,3 +463,20 @@
 .ug-ariza { flex-wrap: wrap; gap: 8px; }
 .ug-ariza__amal { display: flex; gap: 8px; align-items: center; margin-left: auto; flex-wrap: wrap; }
 .ug-ariza__sabab { min-width: 0; flex: 1 1 180px; padding: 8px 10px; border: 1px solid var(--chiziq, #ddd); border-radius: 10px; font: inherit; }
+
+/* U20 (13.12): Fanlar — kurs bo'yicha yig'iladigan guruhlar */
+.fan-kurs { margin-top: var(--s4); }
+.fan-kurs > summary { display: flex; align-items: center; gap: var(--s3); padding: var(--s3) var(--s4); border-radius: 16px; background: var(--yuza); box-shadow: var(--soya); cursor: pointer; list-style: none; }
+.fan-kurs > summary::-webkit-details-marker { display: none; }
+.fan-kurs__nom { font: 700 18px/1.25 var(--f-sarlavha); color: var(--matn); }
+.fan-kurs > summary .kichik { color: var(--matn-2); }
+.fan-kurs__belgi { margin-left: auto; transform: rotate(90deg); transition: transform .2s; color: var(--matn-2); }
+.fan-kurs[open] .fan-kurs__belgi { transform: rotate(-90deg); }
+.fan-kurs > .ruyxat { margin-top: var(--s2); }
+@media (prefers-reduced-motion: reduce) { .fan-kurs__belgi { transition: none; } }
+/* U29 (13.12): telefonda o'yin kartalari 2 ustun */
+@media (max-width: 599px) {
+  .oyin-tor { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3); }
+  .oyin-karta { padding: 8px; gap: 6px; }
+  .oyin-karta__matn strong { font-size: 15px; }
+}

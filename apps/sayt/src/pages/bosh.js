@@ -10,7 +10,6 @@ import { statistika, imtihongacha, sertUy } from '../core/malumot.js';
 import { ikon } from '../ui/ikon.js';
 import { BOLIMLAR } from '../ui/nav.js';
 import { rasmKartalar, sekSarlavha, ommabopQator, progress } from '../ui/komponent.js';
-import { logo } from '../ui/qobiq.js';
 import { muqova } from './fanlar.js';
 import { kitobMuqovalar } from '../ui/kitoblar.js';
 import { duelChaqir } from '../ui/odamtanla.js';
@@ -59,7 +58,7 @@ export default async function bosh() {
 
   // 12.12 (Sultan: «bloklar qoladi, takrorlar o'chadi»): har havola bosh sahifada bir marta — tepadagi kartalarda bor narsa
   // Ommabopda, Ommabopdagisi Bo'limlar misollarida qaytmaydi (Kunlik test avval 4, Sinov 3 marta chiqardi).
-  const korildi = new Set();
+  const korildi = new Set(kirgan ? YOL.map(x => x.url) : []);
   const yangi = x => !korildi.has(x.url) && korildi.add(x.url);
   const kartalarT = kartalar.filter(yangi);
   kartalar.splice(0, kartalar.length, ...kartalarT);
@@ -71,10 +70,17 @@ export default async function bosh() {
     { 'aria-labelledby': 'uy-nom' },
     h(
       'div.uy-hero__ust',
-      h('div.uy-hero__salom', h('small', kirgan ? 'Xush kelibsiz' : 'Doyse — huquq ta’lim platformasi'), h('h1#uy-nom', kirgan ? salom : 'Xush kelibsiz!'), h('p.uy-hero__iz', kirgan ? 'Bugungi o‘quv yo‘lingiz tayyor' : 'Milliy sertifikat, 29 fan, kurslar va o‘yinlar')),
+      h(
+        'div.uy-hero__salom',
+        h('small', kirgan ? 'Xush kelibsiz' : 'Doyse — huquq ta’lim platformasi'),
+        h('h1#uy-nom', kirgan ? salom : 'Huquqni tartib bilan o‘rganing'),
+        h('p.uy-hero__iz', kirgan ? 'Bugungi o‘quv yo‘lingiz tayyor' : `Milliy sertifikat, ${fanSoni} ta fan, kurslar va o‘yinlar — bitta hisobda`),
+        // U10 (13.12): mehmonga bitta blok, bitta tugma
+        !kirgan && h('a.btn.btn--sariq.uy-hero__tug', { href: '/kirish' }, 'Bepul boshlash'),
+      ),
       kun != null ? h('a.uy-hero__vid', { href: '/sertifikat' }, h('span', 'Imtihongacha'), h('strong', son(kun) + ' kun')) : null,
-      // Q10 (12.12): rasm kichik, ustida matn yo'q
-      h('img.uy-hero__rasm', { src: '/rasm/kampus/auditoriya.webp', alt: '', width: 160, height: 110, decoding: 'async' }),
+      // Q10 (12.12): rasm kichik, ustida matn yo'q; U9 (13.12): ma'noli rasm — talabalar test ishlayapti
+      h('img.uy-hero__rasm', { src: '/rasm/muqova/b-aplus.webp', alt: '', width: 160, height: 110, decoding: 'async' }),
     ),
     h('div.uy-hero__kartalar', rasmKartalar(kartalar, { nom: 'Tezkor kirish' })),
     h('div.uy-hero__kichik', rasmKartalar(kartalar.slice(0, 8), { kichik: true, nom: 'Tezkor kirish' })),
@@ -83,65 +89,62 @@ export default async function bosh() {
   return {
     title: '',
     desc: "Huquq milliy sertifikatiga tayyorlov, 29 ta yuridik fan, kurslar, darslar va o'yinlar — Doyse.",
+    // U14/U15 (13.12): kompyuterda ikki ustun (asosiy + yon), telefonda bitta tartib: yo'l, bo'limlar, davom, kitoblar, kanal, do'stlar
     node: h(
       'div.sahifa.uy',
-      hero, // 12.12 13:09 (Sultan): kampus foni + rasmli kartalar qatori va Vidjetlar bosh sahifada qoladi (my.gov kabi)
-      // Q28 (12.12): telefonda header — faqat logo, coin, avatar; qidiruv shu yerda (lupa headerdan chiqdi)
+      hero,
       h(
-        'form.uy-qid.uy-qid--tel',
-        { role: 'search', action: '/qidiruv', onsubmit: e => (e.preventDefault(), (location.href = '/qidiruv?q=' + encodeURIComponent(e.target.q.value.trim()))) },
-        ikon('qidiruv', { o: 20 }),
-        h('input', { name: 'q', type: 'search', placeholder: 'Fan, qonun, o‘yin qidiring', 'aria-label': 'Qidiruv', enterkeyhint: 'search' }),
+        'div.uy-asos',
+        // Q28 (12.12): telefonda qidiruv shu yerda
+        h(
+          'form.uy-qid.uy-qid--tel',
+          { role: 'search', action: '/qidiruv', onsubmit: e => (e.preventDefault(), (location.href = '/qidiruv?q=' + encodeURIComponent(e.target.q.value.trim()))) },
+          ikon('qidiruv', { o: 20 }),
+          h('input', { name: 'q', type: 'search', placeholder: 'Fan, qonun, o‘yin qidiring', 'aria-label': 'Qidiruv', enterkeyhint: 'search' }),
+        ),
+        kirgan && oquvYoli(),
+        kirgan && h('div.uy-tel-progress', progressKarta()),
+        // U1 (13.12): telefonda tabda yo'q bo'limlar (O'yinlar, Kurslar, Studiya) — 3 ta katta karta; mehmonga hammasi
+        h('section.uy-bolim', { 'aria-labelledby': 'uy-bol' }, sekSarlavha("Bo'limlar", { id: 'uy-bol' }), h('div.bk-tor', { class: kirgan ? 'bk-tor--3' : '' }, ...BOLIMLAR.filter(b => !kirgan || UCHTA.includes(b.id)).map(bolimKarta))),
+        kirgan && bugunKarta(ish, kun),
+        kirgan && faollikLenta(),
+        ommabop.length ? h('section.uy-omm', { 'aria-labelledby': 'uy-omm' }, sekSarlavha('Ommabop', { barchasi: '/qidiruv', id: 'uy-omm' }), h('div.omq-tor', { role: 'list', 'aria-labelledby': 'uy-omm' }, ...ommabop.map(x => h('div', { role: 'listitem' }, ommabopQator(x))))) : null,
+        !kirgan && reytingBanner(st),
       ),
-      kirgan && oquvYoli(), // Q15 (12.12): o'quv yo'li — Bosh sahifa markazida
-      kirgan && progressKarta(), // Q27: 4 ta halqa — Bugun · Seriya · Coin · Reyting (vidjetlar o'rniga)
-      kirgan && bugunKarta(ish, kun), // P35 (B): telefonda yashirin
-      !kirgan && mehmonTaklif(fanSoni),
-      kitobMuqovalar(), // Q26: kitoblar — muqovalar qatori, matnsiz
-      kanalBlok(), // Q34 + Q35: ustoz yuzi va kanalning oxirgi 3 posti
-      poygaBanner(shop?.season),
-      // P37 + P37b (12.12): «Bo'limlar» bloki olib tashlandi (tablarda bor) — o'rnida jonli faollik lentasi
-      kirgan ? faollikLenta() : [sekSarlavha("Bo'limlar", { id: 'uy-bol' }), h('div.bk-tor', ...BOLIMLAR.map(bolimKarta))],
-      sekSarlavha('Ommabop', { barchasi: '/qidiruv', id: 'uy-omm' }),
-      h('div.omq-tor', { role: 'list', 'aria-labelledby': 'uy-omm' }, ...ommabop.map(x => h('div', { role: 'listitem' }, ommabopQator(x)))),
-      !kirgan && reytingBanner(st),
+      h(
+        'aside.uy-yon',
+        { 'aria-label': 'Qo‘shimcha' },
+        kirgan && h('div.uy-kom-progress', progressKarta()),
+        kitobMuqovalar(), // Q26
+        kanalBlok(), // Q34 + Q35 (13.12: qisqa lenta)
+        poygaBanner(shop?.season),
+      ),
     ),
   };
 }
 
 /** Ommabop amallar (my.gov «Ommabop xizmatlar»): eng ko'p ishlatiladigan 6 ta. Foydalanish soni — server bersa ko'rsatiladi. */
 const OMMABOP = [
-  // P40 (12.12): belgilar bo'lim rangida
-  { nom: 'Kunlik test — 10 savol', url: '/sertifikat/kunlik', ikonka: 'sertifikat', vaqt: '10 daq', rang: '#C99400' },
-  { nom: 'Xatolar ustida ishlash', url: '/sertifikat/aqlli', ikonka: 'xato', vaqt: '15 daq', rang: '#C99400' },
-  { nom: 'Sinov imtihoni', url: '/sertifikat/sinov', ikonka: 'vazifa', vaqt: '3 soat', rang: '#C99400' },
-  { nom: "Jonli o'yinga kirish (kod)", url: '/kod', ikonka: 'qr', vaqt: '1 daq', rang: '#0E7C66' },
-  { nom: 'AI ustozga savol', url: '/chat/ai', ikonka: 'uchqun', vaqt: '1 daq', rang: '#D53F8C' },
-  { nom: 'Dars yaratish (Studiya)', url: '/studiya', ikonka: 'studiya', vaqt: '5 daq', rang: '#C62828' },
+  // P40 (12.12): belgilar bo'lim rangida; U16 (13.12): vaqt o'rniga bir qator izoh; U5: Kod — headerda va Darsda
+  { nom: 'Kunlik test — 10 savol', url: '/sertifikat/kunlik', ikonka: 'sertifikat', izoh: 'Har kuni yangi savollar', rang: '#C99400' },
+  { nom: 'Xatolar ustida ishlash', url: '/sertifikat/aqlli', ikonka: 'xato', izoh: 'Xato qilgan savollaringiz qayta', rang: '#C99400' },
+  { nom: 'Sinov imtihoni', url: '/sertifikat/sinov', ikonka: 'vazifa', izoh: 'Haqiqiy imtihon kabi', rang: '#C99400' },
+  { nom: 'AI ustozga savol', url: '/chat/ai', ikonka: 'uchqun', izoh: 'Huquqiy savolga tez javob', rang: '#D53F8C' },
+  { nom: 'Do‘stni duelga chaqirish', url: '/duel', ikonka: 'kubok', izoh: 'Bir xil savollar, kim tezroq', rang: '#2F6FDB' },
+  { nom: 'Dars yaratish (Studiya)', url: '/studiya', ikonka: 'studiya', izoh: 'O‘yin va dars bir necha daqiqada', rang: '#C62828' },
 ];
+/** U1: kirgan foydalanuvchiga Bo'limlar — faqat pastki tablarda yo'qlari. */
+const UCHTA = ['oyinlar', 'kurslar', 'studiya'];
 
-/** Mehmon: qisqa taklif — kirish tugmasi. */
-function mehmonTaklif(fanSoni) {
-  return h(
-    'section.uy-taklif',
-    h('div', h('strong', 'Huquqni tartib bilan o‘rganing'), h('span', `Milliy sertifikat, ${fanSoni} ta fan, kurslar va o‘yinlar — bitta hisobda.`)),
-    h('a.btn.btn--sariq', { href: '/kirish' }, 'Bepul boshlash'),
-  );
-}
-
-/** my.gov reyting banneri: chapda logo, o'ngda to'q fon + katta raqam (faqat bazadagi haqiqiy son). */
+/** U17 (13.12): mehmonga oq karta — bazadagi haqiqiy foydalanuvchilar soni. */
 function reytingBanner(st) {
   const n = st.n?.talaba;
   if (!n) return null;
   return h(
-    'a.uy-rk',
-    { href: '/sertifikat' },
-    h('span.uy-rk__chap', logo(56), h('span', 'doyse', h('span.logo__uz', '.uz'))),
-    h(
-      'span.uy-rk__ong',
-      h('span.uy-rk__matn', h('small', 'MILLIY SERTIFIKAT / ' + new Date().getFullYear()), h('strong', 'Doyse bilan tayyorlanayotganlar'), h('span', 'Siz ham qo‘shiling — kunlik reja bepul')),
-      h('span.uy-rk__son', son(n), h('em', 'kishi')),
-    ),
+    'a.uy-rk.karta',
+    { href: '/kirish' },
+    h('span.uy-rk__matn', h('strong', 'Doyse bilan tayyorlanayotganlar'), h('span', 'Siz ham qo‘shiling — kunlik reja bepul')),
+    h('span.uy-rk__son', son(n), h('em', 'kishi')),
   );
 }
 
@@ -162,7 +165,7 @@ function bolimKarta(b) {
 async function bugungiIsh() {
   const [gt, ap] = await Promise.all([api('web.gt.my', { token: S.token }), api('web.aplus', { token: S.token, x: 'dars.extra' })]);
   const L = [
-    ...(gt.list || []).filter(t => t.best == null).map(t => ({ nom: t.title, url: vazifaUrl(t.gid), n: t.n, muddat: t.until, guruh: t.cls })),
+    ...(gt.list || []).filter(t => t.best == null && !t.mine).map(t => ({ nom: t.title, url: vazifaUrl(t.gid), n: t.n, muddat: t.until, guruh: t.cls })),
     ...(ap.tasks || []).filter(t => !t.done).map(t => ({ nom: t.title, url: '/dars', n: t.question_count, muddat: t.due_at && Date.parse(t.due_at), guruh: 'A+ guruh' })),
   ].sort((a, b) => (a.muddat || 9e15) - (b.muddat || 9e15));
   return { vazifa: L[0] || null, qolgan: Math.max(0, L.length - 1) };
@@ -178,7 +181,7 @@ function bugunKarta(ish, kun) {
         h('small', 'BUGUNGI ISHINGIZ'),
         h('h2', v.nom),
         h('p.bugun__iz', [v.guruh, v.n && v.n + ' savol', v.muddat && sana(v.muddat) + ' gacha'].filter(Boolean).join(' · ')),
-        h('div.bugun__tug', h('a.btn.btn--sariq', { href: v.url }, ikon('strelka', { o: 18 }), 'Davom ettirish'), ish.qolgan > 0 && h('a.btn.btn--oq', { href: '/kabinet/vazifalar' }, `Yana ${ish.qolgan} ta vazifa`)),
+        h('div.bugun__tug', h('a.btn.btn--sariq', { href: v.url }, ikon('strelka', { o: 18 }), 'Davom etish'), ish.qolgan > 0 && h('a.btn.btn--oq', { href: '/kabinet/vazifalar' }, `Yana ${ish.qolgan} ta vazifa`)),
       ]
     : [
         h('small', 'BUGUNGI ISHINGIZ'),
@@ -250,10 +253,8 @@ function faollikLenta() {
   api('ij.people', { stok: S.stok })
     .then(r => {
       const L = lentaTozala(r.ok ? r.lenta || [] : []);
-      if (!L.length)
-        return joy.replaceChildren(
-          h('div.uy-lenta__bosh', h('p', 'Guruhdoshlaringiz test ishlasa yoki o‘ynasa — shu yerda ko‘rinadi.'), h('a.btn.btn--oq.btn--kichik', { href: '/chat?k=odamlar' }, 'Odam topish')),
-        );
+      // U40 (13.12): bo'sh bo'lsa Bosh sahifada ko'rinmaydi (bo'sh holat — Chat > Do'stlar ichida)
+      if (!L.length) return blok.remove();
       joy.replaceChildren(
         ...L.map(x =>
           h(
@@ -269,8 +270,9 @@ function faollikLenta() {
         ),
       );
     })
-    .catch(() => joy.replaceChildren());
-  return [sekSarlavha('Do‘stlar faolligi', { barchasi: '/chat?k=lenta', id: 'uy-len' }), joy];
+    .catch(() => blok.remove());
+  const blok = h('section.uy-dost', sekSarlavha('Do‘stlar faolligi', { barchasi: '/chat?k=lenta', id: 'uy-len' }), joy);
+  return blok;
 }
 
 /** Q15 (12.12): bugungi o'quv yo'li — 5 bekat; bajarilgani ✓, keyingisi sariq va «Boshlash» tugmali. */
@@ -309,7 +311,7 @@ function oquvYoli() {
         ),
       ),
     ),
-    keyingi >= 0 ? h('a.btn.btn--sariq.uy-yol__tug', { href: YOL[keyingi].url, onclick: () => belgila(YOL[keyingi].id) }, ikon('strelka', { o: 18 }), YOL[keyingi].nom + ' — boshlash') : h('p.uy-yol__tamom', 'Bugungi yo‘l tugadi. Zo‘r!'),
+    keyingi >= 0 ? h('a.btn.btn--sariq.uy-yol__tug', { href: YOL[keyingi].url, onclick: () => belgila(YOL[keyingi].id) }, ikon('strelka', { o: 18 }), 'Boshlash: ' + YOL[keyingi].nom) : h('p.uy-yol__tamom', 'Bugungi yo‘l tugadi. Zo‘r!'),
   );
 }
 
@@ -322,15 +324,13 @@ function progressKarta() {
   const dt = S.uy?.dt || {};
   const n = dt.n || 10;
   const qildi = Math.min(dt.answered || 0, n);
-  const t = S.tanga || 0;
-  const tq = t >= 1e6 ? (Math.floor(t / 1e5) / 10 + ' mln').replace('.', ',') : t >= 1e4 ? Math.floor(t / 1e3) + ' ming' : son(t);
   return h(
     'section.karta.uy-progress',
     { 'aria-label': 'Mening progressim' },
     halqa('Bugun', qildi + '/' + n, qildi / n, '/sertifikat/kunlik', '#0E7C66'),
     halqa('Seriya', son(S.seriya || 0) + ' kun', (S.seriya || 0) / 7, '/kabinet', '#F97316'),
-    halqa('Coin', tq, 1, '/coin', '#C99400'),
-    halqa('Reyting', S.orin ? S.orin + '-o‘rin' : '—', S.orin ? Math.max(0.1, 1 - Math.min(S.orin, 100) / 100) : 0, '/kabinet/natijalar', '#6B3FA0'),
+    halqa('To‘g‘ri', S.aniq == null ? '—' : S.aniq + '%', (S.aniq || 0) / 100, '/kabinet/natijalar', '#C99400'),
+    halqa('Reyting', S.orin ? S.orin + '-o‘rin' : 'Test ishlang', S.orin ? Math.max(0.1, 1 - Math.min(S.orin, 100) / 100) : 0, '/kabinet/natijalar', '#6B3FA0'),
   );
 }
 

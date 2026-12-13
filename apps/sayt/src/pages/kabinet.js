@@ -23,9 +23,9 @@ const NAT_TAB = [
 
 export default async function kabinet({ p = {}, query }) {
   const b = KABINET.find(k => k.id === (p.bolim || '')) || KABINET[0];
-  const nom = b.id ? b.nom : 'Shaxsiy kabinet';
-  const yol = [{ nom: 'Bosh', url: '/' }, ...(b.id ? [{ nom: 'Shaxsiy kabinet', url: '/kabinet' }] : [])];
-  if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), kirishKerak('Shaxsiy kabinet')) };
+  const nom = b.id ? b.nom : 'Profil';
+  const yol = [{ nom: 'Bosh', url: '/' }, ...(b.id ? [{ nom: 'Profil', url: '/kabinet' }] : [])];
+  if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), kirishKerak('Profil')) };
   let ichi;
   try {
     ichi = await (QISM[b.id] || QISM[''])(query);
@@ -35,7 +35,7 @@ export default async function kabinet({ p = {}, query }) {
   }
   const menyu = h(
     'nav.coin-menyu.karta',
-    { 'aria-label': 'Kabinet bo‘limlari' },
+    { 'aria-label': 'Profil bo‘limlari' },
     ...KABINET.map(k =>
       h('a.band', { href: kabUrl(k), class: k.id === b.id ? 'faol' : '', 'aria-current': k.id === b.id ? 'page' : null }, h('span.band__ik', ikon(k.ikon, { o: 20 })), h('span.band__nom', k.nom)),
     ),
@@ -57,10 +57,11 @@ async function karta() {
     h(
       'ul.talaba-karta__son',
       h('li', ikon('olov', { o: 18 }), h('strong', son(S.seriya || 0)), h('span.kichik', 'kun seriya')),
-      h('li', h('a', { href: '/coin', style: 'display:contents' }, tangaBelgi(18), h('strong', son(S.tanga || 0)), h('span.kichik', 'coin'))),
+      // U33 (13.12): coin tepada bor — o'rniga to'g'ri javob foizi
+      h('li', ikon('tasdiq', { o: 18 }), h('strong', S.aniq == null ? '—' : S.aniq + '%'), h('span.kichik', "to'g'ri javob")),
       h('li', ikon('yulduz', { o: 18 }), h('strong', son(S.xp || 0)), h('span.kichik', 'tajriba')),
       // P85: adashgan "0" o'rniga doim 4-karta — reyting o'rni
-      h('li', h('a', { href: '/kabinet/natijalar?t=reyting', style: 'display:contents' }, ikon('kubok', { o: 18 }), h('strong', S.orin ? '#' + son(S.orin) : '—'), h('span.kichik', "Reyting o'rni"))),
+      h('li', h('a', { href: '/kabinet/natijalar?t=reyting', style: 'display:contents' }, ikon('kubok', { o: 18 }), h('strong', S.orin ? son(S.orin) + '-o\u2018rin' : 'Test ishlang'), h('span.kichik', "Reyting o'rni"))),
     ),
   );
 }
@@ -88,7 +89,7 @@ const QISM = {
     if (vaz?.classList?.contains('ruyxat')) [...vaz.children].slice(3).forEach(x => x.remove());
     return h(
       'div',
-      h('section.blok.faqat-tel', h('h2.h3', 'Kabinet bo‘limlari'), h('div.ruyxat', ...KABINET.slice(1).map(k => qator({ url: kabUrl(k), nom: k.nom, ikonka: k.ikon })))),
+      h('section.blok.faqat-tel', h('h2.h3', 'Profil bo‘limlari'), h('div.ruyxat', ...KABINET.slice(1).map(k => qator({ url: kabUrl(k), nom: k.nom, ikonka: k.ikon })))),
       h(
         'section.karta.blok',
         h('h2.h3', 'Bugungi maqsad'),
@@ -96,7 +97,7 @@ const QISM = {
         // P86: maqsaddan oshsa — "bajarildi" + maqsadni oshirish
         bugun >= maqsad ? h('p.kichik.maqsad-ok', `Maqsad bajarildi ✓ · ${bugun} / ${maqsad} savol`) : h('p.kichik', `${bugun} / ${maqsad} savol`),
         bugun < maqsad
-          ? tugma('Mashqni davom ettirish', { href: '/sertifikat', kichik: true })
+          ? tugma('Davom etish', { href: '/sertifikat', kichik: true })
           : tugma(`Maqsadni ${maqsad + 10} ga oshirish`, {
               tur: 'oq',
               kichik: true,
@@ -107,17 +108,7 @@ const QISM = {
             }),
       ),
       blok('Yaqin vazifalar', { id: 'k-vaz', barchasi: '/dars' }, vaz || bosh({ ikonka: 'vazifa', nom: "Vazifa yo'q" })),
-      blok(
-        'Mening',
-        { id: 'k-men' },
-        h(
-          'div.ruyxat',
-          qator({ url: '/fanlar', nom: 'Mening fanlarim', ikonka: 'fanlar' }),
-          qator({ url: '/dars', nom: 'Mening guruhlarim', ikonka: 'dars' }),
-          qator({ url: '/studiya?tab=mening', nom: 'Yaratganlarim', ikonka: 'studiya' }),
-          qator({ url: '/ustoz', nom: 'Ustoz kabineti', ikonka: 'ustoz', izoh: !S.ustoz && S.rol !== 'admin' ? 'Faqat ustozlar uchun' : 'Guruhlar, topshiriqlar, jonli dars', qulf: !S.ustoz && S.rol !== 'admin' }),
-        ),
-      ),
+      // U32 (13.12): «Mening fanlarim/guruhlarim/Yaratganlarim» Fanlar, Dars, Studiyada bor — bu yerdan olib tashlandi
     );
   },
   // Natijalar (G17): Yutuqlar · Statistika · Reyting

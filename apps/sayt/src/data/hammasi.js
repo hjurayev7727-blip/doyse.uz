@@ -61,7 +61,7 @@ export const KATALOG = [
   {
     nom: 'Studiya',
     L: [
-      ['Dars generatori (10 format)', '/studiya#st-gen', 'uchqun'],
+      ['Dars generatori (10 format)', '/studiya?tur=dars#st-gen', 'uchqun'],
       ['Jonli o‘yin yaratish', '/studiya?tur=jonli', 'oyinlar'],
       ['Jonli ma’ruza', '/studiya?format=maruza#st-gen', 'kurslar'],
       ['Tayyor qoliplar', '/studiya#st-qol', 'dars'],
@@ -72,7 +72,7 @@ export const KATALOG = [
   {
     nom: 'Shaxsiy',
     L: [
-      ['Shaxsiy kabinet', '/kabinet', 'profil'],
+      ['Profil', '/kabinet', 'profil'],
       ['Hamyon: coin, do‘kon, bozor, auksion', '/coin', 'tanga'],
       ['Vazifalar', '/kabinet/vazifalar', 'vazifa'],
       ['Bildirishnomalar', '/kabinet/bildirishnomalar', 'qongiroq'],

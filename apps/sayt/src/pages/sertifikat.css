@@ -334,7 +334,7 @@
 .qv {
   border: 0;
   padding: var(--s5);
-  border-radius: 24px;
+  border-radius: var(--r);
   width: min(460px, calc(100vw - 24px));
   background: var(--yuza);
   color: var(--matn);

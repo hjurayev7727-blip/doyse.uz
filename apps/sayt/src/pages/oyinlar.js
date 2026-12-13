@@ -13,11 +13,11 @@ import { ikon } from '../ui/ikon.js';
 import { mavzuOyna, mavzuOyinlari } from './mavzu-tanlov.js';
 import { ozlashFoiz } from '../core/ozlash.js';
 
-const TUR = { yakka: 'Yakka', sinf: 'Sinf bilan', ikkalasi: 'Yakka · Sinf', dost: "Do'st bilan" };
 
 // S31 (12.12): faqat har fanda ishlaydigan o'yinlar ko'rsatiladi. Anagramma/So'z top (atamalar faqat 2 fanda) va
 // Tartibla (faqat bitta fanda ma'lumot bor) — ma'lumot hamma fanga yetguncha yashirin; to'g'ridan-to'g'ri havola ishlaydi.
 const rekord = k => Number(localStorage.getItem('dy_rek_' + k) || 0);
+const yangimi = o => o.qoshildi && Date.now() - Date.parse(o.qoshildi) < 14 * 864e5;
 const YASHIRIN = new Set(['ana', 'hang', 'ord']);
 const ISHLAYDI = MEXANIKA.filter(o => !YASHIRIN.has(o.id));
 
@@ -32,7 +32,8 @@ function oyinKarta(o) {
       onclick: mex && kirganmi() ? e => (e.preventDefault(), mavzuTanla(o)) : null,
     },
     h('span.oyin-karta__rasm', o.rasm ? h('img', { src: o.rasm, alt: '', loading: 'lazy', width: 320, height: 200 }) : ikon(o.ikonka || 'oyinlar', { o: 36 })),
-    h('span.oyin-karta__matn', h('strong', o.nom), h('span.kichik.oyin-karta__bir', o.tavsif), mex ? h('span.belgi', { class: rek ? '' : 'belgi--yangi' }, rek ? 'Rekord: ' + rek : 'Yangi') : h('span.belgi', TUR[o.tur] || '')),
+    // U28 (13.12): rasm + nom (tavsif yo'q); rekord bo'lsa — rekord; U27: «Yangi» faqat qo'shilganiga 14 kun bo'lmagan o'yinda
+    h('span.oyin-karta__matn', h('strong', o.nom), rek ? h('span.belgi', 'Rekord: ' + rek) : yangimi(o) ? h('span.belgi.belgi--yangi', 'Yangi') : null),
   );
 }
 
@@ -60,12 +61,12 @@ export default async function oyinlar({ p = {}, query }) {
   };
   chiz();
   const TAB = [
-    { id: 'sinf', nom: 'Sinf bilan' },
     { id: 'yakka', nom: 'Yakka' },
+    { id: 'sinf', nom: 'Sinf bilan' },
     { id: 'musobaqa', nom: 'Musobaqa' },
     { id: 'mavzu', nom: 'Mavzu' },
   ];
-  let tab = TAB.some(t => t.id === query?.get('t')) ? query.get('t') : 'sinf';
+  let tab = TAB.some(t => t.id === query?.get('t')) ? query.get('t') : 'yakka'; // U26 (13.12): ochilganda — Yakka
   const ichi = h('div');
   const mavzuT = mavzuBoyicha(r.fans || [], o.list || [], query);
   const tabNav = h('nav.ichki-tab', { 'aria-label': "O'yin turlari" });

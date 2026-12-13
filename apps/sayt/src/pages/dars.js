@@ -6,6 +6,7 @@ import { songgiQosh } from '../core/malumot.js';
 import { api } from '../core/api.js';
 import { blok, qator, kirishKerak, bosh, tugma, bolimBosh } from '../ui/komponent.js';
 import { kodTugma } from './kod.js';
+import { vazifaUrl } from './dosye.js';
 import GIPER from '../data/sert-giper.json';
 import './dars.css';
 
@@ -13,29 +14,60 @@ const TABLAR = [
   { id: '', nom: 'Bugun' },
   { id: 'notes', nom: 'Notes' },
   { id: 'reyting', nom: 'Reyting' },
-  { id: 'guruh', nom: 'Guruh' },
+  // U23 (13.12): «Guruh» tabi olib tashlandi — pastdagi «Guruhlarim» ro'yxatidan ochiladi
 ];
 
 // S41 (12.12): 3 ta katta plitka olib tashlandi — Bugun kartasi, kod maydoni va vazifalar to'g'ridan-to'g'ri sahifada.
 const HAFTA = ['Du', 'Se', 'Ch', 'Pa', 'Ju', 'Sh', 'Ya'];
 
-/** S43 (12.12): Du–Ya hafta tasmasi — har kunda vazifa muddati / dars belgisi; bugun ajratilgan. */
+/** S43 + U22 (13.12): Du–Ya hafta tasmasi — kun ostida belgi; bosilsa o'sha kun ro'yxati. Hafta bo'sh bo'lsa ko'rinmaydi. */
 function haftaTasma(vazifalar, bugunDars) {
   const d0 = new Date();
   const dush = new Date(d0.getFullYear(), d0.getMonth(), d0.getDate() - ((d0.getDay() + 6) % 7));
-  const kunlar = HAFTA.map((n, i) => {
+  const K = HAFTA.map((n, i) => {
     const d = new Date(dush.getFullYear(), dush.getMonth(), dush.getDate() + i);
     const ertasi = d.getTime() + 864e5;
-    const v = vazifalar.filter(t => t.until >= d.getTime() && t.until < ertasi).length;
     const bugun = d.toDateString() === d0.toDateString();
-    return h('li', { class: [bugun ? 'bugun' : '', d < d0 && !bugun ? 'otgan' : ''].join(' ') }, h('span', n), h('strong', String(d.getDate())), h('span.dars-hafta__nuqta', bugun && bugunDars ? h('i.dars') : null, v ? h('i.vaz', { title: v + ' ta vazifa muddati' }) : null));
+    return { n, d, bugun, dars: bugun && bugunDars, V: vazifalar.filter(t => t.until >= d.getTime() && t.until < ertasi) };
   });
-  return h('section.karta.dars-hafta', { 'aria-label': 'Shu hafta' }, h('ol', kunlar), h('p.kichik', h('i.dars'), ' dars · ', h('i.vaz'), ' vazifa muddati'));
+  if (!K.some(k => k.dars || k.V.length)) return null;
+  const ruyxat = h('div.dars-hafta__ruyxat');
+  const ochi = k => {
+    ruyxat.replaceChildren(
+      ...(k.dars ? [qator({ url: '/dars', nom: 'Bugungi dars', ikonka: 'dars', rang: '#0E7C66' })] : []),
+      ...k.V.map(t => qator({ url: t.mine ? '/dars' : vazifaUrl(t.gid), nom: t.title, izoh: (t.mine ? 'Siz bergan · ' : '') + 'muddat ' + sana(t.until), ikonka: 'vazifa' })),
+    );
+    ruyxat.hidden = !ruyxat.childElementCount;
+  };
+  const kunlar = K.map(k =>
+    h(
+      'li',
+      { class: [k.bugun ? 'bugun' : '', k.d < d0 && !k.bugun ? 'otgan' : ''].join(' ') },
+      h(
+        'button',
+        { type: 'button', disabled: !(k.dars || k.V.length), 'aria-label': `${k.n} ${k.d.getDate()}: ${k.V.length} ta vazifa`, onclick: e => (e.currentTarget.closest('ol').querySelectorAll('button').forEach(b => b.classList.remove('tanlangan')), e.currentTarget.classList.add('tanlangan'), ochi(k)) },
+        h('span', k.n),
+        h('strong', String(k.d.getDate())),
+        h('span.dars-hafta__nuqta', k.dars ? h('i.dars') : null, k.V.length ? h('i.vaz') : null),
+      ),
+    ),
+  );
+  ruyxat.hidden = true;
+  return h('section.karta.dars-hafta', { 'aria-label': 'Shu hafta' }, h('ol', kunlar), ruyxat);
 }
 
 /** S52 (12.12): vazifa kartasi — ustoz, savollar soni, muddat (1 kun qolsa qizil). */
 export function vazifaKarta(t, url) {
   const qoldi = (t.until - Date.now()) / 864e5;
+  // U24 (13.12): o'zingiz bergan topshiriq — «Siz bergan · guruh · N bajardi»
+  if (t.mine)
+    return h(
+      'a.karta.vz-karta.vz-karta--mening',
+      { href: '/dars?rol=ustoz' },
+      h('span.vz-karta__bosh', h('strong', t.title), h('span.belgi', 'Siz bergan')),
+      h('span.kichik', [t.cls, (t.done || 0) + ' kishi bajardi'].filter(Boolean).join(' · ')),
+      h('span.vz-karta__muddat', qoldi <= 0 ? 'Muddat o‘tdi' : 'Muddat: ' + sana(t.until)),
+    );
   return h(
     'a.karta.vz-karta',
     { href: url, class: qoldi <= 1 ? 'yaqin' : '' },
@@ -65,10 +97,11 @@ export default async function dars({ p, query }) {
   if (rol === 'oquvchi' && !oquvchimi && ustozmi) rol = 'ustoz';
   const rolTanla =
     ustozmi && oquvchimi
-      ? h(
-          'nav.ichki-tab.dars-rol',
-          { 'aria-label': 'Rol' },
-          [['oquvchi', "O'quvchi"], ['ustoz', 'Ustoz']].map(([id, n]) => h('a', { href: '/dars?rol=' + id, class: id === rol ? 'faol' : '', 'aria-current': id === rol ? 'page' : null, onclick: () => localStorage.setItem('dy_dars_rol', id) }, n)),
+      ? // U8 (13.12): ikkinchi tab qatori o'rniga bitta kichik almashtirish havolasi
+        h(
+          'p.dars-rol',
+          h('span.kichik', rol === 'ustoz' ? 'Ustoz sifatida' : 'O‘quvchi sifatida'),
+          h('a.btn.btn--oq.btn--kichik', { href: '/dars?rol=' + (rol === 'ustoz' ? 'oquvchi' : 'ustoz'), onclick: () => localStorage.setItem('dy_dars_rol', rol === 'ustoz' ? 'oquvchi' : 'ustoz') }, rol === 'ustoz' ? 'O‘quvchi sahifasi' : 'Ustoz sahifasi'),
         )
       : null;
 
@@ -81,7 +114,7 @@ export default async function dars({ p, query }) {
 
   // S44 (12.12): barcha guruhlarim bitta joyda — A+ va Doyse, o'quvchi yoki ustoz sifatida
   const guruhlarim = [
-    ...(aplus?.student?.group?.name ? [qator({ url: '/dars', nom: aplus.student.group.name, izoh: 'A+ Huquq · o‘quvchi', ikonka: 'odamlar', rang: '#0E7C66' })] : []),
+    ...(aplus?.student?.group?.name ? [qator({ url: '/dars/guruh', nom: aplus.student.group.name, izoh: 'A+ Huquq · o‘quvchi', ikonka: 'odamlar', rang: '#0E7C66' })] : []),
     ...sinflar.map(c => qator({ url: '/dars', nom: c.nom, izoh: [c.ustoz, 'o‘quvchi'].filter(Boolean).join(' · '), ikonka: 'odamlar' })),
     ...ustozG.map(g => qator({ url: '/ustoz/aplus/' + g.id, nom: g.name, izoh: 'A+ Huquq · ustoz', ikonka: 'ustoz', rang: '#0E7C66' })),
   ];
@@ -89,7 +122,7 @@ export default async function dars({ p, query }) {
   let ichi;
   let kodJoyda = false;
   if (!kirganmi()) {
-    ichi = [kirishKerak('Guruh darslari va topshiriqlar'), guruhsiz(ap.join)];
+    ichi = [kirishKerak('Guruh darslari va topshiriqlar'), guruhsiz(ap.join, true)];
   } else if (rol === 'ustoz') {
     // S57 (12.12): «Darslarim» — bir bosishda doskada boshlash; S44/S45: guruh sahifasi Dars ichida
     ichi = [
@@ -138,32 +171,19 @@ export default async function dars({ p, query }) {
   };
 }
 
-/** M17: guruhsiz yoki mehmon — qanday ishlaydi (3 qadam), ochiq guruhlar, bepul sinab ko'rish. Yozilish — /dars/yozilish (Payme yoki chek). */
-function guruhsiz(join) {
+/** M17 + U25 (13.12): guruhsiz yoki mehmon — qadamlar bir qatorda, ochiq guruhlar; mehmonga «Bepul sinab ko'rish» yo'q (kirish yetarli). */
+function guruhsiz(join, mehmon = false) {
   const ochiq = join?.status === 'open' ? join.groups || [] : [];
   const yozil = '/dars/yozilish';
   return [
-    blok(
-      'Qanday ishlaydi',
-      { id: 'd-q' },
-      h(
-        'ol.dars-qadam',
-        h('li', h('strong', 'Guruhni tanlang'), h('span.kichik', 'A+ sertifikat guruhi, repetitor yoki seminar.')),
-        h('li', h('strong', "Yoziling — ustoz tasdiqlaydi"), h('span.kichik', "Ariza va to'lov cheki yuboriladi, ustoz qabul qiladi.")),
-        h('li', h('strong', 'Har kuni dars va topshiriq'), h('span.kichik', 'Material, test, kazus va reyting — shu bo‘limda.')),
-      ),
-    ),
+    h('p.dars-qadam-qator.kichik', 'Guruhni tanlang → yoziling, ustoz tasdiqlaydi → har kuni dars va topshiriq.'),
     blok(
       'Ochiq guruhlar',
-      { id: 'd-och', izoh: join?.status === 'pending' ? 'Arizangiz ko‘rib chiqilmoqda' : 'Yozilish ochiq bo‘lgan guruhlar' },
+      { id: 'd-och', izoh: join?.status === 'pending' ? 'Arizangiz ko‘rib chiqilmoqda' : null },
       ochiq.length
         ? h('div.ruyxat', ...ochiq.map(g => qator({ url: yozil + '?g=' + g.id, nom: g.name, izoh: [g.teacher_name, g.members && g.members + ' a’zo'].filter(Boolean).join(' · '), ikonka: 'odamlar', rang: '#0E7C66' })))
         : h('div.karta.qator-amal', h('p', "Guruhlar ro'yxati va yozilish shartlari."), tugma("Guruhlarni ko'rish", { href: yozil, ikonka: 'odamlar' })),
     ),
-    blok(
-      "Bepul sinab ko'rish",
-      { id: 'd-sin' },
-      h('div.karta.qator-amal', h('p', 'Guruhga yozilmasdan: kunlik test va Blits — bepul tarifda har kuni.'), tugma("Sinab ko'rish", { tur: 'oq', href: '/mashq/bugun' })),
-    ),
+    mehmon ? null : blok("Bepul sinab ko'rish", { id: 'd-sin' }, h('div.karta.qator-amal', h('p', 'Guruhga yozilmasdan: kunlik test — har kuni bepul.'), tugma('Boshlash', { tur: 'oq', href: '/sertifikat/kunlik' }))),
   ];
 }

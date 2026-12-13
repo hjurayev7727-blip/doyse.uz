@@ -6,7 +6,7 @@ import { h, son, mount } from '../core/dom.js';
 import { apiGet } from '../core/api.js';
 import { kirganmi } from '../core/sessiya.js';
 import { fanlar, songgiQosh } from '../core/malumot.js';
-import { sarlavha, blok, qator, xato, bosh, kirishKerak, tugma, chiplar } from '../ui/komponent.js';
+import { sarlavha, blok, xato, bosh, kirishKerak, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { bor } from '../core/router.js';
 import { muqova } from './fanlar.js';
@@ -16,12 +16,14 @@ import { ozlashFoiz } from '../core/ozlash.js';
 
 // P66–P70 (12.12, Sultan): Notes tabi va mavzudagi «O'qish» yo'q; Mashq/O'yin alohida tab emas —
 // mavzu bosilganda o'yin tanlash oynasi (barcha o'yin turlari + mavzuning hamma savollari bilan cheksiz mashq).
+// U8 (13.12): bitta qator tab — O'quv yo'li · Ro'yxat · Dosye (ichma-ich ikkinchi qator yo'q)
 const TABLAR = [
-  { id: '', nom: 'Mavzular' },
+  { id: '', kor: 'yol', nom: "O'quv yo'li" },
+  { id: '', kor: 'royxat', nom: "Ro'yxat" },
   { id: 'dosye', nom: 'Dosye' },
 ];
 
-export default async function fanSahifa({ p }) {
+export default async function fanSahifa({ p, query }) {
   const [r, o] = await Promise.all([fanlar(), apiGet('oyinlar', {}, { ttl: 3600_000 })]);
   if (r.err) return xato(r.err, () => location.reload());
   const f = r.fans.find(x => x.id === p.id);
@@ -62,39 +64,22 @@ export default async function fanSahifa({ p }) {
     ),
   );
 
+  const qk = query?.get?.('k') || query?.k;
+  if (qk === 'royxat' || qk === 'yol') localStorage.setItem('dy_mavzu_kor2', qk);
+  const korTanlov = localStorage.getItem('dy_mavzu_kor2') === 'royxat' ? 'royxat' : 'yol'; // Q30: yo'l — asosiy
+  const tUrl = t => url(t.id) + (t.kor ? '?k=' + t.kor : '');
+  const faolmi = t => t.id === bolim && (!t.kor || t.kor === korTanlov);
   const tab = h(
     'nav.ichki-tab',
     { 'aria-label': 'Fan bo‘limlari' },
-    ...TABLAR.map(t => h('a', { href: url(t.id), class: t.id === bolim ? 'faol' : '', 'aria-current': t.id === bolim ? 'page' : null }, t.nom)),
+    ...TABLAR.map(t => h('a', { href: tUrl(t), class: faolmi(t) ? 'faol' : '', 'aria-current': faolmi(t) ? 'page' : null }, t.nom)),
   );
 
   let ichi;
   if (bolim === '') {
-    // M10: yo'l va ro'yxat ko'rinishi (tanlov eslab qolinadi)
-    let kor = localStorage.getItem('dy_mavzu_kor2') === 'royxat' ? 'royxat' : 'yol'; // Q30 (12.12): yo'l xaritasi — asosiy ko'rinish
-    const joy = h('div');
-    const chiz = () => {
-      if (!mavzular.length)
-        return mount(joy, bosh({ ikonka: 'fanlar', nom: 'Mavzular tayyorlanmoqda', matn: "Bu fan bo'yicha mavzular tez orada qo'shiladi." }));
-      mount(joy, kor === 'yol' ? yolKor(f, mavzular) : royxatKor(f, mavzular));
-    };
-    const almash = chiplar(
-      [{ id: 'yol', nom: "O'quv yo'li" }, { id: 'royxat', nom: "Ro'yxat" }],
-      kor,
-      v => {
-        kor = v;
-        localStorage.setItem('dy_mavzu_kor2', v);
-        chiz();
-      },
-      { nom: "Ko'rinish" },
-    );
-    chiz();
-    ichi = h(
-      'div.mavzu-bolim',
-      mavzular.length > 0 && h('div.mavzu-bolim__bosh', h('p.kichik', mavzular.length + ' ta mavzu · mavzuni bosing va o‘yin yoki mashqni tanlang'), almash),
-      joy,
-
-    );
+    ichi = mavzular.length
+      ? h('div.mavzu-bolim', h('p.kichik.mavzu-bolim__iz', mavzular.length + ' ta mavzu · mavzuni bosing va o‘yin yoki mashqni tanlang'), korTanlov === 'yol' ? yolKor(f, mavzular) : royxatKor(f, mavzular))
+      : bosh({ ikonka: 'fanlar', nom: 'Mavzular tayyorlanmoqda', matn: "Bu fan bo'yicha mavzular tez orada qo'shiladi." });
   } else if (bolim === 'dosye') {
     const nom = 'Dosyelarim';
     ichi = kirganmi()
@@ -141,17 +126,25 @@ function royxatKor(f, mavzular) {
   );
 }
 
-/** M10: o'quv yo'li — mavzular ketma-ket tugunlar; tugun bosilsa mavzu sahifasi. */
+/** M10 + U21 (13.12): o'quv yo'li — bitta to'g'ri chiziq, nom o'ngda; holat rangi: o'zlashtirilgan yashil, joriy sariq, qolgani kulrang. */
 function yolKor(f, mavzular) {
+  const foizlar = mavzular.map(m => ozlashFoiz(f.id + '-' + m.t, m.savol) || 0);
+  const keyingi = foizlar.findIndex(x => x < 80);
   return h(
     'ol.yol',
-    ...mavzular.map((m, i) =>
-      h(
+    ...mavzular.map((m, i) => {
+      const holat = foizlar[i] >= 80 ? 'tayyor' : i === keyingi ? 'joriy' : 'kutmoqda';
+      return h(
         'li.yol__qadam',
-        { class: i % 2 ? 'yol__qadam--ong' : '' },
-        h('a.yol__tugun', { href: mUrl(f, m), onclick: mOch(f, m), 'aria-label': `${i + 1}-mavzu: ${m.nom}` }, String(i + 1)),
-        h('a.yol__nom', { href: mUrl(f, m), onclick: mOch(f, m) }, m.nom),
-      ),
-    ),
+        { class: 'yol__qadam--' + holat },
+        h('a.yol__tugun', { href: mUrl(f, m), onclick: mOch(f, m), 'aria-label': `${i + 1}-mavzu: ${m.nom}` }, holat === 'tayyor' ? ikon('tasdiq', { o: 20 }) : String(i + 1)),
+        h(
+          'a.yol__nom',
+          { href: mUrl(f, m), onclick: mOch(f, m) },
+          m.nom,
+          h('small', holat === 'tayyor' ? 'O‘zlashtirildi' : foizlar[i] > 0 ? 'O‘zlashtirildi ' + foizlar[i] + '%' : m.savol ? m.savol + ' ta savol' : ''),
+        ),
+      );
+    }),
   );
 }

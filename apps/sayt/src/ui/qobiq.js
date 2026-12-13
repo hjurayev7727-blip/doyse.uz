@@ -8,7 +8,7 @@ import { h, mount, son, ism } from '../core/dom.js';
 import { api } from '../core/api.js';
 import { S, kirganmi, chiqish, kuzat } from '../core/sessiya.js';
 import { ikon } from './ikon.js';
-import { PANEL, TABLAR, KABINET, kabUrl, faolmi } from './nav.js';
+import { PANEL, TABLAR, faolmi } from './nav.js';
 import { ota, otaNomi, orqagaQayt } from '../core/orqaga.js';
 import { bor } from '../core/router.js';
 
@@ -247,7 +247,7 @@ export function foydalanuvchi() {
   );
   const tugma = h(
     'button.avatar.avatar--tugma',
-    { type: 'button', 'aria-label': 'Shaxsiy kabinet menyusi: ' + S.ism, 'aria-haspopup': 'menu', 'aria-expanded': 'false', title: S.ism, onclick: avatarAlmashtir, dataset: { fr: S.uy?.fr || '' } },
+    { type: 'button', 'aria-label': 'Profil menyusi: ' + S.ism, 'aria-haspopup': 'menu', 'aria-expanded': 'false', title: S.ism, onclick: avatarAlmashtir, dataset: { fr: S.uy?.fr || '' } },
     harflar(S.ism),
   );
   el.avatarTugma = tugma;
@@ -260,28 +260,22 @@ function avatarAlmashtir(e) {
   const tarif = S.vip ? 'VIP' : S.premium ? 'Premium' : 'Bepul tarif';
   el.ochma = h(
     'div.ochma.shisha',
-    { role: 'menu', 'aria-label': 'Shaxsiy kabinet' },
+    { role: 'menu', 'aria-label': 'Profil' },
     h(
       'a.ochma__bosh',
       { href: '/kabinet', role: 'menuitem' },
       h('span.avatar', { dataset: { fr: S.uy?.fr || '' } }, harflar(S.ism)),
       h('span', h('strong', S.ism), h('small', tarif + ' · ' + son(S.tanga) + ' coin')),
     ),
-    // P28 + P25 (12.12): tepada Shaxsiy kabinet va Ustoz kabineti; telefonda O'yinlar, Kurslar, Studiya ham
+    // U6 (13.12): avatar menyusi — 6 band: Profil, Ustoz kabineti, Doyse coin, To'lovlar va tarif, Sozlamalar, Chiqish
     ...[
-      { nom: 'Shaxsiy kabinet', ikon: 'profil', url: '/kabinet' },
+      { nom: 'Profil', ikon: 'profil', url: '/kabinet' },
       { nom: 'Ustoz kabineti', ikon: 'ustoz', url: '/ustoz' },
-      ...(matchMedia('(max-width: 1023px)').matches
-        ? [
-            { nom: "O'yinlar", ikon: 'oyinlar', url: '/oyinlar' },
-            { nom: 'Kurslar', ikon: 'kurslar', url: '/kurslar' },
-            { nom: 'Studiya', ikon: 'studiya', url: '/studiya' },
-            { nom: 'Doyse coin', ikon: 'tanga', url: '/coin' },
-          ]
-        : []),
+      { nom: 'Doyse coin', ikon: 'tanga', url: '/coin' },
+      { nom: "To'lovlar va tarif", ikon: 'hamyon', url: '/kabinet/tolovlar' },
+      { nom: 'Sozlamalar', ikon: 'sozlama', url: '/kabinet/sozlamalar' },
     ].map(k => h('a.band', { href: k.url, role: 'menuitem' }, h('span.band__ik', ikon(k.ikon, { o: 20 })), h('span.band__nom', k.nom))),
     h('hr.ochma__chiziq'),
-    ...KABINET.filter(k => k.id !== '').map(k => h('a.band', { href: kabUrl(k), role: 'menuitem' }, h('span.band__ik', ikon(k.ikon, { o: 20 })), h('span.band__nom', k.nom))),
     h(
       'button.band.ochma__chiq',
       { type: 'button', role: 'menuitem', onclick: async () => (await chiqish(), location.assign('/')) },
@@ -381,13 +375,13 @@ export const harflar = s =>
     .join('')
     .toUpperCase() || '?';
 
-/** Brend belgisi: sariq papka (ichida harf yo'q — STANDART v4). */
+/** Brend belgisi (U4, 13.12): sariq yumaloq kvadrat ichida «D». */
 export function logo(o = 36) {
   return h(
     'svg',
     { class: 'logo__belgi', width: o, height: o, viewBox: '0 0 32 32', 'aria-hidden': 'true' },
-    h('path', { __svg: 1, d: 'M3 9a3 3 0 0 1 3-3h7l3 3h10a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z', fill: '#E6B400' }),
-    h('path', { __svg: 1, d: 'M3 13h26v11a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z', fill: '#FFC800' }),
+    h('rect', { __svg: 1, x: 1, y: 1, width: 30, height: 30, rx: 9, fill: '#FFC800' }),
+    h('path', { __svg: 1, d: 'M10 8h6.2c5 0 8.3 3.2 8.3 8s-3.3 8-8.3 8H10zm4 3.6v8.8h2c2.7 0 4.4-1.7 4.4-4.4s-1.7-4.4-4.4-4.4z', fill: '#1A1A1A' }),
   );
 }
 

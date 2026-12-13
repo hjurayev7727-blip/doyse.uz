@@ -3,7 +3,8 @@ import '../styles/bolimlar.css';
 import { h, mount, son } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
-import { blok, qator, xato, bosh, bolimBosh, sekSarlavha } from '../ui/komponent.js';
+import { qator, xato, bosh, bolimBosh, sekSarlavha } from '../ui/komponent.js';
+import { ikon } from '../ui/ikon.js';
 
 export const muqova = id => `/rasm/muqova/${id}.webp`;
 
@@ -23,13 +24,16 @@ export function fanKarta(f, { mening = false } = {}) {
   );
 }
 
+export const fanMeta = f => [f.m ? son(f.m) + ' mavzu' : null, f.q ? son(f.q) + ' savol' : null].filter(Boolean).join(' · ');
+
 export function fanQator(f) {
   const ochiq = f.st !== 'soon';
   return qator({
     url: '/fanlar/' + f.id,
     nom: f.n,
     rasm: muqova(f.id),
-    izoh: [f.kurs + '-kurs', f.m ? son(f.m) + ' ta mavzu' : null, f.q ? son(f.q) + ' ta savol' : null].filter(Boolean).join(' · '),
+    // U18 (13.12): kurs guruh sarlavhasida bor — qatorda faqat «15 mavzu · 599 savol»
+    izoh: fanMeta(f),
     belgi: ochiq ? null : 'Tez kunda',
   });
 }
@@ -39,6 +43,8 @@ export default async function fanlarSahifa() {
   if (r.err) return xato(r.err, () => location.reload());
   const F = r.fans;
   let soz = '';
+  const mening = kirganmi() ? S.fanlarim.map(m => F.find(f => f.id === m.fan)).filter(Boolean) : [];
+  const ochiqKurs = mening[0]?.kurs || 1;
 
   // my.gov tartibi: filtr chiplari yo'q — 1–4 kurs alohida guruh bo'lib ketma-ket, qidiruv tepada
   const ruyxat = h('div');
@@ -46,17 +52,22 @@ export default async function fanlarSahifa() {
     const q = soz.toLowerCase();
     const L = F.filter(f => !q || f.n.toLowerCase().includes(q));
     if (!L.length) return mount(ruyxat, bosh({ ikonka: 'qidiruv', nom: 'Fan topilmadi', matn: "Boshqa so'z bilan qidirib ko'ring." }));
+    // U20 (13.12): kurslar yig'iladigan guruh; o'z kursingiz (yoki qidiruvda hammasi) ochiq
     mount(
       ruyxat,
       ...[1, 2, 3, 4].map(k => {
         const G = L.filter(f => f.kurs === k).sort((a, b) => (a.st === 'soon' ? 1 : 0) - (b.st === 'soon' ? 1 : 0));
-        return G.length ? h('section', { 'aria-labelledby': 'k' + k }, sekSarlavha(k + '-kurs · ' + G.length + ' ta fan', { id: 'k' + k }), h('div.ruyxat', ...G.map(f => fanQator(f)))) : null;
+        if (!G.length) return null;
+        return h(
+          'details.fan-kurs',
+          { open: q || k === ochiqKurs ? '' : undefined },
+          h('summary', h('span.fan-kurs__nom', k + '-kurs'), h('span.kichik', G.length + ' ta fan'), ikon('ong', { o: 18, sinf: 'fan-kurs__belgi' })),
+          h('div.ruyxat', ...G.map(f => fanQator(f))),
+        );
       }),
     );
   };
 
-  const mening = kirganmi() ? S.fanlarim.map(m => F.find(f => f.id === m.fan)).filter(Boolean) : [];
-  const meningId = new Set(mening.map(f => f.id));
   chiz();
 
   return {

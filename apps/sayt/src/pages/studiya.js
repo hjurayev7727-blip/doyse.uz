@@ -109,25 +109,24 @@ export default async function studiya({ query }) {
 }
 
 function yaratish(F, tanlangan, format, fanId) {
-  // S21/S22 (13.12): bitta yaratish formasi — avval rasmli tur tanlovi (eslab qolinadi), so'ng shu turning formasi shu yerda
-  const boshTur = TURLAR.some(t => t.id === tanlangan) ? tanlangan : format ? 'dars' : TURLAR.some(t => t.id === localStorage.getItem('dy_st_tur')) ? localStorage.getItem('dy_st_tur') : 'dars';
-  const joy = h('div.st-joy');
-  const dars = yangiDars(F, format, fanId);
-  const tanla = id => {
-    localStorage.setItem('dy_st_tur', id);
-    for (const b of tanlov.children) b.setAttribute('aria-checked', String(b.dataset.id === id));
-    const t = TURLAR.find(x => x.id === id);
-    joy.replaceChildren(id === 'dars' ? dars : h('section.karta.st-boshqa', h('div', h('strong.h3', t.nom), h('p.kichik', t.tavsif)), tugma('Davom etish', { href: oyna(id), ikonka: 'strelka' })));
-  };
+  // U30 (13.12): tur kartasi bosilsa — alohida qadam sahifasi (forma faqat o'sha yerda); U31: turlar 3×2 tekis to'r
+  const tur = TURLAR.some(t => t.id === tanlangan) ? tanlangan : format || fanId ? 'dars' : null;
+  if (tur) {
+    const t = TURLAR.find(x => x.id === tur);
+    localStorage.setItem('dy_st_tur', tur);
+    return [
+      h('section.st-qadam', h('img', { src: t.rasm, alt: '', width: 160, height: 90 }), h('div', h('h2.h3', t.nom), h('p.kichik', t.tavsif)), h('a.btn.btn--oq.btn--kichik', { href: '/studiya' }, 'Boshqa tur')),
+      tur === 'dars' ? yangiDars(F, format, fanId) : h('section.karta.st-boshqa', h('p', t.tavsif), tugma('Boshlash', { href: oyna(tur), ikonka: 'strelka' })),
+      !kirganmi() && kirishKerak('Yaratish'),
+    ];
+  }
   const tanlov = h(
     'div.st-tanla',
-    { role: 'radiogroup', 'aria-label': 'Nima yaratamiz' },
-    ...TURLAR.map(t => h('button.st-tanla__k', { type: 'button', role: 'radio', 'data-id': t.id, onclick: () => tanla(t.id) }, h('img', { src: t.rasm, alt: '', loading: 'lazy', width: 320, height: 180 }), h('strong', t.nom), h('small', t.tavsif))),
+    { 'aria-label': 'Nima yaratamiz' },
+    ...TURLAR.map(t => h('a.st-tanla__k', { href: '/studiya?tur=' + t.id }, h('img', { src: t.rasm, alt: '', loading: 'lazy', width: 320, height: 180 }), h('strong', t.nom), h('small', t.tavsif))),
   );
-  tanla(boshTur);
   return [
     h('section#st-tur', sekSarlavha('Nima yaratamiz?', { id: 'st-tur-n' }), tanlov),
-    joy,
     h(
       'section',
       sekSarlavha('Tayyor qoliplar', { id: 'st-qol' }),
@@ -169,7 +168,7 @@ const qolipUrl = q =>
     ? (kirganmi() ? '/studiya/dars/yangi?set=jh-m12&tpl=toliq' : '/kirish?qayt=' + encodeURIComponent('/studiya'))
     : q.id === 'telefonsiz'
       ? oyna('dars')
-      : '/studiya?format=' + (QOLIP_FORMAT[q.id] || 'maruza') + '#st-gen';
+      : '/studiya?tur=dars&format=' + (QOLIP_FORMAT[q.id] || 'maruza') + '#st-gen';
 
 /** Dars generatori: 3 qadam (my.gov forma kabi — raqamlangan bloklar, bitta asosiy tugma).
  *  Tanlov /studiya/dars/yangi?set=<fan-mavzu>&tpl=…&n=…&pre=… ga uzatiladi (darsYasash). */
@@ -352,7 +351,7 @@ function mening() {
     );
   const chiz = () => {
     const K = L.filter(x => filtr === 'hammasi' || x.tur === filtr);
-    mount(joy, ...(K.length ? K.map(qator) : [bosh({ ikonka: 'studiya', nom: 'Hali ish yo‘q', amal: tugma('Yaratish', { href: '/studiya#st-gen' }) })]));
+    mount(joy, ...(K.length ? K.map(qator) : [bosh({ ikonka: 'studiya', nom: 'Hali ish yo‘q', amal: tugma('Yaratish', { href: '/studiya?tur=dars#st-gen' }) })]));
   };
   const chip = h(
     'div.ish-filtr',
@@ -370,7 +369,7 @@ function mening() {
     ].sort((a, c) => c.ts - a.ts);
     chiz();
   });
-  return [sekSarlavha('Ishlarim', { id: 'st-men' }), h('div.ish-bosh', chip, tugma('Yangi', { href: '/studiya#st-gen', ikonka: 'plus', kichik: true })), joy];
+  return [sekSarlavha('Ishlarim', { id: 'st-men' }), h('div.ish-bosh', chip, tugma('Yangi', { href: '/studiya?tur=dars#st-gen', ikonka: 'plus', kichik: true })), joy];
 }
 
 function kutubxona(F) {

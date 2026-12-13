@@ -227,7 +227,7 @@ const POST = {
   'oyin3.ord': () => ({ ok: 1, sets: [{ title: 'Voqealarni yil bo‘yicha tartiblang', items: ['BMT tashkil topdi', 'Inson huquqlari deklaratsiyasi', 'Venа konvensiyasi', 'Rim statuti'], years: [1945, 1948, 1969, 1998] }] }),
   'dars.home': () => ({ ok: 1, tasks: [{ title: 'Jinoyat tarkibi', n: 20, deadline: Date.now() + 86400e3 }] }),
   'ses.liga': () => ({ ok: 1, list: [{ name: 'Madina', xp: 1200 }, { name: 'Sardor', xp: 980 }, { name: 'Jasur', xp: 870 }] }),
-  'web.gt.my': () => ({ ok: 1, list: [{ id: 1, cls: '3-guruh', gid: 'jh-m01-quiz', title: 'Jinoyat tarkibi', n: 20, until: Date.now() + 2 * 864e5 }] }),
+  'web.gt.my': () => ({ ok: 1, list: [{ id: 1, cls: '3-guruh', gid: 'jh-m01-quiz', title: 'Jinoyat tarkibi', n: 20, until: Date.now() + 2 * 864e5 }, { id: 2, mine: 1, done: 7, cls: '3-guruh', gid: 'fh-m02-quiz', title: 'Mulk huquqi', nq: 10, by: 'Sardor Aliyev', until: Date.now() + 4 * 864e5 }] }),
   'web.cls.my': () => ({ ok: 1, list: ROL === 'mehmon' ? [] : [{ id: 'c1', nom: '3-guruh', fan: 'jh', ustoz: 'Aziz Karimov' }] }),
   'web.cls.view': () => ({ ok: 1, nom: '3-guruh', rating: [{ o: 1, name: 'Madina', ball: 320 }, { o: 2, name: 'Sardor', ball: 290, me: 1 }] }),
   'web.aplus': j =>

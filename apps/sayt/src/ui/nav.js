@@ -85,15 +85,8 @@ export const PANEL = [
     guruh: 'Shaxsiy',
     chiziq: true,
     bandlar: [
-      { nom: 'Shaxsiy kabinet', ikon: 'profil', url: '/kabinet', kirish: true },
+      { nom: 'Profil', ikon: 'profil', url: '/kabinet', kirish: true },
       { nom: 'Doyse coin', ikon: 'tanga', url: '/coin', kirish: true },
-    ],
-  },
-  {
-    guruh: null,
-    pastda: true,
-    bandlar: [
-      { nom: 'Ustoz kabineti', ikon: 'ustoz', url: '/ustoz', ruxsat: 'ustoz' },
     ],
   },
 ];
