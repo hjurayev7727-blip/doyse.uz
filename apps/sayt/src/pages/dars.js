@@ -6,6 +6,7 @@ import { songgiQosh } from '../core/malumot.js';
 import { api } from '../core/api.js';
 import { blok, qator, kirishKerak, bosh, tugma, bolimBosh } from '../ui/komponent.js';
 import { kodTugma } from './kod.js';
+import GIPER from '../data/sert-giper.json';
 import './dars.css';
 
 const TABLAR = [
@@ -131,6 +132,8 @@ export default async function dars({ p, query }) {
       kodJoyda ? null : kod,
       ...[ichi].flat(),
       kirganmi() && guruhlarim.length ? blok('Guruhlarim', { id: 'd-gl', izoh: guruhlarim.length + ' ta guruh' }, h('div.ruyxat', ...guruhlarim)) : null,
+      // 13.12 (Sultan: «GIPERni Dars tabiga o'tkaz») — Sertifikatdan ko'chirildi
+      blok('Tayyorlov dasturi', { id: 'd-giper' }, h('div.ruyxat', qator({ url: '/sertifikat/giper', nom: 'GIPER dasturi', izoh: GIPER.length + ' kunlik tayyorlov', ikonka: 'kalendar', rang: '#C99400' }))),
     ),
   };
 }

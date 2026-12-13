@@ -111,6 +111,10 @@ const POST = {
         { id: 'a2', n: 'Jasur K.', m: "O'yin o'ynayapti", ts: t - 600e3, onl: true },
         { id: 'b1', n: 'Otabek N.', m: 'Bugun 48 ta savol ishladi · 81% to‘g‘ri', ts: t - 3600e3, akt: 1 },
         { id: 'a3', n: 'Dilnoza A.', m: 'Darsda', ts: t - 5400e3, onl: true },
+        // M6 (13.12): bir odam bir necha marta — bitta qator bo'lishi kerak
+        { id: 's1', n: 'Sabrina Husanova', m: "O'yin o'ynayapti", ts: t - 12 * 3600e3 },
+        { id: 's1', n: 'Sabrina Husanova', m: 'Darsda', ts: t - 12 * 3600e3 - 60e3 },
+        { id: 's1', n: 'Sabrina Husanova', m: "Kurs o'qiyapti", ts: t - 12 * 3600e3 - 120e3 },
       ],
     };
   },
@@ -299,6 +303,10 @@ createServer((q, s) => {
   if (q.method === 'GET') {
     const a = u.searchParams.get('action');
     if (a === 'stats') return yoz(stats);
+    if (a === 'kanal') return yoz({ ok: 1, kanal: 'huquq_juraev', nom: 'HUQUQ JURAEV', foto: '/api/kr?u=x', list: [ // M1-M5 (13.12): rasm proksi yiqilsa ham karta toza
+      { id: 3, url: 'https://t.me/huquq_juraev/3', matn: 'Duelga chaqiraman, kim tayyor? Bugun kechqurun', ts: Date.now() - 3600e3, rasm: '', duel: 'DUVBRC3C' },
+      { id: 2, url: 'https://t.me/huquq_juraev/2', matn: 'Bosma nusxa tayyor! Bu safar ulgurib qoling. Qo‘llanma va Qonunchilik to‘plamini so‘rab yurganlarga xushxabar: kitoblarning bosma varianti chiqdi.', ts: Date.now() - 7200e3, rasm: '/rasm/kampus/imtihon.webp' },
+      { id: 1, url: 'https://t.me/huquq_juraev/1', matn: 'Ertaga soat 20:00 da jonli dars bo‘ladi', ts: Date.now() - 86400e3, rasm: '/api/kr?u=yoq' } ] });
     if (a === 'oyinlar') return yoz({ ok: 1, list: OYINLAR });
     if (a === 'ak') {
       const kod = u.searchParams.get('kod');

@@ -15,7 +15,7 @@
  *   game.mjs   — savollar banki va javobni tekshirish
  *   store.mjs  — D1 kalit-qiymat ombori
  */
-import { kanalPostlar } from './kanalpost.mjs';
+import { kanalPostlar, kanalRasm } from './kanalpost.mjs';
 import { foReady } from './fo.mjs';
 import { PURGE_CRON, purgeDhn, dhnPostOnce, warnOnce, deleteOnce, annOnce } from './tgmsg.mjs';
 import { Store } from './store.mjs';
@@ -477,6 +477,7 @@ const app = {
     }
     if (req.method === 'POST' && u.pathname === '/api/tq/up') return tqUp(req, env, S); // 15.11: taqdimot PDF/rasm yuklash (R2)
     if (req.method === 'GET' && u.pathname.startsWith('/api/tq/')) return tqGet(req, env, u.pathname.slice(8));
+    if (req.method === 'GET' && u.pathname === '/api/kr') return kanalRasm(u); // 13.12 (M1): kanal rasmlari proksi
     if (req.method === 'GET' && u.pathname.startsWith('/api/av/')) return avGet(env, u.pathname.slice(8)); // 27.11: profil rasmi
     if (req.method === 'GET' && u.pathname.startsWith('/api/story/')) return cardGet(env, u.pathname.slice(11)); // 28.11: story kartasi
     if (req.method === 'GET' && u.pathname.startsWith('/api/voice/'))
