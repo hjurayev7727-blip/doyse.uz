@@ -51,6 +51,6 @@ export default async function pult() {
   mount(ildiz, sarlavha({ yol: YOL, nom, izoh: D?.dars?.nm || 'Doskadagi darsni boshqarish' }), xabar, tana);
   await yukla();
   if (D?.dars) mount(ildiz, sarlavha({ yol: YOL, nom, izoh: D.dars.nm }), xabar, tana);
-  const t = setInterval(() => (ildiz.isConnected ? yukla() : clearInterval(t)), 3000);
+  const t = setInterval(() => (ildiz.isConnected ? document.hidden || yukla() : clearInterval(t)), 3000); // 13.12: fonda so'ramaydi
   return { title: nom, node: ildiz };
 }

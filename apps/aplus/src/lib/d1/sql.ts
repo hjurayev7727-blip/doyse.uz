@@ -4,9 +4,41 @@ import type { Kind, Row, Sql, Stmt } from "./types";
 /** Cloudflare D1Database ning bizga kerakli qismi (turlar paketisiz) */
 export interface D1Like {
   prepare(sql: string): { bind(...v: unknown[]): D1Stmt } & D1Stmt;
-  batch(stmts: D1Stmt[]): Promise<{ results?: Row[]; meta?: { changes?: number } }[]>;
+  batch(stmts: D1Stmt[]): Promise<{ results?: Row[]; meta?: Meta }[]>;
 }
-interface D1Stmt { all(): Promise<{ results?: Row[]; meta?: { changes?: number } }> }
+interface D1Stmt { all(): Promise<{ results?: Row[]; meta?: { changes?: number; rows_read?: number; rows_written?: number } }> }
+type Meta = { changes?: number; rows_read?: number; rows_written?: number } | undefined;
+
+/**
+ * 13.12 (Sultan, D1 limiti): A+ ham Doyse bilan bitta D1 bazasida — o'qishlari Doyse hisobiga tushadi, lekin ko'rinmasdi.
+ * Endi har so'rovning rows_read/rows_written yig'iladi va ~1 daqiqada bir marta kv 'rrd_<kun>' ga qo'shiladi
+ * (Doyse apps/api/src/ops.mjs bilan bir xil shakl: {teg: [o'qilgan, so'rovlar, yozilgan]}). 200+ qator o'qigan so'rov o'z SQL boshi bilan
+ * alohida teg oladi («ap:SELECT … FROM x»), qolganlari — «ap».
+ */
+const TAG = new Map<string, [number, number, number]>();
+let lastFlush = Date.now();
+const TAG_SQL = `INSERT INTO kv (k, v) VALUES (?1, ?2) ON CONFLICT(k) DO UPDATE SET v = (
+  SELECT json_group_object(t, json(x)) FROM (
+    SELECT t, json_array(SUM(a), SUM(b), SUM(c)) x FROM (
+      SELECT key t, json_extract(value, '$[0]') a, json_extract(value, '$[1]') b, json_extract(value, '$[2]') c FROM json_each(kv.v)
+      UNION ALL SELECT key, json_extract(value, '$[0]'), json_extract(value, '$[1]'), json_extract(value, '$[2]') FROM json_each(excluded.v)
+    ) GROUP BY t))`;
+export function meterAdd(sql: string, m: Meta) {
+  const r = Number(m?.rows_read) || 0, w = Number(m?.rows_written) || 0;
+  if (!r && !w) return;
+  const k = r >= 200 ? ("ap:" + sql.replace(/\s+/g, " ").trim().slice(0, 37)) : "ap";
+  const x = TAG.get(k) ?? [0, 0, 0];
+  x[0] += r; x[1] += 1; x[2] += w;
+  TAG.set(k, x);
+}
+const tkDay = () => new Date(Date.now() + 5 * 3600_000).toISOString().slice(0, 10); // Toshkent sanasi (Doyse dayTK bilan bir xil)
+async function meterFlush(db: D1Like) {
+  if (!TAG.size || Date.now() - lastFlush < 60_000) return;
+  const v = JSON.stringify(Object.fromEntries(TAG));
+  TAG.clear();
+  lastFlush = Date.now();
+  try { await db.prepare(TAG_SQL).bind("rrd_" + tkDay(), v).all(); } catch { /* hisob — ixtiyoriy */ }
+}
 
 /** Texnik ishlar (MAINT=1, baza ko'chirilayotganda — docs/BAZA-BIRLASHTIRISH-2611.md): o'qish ishlaydi, yozuv rad etiladi */
 export const MAINT_MSG = "Texnik ishlar ketmoqda — 15 daqiqadan keyin qayta urinib ko'ring.";
@@ -19,13 +51,24 @@ export function d1Sql(db: D1Like, maint = false): Sql {
     if (maint && isWrite(sql)) throw new Error(MAINT_MSG);
     return st0(sql, p);
   };
+  const one = async (sql: string, p?: unknown[]) => {
+    const r = await st(sql, p).all();
+    meterAdd(sql, r.meta);
+    await meterFlush(db);
+    return r;
+  };
   return {
-    all: async (sql, p) => (await st(sql, p).all()).results ?? [],
+    all: async (sql, p) => (await one(sql, p)).results ?? [],
     run: async (sql, p) => {
-      const r = await st(sql, p).all();
+      const r = await one(sql, p);
       return { changes: r.meta?.changes ?? 0, rows: r.results ?? [] };
     },
-    batch: async (list) => (await db.batch(list.map((s) => st(s.sql, s.params)))).map((r) => r.results ?? []),
+    batch: async (list) => {
+      const res = await db.batch(list.map((s) => st(s.sql, s.params)));
+      res.forEach((r, i) => meterAdd(list[i]?.sql ?? "", r.meta));
+      await meterFlush(db);
+      return res.map((r) => r.results ?? []);
+    },
   };
 }
 

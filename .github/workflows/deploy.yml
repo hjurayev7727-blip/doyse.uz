@@ -20,6 +20,9 @@ jobs:
   prod:
     needs: tekshiruv
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read   # 13.12: bugungi D1 zaxira artefaktini tekshirish uchun
     timeout-minutes: 30
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -61,7 +64,25 @@ jobs:
             for f in ../../apps/api/kitob/*.pdf; do npx wrangler r2 object delete "doyse-video/kitob/$(basename "$f")" --remote > /dev/null 2>&1 || true; done
             echo "✅ kitob sahifalari yuklandi"
           else echo "kitoblar o'zgarmagan"; fi
+      # 13.12 (Sultan, D1 limiti): to'liq eksport har safar ~250 ming qator o'qiydi (bepul limit kuniga 5 mln, butun hisobga).
+      # Endi zaxira kuniga 1 marta (Toshkent sanasi bo'yicha) yoki baza sxemasi (apps/api/*.sql) o'zgarganda olinadi;
+      # qolgan deploylar Cloudflare D1 Time Travel'ga (7 kun) tayanadi.
+      - name: Bugun zaxira olinganmi
+        id: zx
+        env:
+          GH_TOKEN: ${{ github.token }}
+          B: ${{ github.event.before }}
+        run: |
+          bugun=$(TZ=Asia/Tashkent date +%F)
+          oxirgi=$(gh api "repos/${{ github.repository }}/actions/artifacts?per_page=100" --jq '[.artifacts[] | select(.name | startswith("doyse-d1-")) | select(.expired | not) | .created_at][0] // ""' 2>/dev/null || echo "")
+          oxirgi_tk=""; [ -n "$oxirgi" ] && oxirgi_tk=$(TZ=Asia/Tashkent date -d "$oxirgi" +%F)
+          sxema=0
+          if [ -z "$B" ] || ! git cat-file -e "$B^{commit}" 2>/dev/null || ! git diff --quiet "$B" HEAD -- 'apps/api/*.sql' apps/api/scripts; then sxema=1; fi
+          if [ "$oxirgi_tk" = "$bugun" ] && [ "$sxema" = 0 ]; then echo "bugun ($bugun) zaxira bor — o'tkazildi"; echo "zaxirasiz=1" >> "$GITHUB_OUTPUT"
+          else echo "zaxira olinadi (oxirgisi: ${oxirgi_tk:-yo'q}, sxema o'zgardi: $sxema)"; fi
       - name: doyse.uz — Worker va sayt
+        env:
+          ZAXIRASIZ: ${{ steps.zx.outputs.zaxirasiz }}
         run: sh scripts/deploy-doyse.sh prod
       - run: cp ../ZAXIRA/*.sql "$RUNNER_TEMP/" 2>/dev/null || true   # upload-artifact «..» li yo'lni qabul qilmaydi
         if: always()

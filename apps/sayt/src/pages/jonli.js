@@ -342,12 +342,16 @@ async function oyinchi(kod) {
   }
 
   // Dars efiri (efir.js): shu kod darsga tegishli bo'lsa — bosqich telefonda (talaba tomoni, eski talaba.js efDraw o'rniga)
-  const dars = { faol: false, bor: false, kalit: '' };
+  // 13.12 (D1 limiti): oddiy o'yinda (dars emas) bu so'rov har 2 soniyada abadiy ketardi — 3 marta «off» kelsa, har 15 soniyada;
+  // sahifa yopilsa to'xtaydi, ilova fonda bo'lsa so'ramaydi
+  const dars = { faol: false, bor: false, kalit: '', off: 0 };
   async function darsSoro() {
-    if (!ildiz.isConnected) return;
+    if (!ildiz.isConnected) return clearInterval(darsT);
+    if (document.hidden || (!dars.bor && dars.off >= 3 && ++dars.off % 8)) return;
     const r = await api('web.dosye.live', { code: kod, pid });
     if (!r.ok) return;
     if (r.off) {
+      if (!dars.bor && dars.off < 3) dars.off++;
       if (dars.bor) {
         stop();
         clearInterval(darsT);
@@ -382,7 +386,7 @@ async function oyinchi(kod) {
   document.addEventListener('visibilitychange', chiqdi);
   mount(maydon, h('div.o-yuklash', h('div.imt-kutish__aylana'), h('p', 'Xonaga ulanmoqda…')));
   await yangila();
-  soroq = setInterval(() => (ildiz.isConnected ? yangila() : (stop(), document.removeEventListener('visibilitychange', chiqdi))), 1500);
+  soroq = setInterval(() => (ildiz.isConnected ? document.hidden || yangila() : (stop(), document.removeEventListener('visibilitychange', chiqdi))), 1500); // 13.12: fonda so'ramaydi
   return { title: 'Jonli o‘yin', node: ildiz };
 }
 

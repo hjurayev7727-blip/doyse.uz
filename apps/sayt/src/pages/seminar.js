@@ -167,10 +167,10 @@ function xona(ildiz, kod, info, men) {
       if (ildiz.isConnected) taymer = setTimeout(ulan, 3000);
     };
   };
-  // WebSocket bo'lsa ham har 2 soniyada holat (o'z javobi, ball) — ishonchli
+  // WebSocket bo'lsa ham holat (o'z javobi, ball) — ishonchli. 13.12 (D1 limiti): WS ochiq — har 10 s (avval 5), yo'q — 2 s, fonda — 6 s
   const aylana = () => {
     if (!ildiz.isConnected) return toxta();
-    ol_().finally(() => (sorov = setTimeout(aylana, ws?.readyState === 1 ? 5000 : 2000)));
+    ol_().finally(() => (sorov = setTimeout(aylana, ws?.readyState === 1 ? 10000 : document.hidden ? 6000 : 2000)));
   };
   const toxta = () => {
     clearTimeout(taymer);
