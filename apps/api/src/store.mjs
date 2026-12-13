@@ -15,7 +15,7 @@ import { meterDb } from './ops.mjs';
 export class Store {
   // env/ctx — Worker muhiti (Durable Object'ga xabar yuborish uchun); hub — so'rov DO ichida bajarilayotgan bo'lsa
   constructor(db, env = null, ctx = null, hub = null) {
-    this.db = meterDb(db); // 06.10: o'qilgan qatorlar hisobi
+    this.db = meterDb(db, this); // 06.10: o'qilgan qatorlar hisobi; 13.12: this.tag — joriy amal (ops.mjs d1Top)
     this.env = env;
     this.ctx = ctx;
     this.hub = hub;

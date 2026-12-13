@@ -25,7 +25,7 @@ import { teacherCall } from './scope.mjs';
 import { announceV20 } from './announce.mjs';
 import { PUBLIC_GROUP, ADMIN_GROUP, groupCfg } from './group.mjs';
 import { PUBLIC_ROOM, ADMIN_ROOM, roomExists } from './room.mjs';
-import { ADMIN_OPS, count, flush, logErr, daily, pubStats } from './ops.mjs';
+import { ADMIN_OPS, count, flush, logErr, daily, pubStats, tagReq, d1Top } from './ops.mjs';
 import { PUBLIC_SAYT, oyinList, oyinGet, who } from './sayt.mjs';
 import { PUBLIC_SAYT3, ADMIN_SAYT3, jonli, videos, hamjamiyat, ugImg } from './sayt3.mjs';
 import { PUBLIC_GOOGLE } from './google.mjs';
@@ -343,6 +343,8 @@ async function d1Slow(S, a, b) {
 }
 async function handle(S, b) {
   const a = String(b.a || '');
+  S.tag = a.slice(0, 40) || '?'; // 13.12 (D1 limiti): o'qishlar shu amal nomiga yoziladi (ops.mjs d1Top)
+  tagReq(S.tag);
   if (ipSlow(a, b._ip)) return { err: 'slow' };
   if (await d1Slow(S, a, b)) return { err: 'slow' };
   await loadGroups(S);
@@ -412,6 +414,12 @@ const app = {
     count('req');
     const S = new Store(env.DB, env, ctx);
     S.dev = devHost(new URL(req.url).hostname);
+    {
+      const u0 = new URL(req.url);
+      S.tag = u0.searchParams.get('action')
+        ? 'g:' + String(u0.searchParams.get('action')).slice(0, 30)
+        : 'p:' + u0.pathname.slice(0, 30);
+    }
     ctx.waitUntil(flush(S));
     // Bir martalik e'lon/tozalashlar (v20, v34–v37; har biri o'z kv belgisi bilan): 16.11 audit — har izolyat ochilishida 5 ta D1 yozuvi o'rniga
     // bitta belgi (once_req_v38) o'qiladi; hammasi xatosiz o'tgach belgi qo'yiladi. v35 kick (faqat 12.10) olib tashlandi.
@@ -677,6 +685,7 @@ const app = {
     // 16.11 audit: soatlik ishlar ikkiga bo'lindi — :00 da foydalanuvchiga xabar yuboradigan ishlar (vaqti o'zgarmaydi),
     //      :30 da texnik ishlar (kutish ro'yxati, liga zaxirasi, DHN/arena sozlash, guruh muddati, baza nazorati, bir martalik ishlar)
     const S = new Store(env.DB, env, ctx);
+    S.tag = 'cron:' + event.cron; // 13.12: cron o'qishlari alohida ko'rinadi
     const run = async (k, f) => {
       try {
         await f(S);
@@ -909,8 +918,9 @@ async function dbWatch(S) {
   await flush(S, true);
   const d = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10),
     rr = (await S.db.prepare("SELECT n FROM stat WHERE day = ? AND k = 'rr'").bind(d).first())?.n || 0;
+  // 13.12 (Sultan, D1 limiti): 70% dan ogohlantirish + eng ko'p o'qigan 5 amal (ops.mjs d1Top)
   if (
-    rr > 4.5e6 &&
+    rr > 3.5e6 &&
     (
       await S.db
         .prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)')
@@ -918,13 +928,13 @@ async function dbWatch(S) {
         .run()
     ).meta.changes
   )
-    // 15.11: 90% (egasi: «90 foizdan oshsa yetadi»)
     await notifyTeachers(S, 'tAlert', {
       w: 'Baza',
       m:
-        '⚠️ Baza limiti 90%: bugun ' +
+        '⚠️ Baza o‘qishlari 70% dan oshdi: bugun ' +
         Math.round(rr / 1e5) / 10 +
-        ' mln / 5 mln qator o‘qildi. Limit tugasa ilova ertasigacha ishlamaydi.',
+        ' mln / 5 mln qator. Eng ko‘p o‘qiganlar: ' +
+        (await d1Top(S, d, 5)).map(x => `${x.a} ${Math.round(x.rr / 1e3)}k`).join(', '),
     });
   // 16-poll (15): so'rovlar soni (bepul 100 ming/kun) va xatolar sakrashi — kuniga bir martadan ogohlantirish
   const st = (await S.db.prepare("SELECT k, n FROM stat WHERE day = ? AND k IN ('req', 'err')").bind(d).all()).results,

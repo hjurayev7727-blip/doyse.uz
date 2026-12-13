@@ -331,7 +331,7 @@ function nishonQoy(n) {
 function chatKuzat() {
   kuzat(() => chatSoni());
   clearInterval(chatVaqt);
-  chatVaqt = setInterval(() => document.visibilityState === 'visible' && chatSoni(), 45_000);
+  chatVaqt = setInterval(() => document.visibilityState === 'visible' && chatSoni(), 120_000); // 13.12 (D1 limiti): 45 s → 2 daqiqa
   document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && chatSoni());
 }
 

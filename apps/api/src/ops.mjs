@@ -14,12 +14,29 @@ export function count(k, n = 1) {
   pending += n;
 }
 // 06.10: D1 o'qilgan qatorlar hisobi (bepul limit 5 mln/kun) — stat.k = 'rr'; flush chastotasini oshirmaydi
-export function countRows(n) {
-  n = Number(n) || 0;
-  if (n > 0) CNT.set('rr', (CNT.get('rr') || 0) + n);
+// 13.12 (D1 limiti): yozilgan qatorlar ham (stat.k = 'rw', limit 100 ming/kun) va har amal bo'yicha taqsimot —
+// kv 'rrd_<kun>' = {amal: [o'qilgan, so'rovlar, yozilgan]} (flush'da bitta qator bilan birlashtiriladi)
+const TAG = new Map();
+const tagAdd = (tag, i, n) => {
+  const k = String(tag || '-').slice(0, 40),
+    x = TAG.get(k) || [0, 0, 0];
+  x[i] += n;
+  TAG.set(k, x);
+};
+export function tagReq(tag) {
+  tagAdd(tag, 1, 1);
 }
-// D1 ni o'rab, har all()/run()/first()/batch() natijasidagi meta.rows_read ni hisoblaydi
-export function meterDb(db) {
+export function countRows(n, tag, w) {
+  n = Number(n) || 0;
+  w = Number(w) || 0;
+  if (n > 0) CNT.set('rr', (CNT.get('rr') || 0) + n);
+  if (w > 0) CNT.set('rw', (CNT.get('rw') || 0) + w);
+  if (n > 0) tagAdd(tag, 0, n);
+  if (w > 0) tagAdd(tag, 2, w);
+}
+const meta = (r, own) => countRows(r?.meta?.rows_read, own?.tag, r?.meta?.rows_written);
+// D1 ni o'rab, har all()/run()/first()/batch() natijasidagi meta.rows_read ni hisoblaydi; own — Store (own.tag — joriy amal nomi)
+export function meterDb(db, own) {
   if (!db || db.__m) return db;
   const wrap = st =>
     new Proxy(st, {
@@ -30,14 +47,14 @@ export function meterDb(db) {
         if (p === 'all' || p === 'run')
           return async (...a) => {
             const r = await v.apply(t, a);
-            countRows(r?.meta?.rows_read);
+            meta(r, own);
             return r;
           };
         // 16.11 audit: first() meta bermaydi — all() orqali (COUNT(*) skanlari ham hisobga kiradi); first('ustun') — shu ustun qiymati
         if (p === 'first')
           return async col => {
             const r = await t.all();
-            countRows(r?.meta?.rows_read);
+            meta(r, own);
             const row = r?.results?.[0] ?? null;
             return col == null ? row : (row?.[col] ?? null);
           };
@@ -51,7 +68,7 @@ export function meterDb(db) {
       if (p === 'batch')
         return async list => {
           const r = await t.batch(list.map(x => x?.__raw || x));
-          for (const x of r || []) countRows(x?.meta?.rows_read);
+          for (const x of r || []) meta(x, own);
           return r;
         };
       const v = t[p];
@@ -59,25 +76,47 @@ export function meterDb(db) {
     },
   });
 }
+// 13.12: kunlik amal taqsimotini qo'shib boradi (eski qiymat + yangi, kalit bo'yicha yig'indi)
+const TAG_SQL = `INSERT INTO kv (k, v) VALUES (?1, ?2) ON CONFLICT(k) DO UPDATE SET v = (
+  SELECT json_group_object(t, json(x)) FROM (
+    SELECT t, json_array(SUM(a), SUM(b), SUM(c)) x FROM (
+      SELECT key t, json_extract(value, '$[0]') a, json_extract(value, '$[1]') b, json_extract(value, '$[2]') c FROM json_each(kv.v)
+      UNION ALL SELECT key, json_extract(value, '$[0]'), json_extract(value, '$[1]'), json_extract(value, '$[2]') FROM json_each(excluded.v)
+    ) GROUP BY t))`;
+/** Bugungi (yoki berilgan kun) eng ko'p o'qigan amallar: [{a, rr, n, rw}] */
+export async function d1Top(S, day = dayTK(), lim = 15) {
+  const m = (await S.get('rrd_' + day)) || {};
+  return Object.entries(m)
+    .map(([a, x]) => ({ a, rr: x?.[0] || 0, n: x?.[1] || 0, rw: x?.[2] || 0 }))
+    .sort((p, q) => q.rr - p.rr)
+    .slice(0, lim);
+}
 export async function flush(S, force) {
   if (!pending || (!force && now() - lastFlush < 60e3 && pending < 300)) return;
   const day = dayTK(),
-    rows = [...CNT.entries()];
+    rows = [...CNT.entries()],
+    tags = [...TAG.entries()];
   CNT.clear();
+  TAG.clear();
   pending = 0;
   lastFlush = now();
   try {
-    await S.db.batch(
-      rows.map(([k, n]) =>
+    await S.db.batch([
+      ...rows.map(([k, n]) =>
         S.db
           .prepare('INSERT INTO stat (day, k, n) VALUES (?, ?, ?) ON CONFLICT(day, k) DO UPDATE SET n = n + excluded.n')
           .bind(day, k, n),
       ),
-    );
+      ...(tags.length ? [S.db.prepare(TAG_SQL).bind('rrd_' + day, JSON.stringify(Object.fromEntries(tags)))] : []),
+    ]);
   } catch {
     rows.forEach(([k, n]) => {
       count(k, n);
     });
+    for (const [k, x] of tags)
+      x.forEach((n, i) => {
+        if (n) tagAdd(k, i, n);
+      });
   }
 }
 export async function logErr(S, where, e) {
@@ -144,6 +183,7 @@ export async function daily(S) {
   await pruneSnapshots(S, 14);
   await S.db.batch([
     S.db.prepare('DELETE FROM stat WHERE day < ?').bind(dayTK(now() - 60 * 864e5)),
+    S.db.prepare("DELETE FROM kv WHERE k >= 'rrd_' AND k < ?").bind('rrd_' + dayTK(now() - 30 * 864e5)), // 13.12: amal taqsimoti — 30 kun
     S.db
       .prepare(
         "DELETE FROM kv WHERE ((k >= 'lfi_' AND k < 'lfi_\uffff') OR (k >= 'pf_' AND k < 'pf_\uffff')) AND json_extract(v, '$.until') < ?",
@@ -484,6 +524,7 @@ export const ADMIN_OPS = {
       day: today,
       limits: { req: 100000, doreq: 100000, d1w: 100000, d1r: 5000000 },
       counts: cnt,
+      d1Top: await d1Top(S, today, 20), // 13.12: bugun eng ko'p o'qigan amallar [{a, rr, n, rw}]
       rooms,
       errs: await S.get('errs', []),
       slow: await S.get('slowlog', []),
