@@ -391,8 +391,8 @@ export { ism };
 export function qisqaSon(n) {
   n = Number(n) || 0;
   const k = (x, d) => (Math.floor((x / d) * 10) / 10).toFixed(1).replace(/\.0$/, '').replace('.', ',');
-  if (n >= 1e9) return k(n, 1e9) + ' mlrd';
-  if (n >= 1e6) return k(n, 1e6) + ' mln';
-  if (n >= 1e4) return k(n, 1e3) + ' ming';
+  if (n >= 1e9) return k(n, 1e9) + 'B';
+  if (n >= 1e6) return k(n, 1e6) + 'M';
+  if (n >= 1e4) return k(n, 1e3) + 'K';
   return son(n);
 }

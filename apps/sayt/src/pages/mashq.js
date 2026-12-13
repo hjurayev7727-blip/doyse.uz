@@ -246,6 +246,11 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     if (!R.blits && !R.sprint && rejim !== 'bugun' && rejim !== 'diagnostika' && rejim !== 'mavzu' && rejim !== 'qonun' && !(sert(query) && rejim === 'aqlli')) api('weak.ans', { stok: S.stok, id: q.id, ok });
     chiz();
     if (R.blits) setTimeout(keyingi, ok ? 700 : 1600);
+    // V19 (13.12, Sultan): to'g'ri javobda 1.4 soniyadan keyin o'zi o'tadi; noto'g'rida izoh o'qiladi, «Keyingi» bosiladi
+    else if (ok && i + 1 < N && !R.blok) {
+      const k = i;
+      setTimeout(() => i === k && !tugadi && tanlov !== null && keyingi(), 1400);
+    }
   }
 
   function keyingi() {

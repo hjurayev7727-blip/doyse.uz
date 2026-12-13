@@ -669,7 +669,7 @@ function suhbat(xona) {
     const pastda = ro.scrollHeight - ro.scrollTop - ro.clientHeight < 80;
     const top = ro.scrollTop;
     const oxir = L.at(-1);
-    mount(ro, ...(L.length ? L.flatMap(pufak) : [h('p.kichik.chat-bosh', 'Hali xabar yo‘q. Birinchi bo‘lib yozing!')]), dm && oxir?.me && korildiT >= oxir.ts ? h('small.chat-korildi', 'Ko‘rildi ' + soat(korildiT)) : null);
+    mount(ro, ...(L.length ? L.flatMap(pufak) : [h('div.chat-bosh', h('p', 'Birinchi bo‘lib yozing 👋'), h('button.btn.btn--sariq.btn--kichik', { type: 'button', onclick: () => ((matn.value = 'Salom! 👋'), matn.focus()) }, 'Salom yozish'))]), dm && oxir?.me && korildiT >= oxir.ts ? h('small.chat-korildi', 'Ko‘rildi ' + soat(korildiT)) : null);
     ro.scrollTop = pastga || pastda ? ro.scrollHeight : top;
   }
   const javobChiz = () => {
