@@ -561,3 +561,15 @@ button.qator.qonun--yoq { width: 100%; text-align: left; font: inherit; color: i
   .sert-yol--3 .sert-yol__q + .sert-yol__q { border-left: 0; border-top: 1px solid var(--chiziq, #eee); }
   .sert-yol--3 .sert-yol__q { padding: 14px 16px; }
 }
+/* 13.12 (M8, M10): oq kartada sarlavha va hafta kunlari oq rangda qolib ko'rinmay qolgan edi (.sert-yol .h3 / .hafta__kun — qora fon uchun) */
+.sert-yol.sert-yol--3 .h3 { color: inherit; margin: 0; }
+.sert-yol--3 .hafta { justify-self: stretch; }
+.sert-yol--3 .hafta__kun { color: inherit; opacity: 0.75; }
+.sert-yol--3 .hafta__kun--bugun, .sert-yol--3 .hafta__kun--tayyor { opacity: 1; }
+.sert-yol--3 .hafta__nuqta { width: 28px; height: 28px; border-color: var(--chiziq, #ddd); }
+.sert-yol--3 .hafta__kun--tayyor .hafta__nuqta { border-color: var(--sariq); }
+.sert-yol--3 .hafta__kun--bugun .hafta__nuqta { border-color: var(--sariq); }
+.sert-yol--3 .hafta__kun > span:last-child { display: block !important; }
+.sert-yol--3 .hafta__izoh { color: inherit; opacity: 0.75; margin: 0; }
+.sert-yol--3 .sert-yol__izoh { margin: 0; opacity: 0.75; font-size: 13px; }
+.sert-dq__ik { display: grid; place-items: center; width: 36px; height: 50px; border-radius: 8px; background: var(--sariq); color: var(--ustida-sariq, #1a1a1a); } /* M12 */

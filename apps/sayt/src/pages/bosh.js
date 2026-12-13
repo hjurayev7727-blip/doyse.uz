@@ -13,6 +13,7 @@ import { rasmKartalar, sekSarlavha, ommabopQator, progress } from '../ui/kompone
 import { logo } from '../ui/qobiq.js';
 import { muqova } from './fanlar.js';
 import { kitobMuqovalar } from '../ui/kitoblar.js';
+import { duelChaqir } from '../ui/odamtanla.js';
 import './bosh.css';
 
 const R = id => `/rasm/oyin/${id}.webp`;
@@ -216,11 +217,37 @@ const vaqtOldin = ts => {
   const d = Math.max(0, Date.now() - ts) / 60000;
   return d < 1 ? 'hozir' : d < 60 ? Math.round(d) + ' daq oldin' : d < 1440 ? Math.round(d / 60) + ' soat oldin' : sana(ts);
 };
+/** 13.12 (M7): 10 daqiqadan eski holat — o'tgan zamonda («O'yin o'ynayapti» -> «O'yin o'ynadi»). */
+const YANGI_MS = 10 * 60e3;
+const OTGAN = [
+  [/Duelda o'ynayapti$/, "Duelda o'ynadi"],
+  [/o'ynayapti$/, "o'ynadi"],
+  [/o'qiyapti$/, "o'qidi"],
+  [/ishlayapti$/, 'ishladi'],
+  [/tayyorlanyapti$/, 'tayyorlandi'],
+  [/tuzyapti$/, 'tuzdi'],
+  [/^Darsda$/, 'Darsda edi'],
+  [/^Chatda$/, 'Chatda edi'],
+];
+export const otganZamon = m => {
+  const t = String(m || '').replace(/[ʼ‘’`]/g, "'");
+  for (const [re, al] of OTGAN) if (re.test(t)) return t.replace(re, al);
+  return m;
+};
+/** M6: har odam — bitta qator (eng oxirgi faolligi), ko'pi bilan 5 kishi. */
+export const lentaTozala = (L, hozir = Date.now()) => {
+  const kor = new Set();
+  return [...L]
+    .sort((a, b) => (b.ts || 0) - (a.ts || 0))
+    .filter(x => x && !kor.has(x.id) && kor.add(x.id))
+    .slice(0, 5)
+    .map(x => (hozir - (x.ts || 0) > YANGI_MS && !x.akt ? { ...x, m: otganZamon(x.m), eski: 1 } : x));
+};
 function faollikLenta() {
   const joy = h('div.uy-lenta', { role: 'list', 'aria-labelledby': 'uy-len' }, ...[0, 1, 2].map(() => h('div.uy-lenta__q.skelet', { 'aria-hidden': 'true' })));
   api('ij.people', { stok: S.stok })
     .then(r => {
-      const L = (r.ok ? r.lenta || [] : []).slice(0, 6);
+      const L = lentaTozala(r.ok ? r.lenta || [] : []);
       if (!L.length)
         return joy.replaceChildren(
           h('div.uy-lenta__bosh', h('p', 'Guruhdoshlaringiz test ishlasa yoki o‘ynasa — shu yerda ko‘rinadi.'), h('a.btn.btn--oq.btn--kichik', { href: '/chat?k=odamlar' }, 'Odam topish')),
@@ -232,8 +259,9 @@ function faollikLenta() {
             { role: 'listitem' },
             h('span.chat-av', { class: x.onl ? 'chat-av--onl' : '' }, harf(x.n)),
             h('span.uy-lenta__m', h('span', h('b', x.n), ' ', x.m), h('small', vaqtOldin(x.ts) + (x.onl ? ' · onlayn' : ''))),
-            x.akt
-              ? h('a.btn.btn--sariq.btn--kichik', { href: '/duel' }, 'Duel')
+            // M7: «Qo'shilish» faqat hozir faol bo'lsa; aks holda shu odamni duelga chaqirish (Q11)
+            x.akt || x.eski
+              ? h('button.btn.btn--sariq.btn--kichik', { type: 'button', onclick: () => duelChaqir({ id: x.id, n: x.n }) }, 'Duel')
               : h('a.btn.btn--oq.btn--kichik', { href: '/chat/' + encodeURIComponent('f:' + x.id) }, 'Qo‘shilish'),
           ),
         ),
@@ -306,22 +334,25 @@ function progressKarta() {
 
 /** Q34 + Q35 (12.12): ustoz yuzi (kanal rasmi) va kanalning oxirgi 3 ta posti. */
 function kanalBlok() {
-  const joy = h('div.uy-kanal__ichi', ...[0, 1, 2].map(() => h('div.uy-kanal__post.skelet', { 'aria-hidden': 'true' })));
+  const joy = h('div.uy-kanal__ichi.karta', ...[0, 1, 2].map(() => h('div.uy-kanal__post.skelet', { 'aria-hidden': 'true' })));
   const bosh = h('div.uy-kanal__ustoz');
   const blok = h('section.uy-kanal', { 'aria-labelledby': 'uy-kan' }, sekSarlavha('Ustoz kanalidan', { id: 'uy-kan', barchasi: 'https://t.me/huquq_juraev' }), bosh, joy);
   apiGet('kanal', {}, { ttl: 900_000 })
     .then(r => {
       const L = r?.list || [];
       if (!L.length) return blok.remove();
-      mount(bosh, r.foto ? h('img.uy-kanal__foto', { src: r.foto, alt: '', width: 48, height: 48, loading: 'lazy' }) : h('span.chat-av', 'SJ'), h('span', h('strong', r.nom || 'Sulton Juraev | Huquq'), h('small', 'Ustoz · har kuni yangi dars va maslahat')), h('a.btn.btn--oq.btn--kichik', { href: 'https://t.me/' + r.kanal, target: '_blank', rel: 'noopener' }, ikon('telegram', { o: 16 }), 'Obuna'));
+      // 13.12 (M5): kanal rasmi o'z serverimiz orqali; yuklanmasa bosh harflar
+      const nom = r.nom || 'Sulton Juraev | Huquq';
+      const harfAv = () => h('span.chat-av', harf(nom.replace(/[^\p{L}\s]/gu, ' ')));
+      const foto = r.foto ? h('img.uy-kanal__foto', { src: r.foto, alt: '', width: 48, height: 48, loading: 'lazy', onerror: e => e.currentTarget.replaceWith(harfAv()) }) : harfAv();
+      mount(bosh, foto, h('span', h('strong', nom), h('small', 'Ustoz · har kuni yangi dars va maslahat')), h('a.btn.btn--oq.btn--kichik', { href: 'https://t.me/' + r.kanal, target: '_blank', rel: 'noopener' }, ikon('telegram', { o: 16 }), 'Obuna'));
+      // 13.12 (Sultan M1: «rasmsiz, faqat matn»; «olib tashla, qisqa lentacha bo'lsa yetadi»): har post — bitta qisqa qator
       joy.replaceChildren(
         ...L.map(p =>
           h(
-            'a.uy-kanal__post.karta',
-            { href: p.url, target: '_blank', rel: 'noopener' },
-            p.rasm ? h('img', { src: p.rasm, alt: '', loading: 'lazy' }) : null,
-            h('span.uy-kanal__matn', p.matn || 'Rasmli post'),
-            h('small', p.ts ? sana(p.ts) : ''),
+            'div.uy-kanal__post',
+            h('a.uy-kanal__matn', { href: p.url, target: '_blank', rel: 'noopener' }, String(p.matn || '').split('\n')[0]),
+            p.duel ? h('a.btn.btn--sariq.btn--kichik', { href: '/duel/' + encodeURIComponent(p.duel) }, 'Duelga qo‘shilish') : h('small', p.ts ? sana(p.ts) : ''),
           ),
         ),
       );

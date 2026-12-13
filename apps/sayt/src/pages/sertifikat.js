@@ -78,8 +78,12 @@ export default async function sertifikat({ p }) {
       'Maktab darsliklari',
       { id: 's-d' },
       // P44 (12.12): ixcham qatorlar, kichik muqova
-      h('div.ruyxat.sert-dq', ...DARSLIKLAR.map(d => h('a.sert-dq__q', { href: '/sertifikat/darslik/' + d.sinf }, h('img.sert-dq__muq', { src: '/rasm/darslik/dha-' + d.sinf + '.webp', alt: '', loading: 'lazy', width: 36, height: 50 }), h('span.sert-dq__matn', h('strong', d.nom), h('span.kichik', son(d.darslar.length) + ' ta dars · har darsda test')), ikon('ong', { o: 18 })))),
-      h('div.ruyxat', qator({ url: '/sertifikat/giper', nom: 'GIPER dasturi', izoh: GIPER.length + ' kunlik tayyorlov', ikonka: 'kalendar', rang: '#C99400' })),
+      // M12 (13.12): GIPER — alohida kulrang karta emas, shu ro'yxatning oddiy oq qatori
+      h(
+        'div.ruyxat.sert-dq',
+        ...DARSLIKLAR.map(d => h('a.sert-dq__q', { href: '/sertifikat/darslik/' + d.sinf }, h('img.sert-dq__muq', { src: '/rasm/darslik/dha-' + d.sinf + '.webp', alt: '', loading: 'lazy', width: 36, height: 50 }), h('span.sert-dq__matn', h('strong', d.nom), h('span.kichik', son(d.darslar.length) + ' ta dars · har darsda test')), ikon('ong', { o: 18 }))),
+        h('a.sert-dq__q', { href: '/sertifikat/giper' }, h('span.sert-dq__muq.sert-dq__ik', ikon('kalendar', { o: 20 })), h('span.sert-dq__matn', h('strong', 'GIPER dasturi'), h('span.kichik', GIPER.length + ' kunlik tayyorlov')), ikon('ong', { o: 18 })),
+      ),
     );
   } else if (tab === 'kitoblar') {
     ichi = kitoblarBlok({ izoh: null });
@@ -172,6 +176,8 @@ function kunlikYol({ kun, oraliq, zaif }) {
       'div.sert-yol__q',
       h('span.kichik', 'Taxminiy natija'),
       h('strong.sert-yol__taxmin-son', oraliq ? oraliq.join('–') + '%' : '—'),
+      // M9 (13.12): raqam nimani bildirishi yozib qo'yildi
+      h('p.sert-yol__izoh', oraliq ? 'Imtihonda kutilgan ball — sinov va qonun testlaringiz bo‘yicha' : 'Birinchi testdan keyin hisoblanadi'),
       h('ol.hafta', { 'aria-label': 'Bu hafta: ' + tayyorKun + '/7 kun' }, ...kunlar),
       h('span.hafta__izoh', 'Bu hafta: ' + tayyorKun + '/7 kun'),
     ),
