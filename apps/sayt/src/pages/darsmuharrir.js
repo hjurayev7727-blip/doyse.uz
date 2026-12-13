@@ -74,7 +74,7 @@ async function yangi(q) {
     qadamlar.children[++qi].className = 'faol';
   }, goal ? 3500 : 900);
   const kut = h('div.sahifa', sarlavha({ yol: YOL, nom: "Dars yig'ilmoqda" }), h('div.dm-yuk', h('span.dm-aylana'), qadamlar));
-  const qayt = (nom, matn, ...t) => kut.replaceChildren(sarlavha({ yol: YOL, nom }), xabarnoma(matn, 'xato'), h('div.qator-amal', ...t, tugma('Studiyaga qaytish', { href: '/studiya#st-gen', tur: 'oq' })));
+  const qayt = (nom, matn, ...t) => kut.replaceChildren(sarlavha({ yol: YOL, nom }), xabarnoma(matn, 'xato'), h('div.qator-amal', ...t, tugma('Studiyaga qaytish', { href: '/studiya?tur=dars#st-gen', tur: 'oq' })));
   (async () => {
     let l;
     if (el && ELEMENT[el]) l = { nm: 'Yangi dars', set: SET_RE.test(set) ? set : '', fanN: '', tags: [], sg: [ELEMENT[el]()] };
@@ -113,8 +113,8 @@ function royxat(L) {
   );
   const node = h(
     'div.sahifa',
-    sarlavha({ yol: YOL, nom: 'Darslarim', izoh: L.length + ' ta dars', amal: tugma('Yangi dars', { href: '/studiya#st-gen', ikonka: 'plus' }) }),
-    L.length ? h('div.dm-royxat', ...qatorlar) : bosh({ ikonka: 'dars', nom: 'Hali dars yo‘q', matn: 'Generatorda mavzu va formatni tanlang — dars bir bosishda yig‘iladi.', amal: tugma("Dars yig'ish", { href: '/studiya#st-gen' }) }),
+    sarlavha({ yol: YOL, nom: 'Darslarim', izoh: L.length + ' ta dars', amal: tugma('Yangi dars', { href: '/studiya?tur=dars#st-gen', ikonka: 'plus' }) }),
+    L.length ? h('div.dm-royxat', ...qatorlar) : bosh({ ikonka: 'dars', nom: 'Hali dars yo‘q', matn: 'Generatorda mavzu va formatni tanlang — dars bir bosishda yig‘iladi.', amal: tugma("Dars yig'ish", { href: '/studiya?tur=dars#st-gen' }) }),
   );
   return { title: 'Darslarim', node };
 }

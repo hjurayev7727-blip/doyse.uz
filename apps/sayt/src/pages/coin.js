@@ -54,7 +54,7 @@ const tg = () => window.Telegram?.WebApp;
 
 export default async function coin({ p = {} }) {
   const bolim = BOLIM.find(b => b.id === (p.bolim || '')) || BOLIM[0];
-  const yol = [{ nom: 'Bosh', url: '/' }, { nom: 'Shaxsiy kabinet', url: '/kabinet' }];
+  const yol = [{ nom: 'Bosh', url: '/' }, { nom: 'Profil', url: '/kabinet' }];
   if (!kirganmi()) return { title: 'Doyse coin', node: h('div.sahifa', sarlavha({ yol, nom: 'Doyse coin' }), kirishKerak('Coin markazi')) };
   // P65 (12.12): «fan tanlang» darvozasi yo'q — profil topilmasa sessiya qayta yuklanadi
   if (!S.stok) await (await import('../core/sessiya.js')).yuklash().catch(() => {});

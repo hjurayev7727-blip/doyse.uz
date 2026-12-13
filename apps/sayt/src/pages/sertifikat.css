@@ -334,7 +334,7 @@
 .qv {
   border: 0;
   padding: var(--s5);
-  border-radius: 24px;
+  border-radius: var(--r);
   width: min(460px, calc(100vw - 24px));
   background: var(--yuza);
   color: var(--matn);
@@ -573,3 +573,14 @@ button.qator.qonun--yoq { width: 100%; text-align: left; font: inherit; color: i
 .sert-yol--3 .hafta__izoh { color: inherit; opacity: 0.75; margin: 0; }
 .sert-yol--3 .sert-yol__izoh { margin: 0; opacity: 0.75; font-size: 13px; }
 .sert-yol--3 .sert-yol__kun small { color: inherit; opacity: 0.75; font-size: 16px; font-weight: 600; } /* 13.12: «kun» oq kartada ko'rinmasdi */
+
+/* 13.12 (real Telegram Web): hafta yo'li tor kartada o'ngga chiqib ketardi */
+.hafta {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+@media (max-width: 480px) {
+  .hafta__nuqta {
+    width: 28px;
+    height: 28px;
+  }
+}

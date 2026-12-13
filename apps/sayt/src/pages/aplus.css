@@ -4,7 +4,7 @@
   width: min(440px, 100%);
   background: var(--fon);
   border: 1px solid var(--chiziq);
-  border-radius: 24px;
+  border-radius: var(--r);
   box-shadow: var(--soya-kotar);
   padding: 28px 22px 22px;
   text-align: center;

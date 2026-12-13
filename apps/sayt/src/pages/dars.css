@@ -86,3 +86,14 @@
 .dl-qator { display: flex; gap: 10px; align-items: center; }
 .dl-qator .qator__matn { flex: 1; min-width: 0; }
 .dars-rol { margin-bottom: 12px; }
+/* U22 (13.12): kunlar bosiladi, ostida o'sha kun ro'yxati */
+.dars-hafta li { padding: 0; }
+.dars-hafta li button { display: grid; gap: 2px; width: 100%; padding: 8px 0; border: 0; border-radius: 12px; background: none; color: inherit; font: inherit; cursor: pointer; }
+.dars-hafta li button:disabled { cursor: default; }
+.dars-hafta li button.tanlangan { outline: 2px solid var(--matn); outline-offset: -2px; }
+.dars-hafta__ruyxat { margin-top: 10px; }
+/* U8: rol almashtirish — bitta kichik havola */
+.dars-rol { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 12px; }
+/* U24: o'zingiz bergan topshiriq */
+.vz-karta--mening { border-left-color: #0e7c66; }
+.dars-qadam-qator { margin: 8px 0 0; }

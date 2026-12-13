@@ -368,7 +368,7 @@ function odamlar(O) {
     },
   });
   const yashir = h('input', { type: 'checkbox', checked: !holatYashirin(), onchange: e => (localStorage.setItem('dy_holat', e.target.checked ? '1' : '0'), holatPing(location.pathname, true), xabarnoma(e.target.checked ? 'Holatingiz boshqalarga ko‘rinadi' : 'Holatingiz yashirildi', 'ok')) });
-  const guruh = (nom, L, izoh) => L?.length && h('section.chat-odam-g', h('h3', nom, h('small', String(L.length))), h('div.chat-royxat', { role: 'list' }, ...L.map(x => odamKarta(x, izoh?.(x)))));
+  const guruh = (nom, L, izoh) => L?.length ? h('section.chat-odam-g', h('h3', nom, h('small', String(L.length))), h('div.chat-royxat', { role: 'list' }, ...L.map(x => odamKarta(x, izoh?.(x))))) : null;
   const hech = !O.onlayn.length && !O.tavsiya.length && !O.dostlar.length;
   return h(
     'div.chat-odamlar',
@@ -669,7 +669,7 @@ function suhbat(xona) {
     const pastda = ro.scrollHeight - ro.scrollTop - ro.clientHeight < 80;
     const top = ro.scrollTop;
     const oxir = L.at(-1);
-    mount(ro, ...(L.length ? L.flatMap(pufak) : [h('p.kichik.chat-bosh', 'Hali xabar yo‘q. Birinchi bo‘lib yozing!')]), dm && oxir?.me && korildiT >= oxir.ts ? h('small.chat-korildi', 'Ko‘rildi ' + soat(korildiT)) : null);
+    mount(ro, ...(L.length ? L.flatMap(pufak) : [h('div.chat-bosh', h('p', 'Birinchi bo‘lib yozing 👋'), h('button.btn.btn--sariq.btn--kichik', { type: 'button', onclick: () => ((matn.value = 'Salom! 👋'), matn.focus()) }, 'Salom yozish'))]), dm && oxir?.me && korildiT >= oxir.ts ? h('small.chat-korildi', 'Ko‘rildi ' + soat(korildiT)) : null);
     ro.scrollTop = pastga || pastda ? ro.scrollHeight : top;
   }
   const javobChiz = () => {

@@ -35,16 +35,16 @@
 
   /* shisha (H1, J2): faqat panel va menyularda */
   /* 12.12 (G1, H4): suzuvchi qismlar — menyu, yuqori panel, tablar, avatar menyusi, Murojaat oynasi */
-  --shisha: rgba(255, 255, 255, 0.66);
+  --shisha: rgba(255, 255, 255, 0.9); /* U35 (13.12): shisha qoladi, ko'proq oq */
   --shisha-kok: rgba(26, 23, 18, 0.9);
   --shisha-chiziq: rgba(16, 24, 40, 0.07);
   --soya-shisha: 0 1px 0 rgba(255, 255, 255, 0.8) inset, 0 10px 30px rgba(16, 24, 40, 0.08), 0 1px 3px rgba(16, 24, 40, 0.06);
   --blur: saturate(180%) blur(20px);
 
   /* shakl */
-  --r: 20px; /* v21: katta bloklar */
-  --r-sm: 16px;
-  --r-xs: 12px;
+  --r: 16px; /* U34 (13.12): kartalar oq, 16px burchak, yengil soya */
+  --r-sm: 12px;
+  --r-xs: 10px;
   --r-pill: 999px;
   /* yumshoq, yoyilgan soya (qora dog' emas) */
   --soya: 0 1px 2px rgba(16, 24, 40, 0.03), 0 4px 16px rgba(16, 24, 40, 0.05);

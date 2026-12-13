@@ -126,7 +126,7 @@ async function kursSahifa(L, kod) {
           : !kirganmi()
             ? tugma('Kirish va boshlash', { href: '/kirish?qayt=' + encodeURIComponent('/kurslar/' + kod), ikonka: 'strelka' })
             : // P9 (12.12): tugma yozuvi holatga mos — olingan kursda «Boshlash/Davom ettirish», olinmaganda bepul modul tugagach «Sotib olish»
-              tugma(egasi || bepulKeyingi ? (tayyor ? 'Davom ettirish' : 'Kursni boshlash') : 'Sotib olish', { href: url(keyingi?.id), ikonka: egasi || bepulKeyingi ? 'strelka' : 'hamyon' }),
+              tugma(egasi || bepulKeyingi ? (tayyor ? 'Davom etish' : 'Boshlash') : 'Sotib olish', { href: url(keyingi?.id), ikonka: egasi || bepulKeyingi ? 'strelka' : 'hamyon' }),
       ),
     ),
   );

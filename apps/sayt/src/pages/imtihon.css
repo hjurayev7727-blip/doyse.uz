@@ -1491,3 +1491,87 @@ i.imt-n {
 @keyframes imt-yulduz { from { transform: scale(0) rotate(-30deg); opacity: 0; } to { transform: none; opacity: 1; } }
 @keyframes imt-kir { from { transform: translateY(10px); opacity: 0; } to { transform: none; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .imt-bayram, .imt-bayram__yulduz .bor { animation: none; } }
+
+/* 13.12 (Sultan): mashq/test sahifasi — pastda katta bo'sh joy qolmasin, javob "jonli" bo'lsin */
+.imt-tana--yakka {
+  align-content: stretch;
+}
+.imt-tana--yakka .imt-asosiy {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100dvh - 96px);
+}
+.imt-tana--yakka .imt-savol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.imt-tana--yakka .imt-variant {
+  margin-top: auto;
+  gap: 12px;
+}
+.imt-tana--yakka .imt-v {
+  min-height: 64px;
+}
+.imt-tana--yakka .imt-pastki {
+  position: sticky;
+  bottom: 0;
+  margin-top: 12px;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  background: var(--yuza);
+}
+.imt-progress i {
+  transition: width 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.imt-v--togri {
+  animation: imt-pop 0.35s ease;
+}
+.imt-v--xato {
+  animation: imt-qalt 0.35s ease;
+}
+.imt-fikr {
+  animation: imt-kel 0.3s ease;
+}
+.imt-seriya {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--sariq);
+  color: var(--ustida-sariq);
+  animation: imt-pop 0.4s ease;
+}
+@keyframes imt-pop {
+  50% {
+    transform: scale(1.04);
+  }
+}
+@keyframes imt-qalt {
+  25% {
+    transform: translateX(-6px);
+  }
+  75% {
+    transform: translateX(6px);
+  }
+}
+@keyframes imt-kel {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .imt-v--togri,
+  .imt-v--xato,
+  .imt-fikr,
+  .imt-seriya {
+    animation: none;
+  }
+}
+.imt-tana--yakka .imt-v {
+  align-items: center;
+}
+.imt-tana--yakka .imt-savol__matn {
+  font-size: 20px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}

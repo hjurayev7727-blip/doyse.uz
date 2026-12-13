@@ -909,7 +909,7 @@ export const PUBLIC_SAYT3 = {
     const until = Number(b.until) || 0;
     if (until < now() + 600e3 || until > now() + 31 * DAY) return { err: 'until' };
     const id = now().toString(36);
-    await S.set('gt_' + gr + '_' + id, { id, gr, ...m, until, c: now(), by: r.T.name });
+    await S.set('gt_' + gr + '_' + id, { id, gr, ...m, until, c: now(), by: r.T.name, tg: r.s.tg }); // U24: muallif
     return { ok: 1, id };
   },
   async 'web.gt.list'(S, b) {
@@ -954,7 +954,11 @@ export const PUBLIC_SAYT3 = {
         const t = parse(r.v);
         if (!t || t.until < now() - 3 * DAY) continue;
         const p = await S.get('gtr_' + t.id + '_' + s.tg);
+        // U24 (13.12): o'zi bergan topshiriq — «Siz bergan · guruh · N bajardi»
+        const mine = t.tg ? t.tg === s.tg : !!(s.name && t.by === s.name);
         out.push({
+          mine: mine ? 1 : 0,
+          done: mine ? (await kvRange(S, 'gtr_' + t.id + '_')).length : undefined,
           id: t.id,
           cls: t.cls || null,
           gid: t.gid,

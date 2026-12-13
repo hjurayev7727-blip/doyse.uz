@@ -108,65 +108,19 @@
 .mavzu__havola:hover {
   text-decoration: underline;
 }
-.yol {
-  list-style: none;
-  margin: 0 auto;
-  padding: var(--s4) 0;
-  max-width: 560px;
-  display: grid;
-  gap: var(--s2);
-  position: relative;
-}
-.yol::before {
-  content: '';
-  position: absolute;
-  top: 24px;
-  bottom: 24px;
-  left: 50%;
-  width: 4px;
-  margin-left: -2px;
-  border-radius: 2px;
-  background: var(--chiziq);
-}
-.yol__qadam {
-  position: relative;
-  display: grid;
-  grid-template-columns: 1fr 64px 1fr;
-  align-items: center;
-  gap: var(--s3);
-}
-.yol__tugun {
-  grid-column: 2;
-  display: grid;
-  place-items: center;
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
-  background: var(--sariq);
-  color: var(--ustida-sariq);
-  font: 700 20px var(--f-sarlavha);
-  text-decoration: none;
-  box-shadow: 0 4px 0 var(--sariq-bos);
-  transition: transform var(--tez) var(--ease);
-}
-.yol__tugun:hover {
-  transform: translateY(-2px);
-}
-.yol__nom {
-  grid-column: 3;
-  grid-row: 1;
-  color: inherit;
-  text-decoration: none;
-  font-weight: 600;
-  line-height: 1.35;
-}
-.yol__qadam--ong .yol__nom {
-  grid-column: 1;
-  text-align: right;
-}
-.yol__nom:hover {
-  text-decoration: underline;
-}
+/* U21 (13.12): o'quv yo'li — chapda bitta tik chiziq, nom o'ngda; holat ranglari */
+.yol { list-style: none; margin: 0; padding: var(--s2) 0; max-width: 640px; display: grid; gap: var(--s3); position: relative; }
+.yol::before { content: ''; position: absolute; top: 28px; bottom: 28px; left: 26px; width: 4px; border-radius: 2px; background: var(--chiziq); }
+.yol__qadam { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1fr); align-items: center; gap: var(--s4); }
+.yol__tugun { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; font: 700 18px var(--f-sarlavha); text-decoration: none; background: var(--yuza); color: var(--matn-2); border: 2px solid var(--chiziq); transition: transform var(--tez) var(--ease); }
+.yol__tugun:hover { transform: translateY(-2px); text-decoration: none; }
+.yol__qadam--tayyor .yol__tugun { background: #0E7C66; border-color: #0E7C66; color: #fff; }
+.yol__qadam--joriy .yol__tugun { background: var(--sariq); border-color: var(--sariq); color: var(--ustida-sariq); box-shadow: 0 4px 0 var(--sariq-bos); }
+.yol__nom { display: grid; gap: 2px; color: var(--matn); text-decoration: none; font-weight: 600; line-height: 1.35; }
+.yol__nom small { font-weight: 400; font-size: 13px; color: var(--matn-2); }
+.yol__qadam--kutmoqda .yol__nom { color: var(--matn-2); }
+.yol__nom:hover { text-decoration: underline; }
+.mavzu-bolim__iz { margin: var(--s4) 0 var(--s3); }
 /* fan ichidagi O'yinlar: mavzu bo'yicha tayyor o'yinlar */
 .oyin-mavzu {
   display: grid;
@@ -291,7 +245,7 @@
   max-height: 88vh;
   padding: 0;
   border: 0;
-  border-radius: 20px;
+  border-radius: var(--r);
   overflow: auto;
 }
 .mt-oyna::backdrop {

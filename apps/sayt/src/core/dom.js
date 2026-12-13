@@ -71,7 +71,7 @@ export function mount(el, ...kids) {
 /** Son formati: 12345 → "12 345", 12000 → "12 ming" (qisqa=true). */
 export function son(n, qisqa = false) {
   n = Number(n) || 0;
-  if (qisqa && n >= 1e6) return (n / 1e6).toFixed(n >= 1e7 ? 0 : 1).replace('.0', '').replace('.', ',') + ' mln';
+  if (qisqa && n >= 1e6) return (n / 1e6).toFixed(n >= 1e7 ? 0 : 1).replace('.0', '').replace('.', ',') + 'M';
   if (qisqa && n >= 1e4) return Math.round(n / 1e3) + ' ming';
   return n.toLocaleString('ru-RU').replace(/ /g, ' ');
 }

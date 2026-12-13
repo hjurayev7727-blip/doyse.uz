@@ -150,7 +150,7 @@
   gap: var(--s5);
   margin-top: var(--s6);
   padding: var(--s5) var(--s6);
-  border-radius: 22px;
+  border-radius: var(--r);
   background: var(--kok);
   color: #fff;
 }
@@ -330,7 +330,7 @@
 /* 12.12 H9, H13: Yangi dars — ikki yo'l */
 .g-ikki-yol { display: grid; grid-template-columns: 1fr 1.4fr; gap: 16px; align-items: start; }
 @media (max-width: 1023px) { .g-ikki-yol { grid-template-columns: 1fr; } }
-.g-yol { display: grid; gap: 12px; padding: 18px; border-radius: 20px; background: var(--yuza); box-shadow: var(--soya); min-width: 0; }
+.g-yol { display: grid; gap: 12px; padding: 18px; border-radius: var(--r); background: var(--yuza); box-shadow: var(--soya); min-width: 0; }
 .g-yol .g-forma { box-shadow: none; padding: 0; background: none; }
 .g-yol__bosh { display: flex; gap: 12px; align-items: flex-start; }
 .g-yol__bosh h3 { margin: 0; font-size: 18px; }
@@ -465,3 +465,12 @@
 .st-tanla__k strong { font-size: 15px; }
 .st-tanla__k small { color: var(--matn-2); font-size: 13px; line-height: 1.35; }
 .st-boshqa { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 16px; }
+/* U31 (13.12): turlar 3×2 tekis to'r (telefonda 2 ustun); U30: tanlangan tur — alohida qadam sahifasi */
+.st-tanla { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); }
+@media (max-width: 719px) { .st-tanla { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3); } }
+a.st-tanla__k { color: var(--matn); text-decoration: none; box-shadow: var(--soya); }
+a.st-tanla__k:hover { border-color: var(--sariq); text-decoration: none; }
+.st-qadam { display: flex; align-items: center; gap: var(--s4); margin: var(--s4) 0; }
+.st-qadam img { width: 96px; height: 54px; object-fit: cover; border-radius: 10px; flex: none; }
+.st-qadam > div { flex: 1; min-width: 0; }
+.st-qadam p { margin: 2px 0 0; }

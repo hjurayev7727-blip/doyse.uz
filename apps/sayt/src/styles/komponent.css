@@ -510,7 +510,7 @@
 .bosh-holat__ikon {
   width: 60px;
   height: 60px;
-  border-radius: 20px;
+  border-radius: var(--r);
   display: grid;
   place-items: center;
   background: var(--yuza-2);
@@ -759,7 +759,7 @@
   flex: none;
   display: grid;
   place-items: center;
-  border-radius: 24px;
+  border-radius: var(--r);
   background: var(--sariq-och);
   color: var(--diqqat);
 }
@@ -937,8 +937,14 @@
   margin: var(--s6) 0 var(--s4);
 }
 .sek__nom {
-  font: 600 clamp(22px, 2.4vw, 30px) / 1.2 var(--f-sarlavha);
-  color: var(--havola);
+  /* U19 + U36 (13.12): hamma bo'lim sarlavhalari qora, 20px (telefonda 18px) */
+  font: 700 20px / 1.25 var(--f-sarlavha);
+  color: var(--matn);
+}
+@media (max-width: 767px) {
+  .sek__nom {
+    font-size: 18px;
+  }
 }
 .sek__bar {
   display: inline-flex;
@@ -1090,7 +1096,7 @@
   display: grid;
   gap: var(--s5);
   padding: 24px 32px 24px;
-  border-radius: 22px;
+  border-radius: var(--r);
   background: var(--kok) var(--bb-rasm) center 40% / cover no-repeat;
   color: #fff;
 }
@@ -1479,7 +1485,7 @@ main button > span > strong + small {
   gap: 10px;
   min-height: 112px;
   padding: 14px 12px;
-  border-radius: 20px;
+  border-radius: var(--r);
   background: var(--yuza);
   box-shadow: 0 1px 2px rgb(16 24 40 / 0.06), 0 4px 14px rgb(16 24 40 / 0.06);
   color: var(--matn);
@@ -1525,7 +1531,7 @@ main button > span > strong + small {
 /* P72 (12.12): kod oynasi — telefonda pastdan, kompyuterda markazda */
 dialog.kod-oyna {
   border: 0;
-  border-radius: 24px;
+  border-radius: var(--r);
   padding: 20px;
   width: min(440px, calc(100vw - 24px));
   background: var(--yuza);
@@ -1592,7 +1598,7 @@ dialog.kod-oyna::backdrop { background: rgba(16, 24, 40, 0.45); }
   width: 72px;
   height: 72px;
   margin: 0 auto;
-  border-radius: 22px;
+  border-radius: var(--r);
   background: #e8f4fd;
   color: #229ed9;
 }
