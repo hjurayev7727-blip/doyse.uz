@@ -35,6 +35,16 @@ import { fioReg, nameOfTg } from './fio.mjs';
 import { issueToken, pwGen, siteAdmin, isAdminTg, adminRows } from './auth.mjs';
 import { mnomOf } from './game.mjs';
 import { starsPreCheckout, starsPaid, premiumOf } from './premium.mjs';
+import {
+  soddaOn,
+  soddaMatn,
+  soddaKb,
+  buyruqlarQoy,
+  kitobMsg,
+  kitobTolov,
+  yordamMsg,
+  yordamJavob,
+} from './botmenyu.mjs'; // 13.12: sodda bot
 import { payCardMsg, payPaymeMsg, payStarsMsg, payReceipt, teacherDecide } from './grow.mjs';
 import { onPollAnswer, quizMore, refRegister, setResume, topWeek } from './engage.mjs';
 import { detStart, detList, detClue, detAccuse } from './detective.mjs';
@@ -414,7 +424,10 @@ async function onPrivate(S, env, m) {
       else if (pay && !pay.startsWith('r_')) tmp.go = pay; // v13: duel_/hub_/quiz/detektiv/pay — ro'yxatdan o'tgach bajariladi (finishReg)
     }
     if (u.st === 'ok') {
-      await say(env, chat, t(L, 'menu'), u.r === 't' ? teacherKb(env, L) : menuKb(env, L, u.gr));
+      if (u.r !== 't' && !isArenaGr(u.gr) && soddaOn(S, tg)) {
+        await say(env, chat, soddaMatn, soddaKb(env)); // 13.12: 4 tugma
+        S.later(buyruqlarQoy(S, tgApi, null));
+      } else await say(env, chat, t(L, 'menu'), u.r === 't' ? teacherKb(env, L) : menuKb(env, L, u.gr));
       if (tmp.room) {
         await say(env, chat, t(L, 'live', { g: u.gr, m: '' }), joinKb(env, L, tmp.room));
         delete tmp.room;
@@ -429,6 +442,7 @@ async function onPrivate(S, env, m) {
       u.st = 'app';
       u.tmp = JSON.stringify(tmp);
       await saveUser(S, u);
+      if (env.BOT_SODDA === '1') return say(env, chat, soddaMatn, soddaKb(env)); // 13.12: yangi odamga ham 4 tugma
       return say(env, chat, t(u.lang, 'welcomeApp'), appKb(env, u.lang));
     }
     u.st = 'lang';
@@ -437,6 +451,21 @@ async function onPrivate(S, env, m) {
     return say(env, chat, t(L, 'hello'), langKb());
   }
   if (text === '/til' || text === '/lang') return say(env, chat, t(L, 'hello'), langKb());
+  // 13.12: sodda bot buyruqlari (sinovda faqat adminlar; BOT_SODDA=1 — hamma)
+  if (soddaOn(S, tg) && chat === tg) {
+    if (/^\/kitob(@\w+)?$/.test(text)) {
+      const r = await kitobMsg(S, tg);
+      return say(env, chat, r.text, r.kb);
+    }
+    if (/^\/yordam(@\w+)?$/.test(text) || (env.BOT_SODDA === '1' && /^\/help(@\w+)?$/.test(text))) {
+      const r = yordamMsg();
+      return say(env, chat, r.text, r.kb);
+    }
+    if (/^\/bot_sinov(@\w+)?$/.test(text) && isAdminTg(S, tg)) {
+      await buyruqlarQoy(S, tgApi, chat);
+      return say(env, chat, soddaMatn, soddaKb(env));
+    }
+  }
   if (text.startsWith('/shtab')) return teacherLink(S, env, u, chat, text.split(/\s+/)[1] || '');
   if (u.r === 'w') {
     // v20: seminarchi ustoz — SHTAB, Seminar, Bugungi hisobot (faqat o'z guruhlari); admin buyruqlari yo'q
@@ -637,6 +666,7 @@ async function onPrivate(S, env, m) {
         );
       return say(env, chat, t(L, 'askSent'), menuKb(env, L, u.gr));
     }
+    if (!isArenaGr(u.gr) && soddaOn(S, tg)) return say(env, chat, soddaMatn, soddaKb(env)); // 13.12
     return say(env, chat, t(L, 'menu'), menuKb(env, L, u.gr));
   }
 }
@@ -916,6 +946,15 @@ async function onCallback(S, env, q) {
   const u = await getUser(S, tg);
   if (!u || !chat) return;
   const tmp = tmpOf(u);
+  // 13.12: sodda bot tugmalari
+  if (d === 'm_kb' || d.startsWith('kbo_')) {
+    const r = d === 'm_kb' ? await kitobMsg(S, tg) : await kitobTolov(S, tg, u.name || q.from.first_name, d.slice(4));
+    return say(env, chat, r.text, r.kb);
+  }
+  if (d === 'm_yo' || d.startsWith('yq_')) {
+    const r = d === 'm_yo' ? yordamMsg() : yordamJavob(d.slice(3));
+    return say(env, chat, r.text, r.kb);
+  }
   if (d.startsWith('l_') && LANGS.includes(d.slice(2))) {
     u.lang = d.slice(2);
     const L = u.lang;
