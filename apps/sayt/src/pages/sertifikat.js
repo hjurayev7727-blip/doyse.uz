@@ -58,9 +58,6 @@ export default async function sertifikat({ p }) {
   const Q = r.qonunlar || [];
   const urinilgan = Q.filter(q => q.best != null);
   const ortacha = urinilgan.length ? Math.round(urinilgan.reduce((a, q) => a + q.best, 0) / urinilgan.length) : null;
-  // P7: taxminiy natija oralig'i — eng yaxshi sinov va qonunlar o'rtachasidan (±5)
-  const asos = r.bestRasmiy != null && ortacha != null ? Math.round((r.bestRasmiy + ortacha) / 2) : (r.bestRasmiy ?? ortacha);
-  const oraliq = asos != null ? [Math.max(0, asos - 5), Math.min(100, asos + 5)] : null;
   // Bugungi qadam: hali ishlanmagan yoki eng past natijali qonun
   const zaif = [...Q].sort((a, b) => (a.best ?? -1) - (b.best ?? -1))[0];
 
@@ -142,7 +139,7 @@ export default async function sertifikat({ p }) {
       sarlavha({ nom: 'Sertifikat' }),
       !kirganmi() && kirishKerak('Natijalarni saqlash va testlarni ishlash'),
       // Z17 (12.12): tepada imtihongacha kun + bugungi qadam + taxminiy natija; kitoblar — «Kitoblar» tabida
-      kunlikYol({ kun, oraliq, zaif }),
+      kunlikYol({ kun, zaif }),
       tabNav,
       ichi,
     ),
@@ -150,7 +147,7 @@ export default async function sertifikat({ p }) {
 }
 
 /** M14 tepasi: imtihongacha kun, hafta yo'li (seriya bo'yicha), bugungi qadam, taxminiy natija. */
-function kunlikYol({ kun, oraliq, zaif }) {
+function kunlikYol({ kun, zaif }) {
   const seriya = S.uy?.streak?.streak || 0;
   const dt = S.uy?.dt || {};
   const bugunTayyor = dt.n > 0 && dt.answered >= dt.n;
@@ -174,10 +171,7 @@ function kunlikYol({ kun, oraliq, zaif }) {
     ),
     h(
       'div.sert-yol__q',
-      h('span.kichik', 'Taxminiy natija'),
-      h('strong.sert-yol__taxmin-son', oraliq ? oraliq.join('–') + '%' : '—'),
-      // M9 (13.12): raqam nimani bildirishi yozib qo'yildi
-      h('p.sert-yol__izoh', oraliq ? 'Imtihonda kutilgan ball — sinov va qonun testlaringiz bo‘yicha' : 'Birinchi testdan keyin hisoblanadi'),
+      // M9 (Sultan 13.12: «butunlay olib tashlash») — taxminiy natija ko'rsatilmaydi
       h('ol.hafta', { 'aria-label': 'Bu hafta: ' + tayyorKun + '/7 kun' }, ...kunlar),
       h('span.hafta__izoh', 'Bu hafta: ' + tayyorKun + '/7 kun'),
     ),
@@ -251,8 +245,6 @@ export async function sertNatijaBlok() {
   const Q = r.qonunlar || [];
   const urinilgan = Q.filter(q => q.best != null);
   const ortacha = urinilgan.length ? Math.round(urinilgan.reduce((a, q) => a + q.best, 0) / urinilgan.length) : null;
-  const asos = r.bestRasmiy != null && ortacha != null ? Math.round((r.bestRasmiy + ortacha) / 2) : (r.bestRasmiy ?? ortacha);
-  const oraliq = asos != null ? [Math.max(0, asos - 5), Math.min(100, asos + 5)] : null;
   const zaif = [...urinilgan].sort((a, b) => a.best - b.best).slice(0, 5);
   const W = r.hafta || [];
   const bugunI = (new Date().getDay() + 6) % 7;
@@ -274,10 +266,9 @@ export async function sertNatijaBlok() {
   return h(
     'div.sahifa',
     h(
-      'div.vidjetlar.vidjetlar--3',
+      'div.vidjetlar.vidjetlar--2',
       natijaBand('Sinov imtihoni', r.bestRasmiy != null ? r.bestRasmiy + '%' : '—', 'eng yaxshi natija'),
       natijaBand("Qonunlar o'rtachasi", ortacha != null ? ortacha + '%' : '—', son(urinilgan.length) + ' ta qonun ishlangan'),
-      natijaBand('Taxminiy natija', oraliq ? oraliq.join('–') + '%' : '—', 'imtihonda kutilgan oraliq'),
     ),
     grafik && blok('Bu hafta', { id: 'k-sh' }, grafik),
     zaif.length
