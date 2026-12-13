@@ -30,7 +30,12 @@ export const proksi = url => {
 const HAVOLA = /(https?:\/\/|\b(?:mini\.)?doyse\.uz\/|\bt\.me\/)\S+/gi;
 const DUEL = /(?:https?:\/\/)?(?:mini\.)?doyse\.uz\/duel\/([A-Za-z0-9]{4,16})/i;
 /** 13.12 (M3): mazmunli post — havolalarsiz kamida 4 ta so'z ("100-68=" qatorlari, yolg'iz havolalar chiqmaydi). */
-export const mazmunli = matn => (String(matn).replace(HAVOLA, ' ').match(/\p{L}{2,}/gu) || []).length >= 4;
+export const mazmunli = matn =>
+  (
+    String(matn)
+      .replace(HAVOLA, ' ')
+      .match(/\p{L}{2,}/gu) || []
+  ).length >= 4;
 
 /** HTML dan postlar: { id, url, matn, ts, rasm, duel? } — eng yangisi birinchi. */
 export function postlarParse(html, kanal = KANAL) {
@@ -51,7 +56,14 @@ export function postlarParse(html, kanal = KANAL) {
       .replace(/[ \t]+\n/g, '\n')
       .replace(/\n{3,}/g, '\n\n')
       .trim();
-    out.push({ id: Number(id), url: `https://t.me/${kanal}/${id}`, matn: matn.slice(0, 280), ts, rasm, ...(duel ? { duel } : {}) });
+    out.push({
+      id: Number(id),
+      url: `https://t.me/${kanal}/${id}`,
+      matn: matn.slice(0, 280),
+      ts,
+      rasm,
+      ...(duel ? { duel } : {}),
+    });
   }
   return out.sort((a, b) => b.id - a.id);
 }
