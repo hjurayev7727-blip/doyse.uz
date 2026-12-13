@@ -164,11 +164,11 @@ function kunlikYol({ kun, oraliq, zaif }) {
   const tayyorKun = kunlar.filter(k => k.classList.contains('hafta__kun--tayyor')).length;
   return h(
     'section.sert-yol.sert-yol--3',
-    { 'aria-labelledby': 's-yol' },
+    { 'aria-label': 'Bugungi qadam' },
     kun != null ? h('div.sert-yol__q', h('span.kichik', 'Imtihongacha'), h('span.sert-yol__kun', son(kun), h('small', ' kun'))) : null,
     h(
       'div.sert-yol__q',
-      h('h2.h3', { id: 's-yol' }, bugunTayyor ? 'Bugungi qadam bajarildi ✓' : 'Bugungi qadam'),
+      // M8 (Sultan 13.12: «bo'sh joyni olib tashlash») — sarlavha yo'q, karta matn va tugmadan boshlanadi
       h('p.sert-yol__qadam', bugunTayyor ? 'Ertaga yangi savollar.' : zaif ? `Kunlik test, keyin «${zaif.nom}»` : 'Kunlik testni ishlang'),
       tugma(bugunTayyor ? 'Yana mashq' : 'Boshlash', { href: bugunTayyor && zaif ? '/sertifikat/qonun?id=' + encodeURIComponent(zaif.id) : '/sertifikat/kunlik', ikonka: 'strelka', kichik: true }),
     ),
