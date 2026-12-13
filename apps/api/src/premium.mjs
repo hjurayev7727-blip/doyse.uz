@@ -1181,9 +1181,32 @@ export async function starsPaid(S, env, chat, sp) {
 async function payAdmin(S, o) {
   try {
     if (!S.env?.OUTBOX) return;
-    const nima = o.gr === 'kb' ? 'Elektron kitob' : o.gr === 'kbb' ? 'Bosma kitob' : o.gr === 'coin' ? 'Coin' : o.gr === 'vip' ? 'VIP' : o.days > 0 ? 'Premium ' + o.days + ' kun' : o.gr;
-    const text = '💰 Payme to‘lovi: ' + fmtSum(o.amount) + ' so‘m\n' + nima + (o.note ? ' (' + o.note + ')' : '') + '\n' + (o.name || '') + ' · №' + o.id;
-    enqueue(S, (await adminRows(S)).map(a => ({ m: 'sendMessage', p: { chat_id: a.tg, text } })));
+    const nima =
+      o.gr === 'kb'
+        ? 'Elektron kitob'
+        : o.gr === 'kbb'
+          ? 'Bosma kitob'
+          : o.gr === 'coin'
+            ? 'Coin'
+            : o.gr === 'vip'
+              ? 'VIP'
+              : o.days > 0
+                ? 'Premium ' + o.days + ' kun'
+                : o.gr;
+    const text =
+      '💰 Payme to‘lovi: ' +
+      fmtSum(o.amount) +
+      ' so‘m\n' +
+      nima +
+      (o.note ? ' (' + o.note + ')' : '') +
+      '\n' +
+      (o.name || '') +
+      ' · №' +
+      o.id;
+    enqueue(
+      S,
+      (await adminRows(S)).map(a => ({ m: 'sendMessage', p: { chat_id: a.tg, text } })),
+    );
   } catch (e) {
     console.error('payAdmin', e?.stack || e);
   }

@@ -178,7 +178,9 @@ export async function kbPaid(S, o, ext) {
         p: {
           chat_id: tg,
           text: '✅ «' + nom + '» to‘liq ochildi. Saytda ham o‘qish mumkin: doyse.uz/kitob/' + m[1],
-          reply_markup: { inline_keyboard: [[{ text: 'Kitobni ochish', web_app: { url: miniUrl(S.env, '/kitob/' + m[1]) } }]] }, // 13.12
+          reply_markup: {
+            inline_keyboard: [[{ text: 'Kitobni ochish', web_app: { url: miniUrl(S.env, '/kitob/' + m[1]) } }]],
+          }, // 13.12
         },
       },
     ]);
