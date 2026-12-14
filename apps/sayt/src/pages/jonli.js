@@ -8,7 +8,7 @@ import './oyin.css';
 import './jonli.css';
 import './efir.css';
 import './doska.css';
-import { sahna, mexSahna, sahnaNomi, sahnaRangi, reytingPanel, avatar, taymer, konfetti, SAHNALAR } from './doska-sahna.js';
+import { sahna, jamoala, mexSahna, sahnaNomi, sahnaRangi, MEX_SAHNA, reytingPanel, avatar, taymer, konfetti, SAHNALAR } from './doska-sahna.js';
 import { h, mount, son } from '../core/dom.js';
 import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
@@ -65,7 +65,7 @@ async function yangi() {
   let rejim = 'zanjir';
   let tayyor = 'Avto';
   let jamoa = 0;
-  let sc = 'poyga';
+  let sc = 'race';
   const royxat = h('div.jl-mavzular');
   const tanlanganQ = h('p.kz-izoh');
   const qidir = h('input.kiritma', { type: 'search', placeholder: 'Mavzu yoki fan nomi', 'aria-label': 'Mavzu qidirish', oninput: () => chizM() });
@@ -101,7 +101,8 @@ async function yangi() {
         radio('rejim', 'savol', rejim, 'Savol-javob (Kahoot uslubi)', 'Hamma bir savolga birga javob beradi, siz keyingisiga o‘tkazasiz.', v => (rejim = v)),
         // L1 (14.12): savol-javob doskasi sahnasi — o'yinchilar savollar davomida shu sahnada harakatlanadi
         h('p.kz-izoh', 'Savol-javob doskasi sahnasi:'),
-        h('div.ds-tanlov', Object.entries(SAHNALAR).map(([k, x]) => h('label', h('input', { type: 'radio', name: 'sahna', value: k, checked: k === sc, onchange: () => (sc = k) }), h('i.ds-s-' + x.k), h('strong', x.nom), h('small', x.izoh)))),
+        // M12: 23 sahnaning hammasi tanlanadi
+        h('div.ds-tanlov', Object.entries(MEX_SAHNA).map(([k, x]) => h('label', h('input', { type: 'radio', name: 'sahna', value: k, checked: k === sc, onchange: () => (sc = k) }), h('i.ds-s-' + k), h('strong', x.nom), h('small', mex(k)?.nom || '')))),
         h('label.kart-tanlov', h('span', 'Zanjir to‘plami'), h('select.kiritma', { onchange: e => (tayyor = e.target.value) }, Object.entries(TAYYOR).map(([k, v]) => h('option', { value: k }, k + ': ' + v.map(x => mex(x)?.nom || x).join(', '))))),
         h('label.kart-tanlov', h('span', 'Jamoalar'), h('select.kiritma', { onchange: e => (jamoa = Number(e.target.value)) }, h('option', { value: 0 }, 'Har kim o‘zi uchun'), h('option', { value: 2 }, '2 jamoa'), h('option', { value: 4 }, '4 jamoa'))),
       ),
@@ -129,8 +130,19 @@ async function oyinchi(kod) {
   const maydon = h('div.o-maydon.jl-maydon');
   const nomEl = h('strong', title || 'Jonli o‘yin');
   const ballEl = h('span.jl-ball');
+  // M10 (14.12): telefonda o'z o'rni va doskadagi holati (jadval ko'rinadigan bosqichlarda)
+  const orinEl = h('div.ds-orin', { hidden: true });
+  function orin(s) {
+    const B = s.board || [];
+    const i = B.findIndex(x => x.n === S.ism);
+    if (i < 0 || B.length < 2 || s.ph === 'lobby') return void (orinEl.hidden = true);
+    const eng = Math.max(1, ...B.map(x => x.s || 0));
+    const old = B[i - 1];
+    orinEl.hidden = false;
+    mount(orinEl, h('span', i + 1 + '-o‘rin / ' + B.length + (old ? ' · oldingizda ' + old.n + ' (+' + son(Math.max(0, (old.s || 0) - (B[i].s || 0))) + ')' : ' · siz birinchisiz!')), h('span.ds-orin__iz', { style: { '--v': ((B[i].s || 0) / eng).toFixed(3) } }, h('i')));
+  }
   document.documentElement.classList.add('toliq-ekran');
-  mount(ildiz, h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => (stop(), bor('/')) }, ikon('yop', { o: 20 })), avatar(S.ism, 'ds-av--kichik'), h('div.o-yuqori__nom', nomEl, h('span', 'Kod ' + kod)), ballEl), maydon);
+  mount(ildiz, h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => (stop(), bor('/')) }, ikon('yop', { o: 20 })), avatar(S.ism, 'ds-av--kichik'), h('div.o-yuqori__nom', nomEl, h('span', 'Kod ' + kod)), ballEl), orinEl, maydon);
 
   let st = null;
   let kalitChiz = '';
@@ -160,6 +172,7 @@ async function oyinchi(kod) {
     if (dars.faol) return; // dars bosqichi (kazus, taqdimot, javob) ekranda — o'yin chizilmaydi
     nomEl.textContent = s.title || 'Jonli o‘yin';
     ballEl.textContent = s.me ? s.me.s + ' ball' : '';
+    orin(s);
     s.mode === 'chain' ? zanjir(s) : savolXona(s);
   }
 
@@ -488,6 +501,13 @@ export async function doskaSahifa(kod, o = {}) {
   const dars = (new URLSearchParams(location.search).get('dars') || '').replace(/[^a-z0-9]/g, ''); // dars doskasidan ochilgan xona
   const qayt = dars ? '/studiya/dars/' + dars + '/efir' : '/studiya';
 
+  const toliqEkran = () => (document.fullscreenElement ? document.exitFullscreen() : ildiz.requestFullscreen?.())?.catch?.(() => {});
+  const fTugma = e => {
+    if (!ildiz.isConnected) return removeEventListener('keydown', fTugma);
+    if ((e.key === 'f' || e.key === 'F') && !/INPUT|TEXTAREA/.test(document.activeElement?.tagName || '')) toliqEkran();
+  };
+  addEventListener('keydown', fTugma);
+
   async function keyingi(e) {
     const b = e?.currentTarget;
     if (b) b.disabled = true;
@@ -517,6 +537,8 @@ export async function doskaSahifa(kod, o = {}) {
       h('button.jl-chiq', { type: 'button', onclick: () => (stop(), o.qayt ? o.qayt() : bor(qayt)), 'aria-label': dars || o.qayt ? 'Darsga qaytish' : 'Doskadan chiqish' }, ikon('yop', { o: 20 })),
       h('div.jl-kod', h('span', 'Kod'), h('strong', kod.slice(0, 3) + ' ' + kod.slice(3))),
       h('button.jl-chiq', { type: 'button', 'aria-label': ovozYoqmi() ? 'Ovozni o‘chirish' : 'Ovozni yoqish', title: 'Ovoz', onclick: e => ((e.currentTarget.textContent = ovozAlmashtir() ? '🔊' : '🔇'), chal('qoshildi')) }, ovozYoqmi() ? '🔊' : '🔇'),
+      // M9 (14.12): proyektor uchun to'liq ekran (F tugmasi ham)
+      h('button.jl-chiq', { type: 'button', 'aria-label': 'To‘liq ekran', title: 'To‘liq ekran (F)', onclick: toliqEkran }, '⛶'),
       s.auto && s.ph !== 'lobby' && s.ph !== 'end' ? h('span.o-chip', 'Avto') : null,
       h('span.jl-boshqaruv__nom', s.title),
       s.ph !== 'lobby' && s.ph !== 'end' && h('div.jl-qr-kichik', { title: 'Skaner qiling — o‘yinga kiradi' }, qrSvg(havola)),
@@ -543,7 +565,7 @@ export async function doskaSahifa(kod, o = {}) {
       st = s.st;
       oldin = new Map();
       const bos = s.chain[s.st] || {};
-      sah = sahna(mexSahna(bos.k));
+      sah = sahna(mexSahna(bos.k), sahnaOpt);
       pan = reytingPanel('Reyting');
       jam = h('div.ds-jam');
       lenta = h('ol.jl-lenta', h('li.jl-lenta__bosh', 'Javoblar shu yerda chiqadi'));
@@ -579,24 +601,39 @@ export async function doskaSahifa(kod, o = {}) {
         oldin.set(x.n, { h: x.h || 0, so: x.so || 0, s: x.s, d: x.d });
       }
       // sahnada qadam — javob berilgan savollar ulushi (to'g'ri javoblar oldinga ko'proq suradi)
-      sah.yangila(pl.map(x => ({ n: x.n, s: x.s || 0, d: x.d, v: Math.min(1, ((x.so || 0) + 0.35 * ((x.h || 0) - (x.so || 0))) / N) })));
+      sah.yangila(jamoala(pl.map(x => ({ n: x.n, s: x.s || 0, d: x.d, t: x.so || 0, x: (x.h || 0) - (x.so || 0), v: Math.min(1, ((x.so || 0) + 0.35 * ((x.h || 0) - (x.so || 0))) / N) })), pl));
       pan.yangila(pl);
     }
     return { tugun, yangila };
   })();
 
   /* L1/L5/L6 (14.12): savol-javob xonasi — tepada taymer, savol va javoblar; pastda tanlangan sahna; o'ngda reyting. */
-  const savolSah = { sah: null, pan: null, sc: '' };
+  const savolSah = { sah: null, pan: null, sc: '', qot: new Map() };
+  // Savol paytida ball va o'rinlar qotib turadi (javob ochilmaguncha kim to'g'ri topgani oshkor bo'lmaydi); ochilganda hammasi birga siljiydi.
   function savolQiymat(s) {
     const pl = s.board || [];
-    const eng = Math.max(1, ...pl.map(x => x.s || 0));
-    return pl.map(x => ({ n: x.n, s: x.s || 0, v: (x.s || 0) / eng, ok: s.ph === 'q' && x.ok + x.no > s.i }));
+    const q = s.ph === 'q';
+    if (!q) for (const x of pl) savolSah.qot.set(x.n, { s: x.s || 0, t: x.ok || 0, x: x.no || 0 });
+    const ol = x => (q ? savolSah.qot.get(x.n) || { s: 0 } : { s: x.s || 0, t: x.ok || 0, x: x.no || 0 });
+    const R = pl.map(x => ({ n: x.n, ...ol(x), ok: q && x.ok + x.no > s.i })).sort((a, b) => b.s - a.s);
+    const eng = Math.max(1, ...R.map(x => x.s));
+    return jamoala(R.map(x => ({ ...x, v: x.s / eng })), pl);
   }
+  const savolPanel = s => (s.ph === 'q' ? savolQiymat(s).map(x => ({ n: x.n, s: x.s })) : s.board || []);
   function savolSahna(s) {
     const sc = s.sc || 'arena';
-    if (!savolSah.sah || savolSah.sc !== sc) Object.assign(savolSah, { sah: sahna(sc), pan: reytingPanel('Reyting'), sc });
+    if (!savolSah.sah || savolSah.sc !== sc) Object.assign(savolSah, { sah: sahna(sc, sahnaOpt), pan: reytingPanel('Reyting'), sc });
     return savolSah;
   }
+  // M8: avatarga bosib chiqarish; M11: sahnaga mos ovoz
+  const sahnaOpt = {
+    ovoz: k => chal('s-' + MEX_SAHNA[k].l),
+    chiqar: async n => {
+      const r = await api('web.live.kick', { ...auth(), code: kod, n });
+      if (r.err) mount(ildiz.querySelector('.jl-doska__xato') || ildiz, h('p.imt-ogoh', xm(r.err)));
+      else (kalitChiz = ''), yangila();
+    },
+  };
 
   /* L7 (14.12): doska har o'yinchi qo'shilganda/javob berganda butunlay qayta chizilmaydi (sakrash shundan edi).
      Tuzilma kaliti faqat bosqich/savol almashganda o'zgaradi; qolgan hamma narsa (avatarlar, javoblar soni, sanoq) joyida yangilanadi. */
@@ -610,6 +647,7 @@ export async function doskaSahifa(kod, o = {}) {
     const yangi = boshqaruv(s);
     if (ildiz.firstChild?.classList?.contains('jl-boshqaruv')) ildiz.replaceChild(yangi, ildiz.firstChild);
   }
+  const lobbyQoida = s => (s.mode === 'chain' ? (s.chain || []).map(x => mex(x.k)?.nom || x.k).join(' → ') + ' · ' + (mex((s.chain?.[0] || {}).k)?.tavsif || '') : (SAHNALAR[s.sc]?.izoh || (MEX_SAHNA[s.sc] ? MEX_SAHNA[s.sc].nom + ': tez va to‘g‘ri javob — oldinga' : 'Tez va to‘g‘ri javob — ko‘proq ball')));
   const lobbySahna = s => (s.mode === 'chain' ? mexSahna((s.chain?.[0] || {}).k) : s.sc || 'arena');
 
   function chiz(s) {
@@ -626,8 +664,8 @@ export async function doskaSahifa(kod, o = {}) {
       } else if (s.ph === 'q' && jon.javob) {
         jon.javob.textContent = pl.filter(x => x.ok + x.no > s.i).length + ' / ' + pl.length + ' javob';
         savolSah.sah?.yangila(savolQiymat(s));
-        savolSah.pan?.yangila(pl);
-      } else if (s.ph === 'gap' && jon.qoldi) jon.qoldi.textContent = 'Keyingi o‘yin ' + Math.ceil(s.left / 1000) + ' soniyadan keyin';
+        savolSah.pan?.yangila(savolPanel(s));
+      } else if (s.ph === 'gap' && jon.qoldi) jon.qoldi.textContent = String(Math.ceil(s.left / 1000));
       return;
     }
     const oldPh = kalitChiz.split('|')[0];
@@ -637,7 +675,7 @@ export async function doskaSahifa(kod, o = {}) {
     musiqa(s.ph === 'lobby' || s.ph === 'q' || s.ph === 'play' ? (s.ph === 'lobby' ? 'kutish' : 'oyin') : '');
     let tana;
     if (s.ph === 'lobby') {
-      jon.sah = sahna(lobbySahna(s));
+      jon.sah = sahna(lobbySahna(s), sahnaOpt);
       jon.soni = pl.length;
       jon.sah.yangila(pl.map(x => ({ n: x.n, v: 0 })));
       jon.son = h('p.jl-lobby__s', pl.length ? pl.length + ' ta o‘yinchi' : 'O‘yinchilar kutilmoqda…');
@@ -646,19 +684,20 @@ export async function doskaSahifa(kod, o = {}) {
         h('p.jl-lobby__u', 'Telefoningizda oching: ', h('strong', location.host + '/kod'), ' va kodni yozing'),
         h('div.jl-lobby__kod', h('div.jl-katta-kod', kod.slice(0, 3) + ' ' + kod.slice(3)), h('div.jl-qr', qrSvg(havola), h('small', 'yoki skaner qiling'))),
         jon.son,
+        h('p.ds-qoida', lobbyQoida(s)),
         jon.sah.node,
       );
     } else if (s.mode === 'chain') {
       const bos = s.chain[s.st] || {};
       const chip = h('span.o-chip', (s.chain.length > 1 ? "O'yin " + (s.st + 1) + ' / ' + s.chain.length + ' · ' : '') + (o.turlar?.[s.st] || mex(bos.k)?.nom || bos.k) + ' · ' + savolSoni(bos) + ' savol');
       const nomi = o.nomlar?.[s.st] || mex(bos.k)?.nom || bos.k;
-      if (s.ph === 'gap') jon.qoldi = h('p', 'Keyingi o‘yin ' + Math.ceil(s.left / 1000) + ' soniyadan keyin');
+      if (s.ph === 'gap') jon.qoldi = h('span.ds-sanoq', String(Math.ceil(s.left / 1000)));
       tana =
         s.ph === 'end'
           ? podium(s, pl)
           : s.ph === 'play'
             ? jonli.tugun(s, h('div.ds-zbosh', h('h1', nomi), chip, h('span.o-chip.ds-sahna-chip', sahnaNomi(bos.k))))
-            : h('div.jl-zanjir', h('div.jl-zanjir__bosh', chip, h('h1', 'Oraliq reyting'), jon.qoldi), jadval(pl));
+            : tanaffus(s, pl);
     } else if (s.ph === 'q' || s.ph === 'rev') {
       const q = s.q || {};
       const ss = savolSahna(s);
@@ -683,7 +722,7 @@ export async function doskaSahifa(kod, o = {}) {
         'div.ds-ikki',
         h(
           'div.ds-asosiy',
-          h('div.ds-savol-bosh', h('span.o-chip', s.i + 1 + ' / ' + s.n), s.ph === 'q' && s.ends ? taymer(s.ends) : h('span.o-chip.ds-sahna-chip', SAHNALAR[ss.sc]?.nom || ''), jon.javob),
+          h('div.ds-savol-bosh', h('span.o-chip', s.i + 1 + ' / ' + s.n), s.ph === 'q' && s.ends ? taymer(s.ends) : h('span.o-chip.ds-sahna-chip', sahnaNomi(ss.sc)), jon.javob),
           h('p.ds-savol-matn', q.q),
           javoblar,
           s.ph === 'rev' && q.e ? h('p.ds-izoh', q.e) : null,
@@ -692,7 +731,7 @@ export async function doskaSahifa(kod, o = {}) {
         ss.pan.node,
       );
       ss.sah.yangila(savolQiymat(s));
-      ss.pan.yangila(pl);
+      ss.pan.yangila(savolPanel(s));
     } else if (s.ph === 'end') tana = podium(s, pl);
     kalitTepa = tepaK(s);
     mount(ildiz, boshqaruv(s), h('div.jl-doska__xato'), h('main.jl-doska__tana', tana));
@@ -703,6 +742,23 @@ export async function doskaSahifa(kod, o = {}) {
     const t = setInterval(() => (el.isConnected ? (el.textContent = Math.max(0, Math.ceil((ends - Date.now()) / 1000)) + ' s') : clearInterval(t)), 250);
     el.textContent = Math.max(0, Math.ceil((ends - Date.now()) / 1000)) + ' s';
     return el;
+  }
+
+  /* M6 (14.12): o'yinlar orasidagi tanaffus — top-5 pastdan yuqoriga chiqadi, yonida keyingi o'yin sahnasi va qoidasi, orqaga sanoq. */
+  function tanaffus(s, pl) {
+    const kel = s.chain[s.st + 1] || s.chain[s.st] || {};
+    const top = reytingPanel('Top-5');
+    top.node.classList.add('ds-top5');
+    top.yangila(pl.slice(0, 5));
+    const old = sahna(mexSahna(kel.k));
+    old.yangila(pl.map(x => ({ n: x.n, v: 0 })));
+    const pan = reytingPanel('Reyting');
+    pan.yangila(pl);
+    return h(
+      'div.ds-ikki',
+      h('div.ds-asosiy', h('div.ds-zbosh', h('h1', 'Tanaffus'), h('span.ds-sanoq-i', 'Keyingi o‘yin'), jon.qoldi), top.node, h('p.ds-keyingi', 'Keyingi: ', h('b', mex(kel.k)?.nom || kel.k), ' — ', mex(kel.k)?.tavsif || '', ' · ', sahnaNomi(kel.k)), old.node),
+      pan.node,
+    );
   }
 
   /* L10 (14.12): podium shou — 3-, 2-, keyin 1-o'rin navbat bilan, baraban va konfetti; so'ng to'liq jadval. */

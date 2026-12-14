@@ -47,7 +47,7 @@ export const mexSahna = k => (MEX_SAHNA[k] ? k : 'quiz');
 const RANGI = { race: '#2b8a3e', plane: '#74c0fc', maze: '#82c91e', ord: '#f59f00', yol: '#1c7ed6', tower: '#868e96', kodeks: '#8b5a2b', mill: '#1b1f5e', gold: '#fab005', byuro: '#f08c00', tas: '#9775fa', norma: '#d0c3a8', court: '#b08d57', fish: '#1971c2', bal: '#74c0fc', surv: '#a9744f', quiz: '#3b2a7a', juft: '#2f7d4f', xot: '#364fc7', ana: '#c9a26b', hang: '#2b5d3e', mole: '#51cf66', dalil: '#c08552' };
 /** Telefon (o'yinchi) ekrani uchun sahna rangi — k: mexanika yoki savol sahnasi. */
 export const sahnaRangi = k => RANGI[SAHNALAR[k]?.k || mexSahna(k)];
-export const sahnaNomi = k => MEX_SAHNA[mexSahna(k)].nom;
+export const sahnaNomi = k => SAHNALAR[k]?.nom || MEX_SAHNA[mexSahna(k)].nom;
 
 /* ---------- avatar (L4): ism → doimiy belgi va rang ---------- */
 const RANG = ['#e21b3c', '#1368ce', '#d89e00', '#26890c', '#864cbf', '#0aa3a3', '#e8590c', '#c2255c', '#2f9e44', '#3b5bdb', '#9c36b5', '#f08c00'];
@@ -85,21 +85,36 @@ const SIG = { yolak: 10, ustun: 12, suzish: 16, panjara: 36 };
  * sahna(k) — k: mexanika kaliti (race, tower, ...) yoki savol sahnasi (poyga, minora, ...).
  * → { node, yangila(players) }. players: [{ n, v (0..1), s (ball), d (tugatdi), ok (shu savolga javob berdi) }], ball bo'yicha tartiblangan.
  */
-export function sahna(k) {
+export function sahna(k, o = {}) {
   k = SAHNALAR[k]?.k || mexSahna(k);
   const l = MEX_SAHNA[k].l;
   const sig = SIG[l];
   const maydon = h('div.ds-maydon');
-  const node = h('div.ds-sahna.ds-l-' + l + '.ds-s-' + k, bezak(k), maydon);
+  const qolgan = h('div.ds-qolgan'); // M4: sahnaga sig'maganlar — pastda kichik avatarlar
+  const node = h('div.ds-sahna.ds-l-' + l + '.ds-s-' + k, bezak(k), maydon, qolgan);
   const tugun = new Map();
+  let qolganK = '';
+  let birinchi = true;
   function yangila(pl) {
     const top = pl.slice(0, sig);
     const kor = new Set(top.map(x => x.n));
     for (const [n, t] of tugun) if (!kor.has(n)) (t.el.remove(), tugun.delete(n));
+    let togriBor = false;
     top.forEach(x => {
       let t = tugun.get(x.n);
       if (!t) {
-        t = { el: h('div.ds-o.ds-o--yangi', { style: { '--av': avatarRang(x.n) } }, l === 'ustun' || l === 'suzish' ? h('i.ds-ustun') : null, avatar(x.n), h('b.ds-o__n', x.n), h('small.ds-o__s')), j: tugun.size };
+        const av = avatar(x.n);
+        t = { el: h('div.ds-o.ds-o--yangi', { style: { '--av': avatarRang(x.n) } }, l === 'ustun' || l === 'suzish' ? h('i.ds-ustun') : null, av, h('b.ds-o__n', x.n), h('small.ds-o__s')), j: tugun.size, s: x.s, to: x.t, xo: x.x, ser: 0 };
+        if (o.chiqar) {
+          // M8: avatarga bosilsa «Chiqarish» tugmasi chiqadi (brauzer oynasi ishlatilmaydi)
+          av.style.cursor = 'pointer';
+          av.addEventListener('click', () => {
+            if (t.el.querySelector('.ds-chiqar')) return;
+            const b = h('button.ds-chiqar', { type: 'button', onclick: e => (e.stopPropagation(), o.chiqar(x.n), b.remove()) }, 'Chiqarish');
+            t.el.append(b);
+            setTimeout(() => b.remove(), 4000);
+          });
+        }
         tugun.set(x.n, t);
         maydon.append(t.el);
         setTimeout(() => t.el.classList.remove('ds-o--yangi'), 650);
@@ -108,18 +123,74 @@ export function sahna(k) {
       t.el.style.setProperty('--v', v.toFixed(3));
       t.el.querySelector('.ds-o__s').textContent = x.s != null ? String(x.s) : '';
       t.el.classList.toggle('ds-o--tayyor', !!x.d);
-      if (x.ok && !t.ok) (t.el.classList.remove('ds-o--sakra'), void t.el.offsetWidth, t.el.classList.add('ds-o--sakra'));
+      if (x.ok && !t.ok) qayta(t.el, 'ds-o--sakra');
       t.ok = !!x.ok;
       t.el.classList.toggle('ds-o--javob', !!x.ok);
+      if (!birinchi) {
+        // M2: ball qo'shilsa avatar ustida «+850» pufakchasi
+        if (x.s > (t.s ?? x.s)) pufak(t.el, '+' + (x.s - t.s).toLocaleString('ru-RU'));
+        // M1 + M3: xato — qizil silkinish (joyida qoladi); ketma-ket to'g'ri — olov seriyasi
+        if (x.t != null && x.t > (t.to ?? x.t)) ((t.ser += x.t - t.to), (togriBor = true));
+        if (x.x != null && x.x > (t.xo ?? x.x)) ((t.ser = 0), qayta(t.el, 'ds-o--xato'));
+      }
+      t.s = x.s;
+      t.to = x.t;
+      t.xo = x.x;
+      olov(t);
     });
+    if (togriBor) o.ovoz?.(k);
+    birinchi = false;
     let j = 0;
     // panjara — ball bo'yicha tartib; yo'lak va ustunlar — qo'shilish tartibida (joy sakramaydi)
     if (l === 'panjara') top.forEach(x => tugun.get(x.n).el.style.setProperty('order', String(j++)));
     else [...tugun.values()].sort((a, b) => a.j - b.j).forEach(t => t.el.style.setProperty('--j', String(j++)));
     node.style.setProperty('--n', String(Math.max(tugun.size, 1)));
     node.classList.toggle('ds-sahna--bosh', !tugun.size);
+    const qol = pl.slice(sig);
+    const qk = qol.map(x => x.n).join('|');
+    if (qk !== qolganK) {
+      qolganK = qk;
+      qolgan.replaceChildren(...qol.slice(0, 60).map(x => avatar(x.n, 'ds-av--kichik')), qol.length > 60 ? h('small', '+' + (qol.length - 60)) : '');
+      node.classList.toggle('ds-sahna--qolgan', !!qol.length);
+    }
   }
   return { node, yangila };
+}
+function qayta(el, c) {
+  el.classList.remove(c);
+  void el.offsetWidth;
+  el.classList.add(c);
+}
+function pufak(el, matn) {
+  const p = h('span.ds-pufakcha', matn);
+  el.append(p);
+  setTimeout(() => p.remove(), 1600);
+}
+function olov(t) {
+  let b = t.el.querySelector('.ds-olov');
+  if (t.ser >= 3) {
+    if (!b) t.el.append((b = h('span.ds-olov')));
+    b.textContent = '🔥' + t.ser;
+  } else b?.remove();
+}
+
+/** M5: jamoa rejimi — har jamoa sahnada bitta katta element (ball yig'indisi, qadam o'rtachasi). */
+export function jamoala(qiymat, pl) {
+  if (!pl.some(x => x.t != null)) return qiymat;
+  const J = new Map();
+  qiymat.forEach((q, i) => {
+    const t = pl[i]?.t;
+    if (t == null) return;
+    const g = J.get(t) || { n: t + 1 + '-jamoa', s: 0, v: 0, d: true, k: 0, tt: 0, xx: 0 };
+    g.s += q.s || 0;
+    g.v += q.v || 0;
+    g.k++;
+    g.d &&= !!q.d;
+    g.tt += q.t || 0;
+    g.xx += q.x || 0;
+    J.set(t, g);
+  });
+  return [...J.values()].map(g => ({ n: g.n, s: g.s, v: g.v / g.k, d: g.d, t: g.tt, x: g.xx })).sort((a, b) => b.s - a.s);
 }
 
 /** Har sahnaning fon bezaklari — tekis shakllar (gradient yo'q). */

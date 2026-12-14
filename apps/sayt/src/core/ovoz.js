@@ -20,6 +20,11 @@ const NAQSH = {
   tiq: [[1200, 0, 0.05, 'square', 0.04]],
   goliblar: [[523, 0, 0.2], [659, 0.2, 0.2], [784, 0.4, 0.2], [1047, 0.6, 0.6]],
   qoshildi: [[880, 0, 0.08]],
+  // M11 (14.12): sahnaga mos ovozlar — yo'lak: motor, ustun: tanga/g'isht, suzish: suv pufagi, panjara: studiya qo'ng'irog'i
+  's-yolak': [[110, 0, 0.25, 'sawtooth', 0.05], [150, 0.08, 0.25, 'sawtooth', 0.05], [220, 0.18, 0.2, 'sawtooth', 0.04]],
+  's-ustun': [[1319, 0, 0.08, 'square', 0.04], [1760, 0.07, 0.14, 'square', 0.04]],
+  's-suzish': [[300, 0, 0.12, 'sine', 0.1], [520, 0.06, 0.12, 'sine', 0.08], [780, 0.12, 0.1, 'sine', 0.06]],
+  's-panjara': [[784, 0, 0.12, 'triangle', 0.08], [1175, 0.1, 0.22, 'triangle', 0.08]],
   // L10 (14.12): podium oldidan baraban (tez urishlar kuchayib boradi)
   baraban: Array.from({ length: 22 }, (_, i) => [90 + (i % 2) * 18, i * 0.11, 0.09, 'triangle', 0.05 + i * 0.006]),
 };
