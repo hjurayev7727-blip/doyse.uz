@@ -41,13 +41,15 @@ export function sozlama(o = {}, tmStd = 20) {
     pu: o.pu === 0 || o.pu === '0' ? 0 : 1, // kuchaytirgichlar
     jam: [0, 2, 3, 4].includes(+o.jam) ? +o.jam : 0,
     hk: +o.jam && o.hk ? 1 : 0, // jamoa hamkorligi (Quizlet Live)
-    rj: ['oddiy', 'self', 'tx'].includes(o.rj) ? o.rj : 'oddiy', // birga / o'z tezligida / savol taxtasi
+    rj: ['oddiy', 'self', 'tx', 'dg'].includes(o.rj) ? o.rj : 'oddiy', // birga / o'z tezligida / savol taxtasi / dars doskasi (B-tur)
+    hodisa: o.hodisa === 0 || o.hodisa === '0' ? 0 : 1, // B20: tasodifiy hodisa kartalari
+    tel0: o.tel0 ? 1 : 0, // B21: faqat doska (telefonsiz)
     tema: kalit(o.tema) || 'doyse',
     mus: kalit(o.mus) || 'kutish',
   };
 }
 // O'yin paytida o'zgartirsa bo'ladigan sozlamalar (N9): rejim va jamoalar emas
-export const OZGARUVCHAN = ['tm', 'pt', 'tz', 'sr', 'lb', 'tel', 'pu', 'tema', 'mus'];
+export const OZGARUVCHAN = ['tm', 'pt', 'tz', 'sr', 'lb', 'tel', 'pu', 'tema', 'mus', 'hodisa'];
 // O'yinchiga ko'rinadigan qismi
 export const ochiq = o =>
   o
@@ -60,6 +62,9 @@ export const ochiq = o =>
         hk: o.hk,
         rj: o.rj,
         tema: o.tema,
+        mus: o.mus,
+        hodisa: o.hodisa,
+        tel0: o.tel0,
         ...(o.mk ? { mk: o.mk, mv: o.mv } : {}),
       }
     : {};
@@ -153,6 +158,7 @@ export function savolKorinish(Q, rev) {
 // Ball: savol turi, yaratuvchi tanlovi (oddiy/x2/ballsiz) va tezlik bonusi
 export function ballHisob(R, Q, left) {
   if (ballsiz(Q)) return 0;
+  if (R.qp != null) return R.qp; // B-tur: doska o'yini katak/pog'ona qiymati
   if (Q.pts) return Q.pts; // millioner zinasi, savol taxtasi qiymati
   const o = R.o || {};
   const t = (Q.t ?? R.tm) * 1000;

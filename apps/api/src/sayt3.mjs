@@ -438,6 +438,9 @@ function savolOch(R, i, t) {
   R.i = i;
   R.ph = 'q';
   R.revEnds = 0;
+  R.qp = null;
+  R.nav = null;
+  R.cut = null;
   JS.aralash(R.qs[i]);
   R.ends = JS.savolTugash(R, R.qs[i], t);
 }
@@ -447,6 +450,16 @@ async function keyingiQadam(S, R, code, t) {
   if (R.o?.mk && R.o.mk !== 'q') {
     const P = R.o.mk === 's' ? await zPlayers(S, code) : null;
     if (JS.maqsadTugadi(R, P, t)) return void (R.ph = 'end');
+  }
+  if (R.o?.rj === 'dg') {
+    // B18: dars doskasi — navbatdagi savol (savol-javob bloki, arqon) yoki markazga qaytish
+    if (R.ketma?.length) {
+      const k = R.ketma.shift();
+      savolOch(R, k.i ?? k, t);
+      if (k.pts != null) R.qp = k.pts;
+      (R.used ||= []).push(R.i);
+    } else R.ph = 'dg';
+    return;
   }
   if (R.o?.rj === 'tx') {
     const qoldi = (R.tx || []).some(g => g.q.some(i => !(R.used || []).includes(i)));
@@ -555,7 +568,7 @@ async function autoStep(S, R, code, host) {
   }
   if (R.ph === 'rev' && R.revEnds && t > R.revEnds) {
     await keyingiQadam(S, R, code, t);
-    if (R.ph === 'tx') R.revEnds = 0; // savol taxtasi: keyingi katakni ustoz tanlaydi
+    if (R.ph === 'tx' || R.ph === 'dg') R.revEnds = 0; // savol taxtasi / doska o'yini: keyingisini ustoz tanlaydi
     if (R.ph === 'end') await liveSave(S, R, code);
     return true;
   }
@@ -1079,7 +1092,7 @@ export const PUBLIC_SAYT3 = {
       ...(bor && o.rj === 'oddiy' ? { i: 0, ph: 'q', ends: JS.savolTugash(R0, qs[0], now()) } : { i: -1, ph: 'lobby' }),
       ts: now(),
       tm,
-      auto: b.auto === 0 || o.rj === 'tx' ? 0 : 1, // S3: standart — avtomatik (vaqt tugasa yoki hamma javob bersa keyingisi)
+      auto: b.auto === 0 || o.rj === 'tx' || o.rj === 'dg' ? 0 : 1, // S3: standart — avtomatik (vaqt tugasa yoki hamma javob bersa keyingisi)
       ...(SAHNA.includes(b.sc) ? { sc: b.sc } : {}), // L1 (14.12): doska sahnasi (poyga, minora, ...) — faqat ko'rinish
       ...(cls && cls.tg === s.tg ? { cls: cls.id } : {}),
       ...(gr ? { gr } : {}),
@@ -1202,6 +1215,12 @@ export const PUBLIC_SAYT3 = {
           }
         : {}),
       ...(R.t0 && R.o?.mk === 't' ? { tugash: R.t0 + R.o.mv * 60e3 } : {}),
+      ...(R.tp ? { tp: R.tp } : {}),
+      ...(R.cut && R.ph === 'q' ? { cut: R.cut } : {}),
+      ...(R.nav != null && R.ph === 'q' ? { nav: R.nav } : {}),
+      ...(R.qp != null ? { qp: R.qp } : {}),
+      ...(R.dgs ? { dgs: R.dgs } : {}),
+      ...(R.used ? { used: R.used } : {}),
       q: !q || (self && (p?.i || 0) >= R.qs.length) ? null : JS.savolKorinish(q, rev),
     };
     if (self) {
@@ -1224,7 +1243,8 @@ export const PUBLIC_SAYT3 = {
     if (p && R.ph === 'end') out.mine = mistakes(R, p);
     if (rev || R.ph === 'lobby' || host) out.board = await liveBoard(S, code, R, host); // savol paytida jadval faqat xostga
     // L6 (14.12): javob ochilgach — har variantni nechta o'yinchi tanlagani (doskadagi diagramma)
-    if (q && R.ph === 'rev') {
+    if (q && (R.ph === 'rev' || (host && b.dist && R.ph === 'q'))) {
+      // B9 «Sinfdan so'rash»: xost savol ochiq paytida ham taqsimotni ko'radi
       const P = (await kvRange(S, 'la_' + code + '_')).map(x => parse(x.v)).filter(Boolean);
       const d = JS.taqsimot(q, P, R.i);
       if (d.o) out.dist = d.o;
@@ -1249,6 +1269,8 @@ export const PUBLIC_SAYT3 = {
     const Q = R.qs[i];
     if (!Q) return { err: 'phase' };
     if (p.a[i] != null) return { ok: 1, dup: 1 };
+    if (R.nav != null && p.tm !== R.nav) return { err: 'nav' }; // B6: navbatdagi jamoa javob beradi
+    if (R.cut && R.cut.includes(Number(b.j)) && !Q.tur) return { err: 'j' };
     const ends = self ? p.e : R.ends;
     if (ends > 1 && now() > ends + 1500) return { err: 'phase' }; // vaqt tugadi (1,5 s tarmoq uchun)
     const pts = JS.ballHisob(R, Q, Math.max(0, (ends || 0) - now()));
@@ -1425,6 +1447,12 @@ export const PUBLIC_SAYT3 = {
       R.tm = R.o.tm;
     }
     if (b.sc != null && SAHNA.includes(b.sc)) R.sc = b.sc;
+    // B18: doska o'yini holati (pleylist, ochilgan kataklar, pog'ona…) — doska yangilansa tiklanadi
+    if (b.dgs !== undefined) {
+      const j = JSON.stringify(b.dgs ?? null);
+      if (j.length > 4000) return { err: 'big' };
+      R.dgs = b.dgs;
+    }
     const erk = R.ph === 'lobby' ? 0 : R.i + 1; // o'tib ketgan va ochiq savol o'zgarmaydi
     for (const [i, v] of Object.entries(b.qt && typeof b.qt === 'object' ? b.qt : {})) {
       const Q = R.qs[+i];
@@ -1463,12 +1491,68 @@ export const PUBLIC_SAYT3 = {
       R = await S.get('lr_' + code);
     if (!R || R.host !== s.tg) return { err: 'own' };
     const i = Number(b.i);
-    if (R.ph !== 'tx' || !R.tx?.some(g => g.q.includes(i)) || (R.used || []).includes(i)) return { err: 'phase' };
-    (R.used ||= []).push(i);
-    savolOch(R, i, now());
+    if (R.ph === 'dg' || (R.o?.rj === 'dg' && R.ph === 'rev')) {
+      // B-tur: doska o'yini (12 katak, g'ildirak, quti, millioner, arqon…) savolni ochadi: qiymat, navbatdagi jamoa, keyingi savollar navbati
+      if (!R.qs[i]) return { err: 'q' };
+      savolOch(R, i, now());
+      if (b.pts != null) R.qp = Math.max(-5000, Math.min(5000, Math.round(+b.pts) || 0));
+      if (b.nav != null && R.o?.jam) R.nav = +b.nav;
+      R.ketma = (Array.isArray(b.ketma) ? b.ketma : []).slice(0, 40).filter(k => R.qs[k?.i ?? k]);
+      (R.used ||= []).push(i);
+    } else {
+      if (R.ph !== 'tx' || !R.tx?.some(g => g.q.includes(i)) || (R.used || []).includes(i)) return { err: 'phase' };
+      (R.used ||= []).push(i);
+      savolOch(R, i, now());
+    }
     R.ts = now();
     await S.set('lr_' + code, R);
     return { ok: 1, ph: R.ph, i };
+  },
+  // B-tur: ustoz ball beradi yoki ayiradi — o'yinchiga (ism) yoki jamoaga (og'zaki javob, bomba, konvert, hodisa kartasi)
+  async 'web.live.ball'(S, b) {
+    const s = await webWho(S, b);
+    if (!s) return { err: 'auth' };
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      R = await S.get('lr_' + code);
+    if (!R || R.host !== s.tg) return { err: 'own' };
+    if (R.chain || R.mode) return { err: 'mode' };
+    const d = Math.max(-10000, Math.min(10000, Math.round(+b.d) || 0));
+    if (b.tm != null) {
+      const tm = +b.tm;
+      if (!(tm >= 0 && tm < 8)) return { err: 'tm' };
+      R.tp ||= {};
+      R.tp[tm] = (R.tp[tm] || 0) + d;
+      R.ts = now();
+      await S.set('lr_' + code, R);
+      return { ok: 1, tp: R.tp };
+    }
+    const n = String(b.n || '').slice(0, 80);
+    const x = (await kvRange(S, 'la_' + code + '_')).find(r => parse(r.v)?.n === n);
+    if (!x) return { err: 'n' };
+    const p = parse(x.v);
+    p.s = Math.max(0, (p.s || 0) + d);
+    await S.set(x.k, p);
+    return { ok: 1, s: p.s };
+  },
+  // B9: millioner yordami «50/50» — hamma uchun ikkita xato variant olib tashlanadi
+  async 'web.live.cut'(S, b) {
+    const s = await webWho(S, b);
+    if (!s) return { err: 'auth' };
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      R = await S.get('lr_' + code);
+    if (!R || R.host !== s.tg) return { err: 'own' };
+    const Q = R.qs?.[R.i];
+    if (R.ph !== 'q' || !Q?.o || Q.c == null || R.cut) return { err: 'phase' };
+    const w = Q.o.map((_, j) => j).filter(j => j !== Q.c);
+    if (w.length < 2) return { err: 'phase' }; // ikki variantda 50/50 ma'nosiz
+    R.cut = [];
+    while (R.cut.length < Math.min(2, w.length - 1)) R.cut.push(w.splice(Math.floor(Math.random() * w.length), 1)[0]);
+    await S.set('lr_' + code, R);
+    return { ok: 1, cut: R.cut };
   },
   async 'web.live.next'(S, b) {
     // xost: lobby → savol → javob ochish → keyingi … → yakun (26.11: Mini App xosti — stok)
@@ -1494,9 +1578,9 @@ export const PUBLIC_SAYT3 = {
       // N14: o'z tezligida — Boshlash, keyin Yakunlash
       if (R.ph === 'lobby') (R.ph = 'q'), (R.i = 0), (R.t0 = now());
       else R.ph = 'end';
-    } else if (R.ph === 'lobby' && R.o?.rj === 'tx') (R.ph = 'tx'), (R.t0 = now());
-    else if (R.ph === 'tx')
-      R.ph = 'end'; // taxtada «Yakunlash»
+    } else if (R.ph === 'lobby' && (R.o?.rj === 'tx' || R.o?.rj === 'dg')) (R.ph = R.o.rj), (R.t0 = now());
+    else if (R.ph === 'tx' || R.ph === 'dg')
+      R.ph = 'end'; // taxta / doska markazida «Yakunlash»
     else if (R.ph === 'q') (R.ph = 'rev'), (R.revEnds = R.auto ? now() + REV_MS : 0);
     else if (R.ph === 'lobby') {
       R.t0 = now();
