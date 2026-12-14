@@ -328,36 +328,35 @@
   animation: ds-jav-kir 0.4s both;
   animation-delay: calc(var(--d) * 60ms);
 }
-.ds-bulut {
+.ds-sozbulut {
   position: relative;
   min-height: 320px;
   border-radius: 20px;
   background: var(--dt-yuza, #fff);
   overflow: hidden;
 }
-.ds-bulut span {
-  position: absolute;
-  transform: translate(-50%, -50%);
-  padding: 2px 10px;
-  border-radius: 10px;
+.ds-sozbulut span {
+  padding: 2px 12px;
+  border-radius: 12px;
   color: #fff;
   font-weight: 800;
   white-space: nowrap;
-  animation: ds-bulut-kir 0.6s cubic-bezier(0.3, 1.5, 0.5, 1) both;
+  transform: rotate(var(--r));
+  animation: ds-sozbulut-kir 0.6s cubic-bezier(0.3, 1.5, 0.5, 1) both;
   animation-delay: calc(var(--d) * 60ms);
 }
-@keyframes ds-bulut-kir {
+@keyframes ds-sozbulut-kir {
   from {
-    transform: translate(-50%, -50%) scale(0);
+    transform: scale(0);
   }
 }
-.ds-bulut--kut {
+.ds-sozbulut--kut {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 14px;
 }
-.ds-bulut--kut i {
+.ds-sozbulut--kut i {
   width: 22px;
   height: 22px;
   border-radius: 50%;
@@ -1746,4 +1745,145 @@ button.dg-yo {
   border-radius: 99px;
   color: #fff;
   box-shadow: 0 0 0 2px #fff;
+}
+
+/* ---------- telefon (o'yinchi): tema, yangi turlar, navbat, hamkorlik ---------- */
+.jl[data-tema] {
+  background: var(--dt-rasm) center / cover no-repeat, var(--dt-fon);
+  color: var(--dt-matn);
+}
+.jl[data-tema] .o-k0 {
+  background: var(--dt-j0) !important;
+}
+.jl[data-tema] .o-k1 {
+  background: var(--dt-j1) !important;
+}
+.jl[data-tema] .o-k2 {
+  background: var(--dt-j2) !important;
+}
+.jl[data-tema] .o-k3 {
+  background: var(--dt-j3) !important;
+}
+.jl-doskaga .jl-belgi,
+.jl-xabar .jl-belgi {
+  margin: 0 auto;
+}
+.jl-jamoa {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 22px;
+  border-radius: 99px;
+  color: #fff;
+  font: 800 22px / 1 var(--f-sarlavha);
+}
+.jl-doskada {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  opacity: 0.75;
+}
+.jl-yashirin {
+  opacity: 0.35;
+  filter: saturate(0.4);
+  justify-content: center;
+}
+.jl-ikki {
+  grid-template-columns: 1fr 1fr !important;
+}
+.jl-ikki .o-jav {
+  min-height: 160px;
+  justify-content: center;
+  font-size: 22px;
+}
+.jl-sl {
+  width: 100%;
+  height: 48px;
+  accent-color: var(--dt-urg, #f5b400);
+}
+.jl-sl__son {
+  display: block;
+  text-align: center;
+  font: 900 64px / 1 var(--f-sarlavha);
+}
+.jl-sl__chet {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+}
+.jl-tr-royxat {
+  display: grid;
+  gap: 8px;
+}
+.jl-tr {
+  justify-content: flex-start;
+}
+.jl-tr__n {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: rgb(255 255 255 / 25%);
+  font: 900 22px / 1 var(--f-sarlavha);
+}
+.jl-tr-javob {
+  text-align: left;
+  font-weight: 700;
+}
+
+/* qorong'i temalarda kontrast */
+.dt-qorongi .ds-reyting li {
+  background: color-mix(in srgb, var(--dt-matn) 10%, transparent);
+}
+.dt-qorongi .ds-reyting li[data-o='1'] {
+  background: #ffe066;
+  color: #1d1a14;
+}
+.dt-qorongi .ds-reyting li[data-o='2'] {
+  background: #e9ecef;
+  color: #1d1a14;
+}
+.dt-qorongi .ds-reyting li[data-o='3'] {
+  background: #ffd8a8;
+  color: #1d1a14;
+}
+.dt-qorongi .ds-panel__s,
+.dt-qorongi .ds-panel h2,
+.dt-qorongi .ds-panel h3 {
+  color: var(--dt-matn);
+}
+.jl[data-tema] .o-yuqori,
+.jl[data-tema] .o-yuqori__nom span,
+.jl[data-tema] .jl-ball {
+  color: var(--dt-matn);
+}
+.jl[data-tema] .o-savol__matn,
+.jl[data-tema] .ds-orin {
+  background: var(--dt-yuza);
+  color: var(--dt-matn);
+}
+.jl[data-tema] .jl-xabar:not(.jl-xabar--ok, .jl-xabar--xato) {
+  color: var(--dt-matn);
+}
+.ds-sl {
+  padding-top: 110px;
+}
+.ds-sozbulut {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  gap: 10px 14px;
+  padding: 20px;
+}
+.jl[data-tema] .o-yuqori {
+  background: color-mix(in srgb, var(--dt-yuza) 88%, transparent);
+}
+.dt-qorongi .ds-taymer strong {
+  color: var(--dt-matn);
 }

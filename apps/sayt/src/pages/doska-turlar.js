@@ -71,15 +71,15 @@ function yozish(q, tq) {
 const natijaQator = tq => h('div.ds-nat', h('span.ds-nat--ok', '✓ ', String(tq.ok || 0)), h('span.ds-nat--no', '✗ ', String(tq.no || 0)));
 // So'z buluti: ko'p yozilgan so'z kattaroq; spiral bo'ylab joylashadi
 function bulut(soz) {
-  if (!soz) return h('div.ds-bulut.ds-bulut--kut', Array.from({ length: 7 }, (_, i) => h('i', { style: { '--d': String(i) } })));
+  if (!soz) return h('div.ds-sozbulut.ds-sozbulut--kut', Array.from({ length: 7 }, (_, i) => h('i', { style: { '--d': String(i) } })));
   const eng = Math.max(1, ...soz.map(x => x.n));
   return h(
-    'div.ds-bulut',
-    soz.map((x, i) => {
-      const a = i * 2.4;
-      const r = 6 + Math.sqrt(i) * 11;
-      return h('span', { class: 'o-k' + (i % 4), style: { left: 50 + Math.cos(a) * r * 1.3 + '%', top: 50 + Math.sin(a) * r * 0.8 + '%', fontSize: (18 + 54 * (x.n / eng)).toFixed(0) + 'px', '--d': String(i) } }, x.w);
-    }),
+    'div.ds-sozbulut',
+    // eng ko'p yozilgani o'rtada, kichiklari chetlarga navbatma-navbat
+    [...soz]
+      .sort((a, b) => b.n - a.n)
+      .reduce((a, x, i) => (i % 2 ? a.push(x) : a.unshift(x), a), [])
+      .map((x, i) => h('span', { class: 'o-k' + (i % 4), style: { fontSize: (18 + 54 * (x.n / eng)).toFixed(0) + 'px', '--d': String(i), '--r': ((i * 7) % 9) - 4 + 'deg' } }, x.w)),
   );
 }
 

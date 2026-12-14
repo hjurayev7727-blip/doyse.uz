@@ -322,7 +322,10 @@ export function taxtaQur(qs) {
     }));
   }
   guruh = guruh.filter(g => g.q.length);
-  for (const g of guruh) g.q.forEach((x, r) => (qs[x.i].pts = (r + 1) * 100));
+  for (const g of guruh)
+    g.q.forEach((x, r) => {
+      qs[x.i].pts = (r + 1) * 100;
+    });
   return guruh.map(g => ({ n: g.n, q: g.q.map(x => x.i) }));
 }
 

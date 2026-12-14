@@ -123,14 +123,25 @@ async function oyinchi(kod) {
   function savolXona(s) {
     if (kalitChiz === 'javob' + s.i && s.ph === 'q') return; // S4: to'g'ri/xato ekrani 1,5 s turadi
     const me = s.me || {};
-    const k = [s.ph, s.i, me.a, JSON.stringify(me.u || {}), JSON.stringify(me.pu || {}), s.ph === 'lobby' ? (s.board || []).length : ''].join('|');
+    const k = [s.ph, s.i, me.a, JSON.stringify(me.u || {}), JSON.stringify(me.pu || {}), s.ph === 'lobby' ? (s.board || []).length : '', s.nav, JSON.stringify(s.cut || []), me.fin, s.o?.tema].join('|');
     if (k === kalitChiz) return;
     kalitChiz = k;
+    temaQo(ildiz, s.o?.tema || 'doyse'); // N5: telefon ham doska temasida
     if (s.ph === 'lobby') return mount(maydon, kutish('Ustoz o‘yinni boshlashini kuting', (s.board || []).map(x => x.n)));
+    // B-tur: savol taxtasi va dars doskasi markazi — ustoz doskada tanlaydi
+    if (s.ph === 'tx' || s.ph === 'dg') return mount(maydon, h('div.jl-xabar.jl-doskaga', h('div.jl-belgi', ikon(s.ph === 'tx' ? 'grafik' : 'kubok', { o: 56 })), h('h1', 'Doskaga qarang'), me.tm != null ? jamoaBelgi(me.tm) : null));
+    if (s.ph === 'q' && me.fin) return mount(maydon, h('div.jl-xabar.jl-xabar--ok', h('div.jl-belgi', ikon('kubok', { o: 56 })), h('h1', 'Marraga yetdingiz!'), h('p.jl-orin', me.s + ' ball')));
     if (s.ph === 'q') {
       const q = s.q;
+      if (!q) return mount(maydon, h('div.jl-xabar', h('div.imt-kutish__aylana')));
+      // B6/B14: navbat boshqa jamoada
+      if (s.nav != null && me.tm !== s.nav) return mount(maydon, h('div.jl-xabar', h('div.jl-belgi', ikon('soat', { o: 56 })), h('h1', 'Navbat'), jamoaBelgi(s.nav)));
       if (me.a != null) return mount(maydon, h('div.jl-xabar', h('div.imt-kutish__aylana'), h('h1', 'Javob qabul qilindi'), h('p', 'Javob ochilishini kuting.')));
-      kesilgan = me.u?.cut || [];
+      kesilgan = [...(me.u?.cut || []), ...(s.cut || [])];
+      // N13: savol matni faqat doskada bo'lishi mumkin
+      const matnEl = s.o?.tel === 0 ? h('p.o-savol__matn.jl-doskada', ikon('oyna', { o: 22 }), ' Savol doskada') : h('p.o-savol__matn', q.q);
+      const tur = q.tur || (q.len ? 'yoz' : '');
+      if (tur === 'sl' || tur === 'tr' || tur === 'bu') return mount(maydon, yangiTur(q, tur, matnEl));
       if (q.len) {
         const inp = h('input.kiritma.jl-soz', { maxLength: q.len, autocomplete: 'off', 'aria-label': 'So‘z', placeholder: '_ '.repeat(q.len).trim() });
         const yub = async () => {
@@ -138,12 +149,18 @@ async function oyinchi(kod) {
           if (r.no) (inp.classList.add('jl-soz--xato'), setTimeout(() => inp.classList.remove('jl-soz--xato'), 600));
           else ((kalitChiz = ''), yangila());
         };
-        return mount(maydon, h('div.o-savol', h('p.o-savol__matn', q.q), h('p.jl-izoh', q.len + ' harf'), inp, h('button.o-katta', { type: 'button', onclick: yub }, 'Yuborish')));
+        return mount(maydon, h('div.o-savol', matnEl, h('p.jl-izoh', q.len + ' harf'), inp, h('button.o-katta', { type: 'button', onclick: yub }, 'Yuborish')));
       }
-      const tug = q.o.map((o, j) => h('button.o-jav', { type: 'button', class: 'o-k' + (j % 4), disabled: kesilgan.includes(j), onclick: () => javob(j) }, shakl(j), h('span', o)));
+      // N11: jamoa hamkorligi — har a'zoga variantlarning bir qismi
+      const ko = me.ko ? new Set(me.ko) : null;
+      const tug = q.o.map((o, j) =>
+        ko && !ko.has(j)
+          ? h('div.o-jav.jl-yashirin', { class: 'o-k' + (j % 4) }, shakl(j), h('span', ikon('odamlar', { o: 18 })))
+          : h('button.o-jav', { type: 'button', class: 'o-k' + (j % 4), disabled: kesilgan.includes(j), onclick: () => javob(j) }, shakl(j), h('span', s.o?.tel === 0 && !ko ? '' : o)),
+      );
       const pu = me.pu ? h('div.jl-pu', Object.entries(PU_NOM).map(([key, [n, iz]]) => h('button.jl-pu__b', { type: 'button', title: iz, disabled: !!me.u?.[key], onclick: () => kuch(key) }, h('strong', n), h('small', me.pu[key] > 0 ? '×' + me.pu[key] : (me.narx || 15) + ' coin')))) : null;
       const chiziq = h('i');
-      const node = h('div.o-savol', h('p.o-savol__matn', q.q), s.ends ? h('div.o-taymer', chiziq) : null, h('div.o-javoblar', tug), pu);
+      const node = h('div.o-savol', matnEl, ko ? h('p.jl-izoh', ikon('odamlar', { o: 16 }), ' Jamoadoshlar bilan maslahatlashing') : null, s.ends ? h('div.o-taymer', chiziq) : null, h('div.o-javoblar' + (q.o.length === 2 ? '.jl-ikki' : ''), tug), s.o?.pu === 0 ? null : pu);
       mount(maydon, node);
       if (s.ends) {
         const jami = Math.max(1, s.ends - Date.now());
@@ -154,6 +171,11 @@ async function oyinchi(kod) {
     }
     if (s.ph === 'rev') {
       const q = s.q || {};
+      if (q.tur === 'so' || q.tur === 'bu') return mount(maydon, h('div.jl-xabar', h('div.jl-belgi', ikon('chat', { o: 56 })), h('h1', me.a != null ? 'Fikringiz qabul qilindi' : 'Javob berilmadi'), h('p', 'Natija doskada')));
+      if (q.tur === 'sl' || q.tur === 'tr') {
+        const ok = q.tur === 'tr' ? me.a === 1 : me.a?.v != null && Math.abs(me.a.v - q.v) <= (q.tol || 0);
+        return mount(maydon, h('div.jl-xabar', { class: ok ? 'jl-xabar--ok' : 'jl-xabar--xato' }, h('h1', ok ? 'To‘g‘ri!' : me.a == null ? 'Javob berilmadi' : 'Noto‘g‘ri'), q.tur === 'sl' ? h('p', 'To‘g‘ri javob: ', h('strong', String(q.v))) : h('ol.jl-tr-javob', (q.to || []).map(x => h('li', x))), h('p.jl-orin', me.s + ' ball')));
+      }
       const ok = q.w ? me.a === 1 : me.a === q.c;
       const urin = s.board?.findIndex(x => x.n === S.ism);
       return mount(
@@ -170,6 +192,48 @@ async function oyinchi(kod) {
       );
     }
     if (s.ph === 'end') return yakun(s);
+  }
+  // B15: jamoa belgisi (rang + nom)
+  function jamoaBelgi(t) {
+    const [n, c] = [['Prokurorlar', '#e5323c'], ['Advokatlar', '#1f6fd6'], ['Sudyalar', '#7b3fbf'], ['Notariuslar', '#2c9a3e']][t % 4];
+    return h('span.jl-jamoa', { style: { background: c } }, st?.dgs?.jn?.[t] || n);
+  }
+  // N6: shkala, tartiblash, so'z buluti — telefonda
+  function yangiTur(q, tur, matnEl) {
+    const yubor = async body => {
+      if (tanlov === st.i) return;
+      tanlov = st.i;
+      const r = await api('live.ans', { code: kod, pid, ...body });
+      if (r.err) return void (tanlov = null);
+      if (r.right != null) {
+        kalitChiz = 'javob' + st.i;
+        if (r.s != null) ballEl.textContent = r.s + ' ball';
+        mount(maydon, h('div.jl-xabar.jl-xabar--tez', { class: r.right ? 'jl-xabar--ok' : 'jl-xabar--xato' }, h('div.jl-belgi', ikon(r.right ? 'tasdiq' : 'yop', { o: 56 })), h('h1', r.right ? 'To‘g‘ri!' : r.d ? 'Yaqin!' : 'Noto‘g‘ri'), r.d ? h('p.jl-orin', '+' + r.d + ' ball') : null));
+        return setTimeout(() => ((kalitChiz = ''), yangila()), 1500);
+      }
+      kalitChiz = '';
+      yangila();
+    };
+    if (tur === 'sl') {
+      const mn = q.mn ?? 0;
+      const mx = q.mx ?? 100;
+      const son = h('output.jl-sl__son', String(Math.round((mn + mx) / 2)));
+      const inp = h('input.jl-sl', { type: 'range', min: mn, max: mx, step: mx - mn > 200 ? 1 : mx - mn <= 10 ? 0.5 : 1, value: (mn + mx) / 2, 'aria-label': 'Qiymat', oninput: e => (son.textContent = e.target.value) });
+      return h('div.o-savol', matnEl, son, inp, h('div.jl-sl__chet', h('span', String(mn)), h('span', String(mx))), h('button.o-katta', { type: 'button', onclick: () => yubor({ v: Number(inp.value) }) }, 'Yuborish'));
+    }
+    if (tur === 'tr') {
+      // bosib tartiblash: bosilgan tartibda raqam oladi
+      const ord = [];
+      const tug = q.o.map((o, j) => h('button.o-jav.jl-tr', { type: 'button', class: 'o-k' + (j % 4), onclick: e => (ord.includes(j) ? ord.splice(ord.indexOf(j), 1) : ord.push(j), chizT()) }, h('b.jl-tr__n'), h('span', o)));
+      const yub = h('button.o-katta', { type: 'button', disabled: true, onclick: () => yubor({ ord }) }, 'Yuborish');
+      const chizT = () => {
+        tug.forEach((b, j) => (b.querySelector('.jl-tr__n').textContent = ord.includes(j) ? String(ord.indexOf(j) + 1) : ''));
+        yub.disabled = ord.length !== q.o.length;
+      };
+      return h('div.o-savol', matnEl, h('p.jl-izoh', ikon('strelka', { o: 16 }), ' 1 → ', q.o.length), h('div.jl-tr-royxat', tug), yub);
+    }
+    const inp = h('input.kiritma.jl-soz', { maxLength: 30, autocomplete: 'off', 'aria-label': 'So‘z', placeholder: '…' });
+    return h('div.o-savol', matnEl, inp, h('button.o-katta', { type: 'button', onclick: () => inp.value.trim() && yubor({ txt: inp.value.trim() }) }, ikon('chat', { o: 20 }), 'Yuborish'));
   }
   async function javob(j) {
     if (tanlov === st.i) return;
@@ -705,7 +769,7 @@ export async function doskaSahifa(kod, o = {}) {
       tana = dgHub(s, dgCtx);
     } else if (s.ph === 'q' && s.o?.rj === 'self') {
       // N14: o'z tezligida — har kim o'z savolida, doskada poyga
-      jon.poyga = sahna(s.sc || 'race', sahnaOpt);
+      jon.poyga = sahna(['race', 'plane', 'fish', 'yol', 'maze', 'poyga'].includes(s.sc) ? s.sc : 'race', sahnaOpt);
       jon.pan = reytingPanel('Reyting');
       jon.poyga.yangila(poygaQator(pl, s.n));
       jon.pan.yangila(pl);
@@ -745,7 +809,8 @@ export async function doskaSahifa(kod, o = {}) {
       ss.pan.yangila(savolPanel(s));
     } else if (s.ph === 'end') tana = podium(s, pl);
     kalitTepa = tepaK(s);
-    mount(ildiz, boshqaruv(s), h('div.jl-doska__xato'), h('main.jl-doska__tana', tana));
+    const panel = ildiz.querySelector(':scope > .dz'); // ochiq sozlama paneli qayta chizishda yopilmasin
+    mount(ildiz, boshqaruv(s), h('div.jl-doska__xato'), h('main.jl-doska__tana', tana), panel);
   }
 
   function soat(ends) {
