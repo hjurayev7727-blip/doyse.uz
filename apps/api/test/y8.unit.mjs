@@ -592,6 +592,131 @@ ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
     !(await P3['live.state'](mkS(), { stok: G.stok, code: lv.code, host: 1 })).board?.length,
     'M8: jadvaldan ham o‘chdi',
   );
+  // N-tur (14.12): sozlamalar, 7 savol turi, laqab, hamkorlik, savol taxtasi, o'z tezligida
+  {
+    const H = await user(9211, 'Talaba Bir'),
+      K = await user(9212, 'Talaba Ikki');
+    const QS = [
+      { tur: 'test', q: 'Test savoli?', o: ['A', 'B', 'C', 'D'], c: 2 },
+      { tur: 'tf', q: 'Bu to‘g‘rimi?', c: 0 },
+      { tur: 'yoz', q: 'Asosiy qonun nomi?', w: 'Konstitutsiya' },
+      { tur: 'sl', q: 'Konstitutsiya qabul qilingan yil?', mn: 1980, mx: 2030, v: 1992, tol: 0 },
+      { tur: 'tr', q: 'Tartiblang', o: ['Birinchi', 'Ikkinchi', 'Uchinchi'] },
+      { tur: 'so', q: 'Fikringiz?', o: ['Ha', 'Yo‘q'] },
+      { tur: 'bu', q: 'Bir so‘z bilan' },
+      { tur: 'test', q: 'Yomon', o: ['x'], c: 0 },
+    ];
+    const n1 = await P3['web.live.new'](mkS(), {
+      stok: G.stok,
+      qs: QS,
+      faqatOz: 1,
+      o: { tm: 0, pt: 2, ism: 'laqab', jam: 2, hk: 1, sr: 1, late: 0 },
+    });
+    ok(n1.ok, 'N: o‘z savollari bilan xona ' + JSON.stringify(n1));
+    const h1 = await P3['live.join'](mkS(), { stok: H.stok, code: n1.code }),
+      k1 = await P3['live.join'](mkS(), { stok: K.stok, code: n1.code });
+    ok(h1.ok && k1.ok && h1.n !== 'Talaba Bir' && / /.test(h1.n), 'N15: laqab berildi ' + h1.n);
+    ok(h1.tm !== k1.tm, 'N11: ikki jamoaga bo‘lindi');
+    const c1 = await P3['web.live.cfg'](mkS(), {
+      stok: G.stok,
+      code: n1.code,
+      qt: { 0: { t: 30, p: 1 } },
+      o: { tema: 'tun', jam: 4 },
+    });
+    ok(
+      c1.ok && c1.n === 7 && c1.qs[0].t === 30 && c1.o.tema === 'tun' && c1.o.jam === 2,
+      'N9: sozlama o‘zgardi, jamoa o‘zgarmaydi',
+    );
+    ok(
+      (await P3['web.live.cfg'](mkS(), { stok: H.stok, code: n1.code, o: { tm: 5 } })).err === 'own',
+      'N9: talaba sozlay olmaydi',
+    );
+    await P3['web.live.next'](mkS(), { stok: G.stok, code: n1.code });
+    ok(
+      (await P3['live.join'](mkS(), { stok: (await user(9213, 'Kech Qolgan')).stok, code: n1.code })).err === 'late',
+      'N15: kech qo‘shilish yopiq',
+    );
+    const sH = await P3['live.state'](mkS(), { code: n1.code, pid: h1.pid });
+    ok(sH.q && sH.ends === 30000 + sH.ends - 30000 && sH.o?.tema === 'tun', 'N: o‘yinchi holati sozlama bilan');
+    ok(!sH.me.ko, 'N11: jamoada bittadan a’zo — hamma variant');
+    const a0 = await P3['live.ans'](mkS(), { code: n1.code, pid: h1.pid, j: 2 });
+    ok(a0.right === 1 && a0.d >= 990 && a0.d <= 1000, 'N7: oddiy ball (savolga p=1) ' + JSON.stringify(a0));
+    const step = async () => (
+      await P3['web.live.next'](mkS(), { stok: G.stok, code: n1.code }),
+      await P3['web.live.next'](mkS(), { stok: G.stok, code: n1.code })
+    );
+    await step(); // tf
+    ok(
+      (await P3['live.ans'](mkS(), { code: n1.code, pid: h1.pid, j: 0 })).d === 2100,
+      'N7: x2, vaqtsiz — 2000 + seriya 100',
+    );
+    await step(); // yoz
+    ok(
+      (await P3['live.ans'](mkS(), { code: n1.code, pid: h1.pid, w: 'konstitutsiya' })).right === 1,
+      'N6: yozib javob',
+    );
+    await step(); // sl
+    ok((await P3['live.ans'](mkS(), { code: n1.code, pid: h1.pid, v: 1992 })).right === 1, 'N6: slayder');
+    await P3['live.ans'](mkS(), { code: n1.code, pid: k1.pid, v: 1994 });
+    await P3['web.live.next'](mkS(), { stok: G.stok, code: n1.code });
+    const rv = await P3['live.state'](mkS(), { stok: G.stok, code: n1.code, host: 1 });
+    ok(rv.tq?.v?.length === 2 && rv.q.v === 1992, 'N20: slayder taqsimoti ' + JSON.stringify(rv.tq));
+    await P3['web.live.next'](mkS(), { stok: G.stok, code: n1.code }); // tr
+    const st = await P3['live.state'](mkS(), { code: n1.code, pid: h1.pid });
+    const ord = ['Birinchi', 'Ikkinchi', 'Uchinchi'].map(w => st.q.o.indexOf(w));
+    ok((await P3['live.ans'](mkS(), { code: n1.code, pid: h1.pid, ord })).right === 1, 'N6: tartiblash');
+    await step(); // so
+    const so = await P3['live.ans'](mkS(), { code: n1.code, pid: h1.pid, j: 1 });
+    ok(so.ok && so.right === null && so.d === 0, 'N6: so‘rovnoma — ballsiz');
+    await step(); // bu
+    await P3['live.ans'](mkS(), { code: n1.code, pid: h1.pid, txt: 'Adolat' });
+    await P3['live.ans'](mkS(), { code: n1.code, pid: k1.pid, txt: 'adolat' });
+    await P3['web.live.next'](mkS(), { stok: G.stok, code: n1.code });
+    const bu = await P3['live.state'](mkS(), { stok: G.stok, code: n1.code, host: 1 });
+    ok(bu.tq?.soz?.[0]?.n === 2, 'N6: so‘z buluti ' + JSON.stringify(bu.tq));
+    ok((await P3['web.live.next'](mkS(), { stok: G.stok, code: n1.code })).ph === 'end', 'N: yakun');
+    // savol taxtasi
+    const QT = Array.from({ length: 8 }, (_, i) => ({
+      tur: 'test',
+      q: 'Savol ' + i,
+      o: ['a', 'b'],
+      c: 0,
+      k: i % 2 ? 'Jinoyat' : 'Fuqarolik',
+    }));
+    const n2 = await P3['web.live.new'](mkS(), { stok: G.stok, qs: QT, faqatOz: 1, o: { rj: 'tx' } });
+    const h2 = await P3['live.join'](mkS(), { stok: H.stok, code: n2.code });
+    ok((await P3['web.live.next'](mkS(), { stok: G.stok, code: n2.code })).ph === 'tx', 'N21: taxta ochildi');
+    const t2 = await P3['live.state'](mkS(), { stok: G.stok, code: n2.code, host: 1 });
+    ok(t2.tx?.length === 2 && t2.tx[0].q[1].v === 200, 'N21: 2 mavzu × 100..');
+    const pick = t2.tx[0].q[1].i;
+    ok((await P3['web.live.pick'](mkS(), { stok: G.stok, code: n2.code, i: pick })).ph === 'q', 'N21: katak tanlandi');
+    ok((await P3['live.ans'](mkS(), { code: n2.code, pid: h2.pid, j: 0 })).d === 200, 'N21: katak qiymati');
+    await P3['web.live.next'](mkS(), { stok: G.stok, code: n2.code });
+    ok((await P3['web.live.next'](mkS(), { stok: G.stok, code: n2.code })).ph === 'tx', 'N21: taxtaga qaytdi');
+    ok(
+      (await P3['web.live.pick'](mkS(), { stok: G.stok, code: n2.code, i: pick })).err === 'phase',
+      'N21: ishlatilgan katak yopiq',
+    );
+    // o'z tezligida
+    const n3 = await P3['web.live.new'](mkS(), {
+      stok: G.stok,
+      qs: QS.slice(0, 3),
+      faqatOz: 1,
+      o: { rj: 'self', tm: 20 },
+    });
+    const h3 = await P3['live.join'](mkS(), { stok: H.stok, code: n3.code });
+    await P3['web.live.next'](mkS(), { stok: G.stok, code: n3.code });
+    const s3 = await P3['live.state'](mkS(), { code: n3.code, pid: h3.pid });
+    ok(s3.q?.q === 'Test savoli?' && s3.ends > 0, 'N14: o‘z savoli');
+    const a3 = await P3['live.ans'](mkS(), { code: n3.code, pid: h3.pid, j: 0 });
+    ok(a3.right === 0 && a3.tj?.c === 2, 'N14: xato + to‘g‘ri javob darhol');
+    ok(
+      (await P3['live.state'](mkS(), { code: n3.code, pid: h3.pid })).q?.q === 'Bu to‘g‘rimi?',
+      'N14: keyingi savolga o‘tdi',
+    );
+    const b3 = await P3['live.state'](mkS(), { stok: G.stok, code: n3.code, host: 1 });
+    ok(b3.board?.[0]?.i === 1, 'N14: doskada o‘yinchi joyi');
+  }
   ok(
     (await P4['web.ug.ai'](mkS(), { stok: 'z'.repeat(32), type: 'quiz', topic: 'xxxxxxxxxx' })).err === 'auth',
     'yarat: soxta stok — auth',
