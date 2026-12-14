@@ -1250,6 +1250,11 @@ export const PUBLIC_SAYT3 = {
       if (d.o) out.dist = d.o;
       else out.tq = d; // slayder qiymatlari, so'z buluti, tartib to'g'ri/xato
     }
+    // B8/B11: bahs va konvert — doska o'yinlari markazida xost oldingi ovoz taqsimotini so'raydi (faqat so'rovda, har poll emas)
+    if (host && b.dist && b.di != null && R.ph === 'dg' && R.qs[+b.di]) {
+      const P = (await kvRange(S, 'la_' + code + '_')).map(x => parse(x.v)).filter(Boolean);
+      out.dd = JS.taqsimot(R.qs[+b.di], P, +b.di);
+    }
     if (host && R.ph === 'end')
       out.rep = report(R, (await kvRange(S, 'la_' + code + '_')).map(x => parse(x.v)).filter(Boolean));
     return out;
@@ -1478,7 +1483,10 @@ export const PUBLIC_SAYT3 = {
         tur: Q.tur || (Q.w ? 'yoz' : Q.o?.length === 2 && Q.o[0] === 'To‘g‘ri' ? 'tf' : 'test'),
         t: Q.t ?? null,
         p: Q.p ?? null,
+        ...(Q.k ? { k: Q.k } : {}),
       })),
+      // B5/B10: og'zaki savol va dalil — xost to'liq savolni (javobi bilan) ko'radi
+      ...(b.qq != null && R.qs[+b.qq] ? { q1: { ...JS.savolKorinish(R.qs[+b.qq], true), i: +b.qq } } : {}),
     };
   },
   // N21: savol taxtasi — xost katakni tanlaydi (doskada yoki pultda)

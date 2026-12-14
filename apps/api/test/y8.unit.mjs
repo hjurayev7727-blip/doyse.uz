@@ -761,6 +761,17 @@ ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
       (await P3['web.live.cfg'](mkS(), { stok: G.stok, code: n4.code, dgs: { o: 'katak', ochiq: [3] } })).ok,
       'B18: doska holati saqlandi',
     );
+    const c5 = await P3['web.live.cfg'](mkS(), { stok: G.stok, code: n4.code, qq: 0 });
+    ok(c5.q1?.i === 0 && c5.q1.c != null, 'B5: og‘zaki savol — xost to‘liq savolni ko‘radi');
+    ok(
+      (await P3['web.live.cfg'](mkS(), { stok: H.stok, code: n4.code, qq: 0 })).err === 'own',
+      'B5: talaba savol javobini ko‘ra olmaydi',
+    );
+    for (let k = 0; k < 6; k++)
+      if ((await P3['live.state'](mkS(), { stok: G.stok, code: n4.code, host: 1 })).ph !== 'dg')
+        await P3['web.live.next'](mkS(), { stok: G.stok, code: n4.code });
+    const d5 = await P3['live.state'](mkS(), { stok: G.stok, code: n4.code, host: 1, dist: 1, di: 0 });
+    ok(d5.ph === 'dg' && d5.dd?.o?.[1] === 1, 'B8: markazda oldingi ovoz taqsimoti ' + JSON.stringify([d5.ph, d5.dd]));
   }
   ok(
     (await P4['web.ug.ai'](mkS(), { stok: 'z'.repeat(32), type: 'quiz', topic: 'xxxxxxxxxx' })).err === 'auth',

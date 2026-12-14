@@ -2,7 +2,7 @@
 const K = 'dy_ovoz_yoq';
 let ctx = null;
 // N17 (14.12): yaratuvchi tanlovi — musiqa balandligi (0..1) va effektlar yoqilganmi (doska sozlamasidan)
-export const SOZ = { bal: 1, fx: 1 };
+export const SOZ = { bal: Number(globalThis.localStorage?.getItem('dy_ovoz_bal') ?? 1), fx: globalThis.localStorage?.getItem('dy_ovoz_fx') === '0' ? 0 : 1 };
 export const ovozYoqmi = () => localStorage.getItem(K) !== '1';
 export const ovozAlmashtir = () => (ovozYoqmi() ? localStorage.setItem(K, '1') : localStorage.removeItem(K), ovozYoqmi());
 function ton(f, t0, dav, tur = 'sine', bal = 0.12) {
