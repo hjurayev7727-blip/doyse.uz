@@ -577,6 +577,21 @@ ok((await kzPost(mkS())) === 0, 'post: KZ_CHAT siz o‘chiq');
   const ps = await P3['live.state'](mkS(), { stok: F.stok, code: lv.code, pid: j.pid, host: 1 });
   ok(ps.ok && !ps.board, 'jonli: talaba host=1 bilan jadvalni ko‘rmaydi');
   ok((await P3['live.ans'](mkS(), { code: lv.code, pid: j.pid, j: 0 })).ok, 'jonli: javob qabul qilindi');
+  // M8 (14.12): xost chiqaradi — o'yinchi o'chadi va qayta kira olmaydi; talaba boshqani chiqara olmaydi
+  ok(
+    (await P3['web.live.kick'](mkS(), { stok: F.stok, code: lv.code, n: hs.board[0].n })).err === 'own',
+    'M8: talaba chiqara olmaydi',
+  );
+  const kk = await P3['web.live.kick'](mkS(), { stok: G.stok, code: lv.code, n: hs.board[0].n });
+  ok(kk.ok && kk.n === 1, 'M8: xost chiqardi ' + JSON.stringify(kk));
+  ok(
+    (await P3['live.join'](mkS(), { stok: F.stok, code: lv.code })).err === 'ban',
+    'M8: chiqarilgan qayta kira olmaydi',
+  );
+  ok(
+    !(await P3['live.state'](mkS(), { stok: G.stok, code: lv.code, host: 1 })).board?.length,
+    'M8: jadvaldan ham o‘chdi',
+  );
   ok(
     (await P4['web.ug.ai'](mkS(), { stok: 'z'.repeat(32), type: 'quiz', topic: 'xxxxxxxxxx' })).err === 'auth',
     'yarat: soxta stok — auth',

@@ -417,7 +417,18 @@ const boardAcc = (R, p, host) => {
   const [ok, no] = acc(R, p);
   return { ok, no, ...(host && p.f ? { f: p.f } : {}) };
 };
-const SAHNA = ['poyga', 'minora', 'xazina', 'akvarium', 'tarozi', 'arena'];
+// L1/M12: 6 asosiy sahna + 23 mexanika sahnasi (doskada faqat ko'rinish)
+const SAHNA = [
+  'poyga',
+  'minora',
+  'xazina',
+  'akvarium',
+  'tarozi',
+  'arena',
+  ...'quiz juft xot tas ana mill mole bal plane maze hang ord norma gold race byuro tower fish court surv yol dalil kodeks'.split(
+    ' ',
+  ),
+];
 async function liveBoard(S, code, R, host) {
   return (await kvRange(S, 'la_' + code + '_'))
     .map(r => parse(r.v))
@@ -1025,6 +1036,7 @@ export const PUBLIC_SAYT3 = {
     // S10 (13.12): mehmon (akkauntsiz) kira olmaydi — Telegram yoki kirish shart; lokal sinov muhitida JONLI_MEHMON=1
     if (!tg && S.env?.JONLI_MEHMON !== '1') return { err: 'auth' };
     if (n.length < 2) return { err: 'name' };
+    if (tg && (R.ban || []).includes(tg)) return { err: 'ban' }; // M8: ustoz chiqarib yuborgan
     const pre = 'la_' + code + '_',
       was = tg ? (await kvRange(S, pre)).find(x => parse(x.v)?.tg === tg) : null;
     if (was) return { ok: 1, pid: was.k.slice(pre.length), title: R.title, back: 1 }; // qayta kirgan o'z ballini davom ettiradi
@@ -1224,6 +1236,28 @@ export const PUBLIC_SAYT3 = {
     p.f = (p.f || 0) + 1;
     await S.set(k, p);
     return { ok: 1 };
+  },
+  // M8 (14.12): xost doskada avatarga bosib o'yinchini chiqaradi (noo'rin ism) — shu Telegram akkaunti bu xonaga qayta kira olmaydi
+  async 'web.live.kick'(S, b) {
+    const s = await webWho(S, b);
+    if (!s) return { err: 'auth' };
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      R = await S.get('lr_' + code);
+    if (!R || R.host !== s.tg) return { err: 'own' };
+    const n = String(b.n || '').slice(0, 80);
+    const pre = 'la_' + code + '_';
+    const P = (await kvRange(S, pre)).filter(x => parse(x.v)?.n === n);
+    if (!P.length) return { ok: 1, n: 0 };
+    for (const x of P) {
+      const p = parse(x.v);
+      if (p?.tg && !(R.ban ||= []).includes(p.tg)) R.ban.push(p.tg);
+      await S.del(x.k);
+    }
+    R.ban = (R.ban || []).slice(-200);
+    await S.set('lr_' + code, R);
+    return { ok: 1, n: P.length };
   },
   async 'web.live.next'(S, b) {
     // xost: lobby → savol → javob ochish → keyingi … → yakun (26.11: Mini App xosti — stok)
