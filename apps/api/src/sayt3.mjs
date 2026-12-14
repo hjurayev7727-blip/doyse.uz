@@ -417,6 +417,7 @@ const boardAcc = (R, p, host) => {
   const [ok, no] = acc(R, p);
   return { ok, no, ...(host && p.f ? { f: p.f } : {}) };
 };
+const SAHNA = ['poyga', 'minora', 'xazina', 'akvarium', 'tarozi', 'arena'];
 async function liveBoard(S, code, R, host) {
   return (await kvRange(S, 'la_' + code + '_'))
     .map(r => parse(r.v))
@@ -1005,6 +1006,7 @@ export const PUBLIC_SAYT3 = {
       ts: now(),
       tm,
       auto: b.auto === 0 ? 0 : 1, // S3: standart — avtomatik (vaqt tugasa yoki hamma javob bersa keyingisi)
+      ...(SAHNA.includes(b.sc) ? { sc: b.sc } : {}), // L1 (14.12): doska sahnasi (poyga, minora, ...) — faqat ko'rinish
       ...(cls && cls.tg === s.tg ? { cls: cls.id } : {}),
       ...(gr ? { gr } : {}),
     });
@@ -1092,6 +1094,7 @@ export const PUBLIC_SAYT3 = {
       ...grOf(R),
       ends: R.ends || 0,
       ...(R.auto ? { auto: 1, revEnds: R.revEnds || 0 } : {}),
+      ...(R.sc ? { sc: R.sc } : {}),
       q: !q
         ? null
         : q.w
@@ -1103,6 +1106,11 @@ export const PUBLIC_SAYT3 = {
     if (p) out.me = { s: p.s, a: p.a[R.i] ?? null, ...meOf(R, p, rev) };
     if (p && R.ph === 'end') out.mine = mistakes(R, p);
     if (rev || R.ph === 'lobby' || host) out.board = await liveBoard(S, code, R, host); // savol paytida jadval faqat xostga
+    // L6 (14.12): javob ochilgach — har variantni nechta o'yinchi tanlagani (doskadagi diagramma)
+    if (rev && q?.o && R.ph === 'rev') {
+      const P = (await kvRange(S, 'la_' + code + '_')).map(x => parse(x.v)).filter(Boolean);
+      out.dist = q.o.map((_, j) => P.filter(p => p.a?.[R.i] === j).length);
+    }
     if (host && R.ph === 'end')
       out.rep = report(R, (await kvRange(S, 'la_' + code + '_')).map(x => parse(x.v)).filter(Boolean));
     return out;
