@@ -44,6 +44,9 @@ export const MEX_SAHNA = {
   kodeks: { l: 'ustun', nom: 'Kodekslar minorasi' },
 };
 export const mexSahna = k => (MEX_SAHNA[k] ? k : 'quiz');
+const RANGI = { race: '#2b8a3e', plane: '#74c0fc', maze: '#82c91e', ord: '#f59f00', yol: '#1c7ed6', tower: '#868e96', kodeks: '#8b5a2b', mill: '#1b1f5e', gold: '#fab005', byuro: '#f08c00', tas: '#9775fa', norma: '#d0c3a8', court: '#b08d57', fish: '#1971c2', bal: '#74c0fc', surv: '#a9744f', quiz: '#3b2a7a', juft: '#2f7d4f', xot: '#364fc7', ana: '#c9a26b', hang: '#2b5d3e', mole: '#51cf66', dalil: '#c08552' };
+/** Telefon (o'yinchi) ekrani uchun sahna rangi — k: mexanika yoki savol sahnasi. */
+export const sahnaRangi = k => RANGI[SAHNALAR[k]?.k || mexSahna(k)];
 export const sahnaNomi = k => MEX_SAHNA[mexSahna(k)].nom;
 
 /* ---------- avatar (L4): ism → doimiy belgi va rang ---------- */

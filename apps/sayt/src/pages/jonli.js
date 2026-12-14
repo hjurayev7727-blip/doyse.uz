@@ -8,7 +8,7 @@ import './oyin.css';
 import './jonli.css';
 import './efir.css';
 import './doska.css';
-import { sahna, mexSahna, sahnaNomi, reytingPanel, avatar, taymer, konfetti, SAHNALAR } from './doska-sahna.js';
+import { sahna, mexSahna, sahnaNomi, sahnaRangi, reytingPanel, avatar, taymer, konfetti, SAHNALAR } from './doska-sahna.js';
 import { h, mount, son } from '../core/dom.js';
 import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
@@ -155,6 +155,8 @@ async function oyinchi(kod) {
     if (s.err) return;
     if (kalitChiz === 'end' && s.ph !== 'end') ((kalitChiz = ''), (oyinBosqich = -1), (D = null), tozala()); // S1: xona yangi o'yin bilan qayta ochildi
     st = s;
+    // L11 (14.12): telefon tepasi doskadagi sahna rangida
+    ildiz.style.setProperty('--sahna', sahnaRangi(s.mode === 'chain' ? (s.chain?.[s.st] || {}).k : s.sc || 'arena'));
     if (dars.faol) return; // dars bosqichi (kazus, taqdimot, javob) ekranda — o'yin chizilmaydi
     nomEl.textContent = s.title || 'Jonli o‘yin';
     ballEl.textContent = s.me ? s.me.s + ' ball' : '';

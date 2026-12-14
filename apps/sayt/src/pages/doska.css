@@ -1352,3 +1352,7 @@
 .o-yuqori .ds-av--kichik {
   --o: 34px;
 }
+/* L11: o'yinchi telefonida tepa chiziq — doskadagi sahna rangi */
+.jl .o-yuqori {
+  border-bottom: 6px solid var(--sahna, transparent);
+}
