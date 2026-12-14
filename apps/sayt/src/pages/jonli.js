@@ -3,7 +3,6 @@
 // Server o'zgarmaydi: web.live.new, live.join, live.state, live.ans, live.pu, live.exit, web.live.next; zanjir xonasi — live.hit, live.fin.
 // Sahifalar v21-A; o'yin maydoni — Kahoot 4 rangi (mexanika.js shakllari) va harakat.
 import { chal, musiqa, ovozYoqmi, ovozAlmashtir } from '../core/ovoz.js';
-import { harflar } from '../ui/qobiq.js';
 import './imtihon.css';
 import './oyin.css';
 import './jonli.css';
@@ -131,7 +130,7 @@ async function oyinchi(kod) {
   const nomEl = h('strong', title || 'Jonli o‘yin');
   const ballEl = h('span.jl-ball');
   document.documentElement.classList.add('toliq-ekran');
-  mount(ildiz, h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => (stop(), bor('/')) }, ikon('yop', { o: 20 })), h('div.o-yuqori__nom', nomEl, h('span', 'Kod ' + kod)), ballEl), maydon);
+  mount(ildiz, h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => (stop(), bor('/')) }, ikon('yop', { o: 20 })), avatar(S.ism, 'ds-av--kichik'), h('div.o-yuqori__nom', nomEl, h('span', 'Kod ' + kod)), ballEl), maydon);
 
   let st = null;
   let kalitChiz = '';
@@ -450,8 +449,10 @@ function kutish(matn, ismlar = [], chain) {
   // S8 (12.12): kutish ekranida o'z avatari va to'liq ismi + qo'shilganlar ro'yxati
   return h(
     'div.jl-xabar',
-    h('span.avatar.avatar--katta.jl-men', harflar(S.ism)),
+    // L11 (14.12): doskadagi bilan bir xil avatar — o'quvchi o'zini doskada tez topadi
+    avatar(S.ism, 'ds-av--katta'),
     h('strong.jl-men__ism', S.ism),
+    h('p.jl-izoh', 'Doskada sizni shu belgi bilan qidiring'),
     h('h1', 'Siz o‘yindasiz!'),
     h('p', matn),
     chain && h('p.jl-izoh', chain.map(x => mex(x.k)?.nom || x.k).join(' → ')),
