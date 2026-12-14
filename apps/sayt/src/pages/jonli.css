@@ -575,3 +575,14 @@
 .jl-men__ism {
   font-size: 18px;
 }
+/* L7 (14.12): yangi o'yinchi pufakcha bo'lib kiradi — qolganlar joyida turadi */
+.jl-ism--yangi {
+  animation: jl-ism-kir 0.55s cubic-bezier(0.3, 1.5, 0.5, 1) both;
+}
+@keyframes jl-ism-kir {
+  from { transform: scale(0.3) translateY(24px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .jl-ism--yangi { animation: none; }
+}

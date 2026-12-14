@@ -612,27 +612,62 @@ export async function doskaSahifa(kod, o = {}) {
     return { tugun, yangila };
   })();
 
+  /* L7 (14.12): doska har o'yinchi qo'shilganda/javob berganda butunlay qayta chizilmaydi (sakrash shundan edi).
+     Tuzilma kaliti faqat bosqich/savol almashganda o'zgaradi; qolgan hamma narsa (ismlar, javoblar soni, sanoq) joyida yangilanadi. */
+  let jon = {}; // joyida yangilanadigan tugunlar
+  let kalitTepa = '';
+  const tepaK = s => [s.ph, s.i, s.n, s.auto, s.ph === 'lobby' && !(s.board || []).length].join('|');
+  function tepa(s) {
+    const k = tepaK(s);
+    if (k === kalitTepa && ildiz.firstChild) return;
+    kalitTepa = k;
+    const yangi = boshqaruv(s);
+    if (ildiz.firstChild?.classList?.contains('jl-boshqaruv')) ildiz.replaceChild(yangi, ildiz.firstChild);
+  }
+  function ismQosh(ul, pl) {
+    const bor0 = new Set([...ul.children].map(li => li.dataset.n));
+    for (const x of pl) {
+      if (bor0.has(x.n)) continue;
+      const li = h('li.jl-ism--yangi', { 'data-n': x.n }, x.n);
+      ul.append(li);
+      setTimeout(() => li.classList.remove('jl-ism--yangi'), 700);
+    }
+  }
+
   function chiz(s) {
-    const k = [s.ph, s.i, s.st, s.mode === 'chain' && s.ph === 'play' ? '' : (s.board || []).length, s.ph === 'gap' ? Math.ceil(s.left / 1000) : '', s.ph === 'q' ? (s.board || []).filter(x => x.ok + x.no > s.i).length : ''].join('|');
+    const k = [s.ph, s.i, s.st, s.mode].join('|');
     if (s.mode === 'chain' && s.ph === 'play') jonli.yangila(s); // o'yin paytida doska joyida yangilanadi (chiziqlar silliq siljiydi)
-    if (k === kalitChiz) return;
+    const pl = s.board || [];
+    if (k === kalitChiz) {
+      tepa(s);
+      if (s.ph === 'lobby' && jon.ul) {
+        if (pl.length > jon.ul.children.length) chal('qoshildi');
+        ismQosh(jon.ul, pl);
+        jon.son.textContent = pl.length ? pl.length + ' ta o‘yinchi' : 'O‘yinchilar kutilmoqda…';
+      } else if (s.ph === 'q' && jon.javob) jon.javob.textContent = pl.filter(x => x.ok + x.no > s.i).length + ' javob';
+      else if (s.ph === 'gap' && jon.qoldi) jon.qoldi.textContent = 'Keyingi o‘yin ' + Math.ceil(s.left / 1000) + ' soniyadan keyin';
+      return;
+    }
     const oldPh = kalitChiz.split('|')[0];
     kalitChiz = k;
+    jon = {};
     if (s.ph !== oldPh) chal(s.ph === 'q' || s.ph === 'play' ? 'savol' : s.ph === 'rev' || s.ph === 'gap' ? 'ochish' : s.ph === 'end' ? 'goliblar' : '');
-    else if (s.ph === 'lobby') chal('qoshildi');
-    const pl = s.board || [];
     let tana;
-    if (s.ph === 'lobby')
+    if (s.ph === 'lobby') {
+      jon.ul = h('ul.jl-ismlar.jl-ismlar--katta');
+      ismQosh(jon.ul, pl);
+      jon.son = h('p.jl-lobby__s', pl.length ? pl.length + ' ta o‘yinchi' : 'O‘yinchilar kutilmoqda…');
       tana = h(
         'div.jl-lobby',
         h('p.jl-lobby__u', 'Telefoningizda oching: ', h('strong', location.host + '/kod'), ' va kodni yozing'),
         h('div.jl-lobby__kod', h('div.jl-katta-kod', kod.slice(0, 3) + ' ' + kod.slice(3)), h('div.jl-qr', qrSvg(havola), h('small', 'yoki skaner qiling'))),
-        h('p.jl-lobby__s', pl.length ? pl.length + ' ta o‘yinchi' : 'O‘yinchilar kutilmoqda…'),
-        h('ul.jl-ismlar.jl-ismlar--katta', pl.map(x => h('li', x.n))),
+        jon.son,
+        jon.ul,
         h('p.kz-izoh', havola),
       );
-    else if (s.mode === 'chain') {
+    } else if (s.mode === 'chain') {
       const bos = s.chain[s.st] || {};
+      if (s.ph === 'gap') jon.qoldi = h('p', 'Keyingi o‘yin ' + Math.ceil(s.left / 1000) + ' soniyadan keyin');
       tana =
         s.ph === 'end'
           ? podium(s, pl)
@@ -642,22 +677,23 @@ export async function doskaSahifa(kod, o = {}) {
                 'div.jl-zanjir__bosh',
                 h('span.o-chip', (s.chain.length > 1 ? "O'yin " + (s.st + 1) + ' / ' + s.chain.length + ' · ' : '') + (o.turlar?.[s.st] || mex(bos.k)?.nom || bos.k) + ' · ' + savolSoni(bos) + ' savol'),
                 h('h1', s.ph === 'gap' ? 'Oraliq reyting' : o.nomlar?.[s.st] || mex(bos.k)?.nom || bos.k),
-                s.ph === 'gap' && h('p', 'Keyingi o‘yin ' + Math.ceil(s.left / 1000) + ' soniyadan keyin'),
+                jon.qoldi,
               ),
               s.ph === 'play' ? jonli.tugun(s) : jadval(pl),
             );
     } else if (s.ph === 'q' || s.ph === 'rev') {
       const q = s.q || {};
-      const javobN = pl.filter(x => x.ok + x.no > s.i).length;
+      jon.javob = h('span.o-chip', pl.filter(x => x.ok + x.no > s.i).length + ' javob');
       tana = h(
         'div.jl-savol',
-        h('div.jl-savol__bosh', h('span.o-chip', s.i + 1 + ' / ' + s.n), s.ph === 'q' && s.ends ? soat(s.ends) : null, h('span.o-chip', javobN + ' javob')),
+        h('div.jl-savol__bosh', h('span.o-chip', s.i + 1 + ' / ' + s.n), s.ph === 'q' && s.ends ? soat(s.ends) : null, jon.javob),
         h('p.jl-savol__matn', q.q),
         q.o ? h('div.o-javoblar.jl-javoblar', q.o.map((o, j) => h('div.o-jav', { class: 'o-k' + (j % 4) + (s.ph === 'rev' ? (j === q.c ? ' o-jav--togri' : ' o-jav--sokin') : '') }, shakl(j), h('span', o)))) : h('p.jl-katta-kod', s.ph === 'rev' ? q.w : '_ '.repeat(q.len || 5)),
         s.ph === 'rev' && q.e ? h('p.jl-izoh', q.e) : null,
         s.ph === 'rev' ? jadval(pl) : null,
       );
     } else if (s.ph === 'end') tana = podium(s, pl);
+    kalitTepa = tepaK(s);
     mount(ildiz, boshqaruv(s), h('div.jl-doska__xato'), h('main.jl-doska__tana', tana));
   }
 
