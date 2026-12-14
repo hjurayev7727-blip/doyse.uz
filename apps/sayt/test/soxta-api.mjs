@@ -10,6 +10,7 @@ const PORT = Number(process.env.PORT || 8787);
 const { FAN_DEF } = await import('../../api/src/fan.mjs');
 const { oyinList, oyinGet, topics } = await import('../../api/src/sayt.mjs');
 const OYINLAR = oyinList();
+const JH = await import('./jonli-haqiqiy.mjs');
 const DARSLAR = [
   { id: 'namuna01', nm: 'Zaruriy mudofaa', set: 'jh-m03', fanN: 'Jinoyat huquqi', tags: ['3-guruh'], ts: Date.now() - 864e5, sg: [
     { t: 'sorov', name: 'Isitish', n: 3 }, { t: 'zanjir', name: 'Viktorina', n: 10, k: 'quiz' }, { t: 'kazus', name: 'Kazus muhokamasi', n: 12, txt: 'A. kechasi uyiga bostirib kirgan B.ga pichoq bilan hujum qildi. B. o‘zini himoya qilib, A.ga og‘ir tan jarohati yetkazdi.\nSavol: B.ning harakati zaruriy mudofaa chegarasidami?' },
@@ -335,6 +336,9 @@ createServer((q, s) => {
   q.on('data', c => (b += c)).on('end', () => {
     let j = {};
     try { j = JSON.parse(b || '{}'); } catch {}
+    // N/B-tur (14.12): jonli xona — haqiqiy server mantiqi (namunaviy kodlardan tashqari)
+    const MOCK = /^(000000|111111|222222|333333|444444|555555|666666|777777|888888|482913|90\d{4})$/;
+    if (JH.AMALLAR.has(j.a) && !(j.code && MOCK.test(String(j.code))) && !(j.a === 'web.live.new' && process.env.JONLI_SOXTA)) return JH.jonliAmal(j).then(yoz, e => (console.error(e), yoz({ err: 'x' })));
     const f = POST[j.a];
     yoz(f ? f(j) : { err: 'unknown' });
   });
