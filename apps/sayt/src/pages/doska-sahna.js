@@ -1,0 +1,244 @@
+// L1-L10 (14.12.2026): jonli o'yin doskasining sahnalari — har o'yin turi o'zgacha ko'rinadi.
+// 6 sahna oilasi: poyga, minora, xazina, akvarium, tarozi, arena. Har o'yinchi — avtomatik avatar (huquq belgisi + rang).
+// Elementlar qayta yaratilmaydi: o'yinchi tuguni ism bo'yicha saqlanadi, faqat CSS o'zgaruvchilari (--v, --j) o'zgaradi — harakat silliq.
+import { h } from '../core/dom.js';
+
+/** Savol-javob xonasi uchun tanlanadigan 6 sahna (server: sc) → qaysi mexanika sahnasi ko'rinishida chiziladi. */
+export const SAHNALAR = {
+  poyga: { nom: 'Poyga', izoh: 'Mashinalar marraga yuguradi', k: 'race' },
+  minora: { nom: 'Qal’a', izoh: 'Har to‘g‘ri javob — yangi qavat', k: 'tower' },
+  xazina: { nom: 'Xazina', izoh: 'Oltin tangalar uyumi o‘sadi', k: 'gold' },
+  akvarium: { nom: 'Baliq ovi', izoh: 'Qarmoq baliqni yuzaga tortadi', k: 'fish' },
+  tarozi: { nom: 'Sud zali', izoh: 'Ustunlar adolat sari ko‘tariladi', k: 'court' },
+  arena: { nom: 'Teleshou', izoh: 'Studiyada avatarlar kattalashadi', k: 'quiz' },
+};
+
+/**
+ * L2 (14.12, Sultan: «har 23 mexanikaga o'z sahnasi»): har mexanika — o'z sahnasi.
+ * l — joylashuv: yolak (chapdan marraga), ustun (pastdan yuqoriga), suzish (suvda/osmonda ko'tariladi), panjara (avatarlar kattalashadi).
+ * nom — doskadagi sahna nomi, bezak — fon elementlari (sahna-bezak).
+ */
+export const MEX_SAHNA = {
+  quiz: { l: 'panjara', nom: 'Teleshou studiyasi' },
+  juft: { l: 'panjara', nom: 'Karta stoli' },
+  xot: { l: 'panjara', nom: 'Xotira kartalari' },
+  tas: { l: 'ustun', nom: 'Saralash idishlari' },
+  ana: { l: 'panjara', nom: 'Harf taxtasi' },
+  mill: { l: 'ustun', nom: 'Millioner narvoni' },
+  mole: { l: 'panjara', nom: 'Ur-ur maydoni' },
+  bal: { l: 'suzish', nom: 'Havo sharlari' },
+  plane: { l: 'yolak', nom: 'Osmon yo‘li' },
+  maze: { l: 'yolak', nom: 'Labirint' },
+  hang: { l: 'panjara', nom: 'Bo‘r doska' },
+  ord: { l: 'yolak', nom: 'Vaqt chizig‘i' },
+  norma: { l: 'ustun', nom: 'Qonun varaqlari' },
+  gold: { l: 'ustun', nom: 'Oltin xazina' },
+  race: { l: 'yolak', nom: 'Poyga treki' },
+  byuro: { l: 'ustun', nom: 'Ish jildlari' },
+  tower: { l: 'ustun', nom: 'Qal’a devori' },
+  fish: { l: 'suzish', nom: 'Baliq ovi' },
+  court: { l: 'ustun', nom: 'Sud zali' },
+  surv: { l: 'suzish', nom: 'Tog‘ cho‘qqisi' },
+  yol: { l: 'yolak', nom: 'Arizadan hukmgacha' },
+  dalil: { l: 'panjara', nom: 'Tergov devori' },
+  kodeks: { l: 'ustun', nom: 'Kodekslar minorasi' },
+};
+export const mexSahna = k => (MEX_SAHNA[k] ? k : 'quiz');
+export const sahnaNomi = k => MEX_SAHNA[mexSahna(k)].nom;
+
+/* ---------- avatar (L4): ism → doimiy belgi va rang ---------- */
+const RANG = ['#e21b3c', '#1368ce', '#d89e00', '#26890c', '#864cbf', '#0aa3a3', '#e8590c', '#c2255c', '#2f9e44', '#3b5bdb', '#9c36b5', '#f08c00'];
+const BELGI = [
+  'M12 3v18M6 21h12M4 7h16M7 7l-3 7h6zM17 7l-3 7h6z', // tarozi
+  'M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11', // kitob
+  'M13 4l7 7M10 7l7 7M9 6l8-2-2 8M11 13l-7 7', // bolg'a
+  'M3 9l9-5 9 5zM5 20h14M6 18v-8M10 18v-8M14 18v-8M18 18v-8', // ustun
+  'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z', // qalqon
+  'M14 10a4 4 0 1 0-3.4 3.9L4 20.5V17h3v-3h3', // kalit
+  'M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3', // qalam
+  'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.5 2.9 1-6.1-4.4-4.3 6.1-.9z', // yulduz
+  'M10 4a6 6 0 1 1 0 12 6 6 0 0 1 0-12zM15 15l6 6', // lupa
+  'M5 21V4h11l-2 4 2 4H5', // bayroq
+];
+const hash = s => {
+  let x = 2166136261;
+  for (const c of String(s)) x = Math.imul(x ^ c.charCodeAt(0), 16777619);
+  return x >>> 0;
+};
+export const avatarRang = n => RANG[hash(n) % RANG.length];
+export function avatar(n, cls = '') {
+  const x = hash(n);
+  const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  s.setAttribute('viewBox', '0 0 24 24');
+  s.setAttribute('aria-hidden', 'true');
+  s.innerHTML = `<path d="${BELGI[(x >>> 4) % BELGI.length]}" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`;
+  return h('span.ds-av' + (cls ? '.' + cls : ''), { style: { '--av': RANG[x % RANG.length] }, title: n }, s);
+}
+
+/* ---------- sahna ---------- */
+const SIG = { yolak: 10, ustun: 12, suzish: 16, panjara: 36 };
+
+/**
+ * sahna(k) — k: mexanika kaliti (race, tower, ...) yoki savol sahnasi (poyga, minora, ...).
+ * → { node, yangila(players) }. players: [{ n, v (0..1), s (ball), d (tugatdi), ok (shu savolga javob berdi) }], ball bo'yicha tartiblangan.
+ */
+export function sahna(k) {
+  k = SAHNALAR[k]?.k || mexSahna(k);
+  const l = MEX_SAHNA[k].l;
+  const sig = SIG[l];
+  const maydon = h('div.ds-maydon');
+  const node = h('div.ds-sahna.ds-l-' + l + '.ds-s-' + k, bezak(k), maydon);
+  const tugun = new Map();
+  function yangila(pl) {
+    const top = pl.slice(0, sig);
+    const kor = new Set(top.map(x => x.n));
+    for (const [n, t] of tugun) if (!kor.has(n)) (t.el.remove(), tugun.delete(n));
+    top.forEach(x => {
+      let t = tugun.get(x.n);
+      if (!t) {
+        t = { el: h('div.ds-o.ds-o--yangi', { style: { '--av': avatarRang(x.n) } }, l === 'ustun' || l === 'suzish' ? h('i.ds-ustun') : null, avatar(x.n), h('b.ds-o__n', x.n), h('small.ds-o__s')), j: tugun.size };
+        tugun.set(x.n, t);
+        maydon.append(t.el);
+        setTimeout(() => t.el.classList.remove('ds-o--yangi'), 650);
+      }
+      const v = Math.max(0, Math.min(1, x.v || 0));
+      t.el.style.setProperty('--v', v.toFixed(3));
+      t.el.querySelector('.ds-o__s').textContent = x.s != null ? String(x.s) : '';
+      t.el.classList.toggle('ds-o--tayyor', !!x.d);
+      if (x.ok && !t.ok) (t.el.classList.remove('ds-o--sakra'), void t.el.offsetWidth, t.el.classList.add('ds-o--sakra'));
+      t.ok = !!x.ok;
+      t.el.classList.toggle('ds-o--javob', !!x.ok);
+    });
+    let j = 0;
+    // panjara — ball bo'yicha tartib; yo'lak va ustunlar — qo'shilish tartibida (joy sakramaydi)
+    if (l === 'panjara') top.forEach(x => tugun.get(x.n).el.style.setProperty('order', String(j++)));
+    else [...tugun.values()].sort((a, b) => a.j - b.j).forEach(t => t.el.style.setProperty('--j', String(j++)));
+    node.style.setProperty('--n', String(Math.max(tugun.size, 1)));
+    node.classList.toggle('ds-sahna--bosh', !tugun.size);
+  }
+  return { node, yangila };
+}
+
+/** Har sahnaning fon bezaklari — tekis shakllar (gradient yo'q). */
+function bezak(k) {
+  const n = (c, m = 1, f) => Array.from({ length: m }, (_, i) => h('i.' + c, { style: { '--i': i } }, f ? f(i) : null));
+  const B = {
+    race: () => [n('ds-marra'), h('span.ds-bezak__y', 'MARRA')],
+    plane: () => [n('ds-bulut', 4), n('ds-nishon')],
+    maze: () => [n('ds-devor', 7), n('ds-eshik')],
+    ord: () => [n('ds-yil', 6, i => String(1945 + i * 12))],
+    yol: () => ['Ariza', 'Tergov', 'Sud', 'Hukm'].map((t, i) => h('span.ds-bekat', { style: { '--i': i } }, t)),
+    tower: () => [n('ds-bulut', 2), n('ds-yer'), n('ds-bayroq')],
+    kodeks: () => [n('ds-yer'), n('ds-javon', 3)],
+    mill: () => [n('ds-pog', 6, i => ['1 mln', '500 ming', '100 ming', '32 ming', '4 ming', '500'][i]), n('ds-yer')],
+    gold: () => [n('ds-yer'), n('ds-sandiq')],
+    byuro: () => [n('ds-yer'), n('ds-soat')],
+    tas: () => [n('ds-yer')],
+    norma: () => [n('ds-yer'), n('ds-qator', 8)],
+    court: () => [n('ds-yer'), n('ds-tom'), n('ds-tarozi-b')],
+    fish: () => [n('ds-pufak', 9), n('ds-yer'), n('ds-qayiq')],
+    bal: () => [n('ds-bulut', 3), n('ds-yer')],
+    surv: () => [n('ds-tog'), n('ds-qor'), n('ds-quyosh')],
+    quiz: () => [n('ds-nur', 5), n('ds-sahnapol')],
+    juft: () => [n('ds-karta-b', 6)],
+    xot: () => [n('ds-karta-b', 8)],
+    ana: () => n('ds-harf', 8, i => 'HUQUQIYD'[i]),
+    hang: () => n('ds-borh', 6, i => 'ADOLAT'[i]),
+    mole: () => [n('ds-teshik', 8)],
+    dalil: () => [n('ds-ip', 5), n('ds-igna', 6)],
+  };
+  return h('div.ds-bezak', B[k]?.() || []);
+}
+
+/* ---------- reyting paneli (L3): top-10, o'rin almashsa silliq siljiydi ---------- */
+export function reytingPanel(sarlavha = 'Reyting') {
+  const ol = h('ol.ds-reyting');
+  const qator = new Map();
+  const node = h('aside.ds-panel', h('h2.ds-panel__s', sarlavha), ol);
+  function yangila(pl) {
+    const eski = new Map([...qator].map(([n, q]) => [n, q.li.getBoundingClientRect().top]));
+    const top = pl.slice(0, 10);
+    const kor = new Set(top.map(x => x.n));
+    for (const [n, q] of qator) if (!kor.has(n)) (q.li.remove(), qator.delete(n));
+    top.forEach((x, i) => {
+      let q = qator.get(x.n);
+      if (!q) {
+        q = { o: h('span.ds-reyting__o'), ball: h('strong.ds-reyting__b') };
+        q.li = h('li', q.o, avatar(x.n, 'ds-av--kichik'), h('span.ds-reyting__n', x.n), q.ball);
+        qator.set(x.n, q);
+      }
+      q.o.textContent = String(i + 1);
+      q.li.dataset.o = String(i + 1);
+      sana(q.ball, x.s || 0);
+      if (ol.children[i] !== q.li) ol.insertBefore(q.li, ol.children[i] || null);
+    });
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    for (const [n, q] of qator) {
+      const t = eski.get(n);
+      if (t == null) continue;
+      const d = t - q.li.getBoundingClientRect().top;
+      if (d) q.li.animate([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: 500, easing: 'cubic-bezier(.3,1.25,.5,1)' });
+    }
+  }
+  return { node, yangila };
+}
+
+export function sana(el, q) {
+  const a = Number(el.dataset.v || 0);
+  el.dataset.v = q;
+  if (a === q || matchMedia('(prefers-reduced-motion: reduce)').matches) return void (el.textContent = q.toLocaleString('ru-RU'));
+  const t0 = performance.now();
+  const qadam = t => {
+    const f = Math.min(1, (t - t0) / 700);
+    el.textContent = Math.round(a + (q - a) * (1 - (1 - f) ** 3)).toLocaleString('ru-RU');
+    if (f < 1 && el.isConnected) requestAnimationFrame(qadam);
+  };
+  requestAnimationFrame(qadam);
+}
+
+/* ---------- katta aylana taymer (L5) ---------- */
+export function taymer(ends) {
+  const R = 44;
+  const C = 2 * Math.PI * R;
+  const jami = Math.max(1000, ends - Date.now());
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('viewBox', '0 0 100 100');
+  svg.innerHTML = `<circle cx="50" cy="50" r="${R}" class="ds-taymer__iz"/><circle cx="50" cy="50" r="${R}" class="ds-taymer__ch" stroke-dasharray="${C}"/>`;
+  const ch = svg.lastChild;
+  const son = h('strong');
+  const el = h('div.ds-taymer', svg, son);
+  const t = setInterval(() => {
+    if (!el.isConnected) return clearInterval(t);
+    qadam();
+  }, 200);
+  function qadam() {
+    const qol = Math.max(0, ends - Date.now());
+    ch.style.strokeDashoffset = String(C * (1 - qol / jami));
+    son.textContent = String(Math.ceil(qol / 1000));
+    el.classList.toggle('ds-taymer--oz', qol < 5000 && qol > 0);
+  }
+  qadam();
+  return el;
+}
+
+/* ---------- konfetti (L10) — tekis rangli bo'laklar ---------- */
+export function konfetti(n = 90) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return h('div');
+  return h(
+    'div.ds-konfetti',
+    { 'aria-hidden': 'true' },
+    Array.from({ length: n }, (_, i) =>
+      h('i', {
+        style: {
+          left: Math.random() * 100 + '%',
+          background: RANG[i % RANG.length],
+          animationDelay: (2.6 + Math.random() * 1.6).toFixed(2) + 's',
+          animationDuration: (2.4 + Math.random() * 2).toFixed(2) + 's',
+          '--r': Math.round(Math.random() * 720 - 360) + 'deg',
+          '--x': Math.round(Math.random() * 160 - 80) + 'px',
+          width: 6 + Math.round(Math.random() * 8) + 'px',
+        },
+      }),
+    ),
+  );
+}

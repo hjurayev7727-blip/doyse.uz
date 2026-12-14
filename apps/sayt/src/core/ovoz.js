@@ -20,7 +20,39 @@ const NAQSH = {
   tiq: [[1200, 0, 0.05, 'square', 0.04]],
   goliblar: [[523, 0, 0.2], [659, 0.2, 0.2], [784, 0.4, 0.2], [1047, 0.6, 0.6]],
   qoshildi: [[880, 0, 0.08]],
+  // L10 (14.12): podium oldidan baraban (tez urishlar kuchayib boradi)
+  baraban: Array.from({ length: 22 }, (_, i) => [90 + (i % 2) * 18, i * 0.11, 0.09, 'triangle', 0.05 + i * 0.006]),
 };
+
+/* L9 (14.12): fon musiqa — kichik sintez sikli (fayl yuklanmaydi). 'kutish' — sokin arpedjio, 'oyin' — tezroq ritm, '' — to'xtaydi.
+   Ovoz o'chirilgan bo'lsa jim turadi; tugma qayta yoqsa keyingi taktdan davom etadi. */
+const KUY = {
+  kutish: { bpm: 96, nota: [262, 330, 392, 494, 440, 392, 330, 294], bass: [131, 131, 110, 110, 147, 147, 98, 98], bal: 0.035 },
+  oyin: { bpm: 132, nota: [392, 0, 523, 392, 587, 0, 523, 466, 392, 0, 523, 392, 659, 587, 523, 0], bass: [98, 98, 131, 131, 117, 117, 87, 87], bal: 0.03 },
+};
+let kuyT = null;
+let kuyNom = '';
+export function musiqa(nom) {
+  if (nom === kuyNom) return;
+  clearInterval(kuyT);
+  kuyT = null;
+  kuyNom = nom;
+  const k = KUY[nom];
+  if (!k || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let i = 0;
+  const qadam = 60 / k.bpm / 2;
+  kuyT = setInterval(() => {
+    if (!ovozYoqmi() || document.hidden) return void i++;
+    try {
+      ctx ||= new (window.AudioContext || window.webkitAudioContext)();
+      if (ctx.state === 'suspended') return void ctx.resume();
+      const f = k.nota[i % k.nota.length];
+      if (f) ton(f, 0, qadam * 0.9, 'triangle', k.bal);
+      if (i % 2 === 0) ton(k.bass[(i / 2) % k.bass.length], 0, qadam * 1.8, 'sine', k.bal * 1.6);
+    } catch {}
+    i++;
+  }, qadam * 1000);
+}
 export function chal(nom) {
   if (!ovozYoqmi()) return;
   try {

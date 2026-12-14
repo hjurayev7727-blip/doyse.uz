@@ -2,12 +2,14 @@
 // /jonli/yangi — xona ochish (ustoz yoki istalgan foydalanuvchi), /jonli/:kod — o'yinchi (telefon), /doska/:kod — oq doska + boshqaruv (proyektor va telefon pulti).
 // Server o'zgarmaydi: web.live.new, live.join, live.state, live.ans, live.pu, live.exit, web.live.next; zanjir xonasi — live.hit, live.fin.
 // Sahifalar v21-A; o'yin maydoni — Kahoot 4 rangi (mexanika.js shakllari) va harakat.
-import { chal, ovozYoqmi, ovozAlmashtir } from '../core/ovoz.js';
+import { chal, musiqa, ovozYoqmi, ovozAlmashtir } from '../core/ovoz.js';
 import { harflar } from '../ui/qobiq.js';
 import './imtihon.css';
 import './oyin.css';
 import './jonli.css';
 import './efir.css';
+import './doska.css';
+import { sahna, mexSahna, sahnaNomi, reytingPanel, avatar, taymer, konfetti, SAHNALAR } from './doska-sahna.js';
 import { h, mount, son } from '../core/dom.js';
 import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
@@ -64,6 +66,7 @@ async function yangi() {
   let rejim = 'zanjir';
   let tayyor = 'Avto';
   let jamoa = 0;
+  let sc = 'poyga';
   const royxat = h('div.jl-mavzular');
   const tanlanganQ = h('p.kz-izoh');
   const qidir = h('input.kiritma', { type: 'search', placeholder: 'Mavzu yoki fan nomi', 'aria-label': 'Mavzu qidirish', oninput: () => chizM() });
@@ -79,7 +82,7 @@ async function yangi() {
     const b = e.currentTarget;
     b.disabled = true;
     const sets = [...tanlangan];
-    const body = rejim === 'zanjir' ? { chain: TAYYOR[tayyor].map(k => ({ k, n: TALAB[k][1] })), sets, teams: jamoa || undefined } : { gids: sets.map(s => s + '-quiz'), gid: sets[0] + '-quiz' };
+    const body = rejim === 'zanjir' ? { chain: TAYYOR[tayyor].map(k => ({ k, n: TALAB[k][1] })), sets, teams: jamoa || undefined } : { gids: sets.map(s => s + '-quiz'), gid: sets[0] + '-quiz', sc };
     const r = await api('web.live.new', { ...auth(), ...body });
     b.disabled = false;
     if (r.err) return mount(xabar, h('p.imt-ogoh', xm(r.err)));
@@ -97,6 +100,9 @@ async function yangi() {
         h('h2.h3', '2. O‘yin turi'),
         radio('rejim', 'zanjir', rejim, 'O‘yinlar zanjiri', 'Bir nechta o‘yin ketma-ket, oralig‘ida reyting. Har kim o‘z sur’atida.', v => (rejim = v)),
         radio('rejim', 'savol', rejim, 'Savol-javob (Kahoot uslubi)', 'Hamma bir savolga birga javob beradi, siz keyingisiga o‘tkazasiz.', v => (rejim = v)),
+        // L1 (14.12): savol-javob doskasi sahnasi — o'yinchilar savollar davomida shu sahnada harakatlanadi
+        h('p.kz-izoh', 'Savol-javob doskasi sahnasi:'),
+        h('div.ds-tanlov', Object.entries(SAHNALAR).map(([k, x]) => h('label', h('input', { type: 'radio', name: 'sahna', value: k, checked: k === sc, onchange: () => (sc = k) }), h('i.ds-s-' + x.k), h('strong', x.nom), h('small', x.izoh)))),
         h('label.kart-tanlov', h('span', 'Zanjir to‘plami'), h('select.kiritma', { onchange: e => (tayyor = e.target.value) }, Object.entries(TAYYOR).map(([k, v]) => h('option', { value: k }, k + ': ' + v.map(x => mex(x)?.nom || x).join(', '))))),
         h('label.kart-tanlov', h('span', 'Jamoalar'), h('select.kiritma', { onchange: e => (jamoa = Number(e.target.value)) }, h('option', { value: 0 }, 'Har kim o‘zi uchun'), h('option', { value: 2 }, '2 jamoa'), h('option', { value: 4 }, '4 jamoa'))),
       ),
@@ -474,7 +480,7 @@ export async function doskaSahifa(kod, o = {}) {
   let st = null;
   let kalitChiz = '';
   let soroq = null;
-  const stop = () => clearInterval(soroq);
+  const stop = () => (clearInterval(soroq), musiqa(''));
   const havola = location.origin + '/jonli/' + kod;
   const dars = (new URLSearchParams(location.search).get('dars') || '').replace(/[^a-z0-9]/g, ''); // dars doskasidan ochilgan xona
   const qayt = dars ? '/studiya/dars/' + dars + '/efir' : '/studiya';
@@ -519,37 +525,28 @@ export async function doskaSahifa(kod, o = {}) {
     );
   }
 
-  /* G19: o'yin paytida doska jonli — har o'yinchi: nechta savolga javob berdi (yashil to'g'ri, qizil xato), ball, tugatdi belgisi;
-     o'ngda so'nggi javoblar lentasi; tepada umumiy hisob. Elementlar qayta chizilmaydi — chiziqlar va o'rinlar silliq siljiydi. */
+  /* G19 + L2/L3 (14.12): zanjir o'yini paytida — chapda sahna (har mexanika o'z sahnasida), o'ngda umumiy hisob, top-10 va jonli lenta.
+     Elementlar qayta chizilmaydi — avatarlar, ustunlar va o'rinlar silliq siljiydi. */
   const jonli = (() => {
     let st = -1;
     let node = null;
     let jam = null;
-    let ol = null;
     let lenta = null;
+    let sah = null;
+    let pan = null;
     let oldin = new Map();
-    const qator = new Map();
-    const sana = (el, q) => {
-      const a = Number(el.dataset.v || 0);
-      el.dataset.v = q;
-      if (a === q || matchMedia('(prefers-reduced-motion: reduce)').matches) return void (el.textContent = son(q));
-      const t0 = performance.now();
-      const qadam = t => {
-        const f = Math.min(1, (t - t0) / 600);
-        el.textContent = son(Math.round(a + (q - a) * f));
-        if (f < 1 && el.isConnected) requestAnimationFrame(qadam);
-      };
-      requestAnimationFrame(qadam);
-    };
-    function tugun(s) {
+    function tugun(s, bosh) {
       if (node && st === s.st) return node;
       st = s.st;
       oldin = new Map();
-      qator.clear();
-      jam = h('div.jl-jonli__jam');
-      ol = h('ol.jl-poyga');
+      const bos = s.chain[s.st] || {};
+      sah = sahna(mexSahna(bos.k));
+      pan = reytingPanel('Reyting');
+      jam = h('div.ds-jam');
       lenta = h('ol.jl-lenta', h('li.jl-lenta__bosh', 'Javoblar shu yerda chiqadi'));
-      node = h('div.jl-jonli', jam, h('div.jl-jonli__ikki', ol, h('aside.jl-lenta-q', h('h2', 'Jonli'), lenta)));
+      pan.node.prepend(jam);
+      pan.node.append(h('h3.ds-panel__s2', 'Jonli'), lenta);
+      node = h('div.ds-ikki', h('div.ds-asosiy', bosh, sah.node), pan.node);
       yangila(s);
       return node;
     }
@@ -561,59 +558,45 @@ export async function doskaSahifa(kod, o = {}) {
       const togri = pl.reduce((a, x) => a + (x.so || 0), 0);
       mount(
         jam,
-        h('span', h('strong', pl.filter(x => x.d).length + ' / ' + pl.length), ' tugatdi'),
-        h('span', h('strong', son(javob)), ' javob'),
-        h('span', h('strong', javob ? Math.round((togri / javob) * 100) + '%' : '—'), ' to‘g‘ri'),
+        h('span', h('strong', pl.filter(x => x.d).length + '/' + pl.length), 'tugatdi'),
+        h('span', h('strong', son(javob)), 'javob'),
+        h('span', h('strong', javob ? Math.round((togri / javob) * 100) + '%' : '—'), 'to‘g‘ri'),
       );
-      // lenta: oldingi so'rovdan beri kim javob berdi
       for (const x of pl) {
         const a = oldin.get(x.n);
-        const h0 = a?.h || 0;
-        const so0 = a?.so || 0;
-        const yangi = (x.h || 0) - h0;
+        const yangi = (x.h || 0) - (a?.h || 0);
         if (a && yangi > 0) {
-          const ok = (x.so || 0) - so0;
+          const ok = (x.so || 0) - (a.so || 0);
           const li = h('li', { class: ok ? 'jl-lenta--ok' : 'jl-lenta--xato' }, h('b', x.n), h('span', ok ? (yangi > 1 ? ok + ' ta to‘g‘ri' : 'to‘g‘ri') + ' · +' + son(Math.max(0, x.s - (a.s || 0))) : 'xato'));
           lenta.querySelector('.jl-lenta__bosh')?.remove();
           lenta.prepend(li);
-          while (lenta.children.length > 8) lenta.lastChild.remove();
+          while (lenta.children.length > 6) lenta.lastChild.remove();
         }
         if (a && !a.d && x.d) lenta.prepend(h('li.jl-lenta--tayyor', h('b', x.n), h('span', 'tugatdi')));
         oldin.set(x.n, { h: x.h || 0, so: x.so || 0, s: x.s, d: x.d });
       }
-      // qatorlar: ball bo'yicha tartib, mavjud element qayta ishlatiladi (FLIP — o'rin almashsa silliq siljiydi)
-      const eski = new Map([...qator].map(([n, q]) => [n, q.li.getBoundingClientRect().top]));
-      pl.slice(0, 30).forEach((x, i) => {
-        let q = qator.get(x.n);
-        if (!q) {
-          q = { o: h('span.jl-jadval__o'), yashil: h('span.jl-poyga__bar'), qizil: h('span.jl-poyga__bar.jl-poyga__bar--xato'), soni: h('small.jl-poyga__soni'), ball: h('strong'), belgi: h('span.jl-poyga__belgi') };
-          q.li = h('li', q.o, h('span.jl-poyga__n', x.n), h('span.jl-poyga__yol', q.yashil, q.qizil), q.soni, q.ball, q.belgi);
-          qator.set(x.n, q);
-        }
-        q.o.textContent = String(i + 1);
-        const hh = Math.min(N, x.h || 0);
-        const so = Math.min(hh, x.so || 0);
-        q.yashil.style.width = (so / N) * 100 + '%';
-        q.qizil.style.width = ((hh - so) / N) * 100 + '%';
-        q.soni.textContent = x.d ? 'tugatdi' : hh + ' / ' + N;
-        sana(q.ball, x.s || 0);
-        q.li.classList.toggle('jl-poyga--tayyor', !!x.d);
-        if (x.d && !q.belgi.firstChild) mount(q.belgi, ikon('tasdiq', { o: 18 }));
-        if (ol.children[i] !== q.li) ol.insertBefore(q.li, ol.children[i] || null);
-      });
-      if (!matchMedia('(prefers-reduced-motion: reduce)').matches)
-        for (const [n, q] of qator) {
-          const t = eski.get(n);
-          if (t == null || !q.li.isConnected) continue;
-          const d = t - q.li.getBoundingClientRect().top;
-          if (d) q.li.animate([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: 450, easing: 'cubic-bezier(.3,1.2,.5,1)' });
-        }
+      // sahnada qadam — javob berilgan savollar ulushi (to'g'ri javoblar oldinga ko'proq suradi)
+      sah.yangila(pl.map(x => ({ n: x.n, s: x.s || 0, d: x.d, v: Math.min(1, ((x.so || 0) + 0.35 * ((x.h || 0) - (x.so || 0))) / N) })));
+      pan.yangila(pl);
     }
     return { tugun, yangila };
   })();
 
+  /* L1/L5/L6 (14.12): savol-javob xonasi — tepada taymer, savol va javoblar; pastda tanlangan sahna; o'ngda reyting. */
+  const savolSah = { sah: null, pan: null, sc: '' };
+  function savolQiymat(s) {
+    const pl = s.board || [];
+    const eng = Math.max(1, ...pl.map(x => x.s || 0));
+    return pl.map(x => ({ n: x.n, s: x.s || 0, v: (x.s || 0) / eng, ok: s.ph === 'q' && x.ok + x.no > s.i }));
+  }
+  function savolSahna(s) {
+    const sc = s.sc || 'arena';
+    if (!savolSah.sah || savolSah.sc !== sc) Object.assign(savolSah, { sah: sahna(sc), pan: reytingPanel('Reyting'), sc });
+    return savolSah;
+  }
+
   /* L7 (14.12): doska har o'yinchi qo'shilganda/javob berganda butunlay qayta chizilmaydi (sakrash shundan edi).
-     Tuzilma kaliti faqat bosqich/savol almashganda o'zgaradi; qolgan hamma narsa (ismlar, javoblar soni, sanoq) joyida yangilanadi. */
+     Tuzilma kaliti faqat bosqich/savol almashganda o'zgaradi; qolgan hamma narsa (avatarlar, javoblar soni, sanoq) joyida yangilanadi. */
   let jon = {}; // joyida yangilanadigan tugunlar
   let kalitTepa = '';
   const tepaK = s => [s.ph, s.i, s.n, s.auto, s.ph === 'lobby' && !(s.board || []).length].join('|');
@@ -624,74 +607,89 @@ export async function doskaSahifa(kod, o = {}) {
     const yangi = boshqaruv(s);
     if (ildiz.firstChild?.classList?.contains('jl-boshqaruv')) ildiz.replaceChild(yangi, ildiz.firstChild);
   }
-  function ismQosh(ul, pl) {
-    const bor0 = new Set([...ul.children].map(li => li.dataset.n));
-    for (const x of pl) {
-      if (bor0.has(x.n)) continue;
-      const li = h('li.jl-ism--yangi', { 'data-n': x.n }, x.n);
-      ul.append(li);
-      setTimeout(() => li.classList.remove('jl-ism--yangi'), 700);
-    }
-  }
+  const lobbySahna = s => (s.mode === 'chain' ? mexSahna((s.chain?.[0] || {}).k) : s.sc || 'arena');
 
   function chiz(s) {
     const k = [s.ph, s.i, s.st, s.mode].join('|');
-    if (s.mode === 'chain' && s.ph === 'play') jonli.yangila(s); // o'yin paytida doska joyida yangilanadi (chiziqlar silliq siljiydi)
+    if (s.mode === 'chain' && s.ph === 'play') jonli.yangila(s);
     const pl = s.board || [];
     if (k === kalitChiz) {
       tepa(s);
-      if (s.ph === 'lobby' && jon.ul) {
-        if (pl.length > jon.ul.children.length) chal('qoshildi');
-        ismQosh(jon.ul, pl);
+      if (s.ph === 'lobby' && jon.sah) {
+        if (pl.length > jon.soni) chal('qoshildi');
+        jon.soni = pl.length;
+        jon.sah.yangila(pl.map(x => ({ n: x.n, v: 0 })));
         jon.son.textContent = pl.length ? pl.length + ' ta o‘yinchi' : 'O‘yinchilar kutilmoqda…';
-      } else if (s.ph === 'q' && jon.javob) jon.javob.textContent = pl.filter(x => x.ok + x.no > s.i).length + ' javob';
-      else if (s.ph === 'gap' && jon.qoldi) jon.qoldi.textContent = 'Keyingi o‘yin ' + Math.ceil(s.left / 1000) + ' soniyadan keyin';
+      } else if (s.ph === 'q' && jon.javob) {
+        jon.javob.textContent = pl.filter(x => x.ok + x.no > s.i).length + ' / ' + pl.length + ' javob';
+        savolSah.sah?.yangila(savolQiymat(s));
+        savolSah.pan?.yangila(pl);
+      } else if (s.ph === 'gap' && jon.qoldi) jon.qoldi.textContent = 'Keyingi o‘yin ' + Math.ceil(s.left / 1000) + ' soniyadan keyin';
       return;
     }
     const oldPh = kalitChiz.split('|')[0];
     kalitChiz = k;
     jon = {};
-    if (s.ph !== oldPh) chal(s.ph === 'q' || s.ph === 'play' ? 'savol' : s.ph === 'rev' || s.ph === 'gap' ? 'ochish' : s.ph === 'end' ? 'goliblar' : '');
+    if (s.ph !== oldPh) chal(s.ph === 'q' || s.ph === 'play' ? 'savol' : s.ph === 'rev' || s.ph === 'gap' ? 'ochish' : s.ph === 'end' ? 'baraban' : '');
+    musiqa(s.ph === 'lobby' || s.ph === 'q' || s.ph === 'play' ? (s.ph === 'lobby' ? 'kutish' : 'oyin') : '');
     let tana;
     if (s.ph === 'lobby') {
-      jon.ul = h('ul.jl-ismlar.jl-ismlar--katta');
-      ismQosh(jon.ul, pl);
+      jon.sah = sahna(lobbySahna(s));
+      jon.soni = pl.length;
+      jon.sah.yangila(pl.map(x => ({ n: x.n, v: 0 })));
       jon.son = h('p.jl-lobby__s', pl.length ? pl.length + ' ta o‘yinchi' : 'O‘yinchilar kutilmoqda…');
       tana = h(
         'div.jl-lobby',
         h('p.jl-lobby__u', 'Telefoningizda oching: ', h('strong', location.host + '/kod'), ' va kodni yozing'),
         h('div.jl-lobby__kod', h('div.jl-katta-kod', kod.slice(0, 3) + ' ' + kod.slice(3)), h('div.jl-qr', qrSvg(havola), h('small', 'yoki skaner qiling'))),
         jon.son,
-        jon.ul,
-        h('p.kz-izoh', havola),
+        jon.sah.node,
       );
     } else if (s.mode === 'chain') {
       const bos = s.chain[s.st] || {};
+      const chip = h('span.o-chip', (s.chain.length > 1 ? "O'yin " + (s.st + 1) + ' / ' + s.chain.length + ' · ' : '') + (o.turlar?.[s.st] || mex(bos.k)?.nom || bos.k) + ' · ' + savolSoni(bos) + ' savol');
+      const nomi = o.nomlar?.[s.st] || mex(bos.k)?.nom || bos.k;
       if (s.ph === 'gap') jon.qoldi = h('p', 'Keyingi o‘yin ' + Math.ceil(s.left / 1000) + ' soniyadan keyin');
       tana =
         s.ph === 'end'
           ? podium(s, pl)
-          : h(
-              'div.jl-zanjir',
-              h(
-                'div.jl-zanjir__bosh',
-                h('span.o-chip', (s.chain.length > 1 ? "O'yin " + (s.st + 1) + ' / ' + s.chain.length + ' · ' : '') + (o.turlar?.[s.st] || mex(bos.k)?.nom || bos.k) + ' · ' + savolSoni(bos) + ' savol'),
-                h('h1', s.ph === 'gap' ? 'Oraliq reyting' : o.nomlar?.[s.st] || mex(bos.k)?.nom || bos.k),
-                jon.qoldi,
-              ),
-              s.ph === 'play' ? jonli.tugun(s) : jadval(pl),
-            );
+          : s.ph === 'play'
+            ? jonli.tugun(s, h('div.ds-zbosh', h('h1', nomi), chip, h('span.o-chip.ds-sahna-chip', sahnaNomi(bos.k))))
+            : h('div.jl-zanjir', h('div.jl-zanjir__bosh', chip, h('h1', 'Oraliq reyting'), jon.qoldi), jadval(pl));
     } else if (s.ph === 'q' || s.ph === 'rev') {
       const q = s.q || {};
-      jon.javob = h('span.o-chip', pl.filter(x => x.ok + x.no > s.i).length + ' javob');
+      const ss = savolSahna(s);
+      const javobN = pl.filter(x => x.ok + x.no > s.i).length;
+      jon.javob = h('span.o-chip.ds-javob-soni', (s.ph === 'q' ? javobN + ' / ' + pl.length : javobN) + ' javob');
+      const jami = (s.dist || []).reduce((a, x) => a + x, 0) || 1;
+      const javoblar = q.o
+        ? h(
+            'div.ds-javoblar',
+            q.o.map((v, j) =>
+              h(
+                'div.ds-jav',
+                { class: 'o-k' + (j % 4) + (s.ph === 'rev' ? (j === q.c ? ' ds-jav--togri' : ' ds-jav--sokin') : '') },
+                shakl(j),
+                h('span', v),
+                s.ph === 'rev' && s.dist ? [h('span.ds-jav__son', String(s.dist[j] || 0)), h('i.ds-jav__ul', { style: { '--ul': ((s.dist[j] || 0) / jami).toFixed(3) } })] : null,
+              ),
+            ),
+          )
+        : h('p.jl-katta-kod', s.ph === 'rev' ? q.w : '_ '.repeat(q.len || 5));
       tana = h(
-        'div.jl-savol',
-        h('div.jl-savol__bosh', h('span.o-chip', s.i + 1 + ' / ' + s.n), s.ph === 'q' && s.ends ? soat(s.ends) : null, jon.javob),
-        h('p.jl-savol__matn', q.q),
-        q.o ? h('div.o-javoblar.jl-javoblar', q.o.map((o, j) => h('div.o-jav', { class: 'o-k' + (j % 4) + (s.ph === 'rev' ? (j === q.c ? ' o-jav--togri' : ' o-jav--sokin') : '') }, shakl(j), h('span', o)))) : h('p.jl-katta-kod', s.ph === 'rev' ? q.w : '_ '.repeat(q.len || 5)),
-        s.ph === 'rev' && q.e ? h('p.jl-izoh', q.e) : null,
-        s.ph === 'rev' ? jadval(pl) : null,
+        'div.ds-ikki',
+        h(
+          'div.ds-asosiy',
+          h('div.ds-savol-bosh', h('span.o-chip', s.i + 1 + ' / ' + s.n), s.ph === 'q' && s.ends ? taymer(s.ends) : h('span.o-chip.ds-sahna-chip', SAHNALAR[ss.sc]?.nom || ''), jon.javob),
+          h('p.ds-savol-matn', q.q),
+          javoblar,
+          s.ph === 'rev' && q.e ? h('p.ds-izoh', q.e) : null,
+          ss.sah.node,
+        ),
+        ss.pan.node,
       );
+      ss.sah.yangila(savolQiymat(s));
+      ss.pan.yangila(pl);
     } else if (s.ph === 'end') tana = podium(s, pl);
     kalitTepa = tepaK(s);
     mount(ildiz, boshqaruv(s), h('div.jl-doska__xato'), h('main.jl-doska__tana', tana));
@@ -704,17 +702,26 @@ export async function doskaSahifa(kod, o = {}) {
     return el;
   }
 
+  /* L10 (14.12): podium shou — 3-, 2-, keyin 1-o'rin navbat bilan, baraban va konfetti; so'ng to'liq jadval. */
   function podium(s, pl) {
     const uch = pl.slice(0, 3);
+    setTimeout(() => ildiz.isConnected && chal('goliblar'), 2600);
     return h(
-      'div.jl-yakun',
+      'div.ds-yakun',
+      uch.length ? konfetti() : null,
       h('h1', 'G‘oliblar'),
-      h('div.jl-podium', [1, 0, 2].map(i => uch[i] && h('div.jl-podium__u', { class: 'jl-podium__u--' + (i + 1) }, h('strong', uch[i].n), h('span', uch[i].s + ' ball'), h('div.jl-podium__t', String(i + 1))))),
-      jadval(pl),
-      s.hard?.length ? h('section.jl-qiyin', h('h2.h3', 'Eng ko‘p adashilgan savollar'), h('ol', s.hard.map(x => h('li', x.q, h('small', ' · ' + x.n + ' kishi'))))) : null,
-      s.rep?.hard?.length ? h('section.jl-qiyin', h('h2.h3', 'Eng qiyin savollar'), h('ol', s.rep.hard.map(x => h('li', x.q || '', h('small', ' · ' + x.p + '% to‘g‘ri'))))) : null,
-      s.rep?.rows?.some(x => x.f) ? h('p.kz-izoh', 'Savol paytida ilovadan chiqqanlar: ' + s.rep.rows.filter(x => x.f).map(x => x.n + ' (' + x.f + ')').join(', ')) : null,
-      h('div.imt-ball__amal', tugma('Yangi o‘yin', { href: '/jonli/yangi' }), tugma('Studiya', { href: '/studiya', tur: 'oq' })),
+      h(
+        'div.ds-podium',
+        [1, 0, 2].map(i => uch[i] && h('div.ds-pod', { class: 'ds-pod--' + (i + 1) }, i === 0 ? h('span.ds-toj', '👑') : null, avatar(uch[i].n), h('strong', uch[i].n), h('small', son(uch[i].s) + ' ball'), h('div.ds-pod__t', String(i + 1)))),
+      ),
+      h(
+        'div.ds-yakun__qolgan',
+        jadval(pl),
+        s.hard?.length ? h('section.jl-qiyin', h('h2.h3', 'Eng ko‘p adashilgan savollar'), h('ol', s.hard.map(x => h('li', x.q, h('small', ' · ' + x.n + ' kishi'))))) : null,
+        s.rep?.hard?.length ? h('section.jl-qiyin', h('h2.h3', 'Eng qiyin savollar'), h('ol', s.rep.hard.map(x => h('li', x.q || '', h('small', ' · ' + x.p + '% to‘g‘ri'))))) : null,
+        s.rep?.rows?.some(x => x.f) ? h('p.kz-izoh', 'Savol paytida ilovadan chiqqanlar: ' + s.rep.rows.filter(x => x.f).map(x => x.n + ' (' + x.f + ')').join(', ')) : null,
+        h('div.imt-ball__amal', tugma('Yangi o‘yin', { href: '/jonli/yangi' }), tugma('Studiya', { href: '/studiya', tur: 'oq' })),
+      ),
     );
   }
 
