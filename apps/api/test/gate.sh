@@ -22,6 +22,7 @@ run bazajavob.unit.mjs node --import ./test/_cfstub.mjs test/bazajavob.unit.mjs 
 run sertplus.unit.mjs node --import ./test/_cfstub.mjs test/sertplus.unit.mjs   # 01.12 (DOY-0041): kun savoli, seriya, variant xatolari
 run dars.unit.mjs node --import ./test/_cfstub.mjs test/dars.unit.mjs   # 14.11: Ustoz studiyasi — ssenariy tozalash, sinf xonasi, signallar
 run taqdim.unit.mjs node --import ./test/_cfstub.mjs test/taqdim.unit.mjs   # 15.11: interaktiv taqdimot va yangi javob turlari
+run musiqa.unit.mjs node --import ./test/_cfstub.mjs test/musiqa.unit.mjs   # 15.12: admin yuklagan qo'shiqlar (jonli doska)
 run jamoa.unit.mjs node --import ./test/_cfstub.mjs test/jamoa.unit.mjs
 run ovoz.unit.mjs node --import ./test/_cfstub.mjs test/ovoz.unit.mjs
 run yengil.unit.mjs node --import ./test/_cfstub.mjs test/yengil.unit.mjs   # 15.11: yengilliklar va video savollar

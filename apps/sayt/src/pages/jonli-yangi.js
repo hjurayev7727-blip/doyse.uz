@@ -11,7 +11,7 @@ import { ikon } from '../ui/ikon.js';
 import { TALAB, TAYYOR, shakl } from '../oyin/mexanika.js';
 import { MEXANIKA } from '../data/katalog.js';
 import { MEX_SAHNA } from './doska-sahna.js';
-import { KUYLAR, musiqa } from '../core/ovoz.js';
+import { KUYLAR, musiqa, qoshiqlarYukla } from '../core/ovoz.js';
 import { bayrammi } from '../core/bayram.js';
 import { TEMALAR, temaNamuna, ozFon, ozFonSaqla, rasmKichrayt, shablonlar, shablonSaqla, shablonOchir, oxirgi, oxirgiSaqla } from './doska-tema.js';
 
@@ -46,7 +46,8 @@ const yangiSavol = (tur = 'test') => ({ tur, q: '', o: tur === 'tr' ? ['', '', '
 export default async function jonliYangi() {
   const nom = 'Jonli o‘yin ochish';
   if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), kirishKerak(nom)) };
-  const L = (await apiGet('oyinlar', {}, { ttl: 3600_000 })).list || [];
+  const [L, qoshiqlar] = await Promise.all([apiGet('oyinlar', {}, { ttl: 3600_000 }).then(r => r.list || []), qoshiqlarYukla()]);
+  let qoshiq = qoshiqlar;
   const MAV = new Map();
   for (const g of L) {
     const k = g.fan + '-' + g.t;
@@ -185,6 +186,46 @@ export default async function jonliYangi() {
 
   /* ---------- Ko'proq sozlama ---------- */
   const kop = h('div.jy-kop__ich');
+  // 15.12 (Sultan): admin qo'shiq yuklaydi (mp3 / m4a / ogg, 15 MB gacha) — hamma ustozning «Musiqa» ro'yxatiga qo'shiladi
+  const qoshiqAdmin = () => {
+    const holat = h('small.jy-qoshiq__holat');
+    const yukla = async fayllar => {
+      for (const f of fayllar) {
+        if (f.size > 15 << 20) {
+          holat.textContent = f.name + ': 15 MB dan katta';
+          continue;
+        }
+        holat.textContent = 'Yuklanmoqda: ' + f.name;
+        const nomi = f.name.replace(/\.[^.]+$/, '').slice(0, 80);
+        const r = await fetch('/api/mus/up', { method: 'POST', headers: { 'x-token': S.token || '', 'x-nom': encodeURIComponent(nomi) }, body: f, credentials: 'same-origin' })
+          .then(x => x.json())
+          .catch(() => ({ err: 'net' }));
+        if (r.err) {
+          holat.textContent = f.name + ': ' + (r.err === 'type' ? 'faqat mp3, m4a yoki ogg' : xm(r.err));
+          continue;
+        }
+        st.mus = 'u-' + r.k.split('.')[0];
+      }
+      qoshiq = await qoshiqlarYukla(true);
+      chizKop();
+    };
+    const inp = h('input', { type: 'file', accept: 'audio/mpeg,audio/mp4,audio/ogg,.mp3,.m4a,.ogg', multiple: true, hidden: true, onchange: e => yukla([...e.target.files]) });
+    const ochir = async k => {
+      const r = await api('web.musiqa', { token: S.token, del: k });
+      if (r.err) return void (holat.textContent = xm(r.err));
+      if (st.mus === 'u-' + k.split('.')[0]) st.mus = 'kutish';
+      qoshiq = await qoshiqlarYukla(true);
+      chizKop();
+    };
+    return h(
+      'div.jy-qoshiq',
+      h('b', 'Qo‘shiqlar (admin)'),
+      h('button.jy-tinglash', { type: 'button', onclick: () => inp.click() }, ikon('plus', { o: 16 }), 'Qo‘shiq yuklash'),
+      inp,
+      holat,
+      qoshiq.length ? h('ul.jy-qoshiq__royxat', qoshiq.map(x => h('li', h('span', '♪ ' + x.n), h('button', { type: 'button', 'aria-label': 'O‘chirish', title: 'O‘chirish', onclick: () => ochir(x.k) }, ikon('yop', { o: 14 }))))) : h('small', 'Hali qo‘shiq yo‘q. mp3 faylni yuklang — u hamma ustozning «Musiqa» ro‘yxatida chiqadi.'),
+    );
+  };
   const tanla = (nomi, k, variantlar) => h('label.jy-maydon', h('span', nomi), h('select.kiritma', { onchange: e => ((st[k] = isNaN(+e.target.value) || e.target.value === '' ? e.target.value : +e.target.value), chizKop()) }, variantlar.map(([v, n]) => h('option', { value: v, selected: String(st[k]) === String(v) }, n))));
   const almash = (nomi, k, izoh) => h('label.jy-almash', h('input', { type: 'checkbox', role: 'switch', checked: !!st[k], onchange: e => (st[k] = e.target.checked ? 1 : 0) }), h('span', h('b', nomi), izoh && h('small', izoh)));
   function chizKop() {
@@ -255,6 +296,7 @@ export default async function jonliYangi() {
         tanla('Musiqa', 'mus', Object.entries(KUYLAR)),
         h('button.jy-tinglash', { type: 'button', onclick: () => musiqa(st.mus || null) }, ikon('naushnik', { o: 16 }), 'Tinglash'),
         h('button.jy-tinglash', { type: 'button', onclick: () => musiqa(null) }, 'To‘xtatish'),
+        S.rol === 'admin' && qoshiqAdmin(),
         savolli &&
           st.rj === 'oddiy' &&
           tanla(

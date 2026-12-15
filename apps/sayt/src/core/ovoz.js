@@ -64,11 +64,55 @@ const KUY = {
 export const KUYLAR = { yangiyil: 'Yangi yil', kutish: 'Kutish', oyin: 'O‘yin', sud: 'Sud zali', tezkor: 'Tezkor', sirli: 'Sirli', bayram: 'Bayram', sokin: 'Sokin', '': 'Musiqasiz' };
 let kuyT = null;
 let kuyNom = '';
+
+/* 15.12 (Sultan: «youtubedan o'zim yuklab tashlayman»): admin yuklagan qo'shiqlar — KUYLAR ro'yxatiga «u-<kalit>» bo'lib qo'shiladi
+   va doskada oddiy <audio> bilan aylanib chalinadi (ovoz tugmasi, balandlik va fon holati hisobga olinadi). */
+const QOSHIQ = {}; // 'u-ab12…' → 'ab12….mp3'
+let audio = null;
+let audioT = null;
+export async function qoshiqlarYukla(majburiy) {
+  try {
+    const { apiGet } = await import('./api.js');
+    const r = await apiGet('musiqa', {}, { ttl: majburiy ? 0 : 300_000 });
+    for (const k of Object.keys(KUYLAR)) if (k.startsWith('u-')) delete KUYLAR[k];
+    const eski = { ...KUYLAR };
+    for (const k of Object.keys(KUYLAR)) delete KUYLAR[k];
+    for (const x of r.l || []) {
+      const id = 'u-' + x.k.split('.')[0];
+      QOSHIQ[id] = x.k;
+      KUYLAR[id] = '♪ ' + x.n;
+    }
+    Object.assign(KUYLAR, eski);
+    return r.l || [];
+  } catch {
+    return [];
+  }
+}
+function audioTuxtat() {
+  clearInterval(audioT);
+  audioT = null;
+  audio?.pause();
+  audio = null;
+}
 export function musiqa(nom) {
   if (nom === kuyNom) return;
   clearInterval(kuyT);
   kuyT = null;
+  audioTuxtat();
   kuyNom = nom;
+  if (nom && QOSHIQ[nom]) {
+    audio = new Audio('/api/mus/' + QOSHIQ[nom]);
+    audio.loop = true;
+    const moslash = () => {
+      audio.volume = Math.max(0, Math.min(1, 0.6 * (SOZ.bal ?? 1)));
+      const jim = !ovozYoqmi() || document.hidden;
+      if (jim && !audio.paused) audio.pause();
+      else if (!jim && audio.paused) audio.play().catch(() => {}); // brauzer birinchi bosishgacha ruxsat bermasa — keyingi tekshiruvda
+    };
+    moslash();
+    audioT = setInterval(moslash, 700);
+    return;
+  }
   const k = KUY[nom];
   if (!k || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   let i = 0;

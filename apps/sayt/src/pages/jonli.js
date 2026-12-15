@@ -2,7 +2,7 @@
 // /jonli/yangi — xona ochish (ustoz yoki istalgan foydalanuvchi), /jonli/:kod — o'yinchi (telefon), /doska/:kod — oq doska + boshqaruv (proyektor va telefon pulti).
 // Server o'zgarmaydi: web.live.new, live.join, live.state, live.ans, live.pu, live.exit, web.live.next; zanjir xonasi — live.hit, live.fin.
 // Sahifalar v21-A; o'yin maydoni — Kahoot 4 rangi (mexanika.js shakllari) va harakat.
-import { chal, musiqa, ovozYoqmi, ovozAlmashtir } from '../core/ovoz.js';
+import { chal, musiqa, ovozYoqmi, ovozAlmashtir, qoshiqlarYukla } from '../core/ovoz.js';
 import './imtihon.css';
 import './oyin.css';
 import './jonli.css';
@@ -756,7 +756,7 @@ export async function doskaSahifa(kod, o = {}) {
     jon = {};
     if (s.ph !== oldPh) chal(s.ph === 'q' || s.ph === 'play' ? 'savol' : s.ph === 'rev' || s.ph === 'gap' ? 'ochish' : s.ph === 'end' ? 'baraban' : '');
     const kuy = s.o ? s.o.mus || '' : 'oyin'; // N17: yaratuvchi tanlagan kuy
-    musiqa(s.ph === 'lobby' || s.ph === 'q' || s.ph === 'play' || s.ph === 'tx' || s.ph === 'dg' ? (s.ph === 'lobby' && kuy && kuy !== 'yangiyil' ? 'kutish' : kuy) : '');
+    musiqa(s.ph === 'lobby' || s.ph === 'q' || s.ph === 'play' || s.ph === 'tx' || s.ph === 'dg' ? (s.ph === 'lobby' && kuy && kuy !== 'yangiyil' && !kuy.startsWith('u-') ? 'kutish' : kuy) : '');
     let tana;
     if (s.ph === 'lobby') {
       // N1-N3 (14.12): lobby — matnsiz: butun ekran sahna, ustida kod + QR, o'yinchilar sahnaga uchib kiradi
@@ -931,6 +931,7 @@ export async function doskaSahifa(kod, o = {}) {
     tarqat: di => api('live.state', { code: kod, host: 1, dist: 1, ...(di != null ? { di } : {}), ...auth() }),
     ildiz: () => ildiz,
   };
+  await qoshiqlarYukla(); // 15.12: admin yuklagan qo'shiqlar (tanlangan bo'lsa doskada chalinadi)
   await yangila();
   soroq = setInterval(yangila, 1500);
   if (o.ichki) ildiz.classList.add('jl-doska--ichki');

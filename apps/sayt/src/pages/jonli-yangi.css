@@ -513,3 +513,44 @@
 .jy-xabar:empty {
   display: none;
 }
+/* 15.12: admin qo'shiq yuklash */
+.jy-qoshiq {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--yuza-2, #f4f5f8);
+}
+.jy-qoshiq > .jy-tinglash {
+  justify-self: start;
+}
+.jy-qoshiq__holat:empty {
+  display: none;
+}
+.jy-qoshiq__royxat {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+.jy-qoshiq__royxat li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #fff;
+}
+.jy-qoshiq__royxat button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+}
