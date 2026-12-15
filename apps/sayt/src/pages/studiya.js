@@ -11,7 +11,7 @@ import { bolimBosh, sekSarlavha, sohaKartaV, ommabopQator, kirishKerak, bosh, tu
 import { ikon } from '../ui/ikon.js';
 import { api, apiGet } from '../core/api.js';
 import { bor } from '../core/router.js';
-import { OZ_K, oyinTanlovi } from '../core/darsQurish.js';
+import { OZ_K, oyinTanlovi, sinovda } from '../core/darsQurish.js';
 import { QOLIPLAR } from '../data/fan-rang.js';
 import { mavzuTanlov, mavzuSavollari } from './mavzu-select.js';
 import { darsUlash } from './darsmuharrir.js';
@@ -182,8 +182,8 @@ const FORMAT_QOLIP = { maruza: 'maruza', teskari: 'maruza', seminar: 'klassik', 
 /** Qolip → generator formati (jazo — tayyor mavzu bilan to'g'ridan-to'g'ri yig'iladi). */
 const QOLIP_FORMAT = { tergov: 'tergov', 'maruza-savol': 'maruza', oyinli: 'oyinli', kazus: 'kazus', 'mini-sud': 'sud', nazorat: 'nazorat' };
 const qolipUrl = q =>
-  q.id === 'jazo'
-    ? (kirganmi() ? '/studiya/dars/yangi?set=jh-m12&tpl=toliq' : '/kirish?qayt=' + encodeURIComponent('/studiya'))
+  q.id === 'jazo' || q.id === 'ozod'
+    ? (kirganmi() ? '/studiya/dars/yangi?set=' + (q.id === 'ozod' ? 'jh-m13&tpl=ozod' : 'jh-m12&tpl=toliq') : '/kirish?qayt=' + encodeURIComponent('/studiya'))
     : q.id === 'telefonsiz'
       ? oyna('dars')
       : '/studiya?tur=dars&format=' + (QOLIP_FORMAT[q.id] || 'maruza') + '#st-gen';
@@ -226,7 +226,7 @@ function yangiDars(F, format, fanId) {
   const oyinlar = h(
     'div.g-format',
     { 'aria-label': 'O‘yin uslubi', onchange: () => korish() },
-    ...oyinTanlovi().map(([k, nom], i) => h('label.g-variant.g-variant--rasm', h('input', { type: 'checkbox', name: 'oyin', value: k, checked: !i }), h('img', { src: '/rasm/oyin/' + k + '.webp', alt: '', loading: 'lazy', width: 320, height: 180 }), h('span', h('strong', nom)))),
+    ...oyinTanlovi().map(([k, nom], i) => h('label.g-variant.g-variant--rasm', h('input', { type: 'checkbox', name: 'oyin', value: k, checked: !i }), h('img', { src: '/rasm/oyin/' + k + '.webp', alt: '', loading: 'lazy', width: 320, height: 180 }), h('span', h('strong', nom), sinovda(k) ? h('span.belgi', 'Sinovda') : null))),
   );
   // 15.12: doskada qanday ko'rinishi — mavzu, birinchi savol va tanlangan o'yin darhol yangilanadi
   const doska = h('div.st-doska', { 'aria-label': 'Doskada ko‘rinishi' });

@@ -19,7 +19,23 @@ export const TURLAR = {
   bulut: ["So'z buluti", 'daqiqa', 1, 10],
   belgi: ['Belgilash', 'daqiqa', 1, 15],
   jadval: ['Jadval', 'daqiqa', 1, 15],
+  yoqlama: ["Yo'qlama", 'daqiqa', 1, 15],
+  doska: ["Doska o'yini", 'savol', 1, 30],
 };
+/** Doska o'yinlari (doska-oyinlar.js DOSKA_OYIN) — dars bosqichi sifatida. */
+export const DOSKA_NOM = [
+  ['omad', 'Omad g‘ildiragi'],
+  ['gildirak', 'Savol g‘ildiragi'],
+  ['katak', '12 katak'],
+  ['quti', 'Sirli quti'],
+  ['bahs', 'Bahs'],
+  ['millioner', 'Millioner'],
+  ['tergov', 'Tergov'],
+  ['arqon', 'Arqon tortish'],
+  ['bomba', 'Qaynoq bomba'],
+  ['rasm', 'Rasm ochish'],
+  ['konvert', 'Muhrlangan konvert'],
+];
 
 /** Savolli o'yinlar (oyin3core T3, 'q' turi): [kalit, nom, izoh]. */
 export const OYINLAR = [
@@ -50,9 +66,10 @@ export const QOLIPLAR = {
   nazorat: () => [sg('sorov', "Kirish so'rovi", 3), sg('nazorat', 'Nazorat testi', 10), sg('kazus', 'Kazus', 12)],
   klassik: () => [sg('sem', 'Klassik seminar', 1), sg('uy', 'Seminar vazifasi', 10)],
 };
-/** 15.12: Studiyada ko'rinadigan o'yinlar — doska va telefonda to'liq tekshirilganlari. Qolganlari tuzatilguncha yashirin, eski darslarda o'ynaladi. */
+/** 15.12: doska va telefonda to'liq tekshirilgan o'yinlar. Qolganlari ham ko'rinadi, «Sinovda» belgisi bilan (Sultan qarori). */
 const KORINADI = ['quiz', 'mill', 'race', 'bal', 'fish', 'plane', 'tower', 'court'];
-export const oyinTanlovi = joriy => OYINLAR.filter(([k]) => KORINADI.includes(k) || k === joriy);
+export const sinovda = k => !KORINADI.includes(k);
+export const oyinTanlovi = () => [...OYINLAR].sort((a, b) => sinovda(a[0]) - sinovda(b[0]));
 /** Qolipdagi o'yinlar o'rniga ustoz tanlagan o'yinlar (tartibi saqlanadi; qolipda o'yin bo'lmasa — birinchi bosqichdan keyin). */
 function oyinQoy(L, K) {
   const joy = L.findIndex(s => s.t === 'zanjir');
@@ -63,7 +80,7 @@ function oyinQoy(L, K) {
 /** O'z savollari Studiyadan dars yig'ish sahifasiga brauzer xotirasida o'tadi (havolaga sig'maydi). */
 export const OZ_K = 'dy_dars_oz';
 /** Bosqich davomiyligi (daqiqa) — eski minOf. */
-export const daqiqa = s => (['zanjir', 'sorov', 'nazorat'].includes(s.t) ? Math.ceil(s.n * 0.8) : s.t === 'uy' ? 0 : s.t === 'sem' ? 80 : s.n);
+export const daqiqa = s => (['zanjir', 'sorov', 'nazorat', 'doska'].includes(s.t) ? Math.ceil(s.n * 0.8) : s.t === 'uy' ? 0 : s.t === 'sem' ? 80 : s.n);
 export const jamiDaqiqa = l => (l?.sg || []).reduce((a, s) => a + daqiqa(s), 0);
 
 // eski yqKazus: savollar ichidan eng uzun «holat»li matn — kazus bosqichi bo'sh qolmasin
@@ -77,11 +94,12 @@ function kazusMatni(items) {
 
 /** Mavzu (set = fan-t) + qolip → saqlashga tayyor dars obyekti. */
 export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, nom }) {
+  if (tpl === 'ozod') return structuredClone((await import('../data/seminar-ozod.js')).default); // savollari ichida — tayyor seminar
   const r = await apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}));
   const G = (r.list || []).filter(g => g.fan + '-' + g.t === set);
   if (!G.length) return { err: 'mavzu' };
   const quiz = G.find(g => g.type === 'quiz');
-  const K = oyinlar.filter(k => KORINADI.includes(k));
+  const K = oyinlar.filter(k => OYINLAR.some(o => o[0] === k));
   const asos = (QOLIPLAR[tpl] || QOLIPLAR.toliq)();
   // AI yashirin o'yinni taklif qilsa — o'rniga viktorina
   const L = sgAI?.length ? sgAI.map(s => (s.t === 'zanjir' && !KORINADI.includes(s.k) ? { ...s, k: 'quiz', name: oyinNomi('quiz') } : { ...s })) : K.length ? oyinQoy(asos, K) : asos;

@@ -40,8 +40,8 @@ const bosh = s => {
   const B = berilgan(s);
   return [...(s.savol || [])].sort((a, b) => B.lastIndexOf(a) - B.lastIndexOf(b));
 };
-// og'zaki savol: maxsus og'zaki savollar (bo'lsa), keyin mavzu savollari
-const ogzakiSavol = s => (s.ogzaki || []).find(i => !berilgan(s).includes(i)) ?? tasodif(yangilari(s)) ?? bosh(s)[0];
+// og'zaki (variantsiz) savol — qo'shimcha: ustoz o'zi baholaydi
+const ogzakiSavol = s => (s.ogzaki || []).find(i => !berilgan(s).includes(i));
 // Navbat bitta: g'ildirak, og'zaki savol va bomba hamma kelguncha bir kishini qayta tanlamaydi (D.chiq)
 const navbat = (s, L = (s.board || []).map(x => x.n)) => {
   const q = L.filter(n => !(s.dgs?.chiq || []).includes(n));
@@ -121,6 +121,7 @@ function natija(s) {
 export function dgHub(s, ctx) {
   const D = dg(s);
   const O = DOSKA_OYIN[D.g];
+  if (D.g && !D.o && OYINLAR[D.g] && s.ph === 'dg') queueMicrotask(() => ctx.dgs({ ...D, o: boshlang(D.g, s) })); // dars bosqichidan ochilgan o'yin
   // savoldan qaytdik — natijani o'yinga qo'llaymiz
   if (D.k?.q && !D.k.og && O) {
     const kalit = D.g + D.k.ts;
@@ -133,7 +134,7 @@ export function dgHub(s, ctx) {
   const tepa = D.g
     ? h(
         'div.dg-tepa',
-        h('button.dg-orqa', { type: 'button', 'aria-label': 'O‘yinlar', onclick: () => ctx.dgs({ ...D, g: null, o: null, k: null }) }, ikon('chap', { o: 22 })),
+        ctx.bitta ? null : h('button.dg-orqa', { type: 'button', 'aria-label': 'O‘yinlar', onclick: () => ctx.dgs({ ...D, g: null, o: null, k: null }) }, ikon('chap', { o: 22 })),
         h('h1.dg-nom', { style: { '--r': O?.rang } }, ikon(O?.ik || 'oyinlar', { o: 26 }), O?.nom),
         royxatTugma(s, ctx),
       )
@@ -142,6 +143,7 @@ export function dgHub(s, ctx) {
       : null;
   let tana;
   if (!D.g) tana = katalog(s, ctx);
+  else if (!D.o) tana = null; // boshlang'ich holat yozilmoqda (bir lahza): erta bosilgan tugma uni bosib yozmasin
   else tana = (OYINLAR[D.g] || (() => h('p', D.g)))(s, ctx, D.o || {});
   return h('div.dg', { class: 'dg--' + (D.g || 'markaz') }, tepa, h('div.dg-tana', tana), jamoaQator(s, ctx), D.k?.og ? ogzaki(s, ctx) : null, D.hd ? hodisaKarta(s, ctx) : null);
 }
@@ -334,6 +336,7 @@ async function qolla(s, ctx, N) {
       o.p = Math.max(-5, Math.min(5, oldin + (f > 0.05 ? -1 : f < -0.05 ? 1 : 0) * (Math.abs(f) > 0.5 ? 2 : 1)));
       if (o.p !== oldin) chal('arqon');
       o.s = (o.s || 0) + 1;
+      if (k.nav != null) o.nav = 1 - k.nav; // doskada jamoalar navbat bilan javob beradi
       // g'olib: arqon chiziqqa yetdi yoki yangi savollar tugadi; vaqt — arqonOyin da
       if (Math.abs(o.p) >= 5 || (o.ys && o.s >= o.ys)) return arqonYakun(s, ctx, o);
       if (s.o?.hodisa && Math.random() < 0.25) hd = tasodif(HODISA)[0];
@@ -428,7 +431,7 @@ function omadOyin(s, ctx, o) {
   };
   const ruy = o.spin?.r || items;
   // tanlangan talabaga (yoki jamoaga) og'zaki savol: doskada chiqadi, ustoz bir bosishda ball qo'yadi
-  const savol = () => savolBer({ ...s, dgs: { ...D, o: { ...o, spin: null } } }, ctx, ogzakiSavol(s), { og: 1, pts: 500, ...(src === 'jamoa' ? { nav: o.spin.j } : { x: { kim: o.spin.n } }) });
+  const savol = i => savolBer({ ...s, dgs: { ...D, o: { ...o, spin: null } } }, ctx, i, { og: 1, pts: 500, ...(src === 'jamoa' ? { nav: o.spin.j } : { x: { kim: o.spin.n } }) });
   return h(
     'div.dg-ikki',
     h('div.dg-chap', gildirakSvg(ruy.length ? ruy : ['—'], o.spin, RANG8), tanlandi ? h('div.dg-goli', { key: o.spin.t }, src === 'oyin' ? avatar(o.spin.n) : null, h('strong', o.spin.n)) : null),
@@ -463,7 +466,8 @@ function omadOyin(s, ctx, o) {
         }, (o.r || []).join('\n')),
       h('label.dg-almash', h('input', { type: 'checkbox', checked: !!o.ol, onchange: e => ctx.dgs({ ...D, o: { ...o, ol: e.target.checked ? 1 : 0 }, chiq: [] }) }), ikon('yop', { o: 16 }), 'Chiqqani qaytmasin'),
       h('button.dg-katta', { type: 'button', onclick: aylantir, disabled: !items.length }, ikon('yangila', { o: 28 }), 'Aylantirish'),
-      tanlandi ? h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: savol }, ikon('chat', { o: 22 }), 'Savol') : null,
+      tanlandi ? h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: () => savol(bosh(s)[0]), disabled: !bosh(s).length }, ikon('chat', { o: 22 }), 'Savol') : null,
+      tanlandi && ogzakiSavol(s) != null ? h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: () => savol(ogzakiSavol(s)) }, ikon('ustoz', { o: 22 }), 'Og‘zaki savol') : null,
     ),
   );
 }
@@ -808,7 +812,7 @@ function arqonOyin(s, ctx, o) {
     h(
       'div.dg-arqon__past',
       jamoaNom(0),
-      o.yut ? h('button.dg-katta', { type: 'button', onclick: () => ctx.dgs({ ...D, o: { ...boshlang('arqon', s), rej: o.rej, dq: o.dq } }) }, ikon('yangila', { o: 24 }), 'Qaytadan') : h('button.dg-katta', { type: 'button', disabled: !B.length, onclick: () => savolBer(s, ctx, B[0], { pts: 300, ...(doska ? { og: 1, x: { jam: 1 } } : {}) }) }, ikon('strelka', { o: 26 }), 'Tort!'),
+      o.yut ? h('button.dg-katta', { type: 'button', onclick: () => ctx.dgs({ ...D, o: { ...boshlang('arqon', s), rej: o.rej, dq: o.dq } }) }, ikon('yangila', { o: 24 }), 'Qaytadan') : h('button.dg-katta', { type: 'button', disabled: !B.length, onclick: () => savolBer(s, ctx, B[0], { pts: 300, ...(doska ? { og: 1, nav: o.nav || 0 } : {}) }) }, ikon('strelka', { o: 26 }), 'Tort!'),
       jamoaNom(1),
     ),
   );
@@ -844,7 +848,7 @@ function bombaOyin(s, ctx, o) {
     'div.dg-bomba' + (o.bum ? '.bum' : ''),
     o.h ? h('div.dg-bomba__kim', avatar(o.h), h('strong', o.h)) : null,
     h('div.dg-bomba__b', h('i.dg-bomba__pilik'), ikon('olov', { o: 64 })),
-    o.h && !o.bum && o.q != null ? h('div.dg-bomba__q', savolKarta(ctx, o.q), h('div.dg-tanlov', h('button.dg-katta.dg-ok', { type: 'button', onclick: () => uzat(1) }, '✓'), h('button.dg-katta.dg-no', { type: 'button', onclick: () => uzat(0) }, '✗'))) : null,
+    o.h && !o.bum && o.q != null ? h('div.dg-bomba__q', savolKarta(ctx, o.q, uzat, baho(uzat))) : null,
     !o.h || o.bum ? h('button.dg-katta', { type: 'button', onclick: boshla, disabled: !pl.length }, ikon('olov', { o: 26 }), o.bum ? 'Yana' : 'Boshlash') : null,
   );
   if (o.h && !o.bum) {
@@ -864,14 +868,26 @@ function bombaOyin(s, ctx, o) {
   return el;
 }
 const savolKesh = new Map();
-function savolKarta(ctx, i) {
+/** Doskadagi savol. 15.12 (Sultan): variantni talabaning o'zi bosadi — to'g'ri yoki xato avtomatik aniqlanadi (`javob(ok)`), ustoz bosmaydi.
+    Variantsiz (og'zaki) savolda `qolda` tugmalari chiqadi. */
+function savolKarta(ctx, i, javob, qolda) {
   const el = h('div.dg-ogz');
+  let tanlandi = null;
+  const bos = (q, j) => {
+    if (tanlandi != null || ctx.pauza()) return;
+    tanlandi = j;
+    const ok = j === q.c;
+    chal(ok ? 'ochil' : 'xato');
+    chiz(q, 1);
+    setTimeout(() => el.isConnected && javob(ok ? 1 : 0), 2600); // to'g'ri javob va modda o'qilsin
+  };
   const chiz = (q, ochiq) =>
     mount(
       el,
       h('p.dg-ogz__q', q.q),
-      q.o ? h('div.dg-ogz__v', q.o.map((v, j) => h('span', { class: 'o-k' + (j % 4) + (ochiq && j === q.c ? ' togri' : '') }, shakl(j), v))) : null,
-      ochiq || (!q.o && !q.e && !q.w && q.v == null) ? null : h('button.dg-ochish', { type: 'button', onclick: () => chiz(q, 1) }, ikon('tasdiq', { o: 18 }), 'Javob'),
+      q.o ? h('div.dg-ogz__v', q.o.map((v, j) => h('button', { type: 'button', disabled: !!ochiq, class: 'o-k' + (j % 4) + (ochiq ? (j === q.c ? ' togri' : j === tanlandi ? ' xato' : ' xira') : ''), onclick: () => bos(q, j) }, shakl(j), v))) : null,
+      q.o ? null : qolda,
+      ochiq || q.o || (!q.e && !q.e && !q.w && q.v == null) ? null : h('button.dg-ochish', { type: 'button', onclick: () => chiz(q, 1) }, ikon('tasdiq', { o: 18 }), 'Javob'),
       ochiq && !q.o && (q.w || q.v != null) ? h('b.dg-ogz__w', q.w || String(q.v)) : null,
       ochiq && q.e ? h('p.dg-ogz__e', q.e) : null,
     );
@@ -949,25 +965,18 @@ const birMarta = f => e => {
   for (const b of e.currentTarget.parentNode.children) b.disabled = true;
   f();
 };
+const baho = f => h('div.dg-tanlov', h('button.dg-katta.dg-ok', { type: 'button', onclick: birMarta(() => f(1)), 'aria-label': 'To‘g‘ri' }, '✓'), h('button.dg-katta.dg-no', { type: 'button', onclick: birMarta(() => f(0)), 'aria-label': 'Noto‘g‘ri' }, '✗'));
 /* B21 + B5: og'zaki savol oynasi — doskada savol, ustoz ✓/✗ belgilaydi */
 function ogzaki(s, ctx) {
   const D = dg(s);
   const k = D.k;
   const kim = k.x?.kim;
   const t = k.nav ?? (s.o?.jam ? D.o?.nav : null);
-  // arqon doskada: qaysi jamoa to'g'ri javob berdi (j: 0 | 1), hech kim — null
-  const arqonJ = async j => {
-    chal(j == null ? 'xato' : 'ochil');
-    halQilingan = D.g + k.ts;
-    if (j != null) await ctx.ball({ tm: j, d: k.pts || 300 });
-    await qolla({ ...s, dgs: { ...D, k: { ...k, og: 0 } } }, ctx, { ok: [], tj: [j === 0 ? 1 : 0, j === 1 ? 1 : 0], jn: [2, 2], ulush: 0 });
-  };
   const yakun = async ok => {
     const pts = k.pts || 500;
     if (ok) await (kim ? ctx.ball({ n: kim, d: pts }) : t != null ? ctx.ball({ tm: t, d: pts }) : Promise.resolve());
-    chal(ok ? 'togri' : 'xato');
     // o'yin natijasi: og'zaki — butun sinf/jamoa natijasi sifatida
-    const N = { ok: ok ? [{}] : [], n: 1, tj: Array.from({ length: jamoaSoni(s) }, (_, j) => (ok && j === (t ?? 0) ? 1 : 0)), jn: Array.from({ length: jamoaSoni(s) }, () => 1), ulush: ok ? 1 : 0 };
+    const N = { ok: ok ? [{}] : [], n: 1, tj: Array.from({ length: jamoaSoni(s) }, (_, j) => (ok && j === (t ?? 0) ? 1 : 0)), jn: Array.from({ length: jamoaSoni(s) }, () => (D.g === 'arqon' ? 2 : 1)), ulush: ok ? 1 : 0 };
     halQilingan = D.g + k.ts;
     await qolla({ ...s, dgs: { ...D, k: { ...k, og: 0 } } }, ctx, N);
   };
@@ -976,10 +985,7 @@ function ogzaki(s, ctx) {
     h(
       'div.dg-oyna__ich',
       kim ? h('div.dg-bomba__kim', avatar(kim), h('strong', kim)) : t != null ? h('div.dg-jamoa.on', { style: { '--j': jRang(t) } }, h('strong', jNom(s, t))) : null,
-      savolKarta(ctx, k.i),
-      k.x?.jam
-        ? h('div.dg-tanlov', [0, 1].map(j => h('button.dg-katta.dg-jok', { type: 'button', style: { '--j': jRang(j) }, onclick: birMarta(() => arqonJ(j)) }, '✓ ' + jNom(s, j))), h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: birMarta(() => arqonJ(null)) }, 'Hech kim'))
-        : h('div.dg-tanlov', h('button.dg-katta.dg-ok', { type: 'button', onclick: birMarta(() => yakun(1)), 'aria-label': 'To‘g‘ri' }, '✓'), h('button.dg-katta.dg-no', { type: 'button', onclick: birMarta(() => yakun(0)), 'aria-label': 'Noto‘g‘ri' }, '✗')),
+      savolKarta(ctx, k.i, yakun, baho(yakun)),
     ),
   );
 }

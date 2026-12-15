@@ -602,3 +602,30 @@
   display: inline-block;
   font-size: 20px;
 }
+
+/* ===== 15.12: dars yakunida shaxsiy natija (telefon) ===== */
+.jl-shaxsiy {
+  display: grid;
+  gap: 20px;
+  align-content: start;
+  width: 100%;
+  padding-bottom: 32px;
+}
+.jl-shaxsiy__bosh {
+  text-align: center;
+}
+.jl-shaxsiy__x ol {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+.jl-shaxsiy__x li {
+  display: grid;
+  gap: 6px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgb(127 127 127 / 12%);
+  overflow-wrap: anywhere;
+}

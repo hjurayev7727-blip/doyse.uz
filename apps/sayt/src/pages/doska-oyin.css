@@ -355,7 +355,7 @@
   padding: 6px 14px;
   border-radius: 10px;
   background: var(--dt-urg, #f5b400);
-  color: #1d1a14;
+  color: var(--dt-urg-m, #1d1a14);
   font: 800 28px / 1 var(--f-sarlavha);
 }
 .ds-sl__chet {
@@ -941,7 +941,7 @@
   border: 0;
   border-radius: 22px;
   background: var(--dt-urg, #f5b400);
-  color: #1d1a14;
+  color: var(--dt-urg-m, #1d1a14);
   font: 800 clamp(22px, 2vw, 32px) / 1 var(--f-sarlavha);
   display: inline-flex;
   align-items: center;
@@ -1006,7 +1006,7 @@
 }
 .dg-segment button.on {
   background: var(--dt-urg, #f5b400);
-  color: #1d1a14;
+  color: var(--dt-urg-m, #1d1a14);
 }
 .dg-almash {
   display: flex;
@@ -1491,10 +1491,10 @@ button.dg-yo {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 90%;
+  width: 62%;
   height: 12px;
   margin-top: -6px;
-  translate: calc(-50% + var(--p) * 8%) 0;
+  translate: calc(-50% + var(--p) * 6%) 0;
   border-radius: 6px;
   background: repeating-linear-gradient(60deg, #c08a4a 0 10px, #9a6a32 10px 20px);
   transition: translate 1.2s cubic-bezier(0.3, 1.4, 0.5, 1);
@@ -1537,6 +1537,10 @@ button.dg-yo {
 }
 .dg-arqon__r .ds-av {
   animation-direction: alternate-reverse;
+}
+.dg-arqon__l .ds-av + .ds-av,
+.dg-arqon__r .ds-av + .ds-av {
+  margin-left: -20px; /* 30 talabada ham ikki jamoa arqonga sig'sin */
 }
 @keyframes dg-tort {
   to {
@@ -1638,7 +1642,10 @@ button.dg-yo {
   grid-template-columns: 1fr 1fr;
   gap: 8px;
 }
-.dg-ogz__v span {
+.dg-ogz__v button {
+  border: 0;
+  text-align: left;
+  cursor: pointer;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -1648,7 +1655,7 @@ button.dg-yo {
   font-weight: 700;
   font-size: 20px;
 }
-.dg-ogz__v span.togri {
+.dg-ogz__v button.togri {
   outline: 5px solid var(--dt-urg, #f5b400);
   transform: scale(1.03);
 }
@@ -2278,7 +2285,7 @@ html.bayram .ds-pod strong {
   border: 0;
   border-radius: 14px;
   background: var(--dt-urg, #f5b400);
-  color: #1d1a14;
+  color: var(--dt-urg-m, #1d1a14);
   font-size: 30px;
   cursor: pointer;
 }
@@ -2350,10 +2357,10 @@ html.bayram .ds-pod strong {
 }
 /* g'olib chizig'i: bayroq 5 qadamda shu yerga yetadi */
 .dg-arqon__chiziq--l {
-  left: 14%;
+  left: 31.4%;
 }
 .dg-arqon__chiziq--r {
-  left: 86%;
+  left: 68.6%;
 }
 /* tanishtiruv, umumiy top-5, pauza */
 .ds-tan {
@@ -2487,4 +2494,32 @@ html.bayram .ds-pod strong {
     padding: 6px 6px 6px 16px;
     font-size: 20px;
   }
+}
+
+/* doskada variantni talabaning o'zi bosadi — barmoqqa yirik */
+.dg-ogz__v {
+  gap: 12px;
+}
+.dg-ogz__v button {
+  min-height: 76px;
+  font: 700 clamp(20px, 1.7vw, 30px) / 1.25 var(--f-sarlavha);
+  overflow-wrap: anywhere;
+}
+.dg-ogz__v button:disabled {
+  cursor: default;
+}
+.dg-ogz__v button.xato {
+  outline: 5px dashed #e5323c;
+  opacity: 0.75;
+}
+.dg-ogz__v button.xira {
+  opacity: 0.35;
+}
+
+/* savol egasining ismi xira fon ustida ham o'qilsin */
+.dg-oyna__ich > .dg-bomba__kim {
+  padding: 10px 28px 10px 12px;
+  border-radius: 999px;
+  background: var(--dt-yuza, #fff);
+  color: var(--dt-matn, #1d1a14);
 }

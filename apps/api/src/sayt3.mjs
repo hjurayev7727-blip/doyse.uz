@@ -487,7 +487,7 @@ async function liveBoard(S, code, R, host) {
     .filter(Boolean)
     .map(p => ({ n: p.n, s: p.s, ...boardAcc(R, p, host) }))
     .sort((a, b) => b.s - a.s)
-    .slice(0, 40);
+    .slice(0, 200);
 }
 
 async function liveGame(S, tg, gid, n) {
@@ -532,6 +532,8 @@ async function reseedPlayers(S, code, chain, R) {
   const E = await S.get('lr_' + code);
   const otgan = E?.otgan || [];
   const tot = Math.max(0, ...L.map(x => liveOk(E, parse(x.v) || {})[1]));
+  // g'ildirak va doskadagi arqonda test savoli yo'q, lekin ustoz qo'ygan ball bor — bosqich yozib qolinadi
+  const bor = tot || L.some(x => (parse(x.v)?.s || 0) > (parse(x.v)?.b0 || 0));
   for (const x of L) {
     const p = parse(x.v);
     if (!p) continue;
@@ -540,9 +542,10 @@ async function reseedPlayers(S, code, chain, R) {
       ...(p.tg ? { tg: p.tg } : {}),
       ...(p.m ? { m: 1 } : {}),
       ...(p.pk ? { pk: p.pk } : {}),
-      ...(tot || p.bos
+      ...(p.kz ? { kz: p.kz } : {}),
+      ...(bor || p.bos
         ? {
-            bos: { ...p.bos, ...(tot ? { [otgan.length]: { ok: liveOk(E, p)[0], s: (p.s || 0) - (p.b0 || 0) } } : {}) },
+            bos: { ...p.bos, ...(bor ? { [otgan.length]: { ok: liveOk(E, p)[0], s: (p.s || 0) - (p.b0 || 0) } } : {}) },
           }
         : {}),
       xq: [...(p.xq || []), ...xatolar(E, p)].slice(-80),
@@ -556,7 +559,7 @@ async function reseedPlayers(S, code, chain, R) {
         : { ...id, s: p.s || 0, a: {}, ...(tm != null ? { tm } : {}), ...fresh() },
     );
   }
-  return { n: L.length, otgan: tot ? [...otgan, { t: E.nom || E.title, n: tot }] : otgan };
+  return { n: L.length, otgan: bor ? [...otgan, { t: E.nom || E.title, n: tot }] : otgan };
 }
 // S3 (12.12): avtomatik rejim — vaqt tugasa yoki (xost so'roviga ko'ra) hamma javob bersa javob ochiladi; REV_MS dan keyin keyingi savol
 const REV_MS = 8000; // 15.12: to'g'ri javob, izoh va top-5 ni o'qishga ulgurish uchun
@@ -1350,6 +1353,11 @@ export const PUBLIC_SAYT3 = {
       if (ko) out.me.ko = ko;
     }
     if (p && R.ph === 'end') out.mine = mistakes(R, p);
+    // 15.12: dars yakunlandi — talabaning butun dars bo'yicha xatolari (savol va to'g'ri javob)
+    if (p && R.yop) {
+      out.yop = R.yop;
+      out.xato = [...new Map([...(p.xq || []), ...xatolar(R, p)].map(x => [x[0], x])).values()].slice(0, 40);
+    }
     if (rev || R.ph === 'lobby' || host) out.board = await liveBoard(S, code, R, host); // savol paytida jadval faqat xostga
     // L6 (14.12): javob ochilgach — har variantni nechta o'yinchi tanlagani (doskadagi diagramma)
     if (q && (R.ph === 'rev' || (host && b.dist && R.ph === 'q'))) {
@@ -1652,6 +1660,7 @@ export const PUBLIC_SAYT3 = {
         .slice(0, 6),
       R = await S.get('lr_' + code);
     if (!R || R.host !== s.tg) return { err: 'own' };
+    if (R.chain) return { err: 'mode' };
     if (b.on && !R.pz && !['lobby', 'end'].includes(R.ph)) R.pz = now();
     else if (!b.on && R.pz) await davomEt(S, R, code, now());
     R.ts = now();
@@ -1667,7 +1676,7 @@ export const PUBLIC_SAYT3 = {
         .slice(0, 6),
       R = await S.get('lr_' + code);
     if (!R || R.host !== s.tg) return { err: 'own' };
-    if (R.chain || !['q', 'rev'].includes(R.ph) || R.o?.rj === 'self') return { err: 'phase' };
+    if (R.chain || R.mode || !['q', 'rev'].includes(R.ph) || R.o?.rj === 'self') return { err: 'phase' };
     if (R.pz) await davomEt(S, R, code, now());
     (R.skip ||= []).push(R.i);
     for (const x of await kvRange(S, 'la_' + code + '_')) {

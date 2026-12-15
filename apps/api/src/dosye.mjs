@@ -40,6 +40,7 @@ export function stageView(les, i) {
     ...(s.txt ? { txt: s.txt } : {}),
     ...(s.ref ? { ref: s.ref } : {}),
     ...(s.k ? { k: s.k } : {}),
+    ...(s.g ? { g: s.g } : {}),
     ...(s.yt ? { yt: s.yt } : {}),
   };
   // 15.11: javob turlari — savol va variantlar ko'rinadi, kalitlar (c, ok, it[].c) yo'q

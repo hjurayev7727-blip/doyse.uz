@@ -441,3 +441,108 @@
 .ef-qoida li { font-size: clamp(20px, 2.2vw, 30px); line-height: 1.35; margin-bottom: 14px; }
 .ef-guruh { max-width: 960px; margin: 0 auto; padding: 32px 20px 48px; }
 .ef-guruh__savol { font-size: 17px; color: var(--matn-2, #555); margin: 4px 0 0; }
+
+/* ===== 15.12: yo'qlama, kazus bahosi, yechim ===== */
+.ef-yoq {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+  text-align: left;
+  width: min(1400px, 100%);
+}
+.ef-yoq__chap {
+  display: grid;
+  gap: 16px;
+  justify-items: center;
+}
+.ef-yoq__qr {
+  width: min(44vh, 34vw);
+  aspect-ratio: 1;
+  padding: 12px;
+  border-radius: 24px;
+  background: #fff;
+}
+.ef-yoq__qr svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.ef-yoq h1 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 0 0 20px;
+}
+.ef-yoq h1 b {
+  padding: 8px 22px;
+  border-radius: 18px;
+  background: var(--sariq, #f5b400);
+  color: #1d1a14;
+}
+.ef-yoq__r {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 10px;
+}
+.ef-yoq__r li {
+  padding: 10px 16px;
+  border-radius: 14px;
+  background: var(--yuza-2, #f4f1e8);
+  font-weight: 700;
+  font-size: 20px;
+  overflow-wrap: anywhere;
+}
+.ef-holat {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left;
+  font-size: clamp(18px, 1.5vw, 26px);
+  line-height: 1.45;
+}
+.ef-katta h1.ef-h1-kichik {
+  font-size: clamp(24px, 2.2vw, 38px);
+}
+.ef-yechim {
+  max-width: 1000px;
+  margin: 0 auto;
+  font-size: clamp(18px, 1.5vw, 26px);
+}
+.ef-baho {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+  width: min(1200px, 100%);
+  text-align: left;
+}
+.ef-baho li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 84px 150px;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 18px;
+  border-radius: 16px;
+  background: var(--yuza-2, #f4f1e8);
+}
+.ef-baho p {
+  margin: 4px 0;
+  overflow-wrap: anywhere;
+}
+.ef-baho small {
+  opacity: 0.75;
+}
+.ef-baho .kiritma {
+  font-weight: 800;
+  font-size: 20px;
+}
+.ef-baho--ok {
+  box-shadow: inset 5px 0 0 #2c9a3e;
+}
+.ef-baho__b {
+  color: #2c9a3e;
+}
