@@ -5,7 +5,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { songgiQosh } from '../core/malumot.js';
 import { api } from '../core/api.js';
 import { blok, qator, kirishKerak, bosh, tugma, bolimBosh } from '../ui/komponent.js';
-import { kodTugma } from './kod.js';
+import { kodIxcham } from './kod.js';
 import { vazifaUrl } from './dosye.js';
 import GIPER from '../data/sert-giper.json';
 import './dars.css';
@@ -107,9 +107,9 @@ export default async function dars({ p, query }) {
 
   const kod = h(
     'section.karta.dars-kod',
-    // P72/P73 (12.12): header «Kod» bilan bir xil oyna; texnik izoh yo'q — tur o'zi aniqlanadi
+    // 16.12 (Sultan): kod shu yerning o'zida yoziladi yoki QR skaner qilinadi; tur o'zi aniqlanadi
     h('div', h('h2.h3', 'Darsga qo‘shilish'), h('p.kichik', 'Ustoz bergan kod bilan.')),
-    kodTugma(),
+    h('div.dars-kod__amal', ...kodIxcham()),
   );
 
   // S44 (12.12): barcha guruhlarim bitta joyda — A+ va Doyse, o'quvchi yoki ustoz sifatida
