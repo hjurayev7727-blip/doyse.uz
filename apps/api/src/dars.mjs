@@ -14,7 +14,7 @@ import { journal as clsJournal, LIM } from './sinf.mjs';
 import { grJournal } from './teacher.mjs';
 import { nameOfTg } from './fio.mjs';
 import { getUser } from './tg.mjs';
-import { ZK, hard } from './zanjir.mjs';
+import { ZK } from './zanjir.mjs';
 import { savolTekshir } from './jonli-sozlama.mjs';
 
 export const MAX = 120,
@@ -315,7 +315,7 @@ async function runRows(S, tg, codes) {
         rows.push({ tg: p.tg || 0, n, ok: bl.reduce((a, x) => a + x.ok, 0), tot, s: p.s || 0, bl });
         P.push(p);
         for (const q of [...(p.xq || []), ...(tot1 ? xatolar(R, p) : [])]) {
-          const k = str(q, 200);
+          const k = str(q[0], 200);
           if (k) (X[k] ||= new Set()).add(n);
         }
       }

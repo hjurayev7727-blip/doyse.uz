@@ -32,6 +32,10 @@
 html:has(.jl-doska, .jl) .bayram-qor {
   z-index: 35;
 }
+/* 15.12 (Sultan): o'yin paytida qor yog'maydi, gulchambar qoladi */
+html:is(:has(.jl-doska), :has(.jl), :has(.ef)) .bayram-qor {
+  display: none;
+}
 .bayram-salyut {
   z-index: 70;
 }

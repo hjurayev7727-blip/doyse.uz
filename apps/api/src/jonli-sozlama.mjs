@@ -74,7 +74,7 @@ export const ochiq = o =>
     : {};
 
 /* N6: 7 savol turi. Yaratuvchi qo'shgan savol tekshiriladi; noto'g'ri bo'lsa null. */
-export const TURLAR = ['test', 'tf', 'yoz', 'sl', 'tr', 'so', 'bu'];
+export const TURLAR = ['test', 'tf', 'yoz', 'sl', 'tr', 'so', 'bu', 'og'];
 export function savolTekshir(x) {
   if (!x || typeof x !== 'object') return null;
   const q = matn(x.q, 240);
@@ -88,7 +88,7 @@ export function savolTekshir(x) {
   const ops = (n, m) =>
     (Array.isArray(x.o)
       ? x.o
-          .map(v => matn(v, 90))
+          .map(v => matn(v, 120))
           .filter(Boolean)
           .slice(0, m)
       : []
@@ -124,6 +124,9 @@ export function savolTekshir(x) {
     }
     case 'bu':
       return { q, tur: 'bu', p: 0, ...qo };
+    // 15.12: og'zaki savol — faqat doskada (g'ildirak), ball ustoz tomonidan qo'yiladi
+    case 'og':
+      return { q, tur: 'og', p: 0, ...qo };
   }
   return null;
 }
@@ -157,6 +160,7 @@ export function savolKorinish(Q, rev) {
     };
   if (Q.tur === 'so') return { q: Q.q, tur: 'so', o: Q.o, ...tq };
   if (Q.tur === 'bu') return { q: Q.q, tur: 'bu', ...tq };
+  if (Q.tur === 'og') return { q: Q.q, tur: 'og', ...tq, ...(rev && Q.e ? { e: Q.e } : {}) };
   return { q: Q.q, o: Q.o, ...(Q.pts ? { pts: Q.pts } : {}), ...tq, ...(rev ? { c: Q.c, e: Q.e } : {}) };
 }
 

@@ -59,7 +59,10 @@ async function oyin(pid, sc, n) {
     if (s.ph === 'q') {
       berildi.push(s.q.q);
       const R = await Promise.all(pid.map((p, i) => so('live.ans', { code, pid: p, j: i % s.q.o.length })));
-      R.forEach((r, i) => ((haq[i].ok += r.right), (haq[i].s += r.d)));
+      for (const [i, r] of R.entries()) {
+        haq[i].ok += r.right;
+        haq[i].s += r.d;
+      }
     }
     await so('web.live.next', { token: T, code });
   }
@@ -91,6 +94,16 @@ assert.equal(pid.filter(Boolean).length, N, 'bitta IP dan 30 talaba kiradi');
 await so('web.live.next', { token: T, code });
 await oyin(pid, 'quiz', 5);
 assert.equal((await och('Poyga', 5)).code, code, 'PIN o‘zgarmaydi');
+let t1 = await so('live.state', { code, pid: pid[0] });
+assert.ok(t1.ph === 'tan' && t1.nom === 'Poyga' && t1.tanEnds > Date.now(), 'yangi o‘yin oldidan tanishtiruv');
+await so('web.live.next', { token: T, code });
+// pauza: vaqt to'xtaydi, javob qabul qilinmaydi, davom ettirilganda qolgan vaqt saqlanadi
+t1 = await so('live.state', { code, pid: pid[0] });
+await so('web.live.pauza', { token: T, code, on: 1 });
+assert.equal((await so('live.ans', { code, pid: pid[0], j: 0 })).err, 'pauza');
+await new Promise(r => setTimeout(r, 300));
+await so('web.live.pauza', { token: T, code, on: 0 });
+assert.ok((await so('live.state', { code, pid: pid[0] })).ends >= t1.ends + 290, 'pauza vaqti savolga qaytariladi');
 await oyin(pid, 'race', 5);
 assert.equal(new Set(berildi).size, 10, 'ikki o‘yinda savol takrorlanmaydi');
 
@@ -134,7 +147,15 @@ await live(2);
 assert.deepEqual((await so('web.dars.votes', { token: T, id: les.id, i: 2 })).v, [0, 0]);
 
 // dars doskasi: 30 talaba birga kirganda jamoalar teng; savollar tugasa qayta beriladi va javob qabul qilinadi
-code = (await so('web.live.new', { token: T, gid: 'jh-m13-quiz', title: 'Doska', o: { rj: 'dg', tm: 20 } })).code;
+code = (
+  await so('web.live.new', {
+    token: T,
+    gid: 'jh-m13-quiz',
+    title: 'Doska',
+    qs: [{ tur: 'og', q: 'Og‘zaki savol' }],
+    o: { rj: 'dg', tm: 20 },
+  })
+).code;
 const dp = (await Promise.all(TT.map(token => so('live.join', { code, token })))).map(r => r);
 assert.deepEqual(
   [0, 1].map(t => dp.filter(r => r.tm === t).length),
@@ -145,6 +166,7 @@ await so('web.live.next', { token: T, code });
 let s = await so('live.state', { code, host: 1, token: T });
 assert.equal(s.ph, 'dg');
 assert.equal(s.savol.length, 20, 'mavzuning hamma savoli');
+assert.deepEqual(s.ogzaki, [20], 'og‘zaki savol alohida');
 for (const _ of [1, 2]) {
   assert.ok((await so('web.live.pick', { token: T, code, i: 3, pts: 300 })).ok);
   s = await so('live.state', { code, host: 1, token: T });
@@ -160,5 +182,23 @@ assert.equal(
   2,
   'faqat berilgan savollar hisoblanadi',
 );
+// o'tkazib yuborilgan savol: ball qaytadi, hisobga kirmaydi
+await so('web.live.pick', { token: T, code, i: 7, pts: 500 });
+const oldin = (await so('live.state', { code, host: 1, token: T })).board.reduce((a, x) => a + x.s, 0);
+await Promise.all(dp.map((r, i) => so('live.ans', { code, pid: r.pid, j: i % 4 })));
+assert.equal((await so('web.live.otkaz', { token: T, code })).ph, 'dg');
+s = await so('live.state', { code, host: 1, token: T });
+assert.equal(
+  s.board.reduce((a, x) => a + x.s, 0),
+  oldin,
+  'o‘tkazilgan savol balli qaytariladi',
+);
+// telefonsiz doska: ro'yxat kiritiladi, jamoalar teng, ball ismga yoziladi
+code = (await so('web.live.new', { token: T, gid: 'jh-m13-quiz', title: 'Doska', o: { rj: 'dg', tel0: 1 } })).code;
+assert.equal((await so('web.live.ism', { token: T, code, L: ['Ali', 'Vali', 'Guli', 'Nodira'] })).n, 4);
+await so('web.live.next', { token: T, code });
+await so('web.live.ball', { token: T, code, n: 'Guli', d: 500 });
+s = await so('live.state', { code, host: 1, token: T });
+assert.ok(s.ph === 'dg' && s.board[0].n === 'Guli' && s.board.filter(x => x.tm === 0).length === 2);
 console.log('seminar.unit: hammasi o‘tdi');
 process.exit(0);
