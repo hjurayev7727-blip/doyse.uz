@@ -98,15 +98,6 @@
   display: none;
 }
 
-/* ---------- U17 (13.12): mehmon uchun oq karta — haqiqiy son ---------- */
-.uy-rk { display: flex; align-items: center; justify-content: space-between; gap: var(--s4); padding: var(--s5); color: var(--matn); }
-.uy-rk:hover { text-decoration: none; }
-.uy-rk__matn { display: grid; gap: 4px; }
-.uy-rk__matn strong { font: 700 20px/1.25 var(--f-sarlavha); }
-.uy-rk__matn span { color: var(--matn-2); font-size: 15px; }
-.uy-rk__son { white-space: nowrap; font: 800 40px/1 var(--f-sarlavha); letter-spacing: -0.03em; }
-.uy-rk__son em { margin-left: 6px; font-style: normal; font-size: 15px; letter-spacing: 0; color: var(--matn-2); }
-
 /* ---------- planshet ---------- */
 @media (max-width: 1279px) {
   .uy-hero__ust {
@@ -427,7 +418,7 @@
 .poyga-banner { order: 8; }
 .uy-dost { order: 9; }
 .uy-omm { order: 10; }
-.uy-rk { order: 11; }
+.uy-yon ~ .uy-raqam, .uy-yon ~ .uy-narx { order: 12; }
 .uy-kom-progress { display: none; }
 .uy-hero__tug { margin-top: var(--s4); align-self: flex-start; }
 .bk-tor--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -440,14 +431,13 @@
 }
 @media (min-width: 1200px) {
   .sahifa.uy { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: var(--s5); align-items: start; }
-  .uy-hero, .uy-imt, .uy-davom, .uy-fan, .uy-oyin { grid-column: 1 / -1; }
+  .uy-hero, .uy-takror, .uy-imt, .uy-davom, .uy-fan, .uy-oyin, .uy-raqam, .uy-narx { grid-column: 1 / -1; }
   .uy-asos, .uy-yon { display: flex; flex-direction: column; gap: var(--s5); min-width: 0; }
   .uy-tel-progress { display: none; }
   .uy-kom-progress { display: block; }
   .uy-kom-progress .uy-progress { grid-template-columns: repeat(2, 1fr); row-gap: 16px; }
 }
 .uy-hero--oq .uy-hero__vid { justify-self: start; width: fit-content; min-width: 180px; }
-@media (max-width: 599px) { .uy-rk { flex-direction: column; align-items: flex-start; } }
 .uy-hero--oq .uy-hero__ust { display: flex; }
 .uy-hero--oq .uy-hero__salom { flex: 1; min-width: 0; }
 
@@ -489,3 +479,45 @@
 .bk-tor--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (min-width: 1024px) { .uy-oyin__tel { display: none; } }
 @media (max-width: 1023px) { .uy-oyin__kom { display: none; } }
+
+/* ---------- P3 (16.12): ikki eshik, raqamlar, narx ---------- */
+.uy-eshiklar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: var(--s5); }
+.uy-eshik { display: flex; align-items: center; gap: 16px; min-width: 0; padding-right: 16px; border: 1px solid var(--chiziq); border-radius: var(--r); background: var(--yuza); box-shadow: var(--soya); color: var(--matn); overflow: hidden; }
+.uy-eshik:hover { text-decoration: none; border-color: var(--sariq); box-shadow: var(--soya-kotar); }
+.uy-eshik img { flex: none; align-self: stretch; width: 36%; height: auto; min-height: 124px; object-fit: cover; }
+.uy-eshik__m { flex: 1; min-width: 0; display: grid; gap: 4px; }
+.uy-eshik__m strong { font: 700 20px/1.25 var(--f-sarlavha); }
+.uy-eshik__m span { color: var(--matn-2); font-size: 15px; }
+.uy-eshik > .ikon { flex: none; }
+.uy-ustoz { grid-column: 1 / -1; justify-self: start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--matn); font-size: 15px; font-weight: 600; }
+.uy-takror:not([hidden]) { display: grid; }
+.uy-raqam__q { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: var(--s4); margin: 0; min-height: 104px; }
+.uy-raqam__q div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.uy-raqam__q dd { margin: 0; font: 800 32px/1.1 var(--f-sarlavha); letter-spacing: -0.02em; white-space: nowrap; }
+.uy-raqam__q dt { color: var(--matn-2); font-size: 15px; }
+.uy-narx__q { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.uy-narx__k { display: flex; align-items: center; justify-content: space-between; gap: 16px; color: var(--matn); }
+.uy-narx__k:hover { text-decoration: none; box-shadow: var(--soya-kotar); }
+.uy-narx__m { display: grid; gap: 4px; min-width: 0; }
+.uy-narx__m strong { font: 700 18px/1.25 var(--f-sarlavha); }
+.uy-narx__m span { color: var(--matn-2); font-size: 14px; }
+.uy-narx__n { flex: none; display: grid; justify-items: end; }
+.uy-narx__n b { font: 800 22px/1.2 var(--f-sarlavha); white-space: nowrap; }
+.uy-narx__n small { color: var(--matn-2); font-size: 14px; }
+@media (max-width: 899px) {
+  /* eshiklar videodan oldin turadi — ikkalasi birinchi ekranga sig'adi */
+  .uy-hero--oq.uy-hero--demo { display: flex; flex-direction: column; }
+  .uy-hero--oq.uy-hero--demo .uy-hero__ust { display: contents; }
+  .uy-demo { order: 1; align-self: center; margin-top: 12px; }
+}
+@media (max-width: 767px) {
+  .uy-eshiklar { grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 16px; }
+  .uy-eshik { gap: 12px; padding-right: 12px; }
+  .uy-eshik img { width: 104px; min-height: 92px; }
+  .uy-eshik__m { padding-block: 10px; }
+  .uy-eshik__m strong { font-size: 17px; }
+  .uy-eshik__m span { font-size: 14px; }
+  .uy-raqam__q { grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 212px; }
+  .uy-raqam__q dd { font-size: 26px; }
+  .uy-narx__q { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+}

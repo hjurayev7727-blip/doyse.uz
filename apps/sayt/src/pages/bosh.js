@@ -12,10 +12,14 @@ import { BOLIMLAR } from '../ui/nav.js';
 import { rasmKartalar, sekSarlavha, ommabopQator, progress } from '../ui/komponent.js';
 import { fanKarta, muqova } from './fanlar.js';
 import { IMTIHON, bkKarta, imtihonKartalar } from '../ui/imtihon-karta.js';
+import { tariflar } from '../data/tariflar.js';
 import { kitobMuqovalar } from '../ui/kitoblar.js';
 import { duelChaqir } from '../ui/odamtanla.js';
 import { bayrammi, yangiYilgacha } from '../core/bayram.js';
 import './bosh.css';
+
+// P3 → P5 (16.12): «Bugun takrorlash» kartasi. glob — modul hali yo'q bo'lsa ham build yiqilmaydi, fayl qo'shilsa o'zi ulanadi.
+const TAKROR = Object.values(import.meta.glob('../core/takrorlash.js'))[0];
 
 const R = id => `/rasm/oyin/${id}.webp`;
 
@@ -46,8 +50,7 @@ export default async function bosh() {
         { nom: 'Oltin qidiruv', url: '/oyinlar/gold', rasm: R('gold') },
       ]
     : [
-        { nom: 'Milliy sertifikat', url: '/sertifikat', rasm: '/rasm/muqova/b-aplus.webp' },
-        { nom: `${fanSoni} ta fan`, url: '/fanlar', rasm: muqova('jh') },
+        // P3 (16.12): Sertifikat va Fanlar tepadagi ikki eshikda — bu qatorda takrorlanmaydi
         { nom: 'Kunlik test', url: '/sertifikat/kunlik', rasm: R('quiz') },
         { nom: 'Sud zali', url: '/oyinlar/court', rasm: R('court') },
         { nom: 'Konstitutsiya', url: '/fanlar/kh', rasm: muqova('kh') },
@@ -92,6 +95,7 @@ export default async function bosh() {
         h('div.uy-tez', S.seriya > 0 && h('a.uy-seriya', { href: '/kabinet/natijalar', 'aria-label': 'Seriya: ' + S.seriya + ' kun' }, '🔥 ' + son(S.seriya) + ' kun'), qidir()),
       kirgan ? (kun != null ? h('a.uy-hero__vid', { href: '/sertifikat' }, h('span', 'Imtihongacha'), h('strong', son(kun) + ' kun')) : null) : demo(kun),
     ),
+    eshiklar(),
     h('div.uy-hero__kartalar', rasmKartalar(kartalar, { nom: 'Tezkor kirish' })),
     h('div.uy-hero__kichik', rasmKartalar(kartalar.slice(0, 8), { kichik: true, nom: 'Tezkor kirish' })),
   );
@@ -103,12 +107,15 @@ export default async function bosh() {
     node: h(
       'div.sahifa.uy',
       hero,
+      kirgan && takrorJoy(),
       // 15.12 (Sultan): tartib — imtihon testlari → davom ettirish → fanlar → o'yinlar
       h('section.uy-imt', { 'aria-labelledby': 'uy-imt' }, sekSarlavha('Imtihon formatidagi testlar', { id: 'uy-imt' }), imtihonKartalar()),
       kirgan && davomKarta(),
       tortta.length > 0 && h('section.uy-fan', { 'aria-labelledby': 'uy-fan' }, sekSarlavha('Fanlar', { id: 'uy-fan', barchasi: '/fanlar' }), h('div.fan-tor', ...tortta.map(fanKarta))),
       h('section.uy-oyin', { 'aria-labelledby': 'uy-oyin' }, sekSarlavha('O‘yinlar', { id: 'uy-oyin', barchasi: '/oyinlar' }), ...oyinlar),
+      !kirgan && raqamBlok(st),
       bayrammi() ? bayramBanner(kirgan) : null, // Y16 (15.12)
+      !kirgan && narxBlok(st),
       h(
         'div.uy-asos',
         kirgan && oquvYoli(),
@@ -118,7 +125,6 @@ export default async function bosh() {
         kirgan && bugunKarta(ish, kun),
         kirgan && faollikLenta(),
         ommabop.length ? h('section.uy-omm', { 'aria-labelledby': 'uy-omm' }, sekSarlavha('Ommabop', { barchasi: '/qidiruv', id: 'uy-omm' }), h('div.omq-tor', { role: 'list', 'aria-labelledby': 'uy-omm' }, ...ommabop.map(x => h('div', { role: 'listitem' }, ommabopQator(x))))) : null,
-        !kirgan && reytingBanner(st),
       ),
       h(
         'aside.uy-yon',
@@ -128,6 +134,9 @@ export default async function bosh() {
         kanalBlok(), // Q34 + Q35 (13.12: qisqa lenta)
         poygaBanner(shop?.season),
       ),
+      // kirgan odamga avval kunlik ishi: raqam va narx sahifa oxirida; obunachiga narx ko'rsatilmaydi
+      kirgan && raqamBlok(st),
+      kirgan && !S.premium && !S.vip && narxBlok(st),
     ),
   };
 }
@@ -193,21 +202,71 @@ function davomKarta() {
 /** U1: kirgan foydalanuvchiga Bo'limlar — faqat pastki tablarda yo'qlari. */
 const UCHTA = ['kurslar', 'studiya'];
 
-/** U17 (13.12): mehmonga oq karta — bazadagi haqiqiy foydalanuvchilar soni. */
-function reytingBanner(st) {
-  const n = st.n?.talaba;
-  if (!n) return null;
+/** P3 (16.12): ikki auditoriya — ikki katta eshik, ostida ustozlar havolasi. Rol so'ralmaydi, hammaga ko'rinadi. */
+const ESHIK = [
+  { nom: 'Milliy sertifikatga tayyorlanaman', izoh: 'Kunlik reja, testlar va sinov imtihoni', url: '/sertifikat', rasm: '/rasm/muqova/b-aplus.webp' },
+  { nom: 'Yuridik fakultet talabasiman', izoh: 'Mavzular, kazuslar va mashqlar', url: '/fanlar', rasm: '/rasm/muqova/b-fanlar.webp' },
+];
+const eshiklar = () =>
+  h(
+    'nav.uy-eshiklar',
+    { 'aria-label': 'Nimadan boshlaysiz' },
+    ...ESHIK.map(x => h('a.uy-eshik', { href: x.url }, h('img', { src: x.rasm, alt: '', loading: 'eager', width: 320, height: 180 }), h('span.uy-eshik__m', h('strong', x.nom), h('span', x.izoh)), ikon('ong', { o: 20 }))),
+    h('a.uy-ustoz', { href: '/studiya' }, 'Ustozman', ikon('strelka', { o: 16 }), 'Studiya'),
+  );
+
+/** P5 joyi: karta kelmaguncha yashirin — oraliq ham qoldirmaydi. */
+function takrorJoy() {
+  const joy = h('div.uy-takror', { hidden: true });
+  TAKROR?.()
+    .then(m => m.takrorlashKarta())
+    .then(k => k && (mount(joy, k), (joy.hidden = false)))
+    .catch(() => {});
+  return joy;
+}
+
+/** P3 (16.12): sonlar bazadan. So'rov faqat blokka yaqinlashganda ketadi; javob bo'lmasa blok olib tashlanadi. */
+function raqamBlok(st) {
+  const ichi = h('dl.uy-raqam__q.karta.skelet', { 'aria-hidden': 'true' });
+  const blok = h('section.uy-raqam', { 'aria-labelledby': 'uy-raq' }, sekSarlavha('Doyse raqamlarda', { id: 'uy-raq' }), ichi);
+  const yukla = async () => {
+    const r = await apiGet('raqamlar', {}, { ttl: 3600_000 });
+    if (!r?.ok) return blok.remove();
+    const L = [
+      [r.savol, 'savol'],
+      [r.fan, 'huquq fani'],
+      [r.qonun, 'qonun'],
+      [r.oyin, 'tayyor o‘yin'],
+      [st.n?.talaba, 'kishi tayyorlanmoqda'],
+    ].filter(x => x[0] > 0);
+    ichi.classList.remove('skelet');
+    ichi.removeAttribute('aria-hidden');
+    mount(ichi, L.map(([n, nom]) => h('div', h('dt', nom), h('dd', son(n)))));
+  };
+  const kuz = new IntersectionObserver(E => E.some(e => e.isIntersecting) && (kuz.disconnect(), yukla()), { rootMargin: '400px' });
+  kuz.observe(blok);
+  return blok;
+}
+
+/** P3 (16.12): Bepul va Premium — narx va matn Tariflar sahifasi bilan bitta manbadan. */
+function narxBlok(st) {
+  if (!st.p?.m) return null;
   return h(
-    'a.uy-rk.karta',
-    { href: '/kirish' },
-    h('span.uy-rk__matn', h('strong', 'Doyse bilan tayyorlanayotganlar'), h('span', 'Siz ham qo‘shiling — kunlik reja bepul')),
-    h('span.uy-rk__son', son(n), h('em', 'kishi')),
+    'section.uy-narx',
+    { 'aria-labelledby': 'uy-nar' },
+    sekSarlavha('Tariflar', { id: 'uy-nar', barchasi: '/tariflar', matn: 'Batafsil' }),
+    h(
+      'div.uy-narx__q',
+      ...tariflar(st.p)
+        .slice(0, 2)
+        .map(t => h('a.karta.uy-narx__k', { href: '/tariflar' }, h('span.uy-narx__m', h('strong', t.nom), h('span', t.L.join(' · '))), h('span.uy-narx__n', h('b', son(t.narx || 0) + ' so‘m'), h('small', t.narx ? 'oyiga' : 'doim bepul')))),
+    ),
   );
 }
 
 /** H6: bo'lim kartasi — rasm + nom + bir qator; butun karta bosiladi. Bo'lim rangi faqat belgida (P4). */
 const BK_RASM = { sertifikat: 'b-aplus', fanlar: 'b-fanlar', dars: 'b-seminar', kurslar: 'k-ai-yurist', oyinlar: 'b-duel', studiya: 'b-akademiya' };
-const BK_IZOH = { sertifikat: 'Darsliklar, 40 qonun, sinov', fanlar: '29 ta huquq fani', dars: 'Guruh darslari va vazifalar', kurslar: 'Kasbiy rivojlanish', oyinlar: 'Yakka va sinf bilan jonli', studiya: "O'yin va dars yaratish" };
+const BK_IZOH = { sertifikat: 'Darsliklar, 40 qonun, sinov', fanlar: '29 ta huquq fani', dars: 'Guruh darslari va vazifalar', kurslar: 'Kasbiy rivojlanish', oyinlar: 'O‘ynab o‘rganish', studiya: 'Ustozlar uchun: yaratish va o‘tkazish' };
 const bolimKarta = b => bkKarta({ ...b, rasm: `/rasm/muqova/${BK_RASM[b.id] || 'b-fanlar'}.webp`, izoh: BK_IZOH[b.id] || b.tavsif });
 
 /** H8/H16: «Bugungi ishingiz» — eng yaqin bajarilmagan ustoz vazifasi, bo'lmasa kunlik test. */
