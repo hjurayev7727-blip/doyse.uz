@@ -317,7 +317,7 @@ const OCHIQ_KIRISH = new Set(['web.login.start', 'web.login.poll', 'web.login.on
 function ipSlow(a, ip, kim) {
   if (!ip || !/^(web\.|tg\.alogin|pay\.|stripe\.)/.test(a)) return false;
   // 15.12: dars paytida butun sinf bitta Wi-Fi IP dan: telefonlar har 2 soniyada so'raydi, ustoz doskasi ham shu IP da — alohida keng chegara
-  if (/^web\.(dosye|dars|live)\.(?!ai)/.test(a)) return !rateOk('ipD:' + ip, 3000);
+  if (/^web\.(dosye|dars|live)\.(?!ai)/.test(a)) return !rateOk('ipD:' + ip, 6000);
   if (OCHIQ_KIRISH.has(a)) return !rateOk('ipK:' + ip, 600);
   const strict = /^(web\.login\.|tg\.alogin|web\.tok|web\.admtok)/.test(a);
   // kirgan foydalanuvchi — o'z hisobi bo'yicha (30 talaba QR ni birga skaner qilsa hammasi ochilsin), IP bo'yicha umumiy keng chegara

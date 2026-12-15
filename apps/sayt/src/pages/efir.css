@@ -265,7 +265,7 @@
   grid-auto-columns: minmax(100px, 1fr);
   gap: var(--s3);
   width: 100%;
-  align-items: end;
+  align-items: start; /* yozuv 2 qator bo'lsa ham ustunlar bir asosda turadi */
   min-height: 260px;
 }
 .ef-ustun {
@@ -545,4 +545,11 @@
 }
 .ef-baho__b {
   color: #2c9a3e;
+}
+
+/* 30 ism bitta ekranga sig'sin */
+.ef-katta.ef-yoq {
+  max-width: none;
+  width: 100%;
+  justify-items: stretch;
 }

@@ -4,7 +4,7 @@
 import { h, son } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { statistika, sertUy, imtihongacha, songgiQosh } from '../core/malumot.js';
-import { sarlavha, blok, xato, kirishKerak, progress, tugma, bosh, bolimBosh } from '../ui/komponent.js';
+import { sarlavha, blok, xato, kirishKerak, progress, tugma, bosh, bolimBosh, ommabopQator } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { bor } from '../core/router.js';
 import { imtihonKartalar } from '../ui/imtihon-karta.js';
@@ -112,6 +112,17 @@ export default async function sertifikat({ p }) {
       kunlikYol({ kun, zaif }),
       tabNav,
       ichi,
+      // 16.12 (Sultan): O'yinlardan ko'chdi; Kunlik test va Sinov imtihoni shu sahifaning tepasida bor
+      tab === '' &&
+        blok(
+          'Mashqlar',
+          { id: 's-m' },
+          h(
+            'div.omq-tor',
+            ommabopQator({ url: '/sertifikat/aqlli', nom: 'Xatolar ustida ishlash', ikonka: 'xato', izoh: 'Zaif qonunlaringiz bo‘yicha savollar' }),
+            ommabopQator({ url: '/mashq/diagnostika?bank=sert', nom: 'Diagnostika', ikonka: 'grafik', izoh: 'Darajangizni 10 daqiqada aniqlang' }),
+          ),
+        ),
     ),
   };
 }

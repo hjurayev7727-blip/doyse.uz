@@ -14,7 +14,7 @@ concurrency:
   group: deploy-prod
   cancel-in-progress: false   # yarim chiqqan deploy uzilmasin; keyingi push navbatda kutadi
 jobs:
-  # 25.11 (egasi): testlar (ci.yml: stil, build, test) yiqilsa prod chiqmaydi
+  # 25.11 (egasi): testlar (ci.yml: stil, build, test, 16.12 dan brauzerda smoke-test) yiqilsa prod chiqmaydi
   tekshiruv:
     uses: ./.github/workflows/ci.yml
   prod:
