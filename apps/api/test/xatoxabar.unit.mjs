@@ -57,7 +57,13 @@ const qatorlar = tg =>
     .map(r => ({ k: r.k, ...JSON.parse(r.v) }))
     .filter(x => x.tg === tg);
 const A = await tok(1001, 'Ali <b>Valiyev</b>');
-const X = { id: 'jh-m03:4', fan: 'jh', q: 'Jinoyat <nima> & nega?', url: '/mashq/mavzu?set=jh-m03', t: 'Javob B <a href="x">' };
+const X = {
+  id: 'jh-m03:4',
+  fan: 'jh',
+  q: 'Jinoyat <nima> & nega?',
+  url: '/mashq/mavzu?set=jh-m03',
+  t: 'Javob B <a href="x">',
+};
 
 assert.equal((await so('xato.savol', X)).err, 'auth', 'kirmagan odam yubora olmaydi');
 assert.equal((await so('xato.savol', { ...X, token: A, t: ' a ' })).err, 'short');
@@ -81,12 +87,27 @@ const m = ketdi[0];
 assert.equal(String(m.chat_id), '77');
 assert.equal(m.parse_mode, 'HTML');
 assert.deepEqual(m.text.match(/<[^>]*>/g), ['<b>', '</b>', '<b>', '</b>', '<b>', '</b>'], 'faqat o‘zimizning teglar');
-for (const s of ['#u1002', 'Fan: Jinoyat huquqi', 'Savol ID: jh-m03:4', 'https://doyse.uz/mashq/mavzu?set=jh-m03', '&lt;nima&gt; &amp; nega?', 'Javob B &lt;a'])
+for (const s of [
+  '#u1002',
+  'Fan: Jinoyat huquqi',
+  'Savol ID: jh-m03:4',
+  'https://doyse.uz/mashq/mavzu?set=jh-m03',
+  '&lt;nima&gt; &amp; nega?',
+  'Javob B &lt;a',
+])
   assert.ok(m.text.includes(s), s);
 assert.equal(qatorlar(1002)[0].sent, 1);
 // egasi Reply qilsa — javob o'quvchiga (mavjud murojaat yo'li); Telegram teglarni olib tashlab qaytaradi
 const S = new Store(DB, env);
-assert.equal(await murReply(S, env, { from: { id: 77 }, chat: { id: 77 }, text: 'Tuzatildi', reply_to_message: { text: m.text.replace(/<[^>]*>/g, '') } }), true);
+assert.equal(
+  await murReply(S, env, {
+    from: { id: 77 },
+    chat: { id: 77 },
+    text: 'Tuzatildi',
+    reply_to_message: { text: m.text.replace(/<[^>]*>/g, '') },
+  }),
+  true,
+);
 assert.equal((await S.get('mur_1002')).at(-1).t, 'Tuzatildi');
 
 // bir vaqtda ikki bosish — bitta xabar
@@ -100,11 +121,28 @@ assert.equal(ketdi.length, 1);
 ketdi.length = 0;
 const G = await tok(-3000000000000123, 'Google');
 assert.equal((await so('xato.savol', { ...X, token: G, t: 'xato #u1002' })).ok, 1);
-assert.equal(await murReply(S, env, { from: { id: 77 }, chat: { id: 77 }, text: 'javob', reply_to_message: { text: ketdi[0].text } }), false);
+assert.equal(
+  await murReply(S, env, {
+    from: { id: 77 },
+    chat: { id: 77 },
+    text: 'javob',
+    reply_to_message: { text: ketdi[0].text },
+  }),
+  false,
+);
 
 // begona manzil qabul qilinmaydi
-for (const [url, i] of [['https://yomon.uz/x', 1], ['//yomon.uz', 2], ['javascript:alert(1)', 3]]) await so('xato.savol', { ...X, token: C, q: 'u' + i, url });
-assert.ok(qatorlar(1003).filter(x => /^u\d/.test(x.q)).every(x => x.url === '/'));
+for (const [url, i] of [
+  ['https://yomon.uz/x', 1],
+  ['//yomon.uz', 2],
+  ['javascript:alert(1)', 3],
+])
+  await so('xato.savol', { ...X, token: C, q: 'u' + i, url });
+assert.ok(
+  qatorlar(1003)
+    .filter(x => /^u\d/.test(x.q))
+    .every(x => x.url === '/'),
+);
 
 // Telegram ishlamasa ham xabar yo'qolmaydi
 tgOk = false;
