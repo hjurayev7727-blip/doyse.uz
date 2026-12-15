@@ -9,7 +9,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { telegramdami } from '../core/tg.js';
 import { tolovgaOt } from '../core/tolov.js';
-import { sarlavha, kirishKerak, bosh, xato, xabarnoma, skelet, tugma } from '../ui/komponent.js';
+import { sarlavha, kirishKerak, bosh, xato, xabarnoma, skelet, tugma, qadamlar } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { coinYangila, tangaBelgi, harflar } from '../ui/qobiq.js';
 
@@ -55,7 +55,7 @@ const tg = () => window.Telegram?.WebApp;
 export default async function coin({ p = {} }) {
   const bolim = BOLIM.find(b => b.id === (p.bolim || '')) || BOLIM[0];
   const yol = [{ nom: 'Bosh', url: '/' }, { nom: 'Profil', url: '/kabinet' }];
-  if (!kirganmi()) return { title: 'Doyse coin', node: h('div.sahifa', sarlavha({ yol, nom: 'Doyse coin' }), kirishKerak('Coin markazi')) };
+  if (!kirganmi()) return { title: 'Doyse coin', node: h('div.sahifa', sarlavha({ yol, nom: 'Doyse coin' }), kirishKerak('Coin markazi'), qadamlar("Coin qanday yig'iladi", [{ rasm: '/rasm/mashq/kun.webp', nom: "Har kuni mashq qiling", izoh: "Bugungi vazifa va testlar" }, { rasm: '/rasm/oyin/race.webp', nom: "O'yin va duelda yuting", izoh: "G'alaba uchun qo'shimcha coin" }, { rasm: '/rasm/oyin/gold.webp', nom: "Shopda almashtiring", izoh: "Bezaklar, ramkalar va imkoniyatlar" }])) };
   // P65 (12.12): «fan tanlang» darvozasi yo'q — profil topilmasa sessiya qayta yuklanadi
   if (!S.stok) await (await import('../core/sessiya.js')).yuklash().catch(() => {});
   if (!S.stok) return { title: 'Doyse coin', node: h('div.sahifa', sarlavha({ yol, nom: 'Doyse coin' }), bosh({ ikonka: 'tanga', nom: 'Hamyon yuklanmadi', matn: 'Birozdan keyin qayta urinib ko‘ring.', amal: tugma('Qayta urinish', { onclick: () => location.reload() }) })) };

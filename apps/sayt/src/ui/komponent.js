@@ -12,13 +12,27 @@ export function qisqa(s, n = 8) {
   return w.length > n ? h('span', { title: s }, `${w.slice(0, n).join(' ').replace(/[,.;:—-]+$/, '')}…`) : s;
 }
 
+/** Q13 (15.12): asosiy bo'limlar tepasida kichik rasmli banner — o'ngda rasm, sarlavha ostida 1 qator. */
+const BANNER = {
+  '/sertifikat': ['/rasm/muqova/b-aplus.webp', 'Milliy sertifikatga har kuni ozgina, lekin tartib bilan'],
+  '/fanlar': ['/rasm/muqova/b-fanlar.webp', "29 ta huquq fani: mavzu, test va o'yin bir joyda"],
+  '/dars': ['/rasm/muqova/b-seminar.webp', "Ustoz darsiga kod bilan qo'shiling, vazifalarni bajaring"],
+  '/kod': ['/rasm/muqova/b-seminar.webp', 'Ekrandagi kodni kiriting va o‘yinga qo‘shiling'],
+  '/duel': ['/rasm/muqova/b-duel.webp', '10 savol: kim ko‘p va tez topadi'],
+  '/oyinlar': ['/rasm/oyin/quiz.webp', "Har mavzuni o'yin orqali takrorlang"],
+  '/kazus': ['/rasm/mashq/kazus.webp', 'Real holat va aniq qoida: fakt, masala, yechim'],
+  '/coin': ['/rasm/oyin/gold.webp', "Har to'g'ri javob uchun coin, Shopda sovg'alar"],
+  '/musobaqa': ['/rasm/oyin/race.webp', 'Haftalik musobaqa: eng yaxshilar reytingi'],
+  '/kurslar': ['/rasm/muqova/k-kelajak-yuristi.webp', 'Yuristlar uchun amaliy kurslar va video darslar'],
+};
 export function sarlavha({ yol = [], nom, izoh, amal } = {}) {
+  const ban = typeof location !== 'undefined' && BANNER[location.pathname.replace(/\/$/, '') || '/'];
   // yol: ota sahifalar; «Bosh sahifa» va joriy sahifa nomi o'zi qo'shiladi
   // M20: faqat ichki sahifalarda (kamida bitta ota bo'lim bo'lsa)
   yol = yol.filter(y => y.url && y.url !== '/' && y.nom !== nom);
   yol = yol.length ? [...yol, { nom }] : [];
   return h(
-    'div.sarlavha',
+    ban ? 'div.sarlavha.sarlavha--rasm' : 'div.sarlavha',
     yol.length > 0 &&
       h(
         'nav.nonyol',
@@ -31,7 +45,12 @@ export function sarlavha({ yol = [], nom, izoh, amal } = {}) {
           ),
         ),
       ),
-    h('div.sarlavha__qator', h('div', h('h1.h1', nom), izoh && h('p.sarlavha__izoh', qisqa(izoh))), amal),
+    h(
+      'div.sarlavha__qator',
+      h('div', h('h1.h1', nom), (izoh || ban) && h('p.sarlavha__izoh', qisqa(izoh || ban[1], 12))),
+      amal,
+      ban && h('img.sarlavha__rasm', { src: ban[0], alt: '', width: 280, height: 120, decoding: 'async' }),
+    ),
   );
 }
 
@@ -107,7 +126,8 @@ export function skelet(tur = 'qator', n = 3) {
 
 /** Bo'sh holat. */
 export function bosh({ ikonka = 'yana', nom, matn, amal }) {
-  return h('div.bosh-holat', h('span.bosh-holat__ikon', ikon(ikonka, { o: 28 })), h('h3.h3', nom), matn && h('p', matn), amal);
+  // Q18: bo'sh holat = maskot rasmi + 1 qator + tugma
+  return h('div.bosh-holat', h('img.bosh-holat__rasm', { src: '/rasm/maskot.webp', alt: '', width: 88, height: 88, loading: 'lazy', 'data-ikon': ikonka }), h('h3.h3', nom), matn && h('p', matn), amal);
 }
 
 /** Xato holati — qayta urinish tugmasi bilan. */
@@ -126,7 +146,7 @@ export function xato(err, qayta) {
 export function kirishKerak(nima = 'Bu sahifadan foydalanish') {
   return h(
     'div.kirish-kerak',
-    h('span.kirish-kerak__ikon', ikon('qulf', { o: 22 })),
+    h('img.kirish-kerak__rasm', { src: '/rasm/maskot.webp', alt: '', width: 72, height: 72 }),
     h('div', h('strong', nima + ' uchun hisobingizga kiring'), h('p', 'Telegram yoki Google orqali, parolsiz — 10 soniya.')),
     tugma('Kirish', { href: '/kirish?qayt=' + encodeURIComponent(location.pathname) }),
   );
@@ -283,4 +303,9 @@ export function bolimBosh({ nom, izoh, rasm = '/rasm/kampus/bosh.webp', qidiruv 
     // K9/K12: bo'lim boshida ko'pi bilan 4 ta rasmli karta (telefonda 2×2); qolganlari pastdagi ro'yxatda bor
     kartalar && kartalar.length > 0 && rasmKartalar(kartalar.slice(0, 4), { nom: nom + ': tezkor kirish' }),
   );
+}
+
+/** Q14: "Qanday ishlaydi" — 3 ta rasmli qadam. */
+export function qadamlar(nom, items) {
+  return h('section.uch-qadam', h('h2.h2', nom), h('ol.uch-qadam__r', ...items.map((q, i) => h('li.qadam', h('div.qadam__rasm', h('img', { src: q.rasm, alt: '', loading: 'lazy', width: 320, height: 180 }), h('span.qadam__n', String(i + 1))), h('strong', q.nom), h('p', q.izoh)))));
 }

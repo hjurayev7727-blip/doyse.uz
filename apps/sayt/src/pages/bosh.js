@@ -67,7 +67,7 @@ export default async function bosh() {
   const salom = kirgan ? ism(S.ism) || "Do'stim" : 'Yuristlar uchun';
 
   const hero = h(
-    'section.uy-hero.uy-hero--oq',
+    kirgan ? 'section.uy-hero.uy-hero--oq' : 'section.uy-hero.uy-hero--oq.uy-hero--demo',
     { 'aria-labelledby': 'uy-nom' },
     h(
       'div.uy-hero__ust',
@@ -79,7 +79,7 @@ export default async function bosh() {
         // U10 (13.12): mehmonga bitta blok, bitta tugma
         !kirgan && h('a.btn.btn--sariq.uy-hero__tug', { href: '/kirish' }, 'Bepul boshlash'),
       ),
-      kun != null ? h('a.uy-hero__vid', { href: '/sertifikat' }, h('span', 'Imtihongacha'), h('strong', son(kun) + ' kun')) : null,
+      kirgan ? (kun != null ? h('a.uy-hero__vid', { href: '/sertifikat' }, h('span', 'Imtihongacha'), h('strong', son(kun) + ' kun')) : null) : demo(kun),
     ),
     h('div.uy-hero__kartalar', rasmKartalar(kartalar, { nom: 'Tezkor kirish' })),
     h('div.uy-hero__kichik', rasmKartalar(kartalar.slice(0, 8), { kichik: true, nom: 'Tezkor kirish' })),
@@ -387,4 +387,22 @@ function kanalBlok() {
     })
     .catch(() => blok.remove());
   return blok;
+}
+
+/** Q10 (15.12): mehmonga qisqa video demo — ovozsiz, takrorlanadi; sahifa yuklangandan keyin yuklanadi. */
+function demo(kun) {
+  const v = h('video.uy-demo__v', { muted: true, loop: true, playsinline: true, preload: 'none', poster: '/video/demo.jpg', 'aria-label': 'Doyse qanday ishlaydi — 15 soniyalik video' });
+  v.muted = true;
+  const yukla = () => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    v.src = '/video/demo.mp4';
+    v.play().catch(() => {});
+  };
+  if (document.readyState === 'complete') setTimeout(yukla, 300);
+  else addEventListener('load', () => setTimeout(yukla, 300), { once: true });
+  return h(
+    'div.uy-demo',
+    h('div.uy-demo__oyna', h('span.uy-demo__nuqtalar', h('i'), h('i'), h('i')), v),
+    kun != null ? h('a.uy-demo__kun', { href: '/sertifikat' }, h('span', 'Imtihongacha'), h('strong', son(kun) + ' kun')) : null,
+  );
 }

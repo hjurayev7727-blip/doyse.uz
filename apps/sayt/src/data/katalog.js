@@ -34,14 +34,14 @@ export const MEX_TALAB = { quiz: 'q', juft: 'p', xot: 'p', tas: 't', ana: 'w', m
 /** Mashq maydoni (fanlar bo'yicha mashq turlari). */
 export const MASHQLAR = [
   { id: 'blits', nom: 'Blits', tavsif: "60 soniyada iloji boricha ko'p to'g'ri javob", tur: 'yakka', ikonka: 'olov' },
-  { id: 'aqlli', nom: 'Xatolar ustida ishlash', tavsif: 'Xatolaringiz va zaif mavzularingiz ustida ishlash', tur: 'yakka', ikonka: 'ai' },
-  { id: 'duel', nom: 'Duel', tavsif: "Do'stingiz yoki tasodifiy raqib bilan bellashuv", tur: 'dost', ikonka: 'odamlar' },
-  { id: 'imtihon', nom: 'Sinov imtihoni', tavsif: 'Butun fan bo‘yicha imtihon varianti, vaqt bilan', tur: 'yakka', ikonka: 'vazifa' },
-  { id: 'kun', nom: 'Kunlik test', tavsif: 'Har kuni yangi 10 ta savol', tur: 'yakka', ikonka: 'kalendar' },
-  { id: 'kazus', nom: 'Kazuslar', tavsif: 'Real holatlar bo‘yicha yechim yozish', tur: 'yakka', ikonka: 'tarozi' },
-  { id: 'kartochka', nom: 'Kartochkalar', tavsif: 'Atama va tushunchalarni yodlash', tur: 'yakka', ikonka: 'fanlar' },
+  { id: 'aqlli', rasm: '/rasm/mashq/aqlli.webp', nom: 'Xatolar ustida ishlash', tavsif: 'Xatolaringiz va zaif mavzularingiz ustida ishlash', tur: 'yakka', ikonka: 'ai' },
+  { id: 'duel', rasm: '/rasm/muqova/b-duel.webp', nom: 'Duel', tavsif: "Do'stingiz yoki tasodifiy raqib bilan bellashuv", tur: 'dost', ikonka: 'odamlar' },
+  { id: 'imtihon', rasm: '/rasm/mashq/imtihon.webp', nom: 'Sinov imtihoni', tavsif: 'Butun fan bo‘yicha imtihon varianti, vaqt bilan', tur: 'yakka', ikonka: 'vazifa' },
+  { id: 'kun', rasm: '/rasm/mashq/kun.webp', nom: 'Kunlik test', tavsif: 'Har kuni yangi 10 ta savol', tur: 'yakka', ikonka: 'kalendar' },
+  { id: 'kazus', rasm: '/rasm/mashq/kazus.webp', nom: 'Kazuslar', tavsif: 'Real holatlar bo‘yicha yechim yozish', tur: 'yakka', ikonka: 'tarozi' },
+  { id: 'kartochka', rasm: '/rasm/mashq/kartochka.webp', nom: 'Kartochkalar', tavsif: 'Atama va tushunchalarni yodlash', tur: 'yakka', ikonka: 'fanlar' },
   { id: 'chempionat', nom: 'Yakshanba chempionati', tavsif: 'Har yakshanba: sertifikat yoki fan bo‘yicha bir xil savollar, reyting, g‘oliblarga coin', tur: 'yakka', ikonka: 'kubok' },
-  { id: 'diagnostika', nom: 'Diagnostika', tavsif: 'Darajangizni 10 daqiqada aniqlang', tur: 'yakka', ikonka: 'grafik' },
+  { id: 'diagnostika', rasm: '/rasm/mashq/diagnostika.webp', nom: 'Diagnostika', tavsif: 'Darajangizni 10 daqiqada aniqlang', tur: 'yakka', ikonka: 'grafik' },
 ];
 
 /** Bosh sahifadagi «Ommabop xizmatlar» (G3). Raqamlar serverdan qo'shiladi. */
