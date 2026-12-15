@@ -600,3 +600,7 @@ button.qator.qonun--yoq { width: 100%; text-align: left; font: inherit; color: i
 .sert-olov--yonik .sert-olov__alanga { display: inline-block; }
 @keyframes olov-lip { 0%,100% { transform: scale(1) rotate(-3deg) } 50% { transform: scale(1.15) rotate(3deg) } }
 @media (prefers-reduced-motion: reduce) { .sert-yol__maskot, .sert-olov__alanga { animation: none !important } }
+
+/* V3 (15.12): maskot faqat kirish va bo'sh holatda — bu yerda faqat seriya olovi */
+.sert-yol__q--olov { position: relative; padding-top: 34px !important; }
+.sert-yol__q--olov .sert-olov { left: 16px; top: 10px; bottom: auto; }
