@@ -4,8 +4,20 @@ import { topics } from './sayt.mjs';
 
 const FANLAR = ['dhn', 'jh', 'fh', 'mah', 'kh'];
 
-// 'jh-m03': '3-bob' ko'rinishida, matn ekranga aynan shunday chiqadi. Ataylab bo'sh: boblarni egasi beradi, taxminiy bob yozilmaydi.
-export const DARSLIK_BOB = {};
+// 16.12 (Sultan tasdiqladi): jh boblari darslik_data.mjs dagi t→b bog'lanishidan (Rustambayev, Nurmuhammedova «Jinoyat huquqi», 2026) —
+// test shu fayl bilan solishtiradi. Qolgan mavzu va fanlar ataylab yo'q: boblarni egasi beradi, taxminiy bob yozilmaydi.
+export const DARSLIK_BOB = {
+  'jh-m01': '1-bob',
+  'jh-m02': '2-bob',
+  'jh-m03': '3-bob, 4-bob',
+  'jh-m04': '5-bob, 6-bob',
+  'jh-m05': '7-bob',
+  'jh-m06': '8-bob',
+  'jh-m07': '9-bob',
+  'jh-m08': '10-bob',
+  'jh-m09': '12-bob',
+  'jh-m10': '11-bob',
+};
 
 const ENG_KOP = 12;
 
