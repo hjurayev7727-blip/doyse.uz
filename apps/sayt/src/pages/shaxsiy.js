@@ -174,7 +174,7 @@ export const QURUVCHI = {
                   ),
                 ),
               )
-            : h('p.kichik', 'Hali to‘lov yo‘q.'),
+            : bosh({ ikonka: 'coin', nom: 'Hali to‘lov yo‘q', amal: tugma('Tariflar', { href: '/tariflar', kichik: true }) }),
         ),
     );
   },
