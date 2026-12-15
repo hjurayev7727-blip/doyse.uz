@@ -1,9 +1,9 @@
 // Haqiqiy worker (apps/api/src/index.mjs) xotiradagi sqlite ustida; tarmoq va port yo'q.
 import { DatabaseSync } from 'node:sqlite';
 import { readFileSync, existsSync, statSync } from 'node:fs';
-import { join, extname } from 'node:path';
+import { join, extname, resolve } from 'node:path';
 import { createRequire } from 'node:module';
-const R = process.env.ILDIZ || new URL('../../../..', import.meta.url).pathname.replace(/\/$/, '');
+const R = process.env.ILDIZ || resolve(import.meta.dirname, '../../../..');
 const imp = f => import('file://' + encodeURI(R + f));
 const D = new DatabaseSync(':memory:');
 D.exec(readFileSync(R + '/apps/api/schema.sql', 'utf8'));
