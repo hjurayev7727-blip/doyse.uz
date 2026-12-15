@@ -8,6 +8,7 @@ import { api } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { sarlavha, kirishKerak, bosh, tugma, xato, qator, blok } from '../ui/komponent.js';
 import { TURLAR } from '../core/darsQurish.js';
+import { o_ynat } from './oyin.js';
 
 const YOL = [{ nom: 'Dars', url: '/dars' }];
 const DAY = 864e5;
@@ -15,13 +16,14 @@ const muddat = ms => {
   const d = Math.ceil((ms - Date.now()) / DAY);
   return d <= 0 ? 'bugun' : d === 1 ? 'ertaga' : d + ' kun';
 };
-/** Vazifa → o'ynash manzili: katalog to'plami yoki foydalanuvchi o'yini. */
-export const vazifaUrl = gid => (String(gid).startsWith('u-') ? '/u/' + gid.slice(2) : '/oyin/' + gid);
+/** Vazifa → o'ynash manzili: katalog to'plami, foydalanuvchi o'yini yoki nazorat ishi (n-). */
+export const vazifaUrl = gid => ({ 'u-': '/u/', 'n-': '/nazorat/' })[String(gid).slice(0, 2)]?.concat(gid.slice(2)) || '/oyin/' + gid;
 const ochiqmi = r => (r.tasks || []).some(t => t.open && t.best == null);
 
 export default async function dosye({ p }) {
   if (!kirganmi()) return { title: 'Dosyelarim', node: h('div.sahifa', sarlavha({ yol: YOL, nom: 'Dosyelarim' }), kirishKerak('Dosyelaringiz')) };
   if (p.id && p.bolim === 'xulosa') return xulosa(p.id);
+  if (p.id && p.bolim === 'xato') return xatolar(p.id);
   const r = await api('web.dosye.my', { token: S.token });
   if (r.err) return { title: 'Dosyelarim', node: h('div.sahifa', sarlavha({ yol: YOL, nom: 'Dosyelarim' }), xato(r.err)) };
   const runs = r.runs || [];
@@ -75,7 +77,7 @@ function bitta(x) {
           : h('p.kichik', 'Bu darsga vazifa berilmagan.'),
       ),
       blok('Dars bosqichlari', { id: 'ds-b' }, h('ol.nt-qoida', bosqich.map(s => h('li', h('p', h('strong', s.name), ' · ', TURLAR[s.t]?.[0] || s.t))))),
-      h('div.imt-ball__amal', tugma('Dars xulosasi', { href: '/dosye/' + x.id + '/xulosa' }), tugma('Xatolarim ustida ishlash', { tur: 'oq', href: '/mashq/xatolar' })),
+      h('div.imt-ball__amal', tugma('Dars xulosasi', { href: '/dosye/' + x.id + '/xulosa' }), tugma('Xatolarim ustida ishlash', { tur: 'oq', href: '/dosye/' + x.id + '/xato' })),
     ),
   };
 }
@@ -103,7 +105,33 @@ async function xulosa(id) {
         ].map(([a, b]) => h('div.karta', h('strong', String(a)), h('span', b))),
       ),
       (R.hard || []).length ? h('section.karta.imt-tahlil-blok', h('h2.h3', 'Sinf uchun eng qiyin savollar'), h('ol.nt-qoida', R.hard.map(q => h('li', h('p', q))))) : null,
-      h('div.imt-ball__amal', tugma('Xatolarim ustida ishlash', { href: '/mashq/xatolar' }), tugma('Uyga vazifa', { tur: 'oq', href: '/dosye/' + id })),
+      h('div.imt-ball__amal', tugma('Xatolarim ustida ishlash', { href: R.xn == null || R.xn ? '/dosye/' + id + '/xato' : '/mashq/xatolar' }), tugma('Uyga vazifa', { tur: 'oq', href: '/dosye/' + id })),
     ),
   };
+}
+
+/** 16.12: shu darsdagi o'z xatolari — to'g'ri javobi bilan ro'yxat va qayta o'ynash */
+async function xatolar(id) {
+  const r = await api('web.dosye.run', { token: S.token, id, xato: 1 });
+  const nom = 'Xatolarim';
+  const yol = [...YOL, { nom: 'Dosyelarim', url: '/dosye' }, ...(r.run ? [{ nom: r.run.nm, url: '/dosye/' + id }] : [])];
+  if (r.err) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), xato(r.err)) };
+  const L = r.xato || [];
+  if (!L.length) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), bosh({ ikonka: 'tasdiq', nom: 'Bu darsda xato yo‘q', matn: 'Boshqa darslardagi xatolaringizni ham takrorlashingiz mumkin.', amal: tugma('Barcha xatolarim', { href: '/mashq/xatolar' }) })) };
+  const T = L.filter(q => q.o);
+  const ildiz = h(
+    'div.sahifa',
+    sarlavha({ yol, nom, izoh: r.run.nm }),
+    T.length
+      ? h(
+          'div.imt-ball__amal',
+          tugma('Qayta o‘ynash', {
+            ikonka: 'strelka',
+            onclick: () => o_ynat(ildiz, { m: { nom: r.run.nm, fan: 'u', id }, MAV: new Map(), zanjir: ['quiz'], D: { q: T, p: [], t: [], w: [], o: [], i: {} }, son: { quiz: T.length }, chiqish: '/dosye/' + id + '/xato', natijada: () => {} }),
+          }),
+        )
+      : null,
+    h('section.karta.imt-tahlil-blok', h('ol.nt-qoida', L.map(q => h('li', h('p', h('strong', q.q)), h('p', q.o ? q.o[q.c] : q.j), q.e ? h('p.kichik', q.e) : null)))),
+  );
+  return { title: nom, node: ildiz };
 }

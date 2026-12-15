@@ -371,7 +371,7 @@ async function runRows(S, tg, codes) {
       {
         const n = str(p.n, 60) || 'Talaba',
           a = {};
-        for (const x of SR) if (x?.a[pid]) [...x.a[pid]].forEach((v, i) => (a[x.bosh + i] = v));
+        for (const x of SR) for (const [i, v] of [...(x?.a[pid] || '')].entries()) a[x.bosh + i] = v;
         const f = (p.f0 || 0) + (p.f || 0); // boshqa oynaga o'tishlar
         rows.push({ tg: p.tg || 0, n, ok: bl.reduce((a, x) => a + x.ok, 0), tot, s: p.s || 0, bl, a, f });
         for (const q of [...(p.xq || []), ...(tot1 ? xatolar(R, p) : [])]) {

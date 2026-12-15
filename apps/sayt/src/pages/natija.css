@@ -1,0 +1,176 @@
+/* 16.12: natija jadvali, vazifa berish, nazorat kuzatuvi va chop etiladigan varaqa */
+.nt-jadval {
+  overflow-x: auto;
+  margin: 0 calc(-1 * var(--s2));
+}
+.nt-jadval th,
+.nt-jadval td {
+  text-align: center;
+  padding: 8px 4px;
+  min-width: 30px;
+}
+.nt-jadval th:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  text-align: left;
+  min-width: 130px;
+  max-width: 190px;
+  padding-left: var(--s2);
+  background: var(--yuza);
+  color: var(--matn);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.nt-jadval tbody th {
+  border-top: 1px solid var(--chiziq);
+}
+.nt-b {
+  font-weight: 700;
+  color: var(--matn-3);
+}
+.nt-b--1 {
+  color: var(--ok);
+}
+.nt-b--0 {
+  color: var(--xato, #c62828);
+}
+.nt-qiyin {
+  display: grid;
+  gap: var(--s3);
+  margin: var(--s3) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.nt-qiyin li {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: var(--s3);
+}
+.nt-qiyin li > strong {
+  font-size: 20px;
+  color: var(--xato, #c62828);
+}
+.nt-qiyin p {
+  margin: 0;
+}
+.vb-forma {
+  display: grid;
+  gap: var(--s4);
+  max-width: 640px;
+}
+.vb-ikki {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: var(--s3);
+}
+.vb-forma .imt-ogoh:empty {
+  display: none;
+}
+.vb-forma [hidden],
+.imt-soat[hidden] {
+  display: none;
+}
+.nz-kuzatuv {
+  width: 100%;
+  text-align: left;
+}
+
+.vq-bet {
+  max-width: 800px;
+  padding: var(--s5);
+  margin-bottom: var(--s4);
+  border-radius: var(--r-sm);
+  background: #fff;
+  color: #111;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.vq-bet h1 {
+  margin: 0 0 var(--s3);
+  font-size: 22px;
+  color: #111;
+}
+.vq-kim {
+  display: grid;
+  grid-template-columns: 3fr 1.3fr 1.3fr;
+  gap: var(--s3);
+  margin-bottom: var(--s4);
+}
+.vq-kim span {
+  border-bottom: 1px solid #111;
+  padding-bottom: 2px;
+}
+.vq-savol {
+  margin: 0;
+  padding-left: 28px;
+}
+.vq-savol > li {
+  margin-bottom: 14px;
+  break-inside: avoid;
+}
+.vq-savol p {
+  margin: 0 0 4px;
+  font-weight: 600;
+}
+.vq-v {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.vq-chiziq {
+  height: 34px;
+  border-bottom: 1px solid #777;
+}
+@media (max-width: 600px) {
+  .vq-v,
+  .vq-kim {
+    grid-template-columns: 1fr;
+  }
+}
+@media print {
+  @page {
+    margin: 14mm;
+  }
+  body:has(.vq) * {
+    visibility: hidden;
+  }
+  body:has(.vq) :is(.yuqori, .panel, .tablar, .murojaat, .futer),
+  .vq > :not(.vq-bet) {
+    display: none !important;
+  }
+  body:has(.vq) :is(.vq-bet, .vq-bet *) {
+    visibility: visible;
+  }
+  html:has(.vq),
+  html:has(.vq) :is(body, .sahna, .asosiy, .sahifa) {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: none !important;
+    min-height: 0 !important;
+    background: #fff !important;
+  }
+  .vq-bet {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    font-size: 11.5pt;
+  }
+  .vq-v {
+    grid-template-columns: 1fr 1fr;
+  }
+  .vq-kim {
+    grid-template-columns: 3fr 1.3fr 1.3fr;
+  }
+  .vq-kalit {
+    break-before: page;
+  }
+  .vq-kalit ol {
+    columns: 2;
+  }
+}
