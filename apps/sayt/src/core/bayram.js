@@ -96,8 +96,8 @@ function qorBoshla() {
     H = innerHeight;
     cv.width = W * D;
     cv.height = H * D;
-    const k = Math.round(Math.min(sekin ? 12 : 26, (W * H) / (sekin ? 60000 : 38000))); // kristallar
-    const n = k + Math.round(k * 0.8); // + mayda zarralar
+    const k = Math.round(Math.min(sekin ? 10 : 18, (W * H) / (sekin ? 70000 : 50000))); // kristallar (Q2: jami 20-30 ta)
+    const n = k + Math.round(k * 0.6); // + mayda zarralar
     while (P.length < n) P.push(zarra(true, P.length < k));
     P.length = n;
   };
@@ -112,6 +112,19 @@ function qorBoshla() {
   const ket = () => (mx = my = -999);
   addEventListener('pointermove', harakat, { passive: true });
   addEventListener('pointerleave', ket);
+  // Q4 (15.12): bo'sh joyni bosganda qor portlashi (tugma, havola, maydonlarda emas)
+  let B = [];
+  const portla = e => {
+    if (e.button > 0 || e.target.closest?.('a,button,input,textarea,select,label,[role=button],[contenteditable],[onclick],.btn')) return;
+    for (let i = 0; i < 12; i++) {
+      const bur = (i / 12) * 6.283 + Math.random() * 0.4,
+        tez = 2 + Math.random() * 3.5,
+        kr = i % 2 === 0;
+      B.push({ kr, s: kr ? 9 + Math.random() * 9 : 1.4 + Math.random() * 1.6, x: e.clientX, y: e.clientY, vx: Math.cos(bur) * tez, vy: Math.sin(bur) * tez - 1.5, b: Math.random() * 6.28, t: (Math.random() * 5) | 0, h: 1 });
+    }
+    if (B.length > 120) B = B.slice(-120);
+  };
+  addEventListener('pointerdown', portla, { passive: true });
   let id = 0;
   const qadam = () => {
     id = requestAnimationFrame(qadam);
@@ -147,18 +160,36 @@ function qorBoshla() {
         c.drawImage(sp, -p.s / 2, -p.s / 2, p.s, p.s);
         c.setTransform(D, 0, 0, D, 0, 0);
       } else {
-        c.fillStyle = qora ? '#ffffff' : '#ffffff';
-        c.shadowColor = qora ? 'transparent' : 'rgba(70,120,190,.55)';
-        c.shadowBlur = qora ? 0 : 3;
+        c.fillStyle = qora ? '#ffffff' : '#a8d0f5';
         c.beginPath();
         c.arc(p.x, p.y, p.s, 0, 6.283);
         c.fill();
-        c.shadowBlur = 0;
       }
     }
+    // portlash zarralari: tarqaladi, sekinlashib tushadi va so'nadi
+    for (const p of B) {
+      p.vx *= 0.95;
+      p.vy = p.vy * 0.95 + 0.06;
+      p.x += p.vx;
+      p.y += p.vy;
+      p.b += 0.05;
+      p.h -= 0.012;
+      c.globalAlpha = Math.max(0, p.h);
+      if (p.kr) {
+        c.setTransform(D * Math.cos(p.b), D * Math.sin(p.b), -D * Math.sin(p.b), D * Math.cos(p.b), p.x * D, p.y * D);
+        c.drawImage(S[p.t], -p.s / 2, -p.s / 2, p.s, p.s);
+        c.setTransform(D, 0, 0, D, 0, 0);
+      } else {
+        c.fillStyle = qora ? '#ffffff' : '#a8d0f5';
+        c.beginPath();
+        c.arc(p.x, p.y, p.s, 0, 6.283);
+        c.fill();
+      }
+    }
+    if (B.length && B[0].h <= 0) B = B.filter(p => p.h > 0);
   };
   qadam();
-  qor = () => (cancelAnimationFrame(id), removeEventListener('resize', olcha), removeEventListener('pointermove', harakat), removeEventListener('pointerleave', ket), cv.remove());
+  qor = () => (cancelAnimationFrame(id), removeEventListener('resize', olcha), removeEventListener('pointermove', harakat), removeEventListener('pointerleave', ket), removeEventListener('pointerdown', portla), cv.remove());
 }
 /** 6 qirrali qor kristali (5 xil shakl) — 128px offscreen canvas. qora=true: qorong'i fon (soyasiz). */
 function kristall(n, qora) {
@@ -212,9 +243,10 @@ function kristall(n, qora) {
   if (qora) {
     c.shadowColor = 'rgba(255,255,255,.8)';
     c.shadowBlur = 8;
-  } else shakl('rgba(78,132,205,.9)', qalin + 5);
-  shakl('#ffffff', qalin);
-  c.strokeStyle = c.fillStyle = '#ffffff';
+  } else shakl('rgba(74,134,204,.55)', qalin + 2.5);
+  // Q3 (15.12): oq fonda qor och ko'k; qorong'i fonda oq
+  const rang = qora ? '#ffffff' : '#a8d0f5';
+  shakl(rang, qalin);
   // markaz: olti burchak (1 va 3-tur) yoki doira — avval ko'k kontur, ustidan oq
   const markaz = (rang, q) => {
     c.strokeStyle = c.fillStyle = rang;
@@ -229,8 +261,8 @@ function kristall(n, qora) {
       c.fill();
     }
   };
-  if (!qora) markaz('rgba(78,132,205,.9)', 5);
-  markaz('#ffffff', 0);
+  if (!qora) markaz('rgba(74,134,204,.55)', 2.5);
+  markaz(rang, 0);
   return cv;
 }
 function qorTuxtat() {
