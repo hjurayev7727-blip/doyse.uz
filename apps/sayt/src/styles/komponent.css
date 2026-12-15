@@ -1689,3 +1689,11 @@ dialog.kod-oyna::backdrop { background: rgba(16, 24, 40, 0.45); }
 @keyframes qadam-kir { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
 @media (max-width: 719px) { .uch-qadam__r { grid-template-columns: 1fr; } .qadam { display: grid; grid-template-columns: 120px 1fr; align-items: center; padding: 0; } .qadam__rasm { aspect-ratio: 4/3; grid-row: span 2; } .qadam strong { padding: 10px 12px 0; } .qadam p { padding: 0 12px 10px; } }
 @media (prefers-reduced-motion: reduce) { .qadam { animation: none; transition: none } }
+
+/* 15.12: «Ulashish» — sarlavha yonidagi tugma va oyna */
+.ulash-tug { flex: none; justify-self: start; }
+.ulash { width: min(92vw, 420px); padding: 18px; border: 0; border-radius: var(--r); background: var(--yuza, #fff); color: var(--matn); }
+.ulash[open] { display: grid; gap: 14px; }
+.ulash::backdrop { background: rgba(0, 0, 0, .45); }
+.ulash__bosh { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.ulash__amal { display: grid; gap: 10px; }

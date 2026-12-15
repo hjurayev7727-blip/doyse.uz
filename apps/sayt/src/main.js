@@ -16,7 +16,9 @@ import { tekshiruvUrnat } from './core/tekshiruv.js';
 import { h, mount } from './core/dom.js';
 import { yol, boshla, bor } from './core/router.js';
 import { S, kuzat, jimKuzat, yuklash, tayyorKut } from './core/sessiya.js';
-import { tgBoshlash, orqagaTugma } from './core/tg.js';
+import { tgBoshlash, orqagaTugma, startParam } from './core/tg.js';
+import { QISQA, startYoli, ulashYoli } from './core/havola.js';
+import { ulashish } from './ui/ulashish.js';
 import { ota, zanjir, nomEsla } from './core/orqaga.js';
 import { qobiqYasash, qobiqYangila, foydalanuvchi } from './ui/qobiq.js';
 import { xato, skelet } from './ui/komponent.js';
@@ -90,6 +92,9 @@ yol('/chat/:room?', () => import('./pages/chat.js'));
 yol('/hammasi', () => import('./pages/hammasi.js'));
 yol('/bayram', () => import('./pages/bayram.js')); // Y17 (15.12): Yangi yil marafoni
 const qayt = url => () => Promise.resolve({ default: c => (bor(typeof url === 'function' ? url(c) : url, { almashtir: true }), { node: h('div') }) });
+// 15.12: qisqa havolalar (core/havola.js) — haqiqiy sahifaga o'tadi
+for (const [q, y] of Object.entries(QISQA)) yol(q, qayt(y));
+yol('/qonun/:id', qayt(c => '/sertifikat/qonun?id=' + encodeURIComponent(c.p.id)));
 yol('/profil/:bolim?', qayt(c => (c.p.bolim ? '/kabinet/natijalar?t=' + c.p.bolim : '/kabinet')));
 yol('/kabinet/:bolim?', () => import('./pages/kabinet.js'));
 yol('/coin/:bolim?', () => import('./pages/coin.js'));
@@ -154,6 +159,13 @@ async function chiz(r) {
     const z = ota(r.path) && !r.y?.toliq && !document.documentElement.classList.contains('toliq-ekran') && !node.querySelector?.('.nonyol, .bb__yol') ? zanjir(r.path) : [];
     if (z.length && node.prepend)
       node.prepend(h('nav.nonyol.nonyol--umumiy', { 'aria-label': "Sahifa yo'li" }, h('ol', ...z.map(y => h('li', h('a', { href: y.url }, y.nom))), title && h('li', h('span', { 'aria-current': 'page' }, title)))));
+    // 15.12 (Sultan): «Ulashish» har test, o'yin va dars sahifasida — bitta joydan qo'yiladi
+    const ulash = title && ulashYoli(r.path, r.query);
+    if (ulash) {
+      const q = node.querySelector?.('.sarlavha__qator');
+      if (q) q.append(ulashish(title, ulash));
+      else node.querySelector?.('h1')?.after(ulashish(title, ulash));
+    }
     // K13 (12.12, Sultan): faol tab nomi ko'rinib turibdi — tab ichidagi bir xil sarlavha takrorlanmaydi
     const faolTab = node.querySelector?.('.ichki-tab a.faol')?.textContent.trim().toLowerCase();
     if (faolTab) for (const s of node.querySelectorAll('h2')) { const t = s.textContent.trim().toLowerCase(); if (t === faolTab || t.startsWith(faolTab + ' ')) s.hidden = true; }
@@ -195,10 +207,20 @@ async function chiz(r) {
   }
 }
 
+/** t.me/doyse_uz_bot?startapp=<sahifa> — mos sahifa. Bir marta: ilova yangilanganda foydalanuvchi turgan joyida qoladi. */
+function startOch() {
+  const sp = startParam();
+  const y = location.pathname === '/' && startYoli(sp);
+  if (!y || sessionStorage.getItem('dy_start') === sp) return;
+  sessionStorage.setItem('dy_start', sp);
+  history.replaceState(null, '', y);
+}
+
 async function ishga() {
   const tema = localStorage.getItem('dy_tema');
   if (tema === 'kun' || tema === 'tun') document.documentElement.dataset.tema = tema;
   await tgBoshlash();
+  startOch();
   asosiy = qobiqYasash(document.getElementById('app'));
   bayramYukla(); // Y1-Y2 (15.12): Yangi yil mavsumi — butun sayt va mini app
   harakatlar(asosiy);

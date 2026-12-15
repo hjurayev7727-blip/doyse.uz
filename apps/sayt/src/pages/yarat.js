@@ -10,6 +10,7 @@ import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, tugma, xato } from '../ui/komponent.js';
+import { tgUlash } from '../ui/ulashish.js';
 import { ikon } from '../ui/ikon.js';
 
 const YOL = [
@@ -211,7 +212,7 @@ function forma(G) {
         h(
           'div.imt-ball__amal',
           tugma('Nusxalash', { tur: 'oq', kichik: true, onclick: () => navigator.clipboard?.writeText(url) }),
-          tugma('Telegramda ulashish', { tur: 'oq', kichik: true, href: 'https://t.me/share/url?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(G.title) }),
+          tugma('Telegramda ulashish', { tur: 'oq', kichik: true, href: tgUlash(url, G.title) }),
           tugma("O'ynab ko'rish", { kichik: true, href: '/u/' + r.id }),
           tugma('Ishlarim', { tur: 'oq', kichik: true, href: '/studiya?tab=mening' }),
         ),

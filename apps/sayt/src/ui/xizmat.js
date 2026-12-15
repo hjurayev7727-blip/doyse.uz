@@ -1,12 +1,12 @@
 // Tanishtiruv sahifasi (M7, N9): test/mashq/o'yin oldidan — nima o'rganasiz, savollar soni, vaqt, oxirgi natijangiz, Boshlash.
-// Sevimlilar va ulashish tugmalari yo'q (M7). Ichida ochiladigan ma'lumot bloklari.
+// Sevimlilar yo'q (M7); «Ulashish» — sarlavhada, umumiy (main.js, 15.12). Ichida ochiladigan ma'lumot bloklari.
 import { h, son } from '../core/dom.js';
 import { kirganmi } from '../core/sessiya.js';
 import { songgiQosh } from '../core/malumot.js';
-import { sarlavha, tugma } from './komponent.js';
+import { sarlavha, tugma, kirishUrl } from './komponent.js';
 import { ikon } from './ikon.js';
 
-export function xizmatSahifa({ yol, nom, tavsif, rasm, ikonka = 'yana', vaqt, savollar, natija, soni, reyting, boshlash, bajarildi, bloklar = [], url = location.pathname, kirishShart = true }) {
+export function xizmatSahifa({ yol, nom, tavsif, rasm, ikonka = 'yana', vaqt, savollar, natija, soni, reyting, boshlash, bajarildi, bloklar = [], url = location.pathname + location.search, kirishShart = true }) {
   songgiQosh({ nom, url, ikonka });
   return h(
     'div.sahifa.xizmat',
@@ -31,7 +31,7 @@ export function xizmatSahifa({ yol, nom, tavsif, rasm, ikonka = 'yana', vaqt, sa
           bajarildi && kirganmi()
             ? [h('span.xizmat__bajarildi', ikon('tasdiq', { o: 18 }), 'Bajarildi' + (bajarildi.izoh ? ' · ' + bajarildi.izoh : '')), bajarildi.korish && tugma('Ko‘rib chiqish', { href: bajarildi.korish, tur: 'oq' })]
             : kirishShart && !kirganmi()
-            ? tugma('Kirish va boshlash', { href: '/kirish?qayt=' + encodeURIComponent(url), ikonka: 'strelka' })
+            ? tugma('Boshlash', { href: kirishUrl(url), ikonka: 'strelka' })
             : typeof boshlash === 'string'
               ? tugma('Boshlash', { href: boshlash, ikonka: 'strelka' })
               : tugma('Boshlash', { onclick: boshlash, ikonka: 'strelka' }),

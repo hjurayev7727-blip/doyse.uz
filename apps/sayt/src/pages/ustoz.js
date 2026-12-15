@@ -10,6 +10,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { fanlar } from '../core/malumot.js';
 import { sarlavha, blok, bosh, tugma, qator, xato, kirishKerak } from '../ui/komponent.js';
+import { tgUlash } from '../ui/ulashish.js';
 import { ikon } from '../ui/ikon.js';
 import { ushlab } from '../core/harakat.js';
 
@@ -183,7 +184,7 @@ const BOLIM = {
             }
           },
         }),
-        tugma('Telegramda yuborish', { tur: 'oq', href: 'https://t.me/share/url?url=' + encodeURIComponent(havola(c.kod)) + '&text=' + encodeURIComponent(c.nom + ' guruhiga qo‘shiling') }),
+        tugma('Telegramda yuborish', { tur: 'oq', href: tgUlash(havola(c.kod), c.nom + ' guruhiga qo‘shiling') }),
         nusxa,
       ),
     );

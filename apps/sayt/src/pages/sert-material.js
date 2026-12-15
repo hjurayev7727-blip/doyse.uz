@@ -13,7 +13,7 @@ import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sertUy } from '../core/malumot.js';
-import { sarlavha, blok, qator, bosh, tugma, kirishKerak, xato } from '../ui/komponent.js';
+import { sarlavha, blok, qator, bosh, tugma, kirishKerak, kirishUrl, xato } from '../ui/komponent.js';
 import { DARSLIKLAR, QONUN_NOTES, GIPER } from './sertifikat.js';
 
 const YOL = [{ nom: 'Sertifikat', url: '/sertifikat' }];
@@ -73,7 +73,7 @@ function konspekt(m, { nom = 'Konspekt' } = {}) {
           'div.karta.sert-qulf',
           h('strong', 'Davomi Premium’da'),
           h('p.kichik', 'Premium’da: barcha konspektlar, 28 ta variant va GIPER dasturi.'),
-          kirganmi() ? tugma('Premium olish', { href: '/tariflar' }) : tugma('Kirish', { href: '/kirish?qayt=' + encodeURIComponent(location.pathname + location.search) }),
+          kirganmi() ? tugma('Premium olish', { href: '/tariflar' }) : tugma('Kirish', { href: kirishUrl() }),
         ),
     );
   });
@@ -107,7 +107,7 @@ async function dars(m) {
     keyin = d.darslar[i + 1];
   const xabar = h('p.kichik');
   const mashq = async e => {
-    if (!kirganmi()) return bor('/kirish?qayt=' + encodeURIComponent(location.pathname));
+    if (!kirganmi()) return bor(kirishUrl());
     e.currentTarget.disabled = true;
     const r = await api('web.aplus', { token: S.token, x: 'mashq.start', slug: x.s });
     if (r?.ok && r.id) return bor('/dars/urinish/' + r.id + '?d=' + encodeURIComponent(m));

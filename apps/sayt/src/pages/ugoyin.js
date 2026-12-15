@@ -4,7 +4,7 @@ import './imtihon.css';
 import { h, mount } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
-import { sarlavha, bosh, tugma, kirishKerak } from '../ui/komponent.js';
+import { sarlavha, bosh, tugma, kirishKerak, kirganda } from '../ui/komponent.js';
 import { o_ynat } from './oyin.js';
 
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
@@ -48,7 +48,8 @@ export default async function ugOyin({ p }) {
   const id = String(p.id || '').replace(/[^a-z0-9]/gi, '');
   const g = await api('ug.get', { id });
   if (g.err) return { title: "O'yin", node: h('div.sahifa', sarlavha({ yol: YOL, nom: "O'yin topilmadi" }), bosh({ ikonka: 'oyinlar', nom: "O'yin topilmadi", matn: "Havola eskirgan yoki o'yin o'chirilgan.", amal: tugma("O'yinlar", { href: '/oyinlar' }) })) };
-  if (!kirganmi()) return { title: g.title, node: h('div.sahifa', sarlavha({ yol: YOL, nom: g.title }), kirishKerak("O'ynash")) };
+  // 15.12 (Sultan): mehmon avval o'yin sahifasini ko'radi, kirish — «Boshlash» bosilganda
+  if (g.type === 'omad' && !kirganmi()) return { title: g.title, node: h('div.sahifa', sarlavha({ yol: YOL, nom: g.title }), kirishKerak("O'ynash")) };
   if (g.type === 'omad') return { title: g.title, node: omad(g) };
   const ildiz = h('div.sahifa.oy-sozlash');
   const top = (g.top || []).length
@@ -57,7 +58,7 @@ export default async function ugOyin({ p }) {
   mount(
     ildiz,
     sarlavha({ yol: YOL, nom: g.title, izoh: [g.by && 'Muallif: ' + g.by, (g.items || g.pairs || []).length + ' ta savol'].filter(Boolean).join(' · ') }),
-    h('section.karta.ug-bosh', h('p', "Do'stingiz yaratgan o'yin. Tayyor bo'lsangiz boshlang."), h('div.imt-ball__amal', tugma('Boshlash', { ikonka: 'strelka', onclick: () => boshla(ildiz, g) }), g.st === 'ok' ? tugma('Nusxa olib tahrirlash', { tur: 'oq', ikonka: 'qalam', href: '/studiya/yarat?nusxa=' + g.gid }) : null)),
+    h('section.karta.ug-bosh', h('p', "Do'stingiz yaratgan o'yin. Tayyor bo'lsangiz boshlang."), h('div.imt-ball__amal', tugma('Boshlash', { ikonka: 'strelka', onclick: kirganda(() => boshla(ildiz, g)) }), g.st === 'ok' ? tugma('Nusxa olib tahrirlash', { tur: 'oq', ikonka: 'qalam', href: '/studiya/yarat?nusxa=' + g.gid }) : null)),
     top,
   );
   return { title: g.title, node: ildiz };
