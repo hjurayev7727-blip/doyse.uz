@@ -6,7 +6,7 @@ on:
 jobs:
   build-test:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25   # 16.12: smoke-test qo'shildi (avval 15)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -18,3 +18,18 @@ jobs:
       - run: npm run stil
       # build: saytni yig'adi; test: serversiz testlar (e2e port talab qiladi — deploy darvozasida yuradi)
       - run: npx turbo run build test
+      # P8 (16.12, Sultan): yig'ilgan sayt haqiqiy brauzerda ochib ko'riladi (marshrutlar, havolalar, o'yinlar). Yiqilsa deploy.yml dagi prod yurmaydi.
+      - name: Chromium versiyasi
+        id: pw
+        run: echo "v=$(node -p "require('playwright-core/package.json').version")" >> "$GITHUB_OUTPUT"
+      - name: Chromium keshi
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ steps.pw.outputs.v }}-shell
+      # brauzer keshda bo'lsa qayta yuklanmaydi; tizim kutubxonalari (--with-deps) har runner'da kerak
+      - name: Chromium o'rnatish
+        run: npx playwright install --with-deps --only-shell chromium
+      - name: Smoke-test (sayt brauzerda)
+        run: npm run smoke -w @doyse/sayt
+        timeout-minutes: 10
