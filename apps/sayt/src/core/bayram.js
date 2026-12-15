@@ -81,45 +81,157 @@ function qorBoshla() {
   document.body.append(cv);
   const c = cv.getContext('2d');
   const sekin = (navigator.hardwareConcurrency || 4) <= 2 || navigator.connection?.saveData;
+  // 15.12 (Sultan: «qor suvga o'xshaydi»): nuqta emas — haqiqiy 6 qirrali kristallar (oldindan chizilgan spritelar) + mayda yaltiroq zarralar.
+  const SPR = [0, 1, 2, 3, 4].map(n => kristall(n, false));
+  const SPRQ = [0, 1, 2, 3, 4].map(n => kristall(n, true));
   let W = 0,
     H = 0,
     D = 1,
-    P = [];
+    P = [],
+    mx = -999,
+    my = -999;
   const olcha = () => {
     D = Math.min(2, devicePixelRatio || 1);
     W = innerWidth;
     H = innerHeight;
     cv.width = W * D;
     cv.height = H * D;
-    const n = Math.round(Math.min(sekin ? 28 : 90, (W * H) / (sekin ? 40000 : 16000)));
-    while (P.length < n) P.push(zarra(true));
+    const k = Math.round(Math.min(sekin ? 12 : 26, (W * H) / (sekin ? 60000 : 38000))); // kristallar
+    const n = k + Math.round(k * 0.8); // + mayda zarralar
+    while (P.length < n) P.push(zarra(true, P.length < k));
     P.length = n;
   };
-  const zarra = boshi => ({ x: Math.random() * W, y: boshi ? Math.random() * H : -10, r: 1.2 + Math.random() * 2.6, v: 0.35 + Math.random() * 0.9, f: Math.random() * 6.28, a: 0.45 + Math.random() * 0.45 });
+  const zarra = (boshi, kr = Math.random() < 0.55) => {
+    const s = kr ? 14 + Math.random() * 20 : 1.2 + Math.random() * 1.8;
+    return { kr, s, x: Math.random() * W, y: boshi ? Math.random() * H : -s - 4, v: kr ? 0.3 + s / 60 + Math.random() * 0.25 : 0.25 + Math.random() * 0.5, f: Math.random() * 6.28, b: Math.random() * 6.28, w: (Math.random() - 0.5) * 0.012, t: (Math.random() * 5) | 0, a: kr ? 0.75 + Math.random() * 0.25 : 0.5 + Math.random() * 0.4, dx: 0, dy: 0 };
+  };
   olcha();
   addEventListener('resize', olcha);
+  // Q4: sichqoncha/barmoq yaqinidagi qor chetga uchadi (bosishlarga xalaqit bermaydi — canvas pointer-events: none)
+  const harakat = e => ((mx = e.clientX), (my = e.clientY));
+  const ket = () => (mx = my = -999);
+  addEventListener('pointermove', harakat, { passive: true });
+  addEventListener('pointerleave', ket);
   let id = 0;
   const qadam = () => {
     id = requestAnimationFrame(qadam);
     if (document.hidden) return;
     c.setTransform(D, 0, 0, D, 0, 0);
     c.clearRect(0, 0, W, H);
-    // qorong'i fonda oq, och fonda och-ko'k (oq sahifada ham ko'rinadi)
-    const qora = document.documentElement.dataset.tema === 'tun' || document.querySelector('.jl-doska.dt-qorongi, .jl.dt-qorongi, .dt-yangiyil');
-    c.fillStyle = qora ? '#ffffff' : '#9cc3e8';
+    // qorong'i fonda oq; oq sahifada oq parcha + ko'kish soya (sprite ichida)
+    const qora = document.documentElement.dataset.tema === 'tun' || document.querySelector('.jl-doska.dt-qorongi, .jl.dt-qorongi');
+    const S = qora ? SPRQ : SPR;
     for (const p of P) {
       p.y += p.v;
-      p.f += 0.012;
-      p.x += Math.sin(p.f) * 0.35;
-      if (p.y > H + 6) Object.assign(p, zarra(false));
+      p.f += 0.01;
+      p.b += p.w;
+      p.x += Math.sin(p.f) * 0.4;
+      const ax = p.x - mx,
+        ay = p.y - my,
+        m2 = ax * ax + ay * ay;
+      if (m2 < 9000) {
+        const kuch = (1 - m2 / 9000) * 2.2,
+          m = Math.sqrt(m2) || 1;
+        p.dx += (ax / m) * kuch;
+        p.dy += (ay / m) * kuch;
+      }
+      p.dx *= 0.92;
+      p.dy *= 0.92;
+      p.x += p.dx;
+      p.y += p.dy;
+      if (p.y > H + 30 || p.x < -40 || p.x > W + 40) Object.assign(p, zarra(false, p.kr));
       c.globalAlpha = p.a;
-      c.beginPath();
-      c.arc(p.x, p.y, p.r, 0, 6.283);
-      c.fill();
+      if (p.kr) {
+        const sp = S[p.t];
+        c.setTransform(D * Math.cos(p.b), D * Math.sin(p.b), -D * Math.sin(p.b), D * Math.cos(p.b), p.x * D, p.y * D);
+        c.drawImage(sp, -p.s / 2, -p.s / 2, p.s, p.s);
+        c.setTransform(D, 0, 0, D, 0, 0);
+      } else {
+        c.fillStyle = qora ? '#ffffff' : '#ffffff';
+        c.shadowColor = qora ? 'transparent' : 'rgba(70,120,190,.55)';
+        c.shadowBlur = qora ? 0 : 3;
+        c.beginPath();
+        c.arc(p.x, p.y, p.s, 0, 6.283);
+        c.fill();
+        c.shadowBlur = 0;
+      }
     }
   };
   qadam();
-  qor = () => (cancelAnimationFrame(id), removeEventListener('resize', olcha), cv.remove());
+  qor = () => (cancelAnimationFrame(id), removeEventListener('resize', olcha), removeEventListener('pointermove', harakat), removeEventListener('pointerleave', ket), cv.remove());
+}
+/** 6 qirrali qor kristali (5 xil shakl) — 128px offscreen canvas. qora=true: qorong'i fon (soyasiz). */
+function kristall(n, qora) {
+  const R = 128,
+    cv = document.createElement('canvas');
+  cv.width = cv.height = R;
+  const c = cv.getContext('2d');
+  c.translate(R / 2, R / 2);
+  c.lineCap = 'round';
+  c.lineJoin = 'round';
+  const L = 52; // shox uzunligi
+  const qalin = [7, 5.5, 6, 5, 6.5][n];
+  // har tur: shox bo'ylab yon shoxchalar [joy (0..1), uzunlik, burchak]
+  const SH = [
+    [[0.35, 14, 0.9], [0.62, 12, 0.9], [0.84, 7, 0.9]],
+    [[0.45, 20, 1.05], [0.75, 10, 1.05]],
+    [[0.3, 10, 0.75], [0.52, 16, 0.75], [0.74, 11, 0.75], [0.9, 5, 0.75]],
+    [[0.55, 22, 0.6]],
+    [[0.25, 8, 1.2], [0.5, 14, 0.95], [0.72, 10, 0.95]],
+  ][n];
+  const shakl = (rang, q) => {
+    c.strokeStyle = c.fillStyle = rang;
+    for (let i = 0; i < 6; i++) {
+      c.save();
+      c.rotate((i * Math.PI) / 3);
+      c.lineWidth = q;
+      c.beginPath();
+      c.moveTo(0, 0);
+      c.lineTo(0, -L);
+      for (const [j, u, b] of SH) {
+        c.moveTo(0, -L * j);
+        c.lineTo(Math.sin(b) * u, -L * j - Math.cos(b) * u);
+        c.moveTo(0, -L * j);
+        c.lineTo(-Math.sin(b) * u, -L * j - Math.cos(b) * u);
+      }
+      c.stroke();
+      if (n === 3 || n === 4) {
+        c.beginPath();
+        c.moveTo(0, -L - 5);
+        c.lineTo(4, -L + 2);
+        c.lineTo(0, -L + 8);
+        c.lineTo(-4, -L + 2);
+        c.closePath();
+        c.fill();
+        c.stroke();
+      }
+      c.restore();
+    }
+  };
+  // oq fonda: ko'kish kontur (pastki qatlam) + oq kristall; qorong'ida faqat oq + yengil nur
+  if (qora) {
+    c.shadowColor = 'rgba(255,255,255,.8)';
+    c.shadowBlur = 8;
+  } else shakl('rgba(78,132,205,.9)', qalin + 5);
+  shakl('#ffffff', qalin);
+  c.strokeStyle = c.fillStyle = '#ffffff';
+  // markaz: olti burchak (1 va 3-tur) yoki doira — avval ko'k kontur, ustidan oq
+  const markaz = (rang, q) => {
+    c.strokeStyle = c.fillStyle = rang;
+    c.beginPath();
+    if (n === 1 || n === 3) {
+      for (let i = 0; i < 6; i++) c.lineTo(Math.cos((i * Math.PI) / 3) * 12, Math.sin((i * Math.PI) / 3) * 12);
+      c.closePath();
+      c.lineWidth = 4 + q;
+      c.stroke();
+    } else {
+      c.arc(0, 0, qalin * 0.9 + q / 2, 0, 6.283);
+      c.fill();
+    }
+  };
+  if (!qora) markaz('rgba(78,132,205,.9)', 5);
+  markaz('#ffffff', 0);
+  return cv;
 }
 function qorTuxtat() {
   qor?.();

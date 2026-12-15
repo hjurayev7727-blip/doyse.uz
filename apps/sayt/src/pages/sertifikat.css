@@ -534,12 +534,19 @@ button.qator.qonun--yoq { width: 100%; text-align: left; font: inherit; color: i
   background: var(--fon-2, #faf5e8);
 }
 .sert-dq__muq {
-  width: 36px;
-  height: 50px;
+  /* Q16 (15.12): asl muqova kattaroq, kitobdek (chapda umurtqa soyasi) */
+  width: 56px;
+  height: 78px;
   flex: none;
   object-fit: cover;
-  border-radius: 4px;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+  object-position: top;
+  background: #fff;
+  border-radius: 3px 6px 6px 3px;
+  box-shadow: inset 4px 0 0 rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.12), 0 6px 14px rgba(0, 0, 0, 0.14);
+  transition: transform 0.2s ease;
+}
+.sert-dq__q:hover .sert-dq__muq {
+  transform: translateY(-2px) rotate(-2deg);
 }
 .sert-dq__matn {
   flex: 1;
