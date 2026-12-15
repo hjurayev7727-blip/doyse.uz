@@ -113,7 +113,7 @@ async function oyinchi(kod) {
       stop();
       return mount(maydon, h('div.jl-xabar', h('h1', 'O‘yin tugadi'), h('p', 'Bu xona yopilgan.'), h('button.o-katta', { type: 'button', onclick: () => bor('/') }, 'Bosh sahifa')));
     }
-    if (s.err) return;
+    if (s.err || dars.tugadi) return; // dars yakunlangach kechikib kelgan javob shaxsiy natijani bosib ketmasin
     if (s.chiq) return chiqarildi();
     if (kalitChiz === 'end' && s.ph !== 'end') ((kalitChiz = ''), (oyinBosqich = -1), (D = null), tozala()); // S1: xona yangi o'yin bilan qayta ochildi
     st = s;
@@ -417,7 +417,7 @@ async function oyinchi(kod) {
       dars.off = 0;
       dars.aniq = false;
       await darsSoro();
-      if (!dars.aniq || kalitChiz === 'end') return;
+      if (!dars.aniq || dars.tugadi || kalitChiz === 'end') return;
     }
     kalitChiz = 'end';
     // S1 (12.12): dars ichida xona yopilmaydi — bosqich natijasi ko'rsatiladi, ustoz keyingi o'yinni ochsa shu kod bilan davom etadi
@@ -458,6 +458,7 @@ async function oyinchi(kod) {
     if (r.off) {
       if (!dars.bor && dars.off < 3) dars.off++;
       if (dars.bor) {
+        dars.tugadi = true;
         stop();
         clearInterval(darsT);
         sessionStorage.removeItem(kalit);
