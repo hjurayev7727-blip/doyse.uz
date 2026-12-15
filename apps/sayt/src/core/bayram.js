@@ -96,8 +96,8 @@ function qorBoshla() {
     H = innerHeight;
     cv.width = W * D;
     cv.height = H * D;
-    const k = Math.round(Math.min(sekin ? 6 : 8, (W * H) / (sekin ? 140000 : 100000))); // V2 (15.12): jami 10-12 ta
-    const n = k + Math.round(k * 0.5); // + mayda zarralar
+    const k = Math.round(Math.min(sekin ? 10 : 18, (W * H) / (sekin ? 70000 : 50000))); // kristallar (Q2/V2: jami 20-30 ta, hamma sahifada)
+    const n = k + Math.round(k * 0.6); // + mayda zarralar
     while (P.length < n) P.push(zarra(true, P.length < k));
     P.length = n;
   };
@@ -115,7 +115,6 @@ function qorBoshla() {
   // Q4 (15.12): bo'sh joyni bosganda qor portlashi (tugma, havola, maydonlarda emas)
   let B = [];
   const portla = e => {
-    if (location.pathname !== '/') return;
     if (e.button > 0 || e.target.closest?.('a,button,input,textarea,select,label,[role=button],[contenteditable],[onclick],.btn')) return;
     for (let i = 0; i < 12; i++) {
       const bur = (i / 12) * 6.283 + Math.random() * 0.4,
@@ -132,8 +131,6 @@ function qorBoshla() {
     if (document.hidden) return;
     c.setTransform(D, 0, 0, D, 0, 0);
     c.clearRect(0, 0, W, H);
-    // V2 (15.12): qor faqat bosh sahifada va jonli o'yin doskasida
-    if (location.pathname !== '/' && !document.querySelector('.jl-doska, .jl')) return;
     // qorong'i fonda oq; oq sahifada oq parcha + ko'kish soya (sprite ichida)
     const qora = document.documentElement.dataset.tema === 'tun' || document.querySelector('.jl-doska.dt-qorongi, .jl.dt-qorongi');
     const S = qora ? SPRQ : SPR;
