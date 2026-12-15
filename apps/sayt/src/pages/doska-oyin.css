@@ -284,6 +284,7 @@
 @media (max-width: 719px) {
   .ds-lobby {
     min-height: calc(100dvh - 134px);
+    grid-template-columns: minmax(0, 1fr);
   }
   .ds-lobby__rejim > b {
     display: none;
