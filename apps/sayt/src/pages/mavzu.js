@@ -2,15 +2,16 @@
 // (har raund yangi aralash, xatolar qaytadi), natija = o'zlashtirilgan %, va mavzuga mos barcha o'yin turlari.
 import '../styles/bolimlar.css';
 import { h } from '../core/dom.js';
-import { apiGet } from '../core/api.js';
+import { api, apiGet } from '../core/api.js';
 import { fanlar, songgiQosh } from '../core/malumot.js';
 import { sarlavha } from '../ui/komponent.js';
 import { ozlashFoiz } from '../core/ozlash.js';
+import { DOYSE_MUALLIF, mavzuManba, muallif } from '../ui/ishonch.js';
 import { mavzuPanel } from './mavzu-tanlov.js';
 import './fan.css';
 
 export default async function mavzu({ p }) {
-  const [r, o] = await Promise.all([fanlar(), apiGet('oyinlar', {}, { ttl: 3600_000 })]);
+  const [r, o, bog] = await Promise.all([fanlar(), apiGet('oyinlar', {}, { ttl: 3600_000 }), api('mavzu.bog', { fan: p.id, t: p.t })]);
   const f = (r.fans || []).find(x => x.id === p.id);
   const oy = (o.list || []).filter(g => g.fan === p.id && String(g.t) === String(p.t));
   if (!f || !oy.length) return (await import('./topilmadi.js')).default();
@@ -25,7 +26,9 @@ export default async function mavzu({ p }) {
     node: h(
       'div.sahifa',
       sarlavha({ yol: [{ nom: 'Fanlar', url: '/fanlar' }, { nom: f.n, url: '/fanlar/' + f.id }], nom, izoh: [savol && savol + ' ta savol', foiz != null && 'o‘zlashtirildi ' + foiz + '%'].filter(Boolean).join(' · ') }),
+      mavzuManba(bog),
       mavzuPanel(m, { savol }),
+      muallif({ tuzgan: DOYSE_MUALLIF }),
     ),
   };
 }

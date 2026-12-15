@@ -8,6 +8,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { DOYSE_MUALLIF, muallif } from '../ui/ishonch.js';
 import { orqagaQayt } from '../core/orqaga.js';
 import { tebranish } from '../core/tg.js';
 import { sertUy } from '../core/malumot.js';
@@ -228,7 +229,7 @@ export function testEkran(t, tur) {
       });
       javobQism = h('label.imt-ochiq-quti', h('span.imt-ochiq__yorliq', 'Javobingiz (qisqa: so‘z, son yoki modda)'), ta);
     }
-    mount(karta, sarl, h('p.imt-savol__matn', s.q), javobQism);
+    mount(karta, sarl, h('p.imt-savol__matn', s.q), javobQism, muallif({ tuzgan: DOYSE_MUALLIF }));
     oldingi.disabled = joriy === 0;
     keyingi.querySelector('span').textContent = joriy === N - 1 ? 'Yakunlash' : 'Keyingi';
   }
@@ -337,7 +338,7 @@ function natijaEkran(t, A, r, tur) {
         if (faqatXato.checked && x.ok) return null;
         const sizniki = s.o ? (Number.isInteger(A[i]) && A[i] >= 0 ? s.o[A[i]] : null) : A[i] || null;
         const togriMatn = s.o && Number.isInteger(x.c) && x.c >= 0 ? s.o[x.c] : x.javob;
-        return tahlilQator({ n: i + 1, q: s.q, ok: x.ok, siz: sizniki, togri: togriMatn, izoh: x.e, modda: x.s });
+        return tahlilQator({ n: i + 1, q: s.q, ok: x.ok, siz: sizniki, togri: togriMatn, izoh: x.e, modda: x.s, fan: tur === 'fan' ? S.joriyFan : 'Milliy sertifikat' });
       }),
     );
   faqatXato.addEventListener('change', chiz);
@@ -368,5 +369,6 @@ function natijaEkran(t, A, r, tur) {
     ),
     zaif,
     h('section.karta.imt-tahlil-blok', h('div.imt-tahlil-bosh', h('h2.h3', 'Savollar tahlili'), h('label.imt-filtr', faqatXato, 'Faqat xatolar')), royxat),
+    muallif({ tuzgan: DOYSE_MUALLIF }),
   );
 }
