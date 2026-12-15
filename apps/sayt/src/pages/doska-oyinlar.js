@@ -500,7 +500,7 @@ function gildirakOyin(s, ctx, o) {
             'div.dg-tanlov',
             h('div.dg-savol-n', '№', String(i + 1)),
             s.o?.tel0 ? null : h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: () => savolBer(s, ctx, i) }, ikon('odamlar', { o: 24 }), 'Hammaga'),
-            h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: ogzaki }, ikon('ustoz', { o: 24 }), 'Og‘zaki'),
+            h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: ogzaki }, ikon('ustoz', { o: 24 }), 'Bir talabaga'),
           )
         : null,
     ),
@@ -786,7 +786,7 @@ function arqonOyin(s, ctx, o) {
           ),
       h('div.dg-segment', [3, 5, 10].map(d => h('button' + ((o.dq || 5) === d ? '.on' : ''), { type: 'button', onclick: () => ctx.dgs({ ...D, o: { ...o, dq: d } }) }, d + ' daqiqa'))),
       h('div.dg-arqon__past', jamoaNom(0), h('span', '—'), jamoaNom(1)),
-      h('button.dg-katta', { type: 'button', disabled: !B.length, onclick: () => ctx.dgs({ ...D, o: { ...o, p: 0, s: 0, yut: 0, te: Date.now() + (o.dq || 5) * 60000, ys: yangilari(s).length } }) }, ikon('strelka', { o: 26 }), 'Boshlash'),
+      h('button.dg-katta', { type: 'button', disabled: !B.length, onclick: () => ctx.dgs({ ...D, o: { ...o, p: 0, s: 0, yut: 0, te: Date.now() + (o.dq || 5) * 60000, ys: Math.min(D.sn || 99, yangilari(s).length) } }) }, ikon('strelka', { o: 26 }), 'Boshlash'),
     );
   const tugat = () => {
     if (s.ph !== 'dg' || o.yut || D.k || ctx.pauza() || Date.now() < o.te || arqonTugadi === o.te) return;
