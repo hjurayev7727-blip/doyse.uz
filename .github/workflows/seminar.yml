@@ -41,6 +41,7 @@ jobs:
         run: node --no-warnings --import ./test/_cfstub.mjs ../sayt/test/seminar/sem.mjs
       - uses: actions/upload-artifact@v4
         if: always()
+        continue-on-error: true # artefakt kvotasi to'lsa ham sinov natijasi qoladi
         with:
           name: seminar-${{ matrix.nom }}
           path: seminar-natija

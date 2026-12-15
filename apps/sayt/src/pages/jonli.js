@@ -306,6 +306,7 @@ async function oyinchi(kod) {
     tanlov = st.i;
     for (const b of maydon.querySelectorAll('.o-jav')) b.disabled = true;
     const r = await api('live.ans', { code: kod, pid, j });
+    if (r.err) tanlov = null; // pauza yoki tarmoq xatosi: javob yozilmadi, shu savolga qayta bosish mumkin bo'lsin
     if (r.again) {
       tanlov = null;
       kalitChiz = '';
