@@ -221,6 +221,17 @@ function doska(l, EF) {
     }
     const manba = l.qs?.length ? { qs: ozSavollar(), faqatOz: 1 } : { gid: await quizOf(l.set) };
     if (manba.gid === '') return ayt('Bu mavzuda viktorina topilmadi.');
+    // 16.12: nazorat — har telefonda o'z savol va variant tartibi (nazorat.js), doskada kuzatuv
+    if (x.t === 'nazorat') {
+      if (!EF.codes.length && !(await xona({ ...manba, title: x.name }))) return;
+      EF.code = '';
+      await liveSet(EF);
+      const r = await api('web.nazorat.dars', { token: S.token, kod: EF.codes.at(-1) });
+      if (!r.ok) return ayt(r.err === 'savol' ? 'Nazorat uchun variantli savol topilmadi.' : xatoMatni(r.err));
+      const { nazoratKuzatuv } = await import('./nazorat.js');
+      EF.naz = { i: EF.i, el: nazoratKuzatuv(r.id).el };
+      return chiz();
+    }
     if (x.t === 'doska') {
       const c = await xona({ ...manba, title: x.name, tan: 1, dgs: { g: x.g, sn: x.n }, o: { rj: 'dg', tema: bayrammi() ? 'yangiyil' : 'doyse', tm: x.tm || tezlik(), jam: EF.jamoa || 2, hodisa: 0 } });
       return c && doskagaOt(c);
@@ -279,7 +290,10 @@ function doska(l, EF) {
         EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { ikonka: 'strelka', onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tezlikTanla(x), tugma('Xonani ochish', { ikonka: 'oyinlar', onclick: xonaOch })),
       );
     },
-    nazorat: () => katta(s().name, '10 savol · har kim o‘z telefonida · baho jurnalga', EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tezlikTanla(s()), tugma('Xonani ochish', { ikonka: 'oyinlar', onclick: xonaOch }))),
+    nazorat: () =>
+      EF.naz?.i === EF.i
+        ? h('section.ef-katta', h('h1', s().name), EF.naz.el, h('div.ef-amal', kodQuti(), tugma(oxirgiBosqich() ? 'Darsni yakunlash' : 'Keyingi bo‘lim', { ikonka: 'strelka', onclick: keyingiBosqich })))
+        : katta(s().name, s().n + ' savol · har kim o‘z telefonida · baho jurnalga', h('div.ef-amal', kodQuti(), tugma('Nazoratni boshlash', { ikonka: 'vazifa', onclick: xonaOch }))),
     sem: () => katta('Klassik seminar', 'Viktorina · javoblar doskada · 100 ball', EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tezlikTanla(s()), tugma('Seminarni ochish', { ikonka: 'oyinlar', onclick: xonaOch }))),
     kazus: () => {
       const joy = h('div.ef-matn', h('p.kichik', 'Yuklanmoqda…'));
