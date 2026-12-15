@@ -16,7 +16,7 @@ import { KUYLAR, musiqa, qoshiqlarYukla } from '../core/ovoz.js';
 import { bayrammi } from '../core/bayram.js';
 import { TEMALAR, temaNamuna, ozFon, ozFonSaqla, rasmKichrayt, shablonlar, shablonSaqla, shablonOchir, oxirgi, oxirgiSaqla } from './doska-tema.js';
 
-const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
+const YOL = [{ nom: 'Studiya', url: '/studiya' }];
 const XATO = { type: 'Savollar yetarli emas: mavzu tanlang yoki savol yozing.', busy: 'Bu guruhda boshqa jonli o‘yin ochiq.', role: 'Bu guruhga xona ochish huquqingiz yo‘q.', slow: 'Biroz kuting va qayta urinib ko‘ring.' };
 const xm = e => XATO[e] || xatoMatni(e);
 const mex = k => MEXANIKA.find(x => x.id === k);

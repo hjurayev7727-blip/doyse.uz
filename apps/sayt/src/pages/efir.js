@@ -222,7 +222,7 @@ function doska(l, EF) {
     const manba = l.qs?.length ? { qs: ozSavollar(), faqatOz: 1 } : { gid: await quizOf(l.set) };
     if (manba.gid === '') return ayt('Bu mavzuda viktorina topilmadi.');
     if (x.t === 'doska') {
-      const c = await xona({ ...manba, title: x.name, tan: 1, dgs: { g: x.g }, o: { rj: 'dg', tema: bayrammi() ? 'yangiyil' : 'doyse', tm: x.tm || tezlik(), jam: EF.jamoa || 2, hodisa: 0 } });
+      const c = await xona({ ...manba, title: x.name, tan: 1, dgs: { g: x.g, sn: x.n }, o: { rj: 'dg', tema: bayrammi() ? 'yangiyil' : 'doyse', tm: x.tm || tezlik(), jam: EF.jamoa || 2, hodisa: 0 } });
       return c && doskagaOt(c);
     }
     const c = await xona({ ...manba, title: x.name, tan: 1, sc: x.k || 'quiz', o: { tema: bayrammi() ? 'yangiyil' : 'doyse', tm: x.tm || tezlik(), jam: EF.jamoa || 0, mk: 'q', mv: x.t === 'sem' ? 10 : x.n } });
