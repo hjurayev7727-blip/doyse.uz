@@ -2,7 +2,7 @@
 // Tekshiriladi: savol oqimi, to'g'ri/xato, ball yig'indisi, uzilib qaytish, pauza, o'tkazib yuborish, jamoa, maqsad.
 // node --import ./test/_cfstub.mjs test/rejimlar.unit.mjs
 import assert from 'node:assert/strict';
-import { N, GID, sur, xona, jadval } from './_sinf.mjs';
+import { N, GID, so, sur, xona, jadval } from './_sinf.mjs';
 import { ZK } from '../src/zanjir.mjs';
 
 const hamma = Array.from({ length: N }, (_, i) => i);
@@ -288,6 +288,39 @@ for (const sc of ['', 'race', 'tower']) {
     teng({ P: X.P.map((p, i) => ({ ...p, n: p.n || 'Talaba ' + (i + 1) })) }, s, k);
     if (s.ph === 'gap') await X.keyingi();
   }
+}
+
+/* ---------- 10. Hamkorlikda hamma bir lahzada bosadi; o'z tezligida hisobot; ikki qurilmadan yakunlash ---------- */
+{
+  const X = await xona(bilan({ o: { tm: 20, tz: 0, mk: 'q', mv: 3, jam: 3, hk: 1 } }));
+  await boshla(X);
+  const q = await javobi(X, 0);
+  const K = await Promise.all(hamma.map(i => X.tel(i, 'live.state')));
+  await Promise.all(hamma.map(i => X.tel(i, 'live.ans', { j: K[i].me.ko.includes(q.c) ? q.c : K[i].me.ko[0] })));
+  const s = await X.host();
+  for (const t of [0, 1, 2])
+    assert.equal(new Set(s.board.filter(x => x.tm === t).map(x => x.s)).size, 1, 'jamoadoshlar balli bir xil');
+
+  const Y = await xona(bilan({ o: { tm: 20, rj: 'self', mk: 'q', mv: 4 } }));
+  await boshla(Y);
+  for (let k = 0; k < 4; k++) {
+    const { c } = await javobi(Y, k);
+    await Promise.all(hamma.map(async i => (await Y.tel(i, 'live.state'), Y.tel(i, 'live.ans', { j: c }))));
+  }
+  const z = await Y.host();
+  assert.deepEqual([z.ph, z.rep.n, z.rep.rows[0].a], ['end', 4, [1, 1, 1, 1]], 'hisobotda hamma savol');
+
+  const les = (
+    await so('web.dars.save', {
+      token: X.T,
+      les: { nm: 'Dars', set: 'jh-m13', sg: [{ t: 'zanjir', k: 'quiz', name: 'V', n: 3 }] },
+    })
+  ).les;
+  const L = { token: X.T, id: les.id, i: 0, code: X.code, codes: [X.code] };
+  await so('web.dars.live', L);
+  const R = await Promise.all([1, 2].map(() => so('web.dars.live', { ...L, end: 1 })));
+  assert.equal(R.filter(r => r.ok).length, 1);
+  assert.equal((await so('web.dars.runs', { token: X.T })).runs.length, 1, 'natija bir marta saqlanadi');
 }
 
 console.log('rejimlar.unit: hammasi o‘tdi');

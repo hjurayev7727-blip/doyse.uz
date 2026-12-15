@@ -311,7 +311,7 @@ async function qolla(s, ctx, N) {
       const c = o.c[k.x.c];
       const t = k.nav ?? 0;
       c.o = N.tj[t] > 0 ? t + 1 : -1; // ochildi: jamoa rangi yoki kulrang
-      if (k.x.xavf && !N.tj[t]) await ctx.ball({ tm: t, d: -300 });
+      if (k.x.xavf && !N.tj[t]) await ctx.ball({ tm: t, d: -300, kk: 'k' + k.ts });
       o.nav = (t + 1) % jamoaSoni(s);
       o.ne = Date.now() + 30000;
       o.x2 = 0;
@@ -358,7 +358,7 @@ async function qolla(s, ctx, N) {
 
 async function arqonYakun(s, ctx, o) {
   const yut = o.p < 0 ? 1 : o.p > 0 ? 2 : 3; // 3 — durang
-  if (yut < 3) await ctx.ball({ tm: yut - 1, d: 1000 });
+  if (yut < 3) await ctx.ball({ tm: yut - 1, d: 1000, kk: 'a' + o.te });
   chal('goliblar');
   return ctx.dgs({ ...dg(s), o: { ...o, yut }, k: null });
 }
@@ -861,7 +861,7 @@ function bombaOyin(s, ctx, o) {
         clearInterval(t);
         chal('portlash');
         const D2 = dg(s);
-        if (D2.o?.end === o.end && !D2.o.bum) ctx.ball({ n: o.h, d: -200 }).then(() => ctx.dgs({ ...D2, o: { ...o, bum: 1 } }));
+        if (D2.o?.end === o.end && !D2.o.bum) ctx.ball({ n: o.h, d: -200, kk: 'b' + o.end }).then(() => ctx.dgs({ ...D2, o: { ...o, bum: 1 } }));
       } else if (q % 1000 < 260) chal('tiktak');
     }, 250);
   }
