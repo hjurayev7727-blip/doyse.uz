@@ -5,7 +5,7 @@ import { ikon } from '../ui/ikon.js';
 import { shakl } from '../oyin/shakl.js';
 import { bazadanTanla, aiSavollar } from './savol-manba.js';
 
-// N6: 7 savol turi
+// N6: savol turlari — server TURLAR bilan bir xil (jonli-sozlama.mjs)
 export const SAVOL_TUR = {
   test: ['Test', '4 variant'],
   tf: ['To‘g‘ri / Noto‘g‘ri', '2 variant'],
@@ -14,15 +14,21 @@ export const SAVOL_TUR = {
   tr: ['Tartiblash', 'To‘g‘ri tartib'],
   so: ['So‘rovnoma', 'Ballsiz fikr'],
   bu: ['So‘z buluti', 'Ballsiz so‘zlar'],
+  og: ['Og‘zaki savol', 'Doskada, ustoz baholaydi'],
+};
+// 16.12: alohida tur emas — mavjud turning to'ldirilgan ko'rinishi (dvigatel ularni yozma javob va so'rovnoma sifatida o'ynatadi)
+const NAMUNA = {
+  yoz: [['Bo‘sh joy', 'Gapdagi ___ o‘rni', { q: '___ ' }]],
+  so: [['Baholash 1–5', 'Ballsiz shkala', { o: ['1', '2', '3', '4', '5'] }]],
 };
 const yangiSavol = (tur = 'test') => ({ tur, q: '', o: tur === 'tr' ? ['', '', ''] : ['', '', '', ''], c: 0, w: '', e: '', mn: 0, mx: 100, v: 50, tol: 0, t: null, p: null });
 // serverda saqlangan savol → muharrir ko'rinishi
 const ochish = x => {
-  const tur = x.tur || (x.o?.length === 2 && x.o[0] === 'To‘g‘ri' ? 'tf' : 'test');
+  const tur = x.tur || (x.w ? 'yoz' : x.o?.length === 2 && x.o[0] === 'To‘g‘ri' ? 'tf' : 'test');
   return { ...yangiSavol(tur), ...x, tur };
 };
 
-/** saqlangan — oldingi savollar; turlar — ruxsat etilgan savol turlari; ozgar — har o'zgarishda. tayyor() — serverga tayyor ro'yxat. */
+/** korsat(i) — savolga o'tkazadi; saqlangan — oldingi savollar; turlar — ruxsat etilgan savol turlari; ozgar — har o'zgarishda. tayyor() — serverga tayyor ro'yxat. */
 export function savolYozish({ saqlangan = [], turlar = Object.keys(SAVOL_TUR), ozgar }) {
   const L = saqlangan.map(ochish);
   const node = h('div.jy-ozlar');
@@ -57,10 +63,12 @@ export function savolYozish({ saqlangan = [], turlar = Object.keys(SAVOL_TUR), o
         ].map(([k, n]) => h('label', h('small', n), h('input.kiritma', { type: 'number', value: x[k], oninput: e => ((x[k] = Number(e.target.value)), ozgar()) }))),
       );
     else if (x.tur === 'bu') tana = h('p.jy-izoh', ikon('chat', { o: 16 }), 'Har kim 1-2 so‘z yozadi, doskada bulut bo‘ladi.');
+    else if (x.tur === 'og') tana = h('input.kiritma', { value: x.e, maxlength: 300, placeholder: 'Javob (ixtiyoriy, ustoz uchun)', 'aria-label': 'Javob', oninput: e => ((x.e = e.target.value), ozgar()) });
     const vaqtS = h('select.kiritma.jy-kichik', { 'aria-label': 'Shu savol vaqti', onchange: e => ((x.t = e.target.value === '' ? null : Number(e.target.value)), ozgar()) }, h('option', { value: '' }, 'Vaqt: umumiy'), [5, 10, 15, 20, 30, 45, 60, 90, 120, 180, 240, 0].map(t => h('option', { value: t, selected: x.t === t }, t ? t + ' s' : 'Vaqtsiz')));
     const ballS =
       x.tur !== 'so' &&
       x.tur !== 'bu' &&
+      x.tur !== 'og' &&
       h(
         'select.kiritma.jy-kichik',
         { 'aria-label': 'Shu savol balli', onchange: e => ((x.p = e.target.value === '' ? null : Number(e.target.value)), ozgar()) },
@@ -92,13 +100,21 @@ export function savolYozish({ saqlangan = [], turlar = Object.keys(SAVOL_TUR), o
       h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => bazadanTanla(qosh) }, ikon('fanlar', { o: 18 }), h('span', 'Bazadan tanlash')),
       h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => aiSavollar(qosh) }, ikon('uchqun', { o: 18 }), h('span', 'AI bilan savol yaratish')),
     );
+  const yangi = (k, x) => {
+    L.push({ ...yangiSavol(k), ...structuredClone(x || {}) });
+    qayta();
+    node.querySelector('.jy-savol:last-of-type textarea')?.focus();
+  };
+  const turT = (n, iz, fn) => h('button.jy-qoshb', { type: 'button', onclick: fn }, ikon('plus', { o: 16 }), h('b', n), h('small', iz));
   function chizOz() {
-    mount(node, manba, L.map(savolKarta), h('div.jy-qosh', turlar.map(k => [k, SAVOL_TUR[k]]).map(([k, [n, iz]]) => h('button.jy-qoshb', { type: 'button', onclick: () => (L.push(yangiSavol(k)), qayta(), node.querySelector('.jy-savol:last-of-type textarea')?.focus()) }, ikon('plus', { o: 16 }), h('b', n), h('small', iz)))));
+    mount(node, manba, L.map(savolKarta), h('div.jy-qosh', turlar.map(k => [turT(...SAVOL_TUR[k], () => yangi(k)), (NAMUNA[k] || []).map(([n, iz, x]) => turT(n, iz, () => yangi(k, x)))])));
   }
   const qayta = () => (chizOz(), ozgar());
-  const tayyor = () =>
+  // qoralama: matni yoki javobi boshlangan, hali to'liq bo'lmagan savollar ham — «Tekshiruv» ularni jimgina yo'qotmay ko'rsatadi
+  const boshlangan = x => x.q.trim() || x.o.some(v => v.trim()) || x.w.trim();
+  const tayyor = ({ qoralama } = {}) =>
     L
-      .filter(x => x.q.trim().length >= 3)
+      .filter(x => (qoralama ? boshlangan(x) : x.q.trim().length >= 3))
       .map(x => {
         const r = { tur: x.tur, q: x.q, ...(x.t != null ? { t: x.t } : {}), ...(x.p != null ? { p: x.p } : {}) };
         if (x.tur === 'test') Object.assign(r, { o: x.o.filter(Boolean), c: x.o[x.c] ? x.o.slice(0, x.c).filter(Boolean).length : -1 });
@@ -109,6 +125,12 @@ export function savolYozish({ saqlangan = [], turlar = Object.keys(SAVOL_TUR), o
         if (x.e?.trim()) r.e = x.e.trim();
         return r;
       });
+  // qoralama ro'yxatidagi i-savolga o'tish
+  const korsat = i => {
+    const k = node.querySelectorAll('.jy-savol')[L.indexOf(L.filter(boshlangan)[i])];
+    k?.scrollIntoView({ block: 'center' });
+    k?.querySelector('textarea')?.focus({ preventScroll: true });
+  };
   chizOz();
-  return { node, tayyor };
+  return { node, tayyor, korsat };
 }

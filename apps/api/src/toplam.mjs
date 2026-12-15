@@ -10,7 +10,7 @@ export const MAX = 100;
 const ABC = 'abcdefghijkmnpqrstuvwxyz23456789',
   ID_RE = /^[a-z0-9]{8}$/,
   SET_RE = /^[a-z0-9-]{3,64}$/,
-  OY_RE = /^(sc|dg|zn):[A-Za-z]{2,12}$|^(self|tx)$/; // tanlangan o'yin (darsQurish.js JONLI)
+  OY_RE = /^(sc|dg|zn):[A-Za-z]{2,12}$|^(self|tx|dg)$/; // tanlangan o'yin (darsQurish.js JONLI)
 const str = (v, n) =>
   String(v ?? '')
     .replace(/\s+/g, ' ')
@@ -39,10 +39,14 @@ export function toza(b, old) {
 const karta = t => ({ id: t.id, nm: t.nm, n: t.qs.length, sets: t.sets, oy: t.oy, ts: t.ts });
 // ilgari dars yoki o'yin ichida yozilgan savollar — qayta yozilmasin, to'plamga ko'chirib olinadi
 const ugSavol = g =>
-  g.type === 'tf' ? g.items.map(x => ({ tur: 'tf', q: x.t, c: x.c ? 0 : 1, e: x.e })) : g.items.map(x => ({ q: x.q, o: x.o, c: x.c, e: x.e }));
+  g.type === 'tf'
+    ? g.items.map(x => ({ tur: 'tf', q: x.t, c: x.c ? 0 : 1, e: x.e }))
+    : g.items.map(x => ({ q: x.q, o: x.o, c: x.c, e: x.e }));
 const UG = ['quiz', 'bosh', 'gildirak', 'millioner', 'katak', 'quti', 'tf'];
 async function manbalar(S, tg) {
-  const D = ((await S.get('drs_' + tg)) || []).filter(l => l.qs?.length).map(l => ({ id: 'd:' + l.id, nm: l.nm, qs: l.qs, ts: l.ts || 0 }));
+  const D = ((await S.get('drs_' + tg)) || [])
+    .filter(l => l.qs?.length)
+    .map(l => ({ id: 'd:' + l.id, nm: l.nm, qs: l.qs, ts: l.ts || 0 }));
   const ids = ((await S.get('ugl_' + tg)) || []).slice(0, 100);
   await S.load(ids.map(id => 'ug_' + id));
   const G = [];
