@@ -58,7 +58,9 @@ ok(
   l,
 );
 ok(l.tags.join('|') === '104|105|Kechki guruh|1|2|3', 'guruh belgilari: takrorsiz, 6 tagacha, begona belgisiz', l.tags);
-const oz = cleanLes({ qs: [{ q: 'Savol bir', o: ['A', 'B'], c: 1, e: 'Izoh' }, { q: 'Savol ikki', o: ['A'], c: 0 }, 'x'] }).qs;
+const oz = cleanLes({
+  qs: [{ q: 'Savol bir', o: ['A', 'B'], c: 1, e: 'Izoh' }, { q: 'Savol ikki', o: ['A'], c: 0 }, 'x'],
+}).qs;
 ok(oz.length === 1 && oz[0].c === 1 && oz[0].e === 'Izoh', "o'z savollari saqlanadi, yaroqsizi tushadi");
 ok(!('qs' in l), "o'z savolisiz darsda qs yo'q");
 const l2 = cleanLes({ nm: '', set: '../x', sg: [] }, l);
