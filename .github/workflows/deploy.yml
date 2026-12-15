@@ -88,6 +88,7 @@ jobs:
         if: always()
       - name: D1 zaxirasi (30 kun)
         if: always()
+        continue-on-error: true   # 15.12: artifact kvotasi to'lsa ham Mini App deploy to'xtamasin
         uses: actions/upload-artifact@v4
         with:
           name: doyse-d1-${{ github.sha }}
