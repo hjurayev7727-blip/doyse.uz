@@ -281,7 +281,7 @@
 .bk:hover { transform: translateY(-6px); box-shadow: 0 2px 4px rgb(16 24 40 / .06), 0 18px 36px rgb(16 24 40 / .14); }
 .bk:active { transform: scale(.98); }
 .bk__rasm { display: block; width: 100%; height: 112px; object-fit: cover; }
-.bk__bel { position: absolute; left: 14px; top: 90px; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; border: 3px solid var(--yuza, #fff); color: var(--r); background: color-mix(in srgb, var(--r) 14%, #fff); }
+.bk__bel { position: absolute; left: 14px; top: 90px; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; border: 3px solid var(--yuza, #fff); color: var(--rang); background: color-mix(in srgb, var(--rang) 14%, #fff); }
 .bk__mt { display: block; padding: 24px 14px 14px; }
 .bk__mt strong { display: block; font-size: 15.5px; }
 .bk__mt span { display: block; font-size: 13px; color: var(--matn-3, var(--matn-2)); margin-top: 3px; line-height: 1.35; }
@@ -357,7 +357,7 @@
 .uy-hero--oq .uy-hero__salom small, .uy-hero--oq .uy-hero__salom h1 { color: inherit; text-shadow: none; }
 .uy-hero__iz { margin: 4px 0 0; color: var(--sust, #666); font-size: 15px; }
 .uy-hero__rasm { width: 160px; height: 110px; object-fit: cover; border-radius: 16px; flex: none; margin-left: auto; }
-.uy-hero--oq .uy-hero__vid { background: var(--sariq-och, #fff6cc); color: #1a1a1a; }
+.uy-hero--oq .uy-hero__vid { background: var(--sariq-och, #fff6cc); color: #1a1a1a; padding: 12px 16px; border-radius: var(--r); }
 .uy-yol { display: grid; gap: 14px; }
 .uy-yol__bosh { display: flex; justify-content: space-between; align-items: baseline; }
 .uy-yol__bosh h2 { margin: 0; }
@@ -420,7 +420,7 @@
 .uy-asos, .uy-yon { display: contents; }
 .uy-asos > *, .uy-yon > * { margin-top: 0; margin-bottom: 0; }
 .uy section > .sek:first-child { margin-top: 0; }
-.uy-hero { order: 0; }
+.uy-hero, .uy-imt { order: 0; }
 .uy-qid--tel { order: 1; }
 .uy-yol { order: 2; }
 .uy-tel-progress { order: 3; }
@@ -444,7 +444,7 @@
 }
 @media (min-width: 1200px) {
   .sahifa.uy { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: var(--s5); align-items: start; }
-  .uy-hero { grid-column: 1 / -1; }
+  .uy-hero, .uy-imt { grid-column: 1 / -1; }
   .uy-asos, .uy-yon { display: flex; flex-direction: column; gap: var(--s5); min-width: 0; }
   .uy-tel-progress { display: none; }
   .uy-kom-progress { display: block; }
