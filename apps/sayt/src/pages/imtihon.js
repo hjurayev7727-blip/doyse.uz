@@ -88,17 +88,18 @@ async function fanImtihon(nom) {
 
 const izohlar = () => h('ul.imt-xarita__izoh', h('li', h('i.imt-n.imt-n--javob'), 'Javob berilgan'), h('li', h('i.imt-n.imt-n--belgi'), 'Keyinroq qarayman'), h('li', h('i.imt-n'), 'Javobsiz'));
 
-function testEkran(t, tur) {
+/** 16.12: nazorat ishi ham shu ekranda (nazorat.js): t.javob — avvalgi javoblar, t.saqla — har javob darhol serverga, t.vaqt yo'q — soatsiz, t.natija — o'z natija ekrani, t.tugat — tashqaridan yakunlash. */
+export function testEkran(t, tur) {
   const N = t.savollar.length;
-  const javob = new Array(N).fill(null);
+  const javob = t.javob || new Array(N).fill(null);
   const belgi = new Set(); // «keyinroq qarayman»
-  const tugash = Date.now() + t.vaqt * 1000;
+  const tugash = t.vaqt ? Date.now() + t.vaqt * 1000 : Infinity;
   let joriy = 0;
   let yuborildi = false;
 
   const ildiz = h('div.imt');
   const soat = h('span.imt-soat__son', vaqtMatn(t.vaqt));
-  const soatQuti = h('div.imt-soat', { role: 'timer', 'aria-label': 'Qolgan vaqt' }, ikon('soat', { o: 18 }), soat);
+  const soatQuti = h('div.imt-soat', { role: 'timer', 'aria-label': 'Qolgan vaqt', hidden: !t.vaqt }, ikon('soat', { o: 18 }), soat);
   const hisob = h('span.imt-hisob');
   const hisob2 = h('span.imt-hisob');
   const chiziq = h('i');
@@ -110,7 +111,7 @@ function testEkran(t, tur) {
   const keyingi = tugma('Keyingi', { onclick: () => (joriy < N - 1 ? ot(joriy + 1) : yakunlashSora()) });
 
   const chiqish = e => {
-    if (!yuborildi) {
+    if (!yuborildi && !t.saqla) {
       e.preventDefault();
       e.returnValue = '';
     }
@@ -119,6 +120,7 @@ function testEkran(t, tur) {
 
   const taymer = setInterval(() => {
     if (!ildiz.isConnected) return clearInterval(taymer), removeEventListener('beforeunload', chiqish);
+    if (!t.vaqt) return;
     const q = (tugash - Date.now()) / 1000;
     soat.textContent = vaqtMatn(q);
     soatQuti.classList.toggle('imt-soat--kam', q < 300);
@@ -206,7 +208,8 @@ function testEkran(t, tur) {
               'aria-checked': javob[joriy] === k ? 'true' : 'false',
               class: javob[joriy] === k ? 'imt-v--tanlangan' : '',
               onclick: () => {
-                javob[joriy] = javob[joriy] === k ? null : k;
+                javob[joriy] = javob[joriy] === k && !t.saqla ? null : k;
+                t.saqla?.(joriy, k);
                 tebranish();
                 savolChiz();
                 xaritaChiz();
@@ -256,7 +259,7 @@ function testEkran(t, tur) {
     mount(
       tasdiq,
       h('h2.h3', 'Testdan chiqasizmi?'),
-      h('p', 'Javoblaringiz saqlanmaydi va natija hisoblanmaydi.'),
+      h('p', t.saqla ? 'Javoblaringiz saqlangan, keyin davom ettirasiz.' : 'Javoblaringiz saqlanmaydi va natija hisoblanmaydi.'),
       h(
         'div.imt-tasdiq__amal',
         tugma('Chiqish', {
@@ -294,7 +297,7 @@ function testEkran(t, tur) {
       return;
     }
     document.documentElement.classList.remove('toliq-ekran');
-    mount(ildiz, natijaEkran(t, A, r, tur));
+    mount(ildiz, t.natija ? t.natija(r) : natijaEkran(t, A, r, tur));
     scrollTo({ top: 0 });
   }
 
@@ -313,6 +316,7 @@ function testEkran(t, tur) {
     varaq,
     tasdiq,
   );
+  t.tugat = () => yubor(true);
   karta.tabIndex = -1;
   savolChiz();
   xaritaChiz();

@@ -13,7 +13,7 @@ run() { printf '== %s: ' "$1"; shift; if "$@" > test/_gate_last.log 2>&1; then t
 # 18.11: GATE_SAYT=1 — serversiz testlar o'tkazib yuboriladi (vizual darvozani tez takrorlash uchun; deploy to'liq darvozani yurgizadi)
 if [ -z "$GATE_SAYT" ]; then
 run kanal.unit.mjs node --import ./test/_cfstub.mjs test/kanal.unit.mjs   # 29.11 (DOY-0039): kanal coini 7 kundan keyin, kesh 1 soat
-for t in payme_router.test.mjs ustpul.unit.mjs swiss.unit.mjs akextra.unit.mjs o3mini.unit.mjs shoh.unit.mjs jonli.unit.mjs zanjir.unit.mjs qoida.unit.mjs mini.unit.mjs; do run "$t" node "test/$t"; done
+for t in payme_router.test.mjs ustpul.unit.mjs swiss.unit.mjs akextra.unit.mjs o3mini.unit.mjs shoh.unit.mjs jonli.unit.mjs zanjir.unit.mjs qoida.unit.mjs mini.unit.mjs sozfiltr.unit.mjs; do run "$t" node "test/$t"; done
 run xato.unit.mjs node --import ./test/_cfstub.mjs test/xato.unit.mjs
 run xatoxabar.unit.mjs node --import ./test/_cfstub.mjs test/xatoxabar.unit.mjs   # 16.12 (P4): «Xato topdingizmi?»
 run mavzubog.unit.mjs node --import ./test/_cfstub.mjs test/mavzubog.unit.mjs   # 16.12 (P6): mavzu → bob va moddalar
@@ -26,7 +26,10 @@ run bazajavob.unit.mjs node --import ./test/_cfstub.mjs test/bazajavob.unit.mjs 
 run sertplus.unit.mjs node --import ./test/_cfstub.mjs test/sertplus.unit.mjs   # 01.12 (DOY-0041): kun savoli, seriya, variant xatolari
 run dars.unit.mjs node --import ./test/_cfstub.mjs test/dars.unit.mjs   # 14.11: Ustoz studiyasi — ssenariy tozalash, sinf xonasi, signallar
 run darsulash.unit.mjs node --import ./test/_cfstub.mjs test/darsulash.unit.mjs   # 15.12: darsni ulashish va nusxalash
+run natija.unit.mjs node --import ./test/_cfstub.mjs test/natija.unit.mjs   # 16.12: talaba × savol, xatolar, vazifa manbalari, nazorat ishi
+run toplam.unit.mjs node --import ./test/_cfstub.mjs test/toplam.unit.mjs   # 16.12: savollar to'plami — egalik, tekshiruv, nusxa, jonli xona
 run seminar.unit.mjs node --import ./test/_cfstub.mjs test/seminar.unit.mjs   # 15.12: bitta PIN seminar — jami natija, ovozlar, sinf Wi-Fi, doska o'yini savollari
+run mexanika.unit.mjs node --import ./test/_cfstub.mjs test/mexanika.unit.mjs   # 16.12: sur'at, jamoalar, ball tarkibi, kuchaytirgich, ism va laqab
 run raqamlar.unit.mjs node --import ./test/_cfstub.mjs test/raqamlar.unit.mjs   # 16.12 (P3): bosh sahifa sonlari bazadan
 run taqdim.unit.mjs node --import ./test/_cfstub.mjs test/taqdim.unit.mjs   # 15.11: interaktiv taqdimot va yangi javob turlari
 run musiqa.unit.mjs node --import ./test/_cfstub.mjs test/musiqa.unit.mjs   # 15.12: admin yuklagan qo'shiqlar (jonli doska)

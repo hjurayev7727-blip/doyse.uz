@@ -2,7 +2,7 @@ name: seminar-30
 # 16.12 (Sultan): doska + 30 telefon to'liq seminar sinovi. Hech narsa chiqarmaydi; seminar-* branchga push yoki qo'lda yurgiziladi.
 on:
   push:
-    branches: ['seminar-*', 'studiya-*']
+    branches: ['seminar-*']
   workflow_dispatch:
 permissions:
   contents: read

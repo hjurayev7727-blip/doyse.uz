@@ -62,10 +62,21 @@ export function activate(p, k, i, Q, rnd = Math.random) {
   return { ok: 1, cut: u.cut };
 }
 
+// 16.12: shu o'yinchiga berilgan oldingi savol raqami (seriya uchun) yoki -1. Doska o'yinida savollar tartibsiz ochiladi;
+// og'zaki, so'rovnoma, o'tkazib yuborilgan va boshqa jamoa navbatidagi savol seriyani uzmaydi.
+export function oldingi(R, i, tm) {
+  const L = R.used ? R.used.slice(0, R.used.lastIndexOf(i)) : Array.from({ length: i }, (_, k) => k);
+  return (
+    L.findLast(
+      k =>
+        R.qs[k] && !['og', 'so', 'bu'].includes(R.qs[k].tur) && !(R.skip || []).includes(k) && (R.nq?.[k] ?? tm) === tm,
+    ) ?? -1
+  );
+}
 // Variantli savolga javob: p ni o'zgartiradi. { again, cut } — «Ikkinchi imkon» ishladi (javob yozilmadi); aks holda { right, d, gift? }
-export function answer(p, i, Q, j, pts, rnd = Math.random) {
+export function answer(p, i, Q, j, pts, rnd = Math.random, { old = i - 1, sovga = true } = {}) {
   const u = p.u?.i === i ? p.u : {};
-  if (i > 0 && p.a[i - 1] == null) p.st = 0; // oldingi savol javobsiz qolgan — seriya uziladi
+  if (old >= 0 && p.a[old] == null) p.st = 0; // oldingi savol javobsiz qolgan — seriya uziladi
   if (j !== Q.c && u.sh && !u.shd) {
     u.shd = 1;
     u.cut.push(j);
@@ -79,7 +90,7 @@ export function answer(p, i, Q, j, pts, rnd = Math.random) {
   const d = pts * (u.x2 ? 2 : 1);
   p.s += d;
   p.st = (p.st || 0) + 1;
-  if (p.st % SERIYA) return { right: 1, d };
+  if (p.st % SERIYA || !sovga) return { right: 1, d }; // 16.12: kuchaytirgich o'chiq — sovg'a ham yo'q
   const gift = PU[Math.floor(rnd() * PU.length)];
   p.pu = { ...fresh().pu, ...p.pu, [gift]: (p.pu?.[gift] || 0) + 1 };
   p.g = { i, k: gift };
