@@ -267,14 +267,19 @@ tek(
   (await d.locator('.ef-baho--ok').count()) >= (process.env.AI === '1' ? N - 2 : 1),
   String(await d.locator('.ef-baho--ok').count()),
 );
+// bu bosqichda hamma telefon ovoz beradi — doskadagi son telefonlar soniga teng bo'lishi shart
+await Promise.all(tal.filter(x => x.p).map(x => x.p.evaluate(() => (window.__jim = 0)).catch(() => {})));
+const telN = tal.filter(x => x.p).length;
 await keyingi('Siz sudyasiz');
-await bor(k => parseInt(document.querySelector('.ef-n')?.textContent) >= k, 60000, N - 2);
+await bor(k => parseInt(document.querySelector('.ef-n')?.textContent) >= k, 60000, telN);
 await d.waitForTimeout(1000);
 await surat('sudya-ovoz');
 await bos(/To‘g‘ri yechim/);
 await d.waitForTimeout(700);
 await surat('sudya-yechim');
-tek('ovozlar to‘liq', parseInt(await d.evaluate(() => document.querySelector('.ef-n')?.textContent)) >= N - 2);
+const ovN = parseInt(await d.evaluate(() => document.querySelector('.ef-n')?.textContent));
+tek('ovozlar to‘liq', ovN === telN, ovN + '/' + telN);
+await Promise.all(tal.filter(x => x.p).map(x => x.p.evaluate(() => (window.__jim = undefined)).catch(() => {})));
 // 4. arqon
 await keyingi('Arqon tortish');
 tek('arqon ochildi', await bor(() => document.querySelector('.dg-arqon--bosh'), 12000));
@@ -360,6 +365,9 @@ if (SINOV) {
   const run = (await amal('web.dars.runs', { token: T })).runs[0];
   tek('hamma talaba natijada', run.rows.length === N, run.rows.length + '/' + N);
   log('ustunlar', JSON.stringify(run.rows[0].bl));
+  // g'ildirakda faqat tanlangan talabalar ball oladi: bitta talabada 0 bo'lishi mumkin, guruh bo'yicha yig'indi emas
+  const gBall = run.rows.reduce((x, r) => x + (r.bl.find(b => /ildira/.test(b.t))?.s || 0), 0);
+  tek('g‘ildirak ballari natijada', gBall > 0, String(gBall));
   tek(
     'umumiy ball = ustunlar yig‘indisi',
     run.rows.every(r => r.s === r.bl.reduce((a, b) => a + b.s, 0)),
@@ -389,7 +397,7 @@ if (SINOV) {
     const p = tal[1].p;
     await p.och('/dosye', 2500);
     await p.screenshot({ path: CHIQ + '92-dosye.png' });
-    await p.och('/oyin/' + g.gid, 2500);
+    await p.och('/u/' + g.gid.slice(2), 2500); // dosye.js vazifaUrl() bilan bir xil
     await p.screenshot({ path: CHIQ + '93-vazifa.png' });
     tek('vazifa telefonda ochiladi', !/topilmadi/i.test(await p.evaluate(() => document.body.innerText)), p.url());
   }
