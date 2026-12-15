@@ -4,6 +4,7 @@
 // kv: drs_<tg>  ustoz darslari [] (MAX tagacha)     drsl_<tg> doskadagi dars { id, i, code, codes, v, t0 }
 //     drn_<tg>_<id> dars o'tkazilishi (natija): { id, les, nm, set, tags, ts, n, acc, hard, rows: [{ tg?, n, ok, tot, b }] }
 //     drj_<talaba tg> talaba qatnashgan o'tkazishlar [id] — vazifa shular orqali yetadi (sayt3 taskGroups: 'r' + id → gt_r<id>_<vazifa>)
+//     drx_<dars> ulashilgan dars → egasi tg (faqat ustoz «Ulashish»ni bosganda yoziladi)
 //     drsj_<tg>_<sinf> Guruhlar paneli: sinf xonasi keshi (10 daqiqa)
 import { who } from './sayt.mjs';
 import { now, rnd, dayTK } from './util.mjs';
@@ -323,6 +324,24 @@ async function runRows(S, tg, codes) {
   return { rows: mergeRows(rows), hard: hard(P).map(x => x.q), xato };
 }
 
+// 15.12: har dars necha marta o'tkazilgan va oxirgi marta qachon — natija yozuvlaridan (oxirgi RUNS ta)
+export function otkazish(runs) {
+  const M = {};
+  for (const x of runs) {
+    if (!x?.les) continue;
+    const m = (M[x.les] ||= { n: 0, ts: 0 });
+    m.n++;
+    m.ts = Math.max(m.ts, x.ts || 0);
+  }
+  return M;
+}
+// ulashilgan dars: egasi bekor qilgan yoki o'chirgan bo'lsa — yo'q
+async function ulashilgan(S, id) {
+  const tg = ID_RE.test(String(id || '')) ? await S.get('drx_' + id) : null;
+  const les = tg ? (await list(S, tg)).find(x => x.id === id) : null;
+  return les ? { les, tg } : null;
+}
+
 export const PUBLIC_DARS = {
   async 'web.dars.list'(S, b) {
     const r = await me(S, b);
@@ -333,6 +352,7 @@ export const PUBLIC_DARS = {
       les: await list(S, r.s.tg),
       live: (await S.get('drsl_' + r.s.tg)) || null,
       ai: r.O && !r.O.vip ? { used, lim: LIM.ai } : null,
+      ot: b.ot ? otkazish((await kvRange(S, 'drn_' + r.s.tg + '_')).map(x => parse(x.v))) : undefined,
       guruhlar: b.guruhlar ? await guruhlar(S, r) : undefined,
     };
   },
@@ -349,6 +369,39 @@ export const PUBLIC_DARS = {
     await S.set('drs_' + r.s.tg, L);
     return { ok: 1, les };
   },
+  // 15.12: darsni havola orqali boshqa ustozga berish — ulash (egasi) → korish va nusxa (havolani ochgan ustoz)
+  async 'web.dars.ulash'(S, b) {
+    const r = await me(S, b);
+    if (r.err) return r;
+    const id = String(b.id || '');
+    if (!(await list(S, r.s.tg)).some(x => x.id === id)) return { err: 'id' };
+    await S.set('drx_' + id, r.s.tg);
+    return { ok: 1 };
+  },
+  async 'web.dars.korish'(S, b) {
+    const r = await me(S, b);
+    if (r.err) return r;
+    const u = await ulashilgan(S, b.id);
+    if (!u) return { err: 'id' };
+    const { nm, fanN, sg, qs } = u.les;
+    return {
+      ok: 1,
+      ozi: u.tg === r.s.tg ? 1 : 0,
+      by: str(await nameOfTg(S, u.tg, (await getUser(S, u.tg))?.name), 60),
+      les: { nm, fanN, sg: sg.map(x => ({ t: x.t, name: x.name, n: x.n })), qs: qs?.length || 0 },
+    };
+  },
+  async 'web.dars.nusxa'(S, b) {
+    const r = await me(S, b);
+    if (r.err) return r;
+    const u = await ulashilgan(S, b.id);
+    if (!u) return { err: 'id' };
+    const L = await list(S, r.s.tg);
+    if (L.length >= MAX) return { err: 'max', lim: MAX };
+    const les = cleanLes({ ...u.les, tags: [] }); // yangi id; guruh belgilari egasiniki — ko'chmaydi
+    await S.set('drs_' + r.s.tg, [les, ...L]);
+    return { ok: 1, id: les.id };
+  },
   async 'web.dars.del'(S, b) {
     const r = await me(S, b);
     if (r.err) return r;
@@ -356,6 +409,7 @@ export const PUBLIC_DARS = {
       'drs_' + r.s.tg,
       (await list(S, r.s.tg)).filter(x => x.id !== String(b.id || '')),
     );
+    if (ID_RE.test(String(b.id || '')) && (await S.get('drx_' + b.id)) === r.s.tg) await S.del('drx_' + b.id);
     if ((await S.get('drsl_' + r.s.tg))?.id === String(b.id || '')) await S.del('drsl_' + r.s.tg); // doskadagi dars o'chirilsa — doska yozuvi ham
     return { ok: 1 };
   },

@@ -11,6 +11,7 @@ import { sarlavha, kirishKerak, bosh, xato, tugma, xabarnoma } from '../ui/kompo
 import { ikon } from '../ui/ikon.js';
 import { TURLAR, OZ_K, oyinTanlovi, oyinNomi, daqiqa, jamiDaqiqa, darsYasash, nomYangila } from '../core/darsQurish.js';
 import { coinYangila } from '../ui/qobiq.js';
+import { ulashish } from '../ui/ulashish.js';
 import { savolYozish } from './savol-yozish.js';
 
 const YOL = [
@@ -107,6 +108,44 @@ function ozOl() {
   }
 }
 const SET_RE = /^[a-z0-9]{1,8}-[a-z0-9_]{1,24}$/;
+
+/** 15.12: darsni boshqa ustozga havola bilan berish — havola faqat shu bosilgach ishlaydi. */
+export const darsUlash = l =>
+  ulashish(l.nm, '/studiya/dars/' + l.id + '/nusxa', {
+    oldin: async () => {
+      const r = await api('web.dars.ulash', { token: S.token, id: l.id });
+      if (!r.ok) xabarnoma(xm(r.err), 'xato');
+      return !!r.ok;
+    },
+  });
+
+/** Ulashilgan dars: tarkibi va «O'zimga nusxalash». */
+export async function nusxaSahifa({ p }) {
+  const bosh0 = nom => sarlavha({ yol: YOL, nom });
+  if (!kirganmi()) return { title: 'Ulashilgan dars', node: h('div.sahifa', bosh0('Ulashilgan dars'), kirishKerak('Darsni nusxalash')) };
+  const r = await api('web.dars.korish', { token: S.token, id: p.id });
+  if (r.err) return { title: 'Ulashilgan dars', node: h('div.sahifa', bosh0('Ulashilgan dars'), bosh({ ikonka: 'dars', nom: 'Dars topilmadi', matn: 'Ustoz darsni o‘chirgan bo‘lishi mumkin.', amal: tugma('Studiya', { href: '/studiya' }) })) };
+  const nusxa = async e => {
+    e.currentTarget.disabled = true;
+    const n = await api('web.dars.nusxa', { token: S.token, id: p.id });
+    if (n.ok) return bor('/studiya/dars/' + n.id);
+    e.target.closest('button').disabled = false;
+    xabarnoma(xm(n.err), 'xato');
+  };
+  return {
+    title: r.les.nm,
+    node: h(
+      'div.sahifa',
+      bosh0(r.les.nm),
+      h(
+        'section.dm-karta',
+        h('p.dm-meta', [r.by && 'Ustoz: ' + r.by, r.les.fanN, jamiDaqiqa(r.les) + ' daqiqa', r.les.qs ? r.les.qs + ' ta o‘z savoli' : ''].filter(Boolean).join(' · ')),
+        h('ol.dm-ulash', ...r.les.sg.map((s, i) => h('li', h('span.dm-raqam', String(i + 1)), h('strong', s.name), h('small', daqiqa(s) + ' daqiqa')))),
+        r.ozi ? tugma('Tahrirlash', { href: '/studiya/dars/' + p.id }) : tugma('O‘zimga nusxalash', { ikonka: 'plus', onclick: nusxa }),
+      ),
+    ),
+  };
+}
 
 function royxat(L) {
   const qatorlar = L.map(l =>
@@ -224,6 +263,7 @@ function muharrir(l, fans) {
         'div.dm-bosh__amal',
         tugma('Doskada boshlash', { href: '/studiya/dars/' + encodeURIComponent(l.id) + '/efir', ikonka: 'oyinlar' }),
         tugma('Natijalar', { href: '/studiya/natija', tur: 'oq' }),
+        darsUlash(l),
         tugma('', { tur: 'oq', ikonka: 'yop', ariaLabel: 'Darsni o‘chirish', onclick: ochir }),
       ),
     ),

@@ -248,8 +248,19 @@
   color: var(--matn);
   transition: background var(--tez);
 }
-.ruyxat > .qator + .qator {
-  border-top: 1px solid var(--chiziq);
+/* 15.12: har qator — alohida oq karta (yumshoq soya) */
+.ruyxat:has(> .qator),
+.ruyxat.sert-dq {
+  gap: var(--s2);
+  background: none;
+  box-shadow: none;
+  border-radius: 0;
+  overflow: visible;
+}
+.ruyxat > .qator {
+  background: var(--yuza);
+  border-radius: var(--r);
+  box-shadow: var(--soya);
 }
 .qator:hover {
   background: var(--yuza-2);
@@ -280,6 +291,14 @@
   display: grid;
   gap: 4px;
 }
+.qator__meta > span:not(:has(svg)),
+.omq__meta > span:not(:has(svg)) {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
 .qator__nom {
   font-weight: 600;
   display: flex;
@@ -289,12 +308,12 @@
 }
 .qator__meta {
   display: flex;
-  flex-wrap: wrap;
+  min-width: 0;
   gap: 4px 16px;
   font-size: 13px;
   color: var(--matn-2);
 }
-.qator__meta > span {
+.qator__meta > span:has(svg) {
   display: inline-flex;
   align-items: center;
   gap: 4px;
@@ -1036,7 +1055,7 @@
 /* ommabop qatorlari */
 .omq-tor {
   display: grid;
-  gap: 4px 28px;
+  gap: 10px 16px;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
 }
 .omq {
@@ -1045,13 +1064,15 @@
   gap: 16px;
   align-items: center;
   min-height: 64px;
-  padding: 8px 4px;
-  border-radius: 14px;
+  padding: 10px 14px;
+  border-radius: var(--r);
+  background: var(--yuza);
+  box-shadow: var(--soya);
   color: var(--matn);
 }
 .omq:hover {
   text-decoration: none;
-  background: var(--yuza);
+  background: var(--yuza-2);
 }
 .omq__ikon {
   width: 46px;
@@ -1074,12 +1095,13 @@
 }
 .omq__meta {
   display: flex;
-  flex-wrap: wrap;
+  min-width: 0;
   gap: 4px 16px;
   font-size: 12.5px;
   color: var(--matn-3);
 }
-.omq__meta span {
+.omq__meta > span:has(svg) {
+  flex: none;
   display: inline-flex;
   align-items: center;
   gap: 4px;

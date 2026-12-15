@@ -3,6 +3,7 @@ import './jonli-yangi.css';
 import { h, mount } from '../core/dom.js';
 import { ikon } from '../ui/ikon.js';
 import { shakl } from '../oyin/shakl.js';
+import { bazadanTanla, aiSavollar } from './savol-manba.js';
 
 // N6: 7 savol turi
 export const SAVOL_TUR = {
@@ -78,8 +79,21 @@ export function savolYozish({ saqlangan = [], turlar = Object.keys(SAVOL_TUR), o
       (x.tur === 'test' || x.tur === 'tf') && h('input.kiritma', { value: x.e, maxlength: 300, placeholder: 'Izoh (ixtiyoriy): nega shu javob to‘g‘ri', 'aria-label': 'Izoh', oninput: ev => ((x.e = ev.target.value), ozgar()) }),
     );
   }
+  // 15.12: tayyor savollar — bazadan yoki AI'dan; bo'sh turgan savol o'rniga tushadi
+  const qosh = Y => {
+    for (let i = L.length; i--; ) if (!L[i].q.trim()) L.splice(i, 1);
+    L.push(...Y.map(ochish));
+    qayta();
+  };
+  const manba =
+    turlar.includes('test') &&
+    h(
+      'div.jy-manba',
+      h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => bazadanTanla(qosh) }, ikon('fanlar', { o: 18 }), h('span', 'Bazadan tanlash')),
+      h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => aiSavollar(qosh) }, ikon('uchqun', { o: 18 }), h('span', 'AI bilan savol yaratish')),
+    );
   function chizOz() {
-    mount(node, L.map(savolKarta), h('div.jy-qosh', turlar.map(k => [k, SAVOL_TUR[k]]).map(([k, [n, iz]]) => h('button.jy-qoshb', { type: 'button', onclick: () => (L.push(yangiSavol(k)), qayta(), node.querySelector('.jy-savol:last-of-type textarea')?.focus()) }, ikon('plus', { o: 16 }), h('b', n), h('small', iz)))));
+    mount(node, manba, L.map(savolKarta), h('div.jy-qosh', turlar.map(k => [k, SAVOL_TUR[k]]).map(([k, [n, iz]]) => h('button.jy-qoshb', { type: 'button', onclick: () => (L.push(yangiSavol(k)), qayta(), node.querySelector('.jy-savol:last-of-type textarea')?.focus()) }, ikon('plus', { o: 16 }), h('b', n), h('small', iz)))));
   }
   const qayta = () => (chizOz(), ozgar());
   const tayyor = () =>

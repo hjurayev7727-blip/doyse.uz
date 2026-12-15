@@ -406,11 +406,13 @@
 .g-variant--rasm img { width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; border-radius: 10px; background: var(--yuza-2, #f3f3f3); }
 /* S21: bitta «Nima yaratamiz?» tanlovi */
 .st-tanla { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 170px), 1fr)); }
-.st-tanla__k { display: flex; flex-direction: column; gap: 6px; padding: 8px; border-radius: 14px; border: 2px solid transparent; background: var(--oq, #fff); cursor: pointer; font: inherit; text-align: left; box-shadow: 0 1px 0 var(--chiziq, #eee); }
+.st-tanla__k { display: grid; grid-template-columns: 72px minmax(0, 1fr); column-gap: 12px; align-content: center; padding: 8px; border-radius: 14px; border: 2px solid transparent; background: var(--oq, #fff); cursor: pointer; font: inherit; text-align: left; box-shadow: 0 1px 0 var(--chiziq, #eee); }
 .st-tanla__k[aria-checked='true'] { border-color: var(--sariq); background: var(--sariq-och); }
-.st-tanla__k img { width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; border-radius: 10px; }
-.st-tanla__k strong { font-size: 15px; }
-.st-tanla__k small { color: var(--matn-2); font-size: 13px; line-height: 1.35; }
+.st-tanla__k img { width: 72px; height: 54px; object-fit: cover; border-radius: 10px; flex: none; }
+.st-tanla__k img { grid-row: span 2; }
+.st-tanla__k strong { font-size: 15px; align-self: end; }
+.st-tanla__k small { color: var(--matn-2); font-size: 13px; line-height: 1.35; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 479px) { .st-tanla__k { grid-template-columns: 48px minmax(0, 1fr); column-gap: 8px; } .st-tanla__k img { width: 48px; height: 48px; } .st-tanla__k strong { font-size: 14px; } }
 .st-boshqa { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 16px; }
 /* U31 (13.12): turlar 3×2 tekis to'r (telefonda 2 ustun); U30: tanlangan tur — alohida qadam sahifasi */
 .st-tanla { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); }
@@ -421,3 +423,37 @@ a.st-tanla__k:hover { border-color: var(--sariq); text-decoration: none; }
 .st-qadam img { width: 96px; height: 54px; object-fit: cover; border-radius: 10px; flex: none; }
 .st-qadam > div { flex: 1; min-width: 0; }
 .st-qadam p { margin: 2px 0 0; }
+
+/* ---------- 15.12: Studiya bosh ekrani ---------- */
+.st-yangi { display: flex; align-items: center; gap: 16px; min-height: 84px; margin-top: var(--s4); padding: 16px 20px; border-radius: var(--r); background: var(--sariq); color: var(--ustida-sariq); box-shadow: var(--soya); }
+.st-yangi:hover { text-decoration: none; background: var(--sariq-bos); }
+.st-yangi > span:nth-child(2) { flex: 1; display: grid; gap: 2px; }
+.st-yangi strong { font: 800 22px/1.2 var(--f-sarlavha); }
+.st-yangi small { font-size: 14px; }
+.st-yangi__ik { width: 52px; height: 52px; display: grid; place-items: center; flex: none; border-radius: 14px; background: #fff; }
+.dm-royxat--karta { padding: 0; gap: var(--s2); background: none; }
+.dm-royxat--karta > .dm-qator { border: 0; border-radius: var(--r); background: var(--yuza); box-shadow: var(--soya); }
+.dm-royxat--karta .dm-qator__matn { color: var(--matn); }
+.dm-royxat--karta .ulash-tug { margin-block: 0; }
+.qolip-tor { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: var(--s3); margin-top: var(--s3); }
+.qolip { display: grid; align-content: start; gap: 8px; padding: var(--s4); border-radius: var(--r); background: var(--p); color: var(--matn); box-shadow: var(--soya); transition: transform var(--tez) var(--ease); }
+.qolip:hover { text-decoration: none; transform: translateY(-2px); }
+.qolip strong { font-size: 16px; line-height: 1.3; }
+.qolip__ch { display: flex; flex-wrap: wrap; gap: 6px; }
+.qolip__ch span { padding: 3px 9px; border-radius: 999px; background: var(--yuza); font-size: 12.5px; color: var(--matn-2); }
+@media (max-width: 719px) { .qolip-tor { grid-template-columns: repeat(2, minmax(0, 1fr)); } .qolip { padding: var(--s3); } .qolip strong { font-size: 14.5px; } }
+/* yangi dars: yonida doska ko'rinishi */
+.g-usta:has(.st-korish) { max-width: 1120px; }
+.st-usta { display: grid; gap: var(--s4); grid-template-columns: minmax(0, 1fr) minmax(280px, 38%); align-items: start; }
+.st-korish { position: sticky; top: calc(var(--top-h) + 16px); display: grid; gap: 8px; }
+.st-doska { aspect-ratio: 16 / 9; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto; gap: 8px; padding: 14px; border-radius: var(--r); overflow: hidden; color: #fff; background: linear-gradient(rgb(15 23 42 / .74), rgb(15 23 42 / .74)), var(--fr, none) center / cover, #0f172a; box-shadow: var(--soya-kotar); }
+.st-doska__bosh { display: flex; justify-content: space-between; gap: 10px; font-size: 12px; }
+.st-doska__bosh strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.st-doska__bosh span { flex: none; color: var(--sariq); font-weight: 700; }
+.st-doska__q { margin: 0; align-self: center; text-align: center; font-size: 14px; font-weight: 600; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.st-doska__v { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.st-doska__v span { min-height: 26px; padding: 5px 8px; border-radius: 8px; font-size: 11px; font-weight: 600; line-height: 1.4; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; background: var(--dt-j0); }
+.st-doska__v span:nth-child(2) { background: var(--dt-j1); }
+.st-doska__v span:nth-child(3) { background: var(--dt-j2); }
+.st-doska__v span:nth-child(4) { background: var(--dt-j3); }
+@media (max-width: 1023px) { .st-usta { grid-template-columns: minmax(0, 1fr); } .st-korish { position: static; max-width: 480px; } }

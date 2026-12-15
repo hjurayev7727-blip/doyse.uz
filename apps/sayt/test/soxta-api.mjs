@@ -273,9 +273,12 @@ const POST = {
   'web.cls.journal': () => ({ ok: 1, tasks: [{ id: 't1', title: 'Zaruriy mudofaa', gid: 'jh-m03-quiz', until: Date.now() + 2 * 864e5 }, { id: 't2', title: 'Jinoyat tarkibi', gid: 'jh-m02-quiz', until: Date.now() - 864e5 }], lives: [{ title: 'Seminar 1', ts: Date.now() - 4 * 864e5 }], rows: [{ n: 1, name: 'Madina Rahimova', t: [90, 85], l: [100], ball: 275, avg: 92 }, { n: 2, name: 'Sardor Aliyev', t: [60, null], l: [70], ball: 130, avg: 65 }, { n: 3, name: 'Jasur Tursunov', t: [null, 40], l: [null], ball: 40, avg: 40 }] }),
   'web.cls.info': j => (j.kod === 'abc123' ? { ok: 1, nom: '3-guruh JH', fan: 'jh', ustoz: 'Aziz Karimov', n: 12 } : { err: 'kod' }),
   'web.cls.join': j => (!j.name ? { err: 'fio', name: 'Sardor' } : { ok: 1, id: 'c1', nom: '3-guruh JH' }),
-  'web.dars.list': j => ({ ok: 1, les: DARSLAR, ...(j.guruhlar ? { guruhlar: [{ c: 'c:cls00001', nom: '3-guruh JH', n: 24 }, { c: 'g:105', nom: '105-guruh' }] } : {}) }),
+  'web.dars.list': j => ({ ok: 1, les: DARSLAR, ot: { namuna01: { n: 4, ts: Date.now() - 2 * 864e5 } }, ...(j.guruhlar ? { guruhlar: [{ c: 'c:cls00001', nom: '3-guruh JH', n: 24 }, { c: 'g:105', nom: '105-guruh' }] } : {}) }),
   'web.dars.pult': j => ({ ok: 1, live: { id: 'namuna01', i: j.cmd === 'next' ? 2 : 1, code: '482913', pl: j.cmd ? { n: 1, cmd: j.cmd } : null }, dars: { nm: 'Zaruriy mudofaa', sg: DARSLAR[0].sg.map(x => ({ t: x.t, name: x.name })) } }),
   'duel.fanlar': () => ({ ok: 1, list: [{ id: 'jh', n: 'Jinoyat huquqi' }, { id: 'kh', n: 'Konstitutsiyaviy huquq' }, { id: 'fh', n: 'Fuqarolik huquqi' }] }),
+  'web.dars.ulash': () => ({ ok: 1 }),
+  'web.dars.korish': j => { const l = DARSLAR.find(x => x.id === j.id); return l ? { ok: 1, ozi: 0, by: 'Nodira Karimova', les: { nm: l.nm, fanN: l.fanN, sg: l.sg.map(x => ({ t: x.t, name: x.name, n: x.n })), qs: 0 } } : { err: 'id' }; },
+  'web.dars.nusxa': () => ({ ok: 1, id: 'namuna01' }),
   'web.dars.save': j => {
     const l = { ...j.les, id: j.les?.id || 'd' + Date.now().toString(36), ts: Date.now() };
     const i = DARSLAR.findIndex(x => x.id === l.id);
@@ -300,7 +303,7 @@ const POST = {
   'web.ug.mine': () => ({ ok: 1, list: [{ id: 'abc123defg', title: 'Mening testim', type: 'quiz', n: 3, p: 14, r: 4.5, k: 2, st: 'wait', ts: Date.now() - 864e5 }, { id: 'xyz987kart', title: 'Atamalar', type: 'xotira', n: 8, p: 3, r: 0, k: 0, st: '', ts: Date.now() - 5 * 864e5 }] }),
   'web.ug.stats': j => ({ ok: 1, game: { id: j.id, title: 'Mening testim', type: 'quiz', n: 3, p: 14, r: 4.5, k: 2, st: 'wait' }, rows: [{ n: 'Madina', ok: 3, nn: 3, t: Date.now() - 3600e3 }, { n: 'Jasur', ok: 2, nn: 3, t: Date.now() - 7200e3 }] }),
   'web.ug.save': j => (String(j.g?.title || '').length < 3 ? { err: 'title' } : { ok: 1, id: j.g.id || 'new1234567', st: j.g.pub ? 'wait' : '' }),
-  'web.ug.ai': j => (j.src === 'bank' ? { ok: 1, title: 'Bazadan test', items: [{ q: 'Zaruriy mudofaa qaysi moddada?', o: ['37', '38', '39', '40'], c: 0, e: 'JK 37' }, { q: 'Oxirgi zarurat qaysi moddada?', o: ['37', '38', '39', '40'], c: 1, e: '' }, { q: 'Aqli noraso shaxs?', o: ['17', '18', '19', '20'], c: 1, e: '' }], bank: 1 } : { err: 'off' }),
+  'web.ug.ai': j => (j.src === 'bank' ? { ok: 1, title: 'Bazadan test', items: [{ q: 'Zaruriy mudofaa qaysi moddada?', o: ['37', '38', '39', '40'], c: 0, e: 'JK 37' }, { q: 'Oxirgi zarurat qaysi moddada?', o: ['37', '38', '39', '40'], c: 1, e: '' }, { q: 'Aqli noraso shaxs?', o: ['17', '18', '19', '20'], c: 1, e: '' }], bank: 1 } : { ok: 1, title: j.topic, items: Array.from({ length: j.n || 8 }, (_, i) => ({ q: (i + 1) + '. ' + j.topic + ' bo‘yicha namuna savol?', o: ['Birinchi javob', 'Ikkinchi javob', 'Uchinchi javob', 'To‘rtinchi javob'], c: i % 4, e: 'Namuna izoh' })) }),
   'web.ug.del': () => ({ ok: 1 }),
   'web.dars.del': j => (DARSLAR.splice(DARSLAR.findIndex(x => x.id === j.id) >>> 0, 1), { ok: 1 }),
   // Y17 (15.12): Yangi yil marafoni (namuna: 3 kun olingan, bugun 10/10 — olish mumkin)

@@ -25,7 +25,11 @@
   height: 100vh;
   pointer-events: none;
 }
+/* 15.12 (Sultan): qor sahifada matn va kartalar ORQASIDAN yog'adi; faqat o'yin doskasida (o'z to'liq foni bor) oldinda */
 .bayram-qor {
+  z-index: -1;
+}
+html:has(.jl-doska, .jl) .bayram-qor {
   z-index: 35;
 }
 .bayram-salyut {
