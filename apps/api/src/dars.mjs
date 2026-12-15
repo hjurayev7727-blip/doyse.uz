@@ -8,7 +8,7 @@
 //     drsj_<tg>_<sinf> Guruhlar paneli: sinf xonasi keshi (10 daqiqa)
 import { who } from './sayt.mjs';
 import { now, rnd, dayTK } from './util.mjs';
-import { ugTeacher, ugPremium, ustOpen, kvRange, parse, liveOk, gameMeta } from './sayt3.mjs';
+import { ugTeacher, ugPremium, ustOpen, kvRange, parse, liveOk, xatolar, gameMeta } from './sayt3.mjs';
 import { ask, cost, month, rl } from './sayt4.mjs';
 import { journal as clsJournal, LIM } from './sinf.mjs';
 import { grJournal } from './teacher.mjs';
@@ -174,14 +174,16 @@ export function mergeRows(L) {
   const M = new Map();
   for (const r of L) {
     const k = r.tg ? 't' + r.tg : 'n' + String(r.n || '').toLowerCase(),
-      o = M.get(k) || { ...(r.tg ? { tg: r.tg } : {}), n: r.n, ok: 0, tot: 0 };
+      o = M.get(k) || { ...(r.tg ? { tg: r.tg } : {}), n: r.n, ok: 0, tot: 0, s: 0 };
     o.ok += r.ok;
     o.tot += r.tot;
+    o.s += r.s || 0;
+    if (r.bl) o.bl = [...(o.bl || []), ...r.bl];
     M.set(k, o);
   }
   return [...M.values()]
     .map(o => ({ ...o, b: o.tot ? Math.round((o.ok / o.tot) * 100) : 0 }))
-    .sort((a, c) => c.b - a.b || String(a.n).localeCompare(String(c.n)));
+    .sort((a, c) => c.s - a.s || c.b - a.b || String(a.n).localeCompare(String(c.n)));
 }
 export const accOf = rows => {
   const ok = rows.reduce((a, r) => a + r.ok, 0),
@@ -302,15 +304,17 @@ async function runRows(S, tg, codes) {
     for (const x of await kvRange(S, 'la_' + code + '_')) {
       const p = parse(x.v);
       if (!p) continue;
-      const [ok, tot] = liveOk(R, p);
+      // 15.12: darsdagi hamma o'yin — o'tgan bosqichlar (R.otgan, p.bos) + oxirgisi; qatnashmagan bosqichi 0
+      const O = R.otgan || [];
+      const [ok1, tot1] = liveOk(R, p);
+      const bl = O.map((x, i) => ({ t: x.t, n: x.n, ok: p.bos?.[i]?.ok || 0, s: p.bos?.[i]?.s || 0 }));
+      if (tot1) bl.push({ t: R.nom || R.title, n: tot1, ok: ok1, s: (p.s || 0) - (p.b0 || 0) });
+      const tot = bl.reduce((a, x) => a + x.n, 0);
       if (tot) {
         const n = str(p.n, 60) || 'Talaba';
-        rows.push({ tg: p.tg || 0, n, ok, tot });
+        rows.push({ tg: p.tg || 0, n, ok: bl.reduce((a, x) => a + x.ok, 0), tot, s: p.s || 0, bl });
         P.push(p);
-        const W = R.chain
-          ? p.w || []
-          : (R.qs || []).filter((Q, i) => i <= R.i && (Q.w ? p.a?.[i] !== 1 : p.a?.[i] !== Q.c)).map(Q => Q.q);
-        for (const q of W) {
+        for (const q of [...(p.xq || []), ...(tot1 ? xatolar(R, p) : [])]) {
           const k = str(q, 200);
           if (k) (X[k] ||= new Set()).add(n);
         }
@@ -321,7 +325,7 @@ async function runRows(S, tg, codes) {
     .map(([q, K]) => ({ q, k: [...K].slice(0, 200) }))
     .sort((a, c) => c.k.length - a.k.length)
     .slice(0, 40);
-  return { rows: mergeRows(rows), hard: hard(P).map(x => x.q), xato };
+  return { rows: mergeRows(rows), hard: xato.slice(0, 3).map(x => x.q), xato };
 }
 
 // 15.12: har dars necha marta o'tkazilgan va oxirgi marta qachon — natija yozuvlaridan (oxirgi RUNS ta)

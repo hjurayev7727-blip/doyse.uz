@@ -312,10 +312,14 @@ const KO_BLOCK = new Set([
 // ham sayt kirmasdi; bir Wi-Fi yoki mobil NAT ortidagilar bir-birini to'sardi. Kod, k, havola va Telegram imzosi taxmin qilinmaydi — keng chegara
 const OCHIQ_KIRISH = new Set(['web.login.start', 'web.login.poll', 'web.login.once', 'web.login.init']);
 // 16-poll (11): sayt amallariga IP bo'yicha limit — izolyat xotirasida (D1 ga yozuvsiz); kirish/token amallari qattiqroq
-function ipSlow(a, ip) {
+function ipSlow(a, ip, kim) {
   if (!ip || !/^(web\.|tg\.alogin|pay\.|stripe\.)/.test(a)) return false;
+  // 15.12: dars paytida butun sinf bitta Wi-Fi IP dan: telefonlar har 2 soniyada so'raydi, ustoz doskasi ham shu IP da — alohida keng chegara
+  if (/^web\.(dosye|dars|live)\.(?!ai)/.test(a)) return !rateOk('ipD:' + ip, 3000);
   if (OCHIQ_KIRISH.has(a)) return !rateOk('ipK:' + ip, 600);
   const strict = /^(web\.login\.|tg\.alogin|web\.tok|web\.admtok)/.test(a);
+  // kirgan foydalanuvchi — o'z hisobi bo'yicha (30 talaba QR ni birga skaner qilsa hammasi ochilsin), IP bo'yicha umumiy keng chegara
+  if (!strict && kim) return !rateOk('ip:' + ip + kim, 60) || !rateOk('ipU:' + ip, 1500);
   return !rateOk((strict ? 'ipL:' : 'ip:') + ip, strict ? 10 : 60);
 }
 // 16.11 audit: izolyat xotirasidagi hisob har Worker nusxasida alohida — yozuv/og'ir ochiq amallarga D1 dagi umumiy hisoblagich (sayt4 rl).
@@ -349,7 +353,7 @@ async function handle(S, b) {
   const a = String(b.a || '');
   S.tag = a.slice(0, 40) || '?'; // 13.12 (D1 limiti): o'qishlar shu amal nomiga yoziladi (ops.mjs d1Top)
   tagReq(S.tag);
-  if (ipSlow(a, b._ip)) return { err: 'slow' };
+  if (ipSlow(a, b._ip, String(b.token || b.stok || '').slice(0, 32))) return { err: 'slow' };
   if (await d1Slow(S, a, b)) return { err: 'slow' };
   await loadGroups(S);
   if (ADMIN[a]) {

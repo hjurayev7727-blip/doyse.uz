@@ -42,7 +42,8 @@ export function sozlama(o = {}, tmStd = 20) {
     late: o.late === 0 || o.late === '0' ? 0 : 1, // kech qo'shilish
     tel: o.tel === 0 || o.tel === '0' ? 0 : 1, // telefonda savol matni
     pu: o.pu === 0 || o.pu === '0' ? 0 : 1, // kuchaytirgichlar
-    jam: [0, 2, 3, 4].includes(+o.jam) ? +o.jam : 0,
+    // 15.12: dars doskasida (12 katak, arqon) jamoa shart — tanlanmasa 2 ta; telefonda ham jamoasi ko'rinadi
+    jam: [2, 3, 4].includes(+o.jam) ? +o.jam : o.rj === 'dg' ? 2 : 0,
     hk: +o.jam && o.hk ? 1 : 0, // jamoa hamkorligi (Quizlet Live)
     rj: ['oddiy', 'self', 'tx', 'dg'].includes(o.rj) ? o.rj : 'oddiy', // birga / o'z tezligida / savol taxtasi / dars doskasi (B-tur)
     hodisa: o.hodisa === 0 || o.hodisa === '0' ? 0 : 1, // B20: tasodifiy hodisa kartalari
