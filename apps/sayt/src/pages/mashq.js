@@ -12,6 +12,7 @@ import { bor } from '../core/router.js';
 import { chiqishSora, orqagaQayt } from '../core/orqaga.js';
 import { sarlavha, kirishKerak, bosh, tugma, xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { chal } from '../core/ovoz.js';
 
 const sert = q => q.get('bank') === 'sert';
 export const REJIM = {
@@ -111,6 +112,7 @@ export default async function mashq({ p, query }) {
   return { title: nom2, node: ijro({ R, rejim: p.rejim, nom: nom2, yol: yol2, r, qs, query }) };
 }
 
+const TEST_RANG = ['#1d3a8a', '#7a2e12', '#14532d', '#5b2185', '#0f5f5a', '#8a3a0e', '#1e4e79'];
 const MAQTOV = ['Barakalla!', 'Zo‘r!', 'Aynan shunday!', 'Ajoyib!', 'Mana bu javob!'];
 
 function ijro({ R, rejim, nom, yol, r, qs, query }) {
@@ -133,7 +135,12 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     i = bosh0 < 0 ? Math.min(res.length, N - 1) : bosh0;
   }
   let kutish = false;
-  const ildiz = h('div.imt');
+  // J4 (15.12, Sultan): test foni — mavzu (fan) rasmi + rangli qatlam; J7: tepada progress, seriya, ball
+  const fan = rejim === 'mavzu' ? String(query.get('set') || '').split('-')[0] : sert(query) ? 'sert' : '';
+  const ildiz = h('div.imt.imt--sahna', { style: { '--t-rasm': (fan ? `url(/rasm/muqova/${fan}.webp), ` : '') + 'url(/rasm/kampus/imtihon.webp)', '--t-rang': TEST_RANG[[...fan].reduce((a, c) => a + c.charCodeAt(0), 0) % TEST_RANG.length] } });
+  let ball = 0;
+  const xatoList = [];
+  const hud = h('span.imt-hud');
   const karta = h('section.imt-savol', { tabIndex: -1, 'aria-live': 'polite' });
   const chiziq = h('i');
   const hisob = h('span.imt-hisob');
@@ -175,6 +182,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     const k = res.length;
     hisob.textContent = Math.min(i + 1, N) + ' / ' + N;
     chiziq.style.width = (k / N) * 100 + '%';
+    mount(hud, ketma() >= 2 ? h('b.imt-hud__seriya', '🔥 ' + ketma()) : null, h('b.imt-hud__ball', son(ball) + ' ball'));
     const javobBor = tanlov !== null;
     const tog = javobBor && tanlov === q.c;
     mount(
@@ -183,8 +191,8 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
       h('p.imt-savol__matn', manbaAjrat(q.q)[0]),
       manbaAjrat(q.q)[1] && h('p.imt-savol__manba', ikon('kitob', { o: 14 }), manbaAjrat(q.q)[1]),
       h(
-        'div.imt-variant',
-        { role: 'radiogroup', 'aria-label': 'Javob variantlari' },
+        'div.imt-variant.imt-variant--rang',
+        { role: 'radiogroup', 'aria-label': 'Javob variantlari', class: (q.o || []).some(v => String(v).length > 70) ? 'imt-variant--uzun' : '' },
         (q.o || []).map((v, j) =>
           h(
             'button.imt-v',
@@ -193,7 +201,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
               role: 'radio',
               disabled: javobBor || kutish,
               'aria-checked': tanlov === j ? 'true' : 'false',
-              class: javobBor ? (j === q.c ? 'imt-v--togri' : j === tanlov ? 'imt-v--xato' : 'imt-v--sokin') : '',
+              class: 'imt-v--k' + (j % 4) + ' ' + (javobBor ? (j === q.c ? 'imt-v--togri' : j === tanlov ? 'imt-v--xato' : 'imt-v--sokin') : ''),
               onclick: () => javob(j),
             },
             h('span.imt-v__harf', 'ABCDEFGH'[j]),
@@ -210,13 +218,17 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
           q.e && h('p', q.e),
           q.s && h('p.imt-tahlil__modda', ikon('maqola', { o: 14 }), q.s),
           // J21: qiyin savolni umumiy chatga — «Do'stdan so'rash»
-          !tog && S.stok && tugma('Do‘stdan so‘rash', { tur: 'oq', kichik: true, ikonka: 'chat', onclick: () => import('./chat.js').then(m => m.yuborishOyna({ k: 'q', t: q.q, o: q.o || [] })) }),
+          // J6 (15.12): izoh pastdan chiqadigan varaqda, «Keyingi» shu yerda
+          h(
+            'div.imt-fikr__amal',
+            !tog && S.stok && tugma('Do‘stdan so‘rash', { tur: 'oq', kichik: true, ikonka: 'chat', onclick: () => import('./chat.js').then(m => m.yuborishOyna({ k: 'q', t: q.q, o: q.o || [] })) }),
+            tugma(i + 1 >= N || (R.sprint && xatolar >= 3) ? 'Natijani ko‘rish' : 'Keyingi', { onclick: keyingi, ikonka: 'strelka' }),
+          ),
         ),
     );
     mount(
       pastki,
       h('span.imt-hisob', ketma() >= 2 ? h('b.imt-seriya', '🔥 ' + ketma() + ' ketma-ket') : res.filter(x => x.ok).length + " ta to'g'ri"),
-      javobBor && !R.blits && tugma(i + 1 >= N || (R.sprint && xatolar >= 3) ? 'Natijani ko‘rish' : 'Keyingi', { onclick: keyingi, ikonka: 'strelka' }),
     );
   }
 
@@ -238,6 +250,9 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     const ok = j === q.c ? 1 : 0;
     if (!ok) xatolar++;
     res.push({ id: q.id, ok, a: j });
+    if (ok) ball += 100 + 10 * Math.min(ketma() - 1, 10);
+    else if (xatoList.length < 30) xatoList.push({ q: manbaAjrat(q.q)[0], siz: q.o?.[j], togri: q.o?.[q.c], e: q.e });
+    chal(ok ? 'togri' : 'xato');
     if (rejim === 'mavzu') ozlashYoz(query.get('set') || '', q.id, ok, r.jami);
     if (rejim === 'bugun')
       api('dt.ans', { stok: S.stok, i, j }).then(x => {
@@ -304,7 +319,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     }
     const [d] = await Promise.all(sorov);
     document.documentElement.classList.remove('toliq-ekran');
-    mount(ildiz, natija({ nom, yol, n, ok, dg: rejim === 'diagnostika' && d?.ok ? d : null, fin, rejim, query, dl: rejim === 'duel' ? { ...(d || {}), raqib: r.opp } : null }));
+    mount(ildiz, natija({ ball, xatoList, nom, yol, n, ok, dg: rejim === 'diagnostika' && d?.ok ? d : null, fin, rejim, query, dl: rejim === 'duel' ? { ...(d || {}), raqib: r.opp } : null }));
     scrollTo({ top: 0 });
   }
 
@@ -315,6 +330,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
       h('button.imt-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => chiqishSora(() => (clearInterval(taymer), orqagaQayt()), R.davomli ? { matn: 'Javoblaringiz saqlandi — keyin shu joydan davom etasiz.' } : {}) }, ikon('yop', { o: 20 })),
       h('div.imt-yuqori__nom', h('strong', nom), h('span', rejim === 'duel' && r.opp ? 'Raqib: ' + (r.opp.name || 'o‘yinchi') : R.izoh)),
       soatQuti,
+      hud,
       h('span.imt-yuqori__hisob', hisob),
     ),
     h('div.imt-tana.imt-tana--yakka', h('div.imt-asosiy', h('div.imt-progress', { 'aria-hidden': 'true' }, chiziq), karta, pastki)),
@@ -346,11 +362,13 @@ function bayram(foiz, rejim) {
   );
 }
 
-function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl }) {
+function natija({ ball = 0, xatoList = [], nom, yol, n, ok, dg, fin, rejim, query, dl }) {
   const foiz = n ? Math.round((ok / n) * 100) : 0;
   return h(
     'div.sahifa.imt-natija',
     sarlavha({ yol, nom: 'Natija: ' + nom }),
+    // J17 (15.12): katta ball + xatolar + keyingi qadam
+    h('section.imt-katta-ball', h('strong', son(ball)), h('span', 'ball · ' + ok + ' / ' + n + ' to‘g‘ri')),
     bayram(foiz, rejim),
     h(
       'section.karta.imt-ball',
@@ -373,6 +391,13 @@ function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl }) {
         ),
       ),
     ),
+    xatoList.length
+      ? h(
+          'section.karta.imt-xatolar',
+          h('h2.h3', 'Xatolar ustida ishlang (' + xatoList.length + ')'),
+          h('ol', xatoList.map(x => h('li', h('p.imt-xatolar__q', x.q), x.siz != null && h('p.imt-xatolar__siz', 'Siz: ', x.siz), h('p.imt-xatolar__togri', 'To‘g‘ri: ', h('strong', x.togri ?? '')), x.e && h('p.kichik', x.e)))),
+        )
+      : null,
     query && null,
   );
 }

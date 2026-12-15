@@ -9,6 +9,7 @@ import './styles/qobiq.css';
 import './styles/komponent.css';
 import './styles/harakat.css';
 import './styles/bayram.css';
+import './styles/sodda.css';
 import { bayramYukla } from './core/bayram.js';
 import { harakatlar } from './core/harakat.js';
 import { tekshiruvUrnat } from './core/tekshiruv.js';
@@ -117,6 +118,11 @@ async function chiz(r) {
   const meniki = ++navbat;
   qobiqYangila(r.path);
   document.documentElement.classList.toggle('toliq-ekran', !!r.y?.toliq); // N4: test/o'yin — menyusiz
+  // J2/J3/J16 (15.12): footer faqat bosh sahifada; qidiruv maydoni bosh sahifa va katalogda; test/kazus/o'yinda qor yo'q
+  const de = document.documentElement;
+  de.classList.toggle('bosh-sahifa', r.path === '/');
+  de.classList.toggle('katalog-sahifa', /^\/(hammasi|qidiruv)?$/.test(r.path));
+  de.classList.toggle('qorsiz', !!r.y?.toliq || /^\/(oyin|mashq|imtihon|kazus|kartochka|duel|jonli|sertifikat\/(test|sinov|kunlik))(\/|$)/.test(r.path));
   orqagaTugma(ota(r.path), !!r.y?.toliq); // K3: Telegram «Orqaga» ham saytdagi strelka bilan bir xil ishlaydi
   const yukla = r.y ? r.y.yukla : P.topilmadi;
   asosiy.setAttribute('aria-busy', 'true');

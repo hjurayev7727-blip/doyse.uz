@@ -12,6 +12,7 @@ import { sarlavha, kirishKerak, bosh, tugma, xabarnoma } from '../ui/komponent.j
 import { ikon } from '../ui/ikon.js';
 import { MEXANIKA } from '../data/katalog.js';
 import { MEX, TALAB, TAYYOR } from '../oyin/mexanika.js';
+import { mavzuTanlagich, mavzularYig } from './mavzu-tanlov.js';
 
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
 const mex = k => MEXANIKA.find(x => x.id === k);
@@ -58,6 +59,19 @@ export default async function oyin({ p, query }) {
   if (!zanjir.length) zanjir = ['quiz'];
   const nom = zanjir.length === 1 ? mex(zanjir[0])?.nom || "O'yin" : "O'yinlar zanjiri";
   if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), kirishKerak("O'ynash")) };
+  // J1 (15.12, Sultan): o'yin sahifasi — faqat fan va mavzu; zanjir quruvchi faqat Studiyadan (?zanjir=1)
+  if (MEX[id] && query.get('go') !== '1' && query.get('zanjir') !== '1' && zanjir.length === 1) {
+    const o = mex(zanjir[0]);
+    return {
+      title: nom,
+      node: h(
+        'div.sahifa.oy-oddiy',
+        sarlavha({ yol: YOL, nom: o.nom }),
+        h('section.mk-bosh.mk-bosh--sahifa', { style: { '--mk-rasm': `url(${o.rasm})` } }, h('div.mk-bosh__matn', h('span.kichik', 'O‘yin'), h('strong', o.nom), h('span', o.tavsif))),
+        h('section.karta.oy-oddiy__tanla', mavzuTanlagich(o, { MAV: mavzularYig(list), fanN, joriyFan: MAV.get(setId)?.fan || S.joriyFan })),
+      ),
+    };
+  }
   if (!setId) setId = [...MAV.keys()].find(k => k.startsWith((S.joriyFan || 'jh') + '-')) || [...MAV.keys()][0] || '';
   const node = sozlash({ MAV, fanN, zanjir, setId, gid });
   // P81 (12.12): mavzu oynasidan yoki yakka o'yindan — zanjir quruvchisiz darhol boshlanadi
@@ -140,7 +154,7 @@ function sozlash({ MAV, fanN, zanjir, setId, gid }) {
   const xabar = h('div');
   return h(
     'div.sahifa.oy-sozlash',
-    sarlavha({ yol: YOL, nom: "O'yin tayyorlash", izoh: "Mavzuni tanlang, o'yinlarni zanjirga qo'shing va boshlang" }),
+    sarlavha({ yol: [{ nom: 'Studiya', url: '/studiya' }], nom: "O'yinlar zanjiri", izoh: "Mavzuni tanlang, o'yinlarni zanjirga qo'shing va boshlang" }),
     h(
       'section.karta.oy-qadam',
       h('h2.h3', '1. Mavzu'),
@@ -258,6 +272,9 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
     const key = zanjir[k];
     const o = mex(key);
     nomEl.textContent = o.nom;
+    // J15 (15.12): har o'yin o'z sahnasida — o'yin rasmi fon, maydon oq sahna kartasida
+    ekran.dataset.o = key;
+    ekran.style.setProperty('--o-rasm', `url(${o.rasm})`);
     nuqtaChiz();
     const tur = TALAB[key][0];
     const n = son?.[key] || (yakka && zanjir.length === 1 && TALAB[key][0] === 'q' ? 10 : TALAB[key][1]);

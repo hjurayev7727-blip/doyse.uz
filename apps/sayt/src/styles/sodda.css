@@ -1,0 +1,722 @@
+/* 15.12 (Sultan, jonli sayt tuzatishlari J1–J22). Oxirida import qilinadi. */
+
+/* ---------- J3: footer faqat bosh sahifada ---------- */
+html:not(.bosh-sahifa) .futer {
+  display: none;
+}
+
+/* ---------- J2: qidiruv maydoni faqat bosh sahifa va katalogda; boshqa joyda — lupa tugmasi ---------- */
+@media (min-width: 1024px) {
+  html:not(.katalog-sahifa) .yuqori .qidir {
+    display: none;
+  }
+  html:not(.katalog-sahifa) .yuqori .yuqori__qidtel {
+    display: grid !important;
+  }
+}
+
+/* ---------- J16: test, kazus, o'yin ichida qor yo'q ---------- */
+html.qorsiz .bayram-qor,
+html.qorsiz .btn--sariq::before {
+  display: none;
+}
+
+/* ---------- J4–J7: test ekrani — mavzu rasmi + rangli fon, 2×2 rangli tugmalar ---------- */
+.imt--sahna {
+  position: relative;
+  isolation: isolate;
+  background: var(--t-rang, #1d3a8a);
+}
+.imt--sahna::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background-image: var(--t-rasm);
+  background-size: cover;
+  background-position: center;
+}
+.imt--sahna::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: color-mix(in srgb, var(--t-rang, #1d3a8a) 78%, transparent);
+}
+.imt--sahna .imt-yuqori {
+  background: var(--yuza);
+}
+.imt-hud {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.imt-hud b {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  background: var(--yuza-2);
+  white-space: nowrap;
+}
+.imt-hud__seriya {
+  background: #fff1e0 !important;
+  color: #b45309;
+}
+.imt--sahna .imt-tana--yakka .imt-asosiy {
+  min-height: 0;
+  padding-bottom: 180px;
+}
+.imt--sahna .imt-progress {
+  background: rgba(255, 255, 255, 0.25);
+}
+.imt--sahna .imt-tana--yakka .imt-savol {
+  flex: none;
+  border-radius: 24px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+}
+.imt--sahna .imt-tana--yakka .imt-savol__matn {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 24px;
+}
+.imt--sahna .imt-tana--yakka .imt-variant {
+  margin-top: 0;
+}
+.imt-variant--rang {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.imt-variant--rang.imt-variant--uzun {
+  grid-template-columns: 1fr;
+}
+.imt-variant--rang .imt-v {
+  --v: #e21b3c;
+  min-height: 88px;
+  align-items: center;
+  border: 0;
+  border-radius: 16px;
+  padding: 16px 18px;
+  background: var(--v);
+  color: #fff;
+  font-weight: 700;
+  font-size: 17px;
+  box-shadow: 0 4px 0 color-mix(in srgb, var(--v) 70%, #000);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.2s ease, filter 0.2s ease;
+}
+.imt-variant--rang .imt-v--k1 {
+  --v: #1368ce;
+}
+.imt-variant--rang .imt-v--k2 {
+  --v: #c98a00;
+}
+.imt-variant--rang .imt-v--k3 {
+  --v: #26890c;
+}
+.imt-variant--rang .imt-v:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  border: 0;
+}
+.imt-variant--rang .imt-v:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--v) 70%, #000);
+}
+.imt-variant--rang .imt-v__harf {
+  width: 34px;
+  height: 34px;
+  background: rgba(255, 255, 255, 0.22);
+  color: #fff;
+  font-size: 15px;
+}
+.imt-variant--rang .imt-v--togri,
+.imt-variant--rang .imt-v--togri:hover {
+  --v: var(--ok);
+  background: var(--ok);
+  opacity: 1;
+  box-shadow: 0 0 0 4px #fff, 0 0 0 7px var(--ok);
+}
+.imt-variant--rang .imt-v--togri .imt-v__harf,
+.imt-variant--rang .imt-v--xato .imt-v__harf {
+  background: rgba(255, 255, 255, 0.3);
+}
+.imt-variant--rang .imt-v--xato,
+.imt-variant--rang .imt-v--xato:hover {
+  --v: var(--xato);
+  background: var(--xato);
+  opacity: 1;
+}
+.imt-variant--rang .imt-v--sokin {
+  opacity: 0.35;
+  filter: saturate(0.4);
+}
+@media (max-width: 599px) {
+  .imt-variant--rang {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .imt-variant--rang .imt-v {
+    min-height: 64px;
+    font-size: 16px;
+  }
+  .imt--sahna .imt-tana--yakka .imt-savol__matn {
+    font-size: 19px;
+  }
+  .imt-hud__ball {
+    display: none !important;
+  }
+}
+
+/* J6: javobdan keyin izoh pastdan chiqadi */
+.imt--sahna .imt-fikr {
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  z-index: 30;
+  width: min(760px, 100%);
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 18px 20px calc(18px + env(safe-area-inset-bottom));
+  border-radius: 24px 24px 0 0;
+  background: var(--yuza);
+  box-shadow: 0 -12px 40px rgba(0, 0, 0, 0.25);
+  border-top: 6px solid currentColor;
+  animation: imt-varaq 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+  max-height: 60dvh;
+  overflow: auto;
+}
+.imt--sahna .imt-fikr strong {
+  font-size: 18px;
+}
+.imt-fikr__amal {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+.imt-fikr__amal .btn:last-child {
+  min-width: 160px;
+}
+@keyframes imt-varaq {
+  from {
+    transform: translate(-50%, 100%);
+  }
+}
+.imt--sahna .imt-pastki {
+  background: transparent !important;
+  color: #fff;
+}
+.imt--sahna .imt-pastki .imt-hisob {
+  color: #fff;
+}
+@media (prefers-reduced-motion: reduce) {
+  .imt--sahna .imt-fikr {
+    animation: none;
+  }
+}
+
+/* J17: natija — katta ball va xatolar */
+.imt-katta-ball {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 28px 16px 8px;
+  text-align: center;
+}
+.imt-katta-ball strong {
+  font-family: var(--f-sarlavha);
+  font-size: clamp(56px, 10vw, 88px);
+  line-height: 1;
+  font-weight: 800;
+}
+.imt-katta-ball span {
+  color: var(--matn-2);
+  font-size: 16px;
+}
+.imt-xatolar ol {
+  display: grid;
+  gap: 12px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: x;
+}
+.imt-xatolar li {
+  counter-increment: x;
+  position: relative;
+  padding: 14px 16px 14px 56px;
+  border-radius: 14px;
+  background: var(--yuza-2);
+}
+.imt-xatolar li::before {
+  content: counter(x);
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--xato);
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+}
+.imt-xatolar p {
+  margin: 0 0 4px;
+}
+.imt-xatolar__q {
+  font-weight: 700;
+}
+.imt-xatolar__siz {
+  color: var(--xato);
+  text-decoration: line-through;
+}
+.imt-xatolar__togri {
+  color: var(--ok);
+}
+
+/* ---------- J15: har o'yin o'z sahnasida ---------- */
+.o-ekran[data-o] {
+  position: relative;
+  isolation: isolate;
+  background: #14213a;
+}
+.o-ekran[data-o]::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background: var(--o-rasm) center / cover no-repeat;
+  filter: saturate(1.1);
+}
+.o-ekran[data-o]::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: rgba(14, 22, 40, 0.42);
+}
+.o-ekran[data-o] .o-maydon {
+  flex: none;
+  margin: 28px auto 40px;
+  width: min(980px, calc(100% - 32px));
+  border-radius: 28px;
+  background: var(--yuza);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+}
+@media (max-width: 599px) {
+  .o-ekran[data-o] .o-maydon {
+    margin: 12px auto 24px;
+    width: calc(100% - 20px);
+    border-radius: 20px;
+    padding: 16px 12px 24px;
+  }
+}
+
+/* ---------- J1/J11: o'yin boshlash — rasmli sarlavha + raqamli mavzu kartalari ---------- */
+.mk-oyna {
+  width: min(96vw, 860px);
+}
+.mk-bosh {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 170px;
+  padding: 20px;
+  color: #fff;
+  background: #14213a var(--mk-rasm) center / cover no-repeat;
+  isolation: isolate;
+}
+.mk-bosh::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, rgba(10, 16, 30, 0) 20%, rgba(10, 16, 30, 0.78));
+}
+.mk-bosh .ibtn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: rgba(255, 255, 255, 0.92);
+}
+.mk-bosh__matn {
+  display: grid;
+  gap: 2px;
+}
+.mk-bosh__matn .kichik {
+  color: rgba(255, 255, 255, 0.8);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 12px;
+}
+.mk-bosh__matn strong {
+  font-family: var(--f-sarlavha);
+  font-size: 28px;
+  line-height: 1.15;
+}
+.mk-bosh--sahifa {
+  min-height: 220px;
+  border-radius: 24px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+.mk-tanla {
+  display: grid;
+  gap: 12px;
+}
+.mk-fan {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+}
+.mk-fan select {
+  flex: 1;
+}
+.mk-izoh {
+  margin: 0;
+  color: var(--matn-2);
+  font-size: 14px;
+}
+.mk-tor {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.mk {
+  display: grid;
+  grid-template-columns: 44px 1fr 28px;
+  align-items: center;
+  gap: 12px;
+  height: 100%;
+  padding: 14px;
+  border-radius: 16px;
+  background: var(--yuza);
+  box-shadow: 0 0 0 1px var(--chiziq);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.mk:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 0 2px var(--sariq), 0 10px 24px rgba(16, 24, 40, 0.08);
+}
+.mk:active {
+  transform: scale(0.98);
+}
+.mk__n {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: var(--sariq);
+  color: var(--ustida-sariq, #1a1712);
+  font-family: var(--f-sarlavha);
+  font-weight: 800;
+  font-size: 18px;
+}
+.mk__matn {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+.mk__matn strong {
+  font-size: 15px;
+  line-height: 1.35;
+}
+.mk__chiziq {
+  height: 6px;
+  border-radius: 6px;
+  background: var(--yuza-2);
+  overflow: hidden;
+}
+.mk__chiziq i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--ok);
+}
+.mk__ochir {
+  color: var(--matn-3);
+}
+.mt-bosh {
+  padding: 24px;
+  text-align: center;
+  color: var(--matn-2);
+}
+@media (max-width: 599px) {
+  .mk-tor {
+    grid-template-columns: 1fr;
+  }
+  .mk-bosh__matn strong {
+    font-size: 22px;
+  }
+}
+
+/* ---------- J8/J9/J10: kazus — Yechish / Javobni ko'rish, chap-o'ng, ag'dariladigan kartalar ---------- */
+.kz-rejim {
+  display: inline-grid;
+  grid-auto-flow: column;
+  gap: 4px;
+  padding: 4px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+  background: var(--yuza-2);
+}
+.kz-rejim a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 20px;
+  border-radius: 12px;
+  font-weight: 700;
+  color: var(--matn-2);
+  text-decoration: none;
+}
+.kz-rejim a.faol {
+  background: var(--yuza);
+  color: var(--matn);
+  box-shadow: 0 2px 8px rgba(16, 24, 40, 0.1);
+}
+.kz-ikki {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 24px;
+  align-items: start;
+}
+.kz-chap {
+  position: sticky;
+  top: calc(var(--top-h, 64px) + 16px);
+  max-height: calc(100dvh - var(--top-h, 64px) - 32px);
+  overflow: auto;
+  border-radius: var(--r);
+}
+.kz-holat {
+  border-left: 6px solid var(--sariq);
+}
+.kz-holat .kz-matn {
+  font-size: 16px;
+  line-height: 1.65;
+}
+.kz-ong {
+  display: grid;
+  gap: 16px;
+}
+.kz-ong__bosh {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+.kz-ong__bosh h2 {
+  margin: 0;
+}
+.kz-ong__bosh p {
+  margin: 4px 0 0;
+}
+@media (max-width: 899px) {
+  .kz-ikki {
+    grid-template-columns: 1fr;
+  }
+  .kz-chap {
+    position: static;
+    max-height: none;
+  }
+}
+.kz-ag {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.kz-ag__k {
+  position: relative;
+  display: grid;
+  width: 100%;
+  min-height: 190px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  perspective: 1000px;
+}
+.kz-ag__old,
+.kz-ag__orqa {
+  grid-area: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px;
+  border-radius: 18px;
+  backface-visibility: hidden;
+  transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+  line-height: 1.45;
+}
+.kz-ag__old {
+  background: var(--kok, #1a1712);
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+}
+.kz-ag__old small {
+  margin-top: auto;
+  color: var(--sariq);
+  font-weight: 600;
+}
+.kz-ag__orqa {
+  background: var(--ok-och);
+  color: var(--matn);
+  transform: rotateY(180deg);
+  box-shadow: inset 0 0 0 2px var(--ok);
+}
+.kz-ag__k[aria-pressed='true'] .kz-ag__old {
+  transform: rotateY(-180deg);
+}
+.kz-ag__k[aria-pressed='true'] .kz-ag__orqa {
+  transform: rotateY(0);
+}
+.kz-ag__n {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--sariq);
+  color: var(--ustida-sariq, #1a1712);
+  font-weight: 800;
+  flex: none;
+}
+.kz-ag__orqa .kz-ag__n {
+  background: var(--ok);
+  color: #fff;
+}
+@media (prefers-reduced-motion: reduce) {
+  .kz-ag__old,
+  .kz-ag__orqa {
+    transition: none;
+  }
+}
+
+.kz-rejim {
+  justify-self: start;
+}
+.kz-ag li {
+  display: grid;
+}
+
+/* ---------- J14: Studiya — 3 ta katta rasmli karta ---------- */
+.st-uch {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.st-uch__k {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 14px;
+  min-height: 340px;
+  padding: 22px;
+  border-radius: 24px;
+  overflow: hidden;
+  color: #fff;
+  text-decoration: none;
+  background: #14213a var(--st-rasm) center / cover no-repeat;
+  box-shadow: 0 10px 30px rgba(16, 24, 40, 0.12);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.st-uch__k::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, rgba(10, 16, 30, 0) 30%, rgba(10, 16, 30, 0.85));
+}
+.st-uch__k:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(16, 24, 40, 0.2);
+}
+.st-uch__k:active {
+  transform: scale(0.98);
+}
+.st-uch__n {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--sariq);
+  color: var(--ustida-sariq, #1a1712);
+  font-family: var(--f-sarlavha);
+  font-weight: 800;
+}
+.st-uch__matn {
+  display: grid;
+  gap: 6px;
+}
+.st-uch__matn strong {
+  font-family: var(--f-sarlavha);
+  font-size: 24px;
+  line-height: 1.15;
+}
+.st-uch__matn small {
+  font-size: 14px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.88);
+}
+.st-uch__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: var(--sariq);
+  color: var(--ustida-sariq, #1a1712);
+  font-weight: 700;
+}
+@media (max-width: 899px) {
+  .st-uch {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .st-uch__k {
+    min-height: 200px;
+  }
+}
+main .st-uch__k .st-uch__matn small {
+  display: block;
+}
+button.mk {
+  width: 100%;
+  border: 0;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
