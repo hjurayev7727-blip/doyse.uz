@@ -577,16 +577,26 @@ export async function doskaSahifa(kod, o = {}) {
     return h(
       'div.jl-boshqaruv',
       h('button.jl-chiq', { type: 'button', onclick: () => (stop(), o.qayt ? o.qayt() : bor(qayt)), 'aria-label': dars || o.qayt ? 'Darsga qaytish' : 'Doskadan chiqish' }, ikon('yop', { o: 20 })),
-      s.ph !== 'lobby' && h('div.jl-kod', h('span', ikon('qr', { o: 14 })), h('strong', kod.slice(0, 3) + ' ' + kod.slice(3))),
+      h('span.jl-boshqaruv__nom', s.title),
+      !zan && ['q', 'rev'].includes(s.ph) && (s.o?.rj || 'oddiy') === 'oddiy' && s.n ? h('span.jl-qadamlar', { 'aria-label': 'Savollar' }, Array.from({ length: Math.min(40, s.n) }, (_, i) => h('i', { class: i < s.i ? 'otdi' : i === s.i ? 'hozir' : '' }))) : null,
+      h(
+        'div.jl-asboblar',
       // N3 (14.12): boshqaruv — faqat ikonkalar
       h('button.jl-chiq', { type: 'button', 'aria-label': ovozYoqmi() ? 'Ovozni o‘chirish' : 'Ovozni yoqish', title: 'Ovoz', onclick: e => (e.currentTarget.classList.toggle('jl-chiq--oz', !ovozAlmashtir()), chal('qoshildi')), class: ovozYoqmi() ? '' : 'jl-chiq--oz' }, ikon('naushnik', { o: 20 })),
       // M9 (14.12): proyektor uchun to'liq ekran (F tugmasi ham)
       h('button.jl-chiq', { type: 'button', 'aria-label': 'To‘liq ekran', title: 'To‘liq ekran (F)', onclick: toliqEkran }, ikon('oyna', { o: 20 })),
       !zan && h('button.jl-chiq', { type: 'button', 'aria-label': 'Sozlamalar', title: 'Sozlamalar', onclick: sozlamaOch }, ikon('sozlama', { o: 20 })),
-      s.auto && s.ph !== 'lobby' && s.ph !== 'end' ? h('span.o-chip.jl-avto', { title: 'Avtomatik' }, ikon('yangila', { o: 14 })) : null,
-      h('span.jl-boshqaruv__nom', s.title),
-      !zan && ['q', 'rev'].includes(s.ph) && (s.o?.rj || 'oddiy') === 'oddiy' && s.n ? h('span.jl-qadamlar', { 'aria-label': 'Savollar' }, Array.from({ length: Math.min(40, s.n) }, (_, i) => h('i', { class: i < s.i ? 'otdi' : i === s.i ? 'hozir' : '' }))) : null,
-      s.ph !== 'lobby' && s.ph !== 'end' && h('div.jl-qr-kichik', { title: 'Skaner qiling — o‘yinga kiradi' }, qrSvg(havola)),
+        s.auto && s.ph !== 'lobby' && s.ph !== 'end' ? h('span.jl-chiq.jl-avto', { title: 'Avtomatik' }, ikon('yangila', { o: 18 })) : null,
+      ),
+      // 15.12: kirish kartasi — katta kod QR yonida (Kahoot uslubi)
+      s.ph !== 'lobby' &&
+        s.ph !== 'end' &&
+        h(
+          'div.jl-kirish',
+          { title: 'Skaner qiling yoki kodni kiriting' },
+          h('div.jl-kirish__matn', h('small', location.host + '/kod'), h('strong', kod.slice(0, 3), h('i'), kod.slice(3))),
+          h('div.jl-qr-kichik', qrSvg(havola)),
+        ),
       matn
         ? s.ph === 'lobby' && !(s.board || []).length
           ? h('span.jl-kut', { title: 'Kamida 1 o‘yinchi qo‘shilsin' }, tugma(matn, { ikonka: 'strelka', disabled: true }), h('small', ikon('odamlar', { o: 14 }), ' 0'))

@@ -42,13 +42,109 @@
 .dt-qorongi .o-chip {
   background: color-mix(in srgb, var(--dt-matn) 12%, transparent);
 }
-.jl-kod {
-  display: flex !important;
+/* 15.12: yuqori panel — asboblar bitta guruhda, kirish kartasi (katta kod + QR) o'ngda */
+.jl-doska .jl-boshqaruv {
+  gap: 14px;
+  padding: 10px 16px;
+  min-height: 88px;
+  box-shadow: 0 8px 24px -18px rgba(20, 20, 40, 0.35);
+}
+.jl-asboblar {
+  display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 2px;
+  padding: 4px;
+  border-radius: 16px;
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+.jl-asboblar .jl-chiq {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: transparent !important;
+  color: inherit;
+  transition: background 0.15s, transform 0.15s;
+}
+.jl-asboblar .jl-chiq:hover {
+  background: color-mix(in srgb, currentColor 10%, transparent) !important;
+}
+.jl-asboblar .jl-chiq:active {
+  transform: scale(0.92);
 }
 .jl-avto {
-  padding: 6px 8px;
+  cursor: default;
+  color: var(--dt-urg, var(--sariq-q, #c79200)) !important;
+}
+.jl-avto svg {
+  animation: jl-aylan 3s linear infinite;
+}
+@keyframes jl-aylan {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.jl-boshqaruv__nom {
+  font-size: 17px;
+  font-weight: 700;
+  opacity: 0.85;
+}
+.jl-kirish {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 6px 6px 6px 18px;
+  border-radius: 20px;
+  background: var(--dt-yuza, #fff);
+  color: var(--dt-matn, #14141f);
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, currentColor 8%, transparent),
+    0 10px 28px -12px rgba(20, 20, 40, 0.3);
+}
+.jl-kirish__matn {
+  display: grid;
+  gap: 2px;
+  line-height: 1;
+  text-align: right;
+}
+.jl-kirish__matn small {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  opacity: 0.6;
+}
+.jl-kirish__matn strong {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+}
+.jl-kirish__matn strong i {
+  display: inline-block;
+  width: 10px;
+}
+.jl-kirish .jl-qr-kichik .jl-qr__rasm {
+  width: 70px;
+  height: 70px;
+  padding: 4px;
+  border-radius: 14px;
+  box-shadow: none;
+  background: #fff;
+}
+@media (max-width: 719px) {
+  .jl-doska .jl-boshqaruv {
+    min-height: 0;
+    gap: 8px;
+  }
+  .jl-kirish {
+    padding: 6px 12px;
+  }
+  .jl-kirish small,
+  .jl-kirish .jl-qr-kichik {
+    display: none;
+  }
+  .jl-kirish__matn strong {
+    font-size: 22px;
+  }
 }
 /* savollar nuqtalari (tepada) */
 .jl-qadamlar {
