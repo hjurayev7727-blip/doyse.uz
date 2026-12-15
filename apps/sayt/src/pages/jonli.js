@@ -246,7 +246,7 @@ async function oyinchi(kod) {
         h(
           'div.jl-xabar',
           { class: ok ? 'jl-xabar--ok' : 'jl-xabar--xato' },
-          h('h1', ok ? "To'g'ri!" : me.a == null ? 'Javob berilmadi' : "Noto'g'ri"),
+          h('h1', ok ? 'To‘g‘ri!' : me.a == null ? 'Javob berilmadi' : 'Noto‘g‘ri'),
           h('p', 'To‘g‘ri javob: ', h('strong', q.w || q.o?.[q.c] || '')),
           q.e && h('p.jl-izoh', q.e),
           me.gift && h('p.jl-sovga', ikon('uchqun', { o: 16 }), 'Sovg‘a: ' + (PU_NOM[me.gift]?.[0] || me.gift)),
