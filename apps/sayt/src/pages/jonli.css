@@ -586,3 +586,18 @@
 @media (prefers-reduced-motion: reduce) {
   .jl-ism--yangi { animation: none; }
 }
+/* D10 (15.12): telefonda o'yinchilar soni — joyida o'sadi */
+.jl-kut-son {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 6px 14px;
+  border-radius: 99px;
+  background: color-mix(in srgb, currentColor 10%, transparent);
+  font-weight: 700;
+}
+.jl-kut-son strong {
+  display: inline-block;
+  font-size: 20px;
+}

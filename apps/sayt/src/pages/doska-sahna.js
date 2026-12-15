@@ -88,7 +88,7 @@ const SIG = { yolak: 10, ustun: 12, suzish: 16, panjara: 36 };
  */
 export function sahna(k, o = {}) {
   k = SAHNALAR[k]?.k || mexSahna(k);
-  const l = MEX_SAHNA[k].l;
+  const l = o.joy || MEX_SAHNA[k].l; // D2 (15.12): lobbyda hamma sahna — kod ostida tekis qatorlar
   const sig = SIG[l];
   const maydon = h('div.ds-maydon');
   const qolgan = h('div.ds-qolgan'); // M4: sahnaga sig'maganlar — pastda kichik avatarlar
@@ -105,7 +105,11 @@ export function sahna(k, o = {}) {
       let t = tugun.get(x.n);
       if (!t) {
         const av = avatar(x.n);
-        t = { el: h('div.ds-o.ds-o--yangi', { style: { '--av': avatarRang(x.n) } }, l === 'ustun' || l === 'suzish' ? h('i.ds-ustun') : null, av, h('b.ds-o__n', x.n), h('small.ds-o__s')), j: tugun.size, s: x.s, to: x.t, xo: x.x, ser: 0 };
+        // 15.12 (silkinish): har o'yinchiga doimiy katak — eng kichik bo'sh raqam; boshqalar hech qachon surilmaydi
+        const band = new Set([...tugun.values()].map(u => u.j));
+        let j = 0;
+        while (band.has(j)) j++;
+        t = { el: h('div.ds-o.ds-o--yangi', { style: { '--av': avatarRang(x.n) } }, l === 'ustun' || l === 'suzish' ? h('i.ds-ustun') : null, av, h('b.ds-o__n', x.n), h('small.ds-o__s')), j, s: x.s, to: x.t, xo: x.x, ser: 0 };
         if (o.chiqar) {
           // M8: avatarga bosilsa «Chiqarish» tugmasi chiqadi (brauzer oynasi ishlatilmaydi)
           av.style.cursor = 'pointer';
@@ -141,21 +145,33 @@ export function sahna(k, o = {}) {
     });
     if (togriBor) o.ovoz?.(k);
     birinchi = false;
-    let j = 0;
-    // panjara — ball bo'yicha tartib; yo'lak va ustunlar — qo'shilish tartibida (joy sakramaydi)
-    if (l === 'panjara') top.forEach(x => tugun.get(x.n).el.style.setProperty('order', String(j++)));
-    else [...tugun.values()].sort((a, b) => a.j - b.j).forEach(t => t.el.style.setProperty('--j', String(j++)));
-    node.style.setProperty('--n', String(Math.max(tugun.size, 1)));
+    // 15.12 (silkinish): joylar o'yinchilar soniga bog'liq emas — katak soni doimiy (sig), har kim o'z katagida.
+    // panjara — ball bo'yicha tartib (teng ballda — katak raqami, shuning uchun lobbyda hech kim surilmaydi);
+    // ustun/suzish — kataklar markazdan chetga to'ladi (6, 5, 7, 4, ...), yo'lak — yuqoridan pastga.
+    if (l === 'panjara') {
+      const tart = top.map(x => tugun.get(x.n)).sort((a, b) => (b.s || 0) - (a.s || 0) || a.j - b.j);
+      tart.forEach((t, i) => t.el.style.setProperty('order', String(i)));
+    } else for (const t of tugun.values()) t.el.style.setProperty('--j', String(l === 'yolak' ? t.j : markazdan(t.j, sig)));
+    node.style.setProperty('--n', String(sig));
     node.classList.toggle('ds-sahna--bosh', !tugun.size);
     const qol = pl.slice(sig);
     const qk = qol.map(x => x.n).join('|');
     if (qk !== qolganK) {
+      // faqat oxiriga qo'shilgan bo'lsa — mavjudlari qayta chizilmaydi
+      const ok = qolganK && qk.startsWith(qolganK + '|') && qol.length <= 60;
+      const eski = qolganK ? qolganK.split('|').length : 0;
       qolganK = qk;
-      qolgan.replaceChildren(...qol.slice(0, 60).map(x => avatar(x.n, 'ds-av--kichik')), qol.length > 60 ? h('small', '+' + (qol.length - 60)) : '');
+      if (ok) qolgan.append(...qol.slice(eski).map(x => avatar(x.n, 'ds-av--kichik')));
+      else qolgan.replaceChildren(...qol.slice(0, 60).map(x => avatar(x.n, 'ds-av--kichik')), qol.length > 60 ? h('small', '+' + (qol.length - 60)) : '');
       node.classList.toggle('ds-sahna--qolgan', !!qol.length);
     }
   }
   return { node, yangila };
+}
+/** Katak raqami → markazdan chetga joy: 12 katakda 0→6, 1→5, 2→7, 3→4, ... */
+function markazdan(j, n) {
+  const m = Math.floor(n / 2);
+  return Math.max(0, Math.min(n - 1, j % 2 ? m - (j + 1) / 2 : m + j / 2));
 }
 function qayta(el, c) {
   el.classList.remove(c);

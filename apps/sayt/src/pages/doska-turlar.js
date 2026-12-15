@@ -112,11 +112,15 @@ export function poygaQator(pl, n) {
 
 /** Kichik avatar qatori: kim javob berdi (N23 pult paneli ham shuni ishlatadi). */
 export function javobBerganlar(pl, i) {
-  return h(
-    'div.ds-kimlar',
-    pl.map(x => {
-      const b = (x.ok || 0) + (x.no || 0) > i || x.j;
-      return h('span.ds-kim' + (b ? '.on' : ''), avatar(x.n, 'ds-av--kichik'), h('small', x.n));
-    }),
-  );
+  return kimlarYangila(h('div.ds-kimlar'), pl, i);
+}
+/** 15.12 (silkinish): ro'yxat qayta chizilmaydi — yangi ism oxiriga qo'shiladi, javob berganlar faqat yonadi. */
+export function kimlarYangila(el, pl, i) {
+  const bor = new Map([...el.children].map(c => [c.dataset.n, c]));
+  for (const x of pl) {
+    let c = bor.get(x.n);
+    if (!c) el.append((c = h('span.ds-kim', { dataset: { n: x.n } }, avatar(x.n, 'ds-av--kichik'), h('small', x.n))));
+    c.classList.toggle('on', !!((x.ok || 0) + (x.no || 0) > i || x.j));
+  }
+  return el;
 }

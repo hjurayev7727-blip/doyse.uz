@@ -47,6 +47,8 @@
   gap: 14px;
   padding: 10px 16px;
   min-height: 88px;
+  height: 88px; /* 15.12: panel balandligi doimiy — birinchi o'yinchi qo'shilganda pastdagi sahna surilmaydi */
+  box-sizing: border-box;
   box-shadow: 0 8px 24px -18px rgba(20, 20, 40, 0.35);
 }
 .jl-asboblar {
@@ -133,6 +135,7 @@
 @media (max-width: 719px) {
   .jl-doska .jl-boshqaruv {
     min-height: 0;
+    height: auto;
     gap: 8px;
   }
   .jl-kirish {
@@ -177,7 +180,7 @@
   position: relative;
   flex: 1;
   display: grid;
-  min-height: calc(100dvh - 72px);
+  min-height: calc(100dvh - 88px);
 }
 .ds-lobby > .ds-sahna {
   position: absolute;

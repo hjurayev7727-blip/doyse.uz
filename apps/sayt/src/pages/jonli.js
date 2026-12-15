@@ -22,7 +22,7 @@ import { yukla } from './oyin.js';
 import { renderSVG } from 'uqr';
 import { temaQo } from './doska-tema.js';
 import { ozFon } from './doska-tema.js';
-import { javobMaydon, taxta, poygaQator, javobBerganlar } from './doska-turlar.js';
+import { javobMaydon, taxta, poygaQator, kimlarYangila } from './doska-turlar.js';
 import { sozlamaPanel } from './doska-sozlama.js';
 import { dgHub, dgQoshimcha } from './doska-oyinlar.js';
 import { bayrammi, girlyanda, salyut } from '../core/bayram.js';
@@ -124,8 +124,8 @@ async function oyinchi(kod) {
   function savolXona(s) {
     if (kalitChiz === 'javob' + s.i && s.ph === 'q') return; // S4: to'g'ri/xato ekrani 1,5 s turadi
     const me = s.me || {};
-    const k = [s.ph, s.i, me.a, JSON.stringify(me.u || {}), JSON.stringify(me.pu || {}), s.ph === 'lobby' ? (s.board || []).length : '', s.nav, JSON.stringify(s.cut || []), me.fin, s.o?.tema].join('|');
-    if (k === kalitChiz) return;
+    const k = [s.ph, s.i, me.a, JSON.stringify(me.u || {}), JSON.stringify(me.pu || {}), '', s.nav, JSON.stringify(s.cut || []), me.fin, s.o?.tema].join('|');
+    if (k === kalitChiz) return void (s.ph === 'lobby' && kutYangila(maydon, (s.board || []).map(x => x.n)));
     kalitChiz = k;
     temaQo(ildiz, s.o?.tema || 'doyse'); // N5: telefon ham doska temasida
     if (s.ph === 'lobby') return mount(maydon, kutish('Ustoz o‘yinni boshlashini kuting', (s.board || []).map(x => x.n)));
@@ -268,8 +268,8 @@ async function oyinchi(kod) {
   async function zanjir(s) {
     const me = s.me || {};
     if (s.ph === 'lobby') {
-      const k = 'l' + (s.board || []).length;
-      if (k !== kalitChiz) ((kalitChiz = k), mount(maydon, kutish('Ustoz o‘yinni boshlashini kuting', (s.board || []).map(x => x.n), s.chain)));
+      if (kalitChiz !== 'l') ((kalitChiz = 'l'), mount(maydon, kutish('Ustoz o‘yinni boshlashini kuting', (s.board || []).map(x => x.n), s.chain)));
+      else kutYangila(maydon, (s.board || []).map(x => x.n));
       return;
     }
     if (s.ph === 'end') return yakun(s);
@@ -477,8 +477,20 @@ function kutish(matn, ismlar = [], chain) {
     h('h1', 'Siz o‘yindasiz!'),
     h('p', matn),
     chain && h('p.jl-izoh', chain.map(x => mex(x.k)?.nom || x.k).join(' → ')),
-    ismlar.length ? h('ul.jl-ismlar', ismlar.slice(0, 40).map(n => h('li', n))) : null,
+    h('p.jl-kut-son', ikon('odamlar', { o: 18 }), h('strong', String(ismlar.length))),
+    kutYangila(h('ul.jl-ismlar'), ismlar),
   );
+}
+// 15.12 (silkinish): telefonda kutish ekrani qayta chizilmaydi — yangi ism ro'yxat oxiriga qo'shiladi
+function kutYangila(el, ismlar) {
+  const son = el.querySelector?.('.jl-kut-son strong');
+  if (son && son.textContent !== String(ismlar.length)) ((son.textContent = String(ismlar.length)), son.animate?.([{ transform: 'scale(1.4)' }, { transform: 'none' }], { duration: 400, easing: 'ease-out' }));
+  const ul = el.matches?.('ul.jl-ismlar') ? el : el.querySelector('ul.jl-ismlar');
+  if (!ul) return el;
+  const bor = new Set([...ul.children].map(li => li.textContent));
+  for (const n of ismlar.slice(0, 40)) if (!bor.has(n)) ul.append(h('li', n));
+  ul.hidden = !ul.children.length;
+  return ul;
 }
 
 function jadval(board = [], men) {
@@ -521,10 +533,11 @@ export async function doskaSahifa(kod, o = {}) {
   }
   let temaK = '';
   function temaQoy(s) {
-    const k = (s.o?.tema || 'doyse') + JSON.stringify(ozFon());
+    const tema = s.o?.tema || (bayrammi() ? 'yangiyil' : 'doyse');
+    const k = tema + JSON.stringify(ozFon());
     if (k === temaK) return;
     temaK = k;
-    temaQo(ildiz, s.o?.tema || 'doyse', ozFon());
+    temaQo(ildiz, tema, ozFon());
   }
   // B-tur: doska o'yini yoki taxta katagini ochish
   async function pick(i, x = {}) {
@@ -580,7 +593,8 @@ export async function doskaSahifa(kod, o = {}) {
       h('button.jl-chiq', { type: 'button', onclick: () => (stop(), o.qayt ? o.qayt() : bor(qayt)), 'aria-label': dars || o.qayt ? 'Darsga qaytish' : 'Doskadan chiqish' }, ikon('yop', { o: 20 })),
       // Y20 (15.12): xona nomi panelda yo'q — faqat ikonkalar, kod va tugma
       h('span.jl-boshqaruv__nom'),
-      !zan && ['q', 'rev'].includes(s.ph) && (s.o?.rj || 'oddiy') === 'oddiy' && s.n ? h('span.jl-qadamlar', { 'aria-label': 'Savollar' }, Array.from({ length: Math.min(40, s.n) }, (_, i) => h('i', { class: i < s.i ? 'otdi' : i === s.i ? 'hozir' : '' }))) : null,
+      // D5 (15.12): savollar progressi — panel ostida ingichka chiziq
+      !zan && ['q', 'rev'].includes(s.ph) && (s.o?.rj || 'oddiy') === 'oddiy' && s.n ? h('i.jl-progress', { 'aria-label': s.i + 1 + ' / ' + s.n, style: { '--p': String((s.i + (s.ph === 'rev' ? 1 : 0.5)) / s.n) } }) : null,
       h(
         'div.jl-asboblar',
       // N3 (14.12): boshqaruv — faqat ikonkalar
@@ -673,7 +687,7 @@ export async function doskaSahifa(kod, o = {}) {
     const q = s.ph === 'q';
     if (!q) for (const x of pl) savolSah.qot.set(x.n, { s: x.s || 0, t: x.ok || 0, x: x.no || 0 });
     const ol = x => (q ? savolSah.qot.get(x.n) || { s: 0 } : { s: x.s || 0, t: x.ok || 0, x: x.no || 0 });
-    const R = pl.map(x => ({ n: x.n, ...ol(x), ok: q && x.ok + x.no > s.i })).sort((a, b) => b.s - a.s);
+    const R = pl.map(x => ({ n: x.n, ...ol(x), ok: q && (x.ok + x.no > s.i || !!x.j) })).sort((a, b) => b.s - a.s);
     const eng = Math.max(1, ...R.map(x => x.s));
     return jamoala(R.map(x => ({ ...x, v: x.s / eng })), pl);
   }
@@ -715,7 +729,7 @@ export async function doskaSahifa(kod, o = {}) {
   const lobbySahna = s => (s.mode === 'chain' ? mexSahna((s.chain?.[0] || {}).k) : s.sc || 'arena');
 
   function chiz(s) {
-    if (s.mode !== 'chain') temaQoy(s);
+    temaQoy(s); // D7 (15.12): zanjirda ham tema (mavsumda — Yangi yil)
     const k = [s.ph, s.i, s.st, s.mode, s.ph === 'tx' ? (s.used || []).length : '', s.ph === 'dg' ? JSON.stringify(s.dgs || null) + JSON.stringify(s.tp || null) : '', s.o?.tema, s.sc, s.o?.lb].join('|');
     if (s.mode === 'chain' && s.ph === 'play') jonli.yangila(s);
     const pl = s.board || [];
@@ -731,7 +745,7 @@ export async function doskaSahifa(kod, o = {}) {
         jon.pan.yangila(pl);
       } else if (s.ph === 'q' && jon.javob) {
         jon.javob.textContent = pl.filter(x => x.j || x.ok + x.no > s.i).length + ' / ' + pl.length;
-        if (jon.kimlar) jon.kimlar.replaceWith((jon.kimlar = javobBerganlar(pl, s.i)));
+        if (jon.kimlar) kimlarYangila(jon.kimlar, pl, s.i);
         savolSah.sah?.yangila(savolQiymat(s));
         savolSah.pan?.yangila(savolPanel(s));
       } else if (s.ph === 'gap' && jon.qoldi) jon.qoldi.textContent = String(Math.ceil(s.left / 1000));
@@ -746,7 +760,7 @@ export async function doskaSahifa(kod, o = {}) {
     let tana;
     if (s.ph === 'lobby') {
       // N1-N3 (14.12): lobby — matnsiz: butun ekran sahna, ustida kod + QR, o'yinchilar sahnaga uchib kiradi
-      jon.sah = sahna(lobbySahna(s), sahnaOpt);
+      jon.sah = sahna(lobbySahna(s), { ...sahnaOpt, joy: 'panjara' });
       jon.soni = pl.length;
       jon.sah.yangila(pl.map(x => ({ n: x.n, v: 0 })));
       jon.son = h('strong', String(pl.length));
@@ -792,7 +806,7 @@ export async function doskaSahifa(kod, o = {}) {
       const ss = savolSahna(s);
       const javobN = pl.filter(x => x.j || x.ok + x.no > s.i).length;
       jon.javob = h('span', (s.ph === 'q' ? javobN + ' / ' + pl.length : String(javobN)));
-      jon.kimlar = s.ph === 'q' ? javobBerganlar(pl, s.i) : null;
+      jon.kimlar = null; // D4 (15.12): alohida ro'yxat yo'q — javob bergan o'yinchining sahnadagi avatari yonadi
       // N12: to'liq reyting chastotasi
       const lb = s.o?.lb ?? 1;
       const panelKor = s.ph === 'rev' && (lb === 1 || (lb === 3 && (s.i + 1) % 3 === 0));
@@ -805,10 +819,11 @@ export async function doskaSahifa(kod, o = {}) {
             h('span.o-chip', s.i + 1 + ' / ' + s.n),
             q.k ? h('span.o-chip.ds-k', q.k) : null,
             q.p === 2 || s.qp ? h('span.o-chip.ds-x2', s.qp ? '+' + s.qp : '×2') : q.p === 0 ? h('span.o-chip', '0') : null,
-            s.ph === 'q' && s.ends ? taymer(s.ends) : h('span.o-chip.ds-sahna-chip', sahnaNomi(ss.sc)),
+            h('span.o-chip.ds-sahna-chip', sahnaNomi(ss.sc)),
             h('span.o-chip.ds-javob-soni', ikon('odamlar', { o: 16 }), jon.javob),
           ),
-          h('p.ds-savol-matn', q.q),
+          // D6 (15.12): katta taymer savol yonida
+          h('div.ds-savol-qator', s.ph === 'q' && s.ends ? taymer(s.ends) : null, h('p.ds-savol-matn', q.q)),
           // B11: muhrlangan konvert — javoblar dars oxirigacha yopiq
           s.dgs?.kv && s.dgs.kv.i === s.i && !s.dgs.kv.d ? h('div.dg-konvert.dg-konvert--kichik', h('i.dg-konvert__muhr')) : javobMaydon(s),
           s.o?.rj === 'dg' ? dgQoshimcha(s, dgCtx) : null,
@@ -835,17 +850,23 @@ export async function doskaSahifa(kod, o = {}) {
 
   /* M6 (14.12): o'yinlar orasidagi tanaffus — top-5 pastdan yuqoriga chiqadi, yonida keyingi o'yin sahnasi va qoidasi, orqaga sanoq. */
   function tanaffus(s, pl) {
+    // D8 (15.12): chapda katta top-3 ustunlar + orqaga sanoq, o'ngda to'liq reyting (takroriy Top-5 jadvali yo'q)
     const kel = s.chain[s.st + 1] || s.chain[s.st] || {};
-    const top = reytingPanel('Top-5');
-    top.node.classList.add('ds-top5');
-    top.yangila(pl.slice(0, 5));
-    const old = sahna(mexSahna(kel.k));
-    old.yangila(pl.map(x => ({ n: x.n, v: 0 })));
+    const uch = pl.slice(0, 3);
+    const eng = Math.max(1, ...uch.map(x => x.s || 0));
     const pan = reytingPanel('Reyting');
     pan.yangila(pl);
     return h(
       'div.ds-ikki',
-      h('div.ds-asosiy', h('div.ds-zbosh', h('h1', 'Tanaffus'), h('span.ds-sanoq-i', 'Keyingi o‘yin'), jon.qoldi), top.node, h('p.ds-keyingi', 'Keyingi: ', h('b', mex(kel.k)?.nom || kel.k), ' — ', mex(kel.k)?.tavsif || '', ' · ', sahnaNomi(kel.k)), old.node),
+      h(
+        'div.ds-asosiy.ds-tanaffus',
+        h('div.ds-zbosh', h('h1', 'Tanaffus'), h('span.ds-sanoq-i', 'Keyingi o‘yin'), jon.qoldi),
+        h(
+          'div.ds-top3',
+          [1, 0, 2].map(i => uch[i] && h('div.ds-top3__u', { class: 'ds-top3--' + (i + 1), style: { '--h': String(0.35 + 0.65 * ((uch[i].s || 0) / eng)) } }, avatar(uch[i].n), h('strong', uch[i].n), h('small', son(uch[i].s || 0) + ' ball'), h('div.ds-top3__t', String(i + 1)))),
+        ),
+        h('p.ds-keyingi', 'Keyingi: ', h('b', mex(kel.k)?.nom || kel.k), ' — ', mex(kel.k)?.tavsif || '', ' · ', sahnaNomi(kel.k)),
+      ),
       pan.node,
     );
   }

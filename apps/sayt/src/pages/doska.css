@@ -217,24 +217,36 @@
 
 /* --- panjara: avatarlar ball bilan kattalashadi --- */
 .ds-l-panjara .ds-maydon {
-  display: flex;
-  flex-wrap: wrap;
-  align-content: center;
+  /* 15.12 (silkinish): ustunlar soni faqat ekran eniga bog'liq (o'yinchilar soniga emas), qatorlar tepadan to'ladi —
+     yangi o'yinchi bo'sh katakka tushadi, boshqalar joyidan qimirlamaydi */
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 112px);
+  grid-auto-rows: 132px;
   justify-content: center;
-  gap: 18px 20px;
+  align-content: start;
+  gap: 16px 18px;
   padding: 28px;
+  overflow: hidden;
 }
 .ds-l-panjara .ds-o {
   position: static;
   display: grid;
+  grid-template-rows: 1fr auto auto;
   justify-items: center;
+  align-items: end;
   gap: 4px;
-  padding: 10px 12px;
-  min-width: 96px;
+  padding: 10px 8px;
+  min-width: 0;
+}
+.ds-l-panjara .ds-o__n {
+  max-width: 100%;
 }
 .ds-l-panjara .ds-av {
-  --o: calc(44px + var(--v) * 44px);
-  transition: width 0.6s, height 0.6s;
+  /* ball bilan kattalashish — scale bilan: katak o'lchami o'zgarmaydi, qo'shnilar surilmaydi */
+  --o: 48px;
+  scale: calc(1 + var(--v) * 0.6);
+  transform-origin: 50% 100%;
+  transition: scale 0.6s cubic-bezier(0.3, 1.3, 0.5, 1);
 }
 
 /* ================= SAHNALAR (23 ta, L2) ================= */
@@ -876,8 +888,15 @@
   background: #5c3d1e;
   z-index: -1;
 }
-.ds-s-mole .ds-av {
-  transform: translateY(calc((1 - var(--v)) * 14px));
+.ds-s-mole .ds-o__n,
+.ds-s-mole .ds-o__s {
+  position: relative;
+  z-index: 1;
+}
+.ds-s-mole .ds-o__n {
+  padding: 1px 8px;
+  border-radius: 99px;
+  background: #fff;
 }
 .ds-teshik {
   left: calc(6% + var(--i) * 12%);
@@ -1537,4 +1556,176 @@
 }
 .ds-s-gold .ds-maydon {
   right: 110px;
+}
+
+/* D3 (15.12, Sultan: «hamma rejim 1 ekranda»): kompyuter/proyektorda doska aynan ekran balandligida — scroll yo'q.
+   Sahna bo'sh joyni egallaydi va kerak bo'lsa kichrayadi; taxta kataklari ham kichrayib sig'adi. Yakun (podium) ostidagi jadval — scroll bilan. */
+@media (min-width: 1001px) and (min-height: 560px) {
+  .jl-doska:not(:has(.ds-yakun)) {
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+  }
+  .jl-doska:not(:has(.ds-yakun)) > .jl-doska__tana {
+    min-height: 0;
+    overflow: hidden;
+  }
+  .ds-ikki {
+    min-height: 0;
+  }
+  .ds-asosiy,
+  .ds-panel {
+    min-height: 0;
+    overflow: hidden;
+  }
+  .ds-asosiy > .ds-sahna {
+    flex: 1 1 0;
+    min-height: 150px;
+  }
+  .ds-taxta,
+  .ds-taxta__ust {
+    min-height: 0;
+  }
+  .ds-taxta__ust {
+    grid-auto-rows: minmax(0, 1fr);
+  }
+  .ds-taxta__k {
+    min-height: 0;
+  }
+}
+
+/* ===== 15.12 tartib: D4-D9 ===== */
+/* D5: savollar progressi — panel ostida ingichka chiziq */
+.jl-doska .jl-boshqaruv {
+  position: relative;
+}
+.jl-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+  background: color-mix(in srgb, currentColor 18%, transparent);
+  pointer-events: none;
+}
+.jl-progress::after {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: calc(var(--p, 0) * 100%);
+  background: var(--b-oltin, var(--dt-urg, var(--sariq)));
+  transition: width 0.6s ease;
+}
+/* D6: katta taymer savol yonida */
+.ds-savol-qator {
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+  min-height: 112px; /* savol va javob ochilganda balandlik bir xil — sahna surilmaydi */
+}
+.ds-savol-qator > .ds-savol-matn {
+  flex: 1;
+  display: grid;
+  place-items: center;
+}
+.ds-savol-qator > .ds-taymer {
+  flex: none;
+  align-self: center;
+  width: 112px;
+  height: 112px;
+}
+.ds-savol-qator > .ds-taymer strong {
+  font-size: 44px;
+  color: #1d1a14;
+}
+/* D4: javob bergan o'yinchi sahnada yonadi */
+.ds-o--javob .ds-av {
+  box-shadow: 0 0 0 3px #fff, 0 0 0 8px #3ddc84, 0 0 22px 10px rgb(61 220 132 / 55%);
+}
+.ds-o:not(.ds-o--javob) .ds-av {
+  transition: box-shadow 0.3s;
+}
+/* D9: ism har sahnada avatar ostida oq yorliqda — hech narsa ustiga chiqmaydi */
+.ds-o__n {
+  position: relative;
+  z-index: 1;
+  padding: 2px 8px;
+  border-radius: 99px;
+  background: #fff;
+  color: #1d1a14;
+  box-shadow: 0 1px 0 rgb(0 0 0 / 15%);
+}
+/* D8: tanaffus — katta top-3 */
+.ds-top3 {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 220px));
+  justify-content: center;
+  align-items: end;
+  gap: 18px;
+  padding-top: 12px;
+}
+.ds-top3__u {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  height: 100%;
+  grid-template-rows: 1fr auto auto auto;
+  align-items: end;
+}
+.ds-top3__u .ds-av {
+  --o: 88px;
+}
+.ds-top3__u strong {
+  font: 800 22px/1.2 var(--f-sarlavha);
+}
+.ds-top3__u small {
+  font: 700 15px/1 var(--f-matn);
+  opacity: 0.8;
+}
+.ds-top3__t {
+  width: 100%;
+  height: calc(70px + var(--h) * 190px);
+  display: grid;
+  place-items: center;
+  border-radius: 16px 16px 0 0;
+  background: #adb5bd;
+  color: #fff;
+  font: 900 56px/1 var(--f-sarlavha);
+  animation: ds-osish 0.9s cubic-bezier(0.3, 1.2, 0.5, 1) both;
+  transform-origin: bottom;
+}
+.ds-top3--1 .ds-top3__t {
+  background: #f5b301;
+}
+.ds-top3--3 .ds-top3__t {
+  background: #e8590c;
+}
+@keyframes ds-osish {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+/* D13 (15.12, Sultan: «yorug' oq fon»): lobby — oq fon, avatarlar rangli kartalarda */
+.jl-doska.dt-yangiyil .ds-lobby > .ds-sahna {
+  background: #fff;
+  color: #1d1a14;
+}
+.jl-doska.dt-yangiyil .ds-lobby > .ds-sahna > .ds-bezak {
+  display: none;
+}
+.jl-doska.dt-yangiyil .ds-lobby .ds-o {
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--av) 14%, #fff);
+  box-shadow: inset 0 -4px 0 color-mix(in srgb, var(--av) 30%, transparent);
+}
+.jl-doska.dt-yangiyil .ds-lobby__kod {
+  background: #fff;
+  box-shadow: 0 16px 50px rgb(196 31 49 / 18%), 0 0 0 2px #f1d6da;
+}
+.jl-doska.dt-yangiyil .ds-lobby__son,
+.jl-doska.dt-yangiyil .ds-lobby__rejim {
+  background: #f3f6f4;
 }
