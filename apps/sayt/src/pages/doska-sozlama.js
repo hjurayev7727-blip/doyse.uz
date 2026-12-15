@@ -6,11 +6,83 @@ import { S } from '../core/sessiya.js';
 import { ikon } from '../ui/ikon.js';
 import { KUYLAR, SOZ, musiqa } from '../core/ovoz.js';
 import { TEMALAR, temaNamuna } from './doska-tema.js';
-import { MEX_SAHNA } from './doska-sahna.js';
+import { MEX_SAHNA, avatar } from './doska-sahna.js';
+import { jNom, jRang } from './doska-oyinlar.js';
 import { SAVOL_TUR } from './savol-yozish.js';
 import { TUR_IKON } from './doska-turlar.js';
 
 const VAQT = [0, 5, 10, 15, 20, 30, 45, 60, 90, 120, 180, 240];
+
+// 16.12: sur'at — ustoz boshqaradi, avtomatik yoki har kim o'z tezligida. Lobbyda uchtasi, o'yin ichida — birinchi ikkitasi.
+const SURAT = { ustoz: 'Ustoz boshqaradi', avto: 'Avtomatik', ozi: 'O‘z tezligida' };
+const bosh = s => ['lobby', 'tan'].includes(s.ph);
+export const suratBor = s => s.mode !== 'chain' && !!s.o && !s.o.tel0 && (s.o.rj === 'oddiy' || (s.o.rj === 'self' && bosh(s)));
+export function suratTanlov(s, tanla) {
+  const hozir = s.o.rj === 'self' ? 'ozi' : s.auto ? 'avto' : 'ustoz';
+  return h(
+    'div.dz-chiplar',
+    { role: 'group', 'aria-label': 'Sur’at' },
+    Object.entries(SURAT).map(([k, n]) => (k !== 'ozi' || bosh(s)) && h('button.dz-chip' + (k === hozir ? '.on' : ''), { type: 'button', 'aria-pressed': String(k === hozir), onclick: () => k !== hozir && tanla(k) }, n)),
+  );
+}
+
+// 16.12: o'yinchilar — bir bosishda boshqa jamoaga, ismni tuzatish, chiqarish. `n` — avatariga bosilgan o'yinchi.
+export function oyinchilarPanel(kod, s0, { n = '', ozgardi }) {
+  const auth = { token: S.token, stok: S.stok, code: kod };
+  const holat = h('p.dz-holat', { role: 'status' });
+  const ich = h('div.dz-ich');
+  let kalit = '';
+  let s = s0;
+  let ochiq = ''; // ism tahriri yoki «Chiqarish» tasdig'i ochiq o'yinchi: 'i:Ali' | 'x:Ali'
+  async function yubor(a, b) {
+    const r = await api('web.live.' + a, { ...auth, ...b });
+    holat.textContent = r.err ? { phase: 'Savol yopilgach o‘tkazing.', name: 'Ism juda qisqa.', n: 'O‘yinchi topilmadi.' }[r.err] || 'Saqlanmadi.' : 'Saqlandi ✓';
+    ochiq = '';
+    if (r.n && b.nom && n === b.n) n = r.n;
+    await ozgardi();
+    chiz(true);
+  }
+  function qator(x, N) {
+    const t = x.tm ?? x.t;
+    if (ochiq === 'i:' + x.n) {
+      const inp = h('input.kiritma', { value: x.n, maxlength: 40, 'aria-label': 'Ism' });
+      requestAnimationFrame(() => (inp.focus(), inp.select()));
+      return h('form.dz-odam', { onsubmit: e => (e.preventDefault(), inp.value.trim() && yubor('oyinchi', { n: x.n, nom: inp.value.trim() })) }, inp, h('button.btn.btn--sariq', { type: 'submit' }, 'Saqlash'));
+    }
+    return h(
+      'div.dz-odam' + (x.n === n ? '.on' : ''),
+      { title: x.hn || null }, // asl ism doskada yozilmaydi: laqab ortidagi ismni sinf ko'rmasin
+      avatar(x.n, 'ds-av--kichik'),
+      h('button.dz-odam__n', { type: 'button', 'aria-label': x.n + ' — ismni tuzatish', onclick: () => ((ochiq = 'i:' + x.n), chiz(true)) }, h('span', x.n), ikon('qalam', { o: 15 })),
+      N
+        ? Array.from({ length: N }, (_, j) =>
+            h('button.dz-jamoa' + (j === t ? '.on' : ''), { type: 'button', style: { '--j': jRang(j) }, title: jNom(s, j), 'aria-label': jNom(s, j), 'aria-pressed': String(j === t), disabled: s.ph === 'q', onclick: () => j !== t && yubor('oyinchi', { n: x.n, tm: j }) }, ikon('tasdiq', { o: 16 })),
+          )
+        : null,
+      ochiq === 'x:' + x.n
+        ? h('button.btn.dz-chiqar', { type: 'button', onclick: () => yubor('kick', { n: x.n }) }, 'Chiqarish')
+        : h('button.dz-x', { type: 'button', 'aria-label': x.n + ' — chiqarish', onclick: () => ((ochiq = 'x:' + x.n), chiz(true)) }, ikon('yop', { o: 18 })),
+    );
+  }
+  function chiz(majbur) {
+    const N = s.mode === 'chain' ? s.teams || 0 : s.o?.jam || 0;
+    const L = [...(s.board || [])].sort((a, b) => a.n.localeCompare(b.n));
+    const k = JSON.stringify([s.ph === 'q', s.dgs?.jn, L.map(x => [x.n, x.tm ?? x.t])]);
+    if (!majbur && (k === kalit || ochiq)) return;
+    kalit = k;
+    const jam = Array.from({ length: N }, (_, j) => j);
+    const soni = j => L.filter(x => (x.tm ?? x.t) === j).length;
+    mount(
+      ich,
+      N ? h('div.dz-jamoalar', jam.map(j => h('span', { style: { '--j': jRang(j) } }, jNom(s, j), h('b', String(soni(j)))))) : null,
+      L.map(x => qator(x, N)),
+    );
+  }
+  const node = h('aside.dz.dz--odam', { role: 'dialog', 'aria-label': 'O‘yinchilar' }, h('header', h('b', 'O‘yinchilar'), holat, h('button.dz-x', { type: 'button', 'aria-label': 'Yopish', onclick: () => node.remove() }, ikon('yop', { o: 20 }))), ich);
+  chiz(true);
+  requestAnimationFrame(() => ich.querySelector('.dz-odam.on')?.scrollIntoView({ block: 'center' }));
+  return { node, yangila: yangi => ((s = yangi), chiz()) };
+}
 
 export function sozlamaPanel(kod, s, { yopildi, ozgardi }) {
   const o = { ...(s.o || {}) };
@@ -24,6 +96,7 @@ export function sozlamaPanel(kod, s, { yopildi, ozgardi }) {
     if (r.err) return void (holat.textContent = r.err === 'q' ? 'Savol to‘liq emas.' : 'Saqlanmadi.');
     holat.textContent = 'Saqlandi ✓';
     Object.assign(o, r.o || {});
+    if (b.sur) s = { ...s, o: { ...s.o, ...r.o }, auto: b.sur === 'ustoz' ? 0 : 1 };
     qs = r.qs || qs;
     chizQ();
     chiz();
@@ -35,6 +108,7 @@ export function sozlamaPanel(kod, s, { yopildi, ozgardi }) {
   function chiz() {
     mount(
       ich,
+      suratBor(s) && [h('h3', ikon('strelka', { o: 18 }), 'Sur’at'), suratTanlov(s, sur => yubor({ sur }))],
       h('h3', ikon('soat', { o: 18 }), 'Savol vaqti'),
       h('div.dz-chiplar', VAQT.map(t => chip('tm', t, t ? t + 's' : '∞'))),
       h('h3', ikon('tanga', { o: 18 }), 'Ball'),

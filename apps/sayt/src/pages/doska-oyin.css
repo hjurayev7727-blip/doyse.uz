@@ -134,6 +134,7 @@
 }
 @media (max-width: 719px) {
   .jl-doska .jl-boshqaruv {
+    flex-wrap: wrap; /* 16.12: telefon pulti — tugmalar ekrandan chiqib ketmasin */
     min-height: 0;
     height: auto;
     gap: 8px;
@@ -260,12 +261,44 @@
   bottom: 24px;
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 8px 16px;
   padding: 10px 16px;
-  border-radius: 99px;
+  border-radius: 26px;
   background: color-mix(in srgb, #fff 88%, transparent);
   color: #1d1a14;
   font-weight: 700;
+}
+
+.ds-lobby__rejim > b {
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ds-lobby__rejim .dz-chip {
+  color: #1d1a14;
+}
+.ds-lobby__rejim .dz-chip.on {
+  color: #fff;
+}
+@media (max-width: 719px) {
+  .ds-lobby {
+    min-height: calc(100dvh - 134px);
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ds-lobby__rejim > b {
+    display: none;
+  }
+  .ds-lobby__rejim {
+    right: 12px;
+    bottom: 12px;
+    max-width: calc(100% - 140px);
+    flex-direction: column;
+    align-items: flex-end;
+  }
+  .ds-lobby__rejim .dz-chiplar {
+    justify-content: flex-end;
+  }
 }
 
 /* ---------- reyting chastotasi (N12) ---------- */
@@ -677,6 +710,93 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+/* 16.12: o'yinchilar paneli */
+.dz--odam {
+  width: min(520px, 100vw);
+}
+.dz-jamoalar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.dz-jamoalar span {
+  display: inline-flex;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 99px;
+  background: var(--j);
+  color: #fff;
+  font-weight: 700;
+}
+.dz-odam {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 12px;
+  background: #faf7f0;
+}
+.dz-odam.on {
+  box-shadow: inset 0 0 0 2px #f5b400;
+}
+.dz-odam .kiritma {
+  flex: 1;
+  min-width: 0;
+}
+.dz-odam__n {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: 600 16px / 1.2 var(--f-matn);
+  text-align: left;
+  cursor: pointer;
+}
+.dz-odam__n span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dz-odam__n svg {
+  flex: none;
+  opacity: 0.45;
+}
+.dz-jamoa {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 3px solid var(--j);
+  border-radius: 50%;
+  background: #fff;
+  color: transparent;
+  cursor: pointer;
+}
+.dz-jamoa.on {
+  background: var(--j);
+  color: #fff;
+}
+.dz-jamoa:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.dz-odam .dz-x {
+  min-width: 38px;
+  min-height: 38px;
+}
+.dz-chiqar {
+  background: #e03131;
+  color: #fff;
 }
 .dz-kichik {
   width: auto;

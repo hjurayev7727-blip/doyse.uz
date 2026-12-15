@@ -21,7 +21,7 @@ import { isArenaGr } from './arena.mjs';
 import { wkey, liveOpen, MIN_Q, score100, idle } from './jonli.mjs';
 import * as JS from './jonli-sozlama.mjs';
 import { openRoomOf } from './room.mjs';
-import { PU, NARX, SERIYA, fresh, acc, activate, answer, report, mistakes, right, hisob } from './shoh.mjs';
+import { PU, NARX, SERIYA, fresh, acc, activate, answer, oldingi, report, mistakes, right, hisob } from './shoh.mjs';
 import { whoAuth, premiumOf, extPrem } from './premium.mjs';
 import {
   cleanChain,
@@ -485,7 +485,7 @@ async function liveBoard(S, code, R, host) {
   return (await kvRange(S, 'la_' + code + '_'))
     .map(r => parse(r.v))
     .filter(Boolean)
-    .map(p => ({ n: p.n, s: p.s, ...boardAcc(R, p, host) }))
+    .map(p => ({ n: p.n, s: p.s, ...(host && p.hn ? { hn: p.hn } : {}), ...boardAcc(R, p, host) }))
     .sort((a, b) => b.s - a.s)
     .slice(0, 200);
 }
@@ -533,6 +533,8 @@ async function reseedPlayers(S, code, chain, R) {
   const otgan = E?.otgan || [];
   const tot = Math.max(0, ...L.map(x => liveOk(E, parse(x.v) || {})[1]));
   // g'ildirak va doskadagi arqonda test savoli yo'q, lekin ustoz qo'ygan ball bor — bosqich yozib qolinadi
+  const jamN = R ? JS.jamoaSoni(R) : 0;
+  const tmSaqla = jamN && jamN === JS.jamoaSoni(E || {}); // 16.12: ustoz ko'chirgan o'yinchi keyingi o'yinda ham o'z jamoasida
   const bor = tot || L.some(x => (parse(x.v)?.s || 0) > (parse(x.v)?.b0 || 0));
   for (const x of L) {
     const p = parse(x.v);
@@ -544,6 +546,7 @@ async function reseedPlayers(S, code, chain, R) {
       ...(p.pk ? { pk: p.pk } : {}),
       ...(p.kz ? { kz: p.kz } : {}),
       ...(p.f || p.f0 ? { f0: (p.f0 || 0) + (p.f || 0) } : {}), // oynadan chiqish soni keyingi o'yinda yo'qolmasin
+      ...(p.hn ? { hn: p.hn } : {}),
       ...(bor || p.bos
         ? {
             bos: { ...p.bos, ...(bor ? { [otgan.length]: { ok: liveOk(E, p)[0], s: (p.s || 0) - (p.b0 || 0) } } : {}) },
@@ -552,11 +555,14 @@ async function reseedPlayers(S, code, chain, R) {
       xq: [...(p.xq || []), ...xatolar(E, p)].slice(-80),
       b0: p.s || 0,
     };
-    const tm = R ? JS.jamoagaQosh(R, x.k.slice(pre.length)) : null; // jamoali xona: eski o'yinchilar ham jamoalarga bo'linadi
+    const pid = x.k.slice(pre.length);
+    let tm = tmSaqla ? (p.tm ?? p.t ?? null) : null;
+    if (tm != null) JS.jamoaKochir(R, pid, tm);
+    else tm = R ? JS.jamoagaQosh(R, pid) : null; // jamoali xona: eski o'yinchilar ham jamoalarga bo'linadi
     await S.set(
       x.k,
       chain
-        ? { ...id, ...zfresh(0, null), s: p.s || 0, lt: now() }
+        ? { ...id, ...zfresh(0, null), s: p.s || 0, lt: now(), ...(tm != null ? { t: tm } : {}) }
         : { ...id, s: p.s || 0, a: {}, ...(tm != null ? { tm } : {}), ...fresh() },
     );
   }
@@ -586,6 +592,23 @@ async function davomEt(S, R, code, t) {
       if (p?.e > 1) (p.e += d), await S.set(x.k, p);
     }
 }
+// 16.12: o'z tezligida R.i joyida turadi — yakunda eng oldinga borgan o'yinchigacha suriladi, aks holda natija bitta savoldan hisoblanardi
+async function selfYakun(S, R, code) {
+  R.i = Math.max(0, ...(await zPlayers(S, code)).map(p => Math.min(p.i || 0, R.qs.length) - 1));
+  R.ph = 'end';
+}
+// 16.12: xost sozlama yozayotganda kirgan o'yinchining jamoasi yo'qolmasin — kirish yozadigan maydonlar bazadagi holidan olinadi
+const xonaYoz = (S, code, R) =>
+  kvUpdate(
+    S,
+    'lr_' + code,
+    R,
+    X => {
+      for (const k of ['tms', 'laq', 'ban']) if (X[k]) R[k] = X[k];
+      return R;
+    },
+    40,
+  );
 async function autoStep(S, R, code, host) {
   const t = now();
   if (R.ph === 'tan') {
@@ -601,7 +624,7 @@ async function autoStep(S, R, code, host) {
       tamom = P.length > 0 && P.every(p => (p.i || 0) >= R.qs.length);
     }
     if (!tamom) return false;
-    R.ph = 'end';
+    await selfYakun(S, R, code);
     await liveSave(S, R, code);
     return true;
   }
@@ -658,7 +681,7 @@ async function liveSave(S, R, code) {
       title: R.title,
       ts: now(),
       q: qn(R),
-      rows: P.map(p => ({ tg: p.tg, n: p.n, s: p.s, b: p.b })),
+      rows: P.map(p => ({ tg: p.tg, n: p.hn || p.n, s: p.s, b: p.b })),
     });
   if (R.gr) {
     const rows = groupRows(P);
@@ -681,7 +704,7 @@ const groupRows = P =>
     }, {}),
   )
     .map(p => ({
-      n: p.n,
+      n: p.hn || p.n, // jurnalda laqab emas, asl ism
       s: p.s,
       ok: p.ok || 0,
       b: p.b,
@@ -747,7 +770,7 @@ const meOf = (R, p, rev) =>
         st: (p.st || 0) % SERIYA,
         narx: NARX,
         ...(p.u?.i === R.i ? { u: { cut: p.u.cut, x2: p.u.x2 ? 1 : 0, sh: p.u.sh && !p.u.shd ? 1 : 0 } } : {}),
-        ...(rev && p.g?.i === R.i ? { gift: p.g.k } : {}),
+        ...(rev && p.g?.i === R.i && R.o?.pu !== 0 ? { gift: p.g.k } : {}),
       };
 /* ---------- zanjir xonasi (13.11 24-poll): bitta kod — bir nechta o'yin ketma-ket; qoidalar: zanjir.mjs ---------- */
 const zPlayers = async (S, code) => (await kvRange(S, 'la_' + code + '_')).map(x => parse(x.v)).filter(Boolean);
@@ -773,7 +796,8 @@ async function chainNew(S, s, b) {
   }
   const cls = b.cls ? await S.get('cls_' + String(b.cls).replace(/[^a-z0-9]/g, '')) : null; // ochiq sinf darsi (Ustoz studiyasi) — natija sinf jurnaliga (clsl_)
   const eskiBer = qayta ? (await S.get('lr_' + code))?.ber : null;
-  const { n: bor, otgan } = qayta ? await reseedPlayers(S, code, true) : { n: 0, otgan: [] };
+  const R0 = { teams: teamsOf(b.teams) };
+  const { n: bor, otgan } = qayta ? await reseedPlayers(S, code, true, R0) : { n: 0, otgan: [] };
   await S.set('lr_' + code, {
     host: s.tg,
     title: T.length > 1 ? `Aralash: ${T.length} mavzu` : T[0]?.title || String(b.title || 'A+ mavzu').slice(0, 80),
@@ -783,7 +807,7 @@ async function chainNew(S, s, b) {
     mode: 'chain',
     chain,
     sets: T.map(g => g.fan + '-' + g.t).concat(X),
-    teams: teamsOf(b.teams),
+    ...R0,
     st: 0,
     ph: bor ? 'play' : 'lobby', // S1: dars davomida o'yinchilar xonada — keyingi o'yin darhol boshlanadi
     ts: now(),
@@ -815,6 +839,7 @@ async function chainState(S, b, code, R) {
     ...(end ? { hard: hard(P) } : {}),
   };
   const p = b.pid ? await S.get(pkey(code, b.pid)) : null;
+  if (b.pid && !p) out.chiq = 1;
   if (p) {
     sync(p, R.st);
     out.me = { ...row(p, R.st), pu: p.pu, x2: p.x2 ? 1 : 0 };
@@ -823,10 +848,11 @@ async function chainState(S, b, code, R) {
 }
 // kech qo'shilgan — joriy o'yindan, 0 balldan; jamoa bo'lsa kichigiga
 async function chainJoin(S, code, R, pid, who) {
-  const Z = R.teams ? await zPlayers(S, code) : [],
-    cnt = R.teams ? Array.from({ length: R.teams }, (_, t) => Z.filter(x => x.t === t).length) : null;
-  await S.set('la_' + code + '_' + pid, { ...who, ...zfresh(R.st, cnt), lt: now() });
-  return { ok: 1, pid, title: R.title };
+  let t = null;
+  // 16.12: 30 talaba birga kirganda ham jamoalar teng — savol-javob xonasidagi kabi atomik yozuv
+  if (R.teams) await kvUpdate(S, 'lr_' + code, R, X => ((t = JS.jamoagaQosh(X, pid)), X), 40);
+  await S.set('la_' + code + '_' + pid, { ...who, ...zfresh(R.st, null), ...(t != null ? { t } : {}), lt: now() });
+  return { ok: 1, pid, title: R.title, n: who.n };
 }
 // bosqich yopiladi (hamma tugatdi yoki ustoz «Keyingi» bosdi); yakunda jurnal
 async function chainAdvance(S, R, code, P) {
@@ -1132,7 +1158,8 @@ export const PUBLIC_SAYT3 = {
     const code = qayta || (await liveCode(S));
     if (!code) return { err: 'slow' };
     // 15.12: darsning keyingi o'yinida savol takrorlanmasin — avval berilmaganlari; bank tugasa eng oldin berilgani
-    const ber = (qayta && (await S.get('lr_' + code))?.ber) || [];
+    const eski = qayta ? await S.get('lr_' + code) : null;
+    const ber = eski?.ber || [];
     if (!b.faqatOz && ber.length)
       qs = qs
         .map(Q => [ber.lastIndexOf(Q.q), Q])
@@ -1145,7 +1172,12 @@ export const PUBLIC_SAYT3 = {
       await liveCloseGr(S, gr);
     } // seminar ochiq — avval u yakunlanadi (o'zi yopilmaydi: arxiv, liga va uy vazifasini ishga tushiradi)
     const cls = b.cls ? await S.get('cls_' + String(b.cls).replace(/[^a-z0-9]/g, '')) : null; // 14-poll: sinf seminari — natija sinf jurnaliga
-    const o = JS.sozlama(b.o, g?.type === 'kross' ? 45 : g?.type === 'millioner' ? 30 : 20);
+    // 16.12: ustoz doskada tanlagan sur'at va o'chirgan kuchaytirgich darsning keyingi o'yinida ham saqlanadi
+    const sur = b.auto == null ? eski?.sur : null;
+    const bo = { ...b.o };
+    if (sur === 'ozi' && bo.rj == null) bo.rj = 'self';
+    if (bo.pu == null && eski?.o?.pu === 0) bo.pu = 0;
+    const o = JS.sozlama(bo, g?.type === 'kross' ? 45 : g?.type === 'millioner' ? 30 : 20);
     // N4: savolga alohida vaqt/ball (indeks bo'yicha)
     if (b.qt && typeof b.qt === 'object')
       for (const [i, v] of Object.entries(b.qt)) {
@@ -1177,7 +1209,8 @@ export const PUBLIC_SAYT3 = {
       ...(o.rj === 'dg' && b.dgs && JSON.stringify(b.dgs).length < 2000 ? { dgs: b.dgs } : {}),
       ts: now(),
       tm,
-      auto: b.auto === 0 || o.rj === 'tx' || o.rj === 'dg' ? 0 : 1, // S3: standart — avtomatik (vaqt tugasa yoki hamma javob bersa keyingisi)
+      ...(sur ? { sur } : {}),
+      auto: b.auto === 0 || sur === 'ustoz' || o.rj === 'tx' || o.rj === 'dg' ? 0 : 1, // S3: standart — avtomatik (vaqt tugasa yoki hamma javob bersa keyingisi)
       ...(SAHNA.includes(b.sc) ? { sc: b.sc } : {}), // L1 (14.12): doska sahnasi (poyga, minora, ...) — faqat ko'rinish
       ...(cls && cls.tg === s.tg ? { cls: cls.id } : {}),
       ...(gr ? { gr } : {}),
@@ -1203,11 +1236,20 @@ export const PUBLIC_SAYT3 = {
     if (was) return { ok: 1, pid: was.k.slice(pre.length), title: R.title, n: parse(was.v).n, back: 1 }; // qayta kirgan o'z ballini davom ettiradi
     if (R.o?.ism !== 'laqab') n = yagonaIsm(n, await zPlayers(S, code));
     const pid = rid(8);
+    const asl = n;
+    if (R.o?.ism !== 'laqab' && !JS.sozFiltr(n)) n = JS.laqab(pid + code, R.laq || []);
+    const hn = n !== asl ? { hn: asl } : {}; // asl ism — faqat ustozga
     if (R.chain)
-      return chainJoin(S, code, R, pid, { n, ...(tg ? { tg } : {}), ...(m ? { m: 1 } : {}), ...(pk ? { pk } : {}) });
+      return chainJoin(S, code, R, pid, {
+        n,
+        ...hn,
+        ...(tg ? { tg } : {}),
+        ...(m ? { m: 1 } : {}),
+        ...(pk ? { pk } : {}),
+      });
     // N15: kech qo'shilish taqiqlangan bo'lsa; laqab yoki yomon so'zli ism o'rniga laqab
     if (R.o?.late === 0 && R.ph !== 'lobby') return { err: 'late' };
-    if (R.o && (R.o.ism === 'laqab' || !JS.sozFiltr(n))) n = JS.laqab(pid + code, R.laq || []);
+    if (R.o?.ism === 'laqab') (n = JS.laqab(pid + code, R.laq || [])), (hn.hn = asl);
     let tm = null;
     // 15.12: 30 talaba birga kirganda xona yozuvi ustma-ust tushmasin (jamoa yo'qolishi, boshlangan o'yin lobbyga qaytishi) — atomik yozuv
     if (R.o?.jam || R.o?.ism === 'laqab')
@@ -1224,6 +1266,7 @@ export const PUBLIC_SAYT3 = {
       );
     await S.set('la_' + code + '_' + pid, {
       n,
+      ...hn,
       s: 0,
       a: {},
       ...(tg ? { tg } : {}),
@@ -1289,6 +1332,7 @@ export const PUBLIC_SAYT3 = {
     }
     const self = R.o?.rj === 'self';
     const p = b.pid ? await S.get(pkey(code, b.pid)) : null;
+    if (b.pid && !p) return { ok: 1, chiq: 1, title: R.title, ph: R.ph }; // 16.12: ustoz chiqargan — telefon kutib turmasin
     // N14: o'z tezligida — o'yinchining o'z savoli; vaqti o'tgan savol javobsiz o'tadi
     if (self && p && R.ph === 'q') {
       let ozg = false;
@@ -1406,7 +1450,10 @@ export const PUBLIC_SAYT3 = {
     if (R.cut && R.cut.includes(Number(b.j)) && !Q.tur) return { err: 'j' };
     const ends = self ? p.e : R.ends;
     if (ends > 1 && now() > ends + 1500) return { err: 'phase' }; // vaqt tugadi (1,5 s tarmoq uchun)
-    const pts = JS.ballHisob(R, Q, Math.max(0, (ends || 0) - now()));
+    const tar = JS.ballTarkib(R, Q, Math.max(0, (ends || 0) - now()));
+    const pts = (tar.asos + tar.tez) * tar.kar;
+    const old = oldingi(R, i, p.tm);
+    if (old >= 0 && p.a[old] == null) p.st = 0; // oldingi savol javobsiz — seriya uziladi (hamma savol turida)
     let r;
     if (Q.w) {
       // krossvord / yozib javob: so'z to'g'ri bo'lguncha qayta urinish mumkin (o'z tezligida — bitta urinish)
@@ -1426,19 +1473,23 @@ export const PUBLIC_SAYT3 = {
       // N11: hamkorlikda a'zo faqat o'ziga ko'ringan variantni bosadi
       const ko = JS.korinadi(R, p.tm, String(b.pid || '').replace(/[^a-z0-9]/g, ''), Q);
       if (ko && !ko.includes(j)) return { err: 'j' };
-      r = answer(p, i, Q, j, pts);
+      r = answer(p, i, Q, j, pts, Math.random, { old, sovga: R.o?.pu !== 0 });
       if (r.again) {
         await S.set(k, p);
         return { ok: 1, again: 1, cut: r.cut };
       }
     }
-    const bonus = r.right ? JS.seriyaBonus(R, p) : 0; // N7
+    const x2 = p.u?.i === i && p.u.x2 ? 2 : 1;
+    if (r.d > 0 && r.d !== pts * x2)
+      (tar.asos = r.d), (tar.tez = 0), (tar.kar = 1); // slayderda yaqin javob — yarim ball
+    else tar.kar *= x2;
+    const bonus = r.right && r.d > 0 ? JS.seriyaBonus(R, p) : 0; // N7; ballsiz savolda bonus ham yo'q
     if (bonus) (p.s += bonus), (r.d = (r.d || 0) + bonus);
     p.bd = [i, r.d || 0]; // «O'tkazib yuborish»da qaytarib olinadi
     if (self) (p.i = i + 1), (p.e = 0);
     await S.set(k, p);
     // N11: hamkorlik — jamoadoshlar uchun ham shu javob yoziladi (bitta jamoa — bitta javob)
-    if (R.o?.hk && p.tm != null && !Q.tur)
+    if (R.o?.hk && !self && p.tm != null && !Q.tur)
       for (const pid of R.tms?.[p.tm] || []) {
         const kk = pkey(code, pid);
         if (kk === k) continue;
@@ -1456,6 +1507,7 @@ export const PUBLIC_SAYT3 = {
       right: r.right == null ? null : r.right ? 1 : 0,
       d: r.d || 0,
       s: p.s,
+      ...(r.d > 0 ? { tar: { ...tar, ser: bonus } } : {}), // 16.12: (asos + tezlik) × karra + seriya = d
       ...(r.gift ? { gift: r.gift } : {}),
       ...(self ? { tj: JS.savolKorinish(Q, true) } : {}),
     };
@@ -1554,14 +1606,73 @@ export const PUBLIC_SAYT3 = {
     const pre = 'la_' + code + '_';
     const P = (await kvRange(S, pre)).filter(x => parse(x.v)?.n === n);
     if (!P.length) return { ok: 1, n: 0 };
-    for (const x of P) {
-      const p = parse(x.v);
-      if (p?.tg && !(R.ban ||= []).includes(p.tg)) R.ban.push(p.tg);
-      await S.del(x.k);
-    }
-    R.ban = (R.ban || []).slice(-200);
-    await S.set('lr_' + code, R);
+    await kvUpdate(
+      S,
+      'lr_' + code,
+      R,
+      X => {
+        for (const x of P) {
+          const p = parse(x.v);
+          if (p?.tg && !(X.ban ||= []).includes(p.tg)) X.ban.push(p.tg);
+          JS.jamoaKochir(X, x.k.slice(pre.length)); // 16.12: chiqarilgan o'yinchi jamoada joy egallab turmasin
+        }
+        X.ban = (X.ban || []).slice(-200);
+        return X;
+      },
+      40,
+    );
+    for (const x of P) await S.del(x.k);
     return { ok: 1, n: P.length };
+  },
+  // 16.12: ustoz o'yinchining ismini tuzatadi (nom) yoki boshqa jamoaga o'tkazadi (tm) — lobbyda va o'yinlar orasida
+  async 'web.live.oyinchi'(S, b) {
+    const s = await webWho(S, b);
+    if (!s) return { err: 'auth' };
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      R = await S.get('lr_' + code);
+    if (!R || R.host !== s.tg) return { err: 'own' };
+    const pre = 'la_' + code + '_';
+    const L = (await kvRange(S, pre)).map(x => [x.k, parse(x.v)]).filter(x => x[1]);
+    const x = L.find(y => y[1].n === String(b.n || ''));
+    if (!x) return { err: 'n' };
+    const yoz = {};
+    if (b.nom != null) {
+      const nom = str(b.nom, 40);
+      if (nom.length < 2) return { err: 'name' };
+      yoz.n = yagonaIsm(
+        nom,
+        L.filter(y => y !== x).map(y => y[1]),
+      );
+    }
+    if (b.tm != null) {
+      const tm = Number(b.tm);
+      if (!Number.isInteger(tm) || tm < 0 || tm >= JS.jamoaSoni(R)) return { err: 'tm' };
+      if (R.ph === 'q') return { err: 'phase' }; // ochiq savolda navbat va hamkorlik jamoaga bog'liq
+      await kvUpdate(S, 'lr_' + code, R, X => (JS.jamoaKochir(X, x[0].slice(pre.length), tm), X), 40);
+      yoz[R.chain ? 't' : 'tm'] = tm;
+    }
+    await kvUpdate(S, x[0], x[1], p => ({ ...p, ...yoz }));
+    return { ok: 1, n: yoz.n || x[1].n };
+  },
+  // 16.12: laqabli xonada o'yinchi o'ziga laqab tanlaydi (faqat lobbyda)
+  async 'live.laqab'(S, b) {
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      R = await S.get('lr_' + code);
+    if (R?.o?.ism !== 'laqab' || R.ph !== 'lobby') return { err: 'phase' };
+    const k = pkey(code, b.pid),
+      p = await S.get(k);
+    if (!p) return { err: 'pid' };
+    if (!rateOk('ll:' + k, 10)) return { err: 'slow' };
+    const n = str(b.n, 24).replace(/\s+/g, ' ');
+    if (n.length < 2 || !JS.sozFiltr(n)) return { err: 'name' };
+    if ((await zPlayers(S, code)).some(x => x.n !== p.n && x.n.toLowerCase() === n.toLowerCase()))
+      return { err: 'band' };
+    await kvUpdate(S, k, p, x => ({ ...x, n }));
+    return { ok: 1, n };
   },
   // N4/N9/N16-N17: xost o'yin davomida sozlamalarni o'zgartiradi — vaqt, ball, tema, musiqa, sahna; savolga alohida vaqt/ball;
   // yangi savol qo'shish (keyingi savollar orasiga) yoki olib tashlash. Rejim va jamoalar o'zgarmaydi.
@@ -1576,6 +1687,17 @@ export const PUBLIC_SAYT3 = {
     if (R.chain || R.mode) return { err: 'mode' };
     if (!(await rl(S, 'lc:' + code, 3000, 3600))) return { err: 'slow' }; // 15.12: 120 edi — doska o'yini har savolda 3–4 marta yozadi, darsning yarmida to'xtab qolardi
     R.o ||= JS.sozlama({}, R.tm);
+    // 16.12: sur'at — 'ustoz' (tugma bilan) | 'avto' | 'ozi' (har kim o'z tezligida; faqat o'yin boshlanmasdan)
+    if (b.sur != null) {
+      const bosh = ['lobby', 'tan'].includes(R.ph);
+      if (!['ustoz', 'avto', 'ozi'].includes(b.sur)) return { err: 'sur' };
+      if (['tx', 'dg'].includes(R.o.rj)) return { err: 'mode' };
+      if (!bosh && (b.sur === 'ozi' || R.o.rj === 'self')) return { err: 'phase' };
+      if (bosh) R.o.rj = b.sur === 'ozi' ? 'self' : 'oddiy';
+      R.auto = b.sur === 'ustoz' ? 0 : 1;
+      if (R.ph === 'rev') R.revEnds = R.auto ? now() + REV_MS : 0;
+      R.sur = b.sur;
+    }
     if (b.o && typeof b.o === 'object') {
       const yangi = JS.sozlama({ ...R.o, ...b.o }, R.tm);
       for (const key of JS.OZGARUVCHAN) R.o[key] = yangi[key];
@@ -1602,7 +1724,7 @@ export const PUBLIC_SAYT3 = {
       R.qs.splice(Math.max(erk, Math.min(R.qs.length, b.at == null ? R.qs.length : +b.at)), 0, Q);
     }
     R.ts = now();
-    await S.set('lr_' + code, R);
+    await xonaYoz(S, code, R);
     return {
       ok: 1,
       o: JS.ochiq(R.o),
@@ -1640,7 +1762,7 @@ export const PUBLIC_SAYT3 = {
       }
       savolOch(R, i, now());
       if (b.pts != null) R.qp = Math.max(-5000, Math.min(5000, Math.round(+b.pts) || 0));
-      if (b.nav != null && R.o?.jam) R.nav = +b.nav;
+      if (b.nav != null && R.o?.jam) (R.nav = +b.nav), ((R.nq ||= {})[i] = R.nav);
       R.ketma = (Array.isArray(b.ketma) ? b.ketma : []).slice(0, 40).filter(k => R.qs[k?.i ?? k]);
       (R.used ||= []).push(i);
     } else {
@@ -1788,14 +1910,14 @@ export const PUBLIC_SAYT3 = {
     else if (R.ph === 'lobby' && R.tan) tanishtir(R, now());
     else if (R.ph === 'lobby' || R.ph === 'tan') boshla(R, now());
     else if (R.o?.rj === 'self')
-      R.ph = 'end'; // N14: o'z tezligida — Boshlash, keyin Yakunlash
+      await selfYakun(S, R, code); // N14: o'z tezligida — Boshlash, keyin Yakunlash
     else if (R.ph === 'tx' || R.ph === 'dg')
       R.ph = 'end'; // taxta / doska markazida «Yakunlash»
     else if (R.ph === 'q') (R.ph = 'rev'), (R.revEnds = R.auto ? now() + REV_MS : 0);
     else await keyingiQadam(S, R, code, now());
     await liveSave(S, R, code);
     R.ts = now();
-    await S.set('lr_' + code, R);
+    await xonaYoz(S, code, R);
     return { ok: 1, ph: R.ph, i: R.i };
   },
 

@@ -60,6 +60,27 @@
   font-weight: 600;
   font-size: 14px;
 }
+/* 16.12: laqab tanlash va ball tarkibi (telefon) */
+.jl-laqab {
+  width: min(100%, 360px);
+  margin: 0 auto;
+}
+.jl-laqab > div {
+  display: flex;
+  gap: 8px;
+}
+.jl-laqab .kiritma {
+  flex: 1;
+  min-width: 0;
+}
+.jl-tarkib {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 16px;
+  margin: 0;
+  font-size: 16px;
+}
 .jl-ismlar--katta li {
   font-size: 20px;
   padding: 12px 20px;

@@ -1,6 +1,8 @@
 // N-tur (14.12): jonli savol-javob xonasi — yaratuvchi sozlamalari, 7 savol turi, laqablar, jamoa hamkorligi, savol taxtasi.
 // Sof mantiq (bazasiz). Saqlash va amallar — sayt3.mjs (web.live.new, web.live.cfg, web.live.pick, live.ans, live.state).
 import { wkey } from './jonli.mjs';
+import { sozFiltr } from './soz-filtr.mjs';
+export { sozFiltr };
 
 const butun = (v, a, b, d) => {
   const x = Number(v);
@@ -49,7 +51,7 @@ export function sozlama(o = {}, tmStd = 20) {
     hodisa: o.hodisa === 0 || o.hodisa === '0' ? 0 : 1, // B20: tasodifiy hodisa kartalari
     tel0: o.tel0 ? 1 : 0, // B21: faqat doska (telefonsiz)
     tema: kalit(o.tema) || 'doyse',
-    mus: kalit(o.mus) || 'kutish',
+    mus: o.mus === '' ? '' : kalit(o.mus) || 'kutish', // 16.12: '' — «Musiqasiz» tanlovi
   };
 }
 // O'yin paytida o'zgartirsa bo'ladigan sozlamalar (N9): rejim va jamoalar emas
@@ -59,11 +61,15 @@ export const ochiq = o =>
   o
     ? {
         tm: o.tm,
+        pt: o.pt, // 16.12: sozlama paneli va «2x» belgisi haqiqiy holatni ko'rsatsin
+        tz: o.tz,
+        sr: o.sr,
+        ism: o.ism,
         lb: o.lb,
         tel: o.tel,
         pu: o.pu,
         jam: o.jam,
-        hk: o.hk,
+        hk: o.rj === 'self' ? 0 : o.hk, // o'z tezligida har kim o'zi javob beradi
         rj: o.rj,
         tema: o.tema,
         mus: o.mus,
@@ -166,13 +172,20 @@ export function savolKorinish(Q, rev) {
 
 // Ball: savol turi, yaratuvchi tanlovi (oddiy/x2/ballsiz) va tezlik bonusi
 export function ballHisob(R, Q, left) {
-  if (ballsiz(Q)) return 0;
-  if (R.qp != null) return R.qp; // B-tur: doska o'yini katak/pog'ona qiymati
-  if (Q.pts) return Q.pts; // millioner zinasi, savol taxtasi qiymati
+  const x = ballTarkib(R, Q, left);
+  return (x.asos + x.tez) * x.kar;
+}
+// 16.12: ball nimadan yig'ilgani (asos + tezlik) × karra — o'yinchiga ko'rsatiladi
+export function ballTarkib(R, Q, left) {
+  const bir = v => ({ asos: v, tez: 0, kar: 1 });
+  if (ballsiz(Q)) return bir(0);
+  if (R.qp != null) return bir(R.qp); // B-tur: doska o'yini katak/pog'ona qiymati
+  if (Q.pts) return bir(Q.pts); // millioner zinasi, savol taxtasi qiymati
   const o = R.o || {};
   const t = (Q.t ?? R.tm) * 1000;
-  const asos = o.tz === 0 || !t ? 1000 : Math.round(500 + (500 * Math.max(0, left)) / t);
-  return asos * (Q.p ?? o.pt ?? 1);
+  const kar = Q.p ?? o.pt ?? 1;
+  if (o.tz === 0 || !t) return { ...bir(1000), kar };
+  return { asos: 500, tez: Math.round((500 * Math.max(0, left)) / t), kar };
 }
 
 /* Yangi turlarga javob: p ni o'zgartiradi → { right, d } (so'rovnoma va so'z buluti — right: null) yoki { err } */
@@ -245,7 +258,7 @@ export function taqsimot(Q, P, i) {
   return {};
 }
 
-/* N15: laqablar va yomon so'z filtri */
+/* N15: laqablar (odobsiz so'z filtri — soz-filtr.mjs) */
 const SIFAT = [
   'Adolatli',
   'Dono',
@@ -292,13 +305,18 @@ export function laqab(urug = '', band = []) {
   }
   return SIFAT[h % SIFAT.length] + ' ' + JONZOT[(h >>> 8) % JONZOT.length] + ' ' + ((h % 90) + 10);
 }
-const YOMON =
-  /(s[ie]ks|po[rp]n|q[o0]t[aq]q|j[a@]l[a@]b|g[o0]ndon|xuy|хуй|бля|пизд|еба|сука|dalbayob|далбаёб|haromi|харом|am[ia]ng|ам[иы]нг|sik|сик)/i;
-export const sozFiltr = s => !YOMON.test(String(s || '').replace(/[\s._-]+/g, ''));
 
 /* N11: jamoalar va hamkorlik. tms — { jamoa: [pid, …] } xonada saqlanadi (o'yinchilarni qayta o'qimaslik uchun) */
+export const jamoaSoni = R => R.o?.jam || R.teams || 0; // zanjir xonasida — teams
+// 16.12: o'yinchini jamoalardan olib tashlaydi; tm berilsa — shu jamoaga qo'yadi
+export function jamoaKochir(R, pid, tm = null) {
+  if (!R.tms && tm == null) return;
+  R.tms ||= {};
+  for (const k of Object.keys(R.tms)) R.tms[k] = R.tms[k].filter(x => x !== pid);
+  if (tm != null) (R.tms[tm] ||= []).push(pid);
+}
 export function jamoagaQosh(R, pid) {
-  const n = R.o?.jam || 0;
+  const n = jamoaSoni(R);
   if (!n) return null;
   R.tms ||= {};
   let eng = 0;
@@ -308,7 +326,7 @@ export function jamoagaQosh(R, pid) {
 }
 // Hamkorlikda a'zo variantlarning faqat bir qismini ko'radi; hammasi birga hamma variantni qoplaydi
 export function korinadi(R, tm, pid, Q) {
-  if (!R.o?.hk || tm == null || !Q?.o || Q.tur === 'tr' || Q.tur === 'so') return null;
+  if (!R.o?.hk || R.o.rj === 'self' || tm == null || !Q?.o || Q.tur === 'tr' || Q.tur === 'so') return null;
   const a = R.tms?.[tm] || [];
   const m = Math.min(a.length, Q.o.length);
   const k = a.indexOf(pid);
