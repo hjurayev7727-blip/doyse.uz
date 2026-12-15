@@ -48,7 +48,14 @@ const HAMMA = [
   { tur: 'og', q: 'Og‘zaki savol', e: 'javob' },
 ];
 assert.equal(HAMMA.length, TURLAR.length);
-const s1 = await c('save', A, { t: { nm: '  Jazo   tayinlash ', qs: [...HAMMA, { q: 'Javobsiz', o: ['a', 'b'], c: -1 }], sets: ['jh-m12', '../x', 'jh-m12'], oy: 'dg:katak' } });
+const s1 = await c('save', A, {
+  t: {
+    nm: '  Jazo   tayinlash ',
+    qs: [...HAMMA, { q: 'Javobsiz', o: ['a', 'b'], c: -1 }],
+    sets: ['jh-m12', '../x', 'jh-m12'],
+    oy: 'dg:katak',
+  },
+});
 assert.deepEqual([s1.t.nm, s1.t.n, s1.t.sets, s1.t.oy], ['Jazo tayinlash', 8, ['jh-m12'], 'dg:katak']);
 const id = s1.t.id;
 
@@ -59,7 +66,10 @@ assert.equal((await c('save', B, { t: { id, nm: 'O‘g‘irlik', qs: [test1] } }
 for (const x of ['', 'x', '../../x', { a: 1 }, '1_' + id]) assert.equal((await c('ol', A, { id: x })).err, 'id');
 
 // o'yinni almashtirish savollarni o'chirmaydi; noto'g'ri o'yin eskisini buzmaydi
-assert.deepEqual([(await c('save', A, { t: { id, oy: 'sc:race' } })).t.oy, (await c('ol', A, { id })).t.qs.length], ['sc:race', 8]);
+assert.deepEqual(
+  [(await c('save', A, { t: { id, oy: 'sc:race' } })).t.oy, (await c('ol', A, { id })).t.qs.length],
+  ['sc:race', 8],
+);
 assert.equal((await c('save', A, { t: { id, oy: '<b>' } })).t.oy, 'sc:race');
 
 // nusxa — yangi id
@@ -67,12 +77,23 @@ const n = await c('nusxa', A, { id });
 assert.ok(n.ok && n.t.id !== id && n.t.n === 8 && n.t.nm === 'Jazo tayinlash (nusxa)');
 
 // dars va havolali o'yin ichidagi savollar to'plamga ko'chadi, begonaniki ko'chmaydi
-const les = (await PUBLIC_DARS['web.dars.save'](mkS(), { token: A, les: { nm: 'Darsim', set: '', qs: [test1], sg: [{ t: 'doska', g: 'katak', name: '12 katak', n: 12 }] } })).les;
+const les = (
+  await PUBLIC_DARS['web.dars.save'](mkS(), {
+    token: A,
+    les: { nm: 'Darsim', set: '', qs: [test1], sg: [{ t: 'doska', g: 'katak', name: '12 katak', n: 12 }] },
+  })
+).les;
 const items = [1, 2, 3].map(i => ({ q: 'Savol ' + i, o: ['a', 'b'], c: 0, e: '', s: '' }));
 await mkS().set('ug_abcdefghij', { id: 'abcdefghij', tg: 501, type: 'quiz', title: 'O‘yinim', items, ts: 5 });
 await mkS().set('ugl_501', ['abcdefghij']);
 const m = (await c('list', A, { manba: 1 })).manba;
-assert.deepEqual(m.map(x => [x.id, x.n]), [['d:' + les.id, 1], ['g:abcdefghij', 3]]);
+assert.deepEqual(
+  m.map(x => [x.id, x.n]),
+  [
+    ['d:' + les.id, 1],
+    ['g:abcdefghij', 3],
+  ],
+);
 assert.ok(!('qs' in m[0]));
 assert.equal((await c('nusxa', B, { id: 'd:' + les.id })).err, 'id');
 assert.equal((await c('nusxa', B, { id: 'g:abcdefghij' })).err, 'id');
@@ -80,13 +101,20 @@ assert.equal((await c('nusxa', A, { id: 'g:abcdefghij' })).t.n, 3);
 
 // saqlangan to'plam jonli xonani o'zgarishsiz ochadi
 const t = (await c('ol', A, { id })).t;
-const x = await PUBLIC_SAYT3['web.live.new'](mkS(), { token: A, qs: t.qs, faqatOz: 1, dgs: { g: 'katak' }, o: { rj: 'dg' } });
+const x = await PUBLIC_SAYT3['web.live.new'](mkS(), {
+  token: A,
+  qs: t.qs,
+  faqatOz: 1,
+  dgs: { g: 'katak' },
+  o: { rj: 'dg' },
+});
 assert.equal((await mkS().get('lr_' + x.code)).qs.length, 8);
 
 // o'chirish va chegara
 assert.equal((await c('del', A, { id })).ok, 1);
 assert.equal((await c('ol', A, { id })).err, 'id');
-for (let i = 0; i < MAX; i++) await mkS().set('tpl_502_' + String(i).padStart(8, 'a'), { id: 'x', nm: 'x', qs: [], sets: [], ts: 1 });
+for (let i = 0; i < MAX; i++)
+  await mkS().set('tpl_502_' + String(i).padStart(8, 'a'), { id: 'x', nm: 'x', qs: [], sets: [], ts: 1 });
 assert.equal((await c('save', B, { t: { nm: 'ortiqcha', qs: [test1] } })).err, 'max');
 await mkS().set('ust_502', { holat: 'blok' });
 assert.equal((await c('list', B)).err, 'noust');
