@@ -7,8 +7,12 @@
 @media (max-width: 719px) {
   .dars-kod {
     grid-template-columns: 1fr;
+    gap: var(--s3);
   }
 }
+.dars-kod__amal { display: grid; gap: var(--s3); min-width: 0; }
+.dars-kod .kod-forma > .maydon-xato { grid-column: 1 / -1; }
+@media (min-width: 1024px) { .dars-kod .qr-skaner { display: none; } }
 .bugun-karta {
   display: grid;
   gap: var(--s3);
