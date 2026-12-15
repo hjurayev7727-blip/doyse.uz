@@ -6,6 +6,7 @@ import { api } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { sarlavha, bosh, tugma, qator, kirishKerak } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { DOYSE_MUALLIF, ishonch } from '../ui/ishonch.js';
 
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
 let KESH = null;
@@ -133,6 +134,7 @@ function sahifa(K) {
     h('div.imt-ball__amal.kz-amal', tugma('Yozma javob', { href: '/kazus/' + K.id + '/yozma', ikonka: 'maqola' }), tugma('Mavzu mashqi', { href: '/mashq/mavzu?set=' + K.fan + '-' + K.t, tur: 'oq' })),
     tablar,
     tanaQ,
+    ishonch({ tuzgan: DOYSE_MUALLIF, id: 'kazus-' + K.id, fan: K.fan, q: 'Kazus: ' + K.title }),
   );
   chiz();
   return { title: K.title, node: ildiz };

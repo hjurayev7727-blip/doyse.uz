@@ -6,6 +6,7 @@ import { apiGet } from '../core/api.js';
 import { fanlar, songgiQosh } from '../core/malumot.js';
 import { sarlavha } from '../ui/komponent.js';
 import { ozlashFoiz } from '../core/ozlash.js';
+import { DOYSE_MUALLIF, muallif } from '../ui/ishonch.js';
 import { mavzuPanel } from './mavzu-tanlov.js';
 import './fan.css';
 
@@ -26,6 +27,7 @@ export default async function mavzu({ p }) {
       'div.sahifa',
       sarlavha({ yol: [{ nom: 'Fanlar', url: '/fanlar' }, { nom: f.n, url: '/fanlar/' + f.id }], nom, izoh: [savol && savol + ' ta savol', foiz != null && 'o‘zlashtirildi ' + foiz + '%'].filter(Boolean).join(' · ') }),
       mavzuPanel(m, { savol }),
+      muallif({ tuzgan: DOYSE_MUALLIF }),
     ),
   };
 }

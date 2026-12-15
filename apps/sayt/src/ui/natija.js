@@ -1,6 +1,7 @@
 // Natija ekranining umumiy qismlari (15.12): zaif mavzular grafigi va xatolar ro'yxati — sinov (imtihon.js) va mashq (mashq.js) bitta koddan.
 import { h } from '../core/dom.js';
 import { ikon } from './ikon.js';
+import { xatoTugma } from './ishonch.js';
 
 /** [{ nom, ok }] → [{ nom, ok, n }], eng zaifi birinchi. */
 export function guruhla(L) {
@@ -33,8 +34,8 @@ export function zaifGrafik(G) {
   );
 }
 
-/** Bitta savol tahlili: belgi, savol, javobingiz, to'g'ri javob, izoh, modda. */
-export function tahlilQator({ n, q, ok, siz, togri, izoh, modda }) {
+/** Bitta savol tahlili: belgi, savol, javobingiz, to'g'ri javob, izoh, modda, «Xato topdingizmi?» (id, fan — xabarda savolni topish uchun). */
+export function tahlilQator({ n, q, ok, siz, togri, izoh, modda, id, fan }) {
   return h(
     'li.imt-tahlil__qator',
     { class: ok ? 'imt-tahlil__qator--ok' : 'imt-tahlil__qator--xato' },
@@ -46,6 +47,7 @@ export function tahlilQator({ n, q, ok, siz, togri, izoh, modda }) {
       togri && h('p.imt-tahlil__togri', "To'g'ri javob: ", h('strong', togri)),
       izoh && h('p.imt-tahlil__izoh', izoh),
       modda && h('p.imt-tahlil__modda', ikon('maqola', { o: 14 }), modda),
+      h('div', xatoTugma({ id, fan, q })),
     ),
   );
 }
