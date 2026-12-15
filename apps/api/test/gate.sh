@@ -24,6 +24,8 @@ run sertplus.unit.mjs node --import ./test/_cfstub.mjs test/sertplus.unit.mjs   
 run dars.unit.mjs node --import ./test/_cfstub.mjs test/dars.unit.mjs   # 14.11: Ustoz studiyasi — ssenariy tozalash, sinf xonasi, signallar
 run darsulash.unit.mjs node --import ./test/_cfstub.mjs test/darsulash.unit.mjs   # 15.12: darsni ulashish va nusxalash
 run seminar.unit.mjs node --import ./test/_cfstub.mjs test/seminar.unit.mjs   # 15.12: bitta PIN seminar — jami natija, ovozlar, sinf Wi-Fi, doska o'yini savollari
+run aisavol.unit.mjs node --import ./test/_cfstub.mjs test/aisavol.unit.mjs   # 16.12: AI savol — oylik bepul limit, lex.uz moddasi, SSRF
+run kutubxona.unit.mjs node --import ./test/_cfstub.mjs test/kutubxona.unit.mjs   # 16.12: ochiq kutubxona va talabalar savoli
 run taqdim.unit.mjs node --import ./test/_cfstub.mjs test/taqdim.unit.mjs   # 15.11: interaktiv taqdimot va yangi javob turlari
 run musiqa.unit.mjs node --import ./test/_cfstub.mjs test/musiqa.unit.mjs   # 15.12: admin yuklagan qo'shiqlar (jonli doska)
 run jamoa.unit.mjs node --import ./test/_cfstub.mjs test/jamoa.unit.mjs
