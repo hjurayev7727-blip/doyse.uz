@@ -148,6 +148,7 @@ export const kirishUrl = (url = location.pathname + location.search) => '/kirish
 
 /** K21: mehmon faqat ko'radi — ishlatish uchun kirish. Bosilganda shu oyna chiqadi. */
 export function kirishKerak(nima = 'Bu sahifadan foydalanish') {
+  document.documentElement.classList.remove('toliq-ekran'); // mehmonga to'liq ekran kerak emas: menyu va chet oraliq qaytadi
   return h(
     'div.kirish-kerak',
     h('img.kirish-kerak__rasm', { src: '/rasm/maskot.webp', alt: '', width: 72, height: 72 }),
