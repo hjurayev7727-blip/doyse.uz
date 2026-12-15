@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   seminar:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04   # Playwright 1.56 ubuntu 26.04 da brauzer o'rnata olmaydi
     timeout-minutes: 45
     strategy:
       fail-fast: false
