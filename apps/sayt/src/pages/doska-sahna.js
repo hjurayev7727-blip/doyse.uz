@@ -110,15 +110,10 @@ export function sahna(k, o = {}) {
         let j = 0;
         while (band.has(j)) j++;
         t = { el: h('div.ds-o.ds-o--yangi', { style: { '--av': avatarRang(x.n) } }, l === 'ustun' || l === 'suzish' ? h('i.ds-ustun') : null, av, h('b.ds-o__n', x.n), h('small.ds-o__s')), j, s: x.s, to: x.t, xo: x.x, ser: 0 };
-        if (o.chiqar) {
-          // M8: avatarga bosilsa «Chiqarish» tugmasi chiqadi (brauzer oynasi ishlatilmaydi)
+        if (o.tanla) {
+          // 16.12: avatarga bosilsa o'yinchilar paneli shu o'yinchida ochiladi (jamoa, ism, chiqarish)
           av.style.cursor = 'pointer';
-          av.addEventListener('click', () => {
-            if (t.el.querySelector('.ds-chiqar')) return;
-            const b = h('button.ds-chiqar', { type: 'button', onclick: e => (e.stopPropagation(), o.chiqar(x.n), b.remove()) }, 'Chiqarish');
-            t.el.append(b);
-            setTimeout(() => b.remove(), 4000);
-          });
+          av.addEventListener('click', () => o.tanla(x.n));
         }
         tugun.set(x.n, t);
         maydon.append(t.el);

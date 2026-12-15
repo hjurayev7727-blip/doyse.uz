@@ -23,8 +23,8 @@ const hash = s => {
 };
 const jamoaSoni = s => Math.max(2, s.o?.jam || 2);
 const jamoaOf = (s, x) => (x.tm != null ? x.tm : hash(x.n) % jamoaSoni(s));
-const jNom = (s, t) => s.dgs?.jn?.[t] || JAMOA[t % 4][0];
-const jRang = t => JAMOA[t % 4][1];
+export const jNom = (s, t) => s.dgs?.jn?.[t] || JAMOA[t % 4][0];
+export const jRang = t => JAMOA[t % 4][1];
 export function jamoaBallari(s) {
   const n = jamoaSoni(s);
   const b = Array.from({ length: n }, (_, t) => s.tp?.[t] || 0);
