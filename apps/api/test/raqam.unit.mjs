@@ -16,6 +16,11 @@ const J = {
   'uchdan ikki qismi': '2/3 qismi',
   'besh million so‘m': '5 million so‘m',
   'beshta davlat': '5 ta davlat',
+  'o‘n besh yoshli D.': '15 yoshli D.',
+  'ўн беш ёшли': '15 ёшли',
+  'uch shaxs': '3 shaxs',
+  'bir marta': '1 marta',
+  'ikki martalik': '2 martalik',
 };
 for (const [a, b] of Object.entries(J)) assert.equal(raqamla(a), b);
 // tegilmaydiganlar
@@ -35,6 +40,12 @@ for (const t of [
   'ikki taraf',
   '«uch yil»',
   'besh olti kun',
+  'bir martalik to‘lov',
+  'bir kunda',
+  'ikki shaxs',
+  'ikki kishini',
+  'бир марталик',
+  'икки шахснинг',
 ])
   assert.equal(raqamla(t), t);
 assert.equal(raqamla(null), null);

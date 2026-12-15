@@ -32,7 +32,7 @@ const QIYMAT = [
 ].map(([x, n]) => [new RegExp('^(?:' + x.join('|') + ')$', 'i'), n]);
 const SOZ = '(?:' + [...BIR, ...ONLIK, ['yuz', 'юз'], ['ming', 'минг'], ['million', 'миллион']].flat().join('|') + ')';
 const VAQT = 'yil|oy|kun|hafta|soat|daqiqa|soniya|sutka|йил|ой|кун|ҳафта|соат|дақиқа|сония|сутка';
-const BIRLIK = `${VAQT}|marta|karra|baravar|barobar|foiz|yosh|nafar|kishi|shaxs|modda|qism|band|so${A}m|марта|карра|баравар|баробар|фоиз|ёш|нафар|киши|шахс|модда|қисм|банд|сўм`;
+const BIRLIK = `${VAQT}|marta|karra|baravar|barobar|foiz|yoshli|yosh|nafar|kishi|shaxs|modda|qism|band|so${A}m|марта|карра|баравар|баробар|фоиз|ёшли|ёш|нафар|киши|шахс|модда|қисм|банд|сўм`;
 // birlikka qo'shiladigan qo'shimchalar: «yilgacha», «kunlik», «baravaridan» — «oyna», «taraf», «yoshlar» kabi boshqa so'zlar kirmaydi
 const QOSH = '(?:lik|лик)?(?:i|si|и|си)?(?:ni|ning|ga|da|dan|gacha|dagi|ни|нинг|га|да|дан|гача|даги)?';
 const SON = `${SOZ}(?:\\s+${SOZ})*`;
@@ -46,6 +46,8 @@ const RE = new RegExp(
   'giu',
 );
 const TA = new RegExp(`${OLD}(${SON})(ta|та)(${QOSH})${OXIR}`, 'giu');
+// 15.12: «bir martalik», «bir kunda», «ikki shaxs/kishi» — so'z bilan ravonroq o'qiladi
+const SOZDA = { 1: /^(?:martalik|марталик|kunda$|кунда$)/i, 2: /^(?:shaxs|kishi|шахс|киши)/i };
 const BIRGA = new RegExp(`^(?:${VAQT}|marta|foiz|baravar|марта|фоиз|баравар)${QOSH}$`, 'iu');
 
 export function sonQiymat(s) {
@@ -84,6 +86,7 @@ const bolak = t =>
       if (a && /^(?:dan|дан)/i.test(orta) && /^(?:qism|қисм)/i.test(birlik))
         return n < k ? n + '/' + k + bosh + birlik : m; // «uchdan ikki qismi» → «2/3 qismi»
       if (!a && n === 1 && (!BIRGA.test(birlik) || /^(?:kuni|куни)/i.test(birlik))) return m; // «bir kishi», «bir qismi», «bir kuni» — noaniq artikl, son emas
+      if (!a && SOZDA[n]?.test(birlik)) return m;
       return (a ? yoz(k) + orta.replace(/^(dan|дан)/i, ' $1') : '') + yoz(n) + bosh + birlik;
     })
     .replace(TA, (m, b, ta, q) => {
