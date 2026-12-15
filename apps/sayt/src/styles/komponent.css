@@ -1630,3 +1630,41 @@ dialog.kod-oyna::backdrop { background: rgba(16, 24, 40, 0.45); }
 .kod-kataklar:nth-child(n) + .btn {
   width: 100%;
 }
+
+/* Q13 (15.12): bo'lim banneri — o'ngda rasm (21:9), chapda sarlavha + 1 qator */
+.sarlavha--rasm .sarlavha__qator {
+  flex-wrap: nowrap;
+  align-items: center;
+}
+.sarlavha--rasm .sarlavha__qator > div:first-child {
+  flex: 1;
+  min-width: 0;
+}
+.sarlavha__rasm {
+  flex: none;
+  width: clamp(120px, 26vw, 300px);
+  aspect-ratio: 7 / 3;
+  height: auto;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(30, 30, 30, 0.12);
+  animation: banner-kir 0.5s var(--ease, ease) both;
+}
+@keyframes banner-kir {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+}
+@media (max-width: 560px) {
+  .sarlavha__rasm {
+    width: 112px;
+    aspect-ratio: 1;
+    border-radius: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sarlavha__rasm {
+    animation: none;
+  }
+}
