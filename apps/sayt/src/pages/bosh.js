@@ -64,6 +64,12 @@ export default async function bosh() {
   const yangi = x => !korildi.has(x.url) && korildi.add(x.url);
   const kartalarT = kartalar.filter(yangi);
   kartalar.splice(0, kartalar.length, ...kartalarT);
+  // 15.12: kompyuterda tepadagi qatorda bor o'yinlar «O'yinlar»da qaytmaydi; telefonda u qator yo'q — mashhur 6 tasi
+  const tepada = new Set(kartalar.map(x => x.url));
+  const oyinlar = [
+    h('div.uy-oyin__tel', rasmKartalar(OYIN.slice(0, 6), { nom: 'O‘yinlar' })),
+    h('div.uy-oyin__kom', rasmKartalar(OYIN.filter(x => !tepada.has(x.url)).slice(0, 6), { nom: 'O‘yinlar' })),
+  ];
   const ommabop = OMMABOP.filter(yangi);
   // o'z fanlari, qolgani — ochiq fanlardan to'ldiriladi (4 tagacha)
   const tortta = [...new Set([...fanlarim, ...['jh', 'kh', 'fh', 'dhn'].map(id => F.get(id)), ...F.values()])].filter(f => f && f.st !== 'soon').slice(0, 4);
@@ -101,7 +107,7 @@ export default async function bosh() {
       h('section.uy-imt', { 'aria-labelledby': 'uy-imt' }, sekSarlavha('Imtihon formatidagi testlar', { id: 'uy-imt' }), imtihonKartalar()),
       kirgan && davomKarta(),
       tortta.length > 0 && h('section.uy-fan', { 'aria-labelledby': 'uy-fan' }, sekSarlavha('Fanlar', { id: 'uy-fan', barchasi: '/fanlar' }), h('div.fan-tor', ...tortta.map(fanKarta))),
-      h('section.uy-oyin', { 'aria-labelledby': 'uy-oyin' }, sekSarlavha('O‘yinlar', { id: 'uy-oyin', barchasi: '/oyinlar' }), rasmKartalar(OYIN, { nom: 'O‘yinlar' })),
+      h('section.uy-oyin', { 'aria-labelledby': 'uy-oyin' }, sekSarlavha('O‘yinlar', { id: 'uy-oyin', barchasi: '/oyinlar' }), ...oyinlar),
       bayrammi() ? bayramBanner(kirgan) : null, // Y16 (15.12)
       h(
         'div.uy-asos',
@@ -170,6 +176,11 @@ const OYIN = [
   ['Yashirin dalil', 'dalil'],
   ['Oltin qidiruv', 'gold'],
   ['Baliq ovi', 'fish'],
+  ['Yuridik byuro', 'byuro'],
+  ['Qal’a himoyasi', 'tower'],
+  ['Labirint', 'maze'],
+  ['Sharlar', 'bal'],
+  ['Omon qolish', 'surv'],
 ].map(([nom, id]) => ({ nom, url: '/oyinlar/' + id, rasm: R(id) }));
 
 /** 15.12: oxirgi ochilgan test yoki mavzu — shu qurilmadagi tarixdan; tarix bo'lmasa chiqmaydi. */
