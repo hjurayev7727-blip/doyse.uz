@@ -104,6 +104,7 @@ import { PUBLIC_STRIPE, stripeWebhook } from './stripe.mjs'; // 12.12: Stripe ob
 import { PUBLIC_V33, v33Hourly } from './v33.mjs';
 import { PUBLIC_AP } from './apbridge.mjs'; // 16.11: A+ → Doyse hamyon ko'prigi (server-server, APLUS_SSO_SECRET)
 import { ADMIN_APSYNC, apsyncRetry } from './apsync.mjs'; // 16.11: Doyse Premium/VIP → A+ (navbat :30 da, backfill apsync.all)
+import { PUBLIC_GLIGA } from './guruhliga.mjs'; // 16.12 (P5): haftalik guruh ligasi
 import { PUBLIC_AV, avGet, cardGet, voiceGet } from './avatar.mjs'; // 27.11: Mini App profil rasmi (R2 av/)
 import { PUBLIC_M6, m6Hourly } from './mini6.mjs'; // 16.11: Mini App v6 (docs/MINI6-REJA.md) — tarif, mavzu testi, jokerlar, do'stlar, asinxron duel, taqvim, guruh kartasi, Sud zali   // v33 (docs/API-v33-S1.md): unvon, coin/do'kon, serial, Xato kitobi, Bugungi vazifa, juft seriya, simulyator
 export { RoomHub } from './hub.mjs';
@@ -157,6 +158,7 @@ const PUBLIC = {
   ...PUBLIC_KITOBSOT,
   ...PUBLIC_M6,
   ...PUBLIC_AV,
+  ...PUBLIC_GLIGA,
   ...PUBLIC_Y8,
   ...PUBLIC_Y9,
   ...PUBLIC_IJ,

@@ -356,9 +356,12 @@ export const PUBLIC_MODES = {
   async 'smart.start'(S, b) {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };
+    if (!rateOk('sm:' + w.pk, 6)) return { err: 'slow' };
+    // P5 (16.12): avval takrorlash navbati (1-3-7-14) — har fanda va kunlik bepul urinishni sarflamaydi; navbat bo'sh bo'lsa — zaif mavzular
+    const nv = await (await import('./v33.mjs')).xkNavbat(S, w); // statik import aylanma
+    if (nv.qs.length) return { ok: 1, qs: nv.qs.map(q => ({ ...q, why: 'x' })), weak: [], navbat: nv.due };
     const nj = notJh(w);
     if (nj) return nj;
-    if (!rateOk('sm:' + w.pk, 6)) return { err: 'slow' };
     const f = await freeUse(S, w, 's');
     if (f.err) return f;
     const pool = await getQZ(S),
