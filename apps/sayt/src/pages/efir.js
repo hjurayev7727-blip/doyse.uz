@@ -10,7 +10,7 @@ import { h, mount } from '../core/dom.js';
 import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
-import { sarlavha, kirishKerak, tugma, xato } from '../ui/komponent.js';
+import { sarlavha, kirishKerak, tugma, xato, xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { bayrammi } from '../core/bayram.js';
 import { TURLAR, OYINLAR, oyinNomi, daqiqa, nomYangila } from '../core/darsQurish.js';
@@ -47,15 +47,34 @@ export default async function efir({ p }) {
   if (r.err) return { title: 'Dars doskasi', node: h('div.sahifa', sarlavha({ yol, nom: 'Dars doskasi' }), xato(r.err)) };
   const l = nomYangila((r.les || []).find(x => x.id === p.id));
   if (!l) return (await import('./topilmadi.js')).default();
+  // 16.12: yakunlanmagan haqiqiy dars — repetitsiya va boshqa dars uni indamay ustidan yozib yubormasin (natijasi yo'qolardi)
+  const sinovda = new URLSearchParams(location.search).get('sinov') === '1';
+  const ochiqDars = (r.les || []).find(x => x.id === r.live?.id);
+  const ochiq = ochiqDars && !r.live.sinov && r.live.codes?.length ? r.live : null;
+  const eski = ochiq && Date.now() - ochiq.ts > 3 * 36e5; // xonalar 3 soatdan keyin yopiladi — davom ettirib bo'lmaydi
+  if (ochiq && !KORIK() && (ochiq.id !== l.id || sinovda || eski)) return { title: l.nm, node: yakunlanmagan(ochiq, ochiqDars.nm, (r.guruhlar || []).find(g => g.c === ochiq.cls)?.nom || '', eski) };
   if (!l.sg.length) return { title: l.nm, node: h('div.sahifa', sarlavha({ yol, nom: l.nm }), h('p.imt-ogoh', 'Darsda bosqich yo‘q. Avval muharrirda bosqich qo‘shing.'), tugma('Muharrir', { href: '/studiya/dars/' + l.id })) };
-  const k = r.live?.id === l.id ? r.live : null; // sahifa yangilangan yoki xonadan qaytilgan — o'sha bosqichdan
+  // sahifa yangilangan yoki xonadan qaytilgan — o'sha bosqichdan. Tashlab ketilgan repetitsiya haqiqiy darsga aylanmaydi (natija saqlanmay qolardi)
+  const k = r.live?.id === l.id && !!r.live.sinov === sinovda ? r.live : null;
+  if (!k && !KORIK()) {
+    const { tekshiruv, tekshirRoyxati } = await import('./darsmuharrir.js');
+    const X = (await tekshiruv(l)).filter(x => x.daraja === 'jiddiy').map(x => ({ ...x, url: '/studiya/dars/' + l.id + '?' + x.joy + '=' + (x.i + 1) }));
+    if (X.length) return { title: l.nm, node: h('div.sahifa.ef-guruh', sarlavha({ yol, nom: l.nm }), h('section.dm-karta', h('h2.dm-sar', 'Avval tuzating'), tekshirRoyxati(X))) };
+  }
   const EF = { id: l.id, i: k?.i || 0, j: k?.j || 0, code: k?.code || '', codes: k?.codes || [], v: k?.v || [0, 0], t0: k?.t0 || Date.now(), sv: [0, 0], rv: {}, d: {}, cls: k?.cls || '', pl: k?.pl?.n || 0 };
   const G = r.guruhlar || [];
+  EF.hozir = EF.i + '|' + EF.code;
   EF.clsNom = G.find(g => g.c === EF.cls)?.nom || '';
   // S55 (13.12): dars boshida ustoz guruhni tanlaydi (yoki «Ochiq seminar»); guruhi yo'q ustozda tanlov chiqmaydi
-  EF.sinov = k ? k.sinov || 0 : new URLSearchParams(location.search).get('sinov') === '1' ? 1 : 0; // 15.12: repetitsiya — natija saqlanmaydi
+  EF.sinov = sinovda ? 1 : 0; // 15.12: repetitsiya — natija saqlanmaydi
   if (!k && G.length && !EF.sinov) return { title: 'Doska: ' + l.nm, node: guruhTanla(l, EF, G) };
   if (!k) liveSet(EF);
+  // jamoalar soni ham davom etadi (boshqa qurilmada ham): oxirgi xonadan olinadi. Doska o'yinida 2 — standart qiymat, ustoz tanlovi emas
+  else if (EF.codes.length) {
+    const x = await api('live.state', { code: EF.codes.at(-1), host: 1, token: S.token, stok: S.stok });
+    const jam = x.teams?.length || x.teams || x.o?.jam || 0;
+    if (!(x.o?.rj === 'dg' && jam === 2)) EF.jamoa = jam;
+  }
   return { title: 'Doska: ' + l.nm, node: doska(l, EF) };
 }
 
@@ -80,7 +99,36 @@ function guruhTanla(l, EF, G) {
   return ildiz;
 }
 
-const liveSet = EF => api('web.dars.live', { token: S.token, id: EF.id, i: EF.i, j: EF.j || 0, code: EF.code || '', codes: EF.codes, v: EF.v, t0: EF.t0, cls: EF.cls || '', ...(EF.sinov ? { sinov: 1 } : {}) });
+/** Boshqa (yoki kechagi) dars yakunlanmay qolgan: davom ettirish yoki natijasini saqlab yopish. */
+function yakunlanmagan(L, nm, clsNom, eski) {
+  const yop = async e => {
+    e.currentTarget.disabled = true;
+    const r = await api('web.dars.live', { token: S.token, id: L.id, end: 1, codes: L.codes, cls: L.cls || '', clsNom });
+    if (r.ok || r.err === 'tugagan') return bor(location.pathname + location.search, { almashtir: true, qayta: true });
+    e.target.closest('button').disabled = false;
+    xabarnoma('Yakunlanmadi: ' + xatoMatni(r.err), 'xato');
+  };
+  return h(
+    'div.sahifa.ef-guruh',
+    sarlavha({ yol: [{ nom: 'Darslarim', url: '/studiya/darslar' }], nom: 'Yakunlanmagan dars bor' }),
+    h('section.dm-karta', h('h2.dm-sar', nm), h('div.qator-amal', eski ? null : tugma('Davom ettirish', { href: '/studiya/dars/' + L.id + '/efir' }), tugma('Natijani saqlab yakunlash', { tur: eski ? 'sariq' : 'oq', ikonka: 'tasdiq', onclick: yop }))),
+  );
+}
+
+const KORIK = () => new URLSearchParams(location.search).get('korik') === '1' && parent !== window; // muharrirdagi «Talaba ko'zi bilan» oynasi ichida
+/** Holatni serverga yozadi. Internet uzilib yozilmasa — EF.yozilmadi: pultOqi qayta yozadi, aks holda telefonlar eski bosqichda qolardi. */
+const liveSet = async EF => {
+  EF.yozuv = (EF.yozuv || 0) + 1;
+  EF.yozilmoqda = (EF.yozilmoqda || 0) + 1;
+  const n = EF.yozuv;
+  const key = EF.i + '|' + (EF.code || '');
+  if (key !== EF.hozir) ((EF.oldin = EF.hozir), (EF.hozir = key));
+  const r = await liveYoz(EF);
+  EF.yozilmoqda--;
+  if (n === EF.yozuv) EF.yozilmadi = !r.ok;
+  return r;
+};
+const liveYoz = EF => api('web.dars.live', { token: S.token, id: EF.id, i: EF.i, j: EF.j || 0, code: EF.code || '', codes: EF.codes, v: EF.v, t0: EF.t0, cls: EF.cls || '', ...(EF.sinov ? { sinov: 1 } : {}) });
 const quizOf = set =>
   bir('ro', () => apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}))).then(R => (R.list || []).find(g => g.fan + '-' + g.t === set && g.type === 'quiz')?.id || '');
 
@@ -95,6 +143,13 @@ function doska(l, EF) {
   const taymer = [];
   const tozala = () => taymer.forEach(clearInterval);
   const ayt = m => (mount(xabar, h('p.imt-ogoh', m)), setTimeout(() => xabar.isConnected && mount(xabar), 4000));
+
+  const chiq = (url, almashtir = false) => {
+    tozala();
+    if (KORIK()) return parent.postMessage('dy-korik-yop', location.origin);
+    document.documentElement.classList.remove('toliq-ekran');
+    bor(url, { almashtir });
+  };
 
   const s = () => l.sg[EF.i];
 
@@ -174,8 +229,8 @@ function doska(l, EF) {
     if (c) doskagaOt(c);
   }
   async function pult() {
-    if (!l.set) return ayt('Darsda mavzu tanlanmagan.');
-    if (await xona({ sets: [l.set], chain: [{ k: 'quiz', n: 1 }] })) chiz();
+    // 16.12: mavzusiz dars (faqat ochiq savol, yo'qlama) — xona ulanish uchungina kerak, savoli o'ynalmaydi
+    if (await xona(l.set ? { sets: [l.set], chain: [{ k: 'quiz', n: 1 }] } : { qs: [{ tur: 'bu', q: 'Dars: ' + l.nm }], faqatOz: 1, title: l.nm })) chiz();
   }
   async function tekshir() {
     if (EF.ichki || EF.yakun || !EF.code || !XONALI.includes(s().t)) return;
@@ -185,16 +240,17 @@ function doska(l, EF) {
   async function yakunla(tasdiqlangan) {
     // S11 (12.12): Yakunlash — tasdiq oynasi, keyin natijalar sahifasi
     if (!tasdiqlangan && !confirm(EF.i < l.sg.length - 1 ? 'Darsni yakunlaysizmi? Qolgan ' + (l.sg.length - 1 - EF.i) + ' ta bosqich o‘tkazib yuboriladi.' : 'Darsni yakunlaysizmi?')) return;
+    EF.yopilmoqda = 1;
     const r = await api('web.dars.live', { token: S.token, id: EF.id, end: 1, codes: EF.codes, cls: EF.cls || '', clsNom: EF.clsNom || '' });
-    if (!r.ok) return ayt('Yakunlanmadi: ' + xatoMatni(r.err));
+    if (r.err === 'tugagan') return (tozala(), chiq('/studiya/natija', true)); // boshqa doska yoki pult hozirgina yakunladi
+    if (!r.ok) return ((EF.yopilmoqda = 0), ayt('Yakunlanmadi: ' + xatoMatni(r.err)));
     const run = r.run;
     const uy = l.sg.find(x => x.t === 'uy');
     if (uy && !r.sinov && (run.cls || run.rows.some(x => x.tg))) await api('web.dars.hw', { token: S.token, run: run.id, gid: await quizOf(l.set), n: uy.n, until: Date.now() + 3 * DAY });
     if (l.tez) await api('web.dars.del', { token: S.token, id: l.id });
     tozala();
     const natija = () => {
-      document.documentElement.classList.remove('toliq-ekran');
-      bor(r.sinov ? '/studiya/dars/' + l.id : '/studiya/natija/' + run.id, { almashtir: true });
+      chiq(r.sinov ? '/studiya/dars/' + l.id : '/studiya/natija/' + run.id, true);
     };
     const c = EF.codes.at(-1);
     if (!c || !run.rows.length) return natija();
@@ -438,7 +494,7 @@ function doska(l, EF) {
     const oxirgi = EF.i >= l.sg.length - 1;
     mount(
       sarl,
-      h('button.jl-chiq', { type: 'button', 'aria-label': 'Doskadan chiqish', onclick: () => (tozala(), document.documentElement.classList.remove('toliq-ekran'), bor('/studiya/dars/' + l.id)) }, ikon('yop', { o: 20 })),
+      h('button.jl-chiq', { type: 'button', 'aria-label': 'Doskadan chiqish', onclick: () => chiq('/studiya/dars/' + l.id) }, ikon('yop', { o: 20 })),
       h('div.ef-sar__nom', h('small', EF.i + 1 + ' / ' + l.sg.length + ' · ' + (TURLAR[x.t]?.[0] || x.t)), h('strong', l.nm)),
       EF.sinov ? h('span.belgi', 'Repetitsiya') : null,
       EF.clsNom ? h('span.belgi.ef-guruh__belgi', EF.clsNom) : null,
@@ -465,9 +521,27 @@ function doska(l, EF) {
   }
   async function pultOqi() {
     if (EF.pultBand) return;
+    if (EF.yopilmoqda || EF.yozilmoqda) return;
+    if (EF.yozilmadi) return liveSet(EF); // aloqa tiklandi — doskadagi bosqich telefonlarga yetsin
     EF.pultBand = 1;
+    const y = EF.yozuv;
     const r = await api('web.dars.pult', { token: S.token }).finally(() => (EF.pultBand = 0));
-    const p = r?.live?.id === l.id ? r.live.pl : null;
+    if (!r?.ok || y !== EF.yozuv || EF.yopilmoqda) return; // so'rov paytida bosqich almashgan — javob eskirgan
+    if (r.live?.id !== l.id) {
+      // dars boshqa qurilmada yakunlangan: shu doska uni qayta tiriltirib, ikkinchi natija yozmasin
+      xabarnoma('Dars boshqa qurilmada yakunlandi');
+      return chiq('/studiya/dars/' + l.id);
+    }
+    const p = r.live.pl;
+    const key = r.live.i + '|' + (r.live.code || '');
+    // pult va doska bir lahzada yozsa, serverda doskaning oldingi holati qoladi — bu boshqa qurilma emas, buyruq oddiy bajariladi
+    if (key !== EF.hozir && !(p?.n > EF.pl && key === EF.oldin)) {
+      // dars boshqa qurilmadagi doskada oldinga o'tgan — shu doska unga ergashadi (pult buyrug'ini ham o'sha doska bajargan)
+      Object.assign(EF, { i: r.live.i, code: r.live.code || '', codes: r.live.codes || [], j: 0, ichki: '', baholash: false, pl: p?.n || EF.pl });
+      EF.hozir = key;
+      chiz();
+      return tekshir();
+    }
     if (!p || p.n <= EF.pl) return;
     EF.pl = p.n;
     if (Date.now() - p.ts > 30_000) return; // eski buyruq (sahifa yangilangan) — bajarilmaydi
@@ -488,6 +562,7 @@ function doska(l, EF) {
   );
   mount(ildiz, h('header.ef-sarlavha', sarl), xabar, h('div.ef-tana', rels, asosiy), oyoq);
   chiz();
-  setTimeout(tekshir, 300);
+  if (KORIK() && !EF.codes.length) setTimeout(() => (XONALI.includes(s().t) ? xonaOch() : s().t === 'yoqlama' || pult()), 300); // ko'rik: telefon ulanishi uchun xona o'zi ochiladi
+  else setTimeout(tekshir, 300);
   return ildiz;
 }

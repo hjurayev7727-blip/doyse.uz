@@ -349,3 +349,23 @@
 .dm-ulash li { display: flex; align-items: center; gap: 12px; }
 .dm-ulash small { margin-left: auto; color: var(--matn-2); }
 .dm-bosh__amal .ulash-tug { margin-block: 0; }
+
+/* 16.12: boshlashdan oldingi tekshiruv */
+.dm-tek-joy:empty { display: none; }
+.dm-tek { list-style: none; margin: 0 0 var(--s3); padding: 0; display: grid; gap: var(--s2); }
+.dm-tek__b { display: flex; align-items: center; gap: var(--s3); width: 100%; min-height: 48px; padding: 10px 14px; border: 0; border-radius: 12px; background: var(--fon); color: var(--matn); font: inherit; text-align: left; text-decoration: none; cursor: pointer; }
+.dm-tek__b::before { content: ''; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--sariq); }
+.dm-tek__b--jiddiy::before { background: var(--xato); }
+.dm-tek__b .ikon { flex: none; margin-left: auto; }
+.dm-tek-nishon { outline: 3px solid var(--sariq); outline-offset: 4px; border-radius: 12px; }
+
+/* 16.12: «Talaba ko'zi bilan» — doska va telefon bitta masshtabda kichraytiriladi */
+.dk { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: var(--s3) var(--s4); border: 0; background: var(--fon); color: var(--matn); box-sizing: border-box; overflow: auto; }
+.dk[open] { display: grid; grid-template-rows: auto 1fr; gap: var(--s3); }
+.dk-bosh { display: flex; align-items: center; justify-content: space-between; gap: var(--s3); }
+.dk-bosh strong { font-size: 18px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dk-ikki { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--s4); align-content: center; }
+.dk-ramka { margin: 0; }
+.dk-ramka figcaption { margin-top: 8px; text-align: center; color: var(--matn-2); }
+.dk-ekran { width: calc(var(--w) * var(--m) * 1px); height: calc(var(--b) * var(--m) * 1px); border-radius: 16px; background: var(--yuza); box-shadow: 0 0 0 1px var(--chiziq); overflow: hidden; }
+.dk-ekran iframe { display: block; border: 0; transform: scale(var(--m)); transform-origin: 0 0; }
