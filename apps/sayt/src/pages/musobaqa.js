@@ -7,6 +7,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, tugma, blok, qadamlar } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { DOYSE_MUALLIF, muallif } from '../ui/ishonch.js';
 
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
 const FMT = { klassik: 'Klassik test', tasnif: 'Tasnif', aralash: 'Aralash (test, tasnif, juftlash)' };
@@ -126,7 +127,7 @@ function oldi(r, title) {
         ),
       ];
     }
-    mount(karta, h('div.imt-savol__bosh', h('span.imt-savol__n', i + 1 + ' / ' + N)), ...ichi, q.s ? h('p.imt-tahlil__modda', ikon('maqola', { o: 14 }), q.s) : null);
+    mount(karta, h('div.imt-savol__bosh', h('span.imt-savol__n', i + 1 + ' / ' + N)), ...ichi, q.s ? h('p.imt-tahlil__modda', ikon('maqola', { o: 14 }), q.s) : null, muallif({ tuzgan: DOYSE_MUALLIF }));
     mount(pastki, tugma('Oldingi', { tur: 'oq', disabled: i === 0, onclick: () => ((i = Math.max(0, i - 1)), (tanlangan = null), chiz()) }), i + 1 < N ? tugma('Keyingi', { ikonka: 'strelka', onclick: () => ((i += 1), (tanlangan = null), chiz()) }) : tugma('Yakunlash', { onclick: () => yubor() }));
   }
 

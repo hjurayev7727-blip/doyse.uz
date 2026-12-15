@@ -10,6 +10,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, bosh, tugma, xato, kirishKerak } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { DOYSE_MUALLIF, muallif } from '../ui/ishonch.js';
 import { manbaAjrat } from '../core/manba.js';
 import { ushlab } from '../core/harakat.js';
 import { statistika } from '../core/malumot.js';
@@ -277,6 +278,7 @@ async function urinish(id, query = new URLSearchParams()) {
           manbaAjrat(q.stem)[1] ? h('p.imt-savol__manba', ikon('kitob', { o: 14 }), manbaAjrat(q.stem)[1]) : null,
           ...savolTana(q, qulf),
           fb ? h('div.imt-fikr' + (fb.correct ? '.imt-fikr--ok' : ''), h('strong', fb.correct ? 'To‘g‘ri!' : 'Noto‘g‘ri.'), fb.correct ? null : h('p', 'To‘g‘ri javob: ' + ansMatn(q, fb.answer)), fb.explanation ? h('p', fb.explanation) : !fb.correct ? h('p', 'To‘g‘ri javobni darslikdan qayta o‘qing.') : null, fb.sourceNote || manbaAjrat(q.stem)[1] ? h('p.kichik', ikon('kitob', { o: 14 }), ' Manba: ' + (fb.sourceNote || manbaAjrat(q.stem)[1])) : null) : null,
+          muallif({ tuzgan: DOYSE_MUALLIF }),
           ogohJoy,
           pastki,
         ),
