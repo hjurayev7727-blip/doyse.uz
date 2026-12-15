@@ -101,7 +101,7 @@ const bot = ([tez, jim]) => {
     }
     if (q + b.length === oxir) return;
     oxir = q + b.length;
-    if (Math.random() < jim) return;
+    if (Math.random() < (window.__jim ?? jim)) return; // jim: ataylab javob bermaydigan talabalar ulushi
     setTimeout(
       () => {
         const c = [...document.querySelectorAll('.o-javoblar .o-jav:not(:disabled)')];
