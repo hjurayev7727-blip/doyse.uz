@@ -13,16 +13,12 @@ export function qisqa(s, n = 8) {
 }
 
 /** Q13 (15.12): asosiy bo'limlar tepasida kichik rasmli banner — o'ngda rasm, sarlavha ostida 1 qator. */
+// V6 (15.12): banner faqat 5 asosiy bo'limda
 const BANNER = {
   '/sertifikat': ['/rasm/muqova/b-aplus.webp', 'Milliy sertifikatga har kuni ozgina, lekin tartib bilan'],
   '/fanlar': ['/rasm/muqova/b-fanlar.webp', "29 ta huquq fani: mavzu, test va o'yin bir joyda"],
   '/dars': ['/rasm/muqova/b-seminar.webp', "Ustoz darsiga kod bilan qo'shiling, vazifalarni bajaring"],
-  '/kod': ['/rasm/muqova/b-seminar.webp', 'Ekrandagi kodni kiriting va o‘yinga qo‘shiling'],
-  '/duel': ['/rasm/muqova/b-duel.webp', '10 savol: kim ko‘p va tez topadi'],
   '/oyinlar': ['/rasm/oyin/quiz.webp', "Har mavzuni o'yin orqali takrorlang"],
-  '/kazus': ['/rasm/mashq/kazus.webp', 'Real holat va aniq qoida: fakt, masala, yechim'],
-  '/coin': ['/rasm/oyin/gold.webp', "Har to'g'ri javob uchun coin, Shopda sovg'alar"],
-  '/musobaqa': ['/rasm/oyin/race.webp', 'Haftalik musobaqa: eng yaxshilar reytingi'],
   '/kurslar': ['/rasm/muqova/k-kelajak-yuristi.webp', 'Yuristlar uchun amaliy kurslar va video darslar'],
 };
 export function sarlavha({ yol = [], nom, izoh, amal } = {}) {

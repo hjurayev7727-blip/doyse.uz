@@ -477,3 +477,9 @@
   .uy-hero--oq.uy-hero--demo .uy-hero__ust { grid-template-columns: 1fr; }
   .uy-demo { max-width: 520px; margin: 4px 8px 10px; }
 }
+/* V10 (15.12): video faqat bosilganda */
+.uy-demo__oyna { transform: none; }
+.uy-demo__ekran { position: relative; }
+.uy-demo__play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px 8px 8px; border: 0; border-radius: 999px; background: #fff; color: var(--matn); font: 600 14px/1 inherit; box-shadow: 0 4px 14px rgba(0,0,0,.15); cursor: pointer; }
+.uy-demo__play span { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--sariq); font-size: 12px; }
+.uy-demo__play:hover { transform: translate(-50%, -52%); }

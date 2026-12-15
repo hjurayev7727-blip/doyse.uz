@@ -789,57 +789,14 @@
   scroll-margin-top: 88px;
 }
 
-/* P39 (12.12): kompyuter footeri */
-.futer {
-  display: none;
-}
+/* V4 (15.12): footer — bitta ingichka qator (faqat kompyuterda) */
+.futer { display: none; }
 @media (min-width: 1024px) {
-  .futer {
-    display: block;
-    margin-top: 48px;
-    padding: 32px 32px 24px;
-    border-top: 1px solid var(--chiziq, #eee3c8);
-    color: var(--matn-2, #555);
-    font-size: 14px;
-  }
-  .futer__ichi {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
-    gap: 24px;
-  }
-  .futer__brend {
-    display: grid;
-    gap: 4px;
-    align-content: start;
-  }
-  .futer__brend strong {
-    font: 800 20px/1.2 var(--f-sarlavha);
-    color: var(--matn, #222);
-  }
-  .futer__ustun {
-    display: grid;
-    gap: 8px;
-    align-content: start;
-  }
-  .futer__ustun b {
-    color: var(--matn, #222);
-  }
-  .futer a {
-    color: inherit;
-    text-decoration: none;
-  }
-  .futer a:hover {
-    color: var(--matn, #222);
-    text-decoration: underline;
-  }
-  .futer__pastki {
-    max-width: 1200px;
-    margin: 24px auto 0;
-    font-size: 12px;
-    color: var(--matn-3, #888);
-  }
+  .futer { display: block; margin-top: 40px; padding: 16px 32px; border-top: 1px solid var(--chiziq, #eee); font-size: 13px; color: var(--matn-3, #888); }
+  .futer__ichi { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .futer__havola { display: flex; gap: 20px; flex-wrap: wrap; }
+  .futer a { color: inherit; text-decoration: none; }
+  .futer a:hover { color: var(--matn, #222); }
 }
 /* P92: telefonda coin varag'i (pastdan) */
 .coin-varaq {

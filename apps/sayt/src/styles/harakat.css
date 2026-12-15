@@ -336,7 +336,7 @@ a.karta:active,
 }
 
 /* Q12 (15.12): kirish + hover + bosish — rasmli kartalar */
-.oyin-karta, .fan-karta, a.karta, .bk, .plitka, .qadam { animation: dy-karta 380ms var(--ease, ease) both; }
+.oyin-karta, .fan-karta, a.karta, .bk, .plitka, .qadam { animation: none; } /* V9 (15.12): kirish animatsiyasi yo'q, faqat hover va bosish */
 :is(.oyin-karta, .fan-karta, a.karta, .bk, .plitka):nth-child(2) { animation-delay: 40ms }
 :is(.oyin-karta, .fan-karta, a.karta, .bk, .plitka):nth-child(3) { animation-delay: 80ms }
 :is(.oyin-karta, .fan-karta, a.karta, .bk, .plitka):nth-child(4) { animation-delay: 120ms }

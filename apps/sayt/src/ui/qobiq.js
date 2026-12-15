@@ -5,7 +5,7 @@
 //  · telefon va mini app — yuqorida menyu/logo/coin/qo'ng'iroq/avatar, pastda suzuvchi shisha tablar (Bosh · Sertifikat · Fanlar · Dars · Chat).
 // Bir marta chiziladi, sahifa almashganda faqat faol band va foydalanuvchi qismi yangilanadi.
 import { h, mount, son, ism } from '../core/dom.js';
-import { bayrammi, girlyanda } from '../core/bayram.js';
+import { bayrammi } from '../core/bayram.js';
 import { api } from '../core/api.js';
 import { S, kirganmi, chiqish, kuzat } from '../core/sessiya.js';
 import { ikon } from './ikon.js';
@@ -91,43 +91,28 @@ export function qobiqYasash(ildiz) {
   // Y10 (15.12): Yangi yil mavsumida sarlavha ostida girlyanda chiroqlari
   const gir = () => {
     yuqori.querySelector(':scope > .girlyanda')?.remove();
-    if (bayrammi()) yuqori.append(girlyanda(48));
+    // V1 (15.12): saytda girlyanda yo'q
   };
   gir();
   addEventListener('dy-bayram', gir);
   // P27 (12.12): suzuvchi «Murojaat» tugmasi yo'q — Murojaat va AI ustoz Chat ichida
   // P39 (12.12): kompyuter footeri — aloqa, oferta, maxfiylik, ijtimoiy tarmoqlar (telefonda yashirin)
+  // V4 (15.12): footer — bitta ingichka qator
   const footer = h(
     'footer.futer',
     h(
       'div.futer__ichi',
-      h('div.futer__brend', h('strong', 'Doyse'), h('span', 'Huquqshunoslar uchun ta’lim platformasi')),
+      h('span.futer__brend', '© ' + new Date().getFullYear() + ' Doyse'),
       h(
-        'nav.futer__ustun',
-        { 'aria-label': 'Platforma' },
-        h('b', 'Platforma'),
-        h('a', { href: '/sertifikat' }, 'Sertifikat'),
-        h('a', { href: '/fanlar' }, 'Fanlar'),
-        h('a', { href: '/kurslar' }, 'Kurslar'),
+        'nav.futer__havola',
+        { 'aria-label': 'Hujjatlar va aloqa' },
         h('a', { href: '/tariflar' }, 'Tariflar'),
-      ),
-      h(
-        'nav.futer__ustun',
-        { 'aria-label': 'Hujjatlar' },
-        h('b', 'Hujjatlar'),
-        h('a', { href: '/shartlar' }, 'Foydalanish shartlari (oferta)'),
-        h('a', { href: '/maxfiylik' }, 'Maxfiylik siyosati'),
+        h('a', { href: '/shartlar' }, 'Oferta'),
+        h('a', { href: '/maxfiylik' }, 'Maxfiylik'),
         h('a', { href: '/chat/yordam' }, 'Murojaat'),
-      ),
-      h(
-        'nav.futer__ustun',
-        { 'aria-label': 'Aloqa' },
-        h('b', 'Aloqa'),
-        h('a', { href: 'https://t.me/doyse_uz_bot', target: '_blank', rel: 'noopener' }, 'Telegram bot · @doyse_uz_bot'),
-        h('a', { href: 'https://t.me/huquq_juraev', target: '_blank', rel: 'noopener' }, 'Telegram kanal · @huquq_juraev'),
+        h('a', { href: 'https://t.me/doyse_uz_bot', target: '_blank', rel: 'noopener' }, 'Telegram'),
       ),
     ),
-    h('p.futer__pastki', '© ' + new Date().getFullYear() + ' Doyse. Barcha huquqlar himoyalangan.'),
   );
   mount(ildiz, panel, yuqori, h('div.sahna', asosiy, footer), tablar);
   menyuHolat();

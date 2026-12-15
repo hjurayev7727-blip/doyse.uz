@@ -389,20 +389,20 @@ function kanalBlok() {
   return blok;
 }
 
-/** Q10 (15.12): mehmonga qisqa video demo — ovozsiz, takrorlanadi; sahifa yuklangandan keyin yuklanadi. */
+/** Q10 + V10 (15.12): mehmonga qisqa video demo — faqat bosilganda o'ynaydi (avto emas). */
 function demo(kun) {
   const v = h('video.uy-demo__v', { muted: true, loop: true, playsinline: true, preload: 'none', poster: '/video/demo.jpg', 'aria-label': 'Doyse qanday ishlaydi — 15 soniyalik video' });
   v.muted = true;
-  const yukla = () => {
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const tug = h('button.uy-demo__play', { type: 'button', 'aria-label': 'Videoni ko‘rish' }, h('span', '▶'), '15 soniyada Doyse');
+  tug.onclick = () => {
     v.src = '/video/demo.mp4';
+    v.controls = true;
     v.play().catch(() => {});
+    tug.remove();
   };
-  if (document.readyState === 'complete') setTimeout(yukla, 300);
-  else addEventListener('load', () => setTimeout(yukla, 300), { once: true });
   return h(
     'div.uy-demo',
-    h('div.uy-demo__oyna', h('span.uy-demo__nuqtalar', h('i'), h('i'), h('i')), v),
+    h('div.uy-demo__oyna', h('span.uy-demo__nuqtalar', h('i'), h('i'), h('i')), h('div.uy-demo__ekran', v, tug)),
     kun != null ? h('a.uy-demo__kun', { href: '/sertifikat' }, h('span', 'Imtihongacha'), h('strong', son(kun) + ' kun')) : null,
   );
 }

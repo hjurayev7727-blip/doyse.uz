@@ -1670,15 +1670,15 @@ dialog.kod-oyna::backdrop { background: rgba(16, 24, 40, 0.45); }
 }
 
 /* Q18: maskot bilan kirish va bo'sh holat */
-.kirish-kerak__rasm { flex: none; width: 72px; height: 72px; margin: -12px 0 -12px -6px; filter: drop-shadow(0 6px 10px rgba(180,120,0,.25)); animation: maskot-qol 2.6s ease-in-out infinite; transform-origin: 50% 90%; }
-.bosh-holat__rasm { width: 88px; height: 88px; margin: 0 auto 4px; display: block; filter: drop-shadow(0 8px 12px rgba(180,120,0,.22)); animation: maskot-qol 2.6s ease-in-out infinite; transform-origin: 50% 90%; }
+.kirish-kerak__rasm { flex: none; width: 72px; height: 72px; margin: -12px 0 -12px -6px; filter: drop-shadow(0 6px 10px rgba(180,120,0,.25)); }
+.bosh-holat__rasm { width: 88px; height: 88px; margin: 0 auto 4px; display: block; filter: drop-shadow(0 8px 12px rgba(180,120,0,.22)); }
 @keyframes maskot-qol { 0%,100% { transform: translateY(0) rotate(0) } 30% { transform: translateY(-4px) rotate(-4deg) } 60% { transform: translateY(0) rotate(3deg) } }
 @media (prefers-reduced-motion: reduce) { .kirish-kerak__rasm, .bosh-holat__rasm { animation: none } }
 
 /* Q14: "Qanday ishlaydi" 3 qadam */
 .uch-qadam { margin-top: var(--s5, 24px); display: grid; gap: 16px; }
 .uch-qadam__r { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.qadam { background: var(--yuza); border: 1px solid var(--chiziq); border-radius: 16px; overflow: hidden; box-shadow: var(--soya); padding-bottom: 14px; transition: transform .18s ease, box-shadow .18s ease; animation: qadam-kir .45s ease-out both; }
+.qadam { background: var(--yuza); border: 1px solid var(--chiziq); border-radius: 16px; overflow: hidden; box-shadow: var(--soya); padding-bottom: 14px; transition: transform .18s ease, box-shadow .18s ease; }
 .qadam:nth-child(2) { animation-delay: .08s } .qadam:nth-child(3) { animation-delay: .16s }
 .qadam:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(0,0,0,.10); }
 .qadam__rasm { position: relative; aspect-ratio: 16/9; background: var(--sariq-och); }
