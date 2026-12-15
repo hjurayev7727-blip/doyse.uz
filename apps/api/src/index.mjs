@@ -49,6 +49,7 @@ import { PUBLIC_ONBOARD } from './onboard.mjs';
 import { PUBLIC_ARIZA } from './ariza.mjs';
 import { PUBLIC_SINF, ADMIN_SINF } from './sinf.mjs';
 import { PUBLIC_DARS } from './dars.mjs';
+import { PUBLIC_TOPLAM } from './toplam.mjs';
 import { PUBLIC_TAQDIM, tqUp, tqGet } from './taqdim.mjs'; // 15.11: interaktiv taqdimot va yangi javob turlari
 import { PUBLIC_YENGIL } from './yengil.mjs'; // 15.11: yengilliklar va video savollar   // 14.11 24-poll: Ustoz studiyasi — dars ssenariylari
 import { PUBLIC_NAZORAT } from './nazorat.mjs'; // 16.12: nazorat ishi, varaqa
@@ -114,6 +115,7 @@ const PUBLIC = {
   ...PUBLIC_ARIZA,
   ...PUBLIC_SINF,
   ...PUBLIC_DARS,
+  ...PUBLIC_TOPLAM,
   ...PUBLIC_TAQDIM,
   ...PUBLIC_YENGIL,
   ...PUBLIC_DOSYE,
@@ -317,7 +319,7 @@ const OCHIQ_KIRISH = new Set(['web.login.start', 'web.login.poll', 'web.login.on
 function ipSlow(a, ip, kim) {
   if (!ip || !/^(web\.|tg\.alogin|pay\.|stripe\.)/.test(a)) return false;
   // 15.12: dars paytida butun sinf bitta Wi-Fi IP dan: telefonlar har 2 soniyada so'raydi, ustoz doskasi ham shu IP da — alohida keng chegara
-  if (/^web\.(dosye|dars|live)\.(?!ai)/.test(a)) return !rateOk('ipD:' + ip, 3000);
+  if (/^web\.(dosye|dars|live)\.(?!ai)/.test(a)) return !rateOk('ipD:' + ip, 6000);
   if (OCHIQ_KIRISH.has(a)) return !rateOk('ipK:' + ip, 600);
   const strict = /^(web\.login\.|tg\.alogin|web\.tok|web\.admtok)/.test(a);
   // kirgan foydalanuvchi — o'z hisobi bo'yicha (30 talaba QR ni birga skaner qilsa hammasi ochilsin), IP bo'yicha umumiy keng chegara

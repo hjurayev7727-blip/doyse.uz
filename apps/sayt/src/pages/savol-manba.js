@@ -12,7 +12,7 @@ import { mavzuTanlov, mavzuSavollari } from './mavzu-select.js';
 const sigadi = x => x.q.length <= 240 && x.o.length >= 2 && x.o.every(v => v && v.length <= 90);
 const savol = x => ({ tur: 'test', q: x.q, o: x.o.slice(0, 6), c: x.c | 0, e: String(x.e || '').slice(0, 300) });
 
-function oyna(nom, ...ichi) {
+export function oyna(nom, ...ichi) {
   const d = h('dialog.ulash.sm-oyna', { 'aria-label': nom }, h('div.ulash__bosh', h('strong', nom), h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop'))), ...ichi);
   d.addEventListener('click', e => e.target === d && d.close());
   d.addEventListener('close', () => d.remove());

@@ -7,7 +7,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { sarlavha, kirishKerak, bosh, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 
-const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
+const YOL = [{ nom: 'Fanlar', url: '/fanlar' }];
 
 export default async function kartochka({ query }) {
   const nom = 'Kartochkalar';

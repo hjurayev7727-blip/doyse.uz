@@ -24,6 +24,7 @@ run sertplus.unit.mjs node --import ./test/_cfstub.mjs test/sertplus.unit.mjs   
 run dars.unit.mjs node --import ./test/_cfstub.mjs test/dars.unit.mjs   # 14.11: Ustoz studiyasi — ssenariy tozalash, sinf xonasi, signallar
 run darsulash.unit.mjs node --import ./test/_cfstub.mjs test/darsulash.unit.mjs   # 15.12: darsni ulashish va nusxalash
 run natija.unit.mjs node --import ./test/_cfstub.mjs test/natija.unit.mjs   # 16.12: talaba × savol, xatolar, vazifa manbalari, nazorat ishi
+run toplam.unit.mjs node --import ./test/_cfstub.mjs test/toplam.unit.mjs   # 16.12: savollar to'plami — egalik, tekshiruv, nusxa, jonli xona
 run seminar.unit.mjs node --import ./test/_cfstub.mjs test/seminar.unit.mjs   # 15.12: bitta PIN seminar — jami natija, ovozlar, sinf Wi-Fi, doska o'yini savollari
 run taqdim.unit.mjs node --import ./test/_cfstub.mjs test/taqdim.unit.mjs   # 15.11: interaktiv taqdimot va yangi javob turlari
 run musiqa.unit.mjs node --import ./test/_cfstub.mjs test/musiqa.unit.mjs   # 15.12: admin yuklagan qo'shiqlar (jonli doska)
@@ -60,6 +61,8 @@ run y8.unit.mjs node --import ./test/_cfstub.mjs test/y8.unit.mjs   # 25.11: 8 t
 run auksion.unit.mjs node --import ./test/_cfstub.mjs test/auksion.unit.mjs   # 29.11 (DOY-0035): coin auksioni — stavka, qaytarish, anti-snipe, yakun, poyga
 run sert.unit.mjs node --import ./test/_cfstub.mjs test/sert.unit.mjs   # 24.11 APL-0010: huquq sertifikati — import, o'yin to'plami, test va baholash
 run sert_import.unit.mjs node --import ./test/_cfstub.mjs test/sert_import.unit.mjs   # 25.11 DOY-0025: GIPER va eski A+ banki → sert_savol (iqtibos tekshiruvi)
+run rejimlar.unit.mjs node --import ./test/_cfstub.mjs test/rejimlar.unit.mjs   # 16.12: jonli o'yinning har rejimi, 30 soxta o'yinchi
+run doskaoyin.unit.mjs node --import ./test/_cfstub.mjs test/doskaoyin.unit.mjs   # 16.12: 11 doska o'yini holati va balli, 30 soxta o'yinchi
 # 13.11: qator oxiridagi «+» izoh ichida qolsa, keyingi qator chaqiruvga aylanadi (Ustoz sahifasi shunday yiqilgan)
 run "izohdagi +" sh -c '! grep -nE "[[:space:]]//[^\"]*[+][[:space:]]*$" ../web/dizayn/platforma-v6/*.js'
 # 15.11: har bir sayt/Mini App JS fayli sintaksisdan o'tadi — v33.js da izoh `}catch(e){}` ni yutib, fayl 3 kun prodda butunlay ishlamagan

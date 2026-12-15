@@ -564,3 +564,30 @@
 .sm-savol span { display: grid; gap: 2px; }
 .sm-savol strong { font-size: 14.5px; font-weight: 600; line-height: 1.35; }
 .sm-savol small { color: var(--ok); font-size: 13px; }
+
+/* 16.12: bitta «Yaratish» yo'li — 5 qadam */
+.yr-qadamlar.jy-qadamlar { grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 0 0 16px; }
+.yr-qadamlar.jy-qadamlar button { background: var(--yuza-2); }
+.yr-qadamlar.jy-qadamlar span { background: var(--yuza); }
+.jy-nomi { margin-bottom: 16px; font-weight: 600; }
+.jy-pastki { justify-content: space-between; gap: 12px; }
+.jy-pastki .btn:last-child { margin-left: auto; }
+.jy-tanlov { display: flex; align-items: center; gap: 16px; }
+.jy-tanlov img { width: 160px; height: 90px; border-radius: 12px; object-fit: cover; flex: none; }
+.jy-tanlov > div { display: grid; gap: 4px; min-width: 0; }
+.jy-tanlov strong { font-size: 20px; }
+.jy-tanlov p { margin: 0; }
+.jy-boshlash { display: grid; gap: 20px; }
+.jy-yana { display: flex; flex-wrap: wrap; gap: 8px; }
+.jy-muammo { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.jy-muammo li { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 12px; background: var(--diqqat-och); color: var(--diqqat); }
+.jy-muammo li.ogir { background: var(--xato-och); color: var(--xato); }
+.jy-muammo li > span { flex: 1; min-width: 0; color: var(--matn); }
+.jy-muammo li > svg { flex: none; }
+.jy-tayyor { display: flex; align-items: center; gap: 10px; margin: 0; padding: 14px; border-radius: 12px; background: var(--ok-och); color: var(--ok); font-weight: 700; }
+@media (max-width: 599px) {
+  .yr-qadamlar.jy-qadamlar button { padding: 8px 2px; font-size: 11px; justify-content: flex-start; }
+  .jy-bolim { padding: 16px; }
+  .jy-tanlov img { width: 112px; height: 63px; }
+  .jy-pastki .btn { padding: 14px 20px; font-size: 16px; }
+}

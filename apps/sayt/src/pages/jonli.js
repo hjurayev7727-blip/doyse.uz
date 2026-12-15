@@ -257,6 +257,7 @@ async function oyinchi(kod) {
     tanlov = st.i;
     for (const b of maydon.querySelectorAll('.o-jav')) b.disabled = true;
     const r = await api('live.ans', { code: kod, pid, j });
+    if (r.err) tanlov = null; // pauza yoki tarmoq xatosi: javob yozilmadi, shu savolga qayta bosish mumkin bo'lsin
     if (r.again) {
       tanlov = null;
       kalitChiz = '';
@@ -357,8 +358,16 @@ async function oyinchi(kod) {
     MEX[key](X, n || TALAB[key][1]);
   }
 
-  function yakun(s) {
+  async function yakun(s) {
     if (kalitChiz === 'end') return;
+    if (s.yop && !dars.bor) return (kalitChiz = 'end'), stop(), clearInterval(darsT), darsYakuni(s); // dars tugagach qayta kirgan telefon
+    // dars ekani hali aniqlanmagan (sekin internet): avval so'raymiz, javob kelmasa keyingi so'rovda qayta urinamiz
+    if (!dars.bor) {
+      dars.off = 0;
+      dars.aniq = false;
+      await darsSoro();
+      if (!dars.aniq || kalitChiz === 'end') return;
+    }
     kalitChiz = 'end';
     // S1 (12.12): dars ichida xona yopilmaydi — bosqich natijasi ko'rsatiladi, ustoz keyingi o'yinni ochsa shu kod bilan davom etadi
     if (dars.bor) {
@@ -388,10 +397,13 @@ async function oyinchi(kod) {
   // sahifa yopilsa to'xtaydi, ilova fonda bo'lsa so'ramaydi
   const dars = { faol: false, bor: false, kalit: '', off: 0 };
   async function darsSoro() {
-    if (!ildiz.isConnected) return clearInterval(darsT);
+    // 16.12: sekin internetda sahifa hali ekranga qo'yilmagan bo'ladi — so'rov to'xtab qolmasin (talaba darsdan «tushib» qolardi)
+    if (!ildiz.isConnected) return dars.ulandi && clearInterval(darsT);
+    dars.ulandi = true;
     if (document.hidden || (!dars.bor && dars.off >= 3 && ++dars.off % 8)) return;
     const r = await api('web.dosye.live', { code: kod, pid });
     if (!r.ok) return;
+    dars.aniq = true;
     if (r.off) {
       if (!dars.bor && dars.off < 3) dars.off++;
       if (dars.bor) {

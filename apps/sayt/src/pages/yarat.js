@@ -12,6 +12,7 @@ import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, tugma, xato, skelet } from '../ui/komponent.js';
 import { tgUlash } from '../ui/ulashish.js';
 import { ikon } from '../ui/ikon.js';
+import { belgiQator, tp } from './toplam.js';
 
 const YOL = [
   { nom: 'Bosh', url: '/' },
@@ -83,6 +84,10 @@ export default async function yarat({ p, query }) {
     // S27 (13.12): kutubxonadagi o'yindan nusxa — o'zingizniki bo'lib saqlanadi, muallif nomi sarlavhada
     const g = await api('ug.get', { id: nusxa });
     if (!g.err) G = { type: g.type, tayyorTur: true, title: (g.title + ' (nusxa)').slice(0, 80), set: g.set || { tm: 0, sh: 1 }, items: g.items || [], cats: g.cats || ['', ''], pairs: g.pairs || [], pub: 0, manba: g.by || '' };
+  } else if (query.get('toplam')) {
+    // 16.12: to'plamdagi test savollari havolali o'yinga (bu o'yin turlari 4 variantgacha oladi)
+    const r = await tp('ol', { id: query.get('toplam') });
+    if (r.ok) Object.assign(G, { type: 'quiz', tayyorTur: true, title: r.t.nm, items: r.t.qs.filter(x => !x.tur && x.o?.length <= 4).map(x => ({ q: x.q, o: [...x.o, '', '', ''].slice(0, 4), c: x.c, e: x.e || '' })) });
   }
   G.mavzu = query.get('mavzu') || ''; // 13.12: forma ichida query yo'q edi — /studiya/yarat butunlay ochilmasdi
   return { title: id ? 'Tahrirlash: ' + G.title : 'Yaratish', node: forma(G) };
@@ -103,7 +108,7 @@ function forma(G) {
         h(
           'div.g-format',
           ...UTUR.filter(t => kodlar.includes(t[3]) && KORINADI.includes(t[0])).map(t =>
-            h('label.g-variant.g-variant--rasm', h('input', { type: 'radio', name: 'yr-tur', value: t[0], checked: t[0] === G.type, disabled: !!G.id, onchange: () => ((G.type = t[0]), localStorage.setItem('dy_yr_tur', t[0]), (G.items = []), (G.pairs = []), chiz(), korsat(2)) }), h('img', { src: '/rasm/oyin/' + (RASM[t[0]] || 'quiz') + '.webp', alt: '', loading: 'lazy', width: 160, height: 90 }), h('span', h('strong', t[1]), h('small', t[2]))),
+            h('label.g-variant.g-variant--rasm', h('input', { type: 'radio', name: 'yr-tur', value: t[0], checked: t[0] === G.type, disabled: !!G.id, onchange: () => ((G.type = t[0]), localStorage.setItem('dy_yr_tur', t[0]), (G.items = []), (G.pairs = []), chiz(), korsat(2)) }), h('img', { src: '/rasm/oyin/' + (RASM[t[0]] || 'quiz') + '.webp', alt: '', loading: 'lazy', width: 160, height: 90 }), h('span', h('strong', t[1]), h('small', t[2]), belgiQator([['soat', '~5 daq'], ['odamlar', 'Yakka'], ['qr', 'Havola orqali']]))),
           ),
         ),
       ),
@@ -118,7 +123,7 @@ function forma(G) {
     if (!L.length) for (let j = 0; j < 3; j++) L.push(bosh0(k));
     const qator = (x, i) => {
       const ochir = h('button.btn.btn--oq.btn--kichik', { type: 'button', 'aria-label': (i + 1) + '-elementni o‘chirish', onclick: () => (L.splice(i, 1), chiz()) }, ikon('yop', { o: 16 }));
-      const inp = (v, set, o = {}) => h(o.ko ? 'textarea.kiritma' : 'input.kiritma', { value: v ?? '', rows: o.ko ? 2 : undefined, placeholder: o.ph || '', maxlength: o.max || 300, 'aria-label': o.ph, oninput: e => set(e.target.value) });
+      const inp = (v, set, o = {}) => h(o.ko ? 'textarea.kiritma' : 'input.kiritma', { value: v ?? '', rows: o.ko ? 2 : undefined, placeholder: o.ph || '', maxlength: o.max || 300, 'aria-label': o.ph, oninput: e => set(e.target.value) }, o.ko ? v : null); // textarea matni — bola sifatida: value atributi unga ta'sir qilmaydi, tahrirda savollar bo'sh ko'rinardi
       let ichi;
       if (k === 'q')
         ichi = [

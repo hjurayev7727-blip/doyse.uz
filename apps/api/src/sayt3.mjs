@@ -1425,6 +1425,18 @@ export const PUBLIC_SAYT3 = {
       // N11: hamkorlikda a'zo faqat o'ziga ko'ringan variantni bosadi
       const ko = JS.korinadi(R, p.tm, String(b.pid || '').replace(/[^a-z0-9]/g, ''), Q);
       if (ko && !ko.includes(j)) return { err: 'j' };
+      // 16.12: jamoadoshlar bir lahzada bossa ham jamoa javobi bitta — birinchisi (aks holda a'zolar balli har xil bo'lib qolardi)
+      if (R.o?.hk && p.tm != null) {
+        const y = i + '_' + p.tm;
+        const H = await kvUpdate(
+          S,
+          'lhk_' + code,
+          {},
+          X => (X.t === R.t0 && X.b[y] ? undefined : { t: R.t0, b: { ...(X.t === R.t0 ? X.b : {}), [y]: k } }),
+          40,
+        );
+        if (H.b[y] !== k) return { ok: 1, dup: 1 };
+      }
       r = answer(p, i, Q, j, pts);
       if (r.again) {
         await S.set(k, p);
@@ -1722,12 +1734,27 @@ export const PUBLIC_SAYT3 = {
     const s = await webWho(S, b);
     if (!s) return { err: 'auth' };
     const code = String(b.code || '')
-        .replace(/\D/g, '')
-        .slice(0, 6),
-      R = await S.get('lr_' + code);
+      .replace(/\D/g, '')
+      .slice(0, 6);
+    let R = await S.get('lr_' + code);
     if (!R || R.host !== s.tg) return { err: 'own' };
     if (R.chain || R.mode) return { err: 'mode' };
-    const d = Math.max(-10000, Math.min(10000, Math.round(+b.d) || 0));
+    const chek = b.tm != null ? 1e6 : 10000; // 16.12: jamoalar farqi 10 000 dan oshadi — «Almashtir» kartasi ballni yo'qotardi
+    const d = Math.max(-chek, Math.min(chek, Math.round(+b.d) || 0));
+    // 16.12: ikki doska ochiq bo'lsa bitta natija (arqon g'olibi, xavfli katak, bomba) ikki marta yozilmasin
+    if (b.kk) {
+      const kk = String(b.kk).slice(0, 40);
+      let bor = false;
+      const Y = await kvUpdate(
+        S,
+        'lr_' + code,
+        R,
+        X => ((bor = (X.bk || []).includes(kk)) ? undefined : { ...X, bk: [...(X.bk || []), kk].slice(-20) }),
+        40,
+      );
+      if (bor) return { ok: 1, dup: 1 };
+      R = Y;
+    }
     if (b.tm != null) {
       const tm = +b.tm;
       if (!(tm >= 0 && tm < 8)) return { err: 'tm' };
@@ -1759,7 +1786,8 @@ export const PUBLIC_SAYT3 = {
     const w = Q.o.map((_, j) => j).filter(j => j !== Q.c);
     if (w.length < 2) return { err: 'phase' }; // ikki variantda 50/50 ma'nosiz
     R.cut = [];
-    while (R.cut.length < Math.min(2, w.length - 1)) R.cut.push(w.splice(Math.floor(Math.random() * w.length), 1)[0]);
+    const nechta = Math.min(2, w.length - 1); // 16.12: w qisqarib borgani uchun 4 variantda ham bittasi olinardi
+    while (R.cut.length < nechta) R.cut.push(w.splice(Math.floor(Math.random() * w.length), 1)[0]);
     await S.set('lr_' + code, R);
     return { ok: 1, cut: R.cut };
   },

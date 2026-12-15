@@ -311,7 +311,7 @@ async function qolla(s, ctx, N) {
       const c = o.c[k.x.c];
       const t = k.nav ?? 0;
       c.o = N.tj[t] > 0 ? t + 1 : -1; // ochildi: jamoa rangi yoki kulrang
-      if (k.x.xavf && !N.tj[t]) await ctx.ball({ tm: t, d: -300 });
+      if (k.x.xavf && !N.tj[t]) await ctx.ball({ tm: t, d: -300, kk: 'k' + k.ts });
       o.nav = (t + 1) % jamoaSoni(s);
       o.ne = Date.now() + 30000;
       o.x2 = 0;
@@ -358,7 +358,7 @@ async function qolla(s, ctx, N) {
 
 async function arqonYakun(s, ctx, o) {
   const yut = o.p < 0 ? 1 : o.p > 0 ? 2 : 3; // 3 — durang
-  if (yut < 3) await ctx.ball({ tm: yut - 1, d: 1000 });
+  if (yut < 3) await ctx.ball({ tm: yut - 1, d: 1000, kk: 'a' + o.te });
   chal('goliblar');
   return ctx.dgs({ ...dg(s), o: { ...o, yut }, k: null });
 }
@@ -500,7 +500,7 @@ function gildirakOyin(s, ctx, o) {
             'div.dg-tanlov',
             h('div.dg-savol-n', '№', String(i + 1)),
             s.o?.tel0 ? null : h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: () => savolBer(s, ctx, i) }, ikon('odamlar', { o: 24 }), 'Hammaga'),
-            h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: ogzaki }, ikon('ustoz', { o: 24 }), 'Og‘zaki'),
+            h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: ogzaki }, ikon('ustoz', { o: 24 }), 'Bir talabaga'),
           )
         : null,
     ),
@@ -786,7 +786,7 @@ function arqonOyin(s, ctx, o) {
           ),
       h('div.dg-segment', [3, 5, 10].map(d => h('button' + ((o.dq || 5) === d ? '.on' : ''), { type: 'button', onclick: () => ctx.dgs({ ...D, o: { ...o, dq: d } }) }, d + ' daqiqa'))),
       h('div.dg-arqon__past', jamoaNom(0), h('span', '—'), jamoaNom(1)),
-      h('button.dg-katta', { type: 'button', disabled: !B.length, onclick: () => ctx.dgs({ ...D, o: { ...o, p: 0, s: 0, yut: 0, te: Date.now() + (o.dq || 5) * 60000, ys: yangilari(s).length } }) }, ikon('strelka', { o: 26 }), 'Boshlash'),
+      h('button.dg-katta', { type: 'button', disabled: !B.length, onclick: () => ctx.dgs({ ...D, o: { ...o, p: 0, s: 0, yut: 0, te: Date.now() + (o.dq || 5) * 60000, ys: Math.min(D.sn || 99, yangilari(s).length) } }) }, ikon('strelka', { o: 26 }), 'Boshlash'),
     );
   const tugat = () => {
     if (s.ph !== 'dg' || o.yut || D.k || ctx.pauza() || Date.now() < o.te || arqonTugadi === o.te) return;
@@ -861,7 +861,7 @@ function bombaOyin(s, ctx, o) {
         clearInterval(t);
         chal('portlash');
         const D2 = dg(s);
-        if (D2.o?.end === o.end && !D2.o.bum) ctx.ball({ n: o.h, d: -200 }).then(() => ctx.dgs({ ...D2, o: { ...o, bum: 1 } }));
+        if (D2.o?.end === o.end && !D2.o.bum) ctx.ball({ n: o.h, d: -200, kk: 'b' + o.end }).then(() => ctx.dgs({ ...D2, o: { ...o, bum: 1 } }));
       } else if (q % 1000 < 260) chal('tiktak');
     }, 250);
   }
