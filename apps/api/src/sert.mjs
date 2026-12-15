@@ -10,6 +10,7 @@ import { webWho } from './sayt.mjs';
 import { rl, ask } from './sayt4.mjs';
 import { addAct } from './engage.mjs';
 import { raqamla } from './raqam.mjs';
+import { XKS, sertYoz, xkDueIds } from './takror.mjs';
 
 export const RASMIY = { y1: 32, y2: 3, o: 10, vaqt: 90 * 60 };
 export const MAVZU = { y: 400, o: 100, soniya: 60 }; // 12.12 (Sultan): qonun testida bazadagi hamma savol; har savolga 1 daqiqa
@@ -452,6 +453,15 @@ export const PUBLIC_SERT = {
       who?.pk ||
       (who?.tg ? (await S.db.prepare('SELECT pk FROM tg_user WHERE tg = ?').bind(who.tg).first())?.pk : null);
     if (pk) await addAct(S, pk, L.length, togri);
+    // P5 (16.12): javob berilgan bir javobli savollar — takrorlash navbatiga (butun test bitta yozuv). Javobsiz qolgani xato deb yozilmaydi
+    if (who?.tg && !String(pk || '').startsWith('ko_'))
+      await sertYoz(
+        S,
+        who.tg,
+        res
+          .filter(x => x.tur === 'y1' && Number.isInteger(A[x.i]) && A[x.i] >= 0)
+          .map(x => ({ id: L[x.i][0], ok: x.ok })),
+      );
     return { ok: 1, ...natija, ...(pk ? { xp: 2 * togri, coin: togri } : {}) };
   },
 
@@ -460,6 +470,21 @@ export const PUBLIC_SERT = {
   async 'sert.xk'(S, b) {
     const who = await webWho(S, b);
     if (!who?.tg) return { err: 'auth' };
+    const { sertQs } = await import('./modes.mjs');
+    const { rng } = await import('./gameq.mjs');
+    // P5 (16.12): avval muddati kelgan savollar (1-3-7-14); bazadan olib tashlangan savol navbatda turib qolmasin
+    const book = (await S.get(XKS(who.tg))) || {},
+      nv = xkDueIds(book, Date.now(), 10);
+    if (nv.length) {
+      const Q = new Map((await sertQs(S, rng('sxk' + who.tg + Date.now()), { ids: nv })).map(q => [q.id.slice(1), q]));
+      if (Q.size < nv.length)
+        await S.set(
+          XKS(who.tg),
+          Object.fromEntries(Object.entries(book).filter(([id]) => !nv.includes(id) || Q.has(id))),
+        );
+      if (Q.size) return { ok: 1, qs: nv.map(id => Q.get(id)).filter(Boolean) };
+    }
+    // navbat hali kelmagan — eski tartib: oxirgi testlardagi xatolar
     const R = await S.db
       .prepare(
         'SELECT savollar, natija FROM sert_urinish WHERE tg = ? AND tugadi IS NOT NULL ORDER BY ts DESC LIMIT 30',
@@ -473,8 +498,6 @@ export const PUBLIC_SERT = {
       for (const x of N.res || []) if (!x.ok && x.tur !== 'o' && L[x.i]) ids.add(L[x.i][0]);
     }
     if (!ids.size) return { ok: 1, qs: [] };
-    const { sertQs } = await import('./modes.mjs');
-    const { rng } = await import('./gameq.mjs');
     return {
       ok: 1,
       qs: (await sertQs(S, rng('sxk' + who.tg + Date.now()), { ids: [...ids].slice(0, 40) })).slice(0, 10),

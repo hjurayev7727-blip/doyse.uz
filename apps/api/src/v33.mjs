@@ -1,5 +1,5 @@
 // v33 (docs/QARORLAR-v33.md, 20-poll 11.10 kech; docs/API-v33-S1.md): talaba serveri —
-// unvonlar (Bronza → Kumush → Oltin → Olmos), coin + do'kon, kunlik serial, «Xato kitobi» (1-3-7), aqlli «Bugungi vazifa»
+// unvonlar (Bronza → Kumush → Oltin → Olmos), coin + do'kon, kunlik serial, «Xato kitobi» (1-3-7-14), aqlli «Bugungi vazifa»
 // (5 yangi + 3 takror + 2 seminarga), do'st bilan juft seriya, imtihon simulyatori, hammasi bitta `v33.home` so'rovida.
 // Auth — whoAuth (stok yoki gr+name+pin). D1 o'qishini tejash: holat kv kalitlarida, home — bitta db.batch().
 // kv kalitlari (pk — fan profili):
@@ -8,7 +8,7 @@
 //             fz — muzlatishlar, h5 — 50/50, hn — maslahat, own{} — kosmetika, fr/th — taqilgan ramka/mavzu, pw — Premium olingan hafta,
 //             rk — oxirgi ko'rilgan unvon, m7/m30/m100 — seriya bonuslari}
 //   fzd_<pk>  muzlatilgan kunlar ['YYYY-MM-DD'] (engage.streakOf hisobga oladi)
-//   xk_<pk>   Xato kitobi {qid: [bosqich 0..2, due ms]}
+//   xk_<pk>   Xato kitobi {qid: [bosqich 0..3, due ms, necha marta xato]} — qoida takror.mjs da (1-3-7-14 kun)
 //   dt_<pk>   Bugungi vazifa {d, ids, cs, why, a, done}
 //   ser3_<pk> serial {st — boshlangan kun raqami, d{qism: to'g'ri}}; 13.10: JH — ser4_<pk> (NurPay serial; eski ser3_ arxivda qoladi)
 //   sim_<pk>  simulyator sessiyasi; simr_<pk> oxirgi natija; simw_<hafta>_<pk> bepul haftalik belgi
@@ -40,6 +40,8 @@ import { ARENAS, arenaOfW } from './arena.mjs';
 import { openTopics } from './dhn.mjs';
 import { contestId, contestWin, contestFmt } from './center.mjs';
 import { SERIAL } from './serial_data.mjs';
+import { XKS, javobYoz, qisqart, sertYoz, xkDueIds, xkStat } from './takror.mjs';
+import { webWho } from './sayt.mjs';
 import { tgApi } from './outbox.mjs';
 import {
   walletEnsure as hamyon,
@@ -277,9 +279,7 @@ export async function looks(S, pks) {
 const ACH = { seriya30: st => (st.best || st.streak || 0) >= 30, seriya100: st => (st.best || st.streak || 0) >= 100 };
 export const DT = { N: 10, NEW: 5, MIST: 3, SEM: 2 };
 export const SIM = { N: 50, MIN: 60, GRACE: 2 };
-export const XK_DAYS = [1, 3, 7];
 const STREAK_N = 10,
-  XK_MAX = 300,
   PAIR_DAYS = 400,
   SER_HOUR = 9; // serialning yangi qismi har kuni 09:00 (Toshkent) da ochiladi
 const MISSIONS = Array.from({ length: 15 }, (_, i) => 'm' + String(i + 1).padStart(2, '0'));
@@ -655,9 +655,9 @@ export function rank33(xp) {
   };
 }
 
-// ---------- Xato kitobi (1-3-7) ----------
+// ---------- Xato kitobi (1-3-7-14, takror.mjs) ----------
 const XK = pk => 'xk_' + pk;
-// res: [{id, ok}] — noto'g'ri → 1-bosqich (+1 kun); muddati kelgan savolga to'g'ri → keyingi bosqich (+3, +7), 3-sidan keyin chiqadi
+// res: [{id, ok}]
 export async function xkRecord(S, pk, res, t = now(), F = null) {
   if (!pk || isKo(pk) || !Array.isArray(res) || !res.length) return 0;
   const k = XK(pk),
@@ -670,38 +670,25 @@ export async function xkRecord(S, pk, res, t = now(), F = null) {
   for (const x of res.slice(0, 80)) {
     const id = String(x?.id || '');
     if (!id || !inFan(await qGet(S, id), F)) continue;
-    const e = book[id];
-    if (!x.ok) {
-      book[id] = [0, t + XK_DAYS[0] * DAY];
-      ch++;
-    } else if (e && e[1] <= t) {
-      const st = e[0] + 1;
-      if (st >= XK_DAYS.length) delete book[id];
-      else book[id] = [st, t + XK_DAYS[st] * DAY];
-      ch++;
-    }
+    if (javobYoz(book, id, x.ok, t)) ch++;
   }
   if (!ch) return 0;
-  let ent = Object.entries(book);
-  if (ent.length > XK_MAX) ent = ent.sort((a, b) => a[1][1] - b[1][1]).slice(0, XK_MAX);
-  await S.set(k, Object.fromEntries(ent));
+  await S.set(k, qisqart(book));
   return ch;
 }
-const xkStat = (book, t) => {
-  const v = Object.values(book || {}),
-    due = v.filter(e => e[1] <= t);
-  return {
-    total: v.length,
-    due: due.length,
-    by: XK_DAYS.map((d, i) => ({ d, n: due.filter(e => e[0] === i).length })),
-  };
-};
-const xkDueIds = (book, t, n = 1e9) =>
-  Object.entries(book || {})
-    .filter(([, e]) => e[1] <= t)
-    .sort((a, b) => a[1][1] - b[1][1])
-    .slice(0, n)
-    .map(([id]) => id);
+// Muddati kelgan savollar (≤ n) mashq ko'rinishida: xk.due va «Xatolar ustida ishlash» (modes.mjs smart.start) bitta navbatdan oladi
+export async function xkNavbat(S, w, t = now(), n = 10) {
+  const F = fanOf(w),
+    book = (await S.get(XK(w.pk))) || {},
+    r = rng('xk' + w.pk + t),
+    qs = [];
+  for (const id of xkDueIds(book, t)) {
+    if (qs.length >= n) break;
+    const q = await qGet(S, id);
+    if (inFan(q, F)) qs.push({ ...strip(pub(q, r)), step: book[id][0] });
+  }
+  return { qs, ...xkStat(book, t) };
+}
 
 // ---------- serial ----------
 const serDay = t => Math.floor((t + 5 * HOUR - SER_HOUR * HOUR) / DAY);
@@ -1016,6 +1003,7 @@ async function home(S, w, b) {
     'tp_' + w.pk,
     'kd_' + day + '_' + w.pk,
     'lvg_' + w.gr,
+    ...(w.tg ? [XKS(w.tg)] : []), // 16.12 (P5): sertifikat takrori ham shu so'rovda
   ]; // lvg_ — guruhga ochilgan jonli o'yin kodi (shu so'rov ichida, qo'shimcha o'qishsiz)
   const [str, sp, sa, ss, kvr] = await S.db.batch([
     streakSql(S, w.pk),
@@ -1158,7 +1146,7 @@ async function home(S, w, b) {
     premAt: wal.pt ? wal.pt + 30 * DAY : 0, // coin evaziga Premium yana qachon olinadi (0 — hozir)
     streak: { ...st, fz: wal.fz || 0, frozen: ((await S.get('fzd_' + w.pk)) || []).slice(-7) },
     dt,
-    xk: xs,
+    xk: { ...xs, sert: w.tg ? xkStat(await S.get(XKS(w.tg)), t).due : 0 },
     ser,
     pair,
     sud: { cid, open: win.open, close: win.close, fmt: contestFmt(cid), live: t >= win.open && t <= win.close ? 1 : 0 },
@@ -1387,7 +1375,18 @@ export const PUBLIC_V33 = {
 
   // ---------- Xato kitobi ----------
   // Mijoz har mashqdan keyin yuboradi (Blits, Aqlli mashq, DHN, o'yinlar…): res [{id, ok}]
+  // bank: 'sert' — sertifikat banki savollari (id — 's' + sert_savol.id), alohida kitob: fan profili shart emas
   async 'xk.ans'(S, b) {
+    if (b.bank === 'sert') {
+      const s = await webWho(S, b);
+      if (!s?.tg || isKo(s.pk)) return { err: 'auth' };
+      if (!rateOk('xks:' + s.tg, 20)) return { err: 'slow' };
+      const res = (Array.isArray(b.res) ? b.res : [])
+        .slice(0, 80)
+        .map(x => ({ id: /^s\d{1,10}$/.test(String(x?.id || '')) ? String(x.id).slice(1) : '', ok: x?.ok ? 1 : 0 }))
+        .filter(x => x.id);
+      return { ok: 1, ...((await sertYoz(S, s.tg, res, { t: tNow(S, b), tekshir: true })) || { n: 0 }) };
+    }
     const w = await auth(S, b);
     if (!w) return { err: 'auth' };
     if (isKo(w.pk)) return { err: 'ko' };
@@ -1400,18 +1399,7 @@ export const PUBLIC_V33 = {
   async 'xk.due'(S, b) {
     const w = await auth(S, b);
     if (!w) return { err: 'auth' };
-    const t = tNow(S, b),
-      F = fanOf(w),
-      book = (await S.get(XK(w.pk))) || {},
-      r = rng('xk' + w.pk + t),
-      qs = [],
-      lim = Math.min(20, Number(b.n) || 10);
-    for (const id of xkDueIds(book, t)) {
-      if (qs.length >= lim) break;
-      const q = await qGet(S, id);
-      if (inFan(q, F)) qs.push({ ...strip(pub(q, r)), step: book[id][0] });
-    }
-    return { ok: 1, qs, ...xkStat(book, t) };
+    return { ok: 1, ...(await xkNavbat(S, w, tNow(S, b), Math.min(20, Number(b.n) || 10))) };
   },
 
   // ---------- 13.10 (QARORLAR-QUIZ-NURPAY 42–46, 86–87): @huquq_juraev a'zoligi ----------

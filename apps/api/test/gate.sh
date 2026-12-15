@@ -30,6 +30,7 @@ run natija.unit.mjs node --import ./test/_cfstub.mjs test/natija.unit.mjs   # 16
 run toplam.unit.mjs node --import ./test/_cfstub.mjs test/toplam.unit.mjs   # 16.12: savollar to'plami — egalik, tekshiruv, nusxa, jonli xona
 run seminar.unit.mjs node --import ./test/_cfstub.mjs test/seminar.unit.mjs   # 15.12: bitta PIN seminar — jami natija, ovozlar, sinf Wi-Fi, doska o'yini savollari
 run mexanika.unit.mjs node --import ./test/_cfstub.mjs test/mexanika.unit.mjs   # 16.12: sur'at, jamoalar, ball tarkibi, kuchaytirgich, ism va laqab
+run raqamlar.unit.mjs node --import ./test/_cfstub.mjs test/raqamlar.unit.mjs   # 16.12 (P3): bosh sahifa sonlari bazadan
 run taqdim.unit.mjs node --import ./test/_cfstub.mjs test/taqdim.unit.mjs   # 15.11: interaktiv taqdimot va yangi javob turlari
 run musiqa.unit.mjs node --import ./test/_cfstub.mjs test/musiqa.unit.mjs   # 15.12: admin yuklagan qo'shiqlar (jonli doska)
 run jamoa.unit.mjs node --import ./test/_cfstub.mjs test/jamoa.unit.mjs
@@ -64,6 +65,7 @@ run kirish0912.unit.mjs node --import ./test/_cfstub.mjs test/kirish0912.unit.mj
 run y8.unit.mjs node --import ./test/_cfstub.mjs test/y8.unit.mjs   # 25.11: 8 ta yangi imkoniyat
 run auksion.unit.mjs node --import ./test/_cfstub.mjs test/auksion.unit.mjs   # 29.11 (DOY-0035): coin auksioni — stavka, qaytarish, anti-snipe, yakun, poyga
 run sert.unit.mjs node --import ./test/_cfstub.mjs test/sert.unit.mjs   # 24.11 APL-0010: huquq sertifikati — import, o'yin to'plami, test va baholash
+run takror.unit.mjs node --import ./test/_cfstub.mjs test/takror.unit.mjs   # 16.12 P5: 1-3-7-14 takrorlash navbati, guruh ligasi (a'zolik)
 run sert_import.unit.mjs node --import ./test/_cfstub.mjs test/sert_import.unit.mjs   # 25.11 DOY-0025: GIPER va eski A+ banki → sert_savol (iqtibos tekshiruvi)
 run rejimlar.unit.mjs node --import ./test/_cfstub.mjs test/rejimlar.unit.mjs   # 16.12: jonli o'yinning har rejimi, 30 soxta o'yinchi
 run doskaoyin.unit.mjs node --import ./test/_cfstub.mjs test/doskaoyin.unit.mjs   # 16.12: 11 doska o'yini holati va balli, 30 soxta o'yinchi

@@ -27,6 +27,7 @@ import { PUBLIC_GROUP, ADMIN_GROUP, groupCfg } from './group.mjs';
 import { PUBLIC_ROOM, ADMIN_ROOM, roomExists } from './room.mjs';
 import { ADMIN_OPS, count, flush, logErr, daily, pubStats, tagReq, d1Top } from './ops.mjs';
 import { PUBLIC_SAYT, oyinList, oyinGet, who } from './sayt.mjs';
+import { raqamlar } from './raqamlar.mjs';
 import { PUBLIC_SAYT3, ADMIN_SAYT3, jonli, videos, hamjamiyat, ugImg } from './sayt3.mjs';
 import { PUBLIC_GOOGLE } from './google.mjs';
 import { xatoTg, PUBLIC_XATO } from './xato.mjs'; // 14.11: ushlanmagan xato → egasiga Telegram; 16.12: «Xato topdingizmi?»
@@ -105,6 +106,7 @@ import { PUBLIC_STRIPE, stripeWebhook } from './stripe.mjs'; // 12.12: Stripe ob
 import { PUBLIC_V33, v33Hourly } from './v33.mjs';
 import { PUBLIC_AP } from './apbridge.mjs'; // 16.11: A+ → Doyse hamyon ko'prigi (server-server, APLUS_SSO_SECRET)
 import { ADMIN_APSYNC, apsyncRetry } from './apsync.mjs'; // 16.11: Doyse Premium/VIP → A+ (navbat :30 da, backfill apsync.all)
+import { PUBLIC_GLIGA } from './guruhliga.mjs'; // 16.12 (P5): haftalik guruh ligasi
 import { PUBLIC_AV, avGet, cardGet, voiceGet } from './avatar.mjs'; // 27.11: Mini App profil rasmi (R2 av/)
 import { PUBLIC_M6, m6Hourly } from './mini6.mjs'; // 16.11: Mini App v6 (docs/MINI6-REJA.md) — tarif, mavzu testi, jokerlar, do'stlar, asinxron duel, taqvim, guruh kartasi, Sud zali   // v33 (docs/API-v33-S1.md): unvon, coin/do'kon, serial, Xato kitobi, Bugungi vazifa, juft seriya, simulyator
 export { RoomHub } from './hub.mjs';
@@ -160,6 +162,7 @@ const PUBLIC = {
   ...PUBLIC_KITOBSOT,
   ...PUBLIC_M6,
   ...PUBLIC_AV,
+  ...PUBLIC_GLIGA,
   ...PUBLIC_Y8,
   ...PUBLIC_Y9,
   ...PUBLIC_IJ,
@@ -516,6 +519,7 @@ const app = {
       ['video', videos, 60],
       ['hamjamiyat', hamjamiyat, 60],
       ['akst', akStats, 300],
+      ['raqamlar', raqamlar, 3600], // P3 (16.12): bosh sahifadagi sonlar
       ['kanal', kanalPostlar, 1800], // Q35 (12.12): Bosh sahifada kanalning oxirgi 3 posti
       ['musiqa', musiqaOqi, 300], // 15.12: doska qo'shiqlari ro'yxati
       ['bayram', bayramOqi, 300], // Y2 (15.12): Yangi yil rejimi (auto/on/off)
