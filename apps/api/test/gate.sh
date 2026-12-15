@@ -16,6 +16,7 @@ run kanal.unit.mjs node --import ./test/_cfstub.mjs test/kanal.unit.mjs   # 29.1
 for t in payme_router.test.mjs ustpul.unit.mjs swiss.unit.mjs akextra.unit.mjs o3mini.unit.mjs shoh.unit.mjs jonli.unit.mjs zanjir.unit.mjs qoida.unit.mjs mini.unit.mjs; do run "$t" node "test/$t"; done
 run xato.unit.mjs node --import ./test/_cfstub.mjs test/xato.unit.mjs
 run xatoxabar.unit.mjs node --import ./test/_cfstub.mjs test/xatoxabar.unit.mjs   # 16.12 (P4): «Xato topdingizmi?»
+run mavzubog.unit.mjs node --import ./test/_cfstub.mjs test/mavzubog.unit.mjs   # 16.12 (P6): mavzu → bob va moddalar
 run kb.unit.mjs node --import ./test/_cfstub.mjs test/kb.unit.mjs
 run kanalpost.unit.mjs node test/kanalpost.unit.mjs   # Q35 (12.12): kanal postlari
 run eslatma.unit.mjs node --import ./test/_cfstub.mjs test/eslatma.unit.mjs   # S53 (13.12): vazifa muddati eslatmasi

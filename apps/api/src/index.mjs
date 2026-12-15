@@ -30,6 +30,7 @@ import { PUBLIC_SAYT, oyinList, oyinGet, who } from './sayt.mjs';
 import { PUBLIC_SAYT3, ADMIN_SAYT3, jonli, videos, hamjamiyat, ugImg } from './sayt3.mjs';
 import { PUBLIC_GOOGLE } from './google.mjs';
 import { xatoTg, PUBLIC_XATO } from './xato.mjs'; // 14.11: ushlanmagan xato → egasiga Telegram; 16.12: «Xato topdingizmi?»
+import { PUBLIC_MAVZUBOG } from './mavzubog.mjs'; // 16.12 (P6): mavzu → darslik bobi va moddalar
 import { PUBLIC_SAYT4, ADMIN_SAYT4, rl } from './sayt4.mjs';
 import { PUBLIC_BAYRAM, bayramOqi } from './bayram.mjs';
 import { PUBLIC_MUSIQA, musiqaOqi, musUp, musGet } from './musiqa.mjs'; // 15.12: admin yuklagan qo'shiqlar (jonli doska)
@@ -167,6 +168,7 @@ const PUBLIC = {
   ...PUBLIC_SERT,
   ...PUBLIC_SERTPLUS,
   ...PUBLIC_XATO,
+  ...PUBLIC_MAVZUBOG,
 };
 const ADMIN = {
   ...ADMIN_SINF,

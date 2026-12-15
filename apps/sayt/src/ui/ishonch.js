@@ -12,6 +12,16 @@ export const DOYSE_MUALLIF = 'Huquq Juraev';
 /** «Tuzgan: … · Tekshirgan: …». Nom berilmasa qator chiqmaydi: ustoz darsida ustozning ismi noma'lum bo'lsa, boshqa odam nomi yozilmasin. */
 export const muallif = ({ tuzgan, tekshirgan } = {}) => (tuzgan ? h('p.ish-muallif', 'Tuzgan: ' + tuzgan + (tekshirgan ? ' · Tekshirgan: ' + tekshirgan : '')) : null);
 
+/** Mavzu bog'lanishi (P6, server: mavzu.bog): «Darslikda: 3-bob», «Moddalar: JK 14, 15». Ma'lumot bo'lmagan qator chiqmaydi. */
+export function mavzuManba({ bob, moddalar = [] } = {}) {
+  if (!bob && !moddalar.length) return null;
+  return h(
+    'div.ish-manba',
+    bob && h('p', ikon('kitob', { o: 16 }), h('span', h('strong', 'Darslikda: '), bob)),
+    moddalar.length > 0 && h('p', ikon('maqola', { o: 16 }), h('span', h('strong', 'Moddalar: '), moddalar.map(x => x.q + ' ' + x.m.join(', ')).join('; '))),
+  );
+}
+
 const yuborilgan = new Set(); // shu ochilishda xabar berilgan savollar — kartochka qayta chizilganda ham belgi qoladi
 
 /** Savol ostidagi havola. id — savol ID si, fan — fan kodi, q — savol matni (id yoki q shart). */

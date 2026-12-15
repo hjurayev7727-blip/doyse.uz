@@ -43,3 +43,19 @@
   line-height: 1.5;
   resize: vertical;
 }
+.ish-manba {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 var(--s4);
+}
+.ish-manba p {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  font-size: 14px;
+  color: var(--matn-2);
+}
+.ish-manba .ikon {
+  flex: none;
+  margin-top: 2px;
+}
