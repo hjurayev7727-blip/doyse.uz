@@ -82,6 +82,10 @@ yol('/studiya/darslar', () => import('./pages/darsmuharrir.js'));
 yol('/studiya/yarat', () => import('./pages/yarat.js'));
 yol('/studiya/oyin/:id', () => import('./pages/yarat.js'));
 yol('/studiya/natija/:id?', () => import('./pages/darsnatija.js'));
+yol('/studiya/vazifa', () => import('./pages/vazifa-ber.js')); // 16.12: ?gid= | ?run=&xato=1 | ?les=
+yol('/studiya/varaq', () => import('./pages/varaq.js'));
+yol('/studiya/nazorat/:id', () => import('./pages/nazorat.js').then(m => ({ default: m.nazoratHolati })));
+yol('/nazorat/:id', () => import('./pages/nazorat.js'), { ichki: true, toliq: true });
 yol('/u/:id', darvozali(() => import('./pages/ugoyin.js')), { ichki: true });
 yol('/studiya/pult', () => import('./pages/pult.js'), { ichki: true });
 yol('/studiya/dars/:id', () => import('./pages/darsmuharrir.js'), { ichki: true });
