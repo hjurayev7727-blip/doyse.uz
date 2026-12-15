@@ -122,7 +122,7 @@
   min-width: 0;
 }
 .dm-bosqich__nom {
-  font-weight: 600;
+  font-weight: 700;
 }
 .dm-bosqich__tur {
   display: flex;
@@ -135,7 +135,7 @@
   border-radius: 999px;
   background: var(--sariq-och);
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 700;
 }
 .dm-oyin {
   width: auto;
@@ -321,7 +321,7 @@
 }
 .dm-qadamlar .faol {
   color: var(--matn);
-  font-weight: 600;
+  font-weight: 700;
 }
 .dm-qadamlar .faol .dm-qadamlar__b {
   border-color: var(--sariq);
@@ -340,6 +340,6 @@
 /* S30: talaba × savol jurnali */
 .dn-jadval__o { overflow-x: auto; }
 .dn-jadval .dn-savol { min-width: 240px; max-width: 420px; }
-.dn-jadval .dn-ism { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; font-weight: 500; }
+.dn-jadval .dn-ism { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; font-weight: 400; }
 .dn-jadval .dn-k { text-align: center; color: var(--xato, #c62828); font-weight: 700; }
 @media (max-width: 600px) { .dn-jadval .dn-savol { min-width: 170px; } }

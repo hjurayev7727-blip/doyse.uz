@@ -16,7 +16,7 @@
   gap: var(--s3);
 }
 .oy-ikki .maydon > span {
-  font-weight: 600;
+  font-weight: 700;
   font-size: 14px;
 }
 .oy-tayyor {
@@ -144,7 +144,7 @@
   color: var(--ustida-sariq);
   display: grid;
   place-items: center;
-  font-weight: 800;
+  font-weight: 700;
 }
 
 /* ---------- o'yin ekrani ---------- */
@@ -270,7 +270,7 @@
   animation: o-kir 0.4s var(--ease);
 }
 .o-tanishuv h1 {
-  font: 800 clamp(28px, 5vw, 44px) / 1.1 var(--f-sarlavha);
+  font: 700 clamp(28px, 5vw, 44px) / 1.1 var(--f-sarlavha);
   margin: 0;
 }
 .o-tanishuv p {
@@ -299,7 +299,7 @@
   padding: 4px 12px;
   border-radius: var(--r-pill);
   background: rgba(255, 255, 255, 0.14);
-  font-weight: 600;
+  font-weight: 700;
   font-size: 14px;
   color: inherit;
   border: 0;
@@ -311,7 +311,7 @@
 .o-chip--btn {
   cursor: pointer;
   font: inherit;
-  font-weight: 600;
+  font-weight: 700;
 }
 .o-savol {
   display: grid;
@@ -322,7 +322,7 @@
   background: var(--yuza);
   border-radius: var(--r);
   padding: var(--s5);
-  font: 600 clamp(18px, 2.4vw, 24px) / 1.4 var(--f-sarlavha);
+  font: 700 clamp(18px, 2.4vw, 24px) / 1.4 var(--f-sarlavha);
   text-align: center;
   box-shadow: var(--soya);
   white-space: pre-line;
@@ -357,7 +357,7 @@
   border: 0;
   border-radius: var(--r-sm);
   color: #fff;
-  font: 600 17px/1.35 var(--f-matn);
+  font: 700 17px/1.35 var(--f-matn);
   text-align: left;
   cursor: pointer;
   box-shadow: inset 0 -5px 0 rgba(0, 0, 0, 0.18);
@@ -498,7 +498,7 @@
   border: 0;
   background: var(--kok-2);
   color: #fff;
-  font: 600 15px/1.3 var(--f-matn);
+  font: 700 15px/1.3 var(--f-matn);
   padding: 12px;
   cursor: pointer;
   transition: transform 0.18s var(--ease);
@@ -539,7 +539,7 @@
   display: grid;
   place-items: center;
   padding: 12px;
-  font-weight: 600;
+  font-weight: 700;
   text-align: center;
 }
 .o-osmon {
@@ -718,7 +718,7 @@
   border-radius: var(--r-sm);
   background: var(--yuza);
   text-align: left;
-  font: 600 15px/1.35 var(--f-matn);
+  font: 700 15px/1.35 var(--f-matn);
   cursor: pointer;
   color: var(--matn);
 }
@@ -751,7 +751,7 @@
   background: var(--q1);
   color: #fff;
   padding: 12px;
-  font: 600 14px/1.3 var(--f-matn);
+  font: 700 14px/1.3 var(--f-matn);
   cursor: pointer;
   box-shadow: inset 0 -5px 0 rgba(0, 0, 0, 0.18);
 }
@@ -778,7 +778,7 @@
   background: var(--yuza);
   border-radius: var(--r);
   padding: var(--s5);
-  font: 600 20px/1.4 var(--f-sarlavha);
+  font: 700 20px/1.4 var(--f-sarlavha);
   text-align: center;
   box-shadow: var(--soya);
 }

@@ -9,9 +9,12 @@ import './styles/qobiq.css';
 import './styles/komponent.css';
 import './styles/harakat.css';
 import './styles/bayram.css';
+import './styles/tinch.css'; // 15.12 V7/V8/V18: tinch tizim
+import './styles/studio.css'; // S1–S6 (15.12): Claude Studio uslubi — krem, serif, chap menyu + Mening ishlarim
 import { bayramYukla } from './core/bayram.js';
 import { harakatlar } from './core/harakat.js';
 import { tekshiruvUrnat } from './core/tekshiruv.js';
+import { tezQidirUrnat } from './ui/tezqidir.js';
 
 import { h, mount } from './core/dom.js';
 import { yol, boshla, bor } from './core/router.js';
@@ -77,6 +80,7 @@ yol('/kurslar/:kod/test', darvozali(() => import('./pages/kursdars.js')), { ichk
 yol('/kurslar/:id?', P.kurslar);
 yol('/studiya', P.studiya);
 yol('/studiya/darslar', () => import('./pages/darsmuharrir.js'));
+yol('/studiya/ai', () => import('./pages/qurish.js')); // A1–A5 (15.12): bir gap → AI quradi
 yol('/studiya/yarat', () => import('./pages/yarat.js'));
 yol('/studiya/oyin/:id', () => import('./pages/yarat.js'));
 yol('/studiya/natija/:id?', () => import('./pages/darsnatija.js'));
@@ -163,11 +167,13 @@ async function chiz(r) {
       if (f && asosiy.contains(f) && /^(INPUT|TEXTAREA|SELECT)$/.test(f.tagName)) return;
       const y = r.pop && history.state?.y != null && !tegdiEsda ? history.state.y : scrollY;
       mount(asosiy, node);
+      birSariq(node);
       holatPing(r.path);
       if (!tabJoyQayt()) requestAnimationFrame(() => scrollTo({ top: y }));
       return;
     }
     mount(asosiy, node);
+    birSariq(node);
     holatPing(r.path);
     asosiy.classList.remove('kirdi');
     void asosiy.offsetWidth;
@@ -195,6 +201,13 @@ async function chiz(r) {
   }
 }
 
+// V18 (15.12, Sultan): har ekranda bitta sariq tugma — birinchisi qoladi, qolganlari oq (tinch.css .btn--ikkinchi)
+function birSariq(node) {
+  if (!node?.querySelectorAll) return;
+  const bor = [...node.querySelectorAll('.btn--sariq')].filter(b => !b.closest('[hidden], dialog:not([open])'));
+  bor.slice(1).forEach(b => b.classList.add('btn--ikkinchi'));
+}
+
 async function ishga() {
   const tema = localStorage.getItem('dy_tema');
   if (tema === 'kun' || tema === 'tun') document.documentElement.dataset.tema = tema;
@@ -203,6 +216,7 @@ async function ishga() {
   bayramYukla(); // Y1-Y2 (15.12): Yangi yil mavsumi — butun sayt va mini app
   harakatlar(asosiy);
   tekshiruvUrnat();
+  tezQidirUrnat(); // V12: Ctrl+K / «/»
   yozuvBoshla();
   await kirishgaQaytish(); // Telegram/Google kirishdan qaytgan bo'lsa — tokenni oladi
   let birinchi = true;

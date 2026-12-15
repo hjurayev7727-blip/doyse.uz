@@ -228,7 +228,7 @@ html.bayram .chat-av::before {
   background: rgb(255 255 255 / 12%);
 }
 .bayram-sanoq strong {
-  font: 800 24px / 1 var(--f-sarlavha);
+  font: 700 24px / 1 var(--f-sarlavha);
   font-variant-numeric: tabular-nums;
 }
 .bayram-sanoq small {
@@ -288,7 +288,7 @@ html.bayram .chat-av::before {
 }
 .mf-kun small {
   font-size: 11px;
-  font-weight: 600;
+  font-weight: 700;
 }
 .mf-kun--oldi {
   background: var(--b-yashil);
@@ -332,7 +332,7 @@ html.bayram .chat-av::before {
   gap: 12px;
 }
 .mf-qator strong {
-  font: 800 22px / 1 var(--f-sarlavha);
+  font: 700 22px / 1 var(--f-sarlavha);
 }
 .mf-bugun {
   display: flex;
@@ -395,3 +395,4 @@ html.bayram .yuqori::before {
     transition: transform 0.2s;
   }
 }
+

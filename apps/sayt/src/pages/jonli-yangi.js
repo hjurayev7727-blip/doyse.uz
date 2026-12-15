@@ -63,6 +63,11 @@ export default async function jonliYangi() {
   if (q.get('rj')) st.rj = q.get('rj');
   const tanlangan = new Set((q.get('set') || '').split(',').filter(x => MAV.has(x)));
   const oz = []; // o'z savollarim
+  // A5 (15.12): «Bir gap» bilan yaratilgan test → jonli o'yinning o'z savollariga (/jonli/yangi?ug=<id>)
+  if (q.get('ug')) {
+    const g = await api('ug.get', { id: q.get('ug') }).catch(() => ({}));
+    for (const x of g.items || []) if (x.q && x.o?.length) oz.push({ ...yangiSavol('test'), q: x.q, o: [...x.o, '', '', '', ''].slice(0, 4), c: x.c || 0 });
+  }
   const fon = ozFon();
   const ildiz = h('div.sahifa.jy');
   const xabar = h('div.jy-xabar', { role: 'status' });

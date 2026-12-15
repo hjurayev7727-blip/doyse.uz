@@ -8,6 +8,7 @@ import { h, mount, son, ism } from '../core/dom.js';
 import { bayrammi, girlyanda } from '../core/bayram.js';
 import { api } from '../core/api.js';
 import { S, kirganmi, chiqish, kuzat } from '../core/sessiya.js';
+import { yangiTugma, ishlarimBlok } from './ishlarim.js';
 import { ikon } from './ikon.js';
 import { PANEL, TABLAR, faolmi } from './nav.js';
 import { ota, otaNomi, orqagaQayt } from '../core/orqaga.js';
@@ -52,6 +53,7 @@ export function qobiqYasash(ildiz) {
         }, 180);
       },
     }),
+    h('kbd.qidir__kbd', { 'aria-hidden': 'true', title: 'Tezkor qidiruv' }, /Mac/.test(navigator.platform) ? '⌘K' : 'Ctrl K'),
   );
   const yuqori = h(
     'header.yuqori.shisha',
@@ -80,7 +82,9 @@ export function qobiqYasash(ildiz) {
       h('button.burger', { type: 'button', 'aria-label': 'Menyuni yig‘ish yoki ochish', 'aria-expanded': 'true', onclick: menyuAlmashtir }, ikon('menyu')),
       h('a.logo.panel__logo', { href: '/', 'aria-label': 'Doyse — bosh sahifa' }, logo(30), h('span.logo__soz', 'doyse', h('span.logo__uz', '.uz'))),
     ),
+    yangiTugma(), // S5 (15.12): Claude Studio kabi — tepada «Yangi yaratish»
     ...PANEL.map(guruh),
+    ishlarimBlok(),
   );
   const tablar = h(
     'nav.tablar.shisha',
@@ -91,43 +95,28 @@ export function qobiqYasash(ildiz) {
   // Y10 (15.12): Yangi yil mavsumida sarlavha ostida girlyanda chiroqlari
   const gir = () => {
     yuqori.querySelector(':scope > .girlyanda')?.remove();
-    if (bayrammi()) yuqori.append(girlyanda(48));
+    if (bayrammi()) yuqori.append(girlyanda(48)); // V1 (15.12): Sultan «Hammasi qolsin»
   };
   gir();
   addEventListener('dy-bayram', gir);
   // P27 (12.12): suzuvchi «Murojaat» tugmasi yo'q — Murojaat va AI ustoz Chat ichida
   // P39 (12.12): kompyuter footeri — aloqa, oferta, maxfiylik, ijtimoiy tarmoqlar (telefonda yashirin)
+  // V4 (15.12): footer — bitta ingichka qator
   const footer = h(
     'footer.futer',
     h(
       'div.futer__ichi',
-      h('div.futer__brend', h('strong', 'Doyse'), h('span', 'Huquqshunoslar uchun ta’lim platformasi')),
+      h('span.futer__brend', '© ' + new Date().getFullYear() + ' Doyse'),
       h(
-        'nav.futer__ustun',
-        { 'aria-label': 'Platforma' },
-        h('b', 'Platforma'),
-        h('a', { href: '/sertifikat' }, 'Sertifikat'),
-        h('a', { href: '/fanlar' }, 'Fanlar'),
-        h('a', { href: '/kurslar' }, 'Kurslar'),
+        'nav.futer__havola',
+        { 'aria-label': 'Hujjatlar va aloqa' },
         h('a', { href: '/tariflar' }, 'Tariflar'),
-      ),
-      h(
-        'nav.futer__ustun',
-        { 'aria-label': 'Hujjatlar' },
-        h('b', 'Hujjatlar'),
-        h('a', { href: '/shartlar' }, 'Foydalanish shartlari (oferta)'),
-        h('a', { href: '/maxfiylik' }, 'Maxfiylik siyosati'),
+        h('a', { href: '/shartlar' }, 'Oferta'),
+        h('a', { href: '/maxfiylik' }, 'Maxfiylik'),
         h('a', { href: '/chat/yordam' }, 'Murojaat'),
-      ),
-      h(
-        'nav.futer__ustun',
-        { 'aria-label': 'Aloqa' },
-        h('b', 'Aloqa'),
-        h('a', { href: 'https://t.me/doyse_uz_bot', target: '_blank', rel: 'noopener' }, 'Telegram bot · @doyse_uz_bot'),
-        h('a', { href: 'https://t.me/huquq_juraev', target: '_blank', rel: 'noopener' }, 'Telegram kanal · @huquq_juraev'),
+        h('a', { href: 'https://t.me/doyse_uz_bot', target: '_blank', rel: 'noopener' }, 'Telegram'),
       ),
     ),
-    h('p.futer__pastki', '© ' + new Date().getFullYear() + ' Doyse. Barcha huquqlar himoyalangan.'),
   );
   mount(ildiz, panel, yuqori, h('div.sahna', asosiy, footer), tablar);
   menyuHolat();
@@ -243,7 +232,7 @@ export function foydalanuvchi() {
     el.coin.hidden = true;
     el.chat.hidden = true;
     el.qongiroq.hidden = true;
-    return mount(el.foyd, h('a.btn.btn--sariq.yuqori__kirish', { href: '/kirish' }, 'Kirish'));
+    return mount(el.foyd, h('a.btn.btn--oq.yuqori__kirish', { href: '/kirish' }, 'Kirish')); // V18: sariq faqat sahifadagi asosiy tugmada
   }
   el.chat.hidden = false;
   el.qongiroq.hidden = true; // P33 (12.12): qo'ng'iroqcha yo'q — bildirishnomalar Chat ichida

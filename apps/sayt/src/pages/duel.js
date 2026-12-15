@@ -77,6 +77,12 @@ async function jonli(id) {
   let soroq = null;
   let kalit = '';
   let soatEl = null;
+  let kutSoat = null;
+  const kutBosh = Date.now();
+  const davom = () => {
+    const t = Math.floor((Date.now() - kutBosh) / 1000);
+    return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0');
+  };
 
   const tablo = s => {
     const men = s[s.me] || {};
@@ -86,23 +92,38 @@ async function jonli(id) {
 
   function chiz(s) {
     if (!ildiz.isConnected && javoblar.length) return stop();
-    if (s.st !== 'run' || hozir() < s.t0) kalit = '';
+    if (s.st !== 'wait' && (s.st !== 'run' || hozir() < s.t0)) kalit = '';
     const yol = [{ nom: 'Duel', url: '/duel' }];
     if (s.st === 'wait') {
+      // V13 (15.12, Sultan): kutish ekrani — ikki o'yinchi, taymer, bekor qilish. Bir marta chiziladi, faqat soat yangilanadi (silkinmaydi).
+      if (kalit === 'wait' && kutSoat) return (kutSoat.textContent = davom());
+      kalit = 'wait';
       const link = location.origin + '/duel/' + id;
+      const harf = n => (n || '?').trim().split(/\s+/).slice(0, 2).map(x => x[0]).join('').toUpperCase();
+      kutSoat = h('span.duel-kut__soat', davom());
+      const nusxa = tugma('Havolani nusxalash', {
+        ikonka: 'ulash',
+        onclick: async e => {
+          await navigator.clipboard?.writeText(link).catch(() => {});
+          const b = e.currentTarget.querySelector('span:last-child') || e.currentTarget;
+          b.textContent = 'Nusxa olindi';
+          setTimeout(() => (b.textContent = 'Havolani nusxalash'), 1800);
+        },
+      });
       return mount(
         ildiz,
         sarlavha({ yol, nom: 'Raqib kutilmoqda' }),
         h(
           'section.karta.duel-kut',
-          h('p', 'Havolani do‘stingizga yuboring. U kirishi bilan duel boshlanadi (24 soat amal qiladi).'),
-          h('input.kiritma', { value: link, readOnly: true, 'aria-label': 'Duel havolasi', onclick: e => e.target.select() }),
           h(
-            'div.imt-ball__amal',
-            tugma('Nusxa olish', { ikonka: 'ulash', onclick: () => navigator.clipboard?.writeText(link) }),
-            tugma('Telegramda yuborish', { tur: 'oq', ikonka: 'telegram', href: 'https://t.me/share/url?url=' + encodeURIComponent(link) + '&text=' + encodeURIComponent('Doyse duelga chaqiraman!') }),
-            tugma('Bekor qilish', { tur: 'oq', onclick: async () => (await api('duel.cancel', { stok: S.stok, id }), bor('/duel')) }),
+            'div.duel-kut__ikki',
+            h('div.duel-kut__o', h('span.duel-kut__av', harf(S.ism)), h('strong', 'Siz'), h('small', 'Tayyor')),
+            h('div.duel-kut__orta', h('span.duel-kut__vs', 'VS'), kutSoat),
+            h('div.duel-kut__o.duel-kut__o--bosh', h('span.duel-kut__av', '?'), h('strong', 'Raqib'), h('small', 'Kutilmoqda')),
           ),
+          h('p.duel-kut__izoh', 'Havolani do‘stingizga yuboring. U kirishi bilan duel o‘zi boshlanadi. Havola 24 soat amal qiladi.'),
+          h('div.duel-kut__amal', nusxa, tugma('Telegramda yuborish', { tur: 'oq', ikonka: 'telegram', href: 'https://t.me/share/url?url=' + encodeURIComponent(link) + '&text=' + encodeURIComponent('Doyse duelga chaqiraman!') })),
+          h('button.duel-kut__bekor', { type: 'button', onclick: async () => (await api('duel.cancel', { stok: S.stok, id }), bor('/duel')) }, 'Bekor qilish'),
         ),
       );
     }

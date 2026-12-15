@@ -300,7 +300,14 @@ const POST = {
   'web.ug.mine': () => ({ ok: 1, list: [{ id: 'abc123defg', title: 'Mening testim', type: 'quiz', n: 3, p: 14, r: 4.5, k: 2, st: 'wait', ts: Date.now() - 864e5 }, { id: 'xyz987kart', title: 'Atamalar', type: 'xotira', n: 8, p: 3, r: 0, k: 0, st: '', ts: Date.now() - 5 * 864e5 }] }),
   'web.ug.stats': j => ({ ok: 1, game: { id: j.id, title: 'Mening testim', type: 'quiz', n: 3, p: 14, r: 4.5, k: 2, st: 'wait' }, rows: [{ n: 'Madina', ok: 3, nn: 3, t: Date.now() - 3600e3 }, { n: 'Jasur', ok: 2, nn: 3, t: Date.now() - 7200e3 }] }),
   'web.ug.save': j => (String(j.g?.title || '').length < 3 ? { err: 'title' } : { ok: 1, id: j.g.id || 'new1234567', st: j.g.pub ? 'wait' : '' }),
-  'web.ug.ai': j => (j.src === 'bank' ? { ok: 1, title: 'Bazadan test', items: [{ q: 'Zaruriy mudofaa qaysi moddada?', o: ['37', '38', '39', '40'], c: 0, e: 'JK 37' }, { q: 'Oxirgi zarurat qaysi moddada?', o: ['37', '38', '39', '40'], c: 1, e: '' }, { q: 'Aqli noraso shaxs?', o: ['17', '18', '19', '20'], c: 1, e: '' }], bank: 1 } : { err: 'off' }),
+  'web.ug.ai': j => (j.src === 'bank' ? { ok: 1, title: 'Bazadan test', items: [{ q: 'Zaruriy mudofaa qaysi moddada?', o: ['37', '38', '39', '40'], c: 0, e: 'JK 37' }, { q: 'Oxirgi zarurat qaysi moddada?', o: ['37', '38', '39', '40'], c: 1, e: '' }, { q: 'Aqli noraso shaxs?', o: ['17', '18', '19', '20'], c: 1, e: '' }], bank: 1 } : { ok: 1, title: 'Jinoyat tarkibi', items: [
+    { q: 'Jinoyat tarkibining qaysi elementi shaxsning aqli rasoligini o‘z ichiga oladi?', o: ['Ob’ekt', 'Sub’ekt', 'Ob’ektiv tomon', 'Sub’ektiv tomon'], c: 1, e: 'JK 17-modda: aqli rasolik — sub’ekt belgisi.', m: '17' },
+    { q: 'Ehtiyotsizlik shakllari qaysi moddada belgilangan?', o: ['JK 20-modda', 'JK 21-modda', 'JK 22-modda', 'JK 23-modda'], c: 2, e: 'JK 22-modda ehtiyotsizlik shakllarini belgilaydi.', m: '22' },
+    { q: String(j.text || '').includes('qiyinroq') ? 'Bevosita va bilvosita qasdni farqlashda qaysi irodaviy belgi hal qiluvchi?' : 'Qasd nechta turga bo‘linadi?', o: String(j.text || '').includes('qiyinroq') ? ['Oqibatni anglash', 'Oqibatni istash yoki ongli yo‘l qo‘yish', 'Harakat usuli', 'Motiv'] : ['1', '2', '3', '4'], c: 1, e: 'JK 21-modda.', m: '21' },
+    { q: 'Jinoyat ob’ekti nima?', o: ['Jinoyat quroli', 'Qonun qo‘riqlaydigan ijtimoiy munosabatlar', 'Jabrlanuvchi', 'Jinoyat joyi'], c: 1, e: '' },
+    { q: 'Jinoiy javobgarlik umumiy yoshi nechchi?', o: ['14', '15', '16', '18'], c: 2, e: 'JK 17-modda.', m: '17' },
+    { q: 'Ob’ektiv tomonning majburiy belgisi qaysi?', o: ['Motiv', 'Qilmish', 'Maqsad', 'Aybning shakli'], c: 1, e: '' },
+  ] }),
   'web.ug.del': () => ({ ok: 1 }),
   'web.dars.del': j => (DARSLAR.splice(DARSLAR.findIndex(x => x.id === j.id) >>> 0, 1), { ok: 1 }),
   // Y17 (15.12): Yangi yil marafoni (namuna: 3 kun olingan, bugun 10/10 — olish mumkin)

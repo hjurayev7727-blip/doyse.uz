@@ -7,7 +7,7 @@ import './studiya.css';
 import { h, son, mount, sana } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
-import { bolimBosh, sekSarlavha, sohaKartaV, ommabopQator, kirishKerak, bosh, tugma } from '../ui/komponent.js';
+import { bolimBosh, sekSarlavha, sohaKartaV, ommabopQator, kirishKerak, bosh, tugma, skelet } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { api, apiGet } from '../core/api.js';
 
@@ -339,7 +339,7 @@ function yangiDars(F, format, fanId) {
 // S24/S25 (12.12): Ishlarim — darslar va o'yinlar bitta ro'yxatda, tur belgisi va saralash; har birida Jonli · Tahrir · Natija
 function mening() {
   if (!kirganmi()) return kirishKerak('Yaratgan ishlaringiz');
-  const joy = h('div.dm-royxat', h('p.kichik', 'Yuklanmoqda…'));
+  const joy = h('div.dm-royxat', skelet('qator', 3));
   let filtr = 'hammasi';
   let L = [];
   const qator = x =>
@@ -374,7 +374,7 @@ function mening() {
 
 function kutubxona(F) {
   // S27 (13.12): ustozlar kutubxonasi — tasdiqlangan ommaviy o'yinlar; muallif ko'rinadi, nusxa olib o'zingizga moslaysiz
-  const ustoz = h('div.dm-royxat', h('p.kichik', 'Yuklanmoqda…'));
+  const ustoz = h('div.dm-royxat', skelet('qator', 3));
   apiGet('hamjamiyat', {}, { ttl: 600_000 })
     .then(r => {
       const L = (r.list || []).slice(0, 30);
