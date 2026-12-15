@@ -122,6 +122,7 @@ await y9('y9.chat', { stok: B.stok, room: 'g' });
 vA = await y9('y9.chat', { stok: A.stok, room: 'g' });
 ok(vA.list.at(-1).o === 1, 'Y9 B o‘qidi: ' + JSON.stringify(vA.list.at(-1)));
 // Y10: soatlik jamlama
+await new Promise(r => setTimeout(r, 5)); // «o'qildi» vaqti bilan bir millisekundga tushsa, xabar yangi sanalmaydi
 await y9('y9.say', { stok: A.stok, room: 'g', t: 'Yana bir xabar' });
 ok(kv('y9dg')['y9chat_g_103'] === 1, 'Y10 belgilandi');
 const { chatDigest } = await import('../src/y9.mjs');

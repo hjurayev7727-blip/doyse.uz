@@ -105,9 +105,9 @@
      "q": "Muddat ko‘rsatilmagan og‘zaki oferta qanday holatda aksept qilingan hisoblanadi?",
      "o": [
       "Boshqa taraf uni darhol qabul qilsa",
-      "Bir kun ichida qabul qilinsa",
-      "Uch kun ichida yozma tasdiqlansa",
-      "Bir hafta ichida javob berilsa"
+      "1 kun ichida qabul qilinsa",
+      "3 kun ichida yozma tasdiqlansa",
+      "1 hafta ichida javob berilsa"
      ],
      "c": 0,
      "e": "Og‘zaki ofertaga muddat berilmagan bo‘lsa, shartnoma faqat boshqa taraf uni zudlik bilan qabul qilganda tuzilgan hisoblanadi.",
@@ -119,7 +119,7 @@
       "Odatda zarur bo‘lgan vaqt ichida",
       "Faqat oferta olingan kunning o‘zida",
       "Istalgan vaqtda, muddat cheklanmaydi",
-      "Faqat bir yil ichida"
+      "Faqat 1 yil ichida"
      ],
      "c": 0,
      "e": "Yozma ofertada muddat bo‘lmasa, aksept qonunda belgilangan muddatda, u ham bo‘lmasa — odatda zarur bo‘lgan vaqt ichida kelishi lozim.",
@@ -130,8 +130,8 @@
      "o": [
       "Bekor qilish jamiyat manfaatlariga zid bo‘lsa",
       "Taraflardan biri buni iltimos qilsa",
-      "Shartnoma uch yildan ortiq muddatga tuzilsa",
-      "Narxlar kamida ikki barobar oshsa"
+      "Shartnoma 3 yildan ortiq muddatga tuzilsa",
+      "Narxlar kamida 2 barobar oshsa"
      ],
      "c": 0,
      "e": "Holatlar o‘zgarganda o‘zgartirish istisno: bekor qilish jamiyat manfaatlariga zid bo‘lsa yoki taraflarga o‘zgartirishdan ko‘ra ancha ko‘p zarar keltirsa.",
@@ -465,7 +465,7 @@
        "s": "FK 377-m. 1-q."
       },
       {
-       "t": "A. va B. bir yil oldin imzolagan hujjatdagi kelishuvga ko‘ra, belgilangan kunda kvartira oldi-sotdi shartnomasini tuzdi.",
+       "t": "A. va B. 1 yil oldin imzolagan hujjatdagi kelishuvga ko‘ra, belgilangan kunda kvartira oldi-sotdi shartnomasini tuzdi.",
        "c": 3,
        "e": "Avval kelajakda asosiy shartnoma tuzish majburiyati olingan; endi shu majburiyat bajarildi.",
        "s": "FK 361-m."
@@ -542,7 +542,7 @@
     "q": "Kim oshdi savdosini tashkil etuvchi bayonnomani imzolashdan bo‘yin tovladi. G‘olib olgan zakalat bo‘yicha qanday oqibat yuzaga keladi?",
     "o": [
      "Zakalat g‘olibga qaytarilmay, tashkilotchida qoladi",
-     "Tashkilotchi zakalatni ikki barobar qaytaradi",
+     "Tashkilotchi zakalatni 2 barobar qaytaradi",
      "Zakalatning faqat yarmi g‘olibga qaytariladi",
      "Zakalat davlat daromadiga o‘tkazib yuboriladi"
     ],
@@ -792,7 +792,7 @@
      "q": "Savdoda yutgan kompaniya bayonnomani imzolashdan bo‘yin tovladi. Qanday oqibat yuz beradi?",
      "o": [
       "Kompaniya bergan zakalatidan mahrum bo‘ladi",
-      "Kompaniya zakalatni ikki barobar qaytarib oladi",
+      "Kompaniya zakalatni 2 barobar qaytarib oladi",
       "Hokimlik g‘olibni qamoqqa olishni talab qiladi",
       "Hech qanday oqibat yuz bermaydi"
      ],

@@ -28,13 +28,13 @@
       "s": "FK 337-m.; FK 338-m."
      },
      {
-      "t": "B. pulni qaytarish muddati kelishiga hali bir oy bor paytda A.dan to‘lovni talab qildi, A. to‘lamadi.",
+      "t": "B. pulni qaytarish muddati kelishiga hali 1 oy bor paytda A.dan to‘lovni talab qildi, A. to‘lamadi.",
       "c": 2,
       "e": "Ijro muddati hali kelmagan, shu sababli A. kechiktirmagan. B ham lozim ijroni rad etmagan. Demak, hech bir taraf muddatni o‘tkazib yubormagan.",
       "s": ""
      },
      {
-      "t": "A. B ning to‘yi uchun buyurtma qilingan libosni to‘ydan bir hafta keyin tayyorlab, topshirmoqchi bo‘ldi.",
+      "t": "A. B ning to‘yi uchun buyurtma qilingan libosni to‘ydan 1 hafta keyin tayyorlab, topshirmoqchi bo‘ldi.",
       "c": 0,
       "e": "Tikuvchi muddatni o‘tkazgan. Ijro B uchun ahamiyatini yo‘qotgani sababli B libosni qabul qilmay, zararni qoplashni talab qilishi mumkin.",
       "s": "FK 337-m."
@@ -138,7 +138,7 @@
     "o": [
      "Undira olmaydi",
      "Undira oladi",
-     "Ikki baravar undiradi",
+     "2 baravar undiradi",
      "Faqat foizni undiradi"
     ],
     "e": "Qarzdorning zararni undirish huquqi kreditor o‘z harakatsizligi uchun javobgar emasligini isbotlamagan hollardagina saqlanadi.",
@@ -158,10 +158,10 @@
    {
     "q": "Bajarish muddati belgilanmagan majburiyat talab qilingan kundan boshlab necha kunda bajarilishi kerak?",
     "o": [
-     "Yetti kun",
-     "Uch kun",
-     "O‘n kun",
-     "O‘ttiz kun"
+     "7 kun",
+     "3 kun",
+     "10 kun",
+     "30 kun"
     ],
     "e": "Muddat ko‘rsatilmagan majburiyatni qarzdor kreditor talab qilgan kundan e’tiboran yetti kun ichida bajarishi lozim; shundan keyin kechikish boshlanadi.",
     "s": ""
@@ -319,7 +319,7 @@
     ],
     "cards": [
      {
-      "t": "A. To‘y uchun buyurtma qilingan naqshli ko‘zalar to‘ydan bir hafta keyin keltirildi. Buyurtmachi ularni olishni istamaydi.",
+      "t": "A. To‘y uchun buyurtma qilingan naqshli ko‘zalar to‘ydan 1 hafta keyin keltirildi. Buyurtmachi ularni olishni istamaydi.",
       "c": 0,
       "e": "Kechikish tufayli ijro kreditor uchun ahamiyatini yo‘qotdi: u ijroni qabul qilmasdan zararni to‘lashni talab qila oladi.",
       "s": "FK 337-m."
@@ -343,7 +343,7 @@
       "s": ""
      },
      {
-      "t": "A. Xaridor tovarni olishga kelmadi, sotuvchi uni ikki hafta saqlash uchun pullik omborga haq to‘ladi.",
+      "t": "A. Xaridor tovarni olishga kelmadi, sotuvchi uni 2 hafta saqlash uchun pullik omborga haq to‘ladi.",
       "c": 2,
       "e": "Xaridor kreditor sifatida ijroni qabul qilmay kechikdi; sotuvchi saqlash xarajatini zarar sifatida undirishi mumkin.",
       "s": "FK 338-m."
@@ -355,7 +355,7 @@
       "s": "FK 338-m."
      },
      {
-      "t": "A. Mijoz kelishilgan kuni ta’mirchini xonadonga kiritmadi; usta ikki marta behuda yo‘l haqi sarfladi.",
+      "t": "A. Mijoz kelishilgan kuni ta’mirchini xonadonga kiritmadi; usta 2 marta behuda yo‘l haqi sarfladi.",
       "c": 2,
       "e": "Mijozning harakatsizligi kreditor kechikishidir; ta’mirchi sarflangan yo‘l xarajatlarini zarar sifatida talab qilishi mumkin.",
       "s": "FK 338-m."
@@ -443,7 +443,7 @@
    "o": [
     "O‘zi va qabul qilishga mas’ul shaxslar javob bermaydigan holatni isbotlasa",
     "Qarzdor zarar miqdorini notarius orqali tasdiqlatmagan bo‘lsa",
-    "Kechiktirish muddati bir oydan oshmagan va zarar kichik bo‘lsa",
+    "Kechiktirish muddati 1 oydan oshmagan va zarar kichik bo‘lsa",
     "Qarzdor ijroni oldindan yozma shaklda taklif qilmagan bo‘lsa"
    ],
    "c": 0,
@@ -456,9 +456,9 @@
    "q": "Muddati talab qilib olish payti bilan belgilangan majburiyatda (darhol bajarish shart bo‘lmasa) qarzdor qachondan kechiktirgan hisoblanadi?",
    "o": [
     "Talab qo‘yilgan kunning ertasidan",
-    "Talab qo‘yilgan kundan uch kun o‘tgach",
-    "Talab qo‘yilgan kundan yetti kun o‘tgach",
-    "Talab qo‘yilgan kundan o‘ttiz kun o‘tgach"
+    "Talab qo‘yilgan kundan 3 kun o‘tgach",
+    "Talab qo‘yilgan kundan 7 kun o‘tgach",
+    "Talab qo‘yilgan kundan 30 kun o‘tgach"
    ],
    "c": 2,
    "e": "Bunday majburiyatni qarzdor talab qo‘yilgan kundan boshlab yetti kunlik muddatda bajarishi kerak; shu muddat o‘tgach, u muddatni o‘tkazib yuborgan hisoblanadi.",
@@ -549,7 +549,7 @@
    "o": [
     "Kechiktirish tufayli yetkazilgan zararni to‘lash",
     "Kechiktirish davridagi tasodifiy imkonsizlik uchun javob",
-    "Qarz summasini qonun bo‘yicha ikki barobar to‘lash",
+    "Qarz summasini qonun bo‘yicha 2 barobar to‘lash",
     "Ijro ahamiyatini yo‘qotsa, kreditorning undan voz kechishi"
    ],
    "c": 2,
@@ -576,7 +576,7 @@
    "q": "Buyurtmachi N.Q.ga ko‘zalar uchun maxsus naqsh eskizini 10-martda berishi kerak edi, lekin 25-martda berdi. N.Q. ishni shartnomadagi 1-aprel o‘rniga 15-aprelda topshirdi. Buyurtmachi 15 kunlik kechikish uchun penya talab qildi. Nizo qanday hal etiladi?",
    "o": [
     "N.Q. to‘liq 15 kun uchun penya to‘laydi",
-    "Penya ikki barobar miqdorda undiriladi",
+    "Penya 2 barobar miqdorda undiriladi",
     "Buyurtmachi shartnomani bekor qilib, ko‘zalarni qaytaradi",
     "N.Q. eskiz kechikkan davr uchun kechiktirgan hisoblanmaydi"
    ],
@@ -647,7 +647,7 @@
     "s": "FK 337-m."
    },
    {
-    "q": "N.Q. ko‘zalarni ustaxonaga qaytarib tashish va ikki hafta saqlash uchun pul sarfladi. Bu xarajatlarni u kimdan undira oladi?",
+    "q": "N.Q. ko‘zalarni ustaxonaga qaytarib tashish va 2 hafta saqlash uchun pul sarfladi. Bu xarajatlarni u kimdan undira oladi?",
     "o": [
      "«Bozorchi»dan, zarar sifatida",
      "Hech kimdan, bu uning o‘z tavakkali",

@@ -41,7 +41,7 @@
       "s": "FK 53-m."
      },
      {
-      "t": "A. Faqat uch yillik loyiha uchun tuzilgan jamiyatning ta’sis hujjatidagi muddati o‘tgach, ishtirokchilar uni yopishga qaror qildi.",
+      "t": "A. Faqat 3 yillik loyiha uchun tuzilgan jamiyatning ta’sis hujjatidagi muddati o‘tgach, ishtirokchilar uni yopishga qaror qildi.",
       "c": 0,
       "e": "Yuridik shaxs tuzilgan muddatning o‘tishi ham ta’sischilar (ishtirokchilar) qarori bilan tugatish asosi bo‘ladi.",
       "s": "FK 53-m."
@@ -257,8 +257,8 @@
     "q": "Shaxs bir vaqtning o‘zida nechta to‘liq shirkatning ishtirokchisi bo‘la oladi?",
     "o": [
      "Faqat bittasining",
-     "Ko‘pi bilan ikkitasining",
-     "Ko‘pi bilan uchtasining",
+     "Ko‘pi bilan 2 tasining",
+     "Ko‘pi bilan 3 tasining",
      "Cheklanmagan sonining"
     ],
     "e": "Shaxs faqat bitta to‘liq shirkat ishtirokchisi bo‘lishi mumkin, chunki u shirkat qarzlari uchun butun mol-mulki bilan javob beradi.",
@@ -269,7 +269,7 @@
     "o": [
      "Qo‘shgan hissalari qiymati doirasida",
      "Butun mol-mulki bilan",
-     "Hissasining uch barobari miqdorida",
+     "Hissasining 3 barobari miqdorida",
      "Umuman ko‘tarmaydi"
     ],
     "e": "MChJ ishtirokchilari jamiyat majburiyatlari bo‘yicha javob bermaydi, zarar tavakkalini qo‘shgan hissalari qiymati doirasida ko‘taradi.",
@@ -278,10 +278,10 @@
    {
     "q": "Tugatilayotgan yuridik shaxs kreditorlariga talab bildirish uchun qanday muddat beriladi?",
     "o": [
-     "E’londan keyin kamida ikki oy",
-     "E’londan keyin ko‘pi bilan bir oy",
-     "E’londan keyin roppa-rosa o‘n kun",
-     "Kamida bir yil"
+     "E’londan keyin kamida 2 oy",
+     "E’londan keyin ko‘pi bilan 1 oy",
+     "E’londan keyin roppa-rosa 10 kun",
+     "Kamida 1 yil"
     ],
     "e": "Tugatish e’lon qilinganda kreditorlar talab bildirish muddati e’londan e’tiboran ikki oydan kam bo‘lmasligi kerak.",
     "s": ""
@@ -529,7 +529,7 @@
     "Ta’sischilar qaror qabul qilgan kundan",
     "Davlat ro‘yxatidan o‘tkazilgan paytdan",
     "Ommaviy axborotda e’lon qilingan kundan",
-    "Qaror qabul qilinganidan bir oy o‘tib"
+    "Qaror qabul qilinganidan 1 oy o‘tib"
    ],
    "c": 1,
    "e": "Ta’sis hujjatlaridagi o‘zgartirishlar davlat ro‘yxatidan o‘tkazilishi lozim va uchinchi shaxslar uchun shu paytdan e’tiboran kuchga kiradi.",
@@ -540,10 +540,10 @@
    "k": "mc",
    "q": "Tugatish komissiyasi kreditorlarning talab bildirishi uchun qanday muddat belgilashi kerak?",
    "o": [
-    "E’lon kunidan kamida bir oy",
-    "E’lon kunidan ko‘pi bilan o‘n kun",
-    "E’lon kunidan kamida ikki oy",
-    "E’lon kunidan kamida bir yil"
+    "E’lon kunidan kamida 1 oy",
+    "E’lon kunidan ko‘pi bilan 10 kun",
+    "E’lon kunidan kamida 2 oy",
+    "E’lon kunidan kamida 1 yil"
    ],
    "c": 2,
    "e": "Kreditorlar talab bildirishi muddati tugatish to‘g‘risida e’lon qilingan kundan boshlab ikki oydan kam bo‘lishi mumkin emas.",
@@ -768,9 +768,9 @@
    {
     "q": "Komissiya e’lonida kreditorlarga talab bildirish uchun atigi 20 kun berilgan. M.R. bunga e’tiroz bildirdi. Bu muddat qanday bo‘lishi kerak?",
     "o": [
-     "E’londan keyin kamida ikki oy",
-     "E’londan keyin kamida o‘n kun",
-     "E’londan keyin kamida bir yil",
+     "E’londan keyin kamida 2 oy",
+     "E’londan keyin kamida 10 kun",
+     "E’londan keyin kamida 1 yil",
      "Komissiya xohlagan har qanday muddat"
     ],
     "e": "Kreditorlar talab bildirish muddati tugatish to‘g‘risidagi e’lon chop etilgan paytdan boshlab ikki oydan kam bo‘lishi mumkin emas.",
