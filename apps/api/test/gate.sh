@@ -13,7 +13,7 @@ run() { printf '== %s: ' "$1"; shift; if "$@" > test/_gate_last.log 2>&1; then t
 # 18.11: GATE_SAYT=1 — serversiz testlar o'tkazib yuboriladi (vizual darvozani tez takrorlash uchun; deploy to'liq darvozani yurgizadi)
 if [ -z "$GATE_SAYT" ]; then
 run kanal.unit.mjs node --import ./test/_cfstub.mjs test/kanal.unit.mjs   # 29.11 (DOY-0039): kanal coini 7 kundan keyin, kesh 1 soat
-for t in payme_router.test.mjs ustpul.unit.mjs swiss.unit.mjs akextra.unit.mjs o3mini.unit.mjs shoh.unit.mjs jonli.unit.mjs zanjir.unit.mjs xato.unit.mjs qoida.unit.mjs mini.unit.mjs; do run "$t" node "test/$t"; done
+for t in payme_router.test.mjs ustpul.unit.mjs swiss.unit.mjs akextra.unit.mjs o3mini.unit.mjs shoh.unit.mjs jonli.unit.mjs zanjir.unit.mjs xato.unit.mjs qoida.unit.mjs mini.unit.mjs sozfiltr.unit.mjs; do run "$t" node "test/$t"; done
 run kb.unit.mjs node --import ./test/_cfstub.mjs test/kb.unit.mjs
 run kanalpost.unit.mjs node test/kanalpost.unit.mjs   # Q35 (12.12): kanal postlari
 run eslatma.unit.mjs node --import ./test/_cfstub.mjs test/eslatma.unit.mjs   # S53 (13.12): vazifa muddati eslatmasi
@@ -24,6 +24,7 @@ run sertplus.unit.mjs node --import ./test/_cfstub.mjs test/sertplus.unit.mjs   
 run dars.unit.mjs node --import ./test/_cfstub.mjs test/dars.unit.mjs   # 14.11: Ustoz studiyasi — ssenariy tozalash, sinf xonasi, signallar
 run darsulash.unit.mjs node --import ./test/_cfstub.mjs test/darsulash.unit.mjs   # 15.12: darsni ulashish va nusxalash
 run seminar.unit.mjs node --import ./test/_cfstub.mjs test/seminar.unit.mjs   # 15.12: bitta PIN seminar — jami natija, ovozlar, sinf Wi-Fi, doska o'yini savollari
+run mexanika.unit.mjs node --import ./test/_cfstub.mjs test/mexanika.unit.mjs   # 16.12: sur'at, jamoalar, ball tarkibi, kuchaytirgich, ism va laqab
 run taqdim.unit.mjs node --import ./test/_cfstub.mjs test/taqdim.unit.mjs   # 15.11: interaktiv taqdimot va yangi javob turlari
 run musiqa.unit.mjs node --import ./test/_cfstub.mjs test/musiqa.unit.mjs   # 15.12: admin yuklagan qo'shiqlar (jonli doska)
 run jamoa.unit.mjs node --import ./test/_cfstub.mjs test/jamoa.unit.mjs
