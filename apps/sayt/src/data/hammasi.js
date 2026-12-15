@@ -7,6 +7,7 @@ export const KATALOG = [
       ['Sinov imtihoni', '/sertifikat/sinov', 'vazifa'],
       ['Xatolar ustida ishlash', '/sertifikat/aqlli', 'xato'],
       ['Qonunlar bo‘yicha testlar', '/sertifikat/qonunlar', 'tarozi'],
+      ['Diagnostika', '/oyinlar/diagnostika', 'grafik'],
       ['Natijalarim', '/kabinet/natijalar?t=sertifikat', 'grafik'],
     ],
   },
@@ -18,6 +19,10 @@ export const KATALOG = [
       ['Konstitutsiyaviy huquq', '/fanlar/kh', 'fanlar'],
       ['Fuqarolik huquqi', '/fanlar/fh', 'fanlar'],
       ['Dosye', '/dosye', 'vazifa'],
+      ['Blits', '/oyinlar/blits', 'olov'],
+      ['Xatolar ustida ishlash', '/oyinlar/aqlli', 'ai'],
+      ['Kazuslar', '/oyinlar/kazus', 'tarozi'],
+      ['Kartochkalar', '/oyinlar/kartochka', 'fanlar'],
     ],
   },
   {
@@ -42,12 +47,7 @@ export const KATALOG = [
     L: [
       ['Sinf bilan jonli o‘yinlar', '/oyinlar#o-sinf', 'oyinlar'],
       ['Yakka o‘yinlar', '/oyinlar#o-yakka', 'oyinlar'],
-      ['Blits', '/oyinlar/blits', 'olov'],
       ['Duel', '/oyinlar/duel', 'odamlar'],
-      ['Xatolar ustida ishlash', '/oyinlar/aqlli', 'ai'],
-      ['Kazuslar', '/oyinlar/kazus', 'tarozi'],
-      ['Kartochkalar', '/oyinlar/kartochka', 'fanlar'],
-      ['Diagnostika', '/oyinlar/diagnostika', 'grafik'],
     ],
   },
   {
