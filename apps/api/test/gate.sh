@@ -23,6 +23,7 @@ run bazajavob.unit.mjs node --import ./test/_cfstub.mjs test/bazajavob.unit.mjs 
 run sertplus.unit.mjs node --import ./test/_cfstub.mjs test/sertplus.unit.mjs   # 01.12 (DOY-0041): kun savoli, seriya, variant xatolari
 run dars.unit.mjs node --import ./test/_cfstub.mjs test/dars.unit.mjs   # 14.11: Ustoz studiyasi — ssenariy tozalash, sinf xonasi, signallar
 run darsulash.unit.mjs node --import ./test/_cfstub.mjs test/darsulash.unit.mjs   # 15.12: darsni ulashish va nusxalash
+run toplam.unit.mjs node --import ./test/_cfstub.mjs test/toplam.unit.mjs   # 16.12: savollar to'plami — egalik, tekshiruv, nusxa, jonli xona
 run seminar.unit.mjs node --import ./test/_cfstub.mjs test/seminar.unit.mjs   # 15.12: bitta PIN seminar — jami natija, ovozlar, sinf Wi-Fi, doska o'yini savollari
 run aisavol.unit.mjs node --import ./test/_cfstub.mjs test/aisavol.unit.mjs   # 16.12: AI savol — oylik bepul limit, lex.uz moddasi, SSRF
 run kutubxona.unit.mjs node --import ./test/_cfstub.mjs test/kutubxona.unit.mjs   # 16.12: ochiq kutubxona va talabalar savoli

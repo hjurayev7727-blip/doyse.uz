@@ -15,6 +15,7 @@ import { OZ_K, oyinTanlovi, sinovda } from '../core/darsQurish.js';
 import { QOLIPLAR } from '../data/fan-rang.js';
 import { mavzuTanlov, mavzuSavollari } from './mavzu-select.js';
 import { darsUlash } from './darsmuharrir.js';
+import { belgilar, toplamlarim } from './toplam.js';
 
 const TURLAR = [
   { id: 'dars', nom: 'Dars', tavsif: '3 qadam: mavzu, savollar, o‘yin uslubi', rasm: '/rasm/oyin/byuro.webp' },
@@ -104,9 +105,9 @@ function yaratish(F, tanlangan, format, fanId) {
     { 'aria-label': 'Nima yaratamiz' },
     ...TURLAR.map(t => h('a.st-tanla__k', { href: '/studiya?tur=' + t.id }, h('img', { src: t.rasm, alt: '', loading: 'lazy', width: 320, height: 180 }), h('strong', t.nom), h('small', t.tavsif))),
   );
-  // 15.12 (Sultan): avval «Yangi dars», keyin darslarim, keyin turlar va qoliplar
+  // 16.12: eng ustida to'plamlarim va bitta «Yaratish» yo'li, keyin darslarim, turlar (shu yerda «Dars») va qoliplar
   return [
-    h('a.st-yangi', { href: '/studiya?tur=dars#st-gen' }, h('span.st-yangi__ik', ikon('plus', { o: 28 })), h('span', h('strong', 'Yangi dars'), h('small', '3 qadam: mavzu, savollar, o‘yin')), ikon('ong', { o: 22 })),
+    toplamlarim(),
     kirganmi() && oxirgiDarslar(),
     h('section#st-tur', sekSarlavha('Nima yaratamiz?', { id: 'st-tur-n' }), tanlov),
     qoliplar(),
@@ -226,7 +227,7 @@ function yangiDars(F, format, fanId) {
   const oyinlar = h(
     'div.g-format',
     { 'aria-label': 'O‘yin uslubi', onchange: () => korish() },
-    ...oyinTanlovi().map(([k, nom], i) => h('label.g-variant.g-variant--rasm', h('input', { type: 'checkbox', name: 'oyin', value: k, checked: !i }), h('img', { src: '/rasm/oyin/' + k + '.webp', alt: '', loading: 'lazy', width: 320, height: 180 }), h('span', h('strong', nom), sinovda(k) ? h('span.belgi', 'Sinovda') : null))),
+    ...oyinTanlovi().map(([k, nom], i) => h('label.g-variant.g-variant--rasm', h('input', { type: 'checkbox', name: 'oyin', value: k, checked: !i }), h('img', { src: '/rasm/oyin/' + k + '.webp', alt: '', loading: 'lazy', width: 320, height: 180 }), h('span', h('strong', nom), belgilar('sc:' + k, k === 'quiz' ? 10 : 8), sinovda(k) ? h('span.belgi', 'Sinovda') : null))),
   );
   // 15.12: doskada qanday ko'rinishi — mavzu, birinchi savol va tanlangan o'yin darhol yangilanadi
   const doska = h('div.st-doska', { 'aria-label': 'Doskada ko‘rinishi' });

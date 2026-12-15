@@ -51,6 +51,7 @@ import { PUBLIC_SINF, ADMIN_SINF } from './sinf.mjs';
 import { PUBLIC_DARS } from './dars.mjs';
 import { PUBLIC_KUTUBXONA } from './kutubxona.mjs'; // 16.12: ochiq kutubxona
 import { PUBLIC_TALABASAVOL } from './talabasavol.mjs'; // 16.12: talabalar savoli
+import { PUBLIC_TOPLAM } from './toplam.mjs';
 import { PUBLIC_TAQDIM, tqUp, tqGet } from './taqdim.mjs'; // 15.11: interaktiv taqdimot va yangi javob turlari
 import { PUBLIC_YENGIL } from './yengil.mjs'; // 15.11: yengilliklar va video savollar   // 14.11 24-poll: Ustoz studiyasi — dars ssenariylari
 import { PUBLIC_DOSYE } from './dosye.mjs'; // 14.11: Talaba «Dosye stoli» — ustoz darsi talaba tomonidan
@@ -115,6 +116,7 @@ const PUBLIC = {
   ...PUBLIC_ARIZA,
   ...PUBLIC_SINF,
   ...PUBLIC_DARS,
+  ...PUBLIC_TOPLAM,
   ...PUBLIC_TAQDIM,
   ...PUBLIC_KUTUBXONA,
   ...PUBLIC_TALABASAVOL,

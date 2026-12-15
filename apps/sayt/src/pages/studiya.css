@@ -457,3 +457,16 @@ a.st-tanla__k:hover { border-color: var(--sariq); text-decoration: none; }
 .st-doska__v span:nth-child(3) { background: var(--dt-j2); }
 .st-doska__v span:nth-child(4) { background: var(--dt-j3); }
 @media (max-width: 1023px) { .st-usta { grid-template-columns: minmax(0, 1fr); } .st-korish { position: static; max-width: 480px; } }
+
+/* 16.12: to'plamlarim va o'yin kartasidagi 3 belgi */
+.st-yangi + .dm-royxat:not(:empty) { margin-top: var(--s3); }
+.oy-belgi { display: flex !important; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.oy-belgi > span { display: inline-flex; align-items: center; gap: 4px; padding: 3px 7px; border-radius: 999px; background: var(--yuza-2); color: var(--matn-2); font-size: 12px; font-weight: 600; line-height: 1.2; white-space: nowrap; }
+.g-variant:has(input:checked) .oy-belgi > span { background: var(--yuza); }
+.oy-kartalar { grid-template-columns: repeat(auto-fill, minmax(min(100%, 190px), 1fr)); }
+.tp-oyin img { width: 32px; height: 18px; border-radius: 4px; object-fit: cover; }
+.sm-oyna.oy-dialog { width: min(96vw, 900px); max-height: 88dvh; }
+.sm-oyna.oy-dialog[open] { grid-template-rows: auto minmax(0, 1fr); }
+.oy-oyna { display: grid; gap: var(--s3); align-content: start; overflow-y: auto; min-height: 0; }
+.oy-oyna h3 { margin: 0; font-size: 16px; }
+@media (max-width: 599px) { .oy-kartalar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); } .oy-kartalar .g-variant--rasm { padding: 8px; } }
