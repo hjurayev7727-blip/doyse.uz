@@ -344,7 +344,7 @@ function bayram(foiz, rejim) {
   const yulduz = foiz >= 90 ? 3 : foiz >= 70 ? 2 : foiz >= 40 ? 1 : 0;
   const kq =
     rejim === 'bugun'
-      ? { nom: 'Darslik darsi', izoh: 'Bugungi yo‘lning keyingi bekati', url: '/sertifikat/darsliklar' }
+      ? { nom: 'Darslik darsi', izoh: 'Bugungi yo‘lning keyingi bekati', url: '/sertifikat' }
       : foiz >= 80
         ? { nom: 'Sinov imtihoni', izoh: 'Tayyorligingizni to‘liq variantda tekshiring', url: '/sertifikat/sinov' }
           : { nom: 'Kunlik test', izoh: 'Har kuni 10 savol — seriyani uzmang', url: '/sertifikat/kunlik' };

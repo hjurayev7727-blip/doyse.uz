@@ -10,7 +10,7 @@ import { statistika, imtihongacha, sertUy, songgilar } from '../core/malumot.js'
 import { ikon } from '../ui/ikon.js';
 import { BOLIMLAR } from '../ui/nav.js';
 import { rasmKartalar, sekSarlavha, ommabopQator, progress } from '../ui/komponent.js';
-import { fanKarta } from './fanlar.js';
+import { fanKarta, muqova } from './fanlar.js';
 import { IMTIHON, bkKarta, imtihonKartalar } from '../ui/imtihon-karta.js';
 import { kitobMuqovalar } from '../ui/kitoblar.js';
 import { duelChaqir } from '../ui/odamtanla.js';
@@ -32,10 +32,38 @@ export default async function bosh() {
   const F = new Map((st.fans || []).map(f => [f.id, f]));
   const fanlarim = (S.fanlarim || []).map(m => F.get(m.fan)).filter(Boolean);
 
+  const kartalar = kirgan
+    ? [
+        { nom: 'Bugungi vazifa', url: '/sertifikat/kunlik', rasm: R('quiz') },
+        { nom: 'Sinov imtihoni', url: '/sertifikat/sinov', rasm: '/rasm/muqova/b-aplus.webp' },
+        ...fanlarim.slice(0, 2).map(f => ({ nom: f.n, url: '/fanlar/' + f.id, rasm: muqova(f.id) })),
+        { nom: 'Sud zali', url: '/oyinlar/court', rasm: R('court') },
+        { nom: 'Poyga', url: '/oyinlar/race', rasm: R('race') },
+        { nom: 'Millioner', url: '/oyinlar/mill', rasm: R('mill') },
+        { nom: 'Konstitutsiya', url: '/fanlar/kh', rasm: muqova('kh') },
+        { nom: 'Yashirin dalil', url: '/oyinlar/dalil', rasm: R('dalil') },
+        { nom: 'AI yurist kursi', url: '/kurslar/ai-yurist', rasm: '/rasm/muqova/k-ai-yurist.webp' },
+        { nom: 'Oltin qidiruv', url: '/oyinlar/gold', rasm: R('gold') },
+      ]
+    : [
+        { nom: 'Milliy sertifikat', url: '/sertifikat', rasm: '/rasm/muqova/b-aplus.webp' },
+        { nom: `${fanSoni} ta fan`, url: '/fanlar', rasm: muqova('jh') },
+        { nom: 'Kunlik test', url: '/sertifikat/kunlik', rasm: R('quiz') },
+        { nom: 'Sud zali', url: '/oyinlar/court', rasm: R('court') },
+        { nom: 'Konstitutsiya', url: '/fanlar/kh', rasm: muqova('kh') },
+        { nom: 'Poyga', url: '/oyinlar/race', rasm: R('race') },
+        { nom: 'AI yurist kursi', url: '/kurslar/ai-yurist', rasm: '/rasm/muqova/k-ai-yurist.webp' },
+        { nom: 'Millioner', url: '/oyinlar/mill', rasm: R('mill') },
+        { nom: 'Yashirin dalil', url: '/oyinlar/dalil', rasm: R('dalil') },
+        { nom: 'Oltin qidiruv', url: '/oyinlar/gold', rasm: R('gold') },
+      ];
+
   // 12.12 (Sultan: «bloklar qoladi, takrorlar o'chadi»): har havola bosh sahifada bir marta — tepadagi kartalarda bor narsa
   // Ommabopda, Ommabopdagisi Bo'limlar misollarida qaytmaydi (Kunlik test avval 4, Sinov 3 marta chiqardi).
   const korildi = new Set([...IMTIHON, ...(kirgan ? YOL : [])].map(x => x.url));
   const yangi = x => !korildi.has(x.url) && korildi.add(x.url);
+  const kartalarT = kartalar.filter(yangi);
+  kartalar.splice(0, kartalar.length, ...kartalarT);
   const ommabop = OMMABOP.filter(yangi);
   // o'z fanlari, qolgani — ochiq fanlardan to'ldiriladi (4 tagacha)
   const tortta = [...new Set([...fanlarim, ...['jh', 'kh', 'fh', 'dhn'].map(id => F.get(id)), ...F.values()])].filter(f => f && f.st !== 'soon').slice(0, 4);
@@ -58,6 +86,8 @@ export default async function bosh() {
         h('div.uy-tez', S.seriya > 0 && h('a.uy-seriya', { href: '/kabinet/natijalar', 'aria-label': 'Seriya: ' + S.seriya + ' kun' }, '🔥 ' + son(S.seriya) + ' kun'), qidir()),
       kirgan ? (kun != null ? h('a.uy-hero__vid', { href: '/sertifikat' }, h('span', 'Imtihongacha'), h('strong', son(kun) + ' kun')) : null) : demo(kun),
     ),
+    h('div.uy-hero__kartalar', rasmKartalar(kartalar, { nom: 'Tezkor kirish' })),
+    h('div.uy-hero__kichik', rasmKartalar(kartalar.slice(0, 8), { kichik: true, nom: 'Tezkor kirish' })),
   );
 
   return {
@@ -286,7 +316,7 @@ function faollikLenta() {
 /** Q15 (12.12): bugungi o'quv yo'li — 5 bekat; bajarilgani ✓, keyingisi sariq va «Boshlash» tugmali. */
 const YOL = [
   { id: 'kun', nom: 'Kunlik test', url: '/sertifikat/kunlik', ikonka: 'tasdiq', izoh: '10 ta yangi savol' },
-  { id: 'darslik', nom: 'Darslik darsi', url: '/sertifikat/darsliklar', ikonka: 'maqola', izoh: 'bitta dars va mini-test' },
+  { id: 'darslik', nom: 'Darslik darsi', url: '/sertifikat', ikonka: 'maqola', izoh: 'bitta dars va mini-test' },
   { id: 'qonun', nom: 'Qonun testi', url: '/sertifikat/qonunlar', ikonka: 'tarozi', izoh: 'bitta qonun bo‘yicha' },
   { id: 'xato', nom: 'Xatolar ustida', url: '/sertifikat/aqlli', ikonka: 'xato', izoh: 'zaif joylarni mustahkamlang' },
   { id: 'sinov', nom: 'Sinov imtihoni', url: '/sertifikat/sinov', ikonka: 'vazifa', izoh: 'tayyorligingizni tekshiring' },

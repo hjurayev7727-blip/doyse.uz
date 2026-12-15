@@ -7,7 +7,7 @@ export const QISQA = {
   '/kunlik': '/sertifikat/kunlik',
   '/xatolar': '/sertifikat/aqlli',
   '/qonunlar': '/sertifikat/qonunlar',
-  '/mavzular': '/sertifikat/darsliklar',
+  '/mavzular': '/sertifikat',
 };
 const TESKARI = Object.fromEntries(Object.entries(QISQA).map(([q, y]) => [y, q]));
 
