@@ -3,7 +3,17 @@
 export const PU = ['ff', 'x2', 'sh']; // 50/50, ikki karra ball, ikkinchi imkon
 export const NARX = 15,
   SERIYA = 3; // coin narxi; ketma-ket shuncha to'g'ri javob — sovg'a
-export const right = (Q, a) => (Q.w ? a === 1 : a === Q.c);
+// N6 (14.12): yangi turlar — slayder (yaqinlik), tartiblash (1/0), so'rovnoma va so'z buluti (javob berilgani — xato emas)
+export const right = (Q, a) =>
+  Q.w
+    ? a === 1
+    : Q.tur === 'sl'
+      ? a != null && Math.abs(a.v - Q.v) <= Q.tol
+      : Q.tur === 'tr'
+        ? a === 1
+        : Q.tur === 'so' || Q.tur === 'bu'
+          ? a != null
+          : a === Q.c;
 export const fresh = () => ({ pu: { ff: 1, x2: 0, sh: 0 }, st: 0 }); // boshlang'ich: bitta 50/50 — tugma nima qilishini ko'rsatadi
 
 // [to'g'ri, xato]: ochilgan savollar bo'yicha; javobsiz qolgan savol — xato, hozir ochiq turgan javobsiz savol sanalmaydi
@@ -85,6 +95,14 @@ export function report(R, P) {
 export const mistakes = (R, p) =>
   R.qs
     .slice(0, R.i + 1)
-    .filter((Q, i) => !right(Q, p.a?.[i]))
+    .filter((Q, i) => Q.tur !== 'so' && Q.tur !== 'bu' && !right(Q, p.a?.[i]))
     .slice(0, 20)
-    .map(Q => (Q.w ? { q: Q.q, w: Q.w } : { q: Q.q, o: Q.o, c: Q.c, e: Q.e || '' }));
+    .map(Q =>
+      Q.w
+        ? { q: Q.q, w: Q.w }
+        : Q.tur === 'sl'
+          ? { q: Q.q, w: String(Q.v) }
+          : Q.tur === 'tr'
+            ? { q: Q.q, w: Q.o.join(' → ') }
+            : { q: Q.q, o: Q.o, c: Q.c, e: Q.e || '' },
+    );

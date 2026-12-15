@@ -8,6 +8,8 @@ import './styles/asos.css';
 import './styles/qobiq.css';
 import './styles/komponent.css';
 import './styles/harakat.css';
+import './styles/bayram.css';
+import { bayramYukla } from './core/bayram.js';
 import { harakatlar } from './core/harakat.js';
 import { tekshiruvUrnat } from './core/tekshiruv.js';
 
@@ -86,6 +88,7 @@ yol('/notes/:set?', () => import('./pages/notes.js'));
 yol('/dosye/:id?/:bolim?', () => import('./pages/dosye.js'));
 yol('/chat/:room?', () => import('./pages/chat.js'));
 yol('/hammasi', () => import('./pages/hammasi.js'));
+yol('/bayram', () => import('./pages/bayram.js')); // Y17 (15.12): Yangi yil marafoni
 const qayt = url => () => Promise.resolve({ default: c => (bor(typeof url === 'function' ? url(c) : url, { almashtir: true }), { node: h('div') }) });
 yol('/profil/:bolim?', qayt(c => (c.p.bolim ? '/kabinet/natijalar?t=' + c.p.bolim : '/kabinet')));
 yol('/kabinet/:bolim?', () => import('./pages/kabinet.js'));
@@ -197,6 +200,7 @@ async function ishga() {
   if (tema === 'kun' || tema === 'tun') document.documentElement.dataset.tema = tema;
   await tgBoshlash();
   asosiy = qobiqYasash(document.getElementById('app'));
+  bayramYukla(); // Y1-Y2 (15.12): Yangi yil mavsumi — butun sayt va mini app
   harakatlar(asosiy);
   tekshiruvUrnat();
   yozuvBoshla();

@@ -450,8 +450,8 @@ async function qrOyna(men) {
 
 const RX = ['❤️', '😂', '😮', '🔥', '👏', '👍'];
 const STK = { salom: '/rasm/stiker/salom.webp', yozadi: '/rasm/stiker/yozadi.webp', olov: '/rasm/stiker/olov.webp', zor: '/rasm/stiker/zor.webp' };
-const NC = { nc_qizil: '#d92d20', nc_kok: '#1f4fb8', nc_tilla: '#b88400' };
-const UN = { un_tergovchi: 'Tergovchi', un_advokat: 'Advokat', un_prokuror: 'Prokuror', un_sudya: 'Sudya', un_raisi: 'Sud raisi' };
+const NC = { nc_qizil: '#d92d20', nc_kok: '#1f4fb8', nc_tilla: '#b88400', nc_qor: '#2b8fd6' };
+const UN = { un_tergovchi: 'Tergovchi', un_advokat: 'Advokat', un_prokuror: 'Prokuror', un_sudya: 'Sudya', un_raisi: 'Sud raisi', un_qorbobo: 'Qorbobo' };
 const kunK = t => new Date(t).toDateString();
 const ERR2 = { ...ERR, coins: 'Coin yetarli emas (1 coin)', own: 'Faqat o‘z xabaringizni o‘chira olasiz', item: 'Xabar topilmadi', link: 'Havola va telefon raqam yuborib bo‘lmaydi', word: 'Odobsiz so‘z — xabar yuborilmadi', bad: 'Fayl qabul qilinmadi' };
 

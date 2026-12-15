@@ -10,6 +10,7 @@ const PORT = Number(process.env.PORT || 8787);
 const { FAN_DEF } = await import('../../api/src/fan.mjs');
 const { oyinList, oyinGet, topics } = await import('../../api/src/sayt.mjs');
 const OYINLAR = oyinList();
+const JH = await import('./jonli-haqiqiy.mjs');
 const DARSLAR = [
   { id: 'namuna01', nm: 'Zaruriy mudofaa', set: 'jh-m03', fanN: 'Jinoyat huquqi', tags: ['3-guruh'], ts: Date.now() - 864e5, sg: [
     { t: 'sorov', name: 'Isitish', n: 3 }, { t: 'zanjir', name: 'Viktorina', n: 10, k: 'quiz' }, { t: 'kazus', name: 'Kazus muhokamasi', n: 12, txt: 'A. kechasi uyiga bostirib kirgan B.ga pichoq bilan hujum qildi. B. o‘zini himoya qilib, A.ga og‘ir tan jarohati yetkazdi.\nSavol: B.ning harakati zaruriy mudofaa chegarasidami?' },
@@ -159,7 +160,7 @@ const POST = {
   'web.ak.prog': () => ({ ok: 1, p: { 'ai-yurist': { m1d1: 90, m1d2: 80 } }, f: {}, c: {}, r: [] }),
   'web.fans': () => (ROL === 'mehmon' ? { err: 'auth' } : { ok: 1, name: 'Sardor Aliyev', prem: 1, my: [{ fan: 'jh' }, { fan: 'fh' }], last: 'jh', staff: ROL === 'ustoz' }),
   'web.use': () => ({ ok: 1, stok: 'S' }),
-  'web.who': () => ({ ok: 1, name: 'Sardor Aliyev', creator: ROL === 'ustoz', staff: false, admin: false, groups: [{ id: 'g1', n: 'A+ 3-guruh' }] }),
+  'web.who': () => ({ ok: 1, name: 'Sardor Aliyev', creator: ROL === 'ustoz' || ROL === 'admin', staff: false, admin: ROL === 'admin', groups: [{ id: 'g1', n: 'A+ 3-guruh' }] }),
   'v33.home': () => ({ ok: 1, xp: 4820, coins: 315, streak: { streak: 12, today: 8 }, dt: { n: 20, answered: 8 }, shop: SHOP, fr: 'fr_oltin', own: ['nc_kok', 'fr_oltin'], lk: { fr: 'fr_oltin' } }),
   'me.stats': () => ({ ok: 1, place: 87, gplace: 2, total: 1840, correct: 1422, best: 21, wk: 640, rank: { name: 'Kumush', next: { name: 'Oltin', at: 6000 } }, badges: [{ b: 'f', name: 'Birinchi qadam' }] }),
   // 12.12: Notes / GIPER / qonun o'yini (namunaviy — haqiqiy matn R2 va D1 da)
@@ -212,10 +213,18 @@ const POST = {
   'web.kz.baho': () => ({ ok: 1, jami: 72, umumiy: 'Masala to‘g‘ri qo‘yilgan, qoida aniq. Qo‘llashda ikkinchi zarbani alohida tahlil qiling.', parts: [{ k: 'masala', ball: 22, izoh: 'Aniq.' }, { k: 'qoida', ball: 20, izoh: 'JK 37-modda to‘g‘ri.' }, { k: 'qollash', ball: 14, izoh: 'Ikkinchi zarba tahlili yetarli emas.' }, { k: 'xulosa', ball: 16, izoh: 'Malaka to‘g‘ri, asos qisqa.' }] }),
   'contest.get': () => ({ ok: 1, cid: 'C1', st: 'open', open: Date.now() - 3600e3, close: Date.now() + 7200e3, now: Date.now(), n: 22, min: 16, fmt: 'aralash', nfmt: 'klassik', my: null, t0: Date.now(), qs: [{ k: 'mc', q: 'Jinoiy javobgarlik qaysi yoshdan boshlanadi (umumiy qoida)?', o: ['16 yosh', '14 yosh', '18 yosh', '13 yosh'] }, { k: 'ts', ttl: 'Jinoyat turlari', q: 'Qasddan odam o‘ldirish', o: ['Ijtimoiy xavfi katta bo‘lmagan', 'Og‘ir', 'O‘ta og‘ir', 'Unchalik og‘ir bo‘lmagan'] }, { k: 'jf', ttl: 'Modda va mazmun', L: ['JK 37', 'JK 38', 'JK 97', 'JK 104'], R: ['Qasddan odam o‘ldirish', 'Zaruriy mudofaa', 'Badanga og‘ir shikast', 'Oxirgi zarurat'] }] }),
   'contest.submit': () => ({ ok: 1, score: 2.5, n: 4, ms: 312000, ex: 0 }),
+  // L7: doska sinovi uchun o'yinchilar
+  ...((globalThis.ISMLAR = ['Jasur T.', 'Malika R.', 'Sardor', 'Bekzod', 'Dilnoza A.', 'Aziz', 'Madina', 'Shahzod', 'Nilufar', 'Otabek', 'Kamola', 'Javohir', 'Sevara', 'Bobur', 'Zarina', 'Umid', 'Feruza', 'Doniyor', 'Laylo', 'Ulug‘bek']), {}),
   'web.live.new': b => ({ ok: 1, code: b.chain ? '222222' : '482913' }),
   'live.join': () => ({ ok: 1, pid: 'p1', title: 'Zaruriy mudofaa' }),
   'live.state': b => {
-    if (b.code === '000000') return { ok: 1, title: 'Zaruriy mudofaa', ph: 'lobby', i: 0, n: 10, board: [] };
+    if (b.code === '000000') { globalThis.LB ||= Date.now(); const k = Math.min(ISMLAR.length, Math.floor((Date.now() - LB) / 700)); return { ok: 1, title: 'Zaruriy mudofaa', ph: 'lobby', i: 0, n: 10, board: ISMLAR.slice(0, k).map(n => ({ n, s: 0, ok: 0, no: 0 })) }; }
+    if (/^90\d{4}$/.test(b.code)) { const K = ['quiz', 'juft', 'xot', 'tas', 'ana', 'mill', 'mole', 'bal', 'plane', 'maze', 'hang', 'ord', 'norma', 'gold', 'race', 'byuro', 'tower', 'fish', 'court', 'surv', 'yol', 'dalil', 'kodeks'][+b.code.slice(4) % 23]; return { ok: 1, title: 'Zaruriy mudofaa', mode: 'chain', ph: 'play', st: 0, chain: [{ k: K, n: 8 }], board: ISMLAR.slice(0, 9).map((n, j) => ({ n, s: 900 - j * 90, h: 8 - (j % 8), so: Math.max(0, 7 - j), d: j === 0 ? 1 : 0 })) }; }
+    if (b.code === '666666') return { ok: 1, title: 'Zaruriy mudofaa', mode: 'chain', ph: 'gap', st: 0, left: 12000, chain: [{ k: 'race', n: 8 }, { k: 'fish', n: 6 }], board: ISMLAR.slice(0, 12).map((n, j) => ({ n, s: 1200 - j * 70 })) };
+    if (b.code === '777777') return { ok: 1, title: 'Jamoa o‘yini', mode: 'chain', teams: 3, ph: 'play', st: 0, chain: [{ k: 'tower', n: 8 }], board: ISMLAR.slice(0, 12).map((n, j) => ({ n, t: j % 3, s: 900 - j * 50, h: 6 - (j % 4), so: 5 - (j % 4) })) };
+    if (b.code === '888888') { globalThis.L8 ||= Date.now(); const t = Math.floor((Date.now() - L8) / 2500); const rev = t % 2 === 1; const i = Math.floor(t / 2); return { ok: 1, title: 'Aralash: 5 mavzu', sc: 'gold', ph: rev ? 'rev' : 'q', i, n: 40, ends: Date.now() + 15000, q: { q: 'Zaruriy mudofaa qaysi moddada?', o: ['JK 37', 'JK 38', 'JK 39', 'JK 40'], ...(rev ? { c: 0, e: 'JK 37-modda.' } : {}) }, ...(rev ? { dist: [9, 2, 1, 0] } : {}), board: ISMLAR.slice(0, 12).map((n, j) => { const ok = Math.max(0, i + (rev ? 1 : 0) - (j % 4 === 3 ? Math.ceil(i / 2) : 0)); const no = i + (rev ? 1 : 0) - ok; return { n, s: ok * (900 - j * 40), ok, no }; }).sort((a, c) => c.s - a.s) }; }
+    if (b.code === '444444') return { ok: 1, title: 'Aralash: 5 mavzu', sc: 'akvarium', ph: 'rev', i: 10, n: 40, q: { q: 'Darslikka ko‘ra o‘g‘rilik tajovuzi qachondan boshlanadi?', o: ['Shaxs o‘zga mulkni egallagan paytdan', 'Mulk sotilganda', 'Mulk yashirilganda', 'Jinoyat fosh bo‘lganda'], c: 0, e: 'O‘g‘rilik mulk egallangan paytdan tugallangan hisoblanadi.' }, dist: [12, 3, 4, 1], board: ISMLAR.map((n, j) => ({ n, s: 4000 - j * 130 + (j % 3) * 90, ok: 11, no: 0 })).sort((a, c) => c.s - a.s) };
+    if (b.code === '333333' || b.code === '555555') { globalThis.LQ ||= Date.now(); const k = Math.floor((Date.now() - LQ) / 600); return { ok: 1, title: 'Aralash: 5 mavzu', auto: 1, sc: b.code === '333333' ? 'poyga' : 'minora', ph: 'q', i: 10, n: 40, ends: LQ + 30000, q: { q: 'Darslikka ko‘ra o‘g‘rilik tajovuzi qachondan boshlanadi?', o: ['Shaxs o‘zga mulkni egallagan paytdan', 'Mulk sotilganda', 'Mulk yashirilganda', 'Jinoyat fosh bo‘lganda'] }, board: ISMLAR.map((n, j) => ({ n, s: 4000 - j * 130, ok: j < k ? 11 : 10, no: 0 })) }; }
     if (b.code === '222222') return { ok: 1, title: 'Zaruriy mudofaa — o‘yinli dars', mode: 'chain', ph: 'play', st: 1, chain: [{ k: 'quiz', n: 3 }, { k: 'race', n: 8 }, { k: 'court', n: 8 }], board: (() => { globalThis.ZV ||= Date.now(); const t = Math.floor((Date.now() - ZV) / 1500); return [['Jasur T.', 1, 0.9], ['Malika R.', 0.8, 0.7], ['Sardor', 0.6, 0.5], ['Bekzod', 0.45, 0.4]].map(([n, v, q]) => { const hh = Math.min(8, Math.floor(t * v)); const so = Math.round(hh * q); return { n, s: 300 + so * 110, ss: so * 110, h: hh, so, d: hh >= 8 ? 1 : 0 }; }).sort((a, c) => c.s - a.s); })() }; globalThis.LV ||= { t: Date.now() }; const e = (Date.now() - LV.t) / 1000; const ph = b.code === '111111' ? 'end' : e < 4 ? 'lobby' : 'q'; const board = [{ n: 'Siz', s: 640, ok: 1, no: 0 }, { n: 'Jasur T.', s: 820, ok: 1, no: 0 }, { n: 'Malika R.', s: 400, ok: 0, no: 1 }, { n: 'Bekzod', s: 300, ok: 0, no: 1 }]; return { ok: 1, title: 'Zaruriy mudofaa', ph, i: 0, n: 10, ends: LV.t + 24000, q: ph === 'lobby' ? null : { q: 'Zaruriy mudofaa qaysi moddada?', o: ['JK 37', 'JK 38', 'JK 39', 'JK 40'], ...(ph !== 'q' ? { c: 0, e: 'JK 37-modda.' } : {}) }, me: { s: 640, a: null, pu: { ff: 1, x2: 0, sh: 1 }, st: 1, narx: 15 }, board: board.sort((a, c) => c.s - a.s), ...(ph === 'end' ? { mine: [{ q: 'Zaruriy mudofaa qaysi moddada?', o: ['JK 37', 'JK 38'], c: 0, e: 'JK 37' }], rep: { n: 10, rows: [{ n: 'Malika R.', s: 400, f: 1, a: [] }], hard: [{ i: 3, q: 'Oxirgi zarurat chegarasi', p: 25 }] } } : {}) }; },
   'live.ans': () => ({ ok: 1 }),
   'live.pu': () => ({ ok: 1, cut: [2, 3] }),
@@ -294,12 +303,43 @@ const POST = {
   'web.ug.ai': j => (j.src === 'bank' ? { ok: 1, title: 'Bazadan test', items: [{ q: 'Zaruriy mudofaa qaysi moddada?', o: ['37', '38', '39', '40'], c: 0, e: 'JK 37' }, { q: 'Oxirgi zarurat qaysi moddada?', o: ['37', '38', '39', '40'], c: 1, e: '' }, { q: 'Aqli noraso shaxs?', o: ['17', '18', '19', '20'], c: 1, e: '' }], bank: 1 } : { err: 'off' }),
   'web.ug.del': () => ({ ok: 1 }),
   'web.dars.del': j => (DARSLAR.splice(DARSLAR.findIndex(x => x.id === j.id) >>> 0, 1), { ok: 1 }),
+  // Y17 (15.12): Yangi yil marafoni (namuna: 3 kun olingan, bugun 10/10 — olish mumkin)
+  'web.marafon': j => {
+    const kun = Array.from({ length: 17 }, (_, i) => `2026-12-${String(15 + i).padStart(2, '0')}`);
+    const MF = (globalThis.MF ||= new Set());
+    if (j.ol) MF.add('2026-12-15');
+    return { ok: 1, ochiq: 1, bugun: '2026-12-15', javob: 12, kerak: 10, kun: 20, nishon: 10, bonus: 200, nishonOldi: 0, kunlar: kun.map(d => ({ d, h: MF.has(d) ? 'oldi' : d === '2026-12-15' ? 'tayyor' : 'keyin' })), ...(j.ol ? { olindi: 20 } : {}) };
+  },
+  'web.bayram': j => ({ ok: 1, m: j.set || 'auto' }),
+  // 15.12: admin yuklagan qo'shiqlar (xotirada)
+  'web.musiqa': j => {
+    if (j.del) MUS.splice(MUS.findIndex(x => x.k === j.del) >>> 0, 1);
+    return { ok: 1, l: MUS.map(x => ({ k: x.k, n: x.n })) };
+  },
   'web.ai.ask': j => ({ ok: 1, answer: 'Namuna javob: ' + j.q, m: 'JK 14-modda', next: 'Jinoyat tarkibi elementlari qaysilar?', left: 9 }),
 };
 
+const MUS = [];
 createServer((q, s) => {
   const u = new URL(q.url, 'http://x');
   const yoz = o => (s.writeHead(200, { 'content-type': 'application/json' }), s.end(JSON.stringify(o)));
+  if (q.method === 'POST' && u.pathname === '/api/mus/up') {
+    const qism = [];
+    return q.on('data', c => qism.push(c)).on('end', () => {
+      const buf = Buffer.concat(qism);
+      const tur = buf.slice(0, 3).toString() === 'ID3' || (buf[0] === 0xff && (buf[1] & 0xe0) === 0xe0) ? 'mp3' : buf.slice(4, 8).toString() === 'ftyp' ? 'm4a' : buf.slice(0, 4).toString() === 'OggS' ? 'ogg' : '';
+      if (!tur) return yoz({ err: 'type' });
+      const k = Math.random().toString(36).slice(2, 14).padEnd(12, 'a') + '.' + tur;
+      MUS.push({ k, n: decodeURIComponent(q.headers['x-nom'] || '') || 'Qo‘shiq', buf, ct: { mp3: 'audio/mpeg', m4a: 'audio/mp4', ogg: 'audio/ogg' }[tur] });
+      yoz({ ok: 1, k, l: MUS.map(x => ({ k: x.k, n: x.n })) });
+    });
+  }
+  if (q.method === 'GET' && u.pathname.startsWith('/api/mus/')) {
+    const m = MUS.find(x => x.k === u.pathname.slice(9));
+    if (!m) return (s.writeHead(404), s.end());
+    s.writeHead(200, { 'content-type': m.ct, 'content-length': m.buf.length });
+    return s.end(m.buf);
+  }
   if (q.method === 'GET') {
     const a = u.searchParams.get('action');
     if (a === 'stats') return yoz(stats);
@@ -307,6 +347,8 @@ createServer((q, s) => {
       { id: 3, url: 'https://t.me/huquq_juraev/3', matn: 'Duelga chaqiraman, kim tayyor? Bugun kechqurun', ts: Date.now() - 3600e3, rasm: '', duel: 'DUVBRC3C' },
       { id: 2, url: 'https://t.me/huquq_juraev/2', matn: 'Bosma nusxa tayyor! Bu safar ulgurib qoling. Qo‘llanma va Qonunchilik to‘plamini so‘rab yurganlarga xushxabar: kitoblarning bosma varianti chiqdi.', ts: Date.now() - 7200e3, rasm: '/rasm/kampus/imtihon.webp' },
       { id: 1, url: 'https://t.me/huquq_juraev/1', matn: 'Ertaga soat 20:00 da jonli dars bo‘ladi', ts: Date.now() - 86400e3, rasm: '/api/kr?u=yoq' } ] });
+    if (a === 'musiqa') return yoz({ ok: 1, l: MUS.map(x => ({ k: x.k, n: x.n })) });
+    if (a === 'bayram') return yoz({ ok: 1, m: process.env.BAYRAM || 'auto' }); // Y2 (15.12)
     if (a === 'oyinlar') return yoz({ ok: 1, list: OYINLAR });
     if (a === 'ak') {
       const kod = u.searchParams.get('kod');
@@ -327,6 +369,9 @@ createServer((q, s) => {
   q.on('data', c => (b += c)).on('end', () => {
     let j = {};
     try { j = JSON.parse(b || '{}'); } catch {}
+    // N/B-tur (14.12): jonli xona — haqiqiy server mantiqi (namunaviy kodlardan tashqari)
+    const MOCK = /^(000000|111111|222222|333333|444444|555555|666666|777777|888888|482913|90\d{4})$/;
+    if (JH.AMALLAR.has(j.a) && !(j.code && MOCK.test(String(j.code))) && !(j.a === 'web.live.new' && process.env.JONLI_SOXTA)) return JH.jonliAmal(j).then(yoz, e => (console.error(e), yoz({ err: 'x' })));
     const f = POST[j.a];
     yoz(f ? f(j) : { err: 'unknown' });
   });

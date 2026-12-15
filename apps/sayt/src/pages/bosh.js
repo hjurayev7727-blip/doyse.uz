@@ -13,6 +13,7 @@ import { rasmKartalar, sekSarlavha, ommabopQator, progress } from '../ui/kompone
 import { muqova } from './fanlar.js';
 import { kitobMuqovalar } from '../ui/kitoblar.js';
 import { duelChaqir } from '../ui/odamtanla.js';
+import { bayrammi, yangiYilgacha } from '../core/bayram.js';
 import './bosh.css';
 
 const R = id => `/rasm/oyin/${id}.webp`;
@@ -91,6 +92,7 @@ export default async function bosh() {
     node: h(
       'div.sahifa.uy',
       hero,
+      bayrammi() ? bayramBanner(kirgan) : null, // Y16 (15.12)
       h(
         'div.uy-asos',
         // Q28 (12.12): telefonda qidiruv shu yerda
@@ -120,6 +122,31 @@ export default async function bosh() {
     ),
   };
 }
+
+/** Y16/Y17 (15.12): Yangi yil banneri — 1-yanvargacha sanoq + marafon. Yanvarda (sanoq 0) — tabrik. */
+function bayramBanner(kirgan) {
+  const qism = (q, n) => h('span', h('strong', q), h('small', n));
+  const sanoq = h('div.bayram-sanoq', { 'aria-live': 'off' });
+  const yangila = () => {
+    const ms = yangiYilgacha();
+    if (!ms) return mount(sanoq, null);
+    const s = Math.floor(ms / 1000);
+    mount(sanoq, qism(String(Math.floor(s / 86400)), 'kun'), qism(String(Math.floor(s / 3600) % 24).padStart(2, '0'), 'soat'), qism(String(Math.floor(s / 60) % 60).padStart(2, '0'), 'daqiqa'), qism(String(s % 60).padStart(2, '0'), 'soniya'));
+  };
+  yangila();
+  setInterval(() => sanoq.isConnected && yangila(), 1000); // sahifa eslab qolinadi (ESDA) — qaytganda ham yuradi
+  const keldi = !yangiYilgacha();
+  return h(
+    'section.bayram-banner',
+    { 'aria-label': 'Yangi yil' },
+    h('div', h('h2', keldi ? 'Yangi yil muborak!' : 'Yangi yil yaqin!'), h('p', keldi ? 'Doyse jamoasi sizga omad va bilim tilaydi' : 'Har kuni 10 ta savol yeching — coin va bayram nishonini oling')),
+    sanoq,
+    h('a.btn', { href: kirgan ? '/bayram' : '/kirish' }, ikon('kubok', { o: 18 }), 'Yangi yil marafoni'),
+    h('img.bayram-banner__archa', { src: ARCHA, alt: '' }),
+  );
+}
+const ARCHA =
+  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 120'%3E%3Cpath d='M50 4 20 50h14L12 82h18L6 112h88L70 82h18L66 50h14z' fill='%23fff'/%3E%3C/svg%3E";
 
 /** Ommabop amallar (my.gov «Ommabop xizmatlar»): eng ko'p ishlatiladigan 6 ta. Foydalanish soni — server bersa ko'rsatiladi. */
 const OMMABOP = [
