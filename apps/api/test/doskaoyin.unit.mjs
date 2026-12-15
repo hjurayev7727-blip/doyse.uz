@@ -456,7 +456,7 @@ const uchdan = i => i % 3 > 0;
     // 20 savol tugagach ham o'yin to'xtamaydi
     await X.bos(matnli('Aylantirish'));
     if (n % 2) {
-      await X.bos(matnli('Og‘zaki'));
+      await X.bos(matnli('Bir talabaga'));
       const kim = X.s.dgs.k.x.kim;
       const b = X.O[kim] || 0;
       await X.ogzaki(1);
