@@ -134,7 +134,7 @@ export const PUBLIC_IJ = {
       if (ks.length > ONL_MAX)
         for (const k of ks.sort((a, c) => M[a].t - M[c].t).slice(0, ks.length - ONL_MAX)) delete M[k];
       return M;
-    });
+    }).catch(() => null); // 16.12: butun sinf birga kirsa bitta qatorga navbat tugaydi — «onlayn» belgisi keyingi pingda yoziladi, 500 emas
     if (h && LENTAGA.has(d) && (!old || old.d !== d))
       await kvUpdate(S, 'ij_lenta', [], L => {
         if (L.some(x => x.pk === w.pk && x.d === d && t - x.ts < 15 * 60e3)) return undefined;
