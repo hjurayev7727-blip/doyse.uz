@@ -16,8 +16,11 @@ import { songgiQosh } from '../core/malumot.js';
 import { tebranish } from '../core/tg.js';
 import { konfetti } from '../core/harakat.js';
 import { zaifGrafik, guruhla, tahlilQator } from '../ui/natija.js';
+import { DOYSE_MUALLIF, ishonch, muallif } from '../ui/ishonch.js';
 
 const sert = q => q.get('bank') === 'sert';
+/** Savol fani — «Xato topdingizmi?» xabarida ko'rinadi. */
+const savolFani = (rejim, q) => (rejim === 'qonun' || sert(q) ? 'Milliy sertifikat' : rejim === 'mavzu' ? (q.get('set') || '').split('-')[0] : (S.fanlarim || [])[0]?.fan || 'jh');
 export const REJIM = {
   bugun: { nom: 'Bugungi vazifa', izoh: 'Har kuni yangi savollar. Xatolar Xato kitobiga tushadi.', start: () => ['dt.get', {}] },
   blits: { nom: 'Blits', izoh: 'Har savolga cheklangan vaqt. Tez va aniq javob bering.', start: q => ['blitz.start', sert(q) ? { bank: 'sert' } : {}], blits: 1 },
@@ -217,6 +220,8 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
           // J21: qiyin savolni umumiy chatga — «Do'stdan so'rash»
           !tog && S.stok && tugma('Do‘stdan so‘rash', { tur: 'oq', kichik: true, ikonka: 'chat', onclick: () => import('./chat.js').then(m => m.yuborishOyna({ k: 'q', t: q.q, o: q.o || [] })) }),
         ),
+      // vaqtli rejimlarda (blits, sprint, duel) faqat muallif qatori: havola chalg'itadi — xabar natijadagi xatolar ro'yxatidan beriladi
+      R.blits || R.sprint ? muallif({ tuzgan: DOYSE_MUALLIF }) : ishonch({ tuzgan: DOYSE_MUALLIF, id: q.id, fan: savolFani(rejim, query), q: q.q }),
     );
     mount(
       pastki,
@@ -400,8 +405,9 @@ function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl, qs, res }) {
         h('h2.h3', 'Xatolar — ' + xato.length + ' ta'),
         h(
           'ol.imt-tahlil',
-          xato.map(x => tahlilQator({ n: x.n, q: x.q.q, ok: 0, siz: x.q.o?.[x.a], togri: x.q.o?.[x.q.c], izoh: x.q.e, modda: x.q.s })),
+          xato.map(x => tahlilQator({ n: x.n, q: x.q.q, ok: 0, siz: x.q.o?.[x.a], togri: x.q.o?.[x.q.c], izoh: x.q.e, modda: x.q.s, id: x.id, fan: savolFani(rejim, query) })),
         ),
+        muallif({ tuzgan: DOYSE_MUALLIF }),
       ),
   );
 }
