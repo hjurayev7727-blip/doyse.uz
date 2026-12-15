@@ -52,6 +52,7 @@ export function qobiqYasash(ildiz) {
         }, 180);
       },
     }),
+    h('kbd.qidir__kbd', { 'aria-hidden': 'true', title: 'Tezkor qidiruv' }, /Mac/.test(navigator.platform) ? '⌘K' : 'Ctrl K'),
   );
   const yuqori = h(
     'header.yuqori.shisha',
@@ -228,7 +229,7 @@ export function foydalanuvchi() {
     el.coin.hidden = true;
     el.chat.hidden = true;
     el.qongiroq.hidden = true;
-    return mount(el.foyd, h('a.btn.btn--sariq.yuqori__kirish', { href: '/kirish' }, 'Kirish'));
+    return mount(el.foyd, h('a.btn.btn--oq.yuqori__kirish', { href: '/kirish' }, 'Kirish')); // V18: sariq faqat sahifadagi asosiy tugmada
   }
   el.chat.hidden = false;
   el.qongiroq.hidden = true; // P33 (12.12): qo'ng'iroqcha yo'q — bildirishnomalar Chat ichida

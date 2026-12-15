@@ -9,7 +9,7 @@
   padding: 28px 22px 22px;
   text-align: center;
 }
-.aptan__logo { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 auto 16px; font-weight: 800; }
+.aptan__logo { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 auto 16px; font-weight: 700; }
 .aptan__logo span:first-child { width: 56px; height: 56px; border-radius: var(--r-sm); background: #111; color: var(--sariq); display: grid; place-items: center; font-size: 1.4rem; }
 .aptan__strelka { color: var(--matn-3); font-size: 1.3rem; }
 .aptan__d { height: 56px; padding: 0 16px; border-radius: var(--r-sm); background: var(--sariq); color: #111; display: grid; place-items: center; font-size: 1.2rem; }

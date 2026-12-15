@@ -80,7 +80,7 @@
 .vz-tor { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
 .vz-karta { display: grid; gap: 6px; padding: 14px; color: inherit; text-decoration: none; border-left: 4px solid var(--sariq, #ffd60a); }
 .vz-karta__bosh { display: flex; gap: 8px; justify-content: space-between; align-items: flex-start; }
-.vz-karta__muddat { font-size: 13px; font-weight: 600; }
+.vz-karta__muddat { font-size: 13px; font-weight: 700; }
 .vz-karta.yaqin { border-left-color: #e5484d; }
 .vz-karta.yaqin .vz-karta__muddat { color: #e5484d; }
 .dl-qator { display: flex; gap: 10px; align-items: center; }

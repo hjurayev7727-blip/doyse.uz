@@ -1,0 +1,126 @@
+/* 15.12 «tinch» dizayn (V7, V8, V18, V20): Linear/Notion kabi tinch.
+   V7 60-30-10: sariq FAQAT asosiy tugmada. Qolgan urg'ular — to'q (--kok) yoki kulrang (--yuza-2).
+   V8: kartalar — ko'proq joy, ramkasiz, yumshoq qatlamli soya.
+   Sahifa CSS lari keyin yuklanadi, shuning uchun har selektor oldida `html` (bir pog'ona kuchliroq). */
+
+:root {
+  --urg: var(--kok);       /* tanlangan holat, progress, qadam raqami */
+  --urg-och: var(--yuza-2); /* yengil fon: belgi, teg, ikon plitka */
+  --soya: 0 1px 2px rgba(16, 24, 40, 0.04), 0 8px 24px rgba(16, 24, 40, 0.06);
+  --soya-kotar: 0 2px 6px rgba(16, 24, 40, 0.05), 0 16px 40px rgba(16, 24, 40, 0.09);
+}
+
+/* ---------- V7: yengil sariq fonlar -> kulrang ---------- */
+html .belgi, html .chip--olov, html .kirish-kerak, html .xizmat__ikon, html .studiya-tur__ikon,
+html .qadam__rasm, html .tablar > .sirpan, html .tab.faol, html .coin, html .mavzu__raqam,
+html .qonun__n, html .dm-teg, html .ish-teg, html .kd-teg, html .ap-tartib__n, html .imt-n--belgi,
+html .chat-q.faol, html .uy-hero--oq .uy-hero__vid, html .uy-vid__nom em, html .coin-hero, html .coin-ik,
+html .poyga__sovrin, html .poyga__top li.men, html .aptan__band, html .imt-soat, html .kz-och,
+html .chat-coin, html .chat-yangi-tag, html .xab-tizim, html .xab-karta--coin, html .xab-rx button.men,
+html .yr-qadamlar .faol button, html .kart-karta--orqa {
+  background: var(--urg-och);
+}
+html .kd-teg { color: var(--matn-2); }
+html .xab-karta { background: var(--yuza-2); }
+
+/* ---------- V7: ikon plitkalar -> kulrang, ikon to'q ---------- */
+html .qator__ikon, html .omq__ikon, html .aptan__ik, html .dm-qator__ikon, html .poyga-banner__ik,
+html .kurs-karta > .belgi, html .uy-kanal__ustoz .chat-av, html .chat-av--u, html .htug__doira,
+html .coin__plus, html .xab__admin {
+  background: var(--yuza-2);
+  color: var(--matn);
+}
+html .coin__plus:hover { background: var(--chiziq); }
+
+/* ---------- V7: holat (progress, qadam, tanlangan) -> to'q ---------- */
+html .progress span, html .imt-progress i, html .qadamlar > .bitdi::before, html .dars-qadam li::before,
+html .qadam__n, html .hafta__kun--tayyor .hafta__nuqta, html .sert-dt__sinf, html .g-qadam legend span,
+html .yr-qadamlar .tayyor span, html .g-usta__q span, html .dm-raqam, html .uy-yol__ip li.joriy .uy-yol__nuqta,
+html .dars-hafta li.bugun, html .belgi--yangi, html .imt-seriya, html .coin-amal.faol span,
+html .tolov-usul__b[aria-checked='true'], html .qator.kalit input[role='switch']:checked,
+html .imt-v--tanlangan .imt-v__harf, html .g-dur .chip[aria-checked='true'], html .ish-filtr .chip[aria-checked='true'],
+html .band.faol, html .ef-rel--faol span, html .sert-grafik__bar.orta, html .uy-demo__play span, html .murojaat {
+  background: var(--urg);
+  border-color: var(--urg);
+  color: #fff;
+  box-shadow: none;
+}
+html .qadamlar > *:not(:last-child)::after {
+  background: linear-gradient(var(--urg), var(--urg)) left / var(--q, 0%) 100% no-repeat var(--chiziq);
+}
+html .band:hover { background: var(--yuza-2); }
+html .murojaat__nuqta { border-color: var(--urg); }
+html .dm-aylana { border-color: var(--yuza-2); border-top-color: var(--urg); }
+html .imt-kutish__aylana { border-top-color: var(--urg); }
+html .imt-ball__halqa { background: conic-gradient(var(--urg) calc(var(--f) * 1%), var(--chiziq) 0); }
+
+/* ---------- V7: tanlov ramkalari -> to'q ---------- */
+html .studiya-tur[aria-current], html .tarif[data-asosiy], html .ug-kun.bugun, html .qator--tanl,
+html .imt-n.ap-joriy, html .mavzu--keyingi, html .st-tur[aria-current], html .qator.ap-tanlangan {
+  outline-color: var(--urg);
+}
+html .vz-karta { border-left-color: var(--urg); }
+html .imt-v--tanlangan, html .imt-v[aria-pressed='true'], html .kbs-tur:has(input:checked),
+html .g-variant:has(input:checked), html .st-tanla__k[aria-checked='true'] {
+  border-color: var(--urg);
+  background: var(--yuza-2);
+}
+html .imt-v:hover, html .imt-belgi[aria-pressed='true'], html .kart-karta:hover, html .g-usta__k[aria-checked='true'],
+html .dm-qadamlar .faol .dm-qadamlar__b, html .mt-oyin:hover, html a.st-tanla__k:hover, html .ap-tarif button[aria-pressed='true'],
+html .hafta__kun--bugun .hafta__nuqta, html .duel-katta:first-child {
+  border-color: var(--urg);
+}
+html .duel-katta:first-child { background: var(--yuza); }
+html .uy-qid, html .bb__qid { border-color: var(--chiziq); }
+html .rk-qator--kichik .rk__rasm { border-color: transparent; }
+html .xab__iqtibos, html .chat-javob { border-left-color: var(--matn-3); }
+html .sz__belgi, html .duel-tablo__vs, html .kz-snap__q strong, html .mus-top__o, html .st-maruza ul { color: var(--matn-2); }
+html .xab--tanl, html .shop-q--bor .coin-ik { box-shadow: 0 0 0 2px var(--urg); }
+
+/* fokus halqasi: sariq emas, to'q (ko'rinadi, lekin baqirmaydi) */
+html .qidir:focus-within, html .mur__kirit:focus { box-shadow: 0 0 0 2px var(--matn-3); }
+html .kod-katak:focus, html .imt-ochiq:focus, html .sert-izla:focus-within { border-color: var(--matn-3); box-shadow: 0 0 0 3px var(--yuza-2); }
+html input, html .imt-filtr input, html .yr-v input[type='radio'], html .u-belgi input, html .chat-yashir input { accent-color: var(--kok); }
+
+/* ---------- V18: bitta ekranda bitta sariq tugma; qolganlari oq ---------- */
+html .btn--kok { background: var(--yuza); color: var(--matn); border-color: var(--chiziq); }
+html .btn--kok:hover { background: var(--yuza-2); }
+html .btn--ikkinchi.btn--sariq { background: var(--yuza); color: var(--matn); border-color: var(--chiziq); }
+html .btn--ikkinchi.btn--sariq:hover { background: var(--yuza-2); }
+html.bayram .btn--ikkinchi.btn--sariq::before { display: none; }
+
+/* ---------- V8: kartalar — ko'proq joy, ramkasiz, yumshoq soya ---------- */
+html .karta { padding: var(--s6); }
+html .panjara { gap: var(--s5); }
+html .qadam, html .aptan__karta, html .kd-darajalar .karta, html .kart-karta, html .o-karta { border-color: transparent; }
+html .qadam, html .aptan__karta { border: 0; }
+@media (max-width: 640px) {
+  html .karta { padding: var(--s5); }
+  html .panjara { gap: var(--s4); }
+}
+
+/* ---------- V12: tezkor qidiruv (Ctrl+K / «/») ---------- */
+.tq { position: fixed; inset: 0; z-index: 1000; background: rgba(15, 23, 42, 0.32); display: grid; justify-items: center; align-items: start; padding: 12vh 16px 16px; }
+.tq__oyna { width: min(600px, 100%); background: var(--yuza); border-radius: var(--r); box-shadow: 0 24px 64px rgba(16, 24, 40, 0.22); overflow: hidden; display: grid; max-height: 70vh; grid-template-rows: auto 1fr auto; }
+.tq__bosh { display: flex; align-items: center; gap: 12px; padding: 0 16px; border-bottom: 1px solid var(--chiziq); color: var(--matn-3); }
+.tq__kirit { flex: 1; min-width: 0; height: 56px; border: 0; outline: 0; background: none; font-size: 17px; color: var(--matn); }
+.tq__kirit::-webkit-search-cancel-button { display: none; }
+.tq kbd { font: 400 12px/1 var(--f-matn); padding: 3px 6px; border-radius: 6px; background: var(--yuza-2); color: var(--matn-3); border: 1px solid var(--chiziq); }
+.tq__royxat { overflow-y: auto; padding: 8px; }
+.tq__g { padding: 12px 12px 6px; font-size: 12px; color: var(--matn-3); font-weight: 700; }
+.tq__q { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 12px; border-radius: var(--r-xs); color: var(--matn); text-decoration: none; }
+.tq__q[aria-selected='true'] { background: var(--yuza-2); text-decoration: none; }
+.tq__ik { width: 32px; height: 32px; border-radius: 8px; display: grid; place-items: center; background: var(--yuza-2); color: var(--matn-2); flex: none; }
+.tq__q[aria-selected='true'] .tq__ik { background: var(--yuza); }
+.tq__nom { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tq__izoh { color: var(--matn-3); font-size: 13px; flex: none; }
+
+.tq__yoq { padding: 24px 12px; color: var(--matn-2); margin: 0; }
+.tq__past { display: flex; gap: 16px; padding: 10px 16px; border-top: 1px solid var(--chiziq); color: var(--matn-3); font-size: 12px; margin: 0; }
+.tq__past span { display: inline-flex; gap: 4px; align-items: center; }
+html.tq-ochiq { overflow: hidden; }
+@media (max-width: 640px) { .tq { padding-top: 8px; } .tq__past { display: none; } .tq__esc { display: none; } }
+.qidir__kbd { margin-left: auto; font: 400 12px/1 var(--f-matn); padding: 3px 6px; border-radius: 6px; background: var(--yuza-2); color: var(--matn-3); border: 1px solid var(--chiziq); white-space: nowrap; }
+html .coin { background: var(--yuza-2); box-shadow: none; }
+html .sert-yol--3 .hafta__kun--tayyor .hafta__nuqta, html .sert-yol--3 .hafta__kun--bugun .hafta__nuqta { border-color: var(--urg); }
+html .sert-yol--3 .hafta__kun--tayyor .hafta__nuqta { background: var(--urg); }

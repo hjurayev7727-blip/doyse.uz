@@ -56,7 +56,7 @@
   gap: 8px;
 }
 .coin-hero__son {
-  font: 800 44px/1.05 var(--f-sarlavha);
+  font: 700 44px/1.05 var(--f-sarlavha);
   letter-spacing: -0.02em;
 }
 .coin-hero__poyga {
@@ -65,7 +65,7 @@
   gap: 6px;
   margin-top: 6px;
   font-size: 13.5px;
-  font-weight: 600;
+  font-weight: 700;
   color: #7a5a00;
 }
 .coin-hero__amallar {
@@ -81,7 +81,7 @@
   min-width: 76px;
   color: var(--matn);
   font-size: 13.5px;
-  font-weight: 650;
+  font-weight: 700;
 }
 .coin-amal:hover {
   text-decoration: none;
@@ -263,7 +263,7 @@
   box-shadow: var(--soya-kotar);
 }
 .paket strong {
-  font: 800 20px/1.1 var(--f-sarlavha);
+  font: 700 20px/1.1 var(--f-sarlavha);
 }
 .paket--tavsiya {
   box-shadow:
@@ -276,7 +276,7 @@
   right: 10px;
   font-style: normal;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 700;
   padding: 3px 8px;
   border-radius: 99px;
   background: var(--ok-och);
@@ -391,7 +391,7 @@
   justify-items: end;
 }
 .poyga__men strong {
-  font: 800 24px/1 var(--f-sarlavha);
+  font: 700 24px/1 var(--f-sarlavha);
 }
 .poyga__sovrin {
   display: flex;
@@ -483,7 +483,7 @@
 /* P86 */
 .maqsad-ok {
   color: var(--yashil, #15803d);
-  font-weight: 600;
+  font-weight: 700;
 }
 /* P93: sovg'a yetkazish manzili oynasi */
 .adr-oyna form {

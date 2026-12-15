@@ -223,7 +223,7 @@ a.karta:active,
   height: 28px;
   border-radius: 50%;
   background: var(--yuza-2);
-  font-weight: 600;
+  font-weight: 700;
   transition:
     background var(--sekin) var(--ease),
     transform var(--sekin) var(--prujina);
@@ -254,7 +254,7 @@ a.karta:active,
 }
 .qadamlar > .joriy {
   color: var(--matn);
-  font-weight: 600;
+  font-weight: 700;
 }
 
 /* --- tema almashishi: doira bo'lib yoyiladi --- */
