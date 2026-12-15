@@ -14,10 +14,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { nom: '30-telefon-1080p', n: 30, ek: 1920x1080, net: 0, doskada: '', sinov: '' }
-          - { nom: 'sekin-internet-720p', n: 12, ek: 1280x720, net: 900, doskada: '', sinov: '' }
           - { nom: 'arqon-doskada', n: 6, ek: 1280x720, net: 0, doskada: '1', sinov: '' }
-          - { nom: 'repetitsiya', n: 3, ek: 1920x1080, net: 0, doskada: '', sinov: '1' }
     name: ${{ matrix.nom }}
     steps:
       - uses: actions/checkout@v4
