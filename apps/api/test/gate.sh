@@ -70,6 +70,8 @@ run auksion.unit.mjs node --import ./test/_cfstub.mjs test/auksion.unit.mjs   # 
 run sert.unit.mjs node --import ./test/_cfstub.mjs test/sert.unit.mjs   # 24.11 APL-0010: huquq sertifikati — import, o'yin to'plami, test va baholash
 run takror.unit.mjs node --import ./test/_cfstub.mjs test/takror.unit.mjs   # 16.12 P5: 1-3-7-14 takrorlash navbati, guruh ligasi (a'zolik)
 run sert_import.unit.mjs node --import ./test/_cfstub.mjs test/sert_import.unit.mjs   # 25.11 DOY-0025: GIPER va eski A+ banki → sert_savol (iqtibos tekshiruvi)
+run rejimlar.unit.mjs node --import ./test/_cfstub.mjs test/rejimlar.unit.mjs   # 16.12: jonli o'yinning har rejimi, 30 soxta o'yinchi
+run doskaoyin.unit.mjs node --import ./test/_cfstub.mjs test/doskaoyin.unit.mjs   # 16.12: 11 doska o'yini holati va balli, 30 soxta o'yinchi
 # 13.11: qator oxiridagi «+» izoh ichida qolsa, keyingi qator chaqiruvga aylanadi (Ustoz sahifasi shunday yiqilgan)
 run "izohdagi +" sh -c '! grep -nE "[[:space:]]//[^\"]*[+][[:space:]]*$" ../web/dizayn/platforma-v6/*.js'
 # 15.11: har bir sayt/Mini App JS fayli sintaksisdan o'tadi — v33.js da izoh `}catch(e){}` ni yutib, fayl 3 kun prodda butunlay ishlamagan

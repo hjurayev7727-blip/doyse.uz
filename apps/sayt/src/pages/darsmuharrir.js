@@ -13,6 +13,7 @@ import { DOSKA_NOM, TURLAR, OZ_K, oyinTanlovi, oyinNomi, sinovda, daqiqa, jamiDa
 import { coinYangila } from '../ui/qobiq.js';
 import { ulashish } from '../ui/ulashish.js';
 import { savolYozish } from './savol-yozish.js';
+import { darsTekshir, rasmlar } from '../core/savol-tekshir.js';
 
 const YOL = [
   { nom: 'Bosh', url: '/' },
@@ -30,7 +31,7 @@ export default async function darsMuharrir({ p, query }) {
   const l = nomYangila((r.les || []).find(x => x.id === p.id));
   if (!l) return (await import('./topilmadi.js')).default();
   const F = await fanlar().catch(() => ({ fans: [] }));
-  return muharrir(l, F.fans || []);
+  return muharrir(l, F.fans || [], query);
 }
 
 /** H12: Studiya «interaktiv» kartasi → shu element qo'shilgan yangi dars. */
@@ -166,17 +167,88 @@ function royxat(L) {
   return { title: 'Darslarim', node };
 }
 
-function muharrir(l, fans) {
+/** 16.12: boshlashdan oldingi tekshiruv — rasmlar haqiqatan yuklanadimi, shu yerda sinaladi (muharrir va doska uchun bitta). */
+export async function tekshiruv(l) {
+  const yiq = new Set();
+  await Promise.all(
+    rasmlar(l).map(
+      u =>
+        new Promise(ok => {
+          const r = new Image();
+          r.onload = ok;
+          r.onerror = () => (yiq.add(u), ok());
+          setTimeout(ok, 5000); // sekin tarmoq — xato emas
+          r.src = /^(\/|https?:|data:)/.test(u) ? u : '/api/tq/' + u;
+        }),
+    ),
+  );
+  return darsTekshir(l, yiq);
+}
+export const tekshirRoyxati = (R, och) =>
+  h(
+    'ul.dm-tek',
+    R.map(x => h('li', h(och ? 'button.dm-tek__b' : 'a.dm-tek__b', { class: 'dm-tek__b--' + x.daraja, ...(och ? { type: 'button', onclick: () => och(x) } : { href: x.url }) }, h('span', x.matn), ikon('ong', { o: 18 })))),
+  );
+
+function muharrir(l, fans, query) {
   let vaqt;
+  let oqim = Promise.resolve(); // saqlashlar ketma-ket: kechikkan eski so'rov yangisini bosib ketmasin
   const holat = h('span.dm-holat', { 'aria-live': 'polite' }, 'Saqlangan');
   const saqla = () => {
     holat.textContent = 'Saqlanmoqda…';
     clearTimeout(vaqt);
-    vaqt = setTimeout(async () => {
+    vaqt = setTimeout(yoz, 600);
+    if (tek.childElementCount) tekshir(); // ochiq ro'yxat tuzatish bilan birga qisqaradi
+  };
+  const yoz = () => {
+    clearTimeout(vaqt);
+    return (oqim = oqim.then(async () => {
       const r = await api('web.dars.save', { token: S.token, les: l });
       holat.textContent = r.ok ? 'Saqlandi' : 'Saqlanmadi: ' + xm(r.err);
       holat.classList.toggle('dm-holat--xato', !r.ok);
-    }, 600);
+      return !!r.ok;
+    }));
+  };
+  // 16.12: dars xatosi doskada emas, shu yerda ko'rinadi. Jiddiysi boshlashni to'sadi, har qator o'sha savolga olib boradi.
+  const tek = h('section.dm-tek-joy', { 'aria-live': 'polite' });
+  let boshla = null; // tekshiruvdan keyin bajariladigan ish: doska, repetitsiya yoki ko'rik
+  // tayyor() matnsiz kartochkani tashlab yuboradi — o'rni yo'qolmasin, ro'yxat kartochkalardan yig'iladi
+  const kartalar = () => [...ozSavol.node.querySelectorAll('.jy-savol')];
+  const hammaSavol = () => {
+    const T = ozSavol.tayyor();
+    return kartalar().map(k => (k.querySelector('.jy-q').value.trim().length >= 3 ? T.shift() : { q: '', o: [...k.querySelectorAll('.jy-var input.kiritma')].map(x => x.value) }));
+  };
+  const och = ({ joy, i }) => {
+    const el = joy === 'savol' ? kartalar()[i] : ro.children[i];
+    if (!el) return;
+    if (joy === 'savol') el.closest('details').open = true;
+    const d = el.querySelector('details.dm-mazmun');
+    if (d) d.open = true;
+    el.scrollIntoView({ block: 'center' });
+    el.classList.add('dm-tek-nishon');
+    setTimeout(() => el.classList.remove('dm-tek-nishon'), 2500);
+    (joy === 'savol' ? el.querySelector('.jy-q') : d?.querySelector('input, textarea, select') || el.querySelector('input'))?.focus({ preventScroll: true });
+  };
+  let tekN = 0;
+  async function tekshir() {
+    const n = ++tekN;
+    const R = await tekshiruv({ ...l, qs: hammaSavol() });
+    if (n !== tekN) return null;
+    const j = R.filter(x => x.daraja === 'jiddiy').length;
+    mount(
+      tek,
+      R.length
+        ? h('div.dm-karta', h('h2.dm-sar', j ? 'Avval tuzating' : 'Boshlashdan oldin qarang'), tekshirRoyxati(R, och), !j && boshla ? h('div.qator-amal', tugma('Baribir boshlash', { onclick: () => boshla() })) : null)
+        : null,
+    );
+    return R;
+  }
+  const boshlash = ish => async () => {
+    boshla = ish;
+    if (!(await yoz())) return xabarnoma('Dars saqlanmadi. Internetni tekshiring.', 'xato');
+    const R = await tekshir();
+    if (R && !R.length) return ish();
+    tek.scrollIntoView({ block: 'center' });
   };
   const meta = h('p.dm-meta');
   const metaYangila = () => meta.replaceChildren([l.fanN || fans.find(f => f.id === l.set.split('-')[0])?.n, l.sg.length + ' bosqich', jamiDaqiqa(l) + ' daqiqa'].filter(Boolean).join(' · '));
@@ -258,6 +330,7 @@ function muharrir(l, fans) {
 
   // 15.12: yozilgan bo'lsa, darsning hamma o'yinlari mavzu banki o'rniga shu savollar bilan o'tadi
   const ozSavol = savolYozish({ saqlangan: l.qs, turlar: ['test', 'tf'], ozgar: () => ((l.qs = ozSavol.tayyor()), saqla()) });
+  const efirUrl = '/studiya/dars/' + encodeURIComponent(l.id) + '/efir';
   chiz();
   const node = h(
     'div.sahifa.dm',
@@ -267,21 +340,24 @@ function muharrir(l, fans) {
       h('div.dm-bosh__chap', nom, meta, holat, !l.set && mavzuTanla(l, fans, () => (metaYangila(), saqla()))),
       h(
         'div.dm-bosh__amal',
-        tugma('Doskada boshlash', { href: '/studiya/dars/' + encodeURIComponent(l.id) + '/efir', ikonka: 'oyinlar' }),
+        tugma('Doskada boshlash', { onclick: boshlash(() => bor(efirUrl)), ikonka: 'oyinlar' }),
+        tugma('Repetitsiya', { onclick: boshlash(() => bor(efirUrl + '?sinov=1')), tur: 'oq', ikonka: 'monitor' }),
+        tugma('Talaba ko‘zi bilan', { onclick: boshlash(async () => (await import('./dars-korik.js')).korik(l)), tur: 'oq', ikonka: 'odamlar' }),
         tugma('Uyga vazifa', { href: '/studiya/vazifa?les=' + encodeURIComponent(l.id), tur: 'oq', ikonka: 'vazifa' }),
         tugma('Varaqa', { href: '/studiya/varaq?les=' + encodeURIComponent(l.id), tur: 'oq', ikonka: 'hujjat' }),
-        tugma('Repetitsiya', { href: '/studiya/dars/' + encodeURIComponent(l.id) + '/efir?sinov=1', tur: 'oq', ikonka: 'monitor' }),
         tugma('Natijalar', { href: '/studiya/natija', tur: 'oq' }),
         darsUlash(l),
         tugma('', { tur: 'oq', ikonka: 'yop', ariaLabel: 'Darsni o‘chirish', onclick: ochir }),
       ),
     ),
+    tek,
     h('section.dm-karta', h('h2.dm-sar', 'Bosqichlar'), ro, qosh),
     h('section.dm-karta', h('details.dm-oz', { open: !!l.qs?.length }, h('summary.dm-sar', 'O‘z savollarim'), ozSavol.node)),
   );
+  // doskadagi tekshiruvdan kelgan havola: ?savol=3 yoki ?bosqich=2
+  for (const joy of ['savol', 'bosqich']) if (query?.get(joy)) setTimeout(() => och({ joy, i: query.get(joy) - 1 }), 300);
   return { title: l.nm, node };
 }
-
 
 /* ---------- bosqich mazmuni (eski «kengaytirilgan muharrir» o'rniga) ---------- */
 const BOSH = {
