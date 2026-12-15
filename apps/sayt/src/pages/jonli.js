@@ -418,6 +418,12 @@ async function oyinchi(kod) {
     }
     dars.bor = true;
     const g = r.sg || {};
+    // 16.12: nazorat bosqichi — har talabaga o'z tartibidagi alohida sahifa
+    if (r.naz) {
+      stop();
+      clearInterval(darsT);
+      return bor('/nazorat/' + r.naz + '?kod=' + kod, { almashtir: true });
+    }
     if (['zanjir', 'sorov', 'nazorat', 'sem', 'doska'].includes(g.t)) {
       if (r.code && r.code !== kod) {
         stop();

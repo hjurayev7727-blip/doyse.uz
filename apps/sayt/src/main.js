@@ -236,7 +236,8 @@ async function ishga() {
   jimKuzat(() => foydalanuvchi());
   kuzat(() => {
     foydalanuvchi();
-    if (!birinchi) chiz(window.__joriy); // kirish holati o'zgardi — sahifa yangi ma'lumot bilan
+    const oyinda = document.documentElement.classList.contains('toliq-ekran') && !window.__joriy?.y?.toliq; // 16.12: sahifa ichida ochilgan o'yin yopilib qolmasin
+    if (!birinchi && !oyinda) chiz(window.__joriy); // kirish holati o'zgardi — sahifa yangi ma'lumot bilan
     birinchi = false;
   });
   boshla(r => {

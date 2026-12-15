@@ -93,7 +93,7 @@ export function savolTekshir(x) {
           .slice(0, m)
       : []
     ).filter((_, i, a) => a.length >= n);
-  switch (x.tur || 'test') {
+  switch (x.tur || (x.w ? 'yoz' : 'test')) {
     case 'test': {
       const o = ops(2, 6);
       const c = Number(x.c);
