@@ -2,7 +2,7 @@
 // Kompyuter: chapda kabinet menyusi + o'ngda bo'lim. Telefon: kabinet boshida my.gov uslubidagi qatorlar (ikonka, nom, strelka).
 import '../styles/bolimlar.css';
 import '../styles/coin.css';
-import { h, son, sana } from '../core/dom.js';
+import { h, mount, son, sana } from '../core/dom.js';
 import { S, kirganmi, chiqish } from '../core/sessiya.js';
 import { api } from '../core/api.js';
 import { fanlar } from '../core/malumot.js';
@@ -75,6 +75,33 @@ function ligaYol(r, st) {
   return h('div.liga-yol', progress(Math.max(0, Math.min(xp, yuqori) - past), Math.max(1, yuqori - past), { nom: 'Keyingi ligagacha' }), h('span.kichik', `${r.next.name} ligasigacha ${son(Math.max(0, yuqori - xp))} ball`));
 }
 
+// P5 (16.12): haftalik guruh ligasi (Dars guruhi yoki do'stlar) — guruh bo'lmasa blok umuman chiqmaydi; a'zolikni server tekshiradi
+async function guruhLigasi() {
+  const ol = id => api('liga.hafta', { token: S.token, stok: S.stok, ...(id ? { id } : {}) });
+  const r = await ol();
+  if (!r.ok || !r.guruhlar?.length) return null;
+  const joy = h('div');
+  const chiz = d =>
+    mount(
+      joy,
+      h('ol.ruyxat.reyting', ...d.list.map(x => h('li.qator', { class: x.men ? 'faol' : '', 'aria-current': x.men ? 'true' : null }, h('span.reyting__orin', x.orin), h('span.qator__matn', h('span.qator__nom', x.nom, !!x.men && h('span.belgi', 'Siz'))), h('strong', son(x.xp) + ' XP')))),
+    );
+  chiz(r);
+  let oxirgi = r.id;
+  const tanla = async id => {
+    oxirgi = id;
+    const d = await ol(id);
+    if (oxirgi !== id) return; // tez-tez bosilganda eski javob yangisini bosmasin
+    d.ok ? chiz(d) : xabarnoma('Yuklanmadi, qayta urinib ko‘ring', 'xato');
+  };
+  return blok(
+    r.guruhlar.length > 1 ? 'Haftalik guruh ligasi' : 'Haftalik liga: ' + r.guruhlar[0].nom,
+    { id: 'k-gl' },
+    r.guruhlar.length > 1 && chiplar(r.guruhlar, r.id, tanla, { nom: 'Guruh' }),
+    joy,
+  );
+}
+
 const QISM = {
   // Umumiy (G10): bugungi maqsad + yaqin vazifalar; telefonda kabinet bo'limlari ro'yxati (H19)
   async ''() {
@@ -118,7 +145,8 @@ const QISM = {
     // P42/P62: Sertifikat natijalari shu yerda (haftalik grafik + zaif qonunlar)
     if (t === 'sertifikat') return h('div', tablar, await (await import('./sertifikat.js')).sertNatijaBlok());
     // P65: «fan tanlash» shart emas — fan bo'yicha natija hali bo'lmasa, oddiy bo'sh holat
-    if (!S.stok) return h('div', tablar, bosh({ ikonka: 'grafik', nom: 'Hali fan bo‘yicha natija yo‘q', matn: 'Istalgan fandan mashq qiling — natijalar shu yerda chiqadi.', amal: tugma('Fanlar', { href: '/fanlar' }) }));
+    const liga = t === 'reyting' ? await guruhLigasi() : null;
+    if (!S.stok) return h('div', tablar, liga || bosh({ ikonka: 'grafik', nom: 'Hali fan bo‘yicha natija yo‘q', matn: 'Istalgan fandan mashq qiling — natijalar shu yerda chiqadi.', amal: tugma('Fanlar', { href: '/fanlar' }) }));
     const st = await api('me.stats', { stok: S.stok });
     if (st.err) return h('div', tablar, xato(st.err));
     let ichi;
@@ -154,7 +182,7 @@ const QISM = {
           : bosh({ ikonka: 'kubok', nom: 'Hali nishon yo‘q', matn: 'Birinchi to‘g‘ri javob — birinchi nishon.', amal: tugma('Mashq qilish', { href: '/sertifikat' }) }),
       );
     }
-    return h('div', tablar, ichi);
+    return h('div', tablar, ichi, liga);
   },
   // S42 (12.12): o'quvchi vazifalari Dars bo'limida yashaydi — Kabinetda faqat havola
   vazifalar: () => bosh({ ikonka: 'vazifa', nom: 'Vazifalar Dars bo‘limida', matn: 'Ustoz topshiriqlari, muddatlar va hafta tasmasi — bir joyda.', amal: tugma('Darsga o‘tish', { href: '/dars' }) }),
