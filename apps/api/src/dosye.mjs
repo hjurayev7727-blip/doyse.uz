@@ -9,6 +9,7 @@ import { rl } from './sayt4.mjs';
 import { now } from './util.mjs';
 import { ansKey } from './taqdim.mjs';
 import { ANS_T } from './dars.mjs';
+import { testmi, togri } from './nazorat.mjs';
 
 const RUN_RE = /^[a-z0-9]{8}$/,
   digits = c =>
@@ -146,6 +147,9 @@ export const PUBLIC_DOSYE = {
       n: les.sg.length,
       sg: stageView(les, L.i),
       code: L.code || '',
+      ...(t === 'nazorat' && (await S.get('ntk_' + code + '_' + L.i))
+        ? { naz: await S.get('ntk_' + code + '_' + L.i) }
+        : {}), // 16.12: har telefonga o'z tartibidagi nazorat
       voted: !!voted,
       ans: A ? 1 : 0,
     };
@@ -184,6 +188,23 @@ export const PUBLIC_DOSYE = {
     const host = await hostOf(S, id),
       run = host ? await S.get('drn_' + host + '_' + id) : null;
     if (!run) return { err: 'id' };
-    return { ok: 1, run: { id, nm: run.nm, ts: run.ts, hard: run.hard || [], ...myRow(run, s.tg) } };
+    // 16.12: o'z xatolari — to'liq savol va javobi bilan (dars tugagan, kalit ochiq)
+    const A = run.rows?.find(x => x.tg === s.tg)?.a || '',
+      Q = A && b.xato ? (await S.get('ntq_' + host + '_' + id)) || [] : [];
+    const xato = Q.filter((_, i) => A[i] === '0' || A[i] === '.').map(q =>
+      testmi(q) ? { q: q.q, o: q.o, c: q.c, e: q.e || '' } : { q: q.q, j: togri(q) },
+    );
+    return {
+      ok: 1,
+      run: {
+        id,
+        nm: run.nm,
+        ts: run.ts,
+        hard: run.hard || [],
+        ...myRow(run, s.tg),
+        xn: [...A].filter(v => v === '0' || v === '.').length,
+      },
+      xato,
+    };
   },
 };
