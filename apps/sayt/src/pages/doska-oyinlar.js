@@ -105,16 +105,18 @@ export function dgHub(s, ctx) {
       queueMicrotask(() => qolla(s, ctx, natija(s, D.k)));
     }
   }
-  const tepa = h(
-    'div.dg-tepa',
-    D.g && h('button.dg-orqa', { type: 'button', 'aria-label': 'O‘yinlar', onclick: () => ctx.dgs({ ...D, g: null, o: null, k: null }) }, ikon('chap', { o: 22 })),
-    D.g && h('h1.dg-nom', { style: { '--r': O?.rang } }, ikon(O?.ik || 'oyinlar', { o: 26 }), O?.nom),
-    jamoaQator(s, ctx),
-  );
+  // Y3/Y7 (15.12): bitta tartib — tepada (faqat o'yin ichida) orqaga + nom, o'rtada o'yin, pastda keng jamoa tablosi
+  const tepa = D.g
+    ? h(
+        'div.dg-tepa',
+        h('button.dg-orqa', { type: 'button', 'aria-label': 'O‘yinlar', onclick: () => ctx.dgs({ ...D, g: null, o: null, k: null }) }, ikon('chap', { o: 22 })),
+        h('h1.dg-nom', { style: { '--r': O?.rang } }, ikon(O?.ik || 'oyinlar', { o: 26 }), O?.nom),
+      )
+    : null;
   let tana;
   if (!D.g) tana = katalog(s, ctx);
   else tana = (OYINLAR[D.g] || (() => h('p', D.g)))(s, ctx, D.o || {});
-  return h('div.dg', { class: 'dg--' + (D.g || 'markaz') }, tepa, tana, D.k?.og ? ogzaki(s, ctx) : null, D.hd ? hodisaKarta(s, ctx) : null);
+  return h('div.dg', { class: 'dg--' + (D.g || 'markaz') }, tepa, h('div.dg-tana', tana), jamoaQator(s, ctx), D.k?.og ? ogzaki(s, ctx) : null, D.hd ? hodisaKarta(s, ctx) : null);
 }
 
 function jamoaQator(s, ctx) {
@@ -183,6 +185,24 @@ function katalog(s, ctx) {
           h('button.dg-oyin__asosiy', { type: 'button', onclick: () => boshla(k) }, h('img', { src: '/rasm/oyin/' + x.rasm + '.webp', alt: '', loading: 'lazy' }), h('i', ikon(x.ik, { o: 28 })), h('b', x.nom)),
           h('button.dg-oyin__qosh', { type: 'button', 'aria-label': x.nom + ' — dars rejasiga qo‘shish', title: 'Dars rejasiga', onclick: () => ctx.dgs({ ...D, pl: [...pl, k].slice(0, 12) }) }, ikon('plus', { o: 18 })),
           D.kv && k === 'konvert' ? h('span.dg-muhr', '●') : null,
+        ),
+      ),
+      // Y5 (15.12): 4×3 to'r to'liq bo'lsin — 12-karta: tasodifiy o'yin
+      h(
+        'div.dg-oyin.dg-oyin--tasodif',
+        { style: { '--r': '#3b3f4a', '--d': '11' } },
+        h(
+          'button.dg-oyin__asosiy',
+          {
+            type: 'button',
+            onclick: () => {
+              const L = Object.keys(DOSKA_OYIN);
+              boshla(L[Math.floor(Math.random() * L.length)]);
+            },
+          },
+          h('span.dg-tasodif', '?'),
+          h('i', ikon('yangila', { o: 28 })),
+          h('b', 'Tasodifiy o‘yin'),
         ),
       ),
     ),

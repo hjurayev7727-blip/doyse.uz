@@ -5,6 +5,7 @@
 //  · telefon va mini app — yuqorida menyu/logo/coin/qo'ng'iroq/avatar, pastda suzuvchi shisha tablar (Bosh · Sertifikat · Fanlar · Dars · Chat).
 // Bir marta chiziladi, sahifa almashganda faqat faol band va foydalanuvchi qismi yangilanadi.
 import { h, mount, son, ism } from '../core/dom.js';
+import { bayrammi, girlyanda } from '../core/bayram.js';
 import { api } from '../core/api.js';
 import { S, kirganmi, chiqish, kuzat } from '../core/sessiya.js';
 import { ikon } from './ikon.js';
@@ -87,6 +88,13 @@ export function qobiqYasash(ildiz) {
     ...TABLAR.map(t => h('a.tab', { href: t.url, dataset: { url: t.url } }, h('span.tab__ik', ikon(t.ikon, { o: 22 }), t.url === '/chat' && h('span.nishon', { hidden: true })), h('span', t.nom))),
   );
   el = { ...el, asosiy, panel, tablar, yuqori };
+  // Y10 (15.12): Yangi yil mavsumida sarlavha ostida girlyanda chiroqlari
+  const gir = () => {
+    yuqori.querySelector(':scope > .girlyanda')?.remove();
+    if (bayrammi()) yuqori.append(girlyanda(48));
+  };
+  gir();
+  addEventListener('dy-bayram', gir);
   // P27 (12.12): suzuvchi «Murojaat» tugmasi yo'q — Murojaat va AI ustoz Chat ichida
   // P39 (12.12): kompyuter footeri — aloqa, oferta, maxfiylik, ijtimoiy tarmoqlar (telefonda yashirin)
   const footer = h(

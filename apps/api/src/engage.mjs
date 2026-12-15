@@ -164,6 +164,7 @@ export const BADGES = {
   detective: '🕵️ Birinchi ish ochildi',
   duel: '⚔️ Duel g‘olibi',
   ref: '🤝 Do‘st taklif qildi',
+  yy2027: '🎄 Yangi yil marafoni 2027',
 };
 // v13: nishon va unvon nomlari ru/en (BADGES/RANKS — o'zbekcha asl, Mini App uchun o'zgarmaydi)
 const BADGES_TR = {
@@ -180,6 +181,7 @@ const BADGES_TR = {
     detective: '🕵️ Первое раскрытое дело',
     duel: '⚔️ Победитель дуэли',
     ref: '🤝 Пригласил друга',
+    yy2027: '🎄 Новогодний марафон 2027',
   },
   en: {
     first: '🎯 First answer',
@@ -194,6 +196,7 @@ const BADGES_TR = {
     detective: '🕵️ First case solved',
     duel: '⚔️ Duel winner',
     ref: '🤝 Invited a friend',
+    yy2027: '🎄 New Year marathon 2027',
   },
 };
 const RANKS_TR = { ru: ['Бронза', 'Серебро', 'Золото', 'Алмаз'], en: ['Bronze', 'Silver', 'Gold', 'Diamond'] };
@@ -222,7 +225,7 @@ export async function addAct(S, pk, n, ok) {
 }
 // tezlik-v6: me.stats bu so'rovlarni bitta db.batch() da yuboradi va tayyor qatorlarni beradi (rows / pre)
 // 12.11 28-poll: bitta umumiy hisob — XP, seriya va unvon odamga (bir Telegram akkauntning hamma fan profillari yig'iladi); fan bo'yicha faqat mavzu progressi
-const PKS = '(SELECT ?1 AS pk UNION SELECT m2.pk FROM mem m1 JOIN mem m2 ON m2.tg = m1.tg WHERE m1.pk = ?1)';
+export const PKS = '(SELECT ?1 AS pk UNION SELECT m2.pk FROM mem m1 JOIN mem m2 ON m2.tg = m1.tg WHERE m1.pk = ?1)';
 export const streakSql = (S, pk) =>
   S.db
     .prepare(`SELECT day, SUM(n) n FROM act WHERE pk IN ${PKS} AND day >= ?2 GROUP BY day ORDER BY day DESC`)

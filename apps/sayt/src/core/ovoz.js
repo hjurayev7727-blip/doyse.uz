@@ -52,8 +52,16 @@ const KUY = {
   sirli: { bpm: 84, nota: [330, 0, 311, 0, 330, 392, 0, 349], bass: [82, 82, 78, 78], bal: 0.035 },
   bayram: { bpm: 120, nota: [523, 587, 659, 784, 659, 587, 523, 392], bass: [131, 196, 165, 196], bal: 0.03 },
   sokin: { bpm: 64, nota: [392, 0, 440, 0, 494, 0, 440, 0], bass: [196, 196, 220, 220], bal: 0.03 },
+  // Y12 (15.12): Yangi yil kuyi — «Jingle Bells» (J. Pierpont, 1857, jamoat mulki), qo'ng'iroqcha tembri
+  yangiyil: {
+    bpm: 120,
+    nota: [659, 0, 659, 0, 659, 0, 0, 0, 659, 0, 659, 0, 659, 0, 0, 0, 659, 0, 784, 0, 523, 0, 0, 587, 659, 0, 0, 0, 0, 0, 0, 0, 698, 0, 698, 0, 698, 0, 0, 698, 698, 0, 659, 0, 659, 0, 659, 659, 659, 0, 587, 0, 587, 0, 659, 0, 587, 0, 0, 0, 784, 0, 0, 0],
+    bass: [131, 196, 131, 196, 131, 196, 131, 196, 131, 196, 131, 196, 131, 196, 131, 196, 175, 131, 175, 131, 131, 196, 131, 196, 98, 147, 98, 147, 98, 147, 98, 147],
+    bal: 0.032,
+    tembr: 'sine',
+  },
 };
-export const KUYLAR = { kutish: 'Kutish', oyin: 'O‘yin', sud: 'Sud zali', tezkor: 'Tezkor', sirli: 'Sirli', bayram: 'Bayram', sokin: 'Sokin', '': 'Musiqasiz' };
+export const KUYLAR = { yangiyil: 'Yangi yil', kutish: 'Kutish', oyin: 'O‘yin', sud: 'Sud zali', tezkor: 'Tezkor', sirli: 'Sirli', bayram: 'Bayram', sokin: 'Sokin', '': 'Musiqasiz' };
 let kuyT = null;
 let kuyNom = '';
 export function musiqa(nom) {
@@ -71,7 +79,10 @@ export function musiqa(nom) {
       ctx ||= new (window.AudioContext || window.webkitAudioContext)();
       if (ctx.state === 'suspended') return void ctx.resume();
       const f = k.nota[i % k.nota.length];
-      if (f) ton(f, 0, qadam * 0.9, 'triangle', k.bal);
+      if (f) {
+        ton(f, 0, qadam * 0.9, k.tembr || 'triangle', k.bal);
+        if (k.tembr) ton(f * 2, 0, qadam * 0.5, 'triangle', k.bal * 0.35); // qo'ng'iroqcha yaltirashi
+      }
       if (i % 2 === 0) ton(k.bass[(i / 2) % k.bass.length], 0, qadam * 1.8, 'sine', k.bal * 1.6);
     } catch {}
     i++;

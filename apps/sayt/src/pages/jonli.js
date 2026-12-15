@@ -25,6 +25,7 @@ import { ozFon } from './doska-tema.js';
 import { javobMaydon, taxta, poygaQator, javobBerganlar } from './doska-turlar.js';
 import { sozlamaPanel } from './doska-sozlama.js';
 import { dgHub, dgQoshimcha } from './doska-oyinlar.js';
+import { bayrammi, girlyanda, salyut } from '../core/bayram.js';
 
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
 const mex = k => MEXANIKA.find(x => x.id === k);
@@ -83,7 +84,7 @@ async function oyinchi(kod) {
     mount(orinEl, h('span', i + 1 + '-o‘rin / ' + B.length + (old ? ' · oldingizda ' + old.n + ' (+' + son(Math.max(0, (old.s || 0) - (B[i].s || 0))) + ')' : ' · siz birinchisiz!')), h('span.ds-orin__iz', { style: { '--v': ((B[i].s || 0) / eng).toFixed(3) } }, h('i')));
   }
   document.documentElement.classList.add('toliq-ekran');
-  mount(ildiz, h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => (stop(), bor('/')) }, ikon('yop', { o: 20 })), avatar(S.ism, 'ds-av--kichik'), h('div.o-yuqori__nom', nomEl, h('span', 'Kod ' + kod)), ballEl), orinEl, maydon);
+  mount(ildiz, h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => (stop(), bor('/')) }, ikon('yop', { o: 20 })), avatar(S.ism, 'ds-av--kichik'), h('div.o-yuqori__nom', nomEl, h('span', 'Kod ' + kod)), ballEl, bayrammi() ? girlyanda(16) : null), orinEl, maydon);
 
   let st = null;
   let kalitChiz = '';
@@ -577,7 +578,8 @@ export async function doskaSahifa(kod, o = {}) {
     return h(
       'div.jl-boshqaruv',
       h('button.jl-chiq', { type: 'button', onclick: () => (stop(), o.qayt ? o.qayt() : bor(qayt)), 'aria-label': dars || o.qayt ? 'Darsga qaytish' : 'Doskadan chiqish' }, ikon('yop', { o: 20 })),
-      h('span.jl-boshqaruv__nom', s.title),
+      // Y20 (15.12): xona nomi panelda yo'q — faqat ikonkalar, kod va tugma
+      h('span.jl-boshqaruv__nom'),
       !zan && ['q', 'rev'].includes(s.ph) && (s.o?.rj || 'oddiy') === 'oddiy' && s.n ? h('span.jl-qadamlar', { 'aria-label': 'Savollar' }, Array.from({ length: Math.min(40, s.n) }, (_, i) => h('i', { class: i < s.i ? 'otdi' : i === s.i ? 'hozir' : '' }))) : null,
       h(
         'div.jl-asboblar',
@@ -597,6 +599,7 @@ export async function doskaSahifa(kod, o = {}) {
           h('div.jl-kirish__matn', h('small', location.host + '/kod'), h('strong', kod.slice(0, 3), h('i'), kod.slice(3))),
           h('div.jl-qr-kichik', qrSvg(havola)),
         ),
+      bayrammi() ? girlyanda(40) : null, // Y10
       matn
         ? s.ph === 'lobby' && !(s.board || []).length
           ? h('span.jl-kut', { title: 'Kamida 1 o‘yinchi qo‘shilsin' }, tugma(matn, { ikonka: 'strelka', disabled: true }), h('small', ikon('odamlar', { o: 14 }), ' 0'))
@@ -739,7 +742,7 @@ export async function doskaSahifa(kod, o = {}) {
     jon = {};
     if (s.ph !== oldPh) chal(s.ph === 'q' || s.ph === 'play' ? 'savol' : s.ph === 'rev' || s.ph === 'gap' ? 'ochish' : s.ph === 'end' ? 'baraban' : '');
     const kuy = s.o ? s.o.mus || '' : 'oyin'; // N17: yaratuvchi tanlagan kuy
-    musiqa(s.ph === 'lobby' || s.ph === 'q' || s.ph === 'play' || s.ph === 'tx' || s.ph === 'dg' ? (s.ph === 'lobby' && kuy ? 'kutish' : kuy) : '');
+    musiqa(s.ph === 'lobby' || s.ph === 'q' || s.ph === 'play' || s.ph === 'tx' || s.ph === 'dg' ? (s.ph === 'lobby' && kuy && kuy !== 'yangiyil' ? 'kutish' : kuy) : '');
     let tana;
     if (s.ph === 'lobby') {
       // N1-N3 (14.12): lobby — matnsiz: butun ekran sahna, ustida kod + QR, o'yinchilar sahnaga uchib kiradi
@@ -851,6 +854,12 @@ export async function doskaSahifa(kod, o = {}) {
   function podium(s, pl) {
     const uch = pl.slice(0, 3);
     setTimeout(() => ildiz.isConnected && chal('goliblar'), 2600);
+    // Y13 (15.12): Yangi yil mavsumida g'olib e'lon qilinganda salyut (konfetti bilan birga)
+    if (uch.length && bayrammi())
+      setTimeout(() => {
+        const c = ildiz.isConnected && salyut(8);
+        if (c) document.body.append(c);
+      }, 2700);
     return h(
       'div.ds-yakun',
       uch.length ? konfetti() : null,

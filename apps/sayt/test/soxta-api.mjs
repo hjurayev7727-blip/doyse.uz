@@ -303,6 +303,14 @@ const POST = {
   'web.ug.ai': j => (j.src === 'bank' ? { ok: 1, title: 'Bazadan test', items: [{ q: 'Zaruriy mudofaa qaysi moddada?', o: ['37', '38', '39', '40'], c: 0, e: 'JK 37' }, { q: 'Oxirgi zarurat qaysi moddada?', o: ['37', '38', '39', '40'], c: 1, e: '' }, { q: 'Aqli noraso shaxs?', o: ['17', '18', '19', '20'], c: 1, e: '' }], bank: 1 } : { err: 'off' }),
   'web.ug.del': () => ({ ok: 1 }),
   'web.dars.del': j => (DARSLAR.splice(DARSLAR.findIndex(x => x.id === j.id) >>> 0, 1), { ok: 1 }),
+  // Y17 (15.12): Yangi yil marafoni (namuna: 3 kun olingan, bugun 10/10 — olish mumkin)
+  'web.marafon': j => {
+    const kun = Array.from({ length: 17 }, (_, i) => `2026-12-${String(15 + i).padStart(2, '0')}`);
+    const MF = (globalThis.MF ||= new Set());
+    if (j.ol) MF.add('2026-12-15');
+    return { ok: 1, ochiq: 1, bugun: '2026-12-15', javob: 12, kerak: 10, kun: 20, nishon: 10, bonus: 200, nishonOldi: 0, kunlar: kun.map(d => ({ d, h: MF.has(d) ? 'oldi' : d === '2026-12-15' ? 'tayyor' : 'keyin' })), ...(j.ol ? { olindi: 20 } : {}) };
+  },
+  'web.bayram': j => ({ ok: 1, m: j.set || 'auto' }),
   'web.ai.ask': j => ({ ok: 1, answer: 'Namuna javob: ' + j.q, m: 'JK 14-modda', next: 'Jinoyat tarkibi elementlari qaysilar?', left: 9 }),
 };
 
@@ -316,6 +324,7 @@ createServer((q, s) => {
       { id: 3, url: 'https://t.me/huquq_juraev/3', matn: 'Duelga chaqiraman, kim tayyor? Bugun kechqurun', ts: Date.now() - 3600e3, rasm: '', duel: 'DUVBRC3C' },
       { id: 2, url: 'https://t.me/huquq_juraev/2', matn: 'Bosma nusxa tayyor! Bu safar ulgurib qoling. Qo‘llanma va Qonunchilik to‘plamini so‘rab yurganlarga xushxabar: kitoblarning bosma varianti chiqdi.', ts: Date.now() - 7200e3, rasm: '/rasm/kampus/imtihon.webp' },
       { id: 1, url: 'https://t.me/huquq_juraev/1', matn: 'Ertaga soat 20:00 da jonli dars bo‘ladi', ts: Date.now() - 86400e3, rasm: '/api/kr?u=yoq' } ] });
+    if (a === 'bayram') return yoz({ ok: 1, m: process.env.BAYRAM || 'auto' }); // Y2 (15.12)
     if (a === 'oyinlar') return yoz({ ok: 1, list: OYINLAR });
     if (a === 'ak') {
       const kod = u.searchParams.get('kod');

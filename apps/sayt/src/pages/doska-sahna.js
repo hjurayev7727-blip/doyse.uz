@@ -2,6 +2,7 @@
 // 6 sahna oilasi: poyga, minora, xazina, akvarium, tarozi, arena. Har o'yinchi — avtomatik avatar (huquq belgisi + rang).
 // Elementlar qayta yaratilmaydi: o'yinchi tuguni ism bo'yicha saqlanadi, faqat CSS o'zgaruvchilari (--v, --j) o'zgaradi — harakat silliq.
 import { h } from '../core/dom.js';
+import { bayrammi, shapka } from '../core/bayram.js';
 
 /** Savol-javob xonasi uchun tanlanadigan 6 sahna (server: sc) → qaysi mexanika sahnasi ko'rinishida chiziladi. */
 export const SAHNALAR = {
@@ -75,7 +76,7 @@ export function avatar(n, cls = '') {
   s.setAttribute('viewBox', '0 0 24 24');
   s.setAttribute('aria-hidden', 'true');
   s.innerHTML = `<path d="${BELGI[(x >>> 4) % BELGI.length]}" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`;
-  return h('span.ds-av' + (cls ? '.' + cls : ''), { style: { '--av': RANG[x % RANG.length] }, title: n }, s);
+  return h('span.ds-av' + (cls ? '.' + cls : ''), { style: { '--av': RANG[x % RANG.length] }, title: n }, s, bayrammi() ? shapka() : null); // Y11: Qorbobo shapkasi
 }
 
 /* ---------- sahna ---------- */

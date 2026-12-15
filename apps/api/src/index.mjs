@@ -31,6 +31,7 @@ import { PUBLIC_SAYT3, ADMIN_SAYT3, jonli, videos, hamjamiyat, ugImg } from './s
 import { PUBLIC_GOOGLE } from './google.mjs';
 import { xatoTg } from './xato.mjs'; // 14.11: ushlanmagan xato → egasiga Telegram
 import { PUBLIC_SAYT4, ADMIN_SAYT4, rl } from './sayt4.mjs';
+import { PUBLIC_BAYRAM, bayramOqi } from './bayram.mjs';
 import { PUBLIC_OYIN3 } from './oyin3.mjs';
 import { PUBLIC_SERT, ADMIN_SERT } from './sert.mjs'; // 24.11 APL-0010: huquq milliy sertifikati — 40 qonun testlari va o'yinlari (D1)
 import { PUBLIC_SERTPLUS } from './sertplus.mjs'; // DOY-0041: kun savoli, variant xatolari
@@ -142,6 +143,7 @@ const PUBLIC = {
   ...PUBLIC_SAYT3,
   ...PUBLIC_GOOGLE,
   ...PUBLIC_SAYT4,
+  ...PUBLIC_BAYRAM,
   ...PUBLIC_OYIN3,
   ...PUBLIC_KAZUS,
   ...PUBLIC_ONBOARD,
@@ -500,6 +502,7 @@ const app = {
       ['hamjamiyat', hamjamiyat, 60],
       ['akst', akStats, 300],
       ['kanal', kanalPostlar, 1800], // Q35 (12.12): Bosh sahifada kanalning oxirgi 3 posti
+      ['bayram', bayramOqi, 300], // Y2 (15.12): Yangi yil rejimi (auto/on/off)
     ])
       if (req.method === 'GET' && u.searchParams.get('action') === act) {
         // 3-bosqich: lenta/hisoblagichlar, mavzu videolari — edge keshi

@@ -1,0 +1,356 @@
+/* Y1-Y23 (15.12, Sultan): Yangi yil mavsumi — butun sayt, mini app va doska. Faqat <html class="bayram"> bo'lganda ishlaydi.
+   Ranglar (Y8): klassik qizil-yashil + oltin. Qor (Y9) va salyut (Y13) — core/bayram.js canvas. Girlyanda (Y10) — sarlavha ostida.
+   Shapka (Y11, Y14) — logo va avatarlarda. Bayram shrifti (Y19) — faqat sarlavhalar (o'yin nomlari, g'olib), savol matni oddiy. */
+
+@import '@fontsource/lobster/latin-400.css';
+@import '@fontsource/lobster/latin-ext-400.css';
+@import '@fontsource/lobster/cyrillic-400.css';
+
+:root {
+  --b-qizil: #d6283a;
+  --b-qizil-t: #a51a2a;
+  --b-yashil: #1d7a4c;
+  --b-yashil-t: #0f4f31;
+  --b-oltin: #e8b23a;
+  --b-shrift: 'Lobster', var(--f-sarlavha);
+  --b-shapka: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 34'%3E%3Cpath d='M5 26 C9 12 18 4 29 5 C33 6 35 12 33 18 L31 24 Z' fill='%23d6283a'/%3E%3Cpath d='M29 5 C33 6 35 12 33 18 L31 24 L27 25 C30 18 30 10 29 5Z' fill='%23a51a2a'/%3E%3Crect x='2' y='23' width='33' height='9' rx='4.5' fill='%23fff'/%3E%3Ccircle cx='33' cy='19' r='5' fill='%23fff'/%3E%3C/svg%3E");
+}
+
+/* ---------- qor va salyut qatlamlari ---------- */
+.bayram-qor,
+.bayram-salyut {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+}
+.bayram-qor {
+  z-index: 35;
+}
+.bayram-salyut {
+  z-index: 70;
+}
+
+/* ---------- Y10: girlyanda chiroqlari ---------- */
+.girlyanda {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: 22px;
+  margin-top: -4px;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 56px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 14'%3E%3Cpath d='M0 2 Q28 16 56 2' fill='none' stroke='%232f3b33' stroke-width='1.4'/%3E%3C/svg%3E") repeat-x 0 0 / 56px 14px;
+}
+.girlyanda i {
+  justify-self: center;
+  margin-top: 8px;
+  width: 9px;
+  height: 13px;
+  border-radius: 50% 50% 46% 46% / 62% 62% 38% 38%;
+  background: var(--c);
+  box-shadow: 0 0 10px 1px var(--c);
+  position: relative;
+  animation: gir 1.6s ease-in-out infinite alternate;
+}
+.girlyanda i::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: -3px;
+  width: 5px;
+  height: 4px;
+  border-radius: 1px;
+  background: #3a4a3e;
+}
+.girlyanda i:nth-child(4n + 1) {
+  --c: #ff3b4e;
+}
+.girlyanda i:nth-child(4n + 2) {
+  --c: #ffc93c;
+  animation-delay: -0.4s;
+}
+.girlyanda i:nth-child(4n + 3) {
+  --c: #2ed47a;
+  animation-delay: -0.8s;
+}
+.girlyanda i:nth-child(4n + 4) {
+  --c: #4aa8ff;
+  animation-delay: -1.2s;
+}
+@keyframes gir {
+  from {
+    opacity: 0.45;
+    box-shadow: 0 0 2px 0 var(--c);
+  }
+  to {
+    opacity: 1;
+    box-shadow: 0 0 12px 2px var(--c);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .girlyanda i {
+    animation: none;
+  }
+}
+
+/* ---------- sayt qobig'i ---------- */
+html.bayram .yuqori {
+  border-bottom-color: transparent;
+}
+html.bayram .yuqori::after {
+  /* qizil-oq-yashil bayram chizig'i */
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 3px;
+  background: repeating-linear-gradient(90deg, var(--b-qizil) 0 18px, #fff 18px 24px, var(--b-yashil) 24px 42px, #fff 42px 48px);
+}
+html.bayram .tab.faol,
+html.bayram .tab[aria-current='page'] {
+  color: var(--b-qizil);
+}
+html.bayram .panel a[aria-current='page'],
+html.bayram .panel a.faol {
+  box-shadow: inset 3px 0 0 var(--b-qizil);
+}
+
+/* Y14: logo shapkasi + qor */
+html.bayram a.logo {
+  position: relative;
+}
+html.bayram .logo__belgi {
+  overflow: visible;
+}
+html.bayram a.logo::before {
+  content: '';
+  position: absolute;
+  left: -7px;
+  top: calc(50% - 26px);
+  width: 26px;
+  height: 22px;
+  background: var(--b-shapka) center / contain no-repeat;
+  transform: rotate(-18deg);
+  z-index: 1;
+  pointer-events: none;
+}
+html.bayram .logo__uz {
+  color: var(--b-qizil);
+}
+
+/* Y11: avatarlarda shapka (sayt, chat, reyting) */
+html.bayram .avatar,
+html.bayram .chat-av {
+  position: relative;
+  overflow: visible;
+}
+html.bayram .avatar::before,
+html.bayram .chat-av::before {
+  content: '';
+  position: absolute;
+  left: 48%;
+  top: -36%;
+  width: 72%;
+  height: 62%;
+  background: var(--b-shapka) center / contain no-repeat;
+  transform: rotate(16deg);
+  z-index: 2;
+  pointer-events: none;
+}
+/* doska avatarlari: shapka element (core/bayram.js shapka()) */
+.ds-av {
+  position: relative;
+}
+.ds-av .shapka {
+  position: absolute;
+  left: 40%;
+  top: -42%;
+  width: 78%;
+  transform: rotate(14deg);
+  pointer-events: none;
+  z-index: 3;
+}
+.ds-av .shapka svg {
+  width: 100% !important;
+  height: auto !important;
+  display: block;
+}
+
+/* ---------- Y16: bosh sahifa banneri + sanoq ---------- */
+.bayram-banner {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 16px 24px;
+  padding: 18px 22px;
+  border-radius: var(--r);
+  background: var(--b-yashil-t);
+  color: #fff;
+  box-shadow: var(--soya);
+}
+.bayram-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: repeating-linear-gradient(90deg, var(--b-qizil) 0 18px, #fff 18px 24px, var(--b-oltin) 24px 42px, #fff 42px 48px);
+}
+.bayram-banner h2 {
+  margin: 0;
+  font: 400 clamp(24px, 3vw, 32px) / 1.1 var(--b-shrift);
+  color: #fff;
+}
+.bayram-banner p {
+  margin: 6px 0 0;
+  color: rgb(255 255 255 / 80%);
+  font-size: 14px;
+}
+.bayram-sanoq {
+  display: flex;
+  gap: 8px;
+}
+.bayram-sanoq span {
+  display: grid;
+  justify-items: center;
+  min-width: 58px;
+  padding: 8px 6px;
+  border-radius: 12px;
+  background: rgb(255 255 255 / 12%);
+}
+.bayram-sanoq strong {
+  font: 800 24px / 1 var(--f-sarlavha);
+  font-variant-numeric: tabular-nums;
+}
+.bayram-sanoq small {
+  font-size: 11px;
+  opacity: 0.75;
+  margin-top: 4px;
+}
+.bayram-banner .btn {
+  grid-column: 1 / -1;
+  justify-self: start;
+  background: var(--b-qizil);
+  color: #fff;
+  border-color: transparent;
+}
+.bayram-banner__archa {
+  position: absolute;
+  right: -10px;
+  bottom: -14px;
+  width: 120px;
+  opacity: 0.16;
+  pointer-events: none;
+}
+@media (max-width: 719px) {
+  .bayram-banner {
+    grid-template-columns: 1fr;
+  }
+  .bayram-sanoq span {
+    min-width: 0;
+    flex: 1;
+  }
+}
+
+/* ---------- marafon sahifasi ---------- */
+.mf {
+  display: grid;
+  gap: 16px;
+}
+.mf-kunlar {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 8px;
+}
+@media (max-width: 719px) {
+  .mf-kunlar {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+.mf-kun {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 10px 4px;
+  border-radius: 14px;
+  background: var(--yuza-2);
+  color: var(--matn-2);
+  font-weight: 700;
+}
+.mf-kun small {
+  font-size: 11px;
+  font-weight: 600;
+}
+.mf-kun--oldi {
+  background: var(--b-yashil);
+  color: #fff;
+}
+.mf-kun--bugun,
+.mf-kun--tayyor {
+  outline: 3px solid var(--b-qizil);
+  background: #fff;
+  color: var(--matn);
+}
+.mf-kun--otdi {
+  opacity: 0.5;
+}
+.mf-progress {
+  height: 12px;
+  border-radius: 99px;
+  background: var(--yuza-2);
+  overflow: hidden;
+}
+.mf-progress i {
+  display: block;
+  height: 100%;
+  background: repeating-linear-gradient(135deg, var(--b-qizil) 0 10px, #fff 10px 14px);
+  border-radius: inherit;
+  transition: width 0.4s;
+}
+.mf-bosh h1 {
+  font: 400 clamp(28px, 4vw, 40px) / 1.1 var(--b-shrift);
+  color: var(--b-yashil);
+  margin: 0;
+}
+.mf-holat {
+  display: grid;
+  gap: 12px;
+}
+.mf-qator {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+.mf-qator strong {
+  font: 800 22px / 1 var(--f-sarlavha);
+}
+.mf-bugun {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.mf-bugun p {
+  margin: 0;
+}
+.segment {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+/* bosh sahifada banner hero ostida, to'liq kenglikda (telefonda ham hero'dan keyin) */
+.uy .bayram-banner {
+  order: 0;
+  grid-column: 1 / -1;
+}

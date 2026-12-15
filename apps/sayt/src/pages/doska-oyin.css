@@ -1983,3 +1983,190 @@ button.dg-yo {
 .dt-qorongi .ds-taymer strong {
   color: var(--dt-matn);
 }
+
+/* ================= Y3-Y7 (15.12): Dars doskasi — bitta tartib, to'liq ekran ================= */
+.dg {
+  min-height: calc(100dvh - 120px);
+}
+.dg-tana {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.dg-tana > * {
+  flex: 1;
+}
+.dg--markaz .dg-markaz {
+  display: flex;
+  flex-direction: column;
+}
+/* Y5: 4×3 teng to'r, ekranni to'liq to'ldiradi */
+.dg--markaz .dg-oyinlar {
+  flex: 1;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 1fr;
+}
+.dg--markaz .dg-oyin {
+  min-height: 0;
+}
+.dg--markaz .dg-oyin__asosiy {
+  height: 100%;
+  min-height: 140px;
+  padding: 20px 22px;
+}
+.dg--markaz .dg-oyin__asosiy b {
+  font-size: clamp(20px, 1.9vw, 30px);
+}
+@media (max-width: 900px) {
+  .dg--markaz .dg-oyinlar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.dg-tasodif {
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-58%);
+  font: 900 clamp(90px, 9vw, 150px) / 1 var(--f-sarlavha);
+  opacity: 0.16;
+}
+/* Y6: «+» faqat ustiga kelganda (sensorli doskada xira ko'rinib turadi) */
+.dg-oyin__qosh {
+  opacity: 0;
+  transform: scale(0.8);
+  transition:
+    opacity 0.15s,
+    transform 0.15s;
+}
+.dg-oyin:hover .dg-oyin__qosh,
+.dg-oyin:focus-within .dg-oyin__qosh {
+  opacity: 1;
+  transform: none;
+}
+@media (hover: none) {
+  .dg-oyin__qosh {
+    opacity: 0.75;
+    transform: none;
+  }
+}
+/* Y7: pastda keng jamoa tablosi */
+.dg > .dg-jamoalar {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 12px;
+  margin: 0;
+}
+.dg > .dg-jamoalar .dg-jamoa {
+  gap: 12px;
+  padding: 12px 20px 12px 12px;
+  border: 0;
+  border-radius: 20px;
+  background: var(--j);
+  color: #fff;
+  box-shadow: 0 6px 0 color-mix(in srgb, var(--j) 60%, #000);
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+}
+.dg > .dg-jamoalar .dg-jamoa i {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: rgb(255 255 255 / 22%);
+}
+.dg > .dg-jamoalar .dg-jamoa__nom {
+  flex: 1;
+  width: auto;
+  min-width: 0;
+  color: #fff;
+  font: 700 clamp(15px, 1.3vw, 20px) / 1.1 var(--f-sarlavha);
+}
+.dg > .dg-jamoalar .dg-jamoa strong {
+  margin-left: auto;
+  font: 800 clamp(30px, 3vw, 46px) / 1 var(--f-sarlavha);
+}
+.dg > .dg-jamoalar .dg-jamoa.on {
+  transform: translateY(-6px);
+  box-shadow:
+    0 0 0 4px #fff,
+    0 12px 0 color-mix(in srgb, var(--j) 60%, #000);
+}
+.dg > .dg-jamoalar .dg-nt {
+  background: rgb(0 0 0 / 25%);
+}
+
+/* ================= Y8/Y15 (15.12): «Yangi yil» temasi ================= */
+.jl-doska.dt-yangiyil .jl-boshqaruv {
+  background: #c41f31;
+  color: #fff;
+  border-bottom-color: transparent;
+}
+.jl-doska.dt-yangiyil .jl-kirish {
+  background: #fff;
+  color: #0f4f31;
+}
+.jl-doska.dt-yangiyil .jl-chiq {
+  background: rgb(255 255 255 / 16%);
+  color: #fff;
+}
+.jl.dt-yangiyil .o-yuqori {
+  position: relative;
+  background: #c41f31;
+  color: #fff;
+}
+/* Y19: bayram shrifti — o'yin nomlari va g'oliblar (savol matni oddiy qoladi) */
+html.bayram .dg-oyin__asosiy b,
+html.bayram .dg-nom,
+html.bayram .ds-yakun > h1,
+html.bayram .ds-pod strong {
+  font-family: var(--b-shrift);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+@media (min-width: 901px) {
+  .dg--markaz {
+    height: calc(100dvh - 124px);
+    min-height: 520px;
+  }
+  .dg--markaz .dg-tana,
+  .dg--markaz .dg-markaz,
+  .dg--markaz .dg-oyinlar {
+    min-height: 0;
+  }
+  .dg--markaz .dg-oyin__asosiy {
+    min-height: 0;
+  }
+}
+/* 15.12: telefonda temali kuchaytirgich tugmalari va yopish tugmasi (qorong'i temada ko'rinmay qolardi) */
+.jl[data-tema] .jl-pu__b {
+  background: var(--dt-yuza);
+  color: var(--dt-matn);
+  border-color: color-mix(in srgb, var(--dt-matn) 14%, transparent);
+  font-weight: 700;
+}
+.jl[data-tema] .jl-pu__b small {
+  color: inherit;
+  opacity: 0.7;
+  font-weight: 500;
+}
+.jl.dt-yangiyil .o-yop {
+  background: rgb(255 255 255 / 16%);
+  color: #fff;
+}
+/* 15.12: qorong'i temada g'oliblar ekrani o'qilsin */
+.jl-doska.dt-qorongi .ds-yakun h1,
+.jl-doska.dt-qorongi .ds-pod strong {
+  color: var(--dt-matn);
+}
+.jl-doska.dt-qorongi .ds-pod small {
+  color: color-mix(in srgb, var(--dt-matn) 75%, transparent);
+}
+.jl-doska.dt-qorongi .ds-yakun__qolgan .jl-jadval {
+  color: #1d1a14;
+}
+.jl-doska.dt-qorongi .ds-yakun__qolgan .jl-qiyin,
+.jl-doska.dt-qorongi .ds-yakun__qolgan .kz-izoh {
+  color: var(--dt-matn);
+}

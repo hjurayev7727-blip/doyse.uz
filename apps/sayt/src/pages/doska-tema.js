@@ -15,6 +15,8 @@ export const TEMALAR = {
   shokolad: ['Shokolad', '#2e2019', '#3d2b22', '#fbefe4', '#f0a35e', ['#e2574c', '#4d8fd6', '#e8b04b', '#5fae6e']],
   yalpiz: ['Yalpiz', '#e6f7ef', '#ffffff', '#11352a', '#13a36b', ['#e5484d', '#2f80ed', '#f2a900', '#13a36b']],
   olov: ['Olov', '#2a0d06', '#3d140a', '#fff0e6', '#ff6a2b', ['#ff3d3d', '#2f8fff', '#ffb22b', '#28b463']],
+  // Y8/Y15 (15.12): Yangi yil — klassik qizil-yashil + oltin; mavsumda (15.12–15.01) standart tema
+  yangiyil: ['Yangi yil', '#0f4f31', '#16603d', '#fffaf0', '#e8b23a', ['#d6283a', '#2f7be0', '#e8a317', '#2fa65a']],
 };
 export function temaQo(el, k = 'doyse', oz = {}) {
   const t = TEMALAR[k] || TEMALAR.doyse;
@@ -27,7 +29,8 @@ export function temaQo(el, k = 'doyse', oz = {}) {
   s.setProperty('--dt-urg', urg);
   J.forEach((c, i) => s.setProperty('--dt-j' + i, c));
   s.setProperty('--dt-rasm', oz.rasm ? `url("${oz.rasm}")` : 'none');
-  el.classList.toggle('dt-qorongi', ['tun', 'sud', 'kodeks', 'binafsha', 'neon', 'shokolad', 'olov'].includes(k));
+  el.classList.toggle('dt-qorongi', ['tun', 'sud', 'kodeks', 'binafsha', 'neon', 'shokolad', 'olov', 'yangiyil'].includes(k));
+  el.classList.toggle('dt-yangiyil', k === 'yangiyil');
 }
 export const temaNamuna = k => {
   const [nom, fon, yuza, , urg, J] = TEMALAR[k];

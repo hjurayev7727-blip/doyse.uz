@@ -12,6 +12,7 @@ import { TALAB, TAYYOR, shakl } from '../oyin/mexanika.js';
 import { MEXANIKA } from '../data/katalog.js';
 import { MEX_SAHNA } from './doska-sahna.js';
 import { KUYLAR, musiqa } from '../core/ovoz.js';
+import { bayrammi } from '../core/bayram.js';
 import { TEMALAR, temaNamuna, ozFon, ozFonSaqla, rasmKichrayt, shablonlar, shablonSaqla, shablonOchir, oxirgi, oxirgiSaqla } from './doska-tema.js';
 
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
@@ -54,7 +55,10 @@ export default async function jonliYangi() {
   }
   const mavzular = [...MAV.values()].filter(m => m.tur.has('quiz'));
   const q = new URLSearchParams(location.search);
-  const st = { ...STANDART, ...(oxirgi() || {}) };
+  // Y15/Y12 (15.12): mavsumda Yangi yil temasi va kuyi standart; mavsumdan oldingi tanlov ularni bosib ketmaydi
+  const ox = oxirgi() || {};
+  const bay = bayrammi();
+  const st = { ...STANDART, ...(bay ? { tema: 'yangiyil', mus: 'yangiyil' } : {}), ...ox, ...(bay && !ox.bay ? { tema: 'yangiyil', mus: 'yangiyil' } : {}) };
   if (q.get('rj')) st.rj = q.get('rj');
   const tanlangan = new Set((q.get('set') || '').split(',').filter(x => MAV.has(x)));
   const oz = []; // o'z savollarim
@@ -325,7 +329,7 @@ export default async function jonliYangi() {
     const r = await api('web.live.new', { token: S.token, stok: S.stok, ...body });
     b.disabled = false;
     if (r.err) return mount(xabar, h('p.imt-ogoh', xm(r.err)));
-    oxirgiSaqla({ ...st });
+    oxirgiSaqla({ ...st, bay: bayrammi() ? 1 : 0 });
     bor('/doska/' + r.code);
   };
 
