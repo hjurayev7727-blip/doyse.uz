@@ -79,9 +79,16 @@ const OLCHAM = { 375: { viewport: { width: 375, height: 812 }, isMobile: true, h
 /* ---------- brauzer ---------- */
 const LOKAL = '/Users/sultan/.cache/puppeteer/chrome-headless-shell/mac_arm-159.0.8154.59/chrome-headless-shell-mac-arm64/chrome-headless-shell';
 const yolB = process.env.CHROME || (existsSync(LOKAL) ? LOKAL : undefined);
-// har oynaga alohida brauzer: macOS'dagi --single-process kontekst yopilganda butun brauzerni o'chiradi
-const ochish = () =>
-  chromium.launch({ executablePath: yolB, args: process.platform === 'darwin' ? ['--single-process', '--no-zygote'] : [] });
+// macOS: --single-process kontekst yopilganda butun brauzerni o'chiradi va har ishga tushish IOSurface limitini yeydi —
+// shuning uchun bitta brauzer oxirigacha ishlatiladi, kontekstlar yopilmaydi, GPU o'chiq
+const MAC = ['--single-process', '--no-zygote', '--disable-gpu', '--disable-gpu-compositing', '--disable-gpu-memory-buffer-compositor-resources', '--disable-gpu-rasterization', '--disable-software-rasterizer'];
+let brauzer = null;
+const ochish = () => (brauzer ||= chromium.launch({ executablePath: yolB, args: process.platform === 'darwin' ? MAC : [], timeout: 90000 }));
+const yopish = async () => {
+  const b = brauzer;
+  brauzer = null;
+  await (await b?.catch(() => null))?.close().catch(() => {});
+};
 const TUR = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.mp3': 'audio/mpeg', '.mp4': 'video/mp4', '.webmanifest': 'application/manifest+json' };
 const ASOS = 'https://doyse.uz';
 const faylmi = f => existsSync(f) && statSync(f).isFile();
@@ -99,7 +106,7 @@ async function oyna(rol, en) {
   const p = await c.newPage();
   p.setDefaultTimeout(30000);
   p.joriy = '';
-  p.yop = () => b.close().catch(() => {});
+  p.yop = () => p.goto(ASOS + '/robots.txt').catch(() => {}); // sahifa taymerlari to'xtaydi (about:blank'da localStorage yopiq)
   const qayer = () => `${p.joriy} [${rol}, ${en}px]`;
   let yolda = 0;
   let oxirgi = Date.now();
@@ -158,7 +165,8 @@ async function oyna(rol, en) {
       const eni = d.clientWidth;
       const ortiq = Math.max(d.scrollWidth, document.body.scrollWidth) - eni;
       // chiqib turgan element: surilish sababini hisobotda ko'rsatish uchun
-      const aybdor = ortiq > 1 && [...document.querySelectorAll('body *')].filter(e => e.getBoundingClientRect().right > eni + 1 && getComputedStyle(e).position !== 'fixed').sort((a, b) => b.getBoundingClientRect().right - a.getBoundingClientRect().right)[0];
+      const chiqqan = q => [...document.querySelectorAll(q)].filter(e => e.getBoundingClientRect().right > eni + 1).sort((a, b) => b.getBoundingClientRect().right - a.getBoundingClientRect().right)[0];
+      const aybdor = ortiq > 1 && (chiqqan('#main *') || chiqqan('body *'));
       return { nom: document.title, matn: document.querySelector('#main')?.innerText.trim().length || 0, ortiq, aybdor: [aybdor?.parentElement?.parentElement, aybdor?.parentElement, aybdor].filter(Boolean).map(e => e.tagName.toLowerCase() + String(e.getAttribute('class') || '').trim().replace(/^(?=.)|\s+/g, '.')).join(' > ') };
     });
   p.tekshir = async () => {
@@ -175,14 +183,26 @@ async function oqim(ishlar) {
   const L = [...ishlar];
   await Promise.all(Array.from({ length: PAR }, async () => { while (L.length) await L.shift()(); }));
 }
-const urin = async (p, y, ish) => {
-  p.joriy = y;
-  try {
-    await ish();
-  } catch (e) {
-    p.xato('ochilmadi: ' + e.message.split('\n')[0]);
+/** Bitta manzilni tekshiradi. Brauzer jarayonining o'zi yiqilsa (lokal --single-process) — yangi brauzerda bir marta qayta; yana yiqilsa — xato. */
+async function urin(w, y, ish) {
+  for (let n = 0; ; n++) {
+    try {
+      if (!w.p) {
+        w.p = await oyna(w.rol, w.en);
+        if (w.avval) await w.p.och(w.avval);
+      }
+      w.p.joriy = y;
+      return await ish(w.p);
+    } catch (e) {
+      const yiqildi = /has been closed|crashed/i.test(e.message);
+      if (yiqildi) {
+        if (!w.p || !w.p.context().browser()?.isConnected()) await yopish();
+        w.p = null;
+      }
+      if (!yiqildi || n) return xato(`${y} [${w.rol}, ${w.en}px]`, 'ochilmadi: ' + e.message.split('\n')[0]);
+    }
   }
-};
+}
 
 /* ---------- 1. Sahifalar (va ulardagi havolalar) ---------- */
 const havolalar = new Map(); // href → { rol, manba }
@@ -191,17 +211,17 @@ const sahifalar = [];
 if (kerak('sahifa') || kerak('havola'))
   for (const rol of ['mehmon', 'talaba', 'ustoz'])
     for (const en of [375, 1440]) sahifalar.push(async () => {
-      const p = await oyna(rol, en);
+      const w = { rol, en };
       for (const y of YOLLAR) {
         if (rol === 'ustoz' && !/^\/(studiya|dars|kabinet)?(\?|\/|$)/.test(y)) continue; // ustozga boshqa ko'rinish faqat shu bo'limlarda
-        await urin(p, y, async () => {
+        await urin(w, y, async p => {
           await p.och(y);
           await p.tekshir();
           son.sahifa++;
           for (const h of await p.evaluate(() => [...document.querySelectorAll('a[href^="/"]')].map(a => a.getAttribute('href')))) if (!h.startsWith('//') && !havolalar.has(h)) havolalar.set(h, { rol, manba: y });
         });
       }
-      await p.yop();
+      await w.p?.yop();
     });
 await oqim(sahifalar);
 
@@ -212,25 +232,24 @@ if (kerak('havola'))
   for (const rol of ['mehmon', 'talaba', 'ustoz']) ishlar.push(async () => {
     const L = [...havolalar].filter(([, x]) => x.rol === rol);
     if (!L.length) return;
-    const p = await oyna(rol, 1440);
-    await p.och('/');
+    const w = { rol, en: 1440, avval: '/' };
     for (const [h, { manba }] of L) {
       const nom = h + ' ← ' + manba;
       const yol = new URL(h, ASOS).pathname;
       son.havola++;
       // ilovadan tashqari statik sahifa yoki fayl: dist'da yoki _redirects'da bo'lishi shart (router.js STATIK bilan bir xil)
       if (/^\/(panel|doska|shtab|od|legacy)(\/?$|\.html$|\/.*\.)/.test(yol) || /\.[a-z0-9]{2,5}$/i.test(yol)) {
-        if (![yol, yol + '.html', join(yol, 'index.html')].some(f => faylmi(join(DIST, f))) && !yonaltir.includes(yol)) (p.joriy = nom), p.xato('havola: fayl yo‘q');
+        if (![yol, yol + '.html', join(yol, 'index.html')].some(f => faylmi(join(DIST, f))) && !yonaltir.includes(yol)) xato(`${nom} [${rol}]`, 'havola: fayl yo‘q');
         continue;
       }
       if (yol.startsWith('/api')) continue;
-      await urin(p, nom, async () => {
+      await urin(w, nom, async p => {
         await p.ot(h);
         p.joriy = nom;
         if (/topilmadi/i.test((await p.holat()).nom)) p.xato('havola «Sahifa topilmadi»ga tushdi');
       });
     }
-    await p.yop();
+    await w.p?.yop();
   });
 
 /* ---------- 3. O'yinlar: «Boshlash» → birinchi savol ---------- */
@@ -239,10 +258,10 @@ const xoh = oyinList().find(g => g.fan === 'xoh');
 const OYIN_QOSHIMCHA = { ord: xoh ? `?set=${xoh.fan}-${xoh.t}` : '' };
 if (kerak('oyin'))
   for (const en of [375, 1440]) ishlar.push(async () => {
-    const p = await oyna('talaba', en);
+    const w = { rol: 'talaba', en };
     for (const o of OYIN) {
       const y = '/oyin/' + o.id + (OYIN_QOSHIMCHA[o.id] || '');
-      await urin(p, y, async () => {
+      await urin(w, y, async p => {
         await p.och(y);
         await p.tekshir();
         await p.locator('.oy-boshlash .btn').click();
@@ -261,15 +280,15 @@ if (kerak('oyin'))
         son.oyin++;
       });
     }
-    await p.yop();
+    await w.p?.yop();
   });
 
 /* ---------- 4. Mashqlar: birinchi savol ---------- */
 if (kerak('mashq'))
   for (const en of [375, 1440]) ishlar.push(async () => {
-    const p = await oyna('talaba', en);
+    const w = { rol: 'talaba', en };
     for (const y of MASHQ)
-      await urin(p, y, async () => {
+      await urin(w, y, async p => {
         await p.och(y);
         const boshla = p.locator('#main button:visible', { hasText: /^\s*Boshlash/ }).first();
         if (!(await p.locator('.imt-savol').count()) && (await boshla.count())) await boshla.click();
@@ -277,10 +296,11 @@ if (kerak('mashq'))
         await p.tekshir();
         son.mashq++;
       });
-    await p.yop();
+    await w.p?.yop();
   });
 
 await oqim(ishlar);
+await yopish();
 console.log(`smoke: ${DIST}`);
 console.log(`  ${son.sahifa} sahifa ochilishi, ${son.havola} havola, ${son.oyin}/${OYIN.length * 2} o‘yin, ${son.mashq}/${MASHQ.length * 2} mashq (375 va 1440 px)`);
 if (notanish.size) console.log('  eslatma — soxta API bilmagan amallar: ' + [...notanish].sort().join(', '));
