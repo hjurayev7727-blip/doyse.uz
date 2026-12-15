@@ -72,6 +72,8 @@ export async function gidSavol(S, gid, n = 30) {
   for (const p of g.pairs || []) if (Array.isArray(p) && p[1]) qs.push({ q: String(p[0]), j: String(p[1]) });
   return { title: g.title, qs: qs.slice(0, 60) };
 }
+// bitta savol darsda ikki marta (o'yinda va nazoratda) berilgan bo'lishi mumkin
+export const takrorsiz = Q => Q.filter((q, i) => Q.findIndex(x => x.q === q.q) === i);
 const ulush = (rows, i) => {
   const B = rows.map(x => x.a?.[i]).filter(v => '10.'.includes(v ?? ' '));
   return B.length ? B.filter(v => v !== '1').length / B.length : rows.some(x => x.a?.[i] === '0') ? 0.01 : 0;
@@ -87,13 +89,14 @@ export async function savollar(S, tg, b) {
     if (b.xato)
       return {
         title: run.nm + ': xatolar ustida',
-        qs: Q.map((q, i) => [ulush(run.rows || [], i), q])
-          .filter(([x, q]) => x && (q.o || q.w || q.tur))
-          .sort((a, c) => c[0] - a[0])
-          .slice(0, 30)
-          .map(x => x[1]),
+        qs: takrorsiz(
+          Q.map((q, i) => [ulush(run.rows || [], i), q])
+            .filter(([x, q]) => x && (q.o || q.w || q.tur))
+            .sort((a, c) => c[0] - a[0])
+            .map(x => x[1]),
+        ).slice(0, 30),
       };
-    const T = Q.filter(q => q.o || q.w || q.tur);
+    const T = takrorsiz(Q.filter(q => q.o || q.w || q.tur));
     if (T.length) return { title: run.nm, qs: T };
     les = run.les;
   }

@@ -180,7 +180,7 @@ assert.deepEqual([vq.qs.length, vq.qs[1].j], [8, 'B1']);
 
 // sinf xatolaridan yangi o'yin
 const X = await so('web.varaq', { token: T, run: run.id, xato: 1 });
-assert.ok(X.qs.length >= 8);
+assert.equal(X.qs.length, 8, 'ikki marta berilgan savol bir marta');
 
 // vazifa: sinf xatolari, istalgan o'yin va nazorat — natija jurnalga (gtr_)
 const hw = o => so('web.dars.hw', { token: T, run: run.id, until: ertaga, ...o });

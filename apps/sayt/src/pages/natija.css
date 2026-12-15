@@ -39,7 +39,7 @@
 .nt-qiyin {
   display: grid;
   gap: var(--s3);
-  margin: var(--s3) 0 0;
+  margin: var(--s3) 0 var(--s4);
   padding: 0;
   list-style: none;
 }
@@ -71,6 +71,15 @@
 .vb-forma [hidden],
 .imt-soat[hidden] {
   display: none;
+}
+.nt-raqam,
+.vq-savol,
+.vq-kalit ol {
+  list-style: decimal;
+}
+.vq-kalit ol {
+  margin: var(--s3) 0 0;
+  padding-left: 28px;
 }
 .nz-kuzatuv {
   width: 100%;

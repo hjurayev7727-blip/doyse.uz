@@ -119,7 +119,7 @@ export function nazoratKuzatuv(id) {
       el,
       h('div.jl-kp', [[r.rows.length, 'boshladi'], [topshirdi, 'topshirdi'], [r.rows.filter(x => x.f).length, 'oynadan chiqdi']].map(([a, b]) => h('div.karta', h('strong', String(a)), h('span', b)))),
       r.rows.length
-        ? h('section.karta.dn-jadval__o', h('table.jd', h('thead', h('tr', h('th', 'Ism'), h('th', 'Javob'), h('th', 'Natija'), h('th', 'Oynadan chiqish'))), h('tbody', r.rows.map(x => h('tr', h('td', x.n), h('td', x.jav + ' / ' + r.n), h('td', x.y ? h('strong', Math.round((100 * x.ok) / r.n) + '%') : '—'), h('td', x.f ? h('span.belgi.belgi--xato', x.f + ' marta' + (x.fs ? ', ' + daq(x.fs) : '')) : '—'))))))
+        ? h('section.karta.dn-jadval__o', h('table.jd', h('thead', h('tr', h('th', 'Ism'), h('th', 'Javob'), h('th', r.dars ? 'Holat' : 'Natija'), h('th', 'Oynadan chiqish'))), h('tbody', r.rows.map(x => h('tr', h('td', x.n), h('td', x.jav + ' / ' + r.n), h('td', !x.y ? '—' : r.dars ? h('strong', 'Topshirdi') : h('strong', Math.round((100 * x.ok) / r.n) + '%')), h('td', x.f ? h('span.belgi.belgi--xato', x.f + ' marta' + (x.fs ? ', ' + daq(x.fs) : '')) : '—'))))))
         : bosh({ ikonka: 'soat', nom: 'Hali hech kim boshlamadi', matn: 'Talaba ishni ochishi bilan shu yerda ko‘rinadi.' }),
       !r.dars && Q.length ? h('section.karta', h('h2.h3', 'Eng qiyin savollar'), h('ul.ug-top', Q.map(q => h('li', h('span', q.q), h('strong', q.x + '%'))))) : null,
     );

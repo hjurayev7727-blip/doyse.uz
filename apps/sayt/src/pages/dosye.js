@@ -3,6 +3,7 @@
 // Server o'zgarmaydi: web.dosye.my, web.dosye.run.
 import './imtihon.css';
 import './jonli.css';
+import './natija.css';
 import { h, sana } from '../core/dom.js';
 import { api } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
@@ -131,7 +132,7 @@ async function xatolar(id) {
           }),
         )
       : null,
-    h('section.karta.imt-tahlil-blok', h('ol.nt-qoida', L.map(q => h('li', h('p', h('strong', q.q)), h('p', q.o ? q.o[q.c] : q.j), q.e ? h('p.kichik', q.e) : null)))),
+    h('section.karta.imt-tahlil-blok', h('ol.nt-qoida.nt-raqam', L.map(q => h('li', h('p', h('strong', q.q)), h('p', q.o ? q.o[q.c] : q.j), q.e ? h('p.kichik', q.e) : null)))),
   );
   return { title: nom, node: ildiz };
 }

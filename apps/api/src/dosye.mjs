@@ -9,7 +9,7 @@ import { rl } from './sayt4.mjs';
 import { now } from './util.mjs';
 import { ansKey } from './taqdim.mjs';
 import { ANS_T } from './dars.mjs';
-import { testmi, togri } from './nazorat.mjs';
+import { testmi, takrorsiz, togri } from './nazorat.mjs';
 
 const RUN_RE = /^[a-z0-9]{8}$/,
   digits = c =>
@@ -191,7 +191,7 @@ export const PUBLIC_DOSYE = {
     // 16.12: o'z xatolari — to'liq savol va javobi bilan (dars tugagan, kalit ochiq)
     const A = run.rows?.find(x => x.tg === s.tg)?.a || '',
       Q = A && b.xato ? (await S.get('ntq_' + host + '_' + id)) || [] : [];
-    const xato = Q.filter((_, i) => A[i] === '0' || A[i] === '.').map(q =>
+    const xato = takrorsiz(Q.filter((_, i) => A[i] === '0' || A[i] === '.')).map(q =>
       testmi(q) ? { q: q.q, o: q.o, c: q.c, e: q.e || '' } : { q: q.q, j: togri(q) },
     );
     return {

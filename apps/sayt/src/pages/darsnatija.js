@@ -168,7 +168,7 @@ function jadval(Q, rows) {
         ),
       ),
     ),
-    h('details', h('summary', 'Savollar ro‘yxati'), h('ol.nt-qoida', Q.map(q => h('li', h('p', q.q), q.j ? h('p.kichik', q.j) : null)))),
+    h('details', h('summary', 'Savollar ro‘yxati'), h('ol.nt-qoida.nt-raqam', Q.map(q => h('li', h('p', q.q), q.j ? h('p.kichik', q.j) : null)))),
   );
 }
 
