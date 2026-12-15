@@ -62,9 +62,16 @@
   font-variant-numeric: tabular-nums;
   flex: none;
 }
+/* 15.12: oxirgi 5 daqiqa — qizil va sekin pulsatsiya */
 .imt-soat--kam {
-  background: var(--xato-och);
-  color: var(--xato);
+  background: var(--xato);
+  color: #fff;
+  animation: imt-puls 1.8s ease-in-out infinite;
+}
+@keyframes imt-puls {
+  50% {
+    box-shadow: 0 0 0 6px color-mix(in srgb, var(--xato) 22%, transparent);
+  }
 }
 .imt-xarita-tugma {
   display: none;
@@ -200,6 +207,40 @@
   font-size: 13px;
   flex: none;
 }
+/* 15.12: A B C D — jonli o'yin telefon tugmalari ranglarida, yumshoq */
+.imt-v:where(:nth-child(4n + 1)) {
+  --h: var(--dt-j0);
+}
+.imt-v:where(:nth-child(4n + 2)) {
+  --h: var(--dt-j1);
+}
+.imt-v:where(:nth-child(4n + 3)) {
+  --h: var(--dt-j2);
+}
+.imt-v:where(:nth-child(4n)) {
+  --h: var(--dt-j3);
+}
+.imt-v__harf {
+  background: color-mix(in srgb, var(--h, var(--matn-3)) 16%, var(--yuza));
+  color: color-mix(in srgb, var(--h, var(--matn-3)) 78%, var(--matn));
+}
+.imt-v:active:not(:disabled) {
+  transform: scale(0.985);
+}
+.imt-v--tanlangan {
+  animation: imt-bos 220ms var(--ease);
+}
+@keyframes imt-bos {
+  40% {
+    transform: scale(0.98);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .imt-soat--kam,
+  .imt-v--tanlangan {
+    animation: none;
+  }
+}
 .imt-v--tanlangan {
   border-color: var(--sariq);
   background: var(--sariq-och);
@@ -275,7 +316,7 @@
   min-width: 40px;
   border: 1px solid var(--chiziq);
   border-radius: 10px;
-  background: var(--yuza);
+  background: var(--yuza-2);
   color: var(--matn);
   font: inherit;
   font-size: 14px;
@@ -290,14 +331,14 @@ i.imt-n {
   cursor: default;
 }
 .imt-n--javob {
-  background: var(--kok);
-  border-color: var(--kok);
+  background: var(--ok);
+  border-color: var(--ok);
   color: #fff;
 }
 .imt-n--belgi {
-  background: var(--sariq-och);
+  background: var(--sariq);
   border-color: var(--sariq-bos);
-  color: var(--diqqat);
+  color: var(--ustida-sariq);
 }
 .imt-n--joriy {
   box-shadow: 0 0 0 2px var(--yuza), 0 0 0 4px var(--sariq);
@@ -1582,3 +1623,55 @@ i.imt-n {
 .duel-katta:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(0,0,0,.12); }
 .duel-katta:active { transform: scale(.98); }
 @media (max-width: 559px) { .duel-ikki { grid-template-columns: 1fr; } .duel-katta { min-height: 130px; } }
+
+/* ---------- 15.12: natija — zaif mavzular grafigi ---------- */
+.nt-zaif {
+  display: grid;
+  gap: var(--s3);
+  padding: var(--s5);
+}
+.nt-zaif__r {
+  display: grid;
+  gap: var(--s3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.nt-zaif li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px var(--s3);
+  font-size: 15px;
+}
+.nt-zaif__nom {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.nt-zaif__son {
+  color: var(--matn-2);
+  font-variant-numeric: tabular-nums;
+}
+.nt-zaif__yol {
+  grid-column: 1 / -1;
+  height: 10px;
+  border-radius: var(--r-pill);
+  background: var(--yuza-2);
+  overflow: hidden;
+}
+.nt-zaif__yol i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--xato);
+}
+.nt-zaif__yol i.orta {
+  background: var(--sariq);
+}
+.imt-ball__halqa {
+  width: 176px;
+  height: 176px;
+}
+.imt-ball__halqa strong {
+  font-size: 44px;
+}

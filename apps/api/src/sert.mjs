@@ -290,7 +290,12 @@ export const PUBLIC_SERT = {
       id,
       vaqt,
       title: rasmiy ? 'Rasmiy formatdagi sinov' : Q.nom,
-      savollar: items.map((x, i) => ({ i, tur: x.r.tur, q: raqamla(x.r.q), o: x.ix ? raqamO(x.ix.map(k => x.o[k])) : null })),
+      savollar: items.map((x, i) => ({
+        i,
+        tur: x.r.tur,
+        q: raqamla(x.r.q),
+        o: x.ix ? raqamO(x.ix.map(k => x.o[k])) : null,
+      })),
     };
   },
 
@@ -373,7 +378,9 @@ export const PUBLIC_SERT = {
     }
     const ids = L.map(x => x[0]);
     const R = await S.db
-      .prepare(`SELECT id, tur, q, o, c, javob, e, modda FROM sert_savol WHERE id IN (${ids.map(() => '?').join(',')})`)
+      .prepare(
+        `SELECT id, qonun, tur, q, o, c, javob, e, modda FROM sert_savol WHERE id IN (${ids.map(() => '?').join(',')})`,
+      )
       .bind(...ids)
       .all();
     const by = new Map((R.results || []).map(r => [r.id, r]));
@@ -389,17 +396,27 @@ export const PUBLIC_SERT = {
       if (r.tur === 'o') {
         const acc = J(r.javob, []),
           ok = a != null && String(a).trim() !== '' && (mos(a, acc) || (await aiMos(S, b, who, r.q, acc, a)));
-        res.push({ i, tur: r.tur, ok: ok ? 1 : 0, javob: acc[0] || '', sizniki: str(a, 300), e: r.e, s: r.modda });
+        res.push({
+          i,
+          qo: r.qonun,
+          tur: r.tur,
+          ok: ok ? 1 : 0,
+          javob: acc[0] || '',
+          sizniki: str(a, 300),
+          e: r.e,
+          s: r.modda,
+        });
       } else {
         const o = J(r.o, []),
           j = Number.isInteger(a) ? a : -1,
           ok = j >= 0 && ix?.[j] === r.c;
         res.push({
           i,
+          qo: r.qonun, // zaif mavzular grafigi uchun
           tur: r.tur,
           ok: ok ? 1 : 0,
           c: ix ? ix.indexOf(r.c) : r.c,
-          javob: o[r.c] || '',
+          javob: raqamla(o[r.c]) || '',
           e: r.e,
           s: r.modda,
         });

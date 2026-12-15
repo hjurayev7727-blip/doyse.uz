@@ -33,6 +33,25 @@
   --diqqat: #8a5a00;
   --diqqat-och: #fff4d1;
 
+  /* jonli o'yin tugmalari va test harflari: A B C D */
+  --dt-j0: #e5323c;
+  --dt-j1: #1f6fd6;
+  --dt-j2: #d99a00;
+  --dt-j3: #2c9a3e;
+  /* 15.12: 6 ta yumshoq yordamchi rang — faqat fan va dars qoliplari belgilarida (fon · belgi) */
+  --p1: #fde3e1;
+  --p1-t: #b3261e;
+  --p2: #dfeafd;
+  --p2-t: #1f55b0;
+  --p3: #dcf3e6;
+  --p3-t: #17703f;
+  --p4: #fff0c2;
+  --p4-t: #8a5a00;
+  --p5: #ebe3fb;
+  --p5-t: #5f3bb0;
+  --p6: #d9f1f3;
+  --p6-t: #0f6670;
+
   /* shisha (H1, J2): faqat panel va menyularda */
   /* 12.12 (G1, H4): suzuvchi qismlar — menyu, yuqori panel, tablar, avatar menyusi, Murojaat oynasi */
   --shisha: rgba(255, 255, 255, 0.9); /* U35 (13.12): shisha qoladi, ko'proq oq */
