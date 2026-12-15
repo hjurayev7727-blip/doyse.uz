@@ -221,8 +221,8 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
           // J21: qiyin savolni umumiy chatga — «Do'stdan so'rash»
           !tog && S.stok && tugma('Do‘stdan so‘rash', { tur: 'oq', kichik: true, ikonka: 'chat', onclick: () => import('./chat.js').then(m => m.yuborishOyna({ k: 'q', t: q.q, o: q.o || [] })) }),
         ),
-      // vaqtli rejimlarda (blits, sprint, duel) savol ostida chalg'itmaydi — xabar natijadagi xatolar ro'yxatidan beriladi
-      !R.blits && !R.sprint && ishonch({ tuzgan: DOYSE_MUALLIF, id: q.id, fan: savolFani(rejim, query), q: q.q }),
+      // vaqtli rejimlarda (blits, sprint, duel) faqat muallif qatori: havola chalg'itadi — xabar natijadagi xatolar ro'yxatidan beriladi
+      R.blits || R.sprint ? muallif({ tuzgan: DOYSE_MUALLIF }) : ishonch({ tuzgan: DOYSE_MUALLIF, id: q.id, fan: savolFani(rejim, query), q: q.q }),
     );
     mount(
       pastki,

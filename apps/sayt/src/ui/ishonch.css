@@ -12,6 +12,11 @@
   font-size: 13px;
   color: var(--matn-3);
 }
+/* vaqtli savol kartasida yakka turganda — bitta kichik qator */
+.imt-savol > .ish-muallif,
+.ap-savol > .ish-muallif {
+  margin-top: var(--s3);
+}
 .ish-xato {
   min-height: 44px;
   padding: 0;

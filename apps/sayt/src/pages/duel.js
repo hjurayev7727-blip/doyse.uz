@@ -9,6 +9,7 @@ import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, tugma, blok, qator, qadamlar } from '../ui/komponent.js';
 import { tgUlash } from '../ui/ulashish.js';
 import { ikon } from '../ui/ikon.js';
+import { DOYSE_MUALLIF, muallif } from '../ui/ishonch.js';
 import { duelChaqir } from '../ui/odamtanla.js';
 
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
@@ -148,6 +149,7 @@ async function jonli(id) {
             h('button.imt-v', { type: 'button', role: 'radio', disabled: kutish || !!oxirgi, 'aria-checked': 'false', onclick: () => javob(i, j) }, h('span.imt-v__harf', 'ABCD'[j]), h('span.imt-v__matn', v)),
           ),
         ),
+        muallif({ tuzgan: DOYSE_MUALLIF }),
       ),
     );
   }
