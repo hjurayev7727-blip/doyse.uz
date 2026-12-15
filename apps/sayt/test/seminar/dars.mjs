@@ -123,6 +123,7 @@ const TEK = () => {
     if (
       !r.width ||
       !r.height ||
+      r.width <= 1 || // ekran o'qigich uchun yashirilgan matn (yig'ilgan chap ro'yxat)
       e.closest('.ds-bezak,.ds-konfetti,.sayt-menyu') ||
       getComputedStyle(e).visibility === 'hidden'
     )
