@@ -87,6 +87,9 @@ yol('/studiya/pult', () => import('./pages/pult.js'), { ichki: true });
 yol('/studiya/dars/:id', () => import('./pages/darsmuharrir.js'), { ichki: true });
 yol('/studiya/dars/:id/nusxa', () => import('./pages/darsmuharrir.js').then(m => ({ default: m.nusxaSahifa })));
 yol('/studiya/dars/:id/efir', () => import('./pages/efir.js'), { ichki: true, toliq: true });
+yol('/studiya/ai-savol', () => import('./pages/ai-savol.js')); // 16.12
+for (const y of ['/studiya/talaba-savol/:kod?', '/savol/:kod?']) yol(y, () => import('./pages/talaba-savol.js'));
+yol('/kutubxona/:id?', () => import('./pages/kutubxona.js'));
 yol('/notes/:set?', () => import('./pages/notes.js'));
 yol('/dosye/:id?/:bolim?', () => import('./pages/dosye.js'));
 yol('/chat/:room?', () => import('./pages/chat.js'));
