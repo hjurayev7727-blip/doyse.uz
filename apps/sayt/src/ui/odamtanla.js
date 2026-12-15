@@ -5,12 +5,12 @@ import { S } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { ikon } from './ikon.js';
 import { harflar } from './qobiq.js';
-import { xabarnoma, tugma } from './komponent.js';
+import { xabarnoma, tugma, skelet } from './komponent.js';
 
 export function odamTanla(nom = 'Kimni tanlaysiz?') {
   return new Promise(async ok => {
     let natija = null;
-    const ruyxat = h('div.ruyxat', h('p.kichik', 'Yuklanmoqda…'));
+    const ruyxat = h('div.ruyxat', skelet('qator', 2));
     const r0 = await api('y9.rooms', { stok: S.stok });
     const dm = (r0.rooms || []).filter(x => String(x.room || '').startsWith('f:')).map(x => ({ id: x.room.slice(2), n: x.title || 'Suhbatdosh' }));
     const chiz = L =>

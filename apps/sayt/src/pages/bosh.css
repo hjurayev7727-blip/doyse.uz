@@ -281,7 +281,7 @@
 .bk:hover { transform: translateY(-6px); box-shadow: 0 2px 4px rgb(16 24 40 / .06), 0 18px 36px rgb(16 24 40 / .14); }
 .bk:active { transform: scale(.98); }
 .bk__rasm { display: block; width: 100%; height: 112px; object-fit: cover; }
-.bk__bel { position: absolute; left: 14px; top: 90px; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; border: 3px solid var(--yuza, #fff); color: var(--r); background: color-mix(in srgb, var(--r) 14%, #fff); }
+.bk__bel { position: absolute; left: 14px; top: 90px; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; border: 3px solid var(--yuza, #fff); color: var(--rg); background: color-mix(in srgb, var(--rg) 14%, #fff); }
 .bk__mt { display: block; padding: 24px 14px 14px; }
 .bk__mt strong { display: block; font-size: 15.5px; }
 .bk__mt span { display: block; font-size: 13px; color: var(--matn-3, var(--matn-2)); margin-top: 3px; line-height: 1.35; }
@@ -403,9 +403,6 @@
   .uy-halqa__d { width: 64px; height: 64px; }
   .uy-yol__nom { font-size: 11px; }
 }
-.uy-qid--tel { height: 50px; margin: 0; }
-.uy-qid--tel input { font-size: 16px; }
-@media (min-width: 1024px) { .uy-qid--tel { display: none; } }
 @media (max-width: 1023px) {
   .uy-hero.uy-hero--oq { background: var(--oq, #fff); padding-top: 16px; padding-bottom: 18px; max-height: none; border: 0; border-bottom: 1px solid var(--chiziq, #eee); }
   .uy-hero--oq .uy-hero__ust { display: flex; align-items: center; gap: 12px; }
@@ -420,8 +417,7 @@
 .uy-asos, .uy-yon { display: contents; }
 .uy-asos > *, .uy-yon > * { margin-top: 0; margin-bottom: 0; }
 .uy section > .sek:first-child { margin-top: 0; }
-.uy-hero, .uy-imt { order: 0; }
-.uy-qid--tel { order: 1; }
+.uy-hero, .uy-imt, .uy-davom, .uy-fan, .uy-oyin { order: 0; }
 .uy-yol { order: 2; }
 .uy-tel-progress { order: 3; }
 .uy-bolim { order: 4; }
@@ -444,7 +440,7 @@
 }
 @media (min-width: 1200px) {
   .sahifa.uy { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: var(--s5); align-items: start; }
-  .uy-hero, .uy-imt { grid-column: 1 / -1; }
+  .uy-hero, .uy-imt, .uy-davom, .uy-fan, .uy-oyin { grid-column: 1 / -1; }
   .uy-asos, .uy-yon { display: flex; flex-direction: column; gap: var(--s5); min-width: 0; }
   .uy-tel-progress { display: none; }
   .uy-kom-progress { display: block; }
@@ -477,3 +473,17 @@
   .uy-hero--oq.uy-hero--demo .uy-hero__ust { grid-template-columns: 1fr; }
   .uy-demo { max-width: 520px; margin: 4px 8px 10px; }
 }
+
+/* ---------- 15.12: davom ettirish, seriya, qidiruv tugmasi ---------- */
+.uy-tez { display: flex; align-items: center; gap: 8px; flex: none; }
+.uy-seriya { padding: 8px 12px; border-radius: 999px; background: var(--sariq-och); color: var(--matn); font-weight: 700; font-size: 14px; white-space: nowrap; }
+.uy-seriya:hover { text-decoration: none; }
+@media (min-width: 1024px) { .uy-qidir { display: none; } }
+.uy-davom { display: flex; align-items: center; gap: 14px; padding: 14px 16px; color: var(--matn); }
+.uy-davom:hover { text-decoration: none; box-shadow: var(--soya-kotar); }
+.uy-davom__m { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.uy-davom__m small { color: var(--matn-2); font-size: 13px; }
+.uy-davom__m strong { font-size: 17px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bk__mt span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bk__mt { min-width: 0; }
+.bk-tor--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }

@@ -291,3 +291,7 @@
 /* Q31 (12.12) */
 .mavzu--bosiladi { cursor: pointer; }
 .mavzu--keyingi { outline: 2px solid var(--sariq, #ffd60a); border-radius: 14px; }
+
+/* 15.12: yo'l ko'rinishida ham O'qish va Test tugmalari */
+.yol__qadam .mavzu__amal { grid-column: 2; width: auto; padding-left: 0; }
+.yol__qadam .mavzu__amal .btn, .mavzu .mavzu__amal .btn { flex: 0 1 auto; }

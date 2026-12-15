@@ -210,7 +210,7 @@ async function oyin(id) {
 
 /* ---------- GIPER dasturi ---------- */
 async function giper(n) {
-  const yol = [...YOL, { nom: 'Darsliklar', url: '/sertifikat' }];
+  const yol = [...YOL, { nom: 'Darsliklar', url: '/sertifikat/darsliklar' }];
   if (!n)
     return sahifa(
       'GIPER dasturi',

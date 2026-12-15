@@ -4,9 +4,10 @@
 import { h, son } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { statistika, sertUy, imtihongacha, songgiQosh } from '../core/malumot.js';
-import { sarlavha, blok, xato, kirishKerak, progress, tugma, bosh, bolimBosh } from '../ui/komponent.js';
+import { sarlavha, blok, xato, kirishKerak, progress, tugma, bosh } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { bor } from '../core/router.js';
+import { imtihonKartalar } from '../ui/imtihon-karta.js';
 import './sertifikat.css';
 import NOTES from '../data/sert-notes.json';
 import GIPER from '../data/sert-giper.json';
@@ -21,21 +22,12 @@ export const SERT_XIZMAT = [
   { id: 'natijalar', nom: 'Natijalarim', izoh: 'Urinishlar tarixi va o‘sish', ikonka: 'grafik' },
 ];
 
-/** my.gov soha sahifasi: tepadagi rasmli kartalar. */
-const SERT_KARTA = [
-  // 12.12 (Sultan): tepada 4 ta karta — asosiy fishka, tablarni takrorlamaydi
-  { nom: 'Maktab darsliklari', url: '/sertifikat#sert-tab', rasm: '/rasm/kampus/auditoriya.webp' },
-  { nom: '40 ta qonun', url: '/sertifikat/qonunlar#sert-tab', rasm: '/rasm/muqova/kh.webp' },
-  { nom: 'Kitoblar', url: '/sertifikat#kitoblar', rasm: '/rasm/kampus/kutubxona.webp' },
-  { nom: 'Sinov imtihoni', url: '/sertifikat/sinov', rasm: '/rasm/muqova/b-aplus.webp' },
-];
-
 const TABLAR = [
-  { id: '', nom: 'Darsliklar' },
+  { id: 'darsliklar', nom: 'Darsliklar' },
   { id: 'qonunlar', nom: 'Qonunlar' },
 ];
 // 13.12 (Sultan: «Darslik va qonunchilik tablari qolsin, qolgani takror») — Testlar va Kitoblar tablari olib tashlandi
-const TAB_ID = new Set(TABLAR.map(t => t.id).filter(Boolean));
+const TAB_ID = new Set(TABLAR.map(t => t.id));
 const HAFTA = ['Du', 'Se', 'Ch', 'Pa', 'Ju', 'Sh', 'Ya'];
 /** 4 darslik (eski mini app Notes katalogi: 8-sinf 19, 9-sinf 25, 10-sinf 26, 11-sinf 24 dars). */
 export const DARSLIKLAR = NOTES.slice(0, 4).map(g => ({ sinf: parseInt(g.t, 10), nom: 'Davlat va huquq asoslari. ' + parseInt(g.t, 10) + '-sinf', darslar: g.l }));
@@ -47,7 +39,7 @@ export default async function sertifikat({ p }) {
   if (p.bolim === 'qonun') return (await import('./sert-material.js')).default({ tur: 'qonun' });
   // P42 (12.12): Natija tabi olib tashlandi — natijalar Kabinet › Natijalar › Sertifikat'da
   if (p.bolim === 'natija' || p.bolim === 'natijalar') return (bor('/kabinet/natijalar?t=sertifikat', { almashtir: true }), { node: h('div') });
-  if (p.bolim === 'testlar' || p.bolim === 'kitoblar' || p.bolim === 'darsliklar') return (bor('/sertifikat', { almashtir: true }), { node: h('div') });
+  if (p.bolim === 'testlar' || p.bolim === 'kitoblar') return (bor('/sertifikat', { almashtir: true }), { node: h('div') });
   if (p.bolim && !TAB_ID.has(p.bolim)) return (await import('./sert-xizmat.js')).default({ id: p.bolim });
   const tab = p.bolim || '';
 
@@ -63,11 +55,11 @@ export default async function sertifikat({ p }) {
   const tabNav = h(
     'nav.ichki-tab',
     { id: 'sert-tab', 'aria-label': 'Sertifikat bo‘limlari' },
-    ...TABLAR.map(t => h('a', { href: '/sertifikat' + (t.id ? '/' + t.id : ''), class: t.id === tab ? 'faol' : '', 'aria-current': t.id === tab ? 'page' : null }, t.nom)),
+    ...TABLAR.map(t => h('a', { href: '/sertifikat/' + t.id, class: t.id === tab ? 'faol' : '', 'aria-current': t.id === tab ? 'page' : null }, t.nom)),
   );
 
-  let ichi;
-  if (tab === '') {
+  let ichi = null;
+  if (tab === 'darsliklar') {
     // Darsliklar (12.12, Sultan: qora katta muqovalar emas — my.gov kabi ixcham ro'yxat) — 8–11-sinf, har darsda test
     // Z9 (aralash): 4 darslik — oq plitkalar (telefonda 2×2; qora katta muqova emas, 12:38), GIPER — qator
     ichi = blok(
@@ -104,11 +96,13 @@ export default async function sertifikat({ p }) {
     desc: "Huquq milliy sertifikati imtihoniga tayyorlov: kunlik yo'l, 40 ta qonun bo'yicha testlar, sinov imtihoni va natijalar.",
     node: h(
       'div.sahifa',
-      sarlavha({ nom: 'Sertifikat' }),
-      !kirganmi() && kirishKerak('Natijalarni saqlash va testlarni ishlash'),
+      tab ? sarlavha({ yol: [{ nom: 'Sertifikat', url: '/sertifikat' }], nom: tab === 'qonunlar' ? '40 qonun bo‘yicha' : 'Mavzu bo‘yicha' }) : sarlavha({ nom: 'Sertifikat' }),
+      // 15.12 (Sultan): bitta sahifa, 3 ta katta kirish — Bosh sahifadagi blok bilan bir xil
+      !tab && imtihonKartalar(),
+      !tab && !kirganmi() && kirishKerak('Natijalarni saqlash va testlarni ishlash'),
       // Z17 (12.12): tepada imtihongacha kun + bugungi qadam + taxminiy natija; kitoblar — «Kitoblar» tabida
-      kunlikYol({ kun, zaif }),
-      tabNav,
+      !tab && kunlikYol({ kun, zaif }),
+      tab && tabNav,
       ichi,
     ),
   };

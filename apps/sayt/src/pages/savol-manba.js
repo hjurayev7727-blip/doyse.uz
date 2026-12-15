@@ -4,7 +4,7 @@ import { h, mount } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
 import { S } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
-import { tugma } from '../ui/komponent.js';
+import { tugma, skelet } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { mavzuTanlov, mavzuSavollari } from './mavzu-select.js';
 
@@ -36,7 +36,7 @@ export async function bazadanTanla(qosh) {
       yozuv();
       const set = m.mavzu.value;
       if (!set) return mount(joy);
-      mount(joy, h('p.kichik', 'Yuklanmoqda…'));
+      mount(joy, skelet('qator', 2));
       const L = (await mavzuSavollari(set)).filter(sigadi);
       if (m.mavzu.value !== set) return;
       mount(

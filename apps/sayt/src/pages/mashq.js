@@ -12,6 +12,7 @@ import { bor } from '../core/router.js';
 import { chiqishSora, orqagaQayt } from '../core/orqaga.js';
 import { sarlavha, kirishKerak, bosh, tugma, xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { songgiQosh } from '../core/malumot.js';
 import { tebranish } from '../core/tg.js';
 import { konfetti } from '../core/harakat.js';
 import { zaifGrafik, guruhla, tahlilQator } from '../ui/natija.js';
@@ -110,6 +111,7 @@ export default async function mashq({ p, query }) {
   }
   if (p.rejim === 'duel') r.sec = r.per || 12;
   const nom2 = (p.rejim === 'mavzu' || p.rejim === 'qonun') && r.title ? r.title : nom;
+  if ((p.rejim === 'mavzu' || p.rejim === 'qonun') && r.title) songgiQosh({ nom: r.title, url: location.pathname + location.search, ikonka: 'vazifa' }); // Bosh sahifa: «Davom ettirish»
   const yol2 = p.rejim === 'mavzu' ? [{ nom: 'Mavzu', url: '/fanlar/' + (query.get('set') || '').replace('-', '/mavzu/') }] : yol;
   return { title: nom2, node: ijro({ R, rejim: p.rejim, nom: nom2, yol: yol2, r, qs, query }) };
 }
@@ -342,7 +344,7 @@ function bayram(foiz, rejim) {
   const yulduz = foiz >= 90 ? 3 : foiz >= 70 ? 2 : foiz >= 40 ? 1 : 0;
   const kq =
     rejim === 'bugun'
-      ? { nom: 'Darslik darsi', izoh: 'Bugungi yo‘lning keyingi bekati', url: '/sertifikat' }
+      ? { nom: 'Darslik darsi', izoh: 'Bugungi yo‘lning keyingi bekati', url: '/sertifikat/darsliklar' }
       : foiz >= 80
         ? { nom: 'Sinov imtihoni', izoh: 'Tayyorligingizni to‘liq variantda tekshiring', url: '/sertifikat/sinov' }
           : { nom: 'Kunlik test', izoh: 'Har kuni 10 savol — seriyani uzmang', url: '/sertifikat/kunlik' };

@@ -6,7 +6,7 @@ import { h, mount } from '../core/dom.js';
 import { api, apiGet } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
-import { bosh, tugma, bolimBosh, ommabopQator } from '../ui/komponent.js';
+import { bosh, tugma, bolimBosh, ommabopQator, skelet } from '../ui/komponent.js';
 import { xizmatSahifa } from '../ui/xizmat.js';
 import { MEXANIKA, MASHQLAR } from '../data/katalog.js';
 import { ikon } from '../ui/ikon.js';
@@ -130,7 +130,7 @@ export default async function oyinlar({ p = {}, query }) {
 function chempKarta() {
   const karta = h('section.karta.chemp', h('div.chemp__bosh', ikon('kubok', { o: 28 }), h('div', h('h2.h3', 'Yakshanba chempionati'), h('p.kichik', 'Har yakshanba · bir xil savollar · g‘oliblarga coin'))));
   if (!kirganmi()) return (karta.append(tugma('Qatnashaman', { href: '/kirish' })), karta);
-  const ichi = h('div.chemp__ichi', h('p.kichik', 'Yuklanmoqda…'));
+  const ichi = h('div.chemp__ichi', skelet('qator', 2));
   karta.append(ichi);
   api('contest.get', { stok: S.stok, peek: 1 }).then(r => {
     if (!r?.ok) return mount(ichi, h('p.kichik', 'Chempionat holati yuklanmadi.'));
