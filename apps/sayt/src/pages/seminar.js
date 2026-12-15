@@ -9,7 +9,7 @@ import { api, xatoMatni } from '../core/api.js';
 import { S } from '../core/sessiya.js';
 import { sarlavha, bosh, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
-import { shakl } from '../oyin/mexanika.js';
+import { shakl } from '../oyin/shakl.js';
 
 const BOSQICH = { a: 'Blits', b: 'Brifing', c: 'Ekspertiza', d: 'Kartoteka', z: 'Verdikt' };
 const GUMON = [

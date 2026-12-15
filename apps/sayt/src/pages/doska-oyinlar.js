@@ -6,7 +6,7 @@ import { api } from '../core/api.js';
 import { S } from '../core/sessiya.js';
 import { ikon } from '../ui/ikon.js';
 import { chal } from '../core/ovoz.js';
-import { shakl } from '../oyin/mexanika.js';
+import { shakl } from '../oyin/shakl.js';
 import { avatar, avatarRang, konfetti } from './doska-sahna.js';
 
 /* ---------- jamoalar (B15) ---------- */
