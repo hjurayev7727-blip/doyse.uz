@@ -49,7 +49,7 @@ export default async function notes({ p }) {
             ),
           )
         : null,
-      h('div.imt-ball__amal', tugma('Mavzuni o‘qish', { href: `/fanlar/${fan}/mavzu/${t}` }), tugma('Mashq qilish', { tur: 'oq', href: '/mashq/mavzu?set=' + set }), tugma("O'ynash", { tur: 'oq', href: '/oyin/quiz?set=' + set })),
+      h('div.imt-ball__amal', tugma('Mavzuni o‘qish', { href: `/fanlar/${fan}/mavzu/${t}` }), tugma('Mashq qilish', { tur: 'oq', href: '/mashq/mavzu?set=' + set }), tugma("O'ynash", { tur: 'oq', href: '/oyin/quiz?set=' + set + '&go=1' })),
     ),
   };
 }

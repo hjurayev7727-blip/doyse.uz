@@ -4,7 +4,7 @@ import './imtihon.css';
 import { h, mount } from '../core/dom.js';
 import { api } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
-import { sarlavha, bosh, tugma, qator, kirishKerak } from '../ui/komponent.js';
+import { sarlavha, tugma, kirishKerak } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
@@ -12,15 +12,15 @@ let KESH = null;
 const yukla = async () => (KESH ||= await fetch('/data/kazus.json').then(r => r.json()).catch(() => []));
 const sozlar = s => s.split(/\s+/).length;
 const daq = s => Math.max(1, Math.round(sozlar(s) / 180));
-const ochiq = new Set(); // yechim talaba o'ylagandan keyin ochiladi
 
 export default async function kazus({ p }) {
   const L = await yukla();
   if (!p.id) return royxat(L);
   const K = L.find(x => x.id === p.id);
   if (!K) return (await import('./topilmadi.js')).default();
-  if (p.bolim === 'yozma') return yozma(K);
-  return sahifa(K);
+  // J8 (15.12, Sultan): ikki rejim — «Yechish» (vaqt + yozish joyi) va bitta bosishda «Javobni ko'rish»
+  if (p.bolim === 'javob') return sahifa(K);
+  return yozma(K);
 }
 
 function royxat(L) {
@@ -29,10 +29,21 @@ function royxat(L) {
     node: h(
       'div.sahifa',
       sarlavha({ yol: YOL, nom: 'Kazuslar', izoh: 'Real holat va aniq qoida: fakt, masala, yechim. Har birida seminar savollari va yozma javob.' }),
-      h('div.ruyxat', ...L.map(K => qator({ url: '/kazus/' + K.id, nom: K.title, izoh: K.fanN + ' · ' + K.mavzu, vaqt: K.min + ' daqiqa', ikonka: 'tarozi' }))),
+      // J11 (15.12): raqamli kartalar
+      h('ol.mk-tor', ...L.map((K, i) => h('li', h('a.mk', { href: '/kazus/' + K.id }, h('span.mk__n', String(i + 1)), h('span.mk__matn', h('strong', K.title), h('span.kichik', K.fanN + ' · ' + K.mavzu + ' · ' + K.min + ' daqiqa')), h('span.mk__ochir', ikon('strelka', { o: 18 })))))),
       h('p.kz-izoh', L.length + ' ta kazus, har fandan.'),
     ),
   };
+}
+
+/** J8: kazus sahifasi tepasidagi rejim almashtirgich. */
+function rejimTab(K, faol) {
+  return h(
+    'nav.kz-rejim',
+    { 'aria-label': 'Kazus rejimi' },
+    h('a', { href: '/kazus/' + K.id, class: faol === 'y' ? 'faol' : '', 'aria-current': faol === 'y' ? 'page' : null }, ikon('maqola', { o: 18 }), 'Yechish'),
+    h('a', { href: '/kazus/' + K.id + '/javob', class: faol === 'j' ? 'faol' : '', 'aria-current': faol === 'j' ? 'page' : null }, ikon('tasdiq', { o: 18 }), 'Javobni ko‘rish'),
+  );
 }
 
 function sahifa(K) {
@@ -43,7 +54,7 @@ function sahifa(K) {
   const ildiz = h('div.sahifa.kz');
   const tanaQ = h('div.kz-tana');
   const tablar = h('div.ichki-tab', { role: 'tablist', 'aria-label': 'O‘qish chuqurligi' });
-  const op = () => ochiq.has(K.id);
+  const op = () => true; // J8: «Javobni ko'rish» rejimida yechim darhol ochiq
 
   const chizTab = () =>
     mount(
@@ -60,7 +71,6 @@ function sahifa(K) {
       'div.kz-snap',
       K.snap.filter(([t]) => op() || !/^(Yechim|Qoida)/.test(t)).map(([t, m]) => h('div.kz-snap__q', h('strong', t), h('p', m))),
     );
-  const ochTugma = () => (op() ? null : h('div.kz-och', h('p', 'Avval o‘zingiz yeching. Javobingiz tayyor bo‘lsa, yechimni oching.'), tugma('Javobim tayyor: yechimni ko‘rish', { onclick: () => (ochiq.add(K.id), chiz()), ikonka: 'tasdiq' })));
   const oddiy = () =>
     K.sec.map((s, i) => {
       if (!op() && /^(Tahlil|Xulosa)/.test(s.h)) return null;
@@ -115,22 +125,33 @@ function sahifa(K) {
     h(
       'section.karta.kz-seminar',
       h('h2.h3', 'Seminarga tayyorlaning'),
-      h('p.kz-izoh', 'Ustoz so‘raydigan 3 savol. Avval o‘zingiz javob bering, keyin oching.'),
+      h('p.kz-izoh', 'Ustoz so‘raydigan savollar. Avval o‘ylab ko‘ring, keyin kartani bosib ag‘daring.'),
+      // J10 (15.12): ag'dariladigan kartochkalar
       h(
-        'ol.kz-savollar',
-        K.cold.map(([q, a], i) => h('li', h('p', q), savol[i] ? h('p.kz-javob', ikon('tasdiq', { o: 16 }), a) : tugma('Javobni ko‘rish', { tur: 'oq', kichik: true, onclick: () => ((savol[i] = 1), chiz()) }))),
+        'ol.kz-ag',
+        K.cold.map(([q, a], i) =>
+          h(
+            'li',
+            h(
+              'button.kz-ag__k',
+              { type: 'button', 'aria-pressed': savol[i] ? 'true' : 'false', onclick: e => ((savol[i] = !savol[i]), e.currentTarget.setAttribute('aria-pressed', String(!!savol[i]))) },
+              h('span.kz-ag__old', h('span.kz-ag__n', String(i + 1)), h('span', q), h('small', 'Bosing — javob')),
+              h('span.kz-ag__orqa', h('span.kz-ag__n', ikon('tasdiq', { o: 16 })), h('span', a)),
+            ),
+          ),
+        ),
       ),
     );
 
   function chiz() {
     chizTab();
-    mount(tanaQ, d === 'q' ? [qisqa(), ochTugma()] : d === 'n' ? [qisqa(), ochTugma(), ...oddiy()] : chuqur(), seminar());
+    mount(tanaQ, d === 'q' ? [qisqa()] : d === 'n' ? [qisqa(), ...oddiy()] : chuqur(), seminar(), h('div.imt-ball__amal.kz-amal', tugma('Mavzu mashqi', { href: '/mashq/mavzu?set=' + K.fan + '-' + K.t, tur: 'oq', ikonka: 'vazifa' })));
   }
 
   mount(
     ildiz,
     sarlavha({ yol: [...YOL, { nom: 'Kazuslar', url: '/kazus' }], nom: K.title, izoh: K.fanN + ' · ' + K.mavzu + ' · ' + K.cite + ' · ' + K.min + ' daqiqa' }),
-    h('div.imt-ball__amal.kz-amal', tugma('Yozma javob', { href: '/kazus/' + K.id + '/yozma', ikonka: 'maqola' }), tugma('Mavzu mashqi', { href: '/mashq/mavzu?set=' + K.fan + '-' + K.t, tur: 'oq' })),
+    rejimTab(K, 'j'),
     tablar,
     tanaQ,
   );
@@ -160,9 +181,12 @@ const lsOl = k => {
 };
 
 function yozma(K) {
-  const nom = 'Yozma javob';
-  const yol = [...YOL, { nom: 'Kazuslar', url: '/kazus' }, { nom: K.title, url: '/kazus/' + K.id }];
-  if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), kirishKerak('Yozma javob')) };
+  const nom = K.title;
+  const yol = [...YOL, { nom: 'Kazuslar', url: '/kazus' }];
+  // J9 (15.12): chapda kazus (yopishqoq), o'ngda javob joylari
+  const chap = h('aside.kz-chap', h('section.karta.kz-bolim.kz-holat', h('div.kz-bolim__bosh', h('h2.h3', 'Kazus'), h('small', K.fanN + ' · ' + K.cite)), h('p.kz-matn', K.sec[0].t), K.snap.filter(([t]) => /^Masala/.test(t)).map(([t, m]) => h('div.kz-snap__q', h('strong', t), h('p', m)))));
+  const bosh_ = ichi => ({ title: 'Yechish: ' + K.title, node: h('div.sahifa.kz', sarlavha({ yol, nom, izoh: K.fanN + ' · ' + K.mavzu + ' · ' + K.min + ' daqiqa' }), rejimTab(K, 'y'), h('div.kz-ikki', chap, h('div.kz-ong', ...ichi))) });
+  if (!kirganmi()) return bosh_([kirishKerak('Yozma javob')]);
   const kalit = 'dy_yz_' + K.id;
   const d = lsOl(kalit) || { a: {}, t0: 0 };
   const saqla = () => localStorage.setItem(kalit, JSON.stringify(d));
@@ -216,16 +240,11 @@ function yozma(K) {
       ),
     );
   };
-  return {
-    title: nom + ': ' + K.title,
-    node: h(
-      'div.sahifa.kz',
-      sarlavha({ yol, nom, izoh: 'Masala → qoida → qo‘llash → xulosa. 30 daqiqa, AI baho va namuna yechim.' }),
-      h('section.karta.kz-bolim', h('div.kz-bolim__bosh', h('h2.h3', 'Kazus'), soatQ), h('p.kz-matn', K.sec[0].t)),
-      ...maydonlar,
-      h('div.imt-ball__amal', tugma('Baholash', { onclick: baholash, ikonka: 'ai' }), tugma('Namuna yechimni ko‘rish', { tur: 'oq', onclick: namunaKor })),
-      natija,
-      namuna,
-    ),
-  };
+  return bosh_([
+    h('div.kz-ong__bosh', h('div', h('h2.h3', 'Javobingiz'), h('p.kichik', 'Masala → qoida → qo‘llash → xulosa. 30 daqiqa, yozishni boshlasangiz vaqt yuradi.')), soatQ),
+    ...maydonlar,
+    h('div.imt-ball__amal', tugma('Baholash', { onclick: baholash, ikonka: 'ai' }), tugma('Javobni ko‘rish', { tur: 'oq', href: '/kazus/' + K.id + '/javob' })),
+    natija,
+    namuna,
+  ]);
 }

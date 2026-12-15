@@ -37,6 +37,7 @@ const NAQSH = {
   portlash: Array.from({ length: 14 }, (_, i) => [60 + Math.random() * 90, i * 0.03, 0.25, 'sawtooth', 0.12 - i * 0.007]),
   ochil: [[523, 0, 0.1, 'sine', 0.08], [784, 0.08, 0.1, 'sine', 0.08], [1047, 0.16, 0.25, 'sine', 0.08]],
   muhr: [[90, 0, 0.3, 'sine', 0.2], [180, 0, 0.12, 'square', 0.05]],
+  togri: [[784, 0, 0.1, 'sine', 0.1], [1175, 0.09, 0.2, 'sine', 0.1]],
   xato: [[220, 0, 0.18, 'square', 0.05], [165, 0.15, 0.28, 'square', 0.05]],
   baraban: Array.from({ length: 22 }, (_, i) => [90 + (i % 2) * 18, i * 0.11, 0.09, 'triangle', 0.05 + i * 0.006]),
 };

@@ -10,7 +10,7 @@ import { bosh, tugma, bolimBosh, ommabopQator } from '../ui/komponent.js';
 import { xizmatSahifa } from '../ui/xizmat.js';
 import { MEXANIKA, MASHQLAR } from '../data/katalog.js';
 import { ikon } from '../ui/ikon.js';
-import { mavzuOyna, mavzuOyinlari } from './mavzu-tanlov.js';
+import { mavzuOyna, oyinOyna } from './mavzu-tanlov.js';
 import { ozlashFoiz } from '../core/ozlash.js';
 
 
@@ -100,7 +100,6 @@ export default async function oyinlar({ p = {}, query }) {
             h(
               'div.oyin-amal',
               h('a.omq.karta', { href: '/kod' }, h('span.omq__ikon', ikon('qr', { o: 22 })), h('span.omq__matn', h('span.omq__nom', "Jonli o'yinga kirish"), h('span.omq__meta', h('span', 'Ustoz bergan kod bilan'))), ikon('ong', { o: 18, sinf: 'omq__strelka' })),
-              h('a.omq.karta', { href: '/studiya?tur=jonli' }, h('span.omq__ikon', ikon('studiya', { o: 22 })), h('span.omq__matn', h('span.omq__nom', "O'yin yaratish va o'tkazish"), h('span.omq__meta', h('span', 'Studiya — sinf uchun jonli o‘yin'))), ikon('ong', { o: 18, sinf: 'omq__strelka' })),
             ),
             sinfT,
           ]
@@ -176,18 +175,24 @@ function mavzuBoyicha(fans, list, query) {
       by.get(g.t).oyinlar.push(g);
       if (g.type === 'quiz') by.get(g.t).savol = g.n || 0;
     }
+    // J11 (15.12): raqamli kartalar + o'zlashtirish progressi; bosilsa — mashq yoki o'yin tanlash oynasi
     mount(
       ruyxat,
       h(
-        'div.ruyxat',
-        ...[...by].map(([t, m], i) =>
-          h(
-            'div.oyin-mavzu',
-            h('span.mavzu__raqam', String(i + 1)),
-            h('div.oyin-mavzu__matn', h('a.mavzu__havola', { href: `/fanlar/${fan}/mavzu/${t}` }, h('strong', m.nom)), h('span.kichik', [m.savol && m.savol + ' ta savol', ozlashFoiz(fan + '-' + t, m.savol) ? 'o‘zlashtirildi ' + ozlashFoiz(fan + '-' + t, m.savol) + '%' : null].filter(Boolean).join(' · '))),
-            tugma('Boshlash', { kichik: true, ikonka: 'strelka', onclick: () => mavzuOyna({ fan, t, tur: new Set(m.oyinlar.map(g => g.type)) }, m.nom, m.savol) }),
-          ),
-        ),
+        'ol.mk-tor',
+        ...[...by].map(([t, m], i) => {
+          const f = ozlashFoiz(fan + '-' + t, m.savol);
+          return h(
+            'li',
+            h(
+              'button.mk',
+              { type: 'button', onclick: () => mavzuOyna({ fan, t, tur: new Set(m.oyinlar.map(g => g.type)) }, m.nom, m.savol) },
+              h('span.mk__n', String(i + 1)),
+              h('span.mk__matn', h('strong', m.nom), h('span.kichik', [m.savol && m.savol + ' ta savol', f ? f + '% o‘zlashtirildi' : 'Boshlanmagan'].filter(Boolean).join(' · ')), h('span.mk__chiziq', h('i', { style: { width: (f || 0) + '%' } }))),
+              h('span.mk__ochir', ikon('strelka', { o: 18 })),
+            ),
+          );
+        }),
       ),
     );
   };
@@ -233,36 +238,5 @@ function oyinXizmat(id) {
   };
 }
 
-/** P81 (12.12): yakka o'yin — fan va mavzu tanlanadi, o'yin darhol boshlanadi (zanjir quruvchisiz). */
-async function mavzuTanla(o) {
-  const [r, L] = await Promise.all([fanlar(), apiGet('oyinlar', {}, { ttl: 3600_000 })]);
-  const MAV = new Map();
-  for (const g of L.list || []) {
-    const k = g.fan + '-' + g.t;
-    if (!MAV.has(k)) MAV.set(k, { id: k, fan: g.fan, t: g.t, nom: g.title, tur: new Set() });
-    MAV.get(k).tur.add(g.type);
-  }
-  const mos = [...MAV.values()].filter(m => mavzuOyinlari(m).some(x => x.id === o.id));
-  const fanN = new Map((r.fans || []).map(f => [f.id, f.n]));
-  const fanlarR = [...new Set(mos.map(m => m.fan))];
-  let fan = fanlarR.includes(S.joriyFan) ? S.joriyFan : fanlarR[0];
-  const ruyxat = h('div.ruyxat');
-  const chizM = () =>
-    mount(
-      ruyxat,
-      ...mos.filter(m => m.fan === fan).map(m => h('a.qator', { href: '/oyin/' + o.id + '?set=' + m.id + '&go=1', onclick: () => d.close() }, h('span.qator__matn', h('strong', m.nom)), ikon('ong', { o: 18, sinf: 'qator__strelka' }))),
-    );
-  const d = h(
-    'dialog.mt-oyna',
-    h('div.mt-oyna__bosh', h('strong', o.nom + ': mavzuni tanlang'), h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop'))),
-    h(
-      'div.mt',
-      h('label.oyin-fan-l', h('span', 'Fan:'), h('select.kiritma', { onchange: e => ((fan = e.target.value), chizM()) }, ...fanlarR.map(f => h('option', { value: f, selected: f === fan }, fanN.get(f) || f)))),
-      ruyxat,
-    ),
-  );
-  chizM();
-  d.addEventListener('close', () => d.remove());
-  document.body.append(d);
-  d.showModal();
-}
+/** J1 (15.12): o'yin → fan → mavzu → darhol boshlanadi (mavzu-tanlov.js). */
+const mavzuTanla = o => oyinOyna(o, { fanlarYukla: fanlar, oyinlarYukla: () => apiGet('oyinlar', {}, { ttl: 3600_000 }), joriyFan: S.joriyFan });

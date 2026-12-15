@@ -20,6 +20,14 @@ const TURLAR = [
   { id: 'kartochka', nom: 'Kartochkalar', tavsif: 'Atama va ta’riflarni yodlash to‘plami', rasm: '/rasm/oyin/juft.webp' },
 ];
 
+/** J14 (15.12, Sultan): Studiya birinchi ekrani — 3 ta katta rasmli karta. O'yinlar — o'ynash, Studiya — yaratish (J13). */
+const GURUH = [
+  { id: 'dars', nom: 'Dars yaratish', tavsif: 'Ma’ruza, seminar, kazus darsi, mini sud — 10 format va tayyor qoliplar', rasm: '/rasm/oyin/byuro.webp' },
+  { id: 'oyin', nom: 'O‘yin va test yaratish', tavsif: 'Test, kartochkalar, kazus yoki bir nechta o‘yindan zanjir', rasm: '/rasm/oyin/quiz.webp', ichi: ['viktorina', 'kartochka', 'kazus', 'zanjir'] },
+  { id: 'otkaz', nom: 'Jonli o‘tkazish', tavsif: 'Sinf kod bilan qo‘shiladi: jonli o‘yin yoki jonli ma’ruza', rasm: '/rasm/oyin/race.webp', ichi: ['jonli', 'maruza'] },
+];
+const ZANJIR = { id: 'zanjir', nom: "O'yinlar zanjiri", tavsif: '2–5 ta o‘yinni ketma-ket ulang va o‘ynang', rasm: '/rasm/oyin/maze.webp' };
+
 /** 10 ta dars formati (generator 2-qadami). */
 const FORMATLAR = [
   ['maruza', "Ochiq ma'ruza", 'Slaydlar + ichida tekshiruv savollari'],
@@ -65,6 +73,7 @@ const TABLAR = [
 /** Studiya turi → yangi sahifa (11.12.2026: eski /oyna/studiya/* o'rniga). */
 const MANZIL = {
   viktorina: '/studiya/yarat?tur=quiz',
+  zanjir: '/oyin/quiz?zanjir=1',
   kartochka: '/studiya/yarat?tur=xotira',
   kazus: '/studiya/yarat?tur=bahs',
   jonli: '/jonli/yangi',
@@ -111,19 +120,28 @@ export default async function studiya({ query }) {
 function yaratish(F, tanlangan, format, fanId) {
   // U30 (13.12): tur kartasi bosilsa — alohida qadam sahifasi (forma faqat o'sha yerda); U31: turlar 3×2 tekis to'r
   const tur = TURLAR.some(t => t.id === tanlangan) ? tanlangan : format || fanId ? 'dars' : null;
+  const g = GURUH.find(x => x.id === tanlangan && x.ichi);
+  if (g) {
+    const T = g.ichi.map(id => (id === 'zanjir' ? ZANJIR : TURLAR.find(t => t.id === id)));
+    return [
+      h('section.st-qadam', h('img', { src: g.rasm, alt: '', width: 160, height: 90 }), h('div', h('h2.h3', g.nom), h('p.kichik', g.tavsif)), h('a.btn.btn--oq.btn--kichik', { href: '/studiya' }, 'Orqaga')),
+      h('div.st-tanla', ...T.map(t => h('a.st-tanla__k', { href: t.id === 'zanjir' ? oyna('zanjir') : '/studiya?tur=' + t.id }, h('img', { src: t.rasm, alt: '', loading: 'lazy', width: 320, height: 180 }), h('strong', t.nom), h('small', t.tavsif)))),
+      !kirganmi() && kirishKerak('Yaratish'),
+    ];
+  }
   if (tur) {
     const t = TURLAR.find(x => x.id === tur);
     localStorage.setItem('dy_st_tur', tur);
     return [
       h('section.st-qadam', h('img', { src: t.rasm, alt: '', width: 160, height: 90 }), h('div', h('h2.h3', t.nom), h('p.kichik', t.tavsif)), h('a.btn.btn--oq.btn--kichik', { href: '/studiya' }, 'Boshqa tur')),
-      tur === 'dars' ? yangiDars(F, format, fanId) : h('section.karta.st-boshqa', h('p', t.tavsif), tugma('Boshlash', { href: oyna(tur), ikonka: 'strelka' })),
+      tur === 'dars' ? [yangiDars(F, format, fanId), DARS_EL()] : h('section.karta.st-boshqa', h('p', t.tavsif), tugma('Boshlash', { href: oyna(tur), ikonka: 'strelka' })),
       !kirganmi() && kirishKerak('Yaratish'),
     ];
   }
   const tanlov = h(
-    'div.st-tanla',
+    'div.st-uch',
     { 'aria-label': 'Nima yaratamiz' },
-    ...TURLAR.map(t => h('a.st-tanla__k', { href: '/studiya?tur=' + t.id }, h('img', { src: t.rasm, alt: '', loading: 'lazy', width: 320, height: 180 }), h('strong', t.nom), h('small', t.tavsif))),
+    ...GURUH.map((t, i) => h('a.st-uch__k', { href: '/studiya?tur=' + t.id, style: { '--st-rasm': `url(${t.rasm})` } }, h('span.st-uch__n', String(i + 1)), h('span.st-uch__matn', h('strong', t.nom), h('small', t.tavsif)), h('span.st-uch__btn', 'Boshlash', ikon('strelka', { o: 18 })))),
   );
   return [
     h('section#st-tur', sekSarlavha('Nima yaratamiz?', { id: 'st-tur-n' }), tanlov),
@@ -138,26 +156,20 @@ function yaratish(F, tanlangan, format, fanId) {
         ),
       ),
     ),
+    !kirganmi() && kirishKerak('Yaratish'),
+    h('p.kichik', S.premium || S.vip ? 'Premium: AI generator va katta hajm ochiq.' : 'Bepul tarifda limit bilan. AI generator — Premium. ', h('a', { href: '/tariflar' }, 'Tariflar')),
+  ];
+}
+
+/** J14: «Dars ichidagi interaktivlar» — dars qadamida (birinchi ekranda faqat 3 karta va qoliplar). */
+const DARS_EL = () => [
     h(
       'section',
       sekSarlavha('Dars ichidagi interaktivlar', { id: 'st-el' }),
       h('p.st-izoh', 'Elementni bosing — u qo‘shilgan yangi dars muharrirda ochiladi.'),
       h('div.sz-tor', ...ELEMENTLAR.map(e => sohaKartaV({ nom: e.nom, url: elUrl(e.L[0][1]), ikon: e.ikon }, e.L.map(([n, k]) => ({ nom: n, url: elUrl(k) }))))),
-    ),
-    h(
-      'section.st-maruza',
-      h(
-        'div',
-        h('h2', "Jonli ma'ruza"),
-        h('p', 'Slaydlar doskada (kompyuter), boshqaruv pulti — telefoningizda. Talabalar kod bilan kiradi: slaydni telefonda ko‘radi, savollarga javob beradi, «Tushunmadim» bosadi.'),
-        h('ul', h('li', 'Hamma o‘tkaza oladi — bepul limit bilan'), h('li', 'Katta auditoriya va AI savollar — Premium'), h('li', 'Saqlanadi: slaydlar va natijalar')),
-      ),
-      h('a.btn.btn--sariq', { href: oyna('maruza') }, ikon('kurslar', { o: 18 }), h('span', 'Jonli boshlash')),
-    ),
-    !kirganmi() && kirishKerak('Yaratish'),
-    h('p.kichik', S.premium || S.vip ? 'Premium: AI generator va katta hajm ochiq.' : 'Bepul tarifda limit bilan. AI generator — Premium. ', h('a', { href: '/tariflar' }, 'Tariflar')),
-  ];
-}
+    )
+];
 
 /** Format → eski konstruktor qolipi (TPL: toliq · maruza · nazorat · klassik; o'yinli — 3/5/7 o'yin zanjiri). */
 const FORMAT_QOLIP = { maruza: 'maruza', teskari: 'maruza', seminar: 'klassik', nazorat: 'nazorat', oyinli: 'toliq' };
