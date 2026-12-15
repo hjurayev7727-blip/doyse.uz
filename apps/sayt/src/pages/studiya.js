@@ -108,6 +108,13 @@ function yaratish(F, tanlangan, format, fanId) {
   // 16.12: eng ustida to'plamlarim va bitta «Yaratish» yo'li, keyin darslarim, turlar (shu yerda «Dars») va qoliplar
   return [
     toplamlarim(),
+    h(
+      'div.st-amallar',
+      tugma('AI savol yaratadi', { tur: 'oq', ikonka: 'uchqun', href: '/studiya/ai-savol' }),
+      tugma('Takliflar', { tur: 'oq', ikonka: 'odamlar', href: '/studiya/talaba-savol' }),
+      tugma('Ochiq kutubxona', { tur: 'oq', ikonka: 'kitob', href: '/kutubxona' }),
+      tugma('Uyga vazifa', { tur: 'oq', ikonka: 'vazifa', href: '/studiya/vazifa' }),
+    ),
     kirganmi() && oxirgiDarslar(),
     h('section#st-tur', sekSarlavha('Nima yaratamiz?', { id: 'st-tur-n' }), tanlov),
     qoliplar(),

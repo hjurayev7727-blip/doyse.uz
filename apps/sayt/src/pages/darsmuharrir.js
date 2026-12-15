@@ -268,6 +268,8 @@ function muharrir(l, fans) {
       h(
         'div.dm-bosh__amal',
         tugma('Doskada boshlash', { href: '/studiya/dars/' + encodeURIComponent(l.id) + '/efir', ikonka: 'oyinlar' }),
+        tugma('Uyga vazifa', { href: '/studiya/vazifa?les=' + encodeURIComponent(l.id), tur: 'oq', ikonka: 'vazifa' }),
+        tugma('Varaqa', { href: '/studiya/varaq?les=' + encodeURIComponent(l.id), tur: 'oq', ikonka: 'hujjat' }),
         tugma('Repetitsiya', { href: '/studiya/dars/' + encodeURIComponent(l.id) + '/efir?sinov=1', tur: 'oq', ikonka: 'monitor' }),
         tugma('Natijalar', { href: '/studiya/natija', tur: 'oq' }),
         darsUlash(l),

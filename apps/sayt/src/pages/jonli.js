@@ -15,6 +15,7 @@ import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, tugma } from '../ui/komponent.js';
+import { xatoTugma } from '../ui/ishonch.js';
 import { ikon } from '../ui/ikon.js';
 import { MEX, TALAB, TAYYOR } from '../oyin/mexanika.js';
 import { shakl } from '../oyin/shakl.js';
@@ -249,6 +250,7 @@ async function oyinchi(kod) {
           h('h1', ok ? 'To‘g‘ri!' : me.a == null ? 'Javob berilmadi' : 'Noto‘g‘ri'),
           h('p', 'To‘g‘ri javob: ', h('strong', q.w || q.o?.[q.c] || '')),
           q.e && h('p.jl-izoh', q.e),
+          kirganmi() && xatoTugma({ q: q.q }),
           me.gift && h('p.jl-sovga', ikon('uchqun', { o: 16 }), 'Sovg‘a: ' + (PU_NOM[me.gift]?.[0] || me.gift)),
           ok && tar?.i === s.i ? tarkib(tar) : null,
           h('p.jl-orin', urin >= 0 ? urin + 1 + '-o‘rin · ' + me.s + ' ball' : me.s + ' ball'),
@@ -434,7 +436,7 @@ async function oyinchi(kod) {
         h('section.karta.imt-ball', h('div.imt-ball__halqa', { style: { '--f': urin >= 0 ? Math.max(5, 100 - urin * 10) : 0 } }, h('strong', urin >= 0 ? urin + 1 + '' : '—'), h('span', 'o‘rin')), h('div.imt-ball__matn', h('h2.h2', urin === 0 ? 'G‘olib!' : 'O‘yin tugadi'), h('p', (s.me?.s || 0) + ' ball'), h('div.imt-ball__amal', tugma('Bosh sahifa', { href: '/' }), tugma('Boshqa kod', { href: '/kod', tur: 'oq' })))),
         h('section.karta.imt-tahlil-blok', h('h2.h3', 'Reyting'), jadval(s.board, men(s))),
         s.mine?.length
-          ? h('section.karta.imt-tahlil-blok', h('h2.h3', 'Xatolaringiz'), h('ol.imt-tahlil', s.mine.map(x => h('li.imt-tahlil__qator.imt-tahlil__qator--xato', h('div.imt-tahlil__ichi', h('p.imt-tahlil__savol', x.q), h('p.imt-tahlil__togri', "To'g'ri javob: ", h('strong', x.w || x.o?.[x.c])), x.e && h('p.imt-tahlil__izoh', x.e))))))
+          ? h('section.karta.imt-tahlil-blok', h('h2.h3', 'Xatolaringiz'), h('ol.imt-tahlil', s.mine.map(x => h('li.imt-tahlil__qator.imt-tahlil__qator--xato', h('div.imt-tahlil__ichi', h('p.imt-tahlil__savol', x.q), h('p.imt-tahlil__togri', "To'g'ri javob: ", h('strong', x.w || x.o?.[x.c])), x.e && h('p.imt-tahlil__izoh', x.e), kirganmi() && xatoTugma({ q: x.q }))))))
           : null,
       ),
     );

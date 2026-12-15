@@ -470,3 +470,9 @@ a.st-tanla__k:hover { border-color: var(--sariq); text-decoration: none; }
 .oy-oyna { display: grid; gap: var(--s3); align-content: start; overflow-y: auto; min-height: 0; }
 .oy-oyna h3 { margin: 0; font-size: 16px; }
 @media (max-width: 599px) { .oy-kartalar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); } .oy-kartalar .g-variant--rasm { padding: 8px; } }
+
+.st-amallar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+}

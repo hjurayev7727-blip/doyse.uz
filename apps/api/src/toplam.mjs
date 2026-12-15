@@ -29,7 +29,15 @@ export function toza(b, old) {
   return {
     id: old?.id || rnd(8, ABC),
     nm: str(b?.nm, 80) || 'Nomsiz to‘plam',
-    qs: (Array.isArray(b?.qs) ? b.qs : []).slice(0, 40).map(savol).filter(Boolean),
+    qs: (Array.isArray(b?.qs) ? b.qs : [])
+      .slice(0, 40)
+      .map(savol)
+      .filter(Boolean)
+      .map(q => {
+        // modda va muallif (talaba taklifi) muharrirda qayta saqlanganda yo'qolmasin
+        const e = (old?.qs || []).find(x => x.q === q.q);
+        return { ...q, ...(e?.s ? { s: e.s } : {}), ...(e?.mu ? { mu: e.mu } : {}) };
+      }),
     sets, // tayyor mavzular: savollari bankdan olinadi
     oy: OY_RE.test(String(b?.oy || '')) ? String(b.oy) : old?.oy || '',
     ts: now(),
