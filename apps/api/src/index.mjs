@@ -27,6 +27,7 @@ import { PUBLIC_GROUP, ADMIN_GROUP, groupCfg } from './group.mjs';
 import { PUBLIC_ROOM, ADMIN_ROOM, roomExists } from './room.mjs';
 import { ADMIN_OPS, count, flush, logErr, daily, pubStats, tagReq, d1Top } from './ops.mjs';
 import { PUBLIC_SAYT, oyinList, oyinGet, who } from './sayt.mjs';
+import { raqamlar } from './raqamlar.mjs';
 import { PUBLIC_SAYT3, ADMIN_SAYT3, jonli, videos, hamjamiyat, ugImg } from './sayt3.mjs';
 import { PUBLIC_GOOGLE } from './google.mjs';
 import { xatoTg } from './xato.mjs'; // 14.11: ushlanmagan xato → egasiga Telegram
@@ -513,6 +514,7 @@ const app = {
       ['video', videos, 60],
       ['hamjamiyat', hamjamiyat, 60],
       ['akst', akStats, 300],
+      ['raqamlar', raqamlar, 3600], // P3 (16.12): bosh sahifadagi sonlar
       ['kanal', kanalPostlar, 1800], // Q35 (12.12): Bosh sahifada kanalning oxirgi 3 posti
       ['musiqa', musiqaOqi, 300], // 15.12: doska qo'shiqlari ro'yxati
       ['bayram', bayramOqi, 300], // Y2 (15.12): Yangi yil rejimi (auto/on/off)
