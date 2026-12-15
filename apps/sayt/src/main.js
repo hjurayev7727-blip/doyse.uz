@@ -10,6 +10,7 @@ import './styles/komponent.css';
 import './styles/harakat.css';
 import './styles/bayram.css';
 import './styles/tinch.css'; // 15.12 V7/V8/V18: tinch tizim
+import './styles/studio.css'; // S1–S6 (15.12): Claude Studio uslubi — krem, serif, chap menyu + Mening ishlarim
 import { bayramYukla } from './core/bayram.js';
 import { harakatlar } from './core/harakat.js';
 import { tekshiruvUrnat } from './core/tekshiruv.js';
@@ -79,6 +80,7 @@ yol('/kurslar/:kod/test', darvozali(() => import('./pages/kursdars.js')), { ichk
 yol('/kurslar/:id?', P.kurslar);
 yol('/studiya', P.studiya);
 yol('/studiya/darslar', () => import('./pages/darsmuharrir.js'));
+yol('/studiya/ai', () => import('./pages/qurish.js')); // A1–A5 (15.12): bir gap → AI quradi
 yol('/studiya/yarat', () => import('./pages/yarat.js'));
 yol('/studiya/oyin/:id', () => import('./pages/yarat.js'));
 yol('/studiya/natija/:id?', () => import('./pages/darsnatija.js'));

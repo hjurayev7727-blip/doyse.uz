@@ -14,6 +14,7 @@ import { muqova } from './fanlar.js';
 import { kitobMuqovalar } from '../ui/kitoblar.js';
 import { duelChaqir } from '../ui/odamtanla.js';
 import { bayrammi, yangiYilgacha } from '../core/bayram.js';
+import { aiQuti } from '../ui/aiquti.js';
 import './bosh.css';
 
 const R = id => `/rasm/oyin/${id}.webp`;
@@ -68,22 +69,18 @@ export default async function bosh() {
 
   // V15 + V11 (15.12, Sultan): kirgan foydalanuvchi tepasida — bitta «Keyingi qadam» kartasi (bugungi 1 vazifa, davom etish, seriya).
   // V17: mehmonga — bitta gap, bitta tugma, bitta jonli savol (video pastda, faqat bosilganda).
+  // S1–S3 (15.12, Sultan — Claude Studio reellari): markazda serif salom va bitta katta «Bir gap yozing» maydoni.
+  // Kirgan: ostida «Keyingi qadam» (V11/V15). Mehmon: ostida 1 jonli savol (V17); yuborsa — avval kirish.
+  const studio = h(
+    'section.uy-studio',
+    { 'aria-labelledby': 'uy-nom' },
+    kirgan ? h('h1#uy-nom.uy-studio__nom', 'Salom, ' + salom + '. ', h('span', 'Bugun nima quramiz?')) : h('h1#uy-nom.uy-studio__nom', 'Huquqni ', h('span', 'bir gap bilan'), ' o‘rganing'),
+    !kirgan && h('p.uy-studio__iz', `Milliy sertifikat, ${fanSoni} ta fan va o‘yinlar. Mavzuni yozing — test va o‘yin o‘zi tayyor bo‘ladi.`),
+    aiQuti(),
+  );
   const hero = kirgan
-    ? h('section.uy-top', { 'aria-labelledby': 'uy-nom' }, h('p.uy-top__salom#uy-nom', 'Xush kelibsiz, ', h('b', salom)), keyingiQadam(ish, kun))
-    : h(
-        'section.uy-hero.uy-hero--oq.uy-hero--demo.uy-hero--tinch',
-        { 'aria-labelledby': 'uy-nom' },
-        h(
-          'div.uy-hero__ust',
-          h(
-            'div.uy-hero__salom',
-            h('h1#uy-nom', 'Huquqni tartib bilan o‘rganing'),
-            h('p.uy-hero__iz', `Milliy sertifikat, ${fanSoni} ta fan va o‘yinlar — bitta joyda, bepul boshlang.`),
-            h('a.btn.btn--sariq.uy-hero__tug', { href: '/kirish' }, 'Bepul boshlash'),
-          ),
-          jonliSavol(),
-        ),
-      );
+    ? h('section.uy-top', { 'aria-label': 'Davom etish' }, keyingiQadam(ish, kun))
+    : h('section.uy-hero.uy-hero--oq.uy-hero--tinch.uy-hero--savol', { 'aria-label': 'Bitta savol bilan sinab ko‘ring' }, jonliSavol());
   const tezkor = kirgan ? h('section.uy-tezkor', { 'aria-label': 'Tezkor kirish' }, h('div.uy-hero__kartalar', rasmKartalar(kartalar.slice(0, 6), { nom: 'Tezkor kirish' })), h('div.uy-hero__kichik', rasmKartalar(kartalar.slice(0, 8), { kichik: true, nom: 'Tezkor kirish' }))) : null;
 
   return {
@@ -92,6 +89,7 @@ export default async function bosh() {
     // U14/U15 (13.12): kompyuterda ikki ustun (asosiy + yon), telefonda bitta tartib: yo'l, bo'limlar, davom, kitoblar, kanal, do'stlar
     node: h(
       'div.sahifa.uy',
+      studio,
       hero,
       tezkor,
       bayrammi() ? bayramBanner(kirgan) : null, // Y16 (15.12)

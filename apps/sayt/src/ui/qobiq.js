@@ -8,6 +8,7 @@ import { h, mount, son, ism } from '../core/dom.js';
 import { bayrammi, girlyanda } from '../core/bayram.js';
 import { api } from '../core/api.js';
 import { S, kirganmi, chiqish, kuzat } from '../core/sessiya.js';
+import { yangiTugma, ishlarimBlok } from './ishlarim.js';
 import { ikon } from './ikon.js';
 import { PANEL, TABLAR, faolmi } from './nav.js';
 import { ota, otaNomi, orqagaQayt } from '../core/orqaga.js';
@@ -81,7 +82,9 @@ export function qobiqYasash(ildiz) {
       h('button.burger', { type: 'button', 'aria-label': 'Menyuni yig‘ish yoki ochish', 'aria-expanded': 'true', onclick: menyuAlmashtir }, ikon('menyu')),
       h('a.logo.panel__logo', { href: '/', 'aria-label': 'Doyse — bosh sahifa' }, logo(30), h('span.logo__soz', 'doyse', h('span.logo__uz', '.uz'))),
     ),
+    yangiTugma(), // S5 (15.12): Claude Studio kabi — tepada «Yangi yaratish»
     ...PANEL.map(guruh),
+    ishlarimBlok(),
   );
   const tablar = h(
     'nav.tablar.shisha',
