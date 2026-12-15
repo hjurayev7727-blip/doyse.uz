@@ -104,7 +104,7 @@ function yakunlanmagan(L, nm, clsNom, eski) {
   const yop = async e => {
     e.currentTarget.disabled = true;
     const r = await api('web.dars.live', { token: S.token, id: L.id, end: 1, codes: L.codes, cls: L.cls || '', clsNom });
-    if (r.ok) return bor(location.pathname + location.search, { almashtir: true, qayta: true });
+    if (r.ok || r.err === 'tugagan') return bor(location.pathname + location.search, { almashtir: true, qayta: true });
     e.target.closest('button').disabled = false;
     xabarnoma('Yakunlanmadi: ' + xatoMatni(r.err), 'xato');
   };
@@ -242,6 +242,7 @@ function doska(l, EF) {
     if (!tasdiqlangan && !confirm(EF.i < l.sg.length - 1 ? 'Darsni yakunlaysizmi? Qolgan ' + (l.sg.length - 1 - EF.i) + ' ta bosqich o‘tkazib yuboriladi.' : 'Darsni yakunlaysizmi?')) return;
     EF.yopilmoqda = 1;
     const r = await api('web.dars.live', { token: S.token, id: EF.id, end: 1, codes: EF.codes, cls: EF.cls || '', clsNom: EF.clsNom || '' });
+    if (r.err === 'tugagan') return (tozala(), chiq('/studiya/natija', true)); // boshqa doska yoki pult hozirgina yakunladi
     if (!r.ok) return ((EF.yopilmoqda = 0), ayt('Yakunlanmadi: ' + xatoMatni(r.err)));
     const run = r.run;
     const uy = l.sg.find(x => x.t === 'uy');
