@@ -16,13 +16,15 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
-import { MEX, TALAB, TAYYOR, shakl } from '../oyin/mexanika.js';
+import { MEX, TALAB, TAYYOR } from '../oyin/mexanika.js';
+import { shakl } from '../oyin/shakl.js';
 import { MEXANIKA } from '../data/katalog.js';
 import { yukla } from './oyin.js';
 import { renderSVG } from 'uqr';
 import { temaQo } from './doska-tema.js';
 import { ozFon } from './doska-tema.js';
-import { javobMaydon, taxta, poygaQator, kimlarYangila } from './doska-turlar.js';
+import { harakatli, yolda } from '../oyin/yolda.js';
+import { javobMaydon, taxta, poygaQator } from './doska-turlar.js';
 import { sozlamaPanel } from './doska-sozlama.js';
 import { dgHub, dgQoshimcha } from './doska-oyinlar.js';
 import { bayrammi, girlyanda, salyut } from '../core/bayram.js';
@@ -121,7 +123,10 @@ async function oyinchi(kod) {
   /* --- savol-javob xonasi --- */
   let tanlov = null;
   let kesilgan = [];
+  let savolQ = '';
   function savolXona(s) {
+    // 15.12: ustoz keyingi bosqichga o'tsa xona shu kodda 0-savoldan boshlanadi — raqam bir xil, savol boshqa
+    if (s.ph === 'q' && s.q && s.q.q !== savolQ) ((savolQ = s.q.q), (tanlov = null), (kalitChiz = ''));
     if (kalitChiz === 'javob' + s.i && s.ph === 'q') return; // S4: to'g'ri/xato ekrani 1,5 s turadi
     const me = s.me || {};
     const k = [s.ph, s.i, me.a, JSON.stringify(me.u || {}), JSON.stringify(me.pu || {}), '', s.nav, JSON.stringify(s.cut || []), me.fin, s.o?.tema].join('|');
@@ -679,7 +684,7 @@ export async function doskaSahifa(kod, o = {}) {
     return { tugun, yangila };
   })();
 
-  /* L1/L5/L6 (14.12): savol-javob xonasi — tepada taymer, savol va javoblar; pastda tanlangan sahna; o'ngda reyting. */
+  /* L1/L5/L6 (14.12), 15.12: savol-javob xonasi — tepada butun kenglikda savol va javoblar, pastda sahna; top-5 faqat javob ochilganda, sahna tepasida. */
   const savolSah = { sah: null, pan: null, sc: '', qot: new Map() };
   // Savol paytida ball va o'rinlar qotib turadi (javob ochilmaguncha kim to'g'ri topgani oshkor bo'lmaydi); ochilganda hammasi birga siljiydi.
   function savolQiymat(s) {
@@ -694,7 +699,7 @@ export async function doskaSahifa(kod, o = {}) {
   const savolPanel = s => (s.ph === 'q' ? savolQiymat(s).map(x => ({ n: x.n, s: x.s })) : s.board || []);
   function savolSahna(s) {
     const sc = s.sc || 'arena';
-    if (!savolSah.sah || savolSah.sc !== sc) Object.assign(savolSah, { sah: sahna(sc, sahnaOpt), pan: reytingPanel('Reyting'), sc });
+    if (!savolSah.sah || savolSah.sc !== sc) Object.assign(savolSah, { sah: sahna(sc, { ...sahnaOpt, yolak: 5 }), pan: reytingPanel('Reyting', 5), sc });
     return savolSah;
   }
   // M8: avatarga bosib chiqarish; M11: sahnaga mos ovoz
@@ -745,7 +750,6 @@ export async function doskaSahifa(kod, o = {}) {
         jon.pan.yangila(pl);
       } else if (s.ph === 'q' && jon.javob) {
         jon.javob.textContent = pl.filter(x => x.j || x.ok + x.no > s.i).length + ' / ' + pl.length;
-        if (jon.kimlar) kimlarYangila(jon.kimlar, pl, s.i);
         savolSah.sah?.yangila(savolQiymat(s));
         savolSah.pan?.yangila(savolPanel(s));
       } else if (s.ph === 'gap' && jon.qoldi) jon.qoldi.textContent = String(Math.ceil(s.left / 1000));
@@ -806,12 +810,11 @@ export async function doskaSahifa(kod, o = {}) {
       const ss = savolSahna(s);
       const javobN = pl.filter(x => x.j || x.ok + x.no > s.i).length;
       jon.javob = h('span', (s.ph === 'q' ? javobN + ' / ' + pl.length : String(javobN)));
-      jon.kimlar = null; // D4 (15.12): alohida ro'yxat yo'q — javob bergan o'yinchining sahnadagi avatari yonadi
       // N12: to'liq reyting chastotasi
       const lb = s.o?.lb ?? 1;
-      const panelKor = s.ph === 'rev' && (lb === 1 || (lb === 3 && (s.i + 1) % 3 === 0));
+      const panelKor = s.ph === 'rev' && pl.length > 0 && (lb === 1 || (lb === 3 && (s.i + 1) % 3 === 0));
       tana = h(
-        'div.ds-ikki' + (panelKor || (s.ph === 'q' && lb === 1) ? '' : '.ds-ikki--panelsiz'),
+        'div.ds-ikki.ds-ikki--panelsiz',
         h(
           'div.ds-asosiy',
           h(
@@ -828,10 +831,10 @@ export async function doskaSahifa(kod, o = {}) {
           s.dgs?.kv && s.dgs.kv.i === s.i && !s.dgs.kv.d ? h('div.dg-konvert.dg-konvert--kichik', h('i.dg-konvert__muhr')) : javobMaydon(s),
           s.o?.rj === 'dg' ? dgQoshimcha(s, dgCtx) : null,
           s.ph === 'rev' && q.e ? h('p.ds-izoh', q.e) : null,
-          jon.kimlar,
+          panelKor ? ss.pan.node : null,
+          s.ph === 'q' && s.ends && harakatli(s.sc) ? yolda(s.sc, (q.t || s.o?.tm || 20) * 1000, s.ends - Date.now()) : null,
           ss.sah.node,
         ),
-        ss.pan.node,
       );
       ss.sah.yangila(savolQiymat(s));
       ss.pan.yangila(savolPanel(s));
@@ -839,6 +842,16 @@ export async function doskaSahifa(kod, o = {}) {
     kalitTepa = tepaK(s);
     const panel = ildiz.querySelector(':scope > .dz'); // ochiq sozlama paneli qayta chizishda yopilmasin
     mount(ildiz, boshqaruv(s), h('div.jl-doska__xato'), h('main.jl-doska__tana', tana), panel);
+    if (s.ph === 'q' || s.ph === 'rev') requestAnimationFrame(sigdir);
+  }
+
+  // 15.12: uzun savol bir ekranga sig'masa avval sahna yashiriladi, keyin harflar oz-ozdan kichrayadi — variant hech qachon kesilmaydi
+  function sigdir() {
+    const el = ildiz.querySelector('.ds-ikki--panelsiz > .ds-asosiy');
+    if (!el) return;
+    const sigmadi = () => el.scrollHeight > el.clientHeight + 1;
+    if (sigmadi()) el.classList.add('ds-asosiy--zich');
+    for (let k = 0.95; k >= 0.55 && sigmadi(); k -= 0.05) el.style.setProperty('--sig', k.toFixed(2));
   }
 
   function soat(ends) {

@@ -361,8 +361,33 @@
 .ef-bo {
   flex: 1;
 }
+/* 15.12: o'yin paytida — faqat doskaning o'z qatori; chapda bosqichlar raqamga yig'iladi (nomi title va ekran o'quvchida) */
+.ef--oyin .ef-sarlavha,
+.ef--oyin .ef-oyoq {
+  display: none;
+}
+.ef--oyin {
+  grid-template-rows: auto 1fr;
+}
+.ef--oyin .ef-tana {
+  grid-template-columns: 60px minmax(0, 1fr);
+}
+.ef--oyin .ef-rels {
+  padding: var(--s2);
+}
+.ef--oyin .ef-rel {
+  grid-template-columns: 28px;
+  justify-content: center;
+}
+.ef--oyin .ef-rel b {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+}
 @media (max-width: 760px) {
-  .ef-tana {
+  .ef-tana,
+  .ef--oyin .ef-tana {
     grid-template-columns: 1fr;
   }
   .ef-rels {

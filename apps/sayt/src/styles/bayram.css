@@ -31,6 +31,14 @@
 .bayram-salyut {
   z-index: 70;
 }
+/* 15.12 (Sultan: «ustuvorlik sifatda»): qor savol, variant, izoh va reyting ustidan emas, orqasidan yog'adi */
+html.bayram :is(.ds-savol-bosh, .ds-savol-qator, .ds-javoblar, .ds-izoh, .ds-panel, .o-savol, .jl-xabar, .jl-jadval, .imt-savol) {
+  position: relative;
+  z-index: 36;
+}
+html.bayram .jl-doska__tana:has(.ds-asosiy) {
+  padding-top: 24px; /* girlyanda savol qatoriga tushmasin */
+}
 
 /* ---------- Y10: girlyanda chiroqlari ---------- */
 .girlyanda {

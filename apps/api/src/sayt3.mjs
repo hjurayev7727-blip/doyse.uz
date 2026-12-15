@@ -523,8 +523,9 @@ async function reuseCode(S, s, b) {
   const R = await S.get('lr_' + c);
   return R && R.host === s.tg && now() - R.ts < 3 * 3600e3 ? c : '';
 }
-async function reseedPlayers(S, code, chain) {
-  const L = await kvRange(S, 'la_' + code + '_');
+async function reseedPlayers(S, code, chain, R) {
+  const pre = 'la_' + code + '_';
+  const L = await kvRange(S, pre);
   for (const x of L) {
     const p = parse(x.v);
     if (!p) continue;
@@ -535,12 +536,18 @@ async function reseedPlayers(S, code, chain) {
       ...(p.pk ? { pk: p.pk } : {}),
       jm: (p.jm || 0) + (p.s || 0),
     };
-    await S.set(x.k, chain ? { ...id, ...zfresh(0, null), lt: now() } : { ...id, s: 0, a: {}, ...fresh() });
+    const tm = R ? JS.jamoagaQosh(R, x.k.slice(pre.length)) : null; // jamoali xona: eski o'yinchilar ham jamoalarga bo'linadi
+    await S.set(
+      x.k,
+      chain
+        ? { ...id, ...zfresh(0, null), lt: now() }
+        : { ...id, s: 0, a: {}, ...(tm != null ? { tm } : {}), ...fresh() },
+    );
   }
   return L.length;
 }
-// S3 (12.12): avtomatik rejim — vaqt tugasa yoki (xost so'roviga ko'ra) hamma javob bersa javob ochiladi; 5 soniyadan keyin keyingi savol
-const REV_MS = 5000;
+// S3 (12.12): avtomatik rejim — vaqt tugasa yoki (xost so'roviga ko'ra) hamma javob bersa javob ochiladi; REV_MS dan keyin keyingi savol
+const REV_MS = 8000; // 15.12: to'g'ri javob, izoh va top-5 ni o'qishga ulgurish uchun
 async function autoStep(S, R, code, host) {
   const t = now();
   if (R.ph === 'q' && R.o?.rj === 'self') {
@@ -1050,7 +1057,7 @@ export const PUBLIC_SAYT3 = {
     const s = await webWho(S, b);
     if (!s) return { err: 'auth' }; // Mini App (stok) ham xona ochadi
     if (b.chain) return chainNew(S, s, b);
-    const g = b.gid || b.gids ? await liveMix(S, s.tg, b, 10) : null;
+    const g = b.gid || b.gids ? await liveMix(S, s.tg, b, b.o?.mk === 'q' ? JS.savolSoni(b.o.mv) : 10) : null;
     let qs = g && LIVE_T.includes(g.type) ? liveQs(g) : [];
     // N6/N9: yaratuvchining o'z savollari (7 tur) — tayyor to'plamga qo'shiladi yoki o'zi yetarli
     const oz = (Array.isArray(b.qs) ? b.qs : []).slice(0, 40).map(JS.savolTekshir).filter(Boolean);
@@ -1067,7 +1074,6 @@ export const PUBLIC_SAYT3 = {
       await liveCloseGr(S, gr);
     } // seminar ochiq — avval u yakunlanadi (o'zi yopilmaydi: arxiv, liga va uy vazifasini ishga tushiradi)
     const cls = b.cls ? await S.get('cls_' + String(b.cls).replace(/[^a-z0-9]/g, '')) : null; // 14-poll: sinf seminari — natija sinf jurnaliga
-    const bor = qayta ? await reseedPlayers(S, code, false) : 0;
     const o = JS.sozlama(b.o, g?.type === 'kross' ? 45 : g?.type === 'millioner' ? 30 : 20);
     // N4: savolga alohida vaqt/ball (indeks bo'yicha)
     if (b.qt && typeof b.qt === 'object')
@@ -1080,6 +1086,7 @@ export const PUBLIC_SAYT3 = {
     qs = qs.slice(0, o.mk === 'q' ? o.mv : 40); // N8: savollar soni maqsadi
     const tm = o.tm;
     const R0 = { tm, qs, o };
+    const bor = qayta ? await reseedPlayers(S, code, false, R0) : 0;
     const tx = o.rj === 'tx' ? JS.taxtaQur(qs) : null;
     if (o.rj === 'tx' && tx.length < 2) return { err: 'type' };
     await S.set('lr_' + code, {
@@ -1088,6 +1095,7 @@ export const PUBLIC_SAYT3 = {
       qs,
       o,
       ...(tx ? { tx, used: [] } : {}),
+      ...(R0.tms ? { tms: R0.tms } : {}),
       // S1: dars ichida qayta ishlatilgan xona — o'yinchilar bor, birinchi savol darhol
       ...(bor && o.rj === 'oddiy' ? { i: 0, ph: 'q', ends: JS.savolTugash(R0, qs[0], now()) } : { i: -1, ph: 'lobby' }),
       ts: now(),
