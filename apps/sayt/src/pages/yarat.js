@@ -9,7 +9,7 @@ import { h, mount, sana } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
-import { sarlavha, kirishKerak, bosh, tugma, xato } from '../ui/komponent.js';
+import { sarlavha, kirishKerak, bosh, tugma, xato, skelet } from '../ui/komponent.js';
 import { tgUlash } from '../ui/ulashish.js';
 import { ikon } from '../ui/ikon.js';
 
@@ -288,7 +288,7 @@ function forma(G) {
 
 /** Mening o'yinlarim (Studiya → Ishlarim ichida). */
 export function oyinlarim() {
-  const joy = h('div.dm-royxat', h('p.kichik', 'Yuklanmoqda…'));
+  const joy = h('div.dm-royxat', skelet('qator', 2));
   api('web.ug.mine', tok()).then(r => {
     if (r.err) return mount(joy, xato(r.err));
     if (!r.list.length) return mount(joy, bosh({ ikonka: 'studiya', nom: "Hali o'yin yo'q", matn: 'Test, kartochka yoki kazus yarating — havola bilan ulashasiz.', amal: tugma('Yaratish', { href: '/studiya/yarat' }) }));
@@ -331,7 +331,7 @@ async function natija(id) {
       h('h2.h3', 'Kim o‘ynadi (' + r.rows.length + ')'),
       r.rows.length
         ? h('table.jd', h('thead', h('tr', h('th', '#'), h('th', 'Ism'), h('th', 'Natija'), h('th', 'Sana'))), h('tbody', r.rows.map((x, i) => h('tr', h('td', i + 1), h('td', x.n || 'Mehmon'), h('td', x.ok + ' / ' + x.nn), h('td', x.t ? sana(x.t) : '')))))
-        : h('p.kichik', 'Hali hech kim o‘ynamadi. Havolani ulashing.'),
+        : bosh({ nom: 'Hali hech kim o‘ynamadi', amal: tugma('Havolani nusxalash', { kichik: true, onclick: () => navigator.clipboard?.writeText(url) }) }),
     ),
   );
   return { title: 'Natijalar: ' + g.title, node };

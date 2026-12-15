@@ -8,8 +8,10 @@ import { ikon } from './ikon.js';
 /** Telegram'ning «kimga yuborish» oynasi. */
 export const tgUlash = (url, matn) => 'https://t.me/share/url?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(matn);
 
-export function ulashish(nom, yol) {
-  const och = () => {
+/** oldin — havola ishlashi uchun avval bajariladigan ish (masalan, darsni ulashilgan deb belgilash); false qaytarsa oyna ochilmaydi. */
+export function ulashish(nom, yol, { oldin } = {}) {
+  const och = async () => {
+    if (oldin && (await oldin()) === false) return;
     const url = saytHavola(yol);
     const kiritma = h('input.kiritma', { value: url, readOnly: true, 'aria-label': 'Havola', onclick: e => e.target.select() });
     const nusxa = async () => {

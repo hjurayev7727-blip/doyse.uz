@@ -4,10 +4,10 @@
   "k": "mc",
   "q": "Xodim uchun ish vaqtining normal davomiyligi haftasiga qanchadan oshmasligi kerak?",
   "o": [
-   "Qirq soatdan",
-   "O‘ttiz olti soatdan",
-   "Qirq ikki soatdan",
-   "Qirq sakkiz soatdan"
+   "40 soatdan",
+   "36 soatdan",
+   "42 soatdan",
+   "48 soatdan"
   ],
   "c": 0,
   "e": "Besh kunlik yoki olti kunlik ish haftasida ish vaqtining normal davomiyligi haftasiga qirq soatdan oshmasligi kerak.",
@@ -17,12 +17,12 @@
  {
   "t": "w06",
   "k": "mc",
-  "q": "O‘n besh yoshdan o‘n olti yoshgacha bo‘lgan xodim uchun haftalik ish vaqti ko‘pi bilan necha soat?",
+  "q": "15 yoshdan 16 yoshgacha bo‘lgan xodim uchun haftalik ish vaqti ko‘pi bilan necha soat?",
   "o": [
-   "Yigirma to‘rt soat",
-   "O‘ttiz olti soat",
-   "O‘ttiz ikki soat",
-   "Yigirma soat"
+   "24 soat",
+   "36 soat",
+   "32 soat",
+   "20 soat"
   ],
   "c": 0,
   "e": "15–16 yoshli xodimlar uchun haftasiga 24 soatdan, 16–18 yoshlilar uchun 36 soatdan oshmaydigan qisqartirilgan ish vaqti belgilanadi.",
@@ -32,12 +32,12 @@
  {
   "t": "w06",
   "k": "mc",
-  "q": "Normal ish vaqti belgilangan xodim uchun olti kunlik ish haftasida har kungi ish (smena) davomiyligi ko‘pi bilan qancha?",
+  "q": "Normal ish vaqti belgilangan xodim uchun 6 kunlik ish haftasida har kungi ish (smena) davomiyligi ko‘pi bilan qancha?",
   "o": [
-   "Yetti soat",
-   "Sakkiz soat",
-   "Olti soat",
-   "To‘qqiz soat"
+   "7 soat",
+   "8 soat",
+   "6 soat",
+   "9 soat"
   ],
   "c": 0,
   "e": "Normal ish vaqti belgilangan xodimlar uchun kunlik ish olti kunlik haftada yetti soatdan, besh kunlik haftada sakkiz soatdan oshmasligi kerak.",
@@ -64,10 +64,10 @@
   "k": "mc",
   "q": "Ish vaqtidan tashqari ishning davomiyligi (normal sharoitdagi ishlarda) qanday chegaradan oshmasligi kerak?",
   "o": [
-   "Surunkasiga ikki kunda to‘rt soatdan",
-   "Bir kunda to‘rt soatdan",
-   "Bir haftada o‘n ikki soatdan",
-   "Bir oyda yigirma soatdan"
+   "Surunkasiga 2 kunda 4 soatdan",
+   "Bir kunda 4 soatdan",
+   "1 haftada 12 soatdan",
+   "1 oyda 20 soatdan"
   ],
   "c": 0,
   "e": "Ish vaqtidan tashqari ish xodim uchun surunkasiga ikki kun davomida to‘rt soatdan (noqulay sharoitdagi ishlarda — bir kunda ikki soatdan) oshmasligi kerak.",
@@ -79,9 +79,9 @@
   "k": "mc",
   "q": "Ishlanmaydigan bayram kunlari arafasida har kungi ish (smena) davomiyligi qanchaga qisqartiriladi?",
   "o": [
-   "Kamida bir soatga",
-   "Kamida ikki soatga",
-   "Kamida o‘ttiz daqiqaga",
+   "Kamida 1 soatga",
+   "Kamida 2 soatga",
+   "Kamida 30 daqiqaga",
    "Kamida yarim kunga"
   ],
   "c": 0,
@@ -94,7 +94,7 @@
   "k": "mc",
   "q": "Quyidagi qaysi holatda ish vaqtidan tashqari ishga jalb etishga yo‘l qo‘yilmaydi?",
   "o": [
-   "Smena davomiyligi o‘n ikki soat bo‘lganda",
+   "Smena davomiyligi 12 soat bo‘lganda",
    "Smenani almashtiruvchi xodim kelmay qolganda",
    "Ishlab chiqarish avariyasi oldini olishda",
    "Xodimning yozma roziligi olingan holda"
@@ -107,7 +107,7 @@
  {
   "t": "w06",
   "k": "tn",
-  "q": "Ishi yuqori ruhiy, aqliy va asabiy zo‘riqish bilan bog‘liq tibbiyot xodimlari va pedagoglar uchun ish vaqti haftasiga ko‘pi bilan o‘ttiz olti soat qilib belgilanadi.",
+  "q": "Ishi yuqori ruhiy, aqliy va asabiy zo‘riqish bilan bog‘liq tibbiyot xodimlari va pedagoglar uchun ish vaqti haftasiga ko‘pi bilan 36 soat qilib belgilanadi.",
   "o": [
    "To‘g‘ri",
    "Noto‘g‘ri"

@@ -78,7 +78,7 @@ export default async function fanSahifa({ p, query }) {
   let ichi;
   if (bolim === '') {
     ichi = mavzular.length
-      ? h('div.mavzu-bolim', h('p.kichik.mavzu-bolim__iz', mavzular.length + ' ta mavzu · mavzuni bosing va o‘yin yoki mashqni tanlang'), korTanlov === 'yol' ? yolKor(f, mavzular) : royxatKor(f, mavzular))
+      ? h('div.mavzu-bolim', h('p.kichik.mavzu-bolim__iz', mavzular.length + ' ta mavzu'), korTanlov === 'yol' ? yolKor(f, mavzular) : royxatKor(f, mavzular))
       : bosh({ ikonka: 'fanlar', nom: 'Mavzular tayyorlanmoqda', matn: "Bu fan bo'yicha mavzular tez orada qo'shiladi." });
   } else if (bolim === 'dosye') {
     const nom = 'Dosyelarim';
@@ -102,9 +102,16 @@ const mOch = (f, m) => e => {
   mavzuOyna({ fan: f.id, t: m.t, tur: new Set(m.oyinlar.map(g => g.type)) }, m.nom, m.savol);
 };
 
+/** 15.12 (Sultan): har mavzuda ikkita aniq tugma — o'qish va test. */
+const mAmal = (f, m) =>
+  h(
+    'div.mavzu__amal',
+    tugma('O‘qish', { kichik: true, tur: 'oq', href: mUrl(f, m), ikonka: 'maqola' }),
+    m.savol > 0 && tugma('Test', { kichik: true, href: `/mashq/mavzu?set=${f.id}-${m.t}`, ikonka: 'vazifa' }),
+  );
+
 /** P69: mavzu ostida savollar soni va natijam (o'zlashtirilgan %); bosilganda o'yin tanlash oynasi (P70). */
 function royxatKor(f, mavzular) {
-  // Q31 (12.12): faqat keyingi (birinchi o'zlashtirilmagan) mavzuda tugma; qolganlarida butun karta bosiladi
   const keyingi = mavzular.findIndex(m => !(ozlashFoiz(f.id + '-' + m.t, m.savol) >= 80));
   return h(
     'ol.mavzular',
@@ -112,7 +119,7 @@ function royxatKor(f, mavzular) {
       const foiz = ozlashFoiz(f.id + '-' + m.t, m.savol);
       return h(
         'li.mavzu',
-        { class: i === keyingi ? 'mavzu--keyingi' : 'mavzu--bosiladi', onclick: i === keyingi ? null : e => !e.target.closest('a') && mOch(f, m)(e) },
+        { class: 'mavzu--bosiladi' + (i === keyingi ? ' mavzu--keyingi' : ''), onclick: e => !e.target.closest('a') && mOch(f, m)(e) },
         h('span.mavzu__raqam', { class: foiz >= 80 ? 'mavzu__raqam--tayyor' : '' }, foiz >= 80 ? ikon('tasdiq', { o: 16 }) : String(i + 1)),
         h(
           'div.mavzu__matn',
@@ -120,7 +127,7 @@ function royxatKor(f, mavzular) {
           h('span.kichik', [m.savol ? m.savol + ' ta savol' : null, foiz != null && foiz > 0 ? 'o‘zlashtirildi ' + foiz + '%' : 'hali boshlanmagan'].filter(Boolean).join(' · ')),
           foiz > 0 && h('span.mavzu__chiziq', h('i', { style: { width: foiz + '%' } })),
         ),
-        i === keyingi ? h('div.mavzu__amal', tugma(foiz > 0 ? 'Davom etish' : 'Boshlash', { kichik: true, href: mUrl(f, m), onclick: mOch(f, m), ikonka: 'strelka' })) : null,
+        mAmal(f, m),
       );
     }),
   );
@@ -144,6 +151,7 @@ function yolKor(f, mavzular) {
           m.nom,
           h('small', holat === 'tayyor' ? 'O‘zlashtirildi' : foizlar[i] > 0 ? 'O‘zlashtirildi ' + foizlar[i] + '%' : m.savol ? m.savol + ' ta savol' : ''),
         ),
+        mAmal(f, m),
       );
     }),
   );

@@ -4,10 +4,10 @@
   "k": "mc",
   "q": "Ish haqi qanday davriylikda to‘lanishi kerak?",
   "o": [
-   "Har yarim oyda kamida bir marta",
-   "Har oyda kamida bir marta",
-   "Har haftada kamida bir marta",
-   "Har chorakda kamida bir marta"
+   "Har yarim oyda kamida 1 marta",
+   "Har oyda kamida 1 marta",
+   "Har haftada kamida 1 marta",
+   "Har chorakda kamida 1 marta"
   ],
   "c": 0,
   "e": "Ish haqi har yarim oyda kamida bir marta, qoida tariqasida o‘n olti kundan oshmaydigan tanaffus bilan ikki qismga bo‘lib to‘lanadi; ayrim toifalar uchun oyiga bir marta to‘lash Vazirlar Mahkamasi tomonidan belgilanishi mumkin.",
@@ -19,10 +19,10 @@
   "k": "mc",
   "q": "Normal sharoitda bir kunda 3 soat ish vaqtidan tashqari ishlagan xodimga qanday haq to‘lanadi?",
   "o": [
-   "Ikki soati kamida 1,5 hissa, bir soati kamida 2 hissa",
-   "Uch soatning barchasi kamida 1,5 hissa miqdorida",
-   "Uch soatning barchasi kamida 2 hissa miqdorida",
-   "Ikki soati oddiy, bir soati kamida 1,5 hissa"
+   "2 soati kamida 1,5 hissa, 1 soati kamida 2 hissa",
+   "3 soatning barchasi kamida 1,5 hissa miqdorida",
+   "3 soatning barchasi kamida 2 hissa miqdorida",
+   "2 soati oddiy, 1 soati kamida 1,5 hissa"
   ],
   "c": 0,
   "e": "Ish vaqtidan tashqari ishning bir kundagi birinchi ikki soati uchun kamida bir yarim hissa, qolgan qismi uchun kamida ikki hissa miqdorida haq to‘lanadi.",
@@ -35,7 +35,7 @@
   "q": "Tungi vaqtdagi mehnat uchun haq qanday miqdorda to‘lanadi?",
   "o": [
    "Kamida bir yarim baravar",
-   "Kamida ikki baravar",
+   "Kamida 2 baravar",
    "Kamida 1,2 baravar",
    "Kamida 1,25 baravar"
   ],
@@ -65,7 +65,7 @@
   "q": "Ish beruvchining aybi bilan bekor turib qolingan vaqt uchun xodimga qanday haq to‘lanadi?",
   "o": [
    "O‘rtacha ish haqi miqdorida",
-   "Tarif stavkasining uchdan ikki qismi",
+   "Tarif stavkasining 2/3 qismi",
    "Tarif stavkasining yarmi miqdorida",
    "Bu vaqt uchun haq to‘lanmaydi"
   ],

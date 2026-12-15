@@ -23,7 +23,7 @@
       "s": "FK 231-m."
      },
      {
-      "t": "A. avtomobilini B.ga bir yilga ijaraga bergan edi. Muddat tugadi, B. esa mashinani qaytarishdan bosh tortmoqda.",
+      "t": "A. avtomobilini B.ga 1 yilga ijaraga bergan edi. Muddat tugadi, B. esa mashinani qaytarishdan bosh tortmoqda.",
       "c": 2,
       "e": "Taraflar ijara shartnomasi bilan bog‘langan. Mulkni qaytarish majburiyati shartnomadan kelib chiqadi, shu sababli himoya majburiyat-huquqiy talab orqali amalga oshadi.",
       "s": ""
@@ -103,7 +103,7 @@
     "o": [
      "Har qanday holatda talab qila oladi",
      "Faqat ashyo o‘g‘irlangan bo‘lsa",
-     "Faqat bir yil ichida talab qiladi",
+     "Faqat 1 yil ichida talab qiladi",
      "Talab qila olmaydi"
     ],
     "c": 0,
@@ -161,9 +161,9 @@
    {
     "q": "Ashyoni o‘zganing qonunsiz egaligidan talab qilishga qanday da’vo muddati qo‘llanadi?",
     "o": [
-     "Uch yillik umumiy muddat",
-     "Bir yillik qisqartirilgan muddat",
-     "O‘n yillik maxsus muddat",
+     "3 yillik umumiy muddat",
+     "1 yillik qisqartirilgan muddat",
+     "10 yillik maxsus muddat",
      "Da’vo muddati qo‘llanmaydi"
     ],
     "c": 0,
@@ -213,9 +213,9 @@
     "q": "Negator talabga qanday da’vo muddati qo‘llanadi?",
     "o": [
      "Da’vo muddati tatbiq etilmaydi",
-     "Umumiy uch yillik muddat",
-     "Bir yillik qisqartirilgan muddat",
-     "O‘n yillik maxsus muddat"
+     "Umumiy 3 yillik muddat",
+     "1 yillik qisqartirilgan muddat",
+     "10 yillik maxsus muddat"
     ],
     "e": "Buzilish davom etayotgan ekan, egalikdan mahrum qilish bilan bog‘liq bo‘lmagan buzilishni bartaraf etish talabiga da’vo muddati tatbiq etilmaydi.",
     "s": "FK 159-m."
@@ -224,7 +224,7 @@
     "q": "Insofli egallovchi zararsiz ajratib bo‘lmaydigan yaxshilanish uchun qanday qoplash oladi?",
     "o": [
      "Xarajat, qiymat oshgan miqdorgacha",
-     "Xarajatning ikki baravari miqdorida",
+     "Xarajatning 2 baravari miqdorida",
      "Hech qanday qoplash olmaydi",
      "Ashyoning to‘liq bozor qiymati"
     ],
@@ -237,7 +237,7 @@
      "Haqsizlikni bilmagan va bilolmagan",
      "Ashyoga haq to‘lagan har qanday shaxs",
      "Ashyoni notarial shartnoma bilan olgan",
-     "Ashyoni uch yildan ortiq ushlab turgan"
+     "Ashyoni 3 yildan ortiq ushlab turgan"
     ],
     "e": "Insofli egallovchi — ashyoni uni begonalashtirishga haqsiz shaxsdan olganini bilmagan va bilishi lozim bo‘lmagan shaxs. Haq to‘lash yoki shakl buni o‘zi hal qilmaydi.",
     "s": "FK 229-m."
@@ -292,7 +292,7 @@
      "Yo‘q, mulkdor uni o‘zi topshirgan",
      "Ha, sotuvchi mulkdor bo‘lmagani uchun",
      "Ha, ijara muddati tugamagani uchun",
-     "Ha, faqat bir yil ichida"
+     "Ha, faqat 1 yil ichida"
     ],
     "e": "Ashyo mulkdor xohishi bilan ijarachiga berilgan. Haq to‘lab olgan insofli oluvchidan u talab qilinmaydi; mulkdor zararni ijarachidan undiradi.",
     "s": "FK 229-m."
@@ -428,19 +428,19 @@
       "s": "FK 229-m."
      },
      {
-      "t": "A. ashyoni do‘stidan bir oyga bepul foydalanish uchun oldi va hozir undan foydalanmoqda.",
+      "t": "A. ashyoni do‘stidan 1 oyga bepul foydalanish uchun oldi va hozir undan foydalanmoqda.",
       "c": 2,
       "e": "Tekin foydalanish shartnomasi asosida egalik qilish qonuniy; bunday shaxs o‘z egaligini himoya qilish huquqiga ega.",
       "s": "FK 232-m."
      },
      {
-      "t": "A. avtomobilni bozor narxidan uch baravar arzonga, hujjatlarsiz, tunda garaj oldida sotib oldi.",
+      "t": "A. avtomobilni bozor narxidan 3 baravar arzonga, hujjatlarsiz, tunda garaj oldida sotib oldi.",
       "c": 1,
       "e": "Vaziyat shubhali edi: A. sotuvchining huquqsizligini bilishi lozim edi. Shu bois u insofsiz egallovchi.",
       "s": "FK 229-m."
      },
      {
-      "t": "A. qishloq uyini ijara shartnomasi asosida besh yilga olib, unda yashamoqda.",
+      "t": "A. qishloq uyini ijara shartnomasi asosida 5 yilga olib, unda yashamoqda.",
       "c": 2,
       "e": "Ijarachi shartnoma asosida egalik qiluvchi nomulkdor; uning egaligi mulkdorga nisbatan ham himoyalanadi.",
       "s": "FK 232-m."
@@ -670,7 +670,7 @@
   },
   {
    "k": "kz",
-   "q": "Aziz Nazarov o‘z traktorini fermer Botirovga bir yilga ijaraga berdi. Botirov traktorni o‘ziniki deb, Qodirovga bozor narxida sotdi. Qodirov sotuvchining mulkdor emasligini bilmagan va bilishi mumkin ham emasdi. Nazarov traktorni Qodirovdan talab qilmoqda — sud qanday hal qiladi?",
+   "q": "Aziz Nazarov o‘z traktorini fermer Botirovga 1 yilga ijaraga berdi. Botirov traktorni o‘ziniki deb, Qodirovga bozor narxida sotdi. Qodirov sotuvchining mulkdor emasligini bilmagan va bilishi mumkin ham emasdi. Nazarov traktorni Qodirovdan talab qilmoqda — sud qanday hal qiladi?",
    "o": [
     "Qanoatlantiradi: Nazarov traktorning mulkdori bo‘lib qolgan",
     "Rad etadi: traktor Nazarovning xohishi bilan uning egaligidan chiqqan",
@@ -799,11 +799,11 @@
     "s": ""
    },
    {
-    "q": "D.A.ning kompaniyasi to‘rt yil oldin N.Q. ustaxonasiga kirish yo‘lini temir to‘siq bilan to‘sib qo‘ygan. D.A. «da’vo muddati o‘tgan» deydi. Bu e’tiroz qanday baholanadi?",
+    "q": "D.A.ning kompaniyasi 4 yil oldin N.Q. ustaxonasiga kirish yo‘lini temir to‘siq bilan to‘sib qo‘ygan. D.A. «da’vo muddati o‘tgan» deydi. Bu e’tiroz qanday baholanadi?",
     "o": [
      "Asossiz: bu talabga muddat qo‘llanmaydi",
-     "Asosli: umumiy uch yillik muddat o‘tgan",
-     "Asosli: bir yillik maxsus muddat o‘tgan",
+     "Asosli: umumiy 3 yillik muddat o‘tgan",
+     "Asosli: 1 yillik maxsus muddat o‘tgan",
      "Faqat muddat tiklansa da’vo ko‘riladi"
     ],
     "e": "Egalikdan mahrum etish bilan bog‘liq bo‘lmagan buzilishni bartaraf etish talabiga da’vo muddati tatbiq etilmaydi, chunki buzilish davom etmoqda.",
@@ -854,10 +854,10 @@
     "s": ""
    },
    {
-    "q": "Omborda N.Q.ning yuzta oddiy, belgisiz ko‘zasi boshqa ustalarning xuddi shunday ko‘zalari bilan aralashib ketgan. Vindikatsiya yo‘li bilan ularni qaytarish mumkinmi?",
+    "q": "Omborda N.Q.ning 100 ta oddiy, belgisiz ko‘zasi boshqa ustalarning xuddi shunday ko‘zalari bilan aralashib ketgan. Vindikatsiya yo‘li bilan ularni qaytarish mumkinmi?",
     "o": [
      "Yo‘q, ular individual alomatlarga ega emas",
-     "Ha, istalgan yuzta ko‘zani tanlab oladi",
+     "Ha, istalgan 100 ta ko‘zani tanlab oladi",
      "Ha, agar soni hujjatda ko‘rsatilgan bo‘lsa",
      "Faqat ombor egasi bunga rozi bo‘lsa"
     ],

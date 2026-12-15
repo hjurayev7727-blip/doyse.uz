@@ -9,6 +9,9 @@ import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { orqagaQayt } from '../core/orqaga.js';
+import { tebranish } from '../core/tg.js';
+import { sertUy } from '../core/malumot.js';
+import { zaifGrafik, guruhla, tahlilQator } from '../ui/natija.js';
 
 const TUR_NOM = { y1: 'Bir javobli', y2: 'Murakkab', o: 'Ochiq javob' };
 const XATO = {
@@ -82,6 +85,8 @@ async function fanImtihon(nom) {
   return { title: nom, node: testEkran(t, 'fan') };
 }
 
+const izohlar = () => h('ul.imt-xarita__izoh', h('li', h('i.imt-n.imt-n--javob'), 'Javob berilgan'), h('li', h('i.imt-n.imt-n--belgi'), 'Keyinroq qarayman'), h('li', h('i.imt-n'), 'Javobsiz'));
+
 function testEkran(t, tur) {
   const N = t.savollar.length;
   const javob = new Array(N).fill(null);
@@ -98,7 +103,7 @@ function testEkran(t, tur) {
   const chiziq = h('i');
   const karta = h('section.imt-savol', { 'aria-live': 'polite' });
   const xarita = h('div.imt-xarita__panjara', { role: 'list' });
-  const xaritaPanel = h('aside.imt-xarita', h('div.imt-xarita__bosh', h('strong', 'Savollar'), hisob), xarita, h('ul.imt-xarita__izoh', h('li', h('i.imt-n.imt-n--javob'), 'Javob berilgan'), h('li', h('i.imt-n.imt-n--belgi'), 'Belgilangan'), h('li', h('i.imt-n'), 'Javobsiz')));
+  const xaritaPanel = h('aside.imt-xarita', h('div.imt-xarita__bosh', h('strong', 'Savollar'), hisob), xarita, izohlar());
   const varaq = h('dialog.imt-varaq', { 'aria-label': 'Savollar xaritasi' });
   const oldingi = tugma('Oldingi', { tur: 'oq', onclick: () => ot(joriy - 1) });
   const keyingi = tugma('Keyingi', { onclick: () => (joriy < N - 1 ? ot(joriy + 1) : yakunlashSora()) });
@@ -129,7 +134,8 @@ function testEkran(t, tur) {
 
   function xaritaChiz() {
     const k = javob.filter((_, i) => javobBormi(i)).length;
-    hisob.textContent = hisob2.textContent = k + ' / ' + N;
+    hisob.textContent = k + ' / ' + N;
+    hisob2.textContent = k + '/' + N;
     chiziq.style.width = (k / N) * 100 + '%';
     const tugmalar = t.savollar.map((_, i) =>
       h(
@@ -153,6 +159,7 @@ function testEkran(t, tur) {
       varaq,
       h('div.imt-varaq__bosh', h('strong', 'Savollar · ' + k + ' / ' + N), h('button.imt-yop', { type: 'button', 'aria-label': 'Yopish', onclick: () => varaq.close() }, ikon('yop', { o: 20 }))),
       h('div.imt-xarita__panjara', tugmalar.map(b => b.cloneNode(true))),
+      izohlar(),
     );
     // klonlarga hodisa qayta ulanadi
     varaq.querySelectorAll('.imt-n').forEach((b, i) =>
@@ -199,6 +206,7 @@ function testEkran(t, tur) {
               class: javob[joriy] === k ? 'imt-v--tanlangan' : '',
               onclick: () => {
                 javob[joriy] = javob[joriy] === k ? null : k;
+                tebranish();
                 savolChiz();
                 xaritaChiz();
               },
@@ -315,7 +323,8 @@ function natijaEkran(t, A, r, tur) {
   const daraja = foiz >= 80 ? 'A’lo natija' : foiz >= 60 ? 'Yaxshi natija' : foiz >= 40 ? 'O‘rtacha natija' : 'Ko‘proq mashq kerak';
   const by = new Map((r.res || []).map(x => [x.i, x]));
   const royxat = h('ol.imt-tahlil');
-  const faqatXato = h('input', { type: 'checkbox' });
+  const xatoBor = (r.res || []).some(x => !x.ok);
+  const faqatXato = h('input', { type: 'checkbox', checked: xatoBor });
   const chiz = () =>
     mount(
       royxat,
@@ -324,24 +333,17 @@ function natijaEkran(t, A, r, tur) {
         if (faqatXato.checked && x.ok) return null;
         const sizniki = s.o ? (Number.isInteger(A[i]) && A[i] >= 0 ? s.o[A[i]] : null) : A[i] || null;
         const togriMatn = s.o && Number.isInteger(x.c) && x.c >= 0 ? s.o[x.c] : x.javob;
-        return h(
-          'li.imt-tahlil__qator',
-          { class: x.ok ? 'imt-tahlil__qator--ok' : 'imt-tahlil__qator--xato' },
-          h('span.imt-tahlil__belgi', { 'aria-label': x.ok ? "To'g'ri" : 'Xato' }, ikon(x.ok ? 'tasdiq' : 'yop', { o: 16 })),
-          h(
-            'div.imt-tahlil__ichi',
-            h('p.imt-tahlil__savol', h('strong', i + 1 + '. '), s.q),
-            !x.ok && h('p.imt-tahlil__siz', 'Sizning javobingiz: ', h('span', sizniki || 'javob berilmagan')),
-            togriMatn && h('p.imt-tahlil__togri', "To'g'ri javob: ", h('strong', togriMatn)),
-            x.e && h('p.imt-tahlil__izoh', x.e),
-            x.s && h('p.imt-tahlil__modda', ikon('maqola', { o: 14 }), x.s),
-          ),
-        );
+        return tahlilQator({ n: i + 1, q: s.q, ok: x.ok, siz: sizniki, togri: togriMatn, izoh: x.e, modda: x.s });
       }),
     );
   faqatXato.addEventListener('change', chiz);
   chiz();
   const turlar = Object.entries(r.tur || {});
+  // 15.12: zaif mavzular — server savol qaysi qonundan ekanini beradi (qo); fan sinovida modda manbasidan
+  const zaif = h('div');
+  const zaifChiz = nomi => mount(zaif, zaifGrafik(guruhla((r.res || []).map(x => ({ ok: x.ok, nom: nomi.get(x.qo) || String(x.s || '').split(/[,;]|\s+\d/)[0].trim() })))));
+  if ((r.res || []).some(x => x.qo)) sertUy().then(u => zaifChiz(new Map((u?.qonunlar || []).map(q => [q.id, q.nom]))));
+  else zaifChiz(new Map());
   const qayta = tur === 'qonun' ? '/imtihon/qonun' + location.search : tur === 'sinov' ? '/imtihon/sinov' : null;
   const fan = tur === 'fan';
   return h(
@@ -357,9 +359,10 @@ function natijaEkran(t, A, r, tur) {
         r.kech ? h('p.imt-ogoh', 'Javoblar vaqt tugagandan keyin yuborildi.') : null,
         turlar.length > 1 && h('ul.imt-ball__tur', turlar.map(([k, v]) => h('li', h('span', TUR_NOM[k] || k), h('strong', v.togri + ' / ' + v.jami)))),
         (r.xp || r.coin) && h('p.imt-ball__mukofot', ikon('yulduz', { o: 16 }), '+' + son(r.xp) + ' XP · +' + son(r.coin) + ' coin'),
-        h('div.imt-ball__amal', qayta && tugma('Qayta topshirish', { onclick: () => bor(qayta, { qayta: true }), ikonka: 'strelka' }), tugma('Xatolar ustida ishlash', { href: fan ? '/mashq/xatolar' : '/sertifikat/aqlli', tur: 'oq' }), fan ? tugma('Fanlarga qaytish', { href: '/fanlar', tur: 'oq' }) : tugma('Sertifikatga qaytish', { href: '/sertifikat', tur: 'oq' })),
+        h('div.imt-ball__amal', xatoBor && tugma('Xatolar ustida ishlash', { href: fan ? '/mashq/xatolar' : '/sertifikat/aqlli', ikonka: 'strelka' }), qayta && tugma('Qayta topshirish', { onclick: () => bor(qayta, { qayta: true }), tur: xatoBor ? 'oq' : 'sariq' }), fan ? tugma('Fanlarga qaytish', { href: '/fanlar', tur: 'oq' }) : tugma('Sertifikatga qaytish', { href: '/sertifikat', tur: 'oq' })),
       ),
     ),
+    zaif,
     h('section.karta.imt-tahlil-blok', h('div.imt-tahlil-bosh', h('h2.h3', 'Savollar tahlili'), h('label.imt-filtr', faqatXato, 'Faqat xatolar')), royxat),
   );
 }

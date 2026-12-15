@@ -69,16 +69,18 @@ function sanoqlar(ildiz) {
 /* ---------- 3. To'g'ri javobda uchqun (particle burst feedback) ---------- */
 const TOGRI = '.imt-v--togri, .o-jav--togri, .o-hit--ok, .ef-ustun--togri, [data-togri]';
 let bosish = null;
-export function uchqun(x, y, rang = ['#ffc800', '#17803d', '#ffe27a']) {
+/** 15.12: mashqda to'g'ri javob — kichik konfetti (son ko'p, rangli). Sinov imtihonida chaqirilmaydi. */
+export const konfetti = (x, y) => uchqun(x, y, ['#ffc800', '#d6283a', '#1f6fd6', '#2c9a3e', '#8a5ad6'], 26);
+export function uchqun(x, y, rang = ['#ffc800', '#17803d', '#ffe27a'], n = 14) {
   if (kam()) return;
   const joy = document.createElement('div');
   joy.className = 'uchqun';
   joy.style.left = x + 'px';
   joy.style.top = y + 'px';
-  for (let i = 0; i < 14; i++) {
+  for (let i = 0; i < n; i++) {
     const s = document.createElement('i');
-    const a = (Math.PI * 2 * i) / 14 + Math.random() * 0.4;
-    const r = 28 + Math.random() * 34;
+    const a = (Math.PI * 2 * i) / n + Math.random() * 0.4;
+    const r = 28 + Math.random() * (n > 14 ? 80 : 34);
     s.style.setProperty('--x', Math.cos(a) * r + 'px');
     s.style.setProperty('--y', Math.sin(a) * r + 'px');
     s.style.background = rang[i % rang.length];

@@ -213,6 +213,13 @@ export async function ask(env, system, user, schema, o = {}) {
 }
 function mockAnswer(user, schema) {
   // lokal: haqiqiy chaqiruvsiz, sxemaga mos namuna
+  if (schema.properties.baho)
+    return {
+      data: {
+        baho: [...user.matchAll(/\n#(\d+) /g)].map(m => ({ i: +m[1], ball: 5 + (m[1] % 5), izoh: 'Namuna izoh.' })),
+      },
+      usage: { input_tokens: 2500, output_tokens: 900 },
+    };
   if (schema.properties.parts)
     return {
       data: {

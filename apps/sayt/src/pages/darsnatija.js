@@ -78,7 +78,7 @@ async function bitta(id) {
       'section.karta',
       h('h2.h3', 'Jurnal (' + rows.length + ')'),
       rows.length
-        ? h('table.jd', h('thead', h('tr', h('th', '#'), h('th', 'Ism'), h('th', 'To‘g‘ri'), h('th', 'Ball'))), h('tbody', rows.map((x, i) => h('tr', h('td', i + 1), h('td', x.n), h('td', x.ok + ' / ' + x.tot), h('td', h('strong', x.b ?? '—'))))))
+        ? h('table.jd', h('thead', h('tr', h('th', '#'), h('th', 'Ism'), h('th', 'To‘g‘ri'), h('th', 'Foiz'), h('th', 'Ball'))), h('tbody', rows.map((x, i) => h('tr', h('td', i + 1), h('td', x.n), h('td', x.ok + ' / ' + x.tot), h('td', x.b ?? '—'), h('td', h('strong', x.s ?? '—'))))))
         : h('p.kichik', 'Bu darsda javob bergan talaba yo‘q.'),
     ),
     // S54 (13.12): guruh darsi — kelmaganlar «qatnashmadi», vazifa ularga ham boradi
@@ -112,9 +112,12 @@ function jurnalJadval(run, rows) {
 function excel(run, rows, kelmadi) {
   const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
   const Q = run.xato || [];
-  const satr = [['#', 'Ism', 'To‘g‘ri', 'Jami', 'Ball', ...Q.map(x => x.q)].map(q).join(';')];
-  rows.forEach((x, i) => satr.push([i + 1, x.n, x.ok, x.tot, x.b ?? '', ...Q.map(y => (y.k.includes(x.n) ? 'xato' : ''))].map(q).join(';')));
-  for (const n of kelmadi) satr.push(['', n, '', '', 'qatnashmadi'].map(q).join(';'));
+  // 15.12: yo'qlama, har o'yin balli va umumiy ball
+  const O = [...new Set(rows.flatMap(x => (x.bl || []).map(b => b.t)))];
+  const kun = run.ts ? sana(run.ts) : '';
+  const satr = [['#', 'Ism', 'Yo‘qlama ' + kun, ...O, 'Umumiy ball', 'To‘g‘ri', 'Jami savol', 'Foiz', ...Q.map(x => x.q)].map(q).join(';')];
+  rows.forEach((x, i) => satr.push([i + 1, x.n, 'keldi', ...O.map(t => (x.bl || []).filter(b => b.t === t).reduce((a, b) => a + b.s, 0)), x.s ?? '', x.ok, x.tot, x.b ?? '', ...Q.map(y => (y.k.includes(x.n) ? 'xato' : ''))].map(q).join(';')));
+  for (const n of kelmadi) satr.push(['', n, 'kelmadi'].map(q).join(';'));
   const blob = new Blob(['\ufeff' + satr.join('\r\n')], { type: 'text/csv;charset=utf-8' });
   const a = h('a', { href: URL.createObjectURL(blob), download: (run.nm || 'dars').replace(/[^\p{L}\p{N}]+/gu, '-').slice(0, 40) + '-natija.csv' });
   document.body.append(a);

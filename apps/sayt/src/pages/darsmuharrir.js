@@ -9,8 +9,9 @@ import { fanlar } from '../core/malumot.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, xato, tugma, xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
-import { TURLAR, OZ_K, oyinTanlovi, oyinNomi, daqiqa, jamiDaqiqa, darsYasash, nomYangila } from '../core/darsQurish.js';
+import { DOSKA_NOM, TURLAR, OZ_K, oyinTanlovi, oyinNomi, sinovda, daqiqa, jamiDaqiqa, darsYasash, nomYangila } from '../core/darsQurish.js';
 import { coinYangila } from '../ui/qobiq.js';
+import { ulashish } from '../ui/ulashish.js';
 import { savolYozish } from './savol-yozish.js';
 
 const YOL = [
@@ -108,6 +109,44 @@ function ozOl() {
 }
 const SET_RE = /^[a-z0-9]{1,8}-[a-z0-9_]{1,24}$/;
 
+/** 15.12: darsni boshqa ustozga havola bilan berish — havola faqat shu bosilgach ishlaydi. */
+export const darsUlash = l =>
+  ulashish(l.nm, '/studiya/dars/' + l.id + '/nusxa', {
+    oldin: async () => {
+      const r = await api('web.dars.ulash', { token: S.token, id: l.id });
+      if (!r.ok) xabarnoma(xm(r.err), 'xato');
+      return !!r.ok;
+    },
+  });
+
+/** Ulashilgan dars: tarkibi va «O'zimga nusxalash». */
+export async function nusxaSahifa({ p }) {
+  const bosh0 = nom => sarlavha({ yol: YOL, nom });
+  if (!kirganmi()) return { title: 'Ulashilgan dars', node: h('div.sahifa', bosh0('Ulashilgan dars'), kirishKerak('Darsni nusxalash')) };
+  const r = await api('web.dars.korish', { token: S.token, id: p.id });
+  if (r.err) return { title: 'Ulashilgan dars', node: h('div.sahifa', bosh0('Ulashilgan dars'), bosh({ ikonka: 'dars', nom: 'Dars topilmadi', matn: 'Ustoz darsni o‘chirgan bo‘lishi mumkin.', amal: tugma('Studiya', { href: '/studiya' }) })) };
+  const nusxa = async e => {
+    e.currentTarget.disabled = true;
+    const n = await api('web.dars.nusxa', { token: S.token, id: p.id });
+    if (n.ok) return bor('/studiya/dars/' + n.id);
+    e.target.closest('button').disabled = false;
+    xabarnoma(xm(n.err), 'xato');
+  };
+  return {
+    title: r.les.nm,
+    node: h(
+      'div.sahifa',
+      bosh0(r.les.nm),
+      h(
+        'section.dm-karta',
+        h('p.dm-meta', [r.by && 'Ustoz: ' + r.by, r.les.fanN, jamiDaqiqa(r.les) + ' daqiqa', r.les.qs ? r.les.qs + ' ta o‘z savoli' : ''].filter(Boolean).join(' · ')),
+        h('ol.dm-ulash', ...r.les.sg.map((s, i) => h('li', h('span.dm-raqam', String(i + 1)), h('strong', s.name), h('small', daqiqa(s) + ' daqiqa')))),
+        r.ozi ? tugma('Tahrirlash', { href: '/studiya/dars/' + p.id }) : tugma('O‘zimga nusxalash', { ikonka: 'plus', onclick: nusxa }),
+      ),
+    ),
+  };
+}
+
 function royxat(L) {
   const qatorlar = L.map(l =>
     h(
@@ -175,7 +214,13 @@ function muharrir(l, fans) {
             h(
               'select.kiritma.dm-oyin',
               { 'aria-label': "O'yin turi", onchange: e => ((s.k = e.target.value), (s.name = oyinNomi(s.k)), ozgar()) },
-              ...oyinTanlovi(s.k).map(([k, n]) => h('option', { value: k, selected: k === s.k }, n)),
+              ...oyinTanlovi().map(([k, n]) => h('option', { value: k, selected: k === s.k }, n + (sinovda(k) ? ' (sinovda)' : ''))),
+            ),
+          s.t === 'doska' &&
+            h(
+              'select.kiritma.dm-oyin',
+              { 'aria-label': "Doska o'yini", onchange: e => ((s.g = e.target.value), (s.name = DOSKA_NOM.find(([k]) => k === s.g)[1]), ozgar()) },
+              ...DOSKA_NOM.map(([k, n]) => h('option', { value: k, selected: k === s.g }, n)),
             ),
         ),
         MAZMUN[s.t] && h('details.dm-mazmun', h('summary', 'Mazmuni'), h('div.dm-mazmun__ichi', MAZMUN[s.t](s, saqla, chiz))),
@@ -223,7 +268,9 @@ function muharrir(l, fans) {
       h(
         'div.dm-bosh__amal',
         tugma('Doskada boshlash', { href: '/studiya/dars/' + encodeURIComponent(l.id) + '/efir', ikonka: 'oyinlar' }),
+        tugma('Repetitsiya', { href: '/studiya/dars/' + encodeURIComponent(l.id) + '/efir?sinov=1', tur: 'oq', ikonka: 'monitor' }),
         tugma('Natijalar', { href: '/studiya/natija', tur: 'oq' }),
+        darsUlash(l),
         tugma('', { tur: 'oq', ikonka: 'yop', ariaLabel: 'Darsni o‘chirish', onclick: ochir }),
       ),
     ),
@@ -236,6 +283,7 @@ function muharrir(l, fans) {
 
 /* ---------- bosqich mazmuni (eski «kengaytirilgan muharrir» o'rniga) ---------- */
 const BOSH = {
+  doska: () => ({ g: 'omad', name: 'Omad g‘ildiragi', n: 6 }),
   ovoz: () => ({ q: '', o: ['Ha', 'Yo‘q'] }),
   ochiq: () => ({ q: '' }),
   bulut: () => ({ q: '' }),
@@ -279,11 +327,16 @@ const MAZMUN = {
   // S19 (12.12): qoidalar bosqichi — o'z matnini yozish mumkin (bo'sh bo'lsa mavzu bazasidan)
   notes: (s, saqla) => [maydon('O‘z qoidalaringiz (har qatorda bittasi, ko‘pi bilan 5 ta)', h('textarea.kiritma', { rows: 5, maxlength: 2000, value: s.txt || '', placeholder: 'Bo‘sh qolsa — mavzu bazasidan 5 ta qoida', oninput: e => ((s.txt = e.target.value.trim() || undefined), saqla()) }))],
   uy: (s, saqla) => [maydon('Topshiriq izohi (ixtiyoriy)', h('textarea.kiritma', { rows: 3, maxlength: 600, value: s.txt || '', placeholder: 'Masalan: 2-kazusni yeching va javobni yozma topshiring', oninput: e => ((s.txt = e.target.value.trim() || undefined), saqla()) }))],
-  ochiq: (s, saqla) => [maydon('Savol', kir(s, 'q', saqla, { ph: 'Masalan: Sudlanuvchining harakatida qasd bormi? Asoslang.' }))],
+  ochiq: (s, saqla) => [
+    maydon('Kazus matni (ixtiyoriy)', kir(s, 'txt', saqla, { ko: 5, max: 1500 })),
+    maydon('Savol', kir(s, 'q', saqla, { ph: 'Masalan: Sudlanuvchining harakatida qasd bormi? Asoslang.' })),
+    maydon('Namunaviy javob (baholash uchun, talabaga ko‘rinmaydi)', kir(s, 'mez', saqla, { ko: 4, max: 1500 })),
+  ],
   bulut: (s, saqla) => [maydon('Savol', kir(s, 'q', saqla, { ph: 'Masalan: «Adolat» so‘zini bir so‘z bilan izohlang' }))],
-  ovoz: (s, saqla) => [
+  ovoz: (s, saqla, chiz) => [
     maydon('Savol', kir(s, 'q', saqla, { ph: 'Masalan: Sud kimni haq deb topadi?' })),
-    maydon('Variantlar (har qatorda bittasi, 2–6 ta)', h('textarea.kiritma', { rows: 4, value: (s.o || []).join('\n'), oninput: e => ((s.o = qatorlar(e.target.value).slice(0, 6)), saqla()) })),
+    maydon('Variantlar (har qatorda bittasi, 2–6 ta)', h('textarea.kiritma', { rows: 4, value: (s.o || []).join('\n'), oninput: e => ((s.o = qatorlar(e.target.value).slice(0, 6)), saqla()), onchange: chiz })),
+    maydon('To‘g‘ri yechim (ixtiyoriy)', h('select.kiritma', { onchange: e => ((s.c = e.target.value === '' ? undefined : +e.target.value), saqla()) }, h('option', { value: '' }, 'Yo‘q'), (s.o || []).map((o, j) => h('option', { value: j, selected: s.c === j }, o)))),
   ],
   belgi: (s, saqla, chiz) => {
     const ok = h('fieldset.dm-ok', h('legend', 'To‘g‘ri gaplar'));

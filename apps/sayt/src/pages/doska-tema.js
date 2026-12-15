@@ -27,6 +27,7 @@ export function temaQo(el, k = 'doyse', oz = {}) {
   s.setProperty('--dt-yuza', yuza);
   s.setProperty('--dt-matn', matn);
   s.setProperty('--dt-urg', urg);
+  s.setProperty('--dt-urg-m', ['yangiyil', 'okean', 'qor'].includes(k) ? '#fff' : '#1d1a14'); // urg'u ustidagi yozuv
   J.forEach((c, i) => s.setProperty('--dt-j' + i, c));
   s.setProperty('--dt-rasm', oz.rasm ? `url("${oz.rasm}")` : 'none');
   el.classList.toggle('dt-qorongi', ['tun', 'sud', 'kodeks', 'binafsha', 'neon', 'shokolad', 'olov'].includes(k));

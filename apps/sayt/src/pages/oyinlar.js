@@ -6,7 +6,7 @@ import { h, mount } from '../core/dom.js';
 import { api, apiGet } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
-import { bosh, tugma, bolimBosh, ommabopQator } from '../ui/komponent.js';
+import { bosh, tugma, bolimBosh, ommabopQator, skelet } from '../ui/komponent.js';
 import { xizmatSahifa } from '../ui/xizmat.js';
 import { MEXANIKA, MASHQLAR } from '../data/katalog.js';
 import { ikon } from '../ui/ikon.js';
@@ -23,13 +23,12 @@ const ISHLAYDI = MEXANIKA.filter(o => !YASHIRIN.has(o.id));
 
 /** S38 (12.12): rasm, nom, bir qator, rekordim yoki «Yangi». S33: bosilsa — mavzu tanlanadi va o'yin darhol boshlanadi. */
 function oyinKarta(o) {
-  const mex = MEXANIKA.includes(o);
-  const rek = mex ? rekord(o.id) : 0;
+  const rek = rekord(o.id);
   return h(
     'a.oyin-karta',
     {
-      href: mex ? '/oyin/' + o.id : NATIV[o.id] || '/oyinlar/' + o.id,
-      onclick: mex && kirganmi() ? e => (e.preventDefault(), mavzuTanla(o)) : null,
+      href: '/oyin/' + o.id,
+      onclick: kirganmi() ? e => (e.preventDefault(), mavzuTanla(o)) : null,
     },
     h('span.oyin-karta__rasm', o.rasm ? h('img', { src: o.rasm, alt: '', loading: 'lazy', width: 320, height: 200 }) : ikon(o.ikonka || 'oyinlar', { o: 36 })),
     // U28 (13.12): rasm + nom (tavsif yo'q); rekord bo'lsa — rekord; U27: «Yangi» faqat qo'shilganiga 14 kun bo'lmagan o'yinda
@@ -50,13 +49,14 @@ export default async function oyinlar({ p = {}, query }) {
     yakkaT = h('div.oyin-tor'),
     mashqT = h('div.omq-tor');
   // P78 (12.12): 4 ta tab — Sinf bilan · Yakka · Musobaqa · Mavzu (uzun bitta sahifa o'rniga)
-  const MUSOBAQA = new Set(['duel', 'chempionat', 'blits']);
+  // 16.12 (Sultan): mashqlar (kunlik test, kazus, kartochka, blits...) Sertifikat va Fanlarga ko'chdi — bu yerda faqat o'yinlar
+  const MUSOBAQA = new Set(['duel', 'chempionat']);
   const chiz = () => {
     const S1 = ISHLAYDI.filter(x => (x.tur === 'sinf' || x.tur === 'ikkalasi') && mos(x));
-    const S2 = [...ISHLAYDI.filter(x => x.tur !== 'sinf' && mos(x)), ...MASHQLAR.filter(x => !MUSOBAQA.has(x.id) && mos(x))];
+    const S2 = ISHLAYDI.filter(x => x.tur !== 'sinf' && mos(x));
     const S3 = MASHQLAR.filter(x => MUSOBAQA.has(x.id) && mos(x));
     sinfT.replaceChildren(...(S1.length ? S1.map(oyinKarta) : [h('p.kichik', 'Mos o‘yin yo‘q.')]));
-    yakkaT.replaceChildren(...(S2.length ? S2.map(o => (MEXANIKA.includes(o) ? oyinKarta(o) : oyinKarta({ ...o, tur: 'yakka' }))) : [h('p.kichik', 'Mos o‘yin yo‘q.')]));
+    yakkaT.replaceChildren(...(S2.length ? S2.map(oyinKarta) : [h('p.kichik', 'Mos o‘yin yo‘q.')]));
     mashqT.replaceChildren(...S3.map(x => ommabopQator({ url: NATIV[x.id] || '/oyinlar/' + x.id, nom: x.nom, izoh: x.tavsif, ikonka: x.ikonka })));
   };
   chiz();
@@ -100,7 +100,6 @@ export default async function oyinlar({ p = {}, query }) {
             h(
               'div.oyin-amal',
               h('a.omq.karta', { href: '/kod' }, h('span.omq__ikon', ikon('qr', { o: 22 })), h('span.omq__matn', h('span.omq__nom', "Jonli o'yinga kirish"), h('span.omq__meta', h('span', 'Ustoz bergan kod bilan'))), ikon('ong', { o: 18, sinf: 'omq__strelka' })),
-              h('a.omq.karta', { href: '/studiya?tur=jonli' }, h('span.omq__ikon', ikon('studiya', { o: 22 })), h('span.omq__matn', h('span.omq__nom', "O'yin yaratish va o'tkazish"), h('span.omq__meta', h('span', 'Studiya — sinf uchun jonli o‘yin'))), ikon('ong', { o: 18, sinf: 'omq__strelka' })),
             ),
             sinfT,
           ]
@@ -123,14 +122,14 @@ export default async function oyinlar({ p = {}, query }) {
     tabNav,
     ichi,
   );
-  return { title: "O'yinlar", desc: "Huquq fanlari bo'yicha 30 dan ortiq o'yin: sinf bilan jonli, yakka, mashq va musobaqa.", node };
+  return { title: "O'yinlar", desc: "Huquq fanlari bo'yicha o'yinlar: yakka, do'st bilan va musobaqa.", node };
 }
 
 /** S40 (12.12): chempionat kartasi — sanoq, ishtirokchilar, coin sovrin, «Qatnashaman», o'tgan hafta g'oliblari. */
 function chempKarta() {
   const karta = h('section.karta.chemp', h('div.chemp__bosh', ikon('kubok', { o: 28 }), h('div', h('h2.h3', 'Yakshanba chempionati'), h('p.kichik', 'Har yakshanba · bir xil savollar · g‘oliblarga coin'))));
   if (!kirganmi()) return (karta.append(tugma('Qatnashaman', { href: '/kirish' })), karta);
-  const ichi = h('div.chemp__ichi', h('p.kichik', 'Yuklanmoqda…'));
+  const ichi = h('div.chemp__ichi', skelet('qator', 2));
   karta.append(ichi);
   api('contest.get', { stok: S.stok, peek: 1 }).then(r => {
     if (!r?.ok) return mount(ichi, h('p.kichik', 'Chempionat holati yuklanmadi.'));

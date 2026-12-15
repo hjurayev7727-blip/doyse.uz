@@ -126,7 +126,7 @@
      "s": "FK 19-m."
     },
     {
-     "q": "O‘n to‘rt yoshga to‘lmagan bolaning yashash joyi deb qaysi joy hisoblanadi?",
+     "q": "14 yoshga to‘lmagan bolaning yashash joyi deb qaysi joy hisoblanadi?",
      "o": [
       "Ota-onasi yoki vasiysining yashash joyi",
       "Bolaning o‘zi tanlab olgan yashash joyi",
@@ -143,7 +143,7 @@
       "Haqiqiy emas",
       "Notarial tasdiqdan so‘ng kuchga kiradi",
       "Sud tasdiqlasa haqiqiy bo‘ladi",
-      "Bir yil muddatga amal qiladi"
+      "1 yil muddatga amal qiladi"
      ],
      "c": 0,
      "e": "Fuqaroning huquq layoqati yoki muomala layoqatidan to‘la yoki qisman voz kechishi va ularni cheklashga qaratilgan bitimlar haqiqiy emas.",
@@ -176,10 +176,10 @@
     {
      "q": "Harbiy harakatlar tufayli bedarak yo‘qolgan fuqaro bu harakatlar tugagach, qancha vaqt o‘tib vafot etgan deb e’lon qilinishi mumkin?",
      "o": [
-      "Kamida ikki yil o‘tib",
-      "Kamida olti oy o‘tib",
-      "Kamida besh yil o‘tib",
-      "Kamida bir yil o‘tib"
+      "Kamida 2 yil o‘tib",
+      "Kamida 6 oy o‘tib",
+      "Kamida 5 yil o‘tib",
+      "Kamida 1 yil o‘tib"
      ],
      "c": 0,
      "e": "Harbiy harakatlar munosabati bilan bedarak yo‘qolgan fuqaro harbiy harakatlar tugagan kundan e’tiboran kamida ikki yil o‘tgach vafot etgan deb e’lon qilinishi mumkin.",
@@ -240,7 +240,7 @@
       "Haqiqiy emas",
       "Notarius tasdiqlasa haqiqiy",
       "Sud tasdiqlasa haqiqiy",
-      "Bir yil davomida haqiqiy"
+      "1 yil davomida haqiqiy"
      ],
      "e": "Fuqaroning huquq layoqati va muomala layoqatidan to‘liq yoki qisman voz kechishi hamda ularni cheklashga qaratilgan bitimlar haqiqiy emas.",
      "s": "FK 23-m. 3-q."
@@ -259,10 +259,10 @@
     {
      "q": "Umumiy qoidaga ko‘ra yashash joyida qancha vaqt darak bo‘lmasa, sud fuqaroni vafot etgan deb e’lon qiladi?",
      "o": [
-      "Uch yil",
-      "Bir yil",
-      "Besh yil",
-      "Olti oy"
+      "3 yil",
+      "1 yil",
+      "5 yil",
+      "6 oy"
      ],
      "e": "Umumiy muddat — uch yil. O‘lim xavfi tug‘dirgan vaziyatda bu muddat olti oy, harbiy harakatlarda esa ular tugaganidan keyin ikki yil.",
      "s": "FK 36-m. 1-q."
@@ -438,19 +438,19 @@
        "s": "FK 33-m. 1-q."
       },
       {
-       "t": "V. to‘rt yildan beri yashash joyida ko‘rinmaydi va u haqda hech qanday ma’lumot yo‘q.",
+       "t": "V. 4 yildan beri yashash joyida ko‘rinmaydi va u haqda hech qanday ma’lumot yo‘q.",
        "c": 1,
        "e": "Uch yillik umumiy muddat o‘tgan, shu sababli sud fuqaroni vafot etgan deb e’lon qilishi mumkin.",
        "s": "FK 36-m. 1-q."
       },
       {
-       "t": "G. harbiy harakatlarda qatnashgan; urush tugaganiga uch yil bo‘ldi, ammo uning taqdiri hamon noma’lum.",
+       "t": "G. harbiy harakatlarda qatnashgan; urush tugaganiga 3 yil bo‘ldi, ammo uning taqdiri hamon noma’lum.",
        "c": 1,
        "e": "Harbiy harakatlar bilan bog‘liq holda bedarak ketgan shaxs ular tugaganidan ikki yil o‘tgach vafot etgan deb e’lon qilinishi mumkin.",
        "s": "FK 36-m. 2-q."
       },
       {
-       "t": "L. besh yildan beri yashash joyida yo‘q; oxirgi marta xorijda ko‘rilgan, keyin izsiz g‘oyib bo‘lgan.",
+       "t": "L. 5 yildan beri yashash joyida yo‘q; oxirgi marta xorijda ko‘rilgan, keyin izsiz g‘oyib bo‘lgan.",
        "c": 1,
        "e": "Yashash joyida uch yildan ortiq darak yo‘q — bu vafot etgan deb e’lon qilish uchun yetarli asos.",
        "s": "FK 36-m. 1-q."
@@ -488,10 +488,10 @@
     "k": "mc",
     "q": "Fuqaroning to‘la muomala layoqati umumiy qoidaga ko‘ra qaysi yoshga to‘lgach vujudga keladi?",
     "o": [
-     "O‘n olti yosh",
-     "O‘n sakkiz yosh",
-     "Yigirma bir yosh",
-     "O‘n to‘rt yosh"
+     "16 yosh",
+     "18 yosh",
+     "21 yosh",
+     "14 yosh"
     ],
     "c": 1,
     "e": "Fuqaro voyaga yetgach, ya’ni o‘n sakkiz yoshga to‘lgach, o‘z harakatlari bilan huquqlarga ega bo‘lish va burchlarni bajarish layoqatiga to‘la ega bo‘ladi.",
@@ -540,7 +540,7 @@
    },
    {
     "k": "mc",
-    "q": "O‘n olti yoshga to‘lgan voyaga yetmagan shaxsni ikkala ota-onaning roziligi bo‘lganda to‘la muomalaga layoqatli deb e’lon qilish qaysi organ qarori bilan amalga oshiriladi?",
+    "q": "16 yoshga to‘lgan voyaga yetmagan shaxsni ikkala ota-onaning roziligi bo‘lganda to‘la muomalaga layoqatli deb e’lon qilish qaysi organ qarori bilan amalga oshiriladi?",
     "o": [
      "Sud",
      "Notarius",
@@ -554,7 +554,7 @@
    },
    {
     "k": "mc",
-    "q": "O‘n besh yoshli o‘smir quyidagi harakatlardan qaysi birini ota-onasining roziligisiz mustaqil amalga oshira oladi?",
+    "q": "15 yoshli o‘smir quyidagi harakatlardan qaysi birini ota-onasining roziligisiz mustaqil amalga oshira oladi?",
     "o": [
      "O‘ziga tegishli kvartirani sotish",
      "O‘z ish haqini tasarruf etish",
@@ -568,7 +568,7 @@
    },
    {
     "k": "tn",
-    "q": "O‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan voyaga yetmaganlar o‘zlari yetkazgan zarar uchun mustaqil ravishda mulkiy javobgar bo‘ladi.",
+    "q": "14 yoshdan 18 yoshgacha bo‘lgan voyaga yetmaganlar o‘zlari yetkazgan zarar uchun mustaqil ravishda mulkiy javobgar bo‘ladi.",
     "o": [
      "To‘g‘ri",
      "Noto‘g‘ri"
@@ -622,10 +622,10 @@
     "k": "mc",
     "q": "Umumiy qoidaga ko‘ra, fuqaroning qayerdaligi haqida yashash joyida qancha vaqt ma’lumot bo‘lmasa, sud uni vafot etgan deb e’lon qilishi mumkin?",
     "o": [
-     "Bir yil",
-     "Ikki yil",
-     "Uch yil",
-     "Besh yil"
+     "1 yil",
+     "2 yil",
+     "3 yil",
+     "5 yil"
     ],
     "c": 2,
     "e": "Umumiy qoidaga ko‘ra uch yil davomida ma’lumot bo‘lmasa, fuqaro vafot etgan deb e’lon qilinishi mumkin; halokat xavfi bo‘lgan holatlarda bu muddat qisqaroq.",
@@ -660,7 +660,7 @@
    },
    {
     "k": "kz",
-    "q": "Rustamov sud qarori bilan vafot etgan deb e’lon qilindi. Uning avtomobilini meros sifatida olgan jiyani uni Olimovga haq evaziga sotdi; Olimov Rustamovning tirikligidan bexabar edi. Bir yildan so‘ng Rustamov qaytib keldi va avtomobilni Olimovdan talab qildi. Talab qanday hal etiladi?",
+    "q": "Rustamov sud qarori bilan vafot etgan deb e’lon qilindi. Uning avtomobilini meros sifatida olgan jiyani uni Olimovga haq evaziga sotdi; Olimov Rustamovning tirikligidan bexabar edi. 1 yildan so‘ng Rustamov qaytib keldi va avtomobilni Olimovdan talab qildi. Talab qanday hal etiladi?",
     "o": [
      "Qondiriladi: mol-mulk har qanday holatda qaytariladi",
      "Qondiriladi, lekin faqat avtomobil qiymatining yarmi",
@@ -827,10 +827,10 @@
     {
      "q": "Rustam halokat xavfisiz sharoitda g‘oyib bo‘lgan. Umumiy tartibda vafot etgan deb e’lon qilish uchun u haqda qancha muddat ma’lumot bo‘lmasligi kerak?",
      "o": [
-      "Uch yil",
-      "Bir yil",
-      "Besh yil",
-      "Ikki yil"
+      "3 yil",
+      "1 yil",
+      "5 yil",
+      "2 yil"
      ],
      "e": "Fuqaroning yashash joyida u haqda uch yil davomida ma’lumot bo‘lmasa, sud uni vafot etgan deb e’lon qilishi mumkin; baxtsiz hodisada muddat qisqaroq.",
      "s": "FK 36-m. 1-q."
@@ -851,7 +851,7 @@
      "o": [
       "Yo‘q, oluvchi tirikligini bilmagan",
       "Ha, mol-mulk har doim qaytariladi",
-      "Ha, agar u uch yil ichida qaytsa",
+      "Ha, agar u 3 yil ichida qaytsa",
       "Faqat ishonchli boshqaruvchi orqali"
      ],
      "e": "Haq evaziga olgan shaxs fuqaroning tirikligini bilgani isbotlangandagina mol-mulkni qaytarishi shart; tekin olgan shaxs esa saqlanib qolgan mulkni qaytaradi.",

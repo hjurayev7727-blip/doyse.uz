@@ -19,7 +19,7 @@
        "s": "FK 14-m."
       },
       {
-       "t": "B.ga yetkazib berilgan pech nosoz chiqdi va unda pishirilayotgan qirqta ko‘zasi yorilib ketdi.",
+       "t": "B.ga yetkazib berilgan pech nosoz chiqdi va unda pishirilayotgan 40 ta ko‘zasi yorilib ketdi.",
        "c": 1,
        "e": "Nuqsonli bajarish oqibatida kreditor mol-mulkining shikastlanishi haqiqiy zarar hisoblanadi.",
        "s": "FK 14-m."
@@ -37,7 +37,7 @@
        "s": "FK 14-m."
       },
       {
-       "t": "F. ijaraga olgan binoni ijaraga beruvchi vaqtida topshirmadi, shu sababli u do‘konini bir oy ocha olmay, odatdagi tushumdan qoldi.",
+       "t": "F. ijaraga olgan binoni ijaraga beruvchi vaqtida topshirmadi, shu sababli u do‘konini 1 oy ocha olmay, odatdagi tushumdan qoldi.",
        "c": 2,
        "e": "Faoliyat to‘xtagani sababli olinmagan odatdagi tushum boy berilgan foyda sifatida undiriladi.",
        "s": "FK 14-m."
@@ -234,7 +234,7 @@
      "q": "Kreditor muddatni o‘tkazib yuborgan davr uchun pul majburiyati bo‘yicha foiz to‘lanadimi?",
      "o": [
       "To‘lanmaydi",
-      "Ikki baravar to‘lanadi",
+      "2 baravar to‘lanadi",
       "Yarmi to‘lanadi"
      ],
      "e": "Kreditor muddatni o‘tkazib yuborgan bo‘lsa, pul majburiyati bo‘yicha qarzdor shu davr uchun foiz to‘lash majburiyatidan ozod bo‘ladi.",
@@ -263,7 +263,7 @@
     {
      "q": "Zakalat olgan tomon shartnoma bajarilmasligiga javobgar bo‘lsa, zakalatni qanday qaytaradi?",
      "o": [
-      "Ikki baravar miqdorda",
+      "2 baravar miqdorda",
       "Teng miqdorda",
       "Yarim miqdorda"
      ],
@@ -507,7 +507,7 @@
      "Shu daromaddan kam bo‘lmagan miqdorda",
      "Daromadning yarmidan oshmaydigan miqdorda",
      "Faqat o‘zi hujjat bilan isbotlagan miqdorda",
-     "Daromadning ikki baravari miqdorida"
+     "Daromadning 2 baravari miqdorida"
     ],
     "c": 0,
     "e": "Huquqbuzar buzish hisobiga daromad olgan bo‘lsa, jabrlanuvchi boshqa zararlar bilan birga boy berilgan foydani shu daromaddan kam bo‘lmagan miqdorda talab qilishga haqli.",
@@ -548,7 +548,7 @@
     "o": [
      "Notarial tasdiqlansa kuchga kiradi",
      "Uni guvoh bilan isbotlab bo‘lmaydi",
-     "Neustoyka ikki baravar kamaytiriladi",
+     "Neustoyka 2 baravar kamaytiriladi",
      "Kelishuv o‘z-o‘zidan haqiqiy emas"
     ],
     "c": 1,
@@ -561,7 +561,7 @@
     "q": "Kreditor muddatni o‘tkazib yuborgan davr uchun pul majburiyati bo‘yicha qarzdor foiz to‘laydimi?",
     "o": [
      "Ha, umumiy tartibda to‘laydi",
-     "Ha, lekin ikki baravar kam miqdorda",
+     "Ha, lekin 2 baravar kam miqdorda",
      "Faqat sud qaroriga ko‘ra to‘laydi",
      "Yo‘q, bu davr uchun to‘lamaydi"
     ],
@@ -662,7 +662,7 @@
    },
    {
     "k": "kz",
-    "q": "«Non-Baraka» MChJ do‘konlarga har kuni non yetkazib berishi kerak edi. Muntazam texnik ko‘rikdan o‘tgan pech kutilmaganda buzilib, uch kun yetkazib berish to‘xtadi. MChJ o‘z aybi yo‘qligini isbotladi, biroq tabiiy ofat yoki boshqa favqulodda holat bo‘lmagan. MChJ javobgarmi?",
+    "q": "«Non-Baraka» MChJ do‘konlarga har kuni non yetkazib berishi kerak edi. Muntazam texnik ko‘rikdan o‘tgan pech kutilmaganda buzilib, 3 kun yetkazib berish to‘xtadi. MChJ o‘z aybi yo‘qligini isbotladi, biroq tabiiy ofat yoki boshqa favqulodda holat bo‘lmagan. MChJ javobgarmi?",
     "o": [
      "Yo‘q, aybsizlik isbotlangani uchun ozod bo‘ladi",
      "Ha, yengib bo‘lmaydigan kuch isbotlanmagan",
@@ -736,7 +736,7 @@
      "s": "FK 14-m."
     },
     {
-     "q": "J.K. aniqlashicha, D.A. N.Q.ning 20 ta ko‘zasini kolleksionerga ikki baravar qimmat sotib, pulni o‘zida qoldirgan. N.Q. boy berilgan foydani qanday miqdorda talab qila oladi?",
+     "q": "J.K. aniqlashicha, D.A. N.Q.ning 20 ta ko‘zasini kolleksionerga 2 baravar qimmat sotib, pulni o‘zida qoldirgan. N.Q. boy berilgan foydani qanday miqdorda talab qila oladi?",
      "o": [
       "D.A. olgan daromaddan kam bo‘lmagan miqdorda",
       "Faqat shartnomadagi narx doirasida",
@@ -747,7 +747,7 @@
      "s": "FK 14-m."
     },
     {
-     "q": "«Bozorchi» N.Q.ning sotuvlaridan tushgan pulni to‘rt oy asossiz ushlab, o‘z aylanmasida ishlatdi. Neustoyka kelishilmagan bo‘lsa, N.Q. yana nimani talab qila oladi?",
+     "q": "«Bozorchi» N.Q.ning sotuvlaridan tushgan pulni 4 oy asossiz ushlab, o‘z aylanmasida ishlatdi. Neustoyka kelishilmagan bo‘lsa, N.Q. yana nimani talab qila oladi?",
      "o": [
       "Pul mablag‘laridan foydalanganlik uchun foiz",
       "Shartnomani haqiqiy emas deb topishni",
@@ -774,7 +774,7 @@
       "Yo‘q, kelishuv yozma shaklda bo‘lishi shart",
       "Ha, og‘zaki va’da ham majburiy kuchga ega",
       "Ha, agar J.K. efirda buni tasdiqlasa",
-      "Faqat sud qarori bilan ikki baravar miqdorda"
+      "Faqat sud qarori bilan 2 baravar miqdorda"
      ],
      "e": "Neustoyka kelishuvi yozma tuzilishi kerak; og‘zaki kelishuvni guvoh ko‘rsatuvi bilan isbotlab bo‘lmaydi, yozma dalil esa yo‘q — neustoyka undirilmaydi.",
      "s": "FK 262-m.; FK 109-m."
@@ -807,7 +807,7 @@
       "Yo‘q, faqat yengib bo‘lmaydigan kuch ozod qiladi",
       "Ha, aybsizlik har qanday qarzdorni ozod qiladi",
       "Ha, agar aybsizlikni guvohlar tasdiqlasa",
-      "Yo‘q, lekin javobgarlik ikki baravar kamayadi"
+      "Yo‘q, lekin javobgarlik 2 baravar kamayadi"
      ],
      "e": "Tadbirkor, boshqacha belgilanmagan bo‘lsa, aybidan qat’i nazar javob beradi va faqat yengib bo‘lmaydigan kuch tufayli bajarish imkonsizligini isbotlasagina ozod bo‘ladi.",
      "s": "FK 333-m."
@@ -839,7 +839,7 @@
      "o": [
       "Qarzdor javobgarligi miqdorini kamaytirishi mumkin",
       "Qarzdorni javobgarlikdan to‘liq ozod qilishi shart",
-      "N.Q.dan neustoykani ikki barobar undiradi",
+      "N.Q.dan neustoykani 2 barobar undiradi",
       "Bu holatga hech qanday ahamiyat bermaydi"
      ],
      "e": "Majburiyat ikkala tarafning aybi bilan bajarilmagan bo‘lsa, sud qarzdor javobgarligi miqdorini tegishlicha kamaytiradi.",

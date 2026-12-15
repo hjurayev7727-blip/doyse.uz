@@ -343,3 +343,9 @@
 .dn-jadval .dn-ism { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; font-weight: 500; }
 .dn-jadval .dn-k { text-align: center; color: var(--xato, #c62828); font-weight: 700; }
 @media (max-width: 600px) { .dn-jadval .dn-savol { min-width: 170px; } }
+
+/* 15.12: ulashilgan dars tarkibi */
+.dm-ulash { display: grid; gap: 10px; margin: 16px 0; padding: 0; list-style: none; }
+.dm-ulash li { display: flex; align-items: center; gap: 12px; }
+.dm-ulash small { margin-left: auto; color: var(--matn-2); }
+.dm-bosh__amal .ulash-tug { margin-block: 0; }

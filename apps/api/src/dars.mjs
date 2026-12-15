@@ -4,16 +4,17 @@
 // kv: drs_<tg>  ustoz darslari [] (MAX tagacha)     drsl_<tg> doskadagi dars { id, i, code, codes, v, t0 }
 //     drn_<tg>_<id> dars o'tkazilishi (natija): { id, les, nm, set, tags, ts, n, acc, hard, rows: [{ tg?, n, ok, tot, b }] }
 //     drj_<talaba tg> talaba qatnashgan o'tkazishlar [id] — vazifa shular orqali yetadi (sayt3 taskGroups: 'r' + id → gt_r<id>_<vazifa>)
+//     drx_<dars> ulashilgan dars → egasi tg (faqat ustoz «Ulashish»ni bosganda yoziladi)
 //     drsj_<tg>_<sinf> Guruhlar paneli: sinf xonasi keshi (10 daqiqa)
 import { who } from './sayt.mjs';
 import { now, rnd, dayTK } from './util.mjs';
-import { ugTeacher, ugPremium, ustOpen, kvRange, parse, liveOk, gameMeta } from './sayt3.mjs';
+import { ugTeacher, ugPremium, ustOpen, kvRange, parse, liveOk, xatolar, gameMeta, ugValid } from './sayt3.mjs';
 import { ask, cost, month, rl } from './sayt4.mjs';
 import { journal as clsJournal, LIM } from './sinf.mjs';
 import { grJournal } from './teacher.mjs';
 import { nameOfTg } from './fio.mjs';
 import { getUser } from './tg.mjs';
-import { ZK, hard } from './zanjir.mjs';
+import { ZK } from './zanjir.mjs';
 import { savolTekshir } from './jonli-sozlama.mjs';
 
 export const MAX = 120,
@@ -37,7 +38,22 @@ export const TUR = {
   bulut: [1, 10],
   belgi: [1, 15],
   jadval: [1, 15],
-}; // 15.11: taqdimot va yangi javob turlari — n daqiqa
+  yoqlama: [1, 15], // QR yo'qlama — kim ulansa ro'yxatda
+  doska: [1, 30], // doska o'yini (g) — n ta savol
+};
+export const DOSKA_G = [
+  'omad',
+  'gildirak',
+  'katak',
+  'quti',
+  'bahs',
+  'millioner',
+  'tergov',
+  'arqon',
+  'bomba',
+  'rasm',
+  'konvert',
+]; // 15.11: taqdimot va yangi javob turlari — n daqiqa
 const short = (v, n) => {
   const t = strFull(v, 400);
   if (t.length <= n) return t;
@@ -73,6 +89,8 @@ export function cleanSg(L) {
         n: Math.max(lim[0], Math.min(lim[1], Math.round(Number(x.n)) || lim[0])),
       };
       if (t === 'zanjir') o.k = ZK.includes(x.k) ? x.k : 'quiz';
+      if (t === 'doska') o.g = DOSKA_G.includes(x.g) ? x.g : 'omad';
+      if (['zanjir', 'sorov', 'doska'].includes(t) && [10, 20, 30, 45, 60].includes(Number(x.tm))) o.tm = Number(x.tm); // savol vaqti
       if (t === 'kazus' && x.txt) o.txt = str(x.txt, 1500);
       if ((t === 'metod' || t === 'kazus') && x.ref) o.ref = str(x.ref, 24).replace(/[^\w-]/g, ''); // metodika yoki Doyse kazusi
       if (t === 'video' && /^[A-Za-z0-9_-]{11}$/.test(String(x.yt || ''))) o.yt = String(x.yt);
@@ -119,10 +137,19 @@ function cleanSl(x) {
 export function cleanAnsSg(t, x) {
   if (t === 'taqdim') return { sl: (Array.isArray(x.sl) ? x.sl : []).slice(0, SL_MAX).map(cleanSl).filter(Boolean) };
   const q = str(x.q, 300);
+  const txt0 = str(x.txt, 1500); // kazus matni (savoldan oldin)
   if (t === 'ovoz') {
     const o = opts(x.o, 2, 6, 80);
-    return { q, o: o.length ? o : ['Ha', 'Yoʻq'] };
+    const V = o.length ? o : ['Ha', 'Yoʻq'];
+    return {
+      q,
+      o: V,
+      ...(txt0 ? { txt: txt0 } : {}),
+      ...(x.c != null && x.c !== '' ? { c: idx(x.c, V.length), e: str(x.e, 400) } : {}), // to'g'ri yechim — doskada oxirida ochiladi
+    };
   }
+  // ochiq savol: mez — namunaviy javob (AI bahosi va ustoz uchun, talabaga ko'rsatilmaydi)
+  if (t === 'ochiq') return { q, ...(txt0 ? { txt: txt0 } : {}), ...(x.mez ? { mez: str(x.mez, 1500) } : {}) };
   if (t === 'belgi') {
     const txt = str(x.txt, 1200),
       n = sents(txt).length;
@@ -150,7 +177,13 @@ export function cleanAnsSg(t, x) {
 }
 // daqiqa: savol-javob bosqichi — savoliga ~0,8 daq; klassik seminar — 80 daq; vazifa darsdan tashqari
 export const minOf = s =>
-  ['zanjir', 'sorov', 'nazorat'].includes(s.t) ? Math.ceil(s.n * 0.8) : s.t === 'uy' ? 0 : s.t === 'sem' ? 80 : s.n;
+  ['zanjir', 'sorov', 'nazorat', 'doska'].includes(s.t)
+    ? Math.ceil(s.n * 0.8)
+    : s.t === 'uy'
+      ? 0
+      : s.t === 'sem'
+        ? 80
+        : s.n;
 export const cleanTags = L =>
   [...new Set((Array.isArray(L) ? L : []).map(x => str(x, 24)).filter(x => x && !/[<>"'`&]/.test(x)))].slice(0, 6); // guruh yoki sinf nomi — faqat yorliq
 export function cleanLes(b, old) {
@@ -173,14 +206,16 @@ export function mergeRows(L) {
   const M = new Map();
   for (const r of L) {
     const k = r.tg ? 't' + r.tg : 'n' + String(r.n || '').toLowerCase(),
-      o = M.get(k) || { ...(r.tg ? { tg: r.tg } : {}), n: r.n, ok: 0, tot: 0 };
+      o = M.get(k) || { ...(r.tg ? { tg: r.tg } : {}), n: r.n, ok: 0, tot: 0, s: 0 };
     o.ok += r.ok;
     o.tot += r.tot;
+    o.s += r.s || 0;
+    if (r.bl) o.bl = [...(o.bl || []), ...r.bl];
     M.set(k, o);
   }
   return [...M.values()]
     .map(o => ({ ...o, b: o.tot ? Math.round((o.ok / o.tot) * 100) : 0 }))
-    .sort((a, c) => c.b - a.b || String(a.n).localeCompare(String(c.n)));
+    .sort((a, c) => c.s - a.s || c.b - a.b || String(a.n).localeCompare(String(c.n)));
 }
 export const accOf = rows => {
   const ok = rows.reduce((a, r) => a + r.ok, 0),
@@ -206,6 +241,16 @@ export function roomOfCls(c, J) {
 export const ATT_DAYS = 40;
 export const cleanAtt = L =>
   [...new Set((Array.isArray(L) ? L : []).map(x => str(x, 60)).filter(Boolean))].slice(0, 200);
+async function davomat(S, tg, c, names) {
+  const k = 'dratt_' + tg + '_' + c,
+    A = (await S.get(k)) || {},
+    d = dayTK();
+  A[d] = cleanAtt(names);
+  for (const old of Object.keys(A).sort().slice(0, -ATT_DAYS)) delete A[old];
+  await S.set(k, A);
+  await S.del('drsj_' + tg + '_' + c);
+  return { n: A[d].length, d };
+}
 export function attCols(R, A) {
   const D = Object.keys(A || {}).sort(),
     key = n => String(n).toLowerCase();
@@ -287,6 +332,7 @@ async function kelmadi(S, run) {
   const J = await grJournal(S, run.cls.slice(2), dayTK(now() - 30 * DAY), dayTK()).catch(() => null);
   return (J?.rows || []).map(x => str(x.name, 60)).filter(n => n && !nomlar.has(n.toLowerCase()));
 }
+export const KZ_BALL = 100; // kazus bahosi 10 = 1000 ball (bitta tez to'g'ri javob bilan teng)
 const runKey = (tg, id) => 'drn_' + tg + '_' + id;
 // o'tkazilgan xonalar (faqat shu ustoz ochganlari) → qatnashganlar va eng qiyin savollar
 async function runRows(S, tg, codes) {
@@ -298,19 +344,23 @@ async function runRows(S, tg, codes) {
   ].slice(0, 12)) {
     const R = await S.get('lr_' + code);
     if (!R || R.host !== tg) continue;
-    for (const x of await kvRange(S, 'la_' + code + '_')) {
-      const p = parse(x.v);
-      if (!p) continue;
-      const [ok, tot] = liveOk(R, p);
-      if (tot) {
+    const L = (await kvRange(S, 'la_' + code + '_')).map(x => parse(x.v)).filter(Boolean);
+    for (const p of L) {
+      // 15.12: darsdagi hamma o'yin — o'tgan bosqichlar (R.otgan, p.bos) + oxirgisi; qatnashmagan bosqichi 0
+      const O = R.otgan || [];
+      const [ok1, tot1] = liveOk(R, p);
+      const bl = O.map((x, i) => ({ t: x.t, n: x.n, ok: p.bos?.[i]?.ok || 0, s: p.bos?.[i]?.s || 0 }));
+      if (tot1 || L.some(y => (y.s || 0) > (y.b0 || 0)))
+        bl.push({ t: R.nom || R.title, n: tot1, ok: ok1, s: (p.s || 0) - (p.b0 || 0) });
+      // ustoz tasdiqlagan ochiq javob (kazus): 0–10
+      for (const [t, b] of Object.entries(p.kz || {})) bl.push({ t, n: 0, ok: 0, s: b * KZ_BALL, kz: b });
+      const tot = bl.reduce((a, x) => a + x.n, 0);
+      {
         const n = str(p.n, 60) || 'Talaba';
-        rows.push({ tg: p.tg || 0, n, ok, tot });
+        rows.push({ tg: p.tg || 0, n, ok: bl.reduce((a, x) => a + x.ok, 0), tot, s: p.s || 0, bl });
         P.push(p);
-        const W = R.chain
-          ? p.w || []
-          : (R.qs || []).filter((Q, i) => i <= R.i && (Q.w ? p.a?.[i] !== 1 : p.a?.[i] !== Q.c)).map(Q => Q.q);
-        for (const q of W) {
-          const k = str(q, 200);
+        for (const q of [...(p.xq || []), ...(tot1 ? xatolar(R, p) : [])]) {
+          const k = str(q[0], 200);
           if (k) (X[k] ||= new Set()).add(n);
         }
       }
@@ -320,7 +370,25 @@ async function runRows(S, tg, codes) {
     .map(([q, K]) => ({ q, k: [...K].slice(0, 200) }))
     .sort((a, c) => c.k.length - a.k.length)
     .slice(0, 40);
-  return { rows: mergeRows(rows), hard: hard(P).map(x => x.q), xato };
+  return { rows: mergeRows(rows), hard: xato.slice(0, 3).map(x => x.q), xato };
+}
+
+// 15.12: har dars necha marta o'tkazilgan va oxirgi marta qachon — natija yozuvlaridan (oxirgi RUNS ta)
+export function otkazish(runs) {
+  const M = {};
+  for (const x of runs) {
+    if (!x?.les) continue;
+    const m = (M[x.les] ||= { n: 0, ts: 0 });
+    m.n++;
+    m.ts = Math.max(m.ts, x.ts || 0);
+  }
+  return M;
+}
+// ulashilgan dars: egasi bekor qilgan yoki o'chirgan bo'lsa — yo'q
+async function ulashilgan(S, id) {
+  const tg = ID_RE.test(String(id || '')) ? await S.get('drx_' + id) : null;
+  const les = tg ? (await list(S, tg)).find(x => x.id === id) : null;
+  return les ? { les, tg } : null;
 }
 
 export const PUBLIC_DARS = {
@@ -333,6 +401,7 @@ export const PUBLIC_DARS = {
       les: await list(S, r.s.tg),
       live: (await S.get('drsl_' + r.s.tg)) || null,
       ai: r.O && !r.O.vip ? { used, lim: LIM.ai } : null,
+      ot: b.ot ? otkazish((await kvRange(S, 'drn_' + r.s.tg + '_')).map(x => parse(x.v))) : undefined,
       guruhlar: b.guruhlar ? await guruhlar(S, r) : undefined,
     };
   },
@@ -349,6 +418,39 @@ export const PUBLIC_DARS = {
     await S.set('drs_' + r.s.tg, L);
     return { ok: 1, les };
   },
+  // 15.12: darsni havola orqali boshqa ustozga berish — ulash (egasi) → korish va nusxa (havolani ochgan ustoz)
+  async 'web.dars.ulash'(S, b) {
+    const r = await me(S, b);
+    if (r.err) return r;
+    const id = String(b.id || '');
+    if (!(await list(S, r.s.tg)).some(x => x.id === id)) return { err: 'id' };
+    await S.set('drx_' + id, r.s.tg);
+    return { ok: 1 };
+  },
+  async 'web.dars.korish'(S, b) {
+    const r = await me(S, b);
+    if (r.err) return r;
+    const u = await ulashilgan(S, b.id);
+    if (!u) return { err: 'id' };
+    const { nm, fanN, sg, qs } = u.les;
+    return {
+      ok: 1,
+      ozi: u.tg === r.s.tg ? 1 : 0,
+      by: str(await nameOfTg(S, u.tg, (await getUser(S, u.tg))?.name), 60),
+      les: { nm, fanN, sg: sg.map(x => ({ t: x.t, name: x.name, n: x.n })), qs: qs?.length || 0 },
+    };
+  },
+  async 'web.dars.nusxa'(S, b) {
+    const r = await me(S, b);
+    if (r.err) return r;
+    const u = await ulashilgan(S, b.id);
+    if (!u) return { err: 'id' };
+    const L = await list(S, r.s.tg);
+    if (L.length >= MAX) return { err: 'max', lim: MAX };
+    const les = cleanLes({ ...u.les, tags: [] }); // yangi id; guruh belgilari egasiniki — ko'chmaydi
+    await S.set('drs_' + r.s.tg, [les, ...L]);
+    return { ok: 1, id: les.id };
+  },
   async 'web.dars.del'(S, b) {
     const r = await me(S, b);
     if (r.err) return r;
@@ -356,6 +458,7 @@ export const PUBLIC_DARS = {
       'drs_' + r.s.tg,
       (await list(S, r.s.tg)).filter(x => x.id !== String(b.id || '')),
     );
+    if (ID_RE.test(String(b.id || '')) && (await S.get('drx_' + b.id)) === r.s.tg) await S.del('drx_' + b.id);
     if ((await S.get('drsl_' + r.s.tg))?.id === String(b.id || '')) await S.del('drsl_' + r.s.tg); // doskadagi dars o'chirilsa — doska yozuvi ham
     return { ok: 1 };
   },
@@ -383,7 +486,8 @@ export const PUBLIC_DARS = {
           : '';
     if (b.end) {
       const { rows, hard: hq, xato } = await runRows(S, r.s.tg, codes),
-        id = rnd(8, ABC);
+        id = rnd(8, ABC),
+        sinov = avval?.id === les.id && avval.sinov;
       const run = {
         id,
         les: les.id,
@@ -400,6 +504,21 @@ export const PUBLIC_DARS = {
         xato,
         rows: rows.slice(0, 200),
       };
+      // telefonlarda shaxsiy natija: o'rin, ball va xatolar (sayt3 live.state yop)
+      for (const c of codes) {
+        const R = await S.get('lr_' + c);
+        if (R?.host !== r.s.tg) continue;
+        const { pz, ...X } = R;
+        await S.set('lr_' + c, { ...X, ph: 'end', yop: sinov ? 'sinov' : id, ts: now() });
+      }
+      if (sinov) return (await S.del(k), { ok: 1, run, sinov: 1 }); // repetitsiya: hech narsa saqlanmaydi
+      if (cls && run.rows.length)
+        await davomat(
+          S,
+          r.s.tg,
+          cls,
+          run.rows.map(x => x.n),
+        );
       await S.set(runKey(r.s.tg, id), run);
       await S.set('drr_' + id, r.s.tg);
       await S.del(k); // drr_ — talaba stoli o'tkazish egasini topadi (dosye.mjs)
@@ -425,6 +544,7 @@ export const PUBLIC_DARS = {
       t0: Number(b.t0) || now(),
       ts: now(),
       ...(cls ? { cls } : {}),
+      ...(b.sinov ? { sinov: 1 } : {}),
       ...(avval?.id === les.id && avval.pl ? { pl: avval.pl } : {}),
     };
     await S.set(k, live);
@@ -496,10 +616,41 @@ export const PUBLIC_DARS = {
     const id = String(b.run || '').replace(/[^a-z0-9]/g, ''),
       run = await S.get(runKey(r.s.tg, id));
     if (!run) return { err: 'id' };
-    const m = await gameMeta(S, String(b.gid || ''));
-    if (!m) return { err: 'gid' };
     const until = Number(b.until) || 0;
     if (until < now() + 600e3 || until > now() + 31 * DAY) return { err: 'until' };
+    // 15.12: darsning o'z savollari bo'lsa — vazifa shu savollardan (b.n ta, tasodifiy), aks holda mavzu viktorinasi
+    let gid = String(b.gid || '');
+    const Q = ((await list(S, r.s.tg)).find(x => x.id === run.les)?.qs || []).filter(x => !x.tur && x.o && !x.w);
+    if (b.n && Q.length >= 4) {
+      const g = ugValid({
+        type: 'quiz',
+        title: run.nm,
+        items: Q.map(x => [Math.random(), x])
+          .sort((a, c) => a[0] - c[0])
+          .slice(0, Math.max(4, Math.min(30, Number(b.n) | 0)))
+          .map(([, x]) => ({ q: x.q, o: x.o, c: x.c, e: x.e || '' })),
+      });
+      if (g.err) return g;
+      const ug = rnd(10, ABC);
+      await S.set('ug_' + ug, {
+        ...g,
+        id: ug,
+        tg: r.s.tg,
+        by: r.s.name,
+        cr: 0,
+        st: '',
+        p: 0,
+        rs: 0,
+        rk: 0,
+        coins: 0,
+        c: now(),
+        ts: now(),
+        vaz: 1,
+      });
+      gid = 'u-' + ug;
+    }
+    const m = await gameMeta(S, gid);
+    if (!m) return { err: 'gid' };
     const key = hwKey(run);
     if ((await kvRange(S, 'gt_' + key + '_')).filter(x => parse(x.v)?.run === id || key === 'r' + id).length >= 5)
       return { err: 'max' };
@@ -543,14 +694,7 @@ export const PUBLIC_DARS = {
     if (r.err) return r;
     const c = String(b.c || '');
     if (!(await clsOf(S, r, c))) return { err: 'role' };
-    const k = 'dratt_' + r.s.tg + '_' + c,
-      A = (await S.get(k)) || {},
-      d = dayTK();
-    A[d] = cleanAtt(b.names);
-    for (const old of Object.keys(A).sort().slice(0, -ATT_DAYS)) delete A[old];
-    await S.set(k, A);
-    await S.del('drsj_' + r.s.tg + '_' + c);
-    return { ok: 1, n: A[d].length, d };
+    return { ok: 1, ...(await davomat(S, r.s.tg, c, b.names)) };
   },
   // AI ssenariy yig'adi: limit va byudjet — web.ug.ai bilan bitta hisob (aiu_, aib_)
   async 'web.dars.ai'(S, b) {

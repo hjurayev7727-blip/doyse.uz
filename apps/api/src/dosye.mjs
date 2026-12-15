@@ -2,19 +2,19 @@
 // Ustoz darsi (dars.mjs) o'zgarmaydi — bu modul faqat o'qiydi; yozadigani bitta: kazus bosqichidagi ovoz.
 // kv (o'qiladi): drj_<talaba tg> qatnashgan o'tkazishlar [id] · drr_<id> o'tkazish egasi (ustoz tg) · drn_<ustoz>_<id> natija
 //     lr_<kod> jonli xona (host = ustoz) · la_<kod>_<pid> xonadagi o'yinchi · drsl_<ustoz> doskadagi dars { id, i, code, codes }
-// kv (yoziladi): drv_<ustoz>_<dars>_<bosqich> kazus ovozlari { v: [ha, yo'q], p: [pid…] } — bir o'yinchi bir marta
+// kv (yoziladi): drv_<ustoz>_<dars>_<bosqich> kazus ovozlari <PIN>_<bosqich>_<pid> = 0 | 1 — bir o'yinchi bir marta
 import { who } from './sayt.mjs';
 import { kvRange, parse } from './sayt3.mjs';
 import { rl } from './sayt4.mjs';
 import { now } from './util.mjs';
 import { ansKey } from './taqdim.mjs';
+import { ANS_T } from './dars.mjs';
 
 const RUN_RE = /^[a-z0-9]{8}$/,
   digits = c =>
     String(c || '')
       .replace(/\D/g, '')
       .slice(0, 6);
-const VOTERS = 400;
 
 // o'tkazish natijasidan talabaning o'z qatori: ball, o'rin, sinf o'rtachasi; boshqalarning bali — faqat shohsupa (top 3)
 export function myRow(run, tg) {
@@ -40,6 +40,7 @@ export function stageView(les, i) {
     ...(s.txt ? { txt: s.txt } : {}),
     ...(s.ref ? { ref: s.ref } : {}),
     ...(s.k ? { k: s.k } : {}),
+    ...(s.g ? { g: s.g } : {}),
     ...(s.yt ? { yt: s.yt } : {}),
   };
   // 15.11: javob turlari — savol va variantlar ko'rinadi, kalitlar (c, ok, it[].c) yo'q
@@ -59,7 +60,14 @@ export async function liveOf(S, code) {
   const les = ((await S.get('drs_' + R.host)) || []).find(x => x.id === L.id);
   return les ? { host: R.host, L, les } : null;
 }
-const voteKey = (host, les, i) => 'drv_' + host + '_' + les + '_' + i;
+// 15.12: har ovoz va javob — alohida kalit (30 talaba birga bossa bittasi ham yo'qolmaydi); PIN kalitda — dars qayta o'tilsa eski ovozlar aralashmaydi
+export const oqim = L => (L.codes || [])[0] || L.code || '0';
+const voteKey = (host, L, i) => 'drv_' + host + '_' + L.id + '_' + oqim(L) + '_' + i + '_';
+async function ovozlar(S, host, L, i) {
+  const v = [0, 0];
+  for (const x of await kvRange(S, voteKey(host, L, i))) v[Number(x.v)]++;
+  return v;
+}
 
 // bitta o'tkazish talaba stolida: dars bosqichlari (javobsiz), vazifalar va o'z natijasi
 // drr_ — v208 dan; undan oldingi o'tkazishlar uchun bir martalik qidiruv (kalit oxiri bo'yicha), topilsa indeks yoziladi
@@ -125,9 +133,11 @@ export const PUBLIC_DOSYE = {
       x = await liveOf(S, code);
     if (!x) return { ok: 1, off: 1 };
     const { host, L, les } = x,
-      V = (await S.get(voteKey(host, les.id, L.i))) || { v: [0, 0], p: [] };
-    const j = L.j || 0,
-      A = b.pid && les.sg[L.i]?.t && (await S.get(ansKey(host, les.id, L.i, les.sg[L.i].t === 'taqdim' ? j : 0))); // 15.11: javob berganmi
+      pid = String(b.pid || '').replace(/[^a-z0-9]/g, ''),
+      t = les.sg[L.i]?.t,
+      j = L.j || 0;
+    const voted = pid && t === 'kazus' && (await S.get(voteKey(host, L, L.i) + pid)) != null;
+    const A = pid && ANS_T.includes(t) && (await S.get(ansKey(host, L, L.i, t === 'taqdim' ? j : 0) + pid)); // 15.11: javob berganmi
     return {
       ok: 1,
       nm: les.nm,
@@ -136,9 +146,8 @@ export const PUBLIC_DOSYE = {
       n: les.sg.length,
       sg: stageView(les, L.i),
       code: L.code || '',
-      v: V.v,
-      voted: b.pid ? V.p.includes(String(b.pid)) : false,
-      ans: A?.a?.[String(b.pid)] !== undefined ? 1 : 0,
+      voted: !!voted,
+      ans: A ? 1 : 0,
     };
   },
   // kazus bosqichida ovoz: faqat xonaga kirgan o'yinchi (pid), bir bosqichda bir marta
@@ -151,14 +160,10 @@ export const PUBLIC_DOSYE = {
     const x = await liveOf(S, code);
     if (x?.les.sg[x.L.i]?.t !== 'kazus') return { err: 'stage' };
     if (!(await S.get('la_' + code + '_' + pid))) return { err: 'pid' };
-    const k = voteKey(x.host, x.les.id, x.L.i),
-      V = (await S.get(k)) || { v: [0, 0], p: [] };
-    if (V.p.includes(pid)) return { ok: 1, v: V.v, dup: 1 };
-    // shortcut: ikki talaba bir soniyada bossa bitta ovoz yo'qolishi mumkin (KV o'qi-yoz); sinf 30–60 kishi, keyin D1 hisoblagichga
-    V.v[v]++;
-    V.p = [...V.p, pid].slice(-VOTERS);
-    await S.set(k, V);
-    return { ok: 1, v: V.v };
+    const k = voteKey(x.host, x.L, x.L.i) + pid;
+    if ((await S.get(k)) != null) return { ok: 1, dup: 1 };
+    await S.set(k, v);
+    return { ok: 1 };
   },
   // ustoz doskasi: kazus bosqichida talabalar telefondan bergan ovozlar (doskadagi qo'lda +/− ga qo'shiladi)
   async 'web.dars.votes'(S, b) {
@@ -167,8 +172,8 @@ export const PUBLIC_DOSYE = {
     const id = String(b.id || ''),
       i = Number(b.i);
     if (!RUN_RE.test(id) || !Number.isInteger(i) || i < 0 || i > 40) return { err: 'arg' };
-    const V = await S.get(voteKey(s.tg, id, i));
-    return { ok: 1, v: V?.v || [0, 0] };
+    const L = await S.get('drsl_' + s.tg);
+    return { ok: 1, v: L?.id === id ? await ovozlar(S, s.tg, L, i) : [0, 0] };
   },
   // dars xulosasi: talabaning o'z o'rni va shohsupa (faqat o'zi qatnashgan o'tkazish)
   async 'web.dosye.run'(S, b) {

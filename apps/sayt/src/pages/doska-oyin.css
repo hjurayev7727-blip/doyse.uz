@@ -355,7 +355,7 @@
   padding: 6px 14px;
   border-radius: 10px;
   background: var(--dt-urg, #f5b400);
-  color: #1d1a14;
+  color: var(--dt-urg-m, #1d1a14);
   font: 800 28px / 1 var(--f-sarlavha);
 }
 .ds-sl__chet {
@@ -941,7 +941,7 @@
   border: 0;
   border-radius: 22px;
   background: var(--dt-urg, #f5b400);
-  color: #1d1a14;
+  color: var(--dt-urg-m, #1d1a14);
   font: 800 clamp(22px, 2vw, 32px) / 1 var(--f-sarlavha);
   display: inline-flex;
   align-items: center;
@@ -1006,7 +1006,7 @@
 }
 .dg-segment button.on {
   background: var(--dt-urg, #f5b400);
-  color: #1d1a14;
+  color: var(--dt-urg-m, #1d1a14);
 }
 .dg-almash {
   display: flex;
@@ -1491,10 +1491,10 @@ button.dg-yo {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 90%;
+  width: 62%;
   height: 12px;
   margin-top: -6px;
-  translate: calc(-50% + var(--p) * 8%) 0;
+  translate: calc(-50% + var(--p) * 6%) 0;
   border-radius: 6px;
   background: repeating-linear-gradient(60deg, #c08a4a 0 10px, #9a6a32 10px 20px);
   transition: translate 1.2s cubic-bezier(0.3, 1.4, 0.5, 1);
@@ -1537,6 +1537,10 @@ button.dg-yo {
 }
 .dg-arqon__r .ds-av {
   animation-direction: alternate-reverse;
+}
+.dg-arqon__l .ds-av + .ds-av,
+.dg-arqon__r .ds-av + .ds-av {
+  margin-left: -20px; /* 30 talabada ham ikki jamoa arqonga sig'sin */
 }
 @keyframes dg-tort {
   to {
@@ -1638,7 +1642,10 @@ button.dg-yo {
   grid-template-columns: 1fr 1fr;
   gap: 8px;
 }
-.dg-ogz__v span {
+.dg-ogz__v button {
+  border: 0;
+  text-align: left;
+  cursor: pointer;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -1648,7 +1655,7 @@ button.dg-yo {
   font-weight: 700;
   font-size: 20px;
 }
-.dg-ogz__v span.togri {
+.dg-ogz__v button.togri {
   outline: 5px solid var(--dt-urg, #f5b400);
   transform: scale(1.03);
 }
@@ -2172,4 +2179,347 @@ html.bayram .ds-pod strong {
 .jl-doska.dt-qorongi .ds-yakun__qolgan .jl-qiyin,
 .jl-doska.dt-qorongi .ds-yakun__qolgan .kz-izoh {
   color: var(--dt-matn);
+}
+
+/* ===== 15.12: telefonsiz doska, arqon rejimlari, savol o'yin ustida ===== */
+.dg-ikki,
+.dg-tana,
+.dg-arqon,
+.dg-bomba {
+  min-height: 0;
+}
+.dg-chap {
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+}
+.dg-rasm {
+  width: auto;
+  max-width: 100%;
+  height: min(100%, 68vh);
+}
+.dg-g {
+  width: min(62vh, 100%);
+}
+.dg-savolda {
+  position: relative;
+}
+.dg-savolda > .ds-asosiy {
+  position: relative;
+  z-index: 1;
+}
+.dg--fon {
+  position: absolute;
+  inset: 0;
+  opacity: 0.28;
+  overflow: hidden;
+  pointer-events: none;
+}
+/* arqon savol paytida ham to'liq ko'rinadi: savol tepada, arqon pastda */
+.dg--fon.dg--arqon {
+  opacity: 1;
+}
+.dg--fon .dg-arqon {
+  align-content: end;
+}
+.dg--fon .dg-arqon__past .dg-katta,
+.dg--fon .dg-goli {
+  display: none;
+}
+.dg-royxat {
+  display: grid;
+  gap: 16px;
+  width: min(560px, 100%);
+  padding: 24px;
+  border-radius: 24px;
+  background: var(--dt-yuza, #fff);
+  color: var(--dt-matn, #1d1a14);
+}
+.dg-royxat strong {
+  font: 800 28px / 1.1 var(--f-sarlavha);
+}
+.dg-royxat .kiritma {
+  font-size: 20px;
+  max-height: 50vh;
+}
+.dg-royxat-t {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--dt-yuza, #fff);
+  color: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.ds-tel0 {
+  flex: 1;
+  display: grid;
+  place-items: center;
+}
+.dg-qol {
+  display: grid;
+  gap: 12px;
+  width: min(620px, 100%);
+}
+.dg-qol__q {
+  display: grid;
+  grid-template-columns: 1fr 56px 72px 56px;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 10px 10px 20px;
+  border-radius: 18px;
+  background: var(--dt-yuza, #fff);
+  font: 800 24px / 1.1 var(--f-sarlavha);
+}
+.dg-qol__q b {
+  text-align: center;
+  font-size: 36px;
+}
+.dg-qol__q button {
+  height: 56px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--dt-urg, #f5b400);
+  color: var(--dt-urg-m, #1d1a14);
+  font-size: 30px;
+  cursor: pointer;
+}
+.dg-aybdor {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.dg-aybdor li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: var(--dt-yuza, #fff);
+  font: 700 20px / 1.2 var(--f-sarlavha);
+}
+.dg-aybdor li.eng {
+  background: #e5323c;
+  color: #fff;
+}
+.dg-jok {
+  background: var(--j);
+  color: #fff;
+  box-shadow: 0 7px 0 color-mix(in srgb, var(--j) 60%, #000);
+}
+.dg-ogz__e {
+  margin: 0;
+  text-align: center;
+  font-size: 18px;
+}
+.dg-arqon--bosh .dg-segment {
+  width: min(560px, 100%);
+}
+.dg-arqon--bosh .dg-segment button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font: 800 22px / 1 var(--f-sarlavha);
+}
+.dg-arqon__j {
+  color: var(--j);
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+.dg-arqon__j b {
+  min-width: 44px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: var(--j);
+  color: #fff;
+  font-size: 24px;
+  text-align: center;
+}
+.dg-arqon__soat strong {
+  font: 900 64px / 1 var(--f-sarlavha);
+  font-variant-numeric: tabular-nums;
+}
+.dg-arqon__soat strong.oz {
+  color: #e5323c;
+}
+.dg-arqon__chiziq--l,
+.dg-arqon__chiziq--r {
+  background: var(--j);
+  opacity: 0.8;
+}
+/* g'olib chizig'i: bayroq 5 qadamda shu yerga yetadi */
+.dg-arqon__chiziq--l {
+  left: 31.4%;
+}
+.dg-arqon__chiziq--r {
+  left: 68.6%;
+}
+/* tanishtiruv, umumiy top-5, pauza */
+.ds-tan {
+  flex: 1;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 20px;
+  text-align: center;
+}
+.ds-tan small {
+  font: 700 32px / 1 var(--f-sarlavha);
+  opacity: 0.7;
+}
+.ds-tan h1 {
+  margin: 0;
+  font: 900 clamp(56px, 7vw, 120px) / 1.05 var(--f-sarlavha);
+}
+.ds-tan p {
+  margin: 0;
+  font-size: clamp(24px, 2.4vw, 40px);
+}
+.ds-tan .ds-sanoq,
+.jl-tan .ds-sanoq {
+  font: 900 72px / 1 var(--f-sarlavha);
+}
+.ds-top5 ol {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+  width: min(1100px, 100%);
+}
+.ds-top5 li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 56px 64px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 24px;
+  border-radius: 20px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--dt-urg, #f5b400) 55%, var(--dt-yuza, #fff)) calc(var(--v) * 100%), var(--dt-yuza, #fff) 0);
+  font: 800 clamp(22px, 2.2vw, 36px) / 1.15 var(--f-sarlavha);
+  animation: ds-jav-kir 0.5s both;
+  animation-delay: calc(var(--d) * 160ms);
+}
+.ds-top5 li span {
+  overflow-wrap: anywhere;
+}
+.ds-top5 .ds-av {
+  width: 56px;
+  height: 56px;
+}
+.jl-pauza {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 24px;
+  background: rgb(10 12 24 / 88%);
+  color: #fff;
+}
+.jl-pauza strong {
+  font: 900 clamp(40px, 6vw, 88px) / 1 var(--f-sarlavha);
+}
+@media (height < 800px) {
+  .dg-qutilar {
+    gap: 14px;
+  }
+  .dg-arqon__maydon {
+    height: 200px;
+  }
+  .dg-bomba__b {
+    width: 100px;
+    height: 100px;
+  }
+  .dg-zina li {
+    padding: 3px 14px;
+    font-size: 17px;
+  }
+}
+/* matn maydonlari qatorlar soniga mos balandlikda */
+:is(.dg, .dg-royxat) textarea.kiritma {
+  height: auto;
+  line-height: 1.4;
+}
+/* bahs, konvert, zal yordami: ustun balandligi — foizga mos, foiz doim ko'rinadi */
+.dg-bahs__q,
+.dg-sorov__u {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+}
+.dg-bahs__q i {
+  flex: none;
+  height: calc(var(--f) * (100% - 80px) + 8px);
+}
+.dg-sorov__u i {
+  flex: none;
+  height: calc(var(--f) * (100% - 64px) + 4px);
+}
+@media (height < 800px) {
+  .dg-bahs__ust {
+    height: 220px;
+  }
+  .dg-bahs__soat strong {
+    font-size: 64px;
+  }
+  .dg-konvert--kichik {
+    display: none;
+  }
+  .dg-konvert {
+    width: 200px;
+    height: 120px;
+  }
+  /* bomba: ism va bomba bir qatorda — baholash tugmalari ekranga sig'adi */
+  .dg-bomba {
+    grid-template-columns: auto auto;
+    justify-content: center;
+    align-items: center;
+    column-gap: 40px;
+  }
+  .dg-bomba > :not(.dg-bomba__kim, .dg-bomba__b) {
+    grid-column: 1 / -1;
+  }
+  .dg-qol__q {
+    padding: 6px 6px 6px 16px;
+    font-size: 20px;
+  }
+}
+
+/* doskada variantni talabaning o'zi bosadi — barmoqqa yirik */
+.dg-ogz__v {
+  gap: 12px;
+}
+.dg-ogz__v button {
+  min-height: 76px;
+  font: 700 clamp(20px, 1.7vw, 30px) / 1.25 var(--f-sarlavha);
+  overflow-wrap: anywhere;
+}
+.dg-ogz__v button:disabled {
+  cursor: default;
+}
+.dg-ogz__v button.xato {
+  outline: 5px dashed #e5323c;
+  opacity: 0.75;
+}
+.dg-ogz__v button.xira {
+  opacity: 0.35;
+}
+
+/* savol egasining ismi xira fon ustida ham o'qilsin */
+.dg-oyna__ich > .dg-bomba__kim {
+  padding: 10px 28px 10px 12px;
+  border-radius: 999px;
+  background: var(--dt-yuza, #fff);
+  color: var(--dt-matn, #1d1a14);
 }

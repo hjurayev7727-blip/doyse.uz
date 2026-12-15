@@ -1,41 +1,29 @@
-// Fanlar (M8): muqovali kartalar 1–4 kurs bo'yicha guruhlangan; tepada «Mening fanlarim». Karta: muqova, nom, mavzular soni, holat.
+// Fanlar (M8): rangli kartalar 1–4 kurs bo'yicha guruhlangan; tepada «Mening fanlarim». Karta: belgi, nom, mavzular soni, o'zlashtirish.
 import '../styles/bolimlar.css';
 import { h, mount, son } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
-import { qator, xato, bosh, bolimBosh, sekSarlavha } from '../ui/komponent.js';
+import { xato, bosh, bolimBosh, sekSarlavha, progress, ommabopQator } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { fanBelgi } from '../data/fan-rang.js';
+import { fanFoiz } from '../core/ozlash.js';
 
 export const muqova = id => `/rasm/muqova/${id}.webp`;
 
-/** M8: muqovali fan kartasi (butun karta — fan sahifasi). */
-export function fanKarta(f, { mening = false } = {}) {
+export const fanMeta = f => [f.m ? son(f.m) + ' mavzu' : null, f.q ? son(f.q) + ' savol' : null].filter(Boolean).join(' · ');
+
+/** 15.12: fan kartasi — o'z rangi va belgisi, nom, hajmi, o'zlashtirish chizig'i (butun karta — fan sahifasi). */
+export function fanKarta(f) {
+  const b = fanBelgi(f.id);
   const ochiq = f.st !== 'soon';
   return h(
     'a.fan-karta',
-    { href: '/fanlar/' + f.id },
-    h('span.fan-karta__rasm', { style: { '--r': f.c || 'var(--sariq)' } }, h('img', { src: muqova(f.id), alt: '', loading: 'lazy', decoding: 'async', width: 320, height: 200, onerror: e => e.target.remove() })),
-    h(
-      'span.fan-karta__matn',
-      h('strong.fan-karta__nom', f.n),
-      h('span.kichik', [f.kurs + '-kurs', f.m ? son(f.m) + ' ta mavzu' : null, f.q ? son(f.q) + ' ta savol' : null].filter(Boolean).join(' · ')),
-      (mening || !ochiq) && h('span.fan-karta__belgilar', mening && h('span.belgi.belgi--sariq', 'Mening fanim'), !ochiq && h('span.belgi', 'Tez kunda')),
-    ),
+    { href: '/fanlar/' + f.id, style: b.uslub },
+    h('span.fan-karta__ik', ikon(b.ikon, { o: 24 })),
+    h('strong.fan-karta__nom', f.n),
+    h('span.fan-karta__meta', ochiq ? fanMeta(f) : 'Tez kunda'),
+    ochiq && progress(fanFoiz(f.id, f.q), 100, { nom: f.n + ': o‘zlashtirish' }),
   );
-}
-
-export const fanMeta = f => [f.m ? son(f.m) + ' mavzu' : null, f.q ? son(f.q) + ' savol' : null].filter(Boolean).join(' · ');
-
-export function fanQator(f) {
-  const ochiq = f.st !== 'soon';
-  return qator({
-    url: '/fanlar/' + f.id,
-    nom: f.n,
-    rasm: muqova(f.id),
-    // U18 (13.12): kurs guruh sarlavhasida bor — qatorda faqat «15 mavzu · 599 savol»
-    izoh: fanMeta(f),
-    belgi: ochiq ? null : 'Tez kunda',
-  });
 }
 
 export default async function fanlarSahifa() {
@@ -62,7 +50,7 @@ export default async function fanlarSahifa() {
           'details.fan-kurs',
           { open: q || k === ochiqKurs ? '' : undefined },
           h('summary', h('span.fan-kurs__nom', k + '-kurs'), h('span.kichik', G.length + ' ta fan'), ikon('ong', { o: 18, sinf: 'fan-kurs__belgi' })),
-          h('div.ruyxat', ...G.map(f => fanQator(f))),
+          h('div.fan-tor', ...G.map(fanKarta)),
         );
       }),
     );
@@ -83,8 +71,21 @@ export default async function fanlarSahifa() {
         izla: v => ((soz = v), chiz()),
       }),
       // P64 + P65 (12.12): bitta «Mening fanlarim» (o'qilganlar), hammasi ixcham my.gov qatorlari; fan tanlash shart emas
-      mening.length > 0 && h('section', sekSarlavha('Mening fanlarim', { id: 'mening' }), h('div.ruyxat', ...mening.map(f => fanQator(f)))),
+      mening.length > 0 && h('section', sekSarlavha('Mening fanlarim', { id: 'mening' }), h('div.fan-tor', ...mening.map(fanKarta))),
       ruyxat,
+      // 16.12 (Sultan): fan mashqlari O'yinlardan shu yerga ko'chdi
+      h(
+        'section',
+        { 'aria-labelledby': 'mashqlar' },
+        sekSarlavha('Mashqlar', { id: 'mashqlar' }),
+        h(
+          'div.omq-tor',
+          ommabopQator({ url: '/kazus', nom: 'Kazuslar', ikonka: 'tarozi', izoh: 'Real holatlar bo‘yicha yechim yozish' }),
+          ommabopQator({ url: '/kartochka', nom: 'Kartochkalar', ikonka: 'fanlar', izoh: 'Atama va tushunchalarni yodlash' }),
+          ommabopQator({ url: '/mashq/blits', nom: 'Blits', ikonka: 'olov', izoh: 'Tez va aniq javob bering' }),
+          ommabopQator({ url: '/mashq/aqlli', nom: 'Xatolar ustida ishlash', ikonka: 'xato', izoh: 'Xatolaringiz va zaif mavzularingiz' }),
+        ),
+      ),
     ),
   };
 }

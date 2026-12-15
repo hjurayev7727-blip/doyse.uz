@@ -16,11 +16,24 @@ export const right = (Q, a) =>
           : a === Q.c;
 export const fresh = () => ({ pu: { ff: 1, x2: 0, sh: 0 }, st: 0 }); // boshlang'ich: bitta 50/50 — tugma nima qilishini ko'rsatadi
 
+// Berilgan savollar (indeks): doska o'yini va savol taxtasida — faqat tanlanganlari (used), boshqa xonada — boshidan R.i gacha
+export const berilgan = R =>
+  (R.used ? [...new Set(R.used)] : Array.from({ length: R.i + 1 }, (_, i) => i)).filter(
+    i => R.qs[i] && R.qs[i].tur !== 'og' && !(R.skip || []).includes(i), // og'zaki va ustoz o'tkazib yuborgan savol hisobga kirmaydi
+  );
+// Yakuniy natija: [to'g'ri, jami, xato qilingan savollar]; so'rovnoma va so'z buluti hisobga kirmaydi
+export function hisob(R, p) {
+  const L = berilgan(R).filter(i => R.qs[i].tur !== 'so' && R.qs[i].tur !== 'bu');
+  const xato = L.filter(i => !right(R.qs[i], p.a?.[i]));
+  return [L.length - xato.length, L.length, xato.map(i => [R.qs[i].q, togriMatn(R.qs[i])])];
+}
+const togriMatn = Q => String(Q.w || (Q.tur === 'sl' ? Q.v : Q.tur === 'tr' ? Q.o.join(' → ') : (Q.o?.[Q.c] ?? '')));
+
 // [to'g'ri, xato]: ochilgan savollar bo'yicha; javobsiz qolgan savol — xato, hozir ochiq turgan javobsiz savol sanalmaydi
 export function acc(R, p) {
   let ok = 0,
     no = 0;
-  for (let i = 0; i <= R.i; i++) {
+  for (const i of berilgan(R)) {
     const a = p.a?.[i];
     if (a == null && i === R.i && R.ph === 'q') continue;
     if (right(R.qs[i], a)) ok++;
@@ -72,12 +85,13 @@ export function answer(p, i, Q, j, pts, rnd = Math.random) {
 
 // Xost hisoboti: talaba × savol (1 to'g'ri, 0 xato, null javobsiz), ilovadan chiqishlar, eng qiyin 3 savol
 export function report(R, P) {
-  const qs = R.qs.slice(0, R.i + 1);
+  const I = berilgan(R),
+    qs = I.map(i => R.qs[i]);
   const rows = P.map(p => ({
     n: p.n,
     s: p.s,
     f: p.f || 0,
-    a: qs.map((Q, i) => (p.a?.[i] == null ? null : right(Q, p.a[i]) ? 1 : 0)),
+    a: I.map(i => (p.a?.[i] == null ? null : right(R.qs[i], p.a[i]) ? 1 : 0)),
   }))
     .sort((a, b) => b.s - a.s)
     .slice(0, 60);
@@ -93,9 +107,9 @@ export function report(R, P) {
 }
 // Talabaning o'z xatolari (yakunda): qayta mashq uchun savol to'liq beriladi
 export const mistakes = (R, p) =>
-  R.qs
-    .slice(0, R.i + 1)
-    .filter((Q, i) => Q.tur !== 'so' && Q.tur !== 'bu' && !right(Q, p.a?.[i]))
+  berilgan(R)
+    .filter(i => R.qs[i].tur !== 'so' && R.qs[i].tur !== 'bu' && !right(R.qs[i], p.a?.[i]))
+    .map(i => R.qs[i])
     .slice(0, 20)
     .map(Q =>
       Q.w

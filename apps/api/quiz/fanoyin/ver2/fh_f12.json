@@ -20,7 +20,7 @@
        "s": "FK 298-m."
       },
       {
-       "t": "Kreditor bilan A. kafil B.dan so‘ramay, qarz foizini ikki baravar oshirishga va muddatni qisqartirishga kelishdi.",
+       "t": "Kreditor bilan A. kafil B.dan so‘ramay, qarz foizini 2 baravar oshirishga va muddatni qisqartirishga kelishdi.",
        "c": 0,
        "e": "Majburiyat kafil roziligisiz o‘zgartirilib, uning javobgarligini oshirsa yoki unga boshqa noqulay oqibat keltirsa, kafillik bekor bo‘ladi.",
        "s": "FK 298-m."
@@ -104,9 +104,9 @@
     {
      "q": "Kafillik shartnomasida muddat ko‘rsatilmagan. Kreditor kafilga qachongacha da’vo qo‘zg‘atmasa, kafillik bekor bo‘ladi?",
      "o": [
-      "Majburiyat muddati kelgach bir yil ichida",
-      "Uch yil ichida — umumiy da’vo muddati",
-      "Majburiyat muddati kelgach olti oy ichida",
+      "Majburiyat muddati kelgach 1 yil ichida",
+      "3 yil ichida — umumiy da’vo muddati",
+      "Majburiyat muddati kelgach 6 oy ichida",
       "Muddatsiz, kafillik bekor bo‘lmaydi"
      ],
      "c": 0,
@@ -730,7 +730,7 @@
       "Kafolat chaqirib olinmaydi, xat kuchsiz",
       "Kafolat xat olingan kundan bekor bo‘ladi",
       "Kafolat D.A. rozi bo‘lsa, bekor bo‘ladi",
-      "Kafolat o‘n kundan so‘ng bekor bo‘ladi"
+      "Kafolat 10 kundan so‘ng bekor bo‘ladi"
      ],
      "e": "Agar kafolatda boshqacha nazarda tutilmagan bo‘lsa, kafolat beruvchi uni chaqirib ola olmaydi. Bu qoida benefitsiarning ishonchini himoya qiladi.",
      "s": "FK 302-m."
@@ -868,7 +868,7 @@
      "s": "FK 290-m. 2-q."
     },
     {
-     "q": "Faraz qiling, shartnoma N.Q. aybi bilan bajarilmadi va u zakalatning ikki baravarini to‘ladi. D.A.ning zarari bundan ham ko‘p, shartnomada boshqacha qoida yo‘q. D.A. qolgan zararni undira oladimi?",
+     "q": "Faraz qiling, shartnoma N.Q. aybi bilan bajarilmadi va u zakalatning 2 baravarini to‘ladi. D.A.ning zarari bundan ham ko‘p, shartnomada boshqacha qoida yo‘q. D.A. qolgan zararni undira oladimi?",
      "o": [
       "Ha, zakalat summasi hisobga olingan holda",
       "Yo‘q, zakalat zararni to‘liq almashtiradi",

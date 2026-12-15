@@ -1,11 +1,4 @@
 /* N18 (14.12): jonli xona ochish — 3 asosiy qadam + «Ko'proq sozlama» */
-.jy,
-.jy-ozlar {
-  --dt-j0: #e5323c;
-  --dt-j1: #1f6fd6;
-  --dt-j2: #d99a00;
-  --dt-j3: #2c9a3e;
-}
 .jy {
   max-width: 1200px;
   padding-bottom: 120px;
@@ -557,3 +550,17 @@
   background: transparent;
   cursor: pointer;
 }
+
+/* 15.12: savollarni bazadan yoki AI'dan olish */
+.jy-manba { display: flex; flex-wrap: wrap; gap: 8px; }
+.sm-oyna { width: min(94vw, 620px); max-height: 88dvh; }
+.sm-oyna[open] { grid-template-rows: auto auto auto minmax(0, 1fr) auto; }
+.sm-oyna:has(.sm-forma)[open] { grid-template-rows: auto auto; }
+.sm-forma { display: grid; gap: 12px; }
+.sm-royxat { display: grid; align-content: start; gap: 6px; overflow-y: auto; min-height: 0; }
+.sm-savol { display: flex; gap: 12px; padding: 10px 12px; border-radius: 12px; background: var(--yuza-2); cursor: pointer; }
+.sm-savol:has(:checked) { background: var(--sariq-och); box-shadow: inset 0 0 0 2px var(--sariq); }
+.sm-savol input { width: 20px; height: 20px; flex: none; margin-top: 2px; accent-color: #a87800; }
+.sm-savol span { display: grid; gap: 2px; }
+.sm-savol strong { font-size: 14.5px; font-weight: 600; line-height: 1.35; }
+.sm-savol small { color: var(--ok); font-size: 13px; }

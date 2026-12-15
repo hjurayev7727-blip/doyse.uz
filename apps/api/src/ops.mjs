@@ -207,6 +207,10 @@ export async function daily(S) {
     S.db
       .prepare("DELETE FROM kv WHERE k >= 'lr_' AND k < 'lr_\uffff' AND CAST(json_extract(v, '$.ts') AS INTEGER) < ?")
       .bind(now() - 864e5), // jonli xonalar: 1 kundan eski
+    // 15.12: dars ovozlari va javoblari (drv_/dra_/drm_, kalitda PIN) — xonasi o'chirilgach
+    S.db.prepare(
+      "DELETE FROM kv WHERE k >= 'dr' AND k < 'ds' AND substr(k, 1, 4) IN ('drv_', 'dra_', 'drm_', 'drb_') AND NOT EXISTS (SELECT 1 FROM kv r WHERE r.k >= 'lr_' AND r.k < 'lr_\uffff' AND instr(kv.k, '_' || substr(r.k, 4) || '_') > 0)",
+    ),
     S.db.prepare(
       "DELETE FROM kv WHERE k >= 'la_' AND k < 'la_\uffff' AND ('lr_' || substr(k, 4, 6)) NOT IN (SELECT k FROM kv WHERE k >= 'lr_' AND k < 'lr_\uffff')",
     ), // xavfsizlik: cheklov hisoblagichlari va admin kodlari kunlik tozalanadi

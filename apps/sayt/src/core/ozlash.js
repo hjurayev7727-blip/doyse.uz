@@ -33,6 +33,16 @@ export function ozlashFoiz(set, n) {
   const jami = n || s.n;
   return jami ? Math.min(100, Math.round((s.o.size * 100) / jami)) : null;
 }
+/** Fan bo'yicha foiz: shu fan mavzularida o'zlashtirilgan savollar / fandagi hamma savollar. */
+export function fanFoiz(fan, n) {
+  if (!n) return 0;
+  let k = 0;
+  for (let i = 0; i < localStorage.length; i++) {
+    const t = localStorage.key(i);
+    if (t.startsWith(K(fan + '-'))) k += ozlash(t.slice(K('').length)).o.size;
+  }
+  return Math.min(100, Math.round((k * 100) / n));
+}
 const aralash = a => {
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));

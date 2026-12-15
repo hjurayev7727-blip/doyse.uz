@@ -5,9 +5,9 @@
   "q": "Fuqaroning huquq layoqati qaysi paytdan vujudga keladi?",
   "o": [
    "Tug‘ilgan paytdan e’tiboran",
-   "O‘n to‘rt yoshga to‘lgan paytdan",
+   "14 yoshga to‘lgan paytdan",
    "Shaxsiy guvohnoma olgan paytdan",
-   "O‘n olti yoshga to‘lgan paytdan"
+   "16 yoshga to‘lgan paytdan"
   ],
   "c": 0,
   "e": "Huquq layoqati barcha fuqarolarda teng e’tirof etiladi, u tug‘ilgan paytdan vujudga keladi va vafot etish bilan tugaydi.",
@@ -19,10 +19,10 @@
   "k": "mc",
   "q": "Mehnat shartnomasi bo‘yicha ishlayotgan voyaga yetmagan shaxs eng kamida necha yoshdan to‘la muomalaga layoqatli deb e’lon qilinishi (emansipatsiya) mumkin?",
   "o": [
-   "O‘n olti yoshdan",
-   "O‘n to‘rt yoshdan",
-   "O‘n besh yoshdan",
-   "O‘n yetti yoshdan"
+   "16 yoshdan",
+   "14 yoshdan",
+   "15 yoshdan",
+   "17 yoshdan"
   ],
   "c": 0,
   "e": "Emansipatsiya o‘n olti yoshga to‘lgan, mehnat shartnomasi bo‘yicha ishlayotgan yoki ota-ona roziligi bilan tadbirkorlik qilayotgan voyaga yetmaganga nisbatan qo‘llanadi.",
@@ -32,7 +32,7 @@
  {
   "t": "f02",
   "k": "mc",
-  "q": "Olti yoshdan o‘n to‘rt yoshgacha bo‘lgan bola quyidagi bitimlardan qaysi birini mustaqil tuza oladi?",
+  "q": "6 yoshdan 14 yoshgacha bo‘lgan bola quyidagi bitimlardan qaysi birini mustaqil tuza oladi?",
   "o": [
    "Notarial tasdiq talab qilmaydigan tekin manfaat oladigan bitimni",
    "O‘ziga meros qolgan kvartirani sotish to‘g‘risidagi bitimni",
@@ -49,10 +49,10 @@
   "k": "mc",
   "q": "Fuqaroning qayerdaligi haqida yashash joyida qancha vaqt ma’lumot bo‘lmasa, sud uni bedarak yo‘qolgan deb topishi mumkin?",
   "o": [
-   "Bir yil davomida",
-   "Olti oy davomida",
-   "Ikki yil davomida",
-   "Uch yil davomida"
+   "1 yil davomida",
+   "6 oy davomida",
+   "2 yil davomida",
+   "3 yil davomida"
   ],
   "c": 0,
   "e": "Bedarak yo‘qolgan deb topish uchun bir yil, vafot etgan deb e’lon qilish uchun esa umumiy qoidaga ko‘ra uch yil davomida ma’lumot bo‘lmasligi kerak.",
@@ -77,7 +77,7 @@
  {
   "t": "f02",
   "k": "tn",
-  "q": "Voyaga yetmasdan qonuniy nikohdan o‘tgan fuqaro nikoh o‘n sakkiz yoshga to‘lmasdan bekor qilinsa, to‘la muomala layoqatini yo‘qotadi.",
+  "q": "Voyaga yetmasdan qonuniy nikohdan o‘tgan fuqaro nikoh 18 yoshga to‘lmasdan bekor qilinsa, to‘la muomala layoqatini yo‘qotadi.",
   "o": [
    "To‘g‘ri",
    "Noto‘g‘ri"
@@ -90,12 +90,12 @@
  {
   "t": "f02",
   "k": "kz",
-  "q": "Karimov tog‘da sayr qilayotganida sel kelgan va shundan beri bedarak yo‘qolgan. Unga oid ma’lumot yo‘qligiga yetti oy bo‘ldi. Qarindoshlari sudga murojaat qildi. Sud qanday qaror chiqarishi mumkin?",
+  "q": "Karimov tog‘da sayr qilayotganida sel kelgan va shundan beri bedarak yo‘qolgan. Unga oid ma’lumot yo‘qligiga 7 oy bo‘ldi. Qarindoshlari sudga murojaat qildi. Sud qanday qaror chiqarishi mumkin?",
   "o": [
    "Uni vafot etgan deb e’lon qilishi mumkin",
    "Faqat bedarak yo‘qolgan deb topishi mumkin",
-   "Uch yil o‘tmaguncha hech qanday qaror chiqara olmaydi",
-   "Faqat ikki yil o‘tgach vafot etgan deb e’lon qiladi"
+   "3 yil o‘tmaguncha hech qanday qaror chiqara olmaydi",
+   "Faqat 2 yil o‘tgach vafot etgan deb e’lon qiladi"
   ],
   "c": 0,
   "e": "Halok bo‘lgan deb taxmin qilishga asos bo‘ladigan vaziyatda bedarak yo‘qolgan fuqaro olti oy ma’lumot bo‘lmasa vafot etgan deb e’lon qilinishi mumkin. Bedarak yo‘qolgan deb topish uchun esa bir yil kerak — u hali o‘tmagan.",

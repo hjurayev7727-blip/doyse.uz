@@ -4,9 +4,10 @@
 import { h, son } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { statistika, sertUy, imtihongacha, songgiQosh } from '../core/malumot.js';
-import { sarlavha, blok, xato, kirishKerak, progress, tugma, bosh, bolimBosh } from '../ui/komponent.js';
+import { sarlavha, blok, xato, kirishKerak, progress, tugma, bosh, bolimBosh, ommabopQator } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { bor } from '../core/router.js';
+import { imtihonKartalar } from '../ui/imtihon-karta.js';
 import './sertifikat.css';
 import NOTES from '../data/sert-notes.json';
 import GIPER from '../data/sert-giper.json';
@@ -105,11 +106,23 @@ export default async function sertifikat({ p }) {
     node: h(
       'div.sahifa',
       sarlavha({ nom: 'Sertifikat' }),
+      tab === '' && imtihonKartalar(), // 15.12 (Sultan): 3 ta katta kirish — Bosh sahifadagi blok bilan bir xil
       !kirganmi() && kirishKerak('Natijalarni saqlash va testlarni ishlash'),
       // Z17 (12.12): tepada imtihongacha kun + bugungi qadam + taxminiy natija; kitoblar — «Kitoblar» tabida
       kunlikYol({ kun, zaif }),
       tabNav,
       ichi,
+      // 16.12 (Sultan): O'yinlardan ko'chdi; Kunlik test va Sinov imtihoni shu sahifaning tepasida bor
+      tab === '' &&
+        blok(
+          'Mashqlar',
+          { id: 's-m' },
+          h(
+            'div.omq-tor',
+            ommabopQator({ url: '/sertifikat/aqlli', nom: 'Xatolar ustida ishlash', ikonka: 'xato', izoh: 'Zaif qonunlaringiz bo‘yicha savollar' }),
+            ommabopQator({ url: '/mashq/diagnostika?bank=sert', nom: 'Diagnostika', ikonka: 'grafik', izoh: 'Darajangizni 10 daqiqada aniqlang' }),
+          ),
+        ),
     ),
   };
 }

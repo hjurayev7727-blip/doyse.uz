@@ -17,7 +17,7 @@
  {
   "t": "w07",
   "k": "mc",
-  "q": "O‘n sakkiz yoshga to‘lmagan xodimga beriladigan yillik asosiy uzaytirilgan ta’til qancha davom etadi?",
+  "q": "18 yoshga to‘lmagan xodimga beriladigan yillik asosiy uzaytirilgan ta’til qancha davom etadi?",
   "o": [
    "O‘ttiz kalendar kun",
    "Yigirma bir kalendar kun",
@@ -49,10 +49,10 @@
   "k": "mc",
   "q": "Ish tugashi bilan keyingi kuni (smenada) ish boshlanishi o‘rtasidagi har kungi dam olish qanchadan kam bo‘lishi mumkin emas?",
   "o": [
-   "O‘n ikki soatdan",
-   "Sakkiz soatdan",
-   "O‘n soatdan",
-   "O‘n olti soatdan"
+   "12 soatdan",
+   "8 soatdan",
+   "10 soatdan",
+   "16 soatdan"
   ],
   "c": 0,
   "e": "Har kungi (smenalar oralig‘idagi) dam olish, dam olish va ovqatlanish tanaffusi bilan birga, o‘n ikki soatdan kam bo‘lishi mumkin emas.",
@@ -79,10 +79,10 @@
   "k": "mc",
   "q": "Bitta tashkilotda uzoq ishlagan xodimga ko‘p yillik ish staji uchun yillik qo‘shimcha ta’til qanday beriladi?",
   "o": [
-   "Har besh yil uchun 2 kun, jami 8 kundan ko‘p emas",
-   "Har uch yil uchun 1 kun, jami 10 kundan ko‘p emas",
-   "Har besh yil uchun 3 kun, jami 12 kundan ko‘p emas",
-   "Har o‘n yil uchun 5 kun, cheklovsiz"
+   "Har 5 yil uchun 2 kun, jami 8 kundan ko‘p emas",
+   "Har 3 yil uchun 1 kun, jami 10 kundan ko‘p emas",
+   "Har 5 yil uchun 3 kun, jami 12 kundan ko‘p emas",
+   "Har 10 yil uchun 5 kun, cheklovsiz"
   ],
   "c": 0,
   "e": "Bitta tashkilotda yoki tarmoqda ishlangan har besh yil uchun ikki kalendar kun, biroq jami sakkiz kalendar kundan ko‘p bo‘lmagan qo‘shimcha ta’til beriladi.",
@@ -94,9 +94,9 @@
   "k": "mc",
   "q": "Birinchi ish yili uchun yillik mehnat ta’tilidan foydalanish huquqi, umumiy qoidaga ko‘ra, qachon yuzaga keladi?",
   "o": [
-   "Olti oy uzluksiz ishlagandan keyin",
-   "Uch oy uzluksiz ishlagandan keyin",
-   "To‘liq bir yil ishlagandan keyin",
+   "6 oy uzluksiz ishlagandan keyin",
+   "3 oy uzluksiz ishlagandan keyin",
+   "To‘liq 1 yil ishlagandan keyin",
    "Sinov muddati tugashi bilanoq"
   ],
   "c": 0,
@@ -138,7 +138,7 @@
    "Ko‘pi bilan 1 oy — 12 oyda jami 3 oydan oshmaydi",
    "To‘liq 2 oy — muddat faqat kelishuvga bog‘liq",
    "Ko‘pi bilan 14 kalendar kun — bu yillik chegara",
-   "Umuman bera olmaydi — u yiliga bir marta beriladi"
+   "Umuman bera olmaydi — u yiliga 1 marta beriladi"
   ],
   "c": 0,
   "e": "Ish haqi saqlanmaydigan ta’til davomiyligi taraflar kelishuviga ko‘ra belgilanadi, ammo o‘n ikki oylik davrda jami uch oydan oshmasligi kerak.",

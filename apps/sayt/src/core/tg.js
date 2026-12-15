@@ -36,7 +36,8 @@ function temaQo() {
   document.documentElement.dataset.tema = WA.colorScheme === 'dark' ? 'tun' : 'kun';
   try {
     const fon = getComputedStyle(document.documentElement).getPropertyValue('--fon').trim();
-    WA.setHeaderColor?.(fon);
+    // 15.12 (Sultan): sarlavha brend rangida (sariq), fon — sahifa foni
+    WA.setHeaderColor?.(getComputedStyle(document.documentElement).getPropertyValue('--sariq').trim());
     WA.setBackgroundColor?.(fon);
     WA.setBottomBarColor?.(fon);
   } catch {}

@@ -31,7 +31,23 @@ export function jamoaBallari(s) {
   for (const x of s.board || []) b[jamoaOf(s, x)] += x.s || 0;
   return b;
 }
-const bosh = s => [...Array(s.n).keys()].filter(i => !(s.used || []).includes(i) && !(s.dgs?.ou || []).includes(i));
+// Keyingi savollar: avval berilmaganlari; hammasi berilgan bo'lsa — eng oldin berilganidan boshlab qaytadan (15.12: o'yin savolsiz to'xtab qolmasin)
+const berilgan = s => [...(s.used || []), ...(s.dgs?.ou || [])];
+const yangilari = s => (s.savol || []).filter(i => !berilgan(s).includes(i));
+const bosh = s => {
+  const y = yangilari(s);
+  if (y.length) return y;
+  const B = berilgan(s);
+  return [...(s.savol || [])].sort((a, b) => B.lastIndexOf(a) - B.lastIndexOf(b));
+};
+// og'zaki (variantsiz) savol — qo'shimcha: ustoz o'zi baholaydi
+const ogzakiSavol = s => (s.ogzaki || []).find(i => !berilgan(s).includes(i));
+// Navbat bitta: g'ildirak, og'zaki savol va bomba hamma kelguncha bir kishini qayta tanlamaydi (D.chiq)
+const navbat = (s, L = (s.board || []).map(x => x.n)) => {
+  const q = L.filter(n => !(s.dgs?.chiq || []).includes(n));
+  return q.length ? q : L;
+};
+const chiqdi = (s, n, L) => [...(navbat(s, L).length === 1 || L.every(x => (s.dgs?.chiq || []).includes(x)) ? [] : s.dgs?.chiq || []), n];
 const tasodif = a => a[Math.floor(Math.random() * a.length)];
 const aralash = a => {
   a = [...a];
@@ -44,17 +60,17 @@ const aralash = a => {
 
 /* ---------- o'yinlar katalogi ---------- */
 export const DOSKA_OYIN = {
-  omad: { nom: 'Omad g‘ildiragi', ik: 'yangila', rang: '#ff8a00', rasm: 'race' },
-  gildirak: { nom: 'Savol g‘ildiragi', ik: 'qr', rang: '#e5323c', rasm: 'quiz' },
-  katak: { nom: '12 katak', ik: 'grafik', rang: '#1f6fd6', rasm: 'tas', jamoa: 1 },
-  quti: { nom: 'Sirli quti', ik: 'qulf', rang: '#7b3fbf', rasm: 'gold' },
-  bahs: { nom: 'Bahs', ik: 'chat', rang: '#0e8f8f', rasm: 'court' },
-  millioner: { nom: 'Millioner', ik: 'tanga', rang: '#d99a00', rasm: 'mill' },
-  tergov: { nom: 'Tergov', ik: 'qidiruv', rang: '#52202a', rasm: 'dalil', jamoa: 1 },
-  arqon: { nom: 'Arqon tortish', ik: 'odamlar', rang: '#2c9a3e', rasm: 'tower', jamoa: 1 },
-  bomba: { nom: 'Qaynoq bomba', ik: 'olov', rang: '#ff3d3d', rasm: 'mole' },
-  rasm: { nom: 'Rasm ochish', ik: 'oyna', rang: '#3d7bff', rasm: 'maze' },
-  konvert: { nom: 'Muhrlangan konvert', ik: 'maqola', rang: '#8a5a2b', rasm: 'norma' },
+  omad: { nom: 'Omad g‘ildiragi', izoh: 'G‘ildirak kimni tanlasa — o‘sha javob beradi', ik: 'yangila', rang: '#ff8a00', rasm: 'race' },
+  gildirak: { nom: 'Savol g‘ildiragi', izoh: 'G‘ildirak savol raqamini tanlaydi', ik: 'qr', rang: '#e5323c', rasm: 'quiz' },
+  katak: { nom: '12 katak', izoh: 'Jamoalar navbat bilan katak ochadi', ik: 'grafik', rang: '#1f6fd6', rasm: 'tas', jamoa: 1 },
+  quti: { nom: 'Sirli quti', izoh: 'Qutini oching, savolga javob bering', ik: 'qulf', rang: '#7b3fbf', rasm: 'gold' },
+  bahs: { nom: 'Bahs', izoh: 'Ovoz bering, bahslashing, yana ovoz bering', ik: 'chat', rang: '#0e8f8f', rasm: 'court' },
+  millioner: { nom: 'Millioner', izoh: 'Sinf birga 12 savolni yengadi', ik: 'tanga', rang: '#d99a00', rasm: 'mill' },
+  tergov: { nom: 'Tergov', izoh: 'To‘g‘ri javob — yangi dalil', ik: 'qidiruv', rang: '#52202a', rasm: 'dalil', jamoa: 1 },
+  arqon: { nom: 'Arqon tortish', izoh: 'To‘g‘ri javob arqonni jamoangizga tortadi', ik: 'odamlar', rang: '#2c9a3e', rasm: 'tower', jamoa: 1 },
+  bomba: { nom: 'Qaynoq bomba', izoh: 'To‘g‘ri javob bering va bombani uzating', ik: 'olov', rang: '#ff3d3d', rasm: 'mole' },
+  rasm: { nom: 'Rasm ochish', izoh: 'To‘g‘ri javoblar rasmni ochadi', ik: 'oyna', rang: '#3d7bff', rasm: 'maze' },
+  konvert: { nom: 'Muhrlangan konvert', izoh: 'Bashorat qiling, natija dars oxirida', ik: 'maqola', rang: '#8a5a2b', rasm: 'norma' },
 };
 
 /* ---------- hodisa kartalari (B20) ---------- */
@@ -67,14 +83,21 @@ const HODISA = [
 ];
 
 let halQilingan = ''; // bitta natija ikki marta hisoblanmasin
+let arqonTugadi = 0;
+// Yangi xona — yangi savollar: dars bosqichlari bitta sahifada almashadi, raqami bir xil savol eskisi bilan adashmasin
+export function dgTozala() {
+  halQilingan = '';
+  arqonTugadi = 0;
+  savolKesh.clear();
+  dalilKesh.clear();
+}
 const dg = s => s.dgs || {};
 // Savol berish: telefonlarga (pick) yoki «Faqat doska»da og'zaki oyna
-async function savolBer(s, ctx, i, { pts, nav, x } = {}) {
+async function savolBer(s, ctx, i, { pts, nav, x, og } = {}) {
   const D = dg(s);
-  const s0 = Object.fromEntries((s.board || []).map(p => [p.n, p.s || 0]));
-  const k = { i, pts: pts ?? null, nav: nav ?? null, x: x || {}, ts: Date.now(), s0 };
-  if (s.o?.tel0) {
-    await ctx.dgs({ ...D, k: { ...k, og: 1 }, ou: [...(D.ou || []), i] });
+  const k = { i, pts: pts ?? null, nav: nav ?? null, x: x || {}, ts: Date.now() };
+  if (s.o?.tel0 || og) {
+    await ctx.dgs({ ...D, k: { ...k, og: 1 }, ou: [...(D.ou || []), i].slice(-80) });
     return;
   }
   // avval savol ochiladi, keyin holat yoziladi: aks holda markaz «natija»ni savol ochilmasdan hisoblab yuborardi
@@ -83,9 +106,10 @@ async function savolBer(s, ctx, i, { pts, nav, x } = {}) {
   await ctx.dgs({ ...D, k: { ...k, q: 1 } });
   halQilingan = '';
 }
-// Natija: kim to'g'ri topdi (ball o'sgan), jamoalar bo'yicha
-function natija(s, k) {
-  const ok = (s.board || []).filter(p => (p.s || 0) > (k.s0?.[p.n] ?? p.s ?? 0));
+// Natija: kim to'g'ri topdi (server ro'yxati), jamoalar bo'yicha
+function natija(s) {
+  const T = new Set(s.togri || []);
+  const ok = (s.board || []).filter(p => T.has(p.n));
   const tj = Array.from({ length: jamoaSoni(s) }, () => 0);
   const jn = Array.from({ length: jamoaSoni(s) }, () => 0);
   for (const p of s.board || []) jn[jamoaOf(s, p)]++;
@@ -97,31 +121,71 @@ function natija(s, k) {
 export function dgHub(s, ctx) {
   const D = dg(s);
   const O = DOSKA_OYIN[D.g];
+  if (D.g && !D.o && OYINLAR[D.g] && s.ph === 'dg') queueMicrotask(() => ctx.dgs({ ...D, o: boshlang(D.g, s) })); // dars bosqichidan ochilgan o'yin
   // savoldan qaytdik — natijani o'yinga qo'llaymiz
   if (D.k?.q && !D.k.og && O) {
     const kalit = D.g + D.k.ts;
     if (halQilingan !== kalit) {
       halQilingan = kalit;
-      queueMicrotask(() => qolla(s, ctx, natija(s, D.k)));
+      queueMicrotask(() => qolla(s, ctx, natija(s)));
     }
   }
   // Y3/Y7 (15.12): bitta tartib — tepada (faqat o'yin ichida) orqaga + nom, o'rtada o'yin, pastda keng jamoa tablosi
   const tepa = D.g
     ? h(
         'div.dg-tepa',
-        h('button.dg-orqa', { type: 'button', 'aria-label': 'O‘yinlar', onclick: () => ctx.dgs({ ...D, g: null, o: null, k: null }) }, ikon('chap', { o: 22 })),
+        ctx.bitta ? null : h('button.dg-orqa', { type: 'button', 'aria-label': 'O‘yinlar', onclick: () => ctx.dgs({ ...D, g: null, o: null, k: null }) }, ikon('chap', { o: 22 })),
         h('h1.dg-nom', { style: { '--r': O?.rang } }, ikon(O?.ik || 'oyinlar', { o: 26 }), O?.nom),
+        royxatTugma(s, ctx),
       )
-    : null;
+    : s.o?.tel0
+      ? h('div.dg-tepa', h('h1.dg-nom', ikon('oyinlar', { o: 26 }), 'O‘yinni tanlang'), royxatTugma(s, ctx))
+      : null;
   let tana;
   if (!D.g) tana = katalog(s, ctx);
+  else if (!D.o) tana = null; // boshlang'ich holat yozilmoqda (bir lahza): erta bosilgan tugma uni bosib yozmasin
   else tana = (OYINLAR[D.g] || (() => h('p', D.g)))(s, ctx, D.o || {});
   return h('div.dg', { class: 'dg--' + (D.g || 'markaz') }, tepa, h('div.dg-tana', tana), jamoaQator(s, ctx), D.k?.og ? ogzaki(s, ctx) : null, D.hd ? hodisaKarta(s, ctx) : null);
 }
 
+/** Telefonsiz doska: talabalar ro'yxati (g'ildirak, bomba, jamoalar va yakuniy ball shu ismlar bilan). */
+const ROYXAT_K = 'dy_dg_royxat';
+export function dgRoyxat(s, ctx, yopildi) {
+  const L = (s.board || []).map(x => x.n);
+  const m = h('textarea.kiritma', { rows: 10, 'aria-label': 'Talabalar ro‘yxati', placeholder: 'Har qatorda bitta ism' }, L.length ? L.join('\n') : localStorage.getItem(ROYXAT_K) || '');
+  const saqla = async () => {
+    localStorage.setItem(ROYXAT_K, m.value.trim());
+    await ctx.ism(m.value.split('\n').map(x => x.trim()).filter(Boolean));
+    yopildi?.();
+  };
+  return h('div.dg-royxat', h('strong', 'Talabalar ro‘yxati'), m, h('button.dg-katta', { type: 'button', onclick: saqla }, ikon('tasdiq', { o: 24 }), 'Saqlash'));
+}
+function royxatTugma(s, ctx) {
+  if (!s.o?.tel0) return null;
+  return h('button.dg-royxat-t', { type: 'button', onclick: () => { const o = h('div.dg-oyna', { onclick: e => e.target === o && o.remove() }, dgRoyxat(s, ctx, () => o.remove())); ctx.ildiz().append(o); } }, ikon('odamlar', { o: 22 }), 'Ro‘yxat · ' + (s.board || []).length);
+}
+/** Telefonsiz ovoz berish: ustoz ko'tarilgan qo'llarni sanaydi. */
+function qolSanash(V, tayyor) {
+  const d = V.map(() => 0);
+  return h(
+    'div.dg-qol',
+    V.map((v, j) => {
+      const b = h('b', '0');
+      const q = k => () => (b.textContent = String((d[j] = Math.max(0, d[j] + k))));
+      return h('div.dg-qol__q', h('span', v), h('button', { type: 'button', 'aria-label': v + ': kamaytirish', onclick: q(-1) }, '−'), b, h('button', { type: 'button', 'aria-label': v + ': qo‘shish', onclick: q(1) }, '+'));
+    }),
+    h('button.dg-katta', { type: 'button', onclick: () => d.some(Boolean) && tayyor(d) }, ikon('tasdiq', { o: 24 }), 'Tayyor'),
+  );
+}
+/** Savol paytida orqada o'yinning o'zi turadi (savol o'yin ustida chiqadi); bosilmaydi. */
+export function dgFon(s, ctx) {
+  const D = dg(s);
+  return OYINLAR[D.g] ? h('div.dg.dg--fon', { class: 'dg--' + D.g, inert: true, 'aria-hidden': 'true' }, h('div.dg-tana', OYINLAR[D.g](s, ctx, D.o || {}))) : null;
+}
+
 function jamoaQator(s, ctx) {
   const D = dg(s);
-  if (!s.o?.jam && !DOSKA_OYIN[D.g]?.jamoa) return null;
+  if (D.g && !DOSKA_OYIN[D.g]?.jamoa) return null; // jamoa tablosi — markazda va jamoaviy o'yinlarda
   const B = jamoaBallari(s);
   return h(
     'div.dg-jamoalar',
@@ -151,6 +215,7 @@ function navTaymer(s, ctx, ends) {
   const el = h('span.dg-nt');
   const t = setInterval(() => {
     if (!el.isConnected) return clearInterval(t);
+    if (ctx.pauza()) return;
     const q = Math.max(0, Math.ceil((ends - Date.now()) / 1000));
     el.textContent = q + 's';
     if (q <= 0) {
@@ -221,7 +286,7 @@ function boshlang(g, s) {
     case 'millioner':
       return { p: 0, yo: {} };
     case 'arqon':
-      return { p: 0 };
+      return { p: 0, rej: s.o?.tel0 ? 'doska' : 'tel', dq: 5 };
     case 'rasm':
       return { r: tasodif(['auditoriya', 'kutubxona', 'imtihon', 'kinozal', 'bosh']), och: [] };
     case 'tergov':
@@ -267,11 +332,13 @@ async function qolla(s, ctx, N) {
       const [a = 0, b = 0] = N.tj;
       const [na = 1, nb = 1] = N.jn;
       const f = a / Math.max(1, na) - b / Math.max(1, nb);
-      o.p = Math.max(-5, Math.min(5, (o.p || 0) + (f > 0.05 ? -1 : f < -0.05 ? 1 : 0) * (Math.abs(f) > 0.5 ? 2 : 1)));
-      if (Math.abs(o.p) >= 5 && !o.yut) {
-        o.yut = o.p < 0 ? 1 : 2;
-        await ctx.ball({ tm: o.yut - 1, d: 1000 });
-      }
+      const oldin = o.p || 0;
+      o.p = Math.max(-5, Math.min(5, oldin + (f > 0.05 ? -1 : f < -0.05 ? 1 : 0) * (Math.abs(f) > 0.5 ? 2 : 1)));
+      if (o.p !== oldin) chal('arqon');
+      o.s = (o.s || 0) + 1;
+      if (k.nav != null) o.nav = 1 - k.nav; // doskada jamoalar navbat bilan javob beradi
+      // g'olib: arqon chiziqqa yetdi yoki yangi savollar tugadi; vaqt — arqonOyin da
+      if (Math.abs(o.p) >= 5 || (o.ys && o.s >= o.ys)) return arqonYakun(s, ctx, o);
       if (s.o?.hodisa && Math.random() < 0.25) hd = tasodif(HODISA)[0];
       break;
     }
@@ -287,6 +354,13 @@ async function qolla(s, ctx, N) {
       break;
   }
   await ctx.dgs({ ...D, o, k: null, ...(hd ? { hd } : {}) });
+}
+
+async function arqonYakun(s, ctx, o) {
+  const yut = o.p < 0 ? 1 : o.p > 0 ? 2 : 3; // 3 — durang
+  if (yut < 3) await ctx.ball({ tm: yut - 1, d: 1000 });
+  chal('goliblar');
+  return ctx.dgs({ ...dg(s), o: { ...o, yut }, k: null });
 }
 
 /* ================= O'yinlar ================= */
@@ -347,18 +421,20 @@ const RANG8 = ['#e5323c', '#1f6fd6', '#d99a00', '#2c9a3e', '#7b3fbf', '#0e8f8f',
 function omadOyin(s, ctx, o) {
   const D = dg(s);
   const src = o.src || 'oyin';
-  const chiqqan = new Set(o.chiq || []);
-  const items = (src === 'jamoa' ? Array.from({ length: jamoaSoni(s) }, (_, t) => jNom(s, t)) : src === 'royxat' ? o.r || [] : (s.board || []).map(x => x.n)).filter(x => !o.ol || !chiqqan.has(x));
+  const hamma = (src === 'jamoa' ? Array.from({ length: jamoaSoni(s) }, (_, t) => jNom(s, t)) : src === 'royxat' ? o.r || [] : (s.board || []).map(x => x.n));
+  const items = o.ol ? navbat(s, hamma) : hamma;
   const tanlandi = o.spin && o.spin.n;
   const aylantir = () => {
     if (!items.length) return;
     const j = Math.floor(Math.random() * items.length);
-    ctx.dgs({ ...D, o: { ...o, spin: { t: Date.now(), j, n: items[j], k: items.length }, chiq: o.ol ? [...(o.chiq || []), items[j]] : o.chiq } });
+    ctx.dgs({ ...D, o: { ...o, spin: { t: Date.now(), j, n: items[j], r: items } }, ...(o.ol ? { chiq: chiqdi(s, items[j], hamma) } : {}) });
   };
-  const ruy = o.spin && o.spin.k === items.length + (o.ol ? 1 : 0) ? [...items.slice(0, o.spin.j), o.spin.n, ...items.slice(o.spin.j)] : items;
+  const ruy = o.spin?.r || items;
+  // tanlangan talabaga (yoki jamoaga) og'zaki savol: doskada chiqadi, ustoz bir bosishda ball qo'yadi
+  const savol = i => savolBer({ ...s, dgs: { ...D, o: { ...o, spin: null } } }, ctx, i, { og: 1, pts: 500, ...(src === 'jamoa' ? { nav: o.spin.j } : { x: { kim: o.spin.n } }) });
   return h(
     'div.dg-ikki',
-    h('div.dg-chap', gildirakSvg(ruy.length ? ruy : ['—'], o.spin && ruy[o.spin.j] === o.spin.n ? o.spin : null, RANG8), tanlandi ? h('div.dg-goli', { key: o.spin.t }, src === 'oyin' ? avatar(o.spin.n) : null, h('strong', o.spin.n)) : null),
+    h('div.dg-chap', gildirakSvg(ruy.length ? ruy : ['—'], o.spin, RANG8), tanlandi ? h('div.dg-goli', { key: o.spin.t }, src === 'oyin' ? avatar(o.spin.n) : null, h('strong', o.spin.n)) : null),
     h(
       'div.dg-ong',
       h(
@@ -367,7 +443,7 @@ function omadOyin(s, ctx, o) {
           ['oyin', 'odamlar'],
           ['jamoa', 'kubok'],
           ['royxat', 'qalam'],
-        ].map(([k, ik]) => h('button' + (src === k ? '.on' : ''), { type: 'button', 'aria-label': { oyin: 'O‘yinchilar', jamoa: 'Jamoalar', royxat: 'O‘z ro‘yxatim' }[k], onclick: () => ctx.dgs({ ...D, o: { ...o, src: k, spin: null, chiq: [] } }) }, ikon(ik, { o: 22 }))),
+        ].map(([k, ik]) => h('button' + (src === k ? '.on' : ''), { type: 'button', 'aria-label': { oyin: 'O‘yinchilar', jamoa: 'Jamoalar', royxat: 'O‘z ro‘yxatim' }[k], onclick: () => ctx.dgs({ ...D, o: { ...o, src: k, spin: null }, chiq: [] }) }, ikon(ik, { o: 22 }))),
       ),
       src === 'royxat' &&
         h('textarea.kiritma', {
@@ -386,11 +462,12 @@ function omadOyin(s, ctx, o) {
                   .slice(0, 24),
                 spin: null,
               },
-            }, (o.r || []).join('\n')),
-        }),
-      h('label.dg-almash', h('input', { type: 'checkbox', checked: !!o.ol, onchange: e => ctx.dgs({ ...D, o: { ...o, ol: e.target.checked ? 1 : 0, chiq: [] } }) }), ikon('yop', { o: 16 }), 'Chiqqani qaytmasin'),
+            }),
+        }, (o.r || []).join('\n')),
+      h('label.dg-almash', h('input', { type: 'checkbox', checked: !!o.ol, onchange: e => ctx.dgs({ ...D, o: { ...o, ol: e.target.checked ? 1 : 0 }, chiq: [] }) }), ikon('yop', { o: 16 }), 'Chiqqani qaytmasin'),
       h('button.dg-katta', { type: 'button', onclick: aylantir, disabled: !items.length }, ikon('yangila', { o: 28 }), 'Aylantirish'),
-      tanlandi && bosh(s).length ? h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: () => savolBer(s, ctx, tasodif(bosh(s)), { x: { kim: o.spin.n } }) }, ikon('qr', { o: 22 }), 'Savol') : null,
+      tanlandi ? h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: () => savol(bosh(s)[0]), disabled: !bosh(s).length }, ikon('chat', { o: 22 }), 'Savol') : null,
+      tanlandi && ogzakiSavol(s) != null ? h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: () => savol(ogzakiSavol(s)) }, ikon('ustoz', { o: 22 }), 'Og‘zaki savol') : null,
     ),
   );
 }
@@ -408,8 +485,9 @@ function gildirakOyin(s, ctx, o) {
   const ruy = o.spin?.ruy ? o.spin.ruy.map(i => String(i + 1)) : yoz;
   const i = o.spin?.i;
   const ogzaki = async () => {
-    const kim = tasodif((s.board || []).map(x => x.n));
-    await ctx.dgs({ ...D, o: { ...o, spin: null }, k: { i, pts: 500, ts: Date.now(), og: 1, x: { kim } }, ou: [...(D.ou || []), i] });
+    const L = (s.board || []).map(x => x.n);
+    const kim = tasodif(navbat(s));
+    await savolBer({ ...s, dgs: { ...D, o: { ...o, spin: null }, ...(kim ? { chiq: chiqdi(s, kim, L) } : {}) } }, ctx, i, { og: 1, pts: 500, x: kim ? { kim } : {} });
   };
   return h(
     'div.dg-ikki',
@@ -421,8 +499,8 @@ function gildirakOyin(s, ctx, o) {
         ? h(
             'div.dg-tanlov',
             h('div.dg-savol-n', '№', String(i + 1)),
-            h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: () => savolBer(s, ctx, i) }, ikon('odamlar', { o: 24 }), 'Hammaga'),
-            h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: ogzaki, disabled: !(s.board || []).length }, ikon('ustoz', { o: 24 }), 'Og‘zaki'),
+            s.o?.tel0 ? null : h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: () => savolBer(s, ctx, i) }, ikon('odamlar', { o: 24 }), 'Hammaga'),
+            h('button.dg-katta.dg-katta--ik', { type: 'button', onclick: ogzaki }, ikon('ustoz', { o: 24 }), 'Bir talabaga'),
           )
         : null,
     ),
@@ -496,20 +574,25 @@ function bahsOyin(s, ctx, o) {
   const D = dg(s);
   const VAR = ['Roziman', 'Betaraf', 'Qarshiman'];
   const qadam = o.q || 0;
-  const ovozBer = async () => {
-    const r = await ctx.add({ tur: 'so', q: o.t, o: VAR });
+  const tel0 = !!s.o?.tel0;
+  const ovozBer = async (o2 = o) => {
+    if (tel0) return ctx.dgs({ ...D, o: { ...o2, q: qadam === 0 ? 1 : 3 } });
+    const r = await ctx.add({ tur: 'so', q: o2.t, o: VAR });
     if (!r.n) return;
     const i = r.n - 1;
-    const yangi = { ...o, q: qadam === 0 ? 1 : 3, ...(qadam === 0 ? { i1: i } : { i2: i }) };
+    const yangi = { ...o2, q: qadam === 0 ? 1 : 3, ...(qadam === 0 ? { i1: i } : { i2: i }) };
     await ctx.dgs({ ...D, o: yangi });
     await ctx.pick(i);
   };
+  const yoz = (k, d) => ctx.dgs({ ...D, o: { ...o, [k]: d, ...(k === 'd1' ? { q: 2, te: Date.now() + (o.bt || 120) * 1000 } : { q: 4 }) } });
   const olib = async (k, i) => {
     const r = await ctx.tarqat(i);
-    if (r.dd?.o) ctx.dgs({ ...D, o: { ...o, [k]: r.dd.o, ...(k === 'd1' ? { q: 2, te: Date.now() + (o.bt || 120) * 1000 } : { q: 4 }) } });
+    if (r.dd?.o) yoz(k, r.dd.o);
   };
-  if (qadam === 1 && !o.d1) queueMicrotask(() => olib('d1', o.i1));
-  if (qadam === 3 && !o.d2) queueMicrotask(() => olib('d2', o.i2));
+  if (s.ph === 'dg' && !tel0) {
+    if (qadam === 1 && !o.d1) queueMicrotask(() => olib('d1', o.i1));
+    if (qadam === 3 && !o.d2) queueMicrotask(() => olib('d2', o.i2));
+  }
   const ust = (d = [], d0) => {
     const jami = d.reduce((a, x) => a + x, 0) || 1;
     return h(
@@ -531,7 +614,7 @@ function bahsOyin(s, ctx, o) {
             onsubmit: e => {
               e.preventDefault();
               const t = e.target.t.value.trim();
-              if (t.length >= 3) ctx.dgs({ ...D, o: { ...o, t, bt: +e.target.bt.value } }).then(() => ovozBer());
+              if (t.length >= 3) ovozBer({ ...o, t, bt: +e.target.bt.value });
             },
           },
           h('textarea.kiritma.dg-bahs__t', { name: 't', rows: 3, maxlength: 200, required: true, placeholder: 'Bahsli fikr: «O‘lim jazosi qaytarilishi kerak»' }),
@@ -542,17 +625,20 @@ function bahsOyin(s, ctx, o) {
           'div.dg-bahs__ich',
           h('p.dg-bahs__fikr', '«', o.t, '»'),
           qadam === 2
-            ? [ust(o.d1), h('div.dg-bahs__soat', bahsSoat(o.te)), h('button.dg-katta', { type: 'button', onclick: ovozBer }, ikon('yangila', { o: 24 }), 'Qayta ovoz')]
+            ? [ust(o.d1), h('div.dg-bahs__soat', bahsSoat(o.te, ctx)), h('button.dg-katta', { type: 'button', onclick: () => ovozBer() }, ikon('yangila', { o: 24 }), 'Qayta ovoz')]
             : qadam >= 4
               ? [ust(o.d2, o.d1), h('button.dg-katta', { type: 'button', onclick: () => ctx.dgs({ ...D, o: {} }) }, ikon('plus', { o: 22 }), 'Yangi bahs')]
-              : h('div.dg-kut', ikon('soat', { o: 40 })),
+              : tel0
+                ? qolSanash(VAR, d => yoz(qadam === 1 ? 'd1' : 'd2', d))
+                : h('div.dg-kut', ikon('soat', { o: 40 })),
         ),
   );
 }
-function bahsSoat(te) {
+function bahsSoat(te, ctx) {
   const el = h('strong');
   const t = setInterval(() => {
     if (!el.isConnected) return clearInterval(t);
+    if (ctx.pauza()) return;
     const q = Math.max(0, Math.ceil((te - Date.now()) / 1000));
     el.textContent = Math.floor(q / 60) + ':' + String(q % 60).padStart(2, '0');
     el.classList.toggle('oz', q <= 10);
@@ -628,11 +714,15 @@ function tergovOyin(s, ctx, o) {
   const D = dg(s);
   const ochiq = o.c.filter(c => c.o > 0).length;
   const ovoz = async () => {
+    if (s.o?.tel0) return ctx.dgs({ ...D, o: { ...o, sana: 1, ay: null } });
     const r = await ctx.add({ tur: 'so', q: 'Kim aybdor?', o: o.gum });
     if (!r.n) return;
-    await ctx.dgs({ ...D, o: { ...o, ov: r.n - 1 } });
+    await ctx.dgs({ ...D, o: { ...o, ov: r.n - 1, ay: null } });
     await ctx.pick(r.n - 1);
   };
+  // ovozdan qaytilganda natija taxtada qoladi
+  if (s.ph === 'dg' && o.ov != null && !o.ay) queueMicrotask(() => ctx.tarqat(o.ov).then(r => r.dd?.o && ctx.dgs({ ...D, o: { ...o, ay: r.dd.o } })));
+  const eng = o.ay ? Math.max(...o.ay) : 0;
   return h(
     'div.dg-ikki',
     h(
@@ -649,8 +739,13 @@ function tergovOyin(s, ctx, o) {
     h(
       'div.dg-ong',
       h('div.dg-hisob', ikon('qidiruv', { o: 22 }), h('b', ochiq + ' / ' + o.c.length)),
-      h('textarea.kiritma', { rows: 3, 'aria-label': 'Gumondorlar', onchange: e => ctx.dgs({ ...D, o: { ...o, gum: e.target.value.split('\n').map(x => x.trim()).filter(Boolean).slice(0, 4) } }) }, o.gum.join('\n')),
-      h('button.dg-katta', { type: 'button', onclick: ovoz, disabled: o.gum.length < 2 }, ikon('odamlar', { o: 24 }), 'Kim aybdor?'),
+      o.sana
+        ? qolSanash(o.gum, d => ctx.dgs({ ...D, o: { ...o, sana: 0, ay: d } }))
+        : [
+            h('textarea.kiritma', { rows: 3, 'aria-label': 'Gumondorlar', onchange: e => ctx.dgs({ ...D, o: { ...o, gum: e.target.value.split('\n').map(x => x.trim()).filter(Boolean).slice(0, 4) } }) }, o.gum.join('\n')),
+            h('button.dg-katta', { type: 'button', onclick: ovoz, disabled: o.gum.length < 2 }, ikon('odamlar', { o: 24 }), 'Kim aybdor?'),
+          ],
+      o.ay ? h('ol.dg-aybdor', o.gum.map((g, j) => h('li', { class: eng && o.ay[j] === eng ? 'eng' : '' }, h('span', g), h('b', String(o.ay[j] || 0))))) : null,
     ),
   );
 }
@@ -661,7 +756,7 @@ function dalilMatn(ctx, i) {
   if (dalilKesh.has(i)) qoy(dalilKesh.get(i));
   else
     api('web.live.cfg', { token: S.token, stok: S.stok, code: ctx.kod, qq: i }).then(r => {
-      dalilKesh.set(i, r.q1);
+      if (r.q1) dalilKesh.set(i, r.q1);
       qoy(r.q1);
     });
   return el;
@@ -672,24 +767,68 @@ function arqonOyin(s, ctx, o) {
   const D = dg(s);
   const B = bosh(s);
   const pl = s.board || [];
-  const tomon = t => pl.filter(x => jamoaOf(s, x) === t).slice(0, 6);
+  const tomon = t => pl.filter(x => jamoaOf(s, x) === t).slice(0, 8);
   const p = o.p || 0;
+  const doska = s.o?.tel0 || o.rej === 'doska';
+  const jamoaNom = t => h('span.dg-arqon__j', { style: { '--j': jRang(t) } }, jNom(s, t), h('b', String(pl.filter(x => jamoaOf(s, x) === t).length)));
+  // boshlashdan oldin: rejim (telefonda yoki doskada) va vaqt
+  if (!o.te && s.ph === 'dg')
+    return h(
+      'div.dg-arqon.dg-arqon--bosh',
+      s.o?.tel0
+        ? null
+        : h(
+            'div.dg-segment',
+            [
+              ['tel', 'qr', 'Telefonda'],
+              ['doska', 'monitor', 'Doskada'],
+            ].map(([k, ik, nom]) => h('button' + ((o.rej || 'tel') === k ? '.on' : ''), { type: 'button', onclick: () => ctx.dgs({ ...D, o: { ...o, rej: k } }) }, ikon(ik, { o: 24 }), nom)),
+          ),
+      h('div.dg-segment', [3, 5, 10].map(d => h('button' + ((o.dq || 5) === d ? '.on' : ''), { type: 'button', onclick: () => ctx.dgs({ ...D, o: { ...o, dq: d } }) }, d + ' daqiqa'))),
+      h('div.dg-arqon__past', jamoaNom(0), h('span', '—'), jamoaNom(1)),
+      h('button.dg-katta', { type: 'button', disabled: !B.length, onclick: () => ctx.dgs({ ...D, o: { ...o, p: 0, s: 0, yut: 0, te: Date.now() + (o.dq || 5) * 60000, ys: Math.min(D.sn || 99, yangilari(s).length) } }) }, ikon('strelka', { o: 26 }), 'Boshlash'),
+    );
+  const tugat = () => {
+    if (s.ph !== 'dg' || o.yut || D.k || ctx.pauza() || Date.now() < o.te || arqonTugadi === o.te) return;
+    arqonTugadi = o.te;
+    arqonYakun(s, ctx, o);
+  };
+  if (!o.yut) queueMicrotask(tugat);
   return h(
     'div.dg-arqon',
     { style: { '--p': String(p) } },
-    o.yut ? [konfetti(60), h('h2.dg-arqon__yut', { style: { color: jRang(o.yut - 1) } }, ikon('kubok', { o: 44 }), jNom(s, o.yut - 1))] : null,
+    o.yut === 3
+      ? h('h2.dg-arqon__yut', 'Durang')
+      : o.yut
+        ? [konfetti(60), h('h2.dg-arqon__yut', { style: { color: jRang(o.yut - 1) } }, ikon('kubok', { o: 44 }), jNom(s, o.yut - 1))]
+        : h('div.dg-arqon__soat', arqonSoat(o.te, ctx, tugat)),
     h(
       'div.dg-arqon__maydon',
       h('i.dg-arqon__chiziq'),
+      h('i.dg-arqon__chiziq.dg-arqon__chiziq--l', { style: { '--j': jRang(0) } }),
+      h('i.dg-arqon__chiziq.dg-arqon__chiziq--r', { style: { '--j': jRang(1) } }),
       h('div.dg-arqon__ip', h('div.dg-arqon__l', tomon(0).map(x => avatar(x.n))), h('i.dg-arqon__bayroq'), h('div.dg-arqon__r', tomon(1).map(x => avatar(x.n)))),
     ),
     h(
       'div.dg-arqon__past',
-      h('span', { style: { color: jRang(0) } }, jNom(s, 0)),
-      o.yut ? h('button.dg-katta', { type: 'button', onclick: () => ctx.dgs({ ...D, o: { p: 0 } }) }, ikon('yangila', { o: 24 }), 'Qaytadan') : h('button.dg-katta', { type: 'button', disabled: !B.length, onclick: () => savolBer(s, ctx, B[0], { pts: 300 }) }, ikon('strelka', { o: 26 }), 'Tort!'),
-      h('span', { style: { color: jRang(1) } }, jNom(s, 1)),
+      jamoaNom(0),
+      o.yut ? h('button.dg-katta', { type: 'button', onclick: () => ctx.dgs({ ...D, o: { ...boshlang('arqon', s), rej: o.rej, dq: o.dq } }) }, ikon('yangila', { o: 24 }), 'Qaytadan') : h('button.dg-katta', { type: 'button', disabled: !B.length, onclick: () => savolBer(s, ctx, B[0], { pts: 300, ...(doska ? { og: 1, nav: o.nav || 0 } : {}) }) }, ikon('strelka', { o: 26 }), 'Tort!'),
+      jamoaNom(1),
     ),
   );
+}
+
+function arqonSoat(te, ctx, tugat) {
+  const el = h('strong');
+  const yoz = () => {
+    const q = Math.max(0, Math.ceil((te - Date.now()) / 1000));
+    el.textContent = Math.floor(q / 60) + ':' + String(q % 60).padStart(2, '0');
+    el.classList.toggle('oz', q <= 10);
+    if (!q) tugat();
+  };
+  yoz();
+  const t = setInterval(() => (!el.isConnected ? clearInterval(t) : ctx.pauza() || yoz()), 500);
+  return el;
 }
 
 /* B12: Qaynoq bomba — og'zaki savol; to'g'ri javob bergan bombani keyingisiga uzatadi; portlasa −200 */
@@ -698,23 +837,24 @@ function bombaOyin(s, ctx, o) {
   const pl = (s.board || []).map(x => x.n);
   const boshla = () => {
     const B = bosh(s);
-    ctx.dgs({ ...D, o: { h: tasodif(pl), end: Date.now() + (20 + Math.random() * 40) * 1000, q: B.length ? tasodif(B) : null, bum: 0 } });
+    ctx.dgs({ ...D, o: { h: tasodif(navbat(s)), end: Date.now() + (20 + Math.random() * 40) * 1000, q: B.length ? tasodif(B) : null, bum: 0 } });
   };
   const uzat = async ok => {
     if (ok) await ctx.ball({ n: o.h, d: 100 });
     const B = bosh(s).filter(i => i !== o.q);
-    ctx.dgs({ ...D, ou: [...(D.ou || []), o.q], o: { ...o, h: ok ? tasodif(pl.filter(n => n !== o.h)) || o.h : o.h, q: B.length ? tasodif(B) : null } });
+    ctx.dgs({ ...D, ou: [...(D.ou || []), o.q].slice(-80), o: { ...o, h: ok ? tasodif(pl.filter(n => n !== o.h)) || o.h : o.h, q: B.length ? tasodif(B) : null } });
   };
   const el = h(
     'div.dg-bomba' + (o.bum ? '.bum' : ''),
     o.h ? h('div.dg-bomba__kim', avatar(o.h), h('strong', o.h)) : null,
     h('div.dg-bomba__b', h('i.dg-bomba__pilik'), ikon('olov', { o: 64 })),
-    o.h && !o.bum && o.q != null ? h('div.dg-bomba__q', savolKarta(ctx, o.q), h('div.dg-tanlov', h('button.dg-katta.dg-ok', { type: 'button', onclick: () => uzat(1) }, '✓'), h('button.dg-katta.dg-no', { type: 'button', onclick: () => uzat(0) }, '✗'))) : null,
+    o.h && !o.bum && o.q != null ? h('div.dg-bomba__q', savolKarta(ctx, o.q, uzat, baho(uzat))) : null,
     !o.h || o.bum ? h('button.dg-katta', { type: 'button', onclick: boshla, disabled: !pl.length }, ikon('olov', { o: 26 }), o.bum ? 'Yana' : 'Boshlash') : null,
   );
   if (o.h && !o.bum) {
     const t = setInterval(() => {
       if (!el.isConnected) return clearInterval(t);
+      if (ctx.pauza()) return;
       const q = o.end - Date.now();
       el.style.setProperty('--tez', Math.max(0.15, Math.min(1, q / 30000)).toFixed(2));
       if (q <= 0) {
@@ -728,18 +868,36 @@ function bombaOyin(s, ctx, o) {
   return el;
 }
 const savolKesh = new Map();
-function savolKarta(ctx, i) {
+/** Doskadagi savol. 15.12 (Sultan): variantni talabaning o'zi bosadi — to'g'ri yoki xato avtomatik aniqlanadi (`javob(ok)`), ustoz bosmaydi.
+    Variantsiz (og'zaki) savolda `qolda` tugmalari chiqadi. */
+function savolKarta(ctx, i, javob, qolda) {
   const el = h('div.dg-ogz');
+  let tanlandi = null;
+  const bos = (q, j) => {
+    if (tanlandi != null || ctx.pauza()) return;
+    tanlandi = j;
+    const ok = j === q.c;
+    chal(ok ? 'ochil' : 'xato');
+    chiz(q, 1);
+    setTimeout(() => el.isConnected && javob(ok ? 1 : 0), 2600); // to'g'ri javob va modda o'qilsin
+  };
   const chiz = (q, ochiq) =>
     mount(
       el,
       h('p.dg-ogz__q', q.q),
-      q.o ? h('div.dg-ogz__v', q.o.map((v, j) => h('span', { class: 'o-k' + (j % 4) + (ochiq && j === q.c ? ' togri' : '') }, shakl(j), v))) : null,
-      ochiq ? null : h('button.dg-ochish', { type: 'button', onclick: () => chiz(q, 1) }, ikon('tasdiq', { o: 18 }), 'Javob'),
-      ochiq && !q.o ? h('b.dg-ogz__w', q.w || (q.v != null ? String(q.v) : '')) : null,
+      q.o ? h('div.dg-ogz__v', q.o.map((v, j) => h('button', { type: 'button', disabled: !!ochiq, class: 'o-k' + (j % 4) + (ochiq ? (j === q.c ? ' togri' : j === tanlandi ? ' xato' : ' xira') : ''), onclick: () => bos(q, j) }, shakl(j), v))) : null,
+      q.o ? null : qolda,
+      ochiq || q.o || (!q.e && !q.e && !q.w && q.v == null) ? null : h('button.dg-ochish', { type: 'button', onclick: () => chiz(q, 1) }, ikon('tasdiq', { o: 18 }), 'Javob'),
+      ochiq && !q.o && (q.w || q.v != null) ? h('b.dg-ogz__w', q.w || String(q.v)) : null,
+      ochiq && q.e ? h('p.dg-ogz__e', q.e) : null,
     );
-  const ol = r => (savolKesh.set(i, r.q1), r.q1 && chiz(r.q1, 0));
-  savolKesh.has(i) ? chiz(savolKesh.get(i), 0) : api('web.live.cfg', { token: S.token, stok: S.stok, code: ctx.kod, qq: i }).then(ol);
+  // sekin internet: savol kelmasa 2 soniyadan keyin qayta so'raladi
+  const ol = async () => {
+    const r = await api('web.live.cfg', { token: S.token, stok: S.stok, code: ctx.kod, qq: i });
+    if (r.q1) return savolKesh.set(i, r.q1), chiz(r.q1, 0);
+    setTimeout(() => el.isConnected && ol(), 2000);
+  };
+  savolKesh.has(i) ? chiz(savolKesh.get(i), 0) : ol();
   return el;
 }
 
@@ -766,7 +924,7 @@ function konvertOyin(s, ctx, o) {
   const D = dg(s);
   const kv = D.kv;
   const ochish = async () => {
-    const r = await ctx.tarqat(kv.i);
+    const r = kv.y ? { dd: { o: kv.y } } : await ctx.tarqat(kv.i);
     chal('muhr');
     ctx.dgs({ ...D, kv: { ...kv, d: r.dd?.o || [] } });
   };
@@ -779,6 +937,7 @@ function konvertOyin(s, ctx, o) {
           const q = e.target.q.value.trim();
           const var_ = e.target.v.value.split('\n').map(x => x.trim()).filter(Boolean).slice(0, 6);
           if (q.length < 3 || var_.length < 2) return;
+          if (s.o?.tel0) return ctx.dgs({ ...D, kv: { q, o: var_, sana: 1 } });
           const r = await ctx.add({ tur: 'so', q, o: var_ });
           if (!r.n) return;
           await ctx.dgs({ ...D, kv: { i: r.n - 1, q, o: var_ } });
@@ -790,6 +949,7 @@ function konvertOyin(s, ctx, o) {
       h('textarea.kiritma', { name: 'v', rows: 4 }, Array.from({ length: jamoaSoni(s) }, (_, t) => jNom(s, t)).join('\n')),
       h('button.dg-katta', { type: 'submit' }, ikon('maqola', { o: 24 }), 'Muhrlash'),
     );
+  if (kv.sana) return h('div.dg-konvert__ich', h('p.dg-bahs__fikr', kv.q), qolSanash(kv.o, d => ctx.dgs({ ...D, kv: { ...kv, sana: 0, y: d } })));
   const d = kv.d;
   const jami = (d || []).reduce((a, x) => a + x, 0) || 1;
   return h(
@@ -800,6 +960,12 @@ function konvertOyin(s, ctx, o) {
   );
 }
 
+// ikki marta tez bosilsa ball ikki marta yozilmasin
+const birMarta = f => e => {
+  for (const b of e.currentTarget.parentNode.children) b.disabled = true;
+  f();
+};
+const baho = f => h('div.dg-tanlov', h('button.dg-katta.dg-ok', { type: 'button', onclick: birMarta(() => f(1)), 'aria-label': 'To‘g‘ri' }, '✓'), h('button.dg-katta.dg-no', { type: 'button', onclick: birMarta(() => f(0)), 'aria-label': 'Noto‘g‘ri' }, '✗'));
 /* B21 + B5: og'zaki savol oynasi — doskada savol, ustoz ✓/✗ belgilaydi */
 function ogzaki(s, ctx) {
   const D = dg(s);
@@ -809,9 +975,8 @@ function ogzaki(s, ctx) {
   const yakun = async ok => {
     const pts = k.pts || 500;
     if (ok) await (kim ? ctx.ball({ n: kim, d: pts }) : t != null ? ctx.ball({ tm: t, d: pts }) : Promise.resolve());
-    chal(ok ? 'togri' : 'xato');
     // o'yin natijasi: og'zaki — butun sinf/jamoa natijasi sifatida
-    const N = { ok: ok ? [{}] : [], n: 1, tj: Array.from({ length: jamoaSoni(s) }, (_, j) => (ok && j === (t ?? 0) ? 1 : 0)), jn: Array.from({ length: jamoaSoni(s) }, () => 1), ulush: ok ? 1 : 0 };
+    const N = { ok: ok ? [{}] : [], n: 1, tj: Array.from({ length: jamoaSoni(s) }, (_, j) => (ok && j === (t ?? 0) ? 1 : 0)), jn: Array.from({ length: jamoaSoni(s) }, () => (D.g === 'arqon' ? 2 : 1)), ulush: ok ? 1 : 0 };
     halQilingan = D.g + k.ts;
     await qolla({ ...s, dgs: { ...D, k: { ...k, og: 0 } } }, ctx, N);
   };
@@ -820,8 +985,7 @@ function ogzaki(s, ctx) {
     h(
       'div.dg-oyna__ich',
       kim ? h('div.dg-bomba__kim', avatar(kim), h('strong', kim)) : t != null ? h('div.dg-jamoa.on', { style: { '--j': jRang(t) } }, h('strong', jNom(s, t))) : null,
-      savolKarta(ctx, k.i),
-      h('div.dg-tanlov', h('button.dg-katta.dg-ok', { type: 'button', onclick: () => yakun(1), 'aria-label': 'To‘g‘ri' }, '✓'), h('button.dg-katta.dg-no', { type: 'button', onclick: () => yakun(0), 'aria-label': 'Noto‘g‘ri' }, '✗')),
+      savolKarta(ctx, k.i, yakun, baho(yakun)),
     ),
   );
 }

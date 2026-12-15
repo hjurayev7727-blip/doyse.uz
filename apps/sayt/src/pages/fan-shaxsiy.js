@@ -3,7 +3,7 @@
 import { h, mount, sana } from '../core/dom.js';
 import { api } from '../core/api.js';
 import { S } from '../core/sessiya.js';
-import { blok, qator, bosh, tugma } from '../ui/komponent.js';
+import { blok, qator, bosh, tugma, skelet } from '../ui/komponent.js';
 
 export default function fanShaxsiy({ fan, bolim, mavzular = [] }) {
   if (bolim === 'notes')
@@ -14,7 +14,7 @@ export default function fanShaxsiy({ fan, bolim, mavzular = [] }) {
         ? h('div.ruyxat', ...mavzular.map((m, i) => qator({ url: '/notes/' + fan.id + '-' + m.t, nom: i + 1 + '. ' + m.nom, izoh: 'Qoidalar · 3 ta tekshiruv savoli', ikonka: 'maqola' })))
         : bosh({ ikonka: 'maqola', nom: 'Konspektlar tayyorlanmoqda', matn: 'Bu fan mavzulari qo‘shilganda konspektlar shu yerda chiqadi.' }),
     );
-  const joy = h('div.ruyxat', h('p.kichik', 'Yuklanmoqda…'));
+  const joy = h('div.ruyxat', skelet('qator', 2));
   api('web.dosye.my', { token: S.token }).then(r => {
     const L = (r.runs || []).filter(x => (x.set || '').startsWith(fan.id + '-') || x.fanN === fan.n);
     mount(

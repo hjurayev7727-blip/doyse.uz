@@ -34,10 +34,10 @@
   "k": "mc",
   "q": "Muddatli mehnat shartnomasi qancha muddatdan oshmaydigan muayyan muddatga tuzilishi mumkin?",
   "o": [
-   "Uch yildan",
-   "Besh yildan",
-   "Ikki yildan",
-   "Bir yildan"
+   "3 yildan",
+   "5 yildan",
+   "2 yildan",
+   "1 yildan"
   ],
   "c": 0,
   "e": "Mehnat shartnomasi nomuayyan muddatga yoki uch yildan ko‘p bo‘lmagan muayyan muddatga tuziladi; muddat shartlashilmagan bo‘lsa, shartnoma nomuayyan muddatga tuzilgan hisoblanadi.",
@@ -49,10 +49,10 @@
   "k": "mc",
   "q": "Tashkilot bosh buxgalteri uchun dastlabki sinov muddati ko‘pi bilan qancha bo‘lishi mumkin?",
   "o": [
-   "Olti oy",
-   "Uch oy",
-   "Bir oy",
-   "Bir yil"
+   "6 oy",
+   "3 oy",
+   "1 oy",
+   "1 yil"
   ],
   "c": 0,
   "e": "Dastlabki sinov muddati uch oydan oshmasligi kerak; tashkilot rahbarlari, ularning o‘rinbosarlari, bosh buxgalterlar va alohida bo‘linmalar rahbarlari uchun esa — olti oydan.",
@@ -64,8 +64,8 @@
   "k": "mc",
   "q": "Quyidagilardan qaysi biriga ishga qabul qilishda dastlabki sinov belgilanmaydi?",
   "o": [
-   "Olti oygacha muddatli shartnoma tuzilayotgan xodimga",
-   "Bir yillik muddatli shartnoma tuzilayotgan xodimga",
+   "6 oygacha muddatli shartnoma tuzilayotgan xodimga",
+   "1 yillik muddatli shartnoma tuzilayotgan xodimga",
    "Tashkilot rahbarining o‘rinbosari lavozimiga kiruvchiga",
    "Tajribali, avval boshqa joyda ishlagan muhandisga"
   ],
@@ -81,7 +81,7 @@
   "o": [
    "Shartnoma kuchga kirgan kundan keyingi ish kunida",
    "Shartnoma imzolangan kunning o‘zida, darhol",
-   "Buyruq chiqarilgan kundan uch kun o‘tgach",
+   "Buyruq chiqarilgan kundan 3 kun o‘tgach",
    "Ish beruvchi alohida yozma xabar qilgan kunda"
   ],
   "c": 0,
@@ -120,7 +120,7 @@
  {
   "t": "w04",
   "k": "tn",
-  "q": "Dastlabki sinov mehnat shartnomasida shartlashilmagan bo‘lsa ham, ish beruvchi buyruq bilan uch oygacha sinov belgilashi mumkin.",
+  "q": "Dastlabki sinov mehnat shartnomasida shartlashilmagan bo‘lsa ham, ish beruvchi buyruq bilan 3 oygacha sinov belgilashi mumkin.",
   "o": [
    "To‘g‘ri",
    "Noto‘g‘ri"
@@ -133,7 +133,7 @@
  {
   "t": "w04",
   "k": "kz",
-  "q": "Xodim uch oylik sinov sharti bilan ishga olindi. Ikkinchi oyda ish beruvchi uning ishini qoniqarsiz deb topdi. Ish beruvchi shartnomani qanday bekor qilishi mumkin?",
+  "q": "Xodim 3 oylik sinov sharti bilan ishga olindi. Ikkinchi oyda ish beruvchi uning ishini qoniqarsiz deb topdi. Ish beruvchi shartnomani qanday bekor qilishi mumkin?",
   "o": [
    "Kamida 3 kun oldin yozma ogohlantirib, sabablarni ko‘rsatib",
    "Kamida 2 oy oldin ogohlantirib, nafaqa to‘lagan holda",
