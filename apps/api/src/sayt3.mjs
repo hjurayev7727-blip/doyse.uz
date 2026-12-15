@@ -547,6 +547,7 @@ async function reseedPlayers(S, code, chain, R) {
       ...(p.kz ? { kz: p.kz } : {}),
       ...(p.f || p.f0 ? { f0: (p.f0 || 0) + (p.f || 0) } : {}), // oynadan chiqish soni keyingi o'yinda yo'qolmasin
       ...(p.hn ? { hn: p.hn } : {}),
+      ...(p.f || p.f0 ? { f0: (p.f0 || 0) + (p.f || 0) } : {}), // oynadan chiqish soni keyingi o'yinda yo'qolmasin
       ...(bor || p.bos
         ? {
             bos: { ...p.bos, ...(bor ? { [otgan.length]: { ok: liveOk(E, p)[0], s: (p.s || 0) - (p.b0 || 0) } } : {}) },
