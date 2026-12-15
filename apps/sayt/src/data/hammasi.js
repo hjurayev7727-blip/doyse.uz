@@ -61,7 +61,7 @@ export const KATALOG = [
   {
     nom: 'Studiya',
     L: [
-      ['Dars generatori (10 format)', '/studiya?tur=dars#st-gen', 'uchqun'],
+      ['Dars yaratish (3 qadam)', '/studiya?tur=dars#st-gen', 'uchqun'],
       ['Jonli o‘yin yaratish', '/studiya?tur=jonli', 'oyinlar'],
       ['Jonli ma’ruza', '/studiya?format=maruza#st-gen', 'kurslar'],
       ['Tayyor qoliplar', '/studiya#st-qol', 'dars'],

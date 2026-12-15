@@ -82,6 +82,7 @@ export function savolTekshir(x) {
     ...(x.t != null ? { t: vaqt(x.t) } : {}),
     ...([0, 1, 2].includes(+x.p) && x.p != null ? { p: +x.p } : {}),
     ...(x.k ? { k: matn(x.k, 40) } : {}),
+    ...(x.e ? { e: matn(x.e, 300) } : {}),
   };
   const ops = (n, m) =>
     (Array.isArray(x.o)

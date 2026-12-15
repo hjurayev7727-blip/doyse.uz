@@ -143,18 +143,23 @@ function doska(l, EF) {
     if (EF.i + 1 >= l.sg.length) yakunla(true);
     else go(EF.i + 1);
   };
+  // ustozning o'z savollari: keyingi o'yin oldingi o'yin to'xtagan savoldan davom etadi (tugasa — boshidan)
+  const ozSavollar = () => {
+    const j = l.sg.slice(0, EF.i).reduce((a, x) => a + (QA.includes(x.t) ? x.n : 0), 0) % l.qs.length;
+    return [...l.qs.slice(j), ...l.qs.slice(0, j)];
+  };
   // 15.12: har bosqich — o'z xonasi (PIN bitta), shuning uchun chapda tanlangan o'yin va doskadagi o'yin doim bir xil.
   // Savolli o'yinlar savol-javob xonasida: savol doskada va telefonda birga; juftlash, tasnif kabilar — zanjir xonasida.
   async function xonaOch() {
     const x = s();
-    if (!l.set) return ayt('Darsda mavzu tanlanmagan.');
+    if (!l.set && !(l.qs?.length && savolli(x))) return ayt('Darsda mavzu tanlanmagan.');
     if (!savolli(x)) {
       const c = await xona({ sets: [l.set], chain: [{ k: x.k, n: x.n }], teams: EF.jamoa || 0 });
       return c && doskagaOt(c);
     }
-    const gid = await quizOf(l.set);
-    if (!gid) return ayt('Bu mavzuda viktorina topilmadi.');
-    const c = await xona({ gid, title: x.name, sc: x.k || 'quiz', o: { tm: tezlik(), jam: EF.jamoa || 0, mk: 'q', mv: x.t === 'sem' ? 10 : x.n } });
+    const manba = l.qs?.length ? { qs: ozSavollar(), faqatOz: 1 } : { gid: await quizOf(l.set) };
+    if (manba.gid === '') return ayt('Bu mavzuda viktorina topilmadi.');
+    const c = await xona({ ...manba, title: x.name, sc: x.k || 'quiz', o: { tm: tezlik(), jam: EF.jamoa || 0, mk: 'q', mv: x.t === 'sem' ? 10 : x.n } });
     if (c) doskagaOt(c);
   }
   async function pult() {

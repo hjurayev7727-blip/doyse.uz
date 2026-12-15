@@ -88,6 +88,7 @@ function savol(X, q, { sek = 20, pick, kichik = false, olib = [] } = {}) {
 }
 
 /** Savol zanjiri: har savolda sahna(i, holat) yangilanadi. qadam(g, ulush) → davom etadimi. */
+/** qadam `false` qaytarsa o'yin shu yerda tugaydi (Millioner, jonlar) — hisob yurituvchi qadam hech narsa qaytarmasin. */
 function zanjir(X, n, { sahna, sek = 20, qadam, yakun, kechikish = 1000, kichik = false }) {
   const qs = X.take('q', n);
   let i = 0;
@@ -221,7 +222,7 @@ export const MEX = {
     zanjir(X, n, {
       sek: SEKIN,
       sahna: (i, N) => [h('div.o-sahna.o-sahna--qator', chip('Savol ', i + 1, ' / ', N), chip("To'g'ri: ", ok)), yolda('bal', SEKIN * 1000)],
-      qadam: g => g && ok++,
+      qadam: g => void (g && ok++),
     });
   },
   // Samolyot: bulutga savol vaqti tugaganda yetadi
@@ -230,7 +231,7 @@ export const MEX = {
     zanjir(X, n, {
       sek: SEKIN,
       sahna: (i, N) => [h('div.o-sahna.o-sahna--qator', chip('Bulut ', i + 1, ' / ', N), chip('Tegdi: ', ok)), yolda('plane', SEKIN * 1000)],
-      qadam: g => g && ok++,
+      qadam: g => void (g && ok++),
     });
   },
   // Labirint: har to'g'ri javob — bir qadam oldinga, xato — quvg'inchi yaqinlashadi
@@ -365,7 +366,7 @@ export const MEX = {
     zanjir(X, n, {
       sek: SEKIN,
       sahna: () => [h('div.o-sahna.o-sahna--qator.o-dengiz', chip('Tutilgan: ', tutilgan.length), chip("Eng og'iri: ", tutilgan.length ? Math.max(...tutilgan).toFixed(1) + ' kg' : '—')), yolda('fish', SEKIN * 1000)],
-      qadam: (g, tez) => g && tutilgan.push(1 + tez * 9 + Math.random() * 2),
+      qadam: (g, tez) => void (g && tutilgan.push(1 + tez * 9 + Math.random() * 2)),
     });
   },
   // Sud zali: to'g'ri — Himoya foydasiga, xato — Ayblov; tarozi og'adi
@@ -394,7 +395,7 @@ export const MEX = {
     let ulandi = 0;
     zanjir(X, n, {
       sahna: () => h('div.o-sahna.o-ishyol', B.slice(0, n).map((b, k) => h('span', { class: k < ulandi ? 'ulandi' : '' }, b))),
-      qadam: g => g && ulandi++,
+      qadam: g => void (g && ulandi++),
     });
   },
   // Yashirin dalil: rasm plitkalar ostida — har savolda bitta plitka ochiladi; erta topish — ko'p ball
@@ -738,4 +739,4 @@ export const TALAB = {
   hang: ['w', 2], ord: ['o', 1], norma: ['q', 2], gold: ['q', 5], race: ['q', 8], byuro: ['q', 4], tower: ['q', 8], fish: ['q', 6], court: ['q', 6], surv: ['q', 8],
   yol: ['q', 8], dalil: ['q', 6], kodeks: ['q', 8],
 };
-export const TAYYOR = { Avto: ['quiz', 'mole', 'gold'], Klassik: ['quiz', 'juft', 'mill'], Qiziqarli: ['race', 'bal', 'fish'], Tezkor: ['quiz', 'plane', 'juft'] };
+export const TAYYOR = { Avto: ['quiz', 'race', 'mill'], Klassik: ['quiz', 'mill', 'court'], Qiziqarli: ['race', 'bal', 'fish'], Tezkor: ['quiz', 'plane', 'tower'] };

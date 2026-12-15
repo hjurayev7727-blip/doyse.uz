@@ -82,22 +82,12 @@
   gap: var(--s3);
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
-.g-ikki label,
-.g-zanjir label {
+.g-ikki label {
   display: grid;
   gap: 8px;
   font-size: 14px;
   font-weight: 600;
   color: var(--matn-2);
-}
-.g-zanjir {
-  display: grid;
-  gap: var(--s3);
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin-top: var(--s3);
-}
-.g-zanjir[hidden] {
-  display: none;
 }
 .g-izoh {
   margin: 0;
@@ -176,8 +166,7 @@
   .st-turlar {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .g-ikki,
-  .g-zanjir {
+  .g-ikki {
     grid-template-columns: 1fr;
   }
   .st-maruza {
@@ -327,68 +316,12 @@
     text-align: center;
   }
 }
-/* 12.12 H9, H13: Yangi dars — ikki yo'l */
-.g-ikki-yol { display: grid; grid-template-columns: 1fr 1.4fr; gap: 16px; align-items: start; }
-@media (max-width: 1023px) { .g-ikki-yol { grid-template-columns: 1fr; } }
-.g-yol { display: grid; gap: 12px; padding: 18px; border-radius: var(--r); background: var(--yuza); box-shadow: var(--soya); min-width: 0; }
-.g-yol .g-forma { box-shadow: none; padding: 0; background: none; }
-.g-yol__bosh { display: flex; gap: 12px; align-items: flex-start; }
-.g-yol__bosh h3 { margin: 0; font-size: 18px; }
-.g-yol__bosh p { margin: 2px 0 0; }
-.g-yol__ik { width: 44px; height: 44px; flex: none; border-radius: 14px; background: #fff1c7; color: #8a6400; display: grid; place-items: center; }
-.g-yol .g-ikki { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-@media (max-width: 599px) { .g-yol .g-ikki { grid-template-columns: 1fr; } }
 .g-bo-sh { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px; border-radius: 14px; background: var(--yuza-2); color: var(--matn-3); font-size: 14px; }
 .g-bo-sh .btn { display: inline-flex; align-items: center; gap: 6px; }
 
 /* P82 (12.12): bitta ustunli usta, katta tugmalar */
 .g-usta {
   max-width: 720px;
-}
-.g-usta__q {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 18px 0 10px;
-  font: 700 16px/1.3 var(--f-sarlavha);
-}
-.g-usta__q span {
-  width: 28px;
-  height: 28px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--sariq);
-  color: var(--ustida-sariq);
-  font-size: 14px;
-}
-.g-usta__tanlov {
-  display: grid;
-  gap: 10px;
-}
-.g-usta__k {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  min-height: 64px;
-  padding: 14px 16px;
-  border: 2px solid var(--chiziq, #eee3c8);
-  border-radius: 16px;
-  background: var(--yuza, #fff);
-  text-align: left;
-  font: inherit;
-  cursor: pointer;
-}
-.g-usta__k span:last-child {
-  display: grid;
-  gap: 2px;
-}
-.g-usta__k small {
-  color: var(--matn-3, #888);
-}
-.g-usta__k[aria-checked='true'] {
-  border-color: var(--sariq);
-  background: #fff8e1;
 }
 .g-usta .g-variant input {
   width: 22px;
@@ -398,6 +331,18 @@
   min-height: 56px;
 }
 
+/* 15.12: dars usta — asosiy yo'l 3 qadam, AI yopiq blokda */
+.g-ai {
+  margin-top: var(--s4);
+}
+.g-ai summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
 .g-dur {
   display: flex;
   gap: 8px;
@@ -454,6 +399,8 @@
   }
 }
 /* S22 (13.12): o'yin turi — rasmli karta */
+/* dars ustasi: 8 ta o'yin ikki qatorda ko'rinsin */
+.g-usta .g-format:has(.g-variant--rasm) { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
 .g-variant--rasm { flex-direction: column; gap: 8px; padding: 10px; position: relative; }
 .g-variant--rasm input { position: absolute; top: 14px; left: 14px; margin: 0; }
 .g-variant--rasm img { width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; border-radius: 10px; background: var(--yuza-2, #f3f3f3); }
