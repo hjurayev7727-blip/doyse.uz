@@ -58,6 +58,7 @@ run kirish0912.unit.mjs node --import ./test/_cfstub.mjs test/kirish0912.unit.mj
 run y8.unit.mjs node --import ./test/_cfstub.mjs test/y8.unit.mjs   # 25.11: 8 ta yangi imkoniyat
 run auksion.unit.mjs node --import ./test/_cfstub.mjs test/auksion.unit.mjs   # 29.11 (DOY-0035): coin auksioni — stavka, qaytarish, anti-snipe, yakun, poyga
 run sert.unit.mjs node --import ./test/_cfstub.mjs test/sert.unit.mjs   # 24.11 APL-0010: huquq sertifikati — import, o'yin to'plami, test va baholash
+run takror.unit.mjs node --import ./test/_cfstub.mjs test/takror.unit.mjs   # 16.12 P5: 1-3-7-14 takrorlash navbati, guruh ligasi (a'zolik)
 run sert_import.unit.mjs node --import ./test/_cfstub.mjs test/sert_import.unit.mjs   # 25.11 DOY-0025: GIPER va eski A+ banki → sert_savol (iqtibos tekshiruvi)
 # 13.11: qator oxiridagi «+» izoh ichida qolsa, keyingi qator chaqiruvga aylanadi (Ustoz sahifasi shunday yiqilgan)
 run "izohdagi +" sh -c '! grep -nE "[[:space:]]//[^\"]*[+][[:space:]]*$" ../web/dizayn/platforma-v6/*.js'

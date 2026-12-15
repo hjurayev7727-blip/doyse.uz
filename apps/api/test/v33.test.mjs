@@ -191,7 +191,7 @@ ok(
   s3i.info,
 );
 
-// 4) Xato kitobi (1-3-7)
+// 4) Xato kitobi (1-3-7-14)
 let x = await api({ a: 'xk.due', stok: sa });
 ok(x.ok && x.total === 3 && x.due === 0, 'xato kitobi: 3 ta, hali muddati kelmagan', x);
 x = await api({ a: 'xk.due', stok: sa, tt: T1 + DAY });
@@ -222,7 +222,9 @@ ok(
   x.qs.map(q => q.step),
 );
 xa = await api({ a: 'xk.ans', stok: sa, tt: T1 + 12 * DAY, res: [{ id: st2.id, ok: 1 }] });
-ok(xa.total === 2, '3 bosqichdan o‘tgan savol kitobdan chiqdi', xa);
+ok(xa.total === 3, '7 kunlikdan keyin yana 14 kun kutadi', xa);
+xa = await api({ a: 'xk.ans', stok: sa, tt: T1 + 26 * DAY, res: [{ id: st2.id, ok: 1 }] });
+ok(xa.total === 2, '4 bosqichdan o‘tgan savol kitobdan chiqdi', xa);
 
 // 5) Bugungi vazifa (+1 kun: 3 ta xato takrori kiradi)
 let dt = await api({ a: 'dt.get', stok: sa, tt: T1 + DAY });
