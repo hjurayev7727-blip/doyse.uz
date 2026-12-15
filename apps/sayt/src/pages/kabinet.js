@@ -9,7 +9,7 @@ import { fanlar } from '../core/malumot.js';
 import { temaQoy } from '../core/harakat.js';
 import { yozuv, yozuvQoy } from '../core/yozuv.js';
 import { KABINET, kabUrl } from '../ui/nav.js';
-import { sarlavha, blok, qator, kirishKerak, progress, bosh, xato, tugma, chiplar, xabarnoma } from '../ui/komponent.js';
+import { sarlavha, blok, qator, kirishKerak, progress, bosh, xato, tugma, chiplar, xabarnoma, qadamlar } from '../ui/komponent.js';
 import { harflar, tangaBelgi } from '../ui/qobiq.js';
 import { ikon } from '../ui/ikon.js';
 import { QURUVCHI } from './shaxsiy.js';
@@ -25,7 +25,7 @@ export default async function kabinet({ p = {}, query }) {
   const b = KABINET.find(k => k.id === (p.bolim || '')) || KABINET[0];
   const nom = b.id ? b.nom : 'Profil';
   const yol = [{ nom: 'Bosh', url: '/' }, ...(b.id ? [{ nom: 'Profil', url: '/kabinet' }] : [])];
-  if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), kirishKerak('Profil')) };
+  if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), kirishKerak('Profil'), qadamlar("Profilda nima bor", [{ rasm: '/rasm/mashq/diagnostika.webp', nom: "Natijalaringiz", izoh: "Qaysi mavzu kuchli, qaysi biri bo'sh" }, { rasm: '/rasm/mashq/aqlli.webp', nom: "Xatolar ustida ishlash", izoh: "Xato savollar alohida jamlanadi" }, { rasm: '/rasm/oyin/gold.webp', nom: "Coin va nishonlar", izoh: "Seriya, reyting va yutuqlar" }])) };
   let ichi;
   try {
     ichi = await (QISM[b.id] || QISM[''])(query);

@@ -1668,3 +1668,24 @@ dialog.kod-oyna::backdrop { background: rgba(16, 24, 40, 0.45); }
     animation: none;
   }
 }
+
+/* Q18: maskot bilan kirish va bo'sh holat */
+.kirish-kerak__rasm { flex: none; width: 72px; height: 72px; margin: -12px 0 -12px -6px; filter: drop-shadow(0 6px 10px rgba(180,120,0,.25)); animation: maskot-qol 2.6s ease-in-out infinite; transform-origin: 50% 90%; }
+.bosh-holat__rasm { width: 88px; height: 88px; margin: 0 auto 4px; display: block; filter: drop-shadow(0 8px 12px rgba(180,120,0,.22)); animation: maskot-qol 2.6s ease-in-out infinite; transform-origin: 50% 90%; }
+@keyframes maskot-qol { 0%,100% { transform: translateY(0) rotate(0) } 30% { transform: translateY(-4px) rotate(-4deg) } 60% { transform: translateY(0) rotate(3deg) } }
+@media (prefers-reduced-motion: reduce) { .kirish-kerak__rasm, .bosh-holat__rasm { animation: none } }
+
+/* Q14: "Qanday ishlaydi" 3 qadam */
+.uch-qadam { margin-top: var(--s5, 24px); display: grid; gap: 16px; }
+.uch-qadam__r { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.qadam { background: var(--yuza); border: 1px solid var(--chiziq); border-radius: 16px; overflow: hidden; box-shadow: var(--soya); padding-bottom: 14px; transition: transform .18s ease, box-shadow .18s ease; animation: qadam-kir .45s ease-out both; }
+.qadam:nth-child(2) { animation-delay: .08s } .qadam:nth-child(3) { animation-delay: .16s }
+.qadam:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(0,0,0,.10); }
+.qadam__rasm { position: relative; aspect-ratio: 16/9; background: var(--sariq-och); }
+.qadam__rasm img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.qadam__n { position: absolute; left: 12px; top: 12px; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--sariq); color: var(--ustida-sariq, #1a1a1a); font-weight: 800; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
+.qadam strong { display: block; padding: 12px 16px 2px; font-size: 16px; }
+.qadam p { padding: 0 16px; margin: 0; font-size: 14px; color: var(--matn-2); }
+@keyframes qadam-kir { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
+@media (max-width: 719px) { .uch-qadam__r { grid-template-columns: 1fr; } .qadam { display: grid; grid-template-columns: 120px 1fr; align-items: center; padding: 0; } .qadam__rasm { aspect-ratio: 4/3; grid-row: span 2; } .qadam strong { padding: 10px 12px 0; } .qadam p { padding: 0 12px 10px; } }
+@media (prefers-reduced-motion: reduce) { .qadam { animation: none; transition: none } }

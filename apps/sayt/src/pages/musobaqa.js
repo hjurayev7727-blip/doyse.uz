@@ -5,7 +5,7 @@ import { h, mount, sana } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
-import { sarlavha, kirishKerak, bosh, tugma, blok } from '../ui/komponent.js';
+import { sarlavha, kirishKerak, bosh, tugma, blok, qadamlar } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
@@ -20,7 +20,7 @@ const vaqt = ms => {
 
 export default async function musobaqa() {
   const nom = 'Yakshanba chempionati: fanlar'; // P80 (12.12): bitta «Yakshanba chempionati»
-  if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), kirishKerak(nom)) };
+  if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), kirishKerak(nom), qadamlar("Qanday qatnashiladi", [{ rasm: '/rasm/mashq/imtihon.webp', nom: "Musobaqaga yoziling", izoh: "Bir tugma bilan" }, { rasm: '/rasm/oyin/quiz.webp', nom: "Savollarga javob bering", izoh: "Tez va to'g'ri javob ko'proq ball" }, { rasm: '/rasm/oyin/tower.webp', nom: "Reytingda ko'tariling", izoh: "Eng yaxshilarga coin va nishon" }])) };
   const r = await api('contest.get', { stok: S.stok });
   if (r.err) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), bosh({ ikonka: 'kubok', nom: 'Musobaqa ochilmadi', matn: xatoMatni(r.err) })) };
   const title = r.title || nom;

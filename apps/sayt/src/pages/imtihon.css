@@ -1575,3 +1575,10 @@ i.imt-n {
   line-height: 1.4;
   margin-bottom: 20px;
 }
+
+/* Q14 (15.12): katta duel kartalarida rasm */
+.duel-katta { position: relative; overflow: hidden; min-height: 170px; padding-right: 46%; transition: transform .18s ease, box-shadow .18s ease; }
+.duel-katta__rasm { position: absolute; right: 0; top: 0; width: 44%; height: 100%; object-fit: cover; -webkit-mask-image: linear-gradient(90deg, transparent, #000 28%); mask-image: linear-gradient(90deg, transparent, #000 28%); }
+.duel-katta:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(0,0,0,.12); }
+.duel-katta:active { transform: scale(.98); }
+@media (max-width: 559px) { .duel-ikki { grid-template-columns: 1fr; } .duel-katta { min-height: 130px; } }

@@ -6,7 +6,7 @@ import { h, mount, sana, son } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
-import { sarlavha, kirishKerak, bosh, tugma, blok, qator } from '../ui/komponent.js';
+import { sarlavha, kirishKerak, bosh, tugma, blok, qator, qadamlar } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { duelChaqir } from '../ui/odamtanla.js';
 
@@ -24,8 +24,15 @@ const XATO = {
 const xm = e => XATO[e] || xatoMatni(e);
 const HOLAT = { wait: 'Raqib kutilmoqda', run: 'O‘ynalmoqda', end: 'Tugagan', cancel: 'Bekor qilingan' };
 
+const QADAM = () =>
+  qadamlar('Qanday o‘ynaladi', [
+    { rasm: '/rasm/oyin/race.webp', nom: 'Raqib toping', izoh: 'Tasodifiy yoki do‘stingizni chaqiring' },
+    { rasm: '/rasm/oyin/quiz.webp', nom: '10 savolga javob bering', izoh: 'Kim tez va to‘g‘ri topsa, oldinda' },
+    { rasm: '/rasm/oyin/gold.webp', nom: 'Coin va reyting', izoh: 'G‘alaba uchun coin, reytingda yuqoriga' },
+  ]);
+
 export default async function duel({ p }) {
-  if (!kirganmi()) return { title: 'Duel', node: h('div.sahifa', sarlavha({ yol: YOL, nom: 'Duel' }), kirishKerak('Duel')) };
+  if (!kirganmi()) return { title: 'Duel', node: h('div.sahifa', sarlavha({ yol: YOL, nom: 'Duel', izoh: '10 savol, kim ko‘p va tez topadi' }), kirishKerak('Duel'), QADAM()) };
   if (p.id) return { title: 'Duel', node: await jonli(p.id) };
   const mine = await api('duel.mine', { stok: S.stok });
   // Q12 (12.12): faqat 2 ta katta tugma. Q13: kutilayotganlar alohida guruh, 24 soatdan eskisi ko'rsatilmaydi.
@@ -33,7 +40,7 @@ export default async function duel({ p }) {
   const L = mine.list || [];
   const kutish = L.filter(d => (d.st === 'wait' || d.st === 'run') && Date.now() - d.ts < KUN);
   const tugagan = L.filter(d => d.st === 'end').slice(0, 10);
-  const katta = (nom, izoh, ik, opts) => h(opts.href ? 'a.duel-katta' : 'button.duel-katta', { type: opts.href ? undefined : 'button', ...opts }, h('span.duel-katta__ik', ikon(ik, { o: 28 })), h('strong', nom), h('small', izoh));
+  const katta = (nom, izoh, ik, { rasm, ...opts }) => h(opts.href ? 'a.duel-katta' : 'button.duel-katta', { type: opts.href ? undefined : 'button', ...opts }, h('img.duel-katta__rasm', { src: rasm, alt: '', loading: 'lazy' }), h('span.duel-katta__ik', ikon(ik, { o: 28 })), h('strong', nom), h('small', izoh));
   return {
     title: 'Duel',
     node: h(
@@ -41,10 +48,11 @@ export default async function duel({ p }) {
       sarlavha({ yol: YOL, nom: 'Duel', izoh: '10 savol, kim ko‘p va tez topadi' }),
       h(
         'section.duel-ikki',
-        katta('Tasodifiy raqib', 'Bepul, hoziroq', 'olov', { href: '/mashq/duel' }),
-        katta('Do‘stni chaqirish', S.premium ? 'Ismini tanlang' : 'Premium', 'odamlar', { onclick: () => duelChaqir() }),
+        katta('Tasodifiy raqib', 'Bepul, hoziroq', 'olov', { href: '/mashq/duel', rasm: '/rasm/oyin/race.webp' }),
+        katta('Do‘stni chaqirish', S.premium ? 'Ismini tanlang' : 'Premium', 'odamlar', { onclick: () => duelChaqir(), rasm: '/rasm/muqova/b-duel.webp' }),
       ),
       kutish.length ? blok('Kutilmoqda', {}, h('div.ruyxat', ...kutish.map(d => qator({ url: '/duel/' + d.id, nom: d.vs || 'Raqib kutilmoqda', izoh: HOLAT[d.st], vaqt: sana(d.ts), ikonka: 'soat' })))) : null,
+      !L.length ? QADAM() : null,
       tugagan.length ? blok('Oxirgi duellar', {}, h('div.ruyxat', ...tugagan.map(d => qator({ url: '/duel/' + d.id, nom: d.vs ? 'Raqib: ' + d.vs : 'Duel', izoh: HOLAT[d.st], vaqt: sana(d.ts), ikonka: 'kubok' })))) : null,
     ),
   };

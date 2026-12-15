@@ -21,6 +21,8 @@ const BANNER = {
   '/duel': ['/rasm/muqova/b-duel.webp', '10 savol: kim ko‘p va tez topadi'],
   '/oyinlar': ['/rasm/oyin/quiz.webp', "Har mavzuni o'yin orqali takrorlang"],
   '/kazus': ['/rasm/mashq/kazus.webp', 'Real holat va aniq qoida: fakt, masala, yechim'],
+  '/coin': ['/rasm/oyin/gold.webp', "Har to'g'ri javob uchun coin, Shopda sovg'alar"],
+  '/musobaqa': ['/rasm/oyin/race.webp', 'Haftalik musobaqa: eng yaxshilar reytingi'],
   '/kurslar': ['/rasm/muqova/k-kelajak-yuristi.webp', 'Yuristlar uchun amaliy kurslar va video darslar'],
 };
 export function sarlavha({ yol = [], nom, izoh, amal } = {}) {
@@ -124,7 +126,8 @@ export function skelet(tur = 'qator', n = 3) {
 
 /** Bo'sh holat. */
 export function bosh({ ikonka = 'yana', nom, matn, amal }) {
-  return h('div.bosh-holat', h('span.bosh-holat__ikon', ikon(ikonka, { o: 28 })), h('h3.h3', nom), matn && h('p', matn), amal);
+  // Q18: bo'sh holat = maskot rasmi + 1 qator + tugma
+  return h('div.bosh-holat', h('img.bosh-holat__rasm', { src: '/rasm/kampus/doysecha.webp', alt: '', width: 88, height: 88, loading: 'lazy', 'data-ikon': ikonka }), h('h3.h3', nom), matn && h('p', matn), amal);
 }
 
 /** Xato holati — qayta urinish tugmasi bilan. */
@@ -143,7 +146,7 @@ export function xato(err, qayta) {
 export function kirishKerak(nima = 'Bu sahifadan foydalanish') {
   return h(
     'div.kirish-kerak',
-    h('span.kirish-kerak__ikon', ikon('qulf', { o: 22 })),
+    h('img.kirish-kerak__rasm', { src: '/rasm/kampus/doysecha.webp', alt: '', width: 72, height: 72 }),
     h('div', h('strong', nima + ' uchun hisobingizga kiring'), h('p', 'Telegram yoki Google orqali, parolsiz — 10 soniya.')),
     tugma('Kirish', { href: '/kirish?qayt=' + encodeURIComponent(location.pathname) }),
   );
@@ -300,4 +303,9 @@ export function bolimBosh({ nom, izoh, rasm = '/rasm/kampus/bosh.webp', qidiruv 
     // K9/K12: bo'lim boshida ko'pi bilan 4 ta rasmli karta (telefonda 2×2); qolganlari pastdagi ro'yxatda bor
     kartalar && kartalar.length > 0 && rasmKartalar(kartalar.slice(0, 4), { nom: nom + ': tezkor kirish' }),
   );
+}
+
+/** Q14: "Qanday ishlaydi" — 3 ta rasmli qadam. */
+export function qadamlar(nom, items) {
+  return h('section.uch-qadam', h('h2.h2', nom), h('ol.uch-qadam__r', ...items.map((q, i) => h('li.qadam', h('div.qadam__rasm', h('img', { src: q.rasm, alt: '', loading: 'lazy', width: 320, height: 180 }), h('span.qadam__n', String(i + 1))), h('strong', q.nom), h('p', q.izoh)))));
 }
