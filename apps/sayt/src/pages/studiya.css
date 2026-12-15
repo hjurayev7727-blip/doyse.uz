@@ -355,6 +355,7 @@
 
 /* S24/S25 (12.12): Ishlarim — bitta ro'yxat */
 .ish-bosh {
+  flex-wrap: wrap; /* 375 px: «Yangi» tugmasi ekrandan chiqmasin */
   display: flex;
   justify-content: space-between;
   align-items: center;

@@ -1,0 +1,47 @@
+name: seminar-30
+# 16.12 (Sultan): doska + 30 telefon to'liq seminar sinovi. Hech narsa chiqarmaydi; seminar-* branchga push yoki qo'lda yurgiziladi.
+on:
+  push:
+    branches: ['seminar-*', 'studiya-*']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  seminar:
+    runs-on: ubuntu-24.04   # Playwright 1.56 ubuntu 26.04 da brauzer o'rnata olmaydi
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { nom: '30-telefon-1080p', n: 30, ek: 1920x1080, net: 0, doskada: '', sinov: '' }
+          - { nom: 'sekin-internet-720p', n: 12, ek: 1280x720, net: 900, doskada: '', sinov: '' }
+          - { nom: 'arqon-doskada', n: 6, ek: 1280x720, net: 0, doskada: '1', sinov: '' }
+          - { nom: 'repetitsiya', n: 3, ek: 1920x1080, net: 0, doskada: '', sinov: '1' }
+    name: ${{ matrix.nom }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx turbo run build --filter=@doyse/sayt
+      - run: npx playwright install --with-deps --only-shell chromium
+      - name: Seminar sinovi
+        working-directory: apps/api
+        env:
+          AI: '1'
+          N: ${{ matrix.n }}
+          EK: ${{ matrix.ek }}
+          NET: ${{ matrix.net }}
+          DOSKADA: ${{ matrix.doskada }}
+          SINOV: ${{ matrix.sinov }}
+          CHIQ: ${{ github.workspace }}/seminar-natija
+        run: node --no-warnings --import ./test/_cfstub.mjs ../sayt/test/seminar/sem.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seminar-${{ matrix.nom }}
+          path: seminar-natija
+          retention-days: 7
