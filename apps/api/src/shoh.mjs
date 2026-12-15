@@ -18,7 +18,10 @@ export const fresh = () => ({ pu: { ff: 1, x2: 0, sh: 0 }, st: 0 }); // boshlang
 
 // Berilgan savollar (indeks): doska o'yini va savol taxtasida — faqat tanlanganlari (used), boshqa xonada — boshidan R.i gacha
 export const berilgan = R =>
-  (R.used ? [...new Set(R.used)] : Array.from({ length: R.i + 1 }, (_, i) => i)).filter(
+  (R.used
+    ? [...new Set(R.used)]
+    : Array.from({ length: R.o?.rj === 'self' ? R.qs.length : R.i + 1 }, (_, i) => i)
+  ).filter(
     i => R.qs[i] && R.qs[i].tur !== 'og' && !(R.skip || []).includes(i), // og'zaki va ustoz o'tkazib yuborgan savol hisobga kirmaydi
   );
 // Yakuniy natija: [to'g'ri, jami, xato qilingan savollar]; so'rovnoma va so'z buluti hisobga kirmaydi

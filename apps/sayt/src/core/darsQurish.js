@@ -22,19 +22,19 @@ export const TURLAR = {
   yoqlama: ["Yo'qlama", 'daqiqa', 1, 15],
   doska: ["Doska o'yini", 'savol', 1, 30],
 };
-/** Doska o'yinlari (doska-oyinlar.js DOSKA_OYIN) — dars bosqichi sifatida. */
+/** Doska o'yinlari (doska-oyinlar.js DOSKA_OYIN) — dars bosqichi sifatida: [kalit, nom, rasm]. */
 export const DOSKA_NOM = [
-  ['omad', 'Omad g‘ildiragi'],
-  ['gildirak', 'Savol g‘ildiragi'],
-  ['katak', '12 katak'],
-  ['quti', 'Sirli quti'],
-  ['bahs', 'Bahs'],
-  ['millioner', 'Millioner'],
-  ['tergov', 'Tergov'],
-  ['arqon', 'Arqon tortish'],
-  ['bomba', 'Qaynoq bomba'],
-  ['rasm', 'Rasm ochish'],
-  ['konvert', 'Muhrlangan konvert'],
+  ['omad', 'Omad g‘ildiragi', 'race'],
+  ['gildirak', 'Savol g‘ildiragi', 'quiz'],
+  ['katak', '12 katak', 'tas'],
+  ['quti', 'Sirli quti', 'gold'],
+  ['bahs', 'Bahs', 'court'],
+  ['millioner', 'Millioner', 'mill'],
+  ['tergov', 'Tergov', 'dalil'],
+  ['arqon', 'Arqon tortish', 'tower'],
+  ['bomba', 'Qaynoq bomba', 'mole'],
+  ['rasm', 'Rasm ochish', 'maze'],
+  ['konvert', 'Muhrlangan konvert', 'norma'],
 ];
 
 /** Savolli o'yinlar (oyin3core T3, 'q' turi): [kalit, nom, izoh]. */
@@ -70,6 +70,60 @@ export const QOLIPLAR = {
 const KORINADI = ['quiz', 'mill', 'race', 'bal', 'fish', 'plane', 'tower', 'court'];
 export const sinovda = k => !KORINADI.includes(k);
 export const oyinTanlovi = () => [...OYINLAR].sort((a, b) => sinovda(a[0]) - sinovda(b[0]));
+/* ---------- 16.12: to'plamning o'yini bitta kalitda — to'plam qatori, «Yaratish» yo'li va server (toplam.mjs OY_RE) bir xil o'qiydi ----------
+   sc:<sahna> birga · dg[:<o'yin>] dars doskasi · self o'z tezligida · tx savol taxtasi · zn:<to'plam> o'yinlar zanjiri */
+export const oyOch = oy => {
+  const [a, k = ''] = String(oy || 'sc:quiz').split(':');
+  return a === 'dg' ? { rj: 'dg', g: k } : a === 'zn' ? { rj: 'zanjir', zanjir: k } : a === 'sc' ? { rj: 'oddiy', sc: k } : { rj: a };
+};
+export const oyYoz = st => (st.rj === 'dg' ? 'dg' + (st.g ? ':' + st.g : '') : st.rj === 'zanjir' ? 'zn:' + st.zanjir : st.rj === 'oddiy' ? 'sc:' + st.sc : st.rj);
+export const oyNomi = oy => {
+  const o = oyOch(oy);
+  if (o.rj === 'dg') return DOSKA_NOM.find(([k]) => k === o.g)?.[1] || 'Dars doskasi';
+  return o.rj === 'self' ? 'O‘z tezligida' : o.rj === 'tx' ? 'Savol taxtasi' : o.rj === 'zanjir' ? 'O‘yinlar zanjiri' : oyinNomi(o.sc);
+};
+export const oyRasm = oy => {
+  const o = oyOch(oy);
+  return '/rasm/oyin/' + (o.rj === 'dg' ? DOSKA_NOM.find(([k]) => k === o.g)?.[2] || 'kodeks' : o.rj === 'oddiy' ? o.sc : o.rj === 'self' ? 'race' : o.rj === 'tx' ? 'tas' : 'yol') + '.webp';
+};
+const JAMOALI = ['katak', 'tergov', 'arqon'];
+/** Kartadagi 3 belgi: [ikonka, matn] — vaqt (n savolga), o'yinchilar, telefon. Doska o'yinlari «Faqat doska» rejimida telefonsiz ham o'tadi. */
+export const oyBelgi = (oy, n = 10) => {
+  const o = oyOch(oy);
+  return [
+    ['soat', '~' + Math.max(1, Math.ceil(n * 0.8)) + ' daq'],
+    ['odamlar', JAMOALI.includes(o.g) ? '2–4 jamoa' : 'Butun sinf'],
+    o.rj === 'dg' ? ['monitor', 'Telefonsiz ham'] : ['qr', 'Telefon kerak'],
+  ];
+};
+/** Shu usulda haqiqatan chiqadigan savollar (sayt3.mjs): og'zaki — faqat dars doskasida; doskada shkala, tartiblash, so'rovnoma va bulut chiqmaydi. */
+export const mosSavol = (x, rj) =>
+  rj === 'zanjir' ? false : rj === 'dg' ? ['test', 'tf', 'yoz', 'og'].includes(x.tur) : rj === 'tx' ? ['test', 'tf', 'tr'].includes(x.tur) : x.tur !== 'og';
+
+/** Savollar tekshiruvi: [{ i, ogir, matn }] — i: savol tartibi, ogir: 1 — tuzatmasdan boshlab bo'lmaydi.
+ *  shortcut: faqat shakl tekshiriladi; mazmun tekshiruvi core/savol-tekshir.js tayyor bo'lgach shu funksiya o'rniga qo'yiladi. */
+export function tekshir(qs) {
+  const M = [];
+  const q0 = s => String(s || '').replace(/\s+/g, ' ').trim().toLowerCase();
+  const kor = new Map();
+  qs.forEach((x, i) => {
+    const xato = (matn, ogir = 1) => M.push({ i, ogir, matn });
+    const q = q0(x.q);
+    if (q.length < 3) xato('Savol matni yozilmagan');
+    else if (kor.has(q)) xato(kor.get(q) + 1 + '-savol bilan bir xil', 0);
+    else kor.set(q, i);
+    const o = (x.o || []).map(q0).filter(Boolean);
+    if (x.tur === 'test' && o.length < 2) xato('Kamida 2 ta variant kerak');
+    else if (x.tur === 'test' && !(x.c >= 0 && x.c < o.length)) xato('To‘g‘ri javob belgilanmagan');
+    else if (x.tur === 'tr' && o.length < 3) xato('Kamida 3 ta qadam kerak');
+    else if (x.tur === 'so' && o.length < 2) xato('Kamida 2 ta variant kerak');
+    if (['test', 'so', 'tr'].includes(x.tur) && new Set(o).size < o.length) xato('Bir xil variantlar bor');
+    if (x.tur === 'yoz' && !q0(x.w)) xato('To‘g‘ri javob yozilmagan');
+    if (x.tur === 'sl' && !(x.mn < x.mx && x.v >= x.mn && x.v <= x.mx)) xato('Shkala oralig‘i va javob mos emas');
+  });
+  return M;
+}
+
 /** Qolipdagi o'yinlar o'rniga ustoz tanlagan o'yinlar (tartibi saqlanadi; qolipda o'yin bo'lmasa — birinchi bosqichdan keyin). */
 function oyinQoy(L, K) {
   const joy = L.findIndex(s => s.t === 'zanjir');
