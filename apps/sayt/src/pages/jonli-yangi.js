@@ -298,7 +298,6 @@ export default async function jonliYangi() {
 
   hammasi();
   chizM();
-  chizOz();
   mount(
     ildiz,
     sarlavha({ yol: YOL, nom }),
