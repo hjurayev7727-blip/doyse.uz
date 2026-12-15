@@ -134,7 +134,7 @@ function kunlikYol({ kun, zaif }) {
     h(
       'div.sert-yol__q.sert-yol__q--maskot',
       // Q17 (15.12): maskot + seriya olovi
-      h('img.sert-yol__maskot', { src: '/rasm/kampus/doysecha.webp', alt: '', width: 64, height: 64 }),
+      h('img.sert-yol__maskot', { src: '/rasm/maskot.webp', alt: '', width: 64, height: 64 }),
       h('span.sert-olov', { class: seriya > 0 ? 'sert-olov--yonik' : '', title: 'Seriya: ' + seriya + ' kun', 'aria-label': 'Seriya: ' + seriya + ' kun' }, h('span.sert-olov__alanga', '🔥'), h('strong', son(seriya))),
       // M8 (Sultan 13.12: «bo'sh joyni olib tashlash») — sarlavha yo'q, karta matn va tugmadan boshlanadi
       h('p.sert-yol__qadam', bugunTayyor ? 'Ertaga yangi savollar.' : zaif ? `Kunlik test, keyin «${zaif.nom}»` : 'Kunlik testni ishlang'),
