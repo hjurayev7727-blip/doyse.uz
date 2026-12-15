@@ -110,13 +110,13 @@
 }
 .jl-kirish__matn small {
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.02em;
   opacity: 0.6;
 }
 .jl-kirish__matn strong {
   font-size: 36px;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 0.04em;
   font-variant-numeric: tabular-nums;
 }
@@ -251,7 +251,7 @@
   border-radius: 99px;
   background: color-mix(in srgb, #fff 88%, transparent);
   color: #1d1a14;
-  font: 800 36px / 1 var(--f-sarlavha);
+  font: 700 36px / 1 var(--f-sarlavha);
 }
 .ds-lobby__rejim {
   position: absolute;
@@ -356,7 +356,7 @@
   border-radius: 10px;
   background: var(--dt-urg, #f5b400);
   color: #1d1a14;
-  font: 800 28px / 1 var(--f-sarlavha);
+  font: 700 28px / 1 var(--f-sarlavha);
 }
 .ds-sl__chet {
   display: flex;
@@ -391,7 +391,7 @@
   display: flex;
   gap: 16px;
   justify-content: center;
-  font: 800 32px / 1 var(--f-sarlavha);
+  font: 700 32px / 1 var(--f-sarlavha);
 }
 .ds-nat span {
   padding: 8px 20px;
@@ -423,7 +423,7 @@
   border-radius: 12px;
   background: var(--dt-yuza, #fff);
   border-bottom: 5px solid var(--dt-urg, #f5b400);
-  font: 800 clamp(26px, 3vw, 48px) / 1 var(--f-sarlavha);
+  font: 700 clamp(26px, 3vw, 48px) / 1 var(--f-sarlavha);
   animation: ds-jav-kir 0.4s both;
   animation-delay: calc(var(--d) * 60ms);
 }
@@ -438,7 +438,7 @@
   padding: 2px 12px;
   border-radius: 12px;
   color: #fff;
-  font-weight: 800;
+  font-weight: 700;
   white-space: nowrap;
   transform: rotate(var(--r));
   animation: ds-sozbulut-kir 0.6s cubic-bezier(0.3, 1.5, 0.5, 1) both;
@@ -513,14 +513,14 @@
   border-radius: 14px;
   color: #fff;
   text-align: center;
-  font: 800 clamp(14px, 1.3vw, 20px) / 1.2 var(--f-sarlavha);
+  font: 700 clamp(14px, 1.3vw, 20px) / 1.2 var(--f-sarlavha);
 }
 .ds-taxta__k {
   border: 0;
   border-radius: 14px;
   background: var(--dt-yuza, #fff);
   color: var(--dt-urg, #d99a00);
-  font: 900 clamp(28px, 3.4vw, 56px) / 1 var(--f-sarlavha);
+  font: 700 clamp(28px, 3.4vw, 56px) / 1 var(--f-sarlavha);
   cursor: pointer;
   min-height: 80px;
   box-shadow: 0 6px 0 color-mix(in srgb, var(--dt-matn, #000) 15%, transparent);
@@ -668,7 +668,7 @@
   width: 32px;
   flex: none;
   text-align: center;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 11px;
 }
 .dz-q {
@@ -739,7 +739,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  font: 800 clamp(24px, 2.4vw, 38px) / 1 var(--f-sarlavha);
+  font: 700 clamp(24px, 2.4vw, 38px) / 1 var(--f-sarlavha);
 }
 .dg-nom svg {
   color: var(--r);
@@ -773,7 +773,7 @@
   color: #fff;
 }
 .dg-jamoa strong {
-  font: 800 26px / 1 var(--f-sarlavha);
+  font: 700 26px / 1 var(--f-sarlavha);
   font-variant-numeric: tabular-nums;
 }
 .dg-jamoa.on {
@@ -794,7 +794,7 @@
   border-radius: 10px;
   background: var(--j);
   color: #fff;
-  font-weight: 800;
+  font-weight: 700;
   text-align: center;
 }
 /* markaz */
@@ -857,7 +857,7 @@
 }
 .dg-oyin__asosiy b {
   position: relative;
-  font: 800 clamp(18px, 1.6vw, 24px) / 1.1 var(--f-sarlavha);
+  font: 700 clamp(18px, 1.6vw, 24px) / 1.1 var(--f-sarlavha);
   text-align: left;
 }
 .dg-oyin__qosh {
@@ -942,7 +942,7 @@
   border-radius: 22px;
   background: var(--dt-urg, #f5b400);
   color: #1d1a14;
-  font: 800 clamp(22px, 2vw, 32px) / 1 var(--f-sarlavha);
+  font: 700 clamp(22px, 2vw, 32px) / 1 var(--f-sarlavha);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1012,7 +1012,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-weight: 600;
+  font-weight: 700;
 }
 .dg-almash input {
   width: 24px;
@@ -1022,7 +1022,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  font: 800 34px / 1 var(--f-sarlavha);
+  font: 700 34px / 1 var(--f-sarlavha);
 }
 .dg-qator {
   display: flex;
@@ -1066,7 +1066,7 @@
   padding: 12px 24px 12px 12px;
   border-radius: 99px;
   background: var(--dt-yuza, #fff);
-  font: 800 clamp(26px, 3vw, 46px) / 1 var(--f-sarlavha);
+  font: 700 clamp(26px, 3vw, 46px) / 1 var(--f-sarlavha);
   box-shadow: 0 20px 50px rgb(0 0 0 / 30%);
   animation: dg-goli 0.6s 4.2s cubic-bezier(0.3, 1.6, 0.5, 1) both;
 }
@@ -1076,7 +1076,7 @@
   }
 }
 .dg-savol-n {
-  font: 900 72px / 1 var(--f-sarlavha);
+  font: 700 72px / 1 var(--f-sarlavha);
   text-align: center;
   width: 100%;
 }
@@ -1109,7 +1109,7 @@
   place-items: center;
   border-radius: 20px;
   backface-visibility: hidden;
-  font: 900 clamp(36px, 4vw, 72px) / 1 var(--f-sarlavha);
+  font: 700 clamp(36px, 4vw, 72px) / 1 var(--f-sarlavha);
 }
 .dg-k__old {
   background: var(--dt-yuza, #fff);
@@ -1139,7 +1139,7 @@
   padding: 8px 16px;
   border-radius: 14px;
   background: var(--dt-urg, #f5b400);
-  font: 900 32px / 1 var(--f-sarlavha);
+  font: 700 32px / 1 var(--f-sarlavha);
   animation: ds-sakra 1.2s infinite;
 }
 /* sirli quti */
@@ -1177,7 +1177,7 @@
 .dg-quti__tana b {
   position: relative;
   color: #fff;
-  font: 900 44px / 1 var(--f-sarlavha);
+  font: 700 44px / 1 var(--f-sarlavha);
   text-shadow: 0 3px 0 rgb(0 0 0 / 30%);
 }
 .dg-quti__qopqoq {
@@ -1232,7 +1232,7 @@
 }
 .dg-bahs__fikr {
   margin: 0;
-  font: 800 clamp(28px, 3vw, 48px) / 1.2 var(--f-sarlavha);
+  font: 700 clamp(28px, 3vw, 48px) / 1.2 var(--f-sarlavha);
   text-align: center;
 }
 .dg-bahs__ust {
@@ -1274,11 +1274,11 @@
 }
 .dg-bahs__q b {
   order: -1;
-  font: 900 36px / 1 var(--f-sarlavha);
+  font: 700 36px / 1 var(--f-sarlavha);
 }
 .dg-bahs__q span {
   color: var(--dt-matn, #1d1a14);
-  font-weight: 800;
+  font-weight: 700;
   font-size: 20px;
 }
 .dg-bahs__q em {
@@ -1288,7 +1288,7 @@
   padding: 4px 10px;
   border-radius: 10px;
   font-style: normal;
-  font-weight: 800;
+  font-weight: 700;
   color: #fff;
   background: #2c9a3e;
 }
@@ -1296,7 +1296,7 @@
   background: #e5323c;
 }
 .dg-bahs__soat strong {
-  font: 900 96px / 1 var(--f-sarlavha);
+  font: 700 96px / 1 var(--f-sarlavha);
   font-variant-numeric: tabular-nums;
 }
 .dg-bahs__soat strong.oz {
@@ -1315,7 +1315,7 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  font: 900 44px / 1.1 var(--f-sarlavha);
+  font: 700 44px / 1.1 var(--f-sarlavha);
   margin: 0;
 }
 .dg-zina {
@@ -1360,7 +1360,7 @@
   color: #ffd35c;
   display: grid;
   place-items: center;
-  font: 800 16px / 1 var(--f-sarlavha);
+  font: 700 16px / 1 var(--f-sarlavha);
 }
 button.dg-yo {
   cursor: pointer;
@@ -1547,13 +1547,13 @@ button.dg-yo {
   display: flex;
   align-items: center;
   gap: 40px;
-  font: 900 32px / 1 var(--f-sarlavha);
+  font: 700 32px / 1 var(--f-sarlavha);
 }
 .dg-arqon__yut {
   display: flex;
   align-items: center;
   gap: 14px;
-  font: 900 56px / 1 var(--f-sarlavha);
+  font: 700 56px / 1 var(--f-sarlavha);
   margin: 0;
 }
 /* bomba */
@@ -1569,7 +1569,7 @@ button.dg-yo {
   display: flex;
   align-items: center;
   gap: 14px;
-  font: 900 clamp(32px, 3.4vw, 56px) / 1 var(--f-sarlavha);
+  font: 700 clamp(32px, 3.4vw, 56px) / 1 var(--f-sarlavha);
 }
 .dg-bomba__kim .ds-av {
   width: 72px;
@@ -1630,7 +1630,7 @@ button.dg-yo {
 }
 .dg-ogz__q {
   margin: 0;
-  font: 800 clamp(22px, 2.4vw, 36px) / 1.2 var(--f-sarlavha);
+  font: 700 clamp(22px, 2.4vw, 36px) / 1.2 var(--f-sarlavha);
   text-align: center;
 }
 .dg-ogz__v {
@@ -1654,7 +1654,7 @@ button.dg-yo {
 }
 .dg-ogz__w {
   text-align: center;
-  font: 900 44px / 1 var(--f-sarlavha);
+  font: 700 44px / 1 var(--f-sarlavha);
 }
 .dg-ochish {
   justify-self: center;
@@ -1686,7 +1686,7 @@ button.dg-yo {
   place-items: center;
   background: var(--dt-j1, #1f6fd6);
   color: #fff;
-  font: 900 28px / 1 var(--f-sarlavha);
+  font: 700 28px / 1 var(--f-sarlavha);
   outline: 2px solid rgb(255 255 255 / 40%);
   outline-offset: -1px;
   transition:
@@ -1803,11 +1803,11 @@ button.dg-yo {
   place-items: center;
 }
 .dg-hodisa b {
-  font: 900 40px / 1 var(--f-sarlavha);
+  font: 700 40px / 1 var(--f-sarlavha);
 }
 .dg-hodisa small {
   font-size: 18px;
-  font-weight: 600;
+  font-weight: 700;
 }
 /* B13: sensorli doska — kamida 80px nishonlar */
 @media (pointer: coarse) {
@@ -1837,7 +1837,7 @@ button.dg-yo {
   border-radius: 99px;
   background: var(--r);
   color: #fff;
-  font-weight: 800;
+  font-weight: 700;
 }
 .dg-belgi__j {
   padding: 4px 12px;
@@ -1873,7 +1873,7 @@ button.dg-yo {
   padding: 10px 22px;
   border-radius: 99px;
   color: #fff;
-  font: 800 22px / 1 var(--f-sarlavha);
+  font: 700 22px / 1 var(--f-sarlavha);
 }
 .jl-doskada {
   display: flex;
@@ -1903,7 +1903,7 @@ button.dg-yo {
 .jl-sl__son {
   display: block;
   text-align: center;
-  font: 900 64px / 1 var(--f-sarlavha);
+  font: 700 64px / 1 var(--f-sarlavha);
 }
 .jl-sl__chet {
   display: flex;
@@ -1925,7 +1925,7 @@ button.dg-yo {
   place-items: center;
   border-radius: 12px;
   background: rgb(255 255 255 / 25%);
-  font: 900 22px / 1 var(--f-sarlavha);
+  font: 700 22px / 1 var(--f-sarlavha);
 }
 .jl-tr-javob {
   text-align: left;
@@ -2031,7 +2031,7 @@ button.dg-yo {
   right: 22px;
   top: 50%;
   transform: translateY(-58%);
-  font: 900 clamp(90px, 9vw, 150px) / 1 var(--f-sarlavha);
+  font: 700 clamp(90px, 9vw, 150px) / 1 var(--f-sarlavha);
   opacity: 0.16;
 }
 /* Y6: «+» faqat ustiga kelganda (sensorli doskada xira ko'rinib turadi) */
@@ -2088,7 +2088,7 @@ button.dg-yo {
 }
 .dg > .dg-jamoalar .dg-jamoa strong {
   margin-left: auto;
-  font: 800 clamp(30px, 3vw, 46px) / 1 var(--f-sarlavha);
+  font: 700 clamp(30px, 3vw, 46px) / 1 var(--f-sarlavha);
 }
 .dg > .dg-jamoalar .dg-jamoa.on {
   transform: translateY(-6px);
@@ -2152,7 +2152,7 @@ html.bayram .ds-pod strong {
 .jl[data-tema] .jl-pu__b small {
   color: inherit;
   opacity: 0.7;
-  font-weight: 500;
+  font-weight: 400;
 }
 .jl.dt-yangiyil .o-yop {
   background: rgb(255 255 255 / 16%);

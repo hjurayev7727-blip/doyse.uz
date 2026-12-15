@@ -162,7 +162,7 @@
 }
 .reyting__orin {
   width: 28px;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--matn-2);
 }
 .tariflar {
@@ -244,7 +244,7 @@
   border-top: 1px solid var(--chiziq);
 }
 .tushuncha dt {
-  font-weight: 600;
+  font-weight: 700;
 }
 .tushuncha dd {
   color: var(--matn-2);
@@ -386,7 +386,7 @@
   align-items: center;
   gap: var(--s3);
   margin-bottom: var(--s3);
-  font-weight: 600;
+  font-weight: 700;
 }
 .oyin-fan {
   max-width: 420px;

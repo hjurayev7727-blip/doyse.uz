@@ -38,7 +38,7 @@
   gap: 8px;
   align-items: center;
   color: var(--sariq-bos) !important;
-  font-weight: 600;
+  font-weight: 700;
 }
 .jl-ball {
   font-weight: 700;
@@ -57,7 +57,7 @@
   padding: 8px 16px;
   border-radius: var(--r-pill);
   background: var(--sariq-och);
-  font-weight: 600;
+  font-weight: 700;
   font-size: 14px;
 }
 .jl-ismlar--katta li {
@@ -247,7 +247,7 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  font-weight: 600;
+  font-weight: 700;
 }
 .jl-doska__tana {
   flex: 1;
@@ -270,7 +270,7 @@
   margin: 0;
 }
 .jl-katta-kod {
-  font: 800 clamp(56px, 12vw, 140px) / 1 var(--f-sarlavha);
+  font: 700 clamp(56px, 12vw, 140px) / 1 var(--f-sarlavha);
   letter-spacing: 0.08em;
   padding: var(--s3) var(--s6);
   border-radius: var(--r);
@@ -334,7 +334,7 @@
   width: 100%;
   border-radius: var(--r-sm) var(--r-sm) 0 0;
   background: var(--sariq);
-  font: 800 32px/1 var(--f-sarlavha);
+  font: 700 32px/1 var(--f-sarlavha);
 }
 .jl-podium__u--1 .jl-podium__t {
   height: 160px;
@@ -440,7 +440,7 @@
   border-radius: 999px;
   background: var(--sariq, #ffc800);
   color: #14110f;
-  font-weight: 600;
+  font-weight: 700;
   font-size: 0.875rem;
 }
 .sem-qadam {
@@ -456,7 +456,7 @@
 }
 .sem-matn {
   font-size: 1.125rem;
-  font-weight: 600;
+  font-weight: 700;
   line-height: 1.45;
   margin: var(--s2) 0 0;
 }
@@ -510,7 +510,7 @@
 .jl-qr-kichik .jl-qr__rasm { width: 64px; height: 64px; padding: 3px; border-radius: 10px; }
 .jl-poyga { list-style: none; margin: 16px auto 0; padding: 0; display: grid; gap: 8px; width: min(900px, 100%); }
 .jl-poyga li { display: grid; grid-template-columns: 32px minmax(90px, 200px) 1fr 56px 22px; align-items: center; gap: 12px; padding: 10px 14px; border-radius: 14px; background: var(--yuza); box-shadow: var(--soya); }
-.jl-poyga__n { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.jl-poyga__n { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .jl-poyga__yol { height: 12px; border-radius: 99px; background: var(--yuza-2); overflow: hidden; }
 .jl-poyga__bar { display: block; height: 100%; border-radius: inherit; background: var(--sariq); transition: width .6s cubic-bezier(.3, 1.2, .5, 1); }
 .jl-poyga--tayyor .jl-poyga__bar { background: #22a06b; }
@@ -540,8 +540,8 @@
 .jl-lenta { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .jl-lenta li { display: flex; justify-content: space-between; gap: 8px; padding: 8px 10px; border-radius: 10px; background: var(--yuza-2); font-size: 14px; animation: jl-kir .35s ease-out; }
 .jl-lenta li b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.jl-lenta--ok span { color: #1a7f52; font-weight: 600; }
-.jl-lenta--xato span { color: #c93135; font-weight: 600; }
+.jl-lenta--ok span { color: #1a7f52; font-weight: 700; }
+.jl-lenta--xato span { color: #c93135; font-weight: 700; }
 .jl-lenta--tayyor { background: #e7f6ee !important; }
 .jl-lenta__bosh { color: var(--matn-2); background: none !important; padding: 0 !important; }
 @keyframes jl-kir { from { opacity: 0; transform: translateY(-8px); } }

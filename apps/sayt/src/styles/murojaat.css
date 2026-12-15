@@ -29,7 +29,7 @@
   display: grid;
 }
 .mur__bosh strong {
-  font: 800 17px/1.2 var(--f-sarlavha);
+  font: 700 17px/1.2 var(--f-sarlavha);
 }
 .mur__bosh small {
   color: var(--matn-3);
@@ -63,7 +63,7 @@
   border-radius: 11px;
   background: none;
   color: var(--matn-2);
-  font: 600 14px/1 var(--f-matn);
+  font: 700 14px/1 var(--f-matn);
   cursor: pointer;
 }
 .mur__tab[aria-selected='true'] {

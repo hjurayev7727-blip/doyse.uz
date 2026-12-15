@@ -72,7 +72,7 @@
   gap: 2px;
 }
 .mavzu__nom {
-  font: 600 16px/1.35 var(--f-matn);
+  font: 700 16px/1.35 var(--f-matn);
 }
 .mavzu__amal {
   display: flex;
@@ -116,7 +116,7 @@
 .yol__tugun:hover { transform: translateY(-2px); text-decoration: none; }
 .yol__qadam--tayyor .yol__tugun { background: #0E7C66; border-color: #0E7C66; color: #fff; }
 .yol__qadam--joriy .yol__tugun { background: var(--sariq); border-color: var(--sariq); color: var(--ustida-sariq); box-shadow: 0 4px 0 var(--sariq-bos); }
-.yol__nom { display: grid; gap: 2px; color: var(--matn); text-decoration: none; font-weight: 600; line-height: 1.35; }
+.yol__nom { display: grid; gap: 2px; color: var(--matn); text-decoration: none; font-weight: 700; line-height: 1.35; }
 .yol__nom small { font-weight: 400; font-size: 13px; color: var(--matn-2); }
 .yol__qadam--kutmoqda .yol__nom { color: var(--matn-2); }
 .yol__nom:hover { text-decoration: underline; }
@@ -204,7 +204,7 @@
   gap: 2px;
 }
 .mt-foiz {
-  font: 800 18px/1 var(--f-sarlavha);
+  font: 700 18px/1 var(--f-sarlavha);
 }
 .mt-sar {
   margin: 4px 0 0;

@@ -96,7 +96,7 @@ function qorBoshla() {
     H = innerHeight;
     cv.width = W * D;
     cv.height = H * D;
-    const k = Math.round(Math.min(sekin ? 10 : 18, (W * H) / (sekin ? 70000 : 50000))); // kristallar (Q2: jami 20-30 ta)
+    const k = Math.round(Math.min(sekin ? 10 : 18, (W * H) / (sekin ? 70000 : 50000))); // kristallar (Q2/V2: jami 20-30 ta, hamma sahifada)
     const n = k + Math.round(k * 0.6); // + mayda zarralar
     while (P.length < n) P.push(zarra(true, P.length < k));
     P.length = n;

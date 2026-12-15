@@ -31,7 +31,7 @@ export default function yordam() {
       blok(
         'Mutaxassis',
         { id: 'y-mt' },
-        h('div.ruyxat', qator({ url: 'https://t.me/doyse_uz_bot', nom: 'Telegram orqali yozish', ikonka: 'telegram' }), qator({ url: '/tariflar', nom: 'Tariflar haqida', ikonka: 'yulduz' }), qator({ url: '/maxfiylik', nom: 'Maxfiylik', ikonka: 'maqola' })),
+        h('div.ruyxat', qator({ url: 'https://t.me/doyse_uz_bot', nom: 'Telegram orqali yozish', ikonka: 'telegram' }), qator({ url: '/tariflar', nom: 'Tariflar haqida', ikonka: 'yulduz' }), qator({ url: '/maxfiylik', nom: 'Maxfiylik', ikonka: 'maqola' }), qator({ url: '/shartlar', nom: 'Foydalanish shartlari (oferta)', ikonka: 'maqola' }), qator({ url: 'https://t.me/huquq_juraev', nom: 'Telegram kanal', ikonka: 'telegram' })), // V5: telefonda footer o'rniga
       ),
     ),
   };
