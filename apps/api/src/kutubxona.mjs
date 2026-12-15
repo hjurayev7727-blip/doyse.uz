@@ -34,12 +34,14 @@ export async function toplamSaqla(S, s, { id = '', yangi = false, title = '', it
   id ||= yangiId();
   let err = '';
   await kvUpdate(S, 'ugl_' + s.tg, [], L => {
+    err = '';
+    if (L.includes(id)) return undefined;
     err = L.length >= (erkin ? 500 : 1) ? 'limit' : ''; // sayt3 «web.ug.save» bilan bir xil chegara
     return err ? undefined : [id, ...L];
   });
   if (err) return { err, ...(erkin ? {} : { prem: 1 }) };
   const t = now();
-  await S.set('ug_' + id, {
+  const yozuv = {
     ...g,
     id,
     tg: s.tg,
@@ -52,7 +54,10 @@ export async function toplamSaqla(S, s, { id = '', yangi = false, title = '', it
     coins: 0,
     c: t,
     ts: t,
-  });
+  };
+  let band = false;
+  await kvUpdate(S, 'ug_' + id, null, x => ((band = !!x) ? undefined : yozuv));
+  if (band) return qoshish(S, s, id, items); // parallel tasdiq to'plamni hozirgina ochdi — ustiga yozmay, qo'shamiz
   return { ok: 1, id, n: g.items.length };
 }
 async function qoshish(S, s, id, items) {
