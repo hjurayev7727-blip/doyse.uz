@@ -158,6 +158,8 @@ async function urinish(id, query = new URLSearchParams()) {
   const joy = h('div.ap-test');
   const node = h('div.sahifa.ap', sarlavha({ yol: yolU, nom, izoh: sinov ? 'Javoblar oxirida tekshiriladi.' : 'Javobdan keyin izoh va manba ko‘rinadi.' }), joy);
   let taymer = 0;
+  let juftQ = null;
+  let juftOchiq = -1; // moslashtirish savolida ochiq turgan ro'yxat (chap qator raqami)
 
   const javob = q => A[q.id]?.response;
   const qoy = (q, resp) => {
@@ -201,22 +203,43 @@ async function urinish(id, query = new URLSearchParams()) {
       ];
     }
     if (t === 'matching') {
-      const m = r0?.map || p.left.map(() => -1);
+      // 15.12: Telegram (Android) ichida tizim <select> ro'yxati ochilmay qolardi — o'rniga sahifa ichidagi bosiladigan ro'yxat
+      if (juftQ !== q.id) ((juftQ = q.id), (juftOchiq = -1));
+      const m = p.left.map((_, k) => (r0?.map?.[k] ?? -1));
+      const tog = A[q.id]?.fb?.answer?.map;
       return [
         h(
           'div.ap-juft',
-          p.left.map((l, k) =>
-            h(
-              'label.ap-juft__q',
-              h('span', l),
+          p.left.map((l, k) => {
+            const ochiq = !qulf && juftOchiq === k;
+            const holat = tog ? (tog[k] === m[k] ? '.ap-juft__q--togri' : '.ap-juft__q--xato') : '';
+            return h(
+              'div.ap-juft__q' + holat,
+              h('span.ap-juft__chap', l),
               h(
-                'select.kiritma',
-                { disabled: qulf, onchange: e => qoy(q, { map: m.map((v, z) => (z === k ? Number(e.target.value) : v)) }) },
-                h('option', { value: -1 }, 'Tanlang'),
-                p.right.map((o, z) => h('option', { value: z, selected: m[k] === z }, o)),
+                'button.ap-juft__tanla' + (m[k] >= 0 ? '.ap-juft__tanla--bor' : ''),
+                { type: 'button', disabled: qulf, 'aria-expanded': ochiq ? 'true' : 'false', onclick: () => ((juftOchiq = ochiq ? -1 : k), chiz()) },
+                h('span', m[k] >= 0 ? p.right[m[k]] : 'Tanlang'),
+                qulf ? null : h('i', { 'aria-hidden': 'true' }, ochiq ? '▴' : '▾'),
               ),
-            ),
-          ),
+              ochiq
+                ? h(
+                    'div.ap-juft__royxat',
+                    { role: 'listbox' },
+                    p.right.map((o, z) => {
+                      const kimda = m.indexOf(z);
+                      return h(
+                        'button.ap-juft__v' + (m[k] === z ? '.ap-juft__v--tanlangan' : ''),
+                        { type: 'button', role: 'option', 'aria-selected': m[k] === z ? 'true' : 'false', onclick: () => ((juftOchiq = -1), qoy(q, { map: m.map((v, y) => (y === k ? z : v === z ? -1 : v)) })) },
+                        h('span', o),
+                        kimda >= 0 && kimda !== k ? h('small', (kimda + 1) + '-qatorda') : null,
+                      );
+                    }),
+                  )
+                : null,
+              tog && tog[k] !== m[k] ? h('small.ap-juft__togri', 'To‘g‘ri: ' + (p.right[tog[k]] ?? '—')) : null,
+            );
+          }),
         ),
       ];
     }

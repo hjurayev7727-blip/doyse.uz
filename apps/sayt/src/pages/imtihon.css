@@ -1257,7 +1257,21 @@ i.imt-n {
 .ap-band li { list-style: decimal; }
 .imt-v__h { flex: none; display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 12px; border-radius: 8px; background: var(--yuza-2); font-style: normal; font-weight: 600; font-size: 13px; }
 .ap-juft { display: grid; gap: 8px; }
-.ap-juft__q { display: grid; grid-template-columns: 1fr minmax(140px, 260px); gap: 12px; align-items: center; }
+.ap-juft__q { display: grid; grid-template-columns: 1fr minmax(160px, 300px); gap: 8px 12px; align-items: center; padding: 10px 12px; border-radius: var(--r-sm); background: var(--yuza-2); }
+.ap-juft__chap { font-weight: 700; }
+.ap-juft__tanla { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; width: 100%; padding: 10px 12px; border: 1.5px solid var(--chiziq); border-radius: 10px; background: var(--yuza); color: inherit; font: inherit; text-align: left; cursor: pointer; touch-action: manipulation; }
+.ap-juft__tanla span { flex: 1; }
+.ap-juft__tanla:not(.ap-juft__tanla--bor) span { opacity: 0.6; }
+.ap-juft__tanla--bor { border-color: var(--sariq); }
+.ap-juft__tanla[aria-expanded='true'] { border-color: var(--kok); }
+.ap-juft__tanla:disabled { cursor: default; opacity: 1; }
+.ap-juft__royxat { grid-column: 1 / -1; display: grid; gap: 6px; }
+.ap-juft__v { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 44px; padding: 10px 12px; border: 1.5px solid var(--chiziq); border-radius: 10px; background: var(--yuza); color: inherit; font: inherit; text-align: left; cursor: pointer; touch-action: manipulation; }
+.ap-juft__v small { flex: none; opacity: 0.6; font-size: 12px; }
+.ap-juft__v--tanlangan { border-color: var(--sariq); background: var(--sariq-och); }
+.ap-juft__q--togri { box-shadow: inset 0 0 0 2px var(--ok); background: var(--ok-och); }
+.ap-juft__q--xato { box-shadow: inset 0 0 0 2px var(--xato); background: var(--xato-och); }
+.ap-juft__togri { grid-column: 1 / -1; color: var(--ok); font-weight: 700; }
 .ap-tartib { margin: 0; padding: 0; display: grid; gap: 8px; }
 .ap-tartib li { display: grid; grid-template-columns: 32px 1fr auto; gap: 12px; align-items: center; padding: 12px 16px; }
 .ap-tartib__n { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--sariq-och); font-weight: 600; font-size: 13px; }
@@ -1313,7 +1327,7 @@ i.imt-n {
 .u-kod {
   font: 500 0.9375rem/1.4 ui-monospace, monospace;
   padding: var(--s3);
-  border-radius: var(--r-ichki, 12px);
+  border-radius: var(--r-sm);
   background: var(--yuza-2, #f5f5f4);
   overflow-wrap: anywhere;
 }
@@ -1376,7 +1390,7 @@ i.imt-n {
   aspect-ratio: 16 / 9;
   object-fit: contain;
   background: var(--yuza-2, #f5f5f4);
-  border-radius: var(--r-ichki, 12px);
+  border-radius: var(--r-sm);
 }
 
 /* 12.12 15:08 (Sultan 1-band): test ekrani — pastki tugma ekran tagida, D variant ko'rinadi, Murojaat yopmaydi */
