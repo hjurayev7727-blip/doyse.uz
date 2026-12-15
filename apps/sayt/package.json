@@ -9,6 +9,7 @@
     "build": "vite build && node --import ../api/test/_cfstub.mjs scripts/eski.mjs dist && node scripts/hajm.mjs",
     "preview": "vite preview --host",
     "test": "node --test test/*.test.mjs",
+    "smoke": "node test/smoke.mjs",
     "soxta-api": "node --import ../api/test/_cfstub.mjs test/soxta-api.mjs",
     "skrinshot": "node test/skrinshot.mjs",
     "korish": "vite --host --open /korish.html",
