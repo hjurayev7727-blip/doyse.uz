@@ -1,0 +1,15 @@
+diff a/apps/api/src/dars.mjs b/apps/api/src/dars.mjs	(rejected hunks)
+@@ -485,6 +485,13 @@
+           ? avval.cls || ''
+           : '';
+     if (b.end) {
++      // 16.12: ikki doska (yoki doska va pult) bir vaqtda yakunlasa natija ikki marta saqlanmasin
++      let meniki = 0;
++      await kvUpdate(S, k, null, X => {
++        meniki = X?.id === les.id && !(now() - (X.yop || 0) < 30e3) ? 1 : 0;
++        return meniki ? { ...X, yop: now() } : undefined;
++      });
++      if (!meniki) return { err: 'tugagan' };
+       const { rows, hard: hq, xato } = await runRows(S, r.s.tg, codes),
+         id = rnd(8, ABC),
+         sinov = avval?.id === les.id && avval.sinov;

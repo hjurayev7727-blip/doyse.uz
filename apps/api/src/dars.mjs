@@ -7,7 +7,7 @@
 //     drx_<dars> ulashilgan dars → egasi tg (faqat ustoz «Ulashish»ni bosganda yoziladi)
 //     drsj_<tg>_<sinf> Guruhlar paneli: sinf xonasi keshi (10 daqiqa)
 import { who } from './sayt.mjs';
-import { now, rnd, dayTK } from './util.mjs';
+import { now, rnd, dayTK, kvUpdate } from './util.mjs';
 import { ugTeacher, ugPremium, ustOpen, kvRange, parse, liveOk, xatolar, gameMeta, ugValid } from './sayt3.mjs';
 import { ask, cost, month, rl } from './sayt4.mjs';
 import { journal as clsJournal, LIM } from './sinf.mjs';
@@ -524,6 +524,13 @@ export const PUBLIC_DARS = {
           ? avval.cls || ''
           : '';
     if (b.end) {
+      // 16.12: ikki doska (yoki doska va pult) bir vaqtda yakunlasa natija ikki marta saqlanmasin
+      let meniki = 0;
+      await kvUpdate(S, k, null, X => {
+        meniki = X?.id === les.id && !(now() - (X.yop || 0) < 30e3) ? 1 : 0;
+        return meniki ? { ...X, yop: now() } : undefined;
+      });
+      if (!meniki) return { err: 'tugagan' };
       const { rows, hard: hq, xato, qs } = await runRows(S, r.s.tg, codes),
         id = rnd(8, ABC),
         sinov = avval?.id === les.id && avval.sinov;

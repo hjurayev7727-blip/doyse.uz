@@ -131,8 +131,7 @@ const { dgHub, dgQoshimcha, dgTozala, DOSKA_OYIN, jamoaBallari } = await import(
 );
 
 /* ---------- doska: holat → dgHub → tugma ---------- */
-// shortcut: server jamoa ballini bir yozuvda 10 000 bilan qirqadi (web.live.ball), katta farqda «Almashtir» ball yo'qotadi — tuzatilgach 1e6
-const CHEK = 10000;
+const CHEK = 1e6;
 const hamma = Array.from({ length: N }, (_, i) => i);
 const topish = (el, f, L = []) => {
   if (f(el)) L.push(el);
@@ -346,10 +345,7 @@ const uchdan = i => i % 3 > 0;
     if (p === 1) {
       await X.bos(matnli('50:50'));
       const q = (await X.amal('web.live.cfg', { qq: X.s.i })).q1;
-      assert.ok(
-        X.s.cut.length >= 1 && X.s.cut.length <= q.o.length - 2,
-        '50:50 xato variantlarni oladi, bittasi qoladi',
-      );
+      assert.equal(X.s.cut.length, Math.min(2, q.o.length - 2), '50:50 xato variantlarni oladi, bittasi qoladi');
       assert.ok(!X.s.cut.includes(q.c));
       assert.equal((await X.tel(0, 'live.ans', { j: X.s.cut[0] })).err, 'j');
       await X.bos(matnli('Sinfdan so‘rash'));
@@ -580,6 +576,23 @@ const uchdan = i => i % 3 > 0;
     assert.equal((X.tp[nav] || 0) - b, j % 3 ? ball : c[j].v === 'x' ? -300 : 0);
   }
   await X.tekshir();
+}
+
+/* ---------- ikki doska ochiq: natija bir marta yoziladi, katta farq ham almashadi ---------- */
+{
+  const X = await doska('arqon');
+  const te = Date.now() - 1000;
+  await X.ctx.dgs({ g: 'arqon', o: { p: 3, te, s: 1, rej: 'tel' } });
+  const D2 = await import('../../sayt/src/pages/doska-oyinlar.js?ikkinchi');
+  const s = await X.host();
+  const s2 = structuredClone(s); // ikkinchi doska eski holatni ko'rib turibdi (so'rovlar orasi 1,5 soniya)
+  ildiz.replaceChildren(dgHub(s, X.ctx));
+  await tinch();
+  ildiz.replaceChildren(D2.dgHub(s2, X.ctx));
+  await tinch();
+  assert.deepEqual((await X.host()).tp, { 1: 1000 }, 'arqon g‘olibiga ikki doskadan ham bir marta +1000');
+  await X.amal('web.live.ball', { tm: 0, d: 25000 });
+  assert.equal((await X.host()).tp[0], 25000, 'katta farq qirqilmaydi');
 }
 
 assert.deepEqual([...sinaldi].sort(), Object.keys(DOSKA_OYIN).sort(), 'har doska o‘yinining sinovi bor');
