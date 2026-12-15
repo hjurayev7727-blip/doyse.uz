@@ -30,6 +30,8 @@ run toplam.unit.mjs node --import ./test/_cfstub.mjs test/toplam.unit.mjs   # 16
 run natija.unit.mjs node --import ./test/_cfstub.mjs test/natija.unit.mjs   # 16.12: talaba × savol, xatolar, vazifa manbalari, nazorat ishi
 run seminar.unit.mjs node --import ./test/_cfstub.mjs test/seminar.unit.mjs   # 15.12: bitta PIN seminar — jami natija, ovozlar, sinf Wi-Fi, doska o'yini savollari
 run raqamlar.unit.mjs node --import ./test/_cfstub.mjs test/raqamlar.unit.mjs   # 16.12 (P3): bosh sahifa sonlari bazadan
+run aisavol.unit.mjs node --import ./test/_cfstub.mjs test/aisavol.unit.mjs   # 16.12: AI savol — oylik bepul limit, lex.uz moddasi, SSRF
+run kutubxona.unit.mjs node --import ./test/_cfstub.mjs test/kutubxona.unit.mjs   # 16.12: ochiq kutubxona va talabalar savoli
 run taqdim.unit.mjs node --import ./test/_cfstub.mjs test/taqdim.unit.mjs   # 15.11: interaktiv taqdimot va yangi javob turlari
 run musiqa.unit.mjs node --import ./test/_cfstub.mjs test/musiqa.unit.mjs   # 15.12: admin yuklagan qo'shiqlar (jonli doska)
 run jamoa.unit.mjs node --import ./test/_cfstub.mjs test/jamoa.unit.mjs

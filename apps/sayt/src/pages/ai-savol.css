@@ -1,0 +1,31 @@
+/* AI savol, talaba savoli va kutubxona (16.12) — umumiy savol kartasi. Qolgani: g-forma, yr-*, dm-*, jy-* */
+.as-royxat { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s3); }
+.as-savol { display: grid; gap: var(--s3); padding: var(--s4); border-radius: var(--r); background: var(--yuza); box-shadow: var(--soya); }
+.as-savol--ok { box-shadow: inset 0 0 0 2px var(--ok), var(--soya); }
+.as-savol__bosh { display: flex; align-items: center; gap: var(--s2); min-width: 0; }
+.as-savol__bosh b { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.as-savol p { margin: 0; overflow-wrap: anywhere; }
+.as-maydon { display: grid; gap: var(--s2); min-width: 0; }
+.as-maydon label { display: grid; gap: 4px; }
+.as-maydon .yr-v { display: flex; }
+.as-maydon .yr-var { grid-template-columns: repeat(auto-fit, minmax(max(240px, 40%), 1fr)); }
+.as-amal { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.as-holat { display: flex; align-items: flex-start; gap: 6px; font-size: 14px; color: var(--matn-2); }
+.as-holat .ikon { flex: none; margin-top: 2px; }
+.as-holat--ok { color: var(--ok); }
+.as-holat--xato { color: var(--xato); }
+.as-javob { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; grid-template-columns: repeat(auto-fit, minmax(max(240px, 40%), 1fr)); }
+.as-javob li { display: flex; gap: 8px; align-items: flex-start; padding: 8px 12px; border-radius: 10px; background: var(--yuza-2); overflow-wrap: anywhere; }
+.as-javob .ikon { flex: none; margin-top: 2px; }
+.as-javob__ha { box-shadow: inset 0 0 0 2px var(--ok); font-weight: 600; }
+.as-ikki { display: grid; gap: var(--s3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.as-ikki > label { display: grid; gap: 4px; min-width: 0; }
+.as-sek { display: grid; gap: var(--s3); margin-top: var(--s5); }
+.as-sek > h2 { margin: 0; }
+.as-kod { font: 800 28px/1.1 var(--f-sarlavha); letter-spacing: 0.08em; }
+.as-chip { min-width: 0; }
+.as-chip .chiplar { flex-wrap: wrap; }
+.as-maydon textarea, .as-manba textarea, .as-shikoyat textarea { height: auto; min-height: 76px; padding-block: 12px; resize: vertical; }
+.as-manba input[type='file'] { padding-block: 12px; }
+.as-sek .sm-savol small { color: var(--matn-2); }
+.as-sek { scroll-margin-top: 96px; }
