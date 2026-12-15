@@ -20,8 +20,6 @@ export const TURLAR = {
   belgi: ['Belgilash', 'daqiqa', 1, 15],
   jadval: ['Jadval', 'daqiqa', 1, 15],
 };
-/** Yangi muharrirda qo'shiladigan turlar (qolganlari — mazmun muharriri kerak bo'lganlar, eski darslarda saqlanadi). */
-export const QOSHILADI = ['zanjir', 'sorov', 'nazorat', 'kazus', 'notes', 'uy', 'sem'];
 
 /** Savolli o'yinlar (oyin3core T3, 'q' turi): [kalit, nom, izoh]. */
 export const OYINLAR = [
@@ -52,22 +50,18 @@ export const QOLIPLAR = {
   nazorat: () => [sg('sorov', "Kirish so'rovi", 3), sg('nazorat', 'Nazorat testi', 10), sg('kazus', 'Kazus', 12)],
   klassik: () => [sg('sem', 'Klassik seminar', 1), sg('uy', 'Seminar vazifasi', 10)],
 };
-const TOPLAM = {
-  Klassik: ['quiz', 'mill', 'court', 'byuro', 'dalil', 'kodeks', 'norma'],
-  Qiziqarli: ['race', 'bal', 'fish', 'gold', 'tower', 'plane', 'mole'],
-  Tezkor: ['quiz', 'mole', 'plane', 'race', 'surv', 'bal', 'gold'],
-};
-const aralash = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(x => x[1]);
-function oyinZanjiri(n, pre = 'Avto') {
-  const hamma = OYINLAR.map(o => o[0]);
-  const oz = TOPLAM[pre] || [];
-  const L = oz.length ? [...oz, ...aralash(hamma.filter(k => !oz.includes(k)))] : ['quiz', ...aralash(hamma.filter(k => k !== 'quiz'))];
-  return L.slice(0, n).map(k => sg('zanjir', oyinNomi(k), k === 'quiz' ? 10 : 8, { k }));
+/** 15.12: Studiyada ko'rinadigan o'yinlar — doska va telefonda to'liq tekshirilganlari. Qolganlari tuzatilguncha yashirin, eski darslarda o'ynaladi. */
+const KORINADI = ['quiz', 'mill', 'race', 'bal', 'fish', 'plane', 'tower', 'court'];
+export const oyinTanlovi = joriy => OYINLAR.filter(([k]) => KORINADI.includes(k) || k === joriy);
+/** Qolipdagi o'yinlar o'rniga ustoz tanlagan o'yinlar (tartibi saqlanadi; qolipda o'yin bo'lmasa — birinchi bosqichdan keyin). */
+function oyinQoy(L, K) {
+  const joy = L.findIndex(s => s.t === 'zanjir');
+  const qolgan = L.filter(s => s.t !== 'zanjir');
+  qolgan.splice(joy < 0 ? 1 : joy, 0, ...K.map(k => sg('zanjir', oyinNomi(k), k === 'quiz' ? 10 : 8, { k })));
+  return qolgan;
 }
-function oyinliDars(n, pre) {
-  const G = oyinZanjiri(n, pre);
-  return [sg('sorov', "Kirish so'rovi", 3), ...G.slice(0, 2), sg('kazus', 'Kazus muhokamasi', 12), ...G.slice(2), sg('sorov', "Yakuniy savol", 3), sg('uy', 'Uyga vazifa', 10)];
-}
+/** O'z savollari Studiyadan dars yig'ish sahifasiga brauzer xotirasida o'tadi (havolaga sig'maydi). */
+export const OZ_K = 'dy_dars_oz';
 /** Bosqich davomiyligi (daqiqa) — eski minOf. */
 export const daqiqa = s => (['zanjir', 'sorov', 'nazorat'].includes(s.t) ? Math.ceil(s.n * 0.8) : s.t === 'uy' ? 0 : s.t === 'sem' ? 80 : s.n);
 export const jamiDaqiqa = l => (l?.sg || []).reduce((a, s) => a + daqiqa(s), 0);
@@ -82,12 +76,15 @@ function kazusMatni(items) {
 }
 
 /** Mavzu (set = fan-t) + qolip → saqlashga tayyor dars obyekti. */
-export async function darsYasash({ set, tpl = 'toliq', n, pre, sgAI, nom }) {
+export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, nom }) {
   const r = await apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}));
   const G = (r.list || []).filter(g => g.fan + '-' + g.t === set);
   if (!G.length) return { err: 'mavzu' };
   const quiz = G.find(g => g.type === 'quiz');
-  const L = sgAI?.length ? sgAI.map(s => ({ ...s })) : n ? oyinliDars(+n, pre) : (QOLIPLAR[tpl] || QOLIPLAR.toliq)();
+  const K = oyinlar.filter(k => KORINADI.includes(k));
+  const asos = (QOLIPLAR[tpl] || QOLIPLAR.toliq)();
+  // AI yashirin o'yinni taklif qilsa — o'rniga viktorina
+  const L = sgAI?.length ? sgAI.map(s => (s.t === 'zanjir' && !KORINADI.includes(s.k) ? { ...s, k: 'quiz', name: oyinNomi('quiz') } : { ...s })) : K.length ? oyinQoy(asos, K) : asos;
   const [q, v] = await Promise.all([
     quiz ? apiGet('oyin', { id: quiz.id }, { ttl: 3600_000 }).catch(() => ({})) : {},
     L.some(s => s.t === 'video') ? apiGet('video', {}, { ttl: 3600_000 }).catch(() => ({})) : {},
@@ -95,7 +92,7 @@ export async function darsYasash({ set, tpl = 'toliq', n, pre, sgAI, nom }) {
   const matn = kazusMatni(q.items);
   const yt = v?.v?.[set]?.yt;
   const sg2 = L.map(s => (s.t === 'kazus' ? (matn ? { ...s, txt: matn } : null) : s.t === 'video' ? (yt ? { ...s, yt } : null) : s.t === 'notes' && !(q.items || []).length ? null : s)).filter(Boolean);
-  return { nm: String(nom || G[0].title || 'Dars').slice(0, 80), set, fanN: '', tags: [], sg: sg2 };
+  return { nm: String(nom || G[0].title || 'Dars').slice(0, 80), set, fanN: '', tags: [], sg: sg2, ...(qs?.length ? { qs } : {}) };
 }
 
 /** G23 (12.12): eski bosqich nomlari yangi nomlarda ko'rinadi (saqlangan darslar ham). */

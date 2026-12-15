@@ -1,0 +1,145 @@
+/* Vaqt yo'li: jism sekin yurib manzil og'ziga yetadi, oxirgi 0,8 soniyada ichiga kiradi — vaqt aynan shu payt tugaydi. */
+.o-yolda {
+  --manzil: 74px;
+  position: relative;
+  flex: none;
+  height: 56px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #23314f;
+}
+.o-yolda__jism {
+  position: absolute;
+  bottom: 9px;
+  right: 100%;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-end;
+  gap: 3px;
+  color: #fff;
+  animation:
+    o-yolda-yur calc(var(--jami) - 0.8s) linear var(--otgan, 0s) both,
+    o-yolda-kir 0.8s linear calc(var(--jami) - 0.8s + var(--otgan, 0s)) forwards;
+}
+@keyframes o-yolda-yur {
+  from {
+    right: calc(100% - 150px);
+  }
+  to {
+    right: var(--manzil);
+  }
+}
+@keyframes o-yolda-kir {
+  from {
+    right: var(--manzil);
+  }
+  to {
+    right: -170px;
+  }
+}
+/* javob berildi — jism to'xtaydi */
+.o-sahna-ichi:has(.o-savol .o-jav--togri) .o-yolda__jism {
+  animation-play-state: paused;
+}
+.o-yolda__manzil {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+/* poyezd va tunnel */
+.o-yolda--bal::before {
+  content: '';
+  position: absolute;
+  inset: auto 0 5px;
+  height: 4px;
+  background: repeating-linear-gradient(90deg, #8d9bbd 0 10px, transparent 10px 16px);
+}
+.o-yolda--bal .o-yolda__manzil {
+  width: var(--manzil);
+  height: 52px;
+  border-radius: 40px 0 0;
+  background: #0d1427;
+  box-shadow: inset 6px 6px 0 #5c6a8c;
+}
+.o-yolda__bosh {
+  width: 30px;
+  height: 28px;
+  border-radius: 4px 12px 4px 4px;
+  background: linear-gradient(#23314f 0 0) 16px 6px / 8px 8px no-repeat var(--sariq);
+}
+.o-yolda__vagon {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 21px;
+  border-radius: 4px;
+}
+.o-yolda__vagon .o-shakl {
+  width: 12px;
+  height: 12px;
+}
+/* samolyot va bulut */
+.o-yolda--plane {
+  background: #1368ce;
+}
+.o-yolda--plane .o-yolda__jism {
+  bottom: 8px;
+  font-size: 34px;
+  line-height: 1;
+}
+.o-yolda--plane .o-yolda__manzil {
+  bottom: 8px;
+  width: var(--manzil);
+  height: 26px;
+  border-radius: 20px 0 0 20px;
+  background: #fff;
+}
+.o-yolda--plane .o-yolda__manzil::before {
+  content: '';
+  position: absolute;
+  left: 20px;
+  top: -13px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: inherit;
+}
+/* baliq va to'r */
+.o-yolda--fish {
+  background: #0b4f8a;
+}
+.o-yolda__baliq {
+  position: relative;
+  width: 34px;
+  height: 20px;
+  margin: 0 0 8px 12px;
+  border-radius: 50%;
+  background: #ff922b;
+}
+.o-yolda__baliq::before {
+  content: '';
+  position: absolute;
+  left: -10px;
+  top: 2px;
+  border: 8px solid transparent;
+  border-left-color: #ff922b;
+}
+.o-yolda__baliq::after {
+  content: '';
+  position: absolute;
+  right: 7px;
+  top: 6px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #23314f;
+}
+.o-yolda--fish .o-yolda__manzil {
+  bottom: 6px;
+  width: var(--manzil);
+  height: 44px;
+  border: 3px solid #d0ebff;
+  border-right: 0;
+  border-radius: 30px 0 0 30px;
+  background: repeating-linear-gradient(45deg, rgb(208 235 255 / 55%) 0 2px, transparent 2px 9px), repeating-linear-gradient(-45deg, rgb(208 235 255 / 55%) 0 2px, transparent 2px 9px);
+}

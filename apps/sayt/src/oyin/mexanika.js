@@ -2,6 +2,8 @@
 // Qoida eski oyin3core/oyin4g_* bilan bir xil: fn(X, n) → X.fin(ulush 0..1, savollar soni). Ma'lumot X.take('q'|'p'|'t'|'w'|'o', n).
 // X: el (sahna), later(fn, ms), tick(fn, ms), take, hit(ok), shakl(j) — Kahoot shakli. Barcha taymerlar X orqali (chiqishda tozalanadi).
 import { h, mount } from '../core/dom.js';
+import { shakl } from './shakl.js';
+import { yolda } from './yolda.js';
 
 const shuf = a => {
   const b = a.slice();
@@ -47,22 +49,6 @@ function sudra(el, { boshla, harakat, qoydi }) {
   });
 }
 const NS = 'http://www.w3.org/2000/svg';
-/** Kahoot shakllari: uchburchak, romb, doira, kvadrat. */
-export function shakl(j) {
-  const s = document.createElementNS(NS, 'svg');
-  s.setAttribute('viewBox', '0 0 24 24');
-  s.setAttribute('aria-hidden', 'true');
-  s.classList.add('o-shakl');
-  const p = document.createElementNS(NS, j % 4 === 2 ? 'circle' : j % 4 === 3 ? 'rect' : 'path');
-  if (j % 4 === 0) p.setAttribute('d', 'M12 3 22 20H2z');
-  if (j % 4 === 1) p.setAttribute('d', 'M12 2 22 12 12 22 2 12z');
-  if (j % 4 === 2) (p.setAttribute('cx', 12), p.setAttribute('cy', 12), p.setAttribute('r', 9));
-  if (j % 4 === 3) (p.setAttribute('x', 4), p.setAttribute('y', 4), p.setAttribute('width', 16), p.setAttribute('height', 16));
-  p.setAttribute('fill', 'currentColor');
-  s.append(p);
-  return s;
-}
-
 /** Savol + 4 rangli javob tugmasi + taymer chizig'i. pick(j, g) — bir marta. sek=0 — taymersiz. */
 function savol(X, q, { sek = 20, pick, kichik = false, olib = [] } = {}) {
   let tamom = false;
@@ -102,6 +88,7 @@ function savol(X, q, { sek = 20, pick, kichik = false, olib = [] } = {}) {
 }
 
 /** Savol zanjiri: har savolda sahna(i, holat) yangilanadi. qadam(g, ulush) → davom etadimi. */
+/** qadam `false` qaytarsa o'yin shu yerda tugaydi (Millioner, jonlar) — hisob yurituvchi qadam hech narsa qaytarmasin. */
 function zanjir(X, n, { sahna, sek = 20, qadam, yakun, kechikish = 1000, kichik = false }) {
   const qs = X.take('q', n);
   let i = 0;
@@ -132,6 +119,7 @@ function zanjir(X, n, { sahna, sek = 20, qadam, yakun, kechikish = 1000, kichik 
 
 const bar = (nom, qiymat, maks, sinf = '') => h('div.o-bar', { class: sinf }, h('span', nom), h('div.o-bar__iz', h('i', { style: { width: Math.max(0, Math.min(100, (qiymat / maks) * 100)) + '%' } })), h('strong', String(Math.round(qiymat))));
 const chip = (...ichi) => h('span.o-chip', ...ichi);
+const SEKIN = 45; // harakatli o'yinlar: savolni bemalol o'qib ulgurish uchun (soniya)
 const BOTLAR = ['Malika', 'Javohir', 'Dilnoza'];
 
 export const MEX = {
@@ -228,52 +216,22 @@ export const MEX = {
     };
     korsat();
   },
-  // Sharlar: vagonlar o'tadi — to'g'ri vagon belgi ostiga kelganda «Tashlash»
+  // Sharlar (15.12): poyezd savol vaqti davomida sekin yuradi, tunnelga vaqt tugaganda kiradi; yuk — javob rangidagi vagonga
   bal(X, n) {
-    const qs = X.take('q', n);
-    let i = 0;
     let ok = 0;
-    const korsat = () => {
-      const q = qs[i];
-      const tartib = shuf(q.o.map((_, k) => k));
-      let poz = 0;
-      let tamom = false;
-      const vagonlar = tartib.map((j, m) => h('div.o-vagon', { class: 'o-k' + (j % 4) }, h('span', q.o[j])));
-      const poyezd = h('div.o-poyezd', vagonlar);
-      const tashla = () => {
-        if (tamom) return;
-        tamom = true;
-        const j = tartib[poz % tartib.length];
-        const g = j === q.c;
-        if (g) ok++;
-        vagonlar[poz % tartib.length].classList.add(g ? 'o-jav--togri' : 'o-jav--xato');
-        X.hit(g);
-        X.later(() => (++i >= qs.length ? X.fin(ok / qs.length, qs.length) : korsat()), g ? 900 : 1600);
-      };
-      mount(
-        X.el,
-        h('div.o-sahna.o-sahna--qator', chip('Savol ', i + 1, ' / ', qs.length), chip("To'g'ri: ", ok)),
-        h('p.o-savol__matn', q.q),
-        h('div.o-temiryol', h('i.o-nishon'), poyezd),
-        h('button.o-katta', { type: 'button', onclick: tashla }, 'Yukni tashlash'),
-      );
-      const siljit = () => {
-        if (tamom) return;
-        poz++;
-        poyezd.style.setProperty('--p', poz % tartib.length);
-      };
-      X.tick(siljit, 1300);
-      X.later(() => !tamom && ((tamom = true), X.hit(false), X.later(() => (++i >= qs.length ? X.fin(ok / qs.length, qs.length) : korsat()), 600)), 30000);
-    };
-    korsat();
+    zanjir(X, n, {
+      sek: SEKIN,
+      sahna: (i, N) => [h('div.o-sahna.o-sahna--qator', chip('Savol ', i + 1, ' / ', N), chip("To'g'ri: ", ok)), yolda('bal', SEKIN * 1000)],
+      qadam: g => void (g && ok++),
+    });
   },
-  // Samolyot: 4 yo'lak, bulutlar yaqinlashadi — yo'lakni tanlang
+  // Samolyot: bulutga savol vaqti tugaganda yetadi
   plane(X, n) {
     let ok = 0;
     zanjir(X, n, {
-      sek: 15,
-      sahna: (i, N) => h('div.o-sahna.o-osmon', h('div.o-samolyot', { style: { '--y': ok % 4 } }, '✈'), chip('Bulut ', i + 1, ' / ', N), chip('Tegdi: ', ok)),
-      qadam: g => g && ok++,
+      sek: SEKIN,
+      sahna: (i, N) => [h('div.o-sahna.o-sahna--qator', chip('Bulut ', i + 1, ' / ', N), chip('Tegdi: ', ok)), yolda('plane', SEKIN * 1000)],
+      qadam: g => void (g && ok++),
     });
   },
   // Labirint: har to'g'ri javob — bir qadam oldinga, xato — quvg'inchi yaqinlashadi
@@ -406,8 +364,9 @@ export const MEX = {
   fish(X, n) {
     const tutilgan = [];
     zanjir(X, n, {
-      sahna: () => h('div.o-sahna.o-sahna--qator.o-dengiz', chip('Tutilgan: ', tutilgan.length), chip("Eng og'iri: ", tutilgan.length ? Math.max(...tutilgan).toFixed(1) + ' kg' : '—')),
-      qadam: (g, tez) => g && tutilgan.push(1 + tez * 9 + Math.random() * 2),
+      sek: SEKIN,
+      sahna: () => [h('div.o-sahna.o-sahna--qator.o-dengiz', chip('Tutilgan: ', tutilgan.length), chip("Eng og'iri: ", tutilgan.length ? Math.max(...tutilgan).toFixed(1) + ' kg' : '—')), yolda('fish', SEKIN * 1000)],
+      qadam: (g, tez) => void (g && tutilgan.push(1 + tez * 9 + Math.random() * 2)),
     });
   },
   // Sud zali: to'g'ri — Himoya foydasiga, xato — Ayblov; tarozi og'adi
@@ -436,7 +395,7 @@ export const MEX = {
     let ulandi = 0;
     zanjir(X, n, {
       sahna: () => h('div.o-sahna.o-ishyol', B.slice(0, n).map((b, k) => h('span', { class: k < ulandi ? 'ulandi' : '' }, b))),
-      qadam: g => g && ulandi++,
+      qadam: g => void (g && ulandi++),
     });
   },
   // Yashirin dalil: rasm plitkalar ostida — har savolda bitta plitka ochiladi; erta topish — ko'p ball
@@ -780,4 +739,4 @@ export const TALAB = {
   hang: ['w', 2], ord: ['o', 1], norma: ['q', 2], gold: ['q', 5], race: ['q', 8], byuro: ['q', 4], tower: ['q', 8], fish: ['q', 6], court: ['q', 6], surv: ['q', 8],
   yol: ['q', 8], dalil: ['q', 6], kodeks: ['q', 8],
 };
-export const TAYYOR = { Avto: ['quiz', 'mole', 'gold'], Klassik: ['quiz', 'juft', 'mill'], Qiziqarli: ['race', 'bal', 'fish'], Tezkor: ['quiz', 'plane', 'juft'] };
+export const TAYYOR = { Avto: ['quiz', 'race', 'mill'], Klassik: ['quiz', 'mill', 'court'], Qiziqarli: ['race', 'bal', 'fish'], Tezkor: ['quiz', 'plane', 'tower'] };

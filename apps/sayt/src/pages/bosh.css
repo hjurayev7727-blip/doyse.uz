@@ -420,7 +420,7 @@
 .uy-asos, .uy-yon { display: contents; }
 .uy-asos > *, .uy-yon > * { margin-top: 0; margin-bottom: 0; }
 .uy section > .sek:first-child { margin-top: 0; }
-.uy-hero { order: 0; }
+.uy-hero, .uy-imt { order: 0; }
 .uy-qid--tel { order: 1; }
 .uy-yol { order: 2; }
 .uy-tel-progress { order: 3; }
@@ -444,7 +444,7 @@
 }
 @media (min-width: 1200px) {
   .sahifa.uy { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: var(--s5); align-items: start; }
-  .uy-hero { grid-column: 1 / -1; }
+  .uy-hero, .uy-imt { grid-column: 1 / -1; }
   .uy-asos, .uy-yon { display: flex; flex-direction: column; gap: var(--s5); min-width: 0; }
   .uy-tel-progress { display: none; }
   .uy-kom-progress { display: block; }

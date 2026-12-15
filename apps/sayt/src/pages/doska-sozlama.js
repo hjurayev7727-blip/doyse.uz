@@ -7,7 +7,7 @@ import { ikon } from '../ui/ikon.js';
 import { KUYLAR, SOZ, musiqa } from '../core/ovoz.js';
 import { TEMALAR, temaNamuna } from './doska-tema.js';
 import { MEX_SAHNA } from './doska-sahna.js';
-import { SAVOL_TUR } from './jonli-yangi.js';
+import { SAVOL_TUR } from './savol-yozish.js';
 import { TUR_IKON } from './doska-turlar.js';
 
 const VAQT = [0, 5, 10, 15, 20, 30, 45, 60, 90, 120, 180, 240];

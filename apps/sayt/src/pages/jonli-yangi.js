@@ -8,7 +8,8 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
-import { TALAB, TAYYOR, shakl } from '../oyin/mexanika.js';
+import { TALAB, TAYYOR } from '../oyin/mexanika.js';
+import { savolYozish } from './savol-yozish.js';
 import { MEXANIKA } from '../data/katalog.js';
 import { MEX_SAHNA } from './doska-sahna.js';
 import { KUYLAR, musiqa, qoshiqlarYukla } from '../core/ovoz.js';
@@ -28,20 +29,8 @@ export const REJIMLAR = [
   ['dg', 'Dars doskasi', 'G‘ildirak, katak, quti...', 'kubok'],
   ['zanjir', 'O‘yinlar zanjiri', 'Bir nechta o‘yin ketma-ket', 'oyinlar'],
 ];
-// N6: 7 savol turi
-export const SAVOL_TUR = {
-  test: ['Test', '4 variant'],
-  tf: ['To‘g‘ri / Noto‘g‘ri', '2 variant'],
-  yoz: ['Javob yozish', 'So‘z yoki son'],
-  sl: ['Shkala', 'Son tanlash'],
-  tr: ['Tartiblash', 'To‘g‘ri tartib'],
-  so: ['So‘rovnoma', 'Ballsiz fikr'],
-  bu: ['So‘z buluti', 'Ballsiz so‘zlar'],
-};
 const VAQTLAR = [0, 10, 20, 30, 60];
 const STANDART = { rj: 'oddiy', tm: 20, tema: 'doyse', pt: 1, tz: 1, sr: 0, lb: 1, ism: 'haq', late: 1, tel: 1, pu: 1, jam: 0, hk: 0, hodisa: 1, tel0: 0, mus: 'kutish', mk: '', mv: 10, sc: 'quiz', zanjir: 'Avto', zjam: 0 };
-
-const yangiSavol = (tur = 'test') => ({ tur, q: '', o: tur === 'tr' ? ['', '', ''] : ['', '', '', ''], c: 0, w: '', mn: 0, mx: 100, v: 50, tol: 0, t: null, p: null });
 
 export default async function jonliYangi() {
   const nom = 'Jonli o‘yin ochish';
@@ -62,7 +51,6 @@ export default async function jonliYangi() {
   const st = { ...STANDART, ...(bay ? { tema: 'yangiyil', mus: 'yangiyil' } : {}), ...ox, ...(bay && !ox.bay ? { tema: 'yangiyil', mus: 'yangiyil' } : {}) };
   if (q.get('rj')) st.rj = q.get('rj');
   const tanlangan = new Set((q.get('set') || '').split(',').filter(x => MAV.has(x)));
-  const oz = []; // o'z savollarim
   const fon = ozFon();
   const ildiz = h('div.sahifa.jy');
   const xabar = h('div.jy-xabar', { role: 'status' });
@@ -89,73 +77,16 @@ export default async function jonliYangi() {
     hisob.textContent = tanlangan.size + '/5';
     chizJami();
   }
-  const ozRoyxat = h('div.jy-ozlar');
-  function savolKarta(x, i) {
-    const qayta = () => chizOz();
-    const tur = h('select.kiritma.jy-tur', { 'aria-label': 'Savol turi', onchange: e => (Object.assign(x, yangiSavol(e.target.value), { q: x.q }), qayta()) }, Object.entries(SAVOL_TUR).map(([k, [n]]) => h('option', { value: k, selected: k === x.tur }, n)));
-    const matn = h('textarea.kiritma.jy-q', { rows: 2, maxlength: 240, placeholder: 'Savol matni', oninput: e => ((x.q = e.target.value), chizJami()) }, x.q);
-    let tana = null;
-    if (x.tur === 'test' || x.tur === 'tr' || x.tur === 'so')
-      tana = h(
-        'div.jy-variantlar',
-        x.o.map((v, j) =>
-          h(
-            'label.jy-var',
-            { style: `--r:var(--dt-j${j % 4})` },
-            x.tur === 'test' ? h('input', { type: 'radio', name: 'c' + i, checked: x.c === j, 'aria-label': 'To‘g‘ri javob', onchange: () => (x.c = j) }) : h('span.jy-raqam', x.tur === 'tr' ? j + 1 : shakl(j)),
-            h('input.kiritma', { value: v, maxlength: 90, placeholder: x.tur === 'tr' ? j + 1 + '-o‘rin' : 'Variant ' + (j + 1), oninput: e => (x.o[j] = e.target.value) }),
-            x.o.length > (x.tur === 'tr' ? 3 : 2) && h('button.jy-x', { type: 'button', 'aria-label': 'Variantni olib tashlash', onclick: () => (x.o.splice(j, 1), x.c >= x.o.length && (x.c = 0), qayta()) }, ikon('yop', { o: 16 })),
-          ),
-        ),
-        x.o.length < 6 && h('button.jy-plus', { type: 'button', onclick: () => (x.o.push(''), qayta()) }, ikon('plus', { o: 16 }), 'Variant'),
-      );
-    else if (x.tur === 'tf') tana = h('div.jy-tf', ['To‘g‘ri', 'Noto‘g‘ri'].map((n, j) => h('button.jy-tfb' + (x.c === j ? '.on' : ''), { type: 'button', onclick: () => ((x.c = j), qayta()) }, n)));
-    else if (x.tur === 'yoz') tana = h('input.kiritma', { value: x.w, maxlength: 24, placeholder: 'To‘g‘ri javob (bir so‘z yoki son)', oninput: e => (x.w = e.target.value) });
-    else if (x.tur === 'sl')
-      tana = h(
-        'div.jy-sl',
-        [
-          ['mn', 'Dan'],
-          ['mx', 'Gacha'],
-          ['v', 'To‘g‘ri'],
-          ['tol', '± yaqin'],
-        ].map(([k, n]) => h('label', h('small', n), h('input.kiritma', { type: 'number', value: x[k], oninput: e => (x[k] = Number(e.target.value)) }))),
-      );
-    else if (x.tur === 'bu') tana = h('p.jy-izoh', ikon('chat', { o: 16 }), 'Har kim 1-2 so‘z yozadi, doskada bulut bo‘ladi.');
-    const vaqtS = h('select.kiritma.jy-kichik', { 'aria-label': 'Shu savol vaqti', onchange: e => (x.t = e.target.value === '' ? null : Number(e.target.value)) }, h('option', { value: '' }, 'Vaqt: umumiy'), [5, 10, 15, 20, 30, 45, 60, 90, 120, 180, 240, 0].map(t => h('option', { value: t, selected: x.t === t }, t ? t + ' s' : 'Vaqtsiz')));
-    const ballS =
-      x.tur !== 'so' &&
-      x.tur !== 'bu' &&
-      h(
-        'select.kiritma.jy-kichik',
-        { 'aria-label': 'Shu savol balli', onchange: e => (x.p = e.target.value === '' ? null : Number(e.target.value)) },
-        h('option', { value: '' }, 'Ball: umumiy'),
-        [
-          [1, 'Oddiy'],
-          [2, '×2'],
-          [0, 'Ballsiz'],
-        ].map(([v, n]) => h('option', { value: v, selected: x.p === v }, n)),
-      );
-    return h(
-      'div.jy-savol',
-      h('div.jy-savol__bosh', h('span.jy-n', i + 1), tur, vaqtS, ballS, h('button.jy-x', { type: 'button', 'aria-label': 'Savolni o‘chirish', onclick: () => (oz.splice(i, 1), chizOz()) }, ikon('yop', { o: 18 }))),
-      matn,
-      tana,
-    );
-  }
-  function chizOz() {
-    mount(ozRoyxat, oz.map(savolKarta), h('div.jy-qosh', Object.entries(SAVOL_TUR).map(([k, [n, iz]]) => h('button.jy-qoshb', { type: 'button', onclick: () => (oz.push(yangiSavol(k)), chizOz(), ozRoyxat.querySelector('.jy-savol:last-of-type textarea')?.focus()) }, ikon('plus', { o: 16 }), h('b', n), h('small', iz)))));
-    chizJami();
-  }
+  const ozSavol = savolYozish({ ozgar: () => chizJami() });
   const jami = h('span.jy-jami');
   function chizJami() {
-    const n = oz.filter(x => x.q.trim().length >= 3).length;
+    const n = ozSavol.tayyor().length;
     jami.textContent = (tanlangan.size ? tanlangan.size + ' mavzu' : '') + (tanlangan.size && n ? ' + ' : '') + (n ? n + ' savol' : '') || 'Savol tanlanmagan';
   }
   const savolBolim = h(
     'section.jy-bolim',
     h('header.jy-bolim__bosh', h('span.jy-qadam', '1'), h('h2', 'Savollar'), jami),
-    h('div.jy-ikki', h('div', h('div.jy-qator', ikon('qidiruv', { o: 18 }), qidir, hisob), royxat), h('div', h('h3.jy-kichik-s', ikon('qalam', { o: 18 }), 'O‘zim yozaman'), ozRoyxat)),
+    h('div.jy-ikki', h('div', h('div.jy-qator', ikon('qidiruv', { o: 18 }), qidir, hisob), royxat), h('div', h('h3.jy-kichik-s', ikon('qalam', { o: 18 }), 'O‘zim yozaman'), ozSavol.node)),
   );
 
   /* ---------- 2. Rejim ---------- */
@@ -346,17 +277,7 @@ export default async function jonliYangi() {
 
   /* ---------- Ochish ---------- */
   const ochish = async e => {
-    const qs = oz
-      .filter(x => x.q.trim().length >= 3)
-      .map(x => {
-        const r = { tur: x.tur, q: x.q, ...(x.t != null ? { t: x.t } : {}), ...(x.p != null ? { p: x.p } : {}) };
-        if (x.tur === 'test') Object.assign(r, { o: x.o.filter(Boolean), c: x.c });
-        if (x.tur === 'tr' || x.tur === 'so') r.o = x.o.filter(Boolean);
-        if (x.tur === 'tf') r.c = x.c;
-        if (x.tur === 'yoz') r.w = x.w;
-        if (x.tur === 'sl') Object.assign(r, { mn: x.mn, mx: x.mx, v: x.v, tol: x.tol });
-        return r;
-      });
+    const qs = ozSavol.tayyor();
     if (!tanlangan.size && !qs.length) return mount(xabar, h('p.imt-ogoh', 'Mavzu tanlang yoki savol yozing.'));
     if (st.rj === 'zanjir' && !tanlangan.size) return mount(xabar, h('p.imt-ogoh', 'O‘yinlar zanjiri uchun mavzu tanlang.'));
     const b = e.currentTarget;
@@ -377,7 +298,6 @@ export default async function jonliYangi() {
 
   hammasi();
   chizM();
-  chizOz();
   mount(
     ildiz,
     sarlavha({ yol: YOL, nom }),

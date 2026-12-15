@@ -59,7 +59,7 @@ export default async function bosh() {
 
   // 12.12 (Sultan: «bloklar qoladi, takrorlar o'chadi»): har havola bosh sahifada bir marta — tepadagi kartalarda bor narsa
   // Ommabopda, Ommabopdagisi Bo'limlar misollarida qaytmaydi (Kunlik test avval 4, Sinov 3 marta chiqardi).
-  const korildi = new Set(kirgan ? YOL.map(x => x.url) : []);
+  const korildi = new Set([...IMTIHON, ...(kirgan ? YOL : [])].map(x => x.url));
   const yangi = x => !korildi.has(x.url) && korildi.add(x.url);
   const kartalarT = kartalar.filter(yangi);
   kartalar.splice(0, kartalar.length, ...kartalarT);
@@ -92,6 +92,7 @@ export default async function bosh() {
     node: h(
       'div.sahifa.uy',
       hero,
+      h('section.uy-imt', { 'aria-labelledby': 'uy-imt' }, sekSarlavha('Imtihon formatidagi testlar', { id: 'uy-imt' }), h('div.bk-tor.bk-tor--3', ...IMTIHON.map(bkKarta))),
       bayrammi() ? bayramBanner(kirgan) : null, // Y16 (15.12)
       h(
         'div.uy-asos',
@@ -173,16 +174,24 @@ function reytingBanner(st) {
   );
 }
 
+/** 15.12 (Sultan): hero ostida — imtihon formatidagi testlar; mavjud Sertifikat sahifalariga. */
+const IMTIHON = [
+  { nom: 'To‘liq sinov imtihoni', izoh: 'Haqiqiy imtihon kabi: 45 savol, 90 daqiqa', url: '/sertifikat/sinov', rasm: '/rasm/muqova/b-aplus.webp', ikon: 'sertifikat', rang: '#C99400' },
+  { nom: '40 qonun bo‘yicha', izoh: 'Har bir qonun uchun alohida test', url: '/sertifikat/qonunlar', rasm: '/rasm/muqova/kh.webp', ikon: 'tarozi', rang: '#C99400' },
+  { nom: 'Mavzu bo‘yicha', izoh: '8–11-sinf darsliklari mavzulari', url: '/sertifikat#sert-tab', rasm: '/rasm/kampus/kutubxona.webp', ikon: 'maqola', rang: '#C99400' },
+];
+
 /** H6: bo'lim kartasi — rasm + nom + bir qator; butun karta bosiladi. Bo'lim rangi faqat belgida (P4). */
 const BK_RASM = { sertifikat: 'b-aplus', fanlar: 'b-fanlar', dars: 'b-seminar', kurslar: 'k-ai-yurist', oyinlar: 'b-duel', studiya: 'b-akademiya' };
 const BK_IZOH = { sertifikat: 'Darsliklar, 40 qonun, sinov', fanlar: '29 ta huquq fani', dars: 'Guruh darslari va vazifalar', kurslar: 'Kasbiy rivojlanish', oyinlar: 'Yakka va sinf bilan jonli', studiya: "O'yin va dars yaratish" };
-function bolimKarta(b) {
+const bolimKarta = b => bkKarta({ ...b, rasm: `/rasm/muqova/${BK_RASM[b.id] || 'b-fanlar'}.webp`, izoh: BK_IZOH[b.id] || b.tavsif });
+function bkKarta(b) {
   return h(
     'a.bk',
     { href: b.url, style: { '--r': b.rang } },
-    h('img.bk__rasm', { src: `/rasm/muqova/${BK_RASM[b.id] || 'b-fanlar'}.webp`, alt: '', loading: 'lazy', decoding: 'async', width: 320, height: 180 }),
+    h('img.bk__rasm', { src: b.rasm, alt: '', loading: 'lazy', decoding: 'async', width: 320, height: 180 }),
     h('span.bk__bel', ikon(b.ikon, { o: 20 })),
-    h('span.bk__mt', h('strong', b.nom), h('span', BK_IZOH[b.id] || b.tavsif)),
+    h('span.bk__mt', h('strong', b.nom), h('span', b.izoh)),
   );
 }
 

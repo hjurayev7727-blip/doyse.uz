@@ -12,13 +12,19 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, tugma, xato } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
-import { TURLAR, oyinNomi, daqiqa, nomYangila } from '../core/darsQurish.js';
+import { bayrammi } from '../core/bayram.js';
+import { TURLAR, OYINLAR, oyinNomi, daqiqa, nomYangila } from '../core/darsQurish.js';
 
 const QA = ['zanjir', 'sorov'];
 const JAVOB = ['ochiq', 'ovoz', 'bulut', 'belgi', 'jadval'];
 const TAVSIF = { quiz: 'Tez javob — ko‘proq ball', mill: 'Narvon bo‘ylab, 50/50 yordam', court: 'Ayblov va Himoya', race: 'Har to‘g‘ri javob — oldinga' };
 const RANG = ['#e21b3c', '#1368ce', '#d89e00', '#26890c', '#7b3fbf', '#0e8f8f'];
 const DAY = 864e5;
+/** Tezlik — savol vaqti (soniya); harakatli o'yinlar (poyezd, samolyot, baliq) ham shu vaqtda yuradi. */
+const TEZLIK = [[45, 'Sekin · 45 s'], [30, 'O‘rta · 30 s'], [20, 'Tez · 20 s']];
+const TEZ_K = 'dy_dars_tezlik';
+const tezlik = () => TEZLIK.find(([t]) => t === Number(localStorage.getItem(TEZ_K)))?.[0] || TEZLIK[0][0];
+const savolli = x => x.t !== 'zanjir' || OYINLAR.some(([k]) => k === x.k);
 const qisqaGap = t => {
   const g = String(t || '').split(/(?<=[.!?])\s+/)[0] || '';
   return g.length > 140 ? g.slice(0, 139).replace(/\s+\S*$/, '') + '…' : g;
@@ -72,11 +78,6 @@ function guruhTanla(l, EF, G) {
 }
 
 const liveSet = EF => api('web.dars.live', { token: S.token, id: EF.id, i: EF.i, j: EF.j || 0, code: EF.code || '', codes: EF.codes, v: EF.v, t0: EF.t0, cls: EF.cls || '' });
-const grp = (l, i) => {
-  let j = i;
-  while (j < l.sg.length && QA.includes(l.sg[j].t)) j++;
-  return Math.max(j, i + 1);
-};
 const quizOf = set =>
   bir('ro', () => apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}))).then(R => (R.list || []).find(g => g.fan + '-' + g.t === set && g.type === 'quiz')?.id || '');
 
@@ -115,7 +116,7 @@ function doska(l, EF) {
 
   async function xona(o) {
     // S1 (12.12): butun dars — bitta PIN: oldingi xona kodi qayta ishlatiladi, talabalar chiqib ketmaydi
-    const r = await api('web.live.new', { token: S.token, stok: S.stok, teams: EF.jamoa || 0, code: EF.codes.at(-1) || '', ...o });
+    const r = await api('web.live.new', { token: S.token, stok: S.stok, code: EF.codes.at(-1) || '', ...o });
     if (!r.ok) return (ayt(xatoMatni(r.err) || 'Xona ochilmadi.'), null);
     EF.code = r.code;
     if (!EF.codes.includes(r.code)) EF.codes = [...EF.codes, r.code];
@@ -126,32 +127,40 @@ function doska(l, EF) {
   const doskagaOt = async c => {
     EF.ichki = c;
     const { doskaSahifa } = await import('./jonli.js');
-    const G = l.sg.slice(EF.i, grp(l, EF.i));
+    const i = EF.i;
     const r = await doskaSahifa(c, {
       ichki: true,
-      nomlar: G.map(x => x.name), // doskada o'yin turi emas, dars bosqichining nomi (masalan «Kirish so'rovi»)
-      turlar: G.map(x => (x.t === 'sorov' ? 'Savol-javob' : '')),
+      nomlar: [s().name], // doskada o'yin turi emas, dars bosqichining nomi (masalan «Kirish so'rovi»)
       qayt: () => ((EF.ichki = ''), chiz()),
-      keyingi: () => {
-        EF.ichki = '';
-        const j = QA.includes(s().t) ? grp(l, EF.i) : EF.i + 1;
-        EF.code = '';
-        if (j >= l.sg.length) yakunla(true);
-        else go(j);
-      },
+      keyingi: keyingiBosqich,
     });
-    if (EF.ichki === c) mount(asosiy, r.node);
+    if (EF.ichki !== c || EF.i !== i) return; // yuklanguncha boshqa bosqich tanlangan
+    mount(asosiy, r.node);
+    chiz();
   };
-  async function oyinXona() {
-    if (!l.set) return ayt('Darsda mavzu tanlanmagan.');
-    const G = l.sg.slice(EF.i, grp(l, EF.i));
-    const c = await xona({ sets: [l.set], chain: G.map(x => ({ k: x.t === 'sorov' ? 'quiz' : x.k, n: x.n })) });
-    if (c) doskagaOt(c);
-  }
-  async function savolXona() {
-    const gid = await quizOf(l.set);
-    if (!gid) return ayt('Bu mavzuda viktorina topilmadi.');
-    const c = await xona({ gid });
+  const keyingiBosqich = () => {
+    EF.ichki = '';
+    EF.code = '';
+    if (EF.i + 1 >= l.sg.length) yakunla(true);
+    else go(EF.i + 1);
+  };
+  // ustozning o'z savollari: keyingi o'yin oldingi o'yin to'xtagan savoldan davom etadi (tugasa — boshidan)
+  const ozSavollar = () => {
+    const j = l.sg.slice(0, EF.i).reduce((a, x) => a + (QA.includes(x.t) ? x.n : 0), 0) % l.qs.length;
+    return [...l.qs.slice(j), ...l.qs.slice(0, j)];
+  };
+  // 15.12: har bosqich — o'z xonasi (PIN bitta), shuning uchun chapda tanlangan o'yin va doskadagi o'yin doim bir xil.
+  // Savolli o'yinlar savol-javob xonasida: savol doskada va telefonda birga; juftlash, tasnif kabilar — zanjir xonasida.
+  async function xonaOch() {
+    const x = s();
+    if (!l.set && !(l.qs?.length && savolli(x))) return ayt('Darsda mavzu tanlanmagan.');
+    if (!savolli(x)) {
+      const c = await xona({ sets: [l.set], chain: [{ k: x.k, n: x.n }], teams: EF.jamoa || 0 });
+      return c && doskagaOt(c);
+    }
+    const manba = l.qs?.length ? { qs: ozSavollar(), faqatOz: 1 } : { gid: await quizOf(l.set) };
+    if (manba.gid === '') return ayt('Bu mavzuda viktorina topilmadi.');
+    const c = await xona({ ...manba, title: x.name, sc: x.k || 'quiz', o: { tema: bayrammi() ? 'yangiyil' : 'doyse', tm: tezlik(), jam: EF.jamoa || 0, mk: 'q', mv: x.t === 'sem' ? 10 : x.n } });
     if (c) doskagaOt(c);
   }
   async function pult() {
@@ -164,10 +173,7 @@ function doska(l, EF) {
     if (!EF.code || !(QA.includes(s().t) || ['nazorat', 'sem'].includes(s().t))) return;
     const r = await api('live.state', { code: EF.code, host: 1, token: S.token, stok: S.stok });
     if (!r.ok || r.ph !== 'end') return;
-    const j = QA.includes(s().t) ? grp(l, EF.i) : EF.i + 1;
-    EF.code = '';
-    if (j >= l.sg.length) yakunla(true);
-    else go(j);
+    keyingiBosqich();
   }
 
   async function yakunla(tasdiqlangan) {
@@ -187,23 +193,22 @@ function doska(l, EF) {
   /* ---- bosqich ko'rinishlari ---- */
   // S1: dars PIN i bitta — bosqichlar orasida ham ko'rinib turadi
   const kodQuti = (c = EF.code || EF.codes.at(-1)) => (c ? h('div.ef-kod', h('span', 'Telefonda: ', h('strong', location.host + '/kod')), h('b', c.slice(0, 3) + ' ' + c.slice(3))) : tugma('Telefonlarni ulash', { tur: 'oq', kichik: true, ikonka: 'qr', onclick: pult }));
+  const tezlikTanla = x => savolli(x) && h('label.ef-jamoa', h('span', 'Tezlik'), h('select.kiritma.kiritma--kichik', { 'aria-label': 'Savol vaqti', onchange: e => localStorage.setItem(TEZ_K, e.target.value) }, TEZLIK.map(([t, n]) => h('option', { value: t, selected: t === tezlik() }, n))));
   const katta = (nom, izoh, ...q) => h('section.ef-katta', h('h1', nom), izoh ? h('p.ef-izoh', izoh) : null, ...q);
 
   const KORINISH = {
     zanjir: () => {
-      const G = l.sg.slice(EF.i, grp(l, EF.i));
       const x = s();
       return katta(
         x.name,
         x.t === 'zanjir' ? TAVSIF[x.k] || oyinNomi(x.k) : 'Har kim o‘z telefonida javob beradi',
         h('p.ef-meta', x.n + ' savol · ' + daqiqa(x) + ' daqiqa'),
         x.t === 'zanjir' ? h('img.ef-rasm', { src: '/rasm/oyin/' + x.k + '.webp', alt: '', width: 320, height: 180, onerror: e => e.target.remove() }) : null,
-        G.length > 1 ? h('p.ef-izoh', 'Bitta xonada: ' + G.map(y => y.name).join(' → ')) : null,
-        EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { ikonka: 'strelka', onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tugma('Xonani ochish', { ikonka: 'oyinlar', onclick: oyinXona })),
+        EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { ikonka: 'strelka', onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tezlikTanla(x), tugma('Xonani ochish', { ikonka: 'oyinlar', onclick: xonaOch })),
       );
     },
-    nazorat: () => katta(s().name, '10 savol · har kim o‘z telefonida · baho jurnalga', EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tugma('Xonani ochish', { ikonka: 'oyinlar', onclick: savolXona }))),
-    sem: () => katta('Klassik seminar', 'Viktorina · javoblar doskada · 100 ball', EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tugma('Seminarni ochish', { ikonka: 'oyinlar', onclick: savolXona }))),
+    nazorat: () => katta(s().name, '10 savol · har kim o‘z telefonida · baho jurnalga', EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tezlikTanla(s()), tugma('Xonani ochish', { ikonka: 'oyinlar', onclick: xonaOch }))),
+    sem: () => katta('Klassik seminar', 'Viktorina · javoblar doskada · 100 ball', EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tezlikTanla(s()), tugma('Seminarni ochish', { ikonka: 'oyinlar', onclick: xonaOch }))),
     kazus: () => {
       const joy = h('div.ef-matn', h('p.kichik', 'Yuklanmoqda…'));
       bir('kz', () => getJ('/data/kazus.json')).then(KZ => {
@@ -350,6 +355,7 @@ function doska(l, EF) {
     );
     soat.textContent = qoldi();
     mount(rels, l.sg.map((y, i) => h('button.ef-rel' + (i === EF.i ? '.ef-rel--faol' : i < EF.i ? '.ef-rel--otdi' : ''), { type: 'button', 'aria-current': i === EF.i ? 'step' : null, onclick: () => go(i) }, h('span', String(i + 1)), h('b', y.name))));
+    ildiz.classList.toggle('ef--oyin', !!EF.ichki); // o'yin paytida ortiqcha sarlavha va pastki qator yashiriladi
     if (!EF.ichki) mount(asosiy, (KORINISH[x.t] || (() => katta(x.name, '')))());
     mount(oyoq, tugma('Oldingi', { tur: 'oq', onclick: () => go(EF.i - 1), disabled: EF.i === 0 }), h('span.ef-bo'), oxirgi ? (x.t === 'uy' ? null : tugma('Darsni yakunlash', { ikonka: 'tasdiq', onclick: () => yakunla(true) })) : tugma('Keyingi', { ikonka: 'strelka', onclick: () => go(EF.i + 1) }));
   }

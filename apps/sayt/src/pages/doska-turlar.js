@@ -1,7 +1,7 @@
 // N6/N20/N21/N14 (14.12): doskada 7 savol turi (savol va javob ochilishi), savol taxtasi va o'z tezligida poyga.
 // Matn kam: shakl + rang + son; javob ochilganda diagramma yoki sahna effekti.
 import { h } from '../core/dom.js';
-import { shakl } from '../oyin/mexanika.js';
+import { shakl } from '../oyin/shakl.js';
 import { avatar } from './doska-sahna.js';
 
 const ulush = (a, b) => (b ? a / b : 0);

@@ -519,6 +519,7 @@
 /* G20: dars doskasi ichida */
 .ef-asosiy:has(.jl-doska--ichki) { padding: 0; }
 .jl-doska--ichki { min-height: 100%; border-radius: 0; }
+@media (min-width: 1001px) and (min-height: 560px) { .jl-doska.jl-doska--ichki:not(:has(.ds-yakun)) { height: calc(100dvh - 4px); } }
 .jl-doska--ichki .jl-katta-kod { font-size: clamp(48px, 7vw, 96px); }
 
 /* G19 jonli doska: umumiy hisob, javob soni chizig'i (yashil/qizil), lenta */

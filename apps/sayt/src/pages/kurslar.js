@@ -8,7 +8,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { songgiQosh } from '../core/malumot.js';
 import { ikon } from '../ui/ikon.js';
 import { apiGet } from '../core/api.js';
-import { sarlavha, blok, bosh, tugma, xabarnoma, progress, bolimBosh, sekSarlavha } from '../ui/komponent.js';
+import { sarlavha, blok, bosh, tugma, xabarnoma, progress, bolimBosh, sekSarlavha, kirishUrl } from '../ui/komponent.js';
 
 // Manba: GET /api?action=ak → { kurslar: [{ kod, nom, turi, yonalish, tayyor, davomiylik, hidden }] } (eski Akademiya).
 async function royxat() {
@@ -124,7 +124,7 @@ async function kursSahifa(L, kod) {
         tez
           ? tugma('Ochilganda xabar bering', { ikonka: 'qongiroq', onclick: () => xabarnoma('Kurs ochilganda Telegram orqali xabar beramiz') })
           : !kirganmi()
-            ? tugma('Kirish va boshlash', { href: '/kirish?qayt=' + encodeURIComponent('/kurslar/' + kod), ikonka: 'strelka' })
+            ? tugma('Boshlash', { href: kirishUrl('/kurslar/' + kod), ikonka: 'strelka' })
             : // P9 (12.12): tugma yozuvi holatga mos — olingan kursda «Boshlash/Davom ettirish», olinmaganda bepul modul tugagach «Sotib olish»
               tugma(egasi || bepulKeyingi ? (tayyor ? 'Davom etish' : 'Boshlash') : 'Sotib olish', { href: url(keyingi?.id), ikonka: egasi || bepulKeyingi ? 'strelka' : 'hamyon' }),
       ),

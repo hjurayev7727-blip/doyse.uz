@@ -2,6 +2,7 @@
 import { h, son } from '../core/dom.js';
 import { xatoMatni } from '../core/api.js';
 import { kirganmi } from '../core/sessiya.js';
+import { bor } from '../core/router.js';
 import { ikon } from './ikon.js';
 
 /** Sahifa sarlavhasi: non yo'li (J17, faqat kompyuterda ko'rinadi) + sarlavha + izoh + o'ng tomonda amal. */
@@ -142,13 +143,16 @@ export function xato(err, qayta) {
   );
 }
 
+/** Kirish sahifasi manzili: kirgach foydalanuvchi aynan shu joyga (so'rovi bilan) qaytadi. */
+export const kirishUrl = (url = location.pathname + location.search) => '/kirish?qayt=' + encodeURIComponent(url);
+
 /** K21: mehmon faqat ko'radi — ishlatish uchun kirish. Bosilganda shu oyna chiqadi. */
 export function kirishKerak(nima = 'Bu sahifadan foydalanish') {
   return h(
     'div.kirish-kerak',
     h('img.kirish-kerak__rasm', { src: '/rasm/maskot.webp', alt: '', width: 72, height: 72 }),
     h('div', h('strong', nima + ' uchun hisobingizga kiring'), h('p', 'Telegram yoki Google orqali, parolsiz — 10 soniya.')),
-    tugma('Kirish', { href: '/kirish?qayt=' + encodeURIComponent(location.pathname) }),
+    tugma('Kirish', { href: kirishUrl() }),
   );
 }
 
@@ -157,7 +161,7 @@ export function kirganda(fn) {
   return e => {
     if (kirganmi()) return fn(e);
     e?.preventDefault?.();
-    location.assign('/kirish?qayt=' + encodeURIComponent(location.pathname));
+    bor(kirishUrl());
   };
 }
 

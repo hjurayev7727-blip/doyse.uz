@@ -10,6 +10,7 @@ import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, tugma, xato } from '../ui/komponent.js';
+import { tgUlash } from '../ui/ulashish.js';
 import { ikon } from '../ui/ikon.js';
 
 const YOL = [
@@ -37,6 +38,8 @@ export const UTUR = [
   ['soz', "So'z topish", 'Harflar orasidan so‘z', 'word'],
   ['omad', "Omad g'ildiragi", 'Ro‘yxatdan tasodifiy tanlash', 'ord'],
 ];
+/** 15.12: yangi o'yinda taklif qilinadigan, to'liq tekshirilgan turlar; qolganlari faqat eski o'yinlarni ochish va tahrirlash uchun. */
+const KORINADI = ['quiz', 'millioner', 'bahs', 'tf', 'tasnif', 'xotira', 'juft', 'tartib'];
 const turi = t => UTUR.find(x => x[0] === t) || UTUR[0];
 /** S22 (13.12): o'yin turi rasm bilan tanlanadi; tanlov eslab qolinadi (dy_yr_tur) */
 const RASM = { quiz: 'quiz', millioner: 'mill', bahs: 'court', bosh: 'norma', gildirak: 'bal', katak: 'tower', quti: 'gold', tf: 'surv', norma: 'kodeks', tasnif: 'tas', guruh: 'byuro', xotira: 'xot', juft: 'juft', tartib: 'ord', anagram: 'ana', kross: 'hang', soz: 'maze', omad: 'race' };
@@ -44,8 +47,7 @@ const RASM = { quiz: 'quiz', millioner: 'mill', bahs: 'court', bosh: 'norma', gi
 const GURUH = [
   [['q', 'tf'], 'Savol-javob'],
   [['cat', 'pair'], 'Toifalash va juftlash'],
-  [['word', 'nrm'], 'So‘z va matn'],
-  [['ord'], 'Tartib va tanlash'],
+  [['ord'], 'Tartib'],
 ];
 const XATO = {
   title: 'Nomini yozing (kamida 3 harf).',
@@ -71,7 +73,7 @@ export default async function yarat({ p, query }) {
   const id = query.get('id') || '';
   const nusxa = query.get('nusxa') || '';
   const urlTur = UTUR.some(x => x[0] === query.get('tur'));
-  const eslangan = UTUR.some(x => x[0] === localStorage.getItem('dy_yr_tur')) ? localStorage.getItem('dy_yr_tur') : 'quiz';
+  const eslangan = KORINADI.includes(localStorage.getItem('dy_yr_tur')) ? localStorage.getItem('dy_yr_tur') : 'quiz';
   let G = { tayyorTur: urlTur, type: urlTur ? query.get('tur') : eslangan, title: '', set: { tm: 0, sh: 1 }, items: [], cats: ['', ''], pairs: [], pub: 0 };
   if (id) {
     const g = await api('ug.get', { id });
@@ -100,7 +102,7 @@ function forma(G) {
         h('legend', gnom),
         h(
           'div.g-format',
-          ...UTUR.filter(t => kodlar.includes(t[3])).map(t =>
+          ...UTUR.filter(t => kodlar.includes(t[3]) && KORINADI.includes(t[0])).map(t =>
             h('label.g-variant.g-variant--rasm', h('input', { type: 'radio', name: 'yr-tur', value: t[0], checked: t[0] === G.type, disabled: !!G.id, onchange: () => ((G.type = t[0]), localStorage.setItem('dy_yr_tur', t[0]), (G.items = []), (G.pairs = []), chiz(), korsat(2)) }), h('img', { src: '/rasm/oyin/' + (RASM[t[0]] || 'quiz') + '.webp', alt: '', loading: 'lazy', width: 160, height: 90 }), h('span', h('strong', t[1]), h('small', t[2]))),
           ),
         ),
@@ -210,7 +212,7 @@ function forma(G) {
         h(
           'div.imt-ball__amal',
           tugma('Nusxalash', { tur: 'oq', kichik: true, onclick: () => navigator.clipboard?.writeText(url) }),
-          tugma('Telegramda ulashish', { tur: 'oq', kichik: true, href: 'https://t.me/share/url?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(G.title) }),
+          tugma('Telegramda ulashish', { tur: 'oq', kichik: true, href: tgUlash(url, G.title) }),
           tugma("O'ynab ko'rish", { kichik: true, href: '/u/' + r.id }),
           tugma('Ishlarim', { tur: 'oq', kichik: true, href: '/studiya?tab=mening' }),
         ),

@@ -7,6 +7,7 @@ import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, tugma, blok, qator, qadamlar } from '../ui/komponent.js';
+import { tgUlash } from '../ui/ulashish.js';
 import { ikon } from '../ui/ikon.js';
 import { duelChaqir } from '../ui/odamtanla.js';
 
@@ -100,7 +101,7 @@ async function jonli(id) {
           h(
             'div.imt-ball__amal',
             tugma('Nusxa olish', { ikonka: 'ulash', onclick: () => navigator.clipboard?.writeText(link) }),
-            tugma('Telegramda yuborish', { tur: 'oq', ikonka: 'telegram', href: 'https://t.me/share/url?url=' + encodeURIComponent(link) + '&text=' + encodeURIComponent('Doyse duelga chaqiraman!') }),
+            tugma('Telegramda yuborish', { tur: 'oq', ikonka: 'telegram', href: tgUlash(link, 'Doyse duelga chaqiraman!') }),
             tugma('Bekor qilish', { tur: 'oq', onclick: async () => (await api('duel.cancel', { stok: S.stok, id }), bor('/duel')) }),
           ),
         ),

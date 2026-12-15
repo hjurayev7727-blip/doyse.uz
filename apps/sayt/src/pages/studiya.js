@@ -10,28 +10,16 @@ import { fanlar } from '../core/malumot.js';
 import { bolimBosh, sekSarlavha, sohaKartaV, ommabopQator, kirishKerak, bosh, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { api, apiGet } from '../core/api.js';
+import { bor } from '../core/router.js';
+import { OZ_K, oyinTanlovi } from '../core/darsQurish.js';
 
 const TURLAR = [
-  { id: 'dars', nom: 'Dars', tavsif: '10 formatdan biri: ma’ruza, seminar, kazus, mini sud…', rasm: '/rasm/oyin/byuro.webp' },
+  { id: 'dars', nom: 'Dars', tavsif: '3 qadam: mavzu, savollar, o‘yin uslubi', rasm: '/rasm/oyin/byuro.webp' },
   { id: 'jonli', nom: "Jonli o'yin", tavsif: 'Sinf PIN bilan qo‘shiladi, doskada natija', rasm: '/rasm/oyin/race.webp' },
   { id: 'maruza', nom: "Jonli ma'ruza", tavsif: 'Slaydlar doskada, pult telefonda, ichida savollar', rasm: '/rasm/kampus/auditoriya.webp' },
   { id: 'viktorina', nom: 'Test / viktorina', tavsif: 'Istalgan o‘yin mexanikasida o‘ynaladi', rasm: '/rasm/oyin/quiz.webp' },
   { id: 'kazus', nom: 'Kazus', tavsif: 'Holat → savol → ochiq javob, AI baho', rasm: '/rasm/oyin/dalil.webp' },
   { id: 'kartochka', nom: 'Kartochkalar', tavsif: 'Atama va ta’riflarni yodlash to‘plami', rasm: '/rasm/oyin/juft.webp' },
-];
-
-/** 10 ta dars formati (generator 2-qadami). */
-const FORMATLAR = [
-  ['maruza', "Ochiq ma'ruza", 'Slaydlar + ichida tekshiruv savollari'],
-  ['seminar', 'Seminar', 'Savol-javob, guruhlarda muhokama'],
-  ['kazus', 'Kazus darsi', 'Masala → qoida → qo‘llash → xulosa'],
-  ['sud', 'Mini sud', 'Prokuror, advokat, sudya rollari, sinf hukmi'],
-  ['tergov', 'Tergov', 'Jinoyat ishi, dalillar, verdikt'],
-  ['debat', 'Debat', 'Ikki jamoa, dalillar va rad etish'],
-  ['oyinli', "O'yinli dars", '3, 5 yoki 7 o‘yin zanjiri'],
-  ['jigsaw', 'Jigsaw', 'Har guruh bir qismni o‘rganib boshqalarga o‘rgatadi'],
-  ['teskari', 'Teskari sinf', 'Uyda material, darsda amaliyot'],
-  ['nazorat', 'Nazorat', '10 savol, baho jurnalga'],
 ];
 
 /** Tayyor qoliplar: Jazo tayinlash darsi — bitta namuna (J6: forma yoki AI to'ldiradi). */
@@ -105,7 +93,7 @@ export default async function studiya({ query }) {
     ichkiTab,
     ...[ichi].flat(),
   );
-  return { title: 'Studiya', desc: "Dars generatori: 10 format, tayyor qoliplar, jonli o'yin va jonli ma'ruza. Bepul limit bilan hamma uchun.", node };
+  return { title: 'Studiya', desc: "Uch qadamda dars yaratish, tayyor qoliplar, jonli o'yin va jonli ma'ruza. Bepul limit bilan hamma uchun.", node };
 }
 
 function yaratish(F, tanlangan, format, fanId) {
@@ -170,93 +158,6 @@ const qolipUrl = q =>
       ? oyna('dars')
       : '/studiya?tur=dars&format=' + (QOLIP_FORMAT[q.id] || 'maruza') + '#st-gen';
 
-/** Dars generatori: 3 qadam (my.gov forma kabi — raqamlangan bloklar, bitta asosiy tugma).
- *  Tanlov /studiya/dars/yangi?set=<fan-mavzu>&tpl=…&n=…&pre=… ga uzatiladi (darsYasash). */
-function generator(F, boshFormat, boshFan) {
-  const mavzu = h('select.kiritma#g-mavzu', { name: 'set', required: true, disabled: true }, h('option', { value: '' }, 'Avval fanni tanlang'));
-  let ROY = null;
-  const toldir = async fanId => {
-    mavzu.replaceChildren(h('option', { value: '' }, fanId ? 'Yuklanmoqda…' : 'Avval fanni tanlang'));
-    mavzu.disabled = true;
-    if (!fanId) return;
-    ROY ||= await apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}));
-    const kor = new Set();
-    const L = (ROY.list || []).filter(g => g.fan === fanId && !kor.has(g.t) && kor.add(g.t));
-    mavzu.replaceChildren(
-      h('option', { value: '' }, L.length ? 'Mavzuni tanlang' : 'Bu fanda mavzular hali yo‘q'),
-      ...L.map(g => h('option', { value: g.fan + '-' + g.t }, g.title)),
-    );
-    mavzu.disabled = !L.length;
-    bosh0.replaceChildren(...(L.length ? [] : [aiBosh(F.find(f => f.id === fanId)?.n || '')]));
-  };
-  const bosh0 = h('div.g-bosh');
-  const fan = h(
-    'select.kiritma#g-fan',
-    { name: 'fan', required: true, onchange: e => toldir(e.target.value) },
-    h('option', { value: '' }, 'Fanni tanlang'),
-    ...F.map(f => h('option', { value: f.id }, f.n)),
-  );
-  const fmt = FORMATLAR.some(f => f[0] === boshFormat) ? boshFormat : 'maruza';
-  const zanjir = h(
-    'div.g-zanjir',
-    { hidden: fmt !== 'oyinli' },
-    h('label', h('span', "O'yinlar soni"), h('select.kiritma', { name: 'n' }, ...['3', '5', '7'].map(v => h('option', { value: v, selected: v === '5' }, v + " ta o'yin")))),
-    h(
-      'label',
-      h('span', "O'yinlar to'plami"),
-      h(
-        'select.kiritma',
-        { name: 'pre' },
-        ...[
-          ['Avto', 'Avto (har safar boshqacha)'],
-          ['Klassik', 'Klassik: Viktorina, Millioner, Sud zali…'],
-          ['Qiziqarli', 'Qiziqarli: Poyga, Sharlar, Baliq…'],
-          ['Tezkor', 'Tezkor: qisqa o‘yinlar'],
-        ].map(([v, n]) => h('option', { value: v }, n)),
-      ),
-    ),
-  );
-  const format = h(
-    'div.g-format',
-    { role: 'radiogroup', 'aria-label': 'Dars formati', onchange: e => (zanjir.hidden = e.target.value !== 'oyinli') },
-    ...FORMATLAR.map(([id, nom, izoh]) =>
-      h('label.g-variant', h('input', { type: 'radio', name: 'format', value: id, checked: id === fmt }), h('span', h('strong', nom), h('small', izoh))),
-    ),
-  );
-  const forma = h(
-    'form.g-forma',
-    {
-      onsubmit: e => {
-        e.preventDefault();
-        const d = Object.fromEntries(new FormData(e.target));
-        if (!d.set) return mavzu.focus();
-        const q = { set: d.set, tpl: FORMAT_QOLIP[d.format] || 'toliq' };
-        if (d.format === 'oyinli') Object.assign(q, { n: d.n || '5', pre: d.pre || 'Avto' });
-        location.assign(kir('/studiya/dars/yangi?' + new URLSearchParams(q)));
-      },
-    },
-    h('fieldset.g-qadam', h('legend', h('span', '1'), 'Mavzu'), h('div.g-ikki', h('label', h('span', 'Fan'), fan), h('label', h('span', 'Mavzu'), mavzu)), bosh0),
-    h('fieldset.g-qadam', h('legend', h('span', '2'), 'Shablon'), format, zanjir),
-    h(
-      'fieldset.g-qadam',
-      h('legend', h('span', '3'), 'To‘ldirish'),
-      h(
-        'p.g-izoh',
-        'Dars mavzu bazasidan avtomatik yig‘iladi: savollar, kazus, o‘yinlar. Keyin muharrirda har bo‘limni o‘zgartirasiz. ',
-        h('strong', 'AI to‘ldirish'),
-        ' muharrirda ochiladi (Premium).',
-      ),
-    ),
-    h('button.btn.btn--sariq.g-tugma', { type: 'submit' }, ikon('uchqun', { o: 18 }), h('span', "Darsni yig'ish")),
-  );
-  if (boshFan && F.some(f => f.id === boshFan)) {
-    fan.value = boshFan;
-    toldir(boshFan);
-  }
-  if (boshFormat) queueMicrotask(() => document.getElementById('st-gen')?.scrollIntoView());
-  return forma;
-}
-
 /** H9: mavzusi yo'q fan — kulrang holat + «AI bilan tuzish» (60 coin, Premium/ustozga bepul). */
 function aiBosh(fanNom) {
   const tekin = S.premium || S.vip || S.ustoz;
@@ -267,29 +168,83 @@ function aiBosh(fanNom) {
   );
 }
 
-/** H13: «Yangi dars» — ikki yo'l yonma-yon: AI bilan (maqsad → web.dars.ai) va Shablondan (generator). Ikkalasi muharrirga olib boradi. */
+/** Fan → mavzu tanlovi (dars usta va AI formasi uchun bitta kod). */
+function mavzuTanlov(F, boshFan) {
+  const mavzu = h('select.kiritma', { name: 'set', required: true, disabled: true, 'aria-label': 'Mavzu' }, h('option', { value: '' }, 'Avval fanni tanlang'));
+  const bosh0 = h('div.g-bosh');
+  const toldir = async fanId => {
+    const R = await apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}));
+    const kor = new Set();
+    const L = (R.list || []).filter(g => g.fan === fanId && !kor.has(g.t) && kor.add(g.t));
+    mavzu.replaceChildren(h('option', { value: '' }, L.length ? 'Mavzuni tanlang' : 'Bu fanda mavzu yo‘q'), ...L.map(g => h('option', { value: g.fan + '-' + g.t }, g.title)));
+    mavzu.disabled = !L.length;
+    bosh0.replaceChildren(...(L.length || !fanId ? [] : [aiBosh(F.find(f => f.id === fanId)?.n || '')]));
+  };
+  const fan = h('select.kiritma', { name: 'fan', required: true, 'aria-label': 'Fan', onchange: e => toldir(e.target.value) }, h('option', { value: '' }, 'Fanni tanlang'), ...F.map(f => h('option', { value: f.id, selected: f.id === boshFan }, f.n)));
+  if (F.some(f => f.id === boshFan)) toldir(boshFan);
+  return { mavzu, node: [h('div.g-ikki', h('label', h('span', 'Fan'), fan), h('label', h('span', 'Mavzu'), mavzu)), bosh0] };
+}
+
+/** Yangi dars (15.12, Sultan): 3 qadam — 1) mavzu 2) savollar (bazadan yoki o'zi yozadi) 3) o'yin uslubi. AI bilan tuzish — pastda, yopiq blokda. */
 function yangiDars(F, format, fanId) {
-  const tekin = S.premium || S.vip || S.ustoz;
-  const mavzu = h('select.kiritma', { name: 'set', disabled: true, 'aria-label': 'Mavzu' }, h('option', { value: '' }, 'Avval fanni tanlang'));
-  const bosh1 = h('div.g-bosh');
-  const fan = h(
-    'select.kiritma',
+  const m = mavzuTanlov(F, fanId);
+  const xabar = h('p.g-izoh', { role: 'status' });
+  let ozSavol = null;
+  const ozJoy = h('div', { hidden: true });
+  const manba = h(
+    'div.g-format',
     {
-      name: 'fan',
-      'aria-label': 'Fan',
+      role: 'radiogroup',
+      'aria-label': 'Savollar manbasi',
       onchange: async e => {
-        const R = await apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}));
-        const kor = new Set();
-        const L = (R.list || []).filter(g => g.fan === e.target.value && !kor.has(g.t) && kor.add(g.t));
-        mavzu.replaceChildren(h('option', { value: '' }, L.length ? 'Mavzuni tanlang' : 'Bu fanda mavzu yo‘q'), ...L.map(g => h('option', { value: g.fan + '-' + g.t, 'data-n': g.title }, g.title)));
-        mavzu.disabled = !L.length;
-        bosh1.replaceChildren(...(L.length || !e.target.value ? [] : [aiBosh(F.find(f => f.id === e.target.value)?.n || '')]));
+        ozJoy.hidden = e.target.value !== 'oz';
+        if (ozJoy.hidden || ozSavol) return;
+        const { savolYozish } = await import('./savol-yozish.js');
+        ozSavol = savolYozish({ turlar: ['test', 'tf'], ozgar: () => (xabar.textContent = '') });
+        mount(ozJoy, ozSavol.node);
       },
     },
-    h('option', { value: '' }, 'Fanni tanlang'),
-    ...F.map(f => h('option', { value: f.id }, f.n)),
+    ...[
+      ['baza', 'Doyse bazasidan', 'Mavzu bo‘yicha tayyor savollar'],
+      ['oz', 'O‘zim yozaman', 'Savol, variantlar va izoh'],
+    ].map(([id, nom, izoh], i) => h('label.g-variant', h('input', { type: 'radio', name: 'manba', value: id, checked: !i }), h('span', h('strong', nom), h('small', izoh)))),
   );
-  // S16 (12.12): maqsad ixtiyoriy — bo'sh qolsa AI mavzudan o'zi yozadi. S18: davomiylik 45 yoki 80 daqiqa
+  const oyinlar = h(
+    'div.g-format',
+    { 'aria-label': 'O‘yin uslubi' },
+    ...oyinTanlovi().map(([k, nom], i) => h('label.g-variant.g-variant--rasm', h('input', { type: 'checkbox', name: 'oyin', value: k, checked: !i }), h('img', { src: '/rasm/oyin/' + k + '.webp', alt: '', loading: 'lazy', width: 320, height: 180 }), h('span', h('strong', nom)))),
+  );
+  const usta = h(
+    'form.g-forma',
+    {
+      onsubmit: e => {
+        e.preventDefault();
+        const d = new FormData(e.target);
+        const q = { set: d.get('set'), tpl: FORMAT_QOLIP[format] || 'toliq', oyin: d.getAll('oyin').join(',') };
+        if (d.get('manba') === 'oz') {
+          const L = ozSavol?.tayyor() || [];
+          if (L.length < 3) return void (xabar.textContent = 'Kamida 3 ta savol yozing.');
+          if (L.some(x => x.o && (x.o.length < 2 || x.c < 0))) return void (xabar.textContent = 'Har savolda kamida 2 ta variant yozing va to‘g‘risini belgilang.');
+          sessionStorage.setItem(OZ_K, JSON.stringify(L));
+          q.oz = 1;
+        }
+        bor(kir('/studiya/dars/yangi?' + new URLSearchParams(q)));
+      },
+    },
+    h('fieldset.g-qadam', h('legend', h('span', '1'), 'Mavzu'), ...m.node),
+    h('fieldset.g-qadam', h('legend', h('span', '2'), 'Savollar'), manba, ozJoy),
+    h('fieldset.g-qadam', h('legend', h('span', '3'), 'O‘yin uslubi'), oyinlar),
+    xabar,
+    h('button.btn.btn--sariq.g-tugma', { type: 'submit' }, ikon('dars', { o: 18 }), h('span', 'Darsni yaratish')),
+  );
+  if (format) queueMicrotask(() => document.getElementById('st-gen')?.scrollIntoView());
+  return h('section#st-gen.g-usta', sekSarlavha('Yangi dars', { id: 'st-gen-n' }), usta, aiDars(F));
+}
+
+/** AI dars: maqsad ixtiyoriy — bo'sh qolsa AI mavzudan o'zi yozadi (S16). S18: davomiylik 45 yoki 80 daqiqa. */
+function aiDars(F) {
+  const tekin = S.premium || S.vip || S.ustoz;
+  const m = mavzuTanlov(F);
   const maqsad = h('textarea.kiritma', { name: 'goal', rows: 2, maxlength: 400, placeholder: 'Maqsad (ixtiyoriy) — bo‘sh qolsa AI o‘zi yozadi', 'aria-label': 'Dars maqsadi (ixtiyoriy)' });
   let dur = Number(localStorage.getItem('dy_dars_dur')) === 45 ? 45 : 80;
   const durTanlov = h(
@@ -297,43 +252,20 @@ function yangiDars(F, format, fanId) {
     { role: 'radiogroup', 'aria-label': 'Dars davomiyligi' },
     ...[45, 80].map(n => h('button.chip', { type: 'button', role: 'radio', 'aria-checked': String(dur === n), onclick: e => ((dur = n), localStorage.setItem('dy_dars_dur', n), [...e.currentTarget.parentNode.children].forEach(b => b.setAttribute('aria-checked', String(b === e.currentTarget)))) }, n + ' daqiqa')),
   );
-  const ai = h(
-    'form.g-forma.g-yol',
+  const forma = h(
+    'form.g-forma',
     {
       onsubmit: e => {
         e.preventDefault();
-        if (!mavzu.value) return (mavzu.disabled ? fan : mavzu).focus();
-        const q = { set: mavzu.value, ai: maqsad.value.trim() || '-', mavzu: mavzu.selectedOptions[0]?.dataset.n || '', dur };
-        location.assign(kir('/studiya/dars/yangi?' + new URLSearchParams(q)));
+        bor(kir('/studiya/dars/yangi?' + new URLSearchParams({ set: m.mavzu.value, ai: maqsad.value.trim() || '-', mavzu: m.mavzu.selectedOptions[0]?.textContent || '', dur })));
       },
     },
-    h('div.g-yol__bosh', h('span.g-yol__ik', ikon('uchqun', { o: 22 })), h('div', h('h3', 'AI bilan'), h('p.kichik', 'Mavzuni tanlang — AI dars rejasini tuzadi'))),
-    h('div.g-ikki', fan, mavzu),
-    bosh1,
+    ...m.node,
     durTanlov,
     maqsad,
     h('button.btn.btn--sariq.g-tugma', { type: 'submit' }, ikon('uchqun', { o: 18 }), h('span', tekin ? 'AI bilan tuzish' : 'AI bilan tuzish · 100 coin')),
-    !tekin && h('p.kichik', 'Premium va ustozlarga bepul. AI xato bersa, coin qaytariladi.'),
   );
-  const shablon = h('div.g-yol', h('div.g-yol__bosh', h('span.g-yol__ik', ikon('dars', { o: 22 })), h('div', h('h3', 'Shablondan'), h('p.kichik', 'Mavzu va shablonni tanlang — dars bazadan bir bosishda yig‘iladi.'))), generator(F, format, fanId));
-  // P82 (12.12): bitta ustunli 3 qadamli usta — 1) usulni tanlang (katta tugmalar) 2) mavzu va maqsad 3) yaratish
-  const yollar = { ai, shablon };
-  const joy = h('div.g-usta__joy');
-  const tanlov = h('div.g-usta__tanlov', { role: 'radiogroup', 'aria-label': 'Qanday yaratasiz' });
-  const tanla = k => {
-    localStorage.setItem('dy_st_yol', k);
-    for (const b of tanlov.children) b.setAttribute('aria-checked', String(b.dataset.k === k));
-    joy.replaceChildren(yollar[k]);
-  };
-  tanlov.append(
-    ...[
-      ['ai', 'uchqun', 'AI bilan', 'Mavzu tanlaysiz — AI rejani tuzadi'],
-      ['shablon', 'dars', 'Shablondan', 'Mavzu va formatni tanlaysiz — bir bosishda'],
-    ].map(([k, ik, nom, izoh]) => h('button.g-usta__k', { type: 'button', role: 'radio', 'data-k': k, onclick: () => tanla(k) }, h('span.g-yol__ik', ikon(ik, { o: 24 })), h('span', h('strong', nom), h('small', izoh)))),
-  );
-  for (const y of [ai, shablon]) y.querySelector('.g-yol__bosh')?.remove();
-  tanla(localStorage.getItem('dy_st_yol') === 'shablon' ? 'shablon' : 'ai');
-  return h('section#st-gen.g-usta', sekSarlavha('Yangi dars', { id: 'st-gen-n' }), h('p.g-usta__q', h('span', '1'), 'Qanday yaratasiz?'), tanlov, h('p.g-usta__q', h('span', '2'), 'Mavzu va tafsilotlar'), joy);
+  return h('details.g-ai', h('summary', ikon('uchqun', { o: 18 }), ' AI bilan tuzish'), forma);
 }
 
 // S24/S25 (12.12): Ishlarim — darslar va o'yinlar bitta ro'yxatda, tur belgisi va saralash; har birida Jonli · Tahrir · Natija

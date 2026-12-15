@@ -8,7 +8,7 @@ import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
 import { bor } from '../core/router.js';
-import { sarlavha, kirishKerak, bosh, tugma, xabarnoma } from '../ui/komponent.js';
+import { sarlavha, kirishUrl, bosh, tugma, xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { MEXANIKA } from '../data/katalog.js';
 import { MEX, TALAB, TAYYOR } from '../oyin/mexanika.js';
@@ -57,11 +57,11 @@ export default async function oyin({ p, query }) {
   }
   if (!zanjir.length) zanjir = ['quiz'];
   const nom = zanjir.length === 1 ? mex(zanjir[0])?.nom || "O'yin" : "O'yinlar zanjiri";
-  if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), kirishKerak("O'ynash")) };
   if (!setId) setId = [...MAV.keys()].find(k => k.startsWith((S.joriyFan || 'jh') + '-')) || [...MAV.keys()][0] || '';
   const node = sozlash({ MAV, fanN, zanjir, setId, gid });
   // P81 (12.12): mavzu oynasidan yoki yakka o'yindan — zanjir quruvchisiz darhol boshlanadi
-  if (query.get('go') === '1' && MAV.has(setId)) {
+  // 15.12: mehmon avval sahifani ko'radi — o'zi boshlanmaydi
+  if (query.get('go') === '1' && MAV.has(setId) && kirganmi()) {
     node.classList.add('oy-sozlash--jim');
     requestAnimationFrame(() => node.querySelector('.oy-boshlash .btn')?.click());
     setTimeout(() => node.classList.remove('oy-sozlash--jim'), 2500);
@@ -134,7 +134,7 @@ function sozlash({ MAV, fanN, zanjir, setId, gid }) {
   };
   chiz();
   const limit = h('p.kichik');
-  api('web.play.home', { token: S.token }).then(r => {
+  if (kirganmi()) api('web.play.home', { token: S.token }).then(r => {
     if (r?.ok) limit.textContent = r.prem ? 'Premium: cheksiz o‘yin' : `Bugun ${r.left} / ${r.max} ta bepul o‘yin zanjiri qoldi`;
   });
   const xabar = h('div');
@@ -162,11 +162,13 @@ function sozlash({ MAV, fanN, zanjir, setId, gid }) {
           ikonka: 'strelka',
           onclick: async () => {
             if (!tanlangan.length) return mount(xabar, xabarnoma("Kamida bitta o'yin tanlang.", 'xato'));
+            const manzil = `/oyin/${tanlangan[0]}?k=${tanlangan.join(',')}&set=${setId}`;
+            if (!kirganmi()) return bor(kirishUrl(manzil));
             const r = await api('web.play', { token: S.token });
             if (r?.err === 'limit') return mount(xabar, h('div.oy-limit', xabarnoma('Bugungi bepul o‘yinlar tugadi. Ertaga yana 3 ta, Premium bilan cheksiz.', 'xato'), tugma('Premium olish', { href: '/tariflar' })));
             if (r?.err) return mount(xabar, xabarnoma(xatoMatni(r.err), 'xato'));
             const m = { ...MAV.get(setId), gid: setId === asl ? gid : '' };
-            history.replaceState(history.state, '', `/oyin/${tanlangan[0]}?k=${tanlangan.join(',')}&set=${setId}`);
+            history.replaceState(history.state, '', manzil);
             const ildiz = document.querySelector('.oy-sozlash');
             o_ynat(ildiz, { m, MAV, zanjir: tanlangan });
           },

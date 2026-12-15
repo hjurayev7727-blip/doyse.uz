@@ -14,6 +14,7 @@ import { grJournal } from './teacher.mjs';
 import { nameOfTg } from './fio.mjs';
 import { getUser } from './tg.mjs';
 import { ZK, hard } from './zanjir.mjs';
+import { savolTekshir } from './jonli-sozlama.mjs';
 
 export const MAX = 120,
   SG_MAX = 20,
@@ -153,6 +154,7 @@ export const minOf = s =>
 export const cleanTags = L =>
   [...new Set((Array.isArray(L) ? L : []).map(x => str(x, 24)).filter(x => x && !/[<>"'`&]/.test(x)))].slice(0, 6); // guruh yoki sinf nomi — faqat yorliq
 export function cleanLes(b, old) {
+  const qs = (Array.isArray(b?.qs) ? b.qs : []).slice(0, 40).map(savolTekshir).filter(Boolean); // o'z savollari (bo'sh bo'lsa — mavzu banki)
   const set = SET_RE.test(String(b?.set || '')) ? String(b.set) : '';
   return {
     id: old?.id || rnd(8, ABC),
@@ -161,6 +163,7 @@ export function cleanLes(b, old) {
     fanN: str(b?.fanN, 60),
     tags: cleanTags(b?.tags),
     sg: cleanSg(b?.sg),
+    ...(qs.length ? { qs } : {}),
     ts: now(),
     c0: old?.c0 || now(),
   };
@@ -600,7 +603,7 @@ export const PUBLIC_DARS = {
         },
       };
     const sys = `Siz O‘zbekistonda huquq fanidan dars beradigan tajribali metodistsiz. ${dur} daqiqalik amaliy dars ssenariysini bosqichlar ketma-ketligi sifatida tuzasiz. O‘zbek tilida, lotin yozuvida yozing. Har bosqich nomi (name) 50 belgidan oshmasin: qisqa, to‘liq so‘zlarda.`;
-    const user = `Mavzu: ${str(b.title, 120) || 'ko‘rsatilmagan'}\nDars maqsadi: ${goal}\n\nBosqich turlari: zanjir — o‘quv o‘yini (k: quiz Viktorina, juft Juftlash, xot Xotira, tas Tasnif, mill Millioner, bal Sharlar, race Poyga, gold Oltin qidiruv, court Sud zali, surv Omon qolish; n — savol soni 5–15); sorov — tezkor so‘rov yoki chiqish chiptasi (n — 3 savol); nazorat — baholanadigan test (n — 10); notes — mavzu qoidalari doskada (n — daqiqa); kazus — kazus va muhokama (n — daqiqa); metod — metodika: jigsaw, debat, sud o‘yini, dalil devori (n — daqiqa); uy — uyga vazifa (n — 10). k faqat zanjirda to‘ldiriladi, qolganlarida "". ${dur === 45 ? '4–6' : '5–8'} bosqich, jami ${dur} daqiqaga yaqin (oshmasin), oxirida chiqish chiptasi va uyga vazifa bo‘lsin.`;
+    const user = `Mavzu: ${str(b.title, 120) || 'ko‘rsatilmagan'}\nDars maqsadi: ${goal}\n\nBosqich turlari: zanjir — o‘quv o‘yini (k: quiz Viktorina, mill Millioner, race Poyga, bal Sharlar, fish Baliq ovi, plane Samolyot, tower Qal’a himoyasi, court Sud zali; n — savol soni 5–15); sorov — tezkor so‘rov yoki chiqish chiptasi (n — 3 savol); nazorat — baholanadigan test (n — 10); notes — mavzu qoidalari doskada (n — daqiqa); kazus — kazus va muhokama (n — daqiqa); metod — metodika: jigsaw, debat, sud o‘yini, dalil devori (n — daqiqa); uy — uyga vazifa (n — 10). k faqat zanjirda to‘ldiriladi, qolganlarida "". ${dur === 45 ? '4–6' : '5–8'} bosqich, jami ${dur} daqiqaga yaqin (oshmasin), oxirida chiqish chiptasi va uyga vazifa bo‘lsin.`;
     let gen;
     try {
       gen = await ask(env, sys, user, schema);

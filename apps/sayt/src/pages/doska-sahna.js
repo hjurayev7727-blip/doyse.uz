@@ -89,7 +89,7 @@ const SIG = { yolak: 10, ustun: 12, suzish: 16, panjara: 36 };
 export function sahna(k, o = {}) {
   k = SAHNALAR[k]?.k || mexSahna(k);
   const l = o.joy || MEX_SAHNA[k].l; // D2 (15.12): lobbyda hamma sahna — kod ostida tekis qatorlar
-  const sig = SIG[l];
+  const sig = l === 'yolak' && o.yolak ? o.yolak : SIG[l]; // savol ostidagi past sahnada yo'laklar kamroq — ustma-ust tushmaydi
   const maydon = h('div.ds-maydon');
   const qolgan = h('div.ds-qolgan'); // M4: sahnaga sig'maganlar — pastda kichik avatarlar
   const node = h('div.ds-sahna.ds-l-' + l + '.ds-s-' + k, bezak(k), maydon, qolgan);
@@ -241,14 +241,14 @@ function bezak(k) {
   return h('div.ds-bezak', B[k]?.() || []);
 }
 
-/* ---------- reyting paneli (L3): top-10, o'rin almashsa silliq siljiydi ---------- */
-export function reytingPanel(sarlavha = 'Reyting') {
+/* ---------- reyting paneli (L3): top-10 (savol orasida top-5, qatorda), o'rin almashsa silliq siljiydi ---------- */
+export function reytingPanel(sarlavha = 'Reyting', soni = 10) {
   const ol = h('ol.ds-reyting');
   const qator = new Map();
-  const node = h('aside.ds-panel', h('h2.ds-panel__s', sarlavha), ol);
+  const node = h('aside.ds-panel' + (soni === 5 ? '.ds-panel--qator' : ''), h('h2.ds-panel__s', sarlavha), ol);
   function yangila(pl) {
     const eski = new Map([...qator].map(([n, q]) => [n, q.li.getBoundingClientRect().top]));
-    const top = pl.slice(0, 10);
+    const top = pl.slice(0, soni);
     const kor = new Set(top.map(x => x.n));
     for (const [n, q] of qator) if (!kor.has(n)) (q.li.remove(), qator.delete(n));
     top.forEach((x, i) => {

@@ -9,8 +9,9 @@ import { fanlar } from '../core/malumot.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, xato, tugma, xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
-import { TURLAR, OYINLAR, oyinNomi, daqiqa, jamiDaqiqa, darsYasash, nomYangila } from '../core/darsQurish.js';
+import { TURLAR, OZ_K, oyinTanlovi, oyinNomi, daqiqa, jamiDaqiqa, darsYasash, nomYangila } from '../core/darsQurish.js';
 import { coinYangila } from '../ui/qobiq.js';
+import { savolYozish } from './savol-yozish.js';
 
 const YOL = [
   { nom: 'Bosh', url: '/' },
@@ -87,7 +88,7 @@ async function yangi(q) {
         sgAI = a.sg;
         nom = a.title;
       }
-      l = await darsYasash({ set, tpl: q.get('tpl') || 'toliq', n: q.get('n') || '', pre: q.get('pre') || 'Avto', sgAI, nom });
+      l = await darsYasash({ set, tpl: q.get('tpl') || 'toliq', oyinlar: (q.get('oyin') || '').split(','), qs: q.get('oz') === '1' ? ozOl() : null, sgAI, nom });
       if (l.err) return qayt("Dars yig'ilmadi", xm(l.err));
     }
     const F = await fanlar().catch(() => ({ fans: [] }));
@@ -97,6 +98,13 @@ async function yangi(q) {
     bor('/studiya/dars/' + r.les.id, { almashtir: true });
   })();
   return { title: "Dars yig'ilmoqda", node: kut };
+}
+function ozOl() {
+  try {
+    return JSON.parse(sessionStorage.getItem(OZ_K) || '[]');
+  } catch {
+    return [];
+  }
 }
 const SET_RE = /^[a-z0-9]{1,8}-[a-z0-9_]{1,24}$/;
 
@@ -167,7 +175,7 @@ function muharrir(l, fans) {
             h(
               'select.kiritma.dm-oyin',
               { 'aria-label': "O'yin turi", onchange: e => ((s.k = e.target.value), (s.name = oyinNomi(s.k)), ozgar()) },
-              ...OYINLAR.map(([k, n]) => h('option', { value: k, selected: k === s.k }, n)),
+              ...oyinTanlovi(s.k).map(([k, n]) => h('option', { value: k, selected: k === s.k }, n)),
             ),
         ),
         MAZMUN[s.t] && h('details.dm-mazmun', h('summary', 'Mazmuni'), h('div.dm-mazmun__ichi', MAZMUN[s.t](s, saqla, chiz))),
@@ -203,6 +211,8 @@ function muharrir(l, fans) {
     else holat.textContent = 'O‘chirilmadi: ' + xm(r.err);
   };
 
+  // 15.12: yozilgan bo'lsa, darsning hamma o'yinlari mavzu banki o'rniga shu savollar bilan o'tadi
+  const ozSavol = savolYozish({ saqlangan: l.qs, turlar: ['test', 'tf'], ozgar: () => ((l.qs = ozSavol.tayyor()), saqla()) });
   chiz();
   const node = h(
     'div.sahifa.dm',
@@ -218,6 +228,7 @@ function muharrir(l, fans) {
       ),
     ),
     h('section.dm-karta', h('h2.dm-sar', 'Bosqichlar'), ro, qosh),
+    h('section.dm-karta', h('details.dm-oz', { open: !!l.qs?.length }, h('summary.dm-sar', 'O‘z savollarim'), ozSavol.node)),
   );
   return { title: l.nm, node };
 }
