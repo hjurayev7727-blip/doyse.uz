@@ -125,7 +125,7 @@ ok(vA.list.at(-1).o === 1, 'Y9 B o‘qidi: ' + JSON.stringify(vA.list.at(-1)));
 await y9('y9.say', { stok: A.stok, room: 'g', t: 'Yana bir xabar' });
 ok(kv('y9dg')['y9chat_g_103'] === 1, 'Y10 belgilandi');
 const { chatDigest } = await import('../src/y9.mjs');
-const kun = new Date('2026-12-12T09:00:00Z').getTime(); // Toshkent 14:00
+const kun = new Date().setUTCHours(9, 0, 0, 0); // bugun, Toshkent 14:00 (qattiq sana testni eskirtirardi)
 globalThis.__tgSent = [];
 const n = await chatDigest(mkS(), kun);
 ok(n >= 1, 'Y10 yuborildi: ' + n);
