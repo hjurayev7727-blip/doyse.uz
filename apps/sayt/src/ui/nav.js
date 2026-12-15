@@ -42,27 +42,27 @@ export const BOLIMLAR = [
   {
     id: 'oyinlar',
     nom: "O'yinlar",
-    toliq: "O'yinlar va mashqlar",
+    toliq: "O'yinlar",
     ikon: 'oyinlar',
     url: '/oyinlar',
-    tavsif: "30 dan ortiq o'yin: yakka, do'st bilan va sinf bilan jonli.",
+    tavsif: "Huquqni o'ynab o'rganing: yakka, do'st bilan, musobaqa.",
     rang: '#6A3FB5',
   },
   {
     id: 'studiya',
     nom: 'Studiya',
-    toliq: 'Studiya — yaratish',
+    toliq: 'Studiya — ustozlar uchun',
     ikon: 'studiya',
     url: '/studiya',
-    tavsif: "O'z o'yiningiz, testingiz yoki darsingizni yarating.",
+    tavsif: "Ustozlar uchun: dars, test va jonli o'yin yarating va o'tkazing.",
     rang: '#C62828',
   },
 ];
 
 /** Telefon va mini app pastki tablari (C1, 11.12): Bosh · Sertifikat · Fanlar · Dars · Chat. Profil — yuqoridagi avatar orqali. */
 export const TABLAR = [
-  // P26 (12.12): O'yinlar, Kurslar, Studiya (va qidiruv, kod) ochiqligida «Bosh» tab yonadi
-  { nom: 'Bosh', ikon: 'bosh', url: '/', mos: p => p === '/' || /^\/(hammasi|qidiruv|oyinlar|oyin|kurslar|studiya|kod|duel|musobaqa|yana)(\/|$)/.test(p) },
+  // P26 (12.12): Kurslar, qidiruv, kod ochiqligida «Bosh» tab yonadi. 16.12 (Sultan): O'yinlar va Studiyada hech bir tab yonmaydi — ikkovi aralashmasin
+  { nom: 'Bosh', ikon: 'bosh', url: '/', mos: p => p === '/' || /^\/(hammasi|qidiruv|kurslar|kod|duel|musobaqa|yana)(\/|$)/.test(p) },
   { nom: 'Sertifikat', ikon: 'sertifikat', url: '/sertifikat', mos: p => p.startsWith('/sertifikat') },
   { nom: 'Fanlar', ikon: 'fanlar', url: '/fanlar', mos: p => p.startsWith('/fanlar') },
   { nom: 'Dars', ikon: 'dars', url: '/dars', mos: p => p.startsWith('/dars') },

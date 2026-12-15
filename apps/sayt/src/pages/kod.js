@@ -3,18 +3,10 @@
 import { h } from '../core/dom.js';
 import { kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
-import { sarlavha, xabarnoma } from '../ui/komponent.js';
+import { sarlavha } from '../ui/komponent.js';
 import { api } from '../core/api.js';
 import { ikon } from '../ui/ikon.js';
-
-export function kodTur(v) {
-  const c = String(v || '')
-    .toUpperCase()
-    .replace(/[^A-Z0-9]/g, '');
-  if (/^\d{6}$/.test(c)) return { tur: 'jonli', kod: c };
-  if (c.length === 5) return { tur: 'seminar', kod: c };
-  return { tur: null, kod: c };
-}
+import { kodTur, qrTugma } from '../core/qr.js';
 
 export function kodManzil({ tur, kod }) {
   return tur === 'jonli' ? '/jonli/' + kod : '/seminar/' + kod;
@@ -115,10 +107,19 @@ export function kodForma({ ixcham = false, qiymat = '' } = {}) {
     ixcham ? null : izoh,
     xatoEl,
   );
+  /** Skaner o'qigan kod: maydonga yoziladi va o'zi yuboriladi. */
+  forma.qoy = kod => {
+    kataklar?.forEach((k, i) => (k.value = kod[i] || ''));
+    inp.value = kod;
+    jonli();
+    forma.requestSubmit();
+  };
+  forma.fokus = () => (kataklar?.[0] || inp).focus();
   return forma;
 }
 
 export default function kod({ query }) {
+  const forma = kodForma({ qiymat: query.get('k') || '' });
   return {
     title: 'Kod bilan kirish',
     node: h(
@@ -128,63 +129,23 @@ export default function kod({ query }) {
         nom: 'Kod bilan kirish',
         izoh: "Ustoz doskada ko'rsatgan kodni yozing.",
       }),
-      h('div.karta.kod-karta', kodForma({ qiymat: query.get('k') || '' }), qrTugma()),
+      h('div.karta.kod-karta', forma, qrTugma(forma.qoy, forma.fokus)),
       !kirganmi() && h('p.kichik', "Eslatma: darsga qo'shilish uchun avval hisobingizga kirasiz — natijangiz profilingizga yoziladi."),
     ),
   };
 }
 
-// L6: telefonda QR kamera tugmasi (kamera API bo'lsa)
-function qrTugma() {
-  if (!('BarcodeDetector' in window) || !navigator.mediaDevices?.getUserMedia) return null;
-  return h(
-    'button.btn.btn--oq.btn--keng',
-    {
-      type: 'button',
-      onclick: async e => {
-        const btn = e.currentTarget;
-        const video = h('video.qr-video', { playsinline: true, muted: true });
-        btn.replaceWith(video);
-        try {
-          const s = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } });
-          video.srcObject = s;
-          await video.play();
-          const det = new window.BarcodeDetector({ formats: ['qr_code'] });
-          const tick = async () => {
-            if (!video.isConnected) return s.getTracks().forEach(t => t.stop());
-            const [k] = await det.detect(video).catch(() => []);
-            if (k?.rawValue) {
-              s.getTracks().forEach(t => t.stop());
-              const m = /(?:\/r\/|\/live\/|\/jonli\/|[?&]k=)([A-Z0-9]{5,6})/i.exec(k.rawValue) || /^([A-Z0-9]{5,6})$/i.exec(k.rawValue);
-              if (m) return bor('/kod?k=' + m[1].toUpperCase());
-              if (/^https:\/\/(www\.)?doyse\.uz\//.test(k.rawValue)) return location.assign(k.rawValue);
-              xabarnoma('Bu QR kod Doyse darsiga tegishli emas.', 'xato');
-              return;
-            }
-            requestAnimationFrame(tick);
-          };
-          tick();
-        } catch {
-          xabarnoma("Kameraga ruxsat berilmadi. Kodni qo'lda yozing.", 'xato');
-          video.remove();
-        }
-      },
-    },
-    ikon('qr', { o: 18 }),
-    h('span', 'QR kodni skanerlash'),
-  );
-}
-
 /** P72 (12.12): header «Kod» va Dars'dagi kod maydoni — bitta oyna (pastdan chiqadi). */
 export function kodOyna() {
+  const forma = kodForma();
   document.querySelector('dialog.kod-oyna')?.remove();
   const d = h(
     'dialog.kod-oyna',
     { 'aria-label': 'Kod bilan kirish' },
     h('div.kod-oyna__bosh', h('strong.h3', 'Kod bilan kirish'), h('button.imt-yop', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop', { o: 20 }))),
     h('p.kichik', 'Ustoz doskada ko‘rsatgan kodni yozing.'),
-    kodForma(),
-    qrTugma(),
+    forma,
+    qrTugma(forma.qoy, forma.fokus),
   );
   d.addEventListener('close', () => d.remove());
   d.addEventListener('click', e => e.target === d && d.close());
@@ -193,6 +154,8 @@ export function kodOyna() {
   setTimeout(() => d.querySelector('input')?.focus(), 50);
 }
 
-/** Dars bo'limidagi maydon ko'rinishidagi tugma — bosilsa o'sha oyna. */
-export const kodTugma = () =>
-  h('button.kiritma.kod-tugma', { type: 'button', onclick: kodOyna }, ikon('qr', { o: 18 }), h('span', 'Kodni yozing'));
+/** 16.12 (Sultan): «Dars» tabidagi kod maydoni va QR yonma-yon; QR skaner faqat telefonda ko'rinadi (dars.css). */
+export function kodIxcham() {
+  const forma = kodForma({ ixcham: true });
+  return [forma, qrTugma(forma.qoy, forma.fokus)];
+}
