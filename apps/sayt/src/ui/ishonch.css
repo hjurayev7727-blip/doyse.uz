@@ -1,0 +1,62 @@
+/* 16.12 (P4): savol ostidagi muallif qatori va «Xato topdingizmi?» */
+.ish {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 var(--s3);
+  margin-top: var(--s3);
+}
+.ish-muallif {
+  margin: 0;
+  font-size: 13px;
+  color: var(--matn-3);
+}
+.ish-xato {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 13px;
+  color: var(--matn-2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.ish-xato:disabled {
+  color: var(--matn-3);
+  text-decoration: none;
+  cursor: default;
+}
+.ish-savol {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  margin: 0 0 var(--s3);
+  color: var(--matn-2);
+}
+.ish-matn {
+  height: auto;
+  margin-bottom: var(--s3);
+  padding: 12px 16px;
+  line-height: 1.5;
+  resize: vertical;
+}
+.ish-manba {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 var(--s4);
+}
+.ish-manba p {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  font-size: 14px;
+  color: var(--matn-2);
+}
+.ish-manba .ikon {
+  flex: none;
+  margin-top: 2px;
+}
