@@ -11,7 +11,7 @@ import { ulashish } from '../ui/ulashish.js';
 import { ikon } from '../ui/ikon.js';
 
 const YOL = [{ nom: 'Studiya', url: '/studiya' }];
-const XATO = { limit: 'Yana to‘plam saqlash uchun Premium kerak.', yopiq: 'To‘plam yopilgan. Avval savollarini tuzating.', id: 'To‘plam topilmadi.', sabab: 'Sababini yozing.' };
+const XATO = { limit: 'Biroz kuting va qayta urining.', max: 'To‘plamlar soni to‘ldi. Keraksizini o‘chiring.', type: 'To‘plamda o‘z savolingiz yo‘q.', yopiq: 'To‘plam yopilgan. Avval savollarini tuzating.', id: 'To‘plam topilmadi.', sabab: 'Sababini yozing.' };
 const meta = x => [x.by, x.n + ' ta savol', x.nus ? x.nus + ' marta nusxa olindi' : ''].filter(Boolean).join(' · ');
 
 const nusxaT = (id, o = {}) =>
@@ -24,9 +24,9 @@ const nusxaT = (id, o = {}) =>
       t.disabled = true;
       const r = await api('web.kut.nusxa', { ...tok(), id });
       t.disabled = false;
-      if (!r.ok) return xabarnoma(r.err === 'limit' && !r.prem ? 'Biroz kuting va qayta urining.' : XATO[r.err] || xatoMatni(r.err), 'xato');
+      if (!r.ok) return xabarnoma(XATO[r.err] || xatoMatni(r.err), 'xato');
       xabarnoma('To‘plam sizga nusxalandi', 'ok');
-      bor('/studiya/yarat?id=' + r.id);
+      bor('/jonli/yangi?toplam=' + r.id);
     }),
   });
 
@@ -65,7 +65,7 @@ async function bitta(id) {
     node: h(
       'div.sahifa',
       sarlavha({ yol, nom: g.title, izoh: meta({ ...g, n: g.items.length }), amal: ulashish(g.title, '/kutubxona/' + g.id) }),
-      h('div.as-amal', g.men ? tugma('Tahrirlash', { kichik: true, href: '/studiya/yarat?id=' + g.id }) : nusxaT(g.id), tugma('O‘ynash', { tur: 'oq', kichik: true, href: '/u/' + g.id }), !g.men && tugma('Shikoyat', { tur: 'oq', kichik: true, onclick: kirganda(() => shikoyat(g.id)) })),
+      h('div.as-amal', g.men ? tugma('Tahrirlash', { kichik: true, href: '/jonli/yangi?toplam=' + g.id }) : nusxaT(g.id), !g.men && tugma('Shikoyat', { tur: 'oq', kichik: true, onclick: kirganda(() => shikoyat(g.id)) })),
       h('ol.as-royxat', g.items.map((x, i) => h('li.as-savol', h('div.as-savol__bosh', h('b', i + 1 + '. ' + x.q), moddaTeg(x.s)), savolOqish(x)))),
     ),
   };

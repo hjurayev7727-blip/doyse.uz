@@ -1,6 +1,7 @@
 // doyse.uz — admin bo'limi (#/admin) va AI bilan o'yin yaratish (QARORLAR-SAYT-v2 128–137).
 // kv: ugrep_<id> — shikoyatlar; aib_<YYYY-MM> — AI xarajati {usd, n}; aibn_<YYYY-MM> — byudjet tugagani haqida xabar yuborildi;
 //     aiq_<tg>_<kun> — foydalanuvchining kunlik AI so'rovlari; aif_<YYYY-MM>_<tg> — bepul foydalanuvchining oylik AI savollari (16.12).
+import { SAVOL_MAX } from './kutubxona.mjs';
 import { tgOf } from './hamyon.mjs';
 import { whoAuth } from './premium.mjs';
 import Anthropic from '@anthropic-ai/sdk';
@@ -467,7 +468,12 @@ async function savolTuz(S, env, M, son) {
     'Siz O‘zbekistonda huquq fanidan dars beradigan tajribali o‘qituvchisiz. Talabalar uchun test savollarini o‘zbek tilida (lotin yozuvi, o‘ g‘ ‘ belgilari bilan) tuzasiz. Faqat amaldagi qonunchilikka to‘g‘ri keladigan, aniq va bir ma’noli savol yozing. Har savolda s maydoniga javob asoslangan moddani yozing: kodeks qisqartmasi (JK, FK, JPK, MK, OK, MJtK) yoki qonun nomi va modda raqami, masalan "JK 97-modda"; ishonchingiz komil bo‘lmasa "" qoldiring. ' +
     MALUMOT;
   const user =
-    M.mat + '\n\nVAZIFA: ' + RULES.quiz + ' Jami ' + son + ' ta savol. title — to‘plam nomi (qisqa, 60 belgigacha).';
+    M.mat +
+    '\n\nVAZIFA: ' +
+    RULES.quiz +
+    ' Jami ' +
+    son +
+    ' ta savol. title — to‘plam nomi (qisqa, 60 belgigacha). Savol 240, variant 120 belgidan oshmasin.';
   const q = S_({ q: STR, o: { type: 'array', items: STR }, c: INT, e: STR, s: STR });
   const gen = await ask(
     env,
@@ -485,7 +491,8 @@ async function savolTuz(S, env, M, son) {
       e: str(x.e, 400),
       s: M.L ? M.L.manba : str(x.s, 60),
     }))
-    .filter(x => x.q.length >= 3 && x.o.length >= 2 && x.o.every(Boolean) && x.c >= 0 && x.c < x.o.length);
+    .filter(x => x.q.length >= 3 && x.o.length >= 2 && x.o.every(Boolean) && x.c >= 0 && x.c < x.o.length)
+    .filter(x => x.q.length <= SAVOL_MAX.q && x.o.every(o => o.length <= SAVOL_MAX.o)); // uzuni o'yinda qirqilib qolardi
   const T = items.length ? await savolTekshir(env, items, M.L) : { usd: 0 };
   await xarajat(S, cost(gen.usage) + T.usd);
   if (!items.length) return { err: 'ai' };
@@ -507,6 +514,16 @@ async function aiSavol(S, b, s) {
   }
   if (H && !r.ok) await kvUpdate(S, H.k, 0, n => Math.max(0, n - 1)); // muvaffaqiyatsiz chaqiruv limitni yemaydi
   return r;
+}
+
+// admin kutubxonadagi to'plamni yopadi; muallif uni tahrirlagandan keyingina qayta ocha oladi
+async function kutYop(S, id) {
+  let bor = false;
+  await kvUpdate(S, 'kut_' + id, null, k => {
+    bor = !!k;
+    return k ? { ...k, yop: now() } : undefined;
+  });
+  return bor;
 }
 
 export const UG_COIN = 60; // 28.11 (egasi): ÷10 (coin sekinlashdi). 26.11: Mini App «Yarat» — Premium/ustoz bo'lmaganlar uchun AI o'yin narxi
@@ -829,6 +846,11 @@ export const ADMIN_SAYT4 = {
     for (const id of extra) {
       const g = await S.get('ug_' + id);
       if (g) out.push({ id, title: g.title, type: g.type, by: g.by, p: g.p || 0, feat: 0, rep: rep[id], off: 1 });
+      else {
+        const k = await S.get('kut_' + id), // 16.12: kutubxonadagi to'plam
+          t = k && !k.yop && (await S.get('tpl_' + k.tg + '_' + id));
+        if (t) out.push({ id, title: t.nm, type: 'toplam', by: k.by, p: 0, feat: 0, rep: rep[id], off: 1 });
+      }
     }
     return { ok: 1, list: out };
   },
@@ -842,7 +864,7 @@ export const ADMIN_SAYT4 = {
   async 'ug.hide'(S, b) {
     // katalogdan yashirish (muallifga sabab bilan xabar)
     const g = await S.get('ug_' + String(b.id || ''));
-    if (!g) return { err: 'id' };
+    if (!g) return (await kutYop(S, String(b.id || ''))) ? { ok: 1 } : { err: 'id' }; // 16.12: kutubxonadagi to'plam
     g.st = 'no';
     g.why = str(b.why, 200) || 'Shikoyat asosida katalogdan olindi';
     g.feat = 0;
@@ -851,7 +873,6 @@ export const ADMIN_SAYT4 = {
       'ugpub',
       ((await S.get('ugpub')) || []).filter(x => x !== g.id),
     );
-    await S.del('kut_' + g.id); // 16.12: ochiq kutubxonadan ham
     ugNotify(S, g, false, g.why);
     return { ok: 1 };
   },

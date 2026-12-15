@@ -40,11 +40,12 @@ const XATO = {
 };
 const SRC = { free: 'Mavzuni to‘liqroq yozing.', text: 'Matnni to‘liqroq qo‘ying.', file: 'Faylni o‘qib bo‘lmadi.', lex: 'Bunday modda topilmadi.' };
 const SAQLASH = {
-  items: 'Yangi to‘plam uchun kamida uchta savol tasdiqlang.',
+  items: 'Savol, variantlar va to‘g‘ri javobni to‘ldiring.',
+  uzun: 'Savol yoki variant juda uzun. Qisqartiring.',
   title: 'To‘plam nomini yozing.',
   modda: 'Har savolda modda ko‘rsatilsin.',
   tola: 'To‘plamda joy qolmadi. Yangi to‘plam oching.',
-  limit: 'Yana to‘plam saqlash uchun Premium kerak.',
+  max: 'To‘plamlar soni to‘ldi. Keraksizini o‘chiring.',
   own: 'To‘plam topilmadi.',
 };
 // Tasdiqlanmagan savollar yo'qolmasin: sahifa yangilansa yoki qayta chizilsa — shu oynada qoladi
@@ -124,7 +125,7 @@ export default async function aiSavol({ query }) {
   const holat = h('div', { role: 'status' });
   const tuz = tugma('Savol tuzish', { type: 'submit', ikonka: 'uchqun', keng: true });
   const natija = h('section.as-sek');
-  const toplamlar = (await api('web.kut.meniki', tok())).list?.filter(x => x.type === 'quiz') || [];
+  const toplamlar = (await api('web.kut.meniki', tok())).list || [];
 
   const xatoYoz = r => mount(holat, h('p.imt-ogoh.imt-ogoh--xato', r.err === 'src' || r.err === 'modda' ? SRC[r.src] : XATO[r.err] || xatoMatni(r.err)), r.err === 'oy' && tugma('Premium olish', { href: '/tariflar', kichik: true }));
   const yubor = async e => {
@@ -182,7 +183,7 @@ export default async function aiSavol({ query }) {
     const tanlov = h('select.kiritma', { 'aria-label': 'To‘plam', onchange: e => ((G.id = e.target.value), chiz()) }, h('option', { value: '' }, 'Yangi to‘plam'), toplamlar.map(t => h('option', { value: t.id, selected: t.id === G.id }, t.title)));
     mount(
       natija,
-      G.saq && h('div.as-savol', h('p', 'Savollar to‘plamga saqlandi.'), h('div.as-amal', tugma('O‘ynash', { href: '/u/' + G.saq, kichik: true }), tugma('To‘plamni ochish', { tur: 'oq', kichik: true, href: '/studiya/yarat?id=' + G.saq }))),
+      G.saq && h('div.as-savol', h('p', 'Savollar to‘plamga saqlandi.'), h('div.as-amal', tugma('Boshlash', { href: '/jonli/yangi?toplam=' + G.saq + '&qadam=5', kichik: true }), tugma('To‘plamni ochish', { tur: 'oq', kichik: true, href: '/jonli/yangi?toplam=' + G.saq }))),
       G.L.length > 0 && [
         h('h2.h2', 'Ko‘rib chiqing'),
         h('ol.as-royxat', G.L.map(karta)),
