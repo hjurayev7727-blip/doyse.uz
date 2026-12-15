@@ -9,7 +9,7 @@ const ayla = y => startYoli(new URL(botHavola(y)).searchParams.get('startapp'));
 
 test('har qisqa manzil ulashiladi va qaytib ochiladi', () => {
   for (const [q, y] of Object.entries(QISQA)) {
-    assert.equal(ulashYoli(y), q);
+    if (!['/sertifikat', '/sertifikat/qonunlar'].includes(y)) assert.equal(ulashYoli(y), q);
     assert.equal(ayla(q), q);
     assert.ok(!q.startsWith('/y'), 'prodda /y* band');
   }
@@ -23,5 +23,5 @@ test('eski startapp havolalari va noma‘lum qiymatlar', () => {
 });
 test('so‘rovli manzil startapp ga sig‘maydi — sayt havolasi; shaxsiy sahifada tugma yo‘q', () => {
   assert.equal(botHavola('/oyin/race?set=jh-m01'), 'https://doyse.uz/oyin/race?set=jh-m01');
-  for (const x of ['/', '/kabinet', '/chat/ai', '/imtihon/sinov', '/mashq/bugun']) assert.equal(ulashYoli(x), null);
+  for (const x of ['/', '/sertifikat', '/sertifikat/qonunlar', '/kabinet', '/chat/ai', '/imtihon/sinov', '/mashq/bugun']) assert.equal(ulashYoli(x), null);
 });

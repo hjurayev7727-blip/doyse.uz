@@ -12,6 +12,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, tugma, xato } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { bayrammi } from '../core/bayram.js';
 import { TURLAR, OYINLAR, oyinNomi, daqiqa, nomYangila } from '../core/darsQurish.js';
 
 const QA = ['zanjir', 'sorov'];
@@ -159,7 +160,7 @@ function doska(l, EF) {
     }
     const manba = l.qs?.length ? { qs: ozSavollar(), faqatOz: 1 } : { gid: await quizOf(l.set) };
     if (manba.gid === '') return ayt('Bu mavzuda viktorina topilmadi.');
-    const c = await xona({ ...manba, title: x.name, sc: x.k || 'quiz', o: { tm: tezlik(), jam: EF.jamoa || 0, mk: 'q', mv: x.t === 'sem' ? 10 : x.n } });
+    const c = await xona({ ...manba, title: x.name, sc: x.k || 'quiz', o: { tema: bayrammi() ? 'yangiyil' : 'doyse', tm: tezlik(), jam: EF.jamoa || 0, mk: 'q', mv: x.t === 'sem' ? 10 : x.n } });
     if (c) doskagaOt(c);
   }
   async function pult() {

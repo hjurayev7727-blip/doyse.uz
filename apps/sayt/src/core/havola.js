@@ -11,8 +11,8 @@ export const QISQA = {
 };
 const TESKARI = Object.fromEntries(Object.entries(QISQA).map(([q, y]) => [y, q]));
 
-/** Ulashish tugmasi chiqadigan sahifalar: har test, o'yin va dars (ishlayotgan test ekrani emas — uning tanishtiruvi ulashiladi). */
-const ULASH = /^\/(sertifikat(\/.+)?|fanlar\/[^/]+(\/mavzu\/[^/]+)?|oyinlar\/[^/]+|oyin\/[^/]+|u\/[^/]+|duel|musobaqa|kartochka|kazus(\/.+)?|kurslar\/[^/]+(\/dars\/[^/]+)?)\/?$/;
+/** Ulashish tugmasi chiqadigan sahifalar: har test, o'yin va dars (ishlayotgan test ekrani emas — uning tanishtiruvi ulashiladi; bo'lim boshlarida ham yo'q). */
+const ULASH = /^\/(sertifikat\/(?!qonunlar).+|fanlar\/[^/]+(\/mavzu\/[^/]+)?|oyinlar\/[^/]+|oyin\/[^/]+|u\/[^/]+|duel|musobaqa|kartochka|kazus(\/.+)?|kurslar\/[^/]+(\/dars\/[^/]+)?)\/?$/;
 
 /** Sahifaning ulashiladigan qisqa yo'li yoki null. */
 export function ulashYoli(path, query = new URLSearchParams()) {

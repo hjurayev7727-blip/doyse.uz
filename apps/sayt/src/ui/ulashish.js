@@ -33,5 +33,5 @@ export function ulashish(nom, yol) {
     document.body.append(d);
     d.showModal();
   };
-  return h('button.btn.btn--oq.btn--kichik.ulash-tug', { type: 'button', onclick: och }, ikon('ulash', { o: 18 }), h('span', 'Ulashish'));
+  return h('button.btn.btn--oq.btn--kichik.ulash-tug', { type: 'button', 'aria-label': 'Ulashish', onclick: och }, ikon('ulash', { o: 18 }), h('span', 'Ulashish'));
 }

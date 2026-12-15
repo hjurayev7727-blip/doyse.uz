@@ -1691,7 +1691,9 @@ dialog.kod-oyna::backdrop { background: rgba(16, 24, 40, 0.45); }
 @media (prefers-reduced-motion: reduce) { .qadam { animation: none; transition: none } }
 
 /* 15.12: «Ulashish» — sarlavha yonidagi tugma va oyna */
-.ulash-tug { flex: none; justify-self: start; }
+.ulash-tug { flex: none; justify-self: start; margin-block: -8px; } /* sarlavha balandligi o'zgarmaydi */
+.sarlavha__qator:has(.ulash-tug) { flex-wrap: nowrap; }
+@media (max-width: 599px) { .sarlavha__qator .ulash-tug span { display: none; } }
 .ulash { width: min(92vw, 420px); padding: 18px; border: 0; border-radius: var(--r); background: var(--yuza, #fff); color: var(--matn); }
 .ulash[open] { display: grid; gap: 14px; }
 .ulash::backdrop { background: rgba(0, 0, 0, .45); }
