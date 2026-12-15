@@ -8,7 +8,7 @@ import { sarlavha, bosh, tugma, qator, kirishKerak } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { DOYSE_MUALLIF, ishonch } from '../ui/ishonch.js';
 
-const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
+const YOL = [{ nom: 'Fanlar', url: '/fanlar' }];
 let KESH = null;
 const yukla = async () => (KESH ||= await fetch('/data/kazus.json').then(r => r.json()).catch(() => []));
 const sozlar = s => s.split(/\s+/).length;

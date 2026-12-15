@@ -73,7 +73,7 @@ const XATO = {
   ko: "«Talaba ko'zi» rejimida bajarilmaydi.",
 };
 const xm = e => XATO[e] || xatoMatni(e);
-const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
+const YOL = [{ nom: 'Fanlar', url: '/fanlar' }];
 const YOL_DUEL = [{ nom: 'Duel', url: '/duel' }];
 
 export default async function mashq({ p, query }) {

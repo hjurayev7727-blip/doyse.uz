@@ -3,7 +3,7 @@ import '../styles/bolimlar.css';
 import { h, mount, son } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
-import { xato, bosh, bolimBosh, sekSarlavha, progress } from '../ui/komponent.js';
+import { xato, bosh, bolimBosh, sekSarlavha, progress, ommabopQator } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { fanBelgi } from '../data/fan-rang.js';
 import { fanFoiz } from '../core/ozlash.js';
@@ -73,6 +73,19 @@ export default async function fanlarSahifa() {
       // P64 + P65 (12.12): bitta «Mening fanlarim» (o'qilganlar), hammasi ixcham my.gov qatorlari; fan tanlash shart emas
       mening.length > 0 && h('section', sekSarlavha('Mening fanlarim', { id: 'mening' }), h('div.fan-tor', ...mening.map(fanKarta))),
       ruyxat,
+      // 16.12 (Sultan): fan mashqlari O'yinlardan shu yerga ko'chdi
+      h(
+        'section',
+        { 'aria-labelledby': 'mashqlar' },
+        sekSarlavha('Mashqlar', { id: 'mashqlar' }),
+        h(
+          'div.omq-tor',
+          ommabopQator({ url: '/kazus', nom: 'Kazuslar', ikonka: 'tarozi', izoh: 'Real holatlar bo‘yicha yechim yozish' }),
+          ommabopQator({ url: '/kartochka', nom: 'Kartochkalar', ikonka: 'fanlar', izoh: 'Atama va tushunchalarni yodlash' }),
+          ommabopQator({ url: '/mashq/blits', nom: 'Blits', ikonka: 'olov', izoh: 'Tez va aniq javob bering' }),
+          ommabopQator({ url: '/mashq/aqlli', nom: 'Xatolar ustida ishlash', ikonka: 'xato', izoh: 'Xatolaringiz va zaif mavzularingiz' }),
+        ),
+      ),
     ),
   };
 }
