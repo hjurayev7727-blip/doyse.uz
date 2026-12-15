@@ -396,22 +396,3 @@ html.bayram .yuqori::before {
   }
 }
 
-/* ---------- V1 (15.12, Sultan: «diskoteka»): saytda faqat yengil qor; girlyanda, shapkalar, qor qatlamlari, qizil chiziq yo'q.
-   Jonli o'yin doskasi (o'yin ichi) o'z bezagini saqlaydi. ---------- */
-html.bayram .yuqori::after,
-html.bayram .yuqori::before,
-html.bayram .btn--sariq::before,
-html.bayram a.logo::before,
-html.bayram .avatar::before,
-html.bayram .chat-av::before { content: none; }
-html.bayram .yuqori { border-bottom-color: var(--chiziq); }
-html.bayram .logo__uz { color: inherit; }
-html.bayram .tab.faol, html.bayram .tab[aria-current='page'] { color: inherit; }
-html.bayram .panel a[aria-current='page'], html.bayram .panel a.faol { box-shadow: none; }
-/* V1/V7 (15.12): yangi yil banneri — tinch oq karta, sariq bitta tugma */
-.bayram-banner { background: var(--yuza); color: var(--matn); border: 1px solid var(--chiziq); box-shadow: var(--soya); padding: 16px 20px; }
-.bayram-banner::before, .bayram-banner__archa { display: none; }
-.bayram-banner h2 { color: var(--matn); font: 700 20px/1.2 var(--f-sarlavha); }
-.bayram-banner p { color: var(--matn-2); }
-.bayram-sanoq span { background: var(--yuza-2); color: var(--matn); }
-.bayram-banner .btn { background: var(--sariq); color: var(--ustida-sariq, #1a1a1a); }
