@@ -176,7 +176,23 @@ export function konstruktorBosqich(K, jami = 30) {
 }
 
 /** Mavzu (set = fan-t) + qolip → saqlashga tayyor dars obyekti. */
+const MARUZA = { m13: () => import('../data/maruza-ozod.js') };
+/** Variantlarni aralashtiradi (to'g'ri javob doim birinchi bo'lib qolmasin). */
+const aralash = q => {
+  const o = q.o.map((t, i) => [t, i]);
+  for (let i = o.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [o[i], o[j]] = [o[j], o[i]];
+  }
+  return { ...q, o: o.map(x => x[0]), c: o.findIndex(x => x[1] === q.c) };
+};
 export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, nom, kon, o, uy }) {
+  // 17.12: tayyor ma'ruza (slaydlar, video, sudya, daraxt, turnir) — o'yin savollari va variantlari aralash tartibda
+  if (MARUZA[tpl]) {
+    const d = structuredClone((await MARUZA[tpl]()).default);
+    d.qs = d.qs.map(aralash).sort(() => Math.random() - 0.5);
+    return d;
+  }
   if (tpl === 'ozod') {
     // savollari ichida — tayyor seminar; 16.12 (Sultan): test savollari aralash tartibda (og'zakilar oxirida qoladi)
     const d = structuredClone((await import('../data/seminar-ozod.js')).default);

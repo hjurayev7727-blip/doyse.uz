@@ -101,9 +101,11 @@ function yaratish(F, tanlangan, format, fanId) {
 const FORMAT_QOLIP = { maruza: 'maruza', teskari: 'maruza', seminar: 'klassik', nazorat: 'nazorat', oyinli: 'toliq' };
 /** Qolip → generator formati (jazo — tayyor mavzu bilan to'g'ridan-to'g'ri yig'iladi). */
 const QOLIP_FORMAT = { tergov: 'tergov', 'maruza-savol': 'maruza', oyinli: 'oyinli', kazus: 'kazus', 'mini-sud': 'sud', nazorat: 'nazorat' };
+// 17.12: tayyor ma'ruza qoliplari (data/maruza-*.js): qolip id → mavzu
+const MARUZA_SET = { m13: 'jh-m13' };
 const qolipUrl = q =>
-  q.id === 'jazo' || q.id === 'ozod'
-    ? (kirganmi() ? '/studiya/dars/yangi?set=' + (q.id === 'ozod' ? 'jh-m13&tpl=ozod' : 'jh-m12&tpl=toliq') : '/kirish?qayt=' + encodeURIComponent('/studiya'))
+  q.id === 'jazo' || q.id === 'ozod' || MARUZA_SET[q.id]
+    ? (kirganmi() ? '/studiya/dars/yangi?set=' + (MARUZA_SET[q.id] ? MARUZA_SET[q.id] + '&tpl=' + q.id : q.id === 'ozod' ? 'jh-m13&tpl=ozod' : 'jh-m12&tpl=toliq') : '/kirish?qayt=' + encodeURIComponent('/studiya'))
     : q.id === 'telefonsiz'
       ? oyna('dars')
       : '/studiya?tur=dars&format=' + (QOLIP_FORMAT[q.id] || 'maruza') + '#st-gen';
@@ -161,7 +163,7 @@ function yangiDars(F, format, fanId) {
       onchange: e => {
         const q = QOLIPLAR.find(x => x.id === e.target.value);
         if (!q) return;
-        if (q.id === 'jazo' || q.id === 'ozod') return bor(qolipUrl(q));
+        if (q.id === 'jazo' || q.id === 'ozod' || MARUZA_SET[q.id]) return bor(qolipUrl(q));
         st.oyin = qolipOyin(q);
         st.tpl = FORMAT_QOLIP[QOLIP_FORMAT[q.id]] || 'toliq';
         chizOyin();
