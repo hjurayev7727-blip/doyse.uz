@@ -18,7 +18,7 @@
 .ef-slayd--fon .ef-slayd__ichi { justify-items: start; padding: var(--s6, 48px); }
 .ef-slayd__fon { position: absolute; inset: 0; background: center / cover no-repeat; }
 .ef-slayd__fon::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15, 23, 42, 0.92) 0%, rgba(15, 23, 42, 0.7) 55%, rgba(15, 23, 42, 0.25) 100%); }
-.ef-slayd--fon h2 { font: 800 clamp(30px, 4vw, 56px)/1.08 Montserrat, sans-serif; max-width: 18ch; }
+.ef-slayd.ef-slayd--fon h2 { font: 800 clamp(30px, 4vw, 56px)/1.08 Montserrat, sans-serif; max-width: 18ch; color: #fff; text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45); }
 .ef-slayd--fon p { color: rgba(255, 255, 255, 0.88); max-width: 46ch; }
 .ef-slayd__chiziq { width: 72px; height: 5px; border-radius: 3px; background: var(--sariq, #ffc800); }
 .ef-tl, .ef-fl, .ef-tb { display: grid; gap: var(--s4); width: 100%; }
@@ -64,6 +64,8 @@
 .jl-slayd .ef-tl h2, .jl-slayd .ef-fl h2, .jl-slayd .ef-tb h2 { font-size: 21px; }
 .jl-slayd .ef-iq { min-height: 0; padding: 16px; }
 .jl-slayd .ef-iq blockquote { padding: 20px 18px 20px 30px; }
+.jl-slayd .ef-iq blockquote::before { font-size: 48px; left: 6px; top: -6px; }
+.jl-slayd .ef-iq small { padding-left: 8px; }
 .jl-slayd .ef-iq p { font-size: 18px; }
 @media (max-width: 700px) {
   .ef-tl__q { grid-auto-flow: row; padding: 0 0 0 28px; }

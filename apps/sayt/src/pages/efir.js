@@ -392,7 +392,7 @@ function doska(l, EF) {
           ustunlar(['Ha', 'Yo‘q'], c, d.N || 0, -1),
           h('div.ef-amal', h('span.ef-n', (d.N || 0) + ' javob'), tugma('Ha yo‘li', { tur: c[0] >= c[1] ? 'sariq' : 'oq', kichik: true, onclick: () => yur(0) }), tugma('Yo‘q yo‘li', { tur: c[1] > c[0] ? 'sariq' : 'oq', kichik: true, onclick: () => yur(1) })),
         );
-    return h('section.ef-katta.ef-dar', x.txt ? h('p.ef-holat', x.txt) : null, h('h1.ef-h1-kichik', x.q || x.name), EF.yol.length ? iz : null, tana, h('div.ef-amal', EF.yol.length ? tugma('Boshidan', { tur: 'oq', kichik: true, onclick: qayta }) : null, kodQuti()));
+    return h('section.ef-katta.ef-dar.ef-ixcham', x.txt ? h('p.ef-holat', x.txt) : null, h('h1.ef-h1-kichik', x.q || x.name), EF.yol.length ? iz : null, tana, h('div.ef-amal', EF.yol.length ? tugma('Boshidan', { tur: 'oq', kichik: true, onclick: qayta }) : null, kodQuti()));
   };
   // 17.12 (Sultan: Duel turnir): n savol 4 bosqichda; har bosqichdan keyin shu bosqich balli bo'yicha yarmi o'tadi, finalda chempion
   const TR_NOM = ['Guruh bosqichi', 'Chorak final', 'Yarim final', 'Final'];
@@ -553,7 +553,7 @@ function doska(l, EF) {
   for (const t of JAVOB)
     KORINISH[t] = () =>
       h(
-        'section.ef-katta',
+        'section.ef-katta' + (t === 'sudya' || t === 'shart' ? '.ef-ixcham' : ''),
         s().txt && t !== 'belgi' && !EF.baholash ? h('p.ef-holat', s().txt) : null,
         h('h1', { class: s().txt && t !== 'belgi' ? 'ef-h1-kichik' : '' }, s().q || s().name),
         h('div.ef-javob', JK[t](s(), EF.d[EF.i + '_0'] || {})),

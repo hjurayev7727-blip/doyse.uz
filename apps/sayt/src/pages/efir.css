@@ -1059,3 +1059,9 @@
 .ef-tr__natija li::before { content: counter(tr) '.'; font-weight: 700; }
 .ef-tr__natija li span { flex: 1; }
 .ef-tr__natija li.otdi { opacity: 1; background: rgba(38, 137, 12, 0.14); font-weight: 600; }
+/* 17.12: Siz sudyasiz / shartlar / qaror daraxti — kazus matni bilan bitta ekranga sig'sin */
+.ef-ixcham .ef-ustunlar { min-height: 0; }
+.ef-ixcham .ef-ustun { grid-template-rows: clamp(90px, 18vh, 200px) auto auto auto; }
+.ef-ixcham .ef-halqa { width: 88px; height: 88px; }
+.ef-ixcham .ef-halqa b { width: 68px; height: 68px; font-size: 30px; }
+.ef-ixcham .ef-holat { font-size: 17px; line-height: 1.45; }
