@@ -613,3 +613,225 @@
   height: auto;
   clip-path: none;
 }
+
+/* 16.12 (Sultan, 1-karta): efir doska uslubida — butun ekran sahna, markazda oq karta, bosqichlar yashirin */
+.ef--vau {
+  position: relative;
+  isolation: isolate;
+  background: none;
+  border-top: 0;
+}
+.ef-fon {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--sahna-rang) 30%, transparent) 0%,
+      color-mix(in srgb, var(--sahna-rang) 78%, #000) 100%
+    ),
+    var(--sahna-rasm) center / cover no-repeat,
+    var(--sahna-rang);
+}
+.ef--vau .ef-sarlavha {
+  border: 0;
+  padding: 12px 16px;
+}
+.ef--vau .ef-sar {
+  background: rgb(255 255 255 / 88%);
+  backdrop-filter: blur(10px);
+  border-radius: 999px;
+  padding: 6px 8px 6px 6px;
+  box-shadow: 0 10px 28px -14px rgb(10 20 40 / 50%);
+}
+.ef--vau .ef-sar__nom strong {
+  font:
+    700 17px/1.2 "Fredoka",
+    var(--f-sarlavha);
+}
+.ef-menyu {
+  position: relative;
+}
+.ef-menyu > summary {
+  list-style: none;
+  cursor: pointer;
+}
+.ef-menyu > summary::-webkit-details-marker {
+  display: none;
+}
+.ef-menyu__ichi {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 45;
+  display: grid;
+  gap: 6px;
+  min-width: 220px;
+  padding: 10px;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 24px 60px -18px rgb(10 20 40 / 55%);
+}
+.ef-menyu__ichi .btn {
+  justify-content: flex-start;
+  width: 100%;
+  border: 0;
+}
+.ef-menyu__ichi .ef-jamoa {
+  padding: 0 8px;
+}
+.ef--vau .ef-tana {
+  grid-template-columns: minmax(0, 1fr);
+}
+.ef--vau .ef-rels {
+  display: none;
+}
+.ef--vau .ef-rel-tugma {
+  position: fixed;
+  left: 16px;
+  bottom: 84px;
+  z-index: 41;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 88%);
+  color: #14213d;
+  font: 700 14px/1 var(--f-matn);
+  box-shadow: 0 8px 22px -10px rgb(10 20 40 / 45%);
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+}
+.ef--oyin .ef-rel-tugma {
+  bottom: 16px;
+}
+.ef--vau.ef--rel-ochiq .ef-rels {
+  display: grid;
+  position: fixed;
+  left: 16px;
+  bottom: 136px;
+  z-index: 40;
+  width: 300px;
+  max-height: calc(100dvh - 200px);
+  padding: 10px;
+  border: 0;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 24px 60px -18px rgb(10 20 40 / 55%);
+}
+.ef--oyin.ef--rel-ochiq .ef-rels {
+  bottom: 70px;
+}
+.ef--vau:not(.ef--oyin) .ef-asosiy {
+  display: grid;
+  align-content: center;
+  padding: 24px;
+}
+.ef--vau:not(.ef--oyin) .ef-katta {
+  width: min(960px, 100%);
+  padding: clamp(24px, 4vw, 48px);
+  border-radius: 32px;
+  background: #fff;
+  box-shadow: 0 40px 90px -30px rgb(10 20 40 / 60%);
+}
+.ef--vau .ef-katta h1 {
+  font-family: "Fredoka", var(--f-sarlavha);
+  font-weight: 700;
+}
+.ef--vau .ef-rasm {
+  order: -1;
+  width: min(520px, 100%);
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: 0 18px 40px -20px rgb(10 20 40 / 55%);
+}
+.ef--vau .ef-amal .btn--sariq {
+  min-height: 60px;
+  padding: 0 32px;
+  font-size: 20px;
+  border-radius: 999px;
+}
+.ef--vau .ef-oyoq {
+  margin: 0 16px 16px;
+  padding: 10px;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 88%);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 28px -14px rgb(10 20 40 / 50%);
+}
+.ef--vau .ef-bo {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+.ef--vau .ef-bo i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #cbd2e0;
+}
+.ef--vau .ef-bo i.otdi {
+  background: var(--ok, #2f9e44);
+}
+.ef--vau .ef-bo i.faol {
+  width: 28px;
+  border-radius: 999px;
+  background: var(--sariq);
+}
+.ef--vau .ef-xabar:not(:empty) {
+  margin: 0 16px;
+  border-radius: 16px;
+  background: #fff;
+}
+.ef--vau {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+.ef--vau .ef-sar,
+.ef--vau .ef-oyoq {
+  min-width: 0;
+}
+@media (max-width: 760px) {
+  .ef--vau .ef-sarlavha {
+    padding: 8px;
+  }
+  .ef--vau .ef-menyu > summary span {
+    display: none;
+  }
+  .ef--vau .ef-oyoq {
+    margin: 0 8px 8px;
+    gap: 8px;
+  }
+  .ef--vau .ef-bo i {
+    width: 7px;
+    height: 7px;
+  }
+  .ef--vau .ef-bo i.faol {
+    width: 18px;
+  }
+  .ef--vau:not(.ef--oyin) .ef-asosiy {
+    padding: 12px 8px;
+  }
+  .ef--vau:not(.ef--oyin) .ef-katta {
+    border-radius: 24px;
+    padding: 20px 16px;
+  }
+  .ef--vau .ef-rel-tugma {
+    bottom: 76px;
+    left: 8px;
+  }
+}
+@media (max-width: 480px) {
+  .ef--vau .ef-bo {
+    display: none;
+  }
+  .ef--vau .ef-oyoq {
+    justify-content: space-between;
+  }
+}
