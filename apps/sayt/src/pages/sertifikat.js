@@ -151,8 +151,13 @@ function kunlikYol({ kun, zaif }) {
     h(
       'div.sert-yol__q.sert-yol__q--maskot',
       // Q17 (15.12): maskot + seriya olovi
-      maskot({ kay: bugunTayyor ? 'quvonch' : 'salom', libos: 'shapka', o: 72, cls: 'sert-yol__maskot' }),
-      h('span.sert-olov', { class: seriya > 0 ? 'sert-olov--yonik' : '', title: 'Seriya: ' + seriya + ' kun', 'aria-label': 'Seriya: ' + seriya + ' kun' }, h('span.sert-olov__alanga', '🔥'), h('strong', son(seriya))),
+      // 17.12 (Sultan karta): bugun test ishlanmagan va seriya bor — Doysecha uxlaydi, olov so'nadi; ishlansa uyg'onib quvonadi
+      bugunTayyor
+        ? maskot({ kay: 'quvonch', libos: 'shapka', o: 72, cls: 'sert-yol__maskot', gaplar: ['Bugungi reja bajarildi! 🎉', 'Seriyang davom etyapti 🔥', 'Ertaga yangi savollar kutadi'] })
+        : seriya > 0
+          ? maskot({ kay: 'uyqu', o: 72, cls: 'sert-yol__maskot', ayt: true, gaplar: ['Zzz… seriyang so‘nyapti, meni uyg‘ot! 🔥', 'Bitta kunlik test — va men uyg‘onaman', 'Seriyang ' + seriya + ' kun, uzma!'] })
+          : maskot({ kay: 'salom', libos: 'shapka', o: 72, cls: 'sert-yol__maskot' }),
+      h('span.sert-olov', { class: seriya > 0 ? (bugunTayyor ? 'sert-olov--yonik' : 'sert-olov--sonmoqda') : '', title: 'Seriya: ' + seriya + ' kun', 'aria-label': 'Seriya: ' + seriya + ' kun' }, h('span.sert-olov__alanga', '🔥'), h('strong', son(seriya))),
       // M8 (Sultan 13.12: «bo'sh joyni olib tashlash») — sarlavha yo'q, karta matn va tugmadan boshlanadi
       h('p.sert-yol__qadam', bugunTayyor ? 'Ertaga yangi savollar.' : zaif ? `Kunlik test, keyin «${zaif.nom}»` : 'Kunlik testni ishlang'),
       tugma(bugunTayyor ? 'Yana mashq' : 'Boshlash', { href: bugunTayyor && zaif ? '/sertifikat/qonun?id=' + encodeURIComponent(zaif.id) : '/sertifikat/kunlik', ikonka: 'strelka', kichik: true }),

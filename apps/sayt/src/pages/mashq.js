@@ -17,6 +17,7 @@ import { songgiQosh } from '../core/malumot.js';
 import { tebranish } from '../core/tg.js';
 import { konfetti } from '../core/harakat.js';
 import { zaifGrafik, guruhla, tahlilQator } from '../ui/natija.js';
+import { natijaMaskot } from '../ui/maskot.js';
 import { DOYSE_MUALLIF, ishonch, muallif } from '../ui/ishonch.js';
 
 const sert = q => q.get('bank') === 'sert';
@@ -382,6 +383,7 @@ function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl, qs, res }) {
     h(
       'section.karta.imt-ball',
       h('div.imt-ball__halqa', { style: { '--f': foiz } }, h('strong', foiz + '%'), h('span', ok + ' / ' + n)),
+      natijaMaskot(foiz),
       h(
         'div.imt-ball__matn',
         h('h2.h2', dl ? (dl.err ? 'Natija saqlanmadi' : dl.win ? 'G‘alaba!' : 'Bu safar raqib yutdi') : foiz >= 80 ? 'A’lo natija' : foiz >= 50 ? 'Yaxshi natija' : 'Ko‘proq mashq kerak'),

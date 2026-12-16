@@ -1675,3 +1675,9 @@ i.imt-n {
 .imt-ball__halqa strong {
   font-size: 44px;
 }
+/* 17.12: natija maskoti (Doysecha) — halqa yonida */
+.imt-ball { position: relative; }
+.imt-ball__maskot { flex: none; order: 3; align-self: flex-start; }
+@media (max-width: 640px) {
+  .imt-ball__maskot { position: absolute; right: 10px; top: 10px; }
+}

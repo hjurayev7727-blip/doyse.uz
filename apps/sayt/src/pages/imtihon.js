@@ -13,6 +13,7 @@ import { orqagaQayt } from '../core/orqaga.js';
 import { tebranish } from '../core/tg.js';
 import { sertUy } from '../core/malumot.js';
 import { zaifGrafik, guruhla, tahlilQator } from '../ui/natija.js';
+import { natijaMaskot } from '../ui/maskot.js';
 
 const TUR_NOM = { y1: 'Bir javobli', y2: 'Murakkab', o: 'Ochiq javob' };
 const XATO = {
@@ -357,6 +358,7 @@ function natijaEkran(t, A, r, tur) {
     h(
       'section.karta.imt-ball',
       h('div.imt-ball__halqa', { style: { '--f': foiz } }, h('strong', foiz + '%'), h('span', r.togri + ' / ' + r.jami)),
+      natijaMaskot(foiz),
       h(
         'div.imt-ball__matn',
         h('h2.h2', fan && r.baho ? 'Baho: ' + r.baho + ' (' + r.bahoNom + ')' : daraja),

@@ -62,7 +62,7 @@ function qoshimcha(kay) {
   return null;
 }
 
-export function maskot({ kay = 'salom', libos = null, o = 120, gapir = true, cls = '' } = {}) {
+export function maskot({ kay = 'salom', libos = null, o = 120, gapir = true, cls = '', gaplar = GAPLAR, ayt = false } = {}) {
   const svg = s(
     'svg',
     { viewBox: '0 0 220 210', width: o, height: Math.round((o * 210) / 220), 'aria-hidden': 'true', class: 'maskot__svg' },
@@ -88,17 +88,19 @@ export function maskot({ kay = 'salom', libos = null, o = 120, gapir = true, cls
   );
   const el = h('span.maskot' + (cls ? '.' + cls : ''), { class: 'maskot--' + kay, style: { '--o': o + 'px' } }, svg);
   if (gapir) {
-    let i = Math.floor(Math.random() * GAPLAR.length);
+    let i = ayt ? 0 : Math.floor(Math.random() * gaplar.length);
     el.addEventListener('click', e => {
       e.preventDefault();
       e.stopPropagation();
       el.classList.remove('maskot--sakra');
       void el.offsetWidth; // animatsiyani qayta boshlash
       el.classList.add('maskot--sakra');
-      gapirt(el, GAPLAR[i++ % GAPLAR.length]);
+      gapirt(el, gaplar[i++ % gaplar.length]);
       navigator.vibrate?.(15);
     });
   }
+  // ayt: sahifa ochilganda birinchi gapni o'zi aytadi (natija, seriya)
+  if (gapir && ayt) setTimeout(() => el.isConnected && el.getBoundingClientRect().top < innerHeight && gapirt(el, gaplar[0]), 700);
   kuzat();
   return el;
 }
@@ -166,4 +168,17 @@ function kuzat() {
     { passive: true },
   );
   addEventListener('pointerdown', e => ((x = e.clientX), (y = e.clientY), requestAnimationFrame(yangila)), { passive: true });
+}
+
+/** 17.12 (Sultan karta): test natijasiga qarab kayfiyat — yaxshida quvonadi, pastda dalda beradi */
+export function natijaMaskot(foiz, cls = 'imt-ball__maskot') {
+  const [kay, gaplar] =
+    foiz >= 80
+      ? ['quvonch', ['Zo‘r! Sen haqiqiy huquqshunossan 🎉', 'Shu ruhda davom et!', 'Men faxrlanaman! ⚖️']]
+      : foiz >= 50
+        ? ['salom', ['Yaxshi natija! Yana ozgina qoldi 💪', 'Xatolarni ko‘rib chiq, keyingisi a’lo bo‘ladi', 'Qani, yana bittasi!']]
+        : foiz >= 30
+          ? ['oylayapti', ['Hmm… bu mavzuni yana bir ko‘rib chiqamiz', 'Xatolar ustida ishlasang, tez o‘sasan', 'Men yoningdaman 🤝']]
+          : ['xafa', ['Hechqisi yo‘q, hamma shundan boshlaydi 🤗', 'Xatolar ustida birga ishlaymiz', 'Ertaga albatta yaxshiroq bo‘ladi!']];
+  return maskot({ kay, o: 84, cls, gaplar, ayt: true });
 }
