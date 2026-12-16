@@ -37,6 +37,8 @@ function libosi(libos) {
     return s('g', { class: 'maskot__libos' }, s('path', { d: 'M105 40l52 16-52 16-52-16z', fill: QORA }), s('path', { d: 'M78 64v14q27 12 54 0V64l-27 8z', fill: '#2b2b2b' }), s('path', { d: 'M150 58v22', stroke: '#FFC800', 'stroke-width': 3 }), s('circle', { cx: 150, cy: 82, r: 4, fill: '#FFC800' }));
   if (libos === 'sudya')
     return s('g', { class: 'maskot__libos' }, s('rect', { x: 70, y: 48, width: 70, height: 26, rx: 6, fill: QORA }), s('rect', { x: 62, y: 70, width: 86, height: 8, rx: 4, fill: '#2b2b2b' }));
+  if (libos === 'toj')
+    return s('g', { class: 'maskot__libos' }, s('path', { d: 'M66 72l-4-26 18 14 25-22 25 22 18-14-4 26z', fill: '#FFB000', stroke: '#C98600', 'stroke-width': 3, 'stroke-linejoin': 'round' }), s('circle', { cx: 105, cy: 60, r: 5, fill: '#D6283A' }), s('circle', { cx: 82, cy: 64, r: 3.5, fill: '#2F80ED' }), s('circle', { cx: 128, cy: 64, r: 3.5, fill: '#27AE60' }));
   if (libos === 'qorbobo')
     return s('g', { class: 'maskot__libos' }, s('path', { d: 'M64 76q10-40 56-34q24 4 34 30z', fill: '#D6283A' }), s('rect', { x: 58, y: 70, width: 100, height: 14, rx: 7, fill: '#fff' }), s('circle', { cx: 160, cy: 48, r: 9, fill: '#fff' }));
   return null;
@@ -174,5 +176,23 @@ function kuzat() {
 /** 17.12: natija ekrani — katta Doysecha, kayfiyati natijaga qarab (gapirmaydi, faqat harakat) */
 export function natijaMaskot(foiz, cls = 'imt-ball__maskot') {
   const kay = foiz >= 80 ? 'quvonch' : foiz >= 50 ? 'salom' : foiz >= 30 ? 'oylayapti' : 'xafa';
-  return maskot({ kay, o: 132, cls });
+  const m = maskot({ kay, o: 132, cls });
+  if (foiz >= 80) setTimeout(() => m.isConnected && konfetti(m), 350);
+  return m;
+}
+
+/** Konfetti: element markazidan rangli bo'laklar otiladi (yengil, canvas'siz) */
+export function konfetti(manba, soni = 42) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const r = manba.getBoundingClientRect();
+  const RANG = ['#FFC800', '#D6283A', '#2F80ED', '#27AE60', '#FF8A00', '#9B51E0'];
+  const qut = h('div.konfetti', { style: { left: r.left + r.width / 2 + 'px', top: r.top + r.height / 3 + 'px' } });
+  for (let i = 0; i < soni; i++) {
+    const b = Math.random() * Math.PI * 2;
+    const k = 90 + Math.random() * 160;
+    qut.append(h('i', { style: { background: RANG[i % RANG.length], '--x': Math.cos(b) * k + 'px', '--y': Math.sin(b) * k - 80 + 'px', '--a': Math.random() * 720 - 360 + 'deg', animationDelay: Math.random() * 0.12 + 's' } }));
+  }
+  document.body.append(qut);
+  navigator.vibrate?.([15, 30, 15]);
+  setTimeout(() => qut.remove(), 1800);
 }

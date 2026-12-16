@@ -253,3 +253,31 @@
 .pet--otirgan { transition: none; filter: drop-shadow(0 4px 4px rgb(120 80 0 / 18%)); }
 .pet--otirgan .maskot__soya { display: none; }
 @keyframes pet-oyoq { 0%, 100% { transform: rotate(18deg) } 50% { transform: rotate(-18deg) } }
+/* giroskop og'ishi */
+.pet .maskot { transform: rotate(var(--og, 0deg)); transition: transform 0.25s ease-out; }
+/* salto (3 ta ketma-ket to'g'ri), boshini chayqash (xato), boshi aylanishi (silkitish) */
+.pet--salto .pet__ichi { animation: pet-salto 0.9s cubic-bezier(0.4, 0, 0.3, 1); }
+.pet--chayqa .pet__ichi { animation: pet-chayqa 0.6s ease-in-out; }
+.pet--aylanib .pet__ichi { animation: pet-aylanib 1.2s ease-in-out; }
+@keyframes pet-salto { 0% { transform: translateY(0) rotate(0) } 35% { transform: translateY(-70px) rotate(-180deg) scale(1.05) } 70% { transform: translateY(-20px) rotate(-360deg) } 85% { transform: translateY(0) scale(1.15, 0.85) rotate(-360deg) } 100% { transform: rotate(-360deg) } }
+@keyframes pet-chayqa { 0%, 100% { transform: rotate(0) } 20% { transform: rotate(-12deg) } 40% { transform: rotate(10deg) } 60% { transform: rotate(-8deg) } 80% { transform: rotate(5deg) } }
+@keyframes pet-aylanib { 0% { transform: rotate(0) } 60% { transform: rotate(720deg) scale(0.9) } 80% { transform: rotate(700deg) } 100% { transform: rotate(720deg) } }
+/* konfetti */
+.konfetti { position: fixed; z-index: 1001; width: 0; height: 0; pointer-events: none; }
+.konfetti i { position: absolute; width: 8px; height: 12px; border-radius: 2px; animation: konfetti 1.5s cubic-bezier(0.2, 0.7, 0.4, 1) forwards; }
+@keyframes konfetti { 0% { transform: translate(0, 0) rotate(0); opacity: 1 } 70% { opacity: 1 } 100% { transform: translate(var(--x), calc(var(--y) + 260px)) rotate(var(--a)); opacity: 0 } }
+/* kiyim javoni (petni uzoq bosganda) */
+.pet-javon { position: fixed; inset: 0; z-index: 1002; display: grid; align-items: end; background: rgb(15 23 42 / 0%); transition: background 0.25s; }
+.pet-javon--ochiq { background: rgb(15 23 42 / 28%); }
+.pet-javon__ichi { padding: 18px 16px calc(18px + env(safe-area-inset-bottom)); border-radius: 26px 26px 0 0; background: #fff; transform: translateY(100%); transition: transform 0.3s cubic-bezier(0.3, 1.2, 0.5, 1); max-width: 560px; width: 100%; margin: 0 auto; }
+.pet-javon--ochiq .pet-javon__ichi { transform: none; }
+.pet-javon__bosh { display: flex; justify-content: space-between; align-items: center; }
+.pet-javon__bosh h3 { font: 800 20px/1.2 var(--f-sarlavha); margin: 0; }
+.pet-javon__yop { width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--yuza-2, #f1f2f4); font-size: 16px; }
+.pet-javon__ruyxat { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 14px; }
+.pet-javon__k { display: grid; justify-items: center; gap: 4px; padding: 12px 6px; border-radius: 18px; border: 2px solid transparent; background: #fffaeb; font: inherit; color: inherit; }
+.pet-javon__k strong { font-size: 12.5px; line-height: 1.2; }
+.pet-javon__k small { font-size: 11px; color: var(--matn-2); }
+.pet-javon__k--kiygan { border-color: #ffc800; background: #fff3c4; }
+.pet-javon__k--yopiq { background: #f4f5f7; }
+.pet-javon__k--yopiq .maskot { filter: grayscale(1); opacity: 0.45; }

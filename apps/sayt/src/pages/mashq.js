@@ -258,6 +258,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
       });
     if (!R.blits && !R.sprint && rejim !== 'bugun' && rejim !== 'diagnostika' && rejim !== 'mavzu' && rejim !== 'qonun' && !(sert(query) && rejim === 'aqlli')) api('weak.ans', { stok: S.stok, id: q.id, ok });
     tebranish(ok ? 'light' : 'medium');
+    dispatchEvent(new CustomEvent('dy:javob', { detail: { ok: !!ok } })); // 17.12: pet bayram qiladi / boshini chayqaydi
     chiz();
     if (ok) {
       const b = karta.querySelector('.imt-v--togri');
