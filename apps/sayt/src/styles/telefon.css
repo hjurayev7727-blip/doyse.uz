@@ -383,6 +383,8 @@
 
 /* 17.12 (Sultan karta): sahifa o'tishlari iOS kabi — ichkariga o'ngdan, orqaga chapdan, tablar orasida yengil ko'tarilish */
 @media (max-width: 1023px) and (prefers-reduced-motion: no-preference) {
+  /* o'tish paytida sahifa yonga surilmasin (smoke: gorizontal surilish) */
+  .sahna { overflow-x: clip; }
   .asosiy { transition: transform 0.2s; }
   .asosiy.kirdi > * > * { animation: none !important; }
   .asosiy.kirdi[data-otish='ichkari'] > * { animation: otish-ong 0.38s cubic-bezier(0.2, 0.9, 0.25, 1) both; }
