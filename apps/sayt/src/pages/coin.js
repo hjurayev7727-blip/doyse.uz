@@ -11,6 +11,7 @@ import { telegramdami } from '../core/tg.js';
 import { tolovgaOt } from '../core/tolov.js';
 import { sarlavha, kirishKerak, bosh, xato, xabarnoma, skelet, tugma, qadamlar } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { transportOyna } from '../ui/transport.js';
 import { coinYangila, tangaBelgi, harflar } from '../ui/qobiq.js';
 
 export const BOLIM = [
@@ -18,6 +19,7 @@ export const BOLIM = [
   { id: 'olish', nom: 'Coin olish', ikon: 'plus', izoh: 'Paketlar: Payme yoki Telegram Stars' },
   { id: 'yuborish', nom: 'Yuborish', ikon: 'yuborish', izoh: 'Chatdagi istalgan odamga' },
   { id: 'shop', nom: 'Do‘kon', ikon: 'yulduz', izoh: 'Bezaklar, sovg‘alar, paketlar' },
+  { id: 'transport', nom: 'Transport', ikon: 'strelka', izoh: 'Poygadagi o‘z transportingiz' },
   { id: 'bozor', nom: 'Bozor', ikon: 'ulash', izoh: 'Bezaklarni o‘zaro sotish' },
   { id: 'auksion', nom: 'Auksion', ikon: 'soat', izoh: '24 soatlik lotlar, haftalik Doyse auksioni' },
   { id: 'sovgalar', nom: 'Sovg‘alar', ikon: 'kubok', izoh: 'Mavsum poygasi va buyurtmalarim' },
@@ -55,6 +57,9 @@ const tg = () => window.Telegram?.WebApp;
 export default async function coin({ p = {} }) {
   const bolim = BOLIM.find(b => b.id === (p.bolim || '')) || BOLIM[0];
   const yol = [{ nom: 'Bosh', url: '/' }, { nom: 'Profil', url: '/kabinet' }];
+  // 17.12 (Sultan, do'kon 2B): mehmon ham transportlarni ko'radi — sotib olish uchun kirish kerak
+  if (!kirganmi() && bolim.id === 'transport')
+    return { title: 'Transport — Hamyon', node: h('div.sahifa', sarlavha({ yol, nom: 'Transport do‘koni' }), transportOyna({ mehmon: true, amal: () => bor('/kirish?qayt=' + encodeURIComponent('/coin/transport')) })) };
   if (!kirganmi()) return { title: 'Doyse coin', node: h('div.sahifa', sarlavha({ yol, nom: 'Doyse coin' }), kirishKerak('Coin markazi'), qadamlar("Coin qanday yig'iladi", [{ rasm: '/rasm/mashq/kun.webp', nom: "Har kuni mashq qiling", izoh: "Bugungi vazifa va testlar" }, { rasm: '/rasm/oyin/race.webp', nom: "O'yin va duelda yuting", izoh: "G'alaba uchun qo'shimcha coin" }, { rasm: '/rasm/oyin/gold.webp', nom: "Shopda almashtiring", izoh: "Bezaklar, ramkalar va imkoniyatlar" }])) };
   // P65 (12.12): «fan tanlang» darvozasi yo'q — profil topilmasa sessiya qayta yuklanadi
   if (!S.stok) await (await import('../core/sessiya.js')).yuklash().catch(() => {});
@@ -98,7 +103,7 @@ export default async function coin({ p = {} }) {
     ),
   );
   // 12.12 15:36 (Sultan, Z7): bitta Hamyon sahifasi — telefonda ham tablar: Hamyon · Do'kon · Bozor · Auksion
-  const tabId = ['', 'shop', 'bozor', 'auksion'];
+  const tabId = ['', 'shop', 'transport', 'bozor', 'auksion'];
   const tablar = h(
     'nav.ichki-tab.coin-tablar',
     { 'aria-label': 'Hamyon bo‘limlari' },
@@ -347,9 +352,9 @@ const QISM = {
   // Shop (J7): bitta ro'yxat — bezaklar, sovg'alar va coin paketlari, narx bo'yicha
   async shop(D, qayta) {
     const ega = new Set(D.uy.own || []);
-    const taqilgan = new Set(['fr', 'th', 'nc', 'un', 'dk', 'gb'].map(f => D.uy[f]).filter(Boolean));
+    const taqilgan = new Set(['fr', 'th', 'nc', 'un', 'dk', 'gb', 'ul'].map(f => D.uy[f]).filter(Boolean));
     const L = [
-      ...(D.uy.shop || []).filter(x => !x.ach && x.cur === 't' && x.cos !== 'm6').map(x => ({ tur: 'bezak', ...x, narx: x.p })),
+      ...(D.uy.shop || []).filter(x => !x.ach && x.cur === 't' && x.cos !== 'm6' && x.cos !== 'ul').map(x => ({ tur: 'bezak', ...x, narx: x.p })),
       ...(D.shop.items || []).filter(x => !x.grand && x.q > 0).map(x => ({ tur: 'sovga', id: x.id, n: x.n, d: x.d, narx: x.p, left: x.q })),
     ].sort((a, b) => a.narx - b.narx);
     const ol = async (x, e) => {
@@ -407,6 +412,28 @@ const QISM = {
       (D.shop.packs || []).length > 0 &&
         h('section.blok', h('h2.h2', 'Coin paketlari'), h('div.ruyxat', ...D.shop.packs.map(p => h('a.qator.shop-q', { href: '/coin/olish' }, h('span.coin-ik', tangaBelgi(26)), h('span.qator__matn', h('span.qator__nom', son(p.n) + ' coin', p.b && h('span.rar.r-e', '+' + p.b + '%')), h('span.qator__meta', h('span', 'Payme yoki Telegram Stars'))), narx(p.p, 'som'), ikon('ong', { o: 18, sinf: 'qator__strelka' }))))),
     );
+  },
+
+  // 17.12 (Sultan, do'kon 8 karta): poyga transportlari — rasmli kartalar; olingani «Tanlash», taqilgani hamma poygada
+  async transport(D, qayta) {
+    const chiz = async el => mount(el.closest('.coin-ichi'), await QISM.transport(D, qayta));
+    const amal = async (x, tur, e) => {
+      const btn = e.currentTarget;
+      if (tur === 'ol' && D.bal < x.p) {
+        xabarnoma('Coin yetarli emas: yana ' + son(x.p - D.bal) + ' coin kerak', 'xato');
+        return bor('/coin/olish');
+      }
+      btn.disabled = true;
+      const r = tur === 'ol' ? await api('shop.buy', { stok: S.stok, id: x.id }) : await api('shop.equip', { stok: S.stok, ul: tur === 'yech' ? '' : x.id });
+      btn.disabled = false;
+      if (r.err) return xatoAyt(r);
+      // sotib olingach darrov taqiladi — talaba poygada uni ko'rishi uchun
+      if (tur === 'ol') await api('shop.equip', { stok: S.stok, ul: x.id });
+      xabarnoma(tur === 'ol' ? x.n + ' — sizniki! Poygada shu bilan yurasiz' : tur === 'yech' ? 'O‘yinning o‘z transporti qaytdi' : x.n + ' tanlandi', 'ok');
+      await qayta();
+      chiz(btn);
+    };
+    return transportOyna({ own: D.uy.own || [], ul: D.uy.ul || '', amal });
   },
 
   // Bozor: bezaklarni o'zaro sotish (10% platforma ulushi)

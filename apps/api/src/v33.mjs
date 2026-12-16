@@ -237,12 +237,34 @@ export const SHOP = [
     r: 'e',
     on: ['03-15', '03-25'],
   },
+  // 17.12 (Sultan, do'kon 8 karta): poyga transportlari — bitta taqilgani hamma jonli poygada (doska va telefonda) chiqadi.
+  // Qaytarilmaydi, bozor/auksionga qo'yilmaydi (canSell, bz.put); bepul — o'yinning o'z transporti (taqilmagan bo'lsa).
+  ...[
+    ['velosiped', '🚲', 'Velosiped', 30, 'o'],
+    ['kart', '🏎️', 'Kart', 30, 'o'],
+    ['delfin', '🐬', 'Delfin', 30, 'o'],
+    ['qayiq', '🚤', 'Qayiq', 60, 'n'],
+    ['mototsikl', '🏍️', 'Mototsikl', 60, 'n'],
+    ['ot', '🐎', 'Ot', 60, 'n'],
+    ['samolyot', '✈️', 'Samolyot', 120, 'e'],
+    ['vertolyot', '🚁', 'Vertolyot', 120, 'e'],
+    ['tank', '🛡️', 'Tank', 120, 'e'],
+    ['lokomotiv', '🚂', 'Lokomotiv', 250, 'a'],
+    ['raketa', '🚀', 'Raketa', 250, 'a'],
+    ['ajdar', '🐉', 'Ajdar', 250, 'a'],
+  ].map(([k, ic, n, p, r]) => ({ id: 'ul_' + k, ic, n, d: 'poyga transporti', p, cur: 't', cos: 'ul', r })),
   // 11.11 (xavfsizlik): «Premium 7 kun» (3000 coin) sotuvdan olindi — mashq natijasini mijoz yuboradi (act.add), server tekshira olmaydi: soxta ball coinga, coin Premiumga aylanardi
   // 13.10 (qaror 89): «Huquq bilimdoni» nishoni sotuvdan olindi; 12.11 (qaror 27): nishonlar sotilmaydi, mehnat bilan olinadi (engage.mjs BADGES, me.stats)
   // 12.11 (qaror 26): «Doyse sertifikati» (6000 coin) sotuvdan olindi — sertifikat Akademiya kursi yakunida beriladi (akprog.mjs); sotib olganlarga shop.cert ishlayveradi
 ];
 export const SHOP_BY = new Map(SHOP.map(x => [x.id, x]));
-export const SLOTS = ['fr', 'th', 'nc', 'un', 'dk', 'gb']; // taqiladigan joylar
+// 17.12: jonli xonaga kirganda taqilgan transport — 'velosiped' kabi rasm kaliti ('' — o'yinning o'z transporti)
+export async function ulovOf(S, tg, pk) {
+  const k = /^\d+$/.test(String(tg || '')) ? 'w3t_' + tg : pk ? await wkOf(S, pk) : '';
+  const id = k ? String((await S.get(k))?.ul || '') : '';
+  return SHOP_BY.get(id)?.cos === 'ul' ? id.slice(3) : '';
+}
+export const SLOTS = ['fr', 'th', 'nc', 'un', 'dk', 'gb', 'ul']; // taqiladigan joylar
 // 28.11 (egasi 20-poll): aksiyalar — bayram oynasi, kunlik chegirma (-30%, kuniga bitta bezak), imtihon mavsumi (yanvar, iyun)
 const md = t => dayTK(t).slice(5);
 export const onSale = (it, t = now()) => {
@@ -252,7 +274,7 @@ export const onSale = (it, t = now()) => {
   return a <= z ? d >= a && d <= z : d >= a || d <= z;
 };
 export const dealOf = (t = now()) => {
-  const L = SHOP.filter(x => x.cos && x.cos !== 'm6' && !x.ach && !x.lim && !x.on && x.p),
+  const L = SHOP.filter(x => x.cos && x.cos !== 'm6' && x.cos !== 'ul' && !x.ach && !x.lim && !x.on && x.p),
     d = dayTK(t);
   let h = 0;
   for (const ch of d) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
@@ -1143,6 +1165,7 @@ async function home(S, w, b) {
     un: wal.un || '',
     dk: wal.dk || '',
     gb: wal.gb || '',
+    ul: wal.ul || '', // 17.12: taqilgan poyga transporti
     premAt: wal.pt ? wal.pt + 30 * DAY : 0, // coin evaziga Premium yana qachon olinadi (0 — hozir)
     streak: { ...st, fz: wal.fz || 0, frozen: ((await S.get('fzd_' + w.pk)) || []).slice(-7) },
     dt,

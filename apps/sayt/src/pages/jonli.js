@@ -17,7 +17,7 @@ import { h, mount, son, append } from '../core/dom.js';
 import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
-import { sarlavha, kirishKerak, bosh, tugma } from '../ui/komponent.js';
+import { sarlavha, kirishKerak, bosh, tugma, xabarnoma } from '../ui/komponent.js';
 import { xatoTugma } from '../ui/ishonch.js';
 import { ikon } from '../ui/ikon.js';
 import { MEX, TALAB, TAYYOR } from '../oyin/mexanika.js';
@@ -31,6 +31,7 @@ import { harakatli, yolda } from '../oyin/yolda.js';
 import { javobMaydon, taxta, poygaQator } from './doska-turlar.js';
 import { telTartib } from '../oyin/telTartib.js';
 import { telYaqin } from '../oyin/telYaqin.js';
+import { transportOyna, transportRasm } from '../ui/transport.js';
 import { oyinJavob, telefonOyin, OYIN_QOIDA, oyinIchi, ishtirokchiPoyga, ipTuri, telefonSahna } from './doska-oyinjavob.js';
 import { sozlamaPanel, oyinchilarPanel } from './doska-sozlama.js';
 import { dgHub, dgQoshimcha, dgFon, dgRoyxat, dgTozala, DOSKA_OYIN, jNom, jRang } from './doska-oyinlar.js';
@@ -194,7 +195,7 @@ async function oyinchi(kod) {
     const turi = oyinda && s.ph !== 'lobby' ? oyinIchi(sk) : '';
     for (const c of [...ildiz.classList]) if (c.startsWith('jl--ts-') && c !== 'jl--ts-' + turi) ildiz.classList.remove(c);
     if (turi) ildiz.classList.add('jl--ts-' + turi);
-    sahnaTel.chiz(sk, turi && s.me && s.o?.pt !== 0 ? telYaqin(jadval, men(s), sahnaBall) : null);
+    sahnaTel.chiz(sk, turi && s.me && s.o?.pt !== 0 ? telYaqin(jadval, men(s), sahnaBall).map(x => (s.o?.ul === 0 ? { ...x, u: '' } : x)) : null);
     if (dars.faol) return; // dars bosqichi (kazus, taqdimot, javob) ekranda — o'yin chizilmaydi
     nomEl.textContent = oyinda ? sahnaNomi(s.sc || 'arena') : s.title || 'Jonli o‘yin';
     ballEl.textContent = s.me ? s.me.s + ' ball' : '';
@@ -258,7 +259,45 @@ async function oyinchi(kod) {
       ogoh,
     );
   }
-  const kutOyna = s => kutish('Ustoz o‘yinni boshlashini kuting', (s.board || []).map(x => x.n), { chain: s.chain, men: men(s), jamoa: (s.me?.tm ?? s.me?.t) != null ? jamoaBelgi(s.me.tm ?? s.me.t) : null, laqab: laqabMaydon(s) });
+  const kutOyna = s => kutish('Ustoz o‘yinni boshlashini kuting', (s.board || []).map(x => x.n), { chain: s.chain, men: men(s), jamoa: (s.me?.tm ?? s.me?.t) != null ? jamoaBelgi(s.me.tm ?? s.me.t) : null, laqab: laqabMaydon(s), ulov: s.o?.ul !== 0 ? transportTugma(s) : null });
+
+  // 17.12 (Sultan, do'kon 1A): kutish ekranida «Transportim» — tanlash/sotib olish shu yerda, keyin o'yinchi yozuvi yangilanadi
+  function transportTugma(s) {
+    const joriy = () => (s.board || []).find(x => x.n === men(s))?.u || s.me?.u || '';
+    const tugmaEl = h('button.jl-transport', { type: 'button', onclick: () => och() });
+    const belgila = u => mount(tugmaEl, u ? h('img', { src: transportRasm(u), alt: '' }) : h('img', { src: transportRasm('kart'), alt: '' }), h('span', u ? 'Transportim' : 'Transport tanlash'));
+    belgila(joriy());
+    async function och() {
+      if (!S.stok) return bor('/coin/transport');
+      const uy = await api('v33.home', { stok: S.stok });
+      if (uy.err) return bor('/coin/transport');
+      let D = uy;
+      const oyna = h('div.tr-oyna', { role: 'dialog', 'aria-label': 'Transportim' });
+      const chiz = () =>
+        mount(
+          oyna,
+          h('header', h('b', 'Transportim · ', son(D.coins ?? 0), ' coin'), h('button.dz-x', { type: 'button', 'aria-label': 'Yopish', onclick: () => oyna.remove() }, ikon('yop', { o: 20 }))),
+          transportOyna({ own: D.own || [], ul: D.ul || '', amal }),
+        );
+      async function amal(x, tur, e) {
+        const btn = e.currentTarget;
+        btn.disabled = true;
+        if (tur === 'ol' && (D.coins ?? 0) < x.p) return void (xabarnoma('Coin yetarli emas: yana ' + son(x.p - (D.coins ?? 0)) + ' coin kerak', 'xato'), (btn.disabled = false));
+        const r = tur === 'ol' ? await api('shop.buy', { stok: S.stok, id: x.id }) : await api('shop.equip', { stok: S.stok, ul: tur === 'yech' ? '' : x.id });
+        if (r.err) return void (xabarnoma(r.err === 'coins' ? 'Coin yetarli emas' : 'Amal bajarilmadi', 'xato'), (btn.disabled = false));
+        if (tur === 'ol') await api('shop.equip', { stok: S.stok, ul: x.id });
+        const yangi = await api('v33.home', { stok: S.stok });
+        if (!yangi.err) D = yangi;
+        const u = (await api('live.ulov', { code: kod, pid }))?.u || '';
+        belgila(u);
+        chiz();
+        xabarnoma(tur === 'yech' ? 'O‘yinning o‘z transporti qaytdi' : x.n + ' — poygada shu bilan yurasiz', 'ok');
+      }
+      chiz();
+      document.body.append(oyna);
+    }
+    return tugmaEl;
+  }
 
   // 15.12: yangi o'yin oldidan 5 soniya — nomi va qoidasi
   function tanish(s) {
@@ -719,7 +758,7 @@ function pauzaOyna(ildiz, pz, davom) {
   if (!bor) ildiz.append(h('div.jl-pauza', { role: 'status' }, ikon('pauza', { o: 88 }), h('strong', 'Pauza'), davom ? tugma('Davom etish', { ikonka: 'strelka', onclick: davom }) : null));
 }
 
-function kutish(matn, ismlar = [], { chain, men = S.ism, jamoa, laqab } = {}) {
+function kutish(matn, ismlar = [], { chain, men = S.ism, jamoa, laqab, ulov } = {}) {
   // S8 (12.12): kutish ekranida o'z avatari va to'liq ismi + qo'shilganlar ro'yxati
   return h(
     'div.jl-xabar',
@@ -728,6 +767,7 @@ function kutish(matn, ismlar = [], { chain, men = S.ism, jamoa, laqab } = {}) {
     h('strong.jl-men__ism', men),
     jamoa,
     h('p.jl-izoh', 'Doskada sizni shu belgi bilan qidiring'),
+    ulov,
     h('h1', 'Siz o‘yindasiz!'),
     h('p', matn),
     laqab,
@@ -990,12 +1030,12 @@ export async function doskaSahifa(kod, o = {}) {
     const q = s.ph === 'q';
     if (!q) for (const x of pl) savolSah.qot.set(x.n, { s: x.s || 0, t: x.ok || 0, x: x.no || 0 });
     const ol = x => (q ? savolSah.qot.get(x.n) || { s: 0 } : { s: x.s || 0, t: x.ok || 0, x: x.no || 0 });
-    const R = pl.map(x => ({ n: x.n, ...ol(x), ok: q && (x.ok + x.no > s.i || !!x.j) })).sort((a, b) => b.s - a.s);
+    const R = pl.map(x => ({ n: x.n, ...(x.u ? { u: x.u } : {}), ...ol(x), ok: q && (x.ok + x.no > s.i || !!x.j) })).sort((a, b) => b.s - a.s);
     const eng = Math.max(1, ...R.map(x => x.s));
     return jamoala(R.map(x => ({ ...x, v: x.s / eng })), pl);
   }
   const ipEski = new Map(); // 16.12: ishtirokchilar poygasi — har o'yinchining oldingi joyi (mashina shu yerdan haydaydi)
-  const savolPanel = s => (s.ph === 'q' ? savolQiymat(s).map(x => ({ n: x.n, s: x.s })) : s.board || []);
+  const savolPanel = s => (s.ph === 'q' ? savolQiymat(s).map(x => ({ n: x.n, s: x.s, ...(x.u ? { u: x.u } : {}) })) : s.board || []);
   function savolSahna(s) {
     const sc = s.sc || 'arena';
     if (!savolSah.sah || savolSah.sc !== sc) Object.assign(savolSah, { sah: sahna(sc, { ...sahnaOpt, yolak: 5 }), pan: reytingPanel('Reyting', 5), sc });
@@ -1163,7 +1203,7 @@ export async function doskaSahifa(kod, o = {}) {
         // harakatli o'yinlar (shar, baliq, samolyot, poyezd) — o'z transportidagi ishtirokchilar poygasi reyting o'rnida;
         // harakatsiz o'yinlar (Viktorina, Millioner…) — oddiy reyting ro'yxati, poyga yo'q.
         const ipKor = panelKor && ich !== 'yolak';
-        const ip = !ipKor ? null : ich === 'umumiy' ? reytingIp(s) : ishtirokchiPoyga(savolPanel(s), ipEski, { k: ipK, ulush: Math.min(1, (s.i + 1) / Math.max(1, s.n)), savol: s.i });
+        const ip = !ipKor ? null : ich === 'umumiy' ? reytingIp(s) : ishtirokchiPoyga(savolPanel(s), ipEski, { k: ipK, ulush: Math.min(1, (s.i + 1) / Math.max(1, s.n)), savol: s.i, ul: s.o?.ul !== 0 });
         const tj = String(q.w || q.o?.[q.c] || (q.v != null ? q.v : '') || '');
         const javoblar = oj ? null : h('div.ds-vau__javoblar', s.dgs?.kv && s.dgs.kv.i === s.i && !s.dgs.kv.d ? h('div.dg-konvert.dg-konvert--kichik', h('i.dg-konvert__muhr')) : javobMaydon(s));
         tana = h(
