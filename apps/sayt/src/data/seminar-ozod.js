@@ -2,7 +2,7 @@
 // 16.12 (Sultan): M13 ma'ruza rejasi tartibida 40 ta test (viktorina 8, sharlar 8, poyezd 4, g'ildirak 4, poyga 8, arqon 8; dars yaratilganda aralashtiriladi) va g'ildirak uchun 6 ta og'zaki savol.
 // Manba: M13 taqdimoti (S.M. Jo'rayev), Rustambayev M.X. darsligi va Xidoyatov B. tasnifi, JK 64–68-moddalar (lex.uz).
 const qs = [
-  { q: "Jinoiy javobgarlikdan ozod qilish nima?", o: ["Davlat nomidan, JKdagi holatlar sababli ijtimoiy xavfliligini yo‘qotgan shaxsni ayblashdan bosh tortish", "Shaxsni oqlov hukmi bilan aybsiz deb topish", "Hukm qilingan shaxsni jazoni o‘tashdan ozod qilish", "Qilmishni jinoyatlar ro‘yxatidan chiqarish"], c: 0, e: "M13, 5-slayd; JK XII bob" },
+  { q: "Jinoiy javobgarlikdan ozod qilish nima?", o: ["Xavfliligini yo‘qotgan aybdorni JKdagi asos bilan javobgarlikka tortmaslik", "Shaxsni oqlov hukmi bilan aybsiz deb topish", "Hukm qilingan shaxsni jazoni o‘tashdan ozod qilish", "Qilmishni jinoyatlar ro‘yxatidan chiqarish"], c: 0, e: "M13, 5-slayd; JK XII bob" },
   { q: "Ozod qilishning obyektiv asosi nima?", o: ["Aybdor xavfliligini yo‘qotgani", "Shaxs ijtimoiy xavfli va jinoiy jazoga sazovor qilmishni sodir etishda aybdor bo‘lgani", "Jabrlanuvchining arizasi", "Sudning ixtiyori"], c: 1, e: "M13, 6-slayd" },
   { q: "Ozod qilishning subyektiv asosi nima?", o: ["Aybdor jamiyat uchun xavfliligini yo‘qotgani yoki xavflilik darajasi pasaygani", "Qilmishda jinoyat tarkibi yo‘qligi", "Shaxsning voyaga yetmaganligi", "Ish sudga yuborilmaganligi"], c: 0, e: "M13, 6-slayd" },
   { q: "Qaysi holatda jinoyat tarkibi to‘liq mavjud bo‘ladi?", o: ["Oqlashda", "Jinoiylikni istisno qiluvchi holatda", "Javobgarlikdan ozod qilishda", "Uchalasida ham"], c: 2, e: "M13, 7-slayd" },

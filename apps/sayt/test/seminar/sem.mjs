@@ -70,7 +70,7 @@ const id = d.url().split('/').pop();
 const les = (await amal('web.dars.list', { token: T })).les.find(x => x.id === id);
 tek(
   'dars saqlandi',
-  les.sg.length === 8 && les.qs.length === 34,
+  les.sg.length === 10 && les.qs.length === 46,
   les.sg.length + ' bosqich, ' + les.qs.length + ' savol',
 );
 if (SINOV) await bos(/^Repetitsiya$/);
@@ -117,7 +117,7 @@ const vik = async (nom, qil) => {
   while (Date.now() - t0 < 420000) {
     const h = await d.evaluate(() => ({
       q: document.querySelector('.ds-savol-matn')?.textContent || '',
-      rev: !!document.querySelector('.ds-jav--togri'),
+      rev: !!document.querySelector('.ds-jav--togri, .oj-el--togri'),
       top: !!document.querySelector('.ds-top5'),
     }));
     if (h.top) break;
@@ -204,12 +204,25 @@ await surat('viktorina-top5');
 const top = () =>
   d.evaluate(() => [...document.querySelectorAll('.ds-top5 li')].map(x => x.innerText.replace(/\s+/g, ' ')));
 log('top5', await top());
-// 2. g'ildirak
 const keyingi = async nom => {
   await bos(/^Keyingi bo‘lim$/);
   await d.waitForTimeout(2500);
   tek('bo‘lim: ' + nom, (await faol()) === nom, await faol());
 };
+// 1b. o'yin ichidagi variantlar: sharlar (8) va poyezd vagonlari (4)
+const oyin = async (nom, n) => {
+  sq = 0;
+  oq = '';
+  await keyingi(nom);
+  const ojBor = bor(() => document.querySelector('.oj .oj-el'), 30000);
+  await vik(nom.toLowerCase());
+  tek(nom + ' ' + n + ' savol', sq === n, String(sq));
+  tek(nom + ': variantlar o‘yin ichida', await ojBor);
+  await d.waitForTimeout(1200);
+};
+await oyin('Sharlar', 8);
+await oyin('Poyezd', 4);
+// 2. g'ildirak
 await keyingi('Omad g‘ildiragi');
 await surat('gildirak-tanishtiruv');
 tek('g‘ildirak ochildi', await bor(() => document.querySelector('.dg-g__ayl'), 12000));
@@ -280,7 +293,10 @@ await surat('sudya-yechim');
 const ovN = parseInt(await d.evaluate(() => document.querySelector('.ef-n')?.textContent));
 tek('ovozlar to‘liq', ovN === telN, ovN + '/' + telN);
 await Promise.all(tal.filter(x => x.p).map(x => x.p.evaluate(() => (window.__jim = undefined)).catch(() => {})));
-// 4. arqon
+// 4. poyga (variantlar yo'lakda)
+await oyin('Poyga', 8);
+await surat('poyga-top5');
+// 5. arqon
 await keyingi('Arqon tortish');
 tek('arqon ochildi', await bor(() => document.querySelector('.dg-arqon--bosh'), 12000));
 await surat('arqon-sozlash');
@@ -326,14 +342,6 @@ await bos(/^Yakunlash$/);
 await d.waitForTimeout(1800);
 await surat('arqon-top5');
 log('top5', await top());
-// 5. blits
-sq = 0;
-oq = '';
-await keyingi('Blits turnir');
-await vik('blits');
-tek('blits 8 savol', sq === 8, String(sq));
-await d.waitForTimeout(1200);
-await surat('blits-top5');
 const tak = qs.filter((q, i) => qs.indexOf(q) !== i);
 tek('savollar takrorlanmadi', !tak.length, tak.length + ' takror: ' + tak.slice(0, 3).join(' | '));
 await bos(/^Darsni yakunlash$/);
