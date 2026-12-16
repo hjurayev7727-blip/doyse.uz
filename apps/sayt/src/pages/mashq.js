@@ -11,6 +11,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { chiqishSora, orqagaQayt } from '../core/orqaga.js';
 import { sarlavha, kirishKerak, bosh, tugma, xabarnoma } from '../ui/komponent.js';
+import { takrorlashYangila } from '../core/takrorlash.js';
 import { ikon } from '../ui/ikon.js';
 import { songgiQosh } from '../core/malumot.js';
 import { tebranish } from '../core/tg.js';
@@ -63,7 +64,7 @@ export const REJIM = {
     },
     tekshir: (r, i, j) => api('sert.check', { token: S.token, id: r.id, i, a: j }),
   },
-  xatolar: { nom: 'Xato kitobi', izoh: 'Adashgan savollaringiz 1, 3 va 7 kundan keyin qaytadi.', start: () => ['xk.due', { n: 10 }] },
+  xatolar: { nom: 'Xato kitobi', izoh: 'Adashgan savollaringiz 1, 3, 7 va 14 kundan keyin qaytadi.', start: () => ['xk.due', { n: 10 }] },
 };
 const XATO = {
   limit: "Bugungi bepul urinish ishlatildi. Ertaga yoki Premium bilan cheksiz davom eting.",
@@ -313,7 +314,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
       } catch {}
     } else if (rejim === 'mavzu') sorov.push(api('web.result', { token: S.token, id: query.get('set') + '-quiz', n, ok }));
     else if (rejim !== 'bugun' && rejim !== 'duel') sorov.push(api('act.add', { stok: S.stok, n, ok }));
-    if (!sertBank && rejim !== 'bugun' && rejim !== 'mavzu' && rejim !== 'qonun') sorov.push(api('xk.ans', { stok: S.stok, res }));
+    if (rejim !== 'bugun' && rejim !== 'mavzu' && rejim !== 'qonun') sorov.push(api('xk.ans', { stok: S.stok, res, ...(sertBank ? { token: S.token, bank: 'sert' } : {}) }).then(x => takrorlashYangila(x, sertBank)));
     if (rejim === 'bugun' && !fin) {
       const x = await api('dt.ans', { stok: S.stok, ans: qs.map((_, k) => res[k]?.a ?? -1) });
       if (x?.done) fin = x.res || {};
@@ -388,7 +389,7 @@ function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl, qs, res }) {
         dg && h('p', 'Darajangiz: ', h('strong', dg.level), dg.weak?.length ? ' · Zaif: ' + dg.weak.map(x => x.name).join(', ') : ''),
         fin && (fin.coins || fin.streak) && h('p.imt-ball__mukofot', ikon('olov', { o: 16 }), [fin.streak && fin.streak + ' kunlik seriya', fin.coins && '+' + son(fin.coins) + ' coin'].filter(Boolean).join(' · ')),
         rejim === 'mavzu' && ozlashFoiz(query.get('set') || '') != null && h('p.imt-ball__mukofot', ikon('tasdiq', { o: 16 }), 'Mavzu o‘zlashtirildi: ' + ozlashFoiz(query.get('set') || '') + '%'),
-        rejim !== 'qonun' && rejim !== 'mavzu' && h('p.imt-ogoh', "Xato qilgan savollaringiz Xato kitobiga tushdi: 1, 3 va 7 kundan keyin qaytadi."),
+        rejim !== 'qonun' && rejim !== 'mavzu' && h('p.imt-ogoh', "Xato qilgan savollaringiz Xato kitobiga tushdi: 1, 3, 7 va 14 kundan keyin qaytadi."),
         h(
           'div.imt-ball__amal',
           rejim !== 'xatolar' && xato.length > 0 && tugma('Xatolar ustida ishlash', { href: sert(query) || rejim === 'qonun' ? '/sertifikat/aqlli' : '/mashq/xatolar', ikonka: 'strelka' }),

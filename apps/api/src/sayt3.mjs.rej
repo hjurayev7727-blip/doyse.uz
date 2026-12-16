@@ -1,0 +1,20 @@
+diff a/apps/api/src/sayt3.mjs b/apps/api/src/sayt3.mjs	(rejected hunks)
+@@ -1425,6 +1425,18 @@
+       // N11: hamkorlikda a'zo faqat o'ziga ko'ringan variantni bosadi
+       const ko = JS.korinadi(R, p.tm, String(b.pid || '').replace(/[^a-z0-9]/g, ''), Q);
+       if (ko && !ko.includes(j)) return { err: 'j' };
++      // 16.12: jamoadoshlar bir lahzada bossa ham jamoa javobi bitta — birinchisi (aks holda a'zolar balli har xil bo'lib qolardi)
++      if (R.o?.hk && p.tm != null) {
++        const y = i + '_' + p.tm;
++        const H = await kvUpdate(
++          S,
++          'lhk_' + code,
++          {},
++          X => (X.t === R.t0 && X.b[y] ? undefined : { t: R.t0, b: { ...(X.t === R.t0 ? X.b : {}), [y]: k } }),
++          40,
++        );
++        if (H.b[y] !== k) return { ok: 1, dup: 1 };
++      }
+       r = answer(p, i, Q, j, pts);
+       if (r.again) {
+         await S.set(k, p);

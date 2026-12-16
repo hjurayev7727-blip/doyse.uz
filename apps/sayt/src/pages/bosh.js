@@ -219,8 +219,7 @@ const eshiklar = () =>
 function takrorJoy() {
   const joy = h('div.uy-takror', { hidden: true });
   TAKROR?.()
-    .then(m => m.takrorlashKarta())
-    .then(k => k && (mount(joy, k), (joy.hidden = false)))
+    .then(m => m.takrorlashUla(joy))
     .catch(() => {});
   return joy;
 }

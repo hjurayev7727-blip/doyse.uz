@@ -343,6 +343,8 @@ function muharrir(l, fans, query) {
         tugma('Doskada boshlash', { onclick: boshlash(() => bor(efirUrl)), ikonka: 'oyinlar' }),
         tugma('Repetitsiya', { onclick: boshlash(() => bor(efirUrl + '?sinov=1')), tur: 'oq', ikonka: 'monitor' }),
         tugma('Talaba ko‘zi bilan', { onclick: boshlash(async () => (await import('./dars-korik.js')).korik(l)), tur: 'oq', ikonka: 'odamlar' }),
+        tugma('Uyga vazifa', { href: '/studiya/vazifa?les=' + encodeURIComponent(l.id), tur: 'oq', ikonka: 'vazifa' }),
+        tugma('Varaqa', { href: '/studiya/varaq?les=' + encodeURIComponent(l.id), tur: 'oq', ikonka: 'hujjat' }),
         tugma('Natijalar', { href: '/studiya/natija', tur: 'oq' }),
         darsUlash(l),
         tugma('', { tur: 'oq', ikonka: 'yop', ariaLabel: 'Darsni o‘chirish', onclick: ochir }),
