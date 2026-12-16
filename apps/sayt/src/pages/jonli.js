@@ -49,6 +49,13 @@ const XATO = {
   late: 'O‘yin boshlangan — keyingisida qo‘shilasiz.',
 };
 const xm = e => XATO[e] || xatoMatni(e);
+// 16.12 (talabalar: «savol telefonga sekin keladi, javobni bossa natija chiqmaydi»): sinfdagi sekin yoki uzilib qolgan internetda
+// so'rov javobsiz osilib qolmasin — 8 soniyada bekor qilinadi ({ err: 'abort' }), keyingi so'rov qayta yuboriladi
+const apiT = (a, b, ms = 8000) => {
+  const c = new AbortController();
+  const t = setTimeout(() => c.abort(), ms);
+  return api(a, b, { signal: c.signal }).finally(() => clearTimeout(t));
+};
 const auth = () => ({ token: S.token, stok: S.stok });
 const PU_NOM = { ff: ['50/50', 'Ikki noto‘g‘ri javob olib tashlanadi'], x2: ['×2', 'Shu savolga ikki karra ball'], sh: ['2-imkon', 'Adashsangiz yana bir urinish'] };
 
@@ -68,7 +75,9 @@ async function oyinchi(kod) {
   let pid = sessionStorage.getItem(kalit);
   let title = '';
   if (!pid) {
-    const j = await api('live.join', { code: kod, ...auth(), name: S.ism });
+    // 16.12: sekin internetda kirish so'rovi osilib qolmasin — 3 martagacha qayta (server bir xil ism uchun o'sha o'yinchini qaytaradi)
+    let j;
+    for (let u = 0; u < 3; u++) if (!['net', 'abort', 'srv'].includes((j = await apiT('live.join', { code: kod, ...auth(), name: S.ism }, 6000)).err)) break;
     // S10: mehmon kira olmaydi — kirish sahifasiga, qaytib shu kodga
     if (j.err === 'auth') return { title: 'Jonli o‘yin', node: h('div.sahifa', sarlavha({ yol: YOL, nom: 'Jonli o‘yin' }), kirishKerak('O‘yinga qo‘shilish')) };
     if (j.err) return { title: 'Jonli o‘yin', node: h('div.sahifa', sarlavha({ yol: YOL, nom: 'Jonli o‘yin' }), bosh({ ikonka: 'qr', nom: 'Qo‘shilib bo‘lmadi', matn: xm(j.err), amal: tugma('Boshqa kod', { href: '/kod', tur: 'oq' }) })) };
@@ -113,9 +122,18 @@ async function oyinchi(kod) {
   };
   const stop = () => (clearInterval(soroq), tozala());
 
+  // 16.12 (talabalar: «savol sekin keladi»): sekin tarmoqda so'rovlar bir-birini kutmaydi, lekin kech kelgan eski javob
+  // yangi holatni bosib ketmaydi; javob yuborilishidan oldin ketgan so'rovning holati ham chizilmaydi
+  let sorovN = 0;
+  let chizilganN = 0;
+  let javobDavr = 0;
   async function yangila() {
     if (!ildiz.isConnected && st) return stop(); // birinchi chizish — sahifa ulanmasdan oldin
-    const s = await api('live.state', { code: kod, pid });
+    const n = ++sorovN;
+    const davr = javobDavr;
+    const s = await apiT('live.state', { code: kod, pid }, 6000);
+    if (n < chizilganN || davr !== javobDavr) return;
+    chizilganN = n;
     if (s.err === 'code') {
       sessionStorage.removeItem(kalit);
       stop();
@@ -249,7 +267,7 @@ async function oyinchi(kod) {
       const tug = q.o.map((o, j) =>
         ko && !ko.has(j)
           ? h('div.o-jav.jl-yashirin', { class: 'o-k' + (j % 4) }, shakl(j), h('span', ikon('odamlar', { o: 18 })))
-          : h('button.o-jav', { type: 'button', class: 'o-k' + (j % 4), disabled: kesilgan.includes(j), onclick: () => javob(j) }, shakl(j), h('span', o)),
+          : h('button.o-jav', { type: 'button', class: 'o-k' + (j % 4), disabled: kesilgan.includes(j), onclick: e => javob(j, e.currentTarget) }, shakl(j), h('span', o)),
       );
       const pu = me.pu ? h('div.jl-pu', Object.entries(PU_NOM).map(([key, [n, iz]]) => h('button.jl-pu__b', { type: 'button', title: iz, disabled: !!me.u?.[key], onclick: () => kuch(key) }, h('strong', n), h('small', me.pu[key] > 0 ? '×' + me.pu[key] : (me.narx || 15) + ' coin')))) : null;
       const chiziq = h('i');
@@ -294,7 +312,7 @@ async function oyinchi(kod) {
     const yubor = async body => {
       if (tanlov === st.i) return;
       tanlov = st.i;
-      const r = await api('live.ans', { code: kod, pid, ...body });
+      const r = await javobYubor(body);
       if (r.err) return void (tanlov = null);
       tar = r.tar ? { ...r.tar, i: st.i } : null;
       oxir = { i: st.i, d: r.d || 0 };
@@ -328,11 +346,12 @@ async function oyinchi(kod) {
     const inp = h('input.kiritma.jl-soz', { maxLength: 30, autocomplete: 'off', 'aria-label': 'So‘z', placeholder: '…' });
     return h('div.o-savol', matnEl, inp, h('button.o-katta', { type: 'button', onclick: () => inp.value.trim() && yubor({ txt: inp.value.trim() }) }, ikon('chat', { o: 20 }), 'Yuborish'));
   }
-  async function javob(j) {
+  async function javob(j, el) {
     if (tanlov === st.i) return;
     tanlov = st.i;
     for (const b of maydon.querySelectorAll('.o-jav')) b.disabled = true;
-    const r = await api('live.ans', { code: kod, pid, j });
+    el?.classList.add('jl-bosildi'); // bosilgani darhol ko'rinsin (internet sekin bo'lsa ham)
+    const r = await javobYubor({ j });
     if (r.err) tanlov = null; // pauza yoki tarmoq xatosi: javob yozilmadi, shu savolga qayta bosish mumkin bo'lsin
     if (r.again) {
       tanlov = null;
@@ -351,6 +370,17 @@ async function oyinchi(kod) {
     }
     kalitChiz = '';
     yangila();
+  }
+  // 16.12: javob yo'lda qolsa (sekin yoki uzilgan internet) — 3 martagacha qayta yuboriladi; server takror javobni bir marta yozadi (dup)
+  async function javobYubor(body) {
+    let r;
+    for (let u = 0; u < 3; u++) {
+      r = await apiT('live.ans', { code: kod, pid, ...body }, 4000);
+      if (r.err !== 'net' && r.err !== 'abort' && r.err !== 'srv') break;
+      await new Promise(z => setTimeout(z, 600));
+    }
+    javobDavr++;
+    return r;
   }
   async function kuch(key) {
     const r = await api('live.pu', { code: kod, pid, k: key });
@@ -479,8 +509,9 @@ async function oyinchi(kod) {
     // 16.12: sekin internetda sahifa hali ekranga qo'yilmagan bo'ladi — so'rov to'xtab qolmasin (talaba darsdan «tushib» qolardi)
     if (!ildiz.isConnected) return dars.ulandi && clearInterval(darsT);
     dars.ulandi = true;
-    if (document.hidden || (!dars.bor && dars.off >= 3 && ++dars.off % 8)) return;
-    const r = await api('web.dosye.live', { code: kod, pid });
+    if (document.hidden || dars.sorovda || (!dars.bor && dars.off >= 3 && ++dars.off % 8)) return;
+    dars.sorovda = true; // 16.12: sekin tarmoqda so'rovlar ustma-ust to'planmasin
+    const r = await apiT('web.dosye.live', { code: kod, pid }).finally(() => (dars.sorovda = false));
     if (!r.ok) return;
     dars.aniq = true;
     if (r.off) {

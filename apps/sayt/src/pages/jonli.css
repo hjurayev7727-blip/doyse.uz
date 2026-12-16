@@ -650,3 +650,6 @@
   background: rgb(127 127 127 / 12%);
   overflow-wrap: anywhere;
 }
+/* 16.12: bosilgan javob darhol ajralib turadi — internet sekin bo'lsa ham talaba bosgani ko'rinsin */
+.jl .o-jav.jl-bosildi,
+.jl.jl--oyin .o-jav.jl-bosildi:disabled { opacity: 1; box-shadow: 0 0 0 4px #fff, 0 0 0 7px rgb(0 0 0 / 35%); transform: scale(1.02); }
