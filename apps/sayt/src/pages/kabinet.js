@@ -117,7 +117,7 @@ const QISM = {
     if (vaz?.classList?.contains('ruyxat')) [...vaz.children].slice(3).forEach(x => x.remove());
     return h(
       'div',
-      h('section.blok.faqat-tel', h('h2.h3', 'Profil bo‘limlari'), h('div.ruyxat', ...KABINET.slice(1).map(k => qator({ url: kabUrl(k), nom: k.nom, ikonka: k.ikon })), qator({ url: '/dars?k=guruhlar', nom: 'Guruhlarim', ikonka: 'odamlar' }), qator({ url: '/sertifikat/giper', nom: 'Tayyorlov dasturi', ikonka: 'kalendar' }))),
+      h('section.blok.faqat-tel.k-bolimlar', h('h2.h3', 'Profil bo‘limlari'), h('div.ruyxat', ...KABINET.slice(1).map(k => qator({ url: kabUrl(k), nom: k.nom, ikonka: k.ikon })), qator({ url: '/dars?k=guruhlar', nom: 'Guruhlarim', ikonka: 'odamlar' }), qator({ url: '/sertifikat/giper', nom: 'Tayyorlov dasturi', ikonka: 'kalendar' }))),
       h(
         'section.karta.blok.k-maqsad',
         h('h2.h3', 'Bugungi maqsad'),

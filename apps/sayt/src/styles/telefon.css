@@ -444,3 +444,12 @@
   .sahna .vz-karta.yaqin { box-shadow: inset 4px 0 0 #d6283a, var(--soya); }
 }
 @media (max-width: 1023px) { section[aria-labelledby='barcha'] .fan-kurs:first-of-type, #barcha + * .fan-kurs:first-child { margin-top: 0; } }
+/* 17.12: Profil bo'limlari — har biriga brend palitrasidan o'z rangi (sariq, qizil, krem, pushti) */
+@media (max-width: 1023px) {
+  .k-bolimlar .qator:nth-child(6n+1) .qator__ikon { background: #ffc800; color: #1a1a1a; }
+  .k-bolimlar .qator:nth-child(6n+2) .qator__ikon { background: #d6283a; color: #fff; }
+  .k-bolimlar .qator:nth-child(6n+3) .qator__ikon { background: #fff1c2; color: #b07d00; }
+  .k-bolimlar .qator:nth-child(6n+4) .qator__ikon { background: #fde3e6; color: #d6283a; }
+  .k-bolimlar .qator:nth-child(6n+5) .qator__ikon { background: #fff; color: #d6283a; box-shadow: inset 0 0 0 2px #fde3e6; }
+  .k-bolimlar .qator:nth-child(6n+6) .qator__ikon { background: #fff8e6; color: #1a1a1a; box-shadow: inset 0 0 0 2px #ffc800; }
+}
