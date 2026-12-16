@@ -74,7 +74,7 @@ tek(
   les.sg.length + ' bosqich, ' + les.qs.length + ' savol',
 );
 if (SINOV) await bos(/^Repetitsiya$/);
-else await bos(/^Doskada boshlash$/);
+else await bos(/^(Doskada boshlash|Boshlash)$/);
 tek('xona o‘zi ochiladi, QR chiqadi', await bor(() => document.querySelector('.ef-yoq__qr svg'), 15000));
 const kod = (await d.evaluate(() => document.querySelector('.ef-kod b')?.textContent || '')).replace(/\D/g, '');
 log('PIN', kod);
@@ -116,8 +116,8 @@ const vik = async (nom, qil) => {
   const t0 = Date.now();
   while (Date.now() - t0 < 420000) {
     const h = await d.evaluate(() => ({
-      q: document.querySelector('.ds-savol-matn')?.textContent || '',
-      rev: !!document.querySelector('.ds-jav--togri, .oj-el--togri'),
+      q: document.querySelector('.ds-savol-matn, .ds-vau__savol')?.textContent || '',
+      rev: !!document.querySelector('.ds-jav--togri, .oj-el--togri, .ds-vau__banner'),
       top: !!document.querySelector('.ds-top5'),
     }));
     if (h.top) break;
@@ -152,7 +152,7 @@ await vik('viktorina', async k => {
     await d.waitForTimeout(3000);
     tek(
       'pauza: telefonda ham, savol joyida',
-      tp && (await d.evaluate(() => document.querySelector('.ds-savol-matn')?.textContent)) === q1,
+      tp && (await d.evaluate(() => document.querySelector('.ds-savol-matn, .ds-vau__savol')?.textContent)) === q1,
     );
     await d.locator('.jl-pauza button, .jl-pauza a').click();
   }
@@ -163,7 +163,7 @@ await vik('viktorina', async k => {
       'savolni o‘tkazib yuborish',
       await bor(
         q => {
-          const m = document.querySelector('.ds-savol-matn')?.textContent;
+          const m = document.querySelector('.ds-savol-matn, .ds-vau__savol')?.textContent;
           return m && m !== q;
         },
         12000,
@@ -319,10 +319,10 @@ for (let k = 0; k < 12; k++) {
     await d.locator('.dg-oyna .dg-ogz__v button').nth(1).click();
     await d.waitForTimeout(3800);
   } else {
-    await bor(() => document.querySelector('.ds-savol-matn'));
+    await bor(() => document.querySelector('.ds-savol-matn, .ds-vau__savol'));
     await d.waitForTimeout(700);
     if (k < 2) await surat('arqon-savol' + k);
-    qs.push(await d.evaluate(() => document.querySelector('.ds-savol-matn')?.textContent));
+    qs.push(await d.evaluate(() => document.querySelector('.ds-savol-matn, .ds-vau__savol')?.textContent));
     await bor(() => [...document.querySelectorAll('button')].some(x => /^Davom$/.test(x.textContent.trim())), 45000);
     if (k < 1) await surat('arqon-javob');
     await bos(/^Davom$/);
