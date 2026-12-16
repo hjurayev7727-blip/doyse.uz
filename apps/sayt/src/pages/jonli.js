@@ -80,6 +80,9 @@ async function oyinchi(kod) {
   const maydon = h('div.o-maydon.jl-maydon');
   const nomEl = h('strong', title || 'Jonli o‘yin');
   const ballEl = h('span.jl-ball');
+  // 16.12 (Sultan: «telefon o'yin rangida»): o'yin paytida tepada — o'yin nomi, o'rin va ball
+  const kodEl = h('span', 'Kod ' + kod);
+  const orinChip = h('span.jl-orin-chip', { hidden: true });
   let avEl = avatar(S.ism, 'ds-av--kichik');
   // M10 (14.12): telefonda o'z o'rni va doskadagi holati (jadval ko'rinadigan bosqichlarda)
   const orinEl = h('div.ds-orin', { hidden: true });
@@ -87,6 +90,8 @@ async function oyinchi(kod) {
   function orin(s) {
     const B = s.board || [];
     const i = B.findIndex(x => x.n === men(s));
+    orinChip.hidden = i < 0 || s.ph === 'lobby';
+    if (i >= 0) orinChip.textContent = i + 1 + '-o‘rin';
     if (i < 0 || B.length < 2 || s.ph === 'lobby') return void (orinEl.hidden = true);
     const eng = Math.max(1, ...B.map(x => x.s || 0));
     const old = B[i - 1];
@@ -94,7 +99,7 @@ async function oyinchi(kod) {
     mount(orinEl, h('span', i + 1 + '-o‘rin / ' + B.length + (old ? ' · oldingizda ' + old.n + ' (+' + son(Math.max(0, (old.s || 0) - (B[i].s || 0))) + ')' : ' · siz birinchisiz!')), h('span.ds-orin__iz', { style: { '--v': ((B[i].s || 0) / eng).toFixed(3) } }, h('i')));
   }
   document.documentElement.classList.add('toliq-ekran');
-  mount(ildiz, h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => (stop(), bor('/')) }, ikon('yop', { o: 20 })), avEl, h('div.o-yuqori__nom', nomEl, h('span', 'Kod ' + kod)), ballEl, bayrammi() ? girlyanda(16) : null), orinEl, maydon);
+  mount(ildiz, h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => (stop(), bor('/')) }, ikon('yop', { o: 20 })), avEl, h('div.o-yuqori__nom', nomEl, kodEl), orinChip, ballEl, bayrammi() ? girlyanda(16) : null), orinEl, maydon);
 
   let st = null;
   let kalitChiz = '';
@@ -122,8 +127,13 @@ async function oyinchi(kod) {
     st = s;
     // L11 (14.12): telefon tepasi doskadagi sahna rangida
     ildiz.style.setProperty('--sahna', sahnaRangi(s.mode === 'chain' ? (s.chain?.[s.st] || {}).k : s.sc || 'arena'));
+    // 16.12 (Sultan: «telefon o'yin rangida»): savol-javob xonasida telefon foni — o'yin rangi va muqovasi (doskadagi «vau» sahna kabi)
+    const oyinda = !dars.faol && s.mode !== 'chain' && ['lobby', 'tan', 'q', 'rev'].includes(s.ph);
+    const sk = SAHNALAR[s.sc]?.k || mexSahna(s.sc || 'arena');
+    ildiz.classList.toggle('jl--oyin', oyinda);
+    if (oyinda) ildiz.style.setProperty('--sahna-rasm', `url("/rasm/oyin/${sk}.webp")`);
     if (dars.faol) return; // dars bosqichi (kazus, taqdimot, javob) ekranda — o'yin chizilmaydi
-    nomEl.textContent = s.title || 'Jonli o‘yin';
+    nomEl.textContent = oyinda ? sahnaNomi(s.sc || 'arena') : s.title || 'Jonli o‘yin';
     ballEl.textContent = s.me ? s.me.s + ' ball' : '';
     const av = avatar(men(s), 'ds-av--kichik');
     if (avEl.title !== av.title) (avEl.replaceWith(av), (avEl = av)); // laqab yoki ustoz tuzatgan ism — doskadagi belgi bilan bir xil
@@ -149,6 +159,22 @@ async function oyinchi(kod) {
     t && (t.tez || t.ser || t.kar > 1)
       ? h('p.jl-tarkib', [['Javob', t.asos], t.tez && ['Tezlik', '+' + t.tez], t.kar > 1 && ['Karra', '×' + t.kar], t.ser && ['Seriya', '+' + t.ser]].filter(Boolean).map(([n, v]) => h('span', n + ' ', h('b', String(v)))))
       : null;
+  // 16.12 (Sultan: «telefon o'yin rangida»): to'g'ri/xato kartasi — katta belgi, olingan ball, yangi o'rin
+  let oxir = null; // oxirgi javobda olingan ball: { i, d }
+  const natija = (ok, sar, ichi, cls = '') =>
+    h('div.jl-xabar.jl-natija' + cls, { class: ok ? 'jl-xabar--ok' : 'jl-xabar--xato' }, h('div.jl-belgi', ikon(ok ? 'tasdiq' : 'yop', { o: 56 })), h('h1', sar || (ok ? 'To‘g‘ri!' : 'Xato')), ...ichi);
+  const plus = d => (d > 0 ? h('p.jl-plus', '+' + son(d) + ' ball') : null);
+  function orinQator(s) {
+    const B = s.board || [];
+    const i = B.findIndex(x => x.n === men(s));
+    const ball = son(s.me?.s || 0) + ' ball';
+    if (i < 0) return [h('p.jl-orin', ball)];
+    const old = B[i - 1];
+    return [
+      h('p.jl-orin.jl-orin--katta', h('b', i + 1 + '-o‘rin'), h('span', ball)),
+      B.length > 1 ? h('p.jl-izoh.jl-oldin', old ? 'Oldingizda ' + old.n + ' · +' + son(Math.max(0, (old.s || 0) - (B[i].s || 0))) : 'Siz birinchisiz!') : null,
+    ];
+  }
   // 16.12: laqabli xonada o'yinchi laqabini o'zi tanlaydi
   function laqabMaydon(s) {
     if (s.o?.ism !== 'laqab') return null;
@@ -241,23 +267,20 @@ async function oyinchi(kod) {
       if (q.tur === 'so' || q.tur === 'bu') return mount(maydon, h('div.jl-xabar', h('div.jl-belgi', ikon('chat', { o: 56 })), h('h1', me.a != null ? 'Fikringiz qabul qilindi' : 'Javob berilmadi'), h('p', 'Natija doskada')));
       if (q.tur === 'sl' || q.tur === 'tr') {
         const ok = q.tur === 'tr' ? me.a === 1 : me.a?.v != null && Math.abs(me.a.v - q.v) <= (q.tol || 0);
-        return mount(maydon, h('div.jl-xabar', { class: ok ? 'jl-xabar--ok' : 'jl-xabar--xato' }, h('h1', ok ? 'To‘g‘ri!' : me.a == null ? 'Javob berilmadi' : 'Noto‘g‘ri'), q.tur === 'sl' ? h('p', 'To‘g‘ri javob: ', h('strong', String(q.v))) : h('ol.jl-tr-javob', (q.to || []).map(x => h('li', x))), me.a != null && tar?.i === s.i ? tarkib(tar) : null, h('p.jl-orin', me.s + ' ball')));
+        return mount(maydon, natija(ok, me.a == null ? 'Javob berilmadi' : '', [oxir?.i === s.i ? plus(oxir.d) : null, me.a != null && tar?.i === s.i ? tarkib(tar) : null, ...orinQator(s), q.tur === 'sl' ? h('p', 'To‘g‘ri javob: ', h('strong', String(q.v))) : h('ol.jl-tr-javob', (q.to || []).map(x => h('li', x)))]));
       }
       const ok = q.w ? me.a === 1 : me.a === q.c;
-      const urin = s.board?.findIndex(x => x.n === men(s));
       return mount(
         maydon,
-        h(
-          'div.jl-xabar',
-          { class: ok ? 'jl-xabar--ok' : 'jl-xabar--xato' },
-          h('h1', ok ? 'To‘g‘ri!' : me.a == null ? 'Javob berilmadi' : 'Noto‘g‘ri'),
-          h('p', 'To‘g‘ri javob: ', h('strong', q.w || q.o?.[q.c] || '')),
-          q.e && h('p.jl-izoh', q.e),
-          kirganmi() && xatoTugma({ q: q.q }),
-          me.gift && h('p.jl-sovga', ikon('uchqun', { o: 16 }), 'Sovg‘a: ' + (PU_NOM[me.gift]?.[0] || me.gift)),
+        natija(ok, me.a == null ? 'Javob berilmadi' : '', [
+          ok && oxir?.i === s.i ? plus(oxir.d) : null,
           ok && tar?.i === s.i ? tarkib(tar) : null,
-          h('p.jl-orin', urin >= 0 ? urin + 1 + '-o‘rin · ' + me.s + ' ball' : me.s + ' ball'),
-        ),
+          ...orinQator(s),
+          h('p.jl-togri', 'To‘g‘ri javob: ', h('strong', q.w || q.o?.[q.c] || '')),
+          q.e && h('p.jl-izoh', q.e),
+          me.gift && h('p.jl-sovga', ikon('uchqun', { o: 16 }), 'Sovg‘a: ' + (PU_NOM[me.gift]?.[0] || me.gift)),
+          kirganmi() && xatoTugma({ q: q.q }),
+        ]),
       );
     }
     if (s.ph === 'end') return yakun(s);
@@ -274,10 +297,11 @@ async function oyinchi(kod) {
       const r = await api('live.ans', { code: kod, pid, ...body });
       if (r.err) return void (tanlov = null);
       tar = r.tar ? { ...r.tar, i: st.i } : null;
+      oxir = { i: st.i, d: r.d || 0 };
       if (r.right != null) {
         kalitChiz = 'javob' + st.i;
         if (r.s != null) ballEl.textContent = r.s + ' ball';
-        mount(maydon, h('div.jl-xabar.jl-xabar--tez', { class: r.right ? 'jl-xabar--ok' : 'jl-xabar--xato' }, h('div.jl-belgi', ikon(r.right ? 'tasdiq' : 'yop', { o: 56 })), h('h1', r.right ? 'To‘g‘ri!' : r.d ? 'Yaqin!' : 'Noto‘g‘ri'), r.d ? h('p.jl-orin', '+' + r.d + ' ball') : null, tarkib(tar)));
+        mount(maydon, natija(r.right, !r.right && r.d ? 'Yaqin!' : '', [plus(r.d), tarkib(tar)], '.jl-xabar--tez'));
         return setTimeout(() => ((kalitChiz = ''), yangila()), 1500);
       }
       kalitChiz = '';
@@ -317,11 +341,12 @@ async function oyinchi(kod) {
       return savolXona(st);
     }
     tar = r.tar ? { ...r.tar, i: st.i } : null;
+    oxir = { i: st.i, d: r.d || 0 };
     // S4 (12.12): to'g'ri/xato va ball darhol, 1,5 soniya
     if (r.right != null) {
       kalitChiz = 'javob' + st.i;
       if (r.s != null) ballEl.textContent = r.s + ' ball';
-      mount(maydon, h('div.jl-xabar.jl-xabar--tez', { class: r.right ? 'jl-xabar--ok' : 'jl-xabar--xato' }, h('div.jl-belgi', ikon(r.right ? 'tasdiq' : 'yop', { o: 56 })), h('h1', r.right ? 'To‘g‘ri!' : 'Noto‘g‘ri'), r.right ? h('p.jl-orin', '+' + r.d + ' ball') : null, tarkib(tar)));
+      mount(maydon, natija(r.right, '', [r.right ? plus(r.d) : null, tarkib(tar)], '.jl-xabar--tez'));
       return setTimeout(() => ((kalitChiz = ''), yangila()), 1500);
     }
     kalitChiz = '';
