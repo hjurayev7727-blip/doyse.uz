@@ -706,13 +706,9 @@
   }
   .dm-son {
     grid-area: s;
-    grid-column: auto;
-    grid-row: auto;
   }
   .dm-amallar {
     grid-area: m;
-    grid-column: auto;
-    grid-row: auto;
     justify-self: end;
     opacity: 1;
   }
