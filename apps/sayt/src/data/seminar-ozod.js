@@ -1,5 +1,6 @@
 // 15.12.2026: tayyor seminar qolipi — «Jinoyat javobgarligidan ozod qilish» (JK XII bob, 64–68-moddalar).
-// 16.12 (Sultan): M13 ma'ruza rejasi tartibida 40 ta test (viktorina 8, sharlar 8, poyezd 4, g'ildirak 4, poyga 8, arqon 8; dars yaratilganda aralashtiriladi) va g'ildirak uchun 6 ta og'zaki savol.
+// 16.12 (Sultan): 80 daqiqalik seminar. M13 bo'yicha 40 ta va Rustambayev darsligi XVI bobi va JK bo'yicha 27 ta yangi test (asosan vaziyatli), 3 ta kazus (guruhda), 3 ta «Siz sudyasiz» ovozi.
+// Avvalgi izoh: M13 ma'ruza rejasi tartibida 40 ta test (viktorina 8, sharlar 8, poyezd 4, g'ildirak 4, poyga 8, arqon 8; dars yaratilganda aralashtiriladi) va g'ildirak uchun 6 ta og'zaki savol.
 // Manba: M13 taqdimoti (S.M. Jo'rayev), Rustambayev M.X. darsligi va Xidoyatov B. tasnifi, JK 64–68-moddalar (lex.uz).
 const qs = [
   { q: "Jinoiy javobgarlikdan ozod qilish nima?", o: ["Xavfliligini yo‘qotgan aybdorni JKdagi asos bilan javobgarlikka tortmaslik", "Shaxsni oqlov hukmi bilan aybsiz deb topish", "Hukm qilingan shaxsni jazoni o‘tashdan ozod qilish", "Qilmishni jinoyatlar ro‘yxatidan chiqarish"], c: 0, e: "M13, 5-slayd; JK XII bob" },
@@ -42,6 +43,36 @@ const qs = [
   { q: "Kazus: «K» qo‘riqxonada taqiqlangan joyda baliq ovladi (JK 202). Tergov paytida u yerda baliq tutishga rasman ruxsat berildi. Qaysi asosda ozod qilinadi?", o: ["JK 13-modda", "JK 65-modda (qilmish xavfliligini yo‘qotgan)", "JK 66¹-modda", "JK 68-modda"], c: 1, e: "M13, 24-slayd (Vaziyat 2)" },
   { q: "Rustambayev M.X. tasnifi bo‘yicha ozod qilish turlari qaysi mezon asosida ajratiladi?", o: ["Qo‘llash majburiyligi bo‘yicha", "Ozod qilish asosi bo‘yicha (obyektiv va subyektiv)", "Jinoyat toifasi bo‘yicha", "Qo‘llovchi organ bo‘yicha"], c: 1, e: "M13, 10-slayd (Rustambayev M.X.)" },
   { q: "Sharoit o‘zgarishi (JK 65) bo‘yicha ozod qilinganda qilmish jinoyat bo‘lib qoladi, dekriminalizatsiyada (JK 13) esa qonundan chiqariladi.", o: ["To‘g‘ri", "Noto‘g‘ri"], c: 0, e: "M13, 25-slayd" },
+  { q: "Javobgarlikdan ozod qilishning oqlashdan asosiy farqi nima?", o: ["Ozod qilishda qilmishda jinoyat tarkibi bor", "Oqlashda shaxs sudlangan hisoblanadi", "Ozod qilishni faqat sud qo‘llaydi", "Hech qanday farqi yo‘q"], c: 0, e: "Rustambayev M.X., XVI bob, 1-§, 217-b." },
+  { q: "Uzoqqa cho‘zilgan jinoyatda (masalan, qurolni qonunsiz saqlash) muddat qachondan hisoblanadi?", o: ["Qurol qo‘lga kiritilgan kundan", "Jinoyat to‘xtagan yoki to‘xtatilgan kundan", "Ish qo‘zg‘atilgan kundan", "Hukm o‘qilgan kundan"], c: 1, e: "Rustambayev M.X., XVI bob, 2-§, 217–223-b." },
+  { q: "Yordamchi uchun muddat qachondan boshlanadi?", o: ["Oxirgi marta yordam ko‘rsatgan kundan", "Bajaruvchi ushlangan kundan", "Jinoyat rejalashtirilgan kundan", "Tashkilotchi bilan tanishgan kundan"], c: 0, e: "Rustambayev M.X., XVI bob, 2-§, 217–223-b." },
+  { q: "Muddatni hisoblash qaysi payt bilan tugaydi?", o: ["Ish qo‘zg‘atilishi bilan", "Ayblov e’lon qilinishi bilan", "Hukm qonuniy kuchga kirishi bilan", "Ish sudga yuborilishi bilan"], c: 2, e: "JK 64-modda, 2-qism; Rustambayev M.X., XVI bob, 2-§, 217–223-b." },
+  { q: "Ayblanuvchi familiyasini o‘zgartirib, soxta pasport bilan yashirindi. Muddat nima bo‘ladi?", o: ["Uziladi va qaytadan boshlanadi", "To‘xtatiladi", "O‘zgarmaydi", "Ikki baravar uzayadi"], c: 1, e: "JK 64-modda, 3-qism; Rustambayev M.X., XVI bob, 2-§, 217–223-b." },
+  { q: "Yashiringan shaxs uchun muddat qachon yana davom etadi?", o: ["Ushlangan yoki aybini bo‘yniga olib kelgan paytdan", "Qidiruv e’lon qilingan kundan", "Prokuror qaroridan", "Hech qachon davom etmaydi"], c: 0, e: "JK 64-modda, 3-qism" },
+  { q: "Og‘ir jinoyatdan 3 yil o‘tib, shaxs ehtiyotsizlikdan yangi jinoyat qildi. Birinchi jinoyat muddati?", o: ["Uziladi, qaytadan boshlanadi", "Har bir jinoyat bo‘yicha alohida hisoblanadi", "To‘xtatiladi", "Bekor bo‘ladi"], c: 1, e: "JK 64-modda, 4-qism: uzilish faqat yangi qasddan jinoyatda" },
+  { q: "O‘ta og‘ir jinoyatdan 5 yil o‘tib, shaxs qasddan yangi jinoyat qildi. Muddat nima bo‘ladi?", o: ["Yangi jinoyat kunidan qaytadan boshlanadi", "Har biri alohida hisoblanadi", "To‘xtatiladi", "Shaxs darhol ozod qilinadi"], c: 0, e: "JK 64-modda, 4-qism; Rustambayev M.X., XVI bob, 2-§, 217–223-b." },
+  { q: "Unchalik og‘ir bo‘lmagan jinoyat uchun eng uzoq (mutlaq) muddat qancha?", o: ["5 yil", "8 yil", "10 yil", "14 yil"], c: 2, e: "JK 64-modda, 5-qism" },
+  { q: "Umrbod qamoq nazarda tutilgan jinoyatda sud muddatni qo‘llamasa, nima tayinlanadi?", o: ["Umrbod ozodlikdan mahrum qilish", "Umrbod o‘rniga ozodlikdan mahrum qilish", "Jarima", "Shartli hukm"], c: 1, e: "JK 64-modda, 6-qism" },
+  { q: "Shaxs harbiy xizmatga chaqirilib, namunali xizmat qilmoqda. Bu qaysi asosga misol?", o: ["65-modda, 2-qism: shaxs xavfliligini yo‘qotdi", "66¹-modda", "67-modda", "64-modda"], c: 0, e: "Rustambayev M.X., XVI bob, 3-§, 223–225-b." },
+  { q: "Ilgari 66¹-modda bilan ozod qilingan shaxs yangi ishda «birinchi marta» hisoblanadimi?", o: ["Ha, hisoblanadi", "Yo‘q, hisoblanmaydi", "Faqat 5 yildan keyin", "Faqat sud ruxsati bilan"], c: 0, e: "Rustambayev M.X., XVI bob, 4-§, 225–227-b." },
+  { q: "66¹-moddaning 66-moddadan asosiy farqi nima?", o: ["Jabrlanuvchi bilan yarashuv talab etiladi", "Faqat og‘ir jinoyatlarga qo‘llanadi", "Faqat sud emas, militsiya qo‘llaydi", "Farqi yo‘q"], c: 0, e: "Rustambayev M.X., XVI bob, 5-§, 227–228-b." },
+  { q: "Qaysi jinoyatda yarashuv (66¹) bilan ozod qilish mumkin?", o: ["Bosqinchilik (164-modda)", "O‘g‘rilik, 1-qism (169-modda)", "Qasddan odam o‘ldirish (97-modda)", "Terrorizm (155-modda)"], c: 1, e: "JK 66¹-modda, 1-qism" },
+  { q: "Shaxs o‘z harakatlarini anglay oladimi, buni qaysi ekspertiza aniqlaydi?", o: ["Sud-tibbiy", "Sud-psixiatriya", "Kriminalistik", "Grafologik"], c: 1, e: "Rustambayev M.X., XVI bob, 6-§, 229-b." },
+  { q: "Amnistiya qaysi jinoyatlarga qo‘llanadi?", o: ["Akt kuchga kirgunga qadar sodir etilganlarga", "Kelajakdagilarga ham", "Faqat hukm qilinganlarga", "Faqat ehtiyotsizlik jinoyatlariga"], c: 0, e: "Rustambayev M.X., XVI bob, 7-§, 229–230-b." },
+  { q: "M. katta xavfli bo‘lmagan jinoyatni 2023-yil 10-yanvarda qildi, hukm 2025-yil 15-yanvarda kuchga kirdi. Muddat o‘tganmi?", o: ["Ha, 2 yil o‘tgan: 64-modda bilan ozod qilinadi", "Yo‘q, bu jinoyat uchun muddat 4 yil", "Yo‘q, ish qo‘zg‘atilishi muddatni to‘xtatgan", "Faqat jabrlanuvchi rozi bo‘lsa"], c: 0, e: "JK 64-modda, 1–2-qism" },
+  { q: "N. unchalik og‘ir bo‘lmagan jinoyatdan keyin yashirindi va 11 yildan so‘ng ushlandi. Javobgarlikka tortish mumkinmi?", o: ["Yo‘q, 10 yillik mutlaq muddat o‘tgan", "Ha, yashiringan vaqt hisobga olinmaydi", "Ha, faqat sud ruxsati bilan", "Ha, bunday jinoyatga cheklov yo‘q"], c: 0, e: "JK 64-modda, 5-qism" },
+  { q: "Katta xavfli bo‘lmagan jinoyatdan 1 yil o‘tib, shaxs yana qasddan shunday jinoyat qildi. Birinchisi muddati?", o: ["Uziladi, qaytadan boshlanadi", "Har bir jinoyat bo‘yicha alohida hisoblanadi", "To‘xtatiladi", "Ikkalasi qo‘shib hisoblanadi"], c: 1, e: "JK 64-modda, 4-qism: uzilish faqat og‘ir va o‘ta og‘ir jinoyatdan keyin" },
+  { q: "Qaysi holat muddatni QAYTADAN boshlatadi?", o: ["To‘xtatilish", "Uzilish", "Amnistiya", "Yarashuv"], c: 1, e: "JK 64-modda, 3–4-qism; Rustambayev M.X., XVI bob, 2-§, 217–223-b." },
+  { q: "Firibgarlikning 1-qismi (168-modda) bo‘yicha yarashuv bilan ozod qilish mumkinmi?", o: ["Ha, 66¹-modda ro‘yxatida bor", "Yo‘q", "Faqat zarar ikki baravar qoplansa", "Faqat prokuror roziligi bilan"], c: 0, e: "JK 66¹-modda, 1-qism" },
+  { q: "Amnistiya qaysi oqibatga olib kelmaydi?", o: ["Javobgarlikdan ozod qilish", "Jazoni qisqartirish", "Sudlanganlikni muddatidan oldin olib tashlash", "Jazoni og‘irlashtirish"], c: 3, e: "Rustambayev M.X., XVI bob, 7-§, 229–230-b." },
+  { q: "Bir nechta amnistiya akti qo‘llanishi mumkin bo‘lsa, qaysi biri qo‘llanadi?", o: ["Eng so‘nggisi", "Shaxs uchun eng qulayi", "Birinchisi", "Prokuror tanlagani"], c: 1, e: "Rustambayev M.X., XVI bob, 7-§, 229–230-b." },
+  { q: "67-modda bo‘yicha ozod qilingan shaxsga majburiy tibbiy chorani kim qo‘llaydi?", o: ["Sud", "Tergovchi", "Shifokor", "Prokuror"], c: 0, e: "JK 67-modda, 2-qism" },
+  { q: "Favqulodda holatda taqiqlangan harakat qilindi; ish sudga kelguncha favqulodda holat bekor bo‘ldi. Asos?", o: ["65-modda, 1-qism: qilmish xavfliligini yo‘qotdi", "67-modda", "64-modda", "66¹-modda"], c: 0, e: "Rustambayev M.X., XVI bob, 3-§, 223–225-b." },
+  { q: "65-modda bo‘yicha javobgarlikdan ozod qilish majburiy.", o: ["To‘g‘ri", "Noto‘g‘ri"], c: 1, e: "JK 65-modda: «ozod qilinishi mumkin»" },
+  { q: "O‘g‘rilikning 1-qismi (169-modda) bo‘yicha yarashuv bilan ozod qilish mumkin.", o: ["To‘g‘ri", "Noto‘g‘ri"], c: 0, e: "JK 66¹-modda, 1-qism" },
+  { tur: 'og', q: "Ishtirokchilar (tashkilotchi, dalolatchi, yordamchi) uchun muddat qanday hisoblanadi?" },
+  { tur: 'og', q: "66¹-modda bo‘yicha yarashuv arizasiga qanday talablar qo‘yiladi?" },
+  { tur: 'og', q: "Amnistiya qanday oqibatlarga olib kelishi mumkin? Kamida 3 tasini ayting." },
   { tur: 'og', q: "64-moddadagi 4 ta muddatni ayting: jinoyat turi va muddat." },
   { tur: 'og', q: "Muddatning to‘xtatilishi va uzilishi o‘rtasidagi farq nima?" },
   { tur: 'og', q: "Amalda pushaymonlik (66) va yarashuv (66¹) farqini 2 ta belgida ayting." },
@@ -51,6 +82,10 @@ const qs = [
 ];
 const KAZUS =
   'S. birinchi marta jinoyat sodir etib, qasddan badanga yengil shikast yetkazgan (JK 109-modda, ijtimoiy xavfi katta bo‘lmagan jinoyat). Javobgarlikka tortilgan S. tergovdan bir yil to‘rt oy yashirinib yurgan va ushlangan. Ish sudda ko‘rilayotgan kunga kelib jinoyat sodir etilganiga ikki yil bir oy bo‘lgan. S. o‘z aybiga iqror bo‘lgan, jabrlanuvchi bilan yarashgan va yetkazilgan zararni bartaraf etgan. Himoyachi muddat o‘tganligi sababli S. ni javobgarlikdan ozod qilishni so‘ragan. Prokuror bunga e’tiroz bildirgan.';
+const KAZUS2 =
+  'D. ilgari sudlanmagan. Janjal paytida u A. va B. ga qasddan badanga yengil shikast yetkazdi (JK 109-modda). Ertasi kuni D. o‘zi ichki ishlar bo‘limiga kelib aybini bo‘yniga oldi, voqeani ochishga faol yordam berdi va chin ko‘ngildan pushaymon bo‘ldi. A. bilan yarashdi va uning zararini qopladi. B. yarashishdan bosh tortdi, lekin D. B. ning davolanish xarajatlarini ham to‘lab berdi.';
+const KAZUS3 =
+  'R. ilgari sudlanmagan. U 2025-yil martda qasddan unchalik og‘ir bo‘lmagan jinoyat sodir etdi. Tergov paytida unda ruhiy kasallik paydo bo‘ldi: sud-psixiatriya ekspertizasi R. o‘z harakatlarining ahamiyatini anglay olmaydi va ularni boshqara olmaydi, deb topdi. Shu orada Senat amnistiya to‘g‘risida hujjat qabul qildi. Unda R. sodir etgan jinoyat turi bor, faqat o‘ta xavfli retsidivistlarga qo‘llanmaydi deb yozilgan.';
 export default {
   nm: 'Jinoyat javobgarligidan ozod qilish seminari',
   set: 'jh-m13',
@@ -58,14 +93,12 @@ export default {
     { t: 'yoqlama', name: 'Yo‘qlama', n: 3 },
     { t: 'zanjir', k: 'quiz', name: 'Viktorina', n: 8, tm: 30 },
     { t: 'zanjir', k: 'bal', name: 'Sharlar', n: 8, tm: 30 },
-    { t: 'zanjir', k: 'yol', name: 'Poyezd', n: 4, tm: 30 },
-    { t: 'doska', g: 'omad', name: 'Omad g‘ildiragi', n: 4, tm: 30 },
     {
       t: 'ochiq',
       name: 'Kazus',
-      n: 10,
+      n: 8,
       txt: KAZUS,
-      q: 'Sud S. ni qaysi asosda javobgarlikdan ozod qilishi mumkin? Moddani ko‘rsatib asoslang.',
+      q: 'Guruhda muhokama qiling: sud S. ni qaysi asosda javobgarlikdan ozod qilishi mumkin? Moddani ko‘rsatib asoslang.',
       mez: 'JK 64-moddaga ko‘ra ijtimoiy xavfi katta bo‘lmagan jinoyat uchun muddat ikki yil, lekin tergovdan yashirinish muddat o‘tishini to‘xtatadi (64-modda, 3-qism). Ikki yil bir oydan bir yil to‘rt oy chiqarilsa, to‘qqiz oy o‘tgan, shuning uchun 64-modda qo‘llanmaydi. S. aybiga iqror bo‘lgan, jabrlanuvchi bilan yarashgan va zararni bartaraf etgan, 109-modda esa 66¹-modda ro‘yxatida bor. Demak, sud S. ni 66¹-modda asosida ozod qilishi mumkin.',
     },
     {
@@ -78,9 +111,46 @@ export default {
       c: 2,
       e: 'Yashiringan davrda muddat to‘xtaydi: to‘qqiz oy o‘tgan, 64-modda qo‘llanmaydi. Aybiga iqrorlik, yarashuv va zararning bartaraf etilishi 66¹-moddaga mos.',
     },
-    { t: 'zanjir', k: 'race', name: 'Poyga', n: 8, tm: 30 },
+    { t: 'zanjir', k: 'yol', name: 'Poyezd', n: 6, tm: 30 },
+    { t: 'doska', g: 'omad', name: 'Omad g‘ildiragi', n: 4, tm: 30 },
+    {
+      t: 'ochiq',
+      name: 'Kazus 2',
+      n: 8,
+      txt: KAZUS2,
+      q: 'Guruhda: D. ni 66 yoki 66¹-modda bilan ozod qilish mumkinmi? Har bir jabrlanuvchi bo‘yicha alohida asoslang.',
+      mez: '66¹-modda qo‘llanmaydi: B. yarashmagan, bir nechta jabrlanuvchidan biri yarashmasa yarashuv bo‘lmaydi (Rustambayev, XVI bob, 5-§; Plenum №27). 66-modda, 1-qism qo‘llanishi mumkin: D. birinchi marta katta xavfli bo‘lmagan jinoyat qilgan, aybini bo‘yniga olib kelgan, pushaymon, ochishga faol yordam bergan va zararni qoplagan. Bu sud yoki organ ixtiyorida («mumkin»).',
+    },
+    {
+      t: 'ovoz',
+      name: 'Siz sudyasiz 2',
+      n: 3,
+      txt: KAZUS2,
+      q: 'D. ga qaysi asos to‘g‘ri keladi?',
+      o: ['66¹-modda: yarashuv', '66-modda: amalda pushaymonlik', '64-modda: muddat o‘tgan', 'Ozod qilish uchun asos yo‘q'],
+      c: 1,
+      e: 'B. yarashmagani uchun 66¹ qo‘llanmaydi. 66-moddaning to‘rt sharti bajarilgan: arz qilish, pushaymonlik, faol yordam, zararni qoplash.',
+    },
+    { t: 'zanjir', k: 'race', name: 'Poyga', n: 10, tm: 30 },
+    {
+      t: 'ochiq',
+      name: 'Kazus 3',
+      n: 7,
+      txt: KAZUS3,
+      q: 'Guruhda: R. ga qaysi asoslar qo‘llanishi mumkin, qaysi biri majburiy? R. tuzalib qolsa nima bo‘ladi?',
+      mez: '67-modda: hukmgacha ruhiy kasallik paydo bo‘lgani uchun R. ozod qilinadi (majburiy), sud majburiy tibbiy chora qo‘llashi mumkin. Amnistiya (68-modda) ham qo‘llanishi mumkin, chunki R. retsidivist emas va jinoyat akt kuchga kirgunga qadar sodir etilgan; bu ixtiyoriy asos. R. tuzalib qolsa, 64-moddadagi muddat (unchalik og‘ir jinoyat uchun 4 yil) o‘tmagan bo‘lsa, javobgarlikka tortiladi (67-modda, 3-qism).',
+    },
+    {
+      t: 'ovoz',
+      name: 'Siz sudyasiz 3',
+      n: 2,
+      txt: KAZUS3,
+      q: 'R. ga nisbatan qaysi asos majburiy (organ ixtiyoriga bog‘liq emas)?',
+      o: ['67-modda: kasallik sababli', '68-modda: amnistiya', '65-modda: sharoit o‘zgarishi', '66-modda: amalda pushaymonlik'],
+      c: 0,
+      e: '67-modda «ozod qilinadi» deydi: majburiy. 65, 66-1-qism va 68 «mumkin»: ixtiyoriy (Xidoyatov tasnifi).',
+    },
     { t: 'doska', g: 'arqon', name: 'Arqon tortish', n: 8, tm: 30 },
-    
     { t: 'uy', name: 'Uyga vazifa', n: 10 },
   ],
   qs,
