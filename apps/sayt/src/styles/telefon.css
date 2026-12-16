@@ -1,0 +1,209 @@
+/* 17.12.2026 (Sultan, mini app va telefon dizayni, 26+20 karta): faqat telefon va mini app (≤1023 px).
+   Tablar: Bosh · Sertifikat · [✦ Studiya] · Fanlar · Dars; Chat tepa panelda; ixcham 56 px sarlavha;
+   girlyanda faqat Bosh sahifada, qor faqat tepa panelda; faol tab — to'ldirilgan ikonka (fonsiz); ikonkalar ikki rangli. */
+
+@media (max-width: 1023px) {
+  :root {
+    --top-h: 56px;
+    --tab-h: 66px;
+  }
+
+  /* ---------- tepa panel (10A, 30, 31, 32) ---------- */
+  .yuqori {
+    gap: 6px;
+  }
+  .yuqori__chat {
+    display: grid !important;
+    width: 40px;
+    height: 40px;
+  }
+  .yuqori__chat .nishon {
+    top: 2px;
+    right: 0;
+  }
+  .ichkarida .yuqori__chat {
+    display: none !important;
+  }
+  .coin {
+    height: 36px;
+    border-radius: 12px;
+  }
+  .coin__asos {
+    padding: 0 6px 0 8px;
+    font-size: 14px;
+  }
+  .coin__asos .tanga-belgi {
+    width: 18px;
+    height: 18px;
+  }
+  .coin__plus {
+    width: 24px;
+    height: 24px;
+    margin-right: 5px;
+  }
+  .avatar {
+    width: 38px;
+    height: 38px;
+    font-size: 13px;
+  }
+  .logo__belgi {
+    width: 26px;
+    height: 26px;
+  }
+  .logo {
+    font-size: 19px;
+  }
+
+  /* ---------- bayram (11A, 12A) ---------- */
+  body:not(.uy-sahifa) .yuqori > .girlyanda {
+    display: none;
+  }
+  .yuqori > .girlyanda {
+    height: 16px;
+    grid-auto-columns: 44px;
+    background-size: 44px 11px;
+  }
+  .yuqori > .girlyanda i {
+    margin-top: 6px;
+    width: 7px;
+    height: 10px;
+  }
+  /* qor faqat sarlavha balandligida yog'adi — matn va kartalar ustiga tushmaydi */
+  .bayram-qor {
+    clip-path: inset(0 0 calc(100% - var(--top-h) - env(safe-area-inset-top) - 18px) 0);
+  }
+
+  /* ---------- pastki tablar (1, 2A, 13B shisha, 14A, 15A) ---------- */
+  .tablar {
+    padding: 0 6px;
+    overflow: visible;
+  }
+  .tab {
+    height: 56px;
+    gap: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--matn-3);
+    background: none !important;
+    box-shadow: none !important;
+  }
+  .tab .ikon path {
+    fill: currentColor;
+    fill-opacity: 0.16;
+    transition: fill-opacity var(--tez);
+  }
+  .tab.faol,
+  html.bayram .tab.faol {
+    color: var(--matn);
+    font-weight: 800;
+  }
+  .tab.faol .tab__ik {
+    color: #e0a800;
+  }
+  .tab.faol .ikon path {
+    fill-opacity: 0.55;
+  }
+
+  /* markaziy Studiya tugmasi */
+  .tab--markaz {
+    position: relative;
+    align-self: end;
+    height: auto;
+    padding-bottom: 7px;
+    gap: 4px;
+    color: var(--matn);
+    font-weight: 800;
+  }
+  .markaz__doira {
+    position: relative;
+    margin-top: -26px;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--ustida-sariq);
+    background: radial-gradient(circle at 32% 28%, #ffe27a 0, #ffc800 48%, #f2a900 100%);
+    box-shadow:
+      0 0 0 4px rgb(255 255 255 / 90%),
+      0 10px 22px -6px rgb(230 160 0 / 65%),
+      inset 0 2px 0 rgb(255 255 255 / 55%);
+    overflow: hidden;
+    transition: transform 160ms var(--ease);
+  }
+  .markaz__doira > span {
+    grid-area: 1 / 1;
+    display: grid;
+    transition:
+      transform 260ms var(--ease),
+      opacity 200ms;
+  }
+  .tablar > .sirpan {
+    display: none;
+  }
+  .tab--markaz .markaz__uchqun .ikon path {
+    fill: currentColor;
+    fill-opacity: 1;
+    stroke-width: 1.2;
+  }
+  .markaz__plus {
+    opacity: 0;
+    transform: rotate(-90deg) scale(0.4);
+  }
+  .tab--markaz .markaz__plus .ikon {
+    stroke-width: 2.6;
+  }
+  .tab--markaz .markaz__plus .ikon path {
+    fill: none;
+  }
+  /* bosilganda yoki Studiyada turganda ✦ → + */
+  .tab--markaz:active .markaz__doira {
+    transform: scale(0.92);
+  }
+  .tab--markaz:is(:active, .faol) .markaz__uchqun {
+    opacity: 0;
+    transform: rotate(90deg) scale(0.4);
+  }
+  .tab--markaz:is(:active, .faol) .markaz__plus {
+    opacity: 1;
+    transform: none;
+  }
+  /* yengil yaltirash: har 6 soniyada bir marta nur o'tadi va uchqun bir oz kattalashadi */
+  .markaz__nur {
+    position: absolute;
+    inset: -20%;
+    background: linear-gradient(115deg, transparent 38%, rgb(255 255 255 / 75%) 50%, transparent 62%);
+    transform: translateX(-120%);
+    animation: markaz-nur 6s ease-in-out infinite;
+    pointer-events: none;
+  }
+  .markaz__uchqun {
+    animation: markaz-uchqun 6s ease-in-out infinite;
+  }
+  @keyframes markaz-nur {
+    0%,
+    78% {
+      transform: translateX(-120%);
+    }
+    92%,
+    100% {
+      transform: translateX(120%);
+    }
+  }
+  @keyframes markaz-uchqun {
+    0%,
+    80%,
+    100% {
+      scale: 1;
+    }
+    88% {
+      scale: 1.18;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .markaz__nur,
+    .markaz__uchqun {
+      animation: none;
+    }
+  }
+}

@@ -13,22 +13,24 @@
 .dars-kod__amal { display: grid; gap: var(--s3); min-width: 0; }
 .dars-kod .kod-forma > .maydon-xato { grid-column: 1 / -1; }
 @media (min-width: 1024px) { .dars-kod .qr-skaner { display: none; } }
+/* 17.12 (Sultan 18A): «Bugungi dars» och sariq fonda — to'q fon yo'q */
 .bugun-karta {
   display: grid;
   gap: var(--s3);
   padding: var(--s5);
   border-radius: var(--r);
-  background: var(--kok);
-  color: #fff;
+  background: linear-gradient(160deg, #fff8dc 0%, #fffdf5 100%);
+  box-shadow: 0 0 0 1px rgb(230 180 0 / 28%), var(--soya);
+  color: var(--matn);
 }
 .bugun-karta .h2 {
-  color: #fff;
+  color: var(--matn);
 }
 .bugun-karta p {
-  color: rgba(255, 255, 255, 0.8);
+  color: var(--matn-2);
 }
 .bugun-karta .progress {
-  background: rgba(255, 255, 255, 0.16);
+  background: rgb(230 180 0 / 18%);
 }
 /* M17: qanday ishlaydi */
 .dars-qadam {
