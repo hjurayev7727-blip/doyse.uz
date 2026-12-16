@@ -129,7 +129,7 @@ export function telefonSahna() {
       if (!x) {
         const band = [...bor.values()].map(z => z.r);
         const r = y.men ? 0 : [1, 2, 3].find(c => !band.includes(c));
-        x = { r, el: h('div.ts-u', { class: y.men ? 'ts-u--men' : '' }, h('b', y.men ? 'Siz' : y.n), h('img', { src: ULOV[t](r), alt: '', draggable: false })) };
+        x = { r, el: h('div.ts-u', { class: 'ts-r' + r + (y.men ? ' ts-u--men' : '') }, h('b', y.men ? 'Siz' : y.n), h('img', { src: ULOV[t](0), alt: '', draggable: false })) };
         bor.set(y.n, x);
         node.append(x.el);
       }

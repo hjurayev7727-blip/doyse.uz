@@ -115,6 +115,7 @@ async function oyinchi(kod) {
   mount(ildiz, h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => (stop(), bor('/')) }, ikon('yop', { o: 20 })), avEl, h('div.o-yuqori__nom', nomEl, kodEl), orinChip, ballEl, bayrammi() ? girlyanda(16) : null), orinEl, maydon, sahnaTel.node);
 
   let st = null;
+  let sahnaBall = 0;
   let jadval = []; // savol paytida server jadval bermaydi — oxirgisi saqlanadi
   let kalitChiz = '';
   let soroq = null;
@@ -157,10 +158,12 @@ async function oyinchi(kod) {
     if (oyinda) ildiz.style.setProperty('--sahna-rasm', `url("/rasm/oyin/${sk}.webp")`);
     // 17.12: o'yin ichidagi javobli o'yinlarda tiniq fon va pastda o'yinchi + yaqin raqiblari
     if (s.board) jadval = s.board;
+    // 17.12 (Sultan: «harakatlar javobni sotib qo'ymasin»): javob berilgach transport javob ochilguncha joyida turadi
+    if (s.ph !== 'q' || s.me?.a == null) sahnaBall = s.me?.s || 0;
     const turi = oyinda && s.ph !== 'lobby' ? oyinIchi(sk) : '';
     for (const c of [...ildiz.classList]) if (c.startsWith('jl--ts-') && c !== 'jl--ts-' + turi) ildiz.classList.remove(c);
     if (turi) ildiz.classList.add('jl--ts-' + turi);
-    sahnaTel.chiz(sk, turi && s.me && s.o?.pt !== 0 ? telYaqin(jadval, men(s), s.me.s || 0) : null);
+    sahnaTel.chiz(sk, turi && s.me && s.o?.pt !== 0 ? telYaqin(jadval, men(s), sahnaBall) : null);
     if (dars.faol) return; // dars bosqichi (kazus, taqdimot, javob) ekranda — o'yin chizilmaydi
     nomEl.textContent = oyinda ? sahnaNomi(s.sc || 'arena') : s.title || 'Jonli o‘yin';
     ballEl.textContent = s.me ? s.me.s + ' ball' : '';

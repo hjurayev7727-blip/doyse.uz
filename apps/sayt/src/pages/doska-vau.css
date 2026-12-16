@@ -1587,6 +1587,11 @@ html.bayram .jl-doska .ds-pod strong {
   color: #fff;
   font: 700 13px / 1.1 var(--f-oyin);
 }
+/* o'yinchi transporti javob ranglarida (qizil, ko'k, sariq, yashil) bo'lmaydi: binafsha, feruza, pushti, kulrang */
+.ts-r0 img { filter: hue-rotate(270deg) drop-shadow(0 5px 6px rgb(0 0 0 / 35%)); }
+.ts-r1 img { filter: hue-rotate(178deg) drop-shadow(0 5px 6px rgb(0 0 0 / 35%)); }
+.ts-r2 img { filter: hue-rotate(318deg) brightness(1.25) drop-shadow(0 5px 6px rgb(0 0 0 / 35%)); }
+.ts-r3 img { filter: grayscale(1) brightness(1.15) drop-shadow(0 5px 6px rgb(0 0 0 / 35%)); }
 .ts-u--men b {
   background: #ffd43b;
   color: #3d2c00;
