@@ -42,8 +42,14 @@ const les = (
 // 16.12 (Sultan, 47 karta 4: «Har doim»): Creator darsi saqlanishi bilan ochiq — Kutubxonada (drpub) va havola orqali
 assert.equal((await c('korish', B, { id: les.id })).ok, 1, 'saqlangan dars ochiq');
 const pub = (await mkS().get('drpub')) || [];
-assert.ok(pub.some(x => x.id === les.id && x.by === 'Aziza' && x.n === 1), 'Kutubxonada Creator nomi bilan');
-assert.ok(!JSON.stringify(pub).includes('501') && !JSON.stringify(pub).includes('3-guruh'), 'Kutubxonada tg va guruh yo‘q');
+assert.ok(
+  pub.some(x => x.id === les.id && x.by === 'Aziza' && x.n === 1),
+  'Kutubxonada Creator nomi bilan',
+);
+assert.ok(
+  !JSON.stringify(pub).includes('501') && !JSON.stringify(pub).includes('3-guruh'),
+  'Kutubxonada tg va guruh yo‘q',
+);
 assert.equal((await c('ulash', B, { id: les.id })).err, 'id', 'begona darsni ulashib bo‘lmaydi');
 assert.equal((await c('ulash', A, { id: les.id })).ok, 1);
 assert.equal((await c('korish', null, { id: les.id })).err, 'auth');
@@ -68,7 +74,10 @@ assert.equal((await c('list', B)).les.find(x => x.id === n2.id).nm, 'Dars (2)', 
 const sh = token => PUBLIC_DARS['web.shikoyat'](mkS(), { token, tur: 'dars', id: les.id, why: 'nojo‘ya' });
 await sh(B);
 await sh(B);
-assert.ok(((await mkS().get('drpub')) || []).some(x => x.id === les.id), 'bitta kishining 2 shikoyati yetmaydi');
+assert.ok(
+  ((await mkS().get('drpub')) || []).some(x => x.id === les.id),
+  'bitta kishining 2 shikoyati yetmaydi',
+);
 const T3 = (await session(mkS(), 503, 'Cho‘lpon')).token;
 const T4 = (await session(mkS(), 504, 'Dilnoza')).token;
 await sh(T3);

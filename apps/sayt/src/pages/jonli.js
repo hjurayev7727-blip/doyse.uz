@@ -962,6 +962,11 @@ export async function doskaSahifa(kod, o = {}) {
   };
   const lobbySahna = s => (s.mode === 'chain' ? mexSahna((s.chain?.[0] || {}).k) : s.sc || 'arena');
 
+  const reytingIp = s => {
+    const p = reytingPanel('Reyting', 6);
+    p.yangila(savolPanel(s));
+    return h('section.ip.ip--royxat', { 'aria-label': 'Reyting' }, p.node);
+  };
   function chiz(s) {
     temaQoy(s); // D7 (15.12): zanjirda ham tema (mavsumda — Yangi yil)
     const k = [s.ph, s.i, s.st, s.mode, s.pz ? '' : 'p', s.nom, s.ph === 'tx' ? (s.used || []).length : '', s.ph === 'dg' ? JSON.stringify(s.dgs || null) + JSON.stringify(s.tp || null) : '', s.o?.tema, s.sc, s.o?.lb].join('|');
@@ -1087,8 +1092,12 @@ export async function doskaSahifa(kod, o = {}) {
         const ipK = ipTuri(mk, MEX_SAHNA[mk]?.l);
         jon.javob = h('strong', rev ? String(javobN) : javobN + ' / ' + pl.length);
         const x2 = s.qp || (s.qp == null && (q.p ?? s.o?.pt) === 2) ? h('span.ds-vau__chip.ds-vau__chip--x2', s.qp ? '+' + s.qp : '×2') : null;
-        const ipKor = panelKor;
-        const ip = ipKor ? ishtirokchiPoyga(savolPanel(s), ipEski, { k: ipK, ulush: Math.min(1, (s.i + 1) / Math.max(1, s.n)), savol: s.i }) : null;
+        // 16.12 (Sultan: «o'yin xususiyatidan kelib chiqib, takror bo'lmasin»): reyting har o'yinda bitta joyda —
+        // Poyga (yo'lakda mashinalar) — sahnaning o'zi poyga, ustidan ikkinchi poyga yo'q, reyting bosqich oxirida (top-5);
+        // harakatli o'yinlar (shar, baliq, samolyot, poyezd) — o'z transportidagi ishtirokchilar poygasi reyting o'rnida;
+        // harakatsiz o'yinlar (Viktorina, Millioner…) — oddiy reyting ro'yxati, poyga yo'q.
+        const ipKor = panelKor && ich !== 'yolak';
+        const ip = !ipKor ? null : ich === 'umumiy' ? reytingIp(s) : ishtirokchiPoyga(savolPanel(s), ipEski, { k: ipK, ulush: Math.min(1, (s.i + 1) / Math.max(1, s.n)), savol: s.i });
         const tj = String(q.w || q.o?.[q.c] || (q.v != null ? q.v : '') || '');
         const javoblar = oj ? null : h('div.ds-vau__javoblar', s.dgs?.kv && s.dgs.kv.i === s.i && !s.dgs.kv.d ? h('div.dg-konvert.dg-konvert--kichik', h('i.dg-konvert__muhr')) : javobMaydon(s));
         tana = h(

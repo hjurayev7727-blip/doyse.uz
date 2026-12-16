@@ -447,7 +447,15 @@ export async function drPub(S, les, tg, on, ism) {
   const L = ((await S.get('drpub')) || []).filter(x => x.id !== les.id);
   if (on && !les.tez && les.sg?.length && !(await S.get('drh_' + les.id))) {
     const by = str(await nameOfTg(S, tg, (await getUser(S, tg))?.name || ism), 60);
-    L.unshift({ id: les.id, nm: les.nm, by, fanN: les.fanN || '', n: les.sg.length, k: [...new Set(les.sg.map(x => (x.t === 'zanjir' ? x.k : x.t === 'doska' ? 'dg:' + x.g : x.t)))].slice(0, 3), ts: now() });
+    L.unshift({
+      id: les.id,
+      nm: les.nm,
+      by,
+      fanN: les.fanN || '',
+      n: les.sg.length,
+      k: [...new Set(les.sg.map(x => (x.t === 'zanjir' ? x.k : x.t === 'doska' ? 'dg:' + x.g : x.t)))].slice(0, 3),
+      ts: now(),
+    });
     await S.set('drx_' + les.id, tg);
   }
   await S.set('drpub', L.slice(0, PUB_MAX));
@@ -532,8 +540,15 @@ export const PUBLIC_DARS = {
     if (L.length >= 3) {
       if (tur === 'dars') {
         await S.set('drh_' + id, 1);
-        await S.set('drpub', ((await S.get('drpub')) || []).filter(x => x.id !== id));
-      } else await S.set('ugpub', ((await S.get('ugpub')) || []).filter(x => x !== id));
+        await S.set(
+          'drpub',
+          ((await S.get('drpub')) || []).filter(x => x.id !== id),
+        );
+      } else
+        await S.set(
+          'ugpub',
+          ((await S.get('ugpub')) || []).filter(x => x !== id),
+        );
     }
     return { ok: 1 };
   },
