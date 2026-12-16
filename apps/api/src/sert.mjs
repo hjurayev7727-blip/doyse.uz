@@ -314,7 +314,7 @@ export const PUBLIC_SERT = {
     const r = await S.db.prepare('SELECT id, tur, o, c, e, modda FROM sert_savol WHERE id = ?').bind(sid).first();
     if (!r || r.tur === 'o') return { err: 'i' };
     const o = J(r.o, []),
-      j = Number.isInteger(b.a) ? b.a : -1,
+      j = Number.isInteger(b.j) ? b.j : -1, // 16.12: javob «j» da («a» — amal nomi)
       c = ix ? ix.indexOf(r.c) : r.c;
     const A = J(U.javoblar, []) || [];
     A[i] = j;

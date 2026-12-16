@@ -62,7 +62,8 @@ export const REJIM = {
       } catch {}
       return { ok: 1, id: t.id, title: t.title, kalit, qs: t.savollar.map(v => ({ id: v.i, q: v.q, o: v.o })) };
     },
-    tekshir: (r, i, j) => api('sert.check', { token: S.token, id: r.id, i, a: j }),
+    // 16.12: javob «j» kalitida — «a» amal nomi (api() uni ustidan yozardi → server «unknown» qaytarib, har javobda «Nimadir xato ketdi»)
+    tekshir: (r, i, j) => api('sert.check', { token: S.token, id: r.id, i, j }),
   },
   xatolar: { nom: 'Xato kitobi', izoh: 'Adashgan savollaringiz 1, 3, 7 va 14 kundan keyin qaytadi.', start: () => ['xk.due', { n: 10 }] },
 };
