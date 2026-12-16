@@ -117,6 +117,36 @@ async function oyinchi(kod) {
 
   let st = null;
   let sahnaBall = 0;
+  // 17.12 (Sultan: «telda zoom bo'lsin»): savol va javob matni o'lchami — telefonda eslab qolinadi
+  const ZOOM = [0.85, 1, 1.2, 1.45];
+  const zoomQoy = n => {
+    ildiz.dataset.zoom = String(n);
+    ildiz.style.setProperty('--zm', String(ZOOM[n]));
+    for (const b of maydon.querySelectorAll('.jl-zoom__b')) b.disabled = +b.dataset.d < 0 ? n === 0 : n === ZOOM.length - 1;
+  };
+  let zoomN = 1;
+  try {
+    const z = Number(localStorage.getItem('dy_tel_zoom') ?? 1);
+    if (ZOOM[z]) zoomN = z;
+  } catch {}
+  zoomQoy(zoomN);
+  const zoomTugma = d =>
+    h(
+      'button.jl-zoom__b',
+      {
+        type: 'button',
+        'data-d': String(d),
+        'aria-label': d < 0 ? 'Matnni kichraytirish' : 'Matnni kattalashtirish',
+        disabled: d < 0 ? zoomN === 0 : zoomN === ZOOM.length - 1,
+        onclick: () => {
+          zoomQoy((zoomN = Math.min(ZOOM.length - 1, Math.max(0, zoomN + d))));
+          try {
+            localStorage.setItem('dy_tel_zoom', String(zoomN));
+          } catch {}
+        },
+      },
+      d < 0 ? 'A−' : 'A+',
+    );
   let jadval = []; // savol paytida server jadval bermaydi — oxirgisi saqlanadi
   let kalitChiz = '';
   let soroq = null;
@@ -292,7 +322,7 @@ async function oyinchi(kod) {
       );
       const pu = me.pu ? h('div.jl-pu', Object.entries(PU_NOM).map(([key, [n, iz]]) => h('button.jl-pu__b', { type: 'button', title: iz, disabled: !!me.u?.[key], onclick: () => kuch(key) }, h('strong', n), h('small', me.pu[key] > 0 ? '×' + me.pu[key] : (me.narx || 15) + ' coin')))) : null;
       const chiziq = h('i');
-      const node = h('div.o-savol', matnEl, ko ? h('p.jl-izoh', ikon('odamlar', { o: 16 }), ' Jamoadoshlar bilan maslahatlashing') : null, s.ends ? h('div.o-taymer', chiziq) : null, h('div.o-javoblar' + (q.o.length === 2 ? '.jl-ikki' : '') + (q.o.some(x => String(x).length > 26) ? '.jl-bir' : '') + telefonOyin(SAHNALAR[s.sc]?.k || s.sc), tug), s.o?.pu === 0 ? null : pu);
+      const node = h('div.o-savol', matnEl, ko ? h('p.jl-izoh', ikon('odamlar', { o: 16 }), ' Jamoadoshlar bilan maslahatlashing') : null, h('div.jl-zoom', zoomTugma(-1), s.ends ? h('div.o-taymer', chiziq) : h('i'), zoomTugma(1)), h('div.o-javoblar' + (q.o.length === 2 ? '.jl-ikki' : '') + (q.o.some(x => String(x).length > 26) ? '.jl-bir' : '') + telefonOyin(SAHNALAR[s.sc]?.k || s.sc), tug), s.o?.pu === 0 ? null : pu);
       mount(maydon, node);
       if (s.ends) {
         const jami = Math.max(1, s.ends - Date.now());

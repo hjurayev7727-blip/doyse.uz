@@ -1599,3 +1599,47 @@ html.bayram .jl-doska .ds-pod strong {
 @media (prefers-reduced-motion: reduce) {
   .ts-u { transition: none; }
 }
+
+/* ===== 17.12 (Sultan: «telda zoom bo'lsin»): A− / A+ — vaqt chizig'ining ikki yonida; kattalashganda javoblar bitta ustunda ===== */
+.jl-zoom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.jl-zoom > :not(button) {
+  flex: 1;
+}
+.jl-zoom__b {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--yuza);
+  color: inherit;
+  font: 700 17px / 1 var(--f-sarlavha);
+  touch-action: manipulation;
+}
+.jl.jl--oyin .jl-zoom__b {
+  background: rgb(0 0 0 / 45%);
+  color: #fff;
+}
+.jl-zoom__b:disabled {
+  opacity: 0.4;
+}
+.jl .o-savol .o-savol__matn {
+  font-size: calc(clamp(20px, 5.4vw, 26px) * var(--zm, 1));
+}
+.jl .o-savol .o-javoblar .o-jav > span {
+  font-size: calc(clamp(21px, 6vw, 26px) * var(--zm, 1));
+  line-height: 1.2;
+}
+.jl[data-zoom='2'] .o-savol .o-javoblar,
+.jl[data-zoom='3'] .o-savol .o-javoblar {
+  grid-template-columns: minmax(0, 1fr);
+}
+.jl.jl--oyin[data-zoom='2'] .o-savol .o-javoblar .o-jav,
+.jl.jl--oyin[data-zoom='3'] .o-savol .o-javoblar .o-jav {
+  flex-direction: row;
+  min-height: 76px;
+}
