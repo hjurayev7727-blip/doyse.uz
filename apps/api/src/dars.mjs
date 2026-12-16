@@ -199,13 +199,11 @@ function cleanSl(x) {
       .map(y => ({
         a: str(y?.a, 60),
         b: str(y?.b, 120),
-        s: (Array.isArray(y?.s) ? y.s : [])
-          .slice(0, 5)
-          .map(z => ({
-            w: Math.max(2, Math.min(100, Number(z?.w) | 0)),
-            c: ['g', 'h', 'x', 'r'].includes(z?.c) ? z.c : 'g',
-            t: str(z?.t, 60),
-          })),
+        s: (Array.isArray(y?.s) ? y.s : []).slice(0, 5).map(z => ({
+          w: Math.max(2, Math.min(100, Number(z?.w) | 0)),
+          c: ['g', 'h', 'x', 'r'].includes(z?.c) ? z.c : 'g',
+          t: str(z?.t, 60),
+        })),
       }))
       .filter(y => y.a && y.s.length);
     return it.length ? { k, h: str(x.h, 120), it, ...qo } : null;
