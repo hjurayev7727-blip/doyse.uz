@@ -153,7 +153,14 @@ function cleanSl(x) {
     ...(x?.sub ? { sub: str(x.sub, 120) } : {}),
     ...(x?.note ? { note: str(x.note, 400) } : {}),
     ...(['mj', 'mm'].includes(x?.tag) ? { tag: x.tag } : {}),
+    ...(k !== 't' && k !== 'iq' ? img : {}), // 17.12: rasm har qanday slaydda (yon, doira yoki tepada)
+    ...(img.img && ['yon', 'doira', 'tepa'].includes(x?.ri) ? { ri: x.ri } : {}),
   };
+  if (k === 'vz') {
+    // 17.12: «Vaziyat» — qorong'i fon rasmli kazus slaydi (pptx dagi VAZIYAT 1..6)
+    const txt = str(x.txt, 900);
+    return txt || x.h ? { k, h: str(x.h, 160), txt, no: str(x.no, 40), ...qo } : null;
+  }
   if (k === 'tl' || k === 'fl') {
     const A = k === 'tl' ? ['d', 't', 40, 200] : ['a', 'b', 80, 300];
     const it = (Array.isArray(x.it) ? x.it : [])
@@ -165,9 +172,10 @@ function cleanSl(x) {
   if (k === 'kr') {
     const it = (Array.isArray(x.it) ? x.it : [])
       .slice(0, 6)
-      .map(y => ({ a: str(y?.a, 80), b: str(y?.b, 300), ...(y?.u ? { u: str(y.u, 20) } : {}), ...(Number.isInteger(y?.c) && y.c >= 0 && y.c < 6 ? { c: y.c } : {}) }))
+      .map(y => ({ a: str(y?.a, 80), b: str(y?.b, 300), ...(y?.u ? { u: str(y.u, 20) } : {}), ...(Number.isInteger(y?.c) && y.c >= 0 && y.c < 6 ? { c: y.c } : {}), ...(Number.isFinite(+y?.w) && +y.w > 0 ? { w: Math.min(100, +y.w | 0) } : {}) }))
       .filter(y => y.a || y.b);
-    return it.length ? { k, h: str(x.h, 120), it, ...(['son', 'raqam'].includes(x.v) ? { v: x.v } : {}), ...qo } : null;
+    // 17.12: qator — rangli qatorlar; bar — o'suvchi ustunlar; daraxt — ildiz + shoxlar; ikki — ikki ustunli taqqoslash
+    return it.length ? { k, h: str(x.h, 120), it, ...(['son', 'raqam', 'qator', 'bar', 'daraxt', 'ikki'].includes(x.v) ? { v: x.v } : {}), ...(x.r ? { r: str(x.r, 160) } : {}), ...qo } : null;
   }
   if (k === 'zr') {
     const it = (Array.isArray(x.it) ? x.it : [])
