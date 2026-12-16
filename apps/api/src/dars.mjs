@@ -187,6 +187,15 @@ export const minOf = s =>
         : s.n;
 export const cleanTags = L =>
   [...new Set((Array.isArray(L) ? L : []).map(x => str(x, 24)).filter(x => x && !/[<>"'`&]/.test(x)))].slice(0, 6); // guruh yoki sinf nomi — faqat yorliq
+// 16.12 (Studiya konstruktori): darsga umumiy sozlama — savol vaqti, reyting chastotasi, musiqa (o'yinda doskadan almashtirsa bo'ladi)
+function darsO(o) {
+  if (!o || typeof o !== 'object') return {};
+  const r = {};
+  if ([10, 20, 30, 45, 60].includes(Number(o.tm))) r.tm = Number(o.tm);
+  if ([0, 1, 2, 3, 5].includes(Number(o.lb))) r.lb = Number(o.lb);
+  if (typeof o.mus === 'string' && /^(|[a-z]{2,10}|u-[a-z0-9]{12}|y-[\w-]{11})$/.test(o.mus)) r.mus = o.mus;
+  return Object.keys(r).length ? { o: r } : {};
+}
 export function cleanLes(b, old) {
   const qs = (Array.isArray(b?.qs) ? b.qs : []).slice(0, 80).map(savolTekshir).filter(Boolean); // o'z savollari (bo'sh bo'lsa — mavzu banki)
   const set = SET_RE.test(String(b?.set || '')) ? String(b.set) : '';
@@ -198,6 +207,7 @@ export function cleanLes(b, old) {
     tags: cleanTags(b?.tags),
     sg: cleanSg(b?.sg),
     ...(qs.length ? { qs } : {}),
+    ...darsO(b?.o),
     ts: now(),
     c0: old?.c0 || now(),
   };

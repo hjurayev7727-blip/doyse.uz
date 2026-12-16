@@ -6,10 +6,22 @@ import './doska-oyinjavob.css';
 import { h } from '../core/dom.js';
 import { shakl } from '../oyin/shakl.js';
 import { savolTuri } from './doska-turlar.js';
+import { avatar, avatarRang } from './doska-sahna.js';
 
+const RASM = '/rasm/oyin/el/';
 const ICHI = { bal: 'shar', race: 'yolak', plane: 'bulut', fish: 'baliq', yol: 'poyezd' };
+/** 16.12: kirish ekrani uchun bir qatorli qoida (o'yin ichidagi variantlar bilan mos). */
+export const OYIN_QOIDA = {
+  bal: 'To‘g‘ri sharni tanlang — u osmonga uchadi',
+  race: 'To‘g‘ri yo‘lakni tanlang — o‘sha mashina marraga yetadi',
+  plane: 'To‘g‘ri bulutni tanlang — samolyot o‘sha bulutga uchadi',
+  fish: 'To‘g‘ri baliqni tanlang — qarmoq uni tortib oladi',
+  yol: 'To‘g‘ri vagonni tanlang — faqat u tunnelga kiradi',
+};
 /** Variantlari o'yin ichida chiqadigan o'yinlar. */
 export const oyinJavobli = k => k in ICHI;
+/** 16.12 (vau): o'yin kaliti → sahna turi (shar, yolak, bulut, baliq, poyezd). */
+export const oyinIchi = k => ICHI[k] || '';
 
 /** s — xona holati ('q' yoki 'rev'), k — o'yin (mexanika) kaliti. Mos kelmasa null — oddiy javob plitalari qoladi. */
 export function oyinJavob(s, k) {
@@ -25,14 +37,16 @@ export function oyinJavob(s, k) {
   const el = (j, v, ichi) =>
     h(
       'div.oj-el',
-      { class: 'oj-r' + (j % 4) + (rev ? (j === q.c ? ' oj-el--togri' : ' oj-el--xato') : '') + (kes.has(j) ? ' oj-el--kesik' : ''), style: { '--j': String(j) } },
+      { class: 'oj-r' + (j % 4) + (rev ? (j === q.c ? ' oj-el--togri' : ' oj-el--xato') : '') + (kes.has(j) ? ' oj-el--kesik' : '') + (String(v).length > 40 ? ' oj-el--uzun' : ''), style: { '--j': String(j) } },
       ichi,
       h('div.oj-yozuv', shakl(j), h('span', v), rev && s.dist ? h('b.oj-son', String(dist[j] || 0)) : null),
     );
   const T = {
     shar: () => q.o.map((v, j) => el(j, v, [h('i.oj-shar', shakl(j)), h('i.oj-ip')])),
-    yolak: () => [q.o.map((v, j) => el(j, v, h('i.oj-iz', h('i.oj-mashina', shakl(j))))), h('i.oj-marra')],
-    bulut: () => [h('i.oj-samolyot', '✈'), q.o.map((v, j) => el(j, v, h('i.oj-bulut')))],
+    // 16.12 (Sultan kartalari 3-4): Gemini 3D mashinalar, eshikdagi oq doirada variant shakli; trek foni — tribuna va asfalt
+    yolak: () => [q.o.map((v, j) => el(j, v, h('i.oj-iz', h('i.oj-mashina', h('img', { src: RASM + 'mashina-' + (j % 4) + '.webp', alt: '', draggable: false }), shakl(j))))), h('i.oj-marra')],
+    // 16.12 (kartalar 1-2, 14): javob matni bulut ichida, Gemini 3D samolyot; samolyot izi — o'yin ichidagi taymer
+    bulut: () => [h('i.oj-osmon-iz'), h('img.oj-samolyot', { src: RASM + 'samolyot.webp', alt: '', draggable: false }), q.o.map((v, j) => el(j, v, null))],
     poyezd: () => [h('i.oj-tunnel'), h('div.oj-tarkib', h('i.oj-lokomotiv'), q.o.map((v, j) => el(j, v, h('i.oj-vagon', shakl(j)))))],
     baliq: () => [h('i.oj-qarmoq'), q.o.map((v, j) => el(j, v, h('i.oj-baliq', shakl(j))))],
   };
@@ -48,3 +62,76 @@ export function oyinJavob(s, k) {
 
 /** Telefon: variant tugmalari ham o'sha o'yin ko'rinishida (shar, yo'lak, bulut, baliq). */
 export const telefonOyin = k => (oyinJavobli(k) ? '.oj-tel.oj-tel--' + ICHI[k] : '');
+
+/* 16.12 (Sultan: «poygada ishtirokchilarni ham shunaqa qilish — raqobat kuchayadi»):
+   javob ochilgach pastdan ishtirokchilar poygasi chiqadi — har o'yinchi o'z mashinasi (samolyotda — samolyoti) bilan,
+   avvalgi joyidan yangi joyiga haydaydi. Yetakchi marraga savollar ulushicha yaqinlashadi: oxirgi savolda — marrada. */
+const ULOV = { yolak: i => RASM + 'mashina-' + (i % 4) + '.webp', bulut: () => RASM + 'samolyot.webp' };
+// 16.12 (Sultan: «har o'yinda o'z transporti»): rasmi yo'q o'yinlarda transport CSS/emoji bilan chiziladi
+const BELGI_ULOV = { shar: 'shar', baliq: '🐟', poyezd: '🚃', ustun: '🧗', panjara: '⭐', suzish: '🎈' };
+/** Mexanika kaliti → ishtirokchilar poygasi turi (o'yin ichidagi javobli o'yinlar o'z turida, qolganlari sahna joylashuvi bo'yicha). */
+export const ipTuri = (k, l) => ICHI[k] || l || 'oddiy';
+const ulovChiz = (k, n, r, orin) => {
+  if (ULOV[k]) return [h('img', { src: ULOV[k](r), alt: '', draggable: false }), k === 'yolak' ? h('b.ip-raqam', String(orin)) : null];
+  if (BELGI_ULOV[k] === 'shar') return h('i.ip-shar', { style: { '--sh': avatarRang(n) } }, avatar(n));
+  if (BELGI_ULOV[k]) return [h('i.ip-emoji', { 'aria-hidden': 'true' }, BELGI_ULOV[k]), avatar(n, 'ip-av-kichik')];
+  return avatar(n);
+};
+// 16.12 (Sultan: «jonli va memlar bilan»): o'rin almashganda qisqa hazil yozuvlar
+const MEM = {
+  yetakchi: ['👑 {n} — yetakchi!', '👑 Taxt {n}ga o‘tdi!', '👑 {n} birinchi! Qolganlar, ushlang!'],
+  sakradi: ['🚀 {n} +{k} o‘rin!', '🚀 {n} turbo yoqdi!', '😱 {n} hammani quvib o‘tdi!'],
+  tushdi: ['😅 {n}, tormoz bosdingizmi?', '🐢 {n} biroz sekinladi', '😬 {n} ortda qoldi'],
+  zor: ['🔥 {n} +{b} ball!', '⚡ {n} chaqmoqdek!', '💪 {n} kuchli javob!'],
+};
+const tanla = (a, i, x) => a[Math.abs(i) % a.length].replace('{n}', x.n ?? '').replace('{k}', x.k ?? '').replace('{b}', x.b ?? '');
+/** pl — reyting (ball bo'yicha), eski — Map(ism → {v, s, r, o}), k — ipTuri, ulush — o'tgan savollar ulushi (0..1). */
+export function ishtirokchiPoyga(pl, eski, { k, ulush = 1, soni = 6, savol = 0 } = {}) {
+  const top = pl.slice(0, soni);
+  const eng = Math.max(1, ...top.map(x => x.s || 0));
+  const memlar = [];
+  const qator = top.map((x, i) => {
+    const v = Math.min(1, ulush * ((x.s || 0) / eng));
+    // har o'yinchiga doimiy rang (qizil, ko'k, sariq, yashil — kelish tartibida), o'rni almashsa ham mashinasi o'zgarmaydi
+    const a = eski.get(x.n) || { v: 0, s: 0, r: eski.size % 4, o: 0 };
+    const qosh = Math.max(0, (x.s || 0) - (a.s || 0));
+    let mem = null;
+    const tur = a.o && i === 0 && a.o !== 1 ? 'yetakchi' : a.o && a.o - (i + 1) >= 2 ? 'sakradi' : a.o && i + 1 - a.o >= 2 ? 'tushdi' : null;
+    // bir paytda ko'pi bilan 2 ta mem (yetakchi birinchi), ikkinchisi keyinroq chiqadi — ekran to'lib ketmasin
+    if (tur && memlar.length < 2) memlar.push((mem = tanla(MEM[tur], savol + i, { n: x.n, k: a.o - (i + 1) })));
+    const el = h(
+      'div.ip-q',
+      { style: { '--i': String(i), '--av': avatarRang(x.n) } },
+      h('div.ip-ism', h('b.ip-orin', String(i + 1)), avatar(x.n), h('span', x.n)),
+      h(
+        'div.ip-iz',
+        h(
+          'div.ip-ulov',
+          { style: { '--v0': a.v.toFixed(3), '--v': v.toFixed(3) } },
+          ulovChiz(k, x.n, a.r, i + 1),
+          qosh ? h('span.ip-qosh', '+' + qosh.toLocaleString('ru-RU')) : null,
+          mem ? h('span.ip-mem', { style: { '--m': String(memlar.length - 1) } }, mem) : null,
+        ),
+      ),
+      h('strong.ip-ball', (x.s || 0).toLocaleString('ru-RU')),
+    );
+    eski.set(x.n, { v, s: x.s || 0, r: a.r, o: i + 1 });
+    return el;
+  });
+  // hech kim o'rin almashmasa ham eng ko'p ball olgan o'yinchiga bitta maqtov
+  if (!memlar.length && top.length) {
+    let e = null;
+    for (const x of top) {
+      const d = (x.s || 0) - ((eski.get(x.n) || {}).s0 ?? 0);
+      if (d > 0 && (!e || d > e.d)) e = { n: x.n, d };
+    }
+    if (e) qator[top.findIndex(x => x.n === e.n)]?.querySelector('.ip-ulov')?.append(h('span.ip-mem', tanla(MEM.zor, savol, { n: e.n, b: e.d.toLocaleString('ru-RU') })));
+  }
+  for (const x of top) {
+    const a = eski.get(x.n);
+    if (a) a.s0 = x.s || 0;
+  }
+  const qolgan = pl.length - top.length;
+  const sar = { bulut: 'Osmon poygasi', shar: 'Sharlar poygasi', baliq: 'Suv osti poygasi', poyezd: 'Poyezdlar poygasi' }[k] || 'Ishtirokchilar poygasi';
+  return h('section.ip.ip--' + (k || 'oddiy'), { 'aria-label': 'Ishtirokchilar poygasi' }, h('header.ip-sar', h('span', sar), qolgan > 0 ? h('small', '+' + qolgan + ' o‘yinchi') : null), h('div.ip-trek', qator, h('i.ip-marra')));
+}

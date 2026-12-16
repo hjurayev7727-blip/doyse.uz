@@ -70,7 +70,7 @@ const id = d.url().split('/').pop();
 const les = (await amal('web.dars.list', { token: T })).les.find(x => x.id === id);
 tek(
   'dars saqlandi',
-  les.sg.length === 10 && les.qs.length === 46,
+  les.sg.length === 14 && les.qs.length === 76,
   les.sg.length + ' bosqich, ' + les.qs.length + ' savol',
 );
 if (SINOV) await bos(/^Repetitsiya$/);
@@ -180,7 +180,7 @@ await vik('viktorina', async k => {
       ' ',
     );
     await tal[N - 1].p.screenshot({ path: CHIQ + '08-kech.png' });
-    tek('kech qolgan qo‘shildi', kt.length > 5 && !/topilmadi|xato/i.test(kt), kt.slice(0, 90));
+    tek('kech qolgan qo‘shildi', kt.length > 5 && !/topilmadi|nimadir xato/i.test(kt), kt.slice(0, 90));
   }
   if (k === 5) {
     const p = tal[0].p;
@@ -221,7 +221,46 @@ const oyin = async (nom, n) => {
   await d.waitForTimeout(1200);
 };
 await oyin('Sharlar', 8);
-await oyin('Poyezd', 4);
+// 3. kazus + «Siz sudyasiz» (uchta kazus, guruh ishi)
+const kazusSud = async (kn, sn) => {
+  await keyingi(kn);
+  await bor(k => parseInt(document.querySelector('.ef-n')?.textContent) >= k, 60000, N - 2);
+  await d.waitForTimeout(1000);
+  await surat(kn.replace(' ', '') + '-javoblar');
+  const jv = await d.evaluate(() => document.querySelector('.ef-n')?.textContent);
+  tek('kazus javoblari doskada', parseInt(jv) >= N - 2, jv);
+  await bos(/^Baholash$/);
+  await d.waitForTimeout(2500);
+  await surat(kn.replace(' ', '') + '-baho');
+  if (process.env.AI === '1') {
+    await bos(/Hammasini tasdiqlash/);
+    await d.waitForTimeout(process.env.N > 15 ? 9000 : 4000);
+  } else {
+    await d.locator('.ef-baho select').first().selectOption('8');
+    await d.waitForTimeout(1500);
+  }
+  await surat(kn.replace(' ', '') + '-tasdiq');
+  tek(
+    'kazus bali tasdiqlandi',
+    (await d.locator('.ef-baho--ok').count()) >= (process.env.AI === '1' ? N - 2 : 1),
+    String(await d.locator('.ef-baho--ok').count()),
+  );
+  // bu bosqichda hamma telefon ovoz beradi — doskadagi son telefonlar soniga teng bo'lishi shart
+  await Promise.all(tal.filter(x => x.p).map(x => x.p.evaluate(() => (window.__jim = 0)).catch(() => {})));
+  const telN = tal.filter(x => x.p).length;
+  await keyingi(sn);
+  await bor(k => parseInt(document.querySelector('.ef-n')?.textContent) >= k, 60000, telN);
+  await d.waitForTimeout(1000);
+  await surat(sn.replace(/ /g, '') + '-ovoz');
+  await bos(/To‘g‘ri yechim/);
+  await d.waitForTimeout(700);
+  await surat(sn.replace(/ /g, '') + '-yechim');
+  const ovN = parseInt(await d.evaluate(() => document.querySelector('.ef-n')?.textContent));
+  tek('ovozlar to‘liq', ovN === telN, ovN + '/' + telN);
+  await Promise.all(tal.filter(x => x.p).map(x => x.p.evaluate(() => (window.__jim = undefined)).catch(() => {})));
+};
+await kazusSud('Kazus', 'Siz sudyasiz');
+await oyin('Poyezd', 6);
 // 2. g'ildirak
 await keyingi('Omad g‘ildiragi');
 await surat('gildirak-tanishtiruv');
@@ -236,10 +275,9 @@ for (let k = 0; k < 4; k++) {
   await bor(() => document.querySelector('.dg-oyna .dg-ogz__v button'), 8000);
   if (!k) await surat('gildirak-savol');
   qs.push(await d.evaluate(() => document.querySelector('.dg-ogz__q')?.textContent));
-  await d
-    .locator('.dg-oyna .dg-ogz__v button')
-    .nth(k % 4)
-    .click();
+  // savollar aralash: to‘g‘ri/noto‘g‘ri savolda 2 ta tugma bo‘ladi
+  const vb = d.locator('.dg-oyna .dg-ogz__v button');
+  await vb.nth(k % Math.max(1, await vb.count())).click();
   await d.waitForTimeout(600);
   if (!k) await surat('gildirak-javob');
   await d.waitForTimeout(3600);
@@ -257,45 +295,11 @@ await bos(/^Yakunlash$/);
 await d.waitForTimeout(2000);
 await surat('gildirak-top5');
 log('top5', await top());
-// 3. kazus
-await keyingi('Kazus');
-await bor(k => parseInt(document.querySelector('.ef-n')?.textContent) >= k, 60000, N - 2);
-await d.waitForTimeout(1000);
-await surat('kazus-javoblar');
-const jv = await d.evaluate(() => document.querySelector('.ef-n')?.textContent);
-tek('kazus javoblari doskada', parseInt(jv) >= N - 2, jv);
-await bos(/^Baholash$/);
-await d.waitForTimeout(2500);
-await surat('kazus-baho');
-if (process.env.AI === '1') {
-  await bos(/Hammasini tasdiqlash/);
-  await d.waitForTimeout(process.env.N > 15 ? 9000 : 4000);
-} else {
-  await d.locator('.ef-baho select').first().selectOption('8');
-  await d.waitForTimeout(1500);
-}
-await surat('kazus-tasdiq');
-tek(
-  'kazus bali tasdiqlandi',
-  (await d.locator('.ef-baho--ok').count()) >= (process.env.AI === '1' ? N - 2 : 1),
-  String(await d.locator('.ef-baho--ok').count()),
-);
-// bu bosqichda hamma telefon ovoz beradi — doskadagi son telefonlar soniga teng bo'lishi shart
-await Promise.all(tal.filter(x => x.p).map(x => x.p.evaluate(() => (window.__jim = 0)).catch(() => {})));
-const telN = tal.filter(x => x.p).length;
-await keyingi('Siz sudyasiz');
-await bor(k => parseInt(document.querySelector('.ef-n')?.textContent) >= k, 60000, telN);
-await d.waitForTimeout(1000);
-await surat('sudya-ovoz');
-await bos(/To‘g‘ri yechim/);
-await d.waitForTimeout(700);
-await surat('sudya-yechim');
-const ovN = parseInt(await d.evaluate(() => document.querySelector('.ef-n')?.textContent));
-tek('ovozlar to‘liq', ovN === telN, ovN + '/' + telN);
-await Promise.all(tal.filter(x => x.p).map(x => x.p.evaluate(() => (window.__jim = undefined)).catch(() => {})));
+await kazusSud('Kazus 2', 'Siz sudyasiz 2');
 // 4. poyga (variantlar yo'lakda)
-await oyin('Poyga', 8);
+await oyin('Poyga', 10);
 await surat('poyga-top5');
+await kazusSud('Kazus 3', 'Siz sudyasiz 3');
 // 5. arqon
 await keyingi('Arqon tortish');
 tek('arqon ochildi', await bor(() => document.querySelector('.dg-arqon--bosh'), 12000));

@@ -40,7 +40,48 @@ async function admin(S, token) {
   return siteAdmin(S, s.tg, u) ? { s } : { err: 'noadmin' };
 }
 
+// 16.12 (Sultan kartalari 15, 17: «har ustoz o'z mp3» + YouTube havola): har foydalanuvchining o'z ro'yxati
+//  kv 'mus_u_<tg>': [{ k?: 'ab12….mp3', y?: 'YouTube id', n, t }] — OZ_MAX tagacha (eskisi R2 dan ham o'chadi)
+export const OZ_MAX = 12;
+const YT =
+  /^(?:https?:\/\/)?(?:www\.|m\.|music\.)?(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/|live\/)|youtu\.be\/)([\w-]{11})/;
+export const ytId = u =>
+  /^[\w-]{11}$/.test(String(u || '').trim())
+    ? String(u).trim()
+    : (String(u || '')
+        .trim()
+        .match(YT) || [])[1] || '';
+const ozKalit = tg => 'mus_u_' + tg;
+async function ozRoyxat(S, tg) {
+  const L = (await S.get(ozKalit(tg))) || [];
+  return L.map(x => (x.y ? { y: x.y, n: x.n } : { k: x.k, n: x.n }));
+}
+async function ozSaqla(S, env, tg, L) {
+  for (const eski of L.splice(0, Math.max(0, L.length - OZ_MAX))) if (eski.k) await env?.VID?.delete('mus/' + eski.k);
+  await S.set(ozKalit(tg), L);
+}
+
 export const PUBLIC_MUSIQA = {
+  // 16.12: o'z musiqasi — ro'yxat, YouTube qo'shish, o'chirish (faqat o'ziniki)
+  async 'web.musiqa.oz'(S, b) {
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    const L = (await S.get(ozKalit(s.tg))) || [];
+    if (b.yt != null) {
+      const y = ytId(b.yt);
+      if (!y) return { err: 'link' };
+      if (!(await rl(S, 'musy:' + s.tg, 60, 3600))) return { err: 'slow' };
+      if (!L.some(x => x.y === y)) L.push({ y, n: nomTozala(b.n) || 'YouTube qo‘shiq', t: now() });
+      await ozSaqla(S, S.env, s.tg, L);
+    } else if (b.del) {
+      const qol = L.filter(x => x.k !== b.del && x.y !== b.del);
+      if (qol.length === L.length) return { err: 'nf' };
+      const ket = L.find(x => x.k === b.del);
+      if (ket) await S.env?.VID?.delete('mus/' + ket.k);
+      await S.set(ozKalit(s.tg), qol);
+    }
+    return { ok: 1, l: await ozRoyxat(S, s.tg) };
+  },
   async 'web.musiqa'(S, b) {
     if (!b.del) return musiqaOqi(S);
     const a = await admin(S, b.token);
@@ -62,7 +103,10 @@ const json = (o, st = 200) =>
 
 export async function musUp(req, env, S) {
   if (!env.VID) return json({ err: 'off' });
-  const a = await admin(S, req.headers.get('x-token') || '');
+  // 16.12: admin umumiy ro'yxatga (x-umumiy: 1), qolgan har kim — o'z ro'yxatiga
+  const tok = req.headers.get('x-token') || '';
+  const umumiy = req.headers.get('x-umumiy') === '1';
+  const a = umumiy ? await admin(S, tok) : await who(S, tok).then(s => (s ? { s } : { err: 'auth' }));
   if (a.err) return json(a);
   const size = Number(req.headers.get('content-length')) || 0;
   if (!size || size > MUS_HAJM) return json({ err: 'size' });
@@ -77,6 +121,11 @@ export async function musUp(req, env, S) {
   } catch {}
   const k = rnd(12, 'abcdefghijkmnpqrstuvwxyz23456789') + '.' + tur;
   await env.VID.put('mus/' + k, u8, { httpMetadata: { contentType: CT[tur] } });
+  if (!umumiy) {
+    const O = [...((await S.get(ozKalit(a.s.tg))) || []), { k, n: n || 'Qo‘shiq', t: now() }];
+    await ozSaqla(S, env, a.s.tg, O);
+    return json({ ok: 1, k, oz: 1, l: await ozRoyxat(S, a.s.tg) });
+  }
   const L = [...((await S.get('musiqa')) || []), { k, n: n || 'Qo‘shiq', t: now() }];
   for (const eski of L.splice(0, Math.max(0, L.length - MUS_MAX))) await env.VID.delete('mus/' + eski.k);
   await S.set('musiqa', L);

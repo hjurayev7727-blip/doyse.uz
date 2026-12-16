@@ -159,7 +159,7 @@ export default async function jonliYangi() {
         }
         holat.textContent = 'Yuklanmoqda: ' + f.name;
         const nomi = f.name.replace(/\.[^.]+$/, '').slice(0, 80);
-        const r = await fetch('/api/mus/up', { method: 'POST', headers: { 'x-token': S.token || '', 'x-nom': encodeURIComponent(nomi) }, body: f, credentials: 'same-origin' })
+        const r = await fetch('/api/mus/up', { method: 'POST', headers: { 'x-token': S.token || '', 'x-nom': encodeURIComponent(nomi), 'x-umumiy': '1' }, body: f, credentials: 'same-origin' })
           .then(x => x.json())
           .catch(() => ({ err: 'net' }));
         if (r.err) {
@@ -221,7 +221,9 @@ export default async function jonliYangi() {
           st.mk && h('label.jy-maydon', h('span', st.mk === 'q' ? 'Savollar' : st.mk === 't' ? 'Daqiqa' : 'Ball'), h('input.kiritma', { type: 'number', value: st.mv, min: 1, oninput: e => (st.mv = Number(e.target.value)) })),
           tanla('To‘liq reyting', 'lb', [
             [1, 'Har savoldan keyin'],
+            [2, 'Har 2 savolda'],
             [3, 'Har 3 savolda'],
+            [5, 'Har 5 savolda'],
             [0, 'Faqat oxirida'],
           ]),
         ),

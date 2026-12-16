@@ -39,7 +39,7 @@ export function sozlama(o = {}, tmStd = 20) {
     tz: o.tz === 0 || o.tz === '0' ? 0 : 1, // tezlik bonusi
     sr: o.sr ? 1 : 0, // seriya bonusi
     ...(mk ? { mk, mv } : {}), // o'yin maqsadi: savol soni / daqiqa / ball
-    lb: [0, 1, 3].includes(+o.lb) ? +o.lb : 1, // to'liq reyting: har savol / har 3 / faqat oxiri
+    lb: [0, 1, 2, 3, 5].includes(+o.lb) ? +o.lb : 1, // to'liq reyting: har savol / har 2, 3, 5 savolda / faqat oxiri (16.12: creator tanlaydi)
     ism: o.ism === 'laqab' ? 'laqab' : 'haq',
     late: o.late === 0 || o.late === '0' ? 0 : 1, // kech qo'shilish
     tel: o.tel === 0 || o.tel === '0' ? 0 : 1, // telefonda savol matni
@@ -51,7 +51,7 @@ export function sozlama(o = {}, tmStd = 20) {
     hodisa: o.hodisa === 0 || o.hodisa === '0' ? 0 : 1, // B20: tasodifiy hodisa kartalari
     tel0: o.tel0 ? 1 : 0, // B21: faqat doska (telefonsiz)
     tema: kalit(o.tema) || 'doyse',
-    mus: o.mus === '' ? '' : kalit(o.mus) || 'kutish', // 16.12: '' — «Musiqasiz» tanlovi
+    mus: o.mus === '' ? '' : (/^y-[\w-]{11}$/.test(String(o.mus)) ? String(o.mus) : kalit(o.mus)) || 'kutish', // 16.12: '' — «Musiqasiz» tanlovi
   };
 }
 // O'yin paytida o'zgartirsa bo'ladigan sozlamalar (N9): rejim va jamoalar emas

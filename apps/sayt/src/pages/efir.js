@@ -152,6 +152,8 @@ function doska(l, EF) {
   };
 
   const s = () => l.sg[EF.i];
+  // 16.12 (Studiya konstruktori): darsning umumiy sozlamasi (reyting chastotasi, musiqa) har o'yin xonasiga o'tadi
+  const darsSoz = () => ({ ...(l.o?.lb != null ? { lb: l.o.lb } : {}), ...(l.o?.mus != null ? { mus: l.o.mus } : {}) });
 
   function go(i) {
     EF.ichki = '';
@@ -233,10 +235,10 @@ function doska(l, EF) {
       return chiz();
     }
     if (x.t === 'doska') {
-      const c = await xona({ ...manba, title: x.name, tan: 1, dgs: { g: x.g, sn: x.n }, o: { rj: 'dg', tema: bayrammi() ? 'yangiyil' : 'doyse', tm: x.tm || tezlik(), jam: EF.jamoa || 2, hodisa: 0 } });
+      const c = await xona({ ...manba, title: x.name, tan: 1, dgs: { g: x.g, sn: x.n }, o: { rj: 'dg', tema: bayrammi() ? 'yangiyil' : 'doyse', tm: x.tm || l.o?.tm || tezlik(), jam: EF.jamoa || 2, hodisa: 0, ...darsSoz() } });
       return c && doskagaOt(c);
     }
-    const c = await xona({ ...manba, title: x.name, tan: 1, sc: x.k || 'quiz', o: { tema: bayrammi() ? 'yangiyil' : 'doyse', tm: x.tm || tezlik(), jam: EF.jamoa || 0, mk: 'q', mv: x.t === 'sem' ? 10 : x.n } });
+    const c = await xona({ ...manba, title: x.name, tan: 1, sc: x.k || 'quiz', o: { tema: bayrammi() ? 'yangiyil' : 'doyse', tm: x.tm || l.o?.tm || tezlik(), jam: EF.jamoa || 0, mk: 'q', mv: x.t === 'sem' ? 10 : x.n, ...darsSoz() } });
     if (c) doskagaOt(c);
   }
   async function pult() {
@@ -284,7 +286,8 @@ function doska(l, EF) {
       const x = s();
       return katta(
         x.name,
-        x.t === 'zanjir' ? TAVSIF[x.k] || oyinNomi(x.k) : 'Har kim o‘z telefonida javob beradi',
+        // 16.12 (Sultan, 7-karta): o'yin nomi tagida takror tagsarlavha yo'q
+        x.t === 'zanjir' ? '' : 'Har kim o‘z telefonida javob beradi',
         h('p.ef-meta', x.n + ' savol · ' + daqiqa(x) + ' daqiqa'),
         x.t === 'zanjir' ? h('img.ef-rasm', { src: '/rasm/oyin/' + x.k + '.webp', alt: '', width: 320, height: 180, onerror: e => e.target.remove() }) : null,
         EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { ikonka: 'strelka', onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tezlikTanla(x), tugma('Xonani ochish', { ikonka: 'oyinlar', onclick: xonaOch })),
@@ -519,7 +522,8 @@ function doska(l, EF) {
       oxirgi ? null : tugma('Yakunlash', { tur: 'oq', kichik: true, onclick: () => yakunla(false) }),
     );
     mount(rels, l.sg.map((y, i) => h('button.ef-rel' + (i === EF.i ? '.ef-rel--faol' : i < EF.i ? '.ef-rel--otdi' : ''), { type: 'button', 'aria-current': i === EF.i ? 'step' : null, onclick: () => go(i) }, h('span', String(i + 1)), h('b', y.name))));
-    ildiz.classList.toggle('ef--oyin', !!EF.ichki); // o'yin paytida ortiqcha sarlavha va pastki qator yashiriladi
+    ildiz.classList.toggle('ef--oyin', !!EF.ichki);
+    ildiz.classList.remove('ef--rel-ochiq'); // o'yin paytida ortiqcha sarlavha va pastki qator yashiriladi
     if (!EF.ichki) mount(asosiy, (KORINISH[x.t] || (() => katta(x.name, '')))());
     mount(oyoq, tugma('Oldingi', { tur: 'oq', onclick: () => go(EF.i - 1), disabled: EF.i === 0 }), h('span.ef-bo'), oxirgi ? (x.t === 'uy' ? null : tugma('Darsni yakunlash', { ikonka: 'tasdiq', onclick: () => yakunla(true) })) : tugma('Keyingi bo‘lim', { ikonka: 'strelka', onclick: keyingiBosqich }));
   }
@@ -574,7 +578,9 @@ function doska(l, EF) {
       if (n % 2 === 1) pultOqi();
     }, 1000),
   );
-  mount(ildiz, h('header.ef-sarlavha', sarl), xabar, h('div.ef-tana', rels, asosiy), oyoq);
+  // 16.12 (vau, 5-karta): o'yin paytida chapdagi bosqichlar yashirin — pastki burchakdagi tugma bilan ochiladi
+  const relTugma = h('button.ef-rel-tugma', { type: 'button', 'aria-label': 'Bosqichlar', title: 'Bosqichlar', onclick: () => ildiz.classList.toggle('ef--rel-ochiq') }, ikon('menyu', { o: 20 }), h('span', 'Bosqichlar'));
+  mount(ildiz, h('header.ef-sarlavha', sarl), xabar, h('div.ef-tana', rels, asosiy), oyoq, relTugma);
   chiz();
   if (KORIK() && !EF.codes.length) setTimeout(() => (XONALI.includes(s().t) ? xonaOch() : s().t === 'yoqlama' || pult()), 300); // ko'rik: telefon ulanishi uchun xona o'zi ochiladi
   else setTimeout(tekshir, 300);

@@ -477,3 +477,80 @@ a.st-tanla__k:hover { border-color: var(--sariq); text-decoration: none; }
   flex-wrap: wrap;
   gap: var(--s2);
 }
+
+/* ---------- 16.12: Yaratish konstruktori (Sultan 22 karta) ---------- */
+.kon-manba { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
+.kon-manba__b {
+  display: grid; justify-items: start; align-content: start; gap: 4px; padding: 16px 18px; text-align: left; cursor: pointer;
+  border: 2px solid var(--chiziq, #e3e7ee); border-radius: 18px; background: var(--yuza, #fff); color: inherit; font: inherit;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+}
+.kon-manba__b:hover { transform: translateY(-2px); }
+.kon-manba__b[aria-checked='true'] { border-color: #ffc800; box-shadow: 0 0 0 4px rgb(255 200 0 / 25%); }
+.kon-manba__b strong { font-size: 17px; }
+.kon-manba__b small { color: var(--matn-2, #5b6577); }
+.kon-manba__ik { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: #fff4cc; color: #0f172a; margin-bottom: 4px; }
+.kon-manba__b[aria-checked='true'] .kon-manba__ik { background: #ffc800; }
+.kon-ai { display: grid; gap: 10px; margin-top: 12px; }
+.kon-ai[hidden],
+.g-qadam[hidden] { display: none; }
+.g-qadam legend .kon-jami { margin-left: 10px; font-weight: 500; color: var(--matn-2, #5b6577); font-size: 14px; }
+
+.kon-tanlangan { list-style: none; margin: 10px 0 16px; padding: 10px; display: grid; gap: 8px; border: 2px dashed var(--chiziq, #d5dbe5); border-radius: 18px; min-height: 64px; }
+.kon-bosh { color: var(--matn-2, #5b6577); padding: 10px; text-align: center; }
+.kon-t {
+  display: grid; grid-template-columns: 30px 64px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 8px 10px;
+  border-radius: 14px; background: var(--yuza, #fff); box-shadow: 0 2px 8px -4px rgb(15 23 42 / 25%); cursor: grab;
+}
+.kon-t--sur { opacity: 0.5; }
+.kon-t img { width: 64px; height: 36px; object-fit: cover; border-radius: 8px; }
+.kon-t__n { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #0f172a; color: #fff; font-size: 14px; }
+.kon-t__nom { font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+.kon-t__amal { display: flex; gap: 4px; }
+.kon-t__amal button { width: 34px; height: 34px; border: 0; border-radius: 10px; background: var(--yuza-2, #f1f3f7); color: inherit; font-size: 16px; cursor: pointer; }
+.kon-t__amal button:disabled { opacity: 0.35; cursor: default; }
+.kon-t__amal button:last-child:hover { background: #ffe3e6; color: #d6283a; }
+
+.kon-katalog { display: grid; gap: 18px; }
+.kon-guruh h4 { margin: 0 0 8px; font-size: 16px; display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; }
+.kon-guruh h4 small { font-weight: 400; color: var(--matn-2, #5b6577); }
+.kon-tor { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.kon-k {
+  position: relative; display: grid; gap: 2px; padding: 0 0 10px; text-align: left; cursor: pointer; overflow: hidden;
+  border: 2px solid transparent; border-radius: 16px; background: var(--yuza, #fff); color: inherit; font: inherit;
+  box-shadow: 0 2px 10px -6px rgb(15 23 42 / 35%); transition: transform 0.15s, border-color 0.15s;
+}
+.kon-k:hover { transform: translateY(-2px); }
+.kon-k img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 6px; }
+.kon-k strong, .kon-k small { padding: 0 10px; }
+.kon-k small { color: var(--matn-2, #5b6577); font-size: 12.5px; line-height: 1.3; }
+.kon-k .belgi { position: absolute; top: 8px; left: 8px; }
+.kon-k__son {
+  position: absolute; top: 8px; right: 8px; display: grid; place-items: center; min-width: 30px; height: 30px; padding: 0 6px;
+  border-radius: 15px; background: rgb(255 255 255 / 92%); color: #0f172a; font-weight: 700;
+}
+.kon-k--on { border-color: #ffc800; }
+.kon-k--on .kon-k__son { background: #ffc800; }
+
+.kon-sozlama { margin: 18px 0 8px; border: 1px solid var(--chiziq, #e3e7ee); border-radius: 18px; padding: 4px 16px; }
+.kon-sozlama summary { cursor: pointer; padding: 10px 0; font-weight: 700; display: flex; align-items: center; gap: 6px; }
+.kon-sozlama summary small { font-weight: 400; color: var(--matn-2, #5b6577); margin-left: 6px; }
+.kon-soz { display: grid; gap: 6px; padding: 10px 0; border-top: 1px solid var(--chiziq, #eef1f5); }
+.kon-soz > span { font-weight: 600; }
+.kon-soz .g-dur { flex-wrap: wrap; }
+.kon-mus { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.kon-mus select { max-width: 320px; }
+.kon-musiqam { padding: 10px 0; }
+
+@media (max-width: 720px) {
+  .kon-manba { grid-template-columns: 1fr; }
+  .kon-manba__b { grid-template-columns: 46px minmax(0, 1fr); grid-template-rows: auto auto; column-gap: 12px; }
+  .kon-manba__ik { grid-row: span 2; margin: 0; }
+  .kon-tor { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kon-t { grid-template-columns: 26px 48px minmax(0, 1fr); }
+  .kon-t img { width: 48px; height: 27px; }
+  .kon-t__amal { grid-column: 1 / -1; justify-content: flex-end; }
+  /* karta 21: telefonda tugma pastda yopishib turadi */
+  .kon-pastki { position: sticky; bottom: calc(64px + env(safe-area-inset-bottom)); z-index: 5; padding: 10px 0; background: linear-gradient(transparent, var(--fon, #fff) 30%); }
+  .kon-pastki .g-tugma { width: 100%; }
+}

@@ -90,7 +90,11 @@ async function yangi(q) {
         sgAI = a.sg;
         nom = a.title;
       }
-      l = await darsYasash({ set, tpl: q.get('tpl') || 'toliq', oyinlar: (q.get('oyin') || '').split(','), qs: q.get('oz') === '1' ? ozOl() : null, sgAI, nom });
+      // 16.12: konstruktor (kon=1) — tanlangan o'yinlar tartibi, darsga umumiy sozlama (vaqt, reyting, musiqa)
+      const o = {};
+      for (const k of ['tm', 'lb']) if (q.get(k) != null && q.get(k) !== '') o[k] = Number(q.get(k));
+      if (q.get('mus') != null) o.mus = q.get('mus');
+      l = await darsYasash({ set, tpl: q.get('tpl') || 'toliq', oyinlar: (q.get('oyin') || '').split(',').filter(Boolean), qs: q.get('oz') === '1' ? ozOl() : null, sgAI, nom, kon: q.get('kon') === '1', o, uy: q.get('uy') !== '0' });
       if (l.err) return qayt("Dars yig'ilmadi", xm(l.err));
     }
     const F = await fanlar().catch(() => ({ fans: [] }));
