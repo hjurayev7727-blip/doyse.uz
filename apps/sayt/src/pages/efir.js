@@ -13,7 +13,8 @@ import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, tugma, xato, xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { bayrammi } from '../core/bayram.js';
-import { sahnaRangi } from './doska-sahna.js';
+import { sahnaRangi, SAHNALAR } from './doska-sahna.js';
+import { OYIN_QOIDA } from './doska-oyinjavob.js';
 import { TURLAR, OYINLAR, oyinNomi, daqiqa, nomYangila } from '../core/darsQurish.js';
 
 const QA = ['zanjir', 'sorov', 'doska'];
@@ -279,26 +280,37 @@ function doska(l, EF) {
   /* ---- bosqich ko'rinishlari ---- */
   // S1: dars PIN i bitta — bosqichlar orasida ham ko'rinib turadi
   const kodQuti = (c = EF.code || EF.codes.at(-1)) => (c ? h('div.ef-kod', h('span', 'Telefonda: ', h('strong', location.host + '/kod')), h('b', c.slice(0, 3) + ' ' + c.slice(3))) : tugma('Telefonlarni ulash', { tur: 'oq', kichik: true, ikonka: 'qr', onclick: pult }));
-  const tezlikTanla = x => savolli(x) && !x.tm && h('label.ef-jamoa', h('span', 'Tezlik'), h('select.kiritma.kiritma--kichik', { 'aria-label': 'Savol vaqti', onchange: e => localStorage.setItem(TEZ_K, e.target.value) }, TEZLIK.map(([t, n]) => h('option', { value: t, selected: t === tezlik() }, n))));
+  // 16.12 (Sultan, 2-karta): tezlik faqat Sozlamalar menyusida — ekranda tanlov yo'q
+  const tezlikTanla = () => h('label.ef-jamoa', h('span', 'Tezlik'), h('select.kiritma.kiritma--kichik', { 'aria-label': 'Savol vaqti', onchange: e => localStorage.setItem(TEZ_K, e.target.value) }, TEZLIK.map(([t, n]) => h('option', { value: t, selected: t === tezlik() }, n))));
   const katta = (nom, izoh, ...q) => h('section.ef-katta', h('h1', nom), izoh ? h('p.ef-izoh', izoh) : null, ...q);
 
   const KORINISH = {
     zanjir: () => {
       const x = s();
+      // 16.12 (Sultan, 1-3 kartalar): oq karta + doskadagi tanishtiruv o'rniga bitta ekran — muqova butun ekranda, nom, shart, Boshlash; bosilsa shu yerda 3-2-1
+      if (x.t === 'zanjir' && !EF.code)
+        return h(
+          'section.ef-tan',
+          h('div.ef-tan__muqova', h('img', { src: '/rasm/oyin/' + x.k + '.webp', alt: '', onerror: e => e.target.remove() }), h('button.ef-tan__bosh', { type: 'button', onclick: e => ((e.currentTarget.disabled = true), xonaOch()) }, ikon('oyinlar', { o: 34 }), h('span', 'Boshlash'))),
+          h('small', 'Keyingi o‘yin'),
+          h('h1', x.name),
+          h('p', OYIN_QOIDA[x.k] || SAHNALAR[x.k]?.izoh || OYINLAR.find(o => o[0] === x.k)?.[2] || 'Tez va to‘g‘ri javob — ko‘proq ball'),
+          h('p.ef-tan__meta', x.n + ' savol · ' + daqiqa(x) + ' daqiqa'),
+        );
       return katta(
         x.name,
         // 16.12 (Sultan, 7-karta): o'yin nomi tagida takror tagsarlavha yo'q
         x.t === 'zanjir' ? '' : 'Har kim o‘z telefonida javob beradi',
         h('p.ef-meta', x.n + ' savol · ' + daqiqa(x) + ' daqiqa'),
         x.t === 'zanjir' ? h('img.ef-rasm', { src: '/rasm/oyin/' + x.k + '.webp', alt: '', width: 320, height: 180, onerror: e => e.target.remove() }) : null,
-        EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { ikonka: 'strelka', onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tezlikTanla(x), tugma('Xonani ochish', { ikonka: 'oyinlar', onclick: xonaOch })),
+        EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { ikonka: 'strelka', onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tugma('Xonani ochish', { ikonka: 'oyinlar', onclick: xonaOch })),
       );
     },
     nazorat: () =>
       EF.naz?.i === EF.i
         ? h('section.ef-katta', h('h1', s().name), EF.naz.el, h('div.ef-amal', kodQuti(), tugma(oxirgiBosqich() ? 'Darsni yakunlash' : 'Keyingi bo‘lim', { ikonka: 'strelka', onclick: keyingiBosqich })))
         : katta(s().name, s().n + ' savol · har kim o‘z telefonida · baho jurnalga', h('div.ef-amal', kodQuti(), tugma('Nazoratni boshlash', { ikonka: 'vazifa', onclick: xonaOch }))),
-    sem: () => katta('Klassik seminar', 'Viktorina · javoblar doskada · 100 ball', EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tezlikTanla(s()), tugma('Seminarni ochish', { ikonka: 'oyinlar', onclick: xonaOch }))),
+    sem: () => katta('Klassik seminar', 'Viktorina · javoblar doskada · 100 ball', EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tugma('Seminarni ochish', { ikonka: 'oyinlar', onclick: xonaOch }))),
     kazus: () => {
       const joy = h('div.ef-matn', h('p.kichik', 'Yuklanmoqda…'));
       bir('kz', () => getJ('/data/kazus.json')).then(KZ => {
@@ -524,6 +536,7 @@ function doska(l, EF) {
           'div.ef-menyu__ichi',
           tugma('Telefon pult', { tur: 'oq', kichik: true, ikonka: 'qr', onclick: pultQr }),
           tugma('To‘liq ekran', { tur: 'oq', kichik: true, ikonka: 'oyna', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : ildiz.requestFullscreen?.()) }),
+          savolli(x) && !x.tm ? tezlikTanla() : null,
           // S15 (12.12): jamoa rejimi — ustoz tanlasa (keyingi o'yin xonasidan)
           h('label.ef-jamoa', h('span', 'Jamoa'), h('select.kiritma.kiritma--kichik', { 'aria-label': 'Jamoa rejimi', onchange: e => (EF.jamoa = Number(e.target.value)) }, [0, 2, 3, 4].map(n => h('option', { value: n, selected: (EF.jamoa || 0) === n }, n ? n + ' jamoa' : 'Yo‘q')))),
           oxirgi ? null : tugma('Darsni yakunlash', { tur: 'oq', kichik: true, ikonka: 'tasdiq', onclick: () => yakunla(false) }),
