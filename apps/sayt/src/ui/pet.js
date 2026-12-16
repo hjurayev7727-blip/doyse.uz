@@ -32,6 +32,8 @@ function chiz(kay) {
   ichi.replaceChildren(maskot({ kay, libos: holat.libos, o: holat.o, gapir: false, cls: 'pet__maskot' }));
 }
 
+const TOSIQ = '.chat-qalam';
+
 function joylash() {
   const o = holat.o;
   const kH = Math.round((o * 210) / 220);
@@ -43,8 +45,13 @@ function joylash() {
   // yashirin: yarmi ekran chetidan tashqarida
   const chap = holat.x + o / 2 < innerWidth / 2;
   const x = holat.yashirin ? (chap ? -o * 0.55 : innerWidth - o * 0.45) : chegara(holat.x, 4, innerWidth - o - 4);
-  const y = chegara(holat.y, 60, innerHeight - kH - 8);
+  let y = chegara(holat.y, 60, innerHeight - kH - 8);
   holat.y = y;
+  // 17.12: suzuvchi tugmalarni (chat qalami va h.k.) yopmaydi — ustiga ko'tariladi (saqlanmaydi)
+  if (!holat.yashirin) for (const t of document.querySelectorAll(TOSIQ)) {
+    const r = t.getBoundingClientRect();
+    if (r.width && x < r.right && x + o > r.left && y < r.bottom && y + kH > r.top) y = Math.max(60, r.top - kH - 6);
+  }
   el.style.transform = `translate(${x}px, ${y}px)`;
   el.classList.toggle('pet--yashirin', holat.yashirin);
   el.classList.toggle('pet--chap', chap);
@@ -378,6 +385,7 @@ function boshqaruv() {
 function korinish() {
   if (!el) return;
   el.hidden = !holat.ochiq || YASHIR.test(location.pathname) || !!document.querySelector('.imt-natija');
+  if (!el.hidden && !el.matches('.pet--suril, .pet--uchmoqda, .pet--otirgan') && document.querySelector(TOSIQ)) joylash();
 }
 
 /** Sozlamalar uchun: petni yoqish/o'chirish */

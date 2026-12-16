@@ -541,17 +541,11 @@
 .ut-b small { font-size: 12.5px; font-weight: 600; color: rgb(26 21 5 / 62%); }
 .ut-b__ik { position: absolute; top: 12px; left: 14px; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; background: rgb(255 255 255 / 70%); font-size: 17px; }
 .ut-b--olov, .ut-b--kun { grid-column: span 3; }
-.ut-b--olov { background: linear-gradient(150deg, #ffe3d1, #fff1e8); }
-.ut-b--olov strong { color: #e8590c; }
+.ut-b--olov { background: linear-gradient(150deg, #fde4e7, #fff3f4); }
+.ut-b--olov strong { color: #d6283a; }
+.ut-b--kun { background: linear-gradient(150deg, #fff0b8, #fff9e0); }
+.ut-b--kun strong { color: #1a1505; }
 .ut-b__ik--yonik { animation: olov-lip 1.1s ease-in-out infinite; transform-origin: 50% 100%; }
-.ut-b--kun { background: linear-gradient(150deg, #dcebff, #f0f6ff); }
-.ut-b--kun strong { color: #1d5fd1; }
-.ut-b--kichik { grid-column: span 2; min-height: 96px; padding: 12px; }
-.ut-b--kichik strong { font-size: 22px; }
-.ut-b--kichik .ut-b__ik { width: 28px; height: 28px; top: 10px; left: 12px; }
-.ut-b--yashil { background: linear-gradient(150deg, #d9f5e5, #effbf4); }
-.ut-b--binafsha { background: linear-gradient(150deg, #ebe2ff, #f6f1ff); }
-.ut-b--sariq { background: linear-gradient(150deg, #fff0b8, #fff9e0); }
 @keyframes olov-lip { 0%, 100% { transform: scale(1) rotate(-3deg) } 50% { transform: scale(1.15) rotate(3deg) } }
 
 /* 17.12 (Sultan karta): 3D karusel + parallaks */
@@ -561,3 +555,19 @@
 .ut-oyinlar--3d .ut-oyin__rasm img { width: 130%; max-width: none; height: 100%; aspect-ratio: auto; border-radius: 0; box-shadow: none; transform: translateX(calc(-11.5% + var(--d, 0) * -9%)); }
 .ut-oyinlar--3d .ut-oyin > span:last-child { text-align: center; font-size: 15px; }
 .ut-oyinlar--3d .ut-oyin--hammasi { aspect-ratio: 4 / 5; }
+
+/* 17.12 03:23 (Sultan karta): asosiy fishkalar — 3 ta plita, brend ranglarida */
+.ut-fishka { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.ut-fishka__k { position: relative; display: grid; align-content: end; gap: 2px; min-height: 118px; padding: 12px; border-radius: 22px; background: #fff; color: #1a1505; text-decoration: none !important; box-shadow: 0 0 0 1px rgb(26 21 5 / 8%), 0 6px 16px rgb(26 21 5 / 6%); transition: transform 0.15s; }
+.ut-fishka__k:active { transform: scale(0.96); }
+.ut-fishka__k strong { font: 800 15px/1.15 var(--f-sarlavha); }
+.ut-fishka__k small { font-size: 11.5px; line-height: 1.25; color: rgb(26 21 5 / 60%); }
+.ut-fishka__ik { position: absolute; top: 12px; left: 12px; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 13px; }
+.ut-fishka--sariq .ut-fishka__ik { background: #ffc800; color: #1a1505; }
+.ut-fishka--qizil .ut-fishka__ik { background: #fde4e7; color: #d6283a; }
+.ut-fishka--krem .ut-fishka__ik { background: #fff5d6; color: #8a6400; }
+
+/* tadbir: marafon + poyga bitta kartada */
+.ut-marafon { padding: 12px 14px 12px 12px; }
+.ut-marafon__asos { flex: 1; display: flex; align-items: center; gap: 12px; min-width: 0; color: inherit; text-decoration: none !important; }
+.ut-marafon .ut-poyga__ok { flex: none; padding: 8px 12px; border-radius: 12px; background: #fff; text-decoration: none !important; box-shadow: 0 0 0 1px rgb(230 180 0 / 35%); }

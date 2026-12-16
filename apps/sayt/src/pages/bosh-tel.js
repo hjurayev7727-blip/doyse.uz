@@ -24,9 +24,11 @@ const OYIN = [
   ['Sharlar', 'bal'],
   ['Ur-ur', 'mole'],
 ];
-const YOLLAR = [
-  { nom: 'Milliy sertifikat', izoh: 'Kunlik reja va sinov imtihoni', url: '/sertifikat', rasm: '/rasm/muqova/b-aplus.webp' },
-  { nom: 'Yuridik fakultet', izoh: '29 fan, 1–4 kurs', url: '/fanlar', rasm: '/rasm/muqova/b-fanlar.webp' },
+// 17.12 03:23 (Sultan karta): «Yo'lingizni tanlang» o'rniga asosiy fishkalar (Sertifikat/Fanlar pastki tabda bor)
+const FISHKA = [
+  { nom: 'AI ustoz', izoh: 'Savol ber — darhol javob', url: '/chat/ai', ik: 'ai', r: 'sariq' },
+  { nom: 'Duel', izoh: 'Do‘stingni chaqir', url: '/duel', ik: 'olov', r: 'qizil' },
+  { nom: 'Darsga kirish', izoh: 'Ustoz kodi bilan', url: '/kod', ik: 'qr', r: 'krem' },
 ];
 
 /** Yangi telefon Bosh sahifasi. kirgan=false — mehmon uchun sotuv sahifasi. */
@@ -37,10 +39,9 @@ export function boshTel({ kirgan, st, ish, kun, shop, ichki }) {
     // 17.12 (Sultan karta): bento — turli o'lchamli, och pastel bloklar
     kirgan ? bento(ish, kun) : null,
     ichki?.takror,
-    yollar(),
+    fishkalar(),
     oyinlar(),
-    bayrammi() ? marafon(kirgan) : null,
-    kirgan && shop?.season && !shop.season.staff ? poyga(shop.season) : null,
+    tadbir(kirgan, kirgan && shop?.season && !shop.season.staff ? shop.season : null),
     !kirgan ? qandayIshlaydi() : null,
     ichki?.dostlar,
     ichki?.kanal,
@@ -90,41 +91,20 @@ function asosiyKarta(ish) {
   );
 }
 
-/* ---------- 2–3. bento panjara: vazifa (keng), seriya + imtihon (yarim), 3 ta ko'rsatkich ---------- */
+/* ---------- 2–3. bento panjara: vazifa (keng), seriya + imtihon (yarim), (to'g'ri javob va reyting Profilda — Sultan karta 03:23) ---------- */
 function bento(ish, kun) {
-  const P = [
-    ['To‘g‘ri javob', S.aniq == null ? '—' : S.aniq + '%', '/kabinet/natijalar', 'tasdiq', 'yashil'],
-    ['Reyting', S.orin ? S.orin + '-o‘rin' : '—', '/kabinet/natijalar', 'kubok', 'binafsha'],
-    ['Coin', son(S.tanga || 0), '/coin', 'tanga', 'sariq'],
-  ];
   return h(
     'section.ut-bento',
     { 'aria-label': 'Bugun' },
     asosiyKarta(ish),
     h('a.ut-b.ut-b--olov', { href: '/kabinet/natijalar' }, h('span.ut-b__ik', { class: S.seriya > 0 ? 'ut-b__ik--yonik' : '' }, '🔥'), h('strong', son(S.seriya || 0)), h('small', 'kunlik seriya')),
     kun != null && h('a.ut-b.ut-b--kun', { href: '/sertifikat' }, h('span.ut-b__ik', ikon('kalendar', { o: 18 })), h('strong', son(kun)), h('small', 'kun imtihongacha')),
-    ...P.map(([nom, q, url, ik, r]) => h('a.ut-b.ut-b--kichik', { href: url, class: 'ut-b--' + r }, h('span.ut-b__ik', ikon(ik, { o: 16 })), h('strong', q), h('small', nom))),
   );
 }
 
-/* ---------- 3. ko'rsatkichlar: 3 ta ixcham plitka ---------- */
-function korsatkich() {
-  const P = [
-    ['To‘g‘ri javob', S.aniq == null ? '—' : S.aniq + '%', '/kabinet/natijalar', 'tasdiq', 'yashil'],
-    ['Reyting', S.orin ? S.orin + '-o‘rin' : '—', '/kabinet/natijalar', 'kubok', 'binafsha'],
-    ['Coin', son(S.tanga || 0), '/coin', 'tanga', 'sariq'],
-  ];
-  return h('nav.ut-kor', { 'aria-label': 'Mening natijalarim' }, ...P.map(([nom, q, url, ik, r]) => h('a.ut-kor__k', { href: url, class: 'ut-r--' + r }, h('span.ut-kor__ik', ikon(ik, { o: 18 })), h('strong', q), h('small', nom))));
-}
-
-/* ---------- 4. ikki yo'l (35A): yonma-yon kvadrat ---------- */
-function yollar() {
-  return h(
-    'section.ut-sek',
-    { 'aria-labelledby': 'ut-yol' },
-    h('h2.ut-sek__nom#ut-yol', 'Yo‘lingizni tanlang'),
-    h('div.ut-yollar', ...YOLLAR.map(y => h('a.ut-yol', { href: y.url }, h('img', { src: y.rasm, alt: '', width: 320, height: 180, loading: 'eager' }), h('span.ut-yol__m', h('strong', y.nom), h('small', y.izoh))))),
-  );
+/* ---------- 4. asosiy fishkalar: 3 ta plita ---------- */
+function fishkalar() {
+  return h('nav.ut-fishka', { 'aria-label': 'Asosiy imkoniyatlar' }, ...FISHKA.map(f => h('a.ut-fishka__k', { href: f.url, class: 'ut-fishka--' + f.r }, h('span.ut-fishka__ik', ikon(f.ik, { o: 22 })), h('strong', f.nom), h('small', f.izoh))));
 }
 
 /* ---------- 5. o'yinlar (36A): yon tomonga suriladigan rasmlar ---------- */
@@ -170,26 +150,23 @@ function karusel3d(ul) {
   return ul;
 }
 
-/* ---------- 6. bayram marafoni: och, qizil-oltin, sanoq ---------- */
-function marafon(kirgan) {
-  const ms = yangiYilgacha();
+/* ---------- 6. tadbir (Sultan karta 03:23): marafon + mavsum poygasi BITTA kartada ---------- */
+function tadbir(kirgan, sez) {
+  const bayram = bayrammi();
+  if (!bayram && !sez) return null;
+  const ms = bayram ? yangiYilgacha() : 0;
   const kunq = ms ? Math.ceil(ms / 864e5) : 0;
+  const nom = bayram ? (kunq ? 'Yangi yil marafoni' : 'Yangi yil muborak!') : sez.name;
+  const iz = sez?.place ? `Siz ${sez.place}-o‘rinda · ${son(sez.mine)} coin` : bayram ? 'Har kuni 10 savol — coin va sovg‘a' : 'Coin toping va sovg‘a yutib oling';
   return h(
-    'a.ut-marafon',
-    { href: kirgan ? '/bayram' : '/kirish' },
-    h('span.ut-marafon__kun', h('b', son(kunq)), h('small', 'kun')),
-    h('span.ut-marafon__m', h('strong', kunq ? 'Yangi yil marafoni' : 'Yangi yil muborak!'), h('small', 'Har kuni 10 savol — coin va bayram nishoni')),
-    ikon('ong', { o: 20 }),
-  );
-}
-
-function poyga(s) {
-  return h(
-    'a.ut-poyga',
-    { href: '/coin/sovgalar' },
-    h('span.ut-poyga__ik', ikon('kubok', { o: 20 })),
-    h('span.ut-poyga__m', h('strong', s.name), h('small', s.place ? `Siz ${s.place}-o‘rinda · ${son(s.mine)} coin` : 'Coin toping va sovg‘a yutib oling')),
-    h('span.ut-poyga__ok', 'Sovg‘alar'),
+    'div.ut-marafon',
+    h(
+      'a.ut-marafon__asos',
+      { href: kirgan ? (bayram ? '/bayram' : '/coin/sovgalar') : '/kirish' },
+      bayram ? h('span.ut-marafon__kun', h('b', son(kunq)), h('small', 'kun')) : h('span.ut-poyga__ik', ikon('kubok', { o: 20 })),
+      h('span.ut-marafon__m', h('strong', nom), h('small', iz)),
+    ),
+    kirgan && h('a.ut-poyga__ok', { href: '/coin/sovgalar' }, 'Sovg‘alar'),
   );
 }
 
