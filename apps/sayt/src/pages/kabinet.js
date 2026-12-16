@@ -191,7 +191,7 @@ const QISM = {
   // Sozlamalar (G14, J5, G13): bitta sahifa
   async sozlamalar() {
     const tema = localStorage.getItem('dy_tema') || 'avto';
-    const nf = S.stok ? await api('y9.ntf', { stok: S.stok }) : { err: 1 };
+    const [nf, mq] = await Promise.all([S.stok ? api('y9.ntf', { stok: S.stok }) : { err: 1 }, import('./musiqam.js')]);
     const kalit = (nom, izoh, yoq, ozgar) => {
       const i = h('input', { type: 'checkbox', role: 'switch', checked: yoq || null, onchange: () => ozgar(i.checked, i) });
       return h('label.qator.kalit', h('span.qator__matn', h('span.qator__nom', nom), izoh && h('span.qator__meta', h('span', izoh))), i);
@@ -212,6 +212,8 @@ const QISM = {
         }, { nom: 'Mavzu' }),
       ),
       blok('Yozuv', { id: 's-yoz', izoh: 'Butun sayt matni tanlangan yozuvda ko‘rinadi' }, h('div', { 'data-lotin': '' }, chiplar([{ id: 'lotin', nom: 'Lotin' }, { id: 'kiril', nom: 'Кирилл' }], yozuv(), v => yozuvQoy(v), { nom: 'Yozuv' }))),
+      // 16.12 (Sultan kartasi 18): o'z musiqam — Sozlamalar ichida (mp3 yuklash + YouTube havola)
+      kirganmi() ? blok('Musiqam', { id: 's-mus', izoh: 'Doskadagi o‘yinlarda chalinadi: mp3 yuklang yoki YouTube havolasini qo‘ying' }, mq.musiqam()) : null,
       blok(
         'Bildirishnomalar',
         { id: 's-bil' },

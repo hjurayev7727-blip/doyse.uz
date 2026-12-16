@@ -940,7 +940,7 @@ export async function doskaSahifa(kod, o = {}) {
     jon = {};
     if (s.ph !== oldPh) chal(s.ph === 'q' || s.ph === 'play' ? 'savol' : s.ph === 'rev' || s.ph === 'gap' ? 'ochish' : s.ph === 'end' ? 'baraban' : '');
     const kuy = s.o ? s.o.mus || '' : 'oyin'; // N17: yaratuvchi tanlagan kuy
-    musiqa(s.ph === 'lobby' || s.ph === 'q' || s.ph === 'play' || s.ph === 'tx' || s.ph === 'dg' ? (s.ph === 'lobby' && kuy && kuy !== 'yangiyil' && !kuy.startsWith('u-') ? 'kutish' : kuy) : '');
+    musiqa(s.ph === 'lobby' || s.ph === 'q' || s.ph === 'play' || s.ph === 'tx' || s.ph === 'dg' ? (s.ph === 'lobby' && kuy && kuy !== 'yangiyil' && !kuy.startsWith('u-') && !kuy.startsWith('y-') ? 'kutish' : kuy) : '');
     let tana;
     if (s.ph === 'tan') {
       // 15.12: yangi o'yin oldidan 5 soniya — nomi va qoidasi
@@ -1019,7 +1019,7 @@ export async function doskaSahifa(kod, o = {}) {
       jon.javob = h('span', (s.ph === 'q' ? javobN + ' / ' + pl.length : String(javobN)));
       // N12: to'liq reyting chastotasi
       const lb = s.o?.lb ?? 1;
-      const panelKor = s.ph === 'rev' && pl.length > 0 && (lb === 1 || (lb === 3 && (s.i + 1) % 3 === 0));
+      const panelKor = s.ph === 'rev' && pl.length > 0 && (lb === 1 || (lb > 1 && ((s.i + 1) % lb === 0 || s.i + 1 === s.n)));
       if (!dgm) {
         // 16.12 (vau, kartalar 1-3, 6-7, 10): butun ekran — o'yin sahnasi; ustida katta oq savol kartasi (chapda taymer, o'ngda javoblar soni).
         // Javob ochilganda: katta «To'g'ri javob» banneri, konfetti, izoh; so'ng pastdan ishtirokchilar poygasi chiqadi.

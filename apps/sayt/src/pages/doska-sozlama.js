@@ -118,7 +118,7 @@ export function sozlamaPanel(kod, s, { yopildi, ozgardi }) {
       almash('pu', 'Kuchaytirgichlar'),
       almash('tel', 'Telefonda savol matni'),
       h('h3', ikon('kubok', { o: 18 }), 'To‘liq reyting'),
-      h('div.dz-chiplar', chip('lb', 1, 'Har savol'), chip('lb', 3, 'Har 3 ta'), chip('lb', 0, 'Oxirida')),
+      h('div.dz-chiplar', chip('lb', 1, 'Har savol'), chip('lb', 2, 'Har 2 ta'), chip('lb', 3, 'Har 3 ta'), chip('lb', 5, 'Har 5 ta'), chip('lb', 0, 'Oxirida')),
       h('h3', ikon('oyna', { o: 18 }), 'Tema'),
       h(
         'div.dz-temalar',

@@ -146,8 +146,28 @@ function kazusMatni(items) {
   return (q[0] || '').slice(0, 1500);
 }
 
+/* 16.12 (Studiya konstruktori, kartalar 3-6): ustoz tanlagan tartibda bosqichlar — savolli o'yin (k), doska o'yini (dg:<k>), kazus, so'rov.
+   Savollar savolli o'yinlarga teng bo'linadi (har biriga kamida 3, ko'pi bilan 30). */
+export const KON_QOSHIMCHA = [
+  ['kazus', 'Kazus muhokamasi', 'dalil', 'Holat, savol, ochiq javob'],
+  ['sorov', 'So‘rov', 'quiz', 'Fikr so‘rash, to‘g‘ri javobsiz'],
+];
+export function konstruktorBosqich(K, jami = 30) {
+  const savolli = K.filter(k => OYINLAR.some(o => o[0] === k) || k.startsWith('dg:'));
+  const n = Math.max(3, Math.min(30, Math.floor(jami / Math.max(1, savolli.length))));
+  return K.map(k => {
+    if (k.startsWith('dg:')) {
+      const d = DOSKA_NOM.find(([g]) => g === k.slice(3));
+      return d ? sg('doska', d[1], n, { g: d[0] }) : null;
+    }
+    if (k === 'kazus') return sg('kazus', 'Kazus muhokamasi', 12);
+    if (k === 'sorov') return sg('sorov', 'So‘rov', 3);
+    return OYINLAR.some(o => o[0] === k) ? sg('zanjir', oyinNomi(k), n, { k }) : null;
+  }).filter(Boolean);
+}
+
 /** Mavzu (set = fan-t) + qolip → saqlashga tayyor dars obyekti. */
-export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, nom }) {
+export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, nom, kon, o, uy }) {
   if (tpl === 'ozod') {
     // savollari ichida — tayyor seminar; 16.12 (Sultan): test savollari aralash tartibda (og'zakilar oxirida qoladi)
     const d = structuredClone((await import('../data/seminar-ozod.js')).default);
@@ -166,15 +186,23 @@ export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, n
   const K = oyinlar.filter(k => OYINLAR.some(o => o[0] === k));
   const asos = (QOLIPLAR[tpl] || QOLIPLAR.toliq)();
   // AI yashirin o'yinni taklif qilsa — o'rniga viktorina
-  const L = sgAI?.length ? sgAI.map(s => (s.t === 'zanjir' && !KORINADI.includes(s.k) ? { ...s, k: 'quiz', name: oyinNomi('quiz') } : { ...s })) : K.length ? oyinQoy(asos, K) : asos;
   const [q, v] = await Promise.all([
     quiz ? apiGet('oyin', { id: quiz.id }, { ttl: 3600_000 }).catch(() => ({})) : {},
-    L.some(s => s.t === 'video') ? apiGet('video', {}, { ttl: 3600_000 }).catch(() => ({})) : {},
+    !kon && !sgAI?.length && asos.some(s => s.t === 'video') ? apiGet('video', {}, { ttl: 3600_000 }).catch(() => ({})) : {},
   ]);
+  // konstruktor: faqat ustoz tanlagan bosqichlar (+ uyga vazifa), savollar soni — mavzu banki yoki o'z savollari
+  const jami = qs?.length || (q.items || []).length || 30;
+  const L = kon
+    ? [...konstruktorBosqich(oyinlar, jami), ...(uy ? [sg('uy', 'Uyga vazifa', 10)] : [])]
+    : sgAI?.length
+      ? sgAI.map(s => (s.t === 'zanjir' && !KORINADI.includes(s.k) ? { ...s, k: 'quiz', name: oyinNomi('quiz') } : { ...s }))
+      : K.length
+        ? oyinQoy(asos, K)
+        : asos;
   const matn = kazusMatni(q.items);
   const yt = v?.v?.[set]?.yt;
   const sg2 = L.map(s => (s.t === 'kazus' ? (matn ? { ...s, txt: matn } : null) : s.t === 'video' ? (yt ? { ...s, yt } : null) : s.t === 'notes' && !(q.items || []).length ? null : s)).filter(Boolean);
-  return { nm: String(nom || G[0].title || 'Dars').slice(0, 80), set, fanN: '', tags: [], sg: sg2, ...(qs?.length ? { qs } : {}) };
+  return { nm: String(nom || G[0].title || 'Dars').slice(0, 80), set, fanN: '', tags: [], sg: sg2, ...(qs?.length ? { qs } : {}), ...(o && Object.keys(o).length ? { o } : {}) };
 }
 
 /** G23 (12.12): eski bosqich nomlari yangi nomlarda ko'rinadi (saqlangan darslar ham). */

@@ -1,0 +1,14 @@
+/* 16.12: Musiqam — o'z mp3 va YouTube qo'shiqlari */
+.mq { display: grid; gap: 12px; }
+.mq-amal { display: flex; gap: 8px; flex-wrap: wrap; }
+.mq-yt { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto; gap: 8px; }
+@media (max-width: 640px) { .mq-yt { grid-template-columns: 1fr; } }
+.mq-holat { min-height: 1.2em; color: var(--matn-2, #5b6577); }
+.mq-royxat { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.mq-qator { display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 12px; background: var(--yuza-2, #f3f5f9); }
+.mq-belgi { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: #ffc800; color: #0f172a; font-weight: 700; }
+.mq-nom { display: grid; min-width: 0; overflow-wrap: anywhere; font-weight: 600; }
+.mq-nom small { font-weight: 400; color: var(--matn-2, #5b6577); }
+.mq-ochir { border: 0; background: transparent; color: inherit; width: 36px; height: 36px; border-radius: 50%; cursor: pointer; }
+.mq-ochir:hover { background: rgb(214 40 58 / 12%); color: #d6283a; }
+.mq-bosh { color: var(--matn-2, #5b6577); padding: 6px 0; }

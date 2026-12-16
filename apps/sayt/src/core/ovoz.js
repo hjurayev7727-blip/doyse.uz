@@ -70,14 +70,22 @@ let kuyNom = '';
 const QOSHIQ = {}; // 'u-ab12…' → 'ab12….mp3'
 let audio = null;
 let audioT = null;
+const YTQ = {}; // 16.12: 'y-<YouTube id>' → id (ustozning o'z ro'yxatidan)
 export async function qoshiqlarYukla(majburiy) {
   try {
-    const { apiGet } = await import('./api.js');
-    const r = await apiGet('musiqa', {}, { ttl: majburiy ? 0 : 300_000 });
-    for (const k of Object.keys(KUYLAR)) if (k.startsWith('u-')) delete KUYLAR[k];
+    const { apiGet, api } = await import('./api.js');
+    const { S } = await import('./sessiya.js');
+    const [r, o] = await Promise.all([apiGet('musiqa', {}, { ttl: majburiy ? 0 : 300_000 }), S.token ? api('web.musiqa.oz', { token: S.token }).catch(() => ({})) : {}]);
+    for (const k of Object.keys(KUYLAR)) if (k.startsWith('u-') || k.startsWith('y-')) delete KUYLAR[k];
     const eski = { ...KUYLAR };
     for (const k of Object.keys(KUYLAR)) delete KUYLAR[k];
-    for (const x of r.l || []) {
+    // 16.12 (karta 15): avval ustozning o'z qo'shiqlari, keyin umumiy ro'yxat
+    for (const x of [...(o.l || []), ...(r.l || [])]) {
+      if (x.y) {
+        YTQ['y-' + x.y] = x.y;
+        KUYLAR['y-' + x.y] = '▶ ' + x.n;
+        continue;
+      }
       const id = 'u-' + x.k.split('.')[0];
       QOSHIQ[id] = x.k;
       KUYLAR[id] = '♪ ' + x.n;
@@ -87,6 +95,37 @@ export async function qoshiqlarYukla(majburiy) {
   } catch {
     return [];
   }
+}
+/* 16.12 (karta 17): YouTube havola — ko'rinmas pleer (youtube-nocookie), aylanib chaladi; ovoz o'chsa yoki sahifa yashirinsa to'xtaydi */
+let yt = null;
+let ytT = null;
+function ytTuxtat() {
+  clearInterval(ytT);
+  ytT = null;
+  yt?.remove();
+  yt = null;
+}
+function ytChal(id) {
+  const och = () => {
+    if (yt) return;
+    yt = document.createElement('iframe');
+    yt.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&loop=1&playlist=' + id + '&controls=0&rel=0';
+    yt.allow = 'autoplay';
+    yt.title = 'Musiqa';
+    yt.setAttribute('aria-hidden', 'true');
+    yt.tabIndex = -1;
+    yt.style.cssText = 'position:fixed;width:2px;height:2px;left:-9px;bottom:0;opacity:0;pointer-events:none;border:0';
+    document.body.append(yt);
+  };
+  const moslash = () => {
+    const jim = !ovozYoqmi() || document.hidden || !(SOZ.bal > 0);
+    if (jim) {
+      yt?.remove();
+      yt = null;
+    } else och();
+  };
+  moslash();
+  ytT = setInterval(moslash, 1000);
 }
 function audioTuxtat() {
   clearInterval(audioT);
@@ -99,7 +138,9 @@ export function musiqa(nom) {
   clearInterval(kuyT);
   kuyT = null;
   audioTuxtat();
+  ytTuxtat();
   kuyNom = nom;
+  if (nom && YTQ[nom]) return ytChal(YTQ[nom]);
   if (nom && QOSHIQ[nom]) {
     audio = new Audio('/api/mus/' + QOSHIQ[nom]);
     audio.loop = true;

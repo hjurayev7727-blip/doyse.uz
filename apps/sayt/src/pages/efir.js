@@ -152,6 +152,8 @@ function doska(l, EF) {
   };
 
   const s = () => l.sg[EF.i];
+  // 16.12 (Studiya konstruktori): darsning umumiy sozlamasi (reyting chastotasi, musiqa) har o'yin xonasiga o'tadi
+  const darsSoz = () => ({ ...(l.o?.lb != null ? { lb: l.o.lb } : {}), ...(l.o?.mus != null ? { mus: l.o.mus } : {}) });
 
   function go(i) {
     EF.ichki = '';
@@ -233,10 +235,10 @@ function doska(l, EF) {
       return chiz();
     }
     if (x.t === 'doska') {
-      const c = await xona({ ...manba, title: x.name, tan: 1, dgs: { g: x.g, sn: x.n }, o: { rj: 'dg', tema: bayrammi() ? 'yangiyil' : 'doyse', tm: x.tm || tezlik(), jam: EF.jamoa || 2, hodisa: 0 } });
+      const c = await xona({ ...manba, title: x.name, tan: 1, dgs: { g: x.g, sn: x.n }, o: { rj: 'dg', tema: bayrammi() ? 'yangiyil' : 'doyse', tm: x.tm || l.o?.tm || tezlik(), jam: EF.jamoa || 2, hodisa: 0, ...darsSoz() } });
       return c && doskagaOt(c);
     }
-    const c = await xona({ ...manba, title: x.name, tan: 1, sc: x.k || 'quiz', o: { tema: bayrammi() ? 'yangiyil' : 'doyse', tm: x.tm || tezlik(), jam: EF.jamoa || 0, mk: 'q', mv: x.t === 'sem' ? 10 : x.n } });
+    const c = await xona({ ...manba, title: x.name, tan: 1, sc: x.k || 'quiz', o: { tema: bayrammi() ? 'yangiyil' : 'doyse', tm: x.tm || l.o?.tm || tezlik(), jam: EF.jamoa || 0, mk: 'q', mv: x.t === 'sem' ? 10 : x.n, ...darsSoz() } });
     if (c) doskagaOt(c);
   }
   async function pult() {
