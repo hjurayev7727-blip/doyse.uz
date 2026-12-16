@@ -68,77 +68,79 @@
   box-shadow: 0 0 0 8px rgba(43, 138, 62, 0.85), 0 10px 26px rgba(0, 0, 0, 0.25);
 }
 
-/* ---------- Sharlar: osmon, har variant — ipli shar ---------- */
+/* ---------- Sharlar (16.12, 8 karta): osmon foni, Gemini 3D sharlar, javob shar ichidagi oq doirada ---------- */
 .oj--shar {
-  background: linear-gradient(#bfe3ff, #e8f6ff 70%, #c8f0c0 70%, #a9e19f);
+  background: #8fd0ff url('/rasm/oyin/el/fon-osmon.webp') center bottom / cover no-repeat;
 }
-.oj--shar::before,
-.oj--shar::after {
-  content: '';
-  position: absolute;
-  z-index: -1;
-  width: 160px;
-  height: 46px;
-  border-radius: 40px;
-  background: #fff;
-  opacity: 0.85;
-  top: 14%;
-  left: 8%;
-  box-shadow: 60px -18px 0 -6px #fff;
-}
-.oj--shar::after {
-  top: 30%;
-  left: 64%;
+.oj--shar .oj-el {
+  justify-content: center;
 }
 .oj-shar {
   position: relative;
-  display: grid;
-  place-items: center;
-  width: clamp(70px, 7vw, 110px);
-  aspect-ratio: 0.85;
-  border-radius: 50% 50% 46% 46%;
-  background: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, 0.7), transparent 30%), var(--r);
-  color: rgba(255, 255, 255, 0.92);
-  box-shadow: inset -8px -10px 0 rgba(0, 0, 0, 0.12);
-  animation: oj-tebran 2.4s ease-in-out infinite;
-  animation-delay: calc(var(--j) * -0.6s);
+  height: clamp(240px, 48vh, 470px);
+  max-width: 100%;
+  aspect-ratio: 240 / 378;
+  animation: oj-tebran 2.8s ease-in-out infinite;
+  animation-delay: calc(var(--j) * -0.7s);
+  filter: drop-shadow(0 14px 14px rgb(20 60 120 / 25%));
 }
-.oj-shar::after {
-  content: '';
+.oj-shar img {
   position: absolute;
-  bottom: -7px;
-  border: 7px solid transparent;
-  border-bottom-color: var(--r);
-  transform: rotate(180deg);
+  inset: 0;
+  width: 100%;
+  height: 100%;
 }
-.oj-shar .o-shakl {
-  width: 40%;
-  height: 40%;
+/* oq doira: shar markazida (rasmning 37% balandligi), matn uzun bo'lsa doira cho'ziladi */
+.oj--shar .oj-yozuv {
+  position: absolute;
+  left: 50%;
+  top: 37%;
+  translate: -50% -50%;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  width: max-content;
+  min-width: 66%;
+  max-width: 106%;
+  aspect-ratio: 1;
+  padding: 10px 12px;
+  border-radius: 999px;
+  background: #fff;
+  color: #14213d;
+  text-align: center;
+  font-size: clamp(14px, 1.25vw, 21px);
+  box-shadow: inset 0 -3px 0 rgb(0 0 0 / 6%);
 }
-.oj-ip {
-  width: 2px;
-  height: clamp(30px, 6vh, 70px);
-  background: #555;
+.oj--shar .oj-el--uzun .oj-yozuv {
+  aspect-ratio: auto;
+  border-radius: 28px;
+  font-size: clamp(12px, 0.95vw, 16px);
+}
+.oj--shar .oj-yozuv .o-shakl {
+  width: 20px;
+  height: 20px;
+  color: var(--r);
 }
 @keyframes oj-tebran {
   50% { transform: translateY(-10px) rotate(2deg); }
 }
-.oj--ochiq .oj-el--xato .oj-shar {
+/* javob: xato shar yoriladi (rasm), yozuvi xira qoladi; to'g'ri shar sal yuqoriga ko'tariladi */
+.oj--ochiq .oj-el--xato .oj-shar img {
   animation: oj-yorildi 0.45s ease-out forwards;
 }
-.oj--ochiq .oj-el--xato .oj-ip {
-  opacity: 0.3;
+.oj--ochiq .oj-el--xato .oj-shar {
+  animation: none;
+  filter: none;
 }
-.oj--ochiq .oj-el--togri .oj-shar,
-.oj--ochiq .oj-el--togri .oj-ip {
-  animation: oj-uch 1.6s ease-in forwards;
+.oj--ochiq .oj-el--togri .oj-shar {
+  animation: oj-uch 1.6s ease-out forwards;
 }
 @keyframes oj-yorildi {
-  60% { transform: scale(1.35); opacity: 0.8; }
+  60% { transform: scale(1.3); opacity: 0.8; }
   to { transform: scale(0.1); opacity: 0; }
 }
 @keyframes oj-uch {
-  to { transform: translateY(-34vh); }
+  to { transform: translateY(-1.5vh) scale(1.05); }
 }
 
 /* ---------- Poyga (16.12, kartalar 3-4): tribuna + asfalt foni, Gemini 3D mashinalar ---------- */
@@ -378,37 +380,60 @@
   40% { transform: scale(1.08); }
 }
 
-/* ---------- Baliq ovi: suv, 4 baliq, qarmoq to'g'risini tortadi ---------- */
+/* ---------- Baliq ovi (16.12, 8 karta): suv osti foni, Gemini 3D baliqlar, javob baliq yonidagi oq doirada; qarmoq to'g'risini tortadi ---------- */
 .oj--baliq {
-  background: linear-gradient(#a5d8ff 0 18%, #1971c2 18%, #0b4a8b);
+  background: #2bb3c0 url('/rasm/oyin/el/fon-suv.webp') center / cover no-repeat;
 }
 .oj--baliq .oj-el {
   justify-content: center;
-  gap: 12px;
+}
+/* baliqlar bir chiziqda turmasin — juft-toq pog'ona */
+.oj--baliq .oj-el:nth-of-type(even) {
+  translate: 0 8%;
 }
 .oj-baliq {
   position: relative;
-  display: grid;
-  place-items: center;
-  width: clamp(80px, 8vw, 120px);
-  height: clamp(44px, 4.4vw, 64px);
-  border-radius: 60% 40% 40% 60% / 50%;
-  background: var(--r);
-  color: #fff;
-  animation: oj-suz 3s ease-in-out infinite;
-  animation-delay: calc(var(--j) * -0.7s);
+  width: min(100%, clamp(200px, 22vw, 420px));
+  aspect-ratio: 360 / 241;
+  animation: oj-suz 3.2s ease-in-out infinite;
+  animation-delay: calc(var(--j) * -0.8s);
+  filter: drop-shadow(0 12px 12px rgb(0 40 70 / 30%));
 }
-.oj-baliq::after {
-  content: '';
+.oj-baliq img {
   position: absolute;
-  right: -22px;
-  border: 16px solid transparent;
-  border-left: 22px solid var(--r);
-  border-right: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
 }
-.oj-baliq .o-shakl {
-  width: 34%;
-  height: 50%;
+.oj--baliq .oj-yozuv {
+  position: absolute;
+  left: 52%;
+  top: 51%;
+  translate: -50% -50%;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  width: max-content;
+  min-width: 35%;
+  max-width: 74%;
+  aspect-ratio: 1;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #fff;
+  color: #14213d;
+  text-align: center;
+  font-size: clamp(13px, 1.15vw, 20px);
+  box-shadow: inset 0 -3px 0 rgb(0 0 0 / 6%);
+}
+.oj--baliq .oj-el--uzun .oj-yozuv {
+  aspect-ratio: auto;
+  border-radius: 24px;
+  font-size: clamp(12px, 0.9vw, 16px);
+}
+.oj--baliq .oj-yozuv .o-shakl {
+  width: 18px;
+  height: 18px;
+  color: var(--r);
 }
 @keyframes oj-suz {
   50% { transform: translateX(10px) translateY(-6px); }
@@ -422,7 +447,7 @@
   background: #222;
 }
 .oj--ochiq .oj-qarmoq {
-  height: 38%;
+  height: 30%;
   transition: height 0.8s;
 }
 .oj--ochiq .oj-el--togri .oj-baliq {
@@ -432,15 +457,19 @@
   animation: oj-qochdi 1s ease-in forwards;
 }
 @keyframes oj-tortildi {
-  to { transform: translateY(-9vh) rotate(-20deg); }
+  to { transform: translateY(-7vh) rotate(-6deg); }
 }
+/* xato baliq ketib qolmaydi (ovozlar soni ko'rinsin) — sal chetga suzib, xiralashadi */
 @keyframes oj-qochdi {
-  to { transform: translateX(-30vw); opacity: 0; }
+  to { transform: translateX(-14px) scale(0.92); opacity: 0.5; }
 }
 
 /* ---------- Telefon: variant tugmalari o'yin ko'rinishida ---------- */
-.oj-tel--shar .o-jav {
-  border-radius: 999px 999px 40px 40px;
+/* 16.12 (3-karta: «telda o'qishga qulay»): sharlar, baliq, poyezdda telefon tugmasi oddiy katta yumaloq — matn to'liq o'qiladi */
+.oj-tel--shar .o-jav,
+.oj-tel--baliq .o-jav,
+.oj-tel--poyezd .o-jav {
+  border-radius: 18px;
 }
 .oj-tel--yolak .o-jav {
   border-radius: 10px;
@@ -451,9 +480,6 @@
   border-radius: 40px;
   box-shadow: inset 0 -5px 0 rgba(0, 0, 0, 0.18), 0 0 0 4px #fff;
 }
-.oj-tel--baliq .o-jav {
-  border-radius: 60% 30% 30% 60% / 50%;
-}
 @media (prefers-reduced-motion: reduce) {
   .oj *,
   .oj::before {
@@ -461,84 +487,140 @@
   }
 }
 
-/* ---------- Poyezd: 4 vagon, vaqt bilan sekin yuradi, to'g'ri vagon tunnelga kiradi ---------- */
+/* ---------- Poyezd (16.12, 8 karta): temir yo'l foni (Gemini), lokomotiv + 4 vagon; javob — vagondagi yuk taxtasi.
+   Vaqt bilan sekin yuradi; to'g'ri vagon qoladi, xatolari ajraladi. Tunnel — fon rasmining o'zi, niqob bilan poyezd ustiga chiqadi. ---------- */
 .oj--poyezd {
   display: block;
-  background: linear-gradient(#cfe8ff 0 62%, #8d6e4f 62% 64%, #b5c99a 64%);
+  container-type: inline-size;
+  background: #9fd4f5 url('/rasm/oyin/el/fon-temir.webp') right bottom / cover no-repeat;
 }
 .oj-tarkib {
   position: absolute;
-  left: 0;
-  bottom: 30%;
+  left: 1cqw;
+  /* relslar fon rasmining pastdan 14% ida (rasm kenglik bo'yicha yoki balandlik bo'yicha cho'zilishidan qat'i nazar) */
+  bottom: max(7.6cqw, 14%);
   display: flex;
   align-items: flex-end;
-  gap: 8px;
-  width: 82%;
+  gap: 0.6cqw;
   animation: oj-poyezd var(--jami) linear var(--otgan) forwards;
 }
 @keyframes oj-poyezd {
-  to { transform: translateX(12%); }
+  to { transform: translateX(7cqw); }
 }
 .oj-lokomotiv {
   flex: none;
-  width: 70px;
-  height: 70px;
-  border-radius: 14px 30px 8px 8px;
-  background: #1c2b3a;
-  box-shadow: inset 0 -8px 0 rgba(0, 0, 0, 0.3);
+  height: 9.4cqw;
+  width: auto;
   order: 9;
+  filter: drop-shadow(0 6px 6px rgb(0 0 0 / 25%));
 }
 .oj--poyezd .oj-el {
-  flex: 1;
-  gap: 8px;
+  flex: none;
+  width: 16.2cqw;
 }
 .oj-vagon {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 280 / 164;
+}
+.oj-vagon img {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 6px 6px rgb(0 0 0 / 22%));
+}
+/* vagon yonidagi oq panel — variant belgisi */
+.oj-vagon-belgi {
+  position: absolute;
+  z-index: 3;
+  left: 46%;
+  top: 55%;
+  translate: -50% -50%;
   display: grid;
   place-items: center;
+  width: 2.2cqw;
+  aspect-ratio: 1;
+  color: var(--r);
+}
+.oj-vagon-belgi .o-shakl {
   width: 100%;
-  height: 44px;
-  border-radius: 8px;
-  background: var(--r);
-  color: #fff;
-  box-shadow: 14px 22px 0 -14px #222, calc(100% - 14px) 22px 0 -14px #222, inset 0 -5px 0 rgba(0, 0, 0, 0.2);
+  height: 100%;
 }
-.oj-vagon .o-shakl {
-  width: 22px;
-  height: 22px;
-}
+/* yuk taxtasi: vagon ichidan yuqoriga chiqib turadi (pastini vagon devori yopadi) */
 .oj--poyezd .oj-yozuv {
-  order: -1;
-  font-size: clamp(14px, 1.25vw, 20px);
+  position: absolute;
+  z-index: 1;
+  left: 9%;
+  right: 13%;
+  bottom: 52%;
+  width: auto;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+  min-height: 3.6cqw;
+  padding: 8px 10px 3.6cqw;
+  border-radius: 12px 12px 4px 4px;
+  background: #fff;
+  color: #14213d;
+  text-align: center;
+  font-size: clamp(13px, 1.1vw, 20px);
+  box-shadow: 0 -3px 0 var(--r), 0 8px 18px rgb(0 0 0 / 18%);
+}
+.oj--poyezd .oj-el--uzun .oj-yozuv {
+  font-size: clamp(12px, 0.88vw, 16px);
+}
+.oj--poyezd .oj-yozuv .o-shakl {
+  display: none;
 }
 .oj-tunnel {
   position: absolute;
-  right: 0;
-  bottom: 30%;
-  width: 90px;
-  height: 120px;
-  border-radius: 60px 0 0 0;
-  background: #3b3f45;
-  box-shadow: inset 18px 18px 0 #1c1f23;
+  inset: 0;
   z-index: 3;
+  pointer-events: none;
+  background: url('/rasm/oyin/el/fon-temir.webp') right bottom / cover no-repeat;
+  -webkit-mask: url('/rasm/oyin/el/fon-temir-tunnel.png') right bottom / cover no-repeat;
+  mask: url('/rasm/oyin/el/fon-temir-tunnel.png') right bottom / cover no-repeat;
 }
 .oj--ochiq .oj-tarkib {
   animation: none;
-  transform: translateX(12%);
+  transform: translateX(7cqw);
 }
-.oj--ochiq .oj-el--xato {
-  transform: translateY(20px);
+.oj--poyezd.oj--ochiq .oj-el--xato {
+  transform: translateY(10%);
   opacity: 0.45;
-}
-.oj--ochiq .oj-el--togri .oj-vagon {
-  outline: 4px solid #fff;
-  box-shadow: 0 0 0 8px rgba(43, 138, 62, 0.85);
-}
-.oj-tel--poyezd .o-jav {
-  border-radius: 8px;
-  border-bottom: 8px dotted #222;
 }
 
 /* 16.12 (12-karta): savol paytida o'yin maydoni ekranning qolgan qismini to'ldiradi; javob ochilganda izoh va reytingga joy bo'shatadi */
 .oj:not(.oj--ochiq) {
   min-height: max(340px, calc(100dvh - 430px));
+}
+
+/* 16.12 (8 karta): doska (ds-vau) umumiy yozuv uslubidan ustun — shakl rasm ichidagi oq joyga mos; shrift o'lchami ds-vau'dagidek katta qoladi */
+.oj.oj--shar .oj-yozuv,
+.oj.oj--baliq .oj-yozuv {
+  padding: 10px 14px;
+  border-radius: 999px;
+}
+.oj.oj--shar .oj-el--uzun .oj-yozuv,
+.oj.oj--baliq .oj-el--uzun .oj-yozuv,
+.oj.oj--shar .oj-el--orta .oj-yozuv,
+.oj.oj--baliq .oj-el--orta .oj-yozuv {
+  aspect-ratio: auto;
+  border-radius: 26px;
+}
+.oj.oj--poyezd .oj-yozuv {
+  left: 3%;
+  right: 7%;
+  font-size: clamp(22px, 1.75vw, 34px);
+  padding: 10px 10px 4.8cqw;
+  border-radius: 14px 14px 4px 4px;
+}
+/* ovozlar soni doira ichida, markazda */
+.oj.oj--shar .oj-son,
+.oj.oj--baliq .oj-son {
+  margin: 0;
+  font-size: 0.8em;
+  opacity: 0.8;
 }
