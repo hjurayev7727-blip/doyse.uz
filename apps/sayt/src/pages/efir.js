@@ -13,6 +13,7 @@ import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, tugma, xato, xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { bayrammi } from '../core/bayram.js';
+import { sahnaRangi } from './doska-sahna.js';
 import { TURLAR, OYINLAR, oyinNomi, daqiqa, nomYangila } from '../core/darsQurish.js';
 
 const QA = ['zanjir', 'sorov', 'doska'];
@@ -134,7 +135,7 @@ const quizOf = set =>
 
 function doska(l, EF) {
   document.documentElement.classList.add('toliq-ekran');
-  const ildiz = h('div.ef');
+  const ildiz = h('div.ef.ef--vau');
   const asosiy = h('main.ef-asosiy');
   const rels = h('nav.ef-rels', { 'aria-label': 'Bosqichlar' });
   const xabar = h('div.ef-xabar', { role: 'status' });
@@ -515,17 +516,29 @@ function doska(l, EF) {
       h('div.ef-sar__nom', h('small', EF.i + 1 + ' / ' + l.sg.length + ' · ' + (TURLAR[x.t]?.[0] || x.t)), h('strong', l.nm)),
       EF.sinov ? h('span.belgi', 'Repetitsiya') : null,
       EF.clsNom ? h('span.belgi.ef-guruh__belgi', EF.clsNom) : null,
-      tugma('Telefon pult', { tur: 'oq', kichik: true, ikonka: 'qr', onclick: pultQr }),
-      tugma('To‘liq ekran', { tur: 'oq', kichik: true, onclick: () => (document.fullscreenElement ? document.exitFullscreen() : ildiz.requestFullscreen?.()) }),
-      // S15 (12.12): jamoa rejimi — ustoz tanlasa (keyingi o'yin xonasidan)
-      h('label.ef-jamoa', h('span', 'Jamoa'), h('select.kiritma.kiritma--kichik', { 'aria-label': 'Jamoa rejimi', onchange: e => (EF.jamoa = Number(e.target.value)) }, [0, 2, 3, 4].map(n => h('option', { value: n, selected: (EF.jamoa || 0) === n }, n ? n + ' jamoa' : 'Yo‘q')))),
-      oxirgi ? null : tugma('Yakunlash', { tur: 'oq', kichik: true, onclick: () => yakunla(false) }),
+      // 16.12 (Sultan, 1-karta): efir ham doska uslubida — ikkinchi darajali tugmalar «Sozlamalar» menyusida
+      h(
+        'details.ef-menyu',
+        h('summary.btn.btn--oq.btn--kichik', { 'aria-label': 'Sozlamalar' }, ikon('sozlama', { o: 18 }), h('span', 'Sozlamalar')),
+        h(
+          'div.ef-menyu__ichi',
+          tugma('Telefon pult', { tur: 'oq', kichik: true, ikonka: 'qr', onclick: pultQr }),
+          tugma('To‘liq ekran', { tur: 'oq', kichik: true, ikonka: 'oyna', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : ildiz.requestFullscreen?.()) }),
+          // S15 (12.12): jamoa rejimi — ustoz tanlasa (keyingi o'yin xonasidan)
+          h('label.ef-jamoa', h('span', 'Jamoa'), h('select.kiritma.kiritma--kichik', { 'aria-label': 'Jamoa rejimi', onchange: e => (EF.jamoa = Number(e.target.value)) }, [0, 2, 3, 4].map(n => h('option', { value: n, selected: (EF.jamoa || 0) === n }, n ? n + ' jamoa' : 'Yo‘q')))),
+          oxirgi ? null : tugma('Darsni yakunlash', { tur: 'oq', kichik: true, ikonka: 'tasdiq', onclick: () => yakunla(false) }),
+        ),
+      ),
     );
     mount(rels, l.sg.map((y, i) => h('button.ef-rel' + (i === EF.i ? '.ef-rel--faol' : i < EF.i ? '.ef-rel--otdi' : ''), { type: 'button', 'aria-current': i === EF.i ? 'step' : null, onclick: () => go(i) }, h('span', String(i + 1)), h('b', y.name))));
     ildiz.classList.toggle('ef--oyin', !!EF.ichki);
+    // sahna foni: o'yin bosqichida o'sha o'yin muqovasi va rangi, boshqalarida mavzuga mos muqova
+    const mk = x.t === 'zanjir' ? x.k : { kazus: 'court', taqdim: 'kodeks', qoida: 'kodeks', video: 'kodeks', uy: 'kodeks', belgi: 'dalil', jadval: 'tas' }[x.t] || 'quiz';
+    ildiz.style.setProperty('--sahna-rasm', 'url(/rasm/oyin/' + mk + '.webp)');
+    ildiz.style.setProperty('--sahna-rang', sahnaRangi(mk) || '#14213d');
     ildiz.classList.remove('ef--rel-ochiq'); // o'yin paytida ortiqcha sarlavha va pastki qator yashiriladi
     if (!EF.ichki) mount(asosiy, (KORINISH[x.t] || (() => katta(x.name, '')))());
-    mount(oyoq, tugma('Oldingi', { tur: 'oq', onclick: () => go(EF.i - 1), disabled: EF.i === 0 }), h('span.ef-bo'), oxirgi ? (x.t === 'uy' ? null : tugma('Darsni yakunlash', { ikonka: 'tasdiq', onclick: () => yakunla(true) })) : tugma('Keyingi bo‘lim', { ikonka: 'strelka', onclick: keyingiBosqich }));
+    mount(oyoq, tugma('Oldingi', { tur: 'oq', onclick: () => go(EF.i - 1), disabled: EF.i === 0 }), h('span.ef-bo', l.sg.map((y, i) => h('i' + (i === EF.i ? '.faol' : i < EF.i ? '.otdi' : ''), { title: y.name }))), oxirgi ? (x.t === 'uy' ? null : tugma('Darsni yakunlash', { ikonka: 'tasdiq', onclick: () => yakunla(true) })) : tugma('Keyingi bo‘lim', { ikonka: 'strelka', onclick: keyingiBosqich }));
   }
 
   // S12 (13.12): ustoz telefoni pult — doskadagi QR → /studiya/pult; buyruqlar har 2 soniyada o'qiladi
@@ -580,7 +593,7 @@ function doska(l, EF) {
   );
   // 16.12 (vau, 5-karta): o'yin paytida chapdagi bosqichlar yashirin — pastki burchakdagi tugma bilan ochiladi
   const relTugma = h('button.ef-rel-tugma', { type: 'button', 'aria-label': 'Bosqichlar', title: 'Bosqichlar', onclick: () => ildiz.classList.toggle('ef--rel-ochiq') }, ikon('menyu', { o: 20 }), h('span', 'Bosqichlar'));
-  mount(ildiz, h('header.ef-sarlavha', sarl), xabar, h('div.ef-tana', rels, asosiy), oyoq, relTugma);
+  mount(ildiz, h('div.ef-fon', { 'aria-hidden': 'true' }), h('header.ef-sarlavha', sarl), xabar, h('div.ef-tana', rels, asosiy), oyoq, relTugma);
   chiz();
   if (KORIK() && !EF.codes.length) setTimeout(() => (XONALI.includes(s().t) ? xonaOch() : s().t === 'yoqlama' || pult()), 300); // ko'rik: telefon ulanishi uchun xona o'zi ochiladi
   else setTimeout(tekshir, 300);
