@@ -103,3 +103,47 @@
 /* U24: o'zingiz bergan topshiriq */
 .vz-karta--mening { border-left-color: #0e7c66; }
 .dars-qadam-qator { margin: 8px 0 0; }
+
+/* 17.12 (Sultan 40A): QR — kod maydoni ichida kamera belgisi */
+.kod-maydon {
+  position: relative;
+  display: block;
+  min-width: 0;
+}
+.kod-maydon .kiritma {
+  width: 100%;
+}
+.kod-maydon .qr-skaner {
+  position: absolute;
+  top: 50%;
+  right: 4px;
+  transform: translateY(-50%);
+}
+.kod-maydon .qr-skaner .btn {
+  width: 38px;
+  height: 38px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: var(--sariq-och);
+  box-shadow: none;
+}
+.kod-maydon .qr-skaner .btn span {
+  display: none;
+}
+.kod-maydon .qr-skaner .maydon-xato {
+  position: absolute;
+  right: 0;
+  top: 46px;
+  width: 260px;
+}
+@media (max-width: 1023px) {
+  .kod-maydon .kiritma {
+    padding-right: 50px;
+  }
+}
+@media (min-width: 1024px) {
+  .kod-maydon .qr-skaner {
+    display: none;
+  }
+}

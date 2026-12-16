@@ -157,5 +157,10 @@ export function kodOyna() {
 /** 16.12 (Sultan): «Dars» tabidagi kod maydoni va QR yonma-yon; QR skaner faqat telefonda ko'rinadi (dars.css). */
 export function kodIxcham() {
   const forma = kodForma({ ixcham: true });
-  return [forma, qrTugma(forma.qoy, forma.fokus)];
+  // 17.12 (Sultan 40A): QR belgisi kod maydoni ichida, o'ng chetda (telefonda; kompyuterda QR yo'q)
+  const inp = forma.querySelector('.kiritma');
+  const joy = h('span.kod-maydon');
+  inp.replaceWith(joy);
+  joy.append(inp, qrTugma(forma.qoy, forma.fokus));
+  return [forma];
 }

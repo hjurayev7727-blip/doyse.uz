@@ -92,19 +92,7 @@ export default async function dars({ p, query }) {
   // S56 (12.12): Dars rol bo'yicha; ikkalasi bo'lsa — almashtirgich
   const ustozmi = ustozG.length > 0 || darslarim.length > 0;
   const oquvchimi = !!aplus || sinflar.length > 0 || vazifalar.length > 0;
-  let rol = query?.get('rol') || localStorage.getItem('dy_dars_rol') || (oquvchimi ? 'oquvchi' : 'ustoz');
-  if (rol === 'ustoz' && !ustozmi) rol = 'oquvchi';
-  if (rol === 'oquvchi' && !oquvchimi && ustozmi) rol = 'ustoz';
-  const rolTanla =
-    ustozmi && oquvchimi
-      ? // U8 (13.12): ikkinchi tab qatori o'rniga bitta kichik almashtirish havolasi
-        h(
-          'p.dars-rol',
-          h('span.kichik', rol === 'ustoz' ? 'Ustoz sifatida' : 'O‘quvchi sifatida'),
-          h('a.btn.btn--oq.btn--kichik', { href: '/dars?rol=' + (rol === 'ustoz' ? 'oquvchi' : 'ustoz'), onclick: () => localStorage.setItem('dy_dars_rol', rol === 'ustoz' ? 'oquvchi' : 'ustoz') }, rol === 'ustoz' ? 'O‘quvchi sahifasi' : 'Ustoz sahifasi'),
-        )
-      : null;
-
+  // 17.12 (Sultan 19A, 38B): «O'quvchi sifatida / Ustoz sahifasi» almashtirgichi yo'q — talaba qismi tepada, ustoz bloklari sahifa pastida
   const kod = h(
     'section.karta.dars-kod',
     // 16.12 (Sultan): kod shu yerning o'zida yoziladi yoki QR skaner qilinadi; tur o'zi aniqlanadi
@@ -119,13 +107,8 @@ export default async function dars({ p, query }) {
     ...ustozG.map(g => qator({ url: '/ustoz/aplus/' + g.id, nom: g.name, izoh: 'A+ Huquq · ustoz', ikonka: 'ustoz', rang: '#0E7C66' })),
   ];
 
-  let ichi;
-  let kodJoyda = false;
-  if (!kirganmi()) {
-    ichi = [kirishKerak('Guruh darslari va topshiriqlar'), guruhsiz(ap.join, true)];
-  } else if (rol === 'ustoz') {
-    // S57 (12.12): «Darslarim» — bir bosishda doskada boshlash; S44/S45: guruh sahifasi Dars ichida
-    ichi = [
+  // ustoz bloklari (avvalgi «Ustoz sahifasi»)
+  const ustozQism = kirganmi() && ustozmi ? [
       ustozG.length ? blok('Mening guruhlarim', { id: 'd-mg', izoh: 'Siz olib boradigan guruhlar' }, h('div.ruyxat', ...ustozG.map(g => qator({ url: '/ustoz/aplus/' + g.id, nom: g.name, izoh: 'A+ Huquq · qarzdorlar, eslatish, materiallar', ikonka: 'ustoz', rang: '#0E7C66' })))) : null,
       blok(
         'Darslarim',
@@ -134,9 +117,12 @@ export default async function dars({ p, query }) {
           ? h('div.ruyxat', ...darslarim.slice(0, 6).map(l => h('div.qator.dl-qator', h('span.qator__matn', h('strong', l.nm), h('small', [l.fanN, (l.sg || []).length + ' qadam'].filter(Boolean).join(' · '))), tugma('Doskada boshlash', { kichik: true, ikonka: 'oyna', href: '/studiya/dars/' + l.id + '/efir' }))))
           : bosh({ ikonka: 'studiya', nom: 'Hali dars yo‘q', amal: tugma('Dars yaratish', { href: '/studiya' }) }),
       ),
-    ];
+    ] : [];
+  let ichi;
+  if (!kirganmi()) {
+    ichi = [kirishKerak('Guruh darslari va topshiriqlar'), guruhsiz(ap.join, true)];
   } else if (!aplus && !sinflar.length && !vazifalar.length) {
-    ichi = [guruhsiz(ap.join)];
+    ichi = ustozmi ? [] : [guruhsiz(ap.join)];
   } else {
     const ichkiTab = h(
       'nav.ichki-tab',
@@ -147,8 +133,7 @@ export default async function dars({ p, query }) {
     const mazmun = [await mod.default({ bolim, aplus, sinflar, vazifalar })].flat().filter(Boolean);
     // Q25 (12.12): tepada bitta «Bugun» kartasi, kod maydoni darhol uning ostida
     const bugunK = mazmun[0]?.classList?.contains('bugun-karta') ? mazmun.shift() : null;
-    ichi = [bugunK, bugunK ? kod : null, haftaTasma(vazifalar, aplus?.student?.is_today), ichkiTab, ...mazmun];
-    kodJoyda = !!bugunK;
+    ichi = [bugunK, haftaTasma(vazifalar, aplus?.student?.is_today), ichkiTab, ...mazmun];
   }
 
   return {
@@ -161,9 +146,9 @@ export default async function dars({ p, query }) {
         izoh: 'A+ guruh, repetitor va seminar darslari',
         qidiruv: 'Mavzu yoki topshiriq qidiring',
       }),
-      rolTanla,
-      kodJoyda ? null : kod,
+      kod, // 39A: kod bilan kirish eng tepada
       ...[ichi].flat(),
+      ...ustozQism,
       kirganmi() && guruhlarim.length ? blok('Guruhlarim', { id: 'd-gl', izoh: guruhlarim.length + ' ta guruh' }, h('div.ruyxat', ...guruhlarim)) : null,
       // 13.12 (Sultan: «GIPERni Dars tabiga o'tkaz») — Sertifikatdan ko'chirildi
       blok('Tayyorlov dasturi', { id: 'd-giper' }, h('div.ruyxat', qator({ url: '/sertifikat/giper', nom: 'GIPER dasturi', izoh: GIPER.length + ' kunlik tayyorlov', ikonka: 'kalendar', rang: '#C99400' }))),
