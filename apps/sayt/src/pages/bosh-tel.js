@@ -43,8 +43,8 @@ export function boshTel({ kirgan, st, ish, kun, shop, ichki }) {
     oyinlar(),
     tadbir(kirgan, kirgan && shop?.season && !shop.season.staff ? shop.season : null),
     !kirgan ? qandayIshlaydi() : null,
-    ichki?.dostlar,
-    ichki?.kanal,
+    // 17.12 03:28 (Sultan karta): do'stlar faolligi va ustoz kanali Chat → Lentada; bu yerda bitta qator
+    kirgan ? h('a.ut-lenta', { href: '/chat?k=lenta' }, h('span.ut-lenta__ik', ikon('odamlar', { o: 20 })), h('span.ut-lenta__m', h('strong', 'Lenta'), h('small', 'Do‘stlar faolligi va ustoz kanali')), ikon('ong', { o: 18 })) : ichki?.kanal,
     !kirgan ? raqamlar(st) : null,
     !S.premium && !S.vip ? premium(st, kirgan) : null,
   );
@@ -98,8 +98,18 @@ function bento(ish, kun) {
     { 'aria-label': 'Bugun' },
     asosiyKarta(ish),
     h('a.ut-b.ut-b--olov', { href: '/kabinet/natijalar' }, h('span.ut-b__ik', { class: S.seriya > 0 ? 'ut-b__ik--yonik' : '' }, '🔥'), h('strong', son(S.seriya || 0)), h('small', 'kunlik seriya')),
-    kun != null && h('a.ut-b.ut-b--kun', { href: '/sertifikat' }, h('span.ut-b__ik', ikon('kalendar', { o: 18 })), h('strong', son(kun)), h('small', 'kun imtihongacha')),
+    // 17.12 03:28 (Sultan karta): «kun imtihongacha» Sertifikatda — bu yerda bugungi maqsad halqasi
+    maqsadPlita(),
   );
+}
+
+function maqsadPlita() {
+  const maqsad = Math.max(5, +localStorage.getItem('dy_maqsad') || 20);
+  const bugun = Math.min(S.uy?.streak?.today || 0, maqsad);
+  const f = bugun / maqsad;
+  const R = 22, C = 2 * Math.PI * R;
+  const halqa = h('svg.ut-halqa', { __svg: 1, viewBox: '0 0 56 56', width: 56, height: 56 }, h('circle', { __svg: 1, cx: 28, cy: 28, r: R, class: 'ut-halqa__iz' }), h('circle', { __svg: 1, cx: 28, cy: 28, r: R, class: 'ut-halqa__to', 'stroke-dasharray': C, 'stroke-dashoffset': C * (1 - f) }));
+  return h('a.ut-b.ut-b--kun.ut-b--maqsad', { href: '/sertifikat/kunlik', class: f >= 1 ? 'ut-b--bajarildi' : '' }, halqa, h('strong', son(bugun)), h('small', f >= 1 ? 'maqsad bajarildi ✓' : `${maqsad} savoldan · bugun`));
 }
 
 /* ---------- 4. asosiy fishkalar: 3 ta plita ---------- */

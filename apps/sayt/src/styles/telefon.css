@@ -410,3 +410,11 @@
 @media (max-width: 400px) {
   .yuqori .logo__uz { display: inline; }
 }
+
+/* 17.12 03:29 (Sultan karta): «Tez kunda» fanlar kulrang, ixcham */
+@media (max-width: 1023px) {
+  .fan-karta.fan-karta--tez { align-self: start; min-height: 0; padding: 10px 12px; gap: 2px; background: #f4f4f2 !important; color: rgb(26 21 5 / 55%); box-shadow: none; }
+  .fan-karta--tez .fan-karta__ik { display: none; }
+  .fan-karta--tez .fan-karta__nom { font-size: 13.5px; color: rgb(26 21 5 / 60%); }
+  .fan-karta--tez .fan-karta__meta { font-size: 11.5px; }
+}

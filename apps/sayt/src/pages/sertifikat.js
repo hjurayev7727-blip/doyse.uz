@@ -123,7 +123,6 @@ export default async function sertifikat({ p }) {
           { id: 's-m' },
           h(
             'div.omq-tor',
-            ommabopQator({ url: '/sertifikat/aqlli', nom: 'Xatolar ustida ishlash', ikonka: 'xato', izoh: 'Zaif qonunlaringiz bo‘yicha savollar' }),
             ommabopQator({ url: '/mashq/diagnostika?bank=sert', nom: 'Diagnostika', ikonka: 'grafik', izoh: 'Darajangizni 10 daqiqada aniqlang' }),
           ),
         ),

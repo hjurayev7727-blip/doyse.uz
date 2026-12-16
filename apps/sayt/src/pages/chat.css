@@ -1480,3 +1480,7 @@
   padding: 32px 16px;
   color: var(--matn-2, #4b5563);
 }
+
+/* 17.12 (Sultan karta): Lenta tepasida ustoz kanali */
+.chat-lenta__kanal:not(:empty) { margin-bottom: 16px; }
+.chat-lenta__kanal .uy-kanal h2 { font-size: 17px; }

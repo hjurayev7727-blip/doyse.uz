@@ -452,7 +452,7 @@ function progressKarta() {
 }
 
 /** Q34 + Q35 (12.12): ustoz yuzi (kanal rasmi) va kanalning oxirgi 3 ta posti. */
-function kanalBlok() {
+export function kanalBlok() {
   const joy = h('div.uy-kanal__ichi.karta', ...[0, 1, 2].map(() => h('div.uy-kanal__post.skelet', { 'aria-hidden': 'true' })));
   const bosh = h('div.uy-kanal__ustoz');
   const blok = h('section.uy-kanal', { 'aria-labelledby': 'uy-kan' }, sekSarlavha('Ustoz kanalidan', { id: 'uy-kan', barchasi: 'https://t.me/huquq_juraev' }), bosh, joy);

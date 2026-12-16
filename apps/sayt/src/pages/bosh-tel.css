@@ -571,3 +571,15 @@
 .ut-marafon { padding: 12px 14px 12px 12px; }
 .ut-marafon__asos { flex: 1; display: flex; align-items: center; gap: 12px; min-width: 0; color: inherit; text-decoration: none !important; }
 .ut-marafon .ut-poyga__ok { flex: none; padding: 8px 12px; border-radius: 12px; background: #fff; text-decoration: none !important; box-shadow: 0 0 0 1px rgb(230 180 0 / 35%); }
+
+/* bugungi maqsad halqasi (Sultan karta 03:28) */
+.ut-b--maqsad .ut-halqa { position: absolute; top: 10px; right: 10px; transform: rotate(-90deg); }
+.ut-halqa circle { fill: none; stroke-width: 7; }
+.ut-halqa__iz { stroke: rgb(26 21 5 / 8%); }
+.ut-halqa__to { stroke: #ffc800; stroke-linecap: round; transition: stroke-dashoffset 1s cubic-bezier(0.2, 0.9, 0.25, 1); }
+.ut-b--bajarildi .ut-halqa__to { stroke: #17803d; }
+.ut-lenta { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 18px; background: #fff; color: #1a1505; text-decoration: none !important; box-shadow: 0 0 0 1px rgb(26 21 5 / 8%), 0 6px 16px rgb(26 21 5 / 6%); }
+.ut-lenta__ik { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 13px; background: #fff5d6; color: #8a6400; }
+.ut-lenta__m { flex: 1; display: grid; gap: 2px; }
+.ut-lenta__m strong { font: 800 15px/1.2 var(--f-sarlavha); }
+.ut-lenta__m small { font-size: 12px; color: rgb(26 21 5 / 60%); }
