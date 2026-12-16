@@ -4,7 +4,7 @@
 import { h, son } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { statistika, sertUy, imtihongacha, songgiQosh } from '../core/malumot.js';
-import { sarlavha, blok, xato, kirishKerak, progress, tugma, bosh, bolimBosh, ommabopQator } from '../ui/komponent.js';
+import { sarlavha, blok, xato, kirishKerak, progress, tugma, bosh, bolimBosh } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { bor } from '../core/router.js';
 import { imtihonKartalar } from '../ui/imtihon-karta.js';
@@ -116,16 +116,6 @@ export default async function sertifikat({ p }) {
       !tel && kunlikYol({ kun, zaif }),
       tabNav,
       ichi,
-      // 16.12 (Sultan): O'yinlardan ko'chdi; Kunlik test va Sinov imtihoni shu sahifaning tepasida bor
-      tab === '' &&
-        blok(
-          'Mashqlar',
-          { id: 's-m' },
-          h(
-            'div.omq-tor',
-            ommabopQator({ url: '/mashq/diagnostika?bank=sert', nom: 'Diagnostika', ikonka: 'grafik', izoh: 'Darajangizni 10 daqiqada aniqlang' }),
-          ),
-        ),
     ),
   };
 }
@@ -154,7 +144,12 @@ function kunlikYol({ kun, zaif }) {
       h('span.sert-olov', { class: seriya > 0 ? (bugunTayyor ? 'sert-olov--yonik' : 'sert-olov--sonmoqda') : '', title: 'Seriya: ' + seriya + ' kun', 'aria-label': 'Seriya: ' + seriya + ' kun' }, h('span.sert-olov__alanga', '🔥'), h('strong', son(seriya))),
       // M8 (Sultan 13.12: «bo'sh joyni olib tashlash») — sarlavha yo'q, karta matn va tugmadan boshlanadi
       h('p.sert-yol__qadam', bugunTayyor ? 'Ertaga yangi savollar.' : zaif ? `Kunlik test, keyin «${zaif.nom}»` : 'Kunlik testni ishlang'),
-      tugma(bugunTayyor ? 'Yana mashq' : 'Boshlash', { href: bugunTayyor && zaif ? '/sertifikat/qonun?id=' + encodeURIComponent(zaif.id) : '/sertifikat/kunlik', ikonka: 'strelka', kichik: true }),
+      // 17.12 (Sultan kartasi): yolg'iz «Mashqlar → Diagnostika» bloki o'rniga shu kartada ikkinchi tugma
+      h(
+        'div.sert-yol__tugmalar',
+        tugma(bugunTayyor ? 'Yana mashq' : 'Boshlash', { href: bugunTayyor && zaif ? '/sertifikat/qonun?id=' + encodeURIComponent(zaif.id) : '/sertifikat/kunlik', ikonka: 'strelka', kichik: true }),
+        tugma('Diagnostika', { tur: 'oq', href: '/mashq/diagnostika?bank=sert', ikonka: 'grafik', kichik: true }),
+      ),
     ),
     h(
       'div.sert-yol__q',
