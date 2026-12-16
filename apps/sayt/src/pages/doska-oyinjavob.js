@@ -8,7 +8,12 @@ import { savolTuri } from './doska-turlar.js';
 import { avatar, avatarRang } from './doska-sahna.js';
 
 const RASM = '/rasm/oyin/el/';
-const ICHI = { bal: 'shar', race: 'yolak', plane: 'bulut', fish: 'baliq', yol: 'poyezd', mole: 'urur', maze: 'labirint', gold: 'sandiq', tower: 'qala' };
+const ICHI = {
+  bal: 'shar', race: 'yolak', plane: 'bulut', fish: 'baliq', yol: 'poyezd', mole: 'urur', maze: 'labirint', gold: 'sandiq', tower: 'qala',
+  // 17.12 (Sultan 23 karta): qolgan 14 o'yin ham real rasmda — javob rasmdagi oq joyda
+  quiz: 'podium', mill: 'taxta', norma: 'varaq', byuro: 'papka', court: 'quti', surv: 'arqon', dalil: 'konvert', kodeks: 'kitob',
+  juft: 'karta', xot: 'xotira', tas: 'savat', ana: 'yogoch', hang: 'bordoska', ord: 'zina',
+};
 /** 16.12: kirish ekrani uchun bir qatorli qoida (o'yin ichidagi variantlar bilan mos). */
 export const OYIN_QOIDA = {
   bal: 'To‘g‘ri sharni tanlang — u osmonga uchadi',
@@ -20,11 +25,49 @@ export const OYIN_QOIDA = {
   maze: 'To‘g‘ri darvozani tanlang — yuguruvchi o‘sha yo‘ldan chiqadi',
   gold: 'To‘g‘ri sandiqni tanlang — faqat u oltin bilan ochiladi',
   tower: 'To‘g‘ri minorani tanlang — u bayroq ko‘taradi',
+  quiz: 'To‘g‘ri podiumni tanlang — projektor o‘shani yoritadi',
+  mill: 'To‘g‘ri oltin taxtani tanlang — u yonadi',
+  norma: 'Kodeks varag‘iga to‘g‘ri so‘zni tanlang',
+  byuro: 'Mijozga to‘g‘ri papkani bering',
+  court: 'To‘g‘ri dalil qutisini tanlang — sudya bolg‘asi uradi',
+  surv: 'To‘g‘ri arqonni tanlang — xatolari uzilib tushadi',
+  dalil: 'To‘g‘ri konvertni tanlang — u ochiladi',
+  kodeks: 'To‘g‘ri kitobni tanlang — u minoraga qo‘shiladi',
+  juft: 'To‘g‘ri kartani tanlang',
+  xot: 'To‘g‘ri kartani tanlang — xatolari ag‘dariladi',
+  tas: 'To‘g‘ri savatni tanlang',
+  ana: 'To‘g‘ri taxtachani tanlang',
+  hang: 'To‘g‘ri doskani tanlang — xatolarning shari yoriladi',
+  ord: 'To‘g‘ri zinani tanlang — yuguruvchi o‘sha pog‘onaga chiqadi',
 };
 /** Variantlari o'yin ichida chiqadigan o'yinlar. */
 export const oyinJavobli = k => k in ICHI;
 /** 16.12 (vau): o'yin kaliti → sahna turi (shar, yolak, bulut, baliq, poyezd). */
 export const oyinIchi = k => ICHI[k] || '';
+
+/** 17.12 (23 karta, 18A): har sahna turining foni — doska, telefon va O'yinlar bo'limida bir xil. */
+export const SAHNA_FON = Object.fromEntries(
+  Object.entries({
+    shar: 'fon-osmon', bulut: 'fon-osmon', yolak: 'trek', baliq: 'fon-suv', poyezd: 'fon-temir', urur: 'fon-bog', labirint: 'fon-labirint', sandiq: 'fon-xazina', qala: 'fon-qala',
+    podium: 'fon-studiya', taxta: 'fon-millioner', varaq: 'fon-kutubxona', papka: 'fon-ofis', quti: 'fon-sud', arqon: 'fon-tog', konvert: 'fon-tergov',
+    kitob: 'fon-kodeks', karta: 'fon-karta', xotira: 'fon-xotira', savat: 'fon-ombor', yogoch: 'fon-ustaxona', bordoska: 'fon-sinf', zina: 'fon-zina',
+  }).map(([k, v]) => [k, RASM + v + '.webp']),
+);
+/** 17.12: yangi 14 o'yin sahnasi (rasm nomi = sahna turi). */
+const YANGI = ['podium', 'taxta', 'varaq', 'papka', 'quti', 'arqon', 'konvert', 'kitob', 'karta', 'xotira', 'savat', 'yogoch', 'bordoska', 'zina'];
+const RNOM = { xotira: 'karta' }; // rasm nomi sahna turidan farq qilsa
+const rs = (nom, cls = '') => h('img' + cls, { src: RASM + nom + '.webp', alt: '', draggable: false });
+// har javob rasmi ustidagi qo'shimcha: xotirada kartaning orqasi (xatosi ag'dariladi), so'z topda shar
+const QOSH = {
+  xotira: () => rs('karta-4', '.oj-orqa'),
+  bordoska: j => h('i.oj-bshar', rs('shar-' + (j % 4))),
+};
+// sahna bezagi: sud bolg'asi, tartiblada yuguruvchi, podiumda projektor
+const BEZAK = {
+  quti: () => h('div.oj-bolga.oj-bolga--sud', rs('bolga')),
+  zina: () => h('div.oj-yuguruvchi', rs('yuguruvchi')),
+  podium: () => h('i.oj-nur'),
+};
 
 /** s — xona holati ('q' yoki 'rev'), k — o'yin (mexanika) kaliti. Mos kelmasa null — oddiy javob plitalari qoladi. */
 export function oyinJavob(s, k) {
@@ -66,6 +109,8 @@ export function oyinJavob(s, k) {
     sandiq: () => q.o.map((v, j) => el(j, v, null, y => h('div.oj-sandiq', img('sandiq-' + (j % 4)), img('sandiq-ochiq', '.oj-ochiq-rasm'), y))),
     // Qal'a: 4 minora; ochilganda to'g'risi ko'tarilib bayroq hilpiraydi, xatolari pasayadi
     qala: () => q.o.map((v, j) => el(j, v, null, y => h('div.oj-minora', img('minora-' + (j % 4)), y))),
+    // 17.12 (23 karta): qolgan 14 o'yin — bitta qolip: rasm + javob rasmdagi oq joyda; o'yinga xos qo'shimcha bezak
+    ...Object.fromEntries(YANGI.map(t => [t, () => [q.o.map((v, j) => el(j, v, null, y => h('div.oj-rs', img((RNOM[t] || t) + '-' + (j % 4)), QOSH[t]?.(j), y))), BEZAK[t]?.()]])),
   };
   return h(
     'div.oj',
@@ -86,11 +131,16 @@ export const telefonOyin = k => (oyinJavobli(k) ? '.oj-tel.oj-tel--' + ICHI[k] :
 // 17.12 (Sultan 8 karta, 1B): o'yinchilar transporti javob rasmlaridan boshqa shaklda (o'yinga mos), rangi esa
 // javob ranglari (qizil, ko'k, sariq, yashil) emas — binafsha, feruza, pushti, kulrang (.ip-r0..3 / .ts-r0..3 filtri)
 // odam (yuguruvchi, ritsar) rangga bo'yalmaydi — yuzi ham bo'yalib qoladi; ritsarlar o'z rangli variantida qoladi
-const ULOV_RASM = { yolak: 'kart', bulut: 'samolyot', shar: 'samolyot', baliq: 'qayiq', poyezd: 'lokomotiv', urur: 'velosiped', labirint: 'yuguruvchi', sandiq: 'qayiq' };
+const ULOV_RASM = {
+  yolak: 'kart', bulut: 'samolyot', shar: 'samolyot', baliq: 'qayiq', poyezd: 'lokomotiv', urur: 'velosiped', labirint: 'yuguruvchi', sandiq: 'qayiq',
+  // 17.12 (23 karta, 17A): qolgan 14 o'yin — javob rasmlaridan boshqa transport
+  podium: 'kart', taxta: 'kart', varaq: 'velosiped', papka: 'velosiped', quti: 'kart', arqon: 'yuguruvchi', konvert: 'velosiped',
+  kitob: 'yuguruvchi', karta: 'kart', xotira: 'kart', savat: 'velosiped', yogoch: 'velosiped', bordoska: 'samolyot', zina: 'yuguruvchi',
+};
 const ULOV = { ...Object.fromEntries(Object.entries(ULOV_RASM).map(([k, v]) => [k, () => RASM + v + '.webp'])), qala: i => RASM + 'ritsar-' + (i % 4) + '.webp' };
 // rasmning asl rangi (hue): filtr har rasmda bir xil yakuniy rangga olib keladi
 const ULOV_BAZA = { samolyot: 55, lokomotiv: 225 };
-const ulovRang = (k, r) => (k === 'labirint' || k === 'qala' ? null : { class: 'ip-r' + (r % 4), style: { '--baza': (ULOV_BAZA[ULOV_RASM[k]] || 0) + 'deg' } });
+const ulovRang = (k, r) => (k === 'qala' || ULOV_RASM[k] === 'yuguruvchi' ? null : { class: 'ip-r' + (r % 4), style: { '--baza': (ULOV_BAZA[ULOV_RASM[k]] || 0) + 'deg' } });
 // 16.12 (Sultan: «har o'yinda o'z transporti»): rasmi yo'q o'yinlarda transport emoji bilan chiziladi
 const BELGI_ULOV = { ustun: '🧗', panjara: '⭐', suzish: '🎈' };
 /** Mexanika kaliti → ishtirokchilar poygasi turi (o'yin ichidagi javobli o'yinlar o'z turida, qolganlari sahna joylashuvi bo'yicha). */

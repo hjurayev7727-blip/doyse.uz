@@ -1001,3 +1001,184 @@
 @media (prefers-reduced-motion: reduce) {
   .oj-yozuv--chozil { animation: none; }
 }
+
+/* ---------- 17.12 (Sultan 23 karta): qolgan 14 o'yin — Gemini 3D rasm, javob rasmdagi oq joyda (oq dog'siz) ---------- */
+.oj--podium, .oj--taxta, .oj--varaq, .oj--papka, .oj--quti, .oj--arqon, .oj--konvert,
+.oj--kitob, .oj--karta, .oj--xotira, .oj--savat, .oj--yogoch, .oj--bordoska, .oj--zina {
+  align-items: end;
+  background: #2b2350 var(--fon) center / cover no-repeat;
+}
+.oj-rs {
+  --tx: 50%;
+  position: relative;
+  width: min(100%, var(--en, clamp(180px, min(22vw, 42vh), 400px)));
+  filter: drop-shadow(0 12px 12px rgb(0 0 0 / 30%));
+  transition: transform 0.8s cubic-bezier(0.3, 1.3, 0.5, 1), filter 0.7s, opacity 0.7s;
+}
+.oj-rs > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+/* javob matni rasmdagi oq joyning o'zida: fon yo'q, joyga sig'adi */
+.oj.oj .oj-rs .oj-yozuv {
+  position: absolute;
+  left: var(--tx);
+  top: var(--ty);
+  translate: -50% -50%;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  width: var(--tw);
+  height: var(--th);
+  min-height: 0;
+  padding: 2px 4px;
+  border-radius: 6px;
+  background: none;
+  box-shadow: none;
+  color: var(--yr, #14213d);
+  text-align: center;
+  overflow-wrap: anywhere;
+  font-size: clamp(22px, 2.3vw, 44px);
+  line-height: 1.08;
+}
+.oj.oj .oj-rs .oj-yozuv .o-shakl { display: none; }
+.oj.oj .oj-el--orta .oj-rs .oj-yozuv { font-size: clamp(18px, 1.6vw, 32px); }
+.oj.oj .oj-el--uzun .oj-rs .oj-yozuv { font-size: clamp(14px, 1.05vw, 22px); line-height: 1.12; }
+.oj.oj .oj-rs .oj-son { margin: 0; font-size: 0.75em; color: var(--r); }
+.oj--ochiq .oj-el--togri .oj-rs {
+  transform: translateY(-4%) scale(1.06);
+  filter: drop-shadow(0 0 24px #ffd43b) drop-shadow(0 12px 12px rgb(0 0 0 / 30%));
+}
+.oj--ochiq .oj-el--xato .oj-rs { filter: grayscale(0.6) brightness(0.8); }
+.oj--ochiq .oj-el--xato .oj-yozuv { opacity: 0.9; }
+
+/* har o'yin: fon, rasm o'lchami, oq joy (markaz x/y, kenglik, balandlik) */
+.oj--podium { --fon: url('/rasm/oyin/el/fon-studiya.webp'); }
+.oj--podium .oj-rs { --en: clamp(170px, min(19vw, 42vh), 360px); --tx: 49%; --ty: 49%; --tw: 56%; --th: 33%; }
+.oj--taxta { --fon: url('/rasm/oyin/el/fon-millioner.webp'); display: grid; grid-template-columns: 1fr 1fr; align-content: end; justify-items: center; }
+.oj--taxta .oj-rs { --en: clamp(240px, min(34vw, 30vh), 560px); --ty: 50%; --tw: 76%; --th: 62%; }
+.oj--varaq { --fon: url('/rasm/oyin/el/fon-kutubxona.webp'); }
+.oj--varaq .oj-rs { --tx: 57%; --ty: 52%; --tw: 66%; --th: 66%; --yr: #3b2a12; }
+.oj--papka { --fon: url('/rasm/oyin/el/fon-ofis.webp'); }
+.oj--papka .oj-rs { --tx: 53%; --ty: 54%; --tw: 73%; --th: 60%; }
+.oj--quti { --fon: url('/rasm/oyin/el/fon-sud.webp'); }
+.oj--quti .oj-rs { --tx: 49%; --ty: 60%; --tw: 57%; --th: 44%; }
+.oj--arqon { --fon: url('/rasm/oyin/el/fon-tog.webp'); align-items: start; }
+.oj--arqon .oj-rs { --ty: 81%; --tw: 80%; --th: 22%; transform-origin: 50% 0; }
+.oj--ochiq .oj-el--xato .oj--arqon .oj-rs, .oj--arqon.oj--ochiq .oj-el--xato .oj-rs { transform: translateY(40%) rotate(6deg); opacity: 0.35; transition-delay: 0.3s; }
+.oj--konvert { --fon: url('/rasm/oyin/el/fon-tergov.webp'); }
+.oj--konvert .oj-rs { --tx: 47%; --ty: 66%; --tw: 68%; --th: 40%; }
+.oj--kitob { --fon: url('/rasm/oyin/el/fon-kodeks.webp'); }
+.oj--kitob .oj-rs { --en: clamp(240px, min(27vw, 46vh), 500px); --ty: 63%; --tw: 60%; --th: 46%; }
+.oj--kitob.oj--ochiq .oj-el--togri .oj-rs { transform: translateY(-38%) scale(1.08); }
+.oj--karta { --fon: url('/rasm/oyin/el/fon-karta.webp'); }
+.oj--karta .oj-rs, .oj--xotira .oj-rs { --en: clamp(150px, min(16vw, 46vh), 300px); --tx: 49%; --ty: 50%; --tw: 76%; --th: 82%; }
+.oj--xotira { --fon: url('/rasm/oyin/el/fon-xotira.webp'); }
+/* xotira: xato kartalar ag'dariladi (orqasi ko'rinadi), javob va ovozlar soni orqada qolmaydi */
+.oj-rs > .oj-orqa { position: absolute; inset: 0; opacity: 0; }
+.oj--xotira.oj--ochiq .oj-el--xato .oj-rs { animation: oj-agdar 0.8s 0.2s ease-in-out both; filter: none; }
+.oj--xotira.oj--ochiq .oj-el--xato .oj-orqa { opacity: 1; transition: opacity 0s 0.6s; }
+.oj--xotira.oj--ochiq .oj-el--xato .oj-yozuv { opacity: 0; transition: opacity 0s 0.6s; }
+@keyframes oj-agdar { 50% { transform: rotateY(90deg); } }
+.oj--savat { --fon: url('/rasm/oyin/el/fon-ombor.webp'); }
+.oj--savat .oj-rs { --tx: 51%; --ty: 58%; --tw: 52%; --th: 46%; }
+.oj--yogoch { --fon: url('/rasm/oyin/el/fon-ustaxona.webp'); }
+.oj--yogoch .oj-rs { --ty: 50%; --tw: 84%; --th: 76%; --yr: #3b2a12; }
+.oj--bordoska { --fon: url('/rasm/oyin/el/fon-sinf.webp'); padding-top: clamp(60px, 10vh, 120px); }
+.oj--bordoska .oj-rs { --ty: 42%; --tw: 80%; --th: 48%; --yr: #fff; }
+.oj.oj--bordoska .oj-rs .oj-yozuv { font-family: 'Fredoka', system-ui, sans-serif; text-shadow: 0 0 1px rgb(255 255 255 / 60%); }
+.oj-bshar { position: absolute; left: 50%; bottom: 96%; width: 34%; translate: -50% 0; transform-origin: 50% 100%; animation: oj-chiqib 2.6s ease-in-out infinite; animation-delay: calc(var(--j) * -0.6s); }
+.oj-bshar img { display: block; width: 100%; }
+.oj--bordoska.oj--ochiq .oj-el--xato .oj-bshar { animation: oj-yorildi 0.35s 0.2s ease-in both; }
+@keyframes oj-yorildi { 60% { scale: 1.3; opacity: 0.8; } 100% { scale: 0; opacity: 0; } }
+.oj--zina { --fon: url('/rasm/oyin/el/fon-zina.webp'); padding-bottom: clamp(20px, 4vh, 50px); }
+.oj--zina .oj-rs { --ty: 62%; --tw: 74%; --th: 50%; }
+.oj--zina .oj-yuguruvchi { bottom: auto; top: 18%; left: 8%; }
+.oj--zina.oj--ochiq .oj-yuguruvchi { left: calc((var(--c) + 0.5) / var(--n) * 100%); top: 30%; transition: left 1.4s ease-in-out, top 1.4s ease-in-out; }
+/* sud: bolg'a to'g'ri qutiga uradi */
+.oj--quti .oj-bolga--sud { right: auto; top: auto; bottom: 46%; left: calc((var(--c) + 0.62) / var(--n) * 100%); width: clamp(80px, 8vw, 150px); opacity: 0; animation: none; }
+.oj--quti.oj--ochiq .oj-bolga--sud { animation: oj-bolga 1s 0.2s ease-in both; }
+/* teleshou: projektor to'g'ri podiumni yoritadi */
+.oj-nur { position: absolute; inset: 0; pointer-events: none; opacity: 0; background: radial-gradient(ellipse 14% 70% at calc((var(--c) + 0.5) / var(--n) * 100%) 40%, rgb(255 244 200 / 55%), transparent 70%); }
+.oj--podium.oj--ochiq .oj-nur { opacity: 1; transition: opacity 0.6s 0.2s; }
+
+/* 17.12 (23 karta, 19A): qolgan 14 o'yin telefonda ham o'z rasmi va foni bilan */
+.oj-tel--podium .o-jav.o-k0 { --ti: url('/rasm/oyin/el/podium-0.webp'); }
+.oj-tel--podium .o-jav.o-k1 { --ti: url('/rasm/oyin/el/podium-1.webp'); }
+.oj-tel--podium .o-jav.o-k2 { --ti: url('/rasm/oyin/el/podium-2.webp'); }
+.oj-tel--podium .o-jav.o-k3 { --ti: url('/rasm/oyin/el/podium-3.webp'); }
+.oj-tel--taxta .o-jav.o-k0 { --ti: url('/rasm/oyin/el/taxta-0.webp'); }
+.oj-tel--taxta .o-jav.o-k1 { --ti: url('/rasm/oyin/el/taxta-1.webp'); }
+.oj-tel--taxta .o-jav.o-k2 { --ti: url('/rasm/oyin/el/taxta-2.webp'); }
+.oj-tel--taxta .o-jav.o-k3 { --ti: url('/rasm/oyin/el/taxta-3.webp'); }
+.oj-tel--varaq .o-jav.o-k0 { --ti: url('/rasm/oyin/el/varaq-0.webp'); }
+.oj-tel--varaq .o-jav.o-k1 { --ti: url('/rasm/oyin/el/varaq-1.webp'); }
+.oj-tel--varaq .o-jav.o-k2 { --ti: url('/rasm/oyin/el/varaq-2.webp'); }
+.oj-tel--varaq .o-jav.o-k3 { --ti: url('/rasm/oyin/el/varaq-3.webp'); }
+.oj-tel--papka .o-jav.o-k0 { --ti: url('/rasm/oyin/el/papka-0.webp'); }
+.oj-tel--papka .o-jav.o-k1 { --ti: url('/rasm/oyin/el/papka-1.webp'); }
+.oj-tel--papka .o-jav.o-k2 { --ti: url('/rasm/oyin/el/papka-2.webp'); }
+.oj-tel--papka .o-jav.o-k3 { --ti: url('/rasm/oyin/el/papka-3.webp'); }
+.oj-tel--quti .o-jav.o-k0 { --ti: url('/rasm/oyin/el/quti-0.webp'); }
+.oj-tel--quti .o-jav.o-k1 { --ti: url('/rasm/oyin/el/quti-1.webp'); }
+.oj-tel--quti .o-jav.o-k2 { --ti: url('/rasm/oyin/el/quti-2.webp'); }
+.oj-tel--quti .o-jav.o-k3 { --ti: url('/rasm/oyin/el/quti-3.webp'); }
+.oj-tel--arqon .o-jav.o-k0 { --ti: url('/rasm/oyin/el/arqon-0.webp'); }
+.oj-tel--arqon .o-jav.o-k1 { --ti: url('/rasm/oyin/el/arqon-1.webp'); }
+.oj-tel--arqon .o-jav.o-k2 { --ti: url('/rasm/oyin/el/arqon-2.webp'); }
+.oj-tel--arqon .o-jav.o-k3 { --ti: url('/rasm/oyin/el/arqon-3.webp'); }
+.oj-tel--konvert .o-jav.o-k0 { --ti: url('/rasm/oyin/el/konvert-0.webp'); }
+.oj-tel--konvert .o-jav.o-k1 { --ti: url('/rasm/oyin/el/konvert-1.webp'); }
+.oj-tel--konvert .o-jav.o-k2 { --ti: url('/rasm/oyin/el/konvert-2.webp'); }
+.oj-tel--konvert .o-jav.o-k3 { --ti: url('/rasm/oyin/el/konvert-3.webp'); }
+.oj-tel--kitob .o-jav.o-k0 { --ti: url('/rasm/oyin/el/kitob-0.webp'); }
+.oj-tel--kitob .o-jav.o-k1 { --ti: url('/rasm/oyin/el/kitob-1.webp'); }
+.oj-tel--kitob .o-jav.o-k2 { --ti: url('/rasm/oyin/el/kitob-2.webp'); }
+.oj-tel--kitob .o-jav.o-k3 { --ti: url('/rasm/oyin/el/kitob-3.webp'); }
+.oj-tel--karta .o-jav.o-k0 { --ti: url('/rasm/oyin/el/karta-0.webp'); }
+.oj-tel--karta .o-jav.o-k1 { --ti: url('/rasm/oyin/el/karta-1.webp'); }
+.oj-tel--karta .o-jav.o-k2 { --ti: url('/rasm/oyin/el/karta-2.webp'); }
+.oj-tel--karta .o-jav.o-k3 { --ti: url('/rasm/oyin/el/karta-3.webp'); }
+.oj-tel--xotira .o-jav.o-k0 { --ti: url('/rasm/oyin/el/karta-0.webp'); }
+.oj-tel--xotira .o-jav.o-k1 { --ti: url('/rasm/oyin/el/karta-1.webp'); }
+.oj-tel--xotira .o-jav.o-k2 { --ti: url('/rasm/oyin/el/karta-2.webp'); }
+.oj-tel--xotira .o-jav.o-k3 { --ti: url('/rasm/oyin/el/karta-3.webp'); }
+.oj-tel--savat .o-jav.o-k0 { --ti: url('/rasm/oyin/el/savat-0.webp'); }
+.oj-tel--savat .o-jav.o-k1 { --ti: url('/rasm/oyin/el/savat-1.webp'); }
+.oj-tel--savat .o-jav.o-k2 { --ti: url('/rasm/oyin/el/savat-2.webp'); }
+.oj-tel--savat .o-jav.o-k3 { --ti: url('/rasm/oyin/el/savat-3.webp'); }
+.oj-tel--yogoch .o-jav.o-k0 { --ti: url('/rasm/oyin/el/yogoch-0.webp'); }
+.oj-tel--yogoch .o-jav.o-k1 { --ti: url('/rasm/oyin/el/yogoch-1.webp'); }
+.oj-tel--yogoch .o-jav.o-k2 { --ti: url('/rasm/oyin/el/yogoch-2.webp'); }
+.oj-tel--yogoch .o-jav.o-k3 { --ti: url('/rasm/oyin/el/yogoch-3.webp'); }
+.oj-tel--bordoska .o-jav.o-k0 { --ti: url('/rasm/oyin/el/bordoska-0.webp'); }
+.oj-tel--bordoska .o-jav.o-k1 { --ti: url('/rasm/oyin/el/bordoska-1.webp'); }
+.oj-tel--bordoska .o-jav.o-k2 { --ti: url('/rasm/oyin/el/bordoska-2.webp'); }
+.oj-tel--bordoska .o-jav.o-k3 { --ti: url('/rasm/oyin/el/bordoska-3.webp'); }
+.oj-tel--zina .o-jav.o-k0 { --ti: url('/rasm/oyin/el/zina-0.webp'); }
+.oj-tel--zina .o-jav.o-k1 { --ti: url('/rasm/oyin/el/zina-1.webp'); }
+.oj-tel--zina .o-jav.o-k2 { --ti: url('/rasm/oyin/el/zina-2.webp'); }
+.oj-tel--zina .o-jav.o-k3 { --ti: url('/rasm/oyin/el/zina-3.webp'); }
+.oj-tel--podium .o-jav::before,
+.oj-tel--taxta .o-jav::before,
+.oj-tel--varaq .o-jav::before,
+.oj-tel--papka .o-jav::before,
+.oj-tel--quti .o-jav::before,
+.oj-tel--arqon .o-jav::before,
+.oj-tel--konvert .o-jav::before,
+.oj-tel--kitob .o-jav::before,
+.oj-tel--karta .o-jav::before,
+.oj-tel--xotira .o-jav::before,
+.oj-tel--savat .o-jav::before,
+.oj-tel--yogoch .o-jav::before,
+.oj-tel--bordoska .o-jav::before,
+.oj-tel--zina .o-jav::before {
+  content: '';
+  flex: none;
+  width: 64px;
+  height: 58px;
+  background: var(--ti) center / contain no-repeat;
+  filter: drop-shadow(0 3px 3px rgb(0 0 0 / 30%));
+}
+.oj--bordoska .oj-son { color: #ffd43b; }

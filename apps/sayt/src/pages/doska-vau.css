@@ -1662,3 +1662,19 @@ html.bayram .jl-doska .ds-pod strong {
 .ip--sandiq .ip-ulov { height: clamp(34px, 5.6vh, 60px); }
 .ip--urur .ip-ulov { height: clamp(56px, 9.5vh, 100px); }
 .ip--poyezd .ip-ulov { height: clamp(48px, 8vh, 86px); }
+
+/* 17.12: qolgan 14 o'yin — telefon foni doskadagi bilan bir xil */
+.jl.jl--ts-podium { --ts-fon: url('/rasm/oyin/el/fon-studiya.webp') center / cover no-repeat; }
+.jl.jl--ts-taxta { --ts-fon: url('/rasm/oyin/el/fon-millioner.webp') center / cover no-repeat; }
+.jl.jl--ts-varaq { --ts-fon: url('/rasm/oyin/el/fon-kutubxona.webp') center / cover no-repeat; }
+.jl.jl--ts-papka { --ts-fon: url('/rasm/oyin/el/fon-ofis.webp') center / cover no-repeat; }
+.jl.jl--ts-quti { --ts-fon: url('/rasm/oyin/el/fon-sud.webp') center / cover no-repeat; }
+.jl.jl--ts-arqon { --ts-fon: url('/rasm/oyin/el/fon-tog.webp') center / cover no-repeat; }
+.jl.jl--ts-konvert { --ts-fon: url('/rasm/oyin/el/fon-tergov.webp') center / cover no-repeat; }
+.jl.jl--ts-kitob { --ts-fon: url('/rasm/oyin/el/fon-kodeks.webp') center / cover no-repeat; }
+.jl.jl--ts-karta { --ts-fon: url('/rasm/oyin/el/fon-karta.webp') center / cover no-repeat; }
+.jl.jl--ts-xotira { --ts-fon: url('/rasm/oyin/el/fon-xotira.webp') center / cover no-repeat; }
+.jl.jl--ts-savat { --ts-fon: url('/rasm/oyin/el/fon-ombor.webp') center / cover no-repeat; }
+.jl.jl--ts-yogoch { --ts-fon: url('/rasm/oyin/el/fon-ustaxona.webp') center / cover no-repeat; }
+.jl.jl--ts-bordoska { --ts-fon: url('/rasm/oyin/el/fon-sinf.webp') center / cover no-repeat; }
+.jl.jl--ts-zina { --ts-fon: url('/rasm/oyin/el/fon-zina.webp') center / cover no-repeat; }
