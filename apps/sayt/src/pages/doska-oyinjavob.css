@@ -46,7 +46,11 @@
 }
 .oj-yozuv span {
   min-width: 0;
-  overflow-wrap: anywhere;
+  /* 16.12 (Sultan skrinshoti: «Tergovchinin g»): so'z o'rtasidan bo'linmaydi */
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: manual;
+  text-wrap: balance;
 }
 .oj-son {
   margin-left: auto;

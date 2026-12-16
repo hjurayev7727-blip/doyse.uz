@@ -879,7 +879,8 @@
   font: 700 clamp(18px, 4.8vw, 24px) / 1.2 var(--f-sarlavha);
 }
 .o-savol .o-jav span {
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
+  word-break: normal;
 }
 
 /* sinovdan keyin: kirish ekrani o'z qatlamida, panel matni to'q ko'k */
@@ -1449,3 +1450,50 @@ html.bayram .jl-doska .ds-pod strong {
 /* mem pufakchasi qo'shni qator mashinalari ostida qolmasin */
 .ip-q { position: relative; }
 .ip-q:has(.ip-mem) { z-index: 4; }
+
+/* 16.12 (47 karta 48A, 49A, 50/51): ikonka + bir so'z, «Avto» yozuvi, bosqichlar pillasi */
+.jl-kop .jl-asboblar .jl-chiq {
+  width: auto;
+  min-width: 64px;
+  height: auto;
+  padding: 8px 6px 6px;
+  display: inline-grid;
+  justify-items: center;
+  gap: 3px;
+  border-radius: 12px;
+}
+.jl-kop .jl-asboblar .jl-chiq small {
+  font: 600 11.5px/1 var(--f-matn);
+  white-space: nowrap;
+}
+.jl-avto-yozuv {
+  align-self: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #e3f6dd;
+  color: #1d6b0a;
+  font: 700 12px/1 var(--f-matn);
+  cursor: default;
+}
+.ds-vau__chip--b {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  cursor: pointer;
+  max-width: min(70vw, 620px);
+}
+.ds-vau__chip--b b {
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ds-vau__chip--b small {
+  opacity: 0.75;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.ds-vau__chip--b:hover {
+  background: #22335c;
+}

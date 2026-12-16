@@ -54,7 +54,13 @@ export default async function efir({ p }) {
   const ochiqDars = (r.les || []).find(x => x.id === r.live?.id);
   const ochiq = ochiqDars && !r.live.sinov && r.live.codes?.length ? r.live : null;
   const eski = ochiq && Date.now() - ochiq.ts > 3 * 36e5; // xonalar 3 soatdan keyin yopiladi — davom ettirib bo'lmaydi
-  if (ochiq && !KORIK() && (ochiq.id !== l.id || sinovda || eski)) return { title: l.nm, node: yakunlanmagan(ochiq, ochiqDars.nm, (r.guruhlar || []).find(g => g.c === ochiq.cls)?.nom || '', eski) };
+  // 16.12 (47 karta, 12A): «Yakunlanmagan dars bor» sahifasi yo'q — oldingi dars natijasi saqlanib yakunlanadi, yangisi darhol boshlanadi
+  if (ochiq && !KORIK() && (ochiq.id !== l.id || sinovda || eski)) {
+    const y = await api('web.dars.live', { token: S.token, id: ochiq.id, end: 1, codes: ochiq.codes, cls: ochiq.cls || '', clsNom: (r.guruhlar || []).find(g => g.c === ochiq.cls)?.nom || '' });
+    if (!y.ok && y.err !== 'tugagan') return { title: l.nm, node: h('div.sahifa', sarlavha({ yol, nom: l.nm }), xato('«' + ochiqDars.nm + '» darsi yakunlanmadi: ' + xatoMatni(y.err))) };
+    xabarnoma('«' + ochiqDars.nm + '» yakunlandi, natijasi saqlandi');
+    r.live = null;
+  }
   if (!l.sg.length) return { title: l.nm, node: h('div.sahifa', sarlavha({ yol, nom: l.nm }), h('p.imt-ogoh', 'Darsda bosqich yo‘q. Avval muharrirda bosqich qo‘shing.'), tugma('Muharrir', { href: '/studiya/dars/' + l.id })) };
   // sahifa yangilangan yoki xonadan qaytilgan — o'sha bosqichdan. Tashlab ketilgan repetitsiya haqiqiy darsga aylanmaydi (natija saqlanmay qolardi)
   const k = r.live?.id === l.id && !!r.live.sinov === sinovda ? r.live : null;
@@ -69,7 +75,13 @@ export default async function efir({ p }) {
   EF.clsNom = G.find(g => g.c === EF.cls)?.nom || '';
   // S55 (13.12): dars boshida ustoz guruhni tanlaydi (yoki «Ochiq seminar»); guruhi yo'q ustozda tanlov chiqmaydi
   EF.sinov = sinovda ? 1 : 0; // 15.12: repetitsiya — natija saqlanmaydi
-  if (!k && G.length && !EF.sinov) return { title: 'Doska: ' + l.nm, node: guruhTanla(l, EF, G) };
+  // 16.12 (47 karta, 13A, 14A): guruh kartadagi «Guruh ▾» tanlovidan keladi (?cls=), aks holda oxirgi tanlangani; guruhsiz — Ochiq seminar
+  if (!k && G.length && !EF.sinov) {
+    const q = new URLSearchParams(location.search).get('cls') ?? localStorage.getItem('dy_ef_cls') ?? '';
+    const g = q === '0' ? null : G.find(x => x.c === q) || G[0];
+    EF.cls = g?.c || '';
+    EF.clsNom = g?.nom || '';
+  }
   if (!k) liveSet(EF);
   // jamoalar soni ham davom etadi (boshqa qurilmada ham): oxirgi xonadan olinadi. Doska o'yinida 2 — standart qiymat, ustoz tanlovi emas
   else if (EF.codes.length) {
@@ -78,43 +90,6 @@ export default async function efir({ p }) {
     if (!(x.o?.rj === 'dg' && jam === 2)) EF.jamoa = jam;
   }
   return { title: 'Doska: ' + l.nm, node: doska(l, EF) };
-}
-
-function guruhTanla(l, EF, G) {
-  const ildiz = h('div.sahifa.ef-guruh');
-  const tanla = (c, nom) => {
-    EF.cls = c;
-    EF.clsNom = nom;
-    liveSet(EF);
-    ildiz.replaceWith(doska(l, EF));
-  };
-  mount(
-    ildiz,
-    sarlavha({ yol: [{ nom: 'Darslarim', url: '/studiya/darslar' }], nom: l.nm }),
-    h('p.ef-guruh__savol', 'Dars qaysi guruh bilan o‘tadi? Uyga vazifa butun guruhga boradi, kelmaganlar «qatnashmadi» deb belgilanadi.'),
-    h(
-      'div.ef-guruh__ruyxat',
-      G.map(g => h('button.karta.ef-guruh__k', { type: 'button', onclick: () => tanla(g.c, g.nom) }, ikon('odamlar', { o: 22 }), h('strong', g.nom), h('small', g.n != null ? g.n + ' a’zo · vazifa butun guruhga' : 'Vazifa butun guruhga'))),
-      h('button.karta.ef-guruh__k.ef-guruh__k--ochiq', { type: 'button', onclick: () => tanla('', '') }, ikon('qr', { o: 22 }), h('strong', 'Ochiq seminar'), h('small', 'Kod bilan kim kirsa — o‘sha qatnashadi')),
-    ),
-  );
-  return ildiz;
-}
-
-/** Boshqa (yoki kechagi) dars yakunlanmay qolgan: davom ettirish yoki natijasini saqlab yopish. */
-function yakunlanmagan(L, nm, clsNom, eski) {
-  const yop = async e => {
-    e.currentTarget.disabled = true;
-    const r = await api('web.dars.live', { token: S.token, id: L.id, end: 1, codes: L.codes, cls: L.cls || '', clsNom });
-    if (r.ok || r.err === 'tugagan') return bor(location.pathname + location.search, { almashtir: true, qayta: true });
-    e.target.closest('button').disabled = false;
-    xabarnoma('Yakunlanmadi: ' + xatoMatni(r.err), 'xato');
-  };
-  return h(
-    'div.sahifa.ef-guruh',
-    sarlavha({ yol: [{ nom: 'Darslarim', url: '/studiya/darslar' }], nom: 'Yakunlanmagan dars bor' }),
-    h('section.dm-karta', h('h2.dm-sar', nm), h('div.qator-amal', eski ? null : tugma('Davom ettirish', { href: '/studiya/dars/' + L.id + '/efir' }), tugma('Natijani saqlab yakunlash', { tur: eski ? 'sariq' : 'oq', ikonka: 'tasdiq', onclick: yop }))),
-  );
 }
 
 const KORIK = () => new URLSearchParams(location.search).get('korik') === '1' && parent !== window; // muharrirdagi «Talaba ko'zi bilan» oynasi ichida
@@ -187,6 +162,7 @@ function doska(l, EF) {
     const r = await doskaSahifa(c, {
       ichki: true,
       nomlar: [s().name], // doskada o'yin turi emas, dars bosqichining nomi (masalan «Kirish so'rovi»)
+      bosqich: { matn: EF.i + 1 + ' / ' + l.sg.length + ' · ' + s().name, och: () => ildiz.classList.toggle('ef--rel-ochiq') },
       qayt: () => ((EF.ichki = ''), chiz()),
       bitta: s().t === 'doska',
       keyingi: keyingiBosqich,
@@ -280,8 +256,6 @@ function doska(l, EF) {
   /* ---- bosqich ko'rinishlari ---- */
   // S1: dars PIN i bitta — bosqichlar orasida ham ko'rinib turadi
   const kodQuti = (c = EF.code || EF.codes.at(-1)) => (c ? h('div.ef-kod', h('span', 'Telefonda: ', h('strong', location.host + '/kod')), h('b', c.slice(0, 3) + ' ' + c.slice(3))) : tugma('Telefonlarni ulash', { tur: 'oq', kichik: true, ikonka: 'qr', onclick: pult }));
-  // 16.12 (Sultan, 2-karta): tezlik faqat Sozlamalar menyusida — ekranda tanlov yo'q
-  const tezlikTanla = () => h('label.ef-jamoa', h('span', 'Tezlik'), h('select.kiritma.kiritma--kichik', { 'aria-label': 'Savol vaqti', onchange: e => localStorage.setItem(TEZ_K, e.target.value) }, TEZLIK.map(([t, n]) => h('option', { value: t, selected: t === tezlik() }, n))));
   const katta = (nom, izoh, ...q) => h('section.ef-katta', h('h1', nom), izoh ? h('p.ef-izoh', izoh) : null, ...q);
 
   const KORINISH = {
@@ -296,6 +270,13 @@ function doska(l, EF) {
           h('h1', x.name),
           h('p', OYIN_QOIDA[x.k] || SAHNALAR[x.k]?.izoh || OYINLAR.find(o => o[0] === x.k)?.[2] || 'Tez va to‘g‘ri javob — ko‘proq ball'),
           h('p.ef-tan__meta', x.n + ' savol · ' + daqiqa(x) + ' daqiqa'),
+          // 16.12 (47 karta, 43A): jamoa bo'lib o'ynash — o'yin muqovasida
+          h(
+            'div.ef-tan__jamoa',
+            { role: 'radiogroup', 'aria-label': 'Jamoa bo‘lib o‘ynash' },
+            h('span', 'Jamoa'),
+            ...[0, 2, 3, 4].map(n => h('button.chip', { type: 'button', role: 'radio', 'aria-checked': String((EF.jamoa || 0) === n), onclick: e => ((EF.jamoa = n), [...e.currentTarget.parentNode.querySelectorAll('button')].forEach(b => b.setAttribute('aria-checked', String(b === e.currentTarget)))) }, n ? n + ' jamoa' : 'Yo‘q')),
+          ),
         );
       return katta(
         x.name,
@@ -522,25 +503,18 @@ function doska(l, EF) {
     const x = s();
     if (EF.yakun) return;
     const oxirgi = EF.i >= l.sg.length - 1;
+    // 16.12 (47 karta 37A, 45A, 50/51): tepada — chiqish, «1 / 3 · bosqich nomi» (bosilsa bosqichlar ro'yxati), Telefon pult va To'liq ekran ikonkalari.
+    // Sozlamalar menyusi yo'q: o'yin sozlamalari doskadagi bitta panelda, Jamoa — o'yin muqovasida, Yakunlash — pastki chiziqda.
     mount(
       sarl,
-      h('button.jl-chiq', { type: 'button', 'aria-label': 'Doskadan chiqish', onclick: () => chiq('/studiya/dars/' + l.id) }, ikon('yop', { o: 20 })),
-      h('div.ef-sar__nom', h('small', EF.i + 1 + ' / ' + l.sg.length + ' · ' + (TURLAR[x.t]?.[0] || x.t)), h('strong', l.nm)),
+      h('button.jl-chiq', { type: 'button', 'aria-label': 'Doskadan chiqish', title: 'Chiqish', onclick: () => chiq('/studiya') }, ikon('yop', { o: 20 })),
+      h('button.ef-bosqich', { type: 'button', 'aria-expanded': String(ildiz.classList.contains('ef--rel-ochiq')), title: 'Bosqichlar', onclick: e => e.currentTarget.setAttribute('aria-expanded', String(ildiz.classList.toggle('ef--rel-ochiq'))) }, ikon('menyu', { o: 16 }), h('b', EF.i + 1 + ' / ' + l.sg.length), h('span', x.name)),
       EF.sinov ? h('span.belgi', 'Repetitsiya') : null,
       EF.clsNom ? h('span.belgi.ef-guruh__belgi', EF.clsNom) : null,
-      // 16.12 (Sultan, 1-karta): efir ham doska uslubida — ikkinchi darajali tugmalar «Sozlamalar» menyusida
       h(
-        'details.ef-menyu',
-        h('summary.btn.btn--oq.btn--kichik', { 'aria-label': 'Sozlamalar' }, ikon('sozlama', { o: 18 }), h('span', 'Sozlamalar')),
-        h(
-          'div.ef-menyu__ichi',
-          tugma('Telefon pult', { tur: 'oq', kichik: true, ikonka: 'qr', onclick: pultQr }),
-          tugma('To‘liq ekran', { tur: 'oq', kichik: true, ikonka: 'oyna', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : ildiz.requestFullscreen?.()) }),
-          savolli(x) && !x.tm ? tezlikTanla() : null,
-          // S15 (12.12): jamoa rejimi — ustoz tanlasa (keyingi o'yin xonasidan)
-          h('label.ef-jamoa', h('span', 'Jamoa'), h('select.kiritma.kiritma--kichik', { 'aria-label': 'Jamoa rejimi', onchange: e => (EF.jamoa = Number(e.target.value)) }, [0, 2, 3, 4].map(n => h('option', { value: n, selected: (EF.jamoa || 0) === n }, n ? n + ' jamoa' : 'Yo‘q')))),
-          oxirgi ? null : tugma('Darsni yakunlash', { tur: 'oq', kichik: true, ikonka: 'tasdiq', onclick: () => yakunla(false) }),
-        ),
+        'span.ef-ikon',
+        h('button.jl-chiq', { type: 'button', 'aria-label': 'Telefon pult', title: 'Telefon pult', onclick: pultQr }, ikon('qr', { o: 20 }), h('small', 'Pult')),
+        h('button.jl-chiq', { type: 'button', 'aria-label': 'To‘liq ekran', title: 'To‘liq ekran', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : ildiz.requestFullscreen?.()) }, ikon('oyna', { o: 20 }), h('small', 'Ekran')),
       ),
     );
     mount(rels, l.sg.map((y, i) => h('button.ef-rel' + (i === EF.i ? '.ef-rel--faol' : i < EF.i ? '.ef-rel--otdi' : ''), { type: 'button', 'aria-current': i === EF.i ? 'step' : null, onclick: () => go(i) }, h('span', String(i + 1)), h('b', y.name))));
@@ -549,9 +523,8 @@ function doska(l, EF) {
     const mk = x.t === 'zanjir' ? x.k : { kazus: 'court', taqdim: 'kodeks', qoida: 'kodeks', video: 'kodeks', uy: 'kodeks', belgi: 'dalil', jadval: 'tas' }[x.t] || 'quiz';
     ildiz.style.setProperty('--sahna-rasm', 'url(/rasm/oyin/' + mk + '.webp)');
     ildiz.style.setProperty('--sahna-rang', sahnaRangi(mk) || '#14213d');
-    ildiz.classList.remove('ef--rel-ochiq'); // o'yin paytida ortiqcha sarlavha va pastki qator yashiriladi
     if (!EF.ichki) mount(asosiy, (KORINISH[x.t] || (() => katta(x.name, '')))());
-    mount(oyoq, tugma('Oldingi', { tur: 'oq', onclick: () => go(EF.i - 1), disabled: EF.i === 0 }), h('span.ef-bo', l.sg.map((y, i) => h('i' + (i === EF.i ? '.faol' : i < EF.i ? '.otdi' : ''), { title: y.name }))), oxirgi ? (x.t === 'uy' ? null : tugma('Darsni yakunlash', { ikonka: 'tasdiq', onclick: () => yakunla(true) })) : tugma('Keyingi bo‘lim', { ikonka: 'strelka', onclick: keyingiBosqich }));
+    mount(oyoq, tugma('Oldingi', { tur: 'oq', onclick: () => go(EF.i - 1), disabled: EF.i === 0 }), h('span.ef-bo', l.sg.map((y, i) => h('i' + (i === EF.i ? '.faol' : i < EF.i ? '.otdi' : ''), { title: y.name }))), oxirgi ? (x.t === 'uy' ? null : tugma('Darsni yakunlash', { ikonka: 'tasdiq', onclick: () => yakunla(true) })) : h('span.ef-oyoq__ong', tugma('Yakunlash', { tur: 'oq', kichik: true, ikonka: 'tasdiq', onclick: () => yakunla(false) }), tugma('Keyingi bo‘lim', { ikonka: 'strelka', onclick: keyingiBosqich })));
   }
 
   // S12 (13.12): ustoz telefoni pult — doskadagi QR → /studiya/pult; buyruqlar har 2 soniyada o'qiladi
@@ -604,9 +577,7 @@ function doska(l, EF) {
       if (n % 2 === 1) pultOqi();
     }, 1000),
   );
-  // 16.12 (vau, 5-karta): o'yin paytida chapdagi bosqichlar yashirin — pastki burchakdagi tugma bilan ochiladi
-  const relTugma = h('button.ef-rel-tugma', { type: 'button', 'aria-label': 'Bosqichlar', title: 'Bosqichlar', onclick: () => ildiz.classList.toggle('ef--rel-ochiq') }, ikon('menyu', { o: 20 }), h('span', 'Bosqichlar'));
-  mount(ildiz, h('div.ef-fon', { 'aria-hidden': 'true' }), h('header.ef-sarlavha', sarl), xabar, h('div.ef-tana', rels, asosiy), oyoq, relTugma);
+  mount(ildiz, h('div.ef-fon', { 'aria-hidden': 'true' }), h('header.ef-sarlavha', sarl), xabar, h('div.ef-tana', rels, asosiy), oyoq);
   chiz();
   if (KORIK() && !EF.codes.length) setTimeout(() => (XONALI.includes(s().t) ? xonaOch() : s().t === 'yoqlama' || pult()), 300); // ko'rik: telefon ulanishi uchun xona o'zi ochiladi
   else setTimeout(tekshir, 300);
