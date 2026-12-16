@@ -16,10 +16,12 @@ import { bayrammi } from '../core/bayram.js';
 import { sahnaRangi, SAHNALAR } from './doska-sahna.js';
 import { OYIN_QOIDA } from './doska-oyinjavob.js';
 import { TURLAR, OYINLAR, oyinNomi, daqiqa, nomYangila } from '../core/darsQurish.js';
+import { slaydKorinish, sorovSlayd, mp4Url, sertifikat } from './maruza-slayd.js';
 
 const QA = ['zanjir', 'sorov', 'doska'];
 const XONALI = [...QA, 'nazorat', 'sem']; // har biri o'yin xonasi ochadi
-const JAVOB = ['ochiq', 'ovoz', 'bulut', 'belgi', 'jadval'];
+const JAVOB = ['ochiq', 'ovoz', 'bulut', 'belgi', 'jadval', 'sudya', 'shart'];
+const J_T = ['taqdim', 'daraxt']; // slayd yoki tugun raqami (EF.j) bilan javob yig'iladigan bosqichlar
 const TAVSIF = { quiz: 'Tez javob — ko‘proq ball', mill: 'Narvon bo‘ylab, 50/50 yordam', court: 'Ayblov va Himoya', race: 'Har to‘g‘ri javob — oldinga' };
 const RANG = ['#e21b3c', '#1368ce', '#d89e00', '#26890c', '#7b3fbf', '#0e8f8f'];
 const DAY = 864e5;
@@ -135,6 +137,9 @@ function doska(l, EF) {
   function go(i) {
     EF.ichki = '';
     EF.baholash = false;
+    EF.yol = [];
+    EF.natija = '';
+    EF.tr = null;
     EF.i = Math.max(0, Math.min(l.sg.length - 1, i));
     EF.j = 0;
     EF.code = XONALI.includes(l.sg[EF.i].t) ? '' : EF.code; // o'yin bosqichi — yangi xona; qolganlarida pult kodi saqlanadi
@@ -155,7 +160,7 @@ function doska(l, EF) {
     return r.code;
   }
   // G20: o'yin doskasi shu ekranning o'rtasida ochiladi (chapda bosqichlar qoladi) — /doska ga o'tib-qaytish yo'q
-  const doskagaOt = async c => {
+  const doskagaOt = async (c, opt = {}) => {
     EF.ichki = c;
     const { doskaSahifa } = await import('./jonli.js');
     const i = EF.i;
@@ -165,8 +170,8 @@ function doska(l, EF) {
       bosqich: { matn: EF.i + 1 + ' / ' + l.sg.length + ' · ' + s().name, och: () => ildiz.classList.toggle('ef--rel-ochiq') },
       qayt: () => ((EF.ichki = ''), chiz()),
       bitta: s().t === 'doska',
-      keyingi: keyingiBosqich,
-      keyingiNom: oxirgiBosqich() ? 'Darsni yakunlash' : 'Keyingi bo‘lim',
+      keyingi: opt.keyingi || keyingiBosqich,
+      keyingiNom: opt.keyingiNom || (oxirgiBosqich() ? 'Darsni yakunlash' : 'Keyingi bo‘lim'),
     });
     if (EF.ichki !== c || EF.i !== i) return; // yuklanguncha boshqa bosqich tanlangan
     mount(asosiy, r.node);
@@ -318,6 +323,8 @@ function doska(l, EF) {
       return h('section.ef-katta.ef-katta--chap', h('h1', s().name), joy);
     },
     video: () => {
+      // 17.12: mp4 — saytning o'zida (YouTube va reklamasiz)
+      if (s().mp4) return h('section.ef-katta', h('h1', s().name), h('div.ef-video', h('video', { src: mp4Url(s().mp4), poster: s().pos ? mp4Url(s().pos) : null, controls: true, playsinline: true, preload: 'metadata' })));
       const joy = h('div.ef-video', h('p.kichik', 'Yuklanmoqda…'));
       (s().yt ? Promise.resolve(s().yt) : bir('vd', () => apiGet('video', {}, { ttl: 3600_000 }).catch(() => ({}))).then(v => v?.v?.[l.set]?.yt)).then(yt =>
         mount(joy, yt ? h('iframe', { src: 'https://www.youtube-nocookie.com/embed/' + yt + '?rel=0', title: s().name, allow: 'fullscreen; picture-in-picture', allowfullscreen: true }) : h('p.ef-izoh', 'Bu mavzuga video yo‘q.')),
@@ -343,21 +350,137 @@ function doska(l, EF) {
       const j = Math.min(EF.j || 0, Math.max(0, SL.length - 1));
       const g = SL[j];
       const kalit = EF.i + '_' + j;
-      let tana;
-      if (!g) tana = h('p.ef-izoh', 'Slaydlar yo‘q — muharrirda «Taqdimot» bosqichini to‘ldiring.');
-      else if (g.k === 'q') {
-        const d = EF.d[kalit] || {};
-        const N = d.N || 0;
-        tana = [h('h2.ef-savol', g.q), ustunlar(g.o, d.c || [], N, EF.rv[kalit] ? g.c : -1), h('div.ef-amal', h('span.ef-n', N + ' javob'), tugma(EF.rv[kalit] ? 'Javobni yopish' : 'Javobni ochish', { tur: 'oq', kichik: true, onclick: () => ((EF.rv[kalit] = !EF.rv[kalit]), chiz()) }))];
-      } else if (g.k === 'p') tana = h('iframe.ef-pdf', { src: '/api/tq/' + g.f + '#toolbar=0&view=FitH', title: g.h || 'PDF' });
-      else tana = h('div.ef-slayd', g.h ? h('h2', g.h) : null, g.img ? h('img', { src: '/api/tq/' + g.img, alt: '' }) : null, g.txt ? g.txt.split('\n').map(t => h('p', t)) : null);
       const sl = d => () => {
         EF.j = Math.max(0, Math.min(SL.length - 1, j + d));
         liveSet(EF);
         chiz();
       };
-      return h('section.ef-katta.ef-katta--slayd', h('div.ef-slayd-ramka', tana), h('div.ef-amal', h('button.dm-kichik', { type: 'button', 'aria-label': 'Oldingi slayd', onclick: sl(-1), disabled: j === 0 }, '‹'), h('span', j + 1 + ' / ' + (SL.length || 1)), h('button.dm-kichik', { type: 'button', 'aria-label': 'Keyingi slayd', onclick: sl(1), disabled: j >= SL.length - 1 }, '›'), kodQuti()));
+      if (!g) return katta(x.name, 'Slaydlar yo‘q — muharrirda «Taqdimot» bosqichini to‘ldiring.');
+      // PDF — eski ko'rinishda (ramka ichida)
+      if (g.k === 'p') return h('section.ef-katta.ef-katta--slayd', h('div.ef-slayd-ramka', h('iframe.ef-pdf', { src: '/api/tq/' + g.f + '#toolbar=0&view=FitH', title: g.h || 'PDF' })), h('div.ef-amal', h('button.dm-kichik', { type: 'button', 'aria-label': 'Oldingi slayd', onclick: sl(-1), disabled: j === 0 }, '‹'), h('span', j + 1 + ' / ' + SL.length), h('button.dm-kichik', { type: 'button', 'aria-label': 'Keyingi slayd', onclick: sl(1), disabled: j >= SL.length - 1 }, '›'), kodQuti()));
+      // 17.12 (Sultan): slaydlar butun ekranda, pptx dagidek; so'rov ham shu ramkada
+      let tana;
+      if (g.k === 'q') {
+        const d = EF.d[kalit] || {};
+        tana = sorovSlayd(g, d.c || [], d.N || 0, !!EF.rv[kalit]);
+      } else tana = slaydKorinish(g);
+      const c = EF.code || EF.codes.at(-1);
+      return h(
+        'section.ef-katta.ef-katta--deck',
+        h(
+          'div.ef-deck',
+          tana,
+          h('i.ef-deck__iz', { style: { width: ((j + 1) * 100) / SL.length + '%' } }),
+          c ? h('div.ef-deck__kod', location.host + '/kod', h('b', c.slice(0, 3) + ' ' + c.slice(3))) : h('button.ef-deck__kod.ef-deck__kod--yoq', { type: 'button', onclick: pult }, 'Telefonlarni ulash'),
+          h(
+            'div.ef-deck__pult',
+            h('button.ef-deck__butun', { type: 'button', 'aria-label': 'Butun ekran', title: 'Butun ekran (F)', onclick: butunEkran }, ildiz.classList.contains('ef--butun') ? '⤡' : '⛶'),
+            g.k === 'q' ? h('button', { type: 'button', 'aria-label': EF.rv[kalit] ? 'Javobni yopish' : 'Javobni ochish', title: 'To‘g‘ri javob', style: { width: 'auto', padding: '0 1cqw', borderRadius: '99px', fontSize: '1cqw' }, onclick: () => ((EF.rv[kalit] = !EF.rv[kalit]), chiz()) }, EF.rv[kalit] ? 'Yopish' : 'Javob') : null,
+            h('button', { type: 'button', 'aria-label': 'Oldingi slayd', onclick: sl(-1), disabled: j === 0 }, '‹'),
+            h('span', j + 1 + ' / ' + SL.length),
+            h('button', { type: 'button', 'aria-label': 'Keyingi slayd', onclick: sl(1), disabled: j >= SL.length - 1 }, '›'),
+          ),
+        ),
+      );
     },
+  };
+  // 17.12: qaror daraxti — har tugunda talabalar Ha/Yo'q tanlaydi, ustoz ko'pchilik yo'lidan (yoki o'zi) yuradi; natija — modda
+  KORINISH.daraxt = () => {
+    const x = s();
+    const N = x.nd || [];
+    EF.yol ||= [];
+    const j = Math.min(EF.j || 0, Math.max(0, N.length - 1));
+    const d = EF.d[EF.i + '_' + j] || {};
+    const c = d.c || [0, 0];
+    const yur = v => {
+      const to = N[j]?.to?.[v];
+      EF.yol = [...EF.yol, [j, v]];
+      if (typeof to === 'number') ((EF.j = to), liveSet(EF));
+      else EF.natija = to;
+      chiz();
+    };
+    const qayta = () => ((EF.yol = []), (EF.natija = ''), (EF.j = 0), liveSet(EF), chiz());
+    const iz = h('ol.ef-dar__iz', EF.yol.map(([k, v]) => h('li', h('span', N[k]?.q), h('b', v ? 'Yo‘q' : 'Ha'))));
+    const tana = EF.natija
+      ? h('div.ef-dar__natija', ikon('tarozi', { o: 56 }), h('small', 'Qaror'), h('strong', EF.natija))
+      : h(
+          'div.ef-dar__tugun',
+          h('small', j + 1 + '-savol'),
+          h('h2', N[j]?.q),
+          ustunlar(['Ha', 'Yo‘q'], c, d.N || 0, -1),
+          h('div.ef-amal', h('span.ef-n', (d.N || 0) + ' javob'), tugma('Ha yo‘li', { tur: c[0] >= c[1] ? 'sariq' : 'oq', kichik: true, onclick: () => yur(0) }), tugma('Yo‘q yo‘li', { tur: c[1] > c[0] ? 'sariq' : 'oq', kichik: true, onclick: () => yur(1) })),
+        );
+    return h('section.ef-katta.ef-dar.ef-ixcham', x.txt ? h('p.ef-holat', x.txt) : null, h('h1.ef-h1-kichik', x.q || x.name), EF.yol.length ? iz : null, tana, h('div.ef-amal', EF.yol.length ? tugma('Boshidan', { tur: 'oq', kichik: true, onclick: qayta }) : null, kodQuti()));
+  };
+  // 17.12 (Sultan: Duel turnir): n savol 4 bosqichda; har bosqichdan keyin shu bosqich balli bo'yicha yarmi o'tadi, finalda chempion
+  const TR_NOM = ['Guruh bosqichi', 'Chorak final', 'Yarim final', 'Final'];
+  const trKalit = () => 'dy_turnir_' + l.id + '_' + EF.i;
+  const trSaqla = () => sessionStorage.setItem(trKalit(), JSON.stringify(EF.tr));
+  const trOl = () => {
+    try {
+      return JSON.parse(sessionStorage.getItem(trKalit()) || 'null');
+    } catch {
+      return null;
+    }
+  };
+  const trSavol = n => {
+    const u = [Math.round(n / 3), Math.round(n / 4), Math.round(n / 4)];
+    return [...u, Math.max(1, n - u[0] - u[1] - u[2])];
+  };
+  const doskaHolat = async () => {
+    const c = EF.codes.at(-1);
+    if (!c) return [];
+    const r = await api('live.state', { code: c, host: 1, token: S.token, stok: S.stok });
+    return r.board || [];
+  };
+  async function trBosh() {
+    const x = s();
+    const T = EF.tr;
+    if (!EF.codes.length) await pult();
+    const B = await doskaHolat();
+    T.s0 = Object.fromEntries(B.map(p => [p.n, p.s]));
+    const k = trSavol(x.n)[T.r];
+    const L = l.qs?.length ? ozSavollar() : null;
+    const off = trSavol(x.n).slice(0, T.r).reduce((a, b) => a + b, 0);
+    const manba = L ? { qs: [...L, ...L].slice(off, off + k), faqatOz: 1 } : { gid: await quizOf(l.set) };
+    if (manba.gid === '') return ayt('Bu mavzuda viktorina topilmadi.');
+    trSaqla();
+    const c = await xona({ ...manba, title: TR_NOM[T.r], tur: TR_NOM[T.r], tan: 1, sc: 'race', ...(T.qoldi ? { faqat: T.qoldi } : {}), o: { tema: bayrammi() ? 'yangiyil' : 'doyse', tm: l.o?.tm || 20, jam: 0, mk: 'q', mv: k, ...darsSoz() } });
+    if (c) doskagaOt(c, { keyingi: trNatija, keyingiNom: T.r === 3 ? 'Chempionni e’lon qilish' : 'Bosqich natijasi' });
+  }
+  async function trNatija() {
+    const T = EF.tr;
+    const B = await doskaHolat();
+    const ishtirok = T.qoldi || B.map(p => p.n);
+    const D = ishtirok.map(n => [n, (B.find(p => p.n === n)?.s || 0) - (T.s0[n] || 0)]).sort((a, b) => b[1] - a[1]);
+    const qoladi = T.r === 3 ? 1 : Math.max(Math.min(2, D.length), Math.ceil(D.length / 2));
+    T.tarix = [...(T.tarix || []), { nom: TR_NOM[T.r], D: D.slice(0, 30), o: qoladi }];
+    T.qoldi = D.slice(0, qoladi).map(d => d[0]);
+    T.r += 1;
+    if (T.r === 4 && T.qoldi[0]) {
+      T.champ = T.qoldi[0];
+      api('web.live.champ', { token: S.token, stok: S.stok, code: EF.codes.at(-1), n: T.champ, t: l.nm });
+    }
+    trSaqla();
+    EF.ichki = ''; // xona kodi qoladi: telefonlar natijani (chempionga — sertifikat) xonada ko'radi
+    chiz();
+  }
+  KORINISH.turnir = () => {
+    const x = s();
+    EF.tr ||= trOl() || { r: 0, qoldi: null, s0: {}, tarix: [] };
+    const T = EF.tr;
+    const Q = trSavol(x.n);
+    if (T.champ) return h('section.ef-katta', sertifikat(T.champ, l.nm), h('div.ef-amal', tugma(oxirgiBosqich() ? 'Darsni yakunlash' : 'Keyingi bo‘lim', { ikonka: 'strelka', onclick: keyingiBosqich })));
+    const oxirgi = T.tarix?.at(-1);
+    return h(
+      'section.ef-katta.ef-tr',
+      h('h1', x.name),
+      h('ol.ef-tr__yol', TR_NOM.map((n, i) => h('li' + (i < T.r ? '.otdi' : i === T.r ? '.faol' : ''), h('b', n), h('small', Q[i] + ' savol')))),
+      oxirgi
+        ? h('div.ef-tr__natija', h('h2', oxirgi.nom + ': keyingi bosqichga ' + T.qoldi.length + ' kishi o‘tdi'), h('ol', oxirgi.D.map(([n, b], i) => h('li' + (i < oxirgi.o ? '.otdi' : ''), h('span', n), h('b', '+' + b)))))
+        : h('p.ef-izoh', 'Hamma qatnashadi. Har bosqichdan keyin shu bosqichda eng ko‘p ball olgan yarmi o‘tadi, qolganlar tomoshabin bo‘ladi.'),
+      h('div.ef-amal', kodQuti(), tugma(TR_NOM[T.r] + 'ni boshlash', { ikonka: 'kubok', onclick: e => ((e.currentTarget.disabled = true), trBosh()) })),
+    );
   };
   KORINISH.sorov = KORINISH.zanjir;
   KORINISH.doska = () => katta(s().name, '', EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { ikonka: 'strelka', onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tugma('Boshlash', { ikonka: 'oyinlar', onclick: xonaOch })));
@@ -406,6 +529,27 @@ function doska(l, EF) {
         x.c != null ? tugma(EF.rv[k] ? 'Yechimni yopish' : 'To‘g‘ri yechim', { tur: 'oq', kichik: true, ikonka: 'bolga', onclick: () => ((EF.rv[k] = !EF.rv[k]), chiz()) }) : null,
       ];
     },
+    // 17.12: Siz sudyasiz — halqa taymer, vaqt tugagach hukm ochiladi
+    sudya: (x, d) => {
+      const k = 'o' + EF.i;
+      const ochiq = EF.rv[k];
+      return [
+        ochiq || Date.now() - (EF.tt?.[k] || Date.now()) > (x.tm || 30) * 1000 ? null : sudyaTaymer(x.tm || 30, (EF.tt ||= {})[k] ||= Date.now(), () => ((EF.rv[k] = 1), chiz())),
+        ustunlar(x.o || ['Ha', "Yo'q"], d.c || [], d.N || 0, ochiq ? x.c : -1),
+        ochiq && x.e ? h('p.ef-yechim', h('b', 'Hukm: '), x.e) : null,
+        tugma(ochiq ? 'Hukmni yopish' : 'Hukmni e’lon qilish', { tur: 'oq', kichik: true, ikonka: 'bolga', onclick: () => ((EF.rv[k] = !ochiq), chiz()) }),
+      ];
+    },
+    // 17.12: shartlar ro'yxati — har shartni necha foiz belgiladi; ochilganda to'g'ri to'plam yashil
+    shart: (x, d) => {
+      const k = 'sh' + EF.i;
+      const ok = new Set(x.ok || []);
+      return [
+        h('ul.ef-shart', (x.o || []).map((t, i) => h('li' + (EF.rv[k] ? (ok.has(i) ? '.ef-shart--ok' : '.ef-shart--yoq') : ''), { style: { '--b': pct(d.c?.[i] || 0, d.N) + '%' } }, h('i', EF.rv[k] ? ikon(ok.has(i) ? 'tasdiq' : 'yop', { o: 18 }) : String(i + 1)), h('span', t), h('b', pct(d.c?.[i] || 0, d.N) + '%')))),
+        EF.rv[k] ? h('p.ef-yechim', h('b', (d.to || 0) + ' kishi to‘liq to‘g‘ri topdi. '), x.e || '') : null,
+        tugma(EF.rv[k] ? 'Javobni yopish' : 'Javobni ochish', { tur: 'oq', kichik: true, onclick: () => ((EF.rv[k] = !EF.rv[k]), chiz()) }),
+      ];
+    },
     bulut: (x, d) => {
       const W = d.w || [];
       const m = W[0]?.[1] || 1;
@@ -427,7 +571,7 @@ function doska(l, EF) {
   for (const t of JAVOB)
     KORINISH[t] = () =>
       h(
-        'section.ef-katta',
+        'section.ef-katta' + (t === 'sudya' || t === 'shart' ? '.ef-ixcham' : ''),
         s().txt && t !== 'belgi' && !EF.baholash ? h('p.ef-holat', s().txt) : null,
         h('h1', { class: s().txt && t !== 'belgi' ? 'ef-h1-kichik' : '' }, s().q || s().name),
         h('div.ef-javob', JK[t](s(), EF.d[EF.i + '_0'] || {})),
@@ -478,8 +622,8 @@ function doska(l, EF) {
   // yig'ma so'rovi: javob turi yoki savol slaydi
   async function soro(majbur) {
     const x = s();
-    const j = x.t === 'taqdim' ? EF.j || 0 : 0;
-    if (!(JAVOB.includes(x.t) || (x.t === 'taqdim' && x.sl?.[j]?.k === 'q'))) return;
+    const j = J_T.includes(x.t) ? EF.j || 0 : 0;
+    if (!(JAVOB.includes(x.t) || x.t === 'daraxt' || (x.t === 'taqdim' && x.sl?.[j]?.k === 'q'))) return;
     const r = await api('web.dars.ans', { token: S.token, id: l.id, i: EF.i, j });
     if (!r.ok) return;
     const { ok, ...d } = r;
@@ -577,9 +721,54 @@ function doska(l, EF) {
       if (n % 2 === 1) pultOqi();
     }, 1000),
   );
+  // 17.12 (Sultan): «to'liq ekranni egallasin» — slayd brauzerning butun ekraniga yoyiladi (⛶ yoki F; Esc — chiqish)
+  function butunEkran() {
+    const yoq = ildiz.classList.toggle('ef--butun');
+    try {
+      if (yoq && !document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(() => {});
+      if (!yoq && document.fullscreenElement) document.exitFullscreen?.().catch(() => {});
+    } catch {}
+    chiz();
+  }
+  document.addEventListener('fullscreenchange', () => {
+    if (!document.fullscreenElement && ildiz.classList.contains('ef--butun')) (ildiz.classList.remove('ef--butun'), chiz());
+  });
+  // 17.12: taqdimotda klaviatura va pult-klikker (→ ← PageDown PageUp Bo'sh joy) bilan slayd almashadi
+  const tugmaBos = e => {
+    if (!ildiz.isConnected) return document.removeEventListener('keydown', tugmaBos);
+    if (s()?.t !== 'taqdim' || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+    if (e.key === 'f' || e.key === 'F') return (e.preventDefault(), butunEkran());
+    if (e.key === 'Escape' && ildiz.classList.contains('ef--butun')) return butunEkran();
+    const d = ['ArrowRight', 'PageDown', ' '].includes(e.key) ? 1 : ['ArrowLeft', 'PageUp'].includes(e.key) ? -1 : 0;
+    if (!d) return;
+    e.preventDefault();
+    const n = (s().sl || []).length;
+    const j = (EF.j || 0) + d;
+    if (j < 0 || j >= n) return;
+    EF.j = j;
+    liveSet(EF);
+    chiz();
+  };
+  document.addEventListener('keydown', tugmaBos);
   mount(ildiz, h('div.ef-fon', { 'aria-hidden': 'true' }), h('header.ef-sarlavha', sarl), xabar, h('div.ef-tana', rels, asosiy), oyoq);
   chiz();
   if (KORIK() && !EF.codes.length) setTimeout(() => (XONALI.includes(s().t) ? xonaOch() : s().t === 'yoqlama' || pult()), 300); // ko'rik: telefon ulanishi uchun xona o'zi ochiladi
   else setTimeout(tekshir, 300);
   return ildiz;
+}
+
+/* ---- 17.12: Siz sudyasiz taymeri ---- */
+
+/** Siz sudyasiz: halqa taymer (soniya); tugaganda `tugadi` chaqiriladi. */
+function sudyaTaymer(sek, t0, tugadi) {
+  const q0 = Math.max(0, sek - (Date.now() - t0) / 1000);
+  const el = h('div.ef-halqa', { style: { '--p': q0 / sek } }, h('b', String(Math.ceil(q0))));
+  const t = setInterval(() => {
+    if (!el.isConnected) return clearInterval(t);
+    const q = Math.max(0, sek - (Date.now() - t0) / 1000);
+    el.style.setProperty('--p', String(q / sek));
+    el.firstChild.textContent = String(Math.ceil(q));
+    if (q <= 0) (clearInterval(t), tugadi());
+  }, 200);
+  return el;
 }

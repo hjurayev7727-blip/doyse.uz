@@ -1024,3 +1024,44 @@
   bottom: auto;
   max-height: calc(100dvh - 120px);
 }
+/* ---- 17.12: sudya, shartlar, qaror daraxti (slayd turlari — maruza-slayd.css) ---- */
+.ef-video video { width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; background: #000; }
+.ef-halqa { --p: 1; width: 120px; height: 120px; border-radius: 50%; display: grid; place-items: center; margin: 0 auto; background: conic-gradient(var(--sariq, #ffc800) calc(var(--p) * 360deg), rgba(15, 23, 42, 0.12) 0); }
+.ef-halqa b { width: 92px; height: 92px; border-radius: 50%; background: #fff; display: grid; place-items: center; font: 800 40px/1 Montserrat, sans-serif; color: #0f172a; }
+.ef-shart { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; width: 100%; }
+.ef-shart li { --b: 0%; display: grid; grid-template-columns: 36px 1fr auto; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 12px; font-size: 19px; background: linear-gradient(90deg, rgba(255, 200, 0, 0.28) var(--b), rgba(15, 23, 42, 0.05) var(--b)); text-align: left; }
+.ef-shart i { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: #0f172a; color: #fff; font-style: normal; font-weight: 700; }
+.ef-shart--ok i { background: #26890c; }
+.ef-shart--yoq { opacity: 0.6; }
+.ef-shart--yoq i { background: #d6283a; }
+.ef-dar__iz { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.ef-dar__iz li { display: flex; gap: 8px; align-items: center; padding: 6px 12px; border-radius: 999px; background: rgba(15, 23, 42, 0.06); font-size: 15px; }
+.ef-dar__iz b { color: #0f172a; background: var(--sariq, #ffc800); border-radius: 999px; padding: 2px 10px; }
+.ef-dar__tugun { display: grid; gap: var(--s3); width: 100%; justify-items: center; animation: ef-chiq 0.4s ease; }
+.ef-dar__tugun h2 { margin: 0; font: 700 clamp(22px, 2.4vw, 34px)/1.2 Montserrat, sans-serif; text-align: center; }
+.ef-dar__natija { display: grid; gap: 10px; justify-items: center; padding: 32px 48px; border-radius: 20px; background: #0f172a; color: #fff; animation: ef-chiq 0.5s ease; color-scheme: dark; }
+.ef-dar__natija svg { color: var(--sariq, #ffc800); }
+.ef-dar__natija small { letter-spacing: 0.18em; text-transform: uppercase; color: var(--sariq, #ffc800); font-weight: 700; }
+.ef-dar__natija strong { font: 800 clamp(22px, 2.6vw, 36px)/1.25 Montserrat, sans-serif; text-align: center; max-width: 28ch; }
+@media (prefers-reduced-motion: reduce) {
+  .ef-dar__tugun, .ef-dar__natija { animation: none; }
+}
+/* 17.12: Duel turnir va sertifikat */
+.ef-tr__yol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; width: 100%; }
+.ef-tr__yol li { display: grid; gap: 4px; padding: 14px; border-radius: 14px; background: rgba(15, 23, 42, 0.06); text-align: center; position: relative; }
+.ef-tr__yol li.faol { background: var(--sariq, #ffc800); color: #0f172a; box-shadow: 0 6px 18px rgba(255, 200, 0, 0.35); }
+.ef-tr__yol li.otdi { background: #0f172a; color: #fff; }
+.ef-tr__yol b { font: 700 18px/1.2 Montserrat, sans-serif; }
+.ef-tr__natija { width: 100%; display: grid; gap: 10px; }
+.ef-tr__natija h2 { margin: 0; font: 700 22px/1.2 Montserrat, sans-serif; text-align: center; }
+.ef-tr__natija ol { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; counter-reset: tr; }
+.ef-tr__natija li { counter-increment: tr; display: flex; justify-content: space-between; gap: 8px; padding: 8px 12px; border-radius: 10px; background: rgba(15, 23, 42, 0.05); opacity: 0.55; }
+.ef-tr__natija li::before { content: counter(tr) '.'; font-weight: 700; }
+.ef-tr__natija li span { flex: 1; }
+.ef-tr__natija li.otdi { opacity: 1; background: rgba(38, 137, 12, 0.14); font-weight: 600; }
+/* 17.12: Siz sudyasiz / shartlar / qaror daraxti — kazus matni bilan bitta ekranga sig'sin */
+.ef-ixcham .ef-ustunlar { min-height: 0; }
+.ef-ixcham .ef-ustun { grid-template-rows: clamp(90px, 18vh, 200px) auto auto auto; }
+.ef-ixcham .ef-halqa { width: 88px; height: 88px; }
+.ef-ixcham .ef-halqa b { width: 68px; height: 68px; font-size: 30px; }
+.ef-ixcham .ef-holat { font-size: 17px; line-height: 1.45; }

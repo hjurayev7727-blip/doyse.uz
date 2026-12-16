@@ -602,3 +602,12 @@ button.dm-almash:hover { background: #fff4cc; }
 .dm-savollar summary { cursor: pointer; color: var(--matn-2); font-weight: 600; font-size: 14px; }
 .dm-savollar__ruy { margin: 6px 0 0; padding-left: 22px; display: grid; gap: 4px; font-size: 14px; }
 .dm-savollar__ozgar { list-style: none; margin: 6px 0 0 -22px; }
+/* 17.12: Ma'ruza vositalari */
+.dm-vositalar__q { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--s3); }
+.dm-vosita { display: grid; gap: 6px; justify-items: start; text-align: left; padding: 16px; border-radius: 14px; border: 1px solid var(--chiziq); background: var(--oq, #fff); cursor: pointer; font: inherit; color: inherit; }
+.dm-vosita:hover { border-color: var(--sariq, #ffc800); box-shadow: 0 0 0 3px rgba(255, 200, 0, 0.25); }
+.dm-vosita svg { color: #0f172a; background: var(--sariq, #ffc800); border-radius: 10px; padding: 6px; box-sizing: content-box; }
+.dm-vosita small { color: var(--matn-2, #475569); line-height: 1.35; }
+.dm-fayl { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.dm-fayl img, .dm-fayl video { max-width: 220px; max-height: 124px; border-radius: 8px; background: #000; }
+.dm-slayd__ikki { display: grid; grid-template-columns: 1fr auto; gap: 8px; }

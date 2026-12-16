@@ -47,6 +47,12 @@ const ANS = {
     return v.length >= 2 ? v : null;
   },
   ovoz: (g, j, x) => int(x, g.o.length),
+  sudya: (g, j, x) => int(x, g.o.length),
+  shart: (g, j, x) => {
+    if (!Array.isArray(x)) return null;
+    return [...new Set(x.filter(k => int(k, g.o.length) !== null))].sort((a, b) => a - b); // bo'sh — «hech biri bajarilmagan»
+  },
+  daraxt: (g, j, x) => (g.nd?.[j] ? int(x, 2) : null),
   bulut: (g, j, x) => {
     const w = (Array.isArray(x) ? x : [x])
       .map(v =>
@@ -71,6 +77,19 @@ const ANS = {
   },
 };
 export const cleanAns = (g, j, x) => ANS[g?.t]?.(g, j, x) ?? null;
+// slayd yoki tugun raqami (j) bilan ishlaydigan bosqichlar
+export const J_T = ['taqdim', 'daraxt'];
+export const SAVOL_BALL = 300;
+// to'g'ri javob balli: so'rov (kaliti bor), sudya, ovoz (kaliti bor), shartlar (to'liq mos) — har biri SAVOL_BALL
+export function togriBall(g, j, v) {
+  if (g.t === 'taqdim') return g.sl?.[j]?.k === 'q' && g.sl[j].c === v ? SAVOL_BALL : 0;
+  if (g.t === 'sudya' || (g.t === 'ovoz' && g.c != null)) return g.c === v ? SAVOL_BALL : 0;
+  if (g.t === 'shart') {
+    const ok = new Set(g.ok || []);
+    return v.length === ok.size && v.every(k => ok.has(k)) ? SAVOL_BALL : 0;
+  }
+  return 0;
+}
 // doska uchun yig'ma: N — javob berganlar; turga qarab sanoq. ochiq — kartochkalar (st — muhr), bulut — so'zlar chastotasi
 const cnt = n => Array(n).fill(0);
 const AGG = {
@@ -81,6 +100,18 @@ const AGG = {
   },
   taqdim: (g, j, L) => AGG.pick(g.sl?.[j]?.o || [], L),
   ovoz: (g, j, L) => AGG.pick(g.o, L),
+  sudya: (g, j, L) => AGG.pick(g.o, L),
+  daraxt: (g, j, L) => AGG.pick(['Ha', 'Yoʻq'], L),
+  shart: (g, j, L) => {
+    const c = cnt(g.o.length);
+    let to = 0;
+    const ok = new Set(g.ok || []);
+    for (const [, v] of L) {
+      for (const k of v) if (k < c.length) c[k]++;
+      if (v.length === ok.size && v.every(k => ok.has(k))) to++;
+    }
+    return { c, to };
+  },
   ochiq: (g, j, L, A, st) => ({
     L: L.map(([p, v]) => ({ p, n: A.n?.[p] || 'Talaba', t: v, st: st.includes(p) ? 1 : 0 })).slice(-60),
   }),
@@ -131,12 +162,15 @@ export const PUBLIC_TAQDIM = {
     if (!g || !ANS_T.includes(g.t)) return { err: 'stage' };
     const p = await S.get('la_' + code + '_' + pid);
     if (!p) return { err: 'pid' };
-    const j = g.t === 'taqdim' ? x.L.j || 0 : 0,
+    const j = J_T.includes(g.t) ? x.L.j || 0 : 0,
       v = cleanAns(g, j, b.x);
     if (v === null) return { err: 'arg' };
     const k = ansKey(x.host, x.L, x.L.i, j) + pid;
     if (!['ochiq', 'bulut'].includes(g.t) && (await S.get(k))) return { ok: 1, dup: 1 };
     await S.set(k, { v, n: str(p.n, 40) || 'Talaba' });
+    // 17.12 (butun dars reytingi): kaliti bor savolga to'g'ri javob — ball (o'yin ballari bilan bitta reytingda)
+    const b0 = togriBall(g, j, v);
+    if (b0) await kvUpdate(S, 'la_' + code + '_' + pid, {}, P => ({ ...P, s: (P.s || 0) + b0, b0: (P.b0 || 0) + b0 }));
     return { ok: 1 };
   },
   // ustoz doskasi: bosqich (va slayd) yig'masi; faqat o'z darsi
@@ -273,10 +307,11 @@ export function fileKind(u8) {
   if (h(0, [0x89, 0x50, 0x4e, 0x47])) return 'png';
   if (h(0, [0xff, 0xd8, 0xff])) return 'jpg';
   if (h(0, [0x52, 0x49, 0x46, 0x46]) && h(8, [0x57, 0x45, 0x42, 0x50])) return 'webp';
+  if (h(4, [0x66, 0x74, 0x79, 0x70])) return 'mp4'; // 17.12: video (ftyp)
   return '';
 }
-const LIM = { pdf: 20 << 20, png: 3 << 20, jpg: 3 << 20, webp: 3 << 20 },
-  CT = { pdf: 'application/pdf', png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp' };
+const LIM = { pdf: 20 << 20, png: 3 << 20, jpg: 3 << 20, webp: 3 << 20, mp4: 80 << 20 },
+  CT = { pdf: 'application/pdf', png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp', mp4: 'video/mp4' };
 const json = (o, st = 200) =>
   new Response(JSON.stringify(o), {
     status: st,
@@ -289,7 +324,7 @@ export async function tqUp(req, env, S) {
   const r = await teacher(S, { token: req.headers.get('x-token') || '' });
   if (r.err) return json(r);
   const size = Number(req.headers.get('content-length')) || 0;
-  if (!size || size > LIM.pdf) return json({ err: 'size' });
+  if (!size || size > LIM.mp4) return json({ err: 'size' });
   if (!(await rl(S, 'tqu:' + r.s.tg, 20, 3600))) return json({ err: 'slow' });
   const u8 = new Uint8Array(await req.arrayBuffer()),
     ext = fileKind(u8);
@@ -305,12 +340,34 @@ export async function tqUp(req, env, S) {
 // GET /api/tq/<ustoz>/<nom>.<tur> — tasodifiy 12 belgili nom (taxmin qilib bo'lmaydi); PDF brauzer ichida ochiladi
 export async function tqGet(req, env, path) {
   if (!env.VID || !FILE_RE.test(path)) return new Response('nf', { status: 404 });
+  // 17.12: video — Range so'rovi (brauzer mp4 ni bo'lib oladi, oldinga o'tkazish ishlaydi)
+  const m = path.endsWith('.mp4') && /^bytes=(\d+)-(\d*)$/.exec(req.headers.get('range') || '');
+  if (m) {
+    const head = await env.VID.head('pdf/' + path);
+    if (!head) return new Response('nf', { status: 404 });
+    const a = Number(m[1]),
+      z = Math.min(head.size - 1, m[2] ? Number(m[2]) : a + (8 << 20) - 1);
+    if (a > z) return new Response('', { status: 416, headers: { 'Content-Range': 'bytes */' + head.size } });
+    const o = await env.VID.get('pdf/' + path, { range: { offset: a, length: z - a + 1 } });
+    return new Response(o.body, {
+      status: 206,
+      headers: {
+        'Content-Type': 'video/mp4',
+        'Content-Range': 'bytes ' + a + '-' + z + '/' + head.size,
+        'Content-Length': String(z - a + 1),
+        'Accept-Ranges': 'bytes',
+        'Cache-Control': 'private, max-age=86400',
+        'X-Content-Type-Options': 'nosniff',
+      },
+    });
+  }
   const o = await env.VID.get('pdf/' + path);
   if (!o) return new Response('nf', { status: 404 });
   return new Response(o.body, {
     headers: {
       'Content-Type': CT[path.split('.').pop()],
       'Content-Disposition': 'inline',
+      ...(path.endsWith('.mp4') ? { 'Accept-Ranges': 'bytes' } : {}),
       'Cache-Control': 'private, max-age=86400',
       'X-Content-Type-Options': 'nosniff',
       etag: o.httpEtag,

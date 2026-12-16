@@ -21,7 +21,14 @@ export const TURLAR = {
   jadval: ['Jadval', 'daqiqa', 1, 15],
   yoqlama: ["Yo'qlama", 'daqiqa', 1, 15],
   doska: ["Doska o'yini", 'savol', 1, 30],
+  // 17.12: ma'ruza vositalari
+  sudya: ['Siz sudyasiz', 'daqiqa', 1, 10],
+  shart: ['Shartlar ro‘yxati', 'daqiqa', 1, 15],
+  daraxt: ['Qaror daraxti', 'daqiqa', 1, 20],
+  turnir: ['Duel turnir', 'savol', 4, 20],
 };
+/** 17.12: muharrirda alohida «Ma'ruza vositalari» bo'limidan qo'shiladigan turlar (umumiy ro'yxatda yo'q). */
+export const MARUZA_T = ['sudya', 'shart', 'daraxt', 'turnir'];
 /** Doska o'yinlari (doska-oyinlar.js DOSKA_OYIN) — dars bosqichi sifatida: [kalit, nom, rasm]. */
 export const DOSKA_NOM = [
   ['omad', 'Omad g‘ildiragi', 'race'],
@@ -134,7 +141,7 @@ function oyinQoy(L, K) {
 /** O'z savollari Studiyadan dars yig'ish sahifasiga brauzer xotirasida o'tadi (havolaga sig'maydi). */
 export const OZ_K = 'dy_dars_oz';
 /** Bosqich davomiyligi (daqiqa) — eski minOf. */
-export const daqiqa = s => (['zanjir', 'sorov', 'nazorat', 'doska'].includes(s.t) ? Math.ceil(s.n * 0.8) : s.t === 'uy' ? 0 : s.t === 'sem' ? 80 : s.n);
+export const daqiqa = s => (['zanjir', 'sorov', 'nazorat', 'doska', 'turnir'].includes(s.t) ? Math.ceil(s.n * 0.8) : s.t === 'uy' ? 0 : s.t === 'sem' ? 80 : s.n);
 export const jamiDaqiqa = l => (l?.sg || []).reduce((a, s) => a + daqiqa(s), 0);
 
 // eski yqKazus: savollar ichidan eng uzun «holat»li matn — kazus bosqichi bo'sh qolmasin
@@ -169,7 +176,23 @@ export function konstruktorBosqich(K, jami = 30) {
 }
 
 /** Mavzu (set = fan-t) + qolip → saqlashga tayyor dars obyekti. */
+const MARUZA = { m13: () => import('../data/maruza-ozod.js') };
+/** Variantlarni aralashtiradi (to'g'ri javob doim birinchi bo'lib qolmasin). */
+const aralash = q => {
+  const o = q.o.map((t, i) => [t, i]);
+  for (let i = o.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [o[i], o[j]] = [o[j], o[i]];
+  }
+  return { ...q, o: o.map(x => x[0]), c: o.findIndex(x => x[1] === q.c) };
+};
 export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, nom, kon, o, uy }) {
+  // 17.12: tayyor ma'ruza (slaydlar, video, sudya, daraxt, turnir) — o'yin savollari va variantlari aralash tartibda
+  if (MARUZA[tpl]) {
+    const d = structuredClone((await MARUZA[tpl]()).default);
+    d.qs = d.qs.map(aralash).sort(() => Math.random() - 0.5);
+    return d;
+  }
   if (tpl === 'ozod') {
     // savollari ichida — tayyor seminar; 16.12 (Sultan): test savollari aralash tartibda (og'zakilar oxirida qoladi)
     const d = structuredClone((await import('../data/seminar-ozod.js')).default);
