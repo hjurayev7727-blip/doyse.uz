@@ -9,7 +9,7 @@ import { savolTuri } from './doska-turlar.js';
 import { avatar, avatarRang } from './doska-sahna.js';
 
 const RASM = '/rasm/oyin/el/';
-const ICHI = { bal: 'shar', race: 'yolak', plane: 'bulut', fish: 'baliq', yol: 'poyezd' };
+const ICHI = { bal: 'shar', race: 'yolak', plane: 'bulut', fish: 'baliq', yol: 'poyezd', mole: 'urur', maze: 'labirint', gold: 'sandiq', tower: 'qala' };
 /** 16.12: kirish ekrani uchun bir qatorli qoida (o'yin ichidagi variantlar bilan mos). */
 export const OYIN_QOIDA = {
   bal: 'To‘g‘ri sharni tanlang — u osmonga uchadi',
@@ -17,6 +17,10 @@ export const OYIN_QOIDA = {
   plane: 'To‘g‘ri bulutni tanlang — samolyot o‘sha bulutga uchadi',
   fish: 'To‘g‘ri baliqni tanlang — qarmoq uni tortib oladi',
   yol: 'To‘g‘ri vagonni tanlang — faqat u tunnelga kiradi',
+  mole: 'To‘g‘ri ko‘rsichqonni tanlang — bolg‘a o‘shani uradi',
+  maze: 'To‘g‘ri darvozani tanlang — yuguruvchi o‘sha yo‘ldan chiqadi',
+  gold: 'To‘g‘ri sandiqni tanlang — faqat u oltin bilan ochiladi',
+  tower: 'To‘g‘ri minorani tanlang — u bayroq ko‘taradi',
 };
 /** Variantlari o'yin ichida chiqadigan o'yinlar. */
 export const oyinJavobli = k => k in ICHI;
@@ -54,6 +58,15 @@ export function oyinJavob(s, k) {
     // vagon ochiq: javob taxtasi — vagondagi yuk, belgi vagon yonidagi oq panelda; tunnel — fon rasmining o'zi (niqob bilan oldinga chiqadi)
     poyezd: () => [h('i.oj-tunnel'), h('div.oj-tarkib', img('lokomotiv', '.oj-lokomotiv'), q.o.map((v, j) => el(j, v, null, y => h('div.oj-vagon', y, img('vagon-' + (j % 4)), h('i.oj-vagon-belgi', shakl(j))))))],
     baliq: () => [h('i.oj-qarmoq'), q.o.map((v, j) => el(j, v, null, y => h('div.oj-baliq', img('baliq-' + (j % 4)), y)))],
+    // 16.12 (Sultan: «Oltin, Qal'a, Labirint, Ur-ur ham real»): Gemini 3D rasmlar, javob rasmdagi oq taxtada
+    // Ur-ur: ko'rsichqonlar taxta ko'taradi; ochilganda bolg'a to'g'risini uradi, xatolari iniga kiradi
+    urur: () => q.o.map((v, j) => el(j, v, null, y => h('div.oj-urur', img('korsichqon-' + (j % 4)), y, rev && j === q.c ? h('div.oj-bolga', img('bolga')) : null))),
+    // Labirint: 4 darvoza; ochilganda yuguruvchi to'g'ri darvozaga yuguradi
+    labirint: () => [q.o.map((v, j) => el(j, v, null, y => h('div.oj-darvoza', img('darvoza-' + (j % 4)), y))), h('div.oj-yuguruvchi', img('yuguruvchi'))],
+    // Oltin: 4 sandiq; ochilganda to'g'risi oltin bilan ochiladi
+    sandiq: () => q.o.map((v, j) => el(j, v, null, y => h('div.oj-sandiq', img('sandiq-' + (j % 4)), img('sandiq-ochiq', '.oj-ochiq-rasm'), y))),
+    // Qal'a: 4 minora; ochilganda to'g'risi ko'tarilib bayroq hilpiraydi, xatolari pasayadi
+    qala: () => q.o.map((v, j) => el(j, v, null, y => h('div.oj-minora', img('minora-' + (j % 4)), y))),
   };
   return h(
     'div.oj',
@@ -78,6 +91,10 @@ const ULOV = {
   shar: i => RASM + 'shar-' + (i % 4) + '.webp',
   baliq: i => RASM + 'baliq-' + (i % 4) + '.webp',
   poyezd: i => RASM + 'vagon-' + (i % 4) + '.webp',
+  urur: i => RASM + 'korsichqon-' + (i % 4) + '.webp',
+  labirint: () => RASM + 'yuguruvchi.webp',
+  sandiq: i => RASM + 'sandiq-' + (i % 4) + '.webp',
+  qala: i => RASM + 'ritsar-' + (i % 4) + '.webp',
 };
 // 16.12 (Sultan: «har o'yinda o'z transporti»): rasmi yo'q o'yinlarda transport emoji bilan chiziladi
 const BELGI_ULOV = { ustun: '🧗', panjara: '⭐', suzish: '🎈' };

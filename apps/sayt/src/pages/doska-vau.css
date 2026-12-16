@@ -1473,3 +1473,47 @@ html.bayram .jl-doska .ds-pod strong {
 .ds-vau__chip--b:hover {
   background: #22335c;
 }
+
+/* 16.12 (Sultan: «Oltin, Qal'a, Labirint, Ur-ur ham real»): ishtirokchilar poygasida o'yinning o'z Gemini rasmi, avatar rasmdagi oq taxtada */
+.ip--urur,
+.ip--labirint,
+.ip--sandiq,
+.ip--qala {
+  box-shadow: 0 0 0 5px #fff, 0 30px 60px -20px rgb(0 0 0 / 60%);
+}
+.ip--urur { background: #5fae45 url('/rasm/oyin/el/fon-bog.webp') center 70% / cover no-repeat; }
+.ip--labirint { background: #6dbb4f url('/rasm/oyin/el/fon-labirint.webp') center / cover no-repeat; }
+.ip--sandiq { background: #5b3a1e url('/rasm/oyin/el/fon-xazina.webp') center / cover no-repeat; }
+.ip--qala { background: #8fcbf0 url('/rasm/oyin/el/fon-qala.webp') center 70% / cover no-repeat; }
+.ip--urur .ip-iz,
+.ip--labirint .ip-iz,
+.ip--sandiq .ip-iz,
+.ip--qala .ip-iz {
+  background: repeating-linear-gradient(90deg, rgb(255 255 255 / 70%) 0 20px, transparent 20px 40px) center bottom / 100% 3px no-repeat, rgb(0 0 0 / 22%);
+}
+.ip--urur .ip-ism,
+.ip--urur .ip-ball,
+.ip--urur .ip-sar,
+.ip--labirint .ip-ism,
+.ip--labirint .ip-ball,
+.ip--labirint .ip-sar,
+.ip--sandiq .ip-ism,
+.ip--sandiq .ip-ball,
+.ip--sandiq .ip-sar,
+.ip--qala .ip-ism,
+.ip--qala .ip-ball,
+.ip--qala .ip-sar {
+  text-shadow: 0 2px 4px rgb(0 20 10 / 70%), 0 0 2px rgb(0 20 10 / 55%);
+}
+.ip--urur .ip-ulov,
+.ip--labirint .ip-ulov,
+.ip--qala .ip-ulov { height: clamp(54px, 8.5vh, 90px); }
+.ip--urur .ip-yuz { left: 50%; top: 18%; height: 30%; aspect-ratio: 1; }
+.ip--sandiq .ip-yuz { left: 50%; top: 72%; height: 28%; aspect-ratio: 1; }
+.ip--labirint .ip-yuz { left: 30%; top: 47%; height: 26%; aspect-ratio: 1; }
+.ip--qala .ip-yuz { left: 52%; top: 56%; height: 24%; aspect-ratio: 1; }
+.ip--labirint .ip-ulov img { animation: ip-tebran 0.4s ease-in-out infinite alternate; }
+.ip--qala .ip-ulov img { animation: ip-suz 0.5s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) {
+  .ip--labirint .ip-ulov img, .ip--qala .ip-ulov img { animation: none; }
+}

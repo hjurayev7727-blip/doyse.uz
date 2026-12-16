@@ -624,3 +624,252 @@
   font-size: 0.8em;
   opacity: 0.8;
 }
+
+/* ---------- 16.12 (Sultan: «Oltin, Qal'a, Labirint, Ur-ur ham real»): Gemini 3D rasmlar, javob rasmdagi oq taxtada ---------- */
+.oj--urur,
+.oj--labirint,
+.oj--sandiq,
+.oj--qala {
+  align-items: end;
+}
+.oj-urur,
+.oj-darvoza,
+.oj-sandiq,
+.oj-minora {
+  position: relative;
+  width: min(100%, var(--en));
+  filter: drop-shadow(0 12px 12px rgb(0 0 0 / 28%));
+}
+.oj-urur > img,
+.oj-darvoza > img,
+.oj-sandiq > img,
+.oj-minora > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+/* javob taxtasi: rasmdagi oq taxta ustida, uzun javobda taxtadan kattalashadi */
+.oj--urur .oj-yozuv,
+.oj--labirint .oj-yozuv,
+.oj--sandiq .oj-yozuv,
+.oj--qala .oj-yozuv {
+  position: absolute;
+  left: 50%;
+  top: var(--ty);
+  translate: -50% -50%;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  width: max-content;
+  min-width: var(--tw);
+  max-width: min(125%, 380px);
+  min-height: var(--th);
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: #fff;
+  color: #14213d;
+  text-align: center;
+  box-shadow: inset 0 -3px 0 rgb(0 0 0 / 8%), 0 0 0 3px var(--r);
+}
+.oj--urur .oj-el--uzun .oj-yozuv,
+.oj--labirint .oj-el--uzun .oj-yozuv,
+.oj--sandiq .oj-el--uzun .oj-yozuv,
+.oj--qala .oj-el--uzun .oj-yozuv {
+  width: min(125%, 380px);
+}
+.oj--urur .oj-yozuv .o-shakl,
+.oj--labirint .oj-yozuv .o-shakl,
+.oj--sandiq .oj-yozuv .o-shakl,
+.oj--qala .oj-yozuv .o-shakl {
+  width: 18px;
+  height: 18px;
+  color: var(--r);
+}
+
+/* Ur-ur: maysazor, ko'rsichqonlar taxtani ko'tarib turadi; ochilganda bolg'a to'g'risini uradi */
+.oj--urur {
+  background: #5fae45 url('/rasm/oyin/el/fon-bog.webp') center bottom / cover no-repeat;
+}
+.oj-urur {
+  --en: clamp(170px, min(21vw, 40vh), 380px);
+  --ty: 19%;
+  --tw: 92%;
+  --th: 34%;
+  transform-origin: 50% 100%;
+  animation: oj-chiqib 2.8s ease-in-out infinite;
+  animation-delay: calc(var(--j) * -0.7s);
+}
+@keyframes oj-chiqib {
+  50% { transform: translateY(3%); }
+}
+.oj-bolga {
+  position: absolute;
+  z-index: 3;
+  right: -3%;
+  top: 23%;
+  width: 44%;
+  transform-origin: 75% 95%;
+  pointer-events: none;
+  animation: oj-bolga 1s 0.2s ease-in both;
+}
+.oj-bolga img {
+  display: block;
+  width: 100%;
+}
+/* bolg'a ko'tariladi va ko'rsichqonning shlyapasiga uradi */
+@keyframes oj-bolga {
+  0% { opacity: 0; transform: rotate(30deg); }
+  45% { opacity: 1; transform: rotate(48deg); }
+  75% { opacity: 1; transform: rotate(-34deg); }
+  100% { opacity: 1; transform: rotate(-28deg); }
+}
+.oj--ochiq .oj-el--togri .oj-urur {
+  animation: oj-urildi 0.5s 0.95s ease-out both;
+  filter: drop-shadow(0 0 18px #ffd43b) drop-shadow(0 12px 12px rgb(0 0 0 / 28%));
+}
+@keyframes oj-urildi {
+  40% { transform: scale(1.08, 0.9); }
+}
+/* xato ko'rsichqon iniga sal kiradi va xiralashadi (taxtadagi javob va ovozlar soni o'qilib turadi) */
+.oj--ochiq .oj-el--xato .oj-urur {
+  animation: none;
+  transform: translateY(8%);
+  filter: grayscale(0.6) brightness(0.85);
+  transition: transform 0.7s ease-in, filter 0.7s;
+}
+
+/* Labirint: buta devorli labirint, 4 darvoza; ochilganda yuguruvchi to'g'ri darvozaga yuguradi */
+.oj--labirint {
+  background: #6dbb4f url('/rasm/oyin/el/fon-labirint.webp') center / cover no-repeat;
+  padding-bottom: clamp(70px, 12vh, 130px);
+}
+.oj-darvoza {
+  --en: clamp(170px, min(20vw, 34vh), 340px);
+  --ty: 41%;
+  --tw: 72%;
+  --th: 19%;
+}
+.oj-yuguruvchi {
+  position: absolute;
+  z-index: 3;
+  bottom: 2%;
+  left: 50%;
+  width: clamp(70px, 6vw, 120px);
+  translate: -50% 0;
+  animation: oj-yugur 0.5s ease-in-out infinite alternate;
+  filter: drop-shadow(0 8px 8px rgb(0 0 0 / 30%));
+}
+.oj-yuguruvchi img {
+  display: block;
+  width: 100%;
+}
+@keyframes oj-yugur {
+  to { transform: translateY(-6%); }
+}
+.oj--ochiq .oj-yuguruvchi {
+  left: calc((var(--c) + 0.5) / var(--n) * 100%);
+  bottom: 6%;
+  scale: 0.7;
+  transition: left 1.4s ease-in-out, bottom 1.4s ease-in-out, scale 1.4s;
+}
+.oj--ochiq .oj-el--togri .oj-darvoza {
+  filter: drop-shadow(0 0 20px #ffd43b) drop-shadow(0 12px 12px rgb(0 0 0 / 28%));
+}
+.oj--ochiq .oj-el--xato .oj-darvoza {
+  filter: grayscale(0.6) brightness(0.85);
+  transition: filter 0.7s;
+}
+
+/* Oltin: xazina g'ori, 4 sandiq; ochilganda to'g'risi oltin bilan ochiladi */
+.oj--sandiq {
+  background: #5b3a1e url('/rasm/oyin/el/fon-xazina.webp') center / cover no-repeat;
+}
+.oj-sandiq {
+  --en: clamp(170px, min(21vw, 42vh), 380px);
+  --ty: 72%;
+  --tw: 72%;
+  --th: 32%;
+  animation: oj-chiqib 3.2s ease-in-out infinite;
+  animation-delay: calc(var(--j) * -0.8s);
+}
+.oj-sandiq > img.oj-ochiq-rasm {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  opacity: 0;
+}
+.oj--ochiq .oj-el--togri .oj-sandiq {
+  animation: none;
+  filter: drop-shadow(0 0 26px #ffd43b) drop-shadow(0 12px 12px rgb(0 0 0 / 28%));
+}
+.oj--ochiq .oj-el--togri .oj-sandiq > img:first-child {
+  opacity: 0;
+  transition: opacity 0.5s 0.4s;
+}
+.oj--ochiq .oj-el--togri .oj-ochiq-rasm {
+  opacity: 1;
+  transition: opacity 0.5s 0.4s;
+}
+.oj--ochiq .oj-el--xato .oj-sandiq {
+  animation: none;
+  filter: grayscale(0.6) brightness(0.85);
+  transition: filter 0.7s;
+}
+
+/* Qal'a: qal'a hovlisi, 4 minora; ochilganda to'g'risi ko'tarilib oltin nur sochadi, xatolari pasayadi */
+.oj--qala {
+  background: #8fcbf0 url('/rasm/oyin/el/fon-qala.webp') center bottom / cover no-repeat;
+}
+.oj-minora {
+  --en: clamp(150px, min(16vw, 29vh), 290px);
+  --ty: 58%;
+  --tw: 74%;
+  --th: 19%;
+  transition: transform 0.9s cubic-bezier(0.3, 1.3, 0.5, 1), opacity 0.7s, filter 0.7s;
+}
+.oj--ochiq .oj-el--togri .oj-minora {
+  transform: translateY(-5%) scale(1.05);
+  filter: drop-shadow(0 0 22px #ffd43b) drop-shadow(0 12px 12px rgb(0 0 0 / 28%));
+}
+.oj--ochiq .oj-el--xato .oj-minora {
+  transform: translateY(6%);
+  filter: grayscale(0.6) brightness(0.85);
+}
+
+/* telefon: matn to'liq o'qiladigan katta tugmalar */
+.oj-tel--urur .o-jav,
+.oj-tel--labirint .o-jav,
+.oj-tel--sandiq .o-jav,
+.oj-tel--qala .o-jav {
+  border-radius: 18px;
+}
+/* doska (ds-vau): shrift katta qoladi, faqat uzun javobda bir pog'ona kichrayadi — taxtadan chiqib ketmasin */
+.oj.oj--urur .oj-el--uzun .oj-yozuv,
+.oj.oj--labirint .oj-el--uzun .oj-yozuv,
+.oj.oj--sandiq .oj-el--uzun .oj-yozuv,
+.oj.oj--qala .oj-el--uzun .oj-yozuv {
+  font-size: clamp(22px, 1.5vw, 30px);
+}
+.oj.oj--urur .oj-yozuv,
+.oj.oj--labirint .oj-yozuv,
+.oj.oj--sandiq .oj-yozuv,
+.oj.oj--qala .oj-yozuv {
+  padding: 6px 12px;
+  border-radius: 10px;
+}
+.oj.oj--urur .oj-son,
+.oj.oj--labirint .oj-son,
+.oj.oj--sandiq .oj-son,
+.oj.oj--qala .oj-son {
+  margin: 0;
+  font-size: 0.8em;
+  color: var(--r);
+}
+/* xato javob matni xiralashmaydi — ovozlar soni o'qilsin (rasmning o'zi xiralashadi) */
+.oj--ochiq.oj--urur .oj-el--xato .oj-yozuv,
+.oj--ochiq.oj--labirint .oj-el--xato .oj-yozuv,
+.oj--ochiq.oj--sandiq .oj-el--xato .oj-yozuv,
+.oj--ochiq.oj--qala .oj-el--xato .oj-yozuv {
+  opacity: 0.92;
+  filter: grayscale(0.5);
+}
