@@ -146,6 +146,7 @@ export default async function dars({ p, query }) {
     node: h(
       'div.sahifa',
       { class: faqatGuruh ? 'dars--guruhlar' : 'dars--asosiy' },
+      faqatGuruh && h('h1.h1.dars-guruh-nom', 'Guruhlarim'),
       bolimBosh({
         nom: 'Dars',
         izoh: 'A+ guruh, repetitor va seminar darslari',

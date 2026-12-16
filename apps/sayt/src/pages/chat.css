@@ -1484,3 +1484,4 @@
 /* 17.12 (Sultan karta): Lenta tepasida ustoz kanali */
 .chat-lenta__kanal:not(:empty) { margin-bottom: 16px; }
 .chat-lenta__kanal .uy-kanal h2 { font-size: 17px; }
+.chat-lenta__kanal .uy-kanal { padding: 0 16px; }

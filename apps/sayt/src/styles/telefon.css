@@ -422,7 +422,7 @@
 /* 17.12 03:30 (Sultan karta): Dars tabi — kod, bugungi dars, vazifalar; guruhlar/dastur Profil → Guruhlarim, Darslarim Studio'da */
 @media (max-width: 1023px) {
   .dars--asosiy > section.blok:is([aria-labelledby='d-mg'], [aria-labelledby='d-dl'], [aria-labelledby='d-gl'], [aria-labelledby='d-giper']) { display: none; }
-  .dars--guruhlar > :not(section.blok:is([aria-labelledby='d-mg'], [aria-labelledby='d-gl'], [aria-labelledby='d-giper'])):not(.sarlavha, header) { display: none; }
+  .dars--guruhlar > :not(.dars-guruh-nom):not(section.blok:is([aria-labelledby='d-mg'], [aria-labelledby='d-gl'], [aria-labelledby='d-giper'])):not(.sarlavha, header) { display: none; }
 }
 
 /* 17.12 03:31 (Sultan karta): Profil = statistika (bento) + bo'limlar; maqsad Bosh'da, vazifalar Dars'da */
@@ -435,3 +435,6 @@
   .talaba-karta__son li strong { font: 800 26px/1 var(--f-sarlavha); letter-spacing: -0.02em; color: #1a1505; }
   .talaba-karta__son li .kichik { font-size: 12.5px; font-weight: 600; color: rgb(26 21 5 / 60%); }
 }
+.dars-guruh-nom { margin: 8px 0 12px; }
+@media (min-width: 1024px) { .dars-guruh-nom { display: none; } }
+@media (max-width: 1023px) { .dars--guruhlar section[aria-labelledby='d-gl'] .blok__bosh { display: none; } }
