@@ -26,7 +26,7 @@ import { temaQo } from './doska-tema.js';
 import { ozFon } from './doska-tema.js';
 import { harakatli, yolda } from '../oyin/yolda.js';
 import { javobMaydon, taxta, poygaQator } from './doska-turlar.js';
-import { oyinJavob, telefonOyin } from './doska-oyinjavob.js';
+import { oyinJavob, telefonOyin, OYIN_QOIDA } from './doska-oyinjavob.js';
 import { sozlamaPanel, oyinchilarPanel, suratBor, suratTanlov } from './doska-sozlama.js';
 import { dgHub, dgQoshimcha, dgFon, dgRoyxat, dgTozala, DOSKA_OYIN, jNom, jRang } from './doska-oyinlar.js';
 import { bayrammi, girlyanda, salyut } from '../core/bayram.js';
@@ -575,9 +575,15 @@ async function bosqichEkran(r, kod, pid, keyin) {
 
 /** O'yin qoidasi bir qatorda (tanishtiruv ekrani: doska va telefon). */
 const oyinQoidasi = s => (s.o?.rj === 'dg' ? DOSKA_OYIN[s.dgs?.g]?.izoh || 'Doskadagi o‘yinlar' : SAHNALAR[s.sc]?.izoh || 'Tez va to‘g‘ri javob — ko‘proq ball');
-function sanoq(ends) {
-  const el = h('span.ds-sanoq');
-  const yoz = () => (el.textContent = String(Math.max(1, Math.ceil((ends - Date.now()) / 1000))));
+function sanoq(ends, katta) {
+  const el = h('span.ds-sanoq', { class: katta ? 'ds-sanoq--katta' : '' });
+  // katta: har soniyada raqam «sakraydi» (animatsiya qayta boshlanadi)
+  const yoz = () => {
+    const t = String(Math.max(1, Math.ceil((ends - Date.now()) / 1000)));
+    if (el.textContent === t) return;
+    el.textContent = t;
+    if (katta) (el.classList.remove('ds-sanoq--sakra'), void el.offsetWidth, el.classList.add('ds-sanoq--sakra'));
+  };
   yoz();
   const t = setInterval(() => (el.isConnected ? yoz() : clearInterval(t)), 200);
   return el;
@@ -915,7 +921,19 @@ export async function doskaSahifa(kod, o = {}) {
     let tana;
     if (s.ph === 'tan') {
       // 15.12: yangi o'yin oldidan 5 soniya — nomi va qoidasi
-      tana = h('div.ds-tan', h('small', 'Keyingi:'), h('h1', s.nom || s.title), h('p', oyinQoidasi(s)), sanoq(s.tanEnds));
+      // 16.12 (Sultan kartalari 5-6): muqova rasm + nom + bir qatorli qoida, o'rtada katta 3-2-1
+      const rk = s.o?.rj === 'dg' ? '' : SAHNALAR[s.sc]?.k || s.sc || '';
+      tana = h(
+        'div.ds-tan',
+        h('small', 'Keyingi o‘yin'),
+        h('h1', s.nom || s.title),
+        h('p', OYIN_QOIDA[rk] || oyinQoidasi(s)),
+        h(
+          'div.ds-tan__muqova',
+          rk ? h('img', { src: '/rasm/oyin/' + rk + '.webp', alt: '', onerror: e => e.target.remove() }) : null,
+          sanoq(s.tanEnds, true),
+        ),
+      );
     } else if (s.ph === 'lobby' && s.o?.tel0) {
       // B21: telefonsiz doska — QR o'rniga talabalar ro'yxati (ixtiyoriy)
       tana = h('div.ds-tel0', dgRoyxat(s, dgCtx));

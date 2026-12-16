@@ -7,7 +7,16 @@ import { h } from '../core/dom.js';
 import { shakl } from '../oyin/shakl.js';
 import { savolTuri } from './doska-turlar.js';
 
+const RASM = '/rasm/oyin/el/';
 const ICHI = { bal: 'shar', race: 'yolak', plane: 'bulut', fish: 'baliq', yol: 'poyezd' };
+/** 16.12: kirish ekrani uchun bir qatorli qoida (o'yin ichidagi variantlar bilan mos). */
+export const OYIN_QOIDA = {
+  bal: 'To‘g‘ri sharni tanlang — u osmonga uchadi',
+  race: 'To‘g‘ri yo‘lakni tanlang — o‘sha mashina marraga yetadi',
+  plane: 'To‘g‘ri bulutni tanlang — samolyot o‘sha bulutga uchadi',
+  fish: 'To‘g‘ri baliqni tanlang — qarmoq uni tortib oladi',
+  yol: 'To‘g‘ri vagonni tanlang — faqat u tunnelga kiradi',
+};
 /** Variantlari o'yin ichida chiqadigan o'yinlar. */
 export const oyinJavobli = k => k in ICHI;
 
@@ -31,8 +40,10 @@ export function oyinJavob(s, k) {
     );
   const T = {
     shar: () => q.o.map((v, j) => el(j, v, [h('i.oj-shar', shakl(j)), h('i.oj-ip')])),
-    yolak: () => [q.o.map((v, j) => el(j, v, h('i.oj-iz', h('i.oj-mashina', shakl(j))))), h('i.oj-marra')],
-    bulut: () => [h('i.oj-samolyot', '✈'), q.o.map((v, j) => el(j, v, h('i.oj-bulut')))],
+    // 16.12 (Sultan kartalari 3-4): Gemini 3D mashinalar, eshikdagi oq doirada variant shakli; trek foni — tribuna va asfalt
+    yolak: () => [q.o.map((v, j) => el(j, v, h('i.oj-iz', h('i.oj-mashina', h('img', { src: RASM + 'mashina-' + (j % 4) + '.webp', alt: '', draggable: false }), shakl(j))))), h('i.oj-marra')],
+    // 16.12 (kartalar 1-2, 14): javob matni bulut ichida, Gemini 3D samolyot; samolyot izi — o'yin ichidagi taymer
+    bulut: () => [h('i.oj-osmon-iz'), h('img.oj-samolyot', { src: RASM + 'samolyot.webp', alt: '', draggable: false }), q.o.map((v, j) => el(j, v, null))],
     poyezd: () => [h('i.oj-tunnel'), h('div.oj-tarkib', h('i.oj-lokomotiv'), q.o.map((v, j) => el(j, v, h('i.oj-vagon', shakl(j)))))],
     baliq: () => [h('i.oj-qarmoq'), q.o.map((v, j) => el(j, v, h('i.oj-baliq', shakl(j))))],
   };

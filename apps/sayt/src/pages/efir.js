@@ -284,7 +284,8 @@ function doska(l, EF) {
       const x = s();
       return katta(
         x.name,
-        x.t === 'zanjir' ? TAVSIF[x.k] || oyinNomi(x.k) : 'Har kim o‘z telefonida javob beradi',
+        // 16.12 (Sultan, 7-karta): o'yin nomi tagida takror tagsarlavha yo'q
+        x.t === 'zanjir' ? '' : 'Har kim o‘z telefonida javob beradi',
         h('p.ef-meta', x.n + ' savol · ' + daqiqa(x) + ' daqiqa'),
         x.t === 'zanjir' ? h('img.ef-rasm', { src: '/rasm/oyin/' + x.k + '.webp', alt: '', width: 320, height: 180, onerror: e => e.target.remove() }) : null,
         EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { ikonka: 'strelka', onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tezlikTanla(x), tugma('Xonani ochish', { ikonka: 'oyinlar', onclick: xonaOch })),

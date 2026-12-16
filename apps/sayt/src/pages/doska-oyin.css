@@ -2643,3 +2643,101 @@ html.bayram .ds-pod strong {
   background: var(--dt-yuza, #fff);
   color: var(--dt-matn, #1d1a14);
 }
+
+/* ================= 16.12 (Sultan kartalari): doska sayqali ================= */
+/* 5-6: o'yin kirish ekrani — muqova rasm, nom, qoida, o'rtada katta 3-2-1 */
+.ds-tan {
+  gap: 14px;
+  padding: 20px 24px 28px;
+}
+.ds-tan small {
+  font: 800 clamp(18px, 1.6vw, 26px) / 1 var(--f-sarlavha);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+.ds-tan h1 {
+  font-size: clamp(52px, 6vw, 104px);
+}
+.ds-tan > p {
+  font-size: clamp(20px, 2vw, 32px);
+  opacity: 0.85;
+}
+.ds-tan__muqova {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(760px, 62vw);
+  aspect-ratio: 16 / 9;
+  margin-top: 10px;
+  border-radius: 28px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ffe7a3, #ffc800);
+  box-shadow: 0 30px 60px -28px rgb(15 23 42 / 55%), 0 0 0 6px #fff;
+}
+.ds-tan__muqova img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ds-tan .ds-sanoq--katta {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: clamp(120px, 12vw, 190px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: rgb(15 23 42 / 78%);
+  backdrop-filter: blur(6px);
+  color: #ffc800;
+  font: 900 clamp(70px, 7.5vw, 120px) / 1 var(--f-sarlavha);
+  box-shadow: 0 0 0 8px rgb(255 255 255 / 85%);
+}
+.ds-sanoq--sakra {
+  animation: ds-sanoq-sakra 0.55s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+@keyframes ds-sanoq-sakra {
+  from { transform: scale(0.4); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ds-sanoq--sakra { animation: none; }
+}
+
+/* 9: tepadagi panel — oq, qizil faqat ingichka bayram chizig'i */
+.jl-doska.dt-yangiyil .jl-boshqaruv {
+  position: relative;
+  background: #fff;
+  color: #0f172a;
+}
+.jl-doska.dt-yangiyil .jl-boshqaruv::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4px;
+  background: repeating-linear-gradient(90deg, #d6283a 0 22px, #fff 22px 28px, #1f8a4c 28px 50px, #fff 50px 56px);
+}
+.jl-doska.dt-yangiyil .jl-chiq {
+  background: rgb(15 23 42 / 6%);
+  color: #0f172a;
+}
+.jl-doska.dt-yangiyil .jl-kirish {
+  box-shadow: 0 0 0 1px rgb(15 23 42 / 10%);
+}
+/* 11: gulchiroq qoladi — ingichkaroq va xiraroq */
+.jl-doska .girlyanda {
+  height: 16px;
+  opacity: 0.75;
+}
+.jl-doska .girlyanda i {
+  width: 7px;
+  height: 10px;
+  box-shadow: 0 0 5px 0 var(--c);
+}
