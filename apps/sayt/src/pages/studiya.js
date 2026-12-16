@@ -91,6 +91,15 @@ function yaratish(F, tanlangan, format, fanId) {
       'section.st-hero',
       h('div.st-hero__matn', h('h2', 'Yangi dars'), h('p', 'Mavzuni yozing, o‘yinlarni tanlang — dars tayyor.')),
       h('a.btn.btn--sariq.st-hero__tugma', { href: kir('/studiya?tur=dars') }, ikon('plus', { o: 22 }), h('span', 'Yangi dars')),
+      // 17.12 (telefon 43A): o'ngda sehrli tayoqchali maskot (faqat telefonda ko'rinadi)
+      h('span.st-hero__maskot', { 'aria-hidden': 'true' }, h('img', { src: '/rasm/maskot.webp', alt: '', width: 128, height: 128 }), h('i.st-hero__tayoq'), h('i.st-hero__uchqun', '✦'), h('i.st-hero__uchqun', '✦')),
+    ),
+    // 17.12 (telefon 42A): Kutubxona va Natijalar — «Yangi dars» ostida 2 tugma (faqat telefonda)
+    h(
+      'nav.st-tez',
+      { 'aria-label': 'Studiya bo‘limlari' },
+      h('a', { href: '/studiya?tab=kutubxona' }, ikon('kitob', { o: 22 }), h('span', 'Kutubxona')),
+      h('a', { href: '/studiya?tab=natijalar' }, ikon('grafik', { o: 22 }), h('span', 'Natijalar')),
     ),
     kirganmi() && h('section', sekSarlavha('Ishlarim', { id: 'st-men', barchasi: '/studiya?tab=mening' }), ishlarim({ son: 4, bosh: true })),
     !kirganmi() && kirishKerak('Yaratish'),

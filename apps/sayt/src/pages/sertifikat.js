@@ -100,16 +100,19 @@ export default async function sertifikat({ p }) {
         : kirishKerak("Qonunlar bo'yicha testlar");
   }
 
+  const tel = matchMedia('(max-width: 1023px)').matches;
   return {
     title: 'Huquq milliy sertifikati',
     desc: "Huquq milliy sertifikati imtihoniga tayyorlov: kunlik yo'l, 40 ta qonun bo'yicha testlar, sinov imtihoni va natijalar.",
     node: h(
       'div.sahifa',
       sarlavha({ nom: 'Sertifikat' }),
+      // 17.12 (telefon 20A): telefonda eng tepada imtihongacha kun + bugungi test, keyin kirishlar
+      tel && kunlikYol({ kun, zaif }),
       tab === '' && imtihonKartalar(), // 15.12 (Sultan): 3 ta katta kirish — Bosh sahifadagi blok bilan bir xil
       !kirganmi() && kirishKerak('Natijalarni saqlash va testlarni ishlash'),
       // Z17 (12.12): tepada imtihongacha kun + bugungi qadam + taxminiy natija; kitoblar — «Kitoblar» tabida
-      kunlikYol({ kun, zaif }),
+      !tel && kunlikYol({ kun, zaif }),
       tabNav,
       ichi,
       // 16.12 (Sultan): O'yinlardan ko'chdi; Kunlik test va Sinov imtihoni shu sahifaning tepasida bor

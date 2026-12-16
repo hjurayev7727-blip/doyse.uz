@@ -207,3 +207,202 @@
     }
   }
 }
+
+/* ---------- 17.12 (telefon 45A): sahifa sarlavhalari 28 px; Studiya (22A, 23A, 42A, 43A, 44A) ---------- */
+.st-tez,
+.st-hero__maskot {
+  display: none;
+}
+@media (max-width: 1023px) {
+  .bb__nom h1,
+  .sarlavha .h1 {
+    font-size: 28px;
+  }
+  /* 41A: telefonda sarlavha yonidagi katta rasm yo'q */
+  .sarlavha__rasm {
+    display: none;
+  }
+
+  /* Studiya: och «Yangi dars» kartasi, o'ngda tayoqchali maskot */
+  .st-ish .st-ikonlar {
+    display: none;
+  }
+  .st-ish .st-hero {
+    position: relative;
+    display: grid;
+    gap: 14px;
+    padding: 20px 132px 20px 20px;
+    overflow: hidden;
+    border-radius: 24px;
+    color: var(--matn);
+    background: linear-gradient(150deg, #fff6d1 0%, #fffdf6 70%);
+    box-shadow: 0 0 0 1px rgb(230 180 0 / 26%), var(--soya);
+  }
+  .st-ish .st-hero__matn h2 {
+    color: var(--matn);
+    font-size: 26px;
+  }
+  .st-ish .st-hero__matn p {
+    color: var(--matn-2);
+    opacity: 1;
+    font-size: 14.5px;
+  }
+  .st-ish .st-hero__tugma {
+    justify-self: start;
+    min-height: 48px;
+    padding: 0 22px;
+    font-size: 16px;
+    box-shadow: 0 8px 18px -8px rgb(230 160 0 / 70%);
+  }
+  .st-hero__maskot {
+    display: block;
+    position: absolute;
+    right: -6px;
+    bottom: -4px;
+    width: 140px;
+    height: 140px;
+    pointer-events: none;
+  }
+  .st-hero__maskot img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 14px rgb(120 80 0 / 22%));
+  }
+  .st-hero__tayoq {
+    position: absolute;
+    left: 6px;
+    top: 34px;
+    width: 46px;
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(90deg, #6b3f1d 0 80%, #fff 80%);
+    transform: rotate(-38deg);
+    transform-origin: right center;
+    box-shadow: 0 1px 2px rgb(0 0 0 / 25%);
+  }
+  .st-hero__uchqun {
+    position: absolute;
+    left: 0;
+    top: 8px;
+    color: #ffb300;
+    font-style: normal;
+    font-size: 20px;
+    text-shadow: 0 0 8px rgb(255 200 0 / 80%);
+    animation: st-uchqun 2.4s ease-in-out infinite;
+  }
+  .st-hero__uchqun + .st-hero__uchqun {
+    left: 22px;
+    top: -2px;
+    font-size: 13px;
+    animation-delay: 1.2s;
+  }
+  @keyframes st-uchqun {
+    0%,
+    100% {
+      transform: scale(0.6) rotate(0deg);
+      opacity: 0.4;
+    }
+    50% {
+      transform: scale(1.15) rotate(20deg);
+      opacity: 1;
+    }
+  }
+
+  /* Kutubxona va Natijalar — 2 ta katta tugma */
+  .st-tez {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 12px 0 4px;
+  }
+  .st-tez a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 52px;
+    border-radius: 16px;
+    background: var(--yuza, #fff);
+    color: var(--matn);
+    font-weight: 700;
+    box-shadow: var(--soya);
+  }
+  .st-tez a:hover {
+    text-decoration: none;
+  }
+  .st-tez .ikon {
+    color: #e0a800;
+  }
+
+  /* Ishlarim: ixcham qator — rasm, nom, son | sariq ▶ | ⋯ */
+  .st-ish .ishlar {
+    gap: 8px;
+  }
+  .st-ish .ishlar .ish {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+  }
+  .st-ish .ish__amal {
+    display: contents;
+  }
+  .st-ish .ish__bosh {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .st-ish .ishlar .ish__matn {
+    padding: 0;
+  }
+  .ish__matn strong {
+    font-size: 15px;
+    -webkit-line-clamp: 1;
+  }
+  .st-ish .ish__belgi {
+    display: none;
+  }
+  .st-ish .ish__amal > .btn {
+    grid-column: 2;
+    grid-row: 1;
+    width: 44px;
+    height: 44px;
+    min-height: 0;
+    padding: 0;
+    border-radius: 50%;
+    justify-content: center;
+    font-size: 0;
+  }
+  .st-ish .ish__amal > .btn > * {
+    display: none;
+  }
+  .st-ish .ish__amal > .btn::before {
+    content: '';
+    width: 0;
+    height: 0;
+    margin-left: 4px;
+    border-style: solid;
+    border-width: 8px 0 8px 13px;
+    border-color: transparent transparent transparent currentColor;
+  }
+  .st-ish .ish-kop {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .ishlar .ish-guruh,
+  .ishlar .ish-creator,
+  .ishlar .ish-shk {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+  .st-ish .ish--jonli .ish__belgi {
+    display: block;
+    position: static;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: start;
+  }
+}
