@@ -35,6 +35,7 @@ run kutubxona.unit.mjs node --import ./test/_cfstub.mjs test/kutubxona.unit.mjs 
 run mexanika.unit.mjs node --import ./test/_cfstub.mjs test/mexanika.unit.mjs   # 16.12: sur'at, jamoalar, ball tarkibi, kuchaytirgich, ism va laqab
 run taqdim.unit.mjs node --import ./test/_cfstub.mjs test/taqdim.unit.mjs   # 15.11: interaktiv taqdimot va yangi javob turlari
 run musiqa.unit.mjs node --import ./test/_cfstub.mjs test/musiqa.unit.mjs   # 15.12: admin yuklagan qo'shiqlar (jonli doska)
+run musiqam.unit.mjs node --import ./test/_cfstub.mjs test/musiqam.unit.mjs   # 16.12: Studiya konstruktori — YouTube havola, o'z musiqam (har kim o'ziniki), darsga sozlama o, reyting 2/5
 run jamoa.unit.mjs node --import ./test/_cfstub.mjs test/jamoa.unit.mjs
 run ovoz.unit.mjs node --import ./test/_cfstub.mjs test/ovoz.unit.mjs
 run yengil.unit.mjs node --import ./test/_cfstub.mjs test/yengil.unit.mjs   # 15.11: yengilliklar va video savollar

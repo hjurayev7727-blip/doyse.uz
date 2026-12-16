@@ -199,9 +199,10 @@ export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, n
       : K.length
         ? oyinQoy(asos, K)
         : asos;
-  const matn = kazusMatni(q.items);
+  // konstruktorda ustoz kazusni o'zi tanlagan — mavzu bankida uzun holat bo'lmasa ham bosqich qoladi (o'z savollaridan yoki efirda o'zi yozadi)
+  const matn = kazusMatni(q.items) || (kon ? kazusMatni(qs) : '');
   const yt = v?.v?.[set]?.yt;
-  const sg2 = L.map(s => (s.t === 'kazus' ? (matn ? { ...s, txt: matn } : null) : s.t === 'video' ? (yt ? { ...s, yt } : null) : s.t === 'notes' && !(q.items || []).length ? null : s)).filter(Boolean);
+  const sg2 = L.map(s => (s.t === 'kazus' ? (matn ? { ...s, txt: matn } : kon ? s : null) : s.t === 'video' ? (yt ? { ...s, yt } : null) : s.t === 'notes' && !(q.items || []).length ? null : s)).filter(Boolean);
   return { nm: String(nom || G[0].title || 'Dars').slice(0, 80), set, fanN: '', tags: [], sg: sg2, ...(qs?.length ? { qs } : {}), ...(o && Object.keys(o).length ? { o } : {}) };
 }
 

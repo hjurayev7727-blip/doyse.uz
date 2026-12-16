@@ -481,7 +481,7 @@ a.st-tanla__k:hover { border-color: var(--sariq); text-decoration: none; }
 /* ---------- 16.12: Yaratish konstruktori (Sultan 22 karta) ---------- */
 .kon-manba { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
 .kon-manba__b {
-  display: grid; justify-items: start; gap: 4px; padding: 16px 18px; text-align: left; cursor: pointer;
+  display: grid; justify-items: start; align-content: start; gap: 4px; padding: 16px 18px; text-align: left; cursor: pointer;
   border: 2px solid var(--chiziq, #e3e7ee); border-radius: 18px; background: var(--yuza, #fff); color: inherit; font: inherit;
   transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
 }
@@ -492,6 +492,8 @@ a.st-tanla__k:hover { border-color: var(--sariq); text-decoration: none; }
 .kon-manba__ik { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: #fff4cc; color: #0f172a; margin-bottom: 4px; }
 .kon-manba__b[aria-checked='true'] .kon-manba__ik { background: #ffc800; }
 .kon-ai { display: grid; gap: 10px; margin-top: 12px; }
+.kon-ai[hidden],
+.g-qadam[hidden] { display: none; }
 .g-qadam legend .kon-jami { margin-left: 10px; font-weight: 500; color: var(--matn-2, #5b6577); font-size: 14px; }
 
 .kon-tanlangan { list-style: none; margin: 10px 0 16px; padding: 10px; display: grid; gap: 8px; border: 2px dashed var(--chiziq, #d5dbe5); border-radius: 18px; min-height: 64px; }
@@ -510,7 +512,7 @@ a.st-tanla__k:hover { border-color: var(--sariq); text-decoration: none; }
 .kon-t__amal button:last-child:hover { background: #ffe3e6; color: #d6283a; }
 
 .kon-katalog { display: grid; gap: 18px; }
-.kon-guruh h4 { margin: 0 0 8px; font-size: 16px; display: flex; gap: 10px; align-items: baseline; }
+.kon-guruh h4 { margin: 0 0 8px; font-size: 16px; display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; }
 .kon-guruh h4 small { font-weight: 400; color: var(--matn-2, #5b6577); }
 .kon-tor { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
 .kon-k {
@@ -535,6 +537,7 @@ a.st-tanla__k:hover { border-color: var(--sariq); text-decoration: none; }
 .kon-sozlama summary small { font-weight: 400; color: var(--matn-2, #5b6577); margin-left: 6px; }
 .kon-soz { display: grid; gap: 6px; padding: 10px 0; border-top: 1px solid var(--chiziq, #eef1f5); }
 .kon-soz > span { font-weight: 600; }
+.kon-soz .g-dur { flex-wrap: wrap; }
 .kon-mus { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .kon-mus select { max-width: 320px; }
 .kon-musiqam { padding: 10px 0; }
