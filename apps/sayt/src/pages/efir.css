@@ -553,3 +553,63 @@
   width: 100%;
   justify-items: stretch;
 }
+
+/* 16.12 (vau, 5-karta): o'yin paytida bosqichlar ustuni yashirin — doska butun kenglikda; chap pastdagi tugma ochadi */
+.ef-rel-tugma {
+  display: none;
+}
+.ef--oyin .ef-tana {
+  grid-template-columns: minmax(0, 1fr);
+}
+.ef--oyin .ef-rels {
+  display: none;
+}
+.ef--oyin .ef-rel-tugma {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 41;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 82%);
+  color: #14213d;
+  font: 700 14px/1 var(--f-matn);
+  box-shadow: 0 8px 22px -10px rgb(10 20 40 / 45%);
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+.ef--oyin .ef-rel-tugma:hover,
+.ef--rel-ochiq .ef-rel-tugma {
+  opacity: 1;
+}
+.ef--oyin.ef--rel-ochiq .ef-rels {
+  display: grid;
+  position: fixed;
+  left: 16px;
+  bottom: 70px;
+  z-index: 40;
+  width: 280px;
+  max-height: calc(100dvh - 110px);
+  padding: 10px;
+  border: 0;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 24px 60px -18px rgb(10 20 40 / 55%);
+}
+.ef--oyin.ef--rel-ochiq .ef-rel {
+  grid-template-columns: 28px 1fr;
+  justify-content: stretch;
+}
+.ef--oyin.ef--rel-ochiq .ef-rel b {
+  position: static;
+  width: auto;
+  height: auto;
+  clip-path: none;
+}

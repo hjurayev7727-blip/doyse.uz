@@ -16,6 +16,7 @@
     "eski:dev": "rm -rf .eski && node --import ../api/test/_cfstub.mjs scripts/eski.mjs .eski"
   },
   "dependencies": {
+    "@fontsource-variable/fredoka": "^5.3.1",
     "@fontsource-variable/inter": "^5.2.5",
     "@fontsource-variable/montserrat": "^5.2.5",
     "@fontsource/lobster": "^5.3.1",

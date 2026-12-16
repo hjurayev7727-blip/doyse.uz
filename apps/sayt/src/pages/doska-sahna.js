@@ -308,7 +308,7 @@ export function taymer(ends) {
 }
 
 /* ---------- konfetti (L10) — tekis rangli bo'laklar ---------- */
-export function konfetti(n = 90) {
+export function konfetti(n = 90, kech = 2.6) {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return h('div');
   return h(
     'div.ds-konfetti',
@@ -318,7 +318,7 @@ export function konfetti(n = 90) {
         style: {
           left: Math.random() * 100 + '%',
           background: RANG[i % RANG.length],
-          animationDelay: (2.6 + Math.random() * 1.6).toFixed(2) + 's',
+          animationDelay: (kech + Math.random() * 1.6).toFixed(2) + 's',
           animationDuration: (2.4 + Math.random() * 2).toFixed(2) + 's',
           '--r': Math.round(Math.random() * 720 - 360) + 'deg',
           '--x': Math.round(Math.random() * 160 - 80) + 'px',
