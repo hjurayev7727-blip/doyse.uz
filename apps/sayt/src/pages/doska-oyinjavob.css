@@ -77,7 +77,7 @@
 }
 .oj-shar {
   position: relative;
-  height: clamp(240px, 48vh, 470px);
+  height: clamp(280px, 58vh, 580px);
   max-width: 100%;
   aspect-ratio: 240 / 378;
   animation: oj-tebran 2.8s ease-in-out infinite;
@@ -186,7 +186,7 @@
   position: absolute;
   bottom: 4px;
   left: 0;
-  width: clamp(96px, 9vw, 150px);
+  width: clamp(120px, 11vw, 190px);
   aspect-ratio: 420 / 182;
   animation: oj-yur var(--jami) linear var(--otgan) forwards;
   filter: drop-shadow(0 6px 4px rgb(0 0 0 / 45%));
@@ -393,7 +393,7 @@
 }
 .oj-baliq {
   position: relative;
-  width: min(100%, clamp(200px, 22vw, 420px));
+  width: min(100%, clamp(240px, 27vw, 520px));
   aspect-ratio: 360 / 241;
   animation: oj-suz 3.2s ease-in-out infinite;
   animation-delay: calc(var(--j) * -0.8s);
@@ -691,7 +691,7 @@
   background: #5fae45 url('/rasm/oyin/el/fon-bog.webp') center bottom / cover no-repeat;
 }
 .oj-urur {
-  --en: clamp(170px, min(21vw, 40vh), 380px);
+  --en: clamp(210px, min(26vw, 50vh), 470px); /* 17.12: ~1,25 baravar (Sultan 5-karta) */
   --ty: 19%;
   --tw: 92%;
   --th: 34%;
@@ -744,7 +744,7 @@
   padding-bottom: clamp(70px, 12vh, 130px);
 }
 .oj-darvoza {
-  --en: clamp(170px, min(20vw, 34vh), 340px);
+  --en: clamp(210px, min(24vw, 42vh), 420px);
   --ty: 41%;
   --tw: 72%;
   --th: 19%;
@@ -785,7 +785,7 @@
   background: #5b3a1e url('/rasm/oyin/el/fon-xazina.webp') center / cover no-repeat;
 }
 .oj-sandiq {
-  --en: clamp(170px, min(21vw, 42vh), 380px);
+  --en: clamp(210px, min(26vw, 52vh), 470px);
   --ty: 72%;
   --tw: 72%;
   --th: 32%;
@@ -821,7 +821,7 @@
   background: #8fcbf0 url('/rasm/oyin/el/fon-qala.webp') center bottom / cover no-repeat;
 }
 .oj-minora {
-  --en: clamp(150px, min(16vw, 29vh), 290px);
+  --en: clamp(170px, min(18vw, 31vh), 320px);
   --ty: 58%;
   --tw: 74%;
   --th: 19%;
@@ -989,4 +989,15 @@
 .o-savol .oj-tel .o-jav span {
   font-size: clamp(21px, 6vw, 26px);
   line-height: 1.2;
+}
+/* 17.12 (Sultan 6-karta): matn kichrayib ham sig'masa — qog'oz silliq cho'ziladi (sakramasdan) */
+.oj-yozuv--chozil {
+  animation: oj-chozil 0.45s cubic-bezier(0.3, 0.7, 0.4, 1) both;
+  transform-origin: 50% 100%;
+}
+@keyframes oj-chozil {
+  from { transform: scaleY(0.82); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .oj-yozuv--chozil { animation: none; }
 }
