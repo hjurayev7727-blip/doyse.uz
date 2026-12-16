@@ -4,18 +4,18 @@
 // Yaratish: dars generatori (/studiya/dars), o'yin/test (/studiya/yarat), jonli o'yin (/jonli/yangi) — hammasi yangi dizaynda.
 import '../styles/bolimlar.css';
 import './studiya.css';
-import { h, son, mount, sana } from '../core/dom.js';
+import { h, son, mount } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
 import { bolimBosh, sekSarlavha, ommabopQator, kirishKerak, bosh, tugma, chiplar, skelet } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { api, apiGet } from '../core/api.js';
 import { bor } from '../core/router.js';
-import { OZ_K, oyinTanlovi, sinovda, DOSKA_NOM, KON_QOSHIMCHA } from '../core/darsQurish.js';
+import { OZ_K, oyinTanlovi, sinovda, DOSKA_NOM, KON_QOSHIMCHA, QOLIPLAR as DQ } from '../core/darsQurish.js';
 import { KUYLAR, qoshiqlarYukla } from '../core/ovoz.js';
 import { QOLIPLAR } from '../data/fan-rang.js';
-import { mavzuTanlov, mavzuSavollari } from './mavzu-select.js';
-import { darsUlash } from './darsmuharrir.js';
+import { mavzuQidiruv, mavzuSavollari } from './mavzu-select.js';
+import { ishlarim } from './studiya-ish.js';
 import { belgilar } from './toplam.js';
 
 const TURLAR = [
@@ -59,15 +59,21 @@ export default async function studiya({ query }) {
   const ichi = tab === 'mening' ? mening() : tab === 'kutubxona' ? kutubxona(F) : tab === 'natijalar' ? natijalar() : yaratish(F, query?.get('tur'), query?.get('format'), query?.get('fan'));
 
   const node = h(
-    'div.sahifa',
+    'div.sahifa.st-ish',
     bolimBosh({
       nom: 'Studiya',
-      izoh: 'Dars, o‘yin va ma’ruza yarating',
+      izoh: 'Dars va o‘yin yarating — yaratgan har kim Creator',
       rasm: '/rasm/kampus/kinozal.webp',
-      qidiruv: 'Qolip, format yoki mavzu',
-      vidjet: { nom: 'Tarif', qiymat: S.premium || S.vip ? 'Premium' : 'Bepul' },
+      // 16.12 (47 karta, 17A): Kutubxona va Natijalar — sarlavha yonida ixcham ikonkalar; «Barcha ishlarim» yo'q
+      amal: h(
+        'nav.st-ikonlar',
+        { 'aria-label': 'Studiya bo‘limlari' },
+        ...[
+          ['Kutubxona', '/studiya?tab=kutubxona', 'kitob'],
+          ['Natijalar', '/studiya?tab=natijalar', 'grafik'],
+        ].map(([n, u, ik]) => h('a', { href: u, 'aria-current': tab && u.endsWith(tab) ? 'page' : null }, ikon(ik, { o: 20 }), h('span', n))),
+      ),
     }),
-    // 16.12 (Sultan, 12 karta 4A): tablar yo'q — bosh ekran; Ishlarim, Kutubxona, Natijalar ichki sahifa bo'lib ochiladi
     tab ? h('a.st-orqaga', { href: '/studiya' }, ikon('chap', { o: 18 }), h('span', 'Studiya')) : null,
     ...[ichi].flat(),
   );
@@ -76,86 +82,19 @@ export default async function studiya({ query }) {
 
 function yaratish(F, tanlangan, format, fanId) {
   const tur = TURLAR.some(t => t.id === tanlangan) ? tanlangan : format || fanId ? 'dars' : null;
-  if (tur) {
-    const t = TURLAR.find(x => x.id === tur);
-    localStorage.setItem('dy_st_tur', tur);
-    // 16.12 (Sultan, 12 karta 5A): «Dars · 3 qadam · Boshqa tur» bloki yo'q — tur tepada kichik chiplar
-    return [
-      h('nav.st-turlar', { 'aria-label': 'Nima yaratamiz' }, ...TURLAR.map(x => h('a.chip', { href: '/studiya?tur=' + x.id, 'aria-current': x.id === tur ? 'page' : null }, x.nom))),
-      tur === 'dars' ? yangiDars(F, format, fanId) : h('section.karta.st-boshqa', h('img', { src: t.rasm, alt: '', width: 320, height: 180 }), h('div', h('h2.h3', t.nom), h('p', t.tavsif)), tugma('Boshlash', { href: oyna(tur), ikonka: 'strelka' })),
-      !kirganmi() && kirishKerak('Yaratish'),
-    ];
-  }
-  // 16.12 (Sultan, 12 karta 4A): bosh ekran — katta «+ Yangi dars», darslarim kartalari, tayyor qoliplar; qolgani kichik havolalar
+  // 16.12 (Sultan, 47 karta 22A): tur chiplari yo'q — hammasi «Dars»; Kazus, Ma'ruza katalogda «Dars qismlari»
+  if (tur) return [yangiDars(F, format, fanId), !kirganmi() && kirishKerak('Yaratish')];
+  // 16.12 (Sultan, 47 karta 5A, 10A, 15A, 17A-20A): bosh ekran — «+ Yangi dars» va bitta «Ishlarim» (oxirgi 4 ta + Barchasi).
+  // Qoliplar Yaratish ichida; AI savol, Uyga vazifa, Takliflar havolalari yo'q (Yaratish, Natijalar va Kutubxona ichida).
   return [
     h(
       'section.st-hero',
-      h('div.st-hero__matn', h('h2', 'Yangi dars'), h('p', 'Mavzuni tanlang, o‘yinlarni qo‘shing — dars tayyor.')),
+      h('div.st-hero__matn', h('h2', 'Yangi dars'), h('p', 'Mavzuni yozing, o‘yinlarni tanlang — dars tayyor.')),
       h('a.btn.btn--sariq.st-hero__tugma', { href: kir('/studiya?tur=dars') }, ikon('plus', { o: 22 }), h('span', 'Yangi dars')),
     ),
-    kirganmi() && oxirgiDarslar(),
-    qoliplar(),
-    h(
-      'nav.st-havolalar',
-      { 'aria-label': 'Boshqa bo‘limlar' },
-      ...[
-        ['Barcha ishlarim', '/studiya?tab=mening', 'dars'],
-        ['Kutubxona', '/studiya?tab=kutubxona', 'kitob'],
-        ['Natijalar', '/studiya?tab=natijalar', 'grafik'],
-        ['AI savol', '/studiya/ai-savol', 'uchqun'],
-        ['Uyga vazifa', '/studiya/vazifa', 'vazifa'],
-        ['Takliflar', '/studiya/talaba-savol', 'odamlar'],
-      ].map(([n, u, ik]) => h('a', { href: u }, ikon(ik, { o: 18 }), h('span', n))),
-    ),
+    kirganmi() && h('section', sekSarlavha('Ishlarim', { id: 'st-men', barchasi: '/studiya?tab=mening' }), ishlarim({ son: 4, bosh: true })),
     !kirganmi() && kirishKerak('Yaratish'),
   ];
-}
-
-/** Tayyor qoliplar: rangli kartalar, tur bo'yicha chip-filtr. */
-function qoliplar() {
-  const tor = h('div.qolip-tor');
-  const chiz = t =>
-    mount(
-      tor,
-      ...QOLIPLAR.filter(q => t === 'hammasi' || q.tur === t).map(q =>
-        h('a.qolip', { href: qolipUrl(q), style: q.uslub }, h('span.qolip__ik', ikon(q.ikon, { o: 24 })), h('strong', q.nom), h('span.qolip__ch', ...q.chip.map(c => h('span', c)))),
-      ),
-    );
-  chiz('hammasi');
-  const T = [
-    ['hammasi', 'Hammasi'],
-    ['seminar', 'Seminar'],
-    ['oyin', 'O‘yin'],
-    ['nazorat', 'Nazorat'],
-    ['telefonsiz', 'Telefonsiz'],
-  ].map(([id, nom]) => ({ id, nom }));
-  return h('section', sekSarlavha('Tayyor qoliplar', { id: 'st-qol' }), chiplar(T, 'hammasi', chiz, { nom: 'Qolip turi' }), tor);
-}
-
-const otkazildi = o => (o ? o.n + ' marta o‘tkazilgan · ' + sana(o.ts) : 'hali o‘tkazilmagan');
-
-/** «Darslarim»: oxirgi 6 ta dars — muqovali kartalar (birinchi o'yin rasmi), bosilsa muharrir, Boshlash — efir. */
-function oxirgiDarslar() {
-  const joy = h('div.st-darslar', skelet('karta', 3));
-  const blok = h('section', sekSarlavha('Darslarim', { id: 'st-men-d', barchasi: '/studiya?tab=mening' }), joy);
-  api('web.dars.list', { token: S.token, ot: 1 }).then(d => {
-    const ot = d.ot || {};
-    const L = [...(d.les || [])].sort((a, b) => Math.max(b.ts || 0, ot[b.id]?.ts || 0) - Math.max(a.ts || 0, ot[a.id]?.ts || 0)).slice(0, 6);
-    if (!L.length) return blok.remove();
-    mount(
-      joy,
-      ...L.map(l => {
-        const k = (l.sg || []).find(x => x.t === 'zanjir')?.k || 'quiz';
-        return h(
-          'article.st-dk',
-          h('a.st-dk__rasm', { href: '/studiya/dars/' + l.id, 'aria-label': l.nm + ' — tahrirlash' }, h('img', { src: '/rasm/oyin/' + k + '.webp', alt: '', loading: 'lazy', width: 320, height: 180, onerror: e => e.target.remove() })),
-          h('a.st-dk__nom', { href: '/studiya/dars/' + l.id }, h('strong', l.nm), h('small', [(l.sg || []).length + ' bosqich', otkazildi(ot[l.id])].join(' · '))),
-          h('span.st-dk__amal', tugma('Boshlash', { href: '/studiya/dars/' + l.id + '/efir', kichik: true, ikonka: 'oyinlar' }), darsUlash(l)),
-        );
-      }),
-    );
-  });
-  return blok;
 }
 
 /** Format → eski konstruktor qolipi (TPL: toliq · maruza · nazorat · klassik; o'yinli — 3/5/7 o'yin zanjiri). */
@@ -179,16 +118,28 @@ function aiBosh(fanNom) {
   );
 }
 
-/* Yangi dars — konstruktor (16.12, Sultan 22 karta: 1-3, 4-6, 7-8, 10, 12, 14, 16-18, 21):
-   2 qadam — 1) mavzu va savollar (3 katta tugma: bazadan / o'zim yozaman / AI) 2) o'yinlar (konstruktordek bir nechtasi, sudrab tartib).
-   Sozlamalar yig'ma: savol vaqti, reyting chastotasi, musiqa (o'z mp3/YouTube shu yerda qo'shiladi). Holat avtomatik qoralama bo'lib saqlanadi. */
+/* Yangi dars — bitta ekran (16.12, Sultan 47 karta 15A, 22A-31A, 41):
+   chapda: «Mavzu yozing…» qidiruvi + «Qolipdan boshlash ▾», bir qatorli manba almashtirgich [Doyse bazasi | O'zim yozaman | AI],
+   «15 savol · har o'yinga 5 ta» qatori, kichik «Doskada» ko'rinish, yig'ma Sozlamalar (musiqa, uyga vazifa).
+   o'ngda: bitta o'yinlar katalogi — bosilgan o'yinga tartib raqami chiqadi, qayta bosilsa olinadi, raqamli kartalar sudrab almashtiriladi.
+   pastda: «Yaratish va boshlash» + kichik «Faqat saqlash». Reyting chastotasi bu yerda yo'q (doskada tanlanadi). Holat qoralama bo'lib saqlanadi. */
 const QORALAMA = 'dy_st_qoralama';
 const KON_GURUH = () => [
-  ['Savolli o‘yinlar', 'Har kim telefonidan javob beradi', oyinTanlovi().map(([k, nom, izoh]) => ({ k, nom, izoh, rasm: k, sinov: sinovda(k) }))],
-  ['Doska o‘yinlari', 'Telefonsiz ham o‘tadi', DOSKA_NOM.map(([g, nom, rasm]) => ({ k: 'dg:' + g, nom, izoh: 'Doskada butun sinf', rasm }))],
-  ['Muhokama', 'Ochiq javob va fikr', KON_QOSHIMCHA.map(([k, nom, rasm, izoh]) => ({ k, nom, izoh, rasm }))],
+  ['Savolli o‘yinlar', oyinTanlovi().map(([k, nom, izoh]) => ({ k, nom, izoh, rasm: k, sinov: sinovda(k) }))],
+  ['Doska o‘yinlari · telefonsiz', DOSKA_NOM.map(([g, nom, rasm]) => ({ k: 'dg:' + g, nom, izoh: 'Doskada butun sinf', rasm }))],
+  ['Dars qismlari', KON_QOSHIMCHA.map(([k, nom, rasm, izoh]) => ({ k, nom, izoh, rasm }))],
 ];
-const konNom = k => KON_GURUH().flatMap(g => g[2]).find(x => x.k === k);
+const konNom = k => KON_GURUH().flatMap(g => g[1]).find(x => x.k === k);
+const savolliK = k => k.startsWith('dg:') || oyinTanlovi().some(([x]) => x === k);
+/** Qolip → katalogdagi tanlov (jazo va ozod — tayyor seminar, to'g'ridan-to'g'ri yig'iladi). */
+const qolipOyin = q => {
+  if (q.id === 'telefonsiz') return ['dg:omad', 'dg:arqon', 'dg:konvert'];
+  const tpl = FORMAT_QOLIP[QOLIP_FORMAT[q.id] || 'maruza'] || 'toliq';
+  return (DQ[tpl] || DQ.toliq)()
+    .map(s => (s.t === 'zanjir' ? s.k : ['kazus', 'sorov', 'notes'].includes(s.t) ? s.t : null))
+    .filter((k, i, L) => k && konNom(k) && L.indexOf(k) === i);
+};
+
 function yangiDars(F, format, fanId) {
   const q0 = (() => {
     try {
@@ -197,14 +148,32 @@ function yangiDars(F, format, fanId) {
       return {};
     }
   })();
-  const st = { manba: q0.manba || 'baza', oyin: Array.isArray(q0.oyin) && q0.oyin.length ? q0.oyin.filter(konNom) : ['quiz'], tm: q0.tm ?? 20, lb: q0.lb ?? 1, mus: q0.mus ?? 'kutish', uy: q0.uy ?? 1 };
-  const saqla = () => localStorage.setItem(QORALAMA, JSON.stringify({ ...st, fan: m.node[0]?.querySelector('select[name=fan]')?.value, set: m.mavzu.value }));
-  const m = mavzuTanlov(F, { boshFan: fanId || q0.fan, yoq: aiBosh, ozgar: () => (q0.set && !m.mavzu.value && [...m.mavzu.options].some(o => o.value === q0.set) && (m.mavzu.value = q0.set), saqla(), korish()) });
+  const st = { manba: q0.manba || 'baza', oyin: Array.isArray(q0.oyin) && q0.oyin.length ? [...new Set(q0.oyin.filter(konNom))] : ['quiz'], tm: q0.tm ?? 20, mus: q0.mus ?? 'kutish', uy: q0.uy ?? 1, tpl: q0.tpl || FORMAT_QOLIP[format] || 'toliq' };
+  const saqla = () => localStorage.setItem(QORALAMA, JSON.stringify({ ...st, set: m.val() }));
+  const m = mavzuQidiruv(F, { bosh: q0.set || (fanId ? '' : ''), ozgar: () => (saqla(), sanoq(), korish()) });
   const xabar = h('p.g-izoh', { role: 'status' });
 
-  /* 1-qadam: savollar manbasi — 3 katta tugma */
+  /* qolipdan boshlash (15A, 16A: filtrsiz) */
+  const qolip = h(
+    'select.kiritma.kon-qolip',
+    {
+      'aria-label': 'Qolipdan boshlash',
+      onchange: e => {
+        const q = QOLIPLAR.find(x => x.id === e.target.value);
+        if (!q) return;
+        if (q.id === 'jazo' || q.id === 'ozod') return bor(qolipUrl(q));
+        st.oyin = qolipOyin(q);
+        st.tpl = FORMAT_QOLIP[QOLIP_FORMAT[q.id]] || 'toliq';
+        chizOyin();
+      },
+    },
+    h('option', { value: '' }, 'Qolipdan boshlash ▾'),
+    ...QOLIPLAR.map(q => h('option', { value: q.id }, q.nom)),
+  );
+
+  /* savollar manbasi — bir qatorli almashtirgich (24A) */
   let ozSavol = null;
-  const ozJoy = h('div', { hidden: true });
+  const ozJoy = h('div.kon-oz', { hidden: true });
   const aiJoy = h('div.kon-ai', { hidden: true });
   const maqsad = h('textarea.kiritma', { rows: 2, maxlength: 400, placeholder: 'Maqsad (ixtiyoriy) — bo‘sh qolsa AI o‘zi yozadi', 'aria-label': 'Dars maqsadi (ixtiyoriy)' });
   let dur = Number(localStorage.getItem('dy_dars_dur')) === 45 ? 45 : 80;
@@ -215,121 +184,110 @@ function yangiDars(F, format, fanId) {
     h('p.kichik', S.premium || S.vip || S.ustoz ? 'AI bosqichlar va o‘yinlarni o‘zi tanlaydi.' : 'AI bosqichlar va o‘yinlarni o‘zi tanlaydi · 100 coin'),
   );
   const MANBA = [
-    ['baza', 'Doyse bazasidan', 'Mavzu bo‘yicha tayyor savollar', 'kitob'],
-    ['oz', 'O‘zim yozaman', 'Yozish yoki bazadan tanlash', 'qalam'],
-    ['ai', 'AI tuzadi', 'Butun darsni AI yig‘adi', 'uchqun'],
+    ['baza', 'Doyse bazasi', 'kitob'],
+    ['oz', 'O‘zim yozaman', 'qalam'],
+    ['ai', 'AI', 'uchqun'],
   ];
   const manbaQoy = async v => {
     st.manba = v;
     for (const b of manba.children) b.setAttribute('aria-checked', String(b.dataset.v === v));
     ozJoy.hidden = v !== 'oz';
     aiJoy.hidden = v !== 'ai';
-    ikkinchi.hidden = v === 'ai';
-    tugmaMatn.textContent = v === 'ai' ? 'AI bilan tuzish' : 'Darsni yaratish';
+    ong.classList.toggle('kon-ong--ai', v === 'ai');
     saqla();
+    sanoq();
     korish();
     if (v !== 'oz' || ozSavol) return;
     const { savolYozish } = await import('./savol-yozish.js');
-    ozSavol = savolYozish({ turlar: ['test', 'tf'], ozgar: () => ((xabar.textContent = ''), korish()) });
+    ozSavol = savolYozish({ turlar: ['test', 'tf'], ozgar: () => ((xabar.textContent = ''), sanoq(), korish()) });
     mount(ozJoy, ozSavol.node);
   };
   const manba = h(
-    'div.kon-manba',
+    'div.kon-seg',
     { role: 'radiogroup', 'aria-label': 'Savollar manbasi' },
-    ...MANBA.map(([v, nom, izoh, ik]) => h('button.kon-manba__b', { type: 'button', role: 'radio', 'aria-checked': 'false', dataset: { v }, onclick: () => manbaQoy(v) }, h('span.kon-manba__ik', ikon(ik, { o: 26 })), h('strong', nom), h('small', izoh))),
+    ...MANBA.map(([v, nom, ik]) => h('button', { type: 'button', role: 'radio', 'aria-checked': 'false', dataset: { v }, onclick: () => manbaQoy(v) }, ikon(ik, { o: 16 }), h('span', nom))),
   );
 
-  /* 2-qadam: o'yinlar — tanlanganlar (tartib) + katalog */
-  const tanlangan = h('ol.kon-tanlangan', { 'aria-label': 'Tanlangan o‘yinlar tartibi' });
-  const katalog = h('div.kon-katalog');
-  const jamiEl = h('small.kon-jami');
-  let surilgan = -1;
-  const kochir = (i, j) => {
-    if (j < 0 || j >= st.oyin.length || i === j) return;
-    const [x] = st.oyin.splice(i, 1);
-    st.oyin.splice(j, 0, x);
-    chizOyin();
-  };
-  const chizOyin = () => {
-    mount(
-      tanlangan,
-      ...(st.oyin.length
-        ? st.oyin.map((k, i) => {
-            const x = konNom(k);
-            return h(
-              'li.kon-t',
-              {
-                draggable: 'true', // h() true ni bo'sh qatorga aylantiradi — draggable="" ishlamaydi
-                ondragstart: e => ((surilgan = i), e.dataTransfer.setData('text/plain', String(i)), e.currentTarget.classList.add('kon-t--sur')),
-                ondragend: e => e.currentTarget.classList.remove('kon-t--sur'),
-                ondragover: e => e.preventDefault(),
-                ondrop: e => (e.preventDefault(), kochir(surilgan, i)),
-              },
-              h('b.kon-t__n', String(i + 1)),
-              h('img', { src: '/rasm/oyin/' + x.rasm + '.webp', alt: '', width: 64, height: 36, loading: 'lazy' }),
-              h('span.kon-t__nom', x.nom),
-              h('span.kon-t__amal', h('button', { type: 'button', 'aria-label': x.nom + ' — yuqoriga', disabled: !i, onclick: () => kochir(i, i - 1) }, '↑'), h('button', { type: 'button', 'aria-label': x.nom + ' — pastga', disabled: i === st.oyin.length - 1, onclick: () => kochir(i, i + 1) }, '↓'), h('button', { type: 'button', 'aria-label': x.nom + ' — olib tashlash', onclick: () => (st.oyin.splice(i, 1), chizOyin()) }, '×')),
-            );
-          })
-        : [h('li.kon-bosh', 'Pastdan o‘yinlarni bosib qo‘shing — ular shu tartibda o‘ynaladi')]),
-    );
-    const sv = st.oyin.filter(k => !['kazus', 'sorov'].includes(k)).length;
-    jamiEl.textContent = st.oyin.length ? st.oyin.length + ' bosqich' + (sv ? ' · savollar ' + sv + ' ta o‘yinga teng bo‘linadi' : '') : '';
-    for (const b of katalog.querySelectorAll('.kon-k')) {
-      const n = st.oyin.filter(k => k === b.dataset.k).length;
-      b.classList.toggle('kon-k--on', n > 0);
-      b.querySelector('.kon-k__son').textContent = n > 1 ? '×' + n : n ? '✓' : '+';
-    }
-    saqla();
-    korish();
-  };
-  // 16.12 (Sultan, 12 karta 7A, 8B): guruh tablari yo'q — barcha o'yinlar bitta lentada, ustiga borilsa qisqa tavsif; «Sinovda» belgisi qoladi
-  let korK = '';
-  const grChiz = () => {
-    mount(
-      katalog,
-      h(
-        'div.kon-lenta',
-        { role: 'list', 'aria-label': 'O‘yinlar' },
-        ...KON_GURUH()
-          .flatMap(g => g[2])
-          .map(x =>
-            h(
-              'button.kon-k',
-              { type: 'button', role: 'listitem', dataset: { k: x.k }, title: x.izoh || '', 'aria-label': x.nom + ' — qo‘shish', onclick: () => ((korK = x.k), st.oyin.push(x.k), chizOyin()) },
-              h('img', { src: '/rasm/oyin/' + x.rasm + '.webp', alt: '', loading: 'lazy', width: 320, height: 180 }),
-              h('span.kon-k__son', '+'),
-              h('strong', x.nom),
-              x.izoh ? h('span.kon-k__izoh', x.izoh) : null,
-              x.sinov ? h('span.belgi', 'Sinovda') : null,
-            ),
-          ),
-      ),
-    );
-    chizOyin();
+  /* savollar bo'linishi — bitta qator (29A) */
+  const sanoqEl = h('p.kon-sanoq', { 'aria-live': 'polite' });
+  let sanoqN = 0;
+  const sanoq = async () => {
+    const n = ++sanoqN;
+    const sv = st.oyin.filter(savolliK).length;
+    if (st.manba === 'ai') return void (sanoqEl.textContent = 'AI savollar sonini o‘zi tanlaydi');
+    const jami = st.manba === 'oz' ? ozSavol?.tayyor().length || 0 : m.val() ? (await mavzuSavollari(m.val())).length : 0;
+    if (n !== sanoqN) return;
+    if (!m.val() && st.manba !== 'oz') return void (sanoqEl.textContent = 'Mavzuni tanlang');
+    const har = sv ? Math.max(3, Math.min(30, Math.floor((jami || 30) / sv))) : 0;
+    sanoqEl.textContent = [jami ? jami + ' savol' : '', sv ? 'har o‘yinga ' + har + ' ta' : 'savolli o‘yin tanlanmagan'].filter(Boolean).join(' · ');
   };
 
-  /* Sozlamalar (yig'ma): vaqt, reyting, musiqa, uyga vazifa */
+  /* o'yinlar — bitta katalog, raqamli tanlov, sudrab almashtirish (27A, 28A, 31A) */
+  const katalog = h('div.kon-katalog');
+  const jamiEl = h('small.kon-jami');
+  let surilgan = '';
+  const chizOyin = () => {
+    for (const b of katalog.querySelectorAll('.kon-k')) {
+      const i = st.oyin.indexOf(b.dataset.k);
+      b.classList.toggle('kon-k--on', i >= 0);
+      b.draggable = i >= 0;
+      b.setAttribute('aria-pressed', String(i >= 0));
+      b.querySelector('.kon-k__son').textContent = i >= 0 ? String(i + 1) : '+';
+    }
+    jamiEl.textContent = st.oyin.length ? st.oyin.length + ' bosqich' + (st.oyin.length > 1 ? ' · sudrab tartiblang' : '') : 'Bosing — qo‘shiladi';
+    saqla();
+    sanoq();
+    korish();
+  };
+  const kart = x =>
+    h(
+      'button.kon-k',
+      {
+        type: 'button',
+        dataset: { k: x.k },
+        title: x.izoh || '',
+        'aria-label': x.nom,
+        onclick: () => {
+          const i = st.oyin.indexOf(x.k);
+          if (i >= 0) st.oyin.splice(i, 1);
+          else st.oyin.push(x.k);
+          chizOyin();
+        },
+        ondragstart: e => ((surilgan = x.k), e.dataTransfer.setData('text/plain', x.k), e.currentTarget.classList.add('kon-k--sur')),
+        ondragend: e => e.currentTarget.classList.remove('kon-k--sur'),
+        ondragover: e => st.oyin.includes(x.k) && e.preventDefault(),
+        ondrop: e => {
+          e.preventDefault();
+          const i = st.oyin.indexOf(surilgan);
+          const j = st.oyin.indexOf(x.k);
+          if (i < 0 || j < 0 || i === j) return;
+          st.oyin.splice(i, 1);
+          st.oyin.splice(j, 0, surilgan);
+          chizOyin();
+        },
+      },
+      h('img', { src: '/rasm/oyin/' + x.rasm + '.webp', alt: '', loading: 'lazy', width: 160, height: 90, draggable: 'false' }),
+      h('span.kon-k__son', '+'),
+      h('strong', x.nom),
+      x.sinov ? h('span.belgi', 'Sinovda') : null,
+    );
+  mount(katalog, ...KON_GURUH().flatMap(([nom, L]) => [h('h3.kon-guruh', nom), h('div.kon-lenta', { role: 'group', 'aria-label': nom }, ...L.map(kart))]));
+
+  /* sozlamalar (yig'ma): musiqa, uyga vazifa — reyting doskada (41) */
   const chipT = (nom, kalit, L) =>
     h(
       'div.kon-soz',
       h('span', nom),
-      h(
-        'div.g-dur',
-        { role: 'radiogroup', 'aria-label': nom },
-        ...L.map(([v, n]) => h('button.chip', { type: 'button', role: 'radio', 'aria-checked': String(st[kalit] === v), onclick: e => ((st[kalit] = v), [...e.currentTarget.parentNode.children].forEach(b => b.setAttribute('aria-checked', String(b === e.currentTarget))), saqla()) }, n)),
-      ),
+      h('div.g-dur', { role: 'radiogroup', 'aria-label': nom }, ...L.map(([v, n]) => h('button.chip', { type: 'button', role: 'radio', 'aria-checked': String(st[kalit] === v), onclick: e => ((st[kalit] = v), [...e.currentTarget.parentNode.children].forEach(b => b.setAttribute('aria-checked', String(b === e.currentTarget))), saqla()) }, n))),
     );
   const musSel = h('select.kiritma', { 'aria-label': 'Musiqa', onchange: e => ((st.mus = e.target.value), saqla()) });
   const musChiz = () => mount(musSel, ...Object.entries(KUYLAR).map(([k, n]) => h('option', { value: k, selected: st.mus === k }, n)));
   qoshiqlarYukla().then(musChiz);
   musChiz();
   const musJoy = h('div.kon-musiqam', { hidden: true });
-  const musIzoh = h('small.kichik', 'Darsga bitta musiqa. O‘yin paytida doskadagi Sozlamalardan almashtirsa bo‘ladi.');
   const sozlama = h(
     'details.kon-sozlama',
-    h('summary', ikon('sozlama', { o: 18 }), ' Sozlamalar', h('small', 'reyting, musiqa, uyga vazifa')),
-    chipT('Reyting qachon chiqsin', 'lb', [[1, 'Har savolda'], [2, 'Har 2 ta'], [3, 'Har 3 ta'], [5, 'Har 5 ta'], [0, 'Bosqich oxirida']]),
+    h('summary', ikon('sozlama', { o: 18 }), ' Sozlamalar', h('small', 'musiqa, uyga vazifa')),
     h(
       'div.kon-soz',
       h('span', 'Musiqa'),
@@ -340,101 +298,59 @@ function yangiDars(F, format, fanId) {
           ? h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: async () => {
               if (!musJoy.childElementCount) mount(musJoy, (await import('./musiqam.js')).musiqam({ ozgar: musChiz }));
               musJoy.hidden = !musJoy.hidden;
-              musIzoh.hidden = !musJoy.hidden; // Musiqam o'z izohini ko'rsatadi — ikki marta chiqmasin
-            } }, ikon('plus', { o: 16 }), h('span', 'O‘z musiqam (mp3 / YouTube)'))
+            } }, ikon('plus', { o: 16 }), h('span', 'O‘z musiqam'))
           : null,
       ),
       musJoy,
-      musIzoh,
     ),
     chipT('Oxirida uyga vazifa', 'uy', [[1, 'Ha'], [0, 'Yo‘q']]),
   );
 
-  // doskada qanday ko'rinishi — mavzu, birinchi savol va birinchi o'yin darhol yangilanadi
+  /* doskada ko'rinish — kichik (26A) */
   const doska = h('div.st-doska', { 'aria-label': 'Doskada ko‘rinishi' });
   const korish = async () => {
-    const set = m.mavzu.value;
-    const oz = !ozJoy.hidden && ozSavol ? ozSavol.tayyor().find(x => x.o?.length) : null;
-    const x = oz || (ozJoy.hidden && set ? (await mavzuSavollari(set))[0] : null);
-    if (m.mavzu.value !== set) return;
-    const k = konNom(st.oyin.includes(korK) ? korK : st.oyin[0]);
-    mount(
-      doska,
-      h('div.st-doska__bosh', h('strong', set ? m.mavzu.selectedOptions[0].textContent : 'Dars mavzusi'), h('span', k?.nom || '')),
-      h('p.st-doska__q', x?.q || 'Birinchi savol shu yerda chiqadi'),
-      h('div.st-doska__v', ...(x?.o || ['', '', '', '']).slice(0, 4).map(v => h('span', v))),
-    );
+    const set = m.val();
+    const oz = st.manba === 'oz' && ozSavol ? ozSavol.tayyor().find(x => x.o?.length) : null;
+    const x = oz || (st.manba !== 'oz' && set ? (await mavzuSavollari(set))[0] : null);
+    if (m.val() !== set) return;
+    const k = konNom(st.oyin[0]);
+    mount(doska, h('div.st-doska__bosh', h('strong', set ? m.nom() : 'Dars mavzusi'), h('span', k?.nom || '')), h('p.st-doska__q', x?.q || 'Birinchi savol shu yerda chiqadi'), h('div.st-doska__v', ...(x?.o || ['', '', '', '']).slice(0, 4).map(v => h('span', v))));
     doska.style.setProperty('--fr', k ? `url(/rasm/oyin/${k.rasm}.webp)` : 'none');
   };
-  const tugmaMatn = h('span', 'Darsni yaratish');
-  const ikkinchi = h('fieldset.g-qadam.kon-tekis', h('legend', 'O‘yinlar', jamiEl), tanlangan, katalog);
+
+  const yubor = boshla => {
+    const set = m.val();
+    if (!set) return void ((xabar.textContent = 'Mavzuni yozib, ro‘yxatdan tanlang.'), m.node.querySelector('input').focus());
+    if (st.manba === 'ai') return bor(kir('/studiya/dars/yangi?' + new URLSearchParams({ set, ai: maqsad.value.trim() || '-', mavzu: m.nom(), dur, ...(boshla ? { boshla: 1 } : {}) })));
+    if (!st.oyin.length) return void (xabar.textContent = 'Kamida bitta o‘yin tanlang.');
+    const q = { set, tpl: st.tpl, kon: 1, oyin: st.oyin.join(','), tm: st.tm, mus: st.mus, uy: st.uy, ...(boshla ? { boshla: 1 } : {}) };
+    if (st.manba === 'oz') {
+      const L = ozSavol?.tayyor() || [];
+      if (L.length < 3) return void (xabar.textContent = 'Kamida 3 ta savol yozing.');
+      if (L.some(x => x.o && (x.o.length < 2 || x.c < 0))) return void (xabar.textContent = 'Har savolda kamida 2 ta variant yozing va to‘g‘risini belgilang.');
+      sessionStorage.setItem(OZ_K, JSON.stringify(L));
+      q.oz = 1;
+    }
+    localStorage.removeItem(QORALAMA);
+    bor(kir('/studiya/dars/yangi?' + new URLSearchParams(q)));
+  };
+  const ong = h('div.kon-ong', h('div.kon-ong__bosh', h('strong', 'O‘yinlar'), jamiEl), h('p.kon-ong__ai', 'AI o‘yinlarni mavzuga qarab o‘zi tanlaydi.'), katalog);
   const usta = h(
-    'form.g-forma.kon',
-    {
-      onsubmit: e => {
-        e.preventDefault();
-        const set = m.mavzu.value;
-        if (!set) return void (xabar.textContent = 'Fan va mavzuni tanlang.');
-        if (st.manba === 'ai') return bor(kir('/studiya/dars/yangi?' + new URLSearchParams({ set, ai: maqsad.value.trim() || '-', mavzu: m.mavzu.selectedOptions[0]?.textContent || '', dur })));
-        if (!st.oyin.length) return void (xabar.textContent = 'Kamida bitta o‘yin qo‘shing.');
-        const q = { set, tpl: FORMAT_QOLIP[format] || 'toliq', kon: 1, oyin: st.oyin.join(','), tm: st.tm, lb: st.lb, mus: st.mus, uy: st.uy };
-        if (st.manba === 'oz') {
-          const L = ozSavol?.tayyor() || [];
-          if (L.length < 3) return void (xabar.textContent = 'Kamida 3 ta savol yozing.');
-          if (L.some(x => x.o && (x.o.length < 2 || x.c < 0))) return void (xabar.textContent = 'Har savolda kamida 2 ta variant yozing va to‘g‘risini belgilang.');
-          sessionStorage.setItem(OZ_K, JSON.stringify(L));
-          q.oz = 1;
-        }
-        localStorage.removeItem(QORALAMA);
-        bor(kir('/studiya/dars/yangi?' + new URLSearchParams(q)));
-      },
-    },
-    // 16.12 (Sultan, 12 karta 6A, 9A): bitta ekran, ikki ustun — chapda savollar, o'ngda doska ko'rinishi va o'yinlar
-    h('div.kon-chap', h('fieldset.g-qadam.kon-tekis', h('legend', 'Mavzu va savollar'), ...m.node, manba, ozJoy, aiJoy), sozlama, xabar),
-    h('div.kon-ong', h('div.st-korish', h('span.kichik', 'Doskada'), doska), ikkinchi),
-    // telefonda pastda yopishib turadi (karta 21)
-    h('div.kon-pastki', h('button.btn.btn--sariq.g-tugma', { type: 'submit' }, ikon('dars', { o: 18 }), tugmaMatn)),
+    'form.g-forma.kon.kon--bir',
+    { onsubmit: e => (e.preventDefault(), yubor(true)) },
+    h('div.kon-chap', h('div.kon-mavzu', m.node, qolip), manba, ozJoy, aiJoy, sanoqEl, h('div.st-korish', h('span.kichik', 'Doskada'), doska), sozlama, xabar),
+    ong,
+    h('div.kon-pastki', h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => yubor(false) }, 'Faqat saqlash'), h('button.btn.btn--sariq.g-tugma', { type: 'submit' }, ikon('oyinlar', { o: 18 }), h('span', 'Yaratish va boshlash'))),
   );
   manbaQoy(st.manba);
-  grChiz();
-  if (format) queueMicrotask(() => document.getElementById('st-gen')?.scrollIntoView());
+  chizOyin();
   return h('section#st-gen.g-usta', usta);
 }
 
-// S24/S25 (12.12): Ishlarim — darslar va o'yinlar bitta ro'yxatda, tur belgisi va saralash; har birida Jonli · Tahrir · Natija
+// 16.12 (47 karta 5A): Ishlarim — darslar va o'yinlar bitta ro'yxatda, bosh ekrandagi kartalar bilan bir xil
 function mening() {
   if (!kirganmi()) return kirishKerak('Yaratgan ishlaringiz');
-  const joy = h('div.dm-royxat.dm-royxat--karta', skelet('qator', 3));
-  let filtr = 'hammasi';
-  let L = [];
-  const qator = x =>
-    h(
-      'div.dm-qator.ish-qator',
-      h('span.dm-qator__ikon', ikon(x.tur === 'dars' ? 'dars' : 'oyinlar', { o: 22 })),
-      h('a.dm-qator__matn', { href: x.url }, h('strong', x.nom), h('small', h('span.ish-teg', { dataset: { tur: x.tur } }, x.tur === 'dars' ? 'Dars' : 'O‘yin'), ' ', x.meta)),
-      h('span.ish-amal', ...x.amal.map(([n, u, sariq]) => tugma(n, { href: u, kichik: true, tur: sariq ? 'sariq' : 'oq' })), x.dars && darsUlash(x.dars)),
-    );
-  const chiz = () => {
-    const K = L.filter(x => filtr === 'hammasi' || x.tur === filtr);
-    mount(joy, ...(K.length ? K.map(qator) : [bosh({ ikonka: 'studiya', nom: 'Hali ish yo‘q', amal: tugma('Yaratish', { href: '/studiya?tur=dars#st-gen' }) })]));
-  };
-  const chip = h(
-    'div.ish-filtr',
-    { role: 'radiogroup', 'aria-label': 'Turi' },
-    ...[
-      ['hammasi', 'Hammasi'],
-      ['dars', 'Darslar'],
-      ['oyin', 'O‘yinlar'],
-    ].map(([k, n]) => h('button.chip', { type: 'button', role: 'radio', 'aria-checked': String(k === filtr), onclick: e => ((filtr = k), [...e.currentTarget.parentNode.children].forEach(b => b.setAttribute('aria-checked', String(b === e.currentTarget))), chiz()) }, n)),
-  );
-  Promise.all([api('web.dars.list', { token: S.token, ot: 1 }), api('web.ug.mine', { token: S.token, stok: S.stok })]).then(([d, o]) => {
-    L = [
-      ...(d.les || []).map(l => ({ tur: 'dars', ts: l.ts || 0, nom: l.nm, url: '/studiya/dars/' + l.id, dars: l, meta: otkazildi(d.ot?.[l.id]), amal: [['Jonli', '/studiya/dars/' + l.id + '/efir', 1], ['Tahrir', '/studiya/dars/' + l.id]] })),
-      ...(o.list || []).map(g => ({ tur: 'oyin', ts: g.ts || 0, nom: g.title, url: '/studiya/oyin/' + g.id, meta: [g.n + ' ta', g.p + ' marta o‘ynaldi', g.ts ? sana(g.ts) : ''].filter(Boolean).join(' · '), amal: [['O‘ynash', '/u/' + g.id, 1], ['Natija', '/studiya/oyin/' + g.id], ['Tahrir', '/studiya/yarat?id=' + g.id]] })),
-    ].sort((a, c) => c.ts - a.ts);
-    chiz();
-  });
-  return [sekSarlavha('Ishlarim', { id: 'st-men' }), h('div.ish-bosh', chip, tugma('Yangi', { href: '/studiya?tur=dars#st-gen', ikonka: 'plus', kichik: true })), joy];
+  return [h('div.ish-bosh', sekSarlavha('Ishlarim', { id: 'st-men' }), tugma('Yangi dars', { href: '/studiya?tur=dars', ikonka: 'plus', kichik: true })), ishlarim()];
 }
 
 function kutubxona(F) {

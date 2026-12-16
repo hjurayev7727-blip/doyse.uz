@@ -151,6 +151,7 @@ function kazusMatni(items) {
 export const KON_QOSHIMCHA = [
   ['kazus', 'Kazus muhokamasi', 'dalil', 'Holat, savol, ochiq javob'],
   ['sorov', 'So‘rov', 'quiz', 'Fikr so‘rash, to‘g‘ri javobsiz'],
+  ['notes', 'Ma’ruza', 'kodeks', 'Mavzu qoidalari doskada'], // 16.12 (47 karta, 31A): «Dars qismlari»
 ];
 export function konstruktorBosqich(K, jami = 30) {
   const savolli = K.filter(k => OYINLAR.some(o => o[0] === k) || k.startsWith('dg:'));
@@ -162,6 +163,7 @@ export function konstruktorBosqich(K, jami = 30) {
     }
     if (k === 'kazus') return sg('kazus', 'Kazus muhokamasi', 12);
     if (k === 'sorov') return sg('sorov', 'So‘rov', 3);
+    if (k === 'notes') return sg('notes', 'Ma’ruza', 10);
     return OYINLAR.some(o => o[0] === k) ? sg('zanjir', oyinNomi(k), n, { k }) : null;
   }).filter(Boolean);
 }

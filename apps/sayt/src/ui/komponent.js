@@ -278,7 +278,7 @@ export function ommabopQator({ url, nom, ikonka, vaqt, soni, izoh, rang }) {
 
 /** Bo'lim sahifasi boshi (my.gov soha sahifasi): rasm fonida sarlavha + qidiruv + o'ngda vidjet, ostida rasmli kartalar.
  *  rasm — fon (faqat matn ostida yarim shaffof qoplama, gradient yo'q). */
-export function bolimBosh({ nom, izoh, rasm = '/rasm/kampus/bosh.webp', qidiruv = "Qidiring", izla, vidjet, kartalar, yol = [] }) {
+export function bolimBosh({ nom, izoh, rasm = '/rasm/kampus/bosh.webp', qidiruv = "Qidiring", izla, vidjet, kartalar, yol = [], amal }) {
   yol = yol.filter(y => y.url && y.url !== '/');
   return h(
     'section.bb',
@@ -293,6 +293,7 @@ export function bolimBosh({ nom, izoh, rasm = '/rasm/kampus/bosh.webp', qidiruv 
     h(
       'div.bb__ust',
       h('div.bb__nom', h('h1', nom), izoh && h('p', izoh)),
+      amal || null, // 16.12 (47 karta, 17A): sarlavha yonida ixcham ikonka havolalar
       // 12.12 (Sultan, Z11): qidiruv faqat tepadagi lupada — bo'lim boshida qidiruv maydoni yo'q
       false &&
         qidiruv &&
