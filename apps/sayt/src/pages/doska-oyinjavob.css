@@ -873,3 +873,50 @@
   opacity: 0.92;
   filter: grayscale(0.5);
 }
+/* 17.12 (Sultan: «rang bilan farqlanadi, shakllar kerak emas — so'zlarni kattalashtir»): taxtada faqat javob, katta */
+.oj.oj--urur .oj-yozuv .o-shakl,
+.oj.oj--labirint .oj-yozuv .o-shakl,
+.oj.oj--sandiq .oj-yozuv .o-shakl,
+.oj.oj--qala .oj-yozuv .o-shakl {
+  display: none;
+}
+.ds-vau .oj.oj--urur .oj-yozuv,
+.ds-vau .oj.oj--labirint .oj-yozuv,
+.ds-vau .oj.oj--sandiq .oj-yozuv,
+.ds-vau .oj.oj--qala .oj-yozuv {
+  font-size: clamp(32px, 3vw, 56px);
+  line-height: 1.1;
+}
+.ds-vau .oj.oj--urur .oj-el--orta .oj-yozuv,
+.ds-vau .oj.oj--labirint .oj-el--orta .oj-yozuv,
+.ds-vau .oj.oj--sandiq .oj-el--orta .oj-yozuv,
+.ds-vau .oj.oj--qala .oj-el--orta .oj-yozuv {
+  font-size: clamp(28px, 2.3vw, 44px);
+}
+.ds-vau .oj.oj--urur .oj-el--uzun .oj-yozuv,
+.ds-vau .oj.oj--labirint .oj-el--uzun .oj-yozuv,
+.ds-vau .oj.oj--sandiq .oj-el--uzun .oj-yozuv,
+.ds-vau .oj.oj--qala .oj-el--uzun .oj-yozuv {
+  font-size: clamp(24px, 1.8vw, 34px);
+}
+/* telefon: shakl yo'q, javob matni katta (rang bilan farqlanadi) */
+.oj-tel--urur .o-jav .o-shakl,
+.oj-tel--labirint .o-jav .o-shakl,
+.oj-tel--sandiq .o-jav .o-shakl,
+.oj-tel--qala .o-jav .o-shakl {
+  display: none;
+}
+.o-savol .oj-tel--urur .o-jav,
+.o-savol .oj-tel--labirint .o-jav,
+.o-savol .oj-tel--sandiq .o-jav,
+.o-savol .oj-tel--qala .o-jav {
+  justify-content: center;
+  text-align: center;
+}
+.o-savol .oj-tel--urur .o-jav span,
+.o-savol .oj-tel--labirint .o-jav span,
+.o-savol .oj-tel--sandiq .o-jav span,
+.o-savol .oj-tel--qala .o-jav span {
+  font-size: clamp(22px, 6.4vw, 28px);
+  line-height: 1.2;
+}
