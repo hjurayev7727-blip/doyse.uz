@@ -27,6 +27,7 @@ import { xato, skelet } from './ui/komponent.js';
 import { kirishgaQaytish } from './pages/kirish.js';
 import { darvozali } from './core/darvoza.js';
 import { yozuvBoshla } from './core/yozuv.js';
+import { petUrnat } from './ui/pet.js';
 
 // ---- Yo'llar (K5: haqiqiy manzillar). Har sahifa alohida bo'lak — kerak bo'lganda yuklanadi (K27). ----
 const P = {
@@ -284,3 +285,6 @@ function tabJoyQayt(saqla = false) {
   requestAnimationFrame(qoy);
   return true;
 }
+
+// 17.12: Doysecha pet (Kimi uslubida) — gapirmaydi, harakatlanadi, surib/kattalashtirib bo'ladi
+petUrnat();

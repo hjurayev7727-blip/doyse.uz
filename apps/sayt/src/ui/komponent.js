@@ -4,7 +4,6 @@ import { xatoMatni } from '../core/api.js';
 import { kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { ikon } from './ikon.js';
-import { maskot } from './maskot.js';
 
 /** Sahifa sarlavhasi: non yo'li (J17, faqat kompyuterda ko'rinadi) + sarlavha + izoh + o'ng tomonda amal. */
 /** Q14 (12.12): tavsif — 1 qator, ko'pi bilan 8 so'z; to'liq matn sichqoncha ostida (title). */
@@ -129,7 +128,7 @@ export function skelet(tur = 'qator', n = 3) {
 /** Bo'sh holat. */
 export function bosh({ ikonka = 'yana', nom, matn, amal }) {
   // Q18: bo'sh holat = maskot rasmi + 1 qator + tugma
-  return h('div.bosh-holat', maskot({ kay: 'oylayapti', o: 96, cls: 'bosh-holat__rasm' }), h('h3.h3', nom), matn && h('p', matn), amal);
+  return h('div.bosh-holat', h('h3.h3', nom), matn && h('p', matn), amal);
 }
 
 /** Xato holati — qayta urinish tugmasi bilan. */
@@ -152,7 +151,6 @@ export function kirishKerak(nima = 'Bu sahifadan foydalanish') {
   document.documentElement.classList.remove('toliq-ekran'); // mehmonga to'liq ekran kerak emas: menyu va chet oraliq qaytadi
   return h(
     'div.kirish-kerak',
-    maskot({ kay: 'salom', o: 80, cls: 'kirish-kerak__rasm' }),
     h('div', h('strong', nima + ' uchun hisobingizga kiring'), h('p', 'Telegram yoki Google orqali, parolsiz — 10 soniya.')),
     tugma('Kirish', { href: kirishUrl() }),
   );

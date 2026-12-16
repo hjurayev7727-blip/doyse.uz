@@ -17,7 +17,6 @@ import { QOLIPLAR } from '../data/fan-rang.js';
 import { mavzuQidiruv, mavzuSavollari } from './mavzu-select.js';
 import { ishlarim } from './studiya-ish.js';
 import { belgilar } from './toplam.js';
-import { maskot } from '../ui/maskot.js';
 
 const TURLAR = [
   { id: 'dars', nom: 'Dars', tavsif: '3 qadam: mavzu, savollar, o‘yin uslubi', rasm: '/rasm/oyin/byuro.webp' },
@@ -92,8 +91,6 @@ function yaratish(F, tanlangan, format, fanId) {
       'section.st-hero',
       h('div.st-hero__matn', h('h2', 'Yangi dars'), h('p', 'Mavzuni yozing, o‘yinlarni tanlang — dars tayyor.')),
       h('a.btn.btn--sariq.st-hero__tugma', { href: kir('/studiya?tur=dars') }, ikon('plus', { o: 22 }), h('span', 'Yangi dars')),
-      // 17.12 (telefon 43A): o'ngda sehrli tayoqchali maskot (faqat telefonda ko'rinadi)
-      maskot({ kay: 'salom', libos: 'tayoq', o: 136, cls: 'st-hero__maskot' }),
     ),
     // 17.12 (telefon 42A): Kutubxona va Natijalar — «Yangi dars» ostida 2 tugma (faqat telefonda)
     h(

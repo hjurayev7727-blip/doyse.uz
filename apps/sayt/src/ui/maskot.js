@@ -51,7 +51,7 @@ function qollar(kay, libos) {
       : libos === 'tayoq'
         ? s('g', { class: 'maskot__narsa' }, s('path', { d: 'M180 158l22-40', stroke: '#6b3f1d', 'stroke-width': 6, 'stroke-linecap': 'round' }), s('path', { d: 'M204 104l3 8 8 3-8 3-3 8-3-8-8-3 8-3z', class: 'maskot__uchqun', fill: '#FFC800' }))
         : null;
-  return [qol('maskot__qol--ch', 42, 134, kay === 'quvonch' ? 140 : 48), qol('maskot__qol--o', 168, 134, kay === 'quvonch' ? -140 : -48), narsa];
+  return [qol('maskot__qol--ch', 40, 132, kay === 'quvonch' ? 140 : 62), qol('maskot__qol--o', 170, 132, kay === 'quvonch' ? -140 : -62), narsa];
 }
 
 function qoshimcha(kay) {
@@ -62,7 +62,7 @@ function qoshimcha(kay) {
   return null;
 }
 
-export function maskot({ kay = 'salom', libos = null, o = 120, gapir = true, cls = '', gaplar = GAPLAR, ayt = false } = {}) {
+export function maskot({ kay = 'salom', libos = null, o = 120, gapir = false, cls = '', gaplar = GAPLAR, ayt = false } = {}) {
   const svg = s(
     'svg',
     { viewBox: '0 0 220 210', width: o, height: Math.round((o * 210) / 220), 'aria-hidden': 'true', class: 'maskot__svg' },
@@ -71,16 +71,17 @@ export function maskot({ kay = 'salom', libos = null, o = 120, gapir = true, cls
     s(
       'g',
       { class: 'maskot__tana' },
-      s('path', { d: 'M38 72q0-18 18-18h26q8 0 12 6l5 7h56q17 0 17 17v10H38z', fill: '#E8A900' }),
-      s('g', { class: 'maskot__qogoz' }, s('rect', { x: 52, y: 58, width: 106, height: 44, rx: 7, fill: '#fff' }), s('path', { d: 'M64 70h50M64 80h66', stroke: '#E6E1D6', 'stroke-width': 4, 'stroke-linecap': 'round' })),
+      // 17.12 (Sultan karta «papka shaklini aniqroq»): orqa panel quloqchasi baland, ichida 2 varaq yaqqol ko'rinadi
+      s('path', { d: 'M34 62q0-18 16-18h32q8 0 12 6l7 9h59q16 0 16 16v24H34z', fill: '#E8A900' }),
+      s('g', { class: 'maskot__qogoz' }, s('rect', { x: 62, y: 50, width: 98, height: 50, rx: 6, fill: '#EAF2FF', transform: 'rotate(5 111 75)' }), s('rect', { x: 50, y: 46, width: 102, height: 54, rx: 6, fill: '#fff', transform: 'rotate(-4 101 73)' }), s('path', { d: 'M62 60h52M62 70h68M62 80h44', stroke: '#D9D3C4', 'stroke-width': 4, 'stroke-linecap': 'round', transform: 'rotate(-4 101 73)' })),
       qollar(kay, libos),
       s('rect', { x: 36, y: 74, width: 138, height: 114, rx: 30, fill: '#FFC800' }),
       s('path', { d: 'M36 150v8q0 30 30 30h78q30 0 30-30v-8q0 24-30 24H66q-30 0-30-24z', fill: '#F2B200' }),
       s('path', { d: 'M52 86q0-4 6-4h94', fill: 'none', stroke: '#fff', 'stroke-opacity': 0.5, 'stroke-width': 5, 'stroke-linecap': 'round' }),
       qosh(kay),
-      s('circle', { cx: 84, cy: 120, r: 17, fill: '#fff', stroke: QORA, 'stroke-width': 4.5 }),
-      s('circle', { cx: 126, cy: 120, r: 17, fill: '#fff', stroke: QORA, 'stroke-width': 4.5 }),
-      s('path', { d: 'M101.5 118q3.5-3 7 0', fill: 'none', stroke: QORA, 'stroke-width': 4 }),
+      s('circle', { cx: 85, cy: 121, r: 15, fill: '#fff', stroke: QORA, 'stroke-width': 4 }),
+      s('circle', { cx: 125, cy: 121, r: 15, fill: '#fff', stroke: QORA, 'stroke-width': 4 }),
+      s('path', { d: 'M100 119q5-4 10 0', fill: 'none', stroke: QORA, 'stroke-width': 3.5 }),
       kozlar(kay),
       ogiz(kay),
       libosi(libos),
@@ -170,15 +171,8 @@ function kuzat() {
   addEventListener('pointerdown', e => ((x = e.clientX), (y = e.clientY), requestAnimationFrame(yangila)), { passive: true });
 }
 
-/** 17.12 (Sultan karta): test natijasiga qarab kayfiyat — yaxshida quvonadi, pastda dalda beradi */
+/** 17.12: natija ekrani — katta Doysecha, kayfiyati natijaga qarab (gapirmaydi, faqat harakat) */
 export function natijaMaskot(foiz, cls = 'imt-ball__maskot') {
-  const [kay, gaplar] =
-    foiz >= 80
-      ? ['quvonch', ['Zo‘r! Sen haqiqiy huquqshunossan 🎉', 'Shu ruhda davom et!', 'Men faxrlanaman! ⚖️']]
-      : foiz >= 50
-        ? ['salom', ['Yaxshi natija! Yana ozgina qoldi 💪', 'Xatolarni ko‘rib chiq, keyingisi a’lo bo‘ladi', 'Qani, yana bittasi!']]
-        : foiz >= 30
-          ? ['oylayapti', ['Hmm… bu mavzuni yana bir ko‘rib chiqamiz', 'Xatolar ustida ishlasang, tez o‘sasan', 'Men yoningdaman 🤝']]
-          : ['xafa', ['Hechqisi yo‘q, hamma shundan boshlaydi 🤗', 'Xatolar ustida birga ishlaymiz', 'Ertaga albatta yaxshiroq bo‘ladi!']];
-  return maskot({ kay, o: 84, cls, gaplar, ayt: true });
+  const kay = foiz >= 80 ? 'quvonch' : foiz >= 50 ? 'salom' : foiz >= 30 ? 'oylayapti' : 'xafa';
+  return maskot({ kay, o: 132, cls });
 }

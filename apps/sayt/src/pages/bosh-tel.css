@@ -520,3 +520,14 @@
 .ut .uy-kanal {
   margin: 0;
 }
+/* 17.12 (Sultan karta): «Davom etish» kartasi krem fonda, sariq faqat tugmada; maskot sahifadan olindi (pet bor) */
+.ut-asosiy {
+  min-height: 0;
+  background: linear-gradient(150deg, #fff6d1 0%, #fffdf6 75%);
+  box-shadow: 0 0 0 1px rgb(230 180 0 / 26%), var(--soya);
+}
+.ut-asosiy__m { max-width: 100%; }
+.ut-asosiy .progress { background: rgb(26 21 5 / 10%); }
+.ut-asosiy .progress span { background: #ffc800; }
+.ut-asosiy__tug { background: #ffc800; color: #1a1505; }
+.ut-mehmon h1, .ut-mehmon p { max-width: 100%; }

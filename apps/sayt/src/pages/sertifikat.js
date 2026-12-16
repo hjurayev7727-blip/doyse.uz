@@ -11,7 +11,7 @@ import { imtihonKartalar } from '../ui/imtihon-karta.js';
 import './sertifikat.css';
 import NOTES from '../data/sert-notes.json';
 import GIPER from '../data/sert-giper.json';
-import { maskot } from '../ui/maskot.js';
+import { petKayfiyat } from '../ui/pet.js';
 
 
 export const SERT_XIZMAT = [
@@ -150,13 +150,8 @@ function kunlikYol({ kun, zaif }) {
     kun != null ? h('div.sert-yol__q', h('span.kichik', 'Imtihongacha'), h('span.sert-yol__kun', son(kun), h('small', ' kun'))) : null,
     h(
       'div.sert-yol__q.sert-yol__q--maskot',
-      // Q17 (15.12): maskot + seriya olovi
-      // 17.12 (Sultan karta): bugun test ishlanmagan va seriya bor — Doysecha uxlaydi, olov so'nadi; ishlansa uyg'onib quvonadi
-      bugunTayyor
-        ? maskot({ kay: 'quvonch', libos: 'shapka', o: 72, cls: 'sert-yol__maskot', gaplar: ['Bugungi reja bajarildi! 🎉', 'Seriyang davom etyapti 🔥', 'Ertaga yangi savollar kutadi'] })
-        : seriya > 0
-          ? maskot({ kay: 'uyqu', o: 72, cls: 'sert-yol__maskot', ayt: true, gaplar: ['Zzz… seriyang so‘nyapti, meni uyg‘ot! 🔥', 'Bitta kunlik test — va men uyg‘onaman', 'Seriyang ' + seriya + ' kun, uzma!'] })
-          : maskot({ kay: 'salom', libos: 'shapka', o: 72, cls: 'sert-yol__maskot' }),
+      // 17.12: maskot endi pet — seriya so'nayotgan bo'lsa pet uxlaydi, bajarilgan bo'lsa quvonadi
+      (setTimeout(() => (bugunTayyor ? petKayfiyat('quvonch', 4000) : seriya > 0 ? petKayfiyat('uyqu', 30000) : null), 400), null),
       h('span.sert-olov', { class: seriya > 0 ? (bugunTayyor ? 'sert-olov--yonik' : 'sert-olov--sonmoqda') : '', title: 'Seriya: ' + seriya + ' kun', 'aria-label': 'Seriya: ' + seriya + ' kun' }, h('span.sert-olov__alanga', '🔥'), h('strong', son(seriya))),
       // M8 (Sultan 13.12: «bo'sh joyni olib tashlash») — sarlavha yo'q, karta matn va tugmadan boshlanadi
       h('p.sert-yol__qadam', bugunTayyor ? 'Ertaga yangi savollar.' : zaif ? `Kunlik test, keyin «${zaif.nom}»` : 'Kunlik testni ishlang'),

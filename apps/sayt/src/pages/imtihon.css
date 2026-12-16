@@ -1675,9 +1675,12 @@ i.imt-n {
 .imt-ball__halqa strong {
   font-size: 44px;
 }
-/* 17.12: natija maskoti (Doysecha) — halqa yonida */
-.imt-ball { position: relative; }
-.imt-ball__maskot { flex: none; order: 3; align-self: flex-start; }
-@media (max-width: 640px) {
-  .imt-ball__maskot { position: absolute; right: 10px; top: 10px; }
-}
+/* 17.12 (Sultan karta): natija — bitta blok: katta Doysecha + foiz, halqa va yulduzlar yo'q */
+.imt-ball--yangi { flex-direction: column; align-items: center; text-align: center; gap: var(--s3); padding-top: var(--s6); }
+.imt-ball--yangi .imt-ball__maskot { position: static; order: 0; align-self: center; }
+.imt-ball__foiz { display: grid; justify-items: center; gap: 2px; }
+.imt-ball__foiz strong { font-family: var(--f-sarlavha); font-size: 56px; font-weight: 800; line-height: 1; }
+.imt-ball__foiz span { font-size: 15px; color: var(--matn-2); }
+.imt-ball--yangi .imt-ball__matn { justify-items: center; }
+.imt-ball--yangi .imt-ball__amal { justify-content: center; }
+.imt-bayram--yangi { margin-top: var(--s3); padding: 0; background: none; box-shadow: none; }

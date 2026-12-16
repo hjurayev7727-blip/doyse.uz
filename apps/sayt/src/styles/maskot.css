@@ -182,3 +182,60 @@
     transition: none !important;
   }
 }
+
+/* 17.12: Doysecha pet — ekranda suzib yuradi (ui/pet.js) */
+.pet {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 900;
+  touch-action: none;
+  cursor: grab;
+  transition: transform 0.35s cubic-bezier(0.3, 1.3, 0.5, 1);
+  filter: drop-shadow(0 10px 14px rgb(120 80 0 / 22%));
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+.pet[hidden] {
+  display: none;
+}
+.pet--suril {
+  transition: none;
+  cursor: grabbing;
+}
+.pet__ichi {
+  display: block;
+  transition: transform 0.25s;
+}
+.pet--ushlandi .pet__ichi {
+  transform: scale(1.08) rotate(-4deg);
+}
+.pet--sakra .pet__ichi {
+  animation: mk-bosildi 0.7s cubic-bezier(0.3, 0.6, 0.4, 1);
+}
+.pet--qara .maskot__qorachiq {
+  transform: translate(6px, -2px);
+  transition-duration: 0.5s;
+}
+.pet--aylan .pet__ichi {
+  animation: pet-aylan 1.4s ease-in-out;
+}
+/* chetda yashirinib mo'ralaydi */
+.pet--yashirin .pet__ichi {
+  transform: rotate(-18deg);
+  opacity: 0.92;
+}
+.pet--yashirin.pet--chap .pet__ichi {
+  transform: rotate(18deg);
+}
+.pet .maskot {
+  cursor: inherit;
+}
+@keyframes pet-aylan {
+  0%, 100% { transform: rotate(0) }
+  30% { transform: rotate(-10deg) translateY(-4px) }
+  60% { transform: rotate(8deg) }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pet, .pet__ichi { transition: none; animation: none !important; }
+}

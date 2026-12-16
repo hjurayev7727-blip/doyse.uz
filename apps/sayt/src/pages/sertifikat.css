@@ -600,3 +600,6 @@ button.qator.qonun--yoq { width: 100%; text-align: left; font: inherit; color: i
 .sert-olov--sonmoqda .sert-olov__alanga { display: inline-block; animation: olov-son 2.4s ease-in-out infinite; transform-origin: 50% 100%; }
 @keyframes olov-son { 0%,100% { transform: scale(.85); opacity: .6 } 50% { transform: scale(1); opacity: 1 } }
 @media (prefers-reduced-motion: reduce) { .sert-olov__alanga { animation: none !important } }
+/* 17.12: maskot pet'ga ko'chdi — olov belgisi matn tepasida, chap bo'sh joy yo'q */
+.sert-yol__q--maskot { padding-left: 18px !important; min-height: 0; }
+.sert-yol__q--maskot .sert-olov { position: static; justify-self: start; width: max-content; margin-bottom: 6px; }
