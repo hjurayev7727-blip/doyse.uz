@@ -11,6 +11,7 @@ import { ev } from './ph.mjs'; // 14.10: PostHog (serverdan)
 import { md5 } from './md5.mjs';
 import { akPaid, isAkOrder } from './akkurs.mjs';
 import { kbPaid, isKbOrder, kbbPaid, isKbbOrder } from './kitobsot.mjs';
+import { isXizmatOrder, xizmatPaid, XIZMAT } from './tolov400.mjs';
 import { isVipOrder, vipPaid, ulush } from './ustpul.mjs';
 import { VIP } from './ulush.mjs';
 import { apSyncPk } from './apsync.mjs'; // 16.11 ko'prik: Doyse Premium/VIP/sinov → A+   // 16.11 Mini App v6: VIP tarifi PLAN_DEF da ham (ulush.mjs — sof, halqasiz)
@@ -578,6 +579,7 @@ export async function orderPaid(S, o, ext) {
   if (o.status === 'paid') return o;
   if (isCoinOrder(o)) return coinPaid(S, o, ext); // 26.11: coin paketi
   if (o.gr === 'pass' && /^pass:/.test(o.note || '')) return passPaid(S, o, ext);
+  if (isXizmatOrder(o)) return xizmatPaid(S, o, ext); // 16.12: doyse.uz/400
   if (isKbOrder(o)) return kbPaid(S, o, ext); // 12.12: elektron kitob
   if (isKbbOrder(o)) return kbbPaid(S, o, ext); // 12.12: bosma kitob (Payme)
   if (isAkOrder(o)) return akPaid(S, o, ext); // 10.11: Akademiya kursi — Premium kunlari emas; kurs avval ochiladi, keyin buyurtma yopiladi
@@ -800,7 +802,7 @@ export async function onlineOrder(S, w, method, k, site = false) {
 export const payReturnUrl = (env, orderId) =>
   'https://t.me/' + (env?.BOT_USERNAME || 'doyse_uz_bot') + '?startapp=paid_' + orderId;
 // path — saytga qaytish (masalan '/#/profil?paid='); berilmasa — Mini App (payReturnUrl)
-function payUrls(env, o, plan, path = null) {
+export function payUrls(env, o, plan, path = null) {
   const back = path ? (env.APP_URL || 'https://doyse.uz') + path + o.id : payReturnUrl(env, o.id);
   const out = {};
   if (plan.payme && env.PAYME_MERCHANT_ID) {
@@ -1190,9 +1192,11 @@ async function payAdmin(S, o) {
             ? 'Coin'
             : o.gr === 'vip'
               ? 'VIP'
-              : o.days > 0
-                ? 'Premium ' + o.days + ' kun'
-                : o.gr;
+              : isXizmatOrder(o)
+                ? XIZMAT
+                : o.days > 0
+                  ? 'Premium ' + o.days + ' kun'
+                  : o.gr;
     const text =
       '💰 Payme to‘lovi: ' +
       fmtSum(o.amount) +

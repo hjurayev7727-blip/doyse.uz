@@ -104,6 +104,7 @@ import { PUBLIC_TG, ADMIN_TG, tgWebhook, weeklyLiga, notifyTeachers, signInitDat
 import { ADMIN_HAM, hamDaily } from './hamjamiyat.mjs';
 import { ADMIN_DHNGP, dhnGroupPosts } from './dhngp.mjs'; // 13.10: DHN guruhi jadvali (standart o'chiq)
 import { PUBLIC_PREMIUM, ADMIN_PREMIUM, paymeHandler, clickHandler, freeEndRemind } from './premium.mjs';
+import { tolov400 } from './tolov400.mjs';
 import { PUBLIC_STRIPE, stripeWebhook } from './stripe.mjs'; // 12.12: Stripe obunasi (S1–S11)
 import { PUBLIC_V33, v33Hourly } from './v33.mjs';
 import { PUBLIC_AP } from './apbridge.mjs'; // 16.11: A+ → Doyse hamyon ko'prigi (server-server, APLUS_SSO_SECRET)
@@ -470,6 +471,7 @@ const app = {
         await loadGroups(S);
         return await paymeHandler(req, env, S);
       }
+      if (u.pathname === '/api/pay/400' && req.method === 'GET') return await tolov400(S, u);
       if (u.pathname === '/api/pay/stripe' && req.method === 'POST') {
         await loadGroups(S);
         return await stripeWebhook(req, env, S);

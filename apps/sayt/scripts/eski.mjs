@@ -52,6 +52,7 @@ if (existsSync(join(ESKI, '_headers'))) {
 const R = [
   '/admin https://admin.doyse.uz/ 302',
   '/blits /panel 302',
+  '/400 /api/pay/400 302', // 16.12: 400 000 so'mlik Payme havolasi va QR (apps/api/src/tolov400.mjs)
   '/ilova.html / 301',
   '/talaba.html /talaba 301',
   '/r.html /kod 301',

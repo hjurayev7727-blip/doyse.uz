@@ -452,6 +452,52 @@ ok(
   'priceTag: was 0 yoki ≤ narx — faqat narx',
 );
 
+// --- doyse.uz/400: bitta doimiy buyurtma (16.12) ---
+{
+  const { tolov400 } = await import('../src/tolov400.mjs');
+  const och = (q = '') => tolov400(mkS(), new URL('https://doyse.uz/api/pay/400' + q));
+  const q = res => atob(new URL(res.headers.get('location')).pathname.slice(1));
+  const soni = () => D.prepare("SELECT COUNT(*) n FROM pay WHERE gr = 'xizmat'").get().n;
+  const acc = { account: { order_id: 'TALIM400XZ' }, amount: 40000000 };
+  let h = await och();
+  ok(
+    h.status === 302 &&
+      q(h) === 'm=m123;ac.order_id=TALIM400XZ;a=40000000;c=https://doyse.uz/api/pay/400?paid=TALIM400XZ',
+    '/400: Payme havolasi',
+    h.headers.get('location'),
+  );
+  ok((await pm('CheckPerformTransaction', acc)).result?.allow === true, '/400: Payme buyurtmani qabul qiladi');
+  ok((await pm('CheckPerformTransaction', { ...acc, amount: 100 })).error?.code === -31001, '/400: boshqa summa rad');
+  T += 3 * DAY;
+  ok((await pm('CheckPerformTransaction', acc)).error?.code === -31051, '/400: ochilmasa 24 soatda eskiradi');
+  h = await och();
+  ok(h.status === 302 && soni() === 1, '/400: qayta ochilganda o‘sha buyurtma');
+  ok((await pm('CheckPerformTransaction', acc)).result?.allow === true, '/400: qayta ochilgach muddat yangilandi');
+  await pm('CreateTransaction', { ...acc, id: 'x400a', time: T });
+  await pm('CancelTransaction', { id: 'x400a', reason: 3 });
+  ok((await pm('CheckPerformTransaction', acc)).error?.code === -31051, '/400: bekor qilingan');
+  ok((await och()).status === 302, '/400: Payme bekoridan keyin qayta ochiladi');
+  ok((await pm('CreateTransaction', { ...acc, id: 'x400b', time: T })).result?.state === 1, '/400: yangi tranzaksiya');
+  ok(
+    (await pm('CreateTransaction', { ...acc, id: 'x400c', time: T })).error,
+    '/400: bir vaqtda ikkinchi odam to‘lay olmaydi',
+  );
+  ok(
+    (await (await och('?paid=TALIM400XZ')).text()).includes('To‘lov tekshirilmoqda'),
+    '/400: qaytish, hali to‘lanmagan',
+  );
+  const subN = D.prepare('SELECT COUNT(*) n FROM sub').get().n;
+  ok((await pm('PerformTransaction', { id: 'x400b' })).result?.state === 2, '/400: to‘landi');
+  ok(D.prepare('SELECT COUNT(*) n FROM sub').get().n === subN, '/400: Premium ochilmaydi');
+  h = await och();
+  ok(h.status === 200 && (await h.text()).includes('To‘lov qabul qilindi'), '/400: rahmat sahifasi');
+  ok((await pm('CheckPerformTransaction', acc)).error?.code === -31051, '/400: ikkinchi marta to‘lanmaydi');
+  await pm('CancelTransaction', { id: 'x400b', reason: 5 });
+  ok((await (await och()).text()).includes('To‘lov yopilgan'), '/400: pul qaytarilgach yopiq');
+  D.prepare("UPDATE pay SET status = 'cancel', note = 'egasi yopdi' WHERE id = 'TALIM400XZ'").run();
+  ok((await (await och()).text()).includes('To‘lov yopilgan'), '/400: egasi yopgani ochilmaydi');
+}
+
 Date.now = realNow;
 if (bad.length) {
   console.error('XATO:\n ✗ ' + bad.join('\n ✗ '));
