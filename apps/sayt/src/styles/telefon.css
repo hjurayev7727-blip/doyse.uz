@@ -438,3 +438,9 @@
 .dars-guruh-nom { margin: 8px 0 12px; }
 @media (min-width: 1024px) { .dars-guruh-nom { display: none; } }
 @media (max-width: 1023px) { .dars--guruhlar section[aria-labelledby='d-gl'] .blok__bosh { display: none; } }
+/* 17.12: vazifa kartasi — chap chiziq faqat muddati yaqin bo'lsa (qizil); «Siz bergan» belgisi yetadi */
+@media (max-width: 1023px) {
+  .sahna .vz-karta, .sahna .vz-karta.vz-karta--mening, .sahna .vz-karta.yaqin { border-left: 0; }
+  .sahna .vz-karta.yaqin { box-shadow: inset 4px 0 0 #d6283a, var(--soya); }
+}
+@media (max-width: 1023px) { section[aria-labelledby='barcha'] .fan-kurs:first-of-type, #barcha + * .fan-kurs:first-child { margin-top: 0; } }

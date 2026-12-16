@@ -74,7 +74,8 @@ export default async function fanlarSahifa() {
       }),
       // P64 + P65 (12.12): bitta «Mening fanlarim» (o'qilganlar), hammasi ixcham my.gov qatorlari; fan tanlash shart emas
       mening.length > 0 && h('section', sekSarlavha('Mening fanlarim', { id: 'mening' }), h('div.fan-tor', ...mening.map(fanKarta))),
-      ruyxat,
+      // 17.12: «Mening fanlarim» bo'lsa — kurslar «Barcha fanlar» sarlavhasi ostida (bo'sh oraliq o'rniga)
+      mening.length ? h('section', sekSarlavha('Barcha fanlar', { id: 'barcha' }), ruyxat) : ruyxat,
       // 16.12 (Sultan): fan mashqlari O'yinlardan shu yerga ko'chdi
       h(
         'section',
