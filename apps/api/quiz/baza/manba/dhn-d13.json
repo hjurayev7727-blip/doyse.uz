@@ -1,0 +1,1281 @@
+{
+ "fan": "Davlat va huquq nazariyasi 1",
+ "fan_kodi": "dhn1",
+ "mavzu": "Huquqning shakli (manbalari)",
+ "mavzu_id": "d13",
+ "dastur_mavzu_raqami": 13,
+ "manbalar": [
+  "Fan dasturi 2026-2027: M13/S13 «Huquqning shakli (manbalari)»",
+  "Ma’ruza M13, S.M. Jo‘rayev (Cyber university, 2026)",
+  "DHN darslik, 13-bob «Huquqning shakli (manbalari)»; 21-bob (sharhlash)",
+  "O‘zbekiston Respublikasi Konstitutsiyasi (lex.uz, 2026-dekabr), https://lex.uz/docs/6445145",
+  "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun O‘RQ-682 (lex.uz, 2026-dekabr), https://lex.uz/docs/5378966",
+  "«Sudlar to‘g‘risida»gi Qonun O‘RQ-703 (lex.uz, 2026-dekabr), https://lex.uz/docs/5534923",
+  "Fuqarolik kodeksi 1-qism (lex.uz, 2026-dekabr), https://lex.uz/docs/111189",
+  "Jinoyat kodeksi (lex.uz, 2026-dekabr), https://lex.uz/docs/111453",
+  "Mehnat kodeksi (lex.uz, 2026-dekabr)",
+  "Oila kodeksi (lex.uz, 2026-dekabr)"
+ ],
+ "savollar": [
+  {
+   "tur": "test",
+   "q": "Advokat Ne’matov Sherzod da’vo arizasida Mehnat kodeksining tegishli moddasini ko‘rsatib, uni nizoli munosabatning «huquqiy manbai» deb atadi. U «huquq manbai» atamasini qaysi ma’noda qo‘lladi?",
+   "o": [
+    "formal-yuridik ma’noda",
+    "moddiy-iqtisodiy ma’noda",
+    "mafkuraviy-g‘oyaviy ma’noda",
+    "falsafiy-axloqiy ma’noda"
+   ],
+   "c": 0,
+   "e": "Formal-yuridik ma’noda huquq manbai normani rasmiy mustahkamlovchi va unga yuridik kuch beruvchi hujjatdir, bu ma’noda u huquq shakli bilan ustma-ust tushadi. Moddiy ma’no huquqni yuzaga keltiruvchi ijtimoiy sharoitlarni, mafkuraviy ma’no esa huquqiy g‘oya va ta’limotlarni anglatadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-01"
+  },
+  {
+   "tur": "test",
+   "q": "Logistika sohasida yuk tushirish uchun 2 sutka bepul turish odat tusiga kirgan. «Andijon Trans» MChJ bilan buyurtmachi shartnomasida bepul turish 1 sutka deb yozilgan. Buyurtmachi mashinani 2 sutka ushlab, odatga tayanib haq to‘lamadi. Qaysi qoida qo‘llanadi?",
+   "o": [
+    "sohada shakllangan 2 sutkalik odat",
+    "shartnomadagi 1 sutkalik qoida",
+    "sud oqilona deb topgan muddat",
+    "tomonlar yangidan kelishgan muddat"
+   ],
+   "c": 1,
+   "e": "Ish muomalasi odati qonunchilik va shartnoma qoldirgan bo‘shliqni to‘ldiradi, shartnomaga zid odat esa qo‘llanilmaydi. Shu sababli tomonlar shartnomada aniq kelishgan 1 sutkalik muddat ustun turadi.",
+   "asos": "FK 6-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-02"
+  },
+  {
+   "tur": "test",
+   "q": "Fuqarolik kodeksiga ko‘ra mahalliy odat va an’analar fuqarolik munosabatlariga qaysi holda qo‘llanadi?",
+   "o": [
+    "tomonlar odatni yozma shartnomaga kiritganda",
+    "odat kamida 10 yil davomida qo‘llanib kelganda",
+    "fuqarolik qonunchiligida tegishli norma bo‘lmaganda",
+    "mahalla fuqarolar yig‘ini odatni tasdiqlaganda"
+   ],
+   "c": 2,
+   "e": "Mahalliy odat va an’analar fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlarga unda tegishli norma bo‘lmagan taqdirdagina qo‘llanadi, ya’ni qonunchilikdagi bo‘shliqni to‘ldiradi. Qonun odat uchun muayyan muddat yoki biror organning tasdig‘ini talab qilmaydi.",
+   "asos": "FK 6-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true,
+   "id": "dhn1-13-03"
+  },
+  {
+   "tur": "tf",
+   "q": "Oila kodeksiga ko‘ra mahalliy urf-odat va an’analar oilaviy munosabatlarga oila qonunchiligida tegishli norma mavjud bo‘lgan holda ham qo‘llanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Oilaviy munosabatlarda mahalliy urf-odat va an’analar qonunchilikda tegishli norma bo‘lmagan taqdirda va O‘zbekiston qonunchiligi tamoyillariga zid bo‘lmasa qo‘llanadi; norma mavjud bo‘lsa, qonun qo‘llanadi.",
+   "asos": "Oila kodeksi 8-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "dhn1-13-04"
+  },
+  {
+   "tur": "test",
+   "q": "Angliya sudi qarorida sudya ishni hal etish uchun zarur bo‘lmagan umumiy mulohaza bildirdi. Keyingi ishda advokat Yusupov Jahongir shu mulohazani majburiy pretsedent sifatida keltirdi. Bu mulohaza qanday kuchga ega?",
+   "o": [
+    "barcha quyi sudlar uchun majburiy hisoblanadi",
+    "shu sudning o‘zi uchun majburiy hisoblanadi",
+    "parlament ma’qullasa, majburiy kuch oladi",
+    "ishontiruvchi kuchga ega, majburiy emas"
+   ],
+   "c": 3,
+   "e": "Ishni hal etish uchun zarur bo‘lmagan mulohaza obiter dictum hisoblanadi va keyingi sudlar uchun majburiy emas, u faqat dalil sifatida ishontiruvchi ahamiyatga ega. Majburiy kuchga qarorning asosi — ratio decidendi ega bo‘ladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "dhn1-13-05"
+  },
+  {
+   "tur": "test",
+   "q": "Umumiy huquq mamlakatida sudya ko‘rilayotgan ishning faktik holatlari pretsedent yaratilgan ishdan jiddiy farq qilishini asoslab, pretsedentni qo‘llamadi. Bu usul qanday ataladi?",
+   "o": [
+    "distinguishing",
+    "ratio decidendi",
+    "obiter dictum",
+    "stare decisis"
+   ],
+   "c": 0,
+   "e": "Faktik holatlar farqini asoslab pretsedentdan chetlashish distinguishing deyiladi. Ratio decidendi — qarorning majburiy huquqiy asosi, stare decisis esa oldingi qarorga sodiq qolish prinsipidir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "dhn1-13-06"
+  },
+  {
+   "tur": "test",
+   "q": "O‘zbekiston huquq tizimi mansub bo‘lgan roman-german huquq oilasida qaysi huquq manbai yetakchi o‘rinni egallaydi?",
+   "o": [
+    "sud pretsedenti va amaliyoti",
+    "qonun va qonunosti hujjatlari",
+    "huquqiy odat va an’ana",
+    "huquqiy doktrina va sharh"
+   ],
+   "c": 1,
+   "e": "Roman-german (kontinental) huquq oilasida asosiy manba qonun va boshqa normativ-huquqiy hujjatlardir, pretsedent esa umumiy huquq oilasiga xos. O‘zbekistonda huquqiy normalar normativ-huquqiy hujjatlarda mustahkamlanib, ular qonunchilikni tashkil etadi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 7-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "dhn1-13-07"
+  },
+  {
+   "tur": "test",
+   "q": "«Chirchiq Kimyo» AJda xodimlar vakillari va ish beruvchi korxonadagi barcha xodimlarning ish vaqti, ustamalari va qo‘shimcha ta’tillarini belgilovchi yozma hujjatni imzoladi. Huquq manbai sifatida bu hujjat qaysi turga kiradi?",
+   "o": [
+    "individual shartnoma",
+    "normativ-huquqiy hujjat",
+    "normativ shartnoma",
+    "rasmiy talqin akti"
+   ],
+   "c": 2,
+   "e": "Jamoa shartnomasi xodimlar vakillari va ish beruvchi o‘rtasida tuziladi hamda noaniq doiradagi xodimlarga ko‘p marta qo‘llanadigan qoidalarni belgilaydi, shu bois u normativ shartnomadir. U muayyan xodim bilan tuziladigan mehnat shartnomasidan ham, davlat organi qabul qiladigan normativ-huquqiy hujjatdan ham farq qiladi.",
+   "asos": "Mehnat kodeksi 65-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-08"
+  },
+  {
+   "tur": "test",
+   "q": "«Qarshi Tekstil» MChJning jamoa shartnomasida xodimlarning yillik ta’tili qonunchilikda belgilanganidan 3 kun qisqa qilib belgilangan. Bu shartning va jamoa shartnomasining yuridik taqdiri qanday?",
+   "o": [
+    "jamoa shartnomasi butunligicha haqiqiy emas deb hisoblanadi",
+    "shart amal qiladi, chunki xodimlar vakillari unga rozi bo‘lgan",
+    "shart sud uni haqiqiy emas deb topgunga qadar amal qiladi",
+    "shu shart haqiqiy emas, shartnomaning qolgan qismi amal qiladi"
+   ],
+   "c": 3,
+   "e": "Jamoa shartnomasida xodimlarning holatini ularga tatbiq etiladigan qonunchilikka nisbatan yomonlashtiradigan shartlar bo‘lishi mumkin emas, bunday shartlar haqiqiy emas. Alohida shartning haqiqiy emasligi jamoa shartnomasining umuman haqiqiy emasligiga sabab bo‘lmaydi.",
+   "asos": "Mehnat kodeksi 68-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-09"
+  },
+  {
+   "tur": "test",
+   "q": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunda sanab o‘tilgan normativ-huquqiy hujjatlar turlari qatoriga qaysi hujjat kirmaydi?",
+   "o": [
+    "O‘zbekiston Respublikasi Oliy sudi Plenumining qarorlari",
+    "O‘zbekiston Respublikasi Oliy Majlisi palatalarining qarorlari",
+    "Prezident Administratsiyasi Rahbarining farmoyishlari",
+    "mahalliy davlat hokimiyati organlarining qarorlari"
+   ],
+   "c": 0,
+   "e": "Qonundagi turlar ro‘yxatida qonun chiqaruvchi, Prezident, ijro etuvchi hokimiyat va mahalliy hokimiyat organlarining hujjatlari bor, sud hujjatlari esa unga kiritilmagan. Oliy sud Plenumi qonunchilikni qo‘llash masalalari bo‘yicha tushuntirishlar beradi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 6-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true,
+   "id": "dhn1-13-10"
+  },
+  {
+   "tur": "test",
+   "q": "Talaba Qurbonova Sevinch kurs ishida Oliy Majlis Senatining normativ qarorini «qonunosti hujjati» deb tasnifladi. Qonunga ko‘ra bu hujjat qaysi guruhga kiradi?",
+   "o": [
+    "qonunosti hujjatlari",
+    "qonun hujjatlari",
+    "individual hujjatlar",
+    "talqin aktlari"
+   ],
+   "c": 1,
+   "e": "Konstitutsiya va qonunlar bilan bir qatorda Oliy Majlis palatalarining qarorlari ham qonun hujjatlari hisoblanadi. Prezident, Vazirlar Mahkamasi, vazirliklar va mahalliy organlarning hujjatlari esa qonunosti hujjatlaridir.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 7-modda 2–3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-11"
+  },
+  {
+   "tur": "test",
+   "q": "Qaysi holatda fuqarolarning o‘zi normativ-huquqiy hujjat qabul qilgan hisoblanadi?",
+   "o": [
+    "mahalla yig‘inida ko‘pchilik ovozi bilan",
+    "jamoatchilik muhokamasida taklif berish orqali",
+    "Oliy Majlisga jamoaviy murojaat yuborish orqali",
+    "referendumda umumxalq ovoz berish yo‘li bilan"
+   ],
+   "c": 3,
+   "e": "Fuqarolar referendum yo‘li bilan normativ-huquqiy hujjatlar qabul qilishi mumkin; jamiyat va davlat hayotining eng muhim masalalari referendumga qo‘yiladi. Jamoatchilik muhokamasi va murojaat esa hujjat tayyorlashda ishtirok etish shakllari bo‘lib, hujjatni qabul qilish emas.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 4-modda 2-qism; Konstitutsiya 9-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true,
+   "id": "dhn1-13-12"
+  },
+  {
+   "tur": "test",
+   "q": "Vazirlikning Samarqand viloyati boshqarmasi boshlig‘i viloyatdagi barcha tadbirkorlar uchun majburiy hisobot shaklini o‘z buyrug‘i bilan tasdiqladi. Bu buyruq normativ-huquqiy hujjat sifatida qanday baholanadi?",
+   "o": [
+    "boshqarma normativ hujjat qabul qilishga haqli emas",
+    "vazirlik bilan kelishilsa, normativ hujjat bo‘ladi",
+    "viloyat hududida amal qiluvchi normativ hujjat bo‘ladi",
+    "adliya organida ro‘yxatdan o‘tsa, kuchga kiradi"
+   ],
+   "c": 0,
+   "e": "Vazirlik va idoralarning tarkibiy bo‘linmalari hamda hududiy organlari normativ-huquqiy hujjatlar qabul qilishga haqli emas. Shu sababli kelishuv yoki ro‘yxatdan o‘tkazish hududiy boshqarma buyrug‘iga normativ kuch bermaydi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 14-modda 7-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-13"
+  },
+  {
+   "tur": "test",
+   "q": "Idorada boshqaruv masalalari yakka rahbar tomonidan emas, hay’at (kollegial organ) tomonidan hal etiladi. Bu idoraning normativ-huquqiy hujjati qanday nomlanadi?",
+   "o": [
+    "buyruq",
+    "qaror",
+    "farmoyish",
+    "yo‘riqnoma"
+   ],
+   "c": 1,
+   "e": "Qaror qabul qilish kollegial organlari tomonidan amalga oshiriladigan idoralar normativ hujjatni qaror shaklida, yakka tartibda qaror qabul qilinadigan vazirlik yoki idora rahbari esa buyruq shaklida qabul qiladi. Yo‘riqnoma mustaqil tur emas, normativ hujjat bilan tasdiqlanadi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 14-modda 3–4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-14"
+  },
+  {
+   "tur": "test",
+   "q": "Normativ-huquqiy hujjat bilan tasdiqlanadigan qaysi hujjat normativ-huquqiy hujjatlarni qo‘llashning aniqlashtiruvchi jihatlarini belgilaydi?",
+   "o": [
+    "nizom",
+    "reglament",
+    "yo‘riqnoma",
+    "konsepsiya"
+   ],
+   "c": 2,
+   "e": "Yo‘riqnoma normativ-huquqiy hujjatlarni qo‘llashning aniqlashtiruvchi jihatlarini belgilaydi. Nizom organning maqomi va vazifalarini, reglament ish tartibini, konsepsiya esa davlat siyosatining ustuvorliklari va maqsadlarini belgilaydi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 17-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "dhn1-13-15"
+  },
+  {
+   "tur": "test",
+   "q": "Normativ-huquqiy hujjat bilan tasdiqlanadigan «doktrina» qonunda qanday ta’riflangan?",
+   "o": [
+    "nufuzli huquqshunoslarning rasman tan olingan ilmiy qarashlarini jamlovchi hujjat",
+    "davlat organining maqomi, vazifalari va funksiyalarini belgilovchi hujjat",
+    "sud amaliyotini umumlashtirib, qonunni qo‘llash bo‘yicha tushuntiruvchi hujjat",
+    "milliy manfaatlarni ta’minlash maqsadlari va yo‘nalishlarini belgilovchi hujjat"
+   ],
+   "c": 3,
+   "e": "Qonunga ko‘ra doktrina O‘zbekistonning muayyan sohadagi milliy manfaatlarini ta’minlash maqsadlari, vazifalari, prinsiplari va asosiy yo‘nalishlarini belgilaydi. Bu atamani huquq manbalari nazariyasidagi «huquqiy doktrina» — olimlar qarashlari tizimi bilan aralashtirmaslik kerak.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 17-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false,
+   "id": "dhn1-13-16"
+  },
+  {
+   "tur": "test",
+   "q": "Ekologiya vazirligiga atrof-muhitni muhofaza qilish sohasini huquqiy tartibga solish vakolati berilgan. Uning 2024-yilgi buyrug‘i va boshqa bir vazirlikning 2025-yilgi buyrug‘i chiqindilarni saqlash masalasini turlicha hal qiladi. Qaysi buyruq qo‘llanadi?",
+   "o": [
+    "Ekologiya vazirligining 2024-yilgi buyrug‘i",
+    "boshqa vazirlikning 2025-yilgi buyrug‘i",
+    "Adliya vazirligi ma’qullagan buyruq",
+    "Vazirlar Mahkamasi tanlagan buyruq"
+   ],
+   "c": 0,
+   "e": "Teng yuridik kuchdagi hujjatlar to‘qnashganda, qoida tariqasida, keyinroq qabul qilingani qo‘llanadi, biroq bundan istisno bor: sohani tartibga solishga maxsus vakolati bo‘lgan vazirlik hujjati bir xil maqomdagi boshqa vazirlik hujjatidan yuqoriroq yuridik kuchga ega.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 18-modda 4–5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-17"
+  },
+  {
+   "tur": "test",
+   "q": "Qonunga ko‘ra normativ-huquqiy hujjatlarning yuridik kuch bo‘yicha o‘zaro nisbatini belgilashda qaysi mezon hisobga olinmaydi?",
+   "o": [
+    "hujjatni qabul qilgan organning maqomi",
+    "hujjatning hajmi va undagi moddalar soni",
+    "normativ-huquqiy hujjatning turi",
+    "hujjatning qabul qilingan sanasi"
+   ],
+   "c": 1,
+   "e": "Hujjatlarning yuridik kuchi bo‘yicha nisbati Konstitutsiyaga, hujjatni qabul qilgan organning vakolati va maqomiga, hujjat turiga hamda qabul qilingan sanasiga muvofiq belgilanadi. Hujjat hajmi yuridik kuchga ta’sir qilmaydi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 18-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "dhn1-13-18"
+  },
+  {
+   "tur": "test",
+   "q": "«Surxon Logistik» MChJ bilan qozog‘istonlik tashuvchi nizosida O‘zbekiston Respublikasining amaldagi xalqaro shartnomasi talab muddatini Fuqarolik kodeksidagidan boshqacha belgilagan. Sud qaysi qoidani qo‘llaydi?",
+   "o": [
+    "Fuqarolik kodeksi qoidasini",
+    "da’vogar uchun qulayroq qoidani",
+    "xalqaro shartnoma qoidasini",
+    "keyinroq qabul qilingan qoidani"
+   ],
+   "c": 2,
+   "e": "Agar O‘zbekistonning xalqaro shartnomasida qonunda nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, xalqaro shartnoma qoidalari qo‘llanadi. Fuqarolik qonunchiligi uchun ham xuddi shu qoida mustahkamlangan.",
+   "asos": "Konstitutsiya 15-modda 4-qism; FK 7-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-19"
+  },
+  {
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra xalqaro shartnomalar bilan bir qatorda O‘zbekiston huquqiy tizimining tarkibiy qismi sifatida yana nima e’tirof etilgan?",
+   "o": [
+    "xalqaro tashkilotlarning tavsiyaviy hujjatlari",
+    "xorijiy davlatlar oliy sudlarining pretsedentlari",
+    "xalqaro nohukumat tashkilotlarining qarorlari",
+    "xalqaro huquqning umume’tirof etilgan prinsip va normalari"
+   ],
+   "c": 3,
+   "e": "Konstitutsiyada O‘zbekistonning xalqaro shartnomalari xalqaro huquqning umume’tirof etilgan prinsip va normalari bilan bir qatorda huquqiy tizimning tarkibiy qismi ekani mustahkamlangan. Tavsiyaviy hujjatlar va xorijiy sud qarorlari bunday maqomga ega emas.",
+   "asos": "Konstitutsiya 15-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true,
+   "id": "dhn1-13-20"
+  },
+  {
+   "tur": "test",
+   "q": "Qonunga ko‘ra O‘zbekiston Respublikasi Konstitutsiyasi va qonunlari normalariga rasmiy sharhni qaysi organ beradi?",
+   "o": [
+    "O‘zbekiston Respublikasi Konstitutsiyaviy sudi",
+    "O‘zbekiston Respublikasi Oliy Majlisi palatalari",
+    "O‘zbekiston Respublikasi Oliy sudi Plenumi",
+    "O‘zbekiston Respublikasi Adliya vazirligi"
+   ],
+   "c": 0,
+   "e": "Konstitutsiya va qonunlar normalariga rasmiy sharh berish Konstitutsiyaviy sud vakolatiga kiradi. Oliy Majlis palatalari o‘z qarorlarini, qonunosti hujjatlarini esa ularni qabul qilgan organlar sharhlaydi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 55-modda 2-qism; Konstitutsiya 133-modda 1-qism 5-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "dhn1-13-21"
+  },
+  {
+   "tur": "test",
+   "q": "Vazirlar Mahkamasi qarorining bir bandi tumanlarda turlicha qo‘llanmoqda. Tadbirkor Tojiboyeva Shahnoza shu band bo‘yicha rasmiy sharh olmoqchi. Qonunga ko‘ra bu bandga rasmiy sharhni kim beradi?",
+   "o": [
+    "O‘zbekiston Respublikasi Konstitutsiyaviy sudi",
+    "qarorni qabul qilgan Vazirlar Mahkamasi",
+    "O‘zbekiston Respublikasi Adliya vazirligi",
+    "Oliy Majlisning Qonunchilik palatasi"
+   ],
+   "c": 1,
+   "e": "Qonunosti hujjatlari normalariga rasmiy sharhni ularni qabul qilgan organlar beradi, Vazirlar Mahkamasi qarori ham qonunosti hujjatidir. Rasmiy sharhlash uchun asos — hujjatning amaliyotda ziddiyatli qo‘llanishi — mavjud.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 55-modda 1, 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-22"
+  },
+  {
+   "tur": "test",
+   "q": "Viloyat hokimi o‘z qarori bandini rasmiy sharhlash bilan birga, uning matniga aniqlashtiruvchi so‘zlar qo‘shishni ham sharh hujjatiga kiritdi. Bu yo‘l qonunga mosmi?",
+   "o": [
+    "mos: sharh normani aniqlashtirish uchun beriladi",
+    "mos emas: hokim qarorini faqat adliya organi sharhlaydi",
+    "mos emas: sharhlashda normaga o‘zgartish kiritilmaydi",
+    "mos: qo‘shimcha sharh shaklida e’lon qilinsa yetarli"
+   ],
+   "c": 2,
+   "e": "Rasmiy sharhlash jarayonida normalarni aniqlashtirishga qaratilgan tuzatishlar, o‘zgartishlar va qo‘shimchalar kiritilishiga yo‘l qo‘yilmaydi, matn faqat belgilangan tartibda o‘zgartiriladi. Hokim qarori qonunosti hujjati bo‘lgani uchun uni hokimning o‘zi sharhlashga haqli.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 55-modda 4–5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-23"
+  },
+  {
+   "tur": "test",
+   "q": "«Navoiy Kon» AJ Konstitutsiyaviy sudning uning shikoyati bo‘yicha qabul qilgan qaroridan norozi bo‘lib, uni yuqori instansiyaga shikoyat qilmoqchi. Bu qanday hal etiladi?",
+   "o": [
+    "Oliy sudga kassatsiya tartibida shikoyat qilinadi",
+    "Oliy Majlis Senatiga shikoyat qilinadi",
+    "Konstitutsiyaviy sudning o‘ziga qayta ko‘rishga beriladi",
+    "qaror qat’iy, uning ustidan shikoyat qilinmaydi"
+   ],
+   "c": 3,
+   "e": "Konstitutsiyaviy sudning qarori qat’iy va uning ustidan shikoyat qilinishi mumkin emas, u rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi. Oliy sud va Senat Konstitutsiyaviy sud qarorlarini qayta ko‘rish vakolatiga ega emas.",
+   "asos": "Konstitutsiya 133-modda 3–4-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-24"
+  },
+  {
+   "tur": "test",
+   "q": "Xolboyev Elyor birinchi instansiya sudining hal qiluv qaroridan so‘ng apellyatsiya bermay, unga qo‘llanilgan qonun Konstitutsiyaga zid deb Konstitutsiyaviy sudga shikoyat qildi. Elyor bunga haqlimi?",
+   "o": [
+    "haqli emas: suddagi himoya vositalari hali tugamagan",
+    "haqli: qonun aynan unga nisbatan qo‘llangan",
+    "haqli emas: sudga faqat davlat organlari murojaat qiladi",
+    "haqli: qaror hali qonuniy kuchga kirmagan bo‘lsa"
+   ],
+   "c": 0,
+   "e": "Fuqaro va yuridik shaxs suddagi ishda o‘ziga nisbatan qo‘llanilgan qonunning Konstitutsiyaga muvofiqligi to‘g‘risida, agar sud orqali himoya qilishning boshqa barcha vositalaridan foydalanib bo‘lingan va ish tugallangan bo‘lsa, Konstitutsiyaviy sudga shikoyat qilishga haqli. Elyor apellyatsiya va boshqa vositalardan foydalanmagan.",
+   "asos": "Konstitutsiya 133-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-25"
+  },
+  {
+   "tur": "test",
+   "q": "Oliy sud Plenumining qonunchilikni qo‘llash masalalari bo‘yicha tushuntirishlari kimlar uchun majburiy?",
+   "o": [
+    "Oliy sud sudyalari uchun majburiy, quyi sudlar uchun esa tavsiyaviy",
+    "sudlar hamda shu qonunchilikni qo‘llayotgan organ va mansabdorlar uchun",
+    "sudlar uchun majburiy, boshqa davlat organlari uchun esa tavsiyaviy",
+    "aniq ish bo‘yicha tomonlar va shu ishni ko‘rgan sud uchun majburiy"
+   ],
+   "c": 1,
+   "e": "Plenum tushuntirishlari sudlar, tushuntirish berilgan qonunchilikni qo‘llayotgan davlat organlari va boshqa organlar, korxonalar, muassasalar, tashkilotlar va mansabdor shaxslar uchun majburiy. Ular aniq ish bilan cheklanmaydi, chunki sud amaliyotini umumlashtirish asosida beriladi.",
+   "asos": "«Sudlar to‘g‘risida»gi Qonun 22-modda; 25-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true,
+   "id": "dhn1-13-26"
+  },
+  {
+   "tur": "tf",
+   "q": "Sharhlanayotgan norma o‘z kuchini yo‘qotgach, unga oid rasmiy talqin akti ham amalini to‘xtatadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Talqin akti yangi norma yaratmaydi va mustaqil emas, balki sharhlanayotgan norma bilan birga qo‘llanadi; norma kuchini yo‘qotsa, uni tushuntiruvchi akt ham ahamiyatini yo‘qotadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "dhn1-13-27"
+  },
+  {
+   "tur": "test",
+   "q": "Tuman hokimi o‘zi qabul qilgan qarorning noaniq bandini rasmiy tushuntirdi. Subyektiga ko‘ra bu sharh qanday turga kiradi?",
+   "o": [
+    "delegatsiyalangan rasmiy sharh",
+    "doktrinal norasmiy sharh",
+    "autentik rasmiy sharh",
+    "professional norasmiy sharh"
+   ],
+   "c": 2,
+   "e": "Normani qabul qilgan organning o‘z hujjatini sharhlashi autentik talqindir; qonun qonunosti hujjatlarini sharhlash vakolatini ularni qabul qilgan organlarga beradi. Delegatsiyalangan talqinda esa hujjatni qabul qilmagan, ammo maxsus vakolat berilgan organ sharhlaydi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 55-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-28"
+  },
+  {
+   "tur": "test",
+   "q": "Konstitutsiyaviy sud Oliy Majlis qabul qilgan qonun normasiga sharh berdi; sharh bu normani qo‘llashning barcha hollari uchun majburiy. Bu sharh subyekti va qamroviga ko‘ra qanday turga kiradi?",
+   "o": [
+    "autentik va normativ",
+    "legal va kazual",
+    "autentik va kazual",
+    "legal va normativ"
+   ],
+   "c": 3,
+   "e": "Konstitutsiyaviy sud qonunni qabul qilmagan, sharh berish vakolati unga Konstitutsiya va qonun bilan berilgan, shu bois talqin delegatsiyalangan (legal) hisoblanadi. Sharh aniq ish bilan cheklanmay, normaning barcha qo‘llanish hollariga tatbiq etilgani uchun normativ talqindir.",
+   "asos": "Konstitutsiya 133-modda 1-qism 5-band; «Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 55-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false,
+   "id": "dhn1-13-29"
+  },
+  {
+   "tur": "test",
+   "q": "Professor Abdug‘afforov Ulug‘bek Fuqarolik kodeksiga moddama-modda ilmiy sharh (kommentariy) nashr etdi. Bu sharh qanday turga kiradi?",
+   "o": [
+    "doktrinal norasmiy talqin",
+    "professional norasmiy talqin",
+    "oddiy (kundalik) talqin",
+    "delegatsiyalangan rasmiy talqin"
+   ],
+   "c": 0,
+   "e": "Olimlar tomonidan monografiya, darslik va kodekslarga ilmiy sharhlarda beriladigan talqin doktrinal hisoblanadi va yuridik majburiy emas. Professional talqinni amaliyotchi yuristlar o‘z faoliyati doirasida beradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false,
+   "id": "dhn1-13-30"
+  },
+  {
+   "tur": "test",
+   "q": "Yurist Normatova Hulkar moddadagi vergul va «hamda» bog‘lovchisining o‘rniga qarab, sanab o‘tilgan belgilar birgalikda talab qilinishini aniqladi. U talqinning qaysi usulidan foydalandi?",
+   "o": [
+    "mantiqiy usul",
+    "grammatik usul",
+    "tizimli usul",
+    "teleologik usul"
+   ],
+   "c": 1,
+   "e": "So‘z va iboralarning lug‘aviy ma’nosi, gapning sintaktik tuzilishi, bog‘lovchi va tinish belgilari asosida normani tahlil qilish grammatik (til) talqindir. Tizimli usul normani boshqa normalar bilan aloqada, teleologik usul esa uning maqsadi orqali ochadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false,
+   "id": "dhn1-13-31"
+  },
+  {
+   "tur": "test",
+   "q": "Sudya Ro‘ziyev Farhod Fuqarolik kodeksi Maxsus qismidagi moddani Umumiy qismdagi qoidalar va tegishli bob bilan solishtirib, uning mazmunini aniqladi. Bu qaysi talqin usuli?",
+   "o": [
+    "grammatik usul",
+    "teleologik usul",
+    "tizimli usul",
+    "mantiqiy usul"
+   ],
+   "c": 2,
+   "e": "Normani huquq tizimidagi o‘rni, boshqa normalar, umumiy va maxsus qism nisbati hamda modda joylashgan bob orqali tushunish tizimli talqindir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false,
+   "id": "dhn1-13-32"
+  },
+  {
+   "tur": "test",
+   "q": "Tadqiqotchi Ismatova Nasiba normaning mazmunini aniqlash uchun qonun qabul qilingan davrdagi ijtimoiy sharoit va loyihani parlamentda muhokama qilish stenogrammalarini o‘rgandi. Bu qaysi talqin usuli?",
+   "o": [
+    "grammatik (til) usuli",
+    "maxsus-yuridik usul",
+    "tizimli (sistemali) usul",
+    "tarixiy-siyosiy usul"
+   ],
+   "c": 3,
+   "e": "Normaning qabul qilinish sharoitlari, loyiha tayyorlash va muhokama materiallarini hisobga olish tarixiy-siyosiy talqindir; u normaning nima uchun aynan shunday yozilganini tushuntiradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "dhn1-13-33"
+  },
+  {
+   "tur": "test",
+   "q": "Normada «har bir xodim» deyilgan, ammo tizimli tahlil u fuqarolik-huquqiy shartnoma bo‘yicha ishlovchilarga emas, mehnat shartnomasi bo‘yicha ishlayotganlarga tegishli ekanini ko‘rsatdi. Bu hajmi bo‘yicha qanday talqin?",
+   "o": [
+    "cheklovchi talqin",
+    "kengaytiruvchi talqin",
+    "adekvat talqin",
+    "tizimli talqin"
+   ],
+   "c": 0,
+   "e": "Normaning haqiqiy mazmuni matnda ifodalanganidan torroq bo‘lib chiqqanda cheklovchi talqin bo‘ladi. Kengaytiruvchi talqinda mazmun matndan kengroq, adekvat talqinda esa matnga to‘liq mos keladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "dhn1-13-34"
+  },
+  {
+   "tur": "test",
+   "q": "Tergovchi Allamurodov Bahodir Jinoyat kodeksi moddasida sanab o‘tilgan harakatlar qatoriga «shunga o‘xshash boshqa harakatlar»ni ham qo‘shib talqin qilib, ayblov qo‘ymoqchi. Bunga yo‘l qo‘yiladimi?",
+   "o": [
+    "ha: qilmishning ijtimoiy xavflilik darajasi bir xil bo‘lsa",
+    "yo‘q: qilmish jinoiyligi faqat Kodeks bilan belgilanadi",
+    "yo‘q: buning uchun Plenumning tushuntirishi zarur",
+    "ha: sud bunday o‘xshashlikni hukmda asoslab bersa"
+   ],
+   "c": 1,
+   "e": "Qilmishning jinoiyligi va jazoga sazovorligi faqat Jinoyat kodeksi bilan belgilanadi, shuning uchun javobgarlik belgilovchi normani kengaytiruvchi talqin qilish yoki o‘xshashlik bo‘yicha qo‘llash mumkin emas. Aybdorlik va jazo masalasi faqat sud hukmi bilan va qonunga muvofiq hal qilinadi.",
+   "asos": "JK 4-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-35"
+  },
+  {
+   "tur": "test",
+   "q": "2 fuqaro o‘rtasidagi munosabat na qonunchilik, na kelishuv bilan to‘g‘ridan-to‘g‘ri tartibga solingan. Sud o‘xshash munosabatni tartibga soluvchi Fuqarolik kodeksi normasini qo‘lladi. Bu qanday usul?",
+   "o": [
+    "huquq o‘xshashligi",
+    "kengaytiruvchi talqin",
+    "qonun o‘xshashligi",
+    "ish muomalasi odati"
+   ],
+   "c": 2,
+   "e": "Munosabat qonunchilik yoki kelishuv bilan to‘g‘ridan-to‘g‘ri tartibga solinmagan hollarda o‘xshash munosabatni tartibga soluvchi fuqarolik qonunchiligi normasini qo‘llash qonun o‘xshashligidir (qonun analogiyasi). Bunday norma ham topilmasa, huquq o‘xshashligi — qonunchilikning umumiy negizlari va mazmuni hamda halollik, oqillik va adolat talablari qo‘llanadi.",
+   "asos": "FK 5-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-36"
+  },
+  {
+   "tur": "test",
+   "q": "Fuqarolik kodeksiga ko‘ra qaysi normalarni o‘xshashlik bo‘yicha qo‘llashga yo‘l qo‘yilmaydi?",
+   "o": [
+    "shartnoma tuzish tartibini belgilovchi dispozitiv normalarni",
+    "mulk huquqini himoya qilish usullari va tartibini belgilovchi normalarni",
+    "tadbirkorlar o‘rtasidagi munosabatlarni tartibga soluvchi normalarni",
+    "fuqarolik huquqlarini cheklovchi va javobgarlik belgilovchi normalarni"
+   ],
+   "c": 3,
+   "e": "Fuqarolik huquqlarini cheklovchi va javobgarlik belgilovchi normalarni o‘xshashlik bo‘yicha qo‘llash taqiqlangan, chunki cheklov va javobgarlik asosi qonunda aniq belgilanishi kerak. Boshqa normalar o‘xshash munosabatlarga qo‘llanishi mumkin.",
+   "asos": "FK 5-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true,
+   "id": "dhn1-13-37"
+  },
+  {
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra Konstitutsiyaning qoidalarini talqin qilishda qanday cheklov mavjud?",
+   "o": [
+    "Respublika manfaatlari va asosiy prinsiplarga zarar yetkazuvchi talqin mumkin emas",
+    "Konstitutsiya normasini qonun qabul qilish yo‘li bilan sharhlash mumkin emas",
+    "Konstitutsiya normasini sud ishini ko‘rish jarayonida talqin qilish mumkin emas",
+    "inson huquqlari foydasiga kengaytiruvchi talqin qilish mumkin emas"
+   ],
+   "c": 0,
+   "e": "Konstitutsiyaning birorta qoidasi O‘zbekiston Respublikasining huquq va manfaatlariga, Konstitutsiyaning 1-bo‘limidagi asosiy prinsip va normalarga zarar yetkazadigan tarzda talqin etilishi mumkin emas. Konstitutsiya normalariga rasmiy sharhni Konstitutsiyaviy sud beradi.",
+   "asos": "Konstitutsiya 16-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true,
+   "id": "dhn1-13-38"
+  },
+  {
+   "tur": "tf",
+   "q": "O‘zbekistonda nufuzli huquqshunos olimning darslikdagi xulosasi sudlar uchun majburiy huquq manbai hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Zamonaviy dunyoviy huquq tizimlarida huquqiy doktrina rasman huquq manbai emas: olimning fikri o‘z-o‘zidan majburiy kuchga ega bo‘lmaydi, u faqat qonun ijodkorligi va talqinda bilvosita ta’sir ko‘rsatadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "id": "dhn1-13-39"
+  },
+  {
+   "tur": "test",
+   "q": "Meros nizosida Eshonqulov Alisher suddan ishni diniy manbalardagi qoidalar asosida hal qilishni so‘radi, boshqa merosxo‘r bunga rozi emas. Sud qanday yo‘l tutadi?",
+   "o": [
+    "diniy qoidani tomonlardan biri so‘ragani uchun qo‘llaydi",
+    "Fuqarolik kodeksining meros normalarini qo‘llaydi",
+    "diniy qoidani qonun bilan birga teng asosda qo‘llaydi",
+    "ishni ko‘rishni diniy tashkilot xulosasigacha to‘xtatadi"
+   ],
+   "c": 1,
+   "e": "O‘zbekiston dunyoviy davlat bo‘lib, diniy matnlar formal-yuridik ma’noda huquq manbai hisoblanmaydi; davlat organlari Konstitutsiya va qonunlarga muvofiq ish yuritadi. Shu sababli sud qonunda belgilangan meros normalarini qo‘llaydi.",
+   "asos": "Konstitutsiya 1-modda; 15-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-40"
+  },
+  {
+   "tur": "test",
+   "q": "Soliq sohasidagi munosabatlar beqaror bo‘lib, qoidalarni yil davomida bir necha marta qayta ko‘rib chiqishga to‘g‘ri keladi. Shu sababli ular odat orqali emas, normativ-huquqiy hujjat bilan o‘rnatildi. Bu tanlov NHHning qaysi afzalligi bilan izohlanadi?",
+   "o": [
+    "yozma va formal jihatdan aniq shakli",
+    "rasmiy e’lon qilinib, ommaga ochiqligi",
+    "qabul qilish va o‘zgartirish tezkorligi",
+    "yuqori organ, prokuratura va sud nazorati"
+   ],
+   "c": 2,
+   "e": "Normativ-huquqiy hujjat ijtimoiy munosabatlar o‘zgarganda nisbatan qisqa muddatda qabul qilinishi, o‘zgartirilishi yoki bekor qilinishi mumkin, odat esa uzoq vaqt davomida shakllanadi. Vaziyatda aynan qoidalarni tez-tez qayta ko‘rib chiqish zarurati ko‘rsatilgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "dhn1-13-41"
+  },
+  {
+   "tur": "test",
+   "q": "«Agrosanoat» idorasining maqomi o‘zgartirildi: u mustaqil idoradan vazirlik huzuridagi idoraga aylantirildi, biroq tugatilmadi. Idora ilgari qabul qilgan normativ buyruqlarning taqdiri qanday?",
+   "o": [
+    "idora ularni 1 oy ichida qayta qabul qilishi shart",
+    "ular avtomatik ravishda o‘z kuchini yo‘qotadi",
+    "maqom o‘zgarishi ularning amal qilishini tugatmaydi",
+    "ular Vazirlar Mahkamasi tasdiqlagunga qadar to‘xtatiladi"
+   ],
+   "c": 2,
+   "e": "Vazirlik yoki idora maqomining o‘zgarishi ular tomonidan ilgari qabul qilingan normativ-huquqiy hujjatlarning amal qilishi tugatilishiga olib kelmaydi. Bu huquqiy barqarorlikni ta’minlaydi: hujjat belgilangan tartibda bekor qilinmaguncha amal qiladi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 15-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "dhn1-13-42"
+  },
+  {
+   "tur": "test",
+   "q": "Mehnat kodeksida 21-mart — Navro‘z bayrami ishlanmaydigan bayram kuni deb belgilangan. Nazariy jihatdan bu xalq odatiga nisbatan qanday hodisa?",
+   "o": [
+    "odatning ish muomalasi odatiga aylanishi",
+    "odat asosida sud pretsedenti yaratilishi",
+    "odatning normativ shartnomaga aylanishi",
+    "odatning davlat tomonidan sanksiyalanishi"
+   ],
+   "c": 3,
+   "e": "Davlat xalq odatini qonunda mustahkamlab, unga yuridik ahamiyat berganda odat sanksiyalanadi va huquqiy tartibga solish tizimiga kiradi. Ish muomalasi odati esa tadbirkorlik sohasida shakllangan, qonunchilikda nazarda tutilmagan qoidadir.",
+   "asos": "Mehnat kodeksi 208-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "dhn1-13-43"
+  },
+  {
+   "tur": "tf",
+   "q": "Normativ-huquqiy hujjatni rasmiy nashrda qisqacha bayon tarzida e’lon qilish uni rasmiy e’lon qilingan deb hisoblash uchun yetarli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Normativ-huquqiy hujjatning bayon tarzida rasmiy e’lon qilinishiga yo‘l qo‘yilmaydi va rasmiy e’londa uning barcha rekvizitlari ko‘rsatiladi; e’lon qilinish hujjat qo‘llanilishining majburiy shartidir.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 38-modda 2–3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "dhn1-13-44"
+  },
+  {
+   "tur": "tf",
+   "q": "Konstitutsiyadan keyin qabul qilingan kodeks normasi Konstitutsiya normasiga zid bo‘lsa, keyinroq qabul qilingan hujjat sifatida kodeks normasi qo‘llanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Qonunlar va boshqa normativ-huquqiy hujjatlar Konstitutsiya asosida va uni ijro etish uchun qabul qilinadi, bironta qonun Konstitutsiyaning prinsip va normalariga zid bo‘lishi mumkin emas; Konstitutsiya oliy yuridik kuchga ega.",
+   "asos": "Konstitutsiya 15-modda 2-qism; 16-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "id": "dhn1-13-45"
+  },
+  {
+   "tur": "sl",
+   "q": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunning 6-moddasida normativ-huquqiy hujjatlarning nechta turi alohida xatboshida sanab o‘tilgan?",
+   "v": 8,
+   "mn": 3,
+   "mx": 12,
+   "tol": 0,
+   "e": "Ro‘yxatda Konstitutsiya, qonunlar, Oliy Majlis palatalarining qarorlari, Prezident farmon va qarorlari, Prezident Administratsiyasi Rahbarining farmoyishlari (2026-yil avgustda qo‘shilgan), Vazirlar Mahkamasi qarorlari, vazirlik va idoralarning buyruq va qarorlari, mahalliy organlar qarorlari bor.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 6-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "dhn1-13-46"
+  },
+  {
+   "tur": "yoz",
+   "q": "Musulmon huquqida asosiy manbalarda bevosita hal etilmagan masalani o‘xshash holatga oid hukm asosida hal etish usuli qanday ataladi? (bitta so‘z)",
+   "w": "qiyos",
+   "len": 5,
+   "e": "Qiyos musulmon huquqining klassik manbalaridan biri bo‘lib, mohiyatan o‘xshashlik (analogiya) bo‘yicha hukm chiqarishni anglatadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "dhn1-13-47"
+  },
+  {
+   "tur": "yoz",
+   "q": "Musulmon huquqida muayyan davr nufuzli olimlarining aniq masala bo‘yicha yakdil fikri qanday ataladi? (bitta so‘z)",
+   "w": "ijmo",
+   "len": 4,
+   "e": "Ijmo Qur’on va Sunnada bevosita hal etilmagan masalalarda qo‘llanadigan, Qur’on va Sunnadan keyingi klassik manbadir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "id": "dhn1-13-48"
+  },
+  {
+   "tur": "yoz",
+   "q": "Qonun va shartnoma bilan tartibga solinmagan bo‘shliqni to‘ldirib, yordamchi o‘rinda qo‘llanadigan huquq manbai qanday ataladi? (bitta so‘z: ___ manba)",
+   "w": "subsidiar",
+   "len": 9,
+   "e": "Ish muomalasi odatlari va mahalliy odat va an’analar qonun va shartnoma qoldirgan bo‘shliqni to‘ldiradi, ularga zid kelganda esa qo‘llanilmaydi; shu bois ular subsidiar manbadir.",
+   "asos": "FK 6-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "dhn1-13-49"
+  },
+  {
+   "tur": "tr",
+   "q": "Normativ-huquqiy hujjatlarni yuridik kuchi bo‘yicha yuqorisidan quyisiga qarab tartiblang.",
+   "o": [
+    "O‘zbekiston Respublikasi Konstitutsiyasi",
+    "O‘zbekiston Respublikasining qonuni",
+    "O‘zbekiston Respublikasi Prezidentining farmoni",
+    "Vazirlar Mahkamasining qarori",
+    "vazirlikning buyrug‘i"
+   ],
+   "e": "Konstitutsiya oliy yuridik kuchga ega; Prezident hujjatlari Konstitutsiya va qonunlar asosida, Vazirlar Mahkamasi qarorlari ular va Prezident hujjatlari asosida, vazirlik hujjatlari esa yuqori hujjatlarda berilgan vakolat doirasida qabul qilinadi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 12, 13-modda; 14-modda 1-qism; 18-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "dhn1-13-50"
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "dhn1-13-k1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Namangandagi «Chust Pichoq» MChJda xodimlar vakillari va ish beruvchi jamoa shartnomasini tuzgan, unga ko‘ra kechki smenada ishlaganlik uchun ustama ish haqining 30 foizi miqdorida to‘lanadi. Yangi direktor Sotvoldiyev Akbar kasaba uyushmasi qo‘mitasi bilan maslahatlashmay, ichki mehnat tartibi qoidalariga o‘zgartish kiritib, ustamani 15 foizga tushirdi. Ustama shartlari Mehnat kodeksida emas, jamoa shartnomasida belgilangan. Xodim Mamadaliyeva Muhayyo keyingi oyda 15 foizlik ustama oldi va farqni talab qilib ariza berdi. Direktor ichki qoidalar keyinroq qabul qilinganini va jamoa shartnomasi davlat organi hujjati emasligini aytdi.",
+   "savollar": [
+    "Jamoa shartnomasi huquq manbai sifatida qanday turga kiradi va u ichki hujjatlarga nisbatan qanday o‘rinda turadi?",
+    "Direktorning «keyinroq qabul qilingan hujjat ustun» degan dalili asoslimi?",
+    "Muhayyoning talabi qanoatlantirilishi kerakmi?"
+   ],
+   "irac": {
+    "muammo": "Ish beruvchi yakka o‘zi qabul qilgan ichki hujjat jamoa shartnomasida belgilangan ustamani kamaytira oladimi va bunday qoida qanday huquqiy oqibatga ega?",
+    "norma": "MK 65-moddasiga ko‘ra jamoa shartnomasi xodimlar tomonidan o‘z vakillari orqali va ish beruvchi tomonidan tuziladigan, mehnatga oid va ular bilan bog‘liq ijtimoiy munosabatlarni tartibga soluvchi mehnat to‘g‘risidagi huquqiy hujjatdir. MK 15-moddasi 1-qismiga ko‘ra ish beruvchining ichki hujjatlari jamoa shartnomasiga nisbatan xodimning holatini yomonlashtiruvchi qoidalarni o‘z ichiga olmasligi kerak. MK 17-moddasiga ko‘ra bu talabni buzgan qoidalar haqiqiy emas, qo‘llanilmaydi va qabul qilingan paytdan e’tiboran haqiqiy emas deb hisoblanadi.",
+    "tahlil": "Jamoa shartnomasi 2 tomonning kelishuvi bilan tuzilib, korxonadagi noaniq doiradagi xodimlarga ko‘p marta qo‘llanadigan qoidalarni belgilaydi, ya’ni normativ shartnomadir. Ichki mehnat tartibi qoidalari ish beruvchining ichki hujjati bo‘lib, kodeks uni jamoa shartnomasidan quyi qo‘yadi. Ustamani 30 foizdan 15 foizga tushirish xodimlarning holatini yomonlashtiradi. Ichki hujjat keyinroq qabul qilingani ahamiyatsiz, chunki «keyingi hujjat ustun» qoidasi teng kuchdagi hujjatlarga taalluqli, bu yerda esa kodeks ichki hujjatni jamoa shartnomasiga bo‘ysundirgan. Jamoa shartnomasi davlat organi hujjati bo‘lmasa-da, uning majburiyligi Mehnat kodeksidan kelib chiqadi.",
+    "xulosa": "1) Jamoa shartnomasi normativ shartnoma bo‘lib, ichki hujjatlar undan quyi turadi. 2) Direktorning dalili asossiz: ustamani kamaytirgan qoida haqiqiy emas va qabul qilingan paytdan qo‘llanilmaydi. 3) Muhayyoga ustama jamoa shartnomasi bo‘yicha 30 foiz miqdorida hisoblanib, farq to‘lanishi kerak."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo",
+     "mezon": "Ichki hujjat va jamoa shartnomasi nisbati masalasini aniq qo‘yadi",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma",
+     "mezon": "MK 15, 17 va 65-moddalari mazmunini to‘g‘ri keltiradi",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil",
+     "mezon": "Normativ shartnoma belgilarini, yomonlashtirishni va lex posterior qo‘llanmasligini asoslaydi",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa",
+     "mezon": "Uchala savolga aniq javob beradi",
+     "ball": 2
+    }
+   ],
+   "asos": "Mehnat kodeksi 15-modda 1-qism; 17-modda; 65-modda 1-qism"
+  },
+  {
+   "id": "dhn1-13-k2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Buxoro shahar hokimining qarori bilan tasdiqlangan qoidalarda «savdo shoxobchasi oldidagi hudud» doimiy tozalanishi shart deb yozilgan, biroq hududning chegarasi ko‘rsatilmagan. Shahar hokimligining obodonlashtirish bo‘limi boshlig‘i «tushuntirish xati» chiqarib, bu hudud shoxobchadan 50 metrgacha bo‘lgan masofa ekanini va xatda shu so‘zlar qarorga qo‘shilgan hisoblanishini yozdi. Shu xat asosida tadbirkor Ubaydullayev Rustamga 20 metrdan narida chiqindi qolgani uchun javobgarlik choralari ko‘rish taklif etildi. Rustam qaror matnida masofa yo‘qligini, o‘zi esa 10 metrlik hududni har kuni tozalashini aytdi. Hokimlikning yuridik bo‘limi xat rasmiy sharh ekanini ta’kidladi.",
+   "savollar": [
+    "Hokim qarori normasiga rasmiy sharhni kim berishga vakolatli?",
+    "Bo‘lim boshlig‘ining xati rasmiy sharh sifatida qanday baholanadi va unda qaror matniga qo‘shimcha kiritish mumkinmi?",
+    "Normadagi noaniqlik kimning foydasiga hal qilinadi?"
+   ],
+   "irac": {
+    "muammo": "Hokim qarori normasini uning tarkibiy bo‘linmasi rasmiy sharhlay oladimi, sharh orqali normaga yangi mazmun qo‘shilishi mumkinmi va noaniqlik tadbirkorga qarshi talqin qilinishi mumkinmi?",
+    "norma": "NHH Qonunining 55-moddasiga ko‘ra rasmiy sharhlash hujjatda noaniqlik topilganda amalga oshiriladi, qonunosti hujjatlari normalariga rasmiy sharhni ularni qabul qilgan organlar beradi, sharhlash jarayonida normalarni aniqlashtirishga qaratilgan tuzatish, o‘zgartish va qo‘shimchalar kiritilishiga yo‘l qo‘yilmaydi. Shu Qonunning 16-moddasiga ko‘ra hokim o‘z vakolati doirasida qarorlar qabul qiladi. Konstitutsiyaning 20-moddasi 5-qismi va NHH Qonunining 18-moddasi 6-qismiga ko‘ra inson bilan davlat organlari munosabatlaridagi qonunchilikdagi noaniqliklar inson foydasiga talqin etiladi.",
+    "tahlil": "Qoidalar hokim qarori bilan tasdiqlangan, demak, rasmiy sharhni hokimning o‘zi beradi; bo‘lim boshlig‘i qarorni qabul qilmagan va bunday vakolatga ega emas, uning xati ko‘pi bilan norasmiy (professional) tushuntirishdir. Bundan tashqari, xatda «50 metr» so‘zlarini qarorga qo‘shish nazarda tutilgan, bu esa sharh emas, normani o‘zgartirishdir va hatto vakolatli organ uchun ham sharhlash jarayonida taqiqlangan. Hudud chegarasining ko‘rsatilmagani noaniqlik bo‘lib, u tadbirkorga yangi majburiyat yuklash uchun kengaytirib talqin qilinmaydi.",
+    "xulosa": "1) Rasmiy sharhni qarorni qabul qilgan hokim beradi. 2) Bo‘lim boshlig‘ining xati rasmiy sharh emas, unda qaror matniga qo‘shimcha kiritish yo‘l qo‘yilmaydi. 3) Noaniqlik Rustam foydasiga hal qilinadi, xat asosida javobgarlik choralari asossiz."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo",
+     "mezon": "Sharh subyekti va sharh chegarasi masalasini aniqlaydi",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma",
+     "mezon": "NHH Qonuni 55-moddasi va noaniqlik qoidasini keltiradi",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil",
+     "mezon": "Vakolatsiz sharh, norma o‘zgartirilishi va noaniqlikni faktlar bilan solishtiradi",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa",
+     "mezon": "Uchala savolga asoslangan javob beradi",
+     "ball": 2
+    }
+   ],
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 16-modda 2-qism; 18-modda 6-qism; 55-modda 1, 4–5-qism; Konstitutsiya 20-modda 5-qism"
+  },
+  {
+   "id": "dhn1-13-k3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Toshkentlik Pardayeva Maftuna kvartirasini ijaraga bergan, ijara nizosida sud qonunning bir normasini qo‘llab, ijarachi foydasiga qaror chiqardi. Maftuna yuqori sud instansiyalarining barchasida ham yutqazdi, sud orqali himoyaning boshqa vositasi qolmadi, endi u normani Konstitutsiyadagi mulk huquqi kafolatlariga zid deb hisoblaydi. Shu bilan birga, qonunda uy-joyni ijaraga berish uchun oldindan ruxsat olish talab qilinmasligi belgilangan, Vazirlar Mahkamasining keyinroq qabul qilingan qarorida esa ijaraga beruvchilar uchun oldindan ruxsat olish majburiyati nazarda tutilgan, tuman hokimi qarori bunga qo‘shimcha to‘lov joriy qilgan. Maftunaning qo‘shnisi, fan doktori Jumaniyozov Sanjar o‘z darsligidagi sharhga tayanib, Vazirlar Mahkamasi qarori qonundan keyin qabul qilingani uchun ustun turadi, deb maslahat berdi. Maftuna qayerga va qanday asosda murojaat qilishni bilmoqchi.",
+   "savollar": [
+    "Maftuna sud qo‘llagan qonun normasining Konstitutsiyaga muvofiqligi masalasini qaysi organga va qanday sharoitda qo‘ya oladi?",
+    "Vazirlar Mahkamasi va hokim qarorlari qonun bilan qanday nisbatda va ruxsat masalasida qaysi qoida qo‘llanadi?",
+    "Sanjarning sharhi qanday yuridik kuchga ega va uning xulosasi to‘g‘rimi?"
+   ],
+   "dastlabki_xulosa": "Maftuna barcha sud instansiyalaridan o‘tgani uchun qonun normasi ustidan Konstitutsiyaviy sudga shikoyat qila oladi; qonunga zid qonunosti hujjatlari tegishli qismida qo‘llanilmaydi; Sanjarning sharhi majburiy emas va uning xulosasi noto‘g‘ri.",
+   "irac": {
+    "muammo": "Fuqaro o‘ziga nisbatan qo‘llanilgan qonunning konstitutsiyaviyligini qayerda nizolashi mumkin, qonunosti hujjatlari qonundan farq qilganda qaysi biri qo‘llanadi va olimning sharhi majburiy kuchga egami?",
+    "norma": "Konstitutsiyaning 133-moddasi 2-qismiga ko‘ra fuqarolar, agar sud orqali himoya qilishning boshqa barcha vositalaridan foydalanib bo‘lingan bo‘lsa, tugallangan ishda o‘ziga nisbatan qo‘llanilgan qonunning Konstitutsiyaga muvofiqligi to‘g‘risida Konstitutsiyaviy sudga shikoyat qilishga haqli; sud qarori qat’iy (4-qism). NHH Qonunining 18-moddasiga ko‘ra hujjat o‘zidan yuqori kuchdagi hujjatga muvofiq bo‘lishi kerak, tafovutda yuqoriroq kuchdagi hujjat qo‘llanadi, keyingi hujjat ustunligi faqat teng kuchdagi hujjatlarga tatbiq etiladi. 11-moddaga ko‘ra qonunosti hujjatlarida qonun darajasida tartibga solinishi lozim bo‘lgan masalalar bo‘yicha normalar belgilanmaydi.",
+    "tahlil": "Maftuna barcha yuqori instansiyalardan o‘tgan, sud orqali himoyaning boshqa vositasi qolmagan, ish tugallangan, norma aynan unga nisbatan qo‘llangan, shu bois Konstitutsiyaviy sudga individual shikoyat shartlari bajarilgan. Vazirlar Mahkamasi qarori va hokim qarori qonunosti hujjatlari bo‘lib, qonundan pastda turadi; qonun ruxsat talab qilmaydi, ular esa ruxsat va to‘lovni talab qiladi, ya’ni tafovut mavjud va yuqoriroq yuridik kuchdagi qonun qo‘llanadi. Sanjarning keltirgan «keyingi hujjat ustun» qoidasi teng yuridik kuchdagi hujjatlar uchungina amal qiladi. Uning sharhi doktrinal, ya’ni norasmiy talqin bo‘lib, ilmiy nufuzga ega bo‘lsa-da, majburiy kuchga ega emas, Konstitutsiya va qonunlar normalariga rasmiy sharhni esa Konstitutsiyaviy sud beradi.",
+    "xulosa": "1) Maftuna Konstitutsiyaviy sudga individual shikoyat bilan murojaat qila oladi, uning qarori qat’iy bo‘ladi. 2) Ruxsat va to‘lov talab qiluvchi qonunosti hujjatlari qo‘llanilmaydi, qonun normasi qo‘llanadi. 3) Sanjarning sharhi doktrinal, majburiy emas va lex posterior qoidasini noto‘g‘ri qo‘llagan."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa",
+     "mezon": "Uchala masala bo‘yicha qisqa pozitsiyani bildiradi",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo",
+     "mezon": "Konstitutsiyaviy nazorat, iyerarxiya va talqin kuchi masalalarini ajratadi",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma",
+     "mezon": "Konstitutsiya 133-moddasi va NHH Qonuni 11, 18-moddalarini to‘g‘ri keltiradi",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil",
+     "mezon": "Shikoyat shartlari, lex superior va lex posterior farqi, doktrinal talqinni faktlarga tatbiq etadi",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa",
+     "mezon": "Dastlabki xulosani tasdiqlab, aniq javob beradi",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 133-modda 2, 4-qism; «Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 11-modda; 18-modda 2–4-qism; 55-modda 2-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "id": "dhn1-13-kt01",
+   "atama": "huquq shakli",
+   "tarif": "Huquqiy normaning tashqi ifodalanish va rasmiy mustahkamlanish usuli; normaga umummajburiylik va aniqlik beruvchi yuridik qobiq.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-13-kt02",
+   "atama": "huquq manbai (formal-yuridik ma’noda)",
+   "tarif": "Huquqiy normani rasmiy e’tirof etuvchi va unga yuridik kuch beruvchi hujjat yoki tan olingan qoida.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-13-kt03",
+   "atama": "huquqiy odat",
+   "tarif": "Uzoq vaqt takror qo‘llanishi natijasida shakllangan va davlat tomonidan sanksiyalangan xulq-atvor qoidasi.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-13-kt04",
+   "atama": "ish muomalasi odati",
+   "tarif": "Tadbirkorlik faoliyatining biror sohasida qaror topgan va keng qo‘llanadigan, qonunchilikda nazarda tutilmagan xulq-atvor qoidasi, u biror hujjatda qayd etilgan-etilmaganidan qat’i nazar.",
+   "asos": "FK 6-modda 1-qism"
+  },
+  {
+   "id": "dhn1-13-kt05",
+   "atama": "sud pretsedenti",
+   "tarif": "Muayyan ish bo‘yicha chiqarilgan va keyinchalik o‘xshash ishlarni hal etishda majburiy namuna sifatida qo‘llanadigan sud qarori.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-13-kt06",
+   "atama": "ratio decidendi",
+   "tarif": "Sud qarorining ishni hal etish uchun zarur bo‘lgan va majburiy kuchga ega huquqiy asosi.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-13-kt07",
+   "atama": "obiter dictum",
+   "tarif": "Sud qarorida yo‘l-yo‘lakay bildirilgan, ishni hal etish uchun zarur bo‘lmagan, faqat ishontiruvchi kuchga ega mulohaza.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-13-kt08",
+   "atama": "normativ shartnoma",
+   "tarif": "2 yoki undan ortiq subyektning kelishuvi asosida tuziladigan, noaniq doiradagi shaxslarga qaratilgan umummajburiy normalarni o‘z ichiga olgan hujjat.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-13-kt09",
+   "atama": "jamoa shartnomasi",
+   "tarif": "Mehnat va u bilan bog‘liq ijtimoiy munosabatlarni tartibga soluvchi, xodimlar vakillari orqali va ish beruvchi tomonidan tuziladigan mehnat to‘g‘risidagi huquqiy hujjat.",
+   "asos": "Mehnat kodeksi 65-modda 1-qism"
+  },
+  {
+   "id": "dhn1-13-kt10",
+   "atama": "qonun hujjatlari",
+   "tarif": "O‘zbekiston Respublikasi Konstitutsiyasi va qonunlari hamda Oliy Majlis palatalarining qarorlari.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 7-modda 2-qism"
+  },
+  {
+   "id": "dhn1-13-kt11",
+   "atama": "qonunosti hujjatlari",
+   "tarif": "Prezidentning farmon va qarorlari, Vazirlar Mahkamasining qarorlari, vazirlik va idoralarning buyruq va qarorlari, mahalliy davlat hokimiyati organlarining qarorlari.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 7-modda 3-qism"
+  },
+  {
+   "id": "dhn1-13-kt12",
+   "atama": "yo‘riqnoma",
+   "tarif": "Normativ-huquqiy hujjat bilan tasdiqlanadigan, normativ-huquqiy hujjatlarni qo‘llashning aniqlashtiruvchi jihatlarini belgilovchi hujjat.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 17-modda"
+  },
+  {
+   "id": "dhn1-13-kt13",
+   "atama": "rasmiy sharhlash",
+   "tarif": "Hujjatda noaniqlik topilganda yoki u noto‘g‘ri yoxud ziddiyatli qo‘llanganda vakolatli organ tomonidan beriladigan, norma matnini o‘zgartirmaydigan majburiy tushuntirish.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 55-modda"
+  },
+  {
+   "id": "dhn1-13-kt14",
+   "atama": "autentik talqin",
+   "tarif": "Normani qabul qilgan organning o‘z hujjatini rasmiy sharhlashi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 55-modda 3–4-qism"
+  },
+  {
+   "id": "dhn1-13-kt15",
+   "atama": "delegatsiyalangan (legal) talqin",
+   "tarif": "Normani qabul qilmagan, ammo qonun bilan maxsus vakolat berilgan organning rasmiy sharhi.",
+   "asos": "Konstitutsiya 133-modda 1-qism 5-band"
+  },
+  {
+   "id": "dhn1-13-kt16",
+   "atama": "kazual talqin",
+   "tarif": "Aniq bir ish munosabati bilan beriladigan va faqat shu ish doirasida majburiy bo‘lgan rasmiy talqin.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-13-kt17",
+   "atama": "cheklovchi talqin",
+   "tarif": "Normaning haqiqiy mazmuni uning matnda ifodalanganidan torroq ekanini aniqlovchi talqin.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-13-kt18",
+   "atama": "kengaytiruvchi talqin",
+   "tarif": "Normaning haqiqiy mazmuni uning matnda ifodalanganidan kengroq ekanini aniqlovchi talqin; javobgarlik belgilovchi normalarga qo‘llanmaydi.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-13-kt19",
+   "atama": "qonun o‘xshashligi (qonun analogiyasi)",
+   "tarif": "Qonunchilik va kelishuv bilan to‘g‘ridan-to‘g‘ri tartibga solinmagan munosabatga o‘xshash munosabatni tartibga soluvchi normani qo‘llash.",
+   "asos": "FK 5-modda 1-qism"
+  },
+  {
+   "id": "dhn1-13-kt20",
+   "atama": "huquq o‘xshashligi (huquq analogiyasi)",
+   "tarif": "O‘xshash norma ham bo‘lmaganda taraflarning huquq va burchlarini fuqarolik qonunchiligining umumiy asoslari va mazmunidan kelib chiqib belgilash.",
+   "asos": "FK 5-modda 2-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "dhn1-13-s1",
+   "vaziyat": "Ajrashish ishida Qosimov Otabekning ota-onasi nikoh davrida kelinga sovg‘a qilgan tilla taqinchoqlarni mahalliy odatga ko‘ra qaytarishni talab qilmoqda. Abdurahmonova Feruza buyumlar o‘ziga hadya qilinganini aytdi. Oila kodeksida nikoh davrida hadya tariqasida olingan mol-mulkning kimga tegishliligi belgilangan. Siz sudya sifatida qanday qaror qabul qilasiz?",
+   "variantlar": [
+    "Taqinchoqlar Feruzaning mulki deb topiladi, odat qo‘llanilmaydi",
+    "Mahalliy odat qo‘llanib, taqinchoqlar qaytarib beriladi",
+    "Taqinchoqlar er-xotinning umumiy mulki sifatida bo‘linadi"
+   ],
+   "c": 0,
+   "izoh": "Oilaviy munosabatlarda mahalliy urf-odat qonunchilikda tegishli norma bo‘lmagan taqdirdagina qo‘llanadi. Bu masala qonunda hal qilingan: nikoh davrida hadya tariqasida olingan mol-mulk shu er yoki xotinning o‘z mulki hisoblanadi.",
+   "asos": "Oila kodeksi 8-modda; 25-modda 1-qism"
+  },
+  {
+   "id": "dhn1-13-s2",
+   "vaziyat": "«Qo‘qon Yog‘» AJning jamoa shartnomasida xodimlarga qonunda nazarda tutilmagan 3 kunlik qo‘shimcha haq to‘lanadigan ta’til belgilangan. Ish beruvchi Mehnat kodeksida bunday ta’til yo‘qligini aytib, xodim Nurullayev Ravshanga uni bermadi. Ravshan sudga murojaat qildi. Siz sudya sifatida qanday qaror qabul qilasiz?",
+   "variantlar": [
+    "Ta’til berilmaydi, chunki u qonunda nazarda tutilmagan",
+    "Ta’til jamoa shartnomasi asosida berilishi shart",
+    "Ta’til faqat Vazirlar Mahkamasi ruxsati bilan beriladi"
+   ],
+   "c": 1,
+   "izoh": "Jamoa shartnomasi tomonlar kelishuvi bilan qonunchilikdagidan qo‘shimcha imtiyoz va kafolatlarni belgilashi mumkin, taqiqlangani faqat xodimning holatini yomonlashtiruvchi shartlardir. Normativ shartnoma sifatida u tomonlar uchun majburiy.",
+   "asos": "Mehnat kodeksi 67-modda; 68-modda"
+  },
+  {
+   "id": "dhn1-13-s3",
+   "vaziyat": "Oliy sud Plenumi qarorida qonunning bir normasi qanday qo‘llanishi tushuntirilgan. Tuman davlat organi xodimi ma’muriy ishni hal qilishda bu tushuntirishga zid yondashuvni qo‘llab, Plenum qarori faqat sudlar uchun ekanini aytdi. Fuqaro Mirzayeva Gulchehra organ qarori ustidan sudga shikoyat qildi. Siz sudya sifatida qanday qaror qabul qilasiz?",
+   "variantlar": [
+    "Organ qarori bekor qilinadi, tushuntirish u uchun ham majburiy",
+    "Organ qarori kuchda qoladi, tushuntirish sudlar uchun",
+    "Ish Oliy sud Plenumiga qayta ko‘rish uchun yuboriladi"
+   ],
+   "c": 0,
+   "izoh": "Oliy sud Plenumining qonunchilikni qo‘llash masalalari bo‘yicha tushuntirishlari sudlar bilan bir qatorda shu qonunchilikni qo‘llayotgan davlat organlari, tashkilotlar va mansabdor shaxslar uchun ham majburiy. Plenum aniq ishlarni ko‘rmaydi.",
+   "asos": "«Sudlar to‘g‘risida»gi Qonun 22-modda; 25-modda 4-qism"
+  },
+  {
+   "id": "dhn1-13-s4",
+   "vaziyat": "Bekmurodova Zilola bilan «Marg‘ilon Atlas» MChJ o‘rtasidagi xizmat ko‘rsatish shartnomasida kechikish uchun neustoyka kelishilmagan, qonunda ham bu shartnoma turi uchun neustoyka belgilanmagan. Zilola o‘xshash shartnoma uchun qonunda belgilangan neustoykani o‘xshashlik (analogiya) bo‘yicha undirishni so‘radi. Siz sudya sifatida qanday qaror qabul qilasiz?",
+   "variantlar": [
+    "Neustoyka o‘xshash shartnoma uchun belgilangan miqdorda undiriladi",
+    "Neustoyka sud oqilona deb topgan miqdorda undiriladi",
+    "Neustoyka undirilmaydi, javobgarlik normasi o‘xshashlik bo‘yicha qo‘llanmaydi"
+   ],
+   "c": 2,
+   "izoh": "Fuqarolik huquqlarini cheklovchi va javobgarlik belgilovchi normalarni o‘xshashlik bo‘yicha qo‘llashga yo‘l qo‘yilmaydi, neustoyka esa javobgarlik chorasidir. Zilola kechikish tufayli yetkazilgan zararni umumiy asoslarda undirishni talab qilishi mumkin.",
+   "asos": "FK 5-modda 3-qism"
+  },
+  {
+   "id": "dhn1-13-s5",
+   "vaziyat": "Konstitutsiyaviy sud qonunning bir normasini Konstitutsiyaga muvofiq emas deb topdi va qarori rasmiy e’lon qilindi. 1 oydan keyin ko‘rilayotgan ishda da’vogar Tursunov Doniyor aynan shu normaga tayanib talab qo‘ydi. Javobgar norma kuchini yo‘qotganini aytdi. Siz sudya sifatida qanday qaror qabul qilasiz?",
+   "variantlar": [
+    "Norma Oliy Majlis uni bekor qilgunga qadar qo‘llanadi",
+    "Norma qo‘llanilmaydi, talab boshqa normalar asosida ko‘riladi",
+    "Ish Konstitutsiyaviy sudning qo‘shimcha sharhigacha to‘xtatiladi"
+   ],
+   "c": 1,
+   "izoh": "Konstitutsiyaviy sud qarori rasmiy e’lon qilingan kundan kuchga kiradi va qat’iy hisoblanadi; normativ-huquqiy hujjat yoki uning bir qismi Konstitutsiyaga muvofiq emas deb topilganda o‘z amalini tugatadi. Shu sababli sud bu normani qo‘llamaydi.",
+   "asos": "Konstitutsiya 133-modda 3–4-qism; «Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 45-modda 2-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "dhn1-13-m1",
+   "topshiriq": "Misolni huquq manbai (shakli) turi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Angliya sudining o‘xshash ishlarda majburiy namuna bo‘lgan qarori",
+     "sud pretsedenti"
+    ],
+    [
+     "«Chorvoq Agro» MChJda xodimlar vakillari va ish beruvchi tuzgan hujjat",
+     "normativ shartnoma"
+    ],
+    [
+     "Vazirlar Mahkamasining umummajburiy qoidalar belgilovchi qarori",
+     "normativ-huquqiy hujjat"
+    ],
+    [
+     "Rim huquqshunosi Papinianning sudlarda tayanilgan asarlari",
+     "huquqiy doktrina"
+    ],
+    [
+     "Dengiz savdosida keng qo‘llanadigan, qonunda yozilmagan qoida",
+     "ish muomalasi odati"
+    ]
+   ],
+   "asos": "Mehnat kodeksi 65-modda 1-qism; FK 6-modda 1-qism; «Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 6-modda"
+  },
+  {
+   "id": "dhn1-13-m2",
+   "topshiriq": "Yuristning harakatini talqin usuli bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Taqiq bir toifaga belgilangani uchun boshqa toifaga taalluqli emas, degan xulosaga keldi",
+     "mantiqiy usul"
+    ],
+    [
+     "Norma erishmoqchi bo‘lgan ijtimoiy natijani aniqlab, matnni shu nuqtai nazardan tushundi",
+     "teleologik usul"
+    ],
+    [
+     "«Muomala layoqati» atamasining kundalik emas, fuqarolik huquqidagi ma’nosini aniqladi",
+     "maxsus-yuridik usul"
+    ],
+    [
+     "«Yoki» bog‘lovchisi belgilardan bittasi yetarli ekanini ko‘rsatishini aniqladi",
+     "grammatik usul"
+    ]
+   ],
+   "asos": ""
+  },
+  {
+   "id": "dhn1-13-m3",
+   "topshiriq": "Normativ-huquqiy hujjat bilan tasdiqlanadigan hujjatni uning mazmuni bilan moslashtiring.",
+   "juftlar": [
+    [
+     "nizom",
+     "organning maqomi, vazifalari, funksiyalari va faoliyatini tashkil etish tartibi"
+    ],
+    [
+     "qoidalar",
+     "biror faoliyatni amalga oshirishga doir talablar"
+    ],
+    [
+     "reglament",
+     "organ ishining va ma’muriy tartib-taomillarni amalga oshirishning tartibi"
+    ],
+    [
+     "strategiya",
+     "mamlakat yoki tarmoqni o‘rta va uzoq muddatli rivojlantirish yo‘nalishlari"
+    ],
+    [
+     "dastur («yo‘l xaritasi»)",
+     "muddatlari, moliyalashtirish manbalari va ijrochilari bo‘lgan tadbirlar tizimi"
+    ]
+   ],
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 17-modda"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "dhn1-13-b1",
+   "matn": "Normativ-huquqiy hujjatlarni rasmiy sharhlash normativ-huquqiy hujjatda ___ topilgan, u amaliyotda noto‘g‘ri yoki ___ tarzda qo‘llanilgan taqdirda amalga oshiriladi.",
+   "javob": [
+    "noaniqliklar",
+    "ziddiyatli"
+   ],
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 55-modda 1-qism"
+  },
+  {
+   "id": "dhn1-13-b2",
+   "matn": "Normativ-huquqiy hujjatlarni rasmiy sharhlash jarayonida ularga normalarni aniqlashtirishga qaratilgan ___, o‘zgartishlar, ___ kiritilishiga yo‘l qo‘yilmaydi.",
+   "javob": [
+    "tuzatishlar",
+    "qo‘shimchalar"
+   ],
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 55-modda 5-qism"
+  },
+  {
+   "id": "dhn1-13-b3",
+   "matn": "O‘zbekiston Respublikasining qonunlari va boshqa normativ-huquqiy hujjatlari O‘zbekiston Respublikasining Konstitutsiyasi asosida va uni ___ yuzasidan qabul qilinadi. Birorta qonun yoki boshqa normativ-huquqiy hujjat Konstitutsiyaning prinsip va normalariga ___ bo‘lishi mumkin emas.",
+   "javob": [
+    "ijro etish",
+    "zid"
+   ],
+   "asos": "Konstitutsiya 16-modda 2-qism"
+  },
+  {
+   "id": "dhn1-13-b4",
+   "matn": "Hech kim rasmiy ___ qonun asosida hukm qilinishi, jazoga tortilishi, mol-mulkidan yoki biron-bir huquqidan ___ mumkin emas.",
+   "javob": [
+    "e’lon qilinmagan",
+    "mahrum qilinishi"
+   ],
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 38-modda 1-qism"
+  },
+  {
+   "id": "dhn1-13-b5",
+   "matn": "Jamoa shartnomasi ... xodimlar tomonidan o‘z ___ orqali va ish beruvchi tomonidan tuziladigan mehnat to‘g‘risidagi ___ hujjatdir.",
+   "javob": [
+    "vakillari",
+    "huquqiy"
+   ],
+   "asos": "Mehnat kodeksi 65-modda 1-qism"
+  }
+ ]
+}

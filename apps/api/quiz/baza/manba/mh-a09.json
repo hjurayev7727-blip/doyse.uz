@@ -1,0 +1,1214 @@
+{
+ "fan": "Ma’muriy huquq 1",
+ "fan_kodi": "mah1",
+ "mavzu": "Ma’muriy hujjatni ijro etish va majburiy ijro choralari",
+ "mavzu_id": "a09",
+ "mavzu_id_izoh": "doyse.uz da Ma’muriy huquq fani «mah» kodli, a09 mavzusi «Ma’muriy hujjatni ijro etish va majburiy ijro choralari» (saytda: «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun 71, 72, 75, 76, 77, 79, 82-moddalar). Fan dasturida M10/S10 «Ma’muriy ish yuritish. Ma’muriy aktni ijro etish. Ma’muriy majburlash» mavzusiga mos.",
+ "dastur_mavzu_raqami": 10,
+ "manbalar": [
+  "«Ma’muriy tartib-taomillar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni, 08.01.2018, O‘RQ-457, 6-bob (70–84-moddalar), shuningdek 3, 4, 7, 53, 54, 64-moddalar (amaldagi tahrir, 13.07.2026 O‘RQ-1158 gacha o‘zgartishlar bilan): https://lex.uz/docs/3492199 (lotin: https://lex.uz/docs/-3492199)",
+  "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 23-modda (ma’muriy jazo turlari): https://lex.uz/docs/97664",
+  "Ma’muriy huquq darsligi (2-versiya), 10-bob (10.1–10.6): manba/darslik/mamuriy-darslik.txt",
+  "Ma’muriy huquq 1 fan dasturi (CSU, 2026), M10 / S10"
+ ],
+ "savollar": [
+  {
+   "id": "mah1-09-01",
+   "tur": "test",
+   "q": "Tuman hokimligi Rahmonov Farruxga hovlisi oldidagi qurilish chiqindilarini olib ketish haqida ma’muriy hujjat qabul qildi. Qonun hujjatlarida bu hujjat ijrosi bo‘yicha maxsus qoida yo‘q. Hujjat ijrosini qaysi organ ta’minlaydi?",
+   "o": [
+    "Hujjatni qabul qilgan tuman hokimligi",
+    "Yuqori turuvchi organ — viloyat hokimligi",
+    "Majburiy ijro byurosining tuman bo‘limi",
+    "Hududdagi ichki ishlar bo‘limi"
+   ],
+   "c": 0,
+   "e": "Maxsus qoida bo‘lmagan holda ma’muriy hujjat ijrosini uni qabul qilgan organning o‘zi ta’minlaydi. Yuqori turuvchi organ yoki huquqni muhofaza qiluvchi organlar bu vazifani umumiy qoidaga ko‘ra bajarmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 71-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-02",
+   "tur": "tf",
+   "q": "Qonun hujjatlarida ma’muriy hujjat ijrosini uni qabul qilmagan boshqa organ ta’minlashi nazarda tutilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Ijroni hujjatni qabul qilgan organ ta’minlashi umumiy qoida bo‘lib, u «qonun hujjatlarida boshqacha qoida nazarda tutilmagan bo‘lsa» degan shart bilan belgilangan. Demak, qonun hujjatlarida ijroni boshqa organ ta’minlashi nazarda tutilishi mumkin.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 71-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-09-03",
+   "tur": "test",
+   "q": "Hokimlik Mavlonov Akmalga do‘koni oldidagi vitrinani olib tashlash haqida ko‘rsatma berdi va ixtiyoriy ijro uchun 3 kalendar kun belgiladi. Qonunchilikda bu turdagi ko‘rsatmalar uchun maxsus qoida yo‘q. Belgilangan muddatga qanday baho beriladi?",
+   "o": [
+    "Qonuniy: ixtiyoriy ijro muddatini organ erkin belgilaydi",
+    "Qonunga zid: muddat kamida 5 kalendar kun bo‘lishi kerak",
+    "Qonunga zid: muddat kamida 10 ish kuni bo‘lishi kerak",
+    "Qonuniy: vitrinani olib tashlashga 3 kun yetarli muddat"
+   ],
+   "c": 1,
+   "e": "Qonunchilikda boshqacha qoida bo‘lmasa, organ belgilaydigan ixtiyoriy ijro muddati 5 kalendar kundan kam bo‘lmasligi kerak. Ishning hajmi bu eng kam chegarani kamaytirmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 72-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-04",
+   "tur": "test",
+   "q": "Maxsus qonunchilik hujjatida muayyan turdagi ko‘rsatmalarni ixtiyoriy bajarish uchun 3 kun belgilangan. Inspeksiya shu turdagi ko‘rsatma bo‘yicha Yo‘ldosheva Gulbahorga 3 kun berdi. Gulbahor muddat juda qisqa deb uni nizolamoqda. To‘g‘ri baho qaysi?",
+   "o": [
+    "Asosli: maxsus muddatni sud tasdiqlashi kerak edi",
+    "Asosli: umumiy qonundagi eng kam muddat maxsus qoidadan ustun",
+    "Asossiz: maxsus qoida umumiy eng kam muddatdan ustun",
+    "Asossiz: ixtiyoriy ijro muddatini organ erkin belgilaydi"
+   ],
+   "c": 2,
+   "e": "Ixtiyoriy ijroning eng kam muddati haqidagi umumiy qoida qonunchilikda boshqacha qoida nazarda tutilmagan hollardagina qo‘llanadi. Maxsus hujjatda belgilangan muddat ustun turadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 72-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-05",
+   "tur": "test",
+   "q": "Hokimlik Davletov Bekzodga nisbatan ijro hujjatini 3-iyunda qabul qildi. Hujjat 4-iyunda ijroni so‘ragan arizachi Saidova Muxlisaga, Bekzodning o‘ziga esa 11-iyunda buyurtma xat bilan yuborildi. Qonunda maxsus qoida yo‘q. Hokimlikning harakati qanday baholanadi?",
+   "o": [
+    "Qonuniy: hujjat arizachi Muxlisaga belgilangan muddatda yuborilgan",
+    "Qonuniy: adresatga yuborish muddati qonunda belgilanmagan",
+    "Qonunga zid: hujjat avval Bekzodga, keyin Muxlisaga yuboriladi",
+    "Qonunga zid: Bekzodga ham 1 ish kuni ichida yuborilishi kerak"
+   ],
+   "c": 3,
+   "e": "Ijro hujjati xabardor qilish maqsadida adresatga ham, majburiy ijroni talab qilayotgan shaxsga ham 1 ish kuni ichida yuborilishi kerak. Qonun yuborish navbatini belgilamaydi, biroq adresatga 1 hafta kechiktirib yuborish bu talabni buzadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-06",
+   "tur": "test",
+   "q": "Hokimlik Qosimova Nilufarga do‘kon peshtoqini 20 kun ichida ta’mirlashni buyurdi; hujjatda faqat talab qilinayotgan natija ko‘rsatilgan. Nilufar pudratchi va materialni o‘zi tanlab, ishni muddatida, talabga mos bajardi. Hokimlik o‘zi tavsiya qilgan pudratchi jalb qilinmaganini nizolamoqda. Qaysi baho to‘g‘ri?",
+   "o": [
+    "Nilufar haqli: ixtiyoriy ijroda hujjat talablari bog‘lamaydi",
+    "Nilufar haqli: hujjat doirasida qonuniy usulni o‘zi tanlaydi",
+    "Hokimlik haqli: ijro usulini ijroni ta’minlovchi organ belgilaydi",
+    "Hokimlik haqli: pudratchi tanlash ma’muriy ixtiyoriylikka kiradi"
+   ],
+   "c": 1,
+   "e": "Adresat hujjatda belgilangan ijro tartibi doirasida o‘zi uchun eng maqbul qonuniy usul va vositalarni tanlashga haqli. Hujjatda pudratchi ko‘rsatilmagani uchun tanlov Nilufarga tegishli.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 73-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-07",
+   "tur": "test",
+   "q": "Hokimlik Eshmatova Sevinchga uyining avariya holatidagi balkonini 1 oy ichida mustahkamlashni buyurdi. Sevinch arzonroq, lekin 3 oy davom etadigan usulni tanlab, shu sababli muddatni uzaytirishni talab qilmoqda. Qaysi baho to‘g‘ri?",
+   "o": [
+    "Talab asosli: arzon usul mutanosiblik prinsipiga mos keladi",
+    "Talab asosli: adresat istalgan qonuniy usulni tanlashga haqli",
+    "Talab asossiz: usul talabni o‘z vaqtida bajarishni ta’minlamaydi",
+    "Talab asossiz: ijro usulini doimo ma’muriy organ belgilaydi"
+   ],
+   "c": 2,
+   "e": "Adresat ijro usulini o‘zi tanlaydi, biroq bu usul hujjat talablarining tegishli tarzda va o‘z vaqtida bajarilishini ta’minlashi kerak. Hujjatdagi muddatdan uzoq davom etadigan usul bu talabga javob bermaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 73-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-08",
+   "tur": "test",
+   "q": "Ekologiya inspeksiyasi «Toza Suv» MChJga 30 kun ichida tozalash inshootini o‘rnatishni buyurdi. 15-kuni jamiyat ishni tasdiqlangan grafik bo‘yicha bajarayotgan edi, ammo inspeksiya pulga oid majburlov tayinlash haqida ijro hujjati qabul qildi. Inspeksiya harakatiga qanday baho beriladi?",
+   "o": [
+    "Qonunga zid: avval bevosita majburlov qo‘llanishi kerak edi",
+    "Qonuniy: ijro hujjati belgilangan yozma shaklda qabul qilingan",
+    "Qonuniy: jamiyat ishni hali to‘liq yakunlamagan",
+    "Qonunga zid: muddatida bajarayotgan shaxsga chora qo‘llanmaydi"
+   ],
+   "c": 3,
+   "e": "Majburiyatlarini ixtiyoriy, tegishli tarzda va tegishli muddatda bajarayotgan shaxsga hech bir majburiy ijro chorasi qo‘llanishi mumkin emas. Ish hali yakunlanmagani, muddat tugamagan ekan, chora uchun asos bo‘lmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 74-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-09",
+   "tur": "test",
+   "q": "Hokimlik Qurbonova Nodiraga ko‘rsatmani bajarish uchun 20 kun berdi. Nodira ishni 18-kuni boshladi, muddat tugaganda ishning yarmi bajarilgan edi. 21-kuni hokimlik ijro hujjati qabul qildi. Nodira «men bajarayotgan edim, chora qo‘llanmaydi» deb nizolamoqda. To‘g‘ri baho qaysi?",
+   "o": [
+    "Nodira haqli: bajarayotgan shaxsga ijro chorasi qo‘llanmaydi",
+    "Hokimlik haqli: majburiyat tegishli muddatda bajarilmagan",
+    "Nodira haqli: ishning yarmi bajarilgani chorani istisno qiladi",
+    "Hokimlik haqli: Nodira ishni boshlashdan oldin ruxsat olmagan"
+   ],
+   "c": 1,
+   "e": "Majburiy ijro choralaridan himoya majburiyatini ixtiyoriy, tegishli tarzda va tegishli muddatda bajarayotgan shaxsga beriladi. Muddat ichida yakunlanmagan ish bu shartga javob bermaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 74-modda 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-10",
+   "tur": "test",
+   "q": "Inspeksiya Nazarov Sherzodga noqonuniy reklama taxtasini olib tashlashni buyurdi. Muddat o‘tgach, ijro hujjati bilan pulga oid majburlov tayinlandi. Shundan so‘ng Sherzod bajarishga rozilik bildirib, demontajni boshladi va uni vijdonan, tegishli tarzda davom ettirmoqda. Tayinlangan chora bilan nima bo‘ladi?",
+   "o": [
+    "Ijro etiladi: ixtiyoriy ijro muddati allaqachon o‘tgan",
+    "Bekor bo‘ladi: uni qayta tayinlash mumkin emas",
+    "Ijro etilmaydi: Sherzod vijdonan bajarayotgan vaqtda",
+    "Ijro etiladi: ish yakunlangach summa qaytariladi"
+   ],
+   "c": 2,
+   "e": "Majburiy chora tahdidi ostida ixtiyoriy ijroga o‘tgan adresat hujjatni vijdonan va tegishli tarzda bajarayotgan vaqtda tayinlangan chora ijro etilmasligi kerak.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 74-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-11",
+   "tur": "test",
+   "q": "Hokimlik Ahmedov Sheraliga nisbatan ijro hujjati bilan har kechiktirilgan kun uchun to‘lov tayinladi. Sherali hokimlikka «talabni bajaraman» deb yozma rozilik xati yubordi, ammo 2 hafta davomida biror ishni boshlamadi. Tayinlangan chora ijro etiladimi?",
+   "o": [
+    "Ijro etiladi, ammo rozilik qaytarib olinsagina",
+    "Ijro etilmaydi: yozma rozilik chorani to‘xtatadi",
+    "Ijro etilmaydi: rozilik xati ijro hujjatini bekor qiladi",
+    "Ijro etiladi: Sherali bajarishga kirishmagan"
+   ],
+   "c": 3,
+   "e": "Chora ijro etilmasligi uchun adresat ixtiyoriy ijroga rozilik bildirishi bilan birga bajarishga kirishishi va uni vijdonan davom ettirishi kerak. Amalda bajarishga kirishilmagan rozilik bu himoyani bermaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 74-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-12",
+   "tur": "test",
+   "q": "Hokimlik Tursunova Malikaga devorni ta’mirlash haqidagi hujjat bajarilmagani uchun ijro hujjati bilan har kechiktirilgan kun uchun to‘lov tayinladi. 12-iyunda Malika ishni to‘liq yakunladi, hokimlik esa oy oxirigacha to‘lov hisoblashni davom ettirmoqda. To‘g‘ri baho qaysi?",
+   "o": [
+    "Hisoblash asossiz: to‘liq bajarish chorani darhol bekor qiladi",
+    "Hisoblash asosli: chora ijro hujjatidagi muddat tugaguncha amal qiladi",
+    "Hisoblash asosli: chora organning alohida qarori bilan bekor bo‘ladi",
+    "Hisoblash asossiz: kunlik to‘lov ijro chorasi sifatida nazarda tutilmagan"
+   ],
+   "c": 0,
+   "e": "Adresatning o‘z majburiyatlarini to‘liq bajarganligi majburiy ijro chorasi qo‘llanishini darhol bekor qiladi. Shu sababli 12-iyundan keyin to‘lov hisoblash uchun asos yo‘q.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 74-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-13",
+   "tur": "test",
+   "q": "Qaysi chora Ma’muriy tartib-taomillar to‘g‘risidagi qonunda majburiy ijro choralari qatorida sanab o‘tilmagan?",
+   "o": [
+    "Muayyan summani undirish tarzidagi majburlov",
+    "Ashyoni davlat foydasiga musodara qilish",
+    "Harakatni majburiyatli shaxs hisobidan bajarish",
+    "Majburiyatli shaxsni bevosita majburlash"
+   ],
+   "c": 1,
+   "e": "Qonun pulga oid majburlov, hujjatdagi harakatlarni majburiyatli shaxs hisobidan amalga oshirish va bevosita majburlovni sanaydi. Musodara MJtKda ma’muriy huquqbuzarlik uchun qo‘llanadigan jazo turi sifatida nazarda tutilgan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 1-qism; MJtK 23-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-14",
+   "tur": "test",
+   "q": "Shahar hokimligi xodimlari Ibragimov Davronning yo‘lakka o‘rnatilgan kioskasini ixtiyoriy ijro muddati o‘tgach, rahbarning og‘zaki topshirig‘i asosida ko‘chirib olib ketdi. Ijro hujjati qabul qilinmagan. Harakatga qanday baho beriladi?",
+   "o": [
+    "Qonuniy: ixtiyoriy ijro muddati allaqachon o‘tib bo‘lgan",
+    "Qonuniy: ma’muriy hujjatning o‘zi ijro uchun yetarli asos",
+    "Qonunga zid: chora ijro hujjati bilan rasmiylashtirilmagan",
+    "Qonunga zid: ko‘chirishni ichki ishlar organi bajarishi kerak"
+   ],
+   "c": 2,
+   "e": "Majburiy ijro chorasi organning ijro hujjati bilan rasmiylashtirilishi kerak. Tegishli ijro hujjatini qabul qilmay turib chorani qo‘llashga yo‘l qo‘yilmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-15",
+   "tur": "test",
+   "q": "Inspeksiya Karimova Zulfiyaga kafe oldidagi yozgi maydonchani olib tashlashni buyurdi, Zulfiya muddatni o‘tkazib yubordi. Maydonchani pudratchi orqali uning hisobidan olib tashlash mumkin edi, ammo inspeksiya o‘z vakolati doirasida kafe faoliyatini to‘xtatib qo‘ydi. Inspeksiyaning chora tanlashi qaysi prinsipga zid?",
+   "o": [
+    "Mazmunan qamrab olish prinsipi",
+    "Ishonchlilik prinsipi",
+    "Teng huquqlilik prinsipi",
+    "Mutanosiblik prinsipi"
+   ],
+   "c": 3,
+   "e": "Ta’sir chorasi ko‘zlangan qonuniy maqsadga erishish uchun mos va yetarli bo‘lishi hamda shaxsga imkon qadar qiyinchilik tug‘dirmasligi kerak. Maydonchani adresat hisobidan olib tashlash kabi yengilroq yo‘l mavjud bo‘lganda kafe faoliyatini to‘xtatish bu talabga zid.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 7-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-16",
+   "tur": "test",
+   "q": "Hokimlik Hamroqulov Rustamga nisbatan ijro hujjati bilan har kechiktirilgan kun uchun to‘lov tayinladi. 2 oy o‘tdi, Rustam to‘lovni to‘lab turibdi, ammo hujjatdagi talabni hamon bajarmayapti. Qonunga ko‘ra hokimlik nima qilishga haqli?",
+   "o": [
+    "Og‘irroq majburiy ijro chorasini qo‘llashga",
+    "Kunlik to‘lovni qonundagi eng ko‘p miqdordan oshirishga",
+    "Ijro ishini tugatib, hujjatni bekor qilishga",
+    "Ijro hujjatini sudga yuborib, sud ijrosini so‘rashga"
+   ],
+   "c": 0,
+   "e": "Tayinlangan majburiy ijro chorasi hujjat talablarining tegishli tarzda va o‘z vaqtida bajarilishini ta’minlamasa, organ og‘irroq majburlov chorasini qo‘llashga haqli.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-17",
+   "tur": "test",
+   "q": "Hokimlik Saidov Islomga kafe oldidagi yo‘lakni bo‘shatishni buyurdi. Islom bajarmagach, hokimlik ijro hujjati bilan uning savdo kassasini garov sifatida olib qo‘ydi. Hokimlik «ijroni ta’minlash uchun istalgan samarali chorani tanlash mumkin» deb hisoblaydi. Hokimlik fikri to‘g‘rimi?",
+   "o": [
+    "To‘g‘ri: organ ijroni ta’minlash usulini o‘zi tanlaydi",
+    "Noto‘g‘ri: chora qonunda nazarda tutilgan bo‘lishi kerak",
+    "To‘g‘ri: kassani olib qo‘yish pulga oid majburlov turidir",
+    "Noto‘g‘ri: avval ixtiyoriy muddat 30 kunga uzaytirilishi kerak"
+   ],
+   "c": 1,
+   "e": "Organ majburiy ijro choralarini qonunda nazarda tutilgan hollarda qo‘llashga haqli. Mol-mulkni garov sifatida olib qo‘yish pulga oid majburlov hisoblanmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 78-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-18",
+   "tur": "tf",
+   "q": "Majburiy ijro chorasini qo‘llashdan oldin adresatga ogohlantirish yuborish ma’muriy organning majburiyati hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Qonun organga ogohlantirish yuborish va ixtiyoriy ijro uchun qo‘shimcha muddat belgilash imkoniyatini beradi, lekin buni shart qilib qo‘ymaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 81-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-09-19",
+   "tur": "test",
+   "q": "Hokimlik Ergashev Bahodirga nisbatan qabul qilgan ijro hujjatida faqat «belgilangan summa undirilsin» deb yozilgan: qaysi hujjat bajarilmagani, qanday faktlar va normalarga tayanilgani ko‘rsatilmagan. Bahodir ijro hujjatini nizolamoqda. To‘g‘ri baho qaysi?",
+   "o": [
+    "To‘g‘ri: ijro hujjatida faqat summani ko‘rsatish yetarli",
+    "To‘g‘ri: ijro hujjatining mazmuniga talab qo‘yilmaydi",
+    "Nuqsonli: unga ma’muriy hujjat talablari tatbiq etiladi",
+    "Nuqsonli: ijro hujjati sud tomonidan tasdiqlanishi kerak"
+   ],
+   "c": 2,
+   "e": "Ijro ishiga oid bobda yoki boshqa qonunda o‘zgacha qoida bo‘lmasa, ijro hujjatiga ham ma’muriy hujjat shakli, mazmuni va asosliligiga oid talablar qo‘llanadi. Asoslantiruvchi qismi bo‘lmagan hujjat bu talablarga javob bermaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 53-modda 2-qism 5-band; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 54-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-20",
+   "tur": "test",
+   "q": "Qonundagi tasnifga ko‘ra ma’muriy organning ijro hujjati qanday hujjat hisoblanadi?",
+   "o": [
+    "Ma’muriy harakat",
+    "Ma’muriy hujjat",
+    "Normativ hujjat",
+    "Protsessual hujjat"
+   ],
+   "c": 3,
+   "e": "Qonun ijro hujjatini majburiy ijroni ta’minlovchi protsessual hujjat deb ta’riflaydi. U ishni mazmunan qayta hal etmaydi, balki avval qabul qilingan hujjat ijrosini ta’minlaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-21",
+   "tur": "test",
+   "q": "Hokimlik Shodiyev Umidga qo‘shni hovli tomondagi devorni 2 metrgacha pasaytirishni buyurdi. Umid muddat ichida devorni faqat 2,5 metrgacha pasaytirdi va ishni to‘xtatdi. Muddat o‘tgach, hokimlik ijro hujjati qabul qilishga haqlimi?",
+   "o": [
+    "Haqli: talab tegishli tarzda bajarilmagan",
+    "Haqli emas: Umid muddat ichida ijroga kirishgan",
+    "Haqli emas: qisman bajarish majburiyatni tugatadi",
+    "Haqli, ammo avval yangi ko‘rsatma berilishi kerak"
+   ],
+   "c": 0,
+   "e": "Ijro hujjati ma’muriy hujjat adresat tomonidan tegishli tarzda va tegishli muddatda ijro etilmagan taqdirda qabul qilinadi. Talabning qisman bajarilishi tegishli tarzdagi ijro hisoblanmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 74-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-22",
+   "tur": "test",
+   "q": "Hokimlik Aliyeva Gavharning arizasiga ko‘ra qo‘shnisi Jo‘rayev Sanjarga uning hovlisiga oqayotgan suv quvurini ko‘chirishni buyurdi. Ixtiyoriy ijro muddati o‘tdi, Gavhar esa ijroni so‘rab murojaat qilmadi. Hokimlik ijro hujjatini o‘z tashabbusi bilan qabul qila oladimi?",
+   "o": [
+    "Yo‘q: buning uchun Gavharning talabi zarur",
+    "Ha: buning uchun arizachining talabi shart emas",
+    "Yo‘q: buning uchun ma’muriy sudning ruxsati kerak",
+    "Ha, ammo yuqori turuvchi organning roziligi bilan"
+   ],
+   "c": 1,
+   "e": "Qonunda boshqacha qoida bo‘lmasa, ijro hujjati organ tomonidan ham, hujjat qaysi ishtirokchining talabi bilan qabul qilingan bo‘lsa, o‘sha shaxsning talabiga ko‘ra ham qabul qilinadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-23",
+   "tur": "sl",
+   "q": "Qonunda boshqacha qoida bo‘lmasa, ixtiyoriy ijro muddati o‘tgach, organ ijro hujjatini necha ish kuni ichida qabul qiladi?",
+   "v": 3,
+   "mn": 1,
+   "mx": 30,
+   "tol": 0,
+   "e": "Qonunda boshqacha qoida bo‘lmasa, ijro hujjati ixtiyoriy ijro muddati o‘tgach 3 ish kuni ichida qabul qilinadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-09-24",
+   "tur": "test",
+   "q": "Ijro hujjati qabul qilingach, u xabardor qilish maqsadida kimlarga yuborilishi kerak?",
+   "o": [
+    "Adresatga va yuqori turuvchi ma’muriy organga",
+    "Adresatga va hududiy prokuratura organiga",
+    "Adresatga va majburiy ijroni talab qilayotgan shaxsga",
+    "Adresatga va uning yashash joyidagi mahallaga"
+   ],
+   "c": 2,
+   "e": "Ijro hujjati tegishli tarzda xabardor qilish uchun adresatga, shuningdek hujjatning majburiy ijrosini talab qilayotgan shaxsga yuboriladi. Prokuratura yoki yuqori organga yuborish majburiyati bu normada nazarda tutilmagan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-25",
+   "tur": "tf",
+   "q": "Ma’muriy organning ijro hujjati faqat yozma shaklda qabul qilinadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Qonun ijro hujjatining og‘zaki shaklini nazarda tutmaydi: u faqat yozma shaklda qabul qilinadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-09-26",
+   "tur": "test",
+   "q": "Muayyan faoliyat turini tartibga soluvchi maxsus qonunda Ma’muriy tartib-taomillar to‘g‘risidagi qonunda sanalmagan qo‘shimcha majburiy ijro chorasi nazarda tutilgan. Organ shu chorani Yoqubov Odilga nisbatan qo‘lladi. Odil «umumiy qonunda faqat 3 ta chora sanalgan» deb nizolamoqda. Odilning vaji qanday baholanadi?",
+   "o": [
+    "Asosli: majburiy ijro choralari ro‘yxati qat’iy belgilangan",
+    "Asosli: maxsus qonun umumiy qonundagi ro‘yxatni kengaytira olmaydi",
+    "Asossiz: organ istalgan samarali chorani tanlashga haqli",
+    "Asossiz: qonunda boshqa majburiy ijro choralari ham bo‘lishi mumkin"
+   ],
+   "c": 3,
+   "e": "Qonun majburiy ijro choralarining yopiq ro‘yxatini belgilamaydi: qonunda boshqa choralar ham nazarda tutilishi mumkin. Biroq organ faqat qonunda nazarda tutilgan chorani qo‘llashi mumkin, o‘zi yangi chora o‘ylab topa olmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 1-qism, 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-27",
+   "tur": "test",
+   "q": "Ijro ishida «majburiyatli shaxs» deb kim tushuniladi?",
+   "o": [
+    "Ijro hujjati o‘ziga nisbatan qabul qilingan adresat",
+    "Ijro hujjatini imzolagan organ mansabdor shaxsi",
+    "Ijro hujjati foydasiga qabul qilingan shaxs",
+    "Ijroga jalb qilingan pudratchi yoki boshqa shaxs"
+   ],
+   "c": 0,
+   "e": "Hujjat bo‘yicha majburiyatlarini bajarmaganligi yoki lozim darajada bajarmaganligi uchun ijro hujjati o‘ziga nisbatan qabul qilingan adresat majburiyatli shaxs hisoblanadi. Ijro hujjati kimning foydasiga qabul qilingan bo‘lsa, o‘sha shaxs boshqa maqomga ega.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-28",
+   "tur": "yoz",
+   "q": "Ijro ishini yuritishda ijro hujjati qaysi shaxsning foydasiga yoki manfaatlarini ko‘zlab qabul qilingan bo‘lsa, o‘sha shaxs qanday ataladi? (bitta so‘z)",
+   "w": "undiruvchi",
+   "len": 10,
+   "e": "Ijro hujjati qaysi shaxsning foydasiga yoki manfaatlarini ko‘zlab qabul qilingan bo‘lsa, Qonun o‘sha shaxsni undiruvchi deb ataydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-09-29",
+   "tur": "test",
+   "q": "Hokimlik Raximov Jahongirga nisbatan ijro hujjati qabul qildi va uni 10-iyunda Jahongirga tilxat bilan topshirdi. 11-iyunda hokimlik pudratchi orqali ijroni boshladi. Qonunda bu holat uchun boshqacha qoida yo‘q. Ijroga qanday baho beriladi?",
+   "o": [
+    "Qonuniy: ijro hujjati qabul qilingan kundan kuchga kiradi",
+    "Qonunga zid: qonundagi kutish muddati o‘tmagan",
+    "Qonuniy: ixtiyoriy ijro muddati allaqachon o‘tib bo‘lgan",
+    "Qonunga zid: ijroga yuqori organ ruxsat berishi kerak edi"
+   ],
+   "c": 1,
+   "e": "Qonunda boshqacha qoida bo‘lmasa, ijro hujjati majburiyatli shaxs uning qabul qilinganligidan tegishli tarzda xabardor qilingan paytdan e’tiboran qonunda belgilangan eng kam muddat o‘tgachgina ijro etiladi. Ertasi kuni boshlangan ijro bu talabga zid.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 77-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-30",
+   "tur": "tf",
+   "q": "Majburiyatli shaxsni tegishli tarzda xabardor qilish imkoni bo‘lmasa, ijro hujjati ijro etilmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Xabardor qilish imkonsiz bo‘lsa, ijro hujjati bu imkonsizlik fakti rasmiylashtirilgan paytdan hisoblanadigan muddat o‘tgach kuchga kiradi va ijro etiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 77-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-09-31",
+   "tur": "test",
+   "q": "Inspeksiya «Nur Qurilish» MChJga ko‘rsatma bajarilmagani uchun ijro hujjati bilan har bir kechiktirilgan kun uchun 200 000 so‘m to‘lashni tayinladi. Bu qaysi chora?",
+   "o": [
+    "Bevosita majburlov",
+    "Ma’muriy jarima jazosi",
+    "Pulga oid majburlov",
+    "Qarzdor hisobiga bajarish"
+   ],
+   "c": 2,
+   "e": "Pulga oid majburlov muayyan summani tayinlash yoki o‘tkazib yuborilgan har bir kun uchun to‘lov shaklida ifodalanadi va hujjat ijrosini ta’minlashga qaratilgan. Ma’muriy jarima esa huquqbuzarlik uchun qo‘llanadigan jazo.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 78-modda 1-qism; MJtK 23-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-32",
+   "tur": "yoz",
+   "q": "Pulga oid majburlovning o‘tkazib yuborilgan har bir kun uchun to‘lanadigan shakli qanday ataladi? (bitta so‘z)",
+   "w": "penya",
+   "len": 5,
+   "e": "Pulga oid majburlov muayyan summani tayinlash yoki o‘tkazib yuborilgan har bir kun uchun penya to‘lash shaklida ifodalanishi mumkin.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 78-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-09-33",
+   "tur": "tf",
+   "q": "Pulga oid majburlovning eng ko‘p miqdorini ma’muriy organ har bir ish bo‘yicha o‘z ixtiyoriga ko‘ra belgilaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Pulga oid majburlovning eng ko‘p miqdorlari qonunchilikda belgilanadi. Organ aniq summani shu chegaralar doirasida tayinlaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 78-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-09-34",
+   "tur": "test",
+   "q": "Hokimlik Saidahmedov Oybekka uy oldidagi noqonuniy to‘siqni olib tashlashni buyurdi. Oybek bajarmagach, ijro hujjati asosida hokimlik pudratchi tashkilotni jalb qilib, to‘siqni olib tashlatdi. Pudratchi xizmati kim hisobidan qoplanadi?",
+   "o": [
+    "Oybek va hokimlik teng ulushda",
+    "Hokimlik budjeti hisobidan",
+    "Pudratchi tashkilot hisobidan",
+    "Oybekning o‘zi hisobidan"
+   ],
+   "c": 3,
+   "e": "Organ jalb qilgan shaxs bajargan harakat majburiyatli shaxs hisobidan amalga oshiriladi. Qonunda boshqacha qoida bo‘lmasa, majburiy ijro xarajatlari ham shu shaxs zimmasida.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 79-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 83-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-35",
+   "tur": "test",
+   "q": "Hokimlik Sultonova Dilbarga qurilish ishlari bo‘yicha faqat uning o‘zi tuzib imzolashi mumkin bo‘lgan hisobotni taqdim etishni buyurdi. Dilbar muddatni o‘tkazib yubordi. Hokimlikning qaysi harakati bu holatga mos kelmaydi?",
+   "o": [
+    "Hisobotni boshqa shaxsga uning hisobidan tuzdirish",
+    "Muayyan summani undirish tarzidagi majburlov",
+    "Har kechiktirilgan kun uchun to‘lov tayinlash",
+    "Ogohlantirib, ixtiyoriy ijro uchun qo‘shimcha muddat berish"
+   ],
+   "c": 0,
+   "e": "Organ boshqa shaxsni harakatni majburiyatli shaxs hisobidan bajarishga jalb qila oladi, biroq bu harakat boshqa shaxs tomonidan bajarilishi mumkin bo‘lsagina. Shaxsning o‘zi bajarishi lozim bo‘lgan harakat uchun pulga oid majburlov mos keladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 79-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 78-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 81-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-36",
+   "tur": "test",
+   "q": "Hokimlik obodonlashtirish bo‘limi Xasanov Murodning noqonuniy savdo rastasini ijro hujjati asosida o‘z texnikasi bilan olib tashladi, pudratchi jalb qilmadi. Murod «rastani faqat jalb qilingan boshqa shaxs olib tashlashi mumkin edi» deb nizolamoqda. Qonunda maxsus qoida yo‘q. To‘g‘ri baho qaysi?",
+   "o": [
+    "Murod haq: organ boshqa shaxsni jalb qilishi shart edi",
+    "Murod haqsiz: imkon bo‘lsa, ijro organi buni o‘zi qiladi",
+    "Murod haq: organ o‘zi qilsa, ijro ishi tugatiladi",
+    "Murod haqsiz: organ istalgan chorani o‘zi tanlay oladi"
+   ],
+   "c": 1,
+   "e": "Organ hujjatdagi harakatni bajarish uchun boshqa shaxsni jalb qilishi mumkin. Qonunda boshqacha qoida bo‘lmasa, ijroni ta’minlovchi organ, imkon bo‘lsa, bu harakatni majburiyatli shaxs hisobidan o‘zi amalga oshirishga ham haqli.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 79-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-37",
+   "tur": "test",
+   "q": "Sanitariya inspeksiyasi «Shirin Taom» MChJga oshxonani yopish haqida hujjat qabul qildi, jamiyat uni bajarmayapti. Vaziyat qonunga ko‘ra bevosita majburlov qo‘llashni taqozo qiladi, ammo inspeksiyada bunday vakolat yo‘q. Inspeksiya qanday yo‘l tutishi kerak?",
+   "o": [
+    "Hujjatni bekor qilib, ijro ishini tugatishi",
+    "Bevosita majburlovni o‘z xodimlari kuchi bilan qo‘llashi",
+    "Ko‘maklashish uchun vakolatli davlat organiga murojaat qilishi",
+    "Rahbarni ma’muriy yo‘l bilan ushlab turishi"
+   ],
+   "c": 2,
+   "e": "Bevosita majburlov vakolati bo‘lmagan organ ijro hujjatini ijro etishda ko‘maklashish so‘rab vakolatli davlat organiga murojaat qilishga haqli. O‘z kuchi bilan bunday chorani qo‘llay olmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 80-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-38",
+   "tur": "test",
+   "q": "Qonunga ko‘ra ijroni ta’minlovchi organ majburiyatli shaxsga nisbatan bevosita majburlovni qaysi holda qo‘llashga haqli?",
+   "o": [
+    "Majburiyatli shaxs xarajatlarni to‘lamaganda",
+    "Ixtiyoriy ijro muddati o‘tgan har qanday holda",
+    "Ijroni talab qilgan shaxs shu chorani so‘raganda",
+    "Yengilroq choralar ijroni ta’minlay olmaganda"
+   ],
+   "c": 3,
+   "e": "Bevosita majburlov yengilroq choralar ijroni ta’minlay olmagan yoki obyektiv holatlarga ko‘ra ularni qo‘llash mumkin bo‘lmagan hollarda, organda tegishli vakolat mavjud bo‘lsa, qo‘llanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 80-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-39",
+   "tur": "sl",
+   "q": "Majburiy ijro to‘g‘risidagi ogohlantirishda belgilangan qo‘shimcha muddatda majburiyat bajarilmasa, organ majburiy ijro chorasini necha ish kuni ichida qo‘llaydi?",
+   "v": 1,
+   "mn": 0,
+   "mx": 10,
+   "tol": 0,
+   "e": "Qo‘shimcha muddatda ham majburiyat bajarilmasa, organ majburiy ijro chorasini 1 ish kuni ichida qo‘llaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 81-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-09-40",
+   "tur": "test",
+   "q": "Hokimlik Abdug‘aniyeva Feruzaga subsidiya ajratish haqida ma’muriy hujjat qabul qildi, unda to‘lov muddati ko‘rsatilmagan. Oradan 25 kun o‘tdi, mablag‘ o‘tkazilmadi. Feruza qanday huquqqa ega?",
+   "o": [
+    "Hujjat ustidan shikoyat qilish tartibida shikoyat berishga",
+    "Hokimlikka nisbatan ijro hujjati qabul qilishni so‘rashga",
+    "Hokimlikdan kunlik to‘lov undirishni talab qilishga",
+    "Hujjatni qayta qabul qilishni so‘rab yangi ariza berishga"
+   ],
+   "c": 0,
+   "e": "Organ o‘zi qabul qilgan hujjat bo‘yicha majburiyatini hujjatda belgilangan yoki, muddat ko‘rsatilmagan bo‘lsa, qonundagi muddatda bajarmasa, manfaatdor shaxs bunday bajarmaganlik ustidan ma’muriy hujjat ustidan shikoyat qilish uchun belgilangan tartibda shikoyat qilishga haqli.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 82-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-41",
+   "tur": "sl",
+   "q": "Hujjatda ijro muddati belgilanmagan bo‘lsa, ma’muriy organ o‘zi qabul qilgan hujjat bo‘yicha majburiyatini necha kun ichida bajarishi kerak?",
+   "v": 10,
+   "mn": 1,
+   "mx": 60,
+   "tol": 0,
+   "e": "Hujjatda ijro muddati bo‘lmasa, organ o‘z majburiyatini qonunda belgilangan 10 kunlik muddatda tegishli tarzda bajarishi lozim.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 82-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-09-42",
+   "tur": "test",
+   "q": "Hujjatda ijro muddati ko‘rsatilmagan bo‘lsa, ma’muriy organ o‘zi qabul qilgan hujjat bo‘yicha majburiyatini bajarishi uchun qonundagi muddat qaysi kundan e’tiboran hisoblanadi?",
+   "o": [
+    "Adresat xabardor qilingan kundan",
+    "Hujjat qabul qilingan kundan",
+    "Adresat ariza bergan kundan",
+    "Hujjat kuchga kirgan kundan"
+   ],
+   "c": 1,
+   "e": "Qonun organning o‘z majburiyatini bajarish muddatini adresatni xabardor qilish bilan emas, hujjat qabul qilingan kun bilan bog‘laydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 82-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-43",
+   "tur": "test",
+   "q": "Hokimlik 13-mayda ijro hujjati asosida Turg‘unov Alisherdan pulga oid majburlov summasini undirdi. 14-mayda Alisher ko‘rsatma ustidan hokimlik orqali ma’muriy shikoyat berdi, shikoyat shu kuni ro‘yxatga olindi. Qonunda maxsus qoida yo‘q. Alisherning 13-mayda undirilgan summani qaytarish talabi qanday baholanadi?",
+   "o": [
+    "Asosli: shikoyat hujjat ijrosini orqaga qarab bekor qiladi",
+    "Asossiz: ma’muriy shikoyat ijroni umuman to‘xtatmaydi",
+    "Asossiz: to‘xtatish shikoyat ro‘yxatga olingan paytdan boshlanadi",
+    "Asosli: shikoyat muddati o‘tmaguncha ijro qilinmaydi"
+   ],
+   "c": 2,
+   "e": "Qonunda boshqacha qoida bo‘lmasa, shikoyat hujjatning amal qilishi va ijrosini u ma’muriy organda ro‘yxatdan o‘tkazilgan paytdan e’tiboran to‘xtatib turadi. Shikoyat berilgunga qadar qonuniy amalga oshirilgan ijroga bu ta’sir tatbiq etilmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 70-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-44",
+   "tur": "test",
+   "q": "Tuman soliq inspeksiyasi Po‘latov Asqardan soliq qarzini undirmoqda. Asqar Ma’muriy tartib-taomillar to‘g‘risidagi qonundagi ixtiyoriy ijro muddati va majburiy ijro qoidalariga tayanib, undirishni nizolamoqda. Uning dalili qanday baholanadi?",
+   "o": [
+    "Asossiz: ijro qoidalari jismoniy shaxslarga tatbiq etilmaydi",
+    "Asosli: Qonun barcha ma’muriy organlarga tatbiq etiladi",
+    "Asosli: soliq organi ham ma’muriy hujjat qabul qiladi",
+    "Asossiz: soliq undirishga bu Qonun tatbiq etilmaydi"
+   ],
+   "c": 3,
+   "e": "Qonun soliqlar va boshqa majburiy to‘lovlarni undirish sohasidagi munosabatlarga tatbiq etilmaydi, shuning uchun uning ijro ishi qoidalariga tayanish mumkin emas. Bunday undirish maxsus qonunchilik bilan tartibga solinadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 3-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-45",
+   "tur": "tf",
+   "q": "Ma’muriy hujjatni majburiy ijro etish qonunchilikda belgilangan tartibda amalga oshiriladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Majburiy ijro tartibi qonunchilik bilan belgilanadi, shu sababli organ uni har bir ish bo‘yicha o‘z xohishiga ko‘ra belgilay olmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 74-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-09-46",
+   "tur": "test",
+   "q": "Ma’muriy tartib-taomillar prinsiplari ma’muriy hujjatni ijro etish bosqichiga ham tatbiq etiladimi?",
+   "o": [
+    "Ha: ijro etish ham ma’muriy ish yuritish jarayoniga kiradi",
+    "Yo‘q: prinsiplar hujjatni qabul qilish bosqichiga taalluqli",
+    "Yo‘q: ijro bosqichiga MJtK prinsiplari tatbiq etiladi",
+    "Ha, ammo ma’muriy shikoyat berilgan hollardagina"
+   ],
+   "c": 0,
+   "e": "Qonun ma’muriy ish yuritishni ishni ko‘rib chiqish, hujjat qabul qilish, uni shikoyat bo‘yicha qayta ko‘rish va ma’muriy hujjatni ijro etish jarayoni sifatida ta’riflaydi. Majburiy ijro chorasini tayinlashda ham organ prinsiplarga amal qilishi shart.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-47",
+   "tur": "test",
+   "q": "Qonunchilikda boshqacha qoida bo‘lmasa, ma’muriy hujjatlarni ijro etish bo‘yicha organlar faoliyatining o‘ziga xos xususiyatlarini hisobga oluvchi ma’muriy reglamentlarni kim tasdiqlaydi?",
+   "o": [
+    "Adliya vazirligi",
+    "Vazirlar Mahkamasi",
+    "Oliy Majlis Senati",
+    "Tegishli vazirlik"
+   ],
+   "c": 1,
+   "e": "Ma’muriy ishlarni hal qilish, hujjatlarni qabul qilish va ijro etish hamda shikoyatlarni ko‘rib chiqish bo‘yicha ma’muriy reglamentlar, qonunchilikda boshqacha qoida bo‘lmasa, hukumat tomonidan tasdiqlanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 84-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-09-48",
+   "tur": "tr",
+   "q": "Ma’muriy hujjat ixtiyoriy bajarilmagan holda majburiy ijro bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Adresat ma’muriy hujjatdan tegishli tarzda xabardor qilinadi",
+    "Ixtiyoriy ijro muddati natijasiz o‘tadi",
+    "Organ ijro hujjatini qabul qiladi",
+    "Majburiyatli shaxs ijro hujjatidan xabardor qilinadi",
+    "Majburiy ijro chorasi amalda qo‘llanadi"
+   ],
+   "e": "Hujjat adresat xabardor qilingach kuchga kiradi va ixtiyoriy ijro muddati boshlanadi. Bu muddat natijasiz o‘tgach ijro hujjati qabul qilinadi, majburiyatli shaxs undan xabardor qilingach esa chora qo‘llanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 55-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 72-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 2-qism, 3-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 77-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-09-49",
+   "tur": "tr",
+   "q": "Organ ogohlantirishdan foydalangan holda majburiy chora qo‘llash bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Ixtiyoriy ijro muddati o‘tadi, majburiyat bajarilmaydi",
+    "Organ majburiy chora haqida ogohlantirish yuboradi",
+    "Ogohlantirishda belgilangan qo‘shimcha muddat o‘tadi",
+    "Organ majburiy ijro chorasini qo‘llaydi"
+   ],
+   "e": "Ogohlantirish bilan birga ixtiyoriy ijro uchun qo‘shimcha muddat belgilanadi. Majburiyat shu muddatda ham bajarilmasa, organ majburiy chorani qo‘llaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 81-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-09-50",
+   "tur": "tr",
+   "q": "Majburiy ijro choralarini Qonunda sanab o‘tilgan tartibda joylashtiring.",
+   "o": [
+    "Pulga oid majburlov",
+    "Hujjatdagi harakatlarni majburiyatli shaxs hisobidan amalga oshirish",
+    "Bevosita majburlov"
+   ],
+   "e": "Qonun majburiy ijro choralarini shu tartibda sanaydi va ularning har biriga alohida modda bag‘ishlaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 78-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 79-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 80-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "mah1-09-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Toshkent shahar Chilonzor tumani hokimligi 2-martda Ro‘ziyev Akbarga uyi yonidagi piyodalar yo‘lagiga qurgan ayvonni 7-martgacha olib tashlash to‘g‘risida qaror qabul qildi. Qaror Akbarga 4-martda tilxat olib topshirildi. Akbar ayvonni buzish uchun usta qidirayotgan edi. 8-martda hokimlik ijro hujjati qabul qilib, ayvonni o‘z texnikasi bilan buzishni va xarajatni Akbardan undirishni belgiladi. Ijro hujjati Akbarga shu kuni tilxat bilan topshirildi. Hokimlik «qaror qabul qilingan kundan 5 kun berilgan» deb hisoblaydi. Qonunchilikda bunday qarorlarni ijro etish uchun maxsus muddat belgilanmagan.",
+   "savollar": [
+    "Hokimlik belgilagan ixtiyoriy ijro muddati qonunga mosmi?",
+    "Hokimlik 8-martda ijro hujjati qabul qilishga haqli edimi?"
+   ],
+   "irac": {
+    "muammo": "Ixtiyoriy ijro muddati hujjat qabul qilingan kundan hisoblanganda 5 kun bo‘lib, adresat xabardor qilingan kundan hisoblanganda undan qisqa bo‘lsa, bu muddat va muddat tugashi bilan qabul qilingan ijro hujjati qonunga muvofiqmi?",
+    "norma": "Ma’muriy tartib-taomillar to‘g‘risidagi qonunning 72-moddasiga ko‘ra, organ belgilaydigan ixtiyoriy ijro muddati, qonunchilikda boshqacha qoida bo‘lmasa, adresat hujjat to‘g‘risida tegishli tarzda xabardor qilingan kundan e’tiboran 5 kalendar kundan kam bo‘lmasligi kerak. 75-moddaning 2-qismiga ko‘ra, majburiy ijro chorasi ijro hujjati bilan rasmiylashtiriladi, 76-moddaning 2-qismiga ko‘ra esa ijro hujjati ixtiyoriy ijro muddati o‘tgach 3 ish kuni ichida qabul qilinadi.",
+    "tahlil": "Hokimlik muddatni qaror qabul qilingan 2-martdan hisoblagan, biroq Qonun uni adresat tegishli tarzda xabardor qilingan kundan hisoblashni talab qiladi. Akbar 4-martda tilxat olib xabardor qilingan, demak 7-martgacha bo‘lgan muddat 5 kalendar kunga yetmaydi, maxsus qoida esa yo‘q. Ijro hujjati 8-martda, ya’ni qonuniy eng kam ixtiyoriy ijro muddati tugamasdan qabul qilingan. Ixtiyoriy ijro muddati o‘tmaguncha ijro hujjatini qabul qilish uchun asos vujudga kelmaydi, shuning uchun unda belgilangan chora (ayvonni Akbar hisobidan buzish) ham qonuniy rasmiylashtirilmagan.",
+    "xulosa": "1) Belgilangan muddat qonunga zid: u Akbar xabardor qilingan 4-martdan e’tiboran kamida 5 kalendar kun bo‘lishi kerak edi. 2) Hokimlik 8-martda ijro hujjati qabul qilishga haqli emas edi; ijro hujjati qonuniy ixtiyoriy ijro muddati o‘tgandan keyin, 3 ish kuni ichida qabul qilinishi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Huquqiy masala savol shaklida to‘g‘ri aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qo‘llanadigan norma va uning belgilari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Fabuladagi har bir fakt norma belgilari bilan birma-bir solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Barcha savollarga asoslangan aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 72-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 2-qism"
+  },
+  {
+   "id": "mah1-09-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Samarqand shahar hokimligi «Registon Savdo» MChJga do‘kon oldidagi yo‘lakka o‘rnatilgan metall to‘siqni 10 kun ichida olib tashlash to‘g‘risida qaror qabul qildi; qaror jamiyatga tilxat bilan topshirildi. Muddat o‘tdi, to‘siq olib tashlanmadi. Muddat tugaganining ertasiga hokimlik yozma ijro hujjati qabul qilib, to‘siqni pudratchi tashkilot orqali jamiyat hisobidan olib tashlashni belgiladi. Ijro hujjati shu kuni buyurtma xat bilan yuborildi va jamiyat uni 15-aprelda oldi. Hokimlik ogohlantirish yubormagan va qo‘shimcha muddat bermagan. 22-aprelda pudratchi to‘siqni olib tashladi, hokimlik esa uning xizmati uchun to‘langan 8 mln so‘mni jamiyatdan talab qilmoqda. Jamiyat ogohlantirish yuborilmaganini va xarajatni hokimlik qoplashi kerakligini aytmoqda.",
+   "savollar": [
+    "Hokimlik tanlagan majburiy ijro chorasi va uni rasmiylashtirish tartibi qonunga mosmi?",
+    "Ogohlantirish yuborilmagani ijroni qonunga xilof qiladimi?",
+    "Pudratchi xizmati uchun xarajatni kim qoplaydi?"
+   ],
+   "irac": {
+    "muammo": "To‘siqni olib tashlash majburiyatini bajarmagan jamiyatga nisbatan harakatni pudratchi orqali jamiyat hisobidan bajarish qonuniy chora bo‘ladimi, ogohlantirish yuborilmagani ijroga ta’sir qiladimi va ijro xarajati kim zimmasida?",
+    "norma": "Qonunning 75-moddasi 1-qismiga ko‘ra, organ qonunda nazarda tutilgan hollarda pulga oid majburlov, hujjatdagi harakatlarni majburiyatli shaxs hisobiga amalga oshirish va bevosita majburlovni qo‘llashga haqli; 2-qismiga ko‘ra, chora ijro hujjati bilan rasmiylashtiriladi. 76-moddaga ko‘ra, ijro hujjati ixtiyoriy ijro muddati o‘tgach 3 ish kuni ichida faqat yozma shaklda qabul qilinadi va 1 ish kuni ichida adresatga yuboriladi. 77-moddaga ko‘ra, ijro hujjati majburiyatli shaxs xabardor qilinganidan kamida 5 kun o‘tgach ijro etiladi. 79-moddaga ko‘ra, adresat bajarmagan, lekin boshqa shaxs bajara oladigan harakat uchun organ boshqa shaxsni majburiyatli shaxs hisobidan jalb etishi mumkin. 81-moddaga ko‘ra, organ ogohlantirish yuborishi va qo‘shimcha muddat belgilashi mumkin. 83-moddaga ko‘ra, qonunda boshqacha qoida bo‘lmasa, majburiy ijro xarajatlari majburiyatli shaxs hisobidan qoplanadi.",
+    "tahlil": "10 kunlik ixtiyoriy ijro muddati qonundagi eng kam muddatdan kam emas. To‘siqni olib tashlash jamiyatning o‘zi bajarishi shart bo‘lmagan, boshqa shaxs ham bajara oladigan harakat, shuning uchun pudratchini jalb qilish to‘g‘ri tanlangan chora. Ixtiyoriy ijro muddati o‘tgach, ertasi kuni yozma ijro hujjati qabul qilingan va shu kuni buyurtma xat bilan yuborilgan: 3 ish kunlik va 1 ish kunlik muddatlar buzilmagan. Jamiyat 15-aprelda xabardor qilingan, ijro 22-aprelda, ya’ni 5 kundan ko‘proq vaqt o‘tgach boshlangan. Ogohlantirish yuborish organning huquqi bo‘lib, majburiyati emas, shuning uchun u yuborilmagani ijroni noqonuniy qilmaydi. Xarajat bo‘yicha maxsus qoida yo‘q, demak umumiy qoida amal qiladi.",
+    "xulosa": "1) Chora (harakatni jamiyat hisobidan pudratchi orqali bajarish) va uni rasmiylashtirish tartibi qonunga mos. 2) Ogohlantirish yuborish shart emas, uning yo‘qligi ijroni qonunga xilof qilmaydi. 3) 8 mln so‘m xarajat majburiyatli shaxs — «Registon Savdo» MChJ hisobidan qoplanadi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Huquqiy masala savol shaklida to‘g‘ri aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qo‘llanadigan norma va uning belgilari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Fabuladagi har bir fakt norma belgilari bilan birma-bir solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Barcha savollarga asoslangan aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 1-qism, 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 2-qism, 3-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 77-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 79-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 81-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 83-modda"
+  },
+  {
+   "id": "mah1-09-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Ekologiya inspeksiyasi 1-mayda «Yashil Vodiy» MChJga daryo bo‘yiga to‘kilgan qurilish chiqindilarini 15 kalendar kun ichida olib chiqib ketish to‘g‘risida qaror qabul qildi; qaror shu kuni tilxat bilan topshirildi. Muddat o‘tgach, jamiyat chiqindini olib ketmadi. Inspeksiya muddat tugaganidan keyin 2 ish kuni ichida ijro hujjati qabul qilib, har bir kechiktirilgan kun uchun pul to‘lashni tayinladi; ijro hujjati 20-mayda tilxat bilan topshirildi. 24-mayda jamiyat qaror ustidan yuqori turuvchi organga inspeksiya orqali ma’muriy shikoyat berdi va shikoyat shu kuni ro‘yxatga olindi. 28-mayda inspeksiya pul undirishni boshladi, shuningdek ijro hujjatini o‘zgartirib, jamiyatga nisbatan bevosita majburlov qo‘llashga qaror qildi. Inspeksiyada bevosita majburlov vakolati yo‘q. Qonunda bu ishlar uchun maxsus qoida belgilanmagan.",
+   "savollar": [
+    "28-mayda pul undirishni boshlash qonuniymi?",
+    "Inspeksiya bevosita majburlov qo‘llashga haqli edimi?",
+    "Shikoyat rad etilib, jamiyat ijroga rozilik bildirsa, chiqindini olib chiqishga kirishsa va ishni vijdonan davom ettirsa, tayinlangan pulga oid majburlov ijro etiladimi?"
+   ],
+   "dastlabki_xulosa": "28-maydagi pul undirish ham, bevosita majburlovga o‘tish ham qonunga zid: ro‘yxatga olingan shikoyat ijroni to‘xtatib turgan, inspeksiyada esa bevosita majburlov vakolati yo‘q va yengilroq choraning samarasizligi aniqlanmagan. Jamiyat ijroga rozilik bildirib, unga kirishsa va vijdonan davom ettirsa, pulga oid majburlov ijro etilmaydi.",
+   "irac": {
+    "muammo": "Ma’muriy shikoyat ro‘yxatga olingandan keyin majburiy ijro choralarini qo‘llash mumkinmi, bevosita majburlov vakolati bo‘lmagan organ bu chorani tanlashi mumkinmi va ijroga kirishgan adresatga tayinlangan pulga oid majburlov qanday taqdirlanadi?",
+    "norma": "Qonunning 70-moddasiga ko‘ra, qonunda boshqacha qoida bo‘lmasa, hujjat ustidan shikoyat qilinganligi shikoyat ma’muriy organda ro‘yxatdan o‘tkazilgan paytdan e’tiboran hujjatning amal qilishini va ijro etilishini to‘xtatib turadi. 64-moddaning 1-qismiga ko‘ra, shikoyat xabardor qilingan paytdan 30 kun ichida beriladi. 75-moddaning 3–4-qismlariga ko‘ra, organ chora tayinlashda ma’muriy tartib-taomillar prinsiplariga amal qiladi va tayinlangan chora samarasiz bo‘lsa, og‘irroq chorani qo‘llashga haqli. 80-moddaga ko‘ra, bevosita majburlov yengilroq choralar ijroni ta’minlay olmasa yoki ularni qo‘llash imkonsiz bo‘lsa, faqat tegishli vakolat mavjud bo‘lganda qo‘llanadi; vakolat bo‘lmasa, organ ko‘maklashish uchun vakolatli davlat organiga murojaat qiladi. 74-moddaning 3-qismiga ko‘ra, majburiy chora tahdidi ostida ixtiyoriy ijroga rozilik bildirib, bajarishga kirishgan adresat hujjatni vijdonan va tegishli tarzda bajarayotganda tayinlangan chora ijro etilmaydi; 4-qismga ko‘ra, to‘liq bajarish chorani darhol bekor qiladi.",
+    "tahlil": "Jamiyat 1-mayda xabardor qilingan, shikoyatni 24-mayda, ya’ni 30 kunlik muddat ichida bergan va shikoyat shu kuni ro‘yxatga olingan. Qonunda boshqacha qoida yo‘q, shuning uchun 24-maydan boshlab qarorning amal qilishi va ijrosi to‘xtatilgan; 28-mayda boshlangan pul undirish to‘xtatilgan hujjatni ijro etishga urinish hisoblanadi. Bevosita majburlovga o‘tish ham 2 sababga ko‘ra qonunga zid: inspeksiyada bunday vakolat yo‘q, u faqat vakolatli davlat organiga ko‘mak so‘rab murojaat qila olardi; pulga oid majburlov esa endigina tayinlangan va uning samarasizligi aniqlanmagan, ya’ni og‘irroq choraga o‘tish uchun asos yo‘q. Shikoyat rad etilgan taqdirda ham, agar jamiyat majburiy chora tahdidi ostida ijroga rozilik bildirib, chiqindini olib chiqishga kirishsa va ishni vijdonan hamda tegishli tarzda davom ettirsa, tayinlangan pulga oid majburlov ijro etilmaydi, ish to‘liq bajarilgach esa chora darhol bekor bo‘ladi.",
+    "xulosa": "1) 28-maydagi pul undirish qonunga zid: ijro shikoyat ro‘yxatga olingan 24-maydan to‘xtatilgan. 2) Bevosita majburlov qo‘llash qonunga zid: inspeksiyada vakolat yo‘q, yengilroq chora samarasizligi aniqlanmagan, ijro esa to‘xtatilgan; vakolat bo‘lmaganda inspeksiya vakolatli davlat organiga ko‘mak so‘rab murojaat qilishi mumkin. 3) Shikoyat rad etilgan taqdirda jamiyat ijroga rozilik bildirib, unga kirishsa va uni vijdonan va tegishli tarzda davom ettirsa, pulga oid majburlov ijro etilmaydi; to‘liq bajarilgach u darhol bekor bo‘ladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Yakuniy javob boshida qisqa va aniq bayon qilingan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Barcha huquqiy masalalar savol shaklida aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Raqobatlashuvchi normalar va ularning belgilari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Har bir bosqich faktlari normalar bilan solishtirilib, chegaralar asoslangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Dastlabki xulosa tasdiqlangan, har bir savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 70-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 64-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 74-modda 3-qism, 4-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 3-qism, 4-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 80-modda"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Ijro ishini yuritish",
+   "tarif": "Ma’muriy ish yuritishning ma’muriy hujjatni ixtiyoriy va majburiy ijro etishni qamrab oluvchi bosqichi; Qonunning 6-bobi bilan tartibga solinadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Ijroni ta’minlovchi organ",
+   "tarif": "Qonun hujjatlarida boshqacha qoida bo‘lmasa, ma’muriy hujjatni qabul qilgan va uning ijrosini ta’minlaydigan ma’muriy organ.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 71-modda"
+  },
+  {
+   "atama": "Ixtiyoriy ijro muddati",
+   "tarif": "Organ belgilaydigan, qonunchilikda boshqacha qoida bo‘lmasa, adresat tegishli tarzda xabardor qilingan kundan e’tiboran 5 kalendar kundan kam bo‘lmagan muddat.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 72-modda"
+  },
+  {
+   "atama": "Ixtiyoriy ijro usuli",
+   "tarif": "Adresat hujjatdagi ijro tartibi doirasida tanlaydigan, talablarning tegishli tarzda va o‘z vaqtida bajarilishini ta’minlovchi qonuniy usul va vositalar.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 73-modda"
+  },
+  {
+   "atama": "Majburiy ijroga yo‘l qo‘yilmasligi",
+   "tarif": "Majburiyatini ixtiyoriy, tegishli tarzda va tegishli muddatda bajarayotgan shaxsga hech bir majburiy ijro chorasi qo‘llanmasligi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 74-modda 2-qism"
+  },
+  {
+   "atama": "Majburiy ijro choralari",
+   "tarif": "Qonunda nazarda tutilgan hollarda qo‘llanadigan pulga oid majburlov, harakatni majburiyatli shaxs hisobiga amalga oshirish va bevosita majburlov.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 1-qism"
+  },
+  {
+   "atama": "Ijro hujjati",
+   "tarif": "Ma’muriy hujjat tegishli tarzda va muddatda ijro etilmaganda uning majburiy ijrosini ta’minlovchi, faqat yozma shakldagi protsessual hujjat.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 1-qism, 3-qism"
+  },
+  {
+   "atama": "Majburiyatli shaxs",
+   "tarif": "Hujjat bo‘yicha majburiyatini bajarmaganligi yoki tegishli tarzda bajarmaganligi uchun ijro hujjati o‘ziga nisbatan qabul qilingan adresat.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 4-qism"
+  },
+  {
+   "atama": "Undiruvchi",
+   "tarif": "Ijro hujjati qaysi shaxsning foydasiga yoki manfaatlarini ko‘zlab qabul qilingan bo‘lsa, o‘sha shaxs.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 4-qism"
+  },
+  {
+   "atama": "Ijro hujjatini ijro etish",
+   "tarif": "Qonunda boshqacha qoida bo‘lmasa, majburiyatli shaxs ijro hujjatidan tegishli tarzda xabardor qilinganidan kamida 5 kun o‘tgach amalga oshiriladigan ijro.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 77-modda"
+  },
+  {
+   "atama": "Pulga oid majburlov",
+   "tarif": "Undirilishi lozim bo‘lgan muayyan summani tayinlash yoki o‘tkazib yuborilgan har bir kun uchun penya to‘lash shaklidagi majburiy ijro chorasi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 78-modda 1-qism"
+  },
+  {
+   "atama": "Qarzdor hisobiga harakatni amalga oshirish",
+   "tarif": "Adresat bajarmagan, lekin boshqa shaxs bajara oladigan harakatni organ yoki u jalb qilgan shaxs majburiyatli shaxs hisobidan bajarishi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 79-modda"
+  },
+  {
+   "atama": "Bevosita majburlov",
+   "tarif": "Yengilroq choralar ijroni ta’minlay olmasa yoki ularni qo‘llash imkonsiz bo‘lsa, vakolatli organ majburiyatli shaxsni bajarishga bevosita majburlashi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 80-modda"
+  },
+  {
+   "atama": "Majburiy ijro to‘g‘risida ogohlantirish",
+   "tarif": "Organ yuborishi mumkin bo‘lgan, ixtiyoriy ijro uchun qo‘shimcha muddat belgilanadigan xabar; muddatda bajarilmasa, chora 1 ish kuni ichida qo‘llanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 81-modda"
+  },
+  {
+   "atama": "Organning majburiyatni bajarmasligi",
+   "tarif": "Organning o‘z hujjati bo‘yicha majburiyatini hujjatdagi muddatda, muddat bo‘lmasa qabul qilingan kundan 10 kun ichida bajarmasligi; ustidan shikoyat qilinadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 82-modda"
+  },
+  {
+   "atama": "Ijro ishi xarajatlari",
+   "tarif": "Qonunda boshqacha qoida bo‘lmasa, majburiy ijro bo‘yicha qilingan va majburiyatli shaxs hisobidan qoplanadigan xarajatlar.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 83-modda"
+  },
+  {
+   "atama": "Shikoyatning to‘xtatuvchi ta’siri",
+   "tarif": "Qonunda boshqacha qoida bo‘lmasa, shikoyat organda ro‘yxatdan o‘tkazilgan paytdan hujjatning amal qilishi va ijrosi to‘xtatib turilishi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 70-modda"
+  },
+  {
+   "atama": "Ma’muriy reglament",
+   "tarif": "Hujjatlarni qabul qilish va ijro etish, shikoyatlarni ko‘rib chiqish bo‘yicha organ faoliyati xususiyatlarini hisobga oluvchi, Vazirlar Mahkamasi tasdiqlaydigan hujjat.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 84-modda"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "mah1-09-S1",
+   "vaziyat": "Hokimlik Rasulova Ziyodaga nisbatan kafe oldidagi noqonuniy soyabonni pudratchi orqali uning hisobidan olib tashlash haqida ijro hujjati qabul qildi. Ijro boshlanishidan 1 kun oldin Ziyoda soyabonni o‘zi to‘liq olib tashladi. Shunga qaramay, hokimlik pudratchini yubordi va uning chaqiruv xizmati uchun 1,5 mln so‘mni Ziyodadan talab qilmoqda. Ziyoda sudga murojaat qildi.",
+   "variantlar": [
+    "Talab asosli: ijro xarajatlari majburiyatli shaxs zimmasida",
+    "Talab asossiz: to‘liq bajarish chorani darhol bekor qilgan",
+    "Talab asosli: ijro hujjati qabul qilingach, chora bekor bo‘lmaydi"
+   ],
+   "c": 1,
+   "izoh": "Adresatning majburiyatlarini to‘liq bajarishi majburiy ijro chorasi qo‘llanilishini darhol bekor qiladi, shuning uchun undan keyin pudratchini yuborishga asos qolmagan. Majburiyatli shaxs hisobidan faqat majburiy ijro bo‘yicha qilingan xarajatlar qoplanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 74-modda 4-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 83-modda"
+  },
+  {
+   "id": "mah1-09-S2",
+   "vaziyat": "Hokimlik Aliyev Doniyorning arizasi asosida «Tez Avto» MChJga uning hovlisi devoriga taqab qo‘yilgan ehtiyot qismlar omborini 10 kun ichida ko‘chirishni buyurdi. Muddat o‘tdi, ombor ko‘chirilmadi. Doniyor ijro hujjati qabul qilishni so‘radi, hokimlik esa «ijro hujjati qabul qilish o‘z ixtiyorimizda» deb rad etdi. Doniyor sudga murojaat qildi.",
+   "variantlar": [
+    "Rad etish qonuniy: ijro hujjati faqat organ tashabbusi bilan qabul qilinadi",
+    "Rad etish qonuniy: ijro hujjatini qabul qilish ixtiyoriylik masalasi",
+    "Rad etish qonunga zid: ijro hujjati Doniyorning talabiga ko‘ra qabul qilinadi"
+   ],
+   "c": 2,
+   "izoh": "Qonunda boshqacha qoida bo‘lmasa, ijro hujjati organ tashabbusi bilan yoki hujjat qaysi ishtirokchining talabi bilan qabul qilingan bo‘lsa, o‘sha shaxsning talabiga ko‘ra ixtiyoriy ijro muddati o‘tgach 3 ish kuni ichida qabul qilinadi. Doniyor arizachi sifatida buni talab qilishga haqli.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 2-qism"
+  },
+  {
+   "id": "mah1-09-S3",
+   "vaziyat": "Majburiyatli shaxs Tojimatov Ravshan ma’lum manzilda topilmadi; uni ijro hujjatidan tegishli tarzda xabardor qilish imkonsizligi 1-oktabrda dalolatnoma bilan rasmiylashtirildi. 3-oktabrda organ ijro hujjatini ijro eta boshladi. Ravshan ijroni nizolamoqda.",
+   "variantlar": [
+    "Ijro qonunga zid: imkonsizlik rasmiylashtirilgach 5 kun o‘tmagan",
+    "Ijro qonuniy: xabardor qilish imkonsiz bo‘lsa, ijro darhol boshlanadi",
+    "Ijro qonuniy: topilmagan shaxs uchun kutish muddati qo‘llanmaydi"
+   ],
+   "c": 0,
+   "izoh": "Majburiyatli shaxsni xabardor qilish imkoni bo‘lmasa, ijro hujjati imkonsizlik fakti rasmiylashtirilgan paytdan e’tiboran 5 kun o‘tgach kuchga kiradi va ijro etiladi. 2 kun o‘tgach boshlangan ijro muddatidan oldin amalga oshirilgan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 77-modda"
+  },
+  {
+   "id": "mah1-09-S4",
+   "vaziyat": "Hokimlik Xolbekov Dostonbekka grant ajratish haqidagi hujjatda mablag‘ 20 kun ichida o‘tkazilishini belgiladi. 12-kuni Dostonbek «organ 10 kun ichida bajarishi shart edi» deb ma’muriy shikoyat berdi, shikoyat rad etildi. Dostonbek sudga murojaat qildi.",
+   "variantlar": [
+    "Rad etish asossiz: organ 10 kun ichida bajarishi shart edi",
+    "Rad etish asosli: hujjatdagi 20 kunlik muddat hali tugamagan",
+    "Rad etish asossiz: grant hujjat qabul qilingan kuni o‘tkazilishi kerak"
+   ],
+   "c": 1,
+   "izoh": "10 kunlik muddat hujjatda ijro muddati belgilanmagan hollardagina qo‘llanadi. Hujjatda 20 kun belgilangan, shuning uchun 12-kuni organning majburiyatni bajarmaganligi hali yuzaga kelmagan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 82-modda"
+  },
+  {
+   "id": "mah1-09-S5",
+   "vaziyat": "Ma’muriy organ Nosirov Jamshidga nisbatan 2 oy davomida pulga oid majburlov qo‘lladi, ammo Jamshid noqonuniy savdo rastasini yopish haqidagi hujjatni bajarmadi. Shundan so‘ng organ qonunda unga berilgan vakolat doirasida bevosita majburlov qo‘lladi. Jamshid «bitta ijro ishida chora almashtirilmaydi» deb sudga murojaat qildi.",
+   "variantlar": [
+    "Chora qonunga zid: ijro hujjatidagi chora o‘zgartirilmaydi",
+    "Chora qonunga zid: og‘irroq chorani faqat sud tayinlaydi",
+    "Chora qonuniy: yengilroq chora ijroni ta’minlamagan"
+   ],
+   "c": 2,
+   "izoh": "Tayinlangan chora ijroni ta’minlamasa, organ og‘irroq chorani qo‘llashga haqli; bevosita majburlov yengilroq choralar natija bermagan va organda tegishli vakolat bo‘lgan holda qo‘llanadi. Buning uchun sud qarori yoki yangi ijro ishi talab qilinmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 4-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 80-modda"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "mah1-09-M1",
+   "topshiriq": "Holatni Qonundagi majburiy ijro chorasi yoki boshqa huquqiy institut bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Har kechiktirilgan kun uchun 100 000 so‘mdan to‘lov belgilandi",
+     "Pulga oid majburlov"
+    ],
+    [
+     "Noqonuniy to‘siqni organ jalb qilgan pudratchi olib tashladi, xarajat egasidan undiriladi",
+     "Harakatni qarzdor hisobiga amalga oshirish"
+    ],
+    [
+     "Yengilroq choralar natija bermagach, vakolatli organ adresatga nisbatan jismoniy ta’sir ko‘rsatdi",
+     "Bevosita majburlov"
+    ],
+    [
+     "Organ chora qo‘llanishini aytib, bajarish uchun yana 5 kun berdi",
+     "Ogohlantirish"
+    ],
+    [
+     "Huquqbuzarlik sodir etilgani uchun jarima solindi",
+     "Ma’muriy jazo"
+    ]
+   ],
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 78-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 79-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 80-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 81-modda; MJtK 23-modda 1-qism"
+  },
+  {
+   "id": "mah1-09-M2",
+   "topshiriq": "Ijro ishidagi harakatni Qonundagi muddat bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Ixtiyoriy ijro uchun organ beradigan eng kam muddat",
+     "5 kalendar kun"
+    ],
+    [
+     "Ixtiyoriy muddat o‘tgach ijro hujjatini qabul qilish muddati",
+     "3 ish kuni"
+    ],
+    [
+     "Ijro hujjatini adresatga yuborish muddati",
+     "1 ish kuni"
+    ],
+    [
+     "Hujjatda muddat bo‘lmaganda organning o‘z majburiyatini bajarish muddati",
+     "10 kun"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 72-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 76-modda 2-qism, 3-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 82-modda"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "mah1-09-B1",
+   "matn": "Ma’muriy organ tomonidan ma’muriy hujjatni ixtiyoriy ijro etish uchun belgilangan muddat, agar qonunchilikda boshqacha qoida nazarda tutilmagan bo‘lsa, adresat qabul qilingan ma’muriy hujjat to‘g‘risida tegishli tarzda xabardor qilingan kundan e’tiboran ___ kalendar kundan kam bo‘lmasligi kerak.",
+   "javob": [
+    "5"
+   ],
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 72-modda"
+  },
+  {
+   "id": "mah1-09-B2",
+   "matn": "Majburiy ijro chorasi ma’muriy organning ___ hujjati bilan rasmiylashtirilishi kerak.",
+   "javob": [
+    "ijro"
+   ],
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 75-modda 2-qism"
+  },
+  {
+   "id": "mah1-09-B3",
+   "matn": "Adresatning o‘z majburiyatlarini to‘liq bajarganligi majburiy ijro etish chorasi qo‘llanilishini ___ bekor qiladi.",
+   "javob": [
+    "darhol"
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 74-modda 4-qism"
+  },
+  {
+   "id": "mah1-09-B4",
+   "matn": "Agar qonunda boshqacha qoida nazarda tutilmagan bo‘lsa, ma’muriy hujjatni majburiy ijro etish bo‘yicha qilingan xarajatlarning o‘rni ___ shaxs hisobidan qoplanadi.",
+   "javob": [
+    "majburiyatli"
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 83-modda"
+  },
+  {
+   "id": "mah1-09-B5",
+   "matn": "Majburiyatli shaxsni tegishli tarzda xabardor qilish imkoni bo‘lmagan taqdirda, ijro hujjati tegishli tarzda xabardor qilish imkonsizligi fakti ___ paytdan e’tiboran 5 kun o‘tgach kuchga kiradi va ijro etiladi.",
+   "javob": [
+    "rasmiylashtirilgan"
+   ],
+   "daraja": 3,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 77-modda"
+  }
+ ]
+}

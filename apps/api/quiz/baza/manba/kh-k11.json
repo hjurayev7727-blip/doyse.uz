@@ -1,0 +1,2472 @@
+{
+ "fan": "Konstitutsiyaviy huquq",
+ "fan_kodi": "kh",
+ "mavzu": "Inson, oila, bolalar hamda yoshlar huquq va erkinliklarining kafolatlari. Gender tengligi",
+ "mavzu_id": "k11",
+ "mavzu_id_izoh": "doyse.uz/fanlar/kh saytidagi ro‘yxatga ko‘ra k11 = «Inson, oila, bolalar hamda yoshlar huquq va erkinliklarining kafolatlari. Gender tengligi» (fan dasturidagi M8/A8 mavzusi). Sayt tartibi dastur tartibidan farq qiladi: dasturning 11-mavzusi (Oliy Majlis) saytdagi k01..k13 ro‘yxatida yo‘q. Shu sababli sayt ID si bo‘yicha k11 tanlandi, dastur_mavzu_raqami 8. Diqqat: baza/kh-k08.json ham dasturning 8-mavzusiga yozilgan (saytda k08 = «Shaxsiy huquq va erkinliklar»); bu fayldagi savollar kh-k08.json savollarini takrorlamaydi va asosan maxsus qonunlarga tayanadi. 51–100-savollar avvalgi kh-k08 faylidan (dastur M8, xuddi shu mavzu) qo‘shildi.",
+ "dastur_mavzu_raqami": 8,
+ "manbalar": [
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023-yil 30-aprel referendumida qabul qilingan yangi tahrir, 2026-yil 13-iyuldagi O‘RQ-1158-son Konstitutsiyaviy Qonun bilan kiritilgan o‘zgarishlar hisobga olingan): https://lex.uz/docs/-6445145 — 54–58, 76–80-moddalar",
+  "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun (15.11.2024, O‘RQ-1002), rasmiy lotin matni: https://lex.uz/uz/docs/-7223219",
+  "«O‘zbekiston Respublikasi Oliy Majlisining Bola huquqlari bo‘yicha vakili (Bolalar ombudsmani) to‘g‘risida»gi Qonun (29.02.2024, O‘RQ-917; 2026-yil 14-oktabrdagi O‘RQ-1180-son Qonun bilan kiritilgan o‘zgarishlar hisobga olingan): https://lex.uz/uz/docs/-6823379",
+  "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun (07.01.2008, O‘RQ-139, amaldagi tahrir): https://lex.uz/uz/docs/-1297315",
+  "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun (02.09.2019, O‘RQ-561; 2023-yil O‘RQ-829, 2026-yil O‘RQ-1156 va O‘RQ-1175-son Qonunlar bilan kiritilgan o‘zgarishlar hisobga olingan): https://lex.uz/uz/docs/-4494709",
+  "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun (02.09.2019, O‘RQ-562, amaldagi tahrir): https://lex.uz/uz/docs/-4494849",
+  "«Yoshlarga oid davlat siyosati to‘g‘risida»gi Qonun (14.09.2016, O‘RQ-406, amaldagi tahrir): https://lex.uz/uz/docs/-3026246",
+  "O‘zbekiston Respublikasining Saylov kodeksi (25.06.2019, amaldagi tahrir): https://lex.uz/uz/docs/-4386848 — 70-modda",
+  "O‘zbekiston Respublikasining Oila kodeksi (amaldagi tahrir): https://lex.uz/docs/-104720 — 15-modda; Jinoyat kodeksi: https://lex.uz/docs/111453 — 112-modda",
+  "Konstitutsiyaviy huquq fani o‘quv dasturi (CSU, 2026/2027), M8/A8 «Inson huquq va erkinliklarining kafolatlari. Oila, bolalar va yoshlar. Gender tengligi»",
+  "Darslik: Konstitutsiyaviy huquq bo‘yicha rasmiy darslik matni ochiq manbada topilmadi; savollar Konstitutsiya va yuqoridagi qonunlar matniga asoslangan",
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023-yil 30-aprel referendumida qabul qilingan yangi tahrir, 2026-yil 13-iyuldagi O‘RQ-1158-son Konstitutsiyaviy Qonun bilan kiritilgan o‘zgarishlar hisobga olingan), rasmiy lotin matni: https://lex.uz/docs/-6445145 — 54-58-moddalar (X bob «Inson hamda fuqaroning huquq va erkinliklari kafolatlari»), 76-80-moddalar (XIV bob «Oila, bolalar va yoshlar»), shuningdek 19, 20, 21, 93, 98, 109, 133-moddalar",
+  "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun (02.09.2019, O‘RQ-562), rasmiy lotin matni: https://lex.uz/docs/-4494849 — 3, 5, 8-2, 16, 28-moddalar",
+  "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun (07.01.2008, O‘RQ-139), rasmiy lotin matni: https://lex.uz/docs/-1297315 — 3, 11-1, 22-moddalar"
+ ],
+ "savollar": [
+  {
+   "id": "kh-11-01",
+   "tur": "test",
+   "q": "Namanganlik Qodirova Mohira tuman soliq inspeksiyasining harakati ustidan avval yuqori soliq organiga shikoyat qildi va rad javobini oldi. Uzrli sabablar bo‘lmasa, u Ombudsmanga qaysi muddatda shikoyat berishi mumkin?",
+   "o": [
+    "Oxirgi qaror qabul qilingan paytdan e’tiboran 1 yil ichida",
+    "Huquq buzilgani ma’lum bo‘lgan paytdan e’tiboran 3 oy ichida",
+    "Oxirgi qaror qabul qilingan paytdan e’tiboran 6 oy ichida",
+    "Huquq buzilgani ma’lum bo‘lgan paytdan e’tiboran 3 yil ichida"
+   ],
+   "c": 0,
+   "e": "Murojaat etuvchi himoyaning boshqa vositalaridan foydalanib, qarordan qanoatlanmagan bo‘lsa, muddat oxirgi qaror qabul qilingan paytdan hisoblanadi va 1 yilni tashkil etadi. Uzrli sabab bilan o‘tkazib yuborilgan muddatni Ombudsman tiklashi mumkin.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 20-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-02",
+   "tur": "test",
+   "q": "Toshkentlik Ergashev Ulug‘bek qo‘shnisi Sobirov Nodir hovlisiga o‘tish yo‘lini to‘sib qo‘yganini aytib, Ombudsmanga shikoyat yubordi. Ombudsman bu shikoyat bilan qanday yo‘l tutadi?",
+   "o": [
+    "Ko‘radi va Nodirga yo‘lni ochish haqida bajarilishi majburiy ko‘rsatma beradi",
+    "Ko‘rmaydi: jismoniy shaxslar o‘rtasidagi nizo uning vakolatiga kirmaydi",
+    "Ko‘radi, agar Nodir avval mahalla tomonidan ogohlantirilgan bo‘lsa",
+    "Ko‘rmaydi: shikoyat avval fuqarolar yig‘inida ko‘rilgan bo‘lishi kerak"
+   ],
+   "c": 1,
+   "e": "Ombudsman tashkilotlar va mansabdor shaxslarning harakati ustidan parlament nazoratini amalga oshiradi; jismoniy shaxslarning boshqa jismoniy shaxslar harakatiga doir murojaatlarini u ko‘rib chiqmaydi. Bunday nizo sud yoki boshqa vakolatli organ orqali hal qilinadi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 2-modda 1-qism; «O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 19-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-03",
+   "tur": "test",
+   "q": "«Mehr ko‘prigi» nodavlat notijorat tashkiloti voyaga yetgan Karimova Shahnozaning huquqlarini poliklinika buzganini aytib, Ombudsmanga shikoyat berdi. Shahnozaning bunga roziligi olinmagan. Ombudsman shikoyatni ko‘rib chiqish uchun qabul qiladimi?",
+   "o": [
+    "Qabul qiladi: nodavlat tashkilotlar shikoyatni shaxsning roziligisiz beradi",
+    "Qabul qiladi, agar tashkilot ustavida huquqni himoya qilish nazarda tutilgan bo‘lsa",
+    "Qabul qilmaydi: uchinchi shaxs shikoyati shaxsning roziligi bilan qabul qilinadi",
+    "Qabul qilmaydi: nodavlat tashkilotlar Ombudsmanga shikoyat berish huquqiga ega emas"
+   ],
+   "c": 2,
+   "e": "Ombudsman uchinchi shaxslarning, shu jumladan nodavlat notijorat tashkilotlarining muayyan shaxs huquqlari buzilgani haqidagi shikoyatini o‘sha shaxsning roziligi bo‘lsagina ko‘rib chiqish uchun qabul qiladi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 19-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-04",
+   "tur": "test",
+   "q": "Tergov hibsxonasida saqlanayotgan Yusupov Behruz Ombudsmanga yozma shikoyat topshirdi. Hibsxona boshlig‘i xatni o‘qib chiqib, 3 kundan keyin yubormoqchi. Qonunga ko‘ra ma’muriyat qanday yo‘l tutishi kerak?",
+   "o": [
+    "Xatni o‘qib chiqib, 3 kundan kechiktirmay prokuror orqali yuborishi",
+    "Xatni o‘qimasdan, 10 kun ichida pochta orqali oddiy tartibda yuborishi",
+    "Xatni o‘qib chiqib, 24 soat ichida tergovchiga ko‘rsatgach yuborishi",
+    "Xatni o‘qimasdan, 24 soatdan kechiktirmay muhrlangan holda yuborishi"
+   ],
+   "c": 3,
+   "e": "Harakatlanish erkinligi cheklangan joylarda saqlanayotgan shaxslarning Ombudsmanga murojaatlari senzuradan o‘tkazilmaydi. Ma’muriyat ularni 24 soatdan kechiktirmay muhrlangan tarzda yuboradi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 23-modda 2-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-05",
+   "tur": "test",
+   "q": "Ombudsman tuman hokimligiga davlat poliklinikasi binosida nogironligi bo‘lgan shaxslar uchun pandus qurilmagani yuzasidan qonun buzilishini bartaraf etish haqida taqdimnoma kiritdi. Unda muddat ko‘rsatilmagan. Hokimlik ko‘rilgan choralar haqida qachongacha xabar berishi kerak?",
+   "o": [
+    "15 kundan kechiktirmay yozma shaklda",
+    "10 kundan kechiktirmay yozma shaklda",
+    "1 oydan kechiktirmay yozma shaklda",
+    "3 kundan kechiktirmay yozma shaklda"
+   ],
+   "c": 0,
+   "e": "Ombudsmanning taqdimnomasi ko‘rib chiqilishi majburiy bo‘lib, boshqa muddat belgilanmagan bo‘lsa, ko‘rilgan choralar haqida 15 kundan kechiktirmay yozma xabar qilinadi. 10 kunlik muddat esa talabnomaga tegishli.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 30-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-06",
+   "tur": "test",
+   "q": "Huquqshunos Saidova Gulnora saylanish kuni 27 yoshga to‘ladi va 6 yildan beri O‘zbekistonda muqim yashaydi. Qonunga ko‘ra u qaysi sababga ko‘ra Ombudsman lavozimiga saylana olmaydi?",
+   "o": [
+    "O‘zbekistonda 10 yil muqim yashamagani sababli",
+    "Saylanish kuni 30 yoshga to‘lmagani sababli",
+    "Davlat xizmatida 5 yil ishlamagani sababli",
+    "Sudyalik staji 3 yildan kam bo‘lgani sababli"
+   ],
+   "c": 1,
+   "e": "Ombudsman lavozimiga saylanish kuni 30 yoshga to‘lgan va kamida 5 yil O‘zbekiston hududida muqim yashayotgan fuqaro saylanishi mumkin. Gulnoraning yashash muddati yetarli, lekin yoshi talabga javob bermaydi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 5-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-07",
+   "tur": "test",
+   "q": "Tergov organi Ombudsmanga nisbatan jinoyat ishi qo‘zg‘atish va uni ushlab turish masalasini ko‘rmoqda. Qonunga ko‘ra qaysi tartib to‘g‘ri?",
+   "o": [
+    "Ishni har qanday tergovchi qo‘zg‘atadi, ushlash Prezident roziligi bilan bo‘ladi",
+    "Ishni Bosh prokuror qo‘zg‘atadi, ushlash uchun sud qarori yetarli bo‘ladi",
+    "Ishni Bosh prokuror qo‘zg‘atadi, ushlash palatalar roziligisiz mumkin emas",
+    "Ishni Oliy sud qo‘zg‘atadi, ushlash Qonunchilik palatasi roziligi bilan bo‘ladi"
+   ],
+   "c": 2,
+   "e": "Ombudsman vakolat muddatida daxlsizlikka ega: unga nisbatan jinoyat ishini faqat Bosh prokuror qo‘zg‘atadi, uni ushlab turish va qamoqqa olish Oliy Majlis palatalarining roziligisiz mumkin emas.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 11-modda 1-qism, 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-08",
+   "tur": "test",
+   "q": "Ombudsman etib saylangan Xudoyberdiyev Sanjar vakolat davrida quyidagilardan qaysi biri bilan shug‘ullanishi mumkin?",
+   "o": [
+    "Siyosiy partiyada a’zolikni saqlab qolish",
+    "Xususiy firmaga haq evaziga maslahat berish",
+    "Bank kuzatuv kengashida haq evaziga ishlash",
+    "Universitetda haq evaziga ma’ruzalar o‘qish"
+   ],
+   "c": 3,
+   "e": "Ombudsman ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa faoliyat bilan shug‘ullana olmaydi. Siyosiy partiyadagi a’zolikni esa vakolat muddatiga to‘xtatib turishi yoki tugatishi shart.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 7-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-09",
+   "tur": "test",
+   "q": "Qonunga ko‘ra Ombudsman o‘rinbosari lavozimiga nomzodni Oliy Majlis palatalari ko‘rib chiqishi uchun kim taqdim etadi?",
+   "o": [
+    "Ombudsman taqdim etadi",
+    "Prezident taqdim etadi",
+    "Senat Raisi taqdim etadi",
+    "Bosh vazir taqdim etadi"
+   ],
+   "c": 0,
+   "e": "Ombudsman o‘rinbosari ham palatalar tomonidan 5 yil muddatga saylanadi, biroq uning nomzodini Ombudsmanning o‘zi taqdim etadi. Prezident esa Ombudsman lavozimiga nomzodni kiritadi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 8-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-10",
+   "tur": "test",
+   "q": "Jazoni ijro etish koloniyasida Ombudsmanga murojaatlar qutisi o‘rnatilgan. Koloniya boshlig‘i Tursunov Farhod qutini har hafta o‘zi ochib, xatlarni saralab yubormoqchi. Qonunga ko‘ra qutini kim va qanday davriylikda ochadi?",
+   "o": [
+    "Koloniya boshlig‘i, haftada kamida 1 marta",
+    "Ombudsman yoki Devon xodimlari, oyda kamida 1 marta",
+    "Nazorat qiluvchi prokuror, oyda kamida 1 marta",
+    "Ombudsman yoki Devon xodimlari, yilda kamida 4 marta"
+   ],
+   "c": 1,
+   "e": "Ombudsman qutisi faqat Ombudsman yoki uning Devoni xodimlari tomonidan oyda kamida 1 marta ochiladi. Koloniya ma’muriyatining qutini ochishi murojaatlar maxfiyligini buzadi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 24-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-11",
+   "tur": "test",
+   "q": "Bekmurodova Lola tuman hokimligi ustidan Ombudsmanga shikoyat qildi, keyin hokimlik bosimi ostida uni yozma ravishda chaqirib oldi. Tekshiruvda qonun buzilishi aniq ko‘rinib turibdi. Ombudsman qanday yo‘l tutadi?",
+   "o": [
+    "Ishni tugatadi: chaqirib olingan shikoyat bo‘yicha hech qanday choralar ko‘rilmaydi",
+    "Choralar ko‘rish uchun avval sud ruxsatini olishi shart hisoblanadi",
+    "Qonun buzilishini aniqlash va bartaraf etish choralarini ko‘rishi mumkin",
+    "Ishni prokuraturaga o‘tkazib, o‘zi choralar ko‘rishdan voz kechadi"
+   ],
+   "c": 2,
+   "e": "Shikoyatni chaqirib olish haqidagi ariza Ombudsman tomonidan qonun buzilishlarini aniqlash va bartaraf etish choralari ko‘rilishini istisno etmaydi. Shuningdek, Ombudsmanga murojaat qilgan shaxs bu harakati uchun ta’qib qilinishi mumkin emas.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 21-modda 9-qism; «O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 25-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-11-12",
+   "tur": "test",
+   "q": "Ombudsmanning mintaqaviy vakili Nurmatova Dilfuza tergov hibsxonasida saqlanayotgan shaxs bilan suhbatlashmoqchi. Ma’muriyat suhbatda o‘z xodimi qatnashishini talab qilmoqda. Qonunga ko‘ra suhbat qanday sharoitda o‘tkaziladi?",
+   "o": [
+    "Xodim ishtirokida, suhbat bayonnomasi yuritilgan holda",
+    "Tergovchi ishtirokida, uning ruxsati bilan belgilangan vaqtda",
+    "Xodimlar eshitib turadigan, lekin ko‘rmaydigan sharoitda xoli",
+    "Xodimlar ko‘rib turadigan, lekin eshitmaydigan sharoitda xoli"
+   ],
+   "c": 3,
+   "e": "Ma’muriyat Ombudsman va uning mintaqaviy vakillariga saqlanayotgan shaxslar bilan moneliksiz va xoli uchrashish sharoitini ta’minlaydi. Muassasa xodimlari suhbatni ko‘rib turishi mumkin, ammo eshitmasligi kerak.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 23-modda 6-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-13",
+   "tur": "test",
+   "q": "13 yoshli Hamroyev Javohir maktab ma’muriyati uni darsdan chetlatib, bozorda ishlashga majburlayotgani haqida Bola huquqlari bo‘yicha vakilga o‘zi shikoyat yozdi. Shikoyat qanday hal qilinadi?",
+   "o": [
+    "Ko‘rib chiqiladi: bolaning o‘zi ham shikoyat berishga haqli",
+    "Ko‘rib chiqilmaydi: shikoyatni qonuniy vakili berishi shart",
+    "Ko‘rib chiqilmaydi: bola to‘liq muomala layoqatiga ega emas",
+    "Ko‘rib chiqiladi, agar ota-onasi shikoyatni yozma tasdiqlasa"
+   ],
+   "c": 0,
+   "e": "Bolalar o‘z huquqlariga rioya etilishi yuzasidan shikoyat berishi mumkin va vakil ularni ko‘rib chiqishi shart. Bolaning to‘liq muomala layoqatiga ega emasligi shikoyatni ko‘rmasdan qoldirishga asos bo‘lmaydi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Bola huquqlari bo‘yicha vakili (Bolalar ombudsmani) to‘g‘risida»gi Qonun 26-modda 7-qism, 8-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-14",
+   "tur": "test",
+   "q": "Qonunda Bola huquqlari bo‘yicha vakil faoliyati prinsiplari qatorida, Ombudsman faoliyati prinsiplaridan farqli ravishda, qaysi prinsip qo‘shimcha nazarda tutilgan?",
+   "o": [
+    "Kamsitishga yo‘l qo‘ymaslik",
+    "Bola huquqlarining ustuvorligi",
+    "Faoliyatning ochiqligi",
+    "Qarorlarning xolisligi"
+   ],
+   "c": 1,
+   "e": "Ikkala vakil uchun qonuniylik, mustaqillik, adolatlilik, insonparvarlik, kamsitishga yo‘l qo‘ymaslik, xolislik va ochiqlik umumiy prinsiplardir. Bola huquqlari bo‘yicha vakil uchun ularga bola huquqlarining ustuvorligi qo‘shilgan.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Bola huquqlari bo‘yicha vakili (Bolalar ombudsmani) to‘g‘risida»gi Qonun 4-modda; «O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 4-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-15",
+   "tur": "test",
+   "q": "Bola huquqlari bo‘yicha vakil Farg‘ona viloyatidagi mehribonlik uyida bolalar kaltaklanayotgani haqidagi shikoyatni tekshirmoqda. U tekshirishni shu muassasa direktori Aliyev Bahodirga topshirmoqchi. Bu qonunga muvofiqmi?",
+   "o": [
+    "Muvofiq: muassasa rahbari ichki tekshiruv o‘tkazishga majbur",
+    "Muvofiq, agar direktor tekshiruv natijasini 1 oyda taqdim etsa",
+    "Muvofiq emas: tekshirish shikoyat qilingan shaxsga topshirilmaydi",
+    "Muvofiq emas: bunday tekshiruv ichki ishlar organining vakolatiga kiradi"
+   ],
+   "c": 2,
+   "e": "Vakil holatlarni tekshirish uchun tashkilotlar vakillarini jalb qilishi mumkin, biroq tekshirishni harakati yoki harakatsizligi ustidan shikoyat berilgan tashkilot yoki mansabdor shaxsga topshirish taqiqlanadi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Bola huquqlari bo‘yicha vakili (Bolalar ombudsmani) to‘g‘risida»gi Qonun 28-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-16",
+   "tur": "test",
+   "q": "Maktab o‘qituvchisi Raximova Sevara amakisinikida yashayotgan 9 yoshli o‘quvchisining tanasida muntazam kaltaklash izlarini ko‘rdi. Qonunga ko‘ra Sevara bu haqda qaysi organga ma’lum qilishi shart?",
+   "o": [
+    "Bolaning doimiy ro‘yxatda turgan joyidagi tuman (shahar) sudiga",
+    "Bolaning ota-onasi yashaydigan joydagi prokuraturaga",
+    "Maktab joylashgan tumandagi maktabgacha ta’lim bo‘limiga",
+    "Bola haqiqatda turgan joydagi vasiylik va homiylik organiga"
+   ],
+   "c": 3,
+   "e": "Bolaning hayoti yoki sog‘lig‘iga xavf tug‘ilganidan xabardor bo‘lgan shaxslar bu haqda bola haqiqatda turgan joydagi vasiylik va homiylik organiga ma’lum qilishi shart. Shu organ bolani himoya qilish choralarini ko‘rishga majbur.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 11-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-17",
+   "tur": "test",
+   "q": "Tergovchi 15 yoshli guvoh Ismoilov Dostonni ota-onasi, pedagog yoki boshqa qonuniy vakili ishtirok etmagan holda so‘roq qildi. Bola huquqlarining kafolatlari to‘g‘risidagi qonunga ko‘ra bu harakat qanday baholanadi?",
+   "o": [
+    "Taqiqlangan: bolaga nisbatan bunday harakat vakil ishtirokisiz bajarilmaydi",
+    "Joiz: guvoh sifatida so‘roqda qonuniy vakil ishtiroki talab qilinmaydi",
+    "Joiz, agar so‘roq 2 soatdan oshmagan va videoga yozib olingan bo‘lsa",
+    "Taqiqlangan: 16 yoshgacha bolani so‘roq qilish sud ruxsati bilan amalga oshiriladi"
+   ],
+   "c": 0,
+   "e": "Sudga qadar ish yuritish va sud muhokamasida bolalarga nisbatan qonuniy vakillari ishtirokisiz protsessual harakatlar bajarish taqiqlanadi. Bunday harakat bolaning katta yoshdagi yaqin qarindoshi, pedagog yoki boshqa qonuniy vakili ishtirokida o‘tkazilishi mumkin.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 11-1-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-11-18",
+   "tur": "test",
+   "q": "Ota-onasi ajrashgach, 8 yoshli Malika onasi bilan qoldi. Onasi uni otasi tomondagi buvisi Usmonova Hafiza bilan ko‘rishtirmay qo‘ydi va «ajrashgandan keyin ular begona» dedi. Qonunga ko‘ra bu holat qanday baholanadi?",
+   "o": [
+    "Ko‘rishish huquqi ota-onaga tegishli, buvisi bunday huquqqa ega emas",
+    "Malika buvisi bilan ko‘rishish huquqiga ega, ajralish bunga ta’sir qilmaydi",
+    "Ko‘rishish tartibini bola birga yashayotgan ota-ona yakka o‘zi belgilaydi",
+    "Malika buvisi bilan ko‘rishish huquqini 10 yoshga to‘lganidan keyin qo‘lga kiritadi"
+   ],
+   "c": 1,
+   "e": "Bola otasi, onasi, bobosi, buvisi, aka-ukalari, opa-singillari va boshqa qarindoshlari bilan ko‘rishish huquqiga ega. Ota-onaning nikohdan ajralishi yoki alohida yashashi bolaning bu huquqiga ta’sir qilmaydi.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 13-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-19",
+   "tur": "test",
+   "q": "Ajrashgan Qosimov Akmal 12 yoshli o‘g‘lini yozgi ta’tilda Turkiyaga olib ketmoqchi, bola bilan yashaydigan onasi Nodira esa bunga rozi emas. Qonunga ko‘ra bu kelishmovchilik qanday hal qilinadi?",
+   "o": [
+    "Nizo vasiylik organi tomonidan hal qilinadi",
+    "Nizo mahalla yig‘ini tomonidan hal qilinadi",
+    "Nizo sud tomonidan ko‘rib chiqilib hal qilinadi",
+    "Nizo migratsiya xizmati tomonidan hal qilinadi"
+   ],
+   "c": 2,
+   "e": "Bolaning chet elga safari ota va onaning yoki ularning o‘rnini bosuvchi shaxslarning roziligi bilan amalga oshiriladi. Ular o‘rtasidagi har qanday kelishmovchilikni sud hal qiladi.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 14-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-20",
+   "tur": "test",
+   "q": "Tuman maktab ta’limi bo‘limi 8 yoshli Sattorova Zarinani boshqa maktabga o‘tkazish masalasini hal qilmoqda. Bo‘lim boshlig‘i «bu yoshdagi bolaning fikri ahamiyatsiz» deb, uni tinglamadi. Bola huquqlarining kafolatlari to‘g‘risidagi qonunga ko‘ra bu yondashuv qanday baholanadi?",
+   "o": [
+    "Asosli: bola fikri 10 yoshdan boshlab inobatga olinadi",
+    "Asosli: bola fikri 14 yoshdan boshlab inobatga olinadi",
+    "Asossiz: bola fikrini maktab psixologi bayon qilishi kerak",
+    "Asossiz: bola fikri yoshidan qat’i nazar inobatga olinadi"
+   ],
+   "c": 3,
+   "e": "Bolaga ta’sir qiladigan masala hal qilinayotganda vakolatli organ bolaning fikrini uning yoshidan qat’i nazar ko‘rib chiqishi va bolaning eng ustun manfaatlaridan kelib chiqib qaror qabul qilishi kerak.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 15-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-21",
+   "tur": "test",
+   "q": "15 yoshli kollej o‘quvchisi Rahimov Sardor yozgi ta’tilda kafeda sog‘lig‘iga zarar yetkazmaydigan yengil ishda ishlamoqchi. Qonunga ko‘ra uni ishga qabul qilish uchun qaysi shart bajarilishi kerak?",
+   "o": [
+    "Ota-onasidan birining yozma roziligi olinishi",
+    "Vasiylik va homiylik organining ruxsati olinishi",
+    "Tuman mehnat organining ruxsatnomasi olinishi",
+    "Ota-onasi ikkalasining notarial roziligi olinishi"
+   ],
+   "c": 0,
+   "e": "15 yoshga to‘lgan o‘quvchilarni o‘qishdan bo‘sh vaqtida sog‘lig‘iga va ta’lim jarayoniga zarar yetkazmaydigan yengil ishga qabul qilish ota-onasidan birining yoki ularning o‘rnini bosuvchi shaxslardan birining yozma roziligi bilan amalga oshiriladi.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 20-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-22",
+   "tur": "test",
+   "q": "Vasiy Nazarov Ilhom vasiyligidagi 11 yoshli jiyani mulki bo‘lgan kvartirani sotib, pulini bolaning ta’limiga sarflamoqchi. Qonunga ko‘ra kvartirani o‘zga shaxsga o‘tkazish uchun nima talab qilinadi?",
+   "o": [
+    "Bolaning yozma roziligi va notarius tasdig‘i",
+    "Vasiylik va homiylik organining roziligi",
+    "Tuman hokimining qarori yoki farmoyishi",
+    "Bolaning qarindoshlari kengashining qarori"
+   ],
+   "c": 1,
+   "e": "Vasiylik yoki homiylik belgilangan bolaning mulkidagi yoki foydalanishidagi turar joyni o‘zga shaxsga o‘tkazish uchun vasiylik va homiylik organining roziligi talab qilinadi.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 19-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-23",
+   "tur": "test",
+   "q": "Andijonlik Mirzayeva Nigora turmush o‘rtog‘i uni muntazam urib, tahdid qilayotgani haqida ichki ishlar organiga murojaat qildi. Qonunga ko‘ra Nigoraga himoya orderi qanday beriladi?",
+   "o": [
+    "Jinoyat ishlari bo‘yicha sud 3 kun ichida ko‘pi bilan 6 oygacha muddatga beradi",
+    "Tuman prokurori 24 soat ichida 1 yilgacha muddatga beradi",
+    "Ichki ishlar organi xodimi 24 soat ichida 30 kungacha muddatga beradi",
+    "Fuqarolar yig‘ini raisi 3 kun ichida 30 kungacha muddatga beradi"
+   ],
+   "c": 2,
+   "e": "Hududda profilaktika uchun mas’ul ichki ishlar organi mansabdor shaxsi tazyiq va zo‘ravonlik fakti yoki xavfi aniqlangan paytdan 24 soat ichida himoya orderini 30 kungacha muddatga beradi.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 23-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-24",
+   "tur": "test",
+   "q": "Qo‘qonlik Saidova Ra’noga berilgan himoya orderining muddati tugamoqda, ammo sobiq eri tahdidlarini davom ettirmoqda. Qonunga ko‘ra orderning muddati qanday uzaytiriladi?",
+   "o": [
+    "Ichki ishlar organi tomonidan yana 30 kunga, cheklanmagan marta",
+    "Prokuror tomonidan Ra’noning arizasisiz 6 oygacha muddatga",
+    "Ra’noning arizasiga ko‘ra hokim tomonidan 3 oygacha muddatga",
+    "Ra’noning arizasiga ko‘ra sud tomonidan ko‘pi bilan 1 yilgacha"
+   ],
+   "c": 3,
+   "e": "Xavf bartaraf etilmagan bo‘lsa, jabrlanuvchining arizasiga ko‘ra jinoyat ishlari bo‘yicha sud himoya orderining muddatini ko‘pi bilan 1 yilgacha uzaytirishi mumkin. Ichki ishlar organi bunda faqat materiallar va iltimosnomani sudga yuboradi.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 23-modda 7-qism; «Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 23-1-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-25",
+   "tur": "test",
+   "q": "Talaba Abdullayeva Kamola sobiq tanishi Hasanov Jamshidga u bilan muloqot qilishni istamasligini 3 marta aytdi. Jamshid baribir unga ijtimoiy tarmoqda yozib, institut oldida kutib turmoqda; Kamola xavotirda. Qonunga ko‘ra bu harakat qaysi tushunchaga mos keladi?",
+   "o": [
+    "Ta’qib etish holati",
+    "Iqtisodiy zo‘ravonlik",
+    "Jinsiy zo‘ravonlik",
+    "Jismoniy zo‘ravonlik"
+   ],
+   "c": 0,
+   "e": "Jabrlanuvchining 2 yoki undan ortiq marta qarshilik ko‘rsatganiga qaramay uni qidirish, u bilan Internet orqali muloqotga kirishish, o‘qish joyiga borish va bu bilan xavotir uyg‘otish ta’qib etish hisoblanadi.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 3-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-26",
+   "tur": "test",
+   "q": "Xolmatov Shuhrat rafiqasi Gulshanning ish haqi kartasini olib qo‘yib, ishga borishini va o‘qishini taqiqladi, oziq-ovqat uchun pul bermay qo‘ydi. Qonunga ko‘ra bu zo‘ravonlikning qaysi shakli hisoblanadi?",
+   "o": [
+    "Jismoniy zo‘ravonlik",
+    "Iqtisodiy zo‘ravonlik",
+    "Jinsiy zo‘ravonlik",
+    "Ta’qib etish holati"
+   ],
+   "c": 1,
+   "e": "Ayolning oziq-ovqat va boshqa zarur sharoitlar bilan ta’minlanish, mulk, ta’lim olish va mehnat huquqlarini amalga oshirishni cheklaydigan harakatlar iqtisodiy zo‘ravonlik deb ta’riflanadi.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 3-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-27",
+   "tur": "test",
+   "q": "16 yoshli Qurbonova Sabina o‘gay otasining zo‘ravonligidan shikoyat qilib, himoya orderi so‘rab ichki ishlar organiga o‘zi murojaat qildi. Onasi bunga qarshi. Qonunga ko‘ra Sabinaning arizasi qanday hal qilinadi?",
+   "o": [
+    "Ko‘rilmaydi: 18 yoshga to‘lmagan shaxs arizasini qonuniy vakili beradi",
+    "Ko‘rilmaydi: voyaga yetmaganning arizasi uchun onasining yozma roziligi shart",
+    "Ko‘riladi: 18 yoshga to‘lmagan jabrlanuvchi shaxsan murojaat qilishga haqli",
+    "Ko‘riladi, agar arizani vasiylik organi oldindan ma’qullagan bo‘lsa"
+   ],
+   "c": 2,
+   "e": "18 yoshga to‘lmagan jabrlanuvchi himoya orderi so‘rab shaxsan murojaat qilishga haqli. Ariza qonuniy vakil yoki vasiylik va homiylik organi vakili hozirligida ko‘rib chiqiladi.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 24-modda 2-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-28",
+   "tur": "test",
+   "q": "Zo‘ravonlikdan jabrlangan Jo‘rayeva Feruza maxsus markazga joylashtirildi. Ish beruvchi u ishga kelmayotgani uchun uni ishdan bo‘shatmoqchi. Qonunga ko‘ra qaysi qoida to‘g‘ri?",
+   "o": [
+    "Feruza markazga 1 oygacha joylashtiriladi, ish joyi saqlanmaydi",
+    "Feruza markazga 1 yilgacha joylashtiriladi, ish joyi saqlab qolinadi",
+    "Feruza markazga 6 oygacha joylashtiriladi, ish joyi saqlanmaydi",
+    "Feruza markazga 6 oygacha joylashtiriladi, ish joyi saqlab qolinadi"
+   ],
+   "c": 3,
+   "e": "Jabrlanuvchi maxsus markazga 6 oygacha muddatga joylashtirilishi mumkin va bu davrda uning ish joyi (lavozimi) saqlab qolinadi.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 28-modda 2-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-29",
+   "tur": "test",
+   "q": "Bir maktabda ishlaydigan o‘qituvchi Ahmedova Zulfiyaga hamkasbi Po‘latov Akmal tazyiq o‘tkazgani uchun himoya orderi berildi. Direktor ikkovining pedagogik kengash yig‘ilishlarida qatnashish tartibini belgilamoqchi. Qonunga ko‘ra orderdagi aloqa taqiqi ish joyida qanday qo‘llaniladi?",
+   "o": [
+    "Bilvosita aloqaga yo‘l qo‘yiladi, bevosita aloqa bartaraf etiladi",
+    "Har qanday aloqa taqiqlanadi, Akmal boshqa maktabga o‘tkaziladi",
+    "Aloqa taqiqi ish joyiga taalluqli emas, u yashash joyi bo‘yicha qo‘llaniladi",
+    "Bevosita aloqaga yo‘l qo‘yiladi, bilvosita aloqa taqiqlanadi"
+   ],
+   "c": 0,
+   "e": "Himoya orderidagi aloqa taqiqi ish joyi va ta’lim muassasasida bilvosita aloqaga yo‘l qo‘yadi. Ichki ishlar organi taqdimnomasini olgan tashkilot rahbari 3 ish kuni ichida bevosita aloqani bartaraf etish choralarini ko‘radi.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 26-modda 1-qism; «Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 23-modda 5-qism, 6-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-11-30",
+   "tur": "test",
+   "q": "Ishchi Mamatqulov Jasur rafiqasi bilan kelishib, bolani parvarishlash ta’tilining bir qismidan o‘zi foydalanmoqchi. Ish beruvchi «bu ta’til onaga beriladi» deb rad etdi. Qonunga ko‘ra rad etish qanday baholanadi?",
+   "o": [
+    "Asosli: bolani parvarishlash ta’tili onaning o‘ziga tegishli shaxsiy huquqidir",
+    "Asossiz: ta’til davomiyligi ota-ona o‘rtasida bo‘linishi mumkin",
+    "Asosli: otaga bu ta’til ona vafot etgandagina beriladi",
+    "Asossiz, ammo otaga ta’til haq to‘lanmaydigan tarzda beriladi"
+   ],
+   "c": 1,
+   "e": "Bolani parvarishlash bo‘yicha ta’tilning davomiyligi ota-onaning ixtiyoriga ko‘ra ular o‘rtasida bo‘linishi va qismlarga bo‘lib foydalanilishi mumkin. Bola tug‘ilishi munosabati bilan haq to‘lanadigan ta’til olish huquqi otaga ham tegishli.",
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 24-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-31",
+   "tur": "test",
+   "q": "Ishga qabul qilishda jinsi sababli kamsitilgan Ro‘zmetova Iroda sudga murojaat qilmoqchi va advokat xizmatidan foydalanmoqchi, ammo mablag‘i yetarli emas. Qonunga ko‘ra advokat xizmati haqi qanday to‘lanadi?",
+   "o": [
+    "Irodaning o‘zi to‘laydi, chunki ish fuqarolik nizosidir",
+    "Kasaba uyushmasi hisobidan to‘liq miqdorda qoplanadi",
+    "Irodaning xohishiga ko‘ra davlat hisobidan qoplanadi",
+    "Mahalliy budjetdan yarmi, qolgani Irodadan undiriladi"
+   ],
+   "c": 2,
+   "e": "Xotin-qizlar va erkaklarning teng huquqliligi buzilganligi haqidagi ishlarni sudda ko‘rishda advokat xizmatlari haqi ularning xohishiga ko‘ra davlat hisobidan qoplanadi. Kasaba uyushmasi yoki mahalliy budjet hisobidan qoplash qonunda nazarda tutilmagan.",
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 28-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-32",
+   "tur": "test",
+   "q": "«Yuksalish yo‘li» siyosiy partiyasi Qonunchilik palatasiga saylov uchun partiya ro‘yxatini tuzmoqda. Ro‘yxatdagi dastlabki 5 nafar nomzoddan 1 nafari ayol. Saylov kodeksiga ko‘ra bu holat qanday baholanadi?",
+   "o": [
+    "Talabga mos: ayollar ulushi nomzodlar umumiy soni bo‘yicha hisoblanadi",
+    "Talabga mos: ayol nomzodlar ro‘yxat oxirida jamlanishi mumkin",
+    "Talabga zid: ketma-ket har 5 nomzodning kamida 3 nafari ayol bo‘lishi kerak",
+    "Talabga zid: ketma-ket har 5 nomzodning kamida 2 nafari ayol bo‘lishi kerak"
+   ],
+   "c": 3,
+   "e": "Partiya ro‘yxatidagi ketma-ketlikda har 5 nafar nomzodning kamida 2 nafari ayol bo‘lishi lozim. Dastlabki 5 nafar ichida 1 nafar ayol bo‘lishi bu talabga zid.",
+   "asos": "Saylov kodeksi 70-modda; «Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 18-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-33",
+   "tur": "test",
+   "q": "32 yoshli Valiyev Botir va 27 yoshli Valiyeva Madina nikohdan o‘tgan, farzandi bor. «Yoshlarga oid davlat siyosati to‘g‘risida»gi Qonunga ko‘ra bu oila yosh oila hisoblanadimi?",
+   "o": [
+    "Hisoblanmaydi: er-xotinning ikkisi ham 30 yoshdan oshmagan bo‘lishi kerak",
+    "Hisoblanadi: er-xotindan biri 30 yoshdan oshmagani yetarli",
+    "Hisoblanadi: farzandi bor oilaga yosh chegarasi qo‘llanilmaydi",
+    "Hisoblanmaydi: er-xotinning ikkisi ham 25 yoshdan oshmagan bo‘lishi kerak"
+   ],
+   "c": 0,
+   "e": "Yosh oila deb er-xotinning ikkisi ham 30 yoshdan oshmagan oila yoki farzand tarbiyalayotgan 30 yoshdan oshmagan yolg‘iz ota yoki onadan iborat oila tushuniladi. Botir 30 yoshdan oshgani sababli oila bu ta’rifga kirmaydi.",
+   "asos": "«Yoshlarga oid davlat siyosati to‘g‘risida»gi Qonun 3-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-34",
+   "tur": "test",
+   "q": "17 yoshli Ismoilova Shoira va 20 yoshli Ergashev Bekzod nikohdan o‘tmoqchi; Shoira homilador. Oila kodeksiga ko‘ra nikoh yoshini kim va ko‘pi bilan qancha muddatga kamaytirishi mumkin?",
+   "o": [
+    "Tuman (shahar) hokimi, ko‘pi bilan 2 yilga",
+    "Tuman (shahar) hokimi, ko‘pi bilan 1 yilga",
+    "FHDYo organi mudiri, ko‘pi bilan 1 yilga",
+    "Vasiylik va homiylik organi, ko‘pi bilan 2 yilga"
+   ],
+   "c": 1,
+   "e": "Nikoh yoshi erkaklar va ayollar uchun 18 yosh. Homiladorlik kabi uzrli sabablar bo‘lgan alohida hollarda nikohni davlat ro‘yxatidan o‘tkazish joyidagi tuman (shahar) hokimi nikoh yoshini ko‘pi bilan 1 yilga kamaytirishi mumkin.",
+   "asos": "Oila kodeksi 15-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-35",
+   "tur": "test",
+   "q": "Ombudsman nogironligi bo‘lgan bir guruh fuqarolarning manfaatini ko‘zlab, ularning uy-joyini qonunga xilof ravishda buzgan hokimlik ustidan sudga da’vo arizasi bermoqchi. Qonunga ko‘ra davlat boji masalasi qanday hal qilinadi?",
+   "o": [
+    "Davlat bojini da’vogar fuqarolar to‘laydi",
+    "Davlat boji 2 baravar kamaytirilgan miqdorda to‘lanadi",
+    "Ombudsman davlat boji to‘lashdan ozod qilinadi",
+    "Davlat bojini Ombudsman Devoni to‘laydi"
+   ],
+   "c": 2,
+   "e": "Ombudsman fuqarolarning manfaatlarini ko‘zlab sudlarga ariza va da’volar bilan murojaat qilishi mumkin va bunda davlat boji to‘lashdan ozod qilinadi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 26-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-36",
+   "tur": "test",
+   "q": "Ombudsman tekshiruv natijasida tuman ijtimoiy himoya bo‘limi boshlig‘i Rasulov Anvar fuqaroning nafaqa arizasini asossiz 4 oy ko‘rmaganini aniqladi. U Anvarni javobgarlikka tortishni so‘rab yuqori organga qaysi hujjatni kiritadi?",
+   "o": [
+    "Talabnoma",
+    "Ogohlantirish",
+    "Taqdimnoma",
+    "Iltimosnoma"
+   ],
+   "c": 3,
+   "e": "Harakati yoki harakatsizligida inson huquqlari buzilgani aniqlangan shaxslarni javobgarlikka tortish to‘g‘risida tashkilotlarga Ombudsman iltimosnoma kiritadi. Taqdimnoma esa qonun buzilishini va uning sabablarini bartaraf etishga qaratiladi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 28-modda; «O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 31-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-37",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra ayni bir shaxs Ombudsman lavozimiga surunkasiga 2 muddatdan ortiq saylanishi mumkin emas.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Ombudsman 5 yil muddatga saylanadi va ayni bir shaxs bu lavozimga surunkasiga 2 muddatdan ortiq saylana olmaydi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 6-modda 1-qism, 6-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-38",
+   "tur": "tf",
+   "q": "Ombudsman Konstitutsiyaviy sud majlislarida ishtirok etishi va sud ko‘rayotgan barcha masalalar yuzasidan o‘z nuqtai nazarini bayon etishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Ombudsman Konstitutsiyaviy sudga murojaat qilish huquqiga ega, shuningdek uning majlislarida ishtirok etib, barcha masalalar bo‘yicha fikrini bildirishga haqli.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 36-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-39",
+   "tur": "tf",
+   "q": "Ombudsmanga kelgan anonim murojaatda jiddiy huquqbuzarlik haqida ma’lumot bo‘lsa, Ombudsman uni shikoyat sifatida ko‘rib chiqishi shart.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Anonim murojaatlar Ombudsman tomonidan ko‘rib chiqilmaydi. Huquqbuzarlik haqidagi ma’lumot esa uning o‘z tashabbusi bilan tekshiruv o‘tkazishiga asos bo‘lishi mumkin.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 19-modda 8-qism; «O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 21-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-40",
+   "tur": "tf",
+   "q": "Tazyiq va zo‘ravonlikdan jabrlangan talaba Odilova Munisa maxsus markazda bo‘lgani sababli darslarni qoldirdi. Universitet shu asos bilan uni o‘qishdan chetlatishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Jabrlanuvchining maxsus markazda bo‘lgan vaqti uni mashg‘ulotlarni qoldirgani uchun ta’lim muassasasidan chiqarishga asos bo‘lmaydi.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 28-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-11-41",
+   "tur": "tf",
+   "q": "Himoya orderining muddatini uzaytirish haqidagi sud qarori ustidan shikoyat berilsa, qaror ijrosi shikoyat ko‘rilguncha to‘xtatib turiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Sudning himoya orderi muddatini uzaytirish haqidagi qarori o‘qib eshittirilgan paytdan kuchga kiradi va darhol ijro etiladi; unga shikoyat qilinishi ijroni to‘xtatmaydi.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 23-1-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-42",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra voyaga yetguncha to‘la muomalaga layoqatli deb e’tirof etilish qanday ataladi? (bitta so‘z)",
+   "w": "emansipatsiya",
+   "len": 13,
+   "e": "Qonunga muvofiq voyaga yetguncha to‘la muomalaga layoqatli deb e’tirof etilgan bola o‘z huquqlarini, shu jumladan himoyaga bo‘lgan huquqini mustaqil amalga oshiradi.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 11-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-43",
+   "tur": "yoz",
+   "q": "Ombudsman shikoyatni ko‘rib chiqib, huquqni buzgan tashkilotga yuboradigan, buzilgan huquqlarni tiklashga doir tavsiyalarni o‘z ichiga olgan hujjat qanday ataladi? (bitta so‘z)",
+   "w": "xulosa",
+   "len": 6,
+   "e": "Ombudsman xulosasida ishni oxiriga yetkazish, qarorni o‘zgartirish yoki bekor qilish kabi tavsiyalar bo‘ladi; uni olgan tashkilot 1 oydan kechiktirmay asoslantirilgan javob beradi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 27-modda 1-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-44",
+   "tur": "yoz",
+   "q": "Ombudsman O‘zbekistonning inson huquqlari sohasidagi xalqaro majburiyatlari bajarilishi yuzasidan tayyorlab, xalqaro tashkilotlarga taqdim eta oladigan ma’ruza qanday ataladi? (bitta so‘z, ma’ruza turi)",
+   "w": "muqobil",
+   "len": 7,
+   "e": "Ombudsman davlatning inson huquqlari sohasidagi xalqaro majburiyatlari bajarilishi yuzasidan muqobil ma’ruza tayyorlashga va uni tegishli xalqaro tashkilotlarga taqdim etishga haqli.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 16-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-45",
+   "tur": "sl",
+   "q": "Bola huquqlari bo‘yicha vakil lavozimiga nomzod saylanish kuni kamida necha yoshga to‘lgan bo‘lishi kerak?",
+   "v": 25,
+   "mn": 18,
+   "mx": 45,
+   "tol": 0,
+   "e": "Bola huquqlari bo‘yicha vakil lavozimiga saylanish kuni 25 yoshga to‘lgan, kamida 5 yil O‘zbekistonda muqim yashayotgan fuqaro saylanishi mumkin.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Bola huquqlari bo‘yicha vakili (Bolalar ombudsmani) to‘g‘risida»gi Qonun 5-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-46",
+   "tur": "sl",
+   "q": "Saylov kodeksiga ko‘ra siyosiy partiyadan Qonunchilik palatasiga ko‘rsatilgan deputatlikka nomzodlarning kamida necha foizini ayollar tashkil etishi kerak?",
+   "v": 40,
+   "mn": 10,
+   "mx": 60,
+   "tol": 0,
+   "e": "Ayollar bir mandatli okruglar bo‘yicha ham, partiya ro‘yxati bo‘yicha ham partiyadan ko‘rsatilgan nomzodlarning kamida 40 foizini tashkil etishi kerak.",
+   "asos": "Saylov kodeksi 70-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-47",
+   "tur": "sl",
+   "q": "Ombudsman har yili hisobot yilidan keyingi yilning fevral oyining nechanchi kunidan kechiktirmay Oliy Majlis palatalariga o‘z faoliyati to‘g‘risida ma’ruza taqdim etadi?",
+   "v": 15,
+   "mn": 1,
+   "mx": 28,
+   "tol": 0,
+   "e": "Yillik ma’ruza hisobot yilidan keyingi yilning 15-fevralidan kechiktirmay taqdim etiladi va unda qiynoqqa solish hollarining oldini olish bo‘yicha ishlar ham aks ettiriladi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 14-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-48",
+   "tur": "tr",
+   "q": "Ombudsmanni saylash bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Prezident nomzodni Oliy Majlis palatalari ko‘rib chiqishi uchun kiritadi",
+    "Nomzod Qonunchilik palatasi va Senat majlislarida ko‘rib chiqiladi",
+    "Palatalar qarorni a’zolar umumiy sonining ko‘pchilik ovozi bilan qabul qiladi",
+    "Palatalarning qarorlari Prezidentga yuboriladi",
+    "Spiker va Senat Raisi imzolagan guvohnoma Ombudsmanga beriladi"
+   ],
+   "e": "Nomzodni Prezident kiritadi, palatalar uni o‘z majlislarida ko‘rib chiqib, umumiy son ko‘pchiligi bilan qaror qabul qiladi va qarorlar Prezidentga yuboriladi; saylangan Ombudsmanga Spiker va Senat Raisi imzolagan guvohnoma beriladi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 6-modda 2-qism, 3-qism, 4-qism; «O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 2-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-49",
+   "tur": "tr",
+   "q": "Zo‘ravonlikdan jabrlanuvchiga berilgan himoya orderining muddati sud tomonidan uzaytirilishigacha bo‘lgan bosqichlarni to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Ichki ishlar organi mansabdor shaxsi himoya orderini beradi",
+    "Xavf bartaraf etilmagani sababli jabrlanuvchi uzaytirish haqida ariza beradi",
+    "Ichki ishlar organi materiallar va iltimosnomani sudga yuboradi",
+    "Sud iltimosnomani yopiq sud majlisida ko‘rib chiqadi",
+    "Sudning uzaytirish haqidagi qarori darhol ijro etiladi"
+   ],
+   "e": "Order dastlab ichki ishlar organi tomonidan beriladi; xavf saqlansa, jabrlanuvchining arizasiga ko‘ra materiallar va iltimosnoma sudga yuboriladi, sud uni yopiq majlisda ko‘radi va uzaytirish haqidagi qaror darhol ijro etiladi.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 23-modda 4-qism, 7-qism; «Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 23-1-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-50",
+   "tur": "tr",
+   "q": "Tarbiya koloniyasidagi bolaning Bola huquqlari bo‘yicha vakilga bergan shikoyati ko‘rib chiqilish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Bola vakil nomiga yozma murojaat yozadi",
+    "Ma’muriyat murojaatni senzurasiz vakilga yuboradi",
+    "Vakil shikoyatni ko‘rib chiqib, holatlarni tekshiradi",
+    "Vakil huquqni tiklash tavsiyalarini tashkilotga yuboradi",
+    "Tashkilot vakilga asoslantirilgan javob yuboradi"
+   ],
+   "e": "Koloniyadagi bola murojaatini yozma yuboradi, ma’muriyat uni senzurasiz jo‘natadi; vakil tekshiruv o‘tkazib, buzilgan huquqni tiklash bo‘yicha tavsiyalarini yuboradi, tashkilot esa 1 oydan kechiktirmay asoslantirilgan javob beradi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Bola huquqlari bo‘yicha vakili (Bolalar ombudsmani) to‘g‘risida»gi Qonun 27-modda 1-qism, 2-qism; «O‘zbekiston Respublikasi Oliy Majlisining Bola huquqlari bo‘yicha vakili (Bolalar ombudsmani) to‘g‘risida»gi Qonun 28-modda 1-qism; «O‘zbekiston Respublikasi Oliy Majlisining Bola huquqlari bo‘yicha vakili (Bolalar ombudsmani) to‘g‘risida»gi Qonun 29-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-51",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra insonning huquq va erkinliklarini ta’minlash davlat uchun nima hisoblanadi?",
+   "o": [
+    "Davlatning oliy maqsadi",
+    "Davlatning ustuvor vazifasi",
+    "Davlat siyosatining asosi",
+    "Davlatning konstitutsiyaviy burchi"
+   ],
+   "c": 0,
+   "e": "Konstitutsiya inson huquq va erkinliklarini ta’minlashni davlatning oliy maqsadi deb belgilaydi. Bu qoida huquq va erkinliklar kafolatlari bobini ochadi va davlat faoliyatining yo‘nalishini belgilaydi.",
+   "asos": "Konstitutsiya 54-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-52",
+   "tur": "test",
+   "q": "Toshkentlik Usmonov Sardor tuman hokimligi qarori bilan buzilgan huquqini himoya qilish uchun hokimlikka shikoyat yozdi, jurnalistga murojaat qildi va advokat orqali muzokara boshladi. Konstitutsiyaga ko‘ra Sardorning bu yo‘lni tanlashi qanday baholanadi?",
+   "o": [
+    "Joiz emas, chunki huquqni himoya qilish sudning mutlaq vakolati hisoblanadi",
+    "Joiz, chunki qonunda taqiqlanmagan har qanday usul qo‘llanishi mumkin",
+    "Joiz emas, chunki avval sudga murojaat qilish majburiy hisoblanadi",
+    "Joiz, chunki hokimlik qarorlari ustidan sudga shikoyat qilinmaydi"
+   ],
+   "c": 1,
+   "e": "Har kim o‘z huquq va erkinliklarini qonunda taqiqlanmagan barcha usullar bilan himoya qilishga haqli, sud himoyasi esa bu usullardan biri bo‘lib, boshqa yo‘llarni istisno etmaydi. Davlat organlarining qarorlari ustidan sudga shikoyat qilish huquqi ham alohida kafolatlangan.",
+   "asos": "Konstitutsiya 55-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-53",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra shaxs insonning huquq va erkinliklarini himoya qiluvchi xalqaro organlarga qaysi shart bajarilganda murojaat etishga haqli?",
+   "o": [
+    "Ish birinchi instansiya sudida ko‘rib chiqilib, hal qiluv qarori chiqqanda",
+    "Oliy Majlisning Inson huquqlari bo‘yicha vakili rozilik berganda",
+    "Davlatning huquqiy himoyaga doir barcha ichki vositalari tugaganda",
+    "Sud qarori qonuniy kuchga kirgandan so‘ng 1 yil o‘tganda"
+   ],
+   "c": 2,
+   "e": "Xalqaro organlarga murojaat qilish huquqi qonunchilik va xalqaro shartnomalarga muvofiq hamda davlatning huquqiy himoyaga doir barcha ichki vositalaridan foydalanib bo‘lingan taqdirda vujudga keladi. Bitta sud instansiyasi yoki biror mansabdor shaxsning roziligi bu shartni almashtirmaydi.",
+   "asos": "Konstitutsiya 55-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-54",
+   "tur": "test",
+   "q": "Qonunchilikda nazarda tutilgan tadbirkor ayollarni qo‘llab-quvvatlash dasturi doirasida bank imtiyozli kreditni faqat ayollarga bermoqda. Tadbirkor Sultonov Jamshid buni jins bo‘yicha kamsitish deb hisobladi. Qonunchilikka ko‘ra bu dastur qanday baholanadi?",
+   "o": [
+    "Jins bo‘yicha bevosita kamsitish, dastur bekor qilinadi",
+    "Jins bo‘yicha bilvosita kamsitish, dastur bekor qilinishi kerak",
+    "Kamsitish emas, chunki kredit berish fuqarolik-huquqiy munosabat",
+    "Kamsitish emas, ayollar mavqeyini mustahkamlovchi ijobiy chora"
+   ],
+   "c": 3,
+   "e": "Xotin-qizlarning jamiyatdagi ijtimoiy mavqeyini mustahkamlashga qaratilgan ijobiy choralar jins bo‘yicha kamsitish hisoblanmaydi. Dasturning qonuniyligi kredit munosabatining turiga emas, aynan shu maqsadga bog‘liq.",
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 5-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-55",
+   "tur": "test",
+   "q": "Sudda Yusupov Bekzodning da’vosini ko‘rayotgan sudya javobgar tashkilot rahbarining yaqin qarindoshi ekani ma’lum bo‘ldi. Konstitutsiyaga ko‘ra bu holat qaysi talab buzilishiga olib keladi?",
+   "o": [
+    "Ishning xolis sud tomonidan ko‘rib chiqilishi",
+    "Ishning ochiq sud majlisida ko‘rib chiqilishi",
+    "Ishning qonundagi muddatlarda ko‘rib chiqilishi",
+    "Ishning hay’at tarkibida ko‘rib chiqilishi"
+   ],
+   "c": 0,
+   "e": "Buzilgan huquqni tiklash uchun ish vakolatli, mustaqil hamda xolis sud tomonidan ko‘rib chiqilishi kafolatlanadi. Sudyaning taraflardan biri bilan qarindoshligi uning xolisligiga shubha tug‘diradi, ish muddati yoki ochiqligi esa bu holatda daxldor emas.",
+   "asos": "Konstitutsiya 55-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-56",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra inson huquqlari bo‘yicha milliy institutlar huquq va erkinliklarni himoya qilishning mavjud shakllari va vositalariga nisbatan qanday rol o‘ynaydi?",
+   "o": [
+    "Mavjud shakl va vositalarning o‘rnini bosadi",
+    "Mavjud shakl va vositalarni to‘ldiradi",
+    "Mavjud shakl va vositalar ustidan nazorat qiladi",
+    "Mavjud shakl va vositalarni muvofiqlashtiradi"
+   ],
+   "c": 1,
+   "e": "Inson huquqlari bo‘yicha milliy institutlar himoyaning mavjud shakllari hamda vositalarini to‘ldiradi, ya’ni sud va boshqa organlarning o‘rnini bosmaydi va ular ustidan nazorat vakolatiga ega emas.",
+   "asos": "Konstitutsiya 56-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-57",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra Oliy Majlisning Inson huquqlari bo‘yicha vakili va uning o‘rinbosarini kim saylaydi?",
+   "o": [
+    "Oliy Majlisning Senati mustaqil ravishda",
+    "Oliy Majlisning Qonunchilik palatasi",
+    "Oliy Majlis palatalari birgalikda",
+    "O‘zbekiston Respublikasi Prezidenti"
+   ],
+   "c": 2,
+   "e": "Inson huquqlari bo‘yicha vakil va uning o‘rinbosarini saylash Qonunchilik palatasi va Senatning birgalikdagi vakolatlari qatoriga kiritilgan. Shu sababli bu masalani palatalardan biri alohida yoki Prezident hal qilmaydi.",
+   "asos": "Konstitutsiya 93-modda 1-qism 16-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-58",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra Oliy Majlisning Inson huquqlari bo‘yicha vakili qonun ijodkorligi jarayonida qanday huquqqa ega?",
+   "o": [
+    "Qabul qilingan qonunlarga veto qo‘yib, qayta ko‘rishni talab qiladi",
+    "Senat majlislarida qonunlarni ma’qullashda ovoz berishga haqli",
+    "Qonun loyihalarini mustaqil ravishda referendumga chiqaradi",
+    "Qonunchilik palatasiga qonunchilik takliflarini kiritishga haqli"
+   ],
+   "c": 3,
+   "e": "Vakil qonunchilik tashabbusi huquqi subyektlari qatorida emas, lekin qonunchilik takliflarini qonunchilik tashabbusi tartibida Qonunchilik palatasiga kiritishga haqli. Veto, palatada ovoz berish yoki referendum tayinlash unga berilmagan.",
+   "asos": "Konstitutsiya 98-modda 1-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-59",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra inson huquqlari bo‘yicha milliy institutlar inson huquqlari madaniyatini yuksaltirish bilan birga nimaga ko‘maklashadi?",
+   "o": [
+    "Fuqarolik jamiyatini rivojlantirishga",
+    "Jinoyat ishlarini tergov qilishga",
+    "Sud qarorlarini qayta ko‘rib chiqishga",
+    "Qonunlarni rasmiy sharhlab berishga"
+   ],
+   "c": 0,
+   "e": "Milliy institutlar fuqarolik jamiyatini rivojlantirishga va inson huquqlari madaniyatini yuksaltirishga ko‘maklashadi. Tergov, sud qarorlarini qayta ko‘rish va qonunlarni rasmiy sharhlash boshqa organlarning vakolatidir.",
+   "asos": "Konstitutsiya 56-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-60",
+   "tur": "test",
+   "q": "«Navro‘z Invest» AJ boshqaruv raisi o‘rinbosari lavozimiga eng yuqori malakali nomzod Yo‘ldosheva Kamola bo‘lsa-da, kuzatuv kengashi «rahbarlik erkaklar ishi» degan vaj bilan uning nomzodini ko‘rib chiqmadi. Qonunchilikka ko‘ra bu holat qanday baholanadi?",
+   "o": [
+    "Jins bo‘yicha bilvosita kamsitish",
+    "Jins bo‘yicha bevosita kamsitish",
+    "Gender siyosatiga doir vaqtinchalik maxsus chora",
+    "Kamsitish hisoblanmaydigan kasbiy tavsiya"
+   ],
+   "c": 1,
+   "e": "Nomzodni ochiqdan-ochiq jinsi sababli istisno etish huquqlarni tan olmaslikka qaratilgan farqlash bo‘lib, bevosita kamsitishdir. Bilvosita kamsitishda esa jinsga ishora qilmaydigan, lekin bir jinsni noqulay holatga tushiradigan mezon qo‘llaniladi.",
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 3-modda; Konstitutsiya 58-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-61",
+   "tur": "test",
+   "q": "«Oltin Vodiy» MChJ omborchi lavozimiga e’lon berib, nomzodlar bo‘yi kamida 180 sm bo‘lishini talab qildi. Lavozim og‘ir yuk ko‘tarish yoki shunga o‘xshash jismoniy xususiyatni talab qilmaydi. Qonunchilikka ko‘ra bu talab qanday baholanadi?",
+   "o": [
+    "Jins bo‘yicha bevosita kamsitish",
+    "Ish beruvchining kasbiy malakaga doir tavsiyasi",
+    "Jins bo‘yicha bilvosita kamsitish",
+    "Mehnatni muhofaza qilishdagi joiz farqlash"
+   ],
+   "c": 2,
+   "e": "Jinsga to‘g‘ridan-to‘g‘ri ishora qilmaydigan, lekin muayyan jinsdagi shaxslar uchun salbiy oqibatga olib kelishi mumkin bo‘lgan va ish uchun zarur bo‘lmagan talab bilvosita kamsitish hisoblanadi.",
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 3-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-62",
+   "tur": "test",
+   "q": "Qonunchilikka ko‘ra quyidagilardan qaysi biri jins bo‘yicha kamsitish hisoblanmaydi?",
+   "o": [
+    "Teng mehnat va malaka uchun har xil haq to‘lash",
+    "Oilaviy majburiyatlari sababli ishga qabul qilmaslik",
+    "Gender tengsizlikni ta’lim orqali targ‘ib etish",
+    "Qonun bo‘yicha muddatli harbiy xizmatga chaqirish"
+   ],
+   "c": 3,
+   "e": "Qonunda belgilangan tartibda muddatli harbiy xizmatga chaqirish jins bo‘yicha kamsitish hisoblanmaydigan holatlar ro‘yxatiga kiritilgan. Qolgan holatlar qonunda bevosita yoki bilvosita kamsitish shakllari sifatida ko‘rsatilgan.",
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 3-modda; «Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 5-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-63",
+   "tur": "test",
+   "q": "Qurbonova Gulnoza ishga qabul qilishda jinsi sababli kamsitilganini hisoblab, sudga da’vo bilan murojaat qilmoqchi. U davlat bojini to‘lashga mablag‘i yetmasligidan xavotirda. Qonunchilikka ko‘ra bu masala qanday hal qilinadi?",
+   "o": [
+    "Kamsitishga duchor etilgan shaxsdan davlat boji undirilmaydi",
+    "Davlat boji 50 foiz kamaytirilgan miqdorda undiriladi",
+    "Davlat boji to‘liq miqdorda oldindan to‘lanishi kerak",
+    "Davlat boji da’vo qanoatlantirilguncha kechiktiriladi"
+   ],
+   "c": 0,
+   "e": "Jins bo‘yicha bevosita yoki bilvosita kamsitishga duchor etilgan shaxs vakolatli organlarga yoki sudga murojaat qilganda undan davlat boji undirilmaydi. Bu qoida bojni kamaytirish yoki kechiktirish emas, undan to‘liq ozod qilishni nazarda tutadi.",
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 28-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-64",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra inson huquq va erkinliklari har kimga qachondan boshlab tegishli bo‘ladi?",
+   "o": [
+    "Voyaga yetganidan boshlab",
+    "Tug‘ilganidan boshlab",
+    "Pasport olganidan boshlab",
+    "16 yoshga to‘lganidan boshlab"
+   ],
+   "c": 1,
+   "e": "Konstitutsiya inson huquq va erkinliklari har kimga tug‘ilganidan boshlab tegishli ekanini belgilaydi. Voyaga yetish yoki hujjat olish huquqlarning paydo bo‘lishiga emas, ayrim huquqlarni mustaqil amalga oshirishga ta’sir qiladi.",
+   "asos": "Konstitutsiya 19-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-65",
+   "tur": "test",
+   "q": "Tuman hokimi o‘z qarori bilan yirik tadbirkorlarning farzandlarini davlat maktabiga navbatsiz qabul qilish imtiyozini belgiladi. Qonunda bunday imtiyoz nazarda tutilmagan. Konstitutsiyaga ko‘ra bu qaror qanday baholanadi?",
+   "o": [
+    "Konstitutsiyaga mos, hokim hududda imtiyoz berishga haqli",
+    "Konstitutsiyaga mos, agar qaror rasman e’lon qilingan bo‘lsa",
+    "Konstitutsiyaga zid, imtiyozlar qonunga muvofiq belgilanadi",
+    "Konstitutsiyaga zid, imtiyozlar Prezident farmoni bilan beriladi"
+   ],
+   "c": 2,
+   "e": "Konstitutsiyaga ko‘ra imtiyozlar qonunga muvofiq belgilanadi va ijtimoiy adolat prinsiplariga mos bo‘lishi shart. Hokim qarori bilan qonunda nazarda tutilmagan imtiyoz joriy etish bu talabga zid, qarorning e’lon qilinishi uni qonuniy qilmaydi.",
+   "asos": "Konstitutsiya 19-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-66",
+   "tur": "test",
+   "q": "Soliq organi bilan tadbirkor Tursunov Akmal o‘rtasidagi nizoda qonunchilikdagi 2 ta norma bir-biriga zid bo‘lib, ulardan biri Akmal uchun qulayroq. Konstitutsiyaga ko‘ra bu ziddiyat qanday hal qilinishi kerak?",
+   "o": [
+    "Keyinroq qabul qilingan norma qo‘llaniladi",
+    "Davlat budjeti manfaatiga talqin etiladi",
+    "Soliq organining tushuntirishi qo‘llaniladi",
+    "Ziddiyat inson foydasiga talqin etiladi"
+   ],
+   "c": 3,
+   "e": "Inson bilan davlat organlarining o‘zaro munosabatlarida yuzaga keladigan qonunchilikdagi barcha ziddiyatlar va noaniqliklar inson foydasiga talqin etiladi. Shu sababli nizo davlat organining talqini yoki budjet manfaati bo‘yicha hal qilinmaydi.",
+   "asos": "Konstitutsiya 20-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-67",
+   "tur": "test",
+   "q": "Mansabdor shaxs fuqaro Bobomurodov Alisherga: «Konstitutsiyadagi bu huquqingiz uni amalga oshirish tartibini belgilovchi alohida qonun qabul qilinmaguncha amal qilmaydi», dedi. Konstitutsiyaga ko‘ra mansabdor shaxsning fikri qanday baholanadi?",
+   "o": [
+    "Asossiz, insonning huquq va erkinliklari bevosita amal qiladi",
+    "Asosli, huquq tegishli qonun qabul qilinganidan keyin amal qiladi",
+    "Asosli, huquqni amalga oshirish hukumat qaroriga bog‘liq",
+    "Asossiz, Konstitutsiya normasi rasmiy sharhlangach amal qiladi"
+   ],
+   "c": 0,
+   "e": "Konstitutsiyada insonning huquq va erkinliklari bevosita amal qilishi belgilangan. Huquqni amalga oshirish tartibini batafsil belgilaydigan qonun yo‘qligi yoki normaning rasmiy sharhlanmagani uni amalga oshirishga to‘sqinlik qilmaydi.",
+   "asos": "Konstitutsiya 20-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-68",
+   "tur": "test",
+   "q": "Tuman hokimi o‘z qarori bilan tadbirkor Abdurahmonov Sanjarning chet elga chiqishini soliq qarzi uzilgunga qadar chekladi. Bu masala bo‘yicha sud qarori yo‘q. Konstitutsiyaga ko‘ra hokimning qarori qanday baholanadi?",
+   "o": [
+    "Konstitutsiyaga mos: soliq qarzi undirilishini hokim ta’minlaydi",
+    "Konstitutsiyaga zid: huquqni sud qarorisiz cheklash mumkin emas",
+    "Konstitutsiyaga mos, agar qarz miqdori katta bo‘lsa",
+    "Konstitutsiyaga zid: bunday cheklovni soliq organi qo‘llashi kerak"
+   ],
+   "c": 1,
+   "e": "Konstitutsiya va qonunlarda mustahkamlangan huquq va erkinliklar daxlsiz bo‘lib, ulardan sud qarorisiz mahrum etishga yoki ularni cheklab qo‘yishga hech kim haqli emas. Qarz miqdori yoki cheklovni qaysi organ qo‘llashi bu talabni o‘zgartirmaydi.",
+   "asos": "Konstitutsiya 20-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-69",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra insonning huquq va erkinliklari quyidagi qaysi maqsadda qonunga muvofiq cheklanishi mumkin?",
+   "o": [
+    "Davlat organlari obro‘sini himoya qilish maqsadida",
+    "Davlat budjeti xarajatlarini qisqartirish maqsadida",
+    "Aholining sog‘lig‘ini himoya qilish maqsadida",
+    "Mansabdor shaxslarni tanqiddan himoyalash maqsadida"
+   ],
+   "c": 2,
+   "e": "Huquq va erkinliklar qonunga muvofiq va konstitutsiyaviy tuzumni, aholining sog‘lig‘ini, ijtimoiy axloqni, boshqa shaxslarning huquqlarini himoya qilish, jamoat xavfsizligi va tartibini ta’minlash uchun zarur doirada cheklanishi mumkin. Organlar obro‘si yoki budjet tejami bunday maqsadlar qatorida yo‘q.",
+   "asos": "Konstitutsiya 21-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-70",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra oila jamiyatda qanday o‘rin tutadi?",
+   "o": [
+    "Jamiyatning boshlang‘ich birligi hisoblanadi",
+    "Jamiyatning ma’naviy negizi hisoblanadi",
+    "Davlatning tayanch instituti hisoblanadi",
+    "Jamiyatning asosiy bo‘g‘ini hisoblanadi"
+   ],
+   "c": 3,
+   "e": "Konstitutsiya oilani jamiyatning asosiy bo‘g‘ini deb e’lon qiladi va uni jamiyat hamda davlat muhofazasiga oladi.",
+   "asos": "Konstitutsiya 76-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-71",
+   "tur": "test",
+   "q": "Qashqadaryolik Ro‘ziyeva Nilufarning ota-onasi uni Nilufar rozi bo‘lmagan yigitga turmushga berishga qaror qilib, to‘y kunini belgiladi. Nilufar bunga qarshi. Konstitutsiyaga ko‘ra bu holat qanday baholanadi?",
+   "o": [
+    "Nikoh tuzilmaydi, nikohlanuvchining ixtiyoriy roziligi zarur",
+    "Nikoh tuziladi, ota-onaning roziligi yetarli hisoblanadi",
+    "Nikoh tuziladi, agar kuyov tomoni roziligini bergan bo‘lsa",
+    "Nikoh tuzilmaydi, ota-ona roziligi notarial tasdiqlanmagan"
+   ],
+   "c": 0,
+   "e": "Nikoh nikohlanuvchilarning ixtiyoriy roziligiga va teng huquqliligiga asoslanadi. Ota-onaning yoki boshqa tomonning roziligi kelinning o‘z roziligini almashtira olmaydi.",
+   "asos": "Konstitutsiya 76-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-72",
+   "tur": "test",
+   "q": "Karimov Farhod rafiqasi bilan ajrashgach, 15 yoshli o‘g‘li Sherzod onasi bilan qoldi. Farhod o‘g‘li alohida yashagani uchun uni boqish majburiyati faqat onaga o‘tdi, deb hisoblaydi. Konstitutsiyaga ko‘ra Farhodning majburiyati qanday?",
+   "o": [
+    "Sherzod 16 yoshga to‘lguniga qadar uni boqishga majbur",
+    "Sherzod voyaga yetguniga qadar uni boqishga majbur",
+    "Sherzod bilan birga yashamagani uchun majburiyati yo‘q",
+    "Sud qarori chiqqunga qadar boqish majburiyati yo‘q"
+   ],
+   "c": 1,
+   "e": "Ota-onalar farzandlarini voyaga yetguniga qadar boqishi va tarbiyasi haqida g‘amxo‘rlik qilishga majbur. Bu majburiyat ota-onaning nikohda bo‘lishi yoki bola bilan birga yashashiga bog‘liq emas.",
+   "asos": "Konstitutsiya 77-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-73",
+   "tur": "test",
+   "q": "Tuman maktab ta’limi bo‘limi yozgi oromgohga yo‘llanma berishda ota-onasi nikohda bo‘lmagan bolalarni ro‘yxatning oxiriga qo‘ydi. Konstitutsiyaga ko‘ra bu tartib qanday baholanadi?",
+   "o": [
+    "Konstitutsiyaga mos, navbat tartibini ta’lim bo‘limi o‘zi mustaqil belgilaydi",
+    "Konstitutsiyaga mos, agar otalik sud tartibida aniqlanmagan bo‘lsa",
+    "Konstitutsiyaga zid, farzandlar ota-onasining holatidan qat’i nazar teng",
+    "Konstitutsiyaga zid, navbat tartibini hokimlik belgilashi kerak"
+   ],
+   "c": 2,
+   "e": "Farzandlar ota-onasining nasl-nasabi va fuqarolik holatidan qat’i nazar qonun oldida teng. Ota-onaning nikohda bo‘lmagani bolaga nisbatan noqulay tartib belgilashga asos bo‘lmaydi.",
+   "asos": "Konstitutsiya 78-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-74",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra bolaning jismoniy, aqliy va madaniy jihatdan to‘laqonli rivojlanishi uchun eng yaxshi shart-sharoitlarni yaratish kimning majburiyati?",
+   "o": [
+    "Maktabning majburiyati",
+    "Mahallaning majburiyati",
+    "Homiylik fondlarining majburiyati",
+    "Davlatning majburiyati"
+   ],
+   "c": 3,
+   "e": "Bolaning huquqlari va qonuniy manfaatlarini ta’minlash, uning to‘laqonli rivojlanishi uchun eng yaxshi shart-sharoitlarni yaratish Konstitutsiyada davlatning majburiyati sifatida belgilangan.",
+   "asos": "Konstitutsiya 78-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-75",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra davlat tomonidan nimalar muhofaza qilinadi?",
+   "o": [
+    "Onalik, otalik va bolalik",
+    "Onalik hamda bolalik",
+    "Otalik hamda keksalik",
+    "Nikoh, onalik va bolalik"
+   ],
+   "c": 0,
+   "e": "Yangi tahrirdagi Konstitutsiya onalik va bolalik bilan bir qatorda otalikni ham davlat muhofazasiga oldi.",
+   "asos": "Konstitutsiya 78-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-76",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra davlat yoshlarning qaysi huquqlarini amalga oshirish uchun shart-sharoitlar yaratadi?",
+   "o": [
+    "Davlat mukofotlarini olishga bo‘lgan huquqlari",
+    "Uy-joyga va ishga joylashishga bo‘lgan huquqlari",
+    "Imtiyozli kredit olishga bo‘lgan huquqlari",
+    "Harbiy xizmatdan ozod bo‘lishga bo‘lgan huquqlari"
+   ],
+   "c": 1,
+   "e": "Davlat yoshlarning ta’lim olishga, sog‘lig‘ini saqlashga, uy-joyga, ishga joylashishga, bandlik va dam olishga bo‘lgan huquqlarini amalga oshirish uchun shart-sharoitlar yaratadi. Mukofot, kredit yoki harbiy xizmatdan ozod bo‘lish bu ro‘yxatda yo‘q.",
+   "asos": "Konstitutsiya 79-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-77",
+   "tur": "test",
+   "q": "Pensiyadagi Nazarova Zulayho kasal bo‘lib qoldi. Uning 35 yoshli, sog‘lom va ishlaydigan o‘g‘li Baxtiyor onasiga yordam berishdan bosh tortib, buni davlatning vazifasi deb hisoblaydi. Konstitutsiyaga ko‘ra Baxtiyorning fikri qanday baholanadi?",
+   "o": [
+    "Asosli, keksalar haqida g‘amxo‘rlik qilish davlat zimmasiga yuklangan",
+    "Asosli, ona pensiya olgani uchun farzandning majburiyati tugaydi",
+    "Asossiz, voyaga yetgan mehnatga layoqatli farzand bu majburiyatni bajaradi",
+    "Asossiz, ammo bu majburiyat sud qarori bilan belgilangandagina amal qiladi"
+   ],
+   "c": 2,
+   "e": "Voyaga yetgan mehnatga layoqatli farzandlar o‘z ota-onalari haqida g‘amxo‘rlik qilishga majbur. Davlatning keksalar huquqlarini himoya qilishi yoki onaning pensiya olishi farzandning konstitutsiyaviy majburiyatini bekor qilmaydi.",
+   "asos": "Konstitutsiya 80-modda; Konstitutsiya 57-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-78",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra fuqarolarning huquqlari va erkinliklariga, Konstitutsiya va qonunlarga rioya etilishining kafili kim?",
+   "o": [
+    "O‘zbekiston Respublikasi Konstitutsiyaviy sudi",
+    "O‘zbekiston Respublikasi Bosh prokurori",
+    "Oliy Majlisning Inson huquqlari bo‘yicha vakili",
+    "O‘zbekiston Respublikasining Prezidenti"
+   ],
+   "c": 3,
+   "e": "Konstitutsiya Prezidentni fuqarolarning huquqlari va erkinliklariga, Konstitutsiya va qonunlarga rioya etilishining kafili deb belgilaydi. Boshqa organlar bu sohada o‘z vakolatlari doirasida faoliyat ko‘rsatadi.",
+   "asos": "Konstitutsiya 109-modda 1-qism 1-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-79",
+   "tur": "test",
+   "q": "Rahimov Otabek o‘z ishida sud qo‘llagan qonun normasini Konstitutsiyaga zid deb hisoblaydi. Ish yuqori instansiyalarda ham ko‘rib chiqildi, sud orqali himoyaning boshqa vositalari tugadi. Konstitutsiyaga ko‘ra Otabek qanday yo‘l tutishga haqli?",
+   "o": [
+    "Qonunning Konstitutsiyaga muvofiqligi haqida Konstitutsiyaviy sudga shikoyat qilish",
+    "Qonunni bekor qilish to‘g‘risida Oliy sud Plenumiga ariza bilan murojaat qilish",
+    "Qonunni bekor qilish uchun referendum o‘tkazishni talab qilib murojaat qilish",
+    "Normaning Konstitutsiyaga zidligini tuman sudida da’vo tartibida aniqlatish"
+   ],
+   "c": 0,
+   "e": "Fuqarolar sud orqali himoyaning boshqa barcha vositalaridan foydalanib bo‘lgach, ko‘rib chiqilishi tugallangan muayyan ishda o‘ziga nisbatan qo‘llanilgan qonunning Konstitutsiyaga muvofiqligi haqida Konstitutsiyaviy sudga shikoyat qilishga haqli.",
+   "asos": "Konstitutsiya 133-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-80",
+   "tur": "test",
+   "q": "Ota-onasi avtohalokatda vafot etgach, 13 yoshli Toshpo‘latov Jahongir va 16 yoshli opasi Malika qarindoshlari qaramog‘iga olinmoqda. Qonunchilikka ko‘ra ularga nisbatan qanday joylashtirish shakli belgilanadi?",
+   "o": [
+    "Jahongirga homiylik, Malikaga vasiylik",
+    "Jahongirga vasiylik, Malikaga homiylik",
+    "Ikkala bolaga nisbatan ham vasiylik",
+    "Ikkala bolaga nisbatan ham homiylik"
+   ],
+   "c": 1,
+   "e": "Vasiylik 14 yoshga to‘lmagan, homiylik esa 14 yoshdan 18 yoshgacha bo‘lgan bolalarga nisbatan belgilanadi. Shu sababli 13 yoshli Jahongirga vasiylik, 16 yoshli Malikaga homiylik belgilanadi.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 3-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-81",
+   "tur": "test",
+   "q": "16 yoshli Qodirov Islomga nisbatan jinoyat ishi qo‘zg‘atildi. Tergov davomida Islom va uning onasi himoyachidan voz kechishlarini yozma ravishda bildirishdi. Qonunchilikka ko‘ra bu voz kechish qanday oqibatga olib keladi?",
+   "o": [
+    "Voz kechish qabul qilinadi, ish himoyachisiz yuritiladi",
+    "Voz kechish sud muhokamasi bosqichida haqiqiy bo‘ladi",
+    "Voz kechish haqiqiy emas, himoyachi ishtiroki shart",
+    "Voz kechish tergovchi qarori bilan qabul qilinadi"
+   ],
+   "c": 2,
+   "e": "Voyaga yetmagan shaxsning jinoyatlari haqidagi ishlarda sudga qadar ish yuritish va sud muhokamasining barcha bosqichlarida himoyachi ishtiroki shart. Bolaning va uning qonuniy vakillarining himoyachidan voz kechishi haqiqiy emas deb hisoblanadi.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 11-1-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-82",
+   "tur": "test",
+   "q": "Sobirova Feruzaning arizasiga tuman hokimligi 3 oy davomida hech qanday javob bermadi. Feruza sudga shikoyat qilmoqchi, hokimlik vakili esa sudga faqat chiqarilgan qaror ustidan shikoyat qilish mumkin, deydi. Konstitutsiyaga ko‘ra Feruzaning shikoyati qanday baholanadi?",
+   "o": [
+    "Ko‘rilmaydi, shikoyat obyekti yozma qaror bo‘lishi kerak",
+    "Ko‘riladi, agar hokimlik javobi 6 oydan ortiq kechiksa",
+    "Ko‘rilmaydi, sudga murojaatdan avval yuqori turuvchi organga borish shart",
+    "Ko‘riladi, harakatsizlik ustidan ham sudga shikoyat kafolatlangan"
+   ],
+   "c": 3,
+   "e": "Konstitutsiya davlat organlari va ular mansabdor shaxslarining qonunga xilof qarorlari bilan bir qatorda harakatlari va harakatsizligi ustidan ham sudga shikoyat qilish huquqini kafolatlaydi.",
+   "asos": "Konstitutsiya 55-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-83",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra davlat aholining ijtimoiy jihatdan ehtiyojmand toifalariga nisbatan qaysi maqsadga qaratilgan choralarni ko‘radi?",
+   "o": [
+    "Asosiy ehtiyojlarini mustaqil ta’minlash imkoniyatini kengaytirish",
+    "Barcha hayotiy ehtiyojlarini to‘liq davlat hisobidan qoplab berish",
+    "Ularni soliq va boshqa majburiy to‘lovlardan muddatsiz ozod etish",
+    "Ularni davlat tomonidan belgilangan ishlarga doimiy biriktirish"
+   ],
+   "c": 0,
+   "e": "Davlat ehtiyojmand toifalarning turmush sifatini oshirish, jamiyat hayotida to‘laqonli ishtirok etishi uchun shart-sharoit yaratish va asosiy hayotiy ehtiyojlarini mustaqil ravishda ta’minlash imkoniyatlarini kengaytirishga qaratilgan choralar ko‘radi.",
+   "asos": "Konstitutsiya 57-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-84",
+   "tur": "test",
+   "q": "Tuman hokimi ichki ko‘rsatma berib, hokim o‘rinbosarlari lavozimiga faqat erkak nomzodlar tavsiya etilishini talab qildi. Konstitutsiyaga ko‘ra bu ko‘rsatma qanday baholanadi?",
+   "o": [
+    "Konstitutsiyaga mos: kadrlarni tanlash hokimning mutlaq vakolati",
+    "Konstitutsiyaga zid: davlat boshqaruvida teng imkoniyat ta’minlanadi",
+    "Konstitutsiyaga mos, agar ko‘rsatma rasman e’lon qilinmagan bo‘lsa",
+    "Konstitutsiyaga zid: hokim o‘rinbosarlarini Prezident lavozimga tayinlaydi"
+   ],
+   "c": 1,
+   "e": "Davlat xotin-qizlar va erkaklarga jamiyat hamda davlat ishlarini boshqarishda teng huquq va imkoniyatlarni ta’minlaydi. Nomzodlarni jinsiga qarab cheklash bu kafolatga zid, ko‘rsatmaning ichki xususiyati uni oqlamaydi.",
+   "asos": "Konstitutsiya 58-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-85",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra davlat nogironligi bo‘lgan shaxslarga nisbatan qanday majburiyatni bajaradi?",
+   "o": [
+    "Ularni har qanday soliqdan butunlay ozod qiladi",
+    "Ularni davlat xizmatiga tanlov o‘tkazmasdan qabul qiladi",
+    "Ishga joylashishiga va ta’lim olishiga ko‘maklashadi",
+    "Ularga uy-joyni navbatsiz va bepul ajratadi"
+   ],
+   "c": 2,
+   "e": "Davlat nogironligi bo‘lgan shaxslarning obyekt va xizmatlardan to‘laqonli foydalanishi uchun shart-sharoit yaratadi, ishga joylashishiga, ta’lim olishiga ko‘maklashadi. Soliqdan butunlay ozod qilish yoki tanlovsiz qabul qilish Konstitutsiyada nazarda tutilmagan.",
+   "asos": "Konstitutsiya 57-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-86",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra inson huquqlari bo‘yicha milliy institutlar faoliyatini tashkil etish uchun shart-sharoitlarni davlat yaratadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Davlat inson huquqlari bo‘yicha milliy institutlar faoliyatini tashkil etish uchun shart-sharoitlar yaratadi; bu ularning himoyaning mavjud vositalarini to‘ldirish vazifasini amalga oshirishiga xizmat qiladi.",
+   "asos": "Konstitutsiya 56-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-87",
+   "tur": "tf",
+   "q": "Mahalla fuqarolar yig‘ini raisi Malikova Zarinaga qonunchilikda nazarda tutilmagan bo‘lsa-da, ko‘chani obodonlashtirish uchun har oy pul to‘lash majburiyatini yukladi, Zarina bunga rozilik bermagan. Konstitutsiyaga ko‘ra bunday majburiyat yuklash mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Konstitutsiyaga ko‘ra hech kimga uning roziligisiz qonunchilikda belgilanmagan majburiyat yuklatilishi mumkin emas. Zarina rozilik bermagan va bunday to‘lov qonunchilikda nazarda tutilmagan.",
+   "asos": "Konstitutsiya 21-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-11-88",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra nikoh nikohlanuvchilarning teng huquqliligiga asoslanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Nikoh O‘zbekiston xalqining an’anaviy oilaviy qadriyatlariga, nikohlanuvchilarning ixtiyoriy roziligiga va teng huquqliligiga asoslanadi.",
+   "asos": "Konstitutsiya 76-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-89",
+   "tur": "tf",
+   "q": "Tuman hokimi yig‘ilishda: «Ota-onasining vasiyligidan mahrum bo‘lgan bolalarni boqish va tarbiyalash faqat davlatning ishi, jamoatchilik bunga aralashmasin», dedi. Hokimning fikri Konstitutsiyaga mos.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Yetim bolalarni va ota-onasining vasiyligidan mahrum bo‘lgan bolalarni boqish, tarbiyalash, ta’lim olishini ta’minlash davlat bilan birga jamiyat zimmasiga ham yuklangan. Shu sababli jamoatchilikni bu ishdan chetlatish Konstitutsiyaga zid.",
+   "asos": "Konstitutsiya 77-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-11-90",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra davlat yoshlarning shaxsiy va siyosiy huquqlari bilan bir qatorda ekologik huquqlari himoya qilinishini ham ta’minlaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Davlat yoshlarning shaxsiy, siyosiy, iqtisodiy, ijtimoiy, madaniy, ekologik huquqlari himoya qilinishini ta’minlaydi va ularning jamiyat hamda davlat hayotida faol ishtirok etishini rag‘batlantiradi.",
+   "asos": "Konstitutsiya 79-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-91",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra davlat nogironligi bo‘lgan shaxslarga zarur axborotni qanday olish imkoniyatini ta’minlaydi? (bitta so‘z)",
+   "w": "to‘sqinliksiz",
+   "len": 12,
+   "e": "Davlat nogironligi bo‘lgan shaxslarga ular uchun zarur bo‘lgan axborotni to‘sqinliksiz olish imkoniyatini ta’minlaydi, ya’ni axborotga kirishdagi jismoniy va boshqa to‘siqlar bartaraf etilishi lozim.",
+   "asos": "Konstitutsiya 57-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-92",
+   "tur": "yoz",
+   "q": "Konstitutsiyada Oliy Majlisning Inson huquqlari bo‘yicha vakili qavs ichida qanday nom bilan ham ataladi? (bitta so‘z)",
+   "w": "ombudsman",
+   "len": 9,
+   "e": "Konstitutsiya qonunchilik takliflarini kiritishga haqli subyektlarni sanab o‘tishda Oliy Majlisning Inson huquqlari bo‘yicha vakilini qavs ichida ombudsman deb ham ataydi.",
+   "asos": "Konstitutsiya 98-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-93",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra davlat va jamiyat yetim bolalarni boqish va tarbiyalashni ta’minlash maqsadida qanday faoliyatni rag‘batlantiradi? (bitta so‘z)",
+   "w": "xayriya",
+   "len": 7,
+   "e": "Davlat va jamiyat yetim bolalar hamda ota-onasining vasiyligidan mahrum bo‘lgan bolalarni boqish, tarbiyalash va kamol toptirishni ta’minlaydi, shu maqsadda xayriya faoliyatini rag‘batlantiradi.",
+   "asos": "Konstitutsiya 77-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-94",
+   "tur": "sl",
+   "q": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonunga ko‘ra shaxs necha yoshga to‘lgunga qadar bola hisoblanadi?",
+   "v": 18,
+   "mn": 10,
+   "mx": 25,
+   "tol": 0,
+   "e": "Qonunda bola deb 18 yoshga to‘lgunga, ya’ni voyaga yetgunga qadar bo‘lgan shaxs tushuniladi.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 3-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-95",
+   "tur": "sl",
+   "q": "Konstitutsiyaning «Inson hamda fuqaroning huquq va erkinliklari kafolatlari» bobi nechta moddadan iborat?",
+   "v": 5,
+   "mn": 1,
+   "mx": 15,
+   "tol": 0,
+   "e": "Bu bob 54-moddadan 58-moddagacha bo‘lgan 5 ta moddani qamrab oladi.",
+   "asos": "Konstitutsiya X bob",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-96",
+   "tur": "sl",
+   "q": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonunga ko‘ra necha yoshdan katta bola ma’lumotlarni bilgan holda tibbiy aralashuvga ixtiyoriy rozilik berish yoki uni rad etish huquqiga ega?",
+   "v": 14,
+   "mn": 6,
+   "mx": 18,
+   "tol": 0,
+   "e": "Bolaning sog‘lig‘ini saqlash huquqi kafolatlari qatorida 14 yoshdan katta bolaga tibbiy aralashuvga ongli ravishda ixtiyoriy rozilik berish yoki undan bosh tortish huquqi berilgan.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 22-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-97",
+   "tur": "tr",
+   "q": "Quyidagi qoidalarni Konstitutsiyaning «Inson hamda fuqaroning huquq va erkinliklari kafolatlari» bobida joylashish tartibida joylashtiring.",
+   "o": [
+    "Davlatning huquq va erkinliklarni ta’minlash majburiyati",
+    "Huquq va erkinliklarni sud orqali himoya qilish",
+    "Inson huquqlari bo‘yicha milliy institutlar",
+    "Ijtimoiy ehtiyojmand toifalar huquqlarining himoyasi",
+    "Xotin-qizlar va erkaklarning teng huquqliligi"
+   ],
+   "e": "Bob davlatning huquq va erkinliklarni ta’minlash majburiyati bilan boshlanadi, so‘ng himoya usullari va sud himoyasi, milliy institutlar, ehtiyojmand toifalar himoyasi keladi; bob jinslar tengligi bilan yakunlanadi.",
+   "asos": "Konstitutsiya 54-modda; Konstitutsiya 55-modda; Konstitutsiya 56-modda; Konstitutsiya 57-modda; Konstitutsiya 58-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-98",
+   "tur": "tr",
+   "q": "Quyidagi qoidalarni Konstitutsiyaning «Oila, bolalar va yoshlar» bobida joylashish tartibida joylashtiring.",
+   "o": [
+    "Nikohning asoslari",
+    "Farzandlarni boqish va tarbiyalash majburiyati",
+    "Bola huquqlariga oid davlat majburiyatlari",
+    "Yoshlar huquqlarining himoyasi",
+    "Ota-onalar haqida g‘amxo‘rlik"
+   ],
+   "e": "Bob oila va nikoh asoslaridan boshlanib, ota-onalarning farzandlar oldidagi majburiyati, bolalar huquqlari, yoshlarga oid kafolatlar bilan davom etadi va farzandlarning ota-onalar haqida g‘amxo‘rligi bilan yakunlanadi.",
+   "asos": "Konstitutsiya 76-modda; Konstitutsiya 77-modda; Konstitutsiya 78-modda; Konstitutsiya 79-modda; Konstitutsiya 80-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-99",
+   "tur": "tr",
+   "q": "Konstitutsiyaning quyidagi boblarini joylashish tartibida joylashtiring.",
+   "o": [
+    "Umumiy qoidalar",
+    "Fuqarolik",
+    "Shaxsiy huquq va erkinliklar",
+    "Inson hamda fuqaroning huquq va erkinliklari kafolatlari",
+    "Oila, bolalar va yoshlar"
+   ],
+   "e": "2-bo‘lim umumiy qoidalar va fuqarolik boblari bilan boshlanadi, keyin huquq va erkinliklar turlari, so‘ng ularning kafolatlari bobi keladi. «Oila, bolalar va yoshlar» bobi 3-bo‘limda joylashgan.",
+   "asos": "Konstitutsiya V bob; Konstitutsiya VI bob; Konstitutsiya VII bob; Konstitutsiya X bob; Konstitutsiya XIV bob",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-11-100",
+   "tur": "tr",
+   "q": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonunga ko‘ra genderga oid audit bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Genderga oid auditning 3 yillik rejasi tasdiqlanadi",
+    "Kasaba uyushmalari federatsiyasi davlat organida audit o‘tkazadi",
+    "Audit natijalari bo‘yicha axborot va takliflar respublika komissiyasiga yuboriladi",
+    "Respublika komissiyasi axborot va takliflarni 1 oy ichida ko‘rib chiqadi",
+    "Komissiya chora-tadbirlarni belgilab, ularning amalga oshirilishini nazorat qiladi"
+   ],
+   "e": "Audit tasdiqlangan 3 yillik rejaga asosan Kasaba uyushmalari federatsiyasi tomonidan o‘tkaziladi, natijalar 10 ish kunidan kechiktirmay respublika komissiyasiga yuboriladi. Komissiya ularni 1 oy ichida ko‘rib chiqib, chora-tadbirlarni belgilaydi va ijrosini nazorat qiladi.",
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 8-2-modda 1-qism, 4-qism, 5-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "kh-11-k1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Samarqandlik 14 yoshli Toshmatova Gulnoza otasi boshqa shaharga ketganidan keyin onasi bilan yashaydi. Onasi otadan keladigan aliment pulini o‘ziga sarflab, Gulnozani maktabga yubormay qo‘ydi va uyda yetarli oziq-ovqat bo‘lmayapti. Gulnoza tuman vasiylik va homiylik organiga o‘zi yozma ariza bilan murojaat qilib, yordam so‘radi. Organ mutaxassisi arizani qaytarib berdi: «Sen 14 yoshdasan, to‘liq muomala layoqating yo‘q, ariza ota-onang orqali kelishi kerak». Gulnozaning amakisi esa «oilaviy ishga davlat aralashmaydi», deb uni tinchlantirmoqchi.",
+   "savollar": [
+    "Vasiylik va homiylik organi Gulnozaning arizasini qaytarishga haqli edimi?",
+    "Organ bu holatda qanday yo‘l tutishi kerak edi?"
+   ],
+   "irac": {
+    "muammo": "To‘liq muomala layoqatiga ega bo‘lmagan bola ota-onasi o‘z majburiyatlarini bajarmayotgani ustidan vasiylik va homiylik organiga mustaqil murojaat qila oladimi va organ bunday murojaatni ko‘rmasdan qoldirishi mumkinmi?",
+    "norma": "Konstitutsiyaning 77-moddasi 1-qismiga ko‘ra ota-onalar farzandlarini voyaga yetgunga qadar boqishi, ularning tarbiyasi va ta’lim olishi haqida g‘amxo‘rlik qilishga majbur. «Bola huquqlarining kafolatlari to‘g‘risida»gi Qonunning 11-moddasi 5-qismiga ko‘ra ota-ona bolaga ta’minot, tarbiya va ta’lim berish majburiyatlarini bajarmaganda bola vasiylik va homiylik organiga mustaqil murojaat qilishga haqli va bunday murojaatlarni bola to‘liq muomala layoqatiga ega emasligi sababli ko‘rmasdan qoldirishga yo‘l qo‘yilmaydi; 6-qismiga ko‘ra organ bunday ma’lumot olganda bolaning huquqlarini himoya qilish choralarini ko‘rishi shart.",
+    "tahlil": "Onasi aliment mablag‘ini bolaga sarflamayapti, uni maktabga yubormayapti va oziq-ovqat bilan ta’minlamayapti, ya’ni ta’minot, tarbiya va ta’lim berish majburiyatlari bajarilmayapti. Bunday holatda qonun bolaning o‘ziga vasiylik organiga murojaat qilish huquqini beradi va layoqat yetishmasligini rad etish asosi sifatida taqiqlaydi. Mutaxassisning «ariza ota-ona orqali kelsin» degan talabi amalda arizani huquq buzayotgan shaxsning o‘ziga yuborish bilan teng. Amakining «oilaviy ish» degan fikri ham asossiz, chunki bola huquqlarini himoya qilish qonunda vasiylik organining majburiyati qilib belgilangan.",
+    "xulosa": "Organ arizani qaytarishga haqli emas edi. U Gulnozaning murojaatini ko‘rib chiqishi, oiladagi sharoitni o‘rganishi va bolaning ta’minot, ta’lim olish huquqlarini tiklash bo‘yicha zarur choralarni ko‘rishi shart."
+   },
+   "baholash": [
+    {
+     "bosqich": "I",
+     "mezon": "Bolaning mustaqil murojaat huquqi va organ majburiyati muammosini aniqlagan",
+     "ball": 2
+    },
+    {
+     "bosqich": "R",
+     "mezon": "Konstitutsiya 77-moddasi va Qonunning 11-moddasi 5–6-qismlarini ko‘rsatgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "A",
+     "mezon": "Ota-ona majburiyatlari bajarilmaganini va layoqat vajining asossizligini faktlar bilan tahlil qilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "C",
+     "mezon": "Rad etish noqonuniyligi va organ ko‘rishi kerak bo‘lgan choralarni aniq bayon etgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 77-modda 1-qism; «Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 11-modda 5-qism, 6-qism"
+  },
+  {
+   "id": "kh-11-k2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Jizzaxlik Haydarov Rustamning xonadoniga tuman kommunal xizmat ko‘rsatish bo‘limi 2 yildan beri issiq suv ulashni asossiz rad etib kelmoqda. Rustam bo‘lim boshlig‘ining oxirgi rad javobini olganidan keyin og‘ir kasallik sababli 4 oy kasalxonada yotdi, buni tibbiy ma’lumotnoma tasdiqlaydi. U oxirgi qarordan 1 yil 2 oy o‘tib Ombudsmanga yozma shikoyat yubordi va unga ma’lumotnomani ilova qildi. Ombudsman Devoni xodimi «1 yillik muddat o‘tgan» deb shikoyatni ko‘rmasdan qaytardi. Bundan tashqari, u shikoyat nusxasini Rustamning ismi va manzili bilan birga bo‘limga «ma’lumot uchun» yuborgan. Shundan so‘ng bo‘lim boshlig‘i Rustamga qo‘ng‘iroq qilib, shikoyatini qaytarib olmasa, uy-joy hujjatlarini tekshirtirishini aytdi.",
+   "savollar": [
+    "Shikoyatni muddat o‘tgani sababli ko‘rmasdan qaytarish asoslimi?",
+    "Devon xodimi va bo‘lim boshlig‘ining harakatlari qanday baholanadi?"
+   ],
+   "irac": {
+    "muammo": "Uzrli sabab bilan 1 yillik muddat o‘tkazib yuborilganda Ombudsman shikoyatni ko‘rishi mumkinmi, shikoyatchining shaxsiy ma’lumotlarini uning roziligisiz oshkor qilish va shikoyat uchun unga bosim o‘tkazish qonunga muvofiqmi?",
+    "norma": "«Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonunning 20-moddasiga ko‘ra Ombudsman oxirgi qaror qabul qilingan paytdan 1 yil ichida berilgan shikoyatlarni ko‘radi, uzrli sabablar bilan o‘tkazib yuborilgan muddat esa Ombudsman tomonidan tiklanishi mumkin. 25-moddaning 1-qismiga ko‘ra Ombudsmanga murojaat qilgan shaxs bu uchun ta’qib qilinishi yoki huquqlari cheklanishi mumkin emas; 3-qismiga ko‘ra tekshiruvda ma’lum bo‘lgan murojaat etuvchining shaxsiga doir ma’lumotlar uning roziligisiz oshkor qilinmaydi. 42-moddaning 4-qismiga ko‘ra Ombudsman faoliyatiga to‘sqinlik qilish javobgarlikka sabab bo‘ladi.",
+    "tahlil": "Rustam himoyaning boshqa vositasidan foydalangan, shuning uchun muddat oxirgi rad javobidan hisoblanadi va u 2 oyga o‘tib ketgan. Biroq 4 oylik kasalxonada davolanish tibbiy hujjat bilan tasdiqlangan uzrli sabab bo‘lib, shikoyatga ilova qilingan; Devon xodimi muddatni tiklash masalasini ko‘rmasdan, faqat muddat o‘tganini asos qilgan. Shikoyat nusxasini Rustamning ismi va manzili bilan shikoyat qilinayotgan bo‘limga yuborish uning roziligisiz shaxsiy ma’lumotlarni oshkor qilishdir. Bo‘lim boshlig‘ining tekshiruv bilan qo‘rqitishi shikoyat uchun ta’qib bo‘lib, shikoyatni qaytarib olishga majburlashga qaratilgan.",
+    "xulosa": "Shikoyatni qaytarish asossiz: uzrli sabab mavjud, muddat tiklanib, shikoyat mazmunan ko‘rilishi kerak. Devon xodimi shaxsiy ma’lumotlarni oshkor qilib qonunni buzgan, bo‘lim boshlig‘ining bosimi esa ta’qib taqiqini buzadi; aybdor shaxslar belgilangan tartibda javobgar bo‘ladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "I",
+     "mezon": "Muddatni tiklash, ma’lumot maxfiyligi va ta’qib masalalarini ajratib aniqlagan",
+     "ball": 2
+    },
+    {
+     "bosqich": "R",
+     "mezon": "Qonunning 20, 25 va 42-moddalarini to‘g‘ri qo‘llagan",
+     "ball": 3
+    },
+    {
+     "bosqich": "A",
+     "mezon": "Muddat hisobini, uzrli sabab va har bir buzilishni faktlar bilan tahlil qilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "C",
+     "mezon": "Muddat tiklanishi va har bir shaxs harakatining noqonuniyligi haqida aniq xulosa bergan",
+     "ball": 2
+    }
+   ],
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 20-modda 1-qism, 2-qism; «O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 25-modda 1-qism, 3-qism; «O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 42-modda 4-qism"
+  },
+  {
+   "id": "kh-11-k3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Buxorolik Rajabova Dildora dushanba kuni ichki ishlar organiga ariza berib, eri Rajabov Otabek uni ov miltig‘i bilan qo‘rqitib, «ajrashsang, o‘ldiraman» deb tahdid qilayotganini aytdi. Profilaktika inspektori Qobilov Sherzod «avval oilani yarashtirish kerak» deb, himoya orderini faqat payshanba kuni 30 kunga rasmiylashtirdi. Orderda Otabekka faqat Dildora bilan aloqa qilish taqiqlandi, ruxsatnomasi bor ov miltig‘i esa uyda qoldi. Inspektor tahdid holati bo‘yicha boshqa hech qanday chora ko‘rmadi. 30 kun o‘tgach ham Otabek telefon orqali tahdidlarini davom ettirdi. Dildora orderni uzaytirishni so‘raganda, Sherzod «order bir marta beriladi, uzaytirish nazarda tutilmagan» deb rad etdi.",
+   "savollar": [
+    "Himoya orderi qonunda belgilangan muddatda va to‘liq mazmunda berilganmi?",
+    "Uzaytirishni rad etish qonuniymi va Dildora qanday yo‘l tutishi mumkin?",
+    "O‘ldirish bilan qo‘rqitish holati bo‘yicha inspektor nima qilishi kerak edi?"
+   ],
+   "dastlabki_xulosa": "Order kechikib berilgan va qurolga oid cheklov kiritilmagan. Uzaytirishni rad etish asossiz: Dildora arizasi bilan masala jinoyat ishlari bo‘yicha sudga yuborilishi kerak. Tahdid jinoyat belgilariga ega bo‘lgani uchun materiallar huquqni muhofaza qiluvchi organga yuborilishi lozim edi.",
+   "irac": {
+    "muammo": "Ichki ishlar organi himoya orderini qonunda belgilangan muddat va mazmunda berganmi, orderni uzaytirishni rad etish mumkinmi va jinoyat belgilari bo‘lgan tahdid holatida qanday choralar ko‘riladi?",
+    "norma": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonunning 23-moddasi 4-qismiga ko‘ra mas’ul ichki ishlar organi mansabdor shaxsi tazyiq va zo‘ravonlik fakti yoki xavfi aniqlangan paytdan 24 soat ichida himoya orderini 30 kungacha muddatga beradi; 7-qismiga ko‘ra xavf bartaraf etilmagan bo‘lsa, orderning muddati jabrlanuvchi arizasiga ko‘ra jinoyat ishlari bo‘yicha sud tomonidan ko‘pi bilan 1 yilgacha uzaytirilishi mumkin; 8-qismiga ko‘ra uzaytirishni rad etish ustidan sudga shikoyat qilinadi. 23-1-moddaga ko‘ra ichki ishlar organi jabrlanuvchi arizasi bo‘yicha 1 ish kuni ichida materiallar va iltimosnomani sudga yuboradi. 26-moddaning 1-qismiga ko‘ra orderda qurolni (xizmat quroli bundan mustasno) saqlash va olib yurishni cheklash yoki taqiqlash nazarda tutilishi mumkin; 3-qismiga ko‘ra uzaytirilgan orderga tuzatish dasturidan o‘tish sharti majburiy kiritiladi; 4-qismiga ko‘ra Jinoyat kodeksida nazarda tutilgan jinoyat belgilari aniqlansa, materiallar huquqni muhofaza qiluvchi organga yuboriladi. Jinoyat kodeksining 112-moddasi o‘ldirish bilan qo‘rqitish uchun javobgarlikni belgilaydi.",
+    "tahlil": "Tahdid fakti dushanba kuni ariza bilan aniqlangan, order esa 3 kundan keyin berilgan, ya’ni 24 soatlik muddat buzilgan; «oilani yarashtirish» maqsadi kechiktirishga asos bo‘lmaydi. Tahdid aynan ov miltig‘i bilan qilingan bo‘lsa-da, orderda qurol saqlash va olib yurishni cheklash nazarda tutilmagan; bu chora qonunda «mumkin» deb berilgan, lekin fabula sharoitida xavfni bartaraf etish uchun eng muhim chora edi. 30 kundan keyin ham tahdid davom etgan, demak xavf bartaraf etilmagan: qonun uzaytirishni to‘g‘ridan-to‘g‘ri nazarda tutadi va inspektor Dildoraning arizasi asosida 1 ish kuni ichida iltimosnomani sudga yuborishi kerak edi. Sud orderni 1 yilgacha uzaytirsa, unga Otabekning tuzatish dasturidan o‘tishi sharti majburiy kiritiladi. «O‘ldiraman» deb qurol bilan qo‘rqitish Jinoyat kodeksidagi o‘ldirish bilan qo‘rqitish belgilariga ega bo‘lishi mumkin, shuning uchun materiallar jinoiy javobgarlik masalasini hal qilish uchun huquqni muhofaza qiluvchi organga yuborilishi lozim edi.",
+    "xulosa": "Inspektor orderni kechiktirib bergan, qurolga oid cheklovni qo‘llamagan, uzaytirishni qonunga zid ravishda rad etgan va jinoyat belgilari bo‘yicha materiallarni yubormagan. Dildora uzaytirishni rad etish ustidan sudga shikoyat qilishi yoki jinoyat ishlari bo‘yicha sudga uzaytirish masalasini ko‘rishni so‘rashi mumkin; sud orderni 1 yilgacha uzaytirib, qurolga oid cheklov va tuzatish dasturi shartini belgilashi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "C",
+     "mezon": "Dastlabki xulosada 3 masala bo‘yicha aniq pozitsiya bildirgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "I",
+     "mezon": "Order muddati, uzaytirish va jinoyat belgilari masalalarini ajratib aniqlagan",
+     "ball": 2
+    },
+    {
+     "bosqich": "R",
+     "mezon": "Qonunning 23, 23-1, 26-moddalari va Jinoyat kodeksining 112-moddasini to‘g‘ri qo‘llagan",
+     "ball": 2
+    },
+    {
+     "bosqich": "A",
+     "mezon": "Kechikish, qurol cheklovi yo‘qligi va rad etish asossizligini faktlar bilan tahlil qilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "C",
+     "mezon": "Yakuniy xulosani dastlabki xulosa bilan solishtirib, himoya yo‘llarini aniq ko‘rsatgan",
+     "ball": 2
+    }
+   ],
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 23-modda 4-qism, 7-qism, 8-qism; «Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 23-1-modda; «Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 26-modda 1-qism, 3-qism, 4-qism; JK 112-modda"
+  },
+  {
+   "id": "kh-11-k4",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Samarqandlik Yo‘ldoshev Sardor nogironligi bo‘lgan shaxs bo‘lib, aravachada harakatlanadi. U tuman davlat poliklinikasining 3-qavatidagi nevropatolog qabuliga yozildi, ammo binoda lift ham, pandus ham yo‘q. Ma’muriyat «bino eski, qayta jihozlashga mablag‘ ajratilmagan» deb javob berdi va Sardorga 40 km uzoqlikdagi boshqa tuman poliklinikasiga borishni maslahat berdi. Poliklinikaning 1-qavatida bo‘sh xonalar mavjud. Sardor bosh shifokorga qabulni 1-qavatda tashkil etishni so‘rab yozma ariza berdi, biroq 1 oy o‘tsa ham javob olmadi.",
+   "savollar": [
+    "Sardorning qaysi konstitutsiyaviy kafolati daxldor?",
+    "Ma’muriyatning mablag‘ yo‘qligi haqidagi vaji asoslimi?",
+    "Sardor o‘z huquqini qanday himoya qilishi mumkin?"
+   ],
+   "irac": {
+    "muammo": "Davlat poliklinikasi nogironligi bo‘lgan shaxsning xizmatdan foydalanishi uchun sharoit yaratmasligi va uning arizasini javobsiz qoldirishi Konstitutsiyada belgilangan kafolatlarga zidmi?",
+    "norma": "Konstitutsiyaning 57-moddasi 3-qismiga ko‘ra, davlat nogironligi bo‘lgan shaxslarning ijtimoiy, iqtisodiy va madaniy sohalar obyektlari va xizmatlaridan to‘laqonli foydalanishi uchun shart-sharoitlar yaratadi. 55-moddaning 1-qismiga ko‘ra, har kim o‘z huquqlarini qonunda taqiqlanmagan barcha usullar bilan himoya qilishga haqli; 2-qismiga ko‘ra, davlat organlari va tashkilotlari, ular mansabdor shaxslarining qonunga xilof qarorlari, harakatlari va harakatsizligi ustidan sudga shikoyat qilish huquqi kafolatlanadi.",
+    "tahlil": "Sardor nogironligi bo‘lgan shaxs, davlat poliklinikasi esa ijtimoiy sohadagi obyekt va xizmat hisoblanadi, ya’ni 57-moddaning 3-qismi belgilari mavjud. Lift va pandus yo‘qligi sababli u xizmatdan to‘laqonli foydalana olmayapti. Konstitutsiya davlatga shart-sharoit yaratish majburiyatini yuklaydi va uni mablag‘ mavjudligiga bog‘lamaydi; bundan tashqari, 1-qavatdagi bo‘sh xonalar qabulni qayta jihozlashsiz tashkil etish imkonini beradi. Boshqa tumandagi poliklinikaga yuborish Sardorni xizmatdan to‘laqonli foydalanish imkoniyatidan amalda mahrum qiladi. Bosh shifokorning arizani 1 oy davomida javobsiz qoldirishi mansabdor shaxsning harakatsizligidir.",
+    "xulosa": "1) Sardorning nogironligi bo‘lgan shaxs sifatida obyekt va xizmatlardan to‘laqonli foydalanish kafolati (57-moddaning 3-qismi) daxldor. 2) Mablag‘ yo‘qligi haqidagi vaj asossiz: Konstitutsiya bu majburiyatni mablag‘ga bog‘lamaydi, qabulni 1-qavatda tashkil etish imkoni ham bor. 3) Sardor yuqori turuvchi organga murojaat qilishi yoki bosh shifokorning harakatsizligi ustidan sudga shikoyat berishi mumkin (55-moddaning 1-2-qismlari)."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Huquqiy masala savol shaklida aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "57-moddaning 3-qismi va 55-moddaning 1-2-qismlari to‘g‘ri ko‘rsatilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Lift, pandus, bo‘sh xonalar va javobsiz ariza faktlari norma belgilari bilan solishtirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har bir savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 57-modda 3-qism; Konstitutsiya 55-modda 1-qism, 2-qism"
+  },
+  {
+   "id": "kh-11-k5",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Toshkentlik Nazarov Botir va Ergasheva Kamola nikohini qayd etmasdan 3 yil birga yashadi, shu davrda ularning o‘g‘li Samandar tug‘ildi. Tug‘ilganlik qayd etilganda Botir o‘zini bolaning otasi sifatida yozdirgan. Keyinchalik ular ajrashdi, 5 yoshli Samandar onasi bilan qoldi. Botir yangi oila qurdi va undan 2 farzandi bor. U «Kamola bilan nikohimiz qayd etilmagan, Kamolaning daromadi ham menikidan yuqori, shuning uchun Samandarni boqishga majbur emasman» demoqda. Kamola Botirdan Samandar uchun ta’minot olishni talab qilmoqda.",
+   "savollar": [
+    "Botirning nikoh qayd etilmagani haqidagi vaji asoslimi?",
+    "Kamolaning daromadi yuqoriligi va Botirning yangi oilasi uning majburiyatiga ta’sir qiladimi?",
+    "Samandarning huquqiy holati ota-onasining nikohda bo‘lmaganiga bog‘liqmi?"
+   ],
+   "irac": {
+    "muammo": "Otaligi qayd etilgan, lekin ota-onasi nikohda bo‘lmagan bolani boqish majburiyati otaning yangi oilasi va onaning yuqori daromadi tufayli bekor bo‘ladimi?",
+    "norma": "Konstitutsiyaning 77-moddasi 1-qismiga ko‘ra, ota-onalar va ularning o‘rnini bosuvchi shaxslar o‘z farzandlarini voyaga yetguniga qadar boqishi, ularning tarbiyasi, ta’lim olishi, sog‘lom, to‘laqonli va har tomonlama kamol topishi xususida g‘amxo‘rlik qilishga majbur. 78-moddaning 1-qismiga ko‘ra, farzandlar ota-onasining nasl-nasabi va fuqarolik holatidan qat’i nazar, qonun oldida teng.",
+    "tahlil": "Botir tug‘ilganlik qayd etilganda o‘zini ota sifatida yozdirgan, demak u Samandarning otasidir va 77-moddaning 1-qismidagi majburiyat subyekti hisoblanadi. Samandar 5 yoshda, ya’ni voyaga yetmagan. Ota-onaning nikohda bo‘lmagani ularning fuqarolik holatiga oid holat bo‘lib, 78-moddaning 1-qismiga ko‘ra bolaning huquqlariga ta’sir qilmaydi. Konstitutsiya boqish majburiyatini ikkala ota-onaga yuklaydi va uni ikkinchi ota-onaning daromadi yoki otaning yangi oilasi borligiga bog‘lab bekor qilmaydi.",
+    "xulosa": "1) Botirning vaji asossiz: boqish majburiyati nikoh qayd etilganiga emas, ota-onalikka bog‘liq (77-moddaning 1-qismi). 2) Kamolaning daromadi va Botirning yangi oilasi majburiyatni bekor qilmaydi. 3) Samandar ota-onasining fuqarolik holatidan qat’i nazar boshqa bolalar bilan teng huquqli (78-moddaning 1-qismi); Kamola Samandarning huquqlarini himoya qilib, uning ta’minoti uchun sudga murojaat qilishi mumkin (55-moddaning 1-2-qismlari)."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Huquqiy masala savol shaklida aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "77-moddaning 1-qismi va 78-moddaning 1-qismi to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Otalikning qayd etilgani, bolaning yoshi, nikoh yo‘qligi, daromad va yangi oila faktlari alohida baholangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har bir savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 77-modda 1-qism; Konstitutsiya 78-modda 1-qism; Konstitutsiya 55-modda 1-qism, 2-qism"
+  },
+  {
+   "id": "kh-11-k6",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Buxoro viloyati hokimligi tarkibidagi boshqarma bo‘lim boshlig‘i lavozimiga tanlov e’lon qildi. E’londa nomzodlar «muddatli harbiy xizmatni o‘tagan bo‘lishi» va «3 yoshgacha farzandi bo‘lmasligi» talab qilingan; lavozim vazifalari harbiy tayyorgarlikni talab qilmaydi. Shuningdek, nomzod tez-tez xizmat safarlariga chiqishga tayyor bo‘lishi kerakligi ko‘rsatilgan. Tanlovda eng yuqori ball to‘plagan Hamroyeva Mohira 2 yoshli farzandi borligi sababli tanlovdan chetlatildi, u xizmat safarlariga chiqishga roziligini yozma bildirgan edi. Tanlovga hujjat topshirgan 24 nafar nomzoddan faqat 2 nafari ayol bo‘ldi. Mohira hokimlikka shikoyat qildi, 30 kun ichida javob olmadi. U sudga murojaat qilmoqchi, ammo davlat boji va advokat haqini to‘lashga mablag‘i yo‘q.",
+   "savollar": [
+    "Mohirani farzandi borligi sababli chetlatish qanday baholanadi?",
+    "Harbiy xizmatni o‘tagan bo‘lish talabi qanday baholanadi?",
+    "Mohira qanday himoya vositalaridan foydalanishi mumkin va xarajatlar masalasi qanday hal qilinadi?"
+   ],
+   "dastlabki_xulosa": "Mohirani farzandi borligi sababli chetlatish jins bo‘yicha bevosita kamsitish; ish uchun zarur bo‘lmagan harbiy xizmat talabi bilvosita kamsitish; Mohira sudga davlat boji to‘lamasdan murojaat qilishi, advokat xizmati haqi esa uning xohishiga ko‘ra davlat hisobidan qoplanishi mumkin.",
+   "irac": {
+    "muammo": "Davlat xizmatidagi lavozimga tanlovda nomzodni farzandi borligi sababli chetlatish va ish uchun zarur bo‘lmagan harbiy xizmat talabini qo‘yish jins bo‘yicha kamsitish hisoblanadimi va bunday holda shaxs huquqini qanday himoya qiladi?",
+    "norma": "Konstitutsiyaning 58-moddasiga ko‘ra, xotin-qizlar va erkaklar teng huquqli bo‘lib, davlat ularga jamiyat va davlat ishlarini boshqarishda teng huquq va imkoniyatlarni ta’minlaydi; 42-moddaning 3-qismi bolasi borligi sababli ayollarni ishga qabul qilishni rad etishni taqiqlaydi; 55-moddaning 2-qismi qonunga xilof qarorlar, harakatlar va harakatsizlik ustidan sudga shikoyat qilish huquqini kafolatlaydi. Gender tenglik kafolatlari to‘g‘risidagi Qonunning 3-moddasiga ko‘ra, oilaviy holati, oilaviy majburiyatlari tufayli kamsitish bevosita kamsitish, muayyan jinsdagi shaxslar uchun salbiy oqibatlarga olib kelishi mumkin bo‘lgan talablar belgilash esa bilvosita kamsitish hisoblanadi. 16-moddaning 3-qismiga ko‘ra, davlat xizmatiga qabul qilishda bevosita va bilvosita kamsitishga yo‘l qo‘yilmaydi. 28-moddaga ko‘ra, kamsitishga duchor etilgan shaxsdan davlat boji undirilmaydi, teng huquqlilik buzilishi haqidagi ishlarda advokat xizmatlari haqi qonunchilikda belgilangan tartibda, uning xohishiga ko‘ra davlat hisobidan qoplanadi.",
+    "tahlil": "Mohira eng yuqori ball to‘plagan, xizmat safarlariga roziligini ham bildirgan, demak uni chetlatishning yagona sababi 2 yoshli farzandi borligi; bu oilaviy majburiyatlar tufayli farqlash bo‘lib, bevosita kamsitish belgilariga mos keladi va 42-moddaning 3-qismidagi taqiqni buzadi. Xizmat safarlariga tayyorlik talabining o‘zi jinsga bog‘liq emas va Mohira unga rozi bo‘lgan, shuning uchun bu fakt chetlatishni oqlamaydi. Harbiy xizmat talabi jinsga ochiq ishora qilmaydi, lekin uning natijasida 24 nafar nomzoddan atigi 2 nafari ayol bo‘lgan, ya’ni talab amalda ayollarni noqulay holatga tushirgan; lavozim harbiy tayyorgarlikni talab qilmagani bu talab ish uchun zarur emasligini va bilvosita kamsitish ekanini ko‘rsatadi. Hokimlikning 30 kun javob bermasligi harakatsizlik bo‘lib, u ham sudga shikoyat qilinishi mumkin; mablag‘ yetishmasligi esa qonunda xarajatlardan ozod qilish nazarda tutilgani bois sudga murojaatga to‘siq emas.",
+    "xulosa": "Dastlabki xulosa tasdiqlandi. 1) Mohirani farzandi borligi sababli chetlatish bevosita kamsitish bo‘lib, Konstitutsiyaning 42-moddasi 3-qismi va 58-moddasiga zid. 2) Ish uchun zarur bo‘lmagan harbiy xizmat talabi bilvosita kamsitish bo‘lib, davlat xizmatiga qabul qilishda taqiqlangan. 3) Mohira tanlov natijasi va hokimlikning harakatsizligi ustidan sudga shikoyat qilishi mumkin (55-moddaning 2-qismi); undan davlat boji undirilmaydi, advokat haqi esa uning xohishiga ko‘ra davlat hisobidan qoplanadi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "3 masala bo‘yicha yakuniy javob boshida qisqa bayon qilingan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Bevosita, bilvosita kamsitish va himoya vositalari masalalari alohida aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Konstitutsiya va gender tenglik qonunining tegishli normalari belgilari bilan ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Ball, xizmat safarlariga rozilik, harbiy xizmat talabi, ayollar ulushi va javobsiz shikoyat faktlari normalar bilan solishtirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Dastlabki xulosa tasdiqlangan, har bir savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 58-modda; Konstitutsiya 42-modda 3-qism; Konstitutsiya 55-modda 2-qism; «Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 3-modda; «Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 16-modda 3-qism; «Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 28-modda 1-qism, 2-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Ombudsmanning parlament nazorati",
+   "tarif": "Davlat organlari, korxonalar, muassasalar, tashkilotlar va mansabdor shaxslar tomonidan inson huquqlari va erkinliklari to‘g‘risidagi qonunchilikka rioya etilishi ustidan nazorat.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 2-modda 1-qism"
+  },
+  {
+   "atama": "Ombudsmanning ogohlantirishi",
+   "tarif": "Inson huquqlari to‘g‘risidagi qonunchilikning buzilishiga yo‘l qo‘ymaslik haqida tashkilot va mansabdor shaxsga yozma ravishda e’lon qilinadigan ta’sir chorasi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 29-modda 1-qism"
+  },
+  {
+   "atama": "Ombudsmanning taqdimnomasi",
+   "tarif": "Qonunchilikning aniqlangan buzilishlari, ularning sabablari va shart-sharoitlarini bartaraf etish haqida tashkilot rahbariga kiritiladigan, ko‘rib chiqilishi majburiy hujjat.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 30-modda 1-qism"
+  },
+  {
+   "atama": "Ombudsmanning talabnomasi",
+   "tarif": "Harakatlanish erkinligi cheklangan joylarga monitoring tashriflarida aniqlangan qiynoqqa solish hollarini bartaraf etish va oldini olish uchun kiritiladigan majburiy hujjat.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 32-modda 1-qism"
+  },
+  {
+   "atama": "Ombudsman qutisi",
+   "tarif": "Jazoni ijro etish muassasalarining turar joy sektorlari, sanoat zonalari va uchrashuv binolarida mahkumlar Ombudsmanga murojaat qoldirishi uchun o‘rnatiladigan quti.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 24-modda 1-qism"
+  },
+  {
+   "atama": "Ombudsmanning mintaqaviy vakili",
+   "tarif": "Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahrida doimiy faoliyat yurituvchi, Ombudsman tayinlaydigan va unga bevosita hisobdor vakil.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 43-modda 1-qism, 2-qism, 3-qism"
+  },
+  {
+   "atama": "Insonning konstitutsiyaviy huquqlari va erkinliklariga rioya etilishi bo‘yicha komissiya",
+   "tarif": "Ombudsman faoliyatiga ko‘maklashish uchun uning taqdimnomasiga asosan Oliy Majlis palatalarining Kengashlari tomonidan tuzilishi mumkin bo‘lgan komissiya.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 41-modda 1-qism"
+  },
+  {
+   "atama": "Bolalar ombudsmani",
+   "tarif": "Oliy Majlisning Bola huquqlari bo‘yicha vakili; bola huquqlari to‘g‘risidagi qonunchilikka rioya etilishi ustidan parlament nazoratini amalga oshiruvchi mansabdor shaxs.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Bola huquqlari bo‘yicha vakili (Bolalar ombudsmani) to‘g‘risida»gi Qonun 2-modda 1-qism"
+  },
+  {
+   "atama": "Bolaning himoyaga bo‘lgan huquqi",
+   "tarif": "Bolaning huquqlarini sud orqali himoya qilish, davlat organlari va mansabdor shaxslarning qonunga xilof qarorlari, harakatlari (harakatsizligi) ustidan sudga shikoyat qilish huquqi.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 11-modda 1-qism"
+  },
+  {
+   "atama": "Bolaning oilaviy muhitga bo‘lgan huquqi",
+   "tarif": "Bolaning oilada yashash va tarbiyalanish, o‘z ota-onasini bilish, ular bilan birga yashash va g‘amxo‘rligidan foydalanish huquqi, eng ustun manfaatlariga zid hollar bundan mustasno.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 13-modda 1-qism"
+  },
+  {
+   "atama": "Zo‘ravonlik",
+   "tarif": "Xotin-qizlarga jismoniy, ruhiy, jinsiy yoki iqtisodiy ta’sir o‘tkazish yoki shunday tahdid qilish orqali ularning hayoti, sog‘lig‘i va boshqa huquqlariga tajovuz qiluvchi g‘ayrihuquqiy harakat.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Ruhiy zo‘ravonlik",
+   "tarif": "Xotin-qizlarni haqoratlash, tuhmat qilish, tahdid qilish, sha’ni va qadr-qimmatini kamsitish yoki xohish-irodasini cheklashda ifodalanadigan zo‘ravonlik shakli.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Jismoniy zo‘ravonlik",
+   "tarif": "Xotin-qizlarga tan jarohati yetkazish, xavf ostida qoldirish, jismoniy ta’sir o‘tkazish yoki u bilan tahdid qilish orqali hayoti, sog‘lig‘i va erkinligiga tajovuz qilish.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Himoya orderi",
+   "tarif": "Tazyiq va zo‘ravonlikdan jabrlanuvchiga davlat himoyasini taqdim etuvchi, tazyiq o‘tkazgan yoki zo‘ravonlik qilgan shaxsga qonundagi ta’sir choralari qo‘llanilishiga sabab bo‘ladigan hujjat.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Profilaktika suhbati",
+   "tarif": "Shaxsni xulq-atvor normalariga rioya etishga ishontirish, g‘ayriijtimoiy xulqning oqibatlarini tushuntirish va javobgarlik haqida ogohlantirish maqsadida o‘tkaziladigan yakka tartibdagi chora.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 22-modda 1-qism"
+  },
+  {
+   "atama": "Maxsus markaz",
+   "tarif": "Tazyiq va zo‘ravonlikdan jabrlanuvchilarga iqtisodiy, huquqiy, ijtimoiy, ruhiy, tibbiy va boshqa yordam ko‘rsatish uchun vakolatli organlar va tashkilotlar tashkil etadigan markaz.",
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 27-modda"
+  },
+  {
+   "atama": "Yosh mutaxassis",
+   "tarif": "Oliy yoki o‘rta maxsus, kasb-hunar ta’limini bitirib, 3 yil ichida ixtisosligi bo‘yicha ishga kirgan va unda 3 yildan ko‘p ishlamagan, 30 yoshdan oshmagan xodim.",
+   "asos": "«Yoshlarga oid davlat siyosati to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Yoshlarga oid davlat siyosati",
+   "tarif": "Yoshlarni ijtimoiy jihatdan shakllantirish va ularning intellektual, ijodiy va boshqa salohiyatini kamol toptirish uchun shart-sharoitlar yaratishga qaratilgan chora-tadbirlar tizimi.",
+   "asos": "«Yoshlarga oid davlat siyosati to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Huquqlarni himoya qilish usullari",
+   "tarif": "Har kim o‘z huquq va erkinliklarini qonunda taqiqlanmagan barcha usullar bilan himoya qilishga haqli.",
+   "asos": "Konstitutsiya 55-modda 1-qism"
+  },
+  {
+   "atama": "Sud himoyasi huquqi",
+   "tarif": "Huquq va erkinliklarni sud orqali himoya qilish, davlat organlari, tashkilotlar va mansabdor shaxslarning qonunga xilof qarorlari, harakatlari va harakatsizligi ustidan sudga shikoyat qilish huquqi.",
+   "asos": "Konstitutsiya 55-modda 2-qism"
+  },
+  {
+   "atama": "Xalqaro himoyaga murojaat",
+   "tarif": "Davlatning huquqiy himoyaga doir barcha ichki vositalaridan foydalanib bo‘lingach, inson huquqlarini himoya qiluvchi xalqaro organlarga murojaat etish huquqi.",
+   "asos": "Konstitutsiya 55-modda 4-qism"
+  },
+  {
+   "atama": "Zararni davlat tomonidan qoplash",
+   "tarif": "Davlat organlari yoki mansabdor shaxslarning qonunga xilof qarorlari, harakatlari yoki harakatsizligi tufayli yetkazilgan zararning o‘rnini davlat qoplashi.",
+   "asos": "Konstitutsiya 55-modda 5-qism"
+  },
+  {
+   "atama": "Inson huquqlari bo‘yicha milliy institutlar",
+   "tarif": "Huquq va erkinliklarni himoya qilishning mavjud shakllari va vositalarini to‘ldiruvchi, fuqarolik jamiyati va inson huquqlari madaniyati rivojiga ko‘maklashuvchi institutlar.",
+   "asos": "Konstitutsiya 56-modda 1-qism"
+  },
+  {
+   "atama": "Ombudsman",
+   "tarif": "Oliy Majlisning Inson huquqlari bo‘yicha vakili; palatalar tomonidan birgalikda saylanadi, Qonunchilik palatasiga qonunchilik takliflarini kiritishga haqli.",
+   "asos": "Konstitutsiya 93-modda 1-qism 16-band; Konstitutsiya 98-modda 3-qism"
+  },
+  {
+   "atama": "Ijtimoiy ehtiyojmand toifalar",
+   "tarif": "Mehnatga layoqatsiz va yolg‘iz keksalar, nogironligi bo‘lgan shaxslar va aholining boshqa ehtiyojmand toifalari; ularning huquqlari davlat himoyasida.",
+   "asos": "Konstitutsiya 57-modda 1-qism"
+  },
+  {
+   "atama": "Xotin-qizlar va erkaklarning teng huquqliligi",
+   "tarif": "Davlat xotin-qizlar va erkaklarga jamiyat va davlat ishlarini boshqarishda hamda hayotning boshqa sohalarida teng huquq va imkoniyatlarni ta’minlaydi.",
+   "asos": "Konstitutsiya 58-modda"
+  },
+  {
+   "atama": "Gender",
+   "tarif": "Xotin-qizlar va erkaklar o‘rtasidagi munosabatlarning jamiyat hayoti va faoliyatining barcha sohalarida namoyon bo‘ladigan ijtimoiy jihati.",
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Jins bo‘yicha bevosita kamsitish",
+   "tarif": "Xotin-qizlar va erkaklarning huquq va erkinliklarini tan olmaslikka qaratilgan har qanday farqlash, istisno etish yoki cheklash, shu jumladan oilaviy holati, homiladorligi tufayli.",
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Jins bo‘yicha bilvosita kamsitish",
+   "tarif": "Bir jinsdagi shaxslarni boshqa jinsdagilarga nisbatan noqulay holatga tushiradigan vaziyat, holat yoki mezonlarni yaratish.",
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Vaqtinchalik maxsus choralar",
+   "tarif": "Jinslar notengligini bartaraf etish, haqiqiy tenglikka erishish uchun davlat organlari ko‘radigan huquqiy, tashkiliy va institutsiyaviy chora-tadbirlar.",
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Gender-huquqiy ekspertiza",
+   "tarif": "Normativ-huquqiy hujjatlar va ularning loyihalarini teng huquq va imkoniyatlar kafolatlarini ta’minlash prinsiplariga muvofiqligi yuzasidan tahlil qilish.",
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Oila",
+   "tarif": "Jamiyatning asosiy bo‘g‘ini; jamiyat va davlat muhofazasida.",
+   "asos": "Konstitutsiya 76-modda 1-qism"
+  },
+  {
+   "atama": "Nikoh asoslari",
+   "tarif": "An’anaviy oilaviy qadriyatlar, nikohlanuvchilarning ixtiyoriy roziligi va teng huquqliligi.",
+   "asos": "Konstitutsiya 76-modda 2-qism"
+  },
+  {
+   "atama": "Bola",
+   "tarif": "18 yoshga to‘lgunga (voyaga yetgunga) qadar bo‘lgan shaxs.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Vasiylik va homiylik",
+   "tarif": "Ota-ona qaramog‘idan mahrum bo‘lgan bolalarni joylashtirishning huquqiy shakli: vasiylik 14 yoshgacha, homiylik 14 yoshdan 18 yoshgacha bo‘lgan bolalarga belgilanadi.",
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Mutanosiblik prinsipi",
+   "tarif": "Davlat organlari insonga nisbatan qo‘llaydigan huquqiy ta’sir choralari mutanosib va qonunda nazarda tutilgan maqsadlarga erishish uchun yetarli bo‘lishi talabi.",
+   "asos": "Konstitutsiya 20-modda 4-qism"
+  },
+  {
+   "atama": "Inson foydasiga talqin",
+   "tarif": "Inson bilan davlat organlari munosabatlarida qonunchilikdagi barcha ziddiyat va noaniqliklar inson foydasiga talqin etilishi.",
+   "asos": "Konstitutsiya 20-modda 5-qism"
+  },
+  {
+   "atama": "Konstitutsiyaviy sudga shikoyat",
+   "tarif": "Sud himoyasining boshqa vositalari tugagach, tugallangan ishda qo‘llanilgan qonunning Konstitutsiyaga muvofiqligi haqida fuqaro yoki yuridik shaxs shikoyati.",
+   "asos": "Konstitutsiya 133-modda 2-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "kh-11-s1",
+   "vaziyat": "Tojiboyeva Zebo eri uni muntazam haqoratlab, «uydan haydayman» deb qo‘rqitayotgani va tashqariga chiqishini cheklayotgani haqida ichki ishlar organiga murojaat qildi. Inspektor «tan jarohati yo‘q, bu oilaviy janjal» deb himoya orderi berishni rad etdi. Zebo rad etish ustidan sudga shikoyat qildi.",
+   "variantlar": [
+    "Shikoyatni rad etish: order tan jarohati yetkazilgandagina beriladi",
+    "Shikoyatni qanoatlantirish: ruhiy zo‘ravonlik ham order uchun asos bo‘ladi",
+    "Shikoyatni ko‘rmaslik: orderga oid masalalar sud vakolatiga kirmaydi"
+   ],
+   "c": 1,
+   "izoh": "Zo‘ravonlik tushunchasi ruhiy ta’sir va tahdidni ham qamrab oladi, haqoratlash, qo‘rqitish va xohish-irodani cheklash esa ruhiy zo‘ravonlik shaklidir. Order zo‘ravonlik fakti yoki uning xavfi aniqlanganda beriladi, uni berishni rad etish ustidan sudga shikoyat qilish mumkin.",
+   "daraja": 2,
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 3-modda; «Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 23-modda 4-qism, 8-qism"
+  },
+  {
+   "id": "kh-11-s2",
+   "vaziyat": "Zo‘ravonlikdan jabrlangan Sobirova Nilufar sobiq eridan unga yetkazilgan moddiy zararni undirish va ma’naviy ziyonni kompensatsiya qilish haqida sudga da’vo arizasi berdi. Sud devonxonasi xodimi arizani davlat boji to‘lanmagani uchun harakatsiz qoldirishni taklif qildi. Siz da’vo arizasini qabul qilish masalasini hal qilyapsiz.",
+   "variantlar": [
+    "Arizani harakatsiz qoldirish: davlat boji to‘lanishi shart",
+    "Arizani qaytarish: zarar ichki ishlar organi orqali undiriladi",
+    "Arizani qabul qilish: jabrlanuvchi davlat bojidan ozod"
+   ],
+   "c": 2,
+   "izoh": "Tazyiq va zo‘ravonlikdan jabrlanuvchi moddiy zararni qoplash va ma’naviy ziyonni kompensatsiya qilish to‘g‘risidagi ariza bilan sudga murojaat etganda davlat boji to‘lashdan ozod qilinadi.",
+   "daraja": 1,
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 4-modda 1-qism, 2-qism"
+  },
+  {
+   "id": "kh-11-s3",
+   "vaziyat": "Toshkentda yashovchi Abdullayev Doniyor bilan ajrashgan Nazarova Lobar Qozog‘istonga ko‘chib ketdi, ularning 7 yoshli qizi otasi bilan qoldi. Lobar qizi bilan muntazam ko‘rishib turish tartibini belgilashni so‘rab sudga murojaat qildi. Doniyor «chet davlatda yashaydigan ona ko‘rishish huquqiga ega emas» deb e’tiroz bildirmoqda.",
+   "variantlar": [
+    "Da’voni qanoatlantirib, ona bilan ko‘rishish tartibini belgilash",
+    "Da’voni rad etish: ona boshqa davlatda doimiy yashaydi",
+    "Da’voni rad etish: bu masala vasiylik organi vakolatida"
+   ],
+   "c": 0,
+   "izoh": "Ota va ona turli davlatlarda yashagan taqdirda ham bola ular bilan ko‘rishish huquqiga ega, ota-onaning ajralishi esa bu huquqqa ta’sir qilmaydi. Shu sababli sud ko‘rishish tartibini bolaning manfaatlaridan kelib chiqib belgilaydi.",
+   "daraja": 2,
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 13-modda 3-qism, 4-qism"
+  },
+  {
+   "id": "kh-11-s4",
+   "vaziyat": "«Ishonch Kredit» banki tadbirkor Yo‘ldosheva Kamolaga biznes kredit berishni rad etdi va bunga «erining yozma roziligi yo‘qligi»ni sabab qilib ko‘rsatdi. Xuddi shu dastur bo‘yicha erkak tadbirkorlardan xotinining roziligi talab qilinmaydi. Kamola rad etishni jins bo‘yicha kamsitish deb sudga murojaat qildi.",
+   "variantlar": [
+    "Da’voni rad etish: kredit berish bankning o‘z ixtiyoridagi masala",
+    "Rad etishni kamsitish deb topish: kreditdan teng foydalanish kafolatlangan",
+    "Da’voni rad etish: er roziligini so‘rash oila mulkini himoya qiladi"
+   ],
+   "c": 1,
+   "izoh": "Mulk shaklidan qat’i nazar tashkilotlar rahbarlari xotin-qizlar va erkaklarning kreditlardan teng foydalanishini ta’minlashi shart. Faqat ayoldan erining roziligini talab qilish jins bo‘yicha farqlash bo‘lib, kamsitishga duchor bo‘lgan shaxs sudga murojaat qilishi mumkin.",
+   "daraja": 2,
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 20-modda 1-qism; «Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 28-modda 1-qism; Konstitutsiya 58-modda"
+  },
+  {
+   "id": "kh-11-s5",
+   "vaziyat": "Davlat muassasasi xodimi G‘aniyev Bobur muassasa rahbarining fuqarolarni qabul qilishni asossiz rad etayotgani haqida Ombudsmanga shikoyat berdi; shikoyatda davlat siri yoki maxfiy ma’lumot yo‘q. 2 hafta o‘tib rahbar Boburni «ichki masalani tashqariga chiqargani» uchun lavozimidan pastroq lavozimga o‘tkazdi. Bobur buyruqni bekor qilishni so‘rab sudga murojaat qildi.",
+   "variantlar": [
+    "Da’voni rad etish: xodim avval rahbarga murojaat qilishi kerak edi",
+    "Da’voni rad etish: lavozimga o‘tkazish ish beruvchining huquqi",
+    "Buyruqni bekor qilish: Ombudsmanga murojaat uchun ta’qib taqiqlangan"
+   ],
+   "c": 2,
+   "izoh": "Ombudsmanga murojaat qilgan shaxs bu harakati uchun ta’qib qilinishi yoki uning huquqlari boshqacha tarzda cheklanishi mumkin emas. Shikoyatdan keyin uning sababi ko‘rsatilgan holda lavozimni pasaytirish aynan shunday ta’qibdir.",
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 25-modda 1-qism"
+  },
+  {
+   "id": "kh-11-s6",
+   "vaziyat": "Prokuratura xodimining keyinchalik bekor qilingan qonunga xilof qarori bilan tadbirkor Nurmatov Ilhomning do‘koni 2 oy yopib qo‘yildi. Ilhom yetkazilgan zararni davlatdan undirishni so‘rab sudga murojaat qildi. Davlat vakili zararni qarorni chiqargan xodimning o‘zi qoplashi kerak, deb e’tiroz bildirmoqda.",
+   "variantlar": [
+    "Da’voni qanoatlantirish: zarar o‘rnini davlat qoplaydi",
+    "Da’voni rad etish: zararni qaror chiqargan xodim qoplaydi",
+    "Zararni davlat va xodim o‘rtasida teng taqsimlash"
+   ],
+   "c": 0,
+   "izoh": "Har kim davlat organlari yoki ular mansabdor shaxslarining qonunga xilof qarorlari tufayli yetkazilgan zararning o‘rni davlat tomonidan qoplanishi huquqiga ega. Shu sababli Ilhom zararni davlatdan undirishga haqli, xodimning ichki javobgarligi bu huquqni cheklamaydi.",
+   "daraja": 1,
+   "asos": "Konstitutsiya 55-modda 5-qism"
+  },
+  {
+   "id": "kh-11-s7",
+   "vaziyat": "Pensiya tayinlovchi organ Xolmatova Saodatning pensiyasini hisoblashda qonunchilikdagi noaniq normani uning uchun noqulay tarzda talqin qildi. Normaning ikkala talqini ham mantiqan mumkin. Saodat pensiyani qulay talqin asosida qayta hisoblashni so‘rab sudga murojaat qildi.",
+   "variantlar": [
+    "Organ talqinini qoldirish: normani tushuntirish uning vakolati",
+    "Normani inson foydasiga talqin qilib, pensiyani qayta hisoblash",
+    "Ish yuritishni to‘xtatib, normani sharhlashni Oliy Majlisdan so‘rash"
+   ],
+   "c": 1,
+   "izoh": "Inson bilan davlat organlarining o‘zaro munosabatlarida yuzaga keladigan qonunchilikdagi barcha ziddiyatlar va noaniqliklar inson foydasiga talqin etiladi. Shuning uchun sud noaniq normani Saodat foydasiga talqin qilishi kerak.",
+   "daraja": 2,
+   "asos": "Konstitutsiya 20-modda 5-qism"
+  },
+  {
+   "id": "kh-11-s8",
+   "vaziyat": "Ergashev Bobur birinchi instansiya sudi hal qiluv qarori chiqarishi bilanoq, apellyatsiya shikoyati bermasdan, unga nisbatan qo‘llanilgan qonun Konstitutsiyaga zid, degan shikoyat bilan Konstitutsiyaviy sudga murojaat qildi. Siz Konstitutsiyaviy sud sudyasisiz.",
+   "variantlar": [
+    "Shikoyatni ko‘rib chiqishga qabul qilish",
+    "Shikoyatni ishni ko‘rish uchun Oliy sudga yuborish",
+    "Shikoyatni qabul qilmaslik: sud himoyasining boshqa vositalari tugamagan"
+   ],
+   "c": 2,
+   "izoh": "Fuqaro Konstitutsiyaviy sudga sud orqali himoya qilishning boshqa barcha vositalaridan foydalanib bo‘lingan va sudda ko‘rib chiqilishi tugallangan muayyan ish bo‘yicha murojaat qilishga haqli. Bobur apellyatsiya imkoniyatidan foydalanmagan, shuning uchun shart bajarilmagan.",
+   "daraja": 2,
+   "asos": "Konstitutsiya 133-modda 2-qism"
+  },
+  {
+   "id": "kh-11-s9",
+   "vaziyat": "Shahar xalq deputatlari Kengashi qarori bilan davlat uy-joy dasturida faqat shu shaharda tug‘ilganlarga imtiyoz berildi, qonunda bunday imtiyoz nazarda tutilmagan. Boshqa viloyatdan ko‘chib kelib, shu shaharda 10 yildan beri yashayotgan Abdullayev Rustam qarorni Konstitutsiyaga zid deb sudga shikoyat qildi.",
+   "variantlar": [
+    "Qarorni qonunga xilof deb topish: imtiyozlar qonunga muvofiq belgilanadi",
+    "Qarorni o‘z kuchida qoldirish: Kengash mahalliy masalalarni hal qiladi",
+    "Qarorni o‘z kuchida qoldirib, Rustamni ham imtiyozga kiritish"
+   ],
+   "c": 0,
+   "izoh": "Konstitutsiyaga ko‘ra imtiyozlar faqat qonunga muvofiq belgilanadi va ijtimoiy adolat prinsiplariga mos bo‘lishi shart. Qonunda nazarda tutilmagan imtiyozni mahalliy organ qarori bilan joriy etish mumkin emas.",
+   "daraja": 2,
+   "asos": "Konstitutsiya 19-modda 3-qism; Konstitutsiya 55-modda 2-qism"
+  },
+  {
+   "id": "kh-11-s10",
+   "vaziyat": "Yuqumli kasallik tarqalishining oldini olish uchun shahar hokimligi qonunda nazarda tutilgan tartibda va vakolatli organ xulosasi asosida bozorlarda ommaviy tadbirlar o‘tkazishni 14 kunga cheklab qo‘ydi. Tadbirkor Qodirov Anvar rejalashtirgan yarmarkasi bekor bo‘lgani uchun cheklovni bekor qilishni so‘rab sudga murojaat qildi.",
+   "variantlar": [
+    "Da’voni qanoatlantirish: tadbirkorlik erkinligi cheklanishi mumkin emas",
+    "Da’voni rad etish: cheklov qonunga muvofiq, aholi sog‘lig‘ini himoya qiladi",
+    "Da’voni qanoatlantirish: cheklovni faqat Prezident joriy eta oladi"
+   ],
+   "c": 1,
+   "izoh": "Huquq va erkinliklar qonunga muvofiq va aholining sog‘lig‘ini himoya qilish maqsadida zarur bo‘lgan doirada cheklanishi mumkin. Cheklov qonunda nazarda tutilgan tartibda, muddatli va maqsadga mos bo‘lgani uchun da’vo rad etiladi.",
+   "daraja": 3,
+   "asos": "Konstitutsiya 21-modda 3-qism; Konstitutsiya 20-modda 4-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "kh-11-m1",
+   "ko_rsatma": "Qonundagi qoidani u kafolatlaydigan bola huquqi bilan moslang",
+   "juftlar": [
+    [
+     "Bola tug‘ilgan paytdan familiya, ism va fuqarolikka ega bo‘ladi",
+     "Individuallikka va uni saqlab qolishga bo‘lgan huquq"
+    ],
+    [
+     "Bolalarga zararli filmlarni namoyish etish taqiqlanadi",
+     "Axborot olish huquqi"
+    ],
+    [
+     "Bola hadya yoki meros orqali olgan buyumlarning egasi bo‘ladi",
+     "Xususiy mulkka bo‘lgan huquq"
+    ],
+    [
+     "Bolaning xat-xabarlari sir tutilishi ta’minlanadi",
+     "Erkinlik va shaxsiy daxlsizlik huquqi"
+    ],
+    [
+     "Davlat bolalar sog‘lomlashtirish va sport tashkilotlarini qo‘llab-quvvatlaydi",
+     "Dam olish va bo‘sh vaqtga bo‘lgan huquq"
+    ]
+   ],
+   "daraja": 1,
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 9-modda; «Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 16-modda 3-qism; «Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 18-modda 2-qism; «Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 10-modda 1-qism; «Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 21-modda 3-qism"
+  },
+  {
+   "id": "kh-11-m2",
+   "ko_rsatma": "Soha bilan unda qonun belgilagan gender tengligi kafolatini moslang",
+   "juftlar": [
+    [
+     "Davlat xizmati",
+     "Xotin-qizlarga xalqaro tashkilotlarda vakillik qilish imkoniyati yaratiladi"
+    ],
+    [
+     "Saylov komissiyalari",
+     "Tarkibni shakllantirishda teng imkoniyat ta’minlanadi"
+    ],
+    [
+     "Ta’lim",
+     "Darsliklar jins bo‘yicha kamsitmaslik nuqtai nazaridan monitoring qilinadi"
+    ],
+    [
+     "Sog‘liqni saqlash",
+     "Homiladorlik va tug‘ish davrida bepul xizmatlar ko‘rsatiladi"
+    ],
+    [
+     "Oilaviy munosabatlar",
+     "Majburiy va erta nikohlarga yo‘l qo‘yilmaydi"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 16-modda 2-qism; «Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 19-modda; «Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 26-modda 2-qism; «Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 27-modda; «Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 24-modda 3-qism"
+  },
+  {
+   "id": "kh-11-m3",
+   "ko_rsatma": "Vaziyatni u bilan bog‘liq konstitutsiyaviy kafolat bilan moslang",
+   "juftlar": [
+    [
+     "Barcha ichki sud vositalari tugagach BMT qo‘mitasiga ariza berildi",
+     "Xalqaro organlarga murojaat (55-m. 4-q.)"
+    ],
+    [
+     "Tergovchining noqonuniy qarori tufayli fuqaroga zarar yetdi",
+     "Zararning davlat tomonidan qoplanishi (55-m. 5-q.)"
+    ],
+    [
+     "Fuqaroning ishi qonundagi muddatdan 1 yil kechiktirildi",
+     "Ishning belgilangan muddatlarda ko‘rilishi (55-m. 3-q.)"
+    ],
+    [
+     "Ombudsman faoliyati uchun bino va mablag‘ ajratildi",
+     "Milliy institutlar uchun shart-sharoit (56-m. 2-q.)"
+    ],
+    [
+     "Ko‘zi ojizlar uchun davlat saytida ovozli axborot joriy etildi",
+     "Nogironligi bo‘lganlarning axborot olish imkoniyati (57-m. 3-q.)"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya 55-modda 3-qism, 4-qism, 5-qism; Konstitutsiya 56-modda 2-qism; Konstitutsiya 57-modda 3-qism"
+  },
+  {
+   "id": "kh-11-m4",
+   "ko_rsatma": "Konstitutsiyaviy majburiyatni uning subyekti bilan moslang",
+   "juftlar": [
+    [
+     "Farzandlarni voyaga yetguniga qadar boqish",
+     "Ota-onalar va ularning o‘rnini bosuvchi shaxslar"
+    ],
+    [
+     "Yetim bolalarni boqish, tarbiyalash va ta’limini ta’minlash",
+     "Davlat va jamiyat"
+    ],
+    [
+     "Ota-onalar haqida g‘amxo‘rlik qilish",
+     "Voyaga yetgan mehnatga layoqatli farzandlar"
+    ],
+    [
+     "Inson huquqlari madaniyatini yuksaltirishga ko‘maklashish",
+     "Inson huquqlari bo‘yicha milliy institutlar"
+    ]
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 77-modda 1-qism, 2-qism; Konstitutsiya 80-modda; Konstitutsiya 56-modda 1-qism"
+  },
+  {
+   "id": "kh-11-m5",
+   "ko_rsatma": "Holatni gender tenglik qonunchiligidagi tushuncha bilan moslang",
+   "juftlar": [
+    [
+     "Xodima homiladorligi sababli lavozimga ko‘tarilmadi",
+     "Jins bo‘yicha bevosita kamsitish"
+    ],
+    [
+     "Darslikda ayollar faqat uy yumushlari bilan band qilib tasvirlandi",
+     "Jins bo‘yicha bilvosita kamsitish"
+    ],
+    [
+     "Qonun loyihasi teng imkoniyatlar prinsiplariga muvofiqligi yuzasidan tahlil qilindi",
+     "Gender-huquqiy ekspertiza"
+    ],
+    [
+     "Davlat xizmatida bir jinsdagi xodimlar uchun muddatli kvota joriy etildi",
+     "Vaqtinchalik maxsus chora"
+    ],
+    [
+     "Vazirlik kadrlar siyosatida qonun talablariga rioya etilishi o‘rganildi",
+     "Genderga oid audit"
+    ]
+   ],
+   "daraja": 3,
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 3-modda; «Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 16-modda 6-qism"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "kh-11-b1",
+   "matn": "Ombudsman o‘z faoliyatini tashkilotlar va mansabdor shaxslardan ___ ravishda, faqat ___ bo‘ysungan holda amalga oshiradi.",
+   "javob": [
+    "mustaqil",
+    "qonunga"
+   ],
+   "daraja": 1,
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun 2-modda 3-qism"
+  },
+  {
+   "id": "kh-11-b2",
+   "matn": "Yashash huquqi har bir bolaning ___ huquqidir. Bola hayotiga suiqasd qilish eng ___ jinoyatdir.",
+   "javob": [
+    "uzviy",
+    "og‘ir"
+   ],
+   "daraja": 1,
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 8-modda 1-qism"
+  },
+  {
+   "id": "kh-11-b3",
+   "matn": "Uy mehnati jins bo‘yicha bevosita yoki bilvosita ___ uchun asos bo‘lishi mumkin emas, u ayollar va erkaklar tomonidan ___ darajada amalga oshiriladi.",
+   "javob": [
+    "kamsitish",
+    "teng"
+   ],
+   "daraja": 1,
+   "asos": "«Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to‘g‘risida»gi Qonun 25-modda"
+  },
+  {
+   "id": "kh-11-b4",
+   "matn": "Tazyiq — sodir etilganligi uchun ma’muriy yoki jinoiy ___ nazarda tutilmagan, xotin-qizlarning sha’ni va qadr-qimmatini kamsitadigan harakat (harakatsizlik), ___, ta’qib etish.",
+   "javob": [
+    "javobgarlik",
+    "shilqimlik"
+   ],
+   "daraja": 2,
+   "asos": "«Xotin-qizlarni tazyiq va zo‘ravonlikdan himoya qilish to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "id": "kh-11-b5",
+   "matn": "Davlat bolaning barcha shakllardagi ___ himoya qilinishini ta’minlash uchun zarur choralarni ko‘radi. Bola huquqlari ___ mumkin emas, qonunda belgilangan hollar bundan mustasno.",
+   "javob": [
+    "kamsitishlardan",
+    "cheklanishi"
+   ],
+   "daraja": 2,
+   "asos": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun 7-modda 3-qism, 4-qism"
+  },
+  {
+   "id": "kh-11-b6",
+   "matn": "Nikoh O‘zbekiston xalqining ___ oilaviy qadriyatlariga, nikohlanuvchilarning ___ roziligiga va teng huquqliligiga asoslanadi.",
+   "javob": [
+    "an’anaviy",
+    "ixtiyoriy"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 76-modda 2-qism"
+  },
+  {
+   "id": "kh-11-b7",
+   "matn": "Davlat oilaning to‘laqonli rivojlanishi uchun ijtimoiy, ___, huquqiy va boshqa shart-sharoitlar yaratadi.",
+   "javob": [
+    "iqtisodiy"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 76-modda 3-qism"
+  },
+  {
+   "id": "kh-11-b8",
+   "matn": "Davlat va jamiyat bolalarda hamda yoshlarda milliy va ___ qadriyatlarga sodiqlikni, mamlakatidan hamda xalqning boy madaniy merosidan faxrlanishni, ___ va Vatanga bo‘lgan mehr-muhabbat tuyg‘ularini shakllantirish to‘g‘risida g‘amxo‘rlik qiladi.",
+   "javob": [
+    "umuminsoniy",
+    "vatanparvarlik"
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya 78-modda 4-qism"
+  },
+  {
+   "id": "kh-11-b9",
+   "matn": "Davlat aholining ijtimoiy jihatdan ehtiyojmand toifalarining ___ sifatini oshirishga, jamiyat va davlat hayotida to‘laqonli ishtirok etishi uchun ularga shart-sharoitlar yaratishga hamda ularning asosiy hayotiy ehtiyojlarini mustaqil ravishda ta’minlash imkoniyatlarini kengaytirishga qaratilgan choralarni ko‘radi.",
+   "javob": [
+    "turmush"
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya 57-modda 2-qism"
+  },
+  {
+   "id": "kh-11-b10",
+   "matn": "Davlat organlari tomonidan insonga nisbatan qo‘llaniladigan huquqiy ta’sir choralari ___ prinsipiga asoslanishi va qonunlarda nazarda tutilgan maqsadlarga erishish uchun ___ bo‘lishi kerak.",
+   "javob": [
+    "mutanosiblik",
+    "yetarli"
+   ],
+   "daraja": 3,
+   "asos": "Konstitutsiya 20-modda 4-qism"
+  }
+ ]
+}

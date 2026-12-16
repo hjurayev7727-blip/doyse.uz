@@ -1,0 +1,1259 @@
+{
+ "fan": "Konstitutsiyaviy huquq",
+ "fan_kodi": "kh",
+ "mavzu": "Shaxsiy va siyosiy huquq va erkinliklar",
+ "mavzu_id": "k08",
+ "mavzu_id_izoh": "Saytda k08 = «Shaxsiy huquq va erkinliklar» (dastur M6). Faylda siyosiy huquqlar (sayt k09) bo‘yicha savollar ham bor.",
+ "dastur_mavzu_raqami": 6,
+ "manbalar": [
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023-yil 30-aprel referendumida qabul qilingan yangi tahrir), lex.uz, konst.txt; https://lex.uz/docs/6445145 — 24-40, 55-moddalar (VII bob «Shaxsiy huquq va erkinliklar», VIII bob «Siyosiy huquqlar»)",
+  "Konstitutsiyaviy huquq fani o‘quv dasturi (CSU), M6/A6 «Shaxsiy va siyosiy huquq va erkinliklar» va mustaqil ta’lim 6-mavzu",
+  "Darslik: «Konstitutsiyaviy huquq: darslik / Mualliflar jamoasi. – T.: TDYU nashriyoti, 2024» dasturda ko‘rsatilgan, to‘liq matni ochiq manbada topilmadi; savollar faqat Konstitutsiya matniga asoslangan"
+ ],
+ "savollar": [
+  {
+   "id": "kh-08-01",
+   "tur": "sl",
+   "q": "Politsiya Tursunov Akmalni ko‘chada jinoyat ustida ushladi va bo‘limga olib keldi. Uni qamoqqa olish to‘g‘risida sud qarori hali yo‘q. Konstitutsiyaga ko‘ra Akmalni sud qarorisiz necha soatdan ortiq ushlab turish mumkin emas?",
+   "v": 48,
+   "mn": 12,
+   "mx": 96,
+   "tol": 0,
+   "e": "Ushlab turish uchun oldindan sud qarori talab etilmaydi, biroq uning sud qarorisiz davom etishi 48 soat bilan cheklangan; qamoqqa olish va qamoqda saqlash esa faqat sud qarori bilan amalga oshiriladi.",
+   "asos": "Konstitutsiya 27-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-08-02",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra jinoyat sodir etganlikda ayblanayotgan shaxs qaysi paytdan boshlab aybdor deb hisoblanishi mumkin?",
+   "o": [
+    "Unga nisbatan ayblov e’lon qilingan paytdan",
+    "Birinchi instansiya sudi hukm o‘qigan paytdan",
+    "Sudning hukmi qonuniy kuchga kirgan paytdan",
+    "Prokuror ayblov xulosasini tasdiqlagan paytdan"
+   ],
+   "c": 2,
+   "e": "Aybsizlik prezumpsiyasiga ko‘ra shaxsning aybi oshkora sud muhokamasi yo‘li bilan isbotlanmaguncha va sudning qonuniy kuchga kirgan hukmi bilan aniqlanmaguncha u aybsiz hisoblanadi. Hukmning o‘qilishi hali uning qonuniy kuchga kirishini anglatmaydi.",
+   "asos": "Konstitutsiya 28-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-08-03",
+   "tur": "test",
+   "q": "Rossiya fuqarosi Ivanov Sergey shanba kuni sud qarorisiz ushlandi. Unga huquqlari va ushlash asoslari o‘zbek tilida o‘qib berildi, Sergey esa o‘zbek tilini bilmaydi. 40 soatdan so‘ng uni qamoqqa olish masalasini sud hal qildi. Qaysi holat Konstitutsiyaga zid?",
+   "o": [
+    "Huquqlari notanish tilda tushuntirilgani",
+    "Ushlashdan oldin sud qarori olinmagani",
+    "Sud qarorisiz 40 soat ushlab turilgani",
+    "Qamoqqa olishni prokuror emas, sud hal qilgani"
+   ],
+   "c": 0,
+   "e": "Ushlash chog‘ida shaxsga uning huquqlari va ushlab turilishi asoslari unga tushunarli tilda tushuntirilishi shart, Sergeyga esa ular u bilmaydigan tilda o‘qib berilgan. Ushlash uchun oldindan sud qarori talab qilinmaydi, sud qarorisiz ushlab turish 48 soatdan oshmagan, qamoqqa olish esa faqat sud qarori bilan hal qilinadi.",
+   "asos": "Konstitutsiya 27-modda 3-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-04",
+   "tur": "test",
+   "q": "Tergovda Valiyeva Nilufar o‘g‘irlikni bo‘yniga oldi va sud majlisida ham iqrorini takrorladi. Ishda boshqa dalil yo‘q: guvoh ham, ashyoviy dalil ham topilmadi. Konstitutsiyaga ko‘ra sud qanday yo‘l tutishi kerak?",
+   "o": [
+    "Iqror sudda takrorlangani uchun Nilufarni aybdor deb topadi",
+    "Iqror yagona dalil ekan, Nilufarni aybdor deb topa olmaydi",
+    "Iqrorni maqbul emas deb topib, dalillardan chiqaradi",
+    "Nilufar iqrorini qaytarib olmagani uchun aybdor deb topadi"
+   ],
+   "c": 1,
+   "e": "Shaxsning o‘z aybini tan olganligi unga qarshi yagona dalil bo‘lsa, u aybdor deb topilishi yoki jazoga tortilishi mumkin emas. Iqror dalil sifatida chiqarib tashlanmaydi, biroq yolg‘iz o‘zi ayblov uchun yetarli emas va uning sudda takrorlangani bu qoidani o‘zgartirmaydi.",
+   "asos": "Konstitutsiya 28-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-05",
+   "tur": "tf",
+   "q": "Xolmirzayeva Gulchehraning otasi firibgarlikda ayblanmoqda. Tergovchi Gulchehrani guvoh sifatida chaqirib, u otasiga qarshi ko‘rsatma berishga majbur ekanini aytdi. Tergovchining bu talabi Konstitutsiyaga mos keladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Hech kim o‘ziga va yaqin qarindoshlariga qarshi guvohlik berishga majbur emas; ayblanuvchining yaqin qarindoshi unga taalluqli holatlar yuzasidan faqat o‘z roziligi bilan so‘roq qilinadi. Shu sababli Gulchehra otasiga qarshi ko‘rsatma berishdan bosh tortishga haqli.",
+   "asos": "Konstitutsiya 28-modda 4-qism; JPK 116-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-08-06",
+   "tur": "test",
+   "q": "Yo‘ldoshev Sardor davlat xizmatidagi bo‘sh lavozimga tanlovda eng yuqori ball to‘pladi. Biroq komissiya uni rad etdi, sababi — otasi bundan 10 yil oldin sudlangan. Konstitutsiyaning qaysi qoidasi buzilgan?",
+   "o": [
+    "Hech kim yaqin qarindoshiga qarshi guvohlik berishga majbur emasligi",
+    "Hech kim bir jinoyat uchun takroran hukm qilinmasligi",
+    "Sudlanganlik qarindoshlar huquqini cheklashga asos bo‘lmasligi",
+    "Aybi hukm bilan aniqlanmaguncha shaxs aybsiz hisoblanishi"
+   ],
+   "c": 2,
+   "e": "Shaxsning sudlanganligi va undan kelib chiqadigan huquqiy oqibatlar uning qarindoshlari huquqlarini cheklash uchun asos bo‘lishi mumkin emas, fuqarolar esa davlat xizmatiga kirishda teng huquqlidir. Guvohlik immuniteti, takroran hukm qilmaslik va aybsizlik prezumpsiyasi bu holatga taalluqli emas.",
+   "asos": "Konstitutsiya 28-modda 7-qism; Konstitutsiya 37-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-07",
+   "tur": "test",
+   "q": "Tergovchi Zokirov Doniyorning uyida bir nechta tergov harakati o‘tkazmoqchi. Konstitutsiyada ulardan qaysi biri uchun aynan sud qarori talab qilinishi to‘g‘ridan-to‘g‘ri belgilangan?",
+   "o": [
+    "Uyni ko‘zdan kechirish",
+    "Uyda tintuv o‘tkazish",
+    "Uydan hujjatni olib qo‘yish",
+    "Uyga egasi roziligisiz kirish"
+   ],
+   "c": 1,
+   "e": "Uy-joyga kirish, unda olib qo‘yish va ko‘zdan kechirish qonunda nazarda tutilgan hollarda va tartibda amalga oshiriladi, tintuv esa faqat qonunga muvofiq va sudning qarori asosida o‘tkaziladi.",
+   "asos": "Konstitutsiya 31-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-08",
+   "tur": "test",
+   "q": "Konstitutsiyada quyidagi huquqlardan qaysi biri «har kim»ga emas, faqat O‘zbekiston Respublikasi fuqarosiga berilgan?",
+   "o": [
+    "Malakali yuridik yordam olish",
+    "O‘zbekistondan tashqariga erkin chiqish",
+    "O‘zbekistonga to‘sqinliksiz qaytish",
+    "Shaxsga doir ma’lumotlar himoyasi"
+   ],
+   "c": 2,
+   "e": "Malakali yuridik yordam olish, xorijga erkin chiqish va shaxsga doir ma’lumotlar himoyasi huquqlari Konstitutsiyada «har kim»ga berilgan. O‘zbekistonga to‘sqinliksiz qaytish huquqi esa faqat O‘zbekiston Respublikasi fuqarosiga kafolatlangan.",
+   "asos": "Konstitutsiya 29-modda 1-qism; Konstitutsiya 31-modda 3-qism; Konstitutsiya 32-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-08-09",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra axborot izlash, olish va tarqatish huquqini cheklash mumkin bo‘lgan maqsadlar ro‘yxatida quyidagilardan qaysi biri yo‘q?",
+   "o": [
+    "Ijtimoiy axloqni himoya qilish",
+    "Davlat sirini oshkor etishning oldini olish",
+    "Aholining sog‘lig‘ini himoya qilish",
+    "Sudlar obro‘si va xolisligini ta’minlash"
+   ],
+   "c": 3,
+   "e": "Bu huquq faqat qonunga muvofiq konstitutsiyaviy tuzumni, aholi sog‘lig‘ini, ijtimoiy axloqni, boshqalarning huquq va erkinliklarini himoya qilish, jamoat xavfsizligi va tartibini ta’minlash, davlat sirlari yoki qonun bilan qo‘riqlanadigan boshqa sir oshkor etilishining oldini olish maqsadida cheklanishi mumkin. Sudlar obro‘si va xolisligini ta’minlash Inson huquqlari va asosiy erkinliklarini himoya qilish to‘g‘risidagi Yevropa konvensiyasida bor asos bo‘lib, O‘zbekiston Konstitutsiyasidagi ro‘yxatda yo‘q.",
+   "asos": "Konstitutsiya 33-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-08-10",
+   "tur": "test",
+   "q": "Quyidagilardan qaysi biri Konstitutsiyada fuqarolarning jamiyat va davlat ishlarini boshqarishda ishtirok etish vositalari ro‘yxatida sanab o‘tilgan?",
+   "o": [
+    "Davlat organlarini demokratik tarzda shakllantirish",
+    "Siyosiy partiyalar va harakatlarga uyushish",
+    "Mansabdor shaxslar ustidan sudga shikoyat qilish",
+    "Davlat organlariga jamoaviy murojaat qilish"
+   ],
+   "c": 0,
+   "e": "Konstitutsiya boshqaruvda ishtirok etish vositalari sifatida o‘zini o‘zi boshqarish, referendumlar o‘tkazish, davlat organlarini demokratik tarzda shakllantirish va ular faoliyati ustidan jamoatchilik nazoratini sanab o‘tadi. Uyushish, sudga shikoyat qilish va murojaat qilish alohida huquqlar sifatida boshqa moddalarda mustahkamlangan va bu ro‘yxatga kirmaydi.",
+   "asos": "Konstitutsiya 36-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-08-11",
+   "tur": "test",
+   "q": "Namangan shahridagi mahalla aholisidan 30 kishi buzilgan yo‘l haqida bitta umumiy shikoyatga imzo chekib, hokimlikka yubordi. Hokimlik uni «murojaat har bir fuqarodan alohida bo‘lishi kerak» deb qaytardi. Bu javob qanday baholanadi?",
+   "o": [
+    "Asossiz: fuqaro boshqalar bilan birgalikda murojaat qila oladi",
+    "Asossiz: shikoyat fuqarolar yig‘ini orqali yuborilishi kerak edi",
+    "Asosli: har bir fuqaro murojaatni o‘zi alohida yuborishi lozim",
+    "Asosli: jamoaviy murojaatni xalq deputatlari kengashi ko‘radi"
+   ],
+   "c": 0,
+   "e": "Har kim bevosita o‘zi va boshqalar bilan birgalikda davlat organlariga ariza, taklif va shikoyat bilan murojaat qilishga haqli. Jamoaviy shikoyatni shu sababli qaytarish murojaat qilish huquqini buzadi.",
+   "asos": "Konstitutsiya 40-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-12",
+   "tur": "test",
+   "q": "Sotvoldiyev Bahodir firibgarlik uchun 5 yilga ozodlikdan mahrum qilindi, hukm qonuniy kuchga kirdi. U jazosini yengillashtirishni so‘rab iltimosnoma yozmoqchi. Konstitutsiyaga ko‘ra bu iltimos qanday maqomga ega?",
+   "o": [
+    "Jinoyat uchun hukm qilingan har kimga tegishli huquq",
+    "Jazoning yarmi o‘talgandan keyin yuzaga keladigan huquq",
+    "Birinchi marta sudlangan shaxsga beriladigan imtiyoz",
+    "Jabrlanuvchi rozi bo‘lgandagina beriladigan imkoniyat"
+   ],
+   "c": 0,
+   "e": "Jinoyat uchun hukm qilingan har kim hukmning yuqori turuvchi sud tomonidan qayta ko‘rib chiqilishi, shuningdek afv etish yoki jazoni yengillashtirish to‘g‘risida iltimos qilish huquqiga ega. Konstitutsiya bu huquqni o‘talgan muddat, sudlanganlar soni yoki jabrlanuvchi roziligi bilan bog‘lamaydi.",
+   "asos": "Konstitutsiya 29-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-13",
+   "tur": "test",
+   "q": "Davletov Ravshan soat 10:00 da ko‘chada ushlandi, 11:00 da bo‘limga keltirildi, 14:00 da ushlash bayonnomasi tuzildi, 17:00 da unga gumon e’lon qilindi. Konstitutsiyaga ko‘ra Ravshan qaysi paytdan boshlab o‘zi tanlagan advokat yordamidan foydalanishga haqli?",
+   "o": [
+    "Soat 14:00 dan",
+    "Soat 11:00 dan",
+    "Soat 17:00 dan",
+    "Soat 10:00 dan"
+   ],
+   "c": 3,
+   "e": "Ushlangan shaxs harakatlanish erkinligi huquqi amalda cheklangan paytdan e’tiboran o‘z tanloviga ko‘ra advokat yordamidan foydalanish huquqiga ega. Amalda cheklash bayonnoma yoki gumon e’lon qilinishidan emas, ko‘chada ushlangan paytdan boshlangan.",
+   "asos": "Konstitutsiya 29-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-14",
+   "tur": "tf",
+   "q": "Konstitutsiyada vijdon erkinligi «Siyosiy huquqlar» bobida mustahkamlangan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Vijdon erkinligi fikrlash va so‘z erkinligi bilan bir qatorda «Shaxsiy huquq va erkinliklar» bobida mustahkamlangan va fuqarolikdan qat’i nazar har kimga kafolatlanadi.",
+   "asos": "Konstitutsiya VII bob; Konstitutsiya 35-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-08-15",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra hokimiyat organlari mitinglar, yig‘ilishlar va namoyishlar o‘tkazilishini faqat qaysi nuqtai nazardangina to‘xtatish yoki taqiqlash huquqiga ega? (bitta so‘z)",
+   "w": "xavfsizlik",
+   "len": 10,
+   "e": "Fuqarolar ijtimoiy faolligini mitinglar, yig‘ilishlar va namoyishlar shaklida amalga oshiradi; hokimiyat organlari bunday tadbirlarni boshqa sabab bilan emas, faqat xavfsizlik nuqtai nazaridangina to‘xtatishi yoki taqiqlashi mumkin.",
+   "asos": "Konstitutsiya 38-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-08-16",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasida o‘lim jazosi masalasi qanday hal qilingan?",
+   "o": [
+    "Bu jazo Konstitutsiyaning o‘zida taqiqlangan",
+    "Qasddan odam o‘ldirish uchun tayinlanishi mumkin",
+    "Masala Jinoyat kodeksi ixtiyoriga qoldirilgan",
+    "Urush holatidagi jinoyatlar uchun saqlangan"
+   ],
+   "c": 0,
+   "e": "Yashash huquqi har bir insonning ajralmas huquqi sifatida qonun bilan muhofaza qilinadi va O‘zbekiston Respublikasida o‘lim jazosi to‘g‘ridan-to‘g‘ri Konstitutsiya darajasida taqiqlangan. Shu sababli hech bir qonun, jumladan Jinoyat kodeksi ham bu jazoni nazarda tuta olmaydi.",
+   "asos": "Konstitutsiya 25-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-08-17",
+   "tur": "test",
+   "q": "Klinika bemor Nazarova Feruzaga yangi dori sinovini uning roziligisiz qo‘lladi; bunga bosh shifokor yozma ruxsat bergan edi. Konstitutsiyaning qaysi qoidasi bevosita buzilgan?",
+   "o": [
+    "Shaxsiy va oilaviy sirga ega bo‘lish huquqi",
+    "Shaxsga doir ma’lumotlarni himoya qilish huquqi",
+    "Daxldor hujjatlar bilan tanishish huquqi",
+    "Roziligisiz tibbiy tajriba o‘tkazish taqiqi"
+   ],
+   "c": 3,
+   "e": "Hech kimda uning roziligisiz tibbiy va ilmiy tajribalar o‘tkazilishi mumkin emas; bosh shifokorning ruxsati bemorning o‘z roziligi o‘rnini bosmaydi.",
+   "asos": "Konstitutsiya 26-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-18",
+   "tur": "test",
+   "q": "Tergovchi Sultonov Elyorni urib va qo‘rqitib, undan o‘g‘irlikni bo‘yniga olgani haqida ko‘rsatma oldi. Elyor keyin ko‘rsatmasidan voz kechdi. Konstitutsiyaga ko‘ra shu ko‘rsatmaning taqdiri qanday?",
+   "o": [
+    "Boshqa dalillar bilan tasdiqlansa, undan foydalaniladi",
+    "Qonunni buzib olingani uchun undan foydalanilmaydi",
+    "Elyor sudda takrorlasa, undan foydalaniladi",
+    "Prokuror ma’qullasa, undan dalil sifatida foydalaniladi"
+   ],
+   "c": 1,
+   "e": "Hech kim qiynoqqa, zo‘ravonlikka yoki qadr-qimmatni kamsituvchi muomalaga duchor etilishi mumkin emas, qonunni buzgan holda olingan dalillardan esa odil sudlovni amalga oshirishda foydalanishga yo‘l qo‘yilmaydi. Dalilning boshqa dalillar bilan tasdiqlanishi yoki prokuror ma’qullashi uning maqbul emasligini bartaraf etmaydi.",
+   "asos": "Konstitutsiya 26-modda 2-qism; Konstitutsiya 29-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-19",
+   "tur": "test",
+   "q": "Konstitutsiyada ozodlikdan mahrum etilgan shaxslar uchun quyidagilardan qaysi biri huquq sifatida to‘g‘ridan-to‘g‘ri mustahkamlangan?",
+   "o": [
+    "Har oyda qarindoshlari bilan uchrashib turish",
+    "Jazoni yashash joyiga yaqin muassasada o‘tash",
+    "Insoniy muomala va qadr-qimmati hurmat qilinishi",
+    "Jazo muddatida bepul kasb-hunar o‘rganish"
+   ],
+   "c": 2,
+   "e": "Ozodlikdan mahrum etilgan shaxslar o‘ziga nisbatan insoniy muomalada bo‘linishi hamda sha’ni va qadr-qimmati hurmat qilinishi huquqiga ega. Uchrashuvlar, jazoni o‘tash joyi va kasb o‘rganish masalalari Konstitutsiyada emas, jazoni ijro etish qonunchiligida tartibga solinadi.",
+   "asos": "Konstitutsiya 28-modda 6-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-08-20",
+   "tur": "test",
+   "q": "Profilaktika inspektori Qodirov Bekzodni hech qanday gumon, ish yoki bayonnomasiz «suhbat uchun» bo‘limga olib keldi va 5 soat davomida ketishiga ruxsat bermadi. Konstitutsiyaga ko‘ra bu holat qanday baholanadi?",
+   "o": [
+    "Ozodlikni qonunga asoslanmagan holda cheklash",
+    "Qisqa muddatli bo‘lgani uchun qonuniy cheklash",
+    "Rasmiy ushlash bo‘lmagani uchun cheklash emas",
+    "Sud qarori talab etilmaydigan qonuniy chora"
+   ],
+   "c": 0,
+   "e": "Hech kim qonunga asoslanmagan holda ushlab turilishi yoki uning ozodligi boshqacha tarzda cheklanishi mumkin emas. Cheklashning qisqa muddatli bo‘lishi yoki «suhbat» deb nomlanishi uning qonunga asoslanmaganini va ozodlik amalda cheklanganini o‘zgartirmaydi.",
+   "asos": "Konstitutsiya 27-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-21",
+   "tur": "tf",
+   "q": "Rustamov Otabek ko‘chada ushlandi, biroq uning huquqlari va ushlash asoslari unga 3 soatdan so‘ng bo‘limda tushuntirildi. Bu Konstitutsiya talabiga mos keladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Shaxsga uning huquqlari va ushlab turilishi asoslari ushlash chog‘ida, unga tushunarli tilda tushuntirilishi shart. Tushuntirishning bir necha soatga kechiktirilishi bu talabga mos kelmaydi.",
+   "asos": "Konstitutsiya 27-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-08-22",
+   "tur": "test",
+   "q": "Sudda sudlanuvchi Jo‘rayev Sanjar savollarga javob bermadi. Prokuror: «U sukut saqlayapti va aybsizligini isbotlamadi, demak aybdor», dedi. Konstitutsiyaga ko‘ra Sanjarning holati qanday?",
+   "o": [
+    "Aybsizligini isbotlashi shart emas, sukut saqlay oladi",
+    "Aybsizligini isbotlashi shart emas, javob berishi shart",
+    "Aybsizligini isbotlashi shart, sukut saqlay oladi",
+    "Aybsizligini isbotlashi shart, javob berishi ham shart"
+   ],
+   "c": 0,
+   "e": "Gumon qilinuvchi, ayblanuvchi yoki sudlanuvchi o‘zining aybsizligini isbotlashi shart emas va istalgan vaqtda sukut saqlash huquqidan foydalanishi mumkin. Aybni isbotlash majburiyati ayblov tarafida bo‘lib, sukut aybga dalil bo‘la olmaydi.",
+   "asos": "Konstitutsiya 28-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-23",
+   "tur": "test",
+   "q": "Sud Hamroyev Sheralining ishida barcha dalillarni tekshirdi, ammo qilmishni u sodir etganiga oid shubha qoldi va uni bartaraf etish imkoniyatlari tugadi. Konstitutsiyaga ko‘ra bu shubha qanday hal qilinadi?",
+   "o": [
+    "Ish qo‘shimcha tekshiruv uchun prokurorga qaytariladi",
+    "Shubha jabrlanuvchining foydasiga hal qilinadi",
+    "Shubha sudlanuvchining foydasiga hal qilinadi",
+    "Ish sudlanuvchining roziligi bilan to‘xtatib turiladi"
+   ],
+   "c": 2,
+   "e": "Aybdorlikka oid barcha shubhalar, agar ularni bartaraf etish imkoniyatlari tugagan bo‘lsa, gumon qilinuvchi, ayblanuvchi, sudlanuvchi yoki mahkumning foydasiga hal qilinishi kerak. Imkoniyatlar tugagani sababli qo‘shimcha tekshiruv yoki ishni to‘xtatib turish masalani hal qilmaydi.",
+   "asos": "Konstitutsiya 28-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-24",
+   "tur": "test",
+   "q": "Kam ta’minlangan Ergasheva Malika jinoyat ishida ayblanuvchi bo‘lib, advokatga haq to‘lay olmaydi. Konstitutsiyaga ko‘ra qonunda nazarda tutilgan hollarda yuridik yordam kimning hisobidan ko‘rsatiladi?",
+   "o": [
+    "Jabrlanuvchining hisobidan",
+    "Davlatning hisobidan",
+    "Advokatlar palatasi hisobidan",
+    "Mahalla jamg‘armasi hisobidan"
+   ],
+   "c": 1,
+   "e": "Har kimga malakali yuridik yordam olish huquqi kafolatlanadi, qonunda nazarda tutilgan hollarda esa bunday yordam davlat hisobidan ko‘rsatiladi. Konstitutsiya bu xarajatni jabrlanuvchi, advokatlar palatasi yoki mahallaga yuklamaydi.",
+   "asos": "Konstitutsiya 29-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-25",
+   "tur": "test",
+   "q": "Konstitutsiyada sudlanuvchiga quyidagi huquqlardan qaysi biri to‘g‘ridan-to‘g‘ri berilgan?",
+   "o": [
+    "Sud tarkibini o‘zi tanlab olish",
+    "Ayblovni prokuror bilan kelishish",
+    "Guvohlar so‘roq qilinishini talab etish",
+    "Ishni yopiq majlisda ko‘rishni talab etish"
+   ],
+   "c": 2,
+   "e": "Gumon qilinuvchi, ayblanuvchi yoki sudlanuvchi ayblovning mohiyati va asoslaridan xabardor qilinish, unga qarshi yoki uning foydasiga guvohlik berayotgan shaxslarning so‘roq qilinishini talab etish va tarjimon yordamidan foydalanish huquqiga ega. Qolgan variantlar Konstitutsiyada bunday huquq sifatida nazarda tutilmagan.",
+   "asos": "Konstitutsiya 29-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-08-26",
+   "tur": "test",
+   "q": "Ushlangan Hamidov Javlonning oilasi advokat bilan shartnoma tuzdi. Tergovchi bu advokatni ishga kiritmay, Javlonga o‘zi tavsiya etgan advokatni qabul qilishni taklif qildi. Konstitutsiyaga ko‘ra qaysi yondashuv to‘g‘ri?",
+   "o": [
+    "Advokatni tergovchi tayinlaydi, Javlon unga rozi bo‘ladi",
+    "Javlon advokatni o‘z tanloviga ko‘ra jalb qilishga haqli",
+    "Advokat tergovdan keyin, sud bosqichidan boshlab qatnashadi",
+    "Advokatni tergovchi va prokuror birgalikda belgilaydi"
+   ],
+   "c": 1,
+   "e": "Har bir shaxs jinoyat protsessining har qanday bosqichida, ushlanganda esa harakatlanish erkinligi amalda cheklangan paytdan e’tiboran o‘z tanloviga ko‘ra advokat yordamidan foydalanish huquqiga ega. Tergovchi advokatni tanlash huquqini o‘ziga olib qo‘ya olmaydi.",
+   "asos": "Konstitutsiya 29-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-27",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra huquqbuzarliklardan jabrlanganlarga nisbatan davlat zimmasiga qaysi vazifa yuklangan?",
+   "o": [
+    "Aybdorni jabrlanuvchi bilan yarashtirishga majbur qilish",
+    "Jabrlanuvchiga davlat hisobidan uy-joy ajratib berish",
+    "Zararni aybdor o‘rniga o‘z byudjetidan to‘lab berish",
+    "Zararning o‘rni qoplanishi uchun shart-sharoit yaratish"
+   ],
+   "c": 3,
+   "e": "Huquqbuzarliklardan jabrlanganlarning huquqlari qonun bilan muhofaza qilinadi; davlat ularga himoyalanishni va odil sudlovdan foydalanishni ta’minlaydi hamda yetkazilgan zararning o‘rni qoplanishi uchun shart-sharoitlar yaratadi. Zararni davlat byudjetidan qoplash davlat organlarining qonunga xilof harakatlari uchun alohida nazarda tutilgan.",
+   "asos": "Konstitutsiya 29-modda 6-qism; Konstitutsiya 55-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-08-28",
+   "tur": "test",
+   "q": "Qonunchilik palatasi qabul qilgan, Senat ma’qullagan va Prezident imzolagan yangi qonun hali rasmiy e’lon qilinmadi. Shu qonun asosida Saidova Kamolaga jarima solindi. Konstitutsiyaga ko‘ra bu jarima qanday baholanadi?",
+   "o": [
+    "Qonuniy: qonun Prezident imzolagan kundan amal qiladi",
+    "Qonuniy: jarima jazo emas, bu taqiq unga taalluqli emas",
+    "Noqonuniy: rasmiy e’lon qilinmagan qonun bilan jazolanmaydi",
+    "Noqonuniy: jarima miqdori farmon bilan belgilanishi kerak"
+   ],
+   "c": 2,
+   "e": "Hech kim rasmiy e’lon qilinmagan qonun asosida hukm qilinishi, jazoga tortilishi, mol-mulkidan yoki biron-bir huquqidan mahrum etilishi mumkin emas. Jarima solish ham mol-mulkdan mahrum etish bo‘lgani uchun bu kafolat unga to‘liq tatbiq etiladi.",
+   "asos": "Konstitutsiya 30-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-29",
+   "tur": "test",
+   "q": "Tergovchi Saidov Behruz firibgarlikda gumon qilinayotgan shaxsning telefon so‘zlashuvlarini eshitib borishni rejalashtirmoqda. Konstitutsiyaga ko‘ra bu huquqni cheklash qanday asosda mumkin?",
+   "o": [
+    "Prokurorning yozma sanksiyasi asosida",
+    "Qonunga muvofiq va sud qaroriga asosan",
+    "Tergov bo‘limi boshlig‘ining ruxsati bilan",
+    "Aloqa operatorining roziligi asosida"
+   ],
+   "c": 1,
+   "e": "Har kim yozishmalari, telefon orqali so‘zlashuvlari, pochta, elektron va boshqa xabarlari sir saqlanishi huquqiga ega. Bu huquqni cheklashga faqat qonunga muvofiq va sudning qaroriga asosan yo‘l qo‘yiladi, prokuror sanksiyasi yoki idoraviy ruxsat yetarli emas.",
+   "asos": "Konstitutsiya 31-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-30",
+   "tur": "test",
+   "q": "Mikromoliya tashkiloti Ortiqova Zarina 2023-yilda o‘z vaqtida to‘lab bo‘lgan qarzni bazada hali ham «muddati o‘tgan» deb ko‘rsatmoqda. Konstitutsiyaga ko‘ra Zarina nimani talab qilishga haqli?",
+   "o": [
+    "Barcha kredit ma’lumotlari o‘chirilishini",
+    "Tashkilot faoliyati to‘xtatilishini",
+    "Qarz shartnomasi bekor qilinishini",
+    "Noto‘g‘ri ma’lumot tuzatilishini"
+   ],
+   "c": 3,
+   "e": "Har kim o‘z shaxsiga doir ma’lumotlarning himoya qilinishi, noto‘g‘ri ma’lumotlarning tuzatilishini, qonunga xilof to‘plangan yoki huquqiy asosi qolmagan ma’lumotlarning yo‘q qilinishini talab qilishga haqli. Qarz to‘langanligi sababli «muddati o‘tgan» degan yozuv noto‘g‘ri ma’lumotdir.",
+   "asos": "Konstitutsiya 31-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-31",
+   "tur": "test",
+   "q": "Qozog‘iston fuqarosi Serikbayev Nurlan O‘zbekistonda qonuniy asosda yashaydi va Toshkentdan Samarqandga ko‘chmoqchi. Mansabdor shaxs bu huquq unga tegishli emasligini aytdi. Konstitutsiyaga ko‘ra erkin harakatlanish huquqi kimga tegishli?",
+   "o": [
+    "O‘zbekiston Respublikasi fuqarolariga",
+    "Doimiy yashash guvohnomasi borlarga",
+    "Qonuniy asosda hududda bo‘lgan har kimga",
+    "MDH va O‘zbekiston fuqarolariga"
+   ],
+   "c": 2,
+   "e": "Qonuniy asoslarda O‘zbekiston Respublikasi hududida bo‘lib turgan har kim mamlakat bo‘ylab erkin harakatlanish, turar va yashash joyini tanlash huquqiga ega, bundan qonunda belgilangan cheklovlar mustasno. Bu huquq fuqarolik yoki yashash guvohnomasi turi bilan bog‘lanmagan.",
+   "asos": "Konstitutsiya 32-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-32",
+   "tur": "tf",
+   "q": "Sudlanuvchi Ismoilov Sherzodga nisbatan qonunga muvofiq chet elga chiqishni cheklash chorasi qo‘llandi. Bu chora Konstitutsiyaga zid, chunki xorijga erkin chiqish huquqi hech qanday cheklovga yo‘l qo‘ymaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Har kim O‘zbekistondan tashqariga erkin chiqish huquqiga ega, biroq Konstitutsiyaning o‘zida qonunda belgilangan cheklovlar mustasno ekani ko‘rsatilgan. Qonunga muvofiq qo‘llangan chiqishni cheklash bu huquqqa zid emas.",
+   "asos": "Konstitutsiya 32-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-08-33",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra Internet jahon axborot tarmog‘iga nisbatan davlat zimmasida qaysi majburiyat bor?",
+   "o": [
+    "Har bir fuqaroni bepul Internet bilan ta’minlash",
+    "Undan foydalanish uchun shart-sharoit yaratish",
+    "Tarmoqdagi barcha kontentni oldindan tekshirish",
+    "Barcha provayderlarni davlat mulkida saqlash"
+   ],
+   "c": 1,
+   "e": "Davlat Internet jahon axborot tarmog‘idan foydalanishni ta’minlash uchun shart-sharoitlar yaratadi. Konstitutsiya bepul ta’minlash, oldindan tekshirish yoki provayderlarni davlat mulkida saqlash majburiyatini belgilamaydi.",
+   "asos": "Konstitutsiya 33-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-08-34",
+   "tur": "test",
+   "q": "Blogger Usmonov Diyor tuman hokimligi ishini tanqid qilgan post yozdi; postdagi faktlarni hokimlik inkor etmadi. Hokim sud qarorisiz postni o‘chirishni talab qildi, sababi — «hokimlik obro‘siga putur yetmoqda». Konstitutsiyaga ko‘ra bu talab qanday baholanadi?",
+   "o": [
+    "Asosli: davlat organi obro‘si jamoat tartibining bir qismi",
+    "Asossiz: axborot tarqatish huquqi umuman cheklanmaydi",
+    "Asosli: hokim mansabdor shaxs sifatida buni talab qila oladi",
+    "Asossiz: haqqoniy tanqid cheklash maqsadlariga kirmaydi"
+   ],
+   "c": 3,
+   "e": "Axborot tarqatish huquqi faqat qonunga muvofiq va Konstitutsiyada sanab o‘tilgan maqsadlarda zarur doirada cheklanishi mumkin; davlat organi faoliyatiga oid haqqoniy tanqid bu maqsadlarning hech biriga kirmaydi. Shu bilan birga bu huquq mutlaq emas, shuning uchun u umuman cheklanmaydi degan fikr ham noto‘g‘ri.",
+   "asos": "Konstitutsiya 33-modda 2-qism, 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-08-35",
+   "tur": "test",
+   "q": "Fuqarolar yig‘ini raisi Nazarov Ilhom mahalla fuqarosi Karimova Sevaraga uning moddiy yordam olish arizasi bo‘yicha qabul qilingan qarorni ko‘rsatmadi: «Biz davlat organi emasmiz». Bu da’vo qanday baholanadi?",
+   "o": [
+    "Asosli: tanishtirish majburiyati davlat organlariga tegishli",
+    "Asossiz: o‘zini o‘zi boshqarish organi ham tanishtirishi shart",
+    "Asosli: qaror bilan tanishish uchun avval sud qarori kerak",
+    "Asossiz: qaror mahalla yig‘ilishida ochiq o‘qilishi shart edi"
+   ],
+   "c": 1,
+   "e": "Davlat organlari va tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ularning mansabdor shaxslari har kimga uning huquq va qonuniy manfaatlariga daxldor hujjatlar, qarorlar bilan tanishish imkoniyatini ta’minlashi shart. Fuqarolar yig‘ini o‘zini o‘zi boshqarish organi sifatida bu majburiyatdan ozod emas.",
+   "asos": "Konstitutsiya 34-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-36",
+   "tur": "test",
+   "q": "«Baraka Savdo» MChJ rahbari Qosimov Abror xodimlarni ish vaqtida diniy ma’ruzalarga majburan qatnashtirib, qatnashmaganlarni mukofotdan mahrum qilmoqda. Konstitutsiyaning qaysi qoidasi buzilgan?",
+   "o": [
+    "Diniy qarashlarni majburan singdirish taqiqi",
+    "Shaxsiy va oilaviy sirga ega bo‘lish huquqi",
+    "Davlat xizmatiga kirishda teng huquqlilik",
+    "Jamoat birlashmalariga uyushish huquqi"
+   ],
+   "c": 0,
+   "e": "Hamma uchun vijdon erkinligi kafolatlanadi: har kim xohlagan dinga e’tiqod qilish yoki hech qaysi dinga e’tiqod qilmaslik huquqiga ega va diniy qarashlarni majburan singdirishga yo‘l qo‘yilmaydi. Ish beruvchining bosimi va mukofotdan mahrum qilish aynan shunday majburlashdir.",
+   "asos": "Konstitutsiya 35-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-37",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra davlat organlari faoliyati ustidan jamoatchilik nazoratini amalga oshirish tartibi qanday belgilanadi?",
+   "o": [
+    "Qonun bilan belgilanadi",
+    "Farmon bilan belgilanadi",
+    "Hukumat qarori bilan belgilanadi",
+    "Hokim qarori bilan belgilanadi"
+   ],
+   "c": 0,
+   "e": "Davlat organlarining faoliyati ustidan jamoatchilik nazoratini amalga oshirish tartibi qonun bilan belgilanadi. Bu masalani qonunosti hujjati bilan tartibga solish Konstitutsiya talabiga mos emas.",
+   "asos": "Konstitutsiya 36-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-08-38",
+   "tur": "test",
+   "q": "Konstitutsiyaning «Siyosiy huquqlar» bobida quyidagi huquqlardan qaysi biri fuqarolarga emas, «har kim»ga berilgan?",
+   "o": [
+    "Davlat xizmatiga teng kirish huquqi",
+    "Ariza bilan murojaat qilish huquqi",
+    "Siyosiy partiyalarga uyushish huquqi",
+    "Mitinglar o‘tkazish huquqi"
+   ],
+   "c": 1,
+   "e": "Boshqaruvda ishtirok etish, davlat xizmatiga kirishda tenglik, mitinglar o‘tkazish va uyushish huquqlari O‘zbekiston Respublikasi fuqarolariga berilgan. Davlat organlariga ariza, taklif va shikoyat bilan murojaat qilish huquqi esa har kimga tegishli.",
+   "asos": "Konstitutsiya 37-modda 1-qism; Konstitutsiya 38-modda; Konstitutsiya 39-modda 1-qism; Konstitutsiya 40-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-08-39",
+   "tur": "test",
+   "q": "Tuman hokimligi bo‘sh lavozim e’loniga «tanlovda shu tumanda doimiy ro‘yxatda turganlar qatnashadi» degan shart qo‘shdi; qonunda bunday cheklov yo‘q. Konstitutsiyaga ko‘ra bu shart qanday baholanadi?",
+   "o": [
+    "Buzmaydi: hokimlik kadr siyosatini o‘zi erkin belgilaydi",
+    "Buzadi: davlat xizmatiga tanlov o‘tkazish taqiqlangan",
+    "Buzmaydi: hududiy shartni mahalliy organ o‘rnatadi",
+    "Buzadi: fuqarolar davlat xizmatiga kirishda teng huquqli"
+   ],
+   "c": 3,
+   "e": "Fuqarolar davlat xizmatiga kirishda teng huquqqa ega, davlat xizmatini o‘tash bilan bog‘liq cheklovlar esa qonun bilan belgilanadi. Qonunda nazarda tutilmagan hududiy shartni mahalliy organ o‘zi o‘rnata olmaydi.",
+   "asos": "Konstitutsiya 37-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-08-40",
+   "tur": "test",
+   "q": "Hasanov Nodir tuman Kengashida kichik partiya guruhi a’zosi; guruh ko‘pchilik qarorlariga qarshi chiqib, muqobil dastur taklif qilib keladi. Majlisda Nodir siyosiy qarashlari uchun masxara qilindi va kamsitildi. Bunga qaysi konstitutsiyaviy kafolat bevosita taalluqli?",
+   "o": [
+    "Davlat xizmatiga kirishda tenglik kafolati",
+    "Mitinglar va namoyishlar o‘tkazish kafolati",
+    "Kasaba uyushmalariga uyushish kafolati",
+    "Muxolifatchi shaxslar qadr-qimmati kafolati"
+   ],
+   "c": 3,
+   "e": "Davlat hokimiyati vakillik organlarida, siyosiy partiyalarda va jamoat birlashmalarida ozchilikni tashkil etuvchi muxolifatchi shaxslarning huquqlari, erkinliklari va qadr-qimmatini hech kim kamsitishi mumkin emas. Xalq deputatlari tuman Kengashi vakillik organi bo‘lgani uchun bu kafolat Nodirga bevosita taalluqli.",
+   "asos": "Konstitutsiya 39-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-08-41",
+   "tur": "sl",
+   "q": "Mirzayev Dilshod payshanba kuni soat 18:00 da ushlandi. Juma kuni soat 20:00 ga qadar uni qamoqqa olish haqida sud qarori yo‘q. Konstitutsiyaga ko‘ra uni sud qarorisiz yana ko‘pi bilan necha soat ushlab turish mumkin?",
+   "v": 22,
+   "mn": 0,
+   "mx": 48,
+   "tol": 0,
+   "e": "Sud qarorisiz ushlab turishning eng ko‘p muddati 48 soat. Payshanba soat 18:00 dan juma soat 20:00 gacha 26 soat o‘tgan, demak yana ko‘pi bilan 22 soat qoladi.",
+   "asos": "Konstitutsiya 27-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-08-42",
+   "tur": "tr",
+   "q": "Quyidagi huquqlarni Konstitutsiyada mustahkamlangan tartibida (1-moddadan oxirgisiga) joylashtiring.",
+   "o": [
+    "Yashash huquqi",
+    "Erkinlik va shaxsiy daxlsizlik huquqi",
+    "Uy-joy daxlsizligi huquqi",
+    "Vijdon erkinligi",
+    "Murojaat qilish huquqi"
+   ],
+   "e": "Yashash huquqi VII bobni ochadi, undan keyin erkinlik va shaxsiy daxlsizlik, so‘ng uy-joy daxlsizligi, bob esa vijdon erkinligi bilan yakunlanadi; murojaat qilish huquqi VIII bob «Siyosiy huquqlar»ning so‘nggi moddasida joylashgan.",
+   "asos": "Konstitutsiya 25-modda; Konstitutsiya 27-modda; Konstitutsiya 31-modda; Konstitutsiya 35-modda; Konstitutsiya 40-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-08-43",
+   "tur": "tr",
+   "q": "Konstitutsiyaga ko‘ra aybdorlikka oid shubhalar foydasiga hal qilinadigan shaxslarni jinoyat protsessida bu maqom paydo bo‘ladigan tartibda joylashtiring.",
+   "o": [
+    "Gumon qilinuvchi",
+    "Ayblanuvchi",
+    "Sudlanuvchi",
+    "Mahkum"
+   ],
+   "e": "Ayblanuvchi sudda sudlanuvchi, hukm chiqarilganidan keyin esa mahkum yoki oqlangan deb ataladi; ayblanuvchidan oldin shaxs gumon qilinuvchi maqomida bo‘ladi. Konstitutsiya aybdorlikka oid bartaraf etilmagan shubhalarni ularning barchasi foydasiga hal qilishni talab qiladi.",
+   "asos": "Konstitutsiya 28-modda 2-qism; JPK 45-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-08-44",
+   "tur": "tr",
+   "q": "Konstitutsiyaning 2-bo‘limidagi quyidagi boblarni joylashish tartibida joylashtiring.",
+   "o": [
+    "Umumiy qoidalar",
+    "Fuqarolik",
+    "Shaxsiy huquq va erkinliklar",
+    "Siyosiy huquqlar",
+    "Iqtisodiy, ijtimoiy, madaniy va ekologik huquqlar"
+   ],
+   "e": "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlariga bag‘ishlangan bo‘lim umumiy qoidalar va fuqarolik boblari bilan boshlanadi, so‘ng shaxsiy, siyosiy, keyin iqtisodiy, ijtimoiy, madaniy va ekologik huquqlar boblari keladi.",
+   "asos": "Konstitutsiya V–IX boblar",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-08-45",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra yashash huquqi har bir insonning qanday huquqi deb e’lon qilingan? (bitta so‘z)",
+   "w": "ajralmas",
+   "len": 8,
+   "e": "Yashash huquqi har bir insonning ajralmas huquqi bo‘lib, qonun bilan muhofaza qilinadi; inson hayotiga suiqasd qilish eng og‘ir jinoyat hisoblanadi.",
+   "asos": "Konstitutsiya 25-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-08-46",
+   "tur": "yoz",
+   "q": "Ish yuritilayotgan tilni bilmaydigan gumon qilinuvchi Konstitutsiyaga ko‘ra kimning yordamidan foydalanish huquqiga ega? (bitta so‘z)",
+   "w": "tarjimon",
+   "len": 8,
+   "e": "Gumon qilinuvchi, ayblanuvchi yoki sudlanuvchi ayblovning mohiyati va asoslaridan xabardor qilinish bilan birga tarjimon yordamidan foydalanish huquqiga ega; bu huquq ish yuritilayotgan tilni bilmaydigan shaxs uchun himoyaning zaruriy sharti hisoblanadi.",
+   "asos": "Konstitutsiya 29-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-08-47",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra jinoyat sodir etganlikda ayblanayotgan shaxsning aybi qanday sud muhokamasi yo‘li bilan isbotlanishi kerak? (bitta so‘z)",
+   "w": "oshkora",
+   "len": 7,
+   "e": "Ayblanayotgan shaxsning aybi qonunda nazarda tutilgan tartibda oshkora sud muhokamasi yo‘li bilan isbotlanmaguncha va sudning qonuniy kuchga kirgan hukmi bilan aniqlanmaguncha u aybsiz hisoblanadi.",
+   "asos": "Konstitutsiya 28-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-08-48",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra har kim hech qaysi dinga e’tiqod qilmaslik huquqiga ega.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Vijdon erkinligi hamma uchun kafolatlangan: har kim xohlagan dinga e’tiqod qilish yoki hech qaysi dinga e’tiqod qilmaslik huquqiga ega.",
+   "asos": "Konstitutsiya 35-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-08-49",
+   "tur": "tf",
+   "q": "Fuqarolarning kasaba uyushmalariga uyushish huquqi Konstitutsiyaning «Siyosiy huquqlar» bobida mustahkamlangan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Kasaba uyushmalariga, siyosiy partiyalarga va boshqa jamoat birlashmalariga uyushish, ommaviy harakatlarda ishtirok etish huquqi VIII bob «Siyosiy huquqlar»da mustahkamlangan.",
+   "asos": "Konstitutsiya 39-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-08-50",
+   "tur": "tf",
+   "q": "Konstitutsiyada fikrlash, so‘z va e’tiqod erkinligi huquqi faqat O‘zbekiston Respublikasi fuqarolariga emas, har kimga berilgan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Fikrlash, so‘z va e’tiqod erkinligi huquqi «har kim»ga tegishli deb mustahkamlangan, ya’ni u chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarga ham taalluqli.",
+   "asos": "Konstitutsiya 33-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "kh-08-k1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Jumaniyozova Oygul Urganch shahridagi xususiy tibbiyot markazida ro‘yxatda turadi. U boshqa klinikaga o‘tish uchun ko‘chirma olganda, elektron kartasida o‘zida hech qachon bo‘lmagan surunkali kasallik tashxisi yozilganini ko‘rdi. Tashxis boshqa bemorning ma’lumoti adashib kiritilgani natijasida paydo bo‘lgan, buni markaz shifokori ham og‘zaki tan oldi. Oygul yozma ariza bilan yozuvni tuzatishni so‘radi. Markaz ma’muriyati «tizimdagi yozuvlar o‘zgartirilmaydi» deb rad javobini berdi. Noto‘g‘ri tashxis sababli yangi klinika Oygulni qo‘shimcha tekshiruvlarga yubormoqda.",
+   "savollar": [
+    "Oygulning qaysi konstitutsiyaviy huquqi daxldor?",
+    "Markazning «yozuvlar o‘zgartirilmaydi» degan rad javobi Konstitutsiyaga mos keladimi?",
+    "Oygul o‘z huquqini qaysi yo‘l bilan himoya qila oladi?"
+   ],
+   "irac": {
+    "muammo": "Tibbiyot markazining bemor haqidagi noto‘g‘ri ma’lumotni texnik sabab bilan tuzatishdan bosh tortishi shaxsga doir ma’lumotlar himoyasi huquqini buzadimi?",
+    "norma": "Konstitutsiyaning 31-moddasi 3-qismiga ko‘ra, har kim o‘z shaxsiga doir ma’lumotlarning himoya qilinishi huquqiga, shuningdek noto‘g‘ri ma’lumotlarning tuzatilishini, o‘zi to‘g‘risida qonunga xilof yo‘l bilan to‘plangan yoki huquqiy asoslarga ega bo‘lmay qolgan ma’lumotlarning yo‘q qilinishini talab qilish huquqiga ega. 40-modda davlat organlari va tashkilotlarga shikoyat bilan murojaat qilish huquqini, 55-moddaning 1-2-qismlari esa huquqlarni qonunda taqiqlanmagan barcha usullar bilan, jumladan sud orqali himoya qilishni kafolatlaydi.",
+    "tahlil": "Tashxis Oygulning sog‘lig‘iga oid ma’lumot, ya’ni uning shaxsiga doir ma’lumotdir. Tashxis boshqa bemorning ma’lumoti adashib kiritilgani tufayli paydo bo‘lgan va buni shifokor ham tan olgan, demak ma’lumot noto‘g‘ri. Konstitutsiya tuzatishni talab qilish huquqini ma’lumot saqlanadigan tizimning texnik imkoniyati bilan bog‘lamaydi, shuning uchun «yozuvlar o‘zgartirilmaydi» degan sabab rad etishga asos bo‘lmaydi. Noto‘g‘ri yozuv Oygulga real noqulaylik keltirmoqda: yangi klinika uni ortiqcha tekshiruvlarga yubormoqda.",
+    "xulosa": "1) Oygulning shaxsga doir ma’lumotlari himoya qilinishi va noto‘g‘ri ma’lumot tuzatilishini talab qilish huquqi daxldor (Konstitutsiyaning 31-moddasi 3-qismi). 2) Rad javobi Konstitutsiyaga mos kelmaydi: noto‘g‘ri ma’lumot tuzatilishi kerak, texnik sabab bunga to‘sqinlik qilmaydi. 3) Oygul vakolatli davlat organiga shikoyat bilan murojaat qilishi (40-modda) yoki sudga da’vo bilan murojaat qilib, yozuvni tuzatishni talab qilishi mumkin (55-moddaning 1-2-qismlari)."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Huquqiy masala savol shaklida to‘g‘ri aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qo‘llanadigan norma va uning belgilari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Fabuladagi har bir fakt norma belgilari bilan birma-bir solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Barcha savollarga asoslangan aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 31-modda 3-qism; Konstitutsiya 40-modda 1-qism; Konstitutsiya 55-modda 1-qism, 2-qism"
+  },
+  {
+   "id": "kh-08-k2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Farg‘ona shahrida yashovchi bir guruh O‘zbekiston fuqarolari bog‘dagi keksa daraxtlar kesilishiga qarshi shanba kuni tinch namoyish o‘tkazishni qonunda belgilangan tartibda rejalashtirdi. Shahar hokimligi namoyishni «shahar obro‘siga putur yetadi» degan sabab bilan taqiqladi; xavfsizlikka tahdid haqida hech qanday ma’lumot keltirilmadi. Tashabbuskorlardan biri Sobirov Ulug‘bek bu haqda ijtimoiy tarmoqda post yozdi. Hokimlik xodimi Ulug‘bekka qo‘ng‘iroq qilib, postda hokimlikka «salbiy baho» berilgani uchun uni o‘chirishni talab qildi. Tashabbuskorlar taqiq ustidan sudga borishmoqchi edi, biroq xodim «hokimlik qarori faqat viloyat hokimligiga shikoyat qilinadi» dedi.",
+   "savollar": [
+    "Hokimlik namoyishni taqiqlashga haqli edimi?",
+    "Postni o‘chirish talabi Konstitutsiyaga mos keladimi?",
+    "Tashabbuskorlar taqiq ustidan to‘g‘ridan-to‘g‘ri sudga shikoyat qila oladimi?"
+   ],
+   "irac": {
+    "muammo": "Hokimlikning namoyishni xavfsizlik bilan bog‘liq bo‘lmagan sabab bilan taqiqlashi va tanqidiy postni o‘chirishni talab qilishi Konstitutsiyaga mos keladimi hamda bu taqiq ustidan bevosita sudga shikoyat qilish mumkinmi?",
+    "norma": "Konstitutsiyaning 38-moddasiga ko‘ra, fuqarolar o‘z ijtimoiy faolligini qonunlarga muvofiq mitinglar, yig‘ilishlar va namoyishlar shaklida amalga oshirish huquqiga ega; hokimiyat organlari faqat xavfsizlik nuqtai nazaridangina bunday tadbirlarni to‘xtatish yoki taqiqlash huquqiga ega. 33-moddaning 1-2-qismlari har kimga so‘z erkinligi va axborotni tarqatish huquqini beradi, 4-qismi esa uni faqat qonunga muvofiq va sanab o‘tilgan maqsadlarda (konstitutsiyaviy tuzum, aholi sog‘lig‘i, ijtimoiy axloq, boshqalarning huquqlari, jamoat xavfsizligi va tartibi, sirlarni himoya qilish) cheklashga yo‘l qo‘yadi. 55-moddaning 1-2-qismlari har kimga huquqlarini qonunda taqiqlanmagan barcha usullar bilan himoya qilish hamda davlat organlari va mansabdor shaxslarning qonunga xilof qarorlari ustidan sudga shikoyat qilish huquqini kafolatlaydi.",
+    "tahlil": "Namoyish tashabbuskorlari O‘zbekiston fuqarolari, tadbir tinch va qonunda belgilangan tartibda rejalashtirilgan. Taqiq sababi — «shahar obro‘si», xavfsizlikka tahdid esa ko‘rsatilmagan; Konstitutsiya taqiqlashni faqat xavfsizlik nuqtai nazari bilan bog‘laydi. Ulug‘bekning posti so‘z erkinligi va axborot tarqatish huquqini amalga oshirishdir; organga «salbiy baho» berish 33-moddaning 4-qismidagi maqsadlarning hech biriga kirmaydi, o‘chirish talabi esa qonunga asoslanmagan. Yuqori hokimlikka murojaat qilish huquqi (40-modda) himoyaning usullaridan biri, biroq sudga shikoyat qilish huquqini istisno etmaydi: 55-modda hokimlik qarori ustidan sudga shikoyat qilishni oldindan boshqa organga murojaat qilish sharti bilan bog‘lamaydi.",
+    "xulosa": "1) Haqli emas edi: namoyishni faqat xavfsizlik nuqtai nazaridan taqiqlash mumkin, «shahar obro‘si» bunday asos emas (38-modda). 2) Mos kelmaydi: organni tanqid qilgani uchun axborot tarqatishni cheklash Konstitutsiyada nazarda tutilgan maqsadlarga kirmaydi (33-moddaning 2 va 4-qismlari). 3) Qila oladi: hokimlik qarori ustidan sudga shikoyat qilish huquqi kafolatlangan, xodimning gapi bu huquqni cheklamaydi (55-moddaning 1-2-qismlari)."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Huquqiy masala savol shaklida to‘g‘ri aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qo‘llanadigan norma va uning belgilari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Fabuladagi har bir fakt norma belgilari bilan birma-bir solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Barcha savollarga asoslangan aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 33-modda 1-qism, 2-qism, 4-qism; Konstitutsiya 38-modda; Konstitutsiya 40-modda 1-qism; Konstitutsiya 55-modda 1-qism, 2-qism"
+  },
+  {
+   "id": "kh-08-k3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Nukus shahrida yashovchi Ernazarov Baxtiyor qoraqalpoq va rus tillarini biladi, o‘zbek tilini deyarli tushunmaydi. Tergovchi uni firibgarlikda gumon qilib, sud qarorisiz uning telefon so‘zlashuvlarini 1 oy davomida yozib oldi. Baxtiyor ushlangach, uni tarjimonsiz, faqat o‘zbek tilida so‘roq qilishdi va u bayonnomaga imzo qo‘yib, aybini tan oldi. Tergovchi Baxtiyorning otasi Ernazarov Qurbonni guvoh sifatida chaqirib, «o‘g‘lingizga qarshi gapirmasangiz, o‘zingiz javob berasiz» deb ko‘rsatma oldi. Ishda yana jabrlanuvchining arizasi va bank ko‘chirmasi bor; ko‘chirma pul Baxtiyorning hisobiga o‘tganini ko‘rsatadi. Sudda prokuror telefon yozuvlari, iqror va Qurbonning ko‘rsatmasini asosiy dalil sifatida taqdim etdi.",
+   "savollar": [
+    "Prokuror taqdim etgan dalillardan qaysilaridan odil sudlovda foydalanish mumkin emas va nima uchun?",
+    "Qurbonning ko‘rsatma berishdan bosh tortish huquqi bormidi?",
+    "Qolgan dalillar asosida Baxtiyorni aybdor deb topish masalasi qanday hal qilinadi?"
+   ],
+   "irac": {
+    "muammo": "Sud qarorisiz olingan telefon yozuvlari, tarjimonsiz olingan iqror va yaqin qarindoshdan majburlab olingan ko‘rsatma dalil bo‘la oladimi va ular chiqarilgach, qolgan dalillar asosida shaxsni aybdor deb topish mumkinmi?",
+    "norma": "Konstitutsiyaning 31-moddasi 2-qismiga ko‘ra, telefon orqali so‘zlashuvlar sirini cheklashga faqat qonunga muvofiq va sud qaroriga asosan yo‘l qo‘yiladi. 29-moddaning 3-qismi gumon qilinuvchiga tarjimon yordamidan foydalanish huquqini kafolatlaydi. 28-moddaning 4-qismiga ko‘ra, hech kim o‘ziga va yaqin qarindoshlariga qarshi guvohlik berishga majbur emas; JPKning 116-moddasiga ko‘ra, gumon qilinuvchining yaqin qarindoshlari faqat o‘z roziligi bilan so‘roq qilinadi. 29-moddaning 4-qismiga ko‘ra, qonunni buzgan holda olingan dalillardan odil sudlovda foydalanilmaydi; 28-moddaning 1-2-qismlariga ko‘ra, aybi isbotlanmagan shaxs aybsiz hisoblanadi va bartaraf etib bo‘lmaydigan shubhalar uning foydasiga hal qilinadi.",
+    "tahlil": "Telefon so‘zlashuvlari sud qarorisiz yozib olingan, demak bu dalil qonunni buzib olingan. Baxtiyor o‘zbek tilini tushunmaydi, so‘roq esa tarjimonsiz o‘tkazilgan; tarjimon yordamidan foydalanish huquqi buzilgani sababli iqror ham qonunni buzib olingan dalildir. Qurbon Baxtiyorning otasi, ya’ni yaqin qarindoshi; uni javobgarlik bilan qo‘rqitib ko‘rsatma berishga majburlash guvohlik immunitetini buzadi. Bu 3 dalil chiqarilgach, ishda jabrlanuvchining arizasi va bank ko‘chirmasi qoladi. Ko‘chirma pul Baxtiyorning hisobiga o‘tganini ko‘rsatadi, biroq pul aldash yo‘li bilan olinganini o‘zicha isbotlamaydi; sud bu dalillarni boshqa dalillar bilan birga umumiy tartibda baholaydi.",
+    "xulosa": "1) Telefon yozuvlari (31-moddaning 2-qismi), tarjimonsiz olingan iqror (29-moddaning 3-qismi) va Qurbonning majburlab olingan ko‘rsatmasi (28-moddaning 4-qismi) qonunni buzib olingan dalillar bo‘lib, ulardan foydalanilmaydi (29-moddaning 4-qismi). 2) Qurbon o‘g‘liga qarshi guvohlik berishdan bosh tortishga haqli edi. 3) Sud qolgan dalillarni umumiy tartibda baholaydi; ular aybni isbotlash uchun yetarli bo‘lmasa va shubhalarni bartaraf etish imkoniyati tugagan bo‘lsa, shubhalar Baxtiyor foydasiga hal qilinadi (28-moddaning 1 va 2-qismlari)."
+   },
+   "dastlabki_xulosa": "Telefon yozuvlari, tarjimonsiz olingan iqror va otaning majburlab olingan ko‘rsatmasidan foydalanib bo‘lmaydi; Qurbon guvohlik berishdan bosh tortishga haqli edi; Baxtiyorning aybi faqat qolgan qonuniy dalillar bilan isbotlansagina u aybdor deb topilishi mumkin, aks holda shubhalar uning foydasiga hal qilinadi.",
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Yakuniy javob boshida qisqa va aniq bayon qilingan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Barcha huquqiy masalalar savol shaklida aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Har bir dalilga tegishli norma va uning belgilari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Har bir dalil alohida baholanib, qolgan dalillarning yetarliligi asoslangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Dastlabki xulosa tasdiqlangan, har bir savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 28-modda 1-qism, 2-qism, 4-qism; Konstitutsiya 29-modda 3-qism, 4-qism; Konstitutsiya 31-modda 2-qism; JPK 116-modda"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Yashash huquqi",
+   "tarif": "Har bir insonning ajralmas huquqi; qonun bilan muhofaza qilinadi, O‘zbekistonda o‘lim jazosi taqiqlanadi.",
+   "asos": "Konstitutsiya 25-modda"
+  },
+  {
+   "atama": "Sha’n va qadr-qimmat daxlsizligi",
+   "tarif": "Hech narsa insonni kamsitish uchun asos bo‘lmaydi; qiynoq, zo‘ravonlik, shafqatsiz yoki kamsituvchi muomala va jazo taqiqlanadi.",
+   "asos": "Konstitutsiya 26-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Roziligisiz tajriba taqiqi",
+   "tarif": "Hech kimda uning roziligisiz tibbiy va ilmiy tajribalar o‘tkazilishi mumkin emas.",
+   "asos": "Konstitutsiya 26-modda 3-qism"
+  },
+  {
+   "atama": "Erkinlik va shaxsiy daxlsizlik",
+   "tarif": "Hech kim qonunga asoslanmagan holda hibsga olinishi, ushlab turilishi, qamoqqa olinishi yoki ozodligi boshqacha cheklanishi mumkin emas.",
+   "asos": "Konstitutsiya 27-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Ushlab turish muddati",
+   "tarif": "Hibsga olish, qamoqqa olish va qamoqda saqlash faqat sud qarori bilan; sud qarorisiz ushlab turish 48 soatdan oshmaydi.",
+   "asos": "Konstitutsiya 27-modda 3-qism"
+  },
+  {
+   "atama": "Ushlanganda huquqlarni tushuntirish",
+   "tarif": "Ushlash chog‘ida shaxsga tushunarli tilda uning huquqlari va ushlab turilishi asoslari tushuntirilishi shart.",
+   "asos": "Konstitutsiya 27-modda 4-qism"
+  },
+  {
+   "atama": "Aybsizlik prezumpsiyasi",
+   "tarif": "Aybi oshkora sud muhokamasida isbotlanmaguncha va qonuniy kuchga kirgan hukm bilan aniqlanmaguncha shaxs aybsiz hisoblanadi.",
+   "asos": "Konstitutsiya 28-modda 1-qism"
+  },
+  {
+   "atama": "Shubhalarni shaxs foydasiga talqin qilish",
+   "tarif": "Bartaraf etish imkoniyatlari tugagan shubhalar gumon qilinuvchi, ayblanuvchi, sudlanuvchi yoki mahkum foydasiga hal qilinadi.",
+   "asos": "Konstitutsiya 28-modda 2-qism"
+  },
+  {
+   "atama": "Sukut saqlash huquqi",
+   "tarif": "Gumon qilinuvchi, ayblanuvchi yoki sudlanuvchi aybsizligini isbotlashi shart emas va istalgan vaqtda sukut saqlashi mumkin.",
+   "asos": "Konstitutsiya 28-modda 3-qism"
+  },
+  {
+   "atama": "Guvohlik immuniteti",
+   "tarif": "Hech kim o‘ziga va yaqin qarindoshlariga qarshi guvohlik berishga majbur emas.",
+   "asos": "Konstitutsiya 28-modda 4-qism"
+  },
+  {
+   "atama": "Malakali yuridik yordam",
+   "tarif": "Har kimga kafolatlanadi; qonunda nazarda tutilgan hollarda davlat hisobidan; advokat yordami ushlanganda erkinlik amalda cheklangan paytdan.",
+   "asos": "Konstitutsiya 29-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Qonunni buzib olingan dalil",
+   "tarif": "Qonunni buzgan holda olingan dalillardan odil sudlovni amalga oshirishda foydalanishga yo‘l qo‘yilmaydi.",
+   "asos": "Konstitutsiya 29-modda 4-qism"
+  },
+  {
+   "atama": "Takroran hukm qilmaslik",
+   "tarif": "Hech kim ayni bir jinoyat uchun takroran hukm qilinishi mumkin emas.",
+   "asos": "Konstitutsiya 30-modda 2-qism"
+  },
+  {
+   "atama": "Yozishmalar siri",
+   "tarif": "Yozishmalar, telefon so‘zlashuvlari, pochta va elektron xabarlar sirini cheklash faqat qonunga muvofiq va sud qarori bilan mumkin.",
+   "asos": "Konstitutsiya 31-modda 2-qism"
+  },
+  {
+   "atama": "Shaxsga doir ma’lumotlar himoyasi",
+   "tarif": "Har kim ma’lumotlari himoyasini, noto‘g‘risi tuzatilishini, qonunga xilof to‘plangan yoki asosi qolmaganlari yo‘q qilinishini talab qila oladi.",
+   "asos": "Konstitutsiya 31-modda 3-qism"
+  },
+  {
+   "atama": "Uy-joy daxlsizligi",
+   "tarif": "Uy-joyga unda yashovchilar xohishiga qarshi kirish mumkin emas; tintuv faqat qonunga muvofiq va sud qarori asosida o‘tkaziladi.",
+   "asos": "Konstitutsiya 31-modda 4-qism, 5-qism"
+  },
+  {
+   "atama": "Erkin harakatlanish huquqi",
+   "tarif": "Qonuniy asosda hududda bo‘lgan har kim mamlakat bo‘ylab erkin harakatlanadi, turar va yashash joyini tanlaydi; qonunda belgilangan cheklovlar mustasno.",
+   "asos": "Konstitutsiya 32-modda 1-qism"
+  },
+  {
+   "atama": "Axborot erkinligi",
+   "tarif": "Har kim istalgan axborotni izlash, olish va tarqatish huquqiga ega; u faqat qonunga muvofiq, Konstitutsiyada sanalgan maqsadlarda cheklanadi.",
+   "asos": "Konstitutsiya 33-modda 2-qism, 4-qism"
+  },
+  {
+   "atama": "Vijdon erkinligi",
+   "tarif": "Har kim xohlagan dinga e’tiqod qilish yoki hech qaysi dinga e’tiqod qilmaslik huquqiga ega; diniy qarashlarni majburan singdirish taqiqlanadi.",
+   "asos": "Konstitutsiya 35-modda"
+  },
+  {
+   "atama": "Jamoatchilik nazorati",
+   "tarif": "Fuqarolarning boshqaruvda ishtirok etish vositasi; davlat organlari faoliyati ustidan amalga oshiriladi, tartibi qonun bilan belgilanadi.",
+   "asos": "Konstitutsiya 36-modda"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "kh-08-s1",
+   "vaziyat": "G‘aniyeva Shahlo firibgarlikda ayblanmoqda. Tergovchi sud qarorisiz va Shahloning roziligisiz uning messenjerdagi yozishmalarini maxsus dastur yordamida yashirin kuzatib, ko‘chirib olgan. Prokuror bu yozishmalarni asosiy dalil sifatida taqdim etdi; ishda bundan tashqari jabrlanuvchining ko‘rsatmalari va bank ko‘chirmalari bor. Himoyachi yozishmalarni dalillar qatoridan chiqarishni so‘radi.",
+   "variantlar": [
+    "Yozishmalarni maqbul dalil deb topib, hukmni asosan ularga tayanib chiqarish",
+    "Yozishmalarni dalillar qatoridan chiqarib, qolgan dalillarni umumiy tartibda baholash",
+    "Dalil noqonuniy olingani uchun ishni to‘liq tugatib, Shahloni darhol oqlash"
+   ],
+   "c": 1,
+   "izoh": "Yozishmalar siri faqat qonunga muvofiq va sud qarori asosida cheklanadi, qonunni buzib olingan dalildan esa odil sudlovda foydalanilmaydi. Biroq bu boshqa qonuniy dalillarni avtomatik ravishda bekor qilmaydi: sud ularni alohida baholaydi va bartaraf etilmagan shubhalarni ayblanuvchi foydasiga hal qiladi.",
+   "daraja": 2,
+   "asos": "Konstitutsiya 28-modda 2-qism; Konstitutsiya 29-modda 4-qism; Konstitutsiya 31-modda 2-qism"
+  },
+  {
+   "id": "kh-08-s2",
+   "vaziyat": "Sudlanuvchi Abdullayev Temur bezorilikda ayblanmoqda. Sud muhokamasida prokuror Temurning otasi va akasi ilgari sudlanganini ta’kidlab, «oila muhiti xavfli» degan dalil bilan Temurga og‘irroq jazo tayinlashni so‘radi. Himoyachi bu holat jazo tayinlashda hisobga olinmasligi kerakligini aytdi.",
+   "variantlar": [
+    "Qarindoshlarning sudlanganligini og‘irlashtiruvchi holat sifatida hisobga olish",
+    "Qarindoshlarning sudlanganligini e’tiborga olmay, jazoni umumiy asosda tayinlash",
+    "Qarindoshlarning sudlanganligi bo‘yicha qo‘shimcha ma’lumot so‘rab, ishni kechiktirish"
+   ],
+   "c": 1,
+   "izoh": "Shaxsning sudlanganligi va undan kelib chiqadigan huquqiy oqibatlar uning qarindoshlari huquqlarini cheklash uchun asos bo‘lishi mumkin emas. Shu sababli otasi va akasining sudlanganligi Temurning javobgarligini og‘irlashtira olmaydi, jazo uning o‘z qilmishi va shaxsiga qarab tayinlanadi.",
+   "daraja": 2,
+   "asos": "Konstitutsiya 28-modda 7-qism"
+  },
+  {
+   "id": "kh-08-s3",
+   "vaziyat": "Sudlanuvchi Normatov Islomning ishida uning o‘g‘li Normatov Sardor guvoh sifatida chaqirildi. Sardor otasiga qarshi ko‘rsatma berishdan bosh tortdi. Prokuror Sardorni ko‘rsatma berishdan bosh tortgani uchun javobgarlikka tortish masalasini ko‘rib chiqishni va uni majburiy so‘roq qilishni so‘radi.",
+   "variantlar": [
+    "Prokuror iltimosini qanoatlantirib, Sardorni majburiy tartibda so‘roq qilish",
+    "Iltimosni rad etib, Sardorning ko‘rsatma bermaslik huquqini tan olish",
+    "Sardorni javobgarlikdan ozod qilib, uning yozma ko‘rsatmasini talab qilish"
+   ],
+   "c": 1,
+   "izoh": "Hech kim o‘ziga va yaqin qarindoshlariga qarshi guvohlik berishga majbur emas; sudlanuvchining yaqin qarindoshlari faqat o‘z roziligi bilan so‘roq qilinadi va bosh tortgani uchun javobgarlik haqida ogohlantirilmaydi. Shu sababli Sardorni og‘zaki ham, yozma ham ko‘rsatma berishga majburlash mumkin emas.",
+   "daraja": 1,
+   "asos": "Konstitutsiya 28-modda 4-qism; JPK 116-modda; JPK 117-modda 2-qism"
+  },
+  {
+   "id": "kh-08-s4",
+   "vaziyat": "Qo‘chqorov Shuhrat 2024-yilda ma’lum bir telefonni o‘g‘irlagani uchun hukm qilinib, jazoni o‘tab bo‘lgan; bu hukm bekor qilinmagan. 2026-yilda boshqa tuman prokurori ayni shu telefonni o‘g‘irlash qilmishi bo‘yicha yangi ish ochib, uni sudga yubordi. Himoyachi ishni tugatishni so‘radi.",
+   "variantlar": [
+    "Ishni mazmunan ko‘rib, yangi jazoni avvalgi jazoga qo‘shib tayinlash",
+    "Ishni mazmunan ko‘rib, o‘talgan jazoni hisobga olib yengil jazo tayinlash",
+    "Himoyachi iltimosini qanoatlantirib, ish yuritishni tugatish"
+   ],
+   "c": 2,
+   "izoh": "Hech kim ayni bir jinoyat uchun takroran hukm qilinishi mumkin emas. Shuhrat shu qilmish uchun allaqachon hukm qilingan va hukm bekor qilinmagan, shuning uchun jazo miqdoridan qat’i nazar yangi hukm chiqarish mumkin emas.",
+   "daraja": 2,
+   "asos": "Konstitutsiya 30-modda 2-qism"
+  },
+  {
+   "id": "kh-08-s5",
+   "vaziyat": "Tadbirkorlar uyushmasi a’zolari bo‘lgan fuqarolar soliq siyosatiga qarshi yig‘ilish o‘tkazishni qonunda belgilangan tartibda rejalashtirdi. Shahar hokimligi tadbirni «hokimlik siyosatini tanqid qiladi» degan sabab bilan taqiqladi, xavfsizlikka tahdid ko‘rsatilmadi. Tashkilotchi Raximova Nodira hokimlik qarori ustidan sudga shikoyat qildi.",
+   "variantlar": [
+    "Hokimlik qarorini qonuniy deb topib, shikoyatni qanoatlantirmaslik",
+    "Hokimlik qarorini qonunga xilof deb topib, shikoyatni qanoatlantirish",
+    "Shikoyatni ko‘rmasdan qaytarib, hokimlikka qayta murojaat qilishni tavsiya etish"
+   ],
+   "c": 1,
+   "izoh": "Fuqarolar ijtimoiy faolligini yig‘ilishlar shaklida amalga oshirishga haqli, hokimiyat organlari esa faqat xavfsizlik nuqtai nazaridan bunday tadbirni taqiqlashi mumkin. Organ qarori ustidan sudga shikoyat qilish huquqi kafolatlangani uchun sud shikoyatni mazmunan ko‘rib, tanqid sababli qo‘yilgan taqiqni qonunga xilof deb topadi.",
+   "daraja": 2,
+   "asos": "Konstitutsiya 38-modda; Konstitutsiya 55-modda 2-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "kh-08-m1",
+   "ko_rsatma": "Holatni u buzayotgan konstitutsiyaviy kafolat bilan moslang",
+   "juftlar": [
+    [
+     "Oqlangan shaxs ayni qilmish uchun yana sudlanib, jazo oldi",
+     "Bir jinoyat uchun takroran hukm qilinmaslik (30-m. 2-q.)"
+    ],
+    [
+     "Jarima hali hech qayerda chop etilmagan qonun asosida solindi",
+     "Rasmiy e’lon qilinmagan qonun bilan jazolanmaslik (30-m. 1-q.)"
+    ],
+    [
+     "Shaxsni bo‘limga olib ketishda bunga nima sabab bo‘lgani aytilmadi",
+     "Huquqlar va asoslarni tushunarli tilda bilish (27-m. 4-q.)"
+    ],
+    [
+     "Koloniyada mahkumni boshqalar oldida kamsitib, yerga yotqizishdi",
+     "Ozodlikdan mahrum etilganlarga insoniy muomala (28-m. 6-q.)"
+    ],
+    [
+     "Mahkumning apellyatsiya shikoyati sudga yuborilmay qaytarildi",
+     "Hukmni yuqori turuvchi sud qayta ko‘rib chiqishi (29-m. 5-q.)"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya 27–30-moddalar"
+  },
+  {
+   "id": "kh-08-m2",
+   "ko_rsatma": "Holatni u buzayotgan konstitutsiyaviy huquq bilan moslang",
+   "juftlar": [
+    [
+     "Pochta xodimi fuqaroning xatini ochib o‘qidi",
+     "Yozishmalar sir saqlanishi (31-m. 2-q.)"
+    ],
+    [
+     "Hokimlik fuqaroga uning yer uchastkasi bo‘yicha qarorni ko‘rsatmadi",
+     "Daxldor hujjatlar bilan tanishish (34-m.)"
+    ],
+    [
+     "Chet eldan qaytayotgan fuqaroni chegarada mamlakatga kiritishmadi",
+     "O‘zbekistonga to‘sqinliksiz qaytish (32-m. 2-q.)"
+    ],
+    [
+     "Partiya qurultoyida ko‘pchilik fikriga qarshi chiqqan a’zolar haqoratlandi",
+     "Muxolifatchi shaxslarni kamsitmaslik (39-m. 2-q.)"
+    ],
+    [
+     "Davlat idorasi xodimlardan ma’lum dinga e’tiqod qilishni talab qildi",
+     "Vijdon erkinligi (35-m.)"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya 31-modda 2-qism; Konstitutsiya 32-modda 2-qism; Konstitutsiya 34-modda; Konstitutsiya 35-modda; Konstitutsiya 39-modda 2-qism"
+  },
+  {
+   "id": "kh-08-m3",
+   "ko_rsatma": "Huquqni u mustahkamlangan Konstitutsiya moddasi bilan moslang",
+   "juftlar": [
+    [
+     "Yashash huquqi",
+     "25-modda"
+    ],
+    [
+     "Malakali yuridik yordam olish huquqi",
+     "29-modda"
+    ],
+    [
+     "Erkin harakatlanish, turar va yashash joyini tanlash huquqi",
+     "32-modda"
+    ],
+    [
+     "Davlat xizmatiga kirishda teng huquq",
+     "37-modda"
+    ],
+    [
+     "Arizalar, takliflar va shikoyatlar bilan murojaat qilish huquqi",
+     "40-modda"
+    ]
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 25-modda; Konstitutsiya 29-modda; Konstitutsiya 32-modda; Konstitutsiya 37-modda; Konstitutsiya 40-modda"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "kh-08-b1",
+   "matn": "Aybdorlikka oid barcha shubhalar, agar ularni bartaraf etish imkoniyatlari ___ bo‘lsa, gumon qilinuvchining, ayblanuvchining, sudlanuvchining yoki mahkumning ___ hal qilinishi kerak.",
+   "javob": [
+    "tugagan",
+    "foydasiga"
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya 28-modda 2-qism"
+  },
+  {
+   "id": "kh-08-b2",
+   "matn": "Insonning sha’ni va qadr-qimmati ___. Hech narsa ularni kamsitish uchun ___ bo‘lishi mumkin emas.",
+   "javob": [
+    "daxlsizdir",
+    "asos"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 26-modda 1-qism"
+  },
+  {
+   "id": "kh-08-b3",
+   "matn": "Shaxsni ushlash chog‘ida unga ___ tilda uning huquqlari va ushlab turilishi ___ tushuntirilishi shart.",
+   "javob": [
+    "tushunarli",
+    "asoslari"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 27-modda 4-qism"
+  },
+  {
+   "id": "kh-08-b4",
+   "matn": "Har bir shaxs jinoyat protsessining har qanday bosqichida, shaxs ushlanganida esa uning harakatlanish erkinligi huquqi ___ cheklangan paytdan e’tiboran o‘z ___ ko‘ra advokat yordamidan foydalanish huquqiga ega.",
+   "javob": [
+    "amalda",
+    "tanloviga"
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya 29-modda 2-qism"
+  },
+  {
+   "id": "kh-08-b5",
+   "matn": "Hamma uchun ___ erkinligi kafolatlanadi. Har kim xohlagan dinga e’tiqod qilish yoki hech qaysi dinga e’tiqod qilmaslik huquqiga ega. Diniy qarashlarni ___ singdirishga yo‘l qo‘yilmaydi.",
+   "javob": [
+    "vijdon",
+    "majburan"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 35-modda"
+  }
+ ]
+}

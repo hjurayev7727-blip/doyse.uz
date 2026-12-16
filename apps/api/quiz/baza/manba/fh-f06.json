@@ -1,0 +1,1245 @@
+{
+ "fan": "Fuqarolik huquqi 1",
+ "fan_kodi": "fh1",
+ "mavzu": "Haqiqiy bo‘lmagan bitimlar: o‘z-o‘zidan haqiqiy bo‘lmagan va nizoli bitimlar",
+ "mavzu_id": "f06",
+ "dastur_mavzu_raqami": 6,
+ "manbalar": [
+  "O‘zbekiston Respublikasi Fuqarolik kodeksi (1-qism), 22, 27-31, 101-128, 150-154, 259-moddalar — lex.uz, 2026-dekabr holatidagi matn (oyinlar/lex/fk1.txt, rus tilida); o‘zbekcha atamalar rasmiy o‘zbekcha matn bilan solishtirilgan: https://lex.uz/uz/docs/111189",
+  "O‘zbekiston Respublikasi Fuqarolik kodeksi (2-qism), 488, 733-moddalar — https://lex.uz/docs/180552 (oyinlar/lex/fk2.txt)",
+  "O‘zbekiston Respublikasi Oliy sudi Plenumining 2006-yil 22-dekabrdagi 17-son \"Sud amaliyotida bitimlarni tartibga soluvchi qonunchilik normalarini tatbiq qilishda vujudga keladigan ayrim masalalar to‘g‘risida\"gi qarori (2024-yil 16-dekabrdagi 39-son qaror bilan kiritilgan o‘zgarishlar bilan) — https://lex.uz/docs/1590543",
+  "O‘zbekiston Respublikasi Oliy xo‘jalik sudi Plenumining 2014-yil 28-noyabrdagi 269-son \"Iqtisodiy sudlar tomonidan bitimlarning haqiqiy emasligi to‘g‘risidagi fuqarolik qonunchiligi normalarini qo‘llashning ayrim masalalari to‘g‘risida\"gi qarori (amaldagi tahrir) — https://lex.uz/docs/2535146",
+  "Fuqarolik huquqi 1 o‘quv dasturi (CSU), M6/A6 mavzusi"
+ ],
+ "savollar": [
+  {
+   "id": "fh1-06-01",
+   "tur": "yoz",
+   "q": "Fuqaro og‘ir holatlar yuz berishi tufayli o‘zi uchun o‘ta noqulay shartlar bilan tuzishga majbur bo‘lgan, ikkinchi taraf esa bundan foydalanib qolgan bitim FKda qanday ataladi? (bitta so‘z)",
+   "w": "asoratli",
+   "len": 8,
+   "e": "Og‘ir holatlar tufayli o‘ta noqulay shartlarda tuzilgan va ikkinchi taraf bundan foydalanib qolgan bitim asoratli bitim deyiladi; u jabrlanuvchining da’vosi bilan sud tomonidan haqiqiy emas deb topilishi mumkin.",
+   "asos": "FK 123-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-02",
+   "tur": "test",
+   "q": "O‘z-o‘zidan haqiqiy bo‘lmagan bitim haqiqiy emasligining oqibatlarini qo‘llash to‘g‘risidagi talabni qo‘ya oladigan shaxslar doirasi FKda qanday belgilangan?",
+   "o": [
+    "Har qanday manfaatdor shaxs",
+    "Kodeksda ko‘rsatilgan shaxslar",
+    "Bitim taraflari va merosxo‘rlari",
+    "Prokuror va vakolatli davlat organi"
+   ],
+   "c": 0,
+   "e": "O‘z-o‘zidan haqiqiy bo‘lmagan bitim oqibatlarini qo‘llash talabini qonun har qanday manfaatdor shaxsga beradi. Kodeksda ko‘rsatilgan shaxslar doirasi esa nizoli bitimni haqiqiy emas deb topish talabiga taalluqli.",
+   "asos": "FK 113-modda 2-qism, 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-03",
+   "tur": "test",
+   "q": "12 yoshli Islomov Anvar o‘ziga sovg‘a qilingan qimmatbaho noutbukni qo‘shnisi, 30 yoshli Toshpo‘latov Bahromga sotdi, Bahrom pulni to‘ladi. Anvarning ota-onasi bitimga rozilik bermagan. Bu bitim qanday baholanadi?",
+   "o": [
+    "Nizoli: ota-onasining da’vosi bilan haqiqiy emas",
+    "O‘z-o‘zidan haqiqiy emas: har biri olganini qaytaradi",
+    "Haqiqiy: noutbuk Anvarning o‘z mulki bo‘lgan",
+    "O‘z-o‘zidan haqiqiy emas: olingan narsa davlatga o‘tadi"
+   ],
+   "c": 1,
+   "e": "Mayda maishiy va qonunda ruxsat etilgan boshqa bitimlardan tashqari, 14 yoshga to‘lmagan shaxs tuzgan bitim o‘z-o‘zidan haqiqiy emas va har bir taraf olganini qaytaradi. Nizoli bitim qoidasi 14 yoshdan 18 yoshgacha bo‘lganlarga taalluqli.",
+   "asos": "FK 117-modda 1-qism, 2-qism; FK 29-modda 2-qism; FK 118-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-04",
+   "tur": "test",
+   "q": "Ahmedov Sherzod va Yo‘ldosheva Madina mazmuni qonunchilik talablariga mos kelmaydigan shartnoma tuzib, uni ikkalasi ham bajardi. Sud bitimning shu sababli haqiqiy emasligini aniqladi. Qanday oqibat qo‘llaniladi?",
+   "o": [
+    "Ikki taraf olgan narsa davlat daromadiga o‘tadi",
+    "Aybsiz tarafga olgani qaytariladi, aybdorniki davlatga o‘tadi",
+    "Har bir taraf ikkinchisiga olgan hamma narsasini qaytaradi",
+    "Taraflar olganini o‘zida qoldiradi, bitim to‘xtaydi"
+   ],
+   "c": 2,
+   "e": "Qonunchilik talablariga mos kelmaydigan mazmundagi bitim o‘z-o‘zidan haqiqiy emas va unga ikki taraflama restitutsiya qo‘llaniladi. Amaldagi tahrirda (2021-yil 21-apreldagi O‘RQ-683-son Qonun) bunday bitim bo‘yicha olingan narsani davlat daromadiga o‘tkazish nazarda tutilmagan.",
+   "asos": "FK 116-modda 1-qism; FK 114-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-05",
+   "tur": "test",
+   "q": "Rahimov Dilshod o‘g‘li Toshkentga ko‘chib keladi deb o‘ylab, poytaxtdan kvartira sotib oldi. O‘g‘li ko‘chib kelmadi. Dilshod bitimni yanglishish ta’sirida tuzilgan deb, haqiqiy emas deb topishni so‘ramoqda. Da’vo asoslimi?",
+   "o": [
+    "Ha: yanglishish bitim narsasiga taalluqli",
+    "Ha: bunday bitim o‘z-o‘zidan haqiqiy emas",
+    "Yo‘q: bunday bitim qalbaki bitim deb baholanadi",
+    "Yo‘q: sabablar haqidagi yanglishish jiddiy emas"
+   ],
+   "c": 3,
+   "e": "Bitimning tabiati, narsasining o‘xshashligi yoki sifati haqidagi yanglishish jiddiy ahamiyatga ega, bitim sabablari xususidagi yanglishish esa bunday ahamiyatga ega emas. O‘g‘lining ko‘chib kelishi haqidagi taxmin bitim sababiga oid.",
+   "asos": "FK 122-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-06",
+   "tur": "test",
+   "q": "Nazarov Bobur Qurbonov Akmalni aldab, uning avtomobilini arzon narxda sotib oldi. Sud bitimni aldash ta’sirida tuzilgani uchun haqiqiy emas deb topdi. Akmal Boburdan olgan pul bilan nima qilinadi?",
+   "o": [
+    "Davlat daromadiga o‘tkaziladi",
+    "Boburga to‘liq qaytarib beriladi",
+    "Akmalda zarar evaziga qoladi",
+    "Ikki taraf o‘rtasida teng bo‘linadi"
+   ],
+   "c": 0,
+   "e": "Aldash ta’sirida tuzilgan bitim haqiqiy emas deb topilsa, ikkinchi taraf jabrlanuvchiga olgan hamma narsasini qaytaradi, jabrlanuvchi ikkinchi tarafdan olgan mol-mulk esa davlat daromadiga o‘tkaziladi (bir taraflama restitutsiya).",
+   "asos": "FK 123-modda 1-qism, 2-qism; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 28-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-07",
+   "tur": "test",
+   "q": "Davlat ijrochisi xatlab qo‘ymasin deb, Jo‘rayev Rustam avtomobilini do‘sti Ismoilov Farhodga yozma shartnoma bilan «sotdi». Pul berilmadi, Rustam avtomobilni haydashda davom etmoqda, Farhod esa unga da’vo qilmaydi. Bitim qanday baholanadi?",
+   "o": [
+    "Ko‘zbo‘yamachilik bitimi, hadya qoidalari qo‘llanadi",
+    "Qalbaki bitim, o‘z-o‘zidan haqiqiy emas",
+    "Nizoli bitim, kreditorlar da’vosi bilan haqiqiy emas",
+    "Haqiqiy bitim, avtomobil Farhodning mulki bo‘ldi"
+   ],
+   "c": 1,
+   "e": "Yuridik oqibatlar tug‘dirish niyatisiz, nomigagina tuzilgan bitim qalbaki bitim bo‘lib, o‘z-o‘zidan haqiqiy emas. Ko‘zbo‘yamachilik bitimi boshqa bitimni niqoblaydi, bu holatda esa taraflar hech qanday bitimni nazarda tutmagan.",
+   "asos": "FK 124-modda 1-qism, 2-qism; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 15-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-08",
+   "tur": "test",
+   "q": "Hasanova Nodira uyini Aliyev Zafarga sotib, pulini oldi, lekin qarindoshlari bilmasin deb shartnomani «hadya» deb rasmiylashtirdi. Ushbu munosabatga sud qaysi qoidalarni qo‘llaydi?",
+   "o": [
+    "Hadya shartnomasi to‘g‘risidagi qoidalar",
+    "Asossiz boyish to‘g‘risidagi qoidalar",
+    "Oldi-sotdi shartnomasi qoidalari",
+    "Qalbaki bitim to‘g‘risidagi qoidalar"
+   ],
+   "c": 2,
+   "e": "Boshqa bitimni niqoblash maqsadida tuzilgan ko‘zbo‘yamachilik bitimiga taraflar haqiqatda nazarda tutgan bitim, ya’ni ushbu holatda oldi-sotdi shartnomasi qoidalari qo‘llaniladi.",
+   "asos": "FK 124-modda 2-qism; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 15-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-09",
+   "tur": "test",
+   "q": "Sud nizoli bitimni haqiqiy emas deb topdi. Bitimning mazmunidan uni faqat kelajakka nisbatan bekor qilish mumkinligi kelib chiqmaydi. Bitim qaysi paytdan boshlab haqiqiy emas hisoblanadi?",
+   "o": [
+    "Sud qarori kuchga kirgan kundan",
+    "Da’vo arizasi berilgan kundan",
+    "Bitim ijro etilgan paytdan",
+    "Taraflar bitimni tuzgan paytdan"
+   ],
+   "c": 3,
+   "e": "Haqiqiy emas deb topilgan bitim tuzilgan paytidan boshlab haqiqiy emas hisoblanadi; faqat bitim mazmunidan uni kelajakka nisbatan bekor qilish mumkinligi kelib chiqsa, u kelajak vaqt uchun harakatdan to‘xtaydi.",
+   "asos": "FK 127-modda; FK 114-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-10",
+   "tur": "test",
+   "q": "Qonunga ko‘ra oddiy yozma shaklda tuzilishi lozim bo‘lgan qarz shartnomasini Mirzayev Shuhrat va Qosimov Jamshid og‘zaki tuzdi. Qonunda bu holda bitim haqiqiy emasligi ko‘rsatilmagan. Oqibati qanday?",
+   "o": [
+    "Bitim haqiqiy, ammo nizoda guvoh ko‘rsatuviga tayanib bo‘lmaydi",
+    "Bitim o‘z-o‘zidan haqiqiy emas, ikki taraflama restitutsiya",
+    "Bitim nizoli, qarz beruvchi da’vosi bilan haqiqiy emas bo‘ladi",
+    "Bitim haqiqiy va uni guvohlar ko‘rsatuvi bilan isbotlash mumkin"
+   ],
+   "c": 0,
+   "e": "Oddiy yozma shaklga rioya qilmaslik bitimni haqiqiy emas qilmaydi, faqat nizoda taraflarni guvohlar ko‘rsatuviga tayanish huquqidan mahrum qiladi, yozma va boshqa dalillardan esa foydalanish mumkin. Shakl buzilishi faqat qonunda to‘g‘ridan-to‘g‘ri ko‘rsatilgan hollarda bitimning haqiqiy emasligiga olib keladi.",
+   "asos": "FK 109-modda 1-qism, 2-qism, 3-qism; FK 115-modda; FK 733-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-11",
+   "tur": "test",
+   "q": "Nosirov Komil notarial tasdiqlanishi talab qilinadigan shartnoma bo‘yicha sotuvchiga narxni to‘liq to‘ladi va mol-mulkni qabul qilib oldi. Sotuvchi notarial rasmiylashtirishdan bosh tortmoqda. Komilning talabi bilan sud nima qila oladi?",
+   "o": [
+    "Bitimni o‘z-o‘zidan haqiqiy emas deb, restitutsiya qo‘llaydi",
+    "Bitimni haqiqiy deb topadi, notarial tasdiq kerak bo‘lmaydi",
+    "Sotuvchini notariusga borishga majburlovchi qaror chiqaradi",
+    "Bitimni davlat ro‘yxatidan o‘tkazish haqida qaror chiqaradi"
+   ],
+   "c": 1,
+   "e": "Taraflardan biri notarial tasdiqlash talab qilinadigan bitimni to‘la yoki qisman bajargan, ikkinchisi esa rasmiylashtirishdan bosh tortgan bo‘lsa, sud bajargan tarafning talabi bo‘yicha bitimni haqiqiy deb topishga haqli va keyinchalik notarial rasmiylashtirish talab qilinmaydi. Ro‘yxatdan o‘tkazish haqidagi qaror esa kerakli shaklda tuzilgan, biroq ro‘yxatdan o‘tkazishdan bosh tortilgan bitimga taalluqli.",
+   "asos": "FK 112-modda 2-qism, 3-qism; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 4-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-12",
+   "tur": "test",
+   "q": "Tursunova Ra’no rassomning asl asari deb Abdullayev Ilhomdan kartina sotib oldi, u nusxa chiqdi; Ilhom ham buni bilmagan. Sud bitimni Ra’noning da’vosi bilan yanglishish sababli haqiqiy emas deb topdi. Ilhom o‘ziga yetkazilgan haqiqiy zararni talab qilmoqda. Kim to‘laydi?",
+   "o": [
+    "Ilhom Ra’noga haqiqiy zararni to‘lashi shart",
+    "Zarar to‘lanmaydi, restitutsiya bilan cheklanadi",
+    "Ra’no Ilhomga haqiqiy zararni to‘lashi shart",
+    "Taraflar haqiqiy zararni teng ulushda to‘laydi"
+   ],
+   "c": 2,
+   "e": "Yanglishish ikkinchi tarafning aybi bilan yuz bergani isbotlanmasa, da’vosi bilan bitim haqiqiy emas deb topilgan taraf, hatto yanglishish unga bog‘liq bo‘lmagan holatlar tufayli yuz bergan bo‘lsa ham, ikkinchi tarafning talabi bilan unga haqiqiy zararni to‘laydi.",
+   "asos": "FK 122-modda 2-qism, 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-13",
+   "tur": "tf",
+   "q": "16 yoshli Karimova Dilnoza mehnat shartnomasi bo‘yicha ishlaydi va vasiylik va homiylik organi qarori bilan to‘la muomalaga layoqatli deb e’lon qilingan. U ota-onasining roziligisiz velosipedini sotdi. Ota-onasi bu bitimni sud orqali haqiqiy emas deb topdirishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Nikohga kirish yoki emansipatsiya natijasida to‘la muomala layoqatiga ega bo‘lgan voyaga yetmaganlarga 14 yoshdan 18 yoshgacha bo‘lgan shaxslar bitimlarining haqiqiy emasligi to‘g‘risidagi qoidalar tatbiq etilmaydi.",
+   "asos": "FK 118-modda 2-qism; FK 28-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-14",
+   "tur": "tf",
+   "q": "Bitimning bir qismi haqiqiy emasligi, agar bitim shu qism kiritilmasa ham tuzilgan bo‘lar edi deb taxmin qilish mumkin bo‘lsa, uning boshqa qismlari haqiqiy emasligiga olib kelmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bitim qismining haqiqiy emasligi, bitim shu qismsiz ham tuzilgan bo‘lar edi deb taxmin qilish mumkin bo‘lsa, qolgan qismlarga ta’sir qilmaydi. Plenumga ko‘ra qonunda jiddiy ahamiyatga ega bo‘lgan, ularsiz qolgan shartlar huquq va majburiyat keltirib chiqarmaydigan shartlar bundan mustasno.",
+   "asos": "FK 128-modda; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 14-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-15",
+   "tur": "sl",
+   "q": "Qonunda boshqacha muddat belgilanmagan bo‘lsa, bitimni haqiqiy emas deb topish to‘g‘risidagi talablar bo‘yicha umumiy da’vo muddati necha yil?",
+   "v": 3,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Qonunda boshqacha tartib belgilanmagan bo‘lsa, bitimlarni haqiqiy emas deb topish talablariga 3 yillik umumiy da’vo muddati qo‘llanadi; muddat shaxs o‘z huquqi buzilganini bilgan yoki bilishi lozim bo‘lgan kundan o‘ta boshlaydi.",
+   "asos": "FK 150-modda; FK 154-modda 1-qism; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 5-band; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 31-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-16",
+   "tur": "test",
+   "q": "Nurmatov Bahodir ruxsatnomasiz, qonunchilik talablariga zid ravishda ov miltig‘ini qo‘shnisi Ergashev Murodga sotdi va narxning qolgan qismini undirish haqida da’vo qildi. Murod bitimning haqiqiy emasligi haqida talab qo‘ymadi. Sud qanday yo‘l tutishi mumkin?",
+   "o": [
+    "Narxning qolgan qismini Muroddan undirib beradi",
+    "Bitimni nizoli deb, Murodning alohida da’vosini kutadi",
+    "Bitim oqibatlarini o‘z tashabbusi bilan qo‘llaydi",
+    "Oqibatlarni prokuror talabi bo‘lsagina qo‘llaydi"
+   ],
+   "c": 2,
+   "e": "Qonunchilik talablariga mos kelmaydigan bitim sud topishidan qat’i nazar haqiqiy emas, sud esa uning oqibatlarini o‘z tashabbusi bilan qo‘llashga haqli. Plenum tushuntirishiga ko‘ra bu sudning majburiyati emas, huquqidir.",
+   "asos": "FK 113-modda 1-qism, 3-qism; FK 116-modda 1-qism; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 23-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-17",
+   "tur": "test",
+   "q": "Nizoli bitim haqiqiy emasligining oqibatlarini qo‘llash qachon mumkin bo‘ladi?",
+   "o": [
+    "Har qanday manfaatdor shaxs bunday talab qo‘ygan bo‘lsa",
+    "Sud buni o‘z tashabbusi bilan lozim topgan bo‘lsa",
+    "Taraflardan biri bitimni bajarmagan bo‘lsa",
+    "Bitim sud tomonidan haqiqiy emas deb topilgan bo‘lsa"
+   ],
+   "c": 3,
+   "e": "Nizoli bitim sud uni haqiqiy emas deb topgani sababli haqiqiy bo‘lmaydi, shuning uchun Plenumga ko‘ra uning oqibatlari faqat bitimni haqiqiy emas deb topish to‘g‘risidagi sud qarori mavjud bo‘lganda qo‘llanadi; o‘z tashabbusi bilan oqibat qo‘llash huquqi sudga nizoli bitimlar bo‘yicha berilmagan.",
+   "asos": "FK 113-modda 1-qism, 2-qism; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 21-band, 23-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-18",
+   "tur": "test",
+   "q": "Haqiqiy bo‘lmagan bitim qanday yuridik oqibatlarni keltirib chiqaradi?",
+   "o": [
+    "Faqat haqiqiy emasligi bilan bog‘liq oqibatlarni",
+    "Taraflar kelishgan oqibatlarni sud qaroriga qadar",
+    "Faqat bajarilgan qismi bo‘yicha oqibatlarni",
+    "Aybsiz taraf uchun kelishilgan oqibatlarni"
+   ],
+   "c": 0,
+   "e": "Haqiqiy bo‘lmagan bitim faqat uning haqiqiy emasligi bilan bog‘liq oqibatlarni keltirib chiqaradi va boshqa yuridik oqibatlarga olib kelmaydi; u tuzilgan paytidan boshlab haqiqiy emas.",
+   "asos": "FK 114-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-19",
+   "tur": "test",
+   "q": "Sobirova Gulnora ijara shartnomasi asosida «Ziyo Servis» MChJning omborxonasidan 8 oy foydalandi, ijara haqini hali to‘lamagan. Keyin sud shartnomani o‘z-o‘zidan haqiqiy emas deb topdi. Gulnora omborxonani qaytarishdan tashqari nima qilishi kerak?",
+   "o": [
+    "Hech narsa: foydalanishni qaytarib bo‘lmaydi",
+    "Foydalanish qiymatini pul bilan to‘laydi",
+    "Ijara haqini neustoyka bilan birga to‘laydi",
+    "Foydalanish qiymatini davlat daromadiga to‘laydi"
+   ],
+   "c": 1,
+   "e": "Haqiqiy emas bitim bo‘yicha olingan narsani asl holida qaytarib bo‘lmasa, jumladan u mol-mulkdan foydalanishda ifodalansa, uning qiymati pul bilan to‘lanadi. Plenumga ko‘ra qiymat taqqoslanadigan sharoitda shunday foydalanish uchun odatda olinadigan narx bo‘yicha belgilanadi.",
+   "asos": "FK 114-modda 2-qism; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 24-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-20",
+   "tur": "test",
+   "q": "Davlat unitar korxonasi direktori Qodirov Sanjar korxona nomidan turmush o‘rtog‘i ta’sischi bo‘lgan «Mehr Savdo» MChJdan tovar sotib oldi. Sud bitimni manfaatlar to‘qnashuviga yo‘l qo‘yib tuzilgani uchun haqiqiy emas deb topdi. MChJ bitimdan olgan foyda bilan nima qilinadi?",
+   "o": [
+    "Restitutsiya tartibida korxonaga qaytariladi",
+    "MChJda qoladi, faqat tovar qaytariladi",
+    "Sud tartibida davlat daromadiga o‘tkaziladi",
+    "Sanjardan jarima sifatida undiriladi"
+   ],
+   "c": 2,
+   "e": "Manfaatlar to‘qnashuviga yo‘l qo‘yilgan holda tuzilgan bitim haqiqiy emas deb topilsa, undan olingan foyda olingan hamma narsani qaytarish talabisiz sud tartibida davlat daromadiga o‘tkaziladi; bitimni ijro etish xarajatlari to‘qnashuvga yo‘l qo‘ygan shaxs hisobidan qoplanadi.",
+   "asos": "FK 114-modda 3-qism; FK 116-modda 2-qism; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 9-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-21",
+   "tur": "yoz",
+   "q": "Bitim haqiqiy emas deb topilganda taraflarning bitim bo‘yicha olgan narsalarini qaytarib, ularni avvalgi holatga keltirish fuqarolik huquqi fanida qanday ataladi? (bitta so‘z)",
+   "w": "restitutsiya",
+   "len": 12,
+   "e": "Restitutsiya taraflarni bitim tuzilgunga qadar bo‘lgan holatga qaytarishni anglatadi: ikki taraflama restitutsiyada har bir taraf olganini qaytaradi, bir taraflamasida esa faqat jabrlanuvchiga qaytariladi.",
+   "asos": "FK 114-modda 2-qism; FK 123-modda 2-qism; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 20-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-22",
+   "tur": "test",
+   "q": "«Asaka Kredit» MChJ Xo‘jayev Ulug‘bekka qarz berdi, uning majburiyatini do‘sti Ibragimov Otabek kafillik shartnomasi bilan ta’minladi. Keyinchalik sud kafillik shartnomasini haqiqiy emas deb topdi. Qarz shartnomasining taqdiri qanday?",
+   "o": [
+    "Qarz shartnomasi ham haqiqiy emas bo‘ladi",
+    "Qarz shartnomasi kelajak uchun to‘xtaydi",
+    "Qarz shartnomasi nizoli bitimga aylanadi",
+    "Qarz shartnomasi o‘z kuchida qoladi"
+   ],
+   "c": 3,
+   "e": "Majburiyatning bajarilishini ta’minlash to‘g‘risidagi kelishuvning haqiqiy emasligi asosiy majburiyatning haqiqiy emasligiga olib kelmaydi; aksincha, asosiy majburiyat haqiqiy bo‘lmasa, uni ta’minlovchi majburiyat ham haqiqiy emas.",
+   "asos": "FK 259-modda 2-qism, 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-23",
+   "tur": "test",
+   "q": "Ergashev Bekzod Tursunova Nilufardan kvartira sotib olish uchun u bilan oddiy yozma shartnoma imzoladi. Shartnoma notarial tasdiqlanmadi, pul to‘lanmadi, kvartira topshirilmadi. Nilufar fikridan qaytdi. Bitim qanday baholanadi?",
+   "o": [
+    "O‘z-o‘zidan haqiqiy emas, majburiyat vujudga kelmaydi",
+    "Nizoli, Nilufarning da’vosi bilan haqiqiy emas bo‘ladi",
+    "Sud Bekzodning talabi bilan haqiqiy deb topishi mumkin",
+    "Haqiqiy, notarial tasdiq keyinroq olinishi mumkin"
+   ],
+   "c": 0,
+   "e": "Kvartira sotish shartnomasi notarial tasdiqlanishi va davlat ro‘yxatidan o‘tkazilishi lozim, notarial shaklga rioya qilmaslik esa bitimni o‘z-o‘zidan haqiqiy emas qiladi. Sud bunday bitimni haqiqiy deb topishi uchun taraflardan biri uni to‘la yoki qisman bajargan bo‘lishi kerak, bu holatda ijro bo‘lmagan.",
+   "asos": "FK 112-modda 1-qism, 2-qism; FK 488-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-24",
+   "tur": "test",
+   "q": "11 yoshli Sobirov Aziz amakisidan hadya sifatida velosiped oldi, hadya og‘zaki rasmiylashtirildi. Azizning ota-onasi bu bitimni tuzishda qatnashmagan. Bitim qanday baholanadi?",
+   "o": [
+    "O‘z-o‘zidan haqiqiy emas: uni ota-ona tuzishi kerak",
+    "Nizoli: ota-onasining da’vosi bilan haqiqiy emas",
+    "Ota-onaning yozma roziligi bo‘lsagina haqiqiy",
+    "Haqiqiy: bola uni mustaqil tuzishga haqli"
+   ],
+   "c": 3,
+   "e": "6 yoshdan 14 yoshgacha bo‘lgan kichik yoshdagi bolalar notarial tasdiqlashni yoki davlat ro‘yxatidan o‘tkazishni talab qilmaydigan, tekin manfaat ko‘rishga qaratilgan bitimlarni mustaqil tuzishga haqli, shuning uchun bunday bitim haqiqiy.",
+   "asos": "FK 29-modda 2-qism 2-band; FK 117-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-25",
+   "tur": "test",
+   "q": "Saidova Zulfiya Ro‘zmetov Doniyordan smartfonni yangi model deb o‘ylab sotib oldi, aslida u eski model edi. Zulfiya smartfondan mamnun. Narxlar oshgach, Doniyor bitimni Zulfiyaning yanglishishi sababli haqiqiy emas deb topishni so‘radi. Sud qanday qaror chiqaradi?",
+   "o": [
+    "Qanoatlantiradi: yanglishish bitim narsasining sifatiga oid",
+    "Rad etadi: bunday da’voni yanglishgan taraf qo‘yishi mumkin",
+    "Qanoatlantiradi: bitim o‘z-o‘zidan haqiqiy emas deb topiladi",
+    "Rad etadi: sifat haqidagi yanglishish jiddiy ahamiyatga ega emas"
+   ],
+   "c": 1,
+   "e": "Jiddiy ahamiyatga ega yanglishish ta’sirida tuzilgan bitim nizoli bo‘lib, uni haqiqiy emas deb topish talabini faqat yanglishish ta’sirida harakat qilgan taraf qo‘yishi mumkin. Talab qo‘yish huquqi bo‘lmagan shaxsning da’vosi rad etiladi.",
+   "asos": "FK 122-modda 1-qism; FK 113-modda 2-qism; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 7-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-26",
+   "tur": "test",
+   "q": "16 yoshli Nazarova Shahzoda ota-onasining roziligisiz buvisi sovg‘a qilgan elektr samokatni sotdi. Bitimni haqiqiy emas deb topish to‘g‘risidagi da’voni kim qo‘yishi mumkin?",
+   "o": [
+    "Shahzodaning buvisi",
+    "Shahzodaning ota-onasi",
+    "Har qanday manfaatdor shaxs",
+    "Samokatni sotib olgan shaxs"
+   ],
+   "c": 1,
+   "e": "14 yoshdan 18 yoshgacha bo‘lgan voyaga yetmagan rozilik talab qilinadigan hollarda roziliksiz tuzgan bitimni sud uning ota-onasi, farzandlikka oluvchilari yoki homiysining da’vosi bo‘yicha haqiqiy emas deb topishi mumkin.",
+   "asos": "FK 118-modda 1-qism; FK 27-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-27",
+   "tur": "test",
+   "q": "14 yoshdan 18 yoshgacha bo‘lgan voyaga yetmagan ota-onasining roziligisiz qaysi harakatni mustaqil amalga oshirishga haqli?",
+   "o": [
+    "O‘ziga hadya qilingan kvartirani sotish",
+    "O‘z avtomobilini garovga qo‘yish",
+    "Bankka omonat qo‘yish va uni tasarruf etish",
+    "Qarz shartnomasi bo‘yicha qarz olish"
+   ],
+   "c": 2,
+   "e": "Bu yoshdagi voyaga yetmaganlar qonunga muvofiq kredit muassasalariga omonat qo‘yish va uni tasarruf etishni mustaqil amalga oshiradi; boshqa bitimlar ota-onaning yozma roziligisiz tuzilsa, nizoli bo‘ladi.",
+   "asos": "FK 27-modda 1-qism, 2-qism 3-band; FK 118-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-28",
+   "tur": "test",
+   "q": "Xolmatov Ravshan 2025-yil martda uyini sotdi. 2025-yil noyabrda sud uni ruhiy kasalligi sababli muomalaga layoqatsiz deb topdi va vasiy tayinladi. Vasiy sotish bitimini nizolamoqda. Bitim qanday baholanadi?",
+   "o": [
+    "Keyin layoqatsiz deb topilgani uchun o‘z-o‘zidan haqiqiy emas",
+    "Haqiqiy: bitim tuzilganda u muomalaga layoqatli bo‘lgan",
+    "Asoratli bitim sifatida vasiyning da’vosi bilan haqiqiy emas",
+    "Tushuna olmagani isbotlansa, sud haqiqiy emas deb topa oladi"
+   ],
+   "c": 3,
+   "e": "Keyinchalik muomalaga layoqatsiz deb topilgan fuqaro tuzgan bitim o‘z-o‘zidan haqiqiy emas bo‘lmaydi; uni sud vasiy da’vosi bilan, bitim tuzish paytida fuqaro o‘z harakatlarining ahamiyatini tushuna olmagani yoki ularni boshqara olmagani isbotlangandagina haqiqiy emas deb topishi mumkin.",
+   "asos": "FK 121-modda 2-qism; FK 119-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-29",
+   "tur": "test",
+   "q": "Giyohvand vositalarni suiiste’mol qilgani sababli sud muomala layoqatini cheklagan Yusupov Abror homiysining roziligisiz televizorini sotdi. Bitim qanday baholanadi?",
+   "o": [
+    "Sud haqiqiy emas deb topishi mumkin bo‘lgan bitim",
+    "Sud topishidan qat’i nazar haqiqiy bo‘lmagan bitim",
+    "Haqiqiy bitim: televizor uning shaxsiy mulki",
+    "Haqiqiy bitim: sotuvchi voyaga yetgan fuqaro"
+   ],
+   "c": 0,
+   "e": "Spirtli ichimliklar yoki giyohvand vositalarni suiiste’mol qilish oqibatida muomala layoqati cheklangan fuqaro homiysining roziligisiz tuzgan bitim nizoli bo‘lib, sud uni haqiqiy emas deb topishi mumkin; tuzilgan vaqtning o‘zidayoq bajariladigan mayda maishiy bitimlar bundan mustasno.",
+   "asos": "FK 120-modda 1-qism, 2-qism; FK 31-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-30",
+   "tur": "test",
+   "q": "Ahmadov Farrux to‘yda qattiq mast holatda mototsiklini tanishi Usmonov Kamolga arzonga sotdi. Kamol Farruxning holatini ko‘rib turgan. Sud bitimni Farruxning da’vosi bilan haqiqiy emas deb topdi. Taraflar olganini qaytarishdan tashqari qanday oqibat qo‘llanadi?",
+   "o": [
+    "Farrux olgan pul davlat daromadiga o‘tkaziladi",
+    "Kamol Farruxning xarajatlari va mulk shikastini to‘laydi",
+    "Kamol Farruxga bitim summasi miqdorida jarima ham to‘laydi",
+    "Farrux Kamolga uning haqiqiy zararini to‘laydi"
+   ],
+   "c": 1,
+   "e": "Ahamiyatini tushuna olmagan holatda tuzilgan bitim haqiqiy emas deb topilsa, ikki taraflama restitutsiya qo‘llanadi; bundan tashqari, bu holatni bilgan yoki bilishi lozim bo‘lgan ikkinchi taraf qilingan xarajatlarni, yo‘qotilgan yoki shikastlangan mol-mulk haqini to‘laydi.",
+   "asos": "FK 121-modda 1-qism, 3-qism, 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-31",
+   "tur": "sl",
+   "q": "Kichik yoshdagi bola necha yoshdan boshlab mayda maishiy bitimlarni mustaqil tuzishga haqli bo‘ladi?",
+   "v": 6,
+   "mn": 1,
+   "mx": 14,
+   "tol": 0,
+   "e": "6 yoshdan 14 yoshgacha bo‘lgan kichik yoshdagi bolalar mayda maishiy bitimlarni mustaqil tuzadi; bunday bitimlar 14 yoshga to‘lmagan shaxs bitimlarining o‘z-o‘zidan haqiqiy emasligi qoidasidan istisno qilingan.",
+   "asos": "FK 29-modda 2-qism 1-band; FK 117-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-32",
+   "tur": "sl",
+   "q": "Fuqarolar o‘rtasidagi bitim summasi bazaviy hisoblash miqdorining necha baravaridan oshsa, u oddiy yozma shaklda tuzilishi kerak?",
+   "v": 10,
+   "mn": 1,
+   "mx": 50,
+   "tol": 0,
+   "e": "Fuqarolar o‘rtasidagi bazaviy hisoblash miqdorining 10 baravaridan ortiq summadagi bitimlar oddiy yozma shaklda tuziladi; bu shaklga rioya qilmaslik bitimni haqiqiy emas qilmaydi, faqat nizoda guvohlar ko‘rsatuviga tayanish huquqidan mahrum qiladi.",
+   "asos": "FK 108-modda 1-qism 2-band; FK 109-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-33",
+   "tur": "test",
+   "q": "Sud bitimni yanglishish ta’sirida tuzilgani uchun haqiqiy emas deb topdi. Taraflarning bitim bo‘yicha olgan narsalari bilan nima qilinadi?",
+   "o": [
+    "Yanglishgan taraf olgani davlatga o‘tkaziladi",
+    "Ikkinchi taraf olgani davlatga o‘tkaziladi",
+    "Har bir taraf olganini ikkinchisiga qaytaradi",
+    "Taraflar olganini o‘zida saqlab qoladi"
+   ],
+   "c": 2,
+   "e": "Yanglishish ta’sirida tuzilgan bitim haqiqiy emas deb topilsa, umumiy qoida — ikki taraflama restitutsiya qo‘llanadi; davlat daromadiga o‘tkazish aldash, zo‘rlik, qo‘rqitish va shu kabi asoslarga xos.",
+   "asos": "FK 122-modda 3-qism; FK 114-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-34",
+   "tur": "test",
+   "q": "Pensioner Normatova Saodat uyini o‘limidan keyin jiyani Abdurahmonov Jahongirga qoldirmoqchi edi va notariusda hadya shartnomasini vasiyatnoma deb o‘ylab imzoladi. Jahongir uni aldamagan. Saodat bitimni nizolamoqda. Da’voning to‘g‘ri asosi qaysi?",
+   "o": [
+    "Bitim sabablari haqidagi yanglishish",
+    "Ikkinchi taraf tomonidan aldash",
+    "Og‘ir holatlar yuz berishi ta’siri",
+    "Bitimning tabiati haqidagi yanglishish"
+   ],
+   "c": 3,
+   "e": "Saodat tuzayotgan bitimning turini noto‘g‘ri tasavvur qilgan: bitim tabiati haqidagi yanglishish jiddiy ahamiyatga ega bo‘lib, yanglishgan taraf da’vosi bilan bitim haqiqiy emas deb topilishi mumkin. Jahongir aldamagani sababli aldash asos bo‘lmaydi.",
+   "asos": "FK 122-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-35",
+   "tur": "test",
+   "q": "Aldash ta’sirida tuzilgan bitimni yanglishish ta’sirida tuzilgan bitimdan ajratib turadigan asosiy belgi qaysi?",
+   "o": [
+    "Ikkinchi tarafning qasddan, bila turib qilgan harakati",
+    "Bitim narsasining sifati haqida noto‘g‘ri tasavvur",
+    "Jabrlanuvchiga jismoniy yoki ruhiy ta’sir ko‘rsatilishi",
+    "O‘ta noqulay shartlarni anglagan holda majbur bo‘lish"
+   ],
+   "c": 0,
+   "e": "Plenum tushuntirishiga ko‘ra aldash bir tarafning ikkinchi tarafni bitim tuzishga atayin undashga qaratilgan aybli harakati, yanglishish esa birovning qasddan qilgan harakati bilan bog‘liq bo‘lmaydi.",
+   "asos": "FK 122-modda 1-qism; FK 123-modda 1-qism; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 10-band; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 13-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-36",
+   "tur": "test",
+   "q": "Yoqubov Hamid qo‘shnisi Sattorov Botirga, agar garajini arzon narxda sotmasa, o‘g‘lini kaltaklatishini aytdi. Botir bu gapning amalga oshishiga ishondi va garajni sotdi. Bitim qaysi asos bo‘yicha nizolashiladi?",
+   "o": [
+    "Zo‘rlik ta’sirida tuzilgan bitim",
+    "Qo‘rqitish ta’sirida tuzilgan bitim",
+    "Aldash ta’sirida tuzilgan bitim",
+    "Og‘ir holatlar ta’sirida tuzilgan bitim"
+   ],
+   "c": 1,
+   "e": "Qo‘rqitish ishtirokchining irodasiga ruhiy ta’sir ko‘rsatib, uni o‘zi uchun noqulay bitim tuzishga majburlashdir va u real bo‘lishi kerak; zo‘rlikda esa ishtirokchi yoki uning yaqinlariga amalda azob beriladi.",
+   "asos": "FK 123-modda 1-qism; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 10-band; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 14.3-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-37",
+   "tur": "test",
+   "q": "Ishonchnoma asosida ish ko‘rgan Haydarov Elyor xaridor bilan til biriktirib, vakolat beruvchi Sodiqova Mohiraning kvartirasini bozor narxidan ancha arzonga sotdi va xaridordan «mukofot» oldi. Mohira bitimni qaysi asos bilan nizolashi mumkin?",
+   "o": [
+    "Bitim narsasi haqidagi jiddiy yanglishish",
+    "Og‘ir holatlar yuz berishi ta’sirida tuzilgan asoratli bitim",
+    "Vakilning ikkinchi taraf bilan yomon niyatda kelishishi",
+    "Ko‘zbo‘yamachilik maqsadida tuzilgan bitim"
+   ],
+   "c": 2,
+   "e": "Vakilning ikkinchi taraf bilan vakolat beruvchi manfaatlariga zid shartlarda kelishishi yomon niyatda kelishish bo‘lib, bunday bitim jabrlanuvchining da’vosi bilan sud tomonidan haqiqiy emas deb topilishi mumkin.",
+   "asos": "FK 123-modda 1-qism; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 10-band; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 14.4-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-38",
+   "tur": "test",
+   "q": "Bobojonov Sardor og‘ir kasal onasini davolatish uchun mashinasini e’lon orqali bozor narxining yarmiga sotuvga qo‘ydi. Yo‘ldoshev Ilyos uni e’londagi narxda sotib oldi, u Sardorning ahvolidan bexabar edi. Sardor bitimni asoratli deb nizolamoqda. Da’vo asoslimi?",
+   "o": [
+    "Ha: og‘ir holat va past narx kifoya",
+    "Ha: narx bozor narxidan ancha past",
+    "Yo‘q: bunday bitimni prokuror nizolaydi",
+    "Yo‘q: Ilyos og‘ir holatdan foydalanmagan"
+   ],
+   "c": 3,
+   "e": "Asoratli bitim uchun 2 shart birga bo‘lishi kerak: taraf og‘ir holatlar tufayli o‘ta noqulay shartlarda bitim tuzishga majbur bo‘lgan va ikkinchi taraf bundan foydalangan. Ilyos og‘ir holatdan bexabar bo‘lgani uchun ikkinchi shart yo‘q.",
+   "asos": "FK 123-modda 1-qism; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 10-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-39",
+   "tur": "tf",
+   "q": "Aldash, zo‘rlik yoki og‘ir holatlar yuz berishi ta’sirida tuzilgan bitimning haqiqiy emasligini isbotlash majburiyati javobgarga yuklatiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Plenum tushuntirishiga ko‘ra bunday asoslar bo‘yicha bitimning haqiqiy emasligini isbotlash majburiyati da’vogarga yuklatiladi.",
+   "asos": "Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 10-band; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 30-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-40",
+   "tur": "test",
+   "q": "Sotuvchi Mahmudov Oybek uy oldi-sotdi shartnomasidagi imzo o‘ziniki emasligini aytib, uni nizolamoqda. Ekspertiza imzo Oybek nomidan boshqa shaxs tomonidan qo‘yilganini tasdiqladi. Bitim qaysi asos bo‘yicha haqiqiy emas deb topiladi?",
+   "o": [
+    "Qonunchilik talablariga mos kelmaydigan bitim",
+    "Nomigagina, oqibatsiz tuzilgan qalbaki bitim",
+    "Aldash ta’sirida tuzilgan nizoli bitim",
+    "Boshqa bitimni niqoblovchi ko‘zbo‘yamachilik bitimi"
+   ],
+   "c": 0,
+   "e": "Plenum tushuntirishiga ko‘ra bitim ishtirokchisi imzosining haqiqiyligi nizolashilganda talab asosli bo‘lsa, bitim qonunchilik talablariga mos kelmaydigan bitim sifatida haqiqiy emas deb topiladi.",
+   "asos": "FK 116-modda 1-qism; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 12-band; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 12.1-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-41",
+   "tur": "test",
+   "q": "Xodjayeva Lola uyini Murodov Sarvarga sotdi, shartnoma notarial tasdiqlanib, davlat ro‘yxatidan o‘tkazildi. Sarvar narxning yarmini bermagani uchun Lola shartnomani haqiqiy emas deb topishni so‘rab da’vo qildi. Sud qanday qaror chiqaradi?",
+   "o": [
+    "Qanoatlantiradi: bitim qalbaki deb baholanadi",
+    "Rad etadi: to‘lanmaganlik haqiqiy emaslik asosi emas",
+    "Qanoatlantiradi: bitim aldash ta’sirida tuzilgan deb topiladi",
+    "Rad etadi: bunday da’voni xaridorgina qo‘yadi"
+   ],
+   "c": 1,
+   "e": "Plenum tushuntirishiga ko‘ra oldi-sotdi shartnomasida kelishilgan summaning to‘lanmaganligi shartnomani haqiqiy emas deb topish uchun asos bo‘la olmaydi; sotuvchi to‘lovni undirish kabi boshqa himoya usullaridan foydalanadi.",
+   "asos": "Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 17-band; FK 113-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-42",
+   "tur": "test",
+   "q": "Shartnomani bekor qilish uni haqiqiy emas deb topishdan nimasi bilan farq qiladi?",
+   "o": [
+    "Bitim tuzilgan paytga qaytib ta’sir ko‘rsatadi",
+    "Asosi shartnomaning noqonuniyligi hisoblanadi",
+    "Faqat kelajakdagi huquq va majburiyatlarga ta’sir qiladi",
+    "Faqat o‘z-o‘zidan haqiqiy bo‘lmagan bitimlarga qo‘llanadi"
+   ],
+   "c": 2,
+   "e": "Plenumga ko‘ra haqiqiy emaslik asosi bitimning noqonuniyligi bo‘lib, bitim tuzilgan paytidan boshlab haqiqiy emas; shartnomani bekor qilish esa uning qonuniyligi nizolashilmasdan, amalda bo‘lgan davrdagi huquq va majburiyatlarga ta’sir etmasdan, faqat kelajakka taalluqli bo‘ladi.",
+   "asos": "FK 114-modda 1-qism; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 6-band; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 3-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-43",
+   "tur": "test",
+   "q": "Litsenziyasi bo‘lmagan «Iqbol Qurilish» MChJ litsenziya talab qilinadigan ish bo‘yicha «Dilso‘z» AJ bilan pudrat shartnomasi tuzdi. Keyin «Dilso‘z» AJ shartnomani yuridik shaxsning huquqiy layoqatidan chiqib tuzilgan deb, haqiqiy emas deb topishni so‘radi. Sud qanday qaror chiqaradi?",
+   "o": [
+    "Qanoatlantiradi: bitim o‘z-o‘zidan haqiqiy emas",
+    "Qanoatlantiradi: litsenziyasiz bitim nizoli bitimdir",
+    "Rad etadi: litsenziya talabi bitim haqiqiyligiga ta’sir qilmaydi",
+    "Rad etadi: da’vogar bunday talab qo‘yishga haqli emas"
+   ],
+   "c": 3,
+   "e": "Ustav maqsadlariga zid yoki litsenziyasiz tuzilgan bitimni muassis (ishtirokchi) yoki vakolatli davlat organining da’vosi bilan haqiqiy emas deb topish mumkin; Plenumga ko‘ra boshqa shaxs, jumladan bitim tarafi qo‘ygan bunday da’vo rad etiladi.",
+   "asos": "FK 125-modda; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 16.3-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-44",
+   "tur": "test",
+   "q": "«Oltin Vodiy» AJ direktori Mirzayev Javlon ustavdagi cheklovdan chiqib, kuzatuv kengashining qarorisiz bitim tuzdi; ikkinchi taraf bu cheklovni bilgan. 1 oydan keyin kuzatuv kengashi bitimni tasdiqladi. Yarim yildan so‘ng AJ bitimni haqiqiy emas deb topishni so‘radi. Da’vo qanoatlantiriladimi?",
+   "o": [
+    "Yo‘q: cheklovdan manfaatdor shaxs bitimni keyin ma’qullagan",
+    "Ha: ikkinchi taraf ustavdagi cheklovni bilgan",
+    "Ha: bitim ustavga zid bo‘lgani uchun o‘z-o‘zidan haqiqiy emas",
+    "Yo‘q: bu holda da’voni aksiyadorgina qo‘yishi mumkin"
+   ],
+   "c": 0,
+   "e": "Ta’sis hujjatidagi vakolat cheklovidan chiqib tuzilgan bitim ikkinchi taraf cheklovni bilgan yoki bilishi lozim bo‘lgan hollarda nizolashilishi mumkin, biroq Plenumga ko‘ra cheklov manfaatida belgilangan shaxs bitimni keyinchalik ma’qullagan bo‘lsa, bu asos qo‘llanmaydi.",
+   "asos": "FK 126-modda; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 17-band; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 13-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-45",
+   "tur": "yoz",
+   "q": "FK yoki boshqa qonunda belgilangan asosga ko‘ra sud uni haqiqiy emas deb topganligi sababli haqiqiy bo‘lmagan bitim qanday ataladi? (bitta so‘z)",
+   "w": "nizoli",
+   "len": 6,
+   "e": "Bitim sud uni haqiqiy emas deb topganligi sababli haqiqiy bo‘lmasa, nizoli bitim, bunday topilishidan qat’i nazar haqiqiy bo‘lmasa, o‘z-o‘zidan haqiqiy bo‘lmagan bitim deyiladi.",
+   "asos": "FK 113-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-46",
+   "tur": "test",
+   "q": "Rasulov Nodirbek aldash ta’sirida tuzilgan bitimdan 4 yil oldin xabar topgan bo‘lsa-da, endi uni haqiqiy emas deb topishni so‘rab da’vo qildi. Javobgar sud qaror chiqargunga qadar da’vo muddati haqida hech narsa demadi. Sud qanday yo‘l tutadi?",
+   "o": [
+    "Muddat o‘tgani uchun da’voni qabul qilmaydi",
+    "Da’vo muddatini o‘z tashabbusi bilan qo‘llamaydi",
+    "Muddat o‘tgani uchun da’voni rad etadi",
+    "Muddatni prokuror xulosasiga ko‘ra qo‘llaydi"
+   ],
+   "c": 1,
+   "e": "Buzilgan huquqni himoya qilish talabi da’vo muddati o‘tganidan qat’i nazar ko‘rib chiqishga qabul qilinadi, da’vo muddati esa sud tomonidan faqat nizodagi tarafning sud qaror chiqargunga qadar bergan arizasiga ko‘ra qo‘llanadi.",
+   "asos": "FK 153-modda 1-qism, 2-qism; Oliy xo‘jalik sudi Plenumining 28.11.2014 yildagi 269-son qarori, 31-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-06-47",
+   "tur": "tf",
+   "q": "Bitim taraflari o‘z kelishuvi bilan bitimni haqiqiy emas deb topish talabi bo‘yicha da’vo muddatini 5 yilgacha uzaytirishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Da’vo muddatlari va ularni hisoblash tartibi taraflarning kelishuvi bilan o‘zgartirilishi mumkin emas, bunday kelishuv haqiqiy sanalmaydi.",
+   "asos": "FK 152-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-48",
+   "tur": "tr",
+   "q": "Voyaga yetmaganning bitim tuzish imkoniyatlari kengayib borishini yosh bo‘yicha to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Uning nomidan barcha bitimlarni qonuniy vakili tuzadi",
+    "Mayda maishiy bitimlarni mustaqil tuzadi",
+    "Bitimlarni ota-onasining yozma roziligi bilan tuzadi",
+    "Mehnat shartnomasi bilan ishlasa, emansipatsiya qilinishi mumkin",
+    "To‘la hajmda muomala layoqatiga ega bo‘ladi"
+   ],
+   "e": "6 yoshgacha bitimlarni qonuniy vakil tuzadi, 6 yoshdan mayda maishiy bitimlar mustaqil tuziladi, 14 yoshdan bitimlar ota-onaning yozma roziligi bilan tuziladi, 16 yoshdan emansipatsiya mumkin, 18 yoshda to‘la muomala layoqati vujudga keladi.",
+   "asos": "FK 29-modda 1-qism, 2-qism; FK 27-modda 1-qism; FK 28-modda 1-qism; FK 22-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-49",
+   "tur": "tr",
+   "q": "Notarial tasdiqlanishi talab qilinadigan bitimni sud haqiqiy deb topishigacha bo‘lgan bosqichlarni to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Taraflar bitimni notarial tasdiqlamasdan tuzadi",
+    "Bir taraf bitimni to‘la yoki qisman bajaradi",
+    "Bajargan taraf sudga talab bilan murojaat qiladi",
+    "Sud bitimni haqiqiy deb topadi",
+    "Keyinchalik notarial rasmiylashtirish talab qilinmaydi"
+   ],
+   "e": "Sud notarial shakli buzilgan bitimni faqat bir taraf uni bajargan, ikkinchisi rasmiylashtirishdan bosh tortgan va bajargan taraf talab qo‘ygan hollarda haqiqiy deb topadi; shundan keyin notarial rasmiylashtirish talab qilinmaydi.",
+   "asos": "FK 112-modda 2-qism; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 4-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-06-50",
+   "tur": "tr",
+   "q": "Asoratli bitim bo‘yicha holatlar va oqibatlarni to‘g‘ri ketma-ketlikda joylashtiring.",
+   "o": [
+    "Fuqaroda og‘ir holatlar yuz beradi",
+    "Ikkinchi taraf bundan foydalanib, o‘ta noqulay shartlarda bitim tuzadi",
+    "Jabrlanuvchi sudga da’vo qiladi",
+    "Sud bitimni haqiqiy emas deb topadi",
+    "Jabrlanuvchi olgan mol-mulk davlat daromadiga o‘tkaziladi"
+   ],
+   "e": "Asoratli bitim og‘ir holatlar va ikkinchi tarafning bundan foydalanishi natijasida tuziladi, u nizoli bo‘lgani uchun jabrlanuvchining da’vosi va sud qarori bilan haqiqiy emas deb topiladi, shundan keyin bir taraflama restitutsiya qo‘llanadi.",
+   "asos": "FK 123-modda 1-qism, 2-qism; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 10-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "fh1-06-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Valiyev Ali ruhiy kasalligi sababli sud qarori bilan muomalaga layoqatsiz deb topilgan, unga vasiy tayinlangan. Ali vasiysidan bexabar mahalladagi tanishi Mamatqulov Hasanga o‘zining qimmatbaho qo‘l soatini 40 mln so‘mga sotdi. Hasan pulni naqd to‘ladi va soatni olib ketdi. Hasan Alining muomalaga layoqatsiz deb topilganini bilar edi. 1 oydan so‘ng vasiy bitimdan xabar topib, advokatga murojaat qildi. Vasiy soatni qaytarish va Aliga yetkazilgan zararni undirish niyatida.",
+   "savollar": [
+    "Bitim nizoli yoki o‘z-o‘zidan haqiqiy bo‘lmagan bitimmi? Asoslang.",
+    "Taraflar bir-biriga nimani qaytaradi?",
+    "Hasan qo‘shimcha javobgarlikka tortiladimi?"
+   ],
+   "irac": {
+    "muammo": "Ruhiy kasalligi sababli muomalaga layoqatsiz deb topilgan fuqaro tuzgan oldi-sotdi bitimi qaysi turdagi haqiqiy bo‘lmagan bitim hisoblanadi, uning qanday oqibatlari bor va layoqatsizlikni bilgan ikkinchi taraf qo‘shimcha javobgar bo‘ladimi?",
+    "norma": "FK 119-moddasiga ko‘ra, ruhiy kasalligi sababli muomalaga layoqatsiz deb topilgan fuqaro tuzgan bitim o‘z-o‘zidan haqiqiy emas, bunda 117-moddaning 2-qismi qoidalari qo‘llanadi: har bir taraf olgan hamma narsasini qaytaradi, muomalaga layoqatli taraf esa ikkinchi tarafning layoqatsizligini bilgan yoki bilishi lozim bo‘lgan bo‘lsa, unga yetkazilgan haqiqiy zararni to‘laydi. FK 113-moddasi 3-qismiga ko‘ra, o‘z-o‘zidan haqiqiy bo‘lmagan bitim oqibatlarini qo‘llash talabini har qanday manfaatdor shaxs qo‘yishi mumkin, sud ularni o‘z tashabbusi bilan ham qo‘llashga haqli.",
+    "tahlil": "Ali sud qarori bilan muomalaga layoqatsiz deb topilgan, bitimni vasiysiz tuzgan, shuning uchun bitim sudning topishidan qat’i nazar haqiqiy emas. Vasiy manfaatdor shaxs sifatida oqibatlarni qo‘llash talabini qo‘yishga haqli. Hasan soatni olgan, Ali 40 mln so‘m olgan, ya’ni ikki taraflama restitutsiya amalga oshiriladi. Hasan muomalaga layoqatli taraf bo‘lib, Alining layoqatsizligini bilgan, bu esa haqiqiy zararni to‘lash shartini qanoatlantiradi.",
+    "xulosa": "1) Bitim FK 119-moddasiga ko‘ra o‘z-o‘zidan haqiqiy emas; oqibatlarni qo‘llash talabini vasiy qo‘yishi mumkin. 2) Hasan soatni, Ali (vasiy orqali) 40 mln so‘mni qaytaradi. 3) Hasan Alining layoqatsizligini bilgani uchun unga yetkazilgan haqiqiy zararni ham to‘laydi (FK 117-moddasi 2-qismi)."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Huquqiy masala savol shaklida to‘g‘ri aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qo‘llanadigan norma va uning belgilari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Fabuladagi har bir fakt norma belgilari bilan birma-bir solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Barcha savollarga asoslangan aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 113-modda 3-qism; FK 117-modda 2-qism; FK 119-modda"
+  },
+  {
+   "id": "fh1-06-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "15 yoshli Usmonova Sevara kollejda o‘qiydi va har oy stipendiya oladi. U stipendiyasidan yig‘gan pulga ota-onasidan so‘ramay smartfon sotib oldi. 1 haftadan so‘ng Sevara buvisi sovg‘a qilgan oltin sirg‘alarni ota-onasining roziligisiz zargar Xudoyberdiyev Nodirga 12 mln so‘mga sotdi. Nodir pasportini ko‘rib, Sevaraning 15 yoshda ekanini bilgan. Otasi voqeadan xabar topib, og‘zaki «mayli, sotgan bo‘lsa sotibdi» dedi, onasi esa sirg‘alarni qaytarib olmoqchi. Sirg‘alarning bir qismi Nodir tomonidan eritib yuborilgan.",
+   "savollar": [
+    "2 bitimdan qaysi biri haqiqiy, qaysi biri nizoli? Asoslang.",
+    "Otaning og‘zaki roziligi sirg‘alar bitimini haqiqiy qiladimi va da’voni kim qo‘yishi mumkin?",
+    "Bitim haqiqiy emas deb topilsa, taraflar bir-biriga nimani qaytaradi va Nodir qo‘shimcha nima to‘laydi?"
+   ],
+   "irac": {
+    "muammo": "14 yoshdan 18 yoshgacha bo‘lgan voyaga yetmagan shaxs o‘z stipendiyasiga va ota-onasining roziligisiz o‘z mol-mulkini sotib tuzgan bitimlar haqiqiymi, otaning keyingi og‘zaki roziligi qanday ahamiyatga ega va nizoli bitim haqiqiy emas deb topilsa, qanday oqibatlar yuzaga keladi?",
+    "norma": "FK 27-moddasi 1-qismiga ko‘ra, 14 yoshdan 18 yoshgacha bo‘lgan voyaga yetmaganlar bitimlarni ota-onasining yozma roziligi bilan tuzadi, keyingi yozma ma’qullash ham yo‘l qo‘yiladi; 2-qismning 1-bandiga ko‘ra, ular o‘z ish haqi, stipendiyasi va boshqa daromadlarini mustaqil tasarruf etadi. FK 118-moddasi 1-qismiga ko‘ra, bunday shaxs ota-onasining roziligisiz tuzgan bitim ota-onasi, farzandlikka oluvchilari yoki homiysining da’vosi bo‘yicha sud tomonidan haqiqiy emas deb topilishi mumkin; bunda 117-moddaning 2-qismi qoidalari (ikki taraflama restitutsiya, bilgan tarafning haqiqiy zararni to‘lashi) qo‘llanadi.",
+    "tahlil": "Smartfon Sevaraning o‘z stipendiyasi hisobidan sotib olingan, bu mustaqil tasarruf doirasiga kiradi va bitim haqiqiy. Sirg‘alarni sotish mustaqil tasarruf istisnolariga kirmaydi, ota-onaning yozma roziligi bo‘lmagan, shuning uchun bitim nizoli. Otaning «mayli» degani og‘zaki bo‘lib, yozma ma’qullash talabiga javob bermaydi; onasi ota-onadan biri sifatida da’vo qo‘yishga haqli. Sirg‘alarning bir qismi eritib yuborilgani sababli bu qism natura shaklida qaytarilmaydi. Nodir pasportni ko‘rib, Sevaraning yoshini bilgan.",
+    "xulosa": "1) Smartfon xaridi haqiqiy (FK 27-moddasi 2-qismi 1-bandi), sirg‘alarni sotish esa nizoli bitim (FK 118-moddasi 1-qismi). 2) Otaning og‘zaki roziligi bitimni haqiqiy qilmaydi, chunki ma’qullash yozma bo‘lishi kerak; da’voni onasi qo‘yishi mumkin. 3) Nodir sirg‘alarni, eritib yuborilgan qismining qiymatini esa pul bilan qaytaradi, Sevara 12 mln so‘mni qaytaradi; Nodir Sevaraning yoshini bilgani uchun unga yetkazilgan haqiqiy zararni ham to‘laydi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Huquqiy masala savol shaklida to‘g‘ri aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qo‘llanadigan norma va uning belgilari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Fabuladagi har bir fakt norma belgilari bilan birma-bir solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Barcha savollarga asoslangan aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 27-modda 1-qism, 2-qism; FK 113-modda 2-qism; FK 117-modda 2-qism; FK 118-modda 1-qism"
+  },
+  {
+   "id": "fh1-06-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "«Bog‘bon» MChJ ustavida direktor 500 mln so‘mdan ortiq bitimlarni faqat ishtirokchilar umumiy yig‘ilishi roziligi bilan tuzishi belgilangan. Direktor Karimov Baxtiyor roziliksiz «Texnosavdo» AJdan 800 mln so‘mlik uskuna sotib oldi va 300 mln so‘m avans to‘ladi. Shartnoma loyihasini tayyorlashda «Texnosavdo» yuristi «Bog‘bon» ustavining nusxasini o‘rgangan va bu cheklov haqida yozishmada eslatgan. Uskuna yetkazib berildi. 2 oydan so‘ng umumiy yig‘ilish qaroriga ko‘ra MChJ bitimni FK 125-moddasi asosida haqiqiy emas deb topishni so‘rab da’vo qildi. «Texnosavdo» esa direktorga ishonch bilan murojaat qilganini aytmoqda.",
+   "savollar": [
+    "Nizoga 125-modda yoki 126-modda qo‘llanadimi? Farqini tushuntiring.",
+    "Bitim qanday shartlarda haqiqiy emas deb topilishi mumkin va da’voni kim qo‘yadi?",
+    "Bitim haqiqiy emas deb topilsa, qanday oqibatlar va qaysi paytdan boshlab yuzaga keladi?"
+   ],
+   "irac": {
+    "muammo": "Ijro organi ta’sis hujjatidagi vakolat cheklovidan chiqib tuzgan bitim qaysi asosda nizolashiladi, u qanday shartlarda va kimning da’vosi bilan haqiqiy emas deb topiladi hamda bunday topishning oqibatlari qanday?",
+    "norma": "FK 125-moddasi yuridik shaxsning ustav maqsadlariga zid yoki litsenziyasiz tuzilgan bitimini muassis (ishtirokchi) yoki vakolatli davlat organi da’vosi bilan haqiqiy emas deb topishni nazarda tutadi. FK 126-moddasiga ko‘ra, organ ta’sis hujjatlaridagi cheklashdan chiqib ketgan bo‘lsa, bitim faqat ikkinchi taraf bu cheklashni bilgan yoki oldindan bilishi lozim bo‘lgani isbotlangan holdagina, cheklash belgilanishidan manfaatdor shaxs da’vosi bo‘yicha haqiqiy emas deb topilishi mumkin. Oliy sud Plenumining 22.12.2006 yildagi 17-son qarorining 13-bandida talab faqat cheklash belgilanishidan manfaatdor shaxs tomonidan qo‘yilishi tushuntirilgan. FK 114-moddasi 2-qismi ikki taraflama restitutsiyani, 127-moddasi bitimning tuzilgan paytidan boshlab haqiqiy emasligini belgilaydi.",
+    "tahlil": "Uskuna xaridi MChJ maqsadlariga zid emas va litsenziya bilan bog‘liq emas, ya’ni huquqiy layoqat doirasidan chiqilmagan, balki direktorning vakolati ustav bilan cheklangan; shuning uchun 125-modda emas, 126-modda qo‘llanadi. Cheklash MChJ manfaatida belgilangan, demak da’voni MChJning o‘zi qo‘yishga haqli. «Texnosavdo» yuristi ustavni o‘rgangan va yozishmada cheklovni eslatgan, bu ikkinchi tarafning cheklashni bilganini isbotlaydi, shu sababli «ishonch» haqidagi e’tiroz asossiz. Bitim nizoli bo‘lib, sud uni haqiqiy emas deb topsa, avans va uskuna qaytariladi.",
+    "xulosa": "1) Nizoga FK 126-moddasi qo‘llanadi: 125-modda huquqiy layoqat doirasidan chiqishga, 126-modda esa organ vakolatining ta’sis hujjati bilan cheklanishiga taalluqli. 2) Bitim ikkinchi taraf cheklashni bilgani yoki bilishi lozim bo‘lgani isbotlanganda, cheklashdan manfaatdor shaxs — MChJning da’vosi bilan haqiqiy emas deb topiladi; bu shart bajarilgan. 3) «Texnosavdo» 300 mln so‘m avansni, MChJ uskunani qaytaradi (FK 114-moddasi 2-qismi); bitim tuzilgan paytidan boshlab haqiqiy emas hisoblanadi (FK 127-moddasi)."
+   },
+   "dastlabki_xulosa": "Nizoga FK 125-moddasi emas, 126-moddasi qo‘llanadi; «Texnosavdo» cheklovni bilgani isbotlangani uchun MChJning da’vosi qanoatlantirilishi mumkin, bitim tuzilgan paytidan boshlab haqiqiy emas bo‘lib, ikki taraflama restitutsiya qo‘llanadi.",
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Yakuniy javob boshida qisqa va aniq bayon qilingan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Barcha huquqiy masalalar savol shaklida aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Raqobatlashuvchi normalar va ularning belgilari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Har bir bosqich faktlari normalar bilan solishtirilib, chegaralar asoslangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Dastlabki xulosa tasdiqlangan, har bir savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 113-modda 1-qism, 2-qism; FK 114-modda 2-qism; FK 125-modda; FK 126-modda; FK 127-modda; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 13-band"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Bitim",
+   "tarif": "Fuqarolar va yuridik shaxslarning fuqarolik huquq va burchlarini belgilash, o‘zgartirish yoki bekor qilishga qaratilgan harakatlari.",
+   "asos": "FK 101-modda"
+  },
+  {
+   "atama": "Nizoli bitim",
+   "tarif": "Kodeksda yoki boshqa qonunlarda belgilangan asosga ko‘ra sud haqiqiy emas deb topganligi sababli haqiqiy bo‘lmagan bitim.",
+   "asos": "FK 113-modda 1-qism"
+  },
+  {
+   "atama": "O‘z-o‘zidan haqiqiy bo‘lmagan bitim",
+   "tarif": "Kodeksda va boshqa qonunlarda belgilangan asosga ko‘ra, sud tomonidan haqiqiy emas deb topilishidan qat’i nazar haqiqiy bo‘lmagan bitim.",
+   "asos": "FK 113-modda 1-qism"
+  },
+  {
+   "atama": "Haqiqiy bo‘lmagan bitimning oqibati",
+   "tarif": "Bunday bitim haqiqiy emasligi bilan bog‘liq oqibatlardan tashqari yuridik oqibatlarga olib kelmaydi va tuzilgan paytidan boshlab haqiqiy emas.",
+   "asos": "FK 114-modda 1-qism"
+  },
+  {
+   "atama": "Ikki taraflama restitutsiya",
+   "tarif": "Har bir tarafning bitim bo‘yicha olgan hamma narsasini qaytarishi, asl holida qaytarish mumkin bo‘lmasa, uning qiymatini pul bilan to‘lashi.",
+   "asos": "FK 114-modda 2-qism"
+  },
+  {
+   "atama": "Bir taraflama restitutsiya",
+   "tarif": "Ikkinchi taraf jabrlanuvchiga olganini qaytaradi, jabrlanuvchi undan olgan mol-mulk esa davlat daromadiga o‘tkaziladi.",
+   "asos": "FK 123-modda 2-qism"
+  },
+  {
+   "atama": "Manfaatlar to‘qnashuvi bilan tuzilgan bitim oqibati",
+   "tarif": "Bitim haqiqiy emas deb topilsa, olingan foyda restitutsiya talabisiz sud tartibida davlat daromadiga o‘tkaziladi.",
+   "asos": "FK 114-modda 3-qism; FK 116-modda 2-qism"
+  },
+  {
+   "atama": "Qonunchilikka mos bo‘lmagan bitim",
+   "tarif": "Mazmuni qonunchilik talablariga mos kelmaydigan yoki huquq-tartibot yoxud axloq asoslariga atayin qarshi maqsadda tuzilgan, o‘z-o‘zidan haqiqiy bo‘lmagan bitim.",
+   "asos": "FK 116-modda 1-qism"
+  },
+  {
+   "atama": "Qalbaki bitim",
+   "tarif": "Yuridik oqibatlar tug‘dirish niyati bo‘lmagan holda, nomigagina tuzilgan, o‘z-o‘zidan haqiqiy bo‘lmagan bitim.",
+   "asos": "FK 124-modda 1-qism"
+  },
+  {
+   "atama": "Ko‘zbo‘yamachilik bitimi",
+   "tarif": "Boshqa bitimni niqoblash maqsadida tuzilgan bitim; unga taraflar haqiqatda nazarda tutgan bitimga doir qoidalar qo‘llanadi.",
+   "asos": "FK 124-modda 2-qism"
+  },
+  {
+   "atama": "Asoratli bitim",
+   "tarif": "Fuqaro og‘ir holatlar tufayli o‘zi uchun o‘ta noqulay shartlar bilan tuzishga majbur bo‘lgan, ikkinchi taraf esa bundan foydalanib qolgan bitim.",
+   "asos": "FK 123-modda 1-qism"
+  },
+  {
+   "atama": "Jiddiy ahamiyatga ega yanglishish",
+   "tarif": "Bitimning tabiati, narsasining o‘xshashligi yoki undan foydalanish imkoniyatini ancha pasaytiradigan sifati haqidagi yanglishish; bitim sabablari haqidagisi bunga kirmaydi.",
+   "asos": "FK 122-modda 2-qism"
+  },
+  {
+   "atama": "Aldash",
+   "tarif": "Bir tarafning bitim tuzishda nazarda tutilgan holatlar yuzaga kelmasligini bila turib, ikkinchi tarafni atayin bitim tuzishga undashga qaratilgan aybli harakati.",
+   "asos": "Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 10-band"
+  },
+  {
+   "atama": "Qo‘rqitish",
+   "tarif": "Bitim ishtirokchisining irodasiga ruhiy ta’sir ko‘rsatib, uni o‘zi uchun noqulay bitim tuzishga majburlash; qo‘rqitish real bo‘lishi shart.",
+   "asos": "Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 10-band"
+  },
+  {
+   "atama": "Vakilning yomon niyatda kelishishi",
+   "tarif": "Vakilning ikkinchi taraf bilan vakolat beruvchi manfaatlariga zid shartlar asosida kelishuvi.",
+   "asos": "FK 123-modda 1-qism; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 10-band"
+  },
+  {
+   "atama": "Huquqiy layoqatdan tashqariga chiqadigan bitim",
+   "tarif": "Yuridik shaxs ustav maqsadlariga zid yoki litsenziyasiz tuzgan, muassis (ishtirokchi) yoki vakolatli davlat organi da’vosi bilan nizolashiladigan bitim.",
+   "asos": "FK 125-modda"
+  },
+  {
+   "atama": "Bitim haqiqiy emas deb hisoblanish payti",
+   "tarif": "Bitim tuzilgan payt; mazmunidan faqat kelajak uchun bekor qilinishi mumkinligi anglashilsa, bitim kelajak vaqt uchun harakatdan to‘xtaydi.",
+   "asos": "FK 127-modda"
+  },
+  {
+   "atama": "Bitimning bir qismi haqiqiy emasligi",
+   "tarif": "Bitim shu qismsiz ham tuzilgan bo‘lar edi deb taxmin qilish mumkin bo‘lsa, qolgan qismlarning haqiqiy emasligiga sabab bo‘lmaydi.",
+   "asos": "FK 128-modda"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "fh1-06-S1",
+   "vaziyat": "Toshmatova Malika bolasining shoshilinch operatsiyasi uchun zudlik bilan pul topishi kerak edi. Qo‘shnisi Eshonqulov Jasur buni bilib, uning bozor narxi 600 mln so‘m bo‘lgan kvartirasini 200 mln so‘mga sotib olishni taklif qildi, Malika rozi bo‘ldi va shartnoma notarial tasdiqlandi. Operatsiyadan keyin Malika bitimni haqiqiy emas deb topishni so‘rab sudga murojaat qildi. Jasur narx taraflar kelishuvi ekanini aytmoqda.",
+   "variantlar": [
+    "Da’vo rad etiladi: shartnomadagi narxning bozor narxidan pastligi notarial bitimni haqiqiy emas deb topishga asos emas",
+    "Bitim asoratli bitim sifatida haqiqiy emas topiladi: Jasur kvartirani qaytaradi, Malika olgan 200 mln so‘m davlat daromadiga o‘tadi",
+    "Bitim qonunga zid deb o‘z-o‘zidan haqiqiy emas topiladi: Jasur kvartirani, Malika 200 mln so‘mni bir-biriga qaytaradi"
+   ],
+   "c": 1,
+   "izoh": "Og‘ir holatlar tufayli o‘ta noqulay shartlarda tuzishga majbur bo‘lingan, ikkinchi taraf esa bundan foydalangan bitim (asoratli bitim) jabrlanuvchining da’vosi bilan haqiqiy emas deb topiladi; Plenum tushuntirishiga ko‘ra narxning pastligi odatda asos bo‘lmasa-da, og‘ir holatlar ta’sirida tuzilgan shartnoma bundan mustasno. Oqibatda Jasur kvartirani qaytaradi, Malika undan olgan pul davlat daromadiga o‘tkaziladi, Jasur esa Malikaning xarajatlarini ham qoplaydi.",
+   "asos": "FK 123-modda 1-qism, 2-qism; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 18-band"
+  },
+  {
+   "id": "fh1-06-S2",
+   "vaziyat": "Tojiboyev Diyor uyini Qahhorova Feruzaga sotdi, shartnoma notarial tasdiqlandi, Feruza pulni to‘liq to‘ladi va uyga ko‘chib o‘tdi. Diyor bitimni davlat ro‘yxatidan o‘tkazish uchun ariza berishdan uzrsiz bosh tortmoqda. Feruza sudga murojaat qilib, kechiktirish tufayli ko‘rgan zararini ham undirishni so‘radi.",
+   "variantlar": [
+    "Sud bitimni ro‘yxatdan o‘tkazish haqida qaror chiqaradi, Diyor kechiktirish tufayli yetkazilgan zararni to‘laydi",
+    "Bitim ro‘yxatdan o‘tkazilmagani uchun o‘z-o‘zidan haqiqiy emas deb topiladi: Diyor pulni, Feruza uyni qaytaradi, zarar undirilmaydi",
+    "Sud bitimni haqiqiy deb topib, taraflarni uni qayta notarial tasdiqlatishga majbur qiladi, zarar haqidagi talab rad etiladi"
+   ],
+   "c": 0,
+   "izoh": "Davlat ro‘yxatidan o‘tkazilishi talab qilinadigan bitim kerakli shaklda tuzilgan, biroq taraflardan biri ro‘yxatdan o‘tkazishdan bosh tortsa, sud ikkinchi tarafning talabi bilan bitimni ro‘yxatdan o‘tkazish to‘g‘risida qaror chiqaradi; asossiz bosh tortgan taraf kechiktirish tufayli yetkazilgan zararni to‘laydi.",
+   "asos": "FK 112-modda 3-qism, 4-qism; FK 488-modda 2-qism"
+  },
+  {
+   "id": "fh1-06-S3",
+   "vaziyat": "17 yoshli Haydarova Kamola buvisi sovg‘a qilgan qimmatbaho fotoapparatni ota-onasining roziligisiz internetdagi e’lon orqali G‘aniyev Akromga sotdi. Kamola o‘zini 19 yoshli talaba deb tanishtirib, opasining ID-kartasini ko‘rsatgan, tashqi ko‘rinishi ham bunga mos edi. Ota-onasi bitimni haqiqiy emas deb topishni va Akromdan haqiqiy zararni undirishni so‘ramoqda.",
+   "variantlar": [
+    "Da’vo rad etiladi: Kamola o‘ziga hadya qilingan mol-mulkni ota-onasining roziligisiz mustaqil tasarruf etishga haqli",
+    "Bitim haqiqiy emas deb topiladi: taraflar olganini qaytaradi, Akrom Kamolaga haqiqiy zararni ham to‘laydi",
+    "Bitim haqiqiy emas deb topiladi: taraflar olganini qaytaradi, Akrom yoshni bilmagan va bilishi lozim bo‘lmagan, zarar to‘lamaydi"
+   ],
+   "c": 2,
+   "izoh": "Hadya qilingan mol-mulkni sotish voyaga yetmagan mustaqil tuza oladigan bitimlar qatoriga kirmaydi, shuning uchun bitim ota-onaning da’vosi bilan haqiqiy emas deb topiladi va ikki taraflama restitutsiya qo‘llanadi. Haqiqiy zararni muomalaga layoqatli taraf faqat ikkinchi tarafning layoqati to‘liq emasligini bilgan yoki bilishi lozim bo‘lgan holda to‘laydi.",
+   "asos": "FK 27-modda 1-qism, 2-qism; FK 118-modda 1-qism; FK 117-modda 2-qism"
+  },
+  {
+   "id": "fh1-06-S4",
+   "vaziyat": "Rasulova Nigora uyini Sharipov Akbarga sotish haqida oddiy yozma shartnoma tuzdi, Akbar 150 mln so‘m to‘ladi, shartnoma notarial tasdiqlanmadi. Keyin Akbar fikridan qaytdi va faqat 150 mln so‘mni qaytarishni so‘rab da’vo qildi, bitimni haqiqiy emas deb topish talabini qo‘ymadi. Nigora bitim sud tomonidan haqiqiy emas deb topilmaganini aytib, pulni qaytarmayapti.",
+   "variantlar": [
+    "Da’vo rad etiladi: avval bitimni haqiqiy emas deb topish to‘g‘risida alohida sud qarori bo‘lishi kerak",
+    "Sud bitim o‘z-o‘zidan haqiqiy emasligini asoslab, uning oqibatlarini qo‘llaydi va 150 mln so‘mni undiradi",
+    "Sud bitimni haqiqiy deb topib, Nigorani uni notarial tasdiqlatishga va uyni topshirishga majbur qiladi"
+   ],
+   "c": 1,
+   "izoh": "Uy sotish shartnomasining notarial shakliga rioya qilinmagani uni sud topishidan qat’i nazar haqiqiy bo‘lmagan bitimga aylantiradi, bunday bitim oqibatlarini qo‘llash talabini har qanday manfaatdor shaxs alohida qarorsiz ham qo‘yishi mumkin. Bitimni haqiqiy deb topish faqat bajargan tarafning talabi bilan mumkin, Akbar esa bunday talab qo‘ymagan.",
+   "asos": "FK 112-modda 1-qism, 2-qism; FK 113-modda 3-qism; FK 114-modda 2-qism; FK 488-modda 2-qism"
+  },
+  {
+   "id": "fh1-06-S5",
+   "vaziyat": "Tuman hokimligi xodimi Salimov Bahrom pora evaziga «Qurilish Servis» MChJ bilan maktabni ta’mirlash shartnomasini bozor narxidan ancha yuqori narxda tuzdi. Sud bitimni korrupsiyaga yo‘l qo‘yilgan holda tuzilgani uchun haqiqiy emas deb topdi. Tanlovda eng yaxshi taklifni bergan, ammo shu sababli chetlatilgan «Bunyodkor» MChJ zarar ko‘rgani ekspertiza bilan tasdiqlandi va u zararni undirishni so‘ramoqda.",
+   "variantlar": [
+    "Zarar aybdor shaxslar tomonidan sud tartibida qoplanadi",
+    "Zarar qoplanmaydi: «Bunyodkor» MChJ bitim tarafi emas, faqat restitutsiya qo‘llanadi",
+    "Zarar davlat budjeti hisobidan hokimlik tomonidan qoplanadi"
+   ],
+   "c": 0,
+   "izoh": "Korrupsiyaga yo‘l qo‘yilgan holda tuzilgan bitim haqiqiy emas deb topilsa, bunday bitimni tuzish natijasida jismoniy va yuridik shaxslarga yetkazilgan zarar aybdor shaxslar tomonidan sud tartibida qoplanadi; zarar ko‘rgan shaxsning bitim tarafi bo‘lishi shart emas.",
+   "asos": "FK 114-modda 4-qism; FK 116-modda 2-qism; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 9-band"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "fh1-06-M1",
+   "topshiriq": "Har bir holatni uni tartibga soluvchi FK moddasi va bitim turi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Ustav maqsadlariga zid yoki litsenziyasiz tuzilgan bitim",
+     "FK 125-m. — muassis (ishtirokchi) yoki vakolatli davlat organi da’vosi bilan nizoli"
+    ],
+    [
+     "Muomalaga layoqatsiz deb topilgan fuqaro tuzgan bitim",
+     "FK 119-m. — o‘z-o‘zidan haqiqiy emas"
+    ],
+    [
+     "Spirtli ichimliklarni suiiste’mol qilgani uchun muomala layoqati cheklangan fuqaroning homiy roziligisiz bitimi",
+     "FK 120-m. — sud haqiqiy emas deb topishi mumkin (nizoli)"
+    ],
+    [
+     "Direktor ta’sis hujjatidagi vakolat cheklashidan chiqib tuzgan bitim",
+     "FK 126-m. — cheklashdan manfaatdor shaxs da’vosi bilan, ikkinchi taraf bilgan bo‘lsa"
+    ],
+    [
+     "Bitim tuzish paytida o‘z harakatlarining ahamiyatini tushuna olmagan layoqatli fuqaro bitimi",
+     "FK 121-m. — shu fuqaro yoki huquqi buzilgan shaxslar da’vosi bilan nizoli"
+    ]
+   ],
+   "asos": "FK 119-modda; FK 120-modda 1-qism; FK 121-modda 1-qism; FK 125-modda; FK 126-modda"
+  },
+  {
+   "id": "fh1-06-M2",
+   "topshiriq": "Har bir asosni Plenum bergan tushuncha bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Aldash",
+     "Bitim tuzishda nazarda tutilgan holatlar yuzaga kelmasligini bila turib, ikkinchi tarafni atayin bitimga undash"
+    ],
+    [
+     "Zo‘rlik",
+     "Ishtirokchiga yoki uning yaqinlariga jismoniy yoki ruhiy azob berib, bitim tuzishga majbur qilish"
+    ],
+    [
+     "Qo‘rqitish",
+     "Irodaga ruhiy ta’sir ko‘rsatib noqulay bitimga majburlash; uning real bo‘lishi shart"
+    ],
+    [
+     "Vakilning yomon niyatda kelishishi",
+     "Vakilning boshqa taraf bilan vakolat beruvchi manfaatlariga zid shartlarda kelishuvi"
+    ],
+    [
+     "Og‘ir holatlar yuz berishi",
+     "Taraf o‘zi uchun o‘ta noqulay shartlarni anglaydi, ammo bitim tuzishga majbur bo‘ladi"
+    ]
+   ],
+   "asos": "FK 123-modda 1-qism; Oliy sud Plenumining 22.12.2006 yildagi 17-son qarori, 10-band"
+  },
+  {
+   "id": "fh1-06-M3",
+   "topshiriq": "Har bir holatni bitim haqiqiy emas deb topilganda qo‘llanadigan oqibat bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Mazmuni qonunchilik talablariga mos kelmaydigan bitim",
+     "Har bir taraf olganini qaytaradi, imkon bo‘lmasa qiymatini pul bilan to‘laydi"
+    ],
+    [
+     "Aldash ta’sirida tuzilgan bitim",
+     "Jabrlanuvchiga olgani qaytariladi, u olgan mol-mulk davlat daromadiga o‘tkaziladi"
+    ],
+    [
+     "Boshqa bitimni niqoblovchi bitim",
+     "Taraflar haqiqatda nazarda tutgan bitimga doir qoidalar qo‘llanadi"
+    ],
+    [
+     "Manfaatlar to‘qnashuviga yo‘l qo‘yib tuzilgan bitim",
+     "Olingan foyda restitutsiya talabisiz sud tartibida davlat daromadiga o‘tadi"
+    ],
+    [
+     "13 yoshli shaxs tuzgan bitim",
+     "Ikki taraflama qaytarish, bilgan layoqatli taraf haqiqiy zararni ham to‘laydi"
+    ]
+   ],
+   "asos": "FK 114-modda 2-qism, 3-qism; FK 116-modda 1-qism; FK 117-modda 2-qism; FK 123-modda 2-qism; FK 124-modda 2-qism"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "fh1-06-B1",
+   "matn": "Bitim ushbu Kodeksda va boshqa qonunlarda belgilab qo‘yilgan asoslarga ko‘ra, sud haqiqiy emas deb topganligi sababli (___ bitim) yoki bunday deb topilishidan qat’i nazar, haqiqiy emas deb hisoblanadi (___ bitim).",
+   "javob": [
+    "nizoli",
+    "o‘z-o‘zidan haqiqiy bo‘lmagan"
+   ],
+   "asos": "FK 113-modda 1-qism"
+  },
+  {
+   "id": "fh1-06-B2",
+   "matn": "Yuridik oqibatlar tug‘dirish niyati bo‘lmagan holda, nomigagina tuzilgan bitim (___ bitim) o‘z-o‘zidan haqiqiy emasdir.",
+   "javob": [
+    "qalbaki"
+   ],
+   "asos": "FK 124-modda 1-qism"
+  },
+  {
+   "id": "fh1-06-B3",
+   "matn": "Haqiqiy emas deb topilgan bitim u ___ paytdan boshlab haqiqiy emas hisoblanadi. Bitimning mazmunidan uning faqat kelajak vaqt uchun bekor qilinishi mumkinligi anglashilsa, haqiqiy emas deb topilgan bitim ___ vaqt uchun harakatdan to‘xtaydi.",
+   "javob": [
+    "tuzilgan",
+    "kelajak"
+   ],
+   "asos": "FK 127-modda"
+  },
+  {
+   "id": "fh1-06-B4",
+   "matn": "Bitimning ___, uning narsasining o‘z vazifasi bo‘yicha foydalanish imkoniyatini ancha pasaytiradigan o‘xshashligi yoki sifati haqida yanglishish jiddiy ahamiyatga egadir. Bitimning ___ xususida yanglishish jiddiy ahamiyatga ega emas.",
+   "javob": [
+    "tabiati",
+    "sabablari"
+   ],
+   "asos": "FK 122-modda 2-qism"
+  },
+  {
+   "id": "fh1-06-B5",
+   "matn": "Agar taraflardan biri notarial tasdiqlash talab qilinadigan bitimni to‘la yoki qisman bajargan bo‘lsa, ikkinchi taraf esa bitimni notarial rasmiylashtirishdan bosh tortsa, sud bitimni bajargan tarafning talabi bo‘yicha uni ___ deb hisoblashga haqlidir. Bu holda bitimni keyinchalik notarial rasmiylashtirish ___ qilinmaydi.",
+   "javob": [
+    "haqiqiy",
+    "talab"
+   ],
+   "asos": "FK 112-modda 2-qism"
+  }
+ ]
+}

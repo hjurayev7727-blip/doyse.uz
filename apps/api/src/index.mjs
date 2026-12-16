@@ -17,6 +17,7 @@
  */
 import { kanalPostlar, kanalRasm } from './kanalpost.mjs';
 import { foReady } from './fo.mjs';
+import { bazaDars } from './baza.mjs';
 import { PURGE_CRON, purgeDhn, dhnPostOnce, warnOnce, deleteOnce, annOnce } from './tgmsg.mjs';
 import { Store } from './store.mjs';
 import { rateOk, miniUrl, sha, kvUpdate } from './util.mjs';
@@ -507,6 +508,13 @@ const app = {
       if (ip && !(await rl(S, 'oy:' + ip, 120, 3600))) return reply(req, { err: 'slow' }, 429);
       const g = oyinGet(u.searchParams.get('id'));
       return reply(req, g || { err: 'id' }, g ? 200 : 404);
+    }
+    if (req.method === 'GET' && u.searchParams.get('action') === 'baza') {
+      // 17.12: Studiya darsi — yangi bazadan mavzu savollari (barcha turlar), kazus va sudya; tasodifiy to'plam, IP bo'yicha limit
+      const ip = req.headers.get('CF-Connecting-IP') || '';
+      if (ip && !(await rl(S, 'bz:' + ip, 60, 3600))) return reply(req, { err: 'slow' }, 429);
+      const g = bazaDars(u.searchParams.get('set'), u.searchParams.get('n'));
+      return reply(req, g || { err: 'set' }, g ? 200 : 404);
     }
     if (req.method === 'POST' && u.pathname === '/api/mus/up') return musUp(req, env, S); // 15.12: admin qo'shiq yuklaydi (R2)
     if (req.method === 'GET' && u.pathname.startsWith('/api/mus/')) return musGet(req, env, u.pathname.slice(9));

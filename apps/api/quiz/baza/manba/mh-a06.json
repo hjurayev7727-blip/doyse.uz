@@ -1,0 +1,1238 @@
+{
+ "fan": "Ma’muriy huquq 1",
+ "fan_kodi": "mah1",
+ "mavzu": "Ma’muriy ish yuritishni qo‘zg‘atish, ariza va muddatlar",
+ "mavzu_id": "a06",
+ "mavzu_id_izoh": "doyse.uz da Ma’muriy huquq fani «mah» kodli, a06 mavzusi «Ma’muriy ish yuritishni qo‘zg‘atish, ariza va muddatlar» (saytda: «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun 36, 37, 38, 42, 43, 45, 46-moddalar). U a07 («Ma’muriy ishda ishtirokchilar, dalillar va eshituv», dastur M9) dan oldin keladi va ish yuritishning boshlang‘ich bosqichini qamraydi. CSU «Ma’muriy huquq 1» fan dasturida M9/S9 («muddatlar; murojaat qilish va ishni ko‘rib chiqish tartibi»), qisman M10 (ish yuritish bosqichlari: boshlash) ga mos; dastur_mavzu_raqami 9 (a07 bilan bir xil, chunki dasturda bu mavzular bitta ma’ruzada). 37–38-moddalarning a07 da so‘ralgan jihatlari (ekspertiza va sud ishi sababli to‘xtatib turishning muddatga ta’siri, xarajatlar) hamda a08 dagi 30 ish kunlik muddat savoli bu yerda takrorlanmagan; ular o‘rniga muddatning hisoblanishi, istisnolari va arizaga qo‘yiladigan talablar olingan. Bog‘liq 41, 44, 14, 12, 13, 39, 40-moddalar ham qisman qamrab olingan.",
+ "dastur_mavzu_raqami": 9,
+ "manbalar": [
+  "«Ma’muriy tartib-taomillar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni, 08.01.2018, O‘RQ-457, 2-bob (36–40-moddalar), 3-bob (41–46-moddalar), shuningdek 3, 4, 12–14-moddalar (amaldagi tahrir, 2021-yil 21-apreldagi O‘RQ-683 va 2026-yil 13-iyuldagi O‘RQ-1158 gacha kiritilgan o‘zgartishlar bilan; lex.uz dan 2026-yil 16-dekabrda tekshirilgan): https://lex.uz/docs/3492199 (lotin: https://lex.uz/docs/-3492199)",
+  "Ma’muriy huquq darsligi (2-versiya), 9-bob (9.1, 9.5–9.6) va 10-bob (10.1–10.2): manba/darslik/mamuriy-darslik.txt",
+  "Ma’muriy huquq 1 fan dasturi (CSU, 2026), M9 / S9 (qisman M10)"
+ ],
+ "savollar": [
+  {
+   "id": "mah1-06-01",
+   "tur": "test",
+   "q": "Qonunga ko‘ra ma’muriy ish yuritishni boshlash uchun nimalar asos bo‘ladi?",
+   "o": [
+    "Manfaatdor shaxsning arizasi yoki ma’muriy organ tashabbusi",
+    "Yuqori turuvchi organ topshirig‘i yoki prokuror taqdimnomasi",
+    "Sud ajrimi yoki huquqni muhofaza qiluvchi organ so‘rovi",
+    "Mahalla yig‘ini qarori yoki xalq deputatining so‘rovi"
+   ],
+   "c": 0,
+   "e": "Ish yuritish manfaatdor shaxsning arizasi (shikoyati) asosida ham, ma’muriy organning o‘z tashabbusi bilan ham boshlanadi. Shunga ko‘ra arizaviy va tashabbusli ish yuritish farqlanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 41-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-02",
+   "tur": "test",
+   "q": "Saidova Kamola ruxsatnoma so‘rab tuman hokimligiga arizani 3-iyunda pochta orqali jo‘natdi. Ariza 6-iyunda kelib tushib, shu kuni ro‘yxatga olindi, 8-iyunda hokim o‘rinbosari rezolyutsiya qo‘ydi, 10-iyunda ijrochiga berildi. Ish yuritish muddati qaysi kundan e’tiboran o‘ta boshlaydi?",
+   "o": [
+    "Ariza pochtaga topshirilgan 3-iyundan",
+    "Ariza ro‘yxatga olingan 6-iyundan",
+    "Rezolyutsiya qo‘yilgan 8-iyundan",
+    "Ariza ijrochiga berilgan 10-iyundan"
+   ],
+   "c": 1,
+   "e": "Ariza bo‘yicha ish yuritish muddati ariza ma’muriy organda ro‘yxatga olingan kundan e’tiboran o‘ta boshlaydi. Jo‘natilgan, rezolyutsiya qo‘yilgan yoki ijrochiga berilgan kun bu hisobga ta’sir qilmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 1-qism, 4-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-03",
+   "tur": "test",
+   "q": "Abdurahmonov Sherzod ruxsatnoma so‘rab arizani tuman qurilish bo‘limiga berdi; ariza 2-mayda ro‘yxatga olindi. Bo‘lim 5-mayda arizani vakolatli organga yubordi. Vakolatli organda ariza 7-mayda kelib tushib, ro‘yxatga olindi. Ish yuritish muddati qaysi kundan hisoblanadi?",
+   "o": [
+    "Qurilish bo‘limida ro‘yxatga olingan 2-maydan",
+    "Ariza vakolatli organga yuborilgan 5-maydan",
+    "Vakolatli organda ro‘yxatga olingan 7-maydan",
+    "Vakolatli organ ishni ko‘ra boshlagan kundan"
+   ],
+   "c": 2,
+   "e": "Ariza taalluqliligi bo‘yicha qayta yuborilganda muddat ish vakolatli organga kelib tushib, ro‘yxatga olingan kundan e’tiboran o‘ta boshlaydi. Qurilish bo‘limida o‘tgan kunlar vakolatli organning muddatiga qo‘shilmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 5-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 46-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-04",
+   "tur": "test",
+   "q": "Tuman bandlik bo‘limiga Ergashev Sanjarning yer uchastkasi ajratish haqidagi arizasi kelib tushdi. Xodim «bu bizning vakolatimiz emas» deb arizani ro‘yxatga olmay Sanjarga qaytardi va qaysi organga borishni og‘zaki tushuntirdi. Xodimning harakatini baholang.",
+   "o": [
+    "Noto‘g‘ri: arizani ro‘yxatga olib, o‘zi mazmunan hal qilishi kerak edi",
+    "To‘g‘ri: vakolatsiz organ arizani ro‘yxatga olmay qaytarishi lozim",
+    "To‘g‘ri: arizachiga og‘zaki yo‘l-yo‘riq berilgani yetarli",
+    "Noto‘g‘ri: arizani ro‘yxatga olib, vakolatli organga yuborishi kerak edi"
+   ],
+   "c": 3,
+   "e": "Ma’muriy organda arizani ro‘yxatdan o‘tkazishni rad etishga yo‘l qo‘yilmaydi, vakolatsiz organga kelib tushgan ariza esa vakolatli organga yuboriladi. Arizachini boshqa organga og‘zaki yo‘naltirish bu majburiyatlarni almashtirmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 1-qism, 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 46-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-05",
+   "tur": "test",
+   "q": "Qonunga ko‘ra ma’muriy organga kelib tushgan ariza qachon ro‘yxatdan o‘tkazilishi lozim?",
+   "o": [
+    "Kelib tushgan kunning o‘zida",
+    "Kelib tushganidan keyingi ish kunida",
+    "Kelib tushganidan 3 ish kuni ichida",
+    "Rahbar rezolyutsiya qo‘ygan kuni"
+   ],
+   "c": 0,
+   "e": "Ariza organga kelib tushgan kunning o‘zida ro‘yxatdan o‘tkazilishi va arizachiga buni tasdiqlovchi hujjat (belgi) berilishi kerak. Arizaviy ish yuritish aynan ro‘yxatdan o‘tkazilgan paytdan boshlangan hisoblanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 41-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-06",
+   "tur": "test",
+   "q": "Turizm boshqarmasi xodimi Nurmatova Zilolaning mehmon uyi faoliyati uchun arizasini «ilova to‘liq emas» deb ro‘yxatga olmadi va qaytardi. Ilovada faqat Zilolaning o‘zida bo‘ladigan, usiz hujjat qabul qilib bo‘lmaydigan bino rejasi yo‘q edi. Xodim qanday yo‘l tutishi kerak edi?",
+   "o": [
+    "Ro‘yxatga olmay, kamchilikni yozma ko‘rsatib qaytarishi",
+    "Ro‘yxatga olib, rejani taqdim etish uchun muddat berishi",
+    "Ro‘yxatga olib, ilova to‘liq emasligi uchun rad etishi",
+    "Ro‘yxatga olmay, Zilolani yangi ariza berishga yo‘llashi"
+   ],
+   "c": 1,
+   "e": "Arizani ro‘yxatdan o‘tkazishni rad etishga yo‘l qo‘yilmaydi. Usiz ma’muriy hujjat qabul qilib bo‘lmaydigan hujjat yetishmasa, organ arizachiga uni taqdim etish imkoniyatini muddat belgilagan holda beradi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 45-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-07",
+   "tur": "test",
+   "q": "Qosimova Dildora shahar hokimligi nomiga yozgan arizasida familiyasi, ismi, otasining ismini, talabini va sanani ko‘rsatib, imzoladi; ilova hujjatlari yo‘q. Arizada Qonun talab qiladigan qaysi ma’lumot yetishmaydi?",
+   "o": [
+    "Dildoraning telefon raqami",
+    "Dildoraning tug‘ilgan sanasi",
+    "Dildoraning yashash joyi",
+    "Dildoraning pasport raqami"
+   ],
+   "c": 2,
+   "e": "Arizachi jismoniy shaxs bo‘lsa, arizada familiyasi, ismi, otasining ismi bilan birga yashash joyi ham ko‘rsatiladi. Telefon, pasport va tug‘ilgan sana Qonunda sanalgan majburiy ma’lumotlar qatoriga kirmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-08",
+   "tur": "test",
+   "q": "Advokat Qodirov Bekzod mijozi Toshmatova Nilufar nomidan tuman hokimligiga ruxsatnoma so‘rab ariza berdi. Arizaga Bekzodning vakolati bo‘yicha nima ilova qilinishi kerak?",
+   "o": [
+    "Notarial tasdiqlangan ishonchnomaning asl nusxasi",
+    "Nilufar pasportining asl nusxasi va uning imzo namunasi",
+    "Nilufarning arizaga alohida yozma roziligi",
+    "Ishonchnoma yoki vakolat hujjatining ko‘chirma nusxasi"
+   ],
+   "c": 3,
+   "e": "Vakil bergan arizaga ishonchnomaning yoki vakil vakolatlarini tasdiqlovchi boshqa hujjatning ko‘chirma nusxasi ilova qilinadi. Asl nusxa yoki vakil qilinuvchining alohida roziligi Qonunda talab qilinmagan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-09",
+   "tur": "test",
+   "q": "Toshpo‘latov Akbar litsenziya olish uchun arizani Yagona interaktiv davlat xizmatlari portali orqali berdi va unda o‘z elektron manzilini ko‘rsatdi. Qonunga ko‘ra elektron manzil ko‘rsatilgani nimani anglatadi?",
+   "o": [
+    "Xabarlarni axborot tizimi orqali olishga roziligini",
+    "Arizaning elektron raqamli imzo bilan imzolanganini",
+    "Organ xabarlarni 2 usulda yuborishi shartligini",
+    "Ish materiallarini masofadan ko‘rish huquqi berilganini"
+   ],
+   "c": 0,
+   "e": "Arizada elektron manzilning ko‘rsatilganligi arizachining xabarlarni axborot tizimi orqali qabul qilishga bo‘lgan roziligi hisoblanadi. Shu sababli organ keyingi xabarlarni axborot tizimi orqali yuborishi mumkin.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-10",
+   "tur": "test",
+   "q": "«Mehr» nodavlat notijorat tashkiloti qonunchilikda nazarda tutilgan holda nogironligi bo‘lgan Usmonov Farhodning manfaatlarini ko‘zlab tuman hokimligiga ariza berdi. Arizada qo‘shimcha ravishda nima ko‘rsatilishi kerak?",
+   "o": [
+    "Farhodning nogironlik guruhi va tibbiy tashxisi",
+    "Farhodning familiyasi, ismi, otasining ismi va manzili",
+    "Farhodning daromadi va oilasining tarkibi",
+    "Tashkilot ustavi va davlat ro‘yxatidan o‘tganlik guvohnomasi"
+   ],
+   "c": 1,
+   "e": "Boshqa shaxs manfaatini ko‘zlab berilgan arizada umumiy ma’lumotlardan tashqari manfaati himoya qilinayotgan shaxsning familiyasi, ismi, otasining ismi, manzili va qonunchilikda nazarda tutilgan boshqa axborot ko‘rsatiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-11",
+   "tur": "test",
+   "q": "Ekologiya boshqarmasi «Yashil Vodiy» MChJga arizadagi xatoni tuzatish uchun 7 ish kuni berdi. Jamiyat direktori Yo‘ldosheva Madina muddatni uzaytirishni iltimos qildi. Maxsus qoida yo‘q. Boshqarma qanday yo‘l tutishi kerak?",
+   "o": [
+    "Uzaytirish yoki rad etishni o‘z ixtiyoriga ko‘ra hal qiladi",
+    "Uzaytirish uchun yuqori turuvchi organ roziligini oladi",
+    "Muddatni iltimosnomaga binoan uzaytirishi shart",
+    "Uzaytirmasdan, arizani ko‘rmasdan qaytaradi"
+   ],
+   "c": 2,
+   "e": "Xatolarni bartaraf etish muddatini organ arizachining iltimosnomasiga binoan uzaytirishi kerak, uzaytirish 5 ish kunidan kam bo‘lmagan muddatga beriladi. Bu masala organ ixtiyoriga qoldirilmagan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 45-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-12",
+   "tur": "test",
+   "q": "Madaniyat boshqarmasi Hamidova Shahlo arizasi bo‘yicha 30 ish kunlik muddatning 12-ish kunida arizadagi to‘g‘rilash mumkin bo‘lgan xatoni aniqlab, tuzatish uchun 6 ish kuni berdi. Shahlo xatoni 6-ish kunida tuzatdi. Shu 6 ish kuni ish yuritish muddatiga qanday ta’sir qiladi?",
+   "o": [
+    "Bu kunlar hisobga kiradi, organ qolgan 12 ish kunida ulgurishi kerak",
+    "Muddat tuzatilgan kundan yangidan 30 ish kuni bo‘lib boshlanadi",
+    "Muddat yuqori organ ruxsati bilangina 6 ish kuniga uzaytiriladi",
+    "Bu kunlar hisobga kirmaydi, muddatning o‘tishi to‘xtab turadi"
+   ],
+   "c": 3,
+   "e": "Xatolarni bartaraf etish va yetishmayotgan hujjatlarni taqdim etish vaqtida ish yuritish muddatining o‘tishi to‘xtatib turiladi. Shahlo tuzatish bilan band bo‘lgan 6 ish kuni 30 ish kunlik muddatga qo‘shib hisoblanmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 45-modda 4-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-13",
+   "tur": "test",
+   "q": "Rasulova Feruza tuman arxitektura bo‘limiga ruxsatnoma so‘rab ariza berdi, lekin unda bo‘lim nomini «qurilish bo‘limi» deb xato yozdi; ariza bo‘lim manziliga yuborilgan, talabi aniq. Bo‘lim shu xato uchun arizani qanoatlantirishni rad etdi. Rad etish qonuniymi?",
+   "o": [
+    "Noqonuniy: rasmiy xato ishni to‘g‘ri hal qilishga xalal bermagan",
+    "Qonuniy: organ nomi arizaning majburiy rekvizitlaridan biri",
+    "Qonuniy: rekvizitdagi har qanday xato rad etish uchun asosdir",
+    "Noqonuniy: organ nomi arizaning majburiy rekviziti hisoblanmaydi"
+   ],
+   "c": 0,
+   "e": "Vijdonan harakat qilgan shaxsning rasmiy talabga rioya etmagani ishni mazmunan to‘g‘ri hal qilishga to‘sqinlik qilmasa, nomuvofiq hujjat qabul qilishga asos bo‘la olmaydi. Organ nomi majburiy rekvizit bo‘lsa-da, bunday xato rad etishga emas, tuzatishga olib keladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 12-modda 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 45-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-14",
+   "tur": "test",
+   "q": "Qonunda ma’lumotnoma tarzidagi axborot beriladigan masalalar qatorida qaysi biri sanab o‘tilmagan?",
+   "o": [
+    "Arizani ko‘rib chiqish muddatlari va tartibi",
+    "Ish bo‘yicha qabul qilinadigan qaror mazmuni",
+    "Hujjatlarni qabul qilish va berish vaqti",
+    "Hujjatlar ustidan shikoyat qilish tartibi"
+   ],
+   "c": 1,
+   "e": "Ma’lumotnoma tarzidagi axborot ariza shakli va mazmuni, zarur hujjatlar ro‘yxati, talablarni buzish oqibatlari, qabul vaqti, ko‘rib chiqish muddatlari va shikoyat tartibiga oid beriladi. Ishning qanday hal etilishi esa holatlarni tekshirish natijasiga bog‘liq va oldindan ma’lum qilinmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 44-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-15",
+   "tur": "test",
+   "q": "Rahmonova Nodira tuman hokimligidan ariza namunasini so‘radi. Xodim «namuna yo‘q, o‘zingiz istagan shaklda yozing» dedi; hokimlik saytida ham namuna yo‘q. Xodimning javobini baholang.",
+   "o": [
+    "To‘g‘ri: namuna berish hokimlik ixtiyoridagi qo‘shimcha xizmat",
+    "To‘g‘ri: ariza shakli qonunchilikda umuman belgilanmaydi",
+    "Noto‘g‘ri: namunalardan foydalanishni ta’minlash hokimlik burchi",
+    "Noto‘g‘ri: namunasiz yozilgan ariza ro‘yxatga olinmaydi"
+   ],
+   "c": 2,
+   "e": "Ma’muriy organ arizalar namunalari, xizmat varaqalari (blankalar) va ularni to‘ldirish bo‘yicha yo‘riqnomalardan, shu jumladan rasmiy veb-sayt orqali foydalanishni ta’minlashi shart. Namunasiz yozilgan arizani ro‘yxatga olishni rad etish ham mumkin emas.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 44-modda 3-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-16",
+   "tur": "test",
+   "q": "Qonunga ko‘ra quyidagi qaysi holat ma’muriy ish yuritishni to‘xtatib turish uchun asos bo‘lmaydi?",
+   "o": [
+    "Manfaatdor shaxs talabi bilan ekspertiza tayinlangani",
+    "Arizachiga xatolarni to‘g‘rilash imkoniyati berilgani",
+    "Ishtiroki zarur shaxs uzrli sabab bilan kelmagani",
+    "Ishni yurituvchi mansabdor shaxs ta’tilga chiqqani"
+   ],
+   "c": 3,
+   "e": "To‘xtatib turish asoslari Qonunda sanab o‘tilgan: sud ishi hal bo‘lishini kutish, ishtirokchining vafoti yoki qayta tashkil etilishi, xatolarni to‘g‘rilash imkoniyati, uzrli sabab bilan kelmaslik va manfaatdor shaxs talabi bilan ekspertiza. Xodimning ta’tilga chiqishi ular qatorida yo‘q.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 37-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-17",
+   "tur": "test",
+   "q": "Jo‘rayev Baxtiyorning uy-joyni rekonstruksiya qilishga ruxsat so‘ragan arizasi bo‘yicha ish yuritish davomida u vafot etdi. Ushbu ishda huquqiy vorislikka yo‘l qo‘yiladi, Baxtiyorning merosxo‘rlari bor. Ma’muriy organ qanday yo‘l tutishga haqli?",
+   "o": [
+    "Ish yuritishni to‘xtatib turishga",
+    "Ish yuritishni tugatib, arizani arxivlashga",
+    "Ishni merosxo‘rlar ishtirokisiz hal etishga",
+    "Ishni arizachisiz mazmunan ko‘rib chiqishga"
+   ],
+   "c": 0,
+   "e": "Ishtirok etayotgan jismoniy shaxs vafot etganda, agar huquqiy vorislikka yo‘l qo‘yilsa, organ ish yuritishni to‘xtatib turishga haqli. Tugatish esa vorislikka yo‘l qo‘yilmaydigan va boshqa manfaatdor shaxs bo‘lmagan holatga xos.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 37-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 39-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-18",
+   "tur": "test",
+   "q": "Qonunga ko‘ra ma’muriy organ ma’muriy ish yuritish muddatini qanday holatda uzaytirishi mumkin?",
+   "o": [
+    "Organ rahbarining asoslantirilgan buyrug‘i bilan",
+    "Qonunda nazarda tutilgan hollarda",
+    "Arizachining yozma roziligi olingan hollarda",
+    "Ish murakkab bo‘lsa, istalgan holatda"
+   ],
+   "c": 1,
+   "e": "Ish yuritish muddatini organ qonunda nazarda tutilgan hollardagina uzaytirishi mumkin. Rahbar buyrug‘i, arizachining roziligi yoki ishning murakkabligi o‘z-o‘zidan uzaytirish uchun asos bo‘lmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-19",
+   "tur": "test",
+   "q": "Hokimlik Ismoilova Shoiraning arizasi bo‘yicha hujjat qabul qilishi kerak bo‘lgan muddatning oxirgi kuni yakshanbaga to‘g‘ri keldi. Qonunga ko‘ra muddat qaysi kuni tugaydi?",
+   "o": [
+    "Yakshanbadan oldingi ish kunida",
+    "Yakshanbaning o‘zida, o‘zgarishsiz",
+    "Yakshanbadan keyingi ish kunida",
+    "Keyingi haftaning oxirgi ish kunida"
+   ],
+   "c": 2,
+   "e": "Muddat dam olish (bayram) kunida tugasa, shu kundan keyingi ish kuni muddatning tugash kuni hisoblanadi. Demak, dushanba ish kuni bo‘lsa, muddat shu kuni tugaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 7-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-20",
+   "tur": "test",
+   "q": "Qonunga ko‘ra ma’muriy organga beriladigan arizadan undiriladigan yig‘im miqdori qanday doirada belgilanadi?",
+   "o": [
+    "Bazaviy hisoblash miqdorining 1 baravaridan oshmagan doirada",
+    "Arizachining oylik daromadiga mutanosib doirada",
+    "Organ rahbari tasdiqlagan smeta doirasida",
+    "Ishni ko‘rishda organ sarflagan xarajatlar doirasida"
+   ],
+   "c": 3,
+   "e": "Arizalardan qonunda belgilangan tartibda va miqdorda davlat boji yoki yig‘im undirilishi mumkin. Yig‘im miqdori organning ma’muriy ishni ko‘rib chiqish chog‘ida sarflagan xarajatlari doirasida belgilanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 40-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-21",
+   "tur": "test",
+   "q": "Tuman hokimligi Karimova Lobarning arizasini taalluqliligi bo‘yicha viloyat qurilish boshqarmasiga yubordi. Hokimlikda boshlangan ish yuritish bilan nima qilinishi kerak?",
+   "o": [
+    "Hokimlik ish yuritishni tugatib, xabar yuboradi",
+    "Hokimlik ish yuritishni to‘xtatib, javob kutadi",
+    "Hokimlik ishni keyinga qoldirib, nazoratda saqlaydi",
+    "Hokimlik ishni boshqarma bilan birgalikda ko‘radi"
+   ],
+   "c": 0,
+   "e": "Ish vakolatli organga qayta yuborilgan bo‘lsa, ma’muriy organ ish yuritishni tugatishi shart. Tugatish protsessual hujjat bilan rasmiylashtiriladi va bu haqda manfaatdor shaxslarga 1 ish kuni ichida xabar yuboriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 39-modda 1-qism, 3-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-22",
+   "tur": "test",
+   "q": "Shahar hokimligi Rahmatov Ulug‘bekning savdo shoxobchasi uchun ruxsatnoma so‘ragan arizasini ko‘rib, rad etish to‘g‘risida hujjat qabul qilgan. Ulug‘bek yangi holat keltirmay, aynan shu talab va asos bilan yana hokimlikka ariza berdi. Hokimlik qanday yo‘l tutishi kerak?",
+   "o": [
+    "Arizani ro‘yxatga olmay, avvalgi qarorni eslatib qaytaradi",
+    "Arizani ro‘yxatga olib, ish yuritishni tugatadi",
+    "Arizani ro‘yxatga olib, qaytadan mazmunan ko‘rib chiqadi",
+    "Arizani ro‘yxatga olib, ma’muriy shikoyat sifatida ko‘radi"
+   ],
+   "c": 1,
+   "e": "Ayni bir ishtirokchilar, predmet va asoslar bo‘yicha shu organda ma’muriy hujjat qabul qilingan bo‘lsa, ish yuritish tugatilishi shart. Biroq arizani ro‘yxatdan o‘tkazishni rad etishga yo‘l qo‘yilmagani uchun ariza avval ro‘yxatga olinadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 39-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-23",
+   "tur": "test",
+   "q": "Tuman hokimligi Nazarov Ilhomning ruxsatnoma so‘rab bergan arizasiga «murojaatlar to‘g‘risidagi qonunda belgilangan tartib va muddatda javob beramiz» deb xat yubordi. Bu ariza bo‘yicha ish yuritish qaysi hujjat bilan tartibga solinadi?",
+   "o": [
+    "Jismoniy va yuridik shaxslar murojaatlari to‘g‘risidagi qonun",
+    "Har 2 qonun birgalikda, arizachi tanlovi bilan",
+    "Ma’muriy tartib-taomillar to‘g‘risidagi qonun",
+    "Hokimlikning ichki ish yuritish yo‘riqnomasi"
+   ],
+   "c": 2,
+   "e": "Ruxsat berish, litsenziyalash va boshqa ma’muriy-huquqiy faoliyat Ma’muriy tartib-taomillar to‘g‘risidagi qonun bilan tartibga solinadi. Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risidagi qonunchilik bu Qonun sohasiga kiruvchi munosabatlarga tatbiq etilmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 3-modda 1-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-24",
+   "tur": "test",
+   "q": "Tuman hokimligi Ahmedova Mohiraga yer uchastkasi bo‘yicha arizani ko‘rish uchun kadastr agentligi hududiy bo‘linmasidan ko‘chirma olib kelishni aytdi. Qonunchilikda bu hujjatni arizachi taqdim etishi nazarda tutilmagan. Qanday yo‘l to‘g‘ri?",
+   "o": [
+    "Mohira ko‘chirmani o‘zi olib kelishi shart",
+    "Mohira ko‘chirma uchun alohida yig‘im to‘lashi kerak",
+    "Hokimlik arizani ko‘chirmasiz rad etishi kerak",
+    "Hokimlik ko‘chirmani idoralararo hamkorlikda o‘zi olishi kerak"
+   ],
+   "c": 3,
+   "e": "«Bir darcha» prinsipiga ko‘ra boshqa organlardagi hujjat va ma’lumotlarni ma’muriy organ manfaatdor shaxs ishtirokisiz, idoralararo hamkorlik orqali o‘zi oladi. Istisno qonunchilikda nazarda tutilgan hollardagina bo‘ladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 14-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-25",
+   "tur": "test",
+   "q": "Qonunda elektron shaklda berilgan arizaning ro‘yxatdan o‘tkazilganligini tasdiqlashning qaysi usuli bevosita nomlangan?",
+   "o": [
+    "Rasmiy veb-saytdagi elektron xabar yoki yozuvga havola",
+    "Arizachining manziliga buyurtma xat jo‘natish",
+    "Organ rahbari imzolagan qabul dalolatnomasi",
+    "Arizachining telefon raqamiga qo‘ng‘iroq qilib xabar berish"
+   ],
+   "c": 0,
+   "e": "Elektron ariza ro‘yxatdan o‘tkazilganligi organning rasmiy veb-saytidagi elektron xabar, tegishli yozuvga havola yoki qonunchilikda nazarda tutilgan boshqa usul bilan tasdiqlanadi. Qog‘oz arizada esa arizachiga tasdiqlovchi hujjat (belgi) beriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-26",
+   "tur": "test",
+   "q": "Maxsus qonunda muayyan davlat xizmati bo‘yicha hujjat qabul qilish muddati 7 ish kuni etib belgilangan. Agentlik G‘aniyev Doniyorning arizasi bo‘yicha hujjatni 25-ish kunida qabul qildi va «umumiy muddat 30 ish kuni» deb tushuntirdi. Muddat buzilganmi?",
+   "o": [
+    "Yo‘q: umumiy 30 ish kunlik muddat har doim ustun turadi",
+    "Ha: maxsus qonundagi 7 ish kunlik muddat qo‘llaniladi",
+    "Yo‘q: organ 2 muddatdan qulayini tanlashga haqli",
+    "Ha: muddat 15 ish kunidan oshmasligi kerak edi"
+   ],
+   "c": 1,
+   "e": "Umumiy 30 ish kunlik muddat qonunchilikda boshqacha qoida nazarda tutilmagan hollardagina qo‘llaniladi. Maxsus qonun qisqaroq muddat belgilagan bo‘lsa, aynan o‘sha muddat amal qiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-27",
+   "tur": "test",
+   "q": "Viloyat veterinariya boshqarmasi Mamatqulov Sardorning ferma ochish haqidagi arizasi bo‘yicha o‘z tashabbusi bilan ekspertiza tayinladi va shu asosda ish yuritishni to‘xtatib turdi. Sardor ekspertiza so‘ramagan. To‘xtatib turish qonuniymi?",
+   "o": [
+    "Ha: ekspertiza tayinlangan har qanday holatda to‘xtatib turish mumkin",
+    "Ha: organ ish yuritishni o‘z ixtiyoriga ko‘ra to‘xtatishga haqli",
+    "Yo‘q: bu asos manfaatdor shaxs talabi bilan tayinlangan ekspertizaga tegishli",
+    "Yo‘q: ekspertiza tayinlansa, ish yuritish tugatilishi kerak"
+   ],
+   "c": 2,
+   "e": "Ekspertiza tayinlanishi to‘xtatib turish asosi bo‘lishi uchun u manfaatdor shaxsning talabiga ko‘ra tayinlangan bo‘lishi kerak. Organning o‘z tashabbusidagi ekspertiza Qonunda to‘xtatib turish asosi sifatida nazarda tutilmagan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 37-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-28",
+   "tur": "test",
+   "q": "Shahar sanitariya inspeksiyasi o‘z tashabbusi bilan «Oqtepa Non» MChJga nisbatan ma’muriy ish boshladi. Tekshiruv dalolatnomasidan 40 ish kuni o‘tib, jamiyat ish boshlanganidan tegishli tarzda xabardor qilindi, yana 25 ish kunidan so‘ng hujjat qabul qilindi. Maxsus muddat yo‘q. Muddat buzilganmi?",
+   "o": [
+    "Ha: muddat dalolatnoma tuzilgan kundan hisoblanadi",
+    "Ha: tashabbusli ishda umumiy muddat 20 ish kunidan oshmaydi",
+    "Yo‘q: tashabbusli ishlarga umumiy muddat qo‘llanmaydi",
+    "Yo‘q: muddat jamiyat xabardor qilingan kundan hisoblanadi"
+   ],
+   "c": 3,
+   "e": "Hujjat organ tashabbusi bilan qabul qilinadigan bo‘lsa, muddat adresat ish boshlanganligi haqida tegishli tarzda xabardor qilingan kundan o‘ta boshlaydi. Xabardor qilingandan keyin 25 ish kuni o‘tgan, demak 30 ish kunlik muddat buzilmagan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 1-qism, 4-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 41-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-29",
+   "tur": "test",
+   "q": "«Sharq Tekstil» aksiyadorlik jamiyati ma’muriy organga ariza bermoqda. Qonunga ko‘ra arizada arizachi — yuridik shaxs to‘g‘risida qaysi ma’lumot ko‘rsatilishi shart?",
+   "o": [
+    "Jamiyatning nomi va joylashgan yeri (pochta manzili)",
+    "Ustav fondi miqdori va eng yirik aksiyadorlari ro‘yxati",
+    "Xodimlari soni va asosiy faoliyat turlari",
+    "Bank rekvizitlari va soliq to‘lovchi raqami"
+   ],
+   "c": 0,
+   "e": "Arizachi yuridik shaxs bo‘lsa, arizada uning nomi va joylashgan yeri (pochta manzili) ko‘rsatiladi. Ustav fondi, xodimlar soni yoki bank rekvizitlari Qonundagi majburiy ma’lumotlar qatoriga kirmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-30",
+   "tur": "test",
+   "q": "Shermatov Asror arizani portal orqali yubordi; bu turdagi arizalar uchun qonunchilikda elektron raqamli imzo talab qilinmaydi. Organ «ERI yo‘q» deb arizani ko‘rib chiqmadi. Organning harakati qonuniymi?",
+   "o": [
+    "Ha: elektron ariza har doim ERI bilan imzolanishi shart",
+    "Yo‘q: ERI qonunchilikda nazarda tutilgan hollardagina talab qilinadi",
+    "Ha: ERIsiz ariza imzolanmagan ariza hisoblanadi",
+    "Yo‘q: ERI o‘rniga pasport nusxasi ilova qilinishi kifoya"
+   ],
+   "c": 1,
+   "e": "Elektron arizada arizachining elektron manzili va yagona identifikatori ko‘rsatiladi, elektron raqamli imzo esa qonunchilikda nazarda tutilgan hollardagina talab qilinadi. Organ qonunchilikda nazarda tutilmagan talab qo‘yishga haqli emas.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 5-qism, 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-31",
+   "tur": "test",
+   "q": "Keksa Normatov Ortiq yozishni bilmaydi va mahalla fuqarolar yig‘iniga kelib, o‘z talabini og‘zaki bayon qildi. Bu turdagi ish uchun og‘zaki ariza qonunchilikda taqiqlanmagan. Fuqarolar yig‘ini qanday yo‘l tutadi?",
+   "o": [
+    "Arizani yozma shaklda keltirishni talab qiladi",
+    "Ortiqqa notarius orqali yozdirishni tavsiya qiladi",
+    "Og‘zaki arizani qabul qilib, ro‘yxatdan o‘tkazadi",
+    "Og‘zaki talabni ko‘rmasdan, maslahat bilan cheklanadi"
+   ],
+   "c": 2,
+   "e": "Jismoniy va yuridik shaxslar arizani og‘zaki shaklda ham berishga haqli, bundan qonunchilikda to‘g‘ridan-to‘g‘ri taqiqlangan hollar mustasno. Fuqarolarning o‘zini o‘zi boshqarish organi ham ma’muriy organ bo‘lgani uchun kelib tushgan arizani ro‘yxatdan o‘tkazadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 8-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-32",
+   "tur": "test",
+   "q": "Sobirov Diyor ariza uchun qaysi hujjatlar kerakligini so‘raganda, tuman hokimligi xodimi «buni faqat hokim aytadi, qabul kuni kelasiz» dedi. Qonunga ko‘ra ariza berish uchun zarur axborotni kim taqdim etadi?",
+   "o": [
+    "Organ rahbari yoki uning birinchi o‘rinbosari",
+    "Davlat xizmatlari markazining operatori",
+    "Organning yuridik xizmati boshlig‘i yoki maslahatchisi",
+    "Organ mansabdor shaxsi yoki shu vakolat berilgan xodim"
+   ],
+   "c": 3,
+   "e": "Ariza berish uchun zarur axborotni organning mansabdor shaxsi yoki axborot berish o‘z vakolatiga kiritilgan boshqa xodimi taqdim etadi. Bu vazifa rahbarning shaxsiy qabuliga bog‘lab qo‘yilmagan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 44-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-33",
+   "tur": "test",
+   "q": "Qonunga ko‘ra ma’muriy organ tashabbusi bilan qabul qilinadigan ma’muriy hujjatlarning eng ko‘p muddatlari qanday belgilanadi?",
+   "o": [
+    "Qonunchilik hujjatlarida belgilanadi",
+    "Organning o‘zi har bir ish uchun belgilaydi",
+    "Adresat bilan kelishuv asosida belgilanadi",
+    "Yuqori turuvchi organ har yili belgilaydi"
+   ],
+   "c": 0,
+   "e": "Organ tashabbusi bilan qabul qilinadigan ma’muriy hujjatlarning eng ko‘p muddatlarini qonunchilik belgilaydi. Organ bunday muddatni har bir ishda o‘zi yoki adresat bilan kelishib belgilay olmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-34",
+   "tur": "test",
+   "q": "Hasanova Gulnoza arizani tuman hokimligiga topshirdi, xodim uni ro‘yxatga oldi, lekin Gulnoza so‘raganda ro‘yxatga olinganini tasdiqlovchi belgi berishdan bosh tortdi. Xodimning harakati qonuniymi?",
+   "o": [
+    "Ha: tasdiqlovchi belgi elektron arizalar uchungina beriladi",
+    "Yo‘q: organ ro‘yxatga olinganini tasdiqlovchi belgi berishi shart",
+    "Ha: belgi berish organ ixtiyoridagi qo‘shimcha xizmat",
+    "Yo‘q: belgi o‘rniga ariza nusxasini notarial tasdiqlatib berishi kerak"
+   ],
+   "c": 1,
+   "e": "Ma’muriy organ arizachiga ariza ro‘yxatdan o‘tkazilganligini tasdiqlovchi tegishli hujjat (belgi) berishi shart. Elektron arizada esa bu fakt veb-saytdagi xabar, havola yoki boshqa qonuniy usul bilan tasdiqlanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-06-35",
+   "tur": "tf",
+   "q": "Ma’muriy organ arizachidan qonunchilikda nazarda tutilmagan hujjatni, agar u ishni to‘g‘ri hal qilish uchun foydali bo‘lsa, talab qilishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Organ arizachidan qonunchilikda nazarda tutilmagan axborot yoki hujjatlarni talab qilishga, arizaga nisbatan bunday talablar qo‘yishga haqli emas. Hujjatning foydali bo‘lishi bu taqiqdan istisno yaratmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-06-36",
+   "tur": "tf",
+   "q": "Ishonchnoma asosida vakil bergan arizani arizachining o‘zi ham imzolashi shart, aks holda ariza ro‘yxatga olinmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Ariza arizachi yoki uning vakili tomonidan imzolanadi, vakil bergan arizaga vakolatni tasdiqlovchi hujjat ko‘chirmasi ilova qilinadi. Bundan tashqari, arizani ro‘yxatdan o‘tkazishni rad etishga umuman yo‘l qo‘yilmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-06-37",
+   "tur": "tf",
+   "q": "Arizaga ilova qilinishi lozim bo‘lgan hujjat yetishmasa-yu, usiz ham ma’muriy hujjat qabul qilish mumkin bo‘lsa, organ arizachiga uni taqdim etish uchun muddat berishga majbur emas.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Yetishmayotgan hujjatni taqdim etish imkoniyati va muddat berish majburiyati shunday hujjatsiz ma’muriy hujjatni qabul qilish imkoni bo‘lmagan taqdirda vujudga keladi. Usiz ham ishni hal qilish mumkin bo‘lsa, bu majburiyat yuzaga kelmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 45-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-06-38",
+   "tur": "tf",
+   "q": "Vakolatsiz organga kelib tushgan ariza vakolatli organga yuborilganda, bu haqda arizachiga xabar berilishi shart emas.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Talab qilinayotgan hujjatni qabul qilish vakolatiga kirmaydigan organ arizani vakolatli organga yuboradi va bu haqda arizachiga xabar beradi. Arizachi o‘z arizasi qayerda ko‘rilayotganini bilishi kerak.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 46-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-06-39",
+   "tur": "tf",
+   "q": "Ma’muriy shikoyatlar uchun davlat boji ham, yig‘im ham undirilmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Arizalardan qonunda belgilangan tartibda boj yoki yig‘im undirilishi mumkin bo‘lsa-da, ma’muriy shikoyatlar uchun davlat boji va yig‘im undirilmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 40-modda 3-qism, 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-06-40",
+   "tur": "tf",
+   "q": "Agar organga taqdim etilgan hujjat ma’nosiga ko‘ra boshqa zarur hujjat mazmunini o‘z ichiga olsa, o‘sha boshqa hujjat qo‘shimcha ravishda talab qilinishi mumkin emas.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Mazmunan qamrab olish prinsipiga ko‘ra taqdim etilgan hujjatlar ma’nosiga ko‘ra boshqa zarur hujjatlar mazmunini o‘z ichiga olsa, ular qo‘shimcha yoki alohida tarzda talab qilinmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 13-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-06-41",
+   "tur": "yoz",
+   "q": "To‘xtatib turishga asos bo‘lgan holatlar bartaraf etilgach, ma’muriy ish yuritish bilan nima qilinadi? (bitta so‘z)",
+   "w": "tiklanadi",
+   "len": 9,
+   "e": "Asos bo‘lgan holatlar bartaraf etilgach ish yuritish tiklanadi, bu haqda manfaatdor shaxslarga 1 ish kuni ichida xabarnoma yuboriladi va muddatning o‘tishi davom etadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 38-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-06-42",
+   "tur": "yoz",
+   "q": "Ma’muriy ish yuritish muddatlari kunlar, oylar va ___ bilan hisoblanadi. Bo‘sh joyga qaysi so‘z mos keladi? (bitta so‘z)",
+   "w": "yillar",
+   "len": 6,
+   "e": "Ish yuritish muddatlari kunlar, oylar va yillar bilan hisoblanadi; muddat dam olish yoki bayram kunida tugasa, keyingi ish kuni tugash kuni hisoblanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 6-qism, 7-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-06-43",
+   "tur": "yoz",
+   "q": "Manfaatdor shaxsga faqat rasmiy talablarga rioya etilishi maqsadidagina huquq berishni rad etishni taqiqlovchi prinsip «___ rasmiyatchilikka yo‘l qo‘yilmasligi» deb ataladi. Tushib qolgan so‘zni yozing. (bitta so‘z)",
+   "w": "byurokratik",
+   "len": 11,
+   "e": "Byurokratik rasmiyatchilikka yo‘l qo‘yilmasligi prinsipi organga shaxslarga majburiyatlar orqali qiyinchilik tug‘dirishni va faqat rasmiy qoidalar sababli huquq berishni rad etishni taqiqlaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 12-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-06-44",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra ma’muriy organ arizachiga qonunchilikka muvofiq zarur ___ ko‘rsatishi shart. Bo‘sh joyga qaysi so‘z mos keladi? (bitta so‘z)",
+   "w": "yordam",
+   "len": 6,
+   "e": "Organ ariza berish bo‘yicha axborot, namunalar va yo‘riqnomalar bilan cheklanmay, arizachiga qonunchilikka muvofiq zarur yordam ko‘rsatishi shart.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 44-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-06-45",
+   "tur": "sl",
+   "q": "Talab qilinayotgan hujjatni qabul qilish vakolatiga kirmaydigan organga kelib tushgan ariza vakolatli organga ko‘pi bilan necha kunlik muddatda yuborilishi kerak?",
+   "v": 5,
+   "mn": 1,
+   "mx": 15,
+   "tol": 0,
+   "e": "Bunday ariza vakolatli organga ko‘pi bilan 5 kunlik muddatda yuboriladi va bu haqda arizachiga xabar beriladi; muddat vakolatli organda ro‘yxatga olingan kundan hisoblanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 46-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-06-46",
+   "tur": "sl",
+   "q": "Organ Xudoyberdiyev Anvarga arizadagi xatoni tuzatish uchun Qonundagi eng kam muddatni berdi. Anvarning iltimosiga ko‘ra organ bu muddatni ham Qonundagi eng kam miqdorga uzaytirdi. Maxsus qoida yo‘q. Anvarga jami necha ish kuni berilgan?",
+   "v": 10,
+   "mn": 2,
+   "mx": 30,
+   "tol": 0,
+   "e": "Xatoni bartaraf etish muddati kamida 5 ish kuni bo‘ladi, iltimosnomaga binoan u yana kamida 5 ish kuniga uzaytiriladi. Shunday qilib, eng kam miqdorlarda jami 10 ish kuni beriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 45-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-06-47",
+   "tur": "tr",
+   "q": "Arizaviy ma’muriy ish yuritishning boshlang‘ich bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Arizachi organdan ariza namunasi va zarur axborotni oladi",
+    "Arizachi arizani imzolab, ma’muriy organga beradi",
+    "Ariza ro‘yxatdan o‘tkaziladi va ish yuritish boshlanadi",
+    "Ish mazmunan ko‘rib chiqilib, ma’muriy hujjat qabul qilinadi"
+   ],
+   "e": "Arizachi avval organdan ariza shakli, mazmuni va hujjatlar ro‘yxati haqida axborot oladi, so‘ng imzolangan arizani beradi. Ish yuritish ariza ro‘yxatdan o‘tkazilgan paytdan boshlanadi va ish ko‘rib chiqilgach hujjat qabul qilinadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 44-modda 1-qism, 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 41-modda 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-06-48",
+   "tur": "tr",
+   "q": "Ma’muriy organ tashabbusi bilan boshlanadigan ish yuritish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Organ ish boshlash uchun asos bo‘ladigan holatni aniqlaydi",
+    "Adresat ish boshlanganidan tegishli tarzda xabardor qilinadi",
+    "Adresatga holatlar yuzasidan fikr bildirish imkoniyati beriladi",
+    "Ma’muriy hujjat qabul qilinadi",
+    "Adresat hujjatdan xabardor qilinib, hujjat kuchga kiradi"
+   ],
+   "e": "Tashabbusli ish yuritish adresat tegishli tarzda xabardor qilingan paytdan boshlanadi; hujjat qabul qilishdan oldin unga fikr bildirish imkoniyati beriladi. Qabul qilingan hujjat adresat undan xabardor qilingan paytdan kuchga kiradi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 41-modda 3-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 9-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 55-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-06-49",
+   "tur": "tr",
+   "q": "Quyidagi muddatlarni eng qisqasidan eng uzuniga qarab joylashtiring.",
+   "o": [
+    "Kelib tushgan arizani ro‘yxatdan o‘tkazish muddati",
+    "To‘xtatib turish haqidagi xabarni yuborish muddati",
+    "Arizani vakolatli organga yuborish muddati",
+    "Arizaviy ishni ko‘rib chiqishning umumiy muddati"
+   ],
+   "e": "Ariza kelib tushgan kunning o‘zida ro‘yxatga olinadi, to‘xtatib turish haqidagi xabar 1 ish kuni ichida yuboriladi. Ariza vakolatli organga ko‘pi bilan 5 kunda yuboriladi, ishni ko‘rishning umumiy muddati esa 30 ish kunidan oshmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 37-modda 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 46-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-06-50",
+   "tur": "tr",
+   "q": "Arizada to‘g‘rilash mumkin bo‘lgan xato aniqlangandagi harakatlarni to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Organ arizada to‘g‘rilash mumkin bo‘lgan xatoni aniqlaydi",
+    "Arizachiga xatoni tuzatish uchun imkoniyat va muddat beriladi",
+    "Arizachi xatoni tuzatib, organga taqdim etadi",
+    "Organ ishni mazmunan ko‘rib chiqib, hujjat qabul qiladi"
+   ],
+   "e": "Xato aniqlangach organ arizachiga uni to‘g‘rilash uchun imkoniyat va muddat beradi. Arizachi xatoni tuzatgach, ish mazmunan ko‘rib chiqilib, ma’muriy hujjat qabul qilinadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 45-modda 1-qism, 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "mah1-06-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Navoiy viloyatidagi «Zarafshon Agro» MChJ o‘simliklarni himoya qilish vositalari bilan savdo qilish uchun ruxsatnoma so‘rab vakolatli boshqarmaga ariza berdi. Ilovada qonunchilikka ko‘ra talab qilinadigan va usiz ruxsatnoma berib bo‘lmaydigan ombor pasporti yo‘q edi; bu hujjat jamiyatning o‘zida saqlanadi. Boshqarma jamiyat direktori Haydarov Otabekka pasportni 3 ish kunida taqdim etishni yozma ravishda talab qildi. Otabek pasport qayta rasmiylashtirilayotganini aytib, muddatni uzaytirishni so‘radi. Boshqarma iltimosni rad etdi va 3 ish kuni o‘tgach arizani qanoatlantirishni rad etish to‘g‘risida qaror chiqardi. Maxsus qonunchilikda boshqa muddat belgilanmagan.",
+   "savollar": [
+    "Boshqarma ombor pasportini taqdim etish uchun bergan muddat Qonunga mosmi?",
+    "Uzaytirish iltimosini rad etish va arizani qanoatlantirmaslik to‘g‘risidagi qaror qanday baholanadi?"
+   ],
+   "irac": {
+    "muammo": "Usiz ma’muriy hujjat qabul qilib bo‘lmaydigan hujjat yetishmaganda organ arizachiga qancha muddat berishi kerak va arizachining iltimosnomasiga ko‘ra bu muddatni uzaytirishi shartmi?",
+    "norma": "Qonunning 45-moddasiga ko‘ra, arizaga ilovada qonunchilikka binoan talab qilinadigan hujjat bo‘lmasa va usiz ma’muriy hujjatni qabul qilish imkoni bo‘lmasa, organ arizachiga yetishmayotgan hujjatni taqdim etish imkoniyatini muddat belgilagan holda beradi. Bu muddat, qonunchilikda boshqacha qoida bo‘lmasa, 5 ish kunidan kam bo‘lmasligi lozim; organ arizachining iltimosnomasiga binoan uni 5 ish kunidan kam bo‘lmagan muddatga uzaytirishi kerak. Bu vaqtda ish yuritish muddatining o‘tishi to‘xtatib turiladi.",
+    "tahlil": "Ombor pasporti qonunchilikka ko‘ra talab qilinadi va usiz ruxsatnoma berib bo‘lmaydi, demak boshqarma jamiyatga uni taqdim etish imkoniyatini berishi shart edi; imkoniyat berilgani to‘g‘ri. Biroq 3 ish kuni Qonundagi eng kam 5 ish kunlik muddatdan kam, maxsus qoida esa yo‘q. Otabek muddatni uzaytirishni iltimos qilgan; Qonun bu holda «uzaytirishi kerak» deydi, ya’ni masala boshqarma ixtiyorida emas. Iltimosni rad etib, qisqartirilgan muddat o‘tishi bilan arizani rad etish arizachini Qonun kafolatlagan imkoniyatdan mahrum qilgan. Pasport jamiyatning o‘zida bo‘lgani sababli uni boshqarma idoralararo hamkorlik orqali olishi kerak degan masala bu yerda tug‘ilmaydi.",
+    "xulosa": "1) Muddat Qonunga mos emas: u kamida 5 ish kuni bo‘lishi kerak edi. 2) Uzaytirish iltimosini rad etish noqonuniy, boshqarma muddatni kamida 5 ish kuniga uzaytirishi shart edi; shu sababli qisqartirilgan muddat o‘tgach chiqarilgan rad etish qarori protsessual qoidalar buzilgan holda qabul qilingan va ustidan shikoyat qilinishi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Huquqiy masala savol shaklida to‘g‘ri aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qo‘llanadigan norma va uning belgilari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Fabuladagi har bir fakt norma belgilari bilan birma-bir solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Barcha savollarga asoslangan aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 45-modda 2-qism, 3-qism, 4-qism"
+  },
+  {
+   "id": "mah1-06-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Qarshi shahrida yashovchi Murodova Sevara nodavlat bolalar sport seksiyasi faoliyati uchun ruxsatnoma so‘rab arizani 2-sentabrda shahar hokimligiga berdi, ariza shu kuni ro‘yxatga olindi. Hokimlik bu masala viloyat sport boshqarmasi vakolatiga kirishini aniqlab, arizani 12-sentabrda boshqarmaga yubordi va shu kuni Sevaraga xabar berdi. Hokimlikdagi ish yuritish tugatildi. Boshqarmada ariza 15-sentabrda kelib tushib, ro‘yxatga olindi. Boshqarma ma’muriy hujjatni ariza ro‘yxatga olinganidan 27 ish kuni o‘tib qabul qildi. Sevara «ariza bergan kunimdan 30 ish kunidan ko‘p vaqt o‘tdi» deb muddat buzilganini aytmoqda. Maxsus muddat belgilanmagan.",
+   "savollar": [
+    "Sport boshqarmasi ish yuritish muddatini buzganmi?",
+    "Shahar hokimligi arizani yuborishda Qonun talablariga rioya qilganmi?"
+   ],
+   "irac": {
+    "muammo": "Ariza taalluqliligi bo‘yicha qayta yuborilganda ish yuritish muddati qaysi kundan hisoblanadi va vakolatsiz organ arizani vakolatli organga qanday muddatda yuborishi kerak?",
+    "norma": "Qonunning 36-moddasiga ko‘ra, qonunchilikda boshqacha qoida bo‘lmasa, organ ariza ro‘yxatga olingan kundan e’tiboran 30 ish kunidan kechiktirmay hujjat qabul qiladi; ariza vakolatli organga qayta yuborilgan bo‘lsa, muddat ish shu organga kelib tushib, ro‘yxatga olingan kundan e’tiboran o‘ta boshlaydi. 46-moddaga ko‘ra vakolatsiz organga kelib tushgan ariza vakolatli organga ko‘pi bilan 5 kunlik muddatda yuboriladi va bu haqda arizachiga xabar beriladi. 39-moddaga ko‘ra ish vakolatli organga qayta yuborilgan bo‘lsa, avvalgi organdagi ish yuritish tugatiladi.",
+    "tahlil": "Sevara muddatni hokimlikka ariza bergan kundan hisoblamoqda, lekin ariza qayta yuborilgan, shuning uchun boshqarma uchun muddat ariza boshqarmada ro‘yxatga olingan 15-sentabrdan o‘tadi. Shu kundan 27 ish kuni o‘tib hujjat qabul qilingan, bu 30 ish kunidan kam, maxsus muddat esa yo‘q. Hokimlik arizani 2-sentabrda ro‘yxatga olib, faqat 12-sentabrda, ya’ni 10 kundan so‘ng yuborgan; bu 5 kunlik muddatdan ortiq. Sevaraga xabar berilgani va hokimlikdagi ish yuritish tugatilgani Qonunga mos, ammo muddat buzilishi bu kamchilikni bartaraf etmaydi. Hokimlikning kechikishi boshqarmaning muddatini qisqartirmaydi, u alohida qoidabuzarlikdir.",
+    "xulosa": "1) Boshqarma muddatni buzmagan: muddat ariza boshqarmada ro‘yxatga olingan kundan hisoblanadi va 27 ish kuni 30 ish kunlik muddat doirasida. 2) Hokimlik arizani ko‘pi bilan 5 kunda yuborish talabini buzgan (10 kun o‘tgan); xabar berish va ish yuritishni tugatish talablari bajarilgan. Sevara hokimlikning kechiktirishi ustidan alohida shikoyat qilishi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Huquqiy masala savol shaklida to‘g‘ri aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qo‘llanadigan norma va uning belgilari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Fabuladagi har bir fakt norma belgilari bilan birma-bir solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Barcha savollarga asoslangan aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 1-qism, 5-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 46-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 39-modda 1-qism"
+  },
+  {
+   "id": "mah1-06-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Farg‘ona shahrida yashovchi Ibragimova Muhayyo ko‘p qavatli uyning 1-qavatidagi xonadonini do‘konga aylantirish uchun ruxsat so‘rab shahar hokimligiga ariza berdi. Qabulxona xodimi arizani «mahalla raisining tavsiyanomasi yo‘q» deb ro‘yxatga olmadi; bunday hujjat qonunchilikda nazarda tutilmagan. Muhayyo ertasi kuni tavsiyanomani olib kelgach, ariza ro‘yxatga olindi. Ko‘rib chiqish jarayonida hokimlik undan kadastr agentligi hududiy bo‘linmasidagi ko‘chmas mulk ko‘chirmasini olib kelishni talab qildi; qonunchilikda bu ko‘chirmani arizachi taqdim etishi nazarda tutilmagan. Shuningdek, arizada yashash manzilidagi xonadon raqami xato yozilgani aniqlandi va hokimlik uni tuzatish uchun 2 ish kuni berdi. Muhayyo ko‘chirmani ololmadi, xatoni esa 4-ish kunida tuzatdi. Hokimlik «ariza talablarga javob bermaydi» deb ruxsat berishni rad etdi.",
+   "savollar": [
+    "Arizani ro‘yxatga olmaslik va tavsiyanoma talab qilish qonuniymi?",
+    "Ko‘chirmani talab qilish va xatoni tuzatish uchun berilgan muddat Qonunga mosmi?",
+    "Rad etish to‘g‘risidagi qaror qanday baholanadi?"
+   ],
+   "dastlabki_xulosa": "Hokimlik bir nechta protsessual qoidani buzgan: arizani ro‘yxatga olishni rad etish va ortiqcha hujjat talab qilish taqiqlangan, ko‘chirmani hokimlik o‘zi olishi, xatoni tuzatish uchun esa kamida 5 ish kuni berishi kerak edi; shu sababli rad etish qarori asossiz.",
+   "irac": {
+    "muammo": "Ma’muriy organ arizani qonunchilikda nazarda tutilmagan hujjat yo‘qligi sababli ro‘yxatga olmasligi, boshqa organdagi hujjatni arizachidan talab qilishi, xatoni tuzatish uchun 2 ish kuni berishi va shu asoslarda arizani rad etishi qonuniymi?",
+    "norma": "Kelib tushgan ariza o‘sha kuni ro‘yxatdan o‘tkazilishi lozim, ro‘yxatdan o‘tkazishni rad etishga yo‘l qo‘yilmaydi (43-modda 1-qism, 2-qism). Organ arizachidan qonunchilikda nazarda tutilmagan axborot yoki hujjatlarni talab qilishga haqli emas (42-modda 5-qism). «Bir darcha» prinsipiga ko‘ra boshqa organlardagi hujjatlarni organ idoralararo hamkorlik orqali o‘zi oladi (14-modda). To‘g‘rilash mumkin bo‘lgan xato uchun organ imkoniyat va kamida 5 ish kunlik muddat beradi, bu vaqtda ish yuritish muddati to‘xtatib turiladi (45-modda 1-qism, 3-qism, 4-qism). Vijdonan harakat qilgan shaxsning rasmiy talabga rioya etmagani, agar ishni mazmunan to‘g‘ri hal qilishga to‘sqinlik qilmasa, nomuvofiq hujjat qabul qilishga asos bo‘lmaydi (12-modda 2-qism).",
+    "tahlil": "Tavsiyanoma qonunchilikda nazarda tutilmagan, demak uni talab qilish 42-moddaning 5-qismiga zid; uning yo‘qligi sababli arizani ro‘yxatga olmaslik esa 43-moddani buzgan, ariza kelgan kuniyoq ro‘yxatga olinishi kerak edi. Ko‘chirma kadastr agentligi bo‘linmasida, ya’ni boshqa organda saqlanadi va qonunchilikda uni arizachi taqdim etishi nazarda tutilmagan; shuning uchun hokimlik uni idoralararo hamkorlik orqali o‘zi olishi lozim edi va Muhayyo uni ololmagani rad etishga asos bo‘lmaydi. Xonadon raqamidagi xato tuzatish mumkin bo‘lgan xato; hokimlik imkoniyat bergani to‘g‘ri, ammo 2 ish kuni Qonundagi eng kam 5 ish kunidan kam. Muhayyo xatoni 4-ish kunida, ya’ni Qonuniy eng kam muddat ichida tuzatgan, shuning uchun uni muddatni o‘tkazib yuborgan deb bo‘lmaydi. Rad etish faqat rasmiy va noqonuniy talablarga asoslangan, ish mazmunan ko‘rilmagan; bu byurokratik rasmiyatchilikka yo‘l qo‘yilmasligi prinsipiga ham zid.",
+    "xulosa": "1) Arizani ro‘yxatga olmaslik va tavsiyanoma talab qilish noqonuniy. 2) Ko‘chirmani hokimlik o‘zi olishi kerak edi; xatoni tuzatish muddati kamida 5 ish kuni bo‘lishi lozim edi va Muhayyo xatoni shu muddat ichida tuzatgan. 3) Rad etish qarori protsessual qoidalarni buzgan holda, mazmunan asossiz qabul qilingan; u ma’muriy shikoyat yoki sud tartibida bekor qilinishi mumkin, dastlabki xulosa tasdiqlanadi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Asosiy savolga dastlabki javob aniq bayon etilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Barcha huquqiy masalalar savol shaklida aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Har bir masalaga tegishli normalar to‘g‘ri tanlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Faktlar normalar bilan solishtirilgan, normalar o‘zaro nisbati ko‘rsatilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Yakuniy xulosa (C)",
+     "mezon": "Dastlabki xulosa tasdiqlangan yoki aniqlashtirilgan, barcha savollarga javob berilgan",
+     "ball": 1
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 1-qism, 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 5-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 14-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 45-modda 1-qism, 3-qism, 4-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 12-modda 2-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Ma’muriy ish yuritishni boshlash asoslari",
+   "tarif": "Manfaatdor shaxsning arizasi (shikoyati) yoki ma’muriy organning tashabbusi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 41-modda 1-qism"
+  },
+  {
+   "atama": "Arizaviy ish yuritishning boshlanishi",
+   "tarif": "Ariza asosidagi ish yuritish ariza ma’muriy organda ro‘yxatdan o‘tkazilgan paytdan boshlangan hisoblanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 41-modda 2-qism"
+  },
+  {
+   "atama": "Tashabbusli ish yuritishning boshlanishi",
+   "tarif": "Organ tashabbusi bilan boshlangan ish yuritish adresat tegishli tarzda xabardor qilingan paytdan boshlangan hisoblanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 41-modda 3-qism"
+  },
+  {
+   "atama": "Ish yuritishning umumiy muddati",
+   "tarif": "Qonunchilikda boshqacha qoida bo‘lmasa, mumkin qadar qisqa, ammo 30 ish kunidan kechiktirilmaydigan muddat.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 1-qism"
+  },
+  {
+   "atama": "Muddatni uzaytirish",
+   "tarif": "Ish yuritish muddati qonunda nazarda tutilgan hollarda ma’muriy organ tomonidan uzaytirilishi mumkin.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 3-qism"
+  },
+  {
+   "atama": "Qayta yuborilgan ariza bo‘yicha muddat",
+   "tarif": "Muddat ish vakolatli organga kelib tushib, ro‘yxatga olingan kundan e’tiboran o‘ta boshlaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 5-qism"
+  },
+  {
+   "atama": "Dam olish kunida tugaydigan muddat",
+   "tarif": "Muddat dam olish (bayram) kunida tugasa, shu kundan keyingi ish kuni tugash kuni hisoblanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 7-qism"
+  },
+  {
+   "atama": "Ish yuritishni to‘xtatib turish",
+   "tarif": "Qonunda sanalgan asoslarda organ huquqi bo‘lib, muddatlar o‘tishini to‘xtatadi; xabar 1 ish kuni ichida yuboriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 37-modda 1-qism, 2-qism, 3-qism"
+  },
+  {
+   "atama": "Ish yuritishni tiklash",
+   "tarif": "To‘xtatib turish asoslari bartaraf etilgach ish yuritish tiklanadi va muddatning o‘tishi davom etadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 38-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Arizaning majburiy ma’lumotlari",
+   "tarif": "Organ nomi, arizachi (va vakil) haqidagi ma’lumot, talab, ilovalar ro‘yxati (bo‘lsa) va ariza berilgan sana.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 1-qism"
+  },
+  {
+   "atama": "Ortiqcha talablar taqiqi",
+   "tarif": "Organ arizachidan qonunchilikda nazarda tutilmagan axborot, hujjat talab qilishga va arizaga bunday talab qo‘yishga haqli emas.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 5-qism"
+  },
+  {
+   "atama": "Elektron ariza",
+   "tarif": "Unda arizachining elektron manzili va yagona identifikatori, nazarda tutilgan hollarda ERI va boshqa rekvizitlar ko‘rsatiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 6-qism"
+  },
+  {
+   "atama": "Elektron manzilning ko‘rsatilishi",
+   "tarif": "Arizachining xabarlarni axborot tizimi orqali qabul qilishga bo‘lgan roziligi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 7-qism"
+  },
+  {
+   "atama": "Og‘zaki ariza",
+   "tarif": "Jismoniy va yuridik shaxslarga ruxsat etilgan ariza shakli; qonunchilikda to‘g‘ridan-to‘g‘ri taqiqlangan hollar bundan mustasno.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 8-qism"
+  },
+  {
+   "atama": "Arizani ro‘yxatdan o‘tkazish",
+   "tarif": "Kelib tushgan kunning o‘zida amalga oshiriladi, arizachiga tasdiqlovchi belgi beriladi; rad etishga yo‘l qo‘yilmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Xatolarni bartaraf etish muddati",
+   "tarif": "Organ beradigan, kamida 5 ish kunlik muddat; iltimosnoma bo‘yicha yana kamida 5 ish kuniga uzaytiriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 45-modda 3-qism"
+  },
+  {
+   "atama": "Arizani taalluqliligi bo‘yicha yuborish",
+   "tarif": "Vakolatsiz organga kelgan ariza vakolatli organga ko‘pi bilan 5 kunda yuboriladi, arizachiga xabar beriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 46-modda"
+  },
+  {
+   "atama": "«Bir darcha» prinsipi",
+   "tarif": "Organ boshqa organlardagi zarur hujjat va ma’lumotlarni manfaatdor shaxs ishtirokisiz, idoralararo hamkorlik orqali o‘zi oladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 14-modda"
+  },
+  {
+   "atama": "Ariza uchun yig‘im",
+   "tarif": "Qonunda belgilangan tartibda undiriladigan to‘lov; miqdori organning ishni ko‘rishdagi xarajatlari doirasida belgilanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 40-modda 3-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "mah1-06-S1",
+   "vaziyat": "Soliqdan qarzdorligi bor Xolmatov Sanjar tuman hokimligiga tashqi reklama joylashtirish uchun ruxsatnoma so‘rab ariza berdi. Qabulxona xodimi «avval qarzni to‘lang» deb arizani ro‘yxatga olmadi. Sanjar hokimlik harakatsizligi ustidan ma’muriy sudga murojaat qildi.",
+   "variantlar": [
+    "Hokimlik harakati qonunga zid: arizani ro‘yxatdan o‘tkazishni rad etishga yo‘l qo‘yilmaydi",
+    "Hokimlik harakati qonuniy: soliq qarzi bor shaxsning arizasi ro‘yxatga olinmaydi",
+    "Hokimlik harakati qonuniy, agar rad etish sababi Sanjarga yozma tushuntirilgan bo‘lsa"
+   ],
+   "c": 0,
+   "izoh": "Kelib tushgan ariza o‘sha kuni ro‘yxatdan o‘tkazilishi kerak va ro‘yxatdan o‘tkazishni rad etishga hech qanday asosda yo‘l qo‘yilmaydi. Soliq qarzi masalasi, agar qonunchilikda ahamiyatga ega bo‘lsa, ish mazmunan ko‘rilayotganda baholanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 1-qism, 2-qism"
+  },
+  {
+   "id": "mah1-06-S2",
+   "vaziyat": "Hokimlik Abdullayeva Mohinurning arizasi bo‘yicha ish yuritish muddatining oxirgi kuni hokimlik uchun dam olish kuni bo‘lgan shanbaga to‘g‘ri keldi. Hokimlik hujjatni undan keyingi dushanba kuni (ish kuni) qabul qildi. Mohinur muddat o‘tkazib yuborilganini aytib, sudga murojaat qildi.",
+   "variantlar": [
+    "Muddat buzilgan: hujjat shanbadan oldingi juma kuni qabul qilinishi kerak edi",
+    "Muddat buzilmagan: dam olish kunida tugagan muddat keyingi ish kunida tugaydi",
+    "Muddat buzilgan: dam olish kunlari muddatning tugash kunini o‘zgartirmaydi"
+   ],
+   "c": 1,
+   "izoh": "Ish yuritish muddati dam olish (bayram) kunida tugasa, shu kundan keyingi ish kuni muddatning tugash kuni hisoblanadi. Dushanba kuni qabul qilingan hujjat muddat ichida qabul qilingan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 7-qism"
+  },
+  {
+   "id": "mah1-06-S3",
+   "vaziyat": "Sanitariya boshqarmasi Yoqubov Bahodirning arizasini ilovada usiz qaror qabul qilib bo‘lmaydigan laboratoriya xulosasi yo‘qligi sababli ariza kelgan kuniyoq rad etdi. Xulosa Bahodir buyurtma bergan xususiy laboratoriyada tayyorlangan va uning o‘zida bor edi. Bahodirga uni taqdim etish imkoniyati berilmagan.",
+   "variantlar": [
+    "Rad etish qonuniy: to‘liq bo‘lmagan ariza bo‘yicha organ darhol rad etishga haqli",
+    "Rad etish noqonuniy: organ xulosani laboratoriyadan idoralararo tartibda o‘zi olishi kerak edi",
+    "Rad etish noqonuniy: organ yetishmayotgan hujjatni taqdim etish uchun muddat berishi kerak edi"
+   ],
+   "c": 2,
+   "izoh": "Usiz ma’muriy hujjat qabul qilib bo‘lmaydigan hujjat yetishmasa, organ arizachiga uni taqdim etish imkoniyatini kamida 5 ish kunlik muddat bilan berishi kerak. Xususiy laboratoriya ma’muriy organ emas, shuning uchun idoralararo hamkorlik qoidasi bu yerda qo‘llanmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 45-modda 2-qism, 3-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 14-modda"
+  },
+  {
+   "id": "mah1-06-S4",
+   "vaziyat": "Yer uchastkasini ijaraga olish to‘g‘risidagi arizani ko‘rayotgan tuman hokimligi Saidov Jamshiddan davlat soliq xizmati organidan qarzi yo‘qligi haqida ma’lumotnoma olib kelishni talab qildi va olib kelinmagani uchun arizani qanoatlantirishni rad etdi. Qonunchilikda bu ma’lumotnomani arizachi taqdim etishi nazarda tutilmagan.",
+   "variantlar": [
+    "Hokimlik noto‘g‘ri: ma’lumotnomani idoralararo hamkorlik orqali o‘zi olishi kerak edi",
+    "Hokimlik to‘g‘ri: zarur ma’lumotnomani arizachi o‘zi taqdim etishi shart",
+    "Hokimlik to‘g‘ri: ma’lumotnomasiz ishni ko‘rish mumkin bo‘lmagan"
+   ],
+   "c": 0,
+   "izoh": "«Bir darcha» prinsipiga ko‘ra boshqa organlardagi hujjat va ma’lumotlarni ma’muriy organ manfaatdor shaxs ishtirokisiz o‘zi oladi. Qonunchilikda nazarda tutilmagan hujjatni arizachidan talab qilish ham taqiqlangan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 14-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 5-qism"
+  },
+  {
+   "id": "mah1-06-S5",
+   "vaziyat": "«Baraka Savdo» MChJ arizasi ro‘yxatga olinganidan 12 ish kuni o‘tib, jamiyat boshqa jamiyatga qo‘shib olinib, qayta tashkil etildi va organ ish yuritishni to‘xtatib turdi. Huquqiy voris 40 ish kunidan so‘ng ishda ishtirok eta boshladi, ish yuritish shu kuni tiklandi va 15 ish kunidan keyin hujjat qabul qilindi. Huquqiy voris direktori Musayev Rustam «ariza ro‘yxatga olinganidan 67 ish kuni o‘tdi» deb muddat buzilganini da’vo qilmoqda.",
+   "variantlar": [
+    "Muddat buzilgan: ariza ro‘yxatga olinganidan 67 ish kuni o‘tgan",
+    "Muddat buzilgan: qayta tashkil etish ish yuritishni tugatishga asos edi",
+    "Muddat buzilmagan: to‘xtatib turilgan davr hisobga olinmaydi, 27 ish kuni o‘tgan"
+   ],
+   "c": 2,
+   "izoh": "Ishtirok etayotgan yuridik shaxs qayta tashkil etilganda organ ish yuritishni to‘xtatib turishga haqli va bu muddat o‘tishini to‘xtatadi; tugatish esa huquqiy vorislikka yo‘l qo‘yilmaydigan holatga xos. Tiklangan kundan muddat davom etadi: 12 va 15 ish kuni jami 27 ish kuni bo‘lib, 30 ish kunlik muddat buzilmagan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 37-modda 1-qism, 3-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 38-modda 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 39-modda 1-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "mah1-06-M1",
+   "topshiriq": "Ish yuritishdagi holatni Qonunda nazarda tutilgan harakat bilan moslashtiring.",
+   "juftlar": [
+    [
+     "So‘ralgan ruxsatnomani boshqa idora beradi",
+     "Arizani vakolatli organga yuborish"
+    ],
+    [
+     "Arizada uy manzili xato yozilgan, uni tuzatish mumkin",
+     "Arizachiga imkoniyat va muddat berish"
+    ],
+    [
+     "Shu organ ayni talab va asos bo‘yicha avval qaror chiqargan, ariza takror berildi",
+     "Ish yuritishni tugatish"
+    ],
+    [
+     "Fuqaroning talabi bilan ekspertiza tayinlandi",
+     "Ish yuritishni to‘xtatib turish"
+    ],
+    [
+     "Ish to‘xtatilishiga sabab bo‘lgan sud qarori chiqdi",
+     "Ish yuritishni tiklash"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 46-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 45-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 39-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 37-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 38-modda 1-qism"
+  },
+  {
+   "id": "mah1-06-M2",
+   "topshiriq": "Protsessual harakatni Qonundagi muddati bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Kelib tushgan arizani ro‘yxatdan o‘tkazish",
+     "O‘sha kunning o‘zida"
+    ],
+    [
+     "Arizani vakolatli organga yuborish",
+     "Ko‘pi bilan 5 kunlik muddatda"
+    ],
+    [
+     "Xatoni tuzatish uchun organ beradigan muddat",
+     "Kamida 5 ish kuni"
+    ],
+    [
+     "Ish yuritishni tiklash haqidagi xabarnomani yuborish",
+     "1 ish kuni ichida"
+    ],
+    [
+     "Arizaviy ishni ko‘rib chiqishning umumiy muddati",
+     "30 ish kunidan kechiktirmay"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 46-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 45-modda 3-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 38-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 1-qism"
+  },
+  {
+   "id": "mah1-06-M3",
+   "topshiriq": "Ariza berilish holatini unga qo‘yiladigan maxsus talab bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Advokat mijoz nomidan bergan ariza",
+     "Ishonchnomaning ko‘chirma nusxasi ilova qilinadi"
+    ],
+    [
+     "Interaktiv portal orqali yuborilgan ariza",
+     "Elektron manzil va yagona identifikator ko‘rsatiladi"
+    ],
+    [
+     "NNT qonunda nazarda tutilgan holda nogironligi bo‘lgan fuqaro uchun bergan ariza",
+     "O‘sha fuqaroning F.I.Sh. va manzili ko‘rsatiladi"
+    ],
+    [
+     "Yozishni bilmaydigan fuqaroning so‘zlab bergan talabi",
+     "Qonunchilikda to‘g‘ridan-to‘g‘ri taqiqlanmagan hollarda qabul qilinadi"
+    ]
+   ],
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 2-qism, 3-qism, 6-qism, 8-qism"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "mah1-06-B1",
+   "matn": "Manfaatdor shaxsning arizasi (shikoyati) yoki ma’muriy organning ___ ma’muriy ishni boshlash uchun asos bo‘ladi.",
+   "javob": [
+    "tashabbusi"
+   ],
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 41-modda 1-qism"
+  },
+  {
+   "id": "mah1-06-B2",
+   "matn": "Ma’muriy organda arizani ro‘yxatdan o‘tkazishni ___ yo‘l qo‘yilmaydi.",
+   "javob": [
+    "rad etishga"
+   ],
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 2-qism"
+  },
+  {
+   "id": "mah1-06-B3",
+   "matn": "Arizada elektron manzilning ko‘rsatilganligi arizachining xabarlarni axborot tizimi orqali qabul qilishga bo‘lgan ___.",
+   "javob": [
+    "roziligidir"
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 42-modda 7-qism"
+  },
+  {
+   "id": "mah1-06-B4",
+   "matn": "Ma’muriy ish yuritish muddatining o‘tishi xatolarni bartaraf etish va yetishmayotgan hujjatlarni taqdim etish vaqtida ___.",
+   "javob": [
+    "to‘xtatib turiladi"
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 45-modda 4-qism"
+  },
+  {
+   "id": "mah1-06-B5",
+   "matn": "Ma’muriy ish yuritishni to‘xtatib turish ma’muriy ish yuritish muddatlari o‘tishining ___ olib keladi.",
+   "javob": [
+    "to‘xtashiga"
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 37-modda 3-qism"
+  }
+ ]
+}

@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
 import { readFileSync } from 'node:fs';
 import { Store } from '../src/store.mjs';
-import { session } from '../src/sayt.mjs';
+import { session, topics } from '../src/sayt.mjs';
 
 const D = new DatabaseSync(':memory:');
 D.exec(readFileSync(new URL('../schema.sql', import.meta.url), 'utf8'));
@@ -165,8 +165,10 @@ assert.deepEqual(
 await so('web.live.next', { token: T, code });
 let s = await so('live.state', { code, host: 1, token: T });
 assert.equal(s.ph, 'dg');
-assert.equal(s.savol.length, 20, 'mavzuning hamma savoli');
-assert.deepEqual(s.ogzaki, [20], 'og‘zaki savol alohida');
+// 17.12: mavzu savollari soni yangi bazadan (src/baza.mjs) — qattiq son o'rniga bankdan
+const M13 = Math.min(40, topics('jh').find(x => x.t === 'm13').mc.length);
+assert.equal(s.savol.length, M13, 'mavzuning hamma savoli');
+assert.deepEqual(s.ogzaki, [M13], 'og‘zaki savol alohida');
 for (const _ of [1, 2]) {
   assert.ok((await so('web.live.pick', { token: T, code, i: 3, pts: 300 })).ok);
   s = await so('live.state', { code, host: 1, token: T });
