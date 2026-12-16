@@ -1,6 +1,6 @@
 // 17.12.2026: tayyor ma'ruza qolipi — M13 «Jinoiy javobgarlikdan ozod qilish» (JK 64–68), Sultan: Studiyada boshqa darslardek tursin.
 // Manba: M13 v3 taqdimoti (16.12.2026). Ma'ruza vositalari: M12 slaydlar, mp4 video (public/video/m13), Siz sudyasiz, shartlar, qaror daraxti, Duel turnir.
-// 34 ta so'rov (taqdimot savollari + Siz sudyasiz), 30 ta o'yin savoli (kechagi seminardagidan boshqa). Generator: loyiha fayllari maruza-m13/studiya_qolip.py
+// 37 ta so'rov (taqdimot savollari + Siz sudyasiz), 30 ta o'yin savoli (kechagi seminardagidan boshqa). Generator: loyiha fayllari maruza-m13/studiya_qolip.py
 export default {
  "nm": "Jinoiy javobgarlikdan ozod qilish · ma'ruza",
  "set": "jh-m13",
@@ -138,17 +138,17 @@ export default {
     },
     {
      "k": "vz",
-     "no": "VAZIYAT 1",
-     "h": "Dalolatchi uchun muddat qachon boshlanadi?",
-     "txt": "«D» 2018-yil martda «B» ni o‘g‘irlikka og‘dirdi.\n«B» o‘g‘irlikni faqat 2019-yil yanvarda qildi.\n«D» uchun muddat qaysi kundan sanaladi?",
+     "no": "VAZIYAT 1 · «Kamera buzuq»",
+     "h": "Dalolatchi uchun soat qachon yuradi?",
+     "txt": "**2018-yil mart.** Dilshod do‘sti Bekzodga: «Omborda kamera buzuq, olib ketaver» deb uni o‘g‘irlikka ko‘ndirdi.\n**2019-yil yanvar.** Bekzod ancha ikkilanib yurdi va faqat shunda o‘g‘irladi.\nDilshod: «Jinoyat 2019-yilda bo‘lgan — men uchun muddat ham o‘shandan».",
      "img": "/rasm/maruza/m13/r8.webp"
     },
     {
      "k": "q",
-     "q": "«D» uchun muddat qachondan sanaladi?",
+     "q": "Dilshod (dalolatchi) uchun muddat qachondan sanaladi?",
      "o": [
-      "2018-yil martdan",
-      "2019-yil yanvardan",
+      "2018-yil martdan — og‘dirgan paytdan",
+      "2019-yil yanvardan — o‘g‘irlik kunidan",
       "Ish qo‘zg‘atilgan kundan"
      ],
      "c": 0
@@ -167,17 +167,17 @@ export default {
     },
     {
      "k": "vz",
-     "no": "VAZIYAT 2",
-     "h": "Yashiringan shaxs: muddat qachon tugaydi?",
-     "txt": "2020-yil 1-mart: «A» uncha og‘ir bo‘lmagan jinoyat qildi (muddat — 4 yil).\n2021-yil 1-mart: ayblanuvchi bo‘lgach, yashirindi.\n2023-yil 1-mart: ushlandi.\nMuddat qaysi kuni tugaydi?"
+     "no": "VAZIYAT 2 · «Moskvadagi ikki yil»",
+     "h": "To‘rt yil o‘tdimi?",
+     "txt": "**2020-yil 1-mart.** Akmal uncha og‘ir bo‘lmagan jinoyat qildi (muddat — 4 yil).\n**2021-yil 1-mart.** Ayblanuvchi bo‘lgach, Moskvaga qochdi va familiyasini o‘zgartirdi.\n**2023-yil 1-mart.** Qaytib keldi va o‘zi arz qildi.\nAdvokat: «2024-yil martda 4 yil to‘ladi — ishni yoping!»"
     },
     {
      "k": "q",
-     "q": "Tergovdan yashiringan 2 yil muddatga kiradimi?",
+     "q": "Akmal uchun muddat qachon tugaydi?",
      "o": [
-      "Ha",
-      "Yo‘q",
-      "Yarmi"
+      "2024-yil 1-mart — advokat haq",
+      "2026-yil 1-mart",
+      "Hech qachon — qochgani uchun"
      ],
      "c": 1
     },
@@ -297,10 +297,20 @@ export default {
     },
     {
      "k": "vz",
-     "no": "VAZIYAT 3",
-     "h": "JK 65 bo‘yichami yoki JK 13 bo‘yichami?",
-     "txt": "«K» qo‘riqxonada taqiqlangan joyda baliq ovladi (JK 202).\nTergov vaqtida u yerda baliq tutishga rasman ruxsat berildi.\nAgar qonunda jazo bekor qilinsa-chi?",
+     "no": "VAZIYAT 3 · «Baliqchi Karim»",
+     "h": "Advokat to‘g‘ri aytyaptimi?",
+     "txt": "Karim qo‘riqxonadagi ko‘lda baliq ovladi (JK 202).\nTergov paytida baliq ko‘payib ketgani uchun ko‘lda ovga **rasman ruxsat** berildi. Kodeksdagi 202-modda esa o‘zgarmadi.\nAdvokat: «Endi bu jinoyat emas — JK 13 bo‘yicha ish yopilsin!»",
      "img": "/rasm/maruza/m13/r13.webp"
+    },
+    {
+     "k": "q",
+     "q": "Karimni qaysi modda bo‘yicha ozod qilish mumkin?",
+     "o": [
+      "JK 13 — qonun orqaga qaytadi",
+      "JK 65 — sharoit o‘zgargan",
+      "Ozod qilinmaydi"
+     ],
+     "c": 1
     },
     {
      "k": "t",
@@ -344,9 +354,19 @@ export default {
     },
     {
      "k": "vz",
-     "no": "VAZIYAT 4",
-     "h": "Pora bergan shaxs javobgarlikka tortiladimi?",
-     "txt": "Mansabdor «T» dan pora talab qildi.\n«T» porani berdi, 12 kundan so‘ng o‘zi arz qildi va jinoyatni ochishga yordam berdi.\n40 kundan keyin arz qilganida-chi?"
+     "no": "VAZIYAT 4 · «Tezroq bo‘lsin»",
+     "h": "30 sutka hammani qutqaradimi?",
+     "txt": "Toshpo‘lat litsenziya tezroq chiqishi uchun mansabdorga **o‘zi** pul taklif qildi va berdi. Hech kim undan pora so‘ramagan.\n**20-kuni** o‘zi prokuraturaga borib arz qildi, pushaymon bo‘ldi va mansabdorni ushlashga yordam berdi.\nToshpo‘lat: «30 sutka o‘tmadi — men majburiy ozodman!»"
+    },
+    {
+     "k": "q",
+     "q": "Toshpo‘lat JK 211 izohi bo‘yicha majburiy ozod qilinadimi?",
+     "o": [
+      "Ha — 30 sutka ichida arz qildi",
+      "Yo‘q — undan pora so‘rab tovlamachilik qilinmagan",
+      "Ha — pushaymon bo‘ldi, shuning o‘zi yetadi"
+     ],
+     "c": 1
     },
     {
      "k": "q",
@@ -471,9 +491,19 @@ export default {
     },
     {
      "k": "vz",
-     "no": "VAZIYAT 5",
-     "h": "JK 66 yoki JK 66¹?",
-     "txt": "«S» o‘g‘rilik qildi va bir haftadan so‘ng ushlandi; o‘zi arz qilmagan.\nTergovda aybiga iqror bo‘ldi, zararni qopladi, jabrlanuvchi bilan yarashdi.\nQaysi modda bo‘yicha ozod qilish mumkin?"
+     "no": "VAZIYAT 5 · «Kafedagi telefon»",
+     "h": "Pushaymonlikmi yoki yarashuv?",
+     "txt": "Sardor kafeda stol ustidagi telefonni o‘g‘irladi (JK 169, 1-q.). **Ertasi kuni** kamera orqali ushlandi.\nTergovda aybiga iqror bo‘ldi, telefonni qaytardi, uzr so‘radi. Telefon egasi u bilan yarashib, **yozma ariza** berdi.\nSardor: «Men chin ko‘ngildan pushaymonman — JK 66 qo‘llansin!»"
+    },
+    {
+     "k": "q",
+     "q": "Sardorga qaysi modda qo‘llanadi?",
+     "o": [
+      "JK 66 — amalda pushaymonlik",
+      "JK 66¹ — yarashuv",
+      "Hech biri"
+     ],
+     "c": 1
     },
     {
      "k": "t",
@@ -481,17 +511,18 @@ export default {
     },
     {
      "k": "vz",
-     "no": "VAZIYAT 6",
-     "h": "Tuzalgan shaxs javobgarlikka tortiladimi?",
-     "txt": "«M» og‘ir jinoyat qildi (muddat — 8 yil); hukmgacha ruhiy holati buzildi.\nSud tibbiy majburlov chorasini qo‘lladi; 3 yildan so‘ng «M» tuzaldi.\nJavobgarlikka tortiladimi?"
+     "no": "VAZIYAT 6 · «Tuzalgan Murod»",
+     "h": "Kasallik — abadiy himoyami?",
+     "txt": "**2019-yil.** Murod og‘ir jinoyat qildi (muddat — 8 yil).\nHukmgacha ruhiy kasal bo‘lib qoldi; sud tibbiy majburlov chorasini qo‘lladi (JK 67).\n**2022-yil.** Murod butunlay tuzaldi. Qarindoshlari: «Bir marta ozod qilingan — endi tegib bo‘lmaydi».",
+     "img": "/rasm/maruza/m13/r9.webp"
     },
     {
      "k": "q",
-     "q": "Tuzalgan shaxs (JK 67) javobgarlikka tortiladimi?",
+     "q": "Tuzalgan Murod javobgarlikka tortiladimi?",
      "o": [
-      "Muddat o‘tmagan bo‘lsa — ha",
-      "Hech qachon",
-      "Faqat amnistiyada"
+      "Ha — muddat (2027) hali o‘tmagan",
+      "Yo‘q — bir marta ozod qilingan",
+      "Faqat amnistiya bo‘lsa"
      ],
      "c": 0
     },
@@ -532,8 +563,38 @@ export default {
      "img": "/rasm/maruza/m13/s41.webp"
     },
     {
-     "k": "t",
-     "img": "/rasm/maruza/m13/s42.webp"
+     "k": "tb",
+     "h": "Vaziyatlarning javoblari",
+     "cols": [
+      "№",
+      "Javob"
+     ],
+     "rows": [
+      [
+       "1 · Kamera buzuq",
+       "Dilshod uchun muddat **og‘dirgan paytdan** — 2018-yil mart"
+      ],
+      [
+       "2 · Moskvadagi ikki yil",
+       "Qochgan 2 yil hisoblanmaydi — muddat **2026-yil 1-mart**da to‘ladi"
+      ],
+      [
+       "3 · Baliqchi Karim",
+       "Modda o‘zgarmagan, sharoit o‘zgargan — **JK 65** (mumkin), JK 13 emas"
+      ],
+      [
+       "4 · Tezroq bo‘lsin",
+       "Tovlamachilik yo‘q — JK 211 izohi bo‘yicha **majburiy ozod emas**"
+      ],
+      [
+       "5 · Kafedagi telefon",
+       "Jabrlanuvchi bilan yarashgan — **JK 66¹** (yarashuv)"
+      ],
+      [
+       "6 · Tuzalgan Murod",
+       "Tuzaldi, muddat (2027) o‘tmagan — **javobgarlikka tortiladi**"
+      ]
+     ]
     },
     {
      "k": "t",

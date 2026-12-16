@@ -36,7 +36,7 @@ export const fanBelgi = id => belgi(FAN[id] || [4, 'fanlar']);
 /** Tayyor dars qoliplari (Studiya): rang, belgi, filtr turi va 2–3 ta qisqa chip. */
 export const QOLIPLAR = [
   // 17.12: tayyor ma'ruzalar (Ma'ruza vositalari bilan) — hamma ustozga
-  { id: 'm13', nom: 'Javobgarlikdan ozod qilish · ma’ruza', tur: 'maruza', chip: ['4 video', '34 so‘rov', 'Duel turnir'], ...belgi([3, 'tarozi']) },
+  { id: 'm13', nom: 'Javobgarlikdan ozod qilish · ma’ruza', tur: 'maruza', chip: ['4 video', '37 so‘rov', 'Duel turnir'], ...belgi([3, 'tarozi']) },
   { id: 'ozod', nom: 'Javobgarlikdan ozod qilish', tur: 'seminar', chip: ['67 savol', '3 kazus', '80 daqiqa'], ...belgi([6, 'tarozi']) },
   { id: 'jazo', nom: 'Jazo tayinlash darsi', tur: 'seminar', chip: ['80 daq', '6 bo‘lim', 'Kazus'], ...belgi([1, 'tarozi']) },
   { id: 'tergov', nom: 'Tergov seminari', tur: 'seminar', chip: ['Dalillar', 'Ekspertiza', 'Verdikt'], ...belgi([2, 'qidiruv']) },
