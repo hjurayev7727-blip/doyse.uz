@@ -292,9 +292,24 @@
 .dm-slayd__bosh select {
   flex: 1;
 }
-.dm-mavzu { display: grid; gap: 6px; margin-top: 10px; padding: 12px; border-radius: 14px; background: #fff7d6; }
-.dm-mavzu__q { display: grid; grid-template-columns: 1fr 1.4fr; gap: 8px; }
-@media (max-width: 599px) { .dm-mavzu__q { grid-template-columns: 1fr; } }
+.dm-mavzu {
+  display: grid;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 14px;
+  background: #fff7d6;
+}
+.dm-mavzu__q {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 8px;
+}
+@media (max-width: 599px) {
+  .dm-mavzu__q {
+    grid-template-columns: 1fr;
+  }
+}
 
 /* S17 (12.12): AI qadamlari */
 .dm-qadamlar {
@@ -338,34 +353,370 @@
   }
 }
 /* S30: talaba × savol jurnali */
-.dn-jadval__o { overflow-x: auto; }
-.dn-jadval .dn-savol { min-width: 240px; max-width: 420px; }
-.dn-jadval .dn-ism { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; font-weight: 500; }
-.dn-jadval .dn-k { text-align: center; color: var(--xato, #c62828); font-weight: 700; }
-@media (max-width: 600px) { .dn-jadval .dn-savol { min-width: 170px; } }
+.dn-jadval__o {
+  overflow-x: auto;
+}
+.dn-jadval .dn-savol {
+  min-width: 240px;
+  max-width: 420px;
+}
+.dn-jadval .dn-ism {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  white-space: nowrap;
+  font-weight: 500;
+}
+.dn-jadval .dn-k {
+  text-align: center;
+  color: var(--xato, #c62828);
+  font-weight: 700;
+}
+@media (max-width: 600px) {
+  .dn-jadval .dn-savol {
+    min-width: 170px;
+  }
+}
 
 /* 15.12: ulashilgan dars tarkibi */
-.dm-ulash { display: grid; gap: 10px; margin: 16px 0; padding: 0; list-style: none; }
-.dm-ulash li { display: flex; align-items: center; gap: 12px; }
-.dm-ulash small { margin-left: auto; color: var(--matn-2); }
-.dm-bosh__amal .ulash-tug { margin-block: 0; }
+.dm-ulash {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0;
+  padding: 0;
+  list-style: none;
+}
+.dm-ulash li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.dm-ulash small {
+  margin-left: auto;
+  color: var(--matn-2);
+}
+.dm-bosh__amal .ulash-tug {
+  margin-block: 0;
+}
 
 /* 16.12: boshlashdan oldingi tekshiruv */
-.dm-tek-joy:empty { display: none; }
-.dm-tek { list-style: none; margin: 0 0 var(--s3); padding: 0; display: grid; gap: var(--s2); }
-.dm-tek__b { display: flex; align-items: center; gap: var(--s3); width: 100%; min-height: 48px; padding: 10px 14px; border: 0; border-radius: 12px; background: var(--fon); color: var(--matn); font: inherit; text-align: left; text-decoration: none; cursor: pointer; }
-.dm-tek__b::before { content: ''; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--sariq); }
-.dm-tek__b--jiddiy::before { background: var(--xato); }
-.dm-tek__b .ikon { flex: none; margin-left: auto; }
-.dm-tek-nishon { outline: 3px solid var(--sariq); outline-offset: 4px; border-radius: 12px; }
+.dm-tek-joy:empty {
+  display: none;
+}
+.dm-tek {
+  list-style: none;
+  margin: 0 0 var(--s3);
+  padding: 0;
+  display: grid;
+  gap: var(--s2);
+}
+.dm-tek__b {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--fon);
+  color: var(--matn);
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+.dm-tek__b::before {
+  content: "";
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--sariq);
+}
+.dm-tek__b--jiddiy::before {
+  background: var(--xato);
+}
+.dm-tek__b .ikon {
+  flex: none;
+  margin-left: auto;
+}
+.dm-tek-nishon {
+  outline: 3px solid var(--sariq);
+  outline-offset: 4px;
+  border-radius: 12px;
+}
 
 /* 16.12: «Talaba ko'zi bilan» — doska va telefon bitta masshtabda kichraytiriladi */
-.dk { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: var(--s3) var(--s4); border: 0; background: var(--fon); color: var(--matn); box-sizing: border-box; overflow: auto; }
-.dk[open] { display: grid; grid-template-rows: auto 1fr; gap: var(--s3); }
-.dk-bosh { display: flex; align-items: center; justify-content: space-between; gap: var(--s3); }
-.dk-bosh strong { font-size: 18px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.dk-ikki { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--s4); align-content: center; }
-.dk-ramka { margin: 0; }
-.dk-ramka figcaption { margin-top: 8px; text-align: center; color: var(--matn-2); }
-.dk-ekran { width: calc(var(--w) * var(--m) * 1px); height: calc(var(--b) * var(--m) * 1px); border-radius: 16px; background: var(--yuza); box-shadow: 0 0 0 1px var(--chiziq); overflow: hidden; }
-.dk-ekran iframe { display: block; border: 0; transform: scale(var(--m)); transform-origin: 0 0; }
+.dk {
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: var(--s3) var(--s4);
+  border: 0;
+  background: var(--fon);
+  color: var(--matn);
+  box-sizing: border-box;
+  overflow: auto;
+}
+.dk[open] {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: var(--s3);
+}
+.dk-bosh {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s3);
+}
+.dk-bosh strong {
+  font-size: 18px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dk-ikki {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s4);
+  align-content: center;
+}
+.dk-ramka {
+  margin: 0;
+}
+.dk-ramka figcaption {
+  margin-top: 8px;
+  text-align: center;
+  color: var(--matn-2);
+}
+.dk-ekran {
+  width: calc(var(--w) * var(--m) * 1px);
+  height: calc(var(--b) * var(--m) * 1px);
+  border-radius: 16px;
+  background: var(--yuza);
+  box-shadow: 0 0 0 1px var(--chiziq);
+  overflow: hidden;
+}
+.dk-ekran iframe {
+  display: block;
+  border: 0;
+  transform: scale(var(--m));
+  transform-origin: 0 0;
+}
+
+/* 16.12 Sultan: sodda, tekis muharrir (Blooket uslubi) */
+.dm .sarlavha__qator {
+  display: none;
+}
+.dm-bosh {
+  align-items: center;
+}
+.dm-nom.kiritma {
+  font: 800 clamp(24px, 3vw, 34px)/1.2 var(--f-sarlavha);
+  border: 1px solid transparent;
+  background: transparent;
+  padding: 4px 8px;
+  margin-left: -8px;
+}
+.dm-nom.kiritma:hover {
+  border-color: var(--chiziq);
+}
+.dm-nom.kiritma:focus {
+  border-color: var(--sariq);
+  background: var(--yuza);
+}
+.dm-meta-qator {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  align-items: center;
+  margin: 0;
+}
+.dm-meta-qator .dm-meta {
+  margin: 0;
+}
+.dm-bosh__amal {
+  align-items: center;
+}
+.dm-yana {
+  position: relative;
+}
+.dm-yana > summary {
+  list-style: none;
+  cursor: pointer;
+}
+.dm-yana > summary::-webkit-details-marker {
+  display: none;
+}
+.dm-yana__menyu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 20;
+  display: grid;
+  gap: 4px;
+  min-width: 230px;
+  padding: 8px;
+  border-radius: 16px;
+  background: var(--yuza);
+  box-shadow: 0 12px 32px rgb(15 23 42 / 0.16);
+}
+.dm-yana__menyu .btn {
+  justify-content: flex-start;
+  border: 0;
+  width: 100%;
+}
+.dm-bosqichlar {
+  gap: 0;
+}
+.dm-bosqich {
+  grid-template-columns: 32px minmax(0, 1fr) auto auto;
+  padding: 8px 4px;
+  border-radius: 0;
+  background: none;
+  border-bottom: 1px solid var(--chiziq);
+}
+.dm-bosqich__asos {
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+}
+.dm-bosqich__tur {
+  order: -1;
+  flex-wrap: nowrap;
+}
+.dm-bosqich__nom.kiritma {
+  border-color: transparent;
+  background: transparent;
+  min-height: 40px;
+}
+.dm-bosqich__nom.kiritma:hover {
+  border-color: var(--chiziq);
+}
+.dm-bosqich__nom.kiritma:focus {
+  border-color: var(--sariq);
+  background: var(--yuza);
+}
+.dm-raqam {
+  width: 28px;
+  height: 28px;
+  font-size: 14px;
+}
+.dm-kichik {
+  width: 36px;
+  height: 36px;
+  background: none;
+  color: var(--matn-2);
+}
+.dm-kichik:hover:not(:disabled) {
+  background: var(--fon);
+  color: var(--matn);
+}
+.dm-son .dm-kichik {
+  width: 32px;
+  height: 32px;
+}
+.dm-mazmun {
+  grid-column: 2 / -1;
+  margin: 0;
+}
+.dm-mazmun > summary {
+  display: none;
+}
+.dm-mazmun[open] {
+  padding: 12px 0 4px;
+}
+@media (hover: hover) and (min-width: 720px) {
+  .dm-amallar {
+    opacity: 0.4;
+    transition: opacity 0.15s;
+  }
+  .dm-bosqich:hover .dm-amallar,
+  .dm-bosqich:focus-within .dm-amallar {
+    opacity: 1;
+  }
+}
+@media (max-width: 719px) {
+  .dm-bosqich__asos {
+    grid-template-columns: 1fr;
+  }
+  .dm-mazmun {
+    grid-column: 1 / -1;
+  }
+}
+.dm-bosqich__tur:has(select) .dm-teg {
+  display: none;
+}
+.dm-bosqich__tur .dm-oyin {
+  min-height: 32px;
+  padding: 2px 28px 2px 12px;
+  border-radius: 999px;
+  background-color: var(--sariq-och);
+  border-color: transparent;
+  font-size: 13px;
+  font-weight: 600;
+  max-width: 220px;
+}
+.dm-bosh {
+  margin-bottom: 0;
+}
+.dm-tek-joy:empty {
+  display: none;
+}
+@media (max-width: 719px) {
+  .dm-bosqich {
+    grid-template-columns: 28px minmax(0, 1fr);
+    row-gap: 4px;
+  }
+  .dm-bosqich__asos {
+    grid-column: 2;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+  .dm-bosqich__tur {
+    flex-wrap: wrap;
+  }
+  .dm-son {
+    grid-column: 2;
+  }
+  .dm-amallar {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: end;
+  }
+  .dm-bosqich__tur .dm-oyin {
+    max-width: 100%;
+  }
+}
+@media (max-width: 719px) {
+  .dm-bosqich {
+    grid-template-columns: 28px auto minmax(0, 1fr);
+    grid-template-areas: "n a a" ". s m" ". z z";
+    align-items: center;
+  }
+  .dm-raqam {
+    grid-area: n;
+  }
+  .dm-bosqich__asos {
+    grid-area: a;
+  }
+  .dm-son {
+    grid-area: s;
+    grid-column: auto;
+    grid-row: auto;
+  }
+  .dm-amallar {
+    grid-area: m;
+    grid-column: auto;
+    grid-row: auto;
+    justify-self: end;
+    opacity: 1;
+  }
+  .dm-mazmun {
+    grid-area: z;
+  }
+}
