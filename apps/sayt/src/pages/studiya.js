@@ -288,7 +288,7 @@ function yangiDars(F, format, fanId) {
             return h(
               'li.kon-t',
               {
-                draggable: true,
+                draggable: 'true', // h() true ni bo'sh qatorga aylantiradi — draggable="" ishlamaydi
                 ondragstart: e => ((surilgan = i), e.dataTransfer.setData('text/plain', String(i)), e.currentTarget.classList.add('kon-t--sur')),
                 ondragend: e => e.currentTarget.classList.remove('kon-t--sur'),
                 ondragover: e => e.preventDefault(),
@@ -352,6 +352,7 @@ function yangiDars(F, format, fanId) {
   qoshiqlarYukla().then(musChiz);
   musChiz();
   const musJoy = h('div.kon-musiqam', { hidden: true });
+  const musIzoh = h('small.kichik', 'Darsga bitta musiqa. O‘yin paytida doskadagi Sozlamalardan almashtirsa bo‘ladi.');
   const sozlama = h(
     'details.kon-sozlama',
     h('summary', ikon('sozlama', { o: 18 }), ' Sozlamalar', h('small', 'vaqt, reyting, musiqa')),
@@ -367,11 +368,12 @@ function yangiDars(F, format, fanId) {
           ? h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: async () => {
               if (!musJoy.childElementCount) mount(musJoy, (await import('./musiqam.js')).musiqam({ ozgar: musChiz }));
               musJoy.hidden = !musJoy.hidden;
+              musIzoh.hidden = !musJoy.hidden; // Musiqam o'z izohini ko'rsatadi — ikki marta chiqmasin
             } }, ikon('plus', { o: 16 }), h('span', 'O‘z musiqam (mp3 / YouTube)'))
           : null,
       ),
       musJoy,
-      h('small.kichik', 'Darsga bitta musiqa. O‘yin paytida doskadagi Sozlamalardan almashtirsa bo‘ladi.'),
+      musIzoh,
     ),
     chipT('Oxirida uyga vazifa', 'uy', [[1, 'Ha'], [0, 'Yo‘q']]),
   );
