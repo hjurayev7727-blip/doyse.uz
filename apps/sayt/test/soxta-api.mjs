@@ -275,8 +275,8 @@ const POST = {
   'web.cls.journal': () => ({ ok: 1, tasks: [{ id: 't1', title: 'Zaruriy mudofaa', gid: 'jh-m03-quiz', until: Date.now() + 2 * 864e5 }, { id: 't2', title: 'Jinoyat tarkibi', gid: 'jh-m02-quiz', until: Date.now() - 864e5 }], lives: [{ title: 'Seminar 1', ts: Date.now() - 4 * 864e5 }], rows: [{ n: 1, name: 'Madina Rahimova', t: [90, 85], l: [100], ball: 275, avg: 92 }, { n: 2, name: 'Sardor Aliyev', t: [60, null], l: [70], ball: 130, avg: 65 }, { n: 3, name: 'Jasur Tursunov', t: [null, 40], l: [null], ball: 40, avg: 40 }] }),
   'web.cls.info': j => (j.kod === 'abc123' ? { ok: 1, nom: '3-guruh JH', fan: 'jh', ustoz: 'Aziz Karimov', n: 12 } : { err: 'kod' }),
   'web.cls.join': j => (!j.name ? { err: 'fio', name: 'Sardor' } : { ok: 1, id: 'c1', nom: '3-guruh JH' }),
-  'web.dars.list': j => ({ ok: 1, les: DARSLAR, ot: { namuna01: { n: 4, ts: Date.now() - 2 * 864e5 } }, ...(j.guruhlar ? { guruhlar: [{ c: 'c:cls00001', nom: '3-guruh JH', n: 24 }, { c: 'g:105', nom: '105-guruh' }] } : {}) }),
-  'web.dars.pult': j => ({ ok: 1, live: { id: 'namuna01', i: j.cmd === 'next' ? 2 : 1, code: '482913', pl: j.cmd ? { n: 1, cmd: j.cmd } : null }, dars: { nm: 'Zaruriy mudofaa', sg: DARSLAR[0].sg.map(x => ({ t: x.t, name: x.name })) } }),
+  'web.dars.list': j => ({ ok: 1, les: DARSLAR, live: globalThis.LIVE, ot: { namuna01: { n: 4, ts: Date.now() - 2 * 864e5 } }, ...(j.guruhlar ? { guruhlar: [{ c: 'c:cls00001', nom: '3-guruh JH', n: 24 }, { c: 'g:105', nom: '105-guruh' }] } : {}) }),
+  'web.dars.pult': j => (globalThis.LIVE ? { ok: 1, live: globalThis.LIVE } : { ok: 1, live: { id: 'namuna01', i: j.cmd === 'next' ? 2 : 1, code: '482913', pl: j.cmd ? { n: 1, cmd: j.cmd } : null }, dars: { nm: 'Zaruriy mudofaa', sg: DARSLAR[0].sg.map(x => ({ t: x.t, name: x.name })) } }),
   'duel.fanlar': () => ({ ok: 1, list: [{ id: 'jh', n: 'Jinoyat huquqi' }, { id: 'kh', n: 'Konstitutsiyaviy huquq' }, { id: 'fh', n: 'Fuqarolik huquqi' }] }),
   'web.dars.ulash': () => ({ ok: 1 }),
   'web.dars.korish': j => { const l = DARSLAR.find(x => x.id === j.id); return l ? { ok: 1, ozi: 0, by: 'Nodira Karimova', les: { nm: l.nm, fanN: l.fanN, sg: l.sg.map(x => ({ t: x.t, name: x.name, n: x.n })), qs: 0 } } : { err: 'id' }; },
@@ -287,7 +287,7 @@ const POST = {
     i < 0 ? DARSLAR.unshift(l) : (DARSLAR[i] = l);
     return { ok: 1, les: l };
   },
-  'web.dars.live': j => (j.end ? { ok: 1, run: { id: 'run00001', nm: 'Zaruriy mudofaa', acc: 72, n: 3, sg: 7, hard: ['Oxirgi zarurat chegarasi'], rows: [{ tg: 1, n: 'Madina', ok: 9, tot: 10, b: 95 }] } } : { ok: 1, live: { id: j.id, i: j.i, j: j.j, code: j.code, codes: j.codes, v: j.v, t0: j.t0 } }),
+  'web.dars.live': j => ((globalThis.LIVE = j.end ? null : { id: j.id, i: j.i, j: j.j, code: j.code, codes: j.codes, sinov: j.sinov, ts: Date.now() }), j.end ? { ok: 1, run: { id: 'run00001', nm: 'Zaruriy mudofaa', acc: 72, n: 3, sg: 7, hard: ['Oxirgi zarurat chegarasi'], rows: [{ tg: 1, n: 'Madina', ok: 9, tot: 10, b: 95 }] } } : { ok: 1, live: { id: j.id, i: j.i, j: j.j, code: j.code, codes: j.codes, v: j.v, t0: j.t0 } }),
   'web.dars.ans': j => (j.i === 3 ? { ok: 1, N: 12, c: [8, 3, 1] } : j.i === 4 ? { ok: 1, N: 20, c: [13, 7] } : { ok: 1, N: 3, L: [{ p: 'p1', t: 'Tajovuz xavfiga nomutanosib zarar yetkazish', n: 'Madina', st: 1 }, { p: 'p2', t: 'Himoya vositasi tajovuzdan kuchli bo‘lsa', n: 'Sardor' }] }),
   'web.dars.votes': () => ({ ok: 1, v: [4, 9] }),
   'web.dars.muhr': () => ({ ok: 1 }),

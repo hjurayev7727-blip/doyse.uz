@@ -259,7 +259,25 @@ function darsO(o) {
   if ([10, 20, 30, 45, 60].includes(Number(o.tm))) r.tm = Number(o.tm);
   if ([0, 1, 2, 3, 5].includes(Number(o.lb))) r.lb = Number(o.lb);
   if (typeof o.mus === 'string' && /^(|[a-z]{2,10}|u-[a-z0-9]{12}|y-[\w-]{11})$/.test(o.mus)) r.mus = o.mus;
+  const tgG = str(o.tgG, 80); // 17.12: dars oxirida TOP-10 yuboriladigan Telegram guruh nomi (bot shu guruhda bo'lishi kerak)
+  if (tgG) r.tgG = tgG;
   return Object.keys(r).length ? { o: r } : {};
+}
+// 17.12: dars oxirida TOP-10 — Telegram guruhiga (nomi bo'yicha). Faqat ustoz o'sha guruhning admini bo'lsa (begona guruhga yozib bo'lmasin)
+const escH = t => String(t).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]);
+export async function topGuruhga(S, ustoz, nom, dars, rows) {
+  const tok = S.env?.BOT_TOKEN;
+  if (!tok || !S.db || !rows?.length) return 0;
+  const t = String(nom).toLowerCase().trim();
+  const { results } = await S.db.prepare('SELECT chat, title FROM tg_chat').all();
+  const c = results.find(x => String(x.title || '').toLowerCase().trim() === t) || results.find(x => String(x.title || '').toLowerCase().includes(t));
+  if (!c) return 0;
+  const m = await fetch('https://api.telegram.org/bot' + tok + '/getChatMember?chat_id=' + c.chat + '&user_id=' + Number(ustoz)).then(x => x.json()).catch(() => null);
+  if (!['creator', 'administrator'].includes(m?.result?.status)) return 0;
+  const top = [...rows].sort((a, b) => (b.s || 0) - (a.s || 0)).slice(0, 10);
+  const text = '🏆 <b>' + escH(dars) + '</b>\nDars yakunlandi. TOP-10:\n\n' + top.map((x, i) => (['🥇', '🥈', '🥉'][i] || i + 1 + '.') + ' ' + escH(x.n) + ' — <b>' + (x.s || 0) + '</b>').join('\n');
+  const r = await fetch('https://api.telegram.org/bot' + tok + '/sendMessage', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: c.chat, text, parse_mode: 'HTML', disable_web_page_preview: true }) }).then(x => x.json()).catch(() => null);
+  return r?.ok ? 1 : 0;
 }
 export function cleanLes(b, old) {
   const qs = (Array.isArray(b?.qs) ? b.qs : []).slice(0, 80).map(savolTekshir).filter(Boolean); // o'z savollari (bo'sh bo'lsa — mavzu banki)
@@ -694,6 +712,7 @@ export const PUBLIC_DARS = {
           run.rows.map(x => x.n),
         );
       await S.set(runKey(r.s.tg, id), run);
+      if (les.o?.tgG) await topGuruhga(S, r.s.tg, les.o.tgG, les.nm, run.rows).catch(() => {});
       await S.set('drr_' + id, r.s.tg);
       await S.set('ntq_' + r.s.tg + '_' + id, qs);
       await S.del(k); // drr_ — talaba stoli o'tkazish egasini topadi (dosye.mjs)

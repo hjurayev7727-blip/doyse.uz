@@ -1000,5 +1000,8 @@ export default {
    "c": 0,
    "e": "Ko‘p adashiladi: 159-m. — faqat jazodan ozod (M13, 40-slayd)."
   }
- ]
+ ],
+ "o": {
+  "tgG": "Jinoyat huquqi CSU"
+ }
 };
