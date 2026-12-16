@@ -381,3 +381,19 @@
 .ef-deck .md-kr__k:nth-child(n + 4):nth-last-child(n + 1) { }
 .ef-deck .md-kr:has(> :nth-child(5)) .md-kr__k { padding: calc(var(--u) * 1.6) calc(var(--u) * 2); gap: calc(var(--u) * 0.6); }
 .ef-deck .md-kr:has(> :nth-child(5)) .md-kr__k p { font-size: calc(var(--u) * 1.8); }
+/* 17.12: pptx slaydi rasm sifatida — aynan o'zi, butun ekranda */
+.md--rasm { padding: 0; background: #fff; }
+.md--rasm::before { display: none; }
+.md--rasm img { display: block; width: 100%; height: 100%; object-fit: contain; animation: md-rasmkir 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes md-rasmkir { from { opacity: 0; transform: scale(1.03); filter: blur(4px); } to { opacity: 1; transform: none; filter: none; } }
+.jl-slayd .md--rasm { padding: 0; }
+.jl-slayd .md--rasm img { height: auto; }
+/* VAZIYAT — uzoqdan o'qiladigan katta matn */
+.md--vz { padding: calc(var(--u) * 3.6) calc(var(--u) * 5) calc(var(--u) * 4.4); }
+.md--vz::after { background: linear-gradient(90deg, rgba(8, 11, 20, 0.95) 0 70%, rgba(8, 11, 20, 0.6)); }
+.md-vz__matn { max-width: 88%; gap: calc(var(--u) * 1.6); }
+.ef-deck .md-vz__matn h2 { font-size: calc(var(--u) * 4.4); line-height: 1.12; }
+.ef-deck .md-vz__matn p { font-size: calc(var(--u) * 2.9); line-height: 1.34; padding-left: calc(var(--u) * 2.4); border-left-width: calc(var(--u) * 0.5); color: #fff; }
+.ef-deck .md-vz__tag { font-size: calc(var(--u) * 1.8); padding: calc(var(--u) * 0.7) calc(var(--u) * 2); }
+.md--vz:not(:has(.md-vz__fon)) { background: radial-gradient(120% 140% at 100% 0, #2a3a5e, #10162a 60%); }
+.md--vz:not(:has(.md-vz__fon))::after { background: none; }

@@ -77,6 +77,8 @@ function tana(g) {
 
 /** Bitta slayd. Rasmli `t` — muqova; `vz` — qorong'i vaziyat; qolganlari — markazdagi sarlavha + tana (+ yonida rasm) + izoh. */
 export function slaydKorinish(g) {
+  // 17.12 (Sultan): pptx slaydining o'zi — rasm butun slaydni egallaydi, ortiqcha matn yo'q
+  if (g.k === 't' && g.img && !g.h && !g.txt) return h('div.md.md--rasm', h('img', { src: rasmUrl(g.img), alt: '', draggable: false }));
   if (g.k === 't' && g.img) {
     const L = String(g.txt || '').split('\n').filter(Boolean);
     return h(
