@@ -100,6 +100,121 @@ function bekorchilik() {
   );
 }
 
+// 17.12 (Sultan karta): pet kartalar ustiga o'tiradi, oyoqlari osilib turadi; sahifa aylantirilsa karta bilan birga yuradi
+const OTIR = '.karta, .ut-asosiy, .st-hero, .sert-yol, .ut-yol__k, .ut-mehmon';
+let otirgan = null; // { k: element, dx }
+let otirR = 0;
+function kartaTop(px, pastY, oldingiPastY) {
+  // pet pastki chizig'i karta tepasidan o'tgan/yaqin bo'lsa — o'sha karta
+  const o = holat.o;
+  const markaz = px + o / 2;
+  for (const k of document.querySelectorAll(OTIR)) {
+    if (el.contains(k)) continue;
+    const r = k.getBoundingClientRect();
+    if (r.width < 120 || r.top < 70 || r.top > innerHeight - 110) continue;
+    if (markaz < r.left + 14 || markaz > r.right - 14) continue;
+    const otdi = oldingiPastY != null ? oldingiPastY <= r.top + 4 && pastY >= r.top : Math.abs(pastY - r.top) < 46;
+    if (otdi) return k;
+  }
+  return null;
+}
+function otir(k) {
+  const r = k.getBoundingClientRect();
+  otirgan = { k, dx: holat.x - r.left };
+  el.classList.add('pet--otirgan');
+  const kuzatish = () => {
+    if (!otirgan) return;
+    const r2 = otirgan.k.getBoundingClientRect();
+    const kH = Math.round((holat.o * 210) / 220);
+    if (!otirgan.k.isConnected || r2.bottom < 60 || r2.top > innerHeight - 40) {
+      tur(); // karta ko'rinmay qoldi — pet o'z joyiga qaytadi
+      holat.x = null;
+      joylash();
+      return;
+    }
+    holat.x = r2.left + otirgan.dx;
+    holat.y = r2.top - kH * 0.9;
+    el.style.transform = `translate(${holat.x}px, ${holat.y}px)`;
+    otirR = requestAnimationFrame(kuzatish);
+  };
+  cancelAnimationFrame(otirR);
+  otirR = requestAnimationFrame(kuzatish);
+}
+function tur() {
+  otirgan = null;
+  cancelAnimationFrame(otirR);
+  el.classList.remove('pet--otirgan');
+}
+
+// 17.12 (Sultan «vau»): otish fizikasi — chetga urilib qaytadi, jele kabi siqiladi
+let otishR = 0;
+function otishToxtat() {
+  cancelAnimationFrame(otishR);
+  otishR = 0;
+}
+function jele(yon) {
+  el.classList.remove('pet--jele-x', 'pet--jele-y');
+  void el.offsetWidth;
+  el.classList.add(yon === 'x' ? 'pet--jele-x' : 'pet--jele-y');
+  navigator.vibrate?.(10);
+}
+function otish(vx, vy) {
+  otishToxtat();
+  const o = holat.o;
+  const kH = Math.round((o * 210) / 220);
+  const pastBosh = innerWidth <= 1023 ? 100 : 24;
+  let x = holat.x;
+  let y = holat.y;
+  let oldin = performance.now();
+  el.classList.add('pet--suril', 'pet--uchmoqda');
+  const qadam = t => {
+    const dt = Math.min(32, t - oldin);
+    oldin = t;
+    vy += 0.0018 * dt; // yengil tortishish
+    const oldingiPast = y + kH;
+    x += vx * dt;
+    y += vy * dt;
+    if (vy > 0) {
+      const k = kartaTop(x, y + kH, oldingiPast);
+      if (k) {
+        holat.x = x;
+        el.classList.remove('pet--suril', 'pet--uchmoqda');
+        jele('y');
+        otir(k);
+        otishR = 0;
+        return;
+      }
+    }
+    const [x0, x1, y0, y1] = [4, innerWidth - o - 4, 60, innerHeight - kH - pastBosh];
+    if (x < x0 || x > x1) {
+      x = x < x0 ? x0 : x1;
+      vx = -vx * 0.62;
+      jele('x');
+    }
+    if (y < y0 || y > y1) {
+      const pastga = y > y1;
+      y = pastga ? y1 : y0;
+      vy = -vy * 0.55;
+      if (Math.abs(vy) > 0.12) jele('y');
+      if (pastga) vx *= 0.9;
+    }
+    vx *= 0.995;
+    holat.x = x;
+    holat.y = y;
+    el.style.transform = `translate(${x}px, ${y}px) rotate(${Math.max(-25, Math.min(25, vx * 14))}deg)`;
+    const tinch = Math.abs(vx) < 0.03 && Math.abs(vy) < 0.12 && y >= y1 - 1;
+    if (tinch) {
+      el.classList.remove('pet--suril', 'pet--uchmoqda');
+      joylash();
+      saqla();
+      otishR = 0;
+      return;
+    }
+    otishR = requestAnimationFrame(qadam);
+  };
+  otishR = requestAnimationFrame(qadam);
+}
+
 function boshqaruv() {
   const nuqta = new Map();
   let bosh = null; // {x, y, hx, hy, o, d, vaqt, surildi}
@@ -108,7 +223,9 @@ function boshqaruv() {
     nuqta.set(e.pointerId, { x: e.clientX, y: e.clientY });
     const r = el.getBoundingClientRect();
     const [a, b] = [...nuqta.values()];
-    bosh = { x: e.clientX, y: e.clientY, hx: r.left, hy: r.top, o: holat.o, d: b ? Math.hypot(a.x - b.x, a.y - b.y) : 0, vaqt: Date.now(), surildi: false };
+    otishToxtat();
+    tur();
+    bosh = { x: e.clientX, y: e.clientY, hx: r.left, hy: r.top, o: holat.o, d: b ? Math.hypot(a.x - b.x, a.y - b.y) : 0, vaqt: Date.now(), surildi: false, iz: [] };
     el.classList.add('pet--ushlandi');
     uygot();
   });
@@ -134,6 +251,8 @@ function boshqaruv() {
     holat.yashirin = false;
     holat.x = bosh.hx + dx;
     holat.y = bosh.hy + dy;
+    bosh.iz.push({ x: e.clientX, y: e.clientY, t: performance.now() });
+    if (bosh.iz.length > 6) bosh.iz.shift();
     el.classList.add('pet--suril');
     joylash();
   });
@@ -141,9 +260,26 @@ function boshqaruv() {
     nuqta.delete(e.pointerId);
     if (!bosh || nuqta.size) return;
     el.classList.remove('pet--ushlandi', 'pet--suril');
+    const iz = bosh.iz;
+    const v = iz.length > 2 ? { x: (iz.at(-1).x - iz[0].x) / (iz.at(-1).t - iz[0].t || 1), y: (iz.at(-1).y - iz[0].y) / (iz.at(-1).t - iz[0].t || 1) } : null;
+    if (bosh.surildi && v && Math.hypot(v.x, v.y) > 0.7 && nuqta.size === 0 && !holat.yashirin) {
+      // tez otildi — fizika bilan uchadi
+      bosh = null;
+      otish(v.x, v.y);
+      return;
+    }
     if (bosh.surildi) {
       // chetga yaqin qo'yilsa — yarmi yashirinadi
       if (holat.x < -holat.o * 0.25 || holat.x > innerWidth - holat.o * 0.75) holat.yashirin = true;
+      const kH = Math.round((holat.o * 210) / 220);
+      const k = !holat.yashirin && kartaTop(holat.x, holat.y + kH);
+      if (k) {
+        el.classList.remove('pet--ushlandi', 'pet--suril');
+        jele('y');
+        otir(k);
+        bosh = null;
+        return;
+      }
       joylash();
       saqla();
     } else if (holat.yashirin) {
@@ -198,7 +334,8 @@ export function petUrnat() {
     holat = { ...holat, ...JSON.parse(localStorage.getItem(KALIT) || '{}') };
   } catch {}
   ichi = h('span.pet__ichi');
-  el = h('div.pet', { 'aria-hidden': 'true' }, ichi);
+  const oyoq = h('span.pet__oyoqlar', h('i'), h('i'));
+  el = h('div.pet', { 'aria-hidden': 'true' }, oyoq, ichi);
   document.body.append(el);
   chiz(asosKay);
   joylash();
@@ -214,6 +351,11 @@ export function petUrnat() {
   setInterval(() => {
     if (location.pathname !== oxirgi) {
       oxirgi = location.pathname;
+      if (otirgan) {
+        tur();
+        holat.x = null;
+        joylash();
+      }
       korinish();
     }
   }, 400);
