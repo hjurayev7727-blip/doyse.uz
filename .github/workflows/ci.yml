@@ -14,6 +14,15 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      # 16.12 (Sultan: chiqarishni tezlashtir): turbo keshi — o'zgarmagan paketning build/testi qayta yurmaydi
+      # (masalan A+ testlari ~100 s). Kesh kaliti fayllar xeshidan: biror fayl o'zgarsa o'sha paket to'liq qayta tekshiriladi.
+      # deploy.yml dagi prod job shu keshni oladi, deploy-doyse.sh dagi takroriy build va unit testlar keshdan tiklanadi.
+      - name: Turbo keshi
+        uses: actions/cache@v4
+        with:
+          path: .turbo/cache
+          key: turbo-${{ runner.os }}-${{ github.sha }}
+          restore-keys: turbo-${{ runner.os }}-
       # yagona uslub: format + lint xatolari (ogohlantirishlar to'xtatmaydi)
       - run: npm run stil
       # build: saytni yig'adi; test: serversiz testlar (e2e port talab qiladi — deploy darvozasida yuradi)

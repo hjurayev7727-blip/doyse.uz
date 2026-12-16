@@ -45,7 +45,8 @@ fi
 # sayt har deployda qayta yig'iladi (yig'ilgan fayllar gitda yo'q), keyin to'liq darvoza
 # 20.11 (egasi polli): darvoza = faqat tez serversiz unit testlar (e2e va vizual deployda yo'q); TESTSIZ=1 — testlarsiz
 npx turbo run build
-[ -n "$TESTSIZ" ] || (cd "$API" && GATE_UNIT=1 sh test/gate.sh) || { echo "❌ Unit testlar yiqildi — deploy qilinmaydi."; exit 1; }
+# 16.12: unit darvoza turbo orqali (= apps/api «npm test» = GATE_UNIT=1 test/gate.sh); shu fayllar bilan o'tgan bo'lsa keshdan tiklanadi
+[ -n "$TESTSIZ" ] || npx turbo run test --filter=@doyse/server || { echo "❌ Unit testlar yiqildi — deploy qilinmaydi."; exit 1; }
 toza "Build yoki testlar papkani o'zgartirdi — deploy qilinmaydi"
 [ -f "$SITE/index.html" ] && [ -f "$SITE/_headers" ] || { echo "❌ $SITE to'liq emas (index.html, _headers)."; exit 1; }
 BAD=$(find "$SITE" -type f \( -name '.env*' -o -name '.dev.vars' -o -name '*.md' -o -name '*.bak' -o -name '*.sql' -o -name '*.map' -o -name '*.pem' -o -name '*.key' \) | head -5)

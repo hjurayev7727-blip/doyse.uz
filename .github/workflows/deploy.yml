@@ -43,6 +43,13 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      # 16.12: tekshiruv jobi shu commit uchun yig'gan turbo keshi — quyidagi build va unit testlar qayta yurmaydi (keshdan tiklanadi)
+      - name: Turbo keshi (tekshiruvdan)
+        uses: actions/cache/restore@v4
+        with:
+          path: .turbo/cache
+          key: turbo-${{ runner.os }}-${{ github.sha }}
+          restore-keys: turbo-${{ runner.os }}-
       - run: mkdir -p ../ZAXIRA   # deploy-doyse.sh D1 zaxirasini shu yerga yozadi
       # 12.12: Sertifikat kitoblari faqat saytda o'qiladi — PDF R2 ga qo'yilmaydi, har sahifa rasm (kitob/<id>/<n>.jpg).
       # apps/api/kitob o'zgarganda (PDF yoki VERSIYA) qayta yasaladi va yuklanadi; eski to'liq PDF R2 dan o'chiriladi.
