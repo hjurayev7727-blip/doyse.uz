@@ -138,11 +138,14 @@ export default async function dars({ p, query }) {
     ichi = [bugunK, haftaTasma(vazifalar, aplus?.student?.is_today), ichkiTab, ...mazmun];
   }
 
+  // 17.12 03:30 (Sultan karta): telefonda Dars = kod + bugungi dars + vazifalar; guruhlar va dastur Profil → «Guruhlarim» (/dars?k=guruhlar)
+  const faqatGuruh = query?.get?.('k') === 'guruhlar';
   return {
-    title: 'Dars',
+    title: faqatGuruh ? 'Guruhlarim' : 'Dars',
     desc: "Guruh darslari, ustoz topshiriqlari, seminar va jonli o'yinlar.",
     node: h(
       'div.sahifa',
+      { class: faqatGuruh ? 'dars--guruhlar' : 'dars--asosiy' },
       bolimBosh({
         nom: 'Dars',
         izoh: 'A+ guruh, repetitor va seminar darslari',

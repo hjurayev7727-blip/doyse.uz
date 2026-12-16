@@ -1334,7 +1334,7 @@ export async function doskaSahifa(kod, o = {}) {
         s.hard?.length ? h('section.jl-qiyin', h('h2.h3', 'Eng ko‘p adashilgan savollar'), h('ol', s.hard.map(x => h('li', x.q, h('small', ' · ' + x.n + ' kishi'))))) : null,
         s.rep?.hard?.length ? h('section.jl-qiyin', h('h2.h3', 'Eng qiyin savollar'), h('ol', s.rep.hard.map(x => h('li', x.q || '', h('small', ' · ' + x.p + '% to‘g‘ri'))))) : null,
         s.rep?.rows?.some(x => x.f) ? h('p.kz-izoh', 'Savol paytida ilovadan chiqqanlar: ' + s.rep.rows.filter(x => x.f).map(x => x.n + ' (' + x.f + ')').join(', ')) : null,
-        o.ichki ? null : h('div.imt-ball__amal', tugma('Yangi o‘yin', { href: '/jonli/yangi' }), tugma('Studiya', { href: '/studiya', tur: 'oq' })),
+        o.ichki ? null : h('div.imt-ball__amal', tugma('Yangi o‘yin', { href: '/jonli/yangi' }), tugma('Studio', { href: '/studiya', tur: 'oq' })),
       ),
     );
   }

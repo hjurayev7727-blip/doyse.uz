@@ -82,7 +82,7 @@ async function kabinet(me, apG = []) {
           qator({ url: '/studiya?tab=mening', nom: 'Ishlarim va doska', izoh: 'Darsni proyektorda olib boring, telefon pult bo‘ladi', ikonka: 'oyna' }),
           qator({ url: '/jonli/yangi', nom: 'Jonli o‘yin', izoh: 'PIN bilan butun sinf bir vaqtda o‘ynaydi', ikonka: 'oyinlar' }),
           qator({ url: '/studiya/natija', nom: 'Dars natijalari', izoh: 'O‘tkazilgan darslar bo‘yicha hisobot', ikonka: 'grafik' }),
-          qator({ url: '/studiya', nom: 'Studiya', izoh: 'Test, kartochka, kazus va dars yaratish', ikonka: 'studiya' }),
+          qator({ url: '/studiya', nom: 'Studio', izoh: 'Test, kartochka, kazus va dars yaratish', ikonka: 'studiya' }),
         ),
       ),
       blok('Ustoz profili', { id: 'u-prof', izoh: 'Talabalar shu ism va ish joyini ko‘radi' }, profilForma(me.ust)),
@@ -382,7 +382,7 @@ function aplusKabinet(G) {
     blok(
       'Darsda ishlatish',
       { id: 'u-asb' },
-      h('div.ruyxat', qator({ url: '/studiya?tab=mening', nom: 'Ishlarim va doska', ikonka: 'oyna' }), qator({ url: '/jonli/yangi', nom: 'Jonli o‘yin', ikonka: 'oyinlar' }), qator({ url: '/studiya', nom: 'Studiya', ikonka: 'studiya' })),
+      h('div.ruyxat', qator({ url: '/studiya?tab=mening', nom: 'Ishlarim va doska', ikonka: 'oyna' }), qator({ url: '/jonli/yangi', nom: 'Jonli o‘yin', ikonka: 'oyinlar' }), qator({ url: '/studiya', nom: 'Studio', ikonka: 'studiya' })),
     ),
   );
 }

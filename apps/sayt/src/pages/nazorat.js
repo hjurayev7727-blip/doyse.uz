@@ -130,7 +130,7 @@ export function nazoratKuzatuv(id) {
 }
 
 export async function nazoratHolati({ p }) {
-  const yol = [{ nom: 'Studiya', url: '/studiya' }, { nom: 'Natijalar', url: '/studiya/natija' }];
+  const yol = [{ nom: 'Studio', url: '/studiya' }, { nom: 'Natijalar', url: '/studiya/natija' }];
   if (!kirganmi()) return { title: 'Nazorat', node: h('div.sahifa', sarlavha({ yol, nom: 'Nazorat' }), kirishKerak('Nazorat natijalari')) };
   const { el, tayyor } = nazoratKuzatuv(p.id);
   const r = await tayyor;

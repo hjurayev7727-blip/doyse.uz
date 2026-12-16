@@ -10,7 +10,7 @@ import { bosh, kirganda, sarlavha, skelet, tugma, xabarnoma, xato } from '../ui/
 import { ulashish } from '../ui/ulashish.js';
 import { ikon } from '../ui/ikon.js';
 
-const YOL = [{ nom: 'Studiya', url: '/studiya' }];
+const YOL = [{ nom: 'Studio', url: '/studiya' }];
 const XATO = { limit: 'Biroz kuting va qayta urining.', max: 'To‘plamlar soni to‘ldi. Keraksizini o‘chiring.', type: 'To‘plamda o‘z savolingiz yo‘q.', yopiq: 'To‘plam yopilgan. Avval savollarini tuzating.', id: 'To‘plam topilmadi.', sabab: 'Sababini yozing.' };
 const meta = x => [x.by, x.n + ' ta savol', x.nus ? x.nus + ' marta nusxa olindi' : ''].filter(Boolean).join(' · ');
 

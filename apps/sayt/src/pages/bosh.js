@@ -221,7 +221,7 @@ const eshiklar = () =>
     'nav.uy-eshiklar',
     { 'aria-label': 'Nimadan boshlaysiz' },
     ...ESHIK.map(x => h('a.uy-eshik', { href: x.url }, h('img', { src: x.rasm, alt: '', loading: 'eager', width: 320, height: 180 }), h('span.uy-eshik__m', h('strong', x.nom), h('span', x.izoh)), ikon('ong', { o: 20 }))),
-    h('a.uy-ustoz', { href: '/studiya' }, 'Ustozman', ikon('strelka', { o: 16 }), 'Studiya'),
+    h('a.uy-ustoz', { href: '/studiya' }, 'Ustozman', ikon('strelka', { o: 16 }), 'Studio'),
   );
 
 /** P5 joyi: karta kelmaguncha yashirin — oraliq ham qoldirmaydi. */

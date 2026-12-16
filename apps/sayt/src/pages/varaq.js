@@ -9,7 +9,7 @@ const HARF = 'ABCDEFGH';
 
 export default async function varaq({ query }) {
   const nom = 'Chop etish uchun varaqa';
-  const yol = [{ nom: 'Studiya', url: '/studiya' }];
+  const yol = [{ nom: 'Studio', url: '/studiya' }];
   if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), kirishKerak('Varaqa')) };
   const q = Object.fromEntries(['gid', 'les', 'run', 'xato'].map(k => [k, query?.get(k) || undefined]));
   const r = await api('web.varaq', { token: S.token, ...q });

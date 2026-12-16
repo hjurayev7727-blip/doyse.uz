@@ -11,7 +11,7 @@ import { ikon } from '../ui/ikon.js';
 
 const NOM = 'Takliflar',
   TALABA = 'Savol taklif qilish';
-const YOL = [{ nom: 'Studiya', url: '/studiya' }];
+const YOL = [{ nom: 'Studio', url: '/studiya' }];
 const XATO = {
   title: 'Mavzuni yozing.',
   kod: 'Bunday kod topilmadi.',

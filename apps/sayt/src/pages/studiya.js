@@ -61,7 +61,7 @@ export default async function studiya({ query }) {
   const node = h(
     'div.sahifa.st-ish',
     bolimBosh({
-      nom: 'Studiya',
+      nom: 'Studio',
       izoh: 'Dars va o‘yin yarating — yaratgan har kim Creator',
       rasm: '/rasm/kampus/kinozal.webp',
       // 16.12 (47 karta, 17A): Kutubxona va Natijalar — sarlavha yonida ixcham ikonkalar; «Barcha ishlarim» yo'q
@@ -74,10 +74,10 @@ export default async function studiya({ query }) {
         ].map(([n, u, ik]) => h('a', { href: u, 'aria-current': tab && u.endsWith(tab) ? 'page' : null }, ikon(ik, { o: 20 }), h('span', n))),
       ),
     }),
-    tab ? h('a.st-orqaga', { href: '/studiya' }, ikon('chap', { o: 18 }), h('span', 'Studiya')) : null,
+    tab ? h('a.st-orqaga', { href: '/studiya' }, ikon('chap', { o: 18 }), h('span', 'Studio')) : null,
     ...[ichi].flat(),
   );
-  return { title: 'Studiya', desc: "Uch qadamda dars yaratish, tayyor qoliplar, jonli o'yin va jonli ma'ruza. Bepul limit bilan hamma uchun.", node };
+  return { title: 'Studio', desc: "Uch qadamda dars yaratish, tayyor qoliplar, jonli o'yin va jonli ma'ruza. Bepul limit bilan hamma uchun.", node };
 }
 
 function yaratish(F, tanlangan, format, fanId) {

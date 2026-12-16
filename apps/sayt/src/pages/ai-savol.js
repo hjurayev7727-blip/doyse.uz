@@ -8,7 +8,7 @@ import { kirganmi } from '../core/sessiya.js';
 import { chiplar, kirishKerak, sarlavha, tugma, xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 
-const YOL = [{ nom: 'Studiya', url: '/studiya' }];
+const YOL = [{ nom: 'Studio', url: '/studiya' }];
 const MANBA = [
   ['free', 'Mavzu'],
   ['text', 'Matn'],

@@ -418,3 +418,20 @@
   .fan-karta--tez .fan-karta__nom { font-size: 13.5px; color: rgb(26 21 5 / 60%); }
   .fan-karta--tez .fan-karta__meta { font-size: 11.5px; }
 }
+
+/* 17.12 03:30 (Sultan karta): Dars tabi — kod, bugungi dars, vazifalar; guruhlar/dastur Profil → Guruhlarim, Darslarim Studio'da */
+@media (max-width: 1023px) {
+  .dars--asosiy > section.blok:is([aria-labelledby='d-mg'], [aria-labelledby='d-dl'], [aria-labelledby='d-gl'], [aria-labelledby='d-giper']) { display: none; }
+  .dars--guruhlar > :not(section.blok:is([aria-labelledby='d-mg'], [aria-labelledby='d-gl'], [aria-labelledby='d-giper'])):not(.sarlavha, header) { display: none; }
+}
+
+/* 17.12 03:31 (Sultan karta): Profil = statistika (bento) + bo'limlar; maqsad Bosh'da, vazifalar Dars'da */
+@media (max-width: 1023px) {
+  .k-maqsad, section.blok[aria-labelledby='k-vaz'] { display: none; }
+  .talaba-karta__son { gap: 10px; }
+  .talaba-karta .talaba-karta__son li { min-height: 104px; padding: 14px; border-radius: 20px; background: #fff8e1; align-content: end; gap: 2px; color: #1a1505; }
+  .talaba-karta .talaba-karta__son li:first-child { background: linear-gradient(150deg, #fde4e7, #fff3f4); }
+  .talaba-karta__son li:first-child strong { color: #d6283a; }
+  .talaba-karta__son li strong { font: 800 26px/1 var(--f-sarlavha); letter-spacing: -0.02em; color: #1a1505; }
+  .talaba-karta__son li .kichik { font-size: 12.5px; font-weight: 600; color: rgb(26 21 5 / 60%); }
+}

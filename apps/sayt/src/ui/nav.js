@@ -50,8 +50,8 @@ export const BOLIMLAR = [
   },
   {
     id: 'studiya',
-    nom: 'Studiya',
-    toliq: 'Studiya — ustozlar uchun',
+    nom: 'Studio',
+    toliq: 'Studio — ustozlar uchun',
     ikon: 'studiya',
     url: '/studiya',
     tavsif: "Ustozlar uchun: dars, test va jonli o'yin yarating va o'tkazing.",
