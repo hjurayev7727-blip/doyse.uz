@@ -27,3 +27,20 @@ export function yangilikKuzat() {
   });
   setTimeout(tekshir, 15e3);
 }
+
+// 17.12: deploydan keyin ochiq qolgan sahifa eski bo'lak faylini so'raydi, u esa serverda yo'q — «Serverda nosozlik» chiqardi.
+// Sahifa ochilishida shunday bo'lsa, u bir marta o'zi yangilanadi (30 soniyada ko'pi bilan bir marta — aylanib qolmasin).
+let bolakXato = null;
+globalThis.addEventListener?.('vite:preloadError', e => (bolakXato = e.payload));
+export const eskiBolakmi = e => !!e && e === bolakXato;
+export function bolakYangila(e) {
+  if (!eskiBolakmi(e) || !navigator.onLine) return false;
+  try {
+    if (Date.now() - (Number(sessionStorage.getItem('dy_bolak')) || 0) < 30e3) return false;
+    sessionStorage.setItem('dy_bolak', String(Date.now()));
+  } catch {
+    return false;
+  }
+  location.reload();
+  return true;
+}
