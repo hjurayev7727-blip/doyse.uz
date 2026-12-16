@@ -1,4 +1,4 @@
-// 17.12 (Sultan): yangi maskot — ko'zoynakli sariq papka («Doysi»). Kodda chizilgan, shuning uchun har o'lchamda tiniq va jonli:
+// 17.12 (Sultan): yangi maskot — ko'zoynakli sariq papka («Doysecha»). Kodda chizilgan, shuning uchun har o'lchamda tiniq va jonli:
 // ko'z qisadi, nafas oladi, ko'zlari barmoq/kursorga qaraydi, bosilsa sakraydi va gapiradi.
 // maskot({ kay: 'salom' | 'quvonch' | 'oylayapti' | 'xafa' | 'uyqu', libos: 'shapka' | 'sudya' | 'lupa' | 'tayoq' | 'qorbobo', o: 120 })
 import { h } from '../core/dom.js';
@@ -6,7 +6,7 @@ import { h } from '../core/dom.js';
 const s = (tag, attrs = {}, ...kids) => h(tag, { ...attrs, __svg: 1 }, ...kids);
 const QORA = '#1A1A1A';
 
-const GAPLAR = ['Salom! Men Doysi 👋', 'Bugun bitta test ishlaymizmi?', 'Huquqni o‘ynab o‘rganamiz!', 'Seriyangni uzma 🔥', 'Qani, yana bittasi!', 'Bilim — eng zo‘r himoya ⚖️'];
+const GAPLAR = ['Salom! Men Doysecha 👋', 'Bugun bitta test ishlaymizmi?', 'Huquqni o‘ynab o‘rganamiz!', 'Seriyangni uzma 🔥', 'Qani, yana bittasi!', 'Bilim — eng zo‘r himoya ⚖️'];
 
 function kozlar(kay) {
   const ko = cx =>
