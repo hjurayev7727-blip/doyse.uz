@@ -2,7 +2,7 @@
 // /jonli/yangi — xona ochish (ustoz yoki istalgan foydalanuvchi), /jonli/:kod — o'yinchi (telefon), /doska/:kod — oq doska + boshqaruv (proyektor va telefon pulti).
 // Server o'zgarmaydi: web.live.new, live.join, live.state, live.ans, live.pu, live.exit, web.live.next; zanjir xonasi — live.hit, live.fin.
 // Sahifalar v21-A; o'yin maydoni — Kahoot 4 rangi (mexanika.js shakllari) va harakat.
-import { chal, musiqa, ovozYoqmi, ovozAlmashtir, qoshiqlarYukla } from '../core/ovoz.js';
+import { chal, oyinOvoz, musiqa, ovozYoqmi, ovozAlmashtir, qoshiqlarYukla } from '../core/ovoz.js';
 import './imtihon.css';
 import './oyin.css';
 import './jonli.css';
@@ -938,7 +938,13 @@ export async function doskaSahifa(kod, o = {}) {
     const oldPh = kalitChiz.split('|')[0];
     kalitChiz = k;
     jon = {};
-    if (s.ph !== oldPh) chal(s.ph === 'q' || s.ph === 'play' ? 'savol' : s.ph === 'rev' || s.ph === 'gap' ? 'ochish' : s.ph === 'end' ? 'baraban' : '');
+    // 16.12 (Sultan: «har o'yinga o'z ovozi»): savol/ochilishda shu o'yin mexanikasining o'z imzosi; doska o'yinlarida umumiy ovoz, yakunda baraban
+    if (s.ph !== oldPh) {
+      const bq = s.ph === 'q' || s.ph === 'play' ? 'q' : s.ph === 'rev' || s.ph === 'gap' ? 'rev' : '';
+      const ok = s.o?.rj === 'dg' ? '' : s.mode === 'chain' ? (s.chain?.[s.st] || {}).k : SAHNALAR[s.sc]?.k || mexSahna(s.sc);
+      if (bq) oyinOvoz(ok, bq);
+      else if (s.ph === 'end') chal('baraban');
+    }
     const kuy = s.o ? s.o.mus || '' : 'oyin'; // N17: yaratuvchi tanlagan kuy
     musiqa(s.ph === 'lobby' || s.ph === 'q' || s.ph === 'play' || s.ph === 'tx' || s.ph === 'dg' ? (s.ph === 'lobby' && kuy && kuy !== 'yangiyil' && !kuy.startsWith('u-') && !kuy.startsWith('y-') ? 'kutish' : kuy) : '');
     let tana;
