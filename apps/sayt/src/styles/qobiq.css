@@ -18,7 +18,8 @@
   top: 0;
   z-index: 40;
   height: calc(var(--top-h) + env(safe-area-inset-top));
-  padding: env(safe-area-inset-top) max(12px, env(safe-area-inset-right)) 0 max(12px, env(safe-area-inset-left));
+  padding: env(safe-area-inset-top) max(12px, env(safe-area-inset-right)) 0
+    max(12px, env(safe-area-inset-left));
   display: flex;
   align-items: center;
   gap: var(--s2);
@@ -211,21 +212,23 @@
   transform: scale(0.94);
 }
 /* taqilgan ramka (J12): fr_* bezagi avatar atrofida */
-[data-fr^='fr_bronza'] {
+[data-fr^="fr_bronza"] {
   box-shadow: 0 0 0 3px #b0773f;
 }
-[data-fr^='fr_kumush'] {
+[data-fr^="fr_kumush"] {
   box-shadow: 0 0 0 3px #b9c2cc;
 }
-[data-fr^='fr_oltin'] {
+[data-fr^="fr_oltin"] {
   box-shadow: 0 0 0 3px #e6b400;
 }
-[data-fr^='fr_olmos'] {
+[data-fr^="fr_olmos"] {
   box-shadow:
     0 0 0 3px #7fd6ff,
     0 0 12px rgba(127, 214, 255, 0.7);
 }
-[data-fr^='fr_'][data-fr]:not([data-fr^='fr_bronza']):not([data-fr^='fr_kumush']):not([data-fr^='fr_oltin']):not([data-fr^='fr_olmos']) {
+[data-fr^="fr_"][data-fr]:not([data-fr^="fr_bronza"]):not(
+    [data-fr^="fr_kumush"]
+  ):not([data-fr^="fr_oltin"]):not([data-fr^="fr_olmos"]) {
   box-shadow: 0 0 0 3px var(--sariq);
 }
 
@@ -340,7 +343,8 @@
 
 /* ---------- joylashuv ---------- */
 .sahna {
-  padding: var(--s5) max(24px, env(safe-area-inset-right)) var(--s8) max(24px, env(safe-area-inset-left));
+  padding: var(--s5) max(24px, env(safe-area-inset-right)) var(--s8)
+    max(24px, env(safe-area-inset-left));
 }
 .asosiy {
   max-width: var(--max);
@@ -611,7 +615,8 @@
 
 @media (max-width: 1023px) {
   .sahna {
-    padding: var(--s4) max(16px, env(safe-area-inset-right)) calc(var(--tab-h) + 40px + env(safe-area-inset-bottom))
+    padding: var(--s4) max(16px, env(safe-area-inset-right))
+      calc(var(--tab-h) + 40px + env(safe-area-inset-bottom))
       max(16px, env(safe-area-inset-left));
   }
   .yuqori__kod,
@@ -771,16 +776,28 @@
   }
 }
 /* P19: coin bir qatorda */
-.coin__asos strong { white-space: nowrap; }
-.ochma__chiziq { border: 0; border-top: 1px solid var(--chiziq); margin: 4px 0; }
+.coin__asos strong {
+  white-space: nowrap;
+}
+.ochma__chiziq {
+  border: 0;
+  border-top: 1px solid var(--chiziq);
+  margin: 4px 0;
+}
 /* P23: Kabinet ichida kompyuterda orqaga strelka yo'q */
 @media (min-width: 1024px) {
-  .kabinet-ichi .yuqori__orqaga { display: none; }
+  .kabinet-ichi .yuqori__orqaga {
+    display: none;
+  }
 }
 /* P24 (12.12): telefonda ichki sahifada qo'ng'iroq yashiriladi — orqaga yozuvi kesilmaydi */
 @media (max-width: 1023px) {
-  .ichkarida .yuqori a[href='/kabinet/bildirishnomalar'] { display: none; }
-  .yuqori__orqaga { max-width: 62vw; }
+  .ichkarida .yuqori a[href="/kabinet/bildirishnomalar"] {
+    display: none;
+  }
+  .yuqori__orqaga {
+    max-width: 62vw;
+  }
 }
 
 /* P17: sarlavha sticky header ostida qolmasin */
@@ -789,42 +806,29 @@
   scroll-margin-top: 88px;
 }
 
-/* P39 (12.12): kompyuter footeri */
+/* Footer: bitta qator */
 .futer {
   display: none;
 }
 @media (min-width: 1024px) {
   .futer {
     display: block;
-    margin-top: 48px;
-    padding: 32px 32px 24px;
+    margin-top: 32px;
+    padding: 14px 32px;
     border-top: 1px solid var(--chiziq, #eee3c8);
-    color: var(--matn-2, #555);
-    font-size: 14px;
+    color: var(--matn-3, #888);
+    font-size: 13px;
   }
   .futer__ichi {
     max-width: 1200px;
     margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
-    gap: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 20px;
+    align-items: center;
   }
-  .futer__brend {
-    display: grid;
-    gap: 4px;
-    align-content: start;
-  }
-  .futer__brend strong {
-    font: 800 20px/1.2 var(--f-sarlavha);
-    color: var(--matn, #222);
-  }
-  .futer__ustun {
-    display: grid;
-    gap: 8px;
-    align-content: start;
-  }
-  .futer__ustun b {
-    color: var(--matn, #222);
+  .futer__ichi > span {
+    margin-right: auto;
   }
   .futer a {
     color: inherit;
@@ -833,12 +837,6 @@
   .futer a:hover {
     color: var(--matn, #222);
     text-decoration: underline;
-  }
-  .futer__pastki {
-    max-width: 1200px;
-    margin: 24px auto 0;
-    font-size: 12px;
-    color: var(--matn-3, #888);
   }
 }
 /* P92: telefonda coin varag'i (pastdan) */
