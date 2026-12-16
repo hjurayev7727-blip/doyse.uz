@@ -1,31 +1,23 @@
-// doyse.uz/400 (16.12, egasi): «Ta'lim agenti xizmati» — 400 000 so'm, faqat bir kishi to'laydi, ro'yxatdan o'tishsiz.
-// Buyurtma bitta va doimiy: bir marta to'langach havola o'zi yopiladi, ikkinchi marta to'lab bo'lmaydi.
+// doyse.uz/400 (16.12, egasi): «Ta'lim agenti xizmati» — 400 000 so'm, ro'yxatdan o'tishsiz, ko'p martalik.
+// Har ochilishda yangi buyurtma: bir necha kishi bir vaqtda to'lay oladi, har biri o'z rahmat sahifasini ko'radi.
+// Yopish: INSERT INTO kv (k, v) VALUES ('tolov400_yopiq', '1'); ochish — shu qatorni o'chirish.
 import { planOf, paymeOn, payUrls, orderGet } from './premium.mjs';
-import { now } from './util.mjs';
+import { now, rateOk, rnd } from './util.mjs';
 
-const OID = 'TALIM400XZ'; // «A…»/«P…» prefiksi emas — ular boshqa loyihalarga uzatiladi (premium.PAY_TARGETS)
 const SUMMA = 400000;
 export const XIZMAT = 'Ta’lim agenti xizmati';
-const YANGILA = 36e5; // Payme buyurtmani 24 soat qabul qiladi; har ochilishda emas, soatiga bir marta uzaytiriladi
 
 export const isXizmatOrder = o => o?.gr === 'xizmat';
 
-// To'lovchi Payme'da bekor qilsa yoki vaqti o'tsa, buyurtma qayta ochiladi. Egasi yopgani (boshqa izoh) va qaytarilgani ochilmaydi.
-async function buyurtma(S) {
-  const t = now();
+async function yangiBuyurtma(S) {
+  const o = { id: 'T' + rnd(9), amount: SUMMA }; // «A»/«P» emas — ular boshqa loyihalarga uzatiladi (premium.PAY_TARGETS)
   await S.db
     .prepare(
-      "INSERT OR IGNORE INTO pay (id, pk, gr, name, method, amount, days, status, note, ts) VALUES (?, 'link:400', 'xizmat', 'doyse.uz/400', 'payme', ?, 0, 'new', NULL, ?)",
+      "INSERT INTO pay (id, pk, gr, name, method, amount, days, status, note, ts) VALUES (?, 'link:400', 'xizmat', 'doyse.uz/400', 'payme', ?, 0, 'new', NULL, ?)",
     )
-    .bind(OID, SUMMA, t)
+    .bind(o.id, o.amount, now())
     .run();
-  await S.db
-    .prepare(
-      "UPDATE pay SET status = 'new', ts = ?1, note = NULL, done = NULL WHERE id = ?2 AND ((status = 'new' AND ts < ?3) OR (status = 'cancel' AND note LIKE 'payme cancel%'))",
-    )
-    .bind(t, OID, t - YANGILA)
-    .run();
-  return orderGet(S, OID);
+  return o;
 }
 
 export async function xizmatPaid(S, o, ext) {
@@ -50,31 +42,48 @@ a{display:block;padding:15px;border-radius:14px;background:#1d1d1f;color:#fff;te
   );
 const NARX = '<b>400 000 so‘m</b>';
 
-// GET /api/pay/400 — to'g'ri Payme'ga; ?paid= — to'lovdan qaytish
-export async function tolov400(S, u) {
-  const o = await buyurtma(S);
+const BOT = '<a href="https://t.me/doyse_uz_bot">Biz bilan bog‘lanish</a>';
+
+// To'lovdan qaytgan odamga — faqat o'z buyurtmasining holati
+function holat(o) {
   if (o.status === 'paid')
     return sahifa(
       'To‘lov qabul qilindi',
       `Rahmat! ${XIZMAT} uchun ${NARX} to‘landi. Buyurtma raqami: <b>${o.id}</b>`,
-      '<a href="https://t.me/doyse_uz_bot">Biz bilan bog‘lanish</a>',
+      BOT,
     );
-  const plan = await planOf(S);
-  if (o.status !== 'new' || !paymeOn(plan, S.env))
-    return sahifa(
-      'To‘lov yopilgan',
-      'Bu havola orqali to‘lov qabul qilinmaydi.',
-      '<a href="https://t.me/doyse_uz_bot">Biz bilan bog‘lanish</a>',
-    );
-  if (u.searchParams.has('paid'))
+  if (o.status === 'new')
     return sahifa(
       'To‘lov tekshirilmoqda',
       `${XIZMAT}, ${NARX}. To‘lagan bo‘lsangiz, sahifa o‘zi yangilanadi.`,
       '<a href="/api/pay/400">Payme orqali to‘lash</a>',
       true,
     );
+  return sahifa(
+    'To‘lov bekor qilingan',
+    `${XIZMAT}, ${NARX}. Buyurtma raqami: <b>${o.id}</b>`,
+    '<a href="/api/pay/400">Qayta to‘lash</a>',
+  );
+}
+
+// GET /api/pay/400 — yangi buyurtma va to'g'ri Payme'ga; ?paid=<id> — to'lovdan qaytish
+export async function tolov400(S, u, ip = '') {
+  const id = u.searchParams.get('paid');
+  const o = id ? await orderGet(S, id) : null;
+  if (isXizmatOrder(o)) return holat(o);
+  const plan = await planOf(S);
+  const yopiq = await S.db.prepare("SELECT 1 FROM kv WHERE k = 'tolov400_yopiq'").first();
+  if (yopiq || !paymeOn(plan, S.env))
+    return sahifa('To‘lov yopilgan', 'Bu havola orqali to‘lov qabul qilinmaydi.', BOT);
+  if (!rateOk('t400:' + ip))
+    return sahifa(
+      'Biroz kuting',
+      'So‘rovlar juda ko‘p. Birozdan keyin qayta urinib ko‘ring.',
+      '<a href="/api/pay/400">Qayta urinish</a>',
+    );
+  const yangi = await yangiBuyurtma(S);
   return new Response(null, {
     status: 302,
-    headers: { Location: payUrls(S.env, o, plan, '/api/pay/400?paid=').payme, 'Cache-Control': 'no-store' },
+    headers: { Location: payUrls(S.env, yangi, plan, '/api/pay/400?paid=').payme, 'Cache-Control': 'no-store' },
   });
 }

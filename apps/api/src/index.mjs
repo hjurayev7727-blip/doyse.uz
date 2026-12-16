@@ -471,7 +471,8 @@ const app = {
         await loadGroups(S);
         return await paymeHandler(req, env, S);
       }
-      if (u.pathname === '/api/pay/400' && req.method === 'GET') return await tolov400(S, u);
+      if (u.pathname === '/api/pay/400' && req.method === 'GET')
+        return await tolov400(S, u, req.headers.get('CF-Connecting-IP') || '');
       if (u.pathname === '/api/pay/stripe' && req.method === 'POST') {
         await loadGroups(S);
         return await stripeWebhook(req, env, S);
