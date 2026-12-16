@@ -176,7 +176,7 @@ export function konstruktorBosqich(K, jami = 30) {
 }
 
 /** Mavzu (set = fan-t) + qolip → saqlashga tayyor dars obyekti. */
-const MARUZA = { m13: () => import('../data/maruza-ozod.js'), kazus13: () => import('../data/maruza-kazus.js') };
+const MARUZA = { m13: () => import('../data/maruza-ozod.js'), kazus13: () => import('../data/maruza-kazus.js'), m11: () => import('../data/maruza-m11.js'), m12: () => import('../data/maruza-m12.js') };
 /** Variantlarni aralashtiradi (to'g'ri javob doim birinchi bo'lib qolmasin). */
 const aralash = q => {
   const o = q.o.map((t, i) => [t, i]);

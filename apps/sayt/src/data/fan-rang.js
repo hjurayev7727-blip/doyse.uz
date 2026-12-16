@@ -38,6 +38,8 @@ export const QOLIPLAR = [
   // 17.12: tayyor ma'ruzalar (Ma'ruza vositalari bilan) — hamma ustozga
   { id: 'kazus13', nom: 'Kazus yechish san’ati: IRAC', tur: 'maruza', chip: ['2 video', '18 so‘rov', 'AI baho'], ...belgi([2, 'maqola']) },
   { id: 'm13', nom: 'Javobgarlikdan ozod qilish · ma’ruza', tur: 'maruza', chip: ['4 video', '37 so‘rov', 'Duel turnir'], ...belgi([3, 'tarozi']) },
+  { id: 'm11', nom: 'Jazo tizimi · ma’ruza', tur: 'maruza', chip: ['8 video', '22 so‘rov', 'Duel turnir'], ...belgi([2, 'tarozi']) },
+  { id: 'm12', nom: 'Jazo tayinlash · ma’ruza', tur: 'maruza', chip: ['4 video', '24 so‘rov', 'Duel turnir'], ...belgi([5, 'tarozi']) },
   { id: 'ozod', nom: 'Javobgarlikdan ozod qilish', tur: 'seminar', chip: ['67 savol', '3 kazus', '80 daqiqa'], ...belgi([6, 'tarozi']) },
   { id: 'jazo', nom: 'Jazo tayinlash darsi', tur: 'seminar', chip: ['80 daq', '6 bo‘lim', 'Kazus'], ...belgi([1, 'tarozi']) },
   { id: 'tergov', nom: 'Tergov seminari', tur: 'seminar', chip: ['Dalillar', 'Ekspertiza', 'Verdikt'], ...belgi([2, 'qidiruv']) },
