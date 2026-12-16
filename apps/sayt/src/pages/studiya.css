@@ -700,7 +700,9 @@ a.st-tanla__k:hover { border-color: var(--sariq); text-decoration: none; }
   .kon--bir .st-korish { display: none; }
   .ish__matn { padding-right: 0; padding-top: 18px; }
 }
-.ish-creator { margin-right: auto; color: var(--matn-2); font-size: 12.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.ish-creator { flex-basis: 100%; color: var(--matn-2); font-size: 12.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.ish__amal:has(.ish-creator) { flex-wrap: wrap; }
+.ish-shk { margin-right: auto; }
 .ish-shk { display: inline-flex; align-items: center; gap: 4px; padding: 6px 8px; border: 0; border-radius: 10px; background: none; color: var(--matn-2); font: inherit; font-size: 12.5px; cursor: pointer; }
 .ish-shk:hover { background: #ffe3e6; color: #d6283a; }
 .ish-shk:disabled { cursor: default; background: none; color: var(--matn-2); }
