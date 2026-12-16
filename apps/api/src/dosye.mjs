@@ -7,7 +7,7 @@ import { who } from './sayt.mjs';
 import { kvRange, parse } from './sayt3.mjs';
 import { rl } from './sayt4.mjs';
 import { now } from './util.mjs';
-import { ansKey } from './taqdim.mjs';
+import { ansKey, J_T } from './taqdim.mjs';
 import { ANS_T } from './dars.mjs';
 import { testmi, takrorsiz, togri } from './nazorat.mjs';
 
@@ -43,7 +43,10 @@ export function stageView(les, i) {
     ...(s.k ? { k: s.k } : {}),
     ...(s.g ? { g: s.g } : {}),
     ...(s.yt ? { yt: s.yt } : {}),
+    ...(s.mp4 ? { mp4: s.mp4, ...(s.pos ? { pos: s.pos } : {}) } : {}),
+    ...(s.tm ? { tm: s.tm } : {}),
   };
+  if (s.nd) o.nd = s.nd.map(y => ({ q: y.q })); // qaror daraxti: telefonga faqat savol (yo'llar doskada)
   // 15.11: javob turlari — savol va variantlar ko'rinadi, kalitlar (c, ok, it[].c) yo'q
   if (s.q != null) o.q = s.q;
   if (s.o) o.o = s.o;
@@ -138,7 +141,7 @@ export const PUBLIC_DOSYE = {
       t = les.sg[L.i]?.t,
       j = L.j || 0;
     const voted = pid && t === 'kazus' && (await S.get(voteKey(host, L, L.i) + pid)) != null;
-    const A = pid && ANS_T.includes(t) && (await S.get(ansKey(host, L, L.i, t === 'taqdim' ? j : 0) + pid)); // 15.11: javob berganmi
+    const A = pid && ANS_T.includes(t) && (await S.get(ansKey(host, L, L.i, J_T.includes(t) ? j : 0) + pid)); // 15.11: javob berganmi
     return {
       ok: 1,
       nm: les.nm,
