@@ -446,7 +446,7 @@ function katalogOyna(tanla, faqat) {
 }
 
 /* ---------- 17.12: slayd turlari va fayl yuklash ---------- */
-const SLAYD_NOM = { t: 'Matn / rasm', q: 'Savol (so‘rov)', tl: 'Vaqt chizig‘i', fl: 'Ag‘darma kartalar', tb: 'Solishtirish jadvali', iq: 'Modda / iqtibos' };
+const SLAYD_NOM = { t: 'Matn / rasm', q: 'Savol (so‘rov)', kr: 'Kartalar', tl: 'Vaqt chizig‘i', fl: 'Ag‘darma kartalar', tb: 'Solishtirish jadvali', iq: 'Modda / iqtibos', zr: 'Vaqt yo‘laklari' };
 const SLAYD_YANGI = {
   t: () => ({ k: 't', h: '', txt: '' }),
   q: () => ({ k: 'q', q: '', o: ['', ''], c: 0 }),
@@ -454,6 +454,8 @@ const SLAYD_YANGI = {
   fl: () => ({ k: 'fl', h: '', it: [{ a: '', b: '' }] }),
   tb: () => ({ k: 'tb', h: '', cols: ['', ''], rows: [['', '']] }),
   iq: () => ({ k: 'iq', h: '', txt: '', src: '' }),
+  kr: () => ({ k: 'kr', h: '', it: [{ a: '', b: '' }] }),
+  zr: () => ({ k: 'zr', h: '', it: [{ a: 'To‘xtatish', b: '', s: [{ w: 30, c: 'g', t: '' }, { w: 40, c: 'h', t: '' }, { w: 30, c: 'g', t: '' }] }] }),
 };
 const YUK_XATO = { size: 'Fayl juda katta.', type: 'Bu turdagi fayl qabul qilinmaydi.', slow: 'Juda ko‘p yuklandi, birozdan keyin.', off: 'Fayl yuklash hozir ishlamayapti.', auth: 'Qayta kiring.' };
 /** /api/tq/up ga xom fayl yuklaydi; tayyor bo'lsa `tayyor(kalit)` chaqiriladi. */
@@ -636,14 +638,34 @@ const MAZMUN = {
                 ]
               : g.k === 'iq'
                 ? [kir(g, 'h', saqla, { ph: 'Ustki yozuv (masalan: JK 66-modda)', max: 120 }), kir(g, 'txt', saqla, { ko: 4, ph: 'Modda matni yoki iqtibos', max: 900 }), kir(g, 'src', saqla, { ph: 'Manba', max: 120 }), rasm()]
-                : g.k === 'q'
+                : g.k === 'kr'
+                  ? [
+                      kir(g, 'h', saqla, { ph: 'Sarlavha', max: 120 }),
+                      h('select.kiritma', { 'aria-label': 'Kartalar ko‘rinishi', onchange: e => ((g.v = e.target.value || undefined), saqla()) }, [['', 'Oddiy kartalar'], ['raqam', 'Raqamlangan (1, 2, 3…)'], ['son', 'Katta son (masalan: 2 | yil…)']].map(([v, n]) => h('option', { value: v, selected: (g.v || '') === v }, n))),
+                      juft('a', 'b', 'Karta sarlavhasi | matni (har qatorda bittasi, 6 tagacha)', 6),
+                    ]
+                  : g.k === 'zr'
+                    ? [kir(g, 'h', saqla, { ph: 'Sarlavha', max: 120 }), h('small', 'Vaqt yo‘laklari tayyor shablondan keladi; bu yerda faqat sarlavhasi o‘zgaradi.')]
+                    : g.k === 'q'
           ? [
               kir(g, 'q', saqla, { ph: 'Savol' }),
               h('textarea.kiritma', { rows: 3, placeholder: 'Variantlar, har qatorda bittasi', value: (g.o || []).join('\n'), oninput: e => ((g.o = qatorlar(e.target.value).slice(0, 6)), saqla()), onchange: qayta }),
               h('select.kiritma', { 'aria-label': 'To‘g‘ri javob', onchange: e => ((g.c = +e.target.value), saqla()) }, (g.o || []).map((o, k) => h('option', { value: k, selected: g.c === k }, 'To‘g‘ri: ' + o))),
             ]
           : [kir(g, 'no', saqla, { ph: 'Ustki yozuv (ixtiyoriy, masalan: I QISM)', max: 40 }), kir(g, 'h', saqla, { ph: 'Sarlavha', max: 120 }), kir(g, 'txt', saqla, { ko: 3, ph: 'Matn — har qator alohida band bo‘lib birma-bir chiqadi', max: 900 }), rasm()];
-      return h('li.dm-slayd', h('div.dm-slayd__bosh', h('b', j + 1 + '.'), turSel, ochir), ...ichi);
+      // 17.12: hamma slaydda — tagsarlavha, pastki izoh, «majburiy/mumkin» belgisi
+      const qosh =
+        g.k === 'q'
+          ? []
+          : [
+              h(
+                'div.dm-slayd__ikki',
+                kir(g, 'sub', saqla, { ph: 'Tagsarlavha (ixtiyoriy, qizil kichik yozuv)', max: 120 }),
+                h('select.kiritma', { 'aria-label': 'Belgi', onchange: e => ((g.tag = e.target.value || undefined), saqla()) }, [['', 'Belgisiz'], ['mj', 'MAJBURIY'], ['mm', 'MUMKIN']].map(([v, n]) => h('option', { value: v, selected: (g.tag || '') === v }, n))),
+              ),
+              kir(g, 'note', saqla, { ph: 'Pastki izoh (ixtiyoriy). **so‘z** — qalin qizil', max: 400 }),
+            ];
+      return h('li.dm-slayd', h('div.dm-slayd__bosh', h('b', j + 1 + '.'), turSel, ochir), ...ichi, ...qosh);
     };
     qayta();
     return [ro, h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => (s.sl.length < 40 ? (s.sl.push({ k: 't', h: '', txt: '' }), saqla(), qayta()) : null) }, ikon('plus', { o: 16 }), h('span', 'Slayd qo‘shish'))];

@@ -148,13 +148,37 @@ function cleanSl(x) {
       ? { k, f: String(x.f), h: str(x.h, 80) }
       : null;
   const img = SL_IMG_RE.test(String(x?.img || '')) ? { img: String(x.img) } : {};
+  // 17.12: hamma turda ixtiyoriy tagsarlavha, pastki izoh va «majburiy/mumkin» belgisi
+  const qo = {
+    ...(x?.sub ? { sub: str(x.sub, 120) } : {}),
+    ...(x?.note ? { note: str(x.note, 400) } : {}),
+    ...(['mj', 'mm'].includes(x?.tag) ? { tag: x.tag } : {}),
+  };
   if (k === 'tl' || k === 'fl') {
     const A = k === 'tl' ? ['d', 't', 40, 200] : ['a', 'b', 80, 300];
     const it = (Array.isArray(x.it) ? x.it : [])
       .slice(0, 8)
       .map(y => ({ [A[0]]: str(y?.[A[0]], A[2]), [A[1]]: str(y?.[A[1]], A[3]) }))
       .filter(y => y[A[0]] || y[A[1]]);
-    return it.length ? { k, h: str(x.h, 120), it } : null;
+    return it.length ? { k, h: str(x.h, 120), it, ...qo } : null;
+  }
+  if (k === 'kr') {
+    const it = (Array.isArray(x.it) ? x.it : [])
+      .slice(0, 6)
+      .map(y => ({ a: str(y?.a, 80), b: str(y?.b, 300), ...(y?.u ? { u: str(y.u, 20) } : {}), ...(Number.isInteger(y?.c) && y.c >= 0 && y.c < 6 ? { c: y.c } : {}) }))
+      .filter(y => y.a || y.b);
+    return it.length ? { k, h: str(x.h, 120), it, ...(['son', 'raqam'].includes(x.v) ? { v: x.v } : {}), ...qo } : null;
+  }
+  if (k === 'zr') {
+    const it = (Array.isArray(x.it) ? x.it : [])
+      .slice(0, 3)
+      .map(y => ({
+        a: str(y?.a, 60),
+        b: str(y?.b, 120),
+        s: (Array.isArray(y?.s) ? y.s : []).slice(0, 5).map(z => ({ w: Math.max(2, Math.min(100, Number(z?.w) | 0)), c: ['g', 'h', 'x', 'r'].includes(z?.c) ? z.c : 'g', t: str(z?.t, 60) })),
+      }))
+      .filter(y => y.a && y.s.length);
+    return it.length ? { k, h: str(x.h, 120), it, ...qo } : null;
   }
   if (k === 'tb') {
     const cols = (Array.isArray(x.cols) ? x.cols : []).slice(0, 4).map(v => str(v, 60));
@@ -163,13 +187,13 @@ function cleanSl(x) {
       .slice(0, 10)
       .map(r => Array.from({ length: n }, (_, i) => str(Array.isArray(r) ? r[i] : '', 160)))
       .filter(r => r.some(Boolean));
-    return n >= 2 && rows.length ? { k, h: str(x.h, 120), cols, rows } : null;
+    return n >= 2 && rows.length ? { k, h: str(x.h, 120), cols, rows, ...qo } : null;
   }
   if (k === 'iq') {
     const txt = str(x.txt, 900);
-    return txt ? { k, h: str(x.h, 120), txt, src: str(x.src, 120), ...img } : null;
+    return txt ? { k, h: str(x.h, 120), txt, src: str(x.src, 120), ...img, ...qo } : null;
   }
-  const o = { k: 't', h: str(x?.h, 120), txt: str(x?.txt, 900), ...img };
+  const o = { k: 't', h: str(x?.h, 120), txt: str(x?.txt, 900), ...img, ...qo };
   if (x?.no) o.no = str(x.no, 40); // ustki kichik yozuv (masalan «I QISM»)
   return o.h || o.txt || o.img ? o : null;
 }

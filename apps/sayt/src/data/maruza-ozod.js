@@ -1,6 +1,6 @@
 // 17.12.2026: tayyor ma'ruza qolipi — M13 «Jinoiy javobgarlikdan ozod qilish» (JK 64–68), Sultan: Studiyada boshqa darslardek tursin.
 // Manba: M13 v3 taqdimoti (16.12.2026). Ma'ruza vositalari: M12 slaydlar, mp4 video (public/video/m13), Siz sudyasiz, shartlar, qaror daraxti, Duel turnir.
-// 26 ta so'rov (taqdimot savollari + Siz sudyasiz), 30 ta o'yin savoli (kechagi seminardagidan boshqa). Generator: loyiha fayllari maruza-m13/studiya_qolip.py
+// 31 ta so'rov (taqdimot savollari + Siz sudyasiz), 30 ta o'yin savoli (kechagi seminardagidan boshqa). Generator: loyiha fayllari maruza-m13/studiya_qolip.py
 export default {
  "nm": "Jinoiy javobgarlikdan ozod qilish · ma'ruza",
  "set": "jh-m13",
@@ -13,14 +13,37 @@ export default {
   {
    "t": "taqdim",
    "name": "1-qism: tushuncha va asoslar",
-   "n": 12,
+   "n": 14,
    "sl": [
     {
      "k": "t",
      "no": "13-MAVZU · JINOYAT HUQUQI",
      "h": "Jinoiy javobgarlikdan ozod qilish",
-     "txt": "Jinoyat bor, aybdor bor — lekin davlat ayblamaydi.\nQachon va nega?",
+     "txt": "Jinoyat bor, aybdor bor — lekin davlat ayblamaydi.\nQachon va nega?\nMa’ruzachi — S.M. Jo‘rayev",
      "img": "/rasm/maruza/m13/r1.webp"
+    },
+    {
+     "k": "iq",
+     "h": "",
+     "txt": "jinoyat sodir etgan, ammo keyinchalik oldingi ijtimoiy xavfliligini yo‘qotgan shaxs ... javobgarlikdan ozod qilinishi mumkin",
+     "src": "Jinoyat kodeksi · XII bob"
+    },
+    {
+     "k": "kr",
+     "h": "Bir xil o‘g‘irlik — turli taqdir",
+     "it": [
+      {
+       "a": "Birinchi talaba",
+       "b": "Telefon o‘g‘irladi. Sudlandi va **sudlanganlik** oldi.",
+       "c": 1
+      },
+      {
+       "a": "Ikkinchi talaba",
+       "b": "Xuddi shunday o‘g‘irladi. Ish sudga yetmasdan ozod bo‘ldi — **sudlanganlik ham yo‘q**.",
+       "c": 2
+      }
+     ],
+     "note": "Nega? Bugungi dars — shu savolga javob."
     },
     {
      "k": "q",
@@ -33,29 +56,75 @@ export default {
      "c": 0
     },
     {
+     "k": "kr",
+     "h": "Ma’ruza rejasi",
+     "it": [
+      {
+       "a": "Tushuncha va asoslar",
+       "b": "huquqiy tabiati, turlari, o‘xshash institutlar"
+      },
+      {
+       "a": "Muddat o‘tishi",
+       "b": "JK 64: muddat, to‘xtatish, uzilish"
+      },
+      {
+       "a": "Xavflilikni yo‘qotish",
+       "b": "JK 65 va amalda pushaymonlik — JK 66"
+      },
+      {
+       "a": "Yarashuv",
+       "b": "JK 66¹"
+      },
+      {
+       "a": "Kasallik va amnistiya",
+       "b": "JK 67, 68"
+      },
+      {
+       "a": "Qaror daraxti va Duel",
+       "b": "kazuslar, turnir, sertifikat"
+      }
+     ],
+     "v": "raqam"
+    },
+    {
      "k": "t",
      "no": "I QISM",
-     "h": "Javobgarlikdan ozod qilish nima?",
-     "txt": "Kim? — surishtiruvchi, tergovchi, prokuror, sud\nKimni? — jinoyat sodir etgan, ammo xavfliligini yo‘qotgan shaxsni\nNima qiladi? — JKdagi asos bilan ayblashdan bosh tortadi",
+     "h": "Tushuncha va asoslar",
+     "txt": "Kim ozod qiladi, kimni va nima uchun?",
      "img": "/rasm/maruza/m13/r6.webp"
     },
     {
+     "k": "kr",
+     "h": "Javobgarlikdan ozod qilish nima?",
+     "it": [
+      {
+       "a": "Kim?",
+       "b": "Davlat nomidan: surishtiruvchi, tergovchi, prokuror, sud."
+      },
+      {
+       "a": "Kimni?",
+       "b": "Jinoyat sodir etgan, ammo keyinchalik oldingi ijtimoiy xavfliligini yo‘qotgan shaxsni."
+      },
+      {
+       "a": "Nima qiladi?",
+       "b": "JKdagi asos bilan uni **ayblashdan bosh tortadi**: hukm yo‘q, jazo yo‘q, sudlanganlik yo‘q."
+      }
+     ]
+    },
+    {
      "k": "fl",
-     "h": "Ikki asos — kartani bosing",
+     "h": "Ozod qilishning ikki asosi — kartani bosing",
      "it": [
       {
        "a": "Obyektiv asos",
-       "b": "Shaxs jinoyat sodir etishda aybdor"
+       "b": "Shaxs ijtimoiy xavfli, jinoiy jazoga sazovor qilmishni sodir etishda aybdor"
       },
       {
        "a": "Subyektiv asos",
-       "b": "Aybdor jamiyat uchun xavfliligini yo‘qotgan yoki xavfi pasaygan"
-      },
-      {
-       "a": "Natija",
-       "b": "Hukm yo‘q — sudlanganlik ham yo‘q"
+       "b": "Aybdor xavfliligini yo‘qotgan yoki xavfi ozod qilish mumkin bo‘lgan darajagacha pasaygan"
       }
-     ]
+     ],
+     "sub": "ikkalasi birga bo‘lishi shart"
     },
     {
      "k": "q",
@@ -68,81 +137,85 @@ export default {
      "c": 0
     },
     {
-     "k": "tb",
-     "h": "To‘rt o‘xshash institut",
-     "cols": [
-      "Institut",
-      "Jinoyat tarkibi",
-      "Natija"
+     "k": "fl",
+     "h": "To‘rt o‘xshash institut: farqi nimada?",
+     "it": [
+      {
+       "a": "Oqlash",
+       "b": "Jinoyat tarkibi: YO‘Q — oqlov hukmi"
+      },
+      {
+       "a": "Jinoiylikni istisno qilish",
+       "b": "Jinoyat tarkibi: YO‘Q — masalan, zaruriy mudofaa"
+      },
+      {
+       "a": "Javobgarlikdan ozod qilish",
+       "b": "Jinoyat tarkibi: BOR — hukmgacha ayblanmaydi"
+      },
+      {
+       "a": "Jazodan ozod qilish",
+       "b": "Jinoyat tarkibi: BOR — hukm bor, jazo yo‘q"
+      }
      ],
-     "rows": [
-      [
-       "Oqlash",
-       "Yo‘q",
-       "Oqlov hukmi"
-      ],
-      [
-       "Jinoiylikni istisno qilish",
-       "Yo‘q",
-       "Javobgarlik yo‘q"
-      ],
-      [
-       "Javobgarlikdan ozod qilish",
-       "BOR",
-       "Hukmgacha ayblanmaydi"
-      ],
-      [
-       "Jazodan ozod qilish",
-       "BOR",
-       "Hukm bor, jazo yo‘q"
-      ]
-     ]
+     "sub": "kartani bosing — javob ochiladi",
+     "note": "Oqlashda jinoyat yo‘q; ozod qilishda jinoyat **bor**, ammo shaxs ayblanmaydi."
+    },
+    {
+     "k": "q",
+     "q": "Oqlashdan asosiy farqi nimada?",
+     "o": [
+      "Oqlashda jinoyat tarkibi yo‘q",
+      "Oqlashda jazo yengil",
+      "Farqi yo‘q"
+     ],
+     "c": 0
     },
     {
      "k": "tb",
-     "h": "Oltita asos (JK XII bob)",
+     "h": "Umumiy xarita: oltita asos",
      "cols": [
       "Modda",
-      "Asos",
-      "Qanday"
+      "Asosiy shart",
+      "Ozod qilish"
      ],
      "rows": [
       [
-       "64",
-       "Muddat o‘tishi",
+       "64 — muddat o‘tishi",
+       "2, 4, 8 yoki 14 yil o‘tgan",
        "MAJBURIY"
       ],
       [
-       "65",
-       "Xavflilikni yo‘qotish",
+       "65 — xavflilikni yo‘qotish",
+       "sharoit o‘zgargan",
        "mumkin"
       ],
       [
-       "66 (1-q.)",
-       "Amalda pushaymonlik",
+       "66 (1-q.) — pushaymonlik",
+       "birinchi marta + arz, yordam, zarar",
        "mumkin"
       ],
       [
-       "66 (2-q.)",
-       "Maxsus qism izohlari",
+       "66 (2-q.) — Maxsus qism",
+       "moddadagi shart bajarilgan",
        "MAJBURIY"
       ],
       [
-       "66¹",
-       "Yarashuv",
+       "66¹ — yarashuv",
+       "iqror, yarashuv, zarar qoplangan",
        "mumkin"
       ],
       [
-       "67",
-       "Kasallik",
+       "67 — kasallik",
+       "hukmgacha ruhiy holat buzilgan",
        "MAJBURIY"
       ],
       [
-       "68",
-       "Amnistiya",
+       "68 — amnistiya",
+       "amnistiya akti qabul qilingan",
        "mumkin"
       ]
-     ]
+     ],
+     "sub": "JK XII bob"
     },
     {
      "k": "q",
@@ -154,42 +227,100 @@ export default {
       "JK 66¹ — yarashuv"
      ],
      "c": 0
+    },
+    {
+     "k": "kr",
+     "h": "Esda tuting",
+     "it": [
+      {
+       "a": "Qoida",
+       "b": "Javobgarlikdan ozod qilishda jinoyat ham, aybdor ham bor — davlat ayblashdan bosh tortadi.",
+       "c": 0
+      },
+      {
+       "a": "Farqi",
+       "b": "«Majburiy» — shart bajarilsa, ozod qilinadi; «mumkin» — organ vaziyatga qarab hal qiladi.",
+       "c": 3
+      },
+      {
+       "a": "Ko‘p uchraydigan xato",
+       "b": "Oqlash bilan bir narsa emas: oqlashda jinoyat tarkibi yo‘q.",
+       "c": 1
+      }
+     ],
+     "sub": "uch jumlada"
     }
    ]
   },
   {
    "t": "taqdim",
    "name": "2-qism: JK 64 — muddat",
-   "n": 12,
+   "n": 14,
    "sl": [
     {
      "k": "t",
      "no": "II QISM · JK 64",
      "h": "Muddat o‘tishi",
-     "txt": "Muddat qancha?\nQachondan sanaladi?\nNima to‘xtatadi yoki uzadi?\nMutlaq chegara qancha?",
-     "img": "/rasm/maruza/m13/r7.webp"
+     "txt": "To‘rt savolga javob topamiz",
+     "img": "/rasm/maruza/m13/r7.webp",
+     "tag": "mj"
     },
     {
-     "k": "tl",
-     "h": "Javobgarlikka tortish muddatlari",
+     "k": "kr",
+     "h": "JK 64: to‘rt savol",
      "it": [
       {
-       "d": "2 yil",
-       "t": "Ijtimoiy xavfi katta bo'lmagan"
+       "a": "Muddat qancha?",
+       "b": "2, 4, 8 yoki 14 yil"
       },
       {
-       "d": "4 yil",
-       "t": "Uncha og'ir bo'lmagan"
+       "a": "Qachondan sanaladi?",
+       "b": "jinoyat sodir etilgan kundan"
       },
       {
-       "d": "8 yil",
-       "t": "Og'ir"
+       "a": "Nima to‘xtatadi yoki uzadi?",
+       "b": "yashirinish; qasddan yangi jinoyat"
       },
       {
-       "d": "14 yil",
-       "t": "O'ta og'ir"
+       "a": "Chegara va istisnolar",
+       "b": "10 va 25 yil; muddat qo‘llanmaydigan jinoyatlar"
       }
-     ]
+     ],
+     "v": "raqam",
+     "note": "Nega? Vaqt o‘tishi bilan qilmish ham, shaxs ham oldingi xavfliligini yo‘qotadi. Muddat — jinoyat kunidan hukm qonuniy kuchga kirgan kungacha.",
+     "tag": "mj"
+    },
+    {
+     "k": "kr",
+     "h": "1-savol: muddat qancha?",
+     "it": [
+      {
+       "a": "2",
+       "b": "ijtimoiy xavfi katta bo‘lmagan",
+       "c": 2,
+       "u": "yil"
+      },
+      {
+       "a": "4",
+       "b": "uncha og‘ir bo‘lmagan",
+       "c": 4,
+       "u": "yil"
+      },
+      {
+       "a": "8",
+       "b": "og‘ir",
+       "c": 3,
+       "u": "yil"
+      },
+      {
+       "a": "14",
+       "b": "o‘ta og‘ir",
+       "c": 1,
+       "u": "yil"
+      }
+     ],
+     "v": "son",
+     "sub": "JK 64-m. 1-q. — jinoyat toifasiga bog‘liq"
     },
     {
      "k": "q",
@@ -203,26 +334,52 @@ export default {
      "c": 1
     },
     {
-     "k": "tl",
-     "h": "Muddat qachondan sanaladi?",
+     "k": "kr",
+     "h": "2-savol: qachondan sanaladi?",
      "it": [
       {
-       "d": "Odatda",
-       "t": "Qilmish sodir etilgan kundan"
+       "a": "Umumiy qoida",
+       "b": "Qilmish sodir etilgan kundan; oqibat qachon yuz bergani ahamiyatsiz.",
+       "c": 0
       },
       {
-       "d": "Cho‘zilgan",
-       "t": "Jinoyat to'xtatilgan paytdan"
+       "a": "Cho‘zilgan jinoyat",
+       "b": "To‘xtatilgan paytdan. Masalan, qurolni qonunga xilof saqlash.",
+       "c": 3
       },
       {
-       "d": "Davomli",
-       "t": "Oxirgi qilmishdan"
-      },
-      {
-       "d": "Ishtirokchi",
-       "t": "Har biri o'z harakatidan"
+       "a": "Davomli jinoyat",
+       "b": "Oxirgi qilmishdan. Masalan, bir joydan bir necha marta o‘g‘irlash.",
+       "c": 1
       }
      ]
+    },
+    {
+     "k": "tb",
+     "h": "Ishtirokchilar uchun",
+     "cols": [
+      "Ishtirokchi",
+      "Muddat qachondan"
+     ],
+     "rows": [
+      [
+       "Bajaruvchi",
+       "obyektiv tomon bajarilgan paytdan"
+      ],
+      [
+       "Tashkilotchi",
+       "oxirgi harakatidan yoki jinoyat sodir etilgan kundan"
+      ],
+      [
+       "Dalolatchi",
+       "boshqa shaxsni jinoyatga og‘dirgan paytdan"
+      ],
+      [
+       "Yordamchi",
+       "yordamga qaratilgan oxirgi harakatidan"
+      ]
+     ],
+     "sub": "har biri va har jinoyat uchun alohida"
     },
     {
      "k": "q",
@@ -235,30 +392,60 @@ export default {
      "c": 0
     },
     {
-     "k": "tb",
-     "h": "To‘xtatish va uzilish",
-     "cols": [
-      "",
-      "To‘xtatish (3-q.)",
-      "Uzilish (4-q.)"
+     "k": "iq",
+     "h": "",
+     "txt": "Agar jinoyat sodir etgan va jinoiy javobgarlikka tortilgan shaxs tergov yoki suddan yashirinsa, muddatning o‘tishi to‘xtatiladi. Aybdor ushlangan yoki aybini bo‘yniga olib arz qilgan kundan boshlab muddatning o‘tishi qaytadan tiklanadi",
+     "src": "Jinoyat kodeksi · 64-modda 3-qism",
+     "note": "**Bo‘yin tovlash** — yashash joyini, familiyasini o‘zgartirish, soxta hujjat bilan yashash."
+    },
+    {
+     "k": "zr",
+     "h": "To‘xtatish va uzilish: vaqt chizig‘ida",
+     "it": [
+      {
+       "a": "To‘xtatish",
+       "b": "64-m. 3-q. — o‘tgan vaqt saqlanadi",
+       "s": [
+        {
+         "w": 20,
+         "c": "g",
+         "t": "1 yil o'tdi"
+        },
+        {
+         "w": 40,
+         "c": "h",
+         "t": "2 yil yashirindi — sanalmaydi"
+        },
+        {
+         "w": 40,
+         "c": "g",
+         "t": "qolgan 3 yil"
+        }
+       ]
+      },
+      {
+       "a": "Uzilish",
+       "b": "64-m. 4-q. — hisob noldan",
+       "s": [
+        {
+         "w": 50,
+         "c": "x",
+         "t": "5 yil o'tdi — bekor"
+        },
+        {
+         "w": 4,
+         "c": "r",
+         "t": "⚡"
+        },
+        {
+         "w": 46,
+         "c": "g",
+         "t": "yangi jinoyatdan — qaytadan"
+        }
+       ]
+      }
      ],
-     "rows": [
-      [
-       "Sabab",
-       "Tergov yoki suddan yashirinish",
-       "Og‘ir jinoyatdan keyin qasddan yangi jinoyat"
-      ],
-      [
-       "O‘tgan vaqt",
-       "Saqlanadi",
-       "Kuyadi — hisob noldan"
-      ],
-      [
-       "Qayta boshlanadi",
-       "Ushlangan yoki o‘zi kelgan kundan",
-       "Yangi jinoyat kunidan"
-      ]
-     ]
+     "note": "Uzilish — faqat og‘ir yoki o‘ta og‘ir jinoyat sodir etgan shaxs muddat o‘tmasdan **qasddan yangi** jinoyat qilsa."
     },
     {
      "k": "q",
@@ -269,6 +456,60 @@ export default {
       "Yarmi"
      ],
      "c": 1
+    },
+    {
+     "k": "tb",
+     "h": "4-savol: chegara va istisnolar",
+     "cols": [
+      "Qoida",
+      "Mazmuni"
+     ],
+     "rows": [
+      [
+       "Mutlaq chegara (5-q.)",
+       "**10 yil** — xavfi katta bo‘lmagan va uncha og‘ir; **25 yil** — og‘ir va o‘ta og‘ir"
+      ],
+      [
+       "Umrbod jazo (6-q.)",
+       "muddatni qo‘llashni sud hal qiladi"
+      ],
+      [
+       "Muddat qo‘llanmaydi (7-q.)",
+       "118, 119, 150–157, 158 (1-q.), 159 (3–4-q.), 160, 161, 244²-moddalar"
+      ]
+     ]
+    },
+    {
+     "k": "q",
+     "q": "Og‘ir jinoyatda mutlaq chegara qancha?",
+     "o": [
+      "10 yil",
+      "25 yil",
+      "Chegara yo‘q"
+     ],
+     "c": 1
+    },
+    {
+     "k": "kr",
+     "h": "Esda tuting",
+     "it": [
+      {
+       "a": "Qoida",
+       "b": "Muddat jinoyat sodir etilgan kundan hukm qonuniy kuchga kirgan kungacha sanaladi.",
+       "c": 0
+      },
+      {
+       "a": "Farqi",
+       "b": "To‘xtatishda o‘tgan vaqt saqlanadi; uzilishda hisob noldan boshlanadi.",
+       "c": 3
+      },
+      {
+       "a": "Ko‘p uchraydigan xato",
+       "b": "Muddat jinoyat ochilgan yoki ish qo‘zg‘atilgan kundan emas, **sodir etilgan** kundan.",
+       "c": 1
+      }
+     ],
+     "sub": "uch jumlada"
     }
    ]
   },
@@ -342,28 +583,49 @@ export default {
   {
    "t": "taqdim",
    "name": "3-qism: JK 65 va 66",
-   "n": 12,
+   "n": 14,
    "sl": [
     {
      "k": "t",
      "no": "III QISM · JK 65",
      "h": "Ijtimoiy xavflilikni yo‘qotish",
-     "txt": "Sharoit o‘zgardi — qilmish yoki shaxs endi xavfli emas.\nOzod qilish — MUMKIN",
-     "img": "/rasm/maruza/m13/r11.webp"
+     "txt": "Sharoit o‘zgardi — qilmish yoki shaxs endi xavfli emas",
+     "img": "/rasm/maruza/m13/r11.webp",
+     "tag": "mm"
     },
     {
-     "k": "fl",
-     "h": "JK 65: ikki holat",
+     "k": "iq",
+     "h": "",
+     "txt": "Ishni tergov qilish yoki sudda ko‘rish vaqtida sharoit o‘zgarganligi tufayli sodir etilgan qilmish o‘zining ijtimoiy xavfliligini yo‘qotgan deb topilsa, jinoyat sodir etgan shaxs javobgarlikdan ozod qilinishi mumkin",
+     "src": "Jinoyat kodeksi · 65-modda 1-qism"
+    },
+    {
+     "k": "kr",
+     "h": "Qilmish va shaxs: ikki asos",
      "it": [
       {
-       "a": "1-qism: qilmish",
-       "b": "Sharoit tubdan o‘zgardi — masalan, baliq tutishga rasman ruxsat berildi"
+       "a": "Qilmish xavfliligini yo‘qotadi · 1-q.",
+       "b": "Favqulodda holat bekor qilinishi; qo‘riqxonada baliq tutishga rasman ruxsat berilishi.",
+       "c": 0
       },
       {
-       "a": "2-qism: shaxs",
-       "b": "Ishga, o‘qishga kirdi, harbiy xizmatga chaqirildi, namunali xulq"
+       "a": "Shaxs xavfliligini yo‘qotadi · 2-q.",
+       "b": "Ishga yoki o‘qishga kirish, harbiy xizmatga chaqirilish, oilaviy ahvol yaxshilanishi, namunali xulq.",
+       "c": 2
       }
-     ]
+     ],
+     "note": "Sharoit o‘zgarishi — mamlakat yoki region miqyosida **tub** o‘zgarish: shu turdagi barcha qilmishlarning xavfliligi yo‘qoladi.",
+     "tag": "mm"
+    },
+    {
+     "k": "q",
+     "q": "Qonunda jazo bekor qilinsa qaysi modda qo‘llanadi?",
+     "o": [
+      "JK 65",
+      "JK 13 — orqaga qaytish",
+      "JK 68"
+     ],
+     "c": 1
     },
     {
      "k": "t",
@@ -374,9 +636,42 @@ export default {
     },
     {
      "k": "iq",
-     "h": "JINOYAT KODEKSI · 66-MODDA 1-QISM",
-     "txt": "Ijtimoiy xavfi katta bo‘lmagan yoki uncha og‘ir bo‘lmagan jinoyatni birinchi marta sodir etgan shaxs, agar u aybini bo‘yniga olish to‘g‘risida arz qilgan, chin ko‘ngildan pushaymon bo‘lgan, jinoyatning ochilishiga faol yordam bergan va keltirilgan zararni bartaraf qilgan bo‘lsa, javobgarlikdan ozod qilinishi mumkin.",
-     "src": "O‘zbekiston Respublikasi Jinoyat kodeksi"
+     "h": "",
+     "txt": "Ijtimoiy xavfi katta bo‘lmagan yoki uncha og‘ir bo‘lmagan jinoyatni birinchi marta sodir etgan shaxs, agar u aybini bo‘yniga olish to‘g‘risida arz qilgan, chin ko‘ngildan pushaymon bo‘lgan, jinoyatning ochilishiga faol yordam bergan va keltirilgan zararni bartaraf qilgan bo‘lsa, javobgarlikdan ozod qilinishi mumkin",
+     "src": "Jinoyat kodeksi · 66-modda 1-qism"
+    },
+    {
+     "k": "kr",
+     "h": "Olti shart — birgalikda",
+     "it": [
+      {
+       "a": "Birinchi marta",
+       "b": "jinoyat sodir etish"
+      },
+      {
+       "a": "Toifa",
+       "b": "xavfi katta bo‘lmagan yoki uncha og‘ir bo‘lmagan"
+      },
+      {
+       "a": "Arz qilish",
+       "b": "aybini bo‘yniga olish"
+      },
+      {
+       "a": "Pushaymonlik",
+       "b": "chin ko‘ngildan"
+      },
+      {
+       "a": "Faol yordam",
+       "b": "jinoyatni ochishda"
+      },
+      {
+       "a": "Zarar",
+       "b": "bartaraf qilingan"
+      }
+     ],
+     "v": "raqam",
+     "sub": "bittasi yo‘q bo‘lsa — 66-modda yo‘q",
+     "tag": "mm"
     },
     {
      "k": "q",
@@ -390,29 +685,32 @@ export default {
     },
     {
      "k": "tb",
-     "h": "Maxsus qism: ozod qilish MAJBURIY (66, 2-q.)",
+     "h": "Maxsus qism: ozod qilish majburiy",
      "cols": [
-      "Modda",
-      "Qachon"
+      "JK moddasi",
+      "Jinoyat va ozod qilish sharti"
      ],
      "rows": [
       [
        "157, 160",
-       "Xoinlik, josuslik — o‘zi xabar bersa"
+       "xoinlik, josuslik — jalb etilgan shaxs o‘zi xabar bersa"
       ],
       [
        "211, 212",
-       "Pora — 30 sutka ichida ixtiyoriy arz"
+       "pora berish, vositachilik — 30 sutka ichida ixtiyoriy arz qilsa"
       ],
       [
        "244¹, 244²",
-       "Xabar bersa"
+       "tahdidli materiallar, taqiqlangan tashkilotlar — xabar bersa"
       ],
       [
        "248",
-       "Qurolni ixtiyoriy topshirsa"
+       "qurol, o‘q-dori — ixtiyoriy topshirsa"
       ]
-     ]
+     ],
+     "sub": "JK 66-m. 2-q.",
+     "note": "159-m. (fitna) haqida xabar berish — javobgarlikdan emas, faqat **jazodan** ozod qiladi.",
+     "tag": "mj"
     },
     {
      "k": "q",
@@ -423,6 +721,16 @@ export default {
       "Faqat jazo yengillashadi"
      ],
      "c": 0
+    },
+    {
+     "k": "q",
+     "q": "Pora bergan shaxs necha kun ichida arz qilsa ozod bo‘ladi?",
+     "o": [
+      "10 sutka",
+      "30 sutka",
+      "1 yil"
+     ],
+     "c": 1
     }
    ]
   },
@@ -491,43 +799,81 @@ export default {
   {
    "t": "taqdim",
    "name": "4-qism: yarashuv, kasallik, amnistiya",
-   "n": 12,
+   "n": 14,
    "sl": [
     {
      "k": "t",
      "no": "V QISM · JK 66¹",
      "h": "Yarashuv",
-     "txt": "Faqat 1-qismdagi jinoyatlar — ro‘yxat tugal\nAybiga iqror · yarashuv · zararni bartaraf etish\nAriza — faqat yozma",
-     "img": "/rasm/maruza/m13/r15.webp"
+     "txt": "Jabrlanuvchi bilan yarashgan shaxs",
+     "img": "/rasm/maruza/m13/r15.webp",
+     "tag": "mm"
+    },
+    {
+     "k": "kr",
+     "h": "JK 66¹ — yarashuv",
+     "it": [
+      {
+       "a": "Qaysi jinoyatlar?",
+       "b": "Faqat 66¹-moddaning 1-qismida sanab o‘tilganlari — ro‘yxat **tugal**.",
+       "c": 0
+      },
+      {
+       "a": "Shartlari",
+       "b": "Aybiga iqror bo‘lish, jabrlanuvchi bilan yarashish, zararni bartaraf etish.",
+       "c": 2
+      },
+      {
+       "a": "Kimga qo‘llanmaydi?",
+       "b": "Og‘ir yoki o‘ta og‘ir jinoyat uchun sudlanganligi tugallanmagan shaxsga.",
+       "c": 1
+      }
+     ],
+     "tag": "mm"
+    },
+    {
+     "k": "t",
+     "h": "Plenum talablari",
+     "txt": "Ariza — har doim **yozma**: zarar bartaraf etilgani va ishni tugatish iltimosi ko‘rsatiladi.\nBir necha jabrlanuvchi — birortasidan ariza bo‘lmasa, yarashuv bo‘yicha ish yuritilmaydi.\nBir necha aybdor — jabrlanuvchi ular bilan alohida yarashishi mumkin (JPK 584-m.)."
+    },
+    {
+     "k": "q",
+     "q": "Yarashuv arizasi qanday shaklda bo‘ladi?",
+     "o": [
+      "Og‘zaki ham bo‘ladi",
+      "Faqat yozma",
+      "Telefonda"
+     ],
+     "c": 1
     },
     {
      "k": "tb",
-     "h": "66 va 66¹: farqi",
+     "h": "Amalda pushaymonlik va yarashuv: farqi",
      "cols": [
-      "Belgi",
-      "66 — pushaymonlik",
-      "66¹ — yarashuv"
+      "",
+      "Pushaymonlik (JK 66)",
+      "Yarashuv (JK 66¹)"
      ],
      "rows": [
       [
-       "Arz qilish",
-       "Shart",
-       "Shart emas"
+       "Qaysi jinoyat",
+       "toifa bo‘yicha",
+       "ro‘yxat bo‘yicha"
       ],
       [
-       "Jabrlanuvchi bilan yarashuv",
-       "Shart emas",
-       "Shart"
+       "Shaxsdan",
+       "birinchi marta; o‘zi arz qilgan, yordam bergan",
+       "aybiga iqror bo‘lishi kifoya"
       ],
       [
-       "Jinoyatlar",
-       "Toifa bo‘yicha",
-       "Tugal ro‘yxat"
+       "Jabrlanuvchi",
+       "roziligi shart emas",
+       "yarashishi shart"
       ],
       [
-       "Ozod qilish",
-       "Mumkin",
-       "Mumkin"
+       "Umumiy",
+       "zarar bartaraf etiladi",
+       "ikkalasida ham — «mumkin»"
       ]
      ]
     },
@@ -545,8 +891,59 @@ export default {
      "k": "t",
      "no": "VI QISM · JK 67 · 68",
      "h": "Kasallik va amnistiya",
-     "txt": "JK 67 — MAJBURIY: hukmgacha ruhiy holat buzilgan, ekspertiza aniqlaydi\nTuzalsa va muddat o‘tmagan bo‘lsa — javobgar\nJK 68 — Senat qabul qiladigan amnistiya akti",
+     "txt": "JK 67 — MAJBURIY\nJK 68 — mumkin",
      "img": "/rasm/maruza/m13/r16.webp"
+    },
+    {
+     "k": "tb",
+     "h": "JK 67 — kasallik tufayli ozod qilish",
+     "cols": [
+      "Holat",
+      "Mazmuni"
+     ],
+     "rows": [
+      [
+       "Hukmgacha ruhiy holat buzilishi",
+       "o‘z harakatini anglay yoki boshqara olmaydi"
+      ],
+      [
+       "Surunkali ruhiy kasallik",
+       "uzoq, og‘ir davolanadi"
+      ],
+      [
+       "Vaqtinchalik ruhiy buzilish",
+       "o‘tkinchi, tuzalish bilan tugaydi"
+      ],
+      [
+       "Aqli zaiflik",
+       "tug‘ma yoki erta aql pastligi"
+      ]
+     ],
+     "note": "Sud-psixiatriya ekspertizasi aniqlaydi. **Tuzalsa** va muddat o‘tmagan bo‘lsa — javobgarlikka tortiladi.",
+     "tag": "mj"
+    },
+    {
+     "k": "kr",
+     "h": "JK 68 — amnistiya",
+     "it": [
+      {
+       "a": "Kim qabul qiladi?",
+       "b": "Oliy Majlis Senati.",
+       "c": 0
+      },
+      {
+       "a": "Kimga?",
+       "b": "Muayyan toifadagi jinoyatlarni sodir etgan muayyan toifadagi shaxslarga.",
+       "c": 3
+      },
+      {
+       "a": "Qanday?",
+       "b": "Sud tartibida; shaxs javobgarlikdan ozod qilinishi mumkin.",
+       "c": 2
+      }
+     ],
+     "note": "Afv esa — Prezident tomonidan aniq shaxslarga (JK 76).",
+     "tag": "mm"
     },
     {
      "k": "q",
@@ -559,6 +956,28 @@ export default {
      "c": 0
     },
     {
+     "k": "kr",
+     "h": "Esda tuting",
+     "it": [
+      {
+       "a": "Qoida",
+       "b": "Majburiy — 64, 66 (2-q.), 67; mumkin — 65, 66 (1-q.), 66¹, 68.",
+       "c": 0
+      },
+      {
+       "a": "Farqi",
+       "b": "66-moddada shaxs o‘zi arz qiladi; 66¹-moddada jabrlanuvchi bilan yarashadi.",
+       "c": 3
+      },
+      {
+       "a": "Ko‘p uchraydigan xato",
+       "b": "159-moddadagi fitna haqida xabar berish javobgarlikdan emas, jazodan ozod qiladi.",
+       "c": 1
+      }
+     ],
+     "sub": "uch jumlada"
+    },
+    {
      "k": "q",
      "q": "159-modda (fitna) haqida xabar berish nimaga olib keladi?",
      "o": [
@@ -567,6 +986,11 @@ export default {
       "Hech narsaga"
      ],
      "c": 0
+    },
+    {
+     "k": "t",
+     "h": "Xulosa",
+     "txt": "**Mohiyati** — jinoyat sodir etilgan, ammo davlat shaxsni ayblashdan bosh tortadi.\n**Turlari** — JK 64, 65, 66, 66¹, 67, 68-moddalari.\n**Majburiy** — 64, 66 (2-q.), 67; qolganlarida — «mumkin».\n**Muddat** — 2, 4, 8, 14 yil; to‘xtatiladi yoki uziladi; chegara 10 va 25 yil."
     }
    ]
   },

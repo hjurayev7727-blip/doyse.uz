@@ -16,7 +16,7 @@ import { bayrammi } from '../core/bayram.js';
 import { sahnaRangi, SAHNALAR } from './doska-sahna.js';
 import { OYIN_QOIDA } from './doska-oyinjavob.js';
 import { TURLAR, OYINLAR, oyinNomi, daqiqa, nomYangila } from '../core/darsQurish.js';
-import { slaydKorinish, mp4Url, sertifikat } from './maruza-slayd.js';
+import { slaydKorinish, sorovSlayd, mp4Url, sertifikat } from './maruza-slayd.js';
 
 const QA = ['zanjir', 'sorov', 'doska'];
 const XONALI = [...QA, 'nazorat', 'sem']; // har biri o'yin xonasi ochadi
@@ -350,20 +350,38 @@ function doska(l, EF) {
       const j = Math.min(EF.j || 0, Math.max(0, SL.length - 1));
       const g = SL[j];
       const kalit = EF.i + '_' + j;
-      let tana;
-      if (!g) tana = h('p.ef-izoh', 'Slaydlar yo‘q — muharrirda «Taqdimot» bosqichini to‘ldiring.');
-      else if (g.k === 'q') {
-        const d = EF.d[kalit] || {};
-        const N = d.N || 0;
-        tana = [h('h2.ef-savol', g.q), ustunlar(g.o, d.c || [], N, EF.rv[kalit] ? g.c : -1), h('div.ef-amal', h('span.ef-n', N + ' javob'), tugma(EF.rv[kalit] ? 'Javobni yopish' : 'Javobni ochish', { tur: 'oq', kichik: true, onclick: () => ((EF.rv[kalit] = !EF.rv[kalit]), chiz()) }))];
-      } else if (g.k === 'p') tana = h('iframe.ef-pdf', { src: '/api/tq/' + g.f + '#toolbar=0&view=FitH', title: g.h || 'PDF' });
-      else tana = slaydKorinish(g, kalit);
       const sl = d => () => {
         EF.j = Math.max(0, Math.min(SL.length - 1, j + d));
         liveSet(EF);
         chiz();
       };
-      return h('section.ef-katta.ef-katta--slayd', h('div.ef-slayd-ramka' + (g && g.k !== 'q' && g.k !== 'p' ? '.ef-slayd-ramka--' + g.k : ''), tana), h('div.ef-amal', h('button.dm-kichik', { type: 'button', 'aria-label': 'Oldingi slayd', onclick: sl(-1), disabled: j === 0 }, '‹'), h('span', j + 1 + ' / ' + (SL.length || 1)), h('button.dm-kichik', { type: 'button', 'aria-label': 'Keyingi slayd', onclick: sl(1), disabled: j >= SL.length - 1 }, '›'), kodQuti()));
+      if (!g) return katta(x.name, 'Slaydlar yo‘q — muharrirda «Taqdimot» bosqichini to‘ldiring.');
+      // PDF — eski ko'rinishda (ramka ichida)
+      if (g.k === 'p') return h('section.ef-katta.ef-katta--slayd', h('div.ef-slayd-ramka', h('iframe.ef-pdf', { src: '/api/tq/' + g.f + '#toolbar=0&view=FitH', title: g.h || 'PDF' })), h('div.ef-amal', h('button.dm-kichik', { type: 'button', 'aria-label': 'Oldingi slayd', onclick: sl(-1), disabled: j === 0 }, '‹'), h('span', j + 1 + ' / ' + SL.length), h('button.dm-kichik', { type: 'button', 'aria-label': 'Keyingi slayd', onclick: sl(1), disabled: j >= SL.length - 1 }, '›'), kodQuti()));
+      // 17.12 (Sultan): slaydlar butun ekranda, pptx dagidek; so'rov ham shu ramkada
+      let tana;
+      if (g.k === 'q') {
+        const d = EF.d[kalit] || {};
+        tana = sorovSlayd(g, d.c || [], d.N || 0, !!EF.rv[kalit]);
+      } else tana = slaydKorinish(g);
+      const c = EF.code || EF.codes.at(-1);
+      return h(
+        'section.ef-katta.ef-katta--deck',
+        h(
+          'div.ef-deck',
+          tana,
+          h('i.ef-deck__iz', { style: { width: ((j + 1) * 100) / SL.length + '%' } }),
+          c ? h('div.ef-deck__kod', location.host + '/kod', h('b', c.slice(0, 3) + ' ' + c.slice(3))) : h('button.ef-deck__kod.ef-deck__kod--yoq', { type: 'button', onclick: pult }, 'Telefonlarni ulash'),
+          h(
+            'div.ef-deck__pult',
+            h('button.ef-deck__butun', { type: 'button', 'aria-label': 'Butun ekran', title: 'Butun ekran (F)', onclick: butunEkran }, ildiz.classList.contains('ef--butun') ? '⤡' : '⛶'),
+            g.k === 'q' ? h('button', { type: 'button', 'aria-label': EF.rv[kalit] ? 'Javobni yopish' : 'Javobni ochish', title: 'To‘g‘ri javob', style: { width: 'auto', padding: '0 1cqw', borderRadius: '99px', fontSize: '1cqw' }, onclick: () => ((EF.rv[kalit] = !EF.rv[kalit]), chiz()) }, EF.rv[kalit] ? 'Yopish' : 'Javob') : null,
+            h('button', { type: 'button', 'aria-label': 'Oldingi slayd', onclick: sl(-1), disabled: j === 0 }, '‹'),
+            h('span', j + 1 + ' / ' + SL.length),
+            h('button', { type: 'button', 'aria-label': 'Keyingi slayd', onclick: sl(1), disabled: j >= SL.length - 1 }, '›'),
+          ),
+        ),
+      );
     },
   };
   // 17.12: qaror daraxti — har tugunda talabalar Ha/Yo'q tanlaydi, ustoz ko'pchilik yo'lidan (yoki o'zi) yuradi; natija — modda
@@ -703,6 +721,35 @@ function doska(l, EF) {
       if (n % 2 === 1) pultOqi();
     }, 1000),
   );
+  // 17.12 (Sultan): «to'liq ekranni egallasin» — slayd brauzerning butun ekraniga yoyiladi (⛶ yoki F; Esc — chiqish)
+  function butunEkran() {
+    const yoq = ildiz.classList.toggle('ef--butun');
+    try {
+      if (yoq && !document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(() => {});
+      if (!yoq && document.fullscreenElement) document.exitFullscreen?.().catch(() => {});
+    } catch {}
+    chiz();
+  }
+  document.addEventListener('fullscreenchange', () => {
+    if (!document.fullscreenElement && ildiz.classList.contains('ef--butun')) (ildiz.classList.remove('ef--butun'), chiz());
+  });
+  // 17.12: taqdimotda klaviatura va pult-klikker (→ ← PageDown PageUp Bo'sh joy) bilan slayd almashadi
+  const tugmaBos = e => {
+    if (!ildiz.isConnected) return document.removeEventListener('keydown', tugmaBos);
+    if (s()?.t !== 'taqdim' || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+    if (e.key === 'f' || e.key === 'F') return (e.preventDefault(), butunEkran());
+    if (e.key === 'Escape' && ildiz.classList.contains('ef--butun')) return butunEkran();
+    const d = ['ArrowRight', 'PageDown', ' '].includes(e.key) ? 1 : ['ArrowLeft', 'PageUp'].includes(e.key) ? -1 : 0;
+    if (!d) return;
+    e.preventDefault();
+    const n = (s().sl || []).length;
+    const j = (EF.j || 0) + d;
+    if (j < 0 || j >= n) return;
+    EF.j = j;
+    liveSet(EF);
+    chiz();
+  };
+  document.addEventListener('keydown', tugmaBos);
   mount(ildiz, h('div.ef-fon', { 'aria-hidden': 'true' }), h('header.ef-sarlavha', sarl), xabar, h('div.ef-tana', rels, asosiy), oyoq);
   chiz();
   if (KORIK() && !EF.codes.length) setTimeout(() => (XONALI.includes(s().t) ? xonaOch() : s().t === 'yoqlama' || pult()), 300); // ko'rik: telefon ulanishi uchun xona o'zi ochiladi
