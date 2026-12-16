@@ -188,7 +188,7 @@ export const minOf = s =>
 export const cleanTags = L =>
   [...new Set((Array.isArray(L) ? L : []).map(x => str(x, 24)).filter(x => x && !/[<>"'`&]/.test(x)))].slice(0, 6); // guruh yoki sinf nomi — faqat yorliq
 export function cleanLes(b, old) {
-  const qs = (Array.isArray(b?.qs) ? b.qs : []).slice(0, 40).map(savolTekshir).filter(Boolean); // o'z savollari (bo'sh bo'lsa — mavzu banki)
+  const qs = (Array.isArray(b?.qs) ? b.qs : []).slice(0, 80).map(savolTekshir).filter(Boolean); // o'z savollari (bo'sh bo'lsa — mavzu banki)
   const set = SET_RE.test(String(b?.set || '')) ? String(b.set) : '';
   return {
     id: old?.id || rnd(8, ABC),
